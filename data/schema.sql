@@ -129,6 +129,20 @@ CREATE TABLE glosses (
   PRIMARY KEY (lemma, sense)
 );
 
+-- How each Septuagint lemma sounded in Imperial Koine (about the first
+-- century AD): stress accent, no vowel length, no h, β γ δ θ φ χ as
+-- fricatives, η a close e, υ and οι ü. Computed from the lemma by the rules in
+-- scripts/lib/gsb-koine.scm (described in gsb/audio/README.md). The audio is
+-- the static file /assets/bible/gsb/audio/lemma/<audio>, made from `espeak`
+-- by `make gsb/audio`; homonyms share one file.
+CREATE TABLE pronunciations (
+  lemma  TEXT PRIMARY KEY,  -- as in words.lemma: 'μήν (II)'
+  said   TEXT NOT NULL,     -- the part that is said: 'μήν'; 'ἔξεστι(ν)' is said 'ἔξεστι'
+  ipa    TEXT NOT NULL,     -- IPA, ˈ before a stressed syllable: 'arˈxe'
+  espeak TEXT NOT NULL,     -- espeak-ng phoneme input for the grc voice: 'ar''xe'
+  audio  TEXT NOT NULL      -- file name: 'a1rxh3.mp3'
+) WITHOUT ROWID;
+
 -- Words the readable layer does not use, with the replacement and the reason.
 CREATE TABLE readable_avoid (
   word TEXT PRIMARY KEY,

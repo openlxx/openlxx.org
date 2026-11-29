@@ -109,6 +109,14 @@ ursinia-vff`). Use `bd` for all task tracking, as the root `AGENTS.md` says.
 14. **Git:** do not commit or push unless the owner asks. When committing, use
     `-s`; no AI attribution or session links.
 
+14a. **Lemma audio (owner, 2026-11-29).** Every Septuagint lemma has an MP3
+     in Imperial Koine pronunciation (about the 1st century AD: stress
+     accent, no vowel length, no h, β γ δ θ φ χ fricatives, η close e,
+     υ/οι ü), played from the study popup. It is made with `espeak-ng`
+     from our own phoneme rules: the owner approved espeak-ng (GPL-3) as a
+     build tool like GNU make, since none of its data is copied into what
+     we publish. Rules and decisions: `gsb/audio/README.md`.
+
 ### Direction set by the owner on 2026-11-27 (overrides anything above it conflicts with)
 
 15. **Old Testament first, entirely.** No New Testament work for now: no NT
@@ -207,6 +215,7 @@ ursinia-vff`). Use `bd` for all task tracking, as the root `AGENTS.md` says.
 | `scripts/gsb-db.{sh,scm}`, `scripts/lib/gsb-db.scm` | Loader: `gsb/` text files to SQLite at `build/gsb/gsb.sqlite` (gitignored); `make gsb/db` publishes it to `data/`. A new input needs a `CREATE TABLE` in `schema.sql`, an insert in `write-sql`, and its path in `GSB_DB_INPUTS` in the Makefile |
 | `scripts/gsb-site.scm` | Renderer: SQLite to pages. Reads nothing under `gsb/`; skips a book page whose rows and renderer are unchanged (hash on the page's second line) |
 | `gsb/literal/` | The scripted hyper-literal layer: form analyses, overrides, phrases and the generated chapters; rules in `gsb/literal/README.md` |
+| `gsb/audio/`, `scripts/gsb-audio.{sh,scm}`, `scripts/lib/gsb-koine.scm` | Lemma audio: Koine sound rules, the generator, `lemmas.tsv` (what each file was made from); the MP3s are in `assets/bible/gsb/audio/lemma/`; see `gsb/audio/README.md` |
 | `wwwroot/bible/versions/gsb/` | Generated, gitignored: `index.html` (landing), `text/` (reading text), `study/` (index: books, progress, intro; forwards old `#verse` links), `study/<slug>/` (one book, Greek beside English), `study/concordance/`, `data/` (`gsb.sqlite` while it is at most 90 MiB, `gsb.sqlite.gz` always, `schema.sql`, the study pages' data files) |
 
 ## Commands
@@ -221,6 +230,7 @@ make gsb/literal # regenerate the literal English from its data (several minutes
 make gsb/literal/check  # check the literal data and generated text
 make gsb/db      # build build/gsb/gsb.sqlite when an input changed and publish it to data/ (.gz always, plain while at most 90 MiB); needs sqlite3 3.38+ (./scripts/gsb-db.sh doctor)
 make gsb/site    # render the GSB pages from the database; unchanged books are skipped; make render depends on it
+make gsb/audio   # make missing or changed lemma audio from the database (espeak-ng, ffmpeg); make gsb/audio/check fails on stale
 # The owner runs the server (http://127.0.0.1:8081/bible/versions/gsb/): do not start one.
 # Study edition is one page per book: study/genesis/ and so on.
 # Merges and db/site builds by concurrent agents take the lock: /bin/mkdir ~/.cache/gsb-swete/merge.lock
