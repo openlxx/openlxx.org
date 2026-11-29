@@ -14,7 +14,8 @@ are done. The procedure is `.claude/skills/gsb-transcribe/SKILL.md`.
 | `pages/<book>/v<vol>-<leaf>.txt` | The transcription itself, one file per scan leaf: one printed line per text line (see *Page format*). The source of truth. |
 | `pages/<book>/v<vol>-<leaf>.decisions.tsv` | That leaf's decision log (same columns as `decisions.tsv`). |
 | `leaves.tsv` | Each book's volume, scan and leaf range (`step` 2 for Daniel's facing texts). |
-| `NN-<id>.tsv` | One row per verse (`chapter<TAB>verse<TAB>text`) in the **common** numbering, in Swete's printed order, generated. `verse` is a number or a half verse (`48a`). |
+| `NN-<id>.tsv` | One row per verse (`chapter<TAB>verse<TAB>text`) in the **common** numbering (English chapter division), in Swete's printed order, generated. `verse` is a number, a half verse (`48a`), or several common verses Swete prints as one (`4-5`, `34,36b`). |
+| `versification.tsv` | Our own map (CC0) from the Hebrew chapter division Swete's parenthesized numbers follow to the English one, applied by `merge`: `book`, `from` and `to` (a Hebrew `c:v` range within one chapter), `english` (the English `c:v` of `from`). Only the known chapter-boundary differences of the books we have. |
 | `decisions.tsv` | All decision logs, generated: every token where the readings disagreed or a mandatory check applied, the readings, what was chosen and why. |
 | `provenance.tsv` | Per book and Swete chapter: scan, leaves, printed pages, dates, method versions; generated. |
 
@@ -52,7 +53,11 @@ leaf numbers here; the images and OCR layers stay out of the repo
   (`ἐσθόντων`, Dan. Th. 1:13; `Ἑιὼχ`, Gen 5:19). Nothing is normalized.
 - **Characters** (UTF-8, NFC): ano teleia `·` (U+00B7, what NFC makes of
   U+0387), question mark `;` (U+003B, likewise from U+037E), elision mark `᾽`
-  (U+1FBD, e.g. `καθ᾽`).
+  (U+1FBD, e.g. `καθ᾽`), the keraia of a letter numeral `ʹ` (U+02B9, what NFC
+  makes of U+0374 GREEK NUMERAL SIGN; allowed only right after the letters:
+  `ιβʹ` = 12, Exod 15:27), and the lower keraia of thousands `͵` (U+0375,
+  right before its letter: `͵α` = 1000, 2 Esdras 2:37; Swete's stigma prints
+  as `ς`, `͵αςʹ` = 1006, 2 Esdras 17:41).
 - **Square brackets are kept.** In Genesis Swete prints the text of Codex
   Alexandrinus and brackets the letters that have perished in it
   (apparatus: "quae uncis incl sunt perier in A"), e.g. `πετόμεν[α]`. Brackets
@@ -83,20 +88,370 @@ leaf numbers here; the images and OCR layers stay out of the repo
     `50a`, `52b` in that order. No `50b` is printed.
   - *A gap in Swete's own numbers*: he has no 31:51 (his 48 is common 51); the
     page file marks the printed skip as `{52!}`.
+  - *Swete's own numbers printed out of order*: Num 6 runs 23, 27, 24, 25, 26
+    (leaf 300: verse 27 stands before the blessing) and Num 10 runs 33, 35, 36,
+    34 (leaf 310), with no parentheses. Every number that breaks the sequence
+    is marked (`{27!}`, `{24!}`; `{35!}`, `{34!}`); the table keeps the printed
+    order (6:23, 6:27, 6:24, ...; 10:33, 10:35, 10:36, 10:34).
   - *Numbers in the text*: a parenthesized common number printed inside a line
     (Gen 15:21, 19:4, 22:4, 22:16, 23:5–6, 23:14–15, 24:19, 24:25–26, 31:54,
     47:6) is a `{=c:v}` at that point. At Gen 49:24 (leaf 132) Swete prints
     `(24)` before παρὰ θεοῦ τοῦ πατρός σου, four lines after his own 24: a
     misprint for `(25)`, encoded `{=49:25}`, with the printed form in a comment
     in the page file and a flag row in its decisions.
-  - Swete's 31:55 is common 32:1 and his chapter 32 runs one behind the
-    common (Hebrew) numbering throughout, so Genesis 31 has 54 verses and 32
-    has 33 in the table, as in Hebrew numbering (English Bibles: 55 and 32).
+  - *One Swete verse for several common verses*: the margin prints `(4, 5)`,
+    `(19-22)`, `(34, 36)` (Exod 37-38, 40:30-31). The page file writes it as
+    printed, `{=37:4-5}`, `{=37:19-22}`, `{=36:34,36}` (ascending); the table
+    has one row with verse `4-5`, and each verse in it counts as given.
+  - *A common number printed twice* (Exod 25:34, 36:36, 38:20, 39:1, 39:40):
+    the two places get the half-verse letters `a` and `b` (`{=25:34a}`,
+    `{=25:34b}`; inside a list, `{=36:34,36b}`). These letters are ours, not
+    Swete's; the page file says so in a `#` comment.
+  - *A Swete verse with no parenthesized number inside a stretch where the
+    numbering differs* (Exod 35:13-14, 36:8, 36:26 and others in 35-40): it
+    has no counterpart of its own, so it runs on with the common verse before
+    it (`{13}{=35:17}`), with a `#` comment and a flag row; left alone it
+    would fall back to Swete's own number and clash or mislead. `status`
+    warns when such a verse lands in another chapter than the common verse
+    before it.
+  - *Hebrew and English chapter division*: Swete's parenthesized numbers
+    follow the Hebrew. His Gen 31:55 is `(32:1)` and his chapter 32 runs one
+    behind; his Exod 8:1-4 is `(7:26-29)` and 8:5-32 is `(8:1-28)`; his
+    Exod 22:1 is `(21:37)` and 22:2-31 is `(22:1-30)`. His Lev 6:1-7 is
+    `(5:20-26)`, 6:8-30 is `(6:1-23)`, 6:31-40 is `(7:1-10)` and 7:1-28 is
+    `(7:11-38)` (Hebrew and English agree on chapter 7). His Num 16:36-50 is
+    `(17:1-15)` and 17:1-13 is `(17:16-28)`; his Num 30:1-17 is the Hebrew
+    numbering as his own (Hebrew 30:1 = English 29:40, 30:2-17 = 30:1-16); his
+    Num 26:1 opens with `(19)`, Hebrew 25:19, which English counts as the
+    start of 26:1, so `merge` joins the two rows. His Deut 12:32 is
+    `(13:1)` and 13:1-18 `(13:2-19)`; 22:30 is `(23:1)` and 23:1-24 `(23:2-26)`
+    (he has no counterpart of English 23:2 and 23:12, and prints 23:25 before
+    23:24); his 29:1 is `(28:69)` and 29:2-29 `(29:1-28)`. In Deut 5 his
+    `(17)`, with a brace over the four short commandments, and `(18)`-`(30)`
+    beside his 21-33 are the Hebrew count; English splits Hebrew 5:17 into four
+    verses and so equals Swete's own 17-33, and those markers stay out of the
+    page files (a comment records them) except that his 17 (adultery) and 18
+    (murder) carry our own `{=5:18}` and `{=5:17}`, as he numbers Exod 20:13-15.
+    The page files keep
+    the printed (Hebrew) numbers; `merge` converts them to the English
+    division with `versification.tsv`, so the tables have Genesis 31 with 55
+    verses and 32 with 32, Exodus 8 with 32 and 22 with 31, Leviticus 5 with 19
+    and 6 with 30, Numbers 16 with 50, 25 with 18, 29 with 40 and 30 with 16,
+    Deuteronomy 12 with 32, 22 with 30 and 29 with 29, and verse anchors match the English Bibles.
+  - *1 Kingdoms*: his 20:43 is `(21:1)` and his 21:1-15 `(21:2-16)` (Hebrew;
+    English 20:42 = Hebrew 20:42 + 21:1, so `merge` joins them); his own 24:1-23
+    are Hebrew with no parentheses (24:1 = English 23:29). At 2:10 the margin
+    prints 10, his own lettered `10 a` and `10 b` (Greek-only lines), then
+    `(10 b)`: the page file has `{10}{=2:10a}` and his 10a/10b run on with
+    common 2:10a, so the table has 2:10a and 2:10b. Where his verse starts a few
+    words before a parenthesized number of the same verse (2:11, 11:1, 19:2,
+    19:11, 20:38, 25:16) the words before it run on with the previous common
+    verse (`{1}{=10:27}`). Chapter 18 opens at his verse 6 (`{C18}{6!}`) and
+    13 at 2 (`{C13}{2!}`); Codex B lacks 13:1, 17:12-31, 41, 50, 55-58, 18:1-5,
+    10-11, 17-19, 30. The unnumbered lines after 31:13 (καὶ ἐγένετο μετὰ τὸ
+    ἀποθανεῖν Σαούλ ...) stay in 31:13 as printed.
+    His 2 Kgdms 18:33 is `(XIX)(1)` and 19:1-43 is `(2)`-`(44)` (Hebrew 19:1 =
+    English 18:33, 19:2-44 = 19:1-43), so 2 Kingdoms 18 has 33 verses and 19 has 43.
+  - *3 Kingdoms*: a bare parenthesized number belongs to the Hebrew chapter of
+    the last parenthesized Roman numeral printed (`20 (7) (V)`, then `21 (8)`
+    = 5:8), until Swete's own chapter changes (`V (15) 1` = 5:15). Hebrew 5:1-14
+    (in his 4:20-30 and 10:30) are English 4:21-34 and Hebrew 5:15-32 (his
+    5:1-6:3) English 5:1-18; his own 22:1-54 are Hebrew (22:44 joins English
+    22:43, 22:45-54 = 22:44-53). His XX is `(XXI)` and XXI is `(XX)`, printed
+    once each with no parenthesized verse numbers: every verse carries our own
+    `{=21:n}` / `{=20:n}`, so the table has Hebrew/English 21 before 20. His own
+    lettered supplements (2:35a-o, 2:46a-l, 8:53a, 12:24a-z, 16:28a-h; no j,
+    v, w) are `{35a}` etc. Halves with our letters where Swete prints a number
+    twice: 7:1a/b (his 7:38, 7:50), 9:17a/b (`(17)` at 4:33, `(17 b-19)` at
+    10:23, `{=9:17b-19}`), 11:1a/b (his XI 1 has no parenthesis; the in-text
+    `(1)` follows), 11:3a/b, 11:25a/b. Common verses with no number printed
+    (lacking in B, or only in the lettered supplements): 4:20, 5:5-6, 6:11-13, 6:32, 7:22, 7:31, 8:12-13, 9:23-25,
+    11:39, 12:2, 12:17, 13:27, 14:1-20, 15:6, 15:32, 21:11-12, 22:47-50.
+  - *4 Kingdoms*: his 11:21 is `21 (1) (XII)` and his 12:1-21 are `(2)`-`(22)`
+    (leaf 800; Hebrew 12:1 = English 11:21, 12:2-22 = 12:1-21). His own
+    lettered 1:18a-d (Greek-only) stay `{18a}`-`{18d}`. In-text numbers: `(4)`
+    before his 1:4, `(6)` before his 4:6 and `(3)` before his 25:3 start the
+    common verse there; at 15:19 his 19 stands three words before `(19)`, so
+    those words run on with 15:18; at 25:10 only `(10)` is printed (no own 10,
+    `{11!}` follows).
+  - *A Swete number printed twice in a chapter*: 2 Kgdms 23 prints 29, then 31
+    (no 30: apparatus "30 om B"), and after 39 prints 30 and 31 again (leaves
+    697-698). Encoded `{31!}{=23:31a}` ... `{30!}` ... `{31!!}{=23:31b}`; the
+    letters are ours, and the table runs 23:29, 31a, 32, ... 39, 30, 31b.
+- **Esther's Greek additions** (leaves v2 775-800). Swete prints the six
+  additions where they stand in the Greek, each numbered in the margin by a
+  letter and its own verses (`A 1` ... `A 17`, `B 1` ..., to `F 11`), with the
+  Vulgate chapter and verse in parentheses beside them (`(XI) (2) A 1`,
+  `(XIII) (8) C 1`). The page files mark a section `{CA}{1}` and Swete's
+  own verse numbers inside it; the tables have chapter `A`-`F` (`A 1` is
+  `A\t1`, the build's reference `esth.A.1`, the page anchor `#esther-a-1`),
+  standing in printed order between the numbered chapters: A before 1:1, B
+  after 3:13, C and D after 4:17, E after 8:12, F after 10:3. Where an
+  addition ends inside a chapter Swete reprints that chapter's numeral
+  (`III 14` after B 7): `{C3}{14}` resumes chapter 3. D takes the place of
+  5:1-2, so chapter 5 opens at `{C5}{3!}`. The numbered chapters use
+  Swete's own (= English) numbers; verses the Greek lacks stay absent. The
+  Vulgate numbers are not references: a `#` comment line above the printed
+  line records each margin entry with a Roman numeral and any parenthesized
+  number that does not run on by one with Swete's own (the others go
+  verse for verse with his). `books.tsv` counts Esther's chapters as 16
+  (10 numbered + 6 lettered), so the book is complete when all are present.
+- **Psalms** (leaves v2 233-435). Each psalm is a chapter with Swete's own,
+  Septuagint, number (`{C9}` ... `{C151}`); the Greek-numeral heading above
+  a psalm (`Γʹ`, `ΡΙΓʹ`) and the Roman numeral in the margin are not text.
+  Every text line is a verse line with its printed depth: `{S}` starts at
+  the poetry's left edge (most numbered verses), `{S1}` is indented one step
+  (most second stichs; some numbered verses), `{S2}` is set a further step
+  in (mostly the turned-over end of a long line above; decided by depth
+  alone, as is a `διάψαλμα.` standing deep on a line of its own). The
+  superscription (small type, unnumbered) is text: every line of it starts
+  `{T}`, and the first `{T}` after `{Cn}` is verse 1 of the psalm. Swete's
+  first number after a title is 2 (Ps 3: the title is verse 1) or a margin
+  1 (Ps 14, 113, 151: the title runs on into his verse 1, one row); a
+  number printed inside a title stays where it stands (Ps 17:
+  `{T}{2}καὶ εἶπεν·`, then verse 2's full-size lines). Order
+  on a line: `{Cn}`, then `{S}`/`{S1}`/`{S2}`/`{T}`, then `{n}`. διάψαλμα
+  is text, a word at the end of its line (`... αὐτοῦ. διάψαλμα.`); ᾠδὴ
+  διαψάλματος (Ps 9:17) likewise. Psalm 118 has no letter headings in the
+  text (the Hebrew letters are in the apparatus only); its sections are
+  separated by space, which is not marked. **Hebrew numbers**: from Psalm
+  10 Swete prints the Hebrew psalm number in parentheses beside the Roman
+  (`XIV (XV)`), and where the verse division differs the Hebrew verse
+  numbers in parentheses in the margin (`(X) (1) 22` in Ps 9, `9 (1) (CXV)`
+  in Ps 113) or in the text (`δικαία (11)ἡ βοήθεια`, Ps 7:11; `(9)Ἁλληλουιά`,
+  Ps 113:1). In Psalms these are **not** `{=c:v}` markers: the tables keep
+  Swete's own (Septuagint) psalm and verse numbers, and each parenthesized
+  number is recorded as printed in a `#` comment line directly above its
+  printed line (`# margin: XIV (XV)`, `# margin: (X) (1) 22`,
+  `# in-text: (11) before ἡ βοήθειά`) for a later conversion to English
+  anchors (`ursinia-vff.10`). Swete prints no 43:8, 54:6, 63:3, 115:5,
+  117:4, 118:51, 135:23 (lacking in B; `{n!}` after the gap). The
+  colophon of Book II, Ps 71:20 (Ἐξέλιπον οἱ ὕμνοι Δαυείδ ...), is set
+  centered: `{S2}{20}`. Book headings (`II` above Ps 41, `III` above
+  Ps 72) are not text. Swete prints Ἁλληλουιά with a rough breathing.
+- **Proverbs** (leaves v2 436-499) is set wholly as verse lines with the
+  Psalms depth markers (`{S}`, `{S1}`, `{S2}`; no `{T}`, no `{P}`); some
+  numbered verses stand at the `{S1}` depth. Its extra couplets are Swete's
+  own lettered verses (`{8a}`; at 6:8c the superscript prints only `8`).
+  Parenthesized numbers are ordinary `{=c:v}` markers with a `# margin:` /
+  `# in-text:` comment; the chapter is the parenthesized Roman numeral
+  printed with or before them. In the last third Swete keeps his own running
+  numbers (his 24 runs to 77, his 29 to 49) with the Hebrew in parentheses:
+  his 24:24-37 = 30:1-14, 24:38-49 = 24:23-34, 24:50-68 = 30:15-33,
+  24:69-77 = 31:1-9, chapters 25-29 as numbered, 29:28-49 = 31:10-31 (31:26
+  before 31:25, as printed). Earlier parenthesized stretches: 15:30-16:9
+  (leaf 466), 19:3-29 and 20:10-30 (leaves 472-475), in-text 17:19-20 (leaf
+  470: also Swete's own 19-20, so `{=17:19a}`/`{=17:19b}`, letters ours),
+  22:18 and 23:8 in the text. Hebrew = English in Proverbs, so there are no
+  `versification.tsv` rows.
+- **Ecclesiastes and Song of Songs** (leaves v2 500-538) are set wholly as
+  verse lines with the Psalms depth markers (`{S}`, `{S1}`, `{S2}`; no `{T}`).
+  Unlike Psalms, their parenthesized numbers are ordinary `{=c:v}` markers
+  (with a `# margin:` / `# in-text:` comment above the line), converted by
+  `versification.tsv`. *Ecclesiastes*: Swete's own 4:17 and 5:1-19 are the
+  Hebrew numbers, printed without parentheses (English 5:1, 5:2-20). From
+  Swete 7:1 to 7:30 his own numbers run one ahead of the Hebrew/English ones,
+  printed in parentheses (`VII 1` = end of 6:11, `(VI) (12)`, `(VII) (1) 2`
+  ... `30 (29)`, `(1) (VIII)` before his VIII 1); further in-text numbers at
+  1:17 (`(17)`, leaf 502), 8:3, 9:1-2 and 12:10 (`¹⁰πολλὰ ⁽¹⁰⁾ἐζήτησεν`):
+  words before an in-text number run on with the previous common verse. At
+  7:24 (leaf 515) the in-text number prints `(25)` with the margin `(24)` on
+  the same line and `(25)` beside his 26: a misprint for `(24)`, encoded
+  `{=7:24}` with a comment and a flag row. *Song*: in-text `(14)` at 2:14;
+  his 5:1 begins inside common 4:16 (in-text `(1)` before Εἰσῆλθον); his
+  5:17 is `(1) (VI)`, his chapter 6 runs one behind (`1 (2) VI` ... `11 (12)`),
+  his 6:12 is `(VII) (1)` (Hebrew 7:1 = English 6:13; his `VII 1` Τί ὄψεσθε
+  continues it), in-text `(2)` before Ὡραιώθησαν, then `2 (3)` ... `13 (14)`
+  (Hebrew 7:2-14 = English 7:1-13). So the tables have Ecclesiastes 4 with 16
+  and 5 with 20 verses and Song 6 with 13 and 7 with 13, all chapters equal to
+  the English count.
+- **Job** (leaves v2 539-623) is set wholly as verse lines, the narrative of
+  chapters 1-2 and 42 included, with the Psalms depth markers (`{S}`, `{S1}`,
+  `{S2}`; no `{T}`, no `{P}`). Parenthesized numbers are ordinary `{=c:v}`
+  markers with a `# margin:` / `# in-text:` comment. Swete numbers every
+  common verse even where Codex B lacks lines; his only gap is 35:3 (`{4!}`).
+  His own lettered verses: 2:9a-d, 19:4a, 36:28a-b, 42:17a-e. At 2:9 he prints
+  9, his 9a-9d, then 9 again: as at 1 Kgdms 2:10, his first 9 is common 2:9a,
+  his 9a-9d run on with it, and the second 9 (`{9!!}`) is 2:9b (letters ours).
+  Differences from the common numbering, all printed in parentheses: 10:22
+  in the text with no own 22; in-text numbers a few words from his own at
+  12:6, 15:32, 24:13, 32:1 (his 32:1 begins with the end of 31:40), 34:18,
+  36:4-5, 37:23, 39:28 (words before an in-text number run on with the
+  previous common verse); his 16:6-23 are (16:5-22), and his unparenthesized
+  16:5 runs on with 16:4; his 23:14 and 23:15 are (15) and (14), printed in
+  that order; his 39:31-35 are `(1) (XL)`-(5), his 40:1-27 are (40:6-32), his
+  41:1-25 are 41:1 and (41:2-26) with an in-text (2). Hebrew 40:25-32 and
+  41:1-26 are English 41:1-8 and 41:9-34 (`versification.tsv`).
+- **The Twelve Prophets** (leaves v3 25-124, Hosea to Malachi) are set as
+  prose (`{P}` at indented paragraph starts; a chapter opening mid-line gets
+  none), except Jonah's prayer (2:3-10) and Habakkuk 3:2-19, set as verse
+  lines and marked `{S}` on every line, whatever its depth (no Psalms depth
+  markers); Habakkuk's title line 3:1 is prose, and a `διάψαλμα.` on a line of
+  its own is its own `{S}` line. Parenthesized numbers are `{=c:v}` markers
+  with a `# margin:` / `# in-text:` comment, written as printed (Hebrew) and
+  converted by `versification.tsv`; words before an in-text number run on
+  with the previous common verse. *Hosea*: his 1:10-11 = `(1)(II)`-`(2)`,
+  2:1-23 = `(3)`-`(25)`; 6:11 in-text `(11)`; his XI 1 begins with the end
+  of 10:15 (`{C11}{1}{=10:15}`), common 11:1 at the margin `(1)`; his 11:12
+  = `(1)(XII)`, 12:1-14 = `(2)`-`(15)`; his own 14:1-10 are the Hebrew
+  numbers, printed without parentheses (English 13:16, 14:1-9). *Amos*:
+  in-text `(1)` before Οὕτως, five words before his VIII 1. *Micah*: his 5:1
+  = `V (14) 1`, 5:2-15 = `(1)`-`(14)` (no parenthesized Roman numeral printed;
+  the chapters are ours, from context). *Joel*: his 2:28-32 = `(1)(III)`-`(5)`;
+  his III is `III (IV)` with no parenthesized verse numbers, so every verse
+  of it carries our own `{=4:n}` (as 3 Kgdms XX (XXI)). *Jonah*: his own
+  numbers are the Hebrew (II 1 = English 1:17), no parentheses. *Nahum*: his
+  1:15 = `(1)(II)` and his unparenthesized II 1 runs on with it (one row).
+  *Habakkuk*: in-text `(11)` at 3:11. *Zephaniah*: his III 1 = `(15)` (2:15)
+  and his 3:2 holds common 3:1 and, from an in-text `(2)`, 3:2 (Hebrew =
+  English). *Haggai*: his II 1 = `II (15)` (1:15) with common 2:1 at the
+  margin and in-text `(1)` (Hebrew = English). *Zechariah*: his 1:18-21 = `(II) (1)`-`(4)`, his II 1-13 =
+  `(5)`-`(17)`; 2:10-13 on leaf 101 are set as an indented prose block, not
+  marked. *Malachi*: in-text `(7)` at
+  3:7; his IV 1-6 = `(III 19)`-`(24)`, printed in the order 19, 20, 21, 23,
+  24, 22 (the Greek puts English 4:4 after 4:5-6), so the table runs 4:1-3,
+  4:5, 4:6, 4:4.
+- **Isaiah** (leaves v3 125-246) is set as prose throughout, the songs and
+  Hezekiah's prayer (38:10-20) included: `{P}` at indented lines (a chapter
+  opening mid-line or flush gets none; the centered second line of a heading
+  gets none), no `{S}`. The oracle headings on a centered line of their own
+  (`Τὸ ῥῆμα τὸ κατὰ τῆς Μωαβείτιδος.` 15:1, `Ὅρασις Αἰγύπτου.` 19:1,
+  `Τὸ ὅραμα τῆς ἐρήμου` 21:1, `Τὸ ὅραμα τῆς Ἰδουμαίας` 21:11, 17:1, 22:1,
+  23:1, 30:6) have the Roman numeral beside them but Swete's superscript on
+  the next line: the markers are put at the start of the heading line, so the
+  heading belongs to the verse it introduces as in the common numbering
+  (`{P}{C19}{1}Ὅρασις Αἰγύπτου.`), with a `#` comment saying where the
+  superscript stands and a flag row;
+  13:1 and 38:9 have the superscript on the heading line itself. Swete lacks
+  2:22, 38:15 (`{16!}`) and 56:12. Parenthesized numbers (`{=c:v}`, with a
+  `# margin:` / `# in-text:` comment): in-text `(27)` before Σειών at 1:27;
+  his IX 1 = `1 (23) IX`, IX 2-21 = `(1)`-`(20)` (Hebrew; his own numbers are
+  the English); in-text `(29)` at 10:29, so the words after his superscript
+  29 run on with 10:28; in-text `(16)` at 24:16 (his 16 begins with the end
+  of 24:15); his LXIV 2-12 = `(1)`-`(11)` (Hebrew). His LXIV 1, printed with
+  no parenthesis, is the second half of Hebrew 63:19 (English 64:1): it
+  carries our own `{=63:20}` (Hebrew has no 63:20), which `versification.tsv`
+  maps to English 64:1, so the table has English 63 with 19 verses and 64
+  with 12.
+- **Jeremiah** (leaves v3 247-373; leaf 374, p. 350, is Swete's table
+  *Collatio capitum Ieremiae*, not transcribed) is set as prose (`{P}` at
+  indented paragraph starts; `{S}` only where lines are set as verse). The
+  short centered oracle titles (`Τῇ Ἰδουμαίᾳ.`, `Τῇ Κηδὰρ βασιλίσσῃ ...`) are
+  text: an ordinary line (or two) with the verse marker where its superscript
+  stands, the indented line after it `{P}`. Swete numbers by the Greek order
+  and chapters (his own `{Cn}` 1-52, verse numbers as printed, `{n!}` where
+  he skips the verses the Greek lacks, e.g. LII 27 then 31). His table: Greek
+  1:1-25:13 = Hebrew 1:1-25:13; XXV 14-XXVI 1 = (XLIX 34-39); XXVI 2-28 =
+  (XLVI 2-28); XXVII = (L); XXVIII = (LI); XXIX 1-7 = (XLVII 1-7); XXIX 8-23
+  = (XLIX 7-22); XXX 1-5 = (XLIX 1-5); XXX 6-11 = (XLIX 28-33); XXX 12-16 =
+  (XLIX 23-27); XXXI = (XLVIII); XXXII 1-24 = (XXV 15-38); XXXIII-L = (XXVI-
+  XLIII); LI 1-30 = (XLIV); LI 31-35 = (XLV 1-5); LII = LII. The margin prints
+  the Hebrew chapter as a parenthesized Roman numeral beside his own
+  (`XLIII (XXXVI) 1`, also in the running head `(XXXVI 2) XLIII 2`) and a
+  parenthesized Hebrew verse number only where the verse numbers differ
+  (`8 (7) (XLIX)`, `(28) 6`); in-text numbers occur (`κόψεις, ⁽⁶⁾ἡ μάχαιρα`,
+  XXIX 6 = 47:5 + 47:6). Encoding (as 3 Kingdoms XX (XXI)): every Swete verse
+  in a chapter with a parenthesized Roman numeral carries a `{=c:v}`: `v` is
+  the parenthesized verse number printed beside or in it, else Swete's own
+  number (ours, not printed); `c` is the last parenthesized Roman numeral
+  printed. A `# margin: ...` comment line above the printed line records each
+  margin entry with a Roman numeral or a parenthesized number, and the first
+  line of such a chapter gets a comment saying the `{=c:n}` without printed
+  parentheses are ours. Words before an in-text number run on with the
+  previous common verse. Swete prints `(34)` twice: beside XXV 14 and beside
+  XXVI 1 (leaf 301): `{=49:34a}` and `{=49:34b}`, letters ours. In chapters
+  1-25 the parenthesized numbers are Hebrew: his IX 1 = `(VIII) (23)`, IX 2-26
+  = `(IX) (1)`-`(25)` (leaf 267), so his own numbers there are the English;
+  `versification.tsv` converts. His `(XXXI)` numbers (in his XXXVIII) run
+  one below the English: `(XXXI) (1)` stands beside Εὗρον θερμὸν (English
+  31:2) and his transposed `35 (36)`, `36 (34)`, `37 (35)` are English
+  31:37, 31:35, 31:36; his XXXVIII 1 (Ἐν τῷ χρόνῳ ἐκείνῳ, English 31:1) has
+  an in-text `(24)` (leaf 334) after his XXXVII 24 = (XXX) 24, a misprint
+  for `(25)`, encoded `{=30:25}` with a comment and flag row. So Hebrew
+  30:25 = English 31:1 and Hebrew 31:1-39 = English 31:2-40 in
+  `versification.tsv`. The table keeps the Greek order (so the
+  English chapters stand where the Greek has them), each verse labeled with
+  its Hebrew/English reference; Swete's own reference stays in
+  `verses.swete_ref` of the database.
+- **Lamentations** (leaves v3 384-402) is set wholly as verse lines with the
+  Psalms depth markers (`{S}`, `{S1}`, `{S2}` on every line; no `{P}`). The
+  prose preface before 1:1 (`ΚΑΙ ἐγένετο μετὰ τὸ αἰχμαλωτισθῆναι ...
+  καὶ εἶπεν`) is text, written as `{T}` title lines after `{C1}`, so it runs
+  on into verse 1 (one row, as Ps 14). The spelled Hebrew letter centered
+  on its own line before a verse (`Ἄλεφ.`, `Βήθ.`, ...) is text, a line
+  `{S2}{n}Βήθ.` carrying the number of the first verse after it (Swete's
+  superscript stands on the next line), so the heading begins that verse's
+  row; in chapter 3 one heading stands over a group of verses. Chapter 5 has
+  no headings. The headings are spelled as printed and vary (Λάμεδ / Λάβδ,
+  Σάμχ / Σάμεχ, Βήθ / Βή, Ζάιν / Ζάι, Τιαδή for Tsade; a Τίμελ at 2:3 is a
+  misprint kept as printed). Where a heading falls inside a verse (Ἄιν. at
+  3:45-46, leaf 396: 46 is printed mid-line after it) it is an unnumbered
+  `{S2}` line and runs on with the verse before. In-text `(2)` at 2:2 (leaf
+  389): the heading Βήθ. and the words before it run on with 2:1. Swete
+  prints no 3:22-24 and no 3:29 (Codex B lacks them; `{25!}`, `{30!}`), so
+  chapter 3 has 62 rows against the English 66. Hebrew = English, so there
+  are no `versification.tsv` rows; the preface has no English counterpart
+  and stands in 1:1.
+- **Ezekiel** (leaves v3 409-521) is set as prose (`{P}` at indented
+  paragraph starts; no verse lines, the laments included). Parenthesized
+  numbers are `{=c:v}` markers with a `# margin:` / `# in-text:` comment,
+  written as printed (Hebrew); words before an in-text number run on with
+  the previous common verse, and a Swete verse with no parenthesized number
+  just before a differing one runs on with the common verse before it (our
+  `{=c:v}`, commented and flagged): his 2:1 = end of 1:28 + in-text `(1)`;
+  in-text 1:3, 16:45 (his 45 begins in 16:44), 27:19, 28:26 (his 26 begins
+  in 28:25), 39:4, 39:13 (his 12 = end of 39:11, his `13 (12)`), 41:2 (his 2
+  begins in 41:1), 46:22 and 47:20 (his 22 and 20 begin in 46:21 and 47:19).
+  *Chapter 7*: the Greek orders the verses differently; the margin prints
+  `(6) 3` ... `(9) 6`, `(3) 7` ... `(5) 9`, so the table runs 7:1-2, 7:6-9,
+  7:3-5, 7:10 (the only verses out of ascending order). *Chapters 20-21*:
+  his 20:45-49 are `(XXI) (1)`-`(5)` and his XXI 1-32 are `(6)`-`(37)`
+  (Hebrew 21:1-5 = English 20:45-49, 21:6-37 = 21:1-32, `versification.tsv`);
+  at his 21:20 no parenthesis is printed (runs on with Hebrew 21:24) and
+  Hebrew 21:25 starts at an unparenthesized superscript 25 in the text.
+  Codex B lacks 1:14, 10:14, 11:11-12, 27:31, 32:19, 33:26 and 40:30: Swete
+  skips the number (`{15!}`, `{13!}`, `{32!}`, `{20!}`, `{27!}`, `{31!}`), so
+  those chapters have one or two verses fewer than the English.
 - **Editorial marks** in the text, such as Swete's asterisk at Gen 37:1 tied to
   a note, are apparatus and are left out.
 - **Daniel** is printed twice: the Old Greek (Chigi MS 87, `ΔΑΝΙΗΛ ΚΑΤΑ ΤΟΥΣ Ο'`)
   on the even (left) leaves, book `dan`, and Theodotion (`ΚΑΤΑ ΘΕΟΔΟΤΙΩΝΑ`) on
-  the facing odd leaves, book `dan-th`. Each is a separate table.
+  the facing odd leaves, book `dan-th` (leaves v3 522-599; Susanna and Bel
+  follow as separate books). Each is a separate table, and both use the same
+  scheme so they can be compared verse by verse. Prose with `{P}`; the Song of
+  the Three (3:52-90) is verse lines, `{S}` on every line (as Jonah's
+  prayer). *The Prayer of Azariah and the Song* (Greek only): Swete numbers
+  them with his own running 3:24-90, without parentheses, and prints his 91-97
+  with `(24)`-`(30)`. Since the table cannot hold a Greek 3:24 beside the
+  English 3:24, the Greek-only verses are a lettered section A, as Esther's
+  additions: `{P}{CA}{24!}` at his 24, his own 25-90 as printed (table chapter
+  `A`, verses 24-90: `dan.A.24`, anchor `#daniel-a-24`), and his 91, where
+  Swete prints no numeral, resumes chapter 3: `{C3}{91!}{=3:24}` (our `{C3}`,
+  with a comment), `{92}{=3:25}` ... `{97}{=3:30}`. So the table runs 3:1-23,
+  A 24-90, 3:24-30, chapter 4; `books.tsv` counts 13 chapters (12 + A).
+  Theodotion's section A lacks 67-68 (not printed) and prints 59, 58, 60-66,
+  71, 72, 69, 70, 73-76, 78, 77, 79-90 (`{n!}`, printed order kept).
+  *Chapters 3-4*: Swete's own 3:98-100 are `(1)`-`(3) (IV)` and his 4:1-34
+  are `(4)`-`(37)`: here his parentheses give the English numbers directly
+  (Aramaic 3:31-33, 4:1-34), so no conversion. *Chapters 5-6*: his own
+  numbers are the English ones and the parentheses the Aramaic: his 5:31 is
+  `(VI) (1)`, his 6:1-28 are `(2)`-`(29)` (Old Greek: `1 VI (2)` with the
+  `(2)` also in the text, so the words before it run on with 6:1);
+  `versification.tsv` converts (Aramaic 6:1 = English 5:31, 6:2-29 =
+  6:1-28). *Old Greek*: chapters 4-6 differ from Theodotion and print gaps
+  (blank space where the Old Greek lacks verses): his 4 prints 1-2, then
+  7 (10), 9 (12), 8 (11) (transposed, `{9!}`, `{8!}`), his own lettered 14a,
+  30a-c, 34a-c with no parenthesized number run on with the common verse
+  before (`{14a}{=4:17}`), no 31-32 (`{33!}`); before his 5:1 an unnumbered
+  summary of the chapter in small type beside the margin V is its title
+  (`{C5}{T}` lines, one row with 5:1, as the Lamentations preface); his 5
+  lacks 14-15, 18-22, 24-25; his 6 lacks 8 and prints `12 a (13 a)`, which
+  runs on with 6:13 (a whole verse and its half cannot both be given).
+  Theodotion 5:2 has an in-text `(2)`. The tables then have, per chapter
+  (English count 21, 49, 30, 37, 31, 28, 28, 27, 27, 21, 45, 13): Old Greek
+  21, 49, 30 (+ A 67), 31, 22, 27, 28, 27, 27, 21, 45, 13; Theodotion 21,
+  49, 30 (+ A 65), 37, 31, 28, 28, 27, 27, 21, 45, 13. The pilot's leaves
+  526-527 held only their first two lines; they were redone (2:1-10).
 
 ### Page format
 
@@ -115,13 +470,18 @@ per line (`#` lines below the header are comments). Markers:
 
 | Mark | Meaning |
 |---|---|
-| `{C3}` | Swete's chapter 3 starts |
+| `{C3}` | Swete's chapter 3 starts; after a lettered section, `{C3}` again where Swete reprints the numeral of the chapter it interrupted (Esth `III 14`) resumes chapter 3 at its next verse |
+| `{CA}` | Swete's lettered section A starts (Esther's Greek additions A-F, the letter printed in the margin beside verse 1); its verses are `{1}`, `{2}`, ... as printed, table chapter `A`. Sections run A, B, C ... and do not advance or reset the numbered chapters |
 | `{7}` | Swete's verse 7 starts (where his superscript stands); the common reference becomes chapter:7 |
 | `{=2:25}` | the common reference from here until Swete's next `{n}` (his parenthesized number, in the margin or the text); may go backwards, but each common verse is given once per book |
-| `{=31:48a}` | the same for a half verse (Swete's `(48 a)`) |
-| `{52!}` | Swete's verse 52, where his own numbering skips (as printed); an unmarked skip fails |
+| `{=31:48a}` | the same for a half verse (Swete's `(48 a)`, or our letters where he prints a number twice) |
+| `{=40:30-31}` `{=36:34,36}` | one Swete verse for several common verses, as printed (`(30, 31)` with consecutive numbers is a range); the first may be a half verse, `(17 b-19)` = `{=9:17b-19}` (3 Kgdms 10:23) |
+| `{52!}` | Swete's verse 52 as printed, out of sequence: his own numbering skips (Gen 31:52) or prints a number early or late (Num 6: 23, `{27!}`, `{24!}`, 25, 26; Num 10: 33, `{35!}`, 36, `{34!}`) or opens a chapter on a later number (1 Kgdms 18: `{C18}{6!}`); each Swete number still occurs once per chapter, except as `{n!!}`. An unmarked break in sequence fails |
+| `{31!!}` | Swete's own number printed a second time in the chapter (2 Kgdms 23: 29, 31, ... 39, `{30!}`, `{31!!}`); it must have occurred before; both places of the common verse take our letters (`{=23:31a}`, `{=23:31b}`) |
+| `{42a}` | Swete's own lettered verse as printed (superscript `42a`, margin `42 a` without parentheses: Josh 21:42a-d, 24:33a-b): an extra Greek verse after his 42, not a half of it; only after `{42}` or another letter of 42; table verse `42a` |
 | `{P}` | the line starts an indented paragraph |
-| `{S}` | the line is a line of poetry |
+| `{S}` | the line is a line of poetry; in Psalms `{S}` at the left edge, `{S1}` indented, `{S2}` a turned-over line end |
+| `{T}` | a line of a psalm's unnumbered superscription; the first `{T}` after `{Cn}` starts verse 1 |
 | `¶` `§` | witness marks printed in the text |
 
 Lines starting with `#` are comments. A line ending in `-` continues on the next
@@ -161,10 +521,12 @@ OCR is a list of places to look again, not a vote.
    no settled decision is ever dropped. A lone OCR `;` (Swete's thin space
    before the question mark) is joined to its word.
 5. **Validate** (`done`, `status`): markers, NFC, characters, brackets, Swete's
-   own verse order (skips only where marked `{n!}`), each common verse given
+   own verse order (breaks only where marked `{n!}`, each number once per
+   chapter), each common verse given
    once per book, every decision settled.
 
-Version `swete-pilot-1` (Genesis leaves 33–37, Daniel 522–527) did steps 1–4 by
+Version `swete-pilot-1` (Genesis leaves 33–37, Daniel 522–525; the pilot's
+526-527 held only their first two lines and were redone with `swete-2`) did steps 1–4 by
 hand with throwaway scripts; its measured accuracy, cost and hazards are in the
 beads issue `ursinia-vff.6`.
 
