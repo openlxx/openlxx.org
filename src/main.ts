@@ -1,10 +1,10 @@
 import express from "express";
 import { loadConfig } from "./lib/config.js";
-import { loadDatabase } from "./lib/database.js";
 import Dependencies from "./lib/dependencies.js";
 import { registerController } from "./lib/rest/controller.js";
 import { fromExpressApp } from "./lib/rest/application.js";
 import IndexController from "./controllers/index.js";
+import { councilPool, councilUnavailableHandler, START_HINT } from "./council/db.js";
 import { audioHandler, loadSearch, searchHandler, siteHandler } from "./lib/site.js";
 
 async function main() {
@@ -12,8 +12,14 @@ async function main() {
   console.log(`Server is running in ${config.nodeEnv} mode on port ${config.port}`);
 
   const dependencies: Dependencies = {
-    db: await loadDatabase(config.databaseFilePath),
+    council: councilPool(),
   };
+  // Only a note: the site serves without the council database.
+  dependencies.council.query("SELECT 1").then(
+    () => console.log("Council database: connected"),
+    (error: Error) =>
+      console.warn(`Council database: not reachable (${error.message}); to start it, ${START_HINT}`)
+  );
   const app = fromExpressApp(express(), dependencies);
 
   app.use((req, res, next) => {
@@ -26,6 +32,7 @@ async function main() {
   app.use("/audio/word", audioHandler());
   app.get("/search/", searchHandler(await loadSearch()));
   app.use(siteHandler());
+  app.use(councilUnavailableHandler(config.nodeEnv));
 
   app.listen(config.port, config.host, () => {
     console.log(`Server is running on http://${config.host}:${config.port}`);

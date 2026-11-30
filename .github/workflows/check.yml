@@ -35,5 +35,17 @@ jobs:
           make format
           git diff --exit-code -- .
 
+      - name: Set up sqlc
+        uses: sqlc-dev/setup-sqlc@v5
+        with:
+          sqlc-version: "1.31.1"
+
+      - name: Check the generated council queries are current
+        run: |
+          if ! sqlc diff; then
+            echo "src/council/queries/ is stale: run 'make db/generate' and commit the result." >&2
+            exit 1
+          fi
+
       - name: Lint and check the data files
         run: make check

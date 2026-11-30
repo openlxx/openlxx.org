@@ -64,6 +64,17 @@ make gsb/swete/doctor   # ffmpeg, Tesseract and the grc model
 make gsb/swete/merge    # merge the pages (coordinator only; see gsb-transcribe)
 ```
 
+The council database (Postgres; details in
+[README.md](README.md#the-council-database)):
+
+```sh
+make db/up        # start the local database (compose.yaml)
+make db/migrate   # apply db/migrations/ (dbmate)
+make db/doctor    # npm run council:db -- doctor
+make db/reset     # drop and re-migrate the local database
+make db/generate  # sqlc: db/queries/ -> src/council/queries/ (committed)
+```
+
 The site locally:
 
 ```sh
