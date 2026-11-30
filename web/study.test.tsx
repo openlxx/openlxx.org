@@ -5,6 +5,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { readReading } from "./reading.js";
 import { App } from "./src/App.js";
 import type { StudyChapter, StudyVerse } from "./src/page.js";
+import { typeset } from "./src/Study.js";
 import { describeTag, readStudy } from "./study.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
@@ -48,12 +49,19 @@ describe("the study edition from the database", () => {
     expect(genesis1.next?.href).toBe("/study/genesis/2/");
   });
 
-  it("renders each word as a button, one Tab stop per verse", () => {
+  it("renders the words as text, with no buttons until the script can work them", () => {
     const html = renderToString(<App page={{ kind: "study", chapter: genesis1 }} />);
-    const verses = genesis1.items.filter((i) => i.kind === "verse").length;
-    expect(html.match(/<button type="button" class="w"[^>]*tabindex="0"/g)).toHaveLength(verses);
-    expect(html).toContain('aria-controls="genesis-1-1-details"');
-    expect(html).toContain('<span class="g">ἐποίησεν</span><span class="e" lang="en">made</span>');
+    expect(html).toContain(
+      '<span class="w"><span class="g">ἐποίησεν</span><span class="e" lang="en">made</span></span>'
+    );
+    expect(html).not.toMatch(/<button[^>]*class="(w|play)/);
+    expect(html).toContain("The word details and the audio need JavaScript.");
+  });
+
+  it("typesets the concordance's reasoning", () => {
+    expect(typeset('Also "make fruit" (Genesis 1:11-12).')).toBe(
+      "Also “make fruit” (Genesis 1:11–12)."
+    );
   });
 
   it("decodes Robinson codes", () => {

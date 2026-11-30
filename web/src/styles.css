@@ -78,6 +78,15 @@ a {
   border-radius: 2px;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .skip {
   position: absolute;
   left: var(--space-2);
@@ -607,6 +616,19 @@ tbody tr:last-child td {
 .keys p {
   color: var(--text-secondary);
 }
+.keys-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+.keys-switch input {
+  width: 1.5rem;
+  height: 1.5rem;
+  margin: 0;
+  accent-color: var(--accent);
+}
 kbd {
   display: inline-block;
   min-width: 1.75em;
@@ -830,6 +852,8 @@ kbd {
   color: var(--text);
   font: inherit;
   text-align: left;
+}
+button.w {
   cursor: pointer;
 }
 .w .g {
@@ -843,7 +867,7 @@ kbd {
   color: var(--text-secondary);
 }
 @media (hover: hover) {
-  .w:hover {
+  button.w:hover {
     border-color: var(--rule);
   }
 }
@@ -952,6 +976,14 @@ kbd {
     border-width: 1px 0 0;
     border-radius: 0.75rem 0.75rem 0 0;
     box-shadow: 0 -0.5rem 1.5rem rgb(0 0 0 / 0.25);
+  }
+  /* The sheet covers the lower 60%: the word it is about scrolls above it
+     (Study.tsx), and the last verse has room to. */
+  html:has(.details) {
+    scroll-padding-bottom: 60dvh;
+  }
+  main:has(.details) {
+    padding-bottom: 60dvh;
   }
 }
 .details p {

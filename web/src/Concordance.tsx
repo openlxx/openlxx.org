@@ -99,6 +99,10 @@ function Entry({ entry: e, heading }: { entry: LemmaEntry; heading: boolean }) {
             <PlayIcon /> Play <span lang="grc">{e.lemma}</span>{" "}
             <span className="ipa">/{e.ipa}/</span>
           </button>
+          <noscript>
+            <span lang="grc">{e.lemma}</span> <span className="ipa">/{e.ipa}/</span>. Playing it
+            needs JavaScript.
+          </noscript>
         </p>
       )}
       <H>Senses</H>
