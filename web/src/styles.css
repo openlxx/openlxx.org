@@ -1285,3 +1285,30 @@ mark {
     scroll-behavior: smooth;
   }
 }
+
+/* Poetry (Psalms): the Greek in Swete's printed lines, the second stich
+   indented and a long line's turn hanging under it; a psalm's title set
+   apart in italics, its English too where the whole verse is title. */
+.gr .ln {
+  display: block;
+  padding-inline-start: var(--space-3);
+  text-indent: calc(-1 * var(--space-3));
+}
+.gr .ln.s1 {
+  padding-inline-start: calc(2 * var(--space-3));
+}
+.gr .ln.t,
+.words .l-t .g,
+.verse.title .en {
+  font-style: italic;
+}
+.verse.title .en {
+  color: var(--text-secondary);
+}
+.words .lb {
+  flex-basis: 100%;
+  height: 0;
+}
+.words .ls.l-s1 {
+  margin-inline-start: var(--space-3);
+}

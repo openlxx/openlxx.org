@@ -106,6 +106,16 @@ CREATE TABLE words (
 --   siglum    LXX: an editorial siglum was removed here
 --   bracket   LXX: square brackets (letters lost in the manuscript) removed from this word
 
+-- The printed lines of a verse set as poetry (Psalms): one row for the verse's
+-- first word and one for each word that starts a printed line. Swete's
+-- turned-over line ends ({S2} in the page files) run on with the line before.
+CREATE TABLE verse_lines (
+  ref    TEXT NOT NULL REFERENCES verses(ref),
+  n      INTEGER NOT NULL,  -- words.n of the line's first word
+  kind   TEXT NOT NULL,     -- 'S' at the left edge, 'S1' indented, 'T' a line of the psalm's title
+  PRIMARY KEY (ref, n)
+) WITHOUT ROWID;
+
 -- Strong's Greek dictionary with Dodson's glosses.
 CREATE TABLE lexicon (
   strong            TEXT PRIMARY KEY,  -- 'G746'

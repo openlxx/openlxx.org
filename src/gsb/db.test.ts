@@ -295,6 +295,32 @@ describe("gsb-db on data/", () => {
     ]);
   });
 
+  // Ps 50: the title runs on into Swete's verse 2, then the verses are poetry lines.
+  it("has the printed lines of Psalm 50", async () => {
+    expect(
+      await q(
+        db,
+        "SELECT ref, line_first, line_last FROM verses WHERE ref IN ('ps.50.1', 'ps.50.2') ORDER BY id"
+      )
+    ).toEqual([
+      ["ps.50.1", "17", "17"],
+      ["ps.50.2", "17", "19"],
+    ]);
+    expect(
+      await q(
+        db,
+        "SELECT ref, n, kind FROM verse_lines WHERE ref IN ('ps.50.1', 'ps.50.2', 'ps.50.3') ORDER BY ref, n"
+      )
+    ).toEqual([
+      ["ps.50.1", "1", "T"],
+      ["ps.50.2", "1", "T"],
+      ["ps.50.2", "4", "T"],
+      ["ps.50.2", "11", "T"],
+      ["ps.50.3", "1", "S"],
+      ["ps.50.3", "10", "S1"],
+    ]);
+  });
+
   it("names the sense `empty`", async () => {
     // (a name like any other, not the empty string)
     expect(

@@ -313,59 +313,89 @@ type Loc = [string, number, number, number, number];
 
 const show = (x: Chapter | number | F): string => (x === false ? "#f" : String(x));
 
+/** A printed line's kind: `S` at the poetry's left edge, `S1` indented, `T` a psalm title line. */
+export type LineKind = "S" | "S1" | "T";
+
 /**
  * `verse-locations`: "chapter.verse" (common numbering) -> where it is
- * printed, from the page files of the leaves in RUN.
+ * printed, from the page files of the leaves in RUN; and with it each
+ * verse's printed lines: [n, kind] for its first word and every word that
+ * starts a `{S}`, `{S1}` or `{T}` line (a turned-over `{S2}` line runs on
+ * with the line before it; a word hyphenated across lines belongs to the
+ * first), with the verse's word count to check them against.
  */
 function verseLocations(book: string, pages: readonly BookPage[], run: readonly number[]) {
   type Ref = [c: Chapter, v: number, part: string];
   const hits: [Chapter, number | string, [string, number, number]][] = [];
+  type Lines = { c: Chapter; v: number | string; words: number; starts: [number, LineKind][] };
+  const lines = new Map<string, Lines>();
   let ch: Chapter | F = false;
   let sv: number | F = false;
   let ref: Ref | F = false;
+  let kind: LineKind | F = false;
+  let joined = false;
   for (const { leaf, page } of pages) {
     if (!run.includes(leaf)) continue;
     for (const [n, line] of pageLines(page)) {
+      const marked = /\{(S1|S2|S|T)\}/.exec(line)?.[1];
+      const starts = marked !== undefined && marked !== "S2";
+      if (starts) kind = marked as LineKind;
+      let fresh = starts;
       for (const it of lineItems(line)) {
         if (typeof it === "string") {
           if (ref !== false && Array.from(it).some(isCharAlphabetic)) {
             const [c, v, part] = ref;
-            hits.push([
-              c,
-              part === "" ? v : String(v) + part,
-              [`${show(ch)}:${show(sv)}`, leaf, n],
-            ]);
+            const label = part === "" ? v : String(v) + part;
+            hits.push([c, label, [`${show(ch)}:${show(sv)}`, leaf, n]]);
+            if (kind !== false) {
+              const key = `${c}.${label}`;
+              const verse = lines.get(key) ?? { c, v: label, words: 0, starts: [] };
+              lines.set(key, verse);
+              const tokens = it.replace(/[¶§]/g, "").split(/\s+/).filter(Boolean);
+              for (let i = 0; i < tokens.length; i++) {
+                if (joined) {
+                  joined = false;
+                  continue;
+                }
+                verse.words++;
+                if (verse.words === 1 || fresh) verse.starts.push([verse.words, kind]);
+                fresh = false;
+              }
+            }
           }
         } else if (it.k === "chapter") ch = it.n;
         else if (it.k === "verse") {
+          // A title line continuing the title under way (Ps 50: the title runs on into verse 2).
+          if (it.kind === "title" && ref !== false && ref[0] === ch) continue;
           sv = it.n;
           ref = ch !== false ? [ch, it.n, ""] : false;
         } else if (it.k === "common") ref = [it.c, it.v, it.part];
       }
+      joined = line.replace(/[¶§]/g, "").trimEnd().endsWith("-");
     }
   }
   // english-numbering (the payloads are not text, so no rows are joined)
   const ranges = versificationRanges(book);
-  const table = new Map<string, Loc>();
-  for (const [c0, v0, [swete, leaf, n]] of hits) {
-    let c = c0;
-    let v = v0;
-    const num = typeof v === "number" ? v : Number(/^[0-9]+/.exec(v)![0]);
+  const english = (c0: Chapter, v0: number | string): string => {
+    const num = typeof v0 === "number" ? v0 : Number(/^[0-9]+/.exec(v0)![0]);
     const range = ranges.find(
-      ([rc, from, to]) => rc === c && from !== null && to !== null && from <= num && num <= to
+      ([rc, from, to]) => rc === c0 && from !== null && to !== null && from <= num && num <= to
     );
-    if (range) {
-      const [, from, , ec, ev] = range as [number, number, number, number, number];
-      const shift = ev - from;
-      c = ec;
-      v =
-        typeof v === "number" ? v + shift : v.replace(/[0-9]+/g, (d) => String(Number(d) + shift));
-    }
-    const key = `${c}.${v}`;
+    if (!range) return `${c0}.${v0}`;
+    const [, from, , ec, ev] = range as [number, number, number, number, number];
+    const shift = ev - from;
+    const v =
+      typeof v0 === "number" ? v0 + shift : v0.replace(/[0-9]+/g, (d) => String(Number(d) + shift));
+    return `${ec}.${v}`;
+  };
+  const table = new Map<string, Loc>();
+  for (const [c, v, [swete, leaf, n]] of hits) {
+    const key = english(c, v);
     const old = table.get(key);
     table.set(key, old ? [old[0], old[1], old[2], leaf, n] : [swete, leaf, n, leaf, n]);
   }
-  return table;
+  const verseLines = new Map([...lines.values()].map((l) => [english(l.c, l.v), l]));
+  return { table, verseLines };
 }
 
 // ---- Translation files -------------------------------------------------------
@@ -697,7 +727,7 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
     for (const r of tsvRows(`${SWETE}/${bookFileStem(book)}.tsv`)) {
       if (r.length >= 3) printed.set(r[0] + "." + r[1], r[2]);
     }
-    const where = verseLocations(id, pages.get(id)!, runs.get(id)!);
+    const { table: where, verseLines } = verseLocations(id, pages.get(id)!, runs.get(id)!);
     const [tr, otherNotes] = bookTranslation(book, greek, glosses);
     const translated = new Map(tr.map((t) => [t.ref, t]));
     const start = verseId;
@@ -778,6 +808,21 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
       ["ref", "n", "book", "pre", "word", "post", "lemma", "strong", "morph", "flags"],
       wordRows
     );
+    // ponytail: Psalms only, the one book the site sets as poetry lines (#88);
+    // Proverbs, Job and the rest have the markers too, add them here to show theirs.
+    if (id === "ps") {
+      const lineRows = verses.flatMap(([ref, ws]) => {
+        const l = verseLines.get(ref.split(".").slice(1).join("."));
+        if (!l) return [];
+        if (l.words !== ws.length) {
+          throw new Error(
+            `${ref}: ${l.words} words on its printed lines but ${ws.length} in data/greek; check the page file's line markers and hyphens`
+          );
+        }
+        return l.starts.map(([n, kind]): Value[] => [ref, n, kind]);
+      });
+      yield* insert("verse_lines", ["ref", "n", "kind"], lineRows);
+    }
     for (const t of tr) {
       if (!greek.has(t.ref)) {
         throw new Error(
