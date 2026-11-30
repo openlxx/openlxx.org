@@ -9,7 +9,17 @@ import { dirname, join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { readReading } from "./reading.js";
 import { readStudy } from "./study.js";
-import { chapterHref, READ, studyHref, type Page } from "./src/page.js";
+import { assembleConcordance, concordancePages, lemmaLinks } from "./concordance.js";
+import {
+  chapterHref,
+  CONCORDANCE,
+  READ,
+  STUDY,
+  studyHref,
+  toStudy,
+  type Book,
+  type Page,
+} from "./src/page.js";
 import type { Stats } from "./src/stats.js";
 
 const root = join(import.meta.dirname, "..");
@@ -63,6 +73,12 @@ async function main() {
   const stats = readStats();
   const { books, chapters } = await readReading(db);
   const study = await readStudy(db, chapters);
+  const studyBooks = books.map((b): Book => ({
+    ...b,
+    href: toStudy(b.href),
+    chapters: b.chapters.map((c) => ({ ...c, href: toStudy(c.href) })),
+  }));
+  const entries = assembleConcordance(study);
   const pages: [string, Page][] = [
     ["index.html", { kind: "home", stats }],
     [join(READ, "index.html"), { kind: "books", books }],
@@ -77,6 +93,18 @@ async function main() {
       join(studyHref(chapter.book.slug, chapter.label), "index.html"),
       { kind: "study", chapter },
     ]),
+    [join(STUDY, "index.html"), { kind: "books", books: studyBooks, study: true }],
+    ...studyBooks
+      .filter((b) => b.chapters.length)
+      .map((book): [string, Page] => [
+        join(book.href, "index.html"),
+        { kind: "book", book, study: true },
+      ]),
+    [join(CONCORDANCE, "index.html"), { kind: "concordance", lemmas: lemmaLinks(entries) }],
+    ...[...concordancePages(entries)].map(([href, lemmas]): [string, Page] => [
+      join(decodeURIComponent(href), "index.html"),
+      { kind: "lemma", entries: lemmas },
+    ]),
   ];
   const { render, head } = (await import(
     pathToFileURL(join(root, "build", "web-ssr", "entry-server.js")).href
@@ -88,7 +116,9 @@ async function main() {
     mkdirSync(dirname(file), { recursive: true });
     // A study page's data is written beside it and fetched, not embedded a
     // second time: its words are already in the HTML.
-    let embed: Page | { fetch: string } = page;
+    // The concordance is static: its pages are big and nothing on them needs React.
+    let embed: Page | { fetch: string } | null =
+      page.kind === "concordance" || page.kind === "lemma" ? null : page;
     if (page.kind === "study") {
       const href = `${studyHref(page.chapter.book.slug, page.chapter.label)}chapter.json`;
       writeFileSync(join(out, href), JSON.stringify(page));

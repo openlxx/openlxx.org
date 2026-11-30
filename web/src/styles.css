@@ -878,6 +878,79 @@ tbody tr:last-child td {
   font-size: 0.9375rem;
 }
 
+/* ---- Concordance (/concordance/) ------------------------------------ */
+
+.concordance .meta {
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+.lemmas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  gap: 0 var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+.lemmas li {
+  padding-block: 0.25rem;
+  border-bottom: 1px solid var(--hairline);
+}
+.lemmas a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-size: 1.1875rem;
+}
+.senses {
+  padding-left: 1.25rem;
+}
+.senses li {
+  margin-bottom: var(--space-1);
+}
+.forms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem var(--space-2);
+  padding: 0;
+  list-style: none;
+  font-size: 1.1875rem;
+}
+.concordance details {
+  border-bottom: 1px solid var(--hairline);
+}
+.concordance summary {
+  display: list-item;
+  min-height: 2.75rem;
+  padding-block: 0.6rem;
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+  cursor: pointer;
+}
+/* Each verse a target of at least 24px, set apart by space, not commas. */
+.refs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.refs a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 1.75rem;
+}
+/* Shown by main.tsx once it can play. */
+.text-button[hidden] {
+  display: none;
+}
+.concordance .say .error {
+  margin: 0;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;

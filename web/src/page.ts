@@ -109,12 +109,36 @@ export interface StudyChapter extends Omit<Chapter, "items"> {
   parses: Record<string, string>;
 }
 
+/** One lemma in the concordance: its senses, the forms it takes and the verses it is in. */
+export interface LemmaEntry extends Lemma {
+  lemma: string;
+  /** How many words use each sense, by sense name. */
+  senseUses: Record<string, number>;
+  uses: number;
+  /** The printed forms, the most used first. */
+  forms: { form: string; uses: number }[];
+  /** The verses it is in, by book in printed order, each verse once. */
+  books: { english: string; verses: { href: string; label: string }[] }[];
+}
+
+/** A line of the concordance's index. */
+export interface LemmaLink {
+  lemma: string;
+  href: string;
+  uses: number;
+  gloss?: string;
+}
+
 export type Page =
   | { kind: "home"; stats: Stats }
-  | { kind: "books"; books: Book[] }
-  | { kind: "book"; book: Book }
+  /** The reading text's book index, or with study, the study edition's. */
+  | { kind: "books"; books: Book[]; study?: boolean }
+  | { kind: "book"; book: Book; study?: boolean }
   | { kind: "chapter"; chapter: Chapter }
-  | { kind: "study"; chapter: StudyChapter };
+  | { kind: "study"; chapter: StudyChapter }
+  | { kind: "concordance"; lemmas: LemmaLink[] }
+  /** One concordance page: lemmas that differ only in case share it (Λίβανος, λίβανος). */
+  | { kind: "lemma"; entries: LemmaEntry[] };
 
 /** The reading text's URL scheme: /read/, /read/<slug>/, /read/<slug>/<chapter>/. */
 export const READ = "/read/";
@@ -131,5 +155,13 @@ export const studyHref = (slug: string, label: string) => `${STUDY}${slug}/${lab
 export const toStudy = (readHref: string) => STUDY + readHref.slice(READ.length);
 /** Where the word and lemma audio (data/audio/word/) is served. */
 export const AUDIO = "/audio/word/";
-/** Every use of a lemma (the concordance, issue #26). */
-export const concordanceHref = (lemma: string) => `/concordance/${encodeURIComponent(lemma)}/`;
+/** The concordance: /concordance/ and a page per lemma. */
+export const CONCORDANCE = "/concordance/";
+/**
+ * Every use of a lemma: /concordance/μήν%20(ii)/. Lowercased, so lemmas that
+ * differ only in case share a page, as they must on a case-insensitive disk.
+ * Letters stay as they are (the browser sends them percent-encoded), which
+ * keeps the index's 10,000 links a third of the size; anything else is encoded.
+ */
+export const concordanceHref = (lemma: string) =>
+  `${CONCORDANCE}${lemma.toLowerCase().replace(/[^\p{L}\p{M}()]/gu, encodeURIComponent)}/`;
