@@ -8,7 +8,7 @@
     "node": ">=22.0.0"
   },
   "scripts": {
-    "build": "tsc && npm run build:web",
+    "build": "tsc --outDir \"${BUILD_DIR:-build}\" && npm run build:web",
     "dev": "tsx src/main.ts",
     "start": "node build/main.js",
     "gsb:audio": "tsx src/gsb/audio-cli.ts",
@@ -37,7 +37,7 @@
     "fix:prettier": "prettier --write .",
     "fix:md": "markdownlint-cli2 --fix \"**/*.md\" \"!node_modules/**\" \"!data/**\" \"!.claude/skills/**\"",
     "fix": "concurrently -m1 npm:fix:*",
-    "build:web": "vite build --config web/vite.config.ts && vite build --config web/vite.config.ts --ssr src/entry-server.tsx --outDir ../build/web-ssr && tsx web/prerender.ts",
+    "build:web": "vite build --config web/vite.config.ts && vite build --config web/vite.config.ts --ssr src/entry-server.tsx && tsx web/prerender.ts",
     "dev:web": "vite --config web/vite.config.ts"
   },
   "devDependencies": {

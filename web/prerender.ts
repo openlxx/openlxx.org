@@ -5,7 +5,7 @@
 // with its data embedded, so it is complete without JavaScript and React
 // hydrates it in the browser.
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { dirname, join, relative, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { readReading } from "./reading.js";
 import { readStudy } from "./study.js";
@@ -28,7 +28,9 @@ import type { Stats } from "./src/stats.js";
 
 const root = join(import.meta.dirname, "..");
 const data = join(root, "data");
-const out = join(root, "build", "web");
+// BUILD_DIR builds elsewhere: make deploy/build stages the whole build there.
+const build = resolve(root, process.env.BUILD_DIR ?? "build");
+const out = join(build, "web");
 
 function tsvRows(path: string): string[][] {
   return readFileSync(path, "utf8")
@@ -67,7 +69,7 @@ export function readStats(): Stats {
 }
 
 async function main() {
-  const db = join(root, "build", "gsb", "gsb.sqlite");
+  const db = join(build, "gsb", "gsb.sqlite");
   if (!existsSync(db)) {
     console.error(`${db} is missing: run \`make gsb/db\` first (or \`make build\`, which does).`);
     process.exit(1);
@@ -81,7 +83,7 @@ async function main() {
   }));
   const listen = await readListen(db, join(data, "audio", "word"));
   const download = await publishData(db, join(data, "schema.sql"), out);
-  const ssr = join(root, "build", "web-ssr");
+  const ssr = join(build, "web-ssr");
   const { pageHtml } = (await import(pathToFileURL(join(ssr, "entry-server.js")).href)) as {
     pageHtml: (template: string, page: Page, embed: Page | { fetch: string } | null) => string;
   };
@@ -146,7 +148,7 @@ async function main() {
   write(join(DATA, "index.html"), { kind: "data", data: download });
   for (const [href, lemmas] of concordancePages(entries))
     write(join(decodeURIComponent(href), "index.html"), { kind: "lemma", entries: lemmas });
-  console.log(`prerendered ${written} pages into build/web/`, stats);
+  console.log(`prerendered ${written} pages into ${relative(root, out)}/`, stats);
 }
 
 await main();
