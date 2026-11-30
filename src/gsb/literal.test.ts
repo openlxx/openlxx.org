@@ -21,9 +21,10 @@ import {
   renderVerse,
   segmentsToYaml,
   tagField,
+  verseWarnings,
 } from "./literal.js";
 import YAML from "yaml";
-import type { GlossEntry, WordOverride } from "./data-yaml.js";
+import { type GlossEntry, schemaLine, type WordOverride, yamlProblems } from "./data-yaml.js";
 
 /** Concordance entries written as in data/lexicon/glosses/ (YAML). */
 const glossesFrom = (text: string): GlossEntry[] => YAML.parse(text) as GlossEntry[];
@@ -550,5 +551,21 @@ describe("real verses (data/, no overrides or pins)", () => {
     const e = makeEnv(real.forms, real.nt, senses, real.phrases, new Map(), new Map());
     const [, words] = readGreekTable("data/greek/30-job.tsv").find(([r]) => r === "job.15.12")!;
     expect(english(e, "job.15.12", words)).toContain("your heart {ἐτόλμησεν}?");
+  });
+});
+
+describe("the checker's suggested fixes", () => {
+  it("are YAML entries that can be pasted into an overrides file", () => {
+    const [, words] = readGreekTable("data/greek/01-gen.tsv").find(([r]) => r === "gen.1.5")!;
+    const fixes = verseWarnings(real, "gen.1.5", words)
+      .map(([, , , detail]) => detail.split("override: ")[1])
+      .filter((f) => f !== undefined);
+    expect(fixes.length).toBeGreaterThan(0);
+    const path = "data/literal/overrides/01-gen.yaml";
+    for (const fix of fixes) {
+      expect(yamlProblems(path, schemaLine(path, "overrides") + "\n" + fix, "overrides")).toEqual(
+        []
+      );
+    }
   });
 });

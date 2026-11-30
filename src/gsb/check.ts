@@ -20,7 +20,6 @@ import { existsSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { type AvoidEntry, type GlossEntry, isVerse, type TranslationEntry } from "./data-yaml.js";
-import { writeString } from "./guile.js";
 import {
   bookField,
   bookFileStem,
@@ -33,6 +32,7 @@ import {
   glossFiles,
   greekTablePath,
   parseGlosses,
+  quote,
   readAvoid,
   readBooks,
   readGlossFile,
@@ -68,7 +68,7 @@ function usage(): string {
     "With no arguments, check every Greek Source Bible translation file in",
     "data/translation/:",
     "  - every Greek word of a translated verse is aligned to exactly one literal",
-    '    segment or listed in (untranslated (N "reason")); (cont N) continues',
+    '    segment or listed in untranslated: [{word: N, why: "reason"}]; {cont: N} continues',
     "    an earlier segment's word",
     "  - [supplied] words have no Greek; any other words do",
     '  - unbracketed "the"/"a"/"an" has a Greek article behind it',
@@ -137,7 +137,11 @@ function checkBook(
     if (typeof forms === "string") return [forms];
     if (path.endsWith("/book.yaml")) {
       return forms.flatMap((x) =>
-        isVerse(x) ? [`${path}: book files hold only notes, got verse ${x.verse}`] : []
+        isVerse(x)
+          ? [
+              `${path}: book files hold only notes (- note: "..."), got - verse: ${quote(String(x.verse))}`,
+            ]
+          : []
       );
     }
     if (chapter === false) {
@@ -235,7 +239,7 @@ function uses(
           const w = words.find((w) => w.n === u.n);
           if (!w) throw new Error(`no word ${u.n} in ${ref}`);
           out.push(
-            `${ref}#${u.n}\t${w.text}\t${u.sense === false ? "#f" : u.sense}${u.isDefault ? " (default)" : ""}\t${writeString(u.english)}\n`
+            `${ref}#${u.n}\t${w.text}\t${u.sense === false ? "#f" : u.sense}${u.isDefault ? " (default)" : ""}\t${quote(u.english)}\n`
           );
         }
       }

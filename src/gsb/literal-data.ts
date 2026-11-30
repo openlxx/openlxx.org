@@ -13,13 +13,7 @@
 
 import { existsSync, readdirSync } from "node:fs";
 import { dropThrowback, readLines, splitTab, spellingKey } from "./core.js";
-import {
-  hashTableOrder,
-  isCharUpperCase,
-  stringLess,
-  stringListHash,
-  writeString,
-} from "./guile.js";
+import { hashTableOrder, isCharUpperCase, stringLess, stringListHash } from "./guile.js";
 import {
   type GlossEntry,
   type GlossSense,
@@ -37,6 +31,7 @@ import {
   chapterFileNumber,
   dataFileStem,
   greekTablePath,
+  quote,
   readBooks,
   readGlosses,
   readGreekTable,
@@ -231,13 +226,13 @@ export function literalFormRows(): { rows: FormRow[]; problems: string[] } {
       const cols = splitTab(line);
       if (line.startsWith("#") || cols[0] === "form") continue;
       if (cols.length < 3) {
-        problems.push(`${path}: row ${writeString(line)} needs at least form, lemma, tag`);
+        problems.push(`${path}: row ${quote(line)} needs at least form, lemma, tag`);
         continue;
       }
       // (an extra tab would silently drop the note or shift it)
       if (cols.length > 5) {
         problems.push(
-          `${path}: row ${writeString(line)} has ${cols.length} columns; the columns are form, lemma, tag, sense, note (remove the extra tab)`
+          `${path}: row ${quote(line)} has ${cols.length} columns; the columns are form, lemma, tag, sense, note (remove the extra tab)`
         );
         continue;
       }
@@ -250,7 +245,7 @@ export function literalFormRows(): { rows: FormRow[]; problems: string[] } {
       const first = seenReadings.get(reading);
       if (first === path) {
         problems.push(
-          `${path}: row ${writeString(line)} repeats a reading of ${cols[0]} already listed in this file; delete one`
+          `${path}: row ${quote(line)} repeats a reading of ${cols[0]} already listed in this file; delete one`
         );
       }
       if (first !== undefined) continue;
@@ -357,7 +352,7 @@ export function loadLiteralEnv(ntTables?: TableVerse[][]): { env: Env; problems:
     if ("word" in o) {
       if (words.has(o.word)) {
         dups.push(
-          `${path}: two (word ${writeString(o.word)} ...) overrides; merge their items into one`
+          `${path}: two overrides of - word: ${quote(o.word)}; merge their fields into one`
         );
       }
       words.set(o.word, o);

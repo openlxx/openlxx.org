@@ -182,10 +182,10 @@ npm run gsb:literal -- generate gen 5 6  # writes data/literal/01-gen/005.yaml .
 npm run gsb:literal -- check gen 5 6     # errors fail; warnings are listed
 ```
 
-Fix every error. `check` still names a fix in the notation the data was
-first written in: `override (subject "he/she/it")` means a `word:` override
-with `subject: "he/she/it"`, `(english "his/its")` means
-`english: "his/its"`, and so on for `tag`, `sense`, `before` and `after`.
+Fix every error. `check` prints a suggested fix as the YAML to paste: after
+`override:` comes the entry for `data/literal/overrides/NN-<id>.yaml`, such
+as `- {word: "gen.1.5#17", subject: "he/she/it", why: "..."}`; keep the
+value that fits (`subject`, `tag`, `sense`, `english`) and write the `why`.
 
 For each `ambiguous-nt-reading` warning, look at the verse: if the borrowed
 reading is right, leave it (or add a form row to make the choice explicit);
