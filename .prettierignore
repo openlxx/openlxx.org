@@ -4,3 +4,5 @@ dist/
 *.lock
 # The translation and its data: transcriptions and generated files, kept as made
 data/
+# Vendored agent skills: kept byte-for-byte as upstream ships them
+.claude/skills/
