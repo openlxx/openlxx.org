@@ -1,4 +1,4 @@
-// The download (/data/gsb.sqlite.gz, /data/schema.sql) and what the data
+// The download (/data/gsb.sqlite.gz, /data/schema.sql, /data/gsb.txt) and what the data
 // page says about it: each file's size, and each table of the database with
 // its rows and what it holds (from the comments in data/schema.sql). Run at
 // build time by web/prerender.ts. The Guile `make gsb/db` in ursinia
@@ -16,7 +16,8 @@ import { pipeline } from "node:stream/promises";
 import { createGzip } from "node:zlib";
 import * as sqlite from "sqlite";
 import sqlite3 from "sqlite3";
-import { DATA, type DataInfo, type DataTable } from "./src/page.js";
+import { publishPlaintext } from "./plaintext.js";
+import { DATA, type DataFile, type DataInfo, type DataTable } from "./src/page.js";
 
 /**
  * Each table and view's description: the comment beside its CREATE line, or
@@ -45,7 +46,8 @@ export function schemaDocs(schema: string): Map<string, string> {
 export async function describeData(
   db: string,
   schema: string,
-  sizes: { gz: number; schema: number }
+  sizes: { gz: number; schema: number },
+  txt: DataFile
 ): Promise<DataInfo> {
   const docs = schemaDocs(schema);
   const conn = await sqlite.open({
@@ -73,6 +75,7 @@ export async function describeData(
     return {
       gz: { href: `${DATA}gsb.sqlite.gz`, bytes: sizes.gz },
       schema: { href: `${DATA}schema.sql`, bytes: sizes.schema },
+      txt,
       sqliteBytes: statSync(db).size,
       updated: updated?.value ?? "",
       tables,
@@ -90,8 +93,10 @@ export async function publishData(db: string, schemaPath: string, out: string): 
   await pipeline(createReadStream(db), createGzip({ level: 6 }), createWriteStream(gz));
   const schema = join(dir, "schema.sql");
   copyFileSync(schemaPath, schema);
-  return describeData(db, readFileSync(schemaPath, "utf8"), {
-    gz: statSync(gz).size,
-    schema: statSync(schema).size,
-  });
+  return describeData(
+    db,
+    readFileSync(schemaPath, "utf8"),
+    { gz: statSync(gz).size, schema: statSync(schema).size },
+    await publishPlaintext(db, out)
+  );
 }

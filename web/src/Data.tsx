@@ -105,6 +105,14 @@ export function DataPage({ data }: { data: DataInfo }) {
             {`(${size(data.schema.bytes)})`}: the schema, with every table and column explained.
           </li>
           <li>
+            <a href={data.txt.href} download>
+              <b>gsb.txt</b>
+            </a>{" "}
+            {`(${size(data.txt.bytes)})`}: the English alone as plain text, the literal layer, one
+            verse per line (<code>Genesis 1:1</code>, a tab, the verse). Verses not yet translated
+            are left out.
+          </li>
+          <li>
             <a href={raw}>The raw data on GitHub</a>: the text files the database is built from,
             where edits are made and reviewed. The same files always give the same database.
           </li>

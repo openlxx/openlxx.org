@@ -16,10 +16,15 @@ describe("the data page", () => {
   it("lists the files with their sizes and the tables from the schema", async () => {
     if (!existsSync(DB)) throw new Error(`${DB} is missing: run \`make gsb/db\` first.`);
     const bytes = statSync(SCHEMA).size;
-    const data = await describeData(DB, readFileSync(SCHEMA, "utf8"), {
-      gz: 41_234_567,
-      schema: bytes,
-    });
+    const data = await describeData(
+      DB,
+      readFileSync(SCHEMA, "utf8"),
+      {
+        gz: 41_234_567,
+        schema: bytes,
+      },
+      { href: "/data/gsb.txt", bytes: 9_876_543 }
+    );
     const words = data.tables.find((t) => t.name === "words")!;
     expect(words.rows).toBeGreaterThan(400_000);
     expect(words.about).toBe("One row per Greek word.");
@@ -28,6 +33,8 @@ describe("the data page", () => {
     expect(html).toContain('<a href="/data/gsb.sqlite.gz" download="">');
     expect(html).toContain("41.2 MB, unpacks to");
     expect(html).toContain(`(${size(bytes)})`);
+    expect(html).toContain('<a href="/data/gsb.txt" download="">');
+    expect(html).toContain("(9.9 MB)");
   }, 30_000);
 
   it("gives queries that run", async () => {
