@@ -835,6 +835,26 @@ function cmdFlag(book: string, leafS: string, lineS: string, wordArg: string, ba
   say(`logged row #${rows.length} in ${path}: L${line} ${word}  ${basis}`);
 }
 
+const isCurrent = (path: string, decisions: readonly (readonly string[])[]) =>
+  decisionsText(decisions) === (existsSync(path) ? readText(path) : "");
+
+/**
+ * Whether a done leaf's decision file is out of date with its page and OCR
+ * (done would refuse it now); false for a pilot leaf or when the OCR is
+ * not in the cache.
+ */
+function staleDone(info: Info, leaf: number, page: Page): boolean {
+  // Pilot leaves (another method) keep the pilot's OCR extraction on purpose.
+  if (pageHeader(page, "done")?.[1] !== METHOD || pageHeader(page, "box")?.length !== 4)
+    return false;
+  if (
+    !existsSync(scanFile(info, leaf, "ia.hocr")) ||
+    !existsSync(scanFile(info, leaf, "tess.hocr"))
+  )
+    return false;
+  return !isCurrent(decisionsPath(info, leaf), collation(info, leaf)[1]);
+}
+
 /** `leaf-problems`: everything that keeps one leaf from being done. */
 function leafProblems(info: Info, leaf: number): string[] {
   const page = loadPage(info, leaf);
@@ -844,17 +864,19 @@ function leafProblems(info: Info, leaf: number): string[] {
   const todo = decisions.filter(isTodo).length;
   return [
     ...own.map(([, n, sev, msg]) => `${sev} line ${n}: ${msg}`),
-    // A common verse this leaf shares with another page file.
+    // Failures the rest of the book shows: this leaf's order after a done
+    // leaf before it, and a verse this leaf shares with another page file.
     ...bookProblems(presentPages(info), info.first, info.last, info.step).flatMap(
       ([l, n, sev, msg]) =>
         sev === "fail" &&
-        msg.includes("already at leaf") &&
-        (l === leaf) !== msg.includes(`already at leaf ${leaf} line`)
+        (msg.includes("already at leaf")
+          ? (l === leaf) !== msg.includes(`already at leaf ${leaf} line`)
+          : l === leaf && !own.some((o) => o[1] === n && o[3] === msg))
           ? [`fail: leaf ${l} line ${n}: ${msg}`]
           : []
     ),
     // The same reconciliation collate writes: done never disagrees with it.
-    ...(decisionsText(decisions) === (existsSync(p) ? readText(p) : "")
+    ...(isCurrent(p, decisions)
       ? []
       : [
           `fail: ${p} is out of date with the page and OCR: run ${SWETE} collate ${info.book} ${leaf}`,
@@ -917,8 +939,10 @@ function cmdStatus(book: string, range: string[]): void {
     const page = assv(pages, leaf);
     const mine = problems.filter((p) => p[0] === leaf);
     const todo = tsvRows(decisionsPath(info, leaf)).filter(isTodo).length;
+    const stale = page !== null && staleDone(info, leaf, page);
     const fail =
       mine.some((p) => p[2] === "fail") ||
+      stale ||
       (page !== null && pageHeader(page, "done") !== null && todo > 0);
     const state =
       page === null
@@ -935,6 +959,10 @@ function cmdStatus(book: string, range: string[]): void {
     say(
       `${leafName(info, leaf)}  p.${padRight(printed, 4)} ${padRight(state, 7)}${todo > 0 ? `  ${todo} TODO decisions` : ""}`
     );
+    if (stale)
+      say(
+        `    fail: ${decisionsPath(info, leaf)} is out of date with the page and OCR: run ${SWETE} collate ${book} ${leaf}, settle any open rows, then ${SWETE} done ${book} ${leaf}`
+      );
     for (const [, n, sev, msg] of mine) say(`    ${sev} line ${n}: ${msg}`);
   }
   say(["done", "wip", "FAIL", "missing"].map((s) => `${counts.get(s) ?? 0} ${s}`).join(", "));

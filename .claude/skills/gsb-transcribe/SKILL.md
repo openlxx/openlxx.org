@@ -189,7 +189,9 @@ npm run gsb:swete -- flag gen 39 22 'Ἀσσυρίων,' \
 
 WORD must be on that line as in the page file (punctuation included; `¶` `§`
 and `{...}` markers may be given or left out); `flag` refuses otherwise and
-prints the line's words.
+prints the line's words. To correct a flag row's note later, settle that row
+again with `decide BOOK LEAF N@REV 'new note' WORD` (N its row number in the
+decisions file); do not hand-edit the decisions file.
 
 Never invent text for a hole in the scan; if words are unreadable, stop and
 report the leaf to the coordinator instead of finishing it.
@@ -455,14 +457,17 @@ make gsb/swete/merge                 # tables, decisions.tsv, provenance.tsv
 `status` says per leaf `done`, `wip` (file exists, not stamped), `missing` or
 `FAIL` with the reasons (Swete's own verse out of sequence across leaves, a
 common verse given twice, unbalanced brackets, non-Greek or non-NFC text,
-unknown markers, TODO rows on a done leaf). A leaf that is not done ends the
-order and duplicate checks: the next leaf starts fresh (no chapter carried
-over) and gets a warning that its checks against earlier leaves were skipped
-because that leaf is unfinished; they run once it is done.
+unknown markers, TODO rows on a done leaf, a done leaf whose decision file is
+out of date with its page and OCR). A leaf that is not done ends the order
+checks: the next leaf starts fresh (no chapter carried over) and gets a
+warning that its checks against earlier leaves were skipped because that leaf
+is unfinished; they run once it is done. The duplicate checks (a verse given
+twice) span the whole book, across missing and unfinished leaves.
 Warnings (a common reference that jumps; a Swete verse with no `{=c:v}` that
 lands in another chapter than the common verse before it) do not fail a leaf.
 `done` also refuses a leaf that gives a common verse another page file
-already gives, and names that leaf.
+already gives, and names that leaf, and a leaf whose verse order does not
+follow from the done leaf before it.
 `merge` builds each book's verse table from the done leaves from the book's
 first leaf up to the first gap, so a verse or word that crosses into a leaf
 another agent did comes out whole once both are done.
