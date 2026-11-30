@@ -56,7 +56,11 @@ export function Home({ stats }: { stats: Stats }) {
             <li key={i}>
               <span className="gr">{greek}</span>
               <span className="en" lang="en">
-                {english || <span aria-label="not rendered on its own">·</span>}
+                {english || (
+                  <span role="img" aria-label="not rendered on its own">
+                    ·
+                  </span>
+                )}
               </span>
             </li>
           ))}
