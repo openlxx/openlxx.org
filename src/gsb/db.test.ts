@@ -55,8 +55,8 @@ describe("sql and json", () => {
       "'God''s'",
       "'in'",
     ]);
-    // (eq? x 'empty) comes first in the Guile's sql
-    expect(sql(new Sym("empty"))).toBe("''");
+    // a symbol is its name, `empty` too (the Guile wrote '' for it)
+    expect(sql(new Sym("empty"))).toBe("'empty'");
     expect(json(['a"b', "c\\d", "e\nf", 1, true])).toBe('["a\\"b","c\\\\d","e\\u000af",1,true]');
   });
 
@@ -279,14 +279,14 @@ describe("gsb-db on data/", () => {
     ]);
   });
 
-  it("keeps the Guile's quirks", async () => {
-    // the sense `empty` (κενός) is written '', as the Guile's sql writes it
+  it("names the sense `empty`", async () => {
+    // (the Guile wrote the sense `empty` of κενός as '')
     expect(
       await q(
         db,
         "SELECT DISTINCT quote(sense) FROM translation_words WHERE lemma = 'κενός' AND layer = 'literal'"
       )
-    ).toEqual([["''"]]);
+    ).toEqual([["'empty'"]]);
   });
 
   it("names the data files as they lie here", async () => {
