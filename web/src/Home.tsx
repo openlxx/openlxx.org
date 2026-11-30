@@ -5,7 +5,7 @@ import { LINKS } from "./Layout";
 const n = (x: number) => x.toLocaleString("en-US");
 
 // Genesis 1:1, each Greek word over its hyper-literal English
-// (data/literal/01-gen/001.scm). An empty gloss is a word the English does
+// (data/literal/01-gen/001.yaml). An empty gloss is a word the English does
 // not render on its own (the article with θεός).
 const GENESIS_1_1: [string, string][] = [
   ["Ἐν", "In"],

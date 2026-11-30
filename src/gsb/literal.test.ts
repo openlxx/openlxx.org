@@ -210,7 +210,7 @@ describe("rendering rules on a hand-made lexicon", () => {
 describe("lettered chapters (Esther's additions)", () => {
   it("reads chapters, file names and their order", () => {
     expect(["12", "A", "0", "a", "AB"].map(chapterArg)).toEqual([12, "A", false, false, false]);
-    expect(["001.scm", "A.scm", "book.scm"].map(literalChapterKey)).toEqual([1, "A", false]);
+    expect(["001.yaml", "A.yaml", "book.yaml"].map(literalChapterKey)).toEqual([1, "A", false]);
     expect(
       ["B", 3, "A", 1].sort((a, b) => (chapterLess(a, b) ? -1 : chapterLess(b, a) ? 1 : 0))
     ).toEqual([1, 3, "A", "B"]);

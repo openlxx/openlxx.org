@@ -188,7 +188,7 @@ function readConcordance(): [Datum[], string[]] {
 function usesChapters(book: BookRow): ChapterFile[] {
   const dir = "data/literal/" + bookFileStem(book);
   const generated: ChapterFile[] = existsSync(dir)
-    ? sortStrings(readdirSync(dir).filter((f) => f.endsWith(".scm"))).flatMap(
+    ? sortStrings(readdirSync(dir).filter((f) => f.endsWith(".yaml"))).flatMap(
         (name): ChapterFile[] => {
           const c = chapterFileNumber(name);
           if (c === false) return [];

@@ -331,11 +331,17 @@ export function translationDir(book: BookRow): string {
   return "data/translation/" + bookFileStem(book);
 }
 
-/** `chapter-file-number`: the chapter number of a chapter file name like 001.scm, or false. */
+/** A data file's name less its extension (.yaml, or .scm while any remain), or false. */
+export function dataFileStem(name: string): string | F {
+  const m = /\.(yaml|scm)$/.exec(name);
+  return m ? name.slice(0, m.index) : false;
+}
+
+/** `chapter-file-number`: the chapter number of a chapter file name like 001.yaml, or false. */
 export function chapterFileNumber(name: string): number | F {
-  const cs = Array.from(name);
-  if (cs.length !== 7 || !name.endsWith(".scm")) return false;
-  const digits = cs.slice(0, 3);
+  const stem = dataFileStem(name);
+  const digits = stem === false ? [] : Array.from(stem);
+  if (digits.length !== 3) return false;
   // char-numeric? is any decimal digit; string->number reads only ASCII ones
   if (!digits.every((c) => /^\p{Nd}$/u.test(c))) return false;
   return digits.every((c) => c >= "0" && c <= "9") ? Number(digits.join("")) : false;

@@ -1,6 +1,6 @@
 // The scripted literal layer regenerated from data/ and compared byte for
-// byte with the committed chapters in data/literal/, which ursinia's Guile
-// generator wrote: every chapter already generated is rendered again (the
+// byte with the committed YAML chapters in data/literal/ (first written by
+// ursinia's Guile generator, as s-expressions, and converted): every chapter already generated is rendered again (the
 // verses, pins, the verse before as context), written into a temporary
 // directory, and the files compared. Runs in about 20 seconds; set
 // GSB_LITERAL_BOOKS=gen,exod to run a few books only.
@@ -33,7 +33,7 @@ describe("data/literal regenerated", () => {
       const differ: string[] = [];
       for (const c of chapters) {
         const committed = literalChapterPath(book, c);
-        const path = join(out, bookFileStem(book) + "-" + String(c) + ".scm");
+        const path = join(out, bookFileStem(book) + "-" + String(c) + ".yaml");
         writeFileSync(path, generatedChapter(env, book, c, verses));
         if (!readFileSync(path).equals(readFileSync(committed))) differ.push(committed);
       }
