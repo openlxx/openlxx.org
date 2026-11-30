@@ -2174,9 +2174,9 @@ function spanToSegments(env: Env, span0: Unit[], spanCap: boolean): Seg[] {
       // with a pronoun subject after the auxiliary: "Of whom are you daughter?"
       const verb = u(x, "verb") as Unit;
       const ve = unitEnglish(env, verb);
-      // (a verb with no sense has a string for its English, which Guile's
-      // cdr rejects: job.15.12 crashes the Guile, so it throws here too)
-      if (!Array.isArray(ve)) throw new TypeError(`cdr: not a pair: ${JSON.stringify(ve)}`);
+      // (a verb with no sense has a string, "{ἐτόλμησεν}", and no auxiliary:
+      // the verb shows as unknown and `check` reports the missing sense)
+      if (!Array.isArray(ve)) return [];
       const aux = splitFirst(ve[1])[0];
       const s = u(verb, "subj");
       e = typeof s === "string" && s !== "" ? aux + " " + s : aux;
