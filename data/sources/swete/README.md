@@ -426,6 +426,23 @@ leaf numbers here; the images and OCR layers stay out of the repo
   8:13, 16:8); the siglum letter beside them is not text. There are no
   parenthesized numbers and no gaps: 332 rows, 1:1-8 to 18:14. The
   subscription is in the apparatus only.
+- **Wisdom of Solomon** (leaves v2 624-663, pp. 604-643) is set wholly as
+  verse lines with the Psalms depth markers (`{S}`, `{S1}`, `{S2}`; no `{T}`,
+  no `{P}`), like Job. Each chapter is `{Cn}{S}{1}`; the book opens in
+  unaccented capitals (`ΑΓΑΠΗΣΑΤΕ`). Numbered verses set half a step in are
+  `{S1}`; unnumbered lines that open a new couplet at the left edge are `{S}`.
+  Witness marks `¶`/`§` printed in the text are kept (8:5, 12:10, 14:19,
+  17:18, 18:24). Swete prints parenthesized numbers in stretches (2:25 in the
+  text; 5:14-6:12 one ahead, with no (23) in ch. 6; 7:22 in the text; 9:19 in
+  the text; 11:6-26 one ahead; 17:11-21 one behind; 19:13-21). They are the
+  **Vulgate's** numbers, not the English ones: Swete's own numbers already
+  match the English division (chapters of 16, 24, 19, 20, 23, 25, 30, 21, 18,
+  21, 26, 27, 19, 31, 19, 29, 21, 25 and 22 verses; 436 rows, 1:1 to 19:22).
+  So, as with the Hebrew numbers in Psalms, they are kept as `#` comments
+  only, not `{=c:v}` (a coordinator's call under rule 7, whose aim is
+  anchors that match the English Bibles; for the owner in #68). No
+  subscription in the text; it is in the apparatus. Every page carries heavy
+  handwritten ink and pencil notes, which are not text.
 - **Editorial marks** in the text, such as Swete's asterisk at Gen 37:1 tied to
   a note, are apparatus and are left out.
 - **Daniel** is printed twice: the Old Greek (Chigi MS 87, `ΔΑΝΙΗΛ ΚΑΤΑ ΤΟΥΣ Ο'`)
