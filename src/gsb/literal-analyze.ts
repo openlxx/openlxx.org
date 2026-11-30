@@ -82,7 +82,7 @@ import {
   unitSense,
 } from "./literal-units.js";
 import { isCharAlphabetic, isCharLowerCase } from "./guile.js";
-import { type Datum, Sym as SymLike } from "./sexp.js";
+import { type Datum, Sym as SymLike } from "./datum.js";
 import type { WordRow } from "./translation.js";
 
 const KAI = ["και", "καὶ", "καί"];

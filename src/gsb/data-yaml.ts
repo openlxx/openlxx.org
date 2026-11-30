@@ -4,8 +4,8 @@
 //
 //   - `readYamlForms` parses a file with the YAML 1.2 core schema (so `no`,
 //     `on` and `0123` stay strings), validates it with ajv, and gives its
-//     entries as the forms the rest of the tooling works on (./sexp.js's
-//     Datum: lists headed by a symbol, as the data was first written).
+//     entries as the forms the rest of the tooling works on (./datum.js:
+//     lists headed by a symbol, as the data was first written).
 //   - `toYaml` is the reverse mapping, and `yamlText` writes the YAML the
 //     way the files are kept: names plain, English and Greek in double
 //     quotes, one segment per line, a `# yaml-language-server` first line.
@@ -19,7 +19,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Ajv2020, type ValidateFunction } from "ajv/dist/2020.js";
 import YAML, { isMap, isPair, isScalar, isSeq, type YAMLSeq } from "yaml";
-import { type Datum, Sym } from "./sexp.js";
+import { type Datum, Sym } from "./datum.js";
 
 /** The kinds of data file, each with its schema data/schema/<kind>.schema.json. */
 export const KINDS = [

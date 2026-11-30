@@ -14,7 +14,7 @@ import sqlite3 from "sqlite3";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { dbCli } from "./db-cli.js";
 import { buildDatabase, json, markdownSection, sql, sqliteProblem, EMPTY } from "./db.js";
-import { Sym } from "./sexp.js";
+import { Sym } from "./datum.js";
 
 const repo = process.cwd();
 const schema = readFileSync(join(repo, "data/schema.sql"), "utf8");

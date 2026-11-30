@@ -85,7 +85,7 @@ ursinia-vff`). Use `bd` for all task tracking, as the root `AGENTS.md` says.
      both layers for now: the owner dislikes its flat-earth associations
      but rejected "vault" and has not chosen a replacement; do not
      replace it without asking. The words to avoid
-     are listed in `gsb/lexicon/readable-avoid.scm` and enforced by
+     are listed in `gsb/lexicon/readable-avoid.yaml` and enforced by
      `make gsb/lint`; add to that list whenever the owner rejects a word.
    - **Both layers keep the source's ambiguity** (owner, 2026-11-26). Where
      the Greek leaves a referent open, the English leaves it open: never
@@ -177,7 +177,8 @@ ursinia-vff`). Use `bd` for all task tracking, as the root `AGENTS.md` says.
   only in prose will be broken by a later session.
 - **Record decisions where they are used.**
   - A word choice goes in `gsb/lexicon/glosses/` with its `why`.
-  - A verse or chapter choice goes in a `(note ...)` in the translation file;
+  - A verse or chapter choice goes in a note in the translation file (`notes:`
+    on the verse, or `- note:` at the top of the chapter);
     it renders in the collapsible notes on the page.
   - A project-level decision by the owner goes in this file under the rules
     above, and in `bd remember`.
@@ -208,7 +209,8 @@ ursinia-vff`). Use `bd` for all task tracking, as the root `AGENTS.md` says.
 | `gsb/greek/NN-<id>.tsv` | Generated, committed: one row per Greek word (`ref n pre word post lemma strong morph flags`); a word is addressed as `<ref>#<n>` |
 | `gsb/lexicon/strongs.tsv` | Generated: Strong's number, lemma, gloss, definition |
 | `gsb/lexicon/glosses/` | Our concordance: lemma, senses, gloss, reasoning |
-| `gsb/translation/NN-<id>/CCC.scm` | The translation, one file per chapter; format in `gsb/translation/README.md` |
+| `gsb/translation/NN-<id>/CCC.yaml` | The translation, one file per chapter; format in `gsb/translation/README.md` |
+| `data/schema/*.schema.json` | The JSON Schema of each kind of YAML data file (concordance, avoid list, overrides, phrases, generated chapters, translation); every data file's first line names its schema, and `make check/data` validates them all; see "Data files" in `data/README.md` |
 | `gsb/reports/` | Generated: NT variants, LXX lemma coverage, unresolved forms |
 | `scripts/gsb-*.{sh,scm}`, `scripts/lib/gsb*.scm` | All tooling |
 | `assets/bible/gsb/` | Page CSS and JS |

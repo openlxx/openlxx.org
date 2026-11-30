@@ -41,7 +41,7 @@ import {
   loadLiteralEnv,
   type Reading,
 } from "./literal.js";
-import { type Datum, display, equal, Sym } from "./sexp.js";
+import { type Datum, display, equal, Sym } from "./datum.js";
 import { type Page, pageHeader, pageLines, parsePage, lineItems } from "./swete.js";
 import {
   bookField,

@@ -219,7 +219,7 @@ upgrade/ts: ## Upgrade TypeScript dependencies
 ##@ Code Quality
 
 .PHONY: check
-check: check/ts ## Check code quality
+check: check/ts check/data ## Check code quality and the data files
 
 .PHONY: check/ts
 check/ts: ## Check TypeScript code quality (lint + types)
@@ -227,6 +227,13 @@ check/ts: ## Check TypeScript code quality (lint + types)
 		$(JS_EXEC) $(JS_INSTALL); \
 	fi
 	$(JS_EXEC) run lint
+
+.PHONY: check/data
+check/data: ## Check every YAML data file under data/ against its JSON Schema (data/schema/)
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:validate
 
 .PHONY: lint
 lint: lint/ts ## Lint codebase

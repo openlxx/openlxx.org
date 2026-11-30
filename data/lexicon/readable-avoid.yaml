@@ -8,7 +8,9 @@
 # literal layer may keep the stricter concordance gloss. Add an entry
 # whenever the owner rejects a word for the readable layer.
 #
-#   (avoid "<word or phrase>" (use "<replacement>") (why "<reason>"))
+#   - avoid: "<word or phrase>"
+#     use: "<replacement>"
+#     why: "<reason>"
 
 - avoid: "borne"
   use: "moving"

@@ -20,6 +20,7 @@
     "gsb:literal:check": "tsx src/gsb/literal-cli.ts check",
     "gsb:lint": "tsx src/gsb/check.ts",
     "gsb:uses": "tsx src/gsb/check.ts --uses",
+    "gsb:validate": "tsx src/gsb/validate-cli.ts",
     "gsb:swete": "tsx src/gsb/swete-cli.ts",
     "gsb:swete:fetch": "tsx src/gsb/swete-fetch.ts",
     "gsb:swete:verses": "tsx src/gsb/swete-verses.ts",

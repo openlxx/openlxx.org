@@ -23,7 +23,12 @@ import {
   segmentsToSexp,
   tagField,
 } from "./literal.js";
-import { type Datum, readAll, write } from "./sexp.js";
+import YAML from "yaml";
+import { fromYaml } from "./data-yaml.js";
+import { type Datum, Sym, write } from "./datum.js";
+
+/** Concordance entries written as in data/lexicon/glosses/ (YAML). */
+const glossesFrom = (text: string): Datum[] => fromYaml("glosses", YAML.parse(text));
 import { readGreekTable, type TableVerse, type WordRow } from "./translation.js";
 
 const row = (n: number, word: string, post: string, lemma: string): WordRow => ({
@@ -76,24 +81,32 @@ describe("English morphology", () => {
 
 // A tiny lexicon and two verses (Genesis 1:3 and 2:7-like).
 const senses = glossSenses(
-  readAll(`
-  (lemma "καί" (sense and (gloss "and") (why "w")))
-  (lemma "λέγω" (sense say (gloss "say" "said") (why "w")))
-  (lemma "ὁ" (sense the (gloss "the") (why "w")) (sense unrendered (gloss "") (why "w"))
-    (sense attributive (gloss "") (why "w")) (sense infinitive (gloss "") (why "w")) (sense absorbed (gloss "") (why "w")))
-  (lemma "θεός" (sense god (gloss "God") (why "w")))
-  (lemma "γίνομαι" (sense come-to-be (subject "it") (gloss "come to be" "came to be") (why "w")))
-  (lemma "φῶς" (sense light (gloss "light") (why "w")))
-  (lemma "ἐμφυσάω" (sense breathe (gloss "breathe" "breathed") (why "w")))
-  (lemma "εἰς" (sense into (gloss "into") (why "w")))
-  (lemma "πρόσωπον" (sense face (gloss "face") (why "w")))
-  (lemma "αὐτός" (sense pronoun (gloss "he" "him" "his" "it" "its") (why "w")))
-  (lemma "ἄνθρωπος" (sense human (person) (gloss "human") (why "w")))
-  (lemma "μετά" (sense with (gloss "with") (why "w")) (sense after (object-case "A") (gloss "after") (why "w")))
-  (lemma "γεννάω" (sense beget (gloss "beget" "begetting") (why "w")))
-  (lemma "Σήθ" (sense name (gloss "Seth") (why "w")))
-  (lemma "ἡμέρα" (sense day (gloss "day") (why "w")))
-  (lemma "ἁγιάζω" (sense sanctify (gloss "sanctify") (why "w")))`)
+  glossesFrom(`
+- {lemma: "καί", senses: [{sense: and, gloss: ["and"], why: "w"}]}
+- {lemma: "λέγω", senses: [{sense: say, gloss: ["say", "said"], why: "w"}]}
+- lemma: "ὁ"
+  senses:
+    - {sense: the, gloss: ["the"], why: "w"}
+    - {sense: unrendered, gloss: [""], why: "w"}
+    - {sense: attributive, gloss: [""], why: "w"}
+    - {sense: infinitive, gloss: [""], why: "w"}
+    - {sense: absorbed, gloss: [""], why: "w"}
+- {lemma: "θεός", senses: [{sense: god, gloss: ["God"], why: "w"}]}
+- {lemma: "γίνομαι", senses: [{sense: come-to-be, subject: "it", gloss: ["come to be", "came to be"], why: "w"}]}
+- {lemma: "φῶς", senses: [{sense: light, gloss: ["light"], why: "w"}]}
+- {lemma: "ἐμφυσάω", senses: [{sense: breathe, gloss: ["breathe", "breathed"], why: "w"}]}
+- {lemma: "εἰς", senses: [{sense: into, gloss: ["into"], why: "w"}]}
+- {lemma: "πρόσωπον", senses: [{sense: face, gloss: ["face"], why: "w"}]}
+- {lemma: "αὐτός", senses: [{sense: pronoun, gloss: ["he", "him", "his", "it", "its"], why: "w"}]}
+- {lemma: "ἄνθρωπος", senses: [{sense: human, person: true, gloss: ["human"], why: "w"}]}
+- lemma: "μετά"
+  senses:
+    - {sense: with, gloss: ["with"], why: "w"}
+    - {sense: after, object-case: "A", gloss: ["after"], why: "w"}
+- {lemma: "γεννάω", senses: [{sense: beget, gloss: ["beget", "begetting"], why: "w"}]}
+- {lemma: "Σήθ", senses: [{sense: name, gloss: ["Seth"], why: "w"}]}
+- {lemma: "ἡμέρα", senses: [{sense: day, gloss: ["day"], why: "w"}]}
+- {lemma: "ἁγιάζω", senses: [{sense: sanctify, gloss: ["sanctify"], why: "w"}]}`)
 );
 const forms = indexFormsRows(
   (
@@ -183,20 +196,19 @@ describe("rendering rules on a hand-made lexicon", () => {
   });
   it("keeps every Greek word in the segments, in translation-file form", () => {
     const [segs] = renderVerse(env, "gen.1.3", rows("Γενηθήτω//γίνομαι φῶς/./φῶς"), true);
-    expect(segmentsToSexp(env, segs, new Map()).map(write)).toEqual(
-      readAll(
-        '("Let" (1 come-to-be "γίνομαι")) ("light" (2 light "φῶς")) ("come to be." (cont 1))'
-      ).map(write)
-    );
+    expect(segmentsToSexp(env, segs, new Map()).map(write)).toEqual([
+      '("Let" (1 come-to-be "γίνομαι"))',
+      '("light" (2 light "φῶς"))',
+      '("come to be." (cont 1))',
+    ]);
   });
-  // (verb "come back" "came back" ...) and (verb "come back" "came" ...) give the particle once.
-  for (const v of [
-    '(verb "come back" "came back" "come back")',
-    '(verb "come back" "came" "come")',
-  ]) {
+  // verb: ["come back", "came back", ...] and ["come back", "came", ...] give the particle once.
+  for (const v of ['["come back", "came back", "come back"]', '["come back", "came", "come"]']) {
     it(`gives the particle once with ${v}`, () => {
       const s = glossSenses(
-        readAll(`(lemma "ἀναστρέφω" (sense return ${v} (gloss "come back" "came back") (why "w")))`)
+        glossesFrom(
+          `- {lemma: "ἀναστρέφω", senses: [{sense: return, verb: ${v}, gloss: ["come back", "came back"], why: "w"}]}`
+        )
       );
       const f = indexFormsRows([["ἀνέστρεψεν", "ἀναστρέφω", "V-AAI-3S"]]);
       const e = makeEnv(f, new Map(), s, [], new Map(), new Map());
@@ -527,7 +539,7 @@ describe("real verses (data/, no overrides or pins)", () => {
   it("renders κύριος as a human lord with sense master", () => {
     const o = new Map<string, Datum[]>();
     for (const at of ["gen.39.3#4", "gen.32.4#8", "gen.24.50#8"])
-      o.set(at, readAll("(sense master)"));
+      o.set(at, [[new Sym("sense"), new Sym("master")]]);
     const masterEnv = makeEnv(real.forms, real.nt, real.senses, real.phrases, o, new Map());
     expect(gen(masterEnv, "gen.39.3")).toContain("lord knew that [the] Lord with him");
     expect(gen(masterEnv, "gen.32.4")).toContain("to my lord Esau");

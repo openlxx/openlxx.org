@@ -19,7 +19,7 @@
 import { existsSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { type Datum, display, equal, Sym, write } from "./sexp.js";
+import { type Datum, display, equal, Sym, write } from "./datum.js";
 import {
   type Avoid,
   bookField,
@@ -94,10 +94,8 @@ function safeReadForms(path: string): Datum[] | string {
   try {
     return readForms(path);
   } catch (e) {
-    // a YAML file's error names each problem with the file and the place
-    if (path.endsWith(".yaml")) return (e as Error).message;
-    // (Guile names the error's key, which for a file `read` rejects is read-error)
-    return `${path}: cannot be read as Scheme data (read-error); check for an unbalanced parenthesis or an unescaped " inside a string`;
+    // the error names each problem with the file and the place
+    return (e as Error).message;
   }
 }
 

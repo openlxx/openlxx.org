@@ -26,6 +26,45 @@ make test        # includes scripts/lib/test/gsb/test.scm
 Code: `scripts/gsb-fetch.sh`, `scripts/gsb-build.sh` -> `scripts/gsb-build.scm`,
 shared helpers in `scripts/lib/gsb.scm`.
 
+## Data files
+
+The translation's hand-edited and generated data files are YAML, each checked
+against the JSON Schema (draft 2020-12) for its kind in `schema/`:
+
+| files | schema | format |
+| ----- | ------ | ------ |
+| `lexicon/glosses/NN-<letter>.yaml` | [`glosses.schema.json`](schema/glosses.schema.json) | `translation/README.md` (generator fields: `literal/README.md`) |
+| `lexicon/readable-avoid.yaml` | [`readable-avoid.schema.json`](schema/readable-avoid.schema.json) | `translation/README.md` |
+| `literal/overrides/NN-<id>.yaml` | [`overrides.schema.json`](schema/overrides.schema.json) | `literal/README.md` |
+| `literal/phrases.yaml` | [`phrases.schema.json`](schema/phrases.schema.json) | `literal/README.md` |
+| `literal/NN-<id>/CCC.yaml` (generated: never edit) | [`literal-chapter.schema.json`](schema/literal-chapter.schema.json) | `literal/README.md` |
+| `translation/NN-<id>/CCC.yaml`, `book.yaml` | [`translation.schema.json`](schema/translation.schema.json) | `translation/README.md` |
+
+Segments, refs and names are defined once, in
+[`segments.schema.json`](schema/segments.schema.json). Each file's first line
+names its schema, so an editor with a YAML language server checks it as you
+type:
+
+```yaml
+# yaml-language-server: $schema=../../schema/glosses.schema.json
+- lemma: "ἀρχή"
+  senses:
+    - sense: beginning
+      gloss: ["beginning", "beginnings"]
+      why: "..."
+```
+
+The tools read YAML 1.2 (the core schema): `no`, `on` and `0123` are the
+strings they look like, never a boolean or a number. Write English, Greek,
+refs and tags in double quotes and names (senses, `draft`) plain, as the files
+already are; a value of the wrong type, a missing field or a mistyped key is
+an error naming the file and the place (`/0/senses/1` is the first entry's
+second sense):
+
+```sh
+make check/data   # every data file against its schema (part of `make check` and CI)
+```
+
 ## The database
 
 Everything the site publishes comes from one SQLite database, built from the
