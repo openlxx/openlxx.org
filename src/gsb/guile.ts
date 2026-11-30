@@ -302,6 +302,11 @@ export function stringTrimRight(s: string): string {
  * two, modulo BOUND. Checked against Guile 3.0.9 (a 64-bit build).
  */
 export function stringHash(s: string, bound: number): number {
+  return Number(stringHashRaw(s) % BigInt(bound));
+}
+
+/** stringHash before the modulo: Guile's full (62-bit) hash of S. */
+export function stringHashRaw(s: string): bigint {
   const k = Array.from(s, (c) => c.codePointAt(0) ?? 0);
   const rot = (x: number, n: number) => ((x << n) | (x >>> (32 - n))) >>> 0;
   let len = k.length;
@@ -356,8 +361,7 @@ export function stringHash(s: string, bound: number): number {
     a = (a + k[i]) >>> 0;
     final();
   }
-  const ret = ((BigInt(c) << 32n) | BigInt(b)) >> 2n;
-  return Number(ret % BigInt(bound));
+  return ((BigInt(c) << 32n) | BigInt(b)) >> 2n;
 }
 
 /**
@@ -371,4 +375,53 @@ export function stringToNumber(s: string): number | null {
   const m = /^([+-]?\d+)\/(\d+)$/.exec(s);
   if (m && Number(m[2]) !== 0) return Number(m[1]) / Number(m[2]);
   return null;
+}
+
+// Guile's `hash` of the empty list, which ends every proper list (an
+// immediate, hashed by its bits; checked against Guile 3.0.9, 64-bit).
+const NIL_HASH = 4296540848927063597n;
+
+/**
+ * Guile's equal-hash (`hash`, before the modulo) of a proper list of
+ * strings: each element's hash XORed with the rest's, the empty list ending
+ * it (scm_raw_ihash). Lists of up to five elements: deeper ones Guile hashes
+ * only to a depth limit, which nothing here needs.
+ */
+export function stringListHash(xs: readonly string[]): bigint {
+  if (xs.length > 5) throw new RangeError("stringListHash: more than five elements");
+  return xs.reduceRight((h, x) => stringHashRaw(x) ^ h, NIL_HASH);
+}
+
+/**
+ * The order in which Guile's `hash-map->list` gives the entries of a table
+ * made by (make-hash-table) and filled with KEYS in this order (each once):
+ * by bucket, last bucket first, and within a bucket oldest first, the table
+ * growing as Guile's does (31, 61, 113, 223, ... buckets once it holds more
+ * than nine tenths of its size; growing re-chains the entries bucket by
+ * bucket). HASH gives a key's full hash.
+ */
+export function hashTableOrder<K>(keys: readonly K[], hash: (k: K) => bigint): K[] {
+  const SIZES = [31, 61, 113, 223, 443, 883, 1759, 3517, 7027, 14051, 28099, 56197, 112363, 224717];
+  let size = 0;
+  let buckets: K[][] = Array.from({ length: SIZES[0] }, () => []);
+  const hs = new Map<K, bigint>();
+  const bucketOf = (k: K, n: number) => Number((hs.get(k) as bigint) % BigInt(n));
+  let count = 0;
+  for (const k of keys) {
+    hs.set(k, hash(k));
+    // a chain lists its newest entry first
+    buckets[bucketOf(k, SIZES[size])].unshift(k);
+    count++;
+    if (count > Math.floor((9 * SIZES[size]) / 10) && size + 1 < SIZES.length) {
+      size++;
+      const fresh: K[][] = Array.from({ length: SIZES[size] }, () => []);
+      for (const chain of buckets)
+        for (const e of chain) fresh[bucketOf(e, SIZES[size])].unshift(e);
+      buckets = fresh;
+    }
+  }
+  // hash-map->list conses while folding over buckets 0..n-1, each from its head
+  const out: K[] = [];
+  for (const chain of buckets) for (const e of chain) out.unshift(e);
+  return out;
 }

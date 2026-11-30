@@ -134,11 +134,46 @@ export function readAll(text: string, file = "<string>"): Datum[] {
  * characters Unicode 16 and 17 added, which Guile, not knowing them, escapes.
  */
 export function write(d: Datum): string {
-  if (d instanceof Sym) return d.name;
+  if (d instanceof Sym) return writeSymbol(d.name);
   if (Array.isArray(d)) return "(" + d.map(write).join(" ") + ")";
   if (typeof d === "string") return '"' + escapeString(d) + '"';
   if (typeof d === "boolean") return d ? "#t" : "#f";
   return String(d);
+}
+
+// The general categories Guile allows in a bare symbol: first, and after it.
+const INITIAL = /^[\p{L}\p{Mn}\p{Nl}\p{No}\p{Pd}\p{Pc}\p{Po}\p{Sc}\p{Sm}\p{Sk}\p{So}\p{Co}]$/u;
+const SUBSEQUENT = /^[\p{L}\p{M}\p{N}\p{Pd}\p{Pc}\p{Po}\p{Sc}\p{Sm}\p{Sk}\p{So}\p{Co}]$/u;
+
+/** Whether Guile writes the symbol NAME in its extended syntax #{...}#. */
+function needsExtendedSyntax(name: string): boolean {
+  const cs = Array.from(name);
+  if (cs.length === 0) return true;
+  const c = cs[0];
+  if ("'`,\";#".includes(c)) return true;
+  if (c === "." && cs.length === 1) return true;
+  if (c === "." || c === "+" || c === "-") {
+    if (/^[+-]?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?$/i.test(name) || /^[+-]?\d+\/\d+$/.test(name))
+      return true;
+  } else if (c >= "0" && c <= "9") return true;
+  if (!INITIAL.test(c)) return true;
+  return cs.slice(1).some((x) => !SUBSEQUENT.test(x) || x === '"' || x === ";" || x === "#");
+}
+
+/**
+ * A symbol as Guile 3's `write` prints it: bare, or #{...}# when it would
+ * not read back as that symbol (empty, number-like, starting with a digit
+ * or one of ' ` , " ; #, or holding whitespace, parentheses, " ; # ...),
+ * with \xHH; for each character inside that is neither a space nor allowed
+ * in a symbol. Checked against Guile 3.0.9 (gen.1.1#1 is #{gen.1.1#1}#).
+ */
+function writeSymbol(name: string): string {
+  if (!needsExtendedSyntax(name)) return name;
+  let out = "#{";
+  for (const c of name) {
+    out += c === " " || SUBSEQUENT.test(c) ? c : "\\x" + (c.codePointAt(0) ?? 0).toString(16) + ";";
+  }
+  return out + "}#";
 }
 
 function escapeString(s: string): string {

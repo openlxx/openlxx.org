@@ -702,7 +702,7 @@ export interface CheckOptions {
 export function checkChapter(
   file: string,
   bookId: string,
-  chapter: number,
+  chapter: number | string,
   forms: Datum[],
   verses: TableVerse[],
   glosses: Glosses,

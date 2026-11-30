@@ -1,0 +1,479 @@
+// The scripted literal layer's units: one per Greek word (or fixed phrase),
+// carrying its reading, grammar, roles and English pieces, and the
+// predicates every rule reads them with. Part of the port of
+// scripts/lib/gsb-literal.scm in jamesaorson/ursinia (see ./literal.ts for
+// how the port is split). Function names are the Guile names in camelCase
+// (each doc comment gives the Guile name).
+//
+// Guile keeps a unit as a functional alist read with `u` and extended with
+// `u+`; here it is an object read with u() and copied with uPlus(), its keys
+// the Guile keys. As in Scheme only false is false: "" and 0 are values, so
+// a test of a value that may be "" or 0 is written `!== false`. A key that is
+// absent reads as false, as `u` gives #f. u() on a missing unit throws, as
+// Guile's assq does on #f, so a rule that would crash Guile crashes here too.
+
+import { isCharAlphabetic, isCharLowerCase, isCharUpperCase } from "./guile.js";
+import { isAllCaps } from "./core.js";
+import { type F, type Tag, tagField } from "./literal-english.js";
+import { type Env, gloss1, type Sense, type SenseVal, senseOf } from "./literal-data.js";
+import type { Datum } from "./sexp.js";
+
+/**
+ * A ref of a unit: (n sense lemma), the Greek word it renders with the sense
+ * and lemma, or (cont n), a continuation of word N's English.
+ */
+export type Ref =
+  | { kind: "word"; n: number | F; sense: SenseVal | F; lemma: Datum }
+  | { kind: "cont"; n: number | F };
+
+/** A pronoun's antecedent: a person, a thing, or open. */
+export type Ante = "person" | "thing" | "open";
+
+/** A unit (Guile: an alist read with `u`). Every key is optional. */
+export interface Unit {
+  n?: number | F;
+  refs?: Ref[];
+  sense?: SenseVal | F;
+  lemma?: string | F;
+  tag?: Datum | F;
+  tp?: Tag | F;
+  "table-lemma"?: string;
+  greek?: string;
+  pre?: string;
+  post?: string;
+  cap?: boolean;
+  idx?: number | F;
+  helper?: string;
+  "lower-cap"?: boolean;
+  "person-unsure"?: boolean;
+  "lower-kyrios"?: boolean;
+  speech?: boolean;
+  english?: Datum | F;
+  before?: Datum | F;
+  after?: Datum | F;
+  subject?: Datum | F;
+  fixed?: string | F;
+  phrase?: boolean;
+  "phrase-prep"?: boolean;
+  "keep-cap"?: boolean;
+  "plural-article-name"?: boolean;
+  "prep-obj"?: boolean;
+  "kyrios-check"?: boolean;
+  role?: string | F;
+  moved?: boolean;
+  "absorbed-by-pre"?: boolean;
+  "intensive-person"?: string | F;
+  "intensive-subject"?: boolean;
+  "has-noun"?: boolean;
+  would?: boolean;
+  gerund?: boolean;
+  cl?: number;
+  "kai-joined"?: boolean;
+  "kai-after-thing"?: boolean;
+  "person-ante"?: boolean;
+  ante?: Ante;
+  "pronoun-open"?: boolean;
+  "inf-subject-by-rule"?: boolean;
+  "inf-np"?: boolean;
+  "acc-inf"?: boolean;
+  gabs?: boolean;
+  "gabs-subj"?: boolean;
+  "gabs-start"?: boolean;
+  "gabs-in"?: boolean;
+  "gabs-done"?: boolean;
+  "as-nominative"?: boolean;
+  vocative?: boolean;
+  opener?: boolean;
+  "yn-q"?: boolean;
+  "yn-question"?: boolean;
+  prohibit?: boolean;
+  "ou-q"?: boolean;
+  "in-question"?: boolean;
+  "subject-before"?: boolean;
+  "supplied-piece"?: boolean;
+  text?: string;
+  neg?: boolean;
+  "at-all"?: boolean;
+  "no-longer"?: boolean;
+  nor?: boolean;
+  "poss-s"?: boolean;
+  "subj-done"?: boolean;
+  subj?: Datum | F;
+  may?: boolean;
+  wish?: boolean;
+  hortatory?: boolean;
+  "agree-number"?: string | F;
+  "subj-moved"?: boolean;
+  "subject-unsure"?: boolean;
+  "let-marker"?: boolean;
+  "let-rest"?: boolean;
+  question?: boolean;
+  "question-aux"?: boolean;
+  "question-rest"?: boolean;
+  verb?: Unit;
+  "tail-piece"?: boolean;
+  "no-tail"?: boolean;
+}
+
+/** A unit, or false where Guile has #f (a position past either end). */
+export type U = Unit | F | undefined;
+
+/** `u`: X's KEY, or false. Throws when X is no unit, as Guile's assq does. */
+export function u<K extends keyof Unit>(x: U, key: K): NonNullable<Unit[K]> | F {
+  if (!x) throw new TypeError(`u: no unit (#f) for ${key}`);
+  const v = x[key];
+  return v === undefined || v === null ? false : (v as NonNullable<Unit[K]>);
+}
+
+/** `u+`: X with the given keys set. */
+export function uPlus(x: Unit, changes: Partial<Unit>): Unit {
+  return { ...x, ...changes };
+}
+
+/** A string-valued key that Guile uses as a string (string-append...); throws on anything else. */
+export function str(v: unknown): string {
+  if (typeof v !== "string") throw new TypeError(`not a string: ${String(v)}`);
+  return v;
+}
+
+/** Scheme truth: anything but #f (and the absent undefined). */
+export const T = (v: unknown): boolean => v !== false && v !== undefined && v !== null;
+
+// ---- Grammar of a unit -----------------------------------------------------------
+
+export const tp = (x: U): Tag | F => u(x, "tp");
+export const pos = (x: U): string | F => tagField(tp(x), "pos");
+export const caseOf = (x: U): string | F => tagField(tp(x), "case");
+export const numOf = (x: U): string | F => tagField(tp(x), "number");
+export const genOf = (x: U): string | F => tagField(tp(x), "gender");
+export const mood = (x: U): string | F => tagField(tp(x), "mood");
+export const lemma = (x: U): string | F => u(x, "lemma");
+
+/** `is?`: X's part of speech is one of POSS. */
+export function is(x: U, ...poss: string[]): boolean {
+  if (!x) return false;
+  const p = pos(x);
+  return p !== false && poss.includes(p);
+}
+export const isParticiple = (x: U): boolean => is(x, "V") && mood(x) === "P";
+export const isInfinitive = (x: U): boolean => is(x, "V") && mood(x) === "N";
+export function isFinite(x: U): boolean {
+  if (!is(x, "V")) return false;
+  const m = mood(x);
+  return m === "I" || m === "S" || m === "O" || m === "M";
+}
+export const isNominal = (x: U): boolean =>
+  is(x, "N", "A", "T", "D", "P", "F", "R", "I", "X", "K", "S") || isParticiple(x);
+
+/** `agree?`: A and B agree in case and number, and in gender where both have one. */
+export function agree(a: U, b: U): boolean {
+  if (!a || !b) return false;
+  const ca = caseOf(a);
+  if (ca === false || ca !== caseOf(b) || numOf(a) !== numOf(b)) return false;
+  const ga = genOf(a);
+  const gb = genOf(b);
+  return ga === false || gb === false || ga === gb;
+}
+
+/** `lemma-in?` */
+export function lemmaIn(x: U, ...ls: string[]): boolean {
+  if (!x) return false;
+  const l = lemma(x);
+  return l !== false && ls.includes(l);
+}
+
+const NUMERAL_LEMMAS = [
+  "εἷς",
+  "δύο",
+  "τρεῖς",
+  "τέσσαρες",
+  "πέντε",
+  "ἕξ",
+  "ἑπτά",
+  "ὀκτώ",
+  "ἐννέα",
+  "δέκα",
+];
+
+/** `numeral?` */
+export function isNumeral(x: U): boolean {
+  if (!x || !is(x, "A")) return false;
+  const l = lemma(x);
+  const t = u(x, "tag");
+  return (
+    lemmaIn(x, ...NUMERAL_LEMMAS) ||
+    t === "A-NUI" ||
+    (typeof l === "string" && (l.endsWith("κόσιοι") || l.endsWith("χίλιοι"))) ||
+    (typeof t === "string" && t.endsWith("-NUI"))
+  );
+}
+
+/** `capital?`: S's first letter is a capital, and S is not all capitals. */
+export function isCapital(s: string): boolean {
+  const c = Array.from(s).find(isCharAlphabetic);
+  return c !== undefined && isCharUpperCase(c) && !isAllCaps(s);
+}
+
+/**
+ * `lower-cap?`: TEXT is capitalized though its lemma is not (and is not
+ * κύριος): Swete's capital for a paragraph or direct speech, not for a name.
+ */
+export function isLowerCap(text: string, lem: unknown): boolean {
+  return (
+    isCapital(text) &&
+    typeof lem === "string" &&
+    lem !== "" &&
+    isCharLowerCase(Array.from(lem)[0]) &&
+    lem !== "κύριος"
+  );
+}
+
+/** `human-lord?`: κύριος in sense master (a human lord), by override or form row. */
+export const isHumanLord = (x: U): boolean => lemmaIn(x, "κύριος") && u(x, "sense") === "master";
+
+/** `unit-sense`: X's concordance sense (its sense, or its lemma's default). */
+export const unitSense = (env: Env, x: U): Sense | F => senseOf(env, lemma(x), u(x, "sense"));
+
+/** `set-sense`: X in sense NAME, its first ref too. */
+export function setSense(x: Unit, name: SenseVal): Unit {
+  const refs = u(x, "refs") as Ref[];
+  const r0 = refs[0];
+  if (r0.kind !== "word") throw new TypeError("set-sense: first ref is a (cont n)");
+  return uPlus(x, { sense: name, refs: [{ ...r0, sense: name }, ...refs.slice(1)] });
+}
+
+/** `name-like?`: a singular noun whose sense is a name (or θεός) with a capital gloss. */
+export function isNameLike(env: Env, x: U): boolean {
+  if (!is(x, "N")) return false;
+  const nn = numOf(x);
+  if (!(nn === "S" || nn === false)) return false;
+  const s = unitSense(env, x);
+  return (
+    s !== false &&
+    (s.name === "name" || lemma(x) === "θεός") &&
+    Array.from(gloss1(s)).some(isCharUpperCase)
+  );
+}
+
+/** `person-noun?`: a sense with (person), a proper name (capital gloss), or θεός. */
+export function isPersonNoun(env: Env, y: U): boolean {
+  const s = unitSense(env, y);
+  return (
+    s !== false &&
+    (s.fields.some(([k]) => k === "person") ||
+      (s.name === "name" && Array.from(gloss1(s)).some(isCharUpperCase)) ||
+      lemmaIn(y, "θεός"))
+  );
+}
+
+/** `plural-name?`: X's English name is a plural (a people: Φυλιστιείμ "Philistines"). */
+export function isPluralName(env: Env, x: U): boolean {
+  const g = gloss1(unitSense(env, x));
+  const l = lemma(x);
+  return g !== "" && (g.endsWith("s") || (typeof l === "string" && l.endsWith("ιείμ")));
+}
+
+/** `gentilic?`: X names a people or one of it: its gloss ends -ite, -ian or -ean. */
+export function isGentilic(env: Env, x: U): boolean {
+  const g = gloss1(unitSense(env, x));
+  return (
+    isNameLike(env, x) &&
+    caseOf(x) !== false &&
+    !tagField(tp(x), "indeclinable") &&
+    ["ite", "ian", "ean", "ites", "ians", "eans"].some((e) => g.endsWith(e))
+  );
+}
+
+/** `caseless-name?`: an indeclinable noun with no case. */
+export const isCaselessName = (x: U): boolean =>
+  !!x && is(x, "N") && caseOf(x) === false && T(tagField(tp(x), "indeclinable"));
+
+/** `neuter-plural?` */
+export const isNeuterPlural = (x: U): boolean => !!x && genOf(x) === "N" && numOf(x) === "P";
+
+/** `mn-ambiguous?`: a singular genitive or dative masculine/neuter form. */
+export function isMnAmbiguous(x: U): boolean {
+  const c = caseOf(x);
+  const g = genOf(x);
+  return (c === "G" || c === "D") && (g === "M" || g === "N") && numOf(x) === "S";
+}
+
+/** `num-of*`: X's number, a noun's singular when it has none. */
+export const numOfStar = (y: U): string | F => {
+  const n = numOf(y);
+  return n !== false ? n : is(y, "N") ? "S" : false;
+};
+
+/** `interrogative?` */
+export function isInterrogative(x: U): boolean {
+  return (
+    lemmaIn(x, "ποῦ", "πῶς", "πόθεν", "πότε") ||
+    (lemmaIn(x, "τίς") && caseOf(x) !== "N") ||
+    (T(u(x, "phrase")) && u(x, "fixed") === "why")
+  );
+}
+
+/** `strong-stop?`: POST holds · . or ; */
+export const isStrongStop = (post: string): boolean =>
+  post.includes("·") || post.includes(".") || post.includes(";");
+
+/** `sentence-end?`: a Greek full stop or question mark (;) ends a sentence. */
+export const isSentenceEnd = (post: string): boolean => post.includes(".") || post.includes(";");
+
+/** `(string-null? (u x 'post))` */
+export const noPost = (x: U): boolean => u(x, "post") === "";
+
+// ---- Word lists --------------------------------------------------------------------
+
+export const PREP_CASE: [string, string][] = [
+  ["ἐν", "D"],
+  ["εἰς", "A"],
+  ["ἐκ", "G"],
+  ["ἀπό", "G"],
+  ["σύν", "D"],
+  ["πρό", "G"],
+  ["πρός", "A"],
+  ["ἕως", "G"],
+  ["πλήν", "G"],
+  ["ἐπάνω", "G"],
+  ["ὑποκάτω", "G"],
+  ["ἀντί", "G"],
+  ["ἀπέναντι", "G"],
+  ["κατέναντι", "G"],
+  ["ἔμπροσθεν", "G"],
+  ["ὀπίσω", "G"],
+  ["χωρίς", "G"],
+  ["ἕνεκα", "G"],
+];
+
+/** `(assoc l %prep-case)`: the case preposition L governs, or false. */
+export function prepCase(l: unknown): string | F {
+  const e = PREP_CASE.find(([p]) => p === l);
+  return e ? e[1] : false;
+}
+
+export const POSTPOSITIVE = ["δέ", "γάρ", "οὖν", "μέν", "τέ"];
+export const SAYING = ["λέγω", "λαλέω", "φημί"];
+export const MH_SUBORDINATORS = [
+  "ἵνα",
+  "ὅπως",
+  "ἐάν",
+  "εἰ",
+  "ὅταν",
+  "ὅτι",
+  "ἕως",
+  "ὥστε",
+  "διότι",
+  "ὡς",
+  "ἄν",
+  "ὅς",
+  "ὅστις",
+  "πρίν",
+  "ὅτε",
+  "ἡνίκα",
+];
+export const CLAUSE_OPENERS = [
+  "ὅτι",
+  "διότι",
+  "ἵνα",
+  "ὅπως",
+  "εἰ",
+  "ἐάν",
+  "ὅταν",
+  "ὅτε",
+  "ἡνίκα",
+  "ἐπεί",
+  "ἐπειδή",
+  "καθώς",
+  "καθά",
+  "καθότι",
+  "ὡς",
+  "ὥσπερ",
+  "ὥστε",
+  "πρίν",
+  "ἀλλά",
+  "ὅπου",
+  "ὅθεν",
+  "οὗ",
+  "καθάπερ",
+  "καθό",
+  "ὅσος",
+  "οἷος",
+  "ἡνίκα",
+  "ὅτε",
+  "ἐπάν",
+];
+// Singular nouns of a group, which may take a plural verb (καὶ ἐποίησαν ὁ
+// λαός). ponytail: a closed list; add a noun when a verse needs it.
+export const COLLECTIVES = [
+  "λαός",
+  "πλῆθος",
+  "ὄχλος",
+  "συναγωγή",
+  "ἐκκλησία",
+  "παρεμβολή",
+  "γερουσία",
+  "οἶκος",
+  "σπέρμα",
+  "ἔθνος",
+  "φυλή",
+];
+export const SUBORDINATORS = [
+  "ἵνα",
+  "ὅπως",
+  "ἐάν",
+  "ἄν",
+  "ὅταν",
+  "ἕως",
+  "μή",
+  "ὅς",
+  "ὅστις",
+  "εἰ",
+  "ὅτι",
+  "ἐπεί",
+];
+export const SWEARING = ["ὀμνύω", "ὄμνυμι", "ὁρκίζω", "ἐξορκίζω"];
+
+// ---- Pronouns ------------------------------------------------------------------------
+
+/** `pronoun-english`: a personal pronoun's English by person, case, number, gender and antecedent. */
+export function pronounEnglish(x: Unit): string {
+  const t = tp(x);
+  const person = tagField(t, "person");
+  const c = tagField(t, "case");
+  const n = tagField(t, "number");
+  const g = tagField(t, "gender");
+  // an infinitive's subject is a possessive: "after his begetting"
+  const role = u(x, "role");
+  const poss = role === "possessive" || role === "inf-subject";
+  const ante = u(x, "ante");
+  if (T(u(x, "as-nominative"))) {
+    // a genitive absolute's subject: καθημένου αὐτοῦ "he being seated"
+    if (person === "1") return n === "P" ? "we" : "I";
+    if (person === "2") return "you";
+    if (n === "P") return "they";
+    if (ante === "thing") return "it";
+    if (g === "F") return "she";
+    if (isMnAmbiguous(x) && ante === "person") return "he";
+    if (isMnAmbiguous(x)) return "he/it";
+    if (g === "N") return "it";
+    return "he";
+  }
+  if (person === "1") {
+    if (n === "P") return poss ? "our" : c === "N" ? "we" : "us";
+    return poss ? "my" : c === "N" ? "I" : "me";
+  }
+  if (person === "2") return poss ? "your" : "you";
+  if (n === "P") return poss ? "their" : c === "N" ? "they" : "them";
+  // A thing is "it" whatever its Greek gender; a person by the Greek gender;
+  // with no agreeing noun found, the masculine/neuter αὐτοῦ, αὐτῷ stay open.
+  if (c !== "N" && ante === "thing") return poss ? "its" : "it";
+  if (c !== "N" && ante === "open" && g !== "N") {
+    return g === "F" ? (poss ? "her/its" : "her/it") : poss ? "his/its" : "him/it";
+  }
+  if (isMnAmbiguous(x) && ante === "person") return poss ? "his" : "him";
+  if (isMnAmbiguous(x)) return poss ? "his/its" : "him/it";
+  if (g === "F") return poss ? "her" : c === "N" ? "she" : "her";
+  if (g === "N") return poss ? "its" : "it";
+  return poss ? "his" : c === "N" ? "he" : "him";
+}

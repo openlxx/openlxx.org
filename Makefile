@@ -123,6 +123,20 @@ gsb/lint: ## Check the Greek Source Bible translation files (data/translation/) 
 	fi
 	$(JS_EXEC) run --silent gsb:lint
 
+.PHONY: gsb/literal
+gsb/literal: ## Regenerate the scripted hyper-literal English (data/literal/) from the Greek, form analyses, glosses and overrides
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:literal -- generate
+
+.PHONY: gsb/literal/check
+gsb/literal/check: ## Check the data behind the scripted literal layer and lint its output
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:literal -- check
+
 .PHONY: gsb/uses
 gsb/uses: ## List every literal-layer use of a lemma with its sense and English (LEMMA=ἀρχή)
 	if [ -z "$(LEMMA)" ]; then echo "Usage: make gsb/uses LEMMA=<lemma as in data/greek/>, e.g. make gsb/uses LEMMA=ἀρχή" >&2; exit 2; fi

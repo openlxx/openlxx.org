@@ -1,6 +1,9 @@
 import { describe, expect, it } from "vitest";
 import {
   charDowncase,
+  hashTableOrder,
+  stringHashRaw,
+  stringListHash,
   charUpcase,
   display,
   EqualMap,
@@ -93,5 +96,21 @@ describe("Guile character semantics", () => {
     expect(t.size).toBe(3);
     expect(t.get(["a", 1])).toBe(2);
     expect(new EqualMap<string | number, number>().set("1", 1).set(1, 2).size).toBe(2);
+  });
+
+  it("hashes string lists and orders a table's entries as Guile 3 does", () => {
+    // (hash (list "Σμύρνα" "N-ASF") (- (expt 2 64) 1)) and (hash "a" ...) in Guile 3.0.9
+    expect(stringListHash(["Σμύρνα", "N-ASF"])).toBe(93700146692394579n);
+    expect(stringListHash(["σμύρνα", "N-ASF"])).toBe(425652251317947786n);
+    expect(stringListHash([])).toBe(4296540848927063597n);
+    expect(stringHashRaw("a")).toBe(1500627027394928394n);
+    // hash-map->list of a (make-hash-table) filled either way: bucket 21 before 18
+    const keys = [
+      ["σμύρνα", "N-ASF"],
+      ["Σμύρνα", "N-ASF"],
+    ];
+    for (const ks of [keys, [...keys].reverse()]) {
+      expect(hashTableOrder(ks, stringListHash).map((k) => k[0])).toEqual(["Σμύρνα", "σμύρνα"]);
+    }
   });
 });
