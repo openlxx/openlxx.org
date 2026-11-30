@@ -93,6 +93,23 @@ test: ## Run tests
 	fi
 	$(JS_EXEC) run test
 
+##@ Greek Source Bible
+
+.PHONY: gsb/lint
+gsb/lint: ## Check the Greek Source Bible translation files (data/translation/) and concordance
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:lint
+
+.PHONY: gsb/uses
+gsb/uses: ## List every literal-layer use of a lemma with its sense and English (LEMMA=ἀρχή)
+	if [ -z "$(LEMMA)" ]; then echo "Usage: make gsb/uses LEMMA=<lemma as in data/greek/>, e.g. make gsb/uses LEMMA=ἀρχή" >&2; exit 2; fi
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:uses -- "$(LEMMA)"
+
 ##@ Dependencies
 
 .PHONY: deps

@@ -2,7 +2,7 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
-import { readAll, Sym, write } from "./sexp.js";
+import { display, equal, readAll, Sym, write } from "./sexp.js";
 
 describe("readAll", () => {
   it("reads lists, symbols, strings, integers and booleans, skipping comments", () => {
@@ -51,6 +51,29 @@ describe("write", () => {
     expect(write([new Sym("word"), "gen.1.4#7", [new Sym("after"), 'a "b"'], 3, true])).toBe(
       '(word "gen.1.4#7" (after "a \\"b\\"") 3 #t)'
     );
+  });
+
+  it("escapes a string's characters as Guile 3 does", () => {
+    // (write (string #\a #\newline #\tab #\return #\x1b #\x7f #\x85 #\xa0 #\space #\λ #\… #\\ #\" #\x200b #\xe0001 #\x7))
+    const s = 'a\n\t\r\x1b\x7f\x85\xa0 λ…\\"\u200b\u{e0001}\x07';
+    const guile = String.raw`"a\n\t\r\x1b\x7f\x85\xa0 λ…\\\"\u200b\U0e0001\a"`;
+    expect(write(s)).toBe(guile);
+    expect(readAll(guile)).toEqual([s]);
+  });
+});
+
+describe("display", () => {
+  it("prints strings as their text, also in a list", () => {
+    // (display (list "a b" 'c 1 #f))
+    expect(display(["a b", new Sym("c"), 1, false])).toBe("(a b c 1 #f)");
+  });
+});
+
+describe("equal", () => {
+  it("compares symbols by name and lists by element", () => {
+    expect(equal([new Sym("a"), "b", [1]], [new Sym("a"), "b", [1]])).toBe(true);
+    expect(equal(new Sym("a"), "a")).toBe(false);
+    expect(equal([1, 2], [1])).toBe(false);
   });
 });
 

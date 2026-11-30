@@ -11,6 +11,8 @@
     "build": "tsc",
     "dev": "tsx src/main.ts",
     "start": "node build/main.js",
+    "gsb:lint": "tsx src/gsb/check.ts",
+    "gsb:uses": "tsx src/gsb/check.ts --uses",
     "test": "vitest run",
     "test:watch": "vitest",
     "watch": "tsc --watch",
