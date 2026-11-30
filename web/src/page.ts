@@ -50,11 +50,71 @@ export interface Chapter {
   next: ChapterLink | null;
 }
 
+/** One Greek word of the study edition, with what its popup shows. Empty fields are left out. */
+export interface StudyWord {
+  n: number;
+  pre?: string;
+  word: string;
+  post?: string;
+  /** The English printed under the word: its literal segment's, on the segment's last Greek word. */
+  gloss?: string;
+  /** The English of the segment the word is translated in ("the heaven" for τὸν). */
+  english?: string;
+  /** The lemma the literal layer used, a key of StudyChapter.lemmas. */
+  lemma?: string;
+  /** Robinson code, a key of StudyChapter.parses. */
+  tag?: string;
+  /** The concordance sense used here (glosses.sense). */
+  sense?: string;
+  /** The word's audio file under AUDIO, and its IPA. */
+  audio?: string;
+  ipa?: string;
+  /** Facts about the printed word in reader words ("Printed in capitals in Swete"). */
+  notes?: string[];
+}
+
+export interface Sense {
+  sense: string;
+  /** '' when English leaves the word unrendered. */
+  gloss: string;
+  why: string;
+}
+
+export interface Lemma {
+  /** The concordance's senses, the default first. */
+  senses: Sense[];
+  /** Dodson's brief gloss, when the lemma has a Strong's number. */
+  lexicon?: string;
+  audio?: string;
+  ipa?: string;
+}
+
+export interface StudyVerse {
+  kind: "verse";
+  anchor: string;
+  verse: string;
+  english: string | null;
+  draft: boolean;
+  words: StudyWord[];
+  /** The literal English cut into segments, each with the Greek words (n) it translates. */
+  segments: { text: string; ns: number[] }[];
+}
+
+export interface StudyChapter extends Omit<Chapter, "items"> {
+  /** The same chapter in the reading text. */
+  readHref: string;
+  items: (StudyVerse | Interruption)[];
+  lemmas: Record<string, Lemma>;
+  /** Each Robinson code in the chapter, decoded ("Verb, aorist active indicative, 3rd person singular"). */
+  parses: Record<string, string>;
+}
+
 export type Page =
   | { kind: "home"; stats: Stats }
   | { kind: "books"; books: Book[] }
   | { kind: "book"; book: Book }
-  | { kind: "chapter"; chapter: Chapter };
+  | { kind: "chapter"; chapter: Chapter }
+  | { kind: "study"; chapter: StudyChapter };
 
 /** The reading text's URL scheme: /read/, /read/<slug>/, /read/<slug>/<chapter>/. */
 export const READ = "/read/";
@@ -63,3 +123,13 @@ export const chapterHref = (slug: string, label: string) =>
   `${bookHref(slug)}${label.toLowerCase()}/`;
 export const chapterTitle = (english: string, label: string) =>
   /^\d+$/.test(label) ? `${english} ${label}` : `${english}, addition ${label}`;
+
+/** The study edition's URL scheme: /study/<slug>/<chapter>/, beside the reading text's. */
+export const STUDY = "/study/";
+export const studyHref = (slug: string, label: string) => `${STUDY}${slug}/${label.toLowerCase()}/`;
+/** A reading-text chapter address as the study edition's. */
+export const toStudy = (readHref: string) => STUDY + readHref.slice(READ.length);
+/** Where the word and lemma audio (data/audio/word/) is served. */
+export const AUDIO = "/audio/word/";
+/** Every use of a lemma (the concordance, issue #26). */
+export const concordanceHref = (lemma: string) => `/concordance/${encodeURIComponent(lemma)}/`;

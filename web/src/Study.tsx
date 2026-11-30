@@ -1,0 +1,401 @@
+// The study edition (/study/<slug>/<chapter>/): the Greek word by word, each
+// word with the English it is translated by. Without JavaScript the words and
+// glosses read as they are; with it, each word is a button that opens its
+// details (lemma, parsing, sense, audio), a non-modal disclosure inside the
+// verse, and each verse plays word by word. A verse's words are one Tab stop:
+// the arrow keys move between them (roving tabindex).
+import { useEffect, useRef, useState, type KeyboardEvent } from "react";
+import { play, type Stop } from "./audio";
+import {
+  concordanceHref,
+  type Lemma,
+  type StudyChapter,
+  type StudyVerse,
+  type StudyWord,
+} from "./page";
+import { Crumbs, DRAFT_NOTE, names } from "./Reading";
+
+/** The word whose details are open: previewed on hover, pinned by a click or a key. */
+type Open = { anchor: string; n: number; pinned: boolean } | null;
+
+const PlayIcon = () => (
+  <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+    <path d="M4 2.5v11l9-5.5z" fill="currentColor" />
+  </svg>
+);
+const StopIcon = () => (
+  <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+    <rect x="3.5" y="3.5" width="9" height="9" fill="currentColor" />
+  </svg>
+);
+
+export function StudyPage({ chapter }: { chapter: StudyChapter }) {
+  const [open, setOpen] = useState<Open>(null);
+
+  // A pinned popup closes on a press outside its verse; it is not modal.
+  useEffect(() => {
+    if (!open?.pinned) return;
+    const onDown = (e: PointerEvent) => {
+      const verse = document.getElementById(open.anchor);
+      if (verse && !verse.contains(e.target as Node)) setOpen(null);
+    };
+    document.addEventListener("pointerdown", onDown);
+    return () => document.removeEventListener("pointerdown", onDown);
+  }, [open]);
+
+  return (
+    <article className="chapter study">
+      <Crumbs book={chapter.book} />
+      <p className="eyebrow">Study edition</p>
+      <h1>{chapter.title}</h1>
+      <p className="note">{DRAFT_NOTE}</p>
+      <p className="note">
+        Under each Greek word is the English it is translated by. Choose a word for its lemma,
+        parsing, sense and audio; in a verse, the arrow keys move from word to word. The play button
+        says the verse word by word. <a href={chapter.readHref}>Read this chapter</a> as plain
+        English.
+      </p>
+      <div className="verses">
+        {chapter.items.map((item, i) =>
+          item.kind === "verse" ? (
+            <VerseView
+              key={item.anchor}
+              verse={item}
+              chapter={chapter}
+              open={open?.anchor === item.anchor ? open : null}
+              anyPinned={!!open?.pinned}
+              setOpen={setOpen}
+            />
+          ) : (
+            <p className="interruption" key={i}>
+              Swete prints {names(item.chapters)} here.
+            </p>
+          )
+        )}
+      </div>
+      <nav className="pager" aria-label="Previous and next chapter">
+        {chapter.prev && (
+          <a rel="prev" href={chapter.prev.href}>
+            <span>Previous</span> {chapter.prev.title}
+          </a>
+        )}
+        {chapter.next && (
+          <a rel="next" href={chapter.next.href}>
+            <span>Next</span> {chapter.next.title}
+          </a>
+        )}
+      </nav>
+    </article>
+  );
+}
+
+function VerseView({
+  verse,
+  chapter,
+  open,
+  anyPinned,
+  setOpen,
+}: {
+  verse: StudyVerse;
+  chapter: StudyChapter;
+  open: Open;
+  anyPinned: boolean;
+  setOpen: (o: Open) => void;
+}) {
+  const [current, setCurrent] = useState(0);
+  const [speaking, setSpeaking] = useState<number | null>(null);
+  const [playing, setPlaying] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const stop = useRef<Stop | null>(null);
+  const buttons = useRef<(HTMLButtonElement | null)[]>([]);
+  useEffect(() => () => stop.current?.(), []);
+
+  const { anchor, words } = verse;
+  const detailsId = `${anchor}-details`;
+  const openWord = open && words.find((w) => w.n === open.n);
+  const spoken = words.filter((w) => w.audio);
+  // The English segments of the word pointed at, or being said, are marked too.
+  const marked = open?.n ?? speaking;
+
+  const focusWord = (i: number) => {
+    setCurrent(i);
+    buttons.current[i]?.focus();
+    if (open) setOpen({ anchor, n: words[i].n, pinned: true });
+  };
+  const onWordsKey = (e: KeyboardEvent) => {
+    const last = words.length - 1;
+    const to = { ArrowRight: current + 1, ArrowLeft: current - 1, Home: 0, End: last }[e.key];
+    if (to === undefined) return;
+    e.preventDefault();
+    focusWord(Math.max(0, Math.min(last, to)));
+  };
+  const close = () => {
+    const i = words.findIndex((w) => w.n === open?.n);
+    setOpen(null);
+    if (i < 0) return;
+    setCurrent(i);
+    buttons.current[i]?.focus();
+  };
+  const playVerse = () => {
+    if (stop.current) return stop.current();
+    setFailed(false);
+    setPlaying(true);
+    stop.current = play(
+      spoken.map((w) => w.audio!),
+      (i) => setSpeaking(spoken[i].n),
+      (bad) => {
+        stop.current = null;
+        setPlaying(false);
+        setSpeaking(null);
+        setFailed(bad);
+      }
+    );
+  };
+
+  return (
+    <div
+      className="verse"
+      id={anchor}
+      onKeyDown={(e) => {
+        if (e.key === "Escape" && open) {
+          e.preventDefault();
+          close();
+        }
+      }}
+      onPointerLeave={(e) => {
+        if (e.pointerType === "mouse" && open && !open.pinned) setOpen(null);
+      }}
+    >
+      <div className="vhead">
+        <a className="vn" href={`#${anchor}`} aria-label={`Verse ${verse.verse}`}>
+          {verse.verse}
+        </a>
+        {spoken.length > 0 && (
+          <button
+            type="button"
+            className="play"
+            aria-label={`${playing ? "Stop" : "Play"} verse ${verse.verse}`}
+            onClick={playVerse}
+          >
+            {playing ? <StopIcon /> : <PlayIcon />}
+          </button>
+        )}
+      </div>
+      <div className="vbody">
+        <div className="words" lang="grc" onKeyDown={onWordsKey}>
+          {words.map((w, i) => (
+            <span key={w.n}>
+              {i > 0 && " "}
+              <button
+                type="button"
+                ref={(el) => {
+                  buttons.current[i] = el;
+                }}
+                className={
+                  "w" + (open?.n === w.n ? " pointed" : "") + (speaking === w.n ? " speaking" : "")
+                }
+                tabIndex={i === current ? 0 : -1}
+                aria-expanded={open?.n === w.n}
+                aria-controls={detailsId}
+                onFocus={() => setCurrent(i)}
+                onPointerEnter={(e) => {
+                  if (e.pointerType === "mouse" && !anyPinned)
+                    setOpen({ anchor, n: w.n, pinned: false });
+                }}
+                onClick={() =>
+                  setOpen(open?.n === w.n && open.pinned ? null : { anchor, n: w.n, pinned: true })
+                }
+              >
+                <span className="g">
+                  {w.pre}
+                  {w.word}
+                  {w.post}
+                </span>
+                <span className="e" lang="en">
+                  {w.gloss ?? " "}
+                </span>
+              </button>
+            </span>
+          ))}
+        </div>
+        {verse.english === null ? (
+          <p className="en missing">Not yet translated.</p>
+        ) : verse.segments.length ? (
+          <p className="en">
+            {verse.segments.map((s, i) => (
+              <span key={i}>
+                {i > 0 && " "}
+                <span className={marked !== null && s.ns.includes(marked) ? "seg pointed" : "seg"}>
+                  {s.text}
+                </span>
+              </span>
+            ))}
+          </p>
+        ) : (
+          <p className="en">{verse.english}</p>
+        )}
+        {failed && (
+          <p className="error" role="alert">
+            Couldn't play this verse's audio. Check your connection and try again.{" "}
+            <button type="button" className="text-button" onClick={playVerse}>
+              Try again
+            </button>
+          </p>
+        )}
+        {openWord && (
+          <WordDetails
+            key={openWord.n}
+            id={detailsId}
+            word={openWord}
+            lemma={openWord.lemma ? chapter.lemmas[openWord.lemma] : undefined}
+            parse={openWord.tag ? chapter.parses[openWord.tag] : undefined}
+            onClose={close}
+          />
+        )}
+      </div>
+    </div>
+  );
+}
+
+const glossText = (gloss: string) => gloss || "(left unrendered)";
+
+/** One sense: its gloss, its name where that differs, and the reasoning. */
+function SenseText({ s }: { s: Lemma["senses"][number] }) {
+  return (
+    <>
+      <b>{glossText(s.gloss)}</b>
+      {s.sense !== s.gloss && <> (sense “{s.sense}”)</>}. {s.why}
+    </>
+  );
+}
+
+/**
+ * A word's details: what the reader came for first (lemma, audio, parsing,
+ * the sense used here), the other senses behind a disclosure. Shared by every
+ * page that shows a word: the concordance, search and listen pages can reuse it.
+ */
+export function WordDetails({
+  id,
+  word,
+  lemma,
+  parse,
+  onClose,
+}: {
+  id: string;
+  word: StudyWord;
+  lemma: Lemma | undefined;
+  parse: string | undefined;
+  onClose: () => void;
+}) {
+  const [failed, setFailed] = useState<string | null>(null);
+  const say = (file: string) => {
+    setFailed(null);
+    play(
+      [file],
+      () => {},
+      (bad) => bad && setFailed(file)
+    );
+  };
+  const used = lemma?.senses.find((s) => s.sense === word.sense);
+  const others = lemma?.senses.filter((s) => s !== used) ?? [];
+  const same = word.audio && word.audio === lemma?.audio;
+  return (
+    <section id={id} className="details" aria-label={`${word.word}: details`}>
+      <div className="details-head">
+        <p className="dw" lang="grc">
+          <b>{word.word}</b>
+          {word.lemma && (
+            <>
+              {" "}
+              <span className="lemma">· {word.lemma}</span>
+            </>
+          )}
+        </p>
+        <button type="button" className="close" aria-label="Close" onClick={onClose}>
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+            <path d="M3 3l10 10M13 3L3 13" stroke="currentColor" strokeWidth="2" />
+          </svg>
+        </button>
+      </div>
+      {(word.audio || lemma?.audio) && (
+        <p className="say">
+          {word.audio && (
+            <button type="button" className="text-button" onClick={() => say(word.audio!)}>
+              <PlayIcon /> {same ? "Play" : "Play the word"} <span lang="grc">{word.word}</span>{" "}
+              <span className="ipa">/{word.ipa}/</span>
+            </button>
+          )}
+          {lemma?.audio && !same && (
+            <button type="button" className="text-button" onClick={() => say(lemma.audio!)}>
+              <PlayIcon /> Play the lemma <span lang="grc">{word.lemma}</span>{" "}
+              <span className="ipa">/{lemma.ipa}/</span>
+            </button>
+          )}
+        </p>
+      )}
+      {failed && (
+        <p className="error" role="alert">
+          Couldn't play the audio. Check your connection and try again.{" "}
+          <button type="button" className="text-button" onClick={() => say(failed)}>
+            Try again
+          </button>
+        </p>
+      )}
+      <dl>
+        {parse && (
+          <div>
+            <dt>Parsing</dt>
+            <dd>{parse}</dd>
+          </div>
+        )}
+        {word.english && (
+          <div>
+            <dt>In the English</dt>
+            <dd>{word.english}</dd>
+          </div>
+        )}
+        {used && (
+          <div>
+            <dt>Sense used here</dt>
+            <dd>
+              <SenseText s={used} />
+            </dd>
+          </div>
+        )}
+        {lemma?.lexicon && (
+          <div>
+            <dt>Lexicon gloss</dt>
+            <dd>{lemma.lexicon}</dd>
+          </div>
+        )}
+        {word.notes?.map((note) => (
+          <div key={note}>
+            <dt>Note</dt>
+            <dd>{note}</dd>
+          </div>
+        ))}
+      </dl>
+      {others.length > 0 && (
+        <details>
+          <summary>
+            {used ? "Other senses" : "Senses"} ({others.length})
+          </summary>
+          <ul>
+            {others.map((s) => (
+              <li key={s.sense}>
+                <SenseText s={s} />
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+      {word.lemma && (
+        <p className="every">
+          <a href={concordanceHref(word.lemma)}>
+            Every use of <span lang="grc">{word.lemma}</span>
+          </a>
+        </p>
+      )}
+    </section>
+  );
+}

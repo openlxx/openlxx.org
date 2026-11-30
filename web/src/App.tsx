@@ -2,6 +2,7 @@ import { Home } from "./Home";
 import { Layout } from "./Layout";
 import type { Page } from "./page";
 import { BookIndex, BookPage, ChapterPage } from "./Reading";
+import { StudyPage } from "./Study";
 
 export function App({ page }: { page: Page }) {
   return (
@@ -12,8 +13,10 @@ export function App({ page }: { page: Page }) {
         <BookIndex books={page.books} />
       ) : page.kind === "book" ? (
         <BookPage book={page.book} />
-      ) : (
+      ) : page.kind === "chapter" ? (
         <ChapterPage chapter={page.chapter} />
+      ) : (
+        <StudyPage chapter={page.chapter} />
       )}
     </Layout>
   );
@@ -43,6 +46,11 @@ export function head(page: Page): { title: string; description: string } {
       return {
         title: `${page.chapter.title}: ${site}`,
         description: `${page.chapter.title} in literal English from the Septuagint, with the Greek alongside.`,
+      };
+    case "study":
+      return {
+        title: `${page.chapter.title}, word by word: ${site}`,
+        description: `${page.chapter.title} in the Septuagint's Greek, word by word, with each word's English, lemma, parsing and Koine audio.`,
       };
   }
 }

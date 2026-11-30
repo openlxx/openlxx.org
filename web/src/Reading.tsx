@@ -3,11 +3,11 @@
 // without JavaScript; the Greek-alongside switch is a checkbox the CSS
 // follows, and the script only remembers it from page to page.
 import { useEffect, useRef } from "react";
-import { READ, type Book, type Chapter, type ChapterLink } from "./page";
+import { READ, studyHref, type Book, type Chapter, type ChapterLink } from "./page";
 
 const GREEK_KEY = "openlxx.showGreek";
 
-function Crumbs({ book }: { book?: { href: string; english: string } }) {
+export function Crumbs({ book }: { book?: { href: string; english: string } }) {
   return (
     <nav className="crumbs" aria-label="Breadcrumb">
       <ol>
@@ -24,7 +24,7 @@ function Crumbs({ book }: { book?: { href: string; english: string } }) {
   );
 }
 
-const DRAFT_NOTE = (
+export const DRAFT_NOTE = (
   <>
     The English is the hyper-literal layer, generated from the Greek by rules and a concordance and
     not yet reviewed. Words in [brackets] are supplied; the Greek has no word for them. See the{" "}
@@ -116,7 +116,7 @@ function GreekToggle() {
   );
 }
 
-const names = (links: ChapterLink[]) =>
+export const names = (links: ChapterLink[]) =>
   links.map((l, i) => (
     <span key={l.href}>
       {i > 0 && ", "}
@@ -135,6 +135,9 @@ export function ChapterPage({ chapter }: { chapter: Chapter }) {
       ) : (
         <p className="note">{DRAFT_NOTE}</p>
       )}
+      <p className="edition">
+        <a href={studyHref(chapter.book.slug, chapter.label)}>Study this chapter word by word</a>
+      </p>
       <GreekToggle />
       <div className="verses">
         {chapter.items.map((item, i) =>
