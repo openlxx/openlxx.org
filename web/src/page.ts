@@ -186,6 +186,8 @@ export interface DataTable {
 export interface DataInfo {
   gz: DataFile;
   schema: DataFile;
+  /** The English as plain text (web/plaintext.ts). */
+  txt: DataFile;
   /** The database unpacked. */
   sqliteBytes: number;
   /** meta.updated: the latest transcription date. */
@@ -272,7 +274,7 @@ export const concordanceHref = (lemma: string) =>
 /** The pronunciation guide. */
 export const LISTEN = "/listen/";
 
-/** The data page and the download: /data/, /data/gsb.sqlite.gz, /data/schema.sql. */
+/** The data page and the download: /data/, /data/gsb.sqlite.gz, /data/schema.sql, /data/gsb.txt. */
 export const DATA = "/data/";
 
 /** The search page: /search/?q=κῆτος&kind=lemma, answered by the server. */
