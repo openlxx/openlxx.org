@@ -24,6 +24,7 @@ make gsb/audio/check  # fail if a file is missing, stale or unused
 | `assets/bible/gsb/audio/word/*.mp3` | the audio, served at `/assets/bible/gsb/audio/word/` |
 | `gsb/audio/words.tsv` | generated: what each file was made from (phonemes and settings), so a run remakes only what changed |
 | `data/audio/NN-<book>.tsv` on the site | written by `make gsb/site`: each word and lemma of one book, as printed, with its IPA and file, where the file exists; the popup reads its book's file |
+| `study/listen/` on the site | written by `make gsb/site`: each sound rule with the most used words that follow it, to check the audio by ear (rules listed in `%listen-rules` in `scripts/gsb-site.scm`; keep them in step with this file) |
 
 ## Keys: which spellings share a file
 
