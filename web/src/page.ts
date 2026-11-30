@@ -165,6 +165,31 @@ export interface Listen {
   settings: string;
 }
 
+/** A file to download, under DATA. */
+export interface DataFile {
+  href: string;
+  bytes: number;
+}
+
+/** A table or view of the database, with its rows (tables only) and what it holds. */
+export interface DataTable {
+  name: string;
+  view: boolean;
+  rows?: number;
+  about: string;
+}
+
+/** The data page (web/data.ts). */
+export interface DataInfo {
+  gz: DataFile;
+  schema: DataFile;
+  /** The database unpacked. */
+  sqliteBytes: number;
+  /** meta.updated: the latest transcription date. */
+  updated: string;
+  tables: DataTable[];
+}
+
 export type Page =
   | { kind: "home"; stats: Stats }
   /** The reading text's book index, or with study, the study edition's. */
@@ -178,7 +203,9 @@ export type Page =
   /** The search page, rendered by the server for each query (web/search.ts). */
   | { kind: "search"; search: Search }
   /** The pronunciation guide, static. */
-  | { kind: "listen"; listen: Listen };
+  | { kind: "listen"; listen: Listen }
+  /** The data download and what is in it, static. */
+  | { kind: "data"; data: DataInfo };
 
 /** What a search looks in: Greek words as printed, lemmas, or the English. */
 export type SearchKind = "greek" | "lemma" | "english";
@@ -241,6 +268,9 @@ export const concordanceHref = (lemma: string) =>
 
 /** The pronunciation guide. */
 export const LISTEN = "/listen/";
+
+/** The data page and the download: /data/, /data/gsb.sqlite.gz, /data/schema.sql. */
+export const DATA = "/data/";
 
 /** The search page: /search/?q=κῆτος&kind=lemma, answered by the server. */
 export const SEARCH = "/search/";
