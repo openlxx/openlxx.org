@@ -517,8 +517,8 @@ describe("details", () => {
         '(readable "x")'
       )
     ).toEqual([
-      't.scm: john.1.2: segment "start" renders ἀρχή (word 4) but holds none of its glosses for sense beginning (the default: first listed) ("beginning"); use the concordance gloss, name another sense (4 <sense>), or add a form/sense in data/lexicon/glosses.scm',
-      't.scm: john.1.2: segment "God." renders ὁ (word 6) but holds none of its glosses for sense the (the default: first listed) ("the"); use the concordance gloss, name another sense (6 <sense>), or add a form/sense in data/lexicon/glosses.scm',
+      't.scm: john.1.2: segment "start" renders ἀρχή (word 4) but holds none of its glosses for sense beginning (the default: first listed) ("beginning"); use the concordance gloss, name another sense (4 <sense>), or add a form/sense in data/lexicon/glosses/',
+      't.scm: john.1.2: segment "God." renders ὁ (word 6) but holds none of its glosses for sense the (the default: first listed) ("the"); use the concordance gloss, name another sense (6 <sense>), or add a form/sense in data/lexicon/glosses/',
     ]);
   });
 

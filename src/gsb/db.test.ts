@@ -98,9 +98,10 @@ describe("gsb-db on a two-verse tree", () => {
         "gen.1.2\t2\t\tγῆ\t.\tγῆ\tG1093\t\tlemma?,bracket\n"
     );
     put(
-      "data/lexicon/glosses/01-alpha.scm",
-      '(lemma "ἐν" (sense in (gloss "in") (why "w")))\n' +
-        '(lemma "ἀρχή" (sense beginning (gloss "beginning") (why "God\'s \'first\' word")))\n'
+      "data/lexicon/glosses/01-alpha.yaml",
+      "# yaml-language-server: $schema=../../schema/glosses.schema.json\n" +
+        '- lemma: "ἐν"\n  senses:\n    - sense: in\n      gloss: ["in"]\n      why: "w"\n' +
+        '- lemma: "ἀρχή"\n  senses:\n    - sense: beginning\n      gloss: ["beginning"]\n      why: "God\'s \'first\' word"\n'
     );
     put(
       "data/translation/01-gen/001.scm",
@@ -219,7 +220,13 @@ describe("gsb-db on a two-verse tree", () => {
     try {
       mkdirSync(join(bad, "data/lexicon/glosses"), { recursive: true });
       writeFileSync(join(bad, "data/books.tsv"), "nn\tid\n");
-      writeFileSync(join(bad, "data/lexicon/glosses/01-alpha.scm"), '(lemma "ἐν")\n');
+      writeFileSync(
+        join(bad, "data/lexicon/glosses/01-alpha.yaml"),
+        "# yaml-language-server: $schema=../../schema/glosses.schema.json\n" +
+          '- lemma: "ἐν"\n  senses:\n    - sense: in\n      gloss: ["in"]\n      why: "w"\n'.repeat(
+            2
+          )
+      );
       const lines: string[] = [];
       await inDir(bad, async () => {
         await expect(buildDatabase("x.sqlite", { say: (l) => lines.push(l) })).rejects.toThrow(
@@ -227,8 +234,18 @@ describe("gsb-db on a two-verse tree", () => {
         );
       });
       expect(lines).toEqual([
-        'data/lexicon/glosses/: lemma ἐν has no senses; add (sense <name> (gloss "...") (why "..."))',
+        "data/lexicon/glosses/: lemma ἐν is listed twice; merge its senses into the first entry",
       ]);
+      // a file its schema rejects stops the build before that, naming the place
+      writeFileSync(
+        join(bad, "data/lexicon/glosses/01-alpha.yaml"),
+        '# yaml-language-server: $schema=../../schema/glosses.schema.json\n- lemma: "ἐν"\n  senses: []\n'
+      );
+      await inDir(bad, async () => {
+        await expect(buildDatabase("x.sqlite")).rejects.toThrow(
+          "data/lexicon/glosses/01-alpha.yaml: /0/senses: must NOT have fewer than 1 items"
+        );
+      });
     } finally {
       rmSync(bad, { recursive: true, force: true });
     }

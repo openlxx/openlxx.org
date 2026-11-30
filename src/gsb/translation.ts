@@ -1,7 +1,7 @@
 // The Greek Source Bible's translation files and the checks on them: reading
 // the book list and the Greek tables (data/books.tsv, data/greek/*.tsv), the
-// concordance (data/lexicon/glosses/*.scm), the readable layer's avoid list
-// (data/lexicon/readable-avoid.scm) and the chapter files
+// concordance (data/lexicon/glosses/*.yaml), the readable layer's avoid list
+// (data/lexicon/readable-avoid.yaml) and the chapter files
 // (data/translation/NN-<id>/CCC.scm), and checking each chapter against the
 // Greek and the concordance. The format and the rules are in
 // data/translation/README.md; ./check.ts is the command that runs them.
@@ -205,17 +205,14 @@ function senseField(sense: Datum[], key: string): Datum[] | F {
 const GLOSSES_DIR = "data/lexicon/glosses";
 
 /**
- * `gloss-files`: the concordance files, data/lexicon/glosses/*.scm in name
- * order (one per initial letter), or the older single
- * data/lexicon/glosses.scm.
+ * `gloss-files`: the concordance files, data/lexicon/glosses/*.yaml in name
+ * order (one per initial letter).
  */
 export function glossFiles(): string[] {
-  if (existsSync(GLOSSES_DIR)) {
-    return sortStrings(listDir(GLOSSES_DIR).filter((f) => f.endsWith(".scm"))).map(
-      (f) => GLOSSES_DIR + "/" + f
-    );
-  }
-  return existsSync("data/lexicon/glosses.scm") ? ["data/lexicon/glosses.scm"] : [];
+  if (!existsSync(GLOSSES_DIR)) return [];
+  return sortStrings(listDir(GLOSSES_DIR).filter((f) => f.endsWith(".yaml"))).map(
+    (f) => GLOSSES_DIR + "/" + f
+  );
 }
 
 /** `read-gloss-forms`: every (lemma ...) form of the concordance, file by file. */
@@ -621,7 +618,7 @@ function nameCounter(text: string): (name: string) => number {
   return (name) => h.get(name) ?? 0;
 }
 
-// ---- Words the readable layer avoids: data/lexicon/readable-avoid.scm --------
+// ---- Words the readable layer avoids: data/lexicon/readable-avoid.yaml -------
 //
 // (avoid "borne" (use "moving") (why "..."))
 
@@ -842,7 +839,7 @@ export function checkChapter(
       if (!sense) {
         return [
           e(
-            `lemma ${lemma} has no sense ${display(named)} (it has ${senses.map((s) => s.name.name).join(", ")}); fix the name or add the sense to data/lexicon/glosses.scm`
+            `lemma ${lemma} has no sense ${display(named)} (it has ${senses.map((s) => s.name.name).join(", ")}); fix the name or add the sense to data/lexicon/glosses/`
           ),
         ];
       }
@@ -856,7 +853,7 @@ export function checkChapter(
           : ` with its (cont ${display(n)}) part${plural(conts.length)} ${write(conts.join(" … "))}`;
       return [
         e(
-          `segment ${write(segmentText(seg))}${contPart} renders ${lemma} (word ${display(n)}) but holds none of its glosses for sense ${sense.name.name}${named !== false ? "" : " (the default: first listed)"} (${sense.glosses.map(write).join(", ")}); use the concordance gloss, name another sense (${display(n)} <sense>), or add a form/sense in data/lexicon/glosses.scm`
+          `segment ${write(segmentText(seg))}${contPart} renders ${lemma} (word ${display(n)}) but holds none of its glosses for sense ${sense.name.name}${named !== false ? "" : " (the default: first listed)"} (${sense.glosses.map(write).join(", ")}); use the concordance gloss, name another sense (${display(n)} <sense>), or add a form/sense in data/lexicon/glosses/`
         ),
       ];
     }
@@ -1011,7 +1008,7 @@ export function checkChapter(
         hasWord(text, word)
           ? [
               e(
-                `readable layer uses ${write(word)}; write ${write(use)} instead (${display(why)}; data/lexicon/readable-avoid.scm)`
+                `readable layer uses ${write(word)}; write ${write(use)} instead (${display(why)}; data/lexicon/readable-avoid.yaml)`
               ),
             ]
           : []

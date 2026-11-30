@@ -900,8 +900,8 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
   yield* insert(
     "readable_avoid",
     ["word", "use", "why"],
-    existsSync("data/lexicon/readable-avoid.scm")
-      ? parseAvoid(readForms("data/lexicon/readable-avoid.scm")).map((a) => [a.word, a.use, a.why])
+    existsSync("data/lexicon/readable-avoid.yaml")
+      ? parseAvoid(readForms("data/lexicon/readable-avoid.yaml")).map((a) => [a.word, a.use, a.why])
       : []
   );
   yield* insertTsv(

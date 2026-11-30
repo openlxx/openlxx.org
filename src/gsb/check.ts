@@ -1,7 +1,7 @@
 // The `make gsb/lint` command: check the Greek Source Bible translation files
 // (data/translation/) against the Greek tables (data/greek/), the concordance
 // (data/lexicon/glosses/) and the readable layer's avoid list
-// (data/lexicon/readable-avoid.scm); or, with --uses, list where a lemma is
+// (data/lexicon/readable-avoid.yaml); or, with --uses, list where a lemma is
 // used (`make gsb/uses LEMMA=...`). The rules live in ./translation.js; the
 // format is documented in data/translation/README.md.
 //
@@ -44,7 +44,7 @@ import {
 } from "./translation.js";
 
 const GLOSSES = "data/lexicon/glosses/";
-const AVOID = "data/lexicon/readable-avoid.scm";
+const AVOID = "data/lexicon/readable-avoid.yaml";
 
 /** What a run printed and its exit code. */
 export interface CheckResult {
@@ -173,7 +173,7 @@ function readConcordance(): [Datum[], string[]] {
     [
       ...bad,
       ...(files.length === 0
-        ? [`${GLOSSES}: no concordance files; it should hold one .scm file per initial letter`]
+        ? [`${GLOSSES}: no concordance files; it should hold one .yaml file per initial letter`]
         : []),
       ...checkGlossFiles(good).map((m) => GLOSSES + ": " + m),
     ],

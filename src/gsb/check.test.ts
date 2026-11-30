@@ -6,7 +6,8 @@ import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { check } from "./check.js";
 
-describe("gsb-check on data/", () => {
+// (reading and validating the YAML concordance takes seconds on a slow runner)
+describe("gsb-check on data/", { timeout: 60_000 }, () => {
   it("runs from the repo root", () => {
     expect(existsSync("data/translation")).toBe(true);
   });
