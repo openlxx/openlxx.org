@@ -513,14 +513,17 @@ export function bookProblems(
     return out;
   };
 
+  // The duplicate checks span the whole book, so a verse given twice is
+  // caught even across a missing or unfinished leaf.
+  // (c v) -> ((part leaf line) ...): common references that have text
+  const seen = new EqualMap<readonly [Chapter, number | string], [string, [number, number]][]>();
+  // (chapter verse) -> (leaf line): Swete's own numbers met
+  const sweteSeen = new EqualMap<readonly [Chapter, number | string], [number, number]>();
+
   // Sequence checks over the events of one run of consecutive leaves.
   const runProblems = (run: readonly LeafPage[]): Problem[] => {
     const opens = firstLeaf !== null && run[0][0] === firstLeaf;
     const ends = lastLeaf !== null && run[run.length - 1][0] === lastLeaf;
-    // (c v) -> ((part leaf line) ...): common references that have text
-    const seen = new EqualMap<readonly [Chapter, number | string], [string, [number, number]][]>();
-    // (chapter verse) -> (leaf line): Swete's own numbers met
-    const sweteSeen = new EqualMap<readonly [Chapter, number | string], [number, number]>();
     let lastLetter: string | null = null;
     let numbered: [Chapter, V] | null = null;
     let inTitle = false;
@@ -812,7 +815,7 @@ export function bookProblems(
       ...lineProblems(leaf, page),
     ]),
     ...runs.flatMap(runProblems),
-    // Say where the order and duplicate checks were cut short.
+    // Say where the order checks were cut short.
     ...pages.slice(0, -1).flatMap(([pl, pp], i): Problem[] => {
       const q = pages[i + 1];
       return pl + step === q[0] && !isDone(pp)
@@ -821,7 +824,7 @@ export function bookProblems(
               q[0],
               0,
               "warn",
-              `order and duplicate checks against earlier leaves skipped: leaf ${pl} is unfinished (they run once it is done)`,
+              `order checks against earlier leaves skipped: leaf ${pl} is unfinished (they run once it is done)`,
             ],
           ]
         : [];

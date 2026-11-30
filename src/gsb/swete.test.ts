@@ -426,7 +426,7 @@ describe("verse numbering the Septuagint way", () => {
       [
         41,
         "warn",
-        "order and duplicate checks against earlier leaves skipped: leaf 40 is unfinished (they run once it is done)",
+        "order checks against earlier leaves skipped: leaf 40 is unfinished (they run once it is done)",
       ],
     ]);
     expect(
@@ -439,7 +439,7 @@ describe("verse numbering the Septuagint way", () => {
       [
         42,
         "warn",
-        "order and duplicate checks against earlier leaves skipped: leaf 41 is unfinished (they run once it is done)",
+        "order checks against earlier leaves skipped: leaf 41 is unfinished (they run once it is done)",
       ],
     ]);
     expect(
@@ -453,6 +453,20 @@ describe("verse numbering the Septuagint way", () => {
         1
       ).filter((p) => p[2] === "fail").length
     ).toBe(1);
+  });
+
+  it("catches a verse given twice across a missing leaf", () => {
+    const fails = bookProblems(
+      [
+        page(40, "# s leaf 0040\n# box 1 2 3 4\n# done 2026-11-27 swete-2\n{C1}{1}α.\n"),
+        page(42, "# s leaf 0042\n# box 1 2 3 4\n# done 2026-11-27 swete-2\n{C1}{1}β.\n"),
+      ],
+      null,
+      null,
+      1
+    ).filter((p) => p[2] === "fail");
+    expect(fails.map((p) => p[0])).toEqual([42, 42]);
+    expect(fails.every((p) => p[3].includes("already at leaf 40 line 1"))).toBe(true);
   });
 });
 
