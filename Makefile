@@ -155,15 +155,17 @@ fix/ts: ## Fix TypeScript lint and format errors
 ##@ Deployment
 
 # These targets run *on the server*, over SSH from the CD workflow. Override any
-# of them on the command line, e.g. `make deploy SERVER_NAME=app.example.com`.
+# of them on the command line, e.g. `make deploy APP_PORT=3001`.
 #
-# CHANGE ME: SERVICE_NAME names the systemd unit, the nginx site, the log files,
-# and /etc/<name>/<name>.env. SERVER_NAME is the hostname nginx answers for and
-# the one certbot issues a certificate for; `example.com` is a placeholder and
-# will not work. Renaming the service needs no file renames under etc/ — every
-# template there substitutes @SERVICE_NAME@ at install time.
-SERVICE_NAME ?= app
-SERVER_NAME ?= _
+# SERVICE_NAME names the systemd unit, the nginx site, the log files and
+# /etc/<name>/<name>.env. SERVER_NAME is the site's one canonical hostname: nginx
+# serves the app there, and the certificate is named after it. SERVER_ALIASES
+# are the other names the site answers to; they redirect, keeping the path, to
+# https://$(SERVER_NAME). Every template under etc/ substitutes these at
+# install time, so renaming needs no file renames.
+SERVICE_NAME ?= openlxx
+SERVER_NAME ?= openlxx.org
+SERVER_ALIASES ?= www.openlxx.org openseptuagint.org www.openseptuagint.org
 DEPLOY_BRANCH ?= main
 DEPLOY_DIR ?= $(CURDIR)
 DEPLOY_USER ?= $(shell id -un)
@@ -194,6 +196,7 @@ RENDER = sed \
 	-e 's|@DEPLOY_DIR@|$(DEPLOY_DIR)|g' \
 	-e 's|@DEPLOY_USER@|$(DEPLOY_USER)|g' \
 	-e 's|@SERVER_NAME@|$(SERVER_NAME)|g' \
+	-e 's|@SERVER_ALIASES@|$(SERVER_ALIASES)|g' \
 	-e 's|@APP_HOST@|$(APP_HOST)|g' \
 	-e 's|@APP_PORT@|$(APP_PORT)|g' \
 	-e 's|@NODE_BIN@|$(NODE_BIN)|g' \
@@ -209,7 +212,7 @@ deploy: deploy/pull deploy/node ## Deploy on this host: sync, install Node, chec
 	$(MAKE) -C $(DEPLOY_DIR) deploy/release
 
 .PHONY: deploy/release
-deploy/release: deploy/doctor deploy/build deploy/nginx deploy/systemd ## Check, build, and install configs without syncing
+deploy/release: deploy/doctor deploy/build deploy/nginx deploy/systemd deploy/tls-auto ## Check, build, install configs and certificates, without syncing
 	echo "Deployed $(SERVICE_NAME) from $$(git -C $(DEPLOY_DIR) rev-parse --short HEAD)"
 
 .PHONY: deploy/pull
@@ -296,39 +299,63 @@ deploy/nginx: ## Install the nginx site and reload nginx
 	$(SUDO) systemctl reload nginx
 
 .PHONY: deploy/tls
-deploy/tls: ## Issue a Let's Encrypt certificate for $(SERVER_NAME), then switch to HTTPS
-	if [ "$(SERVER_NAME)" = "_" ] || [ "$(SERVER_NAME)" = "example.com" ]; then
-		echo "Error: SERVER_NAME is '$(SERVER_NAME)', which is a placeholder, not your hostname."
-		echo "Re-run as: make deploy/tls SERVER_NAME=app.your-domain.com CERTBOT_EMAIL=you@your-domain.com"
-		exit 1
-	fi
+deploy/tls: ## Issue or extend the Let's Encrypt certificate now, then switch to HTTPS (CERTBOT_EMAIL optional)
+	$(MAKE) deploy/tls-auto TLS_REQUIRED=1
+
+# Run by every deploy. Finds which of $(SERVER_NAME) $(SERVER_ALIASES) already
+# reach this server, by serving a token from the ACME webroot and fetching it
+# back through each name (no outside service is asked for this host's
+# address), then has certbot issue, extend (--expand) or keep the certificate
+# for exactly those names. Until DNS points here, or if issuance fails, the
+# site stays on HTTP and the deploy still succeeds; with TLS_REQUIRED=1
+# (make deploy/tls) a failure is an error instead. Without CERTBOT_EMAIL the
+# account is registered with no email, which Let's Encrypt allows; set it to
+# get expiry notices.
+TLS_REQUIRED ?=
+.PHONY: deploy/tls-auto
+deploy/tls-auto: ## Get or extend the certificate for the names that point here (run by deploy)
+	fail() { echo "tls: $$1"; if [ -n "$(TLS_REQUIRED)" ]; then exit 1; fi; exit 0; }
 	if ! command -v certbot >/dev/null 2>&1; then
-		echo "Error: certbot is not installed."
-		echo "Run: $(SUDO) apt-get install -y certbot"
-		exit 1
+		fail "certbot is not installed (sudo apt-get install -y certbot); staying on HTTP"
 	fi
-	if [ -z "$(CERTBOT_EMAIL)" ]; then
-		echo "Error: CERTBOT_EMAIL is not set; Let's Encrypt needs it for expiry notices."
-		echo "Re-run as: make deploy/tls SERVER_NAME=$(SERVER_NAME) CERTBOT_EMAIL=you@your-domain.com"
-		exit 1
-	fi
-	# The HTTP site must already be serving $(ACME_WEBROOT) for the challenge.
-	$(MAKE) deploy/nginx
-	# certonly, so certbot issues the certificate and never edits nginx config.
-	# --cert-name targets the existing lineage instead of creating a -0001
-	# duplicate, which is what makes this safe to re-run and safe to point at a
-	# certificate that was first issued through the nginx plugin.
-	$(SUDO) certbot certonly \
+	challenges=$(ACME_WEBROOT)/.well-known/acme-challenge
+	token="openlxx-$$(date +%s)-$$$$"
+	$(SUDO) install -d -m 0755 "$$challenges"
+	echo "$$token" | $(SUDO) tee "$$challenges/$$token" >/dev/null
+	trap '$(SUDO) rm -f -- "$$challenges/$$token"' EXIT
+	names=""
+	for name in $(SERVER_NAME) $(SERVER_ALIASES); do
+		if [ "$$(curl -fsS --max-time 10 "http://$$name/.well-known/acme-challenge/$$token" 2>/dev/null)" = "$$token" ]; then
+			names="$$names $$name"
+		else
+			echo "tls: $$name does not reach this server yet (check its DNS A/AAAA records)"
+		fi
+	done
+	case " $$names " in
+		*" $(SERVER_NAME) "*) ;;
+		*) fail "$(SERVER_NAME) must point here before a certificate can be issued; staying on HTTP" ;;
+	esac
+	domains=""
+	for name in $$names; do domains="$$domains --domain $$name"; done
+	echo "tls: certificate for$$names"
+	# certonly: certbot manages the certificate and never edits nginx config.
+	# --cert-name keeps one lineage named after SERVER_NAME; --expand adds names
+	# that start resolving later; --keep-until-expiring makes an unchanged set a
+	# no-op, so this is safe on every deploy.
+	if ! $(SUDO) certbot certonly \
+		--non-interactive \
 		--webroot \
 		--webroot-path $(ACME_WEBROOT) \
 		--cert-name $(SERVER_NAME) \
-		--domain $(SERVER_NAME) \
-		--email $(CERTBOT_EMAIL) \
+		$$domains \
+		$(if $(CERTBOT_EMAIL),--email $(CERTBOT_EMAIL) --no-eff-email,--register-unsafely-without-email) \
 		--agree-tos \
-		--no-eff-email \
+		--expand \
 		$(if $(CERTBOT_FORCE),--force-renewal,--keep-until-expiring) \
-		--deploy-hook 'systemctl reload nginx'
-	# Now that the certificate exists, this installs the HTTPS config.
+		--deploy-hook 'systemctl reload nginx'; then
+		fail "certbot could not issue the certificate; staying on HTTP"
+	fi
+	# With the certificate in place this installs (or keeps) the HTTPS config.
 	$(MAKE) deploy/nginx
 
 .PHONY: deploy/systemd
@@ -384,6 +411,10 @@ deploy/doctor: ## Check that this host can be deployed to
 		"this deployment needs a systemd host"
 	check "nginx installed" "command -v nginx" \
 		"install nginx, e.g. 'sudo apt-get install -y nginx'"
+	check "certbot installed" "command -v certbot" \
+		"install certbot, e.g. 'sudo apt-get install -y certbot' (etc/bootstrap.sh does)"
+	check "curl installed" "command -v curl" \
+		"install curl, e.g. 'sudo apt-get install -y curl' (etc/bootstrap.sh does)"
 	check "passwordless sudo" "$(SUDO) -n true" \
 		"grant NOPASSWD sudo to $(DEPLOY_USER) so CD can run unattended"
 	check "unit template" "[ -f ./etc/systemd/app.service ]" \

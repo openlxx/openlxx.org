@@ -33,35 +33,54 @@ things: systemd supervises the Node process on `127.0.0.1:3000`, and nginx
 serves port 80/443 and proxies to it. Nothing else — no containers, no process
 manager.
 
-**This ships disabled.** `.github/workflows/cd.yml` is gated on the `CD_ENABLED`
-repository variable, so a fresh copy of the template never deploys anywhere. See
-[Enabling CD](#enabling-cd) below.
+### Going live
 
-### Change these first
+Everything is set for openlxx.org. What is left is a server, DNS and one
+secret:
 
-Every deployment value in the template is a placeholder. `example.com` is not
-your server — deploying without replacing it will fail against a domain you do
-not own.
+1. **Create a server**: Debian or Ubuntu with systemd, ports 22, 80 and 443
+   open.
+2. **Make a deploy key** on your own machine:
+   `ssh-keygen -t ed25519 -f openlxx-deploy -C openlxx-deploy -N ''`.
+3. **Prepare the server** with [etc/bootstrap.sh](etc/bootstrap.sh), as root,
+   giving it the key's public half:
 
-- `SERVICE_NAME` — names the unit, nginx site, and log files. Ships as `app`;
-  set it in the `Makefile`.
-- `SERVER_NAME` — the hostname nginx answers for and certbot issues a
-  certificate for. Ships as `_` in the `Makefile`, `example.com` in CD; set the
-  `SERVER_NAME` repository variable.
-- `SSH_HOST` — the host CD connects to. Ships as `example.com`; set the
-  `SSH_HOST` repository variable.
-- `SSH_USER` — the deploy user. Ships as `deploy`; set the `SSH_USER`
-  repository variable.
-- `DEPLOY_DIR` — the checkout on the server. Ships as `/srv/app`; set the
-  `DEPLOY_DIR` repository variable.
-- `APP_PORT` — the port the app listens on. Ships as `3000`; set the `APP_PORT`
-  repository variable.
+   ```sh
+   url=https://raw.githubusercontent.com/openlxx/openlxx.org/main/etc/bootstrap.sh
+   curl -fsSL "$url" | sudo bash -s -- "$(cat openlxx-deploy.pub)"
+   ```
 
-Renaming the service takes one `Makefile` edit: nothing under `etc/` needs
-renaming, because every template there substitutes `@SERVICE_NAME@` at install
-time.
+   It installs git, make, a C toolchain, nginx, certbot and curl, creates the
+   `deploy` user with passwordless sudo and the key, installs nvm, opens the
+   firewall if ufw is present, and clones the repository to `/srv/openlxx`.
+   Running it again is safe.
+
+4. **Point DNS at the server**: A records (and AAAA, if it has IPv6) for
+   `openlxx.org`, `www.openlxx.org`, `openseptuagint.org` and
+   `www.openseptuagint.org`.
+5. **Add the secret** `SSH_PRIVATE_KEY` to the repository (Settings → Secrets
+   and variables → Actions) with the contents of `openlxx-deploy`, the private
+   half.
+6. **Deploy**: push to `main`, or run the Continuous Deployment workflow from
+   the Actions tab. The deploy installs Node, builds, installs the nginx site and
+   the systemd service, and, once DNS reaches the server, gets the TLS
+   certificate and switches to HTTPS on its own.
+
+The site's names, all in the `Makefile`:
+
+- `SERVER_NAME` (`openlxx.org`): the canonical site, where the app is served
+  and after which the certificate is named.
+- `SERVER_ALIASES` (`www.openlxx.org openseptuagint.org
+www.openseptuagint.org`): the other names. Over HTTPS they redirect
+  permanently, keeping the path, to `https://openlxx.org`; over HTTP every name
+  does. It must not be empty while the HTTPS config is in use.
+- `SERVICE_NAME` (`openlxx`): names the systemd unit, the nginx site, the log
+  files and `/etc/openlxx/openlxx.env`.
+- `DEPLOY_DIR` on the server: `/srv/openlxx` (set by CD and the bootstrap).
 
 ### Server prerequisites
+
+[etc/bootstrap.sh](etc/bootstrap.sh) sets all of this up. For reference:
 
 - Debian/Ubuntu with systemd
 - `nginx`
@@ -129,66 +148,65 @@ Run on the server, in order:
 Useful overrides:
 
 ```sh
-make deploy SERVER_NAME=app.your-domain.com APP_PORT=3000
+make deploy APP_PORT=3001         # override a default
 make deploy/release   # rebuild and reinstall without pulling
 make deploy/status    # unit status plus recent logs
 make deploy/logs      # journalctl -f
 ```
 
-### Enabling CD
+### Continuous deployment
 
-[cd.yml](.github/workflows/cd.yml) is the same flow on every push to `main`: it
-loads the deploy key, then SSHes in and runs `make deploy`. All of the deploy
-logic lives in the `Makefile`, so it behaves identically by hand.
+[cd.yml](.github/workflows/cd.yml) runs on every push to `main`: it loads the
+deploy key, SSHes in and runs `make deploy`. All of the deploy logic lives in
+the `Makefile`, so it behaves the same by hand.
 
-The job carries `if: vars.CD_ENABLED == 'true'`, so until you opt in, every run
-shows up in the Actions tab as skipped. To enable it:
+It deploys once the `SSH_PRIVATE_KEY` secret exists. Until then each run skips
+with a notice. No repository variables are needed; these are optional:
 
-1. Fill in the repository secrets: `SSH_PRIVATE_KEY` (a deploy key the server
-   accepts) and `SSH_KNOWN_HOSTS` (the output of `ssh-keyscan -H <host>`). Without
-   `SSH_KNOWN_HOSTS` the workflow warns and trusts whatever key the host presents.
-2. Fill in the repository variables from the table above: `SSH_USER`, `SSH_HOST`,
-   `SERVER_NAME`, `DEPLOY_DIR`, `APP_PORT`.
-3. Set the `CD_ENABLED` repository variable to `true`.
-
-To disable it again, unset `CD_ENABLED` — or disable the whole workflow from the
-Actions tab, which also stops the skipped runs from appearing.
+- `SSH_PRIVATE_KEY` (secret, required): the deploy key's private half.
+- `SSH_KNOWN_HOSTS` (secret): the output of `ssh-keyscan -H openlxx.org`, to
+  pin the host key. Without it the key is trusted on first use each run, with a
+  warning.
+- `SSH_HOST` (variable): an address other than `openlxx.org`, such as the
+  server's IP before DNS is set.
+- `CERTBOT_EMAIL` (variable): an email for Let's Encrypt expiry notices.
+- `CD_ENABLED` (variable): `false` stops deploys.
+- `SSH_USER`, `SERVER_NAME`, `DEPLOY_DIR`, `APP_PORT` (variables): override
+  `deploy`, `openlxx.org`, `/srv/openlxx` and `3000`.
 
 ### TLS
 
-This repo owns the nginx config; certbot owns only the certificate. That split is
-deliberate: `certbot --nginx` rewrites the installed site file, which the next
-deploy would overwrite and break TLS. So certbot runs in `certonly --webroot`
-mode instead, answering challenges from `/var/www/certbot` — which both site
-configs serve — and never touching nginx config at all.
+This repo owns the nginx config; certbot owns only the certificate. That split
+is deliberate: `certbot --nginx` rewrites the installed site file, which the
+next deploy would overwrite and break TLS. So certbot runs in `certonly
+--webroot` mode instead, answering challenges from `/var/www/certbot`, which
+both site configs serve, and never touches nginx config.
 
-Once DNS points at the box:
-
-```sh
-make deploy/tls SERVER_NAME=app.your-domain.com CERTBOT_EMAIL=you@your-domain.com
-```
-
-That installs the HTTP config, issues the certificate, then reinstalls as HTTPS.
-Every later `make deploy` sees the certificate and keeps serving the TLS config,
-so the switch survives deploys with nothing further to do.
-
-Renewal is certbot's own systemd timer. The `--deploy-hook` registered at
-issuance reloads nginx after each renewal.
-
-**Migrating a certificate first issued with `certbot --nginx`:** the certificate
-itself is fine and gets picked up on the next deploy, but its renewal config
-still names the nginx authenticator and installer, so renewals would keep editing
-nginx. Certbot only rewrites that config when it actually issues, so force one
-reissue:
+Every deploy runs `make deploy/tls-auto`. It checks which of `openlxx.org` and
+its aliases already reach the server, by serving a token from the challenge
+directory and fetching it back through each name, then has certbot issue,
+extend or keep one certificate (named `openlxx.org`) for exactly those names.
+So the first deploy after DNS points here switches the site to HTTPS, and a
+name whose DNS is set later is added by the next deploy. If DNS is not there
+yet, or issuance fails, the site keeps serving HTTP and the deploy succeeds.
+To insist on HTTPS now, with failures reported as errors:
 
 ```sh
-make deploy/tls SERVER_NAME=app.your-domain.com \
-  CERTBOT_EMAIL=you@your-domain.com CERTBOT_FORCE=1
+make deploy/tls                     # on the server
+make deploy/tls CERTBOT_EMAIL=you@example.org   # with expiry notices
 ```
 
-Confirm with `sudo certbot certificates` and check that
-`/etc/letsencrypt/renewal/app.your-domain.com.conf` now reads
-`authenticator = webroot` with no `installer = nginx`.
+Without `CERTBOT_EMAIL` the Let's Encrypt account is registered with no email,
+which Let's Encrypt allows; renewal does not depend on it. Renewal is certbot's
+own systemd timer, and the `--deploy-hook` registered at issuance reloads nginx
+after each renewal.
+
+**Migrating a certificate first issued with `certbot --nginx`:** its renewal
+config still names the nginx authenticator and installer, so renewals would keep
+editing nginx. Force one reissue with `make deploy/tls CERTBOT_FORCE=1`, then
+confirm with `sudo certbot certificates` that
+`/etc/letsencrypt/renewal/openlxx.org.conf` reads `authenticator = webroot` with
+no `installer = nginx`.
 
 ## License
 
