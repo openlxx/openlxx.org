@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Greek Source Bible translation chapter or book notes",
+  "description": "data/translation/NN-<id>/CCC.yaml (notes and verses) and book.yaml (notes only). Format: data/translation/README.md.",
+  "type": "array",
+  "items": { "oneOf": [{ "$ref": "#/$defs/note" }, { "$ref": "#/$defs/verse" }] },
+  "$defs": {
+    "note": {
+      "type": "object",
+      "properties": { "note": { "$ref": "segments.schema.json#/$defs/text" } },
+      "required": ["note"],
+      "additionalProperties": false
+    },
+    "verse": {
+      "type": "object",
+      "properties": {
+        "verse": { "$ref": "segments.schema.json#/$defs/verseNumber" },
+        "status": { "$ref": "segments.schema.json#/$defs/status" },
+        "literal": { "$ref": "segments.schema.json#/$defs/literal" },
+        "readable": {
+          "description": "The readable English, as one string or as segments aligned to the Greek.",
+          "oneOf": [{ "type": "string" }, { "$ref": "segments.schema.json#/$defs/segments" }]
+        },
+        "untranslated": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "word": { "$ref": "segments.schema.json#/$defs/wordNumber" },
+              "why": { "$ref": "segments.schema.json#/$defs/text" }
+            },
+            "required": ["word", "why"],
+            "additionalProperties": false
+          }
+        },
+        "notes": {
+          "description": "Notes on the verse: a string, or {word: N, note: \"...\"} for a note on one Greek word.",
+          "type": "array",
+          "items": {
+            "oneOf": [
+              { "$ref": "segments.schema.json#/$defs/text" },
+              {
+                "type": "object",
+                "properties": {
+                  "word": { "$ref": "segments.schema.json#/$defs/wordNumber" },
+                  "note": { "$ref": "segments.schema.json#/$defs/text" }
+                },
+                "required": ["word", "note"],
+                "additionalProperties": false
+              }
+            ]
+          }
+        }
+      },
+      "required": ["verse", "status", "literal"],
+      "additionalProperties": false
+    }
+  }
+}

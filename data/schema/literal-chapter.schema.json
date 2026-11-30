@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Greek Source Bible generated literal chapter",
+  "description": "data/literal/NN-<id>/CCC.yaml, written by `npm run gsb:literal -- generate`: never edit. Format: data/literal/README.md.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "verse": { "$ref": "segments.schema.json#/$defs/verseNumber" },
+      "status": { "$ref": "segments.schema.json#/$defs/status" },
+      "literal": { "$ref": "segments.schema.json#/$defs/literal" }
+    },
+    "required": ["verse", "status", "literal"],
+    "additionalProperties": false
+  }
+}
