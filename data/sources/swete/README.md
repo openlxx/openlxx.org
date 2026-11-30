@@ -4,7 +4,7 @@ Our own transcription of the main text of H. B. Swete's edition of the
 Septuagint, made directly from public-domain page scans. No third-party digital
 text is a source of any character here.
 
-Status: in production. `./scripts/gsb-swete.sh status gen` shows which leaves
+Status: in production. `make gsb/swete/status BOOK=gen` shows which leaves
 are done. The procedure is `.claude/skills/gsb-transcribe/SKILL.md`.
 
 ## Files
@@ -24,7 +24,7 @@ can work at once. The generated files come from the done leaves only, from each
 book's first leaf up to the first leaf not yet done:
 
 ```sh
-./scripts/gsb-swete.sh merge
+make gsb/swete/merge   # npm run gsb:swete -- merge
 ```
 
 ## Scans and why they are public domain
@@ -40,7 +40,7 @@ the United States. Swete died in 1917, so the edition is also out of copyright
 wherever the term is life plus 70 (or even 100) years. The scans are
 mechanical reproductions and add no copyright. We record only identifiers and
 leaf numbers here; the images and OCR layers stay out of the repo
-(`./scripts/gsb-swete-fetch.sh` puts them in `~/.cache/gsb-swete`).
+(`npm run gsb:swete:fetch --` puts them in `~/.cache/gsb-swete`).
 
 ## Transcription conventions
 
@@ -486,7 +486,7 @@ per line (`#` lines below the header are comments). Markers:
 
 Lines starting with `#` are comments. A line ending in `-` continues on the next
 line, or on the next leaf's first line. Files are read in leaf order; a page
-that starts mid-verse continues it. `./scripts/gsb-swete-verses.sh PAGE-DIR`
+that starts mid-verse continues it. `npm run gsb:swete:verses -- PAGE-DIR`
 previews a table from every page in a directory.
 
 ## Method (version `swete-2`)
@@ -494,8 +494,9 @@ previews a table from every page in a directory.
 Three readings of each page, all from the page image, collated token by token;
 OCR is a list of places to look again, not a vote.
 
-1. **Fetch** (`./scripts/gsb-swete-fetch.sh VOL LEAF...`; `doctor` checks curl,
-   ffmpeg, Tesseract, the pinned `grc` model and Guile): the page image,
+1. **Fetch** (`npm run gsb:swete:fetch -- VOL LEAF...`; `doctor`, or
+   `make gsb/swete/doctor`, checks ffmpeg, Tesseract, the pinned `grc` model
+   and the cache): the page image,
    archive.org's hOCR for the leaf (**reading A**) and a fresh Tesseract 5 pass
    with `tessdata_best/grc` (**reading B**), all in `~/.cache/gsb-swete`.
 2. **Box**: the main-text box per leaf, excluding running head, margins and
@@ -504,7 +505,7 @@ OCR is a list of places to look again, not a vote.
    sliver of margin).
 3. **Reading C**: the transcriber reads the image in strips of five lines at
    full resolution and writes the page file.
-4. **Collate** (`./scripts/gsb-swete.sh collate`): A and B are cut to the box
+4. **Collate** (`npm run gsb:swete -- collate`): A and B are cut to the box
    (words whose left edge is in it; lines with too little Greek dropped; lines
    overlapping by more than half merged), normalized (spacing breathings before
    capitals, elision marks) and aligned with C by a weighted LCS. Differences
@@ -528,7 +529,7 @@ OCR is a list of places to look again, not a vote.
 Version `swete-pilot-1` (Genesis leaves 33–37, Daniel 522–525; the pilot's
 526-527 held only their first two lines and were redone with `swete-2`) did steps 1–4 by
 hand with throwaway scripts; its measured accuracy, cost and hazards are in the
-beads issue `ursinia-vff.6`.
+beads issue `ursinia-vff.6` in jamesaorson/ursinia, the project's first home.
 
 ## License
 

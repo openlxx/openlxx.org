@@ -6,10 +6,15 @@ every Greek word tagged and every translation decision recorded. It will be
 served at [openlxx.org](https://openlxx.org)
 ([openseptuagint.org](https://openseptuagint.org) redirects there).
 
-This repository is being migrated from
-[jamesaorson/ursinia](https://github.com/jamesaorson/ursinia), where the
-project lives under `gsb/` with Guile Scheme tooling, to TypeScript and React
-(see jamesaorson/ursinia#104).
+The project was migrated from
+[jamesaorson/ursinia](https://github.com/jamesaorson/ursinia), where it lived
+under `gsb/` with Guile Scheme tooling, to TypeScript and React (see
+jamesaorson/ursinia#104).
+
+The translation's data, its formats and the owner's standing decisions are in
+[`data/`](data/README.md); agents start with
+[`data/AGENTS.md`](data/AGENTS.md) and the `gsb-transcribe` and
+`gsb-translate` skills in [`.claude/skills/`](.claude/skills/README.md).
 
 The server side started from a TypeScript service template: Express, SQLite,
 Vitest, and a `Makefile` that covers everything from `make setup` to

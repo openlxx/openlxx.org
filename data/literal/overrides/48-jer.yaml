@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../schema/overrides.schema.json
-# Per-word overrides and pinned verses for Jeremiah (gsb/literal/README.md).
+# Per-word overrides and pinned verses for Jeremiah (data/literal/README.md).
 # - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
 #   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
 

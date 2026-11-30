@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../schema/glosses.schema.json
 # Greek Source Bible concordance, lemmas beginning with κ (accents ignored),
-# in Greek alphabetical order. Format: gsb/translation/README.md; generator
-# fields: gsb/literal/README.md. Checked by `make gsb/lint`.
+# in Greek alphabetical order. Format: data/translation/README.md; generator
+# fields: data/literal/README.md. Checked by `make gsb/lint`.
 
 - lemma: "Καάθ"
   senses:
@@ -5416,7 +5416,7 @@
       person: true
       anarthrous: "[the]"
       gloss: ["Lord", "lords"]
-      why: "Lord, the divine name. Without the article it stands in the Septuagint for the divine name; Κύριος ὁ θεός is \"the Lord God\" as one segment, with the Greek article (before θεός) carrying the English \"the\" (see the Genesis book notes). The default for every κύριος, capital or lower case (Swete's capital marks only the anarthrous name; gsb/literal/README.md \"κύριος\")."
+      why: "Lord, the divine name. Without the article it stands in the Septuagint for the divine name; Κύριος ὁ θεός is \"the Lord God\" as one segment, with the Greek article (before θεός) carrying the English \"the\" (see the Genesis book notes). The default for every κύριος, capital or lower case (Swete's capital marks only the anarthrous name; data/literal/README.md \"κύριος\")."
     - sense: master
       person: true
       gloss: ["lord", "lords"]

@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../schema/overrides.schema.json
-# Per-word overrides and pinned verses for Esther (gsb/literal/README.md).
+# Per-word overrides and pinned verses for Esther (data/literal/README.md).
 # - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
 #   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
 # Esther 3, B, 4, C

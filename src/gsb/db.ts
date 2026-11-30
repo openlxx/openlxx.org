@@ -7,8 +7,8 @@
 // half: its query helper and JSON writer for pages are not ported, nor is
 // anything that renders pages). The SQL text must stay identical, statement
 // for statement, to the text the Guile pipes into sqlite3, so that the two
-// databases dump alike (db.test.ts; `sqlite3 <db> .dump`). Two deliberate
-// differences: the `file` columns of form_analyses and literal_overrides name
+// databases dump alike (db.test.ts; `sqlite3 <db> .dump`). Deliberate
+// differences: the `meta` homepage is https://openlxx.org/; the `file` columns of form_analyses and literal_overrides name
 // the data files as they lie in this repository (data/literal/...), where the
 // Guile's say gsb/literal/...; and the symbol `empty` (the sense of κενός and
 // κατακενόω) is written 'empty', where the Guile wrote ''. Function names are the Guile names in
@@ -669,7 +669,7 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
         ["name", "Greek Source Bible"],
         ["short_name", "GSB"],
         ["description", DESCRIPTION],
-        ["homepage", "https://ursinia.net/bible/versions/gsb/"],
+        ["homepage", "https://openlxx.org/"],
         ["license", "CC0-1.0"],
         ["license_statement", CC0],
         ["updated", dates.length === 0 ? "" : sortStrings(dates).at(-1)!],

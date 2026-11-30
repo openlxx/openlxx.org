@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../schema/glosses.schema.json
 # Greek Source Bible concordance, lemmas beginning with α (accents ignored),
-# in Greek alphabetical order. Format: gsb/translation/README.md; generator
-# fields: gsb/literal/README.md. Checked by `make gsb/lint`.
+# in Greek alphabetical order. Format: data/translation/README.md; generator
+# fields: data/literal/README.md. Checked by `make gsb/lint`.
 
 - lemma: "ἆ"
   senses:
@@ -351,7 +351,7 @@
     - sense: name
       person: true
       gloss: ["Abner"]
-      why: "(LXX, supplied.) Abner son of Ner, Saul's commander, who made Mephibosheth (Swete's name for Saul's son, Hebrew Ishbosheth) king and was killed by Joab at Hebron (2 Kingdoms 2:8; 3:6-39). Indeclinable; traditional English Abner. The same Greek spelling once names the place Ebenezer (1 Kingdoms 5:1 ἐξ Ἀβεννήρ): that word takes the lemma Ἀβενέζερ by override (overrides/09-1kgdms.scm), so the generator reads the man as a name everywhere else. For the owner: the Greek spells the place there as the man's name."
+      why: "(LXX, supplied.) Abner son of Ner, Saul's commander, who made Mephibosheth (Swete's name for Saul's son, Hebrew Ishbosheth) king and was killed by Joab at Hebron (2 Kingdoms 2:8; 3:6-39). Indeclinable; traditional English Abner. The same Greek spelling once names the place Ebenezer (1 Kingdoms 5:1 ἐξ Ἀβεννήρ): that word takes the lemma Ἀβενέζερ by override (overrides/09-1kgdms.yaml), so the generator reads the man as a name everywhere else. For the owner: the Greek spells the place there as the man's name."
     - sense: jabneh
       gloss: ["Jabneh"]
       why: "(LXX sense.) A Philistine town whose walls Uzziah pulled down, τὰ τείχη Ἀβεννήρ (2 Chronicles 26:6), between Gath and Ashdod, where the Hebrew has Jabneh. The Greek spells it as the man's name Abner; the English gives the town, as 1 Kingdoms 5:1 gives Ebenezer for the same spelling. Chosen by override only. For the owner: or follow the Greek, Abenner."
@@ -4031,7 +4031,7 @@
     - sense: name
       person: true
       gloss: ["Habakkuk"]
-      why: "(LXX, supplied.) The prophet: τὸ λῆμμα ὃ εἶδεν Ἁμβακοὺμ ὁ προφήτης (Habakkuk 1:1; 3:1). Swete prints the rough breathing; the book title in gsb/books.tsv has Ἀμβακούμ. Indeclinable. Traditional English Habakkuk (rule 8); the Greek form is the same name, its consonants assimilated, so the English follows the Hebrew-derived form."
+      why: "(LXX, supplied.) The prophet: τὸ λῆμμα ὃ εἶδεν Ἁμβακοὺμ ὁ προφήτης (Habakkuk 1:1; 3:1). Swete prints the rough breathing; the book title in data/books.tsv has Ἀμβακούμ. Indeclinable. Traditional English Habakkuk (rule 8); the Greek form is the same name, its consonants assimilated, so the English follows the Hebrew-derived form."
 
 - lemma: "ἀμβλάκημα"
   senses:
