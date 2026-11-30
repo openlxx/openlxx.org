@@ -95,6 +95,27 @@ test: ## Run tests
 
 ##@ Greek Source Bible
 
+.PHONY: gsb/fetch
+gsb/fetch: ## Download the pinned Greek Source Bible source texts into data/sources/
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:fetch
+
+.PHONY: gsb
+gsb: ## Rebuild the Greek Source Bible word tables (data/greek/) and reports from data/sources/
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:build
+
+.PHONY: gsb/check
+gsb/check: ## Verify the committed data/greek/ tables and reports match their sources
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:build:check
+
 .PHONY: gsb/lint
 gsb/lint: ## Check the Greek Source Bible translation files (data/translation/) and concordance
 	if ! [[ -d ./node_modules ]]; then \
