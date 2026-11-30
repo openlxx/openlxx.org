@@ -200,6 +200,7 @@ export function assembleStudy(
         english: item.english,
         readable: item.readable,
         draft: item.draft,
+        lines: item.lines,
         words,
         segments: segs.map((s) => ({ text: s.text, ns: nums(s.ns) })),
       };

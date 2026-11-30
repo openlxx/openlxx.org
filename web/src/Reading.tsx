@@ -6,12 +6,14 @@ import type { ReactNode } from "react";
 import { Options } from "./Options";
 import {
   CONCORDANCE,
+  isTitle,
   READ,
   STUDY,
   studyHref,
   type Book,
   type Chapter,
   type ChapterLink,
+  type Line,
 } from "./page";
 
 export function Crumbs({
@@ -169,6 +171,17 @@ export const LayerHeads = () => (
   </div>
 );
 
+/** A verse's Greek set in its printed lines (GREEK's words are joined by single spaces). */
+export function GreekLines({ greek, lines }: { greek: string; lines: Line[] }) {
+  const words = greek.split(" ");
+  return lines.map((l, i) => (
+    <span key={l.n} className={`ln ${l.kind.toLowerCase()}`}>
+      {i > 0 && " "}
+      {words.slice(l.n - 1, lines[i + 1] ? lines[i + 1].n - 1 : undefined).join(" ")}
+    </span>
+  ));
+}
+
 export function ChapterPage({ chapter }: { chapter: Chapter }) {
   const verses = chapter.items.filter((i) => i.kind === "verse");
   return (
@@ -197,7 +210,11 @@ export function ChapterPage({ chapter }: { chapter: Chapter }) {
         {verses.some((v) => v.readable !== null) && <LayerHeads />}
         {chapter.items.map((item, i) =>
           item.kind === "verse" ? (
-            <div className="verse" id={item.anchor} key={item.anchor}>
+            <div
+              className={isTitle(item) ? "verse title" : "verse"}
+              id={item.anchor}
+              key={item.anchor}
+            >
               <a className="vn" href={`#${item.anchor}`} aria-label={`Verse ${item.verse}`}>
                 {item.verse}
               </a>
@@ -207,7 +224,7 @@ export function ChapterPage({ chapter }: { chapter: Chapter }) {
                 <VerseEnglish literal={item.english} readable={item.readable} />
               )}
               <p className={item.english === null ? "gr shown" : "gr"} lang="grc">
-                {item.greek}
+                {item.lines ? <GreekLines greek={item.greek} lines={item.lines} /> : item.greek}
               </p>
             </div>
           ) : (

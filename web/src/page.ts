@@ -35,7 +35,19 @@ export interface Verse {
   /** The readable English; null where it isn't done yet (all but Genesis 1-3 so far). */
   readable: string | null;
   draft: boolean;
+  /** Where the Greek is set as poetry (Psalms): the word (n) each printed line starts at, and its kind. */
+  lines?: Line[];
 }
+
+/** A printed line of poetry: `S` at the left edge, `S1` indented, `T` a line of a psalm's title. */
+export interface Line {
+  n: number;
+  kind: "S" | "S1" | "T";
+}
+
+/** A verse whose lines are all title lines: a psalm's superscription. */
+export const isTitle = (v: { lines?: Line[] }): boolean =>
+  !!v.lines && v.lines.every((l) => l.kind === "T");
 
 /** Where Swete prints other chapters inside this one (Esther 3:13, addition B, 3:14). */
 export interface Interruption {
@@ -98,6 +110,7 @@ export interface StudyVerse {
   english: string | null;
   readable: string | null;
   draft: boolean;
+  lines?: Line[];
   words: StudyWord[];
   /** The literal English cut into segments, each with the Greek words (n) it translates. */
   segments: { text: string; ns: number[] }[];

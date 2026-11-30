@@ -10,6 +10,7 @@ import {
   type Book,
   type Chapter,
   type ChapterLink,
+  type Line,
 } from "./src/page.js";
 
 interface BookRow {
@@ -29,6 +30,8 @@ interface VerseRow {
   english: string | null;
   readable: string | null;
   status: string | null;
+  /** "n kind,n kind": the verse's printed lines, where it has them. */
+  lines?: string | null;
 }
 
 export async function readReading(path: string): Promise<{ books: Book[]; chapters: Chapter[] }> {
@@ -42,7 +45,8 @@ export async function readReading(path: string): Promise<{ books: Book[]; chapte
       "SELECT id, slug, english, greek, role, notes FROM books WHERE testament = 'OT' ORDER BY ord"
     );
     const verseRows = await db.all<VerseRow[]>(
-      `SELECT v.book, CAST(v.chapter AS TEXT) AS chapter, v.verse, v.greek, t.text AS english, r.text AS readable, t.status
+      `SELECT v.book, CAST(v.chapter AS TEXT) AS chapter, v.verse, v.greek, t.text AS english, r.text AS readable, t.status,
+              (SELECT group_concat(l.n || ' ' || l.kind, ',') FROM verse_lines l WHERE l.ref = v.ref) AS lines
        FROM verses v
        JOIN books b ON b.id = v.book AND b.testament = 'OT'
        LEFT JOIN translation t ON t.ref = v.ref AND t.layer = 'literal'
@@ -89,6 +93,13 @@ export function assemble(
         english: v.english,
         readable: v.readable,
         draft: v.status !== "reviewed",
+        ...(v.lines && {
+          lines: v.lines
+            .split(",")
+            .map((l) => l.split(" "))
+            .map(([n, kind]) => ({ n: Number(n), kind: kind as Line["kind"] }))
+            .sort((a, b) => a.n - b.n),
+        }),
       });
     });
     const book: Book = {
