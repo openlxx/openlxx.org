@@ -976,6 +976,40 @@ button[hidden] {
   margin: 0;
 }
 
+/* ---- Data (/data/) ------------------------------------------------- */
+
+.download {
+  margin-block: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  background: var(--surface);
+  border-left: 3px solid var(--accent);
+}
+.download h2 {
+  margin-top: 0;
+}
+.download ul {
+  padding-left: 1.25rem;
+}
+.download li {
+  margin-bottom: var(--space-1);
+}
+.data pre {
+  margin: var(--space-1) 0 var(--space-2);
+  padding: var(--space-1) var(--space-2);
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  /* Wrapped, never scrolled sideways: the queries are short. */
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.data td.num {
+  text-align: right;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
 /* ---- Search (/search/) ---------------------------------------------- */
 
 .search .meta {

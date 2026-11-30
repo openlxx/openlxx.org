@@ -1,5 +1,6 @@
 import { ConcordanceIndex, LemmaPage } from "./Concordance";
 import { Home } from "./Home";
+import { DataPage } from "./Data";
 import { Layout } from "./Layout";
 import { ListenPage } from "./Listen";
 import type { Page } from "./page";
@@ -24,6 +25,8 @@ export function App({ page }: { page: Page }) {
         <ConcordanceIndex lemmas={page.lemmas} />
       ) : page.kind === "lemma" ? (
         <LemmaPage entries={page.entries} />
+      ) : page.kind === "data" ? (
+        <DataPage data={page.data} />
       ) : page.kind === "listen" ? (
         <ListenPage listen={page.listen} />
       ) : (
@@ -87,6 +90,12 @@ export function head(page: Page): { title: string; description: string } {
         description: `${lemmas} in the Septuagint: its senses and glosses, the forms it takes and every verse it is in.`,
       };
     }
+    case "data":
+      return {
+        title: `Download the data: ${site}`,
+        description:
+          "The whole Greek Source Bible as one public-domain SQLite database: the tagged Greek, the translation and its alignment, the concordance and every decision, with what it is for and how to use it.",
+      };
     case "listen":
       return {
         title: `Hear the Greek: ${site}`,

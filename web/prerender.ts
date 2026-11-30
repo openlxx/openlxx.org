@@ -10,10 +10,12 @@ import { pathToFileURL } from "node:url";
 import { readReading } from "./reading.js";
 import { readStudy } from "./study.js";
 import { readListen } from "./listen.js";
+import { publishData } from "./data.js";
 import { assembleConcordance, concordancePages, lemmaLinks } from "./concordance.js";
 import {
   chapterHref,
   CONCORDANCE,
+  DATA,
   LISTEN,
   READ,
   STUDY,
@@ -79,6 +81,7 @@ async function main() {
   }));
   const entries = assembleConcordance(study);
   const listen = await readListen(db, join(data, "audio", "word"));
+  const download = await publishData(db, join(data, "schema.sql"), out);
   const pages: [string, Page][] = [
     ["index.html", { kind: "home", stats }],
     [join(READ, "index.html"), { kind: "books", books }],
@@ -102,6 +105,7 @@ async function main() {
       ]),
     [join(CONCORDANCE, "index.html"), { kind: "concordance", lemmas: lemmaLinks(entries) }],
     [join(LISTEN, "index.html"), { kind: "listen", listen }],
+    [join(DATA, "index.html"), { kind: "data", data: download }],
     ...[...concordancePages(entries)].map(([href, lemmas]): [string, Page] => [
       join(decodeURIComponent(href), "index.html"),
       { kind: "lemma", entries: lemmas },
@@ -120,11 +124,14 @@ async function main() {
     mkdirSync(dirname(file), { recursive: true });
     // A study page's data is written beside it and fetched, not embedded a
     // second time: its words are already in the HTML.
-    // The concordance and the listen page are static: nothing on them needs
-    // React but their play buttons, which main.tsx wires.
-    let embed: Page | { fetch: string } | null = ["concordance", "lemma", "listen"].includes(
-      page.kind
-    )
+    // The concordance and the listen and data pages are static: nothing on
+    // them needs React but the play buttons, which main.tsx wires.
+    let embed: Page | { fetch: string } | null = [
+      "concordance",
+      "lemma",
+      "listen",
+      "data",
+    ].includes(page.kind)
       ? null
       : page;
     if (page.kind === "study") {
