@@ -133,6 +133,15 @@ function VerseView({
   const stop = useRef<Stop | null>(null);
   const buttons = useRef<(HTMLButtonElement | null)[]>([]);
   useEffect(() => () => stop.current?.(), []);
+  // On a narrow screen the details are a sheet over the lower 60% of it: keep
+  // the word they are about, and its focus, above the sheet (styles.css).
+  const openN = open?.pinned ? open.n : null;
+  useEffect(() => {
+    if (openN === null || !window.matchMedia("(max-width: 45em)").matches) return;
+    buttons.current[verse.words.findIndex((w) => w.n === openN)]?.scrollIntoView({
+      block: "nearest",
+    });
+  }, [openN, verse.words]);
 
   const { anchor, words } = verse;
   const detailsId = `${anchor}-details`;

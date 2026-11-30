@@ -977,6 +977,14 @@ button.w {
     border-radius: 0.75rem 0.75rem 0 0;
     box-shadow: 0 -0.5rem 1.5rem rgb(0 0 0 / 0.25);
   }
+  /* The sheet covers the lower 60%: the word it is about scrolls above it
+     (Study.tsx), and the last verse has room to. */
+  html:has(.details) {
+    scroll-padding-bottom: 60dvh;
+  }
+  main:has(.details) {
+    padding-bottom: 60dvh;
+  }
 }
 .details p {
   margin: 0 0 var(--space-1);
