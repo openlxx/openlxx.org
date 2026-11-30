@@ -211,3 +211,164 @@ export class EqualMap<K extends SchemeValue, V> {
     return Array.from(this.table.values(), ([k]) => k);
   }
 }
+
+// ---- Added for the Swete tools (./swete.ts) ---------------------------------
+
+// Guile's char-set:lower-case is not Unicode's Ll. Below U+2000 it adds the
+// combining ypogegrammeni (U+0345) and other small combining letters, and
+// leaves out the Latin small capitals, ϼ (U+03FC) and some phonetic letters.
+// Both lists were taken from Guile 3.0.9 on every code point below U+2000;
+// above it Ll is used as it is (Guile differs there too, in scripts the GSB
+// does not use).
+const LOWER_PLUS = new Set(
+  (
+    "345 363 364 365 366 367 368 369 36a 36b 36c 36d 36e 36f 1930 1931 1932 1933 1934 1935 1936 " +
+    "1937 1938 1abf 1ac0 1acc 1acd 1ace 1d62 1d63 1d64 1d65 1d66 1d67 1d68 1d69 1d6a 1dca 1dd3 " +
+    "1dd4 1dd5 1dd6 1dd7 1dd8 1dd9 1dda 1ddc 1ddd 1de0 1de3 1de4 1de5 1de6 1de7 1de8 1de9 1dea " +
+    "1deb 1dec 1ded 1dee 1def 1df0 1df1 1df2 1df3 1df4"
+  )
+    .split(" ")
+    .map((h) => parseInt(h, 16))
+);
+const LOWER_MINUS = new Set(
+  (
+    "1aa 1be 262 274 276 281 28f 296 297 298 299 29b 29c 29f 2a1 2a2 2ac 2ad 3fc 1c8a 1d00 1d01 " +
+    "1d03 1d04 1d05 1d06 1d07 1d0a 1d0b 1d0c 1d0d 1d0e 1d0f 1d10 1d15 1d18 1d19 1d1a 1d1b 1d1c " +
+    "1d20 1d21 1d22 1d23 1d24 1d25 1d26 1d27 1d28 1d29 1d2a 1d2b 1d7b 1d7e"
+  )
+    .split(" ")
+    .map((h) => parseInt(h, 16))
+);
+const LOWER = /^\p{Ll}$/u;
+
+/** Guile's `char-lower-case?`, as above. */
+export function isCharLowerCase(c: string): boolean {
+  const i = c.codePointAt(0) ?? 0;
+  if (LOWER_PLUS.has(i)) return true;
+  if (LOWER_MINUS.has(i)) return false;
+  return LOWER.test(c);
+}
+
+const GRAPHIC = /^[\p{L}\p{M}\p{N}\p{P}\p{S}]$/u;
+const NAMED_ESCAPES: Record<string, string> = {
+  "\u0007": "\\a",
+  "\b": "\\b",
+  "\t": "\\t",
+  "\n": "\\n",
+  "\v": "\\v",
+  "\f": "\\f",
+  "\r": "\\r",
+  '"': '\\"',
+  "\\": "\\\\",
+};
+
+/**
+ * `(format #f "~s" s)` for a string S, as Guile 3 writes it: in double
+ * quotes, with \" \\ and \a \b \t \n \v \f \r, and every other character
+ * that is neither graphic (letter, mark, number, punctuation, symbol) nor a
+ * space as \xNN, \uNNNN or \UNNNNNN (hex, lowercase, no terminator).
+ */
+export function writeString(s: string): string {
+  let out = '"';
+  for (const c of s) {
+    const named = NAMED_ESCAPES[c];
+    if (named !== undefined) {
+      out += named;
+    } else if (c === " " || GRAPHIC.test(c)) {
+      out += c;
+    } else {
+      const i = c.codePointAt(0) ?? 0;
+      const h = i.toString(16);
+      out +=
+        i < 0x100
+          ? `\\x${h.padStart(2, "0")}`
+          : i < 0x10000
+            ? `\\u${h.padStart(4, "0")}`
+            : `\\U${h.padStart(6, "0")}`;
+    }
+  }
+  return out + '"';
+}
+
+/** Guile's `string-trim-right` with no predicate: C whitespace only, as stringTrimBoth. */
+export function stringTrimRight(s: string): string {
+  return s.replace(/[ \t\n\v\f\r]+$/, "");
+}
+
+/**
+ * `(string-hash s bound)` in Guile 3: Bob Jenkins' lookup3 hashword2 over
+ * the string's code points (Guile hashes narrow and wide strings alike, one
+ * 32-bit word per character), the 64-bit result of c and b shifted right by
+ * two, modulo BOUND. Checked against Guile 3.0.9 (a 64-bit build).
+ */
+export function stringHash(s: string, bound: number): number {
+  const k = Array.from(s, (c) => c.codePointAt(0) ?? 0);
+  const rot = (x: number, n: number) => ((x << n) | (x >>> (32 - n))) >>> 0;
+  let len = k.length;
+  let a = (0xdeadbeef + ((len << 2) >>> 0) + 47) >>> 0;
+  let b = a;
+  let c = a;
+  const mix = () => {
+    a = ((a - c) >>> 0) ^ rot(c, 4);
+    c = (c + b) >>> 0;
+    b = ((b - a) >>> 0) ^ rot(a, 6);
+    a = (a + c) >>> 0;
+    c = ((c - b) >>> 0) ^ rot(b, 8);
+    b = (b + a) >>> 0;
+    a = ((a - c) >>> 0) ^ rot(c, 16);
+    c = (c + b) >>> 0;
+    b = ((b - a) >>> 0) ^ rot(a, 19);
+    a = (a + c) >>> 0;
+    c = ((c - b) >>> 0) ^ rot(b, 4);
+    b = (b + a) >>> 0;
+    a >>>= 0;
+    b >>>= 0;
+    c >>>= 0;
+  };
+  const final = () => {
+    c = (c ^ b) >>> 0;
+    c = (c - rot(b, 14)) >>> 0;
+    a = (a ^ c) >>> 0;
+    a = (a - rot(c, 11)) >>> 0;
+    b = (b ^ a) >>> 0;
+    b = (b - rot(a, 25)) >>> 0;
+    c = (c ^ b) >>> 0;
+    c = (c - rot(b, 16)) >>> 0;
+    a = (a ^ c) >>> 0;
+    a = (a - rot(c, 4)) >>> 0;
+    b = (b ^ a) >>> 0;
+    b = (b - rot(a, 14)) >>> 0;
+    c = (c ^ b) >>> 0;
+    c = (c - rot(b, 24)) >>> 0;
+  };
+  let i = 0;
+  while (len > 3) {
+    a = (a + k[i]) >>> 0;
+    b = (b + k[i + 1]) >>> 0;
+    c = (c + k[i + 2]) >>> 0;
+    mix();
+    len -= 3;
+    i += 3;
+  }
+  if (len > 0) {
+    if (len === 3) c = (c + k[i + 2]) >>> 0;
+    if (len >= 2) b = (b + k[i + 1]) >>> 0;
+    a = (a + k[i]) >>> 0;
+    final();
+  }
+  const ret = ((BigInt(c) << 32n) | BigInt(b)) >> 2n;
+  return Number(ret % BigInt(bound));
+}
+
+/**
+ * Guile's `string->number` for the forms the GSB's files hold: an optionally
+ * signed decimal integer or decimal fraction (with an exponent), or a ratio
+ * of integers; null (#f) for anything else. (Guile also reads radix and
+ * exactness prefixes and complex numbers, which nothing here relies on.)
+ */
+export function stringToNumber(s: string): number | null {
+  if (/^[+-]?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?$/i.test(s)) return Number(s);
+  const m = /^([+-]?\d+)\/(\d+)$/.exec(s);
+  if (m && Number(m[2]) !== 0) return Number(m[1]) / Number(m[2]);
+  return null;
+}
