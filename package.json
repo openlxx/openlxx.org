@@ -13,6 +13,7 @@
     "start": "node build/main.js",
     "gsb:build": "tsx src/gsb/build.ts",
     "gsb:build:check": "tsx src/gsb/build.ts --check",
+    "gsb:db": "tsx src/gsb/db-cli.ts",
     "gsb:fetch": "tsx src/gsb/fetch.ts",
     "gsb:literal": "tsx src/gsb/literal-cli.ts",
     "gsb:literal:check": "tsx src/gsb/literal-cli.ts check",
