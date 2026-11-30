@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import type { Stats } from "./stats";
+import { Seal } from "./Seal";
 
 // Until the reading, study and data pages move to openlxx.org (issue #9),
 // they live on ursinia.net.
@@ -53,7 +54,10 @@ export function App({ stats }: { stats: Stats }) {
       </a>
       <header className="masthead">
         <a className="wordmark" href="/" aria-label="OpenLXX home">
-          Open<span lang="grc">LXX</span>
+          <Seal className="seal" />
+          <span>
+            Open<span>LXX</span>
+          </span>
         </a>
         <nav aria-label="Main">
           <ul>
