@@ -88,7 +88,7 @@
 (verse 5
   (status draft)
   (literal
-    ("And I" 1)
+    ("and I" 1)
     ("had stood" (2 stand "ἵστημι"))
     ("between" 3 4)
     ("[the]")

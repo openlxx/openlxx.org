@@ -338,7 +338,7 @@
     ("you" 2)
     ("made" 3)
     ("secretly," (4 secretly "κρυφῇ"))
-    ("And I" 5)
+    ("and I" 5)
     ("will make" 6)
     ("this" 9)
     ("utterance" (7 absorbed) 8)

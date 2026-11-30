@@ -549,8 +549,8 @@
     ("whom" 35)
     ("they anointed" (36 anoint "χρίω"))
     ("him" 37)
-    ("with the oil" 38 39)
-    ("the holy." 40 41)))
+    ("with the holy" 38 (40 attributive) 41)
+    ("oil." 39)))
 
 (verse 26
   (status draft)

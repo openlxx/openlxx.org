@@ -114,7 +114,7 @@
     ("it" 3)
     ("facing" 4)
     ("the veil" 5 6)
-    ("the [one]" 7)
+    ("the [one]" (7 attributive))
     ("being" 8)
     ("upon" 9)
     ("the ark" 10 11)

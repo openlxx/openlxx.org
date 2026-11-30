@@ -755,7 +755,7 @@
 (verse 28
   (status draft)
   (literal
-    ("And I" 1)
+    ("and I" 1)
     ("lend" (2 lend "κίχρημι"))
     ("him" 3)
     ("to the Lord" 4 5)

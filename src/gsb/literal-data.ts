@@ -308,10 +308,9 @@ export type FormRow = [string, string, string, string, string, string];
 /**
  * `literal-form-rows`: every data row of data/literal/forms/*.tsv as [path,
  * form, lemma, tag, sense, note], and problems (short or long rows, a
- * reading repeated, a form in two files).
+ * reading repeated in one file).
  */
 export function literalFormRows(): { rows: FormRow[]; problems: string[] } {
-  const seen = new Map<string, string>();
   const seenReadings = new Map<string, string>();
   const problems: string[] = [];
   const rows: FormRow[] = [];
@@ -332,24 +331,20 @@ export function literalFormRows(): { rows: FormRow[]; problems: string[] } {
         );
         continue;
       }
+      // One reading (form, lemma, tag and sense alike) twice in one file is
+      // an error. The same reading in a later book's file is dropped, so
+      // books can be analyzed in parallel; a form's readings may span
+      // files, earliest file first.
       const k = formKey(cols[0]);
-      const other = seen.get(k);
-      // (one reading twice: form, lemma, tag and sense alike)
       const reading = JSON.stringify([k, cols[1].normalize("NFC"), cols[2], cols[3] ?? ""]);
-      const before = seenReadings.get(reading);
-      if (before !== undefined) {
+      const first = seenReadings.get(reading);
+      if (first === path) {
         problems.push(
-          `${path}: row ${writeString(line)} repeats a reading of ${cols[0]} already listed (${before}); delete one`
+          `${path}: row ${writeString(line)} repeats a reading of ${cols[0]} already listed in this file; delete one`
         );
       }
+      if (first !== undefined) continue;
       seenReadings.set(reading, path);
-      if (other !== undefined && other !== path) {
-        problems.push(
-          `${path}: form ${cols[0]} is already analyzed in ${other}; keep a form's readings in one file`
-        );
-      } else {
-        seen.set(k, path);
-      }
       const c = [...cols, "", "", ""].slice(0, 5);
       rows.push([path, c[0], c[1], c[2], c[3], c[4]]);
     }

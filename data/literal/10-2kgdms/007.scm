@@ -78,7 +78,7 @@
   (literal
     ("And" 1)
     ("it came to be" 2)
-    ("to that" 5)
+    ("by that" 5)
     ("night" (3 absorbed) 4)
     ("and" 6)
     ("utterance" 8)

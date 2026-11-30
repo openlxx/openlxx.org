@@ -24,8 +24,8 @@ describe("data/literal regenerated", () => {
   });
 
   const books = existingChapters().filter(([b]) => !only || only.includes(bookField(b, "id")));
-  it("has the 291 chapters of ten books", () => {
-    if (!only) expect(books.reduce((n, [, cs]) => n + cs.length, 0)).toBe(291);
+  it("has the 947 chapters of 39 books", () => {
+    if (!only) expect(books.reduce((n, [, cs]) => n + cs.length, 0)).toBe(947);
   });
   for (const [book, chapters] of books) {
     it(`${bookField(book, "id")}: ${chapters.length} chapters byte for byte`, () => {

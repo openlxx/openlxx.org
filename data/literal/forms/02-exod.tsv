@@ -39,6 +39,7 @@ form	lemma	tag	sense	note
 ἀποκαλύψῃς	ἀποκαλύπτω	V-AAS-2S
 βοὸς	βοῦς	N-GSM		the table guessed Βόες (Boaz)
 βοῦς	βοῦς	N-NSM
+βοῦς	βοῦς	N-NSF		ἡ βοῦς, the cow (Job 21:10 ἡ βοῦς αὐτῶν οὐκ ὠμοτόκησεν); the article chooses
 ἐρεῖς	λέγω	V-FAI-2S		future of λέγω
 φυλάσσουσιν	φυλάσσω	V-PAP-DPM		the participle; the New Testament has only the indicative
 φυλάσσουσιν	φυλάσσω	V-PAI-3P
@@ -79,6 +80,7 @@ form	lemma	tag	sense	note
 συνετελέσατε	συντελέω	V-AAI-2P
 κατεβόησαν	καταβοάω	V-AAI-3P
 σοῖς	σός	S-2SDPM
+σοῖς	σός	S-2SDPN		neuter, agreeing with a neuter noun (σοῖς ὄμμασιν Proverbs 6:4)
 οἰκέταις	οἰκέτης	N-DPM
 πλίνθον	πλίνθος	N-ASF
 μεμαστίγωνται	μαστιγόω	V-RPI-3P
@@ -105,6 +107,7 @@ form	lemma	tag	sense	note
 καταδουλοῦνται	καταδουλόω	V-PMI-3P
 βάδιζε	βαδίζω	V-PAM-2S
 δυναστείας	δυναστεία	N-GSF
+δυναστείας	δυναστεία	N-APF		accusative plural: τὰς δυναστείας σου (Psalm 20:14)
 ῥύσομαι	ῥύομαι	V-FDI-1S
 λυτρώσομαι	λυτρόω	V-FMI-1S
 καταδυναστείας	καταδυναστεία	N-GSF
@@ -184,7 +187,7 @@ form	lemma	tag	sense	note
 ὡδήγησεν	ὁδηγέω	V-AAI-3S
 μεταμελήσῃ	μεταμέλομαι	V-AAS-3S		impersonal active μεταμελεῖ, "it may be a regret" (to the people, dative)
 ἰδόντι	ὁράω	V-2AAP-DSM	see
-ἐκύκλωσεν	κυκλόω	V-AAI-3S	lead-around	Exodus 13:18, God led the people round by the road
+ἐκύκλωσεν	κυκλόω	V-AAI-3S		Exodus 13:18, God led the people round by the road
 πέμπτῃ	πέμπτος	A-DSF
 Ἐξάραντες	ἐξαίρω	V-AAP-NPM	set-out
 Σοκχὼθ	Σοκχώθ	N-PRI
@@ -1127,6 +1130,8 @@ form	lemma	tag	sense	note
 χερουβεὶμ	Χερούβ	N-NPM
 χερουβεὶμ	Χερούβ	N-APM
 χερουβεὶμ	Χερούβ	N-NPN
+χερουβεὶμ	Χερούβ	N-GPN		indeclinable: also genitive (Psalm 79:2 ἐπὶ τῶν χερουβείμ)
+χερουβεὶμ	Χερούβ	N-GPM
 χρυσοτορευτά	χρυσοτόρευτος	A-APN
 κλιτῶν	κλίτος	N-GPN
 ἱλαστηρίου	ἱλαστήριος	N-GSN
@@ -1216,6 +1221,7 @@ form	lemma	tag	sense	note
 κάτεργον	κάτεργον	N-ASN
 λουτῆρα	λουτήρ	N-ASM
 χαλκοῦν	χαλκοῦς	A-ASM
+χαλκοῦν	χαλκοῦς	A-ASN		neuter accusative, τὸ θυσιαστήριον τὸ χαλκοῦν (4 Kgdms 16:14-15)
 βάσιν	βάσις	N-ASF
 χαλκῆν	χαλκοῦς	A-ASF
 νίπτεσθαι	νίπτω	V-PMN
@@ -1250,6 +1256,7 @@ form	lemma	tag	sense	note
 χαλβάνην	χαλβάνη	N-ASF
 ἡδυσμοῦ	ἡδυσμός	N-GSM
 διαφανῆ	διαφανής	A-ASM
+διαφανῆ	διαφανής	A-APN		the neuter plural after its article (Isa 3:22 τὰ διαφανῆ)
 ἴσῳ	ἴσος	A-DSN
 συνκόψεις	συγκόπτω	V-FAI-2S		Swete's spelling
 ὀσφραίνεσθαι	ὀσφραίνομαι	V-PDN
@@ -1502,6 +1509,8 @@ form	lemma	tag	sense	note
 ἐσχάτου	ἔσχατος	A-GSM
 χερουβείν	Χερούβ	N-GPN		Swete's genitive plural spelling (Exodus 25:20, 22 τῶν χερουβείν); also χερουβεὶν
 χερουβείν	Χερούβ	N-GPM
+χερουβείν	Χερούβ	N-NPN		indeclinable in Swete: also nominative (τὰ χερουβεὶν διαπεπετασμένα, 3 Kingdoms 8:7)
+χερουβείν	Χερούβ	N-APN
 πλείους	πολύς	A-NPM-C	more
 πλείους	πολύς	A-APM-C	more
 πλείους	πολύς	A-NPF-C	more
@@ -1943,6 +1952,7 @@ form	lemma	tag	sense	note
 πυρείων	πυρεῖον	N-GPN
 πυρείου	πυρεῖον	N-GSN
 χαλκῶν	χαλκοῦς	A-GPN
+χαλκῶν	χαλκοῦς	A-GPM		masculine, τῶν βοῶν τῶν χαλκῶν "the bronze oxen" (4 Kgdms 16:17)
 καταστασιάσασι	καταστασιάζω	V-AAP-DPM
 παράθεμα	παράθεμα	N-ASN
 παράθεμα	παράθεμα	N-NSN
@@ -2040,3 +2050,4 @@ form	lemma	tag	sense	note
 ἁγίας	ἅγιος	A-APF		στολὰς ἁγίας (Exodus 28:4)
 θυσίας	θυσία	N-APF		ὁλοκαυτώματα καὶ θυσίας (Exodus 10:25); the genitive after its article; Leviticus 1:13 κάρπωμά ἐστιν θυσίας needs a (tag "N-GSF") override
 θυσίας	θυσία	N-GSF
+τετάρτῳ	τέταρτος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29

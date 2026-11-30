@@ -580,8 +580,8 @@
     ("war," 5)
     ("and" 6)
     ("having broken" (7 break "κατάγνυμι"))
-    ("bow" 8)
     ("bronze" (9 bronze "χαλκοῦς"))
+    ("bow" 8)
     ("in" 10)
     ("my" 12)
     ("arm." 11)))
@@ -820,7 +820,7 @@
     ("in" 10)
     ("your" 13)
     ("name" (11 absorbed) 12)
-    ("I will pluck;" 14)))
+    ("I will sing praise;" (14 sing-praise))))
 
 (verse 51
   (status draft)

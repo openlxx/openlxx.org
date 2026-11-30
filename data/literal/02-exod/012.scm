@@ -158,7 +158,7 @@
     ("And" 1)
     ("they will eat" 2)
     ("the meats" 3 4)
-    ("to this" 7)
+    ("by this" 7)
     ("night" (5 absorbed) 6)
     ("roasted" (8 roasted "ὀπτός"))
     ("with fire," 9)

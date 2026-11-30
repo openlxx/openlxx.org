@@ -579,8 +579,8 @@
     ("small reeds" (19 small-reed "καλαμίσκος"))
     ("of the lampstand" 20 21)
     ("out of" 22)
-    ("the side" 23 (24 side "κλίτος"))
-    ("of the second." 25 26)))
+    ("the second" 23 (25 attributive) 26)
+    ("side." (24 side "κλίτος"))))
 
 (verse 33
   (status draft)

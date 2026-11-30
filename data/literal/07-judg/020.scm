@@ -984,7 +984,7 @@
     ("the token" 2 3)
     ("went up" 4)
     ("upon" 5)
-    ("more many" 6)
+    ("more" (6 more))
     ("upon" 7)
     ("the city" 8 9)
     ("as" 10)

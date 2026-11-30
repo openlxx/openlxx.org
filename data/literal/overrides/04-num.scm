@@ -543,7 +543,6 @@
 (word "num.35.23#26" (english "him") (why "As #14."))
 (word "num.35.25#22" (english "his/its") (why "αὐτοῦ is the manslayer, not the nearest noun αἷμα: the open form."))
 (word "num.35.25#38" (english "with the") (why "τῷ ἐλαίῳ τῷ ἁγίῳ, dative of means: anointed with the oil, not \"to\"."))
-(word "num.35.25#40" (english "the") (why "As #38."))
 (word "num.35.26#3" (english "with exodus") (why "ἐξόδῳ ἐξέλθῃ, cognate dative of manner: \"with\", not \"to\"."))
 (verse "num.35.27" (why "ὁ ἀγχιστεύων τὸ αἷμα as subject after its verb, twice: the subject move took the articular participle but left its object τὸ αἷμα after the verb, \"find him the blood\" and \"murder the blood the [one] having murdered\" (the blood read as the one murdered). Pinned with the participle's object kept with it; αὐτοῦ in the open form (the manslayer, not αἷμα).") (literal ("and" 1) ("the [one] being next of kin for" 4 (5 be-next-of-kin-for "ἀγχιστεύω")) ("the blood" 6 7) ("find" 2) ("him" 3) ("outside" 8) ("of the borders" 9 10) ("of the city" 11 12) ("of his/its" 14) ("refuge," (13 refuge "καταφυγή")) ("and" 15) ("the [one] being next of kin for" 17 (18 be-next-of-kin-for "ἀγχιστεύω")) ("the blood" 19 20) ("murder" 16) ("the [one] having murdered," 21 (22 murder "φονεύω")) ("not" 23) ("liable" 24) ("he is;" 25)))
 (word "num.35.30#1" (after "[one]") (why "As num.35.15#20."))
@@ -757,3 +756,4 @@
 (word "num.15.31#18" (english "her/its") (why "ἡ ψυχὴ ἐκείνη ... ἡ ἁμαρτία αὐτῆς: the soul's; the open form (fourth round review)."))
 (word "num.15.31#20" (english "her/it") (why "As #18."))
 (word "num.5.19#3" (english "her") (why "ὁρκιεῖ αὐτήν: the woman (fourth round review)."))
+(word "num.12.11#9" (sense lay-on-together) (why "μὴ συνεπιθῇ ἡμῖν ἁμαρτίαν: the middle with an accusative object, \"do not lay on us sin\"; the sense's (middle attack-together), added for Deuteronomy 32:27, gave \"attack together us sin\" (integration pass 2026-11-29)."))

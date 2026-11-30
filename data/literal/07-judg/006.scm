@@ -394,7 +394,7 @@
     ("lord," (8 master))
     ("in" 10)
     ("what" 11)
-    ("shall I save" 12)
+    ("will I save" 12)
     ("Israel?" (13 unrendered) 14)
     ("Behold" (15 behold))
     ("my" 18)

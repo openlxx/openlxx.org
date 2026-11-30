@@ -489,10 +489,10 @@
     ("God" (16 unrendered) 17)
     ("to consider," 18)
     ("and" 19)
+    ("multitude" 23)
     ("fall" 20)
     ("out of" 21)
-    ("them" 22)
-    ("multitude;" 23)))
+    ("them;" 22)))
 
 (verse 22
   (status draft)

@@ -112,7 +112,7 @@
     ("Boaz" 3)
     ("to his" 6)
     ("lad" (4 absorbed) (5 lad "παιδάριον"))
-    ("having stood over" (7 attributive) (8 stand-over "ἐφίστημι"))
+    ("to the [one] having stood over" 7 (8 stand-over "ἐφίστημι"))
     ("upon" 9)
     ("the [ones] harvesting," 10 (11 harvest "θερίζω"))
     ("Of who" 12)

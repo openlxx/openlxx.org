@@ -1087,7 +1087,7 @@
     ("let" (7 go-across "διαβαίνω"))
     ("Chimham" (8 name "Χαμαάμ"))
     ("go across," (cont 7))
-    ("And I" 9)
+    ("and I" 9)
     ("will make" 10)
     ("to him" 11)
     ("the good" 12 13)

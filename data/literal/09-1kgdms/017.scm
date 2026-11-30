@@ -638,7 +638,7 @@
     ("and" 16)
     ("in" 17)
     ("shield," (18 shield "ἀσπίς"))
-    ("And I" 19)
+    ("and I" 19)
     ("go" 20)
     ("to" (21 to))
     ("you" 22)
