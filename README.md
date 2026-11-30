@@ -157,9 +157,13 @@ Run on the server, in order:
    the run uses the Makefile that was just pulled and re-resolves the Node path
    that step 2 may have just created.
 4. **Check** — `deploy/doctor`, now against the synced tree and installed Node.
-5. **Release** — `npm ci && npm run build`, install both config files, reload
-   nginx, restart the service, then confirm the unit is actually active, dumping
-   the last 50 journal lines and failing if it is not.
+5. **Release** — `npm ci`, then build the database and the site into
+   `tmp/build/` and swap it in for `build/` only once the whole build
+   succeeded, so a failed build leaves the running site as it was. Each Node
+   step's heap is capped (`DEPLOY_HEAP`, 512 MB) so an oversized build fails
+   fast instead of swapping. Then install both config files, reload nginx,
+   restart the service, and confirm the unit is actually active, dumping the
+   last 50 journal lines and failing if it is not.
 
 Useful overrides:
 

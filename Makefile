@@ -365,11 +365,32 @@ deploy/node: ## Install the .nvmrc Node version via nvm
 	nvm use
 	node --version
 
+# The build is staged in DEPLOY_STAGE and swapped in for ./build only once all
+# of it succeeded: the running server reads build/ (main.js, web/, web-ssr/,
+# gsb/gsb.sqlite), so building in place would take the site's pages down for
+# the whole build, and for good if it failed. DEPLOY_HEAP caps each Node
+# step's heap (MB) so a build that outgrows a small server fails at once with
+# "heap out of memory" instead of swapping the host to a standstill.
+DEPLOY_STAGE ?= ./tmp/build
+DEPLOY_HEAP ?= 512
+
 .PHONY: deploy/build
-deploy/build: ## Install exact dependencies, build the database and compile
+deploy/build: ## Install exact dependencies, then build the database and site into DEPLOY_STAGE and swap it in
 	$(JS_EXEC) ci
-	$(MAKE) gsb/db
-	$(JS_EXEC) run build
+	rm -rf $(DEPLOY_STAGE) $(DEPLOY_STAGE).old
+	mkdir -p $(DEPLOY_STAGE)/gsb
+	# A hard link to the live database lets make skip the rebuild when no input
+	# changed. A rebuild writes a new file and renames it over the link, so the
+	# live database is never written to.
+	if [ -f $(GSB_DB) ]; then ln $(GSB_DB) $(DEPLOY_STAGE)/gsb/; fi
+	export NODE_OPTIONS="--max-old-space-size=$(DEPLOY_HEAP)"
+	$(MAKE) gsb/db GSB_DB=$(DEPLOY_STAGE)/gsb/gsb.sqlite
+	BUILD_DIR=$(DEPLOY_STAGE) $(JS_EXEC) run build
+	# Two renames: the site is without build/ only between them.
+	if [ -d ./build ]; then mv ./build $(DEPLOY_STAGE).old; fi
+	mv $(DEPLOY_STAGE) ./build
+	rm -rf $(DEPLOY_STAGE).old
+	echo "Swapped the new build into ./build"
 
 .PHONY: deploy/nginx
 deploy/nginx: ## Install the nginx site and reload nginx
