@@ -148,11 +148,11 @@ function writeManifest(path: string, rows: readonly Row[]): void {
   renameSync(tmp, path);
 }
 
-/** The .mp3 files in DIR, sorted. */
+/** The .mp3 files in DIR, and .wav files an interrupted run left, sorted. */
 function audioFiles(dir: string): string[] {
   if (!existsSync(dir)) return [];
   return readdirSync(dir)
-    .filter((f) => f.endsWith(".mp3"))
+    .filter((f) => f.endsWith(".mp3") || f.endsWith(".wav"))
     .sort();
 }
 
@@ -182,7 +182,10 @@ export function commands(
       "-af",
       "silenceremove=start_periods=1:start_threshold=-50dB," +
         "areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse," +
-        "adelay=50:all=1",
+        // aresample at the same rate changes no byte, but hands libmp3lame
+        // frames with the plane padding it needs; ffmpeg 9.1 rejects some of
+        // adelay's ("inadequate AVFrame plane padding")
+        "adelay=50:all=1,aresample=22050",
       "-ac",
       "1",
       "-ar",

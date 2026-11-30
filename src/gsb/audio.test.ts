@@ -123,6 +123,9 @@ describe("gsb-audio on a fixture tree", () => {
     await run([], tools);
     rmSync(join(root, "data/audio/word/a1rxh3.mp3"));
     writeFileSync(join(root, "data/audio/word/old.mp3"), "x");
+    // what a killed run leaves
+    writeFileSync(join(root, "data/audio/word/gh5.mp3.wav"), "x");
+    writeFileSync(join(root, "data/audio/word/gh5.mp3.tmp.mp3"), "x");
     await makeDb(join(root, "build/gsb/gsb.sqlite"), [
       ROWS[0],
       { ...ROWS[1], espeak: "'kEtE", ipa: "ˈkɛtɛ" },
@@ -133,13 +136,15 @@ describe("gsb-audio on a fixture tree", () => {
     expect(lines).toEqual([
       "missing or stale: a1rxh3.mp3 (ἀρχή)",
       "missing or stale: kh3th.mp3 (κήτη)",
+      "no spelling uses: gh5.mp3.tmp.mp3",
+      "no spelling uses: gh5.mp3.wav",
       "no spelling uses: old.mp3",
-      "gsb-audio: 2 missing or stale, 1 extra; run `make gsb/audio`",
+      "gsb-audio: 2 missing or stale, 3 extra; run `make gsb/audio`",
     ]);
     lines = [];
     calls.length = 0;
     expect(await run([], tools)).toBe(0);
-    expect(lines).toEqual(["gsb-audio: 3 files, 2 to make, 1 removed"]);
+    expect(lines).toEqual(["gsb-audio: 3 files, 2 to make, 3 removed"]);
     expect(calls.map(([c, a]) => [c, a[a.length - 1]]).sort()).toEqual([
       ["espeak-ng", "[['kEtE]]"],
       ["espeak-ng", "[[ar'xe]]"],
@@ -250,6 +255,24 @@ describe("the committed data/audio/", () => {
     },
     60_000
   );
+
+  it.skipIf(!haveTools)(
+    "makes a word whose delayed frames libmp3lame once refused (real espeak-ng and ffmpeg)",
+    async () => {
+      const root = mkdtempSync(join(tmpdir(), "gsb-audio-pad-"));
+      roots.push(root);
+      const db = join(root, "gsb.sqlite");
+      await makeDb(db, [
+        { audio: "blabero3s.mp3", spelling: "βλαβερόσ", espeak: "vlavE'ros", ipa: "vlavɛˈros" },
+      ]);
+      const dir = join(root, "word") + "/";
+      const manifest = join(root, "words.tsv");
+      const lines: string[] = [];
+      expect(await audioCli([], { db, dir, manifest, say: (l) => lines.push(l) })).toBe(0);
+      expect(readdirSync(dir)).toEqual(["blabero3s.mp3"]);
+    },
+    60_000
+  );
 });
 
 describe("the tool command lines", () => {
@@ -261,7 +284,8 @@ describe("the tool command lines", () => {
     expect(["ffmpeg", ...c.ffmpeg].join(" ")).toBe(
       "ffmpeg -nostdin -v error -y -i d/a1rxh3.mp3.wav -af " +
         "silenceremove=start_periods=1:start_threshold=-50dB,areverse," +
-        "silenceremove=start_periods=1:start_threshold=-50dB,areverse,adelay=50:all=1 " +
+        "silenceremove=start_periods=1:start_threshold=-50dB,areverse," +
+        "adelay=50:all=1,aresample=22050 " +
         "-ac 1 -ar 22050 -c:a libmp3lame -b:a 32k -fflags +bitexact -flags:a +bitexact " +
         "-map_metadata -1 -id3v2_version 0 -write_xing 0 -f mp3 d/a1rxh3.mp3.tmp.mp3"
     );
