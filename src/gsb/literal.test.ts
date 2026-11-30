@@ -534,4 +534,11 @@ describe("real verses (data/, no overrides or pins)", () => {
     // master takes no supplied "[the]"
     expect(gen(masterEnv, "gen.24.50")).not.toContain("[the] lord");
   });
+  it("shows a question verb with no concordance sense as unknown (job.15.12 threw)", () => {
+    const senses = new Map(real.senses);
+    senses.delete("τολμάω");
+    const e = makeEnv(real.forms, real.nt, senses, real.phrases, new Map(), new Map());
+    const [, words] = readGreekTable("data/greek/30-job.tsv").find(([r]) => r === "job.15.12")!;
+    expect(english(e, "job.15.12", words)).toContain("your heart {ἐτόλμησεν}?");
+  });
 });
