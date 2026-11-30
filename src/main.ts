@@ -5,6 +5,7 @@ import Dependencies from "./lib/dependencies.js";
 import { registerController } from "./lib/rest/controller.js";
 import { fromExpressApp } from "./lib/rest/application.js";
 import IndexController from "./controllers/index.js";
+import { siteHandler } from "./lib/site.js";
 
 async function main() {
   const config = loadConfig();
@@ -22,6 +23,7 @@ async function main() {
   for (const controller of [IndexController]) {
     registerController(app, controller);
   }
+  app.use(siteHandler());
 
   app.listen(config.port, config.host, () => {
     console.log(`Server is running on http://${config.host}:${config.port}`);

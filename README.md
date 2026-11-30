@@ -25,6 +25,18 @@ make test    # run tests
 make check   # lint and typecheck
 ```
 
+## The site
+
+The pages are React, in `web/`, built by Vite and prerendered to static HTML
+(`web/prerender.ts`), so they read completely without JavaScript; the Express
+server (`src/main.ts`) serves them from `build/web/`. The homepage's progress
+numbers are read from `data/` at build time.
+
+```sh
+npm run build       # the server and the site
+npm run dev:web     # the site alone, with live reload
+```
+
 ## Deployment
 
 The deployment story is ported from
