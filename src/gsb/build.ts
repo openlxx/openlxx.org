@@ -84,7 +84,7 @@ import {
   stringTokenize,
   stringTrimBoth,
 } from "./guile.js";
-import { write } from "./sexp.js";
+import { write } from "./datum.js";
 import { bookField, bookFileStem, type BookRow, readBooks } from "./translation.js";
 
 const PROGRAM = "gsb-build";

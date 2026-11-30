@@ -38,7 +38,7 @@ import {
   type Unit,
   u,
 } from "./literal-units.js";
-import { display, type Datum } from "./sexp.js";
+import { display, type Datum } from "./datum.js";
 import { stripSupplied, type WordRow } from "./translation.js";
 
 /** A problem or warning: [kind, "ref#n", greek, detail]. */

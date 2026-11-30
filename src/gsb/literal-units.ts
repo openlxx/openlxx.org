@@ -16,7 +16,7 @@ import { isCharAlphabetic, isCharLowerCase, isCharUpperCase } from "./guile.js";
 import { isAllCaps } from "./core.js";
 import { type F, type Tag, tagField } from "./literal-english.js";
 import { type Env, gloss1, type Sense, type SenseVal, senseOf } from "./literal-data.js";
-import type { Datum } from "./sexp.js";
+import type { Datum } from "./datum.js";
 
 /**
  * A ref of a unit: (n sense lemma), the Greek word it renders with the sense

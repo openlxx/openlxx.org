@@ -63,7 +63,7 @@ import {
   unitSense,
 } from "./literal-units.js";
 import { toYaml, yamlDocument, yamlText } from "./data-yaml.js";
-import { type Datum, display as displayDatum, Sym, write as writeDatum } from "./sexp.js";
+import { type Datum, display as displayDatum, Sym, write as writeDatum } from "./datum.js";
 import type { WordRow } from "./translation.js";
 
 // ---- Spans and list moves ------------------------------------------------------------

@@ -1,12 +1,9 @@
-// The YAML data files (./data-yaml.js): the mapping between forms and YAML
-// for each kind, the schemas, and (while s-expression files remain) the
-// one-off converter over every one of them.
+// The YAML data files (./data-yaml.js): the mapping between YAML and the
+// forms the tooling reads, the way the files are written, and the schemas.
 
-import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { execFileSync } from "node:child_process";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import YAML from "yaml";
 import { describe, expect, it } from "vitest";
 import {
   dataFiles,
@@ -20,68 +17,208 @@ import {
   yamlProblems,
   yamlText,
 } from "./data-yaml.js";
-import { convert } from "./sexp-to-yaml.js";
-import { type Datum, equal, readAll } from "./sexp.js";
+import { type Datum, equal, Sym } from "./datum.js";
+import { validate } from "./validate-cli.js";
 
-// One file of each kind, as the s-expressions they were first written in.
-const SAMPLES: [string, string][] = [
+const S = (name: string) => new Sym(name);
+
+// A file of each kind as it is written, and the forms it reads as.
+const SAMPLES: [path: string, body: string, forms: Datum[]][] = [
   [
     "data/lexicon/glosses/01-alpha.yaml",
-    `(lemma "ἀρχή" (sense beginning (gloss "beginning" "no") (why "w")) (sense rule (person) (owner person) (with-preposition "ἐκ" out-of) (verb "rule" "ruled" "ruled") (gloss "rule") (why "w2")))`,
+    `- lemma: "ἀρχή"
+  senses:
+    - sense: beginning
+      gloss: ["beginning", "no"]
+      why: "w"
+    - sense: rule
+      person: true
+      owner: person
+      with-preposition: ["ἐκ", "out-of"]
+      verb: ["rule", "ruled", "ruled"]
+      gloss: ["rule"]
+      why: |-
+        line one
+        line two
+`,
+    [
+      [
+        S("lemma"),
+        "ἀρχή",
+        [S("sense"), S("beginning"), [S("gloss"), "beginning", "no"], [S("why"), "w"]],
+        [
+          S("sense"),
+          S("rule"),
+          [S("person")],
+          [S("owner"), S("person")],
+          [S("with-preposition"), "ἐκ", S("out-of")],
+          [S("verb"), "rule", "ruled", "ruled"],
+          [S("gloss"), "rule"],
+          [S("why"), "line one\nline two"],
+        ],
+      ],
+    ],
   ],
-  ["data/lexicon/readable-avoid.yaml", `(avoid "borne" (use "moving") (why "w"))`],
+  [
+    "data/lexicon/readable-avoid.yaml",
+    `- avoid: "borne"
+  use: "moving"
+  why: "w"
+`,
+    [[S("avoid"), "borne", [S("use"), "moving"], [S("why"), "w"]]],
+  ],
   [
     "data/literal/overrides/01-gen.yaml",
-    `(word "gen.1.2#9" (after "[was]") (sense rule) (tag "V-AAI-3S") (why "w"))
-     (verse "gen.1.31" (why "w") (literal ("And" (1 and)) ("[things]") ("saw" (2 see "ὁράω")) ("come" (cont 2) 3)))`,
+    `- word: "gen.1.2#9"
+  after: "[was]"
+  sense: rule
+  tag: "V-AAI-3S"
+  why: "w"
+- verse: "gen.1.31"
+  why: "w"
+  literal:
+    - ["And", [1, and]]
+    - ["[things]"]
+    - ["saw", [2, see, "ὁράω"]]
+    - ["come", {cont: 2}, 3]
+`,
+    [
+      [
+        S("word"),
+        "gen.1.2#9",
+        [S("after"), "[was]"],
+        [S("sense"), S("rule")],
+        [S("tag"), "V-AAI-3S"],
+        [S("why"), "w"],
+      ],
+      [
+        S("verse"),
+        "gen.1.31",
+        [S("why"), "w"],
+        [
+          S("literal"),
+          ["And", [1, S("and")]],
+          ["[things]"],
+          ["saw", [2, S("see"), "ὁράω"]],
+          ["come", [S("cont"), 2], 3],
+        ],
+      ],
+    ],
   ],
   [
     "data/literal/phrases.yaml",
-    `(phrase (lemmas "ἀντί" "ὅς") (senses because anth-phrase) (english "because") (tag "CONJ") (why "w"))`,
+    `- lemmas: ["ἀντί", "ὅς"]
+  senses: [because, anth-phrase]
+  english: "because"
+  tag: "CONJ"
+  why: "w"
+`,
+    [
+      [
+        S("phrase"),
+        [S("lemmas"), "ἀντί", "ὅς"],
+        [S("senses"), S("because"), S("anth-phrase")],
+        [S("english"), "because"],
+        [S("tag"), "CONJ"],
+        [S("why"), "w"],
+      ],
+    ],
   ],
   [
     "data/literal/01-gen/001.yaml",
-    `(verse 1 (status draft) (literal ("In" (1 in "ἐν")) ("the heaven" 6 7))) (verse "30a" (status draft) (literal ("x" 1)))`,
+    `- verse: 1
+  status: draft
+  literal:
+    - ["In", [1, in, "ἐν"]]
+    - ["the heaven", 6, 7]
+- verse: "30a"
+  status: draft
+  literal:
+    - ["x", 1]
+`,
+    [
+      [
+        S("verse"),
+        1,
+        [S("status"), S("draft")],
+        [S("literal"), ["In", [1, S("in"), "ἐν"]], ["the heaven", 6, 7]],
+      ],
+      [S("verse"), "30a", [S("status"), S("draft")], [S("literal"), ["x", 1]]],
+    ],
   ],
   [
     "data/translation/01-gen/001.yaml",
-    `(note "top")
-     (verse 1 (status draft) (literal (clause ("In" (1 in "ἐν")) ("[the]"))) (readable ("In the" 1 2)) (untranslated (3 "why")) (note "n") (note 3 "on word 3"))
-     (verse 2 (status reviewed) (literal ("x" 1)) (readable "Plain text."))`,
+    `- note: "top"
+- verse: 1
+  status: draft
+  literal:
+    - clause:
+        - ["In", [1, in, "ἐν"]]
+        - ["[the]"]
+  readable:
+    - ["In the", 1, 2]
+  untranslated:
+    - word: 3
+      why: "why"
+  notes:
+    - "n"
+    - word: 3
+      note: "on word 3"
+- verse: 2
+  status: reviewed
+  literal:
+    - ["x", 1]
+  readable: "Plain text."
+`,
+    [
+      [S("note"), "top"],
+      [
+        S("verse"),
+        1,
+        [S("status"), S("draft")],
+        [S("literal"), [S("clause"), ["In", [1, S("in"), "ἐν"]], ["[the]"]]],
+        [S("readable"), ["In the", 1, 2]],
+        [S("untranslated"), [3, "why"]],
+        [S("note"), "n"],
+        [S("note"), 3, "on word 3"],
+      ],
+      [
+        S("verse"),
+        2,
+        [S("status"), S("reviewed")],
+        [S("literal"), ["x", 1]],
+        [S("readable"), "Plain text."],
+      ],
+    ],
   ],
 ];
 
 const sameForms = (a: Datum[], b: Datum[]): boolean =>
   a.length === b.length && a.every((x, i) => equal(x, b[i]));
 
-describe("the mapping between forms and YAML", () => {
-  for (const [path, scm] of SAMPLES) {
+describe("the mapping between YAML and forms", () => {
+  for (const [path, body, forms] of SAMPLES) {
     const kind = kindOf(path) as Kind;
-    it(`${kind}: written, read back and validated unchanged`, () => {
-      const forms = readAll(scm);
-      const data = toYaml(kind, forms);
-      const text = yamlText(path, yamlDocument(data));
-      expect(text.split("\n")[0]).toBe(schemaLine(path, kind));
+    const text = schemaLine(path, kind) + "\n" + body;
+    it(`${kind}: reads as its forms, and writes back as it was`, () => {
       expect(yamlProblems(path, text, kind)).toEqual([]);
-      const parsed: unknown = YAML.parse(text, { schema: "core" });
-      expect(parsed).toEqual(data);
-      expect(sameForms(fromYaml(kind, parsed), forms)).toBe(true);
+      const data = readYaml(path, text) as unknown[];
+      expect(sameForms(fromYaml(kind, data), forms)).toBe(true);
+      expect(toYaml(kind, forms)).toEqual(data);
+      // (no header comments: the schema line, then the entries)
+      const written = yamlText(path, yamlDocument(toYaml(kind, forms)));
+      expect(written).toBe(text.replace("\n", "\n\n"));
     });
   }
 
-  it("writes names plain, text in double quotes and a segment on one line", () => {
-    const [path, scm] = SAMPLES[4];
-    const text = yamlText(path, yamlDocument(toYaml("literal-chapter", readAll(scm))));
-    expect(text).toContain('    - ["In", [1, in, "ἐν"]]\n');
-    expect(text).toContain("  status: draft\n");
-  });
-
   it("refuses a form it has no place for", () => {
-    expect(() => toYaml("overrides", readAll(`(word "gen.1.1#1" (colour "red"))`))).toThrow(
+    expect(() => toYaml("overrides", [[S("word"), "gen.1.1#1", [S("colour"), "red"]]])).toThrow(
       /cannot map item/
     );
     expect(() =>
-      toYaml("translation", readAll(`(verse 1 (note "a") (status draft) (note "b"))`))
+      toYaml("translation", [
+        [S("verse"), 1, [S("note"), "a"], [S("status"), S("draft")], [S("note"), "b"]],
+      ])
     ).toThrow(/notes apart/);
   });
 });
@@ -141,60 +278,25 @@ describe("the data files", () => {
   }, 60_000);
 });
 
-// The one-off converter, over every s-expression data file still in data/:
-// each converts with its forms and comments intact (convert throws if not).
-const scm = execFileSync("git", ["ls-files", "data/*.scm", "data/**/*.scm"], { encoding: "utf8" })
-  .split("\n")
-  .filter((f) => f !== "" && existsSync(f));
-
-describe("the converter", () => {
-  it("keeps comments where they were", () => {
-    const dir = mkdtempSync(join(tmpdir(), "gsb-yaml-"));
+describe("gsb:validate", () => {
+  it("names a file left as .scm and a YAML file no schema covers", () => {
+    const root = mkdtempSync(join(tmpdir(), "gsb-validate-"));
+    const here = process.cwd();
     try {
-      const p = join(dir, "data/lexicon/glosses/01-alpha.scm");
-      execFileSync("mkdir", ["-p", join(dir, "data/lexicon/glosses")]);
-      writeFileSync(
-        p,
-        ';; header\n;;\n;; more\n\n;; section\n(lemma "a" (sense s\n    ;; inside\n    (gloss "x") (why "w")))\n;; after a\n\n(lemma "b" (sense s (gloss "y") (why "w")))\n;; end\n'
-      );
-      const r = convert(p);
-      expect(r.sexpComments).toBe(7);
-      expect(r.yamlComments).toBe(7);
-      expect(r.text).toBe(
-        [
-          schemaLine(p, "glosses"),
-          "# header",
-          "#",
-          "# more",
-          "",
-          "# section",
-          '- lemma: "a"',
-          "  senses:",
-          "    - sense: s",
-          "      # inside",
-          '      gloss: ["x"]',
-          '      why: "w"',
-          "  # after a",
-          "",
-          '- lemma: "b"',
-          "  senses:",
-          "    - sense: s",
-          '      gloss: ["y"]',
-          '      why: "w"',
-          "  # end",
-          "",
-        ].join("\n")
-      );
+      mkdirSync(join(root, "data/literal/01-gen"), { recursive: true });
+      writeFileSync(join(root, "data/literal/01-gen/001.scm"), "(verse 1)\n");
+      writeFileSync(join(root, "data/notes.yaml"), "[]\n");
+      process.chdir(root);
+      expect(validate()).toEqual({
+        checked: 0,
+        problems: [
+          "data/literal/01-gen/001.scm: the data files are YAML now; write it as .yaml (data/README.md)",
+          "data/notes.yaml: no schema covers this file; move it where its kind lives, or add a schema to data/schema/ and to KIND_PATHS in src/gsb/data-yaml.ts",
+        ],
+      });
     } finally {
-      rmSync(dir, { recursive: true, force: true });
+      process.chdir(here);
+      rmSync(root, { recursive: true, force: true });
     }
   });
-
-  it.skipIf(scm.length === 0)(
-    `converts the ${scm.length} s-expression files intact`,
-    () => {
-      for (const f of scm) expect(() => convert(f), f).not.toThrow();
-    },
-    120_000
-  );
 });

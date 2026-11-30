@@ -9,11 +9,11 @@
 // Ported from scripts/lib/gsb-translation.scm in jamesaorson/ursinia; the
 // messages must stay identical, word for word, with the data's directory
 // gsb/ read as data/. Function names are the Guile names in camelCase (each
-// doc comment gives the Guile name). Scheme data comes from ./sexp.js, so a
-// datum is a Sym, string, integer, boolean or list, and Scheme's #f is
+// doc comment gives the Guile name). The data files' entries come from
+// ./data-yaml.js as forms (./datum.js), so a datum is a Sym, string, integer, boolean or list, and Scheme's #f is
 // `false`: as in Scheme, "" and 0 and the empty list count as true wherever
 // the Guile tests a value (or, and, if). ~s and ~a in a Guile format string
-// are sexp.js's write and display. Where Guile's string primitives differ
+// are datum.js's write and display. Where Guile's string primitives differ
 // from JavaScript's (per-character lowercasing, character classes, ASCII-only
 // trimming, code point order) this goes through ./guile.js.
 //
@@ -29,7 +29,7 @@
 // here. Nothing in the module renders pages.
 
 import { existsSync, readdirSync } from "node:fs";
-import { readLines, readText, splitTab } from "./core.js";
+import { readLines, splitTab } from "./core.js";
 import {
   isCharAlphabetic,
   isCharUpperCase,
@@ -38,7 +38,7 @@ import {
   stringTrimBoth,
 } from "./guile.js";
 import { readYamlForms } from "./data-yaml.js";
-import { type Datum, display, equal, readAll, Sym, write } from "./sexp.js";
+import { type Datum, display, equal, Sym, write } from "./datum.js";
 
 // ---- Scheme data -------------------------------------------------------------
 
@@ -166,16 +166,15 @@ export function readGreekTable(path: string): TableVerse[] {
   return out;
 }
 
-// ---- Reading Scheme data files -----------------------------------------------
+// ---- Reading the YAML data files ---------------------------------------------
 
 /**
- * `read-forms`: every top-level form in PATH, in order: a YAML data file's
- * entries as ./data-yaml.js maps them, or a Scheme file's forms. Throws when
- * the file is not valid YAML for its schema, or not Scheme data the reader
- * takes (Guile's read-error).
+ * `read-forms`: the entries of the YAML data file PATH, in order, as forms
+ * (./data-yaml.js). Throws, naming each problem, when the file is not valid
+ * YAML for its schema (data/schema/).
  */
 export function readForms(path: string): Datum[] {
-  return path.endsWith(".yaml") ? readYamlForms(path) : readAll(readText(path), path);
+  return readYamlForms(path);
 }
 
 // ---- Concordance: data/lexicon/glosses/ --------------------------------------
@@ -331,10 +330,9 @@ export function translationDir(book: BookRow): string {
   return "data/translation/" + bookFileStem(book);
 }
 
-/** A data file's name less its extension (.yaml, or .scm while any remain), or false. */
+/** A data file's name less its extension .yaml, or false. */
 export function dataFileStem(name: string): string | F {
-  const m = /\.(yaml|scm)$/.exec(name);
-  return m ? name.slice(0, m.index) : false;
+  return name.endsWith(".yaml") ? name.slice(0, -".yaml".length) : false;
 }
 
 /** `chapter-file-number`: the chapter number of a chapter file name like 001.yaml, or false. */

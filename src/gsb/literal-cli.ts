@@ -50,7 +50,7 @@ import {
   verseWarnings,
   writeChapter,
 } from "./literal.js";
-import { type Datum, display as displayDatum, equal as equalDatum, Sym, write } from "./sexp.js";
+import { type Datum, display as displayDatum, equal as equalDatum, Sym, write } from "./datum.js";
 import {
   checkChapter,
   checkGlossFiles,

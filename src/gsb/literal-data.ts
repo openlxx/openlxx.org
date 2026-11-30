@@ -23,7 +23,7 @@ import {
   writeString,
 } from "./guile.js";
 import { englishPast, englishPp, type F } from "./literal-english.js";
-import { type Datum, equal, Sym, write } from "./sexp.js";
+import { type Datum, equal, Sym, write } from "./datum.js";
 import {
   bookField,
   type BookRow,

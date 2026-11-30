@@ -35,5 +35,5 @@ jobs:
           make format
           git diff --exit-code -- .
 
-      - name: Lint
+      - name: Lint and check the data files
         run: make check

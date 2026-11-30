@@ -28,12 +28,22 @@ Code: `scripts/gsb-literal.{sh,scm}`, `scripts/lib/gsb-literal.scm`, test
 
 ## Output
 
-`gsb/literal/NN-<id>/CCC.scm` (a lettered section, Esther's Greek
-additions `esth.A.1` ... `esth.F.11`, is `gsb/literal/17-esth/A.scm`; give
+`gsb/literal/NN-<id>/CCC.yaml` (a lettered section, Esther's Greek
+additions `esth.A.1` ... `esth.F.11`, is `gsb/literal/17-esth/A.yaml`; give
 the letter as the chapter: `generate esth A 1 2`), generated, one per chapter, in the segment
-format of `gsb/translation/README.md`: `(verse N (status draft) (literal seg
-...))`. Each segment lists the Greek words it renders with their concordance
-sense (`(N sense)`, plus `"lemma"` when it differs from the table's), so the
+format of `gsb/translation/README.md`, valid against
+[`../schema/literal-chapter.schema.json`](../schema/literal-chapter.schema.json):
+
+```yaml
+- verse: 1
+  status: draft
+  literal:
+    - ["In", [1, in, "ἐν"]]
+    - ["beginning", 2]
+```
+
+Each segment lists the Greek words it renders with their concordance
+sense (`[N, sense]`, plus `"lemma"` when it differs from the table's), so the
 alignment, the checker and the site work as for the hand drafts. Never edit
 these files; change the data.
 
@@ -50,14 +60,14 @@ Testament.
 |---|---|---|
 | `gsb/literal/forms/NN-<id>.tsv` | form analyses: `form lemma tag sense note` | one file per book |
 | `gsb/literal/forms/00-common.tsv` | analyses of very common ambiguous forms (αὐτοῦ, ὅ, οὗ, τί) | shared, rarely edited |
-| `gsb/literal/overrides/NN-<id>.scm` | per-word overrides and pinned verses | one file per book |
-| `gsb/literal/phrases.scm` | fixed multi-word phrases | shared, small |
-| `gsb/lexicon/glosses/NN-<letter>.scm` | the concordance, one file per initial letter, with optional generator fields (below) | one file per letter |
+| `gsb/literal/overrides/NN-<id>.yaml` | per-word overrides and pinned verses | one file per book |
+| `gsb/literal/phrases.yaml` | fixed multi-word phrases | shared, small |
+| `gsb/lexicon/glosses/NN-<letter>.yaml` | the concordance, one file per initial letter, with optional generator fields (below) | one file per letter |
 
 **Books in parallel.** Several books may be analyzed at once, each by its
 own agent:
 
-- `forms/00-common.tsv` and `phrases.scm` are shared by all books: add to
+- `forms/00-common.tsv` and `phrases.yaml` are shared by all books: add to
   them only for a form or phrase common in many books, and say so in the
   report.
 - Before adding a form row, check whether the form is already analyzed:
@@ -68,7 +78,7 @@ own agent:
   first row stays the default). A reading repeated in one file is an error.
 - A lemma listed twice in the concordance is an error: keep the earlier one.
 - **Concordance lock**: before editing a letter file, take its lock
-  (`mkdir ~/.cache/gsb-swete/locks/<file>.lock`, e.g. `01-alpha.scm.lock`;
+  (`mkdir ~/.cache/gsb-swete/locks/<file>.lock`, e.g. `01-alpha.yaml.lock`;
   if it exists, wait and retry), re-read the file, check the lemma is still
   absent, make the insertions, then `rmdir` the lock. Never hold it while
   doing anything else.
@@ -78,7 +88,7 @@ own agent:
   check their own chapters only.
 
 **Readings of a word.** For each Greek word the generator takes, in order: a
-word override's `(tag ...)`/`(lemma ...)`; else the rows for that form in any
+word override's `tag`/`lemma`; else the rows for that form in any
 `forms/*.tsv`; else every reading the same form has in the CC0 New Testament
 tables (`gsb/greek/6*-8*.tsv`, lemma + Robinson tag, most frequent first);
 else the table's lemma with no tag (an *unknown form*). Forms are matched
@@ -113,30 +123,54 @@ adjective agreeing with its noun; a subjunctive after ἵνα, ἐάν, μή; �
 the article; a neuter nominative/accusative pair is read as accusative unless
 the subject rules need a subject. Anything else is a word override.
 
-### `overrides/NN-<id>.scm`
+### `overrides/NN-<id>.yaml`
 
-One form per line:
+Schema: [`../schema/overrides.schema.json`](../schema/overrides.schema.json).
+One entry per word or pinned verse, under a `# Genesis 1` comment per chapter:
 
-```scheme
-(word "gen.2.11#13" (lemma "οὗ") (tag "ADV") (sense where) (why "οὗ the adverb, not the relative."))
-(word "gen.1.4#7" (after "[it was]") (why "ὅτι καλόν: \"saw that good\" does not read."))
-(verse "gen.3.15" (why "...") (literal ("And" (1 and)) ...))
+```yaml
+- word: "gen.2.11#13"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "οὗ the adverb, not the relative."
+- word: "gen.1.4#7"
+  after: "[it was]"
+  why: "ὅτι καλόν: \"saw that good\" does not read."
+- verse: "gen.3.15"
+  why: "..."
+  literal:
+    - ["And", [1, and]]
+    - ...
 ```
 
-Word items: `(lemma)`, `(tag)`, `(sense)`, `(english "text")` (replaces the
-word's whole English), `(before "[x]")`, `(after "[x]")` (supplied segments),
-`(subject "...")` (the pronoun of a verb's ending; `""` for none), and a
-required `(why)`. A pinned `(verse ...)` is copied as written for verses the
+Word keys: `lemma`, `tag`, `sense`, `english: "text"` (replaces the
+word's whole English), `before: "[x]"`, `after: "[x]"` (supplied segments),
+`subject: "..."` (the pronoun of a verb's ending; `""` for none), and a
+required `why`. A pinned `verse:` is copied as written for verses the
 rules cannot render; keep these rare, and write them by the same rules.
+
+`make gsb/literal/check` still names the fix in the notation the data was
+first written in: `override (subject "he/she/it")` means a `word:` entry with
+`subject: "he/she/it"`, `(english "his/its")` means `english: "his/its"`.
 
 Never use an override to choose he, she or it by the meaning of the story
 (rule 16a), and never add an article or linking verb only for smoothness:
 only where the verse does not read without it.
 
-### `phrases.scm`
+### `phrases.yaml`
 
-`(phrase (lemmas "ἀνά" "μέσος") (senses meson between) (english "between") [(tag "PREP")] (why ...))`:
-consecutive lemmas rendered as one segment (ἀνὰ μέσον, ἐν μέσῳ, ἵνα τί,
+Schema: [`../schema/phrases.schema.json`](../schema/phrases.schema.json).
+
+```yaml
+- lemmas: ["ἀνά", "μέσος"]
+  senses: [meson, between]
+  english: "between"
+  tag: "PREP"         # optional
+  why: "..."
+```
+
+Consecutive lemmas rendered as one segment (ἀνὰ μέσον, ἐν μέσῳ, ἵνα τί,
 Κύριος ὁ θεός [σου]). A phrase never runs across punctuation (λέγει Κύριος,
 ὁ θεὸς ὁ παντοκράτωρ), and after a rendered Greek article of its case (past
 δέ, γάρ) it drops its own leading "the"/"[the]" (ὁ δὲ κύριος ὁ θεὸς ὁ
@@ -146,25 +180,25 @@ consecutive lemmas rendered as one segment (ἀνὰ μέσον, ἐν μέσῳ
 
 | field | meaning |
 |---|---|
-| `(verb "base" ["past" "pp"])` | the verb's English when the first gloss is not its base or it is irregular beyond the built-in list (`(verb "bear" "bore" "borne")`). For a base of several words write the past forms in full: `(verb "go down" "went down" "gone down")`; the generator adds the trailing words once (the older `(verb "go down" "went" "gone")` renders the same) |
-| `(plural "oxen")` | noun plural beyond the built-in rules |
-| `(comparative "greater")` | adjective comparative |
-| `(voice active)` | render passive forms as active (ὁράω appear, κρύπτω hide) |
-| `(voice middle)` | render as active only the passive forms that are also middle forms (present, imperfect, perfect, pluperfect: ἐπικαλεῖσθαι "to call upon"); an aorist or future passive stays passive (ἐπικληθήσεται "will be called upon") |
-| `(apposition)` | on a singular title noun: an indeclinable name right after it is in apposition, in its case, not its genitive (ἡγεμὼν Θαιμάν "chief Teman"; a plural title still takes the genitive, οἱ ἡγεμόνες Ἐλιφάς "the chiefs of Eliphaz"). Only where the title never takes a genitive name (not κύριος: ὁ κύριος Ἰωσήφ is "Joseph's lord") |
-| `(intransitive)` | a neuter noun after the active verb may be its subject; an accusative right after its articular infinitive is the infinitive's subject (ἐν τῷ κινῆσαι αὐτούς "in their moving") |
-| `(genitive "over")`, `(dative "on")` | the English a genitive/dative takes: on a verb or adjective, for its object (ἄρχω `over`, ἀκούω `""`); on a noun, for itself (ἡμέρα `on`). A verb's `(dative "to")` also says it takes a recipient: a name right after a nominative in its stretch, with no dative there yet, is that dative (Ὤφθη ὁ θεὸς Ἰακώβ "God appeared to Jacob", ὁράω appear) |
-| `(with-preposition "εἰς" for)` | after this preposition the noun takes that sense of it (εἰς σημεῖα "for signs") |
-| `(object-case "A")` | on a preposition sense: use it for an object in this case (μετά + acc. `after`, πρός + acc. `to`, κατά + gen. `against`) |
-| `(subject "it")` | a true impersonal: "it" for a third singular verb with no subject (γίνομαι: "it came to be"); keep the list short and say why in a comment |
-| `(person)` | the noun names a person: a relative pronoun after it is "who"/"whom" |
-| `(anarthrous "[the]")` | supplied before the noun without its article (κύριος: "[the] Lord") |
-| `(with-adjective "καθαρός" pure)` | on a noun sense: that adjective agreeing with the noun (before or after it, past an article) takes that sense (χρυσίον: χρυσίῳ καθαρῷ "with pure gold", not "clean") |
-| `(owner person)` | on a noun sense: what it names belongs to a person (δῶρον gift, εὐχή vow, ἁμαρτία sin, ἱμάτιον garment, οἶκος house, χείρ hand, ψυχή soul, kin: γυνή, ἀνήρ, πατήρ, υἱός ...): a third person possessive on it is the person, "his gift", "her vows", even when the nearest noun is a thing (see the pronoun rules). Not on a noun an animal or a thing can have (κεφαλή, αἷμα, σάρξ, μήτηρ: Exod 23:19 "its mother", of a lamb; κύριος: "its owner", of an ox) |
-| `(owner body)` | on a noun sense: a body part (πρόσωπον, κεφαλή, ὀφθαλμός, πούς, σῶμα, σάρξ, στόμα, μέτωπον, τράχηλος, ὦμος): with a thing nearest and a person of the pronoun's gender in the verse or the verse before, the possessive stays open, "his/its face" |
-| `(object person)` | on a verb sense: its accusative object is a person (ἐνδύω clothe, ζώννυμι gird, ἐκδύω strip): an object pronoun with a thing nearest is open, "clothed him/it"; a neuter after the object pronoun is the second object, not the subject (ἐψώμισέν σε τὸ μάννα) |
-| `(actor person)` | on a verb sense: its subject is a living being (ἀποθνῄσκω die, ζάω live, ἁμαρτάνω sin, λέγω, λαλέω, λαμβάνω, φέρω, προσφέρω, ἐσθίω, πίνω, ἔρχομαι, ἥκω, δείκνυμι, ἀποδίδωμι, ἐξαποστέλλω): after a clause whose subject is a thing, a καί-joined verb of this sense gets its pronoun ("the vapor ... will cover ..., and he/she/it will not die") |
-| `(middle perish)` | on a verb's (active) sense: its middle forms (voice M) take that sense (ἀπόλλυμι destroy: ἀπώλοντο "they perished") |
+| `verb: ["base", "past", "pp"]` (past and pp optional) | the verb's English when the first gloss is not its base or it is irregular beyond the built-in list (`verb: ["bear", "bore", "borne"]`). For a base of several words write the past forms in full: `verb: ["go down", "went down", "gone down"]`; the generator adds the trailing words once (the older `verb: ["go down", "went", "gone"]` renders the same) |
+| `plural: "oxen"` | noun plural beyond the built-in rules |
+| `comparative: "greater"` | adjective comparative |
+| `voice: active` | render passive forms as active (ὁράω appear, κρύπτω hide) |
+| `voice: middle` | render as active only the passive forms that are also middle forms (present, imperfect, perfect, pluperfect: ἐπικαλεῖσθαι "to call upon"); an aorist or future passive stays passive (ἐπικληθήσεται "will be called upon") |
+| `apposition: true` | on a singular title noun: an indeclinable name right after it is in apposition, in its case, not its genitive (ἡγεμὼν Θαιμάν "chief Teman"; a plural title still takes the genitive, οἱ ἡγεμόνες Ἐλιφάς "the chiefs of Eliphaz"). Only where the title never takes a genitive name (not κύριος: ὁ κύριος Ἰωσήφ is "Joseph's lord") |
+| `intransitive: true` | a neuter noun after the active verb may be its subject; an accusative right after its articular infinitive is the infinitive's subject (ἐν τῷ κινῆσαι αὐτούς "in their moving") |
+| `genitive: "over"`, `dative: "on"` | the English a genitive/dative takes: on a verb or adjective, for its object (ἄρχω `over`, ἀκούω `""`); on a noun, for itself (ἡμέρα `on`). A verb's `dative: "to"` also says it takes a recipient: a name right after a nominative in its stretch, with no dative there yet, is that dative (Ὤφθη ὁ θεὸς Ἰακώβ "God appeared to Jacob", ὁράω appear) |
+| `with-preposition: ["εἰς", "for"]` | after this preposition the noun takes that sense of it (εἰς σημεῖα "for signs") |
+| `object-case: "A"` | on a preposition sense: use it for an object in this case (μετά + acc. `after`, πρός + acc. `to`, κατά + gen. `against`) |
+| `subject: "it"` | a true impersonal: "it" for a third singular verb with no subject (γίνομαι: "it came to be"); keep the list short and say why in a comment |
+| `person: true` | the noun names a person: a relative pronoun after it is "who"/"whom" |
+| `anarthrous: "[the]"` | supplied before the noun without its article (κύριος: "[the] Lord") |
+| `with-adjective: ["καθαρός", "pure"]` | on a noun sense: that adjective agreeing with the noun (before or after it, past an article) takes that sense (χρυσίον: χρυσίῳ καθαρῷ "with pure gold", not "clean") |
+| `owner: person` | on a noun sense: what it names belongs to a person (δῶρον gift, εὐχή vow, ἁμαρτία sin, ἱμάτιον garment, οἶκος house, χείρ hand, ψυχή soul, kin: γυνή, ἀνήρ, πατήρ, υἱός ...): a third person possessive on it is the person, "his gift", "her vows", even when the nearest noun is a thing (see the pronoun rules). Not on a noun an animal or a thing can have (κεφαλή, αἷμα, σάρξ, μήτηρ: Exod 23:19 "its mother", of a lamb; κύριος: "its owner", of an ox) |
+| `owner: body` | on a noun sense: a body part (πρόσωπον, κεφαλή, ὀφθαλμός, πούς, σῶμα, σάρξ, στόμα, μέτωπον, τράχηλος, ὦμος): with a thing nearest and a person of the pronoun's gender in the verse or the verse before, the possessive stays open, "his/its face" |
+| `object: person` | on a verb sense: its accusative object is a person (ἐνδύω clothe, ζώννυμι gird, ἐκδύω strip): an object pronoun with a thing nearest is open, "clothed him/it"; a neuter after the object pronoun is the second object, not the subject (ἐψώμισέν σε τὸ μάννα) |
+| `actor: person` | on a verb sense: its subject is a living being (ἀποθνῄσκω die, ζάω live, ἁμαρτάνω sin, λέγω, λαλέω, λαμβάνω, φέρω, προσφέρω, ἐσθίω, πίνω, ἔρχομαι, ἥκω, δείκνυμι, ἀποδίδωμι, ἐξαποστέλλω): after a clause whose subject is a thing, a καί-joined verb of this sense gets its pronoun ("the vapor ... will cover ..., and he/she/it will not die") |
+| `middle: perish` | on a verb's (active) sense: its middle forms (voice M) take that sense (ἀπόλλυμι destroy: ἀπώλοντο "they perished") |
 
 English inflection uses the first gloss plus regular rules and a built-in
 list of irregular verbs and nouns (`%irregular` in the library). A final
@@ -190,7 +224,7 @@ give to you", μὴ γένοιτο "May it not come to be", μὴ ἔλθοι �
 my soul not come"). Participle present "making", aorist "having
 made", perfect passive "made". Infinitive "to make"; articular infinitive
 after a noun or preposition "of making". Middle and deponent forms are active
-English; passive is passive unless the sense says `(voice active)`.
+English; passive is passive unless the sense says `voice: active`.
 
 **Negation.** οὐ/μή before a finite verb joins it: "did not rain", "will not
 eat", "was not", "do not"; οὐ μή "will not eat at all" (also with a pronoun
@@ -222,8 +256,8 @@ ignores the case: every κύριος is "Lord", capital or lower case, and the
 article is rendered as the Greek has it (ὁ κύριος "the Lord", anarthrous
 Κύριος "[the] Lord", vocative Κύριε "Lord"). A human lord or master (a
 slave's master, an owner, a husband, a courteous "lord" to a man) is marked
-by data: sense `master` ("lord", no supplied "[the]"), by a `(word ...
-(sense master))` override or a form row, wherever the referent is a human
+by data: sense `master` ("lord", no supplied "[the]"), by a `word:` override with
+`sense: master` or a form row, wherever the referent is a human
 being (Gen 18:12, 23-24, 39-47; Exod 21-22, 32:22). `check` warns
 `kyrios-check` for the forms a human is likely in: lower-case κύριος without
 the article, a vocative, a plural, or one followed by a genitive possessor
@@ -278,21 +312,21 @@ auxiliaries ("will", "was", "has", "let", "did").
      ἐγένετο δὲ τοξότης "but he came to be archer"). Words inside direct
      speech are another clause and give the verb of saying nothing (καὶ εἶπεν
      Ἐπαναστρέφων ἥξω: "he/she/it said");
-  3. "it" for a true impersonal (a sense's `(subject "it")`: ἐγένετο);
-  4. otherwise "he/she/it" (plural "they"): "And he/she/it said".
+  3. "it" for a true impersonal (a sense's `subject: "it"`: ἐγένετο);
+  4. otherwise "he/she/it" plural: "they": "And he/she/it said".
 
   Where (1) leaves a verb that reads as continuing the wrong subject (Gen
   2:21 "God cast trance upon Adam, and slept"), the check warns
   (`kai-joined-after-another-person`: the clause before names another
   person in an oblique case) and the reviewer puts the open pronoun back
-  with `(subject "he/she/it")`.
+  with `subject: "he/she/it"`.
   (1) does not apply, and the verb gets its pronoun, when the earlier
   clause's subject cannot be this verb's (fourth fix round): a true passive
   with a dative pronoun of the earlier subject's number and gender
   (ἐξιλάσεται ὁ ἱερεύς ..., καὶ ἀφεθήσεται αὐτῷ "and he/she/it will be
   forgiven to him"; Greek would say ἑαυτῷ if the priest went on); εἰμί with
   a dative pronoun after it (καὶ ἔσται αὐτῷ "and he/she/it will be to
-  him"); a verb whose sense says `(actor person)` after a clause whose
+  him"); a verb whose sense says `actor: person` after a clause whose
   stated subject is a thing (ἡ ἀτμὶς ... καλύψει ..., καὶ οὐκ ἀποθανεῖται
   "and he/she/it will not die"). The earlier clause is the last one not
   inside a relative clause (ἧς ἥμαρτεν is skipped). After a thing subject
@@ -310,7 +344,7 @@ auxiliaries ("will", "was", "has", "let", "did").
   masculine/neuter αὐτοῦ, αὐτῷ stay open, "his/its", "him/it"
   ("himself/itself"), and the others keep their Greek gender. The
   nominative αὐτός is not resolved ("he"). ponytail: nearest agreeing noun,
-  not syntax; a wrong pick is fixed with `(english "his/its")` (the open
+  not syntax; a wrong pick is fixed with `english: "his/its"` (the open
   form, never a referent by meaning). The verse before is searched only in
   instructions (every finite verb of the verse second person: ποιήσεις
   κιβωτόν ... next verse καταχρυσώσεις αὐτήν "you will gild over it"), only
@@ -326,13 +360,13 @@ auxiliaries ("will", "was", "has", "let", "did").
     person (Lev 8:6 Ἀαρών ... 8:7 ἐνέδυσεν αὐτόν "him"), else the
     instructions rule above.
   - A nearest person gives "his"/"him"/"her" as before.
-  - A possessive on a noun whose sense says `(owner person)` is the person,
+  - A possessive on a noun whose sense says `owner: person` is the person,
     by the Greek gender, whatever is nearest: Ἐὰν ἄρνα προσαγάγῃ τὸ δῶρον
     αὐτοῦ "his gift", τὰς εὐχὰς αὐτῆς "her vows" (Num 30:5).
   - A person's slot with a thing nearest is open and warned (`pronoun-open`):
     a bare dative (δεκτὸν αὐτῷ "acceptable to him/it", not after a
     preposition or ὅμοιος), μετά/περί + genitive ("concerning him/it"), the
-    object of a verb whose sense says `(object person)` ("clothed him/it").
+    object of a verb whose sense says `object: person` ("clothed him/it").
   - Any other slot (an object, after ἐν, ἐπί, ἀπό ..., a possessive on other
     nouns) takes the nearest thing: "burn it", "upon it", "its fat".
   - A feminine with no candidate in a thing's slot is "her/it" ("her/its"),
@@ -348,7 +382,7 @@ auxiliaries ("will", "was", "has", "let", "did").
     its own clause's subject inside one punctuation stretch (ὃν ἂν
     ἐκλέξηται Κύριος ὁ θεός σου αὐτόν is the place: "him/it"); Greek would
     say ἑαυτόν.
-  - A body part (`(owner body)`: πρόσωπον, κεφαλή, ὀφθαλμός, πούς, σῶμα,
+  - A body part (`owner: body`: πρόσωπον, κεφαλή, ὀφθαλμός, πούς, σῶμα,
     σάρξ, στόμα ...) with a thing nearest is open ("his/its face") when a
     person of the pronoun's gender is named in the verse or the verse before.
   - ὄνομα αὐτῷ "name to him": a masculine/neuter dative after ὄνομα is a
@@ -356,7 +390,7 @@ auxiliaries ("will", "was", "has", "let", "did").
   - Reviewed in the fourth round: the nearest person still wins over a
     thing in a thing's slot (ἔναντι Κυρίου, a priest named in the verse), so
     "his blood", "upon him" for a victim or an altar is fixed by the open
-    form `(english "his/its")` / `(english "him/it")`. Do not remove those
+    form `english: "his/its"` / `english: "him/it"`. Do not remove those
     overrides as redundant: they are review judgments.
 - **Articular infinitive with a subject: the possessive gerund.** After a
   preposition (or ἕως, πρό) the articular infinitive is a gerund. Its
@@ -368,7 +402,7 @@ auxiliaries ("will", "was", "has", "let", "did").
   him", ἕως τοῦ ξηρανθῆναι τὸ ὕδωρ "until the water's being dried up", πρὸ
   τοῦ σε εἰσελθεῖν "before your going in". An accusative after the
   infinitive is its subject when the infinitive is intransitive (εἶναι, a
-  true passive, a sense with `(intransitive)`), takes a genitive object
+  true passive, a sense with `intransitive: true`), takes a genitive object
   (φείδομαι), is followed by another accusative (its object: ἐν τῷ ἐκτρῖψαι
   Κύριον πάσας τὰς πόλεις), or is an indeclinable name (μετὰ τὸ γηρᾶσαι
   Ἰσαάκ). The one pronoun of a transitive infinitive, with no other
@@ -392,7 +426,7 @@ auxiliaries ("will", "was", "has", "let", "did").
   ἀκουόντων τῶν υἱῶν Χέτ "the sons of Heth ... hearing". The pronoun keeps the
   open forms ("he/it" when masculine/neuter with no person before it).
 - The relative ὅς is "who"/"whom" when its nearest noun of its number and
-  gender is a person (a sense with `(person)`, a name, θεός), else "which"
+  gender is a person (a sense with `person: true`, a name, θεός), else "which"
   (τῷ θεῷ ... ἐν ἡμέρᾳ θλίψεως, ὃς ἦν μετ’ ἐμοῦ "who"); a form of two genders
   (οὗ, ᾧ) looks only at the nearest noun.
 - **First singular or third plural** (ἔλαβον, ἴδον, ἦλθον, ἔφαγον, ἔτεκον:
@@ -405,14 +439,14 @@ auxiliaries ("will", "was", "has", "let", "did").
   second person word and no speech opening, "they" (narrative), else the first
   form row; both are marked and `check` warns `person-unsure`: read the verse
   (speech that began in an earlier verse is invisible to the verse) and fix
-  a wrong one with a `(tag ...)` override. Never a silent default.
+  a wrong one with a `tag` override. Never a silent default.
 - **A neuter plural subject** takes the plural English verb, though the Greek
   verb is singular: συνεστρέφετο τὰ ἔντερα αὐτοῦ "his bowels were being
   twisted"; so does a subject of members joined by καί (not καὶ αὐτή
   "also she"). A neuter plural before a third person active verb whose object
   is a pronoun after it is the subject: τὰ πετεινὰ ... κατήσθιεν αὐτά "the
-  birds ... were devouring them". The impersonal "it" of a sense's `(subject
-  "it")` is for a singular verb only.
+  birds ... were devouring them". The impersonal "it" of a sense's `subject:
+  "it"` is for a singular verb only.
 
 **Clauses.** Every word belongs to a clause (`mark-clauses`); a new one
 opens at direct speech (a capital common word or vocative), a relative
@@ -470,9 +504,9 @@ punctuation-delimited stretch:
    θυγατρὶ αὐτοῦ "gave to Rachel his daughter", ὑπὸ Φαραὼ τοῦ βασιλέως, ἀπὸ
    Ἐφρὼν τοῦ Χετταίου); from a preposition of one case; and after a declined
    common noun (not a name: εἶπεν δὲ Ἰούδας Θαμάρ) the genitive (τῷ οἴκῳ
-   Ἰακώβ), except after a singular title with `(apposition)` (ἡγεμὼν Θαιμάν
+   Ἰακώβ), except after a singular title with `apposition: true` (ἡγεμὼν Θαιμάν
    "chief Teman") and after a nominative where the verb takes a recipient
-   (`(dative "to")`) and there is none (Ὤφθη ὁ θεὸς Ἰακώβ "God appeared to
+   (`dative: "to"`) and there is none (Ὤφθη ὁ θεὸς Ἰακώβ "God appeared to
    Jacob"). A name after a subject noun and its possessive is in apposition
    and moves with it (λέγει ὁ παῖς σου Ἰακώβ "your servant Jacob says"). The
    article before the name of a people is "the" (ὁ Χαναναῖος "the
@@ -623,7 +657,7 @@ punctuation-delimited stretch:
 - *Objects and subjects.* A bare neuter noun right after an object pronoun
   (not a preposition's) is a second object or predicate, not the subject
   (ἀνήνεγκεν αὐτὰ ἀφαίρεμα "brought them up removed portion"); so is an
-  articular one after a verb with `(object person)`. An articular neuter
+  articular one after a verb with `object: person`. An articular neuter
   object may stand between an active verb and its masculine or feminine
   nominative subject (πλυνεῖ τὰ ἱμάτια αὐτοῦ ὁ ἱερεύς "the priest will
   launder his garments"). Object pronouns right before the verb go after it
@@ -646,7 +680,7 @@ punctuation-delimited stretch:
   demonstrative: Οὐ τοῦτό ἐστιν τὸ ῥῆμα; stays in Greek order). An optative
   after τίς or ὡς is no wish (τίς δῴη "who may give").
 - *Infinitives.* An accusative after an anarthrous εἶναι (not one after its
-  predicate), a true passive, or (past an adverb only) an `(intransitive)`
+  predicate), a true passive, or (past an adverb only) an `intransitive: true`
   infinitive is its subject and goes before it: ἐκλέξηται ... ἐπικληθῆναι τὸ
   ὄνομα αὐτοῦ ἐκεῖ "choose his name to be called upon there", φεύγειν ἐκεῖ
   τὸν φονευτήν "the murderer to flee there"; a first or second person
