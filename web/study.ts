@@ -198,6 +198,7 @@ export function assembleStudy(
         anchor: item.anchor,
         verse: item.verse,
         english: item.english,
+        readable: item.readable,
         draft: item.draft,
         words,
         segments: segs.map((s) => ({ text: s.text, ns: nums(s.ns) })),

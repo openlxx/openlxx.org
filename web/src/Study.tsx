@@ -15,7 +15,8 @@ import {
   type StudyVerse,
   type StudyWord,
 } from "./page";
-import { Crumbs, DRAFT_NOTE, names } from "./Reading";
+import { Options } from "./Options";
+import { Crumbs, DRAFT_NOTE, LayerHeads, LayerNote, names, VerseEnglish } from "./Reading";
 
 /** The word whose details are open: previewed on hover, pinned by a click or a key. */
 type Open = { anchor: string; n: number; pinned: boolean } | null;
@@ -33,6 +34,7 @@ const StopIcon = () => (
 
 export function StudyPage({ chapter }: { chapter: StudyChapter }) {
   const [open, setOpen] = useState<Open>(null);
+  const verses = chapter.items.filter((i) => i.kind === "verse");
 
   // A pinned popup closes on a press outside its verse; it is not modal.
   useEffect(() => {
@@ -60,7 +62,14 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
         says the verse word by word. <a href={chapter.readHref}>Read this chapter</a> as plain
         English.
       </p>
+      <Options
+        prev={chapter.prev}
+        next={chapter.next}
+        other={{ href: chapter.readHref, label: "Read this chapter as plain English" }}
+      />
+      <LayerNote verses={verses} />
       <div className="verses">
+        {verses.some((v) => v.readable !== null) && <LayerHeads />}
         {chapter.items.map((item, i) =>
           item.kind === "verse" ? (
             <VerseView
@@ -225,19 +234,24 @@ function VerseView({
         </div>
         {verse.english === null ? (
           <p className="en missing">Not yet translated.</p>
-        ) : verse.segments.length ? (
-          <p className="en">
-            {verse.segments.map((s, i) => (
-              <span key={i}>
-                {i > 0 && " "}
-                <span className={marked !== null && s.ns.includes(marked) ? "seg pointed" : "seg"}>
-                  {s.text}
-                </span>
-              </span>
-            ))}
-          </p>
         ) : (
-          <p className="en">{verse.english}</p>
+          <VerseEnglish
+            readable={verse.readable}
+            literal={
+              verse.segments.length
+                ? verse.segments.map((s, i) => (
+                    <span key={i}>
+                      {i > 0 && " "}
+                      <span
+                        className={marked !== null && s.ns.includes(marked) ? "seg pointed" : "seg"}
+                      >
+                        {s.text}
+                      </span>
+                    </span>
+                  ))
+                : verse.english
+            }
+          />
         )}
         {failed && (
           <p className="error" role="alert">
