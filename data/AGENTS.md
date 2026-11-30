@@ -217,7 +217,7 @@ ursinia-vff`). Use `bd` for all task tracking, as the root `AGENTS.md` says.
 | `scripts/gsb-site.scm` | Renderer: SQLite to pages. Reads nothing under `gsb/`; skips a book page whose rows and renderer are unchanged (hash on the page's second line) |
 | `gsb/literal/` | The scripted hyper-literal layer: form analyses, overrides, phrases and the generated chapters; rules in `gsb/literal/README.md` |
 | `gsb/audio/`, `scripts/gsb-audio.{sh,scm}`, `scripts/lib/gsb-koine.scm` | Word and lemma audio: Koine sound rules, the generator, `words.tsv` (what each file was made from); the MP3s are in `assets/bible/gsb/audio/word/`; see `gsb/audio/README.md` |
-| `wwwroot/bible/versions/gsb/` | Generated, gitignored: `index.html` (landing), `text/` (reading text), `study/` (index: books, progress, intro; forwards old `#verse` links), `study/<slug>/` (one book, Greek beside English), `study/concordance/`, `data/` (`gsb.sqlite` while it is at most 90 MiB, `gsb.sqlite.gz` always, `schema.sql`, the study pages' data files) |
+| `wwwroot/bible/versions/gsb/` | Generated, gitignored: `index.html` (landing), `text/` (reading text), `study/` (index: books, progress, intro; forwards old `#verse` links), `study/<slug>/` (one book, Greek beside English), `study/concordance/`, `study/search/` (search by lemma, Greek or English, from the index in `data/search/`), `data/` (`gsb.sqlite` while it is at most 90 MiB, `gsb.sqlite.gz` always, `schema.sql`, the study pages' data files) |
 
 ## Commands
 
