@@ -279,10 +279,10 @@
 - verse: 12
   status: draft
   literal:
-    - ["Not", 1]
+    - ["Was", 3]
     - ["this", 2]
+    - ["not", 1, {cont: 3}]
     - ["the utterance", 4, 5]
-    - ["was", 3]
     - ["which", 6]
     - ["we spoke", 7]
     - ["to", [8, to]]
@@ -409,8 +409,8 @@
     - ["the heart", 5, 6]
     - ["of Pharaoh", 7]
     - ["and", 8]
-    - ["of the Egyptians", 9, 10]
-    - ["all,", 11]
+    - ["of all", 11]
+    - ["the Egyptians,", 9, 10]
     - ["and", 12]
     - ["they will go in", 13]
     - ["behind", 14]

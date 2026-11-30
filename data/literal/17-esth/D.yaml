@@ -250,8 +250,8 @@
   status: draft
   literal:
     - ["Because", [1, because]]
-    - ["wonderful", [2, wonderful, "θαυμαστός"]]
-    - ["you are,", 3]
+    - ["you are", 3]
+    - ["wonderful,", [2, wonderful, "θαυμαστός"]]
     - ["lord,", [4, master]]
     - ["and", 5]
     - ["your", 8]

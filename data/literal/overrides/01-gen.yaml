@@ -1785,9 +1785,6 @@
 - word: "gen.47.9#31"
   sense: into
   why: "ἀφίκοντο εἰς τὰς ἡμέρας: \"reach into the days\", not ἡμέρα's \"for\"."
-- word: "gen.47.15#5"
-  sense: all
-  why: "τὸ ἀργύριον πᾶν, predicative: \"all the silver\", not \"every\"."
 - word: "gen.47.18#14"
   tag: "A-DSN"
   why: "Agrees with ἔτει, as #13."
@@ -2476,28 +2473,6 @@
 - word: "gen.44.18#17"
   english: "do not be angered"
   why: "καὶ μὴ θυμωθῇς: a prohibition to Joseph; \"and not be angered\" read as going on with \"let your servant\" (rule fault: prohibition after καί)."
-- verse: "gen.44.5"
-  why: "οὐ τοῦτό ἐστιν ἐν ᾧ πίνει: a question expecting yes; the generator kept \"Not this is in which\", which does not read (rule fault: οὐ question not inverted). The relative has no antecedent: \"[the one]\". ὁ κύριός μου is Joseph, the steward's master: \"lord\", not the divine \"Lord\"."
-  literal:
-    - ["Is", 3]
-    - ["not", 1]
-    - ["this", 2]
-    - ["[the one]"]
-    - ["in", 4]
-    - ["which", 5]
-    - ["my", 9]
-    - ["lord", [7, absorbed], [8, master]]
-    - ["drinks?", 6]
-    - ["But", 11]
-    - ["he", 10]
-    - ["with augury", [12, augury, "οἰωνισμός"]]
-    - ["takes omens", [13, take-omens, "οἰωνίζομαι"]]
-    - ["in", 14]
-    - ["it;", 15]
-    - ["evil", 16]
-    - ["you have completed", [17, complete, "συντελέω"]]
-    - ["which", 18]
-    - ["you have made.", 19]
 - word: "gen.44.32#19"
   tag: "V-AAS-1S"
   why: "ἐὰν μὴ ἀγάγω ... καὶ στήσω: aorist subjunctive under ἐάν, not the future."
@@ -4011,3 +3986,10 @@
 - word: "gen.17.10#2"
   after: "[is]"
   why: "αὕτη ἡ διαθήκη ἣν ...: a nominal clause, as 5:1 (was in the pin)."
+# Pins retired by the οὐ-question rule (#72)
+- word: "gen.44.5#4"
+  before: "[the one]"
+  why: "ἐν ᾧ πίνει: the relative has no antecedent, \"[the one] in which\" (was in the pin)."
+- word: "gen.44.5#8"
+  sense: master
+  why: "ὁ κύριός μου is Joseph, the steward's master: \"lord\", not the divine \"Lord\" (was in the pin)."

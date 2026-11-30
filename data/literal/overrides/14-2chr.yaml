@@ -204,9 +204,6 @@
 - word: "2chr.36.5b#35"
   english: "the"
   why: "τῶν παίδων αὐτοῦ τῶν προφητῶν: the prophets are in apposition to his servants, \"his servants the prophets\"; \"of the prophets\" made them the servants' masters."
-- word: "2chr.36.5b#36"
-  english: "prophets"
-  why: "As #35: in apposition, sharing the helper of τῶν παίδων."
 - word: "2chr.36.8#11"
   before: "[are]"
   why: "οὐκ ἰδοὺ ταῦτα γεγραμμένα ...; is verbless: \"[are] not, behold, these written\" (as 4 Kingdoms 12:19)."
@@ -312,9 +309,6 @@
     - ["from", 37]
     - ["your", 40]
     - ["hand.", [38, absorbed], 39]
-- word: "2chr.16.8#20"
-  sense: rely
-  why: "ἐν τῷ πεποιθέναι σε ἐπὶ Κύριον: the second perfect, \"your relying upon\" (as 16:7)."
 - word: "2chr.16.9#1"
   sense: because
   why: "ὅτι οἱ ὀφθαλμοὶ Κυρίου: the reason for 16:8, opening its sentence; \"That the eyes ...\" is no sentence."
@@ -422,9 +416,6 @@
 - word: "2chr.18.23#17"
   english: "the"
   why: "As #16: the helper is on Ποίᾳ."
-- word: "2chr.18.23#18"
-  english: "way"
-  why: "As #16: the helper is on Ποίᾳ."
 - word: "2chr.18.24#3"
   sense: micaiah
   why: "The prophet Micaiah son of Imlah."
@@ -455,9 +446,6 @@
 - word: "2chr.19.7#13"
   subject: "[there]"
   why: "οὐκ ἔστιν μετὰ Κυρίου ... ἀδικία: existential, \"[there] is not ... unrighteousness\" (as 36:16); \"he/she/it is not\" suggested a person."
-- word: "2chr.19.7#16"
-  english: "God"
-  why: "Κυρίου θεοῦ ἡμῶν: \"[the] Lord our God\"; θεοῦ in apposition, not \"[the] Lord of our God\"."
 - word: "2chr.19.7#17"
   english: "our"
   why: "As #16: the helper \"of\" went to the possessive."
@@ -1299,9 +1287,6 @@
   lemma: "οἴκησις"
   tag: "N-APF"
   why: "ᾠκοδόμησεν ... οἰκήσεις: the noun \"dwellings\", not the verb \"you will dwell\" (as 2chr.17.12#11)."
-- word: "2chr.27.5#38"
-  english: "year"
-  why: "ἐν τῷ πρώτῳ ἔτει: \"in the first year\"; the dative helper \"on\" was doubled after ἐν (rule fault vff.66 (2))."
 - word: "2chr.27.6#4"
   sense: because
   why: "ὅτι gives the reason Jotham grew mighty."
@@ -2272,9 +2257,6 @@
 - word: "2chr.29.1#6"
   english: "five"
   why: "As #4."
-- word: "2chr.29.1#7"
-  english: "years"
-  why: "As #4."
 - word: "2chr.29.1#20"
   english: "his/its"
   why: "τῇ μητρὶ αὐτοῦ: Hezekiah's mother; open form (as 26:3)."
@@ -2320,9 +2302,6 @@
 - word: "2chr.29.14#5"
   sense: heman
   why: "Αἱμάν: Heman the singer, not Hemam of Genesis 36 (as 5:12)."
-- word: "2chr.29.17#6"
-  english: "third"
-  why: "τῇ ἡμέρᾳ τῇ τρίτῃ νουμηνίᾳ: the dative helper \"on\" was repeated on the ordinal (rule fault vff.66 (2))."
 - word: "2chr.29.24#17"
   sense: all
   why: "περὶ παντὸς Ἰσραήλ: \"concerning all Israel\"."
@@ -2332,12 +2311,6 @@
 - word: "2chr.29.24#21"
   sense: all
   why: "As #17."
-- word: "2chr.29.25#25"
-  english: "prophet"
-  why: "Γὰδ τοῦ προφήτου: apposition sharing Gad's helper, \"of Gad the prophet\"; \"Gad of the prophet\" made Gad the prophet's (as 2chr.10.15#29)."
-- word: "2chr.29.25#29"
-  english: "prophet"
-  why: "Ναθὰν τοῦ προφήτου: as #25."
 - word: "2chr.29.25#30"
   sense: because
   why: "ὅτι δι’ ἐντολῆς Κυρίου τὸ πρόσταγμα: the reason for the order."
@@ -2356,9 +2329,6 @@
   sense: which
   english: "which"
   why: "ἕως οὗ: \"until which\" (as 26:15)."
-- word: "2chr.29.30#20"
-  english: "prophet"
-  why: "Ἀσὰφ τοῦ προφήτου: apposition, as 29:25."
 - word: "2chr.29.34#22"
   lemma: "ὅς"
   tag: "R-GSN"
@@ -2772,9 +2742,6 @@
 - word: "2chr.11.17#16"
   subject: "he/she/it"
   why: "ἐπορεύθη ἐν ταῖς ὁδοῖς Δαυεὶδ καὶ Σαλωμών: the ways of David and Solomon; the rules made Solomon the subject (\"also Solomon went\"), a wrong actor."
-- word: "2chr.11.17#21"
-  sense: and
-  why: "Δαυεὶδ καὶ Σαλωμών: καί joins the two genitive names, not adverbial \"also\"."
 - word: "2chr.11.17#22"
   tag: "N-GSM"
   why: "ταῖς ὁδοῖς Δαυεὶδ καὶ Σαλωμών: genitive with David, \"of David and Solomon\"."

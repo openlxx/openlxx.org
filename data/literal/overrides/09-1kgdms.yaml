@@ -59,9 +59,6 @@
 - word: "1kgdms.3.11#14"
   english: "every [one]"
   why: "παντὸς ἀκούοντος αὐτά is a genitive absolute with its subject first, which the rule (subject after the participle) misses: \"of every hearing them\" does not read. Rule fault."
-- word: "1kgdms.3.11#15"
-  english: "hearing"
-  why: "Genitive absolute with παντός: no \"of\" (see #14). Rule fault."
 - word: "1kgdms.3.11#18"
   tag: "A-NPN"
   why: "ἀμφότερα τὰ ὦτα αὐτοῦ is the subject of ἠχήσει (the ears ring), not its object: \"he/she/it will resound both his ears\" was a wrong actor."
@@ -198,9 +195,6 @@
     - ["hand", 38]
     - ["of our", 40]
     - ["enemies.", 39]
-- word: "1kgdms.4.16#17"
-  english: "and I"
-  why: "κἀγώ inside the sentence: the gloss list's first form \"And I\" is capitalized for a sentence start."
 - verse: "1kgdms.3.13"
   why: "ὅτι κακολογοῦντες θεὸν υἱοὶ αὐτοῦ: the second ὅτι gives the reason, and the verbless participle clause with its subject after it read \"that speaking evil of God his sons\". Rule fault: a nominative subject after a predicate participle in a verbless clause is not moved."
   literal:
@@ -445,9 +439,6 @@
 - word: "1kgdms.2.36#2"
   subject: "it"
   why: "καὶ ἔσται ... ἥξει: impersonal \"and it will be\", the participle phrase being the subject of ἥξει."
-- word: "1kgdms.2.8#17"
-  english: "allotting"
-  why: "κατακληρονομῶν: the rule spells \"alloting\" (allot is missing from %double); the concordance's own form."
 - word: "1kgdms.1.20#10"
   subject: "he/she/it"
   why: "καὶ ἔτεκεν υἱόν after καὶ ἐγενήθη: without a pronoun it read as \"it came to be ... and bore\"."
@@ -518,9 +509,6 @@
 - word: "1kgdms.7.3#37"
   english: "alone"
   why: "δουλεύσατε αὐτῷ μόνῳ: μόνῳ agrees with αὐτῷ, which already has \"for\"; \"to alone\" doubled the helper."
-- word: "1kgdms.7.4#7"
-  english: "Baals"
-  why: "τὰς Βααλείμ: the name is already plural; the plural article made \"Baalses\"."
 - word: "1kgdms.7.6#6"
   english: "fetch"
   why: "ὑδρεύονται ὕδωρ: the verb's gloss \"fetch water\" with the object ὕδωρ doubled \"water\" (as Genesis 24:43)."
@@ -1584,9 +1572,6 @@
 - word: "1kgdms.21.1#22"
   after: "[are]"
   why: "Τί ὅτι σὺ μόνος: verbless; \"What that you alone\" does not read."
-- word: "1kgdms.21.4#9"
-  before: "[There]"
-  why: "Οὐκ εἰσὶν ἄρτοι βέβηλοι: existential; without it \"Are not profane breads\" reads as a question."
 - word: "1kgdms.21.5#29"
   sense: intensive
   english: "itself"
@@ -2634,9 +2619,6 @@
 - word: "1kgdms.20.26#9"
   sense: because
   why: "ὅτι εἴρηκεν: why Saul said nothing."
-- word: "1kgdms.20.26#12"
-  sense: appear
-  why: "φαίνεται μὴ καθαρὸς εἶναι: he appears not to be clean, not \"shines\"."
 - word: "1kgdms.20.26#16"
   sense: because
   why: "ὅτι οὐ κεκαθάρισται: the reason he appears unclean."

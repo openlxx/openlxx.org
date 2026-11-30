@@ -535,6 +535,20 @@ has("gen.42.16", "until your utterances' coming to be apparent");
 has("exod.9.28", "from coming to be voices of God and hail and fire");
 // Τί + article + noun + τοῦτο + a second person verb.
 has("gen.44.15", "What [is] this matter you made?");
+// Rule faults of #72: README "Added for the Pentateuch faults".
+// οὐ-questions past a demonstrative before εἰμί.
+has("exod.14.12", "Was this not the utterance which we spoke");
+has("exod.16.23", "said to them, Is this not the utterance which");
+// An interrogative, adverbs, then the verb: the adverbs after it.
+has("exod.5.15", "Why do you make so to your house servants?");
+has("gen.31.26", "Why did you run away secretly");
+// πᾶς after its article and noun: "all the".
+has("exod.13.22", "in front of all the people.");
+lacks("deut.12.19", "all the Levite");
+// A predicate adjective before a first or second person εἰμί.
+has("exod.6.12", "But I am speechless.");
+has("gen.3.10", "that I am naked");
+has("deut.7.14", "You will be blessed");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

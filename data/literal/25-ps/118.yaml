@@ -152,8 +152,8 @@
 - verse: 12
   status: draft
   literal:
-    - ["Blessed", 1]
-    - ["you are,", 2]
+    - ["You are", 2]
+    - ["blessed,", 1]
     - ["Lord,", 3]
     - ["teach", 4]
     - ["me", 5]
@@ -237,8 +237,8 @@
 - verse: 19
   status: draft
   literal:
-    - ["Sojourner", 1]
     - ["I am", 2]
+    - ["sojourner", 1]
     - ["in", 3]
     - ["the earth,", 4, 5]
     - ["do not turn back", 6, [7, turn-back, "ἀποστρέφω"]]
@@ -1870,8 +1870,8 @@
 - verse: 137
   status: draft
   literal:
-    - ["Righteous", 1]
-    - ["you are,", 2]
+    - ["You are", 2]
+    - ["righteous,", 1]
     - ["Lord,", 3]
     - ["and", 4]
     - ["upright", [5, upright, "εὐθής"]]

@@ -1237,9 +1237,6 @@
 - word: "3kgdms.18.36#32"
   after: "[are]"
   why: "ὅτι σὺ Κύριος ὁ θεὸς Ἰσραήλ: a verbless clause."
-- word: "3kgdms.18.36#37"
-  english: "and I"
-  why: "κἀγώ mid-sentence; the gloss list's \"And I\" is capitalized for a sentence start."
 - word: "3kgdms.18.37#12"
   after: "[are]"
   why: "ὅτι σὺ Κύριος ὁ θεός: a verbless clause."
@@ -1264,12 +1261,6 @@
 - word: "3kgdms.18.42#28"
   english: "of himself/itself"
   why: "τῶν γονάτων ἑαυτοῦ: as #23."
-- word: "3kgdms.19.10#8"
-  english: "Almighty"
-  why: "τῷ κυρίῳ Παντοκράτορι: Swete's capital title in apposition, not the start of speech (\"To Almighty,\")."
-- word: "3kgdms.19.14#8"
-  english: "Almighty"
-  why: "As 19:10#8."
 - word: "3kgdms.18.46#3"
   after: "[was]"
   why: "καὶ χεὶρ Κυρίου ἐπὶ τὸν Ἠλειού: a verbless clause."
@@ -1928,47 +1919,6 @@
 - word: "3kgdms.2.38#12"
   sense: master
   why: "κύριέ μου βασιλεῦ: Shimei to the king, a human lord."
-- verse: "3kgdms.2.42"
-  why: "Οὐχὶ ὥρκισά σε ...; the οὐ-question rule renders \"Did I not swear\" but leaves οὐχί on its default sense no (a lint error), and the (sense not) override stops the inversion (\"Not I swore you in ...?\", a statement). Rule fault: the οὐχί question should take sense not itself. Pinned as the rule renders it."
-  literal:
-    - ["And", 1]
-    - ["the king", 3, 4]
-    - ["sent", 2]
-    - ["and", 5]
-    - ["called", 6]
-    - ["Shimei", [7, unrendered], [8, name, "Σεμεεί"]]
-    - ["and", 9]
-    - ["said", 10]
-    - ["to", [11, to]]
-    - ["him,", 12]
-    - ["Did I not swear", [13, not], [14, swear-in, "ὁρκίζω"]]
-    - ["you", 15]
-    - ["in", {cont: 14}]
-    - ["by", [16, by]]
-    - ["the Lord", 17, 18]
-    - ["and", 19]
-    - ["I attested", [20, attest, "ἐπιμαρτύρομαι"]]
-    - ["to you", 21]
-    - ["saying,", 22]
-    - ["In", 23]
-    - ["which", 24]
-    - ["ever", 25]
-    - ["day", 26]
-    - ["you go forth", 27]
-    - ["out of", 28]
-    - ["Jerusalem", 29]
-    - ["and", 30]
-    - ["you go", [31, go, "πορεύομαι"]]
-    - ["into", 32]
-    - ["right", 33]
-    - ["or", 34]
-    - ["into", 35]
-    - ["left,", 36]
-    - ["knowing", 37]
-    - ["you will know", 38]
-    - ["that", 39]
-    - ["by death", 40]
-    - ["you will die?", 41]
 - verse: "3kgdms.2.45"
   why: "καὶ ὁ βασιλεὺς Σαλωμὼν ηὐλογημένος: verbless, the name in apposition to the king, the perfect participle the predicate. Untagged the name is \"the king of Solomon\"; tagged nominative the participle moves before it, \"the king blessed Solomon\", which makes the king bless Solomon (wrong actor; rule fault as 2:46a). Pinned with \"[is]\": without it \"blessed\" reads as an active past verb."
   literal:
@@ -2857,9 +2807,6 @@
 - word: "3kgdms.22.31#15"
   tag: "V-PAM-2P"
   why: "Μὴ πολεμεῖτε: a command to the chariot officers, \"Do not battle\", not a statement."
-- word: "3kgdms.22.32#16"
-  sense: appear
-  why: "Φαίνεται βασιλεὺς Ἰσραὴλ οὗτος: this one appears [to be] the king, not \"shines\"."
 - word: "3kgdms.22.34#25"
   english: "his/its"
   why: "τῷ ἡνιόχῳ αὐτοῦ: the king's charioteer, not the breastplate's; open form."
@@ -3387,3 +3334,44 @@
 - word: "3kgdms.15.23#34"
   sense: hurt-in
   why: "ἐπόνεσεν τοὺς πόδας αὐτοῦ: the accusative of the part that hurts; moved here from the form row, whose sense applied in every book (integration pass, 2026-11-29)."
+- verse: "3kgdms.2.42"
+  why: "Οὐχὶ ὥρκισά σε ...; the οὐ-question rule renders \"Did I not swear\" but leaves οὐχί on its default sense no (a lint error), and the (sense not) override stops the inversion (\"Not I swore you in ...?\", a statement). Rule fault: the οὐχί question should take sense not itself. Pinned as the rule renders it."
+  literal:
+    - ["And", 1]
+    - ["the king", 3, 4]
+    - ["sent", 2]
+    - ["and", 5]
+    - ["called", 6]
+    - ["Shimei", [7, unrendered], [8, name, "Σεμεεί"]]
+    - ["and", 9]
+    - ["said", 10]
+    - ["to", [11, to]]
+    - ["him,", 12]
+    - ["Did I not swear", [13, not], [14, swear-in, "ὁρκίζω"]]
+    - ["you", 15]
+    - ["in", {cont: 14}]
+    - ["by", [16, by]]
+    - ["the Lord", 17, 18]
+    - ["and", 19]
+    - ["I attested", [20, attest, "ἐπιμαρτύρομαι"]]
+    - ["to you", 21]
+    - ["saying,", 22]
+    - ["In", 23]
+    - ["which", 24]
+    - ["ever", 25]
+    - ["day", 26]
+    - ["you go forth", 27]
+    - ["out of", 28]
+    - ["Jerusalem", 29]
+    - ["and", 30]
+    - ["you go", [31, go, "πορεύομαι"]]
+    - ["into", 32]
+    - ["right", 33]
+    - ["or", 34]
+    - ["into", 35]
+    - ["left,", 36]
+    - ["knowing", 37]
+    - ["you will know", 38]
+    - ["that", 39]
+    - ["by death", 40]
+    - ["you will die?", 41]

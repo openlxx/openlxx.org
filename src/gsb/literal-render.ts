@@ -441,6 +441,25 @@ function npInternalMoves(span0: Unit[]): Unit[] {
     ) {
       span = move(lsc(span, i, uPlus(x, { moved: true, cap: false, speech: false })), i + 1, i);
       i += 2;
+    } else if (
+      // τοῦ λαοῦ παντός: "all the people", πᾶς before the article
+      is(x, "T") &&
+      ["the", "unrendered"].includes(u(x, "role") as string) &&
+      is(nx, "N") &&
+      agree(x, nx) &&
+      noPost(nx) &&
+      lemmaIn(at(i + 2), "πᾶς") &&
+      agree(nx, at(i + 2)) &&
+      !T(u(at(i + 2), "moved")) &&
+      !T(u(at(i + 2), "speech")) &&
+      // (not a πᾶς of its own phrase after it: τὸν Λευίτην πάντα τὸν χρόνον,
+      // τὸν βασιλέα πάντα Ἰσραήλ, τὰ ῥήματα πάντα ταῦτα)
+      !is(at(i + 3), "N", "D") &&
+      !(is(at(i + 3), "T") && agree(at(i + 2), at(i + 3)) && is(at(i + 4), "N"))
+    ) {
+      const s = move(lsc(span, i + 2, uPlus(at(i + 2) as Unit, { moved: true })), i + 2, i);
+      span = transferHelper(s, i, i + 1);
+      i += 3;
     } else if (is(x, "T") && lemmaIn(nx, "πᾶς") && agree(x, nx) && !T(u(nx, "moved"))) {
       // article + πᾶς: "all the" (τὰ πάντα); with no noun "all the [things]"
       const nn = at(i + 2);
@@ -936,6 +955,43 @@ function invertQuestions(span0: Unit[]): Unit[] {
     return [...take(span, q + 1), supplied("[is]"), ...span.slice(q + 1)];
   }
   if (
+    yn !== false &&
+    lemmaIn(x, "εἰμί") &&
+    between.length > 0 &&
+    is(between[0], "D") &&
+    !T(u(between[0], "moved"))
+  ) {
+    // Οὐ τοῦτό ἐστιν τὸ ῥῆμα; "Is this not the utterance?": the auxiliary, the
+    // demonstrative, "not", then a subject moved before the verb as predicate
+    const marker: Unit = {
+      "let-marker": true,
+      "question-aux": true,
+      refs: (u(x, "refs") as Ref[]).filter((r) => !isNegRef(r)),
+      idx: u(between[0], "idx"),
+      helper: "",
+      post: "",
+      cap: T(u(x, "cap")) || T(u(between[0], "cap")),
+      speech: T(u(x, "speech")) || T(u(between[0], "speech")),
+      greek: u(x, "greek") as string,
+      verb: uPlus(x, { question: true }),
+    };
+    return [
+      ...take(span, q),
+      ...(q === yn ? [] : [span[q]]),
+      marker,
+      uPlus(between[0], { cap: false, speech: false }),
+      uPlus(x, {
+        question: true,
+        "let-rest": true,
+        "question-rest": true,
+        cap: false,
+        speech: false,
+      }),
+      ...between.slice(1),
+      ...span.slice(vi + 1),
+    ];
+  }
+  if (
     between.every(
       (y) =>
         isNom(y, false) ||
@@ -967,6 +1023,46 @@ function invertQuestions(span0: Unit[]): Unit[] {
       ...between,
       uPlus(x, { question: true, "let-rest": true, "question-rest": true }),
       ...span.slice(vi + 1),
+    ];
+  }
+  if (
+    // Ἵνα τί οὕτως ποιεῖς; "Why do you do so?": adverbs between go after the verb
+    yn === false &&
+    between.every(
+      (y) =>
+        is(y, "ADV") &&
+        !isInterrogative(y) &&
+        noPost(y) &&
+        !isNegRef(listRef(u(y, "refs") as Ref[], 0))
+    )
+  ) {
+    const marker: Unit = {
+      "let-marker": true,
+      "question-aux": true,
+      refs: (u(x, "refs") as Ref[]).filter((r) => !isNegRef(r)),
+      idx: u(x, "idx"),
+      helper: "",
+      post: "",
+      cap: false,
+      greek: u(x, "greek") as string,
+      verb: uPlus(x, { question: true }),
+    };
+    // (past the verb's object pronouns: "Why did you cheat me so")
+    let e = vi + 1;
+    // (and a verb particle placed after them: "bring me in so")
+    while (
+      e < span.length &&
+      ((is(span[e], "P") && ["A", "D"].includes(caseOf(span[e]) as string)) ||
+        T(u(span[e], "tail-piece")))
+    )
+      e++;
+    return [
+      ...take(span, q + 1),
+      marker,
+      uPlus(x, { question: true, "let-rest": true, "question-rest": true }),
+      ...span.slice(vi + 1, e),
+      ...between,
+      ...span.slice(e),
     ];
   }
   return span;
@@ -2362,16 +2458,55 @@ function spanToSegments(env: Env, span0: Unit[], spanCap: boolean): Seg[] {
   });
 }
 
+/**
+ * ἐγὼ δὲ ἄλογός εἰμι "But I am speechless": an anarthrous nominative
+ * adjective right before a first or second person εἰμί (no imperative) goes
+ * after it; the subject is the ending or a pronoun before it.
+ */
+function firstSecondPredicates(span0: Unit[]): Unit[] {
+  let span = span0;
+  for (let i = 1; i < span.length; i++) {
+    const x = span[i];
+    const adj = span[i - 1];
+    const before = i > 1 ? span[i - 2] : false;
+    if (
+      lemmaIn(x, "εἰμί") &&
+      isFinite(x) &&
+      mood(x) !== "M" &&
+      ["1", "2"].includes(tagField(tp(x), "person") as string) &&
+      is(adj, "A") &&
+      caseOf(adj) === "N" &&
+      numOf(adj) === numOf(x) &&
+      !T(u(adj, "moved")) &&
+      !isNumeral(adj) &&
+      // (not a possessive adjective: Σός εἰμι ἐγώ "Your I am")
+      !lemmaIn(adj, "πᾶς", "οὐδείς", "οὐθείς", "μηδείς", "σός", "ἐμός", "ἡμέτερος", "ὑμέτερος") &&
+      !T(u(adj, "speech")) &&
+      !T(u(x, "question")) &&
+      noPost(adj) &&
+      u(adj, "cl") === u(x, "cl") &&
+      // (nor one of two adjectives: Ὅλη καλὴ εἶ)
+      !(before && (is(before, "T", "A") || lemmaIn(before, "καί", "οὐ", "μή")))
+    ) {
+      span = [...span.slice(0, i - 1), x, adj, ...span.slice(i + 1)];
+      i++;
+    }
+  }
+  return span;
+}
+
 /** `order-span`: one punctuation-delimited span of units in English order. */
 export function orderSpan(env: Env, span: Unit[]): Unit[] {
   return invertQuestions(
     placeParticles(
       env,
-      findSubjects(
-        env,
-        participleSubjects(
+      firstSecondPredicates(
+        findSubjects(
           env,
-          moveVerbalSubjects(npInternalMoves(mergeNegation(movePostpositives(span))))
+          participleSubjects(
+            env,
+            moveVerbalSubjects(npInternalMoves(mergeNegation(movePostpositives(span))))
+          )
         )
       )
     )

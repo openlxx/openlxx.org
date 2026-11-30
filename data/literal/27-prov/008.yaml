@@ -366,8 +366,8 @@
   status: draft
   literal:
     - ["before", 1]
-    - ["mountains'", 3]
-    - ["being set firm,", [2, infinitive], [4, set-firm, "ἑδράζω"]]
+    - ["mountains'", [2, infinitive], 3]
+    - ["being set firm,", [4, set-firm, "ἑδράζω"]]
     - ["but", 6]
     - ["before", 5]
     - ["all", 7]
