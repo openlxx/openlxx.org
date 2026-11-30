@@ -530,6 +530,12 @@
       gloss: ["overlook", "overlooked", "overlooks", "overlooking"]
       why: "To look past, disregard, overlook (Genesis 42:21 ὑπερίδομεν τὴν θλίψιν τῆς ψυχῆς αὐτοῦ; Acts 17:30)."
 
+- lemma: "ὑπερπλεονάζω"
+  senses:
+    - sense: overabound
+      gloss: ["overabound", "overabounded", "overabounds", "overabounding"]
+      why: "To have more than enough, overabound (ὑπέρ + πλεονάζω \"abound\"): ἐὰν ὑπερπλεονάσῃ ὁ ἄνθρωπος, ἐξαμαρτάνει (Psalms of Solomon 5:19); 1 Timothy 1:14. \"Overabound\" keeps πλεονάζω's English with ὑπέρ."
+
 - lemma: "ὑπερτίθημι"
   senses:
     - sense: put-off
@@ -718,6 +724,14 @@
       gloss: ["beast of burden", "beasts of burden"]
       why: "A beast under the yoke, a pack animal (2 Peter 2:16)."
 
+- lemma: "ὑποζώννυμι"
+  senses:
+    - sense: undergird
+      object: person
+      verb: ["undergird", "undergirded", "undergirded"]
+      gloss: ["undergird", "undergirded", "undergirds", "undergirding"]
+      why: "(LXX, supplied.) To gird from beneath, the compound of ζώννυμι \"gird\" (Acts 27:17, of a ship): καὶ ὑπόζωσον αὐτὸν ἰσχὺν (Psalms of Solomon 17:24), the king girded with strength."
+
 - lemma: "ὑποκαίω"
   senses:
     - sense: burn-under
@@ -756,6 +770,18 @@
       verb: ["lie under", "lay under", "lain under"]
       gloss: ["lie under", "lay under", "lain under", "lies under", "lying under"]
       why: "(LXX, supplied.) To lie under, be put in place of: εἰ ὑπέκειτό γε ἡ ψυχὴ ὑμῶν ἀντὶ τῆς ἐμῆς (Job 16:4). Built on κεῖμαι \"lie\", as πρόκειμαι \"lie forth\"."
+
+- lemma: "ὑποκρίνομαι"
+  senses:
+    - sense: dissemble
+      gloss: ["dissemble", "dissembled", "dissembles", "dissembling"]
+      why: "To play a part, feign (ὑποκριτής \"hypocrite\"): ὀφθαλμοὺς ἐκκόψαισαν κόρακες ὑποκρινομένων (Psalms of Solomon 4:22); ψυχὰς ἀκάκων παραλογισμῷ ὑπεκρίνοντο (4:25), deceiving them by pretense; Luke 20:20. \"Dissemble\" because προσποιέω has \"pretend\"."
+
+- lemma: "ὑπόκρισις"
+  senses:
+    - sense: hypocrisy
+      gloss: ["hypocrisy", "hypocrisies"]
+      why: "Play-acting, pretense (ὑποκριτής \"hypocrite\"): τοὺς ἐν ὑποκρίσει ζῶντας μετὰ ὁσίων (Psalms of Solomon 4:7); Matthew 23:28; Galatians 2:13. \"Hypocrisy\", the traditional English of the New Testament, which transliterates the Greek."
 
 - lemma: "ὑποκριτής"
   senses:

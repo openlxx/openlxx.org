@@ -1651,6 +1651,14 @@
       gloss: ["disposal", "disposals"]
       why: "(LXX, supplied.) A selling off, disposal by sale: ἐξελεύσεται ἡ διάπρασις αὐτῶν (Leviticus 25:33), the Levites' houses sold off go out in the release. \"Disposal\" because πρᾶσις has \"sale\" and πιπράσκω \"sell\"."
 
+- lemma: "διαπρέπω"
+  senses:
+    - sense: stand-out
+      intransitive: true
+      verb: ["stand out", "stood out", "stood out"]
+      gloss: ["stand out", "stood out", "stands out", "standing out"]
+      why: "(LXX, supplied.) To be conspicuous, stand out, be distinguished: καὶ οὐ διαπρέψει ἐν παιδείᾳ (Psalms of Solomon 10:3), as Swete prints it; διαστρέψει \"will pervert\" would read more easily there and may be meant (noted on the form row). \"Stand out\" keeps it apart from διαφέρω \"excel\"."
+
 - lemma: "διαπρίω"
   senses:
     - sense: saw-asunder
@@ -2000,6 +2008,10 @@
       intransitive: true
       gloss: ["differ", "differed", "differs", "differing"]
       why: "To differ, be different: καταρωμένου οὐδὲν διαφέρειν δόξει (Proverbs 27:14), the loud blesser will seem to differ in nothing from one cursing. The sense the entry's why names as for later; \"excel\" would say the opposite."
+    - sense: carry-about
+      verb: ["carry about", "carried about", "carried about"]
+      gloss: ["carry about", "carried about", "carries about", "carrying about"]
+      why: "To carry this way and that; passive, to be borne about: τὸ σῶμα αὐτοῦ διαφερόμενον ἐπὶ κυμάτων (Psalms of Solomon 2:31), the dragon's body borne about on the waves; Mark 11:16 (carry through); Acts 27:27 διαφερομένων ἡμῶν, driven about. \"Excel\" would make the corpse surpass the waves. \"Carry about\" because τελεσιουργέω has \"carry through\" and διαρρίπτω \"toss about\". Chosen by the form row διαφερόμενον."
 - lemma: "διαφεύγω"
   senses:
     - sense: elude
@@ -2743,6 +2755,12 @@
       verb: ["prove", "proved", "proved"]
       gloss: ["prove", "proved", "proves", "proving"]
       why: "(LXX form supplied.) To test and so approve, of metal tried in fire: ὥσπερ δοκιμάζεται ἐν καμίνῳ ἄργυρος καὶ χρυσός (Proverbs 17:3; 27:21); 1 Corinthians 3:13; 1 Peter 1:7; Romans 12:2. \"Prove\" in the old sense of testing, because πειράζω has \"test\"."
+
+- lemma: "δοκιμασία"
+  senses:
+    - sense: assay
+      gloss: ["assay", "assays"]
+      why: "(LXX, supplied.) A testing, the noun of δοκιμάζω \"prove\": ἡ δοκιμασία σου ἐν σαρκὶ αὐτοῦ (Psalms of Solomon 16:14), God's testing of a man in his flesh. \"Assay\", with δοκιμαστής \"assayer\", because δοκίμιον has \"testing\" and the -ing of δοκιμάζω is \"proving\"."
 
 - lemma: "δοκιμαστής"
   senses:

@@ -164,6 +164,16 @@
       gloss: ["whispering", "whisperings"]
       why: "A whispering, the noun of ψιθυρίζω \"whisper\", whose -ing form it shares: ἐὰν δάκῃ ὄφις ἐν οὐ ψιθυρισμῷ (Ecclesiastes 10:11), of a snake charmer; 2 Corinthians 12:20 ψιθυρισμοί."
 
+- lemma: "ψίθυρος"
+  senses:
+    - sense: whispering
+      gloss: ["whispering"]
+      why: "(LXX, supplied.) Whispering, slanderous, the adjective beside ψιθυρίζω \"whisper\" and ψιθυρισμός \"whispering\", whose -ing it shares: χείλεσι ψιθυροῖς (Psalms of Solomon 12:4), γλῶσσα ψιθυρός (12:5)."
+    - sense: whisperer
+      person: true
+      gloss: ["whisperer", "whisperers"]
+      why: "The adjective used as a noun, one who whispers slander: σκορπισθείησαν ὀστᾶ ψιθύρων (Psalms of Solomon 12:4). Chosen by the form row."
+
 - lemma: "ψιλή"
   senses:
     - sense: rug

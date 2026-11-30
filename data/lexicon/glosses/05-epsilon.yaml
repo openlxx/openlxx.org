@@ -1785,6 +1785,12 @@
       gloss: ["starvation"]
       why: "(LXX, supplied.) Utter hunger, starvation (ἐκ + λιμός): τὴν ἔνδειαν καὶ τὴν ἐκλιμίαν καὶ τὴν ἀνάλωσιν (Deuteronomy 28:20). \"Starvation\" because λιμός has \"famine\" and πεινάω \"hunger\"."
 
+- lemma: "ἐκλογή"
+  senses:
+    - sense: selection
+      gloss: ["selection", "selections"]
+      why: "A choosing, selection, the noun of ἐκλέγω \"choose\" (Romans 9:11; 11:5; Acts 9:15 σκεῦος ἐκλογῆς): τὰ ἔργα ἡμῶν ἐν ἐκλογῇ καὶ ἐξουσίᾳ τῆς ψυχῆς ἡμῶν (Psalms of Solomon 9:7), our free choice; εἰς ἡμέραν ἐκλογῆς (18:6). \"Selection\" because ἐκλεκτός has \"choice\" and the -ing of ἐκλέγω is \"choosing\". (LXX form supplied.)"
+
 - lemma: "ἐκλογίζομαι"
   senses:
     - sense: call-to-account
@@ -3200,6 +3206,12 @@
       gloss: ["Greek"]
       why: "(LXX, supplied.) Of the Greeks: ἀπὸ προσώπου μαχαίρας Ἑλληνικῆς (Jeremiah 46:16; 50:16), where the Hebrew has \"the oppressing sword\"; Luke 23:38 (TR) and Revelation 9:11 ἐν τῇ Ἑλληνικῇ, \"in the Greek\"."
 
+- lemma: "ἐλλιπής"
+  senses:
+    - sense: deficient
+      gloss: ["deficient"]
+      why: "(LXX, supplied.) Falling short, lacking (ἐλλείπω \"fall short\"): καὶ ἐλλιπὴς ὁ οἶκος αὐτοῦ ἀπὸ παντός (Psalms of Solomon 4:19), the sinner's house lacking everything. \"Deficient\" because \"lack\" is another verb's."
+
 - lemma: "ἑλλουλείμ"
   senses:
     - sense: hellouleim
@@ -3545,6 +3557,12 @@
       dative: ""
       gloss: ["arrive upon", "arrived upon", "arrives upon", "arriving upon"]
       why: "(LXX, supplied.) To come upon, arrive at: εἶτ’ ἐνπαραγίνεταί σοι ὥσπερ κακὸς ὁδοιπόρος ἡ πενία (Proverbs 6:11; Swete prints ἐν-). παραγίνομαι \"arrive\" with ἐν, \"upon\" taking the dative."
+
+- lemma: "ἔμπειρος"
+  senses:
+    - sense: experienced
+      gloss: ["experienced"]
+      why: "(LXX, supplied.) Skilled by trial (πεῖρα), experienced: ὡς ὑπὸ πολεμίων ἐμπείρων καταλημφθήσονται (Psalms of Solomon 15:9), as by enemies practiced in war."
 
 - lemma: "ἐμπεριπατέω"
   senses:
@@ -4742,6 +4760,12 @@
       gloss: ["confess", "confessed", "confesses", "confessing"]
       why: "(LXX, supplied.) To declare out, tell openly, confess a sin: ἐξαγορεύσει τὴν ἁμαρτίαν \"he will confess the sin\" (Leviticus 5:5; 16:21; 26:40). \"Confess\" is free because ἐξομολογέω has \"acknowledge\"."
 
+- lemma: "ἐξαγορία"
+  senses:
+    - sense: declaration
+      gloss: ["declaration", "declarations"]
+      why: "(LXX, supplied.) A telling out, confession of sin, the noun of ἐξαγορεύω \"confess\": καθαρίσει ἐν ἁμαρτίαις ψυχὴν ἐν ἐξομολογήσει, ἐν ἐξαγορίαις (Psalms of Solomon 9:12), beside ἐξομολόγησις \"acknowledgment\". \"Declaration\" because ὁμολογία has \"confession\"."
+
 - lemma: "ἐξαγριαίνω"
   senses:
     - sense: madden
@@ -5028,6 +5052,14 @@
       gloss: ["strike up", "struck up", "strikes up", "striking up"]
       why: "(LXX, supplied.) To begin, lead off, strike up a song for others to take up (Exodus 15:21 ἐξῆρχεν δὲ αὐτῶν Μαριάμ, \"but Miriam was striking up for them\"), with the genitive of those led. \"Strike up\" is the musical phrase; πατάσσω has \"strike\"."
 
+- lemma: "ἐξασθενέω"
+  senses:
+    - sense: grow-weak
+      intransitive: true
+      verb: ["grow weak", "grew weak", "grown weak"]
+      gloss: ["grow weak", "grew weak", "grown weak", "grows weak", "growing weak"]
+      why: "(LXX, supplied.) To become quite weak, the compound of ἀσθενέω \"be weak\": φέροντες δῶρα τοὺς ἐξησθενηκότας υἱοὺς αὐτῆς (Psalms of Solomon 17:34), the scattered sons of Jerusalem brought back. \"Grow weak\" keeps it apart from ἀσθενέω \"be weak\" and the \"weaken\" of another verb."
+
 - lemma: "ἐξαστράπτω"
   senses:
     - sense: flash-out
@@ -5049,6 +5081,12 @@
       voice: active
       gloss: ["awake", "awoke", "awoken", "awakes", "awaking"]
       why: "To rouse; passive, to wake up (Genesis 28:16 ἐξηγέρθη Ἰακὼβ ἀπὸ τοῦ ὕπνου αὐτοῦ). The passive is rendered active, \"awoke\". The active \"raise up\" (Romans 9:17) will be its own sense. (LXX form supplied.)"
+
+- lemma: "ἐξέγερσις"
+  senses:
+    - sense: awakening
+      gloss: ["awakening", "awakenings"]
+      why: "(LXX, supplied.) A waking up (ἐξεγείρω \"awake\"): ὁ ὕπνος αὐτοῦ ἐν λύπαις καὶ ἡ ἐξέγερσις αὐτοῦ ἐν ἀπορίαις (Psalms of Solomon 4:17), his sleep against his waking. \"Awakening\", the noun of ἐξεγείρω's \"awake\"."
 
 - lemma: "ἐξεικονίζω"
   senses:
@@ -5511,6 +5549,13 @@
       verb: ["act insolently", "acted insolently", "acted insolently"]
       gloss: ["act insolently", "acted insolently", "acts insolently", "acting insolently"]
       why: "(LXX, supplied.) To break out in wantonness, behave insolently (Genesis 49:4, Reuben ἐξύβρισας ὡς ὕδωρ). Kept apart from ὑβρίζω, which will take \"insult\"."
+
+- lemma: "ἐξυμνέω"
+  senses:
+    - sense: hymn-forth
+      verb: ["hymn forth", "hymned forth", "hymned forth"]
+      gloss: ["hymn forth", "hymned forth", "hymns forth", "hymning forth"]
+      why: "(LXX, supplied.) To sing out the praise of (ἐκ + ὑμνέω \"hymn\"): ἐξύμνησεν τῷ ὀνόματι τοῦ θεοῦ (Psalms of Solomon 6:7). \"Hymn forth\" keeps ὑμνέω's English, the particle for ἐκ; \"extol\" is another verb's."
 
 - lemma: "ἐξυπνόω"
   senses:
