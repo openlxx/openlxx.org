@@ -1,11 +1,10 @@
 # OpenLXX
 
-The Greek Source Bible (GSB): a new English Bible translated only from Greek,
-the Old Testament from the Septuagint (our own transcription of Swete's
-edition) and the New Testament from Nestle 1904, with every Greek word tagged
-and every translation decision recorded. It will be served at
-[openlxx.org](https://openlxx.org) ([openseptuagint.org](https://openseptuagint.org)
-redirects there).
+The Greek Source Bible (GSB): a new English translation of the Septuagint, the
+Greek Old Testament, made from our own transcription of Swete's edition, with
+every Greek word tagged and every translation decision recorded. It will be
+served at [openlxx.org](https://openlxx.org)
+([openseptuagint.org](https://openseptuagint.org) redirects there).
 
 This repository is being migrated from
 [jamesaorson/ursinia](https://github.com/jamesaorson/ursinia), where the
@@ -23,6 +22,18 @@ make setup   # install nvm, Node, and dependencies
 make run     # run in dev mode
 make test    # run tests
 make check   # lint and typecheck
+```
+
+## The site
+
+The pages are React, in `web/`, built by Vite and prerendered to static HTML
+(`web/prerender.ts`), so they read completely without JavaScript; the Express
+server (`src/main.ts`) serves them from `build/web/`. The homepage's progress
+numbers are read from `data/` at build time.
+
+```sh
+npm run build       # the server and the site
+npm run dev:web     # the site alone, with live reload
 ```
 
 ## Deployment
