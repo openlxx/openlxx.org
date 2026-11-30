@@ -143,12 +143,12 @@ undone.
 `gh issue list -R openlxx/openlxx.org` is the current list. As of this
 writing:
 
-- **In flight:** #63 typed data and YAML-terms checker messages; #13 the
-  design audit of the React site; #66 the Psalms of Solomon transcription.
-- **Data and translation:** #66 transcribe the deuterocanon, then its literal
-  layer; #67 references where LXX numbering differs; #69–#71 Swete tooling and
-  literal cleanup; #72–#84 literal generator rule faults by book; #88 Psalms
-  poetry lines and titles.
+- **Done:** #63 typed data; #13 the design audit; the Psalms of Solomon,
+  transcribed with its literal layer.
+- **Data and translation:** #66 transcribe the remaining deuterocanon, then
+  its literal layer; #67 references where LXX numbering differs; #69–#71
+  Swete tooling and literal cleanup; #72–#84 literal generator rule faults by
+  book; #88 Psalms poetry lines and titles.
 - **Owner reviews** (agents prepare, the owner decides): #68 Swete numbering
   and readings, #86 glosses and names, #87 readable-layer words.
 - **Parked:** #89 collaborative review platform, #90 the New Testament.
