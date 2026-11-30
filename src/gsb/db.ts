@@ -41,7 +41,8 @@ import {
   loadLiteralEnv,
   type Reading,
 } from "./literal.js";
-import { type Datum, display, equal, Sym } from "./datum.js";
+import { type Datum, display, Sym } from "./datum.js";
+import { isVerse, type LiteralVerse, type TranslationVerse } from "./data-yaml.js";
 import { type Page, pageHeader, pageLines, parsePage, lineItems } from "./swete.js";
 import {
   bookField,
@@ -52,21 +53,20 @@ import {
   checkGlosses,
   greekTablePath,
   type Glosses,
-  parseAvoid,
+  literalClauses,
   parseGlosses,
+  readAvoid,
   readBooks,
-  readForms,
-  readGlossForms,
+  readGlosses,
   readGreekTable,
+  readLiteralChapter,
+  readTranslation,
   type Segment,
   segmentRefs,
   segmentsText,
   segmentText,
   sortStrings,
   translationDir,
-  type VerseForm,
-  verseField,
-  verseFields,
   verseUses,
   type WordRow,
   isContRef,
@@ -376,7 +376,7 @@ function verseLocations(book: string, pages: readonly BookPage[], run: readonly 
 // ---- Translation files -------------------------------------------------------
 
 /** A word's use in the literal layer: lemma, sense, whether the sense is the default. */
-type Use = [lemma: string, sense: Datum, isDefault: boolean];
+type Use = [lemma: string, sense: string | F, isDefault: boolean];
 
 /** A translated verse, ready to insert (Guile: the alist translation-rows makes). */
 interface TranslationRows {
@@ -392,25 +392,21 @@ interface TranslationRows {
   source?: string;
 }
 
-/** `translation-rows`: the rows of one (verse N ...) FORM of BOOK-ID's CHAPTER. */
+/** `translation-rows`: the rows of one VERSE of BOOK-ID's CHAPTER. */
 function translationRows(
   bookId: string,
   chapter: Chapter,
-  form: VerseForm,
+  verse: TranslationVerse,
   words: WordRow[],
   glosses: Glosses
 ): TranslationRows {
-  const ref = `${bookId}.${chapter}.${display(form[1])}`;
+  const ref = `${bookId}.${chapter}.${verse.verse}`;
   const uses = new Map<number, Use>();
-  for (const u of verseUses(form, words, glosses)) {
+  for (const u of verseUses(verse, words, glosses)) {
     if (!uses.has(u.n)) uses.set(u.n, [u.lemma, u.sense, u.isDefault]);
   }
-  const readableField = verseField(form, "readable");
-  const readable = readableField !== false ? readableField : [""];
-  if (readable.length === 0) throw new TypeError(`${ref}: (readable) is empty`);
-  const aligned = typeof readable[0] !== "string";
-  const literalField = verseField(form, "literal");
-  const literal = literalClauses(literalField !== false ? literalField : []);
+  const readable = verse.readable ?? "";
+  const literal = literalClauses(verse.literal);
   const segments: Value[][] = [];
   const alignedRows: Value[][] = [];
   let seg = 0;
@@ -421,7 +417,7 @@ function translationRows(
     refs.forEach((r, i) => {
       const n = refN(r);
       const cont = isContRef(r);
-      const use = layer === "literal" && !cont && typeof n === "number" ? uses.get(n) : undefined;
+      const use = layer === "literal" && !cont ? uses.get(n) : undefined;
       alignedRows.push([
         ref,
         layer,
@@ -435,51 +431,24 @@ function translationRows(
       ]);
     });
   };
-  for (const [clause, segs] of literal)
-    for (const s of segs) addSegment("literal", clause, s as Segment);
+  for (const [clause, segs] of literal) for (const s of segs) addSegment("literal", clause, s);
   seg = 0;
-  if (aligned) for (const s of readable) addSegment("readable", false, s as Segment);
-  const status = (verseField(form, "status") as Datum[])[0];
-  if (!(status instanceof Sym)) throw new TypeError(`${ref}: (status ...) is not a symbol`);
+  if (typeof readable !== "string") for (const s of readable) addSegment("readable", false, s);
   return {
     ref,
-    status: status.name,
-    literal: segmentsText(literal.flatMap(([, segs]) => segs) as Segment[]),
-    readable: aligned ? segmentsText(readable as Segment[]) : (readable[0] as string),
+    status: verse.status,
+    literal: segmentsText(literal.flatMap(([, segs]) => segs)),
+    readable: typeof readable === "string" ? readable : segmentsText(readable),
     segments,
     aligned: alignedRows,
-    untranslated: verseFields(form, "untranslated").flatMap((items) =>
-      items.map((item) => {
-        const it = item as Datum[];
-        if (!Array.isArray(it) || it.length < 2)
-          throw new TypeError(`${ref}: bad (untranslated ...) item`);
-        return [ref, it[0], it[1]];
-      })
+    untranslated: (verse.untranslated ?? []).map((x) => [ref, x.word, x.why]),
+    notes: (verse.notes ?? []).map((x) =>
+      typeof x === "string"
+        ? [bookId, chapter, ref, false, x]
+        : [bookId, chapter, ref, x.word, x.note]
     ),
-    notes: verseFields(form, "note").map((f) => {
-      if (f.length === 1 && typeof f[0] === "string") return [bookId, chapter, ref, false, f[0]];
-      if (f.length === 2) return [bookId, chapter, ref, f[0], f[1]];
-      throw new TypeError(`${ref}: bad (note ...)`);
-    }),
     uses,
   };
-}
-
-/** `literal-clauses`, keeping the segments as data. */
-function literalClauses(items: Datum[]): [number | F, Datum[]][] {
-  const out: [number | F, Datum[]][] = [];
-  let i = 0;
-  for (const item of items) {
-    if (
-      Array.isArray(item) &&
-      item.length > 0 &&
-      item[0] instanceof Sym &&
-      item[0].name === "clause"
-    ) {
-      out.push([i++, item.slice(1)]);
-    } else out.push([false, [item]]);
-  }
-  return out;
 }
 
 /** `generated-chapters`: chapters with a generated literal layer in data/literal/NN-<id>/. */
@@ -490,24 +459,19 @@ function generatedChapters(book: BookRow): Chapter[] {
   });
 }
 
-const isItem = (i: Datum, keys: readonly string[]): boolean =>
-  Array.isArray(i) && i.length > 0 && i[0] instanceof Sym && keys.includes(i[0].name);
-
 /**
  * `merge-verse` (rule 16a): the generated verse's status and literal layer,
  * the hand verse's readable layer and notes.
  */
-function mergeVerse(generated: VerseForm, hand: VerseForm | undefined): VerseForm {
-  return [
-    generated[0],
-    generated[1],
-    ...generated.slice(2).filter((i) => isItem(i, ["status", "literal"])),
-    ...(hand ? hand.slice(2).filter((i) => isItem(i, ["readable", "note"])) : []),
-  ];
+function mergeVerse(generated: LiteralVerse, hand: TranslationVerse | undefined): TranslationVerse {
+  return {
+    verse: generated.verse,
+    status: generated.status,
+    literal: generated.literal,
+    ...(hand?.readable !== undefined ? { readable: hand.readable } : {}),
+    ...(hand?.notes !== undefined ? { notes: hand.notes } : {}),
+  };
 }
-
-const isForm = (f: Datum, key: string): f is Datum[] =>
-  Array.isArray(f) && f.length > 0 && f[0] instanceof Sym && f[0].name === key;
 
 /**
  * `book-translation`: BOOK's translated verses, and its book and chapter
@@ -523,8 +487,8 @@ function bookTranslation(
   const id = bookField(book, "id");
   const dir = translationDir(book);
   const bookNotes: Value[][] = existsSync(dir + "/book.yaml")
-    ? readForms(dir + "/book.yaml").flatMap((f) =>
-        isForm(f, "note") && f.length === 2 ? [[id, false, false, false, f[1]]] : []
+    ? readTranslation(dir + "/book.yaml").flatMap((f) =>
+        isVerse(f) ? [] : [[id, false, false, false, f.note]]
       )
     : [];
   const hand = chapterFiles(book).flatMap((f) => {
@@ -542,21 +506,26 @@ function bookTranslation(
       typeof chapter === "number"
         ? `${dir}/${String(chapter).padStart(3, "0")}.yaml`
         : `${dir}/${chapter}.yaml`;
-    const handForms = existsSync(handPath) ? readForms(handPath) : [];
-    const genForms = gen.includes(chapter) ? readForms(literalChapterPath(book, chapter)) : false;
-    const handVerse = (n: Datum) =>
-      handForms.find((f) => isForm(f, "verse") && f.length > 1 && equal(f[1], n)) as
-        VerseForm | undefined;
-    for (const f of handForms) {
-      if (isForm(f, "note") && f.length === 2) notes.push([id, chapter, false, false, f[1]]);
+    const handEntries = existsSync(handPath) ? readTranslation(handPath) : [];
+    const handVerses = handEntries.filter(isVerse);
+    for (const f of handEntries) {
+      if (!isVerse(f)) notes.push([id, chapter, false, false, f.note]);
     }
-    for (const form of genForms !== false ? genForms : handForms) {
-      if (!(isForm(form, "verse") && form.length > 1)) continue;
-      const words = greek.get(`${id}.${chapter}.${display(form[1])}`) ?? [];
-      const merged = genForms !== false ? mergeVerse(form, handVerse(form[1])) : form;
+    const genVerses = gen.includes(chapter)
+      ? readLiteralChapter(literalChapterPath(book, chapter))
+      : false;
+    for (const verse of genVerses !== false ? genVerses : handVerses) {
+      const words = greek.get(`${id}.${chapter}.${verse.verse}`) ?? [];
+      const merged =
+        genVerses !== false
+          ? mergeVerse(
+              verse,
+              handVerses.find((h) => h.verse === verse.verse)
+            )
+          : verse;
       verses.push({
         ...translationRows(id, chapter, merged, words, glosses),
-        source: genForms !== false ? "generated" : "hand",
+        source: genVerses !== false ? "generated" : "hand",
       });
     }
   }
@@ -618,13 +587,13 @@ export interface WriteOptions {
 /** `write-sql`: the whole database as SQL text, from the files under data/, in pieces of whole statements. */
 export function* writeSql(options: WriteOptions = {}): Generator<string> {
   const say = options.say ?? ((l: string) => process.stderr.write(l + "\n"));
-  const glossForms = readGlossForms();
-  const errors = checkGlosses(glossForms);
+  const glossEntries = readGlosses();
+  const errors = checkGlosses(glossEntries);
   if (errors.length > 0) {
     for (const e of errors) say(`data/lexicon/glosses/: ${e}`);
     throw new Error("fix the concordance first (see `make gsb/lint`)");
   }
-  const glosses = parseGlosses(glossForms);
+  const glosses = parseGlosses(glossEntries);
   // The scripted literal layer's data: its readings give LXX words their
   // grammar tag (words.morph).
   const { env, problems } = loadLiteralEnv();
@@ -877,31 +846,24 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
   yield* insert(
     "glosses",
     ["lemma", "sense", "ord", "gloss", "forms", "readable", "why"],
-    glossForms.flatMap((form) => {
-      const f = form as Datum[];
-      return f.slice(2).map((s, i): Value[] => {
-        const sense = s as Datum[];
-        const items = sense.slice(2);
-        const gloss = (assq(items, "gloss") as Datum[]).slice(1);
-        const readable = assq(items, "readable");
-        return [
-          (f[1] as string).normalize("NFC"),
-          (sense[1] as Sym).name,
-          i + 1,
-          // '' is a gloss (unrendered), not NULL: written as ''''.
-          text(gloss[0] as string),
-          json(gloss),
-          readable !== false ? cadr(readable) : false,
-          cadr(assq(items, "why") as Datum[]),
-        ];
-      });
-    })
+    glossEntries.flatMap((entry) =>
+      entry.senses.map((s, i): Value[] => [
+        entry.lemma.normalize("NFC"),
+        s.sense,
+        i + 1,
+        // '' is a gloss (unrendered), not NULL: written as ''''.
+        text(s.gloss[0]),
+        json([...s.gloss]),
+        s.readable ?? false,
+        s.why,
+      ])
+    )
   );
   yield* insert(
     "readable_avoid",
     ["word", "use", "why"],
     existsSync("data/lexicon/readable-avoid.yaml")
-      ? parseAvoid(readForms("data/lexicon/readable-avoid.yaml")).map((a) => [a.word, a.use, a.why])
+      ? readAvoid("data/lexicon/readable-avoid.yaml").map((a) => [a.avoid, a.use, a.why])
       : []
   );
   yield* insertTsv(

@@ -1,21 +1,24 @@
-// The tests of scripts/lib/test/gsb-translation/test.scm in jamesaorson/ursinia,
-// carried over one for one: each translation-file rule fires on a small
-// broken verse and stays quiet on a good one. The verses and concordance
-// entries are written as in the YAML files, read without the schema check so
-// a test can break them, as ./data-yaml.js maps them.
+// The translation-file rules: each fires on a small broken verse and stays
+// quiet on a good one. The verses and concordance entries are written as in
+// the YAML files; what a schema rules out (a missing field, a wrong type) is
+// checked against the schema itself.
 
 import YAML from "yaml";
 import { describe, expect, it } from "vitest";
-import { fromYaml } from "./data-yaml.js";
-import { type Datum, Sym } from "./datum.js";
 import {
-  checkAvoid,
+  type AvoidEntry,
+  type GlossEntry,
+  type Kind,
+  type TranslationVerse,
+  schemaLine,
+  yamlProblems,
+} from "./data-yaml.js";
+import {
   checkChapter,
   checkGlosses,
   checkGlossFiles,
   chapterFileNumber,
   type Glosses,
-  parseAvoid,
   parseGlosses,
   stripSupplied,
   type TableVerse,
@@ -23,10 +26,13 @@ import {
   type WordRow,
 } from "./translation.js";
 
-const S = (name: string) => new Sym(name);
-
 /** Concordance entries written as in data/lexicon/glosses/ (YAML). */
-const glossesFrom = (text: string): Datum[] => fromYaml("glosses", YAML.parse(text));
+const glossesFrom = (text: string): GlossEntry[] => YAML.parse(text) as GlossEntry[];
+
+/** The schema problems of YAML entries TEXT as a file of KIND. */
+function schemaProblems(kind: Kind, path: string, text: string): string[] {
+  return yamlProblems(path, schemaLine(path, kind) + "\n" + text, kind);
+}
 
 /** A segment as in the YAML files: ["english", ref, ...]. */
 type Seg = unknown[];
@@ -34,12 +40,10 @@ type Seg = unknown[];
 /** A verse's items as in data/translation/ (YAML keys: status, literal, readable, untranslated, notes). */
 type Items = Record<string, unknown>;
 
-/** The verse form of (verse N ITEMS), with EXTRA items the YAML could not hold appended. */
-const verseForm = (n: number, items: Items, ...extra: Datum[]): Datum => [
-  ...(fromYaml("translation", [{ verse: n, ...items }])[0] as Datum[]),
-  ...extra,
-];
-const verse = (items: Items, ...extra: Datum[]): Datum => verseForm(2, items, ...extra);
+/** The verse N with ITEMS. */
+const verseForm = (n: number, items: Items): TranslationVerse =>
+  ({ verse: n, ...items }) as unknown as TranslationVerse;
+const verse = (items: Items): TranslationVerse => verseForm(2, items);
 
 const row = (
   n: number,
@@ -74,7 +78,7 @@ const verses: TableVerse[] = [
   ],
 ];
 
-const glossForms = glossesFrom(`
+const glossEntries = glossesFrom(`
 - {lemma: "οὗτος", senses: [{sense: this, gloss: ["this"], why: "w"}]}
 - {lemma: "εἰμί", senses: [{sense: be, gloss: ["be", "was"], why: "w"}]}
 - {lemma: "ἐν", senses: [{sense: in, gloss: ["in"], why: "w"}]}
@@ -85,11 +89,8 @@ const glossForms = glossesFrom(`
 - {lemma: "Ἀδάμ", senses: [{sense: name, gloss: ["Adam"], why: "w"}]}
 - {lemma: "ὄνομα", senses: [{sense: name, gloss: ["name"], why: "w"}]}`);
 
-const glosses = parseGlosses(glossForms);
-const avoidForms = fromYaml("readable-avoid", [
-  { avoid: "borne", use: "moving", why: "not natural English" },
-]);
-const avoid = parseAvoid(avoidForms);
+const glosses = parseGlosses(glossEntries);
+const avoid: AvoidEntry[] = [{ avoid: "borne", use: "moving", why: "not natural English" }];
 
 /** The literal layer of John 1:2 with segment I (0-based) replaced by SEGS, or as it is. */
 const goodLiteral: Seg[] = [
@@ -103,7 +104,10 @@ const goodLiteral: Seg[] = [
   ["God.", [6, "unrendered"], 7],
 ];
 
-function check(form: Datum, g: Glosses = glosses): { errors: string[]; warnings: string[] } {
+function check(
+  form: TranslationVerse,
+  g: Glosses = glosses
+): { errors: string[]; warnings: string[] } {
   const warnings: string[] = [];
   const errors = checkChapter("t.yaml", "john", 1, [form], verses, g, {
     avoid,
@@ -112,29 +116,33 @@ function check(form: Datum, g: Glosses = glosses): { errors: string[]; warnings:
   return { errors, warnings };
 }
 
-const errors = (items: Items, ...extra: Datum[]): string[] => check(verse(items, ...extra)).errors;
-const expectOk = (items: Items, ...extra: Datum[]) => expect(errors(items, ...extra)).toEqual([]);
-const expectProblem = (needle: string, items: Items, ...extra: Datum[]) =>
+const errors = (items: Items): string[] => check(verse(items)).errors;
+const expectOk = (items: Items) => expect(errors(items)).toEqual([]);
+const expectProblem = (needle: string, items: Items) =>
   expect(
-    errors(items, ...extra).some((m) => m.includes(needle)),
-    JSON.stringify(errors(items, ...extra))
+    errors(items).some((m) => m.includes(needle)),
+    JSON.stringify(errors(items))
   ).toBe(true);
 /** A draft verse with LITERAL and the readable layer "x". */
 const draft = (literal: Seg[]): Items => ({ status: "draft", literal, readable: "x" });
 
 describe("the concordance", () => {
   it("takes a good one", () => {
-    expect(checkGlosses(glossForms)).toEqual([]);
+    expect(checkGlosses(glossEntries)).toEqual([]);
   });
 
-  it("reports a missing why and a lemma listed twice", () => {
+  it("reports a lemma listed twice and two senses with one name; the schema a missing why", () => {
     const errs = checkGlosses(
       glossesFrom(`
-- {lemma: "x", senses: [{sense: a, gloss: ["a"]}]}
+- {lemma: "x", senses: [{sense: a, gloss: ["a"], why: "w"}, {sense: a, gloss: ["b"], why: "w"}]}
 - {lemma: "x", senses: [{sense: b, gloss: ["b"], why: "w"}]}`)
     );
-    expect(errs.some((e) => e.includes("why"))).toBe(true);
+    expect(errs.some((e) => e.includes("share a name"))).toBe(true);
     expect(errs.some((e) => e.includes("twice"))).toBe(true);
+    const p = "data/lexicon/glosses/01-alpha.yaml";
+    expect(
+      schemaProblems("glosses", p, `- {lemma: "x", senses: [{sense: a, gloss: ["a"]}]}`)
+    ).toEqual([`${p}: /0/senses/0: must have required property 'why'`]);
   });
 
   it("names both files of a lemma listed twice, compared as NFC", () => {
@@ -154,23 +162,25 @@ describe("the concordance", () => {
     ]);
   });
 
-  it("reports a bad (readable ...)", () => {
-    const errs = checkGlosses(
-      glossesFrom(`- {lemma: "x", senses: [{sense: a, gloss: ["a"], readable: 3, why: "w"}]}`)
-    );
-    expect(errs.some((e) => e.includes("(readable ...)"))).toBe(true);
+  it("leaves a bad readable to the schema", () => {
+    const p = "data/lexicon/glosses/01-alpha.yaml";
+    expect(
+      schemaProblems(
+        "glosses",
+        p,
+        `- {lemma: "x", senses: [{sense: a, gloss: ["a"], readable: 3, why: "w"}]}`
+      )
+    ).toEqual([`${p}: /0/senses/0/readable: must be string`]);
   });
 });
 
 describe("the readable-avoid list", () => {
-  it("takes a good one and reports bad ones", () => {
-    expect(checkAvoid(avoidForms)).toEqual([]);
+  it("leaves its shape to the schema", () => {
+    const p = "data/lexicon/readable-avoid.yaml";
+    expect(schemaProblems("readable-avoid", p, `- {avoid: "x", use: "y", why: "z"}`)).toEqual([]);
     expect(
-      checkAvoid([
-        ...fromYaml("readable-avoid", [{ avoid: "x", use: "y" }]),
-        [S("avoid-word"), "x"],
-      ]).length
-    ).toBe(2);
+      schemaProblems("readable-avoid", p, `- {avoid: "x", use: "y"}\n- {avoid-word: "x"}`).length
+    ).toBe(5);
   });
 });
 
@@ -199,12 +209,23 @@ describe("checkChapter", () => {
     });
   });
 
-  it("checks status and layers", () => {
-    expectProblem("missing (status draft)", { literal: goodLiteral, readable: "x" });
-    expectProblem("status must be", { status: "done", literal: goodLiteral, readable: "x" });
+  it("checks the readable layer is there; leaves status, literal and other keys to the schema", () => {
     expectProblem("missing (readable", { status: "draft", literal: goodLiteral });
-    expectProblem("missing (literal", { status: "draft", readable: "x" });
-    expectProblem("unknown item", draft(goodLiteral), [S("gloss"), "x"]);
+    const p = "data/translation/43-john/001.yaml";
+    const problems = (verse: Items) =>
+      schemaProblems("translation", p, JSON.stringify([{ verse: 2, ...verse }]));
+    expect(problems({ literal: goodLiteral, readable: "x" })).toContain(
+      `${p}: /0: must have required property 'status'`
+    );
+    expect(problems({ status: "done", literal: goodLiteral, readable: "x" })).toContain(
+      `${p}: /0/status: must be equal to one of the allowed values`
+    );
+    expect(problems({ status: "draft", readable: "x" })).toContain(
+      `${p}: /0: must have required property 'literal'`
+    );
+    expect(problems({ ...draft(goodLiteral), gloss: "x" })).toContain(
+      `${p}: /0: must NOT have additional properties`
+    );
   });
 
   const shortLiteral: Seg[] = [...goodLiteral.slice(0, 7), ["the", [6, "the"]]];
@@ -212,10 +233,6 @@ describe("checkChapter", () => {
   it("checks coverage: word 7 dropped, then listed as untranslated", () => {
     expectProblem("Greek word 7 (θεόν) is not translated", draft(shortLiteral));
     expectOk({ ...draft(shortLiteral), untranslated: [{ word: 7, why: "test" }] });
-    expectProblem("needs a reason", {
-      ...draft(shortLiteral),
-      untranslated: [{ word: 7, why: "" }],
-    });
   });
 
   it("checks brackets: wholly supplied, partly supplied, punctuation outside them", () => {
@@ -252,8 +269,8 @@ describe("checkChapter", () => {
     const bare = swap(7, ["God.", 6, 7]);
     expectProblem("(the default: first listed)", draft(bare));
     const unrenderedFirst = parseGlosses(
-      glossForms.map((f) =>
-        (f as Datum[])[1] === "ὁ"
+      glossEntries.map((f) =>
+        f.lemma === "ὁ"
           ? glossesFrom(
               `- {lemma: "ὁ", senses: [{sense: unrendered, gloss: [""], why: "w"}, {sense: the, gloss: ["the"], why: "w"}]}`
             )[0]
@@ -322,21 +339,21 @@ describe("checkChapter", () => {
 
   it("lists a verse's uses with their senses and English", () => {
     const uses = verseUses(
-      verse({ status: "draft", literal: splitLiteral }) as Datum[],
+      verse({ status: "draft", literal: splitLiteral }),
       verses[0][1],
       glosses
     );
     expect(uses.find((u) => u.n === 5)).toEqual({
       n: 5,
       lemma: "πρός",
-      sense: new Sym("with"),
+      sense: "with",
       isDefault: true,
       english: "along … with",
     });
     expect(uses.find((u) => u.n === 6)).toEqual({
       n: 6,
       lemma: "ὁ",
-      sense: new Sym("unrendered"),
+      sense: "unrendered",
       isDefault: false,
       english: "God.",
     });
@@ -399,7 +416,7 @@ describe("checkChapter", () => {
 
     it("2a. takes a name spelled like an ordinary gloss word for that word when it opens the segment", () => {
       const g = parseGlosses([
-        ...glossForms,
+        ...glossEntries,
         ...glossesFrom(`
 - {lemma: "Ὤν", senses: [{sense: name, gloss: ["On"], why: "w"}]}
 - {lemma: "ἐπί", senses: [{sense: on, gloss: ["on"], why: "w"}]}`),

@@ -24,6 +24,7 @@ import {
 } from "./guile.js";
 import { englishPast, englishPp, type F } from "./literal-english.js";
 import { type Datum, equal, Sym, write } from "./datum.js";
+import { readYamlForms as readForms } from "./data-yaml.js";
 import {
   bookField,
   type BookRow,
@@ -32,8 +33,7 @@ import {
   dataFileStem,
   greekTablePath,
   readBooks,
-  readForms,
-  readGlossForms,
+  glossFiles,
   readGreekTable,
   sortStrings,
   type TableVerse,
@@ -482,7 +482,7 @@ export function loadLiteralEnv(ntTables?: TableVerse[][]): { env: Env; problems:
     env: makeEnv(
       indexFormsRows(rows.map((r) => r.slice(1))),
       nt,
-      glossSenses(readGlossForms()),
+      glossSenses(glossFiles().flatMap(readForms)),
       literalPhraseForms(),
       words,
       pins

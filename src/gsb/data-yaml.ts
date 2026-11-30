@@ -117,6 +117,136 @@ export function readYaml(path: string, text = readFileSync(path, "utf8")): unkno
   return data;
 }
 
+// ---- The data files' entries, typed as their schemas (data/schema/) -------------
+
+/**
+ * A Greek word a segment renders: its number N, [N, sense], [N, sense,
+ * "lemma"], or {cont: N}, a later part of word N's English.
+ */
+export type Ref =
+  | number
+  | readonly [n: number, sense: string]
+  | readonly [n: number, sense: string, lemma: string]
+  | { readonly cont: number };
+/** ["english", ref, ...]: the English and the Greek words it renders. */
+export type Segment = readonly [english: string, ...refs: Ref[]];
+/** {clause: [segment, ...]}: a clause of the literal layer. */
+export interface Clause {
+  readonly clause: readonly Segment[];
+}
+export type LiteralItem = Segment | Clause;
+/** A verse number, or a string for a lettered or joined verse ("35a"). */
+export type VerseNumber = number | string;
+export type Status = "draft" | "reviewed";
+
+/** A concordance sense, with the generator's optional fields (data/literal/README.md). */
+export interface GlossSense {
+  readonly sense: string;
+  readonly gloss: readonly string[];
+  readonly why: string;
+  readonly readable?: string;
+  readonly verb?: readonly string[];
+  readonly person?: true;
+  readonly intransitive?: true;
+  readonly apposition?: true;
+  readonly dative?: string;
+  readonly genitive?: string;
+  readonly comparative?: string;
+  readonly plural?: string;
+  readonly subject?: string;
+  readonly "object-case"?: string;
+  readonly anarthrous?: string;
+  readonly actor?: string;
+  readonly middle?: string;
+  readonly object?: string;
+  readonly owner?: string;
+  readonly voice?: string;
+  readonly "with-preposition"?: readonly [lemma: string, sense: string];
+  readonly "with-adjective"?: readonly [lemma: string, sense: string];
+}
+/** A lemma of the concordance (data/lexicon/glosses/); its first sense is the default. */
+export interface GlossEntry {
+  readonly lemma: string;
+  readonly senses: readonly GlossSense[];
+}
+/** A word the readable layer avoids (data/lexicon/readable-avoid.yaml). */
+export interface AvoidEntry {
+  readonly avoid: string;
+  readonly use: string;
+  readonly why: string;
+}
+/** A per-word override (data/literal/overrides/). */
+export interface WordOverride {
+  readonly word: string;
+  readonly lemma?: string;
+  readonly tag?: string;
+  readonly sense?: string;
+  readonly english?: string;
+  readonly before?: string;
+  readonly after?: string;
+  readonly subject?: string;
+  readonly why: string;
+}
+/** A pinned verse (data/literal/overrides/): its literal layer as written. */
+export interface PinnedVerse {
+  readonly verse: string;
+  readonly why: string;
+  readonly literal: readonly LiteralItem[];
+}
+export type OverrideEntry = WordOverride | PinnedVerse;
+/** A fixed phrase (data/literal/phrases.yaml). */
+export interface Phrase {
+  readonly lemmas: readonly string[];
+  readonly senses: readonly string[];
+  readonly english: string;
+  readonly tag?: string;
+  readonly why: string;
+}
+/** A verse of a generated literal chapter (data/literal/NN-<id>/). */
+export interface LiteralVerse {
+  readonly verse: VerseNumber;
+  readonly status: Status;
+  readonly literal: readonly LiteralItem[];
+}
+/** A note on a verse: text, or {word: N, note} on one Greek word. */
+export type VerseNote = string | { readonly word: number; readonly note: string };
+/** A verse of a translation chapter (data/translation/NN-<id>/). */
+export interface TranslationVerse extends LiteralVerse {
+  readonly readable?: string | readonly Segment[];
+  readonly untranslated?: readonly { readonly word: number; readonly why: string }[];
+  readonly notes?: readonly VerseNote[];
+}
+/** A chapter or book note (data/translation/NN-<id>/). */
+export interface ChapterNote {
+  readonly note: string;
+}
+export type TranslationEntry = ChapterNote | TranslationVerse;
+
+/** The entry type of each kind of data file. */
+interface Entries {
+  glosses: GlossEntry;
+  "readable-avoid": AvoidEntry;
+  overrides: OverrideEntry;
+  phrases: Phrase;
+  "literal-chapter": LiteralVerse;
+  translation: TranslationEntry;
+}
+
+/**
+ * The entries of the data file PATH, a file of KIND, parsed and validated;
+ * throws naming each problem.
+ */
+export function readData<K extends Kind>(kind: K, path: string): readonly Entries[K][] {
+  if (kindOf(path) !== kind) throw new Error(`${path}: not a ${kind} file (data/schema/)`);
+  return readYaml(path) as Entries[K][];
+}
+
+/** Whether ITEM of a literal layer is a clause. */
+export const isClause = (item: LiteralItem): item is Clause => !Array.isArray(item);
+
+/** Whether a translation file's ENTRY is a verse (not a note). */
+export const isVerse = (entry: TranslationEntry): entry is TranslationVerse => "verse" in entry;
+
 /** The entries of the data file PATH as forms (see the top of this file). */
 export function readYamlForms(path: string): Datum[] {
   return fromYaml(kindOf(path)!, readYaml(path));

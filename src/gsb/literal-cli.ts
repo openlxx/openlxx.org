@@ -50,7 +50,8 @@ import {
   verseWarnings,
   writeChapter,
 } from "./literal.js";
-import { type Datum, display as displayDatum, equal as equalDatum, Sym, write } from "./datum.js";
+import type { Datum } from "./datum.js";
+import { isVerse, type LiteralItem, type VerseNumber } from "./data-yaml.js";
 import {
   checkChapter,
   checkGlossFiles,
@@ -59,17 +60,17 @@ import {
   literalSegments,
   parseGlosses,
   readBooks,
-  readForms,
-  readGlossForms,
+  readGlossFile,
+  readGlosses,
   readGreekTable,
+  readLiteralChapter,
+  readTranslation,
   segmentsText,
   sortStrings,
   type Glosses,
-  type Segment,
   type TableVerse,
   type WordRow,
 } from "./translation.js";
-import { isPair, isSym } from "./literal-data.js";
 
 const CMD = "npm run gsb:literal --";
 const OUT = "data/literal";
@@ -135,7 +136,7 @@ function dirFiles(dir: string, suffix: string): string[] {
 /** `load-env`: the environment, or die naming the broken data. */
 function loadEnv(io: Io): Env {
   if (!existsSync("data/greek")) die(io, "Greek tables missing (data/greek/); run `make gsb`");
-  const errors = checkGlossFiles(glossFiles().map((p): [string, Datum[]] => [p, readForms(p)]));
+  const errors = checkGlossFiles(glossFiles().map((p) => [p, readGlossFile(p)]));
   if (errors.length > 0) {
     for (const e of errors) io.err.push(`error\t${e}\n`);
     die(io, "fix the concordance above (data/lexicon/glosses/; `make gsb/lint` checks it)");
@@ -330,12 +331,8 @@ function lintGenerated(
   chapter: Chapter
 ): string[] {
   const path = literalChapterPath(book, chapter);
-  const forms = readForms(path).map((f) =>
-    isPair(f) && isSym(f[0], "verse") && f.length >= 2
-      ? [...f, [new Sym("readable"), "generated"]]
-      : f
-  );
-  return checkChapter(path, bookField(book, "id"), chapter, forms, verses, glosses);
+  const generated = readLiteralChapter(path).map((v) => ({ ...v, readable: "generated" }));
+  return checkChapter(path, bookField(book, "id"), chapter, generated, verses, glosses);
 }
 
 type EnglishProblem = [
@@ -351,15 +348,10 @@ type EnglishProblem = [
  * is an error; a suspicious -ing/-ed spelling a warning.
  */
 function englishProblems(heads: Set<string>, book: BookRow, chapter: Chapter): EnglishProblem[] {
-  return readForms(literalChapterPath(book, chapter)).flatMap((f): EnglishProblem[] => {
-    if (!(isPair(f) && isSym(f[0], "verse") && f.length >= 2)) return [];
-    const ref = `${bookField(book, "id")}.${chapter}.${displayNum(f[1])}`;
-    const items = f.slice(2);
-    const segs = literalItems(items).filter(
-      (s): s is Datum[] => isPair(s) && typeof s[0] === "string"
-    );
-    return segs.flatMap((s): EnglishProblem[] => {
-      const text = s[0] as string;
+  return readLiteralChapter(literalChapterPath(book, chapter)).flatMap((v): EnglishProblem[] => {
+    const ref = `${bookField(book, "id")}.${chapter}.${v.verse}`;
+    return literalSegments(v.literal).flatMap((s): EnglishProblem[] => {
+      const text = s[0];
       const ws = Array.from(stringDowncaseLetters(text));
       let doubled: string | false = false;
       for (let k = 0; k + 1 < ws.length; k++) {
@@ -394,7 +386,6 @@ function englishProblems(heads: Set<string>, book: BookRow, chapter: Chapter): E
   });
 }
 
-const displayNum = (d: Datum): string => displayDatum(d);
 /** `(string-tokenize (string-downcase text) char-set:letter)` */
 function stringDowncaseLetters(text: string): string[] {
   return stringDowncase(text).match(/\p{L}+/gu) ?? [];
@@ -405,7 +396,7 @@ function check(io: Io, env: Env, tgts: [BookRow, Chapter[]][]): void {
   let problems = 0;
   let warnings = 0;
   const heads = verbHeads(env);
-  const glosses = parseGlosses(readGlossForms());
+  const glosses = parseGlosses(readGlosses());
   const problem = (line: string) => {
     problems++;
     io.out.push("error\t" + line + "\n");
@@ -460,17 +451,8 @@ function check(io: Io, env: Env, tgts: [BookRow, Chapter[]][]): void {
 // ---- compare -------------------------------------------------------------------------------
 
 /** `literal-text`: a verse's literal layer as plain text. */
-function literalText(items: Datum[]): string {
-  return segmentsText(literalSegments(items).filter(isPair) as Segment[]);
-}
-
-/** The literal item's contents of a verse's items (assq-ref, else the first (literal ...) item). */
-function literalItems(items: Datum[]): Datum[] {
-  for (const it of items) {
-    if (!isPair(it)) throw new TypeError(`assq-ref: not an association list: ${write(items)}`);
-    if (isSym(it[0], "literal")) return it.slice(1);
-  }
-  return [];
+function literalText(items: readonly LiteralItem[]): string {
+  return segmentsText(literalSegments(items));
 }
 
 /** `compare`: verse by verse against the hand draft in data/translation/. */
@@ -482,17 +464,16 @@ function compare(io: Io, book: BookRow, chapter: Chapter): void {
   if (!existsSync(genPath)) {
     die(io, `${genPath} not generated; run ${CMD} generate ${bookField(book, "id")} ${chapter}`);
   }
-  const byNum = (path: string): [Datum, string][] =>
-    readForms(path).flatMap((f): [Datum, string][] =>
-      isPair(f) && isSym(f[0], "verse") && f.length >= 2
-        ? [[f[1], literalText(literalItems(f.slice(2)))]]
-        : []
-    );
-  const hand = byNum(handPath);
-  const gen = byNum(genPath);
+  const hand = readTranslation(handPath)
+    .filter(isVerse)
+    .map((v): [VerseNumber, string] => [v.verse, literalText(v.literal)]);
+  const gen = readLiteralChapter(genPath).map((v): [VerseNumber, string] => [
+    v.verse,
+    literalText(v.literal),
+  ]);
   const counts = new Map<string, number>();
   for (const [n, g] of gen) {
-    const found = hand.find(([m]) => equalDatum(m, n));
+    const found = hand.find(([m]) => m === n);
     const h = found ? found[1] : "";
     const kind =
       g === h
@@ -503,7 +484,7 @@ function compare(io: Io, book: BookRow, chapter: Chapter): void {
             ? "supplied-words"
             : "differs";
     counts.set(kind, 1 + (counts.get(kind) ?? 0));
-    io.out.push(`${chapter}:${displayNum(n)} ${kind}\n  hand: ${h}\n  gen:  ${g}\n`);
+    io.out.push(`${chapter}:${n} ${kind}\n  hand: ${h}\n  gen:  ${g}\n`);
   }
   io.out.push(
     `\nsummary ${bookField(book, "id")} ${chapter}: ${[
@@ -638,17 +619,13 @@ function main(io: Io, args: string[]): void {
       const path = literalChapterPath(book, chapter);
       const verses = bookVerses(io, book);
       if (!existsSync(path)) die(io, `${path} not generated; run ${CMD} generate ${id} ${chapter}`);
-      for (const f of readForms(path)) {
-        if (!(isPair(f) && isSym(f[0], "verse") && f.length >= 2)) continue;
-        const n = displayNum(f[1]);
+      for (const f of readLiteralChapter(path)) {
+        const n = String(f.verse);
         if (flags.includes("--greek")) {
           const v = verses.find(([r]) => r === `${id}.${chapter}.${n}`);
           io.out.push(`${chapter}:${n} ${verseText(v ? v[1] : [])}\n`);
         }
-        const lit = f.slice(2).find((i) => isPair(i) && isSym(i[0], "literal")) as
-          Datum[] | undefined;
-        if (!lit) throw new TypeError("show: a verse with no (literal ...)");
-        io.out.push(`${chapter}:${n} ${literalText(lit.slice(1))}\n`);
+        io.out.push(`${chapter}:${n} ${literalText(f.literal)}\n`);
       }
       return;
     }
