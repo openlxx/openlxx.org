@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../schema/phrases.schema.json
 # Fixed Greek phrases the generator renders as one English segment
-# (gsb/literal/README.md). Matched on consecutive lemmas; SENSES names the
+# (data/literal/README.md). Matched on consecutive lemmas; SENSES names the
 # concordance sense of each word; TAG (optional) is the grammar of the whole,
 # else the last word's.
 

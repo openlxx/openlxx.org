@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../schema/overrides.schema.json
-# Per-word overrides and pinned verses for Exodus (gsb/literal/README.md).
+# Per-word overrides and pinned verses for Exodus (data/literal/README.md).
 
 # Exodus 20
 - word: "exod.20.10#6"
@@ -432,7 +432,7 @@
     - ["upon", 45]
     - ["it.", 46]
 - verse: "exod.8.26"
-  why: "Οὐ δυνατὸν γενέσθαι: impersonal \"[It is] not possible\" (δυνατός sense possible). Κυρίῳ τῷ θεῷ ἡμῶν: the name phrase with \"our\" inside it, \"to the Lord our God\", as phrases.scm does for σου; the rule gave \"to our the Lord God\". Rule fault: the Κύριος ὁ θεός + possessive phrase covers only σύ."
+  why: "Οὐ δυνατὸν γενέσθαι: impersonal \"[It is] not possible\" (δυνατός sense possible). Κυρίῳ τῷ θεῷ ἡμῶν: the name phrase with \"our\" inside it, \"to the Lord our God\", as phrases.yaml does for σου; the rule gave \"to our the Lord God\". Rule fault: the Κύριος ὁ θεός + possessive phrase covers only σύ."
   literal:
     - ["And", 1]
     - ["Moses", 3]

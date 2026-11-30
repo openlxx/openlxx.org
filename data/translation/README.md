@@ -5,18 +5,18 @@ YAML and checked against the JSON Schema
 [`../schema/translation.schema.json`](../schema/translation.schema.json)
 (segments: [`../schema/segments.schema.json`](../schema/segments.schema.json);
 see "Data files" in [`../README.md`](../README.md)). Agents draft, the
-owner reviews. `make gsb/lint` checks every file; `make gsb/site` renders them
-at `/bible/versions/gsb/study/` (Greek beside English) and `/bible/versions/gsb/text/`
+owner reviews. `make gsb/lint` checks every file; the site renders them
+at `/study/` (Greek beside English) and `/read/`
 (the readable layer only, as a reading text), by way of the database (`make gsb/db`).
 
 ```
-gsb/translation/NN-<id>/book.yaml    book decision notes (optional)
-gsb/translation/NN-<id>/CCC.yaml     chapter CCC, three digits: 001.yaml
-gsb/lexicon/glosses/*.yaml           the concordance: lemma -> senses -> gloss (one file per initial letter)
+data/translation/NN-<id>/book.yaml    book decision notes (optional)
+data/translation/NN-<id>/CCC.yaml     chapter CCC, three digits: 001.yaml
+data/lexicon/glosses/*.yaml           the concordance: lemma -> senses -> gloss (one file per initial letter)
 ```
 
-`NN-<id>` is the book's prefix and id from `gsb/books.tsv`, the same stem as
-its Greek table `gsb/greek/NN-<id>.tsv`. Word numbers below are the `n`
+`NN-<id>` is the book's prefix and id from `data/books.tsv`, the same stem as
+its Greek table `data/greek/NN-<id>.tsv`. Word numbers below are the `n`
 column of that table: `john.1.1#5` is word 5 of John 1:1.
 
 ## Chapter file
@@ -113,7 +113,7 @@ break earlier chapters. Add the new sense **after** the established one, then
 review the lemma's earlier uses and name the new sense where it fits:
 
 ```sh
-make gsb/uses LEMMA=ἀρχή      # or ./scripts/gsb-check.sh --uses ἀρχή
+make gsb/uses LEMMA=ἀρχή      # or npm run gsb:uses -- ἀρχή
 ```
 
 ```
@@ -129,7 +129,7 @@ ref is bare) and its English, with `{cont: N}` pieces joined by `…`.
 
 `book.yaml`, the same schema, holding only notes: `- note: "markdown"`.
 
-## Concordance: `gsb/lexicon/glosses/`
+## Concordance: `data/lexicon/glosses/`
 
 One file per initial letter of the lemma, accents ignored
 (`01-alpha.yaml` ... `24-omega.yaml`), each in Greek alphabetical order, so
@@ -165,9 +165,9 @@ the concordance on the page and not checked.
 A sense may also carry fields for the scripted literal layer, such as
 `verb: ["bear", "bore", "borne"]`, `dative: "on"`, `person: true` or
 `with-preposition: ["εἰς", for]`; `make gsb/lint` ignores them and
-`gsb/literal/README.md` documents them.
+`data/literal/README.md` documents them.
 
-## Readable layer: `gsb/lexicon/readable-avoid.yaml`
+## Readable layer: `data/lexicon/readable-avoid.yaml`
 
 The readable layer uses words people understand today. Words it must not use
 are listed with their replacement and reason (schema:
@@ -197,7 +197,7 @@ whenever the owner rejects a word for the readable layer.
   takes the first), and the word's English (its segment and `{cont: N}` pieces,
   without supplied words) contains one of that sense's glosses (whole words,
   case-insensitive) unless the gloss is `""`;
-- **the source's ambiguity is kept** (gsb/AGENTS.md rule 9), in the literal
+- **the source's ambiguity is kept** (data/AGENTS.md rule 9), in the literal
   layer and an aligned readable layer:
   - a segment aligned to a demonstrative (οὗτος, ἐκεῖνος, ὅδε) whose English
     has a personal pronoun (he, she, it, they ...) or a name but no
@@ -209,8 +209,8 @@ whenever the owner rejects a word for the readable layer.
     literal layer; when the literal layer renders a demonstrative with
     this/that/these/those and the readable layer has none of those words, a
     **warning** is printed (it does not fail);
-- the readable layer avoids the words in `gsb/lexicon/readable-avoid.yaml`;
-- the verse exists in `gsb/greek/`, appears once, and every word number in
+- the readable layer avoids the words in `data/lexicon/readable-avoid.yaml`;
+- the verse exists in `data/greek/`, appears once, and every word number in
   segments, `untranslated` and word notes exists;
 - `status` is `draft` or `reviewed`; no unknown items;
 - the concordance is well formed: one entry per lemma, unique sense names,
@@ -220,7 +220,7 @@ Every error names the file, the verse and what to do.
 
 ## Worked example: John 1:1
 
-Greek (`gsb/greek/63-john.tsv`): Ἐν¹ ἀρχῇ² ἦν³ ὁ⁴ Λόγος⁵, καὶ⁶ ὁ⁷ Λόγος⁸ ἦν⁹
+Greek (`data/greek/63-john.tsv`): Ἐν¹ ἀρχῇ² ἦν³ ὁ⁴ Λόγος⁵, καὶ⁶ ὁ⁷ Λόγος⁸ ἦν⁹
 πρὸς¹⁰ τὸν¹¹ Θεόν¹², καὶ¹³ Θεὸς¹⁴ ἦν¹⁵ ὁ¹⁶ Λόγος¹⁷.
 
 ```yaml
@@ -272,15 +272,15 @@ order change is explained in the verse note. Every word 1–17 appears once.
 
 ## Adding a translated chapter
 
-1. Check the Greek exists: `gsb/greek/NN-<id>.tsv` (else run `make gsb`, or
+1. Check the Greek exists: `data/greek/NN-<id>.tsv` (else run `make gsb`, or
    the book is not transcribed yet).
-2. List the verse's words: `awk -F'\t' '$1=="john.1.6"' gsb/greek/63-john.tsv`.
-3. Write `gsb/translation/NN-<id>/CCC.yaml`, verse by verse, `status: draft`,
+2. List the verse's words: `awk -F'\t' '$1=="john.1.6"' data/greek/63-john.tsv`.
+3. Write `data/translation/NN-<id>/CCC.yaml`, verse by verse, `status: draft`,
    its first line the schema line (copy it from another chapter).
-4. For each new lemma or new sense, add it to its letter's file in `gsb/lexicon/glosses/`
+4. For each new lemma or new sense, add it to its letter's file in `data/lexicon/glosses/`
    with its `why` before using it; a new sense goes after the established
    one, then review the earlier uses with `make gsb/uses LEMMA=...`.
 5. Record chapter decisions as `- note: "..."` at the top; book-wide ones in
    `book.yaml`.
-6. `make check/data` and `make gsb/lint` until clean, then `make gsb/site` and look at the page.
+6. `make check/data` and `make gsb/lint` until clean, then `make build` and look at the page.
 7. The owner changes `draft` to `reviewed`.

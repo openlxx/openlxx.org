@@ -5,18 +5,18 @@
 -- the lexicon, our concordance of English glosses with the reasoning for
 -- each, the translation and its word-by-word alignment, the translation
 -- notes, and every decision made while transcribing Swete's Septuagint from
--- the page scans. Every page of /bible/versions/gsb/ is rendered from it.
+-- the page scans. Every page of https://openlxx.org/ is rendered from it.
 --
--- It is built by `make gsb/db` (scripts/gsb-db.scm) from the text files in
--- the repository's gsb/ directory, which are where edits are made; the same
+-- It is built by `make gsb/db` (src/gsb/db.ts) from the text files in
+-- the repository's data/ directory, which are where edits are made; the same
 -- files always give the same database. Dedicated to the public domain (CC0
 -- 1.0); no attribution needed.
 --
 -- Size: the large tables are kept compact (WITHOUT ROWID keys, no index that
 -- repeats a key, values that repeat another column stored once: the
 -- transcription_decisions and verse_text views spell them out), so the file
--- stays within static hosting's 100 MB per file as long as it can. When it
--- is larger than 90 MB only gsb.sqlite.gz is published (gunzip unpacks it).
+-- stays small. It is published compressed, as gsb.sqlite.gz (gunzip
+-- unpacks it).
 --
 -- Conventions:
 --   * A verse is addressed by `ref`, '<book id>.<chapter>.<verse>':
@@ -91,7 +91,7 @@ CREATE TABLE words (
   strong TEXT,              -- 'G1'..'G5624' (New Testament vocabulary only)
   morph  TEXT,              -- Robinson parsing code: 'V-PAI-3S'. NT: Nestle 1904's. LXX: the reading
                             -- the scripted literal layer chose (form_analyses, else the same form's
-                            -- New Testament reading, chosen in context; see gsb/literal/README.md)
+                            -- New Testament reading, chosen in context; see data/literal/README.md)
   flags  TEXT,              -- JSON array, see below
   PRIMARY KEY (ref, n)
 ) WITHOUT ROWID;
@@ -132,8 +132,8 @@ CREATE TABLE glosses (
 -- How each Septuagint word and lemma sounded in Imperial Koine (about the
 -- first century AD): stress accent, no vowel length, no h, β γ δ θ φ χ as
 -- fricatives, η a close e, υ and οι ü. Computed from the spelling by the rules
--- in scripts/lib/gsb-koine.scm (described in gsb/audio/README.md). The audio
--- is the static file /assets/bible/gsb/audio/word/<audio>, made from `espeak`
+-- in src/gsb/koine.ts (described in data/audio/README.md). The audio
+-- is the static file /audio/word/<audio>, made with `espeak-ng`
 -- by `make gsb/audio`.
 --
 -- A spelling is the key words and lemmas are filed under: what is said,
@@ -173,7 +173,7 @@ CREATE TABLE translation (
   layer  TEXT NOT NULL,  -- 'literal' or 'readable'
   status TEXT NOT NULL,  -- 'draft' (drafted, AI-assisted) or 'reviewed' (by the owner)
   text   TEXT NOT NULL,
-  source TEXT,           -- 'generated' (gsb/literal/: the scripted literal layer, rule 16a) or 'hand' (gsb/translation/)
+  source TEXT,           -- 'generated' (data/literal/: the scripted literal layer, rule 16a) or 'hand' (data/translation/)
   PRIMARY KEY (ref, layer)
 ) WITHOUT ROWID;
 
@@ -208,21 +208,22 @@ CREATE TABLE translation_words (
 ) WITHOUT ROWID;
 -- (No index on (ref, n): the key's leading ref finds a verse's few dozen rows.)
 
--- The data behind the scripted literal layer (gsb/literal/README.md). The
+-- The data behind the scripted literal layer (data/literal/README.md). The
 -- English in `translation` with source 'generated' is made from these, the
--- Greek and the concordance by scripts/gsb-literal.scm; never edited by hand.
+-- Greek and the concordance by `make gsb/literal` (src/gsb/literal-cli.ts);
+-- never edited by hand.
 
 -- Our analyses of Septuagint word forms: one row per reading, the first
 -- reading of a form (lowest ord) its default. A form with no row borrows
 -- the readings the same form has in the New Testament tables.
 CREATE TABLE form_analyses (
   form  TEXT NOT NULL,     -- as Swete prints it
-  ord   INTEGER NOT NULL,  -- file order across gsb/literal/forms/*.tsv
+  ord   INTEGER NOT NULL,  -- file order across data/literal/forms/*.tsv
   lemma TEXT NOT NULL,
   tag   TEXT NOT NULL,     -- Robinson code, as words.morph
   sense TEXT,              -- concordance sense for this form (glosses.sense), when fixed
   note  TEXT,
-  file  TEXT NOT NULL,     -- 'gsb/literal/forms/01-gen.tsv'
+  file  TEXT NOT NULL,     -- 'data/literal/forms/01-gen.tsv'
   PRIMARY KEY (ord)
 );
 CREATE INDEX form_analyses_form ON form_analyses(form);

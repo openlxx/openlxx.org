@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../schema/glosses.schema.json
 # Greek Source Bible concordance, lemmas beginning with ε (accents ignored),
-# in Greek alphabetical order. Format: gsb/translation/README.md; generator
-# fields: gsb/literal/README.md. Checked by `make gsb/lint`.
+# in Greek alphabetical order. Format: data/translation/README.md; generator
+# fields: data/literal/README.md. Checked by `make gsb/lint`.
 
 - lemma: "ἔα"
   senses:
@@ -7145,7 +7145,7 @@
       verb: ["bear", "bore", "borne"]
       gloss: ["borne"]
       readable: "moving"
-      why: "(Supplied in Genesis 1:2, where the form is LXX-only.) Active: to bring upon; middle/passive: to be borne or carried over, to move over. Genesis 1:2 ἐπεφέρετο is imperfect middle/passive, \"was being borne\" in the literal layer. The readable layer says \"was moving\" (Genesis 1:2): \"borne\" is no longer natural English (gsb/lexicon/readable-avoid.scm). The active (Romans 3:5, \"inflict\") will be its own sense."
+      why: "(Supplied in Genesis 1:2, where the form is LXX-only.) Active: to bring upon; middle/passive: to be borne or carried over, to move over. Genesis 1:2 ἐπεφέρετο is imperfect middle/passive, \"was being borne\" in the literal layer. The readable layer says \"was moving\" (Genesis 1:2): \"borne\" is no longer natural English (data/lexicon/readable-avoid.yaml). The active (Romans 3:5, \"inflict\") will be its own sense."
     - sense: bring-upon
       verb: ["bring upon", "brought upon", "brought upon"]
       dative: ""

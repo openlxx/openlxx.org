@@ -20,11 +20,11 @@ upstream public-domain or CC0 statement.
 make gsb/fetch   # download the pinned sources (checksums in sources/SHA256SUMS)
 make gsb         # rebuild greek/, reports/ and lexicon/ (unchanged files are left alone)
 make gsb/check   # fail if the committed output is stale
-make test        # includes scripts/lib/test/gsb/test.scm
+make test        # includes src/gsb/core.test.ts and src/gsb/build.test.ts
 ```
 
-Code: `scripts/gsb-fetch.sh`, `scripts/gsb-build.sh` -> `scripts/gsb-build.scm`,
-shared helpers in `scripts/lib/gsb.scm`.
+Code: `src/gsb/fetch.ts` (`npm run gsb:fetch`), `src/gsb/build.ts`
+(`npm run gsb:build`), shared helpers in `src/gsb/core.ts`.
 
 ## Data files
 
@@ -73,24 +73,18 @@ files here; the database is generated from them, the same files always giving
 the same database.
 
 ```sh
-make gsb/db      # build/gsb/gsb.sqlite, published to wwwroot/bible/versions/gsb/data/; needs sqlite3 3.38+
-make gsb/site    # every GSB page and the page data, read from the database only
-./scripts/gsb-db.sh doctor   # check sqlite3
+make gsb/db                # build/gsb/gsb.sqlite; needs SQLite 3.38+ with JSON and FTS5
+npm run gsb:db -- doctor   # check SQLite
+make build                 # the database, then the server and the site, read from the database
 ```
 
-Both are incremental: `make gsb/db` rebuilds only when a file it reads has
-changed (`GSB_DB_INPUTS` in the `Makefile`; a full build takes about 80
-seconds), and `make gsb/site` re-renders a book's page and data files only
-when that book's rows or the renderer changed (each book page records a hash
-of what it was made from on its second line; about 12 seconds when nothing
-changed, under two minutes for everything).
+`make gsb/db` rebuilds only when a file it reads has changed
+(`GSB_DB_INPUTS` in the `Makefile`).
 
 **Size and publishing.** The working database is `build/gsb/gsb.sqlite`
-(gitignored). Static hosting refuses files over 100 MB, so `make gsb/db`
-always publishes `data/gsb.sqlite.gz` (gzip -6, about 29% of the size) and
-publishes the plain `data/gsb.sqlite` only while it is at most 90 MiB
-(`GSB_PLAIN_MAX`); above that the pages offer the compressed file alone and
-say how to unpack it. It stays one database: the large tables are stored
+(gitignored). The site's build (`npm run build`, `web/data.ts`) publishes it
+compressed, as `/data/gsb.sqlite.gz` (gzip -6), beside `/data/schema.sql`.
+It stays one database: the large tables are stored
 compactly instead (no rowid where the key is the table, no index that
 repeats a key, `verses.printed` only where it differs from `verses.greek`,
 the transcription decisions as `transcription_decision_rows` with each reading
@@ -102,35 +96,26 @@ the words table is 34 MB of it, the verses 11 MB, full-text search 10 MB,
 page transcriptions 8 MB, the translation tables 10 MB, the decisions 6 MB.
 Projected with the whole Old Testament transcribed (deuterocanon included)
 and its literal layer generated: about 150 MB, 40-45 MB compressed (the
-literal layer's tables grow about fivefold); so from roughly the next few
-translated books on, only the `.gz` is published, with ample room under the
-limit.
-
-**Deploying.** Whatever builds the site for deployment (`make render`, which
-runs `make gsb/db` and `make gsb/site`) needs Guile 3, GNU make, `gzip`, and
-the `sqlite3` command-line program 3.38 or newer with JSON and FTS5 (Ubuntu's
-`sqlite3` package has them; `./scripts/gsb-db.sh doctor` checks). The
-renderer also uses that program's `sha3_query()` to skip unchanged books;
-without it every page is rendered, which is slower but correct. The build
-writes `build/` (gitignored) besides `wwwroot/`.
+literal layer's tables grow about fivefold).
 
 The schema and data dictionary is `schema.sql` (also stored in the database as
-`meta.schema`). Code: `scripts/gsb-db.sh` -> `scripts/gsb-db.scm` and
-`scripts/lib/gsb-db.scm` (loader: text files -> SQLite), `scripts/gsb-site.scm`
-(renderer: SQLite -> HTML and JSON). A new input is a `CREATE TABLE` in
-`schema.sql`, one insert in `write-sql` in `scripts/lib/gsb-db.scm`, and its
-path in `GSB_DB_INPUTS` in the `Makefile`.
+`meta.schema`). Code: `src/gsb/db-cli.ts` (`npm run gsb:db`) and
+`src/gsb/db.ts` (loader: text files -> SQLite); the site in `web/` reads the
+database (`web/prerender.ts`). A new input is a `CREATE TABLE` in
+`schema.sql`, one insert in `writeSql` in `src/gsb/db.ts`, and its path in
+`GSB_DB_INPUTS` in the `Makefile`.
 
-Published at `/bible/versions/gsb/`:
+Published at <https://openlxx.org/>:
 
 | address    | what                                                                    |
 | ---------- | ----------------------------------------------------------------------- |
-| `/`        | landing page: links, download, why, limits, sources                     |
-| `text/`    | the readable translation as a plain reading text, `#genesis-1-1` anchors |
-| `study/`   | the study edition's index: every book with its progress, why, limits, the legend; forwards old `study/#genesis-1-1` links to the book page |
-| `study/<slug>/` | one book: Greek and English side by side, word lookup, notes (`study/genesis/#genesis-1-1`; slug as in the anchors: `psalm`, `1-samuel`, `esther`) |
-| `study/concordance/` | every gloss with its reasoning (`#lemma-ἀρχή`)                    |
-| `data/`    | the dataset page; `gsb.sqlite` (while under 90 MiB), `gsb.sqlite.gz`, `schema.sql`, and the per-book files the study pages load |
+| `/`        | home page: links, download, why, limits, sources                        |
+| `/read/`   | the translation as a plain reading text, `/read/<book>/<chapter>/`      |
+| `/study/<book>/<chapter>/` | Greek and English side by side, word lookup, notes, with the chapter's word data as `chapter.json` |
+| `/concordance/` | every gloss with its reasoning                                     |
+| `/search/` | search by lemma, Greek or English                                       |
+| `/listen/` | the pronunciation rules, with words to check the audio by ear           |
+| `/data/`   | the dataset page; `gsb.sqlite.gz` and `schema.sql`                       |
 
 ## Known gaps in open resources
 
@@ -178,7 +163,7 @@ UTF-8, NFC, tab-separated, header row, one row per Greek word in text order.
 
 | column   | meaning                                                                                        |
 | -------- | ---------------------------------------------------------------------------------------------- |
-| `ref`    | `<id>.<chapter>.<verse>`; LXX verses use the common numbering Swete prints in parentheses (rule 7), converted to the English chapter division where Hebrew and English differ (`gsb/sources/swete/versification.tsv`), including lettered verses and half verses (`3kgdms.2.35a`, `gen.31.48a`) and one Greek verse for several common ones as Swete prints it (`exod.37.4-5`, `exod.36.34,36b`); rows keep Swete's printed order, so a transposed verse comes out of numerical order (`gen.35.21` before `gen.35.16`); Esther's Greek additions have the letter Swete prints as their chapter (`esth.A.1` ... `esth.F.11`), standing in printed order between the numbered chapters (anchor `#esther-a-1`) |
+| `ref`    | `<id>.<chapter>.<verse>`; LXX verses use the common numbering Swete prints in parentheses (rule 7), converted to the English chapter division where Hebrew and English differ (`sources/swete/versification.tsv`), including lettered verses and half verses (`3kgdms.2.35a`, `gen.31.48a`) and one Greek verse for several common ones as Swete prints it (`exod.37.4-5`, `exod.36.34,36b`); rows keep Swete's printed order, so a transposed verse comes out of numerical order (`gen.35.21` before `gen.35.16`); Esther's Greek additions have the letter Swete prints as their chapter (`esth.A.1` ... `esth.F.11`), standing in printed order between the numbered chapters (anchor `#esther-a-1`) |
 | `n`      | 1-based word number within the verse                                                           |
 | `pre`    | punctuation before the word (`(`, `[[`, `“`)                                                    |
 | `word`   | the word, NFC; elision marks are written U+2019 (`κατ’`)                                       |

@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../schema/glosses.schema.json
 # Greek Source Bible concordance, lemmas beginning with ρ (accents ignored),
-# in Greek alphabetical order. Format: gsb/translation/README.md; generator
-# fields: gsb/literal/README.md. Checked by `make gsb/lint`.
+# in Greek alphabetical order. Format: data/translation/README.md; generator
+# fields: data/literal/README.md. Checked by `make gsb/lint`.
 
 - lemma: "Ῥαά"
   senses:
