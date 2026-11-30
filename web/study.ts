@@ -56,7 +56,12 @@ export interface SenseRow {
 
 const ANCHOR = "lower(b.slug) || '-' || lower(CAST(v.chapter AS TEXT)) || '-' || v.verse";
 
+/**
+ * The study edition of CHAPTERS. Only their books' rows are read, so the
+ * prerender can go one book at a time and never hold the whole text.
+ */
 export async function readStudy(path: string, chapters: Chapter[]): Promise<StudyChapter[]> {
+  const slugs = JSON.stringify([...new Set(chapters.map((c) => c.book.slug))]);
   const db = await sqlite.open({
     filename: path,
     driver: sqlite3.Database,
@@ -76,7 +81,9 @@ export async function readStudy(path: string, chapters: Chapter[]): Promise<Stud
        LEFT JOIN pronunciation_keys kl ON kl.text = coalesce(o.lemma, w.lemma)
        LEFT JOIN pronunciations pl ON pl.spelling = kl.spelling
        LEFT JOIN lexicon x ON x.strong = w.strong
-       ORDER BY v.id, w.n`
+       WHERE b.slug IN (SELECT value FROM json_each(?))
+       ORDER BY v.id, w.n`,
+      slugs
     );
     const segments = await db.all<SegmentRow[]>(
       `SELECT ${ANCHOR} AS anchor, s.seg, s.text,
@@ -87,8 +94,9 @@ export async function readStudy(path: string, chapters: Chapter[]): Promise<Stud
        FROM translation_segments s
        JOIN verses v ON v.ref = s.ref
        JOIN books b ON b.id = v.book AND b.testament = 'OT'
-       WHERE s.layer = 'literal'
-       ORDER BY v.id, s.seg`
+       WHERE s.layer = 'literal' AND b.slug IN (SELECT value FROM json_each(?))
+       ORDER BY v.id, s.seg`,
+      slugs
     );
     const senses = await db.all<SenseRow[]>(
       "SELECT lemma, sense, gloss, why FROM glosses ORDER BY lemma, ord"

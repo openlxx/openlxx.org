@@ -14,9 +14,20 @@ export const greekOrder = new Intl.Collator("el", { sensitivity: "base" }).compa
 
 /** Each lemma's entry, in Greek alphabetical order. */
 export function assembleConcordance(study: StudyChapter[]): LemmaEntry[] {
+  const c = concordance();
+  for (const chapter of study) c.add(chapter);
+  return c.entries();
+}
+
+/**
+ * The concordance built a chapter at a time: add() each study chapter in
+ * order, then entries() gives each lemma's entry, in Greek alphabetical order.
+ * It keeps only the entries, so the chapters can be dropped as they are added.
+ */
+export function concordance() {
   const entries = new Map<string, LemmaEntry>();
   const forms = new Map<string, Map<string, number>>();
-  for (const chapter of study) {
+  const add = (chapter: StudyChapter) => {
     const chapterHref = studyHref(chapter.book.slug, chapter.label);
     for (const item of chapter.items) {
       if (item.kind !== "verse") continue;
@@ -49,14 +60,17 @@ export function assembleConcordance(study: StudyChapter[]): LemmaEntry[] {
           book.verses.push({ href, label: `${chapter.label}:${item.verse}` });
       }
     }
-  }
-  for (const [lemma, f] of forms)
-    entries.get(lemma)!.forms = [...f]
-      .map(([form, uses]) => ({ form, uses }))
-      .sort((a, b) => b.uses - a.uses || greekOrder(a.form, b.form));
-  return [...entries.values()].sort(
-    (a, b) => greekOrder(a.lemma, b.lemma) || (a.lemma < b.lemma ? -1 : 1)
-  );
+  };
+  const done = (): LemmaEntry[] => {
+    for (const [lemma, f] of forms)
+      entries.get(lemma)!.forms = [...f]
+        .map(([form, uses]) => ({ form, uses }))
+        .sort((a, b) => b.uses - a.uses || greekOrder(a.form, b.form));
+    return [...entries.values()].sort(
+      (a, b) => greekOrder(a.lemma, b.lemma) || (a.lemma < b.lemma ? -1 : 1)
+    );
+  };
+  return { add, entries: done };
 }
 
 /** The concordance's pages: one per href, so lemmas differing only in case share one. */
