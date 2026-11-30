@@ -9,10 +9,12 @@ import { dirname, join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { readReading } from "./reading.js";
 import { readStudy } from "./study.js";
+import { readListen } from "./listen.js";
 import { assembleConcordance, concordancePages, lemmaLinks } from "./concordance.js";
 import {
   chapterHref,
   CONCORDANCE,
+  LISTEN,
   READ,
   STUDY,
   studyHref,
@@ -76,6 +78,7 @@ async function main() {
     chapters: b.chapters.map((c) => ({ ...c, href: toStudy(c.href) })),
   }));
   const entries = assembleConcordance(study);
+  const listen = await readListen(db, join(data, "audio", "word"));
   const pages: [string, Page][] = [
     ["index.html", { kind: "home", stats }],
     [join(READ, "index.html"), { kind: "books", books }],
@@ -98,6 +101,7 @@ async function main() {
         { kind: "book", book, study: true },
       ]),
     [join(CONCORDANCE, "index.html"), { kind: "concordance", lemmas: lemmaLinks(entries) }],
+    [join(LISTEN, "index.html"), { kind: "listen", listen }],
     ...[...concordancePages(entries)].map(([href, lemmas]): [string, Page] => [
       join(decodeURIComponent(href), "index.html"),
       { kind: "lemma", entries: lemmas },
@@ -116,9 +120,13 @@ async function main() {
     mkdirSync(dirname(file), { recursive: true });
     // A study page's data is written beside it and fetched, not embedded a
     // second time: its words are already in the HTML.
-    // The concordance is static: its pages are big and nothing on them needs React.
-    let embed: Page | { fetch: string } | null =
-      page.kind === "concordance" || page.kind === "lemma" ? null : page;
+    // The concordance and the listen page are static: nothing on them needs
+    // React but their play buttons, which main.tsx wires.
+    let embed: Page | { fetch: string } | null = ["concordance", "lemma", "listen"].includes(
+      page.kind
+    )
+      ? null
+      : page;
     if (page.kind === "study") {
       const href = `${studyHref(page.chapter.book.slug, page.chapter.label)}chapter.json`;
       writeFileSync(join(out, href), JSON.stringify(page));

@@ -22,7 +22,8 @@
 // Each phone is a pair of IPA and the espeak-ng phoneme mnemonic (voice `grc`)
 // that says it. Ported from scripts/lib/gsb-koine.scm in jamesaorson/ursinia;
 // the output must stay identical, which koine.test.ts checks against every
-// spelling in data/audio/words.tsv. Pure functions.
+// spelling in data/audio/words.tsv. Pure functions. The letter tables are
+// exported for the listen page (web/listen.ts), which lists them as rules.
 
 type Mark = "accent" | "diaeresis" | "iota" | "smooth" | "rough";
 
@@ -101,7 +102,7 @@ function hasMark(l: Letter, m: Mark): boolean {
 
 // ---- Phones ----------------------------------------------------------------
 
-interface Phone {
+export interface Phone {
   ipa: string;
   espeak: string;
   vowel: boolean;
@@ -120,13 +121,13 @@ const O = V("o", "o");
 const U = V("u", "u");
 const Y = V("y", "y");
 
-const SINGLE: Record<string, Phone> = { α: A, ε: OPEN_E, η: E, ι: I, ο: O, ω: O, υ: Y };
-const PAIRS: Record<string, Phone> = { αι: OPEN_E, ει: I, οι: Y, ου: U };
-const FRONT = ["i", "e", "ɛ", "y"];
-const VOICELESS = ["p", "t", "k", "f", "θ", "x", "s"];
-const VOICED = ["v", "ɣ", "ʝ", "ð", "z", "m", "n", "l", "r", "ŋ", "g"];
+export const SINGLE: Record<string, Phone> = { α: A, ε: OPEN_E, η: E, ι: I, ο: O, ω: O, υ: Y };
+export const PAIRS: Record<string, Phone> = { αι: OPEN_E, ει: I, οι: Y, ου: U };
+export const FRONT = ["i", "e", "ɛ", "y"];
+export const VOICELESS = ["p", "t", "k", "f", "θ", "x", "s"];
+export const VOICED = ["v", "ɣ", "ʝ", "ð", "z", "m", "n", "l", "r", "ŋ", "g"];
 
-const CONSONANTS: Record<string, Phone[]> = {
+export const CONSONANTS: Record<string, Phone[]> = {
   β: [C("v", "v")],
   γ: [C("ɣ", "Q")],
   δ: [C("ð", "D")],

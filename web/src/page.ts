@@ -129,6 +129,42 @@ export interface LemmaLink {
   gloss?: string;
 }
 
+/** A Septuagint spelling with its audio: its most common printed form and how often it is used. */
+export interface ListenWord {
+  /** The key it is said and filed under (koineKey in src/gsb/koine.ts). */
+  spelling: string;
+  word: string;
+  ipa: string;
+  /** The file under AUDIO. */
+  audio: string;
+  uses: number;
+}
+
+/** A sound rule with the most used words that follow it. */
+export interface ListenRule {
+  title: string;
+  note?: string;
+  /** A letter rule's letters and the sound they make ("ε", "αι"; "ɛ"). */
+  letters?: string[];
+  sound?: string;
+  examples: ListenWord[];
+  /** No printed word follows the rule yet: the examples are lemmas. */
+  lemmas: boolean;
+}
+
+/** The listen page (web/listen.ts). */
+export interface Listen {
+  vowels: ListenRule[];
+  consonants: ListenRule[];
+  context: ListenRule[];
+  /** The most used words. */
+  common: ListenWord[];
+  /** How many audio files there are. */
+  files: number;
+  /** How espeak-ng says them (SETTINGS in src/gsb/audio.ts). */
+  settings: string;
+}
+
 export type Page =
   | { kind: "home"; stats: Stats }
   /** The reading text's book index, or with study, the study edition's. */
@@ -140,7 +176,9 @@ export type Page =
   /** One concordance page: lemmas that differ only in case share it (Λίβανος, λίβανος). */
   | { kind: "lemma"; entries: LemmaEntry[] }
   /** The search page, rendered by the server for each query (web/search.ts). */
-  | { kind: "search"; search: Search };
+  | { kind: "search"; search: Search }
+  /** The pronunciation guide, static. */
+  | { kind: "listen"; listen: Listen };
 
 /** What a search looks in: Greek words as printed, lemmas, or the English. */
 export type SearchKind = "greek" | "lemma" | "english";
@@ -200,6 +238,9 @@ export const CONCORDANCE = "/concordance/";
  */
 export const concordanceHref = (lemma: string) =>
   `${CONCORDANCE}${lemma.toLowerCase().replace(/[^\p{L}\p{M}()]/gu, encodeURIComponent)}/`;
+
+/** The pronunciation guide. */
+export const LISTEN = "/listen/";
 
 /** The search page: /search/?q=κῆτος&kind=lemma, answered by the server. */
 export const SEARCH = "/search/";

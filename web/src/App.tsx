@@ -1,6 +1,7 @@
 import { ConcordanceIndex, LemmaPage } from "./Concordance";
 import { Home } from "./Home";
 import { Layout } from "./Layout";
+import { ListenPage } from "./Listen";
 import type { Page } from "./page";
 import { BookIndex, BookPage, ChapterPage } from "./Reading";
 import { SearchPage } from "./Search";
@@ -23,6 +24,8 @@ export function App({ page }: { page: Page }) {
         <ConcordanceIndex lemmas={page.lemmas} />
       ) : page.kind === "lemma" ? (
         <LemmaPage entries={page.entries} />
+      ) : page.kind === "listen" ? (
+        <ListenPage listen={page.listen} />
       ) : (
         <SearchPage search={page.search} />
       )}
@@ -84,6 +87,12 @@ export function head(page: Page): { title: string; description: string } {
         description: `${lemmas} in the Septuagint: its senses and glosses, the forms it takes and every verse it is in.`,
       };
     }
+    case "listen":
+      return {
+        title: `Hear the Greek: ${site}`,
+        description:
+          "How the Septuagint sounded in Imperial Koine: each pronunciation rule with the most used words that follow it, to play and check by ear.",
+      };
     case "search":
       return {
         title: page.search.q ? `“${page.search.q}”, search: ${site}` : `Search ${site}`,
