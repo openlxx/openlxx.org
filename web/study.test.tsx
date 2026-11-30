@@ -5,6 +5,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { readReading } from "./reading.js";
 import { App } from "./src/App.js";
 import type { StudyChapter, StudyVerse } from "./src/page.js";
+import { typeset } from "./src/Study.js";
 import { describeTag, readStudy } from "./study.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
@@ -55,6 +56,12 @@ describe("the study edition from the database", () => {
     );
     expect(html).not.toMatch(/<button[^>]*class="(w|play)/);
     expect(html).toContain("The word details and the audio need JavaScript.");
+  });
+
+  it("typesets the concordance's reasoning", () => {
+    expect(typeset('Also "make fruit" (Genesis 1:11-12).')).toBe(
+      "Also “make fruit” (Genesis 1:11–12)."
+    );
   });
 
   it("decodes Robinson codes", () => {

@@ -312,12 +312,16 @@ function VerseView({
 
 export const glossText = (gloss: string) => gloss || "(left unrendered)";
 
+/** The concordance's reasoning with typographic quotes and ranges: "made" → “made”, 1:11-12 → 1:11–12. */
+export const typeset = (text: string) =>
+  text.replace(/"([^"]*)"/g, "“$1”").replace(/(\d)-(\d)/g, "$1–$2");
+
 /** One sense: its gloss, its name where that differs, and the reasoning. */
 export function SenseText({ s }: { s: Lemma["senses"][number] }) {
   return (
     <>
       <b>{glossText(s.gloss)}</b>
-      {s.sense !== s.gloss && <> (sense “{s.sense}”)</>}. {s.why}
+      {s.sense !== s.gloss && <> (sense “{s.sense}”)</>}. {typeset(s.why)}
     </>
   );
 }
