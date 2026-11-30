@@ -1,0 +1,530 @@
+// The tests of scripts/lib/test/gsb-literal/test.scm in jamesaorson/ursinia,
+// carried over one for one: grammar tags, English inflection, the rendering
+// rules on small verses with a hand-made lexicon, and real verses rendered
+// from data/ with no overrides or pinned verses (so each check is the rules'
+// own output). The byte-for-byte regeneration of data/literal/ is in
+// literal-parity.test.ts.
+
+import { describe, expect, it } from "vitest";
+import {
+  chapterArg,
+  chapterLess,
+  englishIng,
+  englishPast,
+  englishPlural,
+  type Env,
+  glossSenses,
+  indexFormsRows,
+  literalChapterKey,
+  loadLiteralEnv,
+  makeEnv,
+  parseTag,
+  renderVerse,
+  segmentsToSexp,
+  tagField,
+} from "./literal.js";
+import { type Datum, readAll, write } from "./sexp.js";
+import { readGreekTable, type TableVerse, type WordRow } from "./translation.js";
+
+const row = (n: number, word: string, post: string, lemma: string): WordRow => ({
+  n,
+  pre: "",
+  text: word,
+  post,
+  lemma,
+  strong: "",
+  morph: "",
+  flags: [],
+});
+
+describe("grammar tags", () => {
+  it("parses Robinson codes", () => {
+    expect(tagField(parseTag("V-2AAI-3S"), "tense")).toBe("A");
+    expect(tagField(parseTag("V-RAI-2P-ATT"), "person")).toBe("2");
+    expect(tagField(parseTag("P-1GS"), "person")).toBe("1");
+    expect(tagField(parseTag("S-1PASF"), "case")).toBe("A");
+    expect(tagField(parseTag("N-PRI"), "case")).toBe(false);
+  });
+});
+
+describe("English morphology", () => {
+  it("inflects", () => {
+    expect(["make", "carry", "sin", "open"].map(englishPast)).toEqual([
+      "made",
+      "carried",
+      "sinned",
+      "opened",
+    ]);
+    expect(["make", "die", "see"].map(englishIng)).toEqual(["making", "dying", "seeing"]);
+    // consonant doubling by rule (one syllable consonant-vowel-consonant) and list
+    expect(
+      ["blot", "run", "beget", "open", "visit", "snow", "fix", "rain"].map(englishIng)
+    ).toEqual([
+      "blotting",
+      "running",
+      "begetting",
+      "opening",
+      "visiting",
+      "snowing",
+      "fixing",
+      "raining",
+    ]);
+    expect(["blot", "beg", "prosper"].map(englishPast)).toEqual(["blotted", "begged", "prospered"]);
+    expect(["fig tree", "man", "city"].map(englishPlural)).toEqual(["fig trees", "men", "cities"]);
+  });
+});
+
+// A tiny lexicon and two verses (Genesis 1:3 and 2:7-like).
+const senses = glossSenses(
+  readAll(`
+  (lemma "καί" (sense and (gloss "and") (why "w")))
+  (lemma "λέγω" (sense say (gloss "say" "said") (why "w")))
+  (lemma "ὁ" (sense the (gloss "the") (why "w")) (sense unrendered (gloss "") (why "w"))
+    (sense attributive (gloss "") (why "w")) (sense infinitive (gloss "") (why "w")) (sense absorbed (gloss "") (why "w")))
+  (lemma "θεός" (sense god (gloss "God") (why "w")))
+  (lemma "γίνομαι" (sense come-to-be (subject "it") (gloss "come to be" "came to be") (why "w")))
+  (lemma "φῶς" (sense light (gloss "light") (why "w")))
+  (lemma "ἐμφυσάω" (sense breathe (gloss "breathe" "breathed") (why "w")))
+  (lemma "εἰς" (sense into (gloss "into") (why "w")))
+  (lemma "πρόσωπον" (sense face (gloss "face") (why "w")))
+  (lemma "αὐτός" (sense pronoun (gloss "he" "him" "his" "it" "its") (why "w")))
+  (lemma "ἄνθρωπος" (sense human (person) (gloss "human") (why "w")))
+  (lemma "μετά" (sense with (gloss "with") (why "w")) (sense after (object-case "A") (gloss "after") (why "w")))
+  (lemma "γεννάω" (sense beget (gloss "beget" "begetting") (why "w")))
+  (lemma "Σήθ" (sense name (gloss "Seth") (why "w")))
+  (lemma "ἡμέρα" (sense day (gloss "day") (why "w")))
+  (lemma "ἁγιάζω" (sense sanctify (gloss "sanctify") (why "w")))`)
+);
+const forms = indexFormsRows(
+  (
+    "καὶ καί CONJ|εἶπεν λέγω V-2AAI-3S|ὁ ὁ T-NSM|θεός θεός N-NSM|Γενηθήτω γίνομαι V-AOM-3S|" +
+    "φῶς φῶς N-NSN|ἐγένετο γίνομαι V-2ADI-3S|ἐνεφύσησεν ἐμφυσάω V-AAI-3S|εἰς εἰς PREP|τὸ ὁ T-ASN|" +
+    "πρόσωπον πρόσωπον N-ASN|αὐτοῦ αὐτός P-GSM|τὸν ὁ T-ASM|ἄνθρωπον ἄνθρωπος N-ASM|μετὰ μετά PREP|" +
+    "γεννῆσαι γεννάω V-AAN|αὐτὸν αὐτός P-ASM|Σήθ Σήθ N-PRI|τὴν ὁ T-ASF|ἡμέραν ἡμέρα N-ASF|" +
+    "ἁγιάζειν ἁγιάζω V-PAN|αὐτήν αὐτός P-ASF"
+  )
+    .split("|")
+    .map((r) => r.split(" "))
+);
+const env = makeEnv(forms, new Map(), senses, [], new Map(), new Map());
+
+const english = (e: Env, ref: string, words: WordRow[], prev: WordRow[] = []): string =>
+  renderVerse(e, ref, words, true, prev)[0]
+    .map((s) => s[0])
+    .join(" ");
+
+/** Rows from "word/post/lemma" triples, numbered from 1. */
+const rows = (spec: string): WordRow[] =>
+  spec.split(" ").map((t, i) => {
+    const [w, post, lemma] = t.split("/");
+    return row(i + 1, w, post, lemma);
+  });
+
+describe("rendering rules on a hand-made lexicon", () => {
+  it("moves the subject before the verb, splits 'Let ... come to be', adds the speech comma", () => {
+    expect(
+      english(
+        env,
+        "gen.1.3",
+        rows(
+          "καὶ//καί εἶπεν//λέγω ὁ//ὁ θεός//θεός Γενηθήτω//γίνομαι φῶς/·/φῶς καὶ//καί ἐγένετο//γίνομαι φῶς/./φῶς"
+        )
+      )
+    ).toBe("And God said, Let light come to be; and light came to be.");
+  });
+
+  // Rule 16a: an unstated third singular subject stays "he/she/it"; a verb
+  // joined by καί to the verb before has none; αὐτοῦ is "his" for a person,
+  // "his/its" when there is none.
+  it("leaves the subject open and joins a καί verb", () => {
+    expect(
+      english(
+        env,
+        "gen.2.7",
+        rows(
+          "καὶ//καί εἶπεν//λέγω τὸν//ὁ ἄνθρωπον//ἄνθρωπος καὶ//καί ἐνεφύσησεν//ἐμφυσάω εἰς//εἰς τὸ//ὁ πρόσωπον//πρόσωπον αὐτοῦ/./αὐτός"
+        )
+      )
+    ).toBe("And he/she/it said the human and breathed into his face.");
+  });
+  it("resolves a possessive to a person as the nearest agreeing noun", () => {
+    expect(
+      english(
+        env,
+        "gen.2.7",
+        rows(
+          "εἶπεν//λέγω τὸν//ὁ ἄνθρωπον//ἄνθρωπος εἰς//εἰς τὸ//ὁ πρόσωπον//πρόσωπον αὐτοῦ/./αὐτός"
+        )
+      )
+    ).toBe("He/she/it said the human into his face.");
+  });
+  it("leaves a masculine/neuter pronoun open", () => {
+    expect(
+      english(
+        env,
+        "gen.2.7",
+        rows("ἐνεφύσησεν//ἐμφυσάω εἰς//εἰς τὸ//ὁ πρόσωπον//πρόσωπον αὐτοῦ/./αὐτός")
+      )
+    ).toBe("He/she/it breathed into his/its face.");
+  });
+  it("makes an articular infinitive with its subject a possessive gerund", () => {
+    expect(
+      english(
+        env,
+        "gen.5.4",
+        rows("μετὰ//μετά τὸ//ὁ γεννῆσαι//γεννάω αὐτὸν//αὐτός τὸν//ὁ Σήθ/./Σήθ")
+      )
+    ).toBe("After his begetting Seth.");
+  });
+  it("renders a feminine pronoun for a thing as it", () => {
+    expect(
+      english(env, "exod.20.8", rows("τὴν//ὁ ἡμέραν//ἡμέρα ἁγιάζειν//ἁγιάζω αὐτήν/./αὐτός"))
+    ).toBe("The day to sanctify it.");
+  });
+  it("keeps every Greek word in the segments, in translation-file form", () => {
+    const [segs] = renderVerse(env, "gen.1.3", rows("Γενηθήτω//γίνομαι φῶς/./φῶς"), true);
+    expect(segmentsToSexp(env, segs, new Map()).map(write)).toEqual(
+      readAll(
+        '("Let" (1 come-to-be "γίνομαι")) ("light" (2 light "φῶς")) ("come to be." (cont 1))'
+      ).map(write)
+    );
+  });
+  // (verb "come back" "came back" ...) and (verb "come back" "came" ...) give the particle once.
+  for (const v of [
+    '(verb "come back" "came back" "come back")',
+    '(verb "come back" "came" "come")',
+  ]) {
+    it(`gives the particle once with ${v}`, () => {
+      const s = glossSenses(
+        readAll(`(lemma "ἀναστρέφω" (sense return ${v} (gloss "come back" "came back") (why "w")))`)
+      );
+      const f = indexFormsRows([["ἀνέστρεψεν", "ἀναστρέφω", "V-AAI-3S"]]);
+      const e = makeEnv(f, new Map(), s, [], new Map(), new Map());
+      expect(english(e, "gen.8.9", [row(1, "ἀνέστρεψεν", ".", "ἀναστρέφω")])).toBe(
+        "He/she/it came back."
+      );
+    });
+  }
+});
+
+describe("lettered chapters (Esther's additions)", () => {
+  it("reads chapters, file names and their order", () => {
+    expect(["12", "A", "0", "a", "AB"].map(chapterArg)).toEqual([12, "A", false, false, false]);
+    expect(["001.scm", "A.scm", "book.scm"].map(literalChapterKey)).toEqual([1, "A", false]);
+    expect(
+      ["B", 3, "A", 1].sort((a, b) => (chapterLess(a, b) ? -1 : chapterLess(b, a) ? 1 : 0))
+    ).toEqual([1, 3, "A", "B"]);
+  });
+});
+
+// Real verses, rendered from the repository's data (form analyses,
+// concordance, phrases) with NO overrides or pinned verses. Expected English
+// decided from the Greek in data/greek/.
+const real = loadLiteralEnv().env;
+const realEnv = makeEnv(real.forms, real.nt, real.senses, real.phrases, new Map(), new Map());
+const genVerses: TableVerse[] = ["01-gen", "02-exod", "03-lev", "04-num", "05-deut"].flatMap((b) =>
+  readGreekTable(`data/greek/${b}.tsv`)
+);
+const verseMap = new Map<string, WordRow[]>();
+for (const [r, ws] of genVerses) if (!verseMap.has(r)) verseMap.set(r, ws);
+
+/** The verse before in the same chapter, as the generator passes it. */
+function prevVerseWords(ref: string): WordRow[] {
+  const p = ref.split(".");
+  const chap = `${p[0]}.${p[1]}.`;
+  let prev: TableVerse | null = null;
+  for (const v of genVerses) {
+    if (v[0] === ref) return prev && prev[0].startsWith(chap) ? prev[1] : [];
+    prev = v;
+  }
+  return [];
+}
+const gen = (e: Env, ref: string): string =>
+  english(e, ref, verseMap.get(ref)!, prevVerseWords(ref));
+
+// [ref, ...parts]: the verse's English holds each part ("+") or none ("-").
+const HAS: [string, ...string[]][] = [];
+const LACKS: [string, ...string[]][] = [];
+const has = (ref: string, ...parts: string[]) => HAS.push([ref, ...parts]);
+const lacks = (ref: string, ...parts: string[]) => LACKS.push([ref, ...parts]);
+
+// A1. μή opening a question expects "no": a plain yes/no question, not a negation.
+has("gen.18.14", "Is utterance impossible beside God?");
+has("gen.18.17", "Shall I hide from Abraham");
+has("gen.4.9", "am I guard of my brother?");
+has("gen.27.38", "Is one blessing to you, father?");
+// A2. Prohibitions: μή + second person subjunctive, no subject pronoun.
+has("gen.18.3", "do not pass by your servant");
+lacks("gen.18.3", "you do not pass");
+has("gen.19.7", "do not do evil");
+has("gen.19.17", "do not look around", "nor stand");
+has("gen.22.12", "Do not cast your hand upon the lad");
+has("gen.26.2", "Do not go down into Egypt");
+has("gen.3.1", "You will not eat at all"); // οὐ μή is not a prohibition
+// μή + first/third person subjunctive, μή ποτε: "lest".
+has("gen.19.19", "lest the bad overtake me and I die");
+has("gen.20.2", "lest ever the men of the city kill him");
+// A3. The whole subject phrase moves, or nothing; never across a clause.
+has("gen.27.19", "And Jacob his son said to his father");
+has("gen.20.2", "But Abimelech king of Gerar sent and took Sarah");
+has(
+  "gen.21.22",
+  "Abimelech and Ahuzzath his groomsman and Phicol the commander-in-chief of his power said to Abraham"
+);
+has("gen.24.36", "And Sarah the woman of my");
+has("gen.24.12", "said, Lord the God of"); // vocative not moved, no [the]
+has("gen.27.35", "Your brother having come with deceit took your blessing");
+has("gen.24.65", "But the servant said, This is my");
+lacks("gen.28.20", "I preserve");
+has("gen.9.22", "And Ham the father of Canaan saw the nakedness of his father");
+has("gen.9.23", "And Shem and Japheth having taken the garment");
+has(
+  "gen.7.21",
+  "And every flesh moving upon the earth of the birds and the livestock and the beasts died"
+);
+has("gen.10.10", "beginning of his/its kingdom came to be Babylon");
+has("gen.25.11", "God blessed Isaac his son");
+has("gen.26.5", "Abraham your father obeyed");
+has("gen.12.7", "Abram built there altar");
+has("gen.21.20", "but he came to be archer"); // a person predicate gives the gender
+has("gen.20.7", "that he is prophet");
+has("gen.12.18", "that she is your woman");
+has("gen.20.9", "What [is] this you made to us?");
+has("gen.19.38", "But also the younger bore son");
+has("gen.8.9", "And the dove not having found rest");
+has("gen.12.11", "I know that");
+has("gen.19.13", "That we destroy this place");
+has("gen.22.12", "that you fear God");
+has("gen.4.26", "son came to be"); // a dative possessor: the person is the subject
+lacks("gen.22.1", "Abraham said"); // Ἀβραὰμ Ἀβραάμ is a call
+has("gen.27.1", "and called Esau his older son"); // undecidable: Greek order, no false actor
+has("gen.27.18", "who are you, child?");
+has("gen.3.8", "both Adam and his woman hid"); // ὅ τε X καὶ Y
+has("gen.18.4", "Let water be taken indeed"); // past the particle δή
+has("gen.15.14", "after these they will go forth"); // a preposition's object is no subject
+has("gen.14.16", "and Lot his brother he/she/it turned back"); // a fronted object with its apposition
+has("gen.18.10", "and Sarah your woman will have son"); // past a plain object
+// A4. Subjects of articular infinitives: possessive gerunds.
+has("gen.19.16", "in [the] Lord's sparing him");
+has(
+  "gen.19.29",
+  "in [the] Lord's rubbing out all the cities",
+  "in [the] Lord's overturning the cities"
+);
+has("gen.13.14", "after Lot's being separated from him");
+has("gen.16.3", "of Abram's dwelling");
+has("gen.27.1", "after Isaac's growing old");
+has("gen.8.7", "until the water's being dried up from the earth");
+has("gen.19.19", "of my soul's living");
+has("gen.20.6", "of your not sinning into me");
+has("gen.28.15", "until my making all");
+has("gen.24.33", "until my speaking my utterances");
+has("gen.27.33", "before your going in");
+has("gen.11.2", "in their moving");
+has("gen.28.6", "in blessing him"); // a transitive infinitive's pronoun is its object
+// A5. Genitive absolutes.
+has("gen.18.1", "he being seated upon the door");
+has("gen.24.30", "he having stood upon the camels");
+has("gen.25.6", "he further living");
+// B. Mechanics.
+lacks("gen.13.8", "Let  not");
+
+// Second fix round (2026-11-28, ursinia-vff.47).
+// 1. A neuter plural subject takes a plural English verb, before or after it.
+has("gen.43.30", "for his bowels were being twisted together");
+has("gen.40.17", "the birds of the heaven were devouring them");
+has("gen.49.24", "And their bows were crushed with might");
+has("gen.22.20", "Milcah and she has borne");
+// 2. A name's case: apposition after a title or a preposition, an open dative.
+has("gen.35.9", "But God appeared to Jacob");
+has("gen.29.29", "But Laban gave to Rachel his daughter Bilhah");
+has("gen.36.15", "chief Teman, chief Omar");
+has("gen.36.16", "these chiefs of Eliphaz");
+has("gen.29.18", "concerning Rachel your younger daughter");
+has("gen.45.21", "by Pharaoh the king");
+has("gen.49.29", "in the field of Ephron the Hittite");
+has("gen.25.9", "the field of Ephron of Zohar the Hittite");
+has("gen.10.16", "And the Jebusite and the Amorite");
+// 3. The one pronoun of a transitive articular infinitive after a
+// preposition of time or a noun is its subject; bare τοῦ is a purpose.
+has("gen.38.17", "until your sending");
+has("gen.38.28", "in her bearing");
+has("gen.25.24", "And the days of her bearing were filled");
+has("gen.39.15", "But in his hearing that");
+has("gen.41.32", "God will hurry to make it");
+has("gen.4.15", "of not taking him away all the [one] finding him");
+has("exod.20.20", "on account of testing you");
+// 4. The subject phrase moves whole.
+has("gen.32.4", "So your servant Jacob says");
+has("gen.43.8", "and both we and you and our baggage may not die");
+has("gen.47.19", "and we and our land will be servants of Pharaoh");
+has("gen.38.25", "these are");
+has("gen.43.27", "If your older father is healthy");
+// 5. A negation stays with its verb when δέ/γάρ moves; ἄν with a past
+// indicative is "would have", with an optative "would".
+has("gen.40.23", "But the chief cupbearer did not remember Joseph");
+has("gen.8.21", "therefore I will not add further to strike");
+has("gen.43.10", "For if we did not delay, already we would have returned twice");
+has("gen.31.27", "I would have sent you out");
+has("gen.44.8", "how would we steal");
+has("gen.6.4", "as ever the sons of God were entering");
+// 6. κύριος: "Lord" in either case; a human lord is sense master, by data.
+has("gen.39.3", "Lord knew that [the] Lord with him");
+has("gen.32.4", "to my Lord Esau");
+has("gen.24.50", "[the] Lord");
+has("gen.4.13", "to the Lord");
+has("gen.18.27", "to the Lord");
+// 7. Speech opening at a name, a hanging nominative, a capital after a
+// preposition or article (a name, not speech).
+has("gen.16.8", "said to her, Hagar maidservant of Sarai, from where do you come?");
+has("gen.17.15", "But God said to Abraham, Sarai your woman,");
+has("gen.24.40", "And he/she/it said to me, The Lord God,");
+has("gen.34.8", "And Hamor spoke to them saying, Shechem my son preferred");
+has("gen.30.13", "And Leah said, Happy I");
+has("gen.31.11", "according to sleep, Jacob Jacob.");
+has("gen.33.17", "And Jacob departs into Tents;");
+has("gen.42.22", "saying, Do not wrong the lad");
+// 8. First singular or third plural (ἔλαβον, ἴδον): by a cue in the sentence.
+has("gen.48.22", "which I took out of hand");
+has("gen.50.11", "And the inhabitants of the land of Canaan saw");
+has("gen.12.15", "And the rulers of Pharaoh saw her");
+// Third fix round (2026-11-28, ursinia-vff.55).
+// 1. Indeclinable names.
+has("exod.5.1", "These the Lord God of Israel says");
+lacks("exod.28.3", "Aaron will make");
+has("exod.28.4", "to Aaron and to his sons");
+has("exod.8.5", "Say to Aaron your brother");
+has("exod.8.16", "Say to Aaron,");
+has("exod.10.26", "to serve the Lord our God");
+// 2. A genitive pronoun after a verb taking the genitive is its object.
+has("exod.7.4", "And Pharaoh will not hearken to you");
+has("exod.6.12", "how will Pharaoh hearken to me?");
+has("exod.3.18", "they will hearken to your voice", "you and the senate of Israel will go in");
+has("gen.23.6", "but hear us.", "in our choice tombs bury your dead", "no one of us");
+has("exod.2.6", "the daughter of Pharaoh spared him");
+// 3. Third person imperatives.
+has("exod.5.7", "let them go and let them gather to themselves straws");
+has("exod.5.9", "let them care for these");
+has("exod.19.24", "but let not the priests and the people force");
+has("exod.34.3", "And let no one go up", "and let not the sheep and the oxen graze");
+has("exod.19.22", "And let the priests drawing near to the Lord God be sanctified");
+has("exod.36.6", "Let man and woman no longer work");
+has("gen.23.9", "let him/her/it give to me the double cave");
+has("gen.27.29", "And let nations slave for you");
+has("gen.1.20", "Let the waters bring out creeping things");
+// 4. Negation scope.
+has("exod.23.33", "they may not make");
+lacks("exod.23.33", "not to sin");
+has("exod.22.28", "you will not say badly.");
+has("exod.33.15", "If you yourself do not go, do not lead me up");
+has("exod.22.14", "but the Lord not be with him");
+has("exod.23.29", "so that the earth may not come to be wilderness");
+has("deut.6.12", "lest you forget");
+has("deut.6.14", "You do not go behind");
+// 5. Subject phrases with a numeral, πᾶς, a collective, ἕκαστος.
+has("exod.7.25", "And seven days were filled up");
+has("exod.21.18", "But if two men revile");
+has("exod.32.3", "And all the people took off the golden earrings");
+has("exod.12.6", "all the multitude of gathering of sons of Israel will slaughter it");
+has("exod.23.17", "every male of you will be seen");
+has("exod.11.2", "let each request");
+// 6. The rest.
+has("gen.13.12", "in land of Canaan");
+has("exod.10.19", "in all land of Egypt");
+has("gen.21.23", "swear to me by God");
+has("gen.22.16", "By myself I swore");
+has("gen.31.53", "swore by the fear");
+has("exod.2.10", "But the little child having grown up");
+has("gen.29.9", "Further he/it speaking to them");
+has("gen.44.4", "But they having gone forth the city");
+has("exod.19.4", "You yourselves have seen");
+has("exod.20.23", "to you yourselves silver gods");
+has("exod.5.11", "collect to yourselves");
+has("exod.6.26", "Aaron and Moses, to whom");
+has("gen.42.28", "What [is] this God made to us?");
+has("gen.37.10", "What [is] this dream which you dreamed?");
+has("exod.4.2", "What is this the [thing] in your hand?");
+has("exod.2.14", "Who installed you ruler");
+has("exod.25.11", "with pure gold");
+has("exod.30.19", "with water");
+has("exod.25.11", "you will gild over it");
+has("exod.3.22", "silver and golden gears");
+// 7. Legal and cultic prose.
+has("lev.1.9", "he/she/it is fruit offering");
+has("lev.1.9", "all the [things] upon the altar");
+has("deut.6.10", "And it will be whenever");
+has("deut.6.5", "out of your whole mind");
+has("exod.26.25", "And eight columns will be");
+lacks("exod.40.38", "he/she/it was fire");
+// Fourth fix round (2026-11-28, ursinia-vff.56-.59).
+// 1. Pronoun antecedents.
+has("lev.3.7", "If lamb he/she/it bring near his gift");
+has("num.30.5", "all her vows", "against her soul", "will cleanse her");
+has("lev.8.7", "clothed him/it the undergarment");
+has("lev.1.4", "acceptable to him/it to appease concerning him/it");
+has("deut.14.21", "in milk of its mother");
+has("lev.20.24", "I will give to you her/it in property");
+has("lev.26.43", "in its being laid waste");
+// 2. A καί-joined verb gets its pronoun after another subject.
+has("lev.5.10", "and he/she/it will be forgiven to him");
+has("lev.16.13", "and he/she/it will not die");
+has("lev.4.23", "and he/she/it will offer his gift");
+has("gen.5.5", "and he/she/it died");
+lacks("gen.35.19", "he/she/it was buried");
+// 3. Subject and predicate.
+has("lev.2.1", "he/she/it is sacrifice.");
+has("lev.18.8", "he/she/it is shame of your father.");
+has("lev.18.7", "for she is your mother");
+has("lev.8.27", "brought them up removed portion");
+has("num.19.7", "And the priest will launder his garments");
+has("num.32.23", "whenever the bad overtake you");
+has("deut.19.12", "And the senate of his/its city will send");
+has("deut.4.20", "But God took you");
+// 4. Negation.
+has("deut.31.6", "nor at all will he/she/it spare you nor at all will he/she/it forsake you");
+has("deut.13.8", "nor at all will you shelter");
+has("deut.14.3", "You will not eat any abomination.");
+has("deut.4.26", "you will not spend long days");
+has("lev.27.20", "will no longer redeem at all");
+has("num.32.8", "Did your fathers not make so");
+has("num.32.18", "We will not turn back at all");
+lacks("gen.9.11", "any flesh");
+// 5. Infinitives with an accusative subject.
+has("deut.14.23", "choose his name to be called upon there");
+has("num.35.11", "the murderer to flee there");
+has("deut.4.14", "you to make them");
+// 6-7. Speech, comparatives, phrases, land, διὰ παντός, middle senses.
+has("num.30.1", "to the rulers of the tribes of Israel saying, This");
+has("deut.1.28", "mightier than you");
+has("gen.22.18", "because you obeyed my voice");
+has("num.16.33", "they perished out of [the] midst of the gathering");
+has("num.28.10", "through all");
+has("gen.12.1", "out of your land", "into the land which");
+has("lev.20.24", "You inherit their land");
+lacks("gen.1.1", "land");
+has("num.11.29", "And who may give");
+
+describe("real verses (data/, no overrides or pins)", () => {
+  for (const [ref, ...parts] of HAS) {
+    it(`${ref} has ${parts.map((p) => JSON.stringify(p)).join(", ")}`, () => {
+      const text = gen(realEnv, ref);
+      for (const p of parts) expect(text).toContain(p);
+    });
+  }
+  for (const [ref, ...parts] of LACKS) {
+    it(`${ref} lacks ${parts.map((p) => JSON.stringify(p)).join(", ")}`, () => {
+      const text = gen(realEnv, ref);
+      for (const p of parts) expect(text).not.toContain(p);
+    });
+  }
+  it("renders κύριος as a human lord with sense master", () => {
+    const o = new Map<string, Datum[]>();
+    for (const at of ["gen.39.3#4", "gen.32.4#8", "gen.24.50#8"])
+      o.set(at, readAll("(sense master)"));
+    const masterEnv = makeEnv(real.forms, real.nt, real.senses, real.phrases, o, new Map());
+    expect(gen(masterEnv, "gen.39.3")).toContain("lord knew that [the] Lord with him");
+    expect(gen(masterEnv, "gen.32.4")).toContain("to my lord Esau");
+    // master takes no supplied "[the]"
+    expect(gen(masterEnv, "gen.24.50")).not.toContain("[the] lord");
+  });
+});

@@ -62,6 +62,34 @@ describe("write", () => {
   });
 });
 
+describe("write of symbols", () => {
+  it("uses Guile 3's #{...}# where a symbol would not read back", () => {
+    const cases: [string, string][] = [
+      ["gen.1.1#1", "#{gen.1.1#1}#"],
+      ["a b", "#{a b}#"],
+      ["a}b", "#{a\\x7d;b}#"],
+      ["", "#{}#"],
+      ["1", "#{1}#"],
+      ["-", "-"],
+      ["+x", "+x"],
+      ["1a", "#{1a}#"],
+      [".", "#{.}#"],
+      ["..", ".."],
+      ["#a", "#{#a}#"],
+      ['a"b', '#{a"b}#'],
+      ["a;b", "#{a;b}#"],
+      ["a(b", "#{a\\x28;b}#"],
+      ["μή", "μή"],
+      ["x\ty", "#{x\\x9;y}#"],
+      ["-1", "#{-1}#"],
+      ["1/2", "#{1/2}#"],
+      ["come-to-be", "come-to-be"],
+    ];
+    // (each as Guile 3.0.9 writes (string->symbol s))
+    expect(cases.map(([s]) => write(new Sym(s)))).toEqual(cases.map(([, w]) => w));
+  });
+});
+
 describe("display", () => {
   it("prints strings as their text, also in a list", () => {
     // (display (list "a b" 'c 1 #f))

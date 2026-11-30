@@ -1,0 +1,668 @@
+// The scripted literal layer's command (`npm run gsb:literal -- COMMAND ...`,
+// `make gsb/literal`, `make gsb/literal/check`): generate the hyper-literal
+// English of the Old Testament (data/literal/NN-<id>/CCC.scm) from the Greek
+// tables, the form analyses, the concordance, the fixed phrases and the
+// overrides; list the data a chapter still needs (todo); check the data and
+// lint the output (check); explain one verse word by word; count what is
+// unanalyzed per book (stats); compare with the hand drafts (compare); show
+// a chapter as text (show); list the form rows that carry a sense
+// (form-senses). The rules live in ./literal.js; the formats and rules are
+// documented in data/literal/README.md.
+//
+// Ported from scripts/gsb-literal.scm and scripts/gsb-literal.sh in
+// jamesaorson/ursinia; every file written, message and exit code must stay
+// identical, with the data's directory gsb/ read as data/ and the command
+// named as it is run here (npm run gsb:literal --) where the Guile names
+// ./scripts/gsb-literal.sh, and the spelling warning naming
+// src/gsb/literal-english.ts where the Guile names scripts/lib/gsb-literal.scm.
+// The generated files' header is kept word for word as the Guile writes it
+// (it names ./scripts/gsb-literal.sh and gsb/), so the files stay byte for
+// byte those generated in ursinia. Like gsb-literal.sh it first moves to the
+// repo root; `literal` itself works under the current directory, so a test
+// can run it on a copy of the data.
+
+import { existsSync, readdirSync } from "node:fs";
+import { basename, dirname, join } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { writeIfChanged } from "./core.js";
+import { stringDowncase, stringToNumber, writeString } from "./guile.js";
+import {
+  bookField,
+  type BookRow,
+  bookFileStem,
+  type Chapter,
+  chapterArg,
+  chapterLess,
+  type Env,
+  explainVerse,
+  formKey,
+  isSentenceEnd,
+  isSuspiciousSpelling,
+  literalChapterKey,
+  literalChapterPath,
+  literalFormRows,
+  loadLiteralEnv,
+  normalizeForCompare,
+  renderVerse,
+  segmentsToSexp,
+  verbHeads,
+  verseProblems,
+  verseWarnings,
+  writeChapter,
+} from "./literal.js";
+import { type Datum, display as displayDatum, equal as equalDatum, Sym, write } from "./sexp.js";
+import {
+  checkChapter,
+  checkGlossFiles,
+  glossFiles,
+  greekTablePath,
+  literalSegments,
+  parseGlosses,
+  readBooks,
+  readForms,
+  readGlossForms,
+  readGreekTable,
+  segmentsText,
+  sortStrings,
+  type Glosses,
+  type Segment,
+  type TableVerse,
+  type WordRow,
+} from "./translation.js";
+import { isPair, isSym } from "./literal-data.js";
+
+const CMD = "npm run gsb:literal --";
+const OUT = "data/literal";
+const GLOSSES = "data/lexicon/glosses/";
+
+/** What a run printed and its exit code. */
+export interface LiteralResult {
+  stdout: string;
+  stderr: string;
+  code: number;
+}
+
+class Exit extends Error {
+  constructor(readonly code: number) {
+    super(`exit ${code}`);
+  }
+}
+
+interface Io {
+  out: string[];
+  err: string[];
+}
+
+function usage(): string {
+  return [
+    `Usage: ${CMD} COMMAND [BOOK [CHAPTER ...]]`,
+    "",
+    "Commands (BOOK is an id from data/books.tsv, e.g. gen, exod):",
+    "  generate [BOOK CHAPTER ...]  write data/literal/NN-<id>/CCC.scm; with no BOOK,",
+    "                               regenerate every chapter already there (make gsb/literal)",
+    "  todo BOOK [CHAPTER ...]      list forms with no analysis and lemmas not in the",
+    "                               concordance, with a context line, as TSV to fill in",
+    "  check [BOOK CHAPTER ...]     check the data behind the chapters (unknown forms,",
+    "                               lemmas/senses missing, article-noun disagreement)",
+    "                               and lint the generated text (make gsb/literal/check)",
+    "  compare BOOK CHAPTER         verse-by-verse against the hand draft in data/translation/",
+    "  stats BOOK ...               distinct forms and lemmas still unanalyzed per book",
+    "  explain REF                  each word of one verse (gen.1.1): reading, sense, role",
+    "  show BOOK CHAPTER [--greek]  the generated chapter as plain text (with the Greek)",
+    "  form-senses                  every form row that carries a sense (file, form, lemma, tag,",
+    "                               sense), to audit: the sense applies in every book",
+    "",
+    "Data: data/literal/forms/NN-<id>.tsv (form analyses), data/literal/overrides/NN-<id>.scm,",
+    "data/literal/phrases.scm, data/lexicon/glosses/*.scm. Formats: data/literal/README.md.",
+    "",
+  ].join("\n");
+}
+
+/** `die`: the message on stderr, exit 1. */
+function die(io: Io, msg: string): never {
+  io.err.push("gsb-literal: " + msg + "\n");
+  throw new Exit(1);
+}
+
+/** `dir-files`: DIR's files ending in SUFFIX, sorted, as paths. */
+function dirFiles(dir: string, suffix: string): string[] {
+  if (!existsSync(dir)) return [];
+  return sortStrings(readdirSync(dir).filter((f) => f.endsWith(suffix))).map((f) => dir + "/" + f);
+}
+
+// ---- Loading the data ------------------------------------------------------------
+
+/** `load-env`: the environment, or die naming the broken data. */
+function loadEnv(io: Io): Env {
+  if (!existsSync("data/greek")) die(io, "Greek tables missing (data/greek/); run `make gsb`");
+  const errors = checkGlossFiles(glossFiles().map((p): [string, Datum[]] => [p, readForms(p)]));
+  if (errors.length > 0) {
+    for (const e of errors) io.err.push(`error\t${e}\n`);
+    die(io, "fix the concordance above (data/lexicon/glosses/; `make gsb/lint` checks it)");
+  }
+  const { env, problems } = loadLiteralEnv();
+  if (problems.length > 0) {
+    for (const p of problems) io.err.push(p + "\n");
+    die(io, "fix the data files above (formats: data/literal/README.md)");
+  }
+  return env;
+}
+
+/** `find-book` */
+function findBook(io: Io, id: string): BookRow {
+  return (
+    readBooks().find((b) => bookField(b, "id") === id) ??
+    die(io, `no book ${writeString(id)} in data/books.tsv; use its id column (gen, exod, ...)`)
+  );
+}
+
+/** `chapter-verses`: the verses of chapter CHAPTER of book ID. */
+function chapterVerses(verses: TableVerse[], id: string, chapter: Chapter): TableVerse[] {
+  const prefix = `${id}.${chapter}.`;
+  return verses.filter(([ref]) => ref.startsWith(prefix));
+}
+
+/** `verse-number`: a ref's verse, a number where it reads as one. */
+function verseNumber(ref: string): number | string {
+  const parts = ref.split(".");
+  const s = parts[parts.length - 1];
+  const n = stringToNumber(s);
+  return n !== null ? n : s;
+}
+
+/** `book-verses`: BOOK's Greek table, or die. */
+function bookVerses(io: Io, book: BookRow): TableVerse[] {
+  const p = greekTablePath(book);
+  if (!existsSync(p))
+    die(io, `no Greek table ${p}; the book is not transcribed yet (or run \`make gsb\`)`);
+  return readGreekTable(p);
+}
+
+/** `parse-chapters`: a number, or the capital letter of a lettered addition (Esther A-F). */
+function parseChapters(io: Io, args: string[]): Chapter[] {
+  return args.map((a) => {
+    const c = chapterArg(a);
+    return c !== false
+      ? c
+      : die(
+          io,
+          `chapter ${writeString(a)} is not a positive number or a capital letter (Esther's additions: A-F)`
+        );
+  });
+}
+
+// ---- Generating ----------------------------------------------------------------------
+
+/** `table-lemmas`: word number → the table's lemma. */
+function tableLemmas(words: WordRow[]): Map<number | false, string> {
+  const h = new Map<number | false, string>();
+  for (const w of words) h.set(w.n, w.lemma);
+  return h;
+}
+
+/** `chapter-text`: the verses of a chapter as (number, segments), pinned verses as written. */
+function chapterText(
+  env: Env,
+  book: BookRow,
+  chapter: Chapter,
+  verses: TableVerse[]
+): [number | string, Datum[]][] {
+  const acc: [number | string, Datum[]][] = [];
+  let stop = true;
+  let prev: WordRow[] = [];
+  for (const [ref, words] of chapterVerses(verses, bookField(book, "id"), chapter)) {
+    const pin = env.pins.get(ref);
+    if (pin) {
+      // (the verse after a pin starts a sentence only if the pin's Greek ends one)
+      stop = words.length > 0 && isSentenceEnd(words[words.length - 1].post);
+      acc.push([verseNumber(ref), pin]);
+    } else {
+      // ponytail: the verse before (prev) gives a pronoun only a thing
+      // antecedent, and only when neither verse names a person
+      const [segs, fullStop] = renderVerse(env, ref, words, stop, prev);
+      stop = fullStop;
+      acc.push([verseNumber(ref), segmentsToSexp(env, segs, tableLemmas(words))]);
+    }
+    prev = words;
+  }
+  return acc;
+}
+
+const HEADER = `;; GENERATED by ./scripts/gsb-literal.sh (make gsb/literal): do not edit.
+;; Change the data instead (gsb/literal/forms, gsb/literal/overrides,
+;; gsb/literal/phrases.scm, gsb/lexicon/glosses/) and regenerate.
+;; Segment format: gsb/translation/README.md. Rules: gsb/literal/README.md.
+`;
+
+/** A chapter's generated file text (Guile: what `generate` writes). */
+export function generatedChapter(
+  env: Env,
+  book: BookRow,
+  chapter: Chapter,
+  verses: TableVerse[]
+): string {
+  return writeChapter(HEADER, chapterText(env, book, chapter, verses));
+}
+
+/** `generate`: write each chapter's file, saying whether it changed. */
+function generate(io: Io, env: Env, book: BookRow, chapters: Chapter[]): void {
+  const verses = bookVerses(io, book);
+  for (const c of chapters) {
+    const vs = chapterText(env, book, c, verses);
+    if (vs.length === 0)
+      die(io, `${bookField(book, "id")} has no chapter ${c} in ${greekTablePath(book)}`);
+    const path = literalChapterPath(book, c);
+    const status = writeIfChanged(path, writeChapter(HEADER, vs), false);
+    io.out.push(`${status === "wrote" ? "wrote" : "unchanged"} ${path}\n`);
+  }
+}
+
+/** `existing-chapters`: [book, chapters] for every chapter file already in data/literal/. */
+export function existingChapters(): [BookRow, Chapter[]][] {
+  return readBooks().flatMap((b): [BookRow, Chapter[]][] => {
+    const cs = dirFiles(OUT + "/" + bookFileStem(b), ".scm").flatMap((p) => {
+      const k = literalChapterKey(basename(p));
+      return k === false ? [] : [k];
+    });
+    return cs.length > 0 ? [[b, stableSort(cs, chapterLess)]] : [];
+  });
+}
+
+function stableSort<T>(xs: T[], less: (a: T, b: T) => boolean): T[] {
+  return [...xs].sort((a, b) => (less(a, b) ? -1 : less(b, a) ? 1 : 0));
+}
+
+/** `targets`: the chapters a command works on: every generated one, or BOOK CHAPTER .... */
+function targets(io: Io, args: string[]): [BookRow, Chapter[]][] {
+  if (args.length === 0) {
+    const ex = existingChapters();
+    if (ex.length === 0) {
+      die(io, `nothing generated yet; run ${CMD} generate gen 1 (a book id and chapters)`);
+    }
+    return ex;
+  }
+  if (args.length === 1) die(io, `give the chapters too: ${CMD} <command> ${args[0]} 1 2 3`);
+  const b = findBook(io, args[0]);
+  return [[b, parseChapters(io, args.slice(1))]];
+}
+
+// ---- todo / check ------------------------------------------------------------------------
+
+/** `verse-text`: the verse's Greek with its punctuation. */
+function verseText(words: WordRow[]): string {
+  return words.map((w) => w.pre + w.text + w.post).join(" ");
+}
+
+/** `todo`: the forms and lemmas the chapters still need, with a context line, as TSV. */
+function todo(io: Io, env: Env, book: BookRow, chapters: Chapter[]): void {
+  const verses = bookVerses(io, book);
+  const seen = new Map<string, number>();
+  const order: [string, string, string, string, string, string][] = [];
+  for (const c of chapters) {
+    for (const [ref, words] of chapterVerses(verses, bookField(book, "id"), c)) {
+      for (const [kind, at, greek, detail] of verseProblems(env, ref, words)) {
+        if (!["unknown-form", "lemma-not-in-glosses", "no-such-sense"].includes(kind)) continue;
+        const k = JSON.stringify([kind, formKey(greek), detail]);
+        if (!seen.has(k)) order.push([k, kind, at, greek, detail, verseText(words)]);
+        seen.set(k, 1 + (seen.get(k) ?? 0));
+      }
+    }
+  }
+  io.out.push("kind\tform\tcount\ttable-lemma\tfirst\tcontext\n");
+  for (const [k, kind, at, greek, detail, ctx] of order) {
+    io.out.push(`${kind}\t${greek}\t${seen.get(k)}\t${detail}\t${at}\t${ctx}\n`);
+  }
+}
+
+/**
+ * `lint-generated`: check-chapter errors for a generated chapter (readable
+ * layer not required); GLOSSES and VERSES are read once by the caller.
+ */
+function lintGenerated(
+  glosses: Glosses,
+  verses: TableVerse[],
+  book: BookRow,
+  chapter: Chapter
+): string[] {
+  const path = literalChapterPath(book, chapter);
+  const forms = readForms(path).map((f) =>
+    isPair(f) && isSym(f[0], "verse") && f.length >= 2
+      ? [...f, [new Sym("readable"), "generated"]]
+      : f
+  );
+  return checkChapter(path, bookField(book, "id"), chapter, forms, verses, glosses);
+}
+
+type EnglishProblem = [
+  level: "error" | "warning",
+  kind: string,
+  ref: string,
+  text: string,
+  detail: string,
+];
+
+/**
+ * `english-problems`: a word doubled inside one segment ("came back back")
+ * is an error; a suspicious -ing/-ed spelling a warning.
+ */
+function englishProblems(heads: Set<string>, book: BookRow, chapter: Chapter): EnglishProblem[] {
+  return readForms(literalChapterPath(book, chapter)).flatMap((f): EnglishProblem[] => {
+    if (!(isPair(f) && isSym(f[0], "verse") && f.length >= 2)) return [];
+    const ref = `${bookField(book, "id")}.${chapter}.${displayNum(f[1])}`;
+    const items = f.slice(2);
+    const segs = literalItems(items).filter(
+      (s): s is Datum[] => isPair(s) && typeof s[0] === "string"
+    );
+    return segs.flatMap((s): EnglishProblem[] => {
+      const text = s[0] as string;
+      const ws = Array.from(stringDowncaseLetters(text));
+      let doubled: string | false = false;
+      for (let k = 0; k + 1 < ws.length; k++) {
+        if (ws[k] === ws[k + 1]) {
+          doubled = ws[k];
+          break;
+        }
+      }
+      return [
+        ...(doubled !== false
+          ? [
+              [
+                "error",
+                "doubled-word",
+                ref,
+                text,
+                `${writeString(doubled)} twice in one segment; write a (verb ...) field's past forms once (data/literal/README.md)`,
+              ] as EnglishProblem,
+            ]
+          : []),
+        ...ws
+          .filter((w) => isSuspiciousSpelling(heads, w))
+          .map((w): EnglishProblem => [
+            "warning",
+            "spelling",
+            ref,
+            text,
+            `${writeString(w)}: a longer verb ending consonant-vowel-consonant; if its stress is final add it to DOUBLE, else to STRESS_INITIAL (src/gsb/literal-english.ts)`,
+          ]),
+      ];
+    });
+  });
+}
+
+const displayNum = (d: Datum): string => displayDatum(d);
+/** `(string-tokenize (string-downcase text) char-set:letter)` */
+function stringDowncaseLetters(text: string): string[] {
+  return stringDowncase(text).match(/\p{L}+/gu) ?? [];
+}
+
+/** `check`: errors fail; warnings are listed. */
+function check(io: Io, env: Env, tgts: [BookRow, Chapter[]][]): void {
+  let problems = 0;
+  let warnings = 0;
+  const heads = verbHeads(env);
+  const glosses = parseGlosses(readGlossForms());
+  const problem = (line: string) => {
+    problems++;
+    io.out.push("error\t" + line + "\n");
+  };
+  const warning = (line: string) => {
+    warnings++;
+    io.out.push("warning\t" + line + "\n");
+  };
+  for (const [book, chapters] of tgts) {
+    const verses = bookVerses(io, book);
+    for (const c of chapters) {
+      let prev: WordRow[] = [];
+      for (const [ref, words] of chapterVerses(verses, bookField(book, "id"), c)) {
+        if (env.pins.get(ref)) {
+          warning(
+            `pinned-verse\t${ref}\t\tcheck it still matches the rules (data/literal/overrides)`
+          );
+        } else {
+          for (const [kind, at, greek, detail] of verseProblems(env, ref, words)) {
+            problem(`${kind}\t${at}\t${greek}\t${detail}`);
+          }
+          for (const [kind, at, greek, detail] of verseWarnings(env, ref, words, prev)) {
+            warning(`${kind}\t${at}\t${greek}\t${detail}`);
+          }
+        }
+        prev = words;
+      }
+      const path = literalChapterPath(book, c);
+      if (existsSync(path)) {
+        for (const e of lintGenerated(glosses, verses, book, c)) problem(`lint\t${e}`);
+        for (const [level, kind, ref, text, detail] of englishProblems(heads, book, c)) {
+          (level === "error" ? problem : warning)(
+            `${kind}\t${ref}\t${writeString(text)}\t${detail}`
+          );
+        }
+      } else {
+        problem(`not-generated\t${path}\trun ${CMD} generate ${bookField(book, "id")} ${c}`);
+      }
+    }
+  }
+  if (problems > 0) {
+    io.err.push(
+      `gsb-literal: ${problems} error(s), ${warnings} warning(s); add analyses with \`todo\`, glosses to ${GLOSSES}, or overrides (data/literal/README.md)\n`
+    );
+    throw new Exit(1);
+  }
+  io.out.push(
+    `gsb-literal: data and generated text pass (${warnings} warning${warnings === 1 ? "" : "s"} above; review them)\n`
+  );
+}
+
+// ---- compare -------------------------------------------------------------------------------
+
+/** `literal-text`: a verse's literal layer as plain text. */
+function literalText(items: Datum[]): string {
+  return segmentsText(literalSegments(items).filter(isPair) as Segment[]);
+}
+
+/** The literal item's contents of a verse's items (assq-ref, else the first (literal ...) item). */
+function literalItems(items: Datum[]): Datum[] {
+  for (const it of items) {
+    if (!isPair(it)) throw new TypeError(`assq-ref: not an association list: ${write(items)}`);
+    if (isSym(it[0], "literal")) return it.slice(1);
+  }
+  return [];
+}
+
+/** `compare`: verse by verse against the hand draft in data/translation/. */
+function compare(io: Io, book: BookRow, chapter: Chapter): void {
+  const stem = typeof chapter === "number" ? String(chapter).padStart(3, "0") : chapter;
+  const handPath = `data/translation/${bookFileStem(book)}/${stem}.scm`;
+  const genPath = literalChapterPath(book, chapter);
+  if (!existsSync(handPath)) die(io, `no hand draft ${handPath} to compare with`);
+  if (!existsSync(genPath)) {
+    die(io, `${genPath} not generated; run ${CMD} generate ${bookField(book, "id")} ${chapter}`);
+  }
+  const byNum = (path: string): [Datum, string][] =>
+    readForms(path).flatMap((f): [Datum, string][] =>
+      isPair(f) && isSym(f[0], "verse") && f.length >= 2
+        ? [[f[1], literalText(literalItems(f.slice(2)))]]
+        : []
+    );
+  const hand = byNum(handPath);
+  const gen = byNum(genPath);
+  const counts = new Map<string, number>();
+  for (const [n, g] of gen) {
+    const found = hand.find(([m]) => equalDatum(m, n));
+    const h = found ? found[1] : "";
+    const kind =
+      g === h
+        ? "identical"
+        : normalizeForCompare(g, false) === normalizeForCompare(h, false)
+          ? "punctuation-brackets"
+          : normalizeForCompare(g, true) === normalizeForCompare(h, true)
+            ? "supplied-words"
+            : "differs";
+    counts.set(kind, 1 + (counts.get(kind) ?? 0));
+    io.out.push(`${chapter}:${displayNum(n)} ${kind}\n  hand: ${h}\n  gen:  ${g}\n`);
+  }
+  io.out.push(
+    `\nsummary ${bookField(book, "id")} ${chapter}: ${[
+      "identical",
+      "punctuation-brackets",
+      "supplied-words",
+      "differs",
+    ]
+      .map((k) => `${counts.get(k) ?? 0} ${k}`)
+      .join(", ")}\n`
+  );
+}
+
+// ---- stats ----------------------------------------------------------------------------------
+
+/** `stats`: distinct forms and lemmas still unanalyzed per book. */
+function stats(io: Io, env: Env, ids: string[]): void {
+  for (const id of ids) {
+    const book = findBook(io, id);
+    const verses = bookVerses(io, book);
+    const forms = new Set<string>();
+    const lemmas = new Set<string>();
+    let tokens = 0;
+    let unknown = 0;
+    for (const [ref, words] of verses) {
+      for (const [kind, , greek, detail] of verseProblems(env, ref, words)) {
+        if (kind === "unknown-form") {
+          unknown++;
+          forms.add(formKey(greek));
+        } else if (kind === "lemma-not-in-glosses") lemmas.add(detail);
+      }
+      tokens += words.length;
+    }
+    io.out.push(
+      `${id}\ttokens ${tokens}\tunanalyzed tokens ${unknown}\tdistinct unanalyzed forms ${forms.size}\tlemmas not in glosses ${lemmas.size}\n`
+    );
+  }
+}
+
+// ---- main -----------------------------------------------------------------------------------
+
+/**
+ * The command's main: run it with ARGS (the command line after the program
+ * name) on the data under the current directory.
+ */
+export function literal(args: string[]): LiteralResult {
+  const io: Io = { out: [], err: [] };
+  const result = (code: number): LiteralResult => ({
+    stdout: io.out.join(""),
+    stderr: io.err.join(""),
+    code,
+  });
+  try {
+    main(io, args);
+    return result(0);
+  } catch (e) {
+    if (e instanceof Exit) return result(e.code);
+    throw e;
+  }
+}
+
+function main(io: Io, args: string[]): void {
+  const [cmd, ...rest] = args;
+  if (args.length === 0 || ["-h", "--help", "help"].includes(cmd)) {
+    io.out.push(usage());
+    throw new Exit(args.length === 0 ? 2 : 0);
+  }
+  switch (cmd) {
+    case "generate": {
+      const env = loadEnv(io);
+      for (const [b, cs] of targets(io, rest)) generate(io, env, b, cs);
+      return;
+    }
+    case "todo": {
+      if (rest.length === 0) die(io, `todo needs a book: ${CMD} todo gen 4`);
+      const b = findBook(io, rest[0]);
+      const env = loadEnv(io);
+      const cs =
+        rest.length === 1
+          ? dedupe(
+              bookVerses(io, b).flatMap(([ref]) => {
+                const c = chapterArg(ref.split(".")[1]);
+                return c === false ? [] : [c];
+              })
+            )
+          : parseChapters(io, rest.slice(1));
+      todo(io, env, b, cs);
+      return;
+    }
+    case "check":
+      check(io, loadEnv(io), targets(io, rest));
+      return;
+    case "compare":
+      if (rest.length !== 2) die(io, `compare needs a book and one chapter: ${CMD} compare gen 1`);
+      {
+        loadEnv(io);
+        const b = findBook(io, rest[0]);
+        compare(io, b, parseChapters(io, [rest[1]])[0]);
+      }
+      return;
+    case "stats":
+      if (rest.length > 0) {
+        stats(io, loadEnv(io), rest);
+        return;
+      }
+      break;
+    case "form-senses":
+      if (rest.length === 0) {
+        const { rows } = literalFormRows();
+        io.out.push("file\tform\tlemma\ttag\tsense\n");
+        for (const [path, form, lemma, tag, sense] of rows) {
+          if (sense !== "") io.out.push(`${basename(path)}\t${form}\t${lemma}\t${tag}\t${sense}\n`);
+        }
+        return;
+      }
+      break;
+    case "explain": {
+      if (rest.length !== 1) die(io, `explain needs one verse reference: ${CMD} explain gen.1.1`);
+      const ref = rest[0];
+      const id = ref.split(".")[0];
+      const found = bookVerses(io, findBook(io, id)).find(([r]) => r === ref);
+      const words = found ? found[1] : die(io, `no verse ${ref} in the Greek table`);
+      io.out.push("n\tgreek\tlemma\ttag\tsense\trole\thelper\n");
+      for (const l of explainVerse(loadEnv(io), ref, words)) io.out.push(l + "\n");
+      return;
+    }
+    case "show": {
+      if (rest.length < 2) die(io, `show needs a book and chapter: ${CMD} show gen 5 [--greek]`);
+      const [id, c, ...flags] = rest;
+      const book = findBook(io, id);
+      const chapter = parseChapters(io, [c])[0];
+      const path = literalChapterPath(book, chapter);
+      const verses = bookVerses(io, book);
+      if (!existsSync(path)) die(io, `${path} not generated; run ${CMD} generate ${id} ${chapter}`);
+      for (const f of readForms(path)) {
+        if (!(isPair(f) && isSym(f[0], "verse") && f.length >= 2)) continue;
+        const n = displayNum(f[1]);
+        if (flags.includes("--greek")) {
+          const v = verses.find(([r]) => r === `${id}.${chapter}.${n}`);
+          io.out.push(`${chapter}:${n} ${verseText(v ? v[1] : [])}\n`);
+        }
+        const lit = f.slice(2).find((i) => isPair(i) && isSym(i[0], "literal")) as
+          Datum[] | undefined;
+        if (!lit) throw new TypeError("show: a verse with no (literal ...)");
+        io.out.push(`${chapter}:${n} ${literalText(lit.slice(1))}\n`);
+      }
+      return;
+    }
+  }
+  io.err.push(`gsb-literal: unknown command ${writeString(cmd)}\n\n`);
+  io.err.push(usage());
+  throw new Exit(2);
+}
+
+function dedupe<T>(xs: T[]): T[] {
+  const out: T[] = [];
+  for (const x of xs) if (!out.includes(x)) out.push(x);
+  return out;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  process.chdir(join(dirname(fileURLToPath(import.meta.url)), "..", ".."));
+  const { stdout, stderr, code } = literal(process.argv.slice(2));
+  process.stdout.write(stdout);
+  process.stderr.write(stderr);
+  process.exitCode = code;
+}
