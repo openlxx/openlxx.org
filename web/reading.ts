@@ -1,6 +1,6 @@
 // The reading text's pages from the database (build/gsb/gsb.sqlite): the
-// Old Testament books and every transcribed chapter, with the literal
-// English beside the Greek. Run at build time by web/prerender.ts.
+// Old Testament books and every transcribed chapter, with the literal and
+// readable English beside the Greek. Run at build time by web/prerender.ts.
 import * as sqlite from "sqlite";
 import sqlite3 from "sqlite3";
 import {
@@ -27,6 +27,7 @@ interface VerseRow {
   verse: string;
   greek: string;
   english: string | null;
+  readable: string | null;
   status: string | null;
 }
 
@@ -41,10 +42,11 @@ export async function readReading(path: string): Promise<{ books: Book[]; chapte
       "SELECT id, slug, english, greek, role, notes FROM books WHERE testament = 'OT' ORDER BY ord"
     );
     const verseRows = await db.all<VerseRow[]>(
-      `SELECT v.book, CAST(v.chapter AS TEXT) AS chapter, v.verse, v.greek, t.text AS english, t.status
+      `SELECT v.book, CAST(v.chapter AS TEXT) AS chapter, v.verse, v.greek, t.text AS english, r.text AS readable, t.status
        FROM verses v
        JOIN books b ON b.id = v.book AND b.testament = 'OT'
        LEFT JOIN translation t ON t.ref = v.ref AND t.layer = 'literal'
+       LEFT JOIN translation r ON r.ref = v.ref AND r.layer = 'readable'
        ORDER BY v.id`
     );
     return assemble(bookRows, verseRows);
@@ -85,6 +87,7 @@ export function assemble(
         verse: v.verse,
         greek: v.greek,
         english: v.english,
+        readable: v.readable,
         draft: v.status !== "reviewed",
       });
     });

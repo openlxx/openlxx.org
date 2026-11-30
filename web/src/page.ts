@@ -32,6 +32,8 @@ export interface Verse {
   greek: string;
   /** The literal English; null while the verse is not yet translated. */
   english: string | null;
+  /** The readable English; null where it isn't done yet (all but Genesis 1-3 so far). */
+  readable: string | null;
   draft: boolean;
 }
 
@@ -94,6 +96,7 @@ export interface StudyVerse {
   anchor: string;
   verse: string;
   english: string | null;
+  readable: string | null;
   draft: boolean;
   words: StudyWord[];
   /** The literal English cut into segments, each with the Greek words (n) it translates. */

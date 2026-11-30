@@ -24,6 +24,29 @@ describe("the reading text from the database", () => {
     expect(chapter.next?.href).toBe("/read/genesis/2/");
   });
 
+  it("renders both English layers, or a note where the readable isn't done", () => {
+    const render = (title: string) =>
+      renderToString(
+        <App
+          page={{ kind: "chapter", chapter: reading.chapters.find((c) => c.title === title)! }}
+        />
+      );
+    const genesis1 = render("Genesis 1");
+    expect(genesis1).toContain(
+      '<p class="en lit">In beginning God made the heaven and the earth.</p>'
+    );
+    expect(genesis1).toContain(
+      '<p class="en rd">In the beginning God made the heaven and the earth.</p>'
+    );
+    expect(genesis1).toContain('name="layer" value="both"');
+    expect(genesis1).not.toContain("isn&#x27;t done yet");
+    const genesis4 = render("Genesis 4");
+    expect(genesis4).not.toContain('class="en rd"');
+    expect(genesis4).toContain(
+      '<p class="note layer-note">The readable English isn&#x27;t done yet for this chapter, so the literal is shown.</p>'
+    );
+  });
+
   it("keeps Esther's lettered chapters in Swete's order", () => {
     const esther = reading.books.find((b) => b.slug === "esther")!;
     expect(esther.chapters.map((c) => c.label).join(" ")).toBe("A 1 2 3 B 4 C D 5 6 7 8 E 9 10 F");
