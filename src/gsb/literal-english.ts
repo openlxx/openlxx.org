@@ -189,7 +189,9 @@ const STRESS_INITIAL = (
   "fasten fatten fester filter flatter flutter foster garner glisten glower hammer hearten " +
   "hinder lengthen lessen lighten lower madden overmaster pamper parcel pilfer pummel " +
   "quicken rafter reason rumor sever shudder siphon slacken slander soften stammer " +
-  "stiffen thunder timber trigger usher vomit whisper wither"
+  "stiffen thunder timber trigger usher vomit whisper wither " +
+  // Psalms of Solomon
+  "level"
 ).split(" ");
 
 const isVowel = (c: string | undefined): boolean =>
