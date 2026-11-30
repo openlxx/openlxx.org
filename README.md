@@ -20,7 +20,7 @@ The server side started from a TypeScript service template: Express, SQLite,
 Vitest, and a `Makefile` that covers everything from `make setup` to
 `make deploy`.
 
-Run `make` to see every target.
+Run `make` to see every target. Agents start with [`AGENTS.md`](AGENTS.md).
 
 ```sh
 make setup   # install nvm, Node, and dependencies
