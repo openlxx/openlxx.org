@@ -880,7 +880,8 @@ tbody tr:last-child td {
 
 /* ---- Concordance (/concordance/) ------------------------------------ */
 
-.concordance .meta {
+.concordance .meta,
+.listen .meta {
   font-family: var(--sans);
   font-size: 0.875rem;
   color: var(--text-secondary);
@@ -944,10 +945,34 @@ tbody tr:last-child td {
   min-height: 1.75rem;
 }
 /* Shown by main.tsx once it can play. */
-.text-button[hidden] {
+button[hidden] {
   display: none;
 }
 .concordance .say .error {
+  margin: 0;
+}
+
+/* ---- Listen (/listen/) ---------------------------------------------- */
+
+.listen-words {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: 0.25rem var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+.listen-words li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 0.5rem;
+  min-height: 2.75rem;
+}
+.listen-words [lang="grc"] {
+  font-size: 1.1875rem;
+}
+.listen .error {
+  flex-basis: 100%;
   margin: 0;
 }
 

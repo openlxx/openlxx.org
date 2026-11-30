@@ -25,7 +25,7 @@ npm run gsb:audio -- say ἀρχή κήτη   # IPA, espeak-ng phonemes, file na
 | `data/audio/word/*.mp3` | the audio |
 | `data/audio/words.tsv` | generated: what each file was made from (phonemes and settings), so a run remakes only what changed |
 | `data/audio/NN-<book>.tsv` on the site | written by `make gsb/site` (in ursinia; the site is not ported here): each word and lemma of one book, as printed, with its IPA and file, where the file exists; the popup reads its book's file |
-| `study/listen/` on the site | written by `make gsb/site` (in ursinia): each sound rule with the most used words that follow it, to check the audio by ear (rules listed in `%listen-rules` in `scripts/gsb-site.scm`; keep them in step with this file) |
+| `/listen/` on the site | `web/listen.ts`, run by `npm run build`: each sound rule with the most used words that follow it, to check the audio by ear (the letter rules come from the tables in `src/gsb/koine.ts`; the rules that depend on context are listed in `web/listen.ts`, so keep those in step) |
 
 ## Keys: which spellings share a file
 
