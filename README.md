@@ -29,10 +29,13 @@ make check   # lint and typecheck
 The pages are React, in `web/`, built by Vite and prerendered to static HTML
 (`web/prerender.ts`), so they read completely without JavaScript; the Express
 server (`src/main.ts`) serves them from `build/web/`. The homepage's progress
-numbers are read from `data/` at build time.
+numbers are read from `data/` at build time, and the reading text (`/read/`,
+`/read/<book>/`, `/read/<book>/<chapter>/`) from the database,
+`build/gsb/gsb.sqlite`.
 
 ```sh
-npm run build       # the server and the site
+make build          # the database (make gsb/db), the server and the site
+npm run build       # the server and the site, once the database is built
 npm run dev:web     # the site alone, with live reload
 ```
 

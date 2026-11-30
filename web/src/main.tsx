@@ -1,12 +1,12 @@
 import { hydrateRoot } from "react-dom/client";
 import { App } from "./App";
-import type { Stats } from "./stats";
+import type { Page } from "./page";
 import "./styles.css";
 
 declare global {
   interface Window {
-    __STATS__: Stats;
+    __PAGE__: Page;
   }
 }
 
-hydrateRoot(document.getElementById("root")!, <App stats={window.__STATS__} />);
+hydrateRoot(document.getElementById("root")!, <App page={window.__PAGE__} />);
