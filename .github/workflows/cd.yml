@@ -1,18 +1,24 @@
-# Continuous Deployment — DISABLED BY DEFAULT.
+# Continuous Deployment of openlxx.org.
 #
-# This workflow ships inert, so a fresh copy of the template never tries to
-# deploy anywhere. The job is gated on the `CD_ENABLED` repository variable, so
-# until you set it to `true` the runs show up in the Actions tab as skipped.
+# Every push to main deploys over SSH to the server, which runs `make deploy`
+# (see "Deployment" in the README). It needs no repository variables: the
+# defaults below are the real ones. It needs one secret before it deploys
+# anything:
 #
-# To turn it on, see "Deployment" in the README. In short:
+#   SSH_PRIVATE_KEY   the private half of the deploy user's key (the public
+#                     half was given to etc/bootstrap.sh on the server)
 #
-#   1. Point DNS at your server and give it a deploy user with NOPASSWD sudo.
-#   2. Add the secrets and variables listed below.
-#   3. Set the `CD_ENABLED` repository variable to `true`.
+# Until that secret exists, every run skips the deploy with a notice. Optional:
 #
-# Every default below is a placeholder. `example.com` is NOT your server:
-# replace SERVER_NAME and SSH_HOST with your own hostname, or the deploy will
-# fail trying to reach a domain you do not own.
+#   SSH_KNOWN_HOSTS   secret, the output of `ssh-keyscan -H openlxx.org`, to pin
+#                     the host key (without it the key is trusted on first use
+#                     each run, with a warning)
+#   SSH_HOST          variable, to deploy to an address other than openlxx.org
+#                     (e.g. the server's IP before DNS points at it)
+#   CERTBOT_EMAIL     variable, for Let's Encrypt expiry notices
+#   CD_ENABLED        variable, set to `false` to stop deploying
+#   SSH_USER, SERVER_NAME, DEPLOY_DIR, APP_PORT   variables, to override the
+#                     defaults below
 
 name: Continuous Deployment
 
@@ -35,32 +41,43 @@ jobs:
   cd:
     runs-on: ubuntu-latest
 
-    # The kill switch. Set the CD_ENABLED repository variable to 'true' to
-    # enable deploys, or delete this line once the repo is really deploying.
-    if: vars.CD_ENABLED == 'true'
+    # The off switch: set the CD_ENABLED repository variable to 'false'.
+    if: vars.CD_ENABLED != 'false'
 
     environment:
       name: prod
       # Shown as the deployment link on the repository's environments page.
-      url: https://${{ vars.SERVER_NAME || 'example.com' }}
+      url: https://${{ vars.SERVER_NAME || 'openlxx.org' }}
 
     env:
-      # CHANGE ME: every one of these is a placeholder. Set them as repository
-      # variables rather than editing this file, so merges from the template
-      # stay clean.
       SSH_USER: ${{ vars.SSH_USER || 'deploy' }}
-      SSH_HOST: ${{ vars.SSH_HOST || 'example.com' }}
-      SERVER_NAME: ${{ vars.SERVER_NAME || 'example.com' }}
-      DEPLOY_DIR: ${{ vars.DEPLOY_DIR || '/srv/app' }}
+      SSH_HOST: ${{ vars.SSH_HOST || vars.SERVER_NAME || 'openlxx.org' }}
+      SERVER_NAME: ${{ vars.SERVER_NAME || 'openlxx.org' }}
+      DEPLOY_DIR: ${{ vars.DEPLOY_DIR || '/srv/openlxx' }}
       APP_PORT: ${{ vars.APP_PORT || '3000' }}
+      CERTBOT_EMAIL: ${{ vars.CERTBOT_EMAIL || '' }}
 
     steps:
+      - name: Check for the deploy key
+        id: ready
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+        run: |
+          if [ -n "$SSH_PRIVATE_KEY" ]; then
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::No SSH_PRIVATE_KEY secret yet, so nothing was deployed. Set up the server with etc/bootstrap.sh and add the secret (see the README)."
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Set up SSH agent
+        if: steps.ready.outputs.deploy == 'true'
         uses: webfactory/ssh-agent@v0.10.0
         with:
           ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
 
       - name: Trust the deploy host
+        if: steps.ready.outputs.deploy == 'true'
         env:
           SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
         run: |
@@ -77,6 +94,7 @@ jobs:
           chmod 600 ~/.ssh/known_hosts
 
       - name: Deploy
+        if: steps.ready.outputs.deploy == 'true'
         env:
           REPO_URL: https://github.com/${{ github.repository }}.git
         run: |
@@ -96,5 +114,6 @@ jobs:
               DEPLOY_BRANCH=main \
               DEPLOY_DIR="$DEPLOY_DIR" \
               SERVER_NAME="$SERVER_NAME" \
-              APP_PORT="$APP_PORT"
+              APP_PORT="$APP_PORT" \
+              CERTBOT_EMAIL="$CERTBOT_EMAIL"
           EOF
