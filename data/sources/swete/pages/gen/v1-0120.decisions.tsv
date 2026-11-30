@@ -2,7 +2,7 @@ book	scan	leaf	line	reading_a	reading_b	reading_c_first	chosen	basis
 gen	theoldtestamenti00unknuoft	120	1	Ἀναστὰς	Ἀναστὰς	Ἀναστὰς	Ἀναστὰς	image (3x): breathing as printed (smooth on Ἀ/Ἰ/Ἐ, rough on Ἵ)
 gen	theoldtestamenti00unknuoft	120	2	Ti	Τί	Τί	Τί	class R5: Latin-letter substitution in OCR; c read from the image strip
 gen	theoldtestamenti00unknuoft	120	2	ἀνταπεδώκατέ	ἀνταπεδώκατέ	ἀνταπεδώκατέ	ἀνταπεδώκατέ	image (3x): acute before enclitic
-gen	theoldtestamenti00unknuoft	120	3	εν	καλῶν +;	καλῶν;	καλῶν;	image (3x): question mark after the word (printed with thin space)
+gen	theoldtestamenti00unknuoft	120	3	εν	καλῶν;	καλῶν;	καλῶν;	image (3x): question mark after the word (printed with thin space)
 gen	theoldtestamenti00unknuoft	120	3	ῳ	ἵνα	ἵνα	ἵνα	class R6 (OCR letters differ): the other OCR reading agrees with c
 gen	theoldtestamenti00unknuoft	120	3	πσινει	τί	τί	τί	class R6 (OCR letters differ): the other OCR reading agrees with c
 gen	theoldtestamenti00unknuoft	120	3	O	ἐκλέψατέ	ἐκλέψατέ	ἐκλέψατέ	image (3x): acute before enclitic
@@ -10,8 +10,8 @@ gen	theoldtestamenti00unknuoft	120	3	Kuplos	μου	μου	μου	class R5: Latin
 gen	theoldtestamenti00unknuoft	120	3	∅	τὸ	τὸ	τὸ	class R0: OCR lost the word in extraction; c read from the image strip
 gen	theoldtestamenti00unknuoft	120	3	∅	κόνδυ	κόνδυ	κόνδυ	class R0: OCR lost the word in extraction; c read from the image strip
 gen	theoldtestamenti00unknuoft	120	3	∅	τὸ	τὸ	τὸ	class R0: OCR lost the word in extraction; c read from the image strip
-gen	theoldtestamenti00unknuoft	120	3	∅	ἀργυροῦν	ἀργυροῦν;	ἀργυροῦν;	image (3x): question mark after the word (printed with thin space)
-gen	theoldtestamenti00unknuoft	120	3	∅	; +δοὺ	οὐ	οὐ	image (3x): superscript 5 then οὐ
+gen	theoldtestamenti00unknuoft	120	3	∅	ἀργυροῦν;	ἀργυροῦν;	ἀργυροῦν;	image (3x): question mark after the word (printed with thin space)
+gen	theoldtestamenti00unknuoft	120	3	∅	δοὺ	οὐ	οὐ	image (3x): superscript 5 then οὐ
 gen	theoldtestamenti00unknuoft	120	3	∅	τοῦτό	τοῦτό	τοῦτό	image (3x): acute before enclitic
 gen	theoldtestamenti00unknuoft	120	3	∅	ἐστιν	ἐστιν	ἐστιν	class R0: OCR lost the word in extraction; c read from the image strip
 gen	theoldtestamenti00unknuoft	120	4	∅	ἐν	ἐν	ἐν	class R0: OCR lost the word in extraction; c read from the image strip
@@ -40,7 +40,7 @@ gen	theoldtestamenti00unknuoft	120	7	παισίν	παισίν	παισίν	πα
 gen	theoldtestamenti00unknuoft	120	8	τοῦτο.	τοῦτο. +δ	τοῦτο.	τοῦτο.	class R3: OCR appended accent-row or margin junk; c read from the image strip
 gen	theoldtestamenti00unknuoft	120	9	Xavaav,	Χανάαν,	Χανάαν,	Χανάαν,	class R5: Latin-letter substitution in OCR; c read from the image strip
 gen	theoldtestamenti00unknuoft	120	10	χρυσίον	χρυσίον	χρυσίον;	χρυσίον;	image (3x): question mark after the word (printed with thin space)
-gen	theoldtestamenti00unknuoft	120	10	; +ϑπαρ᾽	; +ϑπαρ᾽	παρ᾽	παρ᾽	image (3x): superscript 9 then παρ᾽
+gen	theoldtestamenti00unknuoft	120	10	ϑπαρ᾽	ϑπαρ᾽	παρ᾽	παρ᾽	image (3x): superscript 9 then παρ᾽
 gen	theoldtestamenti00unknuoft	120	11	ἀποθνησκέτω-"	ἀποθνησκέτω"	ἀποθνησκέτω·	ἀποθνησκέτω·	image (3x): ano teleia
 gen	theoldtestamenti00unknuoft	120	11	ἡμῶν.	ἡμῶν. +Ιο	ἡμῶν.	ἡμῶν.	class R3: OCR appended accent-row or margin junk; c read from the image strip
 gen	theoldtestamenti00unknuoft	120	12	viv	νῦν	νῦν	νῦν	class R5: Latin-letter substitution in OCR; c read from the image strip
@@ -78,7 +78,7 @@ gen	theoldtestamenti00unknuoft	120	23	v	τῷ	τῷ	τῷ	class R5: Latin-letter
 gen	theoldtestamenti00unknuoft	120	23	∅	κυρίῳ	κυρίῳ	κυρίῳ	class R0: OCR lost the word in extraction; c read from the image strip
 gen	theoldtestamenti00unknuoft	120	23	ἢ +io ἢ	ἢ	ἢ	ἢ	class R3: OCR appended accent-row or margin junk; c read from the image strip
 gen	theoldtestamenti00unknuoft	120	23	λαλήσω	λαλήσωμεν	λαλήσωμεν	λαλήσωμεν	class R6 (OCR letters differ): the other OCR reading agrees with c
-gen	theoldtestamenti00unknuoft	120	23	δικαιωθῶμεν +;	και +μεν;	δικαιωθῶμεν;	δικαιωθῶμεν;	image (3x): question mark after the word (printed with thin space)
+gen	theoldtestamenti00unknuoft	120	23	δικαιωθῶμεν;	και +μεν;	δικαιωθῶμεν;	δικαιωθῶμεν;	image (3x): question mark after the word (printed with thin space)
 gen	theoldtestamenti00unknuoft	120	24	σου"	σου"	σου·	σου·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
 gen	theoldtestamenti00unknuoft	120	24	ἰδού	ἰδού	ἰδού	ἰδού	image (3x): acute before enclitic
 gen	theoldtestamenti00unknuoft	120	25	"1εἶπεν	εἶπεν	εἶπεν	εἶπεν	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
