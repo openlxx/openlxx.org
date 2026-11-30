@@ -25,7 +25,7 @@ import { existsSync, readdirSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { writeIfChanged } from "./core.js";
-import { stringDowncase, stringToNumber, writeString } from "./guile.js";
+import { stringDowncase, stringToNumber } from "./guile.js";
 import {
   bookField,
   type BookRow,
@@ -58,6 +58,7 @@ import {
   greekTablePath,
   literalSegments,
   parseGlosses,
+  quote,
   readBooks,
   readGlossFile,
   readGlosses,
@@ -152,7 +153,7 @@ function loadEnv(io: Io): Env {
 function findBook(io: Io, id: string): BookRow {
   return (
     readBooks().find((b) => bookField(b, "id") === id) ??
-    die(io, `no book ${writeString(id)} in data/books.tsv; use its id column (gen, exod, ...)`)
+    die(io, `no book ${quote(id)} in data/books.tsv; use its id column (gen, exod, ...)`)
   );
 }
 
@@ -186,7 +187,7 @@ function parseChapters(io: Io, args: string[]): Chapter[] {
       ? c
       : die(
           io,
-          `chapter ${writeString(a)} is not a positive number or a capital letter (Esther's additions: A-F)`
+          `chapter ${quote(a)} is not a positive number or a capital letter (Esther's additions: A-F)`
         );
   });
 }
@@ -367,7 +368,7 @@ function englishProblems(heads: Set<string>, book: BookRow, chapter: Chapter): E
                 "doubled-word",
                 ref,
                 text,
-                `${writeString(doubled)} twice in one segment; write a (verb ...) field's past forms once (data/literal/README.md)`,
+                `${quote(doubled)} twice in one segment; write each form of a sense's verb: [...] once (data/literal/README.md)`,
               ] as EnglishProblem,
             ]
           : []),
@@ -378,7 +379,7 @@ function englishProblems(heads: Set<string>, book: BookRow, chapter: Chapter): E
             "spelling",
             ref,
             text,
-            `${writeString(w)}: a longer verb ending consonant-vowel-consonant; if its stress is final add it to DOUBLE, else to STRESS_INITIAL (src/gsb/literal-english.ts)`,
+            `${quote(w)}: a longer verb ending consonant-vowel-consonant; if its stress is final add it to DOUBLE, else to STRESS_INITIAL (src/gsb/literal-english.ts)`,
           ]),
       ];
     });
@@ -427,9 +428,7 @@ function check(io: Io, env: Env, tgts: [BookRow, Chapter[]][]): void {
       if (existsSync(path)) {
         for (const e of lintGenerated(glosses, verses, book, c)) problem(`lint\t${e}`);
         for (const [level, kind, ref, text, detail] of englishProblems(heads, book, c)) {
-          (level === "error" ? problem : warning)(
-            `${kind}\t${ref}\t${writeString(text)}\t${detail}`
-          );
+          (level === "error" ? problem : warning)(`${kind}\t${ref}\t${quote(text)}\t${detail}`);
         }
       } else {
         problem(`not-generated\t${path}\trun ${CMD} generate ${bookField(book, "id")} ${c}`);
@@ -629,7 +628,7 @@ function main(io: Io, args: string[]): void {
       return;
     }
   }
-  io.err.push(`gsb-literal: unknown command ${writeString(cmd)}\n\n`);
+  io.err.push(`gsb-literal: unknown command ${quote(cmd)}\n\n`);
   io.err.push(usage());
   throw new Exit(2);
 }

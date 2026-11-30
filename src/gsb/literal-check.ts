@@ -86,7 +86,7 @@ export function verseWarnings(
           "kai-joined-after-another-person",
           at(ref, u(x, "n")),
           u(x, "greek") as string,
-          'no pronoun, as the Greek has none; if it reads as the wrong subject, override (subject "he/she/it")',
+          `no pronoun, as the Greek has none; if it reads as the wrong subject, override: - {word: "${at(ref, u(x, "n"))}", subject: "he/she/it", why: "..."}`,
         ]);
         sinceVerb = [];
         seenVerb = true;
@@ -138,12 +138,13 @@ export function verseWarnings(
   const flagged = (
     key: keyof Unit,
     kind: string,
-    detail: string,
+    detail: (at: string) => string,
     extra: (x: Unit) => boolean = () => true
   ) =>
-    units.flatMap((x): Finding[] =>
-      T(u(x, key)) && extra(x) ? [[kind, at(ref, u(x, "n")), u(x, "greek") as string, detail]] : []
-    );
+    units.flatMap((x): Finding[] => {
+      const a = at(ref, u(x, "n"));
+      return T(u(x, key)) && extra(x) ? [[kind, a, u(x, "greek") as string, detail(a)]] : [];
+    });
   // Εἰ ὄψεται ... ἣν ὤμοσα: εἰ + future indicative in an oath
   const oath = [...units, ...(prevWords.length === 0 ? [] : verseUnits(env, "", prevWords))].some(
     (y) =>
@@ -183,30 +184,35 @@ export function verseWarnings(
     ...flagged(
       "kai-after-thing",
       "kai-joined-after-thing",
-      'no pronoun after a clause whose subject is a thing: if a person acts here, override (subject "he/she/it")',
+      (a) =>
+        `no pronoun after a clause whose subject is a thing: if a person acts here, override: - {word: "${a}", subject: "he/she/it", why: "..."}`,
       (x) => !T(u(x, "subject"))
     ),
     ...oathIf,
     ...flagged(
       "pronoun-open",
       "pronoun-open",
-      "a person's slot (dative, with, concerning, clothe) with a thing nearest: rendered open (him/it); fine unless the verse names who",
+      () =>
+        "a person's slot (dative, with, concerning, clothe) with a thing nearest: rendered open (him/it); fine unless the verse names who",
       (x) => !T(u(x, "english"))
     ),
     ...flagged(
       "person-unsure",
       "person-unsure",
-      "first singular or third plural, nothing in the sentence decides: the first form row is used; check it, else (tag ...) override"
+      (a) =>
+        `first singular or third plural, nothing in the sentence decides: the first form row is used; check it, else override: - {word: "${a}", tag: "...", why: "..."}`
     ),
     ...flagged(
       "kyrios-check",
       "kyrios-check",
-      'rendered "Lord" (God); lower case without the article, vocative, plural or with a possessor: confirm God is meant, else override (sense master) for a human lord'
+      (a) =>
+        `rendered "Lord" (God); lower case without the article, vocative, plural or with a possessor: confirm God is meant, else for a human lord override: - {word: "${a}", sense: master, why: "..."}`
     ),
     ...flagged(
       "inf-subject-by-rule",
       "inf-subject-by-rule",
-      'taken as the infinitive\'s subject ("her bearing"); if it is the object, override (role: (english ...)) or pin'
+      (a) =>
+        `taken as the infinitive's subject ("her bearing"); if it is the object, override: - {word: "${a}", english: "...", why: "..."}, or pin the verse`
     ),
     ...(words.length > 0 && 2 * nOver > words.length
       ? [["mostly-overrides", ref, "", `${nOver} of ${words.length} words overridden`] as Finding]

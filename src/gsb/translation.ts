@@ -21,7 +21,6 @@ import { readLines, splitTab } from "./core.js";
 import {
   isCharAlphabetic,
   isCharUpperCase,
-  writeString,
   stringDowncase,
   stringLess,
   stringTrimBoth,
@@ -46,6 +45,9 @@ export type { Segment };
 type F = false;
 
 const nfc = (s: string): string => s.normalize("NFC");
+
+/** S as a YAML (and JSON) double-quoted string, as the messages show text and fixes. */
+export const quote = (s: string): string => JSON.stringify(s);
 /** `(sort XS string<?)`: XS sorted in place by code point. */
 export const sortStrings = (xs: string[]): string[] =>
   xs.sort((a, b) => (stringLess(a, b) ? -1 : stringLess(b, a) ? 1 : 0));
@@ -580,11 +582,11 @@ export function checkChapter(
     if (!found) {
       return [
         e(
-          'no such verse in the Greek table data/greek/; check the verse number (lettered verses are strings: (verse "35a" ...))'
+          'no such verse in the Greek table data/greek/; check the verse number (lettered verses are strings: verse: "35a")'
         ),
       ];
     }
-    if (seen.has(ref)) return [e("verse appears twice; merge the two (verse ...) forms")];
+    if (seen.has(ref)) return [e("verse appears twice; merge the two - verse: entries")];
     seen.add(ref);
     const words: WordRow[] = found;
 
@@ -612,7 +614,7 @@ export function checkChapter(
       if (used.has(n)) {
         return [
           e(
-            `Greek word ${n} (${greek(n)}) is aligned twice; give each Greek word to exactly one segment (a later part of its English takes (cont ${n}))`
+            `Greek word ${n} (${greek(n)}) is aligned twice; give each Greek word to exactly one segment (a later part of its English takes {cont: ${n}})`
           ),
         ];
       }
@@ -635,20 +637,18 @@ export function checkChapter(
           } else if (!wordAt(n)) {
             errs.push(
               e(
-                `segment ${writeString(text)} continues Greek word ${n}, which this verse does not have (words 1-${words.length})`
+                `segment ${quote(text)} continues Greek word ${n}, which this verse does not have (words 1-${words.length})`
               )
             );
           } else if (!first.has(n)) {
             errs.push(
               e(
-                `segment ${writeString(text)} has (cont ${n}), but no earlier segment aligns word ${n} (${greek(n)}); put ${n} (with its sense) in the segment where its English starts and (cont ${n}) in the later part`
+                `segment ${quote(text)} has {cont: ${n}}, but no earlier segment aligns word ${n} (${greek(n)}); put ${n} (with its sense) in the segment where its English starts and {cont: ${n}} in the later part`
               )
             );
           } else if (first.get(n) === i) {
             errs.push(
-              e(
-                `segment ${writeString(text)} both aligns and continues word ${n}; drop the (cont ${n})`
-              )
+              e(`segment ${quote(text)} both aligns and continues word ${n}; drop the {cont: ${n}}`)
             );
           } else {
             contTexts.set(n, [...(contTexts.get(n) ?? []), text]);
@@ -670,14 +670,14 @@ export function checkChapter(
       if (lemma === "") {
         return [
           e(
-            `Greek word ${n} (${w.text}) has no lemma in the table; write (${n} <sense> "<lemma>")`
+            `Greek word ${n} (${w.text}) has no lemma in the table; write [${n}, <sense>, "<lemma>"]`
           ),
         ];
       }
       if (!senses) {
         return [
           e(
-            `lemma ${lemma} (word ${n}, ${w.text}) is not in the concordance; add (lemma "${lemma}" (sense <name> (gloss "...") (why "...")))`
+            `lemma ${lemma} (word ${n}, ${w.text}) is not in the concordance; add - {lemma: ${quote(lemma)}, senses: [{sense: <name>, gloss: ["..."], why: "..."}]}`
           ),
         ];
       }
@@ -697,10 +697,10 @@ export function checkChapter(
       const contPart =
         conts.length === 0
           ? ""
-          : ` with its (cont ${n}) part${plural(conts.length)} ${writeString(conts.join(" … "))}`;
+          : ` with its {cont: ${n}} part${plural(conts.length)} ${quote(conts.join(" … "))}`;
       return [
         e(
-          `segment ${writeString(segmentText(seg))}${contPart} renders ${lemma} (word ${n}) but holds none of its glosses for sense ${sense.sense}${named !== false ? "" : " (the default: first listed)"} (${sense.gloss.map(writeString).join(", ")}); use the concordance gloss, name another sense (${n} <sense>), or add a form/sense in data/lexicon/glosses/`
+          `segment ${quote(segmentText(seg))}${contPart} renders ${lemma} (word ${n}) but holds none of its glosses for sense ${sense.sense}${named !== false ? "" : " (the default: first listed)"} (gloss: [${sense.gloss.map(quote).join(", ")}]); use the concordance gloss, name another sense [${n}, <sense>], or add a form/sense in data/lexicon/glosses/`
         ),
       ];
     }
@@ -716,40 +716,38 @@ export function checkChapter(
       else if (!bracketsOk(text)) {
         out.push(
           e(
-            `segment ${writeString(text)} has unbalanced or nested brackets; write each supplied word or phrase as [word]`
+            `segment ${quote(text)} has unbalanced or nested brackets; write each supplied word or phrase as [word]`
           )
         );
       } else if (isSuppliedOnly(text)) {
         if (refs.length > 0) {
           out.push(
             e(
-              `segment ${writeString(text)} is all [supplied] but has Greek words; a supplied word has no Greek behind it, so drop the numbers or take the translated words out of the brackets`
+              `segment ${quote(text)} is all [supplied] but has Greek words; a supplied word has no Greek behind it, so drop the numbers or take the translated words out of the brackets`
             )
           );
         }
       } else if (refs.length === 0) {
         out.push(
           e(
-            `segment ${writeString(text)} has no Greek words; add the word numbers it translates or bracket it as [supplied]`
+            `segment ${quote(text)} has no Greek words; add the word numbers it translates or bracket it as [supplied]`
           )
         );
       } else {
         if (hasWord(bare, "the") && !lemmas.includes("ὁ")) {
           out.push(
-            e(
-              `segment ${writeString(text)} has "the" but no Greek article behind it; bracket it: [the]`
-            )
+            e(`segment ${quote(text)} has "the" but no Greek article behind it; bracket it: [the]`)
           );
         }
         if (hasAnyWord(bare, ["a", "an"]) && !lemmas.some((l) => l === "τις" || l === "εἷς")) {
           out.push(
             e(
-              `segment ${writeString(text)} has an indefinite article Greek does not have; bracket it: [a]`
+              `segment ${quote(text)} has an indefinite article Greek does not have; bracket it: [a]`
             )
           );
         }
       }
-      for (const r of primaries) out.push(...use(refN(r), `segment ${writeString(text)}`));
+      for (const r of primaries) out.push(...use(refN(r), `segment ${quote(text)}`));
       for (const r of primaries) out.push(...checkRef(seg, r));
       return out;
     }
@@ -794,7 +792,7 @@ export function checkChapter(
         ) {
           out.push(
             e(
-              `${layer} segment ${writeString(text)} renders the demonstrative ${refLemmaStar(r) as string} (word ${n}, ${greek(n)}) as a personal pronoun or name; keep it a demonstrative ("this [one]", "that [one]") so the referent stays as open as in the Greek (data/AGENTS.md rule 9)`
+              `${layer} segment ${quote(text)} renders the demonstrative ${refLemmaStar(r) as string} (word ${n}, ${greek(n)}) as a personal pronoun or name; keep it a demonstrative ("this [one]", "that [one]") so the referent stays as open as in the Greek (data/AGENTS.md rule 9)`
             )
           );
         }
@@ -807,7 +805,7 @@ export function checkChapter(
             : refs.map((r) => greek(refN(r))).join(" ");
         out.push(
           e(
-            `${layer} segment ${writeString(text)} says ${writeString(name)}, but its Greek (${behind}) has no ${nameLemmas.join(" or ")}; a name the Greek does not say resolves an open referent: keep the Greek's pronoun or demonstrative, or align the name to the word that says it (data/AGENTS.md rule 9)`
+            `${layer} segment ${quote(text)} says ${quote(name)}, but its Greek (${behind}) has no ${nameLemmas.join(" or ")}; a name the Greek does not say resolves an open referent: keep the Greek's pronoun or demonstrative, or align the name to the word that says it (data/AGENTS.md rule 9)`
           )
         );
       }
@@ -828,7 +826,7 @@ export function checkChapter(
         const r = segmentRefs(pointer).find(isDemo)!;
         warn(
           e(
-            `warning: the literal layer points with ${writeString(segmentText(pointer))} (${greek(refN(r))}, word ${refN(r)}) but the readable layer has no this/that/these/those; check that it kept the demonstrative rather than a pronoun or name`
+            `warning: the literal layer points with ${quote(segmentText(pointer))} (${greek(refN(r))}, word ${refN(r)}) but the readable layer has no this/that/these/those; check that it kept the demonstrative rather than a pronoun or name`
           )
         );
       }
@@ -840,7 +838,7 @@ export function checkChapter(
         return r > l
           ? [
               e(
-                `readable layer says ${writeString(name)} ${r} time${plural(r)}, the literal layer ${l}; a name the Greek does not say resolves an open referent: use the pronoun or demonstrative the Greek has (data/AGENTS.md rule 9)`
+                `readable layer says ${quote(name)} ${r} time${plural(r)}, the literal layer ${l}; a name the Greek does not say resolves an open referent: use the pronoun or demonstrative the Greek has (data/AGENTS.md rule 9)`
               ),
             ]
           : [];
@@ -852,14 +850,14 @@ export function checkChapter(
         hasWord(text, a.avoid)
           ? [
               e(
-                `readable layer uses ${writeString(a.avoid)}; write ${writeString(a.use)} instead (${a.why}; data/lexicon/readable-avoid.yaml)`
+                `readable layer uses ${quote(a.avoid)}; write ${quote(a.use)} instead (${a.why}; data/lexicon/readable-avoid.yaml)`
               ),
             ]
           : []
       );
 
     function checkReadable(): string[] {
-      if (readable === undefined) return [e('missing (readable "...")')];
+      if (readable === undefined) return [e('missing readable: "..."')];
       if (typeof readable === "string") {
         return [...readableAmbiguity(readable), ...avoidErrors(readable)];
       }
@@ -888,7 +886,7 @@ export function checkChapter(
       if (!(w.n !== false && used.has(w.n))) {
         out.push(
           e(
-            `Greek word ${w.n} (${w.text}) is not translated; add it to a literal segment or to (untranslated (${w.n} "reason"))`
+            `Greek word ${w.n} (${w.text}) is not translated; add it to a literal segment or to untranslated: [{word: ${w.n}, why: "reason"}]`
           )
         );
       }

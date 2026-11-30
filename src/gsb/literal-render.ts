@@ -9,13 +9,7 @@
 // Guile name); the rules are in data/literal/README.md and in the comments
 // carried over from the Guile.
 
-import {
-  charUpcase,
-  isCharAlphabetic,
-  stringDowncase,
-  stringTrimBoth,
-  writeString,
-} from "./guile.js";
+import { charUpcase, isCharAlphabetic, stringDowncase, stringTrimBoth } from "./guile.js";
 import { englishIng, englishPlural, englishS3, type F, tagField } from "./literal-english.js";
 import {
   type Env,
@@ -75,7 +69,7 @@ import {
   yamlDocument,
   yamlText,
 } from "./data-yaml.js";
-import type { WordRow } from "./translation.js";
+import { quote, type WordRow } from "./translation.js";
 
 // ---- Spans and list moves ------------------------------------------------------------
 
@@ -2407,7 +2401,7 @@ export function explainVerse(env: Env, ref: string, words: WordRow[]): string[] 
       sense !== false ? sense : "",
       role !== false ? role : "",
       (u(x, "helper") as string) +
-        (T(u(x, "phrase")) ? "\tphrase " + writeString(u(x, "fixed") as string) : ""),
+        (T(u(x, "phrase")) ? "\tphrase " + quote(u(x, "fixed") as string) : ""),
     ].join("\t");
   });
 }

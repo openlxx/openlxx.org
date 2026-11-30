@@ -151,9 +151,12 @@ word's whole English), `before: "[x]"`, `after: "[x]"` (supplied segments),
 required `why`. A pinned `verse:` is copied as written for verses the
 rules cannot render; keep these rare, and write them by the same rules.
 
-`make gsb/literal/check` still names the fix in the notation the data was
-first written in: `override (subject "he/she/it")` means a `word:` entry with
-`subject: "he/she/it"`, `(english "his/its")` means `english: "his/its"`.
+`make gsb/literal/check` prints a suggested override as the entry to paste
+into the book's overrides file, with its `why` left to write:
+
+```text
+warning	kai-joined-after-thing	gen.1.5#17	ἐγένετο	no pronoun after a clause whose subject is a thing: if a person acts here, override: - {word: "gen.1.5#17", subject: "he/she/it", why: "..."}
+```
 
 Never use an override to choose he, she or it by the meaning of the story
 (rule 16a), and never add an article or linking verb only for smoothness:

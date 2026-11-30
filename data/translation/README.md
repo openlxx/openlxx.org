@@ -60,10 +60,9 @@ only continue it. A **clause** groups segments for the clause color mode:
 `{clause: [seg, ...]}`; segments outside a clause are allowed.
 
 Write English, Greek and notes in double quotes (`"the Word,"`), and sense
-names plain (`the`, `come-to-be`). The checker's messages still name these
-items as they were first written, as s-expressions: `(cont 5)` is
-`{cont: 5}`, `(4 the)` is `[4, the]`, `(untranslated (7 "reason"))` is
-`untranslated: [{word: 7, why: "reason"}]`.
+names plain (`the`, `come-to-be`). The checker's messages name these items
+as they are written here (`{cont: 5}`, `[4, the]`,
+`untranslated: [{word: 7, why: "reason"}]`), so a suggested fix can be pasted.
 
 ### Supplied words
 

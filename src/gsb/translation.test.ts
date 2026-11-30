@@ -210,7 +210,7 @@ describe("checkChapter", () => {
   });
 
   it("checks the readable layer is there; leaves status, literal and other keys to the schema", () => {
-    expectProblem("missing (readable", { status: "draft", literal: goodLiteral });
+    expectProblem('missing readable: "..."', { status: "draft", literal: goodLiteral });
     const p = "data/translation/43-john/001.yaml";
     const problems = (verse: Items) =>
       schemaProblems("translation", p, JSON.stringify([{ verse: 2, ...verse }]));
@@ -504,9 +504,8 @@ describe("checkChapter", () => {
   });
 });
 
-// Beyond the Guile tests: details the port must keep exactly.
 describe("details", () => {
-  it("prints a message word for word as the Guile does", () => {
+  it("prints a message word for word, its fix as YAML", () => {
     expect(
       errors(
         draft([
@@ -522,14 +521,14 @@ describe("details", () => {
         ])
       )
     ).toEqual([
-      't.yaml: john.1.2: segment "start" renders ἀρχή (word 4) but holds none of its glosses for sense beginning (the default: first listed) ("beginning"); use the concordance gloss, name another sense (4 <sense>), or add a form/sense in data/lexicon/glosses/',
-      't.yaml: john.1.2: segment "God." renders ὁ (word 6) but holds none of its glosses for sense the (the default: first listed) ("the"); use the concordance gloss, name another sense (6 <sense>), or add a form/sense in data/lexicon/glosses/',
+      't.yaml: john.1.2: segment "start" renders ἀρχή (word 4) but holds none of its glosses for sense beginning (the default: first listed) (gloss: ["beginning"]); use the concordance gloss, name another sense [4, <sense>], or add a form/sense in data/lexicon/glosses/',
+      't.yaml: john.1.2: segment "God." renders ὁ (word 6) but holds none of its glosses for sense the (the default: first listed) (gloss: ["the"]); use the concordance gloss, name another sense [6, <sense>], or add a form/sense in data/lexicon/glosses/',
     ]);
   });
 
   it("treats only #f as false: an empty lemma in a ref is a lemma, and reported", () => {
     expectProblem(
-      'has no lemma in the table; write (4 <sense> "<lemma>")',
+      'has no lemma in the table; write [4, <sense>, "<lemma>"]',
       draft(swap(5, ["beginning", [4, "beginning", ""]]))
     );
   });
