@@ -136,6 +136,12 @@ npm run gsb:swete -- decide gen 39 7,9@97tpd \
 npm run gsb:swete -- decide gen 39 12@97tpd 'image (3x): Γ, not Τ' 'Γενηθήτω'
 ```
 
+The basis names what the image shows for **every** change the row records: where
+both OCRs read `Ἀραβίᾳ:` and you choose `Ἀραβίᾳ·`, "smooth breathing" is not
+enough; say "smooth breathing; raised point". `decide` prints a NOTE when the
+basis names no breathing, accent or punctuation that the row changes; decide the
+row again with a basis that does.
+
 Without CHOSEN, `decide` records what the page file says at that row now
 (reading C), so edit the page first and then decide; with CHOSEN it records
 that reading. If the page changed in a way that renumbers rows, it asks you to
@@ -219,7 +225,9 @@ Both OCRs fail *together* here, so agreement means nothing:
 - **H2 accent before an enclitic** (σου, μου, με, τε, ἐστιν, τις, ...): Swete
   writes ὅ τε, καλόν σου, φωνήν σου.
 - **H3 accent before a capitalized word**: Swete puts an acute (not grave) on an
-  oxytone before a capitalized quotation: `εἶπεν ὁ θεός Γενηθήτω`.
+  oxytone before a capitalized quotation: `εἶπεν ὁ θεός Γενηθήτω`. This holds
+  across a line break too: an oxytone ending a line before a capital at the
+  start of the next gets the same row; zoom the word, not only the next line.
 
 ### 9. Done
 
@@ -419,7 +427,11 @@ common 28:24-25) leave it unmarked.
 - **Breathings on small letters** (εὗρεν, ηὑρίσκετο, Εὕαν's υ) are not all in
   the mandatory checks; when unsure, `zoom` the line and log it with `flag`.
 - **Broken type**: a letter can print as dots (`γεννῆσα:` for `γεννῆσαι`,
-  Gen 5:7). Read the word, and settle it as `ambiguous: ...`.
+  Gen 5:7). Read the word, and settle it as `ambiguous: ...`. **Every**
+  malformed glyph (broken, partly missing, filled in or doubled type) gets an
+  `ambiguous: broken type ...` row, by `flag` if no row covers it, **even when
+  both OCRs and you agree** on the word (Gen leaf 126 line 6 ἀπήγγειλεν had
+  none): agreement says nothing about what the damaged letter was.
 - **Hollow-ring points** from worn type (often in Genesis 21–27): a period or
   ano teleia prints as a small open ring. Its height decides: on the baseline a
   period, raised an ano teleia. Log `ambiguous: period prints as a small hollow
@@ -471,3 +483,48 @@ follow from the done leaf before it.
 `merge` builds each book's verse table from the done leaves from the book's
 first leaf up to the first gap, so a verse or word that crosses into a leaf
 another agent did comes out whole once both are done.
+
+## Standing audit (one done leaf in twenty)
+
+The coordinator audits one done leaf in twenty, picked at random
+(`ls data/sources/swete/pages/gen/*.txt | sort -R | head -1`), never chosen by
+the agent that transcribed it. Two independent measures, each by a **fresh
+agent that gets only a packet folder**: no repository path, no page file, no
+decisions log, no other context. The tools put the packet outside the
+repository and seal what the agent writes (SHA-256 recorded, file made
+read-only) the first time it is compared, so it cannot be brought into line
+with the page file afterwards.
+
+1. **Blind reading** (accuracy of the page file):
+
+   ```sh
+   npm run gsb:swete -- audit blind gen 60       # prints the packet folder
+   # fresh agent, brief exactly: "Follow <folder>/README.txt."
+   npm run gsb:swete -- audit compare gen 60 <folder>
+   ```
+
+   `compare` prints the hash, the time between packet and reading, and every
+   place the reading differs from the page file. Zoom each place: a page error
+   is fixed with `collate`/`decide` as usual; a reader error needs nothing. A
+   reading identical to the page file word for word, or written within a
+   minute, does not show independence: say so and redo with a new packet.
+2. **Seeded errors** (sensitivity of checking):
+
+   ```sh
+   npm run gsb:swete -- audit seed gen 60 15     # 15 known errors in a copy
+   # fresh agent: "Follow <folder>/README.txt."
+   npm run gsb:swete -- audit score gen 60 <folder>
+   ```
+
+   The key stays in `~/.cache/gsb-swete/audit/keys/`, never in the packet.
+   `score` gives the detection rate and lists the seeded errors missed (the
+   kinds of mark checkers miss) and findings that were not seeded (check them:
+   they may be real page errors).
+3. `npm run gsb:swete -- audit lint gen 60` lists decision rows whose basis does
+   not name the change they record; re-zoom and decide each again.
+
+Post per audited leaf in the audit issue: book and leaf, words, the reading's
+hash and differences (page errors found), the seeded detection rate and what
+was missed, and the lint rows. All readers so far are the same model family;
+shared blind spots show up only in a human or different-model pass, which the
+owner decides on.

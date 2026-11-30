@@ -22,11 +22,22 @@
 // run merge.
 
 import { spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, readdirSync, renameSync, unlinkSync, writeFileSync } from "node:fs";
+import { createHash, randomBytes } from "node:crypto";
+import {
+  chmodSync,
+  existsSync,
+  mkdirSync,
+  readdirSync,
+  renameSync,
+  statSync,
+  unlinkSync,
+  writeFileSync,
+} from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { readText } from "./core.js";
 import { stringLess, stringToNumber } from "./guile.js";
+import { basisGaps, compareReadings, scoreSeeds, type Seed, seedErrors } from "./swete-audit.js";
 import {
   type Box,
   bookProblems,
@@ -106,6 +117,18 @@ Coordinator:
   status BOOK [FIRST LAST]      done / wip / missing / FAIL per leaf; exit 1 on FAIL
   merge                         rebuild NN-<id>.tsv, decisions.tsv, provenance.tsv
                                 from the per-leaf files (done leaves only)
+
+Standing audit (one done leaf in twenty; the gsb-transcribe skill, "Standing audit"):
+  audit blind BOOK LEAF         a packet (strips and a README, outside the repo) for
+                                a blind reader
+  audit compare BOOK LEAF DIR   seal the reader's reading.txt and list where it
+                                differs from the page file
+  audit seed BOOK LEAF [N]      a packet with a copy of the page with N (15) known
+                                errors for a checker; the key is kept apart
+  audit score BOOK LEAF DIR     seal the checker's found.txt and score it: the
+                                detection rate, the seeded errors missed
+  audit lint BOOK [LEAF]        decision rows whose basis does not name the change
+                                they record (both OCRs agree, the chosen marks differ)
 
 Images go to $GSB_SWETE_CACHE (default ~/.cache/gsb-swete)/<scan>/work/<book>-LLLL/.
 Example session:
@@ -398,11 +421,20 @@ function cmdBox(book: string, leafS: string, coords: string[]): void {
 function cmdStrips(book: string, leafS: string): void {
   const info = bookInfo(book);
   const leaf = leafNumber(leafS);
+  const lines = writeStrips(info, leaf, workDir(info, leaf));
+  say(`${lines} main-text lines found by OCR. Line numbers are the OCR's; the image is the truth:`);
+  say(
+    "a line the OCR missed still shows in the strips (they overlap), so read every line you see."
+  );
+}
+
+/** `write-strips`: the leaf's box cut into 5-line strips in DIR; the number of OCR lines. */
+function writeStrips(info: Info, leaf: number, dir: string): number {
+  const book = info.book;
   const img = needFile(scanFile(info, leaf, "jpg"), info, leaf);
   const page = loadPage(info, leaf);
   const box = pageBox(info, leaf, page);
   const lines = mainLines(info, leaf, box);
-  const dir = workDir(info, leaf);
   deletePrefixed(dir, "strip-");
   const [Y0, Y1, X0, X1] = box;
   const groups: OcrLine[][] = [];
@@ -426,12 +458,7 @@ function cmdStrips(book: string, leafS: string): void {
     );
     say(`${file}  lines ${1 + 5 * k}-${5 * k + g.length}`);
   });
-  say(
-    `${lines.length} main-text lines found by OCR. Line numbers are the OCR's; the image is the truth:`
-  );
-  say(
-    "a line the OCR missed still shows in the strips (they overlap), so read every line you see."
-  );
+  return lines.length;
 }
 
 function cmdZoom(book: string, leafS: string, args: string[]): void {
@@ -771,6 +798,11 @@ function cmdDecide(
     const r = fresh[p - 1];
     const old = rows[p - 1];
     say(`#${p} L${r[3]} chosen=${r[7]}  ${r[8]}`);
+    const gaps = basisGaps(r);
+    if (gaps.length)
+      say(
+        `   NOTE both OCRs read ${r[4]}: the basis does not say what the image shows for the ${gaps.join(" and ")}; decide again with a basis that does`
+      );
     if (!(
       isTodo(old) ||
       (old.length === r.length && old.slice(7).join("\t") === r.slice(7).join("\t"))
@@ -903,6 +935,168 @@ function cmdDone(book: string, leafS: string): void {
   const path = pagePath(info, leaf);
   writeFile(path, setHeaderLine(readText(path), "done", `# done ${today()} ${METHOD}`));
   say(`${path} stamped done. Next: ${SWETE} status ${book}`);
+}
+
+// ---- audit -------------------------------------------------------------------
+// The standing audit (gsb-transcribe skill, "Standing audit"). A packet is a
+// folder outside the repository holding only a leaf's strips and a README:
+// the reader or checker given it never sees the page file, the decisions or
+// the repository. What they write there is sealed (SHA-256, read-only) the
+// first time it is compared, so it cannot be changed to agree afterwards.
+
+const auditDir = () => `${cacheDir()}/audit`;
+const keyPath = (id: string) => `${auditDir()}/keys/${id}.tsv`;
+
+const BLIND_README = `Read the images strip-01.png, strip-02.png, ... in this folder: overlapping
+strips, top to bottom, of one page of a printed Greek book. Write the main text
+to reading.txt in this folder.
+
+- One printed line per line, in order. The strips overlap: write each line once.
+- Every letter, breathing, accent, iota subscript and punctuation mark exactly
+  as printed, misprints included. Unicode NFC; the raised point is · (U+00B7).
+  Keep a hyphen at a line end.
+- Leave out the small raised verse numbers, the margins, the running head and
+  the notes below the text.
+- Where the print is unclear, write your best reading.
+- Read only these images. Do not open any other file or look the text up
+  anywhere: this reading must be independent.
+`;
+
+const SEED_README = `check.txt is a transcription of the page in the images strip-01.png,
+strip-02.png, ... (overlapping strips, top to bottom). It has errors. Compare it
+with the images word by word, letters, breathings, accents and punctuation, and
+write every word you find wrong to found.txt in this folder, one per line:
+
+LINE WORD
+
+LINE is the line number in check.txt (counting from 1) and WORD the word
+exactly as check.txt has it. Ignore the {...} and ¶ marks (verse and paragraph
+marks). Read only these images and check.txt; do not look the text up anywhere.
+`;
+
+/** A new packet folder for BOOK LEAF with the leaf's strips: [id, dir]. */
+function newPacket(info: Info, leaf: number, readme: string): [string, string] {
+  const id = randomBytes(4).toString("hex");
+  const dir = `${auditDir()}/${id}`;
+  mkdirP(dir);
+  writeStrips(info, leaf, dir);
+  writeFileSync(`${dir}/README.txt`, readme);
+  return [id, dir];
+}
+
+/** Seal FILE in DIR the first time (its SHA-256 in FILE.sha256, both read-only); die if it changed since. */
+function seal(dir: string, file: string): string {
+  const path = `${dir}/${file}`;
+  if (!existsSync(path)) die(`${path} does not exist yet: the reader writes it first`);
+  const hash = createHash("sha256").update(readText(path)).digest("hex");
+  const sealPath = `${path}.sha256`;
+  if (existsSync(sealPath)) {
+    const was = readText(sealPath).split(/\s/)[0];
+    if (was !== hash)
+      die(`${path} changed after it was sealed (${was}): the audit is void, start a new packet`);
+  } else {
+    writeFileSync(sealPath, `${hash}  ${file}  sealed ${new Date().toISOString()}\n`);
+    chmodSync(path, 0o444);
+    chmodSync(sealPath, 0o444);
+  }
+  return hash;
+}
+
+const minutes = (a: Date, b: Date) => Math.round((b.getTime() - a.getTime()) / 60000);
+
+function cmdAuditBlind(book: string, leafS: string): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const [, dir] = newPacket(info, leaf, BLIND_README);
+  say(`blind packet: ${dir}`);
+  say(
+    `Give a fresh reader only this folder (no repository path, no decisions): "Follow ${dir}/README.txt."`
+  );
+  say(`Then: ${SWETE} audit compare ${book} ${leaf} ${dir}`);
+}
+
+function cmdAuditCompare(book: string, leafS: string, dir: string): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const hash = seal(dir, "reading.txt");
+  const page = loadPage(info, leaf);
+  const reading = parsePage(readText(`${dir}/reading.txt`));
+  const diffs = compareReadings(page, reading);
+  const words = pageTokens(page).length;
+  const made = statSync(`${dir}/README.txt`).mtime;
+  const read = statSync(`${dir}/reading.txt`).mtime;
+  say(`reading.txt sha256 ${hash} (sealed, read-only)`);
+  say(
+    `packet made ${made.toISOString()}, reading written ${read.toISOString()} (${minutes(made, read)} min later)`
+  );
+  say(`${words} words on the page, ${diffs.length} places where the blind reading differs:`);
+  for (const [n, p, r] of diffs)
+    say(`  line ${n}: page ${p || "(nothing)"} | reader ${r || "(nothing)"}`);
+  if (diffs.length === 0)
+    say(
+      "WARNING the blind reading matches the page file word for word: independence is not shown (a blind reading of a whole page normally differs in a few marks). Check that the reader saw only the packet."
+    );
+  say(
+    `Zoom each place (${SWETE} zoom ${book} ${leaf} LINE 6); a page error is fixed with collate/decide; report the hash, counts and page errors in the audit issue.`
+  );
+}
+
+function cmdAuditSeed(book: string, leafS: string, countS: string | undefined): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const count = countS === undefined ? 15 : (stringToNumber(countS) ?? die("N must be a number"));
+  const page = loadPage(info, leaf);
+  const [id, dir] = newPacket(info, leaf, SEED_README);
+  const seed = randomBytes(4).readUInt32LE();
+  const [lines, key] = seedErrors(page.lines, count, seed);
+  writeFileSync(`${dir}/check.txt`, lines.map(([, t]) => t + "\n").join(""));
+  mkdirP(`${auditDir()}/keys`);
+  writeFileSync(
+    keyPath(id),
+    `line\tseeded\toriginal\n${key.map((k) => k.join("\t") + "\n").join("")}`
+  );
+  say(`seeded ${key.length} errors (seed ${seed}); packet: ${dir}`);
+  say(`the key is kept apart, in ${keyPath(id)}: do not show it to the checker`);
+  say(`Give a fresh checker only this folder: "Follow ${dir}/README.txt."`);
+  say(`Then: ${SWETE} audit score ${book} ${leaf} ${dir}`);
+}
+
+function cmdAuditScore(book: string, leafS: string, dir: string): void {
+  bookInfo(book);
+  leafNumber(leafS);
+  const id = dir.replace(/\/+$/, "").split("/").pop() ?? "";
+  if (!existsSync(keyPath(id))) die(`no key ${keyPath(id)}: is ${dir} a packet from audit seed?`);
+  const hash = seal(dir, "found.txt");
+  const key = tsvRows(keyPath(id)).map(([n, s, o]): Seed => [Number(n), s, o]);
+  const found = readText(`${dir}/found.txt`)
+    .split("\n")
+    .map((l) => /^\s*([0-9]+)\s+(\S+)/.exec(l))
+    .flatMap((m): [number, string][] => (m ? [[Number(m[1]), m[2].normalize("NFC")]] : []));
+  const { hits, missed, other } = scoreSeeds(key, found);
+  say(`found.txt sha256 ${hash} (sealed, read-only)`);
+  say(
+    `detected ${hits.length} of ${key.length} seeded errors (${key.length ? Math.round((100 * hits.length) / key.length) : 0}%)`
+  );
+  for (const [n, s, o] of missed) say(`  missed line ${n}: ${s} (page has ${o})`);
+  for (const [n, w] of other)
+    say(`  not seeded, line ${n}: ${w}: check it against the image; it may be a real page error`);
+}
+
+function cmdAuditLint(book: string, leafS: string | undefined): void {
+  const info = bookInfo(book);
+  const leaves = leafS === undefined ? presentPages(info).map(([l]) => l) : [leafNumber(leafS)];
+  let n = 0;
+  for (const leaf of leaves) {
+    tsvRows(decisionsPath(info, leaf)).forEach((d, i) => {
+      const gaps = d.length >= 9 ? basisGaps(d) : [];
+      if (!gaps.length) return;
+      n++;
+      say(
+        `${leafName(info, leaf)} #${i + 1} L${d[3]} OCR ${d[4]} -> ${d[7]}: basis names no ${gaps.join(" or ")}: ${d[8]}`
+      );
+    });
+  }
+  say(`${n} rows whose basis does not name the change they record`);
 }
 
 // ---- status, merge -----------------------------------------------------------
@@ -1137,6 +1331,15 @@ function main(args: string[]): void {
     return cmdStatus(rest[0], rest.slice(1));
   }
   if (cmd === "merge" && n === 0) return cmdMerge();
+  if (cmd === "audit" && rest[0] === "blind" && n === 3) return cmdAuditBlind(rest[1], rest[2]);
+  if (cmd === "audit" && rest[0] === "compare" && n === 4)
+    return cmdAuditCompare(rest[1], rest[2], rest[3]);
+  if (cmd === "audit" && rest[0] === "seed" && (n === 3 || n === 4))
+    return cmdAuditSeed(rest[1], rest[2], rest[3]);
+  if (cmd === "audit" && rest[0] === "score" && n === 4)
+    return cmdAuditScore(rest[1], rest[2], rest[3]);
+  if (cmd === "audit" && rest[0] === "lint" && (n === 2 || n === 3))
+    return cmdAuditLint(rest[1], rest[2]);
   err.push(`${PROGRAM}: unknown command or wrong arguments: ${args.join(" ")}\n\n`);
   err.push(usage());
   throw new Exit(2);
