@@ -5,7 +5,7 @@ import Dependencies from "./lib/dependencies.js";
 import { registerController } from "./lib/rest/controller.js";
 import { fromExpressApp } from "./lib/rest/application.js";
 import IndexController from "./controllers/index.js";
-import { audioHandler, siteHandler } from "./lib/site.js";
+import { audioHandler, loadSearch, searchHandler, siteHandler } from "./lib/site.js";
 
 async function main() {
   const config = loadConfig();
@@ -24,6 +24,7 @@ async function main() {
     registerController(app, controller);
   }
   app.use("/audio/word", audioHandler());
+  app.get("/search/", searchHandler(await loadSearch()));
   app.use(siteHandler());
 
   app.listen(config.port, config.host, () => {

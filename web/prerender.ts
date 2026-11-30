@@ -61,9 +61,6 @@ export function readStats(): Stats {
   };
 }
 
-const escapeHtml = (s: string) =>
-  s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-
 async function main() {
   const db = join(root, "build", "gsb", "gsb.sqlite");
   if (!existsSync(db)) {
@@ -106,12 +103,15 @@ async function main() {
       { kind: "lemma", entries: lemmas },
     ]),
   ];
-  const { render, head } = (await import(
-    pathToFileURL(join(root, "build", "web-ssr", "entry-server.js")).href
-  )) as { render: (p: Page) => string; head: (p: Page) => { title: string; description: string } };
+  const ssr = join(root, "build", "web-ssr");
+  const { pageHtml } = (await import(pathToFileURL(join(ssr, "entry-server.js")).href)) as {
+    pageHtml: (template: string, page: Page, embed: Page | { fetch: string } | null) => string;
+  };
   const template = readFileSync(join(out, "index.html"), "utf8");
+  // Kept for the server, which renders the search page (src/lib/site.ts):
+  // the homepage is written over build/web/index.html below.
+  writeFileSync(join(ssr, "index.html"), template);
   for (const [path, page] of pages) {
-    const { title, description } = head(page);
     const file = join(out, path);
     mkdirSync(dirname(file), { recursive: true });
     // A study page's data is written beside it and fetched, not embedded a
@@ -124,17 +124,7 @@ async function main() {
       writeFileSync(join(out, href), JSON.stringify(page));
       embed = { fetch: href };
     }
-    // JSON inside <script>: escape "<" so the data can never close the tag.
-    const json = JSON.stringify(embed).replace(/</g, "\\u003c");
-    const html = template
-      .replace(/<title>[^<]*<\/title>/, () => `<title>${escapeHtml(title)}</title>`)
-      .replace(
-        /(<meta\s+name="description"\s+content=")[^"]*"/,
-        (_, open) => `${open}${escapeHtml(description)}"`
-      )
-      .replace("<!--app-html-->", () => render(page))
-      .replace("<!--app-data-->", () => `<script>window.__PAGE__ = ${json};</script>`);
-    writeFileSync(file, html);
+    writeFileSync(file, pageHtml(template, page, embed));
   }
   console.log(`prerendered ${pages.length} pages into build/web/`, stats);
 }
