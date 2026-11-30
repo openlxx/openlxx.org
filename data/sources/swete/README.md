@@ -412,6 +412,20 @@ leaf numbers here; the images and OCR layers stay out of the repo
   Codex B lacks 1:14, 10:14, 11:11-12, 27:31, 32:19, 33:26 and 40:30: Swete
   skips the number (`{15!}`, `{13!}`, `{32!}`, `{20!}`, `{27!}`, `{31!}`), so
   those chapters have one or two verses fewer than the English.
+- **Psalms of Solomon** (leaves v3 789-811, pp. 765-787) are set wholly as
+  verse lines with the Psalms depth markers (`{S}`, `{S1}`, `{S2}`; no `{P}`).
+  Each psalm is a chapter `{C1}` ... `{C18}`; the Greek-numeral heading
+  (`Αʹ` ...), the Roman numeral and the margin siglum `r` are not text.
+  Psalm 1 has no title and opens in unaccented capitals (`ΕΒΟΗΣΑ`). Psalms
+  2-18 have an unnumbered title in small type (`{T}`), and Swete's first
+  number after it is 1: the title runs on into verse 1 (one row, as Ps 14).
+  Numbered verses that start half a step deeper than the left edge, and
+  second stichs set slightly deeper than usual, are `{S1}`; `{S2}` is kept
+  for turned-over line ends and a `διάψαλμα.` standing deep on its own line
+  (17:31). Witness marks `§`/`¶` printed in the text are kept (2:31, 5:16,
+  8:13, 16:8); the siglum letter beside them is not text. There are no
+  parenthesized numbers and no gaps: 332 rows, 1:1-8 to 18:14. The
+  subscription is in the apparatus only.
 - **Editorial marks** in the text, such as Swete's asterisk at Gen 37:1 tied to
   a note, are apparatus and are left out.
 - **Daniel** is printed twice: the Old Greek (Chigi MS 87, `ΔΑΝΙΗΛ ΚΑΤΑ ΤΟΥΣ Ο'`)
