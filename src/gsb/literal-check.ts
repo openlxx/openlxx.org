@@ -9,15 +9,7 @@
 
 import { stringDowncase } from "./guile.js";
 import { type F, parseTag, tagField } from "./literal-english.js";
-import {
-  assq,
-  cadr,
-  type Env,
-  formKey,
-  senseDisplay,
-  senseOf,
-  toSenseVal,
-} from "./literal-data.js";
+import { type Env, formKey, senseOf } from "./literal-data.js";
 import { analyzeVerse, roleUnits, verseUnits } from "./literal-analyze.js";
 import { orderSpan, splitSpans } from "./literal-render.js";
 import {
@@ -38,14 +30,13 @@ import {
   type Unit,
   u,
 } from "./literal-units.js";
-import { display, type Datum } from "./datum.js";
 import { stripSupplied, type WordRow } from "./translation.js";
 
 /** A problem or warning: [kind, "ref#n", greek, detail]. */
 export type Finding = [string, string, string, string];
 
 const at = (ref: string, n: unknown): string => `${ref}#${n === false ? "#f" : String(n)}`;
-const tagDisplay = (t: Datum | F): string => (t === false ? "#f" : display(t));
+const tagDisplay = (t: string | F): string => (t === false ? "#f" : t);
 
 /**
  * `verse-warnings`: warnings that do not fail the check. PREV_WORDS: the
@@ -71,7 +62,7 @@ export function verseWarnings(
         "ambiguous-nt-reading",
         at(ref, w.n),
         w.text,
-        nt.map((r) => (r.lemma as string) + " " + (r.tag as string)).join(" | "),
+        nt.map((r) => r.lemma + " " + (r.tag as string)).join(" | "),
       ],
     ];
   });
@@ -123,16 +114,15 @@ export function verseWarnings(
   // a form row that carries a sense, overridden here with another
   const formSense = words.flatMap((w): Finding[] => {
     const o = env.overrides.get(at(ref, w.n));
-    const so = o ? assq(o, "sense") : false;
-    const os = so ? cadr(so) : false;
+    const os = o?.sense;
     const rows = env.forms.get(formKey(w.text));
     const rs = rows && rows.length > 0 ? rows[0].sense : false;
     if (
-      os === false ||
+      os === undefined ||
       rs === false ||
-      toSenseVal(os) === rs ||
-      assq(o as Datum[], "tag") ||
-      assq(o as Datum[], "lemma")
+      os === rs ||
+      o?.tag !== undefined ||
+      o?.lemma !== undefined
     ) {
       return [];
     }
@@ -141,7 +131,7 @@ export function verseWarnings(
         "form-sense-overridden",
         at(ref, w.n),
         w.text,
-        `the form row gives sense ${senseDisplay(rs)}, this verse overrides ${display(os)}: check the row is right for its other verses`,
+        `the form row gives sense ${rs}, this verse overrides ${os}: check the row is right for its other verses`,
       ],
     ];
   });
@@ -241,7 +231,7 @@ export function verseProblems(env: Env, ref: string, words: WordRow[]): Finding[
     if (r.kind !== "word") throw new TypeError("ref-sense*: a (cont n)");
     const s = r.sense;
     if (s !== false && !phrase && lem !== false && env.senses.has(lem) && !senseOf(env, lem, s)) {
-      out.push(["no-such-sense", a, u(x, "greek") as string, `${lem} ${senseDisplay(s)}`]);
+      out.push(["no-such-sense", a, u(x, "greek") as string, `${lem} ${s}`]);
     }
   }
   units.forEach((ua, k) => {

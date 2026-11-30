@@ -9,17 +9,21 @@
 // Guile name); the rules are in data/literal/README.md and in the comments
 // carried over from the Guile.
 
-import { charUpcase, isCharAlphabetic, stringDowncase, stringTrimBoth } from "./guile.js";
+import {
+  charUpcase,
+  isCharAlphabetic,
+  stringDowncase,
+  stringTrimBoth,
+  writeString,
+} from "./guile.js";
 import { englishIng, englishPlural, englishS3, type F, tagField } from "./literal-english.js";
 import {
   type Env,
   field,
-  field1,
   gloss1,
   glossList,
   isActiveVoice,
   type Sense,
-  senseDatum,
   senseOf,
   verbBase,
 } from "./literal-data.js";
@@ -62,8 +66,15 @@ import {
   uPlus,
   unitSense,
 } from "./literal-units.js";
-import { toYaml, yamlDocument, yamlText } from "./data-yaml.js";
-import { type Datum, display as displayDatum, Sym, write as writeDatum } from "./datum.js";
+import {
+  type LiteralItem,
+  type LiteralVerse,
+  type Ref as DataRef,
+  type Segment,
+  type VerseNumber,
+  yamlDocument,
+  yamlText,
+} from "./data-yaml.js";
 import type { WordRow } from "./translation.js";
 
 // ---- Spans and list moves ------------------------------------------------------------
@@ -1559,7 +1570,7 @@ function subjectAfter(
     lemmaIn(at(j), "καί", "τέ") && inCl(at(j + 1)) && isNom(at(j + 1), true, at(j)) ? j : false;
   if (kaiK !== false) j++;
   const sense = unitSense(env, x);
-  const intransitive = sense !== false && sense.fields.some(([k]) => k === "intransitive");
+  const intransitive = sense !== false && sense.intransitive === true;
   // A neuter noun may be the subject when the verb is not active, is εἰμί
   // or an imperative, or its object is already taken by a relative or a pronoun.
   const neuterOk =
@@ -1684,7 +1695,7 @@ function subjectAfter(
     !(is(head, "P") && ["1", "2"].includes(tagField(tp(head), "person") as string)) &&
     // before another finite verb of its clause, the nominative is that verb's
     !(
-      field1(unitSense(env, x), "subject") !== false &&
+      field(unitSense(env, x), "subject") !== false &&
       (() => {
         for (let k = end as number; ; k++) {
           if (!(k < clauseEnd && !lemmaIn(at(k), "καί"))) return false;
@@ -1810,8 +1821,8 @@ function subjectAfter(
   }
   if (unsure) return [lsc(orig, i, uPlus(x, { subj: "", "subject-unsure": true })), i + 1];
   // Rule 16a: the pronoun of a verb ending is never chosen from a nearby noun's meaning.
-  const impersonal = number === "S" ? field1(unitSense(env, x), "subject") : false;
-  const v: Datum | F =
+  const impersonal = number === "S" ? field(unitSense(env, x), "subject") : false;
+  const v: string | F =
     nominativeAfter && lemmaIn(x, "γίνομαι")
       ? genderPronoun(s)
       : nominativeAfter || neuterBefore
@@ -2011,7 +2022,7 @@ function isMnAmbiguousUnit(x: Unit): boolean {
 function nounEnglish(sense: Sense | F, number: string | F): string {
   const g = gloss1(sense);
   if (number === "P" && g !== "") {
-    const pf = field1(sense, "plural");
+    const pf = field(sense, "plural");
     const pl = pf !== false ? str(pf) : englishPlural(g);
     const listed = glossList(sense).find((s) => stringDowncase(str(s)) === stringDowncase(pl));
     return listed !== undefined ? (listed as string) : pl;
@@ -2060,13 +2071,13 @@ function unitEnglish(env: Env, x: Unit): string | VerbEnglish {
   if (is(x, "R"))
     return lemmaIn(x, "ὅς") && T(u(x, "person-ante")) ? (caseOf(x) === "N" ? "who" : "whom") : g1;
   if (is(x, "I"))
-    return lemmaIn(x, "τίς") && sense.name === "who" ? (genOf(x) === "N" ? "what" : "who") : g1;
+    return lemmaIn(x, "τίς") && sense.sense === "who" ? (genOf(x) === "N" ? "what" : "who") : g1;
   if (is(x, "A")) {
     const degree = tagField(tp(x), "degree");
     // (a gloss already superlative, "most high", is not doubled)
     if (degree === "S") return g1.startsWith("most ") ? g1 : "most " + g1;
     if (degree === "C") {
-      const c = field1(sense, "comparative");
+      const c = field(sense, "comparative");
       if (c !== false) return c as string;
       return g1.endsWith("er") ? g1 : "more " + g1;
     }
@@ -2392,11 +2403,11 @@ export function explainVerse(env: Env, ref: string, words: WordRow[]): string[] 
       n === false ? "#f" : String(n),
       u(x, "greek") as string,
       lem !== false ? lem : "",
-      tag !== false ? displayDatum(tag) : "?",
-      sense !== false ? (typeof sense === "string" ? sense : displayDatum(sense.datum)) : "",
+      tag !== false ? tag : "?",
+      sense !== false ? sense : "",
       role !== false ? role : "",
       (u(x, "helper") as string) +
-        (T(u(x, "phrase")) ? "\tphrase " + writeDatum(u(x, "fixed") as string) : ""),
+        (T(u(x, "phrase")) ? "\tphrase " + writeString(u(x, "fixed") as string) : ""),
     ].join("\t");
   });
 }
@@ -2404,50 +2415,46 @@ export function explainVerse(env: Env, ref: string, words: WordRow[]): string[] 
 // ---- Output -------------------------------------------------------------------------------
 
 /**
- * `segments->sexp`: segments in translation-file form: refs as N, (N sense)
- * or (N sense "lemma"), the lemma written only when it differs from the
- * table's (TABLE_LEMMAS: word number → the table's lemma).
+ * `segments->sexp`: segments as the data files write them: refs as N,
+ * [N, sense] or [N, sense, "lemma"], the lemma written only when it differs
+ * from the table's (TABLE_LEMMAS: word number → the table's lemma).
  */
-export function segmentsToSexp(
+export function segmentsToYaml(
   env: Env,
   segs: Seg[],
   tableLemmas: Map<number | F, string>
-): Datum[] {
-  return segs.map(([text, ...refs]): Datum => [
+): Segment[] {
+  return segs.map(([text, ...refs]): Segment => [
     text,
-    ...refs.map((r): Datum => {
-      if (r.kind === "cont") return [new Sym("cont"), r.n];
-      const lem = r.lemma;
-      const ss = typeof lem === "string" ? env.senses.get(lem) : undefined;
-      const dflt = ss && ss.length > 0 ? ss[0].name : false;
+    ...refs.map((r): DataRef => {
+      const n = r.n as number;
+      if (r.kind === "cont") return { cont: n };
+      const lem = r.lemma as string;
+      const ss = env.senses.get(lem);
+      const dflt = ss && ss.length > 0 ? ss[0].sense : false;
       const sense = r.sense !== false ? r.sense : dflt;
       const table = tableLemmas.get(r.n) ?? "";
-      const n = r.n as Datum;
       if (lem === table && (sense === false || sense === dflt)) return n;
-      if (lem === table) return [n, senseDatum(sense as string)];
-      if (sense === false) return [n, new Sym("unknown"), lem];
-      return [n, senseDatum(sense), lem];
+      if (lem === table) return [n, sense as string];
+      if (sense === false) return [n, "unknown", lem];
+      return [n, sense, lem];
     }),
   ]);
 }
 
 /**
  * `write-chapter`: the text of the chapter file PATH: its schema line and
- * HEADER (comment lines), then each verse (number, segments), a blank line
- * between verses.
+ * HEADER (comment lines), then each verse (number, literal layer), a blank
+ * line between verses.
  */
 export function writeChapter(
   path: string,
   header: string[],
-  verses: [number | string, Datum[]][]
+  verses: [VerseNumber, readonly LiteralItem[]][]
 ): string {
-  const forms = verses.map(([num, segs]): Datum => [
-    new Sym("verse"),
-    num,
-    [new Sym("status"), new Sym("draft")],
-    [new Sym("literal"), ...segs],
-  ]);
-  const doc = yamlDocument(toYaml("literal-chapter", forms));
+  const doc = yamlDocument(
+    verses.map(([verse, literal]): LiteralVerse => ({ verse, status: "draft", literal }))
+  );
   doc.contents!.items.forEach((v, i) => {
     if (i > 0) (v as { spaceBefore?: boolean }).spaceBefore = true;
   });

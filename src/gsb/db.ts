@@ -27,7 +27,6 @@ import { bookByDisplayName, bookSlug } from "./bible.js";
 import { foldKey, readLines, readText, splitTab } from "./core.js";
 import { isCharAlphabetic, stringToNumber, stringTrimBoth } from "./guile.js";
 import { koineAudioName, koineEspeak, koineIpa, koineKey } from "./koine.js";
-import { assq, cadr } from "./literal-data.js";
 import {
   type Chapter,
   chapterLess,
@@ -36,13 +35,17 @@ import {
   literalChapterPath,
   literalFiles,
   literalFormRows,
-  literalOverrideForms,
-  literalPhraseForms,
+  literalOverrides,
+  literalPhrases,
   loadLiteralEnv,
   type Reading,
 } from "./literal.js";
-import { type Datum, display, Sym } from "./datum.js";
-import { isVerse, type LiteralVerse, type TranslationVerse } from "./data-yaml.js";
+import {
+  isVerse,
+  type LiteralVerse,
+  type TranslationVerse,
+  type WordOverride,
+} from "./data-yaml.js";
 import { type Page, pageHeader, pageLines, parsePage, lineItems } from "./swete.js";
 import {
   bookField,
@@ -81,10 +84,13 @@ type F = false;
 export const EMPTY = Symbol("empty");
 
 /** A value of a row: NULL for false, null, undefined and "". */
-type Value = Datum | null | undefined | typeof EMPTY;
+type Value = Json | null | undefined | typeof EMPTY;
 
-/** `json`: JSON text for strings, numbers, booleans, symbols (as strings) and arrays. */
-export function json(x: Datum): string {
+/** A value json writes. */
+type Json = string | number | boolean | readonly Json[];
+
+/** `json`: JSON text for strings, numbers, booleans and arrays. */
+export function json(x: Json): string {
   if (typeof x === "string") {
     let out = '"';
     for (const c of x) {
@@ -96,7 +102,6 @@ export function json(x: Datum): string {
     return out + '"';
   }
   if (typeof x === "number") return String(x);
-  if (x instanceof Sym) return json(x.name);
   if (x === true) return "true";
   if (x === false) return "false";
   return "[" + x.map(json).join(",") + "]";
@@ -107,11 +112,8 @@ export function sql(x: Value): string {
   if (x === false || x === null || x === undefined || x === "") return "NULL";
   if (x === EMPTY) return "''";
   if (typeof x === "number") return String(x);
-  // (a symbol is its name: the Guile tested (eq? x 'empty) first and wrote
-  // the sense `empty` of κενός as '')
-  if (x instanceof Sym) return sql(x.name);
   if (typeof x === "string") return "'" + x.replaceAll("'", "''") + "'";
-  throw new TypeError(`sql: not a value: ${display(x as Datum)}`);
+  throw new TypeError(`sql: not a value: ${JSON.stringify(x)}`);
 }
 
 /** `text`: S, the empty string written as '' rather than NULL. */
@@ -760,7 +762,7 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
           w.post,
           tagged ? tagged.lemma : w.lemma,
           w.strong,
-          tagged ? (tagged.tag as Datum) : w.morph,
+          tagged ? tagged.tag : w.morph,
           w.flags.length > 0 ? json(w.flags) : false,
         ];
       });
@@ -853,7 +855,7 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
         i + 1,
         // '' is a gloss (unrendered), not NULL: written as ''''.
         text(s.gloss[0]),
-        json([...s.gloss]),
+        json(s.gloss),
         s.readable ?? false,
         s.why,
       ])
@@ -1013,19 +1015,13 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
       "why",
       "file",
     ],
-    literalOverrideForms().forms.map(([path, f], k): Value[] => {
-      const items = f.slice(2);
-      const at = f[1] as string;
-      if ((f[0] as Sym).name === "word") {
-        const parts = at.split("#");
-        if (parts.length < 2) throw new TypeError(`${path}: (word ${at} ...) has no #n`);
-        const item = (key: string): Value => {
-          const x = assq(items, key);
-          if (x === false) return false;
-          const v = cadr(x);
-          return v instanceof Sym ? v.name : v === "" ? EMPTY : v;
+    literalOverrides().map(([path, o], k): Value[] => {
+      if ("word" in o) {
+        const parts = o.word.split("#");
+        const item = (key: Exclude<keyof WordOverride, "word">): Value => {
+          const v = o[key];
+          return v === undefined ? false : v === "" ? EMPTY : v;
         };
-        const why = item("why");
         return [
           k + 1,
           parts[0],
@@ -1038,13 +1034,13 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
           item("before"),
           item("after"),
           item("subject"),
-          why === false ? EMPTY : why,
+          item("why"),
           path,
         ];
       }
       return [
         k + 1,
-        at,
+        o.verse,
         false,
         "verse",
         false,
@@ -1054,35 +1050,16 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
         false,
         false,
         false,
-        cadr(assq(items, "why") as Datum[]),
+        o.why,
         path,
       ];
     })
   );
-  const phrases = literalPhraseForms();
+  const phrases = literalPhrases();
   yield* insert(
     "literal_phrases",
     ["ord", "lemmas", "senses", "english", "tag", "why"],
-    phrases.map((p, i) => {
-      const fld = (k: string): Datum[] | F => {
-        const x = assq((p as Datum[]).slice(1), k);
-        return x === false ? false : x.slice(1);
-      };
-      const lemmas = fld("lemmas") as Datum[];
-      const senses = (fld("senses") as Datum[]).map((s) => {
-        if (!(s instanceof Sym)) throw new TypeError("literal_phrases: a sense is not a symbol");
-        return s.name;
-      });
-      const tag = fld("tag");
-      return [
-        i + 1,
-        json(lemmas),
-        json(senses),
-        (fld("english") as Datum[])[0],
-        tag !== false ? tag[0] : false,
-        (fld("why") as Datum[])[0],
-      ];
-    })
+    phrases.map((p, i) => [i + 1, json(p.lemmas), json(p.senses), p.english, p.tag ?? false, p.why])
   );
   // pronunciations of the Septuagint's words and lemmas (./koine.ts)
   const texts = sortStrings([...otSpellings]).filter((t) => koineKey(t) !== null);

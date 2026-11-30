@@ -61,8 +61,8 @@ export {
   literalChapterPath,
   literalFiles,
   literalFormRows,
-  literalOverrideForms,
-  literalPhraseForms,
+  literalOverrides,
+  literalPhrases,
   loadLiteralEnv,
   makeEnv,
   type Reading,
@@ -76,7 +76,7 @@ export {
   explainVerse,
   renderVerse,
   type Seg,
-  segmentsToSexp,
+  segmentsToYaml,
   writeChapter,
 } from "./literal-render.js";
 export { normalizeForCompare, verseProblems, verseWarnings } from "./literal-check.js";
