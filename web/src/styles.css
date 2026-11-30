@@ -852,6 +852,8 @@ kbd {
   color: var(--text);
   font: inherit;
   text-align: left;
+}
+button.w {
   cursor: pointer;
 }
 .w .g {
@@ -865,7 +867,7 @@ kbd {
   color: var(--text-secondary);
 }
 @media (hover: hover) {
-  .w:hover {
+  button.w:hover {
     border-color: var(--rule);
   }
 }

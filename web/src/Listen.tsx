@@ -37,6 +37,9 @@ export function ListenPage({ listen }: { listen: Listen }) {
         syllable marked ˈ, and how often it is used in the Septuagint. If the IPA shows boxes,
         install a font with IPA symbols, such as Gentium Plus, Charis SIL or Noto Sans.
       </p>
+      <noscript>
+        <p className="note">Playing the audio needs JavaScript.</p>
+      </noscript>
 
       <h2>Vowels</h2>
       {listen.vowels.map((r) => (

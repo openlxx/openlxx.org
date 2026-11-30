@@ -1,6 +1,7 @@
 // The study edition (/study/<slug>/<chapter>/): the Greek word by word, each
 // word with the English it is translated by. Without JavaScript the words and
-// glosses read as they are; with it, each word is a button that opens its
+// glosses read as plain text, with no controls that do nothing; once the
+// script runs, each word is a button that opens its
 // details (lemma, parsing, sense, audio), a non-modal disclosure inside the
 // verse, and each verse plays word by word. A verse's words are one Tab stop:
 // the arrow keys move between them (roving tabindex).
@@ -34,6 +35,9 @@ const StopIcon = () => (
 
 export function StudyPage({ chapter }: { chapter: StudyChapter }) {
   const [open, setOpen] = useState<Open>(null);
+  // Words become buttons, and verses get play buttons, only once they can work.
+  const [ready, setReady] = useState(false);
+  useEffect(() => setReady(true), []);
   const verses = chapter.items.filter((i) => i.kind === "verse");
 
   // A pinned popup closes on a press outside its verse; it is not modal.
@@ -62,6 +66,9 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
         says the verse word by word. <a href={chapter.readHref}>Read this chapter</a> as plain
         English.
       </p>
+      <noscript>
+        <p className="note">The word details and the audio need JavaScript.</p>
+      </noscript>
       <Options
         prev={chapter.prev}
         next={chapter.next}
@@ -79,6 +86,7 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
               open={open?.anchor === item.anchor ? open : null}
               anyPinned={!!open?.pinned}
               setOpen={setOpen}
+              ready={ready}
             />
           ) : (
             <p className="interruption" key={i}>
@@ -109,12 +117,14 @@ function VerseView({
   open,
   anyPinned,
   setOpen,
+  ready,
 }: {
   verse: StudyVerse;
   chapter: StudyChapter;
   open: Open;
   anyPinned: boolean;
   setOpen: (o: Open) => void;
+  ready: boolean;
 }) {
   const [current, setCurrent] = useState(0);
   const [speaking, setSpeaking] = useState<number | null>(null);
@@ -184,7 +194,7 @@ function VerseView({
         <a className="vn" href={`#${anchor}`} aria-label={`Verse ${verse.verse}`}>
           {verse.verse}
         </a>
-        {spoken.length > 0 && (
+        {ready && spoken.length > 0 && (
           <button
             type="button"
             className="play"
@@ -197,29 +207,9 @@ function VerseView({
       </div>
       <div className="vbody">
         <div className="words" lang="grc" onKeyDown={onWordsKey}>
-          {words.map((w, i) => (
-            <span key={w.n}>
-              {i > 0 && " "}
-              <button
-                type="button"
-                ref={(el) => {
-                  buttons.current[i] = el;
-                }}
-                className={
-                  "w" + (open?.n === w.n ? " pointed" : "") + (speaking === w.n ? " speaking" : "")
-                }
-                tabIndex={i === current ? 0 : -1}
-                aria-expanded={open?.n === w.n}
-                aria-controls={detailsId}
-                onFocus={() => setCurrent(i)}
-                onPointerEnter={(e) => {
-                  if (e.pointerType === "mouse" && !anyPinned)
-                    setOpen({ anchor, n: w.n, pinned: false });
-                }}
-                onClick={() =>
-                  setOpen(open?.n === w.n && open.pinned ? null : { anchor, n: w.n, pinned: true })
-                }
-              >
+          {words.map((w, i) => {
+            const text = (
+              <>
                 <span className="g">
                   {w.pre}
                   {w.word}
@@ -228,9 +218,44 @@ function VerseView({
                 <span className="e" lang="en">
                   {w.gloss ?? " "}
                 </span>
-              </button>
-            </span>
-          ))}
+              </>
+            );
+            return (
+              <span key={w.n}>
+                {i > 0 && " "}
+                {!ready ? (
+                  <span className="w">{text}</span>
+                ) : (
+                  <button
+                    type="button"
+                    ref={(el) => {
+                      buttons.current[i] = el;
+                    }}
+                    className={
+                      "w" +
+                      (open?.n === w.n ? " pointed" : "") +
+                      (speaking === w.n ? " speaking" : "")
+                    }
+                    tabIndex={i === current ? 0 : -1}
+                    aria-expanded={open?.n === w.n}
+                    aria-controls={detailsId}
+                    onFocus={() => setCurrent(i)}
+                    onPointerEnter={(e) => {
+                      if (e.pointerType === "mouse" && !anyPinned)
+                        setOpen({ anchor, n: w.n, pinned: false });
+                    }}
+                    onClick={() =>
+                      setOpen(
+                        open?.n === w.n && open.pinned ? null : { anchor, n: w.n, pinned: true }
+                      )
+                    }
+                  >
+                    {text}
+                  </button>
+                )}
+              </span>
+            );
+          })}
         </div>
         {verse.english === null ? (
           <p className="en missing">Not yet translated.</p>
