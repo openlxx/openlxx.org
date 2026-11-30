@@ -1,39 +1,51 @@
-# Greek Source Bible: lemma audio
+# Greek Source Bible: word audio
 
-One MP3 per Septuagint lemma, saying the word as it sounded in Imperial
-Koine (about the first century AD), the Greek in which the Septuagint was
-read when the New Testament was written. The study edition's word popup
-has a Listen button that plays it, beside the pronunciation in IPA.
+One MP3 for every spelling in the Septuagint, of the words as printed and of
+their lemmas, saying it as it sounded in Imperial Koine (about the first
+century AD), the Greek in which the Septuagint was read when the New
+Testament was written. In the study edition's word popup, one button plays
+the word as printed (κήτη) and another its lemma (κῆτος), each with its IPA;
+when the two sound the same there is one button.
 
 ```sh
-make gsb/db           # the pronunciations table (needed first)
-make gsb/audio        # make missing or changed files (about 2 minutes for all of them on 4 cores)
+make gsb/db           # the pronunciations tables (needed first)
+make gsb/audio        # make missing or changed files (about 15 minutes for all of them on 4 cores; new books only add their new spellings)
 make gsb/audio/check  # fail if a file is missing, stale or unused
-./scripts/gsb-audio.sh say ἀρχή εὐλογέω   # IPA, espeak-ng phonemes, file name
+./scripts/gsb-audio.sh say ἀρχή κήτη   # IPA, espeak-ng phonemes, file name
 ```
 
 ## What is where
 
 | path | what |
 |---|---|
-| `scripts/lib/gsb-koine.scm` | the sound rules: lemma to IPA, espeak-ng phonemes and file name (test: `scripts/lib/test/gsb-koine/`) |
-| `pronunciations` table in the database | every Septuagint lemma (`words.lemma` of Old Testament books) with its IPA, phonemes and file; built by `make gsb/db` |
-| `assets/bible/gsb/audio/lemma/*.mp3` | the audio, served at `/assets/bible/gsb/audio/lemma/` |
-| `gsb/audio/lemmas.tsv` | generated: what each file was made from (phonemes and settings), so a run remakes only what changed |
-| `data/pronunciations.tsv` on the site | written by `make gsb/site`: lemma, IPA and file for every lemma whose file exists; the popup reads it |
+| `scripts/lib/gsb-koine.scm` | the sound rules: spelling to key, IPA, espeak-ng phonemes and file name (test: `scripts/lib/test/gsb-koine/`) |
+| `pronunciations` table in the database | every spelling key with its IPA, phonemes and file; built by `make gsb/db` |
+| `pronunciation_keys` table | every Septuagint word (`words.word`) and lemma (`words.lemma`) as printed, with its key |
+| `assets/bible/gsb/audio/word/*.mp3` | the audio, served at `/assets/bible/gsb/audio/word/` |
+| `gsb/audio/words.tsv` | generated: what each file was made from (phonemes and settings), so a run remakes only what changed |
+| `data/audio/NN-<book>.tsv` on the site | written by `make gsb/site`: each word and lemma of one book, as printed, with its IPA and file, where the file exists; the popup reads its book's file |
 
-Homonyms share a file (μήν (I) and μήν (II) are both `mh3n.mp3`); the
-homonym number and an optional ending in parentheses (ἔξεστι(ν)) are not
-said. Numerals (σνʹ) have no audio. A lemma the database does not know yet
-(about 6% of Septuagint words still have none) has no audio until it is
-lemmatized; rerun `make gsb/db gsb/audio` after new books or form analyses.
+## Keys: which spellings share a file
 
-File names spell the lemma in ASCII so no two lemmas collide, even on
+A word or lemma is filed under its key (`koine-key`): the part that is
+said, lowercase, grave accent as acute, σ for final ς, with no elision mark.
+θεὸς, Θεός and θεός are one file; so are the lemma μήν (I), μήν (II) and the
+word μήν. The homonym number and an optional ending in parentheses
+(ἔξεστι(ν)) are not said. Numerals (σνʹ) have no audio.
+
+Two written accents on a word (σπέρματός, the second thrown back from a
+following enclitic) give one stress, on the first. Words still in Swete's
+unaccented capitals (flag `caps`) have no word audio, since their stress is
+unknown; their lemma still plays. A word the database has no lemma for yet
+(about 6% of Septuagint words) still has its own audio, but no lemma button
+until it is lemmatized. Rerun `make gsb/db gsb/audio` after new books or form
+analyses.
+
+File names spell the key in ASCII so no two keys collide, even on
 case-insensitive file systems: the Beta Code letters in lowercase (η `h`,
-θ `q`, ξ `c`, χ `x`, ψ `y`, ω `w`, final ς `j`), `8` before a capital,
-and the marks as digits: smooth `1`, rough `2`, acute `3`, grave `4`,
-circumflex `5`, diaeresis `6`, iota subscript `7`; a space is `-`.
-ἀρχή is `a1rxh3.mp3`, Ἰσραήλ `8i1srah3l.mp3`.
+θ `q`, ξ `c`, χ `x`, ψ `y`, ω `w`), and the marks as digits: smooth `1`,
+rough `2`, acute `3`, circumflex `5`, diaeresis `6`, iota subscript `7`; a
+space is `-`. ἀρχή is `a1rxh3.mp3`, Ἰσραήλ `i1srah3l.mp3`, κήτη `kh3th.mp3`.
 
 ## The pronunciation
 
@@ -68,8 +80,9 @@ language, written out in our own code.
 
 A vowel pair is not a diphthong when the second letter has a diaeresis or the
 first a breathing or accent (ἀυτμή ayˈtme). A word with no written accent and
-several syllables is stressed on its last; most such lemmas are Hebrew names,
-which Greek readers stressed on the last syllable.
+several syllables is stressed on its last. Most such lemmas are Hebrew names,
+which Greek readers stressed on the last syllable; most such printed words
+are enclitics (ἐστι, τινων, ποτε), whose own accent falls there too.
 
 This is one reconstruction among several. Choices a later session may
 revisit with the owner: η as close e rather than i, θ and χ as fricatives
@@ -80,10 +93,10 @@ doubled consonants said once.
 
 `espeak-ng` reads the phonemes (its `grc` voice, whose phoneme table has
 ü, open and close e, ɣ, ð and θ), at 115 words a minute; `ffmpeg` trims the
-silence and encodes mono MP3 at 22050 Hz and 32 kbit/s (about 3.5 kB a
-word, 22 MB in all). The settings are in `scripts/gsb-audio.scm`; changing
+silence and encodes mono MP3 at 22050 Hz and 32 kbit/s (about 3.7 kB a
+word, 150 MB in all). The settings are in `scripts/gsb-audio.scm`; changing
 one remakes every file. Output is deterministic (bit-exact encoding, no
-tags), so an unchanged lemma gives the same file.
+tags), so an unchanged spelling gives the same file.
 
 The sound is synthetic and plain. Its value is that every vowel, consonant
 and stress follows the rules above, which a recording of a modern speaker
