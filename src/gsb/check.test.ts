@@ -36,7 +36,7 @@ describe("gsb-check on data/", { timeout: 60_000 }, () => {
       'john.1.2#4\tἀρχῇ\tbeginning\t"beginning"',
       "",
     ]);
-    expect(lines.length).toBe(180);
+    expect(lines.length).toBe(183);
   }, 60_000);
 
   it("fails --uses for a lemma no chapter uses", () => {

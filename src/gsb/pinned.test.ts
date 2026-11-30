@@ -28,8 +28,8 @@ describe("data/literal regenerated", () => {
   });
 
   const books = existingChapters().filter(([b]) => !only || only.includes(bookField(b, "id")));
-  it("has the 947 chapters of 39 books", () => {
-    if (!only) expect(books.reduce((n, [, cs]) => n + cs.length, 0)).toBe(947);
+  it("has the 965 chapters of 40 books", () => {
+    if (!only) expect(books.reduce((n, [, cs]) => n + cs.length, 0)).toBe(965);
   });
   for (const [book, chapters] of books) {
     it(`${bookField(book, "id")}: ${chapters.length} chapters byte for byte`, () => {
@@ -49,7 +49,7 @@ describe("data/literal regenerated", () => {
 describe("pinned outputs", () => {
   it("writes the database's SQL text unchanged", () => {
     expect(sha256([...writeSql({ say: () => {} })].join(""))).toBe(
-      "d90835301929ad878f90d908fbbfa0c2b069e342e306ad0b819001ad4240c7be"
+      "9ab8b715141457b9c22023f1e829389d799de00ac2fd0c94c3664fad0526865c"
     );
   }, 300_000);
 

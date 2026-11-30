@@ -2998,6 +2998,12 @@
       gloss: ["hear", "heard", "hears", "hearing"]
       why: "To hear. With the genitive of a person's voice it can mean \"heed, obey\" (Genesis 3:17); the literal layer keeps \"hear\" and the readable layer may say \"listen to\"."
 
+- lemma: "ἀκρασία"
+  senses:
+    - sense: intemperance
+      gloss: ["intemperance", "intemperances"]
+      why: "Want of self-mastery (ἀκρατής \"uncontrolled\"): αὐτὸς ἔνοχος ἐν ποικιλίᾳ ἁμαρτωλῶν, ἐν ἀκρασίαις (Psalms of Solomon 4:3); Matthew 23:25; 1 Corinthians 7:5. \"Intemperance\" keeps it apart from ἀκρατής \"uncontrolled\" and ἀσωτία \"debauchery\"."
+
 - lemma: "ἀκρατής"
   senses:
     - sense: uncontrolled
@@ -3529,6 +3535,12 @@
       gloss: ["foreign"]
       why: "Belonging to another, foreign (Genesis 17:12 υἱὸς ἀλλότριος \"foreign son\"; Hebrews 11:9, 34; Matthew 17:25-26)."
 
+- lemma: "ἀλλοτριότης"
+  senses:
+    - sense: foreignness
+      gloss: ["foreignness"]
+      why: "(LXX, supplied.) The quality of being ἀλλότριος \"foreign\", estrangement: ἐν ἀλλοτριότητι ὁ ἐχθρὸς ἐποίησεν (Psalms of Solomon 17:15), the enemy acting as an alien. \"Foreignness\" keeps it with ἀλλότριος \"foreign\" and apart from ἀλλοτρίωσις \"alienation\"."
+
 - lemma: "ἀλλοτρίως"
   senses:
     - sense: foreignly
@@ -3591,6 +3603,9 @@
     - sense: unreckoned
       gloss: ["unreckoned"]
       why: "Not counted, void (λόγος \"account\"): καὶ αἱ ἡμέραι αἱ πρότεραι ἄλογοι ἔσονται \"and the former days will be unreckoned\" (Numbers 6:12), the days of a vow broken by defilement, which do not count. \"Speechless\" would be false there."
+    - sense: unreasoning
+      gloss: ["unreasoning"]
+      why: "Without reason, of a passion: ὀργὴν καὶ θυμὸν ἄλογον (Psalms of Solomon 16:10), anger not ruled by reason. \"Speechless\" would be false of anger; \"unreasoning\" is the sense the entry's first why names for 2 Peter 2:12."
 
 - lemma: "Ἀλλών"
   senses:
@@ -3848,6 +3863,12 @@
     - sense: name
       gloss: ["Hamath"]
       why: "(LXX, supplied.) ᾐσχύνθη Ἁμὰθ καὶ Ἁγάθ (Jeremiah 48:1), where the Hebrew has \"the fortress is put to shame and dismayed\". The Greek makes two names; Ἁμάθ is the Greek spelling of Hamath, so the English follows it: Hamath. Indeclinable. For the owner."
+
+- lemma: "ἀμαθία"
+  senses:
+    - sense: unlearnedness
+      gloss: ["unlearnedness"]
+      why: "(LXX, supplied.) Want of learning, stupidity (ἀ- and μανθάνω \"learn\"): ἀποστρέψαι ψυχὴν εὐήκοον ἀπὸ ἀμαθίας ἐν ἀγνοίᾳ (Psalms of Solomon 18:5). \"Unlearnedness\" because ἄγνοια, in the same line, has \"ignorance\"."
 
 - lemma: "Ἀμαλήκ"
   senses:
@@ -4975,11 +4996,24 @@
       gloss: ["lifter", "lifters"]
       why: "(LXX, supplied.) An implement for taking up (ἀναλαμβάνω \"take up\"), a ladle or scoop among the bronze vessels of the temple: τοὺς ποδιστῆρας καὶ τοὺς ἀναλημπτῆρας καὶ τοὺς λέβητας (2 Chronicles 4:16). \"Lifter\" keeps the root and stays apart from κύαθος \"ladle\". For the owner: the exact vessel is uncertain."
 
+- lemma: "ἀνάλημψις"
+  senses:
+    - sense: taking-up
+      gloss: ["taking up"]
+      why: "A taking up (ἀναλαμβάνω \"take up\"): τὸ γῆρας αὐτοῦ εἰς ἀνάλημψιν (Psalms of Solomon 4:20), of the sinner's old age; Luke 9:51. \"Taking up\" is the noun of ἀναλαμβάνω's \"take up\" and shares its English on purpose. Whether a removal by death is meant here is uncertain."
+
 - lemma: "ἀναλίσκω"
   senses:
     - sense: consume
       gloss: ["consume", "consumed", "consumes", "consuming"]
       why: "To use up, consume (Genesis 41:30 ἀναλώσει ὁ λιμὸς τὴν γῆν; Luke 9:54; Galatians 5:15)."
+
+- lemma: "ἀναλογίζομαι"
+  senses:
+    - sense: reckon-up
+      verb: ["reckon up", "reckoned up", "reckoned up"]
+      gloss: ["reckon up", "reckoned up", "reckons up", "reckoning up"]
+      why: "To reckon up, think over (ἀνά + λογίζομαι \"reckon\"): ἀνελογισάμην τὰ κρίματα τοῦ θεοῦ (Psalms of Solomon 8:7); Hebrews 12:3. \"Reckon up\" keeps λογίζομαι's English with a particle for ἀνά, as ἀναλαμβάνω \"take up\" does; \"consider\" and \"ponder\" are other verbs'."
 
 - lemma: "ἀνάλωσις"
   senses:
@@ -5028,6 +5062,12 @@
       verb: ["call to mind", "called to mind", "called to mind"]
       gloss: ["call to mind", "called to mind", "calls to mind", "calling to mind"]
       why: "To remind; to recall to mind (Genesis 41:9 Τὴν ἁμαρτίαν μου ἀναμιμνήσκω σήμερον, the cupbearer; Mark 14:72; 2 Timothy 1:6). \"Call to mind\" keeps it apart from μιμνῄσκω \"remember\"."
+
+- lemma: "ἀνάμιξις"
+  senses:
+    - sense: admixture
+      gloss: ["admixture", "admixtures"]
+      why: "(LXX, supplied.) A mixing up, mingling (ἀναμίγνυμι \"intermingle\"): αὐταὶ ἐμιαίωσαν αὑτὰς ἐν φυρμῷ ἀναμίξεως (Psalms of Solomon 2:15), of unlawful unions. \"Admixture\" because \"intermingle\", \"mingle\", \"commingle\", \"intermixture\" and φυρμός \"jumble\" are other words'."
 
 - lemma: "ἀνάμνησις"
   senses:
@@ -5105,6 +5145,12 @@
     - sense: unworthy
       gloss: ["unworthy"]
       why: "Unworthy (ἀν- + ἄξιος \"worthy\"); neuter plural as adverb, unworthily: τῇ τῶν ἀνάξια δυναστευόντων λοιμότητι (Esther E:7); 1 Corinthians 6:2. \"Unworthy\" keeps ἄξιος in view."
+
+- lemma: "ἄναξις"
+  senses:
+    - sense: installation
+      gloss: ["installation", "installations"]
+      why: "(LXX, supplied.) A leading up (ἀνά + ἄγω), the bringing forward of one into office: ἐν ἀνάξει χριστοῦ αὐτοῦ (Psalms of Solomon 18:6), at the installation of his anointed. \"Installation\" because ἀνάγω has \"lead up\" and \"bring up\" is another verb's; unsure whether the word means the anointed one's appearing or his enthronement, and \"installation\" leans to the second."
 
 - lemma: "ἀνάπαυμα"
   senses:
@@ -5194,6 +5240,12 @@
       verb: ["set aflutter", "set aflutter", "set aflutter"]
       gloss: ["set aflutter", "sets aflutter", "setting aflutter"]
       why: "(LXX, supplied.) To raise the feathers (πτερόν \"wing, feather\"), to excite, put in a flutter: ὅτι αὐτοὶ ἀνεπτέρωσάν με (Song 6:5), of the bride's eyes. \"Set aflutter\" keeps the feathers of the Greek."
+
+- lemma: "ἀναπτέρωσις"
+  senses:
+    - sense: excitement
+      gloss: ["excitement", "excitements"]
+      why: "(LXX, supplied.) A setting aflutter, excitement (ἀναπτερόω \"set aflutter\"): οἱ ὀφθαλμοὶ αὐτοῦ ἐπ’ οἶκον ἕτερον ὀλοθρεῦσαι ἐν λόγοις ἀναπτερώσεως (Psalms of Solomon 4:15), words that stir up. \"Excitement\" because \"flutter\" is another verb's. Whether the words incite or flatter is uncertain."
 
 - lemma: "ἀναπτύσσω"
   senses:
@@ -6675,6 +6727,12 @@
       gloss: ["make out", "made out", "makes out", "making out"]
       why: "(LXX, supplied.) To look away at, see clearly how a thing turns out (the aorist of ἀφοράω; Philippians 2:23 ὡς ἂν ἀφίδω τὰ περὶ ἐμέ): ἕως οὗ ἀπίδῃ τί ἔσται τῇ πόλει (Jonah 4:5). \"Make out\" keeps it apart from εἶδον \"see\" and ἐπεῖδον \"look\"."
 
+- lemma: "ἀπείθεια"
+  senses:
+    - sense: disobedience
+      gloss: ["disobedience", "disobediences"]
+      why: "Disobedience, the noun of ἀπειθέω \"disobey\" (Romans 11:30; Ephesians 2:2; Hebrews 4:6): ὁ κριτὴς ἐν ἀπειθείᾳ (Psalms of Solomon 17:22), the judge beside the king in lawlessness. (LXX form supplied.)"
+
 - lemma: "ἀπειθέω"
   senses:
     - sense: disobey
@@ -7658,7 +7716,7 @@
 - lemma: "ἀπορία"
   senses:
     - sense: perplexity
-      gloss: ["perplexity"]
+      gloss: ["perplexity", "perplexities"]
       why: "Being at a loss, helplessness, perplexity, the noun of ἀπορέω \"be perplexed\": first of the plagues in Deuteronomy 28:22 (ἐν ἀπορίᾳ καὶ πυρετῷ); Luke 21:25 ἐν ἀπορίᾳ."
 
 - lemma: "ἀποσείω"
@@ -10622,6 +10680,12 @@
     - sense: name
       gloss: ["Uz"]
       why: "(LXX, supplied.) Job's land, ἐν χώρᾳ τῇ Αὐσίτιδι (Job 1:1), τῆς Αὐσείτιδος χώρας (32:2, Swete's ει): the Hebrew land of Uz, made a Greek feminine adjective of the land, like Γαλααδῖτις for Gilead. Traditional English Uz, the gloss of Ὤξ and Ὤς. Declined."
+
+- lemma: "αὐτάρκεια"
+  senses:
+    - sense: self-sufficiency
+      gloss: ["self-sufficiency"]
+      why: "Having enough, self-sufficiency (αὐτάρκης \"self-sufficient\"): μακάριος οὗ μνημονεύει ὁ θεὸς ἐν συμμετρίᾳ αὐταρκίας (Psalms of Solomon 5:18), where Swete spells it αὐταρκία; 2 Corinthians 9:8; 1 Timothy 6:6. \"Self-sufficiency\" keeps αὐτάρκης's English and stays apart from ἱκανός \"sufficient\"."
 
 - lemma: "αὐτάρκης"
   senses:

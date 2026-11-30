@@ -674,6 +674,13 @@
       gloss: ["take along", "took along", "takes along", "taking along", "taken along"]
       why: "To take to oneself, take along (Genesis 22:3 παρέλαβεν δὲ μεθ' ἑαυτοῦ δύο παῖδας; Matthew 2:13-14, 17:1). \"Take along\" keeps it apart from λαμβάνω \"take\"; receiving a teaching (1 Corinthians 11:23) will need its own sense."
 
+- lemma: "παραλείπω"
+  senses:
+    - sense: omit
+      verb: ["omit", "omitted", "omitted"]
+      gloss: ["omit", "omitted", "omits", "omitting"]
+      why: "(LXX, supplied.) To leave aside, pass over, omit: οὐ παρέλειπον ἁμαρτίαν ἣν οὐκ ἐποίησαν (Psalms of Solomon 8:14), no sin left undone. \"Omit\" because λείπω and καταλείπω have \"leave\"."
+
 - lemma: "παράλιος"
   senses:
     - sense: coastal
@@ -2374,6 +2381,9 @@
     - sense: attire
       gloss: ["attire", "attires"]
       why: "(LXX, supplied.) What is wrapped around one, clothing, attire (Exodus 33:6, the sons of Israel took off τὸν κόσμον αὐτῶν καὶ τὴν περιστολήν). \"Attire\" keeps it apart from στολή \"robe\" and ἱμάτιον \"garment\"."
+    - sense: swathing
+      gloss: ["swathing"]
+      why: "(LXX, supplied.) A wrapping up, the noun of περιστέλλω \"swathe\", whose -ing it shares: ἐν περιστολῇ παιδεύεται δίκαιος (Psalms of Solomon 13:7), discipline kept covered and sparing, not the garment of the sense attire. Chosen by the form row."
 
 - lemma: "περιστόμιον"
   senses:
@@ -3357,6 +3367,9 @@
       dative: "with"
       gloss: ["embroidery"]
       why: "(LXX, supplied.) Many-coloredness, colored work, embroidery (ποικίλος \"many-colored\"): the cover of the court's gate τῇ ποικιλίᾳ τοῦ ῥαφιδευτοῦ, \"with the embroidery of the needleworker\" (Exodus 27:16; 37). Kept beside ποικιλτής \"embroiderer\"."
+    - sense: variety
+      gloss: ["variety"]
+      why: "The same many-coloredness said of conduct, manifold variety: ἔνοχος ἐν ποικιλίᾳ ἁμαρτωλῶν (Psalms of Solomon 4:3), \"liable in variety of sinful [ones]\"; there no colored work is meant, so \"embroidery\" would mislead."
 
 - lemma: "ποικίλλω"
   senses:
