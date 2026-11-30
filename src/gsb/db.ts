@@ -7,10 +7,11 @@
 // half: its query helper and JSON writer for pages are not ported, nor is
 // anything that renders pages). The SQL text must stay identical, statement
 // for statement, to the text the Guile pipes into sqlite3, so that the two
-// databases dump alike (db.test.ts; `sqlite3 <db> .dump`). The one deliberate
-// difference: the `file` columns of form_analyses and literal_overrides name
+// databases dump alike (db.test.ts; `sqlite3 <db> .dump`). Two deliberate
+// differences: the `file` columns of form_analyses and literal_overrides name
 // the data files as they lie in this repository (data/literal/...), where the
-// Guile's say gsb/literal/... Function names are the Guile names in
+// Guile's say gsb/literal/...; and the symbol `empty` (the sense of κενός and
+// κατακενόω) is written 'empty', where the Guile wrote ''. Function names are the Guile names in
 // camelCase. Scheme's #f is `false`; SQL NULL is written for false and for
 // "", and EMPTY is the Guile's 'empty, the empty string ''.
 //
@@ -106,9 +107,9 @@ export function sql(x: Value): string {
   if (x === false || x === null || x === undefined || x === "") return "NULL";
   if (x === EMPTY) return "''";
   if (typeof x === "number") return String(x);
-  // (the Guile tests (eq? x 'empty) first, so a sense named `empty`, as of
-  // κενός, is written '' too)
-  if (x instanceof Sym) return x.name === "empty" ? "''" : sql(x.name);
+  // (a symbol is its name: the Guile tested (eq? x 'empty) first and wrote
+  // the sense `empty` of κενός as '')
+  if (x instanceof Sym) return sql(x.name);
   if (typeof x === "string") return "'" + x.replaceAll("'", "''") + "'";
   throw new TypeError(`sql: not a value: ${display(x as Datum)}`);
 }
