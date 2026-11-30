@@ -521,6 +521,20 @@ has("gen.12.1", "out of your land", "into the land which");
 has("lev.20.24", "You inherit their land");
 lacks("gen.1.1", "land");
 has("num.11.29", "And who may give");
+// Genesis pins retired (#71): README "Added in the Genesis cleanup".
+// Article + genitive demonstrative + noun: the demonstrative after its noun.
+has("gen.44.30", "out of the soul of this;");
+has("gen.48.6", "upon the lots of those");
+// Articular infinitives with words between the article and the infinitive.
+has("gen.35.17", "in her bearing severely");
+has("gen.47.29", "of not burying me");
+has("gen.39.23", "because of the Lord's being with him");
+has("gen.39.9", "because of your being his woman");
+has("gen.42.16", "until your utterances' coming to be apparent");
+// (γίνομαι's subject of members joined by καί stays after it)
+has("exod.9.28", "from coming to be voices of God and hail and fire");
+// Τί + article + noun + τοῦτο + a second person verb.
+has("gen.44.15", "What [is] this matter you made?");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

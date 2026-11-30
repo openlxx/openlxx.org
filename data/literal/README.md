@@ -721,6 +721,26 @@ punctuation-delimited stretch:
   warns `oath-if` for εἰ + future in an oath (Num 14:30): rendered "If" as
   the Greek has it.
 
+**Added in the Genesis cleanup** (#71; tests in the test file's "Genesis
+pins retired" block):
+- *Articular infinitives with words between.* After a preposition, an
+  article that does not agree with the next word governs the infinitive a
+  few words on, its subject before the gerund as a possessive and the rest
+  after it: διὰ τὸ τὸν κύριον μετ’ αὐτοῦ εἶναι "because of the Lord's being
+  with him", διὰ τὸ σὲ γυναῖκα αὐτοῦ εἶναι "because of your being his
+  woman", ἕως τοῦ φανερὰ γενέσθαι τὰ ῥήματα ὑμῶν "until your utterances'
+  coming to be apparent". Adverbs between the article and a pronoun subject
+  go after the infinitive (ἐν τῷ σκληρῶς αὐτὴν τίκτειν "in her bearing
+  severely"); after μή the pronoun of a transitive infinitive with no other
+  object is its object (τοῦ μή με θάψαι "of not burying me"). An accusative
+  after γίνομαι is its subject as after εἰμί, unless members joined by καί
+  follow (τοῦ γενέσθαι φωνὰς θεοῦ καὶ χάλαζαν stays in order).
+- *Article + genitive demonstrative + noun:* the demonstrative after its
+  noun, "the lots of those", "the soul of this" (τοῖς ἐκείνων κλήροις, τῆς
+  τούτου ψυχῆς), as a reflexive (rule 7).
+- *Τί + article + noun + τοῦτο + a first or second person verb* is "What
+  [is] this matter you did?", as Τί τοῦτο.
+
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
 Swete's capital at the start of direct speech (which also gets a comma).

@@ -96,6 +96,7 @@ export interface Unit {
   "no-longer"?: boolean;
   nor?: boolean;
   "poss-s"?: boolean;
+  "after-inf"?: boolean;
   "subj-done"?: boolean;
   subj?: string | F;
   may?: boolean;

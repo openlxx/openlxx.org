@@ -378,6 +378,21 @@ function npInternalMoves(span0: Unit[]): Unit[] {
       const s = move(lsc(span, i, uPlus(x, { moved: true, cap: false, speech: false })), i + 1, i);
       span = lsc(s, i, uPlus(s[i], { cap: T(u(x, "cap")), speech: T(u(x, "speech")) }));
       i += 2;
+    } else if (T(u(x, "after-inf"))) {
+      // ἐν τῷ σκληρῶς αὐτὴν τίκτειν: an adverb (or μή's object pronoun)
+      // between the article and the infinitive goes after the infinitive
+      // (the run up to the infinitive moves whole, its own moves still to come)
+      const k = cur.findIndex((y, m) => m > i && isInfinitive(y));
+      let e = i;
+      while (e < k && T(u(cur[e], "after-inf"))) e++;
+      if (k < 0) i++;
+      else {
+        // (past the subject after it, which moves before it next)
+        let z = k + 1;
+        while (z < cur.length && T(u(cur[z], "inf-np"))) z++;
+        const run = cur.slice(i, e).map((y) => uPlus(y, { "after-inf": false }));
+        span = [...cur.slice(0, i), ...cur.slice(e, z), ...run, ...cur.slice(z)];
+      }
     } else if (u(x, "role") === "inf-subject" && !T(u(x, "moved")) && p && isInfinitive(p)) {
       // an articular infinitive's subject goes before it as a possessive
       span = move(
@@ -403,9 +418,10 @@ function npInternalMoves(span0: Unit[]): Unit[] {
       );
       i += 2;
     } else if (
-      // article + reflexive genitive + noun: "the women of himself"
+      // article + reflexive genitive + noun: "the women of himself"; so a
+      // demonstrative of another gender or number: τῆς τούτου ψυχῆς "the soul of this"
       is(x, "T") &&
-      is(nx, "F") &&
+      (is(nx, "F") || (is(nx, "D") && !agree(nx, at(i + 2)))) &&
       caseOf(nx) === "G" &&
       !T(u(nx, "moved")) &&
       at(i + 2) &&
@@ -912,7 +928,9 @@ function invertQuestions(span0: Unit[]): Unit[] {
     between.length > 0 &&
     is(between[0], "D") &&
     genOf(between[0]) === "N" &&
-    ((["1", "2"].includes(tagField(tp(x), "person") as string) && between.length === 1) ||
+    // (also with its noun: Τί τὸ πρᾶγμα τοῦτο ἐποιήσατε "What [is] this matter you did")
+    ((["1", "2"].includes(tagField(tp(x), "person") as string) &&
+      between.every((y) => is(y, "D", "T", "N") && agree(y, between[0]))) ||
       (T(u(x, "subj-moved")) && between.length > 1 && !lemmaIn(x, "εἰμί")))
   ) {
     return [...take(span, q + 1), supplied("[is]"), ...span.slice(q + 1)];
