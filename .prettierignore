@@ -2,3 +2,5 @@ node_modules/
 build/
 dist/
 *.lock
+# The translation and its data: transcriptions and generated files, kept as made
+data/
