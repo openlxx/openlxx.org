@@ -154,6 +154,19 @@ $(GSB_DB): $(GSB_DB_INPUTS)
 	fi
 	$(JS_EXEC) run --silent gsb:db -- $@
 
+.PHONY: gsb/audio gsb/audio/check
+gsb/audio: $(GSB_DB) ## Make the missing or changed word and lemma audio (data/audio/word/) from the database; needs espeak-ng and ffmpeg
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:audio
+
+gsb/audio/check: $(GSB_DB) ## Fail if a Septuagint word or lemma audio file is missing or stale, or a file is unused
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:audio -- check
+
 .PHONY: gsb/uses
 gsb/uses: ## List every literal-layer use of a lemma with its sense and English (LEMMA=ἀρχή)
 	if [ -z "$(LEMMA)" ]; then echo "Usage: make gsb/uses LEMMA=<lemma as in data/greek/>, e.g. make gsb/uses LEMMA=ἀρχή" >&2; exit 2; fi
