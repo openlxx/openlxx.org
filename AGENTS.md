@@ -143,9 +143,8 @@ undone.
 `gh issue list -R openlxx/openlxx.org` is the current list. As of this
 writing:
 
-- **In flight:** #61 literal and readable layers with an options bar (PR #91);
-  #62 plain-text English at `/data/gsb.txt` (PR #85); #63 typed data and
-  YAML-terms checker messages; #13 the design audit to keep clear of.
+- **In flight:** #63 typed data and YAML-terms checker messages; #13 the
+  design audit of the React site; #66 the Psalms of Solomon transcription.
 - **Data and translation:** #66 transcribe the deuterocanon, then its literal
   layer; #67 references where LXX numbering differs; #69–#71 Swete tooling and
   literal cleanup; #72–#84 literal generator rule faults by book; #88 Psalms
