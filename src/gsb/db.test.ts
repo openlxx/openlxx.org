@@ -1,0 +1,297 @@
+// The database builder: a tiny database built from a two-verse data/ tree in
+// a temporary directory and queried (row counts, the word_english view,
+// full-text search, SQL quoting), as ursinia's scripts/lib/test/gsb-db/
+// test.scm checks the Guile builder; and the whole database built from the
+// real data/ (about 25 seconds), with rows checked that the Guile builder
+// wrote the same. Parity itself was checked by `sqlite3 <db> .dump` of the
+// Guile's database and this one, built from the same data (see db.ts).
+
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
+import * as sqlite from "sqlite";
+import sqlite3 from "sqlite3";
+import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { dbCli } from "./db-cli.js";
+import { buildDatabase, json, markdownSection, sql, sqliteProblem, EMPTY } from "./db.js";
+import { Sym } from "./sexp.js";
+
+const repo = process.cwd();
+const schema = readFileSync(join(repo, "data/schema.sql"), "utf8");
+
+/** Rows of QUERY against the database file DB, each a list of strings (NULL as ""). */
+async function q(db: string, query: string): Promise<string[][]> {
+  const h = await sqlite.open({
+    filename: db,
+    driver: sqlite3.Database,
+    mode: sqlite3.OPEN_READONLY,
+  });
+  try {
+    const rows = await h.all<Record<string, unknown>[]>(query);
+    return rows.map((r) => Object.values(r).map((v) => (v === null ? "" : String(v))));
+  } finally {
+    await h.close();
+  }
+}
+
+/** Run F with the working directory at DIR. */
+async function inDir<T>(dir: string, f: () => Promise<T>): Promise<T> {
+  const old = process.cwd();
+  process.chdir(dir);
+  try {
+    return await f();
+  } finally {
+    process.chdir(old);
+  }
+}
+
+describe("sql and json", () => {
+  it("writes literals as the Guile does", () => {
+    expect([sql(false), sql(""), sql(EMPTY), sql(3), sql("God's"), sql(new Sym("in"))]).toEqual([
+      "NULL",
+      "NULL",
+      "''",
+      "3",
+      "'God''s'",
+      "'in'",
+    ]);
+    // (eq? x 'empty) comes first in the Guile's sql
+    expect(sql(new Sym("empty"))).toBe("''");
+    expect(json(['a"b', "c\\d", "e\nf", 1, true])).toBe('["a\\"b","c\\\\d","e\\u000af",1,true]');
+  });
+
+  it("finds a markdown section", () => {
+    const md = "# T\n\n## A\n\n one \n\n## B\nx";
+    expect([markdownSection(md, "A"), markdownSection(md, "B"), markdownSection(md, "C")]).toEqual([
+      "one",
+      "x",
+      "",
+    ]);
+  });
+
+  it("has a SQLite with JSON and FTS5", async () => {
+    expect(await sqliteProblem()).toBe(null);
+  });
+});
+
+describe("gsb-db on a two-verse tree", () => {
+  const tmp = mkdtempSync(join(tmpdir(), "gsb-db-test-"));
+  afterAll(() => rmSync(tmp, { recursive: true, force: true }));
+  const put = (path: string, text: string) => {
+    mkdirSync(dirname(join(tmp, path)), { recursive: true });
+    writeFileSync(join(tmp, path), text);
+  };
+  const db = join(tmp, "out.sqlite");
+
+  beforeAll(async () => {
+    put("data/schema.sql", schema);
+    put(
+      "data/books.tsv",
+      "nn\tid\tenglish\tgreek\ttestament\tdeuterocanonical\trole\tsource\tnotes\tchapters\n01\tgen\tGenesis\tΓένεσις\tOT\tno\tmain\tswete\t\t50\n"
+    );
+    put(
+      "data/greek/01-gen.tsv",
+      "ref\tn\tpre\tword\tpost\tlemma\tstrong\tmorph\tflags\n" +
+        "gen.1.1\t1\t\tΕΝ\t\t\t\t\tcaps\n" +
+        "gen.1.1\t2\t\tἀρχῇ\t.\tἀρχή\tG746\t\t\n" +
+        "gen.1.2\t1\t\tἡ\t\tὁ\tG3588\t\t\n" +
+        "gen.1.2\t2\t\tγῆ\t.\tγῆ\tG1093\t\tlemma?,bracket\n"
+    );
+    put(
+      "data/lexicon/glosses/01-alpha.scm",
+      '(lemma "ἐν" (sense in (gloss "in") (why "w")))\n' +
+        '(lemma "ἀρχή" (sense beginning (gloss "beginning") (why "God\'s \'first\' word")))\n'
+    );
+    put(
+      "data/translation/01-gen/001.scm",
+      '(note "Chapter note.")\n' +
+        "(verse 1 (status draft)\n" +
+        '  (literal (clause ("In" (1 in "ἐν")) ("[the]") ("beginning." 2)))\n' +
+        '  (readable "In the beginning.")\n' +
+        '  (note 2 "Word note."))\n'
+    );
+    put(
+      "data/sources/swete/decisions.tsv",
+      "book\tscan\tleaf\tline\treading_a\treading_b\treading_c_first\tchosen\tbasis\ngen\tscan\t33\t1\tEN\tἘΝ\tΕΝ\tΕΝ\timage\n"
+    );
+    await inDir(tmp, async () => {
+      expect(await dbCli(["out.sqlite"])).toEqual({
+        stdout: "GSB: out.sqlite\n",
+        stderr: "",
+        code: 0,
+      });
+    });
+  });
+
+  it("has the words and verses", async () => {
+    expect(await q(db, "SELECT count(*) FROM words")).toEqual([["4"]]);
+    expect(await q(db, "SELECT ref, greek FROM verses ORDER BY id")).toEqual([
+      ["gen.1.1", "ΕΝ ἀρχῇ."],
+      ["gen.1.2", "ἡ γῆ."],
+    ]);
+    expect(await q(db, "SELECT flags FROM words WHERE ref = 'gen.1.2' AND n = 2")).toEqual([
+      ['["lemma?","bracket"]'],
+    ]);
+  });
+
+  it("aligns the translation", async () => {
+    expect(
+      await q(
+        db,
+        "SELECT n, lemma, sense, english FROM word_english WHERE ref = 'gen.1.1' ORDER BY n"
+      )
+    ).toEqual([
+      ["1", "ἐν", "in", "In"],
+      ["2", "ἀρχή", "beginning", "beginning."],
+    ]);
+    expect(
+      await q(db, "SELECT seg, clause, text, supplied FROM translation_segments ORDER BY seg")
+    ).toEqual([
+      ["1", "0", "In", "0"],
+      ["2", "0", "[the]", "1"],
+      ["3", "0", "beginning.", "0"],
+    ]);
+  });
+
+  it("quotes, searches and keeps notes", async () => {
+    expect(await q(db, "SELECT why FROM glosses WHERE lemma = 'ἀρχή'")).toEqual([
+      ["God's 'first' word"],
+    ]);
+    expect(
+      await q(
+        db,
+        "SELECT v.ref FROM search JOIN verses v ON v.id = search.rowid WHERE search MATCH 'greek_plain: αρχη'"
+      )
+    ).toEqual([["gen.1.1"]]);
+    expect(
+      await q(db, "SELECT count(*) FROM search WHERE search MATCH 'english: beginning'")
+    ).toEqual([["1"]]);
+    expect(
+      await q(
+        db,
+        "SELECT ifnull(chapter,''), ifnull(ref,''), ifnull(n,''), markdown FROM notes ORDER BY id"
+      )
+    ).toEqual([
+      ["1", "", "", "Chapter note."],
+      ["1", "gen.1.1", "2", "Word note."],
+    ]);
+  });
+
+  it("stores the transcription decisions compactly", async () => {
+    expect(await q(db, "SELECT leaf, chosen FROM transcription_decisions")).toEqual([["33", "ΕΝ"]]);
+    // A reading equal to the chosen one is NULL, the basis a number; the view
+    // spells every value out again.
+    expect(
+      await q(db, "SELECT ifnull(reading_c, 'NULL'), basis FROM transcription_decision_rows")
+    ).toEqual([["NULL", "1"]]);
+    expect(
+      await q(
+        db,
+        "SELECT scan, reading_a, reading_b, reading_c, chosen, basis FROM transcription_decisions"
+      )
+    ).toEqual([["scan", "EN", "ἘΝ", "ΕΝ", "ΕΝ", "image"]]);
+  });
+
+  it("gives the same bytes for the same inputs", async () => {
+    await inDir(tmp, () => buildDatabase("again.sqlite"));
+    expect(readFileSync(join(tmp, "again.sqlite")).equals(readFileSync(db))).toBe(true);
+  });
+
+  it("answers the command line", async () => {
+    expect((await dbCli(["--help"])).stdout).toMatch(/^Usage: npm run gsb:db -- \[OUT\]/);
+    expect(await dbCli(["doctor"])).toEqual({
+      stdout: "sqlite3: ok (JSON and FTS5 available)\n",
+      stderr: "",
+      code: 0,
+    });
+    expect((await dbCli(["a", "b"])).code).toBe(2);
+    await inDir(tmpdir(), async () => {
+      expect(await dbCli([])).toEqual({
+        stdout: "",
+        stderr: "gsb-db: data/books.tsv not found; run from the repo root (make gsb/db)\n",
+        code: 1,
+      });
+    });
+  });
+
+  it("refuses a broken concordance", async () => {
+    const bad = mkdtempSync(join(tmpdir(), "gsb-db-bad-"));
+    try {
+      mkdirSync(join(bad, "data/lexicon/glosses"), { recursive: true });
+      writeFileSync(join(bad, "data/books.tsv"), "nn\tid\n");
+      writeFileSync(join(bad, "data/lexicon/glosses/01-alpha.scm"), '(lemma "ἐν")\n');
+      const lines: string[] = [];
+      await inDir(bad, async () => {
+        await expect(buildDatabase("x.sqlite", { say: (l) => lines.push(l) })).rejects.toThrow(
+          "fix the concordance first (see `make gsb/lint`)"
+        );
+      });
+      expect(lines).toEqual([
+        'data/lexicon/glosses/: lemma ἐν has no senses; add (sense <name> (gloss "...") (why "..."))',
+      ]);
+    } finally {
+      rmSync(bad, { recursive: true, force: true });
+    }
+  });
+});
+
+describe("gsb-db on data/", () => {
+  const tmp = mkdtempSync(join(tmpdir(), "gsb-db-full-"));
+  afterAll(() => rmSync(tmp, { recursive: true, force: true }));
+  const db = join(tmp, "gsb.sqlite");
+  beforeAll(() => buildDatabase(db), 180_000);
+
+  it("holds every verse once, searchable", async () => {
+    expect(
+      await q(
+        db,
+        "SELECT (SELECT count(*) FROM verses) = (SELECT count(*) FROM search), " +
+          "(SELECT count(*) FROM translation t WHERE NOT EXISTS (SELECT 1 FROM verses v WHERE v.ref = t.ref)), " +
+          "(SELECT count(*) FROM books)"
+      )
+    ).toEqual([["1", "0", "85"]]);
+  });
+
+  // Rows as the Guile builder wrote them from the same data.
+  it("has Genesis 1:1 as the Guile builder wrote it", async () => {
+    expect(
+      await q(
+        db,
+        "SELECT id, chapter, verse, swete_ref, leaf_first, line_first, greek FROM verses WHERE ref = 'gen.1.1'"
+      )
+    ).toEqual([
+      ["1", "1", "1", "1:1", "33", "1", "ΕΝ ΑΡΧΗ ἐποίησεν ὁ θεὸς τὸν οὐρανὸν καὶ τὴν γῆν."],
+    ]);
+    expect(
+      await q(db, "SELECT n, word, lemma, morph, flags FROM words WHERE ref = 'gen.1.1' AND n <= 2")
+    ).toEqual([
+      ["1", "ΕΝ", "ἐν", "PREP", '["caps"]'],
+      ["2", "ΑΡΧΗ", "ἀρχή", "N-DSF", '["caps","lemma?"]'],
+    ]);
+    expect(
+      await q(
+        db,
+        "SELECT layer, status, source FROM translation WHERE ref = 'gen.1.1' ORDER BY layer"
+      )
+    ).toEqual([
+      ["literal", "draft", "generated"],
+      ["readable", "draft", "hand"],
+    ]);
+  });
+
+  it("keeps the Guile's quirks", async () => {
+    // the sense `empty` (κενός) is written '', as the Guile's sql writes it
+    expect(
+      await q(
+        db,
+        "SELECT DISTINCT quote(sense) FROM translation_words WHERE lemma = 'κενός' AND layer = 'literal'"
+      )
+    ).toEqual([["''"]]);
+  });
+
+  it("names the data files as they lie here", async () => {
+    expect(await q(db, "SELECT file FROM form_analyses WHERE ord = 1")).toEqual([
+      ["data/literal/forms/00-common.tsv"],
+    ]);
+  });
+}, 200_000);

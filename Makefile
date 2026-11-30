@@ -137,6 +137,23 @@ gsb/literal/check: ## Check the data behind the scripted literal layer and lint 
 	fi
 	$(JS_EXEC) run --silent gsb:literal -- check
 
+# The database is built under build/ (gitignored), only when an input changed.
+GSB_DB := build/gsb/gsb.sqlite
+GSB_DB_INPUTS := $(wildcard data/books.tsv data/README.md data/schema.sql data/greek/*.tsv data/lexicon/* \
+	data/translation/*.md data/translation/*/*.scm data/reports/*.tsv data/sources/*/README.md \
+	data/sources/swete/*.tsv data/sources/swete/pages/*/*.txt data/lexicon/glosses/*.scm \
+	data/literal/*.scm data/literal/*/*.scm data/literal/*/*.tsv) \
+	$(filter-out %.test.ts,$(wildcard src/gsb/*.ts))
+
+.PHONY: gsb/db
+gsb/db: $(GSB_DB) ## Build the Greek Source Bible database (build/gsb/gsb.sqlite) from data/ (only when an input changed)
+
+$(GSB_DB): $(GSB_DB_INPUTS)
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:db -- $@
+
 .PHONY: gsb/uses
 gsb/uses: ## List every literal-layer use of a lemma with its sense and English (LEMMA=ἀρχή)
 	if [ -z "$(LEMMA)" ]; then echo "Usage: make gsb/uses LEMMA=<lemma as in data/greek/>, e.g. make gsb/uses LEMMA=ἀρχή" >&2; exit 2; fi
