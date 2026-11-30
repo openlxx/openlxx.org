@@ -24,7 +24,7 @@ npm run gsb:literal -- --help                # every command
 ```
 
 Code: `src/gsb/literal-cli.ts` (the command) and `src/gsb/literal*.ts` (the
-rules), tests `src/gsb/literal.test.ts` and `src/gsb/literal-parity.test.ts`.
+rules), tests `src/gsb/literal.test.ts` and `src/gsb/pinned.test.ts`.
 The database loader (`src/gsb/db.ts`) loads the output and the data below.
 
 ## Output

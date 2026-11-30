@@ -9,17 +9,11 @@
 // (form-senses). The rules live in ./literal.js; the formats and rules are
 // documented in data/literal/README.md.
 //
-// Ported from scripts/gsb-literal.scm and scripts/gsb-literal.sh in
-// jamesaorson/ursinia; every file written, message and exit code must stay
-// identical, with the data's directory gsb/ read as data/ and the command
-// named as it is run here (npm run gsb:literal --) where the Guile names
-// ./scripts/gsb-literal.sh, and the spelling warning naming
-// src/gsb/literal-english.ts where the Guile names scripts/lib/gsb-literal.scm.
-// The generated files' header names this command and data/ (the Guile's named
-// ./scripts/gsb-literal.sh and gsb/); below it, the files stay byte for byte
-// those generated in ursinia. Like gsb-literal.sh it first moves to the
-// repo root; `literal` itself works under the current directory, so a test
-// can run it on a copy of the data.
+// First ported from scripts/gsb-literal.scm in jamesaorson/ursinia. The
+// generated chapters and the check's output are pinned (pinned.test.ts);
+// a suggested fix is printed as the YAML to paste into a data file. The
+// command first moves to the repo root; `literal` itself works under the
+// current directory, so a test can run it on a copy of the data.
 
 import { existsSync, readdirSync } from "node:fs";
 import { basename, dirname, join } from "node:path";

@@ -1,5 +1,5 @@
-// The YAML data files (./data-yaml.js): the mapping between YAML and the
-// forms the tooling reads, the way the files are written, and the schemas.
+// The YAML data files (./data-yaml.js): reading and writing them, and the
+// schemas.
 
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -7,23 +7,18 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   dataFiles,
-  fromYaml,
   type Kind,
   kindOf,
   readYaml,
   schemaLine,
-  toYaml,
   yamlDocument,
   yamlProblems,
   yamlText,
 } from "./data-yaml.js";
-import { type Datum, equal, Sym } from "./datum.js";
 import { validate } from "./validate-cli.js";
 
-const S = (name: string) => new Sym(name);
-
-// A file of each kind as it is written, and the forms it reads as.
-const SAMPLES: [path: string, body: string, forms: Datum[]][] = [
+// A file of each kind as it is written.
+const SAMPLES: [path: string, body: string][] = [
   [
     "data/lexicon/glosses/01-alpha.yaml",
     `- lemma: "ἀρχή"
@@ -41,23 +36,6 @@ const SAMPLES: [path: string, body: string, forms: Datum[]][] = [
         line one
         line two
 `,
-    [
-      [
-        S("lemma"),
-        "ἀρχή",
-        [S("sense"), S("beginning"), [S("gloss"), "beginning", "no"], [S("why"), "w"]],
-        [
-          S("sense"),
-          S("rule"),
-          [S("person")],
-          [S("owner"), S("person")],
-          [S("with-preposition"), "ἐκ", S("out-of")],
-          [S("verb"), "rule", "ruled", "ruled"],
-          [S("gloss"), "rule"],
-          [S("why"), "line one\nline two"],
-        ],
-      ],
-    ],
   ],
   [
     "data/lexicon/readable-avoid.yaml",
@@ -65,7 +43,6 @@ const SAMPLES: [path: string, body: string, forms: Datum[]][] = [
   use: "moving"
   why: "w"
 `,
-    [[S("avoid"), "borne", [S("use"), "moving"], [S("why"), "w"]]],
   ],
   [
     "data/literal/overrides/01-gen.yaml",
@@ -82,28 +59,6 @@ const SAMPLES: [path: string, body: string, forms: Datum[]][] = [
     - ["saw", [2, see, "ὁράω"]]
     - ["come", {cont: 2}, 3]
 `,
-    [
-      [
-        S("word"),
-        "gen.1.2#9",
-        [S("after"), "[was]"],
-        [S("sense"), S("rule")],
-        [S("tag"), "V-AAI-3S"],
-        [S("why"), "w"],
-      ],
-      [
-        S("verse"),
-        "gen.1.31",
-        [S("why"), "w"],
-        [
-          S("literal"),
-          ["And", [1, S("and")]],
-          ["[things]"],
-          ["saw", [2, S("see"), "ὁράω"]],
-          ["come", [S("cont"), 2], 3],
-        ],
-      ],
-    ],
   ],
   [
     "data/literal/phrases.yaml",
@@ -113,16 +68,6 @@ const SAMPLES: [path: string, body: string, forms: Datum[]][] = [
   tag: "CONJ"
   why: "w"
 `,
-    [
-      [
-        S("phrase"),
-        [S("lemmas"), "ἀντί", "ὅς"],
-        [S("senses"), S("because"), S("anth-phrase")],
-        [S("english"), "because"],
-        [S("tag"), "CONJ"],
-        [S("why"), "w"],
-      ],
-    ],
   ],
   [
     "data/literal/01-gen/001.yaml",
@@ -136,15 +81,6 @@ const SAMPLES: [path: string, body: string, forms: Datum[]][] = [
   literal:
     - ["x", 1]
 `,
-    [
-      [
-        S("verse"),
-        1,
-        [S("status"), S("draft")],
-        [S("literal"), ["In", [1, S("in"), "ἐν"]], ["the heaven", 6, 7]],
-      ],
-      [S("verse"), "30a", [S("status"), S("draft")], [S("literal"), ["x", 1]]],
-    ],
   ],
   [
     "data/translation/01-gen/001.yaml",
@@ -170,57 +106,20 @@ const SAMPLES: [path: string, body: string, forms: Datum[]][] = [
     - ["x", 1]
   readable: "Plain text."
 `,
-    [
-      [S("note"), "top"],
-      [
-        S("verse"),
-        1,
-        [S("status"), S("draft")],
-        [S("literal"), [S("clause"), ["In", [1, S("in"), "ἐν"]], ["[the]"]]],
-        [S("readable"), ["In the", 1, 2]],
-        [S("untranslated"), [3, "why"]],
-        [S("note"), "n"],
-        [S("note"), 3, "on word 3"],
-      ],
-      [
-        S("verse"),
-        2,
-        [S("status"), S("reviewed")],
-        [S("literal"), ["x", 1]],
-        [S("readable"), "Plain text."],
-      ],
-    ],
   ],
 ];
 
-const sameForms = (a: Datum[], b: Datum[]): boolean =>
-  a.length === b.length && a.every((x, i) => equal(x, b[i]));
-
-describe("the mapping between YAML and forms", () => {
-  for (const [path, body, forms] of SAMPLES) {
+describe("reading and writing", () => {
+  for (const [path, body] of SAMPLES) {
     const kind = kindOf(path) as Kind;
     const text = schemaLine(path, kind) + "\n" + body;
-    it(`${kind}: reads as its forms, and writes back as it was`, () => {
+    it(`${kind}: reads, and writes back as it was`, () => {
       expect(yamlProblems(path, text, kind)).toEqual([]);
       const data = readYaml(path, text) as unknown[];
-      expect(sameForms(fromYaml(kind, data), forms)).toBe(true);
-      expect(toYaml(kind, forms)).toEqual(data);
       // (no header comments: the schema line, then the entries)
-      const written = yamlText(path, yamlDocument(toYaml(kind, forms)));
-      expect(written).toBe(text.replace("\n", "\n\n"));
+      expect(yamlText(path, yamlDocument(data))).toBe(text.replace("\n", "\n\n"));
     });
   }
-
-  it("refuses a form it has no place for", () => {
-    expect(() => toYaml("overrides", [[S("word"), "gen.1.1#1", [S("colour"), "red"]]])).toThrow(
-      /cannot map item/
-    );
-    expect(() =>
-      toYaml("translation", [
-        [S("verse"), 1, [S("note"), "a"], [S("status"), S("draft")], [S("note"), "b"]],
-      ])
-    ).toThrow(/notes apart/);
-  });
 });
 
 describe("the schemas", () => {

@@ -2,7 +2,7 @@
 // rules on small verses with a hand-made lexicon, and real verses rendered
 // from data/ with no overrides or pinned verses (so each check is the rules'
 // own output). The byte-for-byte regeneration of data/literal/ is in
-// literal-parity.test.ts.
+// pinned.test.ts.
 
 import { describe, expect, it } from "vitest";
 import {
