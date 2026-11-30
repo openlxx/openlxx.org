@@ -1,0 +1,69 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+import { renderToString } from "react-dom/server";
+import { beforeAll, describe, expect, it } from "vitest";
+import { readReading } from "./reading.js";
+import { App } from "./src/App.js";
+import type { StudyChapter, StudyVerse } from "./src/page.js";
+import { describeTag, readStudy } from "./study.js";
+
+const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
+
+describe("the study edition from the database", () => {
+  let genesis1: StudyChapter;
+  beforeAll(async () => {
+    if (!existsSync(DB)) throw new Error(`${DB} is missing: run \`make gsb/db\` first.`);
+    const { chapters } = await readReading(DB);
+    const study = await readStudy(
+      DB,
+      chapters.filter((c) => c.title === "Genesis 1")
+    );
+    genesis1 = study[0];
+  }, 30_000);
+
+  it("gives Genesis 1:1 word by word with lemma, parsing, gloss and audio", () => {
+    const verse = genesis1.items[0] as StudyVerse;
+    expect(verse.anchor).toBe("genesis-1-1");
+    const pick = verse.words.map(({ word, lemma, tag, gloss }) => [word, lemma, tag, gloss]);
+    expect(pick).toEqual([
+      ["ΕΝ", "ἐν", "PREP", "In"],
+      ["ΑΡΧΗ", "ἀρχή", "N-DSF", "beginning"],
+      ["ἐποίησεν", "ποιέω", "V-AAI-3S", "made"],
+      ["ὁ", "ὁ", "T-NSM", undefined],
+      ["θεὸς", "θεός", "N-NSM", "God"],
+      ["τὸν", "ὁ", "T-ASM", undefined],
+      ["οὐρανὸν", "οὐρανός", "N-ASM", "the heaven"],
+      ["καὶ", "καί", "CONJ", "and"],
+      ["τὴν", "ὁ", "T-ASF", undefined],
+      ["γῆν", "γῆ", "N-ASF", "the earth"],
+    ]);
+    const made = verse.words[2];
+    expect(made).toMatchObject({ sense: "make", audio: "e1poi3hsen.mp3", english: "made" });
+    expect(genesis1.parses["V-AAI-3S"]).toBe("Verb, aorist active indicative, 3rd person singular");
+    expect(genesis1.lemmas["ποιέω"].senses[0]).toMatchObject({ sense: "make", gloss: "make" });
+    // Swete's capitals have no word audio, but their lemma does.
+    expect(verse.words[1].audio).toBeUndefined();
+    expect(genesis1.lemmas["ἀρχή"].audio).toBe("a1rxh3.mp3");
+    expect(genesis1.readHref).toBe("/read/genesis/1/");
+    expect(genesis1.next?.href).toBe("/study/genesis/2/");
+  });
+
+  it("renders each word as a button, one Tab stop per verse", () => {
+    const html = renderToString(<App page={{ kind: "study", chapter: genesis1 }} />);
+    const verses = genesis1.items.filter((i) => i.kind === "verse").length;
+    expect(html.match(/<button type="button" class="w"[^>]*tabindex="0"/g)).toHaveLength(verses);
+    expect(html).toContain('aria-controls="genesis-1-1-details"');
+    expect(html).toContain('<span class="g">ἐποίησεν</span><span class="e" lang="en">made</span>');
+  });
+
+  it("decodes Robinson codes", () => {
+    expect(describeTag("V-PAP-NSM")).toBe(
+      "Verb, present active participle, nominative singular masculine"
+    );
+    expect(describeTag("P-1NS-K")).toBe(
+      "Personal pronoun, 1st person nominative singular, joined with καί (crasis)"
+    );
+    expect(describeTag("N-PRI")).toBe("Proper noun, indeclinable");
+    expect(describeTag("A-NSM-C")).toBe("Adjective, nominative singular masculine, comparative");
+  });
+});

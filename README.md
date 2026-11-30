@@ -30,8 +30,10 @@ The pages are React, in `web/`, built by Vite and prerendered to static HTML
 (`web/prerender.ts`), so they read completely without JavaScript; the Express
 server (`src/main.ts`) serves them from `build/web/`. The homepage's progress
 numbers are read from `data/` at build time, and the reading text (`/read/`,
-`/read/<book>/`, `/read/<book>/<chapter>/`) from the database,
-`build/gsb/gsb.sqlite`.
+`/read/<book>/`, `/read/<book>/<chapter>/`) and the study edition
+(`/study/<book>/<chapter>/`, with each chapter's word data beside it as
+`chapter.json`) from the database, `build/gsb/gsb.sqlite`. The word audio is
+served from `data/audio/word/` at `/audio/word/`.
 
 ```sh
 make build          # the database (make gsb/db), the server and the site

@@ -8,7 +8,8 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { dirname, join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { readReading } from "./reading.js";
-import { chapterHref, READ, type Page } from "./src/page.js";
+import { readStudy } from "./study.js";
+import { chapterHref, READ, studyHref, type Page } from "./src/page.js";
 import type { Stats } from "./src/stats.js";
 
 const root = join(import.meta.dirname, "..");
@@ -61,6 +62,7 @@ async function main() {
   }
   const stats = readStats();
   const { books, chapters } = await readReading(db);
+  const study = await readStudy(db, chapters);
   const pages: [string, Page][] = [
     ["index.html", { kind: "home", stats }],
     [join(READ, "index.html"), { kind: "books", books }],
@@ -71,6 +73,10 @@ async function main() {
       join(chapterHref(chapter.book.slug, chapter.label), "index.html"),
       { kind: "chapter", chapter },
     ]),
+    ...study.map((chapter): [string, Page] => [
+      join(studyHref(chapter.book.slug, chapter.label), "index.html"),
+      { kind: "study", chapter },
+    ]),
   ];
   const { render, head } = (await import(
     pathToFileURL(join(root, "build", "web-ssr", "entry-server.js")).href
@@ -78,8 +84,18 @@ async function main() {
   const template = readFileSync(join(out, "index.html"), "utf8");
   for (const [path, page] of pages) {
     const { title, description } = head(page);
+    const file = join(out, path);
+    mkdirSync(dirname(file), { recursive: true });
+    // A study page's data is written beside it and fetched, not embedded a
+    // second time: its words are already in the HTML.
+    let embed: Page | { fetch: string } = page;
+    if (page.kind === "study") {
+      const href = `${studyHref(page.chapter.book.slug, page.chapter.label)}chapter.json`;
+      writeFileSync(join(out, href), JSON.stringify(page));
+      embed = { fetch: href };
+    }
     // JSON inside <script>: escape "<" so the data can never close the tag.
-    const json = JSON.stringify(page).replace(/</g, "\\u003c");
+    const json = JSON.stringify(embed).replace(/</g, "\\u003c");
     const html = template
       .replace(/<title>[^<]*<\/title>/, () => `<title>${escapeHtml(title)}</title>`)
       .replace(
@@ -88,8 +104,6 @@ async function main() {
       )
       .replace("<!--app-html-->", () => render(page))
       .replace("<!--app-data-->", () => `<script>window.__PAGE__ = ${json};</script>`);
-    const file = join(out, path);
-    mkdirSync(dirname(file), { recursive: true });
     writeFileSync(file, html);
   }
   console.log(`prerendered ${pages.length} pages into build/web/`, stats);
