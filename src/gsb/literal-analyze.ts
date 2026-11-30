@@ -1486,13 +1486,52 @@ const refSense = (refs: Ref[]): string | F => {
   return r.sense;
 };
 
+/**
+ * διὰ τὸ τὸν κύριον μετ’ αὐτοῦ εἶναι, ἕως τοῦ φανερὰ γενέσθαι: the index of the
+ * infinitive that the article at I (after a preposition) governs across its
+ * subject and complements, or false. The words between are no verb, relative,
+ * conjunction or punctuation, and the first does not agree with the article
+ * (a pronoun may).
+ */
+function gerundAcross(at: (i: number) => U, i: number): number | F {
+  const x = at(i);
+  const b = at(i - 1);
+  const nx = at(i + 1);
+  if (
+    !(is(x, "T") && numOf(x) === "S" && genOf(x) !== "F" && noPost(x)) ||
+    !(b && (is(b, "PREP") || prepCase(lemma(b)) !== false)) ||
+    !nx ||
+    isInfinitive(nx) ||
+    lemmaIn(nx, "μή") ||
+    (agree(x, nx) && !is(nx, "P"))
+  ) {
+    return false;
+  }
+  for (let j = i + 1; j <= i + 7; j++) {
+    const y = at(j);
+    if (!y) return false;
+    if (isInfinitive(y)) return j > i + 1 ? j : false;
+    if (is(y, "V", "R", "CONJ", "I") || !noPost(y)) return false;
+  }
+  return false;
+}
+
 /** The role of article X in assign-roles. */
 function articleRole(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) => U): string {
   if (
     isInfinitive(nx) ||
     (lemmaIn(nx, "μή") && isInfinitive(at(i + 2))) ||
     // πρὸ τοῦ σε εἰσελθεῖν: the subject between
-    (is(nx, "P") && caseOf(nx) === "A" && isInfinitive(at(i + 2)))
+    (is(nx, "P") && caseOf(nx) === "A" && isInfinitive(at(i + 2))) ||
+    // τοῦ μή με θάψαι, ἐν τῷ σκληρῶς αὐτὴν τίκτειν: μή, adverbs, a pronoun
+    (genOf(x) !== "F" &&
+      numOf(x) === "S" &&
+      (() => {
+        let j = lemmaIn(nx, "μή") ? i + 2 : i + 1;
+        while (is(at(j), "ADV") && !isInterrogative(at(j)) && noPost(at(j))) j++;
+        return j > i + 1 && is(at(j), "P") && caseOf(at(j)) === "A" && isInfinitive(at(j + 1));
+      })()) ||
+    gerundAcross(at, i) !== false
   ) {
     return "infinitive";
   }
@@ -1675,7 +1714,7 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       // ταῖς ἑαυτοῦ γυναιξίν: the article two back starts the phrase
       !(
         p &&
-        is(p, "F", "P") &&
+        is(p, "F", "P", "D") &&
         caseOf(p) === "G" &&
         is(x, "N") &&
         (() => {
@@ -2590,8 +2629,35 @@ function markGerunds(env: Env, units: Unit[]): Unit[] {
   for (let i = 0; i < n; i++) {
     const x = at(i) as Unit;
     if (!(is(x, "T") && u(x, "role") === "infinitive")) continue;
-    const preSubj = is(at(i + 1), "P") && caseOf(at(i + 1)) === "A" && isInfinitive(at(i + 2));
-    const k = preSubj ? i + 2 : lemmaIn(at(i + 1), "μή") ? i + 2 : i + 1;
+    // τοῦ μή με θάψαι, ἐν τῷ σκληρῶς αὐτὴν τίκτειν: past μή and adverbs to
+    // the pronoun before the infinitive
+    const neg = lemmaIn(at(i + 1), "μή");
+    let j = neg ? i + 2 : i + 1;
+    const advs: number[] = [];
+    while (is(at(j), "ADV") && !isInterrogative(at(j)) && noPost(at(j))) advs.push(j++);
+    const preSubj =
+      is(at(j), "P") &&
+      caseOf(at(j)) === "A" &&
+      isInfinitive(at(j + 1)) &&
+      (j === i + 1 || noPost(at(j)));
+    // διὰ τὸ τὸν κύριον μετ’ αὐτοῦ εἶναι "because of the Lord's being with
+    // him": the subject before the gerund as a possessive, the rest after it
+    const across = preSubj || neg ? false : gerundAcross(at, i);
+    if (across !== false) {
+      const y = at(i + 1) as Unit;
+      const np =
+        caseOf(y) === "A" && !is(y, "P") ? scanNp([...v], i + 1, false, { want: "A", env }) : false;
+      const end =
+        is(y, "P") && caseOf(y) === "A" ? i + 2 : np && np !== "name-oblique" ? np[0] : i + 1;
+      if (end > i + 1 && end <= across) {
+        if (is(y, "P")) v[i + 1] = uPlus(y, { role: "inf-subject" });
+        else v[end - 1] = uPlus(at(end - 1) as Unit, { "poss-s": true });
+      }
+      for (const m of range(across - end, end)) v[m] = uPlus(at(m) as Unit, { "after-inf": true });
+      v[across] = uPlus(at(across) as Unit, { gerund: true });
+      if (end > i + 1) continue;
+    }
+    const k = across !== false ? across : preSubj ? j + 1 : neg ? i + 2 : i + 1;
     const inf = at(k);
     // (past δέ: ἐν δὲ τῷ ἀκοῦσαι αὐτόν)
     let m = i - 1;
@@ -2601,14 +2667,22 @@ function markGerunds(env: Env, units: Unit[]): Unit[] {
     // (on no word, (unit-sense env #f) fails in Guile, and here)
     const sense = unitSense(env, inf);
     const intrans =
-      lemmaIn(inf, "εἰμί") ||
+      lemmaIn(inf, "εἰμί", "γίνομαι") ||
       (sense !== false && sense.intransitive === true) ||
       // a true passive (not a passive deponent, V-AON: μνησθῆναι)
       (!!inf &&
         tagField(tp(inf), "voice") === "P" &&
         !isActiveVoice(sense, tagField(tp(inf), "tense")));
-    // πρὸ τοῦ σε εἰσελθεῖν: the subject before the infinitive
-    if (preSubj) v[i + 1] = uPlus(at(i + 1) as Unit, { role: "inf-subject" });
+    // πρὸ τοῦ σε εἰσελθεῖν: the subject before the infinitive; after μή the
+    // pronoun of a transitive infinitive with no other object is its object,
+    // after it (τοῦ μή με θάψαι "of not burying me"); adverbs go after it
+    if (preSubj) {
+      v[j] =
+        neg && !intrans && !accAfter(k + 1)
+          ? uPlus(at(j) as Unit, { "after-inf": true })
+          : uPlus(at(j) as Unit, { role: "inf-subject" });
+      for (const a of advs) v[a] = uPlus(at(a) as Unit, { "after-inf": true });
+    }
     if (!isInfinitive(inf)) continue;
     const s = at(k + 1);
     const gerund = T(u(x, "gerund")) || afterPrep || preSubj;
@@ -2658,7 +2732,10 @@ function markGerunds(env: Env, units: Unit[]): Unit[] {
             return is(y, "P") && u(y, "role") === "possessive" && end0 - 1 > k + 1;
           })();
         const end = possObj ? end0 - 1 : end0;
-        if (intrans || genObj || possObj || accAfter(end) || isCaselessName(np[2])) {
+        // (γίνομαι: not a subject of members joined by καί, τοῦ γενέσθαι
+        // φωνὰς θεοῦ καὶ χάλαζαν, which the possessive would split)
+        const intransNp = intrans && !(lemmaIn(inf, "γίνομαι") && lemmaIn(at(end), "καί"));
+        if (intransNp || genObj || possObj || accAfter(end) || isCaselessName(np[2])) {
           if (possObj) v[end] = uPlus(at(end) as Unit, { role: false });
           for (const mm of range(end - k - 1, k + 1))
             v[mm] = uPlus(at(mm) as Unit, { "inf-np": true });

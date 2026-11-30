@@ -127,10 +127,10 @@
   literal:
     - ["and", 1]
     - ["the seven", 3, 4]
-    - ["ears of grain", [5, ear-of-grain, "στάχυς"]]
-    - ["the thin", 6, [7, thin, "λεπτός"]]
+    - ["thin", [6, attributive], [7, thin, "λεπτός"]]
     - ["and", 8]
     - ["wind-blighted", [9, wind-blighted, "ἀνεμόφθορος"]]
+    - ["ears of grain", [5, ear-of-grain, "στάχυς"]]
     - ["swallowed", [2, swallow, "καταπίνω"]]
     - ["the seven", 10, 11]
     - ["choice", [13, attributive], 14]
@@ -224,8 +224,8 @@
     - ["he;", 9]
     - ["each", 10]
     - ["according to", 11]
-    - ["his/its", 13]
-    - ["dream", [12, absorbed], [14, dream, "ἐνύπνιον"]]
+    - ["his", [12, absorbed], 13]
+    - ["dream", [14, dream, "ἐνύπνιον"]]
     - ["we saw.", [15, see, "ὁράω"]]
 
 - verse: 12
@@ -904,14 +904,13 @@
     - ["Pharaoh;", 7]
     - ["without", 8]
     - ["you", 9]
-    - ["not", 10]
     - ["anyone", [12, anyone, "οὐδείς"]]
-    - ["will uplift", [11, uplift, "ἐξαίρω"]]
+    - ["will not uplift", 10, [11, uplift, "ἐξαίρω"]]
     - ["his", 15]
     - ["hand", [13, absorbed], 14]
     - ["upon", 16]
-    - ["every", [17, every]]
-    - ["earth", 18]
+    - ["all", 17]
+    - ["land", [18, land]]
     - ["of Egypt.", 19]
 
 - verse: 45
