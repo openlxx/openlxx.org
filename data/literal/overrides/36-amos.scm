@@ -1,0 +1,113 @@
+;; Per-word overrides and pinned verses for Amos (gsb/literal/README.md).
+;; (word "ref#n" item ...): (lemma "x") (tag "X") (sense name) (english "text")
+;;   (before "[supplied]") (after "[supplied]") (subject "it") (why "...")
+;; (verse "ref" (why "...") (literal seg ...)): the whole verse as written.
+;; Rule 16a: supplied articles and linking verbs only where the verse is
+;; unreadable without them; no pronoun chosen from a referent.
+
+;; Amos the prophet: Ἀμώς is also King Amon and Amoz (concordance sense amos)
+(word "amos.1.1#2" (sense amos) (why "Λόγοι Ἀμώς: the prophet Amos, not King Amon."))
+(word "amos.7.8#9" (sense amos) (why "The prophet Amos, as 1:1."))
+(word "amos.7.10#16" (sense amos) (why "The prophet Amos, as 1:1."))
+(word "amos.7.11#4" (sense amos) (why "The prophet Amos, as 1:1."))
+(word "amos.7.12#5" (sense amos) (why "The prophet Amos, as 1:1."))
+(word "amos.7.14#3" (sense amos) (why "The prophet Amos, as 1:1."))
+(word "amos.8.1#15" (sense amos) (why "The prophet Amos, as 1:1."))
+
+;; Amos 1
+(verse "amos.1.2" (why "Καὶ εἶπεν Κύριος ἐκ Σιὼν ἐφθέγξατο: εἶπεν introduces what Amos said, \"[The] Lord spoke forth out of Zion\"; the rules made Κύριος the subject of εἶπεν and gave ἐφθέγξατο a second actor \"he/she/it\" (rule fault: a capital Κύριος after a verb of saying, with a finite verb of its own after it, opens the speech).") (literal ("And" 1) ("he/she/it said," 2) ("[The]") ("Lord" 3) ("out of" 4) ("Zion" (5 name "Σειών")) ("spoke forth," (6 speak-forth "φθέγγομαι")) ("and" 7) ("out of" 8) ("Jerusalem" 9) ("he/she/it gave" 10) ("his" 12) ("voice," 11) ("and" 13) ("the pastures" 15 (16 pasture "νομή")) ("of the shepherds" 17 18) ("mourned," (14 mourn "πενθέω")) ("and" 19) ("the summit" 21 (22 summit "κορυφή")) ("of Carmel" (23 unrendered) (24 name "Κάρμηλος")) ("was dried up." 20)))
+(word "amos.1.5#10" (lemma "Ὤν") (tag "N-PRI") (why "ἐκ πεδίου Ὤν: the plain of On (the Hebrew Aven), not the participle \"being\"."))
+(word "amos.1.8#7" (sense remove) (why "ἐξαρθήσεται φυλή: a tribe will be removed, not lifted up."))
+(word "amos.1.15#17" (sense same) (english "same") (why "ἐπὶ τὸ αὐτό: \"upon the same\", together (as Deuteronomy 12:15)."))
+
+;; Amos 2
+(word "amos.2.2#17" (english "Moab") (why "ἀποθανεῖται ἐν ἀδυναμίᾳ Μωάβ: Moab is the subject of the verb, not \"of Moab\"."))
+(word "amos.2.2#14" (subject "") (why "Its subject is Μωάβ (#17)."))
+(word "amos.2.4#32" (sense lead-astray) (why "ἐπλάνησεν αὐτοὺς τὰ μάταια αὐτῶν: their vain things led them astray, transitive."))
+(word "amos.2.4#39" (english "to which") (why "οἷς ἐξηκολούθησαν: the antecedent is τὰ μάταια, things; not \"to whom\"."))
+(word "amos.2.7#25" (sense same) (english "same") (why "πρὸς τὴν αὐτὴν παιδίσκην: to the same maidservant."))
+(word "amos.2.8#9" (sense hold-to) (why "ἐχόμενα τοῦ θυσιαστηρίου: holding to, next to the altar; not \"being had\"."))
+(word "amos.2.9#9" (lemma "ὅς") (tag "R-GSM") (sense which) (english "of whom") (why "οὗ ἦν ... τὸ ὕψος αὐτοῦ: the relative, whose height; not the adverb \"where\"."))
+(word "amos.2.9#10" (subject "") (why "Its subject is τὸ ὕψος αὐτοῦ."))
+(word "amos.2.11#2" (tag "V-2AAI-1S") (why "ἔλαβον ἐκ τῶν υἱῶν ὑμῶν: the Lord speaks (2:9-10 ἐγώ), I took."))
+(word "amos.2.11#18" (subject "") (why "μὴ οὐκ ἔστιν ταῦτα: ταῦτα is the subject; the rules added \"he/she/it\"."))
+(verse "amos.2.15" (why "οὐδὲ ὁ ἱππεὺς οὐ μὴ σώσει: the doubled negation is one negation (nor will the horseman save his soul at all); \"not even the horseman will not save\" reverses it (rule fault: οὐδέ + subject + οὐ μή, as οὐδὲ μή is handled). The second οὐ is unrendered.") (literal ("and" 1) ("the archer" 2 (3 archer "τοξότης")) ("will not stand fast at all," 4 5 (6 stand-fast "ὑφίστημι")) ("and" 7) ("the keen" 8 (9 keen "ὀξύς")) ("to his" 12) ("feet" (10 absorbed) 11) ("will not be rescued at all," 13 14 (15 rescue "διασῴζω")) ("not even" 16) ("the horseman" 17 (18 horseman "ἱππεύς")) ("will save at all" (19 unrendered) (20 at-all) 21) ("his" 24) ("soul," (22 absorbed) 23)))
+(verse "amos.3.11" (why "τάδε λέγει Κύριος ὁ θεός Τύρος ...: Τύρος opens the speech (a vocative, Tyre); the rules took it into the subject phrase, \"these the Lord God Tyre says\" (rule fault: a name after the phrase Κύριος ὁ θεός and before the verb's object or a new clause is not its genitive after τάδε λέγει).") (literal ("Because of" (1 because-of)) ("this" 2) ("these" 3) ("the Lord God" 5 6 7) ("says," 4) ("Tyre," (8 name "Τύρος")) ("from round about" 9) ("your" 12) ("land" (10 absorbed) (11 land)) ("will be laid waste," (13 lay-waste "ἐρημόω")) ("and" 14) ("will bring down" (15 bring-down "κατάγω")) ("out of" 16) ("you" 17) ("your" 19) ("strength," 18) ("and" 20) ("your" 24) ("countries" (22 absorbed) (23 country "χώρα")) ("will be plundered." (21 plunder "διαρπάζω"))))
+(word "amos.3.1#17" (tag "V-2AAI-1S") (why "ἧς ἀνήγαγον ἐκ γῆς Αἰγύπτου: the Lord speaks, which I led up."))
+(word "amos.3.3#6" (sense same) (english "same") (why "ἐπὶ τὸ αὐτό: together, as 1:15."))
+(word "amos.3.5#17" (sense seize) (why "ἄνευ τοῦ συλλαβεῖν τι: without catching anything; not \"conceiving\"."))
+(word "amos.3.6#12" (before "[there]") (why "εἰ ἔσται κακία ἐν πόλει: existential; \"If will be wickedness\" does not read."))
+(word "amos.3.7#4" (sense do) (why "οὐ μὴ ποιήσει ... πρᾶγμα: will not do a thing."))
+(word "amos.3.7#16" (english "his/its") (why "τοὺς δούλους αὐτοῦ: the rules took πρᾶγμα or παιδείαν (\"its\"); the open form (the Lord God is the clause's subject)."))
+(word "amos.3.14#7" (tag "N-APF") (why "ὅταν ἐκδικῶ ἀσεβείας τοῦ Ἰσραήλ: the object, the ungodly acts of Israel; not \"of ungodliness\"."))
+
+;; Amos 4
+(word "amos.4.1#23" (sense master) (why "τοῖς κυρίοις αὐτῶν: the women's lords, their husbands; human."))
+(word "amos.4.2#25" (subject "") (why "Its subject is ἔμπυροι λοιμοί after it; the rules added \"they\", which reads the pests as the object."))
+(word "amos.4.7#33" (subject "") (why "Its subject is μερίς before the relative clause."))
+(word "amos.4.8#2" (subject "") (why "Its subject is δύο καὶ τρεῖς πόλεις after it."))
+(word "amos.4.8#19" (tag "V-2ADI-2P") (why "οὐκ ἐπεστράφητε πρὸς μέ: you did not turn again, as ἐπεστρέψατε in 4:9-11; a passive form with active sense."))
+(word "amos.4.9#24" (sense thus) (why "οὐδ’ ὧς: not even so (accented ὥς, \"thus\"), not \"as\"."))
+(word "amos.4.10#20" (tag "V-2AAI-1S") (why "καὶ ἀνήγαγον ἐν πυρί: the Lord speaks, I led up, as ἐξαπέστειλα and ἀπέκτεινα."))
+(word "amos.4.10#32" (sense thus) (why "As 4:9."))
+(word "amos.4.11#19" (sense thus) (why "As 4:9."))
+(verse "amos.4.12" (why "ἑτοιμάζου τοῦ ἐπικαλεῖσθαι τὸν θεόν σου: prepare to call upon your God; the rules read τὸν θεόν as the subject of the articular infinitive (\"your God's calling upon\"), which reverses who calls (rule fault: a middle infinitive with an accusative after it). ποιήσω is \"do\".") (literal ("Because of" (1 because-of)) ("this" 2) ("so" 3) ("I will do" (4 do)) ("to you," 5) ("Israel;" 6) ("except" 7) ("that" 8) ("so" 9) ("I will do" (10 do)) ("to you," 11) ("prepare" (12 prepare "ἑτοιμάζω")) ("to call upon" (13 infinitive) 14) ("your" 17) ("God," (15 absorbed) 16) ("Israel." 18)))
+(word "amos.4.13#2" (lemma "στερεόω") (tag "V-PAP-NSM") (why "στερεῶν βροντήν: the participle, making firm, beside κτίζων; not the adjective \"of solid\" (as Hosea 13:4)."))
+(word "amos.4.13#13" (english "his/its") (why "τὸν χριστὸν αὐτοῦ: the rules took a thing (\"its\"); the open form."))
+
+;; Amos 5
+(word "amos.5.1#6" (english "which") (why "τὸν λόγον Κυρίου τοῦτον ὃν ἐγὼ λαμβάνω: the antecedent is λόγον (the dirge), a thing; the rules took Κυρίου (\"whom\")."))
+(verse "amos.5.2" (why "οὐκ ἔστιν ὁ ἀναστήσων αὐτήν: there is no one to raise her; the rules gave \"the [one] about to set up is not her\", which reads as the one not being her (rule fault: the object pronoun of an articular participle subject after a negated εἰμί).") (literal ("he/she/it fell," 1) ("he/she/it will no longer add at all" 2 (3 at-all) (4 add "προστίθημι")) ("to stand up;" (5 infinitive) 6) ("virgin" 7) ("of Israel" (8 unrendered) 9) ("slipped" (10 slip "σφάλλω")) ("upon" 11) ("his" 14) ("land," (12 absorbed) (13 land)) ("[there]") ("is not" 15 16) ("the [one] about to set up" 17 (18 set-up "ἀνίστημι")) ("her." 19)))
+(word "amos.5.3#13" (subject "") (why "Its subject is ρʹ (a hundred) after it."))
+(word "amos.5.3#20" (subject "") (why "Its subject is δέκα after it."))
+(word "amos.5.5#9" (tag "V-PNM-2P") (why "μὴ εἰσπορεύεσθε: a prohibition, as μὴ ἐκζητεῖτε."))
+(word "amos.5.5#17" (tag "V-PAM-2P") (why "μὴ διαβαίνετε: a prohibition."))
+(word "amos.5.5#18" (sense because) (why "ὅτι gives the reason."))
+(verse "amos.5.6" (why "ὅπως μὴ ἀναλάμψῃ ὡς πῦρ ὁ οἶκος Ἰωσήφ: the house of Joseph is the subject; the rules kept it after the simile and gave the verb \"he/she/it\", making the house the object (rule fault: a subject after ὡς + noun is not moved). ζῆτε beside the imperative is \"live\".") (literal ("Seek out" (1 seek-out "ἐκζητέω")) ("the Lord," 2 3) ("and" 4) ("live," 5) ("in order that" 6) ("the house" 11 12) ("of Joseph" 13) ("may not brighten" 7 (8 brighten "ἀναλάμπω")) ("as" 9) ("fire" 10) ("and" 14) ("may devour" 15) ("him," 16) ("and" 17) ("the [one] about to quench" 20 (21 quench "σβέννυμι")) ("will not be" 18 19) ("to the house" 22 23) ("of Israel." 24)))
+(word "amos.5.12#1" (sense because) (why "ὅτι gives the reason."))
+(word "amos.5.12#7" (after "[are]") (why "ἰσχυραὶ αἱ ἁμαρτίαι ὑμῶν: a verbless clause; \"and strong your sins\" does not read."))
+(word "amos.5.13#10" (sense because) (why "ὅτι gives the reason."))
+(word "amos.5.14#21" (tag "V-2AAI-2P") (why "ὃν τρόπον εἴπατε: as you said; the indicative, not the imperative \"say\"."))
+(word "amos.5.19#16" (subject "he/she/it") (why "καὶ εἰσπηδήσῃ εἰς τὸν οἶκον αὐτοῦ: the man runs into his house; with no pronoun the bear of the clause before is read as the subject."))
+(word "amos.5.19#31" (english "him/it") (why "καὶ δάκῃ αὐτὸν ὄφις: the man (or the bear's prey); the rules took a thing (\"it\"); the open form."))
+(verse "amos.5.20" (why "οὐχὶ σκότος ἡ ἡμέρα τοῦ κυρίου: an οὐ-question expecting yes, \"[Is] not the day of the Lord darkness\"; the rules gave \"No darkness\" (rule fault: a verbless οὐχί question). The second question is verbless too.") (literal ("[Is]") ("not" (1 not)) ("the day" 3 4) ("of the Lord" 5 6) ("darkness" 2) ("and" 7) ("not" 8) ("light?" 9) ("And" 10) ("[is]") ("this" 15) ("gloom" (11 gloom "γνόφος")) ("not" 12) ("having" 13) ("brightness?" 14)))
+(word "amos.5.21#2" (tag "V-RMI-1S") (why "μεμίσηκα, ἀπῶσμαι ἑορτὰς ὑμῶν: the middle perfect with an object, I have thrust away your feasts; not the passive."))
+(word "amos.5.22#13" (tag "N-APF") (why "σωτηρίους ἐπιφανείας ὑμῶν: the object, agreeing with σωτηρίους; not the genitive singular."))
+(word "amos.5.23#1" (sense displace) (why "μετάστησον ἀπ’ ἐμοῦ ἦχον ᾠδῶν σου: remove the sound, transitive."))
+(word "amos.5.24#2" (subject "") (why "Its subject is κρίμα after the simile."))
+(verse "amos.5.27" (why "λέγει Κύριος, ὁ θεὸς ὁ παντοκράτωρ ὄνομα αὐτῷ: \"[the] Lord says\", then a verbless clause, the God the Almighty [is] name to him; the phrase for Κύριος ὁ θεὸς ὁ παντοκράτωρ joined across Swete's comma and left \"says name to him\" (rule fault: the phrase should not cross punctuation; fixed in the integration pass, 2026-11-29, but the rules still give \"God the Almighty name to him\", dropping the article of θεός and the verbless [is]).") (literal ("and" 1) ("I will resettle" 2) ("you" 3) ("beyond" 4) ("Damascus," (5 name "Δαμασκός")) ("[the]") ("Lord" 7) ("says," 6) ("the God" 8 9) ("the Almighty" 10 11) ("[is]") ("name" 12) ("to him." 13)))
+
+;; Amos 6
+(word "amos.6.1#4" (english "Zion") (why "τοῖς ἐξουθενοῦσιν Σειών: Zion is the object (accusative), not \"to Zion\"."))
+(word "amos.6.2#25" (sense more) (why "εἰ πλέονα τὰ ὅρια αὐτῶν: the comparative, more; not \"more many\"."))
+(word "amos.6.7#10" (sense remove) (why "ἐξαρθήσεται χρεμετισμὸς ἵππων: will be removed, not lifted up."))
+(word "amos.6.8#1" (sense because) (why "ὅτι gives the reason."))
+(word "amos.6.8#7" (lemma "βδελύσσομαι") (tag "V-PNI-1S") (why "Βδελύσσομαι ἐγὼ πᾶσαν τὴν ὕβριν Ἰακώβ: I abhor, the deponent; not \"make loathsome\"."))
+(word "amos.6.8#19" (sense remove) (why "ἐξαρῶ πόλιν: I will remove a city, not lift it up."))
+(word "amos.6.10#2" (subject "") (why "Its subject is οἱ οἰκεῖοι οἱ αὐτῶν after it."))
+(word "amos.6.12#10" (sense because) (why "ὅτι gives the reason."))
+(word "amos.6.13#4" (sense no) (why "ἐπ’ οὐδενὶ λόγῳ: upon no word; not \"no one\"."))
+
+;; Amos 7
+(word "amos.7.1#17" (sense gog) (why "βροῦχος εἷς Γὼγ ὁ βασιλεύς: the Greek's Gog the king (the Hebrew has the king's mowings), as Ezekiel 38; not Og."))
+(word "amos.7.2#21" (sense because) (why "ὅτι gives the reason."))
+(verse "amos.7.4" (why "ἐκάλεσεν τὴν δίκην ἐν πυρὶ Κύριος: Κύριος after the object is the subject; the rules kept it in place and gave the verb its own \"he/she/it\", two actors (rule fault: a subject after the verb's object and a prepositional phrase).") (literal ("So" 1) ("[the]") ("Lord" 4) ("showed" 2) ("to me," 3) ("and" 5) ("behold" (6 behold)) ("[the]") ("Lord" 12) ("called" 7) ("the justice" 8 9) ("in" 10) ("fire," 11) ("and" 13) ("devoured" (14 devour "κατεσθίω")) ("the many" 15 (17 attributive) 18) ("abyss," 16) ("and" 19) ("devoured" 20) ("the portion" 21 22) ("of [the] Lord." 23)))
+(word "amos.7.5#10" (sense because) (why "ὅτι gives the reason."))
+(word "amos.7.13#8" (sense because) (why "ὅτι gives the reason."))
+(word "amos.7.17#35" (english "unclean") (why "ἐν γῇ ἀκαθάρτῳ: the attributive adjective, unclean land; not \"to unclean\"."))
+
+;; Amos 8
+(word "amos.8.7#8" (subject "") (why "Its subject is πάντα τὰ ἔργα ὑμῶν after it."))
+(word "amos.8.9#2" (subject "it") (why "καὶ ἔσται ἐν ἐκείνῃ τῇ ἡμέρᾳ ... καὶ δύσεται: impersonal \"and it will be\" (as Hosea 1:5)."))
+
+;; Amos 9
+(verse "amos.9.5" (why "πάντες οἱ κατοικοῦντες αὐτήν: αὐτήν is the object of the participle (those dwelling in it); the rules moved it after \"will mourn\" (\"will mourn it\"; rule fault: an articular participle's object pronoun goes with the subject). συντέλεια αὐτῆς is the subject of ἀναβήσεται.") (literal ("And" 1) ("[the]") ("Lord" 2) ("the Lord God the Almighty," 3 4 5 6 7) ("touching upon" (8 attributive) (9 touch-upon "ἐφάπτομαι")) ("the earth" 10 11) ("and" 12) ("shaking" (13 shake "σαλεύω")) ("it," 14) ("and" 15) ("all" 17) ("the [ones] residing" 18 19) ("it" 20) ("will mourn," (16 mourn "πενθέω")) ("and" 21) ("its" 26) ("completion" 25) ("will go up" 22) ("as" 23) ("river," 24) ("and" 27) ("will go down" 28) ("as" 29) ("river" 30) ("of Egypt;" 31)))
+(word "amos.9.6#7" (english "his/its") (why "ἀνάβασιν αὐτοῦ: the Lord's; the rules took a thing (\"its\"); the open form."))
+(word "amos.9.6#11" (english "his/its") (why "τὴν ἐπαγγελίαν αὐτοῦ: as #7."))
+(word "amos.9.7#15" (tag "V-2AAI-1S") (why "οὐ τὸν Ἰσραὴλ ἀνήγαγον: the Lord speaks, did I not lead up Israel."))
+(word "amos.9.8#13" (sense remove) (why "ἐξαρῶ αὐτήν: I will remove it, not lift it up."))
+(word "amos.9.8#24" (sense remove) (why "As #13."))
+(word "amos.9.10#12" (subject "") (why "Its subject is τὰ κακά at the end."))
+(word "amos.9.12#13" (english "has been called upon") (why "ἐφ’ οὓς ἐπικέκληται τὸ ὄνομά μου: the name has been called upon them, passive; the sense's middle rule gave \"has called upon\" (the name calling). Acts 15:17 quotes it with the same verb."))
+(word "amos.9.15#12" (sense any-longer) (why "οὐ μὴ ἐκσπασθῶσιν οὐκέτι: after the negation, \"any longer\"; \"not ... no longer\" would cancel."))
+(word "amos.2.10#17" (sense possess) (why "τοῦ κατακληρονομῆσαι τὴν γῆν τῶν Ἀμορραίων: to take possession of the land, not to allot it."))

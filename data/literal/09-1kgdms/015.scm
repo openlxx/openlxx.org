@@ -31,10 +31,8 @@
   (status draft)
   (literal
     ("These" 1)
-    ("[the]")
-    ("Lord" 3)
-    ("said" 2)
-    ("Sabaoth," 4)
+    ("[the] Lord Sabaoth" 3 4)
+    ("said," 2)
     ("Now" 5)
     ("I will avenge" 6)
     ("which" 7)

@@ -36,7 +36,7 @@ describe("gsb-check on data/", () => {
       'john.1.2#4\tἀρχῇ\tbeginning\t"beginning"',
       "",
     ]);
-    expect(lines.length).toBe(58);
+    expect(lines.length).toBe(180);
   });
 
   it("fails --uses for a lemma no chapter uses", () => {

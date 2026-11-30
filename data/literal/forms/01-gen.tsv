@@ -110,7 +110,7 @@ form	lemma	tag	sense	note
 στεναγμόν	στεναγμός	N-ASM
 λύπαις	λύπη	N-DPF
 ἀποστροφή	ἀποστροφή	N-NSF
-ἀνατελεῖ	ἀνατέλλω	V-FAI-3S	raise
+ἀνατελεῖ	ἀνατέλλω	V-FAI-3S
 ἱδρῶτι	ἱδρώς	N-DSM
 ἀποστρέψαι	ἀποστρέφω	V-AAN
 ἐλήμφθης	λαμβάνω	V-API-2S
@@ -353,9 +353,11 @@ form	lemma	tag	sense	note
 ἐνεδίδου	ἐνδίδωμι	V-IAI-3S
 ἠλαττονοῦτο	ἐλαττονόω	V-IPI-3S
 ἑβδόμῳ	ἕβδομος	A-DSM
+ἑβδόμῳ	ἕβδομος	A-DSN		neuter, with ἔτει (4 Kgdms 11:4)
 Ἀραράτ	Ἀραράτ	N-PRI
 δεκάτου	δέκατος	A-GSM
 ἑνδεκάτῳ	ἑνδέκατος	A-DSM
+ἑνδεκάτῳ	ἑνδέκατος	A-DSN		neuter, with ἔτει (4 Kgdms 9:29)
 θυρίδα	θυρίς	N-ASF
 κόρακα	κόραξ	N-ASM
 κεκόπακεν	κοπάζω	V-RAI-3S
@@ -543,6 +545,7 @@ form	lemma	tag	sense	note
 σπαρτίου	σπαρτίον	N-GSN
 σφαιρωτῆρος	σφαιρωτήρ	N-GSM
 σῶν	σός	S-2SGPN
+σῶν	σός	S-2SGPM		agreeing with a masculine noun (ἀπὸ σῶν δικαίων πόνων Prov 3:9)
 ἐπλούτισα	πλουτίζω	V-AAI-1S
 συμπορευθέντων	συμπορεύομαι	V-AOP-GPM
 γῆρας	γῆρας	N-ASN
@@ -1251,7 +1254,7 @@ form	lemma	tag	sense	note
 εἴρηκας	λέγω	V-RAI-2S		perfect of λέγω (the table's εἶπον)
 κυρία	κυρία	N-NSF		nominative (Genesis 16:4 ἡ κυρία); the New Testament's only reading is the vocative (2 John 5)
 μὴν	μήν (I)	PRT		the particle; εἰ μήν "surely" in oaths (Hebrews 6:14)
-μὴν	μήν (II)	N-NSM		"month" (Exodus 12:2)
+μὴν	μήν	N-NSM		"month" (Exodus 12:2); the table's lemma is μήν (II), the concordance spells it μήν
 ἀκροβυστίας	ἀκροβυστία	N-GSF
 ἀκροβυστίας	ἀκροβυστία	N-APF
 βόας	βοῦς	N-APF		feminine, the cattle (Gen 18:7 τὰς βόας)
@@ -1562,8 +1565,8 @@ form	lemma	tag	sense	note
 ἐναλλὰξ	ἐναλλάξ	ADV
 εὐηρέστησαν	εὐαρεστέω	V-AAI-3P
 τρέφων	τρέφω	V-PAP-NSM
-εὐλογῆσαι	εὐλογέω	V-AAO-3S		optative "may he bless" (Genesis 48:16); the infinitive is spelled the same
-εὐλογῆσαι	εὐλογέω	V-AAN
+εὐλογῆσαι	εὐλογέω	V-AAN		the infinitive (Swete's circumflex); first since it is the common reading (Deut, Josh, 1-3 Kgdms, 1 Chr)
+εὐλογῆσαι	εὐλογέω	V-AAO-3S		optative "may he bless" at Genesis 48:16 (word override there)
 ἐπικληθήσεται	ἐπικαλέω	V-FPI-3S
 πληθυνθείησαν	πληθύνω	V-APO-3P
 βαρὺ	βαρύς	A-NSN
@@ -2117,6 +2120,8 @@ form	lemma	tag	sense	note
 ζεύξας	ζεύγνυμι	V-AAP-NSM
 ἅρματα	ἅρμα	N-APN
 πίονι	πίων	A-DSM
+πίονι	πίων	A-DSN		πίων has one dative singular for all genders: agreement chooses (Ps 91:11 ἐν ἐλαίῳ πίονι)
+πίονι	πίων	A-DSF		as above (Ezek 34:14 ἐν νομῇ πίονι)
 Ἀποθανοῦμαι	ἀποθνῄσκω	V-FDI-1S
 ἐρῶ	λέγω	V-FAI-1S		future of λέγω (the table's εἶπον)
 κτηνοτρόφοι	κτηνοτρόφος	A-NPM
@@ -2543,3 +2548,12 @@ form	lemma	tag	sense	note
 ὑγιαίνουσιν	ὑγιαίνω	V-PAP-DPM
 πορεύεσθε	πορεύομαι	V-PNM-2P		the imperative; after οὐ the indicative (Deuteronomy 6:14 οὐ πορεύεσθε)
 πορεύεσθε	πορεύομαι	V-PNI-2P
+πρώτῳ	πρῶτος	A-DSN		neuter, with ἔτει "year" (ἐν τῷ ἔτει τῷ ...); integration pass 2026-11-29
+δευτέρῳ	δεύτερος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29
+δευτέρῳ	δεύτερος	A-DSN		neuter, with ἔτει "year" (ἐν τῷ ἔτει τῷ ...); integration pass 2026-11-29
+ἕκτῳ	ἕκτος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29
+ἕκτῳ	ἕκτος	A-DSN		neuter, with ἔτει "year" (ἐν τῷ ἔτει τῷ ...); integration pass 2026-11-29
+τεσσαρεσκαιδεκάτῳ	τεσσαρεσκαιδέκατος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29
+τρισκαιδεκάτῳ	τρισκαιδέκατος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29
+πεντεκαιδεκάτῳ	πεντεκαιδέκατος	A-DSN		neuter, with ἔτει "year" (ἐν τῷ ἔτει τῷ ...); integration pass 2026-11-29
+πεντεκαιδεκάτῳ	πεντεκαιδέκατος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29

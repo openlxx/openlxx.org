@@ -1,0 +1,168 @@
+;; Per-word overrides and pinned verses for Hosea (gsb/literal/README.md).
+;; (word "ref#n" item ...): (lemma "x") (tag "X") (sense name) (english "text")
+;;   (before "[supplied]") (after "[supplied]") (subject "it") (why "...")
+;; (verse "ref" (why "...") (literal seg ...)): the whole verse as written.
+;; Rule 16a: supplied articles and linking verbs only where the verse is
+;; unreadable without them; no pronoun chosen from a referent.
+
+;; Hosea 1
+(word "hos.1.5#2" (subject "it") (why "καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ + a finite verb: impersonal \"and it will be\" (as Isaiah 7:18)."))
+(word "hos.1.10#17" (subject "") (why "ἣ οὐκ ἐκμετρηθήσεται οὐδὲ ἐξαριθμηθήσεται: the relative (the sand) is the subject of both verbs."))
+(word "hos.1.10#19" (subject "it") (why "καὶ ἔσται ἐν τῷ τόπῳ οὗ ... κληθήσονται: impersonal \"and it will be\", as καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ."))
+(word "hos.1.11#12" (sense same) (english "same") (why "ἐπὶ τὸ αὐτό: \"upon the same\", together (as Deuteronomy 12:15)."))
+(word "hos.1.11#23" (sense because) (why "ὅτι gives the reason."))
+(word "hos.1.11#24" (after "[is]") (why "ὅτι μεγάλη ἡ ἡμέρα τοῦ Ἰεζραέλ: a verbless clause; \"because great the day\" does not read."))
+
+;; Hosea 2
+(word "hos.2.2#7" (sense because) (why "ὅτι gives the reason."))
+(word "hos.2.2#18" (sense remove) (why "ἐξαρῶ τὴν πορνίαν αὐτῆς ἐκ προσώπου μου: take away, not lift up."))
+(word "hos.2.3#26" (english "her/it") (why "ἀποκτενῶ αὐτήν: the rules took γῆν of the simile as the antecedent (\"it\"); the open form, as the woman of the verse is not named here."))
+(word "hos.2.4#8" (sense because) (why "ὅτι gives the reason."))
+(verse "hos.2.5" (why "κατῄσχυνεν ἡ τεκοῦσα αὐτά: αὐτά is the object of the participle (she who bore them acted shamefully); the rules made it the object of \"put to shame\" (rule fault: the object of an articular participle subject is left after the verb). Both ὅτι give the reason.") (literal ("Because" (1 because)) ("their" 5) ("mother" (3 absorbed) 4) ("committed fornication," (2 commit-fornication "ἐκπορνεύω")) ("the [one] having borne" 7 (8 bear "τίκτω")) ("them" 9) ("put to shame," (6 put-to-shame "καταισχύνω")) ("because" (10 because)) ("he/she/it said," 11) ("I will go" 12) ("behind" 13) ("my" 16) ("lovers" (14 absorbed) (15 lover "ἐραστής")) ("giving" (17 attributive) (18 give "δίδωμι")) ("to me" 19) ("my" 22) ("breads" (20 absorbed) 21) ("and" 23) ("my" 26) ("water" (24 absorbed) 25) ("and" 27) ("my" 30) ("garments" (28 absorbed) 29) ("and" 31) ("my" 34) ("linen cloths," (32 absorbed) 33) ("my" 37) ("oil" (35 absorbed) 36) ("and" 38) ("all" 39) ("as many as" 40) ("to me" 41) ("it is fitting." (42 be-fitting "καθήκω"))))
+(verse "hos.2.8" (why "αὕτη δὲ ἀργυρᾶ καὶ χρυσᾶ ἐποίησεν τῇ Βάαλ: αὕτη is the subject; the rules read \"this silver and golden\" as one phrase and gave the verb its own \"he/she/it\", a second actor (rule fault: a nominative demonstrative before neuter plural adjectives and the verb).") (literal ("And" 1) ("this" 2) ("did not know" 3 4) ("that" 5) ("I" 6) ("gave" 7) ("to her" 8) ("the grain" 9 10) ("and" 11) ("the wine" 12 13) ("and" 14) ("the oil," 15 16) ("and" 17) ("silver" 18) ("I multiplied" (19 multiply "πληθύνω")) ("to her;" 20) ("but" 22) ("this" 21) ("made" 26) ("silver" 23) ("and" 24) ("golden [things]" 25) ("to Baal." (27 unrendered) 28)))
+(word "hos.2.14#5" (sense lead-astray) (why "πλανῶ αὐτήν: I lead her astray (allure), transitive."))
+(word "hos.2.15#14" (english "her/its") (why "σύνεσιν αὐτῆς: the rules took κοιλάδα as the antecedent (\"its\"); the open form."))
+(word "hos.2.15#22" (english "her/its") (why "νηπιότητος αὐτῆς: the open form, as 2:15#14."))
+(word "hos.2.15#28" (english "her/its") (why "ἀναβάσεως αὐτῆς: the open form, as 2:15#14."))
+(verse "hos.2.16" (why "καλέσει με Ὁ ἀνήρ μου: the capital phrase is the name she will call him, not the subject, and Βααλείμ is the name she will no longer call him (rules made both the subject: rule fault, a capital name or title after καλέω + object pronoun is the name given). ἔσται impersonal as 1:5.") (literal ("And" 1) ("it will be" 2) ("in" 3) ("that" 6) ("day," (4 absorbed) 5) ("[the]") ("Lord" 8) ("says," 7) ("he/she/it will call" (9 call "καλέω")) ("me," 10) ("My" 13) ("man," (11 absorbed) 12) ("and" 14) ("he/she/it will not call" 15 (16 call "καλέω")) ("me" 17) ("further" 18) ("Baals;" (19 name "Βααλείμ"))))
+(verse "hos.2.17" (why "οὐ μὴ μνησθῶσιν οὐκέτι τὰ ὀνόματα αὐτῶν: the names are the subject of the passive, \"will not be remembered\"; the rules gave the deponent's active \"remember\" (names remembering) and \"not ... no longer\", a double negation that reverses the sense. οὐκέτι after the negation is \"any longer\". ἐξαρῶ is remove, as 2:2.") (literal ("and" 1) ("I will remove" (2 remove "ἐξαίρω")) ("the names" 3 4) ("of the Baals" 5 (6 name "Βααλείμ")) ("out of" 7) ("her" 9) ("mouth," 8) ("and" 10) ("their" 17) ("names" (15 absorbed) 16) ("will not be remembered at all" 11 12 (13 remember "μιμνῄσκω")) ("any longer." (14 any-longer))))
+(word "hos.2.21#2" (subject "it") (why "καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ ... ἐπακούσομαι: impersonal \"and it will be\" (as 1:5)."))
+(word "hos.2.22#14" (english "they") (why "καὶ αὐτὰ ἐπακούσεται: αὐτά (the grain, wine and oil) is the subject, a neuter plural with a singular verb; the rules read it as an object (\"them he/she/it will listen\")."))
+(word "hos.2.22#15" (subject "") (why "Its subject is αὐτά (\"they\"), see #14."))
+(verse "hos.2.10" (why "οὐδεὶς οὐ μὴ ἐξέληται αὐτήν: the doubled negation is one emphatic negation, no one at all will take her out; the rules gave \"no one will not take at all her out\", which says the opposite, and split \"take ... out\" so the lint fails (rule fault: οὐδείς before οὐ μή, as Isaiah 39:6 and Ecclesiastes 5:15; particle verb after οὐ μή). οὐδείς is \"anyone\" as after a negation.") (literal ("and" 1) ("now" 2) ("I will uncover" (3 uncover "ἀποκαλύπτω")) ("her" 6) ("uncleanness" (4 absorbed) 5) ("in sight of" 7) ("her" 10) ("lovers," (8 absorbed) (9 lover "ἐραστής")) ("and" 11) ("anyone" (12 anyone)) ("will not at all take" 13 14 (15 take-out "ἐξαιρέω")) ("her" 16) ("out" (cont 15)) ("out of" 17) ("my" 19) ("hand;" 18)))
+
+;; Hosea 3
+(word "hos.3.4#16" (tag "N-GSF") (why "οὔσης θυσίας: a genitive absolute, sacrifice being; not the accusative plural."))
+
+;; Hosea 4
+(word "hos.4.1#6" (sense because) (why "ὅτι gives the reason."))
+(word "hos.4.1#9" (after "[is]") (why "ὅτι κρίσις τῷ κυρίῳ: a verbless clause; \"because judgment to the Lord\" does not read."))
+(word "hos.4.1#17" (before "[there]") (why "οὐκ ἔστιν ἀλήθεια: existential; \"since is not truth\" does not read."))
+(word "hos.4.4#4" (subject "") (why "μηδεὶς μήτε δικάζηται: μηδείς is the subject; the rules added \"he/she/it\", a second actor."))
+(word "hos.4.4#7" (sense anyone) (why "μήτε ἐλέγχῃ μηδείς: the second negative after μήτε is one negation with it; \"nor no one may reprove\" reverses it (as οὐδείς after a negation)."))
+(word "hos.4.7#6" (tag "V-2AAI-3P") (why "κατὰ τὸ πλῆθος αὐτῶν οὕτως ἥμαρτόν μοι: they sinned against me (αὐτῶν); not \"I sinned to me\"."))
+(word "hos.4.8#1" (tag "N-APF") (why "ἁμαρτίας λαοῦ μου φάγονται: the object, the sins of my people they will eat."))
+(word "hos.4.9#2" (subject "it") (why "καὶ ἔσται καθὼς ὁ λαὸς οὕτως καὶ ὁ ἱερεύς: impersonal \"and it will be\"."))
+(word "hos.4.9#7" (sense also) (why "οὕτως καὶ ὁ ἱερεύς: so also the priest."))
+(word "hos.4.12#8" (tag "V-IAI-3P") (why "ἀπήγγελλον αὐτῷ: they were reporting to it (the people of the verse); not \"I\"."))
+(word "hos.4.13#19" (sense because) (why "ὅτι gives the reason."))
+(word "hos.4.13#20" (after "[is]") (why "ὅτι καλὸν σκέπη: a verbless clause; \"because good shelter\" does not read."))
+(word "hos.4.14#18" (sense because) (why "ὅτι gives the reason."))
+(word "hos.4.15#7" (english "Judah") (why "καὶ Ἰούδα, μὴ εἰσπορεύεσθε: a vocative beside Ἰσραήλ, not \"of Judah\"."))
+(word "hos.4.15#9" (tag "V-PNM-2P") (why "μὴ εἰσπορεύεσθε: a prohibition, \"do not enter\", as the imperatives around it."))
+(word "hos.4.15#18" (lemma "Ὤν") (tag "N-PRI") (why "τὸν οἶκον Ὤν: the town On (Beth-aven, \"house of On\"), not the participle \"being\"."))
+(word "hos.4.17#3" (english "Ephraim") (why "μέτοχος εἰδώλων Ἐφράιμ: Ephraim is the subject in apposition with μέτοχος, not \"of Ephraim\"."))
+(word "hos.4.17#4" (subject "") (why "Its subject is Ἐφράιμ (#3)."))
+
+;; Hosea 5
+(word "hos.5.1#21" (sense because) (why "ὅτι gives the reason."))
+(word "hos.5.2#7" (after "[am]") (why "ἐγὼ δὲ παιδευτὴς ὑμῶν: a verbless clause; \"But I your instructor\" does not read."))
+(word "hos.5.4#12" (sense because) (why "ὅτι gives the reason."))
+(word "hos.5.6#15" (sense because) (why "ὅτι gives the reason."))
+(word "hos.5.7#1" (sense because) (why "ὅτι gives the reason."))
+(word "hos.5.7#5" (sense because) (why "ὅτι gives the reason."))
+(word "hos.5.8#14" (lemma "Ὤν") (tag "N-PRI") (why "ἐν τῷ οἴκῳ Ὤν: the town On, as 4:15."))
+(verse "hos.5.11" (why "κατεδυνάστευσεν Ἐφράιμ τὸν ἀντίδικον αὐτοῦ: Ephraim is the subject; the rules kept the Greek order (subject-unsure), \"Oppressed Ephraim his opponent\", which reads Ephraim as the object. ὅτι gives the reason.") (literal ("Ephraim" 2) ("oppressed" (1 oppress "καταδυναστεύω")) ("his" 5) ("opponent," (3 absorbed) (4 opponent "ἀντίδικος")) ("he/she/it trampled" (6 trample "καταπατέω")) ("the decision," 7 8) ("because" (9 because)) ("he/she/it began" (10 begin)) ("to go" 11) ("behind" 12) ("the vain." 13 14)))
+
+;; Hosea 6
+(word "hos.6.1#16" (sense because) (why "ὅτι gives the reason."))
+(word "hos.6.3#12" (english "him/it") (why "εὑρήσομεν αὐτόν: the Lord of the clause before; the rules took ὄρθρον of the simile (\"it\"); the open form."))
+(word "hos.6.4#3" (sense do) (why "Τί σοι ποιήσω: what shall I do to you."))
+(word "hos.6.4#7" (sense do) (why "As #3."))
+(word "hos.6.4#8" (english "Judah") (why "τί σοι ποιήσω, Ἰούδα: a vocative beside Ἐφράιμ, not \"of Judah\"."))
+(word "hos.6.6#4" (sense than) (why "ἔλεος θέλω ἢ θυσίαν: mercy rather than sacrifice; \"or\" says either will do."))
+(word "hos.6.6#9" (sense than) (why "As #4."))
+(word "hos.6.9#12" (sense because) (why "ὅτι gives the reason."))
+(word "hos.6.10#6" (tag "V-2AAI-1S") (why "ἐν τῷ οἴκῳ τοῦ Ἰσραὴλ εἶδον φρικώδη: the Lord speaks (6:4 \"What shall I do to you\"), I saw."))
+
+;; Hosea 7
+(word "hos.7.1#16" (sense because) (why "ὅτι gives the reason."))
+(word "hos.7.3#6" (tag "N-APM") (why "εὔφραναν βασιλεῖς: they gladdened kings, the object (as ἄρχοντας after it); not the subject."))
+(word "hos.7.6#2" (subject "") (why "Its subject is αἱ καρδίαι αὐτῶν after the simile; the rules added \"they\" as well."))
+(word "hos.7.6#16" (english "Ephraim") (why "ὕπνου Ἐφράιμ ἐνεπλήσθη: Ephraim is the subject (was filled with sleep), not \"of Ephraim\"."))
+(word "hos.7.6#17" (subject "") (why "Its subject is Ἐφράιμ (#16)."))
+(verse "hos.7.9" (why "κατέφαγον ἀλλότριοι τὴν ἰσχὺν αὐτοῦ: ἀλλότριοι is the subject (foreigners devoured his strength); the rules read it as an adjective after \"they devoured\" (rule fault: a nominative plural adjective as subject after its verb).") (literal ("foreign [ones]" (2 foreign "ἀλλότριος")) ("devoured" 1) ("his/its" 5) ("strength," (3 absorbed) 4) ("but" 7) ("he" 6) ("did not know," 8 9) ("and" 10) ("gray hairs" (11 gray-hair "πολιά")) ("blossomed" (12 blossom "ἐξανθέω")) ("to him," 13) ("and" 14) ("he" 15) ("did not know." 16 17)))
+(word "hos.7.13#3" (sense because) (why "ὅτι gives the reason."))
+(word "hos.7.13#9" (sense because) (why "ὅτι gives the reason."))
+
+;; Hosea 8
+(word "hos.8.3#1" (sense because) (why "ὅτι gives the reason."))
+(word "hos.8.5#13" (english "what") (why "ἕως τίνος: \"until what [time]\", how long (as Zechariah 1:12); \"until who\" is wrong."))
+(word "hos.8.6#13" (sense lead-astray) (why "πλανῶν ἦν ὁ μόσχος σου: the calf was leading astray, transitive."))
+(word "hos.8.7#1" (sense because) (why "ὅτι gives the reason."))
+(word "hos.8.7#19" (sense also) (why "ἐὰν δὲ καὶ ποιήσῃ: and if it also makes (meal)."))
+(word "hos.8.7#21" (english "foreign [ones]") (why "ἀλλότριοι καταφάγονται αὐτά: ἀλλότριοι is the subject, foreigners; the rules left it as an adjective beside \"they\"."))
+(word "hos.8.7#22" (subject "") (why "Its subject is ἀλλότριοι (#21)."))
+(word "hos.8.8#4" (subject "he/she/it") (why "νῦν ἐγένετο ἐν τοῖς ἔθνεσιν ὡς σκεῦος: Israel (of the clause before) became like a vessel; not the impersonal \"it came to be\"."))
+(word "hos.8.9#1" (sense because) (why "ὅτι gives the reason."))
+(word "hos.8.11#1" (sense because) (why "ὅτι gives the reason."))
+(word "hos.8.13#18" (lemma "ἐκδικέω") (tag "V-FAI-3S") (why "καὶ ἐκδικήσει τὰς ἁμαρτίας αὐτῶν: the verb beside μνησθήσεται, he will avenge; not the noun \"to vengeance\"."))
+
+;; Hosea 9
+(word "hos.9.5#2" (sense do) (why "τί ποιήσετε: what will you do."))
+(word "hos.9.9#10" (lemma "ἐκδικέω") (tag "V-FAI-3S") (why "ἐκδικήσει ἁμαρτίας αὐτῶν: the verb beside μνησθήσεται, as 8:13."))
+(word "hos.9.9#11" (tag "N-APF") (why "ἐκδικήσει ἁμαρτίας αὐτῶν: the object of the verb, their sins."))
+(word "hos.9.10#5" (tag "V-2AAI-1S") (why "ὡς σταφυλὴν ἐν ἐρήμῳ εὗρον τὸν Ἰσραήλ: the Lord speaks, I found Israel (against αὐτοὶ εἰσῆλθον, they)."))
+(word "hos.9.10#14" (tag "V-2AAI-1S") (why "εἶδον πατέρας αὐτῶν: I saw, as #5."))
+(word "hos.9.11#9" (sense birth) (why "ἐκ τόκων καὶ ὠδίνων καὶ συνλήμψεων: births, beside pangs and conceivings; not interest on money."))
+(word "hos.9.12#15" (subject "") (why "οὐαὶ αὐτοῖς ἐστιν: οὐαί is the subject, woe is to them; the rules added \"he/she/it\"."))
+(word "hos.9.13#6" (sense present) (why "παρέστησαν τὰ τέκνα αὐτῶν: they set their children forth (for prey), transitive; not \"stood by\"."))
+(word "hos.9.15#7" (sense because) (why "ὅτι gives the reason."))
+(word "hos.9.16#1" (sense ail) (why "ἐπόνεσεν Ἐφράιμ: Ephraim was in pain, ailed; the form row's \"hurt in\" is for 2 Chronicles 16:12 with the accusative of the part."))
+(word "hos.9.17#5" (sense because) (why "ὅτι gives the reason."))
+
+;; Hosea 10
+(word "hos.10.2#2" (tag "N-APF") (why "ἐμέρισαν καρδίας αὐτῶν: the object, they divided their hearts."))
+(word "hos.10.3#8" (sense because) (why "ὅτι gives the reason."))
+(word "hos.10.3#17" (sense do) (why "τί ποιήσει ἡμῖν: what will he do for us."))
+(word "hos.10.5#9" (sense because) (why "ὅτι gives the reason."))
+(word "hos.10.5#24" (sense because) (why "ὅτι gives the reason."))
+(word "hos.10.6#13" (english "Ephraim") (why "ἐν δόματι Ἐφράιμ δέξεται: Ephraim is the subject of δέξεται (parallel to Ἰσραήλ after it), not \"of Ephraim\"."))
+(word "hos.10.6#14" (subject "") (why "Its subject is Ἐφράιμ (#13)."))
+(word "hos.10.8#4" (lemma "Ὤν") (tag "N-PRI") (why "βωμοὶ Ὤν: the altars of On, as 4:15; not the participle \"being\"."))
+(word "hos.10.13#8" (english "her/its") (why "τὰς ἀδικίας αὐτῆς: ἀσέβειαν of the clause before is nearest; the rules took the heifer of 10:11 (\"her\"); the open form."))
+(word "hos.10.13#13" (sense because) (why "ὅτι gives the reason."))
+(word "hos.10.14#16" (english "Shalman") (why "ὡς ἄρχων Σαλαμάν: the ruler Shalman, in apposition, not \"ruler of Shalman\"."))
+(word "hos.10.15#2" (sense do) (why "οὕτως ποιήσω ὑμῖν: so I will do to you."))
+
+;; Hosea 11
+(word "hos.11.1#1" (sense because) (why "Ὅτι νήπιος Ἰσραήλ: the ground of what follows, because Israel was an infant."))
+(word "hos.11.1#3" (after "[was]") (why "Ὅτι νήπιος Ἰσραήλ: a verbless clause; \"Because infant Israel and I loved him\" does not read."))
+(word "hos.11.2#16" (tag "V-IAI-3P") (why "αὐτοὶ ... ἔθυον καὶ ... ἐθυμίων: they were burning incense, as ἔθυον."))
+(word "hos.11.4#7" (sense bond) (why "ἐν δεσμοῖς ἀγαπήσεώς μου: bonds, cords of love; not bundles."))
+(word "hos.11.5#10" (sense because) (why "ὅτι gives the reason."))
+(word "hos.11.8#24" (sense same) (english "same") (why "ἐν τῷ αὐτῷ: in the same (at once), not the pronoun \"to him\"."))
+(word "hos.11.9#3" (sense do) (why "οὐ μὴ ποιήσω κατὰ τὴν ὀργήν: I will not do according to the wrath."))
+(word "hos.11.10#7" (sense because) (why "ὅτι gives the reason."))
+(word "hos.11.12#1" (sense encircle) (subject "") (why "Ἐκύκλωσέν με: encircled me, not \"led around\"; its subject is Ἐφράιμ (#5)."))
+(word "hos.11.12#5" (english "Ephraim") (why "Ἐκύκλωσέν με ἐν ψεύδει Ἐφράιμ: Ephraim is the subject (parallel to οἶκος Ἰσραήλ), not \"of Ephraim\"."))
+
+;; Hosea 12
+(word "hos.12.4#14" (lemma "Ὤν") (tag "N-PRI") (why "ἐν τῷ οἴκῳ Ὧν: the town On, as 4:15 (Swete's accent); not the relative \"of which\"."))
+(word "hos.12.14#11" (subject "") (why "Its subject is τὸ αἷμα αὐτοῦ before it; the rules added \"he/she/it\", a second actor."))
+
+;; Hosea 13
+(word "hos.13.3#3" (subject "they") (why "διὰ τοῦτο ἔσονται ὡς νεφέλη: a third plural with no subject in its clause gets \"they\"; the rules left none."))
+(word "hos.13.4#7" (lemma "στερεόω") (tag "V-PAP-NSM") (why "στερεῶν τὸν οὐρανὸν καὶ κτίζων γῆν: the participle, making firm the heaven, beside κτίζων; not the adjective \"of solid\"."))
+(verse "hos.13.12" (why "ἐνκεκρυμμένη ἡ ἁμαρτία αὐτοῦ: his sin is hidden away, a verbless clause; the rules gave \"hidden in his sin\", which makes the sin the hiding place (the gloss \"hide in\" carries the prefix ἐν-). Rule fault: a predicate participle before its subject.") (literal ("Conspiracy" 1) ("of unrighteousness" 2) ("of Ephraim," 3) ("his" 7) ("sin" (5 absorbed) 6) ("[is]") ("hidden in;" (4 hide-in "ἐγκρύπτω"))))
+(word "hos.13.13#17" (lemma "συντριβή") (tag "N-DSF") (why "ἐν συντριβῇ τέκνων: the noun after ἐν, in the crushing of children; not the verb."))
+(word "hos.13.15#15" (english "him/it") (why "ἐπ’ αὐτόν: οὗτος of the verse (Ephraim), not the wilderness; the open form."))
+(word "hos.13.15#20" (english "his/its") (why "τὰς φλέβας αὐτοῦ: the open form, as #15."))
+(word "hos.13.15#24" (english "his/its") (why "τὰς πηγὰς αὐτοῦ: the open form, as #15."))
+(word "hos.13.15#29" (english "his/its") (why "τὴν γῆν αὐτοῦ: the open form, as #15."))
+(word "hos.13.15#36" (english "his/its") (why "τὰ σκεύη ... αὐτοῦ: the open form, as #15."))
+(word "hos.13.16#3" (sense because) (why "ὅτι gives the reason."))
+
+;; Hosea 14
+(verse "hos.14.3" (why "οὐκέτι μὴ εἴπωμεν: a first plural subjunctive after οὐκέτι μή is an emphatic future denial, not \"let us\"; the rules gave \"let us will no longer say at all\" (rule fault: the οὐ μή exception for \"let us\" does not cover οὐκέτι μή).") (literal ("Asshur" (1 name "Ἀσσούρ")) ("will not save at all" 2 3 (4 save "σῴζω")) ("us," 5) ("upon" 6) ("horse" (7 horse "ἵππος")) ("we will not go up;" 8 (9 go-up "ἀναβαίνω")) ("we will no longer say at all," 10 (11 at-all) 12) ("Our" 14) ("gods," 13) ("to the works" 15 16) ("of our" 19) ("hands;" (17 absorbed) 18) ("the [one] in" 20 21) ("you" 22) ("will have mercy on" (23 have-mercy "ἐλεέω")) ("orphan." (24 orphan "ὀρφανός"))))
+(word "hos.14.4#3" (tag "N-APF") (why "τὰς κατοικίας αὐτῶν: the object, their dwellings; not \"the [ones] of their habitation\"."))
+(word "hos.14.4#8" (sense because) (why "ὅτι gives the reason."))
+(word "hos.14.6#15" (lemma "Λίβανος") (tag "N-GSM") (why "ὡς Λιβάνου: as of Lebanon (as 14:5 ὡς ὁ Λίβανος), not frankincense opening speech."))
+(word "hos.14.7#19" (lemma "Λίβανος") (tag "N-GSM") (why "ὡς οἶνος Λιβάνου: wine of Lebanon, as 14:6."))
+(word "hos.14.9#1" (after "[is]") (why "τίς σοφὸς καὶ συνήσει ταῦτα: \"Who wise\" does not read."))
+(word "hos.14.9#4" (subject "") (why "Its subject is τίς σοφός."))
+(word "hos.14.9#9" (subject "") (why "Its subject is συνετός."))
+(word "hos.14.9#12" (sense straight) (after "[are]") (why "εὐθεῖαι αἱ ὁδοὶ τοῦ κυρίου: the adjective, straight, not \"at once\"; verbless, \"Since straight the ways\" does not read."))
+(word "hos.14.9#19" (subject "") (why "Its subject is δίκαιοι before it; the rules added \"they\" as well."))
+(verse "hos.5.3" (why "οὐκ ἄπεστιν: the rules put the negation inside the gloss \"is absent\" (\"is not absent\"), which the lint cannot match (rule fault: negation inside a \"be X\" gloss, as Prov 25:10). Otherwise as generated.") (literal ("I" 1) ("knew" 2) ("Ephraim," (3 unrendered) 4) ("and" 5) ("Israel" 6) ("is" (8 be-absent "ἄπειμι (I)")) ("not" 7) ("absent" (cont 8)) ("from" 9) ("me." 10) ("Since" 11) ("now" 12) ("Ephraim" 14) ("committed fornication," (13 commit-fornication "ἐκπορνεύω")) ("Israel" 16) ("was defiled." (15 defile "μιαίνω"))))
+(word "hos.12.5#10" (english "his/its") (why "μνημόσυνον αὐτοῦ: the rules gave \"its\" with no thing in the verse; the open form (was part of a pin for \"the the Lord\", now fixed by rule, integration pass 2026-11-29)."))

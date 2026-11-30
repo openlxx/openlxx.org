@@ -28,6 +28,7 @@
 ;; Exodus 21
 (word "exod.21.1#2" (after "[are]") (why "Καὶ ταῦτα τὰ δικαιώματα: a verbless heading, \"And these [are] the statutes\"; without the verb the clause does not read."))
 (word "exod.21.2#12" (english "year") (why "τῷ δὲ ἑβδόμῳ ἔτει: one helper for the phrase; the article's and the noun's helpers made \"in the seventh on year\". Rule fault: an attributive adjective between article and a noun with a dative field doubles the helper."))
+(word "exod.21.2#11" (tag "A-DSM") (why "ἑβδόμῳ: the A-DSN reading added for 4 Kingdoms (ἔτει) puts the dative helper on the adjective after δέ (\"in the in seventh\"); the masculine reading keeps the old rendering. Rule fault: postpositive δέ inside article + adjective."))
 ;; κύριος of a human master or owner: sense master, "lord" (README "κύριος").
 (word "exod.21.4#4" (sense master) (why "ὁ κύριος: the slave's master."))
 (word "exod.21.4#21" (sense master) (why "τῷ κυρίῳ αὐτοῦ: the slave's master."))
@@ -979,3 +980,5 @@
 (word "exod.22.5#24" (english "his/its") (why "γένημα αὐτοῦ: the field's produce or the owner's (fourth round review)."))
 (word "exod.21.9#6" (english "her") (why "καθομολογήσηται αὐτήν: the slave girl of 21:7-8, a woman (fourth round review)."))
 (word "exod.21.10#13" (english "her") (why "ὁμιλίαν αὐτῆς: the woman's (fourth round review)."))
+(word "exod.13.18#2" (sense lead-around) (why "ἐκύκλωσεν ὁ θεὸς τὸν λαὸν ὁδόν: God led the people round by the road; moved here from the form row, whose sense applied in every book (integration pass, 2026-11-29)."))
+(word "exod.29.40#9" (tag "A-DSN") (why "ἐν ἐλαίῳ κεκομμένῳ τῷ τετάρτῳ τοῦ ιν: the fourth part agrees with ἐλαίῳ; the masculine reading of τετάρτῳ (for μηνί) gave \"to the fourth\" (integration pass 2026-11-29)."))

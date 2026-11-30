@@ -444,7 +444,7 @@
   (status draft)
   (literal
     ("And" 1)
-    ("his/its" 5)
+    ("his" 5)
     ("neighbor" (3 absorbed) 4)
     ("answered" 2)
     ("and" 6)

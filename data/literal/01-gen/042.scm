@@ -788,7 +788,7 @@
     ("into" 21)
     ("my" 24)
     ("hand," (22 absorbed) 23)
-    ("And I" 25)
+    ("and I" 25)
     ("will lead" (26 lead-up "ἀνάγω"))
     ("him" 27)
     ("up" (cont 26))

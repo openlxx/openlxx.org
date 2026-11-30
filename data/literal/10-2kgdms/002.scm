@@ -384,7 +384,7 @@
     ("each" 3)
     ("with the hand" 4 5)
     ("the head" 6 7)
-    ("of his/its" 10)
+    ("of his" 10)
     ("neighbor," (8 absorbed) 9)
     ("and" 11)
     ("his" 13)

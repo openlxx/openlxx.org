@@ -475,7 +475,7 @@
     ("[is]")
     ("the [one]" (2 attributive))
     ("beating" (3 beat "τύπτω"))
-    ("his/its" 6)
+    ("his" 6)
     ("neighbor" (4 absorbed) 5)
     ("with deceit." 7)
     ("And" 8)

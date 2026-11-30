@@ -613,7 +613,7 @@
     ("of the field" 3 4)
     ("and" 5)
     ("of the cave" 6 (7 cave "σπήλαιον"))
-    ("of the [one] being" 8 9)
+    ("being" (8 attributive) 9)
     ("in" 10)
     ("it" 11)
     ("from" (12 from))

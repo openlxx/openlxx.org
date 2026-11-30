@@ -437,7 +437,7 @@
     ("in" 3)
     ("the wilderness," 4 5)
     ("and" 6)
-    ("led around" (7 lead-around "κυκλόω"))
+    ("encircled" (7 encircle "κυκλόω"))
     ("the land" 8 (9 land))
     ("of Edom" (10 name "Ἐδώμ"))
     ("and" 11)

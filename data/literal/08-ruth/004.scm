@@ -78,7 +78,7 @@
 (verse 4
   (status draft)
   (literal
-    ("And I" 1)
+    ("and I" 1)
     ("said," 2)
     ("I will uncover" (3 uncover "ἀποκαλύπτω"))
     ("your" 6)
@@ -107,7 +107,7 @@
     ("besides" (33 besides "παρέξ"))
     ("you" 34)
     ("to be next of kin," (35 infinitive) (36 be-next-of-kin "ἀγχιστεύω"))
-    ("And I" 37)
+    ("and I" 37)
     ("am" 38)
     ("after" (39 after))
     ("you." 40)

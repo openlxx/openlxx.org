@@ -19,7 +19,7 @@
     ("mourn" (cont 9))
     ("upon" 10)
     ("Saul," 11)
-    ("And I" 12)
+    ("and I" 12)
     ("have set at naught" (13 set-at-naught "ἐξουδενόω"))
     ("him" 14)
     ("not" 15)

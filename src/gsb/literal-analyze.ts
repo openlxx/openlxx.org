@@ -229,15 +229,37 @@ export function chooseReadings(env: Env, ref: string, words: WordRow[]): (Readin
     const a = cands[i];
     const b = cands[j];
     if (a.length > 0 && b.length > 0 && posOf(a) === "T") {
-      let pair: [Reading, Reading] | F = false;
-      for (const x of a) {
-        const y = b.find((y) => readingsAgree(x, y));
-        if (y) {
-          pair = [x, y];
-          break;
-        }
-      }
       const prev = i > 0 && cands[i - 1].length > 0 ? cands[i - 1][0] : false;
+      const pairOf = (x: Reading): [Reading, Reading] | F => {
+        const y = b.find((y) => readingsAgree(x, y));
+        return y ? [x, y] : false;
+      };
+      const firstPair = (xs: Reading[]): [Reading, Reading] | F => {
+        for (const x of xs) {
+          const p = pairOf(x);
+          if (p) return p;
+        }
+        return false;
+      };
+      // τῷ ἔτει τῷ τετάρτῳ: an attributive article and its adjective agree
+      // with the noun before them when they can (not when a noun follows:
+      // τοῦ μηνὸς τοῦ δευτέρου ἔτους)
+      const nounFollows = (): boolean => {
+        if (!(j + 1 < n && posOf(cands[j + 1]) === "N")) return false;
+        const nn = cands[j + 1][0];
+        return (
+          typeof nn.tag === "string" &&
+          !nn.tag.endsWith("-PRI") &&
+          !nn.tag.endsWith("-OI") &&
+          b.some((y) => readingsAgree(y, nn))
+        );
+      };
+      const pair =
+        (prev !== false &&
+          posOf(cands[i - 1]) === "N" &&
+          !nounFollows() &&
+          firstPair(a.filter((x) => readingsAgree(prev, x)))) ||
+        firstPair(a);
       if (pair) {
         cands[i] = [pair[0], ...without(a, pair[0])];
         cands[j] = [pair[1], ...without(b, pair[1])];
@@ -257,7 +279,20 @@ export function chooseReadings(env: Env, ref: string, words: WordRow[]): (Readin
     if (!(a.length > 0 && b.length > 0)) continue;
     const pa = posOf(a);
     const pb = posOf(b);
-    if (pb === "T" && (pa === "A" || pa === "D")) agreeWith(i, b[0]);
+    if (
+      pb === "T" &&
+      (pa === "A" || pa === "D") &&
+      // not an articular adjective: μηνὶ τῷ πρώτῳ τῷ δευτέρῳ ἔτει
+      !(i > 0 && posOf(cands[i - 1]) === "T") &&
+      // nor one agreeing with its noun before: ἐν ἔτει δευτέρῳ τῷ Ἰωσαφάτ
+      !(
+        i > 0 &&
+        posOf(cands[i - 1]) === "N" &&
+        a[0].lemma !== "πᾶς" &&
+        readingsAgree(cands[i - 1][0], a[0])
+      )
+    )
+      agreeWith(i, b[0]);
     // adjective + noun: the adjective follows the noun if it can
     else if ((pa === "A" || pa === "D") && pb === "N") {
       if (!agreeWith(i, b[0])) agreeWith(i + 1, a[0]);
@@ -284,8 +319,10 @@ export function chooseReadings(env: Env, ref: string, words: WordRow[]): (Readin
   }
   // τοῖς ἐκλεκτοῖς μνημείοις, τῷ ἑνὶ κλίτει: the adjective now agrees with
   // its noun, so the article before it follows (neuter, not masculine)
+  // (also past δέ, γάρ: τῷ δὲ τρισκαιδεκάτῳ ἔτει)
   for (let i = 0; i < n - 2; i++) {
-    const [a, b, c] = [cands[i], cands[i + 1], cands[i + 2]];
+    const j = i + 3 < n && DE_GAR.includes(formKey(words[i + 1].text)) ? i + 2 : i + 1;
+    const [a, b, c] = [cands[i], cands[j], cands[j + 1]];
     if (
       a.length > 0 &&
       b.length > 0 &&
@@ -562,7 +599,9 @@ function collapsePhrases(env: Env, units: Unit[]): Unit[] {
         ls.length <= us.length &&
         // Κύριε ὁ θεός: a vocative is not the name phrase
         caseOf(us[0]) !== "V" &&
-        ls.every((l, k) => nfc(l) === lemma(us[k]))
+        ls.every((l, k) => nfc(l) === lemma(us[k])) &&
+        // λέγει Κύριος, ὁ θεὸς ὁ παντοκράτωρ: never across punctuation
+        us.slice(0, ls.length - 1).every((x) => !u(x, "post"))
       );
     }) as Datum[] | undefined;
     if (!m0) {
@@ -616,6 +655,23 @@ function collapsePhrases(env: Env, units: Unit[]): Unit[] {
     const senses = phraseField(m, "senses") as Datum[];
     const headIdx = parts.indexOf(head);
     if (headIdx >= senses.length) throw new RangeError("list-ref: phrase senses too short");
+    // ὁ δὲ κύριος ὁ θεός ..., τῷ κυρίῳ Παντοκράτορι: the Greek article before
+    // the phrase is its "the"; drop the phrase's own (an article before a
+    // name-like phrase, ὁ γὰρ κύριος ὁ θεός, is unrendered and the phrase
+    // keeps its "the")
+    const prev = [...acc].reverse().find((y) => !lemmaIn(y, ...POSTPOSITIVE));
+    const e = (phraseField(m, "english") as Datum[])[0] as string;
+    const english =
+      prev &&
+      is(prev, "T") &&
+      caseOf(prev) === caseOf(parts[0]) &&
+      !isNameLike(env, uPlus(head, { sense: datumSense(senses[headIdx]) }))
+        ? e.startsWith("the ")
+          ? e.slice(4)
+          : e.startsWith("[the] ")
+            ? e.slice(6)
+            : e
+        : e;
     acc.push(
       uPlus(parts[0], {
         refs: parts.slice(0, Math.min(parts.length, senses.length)).map((x, j): Ref => ({
@@ -629,7 +685,7 @@ function collapsePhrases(env: Env, units: Unit[]): Unit[] {
         tag,
         tp: parseTag(tag),
         post: u(parts[parts.length - 1], "post") as string,
-        fixed: (phraseField(m, "english") as Datum[])[0] as string,
+        fixed: english,
         phrase: true,
         "phrase-prep": is(parts[0], "PREP"),
       })

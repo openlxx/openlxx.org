@@ -222,9 +222,14 @@ describe("lettered chapters (Esther's additions)", () => {
 // decided from the Greek in data/greek/.
 const real = loadLiteralEnv().env;
 const realEnv = makeEnv(real.forms, real.nt, real.senses, real.phrases, new Map(), new Map());
-const genVerses: TableVerse[] = ["01-gen", "02-exod", "03-lev", "04-num", "05-deut"].flatMap((b) =>
-  readGreekTable(`data/greek/${b}.tsv`)
-);
+const genVerses: TableVerse[] = [
+  "01-gen",
+  "02-exod",
+  "03-lev",
+  "04-num",
+  "05-deut",
+  "11-3kgdms",
+].flatMap((b) => readGreekTable(`data/greek/${b}.tsv`));
 const verseMap = new Map<string, WordRow[]>();
 for (const [r, ws] of genVerses) if (!verseMap.has(r)) verseMap.set(r, ws);
 
@@ -487,6 +492,8 @@ has("deut.14.3", "You will not eat any abomination.");
 has("deut.4.26", "you will not spend long days");
 has("lev.27.20", "will no longer redeem at all");
 has("num.32.8", "Did your fathers not make so");
+// a second οὐ-question after an earlier one (crashed)
+has("3kgdms.22.18", "prophesies");
 has("num.32.18", "We will not turn back at all");
 lacks("gen.9.11", "any flesh");
 // 5. Infinitives with an accusative subject.

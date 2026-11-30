@@ -186,8 +186,9 @@ function mergeNegation(span0: Unit[]): Unit[] {
       i++;
     } else if (T(u(x, "ou-q")) && (k = indexWhere(span, (w) => T(u(w, "yn-question")))) !== false) {
       // οὐχ οὕτως ἐποίησαν ...; the question's place (an empty marker), then
-      // the verb with its "not", then the adverb
-      if (k <= i + 2) {
+      // the verb with its "not", then the adverb (k before i: an earlier
+      // question in the span, 3 Kgdms 22:18)
+      if (i < k && k < i + 3) {
         const marker: Unit = {
           "supplied-piece": true,
           "yn-q": true,

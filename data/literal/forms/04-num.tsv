@@ -434,6 +434,7 @@ form	lemma	tag	sense	note
 ὄψος	ὄψος	N-NSN		Swete's ὄψος, a neuter in -ος beside ὄψον
 ἐξαρκέσει	ἐξαρκέω	V-FAI-3S
 γνώσει	γινώσκω	V-FDI-2S		future middle 2sg in -ει, not the noun γνῶσις
+γνώσει	γνῶσις	N-DSF		the noun after a preposition (ἐν γνώσει Ecclesiastes 2:21)
 ἐπικαταλήμψεταί	ἐπικαταλαμβάνω	V-FDI-3S
 παρείλατο	παραιρέω	V-2AMI-3S		second aorist middle with alpha ending
 ἐπανεπαύσατο	ἐπαναπαύομαι	V-ADI-3S
@@ -600,6 +601,7 @@ form	lemma	tag	sense	note
 ἀκουσιασθείσης	ἀκουσιάζομαι	V-AOP-GSF
 ἁμαρτούσης	ἁμαρτάνω	V-2AAP-GSF
 ὑπερηφανίας	ὑπερηφανία	N-GSF
+ὑπερηφανίας	ὑπερηφανία	N-APF		accusative plural after its article (Ps 73:3 ἐπὶ τὰς ὑπερηφανίας αὐτῶν)
 αὐτοχθόνων	αὐτόχθων	N-GPM
 συλλέγοντα	συλλέγω	V-PAP-ASM
 συνέκριναν	συγκρίνω	V-AAI-3P
@@ -748,6 +750,7 @@ form	lemma	tag	sense	note
 κλητὴ	κλητός	A-NSF
 σπονδὰς	σπονδή	N-APF
 νουμηνίας	νεομηνία	N-GSF		Swete's contracted spelling νουμηνία of νεομηνία (Num 29:6)
+νουμηνίας	νεομηνία	N-APF		the accusative plural after its article (Isa 1:13-14 τὰς νουμηνίας ὑμῶν)
 ἐξιλάσεως	ἐξίλασις	N-GSF
 ιδʹ	δεκατέσσαρες	A-NUI		Swete prints the numeral letters ιδʹ, fourteen (Num 29:13)
 τρισκαίδεκα	τρισκαίδεκα	A-NUI
@@ -1344,3 +1347,4 @@ form	lemma	tag	sense	note
 περικεκυκλωμένας	περικυκλόω	V-RPP-APF
 Νάβαυ	Νάβαυ	N-PRI
 Νάβωθ	Νάβωθ	N-PRI
+πέμπτῳ	πέμπτος	A-DSN		neuter, with ἔτει "year" (ἐν τῷ ἔτει τῷ ...); integration pass 2026-11-29

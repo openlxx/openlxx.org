@@ -216,7 +216,7 @@
     ("into" 7)
     ("your" 10)
     ("house," (8 absorbed) 9)
-    ("And I" 11)
+    ("and I" 11)
     ("will command" (12 command "ἐντέλλομαι"))
     ("concerning" 13)
     ("you." 14)))

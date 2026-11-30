@@ -54,6 +54,29 @@ Testament.
 | `gsb/literal/phrases.scm` | fixed multi-word phrases | shared, small |
 | `gsb/lexicon/glosses/NN-<letter>.scm` | the concordance, one file per initial letter, with optional generator fields (below) | one file per letter |
 
+**Books in parallel.** Several books may be analyzed at once, each by its
+own agent:
+
+- `forms/00-common.tsv` and `phrases.scm` are shared by all books: add to
+  them only for a form or phrase common in many books, and say so in the
+  report.
+- Before adding a form row, check whether the form is already analyzed:
+  `grep -rn '^form' gsb/literal/forms/`. If an earlier book has the reading
+  needed, add nothing. A book done in parallel may add the same reading
+  too: `check` drops the later copy silently, and a new reading of a form
+  another book has is a second row in this book's file (the earliest book's
+  first row stays the default). A reading repeated in one file is an error.
+- A lemma listed twice in the concordance is an error: keep the earlier one.
+- **Concordance lock**: before editing a letter file, take its lock
+  (`mkdir ~/.cache/gsb-swete/locks/<file>.lock`, e.g. `01-alpha.scm.lock`;
+  if it exists, wait and retry), re-read the file, check the lemma is still
+  absent, make the insertions, then `rmdir` the lock. Never hold it while
+  doing anything else.
+- A full `make gsb/literal` or `make gsb/db` regenerates every book: only
+  the coordinator runs them, under the merge lock
+  (`/bin/mkdir ~/.cache/gsb-swete/merge.lock`). Book agents generate and
+  check their own chapters only.
+
 **Readings of a word.** For each Greek word the generator takes, in order: a
 word override's `(tag ...)`/`(lemma ...)`; else the rows for that form in any
 `forms/*.tsv`; else every reading the same form has in the CC0 New Testament
@@ -67,8 +90,11 @@ lowercase, grave as acute, an enclitic's thrown-back accent dropped
 Tab-separated, header row, at most five columns (`check` rejects a row with
 more: an extra tab would drop the note), one row per reading; several rows for one form are
 several readings, the first the default. Rows for a form replace the New
-Testament's readings of it. A form is analyzed in one file only (the first
-book that needs it, or `00-common.tsv`); `check` reports duplicates.
+Testament's readings of it. A form is normally analyzed in the first book that needs it (or
+`00-common.tsv`). A reading repeated in one file is an error; the same
+reading in a later book's file is dropped, so books can be analyzed in
+parallel. A form's readings may span files, the earliest file's first row
+the default.
 
 | column | |
 |---|---|
@@ -79,7 +105,10 @@ book that needs it, or `00-common.tsv`); `check` reports duplicates.
 | `note` | optional reason |
 
 When readings are ambiguous the choice in context is mechanical: the case a
-preceding preposition governs; an article and the next word that agree; an
+preceding preposition governs; an article and the next word that agree (an
+attributive article and its adjective agree with the noun before them when
+no noun of theirs follows: τῷ ἔτει τῷ τετάρτῳ; also past δέ: τῷ δὲ
+τρισκαιδεκάτῳ ἔτει); an
 adjective agreeing with its noun; a subjunctive after ἵνα, ἐάν, μή; ὅ τε
 the article; a neuter nominative/accusative pair is read as accusative unless
 the subject rules need a subject. Anything else is a word override.
@@ -108,7 +137,10 @@ only where the verse does not read without it.
 
 `(phrase (lemmas "ἀνά" "μέσος") (senses meson between) (english "between") [(tag "PREP")] (why ...))`:
 consecutive lemmas rendered as one segment (ἀνὰ μέσον, ἐν μέσῳ, ἵνα τί,
-Κύριος ὁ θεός [σου]).
+Κύριος ὁ θεός [σου]). A phrase never runs across punctuation (λέγει Κύριος,
+ὁ θεὸς ὁ παντοκράτωρ), and after a rendered Greek article of its case (past
+δέ, γάρ) it drops its own leading "the"/"[the]" (ὁ δὲ κύριος ὁ θεὸς ὁ
+παντοκράτωρ "But the Lord God the Almighty", not "the the Lord").
 
 ### Generator fields in the concordance (all optional; `make gsb/lint` ignores them)
 
@@ -663,7 +695,7 @@ check on the generated chapters (each Greek word aligned once, glosses
 present, brackets, "the" needs ὁ, demonstratives and names kept).
 
 Also errors: a form row repeating a reading (form, lemma, tag and sense)
-already listed, in the same file or another; a word doubled inside one segment ("came back back"); a lemma
+already listed in the same file (in a later book's file it is dropped); a word doubled inside one segment ("came back back"); a lemma
 listed twice in the concordance (the message names both files; `make
 gsb/lint` gives the same one); two overrides of one word or two pins of one
 verse (they would silently replace each other: merge them).

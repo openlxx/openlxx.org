@@ -477,8 +477,6 @@
 (word "2kgdms.18.10#7" (tag "N-DSM") (why "ἀνήγγειλεν Ἰωάβ: Joab is the one told; read as the subject, \"Joab declared\" was the wrong actor."))
 (word "2kgdms.18.12#10" (sense weigh) (why "ἵστημι ... χιλίους σίκλους ἀργυρίου: of money, to weigh."))
 (word "2kgdms.18.14#29" (english "he") (why "ἔτι αὐτοῦ ζῶντος: a genitive absolute with the pronoun before the participle, \"he further living\" (rule fault: the rule takes only pronoun after participle)."))
-(word "2kgdms.18.15#4" (tag "N-NPN") (why "ἐκύκλωσαν δέκα παιδάρια: the lads are the subject."))
-(word "2kgdms.18.15#5" (tag "V-PAP-NPN") (why "αἴροντα agrees with the subject παιδάρια."))
 (word "2kgdms.18.17#22" (english "him/it") (why "ἐπ’ αὐτόν: Absalom; the nearest thing (the ditch) gave \"it\"."))
 (word "2kgdms.18.18#6" (sense set-up) (why "ἔστησεν ἑαυτῷ τὴν στήλην: transitive, of a thing, \"set up\"."))
 (word "2kgdms.18.18#41" (tag "N-ASF") (why "ἐκάλεσεν τὴν στήλην Χεὶρ Ἀβεσσαλώμ: the name given, accusative, not the subject."))
@@ -668,3 +666,4 @@
 (word "2kgdms.20.21#23" (english "David") (why "τὸν βασιλέα Δαυείδ: apposition, as 16:6."))
 (word "2kgdms.20.22#18" (english "her/its") (why "ἐν τῇ σοφίᾳ αὐτῆς: the woman's wisdom (she speaks); the nearest noun (πόλιν) made it \"its\"; open form."))
 (word "2kgdms.20.23#2" (after "[was]") (why "Καὶ Ἰωὰβ πρὸς πάσῃ τῇ δυνάμει Ἰσραήλ: the verbless list of officers."))
+(verse "2kgdms.18.15" (why "ἐκύκλωσαν δέκα παιδάρια αἴροντα τὰ σκεύη Ἰωάβ: the lads (with their participle and its object) are the subject; after the shared-data changes of the Prophets the rules moved the subject without the participle, \"ten lads encircled the gears of Joab lifting\" (a wrong object). Pinned as generated before, replacing the two tag overrides (integration pass 2026-11-29).") (literal ("And" 1) ("ten" 3) ("lads" (4 lad "παιδάριον")) ("lifting" (5 lift "αἴρω")) ("the gears" 6 7) ("of Joab" (8 name "Ἰωάβ")) ("encircled," 2) ("and" 9) ("struck" (10 strike "πατάσσω")) ("Absalom" (11 unrendered) (12 name "Ἀβεσσαλώμ")) ("and" 13) ("put to death" (14 put-to-death "θανατόω")) ("him." 15)))

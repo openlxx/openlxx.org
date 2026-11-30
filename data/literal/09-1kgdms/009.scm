@@ -208,7 +208,7 @@
     ("our" 27)
     ("containers," (25 absorbed) (26 container "ἀγγεῖον"))
     ("and" 28)
-    ("more many" 29)
+    ("more" (29 more))
     ("is not" 30 31)
     ("with" 32)
     ("us," 33)

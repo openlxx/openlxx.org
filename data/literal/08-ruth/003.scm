@@ -41,7 +41,7 @@
     ("winnows" (15 winnow "λικμάω"))
     ("the threshing floor" 16 17)
     ("of the barley" 18 19)
-    ("to this" 20)
+    ("by this" 20)
     ("night." (21 absorbed) 22)))
 
 (verse 3

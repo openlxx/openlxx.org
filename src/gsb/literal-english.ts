@@ -166,7 +166,8 @@ const IRREGULAR: [string, string, string][] = (
 // so they are listed. NO_DOUBLE: one-syllable exceptions.
 const DOUBLE = (
   "permit commit admit submit occur prefer refer regret beget transfer forget begin compel " +
-  "repel rebel control patrol equip omit upset abet befit abhor"
+  "repel rebel control patrol equip omit upset abet befit abhor " +
+  "excel extol allot forbid"
 ).split(" ");
 const NO_DOUBLE: string[] = [];
 // Longer verbs ending consonant-vowel-consonant with the stress before the
@@ -181,7 +182,14 @@ const STRESS_INITIAL = (
   "silver shelter clamor shatter sweeten embitter launder murder blossom minister border chisel " +
   // fourth fix round (Leviticus-Deuteronomy beads)
   "whiten plaster spatter gladden ransom frighten thicken cohabit profit unfasten widen " +
-  "register weaken threaten master straighten"
+  "register weaken threaten master straighten " +
+  // integration pass after the Prophets (2026-11-29): every `spelling` warning
+  "abandon alter batter beckon blacken bother broaden butcher coffer cower darken deepen " +
+  "deflower differ dismember embroider empower endeavor engender enlighten envelop exhibit " +
+  "fasten fatten fester filter flatter flutter foster garner glisten glower hammer hearten " +
+  "hinder lengthen lessen lighten lower madden overmaster pamper parcel pilfer pummel " +
+  "quicken rafter reason rumor sever shudder siphon slacken slander soften stammer " +
+  "stiffen thunder timber trigger usher vomit whisper wither"
 ).split(" ");
 
 const isVowel = (c: string | undefined): boolean =>
