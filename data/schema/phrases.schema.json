@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Greek Source Bible fixed phrases",
+  "description": "data/literal/phrases.yaml: consecutive lemmas the generator renders as one English segment. Format: data/literal/README.md.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "lemmas": { "type": "array", "minItems": 2, "items": { "type": "string", "minLength": 1 } },
+      "senses": { "type": "array", "minItems": 2, "items": { "$ref": "segments.schema.json#/$defs/name" } },
+      "english": { "$ref": "segments.schema.json#/$defs/text" },
+      "tag": { "type": "string", "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)*$" },
+      "why": { "$ref": "segments.schema.json#/$defs/text" }
+    },
+    "required": ["lemmas", "senses", "english", "why"],
+    "additionalProperties": false
+  }
+}

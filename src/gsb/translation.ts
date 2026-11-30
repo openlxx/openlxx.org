@@ -37,6 +37,7 @@ import {
   stringLess,
   stringTrimBoth,
 } from "./guile.js";
+import { readYamlForms } from "./data-yaml.js";
 import { type Datum, display, equal, readAll, Sym, write } from "./sexp.js";
 
 // ---- Scheme data -------------------------------------------------------------
@@ -168,11 +169,13 @@ export function readGreekTable(path: string): TableVerse[] {
 // ---- Reading Scheme data files -----------------------------------------------
 
 /**
- * `read-forms`: every top-level form in PATH, in order. Throws when the file
- * is not Scheme data the reader takes (Guile's read-error).
+ * `read-forms`: every top-level form in PATH, in order: a YAML data file's
+ * entries as ./data-yaml.js maps them, or a Scheme file's forms. Throws when
+ * the file is not valid YAML for its schema, or not Scheme data the reader
+ * takes (Guile's read-error).
  */
 export function readForms(path: string): Datum[] {
-  return readAll(readText(path), path);
+  return path.endsWith(".yaml") ? readYamlForms(path) : readAll(readText(path), path);
 }
 
 // ---- Concordance: data/lexicon/glosses/ --------------------------------------

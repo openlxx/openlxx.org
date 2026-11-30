@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Greek Source Bible segments",
+  "description": "Shared definitions: a segment is [\"english\", ref, ...]; a ref is a Greek word number N, [N, sense], [N, sense, \"lemma\"], or {cont: N}. Format: data/translation/README.md.",
+  "$defs": {
+    "name": {
+      "description": "A name, such as a concordance sense: a letter, then letters, digits and hyphens.",
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9-]*$"
+    },
+    "text": { "type": "string", "minLength": 1, "pattern": "\\S" },
+    "wordNumber": { "description": "A Greek word's number in its verse (data/greek/).", "type": "integer", "minimum": 1 },
+    "verseNumber": {
+      "description": "A verse number, or a string for a lettered or joined verse (\"35a\", \"21-22\").",
+      "oneOf": [
+        { "type": "integer", "minimum": 0 },
+        { "type": "string", "pattern": "^[0-9]+[a-z]?([-,][0-9]+[a-z]?)?$" }
+      ]
+    },
+    "status": { "enum": ["draft", "reviewed"] },
+    "ref": {
+      "oneOf": [
+        { "$ref": "#/$defs/wordNumber" },
+        {
+          "description": "[N, sense] or [N, sense, \"lemma\"]",
+          "type": "array",
+          "prefixItems": [
+            { "$ref": "#/$defs/wordNumber" },
+            { "$ref": "#/$defs/name" },
+            { "type": "string", "minLength": 1 }
+          ],
+          "minItems": 2,
+          "maxItems": 3,
+          "items": false
+        },
+        {
+          "description": "{cont: N}: this segment continues Greek word N, aligned in an earlier segment",
+          "type": "object",
+          "properties": { "cont": { "$ref": "#/$defs/wordNumber" } },
+          "required": ["cont"],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "segment": {
+      "description": "[\"english\", ref, ...]: the English and the Greek words it renders (none for a [supplied] word).",
+      "type": "array",
+      "prefixItems": [{ "type": "string" }],
+      "items": { "$ref": "#/$defs/ref" },
+      "minItems": 1
+    },
+    "segments": { "type": "array", "items": { "$ref": "#/$defs/segment" } },
+    "literal": {
+      "description": "The literal layer: segments, or {clause: [segment, ...]} groups.",
+      "type": "array",
+      "items": {
+        "oneOf": [
+          { "$ref": "#/$defs/segment" },
+          {
+            "type": "object",
+            "properties": { "clause": { "$ref": "#/$defs/segments" } },
+            "required": ["clause"],
+            "additionalProperties": false
+          }
+        ]
+      }
+    }
+  }
+}

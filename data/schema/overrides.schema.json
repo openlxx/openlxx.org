@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Greek Source Bible literal overrides and pinned verses",
+  "description": "data/literal/overrides/NN-<id>.yaml: per-word overrides ({word: \"gen.1.2#9\", ...}) and pinned verses ({verse: \"gen.1.31\", why, literal}). Format: data/literal/README.md.",
+  "type": "array",
+  "items": { "oneOf": [{ "$ref": "#/$defs/word" }, { "$ref": "#/$defs/verse" }] },
+  "$defs": {
+    "word": {
+      "type": "object",
+      "properties": {
+        "word": {
+          "description": "book.chapter.verse#word",
+          "type": "string",
+          "pattern": "^[1-4]?[a-z]+(-[a-z]+)?\\.([1-9][0-9]*|[A-Z])\\.[0-9]+[a-z]?([-,][0-9]+[a-z]?)?#[1-9][0-9]*$"
+        },
+        "lemma": { "type": "string", "minLength": 1 },
+        "tag": { "description": "A Robinson tag, as in the NT tables", "type": "string", "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)*$" },
+        "sense": { "$ref": "segments.schema.json#/$defs/name" },
+        "english": { "type": "string" },
+        "before": { "type": "string" },
+        "after": { "type": "string" },
+        "subject": { "type": "string" },
+        "why": { "$ref": "segments.schema.json#/$defs/text" }
+      },
+      "required": ["word", "why"],
+      "additionalProperties": false
+    },
+    "verse": {
+      "type": "object",
+      "properties": {
+        "verse": {
+          "description": "book.chapter.verse",
+          "type": "string",
+          "pattern": "^[1-4]?[a-z]+(-[a-z]+)?\\.([1-9][0-9]*|[A-Z])\\.[0-9]+[a-z]?([-,][0-9]+[a-z]?)?$"
+        },
+        "why": { "$ref": "segments.schema.json#/$defs/text" },
+        "literal": { "$ref": "segments.schema.json#/$defs/literal" }
+      },
+      "required": ["verse", "why", "literal"],
+      "additionalProperties": false
+    }
+  }
+}

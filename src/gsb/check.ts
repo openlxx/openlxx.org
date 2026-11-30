@@ -93,7 +93,9 @@ function usage(): string {
 function safeReadForms(path: string): Datum[] | string {
   try {
     return readForms(path);
-  } catch {
+  } catch (e) {
+    // a YAML file's error names each problem with the file and the place
+    if (path.endsWith(".yaml")) return (e as Error).message;
     // (Guile names the error's key, which for a file `read` rejects is read-error)
     return `${path}: cannot be read as Scheme data (read-error); check for an unbalanced parenthesis or an unescaped " inside a string`;
   }
