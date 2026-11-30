@@ -11,7 +11,7 @@ import { readReading } from "./reading.js";
 import { readStudy } from "./study.js";
 import { readListen } from "./listen.js";
 import { publishData } from "./data.js";
-import { assembleConcordance, concordancePages, lemmaLinks } from "./concordance.js";
+import { concordance, concordancePages, lemmaLinks } from "./concordance.js";
 import {
   chapterHref,
   CONCORDANCE,
@@ -74,44 +74,13 @@ async function main() {
   }
   const stats = readStats();
   const { books, chapters } = await readReading(db);
-  const study = await readStudy(db, chapters);
   const studyBooks = books.map((b): Book => ({
     ...b,
     href: toStudy(b.href),
     chapters: b.chapters.map((c) => ({ ...c, href: toStudy(c.href) })),
   }));
-  const entries = assembleConcordance(study);
   const listen = await readListen(db, join(data, "audio", "word"));
   const download = await publishData(db, join(data, "schema.sql"), out);
-  const pages: [string, Page][] = [
-    ["index.html", { kind: "home", stats }],
-    [join(READ, "index.html"), { kind: "books", books }],
-    ...books
-      .filter((b) => b.chapters.length)
-      .map((book): [string, Page] => [join(book.href, "index.html"), { kind: "book", book }]),
-    ...chapters.map((chapter): [string, Page] => [
-      join(chapterHref(chapter.book.slug, chapter.label), "index.html"),
-      { kind: "chapter", chapter },
-    ]),
-    ...study.map((chapter): [string, Page] => [
-      join(studyHref(chapter.book.slug, chapter.label), "index.html"),
-      { kind: "study", chapter },
-    ]),
-    [join(STUDY, "index.html"), { kind: "books", books: studyBooks, study: true }],
-    ...studyBooks
-      .filter((b) => b.chapters.length)
-      .map((book): [string, Page] => [
-        join(book.href, "index.html"),
-        { kind: "book", book, study: true },
-      ]),
-    [join(CONCORDANCE, "index.html"), { kind: "concordance", lemmas: lemmaLinks(entries) }],
-    [join(LISTEN, "index.html"), { kind: "listen", listen }],
-    [join(DATA, "index.html"), { kind: "data", data: download }],
-    ...[...concordancePages(entries)].map(([href, lemmas]): [string, Page] => [
-      join(decodeURIComponent(href), "index.html"),
-      { kind: "lemma", entries: lemmas },
-    ]),
-  ];
   const ssr = join(root, "build", "web-ssr");
   const { pageHtml } = (await import(pathToFileURL(join(ssr, "entry-server.js")).href)) as {
     pageHtml: (template: string, page: Page, embed: Page | { fetch: string } | null) => string;
@@ -120,7 +89,8 @@ async function main() {
   // Kept for the server, which renders the search page (src/lib/site.ts):
   // the homepage is written over build/web/index.html below.
   writeFileSync(join(ssr, "index.html"), template);
-  for (const [path, page] of pages) {
+  let written = 0;
+  const write = (path: string, page: Page) => {
     const file = join(out, path);
     mkdirSync(dirname(file), { recursive: true });
     // A study page's data is written beside it and fetched, not embedded a
@@ -141,8 +111,42 @@ async function main() {
       embed = { fetch: href };
     }
     writeFileSync(file, pageHtml(template, page, embed));
+    written++;
+  };
+  write("index.html", { kind: "home", stats });
+  write(join(READ, "index.html"), { kind: "books", books });
+  for (const book of books.filter((b) => b.chapters.length))
+    write(join(book.href, "index.html"), { kind: "book", book });
+  for (const chapter of chapters)
+    write(join(chapterHref(chapter.book.slug, chapter.label), "index.html"), {
+      kind: "chapter",
+      chapter,
+    });
+  // The study edition is read, written and added to the concordance one book
+  // at a time, so the whole text's words are never in memory at once: on a
+  // small server that is the difference between a build and the OOM killer.
+  const byLemma = concordance();
+  for (const book of books) {
+    const own = chapters.filter((c) => c.book.slug === book.slug);
+    if (!own.length) continue;
+    for (const chapter of await readStudy(db, own)) {
+      write(join(studyHref(chapter.book.slug, chapter.label), "index.html"), {
+        kind: "study",
+        chapter,
+      });
+      byLemma.add(chapter);
+    }
   }
-  console.log(`prerendered ${pages.length} pages into build/web/`, stats);
+  write(join(STUDY, "index.html"), { kind: "books", books: studyBooks, study: true });
+  for (const book of studyBooks.filter((b) => b.chapters.length))
+    write(join(book.href, "index.html"), { kind: "book", book, study: true });
+  const entries = byLemma.entries();
+  write(join(CONCORDANCE, "index.html"), { kind: "concordance", lemmas: lemmaLinks(entries) });
+  write(join(LISTEN, "index.html"), { kind: "listen", listen });
+  write(join(DATA, "index.html"), { kind: "data", data: download });
+  for (const [href, lemmas] of concordancePages(entries))
+    write(join(decodeURIComponent(href), "index.html"), { kind: "lemma", entries: lemmas });
+  console.log(`prerendered ${written} pages into build/web/`, stats);
 }
 
 await main();
