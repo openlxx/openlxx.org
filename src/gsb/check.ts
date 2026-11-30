@@ -19,25 +19,26 @@
 import { existsSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { type Datum, display, equal, Sym, write } from "./datum.js";
+import { type AvoidEntry, type GlossEntry, isVerse, type TranslationEntry } from "./data-yaml.js";
+import { writeString } from "./guile.js";
 import {
-  type Avoid,
   bookField,
   bookFileStem,
   type BookRow,
   chapterFileNumber,
   chapterFiles,
-  checkAvoid,
   checkChapter,
   checkGlossFiles,
   type Glosses,
   glossFiles,
   greekTablePath,
-  parseAvoid,
   parseGlosses,
+  readAvoid,
   readBooks,
-  readForms,
+  readGlossFile,
   readGreekTable,
+  readLiteralChapter,
+  readTranslation,
   sortStrings,
   translationDir,
   verseUses,
@@ -89,25 +90,29 @@ function usage(): string {
   ].join("\n");
 }
 
-/** `safe-read-forms`: the forms of PATH, or a string describing why it could not be read. */
-function safeReadForms(path: string): Datum[] | string {
+/** The entries READ gives, or a string describing why the file could not be read. */
+function safeRead<T>(read: () => T): T | string {
   try {
-    return readForms(path);
+    return read();
   } catch (e) {
     // the error names each problem with the file and the place
     return (e as Error).message;
   }
 }
 
-/** A chapter file as book-chapters gives it: [path, chapter or false, forms or error]. */
-type ChapterFile = [path: string, chapter: number | false, forms: Datum[] | string];
+/** A chapter file as book-chapters gives it: [path, chapter or false, entries or error]. */
+type ChapterFile = [
+  path: string,
+  chapter: number | false,
+  entries: readonly TranslationEntry[] | string,
+];
 
 /** `book-chapters`: BOOK's chapter files, book.yaml included with chapter false. */
 function bookChapters(book: BookRow): ChapterFile[] {
   const dir = translationDir(book);
   return chapterFiles(book).map((name) => {
     const path = dir + "/" + name;
-    return [path, chapterFileNumber(name), safeReadForms(path)];
+    return [path, chapterFileNumber(name), safeRead(() => readTranslation(path))];
   });
 }
 
@@ -115,7 +120,7 @@ function bookChapters(book: BookRow): ChapterFile[] {
 function checkBook(
   book: BookRow,
   glosses: Glosses,
-  avoid: Avoid[],
+  avoid: readonly AvoidEntry[],
   warn: (w: string) => void
 ): string[] {
   const dir = translationDir(book);
@@ -132,13 +137,7 @@ function checkBook(
     if (typeof forms === "string") return [forms];
     if (path.endsWith("/book.yaml")) {
       return forms.flatMap((x) =>
-        Array.isArray(x) &&
-        x.length === 2 &&
-        x[0] instanceof Sym &&
-        x[0].name === "note" &&
-        typeof x[1] === "string"
-          ? []
-          : [`${path}: book files hold only (note "...") forms, got ${write(x)}`]
+        isVerse(x) ? [`${path}: book files hold only notes, got verse ${x.verse}`] : []
       );
     }
     if (chapter === false) {
@@ -153,19 +152,21 @@ function checkBook(
   });
 }
 
-/** `read-checked`: [forms, errors] for an optional data file PATH checked by CHECK. */
-function readChecked(path: string, check: (forms: Datum[]) => string[]): [Datum[], string[]] {
-  const forms = existsSync(path) ? safeReadForms(path) : [];
-  if (typeof forms === "string") return [[], [forms]];
-  return [forms, check(forms).map((m) => path + ": " + m)];
+/** [entries, errors] for the optional avoid list. */
+function readAvoidList(): [readonly AvoidEntry[], string[]] {
+  const entries = existsSync(AVOID) ? safeRead(() => readAvoid(AVOID)) : [];
+  return typeof entries === "string" ? [[], [entries]] : [entries, []];
 }
 
-/** `read-concordance`: [forms, errors] for the concordance files. */
-function readConcordance(): [Datum[], string[]] {
+/** `read-concordance`: [entries, errors] for the concordance files. */
+function readConcordance(): [GlossEntry[], string[]] {
   const files = glossFiles();
-  const read = files.map((p): [string, Datum[] | string] => [p, safeReadForms(p)]);
+  const read = files.map((p): [string, readonly GlossEntry[] | string] => [
+    p,
+    safeRead(() => readGlossFile(p)),
+  ]);
   const bad = read.filter(([, f]) => typeof f === "string").map(([, f]) => f as string);
-  const good = read.filter((r): r is [string, Datum[]] => typeof r[1] !== "string");
+  const good = read.filter((r): r is [string, readonly GlossEntry[]] => typeof r[1] !== "string");
   return [
     good.flatMap(([, f]) => f),
     [
@@ -191,7 +192,7 @@ function usesChapters(book: BookRow): ChapterFile[] {
           const c = chapterFileNumber(name);
           if (c === false) return [];
           const path = dir + "/" + name;
-          return [[path, c, safeReadForms(path)]];
+          return [[path, c, safeRead(() => readLiteralChapter(path))]];
         }
       )
     : [];
@@ -212,7 +213,7 @@ function uses(
   let found = 0;
   out.push(
     senses
-      ? `${lemma}: senses ${senses.map((s) => s.name.name).join(", ")} (default: ${senses[0].name.name})\n`
+      ? `${lemma}: senses ${senses.map((s) => s.sense).join(", ")} (default: ${senses[0].sense})\n`
       : `${lemma}: not in ${GLOSSES}\n`
   );
   for (const book of books) {
@@ -221,16 +222,11 @@ function uses(
     const verses = readGreekTable(tablePath);
     for (const [, chapter, forms] of usesChapters(book)) {
       if (typeof forms === "string" || forms.length === 0 || chapter === false) continue;
-      const verseForms = forms.filter(
-        (f): f is Datum[] => Array.isArray(f) && f.length > 0 && isVerse(f)
-      );
-      for (const f of forms) {
-        if (!(Array.isArray(f) && f.length > 1 && isVerse(f))) continue;
-        const num = f[1];
-        // (the first verse form with this number stands for all of them)
-        const first = verseForms.find((g) => g.length > 1 && equal(g[1], num))!;
-        const form: Datum[] = [new Sym("verse"), num, ...first.slice(2)];
-        const ref = `${bookField(book, "id")}.${chapter}.${display(num)}`;
+      const vs = forms.filter(isVerse);
+      for (const f of vs) {
+        // (the first verse with this number stands for all of them)
+        const form = vs.find((g) => g.verse === f.verse)!;
+        const ref = `${bookField(book, "id")}.${chapter}.${f.verse}`;
         const words = verses.find(([r]) => r === ref)?.[1];
         if (!words) continue;
         for (const u of verseUses(form, words, glosses)) {
@@ -239,7 +235,7 @@ function uses(
           const w = words.find((w) => w.n === u.n);
           if (!w) throw new Error(`no word ${u.n} in ${ref}`);
           out.push(
-            `${ref}#${u.n}\t${w.text}\t${display(u.sense)}${u.isDefault ? " (default)" : ""}\t${write(u.english)}\n`
+            `${ref}#${u.n}\t${w.text}\t${u.sense === false ? "#f" : u.sense}${u.isDefault ? " (default)" : ""}\t${writeString(u.english)}\n`
           );
         }
       }
@@ -252,8 +248,6 @@ function uses(
     throw new Exit(1);
   }
 }
-
-const isVerse = (f: Datum[]): boolean => f[0] instanceof Sym && f[0].name === "verse";
 
 /**
  * The checker's main: run it with ARGS (the command line after the program
@@ -286,10 +280,9 @@ function main(args: string[], out: string[], err: string[]): void {
     throw new Exit(1);
   }
   const books = readBooks();
-  const [glossForms, glossErrors] = readConcordance();
-  const [avoidForms, avoidErrors] = readChecked(AVOID, checkAvoid);
-  const glosses = parseGlosses(glossErrors.length === 0 ? glossForms : []);
-  const avoid = avoidErrors.length === 0 ? parseAvoid(avoidForms) : [];
+  const [glossEntries, glossErrors] = readConcordance();
+  const [avoid, avoidErrors] = readAvoidList();
+  const glosses = parseGlosses(glossErrors.length === 0 ? glossEntries : []);
 
   if (args.length === 2 && args[0] === "--uses") {
     uses(books, glosses, args[1], out, err);
