@@ -2,7 +2,7 @@
 // for each kind, the schemas, and (while s-expression files remain) the
 // one-off converter over every one of them.
 
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -145,7 +145,7 @@ describe("the data files", () => {
 // each converts with its forms and comments intact (convert throws if not).
 const scm = execFileSync("git", ["ls-files", "data/*.scm", "data/**/*.scm"], { encoding: "utf8" })
   .split("\n")
-  .filter((f) => f !== "");
+  .filter((f) => f !== "" && existsSync(f));
 
 describe("the converter", () => {
   it("keeps comments where they were", () => {

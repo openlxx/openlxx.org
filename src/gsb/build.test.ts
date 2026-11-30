@@ -153,7 +153,7 @@ describe("gsb-build on data/sources/ (parity with the committed tables)", () => 
     // The lexicon directory holds more than the build's output: only its
     // .tsv files are the build's to remove.
     mkdirSync(join(root, "data/lexicon"));
-    cpSync("data/lexicon/readable-avoid.scm", join(root, "data/lexicon/readable-avoid.scm"));
+    cpSync("data/lexicon/readable-avoid.yaml", join(root, "data/lexicon/readable-avoid.yaml"));
     first = inRoot([]);
   }, 120_000);
   afterAll(() => rmSync(root, { recursive: true, force: true }));

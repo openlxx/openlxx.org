@@ -113,7 +113,7 @@ function usage(): string {
     "                               sense), to audit: the sense applies in every book",
     "",
     "Data: data/literal/forms/NN-<id>.tsv (form analyses), data/literal/overrides/NN-<id>.scm,",
-    "data/literal/phrases.scm, data/lexicon/glosses/*.scm. Formats: data/literal/README.md.",
+    "data/literal/phrases.scm, data/lexicon/glosses/*.yaml. Formats: data/literal/README.md.",
     "",
   ].join("\n");
 }
