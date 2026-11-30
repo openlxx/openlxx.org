@@ -1,0 +1,229 @@
+// The Swete commands on the real data: `merge` run on a temporary copy of
+// data/sources/swete/ must reproduce every committed generated file (the
+// NN-<id>.tsv verse tables, decisions.tsv, provenance.tsv) byte for byte, as
+// ursinia's ./scripts/gsb-swete.sh merge does from the same page files; the
+// whole merge takes about 2 seconds. `status` and the verse preview on the
+// real pages, the commands' error answers, and the fetcher's offline parts.
+// None of this needs Guile, ffmpeg, Tesseract or the network.
+
+import {
+  cpSync,
+  mkdirSync,
+  mkdtempSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { swete } from "./swete-cli.js";
+import { cutLeaf, fetchCache, fetchUsage, sweteFetch } from "./swete-fetch.js";
+import { sweteVerses } from "./swete-verses.js";
+
+const SWETE = "data/sources/swete";
+// A merge takes about 2 seconds alone, more beside the other test files.
+const MERGE_TIMEOUT = 60_000;
+const generated = (f: string) =>
+  /^[0-9]{2}-.*\.tsv$/.test(f) || f === "decisions.tsv" || f === "provenance.tsv";
+
+let root: string;
+let repo: string;
+let cache: string;
+let savedCache: string | undefined;
+
+/** Run the command in the temporary copy. */
+function inCopy<T>(f: () => T): T {
+  process.chdir(root);
+  try {
+    return f();
+  } finally {
+    process.chdir(repo);
+  }
+}
+
+beforeAll(() => {
+  repo = process.cwd();
+  root = mkdtempSync(join(tmpdir(), "gsb-swete-"));
+  cache = join(root, "cache");
+  mkdirSync(join(root, "data/sources"), { recursive: true });
+  cpSync(SWETE, join(root, SWETE), { recursive: true });
+  cpSync("data/books.tsv", join(root, "data/books.tsv"));
+  savedCache = process.env.GSB_SWETE_CACHE;
+  process.env.GSB_SWETE_CACHE = cache;
+});
+
+afterAll(() => {
+  rmSync(root, { recursive: true, force: true });
+  if (savedCache === undefined) delete process.env.GSB_SWETE_CACHE;
+  else process.env.GSB_SWETE_CACHE = savedCache;
+});
+
+describe("gsb-swete merge on data/", () => {
+  it(
+    "reproduces the committed tables, decisions.tsv and provenance.tsv",
+    { timeout: MERGE_TIMEOUT },
+    () => {
+      const outputs = readdirSync(SWETE).filter(generated).sort();
+      expect(outputs.length).toBe(41);
+      for (const f of outputs) rmSync(join(root, SWETE, f));
+      const r = inCopy(() => swete(["merge"]));
+      expect([r.code, r.stderr]).toEqual([0, ""]);
+      expect(r.stdout.split("\n").filter((l) => l.startsWith("wrote ")).length).toBe(41);
+      for (const f of outputs) {
+        expect(readFileSync(join(root, SWETE, f)).equals(readFileSync(join(SWETE, f))), f).toBe(
+          true
+        );
+      }
+      // Nothing changes on a second run.
+      expect(inCopy(() => swete(["merge"]))).toEqual({ stdout: "", stderr: "", code: 0 });
+    }
+  );
+
+  it(
+    "stops a table at a page not done, and names a broken page",
+    { timeout: MERGE_TIMEOUT },
+    () => {
+      const edit = (leaf: string, change: (t: string) => string, check: () => void) => {
+        const page = join(root, SWETE, `pages/obad/v3-${leaf}.txt`);
+        const text = readFileSync(page, "utf8");
+        writeFileSync(page, change(text));
+        try {
+          check();
+        } finally {
+          writeFileSync(page, text);
+        }
+      };
+      edit(
+        "0070",
+        (t) => t.replace(/^# done .*\n/m, ""),
+        () => {
+          const r = inCopy(() => swete(["merge"]));
+          expect(r.code).toBe(0);
+          expect(r.stdout).toContain(
+            "obad: table stops before leaf 70 (missing or not done); 2 later page files left out\n"
+          );
+        }
+      );
+      edit(
+        "0069",
+        (t) => t.replace("{C1}", ""),
+        () => {
+          expect(inCopy(() => swete(["merge"]))).toEqual({
+            stdout: "",
+            stderr:
+              "gsb-swete: obad: leaf 69 line 1: verse {1} before any {C<n>} chapter marker\n  fix the page, then rerun merge\n",
+            code: 1,
+          });
+        }
+      );
+      inCopy(() => swete(["merge"]));
+      expect(
+        readFileSync(join(root, SWETE, "39-obad.tsv")).equals(
+          readFileSync(join(SWETE, "39-obad.tsv"))
+        )
+      ).toBe(true);
+    }
+  );
+});
+
+describe("gsb-swete status on data/", () => {
+  it("shows Genesis done leaf by leaf", () => {
+    const r = swete(["status", "gen"]);
+    const lines = r.stdout.split("\n");
+    expect([r.code, r.stderr]).toEqual([0, ""]);
+    expect(lines[0]).toBe("gen: leaves 33-135 (theoldtestamenti00unknuoft)");
+    expect(lines[1]).toBe("v1-0033  p.1    done   ");
+    expect(lines.at(-2)).toBe("103 done, 0 wip, 0 FAIL, 0 missing");
+  });
+
+  it("walks Daniel's alternate leaves and a range", () => {
+    expect(swete(["status", "dan"]).stdout.split("\n")[0]).toBe(
+      "dan: leaves 522-598 every 2 (oldtestgreek00unknuoft)"
+    );
+    expect(swete(["status", "gen", "134", "137"]).stdout).toBe(
+      "gen: leaves 134-137 (theoldtestamenti00unknuoft)\n" +
+        "v1-0134  p.102  done   \n" +
+        "v1-0135  p.103  done   \n" +
+        "v1-0136  p.?    missing\n" +
+        "v1-0137  p.?    missing\n" +
+        "2 done, 0 wip, 0 FAIL, 2 missing\n"
+    );
+  });
+
+  it("answers bad arguments as gsb-swete.sh does", () => {
+    expect(swete(["status", "sir"])).toMatchObject({ code: 1, stdout: "" });
+    expect(swete(["status", "sir"]).stderr).toMatch(
+      /^gsb-swete: unknown book 'sir'\. Known: gen, exod, /
+    );
+    expect(swete(["status", "gen", "x1", "2"]).stderr).toBe(
+      "gsb-swete: leaf 'x1' is not a number (see --help)\n"
+    );
+    expect(swete(["status", "gen", "1"]).stderr).toBe(
+      "gsb-swete: status takes BOOK, or BOOK FIRST LAST\n"
+    );
+    expect(swete([]).code).toBe(2);
+    expect(swete(["help"]).stdout.split("\n")[0]).toBe(
+      "Usage: npm run gsb:swete -- COMMAND ARGS..."
+    );
+    const unknown = swete(["frob"]);
+    expect([unknown.code, unknown.stderr.split("\n")[0]]).toEqual([
+      2,
+      "gsb-swete: unknown command or wrong arguments: frob",
+    ]);
+    expect(swete(["collate", "gen", "39"]).stderr).toBe(
+      `gsb-swete: OCR files for leaf 39 are missing: run npm run gsb:swete:fetch -- 1 39 first\n`
+    );
+  });
+});
+
+describe("gsb-swete-verses on data/", () => {
+  it("previews a book's table from its pages", () => {
+    const r = sweteVerses([`${SWETE}/pages/obad`]);
+    expect([r.code, r.stderr]).toEqual([0, ""]);
+    expect(r.stdout).toBe(readFileSync(`${SWETE}/39-obad.tsv`, "utf8"));
+  });
+  it("names a missing directory", () => {
+    expect(sweteVerses(["nowhere"])).toEqual({
+      stdout: "",
+      stderr:
+        "gsb-swete-verses: no page directory nowhere\n  transcribe pages there first (see .claude/skills/gsb-transcribe/SKILL.md)\n",
+      code: 1,
+    });
+  });
+});
+
+describe("gsb-swete-fetch, offline", () => {
+  it("cuts one leaf out of a volume's hOCR as the awk did", () => {
+    const vol =
+      '<html>\n<div class="ocr_page" title=\'image "x_0001.jp2"\'>\none\n</div>\n' +
+      '<div class="ocr_page" title=\'image "x_0002.jp2"\'>\ntwo\n</div>\n</html>';
+    expect(cutLeaf(vol, 2)).toBe(
+      '<div class="ocr_page" title=\'image "x_0002.jp2"\'>\ntwo\n</div>\n</html>\n'
+    );
+    expect(cutLeaf(vol, 3)).toBe("");
+  });
+  it("finds its cache as the sh script did (an empty variable is unset)", () => {
+    expect(fetchCache({ GSB_SWETE_CACHE: "/c" })).toBe("/c");
+    expect(fetchCache({ GSB_SWETE_CACHE: "", XDG_CACHE_HOME: "/x", HOME: "/h" })).toBe(
+      "/x/gsb-swete"
+    );
+    expect(fetchCache({ HOME: "/h" })).toBe("/h/.cache/gsb-swete");
+  });
+  it("answers its usage and bad arguments", async () => {
+    expect(await sweteFetch([])).toEqual({ stdout: "", stderr: fetchUsage(cache), code: 2 });
+    expect((await sweteFetch(["-h"])).code).toBe(0);
+    expect(await sweteFetch(["4", "1"])).toEqual({
+      stdout: "",
+      stderr: "gsb-swete-fetch: unknown volume '4': use 1, 2 or 3 (see --help)\n",
+      code: 1,
+    });
+    expect((await sweteFetch(["1"])).stderr).toBe(
+      "gsb-swete-fetch: no leaves given: e.g. npm run gsb:swete:fetch -- 1 39 40 (see --help)\n"
+    );
+    expect((await sweteFetch(["1", "3x"])).stderr).toBe(
+      "gsb-swete-fetch: leaf '3x' is not a number (see --help)\n"
+    );
+  });
+});

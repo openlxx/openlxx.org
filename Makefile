@@ -131,6 +131,29 @@ gsb/uses: ## List every literal-layer use of a lemma with its sense and English 
 	fi
 	$(JS_EXEC) run --silent gsb:uses -- "$(LEMMA)"
 
+.PHONY: gsb/swete/doctor
+gsb/swete/doctor: ## Check the Swete transcription prerequisites (ffmpeg, Tesseract, grc model, cache)
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:swete:fetch -- doctor
+
+.PHONY: gsb/swete/status
+gsb/swete/status: ## Show done/missing/failing Swete leaves (BOOK=gen)
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:swete -- status $(or $(BOOK),gen)
+
+# Concurrent agents take the lock first: /bin/mkdir ~/.cache/gsb-swete/merge.lock
+# (never plain mkdir, which may be aliased to mkdir -p); remove it after.
+.PHONY: gsb/swete/merge
+gsb/swete/merge: ## Rebuild the Swete verse tables, decisions.tsv, provenance.tsv from per-leaf files
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:swete -- merge
+
 ##@ Dependencies
 
 .PHONY: deps

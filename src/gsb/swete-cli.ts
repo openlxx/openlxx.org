@@ -1,0 +1,1140 @@
+// The Swete transcription command (`npm run gsb:swete -- COMMAND ...`):
+// the working tool for transcribing Swete's Septuagint from page scans, one
+// leaf at a time, by many agents at once. Every per-leaf command reads and
+// writes only that leaf's own files (data/sources/swete/pages/<book>/
+// vN-LLLL.txt and .decisions.tsv) and its own work directory in the cache;
+// `merge` alone writes the shared tables (NN-<id>.tsv, decisions.tsv,
+// provenance.tsv). The method is in data/sources/swete/README.md.
+//
+// Ported from scripts/gsb-swete.scm and scripts/gsb-swete.sh in
+// jamesaorson/ursinia; every file written, message and exit code must stay
+// identical, with the data's directory gsb/ read as data/ and the commands
+// named as they are run here (npm run gsb:swete --, npm run gsb:swete:fetch --)
+// where the Guile names ./scripts/gsb-swete.sh and ./scripts/gsb-swete-fetch.sh.
+// The rules live in ./swete.js. Like gsb-swete.sh it first moves to the repo
+// root; `swete` itself works under the current directory, so a test can run
+// it on a copy of the data. Images are made with ffmpeg, as in Guile.
+//
+// Concurrent agents serialize merges themselves, as in ursinia: they take
+// the lock `/bin/mkdir ~/.cache/gsb-swete/merge.lock` (atomic; it fails
+// while another agent holds it) before `merge` and remove it after. The
+// command does not take the lock itself, so that an agent holding it can
+// run merge.
+
+import { spawnSync } from "node:child_process";
+import { existsSync, mkdirSync, readdirSync, renameSync, unlinkSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { readText } from "./core.js";
+import { stringLess, stringToNumber } from "./guile.js";
+import {
+  type Box,
+  bookProblems,
+  bookVerses,
+  collate,
+  type CollateRow,
+  englishNumbering,
+  hocrLines,
+  indentHints,
+  isTodo,
+  type LeafPage,
+  lineItems,
+  mainTextLines,
+  type OcrLine,
+  ocrLineOf,
+  ocrTokens,
+  type Page,
+  pageHeader,
+  pageTokens,
+  parsePage,
+  type Range,
+  reconcile,
+  rowsRevision,
+  staleRows,
+  suggestBox,
+} from "./swete.js";
+
+const PROGRAM = "gsb-swete";
+const METHOD = "swete-2";
+const ROOT = "data/sources/swete";
+/** How the commands are run here, where ursinia says ./scripts/gsb-swete.sh and ./scripts/gsb-swete-fetch.sh. */
+const SWETE = "npm run gsb:swete --";
+const FETCH = "npm run gsb:swete:fetch --";
+
+/** What a run printed and its exit code. */
+export interface SweteResult {
+  stdout: string;
+  stderr: string;
+  code: number;
+}
+
+class Exit extends Error {
+  constructor(readonly code: number) {
+    super(`exit ${code}`);
+  }
+}
+
+let out: string[] = [];
+let err: string[] = [];
+
+function usage(): string {
+  return `Usage: ${SWETE} COMMAND ARGS...
+
+Per leaf (BOOK is an id from ${ROOT}/leaves.tsv, e.g. gen; LEAF the
+scan leaf, e.g. 39). Fetch first: ${FETCH} VOLUME LEAF...
+  box BOOK LEAF [Y0 Y1 X0 X1]   create the page file / set or show the main-text box;
+                                writes a preview image with the box drawn
+  strips BOOK LEAF              cut the box into 5-line reading strips (PNG)
+  collate BOOK LEAF             compare the page file with both OCR readings; log
+                                disagreements and mandatory checks in the leaf's
+                                decisions file; make zoom sheets for open rows
+  decide BOOK LEAF ROWS@REV BASIS [CHOSEN]
+                                settle decision rows (ROWS like 3 or 3,5,9; REV the
+                                rows revision the last collate printed); without
+                                CHOSEN the row records what the page file says now
+  flag BOOK LEAF LINE WORD BASIS
+                                log a reading no OCR row covers (damaged or ambiguous
+                                print): BASIS starts 'ambiguous:' or 'image:'
+  zoom BOOK LEAF LINE [SCALE]   enlarged crop of one printed line (in 3 pieces);
+                                LINE counts the page file's text lines, as flag and
+                                decide do (the OCR's lines before the file has text)
+  zoom BOOK LEAF X0 Y0 X1 Y1 [SCALE]
+                                enlarged crop of any rectangle (page pixels)
+  done BOOK LEAF                check the leaf and stamp it done
+
+Coordinator:
+  status BOOK [FIRST LAST]      done / wip / missing / FAIL per leaf; exit 1 on FAIL
+  merge                         rebuild NN-<id>.tsv, decisions.tsv, provenance.tsv
+                                from the per-leaf files (done leaves only)
+
+Images go to $GSB_SWETE_CACHE (default ~/.cache/gsb-swete)/<scan>/work/<book>-LLLL/.
+Example session:
+  ${FETCH} 1 39
+  ${SWETE} box gen 39
+  ${SWETE} strips gen 39
+  (write ${ROOT}/pages/gen/v1-0039.txt from the strips)
+  ${SWETE} collate gen 39
+  ${SWETE} decide gen 39 4@k3f9 'image (3x): rough breathing' 'Ἁβραάμ'
+  ${SWETE} done gen 39
+`;
+}
+
+function die(msg: string): never {
+  err.push(`${PROGRAM}: ${msg}\n`);
+  throw new Exit(1);
+}
+
+function say(msg: string): void {
+  out.push(msg + "\n");
+}
+
+const pad = (n: number, w: number) => String(n).padStart(w, "0");
+/** `~Na`: S padded with spaces on the right to N characters. */
+const padRight = (s: string, w: number) => s + " ".repeat(Math.max(0, w - Array.from(s).length));
+
+// ---- Files -----------------------------------------------------------------
+
+/** `write-file!`: write TEXT to PATH through a private temporary file, only if it changes. */
+function writeFile(path: string, text: string): boolean {
+  if (existsSync(path) && readText(path) === text) return false;
+  const tmp = `${path}.tmp.${process.pid}`;
+  writeFileSync(tmp, text);
+  renameSync(tmp, path);
+  return true;
+}
+
+/** `tsv-rows`: the data rows (lists of fields) of a TSV file with a header row. */
+function tsvRows(path: string): string[][] {
+  if (!existsSync(path)) return [];
+  return readText(path)
+    .split("\n")
+    .slice(1)
+    .filter((l) => l !== "")
+    .map((l) => l.split("\t"));
+}
+
+function mkdirP(dir: string): void {
+  mkdirSync(dir, { recursive: true });
+}
+
+function leafNumber(s: string): number {
+  if (!/^[0-9]+$/.test(s)) die(`leaf '${s}' is not a number (see --help)`);
+  return Number(s);
+}
+
+// ---- Books and leaves --------------------------------------------------------
+
+interface Info {
+  book: string;
+  volume: string;
+  scan: string;
+  first: number | null;
+  last: number | null;
+  step: number;
+}
+
+function books(): Info[] {
+  return tsvRows(`${ROOT}/leaves.tsv`).map((r) => {
+    if (r.length < 6) throw new Error(`match: no matching pattern: ${r.join("\t")}`);
+    const [book, volume, scan, first, last, step] = r;
+    return {
+      book,
+      volume,
+      scan,
+      first: stringToNumber(first),
+      last: stringToNumber(last),
+      step: stringToNumber(step) as number,
+    };
+  });
+}
+
+function bookInfo(book: string): Info {
+  const bs = books();
+  return (
+    bs.find((b) => b.book === book) ??
+    die(
+      `unknown book '${book}'. Known: ${bs.map((b) => b.book).join(", ")}\n  (add a row to ${ROOT}/leaves.tsv for a new book)`
+    )
+  );
+}
+
+/** The cache directory; a variable set to "" counts as set, as Guile's getenv has it. */
+function cacheDir(): string {
+  const env = process.env;
+  if (env.GSB_SWETE_CACHE !== undefined) return env.GSB_SWETE_CACHE;
+  return `${env.XDG_CACHE_HOME !== undefined ? env.XDG_CACHE_HOME : `${env.HOME ?? ""}/.cache`}/gsb-swete`;
+}
+
+const leafName = (info: Info, leaf: number) => `v${info.volume}-${pad(leaf, 4)}`;
+const pageDir = (info: Info) => `${ROOT}/pages/${info.book}`;
+const pagePath = (info: Info, leaf: number) => `${pageDir(info)}/${leafName(info, leaf)}.txt`;
+const decisionsPath = (info: Info, leaf: number) =>
+  `${pageDir(info)}/${leafName(info, leaf)}.decisions.tsv`;
+const scanFile = (info: Info, leaf: number, ext: string) =>
+  `${cacheDir()}/${info.scan}/leaf-${pad(leaf, 4)}.${ext}`;
+
+function workDir(info: Info, leaf: number): string {
+  const d = `${cacheDir()}/${info.scan}/work/${info.book}-${pad(leaf, 4)}`;
+  mkdirP(d);
+  return d;
+}
+
+const fetchHint = (info: Info, leaf: number) => `run ${FETCH} ${info.volume} ${leaf} first`;
+
+function needFile(path: string, info: Info, leaf: number): string {
+  if (!existsSync(path)) die(`${path} is missing: ${fetchHint(info, leaf)}`);
+  return path;
+}
+
+function hocrOf(info: Info, leaf: number, ext: string): OcrLine[] | null {
+  const path = scanFile(info, leaf, ext);
+  return existsSync(path) ? hocrLines(readText(path)) : null;
+}
+
+/** `page-size`: image width and height from the fresh hOCR's ocr_page bbox. */
+function pageSize(info: Info, leaf: number): [number, number] {
+  const text = readText(needFile(scanFile(info, leaf, "tess.hocr"), info, leaf));
+  const m = /ocr_page[^>]*bbox 0 0 ([0-9]+) ([0-9]+)/.exec(text);
+  if (!m) {
+    die(
+      `cannot read the page size from ${scanFile(info, leaf, "tess.hocr")}: delete it and ${fetchHint(info, leaf)}`
+    );
+  }
+  return [Number(m[1]), Number(m[2])];
+}
+
+/** `page-numbers`: [leaf, printed page] from archive.org's page_numbers.json (if fetched). */
+function pageNumbers(info: Info): [number, string][] {
+  // The JSON counts the scan's "Delete" leaves, which /page/nK (our leaf
+  // numbering) skips: vol. II drops jp2 0510-0511 (blank), so its JSON leaf
+  // N >= 512 is our leaf N-2.
+  const json = `${cacheDir()}/${info.scan}/${info.scan}_page_numbers.json`;
+  const leaf = (n: number) => (info.scan === "oldtestamenting02swet" && n >= 512 ? n - 2 : n);
+  if (!existsSync(json)) return [];
+  return Array.from(
+    readText(json).matchAll(/"leafNum": ([0-9]+),[^}]*"pageNumber": "([^"]+)"/g),
+    (m): [number, string] => [leaf(Number(m[1])), m[2]]
+  );
+}
+
+const assv = <V>(alist: readonly [number, V][], key: number): V | null => {
+  const e = alist.find(([k]) => k === key);
+  return e ? e[1] : null;
+};
+
+/**
+ * `printed-page`: LEAF's printed page; where archive.org gives none, one
+ * more than the leaf before or one less than the leaf after, when that is a
+ * number.
+ */
+function printedPage(info: Info, leaf: number): string {
+  const pages = pageNumbers(info);
+  const near = (l: number, d: number) => {
+    const n = stringToNumber(assv(pages, l) ?? "");
+    return n !== null && n + d > 0 ? String(n + d) : null;
+  };
+  const p = assv(pages, leaf);
+  return (p !== null && p !== "" ? p : null) ?? near(leaf + 1, -1) ?? near(leaf - 1, 1) ?? "?";
+}
+
+function loadPage(info: Info, leaf: number): Page {
+  const path = pagePath(info, leaf);
+  if (!existsSync(path)) die(`${path} does not exist: run ${SWETE} box ${info.book} ${leaf} first`);
+  return parsePage(readText(path));
+}
+
+function pageBox(info: Info, leaf: number, page: Page): Box {
+  const h = pageHeader(page, "box");
+  if (h && h.length === 4) {
+    const ns = h.map((x) => (typeof x === "string" ? stringToNumber(x) : null));
+    if (ns.every((n) => n !== null)) return ns as Box;
+  }
+  return die(
+    `${pagePath(info, leaf)} has no \`# box Y0 Y1 X0 X1\` line: run ${SWETE} box ${info.book} ${leaf}`
+  );
+}
+
+/**
+ * `set-header-line`: TEXT with its `# KEY ...` line replaced by LINE, or
+ * LINE inserted after the tool-written header (scan and box lines).
+ */
+function setHeaderLine(text: string, key: string, line: string): string {
+  const ls = text.split("\n");
+  const isKey = (l: string) => `${l} `.startsWith(`# ${key} `);
+  if (ls.some(isKey)) return ls.map((l) => (isKey(l) ? line : l)).join("\n");
+  let k = 0;
+  while (k < ls.length && (/^# *[a-z0-9]+ leaf [0-9]/.test(ls[k]) || ls[k].startsWith("# box ")))
+    k++;
+  return [...ls.slice(0, k), line, ...ls.slice(k)].join("\n");
+}
+
+/** `main-lines`: main-text lines of the fresh OCR (reading B), else archive.org's (A). */
+function mainLines(info: Info, leaf: number, box: Box): OcrLine[] {
+  const b = hocrOf(info, leaf, "tess.hocr");
+  const a = hocrOf(info, leaf, "ia.hocr");
+  if (b !== null) return mainTextLines(b, box);
+  if (a !== null) return mainTextLines(a, box);
+  return die(`no OCR for leaf ${leaf}: ${fetchHint(info, leaf)}`);
+}
+
+// ---- ffmpeg ------------------------------------------------------------------
+
+function ffmpeg(...args: string[]): void {
+  const r = spawnSync("ffmpeg", ["-nostdin", "-loglevel", "error", "-y", ...args], {
+    encoding: "utf8",
+  });
+  if (r.stdout) out.push(r.stdout);
+  if (r.stderr) err.push(r.stderr);
+  if (r.status !== 0) die(`ffmpeg failed (${args.join(" ")}): run ${FETCH} doctor`);
+}
+
+const cropFilter = (x0: number, y0: number, x1: number, y1: number, scale: number) =>
+  `crop=${x1 - x0}:${y1 - y0}:${x0}:${y0},scale=iw*${scale}:ih*${scale}:flags=lanczos`;
+
+const quotient = (a: number, b: number) => Math.trunc(a / b);
+
+function listDir(dir: string): string[] {
+  try {
+    return readdirSync(dir);
+  } catch {
+    return [];
+  }
+}
+
+function deletePrefixed(dir: string, prefix: string): void {
+  for (const f of listDir(dir)) if (f.startsWith(prefix)) unlinkSync(`${dir}/${f}`);
+}
+
+// ---- box, strips, zoom -------------------------------------------------------
+
+function cmdBox(book: string, leafS: string, coords: string[]): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const img = needFile(scanFile(info, leaf, "jpg"), info, leaf);
+  const path = pagePath(info, leaf);
+  const [w, h] = pageSize(info, leaf);
+  mkdirP(pageDir(info));
+  if (!existsSync(path)) {
+    writeFile(
+      path,
+      `# ${info.scan} leaf ${pad(leaf, 4)} (printed page ${printedPage(info, leaf)})\n`
+    );
+    say(`created ${path}`);
+  }
+  const page = parsePage(readText(path));
+  let box: Box;
+  if (coords.length === 4) {
+    box = coords.map(
+      (s) => stringToNumber(s) ?? die("box values must be numbers: Y0 Y1 X0 X1")
+    ) as Box;
+  } else if (coords.length === 0) {
+    box =
+      pageHeader(page, "box") === null
+        ? (suggestBox(hocrOf(info, leaf, "tess.hocr") ?? [], w, h) ??
+          die(
+            `found no main text on leaf ${leaf}: give the box by hand, Y0 Y1 X0 X1 in page pixels (${w}x${h})`
+          ))
+        : pageBox(info, leaf, page);
+  } else {
+    die("box takes BOOK LEAF, optionally followed by all four of Y0 Y1 X0 X1");
+  }
+  const [y0, y1, x0, x1] = box;
+  writeFile(path, setHeaderLine(readText(path), "box", `# box ${y0} ${y1} ${x0} ${x1}`));
+  const preview = `${workDir(info, leaf)}/box.png`;
+  ffmpeg(
+    "-i",
+    img,
+    "-vf",
+    `drawbox=x=${x0}:y=${y0}:w=${x1 - x0}:h=${y1 - y0}:color=red@0.8:t=5,scale=1000:-1`,
+    preview
+  );
+  say(`box ${y0} ${y1} ${x0} ${x1} (y0 y1 x0 x1, page ${w}x${h}) in ${path}`);
+  say(`preview: ${preview}`);
+  say("Check the red box: all main-text lines inside; running head, margin numbers/sigla and the");
+  say(`apparatus outside. To change it: ${SWETE} box ${book} ${leaf} Y0 Y1 X0 X1`);
+  say(`Main-text lines the OCR finds in it: ${mainLines(info, leaf, box).length}`);
+}
+
+function cmdStrips(book: string, leafS: string): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const img = needFile(scanFile(info, leaf, "jpg"), info, leaf);
+  const page = loadPage(info, leaf);
+  const box = pageBox(info, leaf, page);
+  const lines = mainLines(info, leaf, box);
+  const dir = workDir(info, leaf);
+  deletePrefixed(dir, "strip-");
+  const [Y0, Y1, X0, X1] = box;
+  const groups: OcrLine[][] = [];
+  for (let i = 0; i < lines.length; i += 5) groups.push(lines.slice(i, i + 5));
+  const n = groups.length;
+  if (n === 0) {
+    die(`the OCR finds no main-text lines in the box: check it with ${SWETE} box ${book} ${leaf}`);
+  }
+  // Strip k runs from the gap above its first line to the gap below its
+  // last, plus a margin, so consecutive strips overlap and miss nothing.
+  groups.forEach((g, k) => {
+    const top = k === 0 ? Y0 : quotient(groups[k - 1][groups[k - 1].length - 1][1] + g[0][0], 2);
+    const bot = k === n - 1 ? Y1 : quotient(g[g.length - 1][1] + groups[k + 1][0][0], 2);
+    const file = `${dir}/strip-${pad(k + 1, 2)}.png`;
+    ffmpeg(
+      "-i",
+      img,
+      "-vf",
+      cropFilter(Math.max(0, X0 - 10), Math.max(0, top - 25), X1 + 10, bot + 25, 1),
+      file
+    );
+    say(`${file}  lines ${1 + 5 * k}-${5 * k + g.length}`);
+  });
+  say(
+    `${lines.length} main-text lines found by OCR. Line numbers are the OCR's; the image is the truth:`
+  );
+  say(
+    "a line the OCR missed still shows in the strips (they overlap), so read every line you see."
+  );
+}
+
+function cmdZoom(book: string, leafS: string, args: string[]): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const img = needFile(scanFile(info, leaf, "jpg"), info, leaf);
+  const dir = workDir(info, leaf);
+  const nums = args.map(
+    (s) => stringToNumber(s) ?? die("zoom arguments must be numbers (see --help)")
+  );
+  if (nums.length >= 1 && nums.length <= 2) {
+    const [line, ...rest] = nums;
+    const page = loadPage(info, leaf);
+    const box = pageBox(info, leaf, page);
+    const lines = mainLines(info, leaf, box);
+    const scale = rest.length ? rest[0] : 2;
+    // LINE is the page file's printed line once it has text, mapped to the
+    // OCR line its words align to; before that, the OCR's own line.
+    let k: number;
+    if (page.lines.length === 0) {
+      k = line - 1;
+    } else {
+      if (!page.lines.some(([n]) => n === line))
+        die(`${pagePath(info, leaf)} has no printed line ${line}`);
+      k =
+        ocrLineOf(pageTokens(page), ocrTokens(lines), line) ??
+        die(`page line ${line} matches no OCR line: use the rectangle form X0 Y0 X1 Y1 instead`);
+    }
+    if (!(-1 < k && k < lines.length)) {
+      die(
+        `line ${line}: the OCR finds ${lines.length} main-text lines; use the rectangle form X0 Y0 X1 Y1 instead`
+      );
+    }
+    const [y0, y1] = lines[k];
+    const [, , X0, X1] = box;
+    const third = quotient(X1 - X0, 3);
+    const file = `${dir}/line-${pad(line, 2)}.png`;
+    // equal widths (vstack needs them), overlapping by 80 px
+    const piece = (p: number) => {
+      const x = Math.max(0, X0 + p * third - 40);
+      return `[0]${cropFilter(x, Math.max(0, y0 - 40), x + third + 80, y1 + 25, scale)}[p${p}]`;
+    };
+    ffmpeg(
+      "-i",
+      img,
+      "-filter_complex",
+      `${piece(0)};${piece(1)};${piece(2)};[p0][p1][p2]vstack=inputs=3`,
+      file
+    );
+    const pl = page.lines.find(([n]) => n === line);
+    say(
+      `${file}  (${pl ? `page line ${line} = OCR line ${k + 1}: ${pl[1]}` : `OCR line ${line} (the page file has no text yet)`} in three overlapping pieces, ${scale}x)`
+    );
+  } else if (nums.length >= 4) {
+    const [w, h] = pageSize(info, leaf);
+    // Clip to the page, so a rectangle that runs off the edge still crops.
+    const x0 = Math.max(0, nums[0]);
+    const y0 = Math.max(0, nums[1]);
+    const x1 = Math.min(w, nums[2]);
+    const y1 = Math.min(h, nums[3]);
+    // Named after the rectangle as given: in Guile the name is bound in the same `let` as the clipped values.
+    const file = `${dir}/zoom-${nums[0]}-${nums[1]}.png`;
+    if (!(x0 < x1 && y0 < y1)) {
+      die(
+        `the rectangle ${x0} ${y0} ${x1} ${y1} lies outside the page (${w}x${h}): give X0 Y0 X1 Y1 within it`
+      );
+    }
+    ffmpeg("-i", img, "-vf", cropFilter(x0, y0, x1, y1, nums.length > 4 ? nums[4] : 3), file);
+    say(file);
+  } else {
+    die("zoom takes BOOK LEAF LINE [SCALE] or BOOK LEAF X0 Y0 X1 Y1 [SCALE]");
+  }
+}
+
+// ---- collate, decide, done ---------------------------------------------------
+
+const DECISIONS_HEADER =
+  "book\tscan\tleaf\tline\treading_a\treading_b\treading_c_first\tchosen\tbasis";
+
+function rowBasis(r: CollateRow): string {
+  if (r.basis !== null) return r.basis;
+  const desc = {
+    H1: "breathing on a capital (OCR misreads rough/smooth)",
+    H2: "accent before an enclitic",
+    H3: "acute or grave before a capitalized word",
+  };
+  const open = ["OPEN", "DIA", "DROP"];
+  return `TODO zoom: ${[
+    ...r.hazards.map((h) => desc[h]),
+    ...(r.classA === "R0" && r.classB === "R0"
+      ? ["no OCR reading at all"]
+      : open.includes(r.classA) || open.includes(r.classB)
+        ? [`A ${r.classA}, B ${r.classB}`]
+        : []),
+  ].join("; ")}`;
+}
+
+type Row = CollateRow & { decision: number };
+
+/**
+ * `collation`: collate the leaf: [rows, decisions, problems], ROWS each with
+ * the matched decision index, DECISIONS the sidecar rows after adding the
+ * new ones.
+ */
+function collation(info: Info, leaf: number): [Row[], string[][], string[]] {
+  const page = loadPage(info, leaf);
+  const box = pageBox(info, leaf, page);
+  const a = hocrOf(info, leaf, "ia.hocr");
+  const b = hocrOf(info, leaf, "tess.hocr");
+  if (a === null || b === null)
+    die(`OCR files for leaf ${leaf} are missing: ${fetchHint(info, leaf)}`);
+  const aLines = mainTextLines(a, box);
+  const bLines = mainTextLines(b, box);
+  const toks = pageTokens(page);
+  const rows = collate(toks, ocrTokens(aLines), ocrTokens(bLines));
+  const old = tsvRows(decisionsPath(info, leaf)).filter((d) => d.length >= 9);
+  const cLines = page.lines.length;
+  const [matches, slots, orphans] = reconcile(rows, old);
+  const outRows: Row[] = rows.map((r, k) => ({ ...r, decision: matches[k] }));
+  const fresh = (r: CollateRow) => [
+    info.book,
+    info.scan,
+    String(leaf),
+    String(r.line),
+    r.a,
+    r.b,
+    r.c,
+    r.c,
+    rowBasis(r),
+  ];
+  // SLOTS holds null for rows still to be created; fill them in.
+  const decisions = slots.map((d, i) => d ?? fresh(rows[matches.indexOf(i)]));
+  const problems = [
+    ...(cLines === bLines.length
+      ? []
+      : [
+          `the page file has ${cLines} lines, the OCR finds ${bLines.length} in the box: a missed or doubled line? (OCR line counts can be off where lines are short)`,
+        ]),
+    ...outRows.flatMap((r) => {
+      const row = decisions[r.decision];
+      return row[7] !== r.c
+        ? [
+            `row #${r.decision + 1} (line ${r.line}): the decision chose ${row[7]} but the page now says ${r.c}: fix one of them`,
+          ]
+        : [];
+    }),
+    // A settled row whose chosen word has left its line is open again.
+    ...staleRows(decisions, orphans, toks).map((i) => {
+      const d = decisions[i];
+      return `row #${i + 1} (line ${d[3]}): its reading ${d[7]} is no longer on that line (open until settled again): check the page; if the page is right, ${SWETE} decide ${info.book} ${leaf} ${i + 1}@${rowsRevision(decisions)} 'image: ...' WORD-ON-THE-PAGE`;
+    }),
+  ];
+  return [outRows, decisions, problems];
+}
+
+const isStale = (problem: string) => problem.includes("no longer on that line");
+
+function decisionsText(rows: readonly (readonly string[])[]): string {
+  return DECISIONS_HEADER + "\n" + rows.map((r) => r.join("\t") + "\n").join("");
+}
+
+function paragraphHints(info: Info, leaf: number, page: Page): string[] {
+  return indentHints(mainLines(info, leaf, pageBox(info, leaf, page)), page);
+}
+
+/** `make-sheets`: zoom crops for the rows whose decision is TODO, four per sheet: [row number, sheet label]. */
+function makeSheets(
+  info: Info,
+  leaf: number,
+  rows: readonly Row[],
+  decisions: readonly string[][]
+): [number, string][] {
+  const img = scanFile(info, leaf, "jpg");
+  const dir = workDir(info, leaf);
+  const page = loadPage(info, leaf);
+  const box = pageBox(info, leaf, page);
+  const lines = mainLines(info, leaf, box);
+  const todo = rows.filter((r) => isTodo(decisions[r.decision]));
+  deletePrefixed(dir, "sheet-");
+  // Word box (with the next word for an enclitic), else the whole line.
+  const rect = (r: Row): [number, number, number, number] | null => {
+    const w = r.word;
+    const nw = r.nextWord ?? w;
+    if (w && nw) return [w[0], w[1], nw[2], Math.max(w[3], nw[3])];
+    const k = ocrLineOf(pageTokens(page), ocrTokens(lines), r.line);
+    if (k === null) return null;
+    const l = lines[k];
+    return [box[2], l[0], box[3], l[1]];
+  };
+  const half = (x0: number, x1: number) => Math.max(260, 60 + quotient(x1 - x0, 2));
+  // Rows with no crop are left out up front, so ffmpeg labels [c0]..[cN-1]
+  // stay contiguous and each "#i" matches its place on the sheet.
+  let rs = todo.filter((r) => rect(r) !== null);
+  let k = 1;
+  const acc: [number, string][] = [];
+  while (rs.length) {
+    const group = rs.slice(0, 4);
+    const file = `${dir}/sheet-${pad(k, 2)}.png`;
+    const parts = group.flatMap((r, i) => {
+      const rc = rect(r);
+      if (!rc) return [];
+      const [x0, y0, x1, y1] = rc;
+      const cx = quotient(x0 + x1, 2);
+      const hf = half(x0, x1);
+      const cx0 = Math.max(0, cx - hf);
+      const cy0 = Math.max(0, y0 - 45);
+      return [
+        `[0]crop=${2 * hf}:${y1 - y0 + 75}:${cx0}:${cy0},drawbox=x=${x0 - cx0}:y=${y1 - cy0 + 6}:w=${x1 - x0}:h=3:color=red@0.7:t=fill,scale=iw*3:ih*3:flags=lanczos,pad=${3 * 2 * hf}:ih+24:0:12:white[c${i}]`,
+      ];
+    });
+    if (parts.length === 0) {
+      rs = rs.slice(group.length);
+      continue;
+    }
+    const n = parts.length;
+    // vstack needs equal widths: pad all to the widest.
+    const width =
+      6 *
+      Math.max(
+        ...group.map((r) => {
+          const rc = rect(r);
+          return rc ? half(rc[0], rc[2]) : 0;
+        })
+      );
+    const padded = parts.map((p) => p.replace(/pad=[0-9]+:/g, `pad=${width}:`));
+    const labels = padded.map((_, i) => `[c${i}]`);
+    ffmpeg(
+      "-i",
+      img,
+      "-filter_complex",
+      padded.join(";") + (n === 1 ? ";[c0]null" : `;${labels.join("")}vstack=inputs=${n}`),
+      file
+    );
+    group.forEach((r, i) => {
+      if (rect(r)) acc.push([r.decision + 1, `sheet-${pad(k, 2)}.png #${i + 1}`]);
+    });
+    rs = rs.slice(group.length);
+    k++;
+  }
+  return acc;
+}
+
+function cmdCollate(book: string, leafS: string): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const page = loadPage(info, leaf);
+  const [rows, decisions, problems] = collation(info, leaf);
+  if (writeFile(decisionsPath(info, leaf), decisionsText(decisions)))
+    say(`wrote ${decisionsPath(info, leaf)}`);
+  const sheets = makeSheets(info, leaf, rows, decisions);
+  const todo = rows.filter((r) => isTodo(decisions[r.decision]));
+  // Every TODO decision belongs to a current row (reconcile drops stale
+  // ones); with the settled rows whose word left its line, this count is
+  // the one done checks.
+  say(
+    `${rows.length} tokens differ or need a check; ${rows.length - todo.length} settled, ${decisions.filter(isTodo).length + problems.filter(isStale).length} open.`
+  );
+  for (const r of todo) {
+    const n = r.decision + 1;
+    const sheet = assv(sheets, n);
+    say(
+      `#${n} L${r.line} ${r.kind} c=${r.c} a=${r.a} b=${r.b}  ${decisions[n - 1][8]}${sheet === null ? "  [no crop: use zoom]" : `  -> ${sheet}`}`
+    );
+  }
+  if (sheets.length)
+    say(
+      `zoom sheets in ${workDir(info, leaf)} (rows top to bottom; the word is underlined in red)`
+    );
+  for (const p of [...problems, ...paragraphHints(info, leaf, page)]) say(`NOTE ${p}`);
+  const rev = rowsRevision(decisions);
+  say(
+    `Rows revision ${rev}. Settle each open row: ${SWETE} decide ${book} ${leaf} ROWS@${rev} 'image (3x): ...' [CHOSEN]`
+  );
+}
+
+const badBasis = (basis: string, extra = "") =>
+  basis.startsWith("TODO") ||
+  /[\t\n]/.test(extra + basis) ||
+  basis.replace(/^[ \t\n\v\f\r]+/, "") === "";
+
+function cmdDecide(
+  book: string,
+  leafS: string,
+  rowsS: string,
+  basis: string,
+  chosen: string[]
+): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const path = decisionsPath(info, leaf);
+  const rows = tsvRows(path);
+  const parts = rowsS.split("@");
+  if (parts.length !== 2) {
+    die(
+      `give ROWS with the revision collate printed, e.g. 3,5@k3f9: run ${SWETE} collate ${book} ${leaf} to list the rows`
+    );
+  }
+  const [nums, rev] = parts;
+  const picks = nums
+    .split(",")
+    .map((s) => stringToNumber(s) ?? die("ROWS must be numbers like 3 or 3,5,9 (then @REV)"));
+  if (rows.length === 0) die(`${path} has no rows: run ${SWETE} collate ${book} ${leaf} first`);
+  if (rev !== rowsRevision(rows)) {
+    die(
+      `rows were renumbered by the last collate (revision ${rev} is not the current one): list them again with ${SWETE} collate ${book} ${leaf} and use the new numbers and revision`
+    );
+  }
+  if (badBasis(basis)) {
+    die(
+      "BASIS must say what the image shows (no tabs, not TODO), e.g. 'image (3x): rough breathing'"
+    );
+  }
+  for (const p of picks)
+    if (!(1 <= p && p <= rows.length)) die(`row ${p}: ${path} has rows 1-${rows.length}`);
+  // row number -> the page file's reading now (reading C)
+  let current: [number, string][] = [];
+  if (chosen.length === 0) {
+    const [crows, decisions] = collation(info, leaf);
+    if (rowsRevision(decisions) !== rowsRevision(rows)) {
+      die(
+        `the page file changed since the last collate: run ${SWETE} collate ${book} ${leaf} and use the new row numbers and revision`
+      );
+    }
+    current = crows.map((r) => [r.decision + 1, r.c]);
+  }
+  const fresh = rows.map((r, i) =>
+    picks.includes(i + 1)
+      ? [
+          ...r.slice(0, 7),
+          chosen.length ? chosen[0].normalize("NFC") : (assv(current, i + 1) ?? r[7]),
+          basis,
+        ]
+      : r
+  );
+  writeFile(path, decisionsText(fresh));
+  for (const p of picks) {
+    const r = fresh[p - 1];
+    const old = rows[p - 1];
+    say(`#${p} L${r[3]} chosen=${r[7]}  ${r[8]}`);
+    if (!(
+      isTodo(old) ||
+      (old.length === r.length && old.slice(7).join("\t") === r.slice(7).join("\t"))
+    )) {
+      say(`   replaced the settled decision: chosen=${old[7]}  ${old[8]}`);
+    }
+  }
+  if (chosen.length) {
+    const c = chosen[0].normalize("NFC");
+    const lines = picks
+      .map((p) => Number(fresh[p - 1][3]))
+      .filter((l, i, xs) => xs.indexOf(l) === i);
+    const toks = pageTokens(loadPage(info, leaf));
+    const todo = lines.filter((l) => !toks.some((t) => t[1] === l && t[0] === c));
+    if (todo.length === 0) say(`The page already reads ${c} there.`);
+    else
+      say(
+        `Now make line ${todo.join(",")} of ${pagePath(info, leaf)} read ${c} (collate checks they agree).`
+      );
+  }
+}
+
+function cmdFlag(book: string, leafS: string, lineS: string, wordArg: string, basis: string): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const page = loadPage(info, leaf);
+  const line = stringToNumber(lineS) ?? die("LINE must be a number");
+  const path = decisionsPath(info, leaf);
+  // the word as page-tokens has it: markers and witness marks stripped
+  const word = wordArg.replace(/\{[^}]*\}/g, "").replace(/[¶§]/g, "");
+  if (!page.lines.some(([n]) => n === line))
+    die(`${pagePath(info, leaf)} has no printed line ${line}`);
+  const toks = pageTokens(page);
+  if (!toks.some((t) => t[1] === line && t[0] === word.normalize("NFC"))) {
+    die(
+      `line ${line} of ${pagePath(info, leaf)} has no word ${word} (give the word as on the page, with its punctuation; ¶ § and {...} markers may be left out): ${toks
+        .filter((t) => t[1] === line)
+        .map((t) => t[0])
+        .join(" ")}`
+    );
+  }
+  if (badBasis(basis, word)) {
+    die(
+      "BASIS must say what the image shows (no tabs, not TODO), e.g. 'ambiguous: ink blot over the accent; read acute'"
+    );
+  }
+  const rows = [
+    ...tsvRows(path),
+    [
+      book,
+      info.scan,
+      String(leaf),
+      String(line),
+      "-",
+      "-",
+      word.normalize("NFC"),
+      word.normalize("NFC"),
+      basis,
+    ],
+  ];
+  writeFile(path, decisionsText(rows));
+  say(`logged row #${rows.length} in ${path}: L${line} ${word}  ${basis}`);
+}
+
+/** `leaf-problems`: everything that keeps one leaf from being done. */
+function leafProblems(info: Info, leaf: number): string[] {
+  const page = loadPage(info, leaf);
+  const own = bookProblems([[leaf, page]], null, null, info.step);
+  const [, decisions, problems] = collation(info, leaf);
+  const p = decisionsPath(info, leaf);
+  const todo = decisions.filter(isTodo).length;
+  return [
+    ...own.map(([, n, sev, msg]) => `${sev} line ${n}: ${msg}`),
+    // A common verse this leaf shares with another page file.
+    ...bookProblems(presentPages(info), info.first, info.last, info.step).flatMap(
+      ([l, n, sev, msg]) =>
+        sev === "fail" &&
+        msg.includes("already at leaf") &&
+        (l === leaf) !== msg.includes(`already at leaf ${leaf} line`)
+          ? [`fail: leaf ${l} line ${n}: ${msg}`]
+          : []
+    ),
+    // The same reconciliation collate writes: done never disagrees with it.
+    ...(decisionsText(decisions) === (existsSync(p) ? readText(p) : "")
+      ? []
+      : [
+          `fail: ${p} is out of date with the page and OCR: run ${SWETE} collate ${info.book} ${leaf}`,
+        ]),
+    ...(todo === 0
+      ? []
+      : [`fail: ${todo} decision rows still TODO: settle them (collate lists them)`]),
+    ...problems.map((q) => (q.includes("chose") || isStale(q) ? "fail: " : "note: ") + q),
+  ];
+}
+
+function today(): string {
+  const d = new Date();
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1, 2)}-${pad(d.getDate(), 2)}`;
+}
+
+function cmdDone(book: string, leafS: string): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const problems = leafProblems(info, leaf);
+  const fails = problems.filter((p) => !p.startsWith("note"));
+  for (const p of problems) say(p);
+  if (fails.length) die(`leaf ${leaf} is not done: fix the lines above and rerun`);
+  const path = pagePath(info, leaf);
+  writeFile(path, setHeaderLine(readText(path), "done", `# done ${today()} ${METHOD}`));
+  say(`${path} stamped done. Next: ${SWETE} status ${book}`);
+}
+
+// ---- status, merge -----------------------------------------------------------
+
+/** `present-pages`: (leaf . page) for every page file of the book, by leaf. */
+function presentPages(info: Info): LeafPage[] {
+  const dir = pageDir(info);
+  if (!existsSync(dir)) return [];
+  const names = listDir(dir).sort((a, b) => (stringLess(a, b) ? -1 : stringLess(b, a) ? 1 : 0));
+  return names.flatMap((f): LeafPage[] => {
+    const m = /^v[0-9]+-([0-9]+)\.txt$/.exec(f);
+    if (!m) return [];
+    const leaf = Number(m[1]);
+    return [[leaf, parsePage(readText(pagePath(info, leaf)))]];
+  });
+}
+
+function cmdStatus(book: string, range: string[]): void {
+  const info = bookInfo(book);
+  const pages = presentPages(info);
+  const step = info.step;
+  const firstLeaf = range.length === 2 ? leafNumber(range[0]) : (info.first as number);
+  const lastLeaf =
+    range.length === 2
+      ? leafNumber(range[1])
+      : (info.last ?? pages.reduce((a, [l]) => Math.max(a, l), firstLeaf));
+  const problems = bookProblems(pages, info.first, info.last, step);
+  const counts = new Map<string, number>();
+  const numbers = pageNumbers(info);
+  say(
+    `${book}: leaves ${firstLeaf}-${lastLeaf}${step === 1 ? "" : ` every ${step}`} (${info.scan})`
+  );
+  for (let leaf = firstLeaf; leaf <= lastLeaf; leaf += step) {
+    const page = assv(pages, leaf);
+    const mine = problems.filter((p) => p[0] === leaf);
+    const todo = tsvRows(decisionsPath(info, leaf)).filter(isTodo).length;
+    const fail =
+      mine.some((p) => p[2] === "fail") ||
+      (page !== null && pageHeader(page, "done") !== null && todo > 0);
+    const state =
+      page === null
+        ? "missing"
+        : fail
+          ? "FAIL"
+          : pageHeader(page, "done") !== null
+            ? "done"
+            : "wip";
+    counts.set(state, (counts.get(state) ?? 0) + 1);
+    // Scheme truth: an empty printed page "" still counts; only #f falls through.
+    const scan = page && pageHeader(page, "scan");
+    const printed = (scan ? (scan[2] as string | null) : null) ?? assv(numbers, leaf) ?? "?";
+    say(
+      `${leafName(info, leaf)}  p.${padRight(printed, 4)} ${padRight(state, 7)}${todo > 0 ? `  ${todo} TODO decisions` : ""}`
+    );
+    for (const [, n, sev, msg] of mine) say(`    ${sev} line ${n}: ${msg}`);
+  }
+  say(["done", "wip", "FAIL", "missing"].map((s) => `${counts.get(s) ?? 0} ${s}`).join(", "));
+  throw new Exit((counts.get("FAIL") ?? 0) > 0 ? 1 : 0);
+}
+
+/** `leaves-text`: 33,34,35 -> 33-35; with a STEP other than 1 (Daniel's alternate leaves) a plain list. */
+function leavesText(leaves: readonly number[], step: number): string {
+  if (step !== 1) return leaves.join(",");
+  const runs: number[][] = [];
+  for (const l of leaves) {
+    const run = runs[runs.length - 1];
+    if (run && l === run[run.length - 1] + step) run.push(l);
+    else runs.push([l]);
+  }
+  return runs.map((r) => (r.length === 1 ? String(r[0]) : `${r[0]}-${r[r.length - 1]}`)).join(",");
+}
+
+function nnOf(book: string): string {
+  for (const r of tsvRows("data/books.tsv")) {
+    if (r.length < 2) throw new Error(`second: wrong type argument: ${r.join("\t")}`);
+    if (r[1] === book) return r[0];
+  }
+  return die(`book '${book}' is not in data/books.tsv`);
+}
+
+/** `versification`: BOOK's rows of versification.tsv as (chapter from to english-chapter english-first). */
+function versification(book: string): Range[] {
+  return tsvRows(`${ROOT}/versification.tsv`).flatMap((row): Range[] => {
+    if (row.length < 4) die(`${ROOT}/versification.tsv: a row needs 4 columns: ${row.join(" ")}`);
+    const [b, from, to, english] = row;
+    if (b !== book) return [];
+    const cv = (s: string) => s.split(":").map(stringToNumber);
+    const [f, t, e] = [cv(from), cv(to), cv(english)];
+    const ok = (x: (number | null)[]) => x.length === 2 && x[0] !== null && x[1] !== null;
+    if (ok(f) && ok(t) && ok(e)) {
+      const [c, fv] = f as number[];
+      const [c2, tv] = t as number[];
+      const [ec, ev] = e as number[];
+      if (c === c2 && fv <= tv) return [[c, fv, tv, ec, ev]];
+    }
+    return die(
+      `${ROOT}/versification.tsv: bad row ${b} ${from} ${to} ${english} (FROM and TO are c:v in one chapter, ENGLISH is c:v)`
+    );
+  });
+}
+
+function cmdMerge(): void {
+  let decisions: string[][] = [];
+  let prov: string[][] = [];
+  for (const info of books()) {
+    const book = info.book;
+    const step = info.step;
+    const pages = presentPages(info);
+    // The leading run of done pages from the book's first leaf.
+    const run: LeafPage[] = [];
+    let want = info.first;
+    for (const p of pages) {
+      if (p[0] === want && pageHeader(p[1], "done") !== null) {
+        run.push(p);
+        want = (want as number) + step;
+      } else break;
+    }
+    if (pages.length && run.length < pages.length) {
+      say(
+        `${book}: table stops before leaf ${(run.length === 0 ? (info.first as number) - step : run[run.length - 1][0]) + step} (missing or not done); ${pages.length - run.length} later page files left out`
+      );
+    }
+    const [printed, problems] = bookVerses(run);
+    const rows = englishNumbering(printed, versification(book));
+    if (problems.length) {
+      const [l, n, , msg] = problems[0];
+      die(`${book}: leaf ${l} line ${n}: ${msg}\n  fix the page, then rerun merge`);
+    }
+    const keys = new Set(rows.map((r) => JSON.stringify([r[0], r[1]])));
+    if (keys.size !== rows.length) {
+      die(
+        `${book}: two rows share a reference after applying ${ROOT}/versification.tsv: check its rows for ${book}`
+      );
+    }
+    if (run.length) {
+      const file = `${ROOT}/${nnOf(book)}-${book}.tsv`;
+      if (
+        writeFile(
+          file,
+          "chapter\tverse\ttext\n" + rows.map((r) => `${r[0]}\t${r[1]}\t${r[2]}\n`).join("")
+        )
+      ) {
+        say(`wrote ${file}`);
+      }
+    }
+    decisions = [...decisions, ...run.flatMap((p) => tsvRows(decisionsPath(info, p[0])))];
+    prov = [...prov, ...provenance(info, run)];
+  }
+  if (writeFile(`${ROOT}/decisions.tsv`, decisionsText(decisions)))
+    say(`wrote ${ROOT}/decisions.tsv`);
+  if (
+    writeFile(
+      `${ROOT}/provenance.tsv`,
+      "book\tchapter\tscan\tleaves\tprinted_pages\tdate\tmethod\n" +
+        prov.map((r) => r.join("\t") + "\n").join("")
+    )
+  ) {
+    say(`wrote ${ROOT}/provenance.tsv`);
+  }
+}
+
+/** `provenance`: rows (book chapter scan leaves pages dates methods) per Swete chapter. */
+function provenance(info: Info, run: readonly LeafPage[]): string[][] {
+  // (chapter . leaf) for each chapter with text on each page.
+  const byChapter: [string | number, number][] = [];
+  let ch: string | number | null = null;
+  for (const [leaf, page] of run) {
+    const starts = page.lines.flatMap(([, l]) =>
+      lineItems(l).flatMap((it) => (typeof it !== "string" && it.k === "chapter" ? [it.n] : []))
+    );
+    const textFirst = page.lines.length > 0 && !page.lines[0][1].startsWith("{C");
+    const chs = [...(ch !== null && textFirst ? [ch] : []), ...starts];
+    if (starts.length) ch = starts[starts.length - 1];
+    for (const c of chs) byChapter.push([c, leaf]);
+  }
+  const uniq = <T>(xs: T[]) => xs.filter((x, i) => xs.indexOf(x) === i);
+  const chapters = uniq(byChapter.map((p) => p[0]));
+  return chapters.map((c) => {
+    const leaves = uniq(byChapter.filter((p) => p[0] === c).map((p) => p[1]));
+    const pages = leaves.map((l) => assv(run, l) as Page);
+    const field = (k: 0 | 1) =>
+      uniq(
+        pages.flatMap((p) => {
+          const d = pageHeader(p, "done");
+          return d && d.length >= 2 ? [String(d[k])] : [];
+        })
+      ).join(",");
+    const ns = pages.map((p) => {
+      const scan = pageHeader(p, "scan");
+      const printed = scan ? (scan[2] as string | null) : null;
+      return printed === null ? null : stringToNumber(printed);
+    });
+    return [
+      info.book,
+      String(c),
+      info.scan,
+      leavesText(leaves, info.step),
+      ns.every((n) => n !== null) ? leavesText(ns as number[], info.step) : "?",
+      field(0),
+      field(1),
+    ];
+  });
+}
+
+// ---- main ----------------------------------------------------------------------
+
+function main(args: string[]): void {
+  const [cmd, ...rest] = args;
+  if (args.length === 0 || (args.length === 1 && ["-h", "--help", "help"].includes(cmd))) {
+    (args.length === 0 ? err : out).push(usage());
+    throw new Exit(args.length === 0 ? 2 : 0);
+  }
+  const n = rest.length;
+  if (cmd === "box" && n >= 2) return cmdBox(rest[0], rest[1], rest.slice(2));
+  if (cmd === "strips" && n === 2) return cmdStrips(rest[0], rest[1]);
+  if (cmd === "collate" && n === 2) return cmdCollate(rest[0], rest[1]);
+  if (cmd === "decide" && n >= 4) {
+    if (n > 5) die("decide takes BOOK LEAF ROWS@REV BASIS [CHOSEN]; quote BASIS");
+    return cmdDecide(rest[0], rest[1], rest[2], rest[3], rest.slice(4));
+  }
+  if (cmd === "flag" && n === 5) return cmdFlag(rest[0], rest[1], rest[2], rest[3], rest[4]);
+  if (cmd === "zoom" && n >= 2) return cmdZoom(rest[0], rest[1], rest.slice(2));
+  if (cmd === "done" && n === 2) return cmdDone(rest[0], rest[1]);
+  if (cmd === "status" && n >= 1) {
+    if (n !== 1 && n !== 3) die("status takes BOOK, or BOOK FIRST LAST");
+    return cmdStatus(rest[0], rest.slice(1));
+  }
+  if (cmd === "merge" && n === 0) return cmdMerge();
+  err.push(`${PROGRAM}: unknown command or wrong arguments: ${args.join(" ")}\n\n`);
+  err.push(usage());
+  throw new Exit(2);
+}
+
+/**
+ * Run the command with ARGS (as given after `npm run gsb:swete --`) under
+ * the current directory: what it printed and its exit code.
+ */
+export function swete(args: string[]): SweteResult {
+  out = [];
+  err = [];
+  let code = 0;
+  try {
+    main(args);
+  } catch (e) {
+    if (!(e instanceof Exit)) throw e;
+    code = e.code;
+  }
+  return { stdout: out.join(""), stderr: err.join(""), code };
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  process.chdir(join(dirname(fileURLToPath(import.meta.url)), "..", ".."));
+  const { stdout, stderr, code } = swete(process.argv.slice(2));
+  process.stdout.write(stdout);
+  process.stderr.write(stderr);
+  process.exitCode = code;
+}
