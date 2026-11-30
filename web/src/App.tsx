@@ -79,12 +79,11 @@ export function App({ stats }: { stats: Stats }) {
       <main id="main">
         <div className="hero">
           <p className="eyebrow">The Greek Source Bible</p>
-          <h1>The whole Bible, translated from Greek, and given away.</h1>
+          <h1>The Septuagint, translated from Greek, and given away.</h1>
           <p className="lede">
-            A new English Bible made only from Greek: the Old Testament from the Septuagint, the New
-            Testament from the Greek New Testament, under one vocabulary. Every English word traces
-            back to its Greek word, every decision is written down, and all of it is in the public
-            domain.
+            A new English translation of the Greek Old Testament, made from our own transcription of
+            the Greek under one consistent vocabulary. Every English word traces back to its Greek
+            word, every decision is written down, and all of it is in the public domain.
           </p>
           <p className="actions">
             <a className="button primary" href={LINKS.genesis}>
@@ -115,16 +114,14 @@ export function App({ stats }: { stats: Stats }) {
 
         <Section id="why" title="Why do this?">
           <p>
-            The apostles wrote in Greek, and when they quoted the Old Testament they most often
-            quoted it in Greek, from the Septuagint. Most English Bibles translate the Old Testament
-            from Hebrew and the New from Greek, so a quotation and its source often read differently
-            in English even where the apostle's Greek is word for word the same.
+            The Septuagint is the Greek translation of the Hebrew Scriptures, made in the centuries
+            before Christ. It was the Bible of Greek-speaking Jews and of the early church, and it
+            often reads differently from the Hebrew text that most English Old Testaments translate.
           </p>
           <p>
-            The Greek Source Bible translates the whole Bible from Greek: the Old Testament from the
-            Septuagint and the New Testament from the Greek New Testament, under one consistent
-            vocabulary. Where the New Testament's Greek matches the Septuagint, our English matches.
-            Where an apostle's wording differs, our English shows that too.
+            The Greek Source Bible translates the Septuagint into English from the Greek alone,
+            under one consistent vocabulary: each Greek word, in each of its senses, has one English
+            gloss, so the same Greek reads the same in English wherever it occurs.
           </p>
           <p>
             Modern English translations of the Septuagint are copyrighted. The public-domain ones
@@ -221,8 +218,8 @@ export function App({ stats }: { stats: Stats }) {
             <li>
               <h3>Heard as it sounded</h3>
               <p>
-                Every word can be heard in the Greek of the first century AD, the Koine of the
-                apostles, from pronunciation rules anyone can check.
+                Every word can be heard as it sounded in the first century AD, in the Koine Greek
+                the Septuagint was read in, from pronunciation rules anyone can check.
               </p>
             </li>
           </ol>
@@ -271,7 +268,7 @@ export function App({ stats }: { stats: Stats }) {
                   <th scope="row">Scope</th>
                   <td>Old Testament only</td>
                   <td>Old Testament only</td>
-                  <td>Old and New Testaments in one translation</td>
+                  <td>The whole Septuagint, deuterocanonical books included</td>
                 </tr>
                 <tr>
                   <th scope="row">Greek base</th>
@@ -320,10 +317,6 @@ export function App({ stats }: { stats: Stats }) {
               copyrighted Göttingen editions.
             </li>
             <li>
-              The New Testament base is Nestle 1904, with the longer readings of the Textus Receptus
-              restored and marked.
-            </li>
-            <li>
               The translation is drafted with AI assistance and reviewed by the owner. Verses not
               yet reviewed are marked <i>draft</i>.
             </li>
@@ -343,12 +336,8 @@ export function App({ stats }: { stats: Stats }) {
               transcription is dedicated to the public domain (CC0).
             </li>
             <li>
-              <b>New Testament:</b> Eberhard Nestle's 1904 Greek New Testament (public domain), with
-              the biblicalhumanities.org morphology (CC0).
-            </li>
-            <li>
-              <b>Restored readings:</b> Scrivener's 1894 Textus Receptus (public domain); accents
-              for restored words from the Robinson-Pierpont Byzantine text (public domain).
+              <b>Lemmas and grammar:</b> the CC0 morphology published by biblicalhumanities.org, for
+              the word forms it covers, and our own analysis for the rest.
             </li>
             <li>
               <b>Glosses:</b> the Dodson Greek Lexicon (public domain) and Strong's Greek dictionary

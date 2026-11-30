@@ -1,11 +1,10 @@
 # OpenLXX
 
-The Greek Source Bible (GSB): a new English Bible translated only from Greek,
-the Old Testament from the Septuagint (our own transcription of Swete's
-edition) and the New Testament from Nestle 1904, with every Greek word tagged
-and every translation decision recorded. It will be served at
-[openlxx.org](https://openlxx.org) ([openseptuagint.org](https://openseptuagint.org)
-redirects there).
+The Greek Source Bible (GSB): a new English translation of the Septuagint, the
+Greek Old Testament, made from our own transcription of Swete's edition, with
+every Greek word tagged and every translation decision recorded. It will be
+served at [openlxx.org](https://openlxx.org)
+([openseptuagint.org](https://openseptuagint.org) redirects there).
 
 This repository is being migrated from
 [jamesaorson/ursinia](https://github.com/jamesaorson/ursinia), where the
