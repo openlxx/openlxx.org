@@ -1,7 +1,7 @@
 // The scripted literal layer's data: the concordance senses with the
 // generator's optional fields, the form analyses (data/literal/forms/*.tsv),
-// the overrides and pinned verses (data/literal/overrides/*.scm), the fixed
-// phrases (data/literal/phrases.scm), the New Testament readings of a form,
+// the overrides and pinned verses (data/literal/overrides/*.yaml), the fixed
+// phrases (data/literal/phrases.yaml), the New Testament readings of a form,
 // and the chapter names of the generated files. Part of the port of
 // scripts/lib/gsb-literal.scm in jamesaorson/ursinia (see ./literal.ts for how
 // the port is split); messages must stay identical, with the data's
@@ -353,13 +353,13 @@ export function literalFormRows(): { rows: FormRow[]; problems: string[] } {
 }
 
 /**
- * `literal-override-forms`: every form of data/literal/overrides/*.scm as
+ * `literal-override-forms`: every entry of data/literal/overrides/*.yaml as
  * [path, form], and problems with their shape.
  */
 export function literalOverrideForms(): { forms: [string, Datum[]][]; problems: string[] } {
   const problems: string[] = [];
   const forms: [string, Datum[]][] = [];
-  for (const path of literalFiles("overrides", ".scm")) {
+  for (const path of literalFiles("overrides", ".yaml")) {
     for (const f of readForms(path)) {
       if (isPair(f) && isSym(f[0], "word") && f.length >= 2 && typeof f[1] === "string") {
         forms.push([path, f]);
@@ -377,9 +377,9 @@ export function literalOverrideForms(): { forms: [string, Datum[]][]; problems: 
   return { forms, problems };
 }
 
-/** `literal-phrase-forms`: the forms of data/literal/phrases.scm (none if absent). */
+/** `literal-phrase-forms`: the entries of data/literal/phrases.yaml (none if absent). */
 export function literalPhraseForms(): Datum[] {
-  const p = LITERAL_DIR + "/phrases.scm";
+  const p = LITERAL_DIR + "/phrases.yaml";
   return existsSync(p) ? readForms(p) : [];
 }
 
