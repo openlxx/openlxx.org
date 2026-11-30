@@ -1,0 +1,5100 @@
+# yaml-language-server: $schema=../../schema/overrides.schema.json
+# Per-word overrides and pinned verses for Jeremiah (gsb/literal/README.md).
+# - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
+#   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
+
+- word: "jer.20.2#9"
+  sense: trapdoor
+  why: "καταράκτην here is the place of confinement in the temple gate, not the Leviticus bird (the shared form row says cormorant)."
+- word: "jer.29.26#32"
+  sense: trapdoor
+  why: "καταράκτην beside ἀπόκλεισμα, the place of confinement, not the Leviticus bird (the shared form row says cormorant)."
+# Jeremiah 14-17
+- word: "jer.14.4#7"
+  sense: because
+  why: "ὅτι gives the reason the works failed: no rain."
+- word: "jer.14.4#9"
+  before: "[there]"
+  why: "οὐκ ἦν ὑετός: existential; \"because was not rain\" does not read."
+- word: "jer.14.5#8"
+  sense: because
+  why: "ὅτι gives the reason, as 14:4."
+- word: "jer.14.5#10"
+  before: "[there]"
+  why: "οὐκ ἦν βοτάνη: existential, as 14:4."
+- word: "jer.14.6#12"
+  sense: because
+  why: "ὅτι gives the reason, as 14:4."
+- word: "jer.14.6#14"
+  before: "[there]"
+  why: "οὐκ ἦν χόρτος: existential, as 14:4."
+- word: "jer.14.7#7"
+  sense: do
+  why: "ποίησον ἡμῖν: act, \"do\" to us, with no object made."
+- word: "jer.14.7#11"
+  sense: because
+  why: "ὅτι gives the reason for the plea."
+- word: "jer.14.7#12"
+  after: "[are]"
+  why: "πολλαὶ αἱ ἁμαρτίαι ἡμῶν: verbless, \"many our sins\" does not read."
+- word: "jer.14.7#18"
+  sense: because
+  why: "ὅτι gives the reason: we sinned against you."
+- word: "jer.14.8#12"
+  sense: as-it-were
+  why: "ὡσεὶ πάροικος: a comparison, not \"about\" (approximately)."
+- word: "jer.14.9#22"
+  english: "has been called upon"
+  why: "τὸ ὄνομά σου ἐπικέκληται ἐφ’ ἡμᾶς: a true passive, as 2 Chr 7:14; ἐπικαλέω's (voice middle) made the perfect active, \"your name has called upon\"."
+- word: "jer.14.12#1"
+  sense: because
+  why: "ὅτι gives the reason not to pray (14:11)."
+- word: "jer.14.12#19"
+  sense: because
+  why: "ὅτι gives the reason God will not accept them."
+- word: "jer.14.13#21"
+  sense: because
+  why: "ὅτι in the prophets' words gives the reason: I will give peace."
+- word: "jer.14.14#26"
+  sense: because
+  why: "ὅτι gives the reason God did not send them."
+- word: "jer.14.17#13"
+  tag: "N-GSF"
+  why: "δάκρυα ἡμέρας καὶ νυκτός: genitive of time beside νυκτός, \"of day\", not the accusative plural \"days\"."
+- word: "jer.14.17#19"
+  sense: because
+  why: "ὅτι gives the reason for the tears."
+- word: "jer.14.18#20"
+  sense: because
+  why: "ὅτι gives the reason (priest and prophet went away)."
+- word: "jer.14.19#27"
+  subject: ""
+  before: "[there]"
+  why: "οὐκ ἦν ἀγαθά: ἀγαθά is the subject; \"he/she/it was not good\" named a wrong subject."
+- word: "jer.14.19#28"
+  after: "[things]"
+  why: "ἀγαθά, substantive neuter plural: \"[there] was not good\" does not read."
+- word: "jer.14.20#5"
+  tag: "N-APF"
+  why: "ἁμαρτήματα ἡμῶν, ἀδικίας πατέρων ἡμῶν: accusative plural object in apposition, not the genitive \"of unrighteousness\"."
+- word: "jer.15.6#2"
+  english: "turned back from"
+  why: "σὺ ἀπεστράφης με: the passive deponent with an accusative, you turned away from me; \"You turned me back\" made Jeremiah's people the actor on God."
+- word: "jer.15.8#18"
+  english: "her/it"
+  why: "ἐπ’ αὐτήν: the mother (μητέρα); the rule took the nearest thing (ταλαιπωρίαν/μεσημβρίᾳ): open form."
+- word: "jer.15.10#21"
+  sense: anyone
+  why: "οὔτε ὠφέλησέν με οὐδείς: the doubled negation; \"nor no one availed me\" cancels it in English."
+- word: "jer.15.12#1"
+  sense: question
+  why: "Εἰ γνωσθήσεται σίδηρος;: εἰ opening a direct question, not \"if\"."
+- word: "jer.15.12#9"
+  before: "[is]"
+  why: "καὶ περιβόλαιον χαλκοῦν ἡ ἰσχύς σου: verbless, does not read without it."
+- word: "jer.15.14#14"
+  sense: because
+  why: "ὅτι gives the reason (fire kindled out of my fury)."
+- word: "jer.15.15#18"
+  tag: "V-2AAI-1S"
+  why: "γνῶθι ὡς ἔλαβον περὶ σοῦ ὀνειδισμόν: Jeremiah speaks of himself (μου, με before), first singular."
+- word: "jer.15.16#21"
+  sense: because
+  why: "ὅτι gives the reason for the joy: your name is called upon me."
+- word: "jer.15.16#22"
+  english: "has been called upon"
+  why: "ἐπικέκληται τὸ ὄνομά σου ἐπ’ ἐμοί: a true passive, as 14:9."
+- word: "jer.15.17#13"
+  sense: by
+  why: "κατὰ μόνας: \"by [myself] alone\", as Gen 32:16."
+- word: "jer.15.17#14"
+  before: "[myself]"
+  why: "κατὰ μόνας does not read as \"by alone\"; the speaker is first person (ἐκαθήμην)."
+- word: "jer.15.17#16"
+  sense: because
+  why: "ὅτι gives the reason he sat alone."
+- word: "jer.15.18#11"
+  before: "[is]"
+  why: "ἡ πληγή μου στερεά: verbless, \"My plague solid\" does not read."
+- word: "jer.16.3#1"
+  sense: because
+  why: "ὅτι gives the reason for 16:1-2."
+- word: "jer.16.4#16"
+  subject: "they"
+  why: "εἰς παράδειγμα ... ἔσονται: the rule gave the verb no pronoun after the fronted phrase (\"into model ... will be\"); they, as the verbs before."
+- word: "jer.16.5#18"
+  sense: because
+  why: "ὅτι gives the reason not to mourn."
+- word: "jer.16.7#12"
+  before: "[one]"
+  why: "ἐπὶ τεθνηκότι: substantive participle with no article; \"upon having died\" does not read."
+- word: "jer.16.7#15"
+  english: "him/it"
+  why: "ποτιοῦσιν αὐτόν: the mourner; the rule took the nearest thing (παράκλησιν/πένθει): open form."
+- word: "jer.16.9#10"
+  sense: dissolve
+  why: "καταλύω ... φωνὴν χαρᾶς: I put an end to the voice of joy, not \"lodge\"."
+- word: "jer.16.10#26"
+  after: "[is]"
+  why: "τίς ἡ ἀδικία ἡμῶν;: verbless τίς question with a nominative (rule fault, as 1 Kgdms 4:6)."
+- word: "jer.16.10#31"
+  after: "[is]"
+  why: "τίς ἡ ἁμαρτία ἡμῶν: as #26."
+- word: "jer.16.15#10"
+  sense: land
+  why: "ἀπὸ γῆς βορρᾶ: one land, the north country, \"land\"."
+- word: "jer.16.15#17"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "πασῶν τῶν χωρῶν οὗ ἐξώσθησαν ἐκεῖ: οὗ the adverb \"where\" with ἐκεῖ, not the relative."
+- word: "jer.16.17#1"
+  sense: because
+  why: "ὅτι gives the reason for 16:16."
+- word: "jer.16.17#5"
+  before: "[are]"
+  why: "οἱ ὀφθαλμοί μου ἐπὶ πάσας τὰς ὁδοὺς αὐτῶν: verbless, does not read."
+- word: "jer.16.19#2"
+  after: "[are]"
+  why: "σὺ ἰσχύς μου καὶ βοηθία μου ...: verbless, \"you my strength\" does not read."
+- word: "jer.16.19#33"
+  before: "[there]"
+  why: "οὐκ ἔστιν ἐν αὐτοῖς ὠφέλημα: existential; \"is not in them gain\" does not read."
+- word: "jer.16.20#1"
+  sense: question
+  why: "εἰ opening a direct question (ending in ;), not a condition."
+- word: "jer.16.21#24"
+  after: "[is]"
+  why: "ὄνομά μοι Κύριος: verbless, \"that name to me [the] Lord\" does not read."
+- word: "jer.17.5#1"
+  after: "[is]"
+  why: "Ἐπικατάρατος ὁ ἄνθρωπος: verbless, \"Cursed the human\" does not read as a sentence."
+- word: "jer.17.6#2"
+  subject: "he/she/it"
+  why: "καὶ ἔσται ὡς ἡ ἀγριομυρίκη: the man of 17:5 will be like the tamarisk, not the impersonal \"it will be\"; open pronoun."
+- word: "jer.17.6#26"
+  sense: which
+  why: "ἥτις after γῇ: a thing, \"which\"."
+- word: "jer.17.7#2"
+  after: "[is]"
+  why: "εὐλογημένος ὁ ἄνθρωπος: verbless, as 17:5."
+- word: "jer.17.8#2"
+  subject: "he/she/it"
+  why: "καὶ ἔσται ὡς ξύλον: the man of 17:7, not the impersonal \"it\" (as 17:6)."
+- word: "jer.17.8#20"
+  subject: ""
+  before: "[there]"
+  why: "ἔσται ἐπ’ αὐτῷ στελέχη ἀλσώδη: existential; the stems are the subject."
+- word: "jer.17.9#1"
+  after: "[is]"
+  why: "βαθεῖα ἡ καρδία: verbless, \"Deep the heart\" does not read."
+- word: "jer.17.10#1"
+  after: "[am]"
+  why: "ἐγὼ Κύριος ἐτάζων καρδίας: verbless, does not read without it."
+- word: "jer.17.10#4"
+  tag: "N-APF"
+  why: "ἐτάζων καρδίας: the accusative plural object, \"hearts\", not \"of heart\" (parallel νεφρούς)."
+- word: "jer.17.12#3"
+  after: "[is]"
+  why: "Θρόνος δόξης ὑψωμένος ἁγίασμα ἡμῶν: verbless, does not read without it."
+- word: "jer.17.13#14"
+  sense: because
+  why: "ὅτι gives the reason for the shame."
+- word: "jer.17.14#10"
+  sense: because
+  why: "ὅτι gives the reason for the plea."
+- word: "jer.17.16#24"
+  english: "are"
+  why: "τὰ ἐκπορευόμενα ... ἐστιν: neuter plural subject, plural English verb (README); the rule gave \"is\"."
+- word: "jer.17.21#19"
+  tag: "V-PNM-2P"
+  why: "καὶ μὴ ἐκπορεύεσθε: a command between μὴ αἴρετε and μὴ ἐκφέρετε, not the statement \"you do not go out\"."
+- word: "jer.17.22#14"
+  sense: any
+  why: "πᾶν ἔργον οὐ ποιήσετε: the negated singular πᾶς, \"any work\" (the rule covers it only after the negation)."
+- word: "jer.17.26#16"
+  sense: land
+  why: "ἐκ γῆς πεδινῆς: one region, the lowland, \"land\"."
+- word: "jer.16.3#12"
+  english: "the [ones]"
+  why: "τῶν θυγατέρων τῶν γεννωμένων: the attributive participle of the sons and daughters; \"the daughters of the [ones] being begotten\" made them the daughters of others."
+- verse: "jer.14.16"
+  why: "καὶ οὐκ ἔσται ὁ θάπτων αὐτούς: the articular participle subject moved without its object (rule fault .70 (1)), \"the [one] burying will not be them\"; existential, \"[there] will not be the [one] burying them\"."
+  literal:
+    - ["and", 1]
+    - ["the people", 2, 3]
+    - ["to which", 4]
+    - ["they", 5]
+    - ["prophesy", [6, prophesy, "προφητεύω"]]
+    - ["to them,", 7]
+    - ["and", 8]
+    - ["will be", 9]
+    - ["thrown", [10, throw, "ῥίπτω"]]
+    - ["in", 11]
+    - ["the ways", 12, 13]
+    - ["of Jerusalem", 14]
+    - ["from", 15]
+    - ["face", 16]
+    - ["of knife", 17]
+    - ["and", 18]
+    - ["the famine,", 19, [20, famine, "λιμός"]]
+    - ["and", 21]
+    - ["[there]"]
+    - ["will not be", 22, 23]
+    - ["the [one] burying", 24, [25, bury, "θάπτω"]]
+    - ["them,", 26]
+    - ["and", 27]
+    - ["their", 30]
+    - ["women", [28, absorbed], 29]
+    - ["and", 31]
+    - ["their", 34]
+    - ["sons", [32, absorbed], 33]
+    - ["and", 35]
+    - ["their", 38]
+    - ["daughters,", [36, absorbed], 37]
+    - ["and", 39]
+    - ["I will pour out", 40]
+    - ["upon", 41]
+    - ["them", 42]
+    - ["their", 45]
+    - ["bad.", [43, absorbed], 44]
+- verse: "jer.14.22"
+  why: "μὴ ἔστιν ... ὑετίζων: existential, the participle is the subject, not \"he\"; οὐχὶ σὺ εἶ αὐτός; is a question expecting yes, but οὐχί with σύ between stayed \"No\" (rule fault .66 (3)), a denial. ὅτι gives the reason."
+  literal:
+    - ["is", [1, question], 2]
+    - ["[there]"]
+    - ["in", 3]
+    - ["idols", [4, idol, "εἴδωλον"]]
+    - ["of the nations", 5, 6]
+    - ["[one]"]
+    - ["sending rain?", [7, send-rain, "ὑετίζω"]]
+    - ["And", 8]
+    - ["if", 9]
+    - ["the heaven", 10, 11]
+    - ["will give", 12]
+    - ["its", 14]
+    - ["satiety?", 13]
+    - ["Are", 17]
+    - ["you", 16]
+    - ["not", [15, not]]
+    - ["he?", 18]
+    - ["And", 19]
+    - ["we will wait", [20, wait, "ὑπομένω"]]
+    - ["you,", 21]
+    - ["Lord,", 22]
+    - ["because", [23, because]]
+    - ["you", 24]
+    - ["made", 25]
+    - ["all", 26]
+    - ["these.", 27]
+- verse: "jer.16.14"
+  why: "Ζῇ Κύριος ὁ ἀναγαγὼν ... ἐκ γῆς Αἰγύπτου: the articular participle moved with the subject but left its phrase behind (rule fault .70 (1)), \"[the] Lord ... lives out of land of Egypt\", false; the participle phrase kept after \"lives\" as in 16:15."
+  literal:
+    - ["Because of", [1, because-of]]
+    - ["this", 2]
+    - ["behold", [3, behold]]
+    - ["days", 4]
+    - ["come,", 5]
+    - ["[the]"]
+    - ["Lord", 7]
+    - ["says,", 6]
+    - ["and", 8]
+    - ["they will not say", 9, [10, say, "λέγω"]]
+    - ["further,", 11]
+    - ["[The]"]
+    - ["Lord", 13]
+    - ["lives,", 12]
+    - ["the [one] having led up", 14, 15]
+    - ["the sons", 16, 17]
+    - ["of Israel", 18]
+    - ["out of", 19]
+    - ["land", [20, land]]
+    - ["of Egypt,", 21]
+- verse: "jer.17.18"
+  why: "καταισχυνθήτωσαν οἱ διώκοντές με: the articular participle subject moved without its object (rule fault .70 (1)), \"be put to shame me\"; πτοηθείησαν αὐτοί: the subject of the optative is \"they\", not \"them\"."
+  literal:
+    - ["Let", [1, put-to-shame, "καταισχύνω"]]
+    - ["the [ones] pursuing", 2, 3]
+    - ["me", 4]
+    - ["be put to shame,", {cont: 1}]
+    - ["and", 5]
+    - ["I", 8]
+    - ["may not be put to shame;", 6, [7, put-to-shame, "καταισχύνω"]]
+    - ["may", [9, terrify, "πτοέω"]]
+    - ["they", 10]
+    - ["be terrified,", {cont: 9}]
+    - ["and", 11]
+    - ["I", 14]
+    - ["may not be terrified;", 12, [13, terrify, "πτοέω"]]
+    - ["bring on", [15, bring-on, "ἐπάγω"]]
+    - ["upon", 16]
+    - ["them", 17]
+    - ["evil", [19, evil, "πονηρός"]]
+    - ["day,", 18]
+    - ["twofold", [20, twofold, "δισσός"]]
+    - ["crushing", 21]
+    - ["crush", [22, crush, "συντρίβω"]]
+    - ["them.", 23]
+# Jeremiah 50
+- word: "jer.50.1#3"
+  english: "which"
+  why: "ὃν agrees with Λόγος, the word spoken; the rule took the nearer Κυρίου (a person) and gave \"whom\", making the Lord what was spoken."
+- word: "jer.50.3#5"
+  tag: "N-NSN"
+  why: "ἔθνος is the subject of ἀνέβη (\"nation went up upon her\"); read as accusative it gave \"he/she/it went up upon her nation\"."
+- word: "jer.50.4#21"
+  sense: same
+  english: "same"
+  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), not the pronoun \"it\" (as Gen 29:2, Exod 26:9)."
+- word: "jer.50.5#3"
+  subject: "they"
+  why: "ἕως Σειών is \"until Zion\", not the subject of the plural ἐρωτήσουσιν: without the pronoun Zion read as the one asking."
+- word: "jer.50.7#11"
+  sense: not
+  why: "Μὴ ἀνῶμεν αὐτούς: hortatory first plural, \"let us not spare them\" (as Deut 5:25); the rule read it as \"lest\"."
+- word: "jer.50.7#16"
+  tag: "V-2AAI-3P"
+  why: "ἀνθ’ ὧν ἥμαρτον: the enemies speak of the people (αὐτούς), \"they sinned\", not \"I\"."
+- word: "jer.50.9#10"
+  sense: land
+  why: "ἐκ γῆς βορρᾶ: one region, the land of the north."
+- word: "jer.50.13#10"
+  sense: all
+  why: "ἔσται εἰς ἀφανισμὸν πᾶσα: πᾶσα stands alone for the whole city, \"all\", not \"every\"."
+- word: "jer.50.15#24"
+  english: "her/it"
+  why: "ἐκδικεῖτε ἐπ’ αὐτήν: Babylon, as in αὐτῇ after it; the rule took the nearer ἐκδίκησις (\"upon it\", the vengeance). Open form."
+- word: "jer.50.16#18"
+  english: "his/its"
+  why: "ἕκαστος εἰς τὸν λαὸν αὐτοῦ: each one's own people; the rule took λαός (\"its people\"). Open form."
+- word: "jer.50.16#25"
+  english: "his/its"
+  why: "ἕκαστος εἰς τὴν γῆν αὐτοῦ: each one's own land, as #18. Open form."
+- word: "jer.50.17#3"
+  before: "[is]"
+  why: "Πρόβατον πλανώμενον Ἰσραήλ: verbless; \"Sheep wandering Israel\" reads as sheep wandering over Israel."
+- word: "jer.50.18#10"
+  english: "the [one]"
+  why: "ἐπὶ τὸν Βαβυλῶνος: article + genitive with no noun, \"the [one] of Babylon\" (README); the rule left the article unrendered, \"upon of Babylon\"."
+- word: "jer.50.25#13"
+  after: "[is]"
+  why: "ὅτι ἔργον τῷ κυρίῳ θεῷ: verbless clause; \"that work to the Lord God\" does not read."
+- word: "jer.50.34#5"
+  before: "[is]"
+  why: "ὁ λυτρούμενος αὐτοὺς ἰσχυρός: verbless predicate; \"the [one] redeeming them strong\" does not read."
+- word: "jer.50.34#17"
+  sense: remove
+  why: "ὅπως ἐξάρῃ τὴν γῆν: in this judgment on Babylon's inhabitants, \"remove the land\", not \"uplift\" (the Phase 1 row was unsure)."
+- word: "jer.50.34#19"
+  sense: land
+  why: "τὴν γῆν: Babylon's land, beside τοῖς κατοικοῦσι Βαβυλῶνα."
+- word: "jer.50.36#5"
+  english: "her/its"
+  why: "τοὺς μαχητὰς αὐτῆς: Babylon's fighters; the rule took the nearer μάχαιραν (\"its\"). Open form."
+- word: "jer.50.38#8"
+  sense: land
+  why: "γῆ τῶν γλυπτῶν: one land, the land of carved images."
+- word: "jer.50.39#4"
+  tag: "N-NPN"
+  why: "ἰνδάλματα is the subject of κατοικήσουσιν; read as accusative it gave \"they will reside phantoms\"."
+- word: "jer.50.39#17"
+  sense: any-longer
+  why: "οὐ μὴ κατοικηθῇ οὐκέτι: the Greek doubles the negation; \"not at all ... no longer\" would cancel it."
+- word: "jer.50.44#23"
+  after: "[is]"
+  why: "τίς ὥσπερ ἐγώ; verbless τίς question (the rule supplies [is] only for τί/τίνος)."
+- word: "jer.50.44#24"
+  sense: just-as
+  why: "τίς ὥσπερ ἐγώ: a plain comparison; \"as if I\" reads counterfactual."
+- word: "jer.50.44#31"
+  after: "[is]"
+  why: "τίς οὗτος ποιμήν: verbless τίς question."
+- word: "jer.50.3#1"
+  sense: because
+  why: "ὅτι gives the reason for the proclamation of 50:2."
+- word: "jer.50.9#1"
+  sense: because
+  why: "ὅτι gives the reason to flee (50:8)."
+- word: "jer.50.11#1"
+  sense: because
+  why: "ὅτι gives the reason for the mother's shame (50:12)."
+- word: "jer.50.15#17"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.50.20#25"
+  sense: because
+  why: "ὅτι gives the reason the sins are not found."
+- word: "jer.50.24#13"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.50.25#12"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.50.26#1"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.50.27#12"
+  sense: because
+  why: "ὅτι gives the reason for the woe."
+- word: "jer.50.29#28"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.50.31#9"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.50.33#19"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.50.38#7"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.50.44#10"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.50.44#22"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.50.46#1"
+  sense: because
+  why: "ὅτι gives the reason."
+- verse: "jer.50.21"
+  why: "ἐκδίκησον μάχαιρα: the sword is addressed (vocative); \"avenge knife\" read it as the object. A (tag \"N-VSF\") override does not open the address."
+  literal:
+    - ["Bitterly", 1]
+    - ["mount", [2, mount, "ἐπιβαίνω"]]
+    - ["upon", 3]
+    - ["her/it", 4]
+    - ["and", 5]
+    - ["upon", 6]
+    - ["the [ones] residing", 7, 8]
+    - ["upon", 9]
+    - ["her/it;", 10]
+    - ["avenge,", 11]
+    - ["knife,", 12]
+    - ["and", 13]
+    - ["obliterate,", [14, obliterate, "ἀφανίζω"]]
+    - ["[the]"]
+    - ["Lord", 16]
+    - ["says,", 15]
+    - ["and", 17]
+    - ["make", 18]
+    - ["according to", 19]
+    - ["all", 20]
+    - ["as many as", 21]
+    - ["I command", 22]
+    - ["you.", 23]
+- verse: "jer.50.23"
+  why: "πῶς ἐκλάσθη καὶ συνετρίβη ἡ σφῦρα: one subject for both verbs; the rules gave the first its own \"he/she/it\" (rule fault ursinia-vff.70 (5), two καί-joined verbs before a shared subject)."
+  literal:
+    - ["How", 1]
+    - ["was", [2, break, "κλάω"]]
+    - ["the hammer", 5, [6, hammer, "σφῦρα"]]
+    - ["of all", 7]
+    - ["the earth", 8, 9]
+    - ["broken", {cont: 2}]
+    - ["and", 3]
+    - ["crushed?", [4, crush, "συντρίβω"]]
+    - ["How", 10]
+    - ["did", 11]
+    - ["Babylon", 14]
+    - ["come to be", {cont: 11}]
+    - ["into", 12]
+    - ["obliteration", [13, obliteration, "ἀφανισμός"]]
+    - ["in", 15]
+    - ["nations?", 16]
+- verse: "jer.50.28"
+  why: "παρὰ Κυρίου θεοῦ ἡμῶν: \"from [the] Lord our God\"; the rules gave \"[the] Lord of our God\" (rule fault ursinia-vff.67 (3))."
+  literal:
+    - ["Voice", 1]
+    - ["of fleeing", [2, flee, "φεύγω"]]
+    - ["and", 3]
+    - ["of escaping", [4, escape, "ἀνασῴζω"]]
+    - ["out of", 5]
+    - ["land", [6, land]]
+    - ["of Babylon,", 7]
+    - ["of declaring", [8, infinitive], 9]
+    - ["into", 10]
+    - ["Zion", [11, name, "Σειών"]]
+    - ["the vengeance", 12, 13]
+    - ["from", [14, from]]
+    - ["[the]"]
+    - ["Lord", 15]
+    - ["our", 17]
+    - ["God.", 16]
+- verse: "jer.50.32"
+  why: "ὁ ἀνιστῶν αὐτήν: the participle's object moves with it (rule fault ursinia-vff.70 (1)), \"will not be it\" made the pronoun a predicate; ἀνίστημι transitive, set up. αὐτῆς (twice) is Babylon, the rule took ὕβρις (\"its\"): open form."
+  literal:
+    - ["and", 1]
+    - ["your", 5]
+    - ["insolence", [3, absorbed], [4, insolence, "ὕβρις"]]
+    - ["will be weak", [2, be-weak, "ἀσθενέω"]]
+    - ["and", 6]
+    - ["will fall,", 7]
+    - ["and", 8]
+    - ["the [one] setting", 11, [12, set-up, "ἀνίστημι"]]
+    - ["her/it", 13]
+    - ["up", {cont: 12}]
+    - ["will not be;", 9, 10]
+    - ["and", 14]
+    - ["I will set alight", [15, set-alight, "ἀνάπτω"]]
+    - ["fire", 16]
+    - ["in", 17]
+    - ["her/its", 20]
+    - ["thicket,", [18, absorbed], [19, thicket, "δρυμός"]]
+    - ["and", 21]
+    - ["he/she/it will devour", 22]
+    - ["all", 23]
+    - ["the round about", 24, 25]
+    - ["of her/it.", 26]
+- verse: "jer.50.37"
+  why: "τὸν σύμμικτον τὸν ἐν μέσῳ αὐτῆς: the substantive adjective \"the mixed [ones]\" (the mixed people) with its articular phrase; the rules moved the adjective past the phrase (\"the in [the] midst mixed of it\"). ὡσεὶ γυναῖκες a likeness (as-it-were). αὐτῆς is Babylon: open form."
+  literal:
+    - ["knife", 1]
+    - ["upon", 2]
+    - ["their", 5]
+    - ["combatants", [3, absorbed], [4, combatant, "μαχητής"]]
+    - ["and", 6]
+    - ["upon", 7]
+    - ["the mixed [ones]", 8, [9, mixed, "σύμμικτος"]]
+    - ["the [ones]", [10, attributive]]
+    - ["in [the] midst", 11, [12, midst]]
+    - ["of her/it,", 13]
+    - ["and", 14]
+    - ["they will be", 15]
+    - ["as it were", [16, as-it-were]]
+    - ["women;", 17]
+    - ["knife", 18]
+    - ["upon", 19]
+    - ["her/its", 22]
+    - ["treasures,", [20, absorbed], 21]
+    - ["and", 23]
+    - ["they will be dispersed", 24]
+- verse: "jer.50.43"
+  why: "ἤκουσεν βασιλεὺς Βαβυλῶνος: the genitive belongs to the subject, \"King of Babylon heard\"; ἀκούω's (genitive \"\") took it as the verb's object, \"King heard Babylon\" (rule fault: a genitive after a moved subject noun read as a genitive-object verb's object)."
+  literal:
+    - ["King", 2]
+    - ["of Babylon", 3]
+    - ["heard", 1]
+    - ["their", 6]
+    - ["hearing,", [4, absorbed], 5]
+    - ["and", 7]
+    - ["his", 11]
+    - ["hands", [9, absorbed], 10]
+    - ["were undone;", [8, undo, "παραλύω"]]
+    - ["affliction", 12]
+    - ["overcame", [13, overcome, "κατακρατέω"]]
+    - ["him,", 14]
+    - ["pangs", [15, pang, "ὠδίν"]]
+    - ["as", 16]
+    - ["of bearing.", [17, bear, "τίκτω"]]
+# Jeremiah 7-9
+- word: "jer.7.4#2"
+  tag: "V-2RAM-2P"
+  sense: rely
+  why: "μὴ πεποίθατε: a prohibition (perfect imperative, same form), \"do not rely\", as Ps 145:3; the indicative \"you have not relied\" is a statement for a command."
+- word: "jer.7.4#8"
+  sense: because
+  why: "ὅτι gives the reason for the warning."
+- word: "jer.7.10#15"
+  english: "has been called upon"
+  why: "τὸ ὄνομά μου ἐπικέκληται: a true passive, as 3 Kgdms 8:43; ἐπικαλέω's (voice middle) made the perfect active, the name the caller."
+- word: "jer.7.10#22"
+  tag: "V-2AAI-2P"
+  why: "καὶ εἴπατε after ἤλθετε καὶ ἔστητε: the aorist indicative \"you said\", not the imperative."
+- word: "jer.7.12#1"
+  sense: because
+  why: "ὅτι gives the reason (the proof from Shiloh)."
+- word: "jer.7.12#16"
+  tag: "ADV"
+  sense: formerly
+  why: "ἐκεῖ ἔμπροσθεν: the adverb of time, \"there formerly\", not the preposition \"ahead of\" (no object follows)."
+- word: "jer.7.14#6"
+  english: "has been called upon"
+  why: "As 7:10: the perfect passive."
+- word: "jer.7.14#19"
+  english: "to the"
+  why: "καὶ τῷ τόπῳ: the dative continues τῷ οἴκῳ, what is done to; with no helper \"the place\" read as the object of \"make\"."
+- word: "jer.7.14#30"
+  sense: unrendered
+  english: "to"
+  why: "τῇ Σηλώ: the article before a place name is unrendered (the sense is shiloh, not name, so the name-article rule missed it); the dative helper stays."
+- word: "jer.7.16#2"
+  english: "you,"
+  why: "Καὶ σὺ μὴ προσεύχου: σύ fronted before a prohibition; without the comma \"And you do not pray\" reads as a statement for a command."
+- word: "jer.7.16#11"
+  lemma: "ἀξιόω"
+  tag: "V-PAM-2S"
+  sense: beseech
+  why: "μὴ ἀξίου: the present imperative of ἀξιόω (contracted -οε), \"do not beseech\", not the adjective ἄξιος."
+- word: "jer.7.16#24"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.7.17#6"
+  sense: do
+  why: "τί ποιοῦσιν: what they do, not make."
+- word: "jer.7.19#7"
+  sense: not
+  why: "οὐχὶ ἑαυτούς: \"not themselves\" in the question, not the answer \"no\"."
+- word: "jer.7.22#1"
+  sense: because
+  why: "ὅτι gives the reason for the command of 7:21."
+- word: "jer.7.22#15"
+  tag: "V-2AAI-1S"
+  why: "ᾗ ἀνήγαγον αὐτούς: the Lord is speaking (ἐλάλησα, ἐνετειλάμην), \"I led them up\", not \"they\"."
+- word: "jer.7.24#9"
+  tag: "N-NSN"
+  why: "οὐ προσέσχεν τὸ οὖς αὐτῶν: the ear is the subject; read as object it gave \"he/she/it did not give heed their ear\"."
+- word: "jer.7.25#3"
+  tag: "N-GSF"
+  why: "ἀφ’ ἧς ἡμέρας: the genitive singular after ἀπό with ἧς, \"from which day\", not the plural."
+- word: "jer.7.25#26"
+  tag: "N-GSF"
+  why: "ἡμέρας καὶ ὄρθρου: genitives of time, \"of day and of dawn\", not the plural \"days\"."
+- word: "jer.7.26#9"
+  tag: "N-NSN"
+  why: "As 7:24: the ear is the subject."
+- word: "jer.7.28#12"
+  subject: ""
+  why: "ὃ οὐκ ἤκουσεν: the relative is the subject; the rules added \"he/she/it\"."
+- word: "jer.7.28#17"
+  subject: ""
+  why: "οὐδὲ ἐδέξατο: the same relative clause and subject."
+- word: "jer.7.29#12"
+  sense: because
+  why: "ὅτι gives the reason for the lament."
+- word: "jer.7.30#1"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.7.30#20"
+  english: "has been called upon"
+  why: "As 7:10: the perfect passive."
+- word: "jer.7.31#7"
+  english: "which"
+  why: "ὅς refers to τὸν βωμόν, the altar, not to Topheth as a person (a name made the rules write \"who\")."
+- word: "jer.7.34#2"
+  sense: dissolve
+  why: "καταλύσω ... φωνήν: put an end to the voices, not lodge."
+- word: "jer.7.34#20"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.8.1#8"
+  tag: "T-APN"
+  why: "Swete prints τὸ ὀστᾶ, a misprint for τὰ ὀστᾶ (the plural article as in the four phrases after it)."
+- word: "jer.8.3#1"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.8.3#5"
+  sense: than
+  why: "εἵλοντο τὸν θάνατον ἢ τὴν ζωήν: chose death rather than life; \"or\" would leave the choice open."
+- word: "jer.8.9#7"
+  sense: because
+  why: "ὅτι gives the reason for their shame."
+- word: "jer.8.9#13"
+  english: "what"
+  why: "σοφία τίς: the interrogative agrees with wisdom, a thing, \"what wisdom\"; the gloss chosen by gender gave \"who\"."
+- word: "jer.8.13#9"
+  before: "[there]"
+  why: "οὐκ ἔστιν σταφυλή: existential; \"is not grape in the vines\" does not read as a sentence."
+- word: "jer.8.13#16"
+  before: "[there]"
+  why: "As #9."
+- word: "jer.8.14#15"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.8.14#25"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.8.14#28"
+  english: "him/it"
+  why: "ἐναντίον αὐτοῦ: the nearest agreeing noun is ὕδωρ, which made \"it\"; open form (the rule cannot see the referent)."
+- word: "jer.8.15#6"
+  subject: ""
+  before: "[there]"
+  why: "οὐκ ἦν ἀγαθά: existential with ἀγαθά the subject; \"he/she/it was not good\" was false."
+- word: "jer.8.15#7"
+  english: "good [things]"
+  why: "ἀγαθά: the substantive neuter plural, the subject of ἦν."
+- word: "jer.8.21#8"
+  sense: overmaster
+  why: "κατίσχυσάν με ὠδῖνες: pangs overpowered me; \"grew mighty me\" does not take an object."
+- word: "jer.9.1#17"
+  tag: "N-GSF"
+  why: "ἡμέρας καὶ νυκτός: genitives of time, \"of day and of night\"."
+- word: "jer.9.2#7"
+  sense: station
+  why: "σταθμὸν ἔσχατον ἐν τῇ ἐρήμῳ: a lodging station in the wilderness, not a doorpost."
+- word: "jer.9.2#18"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.9.3#16"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.9.4#12"
+  tag: "V-2RAM-2P"
+  sense: rely
+  why: "μὴ πεποίθατε: a prohibition, as 7:4."
+- word: "jer.9.4#13"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.9.7#13"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.9.7#14"
+  sense: do
+  why: "ποιήσω ἀπὸ προσώπου: what I will do, not make."
+- word: "jer.9.10#15"
+  sense: owing-to
+  why: "παρὰ τὸ μὴ εἶναι: παρά + articular infinitive gives the cause, \"owing to\", not place \"beside\"."
+- word: "jer.9.11#18"
+  sense: owing-to
+  why: "As 9:10."
+- word: "jer.9.12#1"
+  after: "[is]"
+  why: "τίς ὁ ἄνθρωπος ὁ συνετός: verbless question; \"Who the intelligent human\" does not read."
+- word: "jer.9.12#10"
+  after: "[is]"
+  why: "ᾧ λόγος στόματος Κυρίου: verbless relative clause; does not read without the linking verb."
+- word: "jer.9.12#19"
+  english: "what"
+  why: "ἕνεκεν τίνος: on account of what (a thing); the gloss by gender gave \"who\"."
+- word: "jer.9.12#26"
+  sense: owing-to
+  why: "As 9:10."
+- word: "jer.9.19#1"
+  sense: because
+  why: "ὅτι gives the reason for the summons of 9:17-18."
+- word: "jer.9.19#11"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.9.19#14"
+  sense: land
+  why: "ἐνκατελίπομεν τὴν γῆν: the land they left, not the earth."
+- word: "jer.9.21#1"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.9.24#25"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.9.24#27"
+  after: "[is]"
+  why: "ἐν τούτοις τὸ θέλημά μου: verbless; does not read without the linking verb."
+- word: "jer.9.26#30"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.9.26#33"
+  after: "[are]"
+  why: "πάντα τὰ ἔθνη ἀπερίτμητα: verbless; does not read without the linking verb."
+- word: "jer.9.26#39"
+  after: "[are]"
+  why: "πᾶς οἶκος Ἰσραὴλ ἀπερίτμητοι: verbless, the adjective plural; does not read without the linking verb."
+- word: "jer.9.10#13"
+  sense: because
+  why: "ὅτι gives the reason for the lament."
+- verse: "jer.7.11"
+  why: "μὴ σπήλαιον λῃστῶν ὁ οἶκός μου ...; is a verbless μή question with the subject ὁ οἶκός μου; the rules took the relative clause's ἐπικέκληται as its verb (\"Has he/she/it called upon cave of robbers my house\", false). [Is] supplied for the verbless question; ἐπικέκληται the perfect passive, as 7:10. Rule-18 candidate: Matt 21:13 / Mark 11:17 / Luke 19:46 quote ὁ οἶκός μου ... σπήλαιον λῃστῶν in the same Greek words."
+  literal:
+    - ["[Is]"]
+    - ["my", [1, question], 6]
+    - ["house", [4, absorbed], 5]
+    - ["cave", 2]
+    - ["of robbers,", 3]
+    - ["where", [7, where, "οὗ"]]
+    - ["my", 11]
+    - ["name", [9, absorbed], 10]
+    - ["has been called upon", 8]
+    - ["upon", 12]
+    - ["it", 13]
+    - ["there", 14]
+    - ["in sight of", 15]
+    - ["you?", 16]
+    - ["And", 17]
+    - ["I", 18]
+    - ["behold", [19, behold]]
+    - ["have seen,", 20]
+    - ["[the]"]
+    - ["Lord", 22]
+    - ["says.", 21]
+- verse: "jer.8.5"
+  why: "ὁ λαός μου οὗτος: the demonstrative goes with the subject, \"this my people\"; the rules left οὗτος behind, where it read as \"this shameless turning\" (rule fault: demonstrative after noun + possessive, ursinia-vff.66 (8))."
+  literal:
+    - ["Because of", [1, because-of]]
+    - ["what", 2]
+    - ["did", 3]
+    - ["this", 7]
+    - ["my", 6]
+    - ["people", [4, absorbed], 5]
+    - ["turn back", {cont: 3}]
+    - ["shameless", [9, shameless, "ἀναιδής"]]
+    - ["turning,", [8, turning, "ἀποστροφή"]]
+    - ["and", 10]
+    - ["they were overcome", [11, overcome, "κατακρατέω"]]
+    - ["in", 12]
+    - ["their", 15]
+    - ["preference", [13, absorbed], [14, preference, "προαίρεσις"]]
+    - ["and", 16]
+    - ["did not want", 17, 18]
+    - ["to turn again?", [19, infinitive], 20]
+- verse: "jer.8.6"
+  why: "Οὐκ ἔστιν ἄνθρωπος μετανοῶν: a statement inside the speech, \"[There] is not human repenting\"; the sentence's closing ';' (from the quoted Τί ἐποίησα;) made the οὐ-question rule invert it into \"Is not human repenting\", a question for a statement. ποιέω do: what one has done."
+  literal:
+    - ["Give ear", 1]
+    - ["indeed", 2]
+    - ["and", 3]
+    - ["hear;", 4]
+    - ["they will not speak", 5, 7]
+    - ["so,", 6]
+    - ["[There] is not", 8, 9]
+    - ["human", 10]
+    - ["repenting", [11, repent, "μετανοέω"]]
+    - ["from", 12]
+    - ["his", 15]
+    - ["wickedness,", [13, absorbed], 14]
+    - ["saying,", 16]
+    - ["What", 17]
+    - ["did I do?", [18, do]]
+    - ["The [one] running", 20, [21, run, "τρέχω"]]
+    - ["from", 22]
+    - ["his", 25]
+    - ["race", [23, absorbed], [24, race, "δρόμος"]]
+    - ["paused", 19]
+    - ["as", 26]
+    - ["sweating", [28, sweating, "κάθιδρος"]]
+    - ["horse", 27]
+    - ["in", 29]
+    - ["its", 31]
+    - ["neighing.", [30, neighing, "χρεμετισμός"]]
+- verse: "jer.9.8"
+  why: "βολὶς τιτρώσκουσα ἡ γλῶσσα αὐτῶν, δόλια τὰ ῥήματα ...: two verbless clauses, predicate first; the rules gave \"Dart their tongue wounding\", which reads as no sentence. The participle stays with βολίς, [is]/[are] supplied."
+  literal:
+    - ["Wounding", [2, wound, "τιτρώσκω"]]
+    - ["dart", [1, dart, "βολίς"]]
+    - ["[is]"]
+    - ["their", 5]
+    - ["tongue,", [3, absorbed], 4]
+    - ["deceitful", [6, deceitful, "δόλιος"]]
+    - ["[are]"]
+    - ["the utterances", 7, 8]
+    - ["of their", 11]
+    - ["mouth;", [9, absorbed], 10]
+    - ["to his/its", 14]
+    - ["neighbor", [12, absorbed], 13]
+    - ["he/she/it speaks", 15]
+    - ["peaceable", [16, peaceable, "εἰρηνικός"]]
+    - ["and", 17]
+    - ["in", 18]
+    - ["himself/itself", 19]
+    - ["he/she/it has", 20]
+    - ["the enmity.", 21, 22]
+- verse: "jer.9.9"
+  why: "μὴ ... οὐκ ἐπισκέψομαι ...; ἢ ... οὐκ ἐκδικήσει ἡ ψυχή μου;: ἐκδικήσει is the future of ἐκδικέω \"will avenge\" (as 4 Kgdms 9:7, Deut 32:43), not the noun \"to vengeance\"; ἡ ψυχή μου its subject. The μή ... οὐ question keeps \"not\" as at 8:19, but before the verb (the rules gave \"Will I visit upon these not\"); ἐν λαῷ τῷ τοιούτῳ \"in such people\" (the rules gave \"in people to the such\")."
+  literal:
+    - ["Will I not visit", [1, question], 4, [5, visit, "ἐπισκέπτομαι"]]
+    - ["upon", 2]
+    - ["these,", 3]
+    - ["[the]"]
+    - ["Lord", 7]
+    - ["says,", 6]
+    - ["or", 8]
+    - ["will", [14, avenge, "ἐκδικέω"]]
+    - ["my", 17]
+    - ["soul", [15, absorbed], 16]
+    - ["not", 13]
+    - ["avenge", {cont: 14}]
+    - ["in", 9]
+    - ["such", [11, absorbed], 12]
+    - ["people?", 10]
+- verse: "jer.9.16"
+  why: "ἕως τοῦ ἐξαναλῶσαι αὐτούς: αὐτούς is the object (the sword consumes them), not the infinitive's subject (\"their utterly consuming\", false); the multi-word gloss also inflected its first word (\"utterlying\", rule fault)."
+  literal:
+    - ["and", 1]
+    - ["I will disperse", [2, disperse, "διασκορπίζω"]]
+    - ["them", 3]
+    - ["in", 4]
+    - ["the nations", 5, 6]
+    - ["into", 7]
+    - ["which", 8]
+    - ["they", 11]
+    - ["and", 12]
+    - ["their", 15]
+    - ["fathers", [13, absorbed], 14]
+    - ["were not knowing,", 9, 10]
+    - ["and", 16]
+    - ["I will send forth", [17, send-forth, "ἐπαποστέλλω"]]
+    - ["upon", 18]
+    - ["them", 19]
+    - ["the knife", 20, 21]
+    - ["until", 22]
+    - ["utterly consuming", [23, infinitive], [24, utterly-consume, "ἐξαναλίσκω"]]
+    - ["them", 25]
+    - ["in", 26]
+    - ["it.", 27]
+# Jeremiah 1-3
+- word: "jer.1.2#21"
+  english: "his/its"
+  why: "ἐν τῇ βασιλείᾳ αὐτοῦ: the nearest noun is ἔτους, not the referent (Josiah's reign); the open form."
+- word: "jer.1.6#11"
+  sense: because
+  why: "ὅτι gives the reason: I do not know how to speak, because I am younger."
+- word: "jer.1.7#12"
+  sense: because
+  why: "ὅτι gives the reason for the command."
+- word: "jer.1.7#15"
+  english: "whom"
+  why: "πάντας οὓς: masculine plural, persons to whom he is sent; the relative is \"whom\" for persons (rule 16a)."
+- word: "jer.1.8#6"
+  sense: because
+  why: "ὅτι gives the reason not to fear."
+- word: "jer.1.10#8"
+  tag: "N-APF"
+  why: "ἐπὶ ἔθνη καὶ βασιλείας: accusative plural joined to ἔθνη, \"kingdoms\", not the genitive singular."
+- word: "jer.1.17#25"
+  sense: because
+  why: "ὅτι gives the reason not to fear (as 1:8)."
+- word: "jer.1.18#7"
+  english: "day"
+  why: "ἐν τῇ σήμερον ἡμέρᾳ: the dative helper \"on\" doubles ἐν (as gen.19.37 ἕως τῆς σήμερον ἡμέρας)."
+- word: "jer.2.3#2"
+  before: "[is]"
+  why: "ἅγιος Ἰσραὴλ τῷ κυρίῳ: verbless predicate first; \"Holy Israel to the Lord\" does not read as a clause."
+- word: "jer.2.3#13"
+  tag: "A-NPN"
+  why: "κακὰ ἥξει ἐπ’ αὐτούς: the neuter plural is the subject of ἥξει, not its object."
+- word: "jer.2.3#14"
+  subject: ""
+  why: "κακὰ ἥξει: the subject κακά is stated before the verb; \"bad he/she/it will come\" doubled it (rule fault ursinia-vff.69 (2))."
+- word: "jer.2.11#3"
+  tag: "N-NPN"
+  why: "εἰ ἀλλάξονται ἔθνη θεοὺς αὐτῶν: the nations are the subject, their gods the object; read as object it made a wrong actor."
+- word: "jer.2.13#1"
+  sense: because
+  why: "ὅτι gives the reason (the people's two evils)."
+- word: "jer.2.13#4"
+  tag: "A-APN"
+  why: "δύο καὶ πονηρὰ ἐποίησεν: neuter plural object, \"two and evil [things]\", not a feminine nominative."
+- word: "jer.2.14#12"
+  subject: "he/she/it"
+  why: "διὰ τί εἰς προνομὴν ἐγένετο: personal, Israel's becoming booty; the impersonal \"it\" of γίνομαι does not fit."
+- word: "jer.2.20#1"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.2.20#10"
+  sense: bond
+  why: "διέσπασας τοὺς δεσμούς σου: the bonds of the yoke, not bundles."
+- word: "jer.2.22#8"
+  lemma: "πόα"
+  tag: "N-ASF"
+  sense: herbage
+  why: "πληθύνῃς σεαυτῇ ποίαν: ποία, the Attic form of πόα, herbage (for washing, beside νίτρον), not the interrogative ποῖος."
+- word: "jer.2.25#18"
+  sense: because
+  why: "ὅτι gives the reason for her answer."
+- word: "jer.2.27#10"
+  english: "to the"
+  why: "τῷ λίθῳ after εἶπαν: the one spoken to, \"to the stone\", not the instrument (λίθος dative \"with\")."
+- word: "jer.2.28#19"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.2.28#28"
+  english: "Judah"
+  why: "Ἰούδα: vocative address, not a genitive of θεοί σου."
+- word: "jer.2.29#3"
+  tag: "V-PAI-2P"
+  why: "Ἵνα τί λαλεῖτε πρὸς μέ;: an indicative question, \"why do you speak\", not an imperative."
+- word: "jer.2.31#22"
+  sense: lord-over
+  why: "Οὐ κυριευθησόμεθα: passive, \"we will not be lorded over\"; sense be-lord made it active, the reverse."
+- word: "jer.2.32#21"
+  before: "[there]"
+  why: "ἡμέρας ὧν οὐκ ἔστιν ἀριθμός: existential; \"of which is not number\" does not read."
+- word: "jer.2.33#15"
+  sense: also
+  why: "ἀλλὰ καὶ σύ: adverbial καί, \"also you\"."
+- word: "jer.2.34#9"
+  tag: "A-GPF"
+  why: "ψυχῶν ἀθῴων: the adjective agrees with ψυχῶν (feminine), \"innocent souls\"."
+- word: "jer.2.34#13"
+  tag: "V-2AAI-1S"
+  why: "οὐκ ἐν διορύγμασιν εὗρον αὐτούς: the Lord speaking (2:29-35 \"to me\", \"from me\"), \"I found\", as the Hebrew."
+- word: "jer.2.34#17"
+  sense: every
+  why: "ἀλλ’ ἐπὶ πάσῃ δρυί: after ἀλλά, outside the negated clause, \"every oak\", not \"any\"."
+- word: "jer.2.36#17"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.2.36#18"
+  sense: also
+  why: "ὅτι καὶ ἐντεῦθεν ἐξελεύσῃ: adverbial καί, \"also from here\"."
+- word: "jer.2.36#29"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.3.1#8"
+  subject: "he/she/it"
+  why: "καὶ ἀπέλθῃ ἀπ’ αὐτοῦ: the woman goes away from the man; with no pronoun it read as the man going away from himself."
+- word: "jer.3.1#12"
+  subject: "he/she/it"
+  why: "καὶ γένηται ἀνδρὶ ἑτέρῳ: personal (the woman comes to be another man's), not the impersonal \"it\"."
+- word: "jer.3.1#15"
+  sense: question
+  why: "μὴ ἀνακάμπτουσα ἀνακάμψει ...;: a μή question expecting no; \"not bending back she will bend back\" asserted a negation (rule fault ursinia-vff.63)."
+- word: "jer.3.2#17"
+  sense: as-it-were
+  why: "ὡσεὶ κορώνη ἐρημουμένη: a comparison, not \"about\" with a number."
+- word: "jer.3.12#28"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.3.18#17"
+  sense: same
+  english: "same"
+  why: "ἐπὶ τὸ αὐτό: \"upon the same\" (together), not the pronoun \"it\" (the sense alone still rendered \"it\", ursinia-vff.63)."
+- word: "jer.3.22#14"
+  sense: because
+  why: "ὅτι gives the reason."
+# Jeremiah 10-13
+- word: "jer.10.1#5"
+  english: "which"
+  why: "ὃν agrees with λόγον, the word spoken; the rule took the nearer Κυρίου (a person) and gave \"whom\" (as 50:1)."
+- word: "jer.10.2#19"
+  sense: because
+  why: "ὅτι gives the reason not to fear the signs."
+- word: "jer.10.3#1"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.10.3#6"
+  before: "[are]"
+  why: "τὰ νόμιμα τῶν ἐθνῶν μάταια: verbless; \"the lawful of the nations vain\" does not read."
+- word: "jer.10.9#5"
+  subject: ""
+  why: "ἀργύριον προσβλητὸν ... ἥξει: the silver is the stated subject; \"he/she/it\" doubled it (rule fault ursinia-vff.69 (2))."
+- word: "jer.10.5b#3"
+  sense: because
+  why: "ὅτι gives the reason they are carried."
+- word: "jer.10.5b#9"
+  sense: because
+  why: "ὅτι gives the reason not to fear."
+- word: "jer.10.5b#16"
+  subject: ""
+  why: "ἀγαθὸν οὐκ ἔστιν ἐν αὐτοῖς: ἀγαθόν is the subject; \"good he/she/it is not\" doubled it."
+- word: "jer.10.11#12"
+  subject: ""
+  why: "οἳ ... οὐκ ἐποίησαν: the relative is the subject; the rules added \"they\"."
+- word: "jer.10.12#21"
+  english: "by his"
+  why: "τῇ φρονήσει αὐτοῦ: dative of means beside ἐν τῇ ἰσχύι, ἐν τῇ σοφίᾳ; with no helper \"his prudence\" read as the object of \"stretched out\"."
+- word: "jer.10.13#22"
+  english: "his/its"
+  why: "ἐκ θησαυρῶν αὐτοῦ: the Lord's treasures (10:12); the rule took the nearer φῶς. Open form."
+- word: "jer.10.14#13"
+  sense: because
+  why: "ὅτι gives the reason for the shame."
+- word: "jer.10.14#17"
+  before: "[there]"
+  why: "οὐκ ἔστιν πνεῦμα ἐν αὐτοῖς: existential; \"is not spirit in them\" does not read."
+- word: "jer.10.16#7"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.10.16#12"
+  after: "[is]"
+  why: "ὁ πλάσας τὰ πάντα αὐτὸς κληρονομία αὐτοῦ: verbless; \"he his inheritance\" does not read."
+- word: "jer.10.16#15"
+  after: "[is]"
+  why: "Κύριος ὄνομα αὐτῷ: verbless, as 16:21."
+- word: "jer.10.18#1"
+  sense: because
+  why: "ὅτι gives the reason (the coming affliction)."
+- word: "jer.10.19#5"
+  after: "[is]"
+  why: "ἀλγηρὰ ἡ πληγή σου: verbless; \"aching your plague\" does not read."
+- word: "jer.10.19#12"
+  after: "[is]"
+  why: "Ὄντως τοῦτο τὸ τραῦμά σου: verbless; \"Really this your wound\" does not read."
+- word: "jer.10.20#22"
+  before: "[there]"
+  why: "οὐκ ἔστιν ἔτι τόπος: existential; \"is not further place\" does not read."
+- word: "jer.10.21#1"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.10.22#12"
+  tag: "V-AAN"
+  why: "τοῦ τάξαι τὰς πόλεις: the aorist infinitive of purpose, not the middle imperative (\"of the appoint\")."
+- word: "jer.10.23#4"
+  sense: not
+  why: "ὅτι οὐχὶ τοῦ ἀνθρώπου ἡ ὁδὸς αὐτοῦ: \"not\" in the clause, not the answer \"no\"."
+- word: "jer.10.23#6"
+  after: "[is]"
+  why: "οὐχὶ τοῦ ἀνθρώπου ἡ ὁδὸς αὐτοῦ: verbless; does not read without the linking verb."
+- word: "jer.10.25#20"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.10.25#25"
+  english: "utterly consumed"
+  why: "ἐξανήλωσαν: the generator doubled the trailing word of the base \"utterly consume\" (\"utterly consumed consume\"), rule fault as Num 14:35, 17:12, 32:13."
+- word: "jer.11.4#9"
+  tag: "V-2AAI-1S"
+  why: "ᾗ ἀνήγαγον αὐτούς: the Lord is speaking (ἐνετειλάμην), \"I led them up\", not \"they\" (as 7:22)."
+- word: "jer.11.4#24"
+  sense: do
+  why: "ποιήσατε πάντα ὅσα ἐὰν ἐντείλωμαι: do what is commanded, not make."
+- word: "jer.11.5#2"
+  tag: "V-AAS-1S"
+  sense: establish
+  why: "ὅπως στήσω: the aorist subjunctive after ὅπως, \"may establish\", not the future."
+- word: "jer.11.6#24"
+  sense: do
+  why: "ποιήσατε αὐτούς: do the words of the covenant, not make them."
+- word: "jer.11.8#3"
+  sense: do
+  why: "οὐκ ἐποίησαν: they did not do [the words], not make."
+- word: "jer.11.12#2"
+  subject: ""
+  why: "πορεύσονται πόλεις Ἰούδα καὶ οἱ κατοικοῦντες: the stated subject; \"they will go cities\" read the cities as the object (the subject did not move: rule fault ursinia-vff.63 (1))."
+- word: "jer.11.13#1"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.11.13#10"
+  english: "Judah"
+  why: "Ἰούδα: vocative address, not a genitive of θεοί σου (as 2:28)."
+- word: "jer.11.13#14"
+  sense: exit
+  why: "κατ’ ἀριθμὸν ἐξόδων τῆς Ἰερουσαλήμ: the city's ways out (streets), not the exodus."
+- word: "jer.11.14#2"
+  english: "you,"
+  why: "Καὶ σὺ μὴ προσεύχου: σύ fronted before a prohibition; without the comma it reads as a statement (as 7:16)."
+- word: "jer.11.14#11"
+  lemma: "ἀξιόω"
+  tag: "V-PAM-2S"
+  sense: beseech
+  why: "μὴ ἀξίου: the present imperative of ἀξιόω, \"do not beseech\", not the adjective ἄξιος (as 7:16)."
+- word: "jer.11.14#18"
+  sense: because
+  why: "ὅτι gives the reason not to pray."
+- word: "jer.11.15#19"
+  tag: "N-APF"
+  why: "τὰς κακίας σου: the accusative plural with its article, \"your wickednesses\", not the genitive singular."
+- word: "jer.11.16#19"
+  after: "[is]"
+  why: "μεγάλη ἡ θλίψις ἐπὶ σέ: verbless; \"great the affliction upon you\" does not read."
+- word: "jer.11.17#18"
+  sense: because
+  why: "ὅτι gives the reason for the evil spoken."
+- word: "jer.11.19#24"
+  english: "his/its"
+  why: "τὸν ἄρτον αὐτοῦ: the speaker's (Jeremiah's) bread; the rule took the nearer ξύλον. Open form."
+- word: "jer.11.20#7"
+  tag: "N-APF"
+  why: "νεφροὺς καὶ καρδίας: accusative plural joined to νεφρούς, \"hearts\", not \"of heart\" (as 17:10)."
+- word: "jer.11.20#15"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.11.23#6"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.12.1#13"
+  sense: why
+  after: "[is it]"
+  why: "τί ὅτι: \"What that way of ungodly is prospered?\" does not read; \"Why [is it] that\" (as Gen 3:1)."
+- word: "jer.12.4#23"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.12.5#19"
+  sense: do
+  why: "πῶς ποιήσεις: how will you do (act), with no object made."
+- word: "jer.12.6#1"
+  sense: because
+  why: "ὅτι gives the reason for the warning."
+- word: "jer.12.6#28"
+  sense: because
+  why: "ὅτι gives the reason not to believe them (their fair words are the danger)."
+- word: "jer.12.7#5"
+  sense: let-go
+  why: "ἀφῆκα τὴν κληρονομίαν μου: I let go (abandoned) my inheritance, beside ἐγκαταλέλοιπα; not \"forgave\"."
+- word: "jer.12.9#1"
+  sense: question
+  after: "[is]"
+  why: "μὴ σπήλαιον ὑαίνης ἡ κληρονομία μου ἐμοί;: a verbless μή question expecting no; \"Not cave of hyena my inheritance\" asserted a negation (rule fault ursinia-vff.63)."
+- word: "jer.12.11#12"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.12.11#14"
+  before: "[there]"
+  why: "οὐκ ἔστιν ἀνὴρ τιθέμενος: existential; \"is not man putting\" does not read."
+- word: "jer.12.12#9"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.12.14#1"
+  sense: because
+  why: "Ὅτι τάδε λέγει Κύριος: the reason, as 10:18."
+- word: "jer.12.15#2"
+  subject: "it"
+  why: "καὶ ἔσται μετὰ τὸ ἐκβαλεῖν με αὐτοὺς ἐπιστρέψω: the impersonal \"and it will be after ...\", as καὶ ἔσται ὅταν (rule fault ursinia-vff.66 (7))."
+- word: "jer.12.17#6"
+  sense: remove
+  why: "ἐξαρῶ τὸ ἔθνος ἐκεῖνο: remove the nation, beside ἀπωλείᾳ, not \"uplift\"."
+- word: "jer.12.17#10"
+  sense: removing
+  why: "ἐξάρσει beside ἐξαρῶ remove, not the setting out of a camp."
+- word: "jer.13.11#1"
+  sense: because
+  why: "ὅτι gives the reason (explains the sign)."
+- word: "jer.13.12#17"
+  sense: question
+  why: "Μὴ γνόντες οὐ γνωσόμεθα ...;: μή opens the question (expecting no to \"not know\"); \"Not having known we will not know\" doubled the negation (rule fault ursinia-vff.63)."
+- word: "jer.13.14#19"
+  sense: same
+  english: "same"
+  why: "ἐν τῷ αὐτῷ: \"in the same\" (together), not the pronoun \"him\"."
+- word: "jer.13.15#7"
+  sense: because
+  why: "ὅτι gives the reason to hear."
+- word: "jer.13.16#24"
+  after: "[is]"
+  why: "καὶ ἐκεῖ σκιὰ θανάτου: verbless; \"and there shadow of death\" does not read."
+- word: "jer.13.17#19"
+  sense: because
+  why: "ὅτι gives the reason for weeping."
+- word: "jer.13.18#10"
+  sense: because
+  why: "ὅτι gives the reason to be humbled."
+- word: "jer.13.22#12"
+  tag: "D-NPN"
+  why: "ἀπήντησέν μοι ταῦτα: ταῦτα is the subject of ἀπήντησεν (neuter plural, singular verb); read as object it gave \"did he/she/it meet me these\"."
+- word: "jer.13.7#16"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "ἐκ τοῦ τόπου οὗ κατώρυξα αὐτὸ ἐκεῖ: οὗ the adverb \"where\" with ἐκεῖ, not the relative (as 16:15)."
+- word: "jer.13.23#1"
+  sense: question
+  why: "εἰ ἀλλάξεται Αἰθίοψ ...;: εἰ opening a direct question, not \"if\" (as 15:12)."
+- word: "jer.13.23#16"
+  sense: do
+  why: "εὖ ποιῆσαι: to do well, not make."
+- word: "jer.13.25#1"
+  after: "[is]"
+  why: "οὗτος ὁ κλῆρός σου: verbless; \"This your lot\" does not read."
+- word: "jer.13.27#28"
+  sense: because
+  why: "ὅτι gives the reason for the woe."
+- word: "jer.13.27#34"
+  english: "what"
+  why: "ἕως τίνος: until what [time], the neuter, not \"who\" (as Num 14:11)."
+# Jeremiah 4-6
+- word: "jer.4.2#16"
+  tag: "N-NPN"
+  why: "εὐλογήσουσιν ἐν αὐτῷ ἔθνη: the nations bless, subject, not object."
+- word: "jer.4.3#11"
+  tag: "N-ASF"
+  why: "τοῖς κατοικοῦσιν Ἰερουσαλήμ: Jerusalem is the participle's object; the name-speech rule opened speech at it (\"residing, Jerusalem, Break\")."
+- word: "jer.4.4#17"
+  subject: ""
+  why: "μὴ ἐξέλθῃ ὡς πῦρ ὁ θυμὸς αὐτοῦ: the subject stands after the ὡς phrase and is not moved (rule fault, ursinia-vff.70 (5)); no doubled pronoun."
+- word: "jer.4.4#22"
+  english: "his/its"
+  why: "θυμὸς αὐτοῦ: God's fury (θεῷ, v. 4), not the fire's; the open form, since the rule took πῦρ."
+- word: "jer.4.7#24"
+  sense: owing-to
+  why: "παρὰ τὸ μὴ κατοικεῖσθαι αὐτάς: accusative articular infinitive, because of (as Exod 14:11)."
+- word: "jer.4.8#4"
+  sense: sackcloth
+  why: "περιζώσασθε σάκκους: mourning sackcloth, not bags."
+- word: "jer.4.10#18"
+  subject: ""
+  why: "Εἰρήνη ἔσται: peace is the subject (\"Peace will be\"), not a predicate of \"he/she/it\"."
+- word: "jer.4.13#4"
+  subject: "he/she/it"
+  why: "ἰδοὺ ὡς νεφέλη ἀναβήσεται: νεφέλη is inside the ὡς phrase, not the subject; the verb needs its pronoun."
+- word: "jer.4.14#12"
+  tag: "V-PAI-3P"
+  why: "ἕως πότε ὑπάρχουσιν ἐν σοὶ διαλογισμοί: the finite verb, not a dative participle."
+- word: "jer.4.22#20"
+  sense: the
+  english: "the"
+  why: "τὸ δὲ καλῶς ποιῆσαι: the article of the infinitive, not a pronoun \"it\"."
+- word: "jer.4.24#1"
+  tag: "V-2AAI-1S"
+  why: "The prophet speaks (ἐπέβλεψα, 4:23, 25): \"I saw\"."
+- word: "jer.4.24#5"
+  english: "they were"
+  why: "ἦν τρέμοντα: the mountains (neuter plural participle, singular verb as with any neuter plural subject), not \"he/she/it\"."
+- word: "jer.4.25#5"
+  subject: "[there]"
+  why: "οὐκ ἦν ἄνθρωπος: existential; \"behold was not human\" does not read."
+- word: "jer.4.26#1"
+  tag: "V-2AAI-1S"
+  why: "The prophet speaks (ἐπέβλεψα, 4:23, 25): \"I saw\"."
+- word: "jer.4.30#11"
+  lemma: "χρυσοῦς"
+  tag: "A-DSM"
+  why: "κόσμῳ χρυσῷ: the adjective golden agreeing with κόσμῳ, not the noun gold."
+- word: "jer.5.1#9"
+  tag: "V-2AAM-2P"
+  why: "ἴδετε καὶ γνῶτε καὶ ζητήσατε: an imperative among imperatives."
+- word: "jer.5.3#11"
+  sense: ail
+  why: "ἐμαστίγωσας αὐτοὺς καὶ οὐκ ἐπόνεσαν: they felt no pain, not toil."
+- word: "jer.5.5#22"
+  sense: bond
+  why: "συνέτριψαν ζυγόν, διέρρηξαν δεσμούς: bonds beside the yoke, not bundles."
+- word: "jer.5.6#31"
+  tag: "N-APF"
+  why: "ἐπλήθυναν ἀσεβείας αὐτῶν: the object, accusative plural."
+- word: "jer.5.9#13"
+  lemma: "ἐκδικέω"
+  tag: "V-FAI-3S"
+  why: "οὐκ ἐκδικήσει ἡ ψυχή μου: the verb after οὐκ, not the noun."
+- word: "jer.5.12#11"
+  subject: ""
+  why: "οὐχ ἥξει ἐφ’ ἡμᾶς κακά: κακά is the subject; no \"he/she/it\" (substantive adjective subject, ursinia-vff.69 (1))."
+- verse: "jer.5.19"
+  why: "Τίνος ἕνεκεν: the postpositive preposition governs the interrogative before it (\"On account of what\"); the rules took it as governing Κύριος (\"Of who did on account of the Lord our God make\"). Rule fault: a preposition after its object."
+  literal:
+    - ["And", 1]
+    - ["it will be", 2]
+    - ["whenever", 3]
+    - ["you say,", 4]
+    - ["On account of", 6]
+    - ["what", 5]
+    - ["did", 7]
+    - ["the Lord our God", 8, 9, 10, 11]
+    - ["make", {cont: 7}]
+    - ["to us", 12]
+    - ["all", 13]
+    - ["these?", 14]
+    - ["And", 15]
+    - ["you will say", [16, say, "λέγω"]]
+    - ["to them,", 17]
+    - ["Because", [18, because], [19, anth-phrase]]
+    - ["you slaved", 20]
+    - ["for foreign", 22]
+    - ["gods", 21]
+    - ["in", 23]
+    - ["your", 26]
+    - ["land,", [24, absorbed], [25, land]]
+    - ["so", 27]
+    - ["you will slave", [28, slave, "δουλεύω"]]
+    - ["for foreign", 29]
+    - ["in", 30]
+    - ["earth", 31]
+    - ["not", 32]
+    - ["of you.", 33]
+- word: "jer.5.24#3"
+  tag: "V-2AAI-3P"
+  why: "ἐν τῇ καρδίᾳ αὐτῶν: they did not say."
+- word: "jer.5.28#10"
+  lemma: "χῆρος"
+  tag: "N-GSF"
+  why: "κρίσιν χήρας: judgment of [the] widow, genitive singular beside κρίσιν ὀρφανοῦ."
+- word: "jer.5.29#14"
+  lemma: "ἐκδικέω"
+  tag: "V-FAI-3S"
+  why: "οὐκ ἐκδικήσει ἡ ψυχή μου: the verb after οὐκ, not the noun."
+- word: "jer.5.30#4"
+  subject: ""
+  why: "Ἔκστασις καὶ φρικτὰ ἐγενήθη: the stated subject; no impersonal \"it\" (ursinia-vff.69 (2))."
+- word: "jer.6.1#20"
+  subject: ""
+  why: "κακὰ ἐκκέκυφεν: κακά is the subject; no \"he/she/it\" (ursinia-vff.69 (1))."
+- word: "jer.6.8#15"
+  sense: which
+  why: "γῆν ἥτις: a land, not a person."
+- word: "jer.6.18#5"
+  tag: "N-NPN"
+  why: "ἤκουσαν τὰ ἔθνη: the nations hear, subject, not object."
+- word: "jer.6.23#11"
+  english: "his/its"
+  why: "φωνὴ αὐτοῦ: the people from the north (λαός, 6:22), not the pike; the open form."
+- word: "jer.6.25#2"
+  tag: "V-PNM-2P"
+  why: "μὴ ἐκπορεύεσθε ... μὴ βαδίζετε: prohibitions, imperative."
+- word: "jer.6.26#5"
+  sense: sackcloth
+  why: "περίζωσαι σάκκον: mourning sackcloth, not bag."
+- verse: "jer.5.14"
+  why: "Κύριος Παντοκράτωρ: Swete's capital title opens speech (\"says, Almighty, Because\"; ursinia-vff.69 (8)); the title belongs to the subject."
+  literal:
+    - ["Because of", [1, because-of]]
+    - ["this", 2]
+    - ["these", 3]
+    - ["[the]"]
+    - ["Lord", 5]
+    - ["Almighty", 6]
+    - ["says,", 4]
+    - ["Because", [7, because], [8, anth-phrase]]
+    - ["you spoke", 9]
+    - ["this", 12]
+    - ["utterance,", [10, absorbed], 11]
+    - ["behold", [13, behold]]
+    - ["I", 14]
+    - ["have given", 15]
+    - ["my", 18]
+    - ["words", [16, absorbed], 17]
+    - ["into", 19]
+    - ["your", 22]
+    - ["mouth", [20, absorbed], 21]
+    - ["fire,", 23]
+    - ["and", 24]
+    - ["this", 27]
+    - ["people", [25, absorbed], 26]
+    - ["trees,", 28]
+    - ["and", 29]
+    - ["he/she/it will devour", 30]
+    - ["them.", 31]
+# Jeremiah 42-44
+- word: "jer.42.2#27"
+  sense: because
+  why: "ὅτι κατελείφθημεν ὀλίγοι: the reason for the prayer; \"pray ... that we were left few\" read as its content."
+- word: "jer.42.3#17"
+  sense: do
+  why: "λόγον ὃν ποιήσομεν: the thing they are to do."
+- word: "jer.42.5#28"
+  sense: do
+  why: "οὕτως ποιήσομεν: \"so we will do\"."
+- word: "jer.42.6#13"
+  english: "whom"
+  why: "οὗ ... πρὸς αὐτόν: the antecedent is Κυρίου τοῦ θεοῦ (masculine), not φωνήν; a person, \"whom\" (rule 16a)."
+- word: "jer.42.6#24"
+  sense: because
+  why: "ὅτι ἀκουσόμεθα: the reason it will be better for them."
+- word: "jer.42.8#2"
+  subject: "he/she/it"
+  why: "ἐκάλεσεν Ἰωανὰν καὶ τοὺς ἡγεμόνας: Johanan is joined to the accusatives, the object; \"Johanan called\" made him the caller (wrong actor)."
+- word: "jer.42.10#21"
+  sense: because
+  why: "ὅτι ἀναπέπαυμαι: the reason for the promise."
+- word: "jer.42.10#27"
+  sense: do
+  why: "τοῖς κακοῖς οἷς ἐποίησα ὑμῖν: harm done to them."
+- word: "jer.42.11#7"
+  english: "whom"
+  why: "οὗ ... ἀπὸ προσώπου αὐτοῦ: the antecedent is βασιλέως, a person (rule 16a), not Βαβυλῶνος."
+- word: "jer.42.11#17"
+  sense: because
+  why: "ὅτι μεθ’ ὑμῶν ἐγώ: the reason not to fear."
+- word: "jer.42.11#20"
+  after: "[am]"
+  why: "μεθ’ ὑμῶν ἐγώ ἐξαιρεῖσθαι: verbless; \"with you I to take you out\" does not read."
+- word: "jer.42.16#11"
+  subject: ""
+  why: "ἡ ῥομφαία ... εὑρήσει: the sword, stated before its relative clause, is the subject; a pronoun beside it doubled the subject."
+- word: "jer.42.16#26"
+  subject: ""
+  why: "ὁ λιμός ... καταλήμψεται: the famine is the subject; a pronoun beside it doubled the subject."
+- word: "jer.42.17#30"
+  subject: "[there]"
+  why: "οὐκ ἔσται αὐτῶν οὐθεὶς σωζόμενος: existential; \"will not be of them anyone\" does not read."
+- word: "jer.42.18#1"
+  sense: because
+  why: "ὅτι οὕτως εἶπεν Κύριος: the reason; \"That so the Lord said\" is a fragment."
+- word: "jer.42.18#41"
+  sense: any-longer
+  why: "οὐ μὴ ἴδητε οὐκέτι: the Greek doubles the negation; \"not at all ... no longer\" would cancel it."
+- word: "jer.42.20#22"
+  sense: do
+  why: "κατὰ πάντα ... ποιήσομεν: \"we will do\"."
+- word: "jer.42.22#12"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "ἐν τῷ τόπῳ οὗ ... ἐκεῖ: the adverb \"where\", not a relative \"of which\"."
+- word: "jer.43.5#19"
+  sense: land
+  why: "κατοικεῖν ἐν τῇ γῇ: the land of Judah they returned to, not the earth."
+- word: "jer.43.7#5"
+  sense: because
+  why: "ὅτι οὐκ ἤκουσαν: the reason they went into Egypt."
+- word: "jer.43.11#7"
+  english: "whom"
+  why: "οὓς εἰς θάνατον: a masculine relative with no antecedent, persons; \"which\" after γῆν Αἰγύπτου read as the land."
+- word: "jer.43.11#13"
+  english: "whom"
+  why: "οὓς εἰς ἀποικισμόν: persons, as #7."
+- word: "jer.43.11#19"
+  english: "whom"
+  why: "οὓς εἰς ῥομφαίαν: persons, as #7."
+- word: "jer.44.3#6"
+  sense: do
+  why: "πονηρίας ... ἧς ἐποίησαν: wickedness done."
+- word: "jer.44.4#10"
+  english: "[at] dawn"
+  why: "ὄρθρου: a genitive of time with ἀπέστειλα; \"the prophets of dawn\" read as a title."
+- word: "jer.44.4#15"
+  sense: do
+  why: "Μὴ ποιήσητε τὸ πρᾶγμα: \"Do not do the matter\"."
+- word: "jer.44.8#16"
+  english: "which"
+  why: "εἰς ἣν: the antecedent is γῇ Αἰγύπτῳ, a land; \"whom\" took the name as a person."
+- word: "jer.44.9#28"
+  sense: do
+  why: "τῶν κακῶν ... ὧν ἐποίησαν: evils done."
+- word: "jer.44.14#3"
+  subject: "[there]"
+  why: "οὐκ ἔσται σεσωσμένος οὐθείς: existential, οὐθείς is the subject; \"he will not be saved anyone\" doubled it."
+- word: "jer.44.17#2"
+  sense: do
+  why: "ποιοῦντες ποιήσομεν πάντα τὸν λόγον: \"doing we will do\"."
+- word: "jer.44.17#3"
+  sense: do
+  why: "ποιοῦντες ποιήσομεν: \"we will do\"."
+- word: "jer.44.17#23"
+  sense: do
+  why: "καθὰ ἐποιήσαμεν: \"according as we did\"."
+- word: "jer.44.22#17"
+  sense: do
+  why: "τῶν βδελυγμάτων ὧν ἐποιήσατε: abominations done."
+- word: "jer.44.23#29"
+  english: "his/its"
+  why: "τοῖς μαρτυρίοις αὐτοῦ: parallel to τοῖς προστάγμασιν αὐτοῦ; the nearest noun νόμῳ gave \"its\"; the open form."
+- word: "jer.44.23#33"
+  subject: ""
+  why: "ἐπελάβετο ὑμῶν τὰ κακὰ ταῦτα: τὰ κακά is the subject; a pronoun beside it doubled the subject."
+- word: "jer.44.25#19"
+  sense: do
+  why: "Ποιοῦσαι ποιήσομεν τὰς ὁμολογίας: \"Doing we will do\"."
+- word: "jer.44.25#20"
+  sense: do
+  why: "ποιήσομεν τὰς ὁμολογίας: \"we will do our vows\"."
+- word: "jer.44.25#41"
+  sense: do
+  why: "ποιοῦσαι ἐποιήσατε: \"doing you did\"."
+- word: "jer.44.25#42"
+  sense: do
+  why: "ποιοῦσαι ἐποιήσατε: \"you did\"."
+- word: "jer.44.29#2"
+  after: "[is]"
+  why: "τοῦτο ὑμῖν τὸ σημεῖον: verbless; \"this to you the sign\" does not read."
+- verse: "jer.43.4"
+  why: "οὐκ ἤκουσεν Ἰωανὰν καὶ πάντες οἱ ἡγεμόνες τῆς δυνάμεως καὶ πᾶς ὁ λαὸς τῆς φωνῆς Κυρίου: the subject moved without its last members and left τῆς δυνάμεως as the object (\"did not hear of the power\", wrong object); the whole subject goes before the verb, φωνῆς is the object (rule fault: a subject of καί-joined members with a genitive inside it, before a genitive-object verb)."
+  literal:
+    - ["And", 1]
+    - ["Johanan", 4]
+    - ["and", 5]
+    - ["all", 6]
+    - ["the chiefs", 7, [8, chief, "ἡγεμών"]]
+    - ["of the power", 9, 10]
+    - ["and", 11]
+    - ["all", 12]
+    - ["the people", 13, 14]
+    - ["did not hear", 2, 3]
+    - ["the voice", 15, 16]
+    - ["of [the] Lord,", 17]
+    - ["to reside", 18]
+    - ["in", 19]
+    - ["land", [20, land]]
+    - ["of Judah.", 21]
+- verse: "jer.43.13"
+  why: "τοὺς στύλους Ἡλίου πόλεως: Swete's capital on Ἡλίου (Heliopolis, \"city of the sun\") opened speech (\"the columns, Of sun\"); an english override cannot remove the comma (rule fault, as .69 (8)). Otherwise as generated."
+  literal:
+    - ["and", 1]
+    - ["he/she/it will crush", 2]
+    - ["the columns", 3, [4, column, "στῦλος"]]
+    - ["of sun", 5]
+    - ["of city", 6]
+    - ["the [ones] in", 7, 8]
+    - ["On,", [9, name, "Ὤν"]]
+    - ["and", 10]
+    - ["their", 13]
+    - ["houses", [11, absorbed], 12]
+    - ["he/she/it will burn up", 14]
+    - ["in", 15]
+    - ["fire.", 16]
+- verse: "jer.44.7"
+  why: "Κύριος Παντοκράτωρ: Swete's capital title after Κύριος opened speech (\"[the] Lord said, Almighty, Why\"), making Almighty a vocative; the title stays with the subject (as 2 Kgdms 7:8, Jer 5:14; rule fault: a capital title after Κύριος is not speech). Otherwise as generated."
+  literal:
+    - ["And", 1]
+    - ["now", 2]
+    - ["so", 3]
+    - ["[the]"]
+    - ["Lord", 5]
+    - ["Almighty", 6]
+    - ["said,", 4]
+    - ["Why", [7, why-phrase], [8, why]]
+    - ["you", 9]
+    - ["make", 10]
+    - ["bad", 11]
+    - ["great", 12]
+    - ["upon", 13]
+    - ["your", 15]
+    - ["souls", 14]
+    - ["to cut off", [16, cut-off, "ἐκκόπτω"]]
+    - ["your", 17]
+    - ["human", 18]
+    - ["and", 19]
+    - ["woman,", 20]
+    - ["infant", [21, infant, "νήπιος"]]
+    - ["and", 22]
+    - ["suckling", [23, suckle, "θηλάζω"]]
+    - ["out of [the] midst", 24, [25, midst]]
+    - ["of Judah,", 26]
+    - ["to", [27, to]]
+    - ["not", [28, infinitive], 29]
+    - ["being left", 30]
+    - ["of you", 31]
+    - ["anyone,", [32, anyone]]
+- verse: "jer.44.15"
+  why: "οἱ γνόντες ὅτι θυμιῶσιν αἱ γυναῖκες αὐτῶν: the subject moved before ἀπεκρίθησαν without the ὅτι clause of its participle, so the answer seemed to be \"that their women burn incense\" (false); the Greek order is kept (rule fault, as .70 (1): an articular participle subject moves without its complement)."
+  literal:
+    - ["And", 1]
+    - ["answered", 2]
+    - ["to Jeremiah", [3, unrendered], [4, name, "Ἰερεμίας"]]
+    - ["all", 5]
+    - ["the men", 6, 7]
+    - ["having known", [8, attributive], 9]
+    - ["that", 10]
+    - ["their", 14]
+    - ["women", [12, absorbed], 13]
+    - ["and", 15]
+    - ["all", 16]
+    - ["the women", 17, 18]
+    - ["burn incense,", [11, burn-incense, "θυμιάω"]]
+    - ["great", 20]
+    - ["gathering,", 19]
+    - ["and", 21]
+    - ["all", 22]
+    - ["the people", 23, 24]
+    - ["the [ones] being seated", 25, 26]
+    - ["in", 27]
+    - ["land", [28, land]]
+    - ["Egypt,", 29]
+    - ["in", 30]
+    - ["Pathros,", [31, name, "Παθούρη"]]
+    - ["saying", 32]
+- verse: "jer.44.21"
+  why: "Οὐχὶ τοῦ θυμιάματος ... ἐμνήσθη Κύριος ...;: a question expecting yes; οὐχί rendered \"No\" denied it (reversed sense). οὐχί is \"not\" (sense not) and the verb inverts; the οὐ-question rule fires only with the verb right after οὐχί (rule fault .66 (3)). ἀνέβη keeps its open subject."
+  literal:
+    - ["Of the incense", 2, 3]
+    - ["which", 4]
+    - ["we burned incense", [5, burn-incense, "θυμιάω"]]
+    - ["in", 6]
+    - ["the cities", 7, 8]
+    - ["of Judah", 9]
+    - ["and", 10]
+    - ["outside", 11]
+    - ["Jerusalem,", 12]
+    - ["you", 13]
+    - ["and", 14]
+    - ["your", 17]
+    - ["fathers", [15, absorbed], 16]
+    - ["and", 18]
+    - ["your", 21]
+    - ["kings", [19, absorbed], 20]
+    - ["and", 22]
+    - ["your", 25]
+    - ["rulers", [23, absorbed], 24]
+    - ["and", 26]
+    - ["the people", 27, 28]
+    - ["of the earth,", 29, 30]
+    - ["did not", [1, not]]
+    - ["[the]"]
+    - ["Lord", 32]
+    - ["remember,", 31]
+    - ["and", 33]
+    - ["he/she/it went up", 34]
+    - ["upon", 35]
+    - ["his", 38]
+    - ["heart?", [36, absorbed], 37]
+- verse: "jer.44.27"
+  why: "ἐκλείψουσιν πᾶς Ἰουδὰ οἱ κατοικοῦντες: the subject after the plural verb was not moved, giving \"they will fail every Judah\" (Judah read as object, wrong actor); it goes before the verb, πᾶς before a name \"all\" (.62). ὅτι gives the reason."
+  literal:
+    - ["Because", [1, because]]
+    - ["I", 2]
+    - ["have woken", [3, wake, "ἐγείρω"]]
+    - ["upon", 4]
+    - ["them", 5]
+    - ["to mistreat", [6, infinitive], 7]
+    - ["them", 8]
+    - ["and", 9]
+    - ["not", 10]
+    - ["to deal well,", [11, deal-well, "ἀγαθόω"]]
+    - ["and", 12]
+    - ["all", [14, all]]
+    - ["Judah", 15]
+    - ["the [ones] residing", 16, 17]
+    - ["in", 18]
+    - ["land", [19, land]]
+    - ["Egypt", 20]
+    - ["will fail", 13]
+    - ["in", 21]
+    - ["sword", 22]
+    - ["and", 23]
+    - ["in", 24]
+    - ["famine,", 25]
+    - ["if", [26, if]]
+    - ["they fail.", [27, fail, "ἐκλείπω"]]
+- verse: "jer.44.28"
+  why: "γνώσονται οἱ κατάλοιποι Ἰούδα οἱ καταστάντες ...: the subject moved without its articular participle, which was left as the object of \"will know\" (wrong role); the whole subject goes before the verb (rule fault, as .70 (1)). τίνος \"whom\"."
+  literal:
+    - ["And", 1]
+    - ["the [ones] saved", 2, 3]
+    - ["from", 4]
+    - ["sword", [5, sword, "ῥομφαία"]]
+    - ["will turn again", [6, turn-again, "ἐπιστρέφω"]]
+    - ["into", 7]
+    - ["land", [8, land]]
+    - ["of Judah", 9]
+    - ["few", 10]
+    - ["to number,", 11]
+    - ["and", 12]
+    - ["the residue", 14, 15]
+    - ["of Judah,", 16]
+    - ["the [ones] having been installed", 17, [18, be-installed, "καθίστημι"]]
+    - ["in", 19]
+    - ["land", [20, land]]
+    - ["Egypt", 21]
+    - ["to reside", 22]
+    - ["there,", 23]
+    - ["will know", 13]
+    - ["word", 24]
+    - ["of whom", 25]
+    - ["will persist.", [26, persist, "ἐμμένω"]]
+# Jeremiah 18-21
+- word: "jer.18.2#10"
+  tag: "V-FDI-2S"
+  why: "καὶ ἐκεῖ ἀκούσῃ τοὺς λόγους μου: future middle second singular after the commands to Jeremiah, \"you will hear\", not an aorist subjunctive third singular (wrong person)."
+- word: "jer.18.4#22"
+  english: "him/it"
+  why: "ἐνώπιον αὐτοῦ: the potter's sight; the nearest noun ἄγγιον is not the referent; the open form."
+- word: "jer.18.9#2"
+  sense: finally
+  why: "πέρας as an adverb opening the clause, as in 18:7: \"finally I will speak\", not a noun \"boundary\"."
+- word: "jer.18.11#28"
+  english: "his/its"
+  why: "ἕκαστος ἀπὸ ὁδοῦ αὐτοῦ: each one's way; the nearest noun λογισμόν is not the referent; the open form."
+- word: "jer.18.14#10"
+  lemma: "Λίβανος"
+  tag: "N-GSM"
+  sense: name
+  why: "χιὼν ἀπὸ τοῦ Λιβάνου: Lebanon, the name; the lowercase form row λιβάνου (Leviticus, frankincense) matched it."
+- word: "jer.18.14#13"
+  tag: "N-NSN"
+  why: "μὴ ἐκκλινεῖ ὕδωρ ... φερόμενον: the water is the subject of ἐκκλινεῖ (\"will water turn aside\"), not its object (wrong actor)."
+- word: "jer.18.16#2"
+  tag: "V-AAN"
+  why: "τοῦ τάξαι τὴν γῆν: the articular infinitive, not the middle imperative (\"of the appoint\")."
+- word: "jer.18.22#13"
+  sense: take-in-hand
+  why: "ἐνεχείρησαν λόγον εἰς σύνλημψίν μου: the plotters took a word in hand themselves; nothing is put into anyone's hands."
+- word: "jer.19.3#45"
+  english: "his/its"
+  why: "παντὸς ἀκούοντος αὐτὰ ἠχήσει τὰ ὦτα αὐτοῦ: the hearer's ears; the nearest noun τόπον is not the referent; the open form."
+- word: "jer.19.14#7"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "οὗ ἀπέστειλεν αὐτὸν Κύριος ἐκεῖ: the adverb \"where ... there\", not the relative \"which\"."
+- word: "jer.20.10#12"
+  english: "him/it"
+  why: "ἐπισυστῶμεν ἐπ’ αὐτῷ: the plotters' target, a person; the nearest noun ψόγον is not the referent; the open form."
+- word: "jer.20.10#15"
+  tag: "N-NPM"
+  why: "ἄνδρες φίλοι αὐτοῦ: the noun \"friends\" in apposition, plural (the adjective tag gave singular \"friend\")."
+- word: "jer.20.10#16"
+  english: "his/its"
+  why: "φίλοι αὐτοῦ: a person's friends; the nearest noun ψόγον is not the referent; the open form."
+- word: "jer.20.10#20"
+  english: "his/its"
+  why: "τὴν ἐπίνοιαν αὐτοῦ: a person's notion; the nearest noun ψόγον is not the referent; the open form."
+- word: "jer.20.10#32"
+  english: "him/it"
+  why: "ἐξ αὐτοῦ: vengeance taken out of a person; the nearest noun ψόγον is not the referent; the open form."
+- word: "jer.20.11#3"
+  after: "[is]"
+  why: "ὁ δὲ κύριος μετ’ ἐμοῦ: verbless clause; \"But the Lord with me\" does not read."
+- word: "jer.20.11#21"
+  tag: "N-APF"
+  why: "οὐκ ἐνόησαν ἀτιμίας αὐτῶν, αἵ: accusative plural \"dishonors\", the object, agreeing with the plural relative αἵ."
+- word: "jer.20.11#27"
+  tag: "V-FPI-3P"
+  why: "αἳ δι’ αἰῶνος οὐκ ἐπιλησθήσονται: a true passive, the dishonors \"will not be forgotten\"; the active reading (the form row's deponent) reversed the sense."
+- word: "jer.20.14#19"
+  subject: ""
+  why: "ἡ ἡμέρα ... μὴ ἔστω ἐπευκτή: the day is the subject stated before; the pronoun \"her\" read as the mother (wrong actor)."
+- word: "jer.20.15#12"
+  tag: "A-NSN"
+  why: "Ἐτέχθη σοι ἄρσεν: the male is the subject of the passive, nominative."
+- word: "jer.20.18#4"
+  tag: "V-2AAI-1S"
+  why: "ἵνα τί τοῦτο ἐξῆλθον ἐκ μήτρας: the speaker's own birth (ἐτέχθην 20:14, μήτρα 20:17), first singular \"I went forth\"."
+- word: "jer.21.4#28"
+  sense: midst
+  why: "εἰς τὸ μέσον τῆς πόλεως: \"into the midst\", not the ἀνὰ μέσον sense \"between\"."
+- word: "jer.21.10#22"
+  subject: "he/she/it"
+  why: "κατακαύσει αὐτήν: the king of Babylon burns the city; with no pronoun after the city's passive the city read as the burner (wrong actor)."
+- word: "jer.21.12#20"
+  subject: ""
+  why: "ὅπως μὴ ἀναφθῇ ὡς πῦρ ἡ ὀργή μου: the wrath is the stated subject after a ὡς phrase (ursinia-vff.70 (5)); no doubled pronoun."
+# Jeremiah 51-52
+- word: "jer.51.5#12"
+  english: "Almighty"
+  why: "Κυρίου Παντοκράτορος: Swete's capital title in apposition, not the start of speech (\"Of Almighty\"; as Job 15:25)."
+- word: "jer.51.5#13"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.51.5#21"
+  after: "[ones]"
+  why: "ἀπὸ τῶν ἁγίων Ἰσραήλ: the adjective has no noun; \"the holy Israel\" made it an adjective of Israel."
+- word: "jer.51.5#22"
+  english: "of Israel"
+  why: "Ἰσραήλ is the genitive of τῶν ἁγίων, \"the holy [ones] of Israel\"."
+- word: "jer.51.6#18"
+  sense: because
+  why: "ὅτι gives the reason for fleeing."
+- word: "jer.51.7#3"
+  after: "[is]"
+  why: "ποτήριον χρυσοῦν Βαβυλὼν ἐν χειρὶ Κυρίου: verbless; does not read without the linking verb."
+- word: "jer.51.7#15"
+  subject: ""
+  why: "ἐπίοσαν ἔθνη: the nations drank; with \"they\" the nations read as what was drunk (wrong case role)."
+- word: "jer.51.7#16"
+  tag: "N-NPN"
+  why: "ἔθνη is the subject of ἐπίοσαν, nominative."
+- word: "jer.51.9#16"
+  sense: because
+  why: "ὅτι gives the reason for leaving her."
+- word: "jer.51.9#23"
+  sense: uplift
+  why: "ἐξῆρεν ἕως τῶν ἄστρων: the judgment rose up to the stars, not \"set out\" on a journey (the ἐξῆρεν form row's sense)."
+- word: "jer.51.11#13"
+  sense: because
+  why: "ὅτι gives the reason for the commands."
+- word: "jer.51.11#17"
+  after: "[is]"
+  why: "ἡ ὀργὴ αὐτοῦ: verbless clause; does not read without the linking verb. On ὀργή, not αὐτοῦ: the possessive moves before its noun and carried the \"[is]\" with it (\"his [is] wrath\"). Coordinator, from the Jer 51-52 agent's note."
+- word: "jer.51.11#22"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.51.12#12"
+  sense: because
+  why: "ὅτι gives the reason for the commands."
+- word: "jer.51.12#13"
+  sense: take-in-hand
+  why: "ἐνεχείρησεν with no object: has set his hand to it, not \"entrusted\"."
+- word: "jer.51.14#1"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.51.17#13"
+  sense: because
+  why: "ὅτι gives the reason for the shame."
+- word: "jer.51.17#17"
+  before: "[there]"
+  why: "οὐκ ἔστιν πνεῦμα ἐν αὐτοῖς: existential; \"is not spirit in them\" has no subject."
+- word: "jer.51.18#2"
+  english: "they are"
+  why: "μάταιά ἐστιν, ἔργα μεμωκημένα: neuter plural predicate with the Greek singular verb; English plural (README: neuter plural subject). (english ...) rather than (subject \"they\"), which kept \"is\" (\"Vain they is\")."
+- word: "jer.51.16#3"
+  subject: "he/she/it"
+  why: "εἰς φωνὴν ἔθετο ἦχος ὕδατος: the subject is the one who made the earth (51:15); ἦχος is the object, not the actor."
+- word: "jer.51.16#4"
+  tag: "N-ASN"
+  why: "ἦχος ὕδατος, the object of ἔθετο (neuter ἦχος, accusative); read as the nominative it made the sound the one who put it."
+- word: "jer.51.19#3"
+  after: "[is]"
+  why: "οὐ τοιαύτη μερὶς τῷ Ἰακώβ: verbless; does not read without the linking verb."
+- word: "jer.51.19#6"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.51.19#15"
+  after: "[is]"
+  why: "Κύριος ὄνομα αὐτῷ: verbless; does not read without the linking verb."
+- word: "jer.51.24#12"
+  tag: "N-APF"
+  why: "πάσας τὰς κακίας αὐτῶν: accusative plural with its article, \"all their wickednesses\"."
+- word: "jer.51.26#14"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.51.27#9"
+  english: "with trumpet"
+  why: "σάλπιγγι: dative of means, blow with a trumpet; \"to trumpet\" made it the recipient (ursinia-vff.70 (3))."
+- word: "jer.51.38#1"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.51.38#5"
+  subject: "they"
+  why: "ὡς λέοντες ἐξηγέρθησαν: λέοντες is inside the ὡς comparison, not the subject; without the pronoun the lions awoke."
+- word: "jer.51.42#11"
+  subject: "he/she/it"
+  why: "κατεκαλύφθη: Babylon is covered by the sea; with no pronoun the sea read as covered."
+- word: "jer.51.50#8"
+  after: "[ones]"
+  why: "οἱ μακρόθεν: the article with an adverb and no noun; \"the from afar\" does not read."
+- word: "jer.51.51#15"
+  after: "[things]"
+  why: "τὰ ἅγια ἡμῶν: the adjective has no noun; \"our holy\" does not read."
+- word: "jer.51.53#1"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.51.53#9"
+  sense: because
+  why: "ὅτι, the second reason."
+- word: "jer.51.53#11"
+  subject: "he/she/it"
+  why: "ὀχυρώσῃ τὰ τείχη: Babylon secures the walls; the walls read as the subject (wrong actor)."
+- word: "jer.51.55#1"
+  sense: because
+  why: "ὅτι gives the reason for the outcry."
+- word: "jer.51.56#1"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.51.56#14"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.51.57#5"
+  english: "with drunkenness"
+  why: "μέθῃ: dative of means; \"to drunkenness\" made it the recipient (ursinia-vff.70 (3))."
+- word: "jer.51.57#21"
+  english: "Almighty"
+  after: "[is]"
+  why: "Κύριος Παντοκράτωρ ὄνομα αὐτῷ: the capital title is in apposition, not speech; verbless, needs the linking verb."
+- word: "jer.51.59#14"
+  english: "son"
+  why: "Σαραίᾳ υἱῷ Νηρείου υἱῷ Μαασαίου: the second υἱῷ is apposition in the chain; \"to son of Maaseiah\" read as a second recipient."
+- word: "jer.51.59#31"
+  english: "his/its"
+  why: "τῆς βασιλείας αὐτοῦ: Zedekiah's reign; \"its\" took ἔτει; the open form (as 4 Kgdms 25:1)."
+- word: "jer.51.59#33"
+  after: "[was]"
+  why: "καὶ Σαραίας ἄρχων δώρων: verbless; does not read without the linking verb."
+- word: "jer.51.60#8"
+  subject: ""
+  why: "ἃ ἥξει: the relative is the subject; no pronoun."
+- word: "jer.51.62#25"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.51.63#19"
+  sense: midst
+  why: "εἰς μέσον τοῦ Εὐφράτου: into the midst of the river, not \"between\"."
+- word: "jer.51.64#14"
+  english: "whom"
+  why: "τῶν Χαλδαίων ὧν: the relative of persons is \"whom\" (rule 16a)."
+- word: "jer.52.1#21"
+  english: "his/its"
+  why: "As 4 Kgdms 24:18."
+- word: "jer.52.4#9"
+  english: "his/its"
+  why: "τῆς βασιλείας αὐτοῦ: Zedekiah's reign; the open form (as 4 Kgdms 25:1)."
+- word: "jer.52.4#12"
+  english: "the"
+  why: "ἐν μηνὶ τῷ ἐνάτῳ: the article of the ordinal, \"in month the ninth\"; the dative helper doubled (ursinia-vff.66 (2))."
+- word: "jer.52.4#34"
+  english: "with four-square"
+  why: "τετραπόδοις: dative of means, built around with squared [stones]; \"to\" made it a recipient."
+- word: "jer.52.9#2"
+  sense: seize
+  why: "συνέλαβον τὸν βασιλέα: seized, not \"conceived\" (as 4 Kgdms 25:6)."
+- word: "jer.52.20#21"
+  english: "Solomon"
+  why: "ὁ βασιλεὺς Σαλωμών: the name in apposition, not \"the king of Solomon\" (as 4 Kgdms 25:2)."
+- word: "jer.52.20#26"
+  before: "[there]"
+  why: "οὐκ ἦν σταθμὸς τοῦ χαλκοῦ: existential (as 4 Kgdms 25:16)."
+- word: "jer.52.21#16"
+  subject: ""
+  why: "σπαρτίον δώδεκα πήχεων περιεκύκλου αὐτόν: the cord is the stated subject; no doubled pronoun."
+- word: "jer.52.24#8"
+  tag: "A-ASM"
+  why: "τὸν πρῶτον: first (πρῶτος is itself the superlative), not \"most first\" (as 4 Kgdms 25:18)."
+- word: "jer.52.31#17"
+  english: "month"
+  why: "ἐν τῷ δωδεκάτῳ μηνί: the dative helper doubled, \"the twelfth to month\" (ursinia-vff.66 (2))."
+- word: "jer.52.33#15"
+  english: "his/its"
+  why: "κατὰ πρόσωπον αὐτοῦ: before the king; \"its\" took ἄρτον; the open form (as 4 Kgdms 25:29)."
+- verse: "jer.51.29"
+  why: "λογισμὸς Κυρίου τοῦ θεῖναι τὴν γῆν ...: the subject moved before ἐξανέστη took the purpose infinitive along without its object, leaving \"got up upon Babylon the land of Babylon\" (rule fault: τοῦ + infinitive purpose, ursinia-vff.62). ἐπόνεσεν takes sense toil: the 3 Kgdms row's \"hurt in\" needs an object."
+  literal:
+    - ["The earth", 2, 3]
+    - ["quaked", 1]
+    - ["and", 4]
+    - ["toiled,", [5, toil, "πονέω"]]
+    - ["since", 6]
+    - ["calculation", [10, calculation, "λογισμός"]]
+    - ["of [the] Lord", 11]
+    - ["got up", [7, get-up, "ἐξανίστημι"]]
+    - ["upon", 8]
+    - ["Babylon", [9, name, "Βαβυλών"]]
+    - ["to put", [12, infinitive], 13]
+    - ["the land", 14, [15, land]]
+    - ["of Babylon", 16]
+    - ["into", 17]
+    - ["obliteration", [18, obliteration, "ἀφανισμός"]]
+    - ["and", 19]
+    - ["not", 20]
+    - ["her", 22]
+    - ["to be inhabited.", [21, inhabit, "κατοικέω"]]
+- verse: "jer.51.41"
+  why: "πῶς ἑάλω καὶ ἐθηρεύθη τὸ καύχημα: the question inversion put \"he/she/it\" inside \"was caught\" (a lint error) though the boast is the subject of both verbs; Greek order kept."
+  literal:
+    - ["How", 1]
+    - ["was caught", [2, be-caught, "ἁλίσκομαι"]]
+    - ["and", 3]
+    - ["was hunted", [4, hunt, "θηρεύω"]]
+    - ["the boast", 5, 6]
+    - ["of all", 7]
+    - ["the earth?", 8, 9]
+    - ["How", 10]
+    - ["did", 11]
+    - ["Babylon", 12]
+    - ["come to be", {cont: 11}]
+    - ["into", 13]
+    - ["obliteration", [14, obliteration, "ἀφανισμός"]]
+    - ["in", 15]
+    - ["the nations?", 16, 17]
+- verse: "jer.52.1"
+  why: "Ὄντος ... ἔτους Σεδεκίου: genitive absolute with the subject after the participle and its predicate, not recognized (\"Of being of twentieth ... of Zedekiah\"; ursinia-vff.69 (4)). Name and [was] as 4 Kgdms 24:18."
+  literal:
+    - ["Zedekiah", [6, name, "Σεδεκίας"]]
+    - ["being", 1]
+    - ["of twentieth", [2, twentieth, "εἰκοστός"]]
+    - ["and", 3]
+    - ["of one", 4]
+    - ["year", [5, year, "ἔτος"]]
+    - ["in", 7]
+    - ["his", [8, infinitive], 10]
+    - ["reigning,", 9]
+    - ["and", 11]
+    - ["eleven", 12]
+    - ["years", 13]
+    - ["reigned", 14]
+    - ["in", 15]
+    - ["Jerusalem;", 16]
+    - ["and", 17]
+    - ["name", 18]
+    - ["to his/its", 21]
+    - ["mother", [19, absorbed], 20]
+    - ["[was]"]
+    - ["Hamutal", [22, name, "Ἁμειταάλ"]]
+    - ["daughter", 23]
+    - ["of Jeremiah", 24]
+    - ["out of", 25]
+    - ["Libnah.", [26, name, "Λημνά"]]
+- verse: "jer.52.14"
+  why: "ἡ δύναμις τῶν Χαλδαίων ἡ μετὰ τοῦ ἀρχιμαγείρου: the attributive phrase was left after the verb and read as its object (\"took down the [one] with the chief cook\"); it moves with its subject (rule fault, ursinia-vff.67 (7))."
+  literal:
+    - ["And", 1]
+    - ["every", [2, every]]
+    - ["wall", 3]
+    - ["of Jerusalem", 4]
+    - ["round about", 5]
+    - ["the power", 7, 8]
+    - ["of the Chaldeans", 9, 10]
+    - ["the [one] with", 11, 12]
+    - ["the chief cook", 13, [14, chief-cook, "ἀρχιμάγειρος"]]
+    - ["took down.", 6]
+# Jeremiah 1-3 (pins)
+- verse: "jer.2.2"
+  why: "ἐξακολουθῆσαί σε τῷ ἁγίῳ Ἰσραήλ: σε is the infinitive's subject (you followed), τῷ ἁγίῳ its dative object; the rule gave \"to follow you out to the holy Israel\" (wrong actor, and the holy [one] of Israel read as \"holy Israel\")."
+  literal:
+    - ["And", 1]
+    - ["he/she/it said,", 2]
+    - ["These", 3]
+    - ["[the]"]
+    - ["Lord", 5]
+    - ["says,", 4]
+    - ["I remembered", 6]
+    - ["mercy", 7]
+    - ["of your", 9]
+    - ["youth", 8]
+    - ["and", 10]
+    - ["love", 11]
+    - ["of its", 13]
+    - ["perfection,", [12, perfection, "τελείωσις"]]
+    - ["you", 15]
+    - ["to follow", [14, follow-out, "ἐξακολουθέω"]]
+    - ["out", {cont: 14}]
+    - ["the holy", 16, 17]
+    - ["[one]"]
+    - ["of Israel,", 18]
+    - ["[the]"]
+    - ["Lord", 20]
+    - ["says.", 19]
+- verse: "jer.2.6"
+  why: "οὐ διώδευσεν ἐν αὐτῇ οὐθέν: οὐθέν is the subject; the rule gave \"he/she/it did not travel through in it anything\" (wrong actor)."
+  literal:
+    - ["And", 1]
+    - ["they did not say,", 2, 3]
+    - ["Where", 4]
+    - ["[the]"]
+    - ["Lord", 6]
+    - ["having led", [7, attributive], 8]
+    - ["us", 9]
+    - ["up", {cont: 8}]
+    - ["out of", 10]
+    - ["land", [11, land]]
+    - ["of Egypt", 12]
+    - ["is,", 5]
+    - ["the [one] having ushered", 13, [14, usher, "καθοδηγέω"]]
+    - ["us", 15]
+    - ["in", 16]
+    - ["the wilderness", 17, 18]
+    - ["in", 19]
+    - ["untried", [21, untried, "ἄπειρος"]]
+    - ["and", 22]
+    - ["untrodden", [23, untrodden, "ἄβατος"]]
+    - ["earth,", 20]
+    - ["in", 24]
+    - ["waterless", [26, waterless, "ἄνυδρος"]]
+    - ["and", 27]
+    - ["fruitless", [28, fruitless, "ἄκαρπος"]]
+    - ["earth,", 25]
+    - ["in", 29]
+    - ["land", [30, land]]
+    - ["in", 31]
+    - ["which", 32]
+    - ["anything", [37, anything]]
+    - ["did not travel through", 33, [34, travel-through, "διοδεύω"]]
+    - ["in", 35]
+    - ["it", 36]
+    - ["and", 38]
+    - ["human", 41]
+    - ["did not reside", 39, 40]
+    - ["there?", 42]
+- verse: "jer.2.7"
+  why: "ἤγαγον: the Lord speaks (my land, my inheritance), \"I brought\"; τοῦ φαγεῖν ὑμᾶς τοὺς καρπούς: ὑμᾶς is the infinitive's subject, the fruits its object; the rule gave \"they brought\" and \"of eating you\" (wrong actor)."
+  literal:
+    - ["And", 1]
+    - ["I brought", 2]
+    - ["you", 3]
+    - ["into", 4]
+    - ["Carmel,", [5, unrendered], [6, name, "Κάρμηλος"]]
+    - ["of", [7, infinitive]]
+    - ["your", 9]
+    - ["eating", 8]
+    - ["his/its", 12]
+    - ["fruits", [10, absorbed], 11]
+    - ["and", 13]
+    - ["his/its", 16]
+    - ["good;", [14, absorbed], 15]
+    - ["and", 17]
+    - ["you went in", 18]
+    - ["and", 19]
+    - ["you defiled", [20, defile, "μιαίνω"]]
+    - ["my", 23]
+    - ["land,", [21, absorbed], [22, land]]
+    - ["and", 24]
+    - ["my", 27]
+    - ["inheritance", [25, absorbed], 26]
+    - ["you put", 28]
+    - ["into", 29]
+    - ["abomination.", 30]
+- verse: "jer.2.16"
+  why: "οὐχὶ ταῦτα ἐποίησέν σοι τὸ καταλιπεῖν σε ἐμέ;: the articular infinitive is the subject and σε its subject; the rule gave \"no these he/she/it made to you to leave you me?\" (οὐχί as \"no\", wrong actor; ursinia-vff.66 (3))."
+  literal:
+    - ["And", 1]
+    - ["sons", 2]
+    - ["of Memphis", [3, name, "Μέμφις"]]
+    - ["and", 4]
+    - ["Tahpanhes", [5, name, "Ταφνάς"]]
+    - ["knew", 6]
+    - ["you", 7]
+    - ["and", 8]
+    - ["were jeering", [9, jeer, "καταπαίζω"]]
+    - ["at you;", 10]
+    - ["did", 13]
+    - ["not", [11, not]]
+    - ["your", 17]
+    - ["leaving", [15, infinitive], [16, leave, "καταλείπω"]]
+    - ["me", 18]
+    - ["make", {cont: 13}]
+    - ["these", 12]
+    - ["to you?", 14]
+- verse: "jer.2.19"
+  why: "πικρόν σοι τὸ καταλιπεῖν σε ἐμέ: the articular infinitive is the subject, σε its subject; the rule gave \"bitter to you to leave you me\" (who leaves whom reversed), and the verbless clause needs [is]."
+  literal:
+    - ["Your", 5]
+    - ["apostasy", [3, absorbed], 4]
+    - ["will discipline", [1, discipline, "παιδεύω"]]
+    - ["you,", 2]
+    - ["and", 6]
+    - ["your", 9]
+    - ["wickedness", [7, absorbed], 8]
+    - ["will reprove", 10]
+    - ["you;", 11]
+    - ["and", 12]
+    - ["know", 13]
+    - ["and", 14]
+    - ["see", 15]
+    - ["that", 16]
+    - ["your", 21]
+    - ["leaving", [19, infinitive], [20, leave, "καταλείπω"]]
+    - ["me", 22]
+    - ["[is]"]
+    - ["bitter", 17]
+    - ["to you,", 18]
+    - ["the Lord your God", 24, 25, 26, 27]
+    - ["says;", 23]
+    - ["and", 28]
+    - ["I was not pleased", 29, 30]
+    - ["upon", 31]
+    - ["you,", 32]
+    - ["the Lord your God", 34, 35, 36, 37]
+    - ["says.", 33]
+- verse: "jer.3.9"
+  why: "ἡ πορνεία αὐτῆς after the verb: the subject moved without its possessive, \"fornication came to be into nothing her\"; and ἐμοίχευσεν took no pronoun, reading the tree as its subject."
+  literal:
+    - ["and", 1]
+    - ["her", 7]
+    - ["fornication", [5, absorbed], 6]
+    - ["came to be", 2]
+    - ["into", 3]
+    - ["nothing,", [4, nothing]]
+    - ["and", 8]
+    - ["he/she/it committed adultery", 9]
+    - ["the tree", 10, 11]
+    - ["and", 12]
+    - ["the stone.", 13, 14]
+- verse: "jer.3.11"
+  why: "Ἐδικαίωσεν τὴν ψυχὴν αὐτοῦ Ἰσραήλ: Israel, after the object, is the subject; the rule gave \"He/she/it justified his soul Israel\" (doubled subject)."
+  literal:
+    - ["And", 1]
+    - ["[the]"]
+    - ["Lord", 3]
+    - ["said", 2]
+    - ["to", [4, to]]
+    - ["me,", 5]
+    - ["Israel", 10]
+    - ["justified", 6]
+    - ["his", 9]
+    - ["soul", [7, absorbed], 8]
+    - ["from", 11]
+    - ["the treacherous", 12, [13, treacherous, "ἀσύνθετος"]]
+    - ["Judah.", 14]
+- verse: "jer.3.16"
+  why: "Κιβωτὸς διαθήκης Ἁγίου Ἰσραήλ: Swete's capital Ἁγίου opened a second speech and read \"Of holy Israel\" (Israel holy); it is the holy [one] of Israel (ursinia-vff.69 (8))."
+  literal:
+    - ["And", 1]
+    - ["it will be", 2]
+    - ["if", [3, if]]
+    - ["you be multiplied", [4, multiply, "πληθύνω"]]
+    - ["and", 5]
+    - ["you grow", 6]
+    - ["upon", 7]
+    - ["the earth", 8, 9]
+    - ["in", 10]
+    - ["those", 13]
+    - ["days,", [11, absorbed], 12]
+    - ["[the]"]
+    - ["Lord", 15]
+    - ["says,", 14]
+    - ["they will not say", 16, [17, say, "λέγω"]]
+    - ["further,", 18]
+    - ["Ark", 19]
+    - ["of covenant", 20]
+    - ["of [the] holy [one]", 21]
+    - ["of Israel,", 22]
+    - ["he/she/it will not go up", 23, 24]
+    - ["upon", 25]
+    - ["heart,", 26]
+    - ["he/she/it will not be called by name", 27, [28, call-by-name, "ὀνομάζω"]]
+    - ["not even", 29]
+    - ["he/she/it will be visited", [30, visit, "ἐπισκέπτομαι"]]
+    - ["and", 31]
+    - ["will not be made", 32, [33, make, "ποιέω"]]
+    - ["further.", 34]
+- verse: "jer.3.21"
+  why: "ἠκούσθη κλαυθμοῦ: the genitive is φωνή's (ἀκούω's genitive \"\" dropped the \"of\"); θεοῦ Ἁγίου αὐτῶν: Swete's capital title, \"their holy [one]\", not \"Holy of them\"; ὅτι gives the reason."
+  literal:
+    - ["Voice", 1]
+    - ["out of", 2]
+    - ["lips", 3]
+    - ["was heard", 4]
+    - ["of wailing", [5, wailing, "κλαυθμός"]]
+    - ["and", 6]
+    - ["supplication", 7]
+    - ["of sons", 8]
+    - ["of Israel,", 9]
+    - ["because", [10, because]]
+    - ["they wronged", [11, wrong, "ἀδικέω"]]
+    - ["in", 12]
+    - ["their", 15]
+    - ["ways,", [13, absorbed], 14]
+    - ["they forgot", 16]
+    - ["God,", 17]
+    - ["their", 19]
+    - ["holy [one].", 18]
+- verse: "jer.3.23"
+  why: "διὰ Κυρίου θεοῦ ἡμῶν ἡ σωτηρία: the rule gave \"[the] Lord of our God\" (ursinia-vff.66 (9)), and the verbless clause needs [is]."
+  literal:
+    - ["Really", 1]
+    - ["into", 2]
+    - ["falsehood", 3]
+    - ["the heaps", 5, [6, heap, "βουνός"]]
+    - ["and", 7]
+    - ["the power", 8, 9]
+    - ["of the mountains", 10, 11]
+    - ["were,", 4]
+    - ["except", 12]
+    - ["through", 13]
+    - ["[the]"]
+    - ["Lord", 14]
+    - ["our", 16]
+    - ["God", 15]
+    - ["[is]"]
+    - ["the safety", 17, 18]
+    - ["of Israel.", [19, unrendered], 20]
+# Jeremiah 32-34
+- word: "jer.32.4#11"
+  sense: handing-over
+  why: "παραδόσει παραδοθήσεται: the cognate dative of the act, \"by handing over\", not \"tradition\"."
+- word: "jer.32.4#19"
+  tag: "N-NSN"
+  why: "λαλήσει στόμα αὐτοῦ πρὸς στόμα αὐτοῦ: the first στόμα is the subject (\"his mouth will speak\"), the rules read it as the object."
+- word: "jer.32.7#21"
+  after: "[is]"
+  why: "ὅτι σοὶ κρίσις παραλαβεῖν: verbless, unreadable without [is]."
+- word: "jer.32.8#30"
+  after: "[is]"
+  why: "ὅτι σοὶ κρίμα κτήσασθαι: verbless, unreadable without [is]."
+- word: "jer.32.8#33"
+  english: "him/it"
+  why: "κτήσασθαι αὐτόν: the field; the rules took a name for its antecedent and wrote \"him\". Open form."
+- word: "jer.32.8#35"
+  after: "[are]"
+  why: "καὶ σὺ πρεσβύτερος: verbless, unreadable without [are]."
+- word: "jer.32.9#11"
+  sense: weigh
+  why: "ἔστησα ... σίκλους ... ἀργυρίου: weighing out the price."
+- word: "jer.32.10#11"
+  sense: weigh
+  why: "ἔστησα τὸ ἀργύριον ἐν ζυγῷ: weighed the silver in the scale."
+- word: "jer.32.10#15"
+  sense: scale
+  why: "ἐν ζυγῷ: the balance for weighing, not a yoke."
+- word: "jer.32.11#2"
+  tag: "V-2AAI-1S"
+  why: "ἔλαβον: Jeremiah tells it, \"I took\" (ἔδωκα follows)."
+- word: "jer.32.18#7"
+  tag: "N-APF"
+  why: "ἀποδιδοὺς ἁμαρτίας πατέρων: the accusative plural object, \"sins\", not a genitive singular."
+- word: "jer.32.19#18"
+  after: "[are]"
+  why: "οἱ ὀφθαλμοί σου εἰς τὰς ὁδούς: verbless, unreadable without [are]."
+- word: "jer.32.20#1"
+  english: "who"
+  why: "ὃς ἐποίησας: God addressed, a person."
+- word: "jer.32.22#4"
+  tag: "A-DPN"
+  why: "ἐν ὁράμασιν μεγάλοις: agrees with the neuter ὁράμασιν; the masculine reading gave \"in visions to great\"."
+- word: "jer.32.23#19"
+  after: "[things]"
+  why: "ἅπαντα ἅ: substantive, \"entire [things] which\"; \"entire which\" does not read."
+- word: "jer.32.23#24"
+  sense: do
+  why: "ποιέω of commands: do."
+- word: "jer.32.24#7"
+  sense: seize
+  why: "συλλαβεῖν αὐτήν: to seize the city, not conceive."
+- word: "jer.32.27#1"
+  after: "[am]"
+  why: "Ἐγὼ Κύριος ὁ θεός: verbless, unreadable without [am]."
+- word: "jer.32.27#11"
+  sense: anything
+  why: "τι in a question: \"anything\", not the person \"one\"."
+- word: "jer.32.30#11"
+  sense: do
+  why: "ποιοῦντες τὸ πονηρόν: doing the evil."
+- word: "jer.32.31#17"
+  tag: "N-GSF"
+  why: "ἀφ’ ἧς ἡμέρας: genitive singular with the relative, \"from which day\"."
+- word: "jer.32.32#10"
+  english: "which"
+  why: "ὧν: the evils (πονηρίας), attracted relative, not persons."
+- word: "jer.32.32#11"
+  sense: do
+  why: "ὧν ἐποίησαν: the evils they did."
+- word: "jer.32.37#9"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "οὗ ... ἐκεῖ: the adverb \"where\", not the relative."
+- word: "jer.32.37#33"
+  sense: rely
+  why: "πεποιθότας: the perfect of πείθω is intransitive, trusting, not \"having persuaded\"."
+- word: "jer.32.44#12"
+  sense: call-to-witness
+  why: "διαμαρτυρῇ μάρτυρας: as 32:10, calling witnesses, not warning."
+- word: "jer.32.44#40"
+  tag: "N-APF"
+  why: "τὰς ἀποικίας αὐτῶν: accusative plural with its article."
+- verse: "jer.32.14"
+  why: "Κύριος Παντοκράτωρ: Swete's capital title opened speech (\"said, Almighty, Take\"), making Almighty an addressee; the title stays with the subject, as 2 Kgdms 7:8 (rule fault: a capital title after Κύριος is not speech)."
+  literal:
+    - ["So", 1]
+    - ["[the]"]
+    - ["Lord", 3]
+    - ["Almighty", 4]
+    - ["said,", 2]
+    - ["Take", 5]
+    - ["the scroll", 6, 7]
+    - ["of the property", 8, [9, property, "κτῆσις"]]
+    - ["this", 10]
+    - ["and", 11]
+    - ["the scroll", 12, 13]
+    - ["read", [14, attributive], [15, read, "ἀναγινώσκω"]]
+    - ["and", 16]
+    - ["you will put", 17]
+    - ["it", 18]
+    - ["into", 19]
+    - ["earthen", [21, earthen, "ὀστράκινος"]]
+    - ["container,", [20, container, "ἀγγεῖον"]]
+    - ["so that", 22]
+    - ["he/she/it may remain throughout", [23, remain-throughout, "διαμένω"]]
+    - ["more", [25, more]]
+    - ["days.", 24]
+- verse: "jer.32.40"
+  why: "πρὸς τὸ μὴ ἀποστῆναι αὐτούς: the intransitive second aorist's accusative is its subject, \"their not withdrawing\"; the rules made it the object (\"withdrawing them\"), reversing who withdraws (rule fault, as .67 (5))."
+  literal:
+    - ["And", 1]
+    - ["I will arrange", 2]
+    - ["to them", 3]
+    - ["everlasting", 5]
+    - ["covenant,", 4]
+    - ["which", 6]
+    - ["I will not turn back at all", 7, 8, [9, turn-back, "ἀποστρέφω"]]
+    - ["at back", 10]
+    - ["of them;", 11]
+    - ["and", 12]
+    - ["my", 15]
+    - ["fear", [13, absorbed], 14]
+    - ["I will give", 16]
+    - ["into", 17]
+    - ["their", 20]
+    - ["heart", [18, absorbed], 19]
+    - ["to", [21, to]]
+    - ["their", 25]
+    - ["not", [22, infinitive], 23]
+    - ["withdrawing", 24]
+    - ["from", 26]
+    - ["me.", 27]
+- word: "jer.33.2#12"
+  after: "[is]"
+  why: "Κύριος ὄνομα αὐτῷ: verbless, unreadable without [is]."
+- word: "jer.33.6#9"
+  tag: "V-FAI-1S"
+  why: "φανερώσω between futures: future, \"I will make apparent\", not a subjunctive rendered as present."
+- word: "jer.33.7#14"
+  sense: also
+  why: "καθὼς καὶ τὸ πρότερον: adverbial καί, \"just as also\"."
+- word: "jer.33.8#19"
+  tag: "V-2AAI-3P"
+  why: "ὧν ἥμαρτόν μοι: they sinned, parallel to ἡμάρτοσαν; God is the speaker, \"I sinned to me\" is false."
+- word: "jer.33.10#13"
+  sense: desolate
+  why: "Ἔρημός ἐστιν: predicate adjective, desolate."
+- word: "jer.33.13#30"
+  tag: "N-NPN"
+  why: "παρελεύσεται πρόβατα: the sheep are the subject; the rules read the object."
+- verse: "jer.33.11"
+  why: "Κυρίῳ Παντοκράτορι: Swete's capital title opened speech (\"Lord, To Almighty\"), rule fault as .66 (10); λεγόντων is a substantive participle (\"of [ones] saying\"), ὅτι as in the Psalms refrain (Ps 135:1): \"because kindhearted ..., because into the age his/its mercy\"."
+  literal:
+    - ["voice", 1]
+    - ["of gladness", 2]
+    - ["and", 3]
+    - ["voice", 4]
+    - ["of joyfulness,", [5, joyfulness, "χαρμοσύνη"]]
+    - ["voice", 6]
+    - ["of bridegroom", 7]
+    - ["and", 8]
+    - ["voice", 9]
+    - ["of bride,", 10]
+    - ["voice", 11]
+    - ["of [ones] saying,", 12]
+    - ["Acknowledge", 13]
+    - ["[the]"]
+    - ["Lord", 14]
+    - ["Almighty,", [15, almighty, "παντοκράτωρ"]]
+    - ["because", [16, because]]
+    - ["kindhearted", 17]
+    - ["[the]"]
+    - ["Lord,", 18]
+    - ["because", [19, because]]
+    - ["into", 20]
+    - ["the age", 21, 22]
+    - ["his/its", 25]
+    - ["mercy;", [23, absorbed], 24]
+    - ["and", 26]
+    - ["they will carry in", [27, carry-in, "εἰσφέρω"]]
+    - ["gifts", 28]
+    - ["into", 29]
+    - ["house", 30]
+    - ["of [the] Lord,", 31]
+    - ["that", 32]
+    - ["I will turn back", [33, turn-back, "ἀποστρέφω"]]
+    - ["all", 34]
+    - ["the exile", 35, [36, exile, "ἀποικία"]]
+    - ["of that", 39]
+    - ["land", [37, absorbed], [38, land]]
+    - ["according to", 40]
+    - ["the former,", 41, 42]
+    - ["[the]"]
+    - ["Lord", 44]
+    - ["said.", 43]
+- verse: "jer.33.12"
+  why: "Ἔσται ... καταλύματα: the subject comes at the end; the rules gave \"He/she/it will be\" beside it, and read τῷ ἐρήμῳ as a predicate noun \"wilderness\" though it is attributive (\"this desolate place\"). Greek order kept with [There]."
+  literal:
+    - ["So", 1]
+    - ["[the]"]
+    - ["Lord", 3]
+    - ["of the powers", 4, 5]
+    - ["said", 2]
+    - ["that,", 6]
+    - ["[There]"]
+    - ["will be", 7]
+    - ["in", 8]
+    - ["this", 11]
+    - ["desolate", [12, absorbed], [13, desolate]]
+    - ["place", [9, absorbed], 10]
+    - ["beside", 14]
+    - ["human's", [15, infinitive], 18]
+    - ["not", 16]
+    - ["being", 17]
+    - ["and", 19]
+    - ["livestock,", 20]
+    - ["in", 21]
+    - ["all", 22]
+    - ["its", 25]
+    - ["cities", [23, absorbed], 24]
+    - ["lodging places", [26, lodging-place, "κατάλυμα"]]
+    - ["of shepherds", 27]
+    - ["bedding down", [28, bed-down, "κοιτάζομαι"]]
+    - ["sheep,", 29]
+- word: "jer.34.1#22"
+  sense: rule
+  why: "ἡ γῆ ἀρχῆς αὐτοῦ: the land of his dominion, not \"beginning\"."
+- word: "jer.34.1#24"
+  tag: "V-IAI-3P"
+  why: "ἐπολέμουν: the subjects before it are plural, \"they were battling\"."
+- word: "jer.34.2#15"
+  sense: handing-over
+  why: "Παραδόσει παραδοθήσεται: cognate dative, as 32:4."
+- word: "jer.34.2#25"
+  sense: seize
+  subject: "he/she/it"
+  why: "συλλήμψεται αὐτήν: the king of Babylon seizes the city; with no pronoun the city read as seizing itself."
+- word: "jer.34.4#6"
+  tag: "N-VSM"
+  why: "Σεδεκία βασιλεῦ Ἰούδα: vocative, with βασιλεῦ; \"of Zedekiah\" is false."
+- word: "jer.34.5#15"
+  sense: also
+  why: "κλαύσονται καὶ σέ: \"also you\"."
+- word: "jer.34.14#4"
+  tag: "N-NPN"
+  why: "πληρωθῇ ἓξ ἔτη: the years are the subject; the rules added \"he/she/it\"."
+- word: "jer.34.16#19"
+  english: "whom"
+  why: "οὓς: the servants and maidservants, persons."
+- word: "jer.34.16#20"
+  tag: "V-AAI-2P"
+  why: "οὓς ἐξαποστείλατε: indicative in a relative clause, \"you sent out\", not a command."
+- word: "jer.34.17#32"
+  tag: "N-ASM"
+  why: "τὸν λιμόν: masculine, agreeing with its article (the NT reading is feminine)."
+- verse: "jer.34.10"
+  why: "οἱ εἰσελθόντες ...: an apposition to the subject (all the nobles and all the people); left after the verb it read as the object of \"turned again\". The whole subject phrase goes before the verb (rule fault: an articular participle in apposition to a moved subject stays behind)."
+  literal:
+    - ["And", 1]
+    - ["all", 3]
+    - ["the nobles", 4, 5]
+    - ["and", 6]
+    - ["all", 7]
+    - ["the people,", 8, 9]
+    - ["the [ones] having gone in", 10, 11]
+    - ["in", 12]
+    - ["the covenant", 13, 14]
+    - ["of sending", [15, infinitive], 16]
+    - ["each", 17]
+    - ["his", 20]
+    - ["servant", [18, absorbed], 19]
+    - ["and", 21]
+    - ["his", 24]
+    - ["maidservant,", [22, absorbed], 23]
+    - ["turned again,", [2, turn-again, "ἐπιστρέφω"]]
+    - ["and", 25]
+    - ["were permitting", [26, permit, "ἐάω"]]
+- verse: "jer.34.15"
+  why: "τοῦ καλέσαι ἄφεσιν ἕκαστον τοῦ πλησίον αὐτοῦ: the rules made ἄφεσιν the gerund's subject (\"remission's calling\"); it is the object, ἕκαστον the one calling. ποιῆσαι τὸ εὐθές: do."
+  literal:
+    - ["And", 1]
+    - ["they turned again", 2]
+    - ["today", 3]
+    - ["to do", [4, do]]
+    - ["the upright", 5, [6, upright, "εὐθής"]]
+    - ["before", 7]
+    - ["my", 9]
+    - ["eyes", 8]
+    - ["of calling", [10, infinitive], 11]
+    - ["remission,", 12]
+    - ["each", 13]
+    - ["of his", 16]
+    - ["neighbor,", [14, absorbed], 15]
+    - ["and", 17]
+    - ["completed", [18, complete, "συντελέω"]]
+    - ["covenant", 19]
+    - ["according to", 20]
+    - ["my", 22]
+    - ["face", 21]
+    - ["in", 23]
+    - ["the house", 24, 25]
+    - ["where", [26, where, "οὗ"]]
+    - ["my", 30]
+    - ["name", [28, absorbed], 29]
+    - ["was called upon", 27]
+    - ["upon", 31]
+    - ["it.", 32]
+# Jeremiah 10-13 pins
+- verse: "jer.10.25"
+  why: "αἳ τὸ ὄνομά σου οὐκ ἐπεκαλέσαντο: in Greek order \"generations which your name did not call upon\" made the name the actor; the relative is the subject, the name the object (rule fault: object fronted inside a relative clause). ἐξανήλωσαν: the doubled trailing word of \"utterly consume\" (as Num 14:35)."
+  literal:
+    - ["Pour out", [1, pour-out, "ἐκχέω"]]
+    - ["your", 4]
+    - ["fury", [2, absorbed], 3]
+    - ["upon", 5]
+    - ["nations", 6]
+    - ["the not", 7, 8]
+    - ["knowing", 9]
+    - ["you", 10]
+    - ["and", 11]
+    - ["upon", 12]
+    - ["generations", 13]
+    - ["which", 14]
+    - ["did not call upon", 18, [19, call-upon, "ἐπικαλέω"]]
+    - ["your", 17]
+    - ["name.", [15, absorbed], 16]
+    - ["Because", [20, because]]
+    - ["they devoured", 21]
+    - ["Jacob", [22, unrendered], 23]
+    - ["and", 24]
+    - ["utterly consumed", [25, utterly-consume, "ἐξαναλίσκω"]]
+    - ["him,", 26]
+    - ["and", 27]
+    - ["his", 30]
+    - ["pasture", [28, absorbed], 29]
+    - ["they laid waste.", [31, lay-waste, "ἐρημόω"]]
+- verse: "jer.11.19"
+  why: "οὐ μὴ μνησθῇ τὸ ὄνομα αὐτοῦ: a true passive, \"his/its name will not be remembered at all\"; μιμνῄσκω's (voice active) made the name remember, and an (english ...) override drops the negation (as Ps 82:5). οὐκέτι after οὐ μή is \"any longer\" (as 50:39). αὐτοῦ, αὐτόν: the speaker (Jeremiah), the rule took the nearer ξύλον/ἄρτον; open forms."
+  literal:
+    - ["but", 2]
+    - ["I", 1]
+    - ["as", 3]
+    - ["lamb", 4]
+    - ["guileless", [5, guileless, "ἄκακος"]]
+    - ["being brought", [6, bring, "ἄγω"]]
+    - ["to be sacrificed", [7, infinitive], 8]
+    - ["I did not know.", 9, 10]
+    - ["Upon", 11]
+    - ["me", 12]
+    - ["they reckoned", [13, reckon, "λογίζομαι"]]
+    - ["evil", 15]
+    - ["calculation,", [14, calculation, "λογισμός"]]
+    - ["saying,", 16]
+    - ["Come here", 17]
+    - ["and", 18]
+    - ["let us throw in", [19, throw-in, "ἐμβάλλω"]]
+    - ["tree", 20]
+    - ["into", 21]
+    - ["his/its", 24]
+    - ["bread,", [22, absorbed], 23]
+    - ["and", 25]
+    - ["let us rub", [26, rub-out, "ἐκτρίβω"]]
+    - ["him/it", 27]
+    - ["out", {cont: 26}]
+    - ["from", 28]
+    - ["earth", 29]
+    - ["of living,", 30]
+    - ["and", 31]
+    - ["his/its", 34]
+    - ["name", [32, absorbed], 33]
+    - ["will not be remembered at all", 35, 36, [37, remember, "μιμνῄσκω"]]
+    - ["any longer.", [38, any-longer]]
+- verse: "jer.11.20"
+  why: "τὴν παρὰ σοῦ ἐκδίκησιν: the article goes with its noun past the attributive phrase, \"the vengeance from you\"; the rules gave \"the [one] from you vengeance\" (rule fault ursinia-vff.68 (4))."
+  literal:
+    - ["Lord", 1]
+    - ["judging", 2]
+    - ["righteous,", 3]
+    - ["proving", 4]
+    - ["kidneys", 5]
+    - ["and", 6]
+    - ["hearts,", 7]
+    - ["may I see", [8, see, "ὁράω"]]
+    - ["the", 9]
+    - ["vengeance", 12]
+    - ["from", [10, from]]
+    - ["you", 11]
+    - ["out of", 13]
+    - ["them,", 14]
+    - ["because", [15, because]]
+    - ["to", [16, to]]
+    - ["you", 17]
+    - ["I uncovered", [18, uncover, "ἀποκαλύπτω"]]
+    - ["my", 21]
+    - ["statute.", [19, absorbed], 20]
+- verse: "jer.12.1"
+  why: "εὐθήνησαν πάντες οἱ ἀθετοῦντες ἀθετήματα: the subject moved without the participle's object, \"the [ones] rejecting were in plenty violations\" (rule fault ursinia-vff.70 (1)); the object goes with its participle. τί ὅτι \"Why [is it] that\" (as Gen 3:1)."
+  literal:
+    - ["Righteous", 1]
+    - ["you are,", 2]
+    - ["Lord,", 3]
+    - ["that", 4]
+    - ["I will make defense", [5, make-defense, "ἀπολογέομαι"]]
+    - ["to", [6, to]]
+    - ["you;", 7]
+    - ["except", 8]
+    - ["decisions", 9]
+    - ["I will speak", 10]
+    - ["to", [11, to]]
+    - ["you.", 12]
+    - ["Why", [13, why]]
+    - ["[is it]"]
+    - ["that", 14]
+    - ["way", 15]
+    - ["of ungodly", 16]
+    - ["is prospered?", 17]
+    - ["All", 19]
+    - ["the [ones] rejecting", 20, [21, reject, "ἀθετέω"]]
+    - ["violations", [22, violation, "ἀθέτημα"]]
+    - ["were in plenty?", [18, be-in-plenty, "εὐθηνέω"]]
+- verse: "jer.12.4"
+  why: "ἕως πότε πενθήσει ἡ γῆ καὶ πᾶς ὁ χόρτος τοῦ ἀγροῦ ξηρανθήσεται: two clauses, the earth mourns and the grass dries up; the rules joined the grass to the subject of \"mourn\" and left \"he/she/it will be dried up\" with no subject (false). The question's \"will\" carries to the second verb."
+  literal:
+    - ["Until", 1]
+    - ["when", 2]
+    - ["will", [3, mourn, "πενθέω"]]
+    - ["the earth", 4, 5]
+    - ["mourn", {cont: 3}]
+    - ["and", 6]
+    - ["all", 7]
+    - ["the grass", 8, 9]
+    - ["of the field", 10, 11]
+    - ["be dried up", [12, dry-up, "ξηραίνω"]]
+    - ["from", 13]
+    - ["wickedness", 14]
+    - ["of the [ones] residing", 15, 16]
+    - ["in", 17]
+    - ["it?", 18]
+    - ["Livestock", 20]
+    - ["were obliterated", [19, obliterate, "ἀφανίζω"]]
+    - ["and", 21]
+    - ["birds,", 22]
+    - ["because", [23, because]]
+    - ["they said,", 24]
+    - ["God", [27, unrendered], 28]
+    - ["will not see", 25, 26]
+    - ["our", 30]
+    - ["ways.", 29]
+- verse: "jer.12.7"
+  why: "τὴν ἠγαπημένην ψυχήν μου: an attributive participle between article and noun, \"my loved soul\"; the rules made it a second object, \"the loved my soul\" (rule fault ursinia-vff.67 (6))."
+  literal:
+    - ["I have forsaken", [1, forsake, "ἐγκαταλείπω"]]
+    - ["my", 4]
+    - ["house,", [2, absorbed], 3]
+    - ["I let go", [5, let-go]]
+    - ["my", 8]
+    - ["inheritance,", [6, absorbed], 7]
+    - ["I gave", 9]
+    - ["my", 13]
+    - ["loved", [10, absorbed], 11]
+    - ["soul", 12]
+    - ["into", 14]
+    - ["hands", 15]
+    - ["of its", 17]
+    - ["enemies.", 16]
+- verse: "jer.13.16"
+  why: "πρὸ τοῦ προσκόψαι πόδας ὑμῶν: the feet are the infinitive's subject (they stumble), the possessive gerund \"before your feet's tripping\" (README); the rules read them as the object, \"tripping your feet\" (a wrong role)."
+  literal:
+    - ["give", 1]
+    - ["to the Lord", 2, 3]
+    - ["your", 5]
+    - ["God", 4]
+    - ["glory", 6]
+    - ["before", 7]
+    - ["growing dark", [8, infinitive], [9, grow-dark, "συσκοτάζω"]]
+    - ["and", 10]
+    - ["before", 11]
+    - ["your", 15]
+    - ["feet's", 14]
+    - ["tripping", [12, infinitive], [13, trip, "προσκόπτω"]]
+    - ["upon", 16]
+    - ["dark", [18, dark, "σκοτεινός"]]
+    - ["mountains;", 17]
+    - ["and", 19]
+    - ["you will bide", [20, bide, "ἀναμένω"]]
+    - ["into", 21]
+    - ["light,", 22]
+    - ["and", 23]
+    - ["there", 24]
+    - ["[is]"]
+    - ["shadow", 25]
+    - ["of death,", 26]
+    - ["and", 27]
+    - ["they will be put", [28, put, "τίθημι"]]
+    - ["into", 29]
+    - ["darkness.", 30]
+# Jeremiah 18-21 (pins)
+- verse: "jer.18.7"
+  why: "πέρας as an adverb (\"finally\"); τοῦ ἐξᾶραι αὐτούς: αὐτούς is the object (God removes the nations), but inf-subject-by-rule made it the subject, \"of their uplifting\" (wrong actor; no data turns the rule off for one word, as Josh 9:15). ἐξαίρω remove: a people taken away."
+  literal:
+    - ["Finally", [1, finally]]
+    - ["I will speak", 2]
+    - ["upon", 3]
+    - ["nation", 4]
+    - ["or", 5]
+    - ["upon", 6]
+    - ["kingdom", 7]
+    - ["to remove", [8, infinitive], [9, remove, "ἐξαίρω"]]
+    - ["them", 10]
+    - ["and", 11]
+    - ["to destroy,", [12, infinitive], [13, destroy, "ἀπόλλυμι"]]
+- verse: "jer.19.13"
+  why: "οἶκοι Ἰερουσαλὴμ καὶ οἶκοι βασιλέων Ἰούδα ἔσονται: both houses are the subject; the rules split the members, made the second a predicate after the verb and gave \"they\" (\"houses of Jerusalem and they will be houses of kings\", false). Members joined by καί move together."
+  literal:
+    - ["And", 1]
+    - ["houses", [2, house, "οἶκος"]]
+    - ["of Jerusalem", 3]
+    - ["and", 4]
+    - ["houses", [5, house, "οἶκος"]]
+    - ["of kings", 6]
+    - ["of Judah", 7]
+    - ["will be", 8]
+    - ["just as", 9]
+    - ["the place", 10, 11]
+    - ["falling away,", [12, attributive], [13, fall-away, "διαπίπτω"]]
+    - ["from", 14]
+    - ["their", 17]
+    - ["uncleannesses", [15, absorbed], [16, uncleanness, "ἀκαθαρσία"]]
+    - ["in", 18]
+    - ["all", 19]
+    - ["the houses", 20, [21, house, "οἰκία"]]
+    - ["in", 22]
+    - ["which", 23]
+    - ["they burned incense", [24, burn-incense, "θυμιάω"]]
+    - ["upon", 25]
+    - ["their", 28]
+    - ["housetops", [26, absorbed], 27]
+    - ["to all", 29]
+    - ["the host", 30, 31]
+    - ["of the heaven", 32, 33]
+    - ["and", 34]
+    - ["libated", [35, libate, "σπένδω"]]
+    - ["libations", [36, libation, "σπονδή"]]
+    - ["to foreign", 38]
+    - ["gods.", 37]
+- verse: "jer.20.1"
+  why: "Πασχὼρ υἱὸς Ἐμμὴρ ὁ ἱερεύς: subject-unsure kept \"heard Pashhur son Immer the priest\" (name chain X υἱός Y split, ursinia-vff.66 (2)); the subject moves whole, Immer its genitive. τοῦ Ἰερεμίου προφητεύοντος: an articular genitive absolute, rendered subject first (README) instead of \"of Jeremiah prophesying\"."
+  literal:
+    - ["And", 1]
+    - ["Pashhur", [3, name, "Πασχώρ"]]
+    - ["son", 4]
+    - ["of Immer", [5, name, "Ἐμμήρ"]]
+    - ["the priest", 6, 7]
+    - ["heard,", 2]
+    - ["and", 8]
+    - ["this", 9]
+    - ["was", 10]
+    - ["installed", [11, install, "καθίστημι"]]
+    - ["governing", 12]
+    - ["house", 13]
+    - ["of [the] Lord,", 14]
+    - ["Jeremiah", [15, unrendered], 16]
+    - ["prophesying", [17, prophesy, "προφητεύω"]]
+    - ["these", 20]
+    - ["words.", [18, absorbed], 19]
+- verse: "jer.20.3"
+  why: "Οὐχὶ Πασχὼρ ἐκάλεσεν Κύριος τὸ ὄνομά σου ἀλλ’ ἢ Μέτοικον: the Lord names Pashhur; the Greek order with οὐχί \"No\" read \"No Pashhur called [the] Lord\" (Pashhur the actor, false). οὐχί \"not\" negates the name given; the subject Κύριος moves before the verb. αὐτῷ: Pashhur (named in the verse), not the trapdoor the rule found nearest."
+  literal:
+    - ["And", 1]
+    - ["Pashhur", [3, name, "Πασχώρ"]]
+    - ["brought out", 2]
+    - ["Jeremiah", [4, unrendered], 5]
+    - ["out of", 6]
+    - ["the trapdoor,", 7, [8, trapdoor, "καταράκτης"]]
+    - ["and", 9]
+    - ["Jeremiah", [12, name, "Ἰερεμίας"]]
+    - ["said", 10]
+    - ["to him,", 11]
+    - ["Not", [13, not]]
+    - ["Pashhur", [14, name, "Πασχώρ"]]
+    - ["[the]"]
+    - ["Lord", 16]
+    - ["called", 15]
+    - ["your", 19]
+    - ["name", [17, absorbed], 18]
+    - ["rather", 20, [21, alla-phrase]]
+    - ["Deportee.", [22, deportee, "μέτοικος"]]
+- verse: "jer.20.6"
+  why: "ταφήσῃ σὺ καὶ πάντες οἱ φίλοι σου: the subject after the second person verb split (\"you and all will be buried your friends\"); the verb keeps its ending and the whole subject follows it."
+  literal:
+    - ["And", 1]
+    - ["you", 2]
+    - ["and", 3]
+    - ["all", 4]
+    - ["the [ones] residing", 5, 6]
+    - ["in", 7]
+    - ["your", 10]
+    - ["house", [8, absorbed], 9]
+    - ["will go", [11, go, "πορεύομαι"]]
+    - ["in", 12]
+    - ["captivity,", [13, captivity, "αἰχμαλωσία"]]
+    - ["and", 14]
+    - ["in", 15]
+    - ["Babylon", 16]
+    - ["you will die,", 17]
+    - ["and", 18]
+    - ["there", 19]
+    - ["you will be buried,", [20, bury, "θάπτω"]]
+    - ["you", 21]
+    - ["and", 22]
+    - ["all", 23]
+    - ["your", 26]
+    - ["friends", [24, absorbed], 25]
+    - ["to whom", 27]
+    - ["you prophesied", [28, prophesy, "προφητεύω"]]
+    - ["to them", 29]
+    - ["false.", [30, "false", "ψευδής"]]
+- verse: "jer.20.12"
+  why: "Same Greek as 11:20 (pinned there): τὴν παρὰ σοῦ ἐκδίκησιν is \"the vengeance from you\", not \"the [one] from you vengeance\" (ursinia-vff.68 (4)); καρδίας is accusative plural \"hearts\" beside νεφρούς (the rules read a genitive singular); ὅτι \"because\" as there."
+  literal:
+    - ["Lord,", 1]
+    - ["proving", 2]
+    - ["righteous,", 3]
+    - ["comprehending", 4]
+    - ["kidneys", 5]
+    - ["and", 6]
+    - ["hearts,", 7]
+    - ["may I see", [8, see, "ὁράω"]]
+    - ["the", 9]
+    - ["vengeance", 12]
+    - ["from", [10, from]]
+    - ["you", 11]
+    - ["in", 13]
+    - ["them,", 14]
+    - ["because", [15, because]]
+    - ["to", [16, to]]
+    - ["you", 17]
+    - ["I uncovered", [18, uncover, "ἀποκαλύπτω"]]
+    - ["my", 21]
+    - ["defenses.", [19, absorbed], [20, defense, "ἀπολόγημα"]]
+# Jeremiah 28-31
+- word: "jer.28.3#13"
+  sense: vessel
+  why: "τὰ σκεύη οἴκου Κυρίου: the temple vessels carried to Babylon, not gear."
+- verse: "jer.28.6"
+  why: "τοῦ ἐπιστρέψαι τὰ σκεύη ...: ἐπιστρέφω is transitive here (bring the vessels back), but its sense is marked (intransitive), so the rules made the vessels the gerund's subject (\"of the gears ... turning again\"); στήσαι is transitive \"establish\" (God the subject), and σκεύη the temple vessels."
+  literal:
+    - ["and", 1]
+    - ["Jeremiah", [3, name, "Ἰερεμίας"]]
+    - ["said,", 2]
+    - ["Truly", 4]
+    - ["so", 5]
+    - ["may", 6]
+    - ["[the]"]
+    - ["Lord", 7]
+    - ["make;", {cont: 6}]
+    - ["may he/she/it establish", [8, establish]]
+    - ["your", 11]
+    - ["word", [9, absorbed], 10]
+    - ["which", 12]
+    - ["you", 13]
+    - ["prophesy,", [14, prophesy, "προφητεύω"]]
+    - ["of turning again", [15, infinitive], 16]
+    - ["the vessels", 17, [18, vessel]]
+    - ["of house", 19]
+    - ["of [the] Lord", 20]
+    - ["and", 21]
+    - ["all", 22]
+    - ["the exile", 23, [24, exile, "ἀποικία"]]
+    - ["out of", 25]
+    - ["Babylon", 26]
+    - ["into", 27]
+    - ["this", 30]
+    - ["place.", [28, absorbed], 29]
+- word: "jer.28.7#6"
+  english: "which"
+  why: "ὃν refers to τὸν λόγον, the word, not to Κυρίου, the nearest person."
+- word: "jer.28.8#20"
+  tag: "N-APF"
+  why: "ἐπὶ βασιλείας μεγάλας: accusative plural with its adjective, \"great kingdoms\", not genitive singular."
+- word: "jer.29.1#14"
+  tag: "N-APM"
+  sense: elder
+  why: "τοὺς πρεσβυτέρους τῆς ἀποικίας: the elders of the exile, an office."
+- word: "jer.29.5#4"
+  tag: "V-AAM-2P"
+  why: "κατοικήσατε between imperatives (Οἰκοδομήσατε ... φυτεύσατε): the aorist imperative, \"reside\"; the Leviticus row reads an unaugmented indicative."
+- verse: "jer.29.2"
+  why: "ὕστερον ἐξελθόντος Ἰεχονίου ... τεχνίτου: a genitive absolute whose participle stands before a long subject of members joined by καί; the rules put the participle inside the list (\"every having gone forth of free\"). Rendered by the README's rule (subject first, nominative, no \"of\"); ὕστερον is the adverb \"later\" (rule fault ursinia-vff.69 (4))."
+  literal:
+    - ["later", [1, later]]
+    - ["Jeconiah", [3, name, "Ἰεχονίας"]]
+    - ["the king", 4, 5]
+    - ["and", 6]
+    - ["the queen", 7, 8]
+    - ["and", 9]
+    - ["the eunuchs", 10, [11, eunuch, "εὐνοῦχος"]]
+    - ["and", 12]
+    - ["every", [13, every]]
+    - ["free", [14, free, "ἐλεύθερος"]]
+    - ["and", 15]
+    - ["prisoner", [16, prisoner, "δεσμώτης"]]
+    - ["and", 17]
+    - ["craftsman", [18, craftsman, "τεχνίτης"]]
+    - ["having gone forth", 2]
+    - ["out of", 19]
+    - ["Jerusalem,", 20]
+- word: "jer.29.7#23"
+  before: "[is]"
+  why: "ὅτι ἐν εἰρήνῃ αὐτῆς εἰρήνη ὑμῶν: verbless; does not read without the linking verb."
+- word: "jer.29.8#22"
+  tag: "V-PAM-2P"
+  why: "μὴ ἀκούετε after two prohibitions (μὴ ἀναπειθέτωσαν): the present imperative, \"do not hear\", not a statement."
+- word: "jer.29.9#2"
+  after: "[things]"
+  why: "ἄδικα, neuter plural object fronted before αὐτοί: \"unrighteous they prophesy\" reads as describing them."
+- word: "jer.29.15#2"
+  tag: "V-2AAI-2P"
+  why: "Ὅτι εἴπατε: \"because you said\", the indicative; the imperative made a command of the people's own words."
+- word: "jer.29.22#23"
+  english: "whom"
+  why: "οὓς: Zedekiah and Ahab, persons (the names are separated by ὡς, so the rule saw no names joined by καί)."
+- word: "jer.29.23#9"
+  before: "[with]"
+  why: "ἐμοιχῶντο τὰς γυναῖκας: μοιχάομαι is glossed intransitive \"be adulterous\"; without \"[with]\" the women read as its subject."
+- word: "jer.29.23#26"
+  after: "[am]"
+  why: "καὶ ἐγὼ μάρτυς: verbless; does not read without the linking verb."
+- word: "jer.29.28#13"
+  tag: "N-APF"
+  why: "οἰκοδομήσατε οἰκίας: accusative plural object, \"build houses\", not genitive singular."
+- word: "jer.29.28#15"
+  tag: "V-AAM-2P"
+  why: "κατοικήσατε between imperatives: the aorist imperative, as 29:5."
+- verse: "jer.29.10"
+  why: "Ὅταν μέλλῃ πληροῦσθαι Βαβυλῶνι ἑβδομήκοντα ἔτη: the neuter plural subject was not taken (a doubled \"he/she/it\"); τοῦ τὸν λαὸν ὑμῶν ἀποστρέψαι: the object between the article and the infinitive gave \"of the your people to turn back\" (rule faults ursinia-vff.69 (2), .67 (5))."
+  literal:
+    - ["That", 1]
+    - ["so", 2]
+    - ["[the]"]
+    - ["Lord", 4]
+    - ["said,", 3]
+    - ["Whenever", 5]
+    - ["seventy", 9]
+    - ["years", 10]
+    - ["be about", 6]
+    - ["to be filled", [7, fill, "πληρόω"]]
+    - ["to Babylon,", 8]
+    - ["I will visit", [11, visit, "ἐπισκέπτομαι"]]
+    - ["you", 12]
+    - ["and", 13]
+    - ["I will set over", [14, set-over, "ἐφίστημι"]]
+    - ["my", 17]
+    - ["words", [15, absorbed], 16]
+    - ["upon", 18]
+    - ["you", 19]
+    - ["of turning back", [20, infinitive], [24, turn-back, "ἀποστρέφω"]]
+    - ["your", 23]
+    - ["people", [21, absorbed], 22]
+    - ["into", 25]
+    - ["this", 28]
+    - ["place,", [26, absorbed], 27]
+- verse: "jer.29.31"
+  why: "Ἐπειδὴ ἐπροφήτευσεν ὑμῖν Σαμαίας καὶ ἐγὼ οὐκ ἀπέστειλα αὐτόν: the moved subject took καὶ ἐγώ of the next clause along (\"Shemaiah and I prophesied\", false); the clause break at καί + ἐγώ + negated verb was not seen."
+  literal:
+    - ["Send", 1]
+    - ["to", [2, to]]
+    - ["the exile", 3, [4, exile, "ἀποικία"]]
+    - ["saying,", 5]
+    - ["So", 6]
+    - ["[the]"]
+    - ["Lord", 8]
+    - ["said", 7]
+    - ["upon", 9]
+    - ["Shemaiah", [10, name, "Σαμαίας"]]
+    - ["the Elamite,", 11, [12, name, "Ἠλαμαῖος"]]
+    - ["Seeing that", 13]
+    - ["Shemaiah", [16, name, "Σαμαίας"]]
+    - ["prophesied", 14]
+    - ["to you", 15]
+    - ["and", 17]
+    - ["I", 18]
+    - ["did not send", 19, 20]
+    - ["him,", 21]
+    - ["and", 22]
+    - ["to have relied", [23, rely]]
+    - ["he/she/it made", 24]
+    - ["you", 25]
+    - ["upon", 26]
+    - ["unrighteous,", [27, unrighteous, "ἄδικος"]]
+- word: "jer.30.5#10"
+  subject: "[there]"
+  why: "καὶ οὐκ ἔστιν εἰρήνη: existential, \"and [there] is not peace\"."
+- word: "jer.30.7#2"
+  after: "[is]"
+  why: "ὅτι μεγάλη ἡ ἡμέρα ἐκείνη: verbless; \"That great that day\" does not read."
+- word: "jer.30.8#27"
+  after: "[ones]"
+  why: "ἀλλοτρίοις, masculine plural with no noun: foreigners; \"to foreign\" does not read."
+- word: "jer.30.12#6"
+  after: "[is]"
+  why: "ἀλγηρὰ ἡ πληγή σου: verbless; does not read without the linking verb."
+- word: "jer.30.13#2"
+  subject: "[there]"
+  why: "οὐκ ἔστιν κρίνων: existential, \"[there] is not [one] judging\"; the participle's \"he\" made it \"he is not judging\", a false statement about someone."
+- word: "jer.30.13#3"
+  before: "[one]"
+  why: "κρίνων, a substantival participle after existential ἔστιν."
+- verse: "jer.30.16"
+  why: "οἱ διαφοροῦντές σε: the articular participle subject moved without its object (rule fault ursinia-vff.70 (1)), \"the [ones] ransacking will be you\"."
+  literal:
+    - ["Because of", [1, because-of]]
+    - ["this", 2]
+    - ["all", 3]
+    - ["the [ones] eating", 4, 5]
+    - ["you", 6]
+    - ["will be eaten,", [7, eat, "βιβρώσκω"]]
+    - ["and", 8]
+    - ["all", 9]
+    - ["your", 12]
+    - ["enemies", [10, absorbed], 11]
+    - ["their", 14]
+    - ["meat", [13, meat, "κρέας"]]
+    - ["every", [15, every]]
+    - ["will eat;", [16, eat, "ἐσθίω"]]
+    - ["upon", 17]
+    - ["multitude", 18]
+    - ["of your", 20]
+    - ["unrighteousnesses", [19, unrighteousness, "ἀδικία"]]
+    - ["your", 24]
+    - ["sins", [22, absorbed], 23]
+    - ["were multiplied,", [21, multiply, "πληθύνω"]]
+    - ["they made", 25]
+    - ["these", 26]
+    - ["to you;", 27]
+    - ["and", 28]
+    - ["the [ones] ransacking", 30, [31, ransack, "διαφορέω"]]
+    - ["you", 32]
+    - ["will be", 29]
+    - ["into", 33]
+    - ["takings,", [34, takings, "διαφόρημα"]]
+    - ["and", 35]
+    - ["all", 36]
+    - ["the [ones] pillaging", 37, [38, pillage, "προνομεύω"]]
+    - ["you", 39]
+    - ["I will give", 40]
+    - ["into", 41]
+    - ["booty.", [42, booty, "προνομή"]]
+- verse: "jer.30.17"
+  why: "θήρευμα ὑμῶν ἐστίν: the predicate noun, the subject unstated (\"he/she/it is your catch\"); ὅτι ζητῶν οὐκ ἔστιν αὐτήν: existential, \"[there] is not [one] seeking her/it\"; the rules gave \"seeking he is not it\". αὐτήν has no noun in the verse: open \"her/it\"."
+  literal:
+    - ["That", 1]
+    - ["I will lead up", [2, lead-up, "ἀνάγω"]]
+    - ["your", 5]
+    - ["remedy,", [3, absorbed], [4, remedy, "ἴαμα"]]
+    - ["from", 6]
+    - ["painful", [8, painful, "ὀδυνηρός"]]
+    - ["plague", 7]
+    - ["I will cure", [9, cure, "ἰατρεύω"]]
+    - ["you,", 10]
+    - ["[the]"]
+    - ["Lord", 12]
+    - ["affirms;", 11]
+    - ["that", 13]
+    - ["sown", [14, sow, "σπείρω"]]
+    - ["you were called;", 15]
+    - ["he/she/it is", 18]
+    - ["your", 17]
+    - ["catch,", [16, catch, "θήρευμα"]]
+    - ["that", 19]
+    - ["[there] is not", 21, 22]
+    - ["[one] seeking", 20]
+    - ["her/it.", 23]
+- word: "jer.30.20#16"
+  subject: ""
+  why: "τὰ μαρτύρια αὐτῶν ... ὀρθωθήσεται: the neuter plural subject is stated; the rule doubled it with \"he/she/it\" (ursinia-vff.69 (2))."
+- word: "jer.31.2#4"
+  tag: "V-2AAI-1S"
+  why: "Εὗρον: the Lord speaks (οὕτως εἶπεν Κύριος), \"I found\"."
+- word: "jer.31.8#18"
+  tag: "V-FMI-2S"
+  why: "καὶ τεκνοποιήσῃ in a main clause after futures: the future middle second singular, \"you will bear children\"; an aorist subjunctive has nothing to depend on here."
+- word: "jer.31.15#8"
+  english: "of dirge"
+  why: "Φωνὴ ... θρήνου: the genitive depends on φωνή; the helper was dropped as if ἀκούω took it as its object (Matthew 2:18)."
+- word: "jer.31.15#10"
+  english: "of wailing"
+  why: "κλαυθμοῦ: genitive of φωνή, as θρήνου."
+- word: "jer.31.15#12"
+  english: "of plaint"
+  why: "ὀδυρμοῦ: genitive of φωνή, as θρήνου."
+- word: "jer.31.18#19"
+  after: "[are]"
+  why: "ὅτι σὺ Κύριος ὁ θεός μου: verbless; does not read without the linking verb."
+- verse: "jer.31.19"
+  why: "ὕστερον with a genitive is \"later\" (the adverb's sense), not the adjective \"latter\"; ὕστερον τοῦ γνῶναί με: με is the infinitive's subject (\"later of my knowing\"), not its object; ἔλαβον is Ephraim's \"I took\" (the speech began in 31:18)."
+  literal:
+    - ["That", 1]
+    - ["later", [2, later]]
+    - ["of my", 4]
+    - ["captivity", [3, captivity, "αἰχμαλωσία"]]
+    - ["I repented,", [5, repent, "μετανοέω"]]
+    - ["and", 6]
+    - ["later", [7, later]]
+    - ["of my", [8, infinitive], 10]
+    - ["knowing", 9]
+    - ["I sighed", [11, sigh, "στενάζω"]]
+    - ["upon", 12]
+    - ["days", 13]
+    - ["of ignominy,", 14]
+    - ["and", 15]
+    - ["I indicated", 16]
+    - ["to you", 17]
+    - ["that", 18]
+    - ["I took", 19]
+    - ["disgrace", 20]
+    - ["out of", 21]
+    - ["my", 23]
+    - ["youth.", 22]
+- word: "jer.31.20#3"
+  after: "[is]"
+  why: "υἱὸς ἀγαπητὸς Ἐφράιμ ἐμοί: verbless; does not read without the linking verb."
+- word: "jer.31.20#11"
+  after: "[are]"
+  why: "ἀνθ’ ὧν οἱ λόγοι μου ἐν αὐτῷ: verbless; does not read without the linking verb."
+- word: "jer.31.23#29"
+  english: "his/its"
+  why: "τὸ ἅγιον αὐτοῦ: the possessive was given to ὄρος, the nearest thing (\"its mountain\"); open form, as the rules cannot tell (ursinia-vff.70 (2))."
+- word: "jer.31.30#13"
+  tag: "N-ASM"
+  why: "τὸν ὄμφακα: Swete's article is masculine; the noun agrees with it here."
+- word: "jer.31.30#17"
+  english: "his/its"
+  why: "οἱ ὀδόντες αὐτοῦ: the teeth of τοῦ φαγόντος, the one who ate; the rules gave the nearest masculine, the grape (\"its teeth\"): open form."
+- word: "jer.31.33#2"
+  after: "[is]"
+  why: "ὅτι αὕτη ἡ διαθήκη μου: verbless; does not read without the linking verb (Hebrews 8:10)."
+- word: "jer.31.33#29"
+  tag: "V-FAI-1S"
+  why: "γράψω beside δώσω and ἔσομαι: the future, \"I will write\" (Hebrews 8:10 ἐπιγράψω)."
+- verse: "jer.31.35"
+  why: "ὁ δούς ...: the articular participle in apposition to Κύριος lost its article (\"having given\"); Κύριος Παντοκράτωρ ὄνομα αὐτῷ: the capital opened speech after the comma and the verbless clause does not read (rule faults ursinia-vff.69 (8))."
+  literal:
+    - ["So", 1]
+    - ["[the]"]
+    - ["Lord", 3]
+    - ["said,", 2]
+    - ["the [one] having given", 4, 5]
+    - ["the sun", 6, 7]
+    - ["into", 8]
+    - ["light", 9]
+    - ["of the day,", 10, 11]
+    - ["moon", [12, moon, "σελήνη"]]
+    - ["and", 13]
+    - ["stars", 14]
+    - ["into", 15]
+    - ["light", 16]
+    - ["of the night,", 17, 18]
+    - ["and", 19]
+    - ["outcry", [20, outcry, "κραυγή"]]
+    - ["in", 21]
+    - ["sea,", 22]
+    - ["and", 23]
+    - ["its", 27]
+    - ["waves", [25, absorbed], 26]
+    - ["boomed,", [24, boom, "βομβέω"]]
+    - ["[the]"]
+    - ["Lord", 28]
+    - ["Almighty", 29]
+    - ["[is]"]
+    - ["name", 30]
+    - ["to him", 31]
+- word: "jer.31.38#13"
+  sense: hananel
+  why: "πύργου Ἁναμεήλ: the tower of Hananel, not Jeremiah's cousin Hanamel."
+- verse: "jer.31.40"
+  why: "οὐκέτι οὐ μὴ ἐκλίπῃ: one negation, \"will no longer fail at all\" (the README's οὐκέτι μή); the rules gave \"no longer he/she/it will not fail at all\", a double negation reversing the sense, and an override on οὐ cannot remove μή's \"not\" (rule fault: οὐκέτι οὐ μή should read like οὐκέτι μή, as job.7.9)."
+  literal:
+    - ["and", 1]
+    - ["all", 2]
+    - ["asaremoth", [3, asaremoth, "ἁσαρημώθ"]]
+    - ["until", 4]
+    - ["nachal", [5, nachal, "νάχαλ"]]
+    - ["Kidron,", 6]
+    - ["until", 7]
+    - ["corner", 8]
+    - ["of gate", 9]
+    - ["of horses", 10]
+    - ["of east,", 11]
+    - ["sanctuary", [12, sanctuary, "ἁγίασμα"]]
+    - ["to the Lord,", 13, 14]
+    - ["and", 15]
+    - ["he/she/it will no longer fail", 16, [17, unrendered], 19]
+    - ["at all", [18, at-all]]
+    - ["and", 20]
+    - ["he/she/it will not be taken down at all", 21, 22, [23, take-down, "καθαιρέω"]]
+    - ["until", 24]
+    - ["the age.", 25, 26]
+# Jeremiah 45-49
+- word: "jer.45.3#17"
+  tag: "V-2AAI-1S"
+  why: "εὗρον: Baruch's own complaint goes on in the first person (ἐκοιμήθην), \"I did not find\", not \"they\"."
+- word: "jer.46.4#18"
+  sense: put-on
+  why: "ἐνδύσασθε τοὺς θώρακας: the middle, putting on breastplates, not clothing them."
+- word: "jer.46.5#14"
+  sense: cut-to-pieces
+  why: "οἱ ἰσχυροὶ αὐτῶν κοπήσονται: the warriors cut down in battle, not bewailed (the form row's note)."
+- word: "jer.46.6#16"
+  subject: ""
+  why: "τὰ παρὰ τὸν Εὐφράτην ἠσθένησεν: the neuter plural before the singular verb is its subject; no second pronoun."
+- word: "jer.46.10#3"
+  after: "[is]"
+  why: "καὶ ἡ ἡμέρα ἐκείνη Κυρίῳ ... ἡμέρα ἐκδικήσεως: a verbless clause that does not read without the copula."
+- word: "jer.46.10#30"
+  after: "[is]"
+  why: "ὅτι θυσία τῷ κυρίῳ: verbless; \"that sacrifice to the Lord\" does not read."
+- word: "jer.46.12#2"
+  tag: "N-NPN"
+  why: "ἤκουσαν ἔθνη φωνήν σου: ἔθνη is the subject, not the object (\"they heard nations\")."
+- word: "jer.46.12#19"
+  sense: same
+  english: "same"
+  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), as gen.29.2#18."
+- word: "jer.46.16#13"
+  english: "his/its"
+  why: "ἕκαστος πρὸς τὸν πλησίον αὐτοῦ: the rule took πλῆθος, a thing, for αὐτοῦ; open form."
+- word: "jer.46.20#3"
+  before: "[is]"
+  why: "δάμαλις κεκαλλωπισμένη Αἴγυπτος: verbless; without the copula \"Heifer beautified Egypt\" reads as a verb with Egypt its object."
+- word: "jer.46.20#7"
+  subject: ""
+  why: "ἀπόσπασμα ... ἦλθεν: the neuter noun before the verb is its subject; no second pronoun."
+- word: "jer.46.21#5"
+  before: "[are]"
+  why: "καὶ οἱ μισθωτοὶ αὐτῆς ἐν αὐτῇ ὥσπερ μόσχοι: verbless clause that does not read without the copula."
+- word: "jer.46.21#14"
+  sense: also
+  why: "διότι καὶ αὐτοί: adverbial καί, \"also they\"."
+- word: "jer.46.23#2"
+  sense: chop
+  why: "ὡς κόπτοντες ξύλα: chopping wood, not bewailing."
+- word: "jer.46.25#5"
+  sense: amon
+  why: "τὸν Ἀμμὼν τὸν υἱὸν αὐτῆς: the god of Thebes (Hebrew \"Amon of No\"), not the people Ammon."
+- word: "jer.46.25#14"
+  sense: rely
+  why: "τοὺς πεποιθότας ἐπ’ αὐτῷ: the perfect πέποιθα \"rely\", not \"having persuaded\" (reverses the sense)."
+- word: "jer.46.28#17"
+  subject: ""
+  why: "ἡ ἀπτόητος καὶ τρυφερὰ παρεδόθη: the articular adjectives are the subject; no second \"she\" (rule fault ursinia-vff.69 (1))."
+- word: "jer.47.2#5"
+  tag: "N-NPN"
+  why: "ὕδατα ἀναβαίνει: the neuter plural is the subject of the singular verb."
+- word: "jer.47.5#12"
+  english: "what"
+  why: "ἕως τίνος: until what [time], not \"until who\"."
+- word: "jer.47.6#6"
+  english: "what"
+  why: "ἕως τίνος: until what [time], not \"until who\"."
+- word: "jer.48.11#27"
+  english: "his/its"
+  why: "γεῦμα αὐτοῦ: Moab's, named in the verse; the rule took ἀγγεῖον; open form."
+- word: "jer.48.11#29"
+  english: "him/it"
+  why: "ἐν αὐτῷ: Moab (or the wine), open form; the rule took ἀγγεῖον."
+- word: "jer.48.11#32"
+  english: "his/its"
+  why: "ὀσμὴ αὐτοῦ: Moab's, as γεῦμα αὐτοῦ; open form."
+- word: "jer.48.16#1"
+  after: "[is]"
+  why: "ἐγγὺς ἡμέρα Μωὰβ ἐλθεῖν: verbless; \"near day of Moab to come\" does not read."
+- word: "jer.48.16#8"
+  before: "[is]"
+  why: "καὶ πονηρία αὐτοῦ ταχεῖα σφόδρα: verbless clause."
+- word: "jer.48.26#1"
+  sense: make-drunk
+  why: "μεθύσατε αὐτόν: the active is transitive, \"make him drunk\", as μεθύσει (Jer 51:57)."
+- word: "jer.48.32#10"
+  subject: ""
+  why: "κλήματά σου διῆλθεν θάλασσαν: the neuter plural is the subject; no second pronoun."
+- word: "jer.48.32#14"
+  subject: ""
+  why: "πόλεις Ἰαζὴρ ἥψαντο: πόλεις is the subject; no second \"they\"."
+- word: "jer.48.33#16"
+  subject: "they"
+  why: "πρωὶ οὐκ ἐπάτησαν: the adverb πρωί is not the subject; the plural verb needs its \"they\" (\"morning did not tread\" made morning the actor)."
+- word: "jer.48.34#20"
+  sense: also
+  why: "ὅτι καὶ τὸ ὕδωρ Νεβρείν: adverbial καί, \"also the water\"."
+- word: "jer.48.36#20"
+  subject: "he/she/it"
+  why: "ἃ περιεποιήσατο ἀπώλετο: the relative clause's own verb takes the pronoun; ἃ is the subject of ἀπώλετο."
+- word: "jer.48.36#21"
+  subject: ""
+  why: "ἃ περιεποιήσατο ἀπώλετο: the headless relative is the subject of ἀπώλετο (rule fault ursinia-vff.69 (3))."
+- word: "jer.48.44#17"
+  subject: ""
+  why: "ὁ ἀναβαίνων ..., συλλημφθήσεται: the participle phrase is the subject; no second pronoun."
+- word: "jer.49.36#21"
+  after: "[there]"
+  why: "καὶ οὐκ ἔσται ἔθνος: existential; \"and will not be nation\" does not read (a (before ...) on the merged οὐ is ignored)."
+- word: "jer.49.36#27"
+  subject: ""
+  why: "ἔθνος ὃ οὐχ ἥξει: the relative ὃ is the subject."
+- word: "jer.49.12#5"
+  english: "To whom"
+  why: "Οἷς οὐκ ἦν νόμος πιεῖν ... ἔπιον: the relative refers to persons (they drank)."
+- word: "jer.49.16#12"
+  sense: seize
+  why: "συνέλαβεν ἰσχὺν βουνοῦ: took hold of the hill's strength, not conceived."
+- word: "jer.49.19#25"
+  after: "[is]"
+  why: "τίς ὥσπερ ἐγώ; verbless question."
+- word: "jer.49.19#33"
+  after: "[is]"
+  why: "τίς οὗτος ποιμήν ...; verbless question."
+- word: "jer.49.1#21"
+  sense: melchol
+  why: "Μελχόλ here is the Ammonite god or king (Hebrew malkam), not Saul's daughter Michal: sense melchol, as 2 Kgdms 12:30."
+- word: "jer.49.3#13"
+  sense: melchol
+  why: "Μελχόλ in exile with his priests: the Ammonite god or king (Hebrew malkam), as 49:1."
+- word: "jer.49.29#6"
+  subject: "they"
+  why: "σκηνὰς ... λήμψονται: the accusatives before the verb are its objects; the verb needs \"they\" (\"Their tents ... will take\" made the tents the actor)."
+- word: "jer.45.1#26"
+  tag: "T-DSM"
+  why: "τῷ τετάρτῳ agrees with ἐνιαυτῷ (masculine), as jer.36.1#5."
+- word: "jer.45.1#27"
+  tag: "A-DSM"
+  why: "τῷ τετάρτῳ agrees with ἐνιαυτῷ (masculine), as jer.36.1#5."
+- word: "jer.45.1#28"
+  tag: "N-GSM"
+  why: "ἐν τῷ ἐνιαυτῷ τῷ τετάρτῳ Ἰωακείμ: the year of Jehoiakim, genitive, as jer.36.1#6 (Swete's υἱῷ after it is dative as printed)."
+- word: "jer.45.4#1"
+  tag: "V-2AAI-1S"
+  why: "εἶπον αὐτῷ: Jeremiah reporting what he said to Baruch, \"I said\" (the form row's default). Unsure: it could be the imperative εἰπόν \"say\" (Hebrew \"thus you shall say to him\"); left as Swete accents it."
+- word: "jer.46.2#27"
+  tag: "N-GSM"
+  why: "ἐν τῷ ἔτει τῷ τετάρτῳ Ἰωακείμ: the year of Jehoiakim, genitive, as jer.36.1#6."
+- word: "jer.46.25#4"
+  sense: unrendered
+  english: ""
+  why: "τὸν Ἀμμών: the article before a name is unrendered; sense amon is not named `name`, so the rule gave \"the Amon\" (ursinia-vff.67 (1))."
+- verse: "jer.46.13"
+  why: "τοῦ ἐλθεῖν τὸν βασιλέα Βαβυλῶνος τοῦ κόψαι γῆν Αἰγύπτου: the king is the subject of the gerund, the second τοῦ + infinitive its purpose; the rules gave \"of the king of Babylon of coming cutting to pieces land\" (rule fault ursinia-vff.66 (6)). Written as the gerund rule does it."
+  literal:
+    - ["Which", 1]
+    - ["[the]"]
+    - ["Lord", 3]
+    - ["spoke", 2]
+    - ["in", 4]
+    - ["hand", 5]
+    - ["of Jeremiah,", 6]
+    - ["of", [7, infinitive]]
+    - ["the king", 9, 10]
+    - ["of Babylon's", 11]
+    - ["coming", 8]
+    - ["to cut to pieces", [12, infinitive], [13, cut-to-pieces, "κόπτω"]]
+    - ["land", [14, land]]
+    - ["of Egypt.", 15]
+- verse: "jer.46.27"
+  why: "οὐκ ἔσται ὁ παρενοχλῶν αὐτόν: existential, \"[there] will not be the one annoying him\"; moving the subject left αὐτόν after the verb, \"the [one] annoying will not be him\", which is false (rule fault ursinia-vff.63 (6), .70 (1))."
+  literal:
+    - ["But", 2]
+    - ["you", 1]
+    - ["do not fear,", 3, 4]
+    - ["my", 6]
+    - ["bondman", [5, bondman, "δοῦλος"]]
+    - ["Jacob,", 7]
+    - ["nor", 8]
+    - ["be terrified,", [9, terrify, "πτοέω"]]
+    - ["Israel;", 10]
+    - ["since", 11]
+    - ["behold", [12, behold]]
+    - ["I", 13]
+    - ["saving", [14, save, "σῴζω"]]
+    - ["you", 15]
+    - ["from afar", 16]
+    - ["and", 17]
+    - ["your", 20]
+    - ["seed", [18, absorbed], 19]
+    - ["out of", 21]
+    - ["their", 24]
+    - ["captivity;", [22, absorbed], [23, captivity, "αἰχμαλωσία"]]
+    - ["and", 25]
+    - ["Jacob", 27]
+    - ["will come back", [26, come-back, "ἀναστρέφω"]]
+    - ["and", 28]
+    - ["will be still", [29, be-still, "ἡσυχάζω"]]
+    - ["and", 30]
+    - ["will sleep,", [31, sleep, "ὑπνόω"]]
+    - ["and", 32]
+    - ["[there]"]
+    - ["will not be", 33, 34]
+    - ["the [one] annoying", 35, [36, annoy, "παρενοχλέω"]]
+    - ["him.", 37]
+- verse: "jer.47.2"
+  why: "ἀλαλάξουσιν ἅπαντες οἱ κατοικοῦντες τὴν γῆν: the articular participle with its object is the subject; the rules read οἱ as attributive and left the phrase after the verb, \"will yell entire residing the earth\" (rule fault ursinia-vff.70 (1))."
+  literal:
+    - ["These", 1]
+    - ["[the]"]
+    - ["Lord", 3]
+    - ["says,", 2]
+    - ["Behold", [4, behold]]
+    - ["waters", 5]
+    - ["go up", 6]
+    - ["from", 7]
+    - ["north,", 8]
+    - ["and", 9]
+    - ["will be", 10]
+    - ["into", 11]
+    - ["inundating", [13, inundate, "κατακλύζω"]]
+    - ["torrent,", [12, torrent, "χείμαρρος"]]
+    - ["and", 14]
+    - ["will inundate", [15, inundate, "κατακλύζω"]]
+    - ["earth", 16]
+    - ["and", 17]
+    - ["its", 20]
+    - ["fullness,", [18, absorbed], 19]
+    - ["city", 21]
+    - ["and", 22]
+    - ["the [ones] residing", 23, 24]
+    - ["in", 25]
+    - ["it;", 26]
+    - ["and", 27]
+    - ["the humans", 29, 30]
+    - ["will shout,", 28]
+    - ["and", 31]
+    - ["entire", 33]
+    - ["the [ones] residing", 34, 35]
+    - ["the earth", 36, 37]
+    - ["will yell", [32, yell, "ἀλαλάζω"]]
+- verse: "jer.48.10"
+  why: "ἐπικατάρατος ὁ ποιῶν ...: a verbless curse; the rules took ὁ as attributive and dropped \"the [one]\", \"Cursed making the works\", which reads as a verb (as gen.3.17, \"[is]\" supplied)."
+  literal:
+    - ["Cursed", 1]
+    - ["[is]"]
+    - ["the [one] making", 2, 3]
+    - ["the works", 4, 5]
+    - ["of [the] Lord", 6]
+    - ["negligently,", [7, negligently, "ἀμελῶς"]]
+    - ["uplifting", [8, uplift, "ἐξαίρω"]]
+    - ["his", 10]
+    - ["knife", 9]
+    - ["from", 11]
+    - ["blood.", 12]
+- verse: "jer.48.28"
+  why: "κατέλιπον ... καὶ ᾤκησαν ἐν πέτραις οἱ κατοικοῦντες Μωάβ: the subject's participle moved without its object, \"the [ones] residing dwelt in rocks Moab\" (rule fault ursinia-vff.70 (1)); κατέλιπον is third plural (the subject follows)."
+  literal:
+    - ["They left", 1]
+    - ["the cities", 2, 3]
+    - ["and", 4]
+    - ["the [ones] residing", 8, 9]
+    - ["Moab", [10, name, "Μωάβ"]]
+    - ["dwelt", [5, dwell, "οἰκέω"]]
+    - ["in", 6]
+    - ["rocks;", 7]
+    - ["they came to be", 11]
+    - ["as if", 12]
+    - ["doves", 13]
+    - ["building nest", [14, build-nest, "νοσσεύω"]]
+    - ["in", 15]
+    - ["rocks", 16]
+    - ["with mouth", 17]
+    - ["of ditch.", [18, ditch, "βόθυνος"]]
+- verse: "jer.48.30"
+  why: "οὐχὶ τὸ ἱκανὸν αὐτῷ οὐχ οὕτως ἐποίησεν; two questions expecting yes; οὐχί stayed \"no\" and the clause read \"no the sufficient to him he/she/it did not make so?\", a reversed sense (rule fault ursinia-vff.66 (3)). \"[Is]\" supplied for the verbless first question."
+  literal:
+    - ["but", 2]
+    - ["I", 1]
+    - ["knew", 3]
+    - ["his/its", 5]
+    - ["works;", 4]
+    - ["[is]"]
+    - ["not", [6, not]]
+    - ["the sufficient", 7, 8]
+    - ["to him,", 9]
+    - ["did he/she/it not make", 10, 12]
+    - ["so?", 11]
+- verse: "jer.48.33"
+  why: "πρωὶ οὐκ ἐπάτησαν, οὐδὲ δείλης οὐκ ἐποίησαν αἵδε: πρωί is the adverb (the N-NSN reading made it the subject); the doubled negation after οὐδέ is one, \"not even ... did not\" would reverse it; a (sense unrendered) on the merged οὐ is ignored (rule fault)."
+  literal:
+    - ["joyfulness", [2, joyfulness, "χαρμοσύνη"]]
+    - ["and", 3]
+    - ["gladness", [4, gladness, "εὐφροσύνη"]]
+    - ["were swept together", [1, sweep-together, "συμψάω"]]
+    - ["out of", 5]
+    - ["Moabitess,", [6, unrendered], [7, name, "Μωαβῖτις"]]
+    - ["and", 8]
+    - ["wine", 9]
+    - ["was", 10]
+    - ["upon", 11]
+    - ["your", 13]
+    - ["vats;", [12, vat, "ληνός"]]
+    - ["morning", 14]
+    - ["they did not tread,", 15, [16, tread, "πατέω"]]
+    - ["nor", [17, nor]]
+    - ["of afternoon", [18, afternoon, "δείλη"]]
+    - ["did these make.", [19, unrendered], 20, [21, this, "ὅδε"]]
+- verse: "jer.49.4"
+  why: "τί ἀγαλλιᾶσθε: a question (indicative, sense why); the inverted \"are you overjoyed\" splits the gloss \"are overjoyed\" and fails the lint check (rule fault: question inversion of a multi-word gloss), so the verb keeps its order. θησαυροῖς αὐτῆς: the daughter's, open form (the rule took ἰταμίας)."
+  literal:
+    - ["Why", [1, why]]
+    - ["you are overjoyed", 2]
+    - ["in", 3]
+    - ["the plains", 4, [5, plain, "πεδίον"]]
+    - ["Anakim?", [6, name, "Ἐνακείμ"]]
+    - ["Daughter", 7]
+    - ["of recklessness,", [8, recklessness, "ἰταμία"]]
+    - ["the [one] having relied", 9, [10, rely, "πείθω"]]
+    - ["upon", 11]
+    - ["her/its", 13]
+    - ["treasures,", [12, treasure, "θησαυρός"]]
+    - ["the [one] saying,", 14, 15]
+    - ["Who", 16]
+    - ["will go in", 17]
+    - ["upon", 18]
+    - ["me?", 19]
+- verse: "jer.49.18"
+  why: "εἶπεν Κύριος Παντοκράτωρ: the capital title after Κύριος opened speech, \"said, Almighty,\" a vocative; the title stays with the subject (rule fault, as 2kgdms.7.8)."
+  literal:
+    - ["As if", 1]
+    - ["Sodom", 3]
+    - ["and", 4]
+    - ["Gomorrah", 5]
+    - ["were overturned", [2, overturn, "καταστρέφω"]]
+    - ["and", 6]
+    - ["her", 9]
+    - ["sojourners,", [7, absorbed], 8]
+    - ["[the]"]
+    - ["Lord", 11]
+    - ["Almighty", 12]
+    - ["said,", 10]
+    - ["human", 17]
+    - ["will not sit at all", 13, 14, 15]
+    - ["there,", 16]
+    - ["and", 18]
+    - ["son", 23]
+    - ["of human", 24]
+    - ["will not indwell at all", 19, 20, [21, indwell, "ἐνοικέω"]]
+    - ["there.", 22]
+- verse: "jer.49.20"
+  why: "ὃν ἐλογίσατο ἐπὶ τοὺς κατοικοῦντας Θαιμάν: Teman is the participle's object (the ones residing [in] Teman), not the subject of ἐλογίσατο; the rules made it the subject, a wrong actor (rule faults ursinia-vff.63 (2), .70 (1))."
+  literal:
+    - ["Because of", [1, because-of]]
+    - ["this", 2]
+    - ["hear", 3]
+    - ["counsel", 4]
+    - ["of [the] Lord", 5]
+    - ["which", 6]
+    - ["he/she/it planned", 7]
+    - ["upon", 8]
+    - ["Idumea,", [9, unrendered], [10, name, "Ἰδουμαία"]]
+    - ["and", 11]
+    - ["his", 13]
+    - ["calculation", [12, calculation, "λογισμός"]]
+    - ["which", 14]
+    - ["he/she/it reckoned", [15, reckon, "λογίζομαι"]]
+    - ["upon", 16]
+    - ["the [ones] residing", 17, 18]
+    - ["Teman,", [19, name, "Θαιμάν"]]
+    - ["If", [20, if]]
+    - ["the least", 23, [24, least, "ἐλάχιστος"]]
+    - ["of the sheep", 25, 26]
+    - ["not be swept together,", 21, [22, sweep-together, "συμψάω"]]
+    - ["if", [27, if]]
+    - ["their", 33]
+    - ["lodgment", [32, lodgment, "κατάλυσις"]]
+    - ["not be made untrodden", 28, [29, make-untrodden, "ἀβατόω"]]
+    - ["upon", 30]
+    - ["her;", 31]
+- verse: "jer.49.37"
+  why: "ἕως τοῦ ἐξαναλῶσαι αὐτούς: αὐτούς is the object (God consumes them), not the gerund's subject (inf-subject-by-rule), and the two-word gloss came out \"utterlying consume\" (rule fault, as deut.9.4); ὀπίσω αὐτῶν is \"behind them\", not a possessive of the knife."
+  literal:
+    - ["And", 1]
+    - ["I will terrify", [2, terrify, "πτοέω"]]
+    - ["them", 3]
+    - ["in front of", 4]
+    - ["their", 7]
+    - ["enemies", [5, absorbed], 6]
+    - ["seeking", [8, attributive], 9]
+    - ["their", 12]
+    - ["soul,", [10, absorbed], 11]
+    - ["and", 13]
+    - ["I will bring on", [14, bring-on, "ἐπάγω"]]
+    - ["upon", 15]
+    - ["them", 16]
+    - ["according to", 17]
+    - ["the wrath", 18, 19]
+    - ["of my", 22]
+    - ["fury,", [20, absorbed], 21]
+    - ["and", 23]
+    - ["I will send forth", [24, send-forth, "ἐπαποστέλλω"]]
+    - ["behind", 25]
+    - ["them", 26]
+    - ["my", [27, absorbed], 29]
+    - ["knife", 28]
+    - ["until", 30]
+    - ["utterly consuming", [31, infinitive], [32, utterly-consume, "ἐξαναλίσκω"]]
+    - ["them.", 33]
+# Jeremiah 38-41
+- verse: "jer.38.1"
+  why: "Σαφανίας υἱὸς Ναθὰν καὶ ... Σελεμίου after ἤκουσεν: the whole subject list moves, each name with its father; the rules moved only \"Zephaniah son\" and left Ναθάν after the verb as its object (\"Zephaniah son heard Nathan\": wrong actor). Rule fault: an indeclinable father's name after υἱός in a subject after the verb is left behind."
+  literal:
+    - ["And", 1]
+    - ["Zephaniah", [3, name, "Σαφανίας"]]
+    - ["son", 4]
+    - ["of Nathan", [5, name, "Ναθάν"]]
+    - ["and", 6]
+    - ["Gedaliah", [7, name, "Γοδολίας"]]
+    - ["son", 8]
+    - ["of Pashhur", [9, name, "Πασχώρ"]]
+    - ["and", 10]
+    - ["Jehucal", [11, name, "Ἰωαχάλ"]]
+    - ["son", 12]
+    - ["of Shelemiah", [13, name, "Σελεμίας"]]
+    - ["heard", 2]
+    - ["the words", 14, 15]
+    - ["which", 16]
+    - ["Jeremiah", [17, name, "Ἰερεμίας"]]
+    - ["was speaking", 18]
+    - ["upon", 19]
+    - ["the people", 20, 21]
+    - ["saying", 22]
+- word: "jer.38.2#4"
+  english: "the [one]"
+  why: "Ὁ κατοικῶν opens the speech, a substantive participle \"the [one] residing\"; the rules took the article as attributive to Κύριος before it and dropped it (\"Residing ... will die\")."
+- word: "jer.38.3#1"
+  sense: because
+  why: "ὅτι gives the reason for the preceding word, \"Because so [the] Lord said\"."
+- word: "jer.38.3#16"
+  sense: seize
+  subject: "he/she/it"
+  why: "συλλήμψεται αὐτήν: the king of Babylon will seize the city (as συλλημφθήσῃ 38:23 \"be seized\"); the καί-joined verb after the city's passive read as the city taking itself in."
+- word: "jer.38.4#10"
+  sense: because
+  why: "ὅτι gives the reason he should be put away."
+- word: "jer.38.5#10"
+  sense: because
+  why: "ὅτι gives the reason: the king was not able against them."
+- word: "jer.38.6#34"
+  subject: "he/she/it"
+  why: "καὶ ἦν ἐν τῷ βορβόρῳ: Jeremiah was in the mud; with no pronoun it read as the water or the mud being in the mud."
+- word: "jer.38.9#3"
+  sense: do
+  why: "ἃ ἐποίησας: what you did, deeds."
+- word: "jer.38.9#13"
+  sense: because
+  why: "ὅτι gives the reason (no bread left)."
+- word: "jer.38.9#15"
+  before: "[there]"
+  why: "οὐκ εἰσὶν ἔτι ἄρτοι: existential; \"are not further breads\" has no subject without it."
+- word: "jer.38.12#9"
+  sense: do
+  why: "ἐποίησεν Ἰερεμίας οὕτως: \"did so\"."
+- word: "jer.38.13#4"
+  english: "with the"
+  why: "τοῖς σχοινίοις: dative of means, they dragged him with the ropes; \"to the lines\" made it the direction."
+- word: "jer.38.14#26"
+  english: "do not"
+  why: "μὴ δὴ κρύψῃς: a prohibition with δή between μή and the subjunctive; the rules read it as a statement (\"not indeed you hide\")."
+- word: "jer.38.14#28"
+  subject: ""
+  why: "μὴ δὴ κρύψῃς: a prohibition, no subject pronoun (see #26)."
+- word: "jer.38.15#9"
+  sense: not
+  why: "οὐχὶ θανάτῳ με θανατώσεις;: a question expecting yes, \"not\"; \"no\" read as an answer."
+- word: "jer.38.15#15"
+  tag: "V-AAS-1S"
+  why: "ἐὰν συμβουλεύσω: aorist subjunctive after ἐάν, as ἀναγγείλω before it."
+- word: "jer.38.20#12"
+  english: "which"
+  why: "ὃν refers to τὸν λόγον, not to Κυρίου nearest it."
+- word: "jer.38.21#7"
+  after: "[is]"
+  why: "οὗτος ὁ λόγος ὃν ἔδειξέν μοι Κύριος: verbless; does not read without the linking verb."
+- verse: "jer.38.22"
+  why: "δυνήσονταί σοι ἄνδρες εἰρηνικοί σου: the subject phrase moves whole; the rules moved only ἄνδρες and left \"peaceable of you\" after the dative. καταλύσουσιν ... πόδας σου: they will undo (loosen) your feet in slippery places, καταλύω dissolve, not lodge. Rule fault: an anarthrous subject's adjective and possessive are left behind past a dative (as ursinia-vff.63 (1))."
+  literal:
+    - ["And", 1]
+    - ["behold", [2, behold]]
+    - ["all", 3]
+    - ["the women", 4, 5]
+    - ["having been left", [6, attributive], [7, leave, "καταλείπω"]]
+    - ["in", 8]
+    - ["house", 9]
+    - ["of king", 10]
+    - ["of Judah", 11]
+    - ["were being brought out", [12, bring-out, "ἐξάγω"]]
+    - ["to", [13, to]]
+    - ["rulers", 14]
+    - ["of king", 15]
+    - ["of Babylon,", 16]
+    - ["and", 17]
+    - ["these", 18]
+    - ["were saying,", 19]
+    - ["They deceived", [20, deceive, "ἀπατάω"]]
+    - ["you,", 21]
+    - ["and", 22]
+    - ["your", 27]
+    - ["peaceable", [26, peaceable, "εἰρηνικός"]]
+    - ["men", 25]
+    - ["will be able", 23]
+    - ["to you,", 24]
+    - ["and", 28]
+    - ["will dissolve", [29, dissolve, "καταλύω"]]
+    - ["in", 30]
+    - ["slipperinesses", [31, slipperiness, "ὀλίσθημα"]]
+    - ["your", 33]
+    - ["feet,", 32]
+    - ["they turned back", [34, turn-back, "ἀποστρέφω"]]
+    - ["from", 35]
+    - ["you.", 36]
+- word: "jer.38.23#18"
+  sense: because
+  why: "ὅτι gives the reason he will not be saved."
+- word: "jer.38.25#30"
+  sense: slay
+  why: "οὐ μὴ ἀνέλωμέν σε: \"we will not slay you\"; take-away split around the pronoun (\"take at all you away\") and failed the gloss check."
+- verse: "jer.38.27"
+  why: "ὅτι οὐκ ἠκούσθη λόγος Κυρίου: the subject moves with its genitive, \"word of [the] Lord was not heard\"; the rules left Κυρίου after the verb with no \"of\". ὅτι gives the reason. Rule fault: an anarthrous subject's genitive is left behind when it moves before a negated verb (ursinia-vff.63 (1))."
+  literal:
+    - ["And", 1]
+    - ["all", 3]
+    - ["the rulers", 4, 5]
+    - ["came", [2, come, "ἔρχομαι"]]
+    - ["to", [6, to]]
+    - ["Jeremiah", 7]
+    - ["and", 8]
+    - ["asked", 9]
+    - ["him;", 10]
+    - ["and", 11]
+    - ["he/she/it declared", 12]
+    - ["to them", 13]
+    - ["according to", 14]
+    - ["all", 15]
+    - ["these", 18]
+    - ["words", [16, absorbed], 17]
+    - ["which", 19]
+    - ["the king", 22, 23]
+    - ["commanded", 20]
+    - ["him;", 21]
+    - ["and", 24]
+    - ["they fell silent,", [25, fall-silent, "ἀποσιωπάω"]]
+    - ["because", [26, because]]
+    - ["word", 29]
+    - ["of [the] Lord", 30]
+    - ["was not heard.", 27, 28]
+- word: "jer.39.3#6"
+  english: "of king"
+  why: "οἱ ἡγούμενοι βασιλέως Βαβυλῶνος: the king's leaders, a possessive genitive; ἡγέομαι's empty genitive helper made the king the object (\"governing king\")."
+- word: "jer.39.14#20"
+  sense: shaphan
+  why: "Ἀχεικὰμ υἱοῦ Σαφάν: Ahikam's father Shaphan (4 Kingdoms 22), not Zaphon."
+- word: "jer.39.17#2"
+  tag: "V-FAI-1S"
+  why: "σώσω: future indicative, \"I will save\", as the futures beside it; not a subjunctive."
+- word: "jer.39.17#17"
+  english: "whom"
+  why: "ὧν refers to τῶν ἀνθρώπων, persons."
+- word: "jer.39.18#1"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.39.18#3"
+  tag: "V-FAI-1S"
+  why: "σώζων σώσω: future indicative, \"I will save\"."
+- word: "jer.39.18#18"
+  sense: because
+  why: "ὅτι ἐπεποίθεις: the reason he is saved."
+- verse: "jer.40.1"
+  why: "μετὰ τὸ ἀποστεῖλαι αὐτὸν Ναβουζαρδάν: Nebuzaradan sent Jeremiah away; the rules made the pronoun the gerund's subject (\"after his sending Nebuzaradan\": wrong actor). ἐν τῷ λαβεῖν αὐτόν: Nebuzaradan's taking him in manacles, the pronoun the object (inf-subject-by-rule). Rule fault: a transitive articular infinitive with a pronoun and a name after it takes the pronoun as subject."
+  literal:
+    - ["The word", 1, 2]
+    - ["having come to be", [3, attributive], 4]
+    - ["from", [5, from]]
+    - ["[the]"]
+    - ["Lord", 6]
+    - ["to", [7, to]]
+    - ["Jeremiah", 8]
+    - ["after", [9, after]]
+    - ["Nebuzaradan", [13, name, "Ναβουζαρδάν"]]
+    - ["the chief cook", 14, [15, chief-cook, "ἀρχιμάγειρος"]]
+    - ["out of", [16, attributive], 17]
+    - ["Daman's", [18, name, "Δαμάν"]]
+    - ["sending", [10, infinitive], 11]
+    - ["him,", 12]
+    - ["in", 19]
+    - ["taking", [20, infinitive], 21]
+    - ["him", 22]
+    - ["in", 23]
+    - ["manacles", [24, manacle, "χειροπέδη"]]
+    - ["in [the] midst", 25, [26, midst]]
+    - ["of exile", [27, exile, "ἀποικία"]]
+    - ["of Judah", 28]
+    - ["of the [ones] brought", 29, [30, bring, "ἄγω"]]
+    - ["into", 31]
+    - ["Babylon.", [32, name, "Βαβυλών"]]
+- verse: "jer.40.2"
+  why: "καὶ εἶπεν αὐτῷ Κύριος ὁ θεός σου ἐλάλησεν: the chief cook's speech opens at Κύριος; the rules took the Lord as the subject of εἶπεν (\"the Lord your God said to him\": wrong actor). τὰ κακὰ ταῦτα \"these bad [things]\". Rule fault: speech opening at Κύριος ὁ θεός after εἶπεν + dative pronoun (ursinia-vff.67 (9))."
+  literal:
+    - ["And", 1]
+    - ["the chief cook", 4, [5, chief-cook, "ἀρχιμάγειρος"]]
+    - ["took", 2]
+    - ["him", 3]
+    - ["and", 6]
+    - ["said", 7]
+    - ["to him,", 8]
+    - ["The Lord your God", 9, 10, 11, 12]
+    - ["spoke", 13]
+    - ["these", 16]
+    - ["bad [things]", [14, absorbed], 15]
+    - ["upon", 17]
+    - ["this", 20]
+    - ["place,", [18, absorbed], 19]
+- word: "jer.40.3#2"
+  sense: do
+  why: "καὶ ἐποίησεν Κύριος: the Lord did [it]."
+- word: "jer.40.3#4"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.40.4#13"
+  before: "[it is]"
+  why: "εἰ καλὸν ἐναντίον σου ἐλθεῖν: verbless; \"if good in front of you to come\" does not read."
+- verse: "jer.40.7"
+  why: "πάντες οἱ ἡγεμόνες τῆς δυνάμεως τῆς ἐν ἀγρῷ, αὐτοὶ καὶ οἱ ἄνδρες αὐτῶν after ἤκουσαν: the subject moves with its genitive; ἀκούω's genitive object rule made τῆς δυνάμεως the object (\"heard the power\": wrong role). Rule fault: a genitive after a moved subject taken as the object of a (genitive \"\") verb (ursinia-vff.66 (9))."
+  literal:
+    - ["And", 1]
+    - ["all", 3]
+    - ["the chiefs", 4, [5, chief, "ἡγεμών"]]
+    - ["of the power", 6, 7]
+    - ["in", [8, attributive], 9]
+    - ["field,", 10]
+    - ["they", 11]
+    - ["and", 12]
+    - ["their", 15]
+    - ["men,", [13, absorbed], 14]
+    - ["heard", 2]
+    - ["that", 16]
+    - ["king", 18]
+    - ["of Babylon", 19]
+    - ["installed", 17]
+    - ["Gedaliah", [20, unrendered], [21, name, "Γοδολίας"]]
+    - ["in", 22]
+    - ["the earth,", 23, 24]
+    - ["and", 25]
+    - ["they committed", [26, commit, "παρακατατίθημι"]]
+    - ["to him", 27]
+    - ["men", 28]
+    - ["and", 29]
+    - ["their", 31]
+    - ["women", 30]
+    - ["whom", 32]
+    - ["he/she/it did not exile", 33, [34, exile, "ἀποικίζω"]]
+    - ["into", 35]
+    - ["Babylon.", [36, name, "Βαβυλών"]]
+- word: "jer.40.5#12"
+  sense: shaphan
+  why: "Ἀχεικὰμ υἱοῦ Σαφάν: Ahikam's father Shaphan, not Zaphon."
+- word: "jer.40.8#2"
+  subject: ""
+  why: "ἦλθεν ... Ἰσμαήλ ...: the subject is the list after the verb (not moved past the place phrases); no pronoun beside it."
+- word: "jer.40.9#17"
+  tag: "V-AAM-2P"
+  why: "κατοικήσατε: imperative between Μὴ φοβηθῆτε and ἐργάσασθε, \"reside\"; not a statement."
+- word: "jer.40.12#2"
+  tag: "V-2AAI-3P"
+  why: "ἦλθον: the Jews of 40:11 came, third plural."
+- word: "jer.40.14#5"
+  lemma: "γνῶσις"
+  tag: "N-DSF"
+  english: "with knowledge"
+  why: "Εἰ γνώσει γινώσκεις: the cognate dative noun, \"with knowledge you know\", not a future verb; a dative of manner, not \"to knowledge\"."
+- word: "jer.40.16#7"
+  sense: do
+  why: "Μὴ ποιήσῃς τὸ πρᾶγμα τοῦτο: \"do\" a deed."
+- word: "jer.40.16#11"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "jer.40.16#15"
+  sense: regarding
+  why: "ψευδῆ σὺ λέγεις ὑπὲρ Ἰσμαήλ: false things about Ishmael, not \"beyond\"."
+- word: "jer.41.5#25"
+  lemma: "λίβανος"
+  tag: "N-NSM"
+  why: "μάννα καὶ λίβανος ἐν χερσὶν αὐτῶν: frankincense they carry, not Lebanon (lowercase in Swete; the form row is the mountain)."
+- word: "jer.41.7#7"
+  sense: midst
+  why: "εἰς τὸ μέσον τῆς πόλεως: into the midst of the city."
+- word: "jer.41.8#13"
+  sense: because
+  why: "ὅτι gives the reason to spare them."
+- word: "jer.41.9#10"
+  english: "whom"
+  why: "πάντας οὓς ἐπάταξεν: persons he struck."
+- word: "jer.41.9#20"
+  english: "Asa"
+  why: "ὁ βασιλεὺς Ἀσά: King Asa, the name in apposition to the title, not its genitive (\"the king of Asa\"; rule fault ursinia-vff.66 (1))."
+- verse: "jer.41.11"
+  why: "Ἰωανὰν υἱὸς Καρῆε καὶ πάντες οἱ ἡγεμόνες ... οἱ μετ’ αὐτοῦ after ἤκουσεν: the whole subject moves; the rules left Καρῆε after the verb as its object (\"Johanan son heard Kareah\": wrong actor), as 38:1. κακὰ ἃ ἐποίησεν: did."
+  literal:
+    - ["And", 1]
+    - ["Johanan", 3]
+    - ["son", 4]
+    - ["of Kareah", [5, name, "Καρῆε"]]
+    - ["and", 6]
+    - ["all", 7]
+    - ["the chiefs", 8, [9, chief, "ἡγεμών"]]
+    - ["of the power", 10, 11]
+    - ["the [ones] with", 12, 13]
+    - ["him", 14]
+    - ["heard", 2]
+    - ["all", 15]
+    - ["the bad", 16, 17]
+    - ["which", 18]
+    - ["Ishmael", [20, name, "Ἰσμαήλ"]]
+    - ["did,", [19, do]]
+- word: "jer.41.13#9"
+  sense: with
+  why: "ὁ λαὸς ὁ μετὰ Ἰσμαήλ: the people with Ishmael; the indeclinable name gave μετά the accusative sense \"after\"."
+- verse: "jer.41.16"
+  why: "ἔλαβεν Ἰωανὰν καὶ πάντες οἱ ἡγεμόνες τῆς δυνάμεως οἱ μετ’ αὐτοῦ: the articular phrase belongs to the subject; the rules left \"the [ones] with him\" after the verb, read as its object."
+  literal:
+    - ["And", 1]
+    - ["Johanan", 3]
+    - ["and", 4]
+    - ["all", 5]
+    - ["the chiefs", 6, [7, chief, "ἡγεμών"]]
+    - ["of the power", 8, 9]
+    - ["the [ones] with", 10, 11]
+    - ["him", 12]
+    - ["took", 2]
+    - ["all", 13]
+    - ["the residue", 14, [15, residue, "κατάλοιπος"]]
+    - ["of the people", 16, 17]
+    - ["whom", 18]
+    - ["he/she/it turned back", 19]
+    - ["from", 20]
+    - ["Ishmael,", [21, name, "Ἰσμαήλ"]]
+    - ["mighty", [22, mighty, "δυνατός"]]
+    - ["men", 23]
+    - ["in", 24]
+    - ["war,", 25]
+    - ["and", 26]
+    - ["the women", 27, 28]
+    - ["and", 29]
+    - ["the remaining", 30, 31]
+    - ["and", 32]
+    - ["the eunuchs", 33, [34, eunuch, "εὐνοῦχος"]]
+    - ["whom", 35]
+    - ["he/she/it turned back", 36]
+    - ["from", 37]
+    - ["Gibeon,", [38, name, "Γαβαών"]]
+- word: "jer.41.18#5"
+  sense: because
+  why: "ὅτι ἐφοβήθησαν: the reason they went."
+- word: "jer.41.18#10"
+  sense: because
+  why: "ὅτι ἐπάταξεν Ἰσμαήλ: the reason for their fear."
+# Jeremiah 35-37
+- word: "jer.35.2#14"
+  lemma: "αὐλή"
+  tag: "N-GPF"
+  why: "εἰς μίαν τῶν αὐλῶν: \"into one of the courts\", genitive plural of αὐλή; the form row for the place Αὐλῶν (Deut 1:1) matched it (capitals ignored)."
+- word: "jer.35.3#2"
+  tag: "V-2AAI-1S"
+  why: "ἐξήγαγον: Jeremiah narrates (35:5 καὶ ἔδωκα ... καὶ εἶπα), \"I brought out\"; the person rule had no cue in the verse."
+- word: "jer.35.4#2"
+  tag: "V-2AAI-1S"
+  why: "εἰσήγαγον: \"I brought them in\", Jeremiah narrating, as ἐξήγαγον in 35:3."
+- word: "jer.35.6#7"
+  sense: because
+  why: "ὅτι gives the reason for the refusal: Jonadab commanded them."
+- word: "jer.35.7#16"
+  sense: because
+  why: "ὅτι gives the reason: because in tents you will dwell."
+- word: "jer.35.9#6"
+  tag: "N-APF"
+  why: "οἰκοδομεῖν οἰκίας: the object, \"houses\", not a genitive singular."
+- word: "jer.35.11#8"
+  sense: land
+  why: "ἀνέβη Ναβουχοδονοσὸρ ἐπὶ τὴν γῆν: the land (of Judah) he invaded, not the earth."
+- word: "jer.35.16#2"
+  sense: establish
+  why: "ἔστησαν ... τὴν ἐντολήν: transitive, they established (kept) the commandment, as 35:14."
+- word: "jer.35.18#7"
+  subject: ""
+  why: "ἤκουσαν υἱοὶ Ἰωναδὰβ υἱοῦ Ῥηχάβ: moving the subject left Jonadab behind as the object, \"sons heard Jonadab\" (false; ursinia-vff.63 (1)); kept in Greek order with #9."
+- word: "jer.35.18#9"
+  tag: "N-GSM"
+  english: "of Jonadab"
+  why: "υἱοὶ Ἰωναδάβ: Jonadab is the sons' father (genitive), not the one heard (see #7)."
+- word: "jer.36.1#5"
+  tag: "A-DSM"
+  why: "τῷ τετάρτῳ agrees with ἐνιαυτῷ (masculine)."
+- word: "jer.36.1#6"
+  tag: "N-GSM"
+  why: "ἐν τῷ ἐνιαυτῷ τῷ τετάρτῳ Ἰωακεὶμ υἱοῦ Ἰωσεία: the year of Jehoiakim, genitive with υἱοῦ (as 4 Kgdms 16:1)."
+- word: "jer.36.2#28"
+  tag: "N-GSF"
+  why: "ἀφ’ ἧς ἡμέρας: \"from which day\", genitive singular with ἧς, not accusative plural."
+- word: "jer.36.3#2"
+  subject: ""
+  why: "ἀκούσεται ὁ οἶκος Ἰούδα: moving the subject left Ἰούδα behind as the object, \"the house will hear Judah\" (false; ursinia-vff.63 (1)); kept in Greek order."
+- word: "jer.36.4#9"
+  subject: "he/she/it"
+  why: "καὶ ἔγραψεν: Baruch wrote at Jeremiah's dictation; with no pronoun it read as Jeremiah writing (kai-joined after another person)."
+- word: "jer.36.7#16"
+  sense: because
+  why: "ὅτι gives the reason the people should turn back."
+- word: "jer.36.7#17"
+  after: "[is]"
+  why: "ὅτι μέγας ὁ θυμός: a verbless clause, \"because great the fury\" does not read."
+- word: "jer.36.10#17"
+  sense: shaphan
+  why: "Γαμαρείου υἱοῦ Σαφάν τοῦ γραμματέως: Shaphan the scribe (as 4 Kgdms 22-25), not the town Zaphon."
+- word: "jer.36.3#5"
+  english: "of Judah"
+  why: "ὁ οἶκος Ἰούδα: the house of Judah; kept in Greek order (#2), the name lost its \"of\"."
+- word: "jer.36.11#2"
+  subject: ""
+  why: "ἤκουσεν Μειχαίας υἱὸς Γαμαρείου: moving the subject left the father behind as the object, \"Micaiah son heard Gemariah\" (false; ursinia-vff.63 (1)); kept in Greek order."
+- word: "jer.36.11#3"
+  sense: micaiah
+  why: "Μειχαίας υἱὸς Γαμαρείου: Micaiah son of Gemariah, another man than Micah of Judges; traditional English Micaiah."
+- word: "jer.36.11#5"
+  english: "of Gemariah"
+  why: "υἱὸς Γαμαρείου: the father, genitive; kept in Greek order (#2) it lost its \"of\"."
+- word: "jer.36.11#7"
+  sense: shaphan
+  why: "Shaphan the scribe, as 36:10."
+- word: "jer.36.12#33"
+  sense: shaphan
+  why: "Γαμαρίας υἱὸς Σαφάν: Shaphan the scribe, as 36:10."
+- word: "jer.36.19#14"
+  after: "[are]"
+  why: "ποῦ ὑμεῖς: verbless, \"where you\" does not read."
+- word: "jer.36.26#15"
+  sense: seize
+  why: "συλλαβεῖν τὸν Βαρούχ: to seize, arrest, not conceive."
+- word: "jer.36.28#16"
+  english: "which"
+  why: "οὓς refers to τοὺς λόγους, a thing: \"which\"; the articular participle before it gave \"whom\"."
+- word: "jer.36.28#20"
+  english: "Jehoiakim"
+  why: "ὁ βασιλεὺς Ἰωακείμ: the name in apposition, \"the king Jehoiakim\", not \"the king of Jehoiakim\" (title + name rule fault, ursinia-vff.66 (1))."
+- word: "jer.36.32#24"
+  english: "him/it"
+  why: "προσετέθησαν αὐτῷ: the scroll or Jehoiakim; the nearest person gave \"him\": the open form."
+- word: "jer.36.32#26"
+  sense: more
+  why: "λόγοι πλείονες: the comparative \"more\"; sense many gave \"more many\"."
+- word: "jer.37.1#2"
+  subject: ""
+  why: "ἐβασίλευσεν Σεδεκίας υἱὸς Ἰωσεία: moving the subject left the father's name as the verb's genitive, \"Zedekiah son reigned over Josiah\" (false; ursinia-vff.66 (2)); kept in Greek order with #5, as 4 Kgdms 13:1."
+- word: "jer.37.1#5"
+  english: "of Josiah"
+  why: "υἱὸς Ἰωσεία: Josiah is the father, not the one reigned over (see #3)."
+- word: "jer.37.1#9"
+  sense: make-king
+  why: "ὃν ἐβασίλευσεν Ναβουχοδονοσόρ: transitive with the relative as object, \"whom Nebuchadnezzar made king\", as 4 Kgdms 24:17."
+- word: "jer.37.2#3"
+  subject: ""
+  why: "ἤκουσαν αὐτὸς ... καὶ ὁ λαὸς τῆς γῆς: moving the subject left τῆς γῆς behind, \"did not hear of the earth\"; kept in Greek order."
+- word: "jer.37.2#13"
+  sense: land
+  why: "ὁ λαὸς τῆς γῆς: the people of the land (Judah), not of the earth."
+- word: "jer.37.4#7"
+  sense: midst
+  why: "διῆλθεν διὰ μέσου τῆς πόλεως: \"through midst of the city\"; the default sense gave \"through between\"."
+- word: "jer.37.9#1"
+  sense: because
+  why: "ὅτι gives the reason (\"for\"), introducing the oracle."
+- word: "jer.37.9#17"
+  sense: because
+  why: "ὅτι οὐ μὴ ἀπέλθωσιν: the reason they should not think so."
+- word: "jer.37.10#13"
+  sense: certain
+  why: "καταλειφθῶσίν τινες: plural, \"certain\" (some); \"one\" gave the wrong number."
+- word: "jer.37.13#19"
+  sense: seize
+  why: "συνέλαβεν τὸν Ἰερεμίαν: seized, arrested, not conceived."
+- word: "jer.37.14#13"
+  english: "him/it"
+  why: "οὐκ εἰσήκουσεν αὐτοῦ: \"it\" took Ψεῦδος; the referent is a person in the verse before: the open form."
+- word: "jer.37.14#15"
+  sense: seize
+  why: "As 37:13: seized."
+- word: "jer.37.15#19"
+  sense: because
+  why: "ὅτι ταύτην ἐποίησαν εἰς οἰκίαν φυλακῆς: the reason, because they had made it the prison."
+- word: "jer.37.20#3"
+  sense: master
+  why: "κύριε βασιλεῦ: Jeremiah addressing King Zedekiah, a human lord."
+- verse: "jer.35.8"
+  why: "πρὸς τὸ μὴ πιεῖν οἶνον πάσας τὰς ἡμέρας ἡμῶν: οἶνον is the infinitive's object; the accusative of time after it made the rule take οἶνον as the gerund's subject, \"to wine's not drinking\" (a false actor). Written as 35:14 renders the same phrase."
+  literal:
+    - ["And", 1]
+    - ["we heard", 2]
+    - ["the voice", 3, 4]
+    - ["of Jonadab", [5, name, "Ἰωναδάβ"]]
+    - ["our", 8]
+    - ["father", [6, absorbed], 7]
+    - ["to", [9, to]]
+    - ["not", [10, infinitive], 11]
+    - ["drinking", 12]
+    - ["wine", 13]
+    - ["all", 14]
+    - ["our", 17]
+    - ["days,", [15, absorbed], 16]
+    - ["we", 18]
+    - ["and", 19]
+    - ["our", 22]
+    - ["women", [20, absorbed], 21]
+    - ["and", 23]
+    - ["our", 26]
+    - ["sons", [24, absorbed], 25]
+    - ["and", 27]
+    - ["our", 30]
+    - ["daughters,", [28, absorbed], 29]
+- verse: "jer.35.13"
+  why: "τοῦ ἀκούειν τοὺς λόγους μου: τοὺς λόγους μου is the infinitive's object, μου its possessive; the rule took λόγους as the gerund's subject and μου as ἀκούω's genitive object, \"of the words' hearing me\" (a false actor)."
+  literal:
+    - ["So", 1]
+    - ["[the]"]
+    - ["Lord", 3]
+    - ["says,", 2]
+    - ["Go", 4]
+    - ["and", 5]
+    - ["say", 6]
+    - ["to human", 7]
+    - ["of Judah", 8]
+    - ["and", 9]
+    - ["to the [ones] residing", 10, 11]
+    - ["Jerusalem,", 12]
+    - ["You will not take at all", 13, 14, 15]
+    - ["discipline", [16, discipline, "παιδεία"]]
+    - ["of", [17, infinitive]]
+    - ["hearing", 18]
+    - ["my", 21]
+    - ["words?", [19, absorbed], 20]
+- verse: "jer.35.14"
+  why: "ἔστησαν ῥῆμα υἱοὶ Ἰωναδάβ: the sons are the subject, ῥῆμα the object (sense establish); the anarthrous object between kept the subject after it with a doubled \"They\", reading as an apposition to the object; and ὃ ἐνετείλατο has an unstated subject (Jonadab), not the relative (rule fault: a relative object before a verb whose subject is unstated)."
+  literal:
+    - ["Sons", 3]
+    - ["of Jonadab", [4, name, "Ἰωναδάβ"]]
+    - ["son", 5]
+    - ["of Rechab", [6, name, "Ῥηχάβ"]]
+    - ["established", [1, establish]]
+    - ["utterance,", 2]
+    - ["which", 7]
+    - ["he/she/it commanded", 8]
+    - ["his", 11]
+    - ["children", [9, absorbed], 10]
+    - ["to", [12, to]]
+    - ["not", [13, infinitive], 14]
+    - ["drinking", 15]
+    - ["wine,", 16]
+    - ["and", 17]
+    - ["they did not drink;", 18, [19, drink, "πίνω"]]
+    - ["and", 20]
+    - ["I", 21]
+    - ["spoke", 22]
+    - ["to", [23, to]]
+    - ["you", 24]
+    - ["of dawn,", 25]
+    - ["and", 26]
+    - ["I spoke", 27]
+    - ["and", 28]
+    - ["you did not hear.", 29, 30]
+- verse: "jer.36.13"
+  why: "ἤκουσεν ἀναγινώσκοντος Βαρούχ: a genitive absolute (or genitive object) with the name after the participle, \"Baruch reading\"; the rules gave \"heard reading Baruch\", Baruch as what was read (ursinia-vff.69 (4)). Micaiah as 36:11."
+  literal:
+    - ["and", 1]
+    - ["Micaiah", [4, micaiah, "Μιχαίας"]]
+    - ["declared", 2]
+    - ["to them", 3]
+    - ["all", 5]
+    - ["the words", 6, 7]
+    - ["which", 8]
+    - ["he/she/it heard", 9]
+    - ["Baruch", [11, name, "Βαρούχ"]]
+    - ["reading", 10]
+    - ["into", 12]
+    - ["the ears", 13, 14]
+    - ["of the people.", 15, 16]
+- verse: "jer.36.23"
+  why: "ἀναγινώσκοντος Ἰουδεὶν τρεῖς σελίδας: genitive absolute with the name after the participle, \"Jehudi reading\", not \"of reading Jehudi\" (ursinia-vff.69 (4)); τῷ ξυρῷ is the instrument, \"with the razor\", not \"to\" (ursinia-vff.70 (3))."
+  literal:
+    - ["And", 1]
+    - ["it came to be", 2]
+    - ["Jehudi", [4, name, "Ἰουδείν"]]
+    - ["reading", 3]
+    - ["three", 5]
+    - ["pages", [6, page, "σελίς"]]
+    - ["and", 7]
+    - ["four,", 8]
+    - ["he/she/it was slicing", [9, slice-off, "ἀποτέμνω"]]
+    - ["them", 10]
+    - ["off", {cont: 9}]
+    - ["with the razor", 11, [12, razor, "ξυρόν"]]
+    - ["of the scribe", 13, [14, scribe, "γραμματεύς"]]
+    - ["and", 15]
+    - ["was throwing", [16, throw, "ῥίπτω"]]
+    - ["into", 17]
+    - ["the fire", 18, 19]
+    - ["upon", [20, attributive], 21]
+    - ["the grate,", 22, [23, grate, "ἐσχάρα"]]
+    - ["until", 24]
+    - ["all", 26]
+    - ["the paper", 27, [28, paper, "χάρτης"]]
+    - ["failed", [25, fail, "ἐκλείπω"]]
+    - ["into", 29]
+    - ["the fire", 30, 31]
+    - ["upon", [32, attributive], 33]
+    - ["the grate.", 34, [35, grate, "ἐσχάρα"]]
+- verse: "jer.36.2"
+  why: "ἀφ’ ἧς ἡμέρας λαλήσαντός μου πρὸς σέ: \"from which day\" (genitive singular), then a genitive absolute, \"I having spoken\"; read with the genitive ἡμέρας the rules made the participle depend on it, \"day of having spoken of me\" (ursinia-vff.69 (4))."
+  literal:
+    - ["Take", 1]
+    - ["to yourself", 2]
+    - ["little paper", [3, little-paper, "χαρτίον"]]
+    - ["of scroll,", 4]
+    - ["and", 5]
+    - ["write", 6]
+    - ["upon", 7]
+    - ["it", 8]
+    - ["all", 9]
+    - ["the words", 10, 11]
+    - ["which", 12]
+    - ["I spoke", 13]
+    - ["to", [14, to]]
+    - ["you", 15]
+    - ["upon", 16]
+    - ["Jerusalem", 17]
+    - ["and", 18]
+    - ["upon", 19]
+    - ["Judah", 20]
+    - ["and", 21]
+    - ["upon", 22]
+    - ["all", 23]
+    - ["the nations", 24, 25]
+    - ["from", 26]
+    - ["which", 27]
+    - ["day", [28, day, "ἡμέρα"]]
+    - ["I", 30]
+    - ["having spoken", 29]
+    - ["to", [31, to]]
+    - ["you,", 32]
+    - ["from", 33]
+    - ["days", 34]
+    - ["of Josiah", [35, name, "Ἰωσείας"]]
+    - ["king", 36]
+    - ["of Judah", 37]
+    - ["and", 38]
+    - ["until", 39]
+    - ["this", 42]
+    - ["day.", [40, absorbed], 41]
+- verse: "jer.36.9"
+  why: "ἐν τῷ ἔτει τῷ ὀγδόῳ βασιλεῖ Ἰωακεὶμ τῷ μηνὶ τῷ ἐνάτῳ ἐξεκκλησίασαν ... πᾶς ὁ λαός: the year formula gave \"the year to the eighth king of Jehoiakim to the month to the ninth\" (the eighth king; ursinia-vff.66 (2)), and the subject at the end kept a doubled \"they\". The dative of the reign is \"to king Jehoiakim\" (as 4 Kgdms 12:1), the dative of time \"in\"; the subject goes before its verb."
+  literal:
+    - ["And", 1]
+    - ["it came to be", 2]
+    - ["in", 3]
+    - ["the", 4]
+    - ["eighth", [6, absorbed], [7, eighth, "ὄγδοος"]]
+    - ["year", 5]
+    - ["to king", 8]
+    - ["Jehoiakim,", [9, name, "Ἰωακείμ"]]
+    - ["in the", 10]
+    - ["ninth", [12, absorbed], [13, ninth, "ἔνατος"]]
+    - ["month,", [11, month, "μήν"]]
+    - ["all", 19]
+    - ["the people", 20, 21]
+    - ["in", 22]
+    - ["Jerusalem", 23]
+    - ["and", 24]
+    - ["house", 25]
+    - ["of Judah", 26]
+    - ["convened out", [14, convene-out, "ἐξεκκλησιάζω"]]
+    - ["fast", 15]
+    - ["according to", 16]
+    - ["face", 17]
+    - ["of [the] Lord.", 18]
+- verse: "jer.36.30"
+  why: "Οὐκ ἔσται αὐτῷ καθήμενος: existential, \"[There] will not be to him [one] sitting\"; the participle gave the verb \"He\", \"He will not be to him being seated\" (a merged οὐ cannot take (before ...), ursinia-vff.66 (7))."
+  literal:
+    - ["Because of", [1, because-of]]
+    - ["this", 2]
+    - ["so", 3]
+    - ["[the]"]
+    - ["Lord", 5]
+    - ["said", 4]
+    - ["upon", 6]
+    - ["Jehoiakim", [7, name, "Ἰωακείμ"]]
+    - ["king", 8]
+    - ["of Judah,", 9]
+    - ["[There]"]
+    - ["will not be", 10, 11]
+    - ["to him", 12]
+    - ["[one]"]
+    - ["being seated", 13]
+    - ["upon", 14]
+    - ["throne", 15]
+    - ["of David,", 16]
+    - ["and", 17]
+    - ["his", 20]
+    - ["carrion", [18, absorbed], [19, carrion, "θνησιμαῖος"]]
+    - ["will be", 21]
+    - ["thrown", [22, throw, "ῥίπτω"]]
+    - ["in", 23]
+    - ["the heat", 24, [25, heat, "καῦμα"]]
+    - ["of the day", 26, 27]
+    - ["and", 28]
+    - ["in", 29]
+    - ["the frost", 30, [31, frost, "παγετός"]]
+    - ["of the night.", 32, 33]
+# Jeremiah 22-24
+- word: "jer.22.3#4"
+  tag: "V-PAM-2P"
+  why: "Ποιεῖτε here is a command, parallel to ἐξαιρεῖσθε and the μή prohibitions; read as indicative it made a statement."
+- word: "jer.22.8#3"
+  tag: "N-NPN"
+  why: "ἔθνη is the subject of διελεύσονται (nations will pass through this city), not its object."
+- word: "jer.22.10#19"
+  sense: land
+  why: "τὴν γῆν πατρίδος αὐτοῦ: the land of his fatherland, one land."
+- word: "jer.22.10#21"
+  english: "his/its"
+  why: "αὐτοῦ is the one going out (a person); the nearest-noun rule gave \"its\": open form."
+- word: "jer.22.12#8"
+  english: "him/it"
+  why: "αὐτόν is Shallum (22:11), not τόπῳ; the nearest-noun rule gave \"it\": open form."
+- word: "jer.22.13#18"
+  english: "his/its"
+  why: "αὐτοῦ is the builder's (Ὁ οἰκοδομῶν); the nearest-noun rule gave \"its\" from κρίματι: open form."
+- word: "jer.22.13#19"
+  subject: ""
+  why: "The subject is stated, Ὁ οἰκοδομῶν opening the verse; no second pronoun."
+- word: "jer.22.13#24"
+  english: "his/its"
+  why: "αὐτοῦ: the wage of the neighbor or of the builder (a person); the rule gave \"its\": open form."
+- word: "jer.22.15#16"
+  before: "[it is]"
+  why: "βέλτιόν σε ποιεῖν: verbless; \"better you to make\" does not read."
+- word: "jer.22.18#21"
+  lemma: "ὦ"
+  tag: "INJ"
+  why: "Ὦ ἀδελφέ, the lament \"O brother\"; the NT reading took Ὦ as the subjunctive of εἰμί."
+- word: "jer.22.18#28"
+  sense: master
+  why: "Οἴμοι κύριε, the lament for the dead king Jehoiakim: a human lord."
+- word: "jer.22.20#4"
+  lemma: "Λίβανος"
+  sense: name
+  why: "τὸν Λίβανον: Lebanon, the mountain; the lowercase form row (frankincense) matched it."
+- word: "jer.22.21#12"
+  after: "[is]"
+  why: "αὕτη ἡ ὁδός σου ἐκ νεότητός σου: verbless; does not read without the linking verb."
+- word: "jer.22.23#4"
+  lemma: "Λίβανος"
+  tag: "N-DSM"
+  sense: name
+  why: "ἐν τῷ Λιβάνῳ: Lebanon, the mountain; the lowercase form row (frankincense) matched it."
+- word: "jer.22.25#11"
+  english: "of whom"
+  why: "ὧν refers to τῶν ζητούντων, persons; the NT tag made it neuter \"which\"."
+- word: "jer.22.26#13"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "εἰς γῆν οὗ ... ἐκεῖ: οὗ the adverb \"where\", not the relative."
+- word: "jer.22.30#10"
+  subject: ""
+  why: "The subject of αὐξηθῇ is καθήμενος (one sitting on David's throne will not grow out of his seed); \"he\" from the participle made Jeconiah the subject."
+- word: "jer.22.30#15"
+  before: "[one]"
+  why: "καθήμενος is the substantive subject of αὐξηθῇ: \"[one] being seated\"."
+- word: "jer.23.3#13"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "οὗ ... ἐκεῖ: the adverb \"where\", not the relative."
+- word: "jer.23.4#10"
+  subject: "they"
+  why: "καὶ οὐ φοβηθήσονται: after the relative clause, read without a pronoun it continued the shepherds' clause; the Greek leaves the subject open, so the open plural pronoun."
+- word: "jer.23.5#10"
+  sense: rising
+  why: "ἀνατολὴν δικαίαν raised up to David: a rising (one who springs up), not the compass point east."
+- word: "jer.23.8#18"
+  lemma: "οὗ"
+  tag: "ADV"
+  sense: where
+  why: "οὗ ... ἐκεῖ: the adverb \"where\", not the relative."
+- word: "jer.23.11#12"
+  tag: "N-APF"
+  why: "εἶδον πονηρίας αὐτῶν: accusative plural object, \"their malices\", not a genitive."
+- word: "jer.23.17#28"
+  tag: "A-NPN"
+  why: "κακά is the subject of ἥξει (bad [things] will not come upon you), not its object with a pronoun subject."
+- word: "jer.23.27#17"
+  english: "his/its"
+  why: "αὐτοῦ is ἕκαστος's (a person); the rule gave \"its\": open form."
+- word: "jer.23.38#11"
+  tag: "V-2AAI-2P"
+  why: "Ἀνθ’ ὧν εἴπατε: indicative \"you said\" after ἀνθ’ ὧν, not an imperative."
+- word: "jer.23.40#10"
+  sense: which
+  why: "ἥτις refers to ἀτιμίαν (a thing): \"which\"."
+- word: "jer.24.3#14"
+  sense: excellent
+  why: "χρηστά of figs, as 24:2 σύκων χρηστῶν."
+- word: "jer.24.3#15"
+  sense: excellent
+  why: "χρηστά of figs, as 24:2 σύκων χρηστῶν."
+- word: "jer.24.5#11"
+  sense: excellent
+  why: "τὰ σῦκα τὰ χρηστά: good figs, as 24:2."
+- word: "jer.24.8#29"
+  tag: "N-GSF"
+  why: "τὸ κατάλοιπον Ἰερουσαλήμ: the residue of Jerusalem; the indeclinable name after an adjective got no case."
+- word: "jer.23.16#6"
+  tag: "V-PAM-2P"
+  why: "Μὴ ἀκούετε: a prohibition, \"Do not hear\", not the indicative."
+- verse: "jer.22.6"
+  why: "Γαλαὰδ σύ μοι opens the Lord's words: a verbless clause, \"Gilead [are] you to me\", not a genitive of Judah; τοῦ Λιβάνου is Lebanon (the lowercase form row gave frankincense); κατοικηθησομένας is a future passive participle, \"about to be resided\" (ursinia-vff.70 (9): rendered active)."
+  literal:
+    - ["That", 1]
+    - ["these", 2]
+    - ["[the]"]
+    - ["Lord", 4]
+    - ["says", 3]
+    - ["against", [5, against]]
+    - ["the house", 6, 7]
+    - ["of king", 8]
+    - ["of Judah,", 9]
+    - ["Gilead", [10, name, "Γαλαάδ"]]
+    - ["you", 11]
+    - ["[are]"]
+    - ["to me,", 12]
+    - ["beginning", 13]
+    - ["of Lebanon,", [14, unrendered], [15, name, "Λίβανος"]]
+    - ["if", [16, if]]
+    - ["I do not put", 17, 18]
+    - ["you", 19]
+    - ["into", 20]
+    - ["wilderness,", 21]
+    - ["cities", 22]
+    - ["not", 23]
+    - ["about to be resided;", [24, reside, "κατοικέω"]]
+- verse: "jer.22.16"
+  why: "οὐ τοῦτό ἐστιν τὸ μὴ γνῶναί σε ἐμέ;: σε is the infinitive's subject, ἐμέ its object, \"your not knowing me\"; the rules gave \"me to know you\", reversed (οὐ-question past a demonstrative, ursinia-vff.62 (3))."
+  literal:
+    - ["They did not know,", 1, 2]
+    - ["they did not judge", 3, [4, judge, "κρίνω"]]
+    - ["judgment", 5]
+    - ["to low", [6, low, "ταπεινός"]]
+    - ["not even", 7]
+    - ["judgment", 8]
+    - ["of needy;", [9, needy, "πένης"]]
+    - ["is", 12]
+    - ["this", 11]
+    - ["not", 10]
+    - ["your", 16]
+    - ["not", [13, infinitive], 14]
+    - ["knowing", 15]
+    - ["me,", 17]
+    - ["[the]"]
+    - ["Lord", 19]
+    - ["says?", 18]
+- verse: "jer.22.24"
+  why: "υἱὸς Ἰωακεὶμ βασιλεὺς Ἰούδα is Jeconiah's apposition and moves with him; left after γένηται it read as the predicate (\"come to be son of Jehoiakim\"); ἀποσφράγισμα is the predicate."
+  literal:
+    - ["I", 2]
+    - ["live,", 1]
+    - ["[the]"]
+    - ["Lord", 4]
+    - ["says,", 3]
+    - ["if", [5, if]]
+    - ["having come to be", 6]
+    - ["Jeconiah", 8]
+    - ["son", 9]
+    - ["of Jehoiakim", [10, name, "Ἰωακείμ"]]
+    - ["king", 11]
+    - ["of Judah", 12]
+    - ["come to be", 7]
+    - ["signet", [13, signet, "ἀποσφράγισμα"]]
+    - ["upon", 14]
+    - ["my", 19]
+    - ["right", [15, absorbed], [17, attributive], 18]
+    - ["hand,", 16]
+    - ["from there", 20]
+    - ["I will pull", [21, pull-out, "ἐκσπάω"]]
+    - ["you", 22]
+    - ["out,", {cont: 21}]
+- verse: "jer.23.6"
+  why: "ὃ καλέσει αὐτὸν Κύριος Ἰωσέδεκ: Κύριος is the subject of καλέσει and Ἰωσέδεκ the name given (the rules made it a genitive, \"[the] Lord of Jehozadak\"); καὶ τοῦτο τὸ ὄνομα αὐτοῦ is verbless and gets [is]. The Greek could also be read with Κύριος inside the name (Hebrew \"the LORD our righteousness\"): owner question."
+  literal:
+    - ["In", 1]
+    - ["his/its", 4]
+    - ["days", [2, absorbed], 3]
+    - ["and", 5]
+    - ["Judah", 7]
+    - ["will be saved,", 6]
+    - ["and", 8]
+    - ["Israel", 9]
+    - ["will house", 10]
+    - ["having relied,", [11, rely]]
+    - ["and", 12]
+    - ["this", 13]
+    - ["[is]"]
+    - ["his", [14, absorbed], 16]
+    - ["name", 15]
+    - ["which", 17]
+    - ["[the]"]
+    - ["Lord", 20]
+    - ["will call", [18, call, "καλέω"]]
+    - ["him,", 19]
+    - ["Jehozadak.", [21, name, "Ἰωσαδάκ"]]
+    - ["In", 22]
+    - ["the prophets.", 23, 24]
+- verse: "jer.23.23"
+  why: "θεὸς ἐγγίζων ἐγώ εἰμι: the predicate before εἰμί with the pronoun between (rule 2a does not reach it) read \"God I drawing near am\"; καὶ οὐχὶ θεὸς πόρρωθεν is \"and not God from far away\", not \"no God\"."
+  literal:
+    - ["I", 3]
+    - ["am", 4]
+    - ["God", 1]
+    - ["drawing near,", [2, draw-near, "ἐγγίζω"]]
+    - ["and", 5]
+    - ["not", [6, not]]
+    - ["God", 7]
+    - ["from far away.", 8]
+- verse: "jer.23.24"
+  why: "μὴ οὐχὶ ... ἐγὼ πληρῶ;: a question expecting yes, \"Do I not fill\"; οὐχί with sense no gave \"Do I fill no the heaven\" (ursinia-vff.70 (11))."
+  literal:
+    - ["If", 1]
+    - ["one", 3]
+    - ["will hide", [2, hide, "κρύπτω"]]
+    - ["in", 4]
+    - ["secret,", [5, secret, "κρυφαῖος"]]
+    - ["and", 6]
+    - ["I", 7]
+    - ["will not see", 8, 9]
+    - ["him?", 10]
+    - ["Do", [11, question], [19, fill, "πληρόω"]]
+    - ["I", 18]
+    - ["not", [12, not]]
+    - ["fill", {cont: 19}]
+    - ["the heaven", 13, 14]
+    - ["and", 15]
+    - ["the earth,", 16, 17]
+    - ["[the]"]
+    - ["Lord", 21]
+    - ["says?", 20]
+- verse: "jer.23.28"
+  why: "διηγησάσθω τὸ ἐνύπνιον αὐτοῦ: the dream is the object (the prophet relates it), the rules made it the subject of \"let\"; ἐν ᾧ (twice) is the prophet, \"whom\"; ἐν ᾧ ὁ λόγος μου πρὸς αὐτόν is verbless and gets [is]."
+  literal:
+    - ["The prophet", 1, 2]
+    - ["in", 3]
+    - ["whom", 4]
+    - ["the dream", 5, [6, dream, "ἐνύπνιον"]]
+    - ["is,", 7]
+    - ["let him/her/it relate", [8, relate, "διηγέομαι"]]
+    - ["his", 11]
+    - ["dream;", [9, absorbed], [10, dream, "ἐνύπνιον"]]
+    - ["and", 12]
+    - ["in", 13]
+    - ["whom", 14]
+    - ["my", 17]
+    - ["word", [15, absorbed], 16]
+    - ["[is]"]
+    - ["to", [18, to]]
+    - ["him,", 19]
+    - ["let him/her/it relate", [20, relate, "διηγέομαι"]]
+    - ["my", 23]
+    - ["word", [21, absorbed], 22]
+    - ["upon", 24]
+    - ["truth.", 25]
+    - ["What", 26]
+    - ["[is]"]
+    - ["the straw", 27, 28]
+    - ["to", [29, to]]
+    - ["the grain?", 30, 31]
+- verse: "jer.24.1"
+  why: "μετὰ τὸ ἀποικίσαι Ναβουχοδονόσορ ... τὸν Ἰεχονίαν ...: Nebuchadnezzar is the gerund's subject, Jeconiah and the rest its objects; the rules joined both names into the subject (ursinia-vff.66 (6)). καὶ ἤγαγεν: subject open."
+  literal:
+    - ["[The]"]
+    - ["Lord", 3]
+    - ["showed", 1]
+    - ["to me", 2]
+    - ["two", 4]
+    - ["panniers", [5, pannier, "κάλαθος"]]
+    - ["of figs,", 6]
+    - ["lying", [7, lie, "κεῖμαι"]]
+    - ["according to", 8]
+    - ["face", 9]
+    - ["of temple", 10]
+    - ["of [the] Lord,", 11]
+    - ["after", [12, after]]
+    - ["Nebuchadnezzar", [13, infinitive], [15, name, "Ναβουχοδονοσόρ"]]
+    - ["king", 16]
+    - ["of Babylon's", 17]
+    - ["exiling", [14, exile, "ἀποικίζω"]]
+    - ["Jeconiah", [18, unrendered], 19]
+    - ["son", 20]
+    - ["of Jehoiakim", [21, name, "Ἰωακείμ"]]
+    - ["king", 22]
+    - ["of Judah", 23]
+    - ["and", 24]
+    - ["the rulers", 25, 26]
+    - ["and", 27]
+    - ["the craftsmen", 28, [29, craftsman, "τεχνίτης"]]
+    - ["and", 30]
+    - ["the prisoners", 31, 32]
+    - ["and", 33]
+    - ["the neighbors", 34, [35, neighbor, "πλησίον"]]
+    - ["out of", 36]
+    - ["Jerusalem,", 37]
+    - ["and", 38]
+    - ["he/she/it brought", 39]
+    - ["them", 40]
+    - ["into", 41]
+    - ["Babylon.", [42, name, "Βαβυλών"]]
+- verse: "jer.24.6"
+  why: "οὐ μὴ καθελῶ αὐτούς: \"take ... down\" split around \"at all\" and the pronoun failed the gloss check; \"at all\" goes after the particle."
+  literal:
+    - ["And", 1]
+    - ["I will support", [2, support, "στηρίζω"]]
+    - ["my", 5]
+    - ["eyes", [3, absorbed], 4]
+    - ["upon", 6]
+    - ["them", 7]
+    - ["into", 8]
+    - ["good,", 9]
+    - ["and", 10]
+    - ["I will restore", [11, restore, "ἀποκαθίστημι"]]
+    - ["them", 12]
+    - ["into", 13]
+    - ["this", 16]
+    - ["land", [14, absorbed], [15, land]]
+    - ["into", 17]
+    - ["good;", 18]
+    - ["and", 19]
+    - ["I will rebuild", 20]
+    - ["them", 21]
+    - ["and", 22]
+    - ["I will not take", 23, 24, 25]
+    - ["them", 26]
+    - ["down at all,", {cont: 25}]
+    - ["and", 27]
+    - ["I will implant", [28, implant, "καταφυτεύω"]]
+    - ["them", 29]
+    - ["and", 30]
+    - ["I will not pluck up at all.", 31, 32, [33, pluck-up, "ἐκτίλλω"]]
+- verse: "jer.24.7"
+  why: "τοῦ εἰδέναι αὐτοὺς ἐμέ: αὐτούς is the infinitive's subject, ἐμέ its object, \"of their knowing me\"; the rules gave \"knowing them me\"."
+  literal:
+    - ["And", 1]
+    - ["I will give", 2]
+    - ["to them", 3]
+    - ["heart", 4]
+    - ["of their", [5, infinitive], 7]
+    - ["knowing", 6]
+    - ["me,", 8]
+    - ["that", 9]
+    - ["I", 10]
+    - ["am", 11]
+    - ["[the]"]
+    - ["Lord,", 12]
+    - ["and", 13]
+    - ["they will be", 14]
+    - ["to me", 15]
+    - ["into", 16]
+    - ["people", 17]
+    - ["and", 18]
+    - ["I", 19]
+    - ["will be", 20]
+    - ["to them", 21]
+    - ["into", 22]
+    - ["God,", 23]
+    - ["that", 24]
+    - ["they will be turned again", [25, turn-again, "ἐπιστρέφω"]]
+    - ["upon", 26]
+    - ["me", 27]
+    - ["out of", 28]
+    - ["their", 32]
+    - ["whole", [30, absorbed], 29]
+    - ["heart;", 31]
+# Jeremiah 25-27
+- word: "jer.25.4#2"
+  tag: "V-IAI-1S"
+  why: "ἀπέστελλον: the speaker's \"I\", continuing ἐλάλησα in 25:3."
+- word: "jer.25.4#20"
+  english: "with your"
+  why: "προσέσχετε τοῖς ὠσὶν ὑμῶν: the dative is the means, \"gave heed with your ears\"; \"give heed your ears\" made the ears the thing heeded."
+- word: "jer.25.17#2"
+  tag: "V-2AAI-1S"
+  why: "ἔλαβον: the prophet's \"I took\", joined to ἐπότισα; not \"they\"."
+- word: "jer.25.17#9"
+  sense: give-drink
+  why: "ἐπότισα τὰ ἔθνη: gave the nations the cup to drink, as ποτιεῖς in 25:15."
+- word: "jer.25.20#25"
+  tag: "A-ASN"
+  why: "τὸ ἐπίλοιπον Ἀζώτου: neuter, with its article."
+- word: "jer.25.21#6"
+  sense: land
+  why: "τὴν Μωαβεῖτιν: the country in a list of lands, not a Moabite woman."
+- word: "jer.25.30#27"
+  english: "his/its"
+  why: "τοῦ τόπου αὐτοῦ: the nearest thing (λόγον) is not the referent; open form."
+- word: "jer.25.30#32"
+  subject: ""
+  why: "οἵδε ... ἀποκριθήσονται: οἵδε is the subject; \"these ... they will answer\" doubled it."
+- word: "jer.25.30#35"
+  before: "[ones]"
+  why: "ἐπὶ καθημένους τὴν γῆν: substantival participle without article; \"upon being seated the earth\" does not read."
+- word: "jer.25.31#6"
+  after: "[is]"
+  why: "ὅτι κρίσις τῷ κυρίῳ: verbless clause."
+- word: "jer.25.31#12"
+  tag: "V-PMI-3S"
+  sense: dispute
+  why: "κρίνεται αὐτὸς πρὸς πᾶσαν σάρκα: the middle, he enters into dispute with all flesh; \"he is judged\" reversed the actor."
+- word: "jer.25.32#5"
+  tag: "A-NPN"
+  why: "κακὰ ἔρχεται: neuter plural subject of ἔρχεται, not an object."
+- word: "jer.25.32#6"
+  subject: ""
+  why: "κακὰ ἔρχεται: κακά is the subject; \"bad he/she/it comes\" doubled it (rule fault: substantive adjective subject, ursinia-vff.69 (1))."
+- word: "jer.25.33#28"
+  subject: "they"
+  why: "εἰς κόπρια ... ἔσονται: third plural with no subject in its clause; the rule gave none."
+- verse: "jer.25.37"
+  why: "παύσεται τὰ κατάλοιπα τῆς εἰρήνης: the neuter plural is the subject of the middle \"will cease\"; read as object it made a wrong actor, and once moved (by a tag override) it left τῆς εἰρήνης behind as παύω's genitive \"from the peace\" (rule fault: moved subject leaves its genitive to a genitive-object verb, ursinia-vff.66 (9))."
+  literal:
+    - ["and", 1]
+    - ["the residue", 3, [4, residue, "κατάλοιπος"]]
+    - ["of the peace", 5, 6]
+    - ["will cease", [2, cease, "παύω"]]
+    - ["from", 7]
+    - ["face", 8]
+    - ["of wrath", 9]
+    - ["of my", 11]
+    - ["fury.", 10]
+- word: "jer.26.1#4"
+  english: "Jehoiakim"
+  why: "βασιλέως Ἰωακείμ: Jehoiakim in apposition to the king, not \"king of Jehoiakim\" (as 4kgdms.23.23)."
+- verse: "jer.26.2"
+  why: "ἅπασι τοῖς Ἰουδαίοις: the rules moved ἅπασι into the next phrase (\"to Jews and to all entire the [ones]\"), and with Ἰουδαίοις tagged as a noun gave \"the to entire Jews\"; written as \"the entire words\" later in the verse. χρηματίσαι is \"give oracle\" as χρηματιεῖς here, not \"do business\"."
+  literal:
+    - ["So", 1]
+    - ["[the]"]
+    - ["Lord", 3]
+    - ["said,", 2]
+    - ["Stand", 4]
+    - ["in", 5]
+    - ["court", 6]
+    - ["of house", 7]
+    - ["of [the] Lord,", 8]
+    - ["and", 9]
+    - ["you will give oracle", [10, oracle, "χρηματίζω"]]
+    - ["to the entire", 12, [11, entire, "ἅπας"]]
+    - ["Jews", 13]
+    - ["and", 14]
+    - ["to all", 15]
+    - ["the [ones] coming", 16, [17, come, "ἔρχομαι"]]
+    - ["to worship", 18]
+    - ["in", 19]
+    - ["house", 20]
+    - ["of [the] Lord", 21]
+    - ["the entire", 23, 22]
+    - ["words", 24]
+    - ["which", 25]
+    - ["I directed", [26, direct, "συντάσσω"]]
+    - ["you", 27]
+    - ["to them", 28]
+    - ["to give oracle,", [29, oracle]]
+    - ["do not remove", 30, [31, remove, "ἀφαιρέω"]]
+    - ["utterance.", 32]
+- verse: "jer.26.10"
+  why: "οἱ ἄρχοντες Ἰούδα: the subject moved without its genitive name, \"the rulers heard Judah\" (rule fault, ursinia-vff.63 (1))."
+  literal:
+    - ["And", 1]
+    - ["the rulers", 3, 4]
+    - ["of Judah", 5]
+    - ["heard", 2]
+    - ["this", 8]
+    - ["word,", [6, absorbed], 7]
+    - ["and", 9]
+    - ["went up", 10]
+    - ["out of", 11]
+    - ["house", 12]
+    - ["of the king", 13, 14]
+    - ["into", 15]
+    - ["house", 16]
+    - ["of [the] Lord,", 17]
+    - ["and", 18]
+    - ["sat", 19]
+    - ["in", 20]
+    - ["porches", [21, porch, "πρόθυρον"]]
+    - ["of new", [23, attributive], 24]
+    - ["gate.", 22]
+- verse: "jer.26.18"
+  why: "Οὕτως εἶπεν Κύριος Σειὼν ὡς ἀγρὸς ἀροτριαθήσεται: Σειών opens the quoted oracle (the subject of ἀροτριαθήσεται); the rules made it Κύριος's genitive, \"the Lord of Zion said as field will be plowed\" (rule fault: a capital name after Κύριος + verb of saying is speech)."
+  literal:
+    - ["Micah", [1, name, "Μιχαίας"]]
+    - ["the Morasthite", 2, [3, name, "Μωραθείτης"]]
+    - ["was", 4]
+    - ["in", 5]
+    - ["the days", 6, 7]
+    - ["of Hezekiah", [8, name, "Ἑζεκίας"]]
+    - ["king", 9]
+    - ["of Judah", 10]
+    - ["and", 11]
+    - ["said", 12]
+    - ["to all", 13]
+    - ["the people", 14, 15]
+    - ["of Judah,", 16]
+    - ["So", 17]
+    - ["[the]"]
+    - ["Lord", 19]
+    - ["said,", 18]
+    - ["Zion", [20, name, "Σειών"]]
+    - ["as", 21]
+    - ["field", 22]
+    - ["will be plowed,", [23, plow, "ἀροτριάω"]]
+    - ["and", 24]
+    - ["Jerusalem", 25]
+    - ["into", 26]
+    - ["untrodden", [27, untrodden, "ἄβατος"]]
+    - ["will be,", 28]
+    - ["and", 29]
+    - ["the mountain", 30, 31]
+    - ["of the house", 32, 33]
+    - ["into", 34]
+    - ["grove", [35, grove, "ἄλσος"]]
+    - ["of thicket.", [36, thicket, "δρυμός"]]
+- verse: "jer.26.21"
+  why: "ὁ βασιλεὺς Ἰωακεὶμ καὶ πάντες οἱ ἄρχοντες: the subject moved without the king's name and the rulers, \"the king heard Jehoiakim and all the rulers\" (rule fault, ursinia-vff.66 (1))."
+  literal:
+    - ["And", 1]
+    - ["the king", 3, 4]
+    - ["Jehoiakim", [5, name, "Ἰωακείμ"]]
+    - ["and", 6]
+    - ["all", 7]
+    - ["the rulers", 8, 9]
+    - ["heard", 2]
+    - ["all", 10]
+    - ["his", 13]
+    - ["words,", [11, absorbed], 12]
+    - ["and", 14]
+    - ["they were seeking", 15]
+    - ["to kill", 16]
+    - ["him;", 17]
+    - ["and", 18]
+    - ["Uriah", [20, uriah, "Οὐρείας"]]
+    - ["heard,", 19]
+    - ["and", 21]
+    - ["went in", 22]
+    - ["into", 23]
+    - ["Egypt.", 24]
+- word: "jer.26.8#17"
+  english: "him"
+  why: "συνελάβοσαν αὐτόν: Jeremiah, already \"him\" at #9 (αὐτῷ); the rule took λαῷ as nearest and gave \"it\"."
+- word: "jer.26.11#16"
+  after: "[is]"
+  why: "Κρίσις θανάτου τῷ ἀνθρώπῳ τούτῳ: verbless clause."
+- word: "jer.26.15#11"
+  tag: "V-PAI-2P"
+  why: "εἰ ἀναιρεῖτέ με, αἷμα ἀθῷον δίδοτε: the apodosis, a statement \"you give\", not a command."
+- word: "jer.26.16#17"
+  subject: "[there]"
+  why: "Οὐκ ἔστιν ... κρίσις θανάτου: existential; κρίσις is the subject, not a predicate of \"he/she/it\"."
+- word: "jer.26.17#5"
+  tag: "A-GPM"
+  sense: elder
+  why: "ἄνδρες τῶν πρεσβυτέρων τῆς γῆς: the elders, an office (as ps.106.32)."
+- word: "jer.26.19#2"
+  sense: slay
+  why: "μὴ ἀνελὼν ἀνεῖλεν αὐτόν: kill, as ἀναιρεῖτε in 26:15."
+- word: "jer.26.19#3"
+  sense: slay
+  why: "As #2."
+- word: "jer.26.19#9"
+  before: "[Was it]"
+  why: "οὐχ ὅτι ἐφοβήθησαν ...;: a question expecting yes; \"Not that they feared\" reads as a denial."
+- word: "jer.26.23#24"
+  english: "his/its"
+  why: "λαοῦ αὐτοῦ: the nearest thing (μνῆμα, λαός) is not the referent; open form."
+- word: "jer.26.24#5"
+  sense: shaphan
+  why: "Ἀχεικὰμ υἱοῦ Σαφάν: Ahikam son of Shaphan (4 Kingdoms 22:12)."
+- word: "jer.26.24#18"
+  sense: slay
+  why: "μὴ ἀνελεῖν αὐτόν: kill, as 26:15, 19."
+- word: "jer.26.24#19"
+  english: "him"
+  why: "αὐτόν: Jeremiah, \"him\" at #12 in the same verse; the rule took λαοῦ and gave \"it\"."
+- word: "jer.27.2#5"
+  sense: bond
+  why: "δεσμούς καὶ κλοιούς: bonds put on the neck, not bundles."
+- word: "jer.27.3#26"
+  sense: messenger
+  why: "ἀγγέλων αὐτῶν: the kings' envoys."
+- word: "jer.27.4#2"
+  lemma: "συντάσσω"
+  tag: "V-FAI-2S"
+  sense: direct
+  why: "καὶ συντάξεις αὐτοῖς ... εἰπεῖν: the verb \"you will direct\", not the noun σύνταξις."
+- word: "jer.27.5#22"
+  english: "to whom"
+  why: "ᾧ ἐὰν δόξῃ: a dative relative with no antecedent, the one to whom God gives the earth; \"which\" lost the dative."
+- word: "jer.27.5#24"
+  subject: "it"
+  why: "ᾧ ἐὰν δόξῃ: impersonal δοκέω, \"it seem\"."
+- word: "jer.27.9#2"
+  english: "you,"
+  why: "καὶ ὑμεῖς μὴ ἀκούετε: the fronted ὑμεῖς is the one addressed by the prohibition; without the comma \"And you do not hear\" reads as a statement (rule fault, ursinia-vff.69 (7))."
+- word: "jer.27.9#4"
+  tag: "V-PAM-2P"
+  why: "καὶ ὑμεῖς μὴ ἀκούετε: a prohibition, not the statement \"you do not hear\"."
+- word: "jer.27.11#6"
+  subject: ""
+  why: "ὃ ἐὰν εἰσαγάγῃ: the relative is the subject."
+- word: "jer.27.11#31"
+  english: "it"
+  why: "ἐν αὐτῇ: the land (γῆς) named in the verse, a thing; the rule gave \"her\"."
+- word: "jer.27.16#16"
+  tag: "V-PAM-2P"
+  why: "Μὴ ἀκούετε: a prohibition, as 27:9."
+- word: "jer.27.16#26"
+  sense: vessel
+  why: "σκεύη οἴκου Κυρίου: the temple vessels."
+- word: "jer.27.18#3"
+  subject: "they"
+  why: "εἰ προφῆταί εἰσιν: \"if they are prophets\"; with no pronoun \"If prophets are\" says prophets exist."
+- word: "jer.27.18#6"
+  subject: "[there]"
+  why: "εἰ ἔστιν λόγος Κυρίου: existential."
+- word: "jer.27.19#8"
+  sense: vessel
+  why: "τῶν ἐπιλοίπων σκευῶν: the temple vessels left behind."
+- verse: "jer.32.1"
+  why: "ἐν τῷ ἐνιαυτῷ τῷ δεκάτῳ βασιλεῖ Σεδεκίᾳ: the tenth year, to king Zedekiah; δεκάτῳ agrees with both ἐνιαυτῷ and βασιλεῖ, and the rules gave \"the year to the tenth king Zedekiah\". Pinned (integration pass 2026-11-29), keeping the two former word overrides: \"[is]\" in the verbless οὗτος ἐνιαυτὸς ὀκτωκαιδέκατος, and τῷ βασιλεῖ Ναβουχοδονοσόρ with the name in apposition."
+  literal:
+    - ["The word", 1, 2]
+    - ["having come to be", [3, attributive], 4]
+    - ["from", [5, from]]
+    - ["[the]"]
+    - ["Lord", 6]
+    - ["to", [7, to]]
+    - ["Jeremiah", 8]
+    - ["in", 9]
+    - ["the tenth", 10, [12, attributive], [13, tenth, "δέκατος"]]
+    - ["year", [11, year, "ἐνιαυτός"]]
+    - ["to king", 14]
+    - ["Zedekiah,", [15, name, "Σεδεκίας"]]
+    - ["this", 16]
+    - ["[is]"]
+    - ["year", [17, year, "ἐνιαυτός"]]
+    - ["eighteenth", [18, eighteenth, "ὀκτωκαιδέκατος"]]
+    - ["to the king", 19, 20]
+    - ["Nebuchadnezzar", [21, name, "Ναβουχοδονοσόρ"]]
+    - ["king", 22]
+    - ["of Babylon.", 23]

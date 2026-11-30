@@ -112,8 +112,8 @@ function usage(): string {
     "  form-senses                  every form row that carries a sense (file, form, lemma, tag,",
     "                               sense), to audit: the sense applies in every book",
     "",
-    "Data: data/literal/forms/NN-<id>.tsv (form analyses), data/literal/overrides/NN-<id>.scm,",
-    "data/literal/phrases.scm, data/lexicon/glosses/*.yaml. Formats: data/literal/README.md.",
+    "Data: data/literal/forms/NN-<id>.tsv (form analyses), data/literal/overrides/NN-<id>.yaml,",
+    "data/literal/phrases.yaml, data/lexicon/glosses/*.yaml. Formats: data/literal/README.md.",
     "",
   ].join("\n");
 }
