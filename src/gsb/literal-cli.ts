@@ -44,13 +44,12 @@ import {
   loadLiteralEnv,
   normalizeForCompare,
   renderVerse,
-  segmentsToSexp,
+  segmentsToYaml,
   verbHeads,
   verseProblems,
   verseWarnings,
   writeChapter,
 } from "./literal.js";
-import type { Datum } from "./datum.js";
 import { isVerse, type LiteralItem, type VerseNumber } from "./data-yaml.js";
 import {
   checkChapter,
@@ -207,8 +206,8 @@ function chapterText(
   book: BookRow,
   chapter: Chapter,
   verses: TableVerse[]
-): [number | string, Datum[]][] {
-  const acc: [number | string, Datum[]][] = [];
+): [VerseNumber, readonly LiteralItem[]][] {
+  const acc: [VerseNumber, readonly LiteralItem[]][] = [];
   let stop = true;
   let prev: WordRow[] = [];
   for (const [ref, words] of chapterVerses(verses, bookField(book, "id"), chapter)) {
@@ -222,7 +221,7 @@ function chapterText(
       // antecedent, and only when neither verse names a person
       const [segs, fullStop] = renderVerse(env, ref, words, stop, prev);
       stop = fullStop;
-      acc.push([verseNumber(ref), segmentsToSexp(env, segs, tableLemmas(words))]);
+      acc.push([verseNumber(ref), segmentsToYaml(env, segs, tableLemmas(words))]);
     }
     prev = words;
   }

@@ -16,23 +16,14 @@
 
 import { type F, parseTag, tagField, tagsEqualButCase } from "./literal-english.js";
 import {
-  cadr,
   type Env,
   field,
-  field1,
   formKey,
   isActiveVoice,
-  isPair,
-  isSym,
   nfc,
   type Reading,
   readingEq,
-  type SenseVal,
   senseOf,
-  symField1,
-  toSenseVal,
-  assq,
-  senseDatum as senseToDatum,
 } from "./literal-data.js";
 import {
   agree,
@@ -82,7 +73,6 @@ import {
   unitSense,
 } from "./literal-units.js";
 import { isCharAlphabetic, isCharLowerCase } from "./guile.js";
-import { type Datum, Sym as SymLike } from "./datum.js";
 import type { WordRow } from "./translation.js";
 
 const KAI = ["και", "καὶ", "καί"];
@@ -127,18 +117,12 @@ function wordReadings(env: Env, ref: string, w: WordRow): Reading[] {
     env.forms.get(key) ??
     env.nt.get(key) ??
     (w.lemma === "" ? [] : [{ lemma: w.lemma, tag: false, sense: false, unsure: false }]);
-  if (o) {
-    const t = assq(o, "tag");
-    const l = t ? false : assq(o, "lemma");
-    if (t || l) {
-      const lo = assq(o, "lemma");
-      const to = assq(o, "tag");
-      const lv = lo ? cadr(lo) : false;
-      const tv = to ? cadr(to) : false;
+  if (o && (o.tag !== undefined || o.lemma !== undefined)) {
+    {
       return [
         {
-          lemma: lv !== false ? lv : base.length > 0 ? base[0].lemma : w.lemma,
-          tag: tv !== false ? tv : base.length > 0 ? base[0].tag : false,
+          lemma: o.lemma ?? (base.length > 0 ? base[0].lemma : w.lemma),
+          tag: o.tag ?? (base.length > 0 ? base[0].tag : false),
           sense: false,
           unsure: false,
         },
@@ -160,7 +144,7 @@ function accusativeFirst(readings: Reading[]): Reading[] {
     return (
       tn !== false &&
       ta !== false &&
-      datumEqual(n.lemma, a.lemma) &&
+      n.lemma === a.lemma &&
       tagField(tn, "case") === "N" &&
       tagField(tn, "gender") === "N" &&
       tagField(ta, "case") === "A" &&
@@ -169,13 +153,6 @@ function accusativeFirst(readings: Reading[]): Reading[] {
   };
   const late = readings.filter((r) => readings.some((o) => twin(r, o)));
   return [...lsetDifference(readings, late), ...late];
-}
-
-function datumEqual(a: Datum, b: Datum): boolean {
-  return readingEq(
-    { lemma: a, tag: false, sense: false, unsure: false },
-    { lemma: b, tag: false, sense: false, unsure: false }
-  );
 }
 
 const DE_GAR = ["δε", "δὲ", "δέ", "γαρ", "γάρ", "μεν", "μέν", "οὖν", "ουν"];
@@ -401,7 +378,7 @@ function personOneS3P(words: WordRow[], cands: Reading[][]): void {
     const cs = cands[i];
     const s1 = cs.find((r) => pnIs(r, "1", "S"));
     const p3 = cs.find((r) => pnIs(r, "3", "P"));
-    if (!(s1 && p3 && datumEqual(s1.lemma, p3.lemma))) continue;
+    if (!(s1 && p3 && s1.lemma === p3.lemma)) continue;
     let start = i;
     while (start > 0 && !isStrongStop(ws[start - 1].post) && !speechStart(start)) start--;
     let end0 = i + 1;
@@ -527,14 +504,15 @@ function personOneS3P(words: WordRow[], cands: Reading[][]): void {
 
 // ---- Units --------------------------------------------------------------------
 
-/** `override`: the value of word REF#N's (KEY value) override item, or false. */
-function override(env: Env, ref: string, n: number | F, key: string): Datum | F {
-  const o = env.overrides.get(`${ref}#${nStr(n)}`);
-  const f = o ? assq(o, key) : false;
-  return f ? cadr(f) : false;
+/** `override`: word REF#N's override field KEY, or false. */
+function override(
+  env: Env,
+  ref: string,
+  n: number | F,
+  key: "sense" | "english" | "before" | "after" | "subject"
+): string | F {
+  return env.overrides.get(`${ref}#${nStr(n)}`)?.[key] ?? false;
 }
-
-const datumSense = (d: Datum | F): SenseVal | F => (d === false ? false : toSenseVal(d));
 
 /** `base-units`: one unit per word of the verse, with its chosen reading. */
 function baseUnits(env: Env, ref: string, words: WordRow[]): Unit[] {
@@ -542,7 +520,7 @@ function baseUnits(env: Env, ref: string, words: WordRow[]): Unit[] {
   return words.map((w, i) => {
     const r = readings[i];
     const n = w.n;
-    const oSense = datumSense(override(env, ref, n, "sense"));
+    const oSense = override(env, ref, n, "sense");
     const lem = r ? nfc(r.lemma) : w.lemma;
     const tag = r ? r.tag : false;
     const sense = oSense !== false ? oSense : r ? r.sense : false;
@@ -581,11 +559,15 @@ function baseUnits(env: Env, ref: string, words: WordRow[]): Unit[] {
   });
 }
 
-// Fixed phrases: (phrase (lemmas "ἀνά" "μέσος") (senses meson between)
-//                 (english "between") [(tag "PREP")] (why "..."))
-function phraseField(p: Datum[], key: string): Datum[] | F {
-  const f = assq(p.slice(1), key);
-  return f ? f.slice(1) : false;
+// Fixed phrases: {lemmas: ["ἀνά", "μέσος"], senses: [meson, between],
+//                 english: "between", tag: "PREP" (optional), why: "..."}
+
+/** A phrase as matched: a possessive's sense may be false. */
+interface Match {
+  lemmas: readonly string[];
+  senses: readonly (string | F)[];
+  english: string;
+  tag?: string;
 }
 
 /** `collapse-phrases`: each run of units matching a phrase's lemmas becomes one unit. */
@@ -594,7 +576,7 @@ function collapsePhrases(env: Env, units: Unit[]): Unit[] {
   let us = units;
   while (us.length > 0) {
     const m0 = env.phrases.find((p) => {
-      const ls = phraseField(p as Datum[], "lemmas") as Datum[];
+      const ls = p.lemmas;
       return (
         ls.length <= us.length &&
         // Κύριε ὁ θεός: a vocative is not the name phrase
@@ -603,13 +585,13 @@ function collapsePhrases(env: Env, units: Unit[]): Unit[] {
         // λέγει Κύριος, ὁ θεὸς ὁ παντοκράτωρ: never across punctuation
         us.slice(0, ls.length - 1).every((x) => !u(x, "post"))
       );
-    }) as Datum[] | undefined;
+    });
     if (!m0) {
       acc.push(us[0]);
       us = us.slice(1);
       continue;
     }
-    const lemmas0 = phraseField(m0, "lemmas") as Datum[];
+    const lemmas0 = m0.lemmas;
     const k0 = lemmas0.length;
     // Κύριος ὁ θεὸς ἡμῶν / μου / αὐτῶν: the possessive goes inside the name
     // phrase, "the Lord our God" (σου, ὑμῶν have their own phrase)
@@ -628,31 +610,20 @@ function collapsePhrases(env: Env, units: Unit[]): Unit[] {
           ? y
           : false;
       })();
-    let m: Datum[] = m0;
-    if (poss) {
-      const ps = u(poss, "sense");
-      m = [
-        m0[0],
-        [new SymLike("lemmas"), ...lemmas0, lemma(poss) as Datum],
-        [
-          new SymLike("senses"),
-          ...(phraseField(m0, "senses") as Datum[]),
-          ps === false ? false : senseToDatum(ps),
-        ],
-        [
-          new SymLike("english"),
-          "the Lord " + pronounEnglish(uPlus(poss, { role: "possessive" })) + " God",
-        ],
-        ...m0.slice(1).filter((f) => isPair(f) && isSym(f[0], "tag")),
-      ];
-    }
-    const k = (phraseField(m, "lemmas") as Datum[]).length;
+    const m: Match = poss
+      ? {
+          lemmas: [...lemmas0, lemma(poss) as string],
+          senses: [...m0.senses, u(poss, "sense")],
+          english: "the Lord " + pronounEnglish(uPlus(poss, { role: "possessive" })) + " God",
+          ...(m0.tag !== undefined ? { tag: m0.tag } : {}),
+        }
+      : m0;
+    const k = m.lemmas.length;
     const parts = us.slice(0, k);
     // the grammar of the whole is its last noun's (θεός in Κύριος ὁ θεός σου)
     const head = [...parts].reverse().find((x) => is(x, "N")) ?? parts[parts.length - 1];
-    const tagF = phraseField(m, "tag");
-    const tag = tagF && T(tagF[0]) ? tagF[0] : u(head, "tag");
-    const senses = phraseField(m, "senses") as Datum[];
+    const tag = m.tag ?? u(head, "tag");
+    const senses = m.senses;
     const headIdx = parts.indexOf(head);
     if (headIdx >= senses.length) throw new RangeError("list-ref: phrase senses too short");
     // ὁ δὲ κύριος ὁ θεός ..., τῷ κυρίῳ Παντοκράτορι: the Greek article before
@@ -660,12 +631,12 @@ function collapsePhrases(env: Env, units: Unit[]): Unit[] {
     // name-like phrase, ὁ γὰρ κύριος ὁ θεός, is unrendered and the phrase
     // keeps its "the")
     const prev = [...acc].reverse().find((y) => !lemmaIn(y, ...POSTPOSITIVE));
-    const e = (phraseField(m, "english") as Datum[])[0] as string;
+    const e = m.english;
     const english =
       prev &&
       is(prev, "T") &&
       caseOf(prev) === caseOf(parts[0]) &&
-      !isNameLike(env, uPlus(head, { sense: datumSense(senses[headIdx]) }))
+      !isNameLike(env, uPlus(head, { sense: senses[headIdx] }))
         ? e.startsWith("the ")
           ? e.slice(4)
           : e.startsWith("[the] ")
@@ -677,11 +648,11 @@ function collapsePhrases(env: Env, units: Unit[]): Unit[] {
         refs: parts.slice(0, Math.min(parts.length, senses.length)).map((x, j): Ref => ({
           kind: "word",
           n: u(x, "n"),
-          sense: datumSense(senses[j]),
+          sense: senses[j],
           lemma: lemma(x),
         })),
         lemma: lemma(head),
-        sense: datumSense(senses[headIdx]),
+        sense: senses[headIdx],
         tag,
         tp: parseTag(tag),
         post: u(parts[parts.length - 1], "post") as string,
@@ -726,7 +697,7 @@ function isOpenDative(env: Env, v: Unit[], i: number): boolean {
   end++;
   const ws = range(end - start, start).map((k) => v[k]);
   return (
-    ws.some((y) => isFinite(y) && field1(unitSense(env, y), "dative") === "to") &&
+    ws.some((y) => isFinite(y) && field(unitSense(env, y), "dative") === "to") &&
     !ws.some((y) => caseOf(y) === "D" && (isNominal(y) || T(u(y, "phrase"))))
   );
 }
@@ -1012,7 +983,7 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
   for (let i = 0; i < n; i++) {
     const x = at(i) as Unit;
     const s = is(x, "N") && !T(u(x, "phrase")) ? unitSense(env, x) : false;
-    const a = s ? field1(s, "anarthrous") : false;
+    const a = s ? field(s, "anarthrous") : false;
     if (
       T(a) &&
       !T(u(x, "before")) &&
@@ -1068,7 +1039,7 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
     if (!noun) continue;
     const f = field(unitSense(env, noun), "with-adjective");
     if (f !== false && f.length > 0 && f[0] === lemma(x) && f.length > 1) {
-      const name = toSenseVal(f[1]);
+      const name = f[1];
       if (senseOf(env, lemma(x), name)) v[i] = setSense(x, name);
     }
   }
@@ -1077,9 +1048,9 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
   for (let i = 0; i < n; i++) {
     const x = at(i) as Unit;
     if (is(x, "V") && !T(u(x, "sense")) && tagField(tp(x), "voice") === "M") {
-      const m = field1(unitSense(env, x), "middle");
+      const m = field(unitSense(env, x), "middle");
       if (m !== false) {
-        const name = toSenseVal(m);
+        const name = m;
         if (senseOf(env, lemma(x), name)) v[i] = setSense(x, name);
       }
     }
@@ -1117,8 +1088,8 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       is(x, "P") && caseOf(x) === "G" && at(i - 1) && lemmaIn(at(i - 1), ...POSTPOSITIVE)
         ? at(skipPost(i - 1, -1))
         : at(i - 1);
-    let pf: Datum[] | F;
-    let ps: SenseVal | F;
+    let pf: readonly [string, string] | F;
+    let ps: string | F;
     if (T(u(x, "phrase")) || T(u(x, "absorbed-by-pre"))) {
       // nothing
     } else if (is(x, "T")) {
@@ -1228,7 +1199,7 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
         return f !== false && f.length > 0 && f[0] === lemma(x) ? f : false;
       })()) !== false
     ) {
-      if (pf.length === 2) v[i] = setSense(x, toSenseVal(pf[1]));
+      v[i] = setSense(x, pf[1]);
     } else if (
       // A preposition sense may name the case it takes: μετά + accusative "after".
       is(x, "PREP") &&
@@ -1248,8 +1219,8 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
         }
         const l = lemma(x);
         const senses = typeof l === "string" ? (env.senses.get(l) ?? []) : [];
-        const s = obj ? senses.find((s) => field1(s, "object-case") === caseOf(obj)) : undefined;
-        return s ? s.name : false;
+        const s = obj ? senses.find((s) => field(s, "object-case") === caseOf(obj)) : undefined;
+        return s ? s.sense : false;
       })()) !== false
     ) {
       v[i] = setSense(x, ps);
@@ -1509,7 +1480,7 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
   return v;
 }
 
-const refSense = (refs: Ref[]): SenseVal | F => {
+const refSense = (refs: Ref[]): string | F => {
   const r = refs[0];
   if (r.kind !== "word") throw new TypeError("ref-sense*: a (cont n)");
   return r.sense;
@@ -1739,10 +1710,10 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       phrase.find((y) => is(y, "N") && (caseOf(y) === c || caseOf(y) === false)) ??
       phrase.find((y) => is(y, "A") && caseOf(y) === c) ??
       x;
-    const own = field1(unitSense(env, head), key);
-    const pField = p && is(p, "A") ? field1(unitSense(env, p), key) : false;
+    const own = field(unitSense(env, head), key);
+    const pField = p && is(p, "A") ? field(unitSense(env, p), key) : false;
     const govField =
-      pField !== false ? pField : gov && is(gov, "V") ? field1(unitSense(env, gov), key) : false;
+      pField !== false ? pField : gov && is(gov, "V") ? field(unitSense(env, gov), key) : false;
     const beforeKai =
       p && lemmaIn(p, "καί", "ἤ")
         ? prev.slice(pIdx + 1).find((y) => u(y, "role") !== "possessive")
@@ -2064,7 +2035,7 @@ function resolvePronouns(env: Env, units: Unit[], prevUnits: Unit[]): Unit[] {
     const p = prev.length > 0 ? prev[0] : false;
     if (u(x, "role") === "possessive") {
       const noun = possessedNoun(us, prev, x);
-      const o = noun ? symField1(unitSense(env, noun), "owner") : false;
+      const o = noun ? field(unitSense(env, noun), "owner") : false;
       return o === "person" ? "owner" : o === "body" ? "body" : "thing";
     }
     // Γολιάθ ὄνομα αὐτῷ "name to him"
@@ -2631,7 +2602,7 @@ function markGerunds(env: Env, units: Unit[]): Unit[] {
     const sense = unitSense(env, inf);
     const intrans =
       lemmaIn(inf, "εἰμί") ||
-      (sense !== false && sense.fields.some(([k]) => k === "intransitive")) ||
+      (sense !== false && sense.intransitive === true) ||
       // a true passive (not a passive deponent, V-AON: μνησθῆναι)
       (!!inf &&
         tagField(tp(inf), "voice") === "P" &&
@@ -2730,7 +2701,7 @@ function markInfinitiveSubjects(env: Env, units: Unit[]): Unit[] {
           return p && (isNominal(p) || T(u(p, "phrase"))) && !is(p, "T");
         })()) ||
       (tagField(tp(x), "voice") === "P" && !isActiveVoice(sense, tagField(tp(x), "tense"))) ||
-      (k === i + 2 && sense !== false && sense.fields.some(([kk]) => kk === "intransitive"));
+      (k === i + 2 && sense !== false && sense.intransitive === true);
     const s = at(k);
     if (
       intrans &&

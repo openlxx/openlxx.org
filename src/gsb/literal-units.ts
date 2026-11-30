@@ -15,15 +15,14 @@
 import { isCharAlphabetic, isCharLowerCase, isCharUpperCase } from "./guile.js";
 import { isAllCaps } from "./core.js";
 import { type F, type Tag, tagField } from "./literal-english.js";
-import { type Env, gloss1, type Sense, type SenseVal, senseOf } from "./literal-data.js";
-import type { Datum } from "./datum.js";
+import { type Env, gloss1, type Sense, senseOf } from "./literal-data.js";
 
 /**
  * A ref of a unit: (n sense lemma), the Greek word it renders with the sense
  * and lemma, or (cont n), a continuation of word N's English.
  */
 export type Ref =
-  | { kind: "word"; n: number | F; sense: SenseVal | F; lemma: Datum }
+  | { kind: "word"; n: number | F; sense: string | F; lemma: string | F }
   | { kind: "cont"; n: number | F };
 
 /** A pronoun's antecedent: a person, a thing, or open. */
@@ -33,9 +32,9 @@ export type Ante = "person" | "thing" | "open";
 export interface Unit {
   n?: number | F;
   refs?: Ref[];
-  sense?: SenseVal | F;
+  sense?: string | F;
   lemma?: string | F;
-  tag?: Datum | F;
+  tag?: string | F;
   tp?: Tag | F;
   "table-lemma"?: string;
   greek?: string;
@@ -48,10 +47,10 @@ export interface Unit {
   "person-unsure"?: boolean;
   "lower-kyrios"?: boolean;
   speech?: boolean;
-  english?: Datum | F;
-  before?: Datum | F;
-  after?: Datum | F;
-  subject?: Datum | F;
+  english?: string | F;
+  before?: string | F;
+  after?: string | F;
+  subject?: string | F;
   fixed?: string | F;
   phrase?: boolean;
   "phrase-prep"?: boolean;
@@ -98,7 +97,7 @@ export interface Unit {
   nor?: boolean;
   "poss-s"?: boolean;
   "subj-done"?: boolean;
-  subj?: Datum | F;
+  subj?: string | F;
   may?: boolean;
   wish?: boolean;
   hortatory?: boolean;
@@ -235,7 +234,7 @@ export const isHumanLord = (x: U): boolean => lemmaIn(x, "κύριος") && u(x,
 export const unitSense = (env: Env, x: U): Sense | F => senseOf(env, lemma(x), u(x, "sense"));
 
 /** `set-sense`: X in sense NAME, its first ref too. */
-export function setSense(x: Unit, name: SenseVal): Unit {
+export function setSense(x: Unit, name: string): Unit {
   const refs = u(x, "refs") as Ref[];
   const r0 = refs[0];
   if (r0.kind !== "word") throw new TypeError("set-sense: first ref is a (cont n)");
@@ -250,7 +249,7 @@ export function isNameLike(env: Env, x: U): boolean {
   const s = unitSense(env, x);
   return (
     s !== false &&
-    (s.name === "name" || lemma(x) === "θεός") &&
+    (s.sense === "name" || lemma(x) === "θεός") &&
     Array.from(gloss1(s)).some(isCharUpperCase)
   );
 }
@@ -260,8 +259,8 @@ export function isPersonNoun(env: Env, y: U): boolean {
   const s = unitSense(env, y);
   return (
     s !== false &&
-    (s.fields.some(([k]) => k === "person") ||
-      (s.name === "name" && Array.from(gloss1(s)).some(isCharUpperCase)) ||
+    (s.person === true ||
+      (s.sense === "name" && Array.from(gloss1(s)).some(isCharUpperCase)) ||
       lemmaIn(y, "θεός"))
   );
 }

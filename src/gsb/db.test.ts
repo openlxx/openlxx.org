@@ -14,7 +14,6 @@ import sqlite3 from "sqlite3";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { dbCli } from "./db-cli.js";
 import { buildDatabase, json, markdownSection, sql, sqliteProblem, EMPTY } from "./db.js";
-import { Sym } from "./datum.js";
 
 const repo = process.cwd();
 const schema = readFileSync(join(repo, "data/schema.sql"), "utf8");
@@ -46,8 +45,8 @@ async function inDir<T>(dir: string, f: () => Promise<T>): Promise<T> {
 }
 
 describe("sql and json", () => {
-  it("writes literals as the Guile does", () => {
-    expect([sql(false), sql(""), sql(EMPTY), sql(3), sql("God's"), sql(new Sym("in"))]).toEqual([
+  it("writes literals", () => {
+    expect([sql(false), sql(""), sql(EMPTY), sql(3), sql("God's"), sql("in")]).toEqual([
       "NULL",
       "NULL",
       "''",
@@ -55,8 +54,8 @@ describe("sql and json", () => {
       "'God''s'",
       "'in'",
     ]);
-    // a symbol is its name, `empty` too (the Guile wrote '' for it)
-    expect(sql(new Sym("empty"))).toBe("'empty'");
+    // a sense named `empty` (of κενός) is a name like any other
+    expect(sql("empty")).toBe("'empty'");
     expect(json(['a"b', "c\\d", "e\nf", 1, true])).toBe('["a\\"b","c\\\\d","e\\u000af",1,true]');
   });
 

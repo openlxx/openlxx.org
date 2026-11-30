@@ -8,10 +8,8 @@
 // directory gsb/ read as data/. Function names are the Guile names in
 // camelCase (each doc comment gives the Guile name).
 //
-// Scheme's #f is `false`. A sense name is a Scheme symbol; it is held as its
-// name, a JavaScript string. A sense written as anything but a symbol (an
-// override's (sense "x")) is kept as an Opaque datum, which, like the Guile
-// value, is eq? to no symbol: it names no sense and is written back as it was.
+// Scheme's #f is `false`. The data files' entries come typed from
+// ./data-yaml.js, validated against their schemas.
 
 import { existsSync, readdirSync } from "node:fs";
 import { dropThrowback, readLines, splitTab, spellingKey } from "./core.js";
@@ -22,9 +20,16 @@ import {
   stringListHash,
   writeString,
 } from "./guile.js";
+import {
+  type GlossEntry,
+  type GlossSense,
+  type LiteralItem,
+  type OverrideEntry,
+  type Phrase,
+  readData,
+  type WordOverride,
+} from "./data-yaml.js";
 import { englishPast, englishPp, type F } from "./literal-english.js";
-import { type Datum, equal, Sym, write } from "./datum.js";
-import { readYamlForms as readForms } from "./data-yaml.js";
 import {
   bookField,
   type BookRow,
@@ -33,135 +38,50 @@ import {
   dataFileStem,
   greekTablePath,
   readBooks,
-  glossFiles,
+  readGlosses,
   readGreekTable,
   sortStrings,
   type TableVerse,
 } from "./translation.js";
 
-// ---- Scheme values -------------------------------------------------------------
+// ---- Values ---------------------------------------------------------------------
 
-/** A datum used where a symbol is expected but that is not one. */
-export class Opaque {
-  constructor(readonly datum: Datum) {}
-}
-
-/** A sense name: a symbol's name, or an Opaque non-symbol. */
-export type SenseVal = string | Opaque;
-
-/** A datum as a sense name. */
-export function toSenseVal(d: Datum): SenseVal {
-  return d instanceof Sym ? d.name : new Opaque(d);
-}
-
-/** A sense name as Scheme data, for writing. */
-export function senseDatum(s: SenseVal): Datum {
-  return typeof s === "string" ? new Sym(s) : s.datum;
-}
-
-/** `~a` of a sense name. */
-export function senseDisplay(s: SenseVal): string {
-  if (typeof s === "string") return s;
-  const d = s.datum;
-  return typeof d === "string" ? d : write(d);
-}
-
-/** `eq?` on sense names (symbols by name; anything else by identity). */
-export const senseEq = (a: SenseVal | F, b: SenseVal | F): boolean => a === b;
-
-export const isSym = (x: unknown, name: string): boolean => x instanceof Sym && x.name === name;
-export const isPair = (x: unknown): x is Datum[] => Array.isArray(x) && x.length > 0;
-
-/** `assq` over a list of items: the first (KEY ...) item. Throws on a non-pair item, as Guile does. */
-export function assq(items: readonly Datum[], key: string): Datum[] | F {
-  for (const it of items) {
-    if (!isPair(it)) throw new TypeError(`assq: not an association list: ${write([...items])}`);
-    if (isSym(it[0], key)) return it;
-  }
-  return false;
-}
-
-/** `cadr`: throws on a list too short, as Guile does. */
-export function cadr(xs: readonly Datum[]): Datum {
-  if (xs.length < 2) throw new TypeError(`cadr: list too short: ${write([...xs])}`);
-  return xs[1];
-}
-
-/** `string-normalize-nfc`, which throws on a non-string. */
-export function nfc(s: unknown): string {
-  if (typeof s !== "string")
-    throw new TypeError(`string-normalize-nfc: not a string: ${String(s)}`);
-  return s.normalize("NFC");
-}
+/** `string-normalize-nfc` */
+export const nfc = (s: string): string => s.normalize("NFC");
 
 // ---- Concordance senses with the generator's fields ----------------------------
 //
-// (sense name (gloss ...) (why ...) [(verb "base" ["past" "pp"])] [(plural "x")]
-//        [(voice active)] [(genitive "over")] [(dative "on")] [(subject "it")])
+// - sense: name
+//   gloss: [...]
+//   why: "..."
+//   verb: ["base", "past", "pp"]   (each optional, as plural, voice, genitive,
+//   plural: "x"                     dative, subject ...: data/literal/README.md)
 
-/** A concordance sense (Guile: (name . fields)): FIELDS are its items as (key, rest). */
-export interface Sense {
-  name: SenseVal;
-  fields: [string, Datum[]][];
-}
+/** A concordance sense. */
+export type Sense = GlossSense;
 
 /** The senses table: NFC lemma → senses in order. */
-export type Senses = Map<string, Sense[]>;
+export type Senses = Map<string, readonly Sense[]>;
 
-/** `gloss-senses`: lemma → its senses, each with every item of the sense as a field. */
-export function glossSenses(forms: Datum[]): Senses {
-  const h: Senses = new Map();
-  for (const f of forms) {
-    if (!(isPair(f) && isSym(f[0], "lemma") && f.length >= 2)) continue;
-    h.set(
-      nfc(f[1]),
-      f.slice(2).flatMap((s): Sense[] => {
-        if (!(isPair(s) && isSym(s[0], "sense") && s.length >= 2)) return [];
-        return [
-          {
-            name: toSenseVal(s[1]),
-            fields: s
-              .slice(2)
-              .flatMap((i): [string, Datum[]][] =>
-                isPair(i) && i[0] instanceof Sym ? [[i[0].name, i.slice(1)]] : []
-              ),
-          },
-        ];
-      })
-    );
-  }
-  return h;
+/** `gloss-senses`: lemma → its senses. */
+export function glossSenses(entries: readonly GlossEntry[]): Senses {
+  return new Map(entries.map((e) => [nfc(e.lemma), e.senses]));
 }
 
-/** `field`: the rest of SENSE's (KEY ...) item, or false. An empty rest is still true. */
-export function field(sense: Sense | F, key: string): Datum[] | F {
-  if (!sense) return false;
-  const f = sense.fields.find(([k]) => k === key);
-  return f ? f[1] : false;
-}
-
-/** `field1`: the first value of SENSE's (KEY ...) item, or false. */
-export function field1(sense: Sense | F, key: string): Datum | F {
-  const f = field(sense, key);
-  return f !== false && f.length > 0 ? f[0] : false;
+/** `field`: SENSE's field KEY, or false. */
+export function field<K extends keyof Sense>(sense: Sense | F, key: K): NonNullable<Sense[K]> | F {
+  return (sense && sense[key]) ?? false;
 }
 
 /** `gloss-list` */
-export function glossList(sense: Sense | F): Datum[] {
-  const g = field(sense, "gloss");
-  return g === false ? [] : g;
+export function glossList(sense: Sense | F): readonly string[] {
+  return sense ? sense.gloss : [];
 }
 
 /** `gloss1`: the first gloss, or "". */
 export function gloss1(sense: Sense | F): string {
   const g = glossList(sense);
-  return g.length > 0 ? (g[0] as string) : "";
-}
-
-/** A symbol-valued field's name, or false. */
-export function symField1(sense: Sense | F, key: string): string | F {
-  const v = field1(sense, key);
-  return v instanceof Sym ? v.name : false;
+  return g.length > 0 ? g[0] : "";
 }
 
 /**
@@ -172,12 +92,10 @@ export function symField1(sense: Sense | F, key: string): string | F {
 export function verbBase(sense: Sense | F): [string, string, string, string] {
   const v = field(sense, "verb");
   const phrase = v !== false && v.length > 0 ? v[0] : gloss1(sense);
-  if (typeof phrase !== "string") throw new TypeError("verb-base: (verb ...) needs strings");
   const words = phrase.split(" ");
   const head = words[0];
   const tail = words.slice(1).join(" ");
-  const bare = (f: Datum): string => {
-    if (typeof f !== "string") throw new TypeError("verb-base: (verb ...) needs strings");
+  const bare = (f: string): string => {
     return tail !== "" && f.endsWith(" " + tail)
       ? Array.from(f)
           .slice(0, Array.from(f).length - Array.from(tail).length - 1)
@@ -198,9 +116,9 @@ export function verbBase(sense: Sense | F): [string, string, string, string] {
  * passive share their forms, the present, imperfect, perfect and pluperfect.
  */
 export function isActiveVoice(sense: Sense | F, tense: string | F): boolean {
-  const v = field1(sense, "voice");
-  if (isSym(v, "active")) return true;
-  if (isSym(v, "middle")) return tense === "P" || tense === "I" || tense === "R" || tense === "L";
+  const v = field(sense, "voice");
+  if (v === "active") return true;
+  if (v === "middle") return tense === "P" || tense === "I" || tense === "R" || tense === "L";
   return false;
 }
 
@@ -208,27 +126,18 @@ export function isActiveVoice(sense: Sense | F, tense: string | F): boolean {
 
 /**
  * A reading of a word (Guile: the list (lemma tag sense) with an optional
- * fourth element person-unsure). LEMMA and TAG are as written in the data
- * (an override's may be any datum); TAG is false for none.
+ * fourth element person-unsure). TAG is false for none.
  */
 export interface Reading {
-  lemma: Datum;
-  tag: Datum | F;
-  sense: SenseVal | F;
+  lemma: string;
+  tag: string | F;
+  sense: string | F;
   unsure: boolean;
 }
 
-const datumEq = (a: Datum | F, b: Datum | F): boolean =>
-  a === false || b === false ? a === b : equal(a, b);
-
 /** `equal?` on readings. */
 export function readingEq(a: Reading, b: Reading): boolean {
-  return (
-    datumEq(a.lemma, b.lemma) &&
-    datumEq(a.tag, b.tag) &&
-    senseEq(a.sense, b.sense) &&
-    a.unsure === b.unsure
-  );
+  return a.lemma === b.lemma && a.tag === b.tag && a.sense === b.sense && a.unsure === b.unsure;
 }
 
 /**
@@ -236,15 +145,15 @@ export function readingEq(a: Reading, b: Reading): boolean {
  * env-forms, env-nt, env-senses, env-phrases, env-overrides, env-pins).
  * forms: form key → readings of the form rows; nt: form key → the New
  * Testament's readings, most frequent first; overrides: "ref#n" → the
- * override's items; pins: "ref" → the pinned verse's segments.
+ * word's override; pins: "ref" → the pinned verse's literal layer.
  */
 export interface Env {
   forms: Map<string, Reading[]>;
   nt: Map<string, Reading[]>;
   senses: Senses;
-  phrases: Datum[];
-  overrides: Map<string, Datum[]>;
-  pins: Map<string, Datum[]>;
+  phrases: readonly Phrase[];
+  overrides: Map<string, WordOverride>;
+  pins: Map<string, readonly LiteralItem[]>;
 }
 
 /** `make-env` */
@@ -252,9 +161,9 @@ export function makeEnv(
   forms: Map<string, Reading[]>,
   nt: Map<string, Reading[]>,
   senses: Senses,
-  phrases: Datum[],
-  overrides: Map<string, Datum[]>,
-  pins: Map<string, Datum[]>
+  phrases: readonly Phrase[],
+  overrides: Map<string, WordOverride>,
+  pins: Map<string, readonly LiteralItem[]>
 ): Env {
   return { forms, nt, senses, phrases, overrides, pins };
 }
@@ -268,12 +177,12 @@ export function formKey(s: string): string {
 }
 
 /** `sense-of`: LEMMA's sense NAME (false = the default, the first), or false. */
-export function senseOf(env: Env, lemma: unknown, name: SenseVal | F): Sense | F {
-  // (a lemma "" is a key like any other; #f and non-strings find nothing)
-  const all = typeof lemma === "string" ? env.senses.get(lemma) : undefined;
+export function senseOf(env: Env, lemma: string | F, name: string | F): Sense | F {
+  // (a lemma "" is a key like any other; #f finds nothing)
+  const all = lemma === false ? undefined : env.senses.get(lemma);
   if (!all || all.length === 0) return false;
   if (name === false) return all[0];
-  return all.find((s) => senseEq(s.name, name)) ?? false;
+  return all.find((s) => s.sense === name) ?? false;
 }
 
 /**
@@ -353,35 +262,17 @@ export function literalFormRows(): { rows: FormRow[]; problems: string[] } {
   return { rows, problems };
 }
 
-/**
- * `literal-override-forms`: every entry of data/literal/overrides/*.yaml as
- * [path, form], and problems with their shape.
- */
-export function literalOverrideForms(): { forms: [string, Datum[]][]; problems: string[] } {
-  const problems: string[] = [];
-  const forms: [string, Datum[]][] = [];
-  for (const path of literalFiles("overrides", ".yaml")) {
-    for (const f of readForms(path)) {
-      if (isPair(f) && isSym(f[0], "word") && f.length >= 2 && typeof f[1] === "string") {
-        forms.push([path, f]);
-      } else if (isPair(f) && isSym(f[0], "verse") && f.length >= 2 && typeof f[1] === "string") {
-        const items = f.slice(2);
-        if (assq(items, "literal") && assq(items, "why")) forms.push([path, f]);
-        else {
-          problems.push(`${path}: pinned verse ${f[1]} needs (literal seg ...) and (why "reason")`);
-        }
-      } else {
-        problems.push(`${path}: expected (word "ref#n" ...) or (verse "ref" ...), got ${write(f)}`);
-      }
-    }
-  }
-  return { forms, problems };
+/** `literal-override-forms`: every entry of data/literal/overrides/*.yaml as [path, entry]. */
+export function literalOverrides(): [string, OverrideEntry][] {
+  return literalFiles("overrides", ".yaml").flatMap((path) =>
+    readData("overrides", path).map((e): [string, OverrideEntry] => [path, e])
+  );
 }
 
 /** `literal-phrase-forms`: the entries of data/literal/phrases.yaml (none if absent). */
-export function literalPhraseForms(): Datum[] {
+export function literalPhrases(): readonly Phrase[] {
   const p = LITERAL_DIR + "/phrases.yaml";
-  return existsSync(p) ? readForms(p) : [];
+  return existsSync(p) ? readData("phrases", p) : [];
 }
 
 /**
@@ -449,9 +340,8 @@ export function indexNtVerses(tables: readonly TableVerse[][]): Map<string, Read
  */
 export function loadLiteralEnv(ntTables?: TableVerse[][]): { env: Env; problems: string[] } {
   const { rows, problems: p1 } = literalFormRows();
-  const { forms: ovs, problems: p2 } = literalOverrideForms();
-  const words = new Map<string, Datum[]>();
-  const pins = new Map<string, Datum[]>();
+  const words = new Map<string, WordOverride>();
+  const pins = new Map<string, readonly LiteralItem[]>();
   const nt = indexNtVerses(
     ntTables ??
       readBooks().flatMap((b) =>
@@ -463,31 +353,29 @@ export function loadLiteralEnv(ntTables?: TableVerse[][]): { env: Env; problems:
   // Two overrides of one word (or two pins of one verse) would silently
   // replace each other: a problem.
   const dups: string[] = [];
-  for (const [path, f] of ovs) {
-    const at = f[1] as string;
-    const items = f.slice(2);
-    if (isSym(f[0], "word")) {
-      if (words.has(at)) {
+  for (const [path, o] of literalOverrides()) {
+    if ("word" in o) {
+      if (words.has(o.word)) {
         dups.push(
-          `${path}: two (word ${writeString(at)} ...) overrides; merge their items into one`
+          `${path}: two (word ${writeString(o.word)} ...) overrides; merge their items into one`
         );
       }
-      words.set(at, items);
+      words.set(o.word, o);
     } else {
-      if (pins.has(at)) dups.push(`${path}: verse ${at} is pinned twice; keep one`);
-      pins.set(at, (assq(items, "literal") as Datum[]).slice(1));
+      if (pins.has(o.verse)) dups.push(`${path}: verse ${o.verse} is pinned twice; keep one`);
+      pins.set(o.verse, o.literal);
     }
   }
   return {
     env: makeEnv(
       indexFormsRows(rows.map((r) => r.slice(1))),
       nt,
-      glossSenses(glossFiles().flatMap(readForms)),
-      literalPhraseForms(),
+      glossSenses(readGlosses()),
+      literalPhrases(),
       words,
       pins
     ),
-    problems: [...p1, ...p2, ...dups],
+    problems: [...p1, ...dups],
   };
 }
 

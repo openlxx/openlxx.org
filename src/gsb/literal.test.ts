@@ -1,5 +1,4 @@
-// The tests of scripts/lib/test/gsb-literal/test.scm in jamesaorson/ursinia,
-// carried over one for one: grammar tags, English inflection, the rendering
+// The scripted literal layer's tests: grammar tags, English inflection, the rendering
 // rules on small verses with a hand-made lexicon, and real verses rendered
 // from data/ with no overrides or pinned verses (so each check is the rules'
 // own output). The byte-for-byte regeneration of data/literal/ is in
@@ -20,15 +19,14 @@ import {
   makeEnv,
   parseTag,
   renderVerse,
-  segmentsToSexp,
+  segmentsToYaml,
   tagField,
 } from "./literal.js";
 import YAML from "yaml";
-import { fromYaml } from "./data-yaml.js";
-import { type Datum, Sym, write } from "./datum.js";
+import type { GlossEntry, WordOverride } from "./data-yaml.js";
 
 /** Concordance entries written as in data/lexicon/glosses/ (YAML). */
-const glossesFrom = (text: string): Datum[] => fromYaml("glosses", YAML.parse(text));
+const glossesFrom = (text: string): GlossEntry[] => YAML.parse(text) as GlossEntry[];
 import { readGreekTable, type TableVerse, type WordRow } from "./translation.js";
 
 const row = (n: number, word: string, post: string, lemma: string): WordRow => ({
@@ -196,10 +194,10 @@ describe("rendering rules on a hand-made lexicon", () => {
   });
   it("keeps every Greek word in the segments, in translation-file form", () => {
     const [segs] = renderVerse(env, "gen.1.3", rows("Γενηθήτω//γίνομαι φῶς/./φῶς"), true);
-    expect(segmentsToSexp(env, segs, new Map()).map(write)).toEqual([
-      '("Let" (1 come-to-be "γίνομαι"))',
-      '("light" (2 light "φῶς"))',
-      '("come to be." (cont 1))',
+    expect(segmentsToYaml(env, segs, new Map())).toEqual([
+      ["Let", [1, "come-to-be", "γίνομαι"]],
+      ["light", [2, "light", "φῶς"]],
+      ["come to be.", { cont: 1 }],
     ]);
   });
   // verb: ["come back", "came back", ...] and ["come back", "came", ...] give the particle once.
@@ -537,9 +535,9 @@ describe("real verses (data/, no overrides or pins)", () => {
     });
   }
   it("renders κύριος as a human lord with sense master", () => {
-    const o = new Map<string, Datum[]>();
+    const o = new Map<string, WordOverride>();
     for (const at of ["gen.39.3#4", "gen.32.4#8", "gen.24.50#8"])
-      o.set(at, [[new Sym("sense"), new Sym("master")]]);
+      o.set(at, { word: at, sense: "master", why: "test" });
     const masterEnv = makeEnv(real.forms, real.nt, real.senses, real.phrases, o, new Map());
     expect(gen(masterEnv, "gen.39.3")).toContain("lord knew that [the] Lord with him");
     expect(gen(masterEnv, "gen.32.4")).toContain("to my lord Esau");
