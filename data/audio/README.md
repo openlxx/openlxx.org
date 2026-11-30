@@ -11,20 +11,21 @@ when the two sound the same there is one button.
 make gsb/db           # the pronunciations tables (needed first)
 make gsb/audio        # make missing or changed files (about 15 minutes for all of them on 4 cores; new books only add their new spellings)
 make gsb/audio/check  # fail if a file is missing, stale or unused
-./scripts/gsb-audio.sh say ἀρχή κήτη   # IPA, espeak-ng phonemes, file name
+npm run gsb:audio -- say ἀρχή κήτη   # IPA, espeak-ng phonemes, file name
 ```
 
 ## What is where
 
 | path | what |
 |---|---|
-| `scripts/lib/gsb-koine.scm` | the sound rules: spelling to key, IPA, espeak-ng phonemes and file name (test: `scripts/lib/test/gsb-koine/`) |
+| `src/gsb/koine.ts` | the sound rules: spelling to key, IPA, espeak-ng phonemes and file name (test: `src/gsb/koine.test.ts`) |
+| `src/gsb/audio.ts`, `src/gsb/audio-cli.ts` | the generator and its command, `npm run gsb:audio` (`check`, `say WORD...`); test: `src/gsb/audio.test.ts` |
 | `pronunciations` table in the database | every spelling key with its IPA, phonemes and file; built by `make gsb/db` |
 | `pronunciation_keys` table | every Septuagint word (`words.word`) and lemma (`words.lemma`) as printed, with its key |
-| `assets/bible/gsb/audio/word/*.mp3` | the audio, served at `/assets/bible/gsb/audio/word/` |
-| `gsb/audio/words.tsv` | generated: what each file was made from (phonemes and settings), so a run remakes only what changed |
-| `data/audio/NN-<book>.tsv` on the site | written by `make gsb/site`: each word and lemma of one book, as printed, with its IPA and file, where the file exists; the popup reads its book's file |
-| `study/listen/` on the site | written by `make gsb/site`: each sound rule with the most used words that follow it, to check the audio by ear (rules listed in `%listen-rules` in `scripts/gsb-site.scm`; keep them in step with this file) |
+| `data/audio/word/*.mp3` | the audio |
+| `data/audio/words.tsv` | generated: what each file was made from (phonemes and settings), so a run remakes only what changed |
+| `data/audio/NN-<book>.tsv` on the site | written by `make gsb/site` (in ursinia; the site is not ported here): each word and lemma of one book, as printed, with its IPA and file, where the file exists; the popup reads its book's file |
+| `study/listen/` on the site | written by `make gsb/site` (in ursinia): each sound rule with the most used words that follow it, to check the audio by ear (rules listed in `%listen-rules` in `scripts/gsb-site.scm`; keep them in step with this file) |
 
 ## Keys: which spellings share a file
 
@@ -95,7 +96,7 @@ doubled consonants said once.
 `espeak-ng` reads the phonemes (its `grc` voice, whose phoneme table has
 ü, open and close e, ɣ, ð and θ), at 115 words a minute; `ffmpeg` trims the
 silence and encodes mono MP3 at 22050 Hz and 32 kbit/s (about 3.7 kB a
-word, 150 MB in all). The settings are in `scripts/gsb-audio.scm`; changing
+word, 150 MB in all). The settings are in `src/gsb/audio.ts`; changing
 one remakes every file. Output is deterministic (bit-exact encoding, no
 tags), so an unchanged spelling gives the same file.
 

@@ -11,6 +11,7 @@
     "build": "tsc && npm run build:web",
     "dev": "tsx src/main.ts",
     "start": "node build/main.js",
+    "gsb:audio": "tsx src/gsb/audio-cli.ts",
     "gsb:build": "tsx src/gsb/build.ts",
     "gsb:build:check": "tsx src/gsb/build.ts --check",
     "gsb:db": "tsx src/gsb/db-cli.ts",
