@@ -1,7 +1,20 @@
-# template-typescript
+# OpenLXX
 
-A TypeScript service template: Express, SQLite, Vitest, and a `Makefile` that
-covers everything from `make setup` to `make deploy`.
+The Greek Source Bible (GSB): a new English Bible translated only from Greek,
+the Old Testament from the Septuagint (our own transcription of Swete's
+edition) and the New Testament from Nestle 1904, with every Greek word tagged
+and every translation decision recorded. It will be served at
+[openlxx.org](https://openlxx.org) ([openseptuagint.org](https://openseptuagint.org)
+redirects there).
+
+This repository is being migrated from
+[jamesaorson/ursinia](https://github.com/jamesaorson/ursinia), where the
+project lives under `gsb/` with Guile Scheme tooling, to TypeScript and React
+(see jamesaorson/ursinia#104).
+
+The server side started from a TypeScript service template: Express, SQLite,
+Vitest, and a `Makefile` that covers everything from `make setup` to
+`make deploy`.
 
 Run `make` to see every target.
 
@@ -176,3 +189,21 @@ make deploy/tls SERVER_NAME=app.your-domain.com \
 Confirm with `sudo certbot certificates` and check that
 `/etc/letsencrypt/renewal/app.your-domain.com.conf` now reads
 `authenticator = webroot` with no `installer = nginx`.
+
+## License
+
+This repository has two licenses, by what a file is:
+
+- **The translation and its data are CC0** ([LICENSE-CC0](LICENSE-CC0)): the
+  Greek text and our transcription of it, lemmas, grammar tags, glosses and
+  their reasoning, both English layers, notes, transcription decisions, the
+  pronunciation rules' output and the audio, and everything the build makes
+  from them (the database, the published text). These live under `data/`. They
+  are dedicated to the public domain with no attribution required, and every
+  source they are built from is public domain or CC0 as well.
+- **The code is MIT-0** ([LICENSE](LICENSE)): everything else, the TypeScript,
+  the build and deploy tooling, and the site's code. MIT-0 needs no attribution
+  either.
+
+The software the code depends on (React, Express, and the rest) keeps its own
+licenses.
