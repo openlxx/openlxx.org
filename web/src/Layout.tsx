@@ -42,6 +42,9 @@ export function Layout({ children }: { children: ReactNode }) {
               <a href={LINKS.listen}>Hear</a>
             </li>
             <li>
+              <a href={LINKS.search}>Search</a>
+            </li>
+            <li>
               <a href={LINKS.data}>Data</a>
             </li>
             <li>
