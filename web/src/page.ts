@@ -138,7 +138,42 @@ export type Page =
   | { kind: "study"; chapter: StudyChapter }
   | { kind: "concordance"; lemmas: LemmaLink[] }
   /** One concordance page: lemmas that differ only in case share it (Λίβανος, λίβανος). */
-  | { kind: "lemma"; entries: LemmaEntry[] };
+  | { kind: "lemma"; entries: LemmaEntry[] }
+  /** The search page, rendered by the server for each query (web/search.ts). */
+  | { kind: "search"; search: Search };
+
+/** What a search looks in: Greek words as printed, lemmas, or the English. */
+export type SearchKind = "greek" | "lemma" | "english";
+
+/** A verse found: text and matched words alternate, so odd indexes are the matches. */
+export interface SearchHit {
+  href: string;
+  /** "Genesis 1:21" */
+  label: string;
+  greek: string[];
+  english: string[] | null;
+}
+
+export interface Search {
+  q: string;
+  in: SearchKind;
+  /** Absent for an empty query. */
+  results?: {
+    total: number;
+    /** Verses found per book, in book order. */
+    books: { english: string; count: number }[];
+    /** Lemma searches: the lemmas the query matched, linked to the concordance. */
+    lemmas: { lemma: string; href: string }[];
+    hits: SearchHit[];
+    /** 1-based; `pages` is 0 when nothing was found. */
+    page: number;
+    pages: number;
+    /** Why nothing was searched ("More than 200 lemmas start with α"). */
+    note?: string;
+  };
+  /** The database is missing or the query failed. */
+  failed?: boolean;
+}
 
 /** The reading text's URL scheme: /read/, /read/<slug>/, /read/<slug>/<chapter>/. */
 export const READ = "/read/";
@@ -165,3 +200,10 @@ export const CONCORDANCE = "/concordance/";
  */
 export const concordanceHref = (lemma: string) =>
   `${CONCORDANCE}${lemma.toLowerCase().replace(/[^\p{L}\p{M}()]/gu, encodeURIComponent)}/`;
+
+/** The search page: /search/?q=κῆτος&kind=lemma, answered by the server. */
+export const SEARCH = "/search/";
+/** Verses per page of results. */
+export const SEARCH_PAGE = 100;
+export const searchHref = (q: string, kind: SearchKind, page = 1) =>
+  `${SEARCH}?${new URLSearchParams({ q, kind, ...(page > 1 ? { page: String(page) } : {}) })}`;

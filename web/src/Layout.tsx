@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
-import { READ, STUDY } from "./page";
+import { READ, SEARCH, STUDY } from "./page";
 import { Seal } from "./Seal";
 
-// Until the listen, search and data pages move to openlxx.org (issue
+// Until the listen and data pages move to openlxx.org (issue
 // #9), they live on ursinia.net.
 const GSB = "https://ursinia.net/bible/versions/gsb/";
 export const LINKS = {
@@ -10,7 +10,7 @@ export const LINKS = {
   study: STUDY,
   genesis: `${READ}genesis/1/`,
   listen: `${GSB}study/listen/`,
-  search: `${GSB}study/search/`,
+  search: SEARCH,
   data: `${GSB}data/`,
   repo: "https://github.com/openlxx/openlxx.org",
   contributing: "https://github.com/openlxx/openlxx.org/blob/main/CONTRIBUTING.md",

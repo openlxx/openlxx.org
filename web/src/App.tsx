@@ -3,6 +3,7 @@ import { Home } from "./Home";
 import { Layout } from "./Layout";
 import type { Page } from "./page";
 import { BookIndex, BookPage, ChapterPage } from "./Reading";
+import { SearchPage } from "./Search";
 import { StudyPage } from "./Study";
 
 export function App({ page }: { page: Page }) {
@@ -20,8 +21,10 @@ export function App({ page }: { page: Page }) {
         <StudyPage chapter={page.chapter} />
       ) : page.kind === "concordance" ? (
         <ConcordanceIndex lemmas={page.lemmas} />
-      ) : (
+      ) : page.kind === "lemma" ? (
         <LemmaPage entries={page.entries} />
+      ) : (
+        <SearchPage search={page.search} />
       )}
     </Layout>
   );
@@ -81,5 +84,11 @@ export function head(page: Page): { title: string; description: string } {
         description: `${lemmas} in the Septuagint: its senses and glosses, the forms it takes and every verse it is in.`,
       };
     }
+    case "search":
+      return {
+        title: page.search.q ? `“${page.search.q}”, search: ${site}` : `Search ${site}`,
+        description:
+          "Find verses of the Septuagint by Greek word, lemma or English word, accents optional.",
+      };
   }
 }
