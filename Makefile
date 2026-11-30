@@ -56,10 +56,11 @@ setup/js: ## Install Node.js via nvm and project dependencies
 build: build/ts ## Build codebase
 
 .PHONY: build/ts
-build/ts: ## Compile TypeScript
+build/ts: ## Compile TypeScript and build the site (the reading text is prerendered from the database)
 	if ! [[ -d ./node_modules ]]; then \
 		$(JS_EXEC) $(JS_INSTALL); \
 	fi
+	$(MAKE) gsb/db
 	$(JS_EXEC) run build
 
 .PHONY: clean
@@ -358,8 +359,9 @@ deploy/node: ## Install the .nvmrc Node version via nvm
 	node --version
 
 .PHONY: deploy/build
-deploy/build: ## Install exact dependencies and compile
+deploy/build: ## Install exact dependencies, build the database and compile
 	$(JS_EXEC) ci
+	$(MAKE) gsb/db
 	$(JS_EXEC) run build
 
 .PHONY: deploy/nginx

@@ -1,8 +1,10 @@
 import { renderToString } from "react-dom/server";
-import { App } from "./App";
-import type { Stats } from "./stats";
+import { App, head } from "./App";
+import type { Page } from "./page";
 
-/** The page's HTML, for web/prerender.ts. */
-export function render(stats: Stats): string {
-  return renderToString(<App stats={stats} />);
+export { head };
+
+/** A page's HTML, for web/prerender.ts. */
+export function render(page: Page): string {
+  return renderToString(<App page={page} />);
 }

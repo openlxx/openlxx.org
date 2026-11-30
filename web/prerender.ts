@@ -1,10 +1,14 @@
 // Renders the site's pages to static HTML after `vite build` (npm run
-// build:web): reads the project's numbers from data/, renders the app with
-// the server bundle, and writes build/web/index.html, so the page is complete
-// without JavaScript and React hydrates it in the browser.
-import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+// build:web): the homepage's numbers from data/, the reading text from the
+// database (build/gsb/gsb.sqlite, made by `make gsb/db`). Each page is
+// rendered with the server bundle and written to build/web/<path>/index.html
+// with its data embedded, so it is complete without JavaScript and React
+// hydrates it in the browser.
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
 import { pathToFileURL } from "node:url";
+import { readReading } from "./reading.js";
+import { chapterHref, READ, type Page } from "./src/page.js";
 import type { Stats } from "./src/stats.js";
 
 const root = join(import.meta.dirname, "..");
@@ -46,19 +50,49 @@ export function readStats(): Stats {
   };
 }
 
+const escapeHtml = (s: string) =>
+  s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
 async function main() {
+  const db = join(root, "build", "gsb", "gsb.sqlite");
+  if (!existsSync(db)) {
+    console.error(`${db} is missing: run \`make gsb/db\` first (or \`make build\`, which does).`);
+    process.exit(1);
+  }
   const stats = readStats();
-  const { render } = (await import(
+  const { books, chapters } = await readReading(db);
+  const pages: [string, Page][] = [
+    ["index.html", { kind: "home", stats }],
+    [join(READ, "index.html"), { kind: "books", books }],
+    ...books
+      .filter((b) => b.chapters.length)
+      .map((book): [string, Page] => [join(book.href, "index.html"), { kind: "book", book }]),
+    ...chapters.map((chapter): [string, Page] => [
+      join(chapterHref(chapter.book.slug, chapter.label), "index.html"),
+      { kind: "chapter", chapter },
+    ]),
+  ];
+  const { render, head } = (await import(
     pathToFileURL(join(root, "build", "web-ssr", "entry-server.js")).href
-  )) as { render: (s: Stats) => string };
+  )) as { render: (p: Page) => string; head: (p: Page) => { title: string; description: string } };
   const template = readFileSync(join(out, "index.html"), "utf8");
-  // JSON inside <script>: escape "<" so the data can never close the tag.
-  const json = JSON.stringify(stats).replace(/</g, "\\u003c");
-  const html = template
-    .replace("<!--app-html-->", render(stats))
-    .replace("<!--app-data-->", `<script>window.__STATS__ = ${json};</script>`);
-  writeFileSync(join(out, "index.html"), html);
-  console.log("prerendered build/web/index.html", stats);
+  for (const [path, page] of pages) {
+    const { title, description } = head(page);
+    // JSON inside <script>: escape "<" so the data can never close the tag.
+    const json = JSON.stringify(page).replace(/</g, "\\u003c");
+    const html = template
+      .replace(/<title>[^<]*<\/title>/, () => `<title>${escapeHtml(title)}</title>`)
+      .replace(
+        /(<meta\s+name="description"\s+content=")[^"]*"/,
+        (_, open) => `${open}${escapeHtml(description)}"`
+      )
+      .replace("<!--app-html-->", () => render(page))
+      .replace("<!--app-data-->", () => `<script>window.__PAGE__ = ${json};</script>`);
+    const file = join(out, path);
+    mkdirSync(dirname(file), { recursive: true });
+    writeFileSync(file, html);
+  }
+  console.log(`prerendered ${pages.length} pages into build/web/`, stats);
 }
 
 await main();
