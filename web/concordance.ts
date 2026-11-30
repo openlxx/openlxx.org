@@ -1,0 +1,82 @@
+// The concordance from the study edition's chapters (web/study.ts): every
+// lemma with its senses, the forms it takes and each verse it is in. Run at
+// build time by web/prerender.ts; nothing here reads the database again.
+import {
+  concordanceHref,
+  studyHref,
+  type LemmaEntry,
+  type LemmaLink,
+  type StudyChapter,
+} from "./src/page.js";
+
+/** Greek order, accents and case ignored. */
+export const greekOrder = new Intl.Collator("el", { sensitivity: "base" }).compare;
+
+/** Each lemma's entry, in Greek alphabetical order. */
+export function assembleConcordance(study: StudyChapter[]): LemmaEntry[] {
+  const entries = new Map<string, LemmaEntry>();
+  const forms = new Map<string, Map<string, number>>();
+  for (const chapter of study) {
+    const chapterHref = studyHref(chapter.book.slug, chapter.label);
+    for (const item of chapter.items) {
+      if (item.kind !== "verse") continue;
+      for (const w of item.words) {
+        if (!w.lemma) continue;
+        let e = entries.get(w.lemma);
+        if (!e) {
+          e = {
+            ...chapter.lemmas[w.lemma],
+            lemma: w.lemma,
+            senseUses: {},
+            uses: 0,
+            forms: [],
+            books: [],
+          };
+          entries.set(w.lemma, e);
+          forms.set(w.lemma, new Map());
+        }
+        e.uses++;
+        if (w.sense) e.senseUses[w.sense] = (e.senseUses[w.sense] ?? 0) + 1;
+        const f = forms.get(w.lemma)!;
+        f.set(w.word, (f.get(w.word) ?? 0) + 1);
+        let book = e.books.at(-1);
+        if (book?.english !== chapter.book.english) {
+          book = { english: chapter.book.english, verses: [] };
+          e.books.push(book);
+        }
+        const href = `${chapterHref}#${item.anchor}`;
+        if (book.verses.at(-1)?.href !== href)
+          book.verses.push({ href, label: `${chapter.label}:${item.verse}` });
+      }
+    }
+  }
+  for (const [lemma, f] of forms)
+    entries.get(lemma)!.forms = [...f]
+      .map(([form, uses]) => ({ form, uses }))
+      .sort((a, b) => b.uses - a.uses || greekOrder(a.form, b.form));
+  return [...entries.values()].sort(
+    (a, b) => greekOrder(a.lemma, b.lemma) || (a.lemma < b.lemma ? -1 : 1)
+  );
+}
+
+/** The concordance's pages: one per href, so lemmas differing only in case share one. */
+export function concordancePages(entries: LemmaEntry[]): Map<string, LemmaEntry[]> {
+  const pages = new Map<string, LemmaEntry[]>();
+  for (const e of entries) {
+    const href = concordanceHref(e.lemma);
+    // A lemma becomes a directory name: never let one leave /concordance/.
+    if (/[/\\]|^\.\.?$/.test(e.lemma))
+      throw new Error(`lemma ${JSON.stringify(e.lemma)} can't be a path`);
+    pages.set(href, [...(pages.get(href) ?? []), e]);
+  }
+  return pages;
+}
+
+/** The index's lines. */
+export const lemmaLinks = (entries: LemmaEntry[]): LemmaLink[] =>
+  entries.map((e) => ({
+    lemma: e.lemma,
+    href: concordanceHref(e.lemma),
+    uses: e.uses,
+    gloss: e.senses[0]?.gloss || undefined,
+  }));

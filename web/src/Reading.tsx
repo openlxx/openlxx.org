@@ -3,16 +3,30 @@
 // without JavaScript; the Greek-alongside switch is a checkbox the CSS
 // follows, and the script only remembers it from page to page.
 import { useEffect, useRef } from "react";
-import { READ, studyHref, type Book, type Chapter, type ChapterLink } from "./page";
+import {
+  CONCORDANCE,
+  READ,
+  STUDY,
+  studyHref,
+  type Book,
+  type Chapter,
+  type ChapterLink,
+} from "./page";
 
 const GREEK_KEY = "openlxx.showGreek";
 
-export function Crumbs({ book }: { book?: { href: string; english: string } }) {
+export function Crumbs({
+  root = { href: READ, label: "Read" },
+  book,
+}: {
+  root?: { href: string; label: string };
+  book?: { href: string; english: string };
+}) {
   return (
     <nav className="crumbs" aria-label="Breadcrumb">
       <ol>
         <li>
-          <a href={READ}>Read</a>
+          <a href={root.href}>{root.label}</a>
         </li>
         {book && (
           <li>
@@ -32,14 +46,29 @@ export const DRAFT_NOTE = (
   </>
 );
 
-export function BookIndex({ books }: { books: Book[] }) {
+export function BookIndex({ books, study }: { books: Book[]; study?: boolean }) {
   return (
     <div className="reading">
-      <h1>Read the Greek Source Bible</h1>
-      <p className="lede">
-        The Septuagint, the Greek Old Testament, in English, from our own transcription of Swete's
-        edition. Each chapter can show the Greek alongside.
-      </p>
+      {study ? (
+        <>
+          <h1>Study the Greek Source Bible</h1>
+          <p className="lede">
+            The Septuagint's Greek word by word: each word with the English it is translated by, its
+            lemma, parsing and Koine audio.
+          </p>
+          <p className="edition">
+            <a href={CONCORDANCE}>Browse the concordance</a> for every use of a word.
+          </p>
+        </>
+      ) : (
+        <>
+          <h1>Read the Greek Source Bible</h1>
+          <p className="lede">
+            The Septuagint, the Greek Old Testament, in English, from our own transcription of
+            Swete's edition. Each chapter can show the Greek alongside.
+          </p>
+        </>
+      )}
       <p className="note">{DRAFT_NOTE}</p>
       <ol className="books">
         {books.map((b) => (
@@ -62,10 +91,10 @@ export function BookIndex({ books }: { books: Book[] }) {
   );
 }
 
-export function BookPage({ book }: { book: Book }) {
+export function BookPage({ book, study }: { book: Book; study?: boolean }) {
   return (
     <div className="reading">
-      <Crumbs />
+      <Crumbs root={study ? { href: STUDY, label: "Study" } : undefined} />
       <h1>{book.english}</h1>
       <p className="book-greek" lang="grc">
         {book.greek}

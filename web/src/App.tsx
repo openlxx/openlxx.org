@@ -1,3 +1,4 @@
+import { ConcordanceIndex, LemmaPage } from "./Concordance";
 import { Home } from "./Home";
 import { Layout } from "./Layout";
 import type { Page } from "./page";
@@ -10,13 +11,17 @@ export function App({ page }: { page: Page }) {
       {page.kind === "home" ? (
         <Home stats={page.stats} />
       ) : page.kind === "books" ? (
-        <BookIndex books={page.books} />
+        <BookIndex books={page.books} study={page.study} />
       ) : page.kind === "book" ? (
-        <BookPage book={page.book} />
+        <BookPage book={page.book} study={page.study} />
       ) : page.kind === "chapter" ? (
         <ChapterPage chapter={page.chapter} />
-      ) : (
+      ) : page.kind === "study" ? (
         <StudyPage chapter={page.chapter} />
+      ) : page.kind === "concordance" ? (
+        <ConcordanceIndex lemmas={page.lemmas} />
+      ) : (
+        <LemmaPage entries={page.entries} />
       )}
     </Layout>
   );
@@ -33,11 +38,22 @@ export function head(page: Page): { title: string; description: string } {
           "The Septuagint translated into English from the Greek, under one vocabulary, every word traceable to its Greek, and all of it in the public domain.",
       };
     case "books":
+      if (page.study)
+        return {
+          title: `Study ${site}`,
+          description:
+            "The Septuagint's Greek word by word, book by book, with each word's English, lemma, parsing and audio.",
+        };
       return {
         title: `Read ${site}`,
         description: "The Septuagint in literal English, book by book, with the Greek alongside.",
       };
     case "book":
+      if (page.study)
+        return {
+          title: `${page.book.english}, word by word: ${site}`,
+          description: `${page.book.english} in the Greek Source Bible's study edition: its chapters word by word.`,
+        };
       return {
         title: `${page.book.english}: ${site}`,
         description: `${page.book.english} in the Greek Source Bible: its chapters in literal English from the Septuagint.`,
@@ -52,5 +68,18 @@ export function head(page: Page): { title: string; description: string } {
         title: `${page.chapter.title}, word by word: ${site}`,
         description: `${page.chapter.title} in the Septuagint's Greek, word by word, with each word's English, lemma, parsing and Koine audio.`,
       };
+    case "concordance":
+      return {
+        title: `Concordance: ${site}`,
+        description:
+          "Every lemma of the Septuagint's Greek with its senses, its forms and every verse it is in.",
+      };
+    case "lemma": {
+      const lemmas = page.entries.map((e) => e.lemma).join(", ");
+      return {
+        title: `${lemmas}, every use: ${site}`,
+        description: `${lemmas} in the Septuagint: its senses and glosses, the forms it takes and every verse it is in.`,
+      };
+    }
   }
 }

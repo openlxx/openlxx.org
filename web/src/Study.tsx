@@ -8,6 +8,8 @@ import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { play, type Stop } from "./audio";
 import {
   concordanceHref,
+  STUDY,
+  toStudy,
   type Lemma,
   type StudyChapter,
   type StudyVerse,
@@ -18,7 +20,7 @@ import { Crumbs, DRAFT_NOTE, names } from "./Reading";
 /** The word whose details are open: previewed on hover, pinned by a click or a key. */
 type Open = { anchor: string; n: number; pinned: boolean } | null;
 
-const PlayIcon = () => (
+export const PlayIcon = () => (
   <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
     <path d="M4 2.5v11l9-5.5z" fill="currentColor" />
   </svg>
@@ -45,7 +47,10 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
 
   return (
     <article className="chapter study">
-      <Crumbs book={chapter.book} />
+      <Crumbs
+        root={{ href: STUDY, label: "Study" }}
+        book={{ english: chapter.book.english, href: toStudy(chapter.book.href) }}
+      />
       <p className="eyebrow">Study edition</p>
       <h1>{chapter.title}</h1>
       <p className="note">{DRAFT_NOTE}</p>
@@ -257,10 +262,10 @@ function VerseView({
   );
 }
 
-const glossText = (gloss: string) => gloss || "(left unrendered)";
+export const glossText = (gloss: string) => gloss || "(left unrendered)";
 
 /** One sense: its gloss, its name where that differs, and the reasoning. */
-function SenseText({ s }: { s: Lemma["senses"][number] }) {
+export function SenseText({ s }: { s: Lemma["senses"][number] }) {
   return (
     <>
       <b>{glossText(s.gloss)}</b>
