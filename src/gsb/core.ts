@@ -699,7 +699,7 @@ export function decapitalize<K>(
  * PATH's text as Guile reads it (call-with-input-file and get-string-all,
  * UTF-8): a byte order mark at the very start is consumed by the port.
  */
-function readText(path: string): string {
+export function readText(path: string): string {
   const text = readFileSync(path, "utf8");
   return text.startsWith("\ufeff") ? text.slice(1) : text;
 }
