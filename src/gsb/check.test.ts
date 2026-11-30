@@ -18,7 +18,7 @@ describe("gsb-check on data/", { timeout: 60_000 }, () => {
       stdout:
         "gsb-check: 4 chapter file(s), the concordance and the avoid list pass (1 warning above; review them)\n",
       stderr:
-        'data/translation/01-gen/003.scm: gen.3.17: warning: the literal layer points with "of this" (τούτου, word 20) but the readable layer has no this/that/these/those; check that it kept the demonstrative rather than a pronoun or name\n',
+        'data/translation/01-gen/003.yaml: gen.3.17: warning: the literal layer points with "of this" (τούτου, word 20) but the readable layer has no this/that/these/those; check that it kept the demonstrative rather than a pronoun or name\n',
     });
   });
 

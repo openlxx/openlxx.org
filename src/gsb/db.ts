@@ -522,8 +522,8 @@ function bookTranslation(
 ): [TranslationRows[], Value[][]] {
   const id = bookField(book, "id");
   const dir = translationDir(book);
-  const bookNotes: Value[][] = existsSync(dir + "/book.scm")
-    ? readForms(dir + "/book.scm").flatMap((f) =>
+  const bookNotes: Value[][] = existsSync(dir + "/book.yaml")
+    ? readForms(dir + "/book.yaml").flatMap((f) =>
         isForm(f, "note") && f.length === 2 ? [[id, false, false, false, f[1]]] : []
       )
     : [];
@@ -540,8 +540,8 @@ function bookTranslation(
   for (const chapter of chapters) {
     const handPath =
       typeof chapter === "number"
-        ? `${dir}/${String(chapter).padStart(3, "0")}.scm`
-        : `${dir}/${chapter}.scm`;
+        ? `${dir}/${String(chapter).padStart(3, "0")}.yaml`
+        : `${dir}/${chapter}.yaml`;
     const handForms = existsSync(handPath) ? readForms(handPath) : [];
     const genForms = gen.includes(chapter) ? readForms(literalChapterPath(book, chapter)) : false;
     const handVerse = (n: Datum) =>

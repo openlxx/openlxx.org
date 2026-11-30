@@ -476,7 +476,7 @@ function literalItems(items: Datum[]): Datum[] {
 /** `compare`: verse by verse against the hand draft in data/translation/. */
 function compare(io: Io, book: BookRow, chapter: Chapter): void {
   const stem = typeof chapter === "number" ? String(chapter).padStart(3, "0") : chapter;
-  const handPath = `data/translation/${bookFileStem(book)}/${stem}.scm`;
+  const handPath = `data/translation/${bookFileStem(book)}/${stem}.yaml`;
   const genPath = literalChapterPath(book, chapter);
   if (!existsSync(handPath)) die(io, `no hand draft ${handPath} to compare with`);
   if (!existsSync(genPath)) {

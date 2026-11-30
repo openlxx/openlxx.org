@@ -2,7 +2,7 @@
 // the book list and the Greek tables (data/books.tsv, data/greek/*.tsv), the
 // concordance (data/lexicon/glosses/*.yaml), the readable layer's avoid list
 // (data/lexicon/readable-avoid.yaml) and the chapter files
-// (data/translation/NN-<id>/CCC.scm), and checking each chapter against the
+// (data/translation/NN-<id>/CCC.yaml), and checking each chapter against the
 // Greek and the concordance. The format and the rules are in
 // data/translation/README.md; ./check.ts is the command that runs them.
 //
@@ -324,7 +324,7 @@ export function parseGlosses(forms: Datum[]): Glosses {
   return table;
 }
 
-// ---- Translation files: data/translation/NN-<id>/CCC.scm ----------------------
+// ---- Translation files: data/translation/NN-<id>/CCC.yaml ---------------------
 
 /** `translation-dir` */
 export function translationDir(book: BookRow): string {
@@ -350,7 +350,7 @@ export function chapterFileNumber(name: string): number | F {
 /** `chapter-files`: sorted chapter file names in BOOK's translation directory (none if absent). */
 export function chapterFiles(book: BookRow): string[] {
   const dir = translationDir(book);
-  return existsSync(dir) ? sortStrings(listDir(dir).filter((f) => f.endsWith(".scm"))) : [];
+  return existsSync(dir) ? sortStrings(listDir(dir).filter((f) => f.endsWith(".yaml"))) : [];
 }
 
 // Segments: ("english text" ref ...). A ref is N, (N sense), (N sense "lemma"),

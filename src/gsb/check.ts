@@ -104,7 +104,7 @@ function safeReadForms(path: string): Datum[] | string {
 /** A chapter file as book-chapters gives it: [path, chapter or false, forms or error]. */
 type ChapterFile = [path: string, chapter: number | false, forms: Datum[] | string];
 
-/** `book-chapters`: BOOK's chapter files, book.scm included with chapter false. */
+/** `book-chapters`: BOOK's chapter files, book.yaml included with chapter false. */
 function bookChapters(book: BookRow): ChapterFile[] {
   const dir = translationDir(book);
   return chapterFiles(book).map((name) => {
@@ -132,7 +132,7 @@ function checkBook(
   }
   return files.flatMap(([path, chapter, forms]) => {
     if (typeof forms === "string") return [forms];
-    if (path.endsWith("/book.scm")) {
+    if (path.endsWith("/book.yaml")) {
       return forms.flatMap((x) =>
         Array.isArray(x) &&
         x.length === 2 &&
@@ -145,7 +145,7 @@ function checkBook(
     }
     if (chapter === false) {
       return [
-        `${path}: chapter files are named by three-digit chapter number (001.scm); rename it`,
+        `${path}: chapter files are named by three-digit chapter number (001.yaml); rename it`,
       ];
     }
     return checkChapter(path, bookField(book, "id"), chapter, forms, verses, glosses, {

@@ -104,12 +104,14 @@ describe("gsb-db on a two-verse tree", () => {
         '- lemma: "ἀρχή"\n  senses:\n    - sense: beginning\n      gloss: ["beginning"]\n      why: "God\'s \'first\' word"\n'
     );
     put(
-      "data/translation/01-gen/001.scm",
-      '(note "Chapter note.")\n' +
-        "(verse 1 (status draft)\n" +
-        '  (literal (clause ("In" (1 in "ἐν")) ("[the]") ("beginning." 2)))\n' +
-        '  (readable "In the beginning.")\n' +
-        '  (note 2 "Word note."))\n'
+      "data/translation/01-gen/001.yaml",
+      "# yaml-language-server: $schema=../../schema/translation.schema.json\n" +
+        '- note: "Chapter note."\n' +
+        "- verse: 1\n" +
+        "  status: draft\n" +
+        '  literal:\n    - clause: [["In", [1, in, "ἐν"]], ["[the]"], ["beginning.", 2]]\n' +
+        '  readable: "In the beginning."\n' +
+        '  notes:\n    - word: 2\n      note: "Word note."\n'
     );
     put(
       "data/sources/swete/decisions.tsv",
