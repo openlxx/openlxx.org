@@ -3,9 +3,9 @@
 // article that does not agree) and warnings (an ambiguous New Testament
 // reading, a καί-joined verb after another person, an unsure subject or
 // person, κύριος, pronouns left open ...), and the normalization `compare`
-// uses. Part of the port of scripts/lib/gsb-literal.scm in jamesaorson/ursinia
-// (see ./literal.ts for how the port is split); the messages must stay
-// identical. Function names are the Guile names in camelCase.
+// uses (see ./literal.ts for how the generator is split). A suggested
+// override is printed as the YAML entry to paste. Function names are the
+// Guile names in camelCase.
 
 import { stringDowncase } from "./guile.js";
 import { type F, parseTag, tagField } from "./literal-english.js";

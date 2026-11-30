@@ -229,6 +229,9 @@ make test        # Vitest: the tools, the site and the checks on data/
 make check       # lint, types and make check/data
 # Each make target runs an npm script; the scripts take more commands after --,
 # e.g. npm run gsb:literal -- --help. Every command prints its usage with --help.
+# The checkers print each fix as the YAML to paste into the data file, e.g.
+#   override: - {word: "gen.1.5#17", subject: "he/she/it", why: "..."}
+#   untranslated: [{word: 7, why: "reason"}]   {cont: 5}   [4, <sense>]
 # The owner runs the server (make run): do not start one.
 # Merges and full regenerations by concurrent agents take the lock: /bin/mkdir ~/.cache/gsb-swete/merge.lock
 # (never plain mkdir, which the owner's shell aliases to mkdir -p).

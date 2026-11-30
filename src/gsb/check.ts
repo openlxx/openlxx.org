@@ -5,13 +5,9 @@
 // used (`make gsb/uses LEMMA=...`). The rules live in ./translation.js; the
 // format is documented in data/translation/README.md.
 //
-// Ported from scripts/gsb-check.scm and scripts/gsb-check.sh in
-// jamesaorson/ursinia; the output and exit codes must stay identical, with
-// the data's directory gsb/ read as data/ and the command named as it is run
-// here (npm run gsb:lint / gsb:uses) where the Guile names
-// ./scripts/gsb-check.sh. It lives beside the library in src/gsb/, as each
-// GSB tool will: the command and the module it runs are ported together.
-// Run as `npm run gsb:lint` (`npm run gsb:uses -- ἀρχή`), or `make gsb/lint`
+// First ported from scripts/gsb-check.scm in jamesaorson/ursinia; its output
+// on the real data is pinned (check.test.ts), and a fix is printed as the
+// YAML to paste into a data file. Run as `npm run gsb:lint` (`npm run gsb:uses -- ἀρχή`), or `make gsb/lint`
 // (`make gsb/uses LEMMA=ἀρχή`). Like gsb-check.sh it first moves to the repo
 // root, as the paths are repo-relative; `check` itself reads from the
 // current directory, so a test can run it on a copy of the data.

@@ -1,10 +1,8 @@
 // The database builder: a tiny database built from a two-verse data/ tree in
 // a temporary directory and queried (row counts, the word_english view,
-// full-text search, SQL quoting), as ursinia's scripts/lib/test/gsb-db/
-// test.scm checks the Guile builder; and the whole database built from the
-// real data/ (about 25 seconds), with rows checked that the Guile builder
-// wrote the same. Parity itself was checked by `sqlite3 <db> .dump` of the
-// Guile's database and this one, built from the same data (see db.ts).
+// full-text search, SQL quoting); and the whole database built from the real
+// data/ (about 25 seconds), with rows checked. The whole SQL text is pinned in
+// pinned.test.ts.
 
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -270,8 +268,8 @@ describe("gsb-db on data/", () => {
     ).toEqual([["1", "0", "85"]]);
   });
 
-  // Rows as the Guile builder wrote them from the same data.
-  it("has Genesis 1:1 as the Guile builder wrote it", async () => {
+  // Rows pinned from the real data.
+  it("has Genesis 1:1 as built from data/", async () => {
     expect(
       await q(
         db,
@@ -298,7 +296,7 @@ describe("gsb-db on data/", () => {
   });
 
   it("names the sense `empty`", async () => {
-    // (the Guile wrote the sense `empty` of κενός as '')
+    // (a name like any other, not the empty string)
     expect(
       await q(
         db,

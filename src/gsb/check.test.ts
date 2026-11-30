@@ -1,6 +1,5 @@
-// The checker over the real data/: the known clean result, word for word as
-// ursinia's ./scripts/gsb-check.sh printed it on the same data (with gsb/
-// read as data/), and the command line's other answers.
+// The checker over the real data/: the known clean result, word for word,
+// and the command line's other answers.
 
 import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";

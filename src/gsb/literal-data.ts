@@ -2,11 +2,9 @@
 // generator's optional fields, the form analyses (data/literal/forms/*.tsv),
 // the overrides and pinned verses (data/literal/overrides/*.yaml), the fixed
 // phrases (data/literal/phrases.yaml), the New Testament readings of a form,
-// and the chapter names of the generated files. Part of the port of
-// scripts/lib/gsb-literal.scm in jamesaorson/ursinia (see ./literal.ts for how
-// the port is split); messages must stay identical, with the data's
-// directory gsb/ read as data/. Function names are the Guile names in
-// camelCase (each doc comment gives the Guile name).
+// and the chapter names of the generated files (see ./literal.ts for how
+// the generator is split). Function names are the Guile names in camelCase
+// (each doc comment gives the Guile name).
 //
 // Scheme's #f is `false`. The data files' entries come typed from
 // ./data-yaml.js, validated against their schemas.

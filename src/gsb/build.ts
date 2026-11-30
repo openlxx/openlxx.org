@@ -83,8 +83,8 @@ import {
   stringLess,
   stringTokenize,
   stringTrimBoth,
+  writeString,
 } from "./guile.js";
-import { write } from "./datum.js";
 import { bookField, bookFileStem, type BookRow, readBooks } from "./translation.js";
 
 const PROGRAM = "gsb-build";
@@ -211,7 +211,8 @@ export function readNestle(): Map<string, Verse<Key, Word>[]> {
   const path = source("nestle1904/Nestle1904.csv");
   for (const line of readLines(path).slice(1)) {
     const fields = splitTab(line);
-    if (fields.length < 6) throw new Error(`gsb-build: no match for ${write(line)} in ${path}`);
+    if (fields.length < 6)
+      throw new Error(`gsb-build: no match for ${writeString(line)} in ${path}`);
     const [ref, text, morph, , strong, lemma] = fields;
     const space = ref.indexOf(" ");
     const code = ref.slice(0, space);
@@ -300,7 +301,7 @@ export function readTr(code: string): Verse<Key, TrWord>[] {
         tagLast("strong", n);
       } else {
         const greek = translitToGreek(tok);
-        if (greek === null) die(`unexpected token ${write(tok)} in tr/${code}.UTR`);
+        if (greek === null) die(`unexpected token ${writeString(tok)} in tr/${code}.UTR`);
         words.push([greek, null, null]);
       }
     }
