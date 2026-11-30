@@ -484,7 +484,7 @@ function literalClauses(items: Datum[]): [number | F, Datum[]][] {
 
 /** `generated-chapters`: chapters with a generated literal layer in data/literal/NN-<id>/. */
 function generatedChapters(book: BookRow): Chapter[] {
-  return literalFiles(bookFileStem(book), ".scm").flatMap((p) => {
+  return literalFiles(bookFileStem(book), ".yaml").flatMap((p) => {
     const k = literalChapterKey(p.slice(p.lastIndexOf("/") + 1));
     return k === false ? [] : [k];
   });

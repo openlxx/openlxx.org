@@ -29,6 +29,7 @@ import {
   type BookRow,
   bookFileStem,
   chapterFileNumber,
+  dataFileStem,
   greekTablePath,
   readBooks,
   readForms,
@@ -491,7 +492,7 @@ export function loadLiteralEnv(ntTables?: TableVerse[][]): { env: Env; problems:
 }
 
 // ---- Chapters: numbers, or a capital letter for Esther's Greek additions ---------
-// (refs esth.A.1 ... esth.F.11): the generated file is 001.scm, or A.scm.
+// (refs esth.A.1 ... esth.F.11): the generated file is 001.yaml, or A.yaml.
 
 /** A chapter: a positive number, or a capital letter. */
 export type Chapter = number | string;
@@ -502,21 +503,16 @@ function chapterFileStem(chapter: Chapter): string {
 
 /** `literal-chapter-path` */
 export function literalChapterPath(book: BookRow, chapter: Chapter): string {
-  return `${LITERAL_DIR}/${bookFileStem(book)}/${chapterFileStem(chapter)}.scm`;
+  return `${LITERAL_DIR}/${bookFileStem(book)}/${chapterFileStem(chapter)}.yaml`;
 }
 
-/** `literal-chapter-key`: the chapter of a generated file name: 001.scm → 1, A.scm → "A", else false. */
+/** `literal-chapter-key`: the chapter of a generated file name: 001.yaml → 1, A.yaml → "A", else false. */
 export function literalChapterKey(name: string): Chapter | F {
   const n = chapterFileNumber(name);
   if (n !== false) return n;
-  const cs = Array.from(name);
-  if (
-    cs.length === 5 &&
-    name.endsWith(".scm") &&
-    isCharUpperCase(cs[0]) &&
-    cs[0] >= "A" &&
-    cs[0] <= "Z"
-  ) {
+  const stem = dataFileStem(name);
+  const cs = stem === false ? [] : Array.from(stem);
+  if (cs.length === 1 && isCharUpperCase(cs[0]) && cs[0] >= "A" && cs[0] <= "Z") {
     return cs[0];
   }
   return false;

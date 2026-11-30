@@ -38,7 +38,7 @@ describe("gsb-check on data/", { timeout: 60_000 }, () => {
       "",
     ]);
     expect(lines.length).toBe(180);
-  });
+  }, 60_000);
 
   it("fails --uses for a lemma no chapter uses", () => {
     expect(check(["--uses", "ξξξ"])).toEqual({
@@ -47,7 +47,7 @@ describe("gsb-check on data/", { timeout: 60_000 }, () => {
       stderr:
         "gsb-check: no literal-layer use of ξξξ; check the spelling against the lemma column of data/greek/ or data/lexicon/glosses/\n",
     });
-  });
+  }, 60_000);
 
   it("answers -h, a missing lemma and unknown arguments", () => {
     const help = check(["-h"]);

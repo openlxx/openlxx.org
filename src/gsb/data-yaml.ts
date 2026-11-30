@@ -78,33 +78,43 @@ function validator(kind: Kind): ValidateFunction {
  * it breaks the schema (each as "PATH: where: message"); empty when valid.
  */
 export function yamlProblems(path: string, text: string, kind: Kind): string[] {
+  return parseChecked(path, text, kind).problems;
+}
+
+/** TEXT parsed (core schema) and checked as the data file PATH of KIND: its value, and its problems. */
+function parseChecked(
+  path: string,
+  text: string,
+  kind: Kind
+): { data: unknown; problems: string[] } {
   const doc = YAML.parseDocument(text, { schema: "core", uniqueKeys: true });
-  if (doc.errors.length > 0) return doc.errors.map((e) => `${path}: ${e.message}`);
-  const out: string[] = [];
+  if (doc.errors.length > 0) {
+    return { data: undefined, problems: doc.errors.map((e) => `${path}: ${e.message}`) };
+  }
+  const problems: string[] = [];
   const first = text.split("\n", 1)[0];
   if (first !== schemaLine(path, kind)) {
-    out.push(`${path}: line 1: should be \`${schemaLine(path, kind)}\`, so editors check it`);
+    problems.push(`${path}: line 1: should be \`${schemaLine(path, kind)}\`, so editors check it`);
   }
+  const data: unknown = doc.toJS();
   const validate = validator(kind);
-  if (!validate(doc.toJS())) {
+  if (!validate(data)) {
     // (a oneOf reports each branch's failures too: say each place once)
-    const seen = new Set<string>();
     for (const e of validate.errors ?? []) {
       const line = `${path}: ${e.instancePath || "/"}: ${e.message ?? e.keyword}`;
-      if (!seen.has(line)) out.push(line);
-      seen.add(line);
+      if (!problems.includes(line)) problems.push(line);
     }
   }
-  return out;
+  return { data, problems };
 }
 
 /** The parsed, validated contents of the data file PATH; throws naming each problem. */
 export function readYaml(path: string, text = readFileSync(path, "utf8")): unknown {
   const kind = kindOf(path);
   if (!kind) throw new Error(`${path}: not a data file with a schema (data/schema/)`);
-  const problems = yamlProblems(path, text, kind);
+  const { data, problems } = parseChecked(path, text, kind);
   if (problems.length > 0) throw new Error(problems.join("\n"));
-  return YAML.parse(text, { schema: "core" });
+  return data;
 }
 
 /** The entries of the data file PATH as forms (see the top of this file). */

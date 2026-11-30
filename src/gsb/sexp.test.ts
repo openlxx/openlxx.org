@@ -105,7 +105,7 @@ describe("equal", () => {
   });
 });
 
-// Every hand-edited and generated .scm file under data/ must read, and read
+// Every .scm file still under data/ must read, and read
 // back the same after printing. (Checked once against Guile's own `read` for
 // all 333 files at the port; this keeps the reader honest without Guile.)
 describe("the data files", () => {
@@ -119,10 +119,6 @@ describe("the data files", () => {
     }
   };
   walk(root);
-
-  it("are there", () => {
-    expect(files.length).toBeGreaterThan(300);
-  });
 
   it("all read, and print and read back unchanged", () => {
     const bad = files.filter((f) => {

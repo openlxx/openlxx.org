@@ -62,6 +62,7 @@ import {
   uPlus,
   unitSense,
 } from "./literal-units.js";
+import { toYaml, yamlDocument, yamlText } from "./data-yaml.js";
 import { type Datum, display as displayDatum, Sym, write as writeDatum } from "./sexp.js";
 import type { WordRow } from "./translation.js";
 
@@ -2430,13 +2431,25 @@ export function segmentsToSexp(
   ]);
 }
 
-/** `write-chapter`: the chapter file: HEADER, then each verse (number, segments). */
-export function writeChapter(header: string, verses: [number | string, Datum[]][]): string {
-  let out = header;
-  for (const [num, segs] of verses) {
-    out += `\n(verse ${writeDatum(num)}\n  (status draft)\n  (literal`;
-    for (const s of segs) out += "\n    " + writeDatum(s);
-    out += "))\n";
-  }
-  return out;
+/**
+ * `write-chapter`: the text of the chapter file PATH: its schema line and
+ * HEADER (comment lines), then each verse (number, segments), a blank line
+ * between verses.
+ */
+export function writeChapter(
+  path: string,
+  header: string[],
+  verses: [number | string, Datum[]][]
+): string {
+  const forms = verses.map(([num, segs]): Datum => [
+    new Sym("verse"),
+    num,
+    [new Sym("status"), new Sym("draft")],
+    [new Sym("literal"), ...segs],
+  ]);
+  const doc = yamlDocument(toYaml("literal-chapter", forms));
+  doc.contents!.items.forEach((v, i) => {
+    if (i > 0) (v as { spaceBefore?: boolean }).spaceBefore = true;
+  });
+  return yamlText(path, doc, header);
 }

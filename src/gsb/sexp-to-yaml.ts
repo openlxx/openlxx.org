@@ -32,6 +32,9 @@ import { equal, readAll } from "./sexp.js";
 
 /** Header lines that described the s-expression syntax, and their YAML wording (line for line). */
 const HEADER_REWRITES: Record<string, string> = {
+  // the generated chapters' header, as the generator now writes it
+  ";; gsb/literal/phrases.scm, gsb/lexicon/glosses/) and regenerate.":
+    " gsb/literal/phrases.yaml, gsb/lexicon/glosses/) and regenerate.",
   ';; (word "ref#n" item ...): (lemma "x") (tag "X") (sense name) (english "text")':
     ' - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",',
   ';;   (before "[supplied]") (after "[supplied]") (subject "it") (why "...")':
