@@ -97,6 +97,9 @@ export function MembersPage({ members: m }: { members: Members }) {
               <th scope="col">Role</th>
               <th scope="col">Status</th>
               <th scope="col">Last active</th>
+              <th scope="col" className="num">
+                Waiting on them
+              </th>
               <th scope="col">Actions</th>
             </tr>
           </thead>
@@ -109,6 +112,11 @@ export function MembersPage({ members: m }: { members: Members }) {
                   <td>{ROLE[x.role]}</td>
                   <td>{x.active ? "Active" : "Deactivated"}</td>
                   <td>{x.lastSeen ? day(x.lastSeen) : "Never"}</td>
+                  <td className="num">
+                    {x.waiting === null
+                      ? "Not counted"
+                      : `${x.waiting} ${x.waiting === 1 ? "verse" : "verses"}`}
+                  </td>
                   <td>
                     <div className="acts">
                       {x.active ? (

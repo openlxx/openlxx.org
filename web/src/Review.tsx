@@ -9,6 +9,7 @@ import {
   STUDY,
   studyHref,
   toStudy,
+  MAX_REASON,
   MAX_VERSION,
   SIGN_IN,
   type Council,
@@ -62,6 +63,7 @@ export function ReviewPage({ review }: { review: Review }) {
               versions={council.versions[one.ref] ?? []}
               threads={council.threads?.[one.ref] ?? []}
               page=""
+              council={council}
               href={`${chapterReview}#${one.anchor}`}
               label={`Verse ${one.verse} in ${chapter.title}`}
             />
@@ -79,6 +81,12 @@ export function ReviewPage({ review }: { review: Review }) {
             council={council}
             here={reviewHref(slug, chapter.label, one.verse)}
           />
+          <Approvals
+            versions={council.versions[one.ref] ?? []}
+            council={council}
+            ref_={one.ref}
+            here={reviewHref(slug, chapter.label, one.verse)}
+          />
         </>
       ) : (
         <>
@@ -91,6 +99,7 @@ export function ReviewPage({ review }: { review: Review }) {
                   versions={council.versions[item.ref] ?? []}
                   threads={council.threads?.[item.ref] ?? []}
                   page={reviewHref(slug, chapter.label, item.verse)}
+                  council={council}
                   href={reviewHref(slug, chapter.label, item.verse)}
                   label={`Open verse ${item.verse}`}
                 />
@@ -202,13 +211,14 @@ const openCount = (n: number) => `${n} open ${n === 1 ? "thread" : "threads"}`;
  * A verse: its number links to HREF (the verse's own page, or back to the
  * chapter from there), then the Greek and the two English layers, words with
  * open threads underlined and linked to them, and the count of open threads.
- * Later layers add each verse's status here.
+ * Its status (#119) follows.
  */
 function ReviewVerse({
   verse,
   versions,
   threads,
   page,
+  council,
   href,
   label,
 }: {
@@ -218,6 +228,7 @@ function ReviewVerse({
   threads: Thread[];
   /** The verse's own page, where its threads are; "" on that page. */
   page: string;
+  council: Council;
   href: string;
   /** The link's accessible name: where it goes. */
   label: string;
@@ -276,8 +287,236 @@ function ReviewVerse({
             <a href={`${page}#threads`}>{openCount(open)}</a>
           </p>
         )}
+        <Status council={council} ref_={verse.ref} />
       </div>
     </div>
+  );
+}
+
+/** How many active members approve vNUMBER of REF. */
+const approving = (council: Council, ref: string, number: number) =>
+  (council.approvals?.[ref] ?? []).filter((a) => a.number === number).length;
+
+/** The signed-in member's approval on REF: the version, or undefined. */
+const yours = (council: Council, ref: string) =>
+  council.you && council.approvals?.[ref]?.find((a) => a.member === council.you!.name)?.number;
+
+/**
+ * A verse's status (#119): no version yet; in review, k of n approving the
+ * newest version; accepted; or accepted by an admin. For a signed-in member,
+ * where their approval stands.
+ */
+function Status({ council, ref_: ref }: { council: Council; ref_: string }) {
+  const newest = council.versions[ref]?.at(-1);
+  if (!newest) {
+    return (
+      <p className="vstatus">
+        <span className="chip none">No version yet</span>
+      </p>
+    );
+  }
+  const accepted = council.accepted?.[ref];
+  const of = `of ${council.members}`;
+  const inReview = accepted?.number !== newest.number;
+  const mine = yours(council, ref);
+  return (
+    <p className="vstatus">
+      {accepted && (
+        <span className={accepted.forced ? "chip forced" : "chip accepted"}>
+          {accepted.forced ? "Accepted by an admin" : "Accepted"}: v{accepted.number} ·{" "}
+          {approving(council, ref, accepted.number)} {of}
+        </span>
+      )}
+      {inReview && (
+        <span className="chip">
+          In review: v{newest.number} · {approving(council, ref, newest.number)} {of}
+        </span>
+      )}
+      {council.you && (
+        <span className="you">
+          {mine === newest.number
+            ? `You approved v${mine}`
+            : mine
+              ? `Your approval is on v${mine}, an earlier version`
+              : inReview
+                ? "Waiting for you"
+                : null}
+        </span>
+      )}
+    </p>
+  );
+}
+
+/** One button that posts to the verse's ACTION (approve, withdraw). */
+function VerseAction({
+  csrf,
+  here,
+  action,
+  number,
+  label,
+  primary,
+}: {
+  csrf: string;
+  here: string;
+  action: "approve" | "withdraw";
+  number?: number;
+  label: string;
+  primary?: boolean;
+}) {
+  return (
+    <form method="post" action={`${here}${action}#approvals`}>
+      <input type="hidden" name="_csrf" value={csrf} />
+      {number !== undefined && <input type="hidden" name="number" value={number} />}
+      <button type="submit" className={primary ? "button primary" : "text-button"}>
+        {label}
+      </button>
+    </form>
+  );
+}
+
+/**
+ * Who approves what on a verse's page (#119): the accepted version and, when
+ * an admin forced it, their reason; each active member's approval; the
+ * member's approve and withdraw buttons; and the admin's form to accept a
+ * version without full approval. Plain forms, so it works without JavaScript.
+ */
+function Approvals({
+  versions,
+  council,
+  ref_: ref,
+  here,
+}: {
+  versions: Version[];
+  council: Council;
+  ref_: string;
+  here: string;
+}) {
+  const newest = versions.at(-1);
+  const accepted = council.accepted?.[ref];
+  const approvals = council.approvals?.[ref] ?? [];
+  const mine = yours(council, ref);
+  const { csrf, you } = council;
+  const refused = council.view?.refused;
+  return (
+    <section aria-labelledby="approvals" className="approvals">
+      <h2 id="approvals">Approvals</h2>
+      {refused && (
+        <p className="error" role="alert" id="refused">
+          {refused.error}
+        </p>
+      )}
+      {!newest ? (
+        <p className="note">Nothing to approve yet: the verse has no version.</p>
+      ) : (
+        <>
+          {accepted && (
+            <p className="notice">
+              v{accepted.number} was accepted{" "}
+              {accepted.forced
+                ? `by ${accepted.forced.by} without full approval`
+                : "by the whole council"}{" "}
+              on <time dateTime={accepted.at}>{SAVED_AT.format(new Date(accepted.at))} UTC</time>.
+              {accepted.forced && (
+                <>
+                  {" "}
+                  Reason: <q>{accepted.forced.reason}</q>
+                </>
+              )}
+            </p>
+          )}
+          <p>
+            A version is accepted when every active member approves it.{" "}
+            {approving(council, ref, newest.number)} of {council.members} approve v{newest.number},
+            the newest.
+          </p>
+          <ul className="roster">
+            {(council.roster ?? []).map((name) => {
+              const theirs = approvals.find((a) => a.member === name)?.number;
+              return (
+                <li key={name}>
+                  <span>{name}</span>
+                  <span className={theirs ? "yes" : undefined}>
+                    {theirs === undefined
+                      ? "Not yet"
+                      : theirs === newest.number
+                        ? `Approved v${theirs}`
+                        : `Approved v${theirs}, an earlier version`}
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+          {csrf && (
+            <div className="acts">
+              {mine !== newest.number && (
+                <VerseAction
+                  csrf={csrf}
+                  here={here}
+                  action="approve"
+                  number={newest.number}
+                  label={`Approve v${newest.number}`}
+                  primary
+                />
+              )}
+              {mine !== undefined && (
+                <VerseAction
+                  csrf={csrf}
+                  here={here}
+                  action="withdraw"
+                  label={`Withdraw your approval of v${mine}`}
+                />
+              )}
+            </div>
+          )}
+          {csrf && (
+            <p className="hint">To approve an earlier version, use its button in the history.</p>
+          )}
+          {csrf && you?.admin && (
+            <form
+              method="post"
+              action={`${here}accept#approvals`}
+              className="account-form panel force"
+            >
+              <input type="hidden" name="_csrf" value={csrf} />
+              <h3>Admin: accept without full approval</h3>
+              <p className="hint">
+                Makes the version the accepted text now. The reason is shown publicly on the verse.
+              </p>
+              <fieldset className="field roles">
+                <legend>Version</legend>
+                {[...versions].reverse().map((v) => (
+                  <label key={v.number}>
+                    <input
+                      type="radio"
+                      name="number"
+                      value={v.number}
+                      required
+                      defaultChecked={v.number === (refused?.number ?? newest.number)}
+                    />{" "}
+                    v{v.number}
+                  </label>
+                ))}
+              </fieldset>
+              <div className="field">
+                <label htmlFor="reason">Reason</label>
+                <textarea
+                  id="reason"
+                  name="reason"
+                  rows={3}
+                  required
+                  maxLength={MAX_REASON}
+                  aria-describedby={refused?.reason !== undefined ? "refused" : undefined}
+                  defaultValue={refused?.reason ?? ""}
+                />
+              </div>
+              <button type="submit" className="button">
+                Accept without full approval
+              </button>
+            </form>
+          )}
+        </>
+      )}
+    </section>
   );
 }
 
@@ -286,6 +525,12 @@ const SAVED_AT = new Intl.DateTimeFormat("en-US", {
   timeStyle: "short",
   timeZone: "UTC",
 });
+
+const Approvers = ({ names }: { names: string[] }) => (
+  <span className="approvers">
+    {names.length ? ` · approved by ${names.join(", ")}` : " · no approvals"}
+  </span>
+);
 
 /** "v2 by Anna, November 30, 2026 at 2:05 PM UTC" */
 const Byline = ({ version: v }: { version: Version }) => (
@@ -302,7 +547,7 @@ const Byline = ({ version: v }: { version: Version }) => (
 function Versions({
   verse,
   versions,
-  council: { csrf, view = {} },
+  council,
   here,
 }: {
   verse: StudyVerse;
@@ -311,6 +556,10 @@ function Versions({
   /** The verse page's own address. */
   here: string;
 }) {
+  const { csrf, view = {} } = council;
+  const mine = yours(council, verse.ref);
+  const approvers = (n: number) =>
+    (council.approvals?.[verse.ref] ?? []).filter((a) => a.number === n).map((a) => a.member);
   const newest = versions.at(-1);
   const find = (n: number | undefined) => versions.find((v) => v.number === n);
   const open = find(view.open);
@@ -420,6 +669,16 @@ function Versions({
                 <a href={`${here}?v=${v.number}#open-title`}>
                   <Byline version={v} />
                 </a>
+                <Approvers names={approvers(v.number)} />
+                {csrf && mine !== v.number && (
+                  <VerseAction
+                    csrf={csrf}
+                    here={here}
+                    action="approve"
+                    number={v.number}
+                    label={`Approve v${v.number}`}
+                  />
+                )}
               </li>
             ))}
           </ol>

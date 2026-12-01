@@ -8,7 +8,16 @@ import { countActiveMembers } from "../council/queries/review_sql.js";
 import { createUser } from "../council/queries/users_sql.js";
 import { skipWithoutCouncilDb, withRollback } from "../council/testing.js";
 import { fromExpressApp } from "./rest/application.js";
-import { reviewHandler, saveVersionHandler, type ReviewPages } from "./site.js";
+import { requireAdmin, requireMember } from "../council/auth.js";
+import { listAccepted, listApprovals } from "../council/queries/approvals_sql.js";
+import {
+  acceptHandler,
+  approveHandler,
+  reviewHandler,
+  saveVersionHandler,
+  withdrawHandler,
+  type ReviewPages,
+} from "./site.js";
 
 // A ref no real verse has, so the local database's own versions don't show.
 const REF = `test.${randomUUID()}`;
@@ -39,16 +48,20 @@ const pages: ReviewPages = {
 async function serve(
   council: pg.ClientBase | pg.Pool,
   run: (base: string) => Promise<void>,
-  memberId?: number
+  memberId?: number,
+  role: "member" | "admin" = "member"
 ) {
   const app = fromExpressApp(express(), { council: council as pg.Pool });
   app.use(express.urlencoded({ extended: false }), (_req, res, next) => {
-    res.locals.member = memberId ? { id: memberId, name: "versions", role: "member" } : null;
+    res.locals.member = memberId ? { id: memberId, name: "versions", role } : null;
     res.locals.csrf = "t";
     next();
   });
   app.get(["/review/:book/:chapter/", "/review/:book/:chapter/:verse/"], reviewHandler(pages));
   app.post("/review/:book/:chapter/:verse/", saveVersionHandler(pages));
+  app.post("/review/:book/:chapter/:verse/approve", requireMember, approveHandler(pages));
+  app.post("/review/:book/:chapter/:verse/withdraw", requireMember, withdrawHandler(pages));
+  app.post("/review/:book/:chapter/:verse/accept", ...requireAdmin, acceptHandler(pages));
   app.use(councilUnavailableHandler("production"));
   const server = await new Promise<ReturnType<typeof app.listen>>((resolve) => {
     const s = app.listen(0, "127.0.0.1", () => resolve(s));
@@ -120,6 +133,56 @@ describe("reviewHandler", () => {
           ).toBe(404);
         },
         user!.id
+      );
+    })
+  );
+
+  it.skipIf(skipWithoutCouncilDb)("approves, withdraws and forces acceptance from forms", () =>
+    withRollback(async (db) => {
+      const user = async (role: "member" | "admin") =>
+        (await createUser(db, {
+          displayName: `approvals-${randomUUID()}`,
+          passwordHash: "x",
+          role,
+        }))!.id;
+      const [admin, member] = [await user("admin"), await user("member")];
+      const post = (base: string, action: string, form: Record<string, string>) =>
+        fetch(`${base}/review/genesis/31/1/${action}`, {
+          method: "POST",
+          redirect: "manual",
+          body: new URLSearchParams(form),
+        });
+      await serve(
+        db,
+        async (base) => {
+          await post(base, "", { text: "In the beginning" });
+          const approved = await post(base, "approve", { number: "1" });
+          expect(approved.status).toBe(303);
+          expect(approved.headers.get("location")).toBe("/review/genesis/31/1/#approvals");
+          expect((await listApprovals(db, { refs: [REF] })).map((a) => a.number)).toEqual([1]);
+          const missing = await post(base, "approve", { number: "7" });
+          expect(missing.status).toBe(400);
+          expect(await missing.text()).toContain("This verse has no v7 to approve.");
+          expect((await post(base, "withdraw", {})).status).toBe(303);
+          expect(await listApprovals(db, { refs: [REF] })).toEqual([]);
+          // Only an admin can force acceptance.
+          expect((await post(base, "accept", { number: "1", reason: "x" })).status).toBe(403);
+        },
+        member
+      );
+      await serve(
+        db,
+        async (base) => {
+          const noReason = await post(base, "accept", { number: "1", reason: "  " });
+          expect(noReason.status).toBe(400);
+          expect(await noReason.text()).toContain("Give the reason");
+          expect((await post(base, "accept", { number: "1", reason: "Away." })).status).toBe(303);
+          expect((await post(base, "accept", { number: "1", reason: "Again." })).status).toBe(409);
+          const [row] = await listAccepted(db, { refs: [REF] });
+          expect([row?.number, row?.reason]).toEqual([1, "Away."]);
+        },
+        admin,
+        "admin"
       );
     })
   );

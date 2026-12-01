@@ -5,7 +5,7 @@ import { registerController } from "./lib/rest/controller.js";
 import { fromExpressApp } from "./lib/rest/application.js";
 import IndexController from "./controllers/index.js";
 import { accountsRouter } from "./council/accounts.js";
-import { councilAuth, requireMember } from "./council/auth.js";
+import { councilAuth, requireAdmin, requireMember } from "./council/auth.js";
 import { membersRouter } from "./council/members.js";
 import { newThreadHandler, threadHandler } from "./council/threads.js";
 import { councilPool, councilUnavailableHandler, START_HINT } from "./council/db.js";
@@ -16,6 +16,9 @@ import {
   loadSearch,
   reviewHandler,
   saveVersionHandler,
+  approveHandler,
+  withdrawHandler,
+  acceptHandler,
   searchHandler,
   siteHandler,
 } from "./lib/site.js";
@@ -56,6 +59,9 @@ async function main() {
   app.post("/review/:book/:chapter/:verse/", requireMember, saveVersionHandler(review));
   app.post("/review/:book/:chapter/:verse/threads/", requireMember, newThreadHandler(review));
   app.post("/review/:book/:chapter/:verse/threads/:thread/", requireMember, threadHandler(review));
+  app.post("/review/:book/:chapter/:verse/approve", requireMember, approveHandler(review));
+  app.post("/review/:book/:chapter/:verse/withdraw", requireMember, withdrawHandler(review));
+  app.post("/review/:book/:chapter/:verse/accept", ...requireAdmin, acceptHandler(review));
   app.use(siteHandler());
   app.use(councilUnavailableHandler(config.nodeEnv));
 

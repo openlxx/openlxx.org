@@ -40,8 +40,15 @@ describe("council members page", () => {
     members: {
       csrf: "t0ken",
       members: [
-        { id: 1, name: "Anna", role: "admin", active: true, lastSeen: "2026-11-30T12:00:00Z" },
-        { id: 2, name: "Felix", role: "member", active: false, lastSeen: null },
+        {
+          id: 1,
+          name: "Anna",
+          role: "admin",
+          active: true,
+          lastSeen: "2026-11-30T12:00:00Z",
+          waiting: 3,
+        },
+        { id: 2, name: "Felix", role: "member", active: false, lastSeen: null, waiting: null },
       ],
       invites: [
         {
@@ -66,6 +73,9 @@ describe("council members page", () => {
     expect(html).not.toContain("/review/members/2/reset");
     expect(html).toContain('action="/review/members/invites/7/revoke"');
     expect(html).toContain("Dec 7, 2026");
+    expect(html).toContain("Waiting on them");
+    expect(html).toContain(">3 verses</td>");
+    expect(html).toContain(">Not counted</td>");
     expect(html).toMatch(/readonly="".*value="https:\/\/openlxx.org\/review\/reset\/abc"/);
     expect(html.match(/name="_csrf" value="t0ken"/g)).toHaveLength(6);
     expect(html).toMatch(/1<!-- --> active <!-- -->member<!-- -->\./);
