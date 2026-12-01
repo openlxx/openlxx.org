@@ -1624,6 +1624,20 @@ mark {
     border-color: var(--rule);
   }
 }
+/* With the script (council.ts): a thread pointed at or focused, and its words. */
+.threaded.lit,
+.w.threaded.lit {
+  background: var(--pointed);
+}
+.thread.lit {
+  border-color: var(--accent);
+}
+.selection-bar {
+  margin: var(--space-1) 0 0;
+}
+.new-link .button {
+  margin-top: var(--space-1);
+}
 .thread-count {
   margin: 0.25rem 0 0;
   font-family: var(--sans);

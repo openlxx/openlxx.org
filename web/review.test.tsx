@@ -283,25 +283,37 @@ describe("review pages", () => {
           layer: "verse",
           resolved: { by: "Basil", at },
         }),
+        thread(8, { layer: "readable", version: 2, first: 5, last: 5, quote: "created" }),
       ],
     };
     const council = { members: 2, versions, threads };
     const signedOut = page({ chapter: gen, verse: "1", council: { ...council, view: {} } });
-    expect(signedOut).toContain(`<a class="w threaded" href="#thread-2">`);
+    expect(signedOut).toContain(
+      `<a class="w threaded" href="#thread-2" data-threads="2" data-s="${w1!.n}" data-e="${w1!.n}">`
+    );
+    // The hooks a text selection is read from (council.ts).
+    expect(signedOut).toContain('<div class="words" lang="grc" data-layer="greek">');
+    expect(signedOut).toContain('<dd data-layer="literal">');
+    expect(signedOut).toContain('<dd data-layer="readable" data-version="2">');
     expect(signedOut).not.toContain(`href="#thread-3"`);
     expect(signedOut).toContain(
       "The words have changed since this thread was started. It quotes them as they were."
     );
     expect(signedOut).toContain('<q lang="grc">λόγος</q>');
-    expect(signedOut).toContain(`<a class="threaded" href="#thread-4">${seg.text}</a>`);
-    expect(signedOut).toContain('<a class="threaded" href="#thread-6">created</a>');
+    expect(signedOut).toContain(
+      `<a class="threaded" href="#thread-4" data-threads="4"><span data-s="${seg.ns[0]}" data-e="${seg.ns.at(-1)}">${seg.text}</span></a>`
+    );
+    // Two threads on one word: the link goes to the list and says how many.
+    expect(signedOut).toContain(
+      '<a class="threaded" href="#threads" data-threads="6 8"><span data-s="5" data-e="5">created</span><span class="visually-hidden"> (2 threads)</span></a>'
+    );
     expect(signedOut).not.toContain('href="#thread-5"');
     expect(signedOut).toContain("On v1; the newest is v2.");
     expect(signedOut).toContain("The readable v1: <q>God made</q>");
     expect(signedOut).toContain("Comment 1 &lt;script&gt;");
     expect(signedOut).toMatch(/<details id="thread-7" class="thread">/);
     expect(signedOut).toContain("Resolved by Basil");
-    expect(signedOut).toContain("6 open threads");
+    expect(signedOut).toContain("7 open threads");
     expect(signedOut).not.toContain(`method="post"`);
     expect(signedOut).toContain("to start or reply to a thread");
 
@@ -313,7 +325,14 @@ describe("review pages", () => {
       council: { ...council, csrf: "t", view: { layer: "greek" } },
     });
     expect(member).toContain('action="/review/genesis/1/1/threads/2/"');
-    expect(member).toContain("Resolve this thread");
+    // Each thread's reply and resolve are told apart by name.
+    expect(member).toContain(
+      'Resolve this thread<span class="visually-hidden">: The Greek: <q lang="grc">'
+    );
+    expect(member).toContain(
+      'Reply<span class="visually-hidden">: The whole verse, started by Anna</span></button>'
+    );
+    expect(member).toContain('class="account-form thread-form new-thread"');
     expect(member).toContain("Reopen this thread");
     expect(member).toContain('action="/review/genesis/1/1/threads/"');
     expect(member).toContain('<input type="hidden" name="layer" value="greek"/>');
@@ -334,7 +353,7 @@ describe("review pages", () => {
     // The chapter: marks link to the verse's page, and the count.
     const html = page({ chapter: gen, council });
     expect(html).toContain('href="/review/genesis/1/1/#thread-2"');
-    expect(html).toContain('<a href="/review/genesis/1/1/#threads">6 open threads</a>');
+    expect(html).toContain('<a href="/review/genesis/1/1/#threads">7 open threads</a>');
   });
 
   it("answers null for a chapter that is not there", async () => {

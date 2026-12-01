@@ -20,7 +20,8 @@ import {
   type Version,
   MAX_COMMENT,
 } from "./page";
-import { locate, units, type Layer } from "../../src/council/anchors";
+import { Fragment, type ReactNode } from "react";
+import { locate, units, type Layer, type Unit } from "../../src/council/anchors";
 import { diffWords } from "./diff";
 import { Crumbs, names } from "./Reading";
 import { GreekWords } from "./Study";
@@ -147,9 +148,8 @@ function placed(t: Thread, verse: StudyVerse, versions: Version[]) {
 }
 
 /**
- * The open thread on each of a layer's units (src/council/anchors.ts), if
- * any: the first, when several are. A readable thread marks only its own
- * version, READABLE.
+ * The open threads on each of a layer's units (src/council/anchors.ts). A
+ * readable thread marks only its own version, READABLE.
  */
 function marks(
   layer: Layer,
@@ -157,7 +157,7 @@ function marks(
   threads: Thread[],
   versions: Version[],
   readable?: Version
-): (Thread | undefined)[] {
+): Thread[][] {
   const on = threads.flatMap((t) => {
     const at =
       !t.resolved && t.layer === layer && t.version === readable?.number
@@ -165,12 +165,60 @@ function marks(
         : null;
     return at ? [{ t, at }] : [];
   });
-  return units(layer, verse, readable?.text).map(
-    (_, i) => on.find(({ at }) => at.start <= i && i <= at.end)?.t
+  return units(layer, verse, readable?.text).map((_, i) =>
+    on.filter(({ at }) => at.start <= i && i <= at.end).map(({ t }) => t)
   );
 }
 
-/** An English layer's words, each run with an open thread a link to it on the verse's page, PAGE. */
+/**
+ * The link from words to the threads on them, on the verse's page, PAGE: to
+ * the thread, or to the list when there are several. data-threads lets the
+ * script (council.ts) light up a thread's words and the reverse.
+ */
+function ThreadLink({
+  threads,
+  page,
+  className,
+  n,
+  children,
+}: {
+  threads: Thread[];
+  page: string;
+  className: string;
+  /** A Greek word's n: the link is the word (UnitText). */
+  n?: number;
+  children: ReactNode;
+}) {
+  const many = threads.length > 1;
+  return (
+    <a
+      className={className}
+      href={`${page}#${many ? "threads" : `thread-${threads[0]!.id}`}`}
+      data-threads={threads.map((t) => t.id).join(" ")}
+      data-s={n}
+      data-e={n}
+    >
+      {children}
+      {many && <span className="visually-hidden"> ({threads.length} threads)</span>}
+    </a>
+  );
+}
+
+/**
+ * A unit a range can start or end on, with its first and last number for the
+ * script that turns a text selection into a range (council.ts); a supplied
+ * literal word, which has none, is plain text.
+ */
+const UnitText = ({ u }: { u: Unit }) =>
+  u.ns.length ? (
+    <span data-s={u.ns[0]} data-e={u.ns.at(-1)}>
+      {u.text}
+    </span>
+  ) : (
+    <>{u.text}</>
+  );
+
+/** An English layer's words, each run with open threads a link to them on the verse's page, PAGE. */
 function Marked({
   layer,
   verse,
@@ -187,27 +235,36 @@ function Marked({
   page: string;
 }) {
   const on = marks(layer, verse, threads, versions, readable);
-  const parts = units(layer, verse, readable?.text).reduce<{ text: string; thread?: Thread }[]>(
+  const ids = (i: number) => on[i]!.map((t) => t.id).join(" ");
+  const runs = units(layer, verse, readable?.text).reduce<{ units: Unit[]; threads: Thread[] }[]>(
     (acc, u, i) => {
       const last = acc.at(-1);
-      return last && on[i] === on[i - 1]
-        ? [...acc.slice(0, -1), { ...last, text: `${last.text} ${u.text}` }]
-        : [...acc, { text: u.text, thread: on[i] }];
+      return last && ids(i) === ids(i - 1)
+        ? [...acc.slice(0, -1), { ...last, units: [...last.units, u] }]
+        : [...acc, { units: [u], threads: on[i]! }];
     },
     []
   );
-  return parts.map((p, i) => (
-    <span key={i}>
-      {i > 0 && " "}
-      {p.thread ? (
-        <a className="threaded" href={`${page}#thread-${p.thread.id}`}>
-          {p.text}
-        </a>
-      ) : (
-        p.text
-      )}
-    </span>
-  ));
+  return runs.map((r, i) => {
+    const words = r.units.map((u, j) => (
+      <Fragment key={j}>
+        {j > 0 && " "}
+        <UnitText u={u} />
+      </Fragment>
+    ));
+    return (
+      <span key={i}>
+        {i > 0 && " "}
+        {r.threads.length ? (
+          <ThreadLink className="threaded" threads={r.threads} page={page}>
+            {words}
+          </ThreadLink>
+        ) : (
+          words
+        )}
+      </span>
+    );
+  });
 }
 
 const openCount = (n: number) => `${n} open ${n === 1 ? "thread" : "threads"}`;
@@ -255,21 +312,26 @@ function ReviewVerse({
       <div className="vbody">
         <GreekWords
           verse={verse}
-          word={(_w, i, text) => {
-            const t = greek[i];
-            return t ? (
-              <a className="w threaded" href={`${page}#thread-${t.id}`}>
+          layer="greek"
+          word={(w, i, text) =>
+            greek[i]!.length ? (
+              <ThreadLink className="w threaded" threads={greek[i]!} page={page} n={w.n}>
                 {text}
-              </a>
+              </ThreadLink>
             ) : (
-              <span className="w">{text}</span>
-            );
-          }}
+              <span className="w" data-s={w.n} data-e={w.n}>
+                {text}
+              </span>
+            )
+          }
         />
         <dl className="layers">
           <div>
             <dt>Literal</dt>
-            <dd className={verse.english === null ? "missing" : undefined}>
+            <dd
+              className={verse.english === null ? "missing" : undefined}
+              data-layer={verse.segments.length ? "literal" : undefined}
+            >
               {verse.english === null ? (
                 "Not yet translated."
               ) : verse.segments.length ? (
@@ -281,7 +343,11 @@ function ReviewVerse({
           </div>
           <div>
             <dt>Readable{newest && ` v${newest.number}`}</dt>
-            <dd className={!newest && verse.readable === null ? "missing" : undefined}>
+            <dd
+              className={!newest && verse.readable === null ? "missing" : undefined}
+              data-layer={newest ? "readable" : undefined}
+              data-version={newest?.number}
+            >
               {newest ? (
                 <Marked layer="readable" readable={newest} {...marked} />
               ) : (
@@ -776,6 +842,12 @@ function ThreadBody({
   const refused = view.comment?.thread === t.id ? view.comment : undefined;
   const action = `${here}threads/${t.id}/`;
   const id = `reply-${t.id}`;
+  // Each thread's reply and resolve have their own names, as Members.tsx does.
+  const which = (
+    <span className="visually-hidden">
+      : <ThreadTitle thread={t} />, started by {t.by}
+    </span>
+  );
   return (
     <>
       {t.layer === "readable" && newest && t.version !== newest.number && (
@@ -809,7 +881,10 @@ function ThreadBody({
           <form method="post" action={action} className="account-form thread-form">
             <input type="hidden" name="_csrf" value={csrf} />
             <div className="field">
-              <label htmlFor={id}>Reply</label>
+              <label htmlFor={id}>
+                Reply
+                {which}
+              </label>
               <textarea
                 id={id}
                 name="body"
@@ -828,6 +903,7 @@ function ThreadBody({
             )}
             <button type="submit" className="button primary">
               Reply
+              {which}
             </button>
           </form>
           <form method="post" action={action} className="resolve-form">
@@ -835,6 +911,7 @@ function ThreadBody({
             <input type="hidden" name="resolve" value={t.resolved ? "0" : "1"} />
             <button type="submit" className="button">
               {t.resolved ? "Reopen this thread" : "Resolve this thread"}
+              {which}
             </button>
           </form>
         </>
@@ -928,7 +1005,11 @@ function Threads({
             </button>
           </form>
           {offered(layer) ? (
-            <form method="post" action={`${here}threads/`} className="account-form thread-form">
+            <form
+              method="post"
+              action={`${here}threads/`}
+              className="account-form thread-form new-thread"
+            >
               <input type="hidden" name="_csrf" value={csrf} />
               <input type="hidden" name="layer" value={layer} />
               {layer === "readable" && (
