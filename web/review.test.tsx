@@ -8,6 +8,7 @@ import { openReview, type ReviewBook, type ReviewChapter } from "./review.js";
 import { App } from "./src/App.js";
 import {
   ACCOUNT,
+  ATTENTION,
   MEMBERS,
   reviewHref,
   SIGN_IN,
@@ -115,10 +116,16 @@ describe("review pages", () => {
     expect(html).toContain('href="/review/esther/b/"');
   });
 
-  it("links prev and next across books to their reviews", async () => {
+  it("links prev and next across books to their reviews, and back to the text", async () => {
     const gen = (await chapter("genesis", "50"))!;
     expect(gen.next?.href).toBe("/review/exodus/1/");
     expect(gen.prev?.href).toBe("/review/genesis/49/");
+    const html = page({
+      chapter: gen,
+      council: { members: 0, versions: {}, approvals: {}, accepted: {} },
+    });
+    expect(html).toContain('<a rel="next" href="/review/exodus/1/">');
+    expect(html).toContain('<a href="/read/genesis/50/">Read this chapter</a>');
   });
 
   it("shows a verse's versions, the edit form for a member and a comparison", async () => {
@@ -355,6 +362,7 @@ describe("progress pages", () => {
     expect(admin).not.toContain(SIGN_IN);
     expect(admin).toContain(`href="${ACCOUNT}"`);
     expect(admin).toContain(`href="${MEMBERS}"`);
+    expect(admin).toContain(`<a href="${ATTENTION}">Needs attention</a>`);
     expect(render(hub, { name: "m", admin: false })).not.toContain(MEMBERS);
   });
 

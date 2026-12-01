@@ -6,6 +6,7 @@ import {
   MEMBERS,
   LISTEN,
   READ,
+  REVIEW,
   SEARCH,
   SIGN_IN,
   STUDY,
@@ -61,6 +62,9 @@ export function Layout({ children, viewer }: { children: ReactNode; viewer?: Vie
             </li>
             <li>
               <a href={LINKS.data}>Data</a>
+            </li>
+            <li>
+              <a href={REVIEW}>Review</a>
             </li>
             <li>
               <a href={LINKS.repo}>GitHub</a>

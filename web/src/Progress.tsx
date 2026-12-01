@@ -1,8 +1,10 @@
 // The council's progress (#122): /review/ by book, /review/<slug>/ by
 // chapter, counted by the server from the council database. /review/ is also
-// the council's way in: sign in, your account and, for admins, Members.
+// the council's way in: sign in, needs attention, your account and, for
+// admins, Members.
 import {
   ACCOUNT,
+  ATTENTION,
   chapterTitle,
   MEMBERS,
   REVIEW,
@@ -52,6 +54,8 @@ export function ProgressPage({
         <p className="edition">
           {viewer ? (
             <>
+              <a href={ATTENTION}>Needs attention</a>
+              {" · "}
               <a href={ACCOUNT}>Your account</a>
               {viewer.admin && (
                 <>

@@ -8,6 +8,7 @@ import {
   CONCORDANCE,
   isTitle,
   READ,
+  reviewHref,
   STUDY,
   studyHref,
   type Book,
@@ -202,6 +203,8 @@ export function ChapterPage({ chapter }: { chapter: Chapter }) {
       )}
       <p className="edition">
         <a href={studyHref(chapter.book.slug, chapter.label)}>Study this chapter word by word</a>
+        {" · "}
+        <a href={reviewHref(chapter.book.slug, chapter.label)}>See the council's review</a>
       </p>
       <Options
         greek

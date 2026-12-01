@@ -14,6 +14,8 @@ const join: Page = {
   },
 };
 
+const CRUMB = '<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/review/">Review</a>';
+
 describe("council account pages", () => {
   it("draws the join form as a plain post with its CSRF token and the CC0 agreement", () => {
     const html = renderToString(<App page={join} viewer={null} />);
@@ -23,6 +25,7 @@ describe("council account pages", () => {
     expect(html).toMatch(/type="password" autoComplete="new-password" required="" minLength="12"/);
     expect(html).toContain('role="alert">Choose a display name.');
     expect(html).toContain("Anna invited you");
+    expect(html).toContain(CRUMB);
   });
 
   it("shows the sign-in link when signed out, the name when signed in, and neither when prerendered", () => {
@@ -65,6 +68,7 @@ describe("council members page", () => {
 
   it("draws each action as a plain post with its CSRF token, and the new link once", () => {
     const html = renderToString(<App page={page} viewer={{ name: "Anna", admin: true }} />);
+    expect(html).toContain(CRUMB);
     expect(html).toContain('href="/review/members/">Members</a>');
     expect(html).toContain('<form method="post" action="/review/members/1/reset">');
     expect(html).toContain('name="change" value="make-member"');

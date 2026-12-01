@@ -3,7 +3,8 @@
 // (src/council/members.ts); nothing hydrates. A new link is shown once, in
 // the answer to the form that made it.
 import type { Members, Role } from "./page";
-import { MEMBERS } from "./page";
+import { MEMBERS, REVIEW } from "./page";
+import { Crumbs } from "./Reading";
 
 const Csrf = ({ token }: { token: string }) => <input type="hidden" name="_csrf" value={token} />;
 
@@ -77,6 +78,7 @@ export function MembersPage({ members: m }: { members: Members }) {
   const active = m.members.filter((x) => x.active).length;
   return (
     <div className="reading members">
+      <Crumbs root={{ href: REVIEW, label: "Review" }} />
       <h1>Members</h1>
       <p className="lede">
         {active} active {active === 1 ? "member" : "members"}. A verse is accepted when every active
