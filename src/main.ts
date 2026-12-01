@@ -7,7 +7,15 @@ import IndexController from "./controllers/index.js";
 import { accountsRouter } from "./council/accounts.js";
 import { councilAuth } from "./council/auth.js";
 import { councilPool, councilUnavailableHandler, START_HINT } from "./council/db.js";
-import { audioHandler, loadPages, loadSearch, searchHandler, siteHandler } from "./lib/site.js";
+import {
+  audioHandler,
+  loadPages,
+  loadReview,
+  loadSearch,
+  reviewHandler,
+  searchHandler,
+  siteHandler,
+} from "./lib/site.js";
 
 async function main() {
   const config = loadConfig();
@@ -38,6 +46,10 @@ async function main() {
   // The review council (#89): every /review/ route has the member and a CSRF check.
   app.use("/review", councilAuth());
   app.use("/review", accountsRouter({ render: await loadPages() }));
+  app.get(
+    ["/review/:book/:chapter/", "/review/:book/:chapter/:verse/"],
+    reviewHandler(await loadReview())
+  );
   app.use(siteHandler());
   app.use(councilUnavailableHandler(config.nodeEnv));
 

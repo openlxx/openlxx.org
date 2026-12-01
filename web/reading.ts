@@ -13,7 +13,7 @@ import {
   type Line,
 } from "./src/page.js";
 
-interface BookRow {
+export interface BookRow {
   id: string;
   slug: string;
   english: string;
@@ -22,7 +22,7 @@ interface BookRow {
   notes: string | null;
 }
 
-interface VerseRow {
+export interface VerseRow {
   book: string;
   chapter: string;
   verse: string;
@@ -34,6 +34,18 @@ interface VerseRow {
   lines?: string | null;
 }
 
+/** The Old Testament's books, in order, as assemble() takes them. */
+export const BOOK_ROWS =
+  "SELECT id, slug, english, greek, role, notes FROM books WHERE testament = 'OT' ORDER BY ord";
+
+/** The verse rows assemble() takes, without their WHERE and ORDER BY. */
+export const VERSE_ROWS = `SELECT v.book, CAST(v.chapter AS TEXT) AS chapter, v.verse, v.greek, t.text AS english, r.text AS readable, t.status,
+       (SELECT group_concat(l.n || ' ' || l.kind, ',') FROM verse_lines l WHERE l.ref = v.ref) AS lines
+  FROM verses v
+  JOIN books b ON b.id = v.book AND b.testament = 'OT'
+  LEFT JOIN translation t ON t.ref = v.ref AND t.layer = 'literal'
+  LEFT JOIN translation r ON r.ref = v.ref AND r.layer = 'readable'`;
+
 export async function readReading(path: string): Promise<{ books: Book[]; chapters: Chapter[] }> {
   const db = await sqlite.open({
     filename: path,
@@ -41,18 +53,8 @@ export async function readReading(path: string): Promise<{ books: Book[]; chapte
     mode: sqlite3.OPEN_READONLY,
   });
   try {
-    const bookRows = await db.all<BookRow[]>(
-      "SELECT id, slug, english, greek, role, notes FROM books WHERE testament = 'OT' ORDER BY ord"
-    );
-    const verseRows = await db.all<VerseRow[]>(
-      `SELECT v.book, CAST(v.chapter AS TEXT) AS chapter, v.verse, v.greek, t.text AS english, r.text AS readable, t.status,
-              (SELECT group_concat(l.n || ' ' || l.kind, ',') FROM verse_lines l WHERE l.ref = v.ref) AS lines
-       FROM verses v
-       JOIN books b ON b.id = v.book AND b.testament = 'OT'
-       LEFT JOIN translation t ON t.ref = v.ref AND t.layer = 'literal'
-       LEFT JOIN translation r ON r.ref = v.ref AND r.layer = 'readable'
-       ORDER BY v.id`
-    );
+    const bookRows = await db.all<BookRow[]>(BOOK_ROWS);
+    const verseRows = await db.all<VerseRow[]>(`${VERSE_ROWS} ORDER BY v.id`);
     return assemble(bookRows, verseRows);
   } finally {
     await db.close();
