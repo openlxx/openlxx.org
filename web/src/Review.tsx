@@ -4,6 +4,7 @@
 // their glosses, as on /study/, and both English layers. Public and read-only:
 // the forms come with versions (#118), approvals (#119) and threads (#120).
 import {
+  chapterHref,
   isTitle,
   reviewHref,
   STUDY,
@@ -66,6 +67,7 @@ export function ReviewPage({ review }: { review: Review }) {
               council={council}
               href={`${chapterReview}#${one.anchor}`}
               label={`Verse ${one.verse} in ${chapter.title}`}
+              read={`${chapterHref(slug, chapter.label)}#${one.anchor}`}
             />
           </div>
           <Threads
@@ -102,6 +104,7 @@ export function ReviewPage({ review }: { review: Review }) {
                   council={council}
                   href={reviewHref(slug, chapter.label, item.verse)}
                   label={`Open verse ${item.verse}`}
+                  read={`${chapterHref(slug, chapter.label)}#${item.anchor}`}
                 />
               ) : (
                 <p className="interruption" key={i}>
@@ -221,6 +224,7 @@ function ReviewVerse({
   council,
   href,
   label,
+  read,
 }: {
   verse: StudyVerse;
   /** The council's readable versions: the newest is shown in place of the published readable text. */
@@ -232,6 +236,8 @@ function ReviewVerse({
   href: string;
   /** The link's accessible name: where it goes. */
   label: string;
+  /** The verse on /read/, where its accepted text is published (#123). */
+  read: string;
 }) {
   const newest = versions.at(-1);
   const open = threads.filter((t) => !t.resolved).length;
@@ -287,7 +293,7 @@ function ReviewVerse({
             <a href={`${page}#threads`}>{openCount(open)}</a>
           </p>
         )}
-        <Status council={council} ref_={verse.ref} />
+        <Status council={council} ref_={verse.ref} read={read} />
       </div>
     </div>
   );
@@ -303,10 +309,11 @@ const yours = (council: Council, ref: string) =>
 
 /**
  * A verse's status (#119): no version yet; in review, k of n approving the
- * newest version; accepted; or accepted by an admin. For a signed-in member,
+ * newest version; accepted; or accepted by an admin, with a link to the
+ * verse on /read/, where the accepted text shows (#123). For a signed-in member,
  * where their approval stands.
  */
-function Status({ council, ref_: ref }: { council: Council; ref_: string }) {
+function Status({ council, ref_: ref, read }: { council: Council; ref_: string; read: string }) {
   const newest = council.versions[ref]?.at(-1);
   if (!newest) {
     return (
@@ -327,6 +334,7 @@ function Status({ council, ref_: ref }: { council: Council; ref_: string }) {
           {approving(council, ref, accepted.number)} {of}
         </span>
       )}
+      {accepted && <a href={read}>Published on /read/</a>}
       {inReview && (
         <span className="chip">
           In review: v{newest.number} · {approving(council, ref, newest.number)} {of}
