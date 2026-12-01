@@ -344,6 +344,19 @@ CERTBOT_EMAIL ?=
 # certbot only rewrites the renewal config when it actually issues.
 CERTBOT_FORCE ?=
 
+# The council database settings the service reads. CD writes them on every
+# deploy from the DB_CONNECTION_STRING and DB_CA_CERTIFICATE repository
+# secrets (deploy/secrets); /etc/$(SERVICE_NAME)/$(SERVICE_NAME).env stays
+# hand-edited. DB_SECRETS is the directory CD hands over, holding
+# connection-string and ca.crt; without it the installed files are kept.
+DB_ENV_FILE ?= /etc/$(SERVICE_NAME)/database.env
+DB_CA_FILE ?= /etc/$(SERVICE_NAME)/db-ca.crt
+DB_SECRETS ?=
+# Prefixes a command with the installed settings as environment variables,
+# never arguments. The env file is root's, so it is read through sudo.
+WITH_DB = DB_CONNECTION_STRING="$$($(SUDO) sed -n 's/^DB_CONNECTION_STRING=//p' $(DB_ENV_FILE) 2>/dev/null)" \
+	DB_CA_CERTIFICATE=$(DB_CA_FILE)
+
 # Substitutes the @PLACEHOLDER@ tokens in the etc/ templates.
 RENDER = sed \
 	-e 's|@SERVICE_NAME@|$(SERVICE_NAME)|g' \
@@ -356,6 +369,7 @@ RENDER = sed \
 	-e 's|@NODE_BIN@|$(NODE_BIN)|g' \
 	-e 's|@EXE@|$(patsubst ./%,%,$(EXE))|g' \
 	-e 's|@STATE_DIR@|$(STATE_DIR)|g' \
+	-e 's|@DB_ENV_FILE@|$(DB_ENV_FILE)|g' \
 	-e 's|@ACME_WEBROOT@|$(ACME_WEBROOT)|g' \
 	-e 's|@CERT_DIR@|$(CERT_DIR)|g'
 
@@ -368,7 +382,7 @@ deploy: deploy/pull ## Deploy on this host: sync, install Node, check, build, re
 	$(MAKE) -C $(DEPLOY_DIR) deploy/release
 
 .PHONY: deploy/release
-deploy/release: deploy/doctor deploy/build deploy/nginx deploy/systemd deploy/tls-auto ## Check, build, install configs and certificates, without syncing
+deploy/release: deploy/secrets deploy/deps deploy/doctor deploy/build deploy/nginx deploy/systemd deploy/tls-auto ## Install secrets and dependencies, check, build, migrate, install configs and certificates, without syncing
 	echo "Deployed $(SERVICE_NAME) from $$(git -C $(DEPLOY_DIR) rev-parse --short HEAD)"
 
 .PHONY: deploy/pull
@@ -388,6 +402,43 @@ deploy/pull: ## Clone the repo if missing, otherwise reset it to origin/$(DEPLOY
 		mkdir -p $(DEPLOY_DIR) 2>/dev/null || $(SUDO) install -d -o $(DEPLOY_USER) $(DEPLOY_DIR)
 		git clone --branch $(DEPLOY_BRANCH) $(REPO_URL) $(DEPLOY_DIR)
 	fi
+
+.PHONY: deploy/secrets
+deploy/secrets: ## Install the council database secrets CD hands over (DB_SECRETS=<dir>) into /etc
+	if [ -z "$(DB_SECRETS)" ]; then
+		echo "db: no secrets handed over; keeping $(DB_ENV_FILE) and $(DB_CA_FILE) as they are"
+		exit 0
+	fi
+	connection="$$(cat "$(DB_SECRETS)/connection-string")"
+	if [ -z "$$connection" ] || ! grep -q -- '-----BEGIN CERTIFICATE-----' "$(DB_SECRETS)/ca.crt"; then
+		echo "db: the DB_CONNECTION_STRING or DB_CA_CERTIFICATE secret is empty; keeping the installed files"
+		exit 0
+	fi
+	# systemd reads the env file itself: one line, no quoting. Refuse what a
+	# URL never holds raw rather than write a file systemd misreads.
+	if [[ "$$connection" =~ [[:space:]\"\'\\] ]]; then
+		echo "db: DB_CONNECTION_STRING holds whitespace, a quote or a backslash; percent-encode it in the URL and update the secret" >&2
+		exit 1
+	fi
+	staged="$$(mktemp)"
+	trap 'rm -f "$$staged"' EXIT
+	printf 'DB_CONNECTION_STRING=%s\nDB_CA_CERTIFICATE=%s\n' "$$connection" "$(DB_CA_FILE)" > "$$staged"
+	$(SUDO) install -D -o root -g root -m 0600 "$$staged" $(DB_ENV_FILE)
+	# A CA certificate is public, and the service user reads it.
+	$(SUDO) install -D -o root -g root -m 0644 "$(DB_SECRETS)/ca.crt" $(DB_CA_FILE)
+	echo "db: installed $(DB_ENV_FILE) and $(DB_CA_FILE)"
+
+.PHONY: deploy/deps
+deploy/deps: ## Install the exact dependencies (npm ci)
+	$(JS_EXEC) ci
+
+.PHONY: deploy/db
+deploy/db: ## Apply the council database migrations with the installed settings, then check it
+	if ! $(WITH_DB) $(JS_EXEC) run --silent council:db -- migrate; then
+		echo "db: the migration failed, so the old build keeps serving. Run 'make deploy/doctor' on the server for the fix." >&2
+		exit 1
+	fi
+	$(WITH_DB) $(JS_EXEC) run --silent council:db -- doctor
 
 .PHONY: deploy/node
 deploy/node: ## Install the .nvmrc Node version via nvm
@@ -416,8 +467,7 @@ DEPLOY_STAGE ?= ./tmp/build
 DEPLOY_HEAP ?= 512
 
 .PHONY: deploy/build
-deploy/build: ## Install exact dependencies, then build the database and site into DEPLOY_STAGE and swap it in
-	$(JS_EXEC) ci
+deploy/build: ## Build the database and site into DEPLOY_STAGE, migrate the council database, then swap the build in
 	rm -rf $(DEPLOY_STAGE) $(DEPLOY_STAGE).old
 	mkdir -p $(DEPLOY_STAGE)/gsb
 	# A hard link to the live database lets make skip the rebuild when no input
@@ -427,6 +477,9 @@ deploy/build: ## Install exact dependencies, then build the database and site in
 	export NODE_OPTIONS="--max-old-space-size=$(DEPLOY_HEAP)"
 	$(MAKE) gsb/db GSB_DB=$(DEPLOY_STAGE)/gsb/gsb.sqlite
 	BUILD_DIR=$(DEPLOY_STAGE) $(JS_EXEC) run build
+	# Migrate only once the build succeeded, and swap only once migrated: a
+	# failure in either leaves the old build serving.
+	$(MAKE) deploy/db
 	# Two renames: the site is without build/ only between them.
 	if [ -d ./build ]; then mv ./build $(DEPLOY_STAGE).old; fi
 	mv $(DEPLOY_STAGE) ./build
@@ -599,6 +652,20 @@ deploy/doctor: ## Check that this host can be deployed to
 		"run make from the repo root"
 	check "nginx template" "[ -f ./etc/nginx/app.conf ]" \
 		"run make from the repo root"
+	# The council database, checked with the settings the service will read.
+	if ! $(SUDO) grep -q '^DB_CONNECTION_STRING=.' $(DB_ENV_FILE) 2>/dev/null; then \
+		echo "  FAIL  council database settings ($(DB_ENV_FILE)) -> add the DB_CONNECTION_STRING and DB_CA_CERTIFICATE repository secrets (Settings > Secrets and variables > Actions), then rerun the Continuous Deployment workflow"; \
+		failed=1; \
+	elif ! openssl x509 -in $(DB_CA_FILE) -noout >/dev/null 2>&1; then \
+		echo "  FAIL  council database CA certificate ($(DB_CA_FILE)) -> set the DB_CA_CERTIFICATE secret to the PEM text of the cluster's CA certificate (DigitalOcean: the database's Overview, Download CA certificate), then redeploy"; \
+		failed=1; \
+	elif ! [ -d ./node_modules/pg ]; then \
+		echo "  FAIL  council database connection -> run '$(JS_EXEC) ci' first"; \
+		failed=1; \
+	else \
+		echo "  ok    council database settings ($(DB_ENV_FILE), $(DB_CA_FILE))"; \
+		$(WITH_DB) $(JS_EXEC) run --silent council:db -- doctor --pending-ok || failed=1; \
+	fi
 	if [ "$(SERVER_NAME)" = "_" ] || [ "$(SERVER_NAME)" = "example.com" ]; then \
 		echo "  note  SERVER_NAME is '$(SERVER_NAME)', a placeholder; pass your own hostname to serve TLS"; \
 	elif [ -f $(CERT_DIR)/fullchain.pem ]; then \

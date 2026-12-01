@@ -1,6 +1,8 @@
 // The council database: check it, migrate it, reset the local one.
 //
 //   npm run council:db -- doctor    what is wrong, and what to run
+//   npm run council:db -- doctor --pending-ok   the same, but pending migrations
+//                                   only a note (the deploy, before it migrates)
 //   npm run council:db -- migrate   apply the pending migrations (dbmate up)
 //   npm run council:db -- reset     drop and re-create the local database
 //
@@ -19,6 +21,7 @@ const USAGE = `Usage: npm run council:db -- <command>
 
 Commands:
   doctor   check the settings, the connection and pending migrations
+           (--pending-ok: pending migrations are a note, not a failure)
   migrate  apply the pending migrations in ${MIGRATIONS_DIR}/
   reset    drop the local database and migrate it from scratch
 
@@ -36,7 +39,7 @@ function migrationVersions(): readonly string[] {
     .sort();
 }
 
-async function doctor(): Promise<boolean> {
+async function doctor(pendingOk: boolean): Promise<boolean> {
   const ok = (what: string) => console.log(`  ok    ${what}`);
   const fail = (what: string, fix: string) => {
     console.log(`  FAIL  ${what} -> ${fix}`);
@@ -77,20 +80,25 @@ async function doctor(): Promise<boolean> {
       .then((result) => new Set(result.rows.map((row) => row.version)))
       .catch(() => new Set<string>());
     const pending = migrationVersions().filter((version) => !applied.has(version));
-    if (pending.length > 0) {
+    if (pending.length > 0 && pendingOk) {
+      console.log(`  note  ${pending.length} migration(s) pending (${pending.join(", ")})`);
+    } else if (pending.length > 0) {
       return fail(
         `${pending.length} migration(s) pending (${pending.join(", ")})`,
         "run `make db/migrate`"
       );
+    } else {
+      ok("migrations applied");
     }
-    ok("migrations applied");
     return true;
   } finally {
     await client.end();
   }
 }
 
-// dbmate takes a URL, so the certificate goes in as sslrootcert, a path.
+// dbmate takes a URL, so the certificate goes in as sslrootcert, a path. The
+// URL holds the password, so it goes in the environment, never on the
+// command line, where any user on the host could read it.
 function dbmate(settings: CouncilDbSettings, ...args: readonly string[]): number {
   const directory = settings.ca ? mkdtempSync(path.join(tmpdir(), "council-db-")) : undefined;
   try {
@@ -105,8 +113,8 @@ function dbmate(settings: CouncilDbSettings, ...args: readonly string[]): number
     }
     const result = spawnSync(
       "dbmate",
-      ["--url", url.toString(), "--migrations-dir", MIGRATIONS_DIR, "--no-dump-schema", ...args],
-      { stdio: "inherit" }
+      ["--migrations-dir", MIGRATIONS_DIR, "--no-dump-schema", ...args],
+      { stdio: "inherit", env: { ...process.env, DATABASE_URL: url.toString() } }
     );
     if (result.error) {
       console.error(
@@ -123,10 +131,10 @@ function dbmate(settings: CouncilDbSettings, ...args: readonly string[]): number
 }
 
 async function main(argv: readonly string[]): Promise<number> {
-  const [command] = argv;
+  const [command, ...options] = argv;
   switch (command) {
     case "doctor": {
-      const healthy = await doctor();
+      const healthy = await doctor(options.includes("--pending-ok"));
       console.log(
         healthy ? "The council database is ready." : "Fix the FAIL line above, then run this again."
       );

@@ -8,7 +8,16 @@
 #   SSH_PRIVATE_KEY   the private half of the deploy user's key (the public
 #                     half was given to etc/bootstrap.sh on the server)
 #
-# Until that secret exists, every run skips the deploy with a notice. Optional:
+# Until that secret exists, every run skips the deploy with a notice. The
+# council database needs two more, which every deploy copies to the server
+# over SSH on stdin (never a command line or a log) and `make deploy/secrets`
+# installs as /etc/openlxx/database.env and /etc/openlxx/db-ca.crt:
+#
+#   DB_CONNECTION_STRING  the database URL (postgresql://user:password@host:port/db)
+#   DB_CA_CERTIFICATE     the cluster's CA certificate, PEM text
+#
+# Without them the deploy keeps the files already installed, and fails at
+# `make deploy/doctor` if there are none. Optional:
 #
 #   SSH_KNOWN_HOSTS   secret, the output of `ssh-keyscan -H openlxx.org`, to pin
 #                     the host key (without it the key is trusted on first use
@@ -97,7 +106,14 @@ jobs:
         if: steps.ready.outputs.deploy == 'true'
         env:
           REPO_URL: https://github.com/${{ github.repository }}.git
+          DB_CONNECTION_STRING: ${{ secrets.DB_CONNECTION_STRING }}
+          DB_CA_CERTIFICATE: ${{ secrets.DB_CA_CERTIFICATE }}
         run: |
+          # The secrets travel inside the script on ssh's stdin, quoted with
+          # %q so the server's bash reads them back verbatim (newlines too).
+          db_connection=$(printf '%q' "$DB_CONNECTION_STRING")
+          if [ -n "$DB_CONNECTION_STRING" ]; then echo "::add-mask::$db_connection"; fi
+          db_ca=$(printf '%q' "$DB_CA_CERTIFICATE")
           # The heredoc is unquoted so these variables expand here, on the
           # runner, and arrive as literals on the server.
           ssh "$SSH_USER@$SSH_HOST" bash -euo pipefail -s <<EOF
@@ -122,11 +138,19 @@ jobs:
               git clone --branch main "$REPO_URL" "$DEPLOY_DIR"
             fi
 
+            # The database secrets, in a directory only this user can read,
+            # removed when the deploy ends; make deploy/secrets installs them.
+            secrets="\$(mktemp -d)"
+            trap 'rm -rf -- "\$secrets"' EXIT
+            printf '%s\n' $db_connection > "\$secrets/connection-string"
+            printf '%s\n' $db_ca > "\$secrets/ca.crt"
+
             cd "$DEPLOY_DIR"
             make deploy \
               DEPLOY_BRANCH=main \
               DEPLOY_DIR="$DEPLOY_DIR" \
               SERVER_NAME="$SERVER_NAME" \
               APP_PORT="$APP_PORT" \
-              CERTBOT_EMAIL="$CERTBOT_EMAIL"
+              CERTBOT_EMAIL="$CERTBOT_EMAIL" \
+              DB_SECRETS="\$secrets"
           EOF

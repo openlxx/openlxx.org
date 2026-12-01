@@ -65,7 +65,9 @@ named statement in `db/queries/*.sql`, made into typed TypeScript by
 production the server reads `DB_CONNECTION_STRING` and `DB_CA_CERTIFICATE`
 (the certificate text, or a path to it) and verifies TLS against it. The
 server starts without the database; council pages then answer 503 and say how
-to start it.
+to start it. The deploy installs those settings, migrates and checks the
+database: see
+[The council database in production](#the-council-database-in-production).
 
 ## Deployment
 
@@ -167,6 +169,18 @@ and nginx is never reloaded, so a bad deploy cannot take the site down.
 `/etc/$SERVICE_NAME/$SERVICE_NAME.env` is for host-specific overrides and
 secrets. Deploys never overwrite it.
 
+Two more files hold the council database settings, and every CD deploy
+rewrites them from the repository secrets (`make deploy/secrets`), so nothing
+about the database is edited by hand:
+
+- `/etc/$SERVICE_NAME/database.env` (root's, mode 0600): `DB_CONNECTION_STRING`,
+  and `DB_CA_CERTIFICATE` naming the file below. The unit reads it after
+  `$SERVICE_NAME.env`, so it wins.
+- `/etc/$SERVICE_NAME/db-ca.crt` (mode 0644): the cluster's CA certificate.
+  A systemd environment file cannot hold its several lines.
+
+A deploy by hand on the server (no secrets handed over) keeps them as they are.
+
 ### Deploying
 
 ```sh
@@ -182,10 +196,16 @@ Run on the server, in order:
 3. **Re-exec** — `make` re-invokes itself in the deploy directory, so the rest of
    the run uses the Makefile that was just pulled and re-resolves the Node path
    that step 2 may have just created.
-4. **Check** — `deploy/doctor`, now against the synced tree and installed Node.
-5. **Release** — `npm ci`, then build the database and the site into
-   `tmp/build/` and swap it in for `build/` only once the whole build
-   succeeded, so a failed build leaves the running site as it was. Each Node
+4. **Secrets** — `deploy/secrets` installs the council database settings CD
+   handed over (see [Configuration files](#configuration-files)).
+5. **Check** — `npm ci`, then `deploy/doctor`, now against the synced tree and
+   installed Node. It fails, naming the fix, when the database settings are
+   missing, the certificate does not parse or verify, or the database refuses
+   the connection.
+6. **Release** — build the database and the site into `tmp/build/`, apply
+   the council migrations (`deploy/db`), and swap the build in for `build/`
+   only once all of that succeeded, so a failed build or migration leaves the
+   running site as it was. Each Node
    step's heap is capped (`DEPLOY_HEAP`, 512 MB) so an oversized build fails
    fast instead of swapping. Then install both config files, reload nginx,
    restart the service, and confirm the unit is actually active, dumping the
@@ -210,6 +230,11 @@ It deploys once the `SSH_PRIVATE_KEY` secret exists. Until then each run skips
 with a notice. No repository variables are needed; these are optional:
 
 - `SSH_PRIVATE_KEY` (secret, required): the deploy key's private half.
+- `DB_CONNECTION_STRING` and `DB_CA_CERTIFICATE` (secrets, required for the
+  doctor to pass): the council database URL and its CA certificate (PEM text).
+  Each deploy sends them over SSH on stdin, never on a command line or in a
+  log, and installs them as above, so a changed secret takes effect on the
+  next deploy.
 - `SSH_KNOWN_HOSTS` (secret): the output of `ssh-keyscan -H openlxx.org`, to
   pin the host key. Without it the key is trusted on first use each run, with a
   warning.
@@ -253,6 +278,70 @@ editing nginx. Force one reissue with `make deploy/tls CERTBOT_FORCE=1`, then
 confirm with `sudo certbot certificates` that
 `/etc/letsencrypt/renewal/openlxx.org.conf` reads `authenticator = webroot` with
 no `installer = nginx`.
+
+### The council database in production
+
+A DigitalOcean managed Postgres cluster. The deploy installs its settings,
+migrates it and checks it (above); these are set on DigitalOcean, by hand.
+
+**Access.** The cluster accepts connections only from the server: under the
+cluster's Settings, Trusted sources lists the openlxx.org droplet and nothing
+else. With `doctl`:
+
+```sh
+doctl databases list                                   # the cluster's ID
+doctl databases firewalls list <cluster-id>            # should show only the droplet
+doctl databases firewalls append <cluster-id> --rule droplet:<droplet-id>
+```
+
+From anywhere else (your own machine included) a connection times out; to
+run something against it by hand, do it on the server, or add your address
+for the job and remove it after.
+
+**Backups.** Managed clusters take a daily backup and keep the write-ahead log
+for point-in-time recovery over the retention window; nothing to turn on, but
+check they are there:
+
+```sh
+doctl databases backups list <cluster-id>              # one per day
+```
+
+**The restore drill.** Run it once, and again after any change to how the
+database is set up. A restore never touches the live cluster: it makes a new
+one.
+
+1. Fork the cluster to a point in time (the control panel's Backups, "Restore
+   from backup", does the same):
+
+   ```sh
+   doctl databases fork openlxx-council-drill \
+     --restore-from-cluster-id <cluster-id> \
+     --restore-from-timestamp "2026-12-01 12:00:00 +0000 UTC"
+   doctl databases list   # wait until it is online; note its ID
+   ```
+
+   Leave out `--restore-from-timestamp` to restore the latest state.
+
+2. Let the server reach it
+   (`doctl databases firewalls append <drill-id> --rule droplet:<droplet-id>`),
+   download the drill cluster's CA certificate to the server as
+   `drill-ca.crt`, and from the checkout there:
+
+   ```sh
+   export DB_CONNECTION_STRING='<the drill cluster URI>'
+   DB_CA_CERTIFICATE=drill-ca.crt npm run council:db -- doctor
+   ```
+
+   It should print `ok connect` and `ok migrations applied`.
+
+   Then compare row counts in the drill and the live database (for each table
+   in `db/migrations/`, e.g. `SELECT count(*) FROM users;` with `psql`): the
+   drill holds what the live one held at the chosen time.
+
+3. Delete the drill cluster (`doctl databases delete <drill-id>`), and on the
+   server `unset DB_CONNECTION_STRING` and remove `drill-ca.crt`.
+
+Record the date and the outcome on #114 (or a new issue) each time.
 
 ## License
 
