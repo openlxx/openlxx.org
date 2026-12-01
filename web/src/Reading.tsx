@@ -159,7 +159,7 @@ export function VerseEnglish({
   readable,
 }: {
   literal: ReactNode;
-  readable: string | null;
+  readable: ReactNode | null;
 }) {
   return (
     <>

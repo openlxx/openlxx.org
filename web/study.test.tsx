@@ -58,6 +58,29 @@ describe("the study edition from the database", () => {
     expect(html).toContain("The word details and the audio need JavaScript.");
   });
 
+  it("cuts an aligned readable verse into segments, leaving unaligned English plain", () => {
+    const [v1, v2] = genesis1.items as StudyVerse[];
+    expect(v1.readableSegments).toEqual([
+      { text: "In the beginning", ns: [1, 2] },
+      { text: "God", ns: [4, 5] },
+      { text: "made", ns: [3] },
+      { text: "the heaven", ns: [6, 7] },
+      { text: "and", ns: [8] },
+      { text: "the earth.", ns: [9, 10] },
+    ]);
+    expect(v2.readable).not.toBeNull();
+    expect(v2.readableSegments).toBeUndefined();
+    const items = [
+      { ...v1, readableSegments: [...v1.readableSegments!, { text: "Amen.", ns: [] }] },
+      ...genesis1.items.slice(1),
+    ];
+    const html = renderToString(<App page={{ kind: "study", chapter: { ...genesis1, items } }} />);
+    expect(html).toContain('<p class="en rd"><span class="seg">In the beginning</span> ');
+    expect(html).toContain('<span class="seg">the earth.</span> <!-- -->Amen.</p>');
+    // A plain-string readable verse prints as before.
+    expect(html).toContain(`<p class="en rd">${v2.readable}</p>`);
+  });
+
   it("typesets the concordance's reasoning", () => {
     expect(typeset('Also "make fruit" (Genesis 1:11-12).')).toBe(
       "Also “make fruit” (Genesis 1:11–12)."
