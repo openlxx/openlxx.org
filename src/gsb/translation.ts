@@ -521,6 +521,92 @@ function nameCounter(text: string): (name: string) => number {
 /** The entries of the avoid list. */
 export const readAvoid = (path: string): readonly AvoidEntry[] => readData("readable-avoid", path);
 
+// ---- From the Greek alone (data/AGENTS.md rule 21) ---------------------------
+//
+// Reasoning text (a concordance why, a translation note or untranslated why,
+// a literal override's or phrase's why) may not appeal to the Hebrew, the
+// Latin or another translation. The hits found when the rule was made are
+// listed in data/greek-only-baseline.tsv (#177 works them off); any
+// other hit fails, and so does a baseline line that no longer matches.
+
+/** A piece of reasoning text and where it is: "path: lemma sense", "path: gen.1.2#9". */
+export interface Reasoning {
+  readonly where: string;
+  readonly text: string;
+}
+
+// Case-sensitive and whole-word, so "Hebrews" (the book) and "mt" pass.
+const OTHER_SOURCE =
+  /(?<![\p{L}\p{N}])(?:Hebrew|Heb\.|Hebraisms?|Masoretic|MT|Aramaic|Targums?|Peshitta|Vulgate|Latin|KJV|AV|NKJV|RSV|NRSV|ESV|NASB|NIV|NETS|NAB|NJB|JPS|Brenton|Douay|English Bibles?)(?![\p{L}\p{N}])/gu;
+
+/** The terms TEXT appeals to, sorted and each once. */
+export const otherSourceTerms = (text: string): string[] =>
+  sortStrings([...new Set(text.match(OTHER_SOURCE) ?? [])]);
+
+/** The reasoning of concordance ENTRIES in PATH: each sense's why. */
+export const glossReasoning = (path: string, entries: readonly GlossEntry[]): Reasoning[] =>
+  entries.flatMap(({ lemma, senses }) =>
+    senses.map((s) => ({ where: `${path}: ${lemma} ${s.sense}`, text: s.why }))
+  );
+
+/** The reasoning of translation file PATH: its notes and untranslated whys. */
+export const translationReasoning = (
+  path: string,
+  entries: readonly TranslationEntry[]
+): Reasoning[] =>
+  entries.flatMap((e, i): Reasoning[] =>
+    !isVerse(e)
+      ? [{ where: `${path}: note ${i + 1}`, text: e.note }]
+      : [
+          ...(e.notes ?? []).map((n, j) => ({
+            where: `${path}: verse ${e.verse} note ${j + 1}`,
+            text: typeof n === "string" ? n : n.note,
+          })),
+          ...(e.untranslated ?? []).map((u) => ({
+            where: `${path}: verse ${e.verse} untranslated ${u.word}`,
+            text: u.why,
+          })),
+        ]
+  );
+
+/**
+ * `check-greek-only`: problems with REASONING against BASELINE (location ->
+ * the terms it was allowed when the rule was made, comma-joined).
+ */
+export function checkGreekOnly(
+  reasoning: readonly Reasoning[],
+  baseline: ReadonlyMap<string, string>,
+  baselinePath = "data/greek-only-baseline.tsv"
+): string[] {
+  const found = new Map(
+    reasoning.flatMap(({ where, text }): [string, string[]][] => {
+      const terms = otherSourceTerms(text);
+      return terms.length === 0 ? [] : [[where, terms]];
+    })
+  );
+  const appeals = [...found].flatMap(([where, terms]) => {
+    const allowed = (baseline.get(where) ?? "").split(",");
+    const added = terms.filter((t) => !allowed.includes(t));
+    if (added.length > 0) {
+      return [
+        `${where}: reasoning appeals to ${added.map(quote).join(", ")}; the GSB is rendered from the Greek alone (data/AGENTS.md rule 21): rest it on Greek usage and our own Greek data, and drop the appeal to the Hebrew or other translations`,
+      ];
+    }
+    return terms.join(",") === baseline.get(where)
+      ? []
+      : [
+          `${baselinePath}: ${where}: now appeals only to ${terms.join(",")}; change its terms column to that`,
+        ];
+  });
+  const stale = [...baseline.keys()]
+    .filter((where) => !found.has(where))
+    .map(
+      (where) =>
+        `${baselinePath}: ${where}: no longer appeals to the Hebrew or other translations (or is gone); delete its line`
+    );
+  return [...appeals, ...stale];
+}
+
 // ---- The chapter checker -----------------------------------------------------
 
 /**

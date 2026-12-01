@@ -182,6 +182,32 @@ notes cite beads from the project's first home, jamesaorson/ursinia
     and `/study/` (#161) show a verse the council has accepted straight from
     it. `chapter.json`, `/search/` and the download keep the text built from
     git until the book is exported (#126).
+21. **From the Greek alone** (owner, 2026-12-01, #174; pending owner
+    confirmation, as the issue says). The GSB is rendered from the Greek into
+    English alone, with no Hebrew at any step. To choose a gloss, sense, name,
+    rendering or reading, or to harmonize, nobody may consult or cite:
+    - the Masoretic Text or any Hebrew text, Hebrew lexicon or Hebrew-based
+      reading;
+    - Latin translations (the Vulgate or any other);
+    - existing Bible translations;
+    - an agent's or anyone's memory of how another translation renders a
+      verse.
+
+    The only inputs are Swete's Greek as we transcribed it and our own Greek
+    lexicon and grammar data. Harmonizing the GSB with the Hebrew or with
+    other translations is for others to do later, from our published
+    outputs; we do not do it for them. Verse *numbering* labels (the numbers
+    Swete prints in his margins, used for references: rule 7, #67) are
+    outside this rule: they are reference labels, not rendering inputs.
+    `make gsb/lint` fails on reasoning text (concordance `why`s, translation
+    notes, literal override and phrase `why`s) that appeals to the Hebrew,
+    MT, Aramaic, Vulgate, Latin, KJV, NETS, Brenton, ESV, NASB, NRSV, "English
+    Bibles" and the like. The appeals already in the data when the rule was
+    made are listed in `data/greek-only-baseline.tsv`, and #177
+    rewrites them from Greek evidence; never add a line to that file to
+    silence a new hit. How the rule meets rule 8's traditional English name
+    forms (taken from English Old Testaments) is for the owner to settle
+    (#86).
 
 ## How to work
 

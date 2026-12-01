@@ -54,6 +54,18 @@ Swete, any English translation of the Septuagint. Do not look Greek words up
 on the web. If you are unsure of a form, say so in the row's `note` and in
 your report; do not guess silently.
 
+## Hard rule: from the Greek alone (rule 21)
+
+The English comes from the Greek alone (data/AGENTS.md rule 21, pending
+owner confirmation). Never consult or cite the Masoretic Text or any
+Hebrew (text, lexicon, "the Hebrew has"), a Latin translation, any existing
+Bible translation, or your memory of how one renders a verse, to choose a
+gloss, sense, name, rendering or reading, or to harmonize. A `why` or note
+argues from Greek usage and our own data only: not "translates Heb. X", "as
+the KJV", "as English Bibles do". `make gsb/lint` fails on such appeals
+outside `data/greek-only-baseline.tsv`; never add to that file.
+Swete's margin verse numbers are reference labels, outside the rule.
+
 ## Job 1: analyze forms
 
 ```sh

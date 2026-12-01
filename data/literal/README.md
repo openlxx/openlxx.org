@@ -65,6 +65,15 @@ Testament.
 | `data/literal/phrases.yaml` | fixed multi-word phrases | shared, small |
 | `data/lexicon/glosses/NN-<letter>.yaml` | the concordance, one file per initial letter, with optional generator fields (below) | one file per letter |
 
+**From the Greek alone** (data/AGENTS.md rule 21, pending owner
+confirmation). Every form analysis, gloss, override and phrase rests on the
+Greek and our own data: never on the Masoretic Text or any Hebrew, a Latin
+translation, an existing Bible translation, or memory of one. A `why` or
+note argues from Greek usage, not "the Hebrew has" or "as the KJV";
+`make gsb/lint` fails on such appeals in the concordance, overrides and
+phrases beyond those listed in `data/greek-only-baseline.tsv` (#177
+works that list off).
+
 **Books in parallel.** Several books may be analyzed at once, each by its
 own agent:
 
