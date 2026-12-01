@@ -118,6 +118,8 @@ export interface StudyVerse {
   words: StudyWord[];
   /** The literal English cut into segments, each with the Greek words (n) it translates. */
   segments: { text: string; ns: number[] }[];
+  /** The readable English cut the same way, where it is aligned to the Greek. */
+  readableSegments?: { text: string; ns: number[] }[];
 }
 
 export interface StudyChapter extends Omit<Chapter, "items"> {

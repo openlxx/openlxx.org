@@ -258,7 +258,27 @@ function VerseView({
           <p className="en missing">Not yet translated.</p>
         ) : (
           <VerseEnglish
-            readable={verse.readable}
+            readable={
+              verse.readableSegments
+                ? verse.readableSegments.map((s, i) => (
+                    <Fragment key={i}>
+                      {i > 0 && " "}
+                      {/* English aligned to no Greek word stays plain text. */}
+                      {s.ns.length ? (
+                        <span
+                          className={
+                            marked !== null && s.ns.includes(marked) ? "seg pointed" : "seg"
+                          }
+                        >
+                          {s.text}
+                        </span>
+                      ) : (
+                        s.text
+                      )}
+                    </Fragment>
+                  ))
+                : verse.readable
+            }
             literal={
               verse.segments.length
                 ? verse.segments.map((s, i) => (

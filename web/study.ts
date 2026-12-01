@@ -39,6 +39,7 @@ export interface WordRow {
 
 export interface SegmentRow {
   anchor: string;
+  layer: "literal" | "readable";
   seg: number;
   text: string;
   /** Space-separated word numbers, own words (cont = 0) only. */
@@ -109,7 +110,7 @@ export async function queryStudy(
     ...ids
   );
   const segments = await db.all<SegmentRow[]>(
-    `SELECT ${ANCHOR} AS anchor, s.seg, s.text,
+    `SELECT ${ANCHOR} AS anchor, s.layer, s.seg, s.text,
             (SELECT group_concat(t.n, ' ') FROM translation_words t
               WHERE t.ref = s.ref AND t.layer = s.layer AND t.seg = s.seg AND t.cont = 0) AS own,
             (SELECT group_concat(t.n, ' ') FROM translation_words t
@@ -117,8 +118,9 @@ export async function queryStudy(
      FROM translation_segments s
      JOIN verses v ON v.ref = s.ref
      JOIN books b ON b.id = v.book AND b.testament = 'OT'
-     WHERE s.layer = 'literal' AND b.slug IN (SELECT value FROM json_each(?)) AND v.id BETWEEN ? AND ?
-     ORDER BY v.id, s.seg`,
+     WHERE s.layer IN ('literal', 'readable') AND b.slug IN (SELECT value FROM json_each(?))
+       AND v.id BETWEEN ? AND ?
+     ORDER BY v.id, s.layer, s.seg`,
     slugs,
     ...ids
   );
@@ -171,7 +173,9 @@ export function assembleStudy(
     const parses: Record<string, string> = {};
     const items = chapter.items.map((item): StudyChapter["items"][number] => {
       if (item.kind === "interruption") return { ...item, chapters: item.chapters.map(link) };
-      const segs = segsOf.get(item.anchor) ?? [];
+      const all = segsOf.get(item.anchor) ?? [];
+      const segs = all.filter((s) => s.layer === "literal");
+      const readableSegs = all.filter((s) => s.layer === "readable");
       // A segment's English is printed under its last own Greek word: "the
       // heaven" under οὐρανὸν, nothing under τὸν.
       const shownOn = new Map<number, string>();
@@ -227,6 +231,11 @@ export function assembleStudy(
         lines: item.lines,
         words,
         segments: segs.map((s) => ({ text: s.text, ns: nums(s.ns) })),
+        // Only where the segments spell the readable text the verse prints.
+        readableSegments:
+          readableSegs.length && readableSegs.map((s) => s.text).join(" ") === item.readable
+            ? readableSegs.map((s) => ({ text: s.text, ns: nums(s.ns) }))
+            : undefined,
       };
       return verse;
     });
