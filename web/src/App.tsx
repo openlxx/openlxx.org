@@ -1,16 +1,17 @@
+import { ACCOUNT_TITLES, AccountPage } from "./Account";
 import { ConcordanceIndex, LemmaPage } from "./Concordance";
 import { Home } from "./Home";
 import { DataPage } from "./Data";
 import { Layout } from "./Layout";
 import { ListenPage } from "./Listen";
-import type { Page } from "./page";
+import type { Page, Viewer } from "./page";
 import { BookIndex, BookPage, ChapterPage } from "./Reading";
 import { SearchPage } from "./Search";
 import { StudyPage } from "./Study";
 
-export function App({ page }: { page: Page }) {
+export function App({ page, viewer }: { page: Page; viewer?: Viewer | null }) {
   return (
-    <Layout>
+    <Layout viewer={viewer}>
       {page.kind === "home" ? (
         <Home stats={page.stats} />
       ) : page.kind === "books" ? (
@@ -29,6 +30,8 @@ export function App({ page }: { page: Page }) {
         <DataPage data={page.data} />
       ) : page.kind === "listen" ? (
         <ListenPage listen={page.listen} />
+      ) : page.kind === "account" ? (
+        <AccountPage account={page.account} />
       ) : (
         <SearchPage search={page.search} />
       )}
@@ -101,6 +104,12 @@ export function head(page: Page): { title: string; description: string } {
         title: `Hear the Greek: ${site}`,
         description:
           "How the Septuagint sounded in Imperial Koine: each pronunciation rule with the most used words that follow it, to play and check by ear.",
+      };
+    case "account":
+      return {
+        title: `${ACCOUNT_TITLES[page.account.form]}: ${site}`,
+        description:
+          "The review council's accounts. Everyone can read the review pages without one.",
       };
     case "search":
       return {
