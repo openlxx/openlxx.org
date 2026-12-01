@@ -184,6 +184,7 @@ describe("review pages", () => {
       council: { ...council, csrf: "t", you: { name: "Basil", admin: false } },
     });
     expect(chapterPage).toContain("Accepted by an admin: v1 · 1 of 3");
+    expect(chapterPage).toContain('<a href="/read/genesis/1/#genesis-1-1">Published on /read/</a>');
     expect(chapterPage).toContain("In review: v2 · 1 of 3");
     expect(chapterPage).toContain("Your approval is on v1, an earlier version");
     expect(chapterPage).toContain("No version yet");

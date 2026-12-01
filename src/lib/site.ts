@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { viewer } from "../council/accounts.js";
 import { LAYERS, type Layer } from "../council/anchors.js";
-import { approve, forceAccept, MAX_REASON } from "../council/approvals.js";
+import { approve, forceAccept, MAX_REASON, readCache } from "../council/approvals.js";
 import {
   listAccepted,
   listActiveMembers,
@@ -55,6 +55,87 @@ export function siteHandler(dir: string = WEB_DIR): express.RequestHandler {
   });
 }
 
+/** A /read/ chapter page as prerendered (web/src/page.ts Chapter), as much of it as the server changes. */
+interface ChapterPage {
+  readonly kind: "chapter";
+  readonly chapter: {
+    readonly items: readonly { readonly kind: string; readonly ref?: string }[];
+  };
+}
+
+/** The page data a prerendered page embeds for hydration (web/src/entry-server.tsx pageHtml). */
+const EMBEDDED = /<script>window\.__PAGE__ = (.*);<\/script>/;
+
+/** How long /read/ serves the prerendered pages after the council database fails, before asking it again. */
+const RETRY_MS = 60_000;
+
+/**
+ * GET /read/<slug>/<chapter>/ (#123): a chapter with accepted verses is
+ * rendered with each one's accepted text as its readable English, from the
+ * prerendered page's own data, so the rest is what it shows today. Any other
+ * chapter, and every chapter while the council database is down, falls
+ * through to the prerendered file. Looked up once per chapter (readCache),
+ * until an acceptance drops it (src/council/approvals.ts).
+ */
+export function readHandler(
+  render: (page: ChapterPage) => string,
+  dir: string = WEB_DIR
+): express.RequestHandler {
+  return async (req, res, next) => {
+    const key = req.path;
+    const entry =
+      readCache.get(key) ?? lookUp(key, (req as Request<Dependencies>).deps.council, dir, render);
+    const html = await entry?.html;
+    if (html) res.set("Cache-Control", "no-cache").type("html").send(html);
+    else next();
+  };
+}
+
+/** Starts looking up the chapter at KEY and caches it; null when there is no prerendered chapter there. */
+function lookUp(
+  key: string,
+  council: Dependencies["council"],
+  dir: string,
+  render: (page: ChapterPage) => string
+) {
+  const file = join(dir, key, "index.html");
+  const json = key.endsWith("/") && existsSync(file) && EMBEDDED.exec(readFileSync(file, "utf8"));
+  const page = json ? (JSON.parse(json[1]!) as ChapterPage | null) : null;
+  if (page?.kind !== "chapter") return null;
+  const refs = new Set(page.chapter.items.flatMap((i) => (i.ref ? [i.ref] : [])));
+  const accepted = async () => {
+    const rows = await listAccepted(council, { refs: [...refs] });
+    if (!rows.length) return null;
+    const versions = await listVersions(council, { refs: rows.map((r) => r.ref) });
+    const text = new Map(
+      rows.map((a) => [a.ref, versions.find((v) => v.ref === a.ref && v.number === a.number)!.text])
+    );
+    return render({
+      ...page,
+      chapter: {
+        ...page.chapter,
+        items: page.chapter.items.map((i) =>
+          i.ref && text.has(i.ref) ? { ...i, readable: text.get(i.ref), draft: false } : i
+        ),
+      },
+    });
+  };
+  const html: Promise<string | null> = accepted().catch((error: Error) => {
+    console.error(`/read/ serves the prerendered ${key}: ${error.message}`);
+    setTimeout(() => readCache.get(key)?.html === html && readCache.delete(key), RETRY_MS).unref();
+    return null;
+  });
+  const entry = { refs, html };
+  readCache.set(key, entry);
+  return entry;
+}
+
+/** Loads the server bundle for readHandler: pages render as prerendered, embedding their data to hydrate. */
+export async function loadRead(ssrDir = SSR_DIR, dir = WEB_DIR): Promise<express.RequestHandler> {
+  const { ssr, template } = await loadSsr(ssrDir);
+  return readHandler((page) => ssr.pageHtml(template, page, page), dir);
+}
+
 /** Answers a search's query string with the HTTP status and the page. */
 export type SearchAnswer = (
   query: Record<string, unknown>
@@ -73,7 +154,7 @@ export type RenderPage = (
 ) => string;
 
 interface Ssr {
-  pageHtml: (template: string, page: unknown, embed: null, viewer?: Viewer | null) => string;
+  pageHtml: (template: string, page: unknown, embed: unknown, viewer?: Viewer | null) => string;
   openSearch: (
     path: string
   ) => Promise<(query: Record<string, unknown>) => Promise<{ status: number; search: unknown }>>;
@@ -81,12 +162,14 @@ interface Ssr {
 }
 
 /** The server bundle and its page template; nothing rendered by the server hydrates. */
-async function loadSsr(ssrDir: string): Promise<{ ssr: Ssr; render: RenderPage }> {
+async function loadSsr(
+  ssrDir: string
+): Promise<{ ssr: Ssr; render: RenderPage; template: string }> {
   const entry = join(ssrDir, "entry-server.js");
   if (!existsSync(entry)) throw new Error(`${entry} is missing: run \`npm run build\` first.`);
   const ssr = (await import(pathToFileURL(entry).href)) as Ssr;
   const template = readFileSync(join(ssrDir, "index.html"), "utf8");
-  return { ssr, render: (page, viewer) => ssr.pageHtml(template, page, null, viewer) };
+  return { ssr, template, render: (page, viewer) => ssr.pageHtml(template, page, null, viewer) };
 }
 
 /** The council's pages (src/council/accounts.ts), rendered with the site's components. */

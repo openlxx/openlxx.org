@@ -12,6 +12,7 @@ import { councilPool, councilUnavailableHandler, START_HINT } from "./council/db
 import {
   audioHandler,
   loadPages,
+  loadRead,
   loadReview,
   loadSearch,
   reviewHandler,
@@ -62,6 +63,8 @@ async function main() {
   app.post("/review/:book/:chapter/:verse/approve", requireMember, approveHandler(review));
   app.post("/review/:book/:chapter/:verse/withdraw", requireMember, withdrawHandler(review));
   app.post("/review/:book/:chapter/:verse/accept", ...requireAdmin, acceptHandler(review));
+  // A chapter with accepted verses (#123), rendered here; the rest are prerendered.
+  app.get("/read/:book/:chapter/", await loadRead());
   app.use(siteHandler());
   app.use(councilUnavailableHandler(config.nodeEnv));
 

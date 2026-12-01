@@ -1,0 +1,116 @@
+import express from "express";
+import { randomUUID } from "node:crypto";
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
+import type { AddressInfo } from "node:net";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import pg from "pg";
+import { describe, expect, it } from "vitest";
+import { forceAccept } from "../council/approvals.js";
+import { createUser } from "../council/queries/users_sql.js";
+import { skipWithoutCouncilDb, withRollback } from "../council/testing.js";
+import { saveVersion } from "../council/versions.js";
+import { fromExpressApp } from "./rest/application.js";
+import { readHandler, siteHandler } from "./site.js";
+
+const REF = `test.${randomUUID()}`;
+
+/** A prerendered chapter at /read/<slug>/1/ with REF's verse; returns the site's dir. */
+function site(slug: string) {
+  const dir = mkdtempSync(join(tmpdir(), "read-"));
+  const page = {
+    kind: "chapter",
+    chapter: { items: [{ kind: "verse", ref: REF, readable: "From the repo.", draft: true }] },
+  };
+  mkdirSync(join(dir, "read", slug, "1"), { recursive: true });
+  writeFileSync(
+    join(dir, "read", slug, "1", "index.html"),
+    `<main>prerendered</main><script>window.__PAGE__ = ${JSON.stringify(page)};</script>`
+  );
+  return dir;
+}
+
+async function serve(
+  council: pg.ClientBase | pg.Pool,
+  dir: string,
+  run: (base: string) => Promise<void>
+) {
+  const app = fromExpressApp(express(), { council: council as pg.Pool });
+  app.get(
+    "/read/:book/:chapter/",
+    readHandler((page) => `rendered ${JSON.stringify(page)}`, dir)
+  );
+  app.use(siteHandler(dir));
+  const server = await new Promise<ReturnType<typeof app.listen>>((resolve) => {
+    const s = app.listen(0, "127.0.0.1", () => resolve(s));
+  });
+  try {
+    await run(`http://127.0.0.1:${(server.address() as AddressInfo).port}`);
+  } finally {
+    server.close();
+  }
+}
+
+const readable = async (res: Response) => {
+  const body = await res.text();
+  expect(body.startsWith("rendered ")).toBe(true);
+  return (
+    JSON.parse(body.slice("rendered ".length)) as {
+      chapter: { items: { readable: string; draft: boolean }[] };
+    }
+  ).chapter.items[0];
+};
+
+describe("readHandler", () => {
+  it.skipIf(skipWithoutCouncilDb)(
+    "serves the prerendered file until a verse is accepted, then its accepted text",
+    () =>
+      withRollback(async (db) => {
+        const slug = `t${randomUUID()}`;
+        const dir = site(slug);
+        const file = readFileSync(join(dir, "read", slug, "1", "index.html"), "utf8");
+        const admin = (await createUser(db, {
+          displayName: `read-${randomUUID()}`,
+          passwordHash: "x",
+          role: "admin",
+        }))!.id;
+        await saveVersion(db, { ref: REF, text: "First accepted.", author: admin });
+        await saveVersion(db, { ref: REF, text: "Second accepted.", author: admin });
+        await serve(db, dir, async (base) => {
+          const url = `${base}/read/${slug}/1/`;
+          const before = await fetch(url);
+          expect(before.status).toBe(200);
+          expect(await before.text()).toBe(file);
+
+          await forceAccept(db, { ref: REF, number: 1, admin, reason: "Test." });
+          expect(await readable(await fetch(url))).toEqual({
+            kind: "verse",
+            ref: REF,
+            readable: "First accepted.",
+            draft: false,
+          });
+
+          await forceAccept(db, { ref: REF, number: 2, admin, reason: "Test." });
+          expect((await readable(await fetch(url))).readable).toBe("Second accepted.");
+        });
+      })
+  );
+
+  it("serves the prerendered file when the council database is down", async () => {
+    const slug = `t${randomUUID()}`;
+    const dir = site(slug);
+    const pool = new pg.Pool({
+      connectionString: "postgres://x:x@127.0.0.1:1/x",
+      connectionTimeoutMillis: 1000,
+    });
+    await serve(pool, dir, async (base) => {
+      const res = await fetch(`${base}/read/${slug}/1/`);
+      expect(res.status).toBe(200);
+      expect(await res.text()).toBe(
+        readFileSync(join(dir, "read", slug, "1", "index.html"), "utf8")
+      );
+      expect((await fetch(`${base}/read/${slug}/2/`)).status).toBe(404);
+    });
+    await pool.end();
+  });
+});

@@ -19,6 +19,22 @@ import { updateMember, type UpdateMemberArgs } from "./queries/admin_sql.js";
 export const MAX_REASON = 1000;
 
 /**
+ * The /read/ chapters the server has looked up (src/lib/site.ts readHandler,
+ * #123), by address: the refs each shows and its page with the accepted text,
+ * or null to serve the prerendered file. In memory: the server is one process.
+ */
+export const readCache = new Map<
+  string,
+  { readonly refs: ReadonlySet<string>; readonly html: Promise<string | null> }
+>();
+
+/** Drops the cached chapters that show REF (null: every chapter), once an acceptance may be recorded. */
+function forget<T>(ref: string | null, result: T): T {
+  for (const [key, { refs }] of readCache) if (ref === null || refs.has(ref)) readCache.delete(key);
+  return result;
+}
+
+/**
  * Runs FN in one transaction. On a pool, on a client of its own; on a client
  * (tests, already in a transaction), on that client.
  */
@@ -48,7 +64,7 @@ export const approve = (
     const row = await approveQuery(tx, { ref: args.ref, number: args.number, userId: args.member });
     if (row) await recordUnanimous(tx, { ref: args.ref });
     return row !== null;
-  });
+  }).then((done) => forget(args.ref, done));
 
 /** An admin accepts vNUMBER of REF without full approval; false when it is already accepted or missing. */
 export const forceAccept = (
@@ -69,7 +85,7 @@ export const forceAccept = (
       reason: args.reason,
     });
     return row !== null;
-  });
+  }).then((done) => forget(args.ref, done));
 
 /**
  * Changes a member (UpdateMember). Deactivating someone lowers the number of
@@ -83,4 +99,4 @@ export const changeMember = (db: Db, args: UpdateMemberArgs) =>
     const row = await updateMember(tx, args);
     if (row && !row.active) await recordUnanimous(tx, { ref: null });
     return row;
-  });
+  }).then((row) => forget(null, row));
