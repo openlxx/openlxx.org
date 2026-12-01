@@ -2,6 +2,7 @@
 // Page per URL, renders it on the server, and embeds it as window.__PAGE__ so
 // the browser hydrates the same tree. A new kind of page adds a variant here
 // and a case in Page.tsx.
+import type { Layer } from "../../src/council/anchors";
 import type { Stats } from "./stats";
 
 /** A chapter as a link: its address and its name ("Genesis 1", "Esther, addition A"). */
@@ -296,6 +297,11 @@ export interface Council {
   members: number;
   /** Each verse's readable versions by ref ("gen.1.1"), oldest first; a verse with none is absent. */
   versions: Record<string, Version[]>;
+  /**
+   * Each verse's comment threads (#120) by ref, oldest first. Comments come
+   * only on a verse's own page.
+   */
+  threads?: Record<string, Thread[]>;
   /** The signed-in member's CSRF token: only with it does a verse's page show the edit form. */
   csrf?: string;
   /** On a verse's page, what its address asks for and what the last save did. */
@@ -324,7 +330,45 @@ export interface VersionView {
   unchanged?: number;
   /** A save that was refused, shown again with what was typed. */
   draft?: { text: string; base: number; error: string };
+  /** ?layer=: the layer a new thread is to be on, picked before its words. */
+  layer?: Layer;
+  /**
+   * A thread or a reply that was refused, shown again with what was typed: a
+   * reply has THREAD, a new thread its LAYER and the words picked.
+   */
+  comment?: {
+    thread?: number;
+    layer?: Layer;
+    start?: number;
+    end?: number;
+    body: string;
+    error: string;
+  };
 }
+
+/**
+ * A comment thread (#120): on the whole verse, or on words FIRST to LAST of
+ * one layer (src/council/anchors.ts), with the words it was started on.
+ */
+export interface Thread {
+  id: number;
+  layer: Layer;
+  first?: number;
+  last?: number;
+  /** A readable thread's version. */
+  version?: number;
+  /** The words as they were when the thread was started; empty for the whole verse. */
+  quote: string;
+  /** Who started it, and when (ISO 8601). */
+  by: string;
+  at: string;
+  resolved?: { by: string; at: string };
+  /** Oldest first, the first the one it was started with; empty on a chapter's page. */
+  comments: { author: string; body: string; at: string }[];
+}
+
+/** A comment is at most this long; mirrors src/council/threads.ts. */
+export const MAX_COMMENT = 4000;
 
 /** A version's text is at most this long; mirrors db/migrations (versions). */
 export const MAX_VERSION = 2000;

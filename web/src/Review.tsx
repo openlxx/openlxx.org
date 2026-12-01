@@ -14,8 +14,11 @@ import {
   type Council,
   type Review,
   type StudyVerse,
+  type Thread,
   type Version,
+  MAX_COMMENT,
 } from "./page";
+import { locate, units, type Layer } from "../../src/council/anchors";
 import { diffWords } from "./diff";
 import { Crumbs, names } from "./Reading";
 import { GreekWords } from "./Study";
@@ -56,11 +59,20 @@ export function ReviewPage({ review }: { review: Review }) {
           <div className="verses">
             <ReviewVerse
               verse={one}
-              newest={council.versions[one.ref]?.at(-1)}
+              versions={council.versions[one.ref] ?? []}
+              threads={council.threads?.[one.ref] ?? []}
+              page=""
               href={`${chapterReview}#${one.anchor}`}
               label={`Verse ${one.verse} in ${chapter.title}`}
             />
           </div>
+          <Threads
+            verse={one}
+            threads={council.threads?.[one.ref] ?? []}
+            versions={council.versions[one.ref] ?? []}
+            council={council}
+            here={reviewHref(slug, chapter.label, one.verse)}
+          />
           <Versions
             verse={one}
             versions={council.versions[one.ref] ?? []}
@@ -76,7 +88,9 @@ export function ReviewPage({ review }: { review: Review }) {
                 <ReviewVerse
                   key={item.anchor}
                   verse={item}
-                  newest={council.versions[item.ref]?.at(-1)}
+                  versions={council.versions[item.ref] ?? []}
+                  threads={council.threads?.[item.ref] ?? []}
+                  page={reviewHref(slug, chapter.label, item.verse)}
                   href={reviewHref(slug, chapter.label, item.verse)}
                   label={`Open verse ${item.verse}`}
                 />
@@ -106,23 +120,112 @@ export function ReviewPage({ review }: { review: Review }) {
 }
 
 /**
+ * Where thread T is in its layer's text now, or null when its words have
+ * changed since it was started (or, for a readable thread, its version is
+ * not given): then it is shown with its quote and marks no words.
+ */
+function placed(t: Thread, verse: StudyVerse, versions: Version[]) {
+  if (t.first === undefined || t.last === undefined) return null;
+  const readable = versions.find((v) => v.number === t.version)?.text;
+  if (t.layer === "readable" && readable === undefined) return null;
+  const at = locate(t.layer, verse, t.first, t.last, readable);
+  return at?.quote === t.quote ? at : null;
+}
+
+/**
+ * The open thread on each of a layer's units (src/council/anchors.ts), if
+ * any: the first, when several are. A readable thread marks only its own
+ * version, READABLE.
+ */
+function marks(
+  layer: Layer,
+  verse: StudyVerse,
+  threads: Thread[],
+  versions: Version[],
+  readable?: Version
+): (Thread | undefined)[] {
+  const on = threads.flatMap((t) => {
+    const at =
+      !t.resolved && t.layer === layer && t.version === readable?.number
+        ? placed(t, verse, versions)
+        : null;
+    return at ? [{ t, at }] : [];
+  });
+  return units(layer, verse, readable?.text).map(
+    (_, i) => on.find(({ at }) => at.start <= i && i <= at.end)?.t
+  );
+}
+
+/** An English layer's words, each run with an open thread a link to it on the verse's page, PAGE. */
+function Marked({
+  layer,
+  verse,
+  threads,
+  versions,
+  readable,
+  page,
+}: {
+  layer: Layer;
+  verse: StudyVerse;
+  threads: Thread[];
+  versions: Version[];
+  readable?: Version;
+  page: string;
+}) {
+  const on = marks(layer, verse, threads, versions, readable);
+  const parts = units(layer, verse, readable?.text).reduce<{ text: string; thread?: Thread }[]>(
+    (acc, u, i) => {
+      const last = acc.at(-1);
+      return last && on[i] === on[i - 1]
+        ? [...acc.slice(0, -1), { ...last, text: `${last.text} ${u.text}` }]
+        : [...acc, { text: u.text, thread: on[i] }];
+    },
+    []
+  );
+  return parts.map((p, i) => (
+    <span key={i}>
+      {i > 0 && " "}
+      {p.thread ? (
+        <a className="threaded" href={`${page}#thread-${p.thread.id}`}>
+          {p.text}
+        </a>
+      ) : (
+        p.text
+      )}
+    </span>
+  ));
+}
+
+const openCount = (n: number) => `${n} open ${n === 1 ? "thread" : "threads"}`;
+
+/**
  * A verse: its number links to HREF (the verse's own page, or back to the
- * chapter from there), then the Greek and the two English layers. Later
- * layers add each verse's status and thread marks here.
+ * chapter from there), then the Greek and the two English layers, words with
+ * open threads underlined and linked to them, and the count of open threads.
+ * Later layers add each verse's status here.
  */
 function ReviewVerse({
   verse,
-  newest,
+  versions,
+  threads,
+  page,
   href,
   label,
 }: {
   verse: StudyVerse;
-  /** The council's newest readable version, shown in place of the published readable text. */
-  newest?: Version;
+  /** The council's readable versions: the newest is shown in place of the published readable text. */
+  versions: Version[];
+  threads: Thread[];
+  /** The verse's own page, where its threads are; "" on that page. */
+  page: string;
   href: string;
   /** The link's accessible name: where it goes. */
   label: string;
 }) {
+  const newest = versions.at(-1);
+  const open = threads.filter((t) => !t.resolved).length;
+  const greek = marks("greek", verse, threads, versions);
+  const marked = { verse, threads, versions, page };
   return (
     <div className={isTitle(verse) ? "verse title" : "verse"} id={verse.anchor}>
       <div className="vhead">
@@ -131,21 +234,48 @@ function ReviewVerse({
         </a>
       </div>
       <div className="vbody">
-        <GreekWords verse={verse} />
+        <GreekWords
+          verse={verse}
+          word={(_w, i, text) => {
+            const t = greek[i];
+            return t ? (
+              <a className="w threaded" href={`${page}#thread-${t.id}`}>
+                {text}
+              </a>
+            ) : (
+              <span className="w">{text}</span>
+            );
+          }}
+        />
         <dl className="layers">
           <div>
             <dt>Literal</dt>
             <dd className={verse.english === null ? "missing" : undefined}>
-              {verse.english ?? "Not yet translated."}
+              {verse.english === null ? (
+                "Not yet translated."
+              ) : verse.segments.length ? (
+                <Marked layer="literal" {...marked} />
+              ) : (
+                verse.english
+              )}
             </dd>
           </div>
           <div>
             <dt>Readable{newest && ` v${newest.number}`}</dt>
             <dd className={!newest && verse.readable === null ? "missing" : undefined}>
-              {newest?.text ?? verse.readable ?? "Not drafted yet."}
+              {newest ? (
+                <Marked layer="readable" readable={newest} {...marked} />
+              ) : (
+                (verse.readable ?? "Not drafted yet.")
+              )}
             </dd>
           </div>
         </dl>
+        {open > 0 && (
+          <p className="thread-count">
+            <a href={`${page}#threads`}>{openCount(open)}</a>
+          </p>
+        )}
       </div>
     </div>
   );
@@ -323,6 +453,287 @@ function Versions({
         </>
       ) : (
         <p className="note">None yet. The first version starts from the literal.</p>
+      )}
+    </section>
+  );
+}
+
+const LAYER_NAMES: Record<Layer, string> = {
+  verse: "The whole verse",
+  greek: "The Greek",
+  literal: "The literal",
+  readable: "The readable",
+};
+
+/** "The Greek: <q>ἐν ἀρχῇ</q>", "The readable v2: <q>In the beginning</q>" */
+function ThreadTitle({ thread: t }: { thread: Thread }) {
+  if (t.layer === "verse") return LAYER_NAMES.verse;
+  return (
+    <>
+      {LAYER_NAMES[t.layer]}
+      {t.version !== undefined && ` v${t.version}`}:{" "}
+      <q lang={t.layer === "greek" ? "grc" : undefined}>{t.quote}</q>
+    </>
+  );
+}
+
+/** "Anna, November 30, 2026 at 2:05 PM UTC" */
+const When = ({ who, at }: { who: string; at: string }) => (
+  <>
+    {who}, <time dateTime={at}>{SAVED_AT.format(new Date(at))} UTC</time>
+  </>
+);
+
+/**
+ * One thread: what it is on, its comments, and for a member a reply box and
+ * a button to resolve or reopen it. Its words are quoted as they were, with a
+ * note when the text under it has changed since.
+ */
+function ThreadBody({
+  thread: t,
+  verse,
+  versions,
+  council: { csrf, view = {} },
+  here,
+}: {
+  thread: Thread;
+  verse: StudyVerse;
+  versions: Version[];
+  council: Council;
+  here: string;
+}) {
+  const newest = versions.at(-1);
+  const moved = t.layer !== "verse" && !placed(t, verse, versions);
+  const refused = view.comment?.thread === t.id ? view.comment : undefined;
+  const action = `${here}threads/${t.id}/`;
+  const id = `reply-${t.id}`;
+  return (
+    <>
+      {t.layer === "readable" && newest && t.version !== newest.number && (
+        <p className="note">
+          On v{t.version}; the newest is v{newest.number}.{" "}
+          <a href={`${here}?v=${t.version}#open-title`}>Read v{t.version}</a>
+        </p>
+      )}
+      {moved && (
+        <p className="note">
+          The words have changed since this thread was started. It quotes them as they were.
+        </p>
+      )}
+      <ol className="comments">
+        {t.comments.map((c, i) => (
+          <li key={i}>
+            <p className="byline">
+              <When who={c.author} at={c.at} />
+            </p>
+            <p className="comment-text">{c.body}</p>
+          </li>
+        ))}
+      </ol>
+      {t.resolved && (
+        <p className="note">
+          Resolved by <When who={t.resolved.by} at={t.resolved.at} />.
+        </p>
+      )}
+      {csrf && (
+        <>
+          <form method="post" action={action} className="account-form thread-form">
+            <input type="hidden" name="_csrf" value={csrf} />
+            <div className="field">
+              <label htmlFor={id}>Reply</label>
+              <textarea
+                id={id}
+                name="body"
+                rows={3}
+                required
+                maxLength={MAX_COMMENT}
+                aria-describedby={refused ? `${id}-error` : undefined}
+                aria-invalid={refused ? true : undefined}
+                defaultValue={refused?.body}
+              />
+            </div>
+            {refused && (
+              <p className="error" role="alert" id={`${id}-error`}>
+                {refused.error}
+              </p>
+            )}
+            <button type="submit" className="button primary">
+              Reply
+            </button>
+          </form>
+          <form method="post" action={action} className="resolve-form">
+            <input type="hidden" name="_csrf" value={csrf} />
+            <input type="hidden" name="resolve" value={t.resolved ? "0" : "1"} />
+            <button type="submit" className="button">
+              {t.resolved ? "Reopen this thread" : "Resolve this thread"}
+            </button>
+          </form>
+        </>
+      )}
+    </>
+  );
+}
+
+/**
+ * A verse's comment threads (#120): the open ones, the resolved ones
+ * collapsed, and for a member a form to start one. Without JavaScript a new
+ * thread is two steps: pick the layer (a GET, ?layer=), then the first and
+ * last word and the comment.
+ */
+function Threads({
+  verse,
+  threads,
+  versions,
+  council,
+  here,
+}: {
+  verse: StudyVerse;
+  threads: Thread[];
+  versions: Version[];
+  council: Council;
+  here: string;
+}) {
+  const { csrf, view = {} } = council;
+  const newest = versions.at(-1);
+  const open = threads.filter((t) => !t.resolved);
+  const resolved = threads.filter((t) => t.resolved);
+  const refused = view.comment && view.comment.thread === undefined ? view.comment : undefined;
+  const layer = refused?.layer ?? view.layer ?? "verse";
+  // What each layer offers to start and end a range on.
+  const choices = (l: Layer) => units(l, verse, newest?.text).filter((u) => u.ns.length > 0);
+  const offered = (l: Layer) => l === "verse" || choices(l).length > 0;
+  const words = choices(layer);
+  const body = { verse, versions, council, here };
+  return (
+    <section aria-labelledby="threads" className="threads">
+      <h2 id="threads">Threads</h2>
+      {open.length === 0 && <p className="note">No open threads on this verse.</p>}
+      {open.map((t) => (
+        <article
+          key={t.id}
+          id={`thread-${t.id}`}
+          className="thread"
+          aria-labelledby={`thread-${t.id}-title`}
+        >
+          <h3 id={`thread-${t.id}-title`}>
+            <ThreadTitle thread={t} />
+          </h3>
+          <p className="byline">
+            Started by <When who={t.by} at={t.at} />
+          </p>
+          <ThreadBody thread={t} {...body} />
+        </article>
+      ))}
+      {resolved.length > 0 && (
+        <>
+          <h3>Resolved</h3>
+          {resolved.map((t) => (
+            <details key={t.id} id={`thread-${t.id}`} className="thread">
+              <summary>
+                <ThreadTitle thread={t} />
+              </summary>
+              <p className="byline">
+                Started by <When who={t.by} at={t.at} />
+              </p>
+              <ThreadBody thread={t} {...body} />
+            </details>
+          ))}
+        </>
+      )}
+      <h3 id="new-thread">Start a thread</h3>
+      {csrf ? (
+        <>
+          <form method="get" action={`${here}#new-thread`} className="compare-form">
+            <div className="field">
+              <label htmlFor="layer">On</label>
+              <select id="layer" name="layer" defaultValue={layer}>
+                {(["verse", "greek", "literal", "readable"] as const).filter(offered).map((l) => (
+                  <option key={l} value={l}>
+                    {LAYER_NAMES[l]}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <button type="submit" className="button">
+              Choose
+            </button>
+          </form>
+          {offered(layer) ? (
+            <form method="post" action={`${here}threads/`} className="account-form thread-form">
+              <input type="hidden" name="_csrf" value={csrf} />
+              <input type="hidden" name="layer" value={layer} />
+              {layer === "readable" && (
+                <input type="hidden" name="version" value={newest?.number} />
+              )}
+              <p className="hint">
+                {layer === "verse"
+                  ? "On the whole verse."
+                  : `On words of ${LAYER_NAMES[layer].toLowerCase()}${layer === "readable" ? ` v${newest?.number}` : ""}: one word, or the first and last of a range.`}
+              </p>
+              {layer !== "verse" && (
+                <div className="range">
+                  {(["start", "end"] as const).map((key) => (
+                    <div className="field" key={key}>
+                      <label htmlFor={`thread-${key}`}>
+                        {key === "start" ? "From word" : "To word"}
+                      </label>
+                      <select
+                        id={`thread-${key}`}
+                        name={key}
+                        lang={layer === "greek" ? "grc" : undefined}
+                        defaultValue={
+                          refused?.[key] ||
+                          (key === "start" ? words[0]!.ns[0] : words.at(-1)!.ns.at(-1))
+                        }
+                      >
+                        {words.map((u, i) => {
+                          const n = key === "start" ? u.ns[0]! : u.ns.at(-1)!;
+                          return (
+                            <option key={i} value={n}>
+                              {`${i + 1}. ${u.text}`}
+                            </option>
+                          );
+                        })}
+                      </select>
+                    </div>
+                  ))}
+                </div>
+              )}
+              <div className="field">
+                <label htmlFor="thread-body">Comment</label>
+                <textarea
+                  id="thread-body"
+                  name="body"
+                  rows={4}
+                  required
+                  maxLength={MAX_COMMENT}
+                  aria-describedby={refused ? "thread-error" : undefined}
+                  aria-invalid={refused ? true : undefined}
+                  defaultValue={refused?.body}
+                />
+              </div>
+              {refused && (
+                <p className="error" role="alert" id="thread-error">
+                  {refused.error}
+                </p>
+              )}
+              <button type="submit" className="button primary">
+                Start the thread
+              </button>
+            </form>
+          ) : (
+            <p className="note">
+              {layer === "readable"
+                ? "The readable layer has no saved version yet: save one, then comment on its words."
+                : "This layer has no words to comment on in this verse."}
+            </p>
+          )}
+        </>
+      ) : (
+        <p className="note">
+          <a href={`${SIGN_IN}?${new URLSearchParams({ next: here })}`}>Sign in</a> to start or
+          reply to a thread. Anyone can read them.
+        </p>
       )}
     </section>
   );
