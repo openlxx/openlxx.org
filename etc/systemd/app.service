@@ -20,6 +20,9 @@ Environment=HOST=@APP_HOST@
 Environment=PORT=@APP_PORT@
 # Optional overrides and secrets; missing file is not an error.
 EnvironmentFile=-/etc/@SERVICE_NAME@/@SERVICE_NAME@.env
+# The council database settings, rewritten by every deploy from the repository
+# secrets (make deploy/secrets). Read last, so they win over the file above.
+EnvironmentFile=-@DB_ENV_FILE@
 
 Restart=on-failure
 RestartSec=5s
