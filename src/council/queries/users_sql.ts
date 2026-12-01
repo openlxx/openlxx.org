@@ -7,7 +7,7 @@ interface Client {
 export const createUserQuery = `-- name: CreateUser :one
 INSERT INTO users (display_name, password_hash, role, cc0_agreed_at)
 VALUES ($1, $2, $3, now())
-RETURNING id, display_name, password_hash, role, active, cc0_agreed_at, last_seen_at, created_at`;
+RETURNING id, display_name, password_hash, role, active, cc0_agreed_at, last_seen_at, created_at, terms_agreed_at, terms_version`;
 
 export interface CreateUserArgs {
     displayName: string;
@@ -24,6 +24,8 @@ export interface CreateUserRow {
     cc0AgreedAt: Date;
     lastSeenAt: Date | null;
     createdAt: Date;
+    termsAgreedAt: Date | null;
+    termsVersion: string | null;
 }
 
 export async function createUser(client: Client, args: CreateUserArgs): Promise<CreateUserRow | null> {
@@ -44,12 +46,14 @@ export async function createUser(client: Client, args: CreateUserArgs): Promise<
         active: row[4],
         cc0AgreedAt: row[5],
         lastSeenAt: row[6],
-        createdAt: row[7]
+        createdAt: row[7],
+        termsAgreedAt: row[8],
+        termsVersion: row[9]
     };
 }
 
 export const getUserByDisplayNameQuery = `-- name: GetUserByDisplayName :one
-SELECT id, display_name, password_hash, role, active, cc0_agreed_at, last_seen_at, created_at FROM users
+SELECT id, display_name, password_hash, role, active, cc0_agreed_at, last_seen_at, created_at, terms_agreed_at, terms_version FROM users
 WHERE lower(display_name) = lower($1)`;
 
 export interface GetUserByDisplayNameArgs {
@@ -65,6 +69,8 @@ export interface GetUserByDisplayNameRow {
     cc0AgreedAt: Date;
     lastSeenAt: Date | null;
     createdAt: Date;
+    termsAgreedAt: Date | null;
+    termsVersion: string | null;
 }
 
 export async function getUserByDisplayName(client: Client, args: GetUserByDisplayNameArgs): Promise<GetUserByDisplayNameRow | null> {
@@ -85,7 +91,9 @@ export async function getUserByDisplayName(client: Client, args: GetUserByDispla
         active: row[4],
         cc0AgreedAt: row[5],
         lastSeenAt: row[6],
-        createdAt: row[7]
+        createdAt: row[7],
+        termsAgreedAt: row[8],
+        termsVersion: row[9]
     };
 }
 

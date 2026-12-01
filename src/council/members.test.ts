@@ -42,6 +42,7 @@ async function join(base: string, db: pg.ClientBase, name: string, role = "membe
         password: PASSWORD,
         confirm: PASSWORD,
         cc0: "yes",
+        terms: "yes",
       })
     ).status
   ).toBe(303);
@@ -91,6 +92,7 @@ describe.skipIf(skipWithoutCouncilDb)("council members page (Postgres)", () => {
             password: PASSWORD,
             confirm: PASSWORD,
             cc0: "yes",
+            terms: "yes",
           })
         ).status
       ).toBe(303);

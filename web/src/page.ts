@@ -281,8 +281,13 @@ export type Account =
       csrf: string;
       name: string;
       invitedBy: string | null;
+      /** The boxes as sent, so a refused form keeps them. */
+      cc0?: boolean;
+      terms?: boolean;
       error?: string;
       confirmError?: string;
+      /** The field the error is about (#176). */
+      invalid?: "terms";
     }
   /** A reset link's form: `name` is the member's. */
   | { form: "reset"; csrf: string; name: string; error?: string; confirmError?: string }

@@ -21,8 +21,10 @@ WITH invite AS (
   WHERE token_hash = sqlc.arg(token_hash) AND used_at IS NULL AND expires_at > now()
   RETURNING role
 )
-INSERT INTO users (display_name, password_hash, role, cc0_agreed_at)
-SELECT sqlc.arg(display_name), sqlc.arg(password_hash), invite.role, now() FROM invite
+INSERT INTO users (display_name, password_hash, role, cc0_agreed_at, terms_agreed_at, terms_version)
+SELECT sqlc.arg(display_name), sqlc.arg(password_hash), invite.role, now(), now(),
+  sqlc.arg(terms_version)::text
+FROM invite
 RETURNING id, display_name, role;
 
 -- name: CreatePasswordReset :one
