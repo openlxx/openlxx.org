@@ -81,7 +81,7 @@ describe("review pages", () => {
       council: { members: 2, versions: {}, approvals: {}, accepted: {} },
     });
     expect(html).toContain("Genesis 31:48a");
-    expect(html).toContain("The council has 2 members.");
+    expect(html).toMatch(/Verse \d+ of \d+ · <a rel="prev"/);
     expect(html).toContain(`href="${SIGN_IN}"`);
     expect(html).not.toContain("<form");
     // The chapter's verses link to their own pages.
@@ -125,7 +125,7 @@ describe("review pages", () => {
       council: { members: 0, versions: {}, approvals: {}, accepted: {} },
     });
     expect(html).toContain('<a rel="next" href="/review/exodus/1/">');
-    expect(html).toContain('<a href="/read/genesis/50/">Read this chapter</a>');
+    expect(html).toContain('<a href="/read/genesis/50/">Read</a>');
   });
 
   it("shows a verse's versions, the edit form for a member and a comparison", async () => {
@@ -144,6 +144,7 @@ describe("review pages", () => {
     expect(fresh).toContain('name="base" value="0"');
     expect(fresh).toMatch(new RegExp(`<textarea[^>]*>${literal.slice(0, 20)}`));
     expect(fresh).toContain("None yet.");
+    expect(fresh).toContain("Save as v1");
 
     const versions = {
       [ref]: [
@@ -175,8 +176,26 @@ describe("review pages", () => {
     // Signed out: no edit form, a way to sign in, the history and the comparison.
     expect(html).not.toContain("<textarea");
     expect(html).toContain("/review/sign-in/?next=%2Freview%2Fgenesis%2F1%2F1%2F");
-    expect(html).toContain("v1 by Anna, <time");
+    // Every version's text in the list, newest first, the one shown marked.
+    expect(html).toMatch(
+      /<li><span class="v">v2<\/span><div><p class="version-text"><q>In the beginning God created &lt;b&gt;<\/q>/
+    );
+    expect(html).toContain('<li class="current"><span class="v">v1</span>');
+    expect(html).toContain("Anna · <time");
+    expect(html).toContain("Nov 30, 2026</time>");
     expect(html).toContain("November 30, 2026 at 2:05 PM UTC");
+    // ?v=1: the readable layer shows v1, and the switcher says so.
+    expect(html).toContain("<dt>Readable v1</dt>");
+    expect(html).toContain('data-layer="readable" data-version="1"');
+    expect(html).toContain(
+      '<a href="/review/genesis/1/1/?v=1#genesis-1-1" aria-current="true">v1</a>'
+    );
+    expect(html).toContain(
+      '<a href="/review/genesis/1/1/#genesis-1-1">v2<span class="visually-hidden"> (newest)</span></a>'
+    );
+    expect(html).toContain("An earlier version. The newest is v2.");
+    expect(html).toContain('<a href="/review/genesis/1/1/?v=2#genesis-1-1">Show v2 above</a>');
+    expect(html).toContain('<h3 id="compare">Changes from v1 to v2</h3>');
     expect(html).toContain("Someone saved v1 while you were writing.");
     expect(html).toContain("&lt;b&gt;");
     expect(html).toMatch(/<del><span class="visually-hidden">removed: <\/span>made<\/del>/);
@@ -210,16 +229,110 @@ describe("review pages", () => {
       accepted: { [ref]: { number: 1, forced: { by: "Anna", reason: "Clement <away>" }, at } },
       roster: ["Anna", "Basil", "Clement"],
     };
-    // The chapter: a status on every verse, and where the member's approval stands.
+    // The chapter: a status on every verse, where the member's approval
+    // stands, and one primary action: here, approving v2 of verse 1.
     const chapterPage = page({
       chapter: gen,
       council: { ...council, csrf: "t", you: { name: "Basil", admin: false } },
     });
-    expect(chapterPage).toContain("Accepted by an admin: v1 · 1 of 3");
-    expect(chapterPage).toContain('<a href="/read/genesis/1/#genesis-1-1">Published on /read/</a>');
-    expect(chapterPage).toContain("In review: v2 · 1 of 3");
-    expect(chapterPage).toContain("Your approval is on v1, an earlier version");
-    expect(chapterPage).toContain("No version yet");
+    expect(chapterPage).toContain('<span class="chip">In review · 1 of 3 approvals</span>');
+    expect(chapterPage).toContain("v1 is accepted");
+    expect(chapterPage).toContain('<span class="you">Your approval is on v1</span>');
+    expect(chapterPage).toContain('<span class="chip none">No version yet</span>');
+    expect(chapterPage).toContain('class="verse needs" id="genesis-1-1"');
+    expect(chapterPage).toContain("1 verse is waiting for your approval.");
+    expect(chapterPage).toContain('<a href="#genesis-1-1">Go to verse 1</a>');
+    expect(chapterPage).toContain('action="/review/genesis/1/1/approve#genesis-1-1"');
+    expect(chapterPage).toContain('<input type="hidden" name="back" value="genesis-1-1"/>');
+    expect(chapterPage.match(/class="button primary"/g)).toHaveLength(1);
+    expect(chapterPage).toContain(
+      'Approve v2<span class="visually-hidden"> of verse 1</span></button>'
+    );
+    expect(chapterPage).toContain(
+      '<a class="button" href="/review/genesis/1/2/#write">Write the first version<span class="visually-hidden"> of verse 2</span></a>'
+    );
+    expect(chapterPage).toContain(
+      '<a class="text-button" href="/review/genesis/1/1/#write">Revise'
+    );
+    expect(chapterPage).not.toContain("Withdraw");
+
+    // Accepted, by the council or by an admin: no primary action, a note.
+    const settled = (forced: { by: string; reason: string } | null) =>
+      page({
+        chapter: gen,
+        council: {
+          ...council,
+          approvals: { [ref]: [{ member: "Basil", number: 2 }] },
+          accepted: { [ref]: { number: 2, forced, at } },
+          csrf: "t",
+          you: { name: "Basil", admin: false },
+        },
+      });
+    const unanimous = settled(null);
+    expect(unanimous).toContain(
+      '<span class="chip accepted"><span aria-hidden="true">✓ </span>Accepted · 1 of 3 approvals</span>'
+    );
+    expect(unanimous).toContain('<span class="you">You approved v2</span>');
+    expect(unanimous).not.toContain("button primary");
+    expect(unanimous).toContain("Nothing in this chapter is waiting for your approval.");
+    expect(settled({ by: "Anna", reason: "r" })).toContain(
+      '<span class="chip forced">Accepted by an admin · 1 of 3 approvals</span>'
+    );
+
+    // Signed out: no buttons, one quiet way to sign in.
+    const outChapter = page({ chapter: gen, council });
+    expect(outChapter).not.toContain("<form");
+    expect(outChapter).not.toContain("#write");
+    expect(outChapter).toContain(">Council members sign in</a>");
+
+    // The verse, for a member it waits on: the next step by the status, once,
+    // and the next verse that needs them.
+    const basil = page({
+      chapter: gen,
+      verse: "1",
+      council: {
+        ...council,
+        csrf: "t",
+        view: {},
+        you: { name: "Basil", admin: false },
+        next: { title: "Genesis 1:5", href: "/review/genesis/1/5/" },
+      },
+    });
+    expect(basil).toContain('<span class="you">Your approval is on v1</span>');
+    expect(basil).toContain('action="/review/genesis/1/1/approve#approvals"');
+    expect(basil.match(/>Approve v2</g)).toHaveLength(1);
+    expect(basil.match(/class="button primary"/g)).toHaveLength(1);
+    expect(basil).toContain(
+      '<a href="/review/genesis/1/5/">Next verse that needs you: Genesis 1:5</a>'
+    );
+    expect(basil).toContain('<a rel="next" href="/review/genesis/1/2/">Next verse</a>');
+    // Showing v1: the approve of v2 moves to v2's own row, by its text.
+    const older = page({
+      chapter: gen,
+      verse: "1",
+      council: { ...council, csrf: "t", view: { open: 1 }, you: { name: "Basil", admin: false } },
+    });
+    expect(older).not.toContain("button primary");
+    // The next verse is the one that needs you: one link says both.
+    const merged = page({
+      chapter: gen,
+      verse: "1",
+      council: {
+        ...council,
+        view: {},
+        csrf: "t",
+        you: { name: "Basil", admin: false },
+        next: { title: "Genesis 1:2", href: "/review/genesis/1/2/" },
+      },
+    });
+    expect(merged).toContain(
+      '<a rel="next" href="/review/genesis/1/2/">Next verse (needs you)</a>'
+    );
+    expect(merged).not.toContain("Next verse that needs you");
+    expect(older.match(/>Approve v2</g)).toHaveLength(1);
+    expect(basil).toContain(
+      '<h1>Genesis 1:1</h1><span class="chip">In review · 1 of 3 approvals</span>'
+    );
 
     // The verse, for an admin: the reason, the roster, the buttons and the form.
     const admin = page({
@@ -229,18 +342,21 @@ describe("review pages", () => {
     });
     expect(admin).toContain("v1 was accepted by Anna without full approval");
     expect(admin).toContain("Clement &lt;away&gt;");
-    expect(admin).toMatch(/Basil<\/span><span class="yes">Approved v1, an earlier version/);
+    expect(admin).toMatch(/Basil<\/span><span>Approved v1, an earlier version/);
     expect(admin).toMatch(/Clement<\/span><span>Not yet/);
     expect(admin).toContain("You approved v2");
     expect(admin).toContain('action="/review/genesis/1/1/withdraw#approvals"');
     expect(admin).toContain('action="/review/genesis/1/1/accept#approvals"');
-    expect(admin).toContain("Approve v1");
+    expect(admin).toContain(">Approve v1<");
+    expect(admin).toContain("<legend>Admin: accept without full approval</legend>");
     expect(admin).not.toContain("Approve v2");
 
     // Signed out: everything to read, no forms that write.
     const out = page({ chapter: gen, verse: "1", council: { ...council, view: {} } });
     expect(out).toContain("approved by Anna");
     expect(out).not.toContain('method="post"');
+    expect(out).not.toContain("Next verse that needs you");
+    expect(out).toContain("to comment, write and approve.");
   });
 
   it("shows threads on each layer, marks their words and keeps moved ones quoted", async () => {
@@ -293,8 +409,8 @@ describe("review pages", () => {
     );
     // The hooks a text selection is read from (council.ts).
     expect(signedOut).toContain('<div class="words" lang="grc" data-layer="greek">');
-    expect(signedOut).toContain('<dd data-layer="literal">');
-    expect(signedOut).toContain('<dd data-layer="readable" data-version="2">');
+    expect(signedOut).toContain('<dd class="literal" data-layer="literal">');
+    expect(signedOut).toContain('<dd class="readable" data-layer="readable" data-version="2">');
     expect(signedOut).not.toContain(`href="#thread-3"`);
     expect(signedOut).toContain(
       "The words have changed since this thread was started. It quotes them as they were."
@@ -313,9 +429,9 @@ describe("review pages", () => {
     expect(signedOut).toContain("Comment 1 &lt;script&gt;");
     expect(signedOut).toMatch(/<details id="thread-7" class="thread">/);
     expect(signedOut).toContain("Resolved by Basil");
-    expect(signedOut).toContain("7 open threads");
+    expect(signedOut).toContain('<span class="count"> 7 open threads, 1 resolved</span>');
     expect(signedOut).not.toContain(`method="post"`);
-    expect(signedOut).toContain("to start or reply to a thread");
+    expect(signedOut).not.toContain("Start a thread");
 
     // A member: a reply box and a resolve button on each thread, and the
     // two-step form for a new one, here on the Greek.
@@ -353,7 +469,9 @@ describe("review pages", () => {
     // The chapter: marks link to the verse's page, and the count.
     const html = page({ chapter: gen, council });
     expect(html).toContain('href="/review/genesis/1/1/#thread-2"');
-    expect(html).toContain('<a href="/review/genesis/1/1/#threads">7 open threads</a>');
+    expect(html).toContain(
+      '<a href="/review/genesis/1/1/#threads">7 open threads, 1 resolved<span class="visually-hidden"> of verse 1</span></a>'
+    );
   });
 
   it("answers null for a chapter that is not there", async () => {

@@ -2,7 +2,7 @@
 // whole and nothing hydrates (src/lib/site.ts), so every action is a plain
 // form that posts and redirects back; this script only shortens the way:
 //   - a copy button for a new invite or reset link (Members.tsx);
-//   - on a verse's review page, the forms post in place: the answer's page
+//   - on the review pages, the forms post in place: the answer's page
 //     replaces the parts that change, focus goes to what the action touched
 //     and a status line says what happened (an error says what to do);
 //   - selecting words in a layer offers a thread on them, filling in the
@@ -18,8 +18,12 @@ const LAYER_NAMES: Record<string, string> = {
 
 /** The parts of a verse's page an action can change, swapped for the answer's. */
 const SWAPPED = [
+  ".subline",
+  ".title-row",
+  ".needs-you",
   ".verses",
   "section.threads",
+  "section.write",
   "section.approvals",
   "section.versions",
   ".attention-link",
@@ -162,6 +166,12 @@ function postInPlace(review: HTMLElement, say: (text: string) => void): void {
       }
       if (!res.headers.get("content-type")?.includes("text/html")) {
         throw new Error((await res.text()).trim() || `The server answered ${res.status}.`);
+      }
+      // Refused from the chapter's page: the answer is the verse's page, with
+      // the reason. Go there, as the form would have without JavaScript.
+      if (!res.ok && form.querySelector("input[name=back]")) {
+        HTMLFormElement.prototype.submit.call(form);
+        return;
       }
       const next = new DOMParser().parseFromString(await res.text(), "text/html");
       for (const selector of SWAPPED) {

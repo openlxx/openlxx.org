@@ -6,6 +6,7 @@ import { viewer } from "../council/accounts.js";
 import { LAYERS, type Layer } from "../council/anchors.js";
 import { approve, forceAccept, MAX_REASON, readCache } from "../council/approvals.js";
 import { markRead } from "../council/attention.js";
+import { listAttention } from "../council/queries/attention_sql.js";
 import {
   listAccepted,
   listActiveMembers,
@@ -241,6 +242,8 @@ interface ReviewChapter {
 /** A verse of a review page's chapter: its words and literal segments anchor threads (#120). */
 export interface ReviewItem {
   verse?: string;
+  /** Its id on the chapter's page ("genesis-1-1"). */
+  anchor?: string;
   ref?: string;
   words?: { n: number; word: string }[];
   segments?: { text: string; ns: number[] }[];
@@ -253,6 +256,8 @@ export interface ReviewPages {
   /** Every book's chapters with their verse counts, for the progress pages (#122). */
   books: ReviewBook[];
   render: RenderPage;
+  /** A verse by its ref, for the next verse that needs the member. */
+  verse?: VerseLink;
 }
 
 /** A book's chapters (web/review.ts ReviewBook): id is the ref's book ('gen'), labels as in the ref. */
@@ -309,7 +314,7 @@ function askedFor(query: express.Request["query"]): VersionView {
  * down reaches councilUnavailableHandler (503).
  */
 export function reviewRoute(
-  { chapter: find, render }: ReviewPages,
+  { chapter: find, render, verse: link }: ReviewPages,
   answer: (
     req: express.Request,
     res: express.Response,
@@ -329,16 +334,20 @@ export function reviewRoute(
     const { council } = (req as Request<Dependencies>).deps;
     const show = async (view: VersionView, status = 200) => {
       const refs = (one ? [one] : chapter.items).flatMap((i) => (i.ref ? [i.ref] : []));
-      const [count, rows, threads, comments, approvals, accepted, roster] = await Promise.all([
-        countActiveMembers(council),
-        listVersions(council, { refs }),
-        listThreads(council, { refs }),
-        one?.ref ? listComments(council, { ref: one.ref }) : [],
-        listApprovals(council, { refs }),
-        listAccepted(council, { refs }),
-        verse === undefined ? [] : listActiveMembers(council),
-      ]);
       const { member, csrf } = res.locals;
+      const [count, rows, threads, comments, approvals, accepted, roster, waiting] =
+        await Promise.all([
+          countActiveMembers(council),
+          listVersions(council, { refs }),
+          listThreads(council, { refs }),
+          one?.ref ? listComments(council, { ref: one.ref }) : [],
+          listApprovals(council, { refs }),
+          listAccepted(council, { refs }),
+          verse === undefined ? [] : listActiveMembers(council),
+          one?.ref && member && link ? listAttention(council, { userId: member.id }) : [],
+        ]);
+      const next = one?.ref && nextNeed(waiting, chapter.items, one.ref);
+      const nextLink = next && link?.(next);
       res
         .status(status)
         .set("Cache-Control", "no-cache")
@@ -410,6 +419,7 @@ export function reviewRoute(
                   ...(member &&
                     csrf && { csrf, you: { name: member.name, admin: member.role === "admin" } }),
                   ...(verse !== undefined && { view, roster: roster.map((r) => r.displayName) }),
+                  ...(nextLink && { next: nextLink }),
                 },
               },
             },
@@ -419,6 +429,22 @@ export function reviewRoute(
     };
     await answer(req, res, show, one?.ref, one);
   };
+}
+
+/**
+ * The next verse that needs the member after CURRENT (#166), from what Needs
+ * attention lists: the next one in the chapter, else the chapter's first, else
+ * any other.
+ */
+export function nextNeed(
+  waiting: readonly { ref: string }[],
+  items: readonly ReviewItem[],
+  current: string
+): string | undefined {
+  const refs = new Set(waiting.map((w) => w.ref).filter((r) => r !== current));
+  const order = items.flatMap((i) => (i.ref ? [i.ref] : []));
+  const after = order.slice(order.indexOf(current) + 1);
+  return after.find((r) => refs.has(r)) ?? order.find((r) => refs.has(r)) ?? [...refs][0];
 }
 
 /**
@@ -515,7 +541,7 @@ const versionField = (req: express.Request): number =>
  * other version of the verse, then goes back to the verse.
  */
 export const approveHandler = (pages: ReviewPages): express.RequestHandler =>
-  reviewRoute(pages, async (req, res, show, ref) => {
+  reviewRoute(pages, async (req, res, show, ref, item) => {
     const number = versionField(req);
     const done =
       ref !== undefined &&
@@ -528,7 +554,14 @@ export const approveHandler = (pages: ReviewPages): express.RequestHandler =>
       await show({ refused: { error: `This verse has no v${number} to approve.` } }, 400);
       return;
     }
-    res.redirect(303, `${versePage(req)}#approvals`);
+    // Approved from the chapter's page: back to the verse there.
+    const back = (req.body as Record<string, unknown> | undefined)?.back;
+    res.redirect(
+      303,
+      item?.anchor && back === item.anchor
+        ? `${versePage(req).replace(/[^/]+\/$/, "")}#${item.anchor}`
+        : `${versePage(req)}#approvals`
+    );
   });
 
 /** POST /review/<slug>/<chapter>/<verse>/withdraw, behind requireMember: withdraws the member's approval. */

@@ -1,8 +1,9 @@
 // The council's review pages (/review/<slug>/<chapter>/ and a verse's own,
 // /review/<slug>/<chapter>/<verse>/), rendered by the server for each request
 // and complete without JavaScript. Each verse shows its Greek words with
-// their glosses, as on /study/, and both English layers. Public and read-only:
-// the forms come with versions (#118), approvals (#119) and threads (#120).
+// their glosses, as on /study/, and both English layers, then where it stands
+// and the signed-in member's next step (#166). A verse's page follows the
+// work: read, discuss (threads, #120), revise (versions, #118), approve (#119).
 import {
   chapterHref,
   isTitle,
@@ -26,16 +27,27 @@ import { diffWords } from "../../src/council/diff";
 import { Crumbs, names } from "./Reading";
 import { GreekWords } from "./Study";
 
-const members = ({ members: n }: Council) =>
-  n === 0
-    ? "The council has no members yet."
-    : `The council has ${n} ${n === 1 ? "member" : "members"}.`;
+const signIn = (next: string) => `${SIGN_IN}?${new URLSearchParams({ next })}`;
+
+/** "31 verses: 1 accepted, 12 in review, 18 without a version" */
+function tally(council: Council, verses: StudyVerse[]): string {
+  const count = (k: Stage["kind"]) => verses.filter((v) => stage(council, v.ref).kind === k).length;
+  const parts = [
+    [count("accepted"), "accepted"],
+    [count("forced"), "accepted by an admin"],
+    [count("open"), "in review"],
+    [count("none"), "without a version"],
+  ] as const;
+  const said = parts.filter(([n]) => n > 0).map(([n, what]) => `${n} ${what}`);
+  return `${verses.length} ${verses.length === 1 ? "verse" : "verses"}${said.length ? `: ${said.join(", ")}` : ""}`;
+}
 
 export function ReviewPage({ review }: { review: Review }) {
-  const { chapter, council } = review;
+  const { chapter } = review;
   const { slug } = chapter.book;
-  const verse = review.verse;
-  const one = chapter.items.find((i): i is StudyVerse => i.kind === "verse" && i.verse === verse);
+  const verses = chapter.items.filter((i): i is StudyVerse => i.kind === "verse");
+  const at = verses.findIndex((v) => v.verse === review.verse);
+  const one = verses[at];
   const chapterReview = reviewHref(slug, chapter.label);
   return (
     <article className="chapter study review">
@@ -44,96 +56,181 @@ export function ReviewPage({ review }: { review: Review }) {
         book={{ english: chapter.book.english, href: reviewBookHref(slug) }}
         chapter={one && { href: chapterReview, title: chapter.title }}
       />
-      <p className="eyebrow">Council review</p>
-      <h1>
-        {one
-          ? `${chapter.title}${/^\d+$/.test(chapter.label) ? ":" : ", verse "}${one.verse}`
-          : chapter.title}
-      </h1>
-      <p className="note">
-        The council drafts the readable English verse by verse, from the literal. Anyone can read
-        every draft; only council members write. {members(council)}
-      </p>
-      <p className="edition">
-        <a href={chapterHref(slug, chapter.label)}>Read this chapter</a>
-        {" · "}
-        <a href={studyHref(slug, chapter.label)}>Study this chapter word by word</a>
-      </p>
       {one ? (
-        <>
-          <div className="verses">
-            <ReviewVerse
-              verse={one}
-              versions={council.versions[one.ref] ?? []}
-              threads={council.threads?.[one.ref] ?? []}
-              page=""
-              council={council}
-              href={`${chapterReview}#${one.anchor}`}
-              label={`Verse ${one.verse} in ${chapter.title}`}
-              read={`${chapterHref(slug, chapter.label)}#${one.anchor}`}
-            />
-          </div>
-          <Threads
-            verse={one}
-            threads={council.threads?.[one.ref] ?? []}
-            versions={council.versions[one.ref] ?? []}
-            council={council}
-            here={reviewHref(slug, chapter.label, one.verse)}
-          />
-          <Versions
-            verse={one}
-            versions={council.versions[one.ref] ?? []}
-            council={council}
-            here={reviewHref(slug, chapter.label, one.verse)}
-          />
-          <Approvals
-            versions={council.versions[one.ref] ?? []}
-            council={council}
-            ref_={one.ref}
-            here={reviewHref(slug, chapter.label, one.verse)}
-          />
-        </>
+        <VersePage
+          review={review}
+          verse={one}
+          at={at}
+          verses={verses}
+          title={`${chapter.title}${/^\d+$/.test(chapter.label) ? ":" : ", verse "}${one.verse}`}
+          here={reviewHref(slug, chapter.label, one.verse)}
+          back={`${chapterReview}#${one.anchor}`}
+          backLabel={`Verse ${one.verse} in ${chapter.title}`}
+        />
       ) : (
-        <>
-          <div className="verses">
-            {chapter.items.map((item, i) =>
-              item.kind === "verse" ? (
-                <ReviewVerse
-                  key={item.anchor}
-                  verse={item}
-                  versions={council.versions[item.ref] ?? []}
-                  threads={council.threads?.[item.ref] ?? []}
-                  page={reviewHref(slug, chapter.label, item.verse)}
-                  council={council}
-                  href={reviewHref(slug, chapter.label, item.verse)}
-                  label={`Open verse ${item.verse}`}
-                  read={`${chapterHref(slug, chapter.label)}#${item.anchor}`}
-                />
-              ) : (
-                <p className="interruption" key={i}>
-                  Swete prints {names(item.chapters)} here.
-                </p>
-              )
-            )}
-          </div>
-          <nav className="pager" aria-label="Previous and next chapter">
-            {chapter.prev && (
-              <a rel="prev" href={chapter.prev.href}>
-                <span>Previous</span> {chapter.prev.title}
-              </a>
-            )}
-            {chapter.next && (
-              <a rel="next" href={chapter.next.href}>
-                <span>Next</span> {chapter.next.title}
-              </a>
-            )}
-          </nav>
-        </>
+        <ChapterPage review={review} verses={verses} />
       )}
     </article>
   );
 }
 
+/** The chapter: every verse with its status, the verses that need the member first in mind. */
+function ChapterPage({ review, verses }: { review: Review; verses: StudyVerse[] }) {
+  const { chapter, council } = review;
+  const { slug } = chapter.book;
+  const needy = verses.filter((v) => stage(council, v.ref).needs);
+  return (
+    <>
+      <h1>{chapter.title}</h1>
+      <p className="subline">
+        Review · {tally(council, verses)}. <a href={chapterHref(slug, chapter.label)}>Read</a> ·{" "}
+        <a href={studyHref(slug, chapter.label)}>Study</a> ·{" "}
+        <a href={reviewBookHref(slug)}>Progress</a>
+        {!council.you && (
+          <>
+            {" · "}
+            <a href={signIn(reviewHref(slug, chapter.label))}>Council members sign in</a>
+          </>
+        )}
+      </p>
+      {council.you && (
+        <p className="notice needs-you">
+          {needy.length === 0 ? (
+            "Nothing in this chapter is waiting for your approval."
+          ) : (
+            <>
+              {needy.length === 1
+                ? "1 verse is waiting for your approval."
+                : `${needy.length} verses are waiting for your approval.`}{" "}
+              <a href={`#${needy[0]!.anchor}`}>Go to verse {needy[0]!.verse}</a>
+            </>
+          )}
+        </p>
+      )}
+      <div className="verses">
+        {chapter.items.map((item, i) =>
+          item.kind === "verse" ? (
+            <ReviewVerse
+              key={item.anchor}
+              verse={item}
+              council={council}
+              here={reviewHref(slug, chapter.label, item.verse)}
+              href={reviewHref(slug, chapter.label, item.verse)}
+              label={`Open verse ${item.verse}`}
+            />
+          ) : (
+            <p className="interruption" key={i}>
+              Swete prints {names(item.chapters)} here.
+            </p>
+          )
+        )}
+      </div>
+      <nav className="pager" aria-label="Previous and next chapter">
+        {chapter.prev && (
+          <a rel="prev" href={chapter.prev.href}>
+            <span>Previous</span> {chapter.prev.title}
+          </a>
+        )}
+        {chapter.next && (
+          <a rel="next" href={chapter.next.href}>
+            <span>Next</span> {chapter.next.title}
+          </a>
+        )}
+      </nav>
+    </>
+  );
+}
+
+/**
+ * One verse opened up, in the order of the work: the verse (read), its
+ * threads (discuss), a new version and the versions so far (revise), and who
+ * approves what (approve). Wide screens put the threads beside the rest.
+ */
+function VersePage({
+  review: { chapter, council },
+  verse,
+  at,
+  verses,
+  title,
+  here,
+  back,
+  backLabel,
+}: {
+  review: Review;
+  verse: StudyVerse;
+  at: number;
+  verses: StudyVerse[];
+  title: string;
+  here: string;
+  back: string;
+  backLabel: string;
+}) {
+  const { slug } = chapter.book;
+  const versions = council.versions[verse.ref] ?? [];
+  const threads = council.threads?.[verse.ref] ?? [];
+  const [prev, next] = [verses[at - 1], verses[at + 1]];
+  return (
+    <>
+      <p className="subline">
+        Verse {at + 1} of {verses.length}
+        {prev && (
+          <>
+            {" · "}
+            <a rel="prev" href={reviewHref(slug, chapter.label, prev.verse)}>
+              Previous verse
+            </a>
+          </>
+        )}
+        {next && (
+          <>
+            {" · "}
+            <a rel="next" href={reviewHref(slug, chapter.label, next.verse)}>
+              Next verse
+              {council.next?.href === reviewHref(slug, chapter.label, next.verse) && " (needs you)"}
+            </a>
+          </>
+        )}
+        {council.next &&
+          council.next.href !== (next && reviewHref(slug, chapter.label, next.verse)) && (
+            <>
+              {" · "}
+              <a href={council.next.href}>Next verse that needs you: {council.next.title}</a>
+            </>
+          )}
+      </p>
+      <div className="title-row">
+        <h1>{title}</h1>
+        <Chip council={council} ref_={verse.ref} />
+      </div>
+      <div className="verses">
+        <ReviewVerse
+          verse={verse}
+          council={council}
+          here={here}
+          page=""
+          href={back}
+          label={backLabel}
+        />
+      </div>
+      <div className="detail">
+        <Threads
+          verse={verse}
+          threads={threads}
+          versions={versions}
+          council={council}
+          here={here}
+        />
+        <div className="work">
+          {council.csrf && (
+            <Write verse={verse} versions={versions} council={council} here={here} />
+          )}
+          <Versions verse={verse} versions={versions} council={council} here={here} />
+          <Approvals versions={versions} council={council} ref_={verse.ref} here={here} />
+        </div>
+      </div>
+    </>
+  );
+}
 /**
  * Where thread T is in its layer's text now, or null when its words have
  * changed since it was started (or, for a readable thread, its version is
@@ -267,43 +364,52 @@ function Marked({
   });
 }
 
-const openCount = (n: number) => `${n} open ${n === 1 ? "thread" : "threads"}`;
+const threadCount = (open: number, resolved: number) =>
+  [open && `${open} open ${open === 1 ? "thread" : "threads"}`, resolved && `${resolved} resolved`]
+    .filter(Boolean)
+    .join(", ");
+
+/** The version shown as the readable layer: the one ?v= asks for on a verse's page, or the newest. */
+const shownVersion = (versions: Version[], council: Council, one: boolean) =>
+  (one && versions.find((v) => v.number === council.view?.open)) || versions.at(-1);
 
 /**
  * A verse: its number links to HREF (the verse's own page, or back to the
  * chapter from there), then the Greek and the two English layers, words with
- * open threads underlined and linked to them, and the count of open threads.
- * Its status (#119) follows.
+ * open threads underlined and linked to them. On a verse's page (PAGE is "")
+ * the readable layer can show any version; on the chapter, the newest. A row
+ * of where the verse stands and the member's next step follows.
  */
 function ReviewVerse({
   verse,
-  versions,
-  threads,
-  page,
   council,
+  here,
+  page = here,
   href,
   label,
-  read,
 }: {
   verse: StudyVerse;
-  /** The council's readable versions: the newest is shown in place of the published readable text. */
-  versions: Version[];
-  threads: Thread[];
-  /** The verse's own page, where its threads are; "" on that page. */
-  page: string;
   council: Council;
+  /** The verse's own page. */
+  here: string;
+  /** Where the verse's threads are: "" on its own page. */
+  page?: string;
   href: string;
   /** The link's accessible name: where it goes. */
   label: string;
-  /** The verse on /read/, where its accepted text is published (#123). */
-  read: string;
 }) {
+  const one = page === "";
+  const versions = council.versions[verse.ref] ?? [];
+  const threads = council.threads?.[verse.ref] ?? [];
   const newest = versions.at(-1);
-  const open = threads.filter((t) => !t.resolved).length;
+  const shown = shownVersion(versions, council, one);
+  const accepted = council.accepted?.[verse.ref];
   const greek = marks("greek", verse, threads, versions);
   const marked = { verse, threads, versions, page };
+  const needs = !one && stage(council, verse.ref).needs;
+  const classes = ["verse", isTitle(verse) && "title", needs && "needs"].filter(Boolean);
   return (
-    <div className={isTitle(verse) ? "verse title" : "verse"} id={verse.anchor}>
+    <div className={classes.join(" ")} id={verse.anchor}>
       <div className="vhead">
         <a className="vn" href={href} aria-label={label}>
           {verse.verse}
@@ -329,7 +435,7 @@ function ReviewVerse({
           <div>
             <dt>Literal</dt>
             <dd
-              className={verse.english === null ? "missing" : undefined}
+              className={verse.english === null ? "literal missing" : "literal"}
               data-layer={verse.segments.length ? "literal" : undefined}
             >
               {verse.english === null ? (
@@ -342,29 +448,60 @@ function ReviewVerse({
             </dd>
           </div>
           <div>
-            <dt>Readable{newest && ` v${newest.number}`}</dt>
+            <dt>Readable{shown && ` v${shown.number}`}</dt>
             <dd
-              className={!newest && verse.readable === null ? "missing" : undefined}
-              data-layer={newest ? "readable" : undefined}
-              data-version={newest?.number}
+              className={!shown && verse.readable === null ? "readable missing" : "readable"}
+              data-layer={shown ? "readable" : undefined}
+              data-version={shown?.number}
             >
-              {newest ? (
-                <Marked layer="readable" readable={newest} {...marked} />
+              {shown ? (
+                <Marked layer="readable" readable={shown} {...marked} />
               ) : (
-                (verse.readable ?? "Not drafted yet.")
+                (verse.readable ?? "No version yet.")
               )}
             </dd>
+            {one && newest && versions.length > 1 && (
+              <dd className="switch">
+                <span id="switch-label">Show</span>
+                <ul aria-labelledby="switch-label">
+                  {versions.map((v) => (
+                    <li key={v.number}>
+                      <a
+                        href={`${here}${v === newest ? "" : `?v=${v.number}`}#${verse.anchor}`}
+                        aria-current={v === shown ? "true" : undefined}
+                      >
+                        v{v.number}
+                        {accepted?.number === v.number && (
+                          <>
+                            <span aria-hidden="true"> ✓</span>
+                            <span className="visually-hidden"> (accepted)</span>
+                          </>
+                        )}
+                        {v === newest && <span className="visually-hidden"> (newest)</span>}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+                {shown !== newest && (
+                  <span>An earlier version. The newest is v{newest.number}.</span>
+                )}
+              </dd>
+            )}
           </div>
         </dl>
-        {open > 0 && (
-          <p className="thread-count">
-            <a href={`${page}#threads`}>{openCount(open)}</a>
-          </p>
-        )}
-        <Status council={council} ref_={verse.ref} read={read} />
+        <Status council={council} verse={verse} here={here} threads={one ? undefined : threads} />
       </div>
     </div>
   );
+}
+
+/** Where a verse stands, and whether it waits on the signed-in member's approval. */
+interface Stage {
+  kind: "none" | "open" | "accepted" | "forced";
+  newest?: Version;
+  /** The member's approval, when they have one. */
+  mine?: number;
+  needs: boolean;
 }
 
 /** How many active members approve vNUMBER of REF. */
@@ -375,76 +512,137 @@ const approving = (council: Council, ref: string, number: number) =>
 const yours = (council: Council, ref: string) =>
   council.you && council.approvals?.[ref]?.find((a) => a.member === council.you!.name)?.number;
 
-/**
- * A verse's status (#119): no version yet; in review, k of n approving the
- * newest version; accepted; or accepted by an admin, with a link to the
- * verse on /read/, where the accepted text shows (#123). For a signed-in member,
- * where their approval stands.
- */
-function Status({ council, ref_: ref, read }: { council: Council; ref_: string; read: string }) {
+/** As the attention view has it (db/migrations): the newest is not accepted and lacks the member's approval. */
+function stage(council: Council, ref: string): Stage {
   const newest = council.versions[ref]?.at(-1);
-  if (!newest) {
-    return (
-      <p className="vstatus">
-        <span className="chip none">No version yet</span>
-      </p>
-    );
-  }
   const accepted = council.accepted?.[ref];
-  const of = `of ${council.members}`;
-  const inReview = accepted?.number !== newest.number;
   const mine = yours(council, ref);
-  return (
-    <p className="vstatus">
-      {accepted && (
-        <span className={accepted.forced ? "chip forced" : "chip accepted"}>
-          {accepted.forced ? "Accepted by an admin" : "Accepted"}: v{accepted.number} ·{" "}
-          {approving(council, ref, accepted.number)} {of}
-        </span>
-      )}
-      {accepted && <a href={read}>Published on /read/</a>}
-      {inReview && (
-        <span className="chip">
-          In review: v{newest.number} · {approving(council, ref, newest.number)} {of}
-        </span>
-      )}
-      {council.you && (
-        <span className="you">
-          {mine === newest.number
-            ? `You approved v${mine}`
-            : mine
-              ? `Your approval is on v${mine}, an earlier version`
-              : inReview
-                ? "Waiting for you"
-                : null}
-        </span>
-      )}
-    </p>
+  if (!newest) return { kind: "none", needs: false };
+  const kind =
+    accepted?.number !== newest.number ? "open" : accepted.forced ? "forced" : "accepted";
+  return { kind, newest, mine, needs: !!council.you && kind === "open" && mine !== newest.number };
+}
+
+/** A verse's status (#119): no version yet; in review, k of n approving the newest; accepted; or accepted by an admin. */
+function Chip({ council, ref_: ref }: { council: Council; ref_: string }) {
+  const { kind, newest } = stage(council, ref);
+  if (!newest) return <span className="chip none">No version yet</span>;
+  const of = `${approving(council, ref, newest.number)} of ${council.members} approvals`;
+  return kind === "open" ? (
+    <span className="chip">In review · {of}</span>
+  ) : kind === "forced" ? (
+    <span className="chip forced">Accepted by an admin · {of}</span>
+  ) : (
+    <span className="chip accepted">
+      <span aria-hidden="true">✓ </span>Accepted · {of}
+    </span>
   );
 }
 
-/** One button that posts to the verse's ACTION (approve, withdraw). */
+/**
+ * Under a verse: its status, where the member's approval stands, and their
+ * one next step, approving the newest version or writing the first. On the
+ * chapter (with THREADS) also the thread count and a quiet way to edit; on
+ * the verse's own page the status is by its title.
+ */
+function Status({
+  council,
+  verse,
+  here,
+  threads,
+}: {
+  council: Council;
+  verse: StudyVerse;
+  here: string;
+  threads?: Thread[];
+}) {
+  const { csrf, you } = council;
+  const { kind, newest, mine, needs } = stage(council, verse.ref);
+  const accepted = council.accepted?.[verse.ref];
+  const onChapter = threads !== undefined;
+  const which = onChapter && <span className="visually-hidden"> of verse {verse.verse}</span>;
+  const note =
+    !you || !newest
+      ? null
+      : mine === newest.number
+        ? `You approved v${mine}`
+        : mine
+          ? `Your approval is on v${mine}`
+          : kind === "open"
+            ? "Waiting for you"
+            : null;
+  const open = threads?.filter((t) => !t.resolved).length ?? 0;
+  const said = threads && threadCount(open, threads.length - open);
+  return (
+    <div className="vstatus">
+      {onChapter && <Chip council={council} ref_={verse.ref} />}
+      {kind === "open" && accepted && <span className="you">v{accepted.number} is accepted</span>}
+      {note && <span className="you">{note}</span>}
+      {said && (
+        <a href={`${here}#threads`}>
+          {said}
+          {which}
+        </a>
+      )}
+      {csrf &&
+        needs &&
+        (onChapter ||
+          shownVersion(council.versions[verse.ref] ?? [], council, true) === newest) && (
+          <VerseAction
+            csrf={csrf}
+            here={here}
+            action="approve"
+            number={newest!.number}
+            back={onChapter ? verse.anchor : undefined}
+            primary
+          >
+            Approve v{newest!.number}
+            {which}
+          </VerseAction>
+        )}
+      {csrf && onChapter && (
+        <a className={newest ? "text-button" : "button"} href={`${here}#write`}>
+          {newest ? "Revise" : "Write the first version"}
+          {which}
+        </a>
+      )}
+      {!csrf && !onChapter && (
+        <span className="you">
+          Council members <a href={signIn(here)}>sign in</a> to comment, write and approve.
+        </span>
+      )}
+    </div>
+  );
+}
+
+/**
+ * One button that posts to the verse's ACTION (approve, withdraw). From the
+ * chapter, BACK is the verse's anchor there, and the answer goes back to it.
+ */
 function VerseAction({
   csrf,
   here,
   action,
   number,
-  label,
+  back,
   primary,
+  children,
 }: {
   csrf: string;
   here: string;
   action: "approve" | "withdraw";
   number?: number;
-  label: string;
+  back?: string;
   primary?: boolean;
+  children: ReactNode;
 }) {
   return (
-    <form method="post" action={`${here}${action}#approvals`}>
+    <form method="post" action={`${here}${action}#${back ?? "approvals"}`}>
       <input type="hidden" name="_csrf" value={csrf} />
       {number !== undefined && <input type="hidden" name="number" value={number} />}
+      {back && <input type="hidden" name="back" value={back} />}
       <button type="submit" className={primary ? "button primary" : "text-button"}>
-        {label}
+        {children}
       </button>
     </form>
   );
@@ -453,8 +651,9 @@ function VerseAction({
 /**
  * Who approves what on a verse's page (#119): the accepted version and, when
  * an admin forced it, their reason; each active member's approval; the
- * member's approve and withdraw buttons; and the admin's form to accept a
- * version without full approval. Plain forms, so it works without JavaScript.
+ * member's withdraw button; and the admin's form to accept a version without
+ * full approval. Approving is the verse's next step, by its status, or a
+ * version's own button. Plain forms, so it works without JavaScript.
  */
 function Approvals({
   versions,
@@ -475,14 +674,22 @@ function Approvals({
   const refused = council.view?.refused;
   return (
     <section aria-labelledby="approvals" className="approvals">
-      <h2 id="approvals">Approvals</h2>
+      <h2 id="approvals">
+        Approvals
+        {newest && (
+          <span className="count">
+            {" "}
+            {approving(council, ref, newest.number)} of {council.members} on v{newest.number}
+          </span>
+        )}
+      </h2>
       {refused && (
         <p className="error" role="alert" id="refused">
           {refused.error}
         </p>
       )}
       {!newest ? (
-        <p className="note">Nothing to approve yet: the verse has no version.</p>
+        <p className="note">Nothing to approve yet. The verse has no version.</p>
       ) : (
         <>
           {accepted && (
@@ -500,18 +707,14 @@ function Approvals({
               )}
             </p>
           )}
-          <p>
-            A version is accepted when every active member approves it.{" "}
-            {approving(council, ref, newest.number)} of {council.members} approve v{newest.number},
-            the newest.
-          </p>
+          <p className="hint">A version is accepted when every active member approves it.</p>
           <ul className="roster">
             {(council.roster ?? []).map((name) => {
               const theirs = approvals.find((a) => a.member === name)?.number;
               return (
                 <li key={name}>
                   <span>{name}</span>
-                  <span className={theirs ? "yes" : undefined}>
+                  <span className={theirs === newest.number ? "yes" : undefined}>
                     {theirs === undefined
                       ? "Not yet"
                       : theirs === newest.number
@@ -522,72 +725,53 @@ function Approvals({
               );
             })}
           </ul>
-          {csrf && (
+          {csrf && mine !== undefined && (
             <div className="acts">
-              {mine !== newest.number && (
-                <VerseAction
-                  csrf={csrf}
-                  here={here}
-                  action="approve"
-                  number={newest.number}
-                  label={`Approve v${newest.number}`}
-                  primary
-                />
-              )}
-              {mine !== undefined && (
-                <VerseAction
-                  csrf={csrf}
-                  here={here}
-                  action="withdraw"
-                  label={`Withdraw your approval of v${mine}`}
-                />
-              )}
+              <VerseAction csrf={csrf} here={here} action="withdraw">
+                Withdraw your approval of v{mine}
+              </VerseAction>
             </div>
           )}
-          {csrf && (
-            <p className="hint">To approve an earlier version, use its button in the history.</p>
-          )}
           {csrf && you?.admin && (
-            <form
-              method="post"
-              action={`${here}accept#approvals`}
-              className="account-form panel force"
-            >
+            <form method="post" action={`${here}accept#approvals`} className="account-form force">
               <input type="hidden" name="_csrf" value={csrf} />
-              <h3>Admin: accept without full approval</h3>
-              <p className="hint">
-                Makes the version the accepted text now. The reason is shown publicly on the verse.
-              </p>
-              <fieldset className="field roles">
-                <legend>Version</legend>
-                {[...versions].reverse().map((v) => (
-                  <label key={v.number}>
-                    <input
-                      type="radio"
-                      name="number"
-                      value={v.number}
-                      required
-                      defaultChecked={v.number === (refused?.number ?? newest.number)}
-                    />{" "}
-                    v{v.number}
-                  </label>
-                ))}
+              <fieldset className="panel">
+                <legend>Admin: accept without full approval</legend>
+                <p className="hint">
+                  Makes the version the accepted text now. The reason is shown publicly on the
+                  verse.
+                </p>
+                <fieldset className="field roles">
+                  <legend>Version</legend>
+                  {[...versions].reverse().map((v) => (
+                    <label key={v.number}>
+                      <input
+                        type="radio"
+                        name="number"
+                        value={v.number}
+                        required
+                        defaultChecked={v.number === (refused?.number ?? newest.number)}
+                      />{" "}
+                      v{v.number}
+                    </label>
+                  ))}
+                </fieldset>
+                <div className="field">
+                  <label htmlFor="reason">Reason</label>
+                  <textarea
+                    id="reason"
+                    name="reason"
+                    rows={3}
+                    required
+                    maxLength={MAX_REASON}
+                    aria-describedby={refused?.reason !== undefined ? "refused" : undefined}
+                    defaultValue={refused?.reason ?? ""}
+                  />
+                </div>
+                <button type="submit" className="button">
+                  Accept without full approval
+                </button>
               </fieldset>
-              <div className="field">
-                <label htmlFor="reason">Reason</label>
-                <textarea
-                  id="reason"
-                  name="reason"
-                  rows={3}
-                  required
-                  maxLength={MAX_REASON}
-                  aria-describedby={refused?.reason !== undefined ? "refused" : undefined}
-                  defaultValue={refused?.reason ?? ""}
-                />
-              </div>
-              <button type="submit" className="button">
-                Accept without full approval
-              </button>
             </form>
           )}
         </>
@@ -602,23 +786,66 @@ const SAVED_AT = new Intl.DateTimeFormat("en-US", {
   timeZone: "UTC",
 });
 
-const Approvers = ({ names }: { names: string[] }) => (
-  <span className="approvers">
-    {names.length ? ` · approved by ${names.join(", ")}` : " · no approvals"}
-  </span>
-);
+/** A signed-in member's new version (#118): it starts from the version shown, or the literal. */
+function Write({
+  verse,
+  versions,
+  council,
+  here,
+}: {
+  verse: StudyVerse;
+  versions: Version[];
+  council: Council;
+  here: string;
+}) {
+  const { csrf, view = {} } = council;
+  const newest = versions.at(-1);
+  const shown = shownVersion(versions, council, true);
+  const next = (newest?.number ?? 0) + 1;
+  return (
+    <section aria-labelledby="write" className="write">
+      <h2 id="write">Write a new version</h2>
+      <form method="post" action={`${here}#versions`} className="account-form version-form">
+        <input type="hidden" name="_csrf" value={csrf} />
+        <input type="hidden" name="base" value={view.draft?.base ?? newest?.number ?? 0} />
+        <div className="field">
+          <label htmlFor="text">Readable English</label>
+          <p className="hint" id="text-hint">
+            {shown
+              ? `Starts from v${shown.number}. Saving adds v${next}. Earlier versions stay as they are.`
+              : "Starts from the literal. Saving adds v1."}
+          </p>
+          <textarea
+            id="text"
+            name="text"
+            rows={5}
+            required
+            maxLength={MAX_VERSION}
+            aria-describedby={view.draft ? "text-hint text-error" : "text-hint"}
+            aria-invalid={view.draft ? true : undefined}
+            defaultValue={view.draft?.text ?? shown?.text ?? verse.english ?? ""}
+          />
+        </div>
+        {view.draft && (
+          <p className="error" role="alert" id="text-error">
+            {view.draft.error}
+          </p>
+        )}
+        <button type="submit" className="button">
+          Save as v{next}
+        </button>
+      </form>
+    </section>
+  );
+}
 
-/** "v2 by Anna, November 30, 2026 at 2:05 PM UTC" */
-const Byline = ({ version: v }: { version: Version }) => (
-  <>
-    v{v.number} by {v.author}, <time dateTime={v.at}>{SAVED_AT.format(new Date(v.at))} UTC</time>
-  </>
-);
+const SAVED_ON = new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeZone: "UTC" });
 
 /**
- * A verse's readable versions (#118): what the last save did, the edit form
- * for a signed-in member, the version opened or the two compared, and the
- * history. Everything is a link or a plain form, so it works without JavaScript.
+ * A verse's readable versions (#118), newest first, each with its text, who
+ * wrote and approved it, and links to show it as the readable layer or
+ * compare it with the one before; then the changes between two of them.
+ * Everything is a link or a plain form, so it works without JavaScript.
  */
 function Versions({
   verse,
@@ -629,21 +856,23 @@ function Versions({
   verse: StudyVerse;
   versions: Version[];
   council: Council;
-  /** The verse page's own address. */
   here: string;
 }) {
   const { csrf, view = {} } = council;
-  const mine = yours(council, verse.ref);
+  const { mine, needs } = stage(council, verse.ref);
+  const accepted = council.accepted?.[verse.ref];
   const approvers = (n: number) =>
     (council.approvals?.[verse.ref] ?? []).filter((a) => a.number === n).map((a) => a.member);
   const newest = versions.at(-1);
+  const shown = shownVersion(versions, council, true);
   const find = (n: number | undefined) => versions.find((v) => v.number === n);
-  const open = find(view.open);
-  const [from, to] = view.compare ? view.compare.map(find) : [];
+  const [from, to] = view.compare
+    ? view.compare.map(find)
+    : [find((newest?.number ?? 0) - 1), newest];
   const saved = view.saved;
   return (
     <section aria-labelledby="versions" className="versions">
-      <h2 id="versions">Readable versions</h2>
+      <h2 id="versions">Versions{newest && <span className="count"> {versions.length}</span>}</h2>
       {saved && (
         <p className="notice" role="status">
           Saved as v{saved.number}.
@@ -664,135 +893,106 @@ function Versions({
           Nothing saved: your text is the same as v{view.unchanged}.
         </p>
       )}
-      {csrf ? (
-        <form method="post" action={`${here}#versions`} className="account-form version-form">
-          <input type="hidden" name="_csrf" value={csrf} />
-          <input type="hidden" name="base" value={view.draft?.base ?? newest?.number ?? 0} />
-          <div className="field">
-            <label htmlFor="text">Your version</label>
-            <p className="hint" id="text-hint">
-              {newest
-                ? `Starts from v${newest.number}, the newest. Saving adds a new version; nothing is overwritten.`
-                : "Starts from the literal. Nothing is stored until you save."}
-            </p>
-            <textarea
-              id="text"
-              name="text"
-              rows={5}
-              required
-              maxLength={MAX_VERSION}
-              aria-describedby={view.draft ? "text-hint text-error" : "text-hint"}
-              aria-invalid={view.draft ? true : undefined}
-              defaultValue={view.draft?.text ?? newest?.text ?? verse.english ?? ""}
-            />
-          </div>
-          {view.draft && (
-            <p className="error" role="alert" id="text-error">
-              {view.draft.error}
-            </p>
-          )}
-          <button type="submit" className="button primary">
-            Save as a new version
-          </button>
-        </form>
+      {!newest ? (
+        <p className="note">None yet. The first version starts from the literal.</p>
       ) : (
-        <p className="note">
-          <a href={`${SIGN_IN}?${new URLSearchParams({ next: here })}`}>Sign in</a> to write a
-          version. Council membership is by invitation.
-        </p>
-      )}
-      {open && (
-        <article className="version" aria-labelledby="open-title">
-          <h3 id="open-title">
-            <Byline version={open} />
-          </h3>
-          <p className="version-text">{open.text}</p>
-        </article>
-      )}
-      {from && to && (
-        <article className="version" aria-labelledby="compare">
-          <h3 id="compare">
-            From v{from.number} to v{to.number}
-          </h3>
-          <p className="version-text diff">
-            {diffWords(from.text, to.text).map((part, i) => (
-              <span key={i}>
-                {i > 0 && " "}
-                {part.kind === "same" ? (
-                  part.text
-                ) : part.kind === "del" ? (
-                  <del>
-                    <span className="visually-hidden">removed: </span>
-                    {part.text}
-                  </del>
-                ) : (
-                  <ins>
-                    <span className="visually-hidden">added: </span>
-                    {part.text}
-                  </ins>
-                )}
-              </span>
-            ))}
-          </p>
-        </article>
-      )}
-      <h3>History</h3>
-      {newest ? (
         <>
           <ol className="history" reversed>
-            {[...versions].reverse().map((v) => (
-              <li key={v.number}>
-                <a href={`${here}?v=${v.number}#open-title`}>
-                  <Byline version={v} />
-                </a>
-                <Approvers names={approvers(v.number)} />
-                {csrf && mine !== v.number && (
-                  <VerseAction
-                    csrf={csrf}
-                    here={here}
-                    action="approve"
-                    number={v.number}
-                    label={`Approve v${v.number}`}
-                  />
-                )}
-              </li>
-            ))}
+            {[...versions].reverse().map((v) => {
+              const names = approvers(v.number);
+              return (
+                <li key={v.number} className={v === shown ? "current" : undefined}>
+                  <span className="v">v{v.number}</span>
+                  <div>
+                    <p className="version-text">
+                      <q>{v.text}</q>
+                    </p>
+                    <p className="byline">
+                      {v.author} ·{" "}
+                      <time dateTime={v.at} title={`${SAVED_AT.format(new Date(v.at))} UTC`}>
+                        {SAVED_ON.format(new Date(v.at))}
+                      </time>{" "}
+                      · {names.length ? `approved by ${names.join(", ")}` : "no approvals"}
+                      {accepted?.number === v.number && " · accepted"}
+                      {v === shown && " · shown above"}
+                    </p>
+                    <div className="acts">
+                      {v !== shown && (
+                        <a href={`${here}?v=${v.number}#${verse.anchor}`}>Show v{v.number} above</a>
+                      )}
+                      {csrf && mine !== v.number && !(needs && v === newest && v === shown) && (
+                        <VerseAction csrf={csrf} here={here} action="approve" number={v.number}>
+                          Approve v{v.number}
+                        </VerseAction>
+                      )}
+                      {v.number > 1 && (
+                        <a href={`${here}?from=${v.number - 1}&to=${v.number}#compare`}>
+                          Compare v{v.number} with v{v.number - 1}
+                        </a>
+                      )}
+                    </div>
+                  </div>
+                </li>
+              );
+            })}
           </ol>
-          {versions.length > 1 && (
-            <form method="get" action={`${here}#compare`} className="compare-form">
-              <div className="field">
-                <label htmlFor="from">From</label>
-                <select id="from" name="from" defaultValue={from?.number ?? newest.number - 1}>
-                  {versions.map((v) => (
-                    <option key={v.number} value={v.number}>
-                      v{v.number}
-                    </option>
-                  ))}
-                </select>
-              </div>
-              <div className="field">
-                <label htmlFor="to">To</label>
-                <select id="to" name="to" defaultValue={to?.number ?? newest.number}>
-                  {versions.map((v) => (
-                    <option key={v.number} value={v.number}>
-                      v{v.number}
-                    </option>
-                  ))}
-                </select>
-              </div>
-              <button type="submit" className="button">
-                Compare
-              </button>
-            </form>
+          {from && to && (
+            <>
+              <h3 id="compare">
+                Changes from v{from.number} to v{to.number}
+              </h3>
+              <form method="get" action={`${here}#compare`} className="compare-form">
+                <div className="field">
+                  <label htmlFor="from">Compare</label>
+                  <select id="from" name="from" defaultValue={from.number}>
+                    {versions.map((v) => (
+                      <option key={v.number} value={v.number}>
+                        v{v.number}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                <div className="field">
+                  <label htmlFor="to">with</label>
+                  <select id="to" name="to" defaultValue={to.number}>
+                    {versions.map((v) => (
+                      <option key={v.number} value={v.number}>
+                        v{v.number}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                <button type="submit" className="button">
+                  Show changes
+                </button>
+              </form>
+              <p className="version-text diff">
+                {diffWords(from.text, to.text).map((part, i) => (
+                  <span key={i}>
+                    {i > 0 && " "}
+                    {part.kind === "same" ? (
+                      part.text
+                    ) : part.kind === "del" ? (
+                      <del>
+                        <span className="visually-hidden">removed: </span>
+                        {part.text}
+                      </del>
+                    ) : (
+                      <ins>
+                        <span className="visually-hidden">added: </span>
+                        {part.text}
+                      </ins>
+                    )}
+                  </span>
+                ))}
+              </p>
+            </>
           )}
         </>
-      ) : (
-        <p className="note">None yet. The first version starts from the literal.</p>
       )}
     </section>
   );
 }
-
 const LAYER_NAMES: Record<Layer, string> = {
   verse: "The whole verse",
   greek: "The Greek",
@@ -853,7 +1053,7 @@ function ThreadBody({
       {t.layer === "readable" && newest && t.version !== newest.number && (
         <p className="note">
           On v{t.version}; the newest is v{newest.number}.{" "}
-          <a href={`${here}?v=${t.version}#open-title`}>Read v{t.version}</a>
+          <a href={`${here}?v=${t.version}#${verse.anchor}`}>Show v{t.version} above</a>
         </p>
       )}
       {moved && (
@@ -901,7 +1101,7 @@ function ThreadBody({
                 {refused.error}
               </p>
             )}
-            <button type="submit" className="button primary">
+            <button type="submit" className="button">
               Reply
               {which}
             </button>
@@ -909,7 +1109,7 @@ function ThreadBody({
           <form method="post" action={action} className="resolve-form">
             <input type="hidden" name="_csrf" value={csrf} />
             <input type="hidden" name="resolve" value={t.resolved ? "0" : "1"} />
-            <button type="submit" className="button">
+            <button type="submit" className="text-button">
               {t.resolved ? "Reopen this thread" : "Resolve this thread"}
               {which}
             </button>
@@ -952,8 +1152,17 @@ function Threads({
   const body = { verse, versions, council, here };
   return (
     <section aria-labelledby="threads" className="threads">
-      <h2 id="threads">Threads</h2>
-      {open.length === 0 && <p className="note">No open threads on this verse.</p>}
+      <h2 id="threads">
+        Threads
+        {threads.length > 0 && (
+          <span className="count"> {threadCount(open.length, resolved.length)}</span>
+        )}
+      </h2>
+      {open.length === 0 && (
+        <p className="note">
+          No open threads. Start one on the whole verse or on words of any layer.
+        </p>
+      )}
       {open.map((t) => (
         <article
           key={t.id}
@@ -964,9 +1173,6 @@ function Threads({
           <h3 id={`thread-${t.id}-title`}>
             <ThreadTitle thread={t} />
           </h3>
-          <p className="byline">
-            Started by <When who={t.by} at={t.at} />
-          </p>
           <ThreadBody thread={t} {...body} />
         </article>
       ))}
@@ -978,17 +1184,14 @@ function Threads({
               <summary>
                 <ThreadTitle thread={t} />
               </summary>
-              <p className="byline">
-                Started by <When who={t.by} at={t.at} />
-              </p>
               <ThreadBody thread={t} {...body} />
             </details>
           ))}
         </>
       )}
-      <h3 id="new-thread">Start a thread</h3>
-      {csrf ? (
-        <>
+      {csrf && (
+        <div className="panel new-thread-panel">
+          <h3 id="new-thread">Start a thread</h3>
           <form method="get" action={`${here}#new-thread`} className="compare-form">
             <div className="field">
               <label htmlFor="layer">On</label>
@@ -1001,7 +1204,7 @@ function Threads({
               </select>
             </div>
             <button type="submit" className="button">
-              Choose
+              Choose layer
             </button>
           </form>
           {offered(layer) ? (
@@ -1067,8 +1270,8 @@ function Threads({
                   {refused.error}
                 </p>
               )}
-              <button type="submit" className="button primary">
-                Start the thread
+              <button type="submit" className="button">
+                Start thread
               </button>
             </form>
           ) : (
@@ -1078,12 +1281,7 @@ function Threads({
                 : "This layer has no words to comment on in this verse."}
             </p>
           )}
-        </>
-      ) : (
-        <p className="note">
-          <a href={`${SIGN_IN}?${new URLSearchParams({ next: here })}`}>Sign in</a> to start or
-          reply to a thread. Anyone can read them.
-        </p>
+        </div>
       )}
     </section>
   );
