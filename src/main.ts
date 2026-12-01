@@ -4,8 +4,10 @@ import Dependencies from "./lib/dependencies.js";
 import { registerController } from "./lib/rest/controller.js";
 import { fromExpressApp } from "./lib/rest/application.js";
 import IndexController from "./controllers/index.js";
+import { accountsRouter } from "./council/accounts.js";
+import { councilAuth } from "./council/auth.js";
 import { councilPool, councilUnavailableHandler, START_HINT } from "./council/db.js";
-import { audioHandler, loadSearch, searchHandler, siteHandler } from "./lib/site.js";
+import { audioHandler, loadPages, loadSearch, searchHandler, siteHandler } from "./lib/site.js";
 
 async function main() {
   const config = loadConfig();
@@ -21,6 +23,8 @@ async function main() {
       console.warn(`Council database: not reachable (${error.message}); to start it, ${START_HINT}`)
   );
   const app = fromExpressApp(express(), dependencies);
+  // nginx on the same machine: req.ip is the visitor's address (sign-in rate limits).
+  app.set("trust proxy", "loopback");
 
   app.use((req, res, next) => {
     next();
@@ -31,6 +35,9 @@ async function main() {
   }
   app.use("/audio/word", audioHandler());
   app.get("/search/", searchHandler(await loadSearch()));
+  // The review council (#89): every /review/ route has the member and a CSRF check.
+  app.use("/review", councilAuth());
+  app.use("/review", accountsRouter({ render: await loadPages() }));
   app.use(siteHandler());
   app.use(councilUnavailableHandler(config.nodeEnv));
 

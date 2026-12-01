@@ -223,7 +223,36 @@ export type Page =
   /** The pronunciation guide, static. */
   | { kind: "listen"; listen: Listen }
   /** The data download and what is in it, static. */
-  | { kind: "data"; data: DataInfo };
+  | { kind: "data"; data: DataInfo }
+  /** A council account page, rendered by the server (src/council/accounts.ts). */
+  | { kind: "account"; account: Account };
+
+/** Who is signed in to the council, on pages the server renders. Prerendered pages have none. */
+export interface Viewer {
+  name: string;
+  admin: boolean;
+}
+
+/**
+ * The council's account pages. Each form posts back to its own address; a
+ * failed post shows it again with `error` and what was typed (never a password).
+ */
+export type Account =
+  | { form: "sign-in"; csrf: string; name: string; error?: string }
+  | { form: "join"; csrf: string; name: string; invitedBy: string | null; error?: string }
+  /** A reset link's form: `name` is the member's. */
+  | { form: "reset"; csrf: string; name: string; error?: string }
+  /** The signed-in member's page, with sign-out. */
+  | { form: "account"; csrf: string; name: string; admin: boolean }
+  /** An invite or reset link that has expired or been used. */
+  | { form: "gone"; link: "invite" | "reset" };
+
+/** The council's account addresses (src/council/accounts.ts). */
+export const SIGN_IN = "/review/sign-in/";
+export const SIGN_OUT = "/review/sign-out/";
+export const ACCOUNT = "/review/account/";
+/** At least this long; mirrors src/council/auth.ts. */
+export const MIN_PASSWORD = 12;
 
 /** What a search looks in: Greek words as printed, lemmas, or the English. */
 export type SearchKind = "greek" | "lemma" | "english";

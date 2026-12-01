@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { DATA, LISTEN, READ, SEARCH, STUDY } from "./page";
+import { ACCOUNT, DATA, LISTEN, READ, SEARCH, SIGN_IN, STUDY, type Viewer } from "./page";
 import { Seal } from "./Seal";
 
 export const LINKS = {
@@ -16,8 +16,12 @@ export const LINKS = {
   cc0: "https://creativecommons.org/publicdomain/zero/1.0/",
 };
 
-/** Every page's shell: the skip link, the masthead, <main id="main"> and the colophon. */
-export function Layout({ children }: { children: ReactNode }) {
+/**
+ * Every page's shell: the skip link, the masthead, <main id="main"> and the
+ * colophon. On pages the server renders, `viewer` is the signed-in council
+ * member or null; prerendered pages leave it out and show neither.
+ */
+export function Layout({ children, viewer }: { children: ReactNode; viewer?: Viewer | null }) {
   return (
     <>
       <a className="skip" href="#main">
@@ -50,6 +54,19 @@ export function Layout({ children }: { children: ReactNode }) {
             <li>
               <a href={LINKS.repo}>GitHub</a>
             </li>
+            {viewer ? (
+              <li>
+                <a className="me" href={ACCOUNT}>
+                  {viewer.name}
+                </a>
+              </li>
+            ) : viewer === null ? (
+              <li>
+                <a className="signin" href={SIGN_IN}>
+                  Council members sign in
+                </a>
+              </li>
+            ) : null}
           </ul>
         </nav>
       </header>

@@ -1,13 +1,13 @@
 import { renderToString } from "react-dom/server";
 import { App, head } from "./App";
-import type { Page } from "./page";
+import type { Page, Viewer } from "./page";
 
 export { head };
 export { openSearch } from "../search";
 
 /** A page's HTML, for web/prerender.ts. */
-export function render(page: Page): string {
-  return renderToString(<App page={page} />);
+export function render(page: Page, viewer?: Viewer | null): string {
+  return renderToString(<App page={page} viewer={viewer} />);
 }
 
 const escapeHtml = (s: string) =>
@@ -17,12 +17,14 @@ const escapeHtml = (s: string) =>
  * A whole document: the page rendered into TEMPLATE (web/index.html as Vite
  * built it), with its title and description, and EMBED as window.__PAGE__
  * for main.tsx (null: nothing hydrates). Used by web/prerender.ts and, for
- * the search page, by the server (src/lib/site.ts).
+ * the search and council pages, by the server (src/lib/site.ts), which passes
+ * the signed-in VIEWER (null when signed out).
  */
 export function pageHtml(
   template: string,
   page: Page,
-  embed: Page | { fetch: string } | null
+  embed: Page | { fetch: string } | null,
+  viewer?: Viewer | null
 ): string {
   const { title, description } = head(page);
   // JSON inside <script>: escape "<" so the data can never close the tag.
@@ -33,6 +35,6 @@ export function pageHtml(
       /(<meta\s+name="description"\s+content=")[^"]*"/,
       (_, open) => `${open}${escapeHtml(description)}"`
     )
-    .replace("<!--app-html-->", () => render(page))
+    .replace("<!--app-html-->", () => render(page, viewer))
     .replace("<!--app-data-->", () => `<script>window.__PAGE__ = ${json};</script>`);
 }

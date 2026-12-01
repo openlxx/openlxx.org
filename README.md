@@ -69,6 +69,14 @@ to start it. The deploy installs those settings, migrates and checks the
 database: see
 [The council database in production](#the-council-database-in-production).
 
+Council accounts (#115) are plain forms under `/review/`: `join/<token>`
+(an invite, once, for 7 days), `sign-in/`, `sign-out/`, `reset/<token>` (once,
+for 3 days) and `account/`. `councilAuth()` in `src/council/auth.ts` runs in
+front of every `/review/` route: it limits and parses form bodies, rejects a
+POST without the form's `_csrf` token, and sets `res.locals.member` (or null).
+Guard a route with `requireMember` or `...requireAdmin`. Passwords are scrypt
+hashes; invite, reset and session tokens are stored only as SHA-256 hashes.
+
 ## Deployment
 
 The deployment story is ported from

@@ -45,24 +45,49 @@ export type SearchAnswer = (
   query: Record<string, unknown>
 ) => Promise<{ status: number; html: string }>;
 
+/** Who is signed in to the council (web/src/page.ts Viewer); null when signed out. */
+export interface Viewer {
+  readonly name: string;
+  readonly admin: boolean;
+}
+
+/** Renders a page the server answers (web/src/page.ts Page) as a whole document. */
+export type RenderPage = (
+  page: { readonly kind: string; readonly [field: string]: unknown },
+  viewer?: Viewer | null
+) => string;
+
+interface Ssr {
+  pageHtml: (template: string, page: unknown, embed: null, viewer?: Viewer | null) => string;
+  openSearch: (
+    path: string
+  ) => Promise<(query: Record<string, unknown>) => Promise<{ status: number; search: unknown }>>;
+}
+
+/** The server bundle and its page template; nothing rendered by the server hydrates. */
+async function loadSsr(ssrDir: string): Promise<{ ssr: Ssr; render: RenderPage }> {
+  const entry = join(ssrDir, "entry-server.js");
+  if (!existsSync(entry)) throw new Error(`${entry} is missing: run \`npm run build\` first.`);
+  const ssr = (await import(pathToFileURL(entry).href)) as Ssr;
+  const template = readFileSync(join(ssrDir, "index.html"), "utf8");
+  return { ssr, render: (page, viewer) => ssr.pageHtml(template, page, null, viewer) };
+}
+
+/** The council's pages (src/council/accounts.ts), rendered with the site's components. */
+export async function loadPages(ssrDir = SSR_DIR): Promise<RenderPage> {
+  return (await loadSsr(ssrDir)).render;
+}
+
 /**
  * The search page's answers (web/search.ts), rendered with the same React
  * components as the prerendered pages. The database is opened once, here.
  */
 export async function loadSearch(ssrDir = SSR_DIR, db = GSB_DB): Promise<SearchAnswer> {
-  const entry = join(ssrDir, "entry-server.js");
-  if (!existsSync(entry)) throw new Error(`${entry} is missing: run \`npm run build\` first.`);
-  const ssr = (await import(pathToFileURL(entry).href)) as {
-    pageHtml: (template: string, page: { kind: "search"; search: unknown }, embed: null) => string;
-    openSearch: (
-      path: string
-    ) => Promise<(query: Record<string, unknown>) => Promise<{ status: number; search: unknown }>>;
-  };
-  const template = readFileSync(join(ssrDir, "index.html"), "utf8");
+  const { ssr, render } = await loadSsr(ssrDir);
   const run = await ssr.openSearch(db);
   return async (query) => {
     const { status, search } = await run(query);
-    return { status, html: ssr.pageHtml(template, { kind: "search", search }, null) };
+    return { status, html: render({ kind: "search", search }) };
   };
 }
 
