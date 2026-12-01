@@ -56,7 +56,10 @@ interface Council {
       comments: { author: string; body: string }[];
     }[]
   >;
-  view?: { comment?: { error: string; body: string } };
+  view?: {
+    layer?: string;
+    comment?: { error: string; body: string; layer?: string; start?: number; end?: number };
+  };
 }
 
 async function serve(db: pg.ClientBase, run: (base: string) => Promise<void>, memberId: number) {
@@ -113,16 +116,37 @@ describe("threads", () => {
             };
             const council = async () => (await (await fetch(verse)).json()) as Council;
 
-            const whole = await start({ layer: "verse", body: "The whole verse <b>" });
-            const greek = await start({ layer: "greek", start: "2", end: "3", body: "Two words" });
+            // One form (#168): every word layer's lists are sent; only the chosen one's count.
+            const lists = {
+              start_greek: "1",
+              end_greek: "1",
+              start_literal: "3",
+              end_literal: "3",
+            };
+            const whole = await start({ ...lists, layer: "verse", body: "The whole verse <b>" });
+            const greek = await start({
+              ...lists,
+              layer: "greek",
+              start_greek: "2",
+              end_greek: "3",
+              body: "Two words",
+            });
             // From "in" to "beginning", over the supplied "the".
-            const literal = await start({ layer: "literal", start: "1", end: "2", body: "Lit" });
+            const literal = await start({
+              ...lists,
+              layer: "literal",
+              start_literal: "1",
+              end_literal: "2",
+              body: "Lit",
+            });
             await post(verse, { text: "In the beginning he made", base: "0" });
             const readable = await start({
               layer: "readable",
               version: "1",
-              start: "3",
-              end: "3",
+              start_readable: "3",
+              end_readable: "3",
+              start_greek: "1",
+              end_greek: "1",
               body: "Readable",
             });
 
@@ -177,14 +201,23 @@ describe("threads", () => {
             const { view } = (await res.json()) as Council;
             expect(view?.comment?.error).toMatch(error);
             expect(view?.comment?.body).toBe((form.body ?? "Why").trim());
+            return view?.comment;
           };
-          await refused({ layer: "greek", start: "3", end: "2" }, /Choose/);
-          await refused({ layer: "greek", start: "1", end: "9" }, /Choose/);
+          // Refused, the form comes back on the chosen layer with the words picked.
+          expect(
+            await refused({ layer: "greek", start_greek: "3", end_greek: "2" }, /Choose/)
+          ).toMatchObject({ layer: "greek", start: 3, end: 2 });
+          await refused({ layer: "greek", start_greek: "1", end_greek: "9" }, /Choose/);
           await refused({ layer: "greek" }, /Choose/);
+          // Another layer's words don't count.
+          await refused({ layer: "greek", start_literal: "1", end_literal: "1" }, /Choose/);
           // The supplied "the" (no Greek behind it) can't start or end a range.
-          await refused({ layer: "literal", start: "0", end: "2" }, /Choose/);
+          await refused({ layer: "literal", start_literal: "0", end_literal: "2" }, /Choose/);
           // No version 1 yet.
-          await refused({ layer: "readable", version: "1", start: "1", end: "1" }, /saved version/);
+          await refused(
+            { layer: "readable", version: "1", start_readable: "1", end_readable: "1" },
+            /saved version/
+          );
           await refused({ layer: "verse", body: "  " }, /Write a comment/);
           const reply = await post(`${verse}threads/1/`, { body: "" });
           expect(reply.status).toBe(400);

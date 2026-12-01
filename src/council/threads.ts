@@ -40,7 +40,8 @@ const versePage = (req: express.Request) =>
 
 /**
  * POST /review/<slug>/<chapter>/<verse>/threads/, behind councilAuth() and
- * requireMember: starts a thread with its first comment. A readable thread is
+ * requireMember: starts a thread with its first comment, on LAYER and its
+ * words START_<LAYER> to END_<LAYER> (#168). A readable thread is
  * on the version the member was reading (VERSION). A refused thread shows the
  * form again with what was typed.
  */
@@ -48,7 +49,12 @@ export const newThreadHandler = (pages: ReviewPages): express.RequestHandler =>
   reviewRoute(pages, async (req, res, show, ref, item) => {
     const body = form(req);
     const layer: Layer = LAYERS.includes(body.layer as Layer) ? (body.layer as Layer) : "verse";
-    const [start, end, version] = [whole(body.start), whole(body.end), whole(body.version)];
+    // Every word layer has its own word lists (START_<LAYER>, END_<LAYER>): only the chosen one's count.
+    const [start, end, version] = [
+      whole(body[`start_${layer}`]),
+      whole(body[`end_${layer}`]),
+      whole(body.version),
+    ];
     const comment = cleanComment(text(body.body));
     const db = council(req);
     const readable =
