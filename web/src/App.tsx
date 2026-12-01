@@ -4,6 +4,7 @@ import { Home } from "./Home";
 import { DataPage } from "./Data";
 import { Layout } from "./Layout";
 import { ListenPage } from "./Listen";
+import { MembersPage } from "./Members";
 import type { Page, Viewer } from "./page";
 import { BookIndex, BookPage, ChapterPage } from "./Reading";
 import { ReviewPage } from "./Review";
@@ -35,6 +36,8 @@ export function App({ page, viewer }: { page: Page; viewer?: Viewer | null }) {
         <AccountPage account={page.account} />
       ) : page.kind === "review" ? (
         <ReviewPage review={page.review} />
+      ) : page.kind === "members" ? (
+        <MembersPage members={page.members} />
       ) : (
         <SearchPage search={page.search} />
       )}
@@ -122,6 +125,11 @@ export function head(page: Page): { title: string; description: string } {
         description: `${what} under review by the council: the Greek word by word, the literal English and the readable drafts.`,
       };
     }
+    case "members":
+      return {
+        title: `Members: ${site}`,
+        description: "The review council's members and invites, for admins.",
+      };
     case "search":
       return {
         title: page.search.q ? `“${page.search.q}”, search: ${site}` : `Search ${site}`,

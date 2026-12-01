@@ -16,7 +16,7 @@ import {
   verifyPassword,
 } from "./auth.js";
 import { createInvite, createPasswordReset } from "./queries/accounts_sql.js";
-import { skipWithoutCouncilDb, withRollback } from "./testing.js";
+import { browser, skipWithoutCouncilDb, withRollback } from "./testing.js";
 
 describe("passwords and helpers", () => {
   it("hashes with scrypt and verifies only the right password", async () => {
@@ -52,39 +52,6 @@ describe("passwords and helpers", () => {
     expect(limiter.blocked("a")).toBe(false);
   });
 });
-
-/** A browser: keeps cookies, does not follow redirects. */
-function browser(base: string) {
-  const jar = new Map<string, string>();
-  const request = async (path: string, form?: Record<string, string>) => {
-    const res = await fetch(base + path, {
-      method: form ? "POST" : "GET",
-      redirect: "manual",
-      headers: {
-        cookie: [...jar].map(([k, v]) => `${k}=${v}`).join("; "),
-        ...(form ? { "content-type": "application/x-www-form-urlencoded" } : {}),
-      },
-      body: form ? new URLSearchParams(form) : undefined,
-    });
-    for (const cookie of res.headers.getSetCookie()) {
-      const [pair] = cookie.split(";");
-      const at = pair!.indexOf("=");
-      const value = pair!.slice(at + 1);
-      if (value && !cookie.includes("Expires=Thu, 01 Jan 1970")) jar.set(pair!.slice(0, at), value);
-      else jar.delete(pair!.slice(0, at));
-    }
-    return res;
-  };
-  /** Opens the form at PATH, then posts it with its CSRF token. */
-  const submit = async (path: string, form: Record<string, string>) => {
-    await request(path);
-    return request(path, { _csrf: jar.get(CSRF_COOKIE)!, ...form });
-  };
-  /** The page the stub renderer drew. */
-  const page = async (res: Response) =>
-    (await res.json()) as { page: { account: Record<string, unknown> }; viewer: unknown };
-  return { jar, request, submit, page };
-}
 
 async function withServer(
   fn: (base: string, db: pg.ClientBase) => Promise<void>,

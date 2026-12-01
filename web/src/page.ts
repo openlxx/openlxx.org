@@ -227,7 +227,9 @@ export type Page =
   /** A council account page, rendered by the server (src/council/accounts.ts). */
   | { kind: "account"; account: Account }
   /** A review page, rendered by the server for each request (web/review.ts). */
-  | { kind: "review"; review: Review };
+  | { kind: "review"; review: Review }
+  /** The council's members, invites and reset links, for admins (src/council/members.ts). */
+  | { kind: "members"; members: Members };
 
 /** Who is signed in to the council, on pages the server renders. Prerendered pages have none. */
 export interface Viewer {
@@ -249,10 +251,36 @@ export type Account =
   /** An invite or reset link that has expired or been used. */
   | { form: "gone"; link: "invite" | "reset" };
 
+export type Role = "member" | "admin";
+
+/** The admin page. Dates are ISO strings. */
+export interface Members {
+  csrf: string;
+  members: {
+    id: number;
+    name: string;
+    role: Role;
+    active: boolean;
+    lastSeen: string | null;
+  }[];
+  invites: { id: number; role: Role; note: string; invitedBy: string | null; expires: string }[];
+  /** A link just made, shown this once: the database keeps only its hash. */
+  link?:
+    | { kind: "invite"; role: Role; note: string; href: string }
+    | {
+        kind: "reset";
+        name: string;
+        href: string;
+      };
+  /** Why the last change was refused. */
+  error?: string;
+}
+
 /** The council's account addresses (src/council/accounts.ts). */
 export const SIGN_IN = "/review/sign-in/";
 export const SIGN_OUT = "/review/sign-out/";
 export const ACCOUNT = "/review/account/";
+export const MEMBERS = "/review/members/";
 /** At least this long; mirrors src/council/auth.ts. */
 export const MIN_PASSWORD = 12;
 

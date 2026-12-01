@@ -130,7 +130,8 @@ Routes: `/` home, `/read/<book>/<chapter>/` the reading text, `/study/<book>/<ch
 the Greek beside the English (with `chapter.json`), `/concordance/`,
 `/search/` (server-rendered), `/review/<book>/<chapter>/[<verse>/]` the
 council review (server-rendered, text from `gsb.sqlite`, council state from
-Postgres), `/listen/`, `/data/` (the database download).
+Postgres), `/review/members/` the council admin page (admins only),
+`/listen/`, `/data/` (the database download).
 
 - A new kind of page is a variant in `web/src/page.ts` and a case in
   `web/src/App.tsx`, rendered inside

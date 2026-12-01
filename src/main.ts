@@ -6,6 +6,7 @@ import { fromExpressApp } from "./lib/rest/application.js";
 import IndexController from "./controllers/index.js";
 import { accountsRouter } from "./council/accounts.js";
 import { councilAuth } from "./council/auth.js";
+import { membersRouter } from "./council/members.js";
 import { councilPool, councilUnavailableHandler, START_HINT } from "./council/db.js";
 import {
   audioHandler,
@@ -45,7 +46,9 @@ async function main() {
   app.get("/search/", searchHandler(await loadSearch()));
   // The review council (#89): every /review/ route has the member and a CSRF check.
   app.use("/review", councilAuth());
-  app.use("/review", accountsRouter({ render: await loadPages() }));
+  const render = await loadPages();
+  app.use("/review", accountsRouter({ render }));
+  app.use("/review", membersRouter({ render }));
   app.get(
     ["/review/:book/:chapter/", "/review/:book/:chapter/:verse/"],
     reviewHandler(await loadReview())

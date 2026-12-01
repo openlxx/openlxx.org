@@ -10,6 +10,7 @@
   "scripts": {
     "build": "tsc --outDir \"${BUILD_DIR:-build}\" && npm run build:web",
     "dev": "tsx src/main.ts",
+    "council:admin": "tsx src/council/admin-cli.ts",
     "council:db": "tsx src/council/db-cli.ts",
     "start": "node build/main.js",
     "gsb:audio": "tsx src/gsb/audio-cli.ts",

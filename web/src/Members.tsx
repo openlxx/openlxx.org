@@ -1,0 +1,209 @@
+// The council's admin page (#116): members with their actions, the invite
+// form and pending invites. Plain forms the server answers
+// (src/council/members.ts); nothing hydrates. A new link is shown once, in
+// the answer to the form that made it.
+import type { Members, Role } from "./page";
+import { MEMBERS } from "./page";
+
+const Csrf = ({ token }: { token: string }) => <input type="hidden" name="_csrf" value={token} />;
+
+const day = (iso: string) =>
+  new Date(iso).toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+
+const ROLE: Record<Role, string> = { member: "Member", admin: "Admin" };
+
+/** One action on a member: a form with a single button. */
+function Action({
+  csrf,
+  action,
+  change,
+  label,
+  who,
+}: {
+  csrf: string;
+  action: string;
+  change?: string;
+  label: string;
+  /** Whom it acts on, for screen readers: every row has the same buttons. */
+  who: string;
+}) {
+  return (
+    <form method="post" action={action}>
+      <Csrf token={csrf} />
+      {change ? <input type="hidden" name="change" value={change} /> : null}
+      <button type="submit" className="text-button">
+        {label}
+        <span className="visually-hidden">: {who}</span>
+      </button>
+    </form>
+  );
+}
+
+function NewLink({ link }: { link: NonNullable<Members["link"]> }) {
+  const [title, hint] =
+    link.kind === "invite"
+      ? [
+          `Invite link for a new ${link.role}${link.note ? `: ${link.note}` : ""}`,
+          "Send this link yourself. It works once, for 7 days, and is shown only now.",
+        ]
+      : [
+          `Password reset link for ${link.name}`,
+          "Send this link yourself. It works once, for 3 days, and is shown only now.",
+        ];
+  return (
+    <div className="panel new-link" role="status">
+      <label htmlFor="new-link">{title}</label>
+      <p className="hint" id="new-link-hint">
+        {hint}
+      </p>
+      <input
+        id="new-link"
+        type="text"
+        readOnly
+        value={link.href}
+        aria-describedby="new-link-hint"
+        spellCheck={false}
+      />
+    </div>
+  );
+}
+
+export function MembersPage({ members: m }: { members: Members }) {
+  const active = m.members.filter((x) => x.active).length;
+  return (
+    <div className="reading members">
+      <h1>Members</h1>
+      <p className="lede">
+        {active} active {active === 1 ? "member" : "members"}. A verse is accepted when every active
+        member approves the same version.
+      </p>
+      {m.error ? (
+        <p className="error" role="alert">
+          {m.error}
+        </p>
+      ) : null}
+      {m.link ? <NewLink link={m.link} /> : null}
+
+      <div className="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Name</th>
+              <th scope="col">Role</th>
+              <th scope="col">Status</th>
+              <th scope="col">Last active</th>
+              <th scope="col">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            {m.members.map((x) => {
+              const at = `${MEMBERS}${x.id}`;
+              return (
+                <tr key={x.id} className={x.active ? undefined : "inactive"}>
+                  <th scope="row">{x.name}</th>
+                  <td>{ROLE[x.role]}</td>
+                  <td>{x.active ? "Active" : "Deactivated"}</td>
+                  <td>{x.lastSeen ? day(x.lastSeen) : "Never"}</td>
+                  <td>
+                    <div className="acts">
+                      {x.active ? (
+                        <>
+                          <Action
+                            csrf={m.csrf}
+                            action={`${at}/reset`}
+                            label="Reset link"
+                            who={x.name}
+                          />
+                          <Action
+                            csrf={m.csrf}
+                            action={at}
+                            change={x.role === "admin" ? "make-member" : "make-admin"}
+                            label={x.role === "admin" ? "Make member" : "Make admin"}
+                            who={x.name}
+                          />
+                          <Action
+                            csrf={m.csrf}
+                            action={at}
+                            change="deactivate"
+                            label="Deactivate"
+                            who={x.name}
+                          />
+                        </>
+                      ) : (
+                        <Action
+                          csrf={m.csrf}
+                          action={at}
+                          change="reactivate"
+                          label="Reactivate"
+                          who={x.name}
+                        />
+                      )}
+                    </div>
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+
+      <div className="members-more">
+        <form method="post" action={`${MEMBERS}invite`} className="account-form panel">
+          <h2>Invite someone</h2>
+          <Csrf token={m.csrf} />
+          <div className="field">
+            <label htmlFor="note">Note for yourself</label>
+            <p className="hint" id="note-hint">
+              Who the link is for. Only admins see it.
+            </p>
+            <input id="note" name="note" type="text" maxLength={200} aria-describedby="note-hint" />
+          </div>
+          <fieldset className="field roles">
+            <legend>Role</legend>
+            <label>
+              <input type="radio" name="role" value="member" defaultChecked /> Member
+            </label>
+            <label>
+              <input type="radio" name="role" value="admin" /> Admin
+            </label>
+          </fieldset>
+          <button type="submit" className="button primary">
+            Create invite link
+          </button>
+        </form>
+
+        <section aria-labelledby="pending">
+          <h2 id="pending">Pending invites</h2>
+          {m.invites.length === 0 ? (
+            <p className="hint">None. An invite leaves this list once it is used or expires.</p>
+          ) : (
+            <ul className="pending">
+              {m.invites.map((i) => (
+                <li key={i.id}>
+                  <span>
+                    {i.note || "No note"}
+                    <small>
+                      {ROLE[i.role]} · expires {day(i.expires)}
+                      {i.invitedBy ? ` · from ${i.invitedBy}` : ""}
+                    </small>
+                  </span>
+                  <Action
+                    csrf={m.csrf}
+                    action={`${MEMBERS}invites/${i.id}/revoke`}
+                    label="Revoke"
+                    who={i.note || "the invite with no note"}
+                  />
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      </div>
+    </div>
+  );
+}
