@@ -58,8 +58,16 @@ notes cite beads from the project's first home, jamesaorson/ursinia
    Exod 8:1-4 is `(7:26-29)`, English 8:1-4), so verse anchors match the
    usual English Bibles. Swete's own numbers and his parenthesized ones are kept in
    the page files as printed.
-8. **Proper names:** traditional English forms (Joshua, Isaiah, Moses, Eve).
-   The Greek form is visible on hover.
+8. **Proper names: from the Greek** (owner, 2026-12-01; replaces the earlier
+   ruling for traditional English forms such as Joshua, Isaiah, Moses, Eve).
+   A name is rendered from its Greek form in Swete, not from the form English
+   Bibles use: never "Moses" because English Bibles say Moses. Where no
+   English form follows from the Greek, coin one from the Greek. In the
+   owner's words: "We don't care about traditional English forms. We want to
+   be faithful to the Greek renderings in English, even making them up if we
+   must." The Greek form is visible on hover. The transliteration scheme is
+   to be proposed for the owner's approval in #182, which then re-renders
+   every name; until then, leave the existing name glosses as they are.
 9. **Two English layers per verse:**
    - `literal` (hyper-literal), done first:
      - English word order changed only as far as grammar requires.
@@ -205,9 +213,7 @@ notes cite beads from the project's first home, jamesaorson/ursinia
     Bibles" and the like. The appeals already in the data when the rule was
     made are listed in `data/greek-only-baseline.tsv`, and #177
     rewrites them from Greek evidence; never add a line to that file to
-    silence a new hit. How the rule meets rule 8's traditional English name
-    forms (taken from English Old Testaments) is for the owner to settle
-    (#86).
+    silence a new hit.
 
 ## How to work
 
