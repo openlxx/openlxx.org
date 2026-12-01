@@ -28,6 +28,27 @@ describe("council account pages", () => {
     expect(html).toContain(CRUMB);
   });
 
+  it("asks for the password twice and ties a mismatch to the confirm field (#175)", () => {
+    const html = renderToString(
+      <App
+        page={{
+          kind: "account",
+          account: { form: "reset", csrf: "t0ken", name: "Anna", confirmError: "Try again." },
+        }}
+        viewer={null}
+      />
+    );
+    expect(html).toContain('<label for="confirm">Confirm password</label>');
+    expect(html).toMatch(
+      /id="confirm" name="confirm" type="password" autoComplete="new-password" required="" minLength="12" aria-invalid="true" aria-describedby="confirm-error" autofocus=""/
+    );
+    expect(html).toContain('id="confirm-error">Try again.</p>');
+    expect(html).not.toContain('role="alert"');
+    const plain = renderToString(<App page={join} viewer={null} />);
+    expect(plain).toContain('id="confirm"');
+    expect(plain).not.toContain("aria-invalid");
+  });
+
   it("shows the sign-in link when signed out, the name when signed in, and neither when prerendered", () => {
     expect(renderToString(<App page={join} viewer={null} />)).toContain("Council members sign in");
     const signedIn = renderToString(<App page={join} viewer={{ name: "Basil", admin: false }} />);

@@ -90,6 +90,12 @@ export function passwordProblem(password: string): string | null {
   return null;
 }
 
+const MISMATCH = "The passwords don’t match. Type the same password in both boxes.";
+
+/** Why the confirm box doesn't confirm the new password, or null (#175). */
+export const confirmProblem = (password: string, confirm: string): string | null =>
+  !confirm ? "Type the same password again to confirm it." : confirm === password ? null : MISMATCH;
+
 async function signIn(db: Db, res: express.Response, userId: number): Promise<void> {
   const { token, tokenHash } = newToken();
   await createSession(db, { tokenHash, userId });
@@ -199,10 +205,17 @@ export function accountsRouter({
       }
       const name = field(req, "name").trim().normalize("NFC");
       const password = field(req, "password");
-      const again = (error: string) =>
+      const again = (error?: string, confirmError?: string) =>
         linkPage(
           res,
-          { form: "join", csrf: res.locals.csrf, name, invitedBy: invite.invitedByName, error },
+          {
+            form: "join",
+            csrf: res.locals.csrf,
+            name,
+            invitedBy: invite.invitedByName,
+            error,
+            confirmError,
+          },
           400
         );
       const taken = `The name ${name} is taken. Choose another.`;
@@ -213,6 +226,11 @@ export function accountsRouter({
         (field(req, "cc0") === "yes" ? null : "Agree to the CC0 dedication to join.");
       if (problem) {
         again(problem);
+        return;
+      }
+      const unconfirmed = confirmProblem(password, field(req, "confirm"));
+      if (unconfirmed) {
+        again(undefined, unconfirmed);
         return;
       }
       const user = await joinWithInvite(db, {
@@ -254,10 +272,17 @@ export function accountsRouter({
       }
       const password = field(req, "password");
       const problem = passwordProblem(password);
-      if (problem) {
+      const unconfirmed = problem ? null : confirmProblem(password, field(req, "confirm"));
+      if (problem || unconfirmed) {
         linkPage(
           res,
-          { form: "reset", csrf: res.locals.csrf, name: reset.displayName, error: problem },
+          {
+            form: "reset",
+            csrf: res.locals.csrf,
+            name: reset.displayName,
+            error: problem ?? undefined,
+            confirmError: unconfirmed ?? undefined,
+          },
           400
         );
         return;
