@@ -1605,3 +1605,93 @@ mark {
   background: var(--page);
   cursor: pointer;
 }
+
+/* Comment threads (#120): words with an open thread carry a dotted
+   underline and link to it; each thread lists its comments. */
+.threaded,
+.w.threaded .g {
+  color: inherit;
+  text-decoration: underline dotted var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+.w.threaded {
+  text-decoration: none;
+}
+@media (hover: hover) {
+  a.w:hover {
+    border-color: var(--rule);
+  }
+}
+.thread-count {
+  margin: 0.25rem 0 0;
+  font-family: var(--sans);
+  font-size: 0.875rem;
+}
+.threads {
+  max-width: var(--measure);
+}
+.thread {
+  margin-block: var(--space-2);
+  padding: var(--space-2);
+  border: 1px solid var(--hairline);
+  border-radius: 0.375rem;
+}
+.thread h3 {
+  margin-top: 0;
+}
+.thread summary {
+  min-height: 1.5rem;
+  cursor: pointer;
+}
+.byline {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+.comments {
+  padding-inline-start: 0;
+  list-style: none;
+}
+.comments li {
+  padding-block: var(--space-1);
+  border-top: 1px solid var(--hairline);
+}
+.comment-text {
+  margin: 0.25rem 0 0;
+  white-space: pre-line;
+}
+.account-form.thread-form {
+  max-width: var(--measure);
+}
+.thread-form textarea,
+.thread-form select {
+  min-height: 2.75rem;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.375rem;
+  background: var(--page);
+  color: var(--text);
+  font: inherit;
+}
+.thread-form textarea {
+  display: block;
+  width: 100%;
+  resize: vertical;
+}
+.thread-form .range {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.thread-form .range select {
+  max-width: 100%;
+}
+.resolve-form {
+  margin-top: var(--space-1);
+}
+.resolve-form .button {
+  background: var(--page);
+  cursor: pointer;
+}

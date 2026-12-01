@@ -3,7 +3,9 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { viewer } from "../council/accounts.js";
+import { LAYERS, type Layer } from "../council/anchors.js";
 import { countActiveMembers } from "../council/queries/review_sql.js";
+import { listComments, listThreads } from "../council/queries/threads_sql.js";
 import { listVersions } from "../council/queries/versions_sql.js";
 import { cleanVersion, saveVersion, versionProblem } from "../council/versions.js";
 import type Dependencies from "./dependencies.js";
@@ -108,7 +110,15 @@ export function searchHandler(answer: SearchAnswer): express.RequestHandler {
 
 /** A review page's chapter, as much of it as the server looks at (StudyChapter in web/src/page.ts). */
 interface ReviewChapter {
-  items: { verse?: string; ref?: string }[];
+  items: ReviewItem[];
+}
+
+/** A verse of a review page's chapter: its words and literal segments anchor threads (#120). */
+export interface ReviewItem {
+  verse?: string;
+  ref?: string;
+  words?: { n: number; word: string }[];
+  segments?: { text: string; ns: number[] }[];
 }
 
 /** The review pages' chapters (web/review.ts) and how a page is rendered. */
@@ -145,6 +155,8 @@ function askedFor(query: express.Request["query"]): VersionView {
     ...(from && to && { compare: [from, to] as [number, number] }),
     ...(saved && { saved: { number: saved, base: n("base") ?? 0 } }),
     ...(unchanged && { unchanged }),
+    // The layer a new thread is to be on (#120), picked before its words.
+    ...(LAYERS.includes(query.layer as Layer) && { layer: query.layer }),
   };
 }
 
@@ -154,13 +166,14 @@ function askedFor(query: express.Request["query"]): VersionView {
  * An unknown address falls through to the 404; a council database that is
  * down reaches councilUnavailableHandler (503).
  */
-function reviewRoute(
+export function reviewRoute(
   { chapter: find, render }: ReviewPages,
   answer: (
     req: express.Request,
     res: express.Response,
     show: (view: VersionView, status?: number) => Promise<void>,
-    ref: string | undefined
+    ref: string | undefined,
+    item: ReviewItem | undefined
   ) => Promise<void>
 ): express.RequestHandler {
   return async (req, res, next) => {
@@ -174,9 +187,11 @@ function reviewRoute(
     const { council } = (req as Request<Dependencies>).deps;
     const show = async (view: VersionView, status = 200) => {
       const refs = (one ? [one] : chapter.items).flatMap((i) => (i.ref ? [i.ref] : []));
-      const [count, rows] = await Promise.all([
+      const [count, rows, threads, comments] = await Promise.all([
         countActiveMembers(council),
         listVersions(council, { refs }),
+        listThreads(council, { refs }),
+        one?.ref ? listComments(council, { ref: one.ref }) : [],
       ]);
       const { member, csrf } = res.locals;
       res
@@ -202,6 +217,34 @@ function reviewRoute(
                     }),
                     {}
                   ),
+                  threads: threads.reduce<Record<string, unknown[]>>(
+                    (all, t) => ({
+                      ...all,
+                      [t.ref]: [
+                        ...(all[t.ref] ?? []),
+                        {
+                          id: t.id,
+                          layer: t.layer,
+                          ...(t.first !== null && { first: t.first, last: t.last }),
+                          ...(t.version !== null && { version: t.version }),
+                          quote: t.quote,
+                          by: t.creator,
+                          at: t.createdAt.toISOString(),
+                          ...(t.resolvedAt && {
+                            resolved: { by: t.resolver, at: t.resolvedAt.toISOString() },
+                          }),
+                          comments: comments
+                            .filter((c) => c.thread === t.id)
+                            .map((c) => ({
+                              author: c.author,
+                              body: c.body,
+                              at: c.createdAt.toISOString(),
+                            })),
+                        },
+                      ],
+                    }),
+                    {}
+                  ),
                   ...(member && csrf && { csrf }),
                   ...(verse !== undefined && { view }),
                 },
@@ -211,7 +254,7 @@ function reviewRoute(
           )
         );
     };
-    await answer(req, res, show, one?.ref);
+    await answer(req, res, show, one?.ref, one);
   };
 }
 

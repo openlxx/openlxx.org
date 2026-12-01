@@ -6,7 +6,7 @@ import sqlite3 from "sqlite3";
 import { beforeAll, describe, expect, it } from "vitest";
 import { openReview, type ReviewChapter } from "./review.js";
 import { App } from "./src/App.js";
-import { reviewHref, SIGN_IN, type Review } from "./src/page.js";
+import { reviewHref, SIGN_IN, type Review, type Thread } from "./src/page.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
 
@@ -135,6 +135,100 @@ describe("review pages", () => {
     );
     // The chapter shows each verse's newest version.
     expect(page({ chapter: gen, council: { members: 2, versions } })).toContain("Readable v2");
+  });
+
+  it("shows threads on each layer, marks their words and keeps moved ones quoted", async () => {
+    const gen = (await chapter("genesis", "1"))!;
+    const one = gen.items.find((i) => i.kind === "verse" && i.verse === "1")!;
+    if (one.kind !== "verse") throw new Error("Genesis 1:1 is a verse");
+    const [w1, w2] = one.words;
+    const seg = one.segments.find((s) => s.ns.length > 0)!;
+    const at = "2026-11-30T14:05:00Z";
+    const versions = {
+      [one.ref]: [
+        { number: 1, text: "In the beginning God made", author: "Anna", at },
+        { number: 2, text: "In the beginning God created", author: "Basil", at },
+      ],
+    };
+    const thread = (id: number, rest: Partial<Thread> & Pick<Thread, "layer">): Thread => ({
+      id,
+      quote: "",
+      by: "Anna",
+      at,
+      comments: [{ author: "Anna", body: `Comment ${id} <script>`, at }],
+      ...rest,
+    });
+    const threads = {
+      [one.ref]: [
+        thread(1, { layer: "verse" }),
+        thread(2, {
+          layer: "greek",
+          first: w1!.n,
+          last: w2!.n,
+          quote: `${w1!.word} ${w2!.word}`,
+        }),
+        // Started on words since changed: quoted, not attached to whatever is there now.
+        thread(3, { layer: "greek", first: w1!.n, last: w1!.n, quote: "λόγος" }),
+        thread(4, { layer: "literal", first: seg.ns[0], last: seg.ns.at(-1), quote: seg.text }),
+        // On v1, with v2 the newest.
+        thread(5, { layer: "readable", version: 1, first: 4, last: 5, quote: "God made" }),
+        thread(6, { layer: "readable", version: 2, first: 5, last: 5, quote: "created" }),
+        thread(7, {
+          layer: "verse",
+          resolved: { by: "Basil", at },
+        }),
+      ],
+    };
+    const council = { members: 2, versions, threads };
+    const signedOut = page({ chapter: gen, verse: "1", council: { ...council, view: {} } });
+    expect(signedOut).toContain(`<a class="w threaded" href="#thread-2">`);
+    expect(signedOut).not.toContain(`href="#thread-3"`);
+    expect(signedOut).toContain(
+      "The words have changed since this thread was started. It quotes them as they were."
+    );
+    expect(signedOut).toContain('<q lang="grc">λόγος</q>');
+    expect(signedOut).toContain(`<a class="threaded" href="#thread-4">${seg.text}</a>`);
+    expect(signedOut).toContain('<a class="threaded" href="#thread-6">created</a>');
+    expect(signedOut).not.toContain('href="#thread-5"');
+    expect(signedOut).toContain("On v1; the newest is v2.");
+    expect(signedOut).toContain("The readable v1: <q>God made</q>");
+    expect(signedOut).toContain("Comment 1 &lt;script&gt;");
+    expect(signedOut).toMatch(/<details id="thread-7" class="thread">/);
+    expect(signedOut).toContain("Resolved by Basil");
+    expect(signedOut).toContain("6 open threads");
+    expect(signedOut).not.toContain(`method="post"`);
+    expect(signedOut).toContain("to start or reply to a thread");
+
+    // A member: a reply box and a resolve button on each thread, and the
+    // two-step form for a new one, here on the Greek.
+    const member = page({
+      chapter: gen,
+      verse: "1",
+      council: { ...council, csrf: "t", view: { layer: "greek" } },
+    });
+    expect(member).toContain('action="/review/genesis/1/1/threads/2/"');
+    expect(member).toContain("Resolve this thread");
+    expect(member).toContain("Reopen this thread");
+    expect(member).toContain('action="/review/genesis/1/1/threads/"');
+    expect(member).toContain('<input type="hidden" name="layer" value="greek"/>');
+    expect(member).toContain(`<option value="${w2!.n}">2. ${w2!.word}</option>`);
+    // A refused reply comes back with what was typed.
+    const refused = page({
+      chapter: gen,
+      verse: "1",
+      council: {
+        ...council,
+        csrf: "t",
+        view: { comment: { thread: 2, body: "<i>", error: "Too long." } },
+      },
+    });
+    expect(refused).toMatch(/<textarea[^>]*aria-invalid="true"[^>]*>&lt;i&gt;<\/textarea>/);
+    expect(refused).toContain('id="reply-2-error">Too long.');
+
+    // The chapter: marks link to the verse's page, and the count.
+    const html = page({ chapter: gen, council });
+    expect(html).toContain('href="/review/genesis/1/1/#thread-2"');
+    expect(html).toContain('<a href="/review/genesis/1/1/#threads">6 open threads</a>');
   });
 
   it("answers null for a chapter that is not there", async () => {
