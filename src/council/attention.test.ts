@@ -120,6 +120,7 @@ describe.skipIf(skipWithoutCouncilDb)("needs attention (Postgres)", () => {
 
 // The text is stubbed; the page and the header are JSON.
 const pages: ReviewPages = {
+  books: [],
   chapter: async (slug, label) =>
     slug === "genesis" && label === "1" ? { items: [{ verse: "1", ref: REF }] } : null,
   render: (page, viewer) => JSON.stringify({ page, viewer }),

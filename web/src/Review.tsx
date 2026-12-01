@@ -6,10 +6,10 @@
 import {
   chapterHref,
   isTitle,
+  REVIEW,
+  reviewBookHref,
   reviewHref,
-  STUDY,
   studyHref,
-  toStudy,
   MAX_REASON,
   MAX_VERSION,
   SIGN_IN,
@@ -39,8 +39,8 @@ export function ReviewPage({ review }: { review: Review }) {
   return (
     <article className="chapter study review">
       <Crumbs
-        root={{ href: STUDY, label: "Study" }}
-        book={{ english: chapter.book.english, href: toStudy(chapter.book.href) }}
+        root={{ href: REVIEW, label: "Review" }}
+        book={{ english: chapter.book.english, href: reviewBookHref(slug) }}
         chapter={one && { href: chapterReview, title: chapter.title }}
       />
       <p className="eyebrow">Council review</p>

@@ -232,6 +232,8 @@ export type Page =
   | { kind: "account"; account: Account }
   /** A review page, rendered by the server for each request (web/review.ts). */
   | { kind: "review"; review: Review }
+  /** The council's progress, /review/ and /review/<slug>/ (#122), rendered by the server. */
+  | { kind: "progress"; progress: Progress }
   /** The council's members, invites and reset links, for admins (src/council/members.ts). */
   | { kind: "members"; members: Members }
   /** What needs the signed-in member (#121), rendered by the server (src/council/attention.ts). */
@@ -439,6 +441,26 @@ export interface Review {
   council: Council;
 }
 
+/** Verses in a book or chapter, and where the council is with them (#122). */
+export interface Tally {
+  verses: number;
+  /** The newest version is the accepted one, by the council or an admin. */
+  accepted: number;
+  /** A version, not yet accepted. The rest have no version yet. */
+  inReview: number;
+  /** Open threads. */
+  threads: number;
+}
+
+/**
+ * The progress pages: /review/ lists the books, /review/<slug>/ the book's
+ * chapters. KEY is the book's slug or the chapter's label.
+ */
+export interface Progress {
+  book?: { slug: string; english: string };
+  rows: (Tally & { key: string; name: string })[];
+}
+
 /** What a search looks in: Greek words as printed, lemmas, or the English. */
 export type SearchKind = "greek" | "lemma" | "english";
 
@@ -516,5 +538,6 @@ export const searchHref = (q: string, kind: SearchKind, page = 1) =>
  * and a verse's own, /review/<slug>/<chapter>/<verse>/ (/review/genesis/31/48a/).
  */
 export const REVIEW = "/review/";
+export const reviewBookHref = (slug: string) => `${REVIEW}${slug}/`;
 export const reviewHref = (slug: string, label: string, verse?: string) =>
   `${REVIEW}${slug}/${label.toLowerCase()}/${verse === undefined ? "" : `${encodeURIComponent(verse)}/`}`;

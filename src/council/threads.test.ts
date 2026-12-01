@@ -15,6 +15,7 @@ const REF = `test.${randomUUID()}`;
 // The text is stubbed (web/review.test.tsx renders the real chapters); the
 // page is the council's state as JSON.
 const pages: ReviewPages = {
+  books: [],
   chapter: async (slug, label) =>
     slug === "genesis" && label === "1"
       ? {

@@ -13,20 +13,37 @@ import { chapterTitle, reviewHref, type ChapterLink, type StudyChapter } from ".
 /** A chapter by its book's slug and its label as in the address ("31", "a"); null when there is none. */
 export type ReviewChapter = (slug: string, label: string) => Promise<StudyChapter | null>;
 
+/** A book's chapters and their verse counts, for the progress pages (#122). */
+export interface ReviewBook {
+  slug: string;
+  english: string;
+  /** The ref's book: 'gen' in 'gen.1.1'. */
+  id: string;
+  /** Labels as in the ref ('1', 'A'). */
+  chapters: { label: string; verses: number }[];
+}
+
+export interface ReviewText {
+  chapter: ReviewChapter;
+  books: ReviewBook[];
+}
+
 interface Span {
+  id: string;
   slug: string;
   english: string;
   chapter: string;
   /** The chapter's first and last verse ids: Swete prints some chapters inside others. */
   first: number;
   last: number;
+  verses: number;
 }
 
 /** AUDIO is data/audio/word/: the server names it, since its bundle runs from build/. */
-export async function openReview(path: string, audio?: string): Promise<ReviewChapter> {
+export async function openReview(path: string, audio?: string): Promise<ReviewText> {
   if (!existsSync(path)) {
     console.error(`Review pages are off: ${path} is missing. Run \`make gsb/db\`, then restart.`);
-    return async () => null;
+    return { chapter: async () => null, books: [] };
   }
   const db = await sqlite.open({
     filename: path,
@@ -36,7 +53,8 @@ export async function openReview(path: string, audio?: string): Promise<ReviewCh
   const books = await db.all<BookRow[]>(BOOK_ROWS);
   // Every chapter in order, for previous and next across the Old Testament.
   const spans = await db.all<Span[]>(
-    `SELECT b.slug, b.english, CAST(v.chapter AS TEXT) AS chapter, min(v.id) AS first, max(v.id) AS last
+    `SELECT b.id, b.slug, b.english, CAST(v.chapter AS TEXT) AS chapter, min(v.id) AS first, max(v.id) AS last,
+            count(*) AS verses
      FROM verses v JOIN books b ON b.id = v.book AND b.testament = 'OT'
      GROUP BY v.book, v.chapter ORDER BY b.ord, min(v.id)`
   );
@@ -50,7 +68,14 @@ export async function openReview(path: string, audio?: string): Promise<ReviewCh
         }
       : null;
 
-  return async (slug, label) => {
+  const outline = books.map(({ id, slug, english }) => ({
+    id,
+    slug,
+    english,
+    chapters: spans.filter((s) => s.id === id).map((s) => ({ label: s.chapter, verses: s.verses })),
+  }));
+
+  const find: ReviewChapter = async (slug, label) => {
     const i = spans.findIndex(
       (s) => s.slug === slug && s.chapter.toLowerCase() === label.toLowerCase()
     );
@@ -77,6 +102,7 @@ export async function openReview(path: string, audio?: string): Promise<ReviewCh
       next: link(spans[i + 1]),
     };
   };
+  return { chapter: find, books: outline };
 }
 
 /** A verse by its ref ("gen.31.48a"), as Needs attention (#121) links it; null when there is no such book. */

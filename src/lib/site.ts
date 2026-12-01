@@ -12,7 +12,7 @@ import {
   listApprovals,
   withdraw,
 } from "../council/queries/approvals_sql.js";
-import { countActiveMembers } from "../council/queries/review_sql.js";
+import { countActiveMembers, countProgress } from "../council/queries/review_sql.js";
 import { listComments, listThreads } from "../council/queries/threads_sql.js";
 import { listVersions } from "../council/queries/versions_sql.js";
 import { cleanVersion, saveVersion, versionProblem } from "../council/versions.js";
@@ -160,7 +160,7 @@ interface Ssr {
   openSearch: (
     path: string
   ) => Promise<(query: Record<string, unknown>) => Promise<{ status: number; search: unknown }>>;
-  openReview: (path: string, audio: string) => Promise<ReviewPages["chapter"]>;
+  openReview: (path: string, audio: string) => Promise<Omit<ReviewPages, "render">>;
   openVerseLinks: (path: string) => Promise<VerseLink>;
 }
 
@@ -221,7 +221,17 @@ export interface ReviewItem {
 export interface ReviewPages {
   /** A chapter by its book's slug and its label ("31", "a"); null when there is none. */
   chapter: (slug: string, label: string) => Promise<ReviewChapter | null>;
+  /** Every book's chapters with their verse counts, for the progress pages (#122). */
+  books: ReviewBook[];
   render: RenderPage;
+}
+
+/** A book's chapters (web/review.ts ReviewBook): id is the ref's book ('gen'), labels as in the ref. */
+export interface ReviewBook {
+  slug: string;
+  english: string;
+  id: string;
+  chapters: { label: string; verses: number }[];
 }
 
 /** Opens the database once, read only, for the review pages. */
@@ -231,7 +241,7 @@ export async function loadReview(
 ): Promise<ReviewPages & { verse: VerseLink }> {
   const { ssr, render } = await loadSsr(ssrDir);
   return {
-    chapter: await ssr.openReview(db, AUDIO_DIR),
+    ...(await ssr.openReview(db, AUDIO_DIR)),
     verse: await ssr.openVerseLinks(db),
     render,
   };
@@ -381,6 +391,53 @@ export function reviewRoute(
     await answer(req, res, show, one?.ref, one);
   };
 }
+
+/**
+ * GET /review/ and /review/<slug>/ (#122): the council's progress by book, or
+ * by the book's chapters. One query counts every chapter the council has
+ * touched; the verse totals come from gsb.sqlite.
+ */
+export const progressHandler =
+  ({ books, render }: ReviewPages): express.RequestHandler =>
+  async (req, res, next) => {
+    const slug = (req.params as Record<string, string | undefined>).book;
+    const book = books.find((b) => b.slug === slug);
+    if (slug !== undefined && !book) {
+      next();
+      return;
+    }
+    const counts = new Map(
+      (await countProgress((req as Request<Dependencies>).deps.council)).map((c) => [c.chapter, c])
+    );
+    const tally = (b: ReviewBook, chapters: ReviewBook["chapters"]) =>
+      chapters.reduce(
+        (t, c) => {
+          const n = counts.get(`${b.id}.${c.label}`);
+          return {
+            verses: t.verses + c.verses,
+            accepted: t.accepted + (n?.accepted ?? 0),
+            inReview: t.inReview + (n?.inReview ?? 0),
+            threads: t.threads + (n?.threads ?? 0),
+          };
+        },
+        { verses: 0, accepted: 0, inReview: 0, threads: 0 }
+      );
+    const rows = book
+      ? book.chapters.map((c) => ({ key: c.label, name: c.label, ...tally(book, [c]) }))
+      : books.map((b) => ({ key: b.slug, name: b.english, ...tally(b, b.chapters) }));
+    res
+      .set("Cache-Control", "no-cache")
+      .type("html")
+      .send(
+        render(
+          {
+            kind: "progress",
+            progress: { ...(book && { book: { slug: book.slug, english: book.english } }), rows },
+          },
+          viewer(res.locals)
+        )
+      );
+  };
 
 /** GET /review/<slug>/<chapter>/ and /review/<slug>/<chapter>/<verse>/, behind councilAuth(). */
 export const reviewHandler = (pages: ReviewPages): express.RequestHandler =>
