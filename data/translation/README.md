@@ -5,7 +5,9 @@ YAML and checked against the JSON Schema
 [`../schema/translation.schema.json`](../schema/translation.schema.json)
 (segments: [`../schema/segments.schema.json`](../schema/segments.schema.json);
 see "Data files" in [`../README.md`](../README.md)). Agents draft, the
-owner reviews. `make gsb/lint` checks every file; the site renders them
+owner reviews; the readable layer is decided by the review council on
+`/review/` and reaches these files only by export (rule 10 in
+[`../AGENTS.md`](../AGENTS.md)). `make gsb/lint` checks every file; the site renders them
 at `/study/` (Greek beside English) and `/read/`
 (the readable layer only, as a reading text), by way of the database (`make gsb/db`).
 
@@ -282,4 +284,6 @@ order change is explained in the verse note. Every word 1–17 appears once.
 5. Record chapter decisions as `- note: "..."` at the top; book-wide ones in
    `book.yaml`.
 6. `make check/data` and `make gsb/lint` until clean, then `make build` and look at the page.
-7. The owner changes `draft` to `reviewed`.
+7. Leave `status: draft`. The owner reviews; a readable verse becomes
+   `reviewed` only by export from the council database (#126, not built yet),
+   never by hand.

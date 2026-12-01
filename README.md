@@ -46,6 +46,53 @@ npm run build       # the server and the site, once the database is built
 npm run dev:web     # the site alone, with live reload
 ```
 
+## The review council
+
+The readable English is written and agreed by a small invited council
+(#89), verse by verse, on the site under `/review/`:
+
+- **Versions.** A member edits the readable layer of a verse. Each save is a
+  new version with its author and time; nothing is overwritten, and any two
+  versions can be compared. A verse with no version starts from its literal
+  text.
+- **Approvals.** A member approves one version of a verse and can withdraw.
+  A version is accepted when every active member (admins included) approves
+  it, or when an admin accepts it with a public reason.
+- **Threads.** Members comment on a whole verse, one word, or a range of
+  words, in the Greek, the literal or the readable layer. Threads can be
+  resolved and reopened.
+- **Needs attention.** `/review/attention/` lists a member's threads with new
+  replies, approvals now on an earlier version, and verses waiting for their
+  approval.
+- **Progress.** `/review/` and `/review/<book>/` count the verses accepted,
+  in review and untouched, and the open threads.
+- **Publication.** `/read/` shows an accepted verse at once. Exporting a
+  finished book back to `data/` (#126) and email (#127) come later.
+
+Every page works as plain forms without JavaScript. With it
+(`web/src/council.ts`, #124), selecting words in a layer offers to start a
+thread on them, the verse page's forms act in place without a page load, and
+`/review/members/` has a Copy button for a new invite or reset link.
+
+Anyone can read every version, thread and approval; only members write.
+Members agree when they join that their versions and comments are CC0 (see
+[CONTRIBUTING.md](CONTRIBUTING.md)).
+
+To run the council locally (Docker, and the database built by `make build`):
+
+```sh
+make setup        # once: Node and dependencies
+make db/up        # start the local Postgres (compose.yaml)
+make db/migrate   # create its tables
+make build        # gsb.sqlite, the server and the site
+make run          # the server on http://localhost:3000
+npm run council:admin -- invite --role admin  # in another terminal
+```
+
+Open the printed link, choose a name and password, and you land on the
+`/review/` hub as an admin. Invite more members from `/review/members/`.
+`make db/doctor` says what is missing and what to run.
+
 ## The council database
 
 The review council (#89) keeps its state in Postgres, apart from

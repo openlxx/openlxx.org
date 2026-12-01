@@ -20,6 +20,11 @@ be relitigated.
   with Vitest tests beside each file.
 - `src/`: the Express server (`src/main.ts`). It serves the prerendered site,
   `/search/`, `/review/` and `/audio/word/`.
+- `src/council/`: the review council (#89): accounts and sessions
+  (`auth.ts`), versions, approvals and acceptance, threads, needs attention,
+  and the `council:db` and `council:admin` CLIs. Its queries are generated
+  into `src/council/queries/` from `db/queries/*.sql`; its schema is
+  `db/migrations/`. The local Postgres runs from `compose.yaml`.
 - `web/`: the React site. Pages in `web/src/`, their data loaders in
   `web/*.ts`, prerendered by `web/prerender.ts` from `build/gsb/gsb.sqlite`.
 - `etc/`: the server bootstrap and the nginx and systemd templates
@@ -73,7 +78,11 @@ make db/migrate   # apply db/migrations/ (dbmate)
 make db/doctor    # npm run council:db -- doctor
 make db/reset     # drop and re-migrate the local database
 make db/generate  # sqlc: db/queries/ -> src/council/queries/ (committed)
+npm run council:admin -- invite --role admin  # a join link for a local admin
 ```
+
+The council tests (`npx vitest run src/council src/lib web`) need the local
+database up and migrated.
 
 The site locally:
 
@@ -126,12 +135,26 @@ in memory. The full deploy story is in [README.md](README.md#deployment).
 
 ## The site
 
-Routes: `/` home, `/read/<book>/<chapter>/` the reading text, `/study/<book>/<chapter>/`
-the Greek beside the English (with `chapter.json`), `/concordance/`,
-`/search/` (server-rendered), `/review/<book>/<chapter>/[<verse>/]` the
-council review (server-rendered, text from `gsb.sqlite`, council state from
-Postgres), `/review/members/` the council admin page (admins only),
-`/listen/`, `/data/` (the database download).
+Routes: `/` home, `/read/<book>/<chapter>/` the reading text (prerendered;
+the server renders a chapter again when the council has accepted a verse in
+it), `/study/<book>/<chapter>/` the Greek beside the English (with
+`chapter.json`), `/concordance/`, `/search/` (server-rendered), `/listen/`,
+`/data/` (the database download).
+
+The council's pages, all server-rendered under `/review/` (text from
+`gsb.sqlite`, council state from Postgres):
+
+- `/review/` the hub and progress by book, `/review/<book>/` by chapter;
+- `/review/<book>/<chapter>/` and `/review/<book>/<chapter>/<verse>/`: the
+  Greek, literal and readable layers, and on the verse page its versions,
+  approvals and threads, with the forms that change them;
+- `/review/attention/` needs attention (members), `/review/members/` the
+  admin page (admins), and the account pages `sign-in/`, `sign-out/`,
+  `account/`, `join/<token>` and `reset/<token>`.
+
+Anyone can read them; only signed-in members write. A council write goes
+through `councilAuth()` (CSRF, session) and `requireMember` or
+`...requireAdmin`.
 
 - A new kind of page is a variant in `web/src/page.ts` and a case in
   `web/src/App.tsx`, rendered inside
@@ -158,11 +181,15 @@ undone.
 writing:
 
 - **Done:** #63 typed data; #13 the design audit; the Psalms of Solomon,
-  transcribed with its literal layer.
+  transcribed with its literal layer; the review council (#113–#125,
+  #145).
+- **Council, later** (#89 stays open for these): #126 export an accepted
+  book to the repo, #127 email.
 - **Data and translation:** #66 transcribe the remaining deuterocanon, then
   its literal layer; #67 references where LXX numbering differs; #69–#71
   Swete tooling and literal cleanup; #72–#84 literal generator rule faults by
   book; #88 Psalms poetry lines and titles.
 - **Owner reviews** (agents prepare, the owner decides): #68 Swete numbering
   and readings, #86 glosses and names, #87 readable-layer words.
-- **Parked:** #89 collaborative review platform, #90 the New Testament.
+- **Parked:** #90 the New Testament.
+- **Low priority:** #131 the public API and MCP endpoint (#132–#134).
