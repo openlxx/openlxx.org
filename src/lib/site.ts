@@ -2,6 +2,10 @@ import express from "express";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
+import { viewer } from "../council/accounts.js";
+import { countActiveMembers } from "../council/queries/review_sql.js";
+import type Dependencies from "./dependencies.js";
+import type Request from "./rest/request.js";
 
 /** Where `npm run build:web` writes the prerendered site. */
 export const WEB_DIR = join(import.meta.dirname, "..", "..", "build", "web");
@@ -62,6 +66,7 @@ interface Ssr {
   openSearch: (
     path: string
   ) => Promise<(query: Record<string, unknown>) => Promise<{ status: number; search: unknown }>>;
+  openReview: (path: string, audio: string) => Promise<ReviewPages["chapter"]>;
 }
 
 /** The server bundle and its page template; nothing rendered by the server hydrates. */
@@ -96,5 +101,52 @@ export function searchHandler(answer: SearchAnswer): express.RequestHandler {
   return async (req, res) => {
     const { status, html } = await answer(req.query);
     res.status(status).set("Cache-Control", "no-cache").type("html").send(html);
+  };
+}
+
+/** A review page's chapter, as much of it as the server looks at (StudyChapter in web/src/page.ts). */
+interface ReviewChapter {
+  items: { verse?: string }[];
+}
+
+/** The review pages' chapters (web/review.ts) and how a page is rendered. */
+export interface ReviewPages {
+  /** A chapter by its book's slug and its label ("31", "a"); null when there is none. */
+  chapter: (slug: string, label: string) => Promise<ReviewChapter | null>;
+  render: RenderPage;
+}
+
+/** Opens the database once, read only, for the review pages. */
+export async function loadReview(ssrDir = SSR_DIR, db = GSB_DB): Promise<ReviewPages> {
+  const { ssr, render } = await loadSsr(ssrDir);
+  return { chapter: await ssr.openReview(db, AUDIO_DIR), render };
+}
+
+/**
+ * GET /review/<slug>/<chapter>/ and /review/<slug>/<chapter>/<verse>/, behind
+ * councilAuth(): the text from gsb.sqlite and the council's state from
+ * Postgres, rendered on each request with the signed-in member in the header.
+ * An unknown address falls through to the 404; a council database that is
+ * down reaches councilUnavailableHandler (503).
+ */
+export function reviewHandler({ chapter: find, render }: ReviewPages): express.RequestHandler {
+  return async (req, res, next) => {
+    const { book, chapter: label, verse } = req.params as Record<string, string | undefined>;
+    const chapter = await find(book!, label!);
+    if (!chapter || (verse !== undefined && !chapter.items.some((i) => i.verse === verse))) {
+      next();
+      return;
+    }
+    const { council } = (req as Request<Dependencies>).deps;
+    const members = (await countActiveMembers(council))?.members ?? 0;
+    res
+      .set("Cache-Control", "no-cache")
+      .type("html")
+      .send(
+        render(
+          { kind: "review", review: { chapter, verse, council: { members } } },
+          viewer(res.locals.member)
+        )
+      );
   };
 }

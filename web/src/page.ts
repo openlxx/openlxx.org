@@ -225,7 +225,9 @@ export type Page =
   /** The data download and what is in it, static. */
   | { kind: "data"; data: DataInfo }
   /** A council account page, rendered by the server (src/council/accounts.ts). */
-  | { kind: "account"; account: Account };
+  | { kind: "account"; account: Account }
+  /** A review page, rendered by the server for each request (web/review.ts). */
+  | { kind: "review"; review: Review };
 
 /** Who is signed in to the council, on pages the server renders. Prerendered pages have none. */
 export interface Viewer {
@@ -253,6 +255,26 @@ export const SIGN_OUT = "/review/sign-out/";
 export const ACCOUNT = "/review/account/";
 /** At least this long; mirrors src/council/auth.ts. */
 export const MIN_PASSWORD = 12;
+
+/**
+ * What the council database says, as the review pages show it. Later layers
+ * (versions, approvals, threads) add their state here, by verse ref.
+ */
+export interface Council {
+  /** Active members, admins included. */
+  members: number;
+}
+
+/**
+ * A review page: the chapter drawn as the study edition draws it, and the
+ * council's state. With VERSE, the one verse opened up.
+ */
+export interface Review {
+  chapter: StudyChapter;
+  /** The verse's label ("48a", "4-5"), on a verse's own page. */
+  verse?: string;
+  council: Council;
+}
 
 /** What a search looks in: Greek words as printed, lemmas, or the English. */
 export type SearchKind = "greek" | "lemma" | "english";
@@ -325,3 +347,11 @@ export const SEARCH = "/search/";
 export const SEARCH_PAGE = 100;
 export const searchHref = (q: string, kind: SearchKind, page = 1) =>
   `${SEARCH}?${new URLSearchParams({ q, kind, ...(page > 1 ? { page: String(page) } : {}) })}`;
+
+/**
+ * The council's review pages, rendered by the server: /review/<slug>/<chapter>/
+ * and a verse's own, /review/<slug>/<chapter>/<verse>/ (/review/genesis/31/48a/).
+ */
+export const REVIEW = "/review/";
+export const reviewHref = (slug: string, label: string, verse?: string) =>
+  `${REVIEW}${slug}/${label.toLowerCase()}/${verse === undefined ? "" : `${encodeURIComponent(verse)}/`}`;

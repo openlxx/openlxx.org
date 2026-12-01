@@ -6,6 +6,7 @@ import { Layout } from "./Layout";
 import { ListenPage } from "./Listen";
 import type { Page, Viewer } from "./page";
 import { BookIndex, BookPage, ChapterPage } from "./Reading";
+import { ReviewPage } from "./Review";
 import { SearchPage } from "./Search";
 import { StudyPage } from "./Study";
 
@@ -32,6 +33,8 @@ export function App({ page, viewer }: { page: Page; viewer?: Viewer | null }) {
         <ListenPage listen={page.listen} />
       ) : page.kind === "account" ? (
         <AccountPage account={page.account} />
+      ) : page.kind === "review" ? (
+        <ReviewPage review={page.review} />
       ) : (
         <SearchPage search={page.search} />
       )}
@@ -111,6 +114,14 @@ export function head(page: Page): { title: string; description: string } {
         description:
           "The review council's accounts. Everyone can read the review pages without one.",
       };
+    case "review": {
+      const { chapter, verse } = page.review;
+      const what = verse === undefined ? chapter.title : `${chapter.title}, verse ${verse}`;
+      return {
+        title: `${what}, council review: ${site}`,
+        description: `${what} under review by the council: the Greek word by word, the literal English and the readable drafts.`,
+      };
+    }
     case "search":
       return {
         title: page.search.q ? `“${page.search.q}”, search: ${site}` : `Search ${site}`,

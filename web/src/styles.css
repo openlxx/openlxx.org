@@ -1374,3 +1374,36 @@ mark {
 .account-form .hint:last-child {
   margin-top: var(--space-2);
 }
+
+/* ---- Council review (/review/) -------------------------------------- */
+
+/* A verse's two English layers under its Greek, each with its name. */
+.layers {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0.25rem 0 0;
+}
+.layers div {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  column-gap: var(--space-1);
+}
+.layers dt {
+  padding-top: 0.2rem;
+  font-family: var(--sans);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+.layers dd {
+  margin: 0;
+}
+.layers dd.missing {
+  font-style: italic;
+  color: var(--text-secondary);
+}
+@media (max-width: 30rem) {
+  .layers div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

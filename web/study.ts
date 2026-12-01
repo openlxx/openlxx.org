@@ -56,56 +56,79 @@ export interface SenseRow {
 
 const ANCHOR = "lower(b.slug) || '-' || lower(CAST(v.chapter AS TEXT)) || '-' || v.verse";
 
+/** The word audio files (data/audio/word/), to leave out links to files not there. */
+export const audioFiles = (
+  dir = join(import.meta.dirname, "..", "data", "audio", "word")
+): Set<string> => new Set(readdirSync(dir));
+
 /**
  * The study edition of CHAPTERS. Only their books' rows are read, so the
  * prerender can go one book at a time and never hold the whole text.
  */
 export async function readStudy(path: string, chapters: Chapter[]): Promise<StudyChapter[]> {
-  const slugs = JSON.stringify([...new Set(chapters.map((c) => c.book.slug))]);
   const db = await sqlite.open({
     filename: path,
     driver: sqlite3.Database,
     mode: sqlite3.OPEN_READONLY,
   });
   try {
-    const words = await db.all<WordRow[]>(
-      `SELECT ${ANCHOR} AS anchor, w.n, w.pre, w.word, w.post,
-              coalesce(o.lemma, w.lemma) AS lemma, w.strong, w.morph, w.flags, o.sense, o.seg,
-              pw.audio, pw.ipa, pl.audio AS lemma_audio, pl.ipa AS lemma_ipa, x.gloss AS lexicon
-       FROM words w
-       JOIN verses v ON v.ref = w.ref
-       JOIN books b ON b.id = v.book AND b.testament = 'OT'
-       LEFT JOIN translation_words o ON o.ref = w.ref AND o.n = w.n AND o.layer = 'literal' AND o.cont = 0
-       LEFT JOIN pronunciation_keys kw ON kw.text = w.word
-       LEFT JOIN pronunciations pw ON pw.spelling = kw.spelling
-       LEFT JOIN pronunciation_keys kl ON kl.text = coalesce(o.lemma, w.lemma)
-       LEFT JOIN pronunciations pl ON pl.spelling = kl.spelling
-       LEFT JOIN lexicon x ON x.strong = w.strong
-       WHERE b.slug IN (SELECT value FROM json_each(?))
-       ORDER BY v.id, w.n`,
-      slugs
-    );
-    const segments = await db.all<SegmentRow[]>(
-      `SELECT ${ANCHOR} AS anchor, s.seg, s.text,
-              (SELECT group_concat(t.n, ' ') FROM translation_words t
-                WHERE t.ref = s.ref AND t.layer = s.layer AND t.seg = s.seg AND t.cont = 0) AS own,
-              (SELECT group_concat(t.n, ' ') FROM translation_words t
-                WHERE t.ref = s.ref AND t.layer = s.layer AND t.seg = s.seg) AS ns
-       FROM translation_segments s
-       JOIN verses v ON v.ref = s.ref
-       JOIN books b ON b.id = v.book AND b.testament = 'OT'
-       WHERE s.layer = 'literal' AND b.slug IN (SELECT value FROM json_each(?))
-       ORDER BY v.id, s.seg`,
-      slugs
-    );
-    const senses = await db.all<SenseRow[]>(
-      "SELECT lemma, sense, gloss, why FROM glosses ORDER BY lemma, ord"
-    );
-    const files = new Set(readdirSync(join(import.meta.dirname, "..", "data", "audio", "word")));
-    return assembleStudy(chapters, words, segments, senses, files);
+    return await queryStudy(db, chapters, audioFiles());
   } finally {
     await db.close();
   }
+}
+
+/**
+ * The study edition of CHAPTERS from an open database, reading only their
+ * books' verses with ids in IDS: the server's review pages (web/review.ts)
+ * ask for one chapter's.
+ */
+export async function queryStudy(
+  db: sqlite.Database,
+  chapters: Chapter[],
+  files: Set<string>,
+  ids: readonly [number, number] = [0, Number.MAX_SAFE_INTEGER]
+): Promise<StudyChapter[]> {
+  const slugs = JSON.stringify([...new Set(chapters.map((c) => c.book.slug))]);
+  const words = await db.all<WordRow[]>(
+    `SELECT ${ANCHOR} AS anchor, w.n, w.pre, w.word, w.post,
+            coalesce(o.lemma, w.lemma) AS lemma, w.strong, w.morph, w.flags, o.sense, o.seg,
+            pw.audio, pw.ipa, pl.audio AS lemma_audio, pl.ipa AS lemma_ipa, x.gloss AS lexicon
+     FROM words w
+     JOIN verses v ON v.ref = w.ref
+     JOIN books b ON b.id = v.book AND b.testament = 'OT'
+     LEFT JOIN translation_words o ON o.ref = w.ref AND o.n = w.n AND o.layer = 'literal' AND o.cont = 0
+     LEFT JOIN pronunciation_keys kw ON kw.text = w.word
+     LEFT JOIN pronunciations pw ON pw.spelling = kw.spelling
+     LEFT JOIN pronunciation_keys kl ON kl.text = coalesce(o.lemma, w.lemma)
+     LEFT JOIN pronunciations pl ON pl.spelling = kl.spelling
+     LEFT JOIN lexicon x ON x.strong = w.strong
+     WHERE b.slug IN (SELECT value FROM json_each(?)) AND v.id BETWEEN ? AND ?
+     ORDER BY v.id, w.n`,
+    slugs,
+    ...ids
+  );
+  const segments = await db.all<SegmentRow[]>(
+    `SELECT ${ANCHOR} AS anchor, s.seg, s.text,
+            (SELECT group_concat(t.n, ' ') FROM translation_words t
+              WHERE t.ref = s.ref AND t.layer = s.layer AND t.seg = s.seg AND t.cont = 0) AS own,
+            (SELECT group_concat(t.n, ' ') FROM translation_words t
+              WHERE t.ref = s.ref AND t.layer = s.layer AND t.seg = s.seg) AS ns
+     FROM translation_segments s
+     JOIN verses v ON v.ref = s.ref
+     JOIN books b ON b.id = v.book AND b.testament = 'OT'
+     WHERE s.layer = 'literal' AND b.slug IN (SELECT value FROM json_each(?)) AND v.id BETWEEN ? AND ?
+     ORDER BY v.id, s.seg`,
+    slugs,
+    ...ids
+  );
+  // Only the senses of the lemmas these words use.
+  const senses = await db.all<SenseRow[]>(
+    `SELECT lemma, sense, gloss, why FROM glosses
+     WHERE lemma IN (SELECT value FROM json_each(?)) ORDER BY lemma, ord`,
+    JSON.stringify([...new Set(words.map((w) => w.lemma).filter(Boolean))])
+  );
+  return assembleStudy(chapters, words, segments, senses, files);
 }
 
 const groupBy = <T>(rows: T[], key: (r: T) => string) => {

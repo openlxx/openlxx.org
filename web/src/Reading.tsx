@@ -19,9 +19,11 @@ import {
 export function Crumbs({
   root = { href: READ, label: "Read" },
   book,
+  chapter,
 }: {
   root?: { href: string; label: string };
   book?: { href: string; english: string };
+  chapter?: { href: string; title: string };
 }) {
   return (
     <nav className="crumbs" aria-label="Breadcrumb">
@@ -32,6 +34,11 @@ export function Crumbs({
         {book && (
           <li>
             <a href={book.href}>{book.english}</a>
+          </li>
+        )}
+        {chapter && (
+          <li>
+            <a href={chapter.href}>{chapter.title}</a>
           </li>
         )}
       </ol>

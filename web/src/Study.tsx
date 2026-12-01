@@ -5,11 +5,12 @@
 // details (lemma, parsing, sense, audio), a non-modal disclosure inside the
 // verse, and each verse plays word by word. A verse's words are one Tab stop:
 // the arrow keys move between them (roving tabindex).
-import { Fragment, useEffect, useRef, useState, type KeyboardEvent } from "react";
+import { Fragment, useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { play, type Stop } from "./audio";
 import {
   concordanceHref,
   isTitle,
+  reviewHref,
   STUDY,
   toStudy,
   type Lemma,
@@ -70,6 +71,11 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
       <noscript>
         <p className="note">The word details and the audio need JavaScript.</p>
       </noscript>
+      <p className="edition">
+        <a href={reviewHref(chapter.book.slug, chapter.label)}>
+          See the council's review of this chapter
+        </a>
+      </p>
       <Options
         prev={chapter.prev}
         next={chapter.next}
@@ -145,12 +151,6 @@ function VerseView({
   }, [openN, verse.words]);
 
   const { anchor, words } = verse;
-  // Poetry: the word each printed line starts at, and the kind of line each word is on.
-  const starts = new Map(verse.lines?.map((l) => [l.n, l.kind]));
-  const kinds = words.reduce<(string | undefined)[]>(
-    (acc, w) => [...acc, starts.get(w.n)?.toLowerCase() ?? acc.at(-1)],
-    []
-  );
   const detailsId = `${anchor}-details`;
   const openWord = open && words.find((w) => w.n === open.n);
   const spoken = words.filter((w) => w.audio);
@@ -222,62 +222,38 @@ function VerseView({
         )}
       </div>
       <div className="vbody">
-        <div className="words" lang="grc" onKeyDown={onWordsKey}>
-          {words.map((w, i) => {
-            const text = (
-              <>
-                <span className="g">
-                  {w.pre}
-                  {w.word}
-                  {w.post}
-                </span>
-                <span className="e" lang="en">
-                  {w.gloss ?? " "}
-                </span>
-              </>
-            );
-            return (
-              <Fragment key={w.n}>
-                {i > 0 && starts.has(w.n) && <span className="lb" />}
-                <span
-                  className={kinds[i] && `l-${kinds[i]}` + (i > 0 && starts.has(w.n) ? " ls" : "")}
-                >
-                  {i > 0 && " "}
-                  {!ready ? (
-                    <span className="w">{text}</span>
-                  ) : (
-                    <button
-                      type="button"
-                      ref={(el) => {
-                        buttons.current[i] = el;
-                      }}
-                      className={
-                        "w" +
-                        (open?.n === w.n ? " pointed" : "") +
-                        (speaking === w.n ? " speaking" : "")
-                      }
-                      tabIndex={i === current ? 0 : -1}
-                      aria-expanded={open?.n === w.n}
-                      aria-controls={detailsId}
-                      onFocus={() => setCurrent(i)}
-                      onPointerEnter={(e) => {
-                        if (e.pointerType === "mouse" && !anyPinned)
-                          setOpen({ anchor, n: w.n, pinned: false });
-                      }}
-                      onClick={() =>
-                        setOpen(
-                          open?.n === w.n && open.pinned ? null : { anchor, n: w.n, pinned: true }
-                        )
-                      }
-                    >
-                      {text}
-                    </button>
-                  )}
-                </span>
-              </Fragment>
-            );
-          })}
-        </div>
+        <GreekWords
+          verse={verse}
+          onKeyDown={onWordsKey}
+          word={(w, i, text) =>
+            !ready ? (
+              <span className="w">{text}</span>
+            ) : (
+              <button
+                type="button"
+                ref={(el) => {
+                  buttons.current[i] = el;
+                }}
+                className={
+                  "w" + (open?.n === w.n ? " pointed" : "") + (speaking === w.n ? " speaking" : "")
+                }
+                tabIndex={i === current ? 0 : -1}
+                aria-expanded={open?.n === w.n}
+                aria-controls={detailsId}
+                onFocus={() => setCurrent(i)}
+                onPointerEnter={(e) => {
+                  if (e.pointerType === "mouse" && !anyPinned)
+                    setOpen({ anchor, n: w.n, pinned: false });
+                }}
+                onClick={() =>
+                  setOpen(open?.n === w.n && open.pinned ? null : { anchor, n: w.n, pinned: true })
+                }
+              >
+                {text}
+              </button>
+            )
+          }
+        />
         {verse.english === null ? (
           <p className="en missing">Not yet translated.</p>
         ) : (
@@ -318,6 +294,55 @@ function VerseView({
           />
         )}
       </div>
+    </div>
+  );
+}
+
+/**
+ * A verse's Greek words, each with the English printed under it, set in the
+ * verse's printed lines where it has them (Psalms). WORD wraps a word's text:
+ * a plain span by default, a button once the study page's script runs.
+ */
+export function GreekWords({
+  verse,
+  onKeyDown,
+  word = (_w, _i, text) => <span className="w">{text}</span>,
+}: {
+  verse: Pick<StudyVerse, "words" | "lines">;
+  onKeyDown?: (e: KeyboardEvent) => void;
+  word?: (w: StudyWord, i: number, text: ReactNode) => ReactNode;
+}) {
+  const { words } = verse;
+  // Poetry: the word each printed line starts at, and the kind of line each word is on.
+  const starts = new Map(verse.lines?.map((l) => [l.n, l.kind]));
+  const kinds = words.reduce<(string | undefined)[]>(
+    (acc, w) => [...acc, starts.get(w.n)?.toLowerCase() ?? acc.at(-1)],
+    []
+  );
+  return (
+    <div className="words" lang="grc" onKeyDown={onKeyDown}>
+      {words.map((w, i) => (
+        <Fragment key={w.n}>
+          {i > 0 && starts.has(w.n) && <span className="lb" />}
+          <span className={kinds[i] && `l-${kinds[i]}` + (i > 0 && starts.has(w.n) ? " ls" : "")}>
+            {i > 0 && " "}
+            {word(
+              w,
+              i,
+              <>
+                <span className="g">
+                  {w.pre}
+                  {w.word}
+                  {w.post}
+                </span>
+                <span className="e" lang="en">
+                  {w.gloss ?? " "}
+                </span>
+              </>
+            )}
+          </span>
+        </Fragment>
+      ))}
     </div>
   );
 }

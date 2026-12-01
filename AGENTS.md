@@ -19,7 +19,7 @@ be relitigated.
 - `src/gsb/`: the data tooling, one `*-cli.ts` or script per `npm run gsb:*`,
   with Vitest tests beside each file.
 - `src/`: the Express server (`src/main.ts`). It serves the prerendered site,
-  `/search/` and `/audio/word/`.
+  `/search/`, `/review/` and `/audio/word/`.
 - `web/`: the React site. Pages in `web/src/`, their data loaders in
   `web/*.ts`, prerendered by `web/prerender.ts` from `build/gsb/gsb.sqlite`.
 - `etc/`: the server bootstrap and the nginx and systemd templates
@@ -128,7 +128,9 @@ in memory. The full deploy story is in [README.md](README.md#deployment).
 
 Routes: `/` home, `/read/<book>/<chapter>/` the reading text, `/study/<book>/<chapter>/`
 the Greek beside the English (with `chapter.json`), `/concordance/`,
-`/search/` (server-rendered), `/listen/`, `/data/` (the database download).
+`/search/` (server-rendered), `/review/<book>/<chapter>/[<verse>/]` the
+council review (server-rendered, text from `gsb.sqlite`, council state from
+Postgres), `/listen/`, `/data/` (the database download).
 
 - A new kind of page is a variant in `web/src/page.ts` and a case in
   `web/src/App.tsx`, rendered inside
