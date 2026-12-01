@@ -18,10 +18,45 @@ const Csrf = ({ token }: { token: string }) => <input type="hidden" name="_csrf"
 
 const Problem = ({ error }: { error?: string }) =>
   error ? (
-    <p className="error" role="alert">
+    <p className="error" id="form-error" role="alert">
       {error}
     </p>
   ) : null;
+
+// The council's terms (#176), the owner's points, awaiting the owner's final
+// wording. Changing them means a new TERMS_VERSION in src/council/accounts.ts.
+const Terms = () => (
+  <section className="terms" aria-labelledby="terms-heading">
+    <h2 id="terms-heading">The council’s terms</h2>
+    <p>
+      The Greek Source Bible is rendered from the Greek of the Septuagint alone. As a member of the
+      review council, you agree that in your comments, edits and approvals you will not at all:
+    </p>
+    <ul>
+      <li>
+        consult or cite the Masoretic Text, or any Hebrew text, Hebrew lexicon or Hebrew-based
+        reading, to support a rendering;
+      </li>
+      <li>consult or cite Latin translations (the Vulgate or any other);</li>
+      <li>consult or cite existing Bible translations in any language;</li>
+      <li>
+        rely on your own memory of how a verse reads in another translation as the basis for your
+        readable rendering of it.
+      </li>
+    </ul>
+    <p>
+      The whole point of this project is an entirely Greek-based source, made in isolation from
+      these other things. If anyone wishes to harmonize it with the Hebrew or with other
+      translations later, they should use our outputs to do so; we will not do it for them. For the
+      same reason, the project’s Greek lexicon is being continuously reviewed to make sure its
+      definitions follow these rules.
+    </p>
+    <p>
+      If you are not comfortable with these rules, you can’t be part of the review council, but you
+      are welcome to use everything we collect and publish.
+    </p>
+  </section>
+);
 
 const NewPassword = () => (
   <div className="field">
@@ -133,11 +168,27 @@ function Form({ account: a }: { account: Account }) {
           <ConfirmPassword error={a.confirmError} />
           <div className="field">
             <label className="check">
-              <input type="checkbox" name="cc0" value="yes" required />{" "}
+              <input type="checkbox" name="cc0" value="yes" required defaultChecked={a.cc0} />{" "}
               <span>
                 I dedicate my versions and comments to the public domain under CC0 1.0, and I
                 understand they are public, with my display name.
               </span>
+            </label>
+          </div>
+          <Terms />
+          <div className="field">
+            <label className="check">
+              <input
+                type="checkbox"
+                name="terms"
+                value="yes"
+                required
+                defaultChecked={a.terms}
+                aria-invalid={a.invalid === "terms" || undefined}
+                aria-describedby={a.invalid === "terms" ? "form-error" : undefined}
+                autoFocus={a.invalid === "terms"}
+              />{" "}
+              <span>I agree to the council’s terms above.</span>
             </label>
           </div>
           <Problem error={a.error} />

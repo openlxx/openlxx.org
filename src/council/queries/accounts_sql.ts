@@ -84,16 +84,19 @@ export async function getInvite(client: Client, args: GetInviteArgs): Promise<Ge
 export const joinWithInviteQuery = `-- name: JoinWithInvite :one
 WITH invite AS (
   UPDATE invites SET used_at = now()
-  WHERE token_hash = $3 AND used_at IS NULL AND expires_at > now()
+  WHERE token_hash = $4 AND used_at IS NULL AND expires_at > now()
   RETURNING role
 )
-INSERT INTO users (display_name, password_hash, role, cc0_agreed_at)
-SELECT $1, $2, invite.role, now() FROM invite
+INSERT INTO users (display_name, password_hash, role, cc0_agreed_at, terms_agreed_at, terms_version)
+SELECT $1, $2, invite.role, now(), now(),
+  $3::text
+FROM invite
 RETURNING id, display_name, role`;
 
 export interface JoinWithInviteArgs {
     displayName: string;
     passwordHash: string;
+    termsVersion: string;
     tokenHash: string;
 }
 
@@ -106,7 +109,7 @@ export interface JoinWithInviteRow {
 export async function joinWithInvite(client: Client, args: JoinWithInviteArgs): Promise<JoinWithInviteRow | null> {
     const result = await client.query({
         text: joinWithInviteQuery,
-        values: [args.displayName, args.passwordHash, args.tokenHash],
+        values: [args.displayName, args.passwordHash, args.termsVersion, args.tokenHash],
         rowMode: "array"
     });
     if (result.rows.length !== 1) {

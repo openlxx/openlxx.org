@@ -45,6 +45,9 @@ export const ACCOUNT = "/review/account/";
 /** Where joining, signing in and a reset land when there is no ?next=: the council hub (#145). */
 const HUB = "/review/";
 
+/** Which wording of the council's terms (#176, in web/src/Account.tsx) a member agrees to. Change it with the wording. */
+export const TERMS_VERSION = "2026-12-01";
+
 const WRONG = "That name and password don’t match. Check both, or ask an admin for a reset link.";
 const TOO_MANY =
   "Too many failed sign-ins. Wait 15 minutes and try again, or ask an admin for a reset link.";
@@ -205,7 +208,9 @@ export function accountsRouter({
       }
       const name = field(req, "name").trim().normalize("NFC");
       const password = field(req, "password");
-      const again = (error?: string, confirmError?: string) =>
+      const cc0 = field(req, "cc0") === "yes";
+      const terms = field(req, "terms") === "yes";
+      const again = (error?: string, confirmError?: string, invalid?: "terms") =>
         linkPage(
           res,
           {
@@ -213,8 +218,11 @@ export function accountsRouter({
             csrf: res.locals.csrf,
             name,
             invitedBy: invite.invitedByName,
+            cc0,
+            terms,
             error,
             confirmError,
+            ...(invalid && { invalid }),
           },
           400
         );
@@ -223,7 +231,7 @@ export function accountsRouter({
         nameProblem(name) ??
         ((await getUserByDisplayName(db, { displayName: name })) ? taken : null) ??
         passwordProblem(password) ??
-        (field(req, "cc0") === "yes" ? null : "Agree to the CC0 dedication to join.");
+        (cc0 ? null : "Agree to the CC0 dedication to join.");
       if (problem) {
         again(problem);
         return;
@@ -233,10 +241,15 @@ export function accountsRouter({
         again(undefined, unconfirmed);
         return;
       }
+      if (!terms) {
+        again("Agree to the council’s terms to join.", undefined, "terms");
+        return;
+      }
       const user = await joinWithInvite(db, {
         tokenHash,
         displayName: name,
         passwordHash: await hashPassword(password),
+        termsVersion: TERMS_VERSION,
       }).catch((error: { code?: string }) => {
         // Taken by another request since the check above.
         if (error.code === "23505") return "taken" as const;

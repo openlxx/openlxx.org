@@ -3,7 +3,7 @@ import type { AddressInfo } from "node:net";
 import type pg from "pg";
 import { describe, expect, it } from "vitest";
 import { fromExpressApp } from "../lib/rest/application.js";
-import { accountsRouter } from "./accounts.js";
+import { accountsRouter, TERMS_VERSION } from "./accounts.js";
 import {
   councilAuth,
   CSRF_COOKIE,
@@ -93,6 +93,7 @@ const JOIN = {
   password: "a long enough password",
   confirm: "a long enough password",
   cc0: "yes",
+  terms: "yes",
 };
 const SIGN_IN = "/review/sign-in/";
 
@@ -205,6 +206,45 @@ describe.skipIf(skipWithoutCouncilDb)("council accounts (Postgres)", () => {
       );
       expect(b.jar.has(SESSION_COOKIE)).toBe(false);
       expect((await b.submit(link, JOIN)).status).toBe(303);
+    }));
+
+  it("refuses the form without the terms, keeps the other values and the invite", () =>
+    withServer(async (base, db) => {
+      const b = browser(base);
+      const link = await invite(db);
+      // An unchecked box is not sent at all.
+      const refused = await b.submit(link, {
+        name: JOIN.name,
+        password: JOIN.password,
+        confirm: JOIN.confirm,
+        cc0: "yes",
+      });
+      expect(refused.status).toBe(400);
+      const { account } = (await b.page(refused)).page;
+      expect(account).toMatchObject({
+        form: "join",
+        name: "Theodora",
+        cc0: true,
+        invalid: "terms",
+      });
+      expect(account.error).toMatch(/terms/);
+      expect(JSON.stringify(account)).not.toContain(JOIN.password);
+      expect(
+        (await db.query("SELECT 1 FROM users WHERE display_name = $1", [JOIN.name])).rowCount
+      ).toBe(0);
+      expect((await b.submit(link, JOIN)).status).toBe(303);
+    }));
+
+  it("records when a member agreed to the terms, and which version", () =>
+    withServer(async (base, db) => {
+      await browser(base).submit(await invite(db), JOIN);
+      const { rows } = await db.query(
+        "SELECT terms_agreed_at, terms_version, terms_agreed_at = now() AS now FROM users WHERE display_name = $1",
+        [JOIN.name]
+      );
+      expect(rows).toEqual([
+        { terms_agreed_at: expect.any(Date), terms_version: TERMS_VERSION, now: true },
+      ]);
     }));
 
   it("rejects a POST without the right CSRF token", () =>

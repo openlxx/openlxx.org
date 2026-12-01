@@ -49,6 +49,38 @@ describe("council account pages", () => {
     expect(plain).not.toContain("aria-invalid");
   });
 
+  it("shows the terms in full with a required box, and ties a refusal to it", () => {
+    const html = renderToString(<App page={join} viewer={null} />);
+    expect(html).toContain('<h2 id="terms-heading">The council’s terms</h2>');
+    expect(html).toContain("consult or cite the Masoretic Text");
+    expect(html).toContain('<input type="checkbox" name="terms" required="" value="yes"/>');
+
+    const refused = renderToString(
+      <App
+        page={{
+          kind: "account",
+          account: {
+            form: "join",
+            csrf: "t0ken",
+            name: "Basil",
+            invitedBy: null,
+            cc0: true,
+            terms: false,
+            error: "Agree to the council’s terms to join.",
+            invalid: "terms",
+          },
+        }}
+        viewer={null}
+      />
+    );
+    expect(refused).toMatch(/name="cc0" required="" checked="" value="yes"/);
+    expect(refused).toMatch(
+      /name="terms" required="" aria-invalid="true" aria-describedby="form-error" autofocus="" value="yes"/
+    );
+    expect(refused).toContain('id="form-error" role="alert">Agree to the council’s terms to join.');
+    expect(refused).toContain('value="Basil"');
+  });
+
   it("shows the sign-in link when signed out, the name when signed in, and neither when prerendered", () => {
     expect(renderToString(<App page={join} viewer={null} />)).toContain("Council members sign in");
     const signedIn = renderToString(<App page={join} viewer={{ name: "Basil", admin: false }} />);
