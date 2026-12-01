@@ -4,6 +4,8 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { viewer } from "../council/accounts.js";
 import { countActiveMembers } from "../council/queries/review_sql.js";
+import { listVersions } from "../council/queries/versions_sql.js";
+import { cleanVersion, saveVersion, versionProblem } from "../council/versions.js";
 import type Dependencies from "./dependencies.js";
 import type Request from "./rest/request.js";
 
@@ -106,7 +108,7 @@ export function searchHandler(answer: SearchAnswer): express.RequestHandler {
 
 /** A review page's chapter, as much of it as the server looks at (StudyChapter in web/src/page.ts). */
 interface ReviewChapter {
-  items: { verse?: string }[];
+  items: { verse?: string; ref?: string }[];
 }
 
 /** The review pages' chapters (web/review.ts) and how a page is rendered. */
@@ -122,31 +124,121 @@ export async function loadReview(ssrDir = SSR_DIR, db = GSB_DB): Promise<ReviewP
   return { chapter: await ssr.openReview(db, AUDIO_DIR), render };
 }
 
+/** What a verse page shows of its versions (web/src/page.ts VersionView). */
+type VersionView = Readonly<Record<string, unknown>>;
+
+/** What a verse page's address asks for. */
+function askedFor(query: express.Request["query"]): VersionView {
+  const n = (key: string) => {
+    const value = Number(query[key]);
+    return Number.isInteger(value) && value >= 0 ? value : undefined;
+  };
+  const [open, from, to, saved, unchanged] = [
+    n("v"),
+    n("from"),
+    n("to"),
+    n("saved"),
+    n("unchanged"),
+  ];
+  return {
+    ...(open && { open }),
+    ...(from && to && { compare: [from, to] as [number, number] }),
+    ...(saved && { saved: { number: saved, base: n("base") ?? 0 } }),
+    ...(unchanged && { unchanged }),
+  };
+}
+
 /**
- * GET /review/<slug>/<chapter>/ and /review/<slug>/<chapter>/<verse>/, behind
- * councilAuth(): the text from gsb.sqlite and the council's state from
+ * Review pages: the text from gsb.sqlite and the council's state from
  * Postgres, rendered on each request with the signed-in member in the header.
  * An unknown address falls through to the 404; a council database that is
  * down reaches councilUnavailableHandler (503).
  */
-export function reviewHandler({ chapter: find, render }: ReviewPages): express.RequestHandler {
+function reviewRoute(
+  { chapter: find, render }: ReviewPages,
+  answer: (
+    req: express.Request,
+    res: express.Response,
+    show: (view: VersionView, status?: number) => Promise<void>,
+    ref: string | undefined
+  ) => Promise<void>
+): express.RequestHandler {
   return async (req, res, next) => {
     const { book, chapter: label, verse } = req.params as Record<string, string | undefined>;
     const chapter = await find(book!, label!);
-    if (!chapter || (verse !== undefined && !chapter.items.some((i) => i.verse === verse))) {
+    const one = chapter?.items.find((i) => i.verse !== undefined && i.verse === verse);
+    if (!chapter || (verse !== undefined && !one)) {
       next();
       return;
     }
     const { council } = (req as Request<Dependencies>).deps;
-    const members = (await countActiveMembers(council))?.members ?? 0;
-    res
-      .set("Cache-Control", "no-cache")
-      .type("html")
-      .send(
-        render(
-          { kind: "review", review: { chapter, verse, council: { members } } },
-          viewer(res.locals.member)
-        )
-      );
+    const show = async (view: VersionView, status = 200) => {
+      const refs = (one ? [one] : chapter.items).flatMap((i) => (i.ref ? [i.ref] : []));
+      const [count, rows] = await Promise.all([
+        countActiveMembers(council),
+        listVersions(council, { refs }),
+      ]);
+      const { member, csrf } = res.locals;
+      res
+        .status(status)
+        .set("Cache-Control", "no-cache")
+        .type("html")
+        .send(
+          render(
+            {
+              kind: "review",
+              review: {
+                chapter,
+                verse,
+                council: {
+                  members: count?.members ?? 0,
+                  versions: rows.reduce<Record<string, unknown[]>>(
+                    (all, { ref, number, text, author, createdAt }) => ({
+                      ...all,
+                      [ref]: [
+                        ...(all[ref] ?? []),
+                        { number, text, author, at: createdAt.toISOString() },
+                      ],
+                    }),
+                    {}
+                  ),
+                  ...(member && csrf && { csrf }),
+                  ...(verse !== undefined && { view }),
+                },
+              },
+            },
+            viewer(res.locals.member)
+          )
+        );
+    };
+    await answer(req, res, show, one?.ref);
   };
 }
+
+/** GET /review/<slug>/<chapter>/ and /review/<slug>/<chapter>/<verse>/, behind councilAuth(). */
+export const reviewHandler = (pages: ReviewPages): express.RequestHandler =>
+  reviewRoute(pages, (req, _res, show) => show(askedFor(req.query)));
+
+/**
+ * POST /review/<slug>/<chapter>/<verse>/, behind councilAuth() and
+ * requireMember: saves the readable text as a new version (#118), then sends
+ * the member back to the verse to see it. A refused save shows the form again.
+ */
+export const saveVersionHandler = (pages: ReviewPages): express.RequestHandler =>
+  reviewRoute(pages, async (req, res, show, ref) => {
+    const body = (req.body ?? {}) as Record<string, unknown>;
+    const text = cleanVersion(typeof body.text === "string" ? body.text : "");
+    const base = Math.max(0, Math.trunc(Number(body.base)) || 0);
+    const error = versionProblem(text);
+    if (error || !ref) {
+      await show({ draft: { text, base, error: error ?? "This verse can't be edited." } }, 400);
+      return;
+    }
+    const { number, saved } = await saveVersion((req as Request<Dependencies>).deps.council, {
+      ref,
+      text,
+      author: res.locals.member!.id,
+    });
+    const query = saved ? `saved=${number}&base=${base}` : `unchanged=${number}`;
+    res.redirect(303, `${req.originalUrl.split("?")[0]}?${query}#versions`);
+  });

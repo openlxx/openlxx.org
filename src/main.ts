@@ -5,7 +5,7 @@ import { registerController } from "./lib/rest/controller.js";
 import { fromExpressApp } from "./lib/rest/application.js";
 import IndexController from "./controllers/index.js";
 import { accountsRouter } from "./council/accounts.js";
-import { councilAuth } from "./council/auth.js";
+import { councilAuth, requireMember } from "./council/auth.js";
 import { membersRouter } from "./council/members.js";
 import { councilPool, councilUnavailableHandler, START_HINT } from "./council/db.js";
 import {
@@ -14,6 +14,7 @@ import {
   loadReview,
   loadSearch,
   reviewHandler,
+  saveVersionHandler,
   searchHandler,
   siteHandler,
 } from "./lib/site.js";
@@ -49,10 +50,9 @@ async function main() {
   const render = await loadPages();
   app.use("/review", accountsRouter({ render }));
   app.use("/review", membersRouter({ render }));
-  app.get(
-    ["/review/:book/:chapter/", "/review/:book/:chapter/:verse/"],
-    reviewHandler(await loadReview())
-  );
+  const review = await loadReview();
+  app.get(["/review/:book/:chapter/", "/review/:book/:chapter/:verse/"], reviewHandler(review));
+  app.post("/review/:book/:chapter/:verse/", requireMember, saveVersionHandler(review));
   app.use(siteHandler());
   app.use(councilUnavailableHandler(config.nodeEnv));
 
