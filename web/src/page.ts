@@ -344,6 +344,8 @@ export interface Council {
   roster?: string[];
   /** The signed-in member, with csrf. */
   you?: { name: string; admin: boolean };
+  /** On a verse's page, the next verse that needs the signed-in member (Needs attention, #121). */
+  next?: { title: string; href: string };
 }
 
 /** An active member's approval (#119). */
@@ -374,7 +376,7 @@ export interface Version {
 }
 
 export interface VersionView {
-  /** ?v=: the version opened to read. */
+  /** ?v=: the version shown as the readable layer. */
   open?: number;
   /** ?from=&to=: two versions compared. */
   compare?: [number, number];

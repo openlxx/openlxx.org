@@ -17,6 +17,7 @@ import { saveVersion } from "../council/versions.js";
 import {
   acceptHandler,
   approveHandler,
+  nextNeed,
   progressHandler,
   reviewHandler,
   saveVersionHandler,
@@ -47,21 +48,28 @@ const pages: ReviewPages = {
     slug === "genesis" && label === "31"
       ? {
           items: [
-            { verse: "1", ref: REF },
-            { verse: "48a", ref: `${REF}a` },
+            { verse: "1", ref: REF, anchor: "genesis-31-1" },
+            { verse: "48a", ref: `${REF}a`, anchor: "genesis-31-48a" },
           ],
         }
       : null,
+  verse: (ref) => ({ title: `title of ${ref}`, href: `/to/${ref}/` }),
   render: (page, viewer) => {
     if (page.kind === "progress") return JSON.stringify(page.progress);
     const { verse, council } = page.review as {
       verse?: string;
-      council: { members: number; versions: Record<string, { text: string }[]>; view?: unknown };
+      council: {
+        members: number;
+        versions: Record<string, { text: string }[]>;
+        view?: unknown;
+        next?: { href: string };
+      };
     };
     const texts = (council.versions[REF] ?? []).map((v) => v.text).join("|");
     const view =
       JSON.stringify(council.view ?? {}) !== "{}" ? ` view=${JSON.stringify(council.view)}` : "";
-    return `verse=${verse ?? ""} members=${council.members} viewer=${viewer === null}${texts && ` versions=${texts}`}${view}`;
+    const next = council.next ? ` next=${council.next.href}` : "";
+    return `verse=${verse ?? ""} members=${council.members} viewer=${viewer === null}${texts && ` versions=${texts}`}${view}${next}`;
   },
 };
 
@@ -93,6 +101,17 @@ async function serve(
     server.close();
   }
 }
+
+describe("nextNeed", () => {
+  const items = [{ ref: "a" }, {}, { ref: "b" }, { ref: "c" }];
+  const of = (...refs: string[]) => refs.map((ref) => ({ ref }));
+  it("picks the next verse in the chapter, then the chapter's first, then any other", () => {
+    expect(nextNeed(of("a", "c"), items, "b")).toBe("c");
+    expect(nextNeed(of("a", "b"), items, "c")).toBe("a");
+    expect(nextNeed(of("b", "z"), items, "b")).toBe("z");
+    expect(nextNeed(of("b"), items, "b")).toBeUndefined();
+  });
+});
 
 describe("reviewHandler", () => {
   it.skipIf(skipWithoutCouncilDb)("renders a chapter and a verse with the council's state", () =>
@@ -180,6 +199,18 @@ describe("reviewHandler", () => {
           const approved = await post(base, "approve", { number: "1" });
           expect(approved.status).toBe(303);
           expect(approved.headers.get("location")).toBe("/review/genesis/31/1/#approvals");
+          // From the chapter's page (#166): back to the verse there.
+          const fromChapter = await post(base, "approve", { number: "1", back: "genesis-31-1" });
+          expect(fromChapter.headers.get("location")).toBe("/review/genesis/31/#genesis-31-1");
+          const elsewhere = await post(base, "approve", { number: "1", back: "//evil.example" });
+          expect(elsewhere.headers.get("location")).toBe("/review/genesis/31/1/#approvals");
+          // A version of 48a waits on the member: the verse page for 1 leads there.
+          await fetch(`${base}/review/genesis/31/48a/`, {
+            method: "POST",
+            body: new URLSearchParams({ text: "Witness" }),
+          });
+          const one = await (await fetch(`${base}/review/genesis/31/1/`)).text();
+          expect(one).toContain(`next=/to/${REF}a/`);
           expect((await listApprovals(db, { refs: [REF] })).map((a) => a.number)).toEqual([1]);
           const missing = await post(base, "approve", { number: "7" });
           expect(missing.status).toBe(400);
