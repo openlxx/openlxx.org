@@ -5,6 +5,7 @@ import { Home } from "./Home";
 import { DataPage } from "./Data";
 import { Layout } from "./Layout";
 import { ListenPage } from "./Listen";
+import { ProgressPage } from "./Progress";
 import { MembersPage } from "./Members";
 import type { Page, Viewer } from "./page";
 import { BookIndex, BookPage, ChapterPage } from "./Reading";
@@ -37,6 +38,8 @@ export function App({ page, viewer }: { page: Page; viewer?: Viewer | null }) {
         <AccountPage account={page.account} />
       ) : page.kind === "review" ? (
         <ReviewPage review={page.review} />
+      ) : page.kind === "progress" ? (
+        <ProgressPage progress={page.progress} viewer={viewer} />
       ) : page.kind === "members" ? (
         <MembersPage members={page.members} />
       ) : page.kind === "attention" ? (
@@ -126,6 +129,13 @@ export function head(page: Page): { title: string; description: string } {
       return {
         title: `${what}, council review: ${site}`,
         description: `${what} under review by the council: the Greek word by word, the literal English and the readable drafts.`,
+      };
+    }
+    case "progress": {
+      const what = page.progress.book?.english;
+      return {
+        title: `${what ? `${what}, council review` : "Council review"}: ${site}`,
+        description: `How far the council has come with the readable English${what ? ` of ${what}` : ""}: verses accepted, in review and not yet started, with open threads.`,
       };
     }
     case "members":

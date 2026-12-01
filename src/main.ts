@@ -16,6 +16,7 @@ import {
   loadRead,
   loadReview,
   loadSearch,
+  progressHandler,
   reviewHandler,
   saveVersionHandler,
   approveHandler,
@@ -58,6 +59,7 @@ async function main() {
   app.use("/review", membersRouter({ render }));
   const review = await loadReview();
   app.get("/review/attention/", requireMember, attentionHandler(review));
+  app.get(["/review/", "/review/:book/"], progressHandler(review));
   app.get(["/review/:book/:chapter/", "/review/:book/:chapter/:verse/"], reviewHandler(review));
   app.post("/review/:book/:chapter/:verse/", requireMember, saveVersionHandler(review));
   app.post("/review/:book/:chapter/:verse/threads/", requireMember, newThreadHandler(review));

@@ -4,9 +4,18 @@ import { renderToString } from "react-dom/server";
 import * as sqlite from "sqlite";
 import sqlite3 from "sqlite3";
 import { beforeAll, describe, expect, it } from "vitest";
-import { openReview, type ReviewChapter } from "./review.js";
+import { openReview, type ReviewBook, type ReviewChapter } from "./review.js";
 import { App } from "./src/App.js";
-import { reviewHref, SIGN_IN, type Review, type Thread } from "./src/page.js";
+import {
+  ACCOUNT,
+  MEMBERS,
+  reviewHref,
+  SIGN_IN,
+  type Progress,
+  type Review,
+  type Thread,
+  type Viewer,
+} from "./src/page.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
 
@@ -19,9 +28,25 @@ const page = (review: Review) =>
 
 describe("review pages", () => {
   let chapter: ReviewChapter;
+  let books: ReviewBook[];
   beforeAll(async () => {
     if (!existsSync(DB)) throw new Error(`${DB} is missing: run \`make gsb/db\` first.`);
-    chapter = await openReview(DB);
+    ({ chapter, books } = await openReview(DB));
+  });
+
+  it("outlines every book's chapters with their verse counts", async () => {
+    const db = await sqlite.open({ filename: DB, driver: sqlite3.Database });
+    const { verses } = (await db.get<{ verses: number }>(
+      "SELECT count(*) AS verses FROM verses v JOIN books b ON b.id = v.book AND b.testament = 'OT'"
+    ))!;
+    await db.close();
+    const all = books.flatMap((b) => b.chapters);
+    expect(all.reduce((n, c) => n + c.verses, 0)).toBe(verses);
+    const gen = books.find((b) => b.slug === "genesis")!;
+    expect(gen.id).toBe("gen");
+    expect(gen.chapters).toHaveLength(50);
+    expect(gen.chapters[0]).toEqual({ label: "1", verses: 31 });
+    expect(books.find((b) => b.id === "esth")!.chapters.map((c) => c.label)).toContain("A");
   });
 
   it("renders every chapter of every book with all its verses", async () => {
@@ -308,5 +333,41 @@ describe("review pages", () => {
   it("answers null for a chapter that is not there", async () => {
     expect(await chapter("genesis", "51")).toBeNull();
     expect(await chapter("nope", "1")).toBeNull();
+  });
+});
+
+describe("progress pages", () => {
+  const render = (progress: Progress, viewer: Viewer | null) =>
+    renderToString(<App page={{ kind: "progress", progress }} viewer={viewer} />).replaceAll(
+      "<!-- -->",
+      ""
+    );
+  const tally = { verses: 50, accepted: 10, inReview: 5, threads: 2 };
+
+  it("lists the books with the council's links", () => {
+    const hub = { rows: [{ key: "genesis", name: "Genesis", ...tally }] };
+    const out = render(hub, null);
+    expect(out).toContain(`<a href="/review/genesis/">Genesis</a>`);
+    expect(out).toContain(`href="${SIGN_IN}"`);
+    expect(out).toContain("10 <span>of 50 verses</span>");
+    expect(out).toContain(`<td class="num">35</td>`);
+    const admin = render(hub, { name: "a", admin: true });
+    expect(admin).not.toContain(SIGN_IN);
+    expect(admin).toContain(`href="${ACCOUNT}"`);
+    expect(admin).toContain(`href="${MEMBERS}"`);
+    expect(render(hub, { name: "m", admin: false })).not.toContain(MEMBERS);
+  });
+
+  it("lists a book's chapters under a breadcrumb back to /review/", () => {
+    const out = render(
+      {
+        book: { slug: "esther", english: "Esther" },
+        rows: [{ key: "A", name: "A", ...tally }],
+      },
+      null
+    );
+    expect(out).toContain(`<a href="/review/">Review</a>`);
+    expect(out).toContain(`<a href="/review/esther/a/">Esther, addition A</a>`);
+    expect(out).toContain(`style="width:20%"`);
   });
 });

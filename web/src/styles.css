@@ -1410,7 +1410,8 @@ mark {
 
 /* ---- Council members, for admins (/review/members/) ------------------ */
 
-.members {
+.members,
+.progress {
   max-width: 64rem;
 }
 .members h2 {
@@ -1814,7 +1815,8 @@ mark {
   font: inherit;
   resize: vertical;
 }
-.members .num {
+.members .num,
+.progress .num {
   text-align: right;
   font-variant-numeric: lining-nums tabular-nums;
   white-space: nowrap;
@@ -1875,4 +1877,41 @@ mark {
 .attention .panel .hint {
   margin: 0;
   color: var(--text-secondary);
+}
+
+/* ---- Council progress (/review/, #122) -------------------------------- */
+
+/* A verse count's bar: accepted, in review, then the hairline for the rest.
+   The numbers beside it say the same, so the bar is hidden from readers. */
+.progress .bar {
+  display: flex;
+  min-width: 8rem;
+  height: 1rem;
+  margin-top: 0.2rem;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--hairline);
+}
+.progress .key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem var(--space-3);
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+.progress .key i {
+  display: inline-block;
+  width: 0.9rem;
+  height: 0.9rem;
+  margin-right: 0.35rem;
+  vertical-align: -2px;
+  border-radius: 2px;
+  background: var(--hairline);
+}
+.progress i.accepted {
+  background: var(--accent);
+}
+.progress i.in-review {
+  background: color-mix(in oklab, var(--accent) 38%, var(--page));
 }

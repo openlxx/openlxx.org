@@ -9,10 +9,15 @@ import { createUser } from "../council/queries/users_sql.js";
 import { skipWithoutCouncilDb, withRollback } from "../council/testing.js";
 import { fromExpressApp } from "./rest/application.js";
 import { requireAdmin, requireMember } from "../council/auth.js";
+import { approve, forceAccept } from "../council/approvals.js";
 import { listAccepted, listApprovals } from "../council/queries/approvals_sql.js";
+import { createThread, setResolved } from "../council/queries/threads_sql.js";
+import { listVersions } from "../council/queries/versions_sql.js";
+import { saveVersion } from "../council/versions.js";
 import {
   acceptHandler,
   approveHandler,
+  progressHandler,
   reviewHandler,
   saveVersionHandler,
   withdrawHandler,
@@ -22,8 +27,22 @@ import {
 // A ref no real verse has, so the local database's own versions don't show.
 const REF = `test.${randomUUID()}`;
 
+// A book no real one shares, for the progress pages (#122).
+const BOOK = `t${randomUUID()}`;
+
 // The text is stubbed; web/review.test.tsx renders the real chapters.
 const pages: ReviewPages = {
+  books: [
+    {
+      slug: "test",
+      english: "Test",
+      id: BOOK,
+      chapters: [
+        { label: "1", verses: 4 },
+        { label: "A", verses: 3 },
+      ],
+    },
+  ],
   chapter: async (slug, label) =>
     slug === "genesis" && label === "31"
       ? {
@@ -34,6 +53,7 @@ const pages: ReviewPages = {
         }
       : null,
   render: (page, viewer) => {
+    if (page.kind === "progress") return JSON.stringify(page.progress);
     const { verse, council } = page.review as {
       verse?: string;
       council: { members: number; versions: Record<string, { text: string }[]>; view?: unknown };
@@ -57,6 +77,7 @@ async function serve(
     res.locals.csrf = "t";
     next();
   });
+  app.get(["/review/", "/review/:book/"], progressHandler(pages));
   app.get(["/review/:book/:chapter/", "/review/:book/:chapter/:verse/"], reviewHandler(pages));
   app.post("/review/:book/:chapter/:verse/", saveVersionHandler(pages));
   app.post("/review/:book/:chapter/:verse/approve", requireMember, approveHandler(pages));
@@ -205,4 +226,82 @@ describe("reviewHandler", () => {
     });
     await down.end();
   });
+});
+
+describe("progressHandler", () => {
+  it.skipIf(skipWithoutCouncilDb)(
+    "counts verses by stage and open threads, as the verse pages show them",
+    () =>
+      withRollback(async (db) => {
+        await db.query("UPDATE users SET active = false WHERE active");
+        const join = async (role: "admin" | "member") =>
+          (await createUser(db, {
+            displayName: `progress-${randomUUID()}`,
+            passwordHash: "x",
+            role,
+          }))!.id;
+        const admin = await join("admin");
+        const member = await join("member");
+        const ref = (chapter: string, verse: string) => `${BOOK}.${chapter}.${verse}`;
+        const save = (r: string, text: string) => saveVersion(db, { ref: r, text, author: member });
+        // 1:1 accepted by the council, 1:2 by an admin, 1:3 back in review
+        // with a newer version, 1:4 untouched; A:1 in review with one approval.
+        await save(ref("1", "1"), "one");
+        await approve(db, { ref: ref("1", "1"), number: 1, member: admin });
+        await approve(db, { ref: ref("1", "1"), number: 1, member });
+        await save(ref("1", "2"), "two");
+        await forceAccept(db, { ref: ref("1", "2"), number: 1, admin, reason: "test" });
+        await save(ref("1", "3"), "three");
+        await forceAccept(db, { ref: ref("1", "3"), number: 1, admin, reason: "test" });
+        await save(ref("1", "3"), "three again");
+        await save(ref("A", "1"), "A one");
+        await approve(db, { ref: ref("A", "1"), number: 1, member });
+        // An open thread on 1:4 and on A:1; a resolved one on 1:4.
+        const thread = (r: string) =>
+          createThread(db, {
+            ref: r,
+            layer: "verse",
+            first: null,
+            last: null,
+            version: null,
+            quote: "",
+            author: member,
+            body: "a thread",
+          });
+        await thread(ref("1", "4"));
+        await thread(ref("A", "1"));
+        const resolved = (await thread(ref("1", "4")))!.thread;
+        await setResolved(db, { by: member, thread: resolved, ref: ref("1", "4") });
+
+        // The verse pages' status (web/src/Review.tsx Status), from their own queries.
+        const refs = ["1.1", "1.2", "1.3", "1.4", "A.1"].map((r) => `${BOOK}.${r}`);
+        const versions = await listVersions(db, { refs });
+        const accepted = await listAccepted(db, { refs });
+        const stage = (r: string) => {
+          const newest = versions.filter((v) => v.ref === r).at(-1);
+          if (!newest) return "none";
+          return accepted.find((a) => a.ref === r)?.number === newest.number
+            ? "accepted"
+            : "review";
+        };
+        expect(refs.map(stage)).toEqual(["accepted", "accepted", "review", "none", "review"]);
+
+        await serve(db, async (base) => {
+          const book = await fetch(`${base}/review/test/`);
+          expect(book.status).toBe(200);
+          expect(book.headers.get("cache-control")).toBe("no-cache");
+          expect(await book.json()).toEqual({
+            book: { slug: "test", english: "Test" },
+            rows: [
+              { key: "1", name: "1", verses: 4, accepted: 2, inReview: 1, threads: 1 },
+              { key: "A", name: "A", verses: 3, accepted: 0, inReview: 1, threads: 1 },
+            ],
+          });
+          expect(await (await fetch(`${base}/review/`)).json()).toEqual({
+            rows: [{ key: "test", name: "Test", verses: 7, accepted: 2, inReview: 2, threads: 2 }],
+          });
+          expect((await fetch(`${base}/review/nonesuch/`)).status).toBe(404);
+        });
+      })
+  );
 });
