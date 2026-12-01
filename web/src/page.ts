@@ -271,12 +271,21 @@ export interface Attention {
 /**
  * The council's account pages. Each form posts back to its own address; a
  * failed post shows it again with `error` and what was typed (never a password).
+ * A form that sets a password has a second box to confirm it; `confirmError`
+ * says why that box was refused (#175).
  */
 export type Account =
   | { form: "sign-in"; csrf: string; name: string; error?: string }
-  | { form: "join"; csrf: string; name: string; invitedBy: string | null; error?: string }
+  | {
+      form: "join";
+      csrf: string;
+      name: string;
+      invitedBy: string | null;
+      error?: string;
+      confirmError?: string;
+    }
   /** A reset link's form: `name` is the member's. */
-  | { form: "reset"; csrf: string; name: string; error?: string }
+  | { form: "reset"; csrf: string; name: string; error?: string; confirmError?: string }
   /** The signed-in member's page, with sign-out. */
   | { form: "account"; csrf: string; name: string; admin: boolean }
   /** An invite or reset link that has expired or been used. */

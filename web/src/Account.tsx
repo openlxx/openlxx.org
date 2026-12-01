@@ -41,6 +41,28 @@ const NewPassword = () => (
   </div>
 );
 
+// A second box to confirm the new password (#175). When it was refused, its
+// error sits under it and the focus starts there.
+const ConfirmPassword = ({ error }: { error?: string }) => (
+  <div className="field">
+    <label htmlFor="confirm">Confirm password</label>
+    <input
+      id="confirm"
+      name="confirm"
+      type="password"
+      autoComplete="new-password"
+      required
+      minLength={MIN_PASSWORD}
+      {...(error && { "aria-invalid": true, "aria-describedby": "confirm-error", autoFocus: true })}
+    />
+    {error && (
+      <p className="error" id="confirm-error">
+        {error}
+      </p>
+    )}
+  </div>
+);
+
 function Form({ account: a }: { account: Account }) {
   switch (a.form) {
     case "sign-in":
@@ -108,6 +130,7 @@ function Form({ account: a }: { account: Account }) {
             />
           </div>
           <NewPassword />
+          <ConfirmPassword error={a.confirmError} />
           <div className="field">
             <label className="check">
               <input type="checkbox" name="cc0" value="yes" required />{" "}
@@ -129,6 +152,7 @@ function Form({ account: a }: { account: Account }) {
           <p className="lede">For {a.name}. Saving it signs you out everywhere else.</p>
           <Csrf token={a.csrf} />
           <NewPassword />
+          <ConfirmPassword error={a.confirmError} />
           <Problem error={a.error} />
           <button type="submit" className="button primary">
             Save password

@@ -36,7 +36,14 @@ async function join(base: string, db: pg.ClientBase, name: string, role = "membe
   await createInvite(db, { tokenHash, role, note: "", invitedBy: null });
   const b = browser(base);
   expect(
-    (await b.submit(`/review/join/${token}`, { name, password: PASSWORD, cc0: "yes" })).status
+    (
+      await b.submit(`/review/join/${token}`, {
+        name,
+        password: PASSWORD,
+        confirm: PASSWORD,
+        cc0: "yes",
+      })
+    ).status
   ).toBe(303);
   return b;
 }
@@ -78,7 +85,14 @@ describe.skipIf(skipWithoutCouncilDb)("council members page (Postgres)", () => {
       const basil = browser(base);
       const joinPath = new URL(link!.href).pathname;
       expect(
-        (await basil.submit(joinPath, { name: "Basil", password: PASSWORD, cc0: "yes" })).status
+        (
+          await basil.submit(joinPath, {
+            name: "Basil",
+            password: PASSWORD,
+            confirm: PASSWORD,
+            cc0: "yes",
+          })
+        ).status
       ).toBe(303);
       expect((await members(anna)).invites).toEqual([]);
       const basilId = await idOf(anna, "Basil");
@@ -110,6 +124,7 @@ describe.skipIf(skipWithoutCouncilDb)("council members page (Postgres)", () => {
         (
           await back.submit(new URL(reset.link!.href).pathname, {
             password: "a brand new password",
+            confirm: "a brand new password",
           })
         ).status
       ).toBe(303);

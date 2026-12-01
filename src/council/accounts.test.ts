@@ -88,7 +88,12 @@ const invite = async (db: pg.ClientBase, role = "member"): Promise<string> => {
   return `/review/join/${token}`;
 };
 
-const JOIN = { name: "Theodora", password: "a long enough password", cc0: "yes" };
+const JOIN = {
+  name: "Theodora",
+  password: "a long enough password",
+  confirm: "a long enough password",
+  cc0: "yes",
+};
 const SIGN_IN = "/review/sign-in/";
 
 describe.skipIf(skipWithoutCouncilDb)("council accounts (Postgres)", () => {
@@ -164,11 +169,42 @@ describe.skipIf(skipWithoutCouncilDb)("council accounts (Postgres)", () => {
       const taken = await b.submit(link, { ...JOIN, name: "THEODORA" });
       expect(taken.status).toBe(400);
       expect((await b.page(taken)).page.account.error).toMatch(/taken/);
-      expect((await b.submit(link, { ...JOIN, name: "Basil", password: "short" })).status).toBe(
-        400
-      );
-      expect((await b.submit(link, { name: "Basil", password: JOIN.password })).status).toBe(400);
+      expect(
+        (await b.submit(link, { ...JOIN, name: "Basil", password: "short", confirm: "short" }))
+          .status
+      ).toBe(400);
+      expect(
+        (await b.submit(link, { name: "Basil", password: JOIN.password, confirm: JOIN.password }))
+          .status
+      ).toBe(400);
       expect((await b.submit(link, { ...JOIN, name: "Basil" })).status).toBe(303);
+    }));
+
+  it("keeps the invite and creates no account when the confirm password is wrong or missing (#175)", () =>
+    withServer(async (base, db) => {
+      const b = browser(base);
+      const link = await invite(db);
+      const mismatch = await b.submit(link, { ...JOIN, confirm: "a long enough passwerd" });
+      expect(mismatch.status).toBe(400);
+      const { account } = (await b.page(mismatch)).page;
+      expect(account).toMatchObject({
+        form: "join",
+        name: "Theodora",
+        confirmError: "The passwords don’t match. Type the same password in both boxes.",
+      });
+      expect(JSON.stringify(account)).not.toContain(JOIN.password);
+      const missing = await b.submit(link, {
+        name: "Theodora",
+        password: JOIN.password,
+        cc0: "yes",
+      });
+      expect(missing.status).toBe(400);
+      expect((await b.page(missing)).page.account.confirmError).toMatch(/again/);
+      expect((await db.query("SELECT 1 FROM users WHERE display_name = 'Theodora'")).rowCount).toBe(
+        0
+      );
+      expect(b.jar.has(SESSION_COOKIE)).toBe(false);
+      expect((await b.submit(link, JOIN)).status).toBe(303);
     }));
 
   it("rejects a POST without the right CSRF token", () =>
@@ -251,13 +287,23 @@ describe.skipIf(skipWithoutCouncilDb)("council accounts (Postgres)", () => {
         form: "reset",
         name: "Theodora",
       });
-      expect((await b.submit(link, { password: "short" })).status).toBe(400);
-      const reset = await b.submit(link, { password: "a brand new password" });
+      expect((await b.submit(link, { password: "short", confirm: "short" })).status).toBe(400);
+      const reset = await b.submit(link, {
+        password: "a brand new password",
+        confirm: "a brand new password",
+      });
       expect(reset.status).toBe(303);
       expect(reset.headers.get("location")).toBe("/review/");
       expect((await b.request("/review/account/")).status).toBe(200);
       expect((await old.request("/review/account/")).status).toBe(303);
-      expect((await b.submit(link, { password: "yet another password" })).status).toBe(410);
+      expect(
+        (
+          await b.submit(link, {
+            password: "yet another password",
+            confirm: "yet another password",
+          })
+        ).status
+      ).toBe(410);
       const fresh = browser(base);
       expect(
         (await fresh.submit(SIGN_IN, { name: "Theodora", password: JOIN.password })).status
@@ -273,6 +319,29 @@ describe.skipIf(skipWithoutCouncilDb)("council accounts (Postgres)", () => {
       await createPasswordReset(db, { tokenHash: expired.tokenHash, userId: rows[0].id });
       await db.query("UPDATE password_resets SET expires_at = now() - interval '1 second'");
       expect((await b.request(`/review/reset/${expired.token}`)).status).toBe(410);
+    }));
+
+  it("keeps the reset link and the old password when the confirm password is wrong or missing (#175)", () =>
+    withServer(async (base, db) => {
+      await browser(base).submit(await invite(db), JOIN);
+      const { rows } = await db.query("SELECT id FROM users WHERE display_name = 'Theodora'");
+      const { token, tokenHash } = newToken();
+      await createPasswordReset(db, { tokenHash, userId: rows[0].id });
+      const link = `/review/reset/${token}`;
+      const b = browser(base);
+      const fresh = "a brand new password";
+      const mismatch = await b.submit(link, { password: fresh, confirm: "a brand new passwerd" });
+      expect(mismatch.status).toBe(400);
+      expect((await b.page(mismatch)).page.account).toMatchObject({
+        form: "reset",
+        name: "Theodora",
+        confirmError: "The passwords don’t match. Type the same password in both boxes.",
+      });
+      expect((await b.submit(link, { password: fresh })).status).toBe(400);
+      expect(
+        (await browser(base).submit(SIGN_IN, { name: "Theodora", password: JOIN.password })).status
+      ).toBe(303);
+      expect((await b.submit(link, { password: fresh, confirm: fresh })).status).toBe(303);
     }));
 
   it("lets only admins past requireAdmin", () =>
