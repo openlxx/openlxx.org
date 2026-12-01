@@ -77,6 +77,20 @@ POST without the form's `_csrf` token, and sets `res.locals.member` (or null).
 Guard a route with `requireMember` or `...requireAdmin`. Passwords are scrypt
 hashes; invite, reset and session tokens are stored only as SHA-256 hashes.
 
+Admins run the council from `/review/members/` (#116): invite links (with a
+role and a private note), pending invites and revoking them, and per member a
+reset link, admin or member, deactivate and reactivate. A new link is shown
+once, to copy and send by hand. The last active admin cannot be deactivated or
+made a member, and deactivating a member ends their sessions. The first admin
+comes from the command line:
+
+```sh
+npm run council:admin -- invite --role admin  # a join link, local server
+```
+
+On the server, see
+[The first admin](#the-first-admin).
+
 ## Deployment
 
 The deployment story is ported from
@@ -286,6 +300,19 @@ editing nginx. Force one reissue with `make deploy/tls CERTBOT_FORCE=1`, then
 confirm with `sudo certbot certificates` that
 `/etc/letsencrypt/renewal/openlxx.org.conf` reads `authenticator = webroot` with
 no `installer = nginx`.
+
+### The first admin
+
+The council's first account needs no web page. On the server, in the deploy
+directory, with the settings the deploy installed:
+
+```sh
+cd /srv/openlxx && make deploy/invite ROLE=admin NOTE="me"
+```
+
+It prints an `https://openlxx.org/review/join/...` link that works once, for 7
+days; open it and choose a name and password. Every later invite is made on
+`/review/members/`.
 
 ### The council database in production
 

@@ -1407,3 +1407,117 @@ mark {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* ---- Council members, for admins (/review/members/) ------------------ */
+
+.members {
+  max-width: 64rem;
+}
+.members h2 {
+  margin: 0 0 var(--space-2);
+  font-size: 1.25rem;
+}
+.members .acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+.members .acts form {
+  margin: 0;
+}
+.members tr.inactive th,
+.members tr.inactive td {
+  color: var(--text-secondary);
+}
+.panel {
+  margin-bottom: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--hairline);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  font-family: var(--sans);
+}
+.new-link label {
+  display: block;
+  font-weight: 600;
+}
+.new-link .hint {
+  margin: 0.25rem 0 var(--space-1);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+.new-link input {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.375rem;
+  background: var(--page);
+  color: var(--text);
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 0.875rem;
+}
+.members-more {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+@media (min-width: 48rem) {
+  .members-more {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+}
+.members .account-form {
+  max-width: none;
+  margin: 0;
+}
+.members .roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-2);
+  padding: 0;
+  border: 0;
+}
+.members .roles legend {
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+}
+.members .roles label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  margin: 0;
+  font-weight: 400;
+  cursor: pointer;
+}
+.members .roles input {
+  accent-color: var(--accent);
+}
+.pending {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+}
+.pending li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding-block: var(--space-1);
+  border-top: 1px solid var(--hairline);
+}
+.pending small {
+  display: block;
+  color: var(--text-secondary);
+}
+.pending form {
+  margin: 0;
+}
+.members section .hint {
+  font-family: var(--sans);
+  color: var(--text-secondary);
+}

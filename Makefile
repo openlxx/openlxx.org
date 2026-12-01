@@ -440,6 +440,19 @@ deploy/db: ## Apply the council database migrations with the installed settings,
 	fi
 	$(WITH_DB) $(JS_EXEC) run --silent council:db -- doctor
 
+# The first admin's invite (#116), made on the server with the installed
+# database settings: `make deploy/invite ROLE=admin`. Later invites are made
+# on /review/members/.
+ROLE ?= member
+NOTE ?=
+.PHONY: deploy/invite
+deploy/invite: ## Print a council invite link (ROLE=admin|member, NOTE=...) using the deploy's database settings
+	if ! [[ -d ./node_modules ]]; then \
+		echo "No node_modules here: run 'make deploy' (or '$(JS_EXEC) ci') in $(DEPLOY_DIR) first." >&2; \
+		exit 1; \
+	fi
+	$(WITH_DB) $(JS_EXEC) run --silent council:admin -- invite --role "$(ROLE)" --note "$(NOTE)" --origin "https://$(SERVER_NAME)"
+
 .PHONY: deploy/node
 deploy/node: ## Install the .nvmrc Node version via nvm
 	if ! [ -s "$(NVM_DIR)/nvm.sh" ]; then

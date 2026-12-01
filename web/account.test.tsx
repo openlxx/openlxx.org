@@ -33,3 +33,47 @@ describe("council account pages", () => {
     expect(renderToString(<App page={join} />)).not.toContain("Council members sign in");
   });
 });
+
+describe("council members page", () => {
+  const page: Page = {
+    kind: "members",
+    members: {
+      csrf: "t0ken",
+      members: [
+        { id: 1, name: "Anna", role: "admin", active: true, lastSeen: "2026-11-30T12:00:00Z" },
+        { id: 2, name: "Felix", role: "member", active: false, lastSeen: null },
+      ],
+      invites: [
+        {
+          id: 7,
+          role: "member",
+          note: "Theodora",
+          invitedBy: "Anna",
+          expires: "2026-12-07T00:00:00Z",
+        },
+      ],
+      link: { kind: "reset", name: "Anna", href: "https://openlxx.org/review/reset/abc" },
+    },
+  };
+
+  it("draws each action as a plain post with its CSRF token, and the new link once", () => {
+    const html = renderToString(<App page={page} viewer={{ name: "Anna", admin: true }} />);
+    expect(html).toContain('href="/review/members/">Members</a>');
+    expect(html).toContain('<form method="post" action="/review/members/1/reset">');
+    expect(html).toContain('name="change" value="make-member"');
+    expect(html).toContain('<form method="post" action="/review/members/2">');
+    expect(html).toContain('name="change" value="reactivate"');
+    expect(html).not.toContain("/review/members/2/reset");
+    expect(html).toContain('action="/review/members/invites/7/revoke"');
+    expect(html).toContain("Dec 7, 2026");
+    expect(html).toMatch(/readonly="".*value="https:\/\/openlxx.org\/review\/reset\/abc"/);
+    expect(html.match(/name="_csrf" value="t0ken"/g)).toHaveLength(6);
+    expect(html).toMatch(/1<!-- --> active <!-- -->member<!-- -->\./);
+  });
+
+  it("shows the Members link only to admins", () => {
+    expect(
+      renderToString(<App page={join} viewer={{ name: "Basil", admin: false }} />)
+    ).not.toContain("/review/members/");
+  });
+});
