@@ -5,6 +5,7 @@ import { registerController } from "./lib/rest/controller.js";
 import { fromExpressApp } from "./lib/rest/application.js";
 import IndexController from "./controllers/index.js";
 import { accountsRouter } from "./council/accounts.js";
+import { attentionCount, attentionHandler } from "./council/attention.js";
 import { councilAuth, requireAdmin, requireMember } from "./council/auth.js";
 import { membersRouter } from "./council/members.js";
 import { newThreadHandler, threadHandler } from "./council/threads.js";
@@ -51,11 +52,12 @@ async function main() {
   app.use("/audio/word", audioHandler());
   app.get("/search/", searchHandler(await loadSearch()));
   // The review council (#89): every /review/ route has the member and a CSRF check.
-  app.use("/review", councilAuth());
+  app.use("/review", councilAuth(), attentionCount);
   const render = await loadPages();
   app.use("/review", accountsRouter({ render }));
   app.use("/review", membersRouter({ render }));
   const review = await loadReview();
+  app.get("/review/attention/", requireMember, attentionHandler(review));
   app.get(["/review/:book/:chapter/", "/review/:book/:chapter/:verse/"], reviewHandler(review));
   app.post("/review/:book/:chapter/:verse/", requireMember, saveVersionHandler(review));
   app.post("/review/:book/:chapter/:verse/threads/", requireMember, newThreadHandler(review));

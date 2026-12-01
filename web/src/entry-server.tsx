@@ -4,7 +4,7 @@ import type { Page, Viewer } from "./page";
 
 export { head };
 export { openSearch } from "../search";
-export { openReview } from "../review";
+export { openReview, openVerseLinks } from "../review";
 
 /** A page's HTML, for web/prerender.ts. */
 export function render(page: Page, viewer?: Viewer | null): string {

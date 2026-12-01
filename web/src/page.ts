@@ -233,12 +233,35 @@ export type Page =
   /** A review page, rendered by the server for each request (web/review.ts). */
   | { kind: "review"; review: Review }
   /** The council's members, invites and reset links, for admins (src/council/members.ts). */
-  | { kind: "members"; members: Members };
+  | { kind: "members"; members: Members }
+  /** What needs the signed-in member (#121), rendered by the server (src/council/attention.ts). */
+  | { kind: "attention"; attention: Attention };
 
 /** Who is signed in to the council, on pages the server renders. Prerendered pages have none. */
 export interface Viewer {
   name: string;
   admin: boolean;
+  /** How many things need them (#121); absent when it was not counted. */
+  attention?: number;
+}
+
+/**
+ * One thing that needs the member, linked to its verse; dates are ISO strings.
+ * A thread they took part in has new comments, by WHO; their approval is on
+ * vAPPROVED and vNUMBER by WHO is newer (superseded); or vNUMBER waits for
+ * their approval, with APPROVALS of the council's members given.
+ */
+export type AttentionItem = { verse: string; href: string; at: string } & (
+  | { kind: "thread"; layer: Layer; quote: string; who: string }
+  | { kind: "superseded"; number: number; approved: number; who: string }
+  | { kind: "waiting"; number: number; approvals: number }
+);
+
+/** The needs attention page: everything at once, grouped by kind on the page. */
+export interface Attention {
+  /** Active members, for "3 of 5". */
+  members: number;
+  items: AttentionItem[];
 }
 
 /**
@@ -287,6 +310,7 @@ export const SIGN_IN = "/review/sign-in/";
 export const SIGN_OUT = "/review/sign-out/";
 export const ACCOUNT = "/review/account/";
 export const MEMBERS = "/review/members/";
+export const ATTENTION = "/review/attention/";
 /** At least this long; mirrors src/council/auth.ts. */
 export const MIN_PASSWORD = 12;
 

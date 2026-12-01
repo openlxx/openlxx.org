@@ -86,7 +86,7 @@ export function membersRouter({ render }: { render: RenderPage }): express.Route
               ...extra,
             },
           },
-          viewer(res.locals.member)
+          viewer(res.locals)
         )
       );
   };

@@ -1819,3 +1819,60 @@ mark {
   font-variant-numeric: lining-nums tabular-nums;
   white-space: nowrap;
 }
+
+/* ---- Needs attention (/review/attention/, #121) ---------------------- */
+
+.masthead nav a.attention-link {
+  gap: 0.4rem;
+  color: var(--text);
+}
+.attention .count,
+.attention-link .count {
+  display: inline-flex;
+  align-items: center;
+  min-width: 1.5rem;
+  justify-content: center;
+  padding: 0 0.45rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-family: var(--sans);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.attention h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin: var(--space-3) 0 var(--space-1);
+  font-size: 1.25rem;
+}
+.attention-list {
+  max-width: var(--measure);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--sans);
+}
+.attention-list li {
+  padding: var(--space-1) 0;
+  border-top: 1px solid var(--hairline);
+}
+.attention-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+.attention-list .hint {
+  display: block;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+.attention .panel p {
+  margin: 0 0 var(--space-1);
+}
+.attention .panel .hint {
+  margin: 0;
+  color: var(--text-secondary);
+}
