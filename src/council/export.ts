@@ -9,12 +9,15 @@
 // with COUNCIL, so the next export of the book replaces them. The owner prunes
 // the threads not worth keeping in the export's pull request.
 //
-// The text is plain: aligning it to the Greek words is a separate problem (#156).
-// The literal layer is not written: data/literal/ generates it.
+// The text is aligned to the Greek words where the council kept the literal
+// layer's words (#156, alignReadable); the rest is left unaligned. The literal
+// layer is not written: data/literal/ generates it.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import {
   isVerse,
+  type Ref,
+  type Segment,
   type TranslationEntry,
   type VerseNote,
   type VerseNumber,
@@ -26,12 +29,19 @@ import {
   bookField,
   type BookRow,
   greekTablePath,
+  isContRef,
+  literalSegments,
   readBooks,
   readGreekTable,
+  readLiteralChapter,
   readTranslation,
+  refN,
+  segmentRefs,
+  segmentText,
   translationDir,
 } from "../gsb/translation.js";
 import type { Db } from "./auth.js";
+import { diffWords } from "./diff.js";
 import {
   listAcceptedText,
   type ListAcceptedTextRow,
@@ -46,8 +56,86 @@ export const COUNCIL = "**Council.**";
 /** One verse as the export writes it. */
 export interface ExportVerse {
   readonly verse: VerseNumber;
-  readonly readable: string;
+  readonly readable: string | readonly Segment[];
   readonly notes: readonly VerseNote[];
+}
+
+const words = (s: string): string[] => s.split(/\s+/).filter(Boolean);
+/** A word as the alignment compares it: case, punctuation and [brackets] ignored. */
+const bare = (w: string): string => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "") || w;
+
+/**
+ * The accepted TEXT aligned to the Greek by the verse's LITERAL segments
+ * (#156): a run of TEXT's words is a literal segment's whole English, kept in
+ * order with nothing inserted, takes that segment's refs; every other stretch
+ * (changed, inserted, moved, or a literal segment only partly kept) is one
+ * segment with no refs. A {cont: N} segment is aligned only after the
+ * segment that owns word N. TEXT as it is when nothing is aligned.
+ */
+export function alignReadable(
+  literal: readonly Segment[],
+  text: string
+): string | readonly Segment[] {
+  const lit = literal.flatMap((s, seg) => words(segmentText(s)).map((w) => ({ w, seg })));
+  const out = words(text);
+  // from[j]: the literal word readable word j was kept from, or -1.
+  const from = diffWords(lit.map((t) => bare(t.w)).join(" "), out.map(bare).join(" ")).reduce<{
+    i: number;
+    from: readonly number[];
+  }>(
+    (acc, p) => {
+      const n = words(p.text).length;
+      const range = Array.from({ length: n }, (_, k) => acc.i + k);
+      return p.kind === "same"
+        ? { i: acc.i + n, from: [...acc.from, ...range] }
+        : p.kind === "del"
+          ? { i: acc.i + n, from: acc.from }
+          : { i: acc.i, from: [...acc.from, ...range.map(() => -1)] };
+    },
+    { i: 0, from: [] }
+  ).from;
+  // Runs of readable words kept in a row from one literal segment.
+  const runs = out.reduce<{ start: number; seg: number }[]>((acc, _, j) => {
+    const f = from[j]!;
+    const seg = f < 0 ? -1 : lit[f]!.seg;
+    const last = acc.at(-1);
+    return last && seg >= 0 && last.seg === seg && from[j - 1] === f - 1
+      ? acc
+      : [...acc, { start: j, seg }];
+  }, []);
+  const items = runs.reduce<{
+    items: readonly { english: string; refs: readonly Ref[]; aligned: boolean }[];
+    owned: ReadonlySet<number>;
+  }>(
+    (acc, run, k) => {
+      const english = out.slice(run.start, runs[k + 1]?.start ?? out.length).join(" ");
+      const source = run.seg >= 0 ? literal[run.seg]! : undefined;
+      const refs = source ? segmentRefs(source) : [];
+      const aligned =
+        source !== undefined &&
+        words(english).length === words(segmentText(source)).length &&
+        refs.every((r) => !isContRef(r) || acc.owned.has(refN(r)));
+      if (aligned) {
+        const owned = refs.filter((r) => !isContRef(r)).map(refN);
+        return {
+          items: [...acc.items, { english, refs, aligned }],
+          owned: new Set([...acc.owned, ...owned]),
+        };
+      }
+      // Unaligned words join the unaligned segment before them.
+      const prev = acc.items.at(-1);
+      return prev && !prev.aligned
+        ? {
+            items: [...acc.items.slice(0, -1), { ...prev, english: `${prev.english} ${english}` }],
+            owned: acc.owned,
+          }
+        : { items: [...acc.items, { english, refs: [], aligned }], owned: acc.owned };
+    },
+    { items: [], owned: new Set() }
+  ).items;
+  return items.some((it) => it.refs.length)
+    ? items.map((it): Segment => [it.english, ...it.refs])
+    : text;
 }
 
 const isCouncil = (n: VerseNote): boolean =>
@@ -157,9 +245,14 @@ export async function exportBook(db: Db, id: string): Promise<ExportResult> {
   const files = chapters.map((chapter) => {
     const path = `${dir}/${stem(chapter)}.yaml`;
     const exists = existsSync(path);
+    const literal = readLiteralChapter(literalChapterPath(book, chapter));
     const verses = refs
       .filter((r) => place(r)[0] === chapter)
-      .map((r) => ({ verse: place(r)[1], readable: text.get(r)!, notes: notes.get(r) ?? [] }));
+      .map((r) => {
+        const verse = place(r)[1];
+        const segs = literalSegments(literal.find((v) => v.verse === verse)?.literal ?? []);
+        return { verse, readable: alignReadable(segs, text.get(r)!), notes: notes.get(r) ?? [] };
+      });
     const entries = exportChapter(exists ? readTranslation(path) : [], verses);
     const doc = yamlDocument(entries);
     doc.contents?.items.forEach((n, i) => {

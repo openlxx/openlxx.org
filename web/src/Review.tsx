@@ -22,7 +22,7 @@ import {
 } from "./page";
 import { Fragment, type ReactNode } from "react";
 import { locate, units, type Layer, type Unit } from "../../src/council/anchors";
-import { diffWords } from "./diff";
+import { diffWords } from "../../src/council/diff";
 import { Crumbs, names } from "./Reading";
 import { GreekWords } from "./Study";
 
