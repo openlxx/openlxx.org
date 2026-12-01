@@ -458,7 +458,7 @@ function compare(io: Io, book: BookRow, chapter: Chapter): void {
   }
   const hand = readTranslation(handPath)
     .filter(isVerse)
-    .map((v): [VerseNumber, string] => [v.verse, literalText(v.literal)]);
+    .map((v): [VerseNumber, string] => [v.verse, literalText(v.literal ?? [])]);
   const gen = readLiteralChapter(genPath).map((v): [VerseNumber, string] => [
     v.verse,
     literalText(v.literal),

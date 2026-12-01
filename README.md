@@ -66,8 +66,18 @@ The readable English is written and agreed by a small invited council
   approval.
 - **Progress.** `/review/` and `/review/<book>/` count the verses accepted,
   in review and untouched, and the open threads.
-- **Publication.** `/read/` shows an accepted verse at once. Exporting a
-  finished book back to `data/` (#126) and email (#127) come later.
+- **Publication.** `/read/` shows an accepted verse at once. Once every verse
+  of a book is accepted, `npm run council:export -- <book>` (#126) writes it
+  into `data/translation/` as the readable layer, `status: reviewed`, with
+  each forced acceptance's reason and each resolved thread as a note starting
+  `**Council.**` (prune those in the pull request), and records the export.
+  It refuses a book with verses not yet accepted and names them. Once the
+  export is deployed, `/read/` serves the book's prerendered chapters again,
+  and `/study/`, `chapter.json`, `/search/` and the download show its text.
+  A version accepted later in an exported book shows on `/read/` at once, as
+  before; `npm run council:export -- status` lists the book as needing
+  another export. The exported text is plain, not aligned to the Greek
+  words yet (#156). Email (#127) comes later.
 
 Every page works as plain forms without JavaScript. With it
 (`web/src/council.ts`, #124), selecting words in a layer offers to start a

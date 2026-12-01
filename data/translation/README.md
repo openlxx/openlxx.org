@@ -37,8 +37,8 @@ Verse keys:
 
 | key                                       | meaning                                                                   |
 | ----------------------------------------- | ------------------------------------------------------------------------- |
-| `status: draft`                           | required; `draft` (agent) or `reviewed` (owner)                           |
-| `literal: [seg-or-clause, ...]`           | required; the hyper-literal layer                                         |
+| `status: draft`                           | required; `draft` (agent) or `reviewed` (exported from the council)       |
+| `literal: [seg-or-clause, ...]`           | the hyper-literal layer; required unless `data/literal/` generates the chapter |
 | `readable: "text"`                        | required; the readable layer as plain text ...                            |
 | `readable: [seg, ...]`                    | ... or aligned like the literal layer (word numbers only checked to exist) |
 | `untranslated: [{word: N, why: "..."}]`   | Greek words deliberately left out of the literal layer                    |
@@ -285,5 +285,6 @@ order change is explained in the verse note. Every word 1–17 appears once.
    `book.yaml`.
 6. `make check/data` and `make gsb/lint` until clean, then `make build` and look at the page.
 7. Leave `status: draft`. The owner reviews; a readable verse becomes
-   `reviewed` only by export from the council database (#126, not built yet),
+   `reviewed` only by export from the council database
+   (`npm run council:export -- <book>`, #126),
    never by hand.

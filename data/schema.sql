@@ -181,7 +181,7 @@ CREATE TABLE readable_avoid (
 CREATE TABLE translation (
   ref    TEXT NOT NULL REFERENCES verses(ref),
   layer  TEXT NOT NULL,  -- 'literal' or 'readable'
-  status TEXT NOT NULL,  -- 'draft' (drafted, AI-assisted) or 'reviewed' (by the owner)
+  status TEXT NOT NULL,  -- 'draft' (drafted, AI-assisted) or 'reviewed' (a readable layer: accepted by the review council and exported, #126)
   text   TEXT NOT NULL,
   source TEXT,           -- 'generated' (data/literal/: the scripted literal layer, rule 16a) or 'hand' (data/translation/)
   PRIMARY KEY (ref, layer)

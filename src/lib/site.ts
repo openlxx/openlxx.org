@@ -60,7 +60,12 @@ export function siteHandler(dir: string = WEB_DIR): express.RequestHandler {
 interface ChapterPage {
   readonly kind: "chapter";
   readonly chapter: {
-    readonly items: readonly { readonly kind: string; readonly ref?: string }[];
+    readonly items: readonly {
+      readonly kind: string;
+      readonly ref?: string;
+      readonly readable?: string | null;
+      readonly draft?: boolean;
+    }[];
   };
 }
 
@@ -74,8 +79,9 @@ const RETRY_MS = 60_000;
  * GET /read/<slug>/<chapter>/ (#123): a chapter with accepted verses is
  * rendered with each one's accepted text as its readable English, from the
  * prerendered page's own data, so the rest is what it shows today. Any other
- * chapter, and every chapter while the council database is down, falls
- * through to the prerendered file. Looked up once per chapter (readCache),
+ * chapter, one whose prerendered page already shows every accepted text as
+ * reviewed (its book exported, #126), and every chapter while the council
+ * database is down, falls through to the prerendered file. Looked up once per chapter (readCache),
  * until an acceptance drops it (src/council/approvals.ts).
  */
 export function readHandler(
@@ -111,6 +117,10 @@ function lookUp(
     const text = new Map(
       rows.map((a) => [a.ref, versions.find((v) => v.ref === a.ref && v.number === a.number)!.text])
     );
+    const exported = page.chapter.items.every(
+      (i) => !i.ref || !text.has(i.ref) || (i.readable === text.get(i.ref) && i.draft === false)
+    );
+    if (exported) return null;
     return render({
       ...page,
       chapter: {

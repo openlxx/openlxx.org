@@ -16,7 +16,10 @@
       "properties": {
         "verse": { "$ref": "segments.schema.json#/$defs/verseNumber" },
         "status": { "$ref": "segments.schema.json#/$defs/status" },
-        "literal": { "$ref": "segments.schema.json#/$defs/literal" },
+        "literal": {
+          "description": "The hyper-literal layer. Left out only where data/literal/ generates the chapter (an exported verse holds just its readable layer).",
+          "$ref": "segments.schema.json#/$defs/literal"
+        },
         "readable": {
           "description": "The readable English, as one string or as segments aligned to the Greek.",
           "oneOf": [{ "type": "string" }, { "$ref": "segments.schema.json#/$defs/segments" }]
@@ -52,7 +55,7 @@
           }
         }
       },
-      "required": ["verse", "status", "literal"],
+      "required": ["verse", "status"],
       "additionalProperties": false
     }
   }
