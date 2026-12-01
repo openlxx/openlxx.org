@@ -237,7 +237,7 @@ export async function openSearch(path: string): Promise<SearchRun> {
        FROM search JOIN verses v ON v.id = search.rowid
        JOIN books b ON b.id = v.book AND b.testament = 'OT'
        LEFT JOIN translation l ON l.ref = v.ref AND l.layer = 'literal'
-       LEFT JOIN translation r ON r.ref = v.ref AND r.layer = 'readable'
+       LEFT JOIN translation r ON r.ref = v.ref AND r.layer = 'readable' AND r.status = 'reviewed'
        WHERE search MATCH ? ORDER BY v.id LIMIT ? OFFSET ?`,
       match,
       PAGE,

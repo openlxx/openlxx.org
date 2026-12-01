@@ -70,7 +70,8 @@ export function head(page: Page): { title: string; description: string } {
         };
       return {
         title: `Read ${site}`,
-        description: "The Septuagint in literal English, book by book, with the Greek alongside.",
+        description:
+          "The Septuagint in readable English, book by book, verse by verse as the review council accepts it.",
       };
     case "book":
       if (page.study)
@@ -80,12 +81,12 @@ export function head(page: Page): { title: string; description: string } {
         };
       return {
         title: `${page.book.english}: ${site}`,
-        description: `${page.book.english} in the Greek Source Bible: its chapters in literal English from the Septuagint.`,
+        description: `${page.book.english} in the Greek Source Bible: its chapters in readable English from the Septuagint.`,
       };
     case "chapter":
       return {
         title: `${page.chapter.title}: ${site}`,
-        description: `${page.chapter.title} in literal English from the Septuagint, with the Greek alongside.`,
+        description: `${page.chapter.title} in readable English from the Septuagint, verse by verse as the review council accepts it.`,
       };
     case "study":
       return {

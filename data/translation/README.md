@@ -9,7 +9,7 @@ owner reviews; the readable layer is decided by the review council on
 `/review/` and reaches these files only by export (rule 10 in
 [`../AGENTS.md`](../AGENTS.md)). `make gsb/lint` checks every file; the site renders them
 at `/study/` (Greek beside English) and `/read/`
-(the readable layer only, as a reading text), by way of the database (`make gsb/db`).
+(the approved readable layer only, as a reading text), by way of the database (`make gsb/db`).
 
 ```
 data/translation/NN-<id>/book.yaml    book decision notes (optional)

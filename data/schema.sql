@@ -422,7 +422,7 @@ CREATE TABLE nt_unaccented (       -- restored TR words still to be accented by 
 
 -- Full-text search over every verse: Greek as printed, Greek without accents
 -- or breathings (lowercase, final sigma as σ), the verse's lemmas, and its
--- English (both layers). Its rowid is verses.id; it keeps only the index, not
+-- English (the literal, and the readable once `reviewed`). Its rowid is verses.id; it keeps only the index, not
 -- a copy of the text, so join verses for the text:
 --   SELECT v.ref, v.greek FROM search JOIN verses v ON v.id = search.rowid
 --   WHERE search MATCH 'greek_plain: αρχη';

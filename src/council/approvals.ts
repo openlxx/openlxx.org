@@ -19,7 +19,7 @@ import { updateMember, type UpdateMemberArgs } from "./queries/admin_sql.js";
 export const MAX_REASON = 1000;
 
 /**
- * The /read/ chapters the server has looked up (src/lib/site.ts readHandler,
+ * The /read/ and /study/ chapters the server has looked up (src/lib/site.ts readHandler,
  * #123), by address: the refs each shows and its page with the accepted text,
  * or null to serve the prerendered file. In memory: the server is one process.
  */

@@ -1,14 +1,12 @@
-// A chapter's options bar (reading and study pages): which English layer to
-// show (literal, readable or both side by side) and, on the reading text, the
-// Greek alongside. They are native radios and a checkbox that the CSS
-// follows, so they work without JavaScript; the script remembers them from
-// page to page and adds the keyboard shortcuts, listed in a dialog that can
+// A study chapter's options bar: which English layer to show (literal,
+// readable or both side by side). /read/ has no controls (#161). They are
+// native radios that the CSS follows, so they work without JavaScript; the
+// script remembers the choice from page to page and adds the keyboard shortcuts, listed in a dialog that can
 // turn them off (WCAG 2.1.4). What a shortcut changes is announced.
 import { useEffect, useRef, useState } from "react";
 import type { ChapterLink } from "./page";
 
 const LAYER_KEY = "openlxx.layer";
-const GREEK_KEY = "openlxx.showGreek";
 const KEYS_KEY = "openlxx.shortcuts";
 const LAYERS = [
   { value: "literal", label: "Literal", key: "l" },
@@ -25,16 +23,13 @@ const typing = (el: EventTarget | null) =>
     (el instanceof HTMLInputElement && el.type !== "checkbox" && el.type !== "radio"));
 
 export function Options({
-  greek,
   prev,
   next,
   other,
 }: {
-  /** Offer the Greek-alongside switch (the reading text). */
-  greek?: boolean;
   prev: ChapterLink | null;
   next: ChapterLink | null;
-  /** The same chapter in the other edition: the study page from the reading text and back. */
+  /** The same chapter on /read/. */
   other: { href: string; label: string };
 }) {
   const bar = useRef<HTMLDivElement>(null);
@@ -60,8 +55,6 @@ export function Options({
       const layer = localStorage.getItem(LAYER_KEY);
       const radio = layer && input(`input[name="layer"][value="${layer}"]`);
       if (radio) radio.checked = true;
-      const box = input(".greek-toggle");
-      if (box && localStorage.getItem(GREEK_KEY) === "1") box.checked = true;
       keysOn.current = localStorage.getItem(KEYS_KEY) !== "0";
       const on = dialog.current?.querySelector<HTMLInputElement>(".keys-on");
       if (on) on.checked = keysOn.current;
@@ -79,13 +72,6 @@ export function Options({
           },
         ])
       ),
-      ...(greek && {
-        g: () => {
-          const box = input(".greek-toggle");
-          box?.click();
-          setSaid(box?.checked ? "Greek shown" : "Greek hidden");
-        },
-      }),
       ...(prev && { p: () => go(prev.href) }),
       ...(next && { n: () => go(next.href) }),
       s: () => go(other.href),
@@ -115,7 +101,6 @@ export function Options({
 
   const keys: [string, string][] = [
     ...LAYERS.map((l): [string, string] => [l.key, `${l.label} English`]),
-    ...(greek ? [["g", "Show or hide the Greek alongside"] as [string, string]] : []),
     ...(prev ? [["p", "Previous chapter"] as [string, string]] : []),
     ...(next ? [["n", "Next chapter"] as [string, string]] : []),
     ["s", other.label],
@@ -138,16 +123,6 @@ export function Options({
           </label>
         ))}
       </fieldset>
-      {greek && (
-        <label className="greek">
-          <input
-            type="checkbox"
-            className="greek-toggle"
-            onChange={(e) => remember(GREEK_KEY, e.target.checked ? "1" : "0")}
-          />
-          Show the Greek alongside
-        </label>
-      )}
       <button type="button" className="text-button" hidden={!ready} onClick={showKeys}>
         Keyboard shortcuts
       </button>

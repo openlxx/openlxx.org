@@ -19,7 +19,55 @@ import {
   type StudyWord,
 } from "./page";
 import { Options } from "./Options";
-import { Crumbs, DRAFT_NOTE, LayerHeads, LayerNote, names, VerseEnglish } from "./Reading";
+import { Crumbs, DRAFT_NOTE, names } from "./Reading";
+
+/**
+ * What the readable choice shows here, seen only while it is chosen: only
+ * approved readable English is shown (#161); where a verse has none, its
+ * literal stands in.
+ */
+export function LayerNote({
+  verses,
+}: {
+  verses: { english: string | null; readable: string | null }[];
+}) {
+  const missing = verses.filter((v) => v.english !== null && v.readable === null).length;
+  return (
+    <p className="note layer-note">
+      {missing === 0
+        ? "The readable English is the review council's accepted text."
+        : missing === verses.length
+          ? "No verse of this chapter has accepted readable English yet, so the literal is shown."
+          : "Only the verses the review council has accepted have readable English; elsewhere, the literal is shown."}
+    </p>
+  );
+}
+
+/** A verse's English: the literal, and the readable where there is one. The CSS shows the chosen layer. */
+export function VerseEnglish({
+  literal,
+  readable,
+}: {
+  literal: ReactNode;
+  readable: ReactNode | null;
+}) {
+  return (
+    <>
+      <p className={readable === null ? "en" : "en lit"}>{literal}</p>
+      {readable !== null && <p className="en rd">{readable}</p>}
+    </>
+  );
+}
+
+/** The column heads when both layers sit side by side, for a chapter with readable English. */
+export const LayerHeads = () => (
+  <div className="verse layer-heads" aria-hidden="true">
+    <div className="cols">
+      <p className="en lit">Literal</p>
+      <p className="en rd">Readable</p>
+    </div>
+  </div>
+);
 
 /** The word whose details are open: previewed on hover, pinned by a click or a key. */
 type Open = { anchor: string; n: number; pinned: boolean } | null;
@@ -65,8 +113,8 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
       <p className="note">
         Under each Greek word is the English it is translated by. Choose a word for its lemma,
         parsing, sense and audio; in a verse, the arrow keys move from word to word. The play button
-        says the verse word by word. <a href={chapter.readHref}>Read this chapter</a> as plain
-        English.
+        says the verse word by word. <a href={chapter.readHref}>Read this chapter</a> for its
+        accepted readable English alone.
       </p>
       <noscript>
         <p className="note">The word details and the audio need JavaScript.</p>
@@ -79,7 +127,7 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
       <Options
         prev={chapter.prev}
         next={chapter.next}
-        other={{ href: chapter.readHref, label: "Read this chapter as plain English" }}
+        other={{ href: chapter.readHref, label: "Read this chapter's accepted English" }}
       />
       <LayerNote verses={verses} />
       <div className="verses">

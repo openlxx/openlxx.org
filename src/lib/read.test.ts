@@ -37,7 +37,7 @@ async function serve(
 ) {
   const app = fromExpressApp(express(), { council: council as pg.Pool });
   app.get(
-    "/read/:book/:chapter/",
+    ["/read/:book/:chapter/", "/study/:book/:chapter/"],
     readHandler((page) => `rendered ${JSON.stringify(page)}`, dir)
   );
   app.use(siteHandler(dir));
@@ -49,6 +49,36 @@ async function serve(
   } finally {
     server.close();
   }
+}
+
+/**
+ * A prerendered study chapter at /study/<slug>/1/ with REF's verse, its data
+ * in chapter.json beside it (web/prerender.ts); returns the site's dir.
+ */
+function studySite(slug: string) {
+  const dir = mkdtempSync(join(tmpdir(), "study-"));
+  const href = `/study/${slug}/1/chapter.json`;
+  const page = {
+    kind: "study",
+    chapter: {
+      items: [
+        {
+          kind: "verse",
+          ref: REF,
+          readable: null,
+          draft: true,
+          readableSegments: [{ text: "Old.", ns: [1] }],
+        },
+      ],
+    },
+  };
+  mkdirSync(join(dir, "study", slug, "1"), { recursive: true });
+  writeFileSync(join(dir, href), JSON.stringify(page));
+  writeFileSync(
+    join(dir, "study", slug, "1", "index.html"),
+    `<main>prerendered</main><script>window.__PAGE__ = ${JSON.stringify({ fetch: href })};</script>`
+  );
+  return dir;
 }
 
 const readable = async (res: Response) => {
@@ -120,6 +150,34 @@ describe("readHandler", () => {
       })
   );
 
+  it.skipIf(skipWithoutCouncilDb)(
+    "renders a /study/ chapter with an accepted verse from its chapter.json (#161)",
+    () =>
+      withRollback(async (db) => {
+        const slug = `t${randomUUID()}`;
+        const dir = studySite(slug);
+        const file = readFileSync(join(dir, "study", slug, "1", "index.html"), "utf8");
+        const admin = (await createUser(db, {
+          displayName: `study-${randomUUID()}`,
+          passwordHash: "x",
+          role: "admin",
+        }))!.id;
+        await saveVersion(db, { ref: REF, text: "Accepted.", author: admin });
+        await serve(db, dir, async (base) => {
+          const url = `${base}/study/${slug}/1/`;
+          expect(await (await fetch(url)).text()).toBe(file);
+          await forceAccept(db, { ref: REF, number: 1, admin, reason: "Test." });
+          // The prerendered alignment is not the accepted text's: it is dropped.
+          expect(await readable(await fetch(url))).toEqual({
+            kind: "verse",
+            ref: REF,
+            readable: "Accepted.",
+            draft: false,
+          });
+        });
+      })
+  );
+
   it("serves the prerendered file when the council database is down", async () => {
     const slug = `t${randomUUID()}`;
     const dir = site(slug);
@@ -134,6 +192,14 @@ describe("readHandler", () => {
         readFileSync(join(dir, "read", slug, "1", "index.html"), "utf8")
       );
       expect((await fetch(`${base}/read/${slug}/2/`)).status).toBe(404);
+    });
+    const study = studySite(slug);
+    await serve(pool, study, async (base) => {
+      const res = await fetch(`${base}/study/${slug}/1/`);
+      expect(res.status).toBe(200);
+      expect(await res.text()).toBe(
+        readFileSync(join(study, "study", slug, "1", "index.html"), "utf8")
+      );
     });
     await pool.end();
   });

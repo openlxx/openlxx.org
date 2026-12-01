@@ -110,7 +110,7 @@ Published at <https://openlxx.org/>:
 | address    | what                                                                    |
 | ---------- | ----------------------------------------------------------------------- |
 | `/`        | home page: links, download, why, limits, sources                        |
-| `/read/`   | the translation as a plain reading text, `/read/<book>/<chapter>/`      |
+| `/read/`   | the translation as a plain reading text, `/read/<book>/<chapter>/`: approved readable verses only |
 | `/study/<book>/<chapter>/` | Greek and English side by side, word lookup, notes, with the chapter's word data as `chapter.json` |
 | `/concordance/` | every gloss with its reasoning                                     |
 | `/search/` | search by lemma, Greek or English                                       |
