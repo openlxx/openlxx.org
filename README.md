@@ -32,9 +32,10 @@ make check   # lint and typecheck
 ## The site
 
 The pages are React, in `web/`, built by Vite and prerendered to static HTML
-(`web/prerender.ts`), so they read completely without JavaScript; the Express
-server (`src/main.ts`) serves them from `build/web/`. The homepage's progress
-numbers are read from `data/` at build time, and the reading text (`/read/`,
+(`web/prerender.ts`) for speed and search engines; the site requires
+JavaScript (#171) for everything interactive. The Express server
+(`src/main.ts`) serves them from `build/web/`. The homepage's progress numbers
+are read from `data/` at build time, and the reading text (`/read/`,
 `/read/<book>/`, `/read/<book>/<chapter>/`) and the study edition
 (`/study/<book>/<chapter>/`, with each chapter's word data beside it as
 `chapter.json`) from the database, `build/gsb/gsb.sqlite`. The word audio is
@@ -83,7 +84,7 @@ The readable English is written and agreed by a small invited council
   book as needing another export. The exported text is plain, not aligned to
   the Greek words yet (#156). Email (#127) comes later.
 
-Every page works as plain forms without JavaScript. With it
+The review pages require JavaScript (#171). With it
 (`web/src/council.ts`, #124), selecting words in a layer offers to start a
 thread on them, the verse page's forms act in place without a page load, and
 `/review/members/` has a Copy button for a new invite or reset link.
