@@ -5,6 +5,7 @@ import { pathToFileURL } from "node:url";
 import { viewer } from "../council/accounts.js";
 import { LAYERS, type Layer } from "../council/anchors.js";
 import { approve, forceAccept, MAX_REASON, readCache } from "../council/approvals.js";
+import { markRead } from "../council/attention.js";
 import {
   listAccepted,
   listActiveMembers,
@@ -145,6 +146,7 @@ export type SearchAnswer = (
 export interface Viewer {
   readonly name: string;
   readonly admin: boolean;
+  readonly attention?: number;
 }
 
 /** Renders a page the server answers (web/src/page.ts Page) as a whole document. */
@@ -159,7 +161,11 @@ interface Ssr {
     path: string
   ) => Promise<(query: Record<string, unknown>) => Promise<{ status: number; search: unknown }>>;
   openReview: (path: string, audio: string) => Promise<ReviewPages["chapter"]>;
+  openVerseLinks: (path: string) => Promise<VerseLink>;
 }
+
+/** A verse by its ref, for Needs attention (web/review.ts); null when its book is unknown. */
+export type VerseLink = (ref: string) => { title: string; href: string } | null;
 
 /** The server bundle and its page template; nothing rendered by the server hydrates. */
 async function loadSsr(
@@ -219,9 +225,16 @@ export interface ReviewPages {
 }
 
 /** Opens the database once, read only, for the review pages. */
-export async function loadReview(ssrDir = SSR_DIR, db = GSB_DB): Promise<ReviewPages> {
+export async function loadReview(
+  ssrDir = SSR_DIR,
+  db = GSB_DB
+): Promise<ReviewPages & { verse: VerseLink }> {
   const { ssr, render } = await loadSsr(ssrDir);
-  return { chapter: await ssr.openReview(db, AUDIO_DIR), render };
+  return {
+    chapter: await ssr.openReview(db, AUDIO_DIR),
+    verse: await ssr.openVerseLinks(db),
+    render,
+  };
 }
 
 /** What a verse page shows of its versions (web/src/page.ts VersionView). */
@@ -361,7 +374,7 @@ export function reviewRoute(
                 },
               },
             },
-            viewer(res.locals.member)
+            viewer(res.locals)
           )
         );
     };
@@ -371,7 +384,12 @@ export function reviewRoute(
 
 /** GET /review/<slug>/<chapter>/ and /review/<slug>/<chapter>/<verse>/, behind councilAuth(). */
 export const reviewHandler = (pages: ReviewPages): express.RequestHandler =>
-  reviewRoute(pages, (req, _res, show) => show(askedFor(req.query)));
+  reviewRoute(pages, async (req, res, show, ref) => {
+    // A verse's page shows its threads in full: they are read (#121).
+    if (ref && res.locals.member)
+      await markRead((req as Request<Dependencies>).deps.council, res, ref);
+    await show(askedFor(req.query));
+  });
 
 /**
  * POST /review/<slug>/<chapter>/<verse>/, behind councilAuth() and

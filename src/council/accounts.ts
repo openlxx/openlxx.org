@@ -49,8 +49,21 @@ const TOO_MANY =
 
 type Account = Record<string, unknown> & { form: string };
 
-export const viewer = (member: Member | null | undefined): Viewer | null =>
-  member ? { name: member.name, admin: member.role === "admin" } : null;
+/** The header's member, with what needs them when it was counted (#121). */
+export const viewer = ({
+  member,
+  attention,
+}: {
+  readonly member?: Member | null;
+  readonly attention?: number;
+}): Viewer | null =>
+  member
+    ? {
+        name: member.name,
+        admin: member.role === "admin",
+        ...(attention !== undefined && { attention }),
+      }
+    : null;
 
 const field = (req: express.Request, name: string): string => {
   const value: unknown = (req.body as Record<string, unknown> | undefined)?.[name];
@@ -102,7 +115,7 @@ export function accountsRouter({
       .status(status)
       .set("Cache-Control", "no-store")
       .type("html")
-      .send(render({ kind: "account", account }, viewer(res.locals.member)));
+      .send(render({ kind: "account", account }, viewer(res.locals)));
   };
   // A link's token is in its address: never send it on to another site.
   const linkPage = (res: express.Response, account: Account, status = 200): void => {

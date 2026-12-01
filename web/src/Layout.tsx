@@ -1,5 +1,16 @@
 import type { ReactNode } from "react";
-import { ACCOUNT, DATA, MEMBERS, LISTEN, READ, SEARCH, SIGN_IN, STUDY, type Viewer } from "./page";
+import {
+  ACCOUNT,
+  ATTENTION,
+  DATA,
+  MEMBERS,
+  LISTEN,
+  READ,
+  SEARCH,
+  SIGN_IN,
+  STUDY,
+  type Viewer,
+} from "./page";
 import { Seal } from "./Seal";
 
 export const LINKS = {
@@ -54,6 +65,18 @@ export function Layout({ children, viewer }: { children: ReactNode; viewer?: Vie
             <li>
               <a href={LINKS.repo}>GitHub</a>
             </li>
+            {viewer ? (
+              <li>
+                <a
+                  className="attention-link"
+                  href={ATTENTION}
+                  aria-label={`Needs attention${viewer.attention === undefined ? "" : `, ${viewer.attention}`}`}
+                >
+                  Needs attention
+                  {viewer.attention ? <span className="count">{viewer.attention}</span> : null}
+                </a>
+              </li>
+            ) : null}
             {viewer?.admin ? (
               <li>
                 <a href={MEMBERS}>Members</a>

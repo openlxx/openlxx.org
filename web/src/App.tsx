@@ -1,4 +1,5 @@
 import { ACCOUNT_TITLES, AccountPage } from "./Account";
+import { AttentionPage } from "./Attention";
 import { ConcordanceIndex, LemmaPage } from "./Concordance";
 import { Home } from "./Home";
 import { DataPage } from "./Data";
@@ -38,6 +39,8 @@ export function App({ page, viewer }: { page: Page; viewer?: Viewer | null }) {
         <ReviewPage review={page.review} />
       ) : page.kind === "members" ? (
         <MembersPage members={page.members} />
+      ) : page.kind === "attention" ? (
+        <AttentionPage attention={page.attention} />
       ) : (
         <SearchPage search={page.search} />
       )}
@@ -129,6 +132,11 @@ export function head(page: Page): { title: string; description: string } {
       return {
         title: `Members: ${site}`,
         description: "The review council's members and invites, for admins.",
+      };
+    case "attention":
+      return {
+        title: `Needs attention: ${site}`,
+        description: "New replies in your threads and the verses waiting for your approval.",
       };
     case "search":
       return {
