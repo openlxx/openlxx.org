@@ -880,7 +880,13 @@ export function checkChapter(
                 ]
           )
         ),
-        ...readable.flatMap((s) => ambiguity("readable", s)),
+        // A segment with no refs may be English the export left unaligned
+        // (#156): its names are counted against the literal layer, as in a
+        // plain-string readable layer.
+        ...readable.flatMap((s) => (segmentRefs(s).length ? ambiguity("readable", s) : [])),
+        ...(readable.some((s) => !segmentRefs(s).length)
+          ? readableAmbiguity(segmentsText(readable))
+          : []),
         ...avoidErrors(segmentsText(readable)),
       ];
     }

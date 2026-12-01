@@ -415,6 +415,17 @@ describe("checkChapter", () => {
         literal: goodLiteral,
         readable: "This name was in the beginning with God.",
       });
+      // An unaligned segment (#156) is checked like a plain-string readable layer.
+      expectOk({
+        status: "draft",
+        literal: goodLiteral,
+        readable: [["This one was"], ["in the beginning with God.", 3, 4, 5, 6, 7]],
+      });
+      expectProblem('readable layer says "Adam" 1 time', {
+        status: "draft",
+        literal: goodLiteral,
+        readable: [["Adam was"], ["in the beginning with God.", 3, 4, 5, 6, 7]],
+      });
     });
 
     it("2a. takes a name spelled like an ordinary gloss word for that word when it opens the segment", () => {

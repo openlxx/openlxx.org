@@ -40,7 +40,7 @@ Verse keys:
 | `status: draft`                           | required; `draft` (agent) or `reviewed` (exported from the council)       |
 | `literal: [seg-or-clause, ...]`           | the hyper-literal layer; required unless `data/literal/` generates the chapter |
 | `readable: "text"`                        | required; the readable layer as plain text ...                            |
-| `readable: [seg, ...]`                    | ... or aligned like the literal layer (word numbers only checked to exist) |
+| `readable: [seg, ...]`                    | ... or aligned like the literal layer (word numbers only checked to exist); a segment with no refs may be unaligned English |
 | `untranslated: [{word: N, why: "..."}]`   | Greek words deliberately left out of the literal layer                    |
 | `notes: ["markdown", ...]`                | verse notes; `{word: N, note: "markdown"}` is a note on Greek word N      |
 
@@ -106,6 +106,12 @@ either piece highlights both and the Greek word.
 A `{cont: N}` takes no sense or lemma (it shares its word's). It must come
 after the word's own segment, and a segment cannot both own and continue a
 word. The aligned readable layer may use `{cont: N}` the same way.
+
+The export from the council (`npm run council:export`, #156) aligns the
+readable layer only where the council kept a literal segment's English whole
+(case and punctuation aside): such a run takes that segment's refs. Everything
+else it changed, added or moved is a segment with no refs and no brackets,
+English the export left unaligned to the Greek.
 
 ### Adding a sense to a lemma
 
@@ -205,8 +211,10 @@ whenever the owner rejects a word for the readable layer.
     this/that/these/those is an error;
   - a name (a capitalized gloss of a sense named `name`, or "God"/"Lord") in
     a segment none of whose Greek words has that lemma is an error, supplied
-    or not;
-  - a plain-string readable layer may not use a name more often than the
+    or not (in the readable layer, a segment with no refs is checked as in
+    the next point instead);
+  - a plain-string readable layer, or one with a segment with no refs, may
+    not use a name more often than the
     literal layer; when the literal layer renders a demonstrative with
     this/that/these/those and the readable layer has none of those words, a
     **warning** is printed (it does not fail);
