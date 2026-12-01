@@ -137,11 +137,13 @@ in memory. The full deploy story is in [README.md](README.md#deployment).
 
 ## The site
 
-Routes: `/` home, `/read/<book>/<chapter>/` the reading text (prerendered;
-the server renders a chapter again when the council has accepted a verse in
-it), `/study/<book>/<chapter>/` the Greek beside the English (with
-`chapter.json`), `/concordance/`, `/search/` (server-rendered), `/listen/`,
-`/data/` (the database download).
+Routes: `/` home, `/read/<book>/<chapter>/` the reading text (approved
+readable verses only, no controls, #161), `/study/<book>/<chapter>/` the
+Greek beside the literal and the approved readable English, with the layer
+options and shortcuts (and `chapter.json`; both are prerendered, and the
+server renders a chapter again when the council has accepted a verse in it),
+`/concordance/`, `/search/` (server-rendered), `/listen/`, `/data/` (the
+database download).
 
 The council's pages, all server-rendered under `/review/` (text from
 `gsb.sqlite`, council state from Postgres):

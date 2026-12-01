@@ -1,6 +1,7 @@
 // The reading text's pages from the database (build/gsb/gsb.sqlite): the
-// Old Testament books and every transcribed chapter, with the literal and
-// readable English beside the Greek. Run at build time by web/prerender.ts.
+// Old Testament books and every transcribed chapter, with the literal English
+// and the approved readable English beside the Greek. Run at build time by
+// web/prerender.ts.
 import * as sqlite from "sqlite";
 import sqlite3 from "sqlite3";
 import {
@@ -48,6 +49,11 @@ export const VERSE_ROWS = `SELECT v.ref, v.book, CAST(v.chapter AS TEXT) AS chap
   LEFT JOIN translation t ON t.ref = v.ref AND t.layer = 'literal'
   LEFT JOIN translation r ON r.ref = v.ref AND r.layer = 'readable'`;
 
+/**
+ * The public pages' books and chapters (#161): a verse's readable English only
+ * where it is approved (exported `reviewed`, #126). Drafts live on /review/,
+ * which reads the rows itself (web/review.ts).
+ */
 export async function readReading(path: string): Promise<{ books: Book[]; chapters: Chapter[] }> {
   const db = await sqlite.open({
     filename: path,
@@ -57,7 +63,10 @@ export async function readReading(path: string): Promise<{ books: Book[]; chapte
   try {
     const bookRows = await db.all<BookRow[]>(BOOK_ROWS);
     const verseRows = await db.all<VerseRow[]>(`${VERSE_ROWS} ORDER BY v.id`);
-    return assemble(bookRows, verseRows);
+    return assemble(
+      bookRows,
+      verseRows.map((v) => (v.status === "reviewed" ? v : { ...v, readable: null }))
+    );
   } finally {
     await db.close();
   }

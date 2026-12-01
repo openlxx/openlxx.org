@@ -99,7 +99,7 @@ notes cite beads from the project's first home, jamesaorson/ursinia
     of a verse, discuss them and approve them on `/review/`. A version is
     accepted when every active member approves it, or when an admin accepts it
     with a public reason. The council database (Postgres) holds what is
-    accepted, and `/read/` shows an accepted verse at once. The repo receives
+    accepted, and `/read/` and `/study/` show an accepted verse at once. The repo receives
     the accepted text by export once a whole book is accepted (#126:
     `npm run council:export -- <book>`, run by the owner). So never set `status: reviewed` on a readable verse by hand, and
     never copy council text into `data/` by hand: that is the export's job.
@@ -161,7 +161,11 @@ notes cite beads from the project's first home, jamesaorson/ursinia
     write it in `data/`.
 18. *(Set aside while the project is Septuagint only.)*
 19. **Site structure.** The site's reading text (`/read/`) is a plain reading
-    text. The parallel Greek / research page lives at its own address
+    text: approved readable verses only, with no controls (owner,
+    2026-12-01, #161). A verse not yet approved shows its number and a
+    marker linking to it on `/study/` and `/review/`. `/study/` keeps the
+    literal, readable and Greek views, but its readable layer too shows only
+    approved verses; draft readable text appears only on `/review/`. The parallel Greek / research page lives at its own address
     (`/study/`), linked from the top.
 20. **SQLite is the single source of truth for publication.** One SQLite
     database holds everything: Greek text, both verse numberings, lemmas,
@@ -175,9 +179,9 @@ notes cite beads from the project's first home, jamesaorson/ursinia
     **The council's state is the one exception** (#89, 2026-11-30): versions,
     approvals, acceptances and threads live in the council's Postgres
     database, not in SQLite or git. The `/review/` pages read it, and `/read/`
-    shows a verse the council has accepted straight from it. `/study/`,
-    `chapter.json`, `/search/` and the download keep the text built from git
-    until the book is exported (#126).
+    and `/study/` (#161) show a verse the council has accepted straight from
+    it. `chapter.json`, `/search/` and the download keep the text built from
+    git until the book is exported (#126).
 
 ## How to work
 

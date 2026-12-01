@@ -909,7 +909,8 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
           ws.map((w) => w.text).join(" "),
           ws.map((w) => foldKey(w.text)).join(" "),
           lemmas.join(" "),
-          t ? t.literal + " " + t.readable : "",
+          // The readable layer only once approved (#161): drafts are not searched.
+          t ? t.literal + " " + (t.readableStatus === "reviewed" ? t.readable : "") : "",
         ];
       })
     );

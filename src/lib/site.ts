@@ -56,15 +56,19 @@ export function siteHandler(dir: string = WEB_DIR): express.RequestHandler {
   });
 }
 
-/** A /read/ chapter page as prerendered (web/src/page.ts Chapter), as much of it as the server changes. */
+/**
+ * A /read/ or /study/ chapter page as prerendered (web/src/page.ts Chapter
+ * and StudyChapter), as much of it as the server changes.
+ */
 interface ChapterPage {
-  readonly kind: "chapter";
+  readonly kind: "chapter" | "study";
   readonly chapter: {
     readonly items: readonly {
       readonly kind: string;
       readonly ref?: string;
       readonly readable?: string | null;
       readonly draft?: boolean;
+      readonly readableSegments?: unknown;
     }[];
   };
 }
@@ -72,13 +76,14 @@ interface ChapterPage {
 /** The page data a prerendered page embeds for hydration (web/src/entry-server.tsx pageHtml). */
 const EMBEDDED = /<script>window\.__PAGE__ = (.*);<\/script>/;
 
-/** How long /read/ serves the prerendered pages after the council database fails, before asking it again. */
+/** How long /read/ and /study/ serve the prerendered pages after the council database fails, before asking it again. */
 const RETRY_MS = 60_000;
 
 /**
- * GET /read/<slug>/<chapter>/ (#123): a chapter with accepted verses is
- * rendered with each one's accepted text as its readable English, from the
- * prerendered page's own data, so the rest is what it shows today. Any other
+ * GET /read/<slug>/<chapter>/ (#123) and /study/<slug>/<chapter>/ (#161): a
+ * chapter with accepted verses is rendered with each one's accepted text as
+ * its readable English, from the prerendered page's own data (a study page's
+ * chapter.json), so the rest is what it shows today. Any other
  * chapter, one whose prerendered page already shows every accepted text as
  * reviewed (its book exported, #126), and every chapter while the council
  * database is down, falls through to the prerendered file. Looked up once per chapter (readCache),
@@ -107,8 +112,15 @@ function lookUp(
 ) {
   const file = join(dir, key, "index.html");
   const json = key.endsWith("/") && existsSync(file) && EMBEDDED.exec(readFileSync(file, "utf8"));
-  const page = json ? (JSON.parse(json[1]!) as ChapterPage | null) : null;
-  if (page?.kind !== "chapter") return null;
+  const embedded = json ? (JSON.parse(json[1]!) as ChapterPage | { fetch: string } | null) : null;
+  // A study page fetches its data (web/prerender.ts): read it from beside the page.
+  const page =
+    embedded && "fetch" in embedded
+      ? existsSync(join(dir, embedded.fetch))
+        ? (JSON.parse(readFileSync(join(dir, embedded.fetch), "utf8")) as ChapterPage)
+        : null
+      : embedded;
+  if (page?.kind !== "chapter" && page?.kind !== "study") return null;
   const refs = new Set(page.chapter.items.flatMap((i) => (i.ref ? [i.ref] : [])));
   const accepted = async () => {
     const rows = await listAccepted(council, { refs: [...refs] });
@@ -125,14 +137,17 @@ function lookUp(
       ...page,
       chapter: {
         ...page.chapter,
+        // The accepted text is not aligned to the Greek words (#156) until exported.
         items: page.chapter.items.map((i) =>
-          i.ref && text.has(i.ref) ? { ...i, readable: text.get(i.ref), draft: false } : i
+          i.ref && text.has(i.ref)
+            ? { ...i, readable: text.get(i.ref), draft: false, readableSegments: undefined }
+            : i
         ),
       },
     });
   };
   const html: Promise<string | null> = accepted().catch((error: Error) => {
-    console.error(`/read/ serves the prerendered ${key}: ${error.message}`);
+    console.error(`The server serves the prerendered ${key}: ${error.message}`);
     setTimeout(() => readCache.get(key)?.html === html && readCache.delete(key), RETRY_MS).unref();
     return null;
   });
@@ -141,7 +156,11 @@ function lookUp(
   return entry;
 }
 
-/** Loads the server bundle for readHandler: pages render as prerendered, embedding their data to hydrate. */
+/**
+ * Loads the server bundle for readHandler: pages render as prerendered,
+ * embedding their data to hydrate (a study page's too, as its chapter.json is
+ * the prerendered text).
+ */
 export async function loadRead(ssrDir = SSR_DIR, dir = WEB_DIR): Promise<express.RequestHandler> {
   const { ssr, template } = await loadSsr(ssrDir);
   return readHandler((page) => ssr.pageHtml(template, page, page), dir);

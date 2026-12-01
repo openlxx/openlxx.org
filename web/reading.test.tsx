@@ -14,39 +14,42 @@ describe("the reading text from the database", () => {
     reading = await readReading(DB);
   });
 
-  it("renders Genesis 1's verses, English and Greek", () => {
+  it("renders Genesis 1's verses, with no draft readable English and no controls (#161)", () => {
     const chapter = reading.chapters.find((c) => c.title === "Genesis 1")!;
-    const html = renderToString(<App page={{ kind: "chapter", chapter }} />);
+    // Genesis 1's readable layer is a draft: the public pages never show it.
+    expect(chapter.items.every((i) => i.kind !== "verse" || i.readable === null)).toBe(true);
+    const html = renderToString(<App page={{ kind: "chapter", chapter }} />).replace(
+      /<!-- -->/g,
+      ""
+    );
     for (let v = 1; v <= 31; v++) expect(html).toContain(`id="genesis-1-${v}"`);
-    expect(html).toContain("In beginning God made the heaven and the earth.");
-    expect(html).toContain('lang="grc">ΕΝ ΑΡΧΗ ἐποίησεν');
+    expect(html).not.toContain("In the beginning God made");
+    // Nor the literal, nor the Greek: those are on /study/.
+    expect(html).not.toContain("In beginning God made");
+    expect(html).not.toContain('lang="grc">ΕΝ ΑΡΧΗ');
+    expect(html).not.toContain('name="layer"');
+    expect(html).not.toContain("Keyboard shortcuts");
+    expect(html).not.toContain("Show the Greek alongside");
+    expect(html).toContain("No verse of this chapter has accepted readable English yet.");
+    expect(html).toContain(
+      '<p class="en missing">Not yet translated · <a href="/study/genesis/1/#genesis-1-3">Study<span class="visually-hidden"> verse 3</span></a> · <a href="/review/genesis/1/3/">Review<span class="visually-hidden"> verse 3</span></a></p>'
+    );
     expect(chapter.prev).toBeNull();
     expect(chapter.next?.href).toBe("/read/genesis/2/");
     expect(html).toContain('<a href="/review/genesis/1/">See the council&#x27;s review</a>');
     expect(html).toContain('<a href="/review/">Review</a>');
   });
 
-  it("renders both English layers, or a note where the readable isn't done", () => {
-    const render = (title: string) =>
-      renderToString(
-        <App
-          page={{ kind: "chapter", chapter: reading.chapters.find((c) => c.title === title)! }}
-        />
-      );
-    const genesis1 = render("Genesis 1");
-    expect(genesis1).toContain(
-      '<p class="en lit">In beginning God made the heaven and the earth.</p>'
+  it("shows an approved verse's readable English, and marks the rest", () => {
+    const chapter = reading.chapters.find((c) => c.title === "Genesis 1")!;
+    const items = chapter.items.map((i, n) =>
+      n === 0 && i.kind === "verse" ? { ...i, readable: "Approved.", draft: false } : i
     );
-    expect(genesis1).toContain(
-      '<p class="en rd">In the beginning God made the heaven and the earth.</p>'
-    );
-    expect(genesis1).toContain('name="layer" value="both"');
-    expect(genesis1).not.toContain("isn&#x27;t done yet");
-    const genesis4 = render("Genesis 4");
-    expect(genesis4).not.toContain('class="en rd"');
-    expect(genesis4).toContain(
-      '<p class="note layer-note">The readable English isn&#x27;t done yet for this chapter, so the literal is shown.</p>'
-    );
+    const html = renderToString(<App page={{ kind: "chapter", chapter: { ...chapter, items } }} />);
+    expect(html).toContain('<p class="en">Approved.</p>');
+    expect(html).toContain("Only the readable English the review council has accepted");
+    expect(html).not.toContain("No verse of this chapter");
+    expect(html).toContain('href="/study/genesis/1/#genesis-1-2"');
   });
 
   it("keeps Esther's lettered chapters in Swete's order", () => {

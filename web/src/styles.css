@@ -543,7 +543,7 @@ tbody tr:last-child td {
   }
 }
 
-/* A chapter's options bar: the English layer, the Greek, the shortcuts. */
+/* A study chapter's options bar: the English layer and the shortcuts. */
 .options {
   display: flex;
   flex-wrap: wrap;
@@ -641,8 +641,7 @@ kbd {
   text-align: center;
 }
 
-/* One verse per row: its number, the English, and the Greek, which is shown
-   only when the switch is on (or when the verse has no English yet). */
+/* One verse per row: its number and its English. */
 .verses {
   margin-block: var(--space-2) var(--space-4);
 }
@@ -677,33 +676,12 @@ kbd {
 .verse:target {
   background: var(--surface);
 }
-.verse .gr {
-  display: none;
-  grid-column: 2;
-}
-.verse .gr.shown,
-.chapter:has(.greek-toggle:checked) .verse .gr {
-  display: block;
-}
 .en.missing {
   font-style: italic;
   color: var(--text-secondary);
 }
-.chapter:has(.greek-toggle:checked) {
-  max-width: 72rem;
-}
 .chapter .note {
   max-width: var(--measure);
-}
-@media (min-width: 48rem) {
-  .chapter:has(.greek-toggle:checked) .verse {
-    grid-template-columns: 2.75rem minmax(0, 1fr) minmax(0, 1fr);
-    column-gap: var(--space-3);
-    margin-bottom: 0.75rem;
-  }
-  .chapter:has(.greek-toggle:checked) .verse .gr {
-    grid-column: 3;
-  }
 }
 
 /* The English layers: the literal by default, the readable or both side by
@@ -742,14 +720,6 @@ kbd {
   .chapter:has(input[name="layer"][value="both"]:checked) {
     max-width: 72rem;
   }
-  .chapter:has(input[name="layer"][value="both"]:checked):not(.study) .verse {
-    grid-template-columns: 2.75rem minmax(0, 1fr) minmax(0, 1fr);
-    column-gap: var(--space-3);
-    margin-bottom: 0.75rem;
-  }
-  .chapter:has(input[name="layer"][value="both"]:checked):not(.study) .verse .gr {
-    grid-column: 2 / -1;
-  }
   .chapter:has(input[name="layer"][value="both"]:checked) .vbody,
   .layer-heads .cols {
     display: grid;
@@ -758,18 +728,6 @@ kbd {
   }
   .chapter:has(input[name="layer"][value="both"]:checked) .vbody > :not(.en) {
     grid-column: 1 / -1;
-  }
-}
-/* Both and the Greek on a wide screen: three columns. */
-@media (min-width: 64rem) {
-  .chapter:has(input[name="layer"][value="both"]:checked):has(.greek-toggle:checked) .verse {
-    grid-template-columns: 2.75rem repeat(3, minmax(0, 1fr));
-  }
-  .chapter:has(input[name="layer"][value="both"]:checked):has(.greek-toggle:checked) .verse .gr {
-    grid-column: 4;
-  }
-  .chapter:has(.greek-toggle:checked) .layer-heads .cols {
-    grid-column: 2 / 4;
   }
 }
 
@@ -1286,18 +1244,8 @@ mark {
   }
 }
 
-/* Poetry (Psalms): the Greek in Swete's printed lines, the second stich
-   indented and a long line's turn hanging under it; a psalm's title set
-   apart in italics, its English too where the whole verse is title. */
-.gr .ln {
-  display: block;
-  padding-inline-start: var(--space-3);
-  text-indent: calc(-1 * var(--space-3));
-}
-.gr .ln.s1 {
-  padding-inline-start: calc(2 * var(--space-3));
-}
-.gr .ln.t,
+/* Poetry (Psalms): a psalm's title set apart in italics, its English too
+   where the whole verse is title. */
 .words .l-t .g,
 .verse.title .en {
   font-style: italic;

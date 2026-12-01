@@ -58,8 +58,32 @@ describe("the study edition from the database", () => {
     expect(html).toContain("The word details and the audio need JavaScript.");
   });
 
-  it("cuts an aligned readable verse into segments, leaving unaligned English plain", () => {
-    const [v1, v2] = genesis1.items as StudyVerse[];
+  it("shows the literal and the layer options, but no draft readable English (#161)", () => {
+    const html = renderToString(<App page={{ kind: "study", chapter: genesis1 }} />);
+    expect(html).toContain('<span class="seg">made</span>');
+    expect(html).toContain('name="layer" value="both"');
+    expect(html).not.toContain('class="en rd"');
+    expect(html).not.toContain("In the beginning God made");
+    expect(html).not.toContain("greek-toggle");
+  });
+
+  it("cuts an aligned readable verse into segments, leaving unaligned English plain", async () => {
+    // Genesis 1's readable is a draft, left out of the public pages: approve two verses here.
+    const { chapters } = await readReading(DB);
+    const chapter = chapters.find((c) => c.title === "Genesis 1")!;
+    const approved = [
+      "In the beginning God made the heaven and the earth.",
+      "And the earth was unseen and unformed.",
+    ];
+    const [study] = await readStudy(DB, [
+      {
+        ...chapter,
+        items: chapter.items.map((i, n) =>
+          n < 2 && i.kind === "verse" ? { ...i, readable: approved[n], draft: false } : i
+        ),
+      },
+    ]);
+    const [v1, v2] = study.items as StudyVerse[];
     expect(v1.readableSegments).toEqual([
       { text: "In the beginning", ns: [1, 2] },
       { text: "God", ns: [4, 5] },
@@ -72,9 +96,9 @@ describe("the study edition from the database", () => {
     expect(v2.readableSegments).toBeUndefined();
     const items = [
       { ...v1, readableSegments: [...v1.readableSegments!, { text: "Amen.", ns: [] }] },
-      ...genesis1.items.slice(1),
+      ...study.items.slice(1),
     ];
-    const html = renderToString(<App page={{ kind: "study", chapter: { ...genesis1, items } }} />);
+    const html = renderToString(<App page={{ kind: "study", chapter: { ...study, items } }} />);
     expect(html).toContain('<p class="en rd"><span class="seg">In the beginning</span> ');
     expect(html).toContain('<span class="seg">the earth.</span> <!-- -->Amen.</p>');
     // A plain-string readable verse prints as before.

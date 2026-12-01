@@ -1,9 +1,8 @@
 // The reading text: the book index (/read/), a book's chapters
-// (/read/<slug>/) and a chapter (/read/<slug>/<chapter>/). The English reads
-// without JavaScript; the Greek-alongside switch is a checkbox the CSS
-// follows, and the script only remembers it from page to page.
-import type { ReactNode } from "react";
-import { Options } from "./Options";
+// (/read/<slug>/) and a chapter (/read/<slug>/<chapter>/). The reading text
+// is the finished translation only (#161): a verse's readable English once it
+// is approved, and otherwise a marker pointing to /study/ and /review/. No
+// controls: the layers and the Greek are on /study/.
 import {
   CONCORDANCE,
   isTitle,
@@ -14,7 +13,6 @@ import {
   type Book,
   type Chapter,
   type ChapterLink,
-  type Line,
 } from "./page";
 
 export function Crumbs({
@@ -55,6 +53,15 @@ export const DRAFT_NOTE = (
   </>
 );
 
+/** What /read/ shows, and where the rest is. */
+const READ_NOTE = (
+  <>
+    Only the readable English the review council has accepted is shown here. The Greek and the
+    literal English of every verse are on <a href={STUDY}>Study</a>. See the{" "}
+    <a href="/#limits">limits</a>.
+  </>
+);
+
 export function BookIndex({ books, study }: { books: Book[]; study?: boolean }) {
   return (
     <div className="reading">
@@ -74,11 +81,11 @@ export function BookIndex({ books, study }: { books: Book[]; study?: boolean }) 
           <h1>Read the Greek Source Bible</h1>
           <p className="lede">
             The Septuagint, the Greek Old Testament, in English, from our own transcription of
-            Swete's edition. Each chapter can show the Greek alongside.
+            Swete's edition.
           </p>
         </>
       )}
-      <p className="note">{DRAFT_NOTE}</p>
+      <p className="note">{study ? DRAFT_NOTE : READ_NOTE}</p>
       <ol className="books">
         {books.map((b) => (
           <li key={b.slug}>
@@ -132,92 +139,28 @@ export const names = (links: ChapterLink[]) =>
     </span>
   ));
 
-/**
- * What the readable choice shows here, seen only while it is chosen: where a
- * verse has no readable English yet, its literal stands in.
- */
-export function LayerNote({
-  verses,
-}: {
-  verses: { english: string | null; readable: string | null }[];
-}) {
-  const missing = verses.filter((v) => v.english !== null && v.readable === null).length;
-  return (
-    <p className="note layer-note">
-      {missing === 0
-        ? "The readable English is an early draft, not yet reviewed."
-        : missing === verses.length
-          ? "The readable English isn't done yet for this chapter, so the literal is shown."
-          : "The readable English isn't done yet for every verse of this chapter; where it's missing, the literal is shown."}
-    </p>
-  );
-}
-
-/** A verse's English: the literal, and the readable where there is one. The CSS shows the chosen layer. */
-export function VerseEnglish({
-  literal,
-  readable,
-}: {
-  literal: ReactNode;
-  readable: ReactNode | null;
-}) {
-  return (
-    <>
-      <p className={readable === null ? "en" : "en lit"}>{literal}</p>
-      {readable !== null && <p className="en rd">{readable}</p>}
-    </>
-  );
-}
-
-/** The column heads when both layers sit side by side, for a chapter with readable English. */
-export const LayerHeads = () => (
-  <div className="verse layer-heads" aria-hidden="true">
-    <div className="cols">
-      <p className="en lit">Literal</p>
-      <p className="en rd">Readable</p>
-    </div>
-  </div>
-);
-
-/** A verse's Greek set in its printed lines (GREEK's words are joined by single spaces). */
-export function GreekLines({ greek, lines }: { greek: string; lines: Line[] }) {
-  const words = greek.split(" ");
-  return lines.map((l, i) => (
-    <span key={l.n} className={`ln ${l.kind.toLowerCase()}`}>
-      {i > 0 && " "}
-      {words.slice(l.n - 1, lines[i + 1] ? lines[i + 1].n - 1 : undefined).join(" ")}
-    </span>
-  ));
-}
-
 export function ChapterPage({ chapter }: { chapter: Chapter }) {
   const verses = chapter.items.filter((i) => i.kind === "verse");
+  const { slug } = chapter.book;
+  const study = studyHref(slug, chapter.label);
   return (
     <article className="chapter">
       <Crumbs book={chapter.book} />
       <h1>{chapter.title}</h1>
-      {verses.every((v) => v.english === null) ? (
-        <p className="note">Not yet translated: the Greek alone is shown.</p>
+      {verses.every((v) => v.readable === null) ? (
+        <p className="note">
+          No verse of this chapter has accepted readable English yet.{" "}
+          <a href={study}>Study this chapter</a> for its Greek and literal English.
+        </p>
       ) : (
-        <p className="note">{DRAFT_NOTE}</p>
+        <p className="note">{READ_NOTE}</p>
       )}
       <p className="edition">
-        <a href={studyHref(chapter.book.slug, chapter.label)}>Study this chapter word by word</a>
+        <a href={study}>Study this chapter word by word</a>
         {" · "}
-        <a href={reviewHref(chapter.book.slug, chapter.label)}>See the council's review</a>
+        <a href={reviewHref(slug, chapter.label)}>See the council's review</a>
       </p>
-      <Options
-        greek
-        prev={chapter.prev}
-        next={chapter.next}
-        other={{
-          href: studyHref(chapter.book.slug, chapter.label),
-          label: "Study this chapter word by word",
-        }}
-      />
-      <LayerNote verses={verses} />
       <div className="verses">
-        {verses.some((v) => v.readable !== null) && <LayerHeads />}
         {chapter.items.map((item, i) =>
           item.kind === "verse" ? (
             <div
@@ -228,14 +171,20 @@ export function ChapterPage({ chapter }: { chapter: Chapter }) {
               <a className="vn" href={`#${item.anchor}`} aria-label={`Verse ${item.verse}`}>
                 {item.verse}
               </a>
-              {item.english === null ? (
-                <p className="en missing">Not yet translated.</p>
+              {item.readable === null ? (
+                <p className="en missing">
+                  Not yet translated ·{" "}
+                  <a href={`${study}#${item.anchor}`}>
+                    Study<span className="visually-hidden"> verse {item.verse}</span>
+                  </a>{" "}
+                  ·{" "}
+                  <a href={reviewHref(slug, chapter.label, item.verse)}>
+                    Review<span className="visually-hidden"> verse {item.verse}</span>
+                  </a>
+                </p>
               ) : (
-                <VerseEnglish literal={item.english} readable={item.readable} />
+                <p className="en">{item.readable}</p>
               )}
-              <p className={item.english === null ? "gr shown" : "gr"} lang="grc">
-                {item.lines ? <GreekLines greek={item.greek} lines={item.lines} /> : item.greek}
-              </p>
             </div>
           ) : (
             <p className="interruption" key={i}>
