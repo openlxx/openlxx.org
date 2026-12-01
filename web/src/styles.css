@@ -1521,3 +1521,87 @@ mark {
   font-family: var(--sans);
   color: var(--text-secondary);
 }
+
+/* A verse's readable versions (#118): the edit form, the history, one
+   version opened and two compared. */
+.versions {
+  max-width: var(--measure);
+}
+.account-form.version-form {
+  max-width: var(--measure);
+}
+.version-form textarea,
+.compare-form select {
+  min-height: 2.75rem;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.375rem;
+  background: var(--page);
+  color: var(--text);
+  font: inherit;
+}
+.version-form textarea {
+  display: block;
+  width: 100%;
+  resize: vertical;
+}
+.notice {
+  margin-block: var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  border-left: 3px solid var(--rule);
+  background: var(--surface);
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+}
+.version {
+  margin-block: var(--space-3);
+  padding: var(--space-2);
+  border: 1px solid var(--hairline);
+  border-radius: 0.375rem;
+}
+.version h3 {
+  margin-top: 0;
+}
+.version-text {
+  margin: 0;
+  white-space: pre-line;
+}
+.diff del {
+  color: var(--text-secondary);
+  text-decoration-thickness: 1px;
+}
+.diff ins {
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+.history {
+  padding-inline-start: 0;
+  list-style: none;
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+}
+.history li {
+  padding-block: 0.25rem;
+}
+.history a {
+  display: inline-block;
+  min-height: 1.5rem;
+}
+.compare-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-2);
+  font-family: var(--sans);
+}
+.compare-form label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.compare-form .button {
+  background: var(--page);
+  cursor: pointer;
+}

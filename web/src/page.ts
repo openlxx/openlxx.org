@@ -26,6 +26,8 @@ export interface Book {
 
 export interface Verse {
   kind: "verse";
+  /** "gen.1.1", as in data/ and gsb.sqlite; the council's tables key on it. */
+  ref: string;
   /** The element id, as on the old pages: "genesis-1-1", "esther-a-1". */
   anchor: string;
   verse: string;
@@ -105,6 +107,7 @@ export interface Lemma {
 
 export interface StudyVerse {
   kind: "verse";
+  ref: string;
   anchor: string;
   verse: string;
   english: string | null;
@@ -291,7 +294,40 @@ export const MIN_PASSWORD = 12;
 export interface Council {
   /** Active members, admins included. */
   members: number;
+  /** Each verse's readable versions by ref ("gen.1.1"), oldest first; a verse with none is absent. */
+  versions: Record<string, Version[]>;
+  /** The signed-in member's CSRF token: only with it does a verse's page show the edit form. */
+  csrf?: string;
+  /** On a verse's page, what its address asks for and what the last save did. */
+  view?: VersionView;
 }
+
+/** A readable version (#118): never changed once saved. */
+export interface Version {
+  /** v1, v2, ... within the verse. */
+  number: number;
+  text: string;
+  /** The author's display name. */
+  author: string;
+  /** When it was saved, ISO 8601. */
+  at: string;
+}
+
+export interface VersionView {
+  /** ?v=: the version opened to read. */
+  open?: number;
+  /** ?from=&to=: two versions compared. */
+  compare?: [number, number];
+  /** After a save: the version made, and the one the member started from. */
+  saved?: { number: number; base: number };
+  /** After a save of the newest version's own text: nothing was saved. */
+  unchanged?: number;
+  /** A save that was refused, shown again with what was typed. */
+  draft?: { text: string; base: number; error: string };
+}
+
+/** A version's text is at most this long; mirrors db/migrations (versions). */
+export const MAX_VERSION = 2000;
 
 /**
  * A review page: the chapter drawn as the study edition draws it, and the

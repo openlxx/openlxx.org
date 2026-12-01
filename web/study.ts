@@ -218,6 +218,7 @@ export function assembleStudy(
       });
       const verse: StudyVerse = {
         kind: "verse",
+        ref: item.ref,
         anchor: item.anchor,
         verse: item.verse,
         english: item.english,

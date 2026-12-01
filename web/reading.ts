@@ -23,6 +23,8 @@ export interface BookRow {
 }
 
 export interface VerseRow {
+  /** 'gen.1.1': the council's tables key on it. */
+  ref: string;
   book: string;
   chapter: string;
   verse: string;
@@ -39,7 +41,7 @@ export const BOOK_ROWS =
   "SELECT id, slug, english, greek, role, notes FROM books WHERE testament = 'OT' ORDER BY ord";
 
 /** The verse rows assemble() takes, without their WHERE and ORDER BY. */
-export const VERSE_ROWS = `SELECT v.book, CAST(v.chapter AS TEXT) AS chapter, v.verse, v.greek, t.text AS english, r.text AS readable, t.status,
+export const VERSE_ROWS = `SELECT v.ref, v.book, CAST(v.chapter AS TEXT) AS chapter, v.verse, v.greek, t.text AS english, r.text AS readable, t.status,
        (SELECT group_concat(l.n || ' ' || l.kind, ',') FROM verse_lines l WHERE l.ref = v.ref) AS lines
   FROM verses v
   JOIN books b ON b.id = v.book AND b.testament = 'OT'
@@ -89,6 +91,7 @@ export function assemble(
       own.set(v.chapter, items);
       items.push({
         kind: "verse",
+        ref: v.ref,
         anchor: `${b.slug}-${v.chapter.toLowerCase()}-${v.verse}`,
         verse: v.verse,
         greek: v.greek,
