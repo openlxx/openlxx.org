@@ -306,10 +306,13 @@ function VerseView({
 export function GreekWords({
   verse,
   onKeyDown,
+  layer,
   word = (_w, _i, text) => <span className="w">{text}</span>,
 }: {
   verse: Pick<StudyVerse, "words" | "lines">;
   onKeyDown?: (e: KeyboardEvent) => void;
+  /** The council's layer name (data-layer), for selecting a range of words (council.ts). */
+  layer?: string;
   word?: (w: StudyWord, i: number, text: ReactNode) => ReactNode;
 }) {
   const { words } = verse;
@@ -320,7 +323,7 @@ export function GreekWords({
     []
   );
   return (
-    <div className="words" lang="grc" onKeyDown={onKeyDown}>
+    <div className="words" lang="grc" data-layer={layer} onKeyDown={onKeyDown}>
       {words.map((w, i) => (
         <Fragment key={w.n}>
           {i > 0 && starts.has(w.n) && <span className="lb" />}

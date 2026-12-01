@@ -1,0 +1,287 @@
+// The council pages' enhancements (#124). The server renders these pages
+// whole and nothing hydrates (src/lib/site.ts), so every action is a plain
+// form that posts and redirects back; this script only shortens the way:
+//   - a copy button for a new invite or reset link (Members.tsx);
+//   - on a verse's review page, the forms post in place: the answer's page
+//     replaces the parts that change, focus goes to what the action touched
+//     and a status line says what happened (an error says what to do);
+//   - selecting words in a layer offers a thread on them, filling in the
+//     new-thread form (Review.tsx data-layer, data-s and data-e);
+//   - pointing at or focusing a thread lights up its words, and the reverse.
+
+/** What the page's parts are called in the status line. */
+const LAYER_NAMES: Record<string, string> = {
+  greek: "the Greek",
+  literal: "the literal",
+  readable: "the readable",
+};
+
+/** The parts of a verse's page an action can change, swapped for the answer's. */
+const SWAPPED = [
+  ".verses",
+  "section.threads",
+  "section.approvals",
+  "section.versions",
+  ".attention-link",
+];
+
+export function enhanceCouncil(): void {
+  copyButton();
+  const review = document.querySelector<HTMLElement>("article.review");
+  if (!review) return;
+  lightThreads();
+  if (!review.querySelector("form[method=post]")) return;
+  const status = document.createElement("p");
+  status.className = "visually-hidden";
+  status.setAttribute("role", "status");
+  review.append(status);
+  const say = (text: string) => {
+    status.textContent = "";
+    // A fresh node each time, so the same words are announced twice.
+    requestAnimationFrame(() => (status.textContent = text));
+  };
+  postInPlace(review, say);
+  selectRanges(review, say);
+}
+
+/** The new invite or reset link (Members.tsx #new-link): a button copies it. */
+function copyButton(): void {
+  const input = document.querySelector<HTMLInputElement>("input#new-link");
+  if (!input) return;
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "button";
+  button.textContent = "Copy link";
+  const said = document.createElement("p");
+  said.className = "hint";
+  button.onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(input.value);
+      said.textContent = "Copied. Paste it into your message.";
+    } catch {
+      input.select();
+      said.textContent = "Couldn't copy it here. The link is selected: copy it with Ctrl+C or ⌘C.";
+    }
+  };
+  // The panel is a status region, so what the button did is read out.
+  input.after(button, said);
+}
+
+/** Pointing at or focusing a thread (#thread-<id>) lights up its words (data-threads), and the reverse. */
+function lightThreads(): void {
+  const light = (e: Event) => {
+    for (const el of document.querySelectorAll(".lit")) el.classList.remove("lit");
+    const at = e.target instanceof Element ? e.target : null;
+    const thread = at?.closest<HTMLElement>(".thread[id^='thread-']");
+    const ids = thread
+      ? [thread.id.slice("thread-".length)]
+      : (at?.closest<HTMLElement>("[data-threads]")?.dataset.threads?.split(" ") ?? []);
+    for (const id of ids) {
+      for (const el of document.querySelectorAll(`[data-threads~="${id}"]`))
+        el.classList.add("lit");
+      document.getElementById(`thread-${id}`)?.classList.add("lit");
+    }
+  };
+  document.addEventListener("pointerover", light);
+  document.addEventListener("focusin", light);
+}
+
+/** What an action did, for the status line; null for a saved version, whose page says it. */
+export function doneMessage(action: string, fields: URLSearchParams): string | null {
+  const path = new URL(action, "http://x").pathname;
+  if (/\/threads\/\d+\/$/.test(path)) {
+    const resolve = fields.get("resolve");
+    return resolve === "1"
+      ? "Thread resolved."
+      : resolve === "0"
+        ? "Thread reopened."
+        : "Reply posted.";
+  }
+  if (path.endsWith("/threads/")) return "Thread started.";
+  if (path.endsWith("/approve")) return `You approved v${fields.get("number")}.`;
+  if (path.endsWith("/withdraw")) return "Your approval is withdrawn.";
+  if (path.endsWith("/accept")) return `v${fields.get("number")} is accepted.`;
+  return null;
+}
+
+/** Where focus goes after ACTION: the thread it touched or started, or the section it names. */
+export function focusTarget(
+  action: string,
+  before: ReadonlySet<string>,
+  after: string[]
+): string | null {
+  const started = after.find((id) => !before.has(id));
+  if (started) return started;
+  const url = new URL(action, "http://x");
+  const thread = /\/threads\/(\d+)\/$/.exec(url.pathname);
+  if (thread) return `thread-${thread[1]}`;
+  return url.hash.slice(1) || null;
+}
+
+const threadIds = () =>
+  [...document.querySelectorAll<HTMLElement>(".thread[id^='thread-']")].map((t) => t.id);
+
+function focus(el: HTMLElement): void {
+  if (el instanceof HTMLDetailsElement) {
+    el.querySelector<HTMLElement>("summary")?.focus();
+    return;
+  }
+  if (!el.matches("a, button, input, select, textarea")) el.tabIndex = -1;
+  el.focus();
+}
+
+/**
+ * The page's forms post with fetch. The server answers as it does without
+ * JavaScript (303 to the verse, or the page again with the refusal, 400), and
+ * the parts that changed are swapped in. The CSRF token is the form's own
+ * hidden _csrf. Anything else (a lapsed session, no connection) is shown at
+ * the form, which keeps what was typed.
+ */
+function postInPlace(review: HTMLElement, say: (text: string) => void): void {
+  review.addEventListener("submit", (e) => {
+    const form = e.target as HTMLFormElement;
+    if (form.method !== "post") return;
+    e.preventDefault();
+    if (form.getAttribute("aria-busy") !== "true") void post(form);
+  });
+
+  const post = async (form: HTMLFormElement) => {
+    form.setAttribute("aria-busy", "true");
+    form.querySelector(".error.in-place")?.remove();
+    const fields = new URLSearchParams(
+      [...new FormData(form)].map(([k, v]): [string, string] => [k, String(v)])
+    );
+    const action = form.getAttribute("action") ?? location.pathname;
+    const before = new Set(threadIds());
+    try {
+      const res = await fetch(form.action, { method: "POST", body: fields });
+      // Sent elsewhere (signed out meanwhile): go there, as the form would have.
+      if (res.redirected && new URL(res.url).pathname !== location.pathname) {
+        location.assign(res.url);
+        return;
+      }
+      if (!res.headers.get("content-type")?.includes("text/html")) {
+        throw new Error((await res.text()).trim() || `The server answered ${res.status}.`);
+      }
+      const next = new DOMParser().parseFromString(await res.text(), "text/html");
+      for (const selector of SWAPPED) {
+        const fresh = next.querySelector(selector);
+        if (fresh) document.querySelector(selector)?.replaceWith(document.importNode(fresh, true));
+      }
+      if (!res.ok) {
+        // Refused (400): the page came back with the error by the field and what was typed.
+        const wrong = review.querySelector<HTMLElement>(
+          "[aria-invalid='true'], .error[role=alert]"
+        );
+        if (wrong) focus(wrong);
+        say(
+          review.querySelector(".error[role=alert]")?.textContent ?? `Not saved (${res.status}).`
+        );
+        return;
+      }
+      const id = focusTarget(action, before, threadIds());
+      const target = id && document.getElementById(id);
+      if (target) focus(target);
+      say(
+        doneMessage(action, fields) ??
+          review.querySelector(".versions [role=status]")?.textContent ??
+          "Saved."
+      );
+    } catch (err) {
+      const note = document.createElement("p");
+      note.className = "error in-place";
+      note.setAttribute("role", "alert");
+      note.textContent =
+        err instanceof TypeError
+          ? "Couldn't reach the server. Check your connection and send it again."
+          : (err as Error).message;
+      form.append(note);
+    } finally {
+      form.removeAttribute("aria-busy");
+    }
+  };
+}
+
+/** The range of words a selection covers in one layer, or null. */
+function selected(): {
+  layer: string;
+  start: string;
+  end: string;
+  quote: string;
+  version?: string;
+} | null {
+  const selection = getSelection();
+  if (!selection || selection.isCollapsed || !selection.rangeCount) return null;
+  const range = selection.getRangeAt(0);
+  const layerOf = (node: Node) =>
+    (node instanceof Element ? node : node.parentElement)?.closest<HTMLElement>("[data-layer]");
+  const box = layerOf(range.startContainer);
+  if (!box || box !== layerOf(range.endContainer)) return null;
+  const words = [...box.querySelectorAll<HTMLElement>("[data-s]")].filter((w) =>
+    range.intersectsNode(w)
+  );
+  const [first, last] = [words[0], words.at(-1)];
+  if (!first || !last) return null;
+  return {
+    layer: box.dataset.layer!,
+    start: first.dataset.s!,
+    end: last.dataset.e!,
+    quote: words.map((w) => (w.querySelector(".g") ?? w).textContent!.trim()).join(" "),
+    version: box.dataset.version,
+  };
+}
+
+/**
+ * Selecting words in the Greek, the literal or the readable (with the
+ * pointer, or the keyboard where the browser allows it) offers a button that
+ * fills the new-thread form with the range, in place of its layer and word
+ * lists, which stay for the keyboard and without JavaScript.
+ */
+function selectRanges(review: HTMLElement, say: (text: string) => void): void {
+  const bar = document.createElement("p");
+  bar.className = "selection-bar";
+  bar.hidden = true;
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "button";
+  bar.append(button);
+  review.querySelector(".verses")?.after(bar);
+  let picked: ReturnType<typeof selected> = null;
+
+  document.addEventListener("selectionchange", () => {
+    const range = selected();
+    // Keep the last range when the selection is cleared: pressing the button may clear it.
+    if (!range || !review.querySelector("form.new-thread")) return;
+    picked = range;
+    button.textContent = `Start a thread on “${range.quote}”`;
+    bar.hidden = false;
+  });
+
+  button.onclick = () => {
+    const form = review.querySelector<HTMLFormElement>("form.new-thread");
+    if (!picked || !form) return;
+    const set = (name: string, value: string | undefined) => {
+      const old = form.querySelector<HTMLInputElement>(`input[type=hidden][name=${name}]`);
+      if (value === undefined) return old?.remove();
+      const input = old ?? form.appendChild(document.createElement("input"));
+      input.type = "hidden";
+      input.name = name;
+      input.value = value;
+    };
+    set("layer", picked.layer);
+    set("start", picked.start);
+    set("end", picked.end);
+    set("version", picked.layer === "readable" ? picked.version : undefined);
+    // The word lists would send their own start and end: off while the range is picked.
+    for (const select of form.querySelectorAll<HTMLSelectElement>(".range select"))
+      select.disabled = true;
+    form.querySelector<HTMLElement>(".range")?.setAttribute("hidden", "");
+    const hint = form.querySelector(".hint");
+    const where = `On ${LAYER_NAMES[picked.layer] ?? picked.layer}: “${picked.quote}”.`;
+    if (hint) hint.textContent = where;
+    const layer = review.querySelector<HTMLSelectElement>("select#layer");
+    if (layer) layer.value = picked.layer;
+    form.querySelector<HTMLTextAreaElement>("textarea")?.focus();
+    say(`${where} Write your comment.`);
+  };
+}

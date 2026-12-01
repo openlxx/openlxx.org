@@ -1,6 +1,7 @@
 import { hydrateRoot } from "react-dom/client";
 import { App } from "./App";
 import { play } from "./audio";
+import { enhanceCouncil } from "./council";
 import type { Page } from "./page";
 import "./styles.css";
 
@@ -18,7 +19,11 @@ const root = document.getElementById("root")!;
 
 async function start(): Promise<void> {
   const page = window.__PAGE__;
-  if (!page) return wireAudio();
+  if (!page) {
+    wireAudio();
+    enhanceCouncil();
+    return;
+  }
   if (!("fetch" in page)) {
     hydrateRoot(root, <App page={page} />);
     return;
