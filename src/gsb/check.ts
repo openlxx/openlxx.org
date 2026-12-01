@@ -145,11 +145,36 @@ function checkBook(
         `${path}: chapter files are named by three-digit chapter number (001.yaml); rename it`,
       ];
     }
-    return checkChapter(path, bookField(book, "id"), chapter, forms, verses, glosses, {
-      avoid,
-      warn,
-    });
+    return checkChapter(
+      path,
+      bookField(book, "id"),
+      chapter,
+      withGeneratedLiteral(book, path, forms),
+      verses,
+      glosses,
+      { avoid, warn }
+    );
   });
+}
+
+/**
+ * ENTRIES with the generated literal layer (data/literal/, rule 16a) given to
+ * each verse that leaves its own out, as an exported verse does (#126), so its
+ * readable layer is checked against the literal layer the site shows.
+ */
+function withGeneratedLiteral(
+  book: BookRow,
+  path: string,
+  entries: readonly TranslationEntry[]
+): readonly TranslationEntry[] {
+  const generated = `data/literal/${bookFileStem(book)}/${path.slice(path.lastIndexOf("/") + 1)}`;
+  if (!entries.some((e) => isVerse(e) && !e.literal) || !existsSync(generated)) return entries;
+  const literal = readLiteralChapter(generated);
+  return entries.map((e) =>
+    isVerse(e) && !e.literal
+      ? { ...e, ...(literal.find((v) => v.verse === e.verse) ?? {}), status: e.status }
+      : e
+  );
 }
 
 /** [entries, errors] for the optional avoid list. */

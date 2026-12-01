@@ -409,6 +409,8 @@ interface TranslationRows {
   status: string;
   literal: string;
   readable: string;
+  /** The readable layer's own status: `reviewed` once exported from the council (#126). */
+  readableStatus: string;
   segments: Value[][];
   aligned: Value[][];
   untranslated: Value[][];
@@ -431,7 +433,7 @@ function translationRows(
     if (!uses.has(u.n)) uses.set(u.n, [u.lemma, u.sense, u.isDefault]);
   }
   const readable = verse.readable ?? "";
-  const literal = literalClauses(verse.literal);
+  const literal = literalClauses(verse.literal ?? []);
   const segments: Value[][] = [];
   const alignedRows: Value[][] = [];
   let seg = 0;
@@ -464,6 +466,7 @@ function translationRows(
     status: verse.status,
     literal: segmentsText(literal.flatMap(([, segs]) => segs)),
     readable: typeof readable === "string" ? readable : segmentsText(readable),
+    readableStatus: verse.status,
     segments,
     aligned: alignedRows,
     untranslated: (verse.untranslated ?? []).map((x) => [ref, x.word, x.why]),
@@ -486,7 +489,8 @@ function generatedChapters(book: BookRow): Chapter[] {
 
 /**
  * `merge-verse` (rule 16a): the generated verse's status and literal layer,
- * the hand verse's readable layer and notes.
+ * the hand verse's readable layer and notes. The readable layer keeps the
+ * hand verse's status (rowsOf).
  */
 function mergeVerse(generated: LiteralVerse, hand: TranslationVerse | undefined): TranslationVerse {
   return {
@@ -539,19 +543,31 @@ function bookTranslation(
     const genVerses = gen.includes(chapter)
       ? readLiteralChapter(literalChapterPath(book, chapter))
       : false;
-    for (const verse of genVerses !== false ? genVerses : handVerses) {
-      const words = greek.get(`${id}.${chapter}.${verse.verse}`) ?? [];
-      const merged =
-        genVerses !== false
-          ? mergeVerse(
-              verse,
-              handVerses.find((h) => h.verse === verse.verse)
-            )
-          : verse;
-      verses.push({
-        ...translationRows(id, chapter, merged, words, glosses),
-        source: genVerses !== false ? "generated" : "hand",
-      });
+    const rowsOf = (verse: TranslationVerse, readableStatus: string, source: string) => ({
+      ...translationRows(
+        id,
+        chapter,
+        verse,
+        greek.get(`${id}.${chapter}.${verse.verse}`) ?? [],
+        glosses
+      ),
+      readableStatus,
+      source,
+    });
+    if (genVerses !== false) {
+      for (const verse of genVerses) {
+        const hand = handVerses.find((h) => h.verse === verse.verse);
+        verses.push(rowsOf(mergeVerse(verse, hand), hand?.status ?? verse.status, "generated"));
+      }
+    } else {
+      for (const verse of handVerses) {
+        if (!verse.literal) {
+          throw new Error(
+            `${handPath}: verse ${verse.verse} has no literal layer and data/literal/ does not generate the chapter; run make gsb/lint`
+          );
+        }
+        verses.push(rowsOf(verse, verse.status, "hand"));
+      }
     }
   }
   return [verses, [...bookNotes, ...notes]];
@@ -835,7 +851,7 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
       ["ref", "layer", "status", "text", "source"],
       tr.flatMap((t) => [
         [t.ref, "literal", t.status, text(t.literal), t.source],
-        ...(t.readable === "" ? [] : [[t.ref, "readable", t.status, t.readable, "hand"]]),
+        ...(t.readable === "" ? [] : [[t.ref, "readable", t.readableStatus, t.readable, "hand"]]),
       ])
     );
     yield* insert(

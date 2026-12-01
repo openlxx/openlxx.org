@@ -220,9 +220,8 @@ describe("checkChapter", () => {
     expect(problems({ status: "done", literal: goodLiteral, readable: "x" })).toContain(
       `${p}: /0/status: must be equal to one of the allowed values`
     );
-    expect(problems({ status: "draft", readable: "x" })).toContain(
-      `${p}: /0: must have required property 'literal'`
-    );
+    // literal may be left out (an exported verse); checkChapter needs it where nothing generates it
+    expect(problems({ status: "reviewed", readable: "x" })).toEqual([]);
     expect(problems({ ...draft(goodLiteral), gloss: "x" })).toContain(
       `${p}: /0: must NOT have additional properties`
     );
@@ -298,6 +297,10 @@ describe("checkChapter", () => {
     const kept = splitLiteral.filter((_, k) => !drop.includes(k));
     return [...kept.slice(0, at), ...segs, ...kept.slice(at)];
   };
+
+  it("needs a literal layer where data/literal/ does not generate the chapter (#126)", () => {
+    expectProblem("missing literal", { status: "reviewed", readable: "x" });
+  });
 
   it("checks continuations: (cont N) carries word N's English on in a later segment", () => {
     expectOk({

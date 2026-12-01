@@ -420,8 +420,8 @@ export interface VerseUse {
 }
 
 /** `verse-uses`: each Greek word aligned in a verse's literal layer, in English order. */
-export function verseUses(verse: LiteralVerse, words: WordRow[], glosses: Glosses): VerseUse[] {
-  const segs = literalSegments(verse.literal);
+export function verseUses(verse: TranslationVerse, words: WordRow[], glosses: Glosses): VerseUse[] {
+  const segs = literalSegments(verse.literal ?? []);
   const lemmaOf = wordLemmaResolver(words, segs);
   return segs.flatMap((s) =>
     segmentRefs(s).flatMap((r): VerseUse[] => {
@@ -588,6 +588,13 @@ export function checkChapter(
     }
     if (seen.has(ref)) return [e("verse appears twice; merge the two - verse: entries")];
     seen.add(ref);
+    if (!verse.literal) {
+      return [
+        e(
+          "missing literal: [...]; only a chapter that data/literal/ generates may leave it out (make gsb/literal)"
+        ),
+      ];
+    }
     const words: WordRow[] = found;
 
     const wordAt = (n: number): WordRow | undefined => findWord(words, n);

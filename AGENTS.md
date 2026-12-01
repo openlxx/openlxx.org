@@ -22,9 +22,9 @@ be relitigated.
   `/search/`, `/review/` and `/audio/word/`.
 - `src/council/`: the review council (#89): accounts and sessions
   (`auth.ts`), versions, approvals and acceptance, threads, needs attention,
-  and the `council:db` and `council:admin` CLIs. Its queries are generated
-  into `src/council/queries/` from `db/queries/*.sql`; its schema is
-  `db/migrations/`. The local Postgres runs from `compose.yaml`.
+  and the `council:db`, `council:admin` and `council:export` CLIs. Its
+  queries are generated into `src/council/queries/` from `db/queries/*.sql`;
+  its schema is `db/migrations/`. The local Postgres runs from `compose.yaml`.
 - `web/`: the React site. Pages in `web/src/`, their data loaders in
   `web/*.ts`, prerendered by `web/prerender.ts` from `build/gsb/gsb.sqlite`.
 - `etc/`: the server bootstrap and the nginx and systemd templates
@@ -79,6 +79,8 @@ make db/doctor    # npm run council:db -- doctor
 make db/reset     # drop and re-migrate the local database
 make db/generate  # sqlc: db/queries/ -> src/council/queries/ (committed)
 npm run council:admin -- invite --role admin  # a join link for a local admin
+npm run council:export -- <book>  # an accepted book into data/translation/ (#126)
+npm run council:export -- status  # exported books, and which need it again
 ```
 
 The council tests (`npx vitest run src/council src/lib web`) need the local
@@ -183,8 +185,8 @@ writing:
 - **Done:** #63 typed data; #13 the design audit; the Psalms of Solomon,
   transcribed with its literal layer; the review council (#113–#125,
   #145).
-- **Council, later** (#89 stays open for these): #126 export an accepted
-  book to the repo, #127 email.
+- **Council, later** (#89 stays open for these): #127 email; the first real
+  export of an accepted book (#126, the owner's step).
 - **Data and translation:** #66 transcribe the remaining deuterocanon, then
   its literal layer; #67 references where LXX numbering differs; #69–#71
   Swete tooling and literal cleanup; #72–#84 literal generator rule faults by

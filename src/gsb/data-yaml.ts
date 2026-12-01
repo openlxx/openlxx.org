@@ -204,8 +204,12 @@ export interface LiteralVerse {
 }
 /** A note on a verse: text, or {word: N, note} on one Greek word. */
 export type VerseNote = string | { readonly word: number; readonly note: string };
-/** A verse of a translation chapter (data/translation/NN-<id>/). */
-export interface TranslationVerse extends LiteralVerse {
+/**
+ * A verse of a translation chapter (data/translation/NN-<id>/). Its literal
+ * layer may be left out where data/literal/ generates the chapter.
+ */
+export interface TranslationVerse extends Omit<LiteralVerse, "literal"> {
+  readonly literal?: readonly LiteralItem[];
   readonly readable?: string | readonly Segment[];
   readonly untranslated?: readonly { readonly word: number; readonly why: string }[];
   readonly notes?: readonly VerseNote[];

@@ -1,0 +1,179 @@
+// Export (#126): once every verse of a book has an accepted version, its
+// accepted text goes into data/translation/ as the readable layer, marked
+// `status: reviewed` (data/AGENTS.md rule 10: only this export sets it), and
+// the book is recorded in the council database (exports). Run by
+// `npm run council:export` (export-cli.ts).
+//
+// What the repo keeps from the council besides the text: each forced
+// acceptance's public reason, and each resolved thread, as notes that start
+// with COUNCIL, so the next export of the book replaces them. The owner prunes
+// the threads not worth keeping in the export's pull request.
+//
+// The text is plain: aligning it to the Greek words is a separate problem (#156).
+// The literal layer is not written: data/literal/ generates it.
+
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import {
+  isVerse,
+  type TranslationEntry,
+  type VerseNote,
+  type VerseNumber,
+  yamlDocument,
+  yamlText,
+} from "../gsb/data-yaml.js";
+import { literalChapterPath } from "../gsb/literal-data.js";
+import {
+  bookField,
+  type BookRow,
+  greekTablePath,
+  readBooks,
+  readGreekTable,
+  readTranslation,
+  translationDir,
+} from "../gsb/translation.js";
+import type { Db } from "./auth.js";
+import {
+  listAcceptedText,
+  type ListAcceptedTextRow,
+  listResolvedComments,
+  type ListResolvedCommentsRow,
+  markExported,
+} from "./queries/exports_sql.js";
+
+/** How each note the export writes starts. */
+export const COUNCIL = "**Council.**";
+
+/** One verse as the export writes it. */
+export interface ExportVerse {
+  readonly verse: VerseNumber;
+  readonly readable: string;
+  readonly notes: readonly VerseNote[];
+}
+
+const isCouncil = (n: VerseNote): boolean =>
+  (typeof n === "string" ? n : n.note).startsWith(COUNCIL);
+
+/**
+ * A chapter file's entries once VERSES are exported into ENTRIES (the file
+ * as it is, or []): chapter notes first, then the verses in VERSES' order.
+ * An exported verse keeps its literal layer, untranslated words and notes,
+ * less the notes an earlier export wrote; a verse not in VERSES is kept.
+ */
+export function exportChapter(
+  entries: readonly TranslationEntry[],
+  verses: readonly ExportVerse[]
+): TranslationEntry[] {
+  const old = entries.filter(isVerse);
+  const exported = verses.map((v): TranslationEntry => {
+    const was = old.find((o) => o.verse === v.verse);
+    const notes = [...(was?.notes ?? []).filter((n) => !isCouncil(n)), ...v.notes];
+    return {
+      verse: v.verse,
+      status: "reviewed",
+      ...(was?.literal ? { literal: was.literal } : {}),
+      readable: v.readable,
+      ...(was?.untranslated ? { untranslated: was.untranslated } : {}),
+      ...(notes.length ? { notes } : {}),
+    };
+  });
+  const rest = old.filter((o) => !verses.some((v) => v.verse === o.verse));
+  return [...entries.filter((e) => !isVerse(e)), ...exported, ...rest];
+}
+
+/** The notes the export writes for each verse: forced acceptances' reasons, then resolved threads. */
+export function councilNotes(
+  accepted: readonly Pick<ListAcceptedTextRow, "ref" | "reason">[],
+  comments: readonly ListResolvedCommentsRow[]
+): Map<string, VerseNote[]> {
+  const notes = new Map<string, VerseNote[]>();
+  const add = (ref: string, note: VerseNote) => notes.set(ref, [...(notes.get(ref) ?? []), note]);
+  for (const a of accepted) {
+    if (a.reason)
+      add(a.ref, `${COUNCIL} Accepted by an admin without every member's approval: ${a.reason}`);
+  }
+  const threads = [...new Set(comments.map((c) => c.thread))];
+  for (const id of threads) {
+    const thread = comments.filter((c) => c.thread === id);
+    const { ref, layer, first, quote } = thread[0]!;
+    const on = quote ? ` on "${quote}"` : "";
+    const note = `${COUNCIL} Resolved thread${on}: ${thread.map((c) => c.body).join(" / ")}`;
+    // A Greek or literal thread is anchored to Greek words: a note on its first.
+    add(ref, (layer === "greek" || layer === "literal") && first ? { word: first, note } : note);
+  }
+  return notes;
+}
+
+/** A ref's chapter and verse, numbers where they are numbers. */
+function place(ref: string): [chapter: number | string, verse: VerseNumber] {
+  const [, chapter, verse] = ref.split(".") as [string, string, string];
+  const num = (s: string) => (/^\d+$/.test(s) ? Number(s) : s);
+  return [num(chapter), num(verse)];
+}
+
+/** The chapter file's stem: 001, or the lettered chapter as it is. */
+const stem = (chapter: number | string): string =>
+  typeof chapter === "number" ? String(chapter).padStart(3, "0") : chapter;
+
+/** A data file's comment lines after its schema line, up to its first entry. */
+function header(text: string): string[] {
+  const lines = text.split("\n").slice(1);
+  const end = lines.findIndex((l) => l !== "" && !l.startsWith("#"));
+  const head = lines.slice(0, end === -1 ? lines.length : end);
+  while (head.at(-1) === "") head.pop();
+  return head;
+}
+
+/** What exportBook did, or why it would not. */
+export type ExportResult =
+  | { readonly kind: "unknown"; readonly ids: readonly string[] }
+  | { readonly kind: "untranscribed"; readonly table: string }
+  | { readonly kind: "missing"; readonly refs: readonly string[]; readonly verses: number }
+  | { readonly kind: "ungenerated"; readonly chapters: readonly string[] }
+  | { readonly kind: "exported"; readonly files: readonly string[]; readonly verses: number };
+
+/**
+ * Exports the book ID: when every verse in its Greek table has an accepted
+ * version, writes its chapter files and records the export. Paths are
+ * relative to the repository root, the current directory.
+ */
+export async function exportBook(db: Db, id: string): Promise<ExportResult> {
+  const books = readBooks();
+  const book: BookRow | undefined = books.find((b) => bookField(b, "id") === id);
+  if (!book) return { kind: "unknown", ids: books.map((b) => bookField(b, "id")) };
+  const table = greekTablePath(book);
+  if (!existsSync(table)) return { kind: "untranscribed", table };
+  const refs = [...new Set(readGreekTable(table).map(([ref]) => ref))];
+  const accepted = await listAcceptedText(db, { refs });
+  const text = new Map(accepted.map((a) => [a.ref, a.text]));
+  const missing = refs.filter((r) => !text.has(r));
+  if (missing.length) return { kind: "missing", refs: missing, verses: refs.length };
+  const chapters = [...new Set(refs.map((r) => place(r)[0]))];
+  const ungenerated = chapters.filter((c) => !existsSync(literalChapterPath(book, c)));
+  if (ungenerated.length) return { kind: "ungenerated", chapters: ungenerated.map(String) };
+
+  const notes = councilNotes(accepted, await listResolvedComments(db, { refs }));
+  const dir = translationDir(book);
+  mkdirSync(dir, { recursive: true });
+  const files = chapters.map((chapter) => {
+    const path = `${dir}/${stem(chapter)}.yaml`;
+    const exists = existsSync(path);
+    const verses = refs
+      .filter((r) => place(r)[0] === chapter)
+      .map((r) => ({ verse: place(r)[1], readable: text.get(r)!, notes: notes.get(r) ?? [] }));
+    const entries = exportChapter(exists ? readTranslation(path) : [], verses);
+    const doc = yamlDocument(entries);
+    doc.contents?.items.forEach((n, i) => {
+      if (i > 0) (n as { spaceBefore?: boolean }).spaceBefore = true;
+    });
+    const head = exists
+      ? header(readFileSync(path, "utf8"))
+      : [
+          `# ${bookField(book, "english")} ${chapter}. Exported from the review council by npm run council:export (#126).`,
+          "# Format: data/translation/README.md. Check: make gsb/lint",
+        ];
+    writeFileSync(path, yamlText(path, doc, head));
+    return path;
+  });
+  await markExported(db, { book: id, acceptance: Math.max(...accepted.map((a) => a.id)) });
+  return { kind: "exported", files, verses: refs.length };
+}

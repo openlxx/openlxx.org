@@ -16,11 +16,11 @@ import { readHandler, siteHandler } from "./site.js";
 const REF = `test.${randomUUID()}`;
 
 /** A prerendered chapter at /read/<slug>/1/ with REF's verse; returns the site's dir. */
-function site(slug: string) {
+function site(slug: string, readable = "From the repo.", draft = true) {
   const dir = mkdtempSync(join(tmpdir(), "read-"));
   const page = {
     kind: "chapter",
-    chapter: { items: [{ kind: "verse", ref: REF, readable: "From the repo.", draft: true }] },
+    chapter: { items: [{ kind: "verse", ref: REF, readable, draft }] },
   };
   mkdirSync(join(dir, "read", slug, "1"), { recursive: true });
   writeFileSync(
@@ -92,6 +92,30 @@ describe("readHandler", () => {
 
           await forceAccept(db, { ref: REF, number: 2, admin, reason: "Test." });
           expect((await readable(await fetch(url))).readable).toBe("Second accepted.");
+        });
+      })
+  );
+
+  it.skipIf(skipWithoutCouncilDb)(
+    "serves an exported chapter's prerendered file until a new version is accepted (#126)",
+    () =>
+      withRollback(async (db) => {
+        const slug = `t${randomUUID()}`;
+        const dir = site(slug, "Exported.", false);
+        const file = readFileSync(join(dir, "read", slug, "1", "index.html"), "utf8");
+        const admin = (await createUser(db, {
+          displayName: `read-${randomUUID()}`,
+          passwordHash: "x",
+          role: "admin",
+        }))!.id;
+        await saveVersion(db, { ref: REF, text: "Exported.", author: admin });
+        await saveVersion(db, { ref: REF, text: "Changed.", author: admin });
+        await forceAccept(db, { ref: REF, number: 1, admin, reason: "Test." });
+        await serve(db, dir, async (base) => {
+          const url = `${base}/read/${slug}/1/`;
+          expect(await (await fetch(url)).text()).toBe(file);
+          await forceAccept(db, { ref: REF, number: 2, admin, reason: "Test." });
+          expect((await readable(await fetch(url))).readable).toBe("Changed.");
         });
       })
   );

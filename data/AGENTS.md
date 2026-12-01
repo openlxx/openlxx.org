@@ -100,8 +100,8 @@ notes cite beads from the project's first home, jamesaorson/ursinia
     accepted when every active member approves it, or when an admin accepts it
     with a public reason. The council database (Postgres) holds what is
     accepted, and `/read/` shows an accepted verse at once. The repo receives
-    the accepted text by export once a whole book is accepted (#126, not built
-    yet). So never set `status: reviewed` on a readable verse by hand, and
+    the accepted text by export once a whole book is accepted (#126:
+    `npm run council:export -- <book>`, run by the owner). So never set `status: reviewed` on a readable verse by hand, and
     never copy council text into `data/` by hand: that is the export's job.
     Decisions outside the readable layer (glosses, names, Swete readings, the
     rules here) stay the owner's.
