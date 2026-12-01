@@ -251,6 +251,8 @@ export function markdownSection(text: string, heading: string): string {
 // ---- Swete page files: where each verse is printed, and Swete's own number ---
 
 const SWETE = "data/sources/swete";
+/** Swete's unaccented capitals with the accented form each is said by (data/audio/README.md). */
+const CAPITALS = "data/audio/capitals.tsv";
 
 /** A row of leaves.tsv: book volume scan first last step note. */
 type LeavesRow = string[];
@@ -657,6 +659,10 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
   );
   let verseId = 0;
   const otSpellings = new Set<string>();
+  // Swete's unaccented capitals (flag caps) and the accented form each is said by.
+  const capitalsRows = tsvRows(CAPITALS).map((r) => pad(r, 5));
+  const capitalsByWord = new Map(capitalsRows.map((r) => [`${r[0]}#${r[1]}`, r]));
+  const spokenAs = new Map<string, string>();
   const allNotes: Value[][] = [];
   const schema = slurp("data/schema.sql");
 
@@ -807,15 +813,33 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
       });
     });
     // the Septuagint's words and lemmas as printed, for the pronunciations
-    // tables. A word still in Swete's unaccented capitals (flag caps) is left
-    // out: its stress is unknown.
+    // tables. A word still in Swete's unaccented capitals (flag caps) is said
+    // by the accented form recorded for it in data/audio/capitals.tsv.
     if (ot) {
       for (const r of wordRows) {
         const note = (s: Value) => {
           if (typeof s === "string" && s !== "") otSpellings.add(s);
         };
         const flags = r[9];
-        if (!(typeof flags === "string" && flags.includes('"caps"'))) note(r[4]);
+        if (typeof flags === "string" && flags.includes('"caps"')) {
+          const [ref, n, text] = [String(r[0]), String(r[1]), String(r[4])];
+          const c = capitalsByWord.get(`${ref}#${n}`);
+          if (c === undefined || c[2] !== text) {
+            throw new Error(
+              `${ref}#${n} ${text} is in Swete's capitals; add its spoken form to ${CAPITALS}:\n` +
+                `${ref}\t${n}\t${text}\t<accented form>\t<basis: the same form elsewhere in Swete, lemma and morphology>`
+            );
+          }
+          const before = spokenAs.get(text);
+          if (before !== undefined && before !== c[3]) {
+            throw new Error(`${CAPITALS}: ${text} is said as both ${before} and ${c[3]}`);
+          }
+          // an empty spoken form leaves the word without audio; its basis says why
+          if (c[3] !== "") {
+            spokenAs.set(text, c[3]);
+            note(text);
+          }
+        } else note(r[4]);
         note(r[6]);
       }
     }
@@ -1116,8 +1140,9 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
     phrases.map((p, i) => [i + 1, json(p.lemmas), json(p.senses), p.english, p.tag ?? false, p.why])
   );
   // pronunciations of the Septuagint's words and lemmas (./koine.ts)
-  const texts = sortStrings([...otSpellings]).filter((t) => koineKey(t) !== null);
-  const keys = sortStrings([...new Set(texts.map((t) => koineKey(t)!))]);
+  const keyOf = (t: string) => koineKey(spokenAs.get(t) ?? t);
+  const texts = sortStrings([...otSpellings]).filter((t) => keyOf(t) !== null);
+  const keys = sortStrings([...new Set(texts.map((t) => keyOf(t)!))]);
   yield* insert(
     "pronunciations",
     ["spelling", "ipa", "espeak", "audio"],
@@ -1126,7 +1151,18 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
   yield* insert(
     "pronunciation_keys",
     ["text", "spelling"],
-    texts.map((t) => [t, koineKey(t)])
+    texts.map((t) => [t, keyOf(t)])
+  );
+  yield* insert(
+    "spoken_capitals",
+    ["ref", "n", "capitals", "spoken", "basis"],
+    capitalsRows.map(([ref, n, capitals, spoken, basis]) => [
+      ref,
+      stringToNumber(n) ?? n,
+      capitals,
+      spoken,
+      basis,
+    ])
   );
 
   yield "INSERT INTO search(search) VALUES('optimize');\nCOMMIT;\nVACUUM;\n";

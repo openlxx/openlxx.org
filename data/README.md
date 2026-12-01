@@ -188,7 +188,7 @@ Joining `pre word post` with spaces between words gives the printed text.
 | `accent?`  | NT: restored TR word whose accents could not be recovered; written unaccented                            |
 | `punct`    | NT: restored TR word that received punctuation moved or copied from the base word before the insertion  |
 | `decap`    | LXX: Swete's unaccented capitals (`ΕΝ ΑΡΧΗ`) restored to a normal accented form                           |
-| `caps`     | LXX: still in Swete's capitals; no unambiguous accented form was found                                   |
+| `caps`     | LXX: still in Swete's capitals; no unambiguous accented form was found (its audio: `audio/capitals.tsv`) |
 | `lemma?`   | LXX: lemma guessed (form maps to several lemmas, or matched only without accents)                       |
 | `siglum`   | LXX: an editorial siglum (U+2E00-U+2E0F) was removed here                                                 |
 | `bracket`  | LXX: square brackets were removed from this word                                                          |

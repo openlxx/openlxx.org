@@ -4,7 +4,7 @@
 // data/ (about 25 seconds), with rows checked. The whole SQL text is pinned in
 // pinned.test.ts.
 
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import * as sqlite from "sqlite";
@@ -110,6 +110,7 @@ describe("gsb-db on a two-verse tree", () => {
         '  readable: "In the beginning."\n' +
         '  notes:\n    - word: 2\n      note: "Word note."\n'
     );
+    put("data/audio/capitals.tsv", "ref\tn\tcapitals\tspoken\tbasis\ngen.1.1\t1\tΕΝ\tἐν\tb\n");
     put(
       "data/sources/swete/decisions.tsv",
       "book\tscan\tleaf\tline\treading_a\treading_b\treading_c_first\tchosen\tbasis\ngen\tscan\t33\t1\tEN\tἘΝ\tΕΝ\tΕΝ\timage\n"
@@ -292,6 +293,26 @@ describe("gsb-db on data/", () => {
     ).toEqual([
       ["literal", "draft", "generated"],
       ["readable", "draft", "hand"],
+    ]);
+  });
+
+  // Swete's unaccented capitals are said by their recorded accented form (#162).
+  it("gives every word in capitals an audio file", async () => {
+    const rows = await q(
+      db,
+      `SELECT w.ref, w.word, p.audio FROM words w
+       LEFT JOIN pronunciation_keys k ON k.text = w.word
+       LEFT JOIN pronunciations p ON p.spelling = k.spelling
+       WHERE w.flags LIKE '%"caps"%' ORDER BY w.ref`
+    );
+    expect(rows.length).toBe(22);
+    expect(rows.filter(([, , audio]) => !existsSync(join(repo, "data/audio/word", audio)))).toEqual(
+      []
+    );
+    expect(rows.find(([ref, word]) => ref === "gen.1.1" && word === "ΑΡΧΗ")).toEqual([
+      "gen.1.1",
+      "ΑΡΧΗ",
+      "a1rxh57.mp3",
     ]);
   });
 

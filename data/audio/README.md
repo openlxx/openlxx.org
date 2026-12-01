@@ -23,6 +23,7 @@ npm run gsb:audio -- say ἀρχή κήτη   # IPA, espeak-ng phonemes, file na
 | `pronunciations` table in the database | every spelling key with its IPA, phonemes and file; built by `make gsb/db` |
 | `pronunciation_keys` table | every Septuagint word (`words.word`) and lemma (`words.lemma`) as printed, with its key |
 | `data/audio/word/*.mp3` | the audio |
+| `data/audio/capitals.tsv` | hand-edited: the accented form each word in Swete's capitals is said by, and why (the `spoken_capitals` table) |
 | `data/audio/words.tsv` | generated: what each file was made from (phonemes and settings), so a run remakes only what changed |
 | each study chapter's `chapter.json` on the site | written by `web/study.ts` (run by `npm run build`): each word and lemma with its IPA and file, where the file exists; the popup reads it, and the files are served from `data/audio/word/` at `/audio/word/` |
 | `/listen/` on the site | `web/listen.ts`, run by `npm run build`: each sound rule with the most used words that follow it, to check the audio by ear (the letter rules come from the tables in `src/gsb/koine.ts`; the rules that depend on context are listed in `web/listen.ts`, so keep those in step) |
@@ -37,8 +38,12 @@ word μήν. The homonym number and an optional ending in parentheses
 
 Two written accents on a word (σπέρματός, the second thrown back from a
 following enclitic) give one stress, on the first. Words still in Swete's
-unaccented capitals (flag `caps`) have no word audio, since their stress is
-unknown; their lemma still plays. A word the database has no lemma for yet
+unaccented capitals (flag `caps`, ΕΝ ΑΡΧΗ) keep their capitals on the page
+but are said by the accented form recorded for each in `capitals.tsv`
+(`ref n capitals spoken basis`, hand-edited), with its basis: the same form
+elsewhere in Swete, the lemma and the morphology (ΑΡΧΗ is ἀρχῇ). `make gsb/db`
+stops on a `caps` word without a row there and prints the row to fill in; an
+empty `spoken` leaves the word silent, its `basis` saying why. A word the database has no lemma for yet
 (about 6% of Septuagint words) still has its own audio, but no lemma button
 until it is lemmatized. Rerun `make gsb/db data/audio` after new books or form
 analyses.
