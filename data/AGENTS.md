@@ -94,6 +94,17 @@ notes cite beads from the project's first home, jamesaorson/ursinia
 10. **Workflow:** the agent drafts a chapter with its decision notes, marked
     `draft`; the owner reviews and overrules; only the owner's review makes a
     verse `reviewed`. Never mark your own draft reviewed.
+    **The readable layer is decided by the review council** (#89, designed
+    with the owner on 2026-11-30), not in git. Council members write versions
+    of a verse, discuss them and approve them on `/review/`. A version is
+    accepted when every active member approves it, or when an admin accepts it
+    with a public reason. The council database (Postgres) holds what is
+    accepted, and `/read/` shows an accepted verse at once. The repo receives
+    the accepted text by export once a whole book is accepted (#126, not built
+    yet). So never set `status: reviewed` on a readable verse by hand, and
+    never copy council text into `data/` by hand: that is the export's job.
+    Decisions outside the readable layer (glosses, names, Swete readings, the
+    rules here) stay the owner's.
 11. **Name:** Greek Source Bible, GSB. Second, colloquial name (owner, 2026-11-28, a joke on the KJV/NKJV): New James Version, NJV. The formal name stays primary; NJV appears beside it on the landing page and the versions list.
 12. **Be upfront on the page** about limits: Swete essentially follows one
     manuscript (Vaticanus); the work is drafted with AI assistance and
@@ -145,6 +156,9 @@ notes cite beads from the project's first home, jamesaorson/ursinia
     edit of the finished literal layer: idiom for idiom, very readable. Do not
     write readable text now. The Genesis 1-3 readable drafts and the
     readable-layer word rulings in rule 9 are kept for that later pass.
+    That pass is the council's (rule 10): members write the readable text on
+    `/review/`, each verse starting from its literal text. Agents do not
+    write it in `data/`.
 18. *(Set aside while the project is Septuagint only.)*
 19. **Site structure.** The site's reading text (`/read/`) is a plain reading
     text. The parallel Greek / research page lives at its own address
@@ -158,6 +172,12 @@ notes cite beads from the project's first home, jamesaorson/ursinia
     explained. (Coordinator's reading, not yet confirmed by the owner: the
     database is built deterministically from the text files in git, which
     stay the place edits are made, so changes remain reviewable as diffs.)
+    **The council's state is the one exception** (#89, 2026-11-30): versions,
+    approvals, acceptances and threads live in the council's Postgres
+    database, not in SQLite or git. The `/review/` pages read it, and `/read/`
+    shows a verse the council has accepted straight from it. `/study/`,
+    `chapter.json`, `/search/` and the download keep the text built from git
+    until the book is exported (#126).
 
 ## How to work
 
@@ -172,6 +192,8 @@ notes cite beads from the project's first home, jamesaorson/ursinia
   - A verse or chapter choice goes in a note in the translation file (`notes:`
     on the verse, or `- note:` at the top of the chapter);
     it renders in the collapsible notes on the page.
+  - A readable-layer choice is made by the council on `/review/` and kept
+    there, in the verse's versions, threads and approvals (rule 10).
   - A project-level decision by the owner goes in this file under the rules
     above.
 - **Take notes liberally.** Put findings, open questions and handoff state in
