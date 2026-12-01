@@ -266,6 +266,8 @@ export interface Members {
     role: Role;
     active: boolean;
     lastSeen: string | null;
+    /** Verses whose newest version is not accepted and lacks their approval; null when inactive. */
+    waiting: number | null;
   }[];
   invites: { id: number; role: Role; note: string; invitedBy: string | null; expires: string }[];
   /** A link just made, shown this once: the database keeps only its hash. */
@@ -306,6 +308,30 @@ export interface Council {
   csrf?: string;
   /** On a verse's page, what its address asks for and what the last save did. */
   view?: VersionView;
+  /** Each verse's approvals by active members, by ref; a member approves one version of a verse. */
+  approvals?: Record<string, Approval[]>;
+  /** Each verse's accepted version, by ref; a verse with none is absent. */
+  accepted?: Record<string, Acceptance>;
+  /** On a verse's page, the active members' names, for who approves what. */
+  roster?: string[];
+  /** The signed-in member, with csrf. */
+  you?: { name: string; admin: boolean };
+}
+
+/** An active member's approval (#119). */
+export interface Approval {
+  member: string;
+  /** The version approved. */
+  number: number;
+}
+
+/** A verse's accepted version (#119): its newest acceptance. */
+export interface Acceptance {
+  number: number;
+  /** The admin who accepted it without full approval, and their public reason; null when unanimous. */
+  forced: { by: string; reason: string } | null;
+  /** When, ISO 8601. */
+  at: string;
 }
 
 /** A readable version (#118): never changed once saved. */
@@ -344,6 +370,8 @@ export interface VersionView {
     body: string;
     error: string;
   };
+  /** An approval or acceptance that was refused, with the reason that was typed. */
+  refused?: { error: string; number?: number; reason?: string };
 }
 
 /**
@@ -369,6 +397,9 @@ export interface Thread {
 
 /** A comment is at most this long; mirrors src/council/threads.ts. */
 export const MAX_COMMENT = 4000;
+
+/** An admin's reason for accepting without full approval is at most this long; mirrors db/migrations. */
+export const MAX_REASON = 1000;
 
 /** A version's text is at most this long; mirrors db/migrations (versions). */
 export const MAX_VERSION = 2000;

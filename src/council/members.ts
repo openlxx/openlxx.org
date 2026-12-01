@@ -12,15 +12,11 @@
 import express from "express";
 import type { RenderPage } from "../lib/site.js";
 import { viewer } from "./accounts.js";
+import { changeMember } from "./approvals.js";
 import { councilDb, newToken, requireAdmin } from "./auth.js";
 import { createInvite, createPasswordReset } from "./queries/accounts_sql.js";
-import {
-  getMember,
-  listMembers,
-  listPendingInvites,
-  revokeInvite,
-  updateMember,
-} from "./queries/admin_sql.js";
+import { getMember, listMembers, listPendingInvites, revokeInvite } from "./queries/admin_sql.js";
+import { countWaiting } from "./queries/approvals_sql.js";
 
 export const MEMBERS = "/review/members/";
 const MAX_NOTE = 200;
@@ -56,7 +52,11 @@ export function membersRouter({ render }: { render: RenderPage }): express.Route
     status = 200
   ): Promise<void> => {
     const db = councilDb(req);
-    const [members, invites] = await Promise.all([listMembers(db), listPendingInvites(db)]);
+    const [members, invites, waiting] = await Promise.all([
+      listMembers(db),
+      listPendingInvites(db),
+      countWaiting(db),
+    ]);
     res
       .status(status)
       .set("Cache-Control", "no-store")
@@ -74,6 +74,7 @@ export function membersRouter({ render }: { render: RenderPage }): express.Route
                 role: m.role as Role,
                 active: m.active,
                 lastSeen: m.lastSeenAt?.toISOString() ?? null,
+                waiting: waiting.find((w) => w.id === m.id)?.waiting ?? null,
               })),
               invites: invites.map((i) => ({
                 id: i.id,
@@ -145,7 +146,7 @@ export function membersRouter({ render }: { render: RenderPage }): express.Route
         await page(req, res, { error: "Choose a change from the list of members." }, 400);
         return;
       }
-      const done = await updateMember(councilDb(req), {
+      const done = await changeMember(councilDb(req), {
         id: id(req),
         role: change.role ?? null,
         active: change.active ?? null,

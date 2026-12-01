@@ -4,6 +4,13 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { viewer } from "../council/accounts.js";
 import { LAYERS, type Layer } from "../council/anchors.js";
+import { approve, forceAccept, MAX_REASON } from "../council/approvals.js";
+import {
+  listAccepted,
+  listActiveMembers,
+  listApprovals,
+  withdraw,
+} from "../council/queries/approvals_sql.js";
 import { countActiveMembers } from "../council/queries/review_sql.js";
 import { listComments, listThreads } from "../council/queries/threads_sql.js";
 import { listVersions } from "../council/queries/versions_sql.js";
@@ -187,11 +194,14 @@ export function reviewRoute(
     const { council } = (req as Request<Dependencies>).deps;
     const show = async (view: VersionView, status = 200) => {
       const refs = (one ? [one] : chapter.items).flatMap((i) => (i.ref ? [i.ref] : []));
-      const [count, rows, threads, comments] = await Promise.all([
+      const [count, rows, threads, comments, approvals, accepted, roster] = await Promise.all([
         countActiveMembers(council),
         listVersions(council, { refs }),
         listThreads(council, { refs }),
         one?.ref ? listComments(council, { ref: one.ref }) : [],
+        listApprovals(council, { refs }),
+        listAccepted(council, { refs }),
+        verse === undefined ? [] : listActiveMembers(council),
       ]);
       const { member, csrf } = res.locals;
       res
@@ -245,8 +255,26 @@ export function reviewRoute(
                     }),
                     {}
                   ),
-                  ...(member && csrf && { csrf }),
-                  ...(verse !== undefined && { view }),
+                  approvals: approvals.reduce<Record<string, unknown[]>>(
+                    (all, { ref, number, member: name }) => ({
+                      ...all,
+                      [ref]: [...(all[ref] ?? []), { member: name, number }],
+                    }),
+                    {}
+                  ),
+                  accepted: Object.fromEntries(
+                    accepted.map((a) => [
+                      a.ref,
+                      {
+                        number: a.number,
+                        forced: a.forcedBy ? { by: a.forcedBy, reason: a.reason } : null,
+                        at: a.createdAt.toISOString(),
+                      },
+                    ])
+                  ),
+                  ...(member &&
+                    csrf && { csrf, you: { name: member.name, admin: member.role === "admin" } }),
+                  ...(verse !== undefined && { view, roster: roster.map((r) => r.displayName) }),
                 },
               },
             },
@@ -284,4 +312,88 @@ export const saveVersionHandler = (pages: ReviewPages): express.RequestHandler =
     });
     const query = saved ? `saved=${number}&base=${base}` : `unchanged=${number}`;
     res.redirect(303, `${req.originalUrl.split("?")[0]}?${query}#versions`);
+  });
+
+/** The verse page a POST under it goes back to: /review/<slug>/<chapter>/<verse>/. */
+const versePage = (req: express.Request): string =>
+  req.originalUrl.split("?")[0]!.replace(/[^/]+$/, "");
+
+/** The version a form names, or 0. */
+const versionField = (req: express.Request): number =>
+  Math.max(0, Math.trunc(Number((req.body as Record<string, unknown> | undefined)?.number)) || 0);
+
+/**
+ * POST /review/<slug>/<chapter>/<verse>/approve, behind requireMember:
+ * approves the version `number` (#119), moving the member's approval from any
+ * other version of the verse, then goes back to the verse.
+ */
+export const approveHandler = (pages: ReviewPages): express.RequestHandler =>
+  reviewRoute(pages, async (req, res, show, ref) => {
+    const number = versionField(req);
+    const done =
+      ref !== undefined &&
+      (await approve((req as Request<Dependencies>).deps.council, {
+        ref,
+        number,
+        member: res.locals.member!.id,
+      }));
+    if (!done) {
+      await show({ refused: { error: `This verse has no v${number} to approve.` } }, 400);
+      return;
+    }
+    res.redirect(303, `${versePage(req)}#approvals`);
+  });
+
+/** POST /review/<slug>/<chapter>/<verse>/withdraw, behind requireMember: withdraws the member's approval. */
+export const withdrawHandler = (pages: ReviewPages): express.RequestHandler =>
+  reviewRoute(pages, async (req, res, _show, ref) => {
+    if (ref !== undefined)
+      await withdraw((req as Request<Dependencies>).deps.council, {
+        ref,
+        userId: res.locals.member!.id,
+      });
+    res.redirect(303, `${versePage(req)}#approvals`);
+  });
+
+/**
+ * POST /review/<slug>/<chapter>/<verse>/accept, behind requireAdmin: accepts
+ * the version `number` without full approval, for the public `reason`.
+ */
+export const acceptHandler = (pages: ReviewPages): express.RequestHandler =>
+  reviewRoute(pages, async (req, res, show, ref) => {
+    const number = versionField(req);
+    const body = (req.body ?? {}) as Record<string, unknown>;
+    const reason = typeof body.reason === "string" ? body.reason.trim().normalize("NFC") : "";
+    const problem = !reason
+      ? "Give the reason for accepting without full approval. It is shown on the verse."
+      : reason.length > MAX_REASON
+        ? `A reason can be at most ${MAX_REASON} characters; this one has ${reason.length}.`
+        : null;
+    if (problem || ref === undefined) {
+      await show(
+        { refused: { error: problem ?? "This verse can't be accepted.", number, reason } },
+        400
+      );
+      return;
+    }
+    const done = await forceAccept((req as Request<Dependencies>).deps.council, {
+      ref,
+      number,
+      admin: res.locals.member!.id,
+      reason,
+    });
+    if (!done) {
+      await show(
+        {
+          refused: {
+            error: `Nothing changed: v${number} is already the accepted version, or there is no v${number}.`,
+            number,
+            reason,
+          },
+        },
+        409
+      );
+      return;
+    }
+    res.redirect(303, `${versePage(req)}#approvals`);
   });

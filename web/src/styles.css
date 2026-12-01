@@ -1695,3 +1695,127 @@ mark {
   background: var(--page);
   cursor: pointer;
 }
+
+/* Approvals and acceptance (#119): each verse's status, who approves what,
+   and the admin's form to accept without full approval. */
+.vstatus {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin: var(--space-1) 0 0;
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.75rem;
+  padding: 0 0.65rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  font-variant-numeric: lining-nums;
+}
+.chip.none {
+  border-style: dashed;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+.chip.accepted {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.chip.forced {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.vstatus .you {
+  color: var(--text-secondary);
+}
+.approvals {
+  max-width: var(--measure);
+  font-family: var(--sans);
+}
+.roster {
+  margin: var(--space-1) 0 var(--space-2);
+  padding: 0;
+  list-style: none;
+  font-size: 0.9375rem;
+}
+.roster li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding-block: 0.45rem;
+  border-top: 1px solid var(--hairline);
+}
+.roster li span:last-child {
+  color: var(--text-secondary);
+  text-align: right;
+}
+.roster li span.yes {
+  color: var(--text);
+  font-weight: 600;
+}
+.approvals .acts,
+.history li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem var(--space-1);
+}
+.approvals .acts form,
+.history form {
+  margin: 0;
+}
+.approvers {
+  color: var(--text-secondary);
+}
+.approvals .hint {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+.account-form.force {
+  max-width: var(--measure);
+  margin-top: var(--space-3);
+  border-color: var(--accent);
+}
+.force h3 {
+  margin-top: 0;
+  font-size: 1rem;
+}
+.force .roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-2);
+  padding: 0;
+  border: 0;
+}
+.force .roles label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  margin: 0;
+  font-weight: 400;
+}
+.force textarea {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.375rem;
+  background: var(--page);
+  color: var(--text);
+  font: inherit;
+  resize: vertical;
+}
+.members .num {
+  text-align: right;
+  font-variant-numeric: lining-nums tabular-nums;
+  white-space: nowrap;
+}

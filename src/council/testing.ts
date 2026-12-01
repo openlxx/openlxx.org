@@ -21,12 +21,33 @@ const reachable = await connect().then(
 // For describe.skipIf.
 export const skipWithoutCouncilDb = !reachable && !process.env.CI;
 
+// Test files run in parallel, and some tests count the active members (#119)
+// or commit rows on several connections. Every test that touches council
+// data holds this lock, so they take turns and see only their own members.
+const takeTurn = (client: pg.Client) =>
+  client.query("SELECT pg_advisory_xact_lock(hashtext('council tests'))");
+
 // Runs fn in a transaction that is always rolled back, so tests leave no rows.
 export async function withRollback(fn: (db: pg.ClientBase) => Promise<void>): Promise<void> {
   const client = await connect();
   try {
     await client.query("BEGIN");
+    await takeTurn(client);
     await fn(client);
+  } finally {
+    await client.query("ROLLBACK").catch(() => undefined);
+    await client.end();
+  }
+}
+
+// For a test that commits rows on connections of its own (and removes them):
+// runs fn while holding the turn, so no other council test sees those rows.
+export async function inTurn(fn: () => Promise<void>): Promise<void> {
+  const client = await connect();
+  try {
+    await client.query("BEGIN");
+    await takeTurn(client);
+    await fn();
   } finally {
     await client.query("ROLLBACK").catch(() => undefined);
     await client.end();

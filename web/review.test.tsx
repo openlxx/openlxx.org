@@ -38,21 +38,30 @@ describe("review pages", () => {
       expect(study, `${c.slug} ${c.chapter}`).not.toBeNull();
       const verses = study!.items.filter((i) => i.kind === "verse");
       expect(verses).toHaveLength(c.verses);
-      expect(page({ chapter: study!, council: { members: 0, versions: {} } })).toContain("<h1>");
+      expect(
+        page({
+          chapter: study!,
+          council: { members: 0, versions: {}, approvals: {}, accepted: {} },
+        })
+      ).toContain("<h1>");
     }
   }, 300_000);
 
   it("addresses lettered and ranged verses and lettered chapters", async () => {
     const gen = (await chapter("genesis", "31"))!;
-    const html = page({ chapter: gen, verse: "48a", council: { members: 2, versions: {} } });
+    const html = page({
+      chapter: gen,
+      verse: "48a",
+      council: { members: 2, versions: {}, approvals: {}, accepted: {} },
+    });
     expect(html).toContain("Genesis 31:48a");
     expect(html).toContain("The council has 2 members.");
     expect(html).toContain(`href="${SIGN_IN}"`);
     expect(html).not.toContain("<form");
     // The chapter's verses link to their own pages.
-    expect(page({ chapter: gen, council: { members: 1, versions: {} } })).toContain(
-      `href="${reviewHref("genesis", "31", "48a")}"`
-    );
+    expect(
+      page({ chapter: gen, council: { members: 1, versions: {}, approvals: {}, accepted: {} } })
+    ).toContain(`href="${reviewHref("genesis", "31", "48a")}"`);
 
     const exod = (await chapter("exodus", "37"))!;
     expect(exod.items.some((i) => i.kind === "verse" && i.verse === "4-5")).toBe(true);
@@ -60,16 +69,23 @@ describe("review pages", () => {
 
     const esth = (await chapter("esther", "a"))!;
     expect(esth.label).toBe("A");
-    expect(page({ chapter: esth, verse: "1", council: { members: 0, versions: {} } })).toContain(
-      "Esther, addition A, verse 1"
-    );
+    expect(
+      page({
+        chapter: esth,
+        verse: "1",
+        council: { members: 0, versions: {}, approvals: {}, accepted: {} },
+      })
+    ).toContain("Esther, addition A, verse 1");
     expect(reviewHref("esther", "A", "1")).toBe("/review/esther/a/1/");
     expect(reviewHref("genesis", "1", "34,36b")).toBe("/review/genesis/1/34%2C36b/");
   });
 
   it("shows a chapter printed inside another, linked to its review", async () => {
     const esth = (await chapter("esther", "3"))!;
-    const html = page({ chapter: esth, council: { members: 0, versions: {} } });
+    const html = page({
+      chapter: esth,
+      council: { members: 0, versions: {}, approvals: {}, accepted: {} },
+    });
     expect(html).toContain("Swete prints");
     expect(html).toContain('href="/review/esther/b/"');
   });
@@ -91,7 +107,7 @@ describe("review pages", () => {
     const fresh = page({
       chapter: gen,
       verse: "1",
-      council: { members: 1, versions: {}, csrf: "t", view: {} },
+      council: { members: 1, versions: {}, approvals: {}, accepted: {}, csrf: "t", view: {} },
     });
     expect(fresh).toContain('name="base" value="0"');
     expect(fresh).toMatch(new RegExp(`<textarea[^>]*>${literal.slice(0, 20)}`));
@@ -119,6 +135,8 @@ describe("review pages", () => {
       council: {
         members: 2,
         versions,
+        approvals: {},
+        accepted: {},
         view: { open: 1, compare: [1, 2], saved: { number: 2, base: 0 } },
       },
     });
@@ -134,7 +152,62 @@ describe("review pages", () => {
       /<ins><span class="visually-hidden">added: <\/span>created &lt;b&gt;<\/ins>/
     );
     // The chapter shows each verse's newest version.
-    expect(page({ chapter: gen, council: { members: 2, versions } })).toContain("Readable v2");
+    expect(
+      page({ chapter: gen, council: { members: 2, versions, approvals: {}, accepted: {} } })
+    ).toContain("Readable v2");
+  });
+
+  it("shows each verse's status, who approves what and the admin's form", async () => {
+    const gen = (await chapter("genesis", "1"))!;
+    const ref = "gen.1.1";
+    const at = "2026-11-30T14:05:00Z";
+    const council = {
+      members: 3,
+      versions: {
+        [ref]: [
+          { number: 1, text: "one", author: "Anna", at },
+          { number: 2, text: "two", author: "Basil", at },
+        ],
+      },
+      approvals: {
+        [ref]: [
+          { member: "Anna", number: 2 },
+          { member: "Basil", number: 1 },
+        ],
+      },
+      accepted: { [ref]: { number: 1, forced: { by: "Anna", reason: "Clement <away>" }, at } },
+      roster: ["Anna", "Basil", "Clement"],
+    };
+    // The chapter: a status on every verse, and where the member's approval stands.
+    const chapterPage = page({
+      chapter: gen,
+      council: { ...council, csrf: "t", you: { name: "Basil", admin: false } },
+    });
+    expect(chapterPage).toContain("Accepted by an admin: v1 · 1 of 3");
+    expect(chapterPage).toContain("In review: v2 · 1 of 3");
+    expect(chapterPage).toContain("Your approval is on v1, an earlier version");
+    expect(chapterPage).toContain("No version yet");
+
+    // The verse, for an admin: the reason, the roster, the buttons and the form.
+    const admin = page({
+      chapter: gen,
+      verse: "1",
+      council: { ...council, csrf: "t", view: {}, you: { name: "Anna", admin: true } },
+    });
+    expect(admin).toContain("v1 was accepted by Anna without full approval");
+    expect(admin).toContain("Clement &lt;away&gt;");
+    expect(admin).toMatch(/Basil<\/span><span class="yes">Approved v1, an earlier version/);
+    expect(admin).toMatch(/Clement<\/span><span>Not yet/);
+    expect(admin).toContain("You approved v2");
+    expect(admin).toContain('action="/review/genesis/1/1/withdraw#approvals"');
+    expect(admin).toContain('action="/review/genesis/1/1/accept#approvals"');
+    expect(admin).toContain("Approve v1");
+    expect(admin).not.toContain("Approve v2");
+
+    // Signed out: everything to read, no forms that write.
+    const out = page({ chapter: gen, verse: "1", council: { ...council, view: {} } });
+    expect(out).toContain("approved by Anna");
+    expect(out).not.toContain('method="post"');
   });
 
   it("shows threads on each layer, marks their words and keeps moved ones quoted", async () => {
