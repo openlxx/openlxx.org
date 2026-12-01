@@ -227,7 +227,7 @@ notes cite beads from the project's first home, jamesaorson/ursinia
 | `data/schema/*.schema.json` | The JSON Schema of each kind of YAML data file (concordance, avoid list, overrides, phrases, generated chapters, translation); every data file's first line names its schema, and `make check/data` validates them all; see "Data files" in `data/README.md` |
 | `data/reports/` | Generated: LXX lemma coverage, unresolved forms, capitals |
 | `data/schema.sql` | The database schema and data dictionary |
-| `data/audio/` | Word and lemma audio: `word/` holds the MP3s, `words.tsv` what each was made from; rules in `data/audio/README.md` |
+| `data/audio/` | Word and lemma audio: `word/` holds the MP3s, `words.tsv` what each was made from; `capitals.tsv` the accented form each word in Swete's capitals is said by; rules in `data/audio/README.md` |
 | `src/gsb/` | All GSB tooling (TypeScript), one `*-cli.ts` or script per `npm run gsb:*` command in `package.json`, with Vitest tests beside each file |
 | `src/gsb/db.ts`, `src/gsb/db-cli.ts` | Loader: `data/` text files to SQLite at `build/gsb/gsb.sqlite` (gitignored). A new input needs a `CREATE TABLE` in `schema.sql`, an insert in `writeSql` in `src/gsb/db.ts`, and its path in `GSB_DB_INPUTS` in the `Makefile` |
 | `web/` | The site: React pages in `web/src/`, their data loaders in `web/*.ts`, prerendered from the database by `web/prerender.ts`; it reads nothing under `data/` but the homepage's numbers and the audio |

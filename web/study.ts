@@ -148,7 +148,7 @@ const nums = (s: string | null) => (s ? s.split(" ").map(Number) : []);
 
 /** What a word's flags (words.flags) tell a reader; internal flags are left out. */
 const FLAG_NOTES: Record<string, string> = {
-  caps: "Printed in Swete's unaccented capitals: its accent is not known, so the word itself has no audio.",
+  caps: "Printed in Swete's unaccented capitals; the audio says its accented form.",
   decap: "Printed in Swete's unaccented capitals; the accent is restored.",
   "lemma?": "Lemma uncertain: guessed from several candidates or without accents.",
   bracket: "Swete prints letters of it in square brackets, lost in the manuscript.",

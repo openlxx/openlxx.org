@@ -42,8 +42,8 @@ describe("the study edition from the database", () => {
     expect(made).toMatchObject({ sense: "make", audio: "e1poi3hsen.mp3", english: "made" });
     expect(genesis1.parses["V-AAI-3S"]).toBe("Verb, aorist active indicative, 3rd person singular");
     expect(genesis1.lemmas["ποιέω"].senses[0]).toMatchObject({ sense: "make", gloss: "make" });
-    // Swete's capitals have no word audio, but their lemma does.
-    expect(verse.words[1].audio).toBeUndefined();
+    // Swete's capitals say their recorded accented form (ΑΡΧΗ as ἀρχῇ), and their lemma plays too.
+    expect(verse.words[1]).toMatchObject({ word: "ΑΡΧΗ", audio: "a1rxh57.mp3" });
     expect(genesis1.lemmas["ἀρχή"].audio).toBe("a1rxh3.mp3");
     expect(genesis1.readHref).toBe("/read/genesis/1/");
     expect(genesis1.next?.href).toBe("/study/genesis/2/");

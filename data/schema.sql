@@ -161,11 +161,24 @@ CREATE TABLE pronunciations (
 ) WITHOUT ROWID;
 
 -- Every Septuagint word (words.word) and lemma (words.lemma) as printed, with
--- the spelling it is said by. Words still in Swete's unaccented capitals
--- (flag caps) are not here: their stress is unknown. Numerals are not said.
+-- the spelling it is said by. A word still in Swete's unaccented capitals
+-- (flag caps) is said by its spoken form in spoken_capitals ('ΕΝ' is 'ἐν').
+-- Numerals are not said.
 CREATE TABLE pronunciation_keys (
-  text     TEXT PRIMARY KEY,  -- 'Θεὸς', 'μήν (II)'
+  text     TEXT PRIMARY KEY,  -- 'Θεὸς', 'μήν (II)', 'ΑΡΧΗ'
   spelling TEXT NOT NULL REFERENCES pronunciations(spelling)
+) WITHOUT ROWID;
+
+-- Each word still in Swete's unaccented capitals (flag caps) with the
+-- accented form its audio says, and why (data/audio/capitals.tsv). The
+-- printed text keeps the capitals. An empty spoken form means no audio.
+CREATE TABLE spoken_capitals (
+  ref      TEXT NOT NULL,     -- 'gen.1.1'
+  n        INTEGER NOT NULL,  -- words.n
+  capitals TEXT NOT NULL,     -- 'ΑΡΧΗ'
+  spoken   TEXT NOT NULL,     -- 'ἀρχῇ'
+  basis    TEXT NOT NULL,     -- the same form elsewhere in Swete, lemma and morphology
+  PRIMARY KEY (ref, n)
 ) WITHOUT ROWID;
 
 -- Words the readable layer does not use, with the replacement and the reason.
