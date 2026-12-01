@@ -592,6 +592,9 @@
 - word: "hos.14.9#19"
   subject: ""
   why: "Its subject is δίκαιοι before it; the rules added \"they\" as well."
+- word: "hos.12.5#10"
+  english: "his/its"
+  why: "μνημόσυνον αὐτοῦ: the rules gave \"its\" with no thing in the verse; the open form (was part of a pin for \"the the Lord\", now fixed by rule, integration pass 2026-11-29)."
 - verse: "hos.5.3"
   why: "οὐκ ἄπεστιν: the rules put the negation inside the gloss \"is absent\" (\"is not absent\"), which the lint cannot match (rule fault: negation inside a \"be X\" gloss, as Prov 25:10). Otherwise as generated."
   literal:
@@ -611,6 +614,3 @@
     - ["committed fornication,", [13, commit-fornication, "ἐκπορνεύω"]]
     - ["Israel", 16]
     - ["was defiled.", [15, defile, "μιαίνω"]]
-- word: "hos.12.5#10"
-  english: "his/its"
-  why: "μνημόσυνον αὐτοῦ: the rules gave \"its\" with no thing in the verse; the open form (was part of a pin for \"the the Lord\", now fixed by rule, integration pass 2026-11-29)."

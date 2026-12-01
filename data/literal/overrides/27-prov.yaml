@@ -12,9 +12,6 @@
   tag: "ADV"
   sense: where
   why: "οὗ ἐάν: the adverb \"where ever\", answered by ἐκεῖ."
-- word: "prov.21.2#3"
-  sense: appear
-  why: "φαίνεται middle: appears, seems (to himself righteous)."
 - word: "prov.21.2#8"
   tag: "N-APF"
   why: "καρδίας is the accusative plural object of κατευθύνει: hearts."
@@ -36,9 +33,6 @@
 - word: "prov.21.9#6"
   sense: than
   why: "After κρεῖσσον: than."
-- word: "prov.21.11#10"
-  subject: ""
-  why: "σοφός is the subject; no second pronoun (rule fault: a substantive adjective subject is not counted)."
 - word: "prov.21.12#1"
   tag: "V-PAI-3S"
   why: "Present in a proverb (the 1 Kgdms row is imperfect)."
@@ -152,9 +146,6 @@
 - word: "prov.22.16#10"
   english: "to rich"
   why: "Substantive πλουσίῳ, the recipient; the adjective's (dative \"in\") is for its own object."
-- word: "prov.22.18#17"
-  english: "lips"
-  why: "After ἐπί the dative takes no helper; \"upon your with lips\" does not read."
 - word: "prov.23.4#5"
   english: "to rich"
   why: "Substantive πλουσίῳ; the adjective's (dative \"in\") is for its own object."
@@ -834,9 +825,6 @@
 - word: "prov.11.24#10"
   english: "who"
   why: "οἵ, persons (συνάγοντες): \"who\"."
-- word: "prov.11.28#12"
-  sense: rise
-  why: "ἀνατελεῖ intransitive here: \"this will rise\" (the form row's sense raise is Gen 3:18's)."
 - word: "prov.11.29#1"
   english: "The [one]"
   why: "ὁ μὴ συνπεριφερόμενος: the article of a substantival participle; the rules dropped \"[one]\"."
@@ -896,9 +884,6 @@
 - word: "prov.12.19#1"
   tag: "N-NPN"
   why: "χείλη ἀληθινά is the subject of κατορθοῖ."
-- word: "prov.12.19#7"
-  sense: quick
-  why: "ταχύς the adjective with μάρτυς: \"quick testifier\"."
 - word: "prov.12.20#2"
   before: "[is]"
   why: "δόλος ἐν καρδίᾳ τεκταινομένου κακά: verbless clause."
@@ -2387,9 +2372,6 @@
 - word: "prov.5.4#4"
   english: "than gall"
   why: "Genitive of comparison after πικρότερον; the than-rule takes only persons, pronouns and demonstratives."
-- word: "prov.5.4#9"
-  english: "knife"
-  why: "μᾶλλον μαχαίρας διστόμου: genitive of comparison; \"than\" goes on διστόμου, which moves before it."
 - word: "prov.5.4#10"
   english: "than two-mouthed"
   why: "Genitive of comparison after μᾶλλον, \"more than two-mouthed knife\"."
@@ -2880,18 +2862,6 @@
     - ["going forward", [8, infinitive], [9, go-forward, "προέρχομαι"]]
     - ["the springs", 10, 11]
     - ["of the waters,", 12, 13]
-- verse: "prov.8.25"
-  why: "πρὸ τοῦ ὄρη ἑδρασθῆναι: τοῦ is the infinitive's article and ὄρη the accusative subject of the passive infinitive, \"before mountains' being set firm\" (possessive gerund); the rules read τοῦ with ὄρη (article-disagrees error)."
-  literal:
-    - ["before", 1]
-    - ["mountains'", 3]
-    - ["being set firm,", [2, infinitive], [4, set-firm, "ἑδράζω"]]
-    - ["but", 6]
-    - ["before", 5]
-    - ["all", 7]
-    - ["hills", [8, hill, "βουνός"]]
-    - ["he/she/it begets", [9, beget, "γεννάω"]]
-    - ["me.", 10]
 # Proverbs 17-20
 - word: "prov.17.1#7"
   sense: than
@@ -3314,9 +3284,6 @@
 - word: "prov.27.21#5"
   before: "[is]"
   why: "Verbless: δοκίμιον ... πύρωσις."
-- word: "prov.27.21#11"
-  english: "of extolling"
-  why: "The rule spelled \"extoling\" (spelling warning: ἐγκωμιάζω extol needs %double)."
 - word: "prov.27.21#12"
   english: "him/it"
   why: "αὐτόν is ἀνήρ, the subject; the rules skip the clause's own subject and took χρυσῷ, \"it\". The open form, not a referent."
@@ -3349,9 +3316,6 @@
 - word: "prov.27.26#4"
   sense: for
   why: "εἰς ἱματισμόν: purpose, \"for clothing\"."
-- word: "prov.27.27#16"
-  english: "attendants"
-  why: "σῶν θεραπόντων: the possessive σῶν already takes \"of\"; \"of your of attendants\" doubled the helper."
 - verse: "prov.28.1"
   why: "Φεύγει ἀσεβής: the substantive adjective is the subject, but the rules do not move it and gave \"He flees ungodly\", making the ungodly the object (false actor; rule fault: a nominative substantive adjective after its verb should be its subject). μηδενὸς διώκοντος is a genitive absolute, subject first: \"nothing pursuing\"."
   literal:

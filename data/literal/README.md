@@ -741,6 +741,25 @@ pins retired" block):
 - *Τί + article + noun + τοῦτο + a first or second person verb* is "What
   [is] this matter you did?", as Τί τοῦτο.
 
+**Added for the Pentateuch faults** (#72; tests in the test file's "#72"
+block):
+- *οὐ-questions past a demonstrative:* οὐ, a demonstrative, εἰμί: "Is this
+  not the utterance which [the] Lord spoke?" (Οὐ τοῦτό ἐστιν τὸ ῥῆμα ...;),
+  the auxiliary first, a subject moved before the verb left after "not".
+- *Questions past adverbs:* an interrogative, adverbs, then its verb inverts
+  with the adverbs after the verb and its object pronouns: Ἵνα τί οὕτως
+  ποιεῖς "Why do you do so", ἵνα τί οὕτως παρελογίσω με "Why did you cheat me
+  so".
+- *πᾶς after its noun:* article + noun + agreeing πᾶς is "all the" (τοῦ λαοῦ
+  παντός "of all the people"), not when a phrase of its own follows πᾶς (τὸν
+  Λευίτην πάντα τὸν χρόνον, τὸν βασιλέα πάντα Ἰσραήλ, τὰ ῥήματα πάντα ταῦτα).
+- *Predicate adjectives with a first or second person εἰμί:* an anarthrous
+  nominative adjective right before the verb (not an imperative, not after
+  an article, καί, a negation or another adjective, not a possessive
+  adjective) goes after it: ἐγὼ δὲ ἄλογός εἰμι "But I am speechless",
+  Εὐλογητὸς ἔσῃ "You will be blessed", μετὰ ἐκλεκτοῦ ἐκλεκτὸς ἔσῃ "with choice
+  you will be choice".
+
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
 Swete's capital at the start of direct speech (which also gets a comma).

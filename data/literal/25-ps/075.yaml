@@ -109,8 +109,8 @@
   status: draft
   literal:
     - ["You", 1]
-    - ["fearful", [2, fearful, "φοβερός"]]
-    - ["are,", 3]
+    - ["are", 3]
+    - ["fearful,", [2, fearful, "φοβερός"]]
     - ["and", 4]
     - ["who", 5]
     - ["will withstand", [6, withstand, "ἀνθίστημι"]]

@@ -163,8 +163,9 @@
     - ["he/she/it brought upon", [24, bring-upon, "ἐπιφέρω"]]
     - ["the Jews,", 25, 26]
     - ["what", 27]
-    - ["further", 28]
-    - ["you seek after?", [29, seek-after, "ἐπιζητέω"]]
+    - ["do you", [29, seek-after, "ἐπιζητέω"]]
+    - ["seek after", {cont: 29}]
+    - ["further?", 28]
 
 - verse: 8
   status: draft

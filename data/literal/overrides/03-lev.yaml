@@ -494,28 +494,6 @@
 - word: "lev.8.23#3"
   english: "him/it"
   why: "αὐτόν is the ram; open form."
-- verse: "lev.8.27"
-  why: "ἀνήνεγκεν αὐτὰ ἀφαίρεμα: the accusative ἀφαίρεμα, predicate of αὐτά, was moved before the verb as its subject (\"removed portion brought them up\"); rule fault: a neuter accusative after an object pronoun taken as the subject."
-  literal:
-    - ["and", 1]
-    - ["he/she/it laid on", 2]
-    - ["entire", 3]
-    - ["upon", 4]
-    - ["the hands", 5, 6]
-    - ["of Aaron", 7]
-    - ["and", 8]
-    - ["upon", 9]
-    - ["the hands", 10, 11]
-    - ["of his", 14]
-    - ["sons,", [12, absorbed], 13]
-    - ["and", 15]
-    - ["brought", 16]
-    - ["them", 17]
-    - ["up", {cont: 16}]
-    - ["removed portion", [18, removed-portion, "ἀφαίρεμα"]]
-    - ["in front of", 19]
-    - ["[the]"]
-    - ["Lord.", 20]
 - verse: "lev.8.29"
   why: "ἀφεῖλεν αὐτὸ ἐπίθεμα: as 8:27, the predicate accusative was made the subject (\"laid-on portion removed it\")."
   literal:
@@ -1416,9 +1394,6 @@
 - word: "lev.19.20#18"
   english: "has not been redeemed"
   why: "λελύτρωται, perfect passive: she has not been ransomed. λυτρόω's (voice middle) makes the perfect active, \"has not redeemed\", which reverses who acts. Rule fault: (voice middle) cannot tell a perfect passive by its context."
-- word: "lev.19.20#23"
-  english: "her"
-  why: "αὐτῇ: the housemaid (αὕτη), not ἐλευθερία \"freedom\", a thing, which gave \"it\"."
 - word: "lev.19.20#29"
   sense: because
   why: "ὅτι gives the reason."
@@ -2551,12 +2526,6 @@
 - word: "lev.26.22#12"
   subject: "they"
   why: "τὰ θήρια ... κατέδεται: the neuter plural subject takes a plural English verb; \"he/she/it will devour\" lost the beasts as subject."
-- word: "lev.25.16#3"
-  sense: more
-  why: "πλεῖον τῶν ἐτῶν: the comparative, \"more of the years\"; \"more many\" is not English."
-- word: "lev.25.51#4"
-  sense: more
-  why: "πλεῖον τῶν ἐτῶν: the comparative, as 25:16."
 - word: "lev.19.31#5"
   english: "to the"
   why: "τοῖς ἐπαοιδοῖς οὐ προσκολληθήσεσθε: the dative is what one is joined to; with no helper \"the enchanters\" read as the subject."

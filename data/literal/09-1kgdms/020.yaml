@@ -244,10 +244,11 @@
     - ["your", 33]
     - ["father", [31, absorbed], 32]
     - ["why", [34, why-phrase], [35, why]]
-    - ["so", 36]
-    - ["you bring", [37, bring-in, "εἰσάγω"]]
+    - ["do you", [37, bring-in, "εἰσάγω"]]
+    - ["bring", {cont: 37}]
     - ["me", 38]
-    - ["in?", {cont: 37}]
+    - ["in", {cont: 37}]
+    - ["so?", 36]
 
 - verse: 9
   status: draft

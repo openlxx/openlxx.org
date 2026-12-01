@@ -112,8 +112,8 @@
   status: draft
   literal:
     - ["Is", 3]
-    - ["not", 1]
     - ["this", 2]
+    - ["not", 1, {cont: 3}]
     - ["[the one]"]
     - ["in", 4]
     - ["which", 5]

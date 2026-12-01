@@ -1641,6 +1641,17 @@ function pasSense(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) => 
   ) {
     return "all";
   }
+  // τοῦ λαοῦ παντός "all the people": after its article and noun
+  if (
+    p &&
+    is(p, "N") &&
+    agree(p, x) &&
+    is(at(i - 2), "T") &&
+    agree(at(i - 2), p) &&
+    !is(nx, "N", "D") &&
+    !(is(nx, "T") && agree(x, nx) && is(at(i + 2), "N"))
+  )
+    return "all";
   if (numOf(x) === "S" && !is(nx, "T") && !(nx && u(nx, "sense") === "land")) return "every";
   return "all";
 }
@@ -3030,7 +3041,12 @@ function markMh(env: Env, units: Unit[]): Unit[] {
       (!p || lemmaIn(p, "καί") || T(u(x, "speech")) || T(u(x, "cap"))) &&
       questionEnd(i)
     ) {
-      const k = nx && is(nx, "ADV") && !isInterrogative(nx) ? i + 2 : i + 1;
+      // (past one adverb, or a demonstrative before εἰμί: Οὐ τοῦτό ἐστιν τὸ ῥῆμα;)
+      const k =
+        nx &&
+        ((is(nx, "ADV") && !isInterrogative(nx)) || (is(nx, "D") && lemmaIn(at(i + 2), "εἰμί")))
+          ? i + 2
+          : i + 1;
       const interrogative = (y: U) => isInterrogative(y) || (lemmaIn(y, "τίς") && is(y, "I"));
       const ok =
         at(k) &&

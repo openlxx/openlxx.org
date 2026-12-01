@@ -101,9 +101,9 @@
 - verse: 7
   status: draft
   literal:
-    - ["Not", 1]
+    - ["Was", 3]
     - ["this", 2]
-    - ["was", 3]
+    - ["not", 1, {cont: 3}]
     - ["your", 4]
     - ["insolence", [5, absorbed], [6, insolence, "ὕβρις"]]
     - ["from", 7]

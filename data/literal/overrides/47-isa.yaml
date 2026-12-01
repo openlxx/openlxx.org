@@ -127,9 +127,6 @@
 - word: "isa.66.13#7"
   sense: i-also
   why: "οὕτως κἀγώ: \"so I also\"; \"so and I\" does not read."
-- word: "isa.66.14#14"
-  sense: rise
-  why: "τὰ ὀστᾶ ὑμῶν ... ἀνατελεῖ: intransitive, the bones \"will rise\" (sprout); the form row's raise is transitive (Gen 3:18)."
 - word: "isa.66.14#26"
   tag: "V-PAP-DPM"
   why: "τοῖς ἀπειθοῦσιν: the dative participle after the article, \"to the [ones] disobeying\", not the indicative."
@@ -168,9 +165,6 @@
 - word: "isa.38.19#14"
   tag: "R-NPN"
   why: "παιδία ..., ἃ ἀναγγελοῦσιν: the relative is the subject of ἀναγγελοῦσιν (the children will declare), not its object."
-- word: "isa.38.19#15"
-  subject: ""
-  why: "ἃ ἀναγγελοῦσιν: the relative is the subject; \"whom they will declare\" was a wrong actor."
 - word: "isa.38.22#4"
   after: "[is]"
   why: "Τοῦτο σημεῖον ... is verbless: \"This [is] sign\" (as 4 Kgdms 20:9)."
@@ -1746,38 +1740,6 @@
 - word: "isa.29.15#2"
   english: "the [ones]"
   why: "οἱ βαθέως βουλὴν ποιοῦντες: the article goes with the participle past the adverb and object, \"the [ones] deeply making counsel\" (as isa.33.13#2)."
-- verse: "isa.25.6"
-  why: "ποιήσει Κύριος σαβαώθ: the subject moved without its title σαβαώθ, \"[the] Lord will make Sabaoth\", Sabaoth read as the object (rule fault: a name in apposition after Κύριος should move with it)."
-  literal:
-    - ["And", 1]
-    - ["[the]"]
-    - ["Lord", 3]
-    - ["Sabaoth", 4]
-    - ["will make", 2]
-    - ["to all", 5]
-    - ["the nations;", 6, 7]
-    - ["upon", 8]
-    - ["this", 11]
-    - ["mountain", [9, absorbed], 10]
-    - ["they will drink", [12, drink, "πίνω"]]
-    - ["gladness,", [13, gladness, "εὐφροσύνη"]]
-    - ["they will drink", [14, drink, "πίνω"]]
-    - ["wine;", 15]
-- verse: "isa.28.5"
-  why: "ἔσται Κύριος σαβαὼθ ὁ στέφανος: the subject moved without σαβαώθ, \"[the] Lord will be Sabaoth the crown\", Sabaoth read as the predicate (rule fault, as isa.25.6)."
-  literal:
-    - ["On that", 3]
-    - ["day", [1, absorbed], 2]
-    - ["[the]"]
-    - ["Lord", 5]
-    - ["Sabaoth", 6]
-    - ["will be", 4]
-    - ["the crown", 7, 8]
-    - ["of the hope", 9, 10]
-    - ["the [one] having been plaited", 11, [12, plait, "πλέκω"]]
-    - ["of the glory", 13, 14]
-    - ["to the [one] having been left", 15, [16, leave, "καταλείπω"]]
-    - ["of the people;", 17, 18]
 - verse: "isa.29.7"
   why: "ὁ πλοῦτος ἁπάντων τῶν ἐθνῶν: ἅπας + article + noun gave \"the of entire nations\" (rule fault: ἅπας before an article should go like πᾶς, \"all the\")."
   literal:
@@ -2011,9 +1973,6 @@
 - word: "isa.7.25#5"
   subject: ""
   why: "πᾶν ὄρος ἀροτριώμενον ἀροτριαθήσεται: the mountain is the stated subject; no pronoun."
-- word: "isa.8.2#7"
-  sense: unrendered
-  why: "τὸν Οὐρείαν: the article before a name is not rendered (\"the Uriah\")."
 - word: "isa.8.3#2"
   tag: "V-2AAI-1S"
   why: "προσῆλθον πρὸς τὴν προφῆτιν: the prophet speaks (8:1 πρὸς μέ, 8:3 εἶπεν Κύριός μοι), \"I approached\"."
@@ -3123,10 +3082,6 @@
 - word: "isa.44.26#13"
   english: "the [one]"
   why: "ὁ λέγων Ἰερουσαλήμ ...: the substantival participle (as 44:27-28 render it); read as attributive it lost its article."
-- word: "isa.44.26#27"
-  sense: rise
-  subject: ""
-  why: "τὰ ἔρημα αὐτῆς ἀνατελεῖ: her desolate [places] spring up (intransitive); \"her desolate he/she/it will raise\" made them the object."
 # Isaiah 30-33 (pins)
 - verse: "isa.30.8"
   why: "ὅτι ἔσται εἰς ἡμέρας ταῦτα: ταῦτα (neuter plural) is the subject of ἔσται; the rules gave \"he/she/it will be for days these\", reading it as an adjective of the feminine ἡμέρας (wrong role)."
@@ -3649,9 +3604,6 @@
 - word: "isa.58.9#2"
   tag: "V-FMI-2S"
   why: "τότε βοήσῃ: the future middle, you will cry out (the next verb answers you), not a subjunctive."
-- word: "isa.58.10#14"
-  sense: rise
-  why: "ἀνατελεῖ ἐν τῷ σκότει τὸ φῶς σου: your light will rise; the form row's sense raise made the light the object."
 - word: "isa.58.10#19"
   tag: "N-NSN"
   why: "τὸ φῶς σου is the subject of ἀνατελεῖ."
@@ -4310,9 +4262,6 @@
 - word: "isa.45.13#10"
   after: "[are]"
   why: "πᾶσαι αἱ ὁδοὶ αὐτοῦ εὐθεῖαι: verbless; without it the ways read as a second object of ἤγειρα."
-- word: "isa.45.13#12"
-  sense: straight
-  why: "εὐθεῖαι, the adjective agreeing with ὁδοί: straight ways, not \"at once\"."
 - word: "isa.45.14#12"
   sense: sabeans
   why: "οἱ Σαβαεὶμ ἄνδρες ὑψηλοί beside Egypt and the Ethiopians: the Sabeans, Hebrew Seba'im; not Zebaim of 2 Esdras."
@@ -4854,9 +4803,6 @@
 - word: "isa.16.13#1"
   after: "[is]"
   why: "τοῦτο ῥῆμα ὃ ἐλάλησεν Κύριος: a verbless predicate demonstrative; without [is] the verse is a fragment."
-- word: "isa.16.14#5"
-  english: "three"
-  why: "ἐν τρισὶν ἔτεσιν: the dative helper was doubled onto the numeral, \"In three in years\" (rule fault .69 (14))."
 - word: "isa.17.3#3"
   subject: ""
   why: "οὐκέτι ἔσται ὀχυρά: the neuter plural ὀχυρά (strongholds) is the subject; \"he/she/it will be fortified\" said someone would not be fortified."

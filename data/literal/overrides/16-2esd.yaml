@@ -18,9 +18,6 @@
 - word: "2esd.7.6#5"
   after: "[was]"
   why: "καὶ αὐτὸς γραμματεὺς ταχύς: a verbless clause; \"and he quick scribe\" does not read."
-- word: "2esd.7.6#7"
-  sense: quick
-  why: "ταχύς the adjective with γραμματεύς, \"quick scribe\", not the adverb."
 - word: "2esd.7.6#11"
   english: "which"
   why: "ὃν agrees with νόμῳ (masculine), the law the Lord gave; the nearest person Μωυσῆ gave \"whom\", saying the Lord gave Moses."
@@ -209,9 +206,6 @@
   sense: jeshua
   english: "of Jeshua"
   why: "Jeshua the high priest, son of Jozadak."
-- word: "2esd.22.26#6"
-  english: "of Jehozadak"
-  why: "Ἰησοῦ Εἰωσεδέκ: the father's name in the genitive (of Jozadak), not an apposition to Jeshua."
 - word: "2esd.22.27#13"
   sense: unrendered
   english: ""
@@ -752,9 +746,6 @@
 - word: "2esd.14.19#17"
   after: "[is]"
   why: "Τὸ ἔργον πλατὺ καὶ πολύ: a verbless clause; \"The work broad and many\" does not read."
-- word: "2esd.14.23#12"
-  before: "[there]"
-  why: "καὶ οὐκ ἦν ἐξ ἡμῶν ... ἀνήρ: existential, \"and was not out of us man\" does not read."
 - word: "2esd.15.1#2"
   before: "[there]"
   why: "Καὶ ἦν κραυγή: existential, \"And was outcry\" does not read."
@@ -950,9 +941,6 @@
     - ["Israel,", 30]
     - ["the [ones] being found,", 31, [32, find, "εὑρίσκω"]]
     - ["raised high.", 17]
-- word: "2esd.1.1#5"
-  english: "year"
-  why: "ἐν τῷ πρώτῳ ἔτει: ἐν already gives \"in\"; the noun's dative helper doubled it, \"in the first on year\" (rule fault: a dative helper inside ἐν + dative)."
 - word: "2esd.1.1#25"
   sense: all
   why: "ἐν πάσῃ βασιλείᾳ αὐτοῦ: \"in all his kingdom\" (as 2chr.36.22); \"every his kingdom\" does not read."
@@ -1153,9 +1141,6 @@
 - word: "2esd.17.44#2"
   before: "[ones]"
   why: "οἱ ᾄδοντες: the article with a participle and no noun, \"the [ones] singing\" (as 17:1); before the comma the rules gave \"the singing\", a noun."
-- word: "2esd.17.46#2"
-  english: "Nethinim"
-  why: "οἱ Ναθεινείμ: the gloss is already plural; the rules added -s, \"The Nethinims\"."
 - word: "2esd.17.54#6"
   lemma: "Ἁδασάν (II)"
   why: "υἱοὶ Ἁδασάν: the Nethinim family Harsha (2 Esdras 2:52 Ἁρησά), not the town Hadashah of Joshua 15:37."
@@ -1499,38 +1484,6 @@
   tag: "N-PRI"
   sense: name
   why: "Διά in the list of Nebo's sons (Ezra 10:43 Jaddai): the name, not the preposition διά \"through\"."
-- verse: "2esd.23.18"
-  why: "οὐχὶ οὕτως ἐποίησαν οἱ πατέρες ὑμῶν ...;: the question expecting yes, inverted by the οὐ-question rule as generated, but the rule leaves οὐχί in its default sense no (\"no\") inside \"not make\", which the lint rejects; a (sense not) override switches the inversion off (\"Not so your fathers made\"). Rule fault (ursinia-vff.66 (3)): the inversion should give οὐχί sense not. Pinned with the generated segments, οὐχί as sense not."
-  literal:
-    - ["Did", 3]
-    - ["your", 6]
-    - ["fathers", [4, absorbed], 5]
-    - ["not make", [1, not], {cont: 3}]
-    - ["so,", 2]
-    - ["and", 7]
-    - ["our", 13]
-    - ["God", [11, absorbed], 12]
-    - ["carried", 8]
-    - ["upon", 9]
-    - ["them", 10]
-    - ["and", 14]
-    - ["upon", 15]
-    - ["us", 16]
-    - ["all", 17]
-    - ["the bad", 18, 19]
-    - ["these", 20]
-    - ["and", 21]
-    - ["upon", 22]
-    - ["this", 25]
-    - ["city?", [23, absorbed], 24]
-    - ["And", 26]
-    - ["you", 27]
-    - ["add", [28, add, "προστίθημι"]]
-    - ["wrath", 29]
-    - ["upon", 30]
-    - ["Israel,", 31]
-    - ["to profane", 32]
-    - ["the sabbath?", 33, 34]
 - word: "2esd.10.17#7"
   sense: seat
   why: "οἳ ἐκάθισαν γυναῖκας ἀλλοτρίας: transitive, as 10:2."
@@ -2291,9 +2244,6 @@
 - word: "2esd.5.11#38"
   english: "him/it"
   why: "αὐτόν is the house, as 2esd.5.11#35."
-- word: "2esd.5.13#4"
-  english: "first"
-  why: "ἐν ἔτει πρώτῳ: the ordinal took a second dative helper, \"in year on first\" (rule fault ursinia-vff.66 (2))."
 - word: "2esd.5.14#27"
   subject: "he/she/it"
   why: "ἔδωκεν follows the relative clause about Nebuchadnezzar but is the main verb (Cyrus gave, 5:13); without a pronoun it read as Nebuchadnezzar's act. Open form."
@@ -2318,9 +2268,6 @@
 - word: "2esd.6.1#13"
   lemma: "γάζα"
   why: "ἡ γάζα: the royal treasure (hoard), not the city Gaza."
-- word: "2esd.6.3#3"
-  english: "first"
-  why: "ἐν ἔτει πρώτῳ: helper doubled on the ordinal, as 2esd.5.13#4."
 - word: "2esd.6.3#12"
   tag: "A-GSM"
   lemma: "ἱερός"
@@ -2636,3 +2583,35 @@
     - ["resolution,", 30]
     - ["diligently", 31]
     - ["he/she/it will be.", 32]
+- verse: "2esd.23.18"
+  why: "οὐχὶ οὕτως ἐποίησαν οἱ πατέρες ὑμῶν ...;: the question expecting yes, inverted by the οὐ-question rule as generated, but the rule leaves οὐχί in its default sense no (\"no\") inside \"not make\", which the lint rejects; a (sense not) override switches the inversion off (\"Not so your fathers made\"). Rule fault (ursinia-vff.66 (3)): the inversion should give οὐχί sense not. Pinned with the generated segments, οὐχί as sense not."
+  literal:
+    - ["Did", 3]
+    - ["your", 6]
+    - ["fathers", [4, absorbed], 5]
+    - ["not make", [1, not], {cont: 3}]
+    - ["so,", 2]
+    - ["and", 7]
+    - ["our", 13]
+    - ["God", [11, absorbed], 12]
+    - ["carried", 8]
+    - ["upon", 9]
+    - ["them", 10]
+    - ["and", 14]
+    - ["upon", 15]
+    - ["us", 16]
+    - ["all", 17]
+    - ["the bad", 18, 19]
+    - ["these", 20]
+    - ["and", 21]
+    - ["upon", 22]
+    - ["this", 25]
+    - ["city?", [23, absorbed], 24]
+    - ["And", 26]
+    - ["you", 27]
+    - ["add", [28, add, "προστίθημι"]]
+    - ["wrath", 29]
+    - ["upon", 30]
+    - ["Israel,", 31]
+    - ["to profane", 32]
+    - ["the sabbath?", 33, 34]
