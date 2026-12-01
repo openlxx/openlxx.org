@@ -3,6 +3,8 @@
 // (src/council/attention.ts); the header links here with the count.
 import type { ReactNode } from "react";
 import type { Attention, AttentionItem } from "./page";
+import { REVIEW } from "./page";
+import { Crumbs } from "./Reading";
 
 const day = (iso: string) =>
   new Date(iso).toLocaleDateString("en-US", {
@@ -53,6 +55,7 @@ export function AttentionPage({ attention: { members, items } }: { attention: At
     items.filter((i): i is Of<K> => i.kind === kind);
   return (
     <div className="reading attention">
+      <Crumbs root={{ href: REVIEW, label: "Review" }} />
       <h1>Needs attention</h1>
       {items.length === 0 ? (
         <div className="panel" role="status">

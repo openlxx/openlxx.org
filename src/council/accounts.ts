@@ -42,6 +42,8 @@ import {
 import { getUserByDisplayName } from "./queries/users_sql.js";
 
 export const ACCOUNT = "/review/account/";
+/** Where joining, signing in and a reset land when there is no ?next=: the council hub (#145). */
+const HUB = "/review/";
 
 const WRONG = "That name and password don’t match. Check both, or ask an admin for a reset link.";
 const TOO_MANY =
@@ -127,7 +129,7 @@ export function accountsRouter({
     .Router()
     .get("/sign-in/", (req, res) => {
       if (res.locals.member) {
-        res.redirect(303, safeNext(req.query.next, ACCOUNT));
+        res.redirect(303, safeNext(req.query.next, HUB));
         return;
       }
       page(res, { form: "sign-in", csrf: res.locals.csrf, name: "" });
@@ -157,7 +159,7 @@ export function accountsRouter({
       }
       byName.clear(nameKey);
       await signIn(db, res, user.id);
-      res.redirect(303, safeNext(req.query.next, ACCOUNT));
+      res.redirect(303, safeNext(req.query.next, HUB));
     })
     .post("/sign-out/", async (req, res) => {
       const token = cookies(req).get(SESSION_COOKIE);
@@ -229,7 +231,7 @@ export function accountsRouter({
         linkPage(res, { form: "gone", link: "invite" }, 410);
       } else {
         await signIn(db, res, user.id);
-        res.redirect(303, ACCOUNT);
+        res.redirect(303, HUB);
       }
     })
     .get("/reset/:token", async (req, res) => {
@@ -269,6 +271,6 @@ export function accountsRouter({
         return;
       }
       await signIn(db, res, user.id);
-      res.redirect(303, ACCOUNT);
+      res.redirect(303, HUB);
     });
 }

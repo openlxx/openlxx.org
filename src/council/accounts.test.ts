@@ -103,7 +103,7 @@ describe.skipIf(skipWithoutCouncilDb)("council accounts (Postgres)", () => {
 
       const joined = await b.submit(link, JOIN);
       expect(joined.status).toBe(303);
-      expect(joined.headers.get("location")).toBe("/review/account/");
+      expect(joined.headers.get("location")).toBe("/review/");
       const cookie = joined.headers.getSetCookie().find((c) => c.startsWith(SESSION_COOKIE))!;
       expect(cookie).toMatch(/HttpOnly/);
       expect(cookie).toMatch(/Secure/);
@@ -252,7 +252,9 @@ describe.skipIf(skipWithoutCouncilDb)("council accounts (Postgres)", () => {
         name: "Theodora",
       });
       expect((await b.submit(link, { password: "short" })).status).toBe(400);
-      expect((await b.submit(link, { password: "a brand new password" })).status).toBe(303);
+      const reset = await b.submit(link, { password: "a brand new password" });
+      expect(reset.status).toBe(303);
+      expect(reset.headers.get("location")).toBe("/review/");
       expect((await b.request("/review/account/")).status).toBe(200);
       expect((await old.request("/review/account/")).status).toBe(303);
       expect((await b.submit(link, { password: "yet another password" })).status).toBe(410);
@@ -260,9 +262,12 @@ describe.skipIf(skipWithoutCouncilDb)("council accounts (Postgres)", () => {
       expect(
         (await fresh.submit(SIGN_IN, { name: "Theodora", password: JOIN.password })).status
       ).toBe(401);
-      expect(
-        (await fresh.submit(SIGN_IN, { name: "Theodora", password: "a brand new password" })).status
-      ).toBe(303);
+      const signedIn = await fresh.submit(SIGN_IN, {
+        name: "Theodora",
+        password: "a brand new password",
+      });
+      expect(signedIn.status).toBe(303);
+      expect(signedIn.headers.get("location")).toBe("/review/");
 
       const expired = newToken();
       await createPasswordReset(db, { tokenHash: expired.tokenHash, userId: rows[0].id });

@@ -71,6 +71,7 @@ describe("needs attention", () => {
   it("says when nothing needs the member", () => {
     const html = renderToString(<App page={page([])} viewer={{ name: "Basil", admin: false }} />);
     expect(html).toContain("Nothing needs you right now.");
+    expect(html).toContain('aria-label="Breadcrumb"><ol><li><a href="/review/">Review</a>');
     expect(html).not.toContain("Waiting for your approval");
   });
 });

@@ -54,6 +54,8 @@ export function ReviewPage({ review }: { review: Review }) {
         every draft; only council members write. {members(council)}
       </p>
       <p className="edition">
+        <a href={chapterHref(slug, chapter.label)}>Read this chapter</a>
+        {" · "}
         <a href={studyHref(slug, chapter.label)}>Study this chapter word by word</a>
       </p>
       {one ? (

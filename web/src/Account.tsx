@@ -3,7 +3,8 @@
 // forms the server answers (src/council/accounts.ts); nothing hydrates. Each
 // form posts back to its own address, so a sign-in keeps its ?next=.
 import type { Account } from "./page";
-import { MIN_PASSWORD, SIGN_IN, SIGN_OUT } from "./page";
+import { MIN_PASSWORD, REVIEW, SIGN_IN, SIGN_OUT } from "./page";
+import { Crumbs } from "./Reading";
 
 export const ACCOUNT_TITLES: Record<Account["form"], string> = {
   "sign-in": "Sign in",
@@ -166,6 +167,7 @@ function Form({ account: a }: { account: Account }) {
 export function AccountPage({ account }: { account: Account }) {
   return (
     <div className="reading account">
+      <Crumbs root={{ href: REVIEW, label: "Review" }} />
       <h1>{ACCOUNT_TITLES[account.form]}</h1>
       <Form account={account} />
     </div>

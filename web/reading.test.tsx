@@ -22,6 +22,8 @@ describe("the reading text from the database", () => {
     expect(html).toContain('lang="grc">ΕΝ ΑΡΧΗ ἐποίησεν');
     expect(chapter.prev).toBeNull();
     expect(chapter.next?.href).toBe("/read/genesis/2/");
+    expect(html).toContain('<a href="/review/genesis/1/">See the council&#x27;s review</a>');
+    expect(html).toContain('<a href="/review/">Review</a>');
   });
 
   it("renders both English layers, or a note where the readable isn't done", () => {
