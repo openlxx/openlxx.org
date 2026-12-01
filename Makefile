@@ -199,6 +199,47 @@ gsb/swete/merge: ## Rebuild the Swete verse tables, decisions.tsv, provenance.ts
 	fi
 	$(JS_EXEC) run --silent gsb:swete -- merge
 
+##@ Council database
+
+SQLC ?= sqlc
+
+.PHONY: db/up
+db/up: ## Start the local council database (compose.yaml) and wait until it is ready
+	if ! docker info >/dev/null 2>&1; then
+		echo "Docker is not running: start Docker Desktop (or the Docker daemon), then run 'make db/up' again." >&2
+		exit 1
+	fi
+	docker compose up --detach --wait postgres
+
+.PHONY: db/doctor
+db/doctor: ## Check the council database: settings, connection, pending migrations
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent council:db -- doctor
+
+.PHONY: db/migrate
+db/migrate: ## Apply the pending council database migrations (db/migrations/)
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent council:db -- migrate
+
+.PHONY: db/reset
+db/reset: ## Drop the local council database and migrate it from scratch
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent council:db -- reset
+
+.PHONY: db/generate
+db/generate: ## Regenerate the typed council queries (src/council/queries/) from db/queries/ with sqlc
+	if ! command -v $(SQLC) >/dev/null 2>&1; then
+		echo "sqlc is not installed: 'brew install sqlc' or 'go install github.com/sqlc-dev/sqlc/cmd/sqlc@v1.31.1' (https://docs.sqlc.dev/en/latest/overview/install.html)." >&2
+		exit 1
+	fi
+	$(SQLC) generate
+
 ##@ Dependencies
 
 .PHONY: deps

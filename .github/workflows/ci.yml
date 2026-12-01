@@ -18,6 +18,23 @@ jobs:
   ci:
     runs-on: ubuntu-latest
 
+    # The council database, on the port and with the credentials of
+    # compose.yaml, so the tests find it with no settings.
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: openlxx
+          POSTGRES_PASSWORD: openlxx
+          POSTGRES_DB: openlxx
+        ports:
+          - 55432:5432
+        options: >-
+          --health-cmd "pg_isready -U openlxx -d openlxx"
+          --health-interval 2s
+          --health-timeout 5s
+          --health-retries 15
+
     steps:
       - uses: actions/checkout@v7
 
@@ -32,6 +49,11 @@ jobs:
 
       - name: Build
         run: make build
+
+      - name: Migrate the council database
+        run: |
+          make db/migrate
+          make db/doctor
 
       - name: Test
         run: make test

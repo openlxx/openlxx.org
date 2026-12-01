@@ -1,0 +1,23 @@
+# The council database for local development: `make db/up`, then
+# `make db/migrate`. With no DB_CONNECTION_STRING set, the server, the tests
+# and `npm run council:db` connect to this one. The port is not 5432 so it
+# does not clash with a Postgres already running on the machine.
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: openlxx
+      POSTGRES_PASSWORD: openlxx
+      POSTGRES_DB: openlxx
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "openlxx", "-d", "openlxx"]
+      interval: 2s
+      timeout: 5s
+      retries: 15
+
+volumes:
+  postgres:

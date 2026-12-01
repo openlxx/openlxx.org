@@ -46,6 +46,27 @@ npm run build       # the server and the site, once the database is built
 npm run dev:web     # the site alone, with live reload
 ```
 
+## The council database
+
+The review council (#89) keeps its state in Postgres, apart from
+`gsb.sqlite`. Locally it runs from `compose.yaml` and needs no settings:
+
+```sh
+make db/up        # start it (Docker)
+make db/migrate   # apply db/migrations/ (dbmate)
+make db/doctor    # what is wrong, and what to run
+make db/reset     # drop the local database and migrate it again
+make db/generate  # regenerate src/council/queries/ from db/queries/ (sqlc)
+```
+
+A schema change is a new migration (`npx dbmate new <name>`); a query is a
+named statement in `db/queries/*.sql`, made into typed TypeScript by
+`make db/generate`, which is committed (CI fails when it is stale). In
+production the server reads `DB_CONNECTION_STRING` and `DB_CA_CERTIFICATE`
+(the certificate text, or a path to it) and verifies TLS against it. The
+server starts without the database; council pages then answer 503 and say how
+to start it.
+
 ## Deployment
 
 The deployment story is ported from

@@ -1,5 +1,6 @@
-import Database from "./database.js";
+import type pg from "pg";
 
 export default interface Dependencies {
-  db: Database;
+  // The council database; see src/council/db.ts.
+  readonly council: pg.Pool;
 }
