@@ -1525,18 +1525,21 @@ h2 .count {
   max-width: none;
   margin: 0;
 }
-.members .roles {
+.members .roles,
+.new-thread .roles {
   display: flex;
   flex-wrap: wrap;
   gap: 0 var(--space-2);
   padding: 0;
   border: 0;
 }
-.members .roles legend {
+.members .roles legend,
+.new-thread .roles legend {
   margin-bottom: 0.3rem;
   font-weight: 600;
 }
-.members .roles label {
+.members .roles label,
+.new-thread .roles label {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
@@ -1545,7 +1548,8 @@ h2 .count {
   font-weight: 400;
   cursor: pointer;
 }
-.members .roles input {
+.members .roles input,
+.new-thread .roles input {
   accent-color: var(--accent);
 }
 .pending {
@@ -1762,10 +1766,22 @@ h2 .count {
   width: 100%;
   resize: vertical;
 }
+/* Each word layer's From and To lists (#168), named by the legend. */
 .thread-form .range {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-2);
+  gap: 0 var(--space-2);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.thread-form .range[hidden] {
+  display: none;
+}
+.thread-form .range legend {
+  margin-bottom: 0.3rem;
+  font-family: var(--sans);
+  font-weight: 600;
 }
 .thread-form .range select {
   max-width: 100%;

@@ -434,7 +434,7 @@ describe("review pages", () => {
     expect(signedOut).not.toContain("Start a thread");
 
     // A member: a reply box and a resolve button on each thread, and the
-    // two-step form for a new one, here on the Greek.
+    // one-step form for a new one, here on the Greek (?layer=greek).
     const member = page({
       chapter: gen,
       verse: "1",
@@ -451,8 +451,50 @@ describe("review pages", () => {
     expect(member).toContain('class="account-form thread-form new-thread"');
     expect(member).toContain("Reopen this thread");
     expect(member).toContain('action="/review/genesis/1/1/threads/"');
-    expect(member).toContain('<input type="hidden" name="layer" value="greek"/>');
+    // #168: one form, no "Choose layer"; the layer is a radio, and every word
+    // layer has its own lists under its name.
+    expect(member).not.toContain("Choose layer");
+    expect(member).not.toContain('method="get" action="/review/genesis/1/1/#new-thread"');
+    expect(member).toContain("<legend>On</legend>");
+    expect(member).toContain('<input type="radio" name="layer" checked="" value="greek"/> Greek');
+    expect(member).toContain('<input type="radio" name="layer" value="verse"/> Whole verse');
+    expect(member).toContain('<input type="radio" name="layer" value="readable"/> Readable v2');
+    expect(member).toContain('<input type="hidden" name="version" value="2"/>');
+    for (const l of ["greek", "literal", "readable"]) {
+      expect(member).toContain(`<fieldset class="range" data-layer="${l}">`);
+      expect(member).toContain(`<label for="thread-start-${l}">From word</label>`);
+      expect(member).toContain(`<select id="thread-end-${l}" name="end_${l}"`);
+    }
+    expect(member).toContain("<legend>Readable v2 words</legend>");
     expect(member).toContain(`<option value="${w2!.n}">2. ${w2!.word}</option>`);
+    // Without ?layer=, the whole verse; a refused thread keeps its layer and words.
+    const plain = page({ chapter: gen, verse: "1", council: { ...council, csrf: "t", view: {} } });
+    expect(plain).toContain('<input type="radio" name="layer" checked="" value="verse"/>');
+    const again = page({
+      chapter: gen,
+      verse: "1",
+      council: {
+        ...council,
+        csrf: "t",
+        view: {
+          layer: "literal",
+          comment: {
+            layer: "literal",
+            start: seg.ns[0],
+            end: seg.ns.at(-1),
+            body: "Hm",
+            error: "Choose.",
+          },
+        },
+      },
+    });
+    expect(again).toContain('<input type="radio" name="layer" checked="" value="literal"/>');
+    expect(again).toMatch(
+      new RegExp(
+        `name="start_literal"[^>]*>(?:(?!</select>).)*<option value="${seg.ns[0]}" selected=""`
+      )
+    );
+    expect(again).toContain('id="thread-error">Choose.');
     // A refused reply comes back with what was typed.
     const refused = page({
       chapter: gen,

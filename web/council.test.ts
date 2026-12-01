@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { doneMessage, focusTarget } from "./src/council.js";
+import { doneMessage, focusTarget, showChosen } from "./src/council.js";
 
 const here = "/review/genesis/1/1/";
 const fields = (f: Record<string, string>) => new URLSearchParams({ _csrf: "t", ...f });
@@ -31,5 +31,24 @@ describe("council posts in place", () => {
     expect(focusTarget(`${here}approve#approvals`, before, [...before])).toBe("approvals");
     expect(focusTarget(`${here}#versions`, before, [...before])).toBe("versions");
     expect(focusTarget(here, before, [...before])).toBeNull();
+  });
+});
+
+describe("the new-thread form", () => {
+  it("shows only the chosen layer's word lists", () => {
+    const groups = ["greek", "literal", "readable"].map((layer) => ({
+      dataset: { layer },
+      hidden: false,
+    }));
+    const form = (chosen?: string) =>
+      ({
+        querySelector: () => (chosen ? { value: chosen } : null),
+        querySelectorAll: () => groups,
+      }) as unknown as HTMLFormElement;
+    showChosen(form("literal"));
+    expect(groups.map((g) => g.hidden)).toEqual([true, false, true]);
+    // The whole verse: none.
+    showChosen(form("verse"));
+    expect(groups.map((g) => g.hidden)).toEqual([true, true, true]);
   });
 });

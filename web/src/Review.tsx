@@ -22,7 +22,7 @@ import {
   MAX_COMMENT,
 } from "./page";
 import { Fragment, type ReactNode } from "react";
-import { locate, units, type Layer, type Unit } from "../../src/council/anchors";
+import { LAYERS, locate, units, type Layer, type Unit } from "../../src/council/anchors";
 import { diffWords } from "../../src/council/diff";
 import { Crumbs, names } from "./Reading";
 import { GreekWords } from "./Study";
@@ -1122,9 +1122,10 @@ function ThreadBody({
 
 /**
  * A verse's comment threads (#120): the open ones, the resolved ones
- * collapsed, and for a member a form to start one. Without JavaScript a new
- * thread is two steps: pick the layer (a GET, ?layer=), then the first and
- * last word and the comment.
+ * collapsed, and for a member a form to start one (#168): the layer, the
+ * first and last word, and the comment, in one step. Every word layer has its
+ * own word lists, all shown without JavaScript; the server reads the chosen
+ * layer's, and council.ts shows only those. ?layer= picks the layer.
  */
 function Threads({
   verse,
@@ -1144,11 +1145,19 @@ function Threads({
   const open = threads.filter((t) => !t.resolved);
   const resolved = threads.filter((t) => t.resolved);
   const refused = view.comment && view.comment.thread === undefined ? view.comment : undefined;
-  const layer = refused?.layer ?? view.layer ?? "verse";
   // What each layer offers to start and end a range on.
   const choices = (l: Layer) => units(l, verse, newest?.text).filter((u) => u.ns.length > 0);
   const offered = (l: Layer) => l === "verse" || choices(l).length > 0;
-  const words = choices(layer);
+  const asked = refused?.layer ?? view.layer ?? "verse";
+  const layer = offered(asked) ? asked : "verse";
+  const layerLabel = (l: Layer) =>
+    l === "verse"
+      ? "Whole verse"
+      : l === "readable"
+        ? `Readable v${newest?.number}`
+        : l === "greek"
+          ? "Greek"
+          : "Literal";
   const body = { verse, versions, council, here };
   return (
     <section aria-labelledby="threads" className="threads">
@@ -1192,50 +1201,44 @@ function Threads({
       {csrf && (
         <div className="panel new-thread-panel">
           <h3 id="new-thread">Start a thread</h3>
-          <form method="get" action={`${here}#new-thread`} className="compare-form">
-            <div className="field">
-              <label htmlFor="layer">On</label>
-              <select id="layer" name="layer" defaultValue={layer}>
-                {(["verse", "greek", "literal", "readable"] as const).filter(offered).map((l) => (
-                  <option key={l} value={l}>
-                    {LAYER_NAMES[l]}
-                  </option>
-                ))}
-              </select>
-            </div>
-            <button type="submit" className="button">
-              Choose layer
-            </button>
-          </form>
-          {offered(layer) ? (
-            <form
-              method="post"
-              action={`${here}threads/`}
-              className="account-form thread-form new-thread"
-            >
-              <input type="hidden" name="_csrf" value={csrf} />
-              <input type="hidden" name="layer" value={layer} />
-              {layer === "readable" && (
-                <input type="hidden" name="version" value={newest?.number} />
-              )}
-              <p className="hint">
-                {layer === "verse"
-                  ? "On the whole verse."
-                  : `On words of ${LAYER_NAMES[layer].toLowerCase()}${layer === "readable" ? ` v${newest?.number}` : ""}: one word, or the first and last of a range.`}
-              </p>
-              {layer !== "verse" && (
-                <div className="range">
+          <form
+            method="post"
+            action={`${here}threads/`}
+            className="account-form thread-form new-thread"
+          >
+            <input type="hidden" name="_csrf" value={csrf} />
+            {newest && <input type="hidden" name="version" value={newest.number} />}
+            <fieldset className="field roles">
+              <legend>On</legend>
+              {LAYERS.filter(offered).map((l) => (
+                <label key={l}>
+                  <input type="radio" name="layer" value={l} defaultChecked={l === layer} />
+                  {` ${layerLabel(l)}`}
+                </label>
+              ))}
+            </fieldset>
+            <p className="hint">
+              For a thread on words, pick one word, or the first and last of a range.
+              {!offered("readable") &&
+                " The readable layer has no saved version yet: save one to comment on its words."}
+            </p>
+            {LAYERS.filter((l) => l !== "verse" && offered(l)).map((l) => {
+              const words = choices(l);
+              const typed = refused?.layer === l ? refused : undefined;
+              return (
+                <fieldset className="range" data-layer={l} key={l}>
+                  <legend>{layerLabel(l)} words</legend>
                   {(["start", "end"] as const).map((key) => (
                     <div className="field" key={key}>
-                      <label htmlFor={`thread-${key}`}>
+                      <label htmlFor={`thread-${key}-${l}`}>
                         {key === "start" ? "From word" : "To word"}
                       </label>
                       <select
-                        id={`thread-${key}`}
-                        name={key}
-                        lang={layer === "greek" ? "grc" : undefined}
+                        id={`thread-${key}-${l}`}
+                        name={`${key}_${l}`}
+                        lang={l === "greek" ? "grc" : undefined}
                         defaultValue={
-                          refused?.[key] ||
+                          typed?.[key] ||
                           (key === "start" ? words[0]!.ns[0] : words.at(-1)!.ns.at(-1))
                         }
                       >
@@ -1250,37 +1253,31 @@ function Threads({
                       </select>
                     </div>
                   ))}
-                </div>
-              )}
-              <div className="field">
-                <label htmlFor="thread-body">Comment</label>
-                <textarea
-                  id="thread-body"
-                  name="body"
-                  rows={4}
-                  required
-                  maxLength={MAX_COMMENT}
-                  aria-describedby={refused ? "thread-error" : undefined}
-                  aria-invalid={refused ? true : undefined}
-                  defaultValue={refused?.body}
-                />
-              </div>
-              {refused && (
-                <p className="error" role="alert" id="thread-error">
-                  {refused.error}
-                </p>
-              )}
-              <button type="submit" className="button">
-                Start thread
-              </button>
-            </form>
-          ) : (
-            <p className="note">
-              {layer === "readable"
-                ? "The readable layer has no saved version yet: save one, then comment on its words."
-                : "This layer has no words to comment on in this verse."}
-            </p>
-          )}
+                </fieldset>
+              );
+            })}
+            <div className="field">
+              <label htmlFor="thread-body">Comment</label>
+              <textarea
+                id="thread-body"
+                name="body"
+                rows={4}
+                required
+                maxLength={MAX_COMMENT}
+                aria-describedby={refused ? "thread-error" : undefined}
+                aria-invalid={refused ? true : undefined}
+                defaultValue={refused?.body}
+              />
+            </div>
+            {refused && (
+              <p className="error" role="alert" id="thread-error">
+                {refused.error}
+              </p>
+            )}
+            <button type="submit" className="button">
+              Start thread
+            </button>
+          </form>
         </div>
       )}
     </section>

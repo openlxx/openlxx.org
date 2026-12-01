@@ -5,8 +5,9 @@
 //   - on the review pages, the forms post in place: the answer's page
 //     replaces the parts that change, focus goes to what the action touched
 //     and a status line says what happened (an error says what to do);
-//   - selecting words in a layer offers a thread on them, filling in the
-//     new-thread form (Review.tsx data-layer, data-s and data-e);
+//   - the new-thread form shows only the chosen layer's word lists, and
+//     selecting words in a layer offers a thread on them, filling in the
+//     form (Review.tsx data-layer, data-s and data-e);
 //   - pointing at or focusing a thread lights up its words, and the reverse.
 
 /** What the page's parts are called in the status line. */
@@ -44,6 +45,11 @@ export function enhanceCouncil(): void {
     // A fresh node each time, so the same words are announced twice.
     requestAnimationFrame(() => (status.textContent = text));
   };
+  showAllChosen(review);
+  review.addEventListener("change", (e) => {
+    const form = (e.target as Element).closest<HTMLFormElement>("form.new-thread");
+    if (form && (e.target as HTMLInputElement).name === "layer") showChosen(form);
+  });
   postInPlace(review, say);
   selectRanges(review, say);
 }
@@ -178,6 +184,7 @@ function postInPlace(review: HTMLElement, say: (text: string) => void): void {
         const fresh = next.querySelector(selector);
         if (fresh) document.querySelector(selector)?.replaceWith(document.importNode(fresh, true));
       }
+      showAllChosen(review);
       if (!res.ok) {
         // Refused (400): the page came back with the error by the field and what was typed.
         const wrong = review.querySelector<HTMLElement>(
@@ -242,10 +249,24 @@ function selected(): {
 }
 
 /**
+ * The new-thread form (Review.tsx) shows only the chosen layer's word lists
+ * (fieldset.range[data-layer]); without JavaScript they all show.
+ */
+export function showChosen(
+  form: Pick<HTMLFormElement, "querySelector" | "querySelectorAll">
+): void {
+  const chosen = form.querySelector<HTMLInputElement>("input[name=layer]:checked")?.value;
+  for (const group of form.querySelectorAll<HTMLElement>("fieldset.range[data-layer]"))
+    group.hidden = group.dataset.layer !== chosen;
+}
+
+const showAllChosen = (review: HTMLElement) =>
+  review.querySelectorAll<HTMLFormElement>("form.new-thread").forEach(showChosen);
+
+/**
  * Selecting words in the Greek, the literal or the readable (with the
  * pointer, or the keyboard where the browser allows it) offers a button that
- * fills the new-thread form with the range, in place of its layer and word
- * lists, which stay for the keyboard and without JavaScript.
+ * picks that layer in the new-thread form and fills in its word lists.
  */
 function selectRanges(review: HTMLElement, say: (text: string) => void): void {
   const bar = document.createElement("p");
@@ -269,28 +290,25 @@ function selectRanges(review: HTMLElement, say: (text: string) => void): void {
 
   button.onclick = () => {
     const form = review.querySelector<HTMLFormElement>("form.new-thread");
-    if (!picked || !form) return;
-    const set = (name: string, value: string | undefined) => {
-      const old = form.querySelector<HTMLInputElement>(`input[type=hidden][name=${name}]`);
-      if (value === undefined) return old?.remove();
-      const input = old ?? form.appendChild(document.createElement("input"));
-      input.type = "hidden";
-      input.name = name;
-      input.value = value;
-    };
-    set("layer", picked.layer);
-    set("start", picked.start);
-    set("end", picked.end);
-    set("version", picked.layer === "readable" ? picked.version : undefined);
-    // The word lists would send their own start and end: off while the range is picked.
-    for (const select of form.querySelectorAll<HTMLSelectElement>(".range select"))
-      select.disabled = true;
-    form.querySelector<HTMLElement>(".range")?.setAttribute("hidden", "");
-    const hint = form.querySelector(".hint");
+    const radio = form?.querySelector<HTMLInputElement>(
+      `input[name=layer][value=${picked?.layer}]`
+    );
+    if (!picked || !form || !radio) return;
+    radio.checked = true;
+    showChosen(form);
+    for (const [key, n] of [
+      ["start", picked.start],
+      ["end", picked.end],
+    ] as const) {
+      const select = form.querySelector<HTMLSelectElement>(`select[name=${key}_${picked.layer}]`);
+      if (!select) continue;
+      // A word of an older readable version, not in the newest one's list: add it.
+      if (![...select.options].some((o) => o.value === n)) select.add(new Option(picked.quote, n));
+      select.value = n;
+    }
+    const version = form.querySelector<HTMLInputElement>("input[name=version]");
+    if (version && picked.version) version.value = picked.version;
     const where = `On ${LAYER_NAMES[picked.layer] ?? picked.layer}: “${picked.quote}”.`;
-    if (hint) hint.textContent = where;
-    const layer = review.querySelector<HTMLSelectElement>("select#layer");
-    if (layer) layer.value = picked.layer;
     form.querySelector<HTMLTextAreaElement>("textarea")?.focus();
     say(`${where} Write your comment.`);
   };
