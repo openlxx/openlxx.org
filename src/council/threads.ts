@@ -42,8 +42,10 @@ const versePage = (req: express.Request) =>
  * POST /review/<slug>/<chapter>/<verse>/threads/, behind councilAuth() and
  * requireMember: starts a thread with its first comment, on LAYER and its
  * words START_<LAYER> to END_<LAYER> (#168). A readable thread is
- * on the version the member was reading (VERSION). A refused thread shows the
- * form again with what was typed.
+ * on the version the member chose (VERSION), and its words are numbered as in
+ * the version the form listed (LISTED). When the two differ, the form comes
+ * back showing VERSION's words to choose again (#170). A refused thread shows
+ * the form again with what was typed.
  */
 export const newThreadHandler = (pages: ReviewPages): express.RequestHandler =>
   reviewRoute(pages, async (req, res, show, ref, item) => {
@@ -57,19 +59,31 @@ export const newThreadHandler = (pages: ReviewPages): express.RequestHandler =>
     ];
     const comment = cleanComment(text(body.body));
     const db = council(req);
-    const readable =
-      layer === "readable" && ref
-        ? (await listVersions(db, { refs: [ref] })).find((v) => v.number === version)?.text
-        : undefined;
+    const versions = layer === "readable" && ref ? await listVersions(db, { refs: [ref] }) : [];
+    const readable = versions.find((v) => v.number === version)?.text;
+    // A form from before #170 listed the newest version's words.
+    const listed = whole(body.listed) || versions.at(-1)?.number;
+    const relisted = layer === "readable" && readable !== undefined && listed !== version;
     const at =
       !ref || !item?.words || !item.segments
         ? "This verse can't take threads."
         : layer === "readable" && readable === undefined
           ? "Choose words from a saved version of the readable text."
-          : anchor(layer, { words: item.words, segments: item.segments }, start, end, readable);
+          : relisted
+            ? `Now showing v${version}'s words. Choose the first and last word again, then start the thread.`
+            : anchor(layer, { words: item.words, segments: item.segments }, start, end, readable);
     const error = typeof at === "string" ? at : commentProblem(comment);
     if (typeof at === "string" || error) {
-      await show({ layer, comment: { layer, start, end, body: comment, error } }, 400);
+      await show(
+        {
+          // A readable thread comes back on the version chosen, its words listed.
+          ...(readable !== undefined && { open: version }),
+          layer,
+          // Words picked from another version's lists mean nothing in this one.
+          comment: { layer, ...(!relisted && { start, end }), body: comment, error },
+        },
+        400
+      );
       return;
     }
     const row = await createThread(db, {

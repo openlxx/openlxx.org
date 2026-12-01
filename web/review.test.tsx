@@ -458,15 +458,32 @@ describe("review pages", () => {
     expect(member).toContain("<legend>On</legend>");
     expect(member).toContain('<input type="radio" name="layer" checked="" value="greek"/> Greek');
     expect(member).toContain('<input type="radio" name="layer" value="verse"/> Whole verse');
-    expect(member).toContain('<input type="radio" name="layer" value="readable"/> Readable v2');
-    expect(member).toContain('<input type="hidden" name="version" value="2"/>');
+    expect(member).toContain(
+      '<input type="radio" name="layer" value="readable"/> Readable</label>'
+    );
     for (const l of ["greek", "literal", "readable"]) {
       expect(member).toContain(`<fieldset class="range" data-layer="${l}">`);
       expect(member).toContain(`<label for="thread-start-${l}">From word</label>`);
       expect(member).toContain(`<select id="thread-end-${l}" name="end_${l}"`);
     }
-    expect(member).toContain("<legend>Readable v2 words</legend>");
     expect(member).toContain(`<option value="${w2!.n}">2. ${w2!.word}</option>`);
+    // #170: the readable lists are the shown version's, and any version can be chosen.
+    expect(member).toContain("<legend>Readable v2 words</legend>");
+    expect(member).toContain('<input type="hidden" name="listed" value="2"/>');
+    expect(member).toContain(
+      '<label for="thread-version">Version</label><select id="thread-version" name="version"><option value="1">v1</option><option value="2" selected="">v2 (newest)</option></select>'
+    );
+    expect(member).toMatch(/name="end_readable"[^>]*>(?:(?!<\/select>).)*5\. created</);
+    // ?v=1: v1's words, v1 chosen.
+    const older = page({
+      chapter: gen,
+      verse: "1",
+      council: { ...council, csrf: "t", view: { open: 1 } },
+    });
+    expect(older).toContain("<legend>Readable v1 words</legend>");
+    expect(older).toContain('<input type="hidden" name="listed" value="1"/>');
+    expect(older).toContain('<option value="1" selected="">v1</option>');
+    expect(older).toMatch(/name="end_readable"[^>]*>(?:(?!<\/select>).)*5\. made</);
     // Without ?layer=, the whole verse; a refused thread keeps its layer and words.
     const plain = page({ chapter: gen, verse: "1", council: { ...council, csrf: "t", view: {} } });
     expect(plain).toContain('<input type="radio" name="layer" checked="" value="verse"/>');

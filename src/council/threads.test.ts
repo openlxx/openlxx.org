@@ -57,6 +57,7 @@ interface Council {
     }[]
   >;
   view?: {
+    open?: number;
     layer?: string;
     comment?: { error: string; body: string; layer?: string; start?: number; end?: number };
   };
@@ -182,6 +183,57 @@ describe("threads", () => {
           user.id
         );
       })
+  );
+
+  it.skipIf(skipWithoutCouncilDb)("starts a readable thread on any version (#170)", () =>
+    withRollback(async (db) => {
+      const user = (await createUser(db, {
+        displayName: `threads-${randomUUID()}`,
+        passwordHash: "x",
+        role: "member",
+      }))!;
+      await serve(
+        db,
+        async (base) => {
+          const verse = `${base}/review/genesis/1/1/`;
+          await post(verse, { text: "In the beginning he made", base: "0" });
+          await post(verse, { text: "At first God made", base: "1" });
+          // v1's lists, v1 chosen: on v1's words, though v2 is the newest.
+          const res = await post(`${verse}threads/`, {
+            layer: "readable",
+            version: "1",
+            listed: "1",
+            start_readable: "3",
+            end_readable: "3",
+            body: "Old",
+          });
+          expect(res.status, await res.clone().text()).toBe(303);
+          const { threads } = (await (await fetch(verse)).json()) as Council;
+          expect(threads![REF]!.at(-1)).toMatchObject({ version: 1, quote: "beginning" });
+
+          // v2's lists sent with v1 chosen: the form comes back listing v1's
+          // words, the comment kept and the picked words dropped.
+          const moved = await post(`${verse}threads/`, {
+            layer: "readable",
+            version: "1",
+            listed: "2",
+            start_readable: "3",
+            end_readable: "3",
+            body: "Keep me",
+          });
+          expect(moved.status).toBe(400);
+          const { view } = (await moved.json()) as Council;
+          expect(view?.open).toBe(1);
+          expect(view?.comment).toEqual({
+            layer: "readable",
+            body: "Keep me",
+            error:
+              "Now showing v1's words. Choose the first and last word again, then start the thread.",
+          });
+        },
+        user.id
+      );
+    })
   );
 
   it.skipIf(skipWithoutCouncilDb)("refuses ranges that are not in the verse", () =>

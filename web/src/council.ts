@@ -5,9 +5,10 @@
 //   - on the review pages, the forms post in place: the answer's page
 //     replaces the parts that change, focus goes to what the action touched
 //     and a status line says what happened (an error says what to do);
-//   - the new-thread form shows only the chosen layer's word lists, and
+//   - the new-thread form shows only the chosen layer's word lists, choosing
+//     a readable version shows that version and lists its words (#170), and
 //     selecting words in a layer offers a thread on them, filling in the
-//     form (Review.tsx data-layer, data-s and data-e);
+//     form (Review.tsx data-layer, data-s, data-e and data-version);
 //   - pointing at or focusing a thread lights up its words, and the reverse.
 
 /** What the page's parts are called in the status line. */
@@ -47,8 +48,10 @@ export function enhanceCouncil(): void {
   };
   showAllChosen(review);
   review.addEventListener("change", (e) => {
-    const form = (e.target as Element).closest<HTMLFormElement>("form.new-thread");
-    if (form && (e.target as HTMLInputElement).name === "layer") showChosen(form);
+    const target = e.target as HTMLInputElement;
+    const form = target.closest<HTMLFormElement>("form.new-thread");
+    if (form && target.name === "layer") showChosen(form);
+    if (form && target.name === "version") void changeVersion(target.value, say);
   });
   postInPlace(review, say);
   selectRanges(review, say);
@@ -219,14 +222,59 @@ function postInPlace(review: HTMLElement, say: (text: string) => void): void {
   };
 }
 
-/** The range of words a selection covers in one layer, or null. */
-function selected(): {
+/** The parts that show a readable version: the layer above and the new-thread form's readable lists. */
+const VERSION_PARTS = [".verses", "form.new-thread fieldset.range[data-layer=readable]"];
+
+type Parts = Pick<Document, "querySelector">;
+
+/** The verse's page at ?v=VERSION. */
+const loadVersion = async (version: string): Promise<Parts> => {
+  const res = await fetch(`?v=${encodeURIComponent(version)}`);
+  if (!res.ok) throw new Error(`The server answered ${res.status}.`);
+  return new DOMParser().parseFromString(await res.text(), "text/html");
+};
+
+/**
+ * Shows readable v VERSION on PAGE (the layer above and the form's word
+ * lists), from that version's page (LOAD), so the lists always number the
+ * version sent with them (#170). False when a part is missing.
+ */
+export async function showVersion(
+  page: Parts,
+  version: string,
+  load: (version: string) => Promise<Parts> = loadVersion
+): Promise<boolean> {
+  const next = await load(version);
+  const parts = VERSION_PARTS.map((s) => [page.querySelector(s), next.querySelector(s)] as const);
+  if (parts.some(([now, fresh]) => !now || !fresh)) return false;
+  for (const [now, fresh] of parts) now!.replaceWith(fresh!);
+  return true;
+}
+
+/** The version picked in the new-thread form: show it, keep focus on the picker and say so. */
+async function changeVersion(version: string, say: (text: string) => void): Promise<void> {
+  try {
+    const shown = await showVersion(document, version);
+    document.querySelectorAll<HTMLFormElement>("form.new-thread").forEach(showChosen);
+    document.querySelector<HTMLSelectElement>("#thread-version")?.focus();
+    // Without the parts, the server lists the version's words when the form is sent.
+    if (shown) say(`Showing v${version}. Its words are in the lists.`);
+  } catch {
+    say(`Couldn't show v${version}. Start the thread and its words will be listed.`);
+  }
+}
+
+/** A range of words in one layer, as selected() finds it. */
+export interface Picked {
   layer: string;
   start: string;
   end: string;
   quote: string;
   version?: string;
-} | null {
+}
+
+/** The range of words a selection covers in one layer, or null. */
+function selected(): Picked | null {
   const selection = getSelection();
   if (!selection || selection.isCollapsed || !selection.rangeCount) return null;
   const range = selection.getRangeAt(0);
@@ -288,28 +336,46 @@ function selectRanges(review: HTMLElement, say: (text: string) => void): void {
     bar.hidden = false;
   });
 
-  button.onclick = () => {
-    const form = review.querySelector<HTMLFormElement>("form.new-thread");
-    const radio = form?.querySelector<HTMLInputElement>(
-      `input[name=layer][value=${picked?.layer}]`
-    );
-    if (!picked || !form || !radio) return;
-    radio.checked = true;
-    showChosen(form);
-    for (const [key, n] of [
-      ["start", picked.start],
-      ["end", picked.end],
-    ] as const) {
-      const select = form.querySelector<HTMLSelectElement>(`select[name=${key}_${picked.layer}]`);
-      if (!select) continue;
-      // A word of an older readable version, not in the newest one's list: add it.
-      if (![...select.options].some((o) => o.value === n)) select.add(new Option(picked.quote, n));
-      select.value = n;
+  button.onclick = async () => {
+    const range = picked;
+    try {
+      if (!range || !(await pickRange(document, range))) return;
+    } catch {
+      say(
+        `Couldn't show v${range?.version}. Show it above with its link, then select the words again.`
+      );
+      return;
     }
-    const version = form.querySelector<HTMLInputElement>("input[name=version]");
-    if (version && picked.version) version.value = picked.version;
-    const where = `On ${LAYER_NAMES[picked.layer] ?? picked.layer}: “${picked.quote}”.`;
-    form.querySelector<HTMLTextAreaElement>("textarea")?.focus();
+    const where = `On ${LAYER_NAMES[range.layer] ?? range.layer}: “${range.quote}”.`;
     say(`${where} Write your comment.`);
   };
+}
+
+/**
+ * Fills in PAGE's new-thread form with PICKED: its layer, its words and, for
+ * the readable, its version, listing that version's words first if the form
+ * lists another's. False when the form has no such layer.
+ */
+export async function pickRange(
+  page: Parts,
+  picked: Picked,
+  load?: (version: string) => Promise<Parts>
+): Promise<boolean> {
+  const listed = page.querySelector<HTMLInputElement>("form.new-thread input[name=listed]");
+  if (picked.layer === "readable" && picked.version && listed && listed.value !== picked.version)
+    await showVersion(page, picked.version, load);
+  const form = page.querySelector<HTMLFormElement>("form.new-thread");
+  const radio = form?.querySelector<HTMLInputElement>(`input[name=layer][value=${picked.layer}]`);
+  if (!form || !radio) return false;
+  radio.checked = true;
+  showChosen(form);
+  for (const [key, n] of [
+    ["start", picked.start],
+    ["end", picked.end],
+  ] as const) {
+    const select = form.querySelector<HTMLSelectElement>(`select[name=${key}_${picked.layer}]`);
+    if (select) select.value = n;
+  }
+  form.querySelector<HTMLTextAreaElement>("textarea")?.focus();
+  return true;
 }

@@ -1125,7 +1125,9 @@ function ThreadBody({
  * collapsed, and for a member a form to start one (#168): the layer, the
  * first and last word, and the comment, in one step. Every word layer has its
  * own word lists, all shown without JavaScript; the server reads the chosen
- * layer's, and council.ts shows only those. ?layer= picks the layer.
+ * layer's, and council.ts shows only those. ?layer= picks the layer. The
+ * readable lists are the shown version's (?v=); choosing another version
+ * lists its words, in place with JavaScript, else when the form is sent (#170).
  */
 function Threads({
   verse,
@@ -1142,11 +1144,13 @@ function Threads({
 }) {
   const { csrf, view = {} } = council;
   const newest = versions.at(-1);
+  // The readable words listed are the version shown above (?v=, #170).
+  const listed = shownVersion(versions, council, true);
   const open = threads.filter((t) => !t.resolved);
   const resolved = threads.filter((t) => t.resolved);
   const refused = view.comment && view.comment.thread === undefined ? view.comment : undefined;
   // What each layer offers to start and end a range on.
-  const choices = (l: Layer) => units(l, verse, newest?.text).filter((u) => u.ns.length > 0);
+  const choices = (l: Layer) => units(l, verse, listed?.text).filter((u) => u.ns.length > 0);
   const offered = (l: Layer) => l === "verse" || choices(l).length > 0;
   const asked = refused?.layer ?? view.layer ?? "verse";
   const layer = offered(asked) ? asked : "verse";
@@ -1154,7 +1158,7 @@ function Threads({
     l === "verse"
       ? "Whole verse"
       : l === "readable"
-        ? `Readable v${newest?.number}`
+        ? "Readable"
         : l === "greek"
           ? "Greek"
           : "Literal";
@@ -1207,7 +1211,6 @@ function Threads({
             className="account-form thread-form new-thread"
           >
             <input type="hidden" name="_csrf" value={csrf} />
-            {newest && <input type="hidden" name="version" value={newest.number} />}
             <fieldset className="field roles">
               <legend>On</legend>
               {LAYERS.filter(offered).map((l) => (
@@ -1227,7 +1230,23 @@ function Threads({
               const typed = refused?.layer === l ? refused : undefined;
               return (
                 <fieldset className="range" data-layer={l} key={l}>
-                  <legend>{layerLabel(l)} words</legend>
+                  <legend>
+                    {layerLabel(l)}
+                    {l === "readable" && ` v${listed?.number}`} words
+                  </legend>
+                  {l === "readable" && listed && (
+                    <div className="field">
+                      <input type="hidden" name="listed" value={listed.number} />
+                      <label htmlFor="thread-version">Version</label>
+                      <select id="thread-version" name="version" defaultValue={listed.number}>
+                        {versions.map((v) => (
+                          <option key={v.number} value={v.number}>
+                            {`v${v.number}${v === newest ? " (newest)" : ""}`}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+                  )}
                   {(["start", "end"] as const).map((key) => (
                     <div className="field" key={key}>
                       <label htmlFor={`thread-${key}-${l}`}>

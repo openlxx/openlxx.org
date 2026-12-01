@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { doneMessage, focusTarget, showChosen } from "./src/council.js";
+import { doneMessage, focusTarget, pickRange, showChosen, showVersion } from "./src/council.js";
 
 const here = "/review/genesis/1/1/";
 const fields = (f: Record<string, string>) => new URLSearchParams({ _csrf: "t", ...f });
@@ -50,5 +50,82 @@ describe("the new-thread form", () => {
     // The whole verse: none.
     showChosen(form("verse"));
     expect(groups.map((g) => g.hidden)).toEqual([true, true, true]);
+  });
+});
+
+describe("the readable version in the new-thread form (#170)", () => {
+  /** A page of stub parts by selector; replaceWith puts the fresh part in its place. */
+  const stubPage = (version: string) => {
+    const parts: Record<string, unknown> = {};
+    const part = (selector: string, extra: object = {}) => ({
+      selector,
+      version,
+      replaceWith: (fresh: { selector: string }) => (parts[fresh.selector] = fresh),
+      ...extra,
+    });
+    const selects: Record<string, { value: string }> = {
+      start_readable: { value: "" },
+      end_readable: { value: "" },
+    };
+    const radio = { checked: false };
+    const textarea = { focused: false, focus: () => (textarea.focused = true) };
+    const form = {
+      querySelector: (s: string) =>
+        s.startsWith("input[name=layer]:checked")
+          ? radio.checked && { value: "readable" }
+          : s.startsWith("input[name=layer]")
+            ? radio
+            : s === "textarea"
+              ? textarea
+              : selects[/select\[name=(\w+)\]/.exec(s)?.[1] ?? ""],
+      querySelectorAll: () => [],
+    };
+    parts[".verses"] = part(".verses");
+    parts["form.new-thread fieldset.range[data-layer=readable]"] = part(
+      "form.new-thread fieldset.range[data-layer=readable]"
+    );
+    const page = {
+      querySelector: (s: string) =>
+        s === "form.new-thread"
+          ? form
+          : s === "form.new-thread input[name=listed]"
+            ? { value: (parts[".verses"] as { version: string }).version }
+            : parts[s],
+    } as unknown as Document;
+    return { page, parts, selects, radio, textarea };
+  };
+
+  it("shows the chosen version above and in the word lists", async () => {
+    const { page, parts } = stubPage("2");
+    const asked: string[] = [];
+    const load = async (v: string) => {
+      asked.push(v);
+      return stubPage(v).page;
+    };
+    expect(await showVersion(page, "1", load)).toBe(true);
+    expect(asked).toEqual(["1"]);
+    expect(Object.values(parts).map((p) => (p as { version: string }).version)).toEqual(["1", "1"]);
+  });
+
+  it("selecting words in another version lists that version's words first", async () => {
+    const { page, parts, selects, radio, textarea } = stubPage("2");
+    const asked: string[] = [];
+    const load = async (v: string) => {
+      asked.push(v);
+      return stubPage(v).page;
+    };
+    const picked = { layer: "readable", start: "4", end: "5", quote: "God made" };
+    expect(await pickRange(page, { ...picked, version: "1" }, load)).toBe(true);
+    expect(asked).toEqual(["1"]);
+    expect((parts[".verses"] as { version: string }).version).toBe("1");
+    expect([radio.checked, selects.start_readable!.value, selects.end_readable!.value]).toEqual([
+      true,
+      "4",
+      "5",
+    ]);
+    expect(textarea.focused).toBe(true);
+    // The version already listed: nothing to load.
+    expect(await pickRange(page, { ...picked, version: "1" }, load)).toBe(true);
+    expect(asked).toEqual(["1"]);
   });
 });
