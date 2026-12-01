@@ -164,7 +164,10 @@ through `councilAuth()` (CSRF, session) and `requireMember` or
   `web/src/App.tsx`, rendered inside
   `web/src/Layout.tsx`; style with the tokens in `web/src/styles.css`, not new
   colors or sizes.
-- Every page must read completely without JavaScript; scripts only enhance.
+- JavaScript is required (#171). Pages and forms may depend on it; do not
+  build or keep no-JavaScript fallbacks. `/read/` and `/study/` stay
+  prerendered (and the rest of the site with them) for speed and search
+  engines, but their interactive parts need JavaScript.
 - Accessibility and design: keep clear of the findings in #13, and review UI
   work with the vendored skills (`better-interface` and the `better-*` family).
 - The "Why do this?" wording in `web/src/Home.tsx` is the owner's; do not
