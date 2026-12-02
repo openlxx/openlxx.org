@@ -20,9 +20,9 @@
   status: draft
   literal:
     - ["son", 1]
-    - ["of Saraias,", [2, name, "Σαραίας"]]
+    - ["of Saraia,", [2, name, "Σαραιά"]]
     - ["and", 3]
-    - ["Azarias,", [4, name, "Ἀζαρίας"]]
+    - ["Azaria,", [4, name, "Ἀζαριά"]]
     - ["and", 5]
     - ["Iermeia,", [6, name, "Ἰερμειά"]]
 
@@ -45,7 +45,7 @@
   literal:
     - ["Heiram,", [1, name, "Εἱράμ"]]
     - ["Ameramos,", [2, name, "Ἀμεραμώς"]]
-    - ["Abdeias,", [3, name, "Ἀβδείας"]]
+    - ["Abdeia,", [3, name, "Ἀβδειά"]]
 
 - verse: 6
   status: draft
@@ -78,7 +78,7 @@
     - ["Iesous", [4, jeshua]]
     - ["son", 5]
     - ["of Azaneia,", [6, name, "Ἀζανειά"]]
-    - ["Banai", [7, name, "Βαναί"]]
+    - ["Banaiou", [7, name, "Βαναιού"]]
     - ["from", 8]
     - ["sons", 9]
     - ["of Henadab,", [10, name, "Ἡναδάβ"]]
@@ -97,9 +97,9 @@
 - verse: 12
   status: draft
   literal:
-    - ["Zakchour,", [1, name, "Ζακχούρ"]]
+    - ["Zachor,", [1, name, "Ζαχώρ"]]
     - ["Zarabia,", [2, name, "Ζαραβιά"]]
-    - ["Sabania,", [3, name, "Σαβανιά"]]
+    - ["Sebania,", [3, name, "Σεβανιά"]]
 
 - verse: 13
   status: draft
@@ -137,13 +137,13 @@
   status: draft
   literal:
     - ["Ader,", [1, name, "Ἀδήρ"]]
-    - ["Hezekias,", [2, name, "Ἑζεκίας"]]
+    - ["Hezekia,", [2, name, "Ἑζεκιά"]]
     - ["Adour,", [3, name, "Ἀδούρ"]]
 
 - verse: 18
   status: draft
   literal:
-    - ["Hodouia,", [1, name, "Ὡδουιά"]]
+    - ["Hodouia,", [1, name, "Ὁδουιά"]]
     - ["Hesam,", [2, name, "Ἡσάμ"]]
     - ["Besei,", [3, name, "Βησεί"]]
 
@@ -178,7 +178,7 @@
   status: draft
   literal:
     - ["Hosetha,", [1, name, "Ὡσηθά"]]
-    - ["Hananias,", 2]
+    - ["Anania,", [2, name, "Ἀνανιά"]]
     - ["Hasouth,", [3, name, "Ἁσούθ"]]
 
 - verse: 24

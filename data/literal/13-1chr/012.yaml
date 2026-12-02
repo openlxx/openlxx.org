@@ -13,7 +13,7 @@
     - ["to", [5, to]]
     - ["Dauid", 6]
     - ["into", 7]
-    - ["Sekelak,", [8, name, "Σεκελάκ"]]
+    - ["Sokla,", [8, name, "Σωκλά"]]
     - ["further", 9]
     - ["of being hemmed in", [10, hem-in, "συνέχω"]]
     - ["from", 11]
@@ -66,7 +66,7 @@
     - ["and", 13]
     - ["Iophalet", [14, name, "Ἰωφάλητ"]]
     - ["sons", 15]
-    - ["of Asboth,", [16, name, "Ἀσβώθ"]]
+    - ["of Asmoth,", [16, name, "Ἀσμώθ"]]
     - ["and", 17]
     - ["Bercheia,", [18, name, "Βερχειά"]]
     - ["and", 19]
@@ -85,7 +85,7 @@
     - ["and", 9]
     - ["upon", 10]
     - ["the thirty,", 11, 12]
-    - ["Ieremias", [13, name, "Ἰερεμίας"]]
+    - ["Iermias", [13, name, "Ἰερμίας"]]
     - ["and", 14]
     - ["Iezel", [15, name, "Ἰεζήλ"]]
     - ["and", 16]
@@ -99,7 +99,7 @@
   literal:
     - ["Azai", [1, name, "Ἀζαί"]]
     - ["and", 2]
-    - ["Areimoth", [3, name, "Ἀρειμώθ"]]
+    - ["Areimouth", [3, name, "Ἀρειμούθ"]]
     - ["and", 4]
     - ["Badaia", [5, name, "Βαδαιά"]]
     - ["and", 6]
@@ -141,7 +141,7 @@
   literal:
     - ["And", 1]
     - ["from", 2]
-    - ["Gaddei", [3, unrendered], [4, name, "Γαδδεί"]]
+    - ["Geddei", [3, unrendered], [4, name, "Γεδδεί"]]
     - ["they were detached", [5, detach, "χωρίζω"]]
     - ["to", [6, to]]
     - ["Dauid", 7]
@@ -174,7 +174,7 @@
   literal:
     - ["Aza", [1, ezer, "Ἀζά"]]
     - ["the ruler,", 2, 3]
-    - ["Abdeias", [4, name, "Ἀβδείας"]]
+    - ["Abdeia", [4, name, "Ἀβδειά"]]
     - ["the second,", 5, 6]
     - ["Eliab", [7, name, "Ἐλιάβ"]]
     - ["the third,", 8, 9]
@@ -184,7 +184,7 @@
   literal:
     - ["Masemmane", [1, name, "Μασεμμανή"]]
     - ["the fourth,", 2, 3]
-    - ["Ieremias", [4, name, "Ἰερεμίας"]]
+    - ["Ieremeia", [4, name, "Ἰερεμειά"]]
     - ["the fifth,", 5, 6]
 
 - verse: 11
@@ -206,7 +206,7 @@
 - verse: 13
   status: draft
   literal:
-    - ["Ieremias", [1, name, "Ἰερεμίας"]]
+    - ["Ieremeia", [1, name, "Ἰερεμειά"]]
     - ["the tenth,", 2, 3]
     - ["Melchabannai", [4, name, "Μελχαβανναί"]]
     - ["the eleventh.", 5, 6]
@@ -396,7 +396,7 @@
     - ["his", [2, infinitive], 4]
     - ["going", 3]
     - ["into", 5]
-    - ["Sekelak", [6, name, "Σεκελάκ"]]
+    - ["Soglam", [6, name, "Σωγλάμ"]]
     - ["Edna", [11, name, "Ἐδνά"]]
     - ["and", 12]
     - ["Tozabath", [13, name, "Τωζαβάθ"]]
@@ -537,7 +537,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Saddouk", [2, name, "Σαδδούκ"]]
+    - ["Sadok", 2]
     - ["young", 3]
     - ["mighty", 4]
     - ["by strength,", 5]

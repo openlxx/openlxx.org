@@ -88,7 +88,7 @@
   status: draft
   literal:
     - ["Sons", 1]
-    - ["of Samaias;", [2, name, "Σαμαίας"]]
+    - ["of Samai;", [2, name, "Σαμαί"]]
     - ["Goonei", [3, name, "Γοονεί"]]
     - ["and", 4]
     - ["Rhaphael", [5, name, "Ῥαφαήλ"]]
@@ -149,7 +149,7 @@
     - ["And", 1]
     - ["to Hiossa", [2, unrendered], [3, name, "Ἱοσσά"]]
     - ["of the sons", 4, 5]
-    - ["of Merarei", [6, name, "Μεραρεί"]]
+    - ["of Merrarei", [6, name, "Μερραρεί"]]
     - ["sons", 7]
     - ["guarding", 8]
     - ["the rule,", 9, [10, rule]]
@@ -226,7 +226,7 @@
     - ["easts", [7, east, "ἀνατολή"]]
     - ["to Salameia", [8, unrendered], [9, name, "Σαλαμειά"]]
     - ["and", 10]
-    - ["Zacharias,", 11]
+    - ["Zacharia,", [11, name, "Ζαχαριά"]]
     - ["sons", 12]
     - ["of Soaz;", [13, name, "Σωάζ"]]
     - ["to Melcheia", [14, unrendered], [15, name, "Μελχειά"]]
@@ -331,7 +331,7 @@
     - ["to the sons", 6, 7]
     - ["of Kaath", [8, name, "Καάθ"]]
     - ["and", 9]
-    - ["to the [ones] of Merarei.", 10, [11, name, "Μεραρεί"]]
+    - ["to the [ones] of Merrarei.", 10, [11, name, "Μερραρεί"]]
 
 - verse: 20
   status: draft
@@ -355,17 +355,17 @@
     - ["Sons", 1]
     - ["of Chadan", [2, name, "Χαδάν"]]
     - ["these,", 3]
-    - ["Gedsonei;", [4, name, "Γεδσωνεί"]]
+    - ["Gersonei;", [4, name, "Γηρσωνεί"]]
     - ["to Ladan", [5, unrendered], [6, name, "Λαδάν"]]
     - ["and", 7]
-    - ["Ieiel", [8, name, "Ἰειήλ"]]
+    - ["Iaieel", [8, name, "Ἰαιεήλ"]]
     - ["of Eiou;", [9, unrendered], [10, name, "Εἰού"]]
     - ["sons", 11]
     - ["of Ieiel", [12, name, "Ἰειήλ"]]
     - ["rulers", 13]
     - ["of families", [14, family, "πατριά"]]
     - ["to Ladan;", [15, unrendered], [16, name, "Λαδάν"]]
-    - ["to Gedsonei", [17, unrendered], [18, name, "Γεδσωνεί"]]
+    - ["to Gersonei", [17, unrendered], [18, name, "Γηρσωνεί"]]
     - ["Ieiel.", [19, name, "Ἰειήλ"]]
 
 - verse: 22
@@ -513,7 +513,7 @@
 - verse: 30
   status: draft
   literal:
-    - ["To Chebroneis", [1, unrendered], [2, name, "Χεβρωνείς"]]
+    - ["To Chebronei", [1, unrendered], [2, name, "Χεβρωνεί"]]
     - ["Hasabias", [3, name, "Ἁσαβίας"]]
     - ["and", 4]
     - ["his", 7]
@@ -540,10 +540,10 @@
 - verse: 31
   status: draft
   literal:
-    - ["Of Chebroneis", [1, unrendered], [2, name, "Χεβρωνείς"]]
+    - ["Of Chebronei", [1, unrendered], [2, name, "Χεβρωνεί"]]
     - ["Toudeias", [3, name, "Τουδείας"]]
     - ["the ruler", 4, 5]
-    - ["of the Chebroneis,", 6, [7, name, "Χεβρωνείς"]]
+    - ["of the Chebronei,", 6, [7, name, "Χεβρωνεί"]]
     - ["according to", 8]
     - ["their", 10]
     - ["geneses", [9, genesis, "γένεσις"]]
@@ -562,7 +562,7 @@
     - ["in", 25]
     - ["them", 26]
     - ["in", 27]
-    - ["Iazer", [28, name, "Ἰαζήρ"]]
+    - ["Rhiazer", [28, name, "Ῥιαζήρ"]]
     - ["of Galaaditis.", [29, unrendered], [30, name, "Γαλααδῖτις"]]
 
 - verse: 32

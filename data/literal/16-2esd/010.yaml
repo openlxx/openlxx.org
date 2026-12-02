@@ -398,7 +398,7 @@
     - ["and", 5]
     - ["Lazeia", [6, name, "Λαζειά"]]
     - ["son", 7]
-    - ["of Chelkeias", [8, name, "Χελκείας"]]
+    - ["of Helkeia", [8, name, "Ἑλκειά"]]
     - ["[were]"]
     - ["with", 9]
     - ["me", 10]
@@ -476,7 +476,7 @@
     - ["sons", 12]
     - ["of Iesous", [13, jeshua]]
     - ["son", 14]
-    - ["of Iosadak,", [15, name, "Ἰωσαδάκ"]]
+    - ["of Iosedek,", [15, name, "Ἰωσεδέκ"]]
     - ["and", 16]
     - ["his", 18]
     - ["brothers", 17]
@@ -533,7 +533,7 @@
     - ["and", 10]
     - ["Ieel", [11, name, "Ἰεήλ"]]
     - ["and", 12]
-    - ["Ozias;", [13, name, "Ὀζίας"]]
+    - ["Hozeia;", [13, name, "Ὁζειά"]]
 
 - verse: 22
   status: draft
@@ -608,7 +608,7 @@
     - ["and", 14]
     - ["Eleazar", 15]
     - ["and", 16]
-    - ["Banai;", [17, name, "Βαναί"]]
+    - ["Banaia;", [17, name, "Βαναία"]]
 
 - verse: 26
   status: draft
@@ -618,11 +618,11 @@
     - ["sons", 3]
     - ["of Elam,", [4, name, "Ἠλάμ"]]
     - ["Mathania,", [5, name, "Μαθανιά"]]
-    - ["Zacharias", 6]
+    - ["Zacharia", [6, name, "Ζαχαριά"]]
     - ["and", 7]
     - ["Iael", [8, jehiel, "Ἰαήλ"]]
     - ["and", 9]
-    - ["Abdeias", [10, name, "Ἀβδείας"]]
+    - ["Abdeia", [10, name, "Ἀβδειά"]]
     - ["and", 11]
     - ["Iareimoith", [12, name, "Ἰαρειμοίθ"]]
     - ["and", 13]
@@ -643,7 +643,7 @@
     - ["and", 10]
     - ["Zabadab", [11, name, "Ζαβαδάβ"]]
     - ["and", 12]
-    - ["Ozias;", [13, name, "Ὀζίας"]]
+    - ["Hozeia;", [13, name, "Ὁζειά"]]
 
 - verse: 28
   status: draft
@@ -741,7 +741,7 @@
   literal:
     - ["Banaia,", [1, name, "Βαναία"]]
     - ["Baraia,", [2, name, "Βαραιά"]]
-    - ["Chelkeias,", [3, name, "Χελκείας"]]
+    - ["Chelkeia,", [3, name, "Χελκειά"]]
 
 - verse: 36
   status: draft
@@ -815,7 +815,7 @@
     - ["and", 9]
     - ["Ioel", 10]
     - ["and", 11]
-    - ["Banai.", [12, name, "Βαναί"]]
+    - ["Banaia.", [12, name, "Βαναία"]]
 
 - verse: 44
   status: draft

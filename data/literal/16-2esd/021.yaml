@@ -99,13 +99,13 @@
     - ["son", 16]
     - ["of Azed", [17, name, "Ἀζέδ"]]
     - ["son", 18]
-    - ["of Zacharias", 19]
+    - ["of Zacharia", [19, name, "Ζαχαριά"]]
     - ["son", 20]
     - ["of Samareia", [21, name, "Σαμαρειά"]]
     - ["son", 22]
     - ["of Saphatia", [23, name, "Σαφατιά"]]
     - ["son", 24]
-    - ["of Maleleel,", [25, name, "Μαλελεήλ"]]
+    - ["of Malelem,", [25, name, "Μαλελήμ"]]
     - ["and", 26]
     - ["from", 27]
     - ["sons", 28]
@@ -115,7 +115,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Maassaia", [2, name, "Μαασσαιά"]]
+    - ["Maaseia", [2, name, "Μαασειά"]]
     - ["son", 3]
     - ["of Barouch", [4, name, "Βαρούχ"]]
     - ["son", 5]
@@ -136,7 +136,7 @@
   literal:
     - ["All", 1]
     - ["sons", 2]
-    - ["of Phares", [3, name, "Φάρες"]]
+    - ["of Seres", [3, name, "Σέρες"]]
     - ["the [ones] being seated", 4, 5]
     - ["in", 6]
     - ["Ierousalem", [7, name, "Ἰερουσαλήμ"]]
@@ -153,10 +153,10 @@
     - ["these", 2]
     - ["sons", 3]
     - ["of Beniamin;", 4]
-    - ["Selom", [5, sallu, "Σηλώμ"]]
+    - ["Selo", [5, name, "Σηλώ"]]
     - ["son", 6]
-    - ["of Moollam,", [7, name, "Μοολλάμ"]]
-    - ["Iodae", [8, name, "Ἰωδᾶε"]]
+    - ["of Amesoula,", [7, name, "Ἀμεσουλά"]]
+    - ["Ioad", [8, name, "Ἰωάδ"]]
     - ["son", 9]
     - ["of Phalaia", [10, name, "Φαλαιά"]]
     - ["son", 11]
@@ -207,22 +207,22 @@
     - ["Dadeia", [5, name, "Δαδειά"]]
     - ["son", 6]
     - ["of Ioreib,", [7, name, "Ἰωρείβ"]]
-    - ["Iacheim,", [8, name, "Ἰαχείμ"]]
+    - ["Iachein,", [8, name, "Ἰαχείν"]]
 
 - verse: 11
   status: draft
   literal:
-    - ["Saraias", [1, name, "Σαραίας"]]
+    - ["Saraia", [1, name, "Σαραιά"]]
     - ["son", 2]
-    - ["of Chelkeias", [3, name, "Χελκείας"]]
+    - ["of Helkeia", [3, name, "Ἑλκειά"]]
     - ["son", 4]
-    - ["of Mosollom", [5, name, "Μοσολλόμ"]]
+    - ["of Meisoulam", [5, name, "Μεισουλάμ"]]
     - ["son", 6]
     - ["of Saddouk", [7, name, "Σαδδούκ"]]
     - ["son", 8]
-    - ["of Marmoth", [9, name, "Μαρμώθ"]]
+    - ["of Marioth", [9, name, "Μαριώθ"]]
     - ["son", 10]
-    - ["of Acheitob,", [11, name, "Ἀχειτώβ"]]
+    - ["of Apoboch,", [11, name, "Ἀπωβώχ"]]
     - ["facing", 12]
     - ["house", 13]
     - ["of God.", [14, unrendered], 15]
@@ -238,9 +238,9 @@
     - ["of the house;", 7, 8]
     - ["Amasei", [9, name, "Ἀμασεί"]]
     - ["son", 10]
-    - ["of Zacharias", [11, name, "Ζαχαρίας"]]
+    - ["of Zacharia", [11, name, "Ζαχαριά"]]
     - ["son", 12]
-    - ["of Paschor", [13, name, "Πασχώρ"]]
+    - ["of Phassour", [13, name, "Φασσούρ"]]
     - ["son", 14]
     - ["of Melcheia,", [15, name, "Μελχειά"]]
 
@@ -282,7 +282,7 @@
     - ["son", 6]
     - ["of Hasoub", [7, name, "Ἁσούβ"]]
     - ["son", 8]
-    - ["of Esreikan;", [9, name, "Ἐσρεικάν"]]
+    - ["of Ezerei;", [9, name, "Ἐζερεί"]]
 
 - verse: 17
   status: draft
@@ -308,7 +308,7 @@
   literal:
     - ["And", 1]
     - ["the gatekeepers", 2, [3, gatekeeper, "πυλωρός"]]
-    - ["Akoum,", [4, name, "Ἀκούμ"]]
+    - ["Akoub,", [4, name, "Ἀκούβ"]]
     - ["Telamein,", [5, name, "Τελαμείν"]]
     - ["and", 6]
     - ["their", 9]
@@ -332,7 +332,7 @@
     - ["of Meicha.", [10, name, "Μειχά"]]
     - ["From", 11]
     - ["sons", 12]
-    - ["of Asaph", [13, name, "Ἀσάφ"]]
+    - ["of Asab", [13, name, "Ἀσάβ"]]
     - ["of the [ones] singing", 14, [15, sing, "ᾄδω"]]
     - ["facing", 16]
     - ["work", 17]
@@ -380,7 +380,7 @@
     - ["of Ioudas", 11]
     - ["they sat", 12]
     - ["in", 13]
-    - ["Karatharbok", [14, name, "Καραθαρβόκ"]]
+    - ["Kariathar", [14, name, "Καριαθάρ"]]
 
 - verse: 26
   status: draft
@@ -394,7 +394,7 @@
   literal:
     - ["and", 1]
     - ["in", 2]
-    - ["Bersabee,", [3, name, "Βηρσάβεε"]]
+    - ["Beersabee,", [3, name, "Βεηρσάβεε"]]
 
 - verse: 30
   status: draft
@@ -409,7 +409,7 @@
     - ["and", 8]
     - ["they pitched camp", [9, pitch-camp, "παρεμβάλλω"]]
     - ["in", 10]
-    - ["Bersabee.", [11, name, "Βηρσάβεε"]]
+    - ["Beersabee.", [11, name, "Βεηρσάβεε"]]
 
 - verse: 31
   status: draft
@@ -419,7 +419,7 @@
     - ["of Beniamin", 4]
     - ["from", 5]
     - ["Gala,", [6, name, "Γάλα"]]
-    - ["Machemas.", [7, name, "Μαχεμάς"]]
+    - ["Machamas.", [7, name, "Μαχαμάς"]]
 
 - verse: 36
   status: draft

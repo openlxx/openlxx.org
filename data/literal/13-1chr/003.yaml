@@ -18,7 +18,7 @@
     - ["Chebron;", [10, name, "Χεβρών"]]
     - ["the firstborn", 11, 12]
     - ["Amnon", [13, name, "Ἀμνών"]]
-    - ["to Acheinoom", [14, unrendered], [15, name, "Ἀχεινόομ"]]
+    - ["to Acheinaam", [14, unrendered], [15, name, "Ἀχεινάαμ"]]
     - ["the Israelitis,", 16, [17, name, "Ἰσραηλῖτις"]]
     - ["the second", 18, 19]
     - ["Damniel", [20, name, "Δαμνιήλ"]]
@@ -33,11 +33,11 @@
     - ["son", 4]
     - ["of Mocha", [5, name, "Μωχά"]]
     - ["daughter", 6]
-    - ["of Thommei", [7, name, "Θομμεί"]]
+    - ["of Thoamai", [7, name, "Θοαμαί"]]
     - ["king", 8]
     - ["of Gedsour,", [9, name, "Γεδσούρ"]]
     - ["the fourth", 10, 11]
-    - ["Adoneias", [12, name, "Ἀδωνείας"]]
+    - ["Adoneia", [12, name, "Ἀδωνειά"]]
     - ["son", 13]
     - ["of Hangeith,", [14, name, "Ἁγγείθ"]]
 
@@ -46,10 +46,10 @@
   literal:
     - ["the fifth", 1, 2]
     - ["Sabateia", [3, name, "Σαβατειά"]]
-    - ["of Abeital,", [4, unrendered], [5, name, "Ἀβειτάλ"]]
+    - ["of Sabeital,", [4, unrendered], [5, name, "Σαβειτάλ"]]
     - ["the sixth", 6, 7]
-    - ["Ietheraam", [8, name, "Ἰεθεραάμ"]]
-    - ["to Aigal", [9, unrendered], [10, name, "Αἰγάλ"]]
+    - ["Itharam", [8, name, "Ἰθαράμ"]]
+    - ["to Ala", [9, unrendered], [10, name, "Ἀλά"]]
     - ["his", 12]
     - ["woman.", 11]
 
@@ -79,8 +79,8 @@
     - ["to him", 4]
     - ["in", 5]
     - ["Ierousalem;", [6, name, "Ἰερουσαλήμ"]]
-    - ["Sammous,", [7, name, "Σαμμοῦς"]]
-    - ["Sobab,", [8, name, "Σωβάβ"]]
+    - ["Saman,", [7, name, "Σάμαν"]]
+    - ["Soban,", [8, name, "Σωβάν"]]
     - ["Nathan", [9, name, "Ναθάν"]]
     - ["and", 10]
     - ["Salomon,", [11, name, "Σαλωμών"]]
@@ -93,11 +93,11 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Ebear", [2, name, "Ἐβεάρ"]]
+    - ["Baar", [2, name, "Βαάρ"]]
     - ["and", 3]
-    - ["Eleisous", [4, name, "Ἐλεισοῦς"]]
+    - ["Elisa", [4, name, "Ἐλισά"]]
     - ["and", 5]
-    - ["Eleiphaath", [6, name, "Ἐλειφάαθ"]]
+    - ["Eleiphaleth", [6, name, "Ἐλειφαλήθ"]]
 
 - verse: 7
   status: draft
@@ -105,9 +105,9 @@
     - ["and", 1]
     - ["Nagai", [2, name, "Νάγαι"]]
     - ["and", 3]
-    - ["Naphek", [4, name, "Νάφεκ"]]
+    - ["Naphath", [4, name, "Νάφαθ"]]
     - ["and", 5]
-    - ["Iephies", [6, name, "Ἰεφίες"]]
+    - ["Ianoue", [6, name, "Ἰανοῦε"]]
 
 - verse: 8
   status: draft
@@ -117,7 +117,7 @@
     - ["and", 3]
     - ["Eleida", [4, name, "Ἐλειδά"]]
     - ["and", 5]
-    - ["Eleiphaath,", [6, name, "Ἐλειφάαθ"]]
+    - ["Eleiphala,", [6, name, "Ἐλειφάλα"]]
     - ["nine;", 7]
 
 - verse: 9
@@ -157,7 +157,7 @@
     - ["Ioram", 1]
     - ["his", 3]
     - ["son,", 2]
-    - ["Ozias", [4, name, "Ὀζίας"]]
+    - ["Hozeia", [4, name, "Ὁζειά"]]
     - ["his", 6]
     - ["son,", 5]
     - ["Ioas", [7, name, "Ἰωάς"]]
@@ -167,10 +167,10 @@
 - verse: 12
   status: draft
   literal:
-    - ["Amesseias", [1, name, "Ἀμεσσείας"]]
+    - ["Amaseias", [1, name, "Ἀμασείας"]]
     - ["his", 3]
     - ["son,", 2]
-    - ["Azarias", [4, name, "Ἀζαρίας"]]
+    - ["Azaria", [4, name, "Ἀζαριά"]]
     - ["his", 6]
     - ["son,", 5]
     - ["Ioathan", [7, name, "Ἰωαθάν"]]
@@ -180,13 +180,13 @@
 - verse: 13
   status: draft
   literal:
-    - ["Achaz", [1, name, "Ἀχάζ"]]
+    - ["Achas", [1, name, "Ἀχάς"]]
     - ["his", 3]
     - ["son,", 2]
     - ["Hezekias", 4]
     - ["his", 6]
     - ["son,", 5]
-    - ["Manasse", 7]
+    - ["Manasses", [7, name, "Μανασσῆς"]]
     - ["his", 9]
     - ["son,", 8]
 
@@ -196,7 +196,7 @@
     - ["Amnon", [1, name, "Ἀμνών"]]
     - ["his", 3]
     - ["son,", 2]
-    - ["Ioseias", [4, name, "Ἰωσείας"]]
+    - ["Ioseia", [4, name, "Ἰωσειά"]]
     - ["his", 6]
     - ["son.", 5]
 
@@ -205,13 +205,13 @@
   literal:
     - ["And", 1]
     - ["sons", 2]
-    - ["of Ioseias;", [3, name, "Ἰωσείας"]]
+    - ["of Ioseia;", [3, name, "Ἰωσειά"]]
     - ["firstborn", 4]
     - ["Ioanan,", 5]
     - ["the second", 6, 7]
     - ["Ioakeim,", [8, name, "Ἰωακείμ"]]
     - ["the third", 9, 10]
-    - ["Sedekias,", [11, name, "Σεδεκίας"]]
+    - ["Sedekia,", [11, name, "Σεδεκιά"]]
     - ["the fourth", 12, 13]
     - ["Saloum.", [14, name, "Σαλούμ"]]
 
@@ -263,7 +263,7 @@
     - ["Zorobabel;", 4]
     - ["Mosolloamos", [5, name, "Μοσολλόαμος"]]
     - ["and", 6]
-    - ["Hananias,", 7]
+    - ["Anania,", [7, name, "Ἀνανιά"]]
     - ["and", 8]
     - ["Salomethei", [9, name, "Σαλωμεθεί"]]
     - ["their", 11]
@@ -289,7 +289,7 @@
   literal:
     - ["And", 1]
     - ["sons", 2]
-    - ["of Hananias,", 3]
+    - ["of Anania,", [3, name, "Ἀνανιά"]]
     - ["Phalleti,", [4, name, "Φαλλετί"]]
     - ["and", 5]
     - ["Isaba", [6, name, "Ἰσαβά"]]
@@ -301,7 +301,7 @@
     - ["Orna", [12, name, "Ὀρνά"]]
     - ["his", 14]
     - ["son,", 13]
-    - ["Abdeias", [15, name, "Ἀβδείας"]]
+    - ["Abdeia", [15, name, "Ἀβδειά"]]
     - ["his", 17]
     - ["son,", 16]
     - ["Sechenia", [18, name, "Σεχενιά"]]
@@ -314,10 +314,10 @@
     - ["And", 1]
     - ["son", 2]
     - ["of Sechenia;", [3, name, "Σεχενιά"]]
-    - ["Samaias.", [4, name, "Σαμαίας"]]
+    - ["Samaia.", [4, name, "Σαμαιά"]]
     - ["And", 5]
     - ["son", 6]
-    - ["of Samaias;", [7, name, "Σαμαίας"]]
+    - ["of Samaia;", [7, name, "Σαμαιά"]]
     - ["Chattous,", [8, name, "Χαττούς"]]
     - ["and", 9]
     - ["Ioel", 10]
@@ -326,7 +326,7 @@
     - ["and", 13]
     - ["Noadeia", [14, name, "Νωαδειά"]]
     - ["and", 15]
-    - ["Saphat,", [16, name, "Σαφάτ"]]
+    - ["Saphath,", [16, name, "Σαφάθ"]]
     - ["six.", 17]
 
 - verse: 23
@@ -337,7 +337,7 @@
     - ["of Noadeia;", [3, name, "Νωαδειά"]]
     - ["Eleithana", [4, name, "Ἐλειθανά"]]
     - ["and", 5]
-    - ["Hezekias", [6, name, "Ἑζεκίας"]]
+    - ["Hezekia", [6, name, "Ἑζεκιά"]]
     - ["and", 7]
     - ["Ezreikan,", [8, name, "Ἐζρεικάν"]]
     - ["three.", 9]
@@ -347,7 +347,7 @@
   literal:
     - ["And", 1]
     - ["sons", 2]
-    - ["of Eleithana;", [3, name, "Ἐλειθανά"]]
+    - ["of Eleithenan;", [3, name, "Ἐλειθενάν"]]
     - ["Hodolia", [4, name, "Ὁδολιά"]]
     - ["and", 5]
     - ["Aseib", [6, name, "Ἀσείβ"]]

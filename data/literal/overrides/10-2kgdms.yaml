@@ -3,15 +3,10 @@
 # - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
 #   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
 # Coordinator
+- word: "2kgdms.8.12#27"
+  english: "king"
+  why: "υἱοῦ Ῥαὰβ βασιλέως Σουβά: βασιλέως stands in apposition to the indeclinable name before it, as 8:3, not as a further genitive (Ῥαάβ's sense here is not called name, #197)."
 
-- word: "2kgdms.8.3#7"
-  lemma: "Ῥοώβ"
-  sense: name
-  why: "υἱὸν Ῥαάβ: the Syrian place-name Rehob (as Ῥοώβ, 10:6, 10:8), spelled Ῥαάβ here; lemma Ῥοώβ so the name sense names it (Ῥαάβ is also Rahab of Jericho, a separate sense, and the name check accepts only a sense called name)."
-- word: "2kgdms.8.12#26"
-  lemma: "Ῥοώβ"
-  sense: name
-  why: "υἱοῦ Ῥαάβ: Rehob, as at 8:3."
 # 2 Kingdoms 11-12
 - word: "2kgdms.11.3#12"
   sense: bathsheba
@@ -556,7 +551,7 @@
   literal:
     - ["And", 1]
     - ["the lads", 3, [4, lad, "παιδάριον"]]
-    - ["of Abessalom", [5, name, "Ἀβεσσαλώμ"]]
+    - ["of Abessalon", [5, name, "Ἀβεσσαλών"]]
     - ["made", 2]
     - ["to Amnon", [6, unrendered], [7, name, "Ἀμνών"]]
     - ["according as", 8]
@@ -807,7 +802,7 @@
     - ["they fled", [10, flee, "φεύγω"]]
     - ["from", 11]
     - ["face", 12]
-    - ["of Abessa", [13, name, "Ἀβεσσά"]]
+    - ["of Abeisa", [13, name, "Ἀβεισά"]]
     - ["and", 14]
     - ["went in", [15, go-in, "εἰσέρχομαι"]]
     - ["into", 16]
@@ -1006,7 +1001,7 @@
     - ["in", 7]
     - ["Chebron", [8, name, "Χεβρών"]]
     - ["upon", 9]
-    - ["Ioudas,", [10, unrendered], 11]
+    - ["Iouda,", [10, unrendered], [11, name, "Ἰουδά"]]
     - ["and", 12]
     - ["thirty", 13]
     - ["three", 14]
@@ -1584,7 +1579,7 @@
     - ["And", 1]
     - ["Thouou", [3, name, "Θούου"]]
     - ["the king", 4, 5]
-    - ["of Hemath", [6, name, "Ἑμάθ"]]
+    - ["of Hemath", [6, name, "Ἧμαθ"]]
     - ["heard", 2]
     - ["that", 7]
     - ["Dauid", 9]
@@ -2267,7 +2262,7 @@
   why: "ὁ κύων ὁ τεθνηκὼς οὗτος: οὗτος belongs to the dog, \"this dog having died\"; the rules left it before τὸν κύριόν μου, \"curse this my lord\" (rule fault: a demonstrative after article + noun + attributive participle stays out of the moved subject phrase). τὸν κύριόν μου is the king, a human lord."
   literal:
     - ["And", 1]
-    - ["Abessa", [3, name, "Ἀβεσσά"]]
+    - ["Abeisa", [3, name, "Ἀβεισά"]]
     - ["son", 4]
     - ["of Sarouia", [5, name, "Σαρουία"]]
     - ["said", 2]
@@ -2423,7 +2418,7 @@
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["in", 7]
-    - ["Aroer", [8, name, "Ἀροήρ"]]
+    - ["Aroel", [8, name, "Ἀροήλ"]]
     - ["out of", 9]
     - ["right", 10]
     - ["of the city", 11, 12]
@@ -2772,7 +2767,7 @@
   why: "Μὴ ἀντὶ τούτου οὐ θανατωθήσεται Σεμεεί; a question expecting yes, \"Will Shimei not be put to death in place of this?\"; the rules put the verb first with an open pronoun and left \"not Shimei\" after the phrase, which read as \"not Shimei\" (rule fault: the μή question with οὐ and a name subject after the verb)."
   literal:
     - ["And", 1]
-    - ["Abessa", [3, name, "Ἀβεσσά"]]
+    - ["Abeisa", [3, name, "Ἀβεισά"]]
     - ["son", 4]
     - ["of Sarouia", [5, name, "Σαρουία"]]
     - ["answered", 2]

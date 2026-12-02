@@ -221,7 +221,7 @@
     - ["I made", 34]
     - ["today", 35]
     - ["[is]"]
-    - ["Boes.", 36]
+    - ["Boos.", [36, name, "Βόος"]]
 # Ruth 3-4
 - word: "ruth.3.2#3"
   sense: not
@@ -382,7 +382,7 @@
   why: "τοῦ κτήσασθαί σε τὸν ἀγρόν: σε is the infinitive's subject, the gerund \"of your acquiring the field\" (after ἡμέρᾳ, a noun not a person); the rules gave \"of acquiring you the field\", you as the thing acquired. αὐτὴν κτήσασθαί σε δεῖ: \"her to acquire you\" made Ruth the one acquiring; pinned \"it is needful you to acquire her\". παρὰ Ῥοὺθ τῆς Μωαβείτιδος: the apposition shares the helper of παρά, \"from Ruth the Moabitess\", not \"of Moabitess\". Rule fault: the gerund subject rule misses σε before a second accusative here, and an accusative subject of an infinitive before it is not placed."
   literal:
     - ["And", 1]
-    - ["Boes", 3]
+    - ["Boos", [3, name, "Βόος"]]
     - ["said,", 2]
     - ["In", 4]
     - ["day", 5]

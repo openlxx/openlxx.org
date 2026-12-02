@@ -9,10 +9,10 @@
   literal:
     - ["Sons", 1]
     - ["of Leui;", 2]
-    - ["Gerson,", [3, name, "Γηρσών"]]
+    - ["Gedson,", [3, name, "Γεδσών"]]
     - ["Kaath", [4, name, "Καάθ"]]
     - ["and", 5]
-    - ["Merarei.", [6, name, "Μεραρεί"]]
+    - ["Mararei.", [6, name, "Μαραρεί"]]
 
 - verse: 2
   status: draft
@@ -32,7 +32,7 @@
   literal:
     - ["And", 1]
     - ["sons", 2]
-    - ["of Ambram;", [3, name, "Ἀμβράμ"]]
+    - ["of Ambran;", [3, name, "Ἀμβράν"]]
     - ["Aaron", 4]
     - ["and", 5]
     - ["Moyses", 6]
@@ -97,9 +97,9 @@
     - ["and", 1]
     - ["Acheitob", [2, name, "Ἀχειτώβ"]]
     - ["begot", 3]
-    - ["Saddouk,", [4, unrendered], [5, name, "Σαδδούκ"]]
+    - ["Sadok,", [4, unrendered], 5]
     - ["and", 6]
-    - ["Saddouk", [7, name, "Σαδδούκ"]]
+    - ["Sadok", 7]
     - ["begot", 8]
     - ["Acheimaas,", [9, unrendered], [10, name, "Ἀχειμάας"]]
 
@@ -109,7 +109,7 @@
     - ["and", 1]
     - ["Acheimaas", [2, name, "Ἀχειμάας"]]
     - ["begot", 3]
-    - ["Azarias,", [4, unrendered], [5, name, "Ἀζαρίας"]]
+    - ["Azaria,", [4, unrendered], [5, name, "Ἀζαριά"]]
     - ["and", 6]
     - ["Azarias", [7, name, "Ἀζαρίας"]]
     - ["begot", 8]
@@ -136,7 +136,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Azarias", [3, name, "Ἀζαρίας"]]
+    - ["Azaria", [3, name, "Ἀζαριά"]]
     - ["begot", 2]
     - ["Amaria,", [4, unrendered], [5, name, "Ἀμαριά"]]
     - ["and", 6]
@@ -150,9 +150,9 @@
     - ["and", 1]
     - ["Acheitob", [2, name, "Ἀχειτώβ"]]
     - ["begot", 3]
-    - ["Saddouk,", [4, unrendered], [5, name, "Σαδδούκ"]]
+    - ["Sadok,", [4, unrendered], 5]
     - ["and", 6]
-    - ["Saddouk", [7, name, "Σαδδούκ"]]
+    - ["Sadok", 7]
     - ["begot", 8]
     - ["Salom,", [9, unrendered], [10, name, "Σαλώμ"]]
 
@@ -166,7 +166,7 @@
     - ["and", 6]
     - ["Chelkeias", [7, name, "Χελκείας"]]
     - ["begot", 8]
-    - ["Azarias,", [9, unrendered], [10, name, "Ἀζαρίας"]]
+    - ["Azaria,", [9, unrendered], [10, name, "Ἀζαριά"]]
 
 - verse: 14
   status: draft
@@ -174,7 +174,7 @@
     - ["and", 1]
     - ["Azarias", [2, name, "Ἀζαρίας"]]
     - ["begot", 3]
-    - ["Saraias,", [4, unrendered], [5, name, "Σαραίας"]]
+    - ["Saraia,", [4, unrendered], [5, name, "Σαραιά"]]
     - ["and", 6]
     - ["Saraias", [7, name, "Σαραίας"]]
     - ["begot", 8]
@@ -201,10 +201,10 @@
   literal:
     - ["Sons", 1]
     - ["of Leui;", 2]
-    - ["Gerson,", [3, name, "Γηρσών"]]
+    - ["Gedson,", [3, name, "Γεδσών"]]
     - ["Kaath", [4, name, "Καάθ"]]
     - ["and", 5]
-    - ["Merarei.", [6, name, "Μεραρεί"]]
+    - ["Mararei.", [6, name, "Μαραρεί"]]
 
 - verse: 17
   status: draft
@@ -213,7 +213,7 @@
     - ["these", 2]
     - ["names", [3, absorbed], 4]
     - ["of the sons", 5, 6]
-    - ["of Gerson;", [7, name, "Γηρσών"]]
+    - ["of Gedson;", [7, name, "Γεδσών"]]
     - ["Lobeni", [8, name, "Λοβενί"]]
     - ["and", 9]
     - ["Semeei.", [10, name, "Σεμεεί"]]
@@ -234,7 +234,7 @@
   status: draft
   literal:
     - ["Sons", 1]
-    - ["of Merarei;", [2, name, "Μεραρεί"]]
+    - ["of Mararei;", [2, name, "Μαραρεί"]]
     - ["Moolei", [3, name, "Μοολεί"]]
     - ["and", 4]
     - ["Omousei.", [5, name, "Ὀμουσεί"]]
@@ -249,7 +249,7 @@
 - verse: 20
   status: draft
   literal:
-    - ["To Gerson,", [1, unrendered], [2, name, "Γηρσών"]]
+    - ["To Gedson,", [1, unrendered], [2, name, "Γεδσών"]]
     - ["to Lobeni", [3, unrendered], [4, name, "Λοβενί"]]
     - ["his", 6]
     - ["son,", 5]
@@ -312,7 +312,7 @@
     - ["Oriel", [4, name, "Ὀριήλ"]]
     - ["his", 6]
     - ["son,", 5]
-    - ["Ozias", [7, name, "Ὀζίας"]]
+    - ["Hozeia", [7, name, "Ὁζειά"]]
     - ["his", 9]
     - ["son,", 8]
     - ["Saoul", 10]
@@ -467,7 +467,7 @@
     - ["son", 5]
     - ["of Eleiel", [6, name, "Ἐλειήλ"]]
     - ["son", 7]
-    - ["of Thoke", [8, name, "Θόκε"]]
+    - ["of Theie", [8, name, "Θεῖε"]]
 
 - verse: 35
   status: draft
@@ -489,7 +489,7 @@
     - ["son", 3]
     - ["of Ioel", 4]
     - ["son", 5]
-    - ["of Azarias", [6, name, "Ἀζαρίας"]]
+    - ["of Azaria", [6, name, "Ἀζαριά"]]
     - ["son", 7]
     - ["of Saphania", [8, name, "Σαφανιά"]]
 
@@ -570,7 +570,7 @@
     - ["son", 1]
     - ["of Echa", [2, name, "Ἦχα"]]
     - ["son", 3]
-    - ["of Gerson", [4, name, "Γηρσών"]]
+    - ["of Geedson", [4, name, "Γεεδσών"]]
     - ["son", 5]
     - ["of Leui.", 6]
 
@@ -613,9 +613,9 @@
   literal:
     - ["son", 1]
     - ["of Moolei", [2, name, "Μοολεί"]]
-    - ["Omousei", [3, name, "Ὀμουσεί"]]
+    - ["Mosei", [3, name, "Μοσεί"]]
     - ["son", 4]
-    - ["of Merarei", [5, name, "Μεραρεί"]]
+    - ["of Merrarei", [5, name, "Μερραρεί"]]
     - ["son", 6]
     - ["of Leui.", 7]
 
@@ -718,7 +718,7 @@
 - verse: 53
   status: draft
   literal:
-    - ["Saddouk", [1, name, "Σαδδούκ"]]
+    - ["Sadok", 1]
     - ["his", 3]
     - ["son,", 2]
     - ["Acheisama", [4, name, "Ἀχεισάμα"]]
@@ -888,7 +888,7 @@
   literal:
     - ["And", 1]
     - ["to the sons", 2, 3]
-    - ["of Gerson", [4, name, "Γηρσών"]]
+    - ["of Gedson", [4, name, "Γεδσών"]]
     - ["according to", 5]
     - ["their", 7]
     - ["families", 6]
@@ -1055,7 +1055,7 @@
   status: draft
   literal:
     - ["To the sons", 1, 2]
-    - ["of Gerson", [3, name, "Γηρσών"]]
+    - ["of Gedson", [3, name, "Γεδσών"]]
     - ["from", 4]
     - ["families", [5, family, "πατριά"]]
     - ["of half", 6]
@@ -1211,7 +1211,7 @@
     - ["out of", 2]
     - ["tribe", 3]
     - ["of Gad", 4]
-    - ["Rhemmon", [5, unrendered], [6, name, "Ῥεμμών"]]
+    - ["Rhammon", [5, unrendered], [6, name, "Ῥαμμών"]]
     - ["Galaad", [7, name, "Γαλαάδ"]]
     - ["and", 8]
     - ["her", 11]

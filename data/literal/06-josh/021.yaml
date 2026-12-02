@@ -34,7 +34,7 @@
     - ["to", [3, to]]
     - ["them", 4]
     - ["in", 5]
-    - ["Selom", [6, shiloh, "Σηλώμ"]]
+    - ["Selo", [6, name, "Σηλώ"]]
     - ["in", 7]
     - ["land", [8, land]]
     - ["of Chanaan", 9]
@@ -129,7 +129,7 @@
   literal:
     - ["and", 1]
     - ["to the sons", 2, 3]
-    - ["of Gerson", [4, name, "Γηρσών"]]
+    - ["of Gedson", [4, name, "Γεδσών"]]
     - ["from", 5]
     - ["the tribe", 6, 7]
     - ["of Issachar", 8]
@@ -486,7 +486,7 @@
     - ["the half", 3, 4]
     - ["of tribe", 5]
     - ["of Manasse,", 6]
-    - ["Thanak", [7, unrendered], [8, name, "Θανάκ"]]
+    - ["Tanach", [7, unrendered], [8, name, "Τάναχ"]]
     - ["and", 9]
     - ["the [things] set apart", 10, [11, set-apart, "ἀφορίζω"]]
     - ["to her,", 12]
@@ -519,7 +519,7 @@
   literal:
     - ["And", 1]
     - ["to the sons", 2, 3]
-    - ["of Gerson", [4, name, "Γηρσών"]]
+    - ["of Gedson", [4, name, "Γεδσών"]]
     - ["to the Leuitai", 5, [6, name, "Λευίτης"]]
     - ["out of", 7]
     - ["the half", 8, 9]
@@ -602,7 +602,7 @@
     - ["the [things] set apart", 4, [5, set-apart, "ἀφορίζω"]]
     - ["to her,", 6]
     - ["and", 7]
-    - ["Rhoob", [8, name, "Ῥοώβ"]]
+    - ["Rhaab", 8]
     - ["and", 9]
     - ["the [things] set apart", 10, [11, set-apart, "ἀφορίζω"]]
     - ["to her,", 12]
@@ -619,7 +619,7 @@
     - ["the city", 6, 7]
     - ["set apart", [8, attributive], [9, set-apart, "ἀφορίζω"]]
     - ["to the [one] having murdered,", 10, [11, murder, "φονεύω"]]
-    - ["Kedes", [12, unrendered], [13, name, "Κέδες"]]
+    - ["Kades", [12, unrendered], [13, name, "Κάδες"]]
     - ["in", 14]
     - ["Galilaia", [15, unrendered], [16, name, "Γαλιλαία"]]
     - ["and", 17]
@@ -643,7 +643,7 @@
   literal:
     - ["All", 1]
     - ["the cities", 2, 3]
-    - ["of Gerson", [4, unrendered], [5, name, "Γηρσών"]]
+    - ["of Gedson", [4, unrendered], [5, name, "Γεδσών"]]
     - ["according to", 6]
     - ["their", 8]
     - ["clans", [7, clan, "δῆμος"]]
@@ -691,7 +691,7 @@
     - ["across", 2]
     - ["Iordanes", [3, unrendered], 4]
     - ["toward", [5, attributive], [6, toward]]
-    - ["Iericho", [7, name, "Ἰεριχώ"]]
+    - ["Iereichon", [7, name, "Ἰερειχών"]]
     - ["out of", 8]
     - ["the tribe", 9, 10]
     - ["of Rhouben", 11]
@@ -753,7 +753,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Hesebon", [2, unrendered], [3, name, "Ἑσεβών"]]
+    - ["Hesbon", [2, unrendered], [3, name, "Ἑσβών"]]
     - ["and", 4]
     - ["her", 7]
     - ["outskirts,", [5, absorbed], [6, outskirts, "περισπόριον"]]
@@ -889,7 +889,7 @@
     - ["put", 23]
     - ["them", 24]
     - ["in", 25]
-    - ["Thamnasarach.", [26, name, "Θαμνασαράχ"]]
+    - ["Thamnasacharath.", [26, name, "Θαμνασαχαράθ"]]
 
 - verse: 43
   status: draft

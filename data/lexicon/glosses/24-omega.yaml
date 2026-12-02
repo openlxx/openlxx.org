@@ -3,6 +3,7 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "ὦ"
   senses:
     - sense: O
@@ -28,6 +29,7 @@
       person: true
       gloss: ["Obde"]
       why: "Greek Ὤβδη (1 Chronicles 8:22), transliterated by the #182 scheme: Obde."
+
 - lemma: "Ὠβήβ"
   senses:
     - sense: name
@@ -113,6 +115,7 @@
       person: true
       gloss: ["Oded"]
       why: "Greek Ὤδηδ (1 Chronicles 8:15), transliterated by the #182 scheme: Oded."
+
 - lemma: "ὠδίν"
   senses:
     - sense: pang
@@ -249,6 +252,12 @@
       gloss: ["Onan"]
       why: "Greek Ὠνάν (1 Chronicles 8:12), transliterated by the #182 scheme: Onan."
 
+- lemma: "Ὠνᾶς"
+  senses:
+    - sense: name
+      gloss: ["Onas"]
+      why: "(LXX, supplied.) Swete's Ὠνᾶς (Genesis 36:24), spelled otherwise than Ὠνάν: a different form of the name, so its own lemma (#197). Greek Ὠνᾶς, transliterated by the #182 scheme: Onas."
+
 - lemma: "Ὠνεί"
   senses:
     - sense: name
@@ -261,6 +270,12 @@
     - sense: purchase
       gloss: ["purchase", "purchased", "purchases", "purchasing"]
       why: "(LXX, supplied.) To buy, purchase, with its aorist ἐπριάμην (Genesis 43:2 πρίασθε ἡμῖν μικρὰ βρώματα; 43:20 πρίασθαι; Acts 7:16 ὠνήσατο). \"Purchase\" keeps it apart from ἀγοράζω \"buy\"."
+
+- lemma: "Ὠνώ"
+  senses:
+    - sense: name
+      gloss: ["Ono"]
+      why: "(LXX, supplied.) Swete's Ὠνώ (2 Esdras 17:37), an indeclinable form of the name beside the declined Ὠνάν: a different form of the name, so its own lemma (#197). Greek Ὠνώ, transliterated by the #182 scheme: Ono."
 
 - lemma: "Ὠνών"
   senses:
@@ -295,6 +310,13 @@
       gloss: ["hour", "hours"]
       why: "An hour, a season, the due time (Genesis 18:10, 14 εἰς ὥρας \"into hours\", at the due season; Matthew 8:13; John 2:4). \"Hour\" in the literal layer so the New Testament's ὥρα keeps one English word; καιρός takes \"season\"."
 
+- lemma: "Ὠραί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Orai"]
+      why: "(LXX, supplied.) Swete's Ὠραί (1 Chronicles 11:28), an indeclinable form of the name beside the declined Εἴρας: a different form of the name, so its own lemma (#197). Greek Ὠραί, transliterated by the #182 scheme: Orai."
+
 - lemma: "ὡραῖος"
   senses:
     - sense: beautiful
@@ -326,6 +348,7 @@
       person: true
       gloss: ["Orer"]
       why: "Greek Ὠρήρ (1 Chronicles 8:15), transliterated by the #182 scheme: Orer."
+
 - lemma: "ὥριμος"
   senses:
     - sense: timely
@@ -387,6 +410,13 @@
       person: true
       gloss: ["Osa"]
       why: "Greek Ὠσά (3 Kingdoms 16:9), transliterated by the #182 scheme: Osa."
+
+- lemma: "Ὡσαιά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hosaia"]
+      why: "(LXX, supplied.) Swete's Ὡσαιά (2 Esdras 22:32), an indeclinable form of the name beside the declined Ὠσαίας: a different form of the name, so its own lemma (#197). Greek Ὡσαιά, transliterated by the #182 scheme: Hosaia."
 
 - lemma: "Ὠσαίας"
   senses:
@@ -514,6 +544,12 @@
     - sense: name
       gloss: ["Ophaz"]
       why: "Greek Ὠφάζ (Daniel 10:5), transliterated by the #182 scheme: Ophaz."
+
+- lemma: "Ὠφαλ"
+  senses:
+    - sense: name
+      gloss: ["Ophal"]
+      why: "(LXX, supplied.) Swete's Ὠφαλ (2 Esdras 13:26), spelled otherwise than Ὄπλα: a different form of the name, so its own lemma (#197). Greek Ὠφαλ, transliterated by the #182 scheme: Ophal."
 
 - lemma: "ὠφέλεια"
   senses:

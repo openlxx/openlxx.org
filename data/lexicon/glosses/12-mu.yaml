@@ -3,6 +3,7 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "Μάαθ"
   senses:
     - sense: name
@@ -40,6 +41,12 @@
       gloss: ["Maan"]
       why: "Greek Μαάν (Joshua 21:34), transliterated by the #182 scheme: Maan."
 
+- lemma: "Μαανάειμ"
+  senses:
+    - sense: name
+      gloss: ["Maanaeim"]
+      why: "(LXX, supplied.) Swete's Μαανάειμ (2 Kingdoms 17:27), spelled otherwise than Μανάεμ: a different form of the name, so its own lemma (#197). Greek Μαανάειμ, transliterated by the #182 scheme: Maanaeim."
+
 - lemma: "Μααναιεῖον"
   senses:
     - sense: name
@@ -76,6 +83,7 @@
       person: true
       gloss: ["Maasaia"]
       why: "Greek Μαασαιά (2 Esdras 10:22), transliterated by the #182 scheme: Maasaia."
+
 - lemma: "Μαασαίας"
   senses:
     - sense: name
@@ -88,6 +96,13 @@
     - sense: maasanai
       gloss: ["maasanai"]
       why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: Huldah κατοίκει ἐν Ἰερουσαλὴμ ἐν μαασαναί (2 Chronicles 34:22), the Hebrew mishneh, the second quarter of the city. The Greek does not translate it, so the English transliterates it; kept apart from μασενά \"masena\" (4 Kingdoms 22:14) because the Greek spelling differs."
+
+- lemma: "Μαασειά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Maaseia"]
+      why: "(LXX, supplied.) Swete's Μαασειά (2 Esdras 21:5), spelled otherwise than Μαασσαιά: a different form of the name, so its own lemma (#197). Greek Μαασειά, transliterated by the #182 scheme: Maaseia."
 
 - lemma: "Μαασσαιά"
   senses:
@@ -203,11 +218,23 @@
       gloss: ["Mageddei"]
       why: "Greek Μαγεδδεί (1 Chronicles 7:29), transliterated by the #182 scheme: Mageddei."
 
+- lemma: "Μαγεδδώ"
+  senses:
+    - sense: name
+      gloss: ["Mageddo"]
+      why: "(LXX, supplied.) Swete's Μαγεδδώ (Joshua 17:11), spelled otherwise than Μαγεδώ: a different form of the name, so its own lemma (#197). Greek Μαγεδδώ, transliterated by the #182 scheme: Mageddo."
+
 - lemma: "Μαγεδώ"
   senses:
     - sense: name
       gloss: ["Magedo"]
       why: "Greek Μαγεδώ (Joshua 17:11), transliterated by the #182 scheme: Magedo."
+
+- lemma: "Μαγεδών"
+  senses:
+    - sense: name
+      gloss: ["Magedon"]
+      why: "(LXX, supplied.) Swete's Μαγεδών (2 Chronicles 35:22), spelled otherwise than Μαγεδώ: a different form of the name, so its own lemma (#197). Greek Μαγεδών, transliterated by the #182 scheme: Magedon."
 
 - lemma: "μαγειρεῖον"
   senses:
@@ -287,6 +314,12 @@
       gloss: ["Madaim"]
       why: "Greek Μαδαίμ (Genesis 25:2), transliterated by the #182 scheme: Madaim."
 
+- lemma: "Μαδάμ"
+  senses:
+    - sense: name
+      gloss: ["Madam"]
+      why: "(LXX, supplied.) Swete's Μαδάμ (1 Chronicles 1:32), spelled otherwise than Μαδαίμ: a different form of the name, so its own lemma (#197). Greek Μαδάμ, transliterated by the #182 scheme: Madam."
+
 - lemma: "Μαδασήλ"
   senses:
     - sense: name
@@ -312,6 +345,13 @@
       gentilic: true
       gloss: ["Madiam"]
       why: "Greek Μαδιάμ (Genesis 25:2), transliterated by the #182 scheme: Madiam."
+
+- lemma: "Μαδιάν"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Madian"]
+      why: "(LXX, supplied.) Swete's Μαδιάν (Numbers 25:15), spelled otherwise than Μαδιάμ: a different form of the name, so its own lemma (#197). Greek Μαδιάν, transliterated by the #182 scheme: Madian."
 
 - lemma: "Μαδιανείτης"
   senses:
@@ -444,6 +484,12 @@
       gloss: ["Maththanias"]
       why: "Greek Μαθθανίας (2 Chronicles 29:13), transliterated by the #182 scheme: Maththanias."
 
+- lemma: "Μαθθουσάλα"
+  senses:
+    - sense: name
+      gloss: ["Maththousala"]
+      why: "(LXX, supplied.) Swete's Μαθθουσάλα (1 Chronicles 1:3), spelled otherwise than Μαθουσαλά: a different form of the name, so its own lemma (#197). Greek Μαθθουσάλα, transliterated by the #182 scheme: Maththousala."
+
 - lemma: "Μαθουσαλά"
   senses:
     - sense: name
@@ -506,6 +552,7 @@
       person: true
       gloss: ["Maisa"]
       why: "Greek Μαισά (1 Chronicles 8:36), transliterated by the #182 scheme: Maisa."
+
 - lemma: "Μαιφάαθ"
   senses:
     - sense: name
@@ -550,6 +597,7 @@
       person: true
       gloss: ["Makaloth"]
       why: "Greek Μακαλώθ (1 Chronicles 8:31), transliterated by the #182 scheme: Makaloth."
+
 - lemma: "μακαρίζω"
   senses:
     - sense: call-happy
@@ -586,6 +634,20 @@
       gloss: ["Makellath"]
       why: "Greek Μακελλάθ (Numbers 33:22), transliterated by the #182 scheme: Makellath."
 
+- lemma: "Μακελλειά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Makelleia"]
+      why: "(LXX, supplied.) Swete's Μακελλειά (1 Chronicles 15:18), spelled otherwise than Μακενιά: a different form of the name, so its own lemma (#197). Greek Μακελλειά, transliterated by the #182 scheme: Makelleia."
+
+- lemma: "Μακελλώθ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Makelloth"]
+      why: "(LXX, supplied.) Swete's Μακελλώθ (1 Chronicles 9:37), spelled otherwise than Μακαλώθ: a different form of the name, so its own lemma (#197). Greek Μακελλώθ, transliterated by the #182 scheme: Makelloth."
+
 - lemma: "Μακενιά"
   senses:
     - sense: name
@@ -598,6 +660,12 @@
     - sense: name
       gloss: ["Makeda"]
       why: "Greek Μακηδά (Joshua 10:10), transliterated by the #182 scheme: Makeda."
+
+- lemma: "Μακηδάν"
+  senses:
+    - sense: name
+      gloss: ["Makedan"]
+      why: "(LXX, supplied.) Swete's Μακηδάν (Joshua 10:28), spelled otherwise than Μακηδά: a different form of the name, so its own lemma (#197). Greek Μακηδάν, transliterated by the #182 scheme: Makedan."
 
 - lemma: "Μακηλώθ"
   senses:
@@ -786,6 +854,13 @@
       gloss: ["Malam"]
       why: "Greek Μαλάμ (2 Esdras 2:7), transliterated by the #182 scheme: Malam."
 
+- lemma: "Μάλαχ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Malach"]
+      why: "(LXX, supplied.) Swete's Μάλαχ (1 Chronicles 9:41), spelled otherwise than Μελχήλ: a different form of the name, so its own lemma (#197). Greek Μάλαχ, transliterated by the #182 scheme: Malach."
+
 - lemma: "Μαλδόχεος"
   senses:
     - sense: name
@@ -798,6 +873,12 @@
     - sense: name
       gloss: ["Maleleel"]
       why: "Greek Μαλελεήλ (Genesis 5:12), transliterated by the #182 scheme: Maleleel."
+
+- lemma: "Μαλελήμ"
+  senses:
+    - sense: name
+      gloss: ["Malelem"]
+      why: "(LXX, supplied.) Swete's Μαλελήμ (2 Esdras 21:4), spelled otherwise than Μαλελεήλ: a different form of the name, so its own lemma (#197). Greek Μαλελήμ, transliterated by the #182 scheme: Malelem."
 
 - lemma: "Μαλέχεθ"
   senses:
@@ -846,6 +927,7 @@
       person: true
       gloss: ["Malcheia"]
       why: "Greek Μαλχειά (1 Chronicles 9:12), transliterated by the #182 scheme: Malcheia."
+
 - lemma: "Μαλώχ"
   senses:
     - sense: name
@@ -853,11 +935,23 @@
       gloss: ["Maloch"]
       why: "Greek Μαλώχ (1 Chronicles 6:44), transliterated by the #182 scheme: Maloch."
 
+- lemma: "Μαμά"
+  senses:
+    - sense: name
+      gloss: ["Mama"]
+      why: "(LXX, supplied.) Swete's Μαμά (1 Chronicles 1:30), spelled otherwise than Μασμά: a different form of the name, so its own lemma (#197). Greek Μαμά, transliterated by the #182 scheme: Mama."
+
 - lemma: "Μαμβρή"
   senses:
     - sense: name
       gloss: ["Mambre"]
       why: "Greek Μαμβρή (Genesis 13:18), transliterated by the #182 scheme: Mambre."
+
+- lemma: "Μαμβρήν"
+  senses:
+    - sense: name
+      gloss: ["Mambren"]
+      why: "(LXX, supplied.) Swete's Μαμβρήν (Genesis 13:18), spelled otherwise than Μαμβρή: a different form of the name, so its own lemma (#197). Greek Μαμβρήν, transliterated by the #182 scheme: Mambren."
 
 - lemma: "Μαμρώθ"
   senses:
@@ -882,6 +976,12 @@
     - sense: manaa
       gloss: ["manaa"]
       why: "(LXX, supplied.) A Hebrew word left untranslated in the Greek, indeclinable: Hoshea οὐκ ἤνεγκεν μαναὰ τῷ βασιλεῖ Ἀσσυρίων (4 Kingdoms 17:4), the Hebrew's tribute or offering; Swete spells μανάχ in 17:3. The Greek gives no meaning, so the literal layer transliterates it."
+
+- lemma: "Μανάειμ"
+  senses:
+    - sense: name
+      gloss: ["Manaeim"]
+      why: "(LXX, supplied.) Swete's Μανάειμ (2 Kingdoms 2:12), spelled otherwise than Μανάεμ: a different form of the name, so its own lemma (#197). Greek Μανάειμ, transliterated by the #182 scheme: Manaeim."
 
 - lemma: "Μανάεμ"
   senses:
@@ -921,6 +1021,13 @@
     - sense: name
       gloss: ["Manasse"]
       why: "Greek Μανασσῆ (Genesis 41:51), transliterated by the #182 scheme: Manasse."
+
+- lemma: "Μανασσῆς"
+  senses:
+    - sense: name
+      gloss: ["Manasses"]
+      why: "(LXX, supplied.) Swete's Μανασσῆς (4 Kingdoms 21:9), spelled otherwise than Μανασσῆ: a different form of the name, so its own lemma (#197). Greek Μανασσῆς, transliterated by the #182 scheme: Manasses."
+
 - lemma: "Μανή"
   senses:
     - sense: name
@@ -933,6 +1040,7 @@
       person: true
       gloss: ["Manthanias"]
       why: "Greek Μανθανίας (1 Chronicles 9:15), transliterated by the #182 scheme: Manthanias."
+
 - lemma: "Μανθεί"
   senses:
     - sense: name
@@ -952,12 +1060,19 @@
       gloss: ["neck chain", "neck chains"]
       why: "(LXX, supplied.) A torque, a chain of gold worn around the neck as a mark of honor: στολιῶ σε πορφύραν καὶ μανιάκην χρυσοῦν περιθήσω σοι (Daniel 5:16 Old Greek; 5:7, 29; Theodotion 5:7, 16, 29). \"Neck chain\" because κλοιός has \"collar\" and ὁρμίσκος \"necklace\"."
 
+- lemma: "Μαννασσή"
+  senses:
+    - sense: name
+      gloss: ["Mannasse"]
+      why: "(LXX, supplied.) Swete's Μαννασσή (Genesis 41:51), an indeclinable form of the name beside the declined Μανασσῆ: a different form of the name, so its own lemma (#197). Greek Μαννασσή, transliterated by the #182 scheme: Mannasse."
+
 - lemma: "Μανῶε"
   senses:
     - sense: name
       person: true
       gloss: ["Manoe"]
       why: "Greek Μανῶε (Judges 13:2), transliterated by the #182 scheme: Manoe."
+
 - lemma: "μάνδρα"
   senses:
     - sense: fold
@@ -1082,6 +1197,12 @@
       gloss: ["wither", "withered", "withers", "withering"]
       why: "(LXX form supplied.) To make waste away, wither: τὸν δὲ βλαστὸν αὐτοῦ μαράναι ἄνεμος (Job 15:30); James 1:11 μαρανθήσεται. \"Wither\" because ξηραίνω has \"dry up\"."
 
+- lemma: "Μαραρεί"
+  senses:
+    - sense: name
+      gloss: ["Mararei"]
+      why: "(LXX, supplied.) Swete's Μαραρεί (1 Chronicles 6:1), spelled otherwise than Μεραρεί: a different form of the name, so its own lemma (#197). Greek Μαραρεί, transliterated by the #182 scheme: Mararei."
+
 - lemma: "Μαργανασάρ"
   senses:
     - sense: name
@@ -1123,6 +1244,13 @@
       gloss: ["Marei"]
       why: "Greek Μαρεί (1 Chronicles 3:22), transliterated by the #182 scheme: Marei."
 
+- lemma: "Μαρειβάαλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Mareibaal"]
+      why: "(LXX, supplied.) Swete's Μαρειβάαλ (1 Chronicles 9:40), spelled otherwise than Μεριβάαλ: a different form of the name, so its own lemma (#197). Greek Μαρειβάαλ, transliterated by the #182 scheme: Mareibaal."
+
 - lemma: "Μαρειήλ"
   senses:
     - sense: name
@@ -1135,6 +1263,7 @@
     - sense: name
       gloss: ["Maouek"]
       why: "Greek Μαουέκ (Judges 6:26), transliterated by the #182 scheme: Maouek."
+
 - lemma: "Μαρεισά"
   senses:
     - sense: name
@@ -1178,6 +1307,19 @@
       gloss: ["Marimoth"]
       why: "Greek Μαριμώθ (Ezekiel 47:19), transliterated by the #182 scheme: Marimoth."
 
+- lemma: "Μαρισήλ"
+  senses:
+    - sense: name
+      gloss: ["Marisel"]
+      why: "(LXX, supplied.) Swete's Μαρισήλ (2 Chronicles 14:9), an indeclinable form of the name beside the declined Μαρεισά: a different form of the name, so its own lemma (#197). Greek Μαρισήλ, transliterated by the #182 scheme: Marisel."
+
+- lemma: "Μαριώθ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Marioth"]
+      why: "(LXX, supplied.) Swete's Μαριώθ (2 Esdras 21:11), spelled otherwise than Μαρμώθ: a different form of the name, so its own lemma (#197). Greek Μαριώθ, transliterated by the #182 scheme: Marioth."
+
 - lemma: "μαρμάρινος"
   senses:
     - sense: marble
@@ -1197,6 +1339,7 @@
       person: true
       gloss: ["Marmoth"]
       why: "Greek Μαρμώθ (1 Chronicles 9:11), transliterated by the #182 scheme: Marmoth."
+
 - lemma: "Μαρμηνά"
   senses:
     - sense: name
@@ -1274,12 +1417,14 @@
       person: true
       gloss: ["Masealem"]
       why: "Greek Μασεαλήμ (1 Chronicles 9:8), transliterated by the #182 scheme: Masealem."
+
 - lemma: "Μασαλαμί"
   senses:
     - sense: name
       person: true
       gloss: ["Masalami"]
       why: "Greek Μασαλαμί (1 Chronicles 9:21), transliterated by the #182 scheme: Masalami."
+
 - lemma: "Μάσεκ"
   senses:
     - sense: name
@@ -1311,6 +1456,7 @@
       person: true
       gloss: ["Maselmoth"]
       why: "Greek Μασελμώθ (1 Chronicles 9:12), transliterated by the #182 scheme: Maselmoth."
+
 - lemma: "μασενά"
   senses:
     - sense: masena
@@ -1330,6 +1476,13 @@
       person: true
       gloss: ["Masi"]
       why: "Greek Μασί (2 Chronicles 29:12), transliterated by the #182 scheme: Masi."
+
+- lemma: "Μασσά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Massa"]
+      why: "(LXX, supplied.) Swete's Μασσά (1 Chronicles 1:29), spelled otherwise than Μασσάμ: a different form of the name, so its own lemma (#197). Greek Μασσά, transliterated by the #182 scheme: Massa."
 
 - lemma: "Μασσαίας"
   senses:
@@ -1417,11 +1570,29 @@
       gloss: ["Masse"]
       why: "Greek Μασσή (Genesis 25:14), transliterated by the #182 scheme: Masse."
 
+- lemma: "Μασσημά"
+  senses:
+    - sense: name
+      gloss: ["Massema"]
+      why: "(LXX, supplied.) Swete's Μασσημά (Joshua 18:26), spelled otherwise than Μασσηφάθ: a different form of the name, so its own lemma (#197). Greek Μασσημά, transliterated by the #182 scheme: Massema."
+
+- lemma: "Μασσηφά"
+  senses:
+    - sense: name
+      gloss: ["Massepha"]
+      why: "(LXX, supplied.) Swete's Μασσηφά (Joshua 13:26), spelled otherwise than Μασσηφάθ: a different form of the name, so its own lemma (#197). Greek Μασσηφά, transliterated by the #182 scheme: Massepha."
+
 - lemma: "Μασσηφάθ"
   senses:
     - sense: name
       gloss: ["Massephath"]
       why: "Greek Μασσηφάθ (Joshua 13:26), transliterated by the #182 scheme: Massephath."
+
+- lemma: "Μασσουρούθ"
+  senses:
+    - sense: name
+      gloss: ["Massourouth"]
+      why: "(LXX, supplied.) Swete's Μασσουρούθ (Numbers 33:31), spelled otherwise than Μασσουρώθ: a different form of the name, so its own lemma (#197). Greek Μασσουρούθ, transliterated by the #182 scheme: Massourouth."
 
 - lemma: "Μασσουρώθ"
   senses:
@@ -1479,6 +1650,12 @@
       gloss: ["Maspha"]
       why: "Greek Μασφά (Joshua 15:38), transliterated by the #182 scheme: Maspha."
 
+- lemma: "Μασφέ"
+  senses:
+    - sense: name
+      gloss: ["Masphe"]
+      why: "(LXX, supplied.) Swete's Μασφέ (2 Esdras 13:19), spelled otherwise than Μασσηφάθ: a different form of the name, so its own lemma (#197). Greek Μασφέ, transliterated by the #182 scheme: Masphe."
+
 - lemma: "Μασφέραν"
   senses:
     - sense: name
@@ -1510,6 +1687,7 @@
     - sense: vainly
       gloss: ["vainly"]
       why: "(LXX, supplied.) In vain, to no purpose, the adverb of μάταιος \"vain\": πλὴν ματαίως Ἀχαάβ, ὡς ἐπράθη ποιῆσαι τὸ πονηρόν (3 Kingdoms 21:25). \"Vainly\" because μάτην has \"in vain\"."
+
 - lemma: "Ματεκκά"
   senses:
     - sense: name
@@ -1521,6 +1699,14 @@
     - sense: in-vain
       gloss: ["in vain"]
       why: "In vain, for nothing, to no purpose (Matthew 15:9, Mark 7:7, quoting Isaiah 29:13): διότι μάτην πέπρασαι ποιῆσαι τὸ πονηρόν (3 Kingdoms 21:20). Kept apart from ματαίως \"vainly\" and δωρεάν \"freely\"."
+
+- lemma: "Ματθάν"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Matthan"]
+      why: "(LXX, supplied.) Swete's Ματθάν (2 Chronicles 23:17), spelled otherwise than Μαγθάν: a different form of the name, so its own lemma (#197). Greek Ματθάν, transliterated by the #182 scheme: Matthan."
+
 - lemma: "Ματραείθ"
   senses:
     - sense: name
@@ -1533,6 +1719,7 @@
       person: true
       gloss: ["Mattathias"]
       why: "Greek Ματταθίας (1 Chronicles 9:31), transliterated by the #182 scheme: Mattathias."
+
 - lemma: "Ματταρεί"
   senses:
     - sense: name
@@ -1600,11 +1787,23 @@
       gloss: ["short sword", "short swords"]
       why: "The blade as a weapon (Genesis 27:40 ἐπὶ τῇ μαχαίρῃ σου ζήσῃ, Esau living by it; Matthew 26:51-52; Ephesians 6:17). \"Short sword\", as the note at ῥομφαία proposes, keeps it apart from ῥομφαία \"sword\"; for the owner: whether the two should share \"sword\". Chosen by word override."
 
+- lemma: "Μαχαμάς"
+  senses:
+    - sense: name
+      gloss: ["Machamas"]
+      why: "(LXX, supplied.) Swete's Μαχαμάς (2 Esdras 21:31), spelled otherwise than Μαχεμάς: a different form of the name, so its own lemma (#197). Greek Μαχαμάς, transliterated by the #182 scheme: Machamas."
+
 - lemma: "Μαχαναθεί"
   senses:
     - sense: name
       gloss: ["Machanathei"]
       why: "Greek Μαχαναθεί (1 Chronicles 8:6), transliterated by the #182 scheme: Machanathei."
+
+- lemma: "Μαχάναμ"
+  senses:
+    - sense: name
+      gloss: ["Machanam"]
+      why: "(LXX, supplied.) Swete's Μαχάναμ (1 Chronicles 1:40), spelled otherwise than Μαννάχαθ: a different form of the name, so its own lemma (#197). Greek Μαχάναμ, transliterated by the #182 scheme: Machanam."
 
 - lemma: "Μαχαναρέθ"
   senses:
@@ -1705,6 +1904,12 @@
       gloss: ["fighter", "fighters"]
       why: "(LXX, supplied.) Fit for battle, warlike (μάχη \"battle\"); with the article and no noun, the fighting men: οἱ πλεῖστοι αὐτῶν τῶν μαχίμων (Joshua 5:6), περίστησον αὐτῇ τοὺς μαχίμους (6:3), οἱ μάχιμοι before the ark (6:7, 9, 13). \"Fighter\" keeps it apart from πολεμιστής \"warrior\"."
 
+- lemma: "Μαχμάς"
+  senses:
+    - sense: name
+      gloss: ["Machmas"]
+      why: "(LXX, supplied.) Swete's Μαχμάς (1 Kingdoms 14:5), spelled otherwise than Μαχεμάς: a different form of the name, so its own lemma (#197). Greek Μαχμάς, transliterated by the #182 scheme: Machmas."
+
 - lemma: "μάχομαι"
   senses:
     - sense: fight
@@ -1749,6 +1954,7 @@
       person: true
       gloss: ["Mebaal"]
       why: "Greek Μεβαάλ (1 Chronicles 11:38), transliterated by the #182 scheme: Mebaal."
+
 - lemma: "Μεγαλά"
   senses:
     - sense: name
@@ -1879,12 +2085,19 @@
     - sense: name
       gloss: ["Megeddo"]
       why: "Greek Μεγεδδώ (Judges 5:19), transliterated by the #182 scheme: Megeddo."
+
 - lemma: "μέγεθος"
   senses:
     - sense: greatness
       dative: "by"
       gloss: ["greatness"]
       why: "Greatness, size (Exodus 15:16 μεγέθει βραχίονός σου, \"by greatness of your arm\"; Ephesians 1:19)."
+
+- lemma: "Μεδιήλ"
+  senses:
+    - sense: name
+      gloss: ["Mediel"]
+      why: "(LXX, supplied.) Swete's Μεδιήλ (1 Chronicles 1:54), spelled otherwise than Μετοδιήλ: a different form of the name, so its own lemma (#197). Greek Μεδιήλ, transliterated by the #182 scheme: Mediel."
 
 - lemma: "Μεειδά"
   senses:
@@ -2041,6 +2254,13 @@
       gloss: ["Meisael"]
       why: "Greek Μεισαήλ (1 Chronicles 27:18), transliterated by the #182 scheme: Meisael."
 
+- lemma: "Μεισουλάμ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Meisoulam"]
+      why: "(LXX, supplied.) Swete's Μεισουλάμ (2 Esdras 21:11), spelled otherwise than Μοσολλόμ: a different form of the name, so its own lemma (#197). Greek Μεισουλάμ, transliterated by the #182 scheme: Meisoulam."
+
 - lemma: "Μειταήλ"
   senses:
     - sense: name
@@ -2055,6 +2275,20 @@
       person: true
       gloss: ["Meipheitheim"]
       why: "Greek Μειφειθείμ (1 Chronicles 2:53), transliterated by the #182 scheme: Meipheitheim."
+
+- lemma: "Μειχαιά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Meichaia"]
+      why: "(LXX, supplied.) Swete's Μειχαιά (2 Esdras 22:35), an indeclinable form of the name beside the declined Μιχαίας: a different form of the name, so its own lemma (#197). Greek Μειχαιά, transliterated by the #182 scheme: Meichaia."
+
+- lemma: "Μειχᾶς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Meichas"]
+      why: "(LXX, supplied.) Swete's Μειχᾶς (1 Chronicles 23:20), spelled otherwise than Μειχά: a different form of the name, so its own lemma (#197). Greek Μειχᾶς, transliterated by the #182 scheme: Meichas."
 
 - lemma: "Μεκεδώ"
   senses:
@@ -2143,6 +2377,18 @@
     - sense: apiary
       gloss: ["apiary", "apiaries"]
       why: "(LXX, supplied.) A place of bees, an apiary or hive (μέλισσα \"bee\"): Ἰάαλ δρυμὸς ἦν μελισσῶνος, εἰσῆλθεν ὁ λαὸς εἰς τὸν μελισσῶνα (1 Kingdoms 14:25-26), where the people found honey. \"Apiary\" keeps it apart from μέλισσα \"bee\" and κηρίον \"honeycomb\"."
+
+- lemma: "Μελλειή"
+  senses:
+    - sense: name
+      gloss: ["Melleie"]
+      why: "(LXX, supplied.) Swete's Μελλειή (1 Chronicles 7:31), spelled otherwise than Μελχιήλ: a different form of the name, so its own lemma (#197). Greek Μελλειή, transliterated by the #182 scheme: Melleie."
+
+- lemma: "Μελλιήλ"
+  senses:
+    - sense: name
+      gloss: ["Melliel"]
+      why: "(LXX, supplied.) Swete's Μελλιήλ (Numbers 26:45), spelled otherwise than Μελχιήλ: a different form of the name, so its own lemma (#197). Greek Μελλιήλ, transliterated by the #182 scheme: Melliel."
 
 - lemma: "μέλλω"
   senses:
@@ -2250,12 +2496,27 @@
       gloss: ["Melcheisa"]
       why: "Greek Μελχεισά (1 Kingdoms 14:49), transliterated by the #182 scheme: Melcheisa."
 
+- lemma: "Μελχεισοῦε"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Melcheisoue"]
+      why: "(LXX, supplied.) Swete's Μελχεισοῦε (1 Chronicles 9:39), spelled otherwise than Μελχεισά: a different form of the name, so its own lemma (#197). Greek Μελχεισοῦε, transliterated by the #182 scheme: Melcheisoue."
+
+- lemma: "Μελχεσοῦε"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Melchesoue"]
+      why: "(LXX, supplied.) Swete's Μελχεσοῦε (1 Chronicles 8:33), spelled otherwise than Μελχεισά: a different form of the name, so its own lemma (#197). Greek Μελχεσοῦε, transliterated by the #182 scheme: Melchesoue."
+
 - lemma: "Μελχήλ"
   senses:
     - sense: name
       person: true
       gloss: ["Melchel"]
       why: "Greek Μελχήλ (1 Chronicles 8:35), transliterated by the #182 scheme: Melchel."
+
 - lemma: "Μελχιήλ"
   senses:
     - sense: name
@@ -2359,6 +2620,7 @@
       person: true
       gloss: ["Meribaal"]
       why: "Greek Μεριβάαλ (1 Chronicles 8:34), transliterated by the #182 scheme: Meribaal."
+
 - lemma: "μερίζω"
   senses:
     - sense: apportion
@@ -2415,6 +2677,12 @@
     - sense: name
       gloss: ["Merra"]
       why: "Greek Μερρά (Exodus 15:23), transliterated by the #182 scheme: Merra."
+
+- lemma: "Μερραρεί"
+  senses:
+    - sense: name
+      gloss: ["Merrarei"]
+      why: "(LXX, supplied.) Swete's Μερραρεί (1 Chronicles 6:47), spelled otherwise than Μεραρεί: a different form of the name, so its own lemma (#197). Greek Μερραρεί, transliterated by the #182 scheme: Merrarei."
 
 - lemma: "μέσακλον"
   senses:
@@ -2535,6 +2803,12 @@
       gloss: ["Messaam"]
       why: "Greek Μεσσαάμ (1 Chronicles 8:12), transliterated by the #182 scheme: Messaam."
 
+- lemma: "Μεσσάβ"
+  senses:
+    - sense: name
+      gloss: ["Messab"]
+      why: "(LXX, supplied.) Swete's Μεσσάβ (1 Kingdoms 14:1), spelled otherwise than Μεσσάφ: a different form of the name, so its own lemma (#197). Greek Μεσσάβ, transliterated by the #182 scheme: Messab."
+
 - lemma: "Μεσσάφ"
   senses:
     - sense: name
@@ -2560,6 +2834,12 @@
     - sense: replete
       gloss: ["replete"]
       why: "Full, filled to the brim: τὸ πρόσωπόν σου χαρίτων μεστόν, your face replete with graces (Esther D.14); John 19:29; 21:11; Romans 1:29; James 3:8, 17. \"Replete\" keeps it apart from πλήρης \"full\" and from the forms of πίμπλημι \"fill\"."
+
+- lemma: "Μεστράιμ"
+  senses:
+    - sense: name
+      gloss: ["Mestraim"]
+      why: "(LXX, supplied.) Swete's Μεστράιμ (1 Chronicles 1:8), spelled otherwise than Μεσράιν: a different form of the name, so its own lemma (#197). Greek Μεστράιμ, transliterated by the #182 scheme: Mestraim."
 
 - lemma: "Μεσωζεβήλ"
   senses:
@@ -2896,12 +3176,28 @@
       gloss: ["measure", "measures"]
       why: "A measure (Genesis 18:6 τρία μέτρα σεμιδάλεως \"three measures of fine flour\", as Matthew 13:33 has σάτα τρία; Matthew 7:2)."
 
+- lemma: "Μετταθίας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Mettathias"]
+      why: "(LXX, supplied.) Swete's Μετταθίας (1 Chronicles 15:21), spelled otherwise than Ματταθίας: a different form of the name, so its own lemma (#197). Greek Μετταθίας, transliterated by the #182 scheme: Mettathias."
+
 - lemma: "μέτωπον"
   senses:
     - sense: forehead
       owner: body
       gloss: ["forehead", "foreheads"]
       why: "The forehead (Revelation 7:3; 13:16; 22:4): the gold plate ἐπὶ τοῦ μετώπου Ἀαρών \"on the forehead of Aaron\" (Exodus 28:38)."
+
+- lemma: "Μετωφαθεί"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Metophathei"
+      gloss: ["Metophathei"]
+      why: "(LXX, supplied.) Swete's Μετωφαθεί (1 Chronicles 2:54), an indeclinable form of the name beside the declined Ἐντωφατείτης: a different form of the name, so its own lemma (#197). Greek Μετωφαθεί, transliterated by the #182 scheme: Metophathei, the same in the plural."
 
 - lemma: "μέχρι"
   senses:
@@ -3113,6 +3409,7 @@
     - sense: name
       gloss: ["Meroz"]
       why: "Greek Μηρώζ (Judges 5:23), transliterated by the #182 scheme: Meroz."
+
 - lemma: "μήτε"
   senses:
     - sense: nor
@@ -3314,6 +3611,12 @@
       person: true
       gloss: ["Michaias"]
       why: "Greek Μιχαίας (3 Kingdoms 22:8), transliterated by the #182 scheme: Michaias."
+
+- lemma: "Μιχιά"
+  senses:
+    - sense: name
+      gloss: ["Michia"]
+      why: "(LXX, supplied.) Swete's Μιχιά (1 Chronicles 8:34), an indeclinable form of the name beside the declined Μειχά: a different form of the name, so its own lemma (#197). Greek Μιχιά, transliterated by the #182 scheme: Michia."
 
 - lemma: "Μιχόλ"
   senses:
@@ -3553,6 +3856,7 @@
       person: true
       gloss: ["Molcha"]
       why: "Greek Μολχά (1 Chronicles 8:29), transliterated by the #182 scheme: Molcha."
+
 - lemma: "Μολχόλ"
   senses:
     - sense: name
@@ -3650,6 +3954,25 @@
       person: true
       gloss: ["Moollam"]
       why: "Greek Μοολλάμ (1 Chronicles 9:7), transliterated by the #182 scheme: Moollam."
+
+- lemma: "Μοολλεί"
+  senses:
+    - sense: name
+      gloss: ["Moollei"]
+      why: "(LXX, supplied.) Swete's Μοολλεί (1 Chronicles 24:30), spelled otherwise than Μοολεί: a different form of the name, so its own lemma (#197). Greek Μοολλεί, transliterated by the #182 scheme: Moollei."
+
+- lemma: "Μοουσεί"
+  senses:
+    - sense: name
+      gloss: ["Moousei"]
+      why: "(LXX, supplied.) Swete's Μοουσεί (1 Chronicles 24:30), spelled otherwise than Ὀμουσεί: a different form of the name, so its own lemma (#197). Greek Μοουσεί, transliterated by the #182 scheme: Moousei."
+
+- lemma: "Μοοχά"
+  senses:
+    - sense: name
+      gloss: ["Moocha"]
+      why: "(LXX, supplied.) Swete's Μοοχά (1 Chronicles 19:6), spelled otherwise than Μωχά: a different form of the name, so its own lemma (#197). Greek Μοοχά, transliterated by the #182 scheme: Moocha."
+
 - lemma: "μορφή"
   senses:
     - sense: form
@@ -3662,6 +3985,12 @@
       person: true
       gloss: ["Mosalea"]
       why: "Greek Μοσαληά (1 Chronicles 26:2), transliterated by the #182 scheme: Mosalea."
+
+- lemma: "Μοσεί"
+  senses:
+    - sense: name
+      gloss: ["Mosei"]
+      why: "(LXX, supplied.) Swete's Μοσεί (1 Chronicles 6:47), spelled otherwise than Ὀμουσεί: a different form of the name, so its own lemma (#197). Greek Μοσεί, transliterated by the #182 scheme: Mosei."
 
 - lemma: "Μοσερεί"
   senses:
@@ -3703,12 +4032,14 @@
       person: true
       gloss: ["Mosollam"]
       why: "Greek Μοσολλάμ (1 Chronicles 8:17), transliterated by the #182 scheme: Mosollam."
+
 - lemma: "Μοσολλόμ"
   senses:
     - sense: name
       person: true
       gloss: ["Mosollom"]
       why: "Greek Μοσολλόμ (1 Chronicles 9:11), transliterated by the #182 scheme: Mosollom."
+
 - lemma: "Μοσολλόαμος"
   senses:
     - sense: name
@@ -3755,6 +4086,12 @@
       gloss: ["bandage up", "bandaged up", "bandages up", "bandaging up"]
       why: "(LXX, supplied.) To dress a wound with lint (μοτός): πατάξει καὶ μοτώσει ἡμᾶς (Hosea 6:1). \"Bandage up\" because τελαμών has \"bandage\" and ἀποδέω \"bind up\"."
 
+- lemma: "Μουσεί"
+  senses:
+    - sense: name
+      gloss: ["Mousei"]
+      why: "(LXX, supplied.) Swete's Μουσεί (Numbers 3:33), spelled otherwise than Ὀμουσεί: a different form of the name, so its own lemma (#197). Greek Μουσεί, transliterated by the #182 scheme: Mousei."
+
 - lemma: "Μουχαῖος"
   senses:
     - sense: name
@@ -3784,6 +4121,7 @@
     - sense: name
       gloss: ["Mochor"]
       why: "Greek Μοχόρ (1 Chronicles 11:36), transliterated by the #182 scheme: Mochor."
+
 - lemma: "Μοωχά"
   senses:
     - sense: name

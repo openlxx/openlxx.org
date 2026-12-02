@@ -3,6 +3,7 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "ὁ"
   senses:
     - sense: the
@@ -29,6 +30,13 @@
     - sense: name
       gloss: ["Obab"]
       why: "Greek Ὀβάβ (Numbers 10:29), transliterated by the #182 scheme: Obab."
+
+- lemma: "Ὀβδειού"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Obdeiou"]
+      why: "(LXX, supplied.) Swete's Ὀβδειού (Obadiah 1:1), spelled otherwise than Ἀβδειού: a different form of the name, so its own lemma (#197). Greek Ὀβδειού, transliterated by the #182 scheme: Obdeiou."
 
 - lemma: "ὀβελίσκος"
   senses:
@@ -60,6 +68,7 @@
       person: true
       gloss: ["Ogotholia"]
       why: "Greek Ὀγοθολιά (1 Chronicles 8:26), transliterated by the #182 scheme: Ogotholia."
+
 - lemma: "ὅδε"
   senses:
     - sense: this
@@ -88,6 +97,12 @@
       person: true
       gloss: ["traveler", "travelers"]
       why: "(LXX, supplied.) A wayfarer, one going on the road (ὁδός + πορεύομαι): Genesis 37:25, ὁδοιπόροι Ἰσμαηλεῖται, \"Ishmaelite travelers\"."
+
+- lemma: "Ὀδολάμ"
+  senses:
+    - sense: name
+      gloss: ["Odolam"]
+      why: "(LXX, supplied.) Swete's Ὀδολάμ (2 Chronicles 11:7), spelled otherwise than Ὀδολλάμ: a different form of the name, so its own lemma (#197). Greek Ὀδολάμ, transliterated by the #182 scheme: Odolam."
 
 - lemma: "Ὁδολιά"
   senses:
@@ -136,6 +151,13 @@
       gloss: ["way", "ways"]
       why: "A road, path, way, and so a way of life (Genesis 3:24, \"the way of the tree of the life\"; John 14:6, \"I am the way\"). \"Way\" everywhere; \"road\" or \"journey\" only in the readable layer."
 
+- lemma: "Ὁδουιά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hodouia"]
+      why: "(LXX, supplied.) Swete's Ὁδουιά (2 Esdras 20:18), spelled otherwise than Ὡδουιά: a different form of the name, so its own lemma (#197). Greek Ὁδουιά, transliterated by the #182 scheme: Hodouia."
+
 - lemma: "Ὀδουίας"
   senses:
     - sense: name
@@ -149,6 +171,7 @@
       person: true
       gloss: ["Hodyia"]
       why: "Greek Ὁδυιά (1 Chronicles 9:7), transliterated by the #182 scheme: Hodyia."
+
 - lemma: "ὀδυνάω"
   senses:
     - sense: anguish
@@ -706,6 +729,7 @@
     - sense: destructive
       gloss: ["destructive"]
       why: "(LXX, supplied.) Destructive, deadly; of a man, one doomed to destruction: ἐξήνεγκας σὺ ἄνδρα ὀλέθριον ἐκ χειρός σου (3 Kingdoms 20:42), Ben-hadad set free. The adjective of ὄλεθρος \"destruction\"."
+
 - lemma: "ὄλεθρος"
   senses:
     - sense: destruction
@@ -717,6 +741,13 @@
     - sense: waste
       gloss: ["waste", "wasted", "wastes", "wasting"]
       why: "(LXX, supplied.) A poetic word, to destroy, wear out: ὀλέκει γάρ με τὸ πνεῦμα τῆς γαστρός (Job 32:18), Elihu undone by his pent-up words. \"Waste\" because ἀπόλλυμι has \"destroy\", διαφθείρω and ὀλοθρεύω \"ravage\", ὄλλυμι \"wreck\"."
+
+- lemma: "Ὄλιβα"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Oliba"]
+      why: "(LXX, supplied.) Swete's Ὄλιβαν (Ezekiel 23:36), spelled otherwise than Ὀόλιβα: a different form of the name, so its own lemma (#197). Greek Ὄλιβα, transliterated by the #182 scheme: Oliba."
 
 - lemma: "Ὀλιβεμά"
   senses:
@@ -925,6 +956,7 @@
     - sense: spelt
       gloss: ["spelt"]
       why: "(LXX, supplied.) Made of ὄλυρα, spelt: the cake at Elijah's head, ἐνκρυφίας ὀλυρείτης (3 Kingdoms 19:6, Swete's spelling with ει), \"spelt ash-cake\". Shares \"spelt\" with ὄλυρα, whose adjective it is; the English adjective use names the same grain."
+
 - lemma: "ὁμαλίζω"
   senses:
     - sense: level
@@ -962,6 +994,7 @@
       gentilic: true
       gloss: ["Homei"]
       why: "Greek Ὁμεί (1 Chronicles 11:33), transliterated by the #182 scheme: Homei."
+
 - lemma: "ὁμείρομαι"
   senses:
     - sense: hanker-for
@@ -1022,6 +1055,12 @@
     - sense: swear
       gloss: ["swear", "swore", "sworn", "swears", "swearing"]
       why: "To swear an oath (Genesis 21:23-31, 22:16 Κατ' ἐμαυτοῦ ὤμοσα, quoted in Hebrews 6:13; Matthew 5:34). The one sworn by is in the accusative (ὄμοσόν μοι τὸν θεόν) or after κατά."
+
+- lemma: "Ὀμοζέ"
+  senses:
+    - sense: name
+      gloss: ["Omoze"]
+      why: "(LXX, supplied.) Swete's Ὀμοζέ (1 Chronicles 1:37), spelled otherwise than Μοζέ: a different form of the name, so its own lemma (#197). Greek Ὀμοζέ, transliterated by the #182 scheme: Omoze."
 
 - lemma: "ὁμοθυμαδόν"
   senses:
@@ -1332,6 +1371,13 @@
       person: true
       gloss: ["Ooliba"]
       why: "Greek Ὀόλιβα (Ezekiel 23:4), transliterated by the #182 scheme: Ooliba."
+
+- lemma: "Ὄολλα"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Oolla"]
+      why: "(LXX, supplied.) Swete's Ὄολλα (Ezekiel 23:4), spelled otherwise than Ὄολα: a different form of the name, so its own lemma (#197). Greek Ὄολλα, transliterated by the #182 scheme: Oolla."
 
 - lemma: "ὀπή"
   senses:
@@ -1754,6 +1800,13 @@
       gloss: ["Orna"]
       why: "Greek Ὀρνά (2 Kingdoms 24:16), transliterated by the #182 scheme: Orna."
 
+- lemma: "Ὀρνᾶς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ornas"]
+      why: "(LXX, supplied.) Swete's Ὀρνᾶν (1 Chronicles 21:21), spelled otherwise than Ὀρνά: a different form of the name, so its own lemma (#197). Greek Ὀρνᾶς, transliterated by the #182 scheme: Ornas."
+
 - lemma: "Ὀρνειά"
   senses:
     - sense: name
@@ -1767,6 +1820,13 @@
       person: true
       gloss: ["Orneil"]
       why: "Greek Ὀρνείλ (2 Kingdoms 3:4), transliterated by the #182 scheme: Orneil."
+
+- lemma: "Ὀρνειού"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Orneiou"]
+      why: "(LXX, supplied.) Swete's Ὀρνειού (3 Kingdoms 2:46h), spelled otherwise than Ὀρνειά: a different form of the name, so its own lemma (#197). Greek Ὀρνειού, transliterated by the #182 scheme: Orneiou."
 
 - lemma: "ὄρνεον"
   senses:
@@ -1931,6 +1991,7 @@
       person: true
       gloss: ["Ossa"]
       why: "Greek Ὀσσά (1 Chronicles 9:16), transliterated by the #182 scheme: Ossa."
+
 - lemma: "ὀστέον"
   senses:
     - sense: bone
@@ -2323,6 +2384,13 @@
       gloss: ["Oureias"]
       why: "Greek Οὐρείας (1 Chronicles 11:32), transliterated by the #182 scheme: Oureias."
 
+- lemma: "Οὐριήλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ouriel"]
+      why: "(LXX, supplied.) Swete's Οὐριήλ (1 Chronicles 15:5), spelled otherwise than Ὀριήλ: a different form of the name, so its own lemma (#197). Greek Οὐριήλ, transliterated by the #182 scheme: Ouriel."
+
 - lemma: "οὔριος"
   senses:
     - sense: addled
@@ -2387,6 +2455,7 @@
       person: true
       gloss: ["Hophar"]
       why: "Greek Ὅφαρ (1 Chronicles 11:36), transliterated by the #182 scheme: Hophar."
+
 - lemma: "ὄφελος"
   senses:
     - sense: worth
@@ -2469,6 +2538,12 @@
       gloss: ["Hophnei"]
       why: "Greek Ὁφνεί (1 Kingdoms 1:3), transliterated by the #182 scheme: Hophnei."
 
+- lemma: "Ὄφοαλ"
+  senses:
+    - sense: name
+      gloss: ["Ophoal"]
+      why: "(LXX, supplied.) Swete's Ὄφοαλ (2 Esdras 13:27), spelled otherwise than Ὄπλα: a different form of the name, so its own lemma (#197). Greek Ὄφοαλ, transliterated by the #182 scheme: Ophoal."
+
 - lemma: "ὀφρύς"
   senses:
     - sense: eyebrow
@@ -2500,12 +2575,20 @@
       gloss: ["crowd", "crowds"]
       why: "A crowd, a throng of people: Edom came out ἐν ὄχλῳ βαρεῖ \"in heavy crowd\" (Numbers 20:20), with a host of people; in the Gospels the crowds that follow Jesus (Matthew 4:25; Mark 2:4). \"Crowd\" keeps it apart from πλῆθος \"multitude\" and λαός \"people\". (LXX form supplied.)"
 
+- lemma: "Ὀχοζεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ochozei"]
+      why: "(LXX, supplied.) Swete's Ὀχοζεί (4 Kingdoms 8:29), an indeclinable form of the name beside the declined Ὀχοζείας: a different form of the name, so its own lemma (#197). Greek Ὀχοζεί, transliterated by the #182 scheme: Ochozei."
+
 - lemma: "Ὀχοζείας"
   senses:
     - sense: name
       person: true
       gloss: ["Ochozeias"]
       why: "Greek Ὀχοζείας (3 Kingdoms 22:40), transliterated by the #182 scheme: Ochozeias."
+
 - lemma: "ὀχυρός"
   senses:
     - sense: fortified

@@ -16,10 +16,6 @@
 - word: "1kgdms.17.49#37"
   subject: "he/she/it"
   why: "καὶ ἔπεσεν ἐπὶ πρόσωπον αὐτοῦ: Goliath falls, not the stone of the clause before (fourth round review)."
-- word: "1kgdms.5.1#12"
-  lemma: "Ἀβενέζερ"
-  sense: name
-  why: "ἐξ Ἀβεννήρ here is the place Ebenezer of 4:1 (lemma Ἀβενέζερ), not the man Abner, whose name the lemma Ἀβεννήρ is everywhere else."
 # 1 Kingdoms 3-4
 - word: "1kgdms.3.21#6"
   sense: shiloh
@@ -1845,7 +1841,7 @@
     - ["Saoul", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["the Kenaios,", 5, [6, name, "Κεναῖος"]]
+    - ["the Keinaios,", 5, [6, name, "Κειναῖος"]]
     - ["Go away", [7, go-away, "ἀπέρχομαι"]]
     - ["and", 8]
     - ["turn aside", [9, turn-aside, "ἐκκλίνω"]]
@@ -1869,7 +1865,7 @@
     - ["out of", 31]
     - ["Aigyptos;", 32]
     - ["and", 33]
-    - ["the Kenaios", 35, [36, name, "Κεναῖος"]]
+    - ["the Keinaios", 35, [36, name, "Κειναῖος"]]
     - ["turned aside", [34, turn-aside, "ἐκκλίνω"]]
     - ["out of [the] midst", 37, [38, midst]]
     - ["of Amalek.", [39, name, "Ἀμαλήκ"]]
@@ -2491,14 +2487,14 @@
     - ["[is]"]
     - ["Acheinoom,", [6, name, "Ἀχεινόομ"]]
     - ["daughter", 7]
-    - ["of Acheimaas;", [8, name, "Ἀχειμάας"]]
+    - ["of Acheinaas;", [8, name, "Ἀχεινάας"]]
     - ["and", 9]
     - ["name", 10]
     - ["to the commander-in-chief", 11, [12, commander-in-chief, "ἀρχιστράτηγος"]]
     - ["[is]"]
     - ["Abenner,", [13, name, "Ἀβεννήρ"]]
     - ["son", 14]
-    - ["of Ner,", [15, name, "Νήρ"]]
+    - ["of Nerei,", [15, name, "Νηρεί"]]
     - ["son", 16]
     - ["of kin", [17, kin, "οἰκεῖος"]]
     - ["of Saoul.", 18]
@@ -3161,7 +3157,7 @@
     - ["attacked", [3, attack, "ἐπιτίθημι"]]
     - ["upon", 4]
     - ["south", 5]
-    - ["of Cheleththei", [6, unrendered], [7, name, "Χελεθθεί"]]
+    - ["of Cholthei", [6, unrendered], [7, name, "Χολθεί"]]
     - ["and", 8]
     - ["upon", 9]
     - ["the parts", 10, 13]

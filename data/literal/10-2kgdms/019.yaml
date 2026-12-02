@@ -327,7 +327,7 @@
     - ["Dauid", 4]
     - ["sent", 5]
     - ["to", [6, to]]
-    - ["Saddouk", [7, name, "Σαδδούκ"]]
+    - ["Sadok", 7]
     - ["and", 8]
     - ["to", [9, to]]
     - ["Abiathar", 10]
@@ -382,7 +382,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["to Amessei", [2, unrendered], [3, name, "Ἀμεσσεί"]]
+    - ["to Amessaei", [2, unrendered], [3, name, "Ἀμεσσαεί"]]
     - ["you will say,", [4, say, "λέγω"]]
     - ["Not", [5, not]]
     - ["my", 7]
@@ -613,7 +613,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Abessa", [3, name, "Ἀβεσσά"]]
+    - ["Abeisa", [3, name, "Ἀβεισά"]]
     - ["son", 4]
     - ["of Sarouia", [5, name, "Σαρουία"]]
     - ["answered", 2]
@@ -925,7 +925,7 @@
     - ["his", [15, infinitive], 17]
     - ["dwelling", 16]
     - ["in", 18]
-    - ["Manaem,", [19, name, "Μανάεμ"]]
+    - ["Manaeim,", [19, name, "Μανάειμ"]]
     - ["that", 20]
     - ["great", 22]
     - ["man", 21]

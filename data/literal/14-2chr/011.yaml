@@ -114,7 +114,7 @@
   literal:
     - ["And", 1]
     - ["he/she/it built", 2]
-    - ["Bethleem", [3, unrendered], [4, name, "Βηθλέεμ"]]
+    - ["Baithseem", [3, unrendered], [4, name, "Βαιθσέεμ"]]
     - ["and", 5]
     - ["Apan", [6, name, "Ἀπάν"]]
     - ["and", 7]
@@ -124,11 +124,11 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Baithsour", [2, name, "Βαιθσούρ"]]
+    - ["Baithsoura", [2, name, "Βαιθσουρά"]]
     - ["and", 3]
     - ["Sokchoth", [4, unrendered], [5, name, "Σοκχώθ"]]
     - ["and", 6]
-    - ["Odollam,", [7, unrendered], [8, name, "Ὀδολλάμ"]]
+    - ["Odolam,", [7, unrendered], [8, name, "Ὀδολάμ"]]
 
 - verse: 8
   status: draft
@@ -138,7 +138,7 @@
     - ["and", 4]
     - ["Mareisa", [5, unrendered], [6, name, "Μαρεισά"]]
     - ["and", 7]
-    - ["Zeiph,", [8, unrendered], [9, name, "Ζείφ"]]
+    - ["Zeib,", [8, unrendered], [9, name, "Ζείβ"]]
 
 - verse: 9
   status: draft
@@ -204,7 +204,7 @@
     - ["multitude", 13]
     - ["exceedingly;", 14]
     - ["and", 15]
-    - ["Ioudas", 18]
+    - ["Iouda", [18, name, "Ἰουδά"]]
     - ["and", 19]
     - ["Beniamin", 20]
     - ["were", 16]
@@ -241,7 +241,7 @@
     - ["and", 10]
     - ["went", 11]
     - ["to", [12, to]]
-    - ["Ioudas", 13]
+    - ["Iouda", [13, name, "Ἰουδά"]]
     - ["into", 14]
     - ["Ierousalem,", [15, name, "Ἰερουσαλήμ"]]
     - ["because", [16, because]]
@@ -342,7 +342,7 @@
     - ["of Dauid,", 11]
     - ["Baia", [12, name, "Βαία"]]
     - ["daughter", 13]
-    - ["of Eliab", [14, name, "Ἐλιάβ"]]
+    - ["of Elian", [14, name, "Ἐλιάν"]]
     - ["of Iessai.", [15, unrendered], 16]
 
 - verse: 19

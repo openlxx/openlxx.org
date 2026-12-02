@@ -14,7 +14,7 @@
     - ["of Nisan", [5, name, "Νισάν"]]
     - ["of year", [6, year, "ἔτος"]]
     - ["twentieth", [7, twentieth, "εἰκοστός"]]
-    - ["to Artaxerxes", [8, name, "Ἀρταξέρξης"]]
+    - ["to Arsathertha", [8, name, "Ἀρσαθερθά"]]
     - ["king", 9]
     - ["and", 10]
     - ["was", 11]
@@ -132,7 +132,7 @@
     - ["to dispatch", 19]
     - ["him", 20]
     - ["into", 21]
-    - ["Ioudas,", 22]
+    - ["Iouda,", [22, name, "Ἰουδά"]]
     - ["into", 23]
     - ["city", 24]
     - ["of tombs", 25]
@@ -199,7 +199,7 @@
     - ["until", 22]
     - ["I come", 23]
     - ["upon", 24]
-    - ["Ioudas,", 25]
+    - ["Iouda,", [25, name, "Ἰουδά"]]
 
 - verse: 8
   status: draft
@@ -508,7 +508,7 @@
     - ["Sanaballat", [3, name, "Σαναβαλλάτ"]]
     - ["Haronei", [4, unrendered], [5, name, "Ἁρωνεί"]]
     - ["and", 6]
-    - ["Tobias", [7, name, "Τωβίας"]]
+    - ["Tobeia", [7, name, "Τωβειά"]]
     - ["the bondman", 8, [9, bondman, "δοῦλος"]]
     - ["Ammonei", [10, name, "Ἀμμωνεί"]]
     - ["and", 11]

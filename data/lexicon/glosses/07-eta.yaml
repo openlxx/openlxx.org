@@ -3,6 +3,7 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "ἤ"
   senses:
     - sense: or
@@ -172,6 +173,7 @@
       gentilic: true
       gloss: ["Etherei"]
       why: "Greek Ἠθηρεί (1 Chronicles 11:40), transliterated by the #182 scheme: Etherei."
+
 - lemma: "ἥκω"
   senses:
     - sense: come
@@ -273,6 +275,7 @@
       person: true
       gloss: ["Elia"]
       why: "Greek Ἠλιά (1 Chronicles 8:27), transliterated by the #182 scheme: Elia."
+
 - lemma: "ἡλιάζω"
   senses:
     - sense: sun
@@ -324,6 +327,7 @@
       person: true
       gloss: ["Elkana"]
       why: "Greek Ἠλκανά (1 Chronicles 9:16), transliterated by the #182 scheme: Elkana."
+
 - lemma: "ἧλος"
   senses:
     - sense: nail
@@ -376,6 +380,7 @@
       person: true
       gloss: ["Emeim"]
       why: "Greek Ἠμείμ (2 Esdras 17:59), transliterated by the #182 scheme: Emeim."
+
 - lemma: "ἡμέρα"
   senses:
     - sense: day
@@ -453,6 +458,13 @@
       gloss: ["Henadad"]
       why: "Greek Ἡναδάδ (2 Esdras 13:18), transliterated by the #182 scheme: Henadad."
 
+- lemma: "Ἡναδαλάτ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Henadalat"]
+      why: "(LXX, supplied.) Swete's Ἡναδαλάτ (2 Esdras 13:18), spelled otherwise than Ἡναδάδ: a different form of the name, so its own lemma (#197). Greek Ἡναδαλάτ, transliterated by the #182 scheme: Henadalat."
+
 - lemma: "Ἠνάμ"
   senses:
     - sense: name
@@ -485,6 +497,7 @@
       person: true
       gloss: ["charioteer", "charioteers"]
       why: "(LXX, supplied.) One who holds the reins, a charioteer, driver: εἶπεν τῷ ἡνιόχῳ αὐτοῦ Ἐπίστρεψον τὰς χεῖράς σου (3 Kingdoms 22:34)."
+
 - lemma: "ἡπατοσκοπέομαι"
   senses:
     - sense: consult-livers
@@ -576,6 +589,7 @@
       person: true
       gloss: ["Hesamatheim"]
       why: "Greek Ἡσαμαθείμ (1 Chronicles 2:53), transliterated by the #182 scheme: Hesamatheim."
+
 - lemma: "Ἡσαρεί"
   senses:
     - sense: name
@@ -583,11 +597,19 @@
       person: true
       gloss: ["Hesarei"]
       why: "Greek Ἡσαρεί (1 Chronicles 2:54), transliterated by the #182 scheme: Hesarei."
+
 - lemma: "Ἠσαῦ"
   senses:
     - sense: name
       gloss: ["Esau"]
       why: "Greek Ἠσαῦ (Genesis 25:25), transliterated by the #182 scheme: Esau."
+
+- lemma: "Ἡσερέ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hesere"]
+      why: "(LXX, supplied.) Swete's Ἡσερέ (1 Chronicles 11:37), spelled otherwise than Ἁσαραί: a different form of the name, so its own lemma (#197). Greek Ἡσερέ, transliterated by the #182 scheme: Hesere."
 
 - lemma: "ἥσσων"
   senses:

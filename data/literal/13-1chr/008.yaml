@@ -34,7 +34,7 @@
     - ["And", 1]
     - ["sons", 3]
     - ["were", 2]
-    - ["to Bala;", [4, unrendered], [5, name, "Βάλα"]]
+    - ["to Bale;", [4, unrendered], [5, name, "Βάλε"]]
     - ["Alei", [6, name, "Ἀλεί"]]
     - ["and", 7]
     - ["Gera", [8, name, "Γηρά"]]
@@ -218,7 +218,7 @@
     - ["and", 5]
     - ["Ioachan,", [6, name, "Ἰωαχάν"]]
     - ["sons", 7]
-    - ["of Beriga;", [8, name, "Βεριγά"]]
+    - ["of Bareiga;", [8, name, "Βαρειγά"]]
 
 - verse: 17
   status: draft
@@ -302,7 +302,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Hananias", 2]
+    - ["Anania", [2, name, "Ἀνανιά"]]
     - ["and", 3]
     - ["Ambrei", [4, name, "Ἀμβρεί"]]
     - ["and", 5]
@@ -328,7 +328,7 @@
     - ["and", 1]
     - ["Ismasaria", [2, name, "Ἰσμασαριά"]]
     - ["and", 3]
-    - ["Saraias", [4, name, "Σαραίας"]]
+    - ["Saraia", [4, name, "Σαραιά"]]
     - ["and", 5]
     - ["Ogotholia", [6, name, "Ὀγοθολιά"]]
 
@@ -338,7 +338,7 @@
     - ["and", 1]
     - ["Iasaraia", [2, name, "Ἰασαραιά"]]
     - ["and", 3]
-    - ["Saraias", [4, name, "Σαραίας"]]
+    - ["Saraia", [4, name, "Σαραιά"]]
     - ["and", 5]
     - ["Elia", [6, name, "Ἠλιά"]]
     - ["and", 7]
@@ -442,7 +442,7 @@
     - ["begot", 13]
     - ["Ionathan", [14, unrendered], [15, name, "Ἰωναθάν"]]
     - ["and", 16]
-    - ["Melcheisa", [17, unrendered], [18, name, "Μελχεισά"]]
+    - ["Melchesoue", [17, unrendered], [18, name, "Μελχεσοῦε"]]
     - ["and", 19]
     - ["Ameinadab", [20, unrendered], [21, name, "Ἀμειναδάβ"]]
     - ["and", 22]
@@ -458,14 +458,14 @@
     - ["and", 5]
     - ["Meribaal", [6, name, "Μεριβάαλ"]]
     - ["begot", 7]
-    - ["Meicha.", [8, unrendered], [9, name, "Μειχά"]]
+    - ["Michia.", [8, unrendered], [9, name, "Μιχιά"]]
 
 - verse: 35
   status: draft
   literal:
     - ["And", 1]
     - ["sons", 2]
-    - ["of Meicha;", [3, name, "Μειχά"]]
+    - ["of Michia;", [3, name, "Μιχιά"]]
     - ["Phithon", [4, name, "Φιθών"]]
     - ["and", 5]
     - ["Melchel", [6, name, "Μελχήλ"]]
@@ -531,9 +531,9 @@
     - ["and", 14]
     - ["Ismael", [15, name, "Ἰσμαήλ"]]
     - ["and", 16]
-    - ["Saraias", [17, sheariah, "Σαραίας"]]
+    - ["Saraia", [17, name, "Σαραιά"]]
     - ["and", 18]
-    - ["Abdeias", [19, name, "Ἀβδείας"]]
+    - ["Abdeia", [19, name, "Ἀβδειά"]]
     - ["and", 20]
     - ["Hanan;", [21, name, "Ἁνάν"]]
     - ["all", 22]

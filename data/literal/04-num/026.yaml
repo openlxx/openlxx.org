@@ -98,7 +98,7 @@
     - ["and", 8]
     - ["clan", 9]
     - ["of Henoch;", [10, unrendered], 11]
-    - ["to Phalloud,", [12, unrendered], [13, name, "Φαλλούδ"]]
+    - ["to Phallou,", [12, unrendered], [13, name, "Φαλλού"]]
     - ["clan", 14]
     - ["of Phallouei;", [15, unrendered], [16, name, "Φαλλουεί"]]
 
@@ -136,7 +136,7 @@
   literal:
     - ["And", 1]
     - ["sons", 2]
-    - ["of Phalloud;", [3, name, "Φαλλούδ"]]
+    - ["of Phallou;", [3, name, "Φαλλού"]]
     - ["Eliab.", [4, name, "Ἐλιάβ"]]
 
 - verse: 9
@@ -216,7 +216,7 @@
     - ["to Iamein,", [15, unrendered], [16, name, "Ἰαμείν"]]
     - ["clan", 17]
     - ["Iaminei;", [18, unrendered], [19, name, "Ἰαμινεί"]]
-    - ["to Iacheim,", [20, unrendered], [21, name, "Ἰαχείμ"]]
+    - ["to Iachein,", [20, unrendered], [21, name, "Ἰαχείν"]]
     - ["clan", 22]
     - ["Iachinei;", [23, unrendered], [24, name, "Ἰαχινεί"]]
 
@@ -274,7 +274,7 @@
     - ["according to", 6]
     - ["their", 8]
     - ["clans;", [7, clan, "δῆμος"]]
-    - ["to Selom,", [9, unrendered], [10, name, "Σηλώμ"]]
+    - ["to Selon,", [9, unrendered], [10, name, "Σηλών"]]
     - ["clan", 11]
     - ["Selonei;", [12, unrendered], [13, name, "Σηλωνεί"]]
     - ["to Phares,", [14, unrendered], 15]
@@ -333,7 +333,7 @@
 - verse: 24
   status: draft
   literal:
-    - ["to Iasouph,", [1, unrendered], [2, name, "Ἰασούφ"]]
+    - ["to Iasoub,", [1, unrendered], [2, name, "Ἰασούβ"]]
     - ["clan", 3]
     - ["of Iasoubei;", [4, name, "Ἰασουβεί"]]
     - ["to Samaram,", [5, unrendered], [6, name, "Σαμαράμ"]]
@@ -364,7 +364,7 @@
     - ["according to", 3]
     - ["their", 5]
     - ["clans;", [4, clan, "δῆμος"]]
-    - ["to Sered,", [6, unrendered], [7, name, "Σέρεδ"]]
+    - ["to Sared,", [6, unrendered], [7, name, "Σάρεδ"]]
     - ["clan", 8]
     - ["Saredei;", [9, unrendered], [10, name, "Σαρεδεί"]]
     - ["to Allon,", [11, unrendered], [12, name, "Ἀλλών"]]
@@ -399,12 +399,12 @@
     - ["to Saphon,", [6, unrendered], [7, name, "Σαφών"]]
     - ["clan", 8]
     - ["Saphonei;", [9, unrendered], [10, name, "Σαφωνεί"]]
-    - ["to Hangeis,", [11, unrendered], [12, name, "Ἁγγείς"]]
+    - ["to Hangei,", [11, unrendered], [12, name, "Ἁγγεί"]]
     - ["clan", 13]
-    - ["Hangeis;", [14, unrendered], [15, name, "Ἁγγείς"]]
-    - ["to Saunis,", [16, unrendered], [17, name, "Σαυνίς"]]
+    - ["Hangei;", [14, unrendered], [15, name, "Ἁγγεί"]]
+    - ["to Sounei,", [16, unrendered], [17, name, "Σουνεί"]]
     - ["clan", 18]
-    - ["Saunis;", [19, unrendered], [20, name, "Σαυνίς"]]
+    - ["Sounei;", [19, unrendered], [20, name, "Σουνεί"]]
 
 - verse: 16
   status: draft
@@ -412,17 +412,17 @@
     - ["to Azenei,", [1, unrendered], [2, name, "Ἀζενεί"]]
     - ["clan", 3]
     - ["Azenei;", [4, unrendered], [5, name, "Ἀζενεί"]]
-    - ["to Aedis,", [6, unrendered], [7, name, "Ἀηδίς"]]
+    - ["to Addei,", [6, unrendered], [7, name, "Ἀδδεί"]]
     - ["clan", 8]
-    - ["Aedis;", [9, unrendered], [10, name, "Ἀηδίς"]]
+    - ["Addei;", [9, unrendered], [10, name, "Ἀδδεί"]]
 
 - verse: 17
   status: draft
   literal:
-    - ["to Aroedis,", [1, unrendered], [2, name, "Ἀροηδίς"]]
+    - ["to Arodei,", [1, unrendered], [2, name, "Ἀροδεί"]]
     - ["clan", 3]
-    - ["Aroedis;", [4, unrendered], [5, name, "Ἀροηδίς"]]
-    - ["to Aroeleis,", [6, unrendered], [7, name, "Ἀροηλείς"]]
+    - ["Arodei;", [4, unrendered], [5, name, "Ἀροδεί"]]
+    - ["to Ariel,", [6, unrendered], [7, name, "Ἀριήλ"]]
     - ["clan", 8]
     - ["Arielei.", [9, unrendered], [10, name, "Ἀριηλεί"]]
 
@@ -464,10 +464,10 @@
 - verse: 45
   status: draft
   literal:
-    - ["to Chobor,", [1, unrendered], [2, name, "Χόβωρ"]]
+    - ["to Chober,", [1, unrendered], [2, name, "Χόβερ"]]
     - ["clan", 3]
     - ["Choberei;", [4, unrendered], [5, name, "Χοβερεί"]]
-    - ["to Melchiel,", [6, unrendered], [7, name, "Μελχιήλ"]]
+    - ["to Melliel,", [6, unrendered], [7, name, "Μελλιήλ"]]
     - ["clan", 8]
     - ["Mellielei.", [9, unrendered], [10, name, "Μελλιηλεί"]]
 
@@ -610,7 +610,7 @@
     - ["these", 2]
     - ["sons", 3]
     - ["of Ephraim;", 4]
-    - ["to Soutalaam,", [5, unrendered], [6, name, "Σουτάλααμ"]]
+    - ["to Soutala,", [5, unrendered], [6, name, "Σουτάλα"]]
     - ["clan", 7]
     - ["Soutalaei;", [8, unrendered], [9, name, "Σουταλαεί"]]
     - ["to Tanach,", [10, unrendered], [11, name, "Τάναχ"]]
@@ -622,7 +622,7 @@
   literal:
     - ["These", 1]
     - ["sons", 2]
-    - ["of Soutalaam;", [3, name, "Σουτάλααμ"]]
+    - ["of Soutala;", [3, name, "Σουτάλα"]]
     - ["to Eden,", [4, unrendered], [5, name, "Ἐδέν"]]
     - ["clan", 6]
     - ["Edenei.", [7, unrendered], [8, name, "Ἐδενεί"]]
@@ -658,10 +658,10 @@
     - ["according to", 3]
     - ["their", 5]
     - ["clans;", [4, clan, "δῆμος"]]
-    - ["to Bala,", [6, unrendered], [7, name, "Βάλα"]]
+    - ["to Bale,", [6, unrendered], [7, name, "Βάλε"]]
     - ["clan", 8]
     - ["Baleei;", [9, unrendered], [10, name, "Βαλεεί"]]
-    - ["to Asbel,", [11, unrendered], [12, name, "Ἀσβήλ"]]
+    - ["to Asyber,", [11, unrendered], [12, name, "Ἀσυβήρ"]]
     - ["clan", 13]
     - ["Asyberei;", [14, unrendered], [15, name, "Ἀσυβηρεί"]]
     - ["to Iacheiran,", [16, unrendered], [17, name, "Ἰαχειράν"]]
@@ -680,11 +680,11 @@
   literal:
     - ["And", 1]
     - ["the sons", 3, 4]
-    - ["of Bala", [5, name, "Βάλα"]]
+    - ["of Bale", [5, name, "Βάλε"]]
     - ["came to be", 2]
-    - ["Arad", [6, name, "Ἄραδ"]]
+    - ["Adar", [6, name, "Ἀδάρ"]]
     - ["and", 7]
-    - ["Noeman.", [8, name, "Νοεμάν"]]
+    - ["Noemanei.", [8, name, "Νοεμανεί"]]
 
 - verse: 41
   status: draft
@@ -748,20 +748,20 @@
     - ["according to", 3]
     - ["their", 5]
     - ["clans;", [4, clan, "δῆμος"]]
-    - ["to Hasiel,", [6, unrendered], [7, name, "Ἁσιήλ"]]
+    - ["to Sael,", [6, unrendered], [7, name, "Σαήλ"]]
     - ["clan", 8]
     - ["Saelei;", [9, unrendered], [10, name, "Σαηλεί"]]
-    - ["to Goyni,", [11, unrendered], [12, name, "Γωυνί"]]
+    - ["to Gaunei,", [11, unrendered], [12, name, "Γαυνεί"]]
     - ["clan", 13]
-    - ["Goyni;", [14, unrendered], [15, name, "Γωυνί"]]
+    - ["Gaunei;", [14, unrendered], [15, name, "Γαυνεί"]]
 
 - verse: 49
   status: draft
   literal:
-    - ["to Issaar,", [1, unrendered], [2, name, "Ἴσσααρ"]]
+    - ["to Ieser,", [1, unrendered], [2, name, "Ἰέσερ"]]
     - ["clan", 3]
     - ["Ieserei;", [4, unrendered], [5, name, "Ἰεσερεί"]]
-    - ["to Syllem,", [6, unrendered], [7, name, "Συλλήμ"]]
+    - ["to Selle,", [6, unrendered], [7, name, "Σελλή"]]
     - ["clan", 8]
     - ["Sellemei.", [9, unrendered], [10, name, "Σελλημεί"]]
 
@@ -870,7 +870,7 @@
     - ["according to", 4]
     - ["their", 6]
     - ["clans;", [5, clan, "δῆμος"]]
-    - ["to Gerson,", [7, unrendered], [8, name, "Γηρσών"]]
+    - ["to Gedson,", [7, unrendered], [8, name, "Γεδσών"]]
     - ["clan", 9]
     - ["Gedsonei;", [10, unrendered], [11, name, "Γεδσωνεί"]]
     - ["to Kaath,", [12, unrendered], [13, name, "Καάθ"]]
@@ -890,16 +890,16 @@
     - ["clan", 5]
     - ["Lobeni,", [6, unrendered], [7, name, "Λοβενί"]]
     - ["clan", 8]
-    - ["Chebroneis,", [9, unrendered], [10, name, "Χεβρωνείς"]]
+    - ["Chebronei,", [9, unrendered], [10, name, "Χεβρωνεί"]]
     - ["clan", 11]
     - ["Kore", [12, unrendered], 13]
     - ["and", 14]
     - ["clan", 15]
-    - ["Omousei.", [16, unrendered], [17, name, "Ὀμουσεί"]]
+    - ["Mousei.", [16, unrendered], [17, name, "Μουσεί"]]
     - ["And", 18]
     - ["Kaath", [19, name, "Καάθ"]]
     - ["begot", 20]
-    - ["Ambram;", [21, unrendered], [22, name, "Ἀμβράμ"]]
+    - ["Amram;", [21, unrendered], [22, name, "Ἀμράμ"]]
 
 - verse: 59
   status: draft
@@ -920,7 +920,7 @@
     - ["Aigyptos;", 16]
     - ["and", 17]
     - ["he/she/it bore", 18]
-    - ["to Ambram", [19, unrendered], [20, name, "Ἀμβράμ"]]
+    - ["to Amram", [19, unrendered], [20, name, "Ἀμράμ"]]
     - ["Aaron", [21, unrendered], 22]
     - ["and", 23]
     - ["Moyses", 24]

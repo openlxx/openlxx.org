@@ -3,12 +3,27 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
+- lemma: "Χααιά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Chaaia"]
+      why: "(LXX, supplied.) Swete's Χααιά (2 Chronicles 26:3), spelled otherwise than Χαλειά: a different form of the name, so its own lemma (#197). Greek Χααιά, transliterated by the #182 scheme: Chaaia."
+
 - lemma: "Χαανά"
   senses:
     - sense: name
       person: true
       gloss: ["Chaana"]
       why: "Greek Χαανά (3 Kingdoms 22:11), transliterated by the #182 scheme: Chaana."
+
+- lemma: "Χαάχ"
+  senses:
+    - sense: name
+      gloss: ["Chaach"]
+      why: "(LXX, supplied.) Swete's Χαάχ (1 Chronicles 5:26), spelled otherwise than Ἁλάε: a different form of the name, so its own lemma (#197). Greek Χαάχ, transliterated by the #182 scheme: Chaach."
+
 - lemma: "Χαβασείν"
   senses:
     - sense: name
@@ -21,6 +36,12 @@
     - sense: chabba
       gloss: ["chabba"]
       why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: καὶ ἔλαβεν τὸν χαββὰ καὶ ἔβαψεν τῷ ὕδατι καὶ περιέβαλεν ἐπὶ τὸ πρόσωπον αὐτοῦ (4 Kingdoms 8:15), something dipped in water and spread over the king's face; the Hebrew word is usually taken as a coverlet. The Greek does not translate it, so the English transliterates it, as χαβραθά."
+
+- lemma: "Χαβέλ"
+  senses:
+    - sense: name
+      gloss: ["Chabel"]
+      why: "(LXX, supplied.) Swete's Χαβέλ (1 Chronicles 2:9), spelled otherwise than Χαλέβ: a different form of the name, so its own lemma (#197). Greek Χαβέλ, transliterated by the #182 scheme: Chabel."
 
 - lemma: "Χάβερ"
   senses:
@@ -40,6 +61,12 @@
     - sense: chabratha
       gloss: ["chabratha"]
       why: "(LXX, supplied.) A Hebrew word for a stretch of land, kept untranslated by the Greek and printed lowercase by Swete (Genesis 35:16 ἤγγισεν χαβραθὰ εἰς γῆν; 48:7 κατὰ τὸν ἱππόδρομον χαβραθὰ τῆς γῆς). The English transliterates it as the Greek does, lowercase, since it is not a name."
+
+- lemma: "Χαβώρ"
+  senses:
+    - sense: name
+      gloss: ["Chabor"]
+      why: "(LXX, supplied.) Swete's Χαβώρ (1 Chronicles 5:26), spelled otherwise than Ἁβώρ: a different form of the name, so its own lemma (#197). Greek Χαβώρ, transliterated by the #182 scheme: Chabor."
 
 - lemma: "Χαδάν"
   senses:
@@ -338,6 +365,15 @@
       gloss: ["Chananei"]
       why: "Greek Χανανεί (2 Esdras 9:1), transliterated by the #182 scheme: Chananei."
 
+- lemma: "Χανανείς"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Chananeis"
+      gloss: ["Chananeis"]
+      why: "(LXX, supplied.) Swete's Χανανείς, Χανανείν (Numbers 21:1), spelled otherwise than Χαναναῖος: a different form of the name, so its own lemma (#197). Greek Χανανείς, transliterated by the #182 scheme: Chananeis, the same in the plural."
+
 - lemma: "Χανανείτης"
   senses:
     - sense: name
@@ -463,11 +499,13 @@
       gentilic: true
       gloss: ["Charmadai"]
       why: "Greek Χαρμαδαί (1 Chronicles 11:37), transliterated by the #182 scheme: Charmadai."
+
 - lemma: "Χαρμάν"
   senses:
     - sense: name
       gloss: ["Charman"]
       why: "Greek Χαρμάν (Ezekiel 27:23), transliterated by the #182 scheme: Charman."
+
 - lemma: "Χαρμεις"
   senses:
     - sense: name
@@ -648,6 +686,15 @@
       gloss: ["Chebron"]
       why: "Greek Χεβρών (Genesis 13:18), transliterated by the #182 scheme: Chebron."
 
+- lemma: "Χεβρωνεί"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Chebronei"
+      gloss: ["Chebronei"]
+      why: "(LXX, supplied.) Swete's Χεβρωνεί (Numbers 26:58), an indeclinable form of the name beside the declined Χεβρωνείς: a different form of the name, so its own lemma (#197). Greek Χεβρωνεί, transliterated by the #182 scheme: Chebronei, the same in the plural."
+
 - lemma: "Χεβρωνείς"
   senses:
     - sense: name
@@ -759,6 +806,13 @@
       gloss: ["Chelkana"]
       why: "Greek Χελκανά (Joshua 16:8), transliterated by the #182 scheme: Chelkana."
 
+- lemma: "Χελκειά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Chelkeia"]
+      why: "(LXX, supplied.) Swete's Χελκειά (1 Chronicles 9:11), an indeclinable form of the name beside the declined Χελκείας: a different form of the name, so its own lemma (#197). Greek Χελκειά, transliterated by the #182 scheme: Chelkeia."
+
 - lemma: "Χελκείας"
   senses:
     - sense: name
@@ -862,6 +916,13 @@
       gloss: ["chereth"]
       why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: Jeremiah came εἰς οἰκίαν τοῦ λάκκου καὶ εἰς τὴν χερέθ (Jeremiah 37:16), where the Hebrew has the vaults or cells. The Greek does not translate it, so the English transliterates it, as μαασαναί \"maasanai\"."
 
+- lemma: "Χερεθθεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Chereththei"]
+      why: "(LXX, supplied.) Swete's Χερεθθεί (2 Kingdoms 15:18), spelled otherwise than Χελεθθεί: a different form of the name, so its own lemma (#197). Greek Χερεθθεί, transliterated by the #182 scheme: Chereththei."
+
 - lemma: "Χερμέλ"
   senses:
     - sense: name
@@ -927,6 +988,15 @@
       plural: "Chettaioi"
       gloss: ["Chettaios", "Chettaioi"]
       why: "Greek Χετταῖος (Genesis 10:15), transliterated by the #182 scheme: Chettaios, plural Chettaioi, the Greek plural."
+
+- lemma: "Χεττεί"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Chettei"
+      gloss: ["Chettei"]
+      why: "(LXX, supplied.) Swete's Χεττεί (1 Chronicles 11:41), spelled otherwise than Χελεθθεί, Χετταῖος: a different form of the name, so its own lemma (#197). Greek Χεττεί, transliterated by the #182 scheme: Chettei, the same in the plural."
 
 - lemma: "Χεττείν"
   senses:
@@ -1022,6 +1092,7 @@
       person: true
       gloss: ["Chthaod"]
       why: "Greek Χθάοδ (1 Chronicles 11:30), transliterated by the #182 scheme: Chthaod."
+
 - lemma: "χθιζός"
   senses:
     - sense: yesterdays
@@ -1174,6 +1245,12 @@
       gloss: ["Chobar"]
       why: "Greek Χοβάρ (Ezekiel 1:1), transliterated by the #182 scheme: Chobar."
 
+- lemma: "Χόβερ"
+  senses:
+    - sense: name
+      gloss: ["Chober"]
+      why: "(LXX, supplied.) Swete's Χόβερ (Numbers 26:45), spelled otherwise than Χόβωρ: a different form of the name, so its own lemma (#197). Greek Χόβερ, transliterated by the #182 scheme: Chober."
+
 - lemma: "Χοβερεί"
   senses:
     - sense: name
@@ -1193,6 +1270,12 @@
     - sense: name
       gloss: ["Chobor"]
       why: "Greek Χόβωρ (Genesis 46:17), transliterated by the #182 scheme: Chobor."
+
+- lemma: "Χοδαλλογόμορ"
+  senses:
+    - sense: name
+      gloss: ["Chodallogomor"]
+      why: "(LXX, supplied.) Swete's Χοδαλλογόμορ (Genesis 14:17), spelled otherwise than Χοδολλογόμορ: a different form of the name, so its own lemma (#197). Greek Χοδαλλογόμορ, transliterated by the #182 scheme: Chodallogomor."
 
 - lemma: "Χοδδάν"
   senses:
@@ -1257,11 +1340,24 @@
       gloss: ["gall"]
       why: "Gall, bile, so anything bitter: ῥίζα ἄνω φύουσα ἐν χολῇ καὶ πικρίᾳ (Deuteronomy 29:18); Matthew 27:34 οἶνον μετὰ χολῆς; Acts 8:23 εἰς χολὴν πικρίας. (LXX form supplied.)"
 
+- lemma: "Χολθεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Cholthei"]
+      why: "(LXX, supplied.) Swete's Χολθεί (1 Kingdoms 30:14), spelled otherwise than Χελεθθεί: a different form of the name, so its own lemma (#197). Greek Χολθεί, transliterated by the #182 scheme: Cholthei."
+
 - lemma: "χόλος"
   senses:
     - sense: bile
       gloss: ["bile"]
       why: "(LXX, supplied.) Bile, and so bitter anger: ἐν πένθει καὶ θυμῷ πολλῷ καὶ ἀρρωστίᾳ καὶ χόλῳ (Ecclesiastes 5:17). \"Bile\" because χολή has \"gall\", θυμός \"fury\" and ὀργή \"wrath\"."
+
+- lemma: "Χονδάν"
+  senses:
+    - sense: name
+      gloss: ["Chondan"]
+      why: "(LXX, supplied.) Swete's Χονδάν (1 Chronicles 1:30), spelled otherwise than Χοδδάν: a different form of the name, so its own lemma (#197). Greek Χονδάν, transliterated by the #182 scheme: Chondan."
 
 - lemma: "χονδρίτης"
   senses:
@@ -1702,6 +1798,12 @@
       gloss: ["Chobamasomel"]
       why: "Greek Χωβαμασομέλ (Joshua 19:27), transliterated by the #182 scheme: Chobamasomel."
 
+- lemma: "Χωζάρ"
+  senses:
+    - sense: name
+      gloss: ["Chozar"]
+      why: "(LXX, supplied.) Swete's Χωζάρ (1 Chronicles 5:26), spelled otherwise than Γωζάν: a different form of the name, so its own lemma (#197). Greek Χωζάρ, transliterated by the #182 scheme: Chozar."
+
 - lemma: "Χωθάν"
   senses:
     - sense: name
@@ -1740,6 +1842,13 @@
     - sense: embank
       gloss: ["embank", "embanked", "embanks", "embanking"]
       why: "(LXX, supplied.) To raise with heaped earth (χῶμα \"soil\"): πάσας τὰς πόλεις τὰς κεχωματισμένας (Joshua 11:13), the cities standing on their mounds, which Israel did not burn. \"Embank\" because βουνίζω has \"heap up\" and θίς \"mound\"."
+
+- lemma: "Χωμενίας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Chomenias"]
+      why: "(LXX, supplied.) Swete's Χωμενίας (2 Chronicles 31:12), spelled otherwise than Χωνενίας: a different form of the name, so its own lemma (#197). Greek Χωμενίας, transliterated by the #182 scheme: Chomenias."
 
 - lemma: "Χωνενειά"
   senses:

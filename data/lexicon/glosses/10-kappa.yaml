@@ -3,6 +3,7 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "Καάθ"
   senses:
     - sense: name
@@ -24,6 +25,13 @@
       plural: "Kaatheitai"
       gloss: ["Kaatheites", "Kaatheitai"]
       why: "Greek Κααθείτης (1 Chronicles 9:32), transliterated by the #182 scheme: Kaatheites, plural Kaatheitai, the Greek plural."
+
+- lemma: "Καβασαήλ"
+  senses:
+    - sense: name
+      gloss: ["Kabasael"]
+      why: "(LXX, supplied.) Swete's Καβασαήλ (1 Chronicles 11:22), spelled otherwise than Καβεσεήλ: a different form of the name, so its own lemma (#197). Greek Καβασαήλ, transliterated by the #182 scheme: Kabasael."
+
 - lemma: "Καβδιήλ"
   senses:
     - sense: name
@@ -60,6 +68,12 @@
     - sense: name
       gloss: ["Kadamos"]
       why: "Greek Καδαμώς (1 Chronicles 6:79), transliterated by the #182 scheme: Kadamos."
+
+- lemma: "Κάδες"
+  senses:
+    - sense: name
+      gloss: ["Kades"]
+      why: "(LXX, supplied.) Swete's Κάδες (Joshua 19:37), spelled otherwise than Κέδες: a different form of the name, so its own lemma (#197). Greek Κάδες, transliterated by the #182 scheme: Kades."
 
 - lemma: "Καδήμ"
   senses:
@@ -202,6 +216,14 @@
       verb: ["sit down", "sat down", "sat down"]
       gloss: ["sit down", "sat down", "sits down", "sitting down"]
       why: "To sit down, be seated (John 4:6 ἐκαθέζετο οὕτως ἐπὶ τῇ πηγῇ; John 11:20); the future passive form καθεσθήσεται is deponent (Leviticus 12:5, the mother will sit in her blood). \"Sit down\" keeps it apart from καθίζω \"sit\" and κάθημαι \"be seated\". (LXX form supplied.)"
+
+- lemma: "Καθεινείμ"
+  senses:
+    - sense: name
+      person: true
+      plural: "Katheineim"
+      gloss: ["Katheineim"]
+      why: "(LXX, supplied.) Swete's Καθεινείμ (2 Esdras 13:26), spelled otherwise than Ναθεινίμ: a different form of the name, so its own lemma (#197). Greek Καθεινείμ, transliterated by the #182 scheme: Katheineim, the same in the plural."
 
 - lemma: "κάθεμα"
   senses:
@@ -541,11 +563,13 @@
       verb: ["speak evil of", "spoke evil of", "spoken evil of"]
       gloss: ["speak evil of", "spoke evil of", "spoken evil of", "speaks evil of", "speaking evil of"]
       why: "To speak evil of, revile (Exodus 21:17, ὁ κακολογῶν πατέρα αὐτοῦ ἢ μητέρα αὐτοῦ, quoted at Matthew 15:4 and Mark 7:10; Mark 9:39). Kept apart from λοιδορέω \"revile\". (LXX form supplied.)"
+
 - lemma: "κακοπάθεια"
   senses:
     - sense: adversity
       gloss: ["adversity", "adversities"]
       why: "(LXX, supplied.) The suffering of ill, hardship endured (κακός + πάσχω): Ταῦτα ἐκ κακοπαθίας ἐστίν (Malachi 1:13), Swete spelling it -ίας; James 5:10 τῆς κακοπαθείας, the prophets' example. \"Adversity\" because μόχθος has \"hardship\", θλῖψις \"affliction\" and πάθος \"suffering\"."
+
 - lemma: "κακοπαθέω"
   senses:
     - sense: suffer-hardship
@@ -1005,6 +1029,12 @@
       gloss: ["Kariathaim"]
       why: "Greek Καριαθάιμ (Joshua 13:19), transliterated by the #182 scheme: Kariathaim."
 
+- lemma: "Καριαθάρ"
+  senses:
+    - sense: name
+      gloss: ["Kariathar"]
+      why: "(LXX, supplied.) Swete's Καριαθάρ (2 Esdras 21:25), spelled otherwise than Καραθαρβόκ: a different form of the name, so its own lemma (#197). Greek Καριαθάρ, transliterated by the #182 scheme: Kariathar."
+
 - lemma: "Καριαθβάαλ"
   senses:
     - sense: name
@@ -1022,6 +1052,12 @@
     - sense: name
       gloss: ["Kariathiareim"]
       why: "Greek Καριαθιαρείμ (Joshua 18:14), transliterated by the #182 scheme: Kariathiareim."
+
+- lemma: "Καριαθιαρείν"
+  senses:
+    - sense: name
+      gloss: ["Kariathiarein"]
+      why: "(LXX, supplied.) Swete's Καριαθιαρείν (Joshua 18:14), spelled otherwise than Καριαθιαρείμ: a different form of the name, so its own lemma (#197). Greek Καριαθιαρείν, transliterated by the #182 scheme: Kariathiarein."
 
 - lemma: "Καριαιθάμ"
   senses:
@@ -1041,11 +1077,23 @@
       gloss: ["Kariassophar"]
       why: "Greek Καριασσῶφαρ (Judges 1:11), transliterated by the #182 scheme: Kariassophar."
 
+- lemma: "Καριθιαρείμ"
+  senses:
+    - sense: name
+      gloss: ["Karithiareim"]
+      why: "(LXX, supplied.) Swete's Καριθιαρείμ (2 Esdras 17:29), spelled otherwise than Καριαθιαρείμ: a different form of the name, so its own lemma (#197). Greek Καριθιαρείμ, transliterated by the #182 scheme: Karithiareim."
+
 - lemma: "Καριώθ"
   senses:
     - sense: name
       gloss: ["Karioth"]
       why: "Greek Καριώθ (Jeremiah 48:24), transliterated by the #182 scheme: Karioth."
+
+- lemma: "Καριωθιαρόμ"
+  senses:
+    - sense: name
+      gloss: ["Kariothiarom"]
+      why: "(LXX, supplied.) Swete's Καριωθιαρόμ (2 Esdras 2:25), spelled otherwise than Καριαθιαρείμ: a different form of the name, so its own lemma (#197). Greek Καριωθιαρόμ, transliterated by the #182 scheme: Kariothiarom."
 
 - lemma: "Καρκάρ"
   senses:
@@ -1944,6 +1992,7 @@
       verb: ["testify against", "testified against", "testified against"]
       gloss: ["testify against", "testified against", "testifies against", "testifying against"]
       why: "To bear witness against, with a genitive (Matthew 26:62; Mark 14:60): κατεμαρτύρησαν αὐτοῦ λέγοντες (3 Kingdoms 21:13), the false witnesses against Naboth. The κατα- compound of μαρτυρέω \"testify\". (LXX form supplied.)"
+
 - lemma: "καταμένω"
   senses:
     - sense: remain
@@ -3208,6 +3257,12 @@
       gloss: ["Kaphan"]
       why: "Greek Καφάν (Joshua 18:27), transliterated by the #182 scheme: Kaphan."
 
+- lemma: "Καφειρά"
+  senses:
+    - sense: name
+      gloss: ["Kapheira"]
+      why: "(LXX, supplied.) Swete's Καφειρά (2 Esdras 2:25), spelled otherwise than Κεφειρά: a different form of the name, so its own lemma (#197). Greek Καφειρά, transliterated by the #182 scheme: Kapheira."
+
 - lemma: "καφουδήθ"
   senses:
     - sense: kaphudeth
@@ -3300,6 +3355,12 @@
       gloss: ["Keeila"]
       why: "Greek Κεειλά (Joshua 15:44), transliterated by the #182 scheme: Keeila."
 
+- lemma: "Κεειλάμ"
+  senses:
+    - sense: name
+      gloss: ["Keeilam"]
+      why: "(LXX, supplied.) Swete's Κεειλάμ (Joshua 15:44), spelled otherwise than Κεειλά: a different form of the name, so its own lemma (#197). Greek Κεειλάμ, transliterated by the #182 scheme: Keeilam."
+
 - lemma: "Κεζείβ"
   senses:
     - sense: name
@@ -3319,6 +3380,15 @@
     - sense: name
       gloss: ["Keimath"]
       why: "Greek Κειμάθ (1 Kingdoms 30:29), transliterated by the #182 scheme: Keimath."
+
+- lemma: "Κειναῖος"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Keinaioi"
+      gloss: ["Keinaios", "Keinaioi"]
+      why: "(LXX, supplied.) Swete's Κειναίου, Κειναῖος, Κειναῖον, Κειναῖοι (1 Chronicles 2:55), spelled otherwise than Κεναῖος: a different form of the name, so its own lemma (#197). Greek Κειναῖος, transliterated by the #182 scheme: Keinaios, plural Keinaioi, the Greek plural."
 
 - lemma: "Κείρ"
   senses:
@@ -3366,6 +3436,13 @@
       gloss: ["Keisaios"]
       why: "Greek Κεισαῖος (Esther 1:1a), transliterated by the #182 scheme: Keisaios."
 
+- lemma: "Κεισαιού"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Keisaiou"]
+      why: "(LXX, supplied.) Swete's Κεισαιού (1 Chronicles 15:17), spelled otherwise than Κεισαί: a different form of the name, so its own lemma (#197). Greek Κεισαιού, transliterated by the #182 scheme: Keisaiou."
+
 - lemma: "Κεισών"
   senses:
     - sense: name
@@ -3377,6 +3454,12 @@
     - sense: hiddenly
       gloss: ["hiddenly"]
       why: "(LXX, supplied.) In a hidden way, the adverb of the perfect participle of κρύπτω \"hide\": κεκρυμμένως κλαύσεται ἡ ψυχὴ ὑμῶν (Jeremiah 13:17). \"Hiddenly\" keeps the participle's sense; κρυφῇ and λάθρᾳ have their own English."
+
+- lemma: "Κελαιών"
+  senses:
+    - sense: name
+      gloss: ["Kelaion"]
+      why: "(LXX, supplied.) Swete's Κελαιών (Ruth 1:2), spelled otherwise than Χελαιών: a different form of the name, so its own lemma (#197). Greek Κελαιών, transliterated by the #182 scheme: Kelaion."
 
 - lemma: "Κέλεζ"
   senses:
@@ -3436,6 +3519,15 @@
       plural: "Kenezaioi"
       gloss: ["Kenezaios", "Kenezaioi"]
       why: "Greek Κενεζαῖος (Genesis 15:19), transliterated by the #182 scheme: Kenezaios, plural Kenezaioi, the Greek plural."
+
+- lemma: "Κενεζεί"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Kenezei"
+      gloss: ["Kenezei"]
+      why: "(LXX, supplied.) Swete's Κενεζεί (1 Kingdoms 27:10), spelled otherwise than Κενεζαῖος: a different form of the name, so its own lemma (#197). Greek Κενεζεί, transliterated by the #182 scheme: Kenezei, the same in the plural."
 
 - lemma: "Κενέρεθ"
   senses:
@@ -3794,6 +3886,14 @@
       plural: "Kitieis"
       gloss: ["Kitieus", "Kitieis"]
       why: "Greek Κιτιεύς (Isaiah 23:12), transliterated by the #182 scheme: Kitieus, plural Kitieis, the Greek plural."
+
+- lemma: "Κίτιος"
+  senses:
+    - sense: name
+      person: true
+      plural: "Kitioi"
+      gloss: ["Kitios", "Kitioi"]
+      why: "(LXX, supplied.) Swete's Κίτιοι (1 Chronicles 1:7), spelled otherwise than Κήτιος: a different form of the name, so its own lemma (#197). Greek Κίτιος, transliterated by the #182 scheme: Kitios, plural Kitioi, the Greek plural."
 
 - lemma: "κίχρημι"
   senses:
@@ -4334,6 +4434,7 @@
       verb: ["make cakes", "made cakes", "made cakes"]
       gloss: ["make cakes", "made cakes", "makes cakes", "making cakes"]
       why: "(LXX, supplied.) To make cakes (κολλύρα) of dough: 2 Kingdoms 13:6, 8. \"Make cakes\" says the verb's noun."
+
 - lemma: "κολοβόκερκος"
   senses:
     - sense: tail-docked
@@ -4630,6 +4731,7 @@
       plural: "Koreitai"
       gloss: ["Koreites", "Koreitai"]
       why: "Greek Κορείτης (1 Chronicles 9:19), transliterated by the #182 scheme: Koreites, plural Koreitai, the Greek plural."
+
 - lemma: "κορέννυμι"
   senses:
     - sense: be-sated
@@ -4769,6 +4871,7 @@
     - sense: wicker-basket
       gloss: ["wicker basket", "wicker baskets"]
       why: "(LXX, supplied.) A wicker basket: καὶ τὰ κρέα ἔθηκεν ἐν τῷ κοφίνῳ (Judges 6:19); Matthew 14:20, the twelve baskets of fragments. \"Wicker basket\" because \"basket\" is κανοῦν's and θῖβις's and \"hamper\" κάρταλλος's."
+
 - lemma: "κράζω"
   senses:
     - sense: shout
@@ -4920,6 +5023,7 @@
     - sense: hanging
       gloss: ["hanging"]
       why: "(LXX, supplied.) Hung up, hanging (κρεμάννυμι \"hang\"); τὰ κρεμαστά, places hung high on the cliffs: καὶ τὰ σπήλαια καὶ τὰ κρεμαστά (Judges 6:2), the refuges Israel made from Midian."
+
 - lemma: "κρημνός"
   senses:
     - sense: cliff
@@ -5622,6 +5726,7 @@
       person: true
       gloss: ["Koreb"]
       why: "Greek Κωρήβ (1 Chronicles 9:19), transliterated by the #182 scheme: Koreb."
+
 - lemma: "Κώς"
   senses:
     - sense: name

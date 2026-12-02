@@ -226,7 +226,7 @@
     - ["Speed", [10, speed, "τάχος"]]
     - ["Michaias", [11, micaiah, "Μιχαίας"]]
     - ["son", 12]
-    - ["of Iemias.", [13, name, "Ἰεμιάς"]]
+    - ["of Iemia.", [13, name, "Ἰεμιά"]]
 
 - verse: 10
   status: draft
@@ -618,7 +618,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Sedekias", [3, name, "Σεδεκίας"]]
+    - ["Sedekiou", [3, name, "Σεδεκιού"]]
     - ["son", 4]
     - ["of Chanaan", [5, chenaanah]]
     - ["approached", 2]
@@ -794,7 +794,7 @@
     - ["the rulers", 5, 6]
     - ["of the chariots", 7, 8]
     - ["saw", 4]
-    - ["Iosaphat", [9, unrendered], [10, name, "Ἰωσαφάτ"]]
+    - ["Iosaphath", [9, unrendered], [10, name, "Ἰωσαφάθ"]]
     - ["king", 11]
     - ["of Ioudas,", 12]
     - ["and", 13]
@@ -809,7 +809,7 @@
     - ["him", 22]
     - ["to battle;", 23]
     - ["and", 24]
-    - ["Iosaphat", [26, name, "Ἰωσαφάτ"]]
+    - ["Iosaphath", [26, name, "Ἰωσαφάθ"]]
     - ["shouted out.", 25]
 
 - verse: 33
@@ -1018,12 +1018,12 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Iosaphat", [2, name, "Ἰωσαφάτ"]]
+    - ["Iosaphath", [2, name, "Ἰωσαφάθ"]]
     - ["son", 3]
     - ["of Asa", [4, name, "Ἀσά"]]
     - ["reigned", 5]
     - ["upon", 6]
-    - ["Ioudas;", 7]
+    - ["Iouda;", [7, name, "Ἰουδά"]]
     - ["in year", 8]
     - ["fourth", [9, fourth, "τέταρτος"]]
     - ["to Achaab", [10, unrendered], [11, name, "Ἀχαάβ"]]
@@ -1032,7 +1032,7 @@
 - verse: 42
   status: draft
   literal:
-    - ["Iosaphat", [1, name, "Ἰωσαφάτ"]]
+    - ["Iosaphath", [1, name, "Ἰωσαφάθ"]]
     - ["[was]"]
     - ["son", 2]
     - ["of thirty", 3]
@@ -1093,7 +1093,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Iosaphat", [3, name, "Ἰωσαφάτ"]]
+    - ["Iosaphath", [3, name, "Ἰωσαφάθ"]]
     - ["made peace", [2, make-peace, "εἰρηνεύω"]]
     - ["with", 4]
     - ["king", 5]
@@ -1105,7 +1105,7 @@
     - ["And", 1]
     - ["the remaining", 2, 3]
     - ["of the words", 4, 5]
-    - ["of Iosaphat", [6, name, "Ἰωσαφάτ"]]
+    - ["of Iosaphath", [6, name, "Ἰωσαφάθ"]]
     - ["and", 7]
     - ["his", 10]
     - ["dominions,", [8, absorbed], [9, dominion, "δυναστεία"]]
@@ -1119,7 +1119,7 @@
     - ["in", 17]
     - ["scroll", 18]
     - ["of words", 19]
-    - ["of Iosaphat?", [20, name, "Ἰωσαφάτ"]]
+    - ["of Iosaphath?", [20, name, "Ἰωσαφάθ"]]
 
 - verse: 50
   status: draft
@@ -1159,7 +1159,7 @@
     - ["in", 10]
     - ["seventeenth", [12, seventeenth, "ἑπτακαιδέκατος"]]
     - ["year", 11]
-    - ["to Iosaphat", [13, name, "Ἰωσαφάτ"]]
+    - ["to Iosaphath", [13, name, "Ἰωσαφάθ"]]
     - ["king", 14]
     - ["of Ioudas;", 15]
     - ["and", 16]

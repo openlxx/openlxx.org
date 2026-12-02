@@ -3,17 +3,20 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "ἆ"
   senses:
     - sense: ah
       gloss: ["Ah"]
       why: "(LXX, supplied.) A cry of alarm or grief, doubled: Ἆ ἆ, κύριέ μου Κύριε (Judges 6:22), Gideon on seeing the angel of the Lord face to face. Kept apart from the vocative particle ὦ."
+
 - lemma: "Ἁανά"
   senses:
     - sense: name
       person: true
       gloss: ["Haana"]
       why: "Greek Ἁανά (1 Chronicles 9:7), transliterated by the #182 scheme: Haana."
+
 - lemma: "ἀάρ"
   senses:
     - sense: aar
@@ -32,6 +35,14 @@
       person: true
       gloss: ["Abadon"]
       why: "Greek Ἀβαδών (1 Chronicles 8:23), transliterated by the #182 scheme: Abadon."
+
+- lemma: "Ἀβαεδόμ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Abaedom"]
+      why: "(LXX, supplied.) Swete's Ἀβαεδόμ (1 Chronicles 15:18), spelled otherwise than Ἀβδοδόμ: a different form of the name, so its own lemma (#197). Greek Ἀβαεδόμ, transliterated by the #182 scheme: Abaedom."
+
 - lemma: "Ἀβαί"
   senses:
     - sense: name
@@ -45,6 +56,7 @@
       person: true
       gloss: ["Abalon"]
       why: "Greek Ἀβαλών (1 Chronicles 8:30), transliterated by the #182 scheme: Abalon."
+
 - lemma: "Ἀβανά"
   senses:
     - sense: name
@@ -70,11 +82,19 @@
       person: true
       gloss: ["Habar"]
       why: "Greek Ἅβαρ (1 Chronicles 8:17), transliterated by the #182 scheme: Habar."
+
 - lemma: "Ἀβαράν"
   senses:
     - sense: name
       gloss: ["Abaran"]
       why: "Greek Ἀβαράν (1 Chronicles 6:74), transliterated by the #182 scheme: Abaran."
+
+- lemma: "Ἀβαρείν"
+  senses:
+    - sense: name
+      plural: "Abarein"
+      gloss: ["Abarein"]
+      why: "(LXX, supplied.) Swete's Ἀβαρείν (Deuteronomy 32:49), spelled otherwise than Ἀβαρείμ: a different form of the name, so its own lemma (#197). Greek Ἀβαρείν, transliterated by the #182 scheme: Abarein, the same in the plural."
 
 - lemma: "ἀβασίλευτος"
   senses:
@@ -109,6 +129,20 @@
       gloss: ["Abachei"]
       why: "Greek Ἀβαχεί (1 Chronicles 7:8), transliterated by the #182 scheme: Abachei."
 
+- lemma: "Ἀββά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Abba"]
+      why: "(LXX, supplied.) Swete's Ἀββά (2 Chronicles 29:1), spelled otherwise than Ἀβού: a different form of the name, so its own lemma (#197). Greek Ἀββά, transliterated by the #182 scheme: Abba."
+
+- lemma: "Ἀβδεδόμ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Abdedom"]
+      why: "(LXX, supplied.) Swete's Ἀβδεδόμ (1 Chronicles 15:21), spelled otherwise than Ἀβδοδόμ: a different form of the name, so its own lemma (#197). Greek Ἀβδεδόμ, transliterated by the #182 scheme: Abdedom."
+
 - lemma: "Ἀβδεήλ"
   senses:
     - sense: name
@@ -122,6 +156,13 @@
       person: true
       gloss: ["Abdei"]
       why: "Greek Ἀβδεί (1 Chronicles 6:44), transliterated by the #182 scheme: Abdei."
+
+- lemma: "Ἀβδειά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Abdeia"]
+      why: "(LXX, supplied.) Swete's Ἀβδειά (1 Chronicles 3:21), an indeclinable form of the name beside the declined Ἀβδείας: a different form of the name, so its own lemma (#197). Greek Ἀβδειά, transliterated by the #182 scheme: Abdeia."
 
 - lemma: "Ἀβδείας"
   senses:
@@ -165,12 +206,30 @@
       gloss: ["Abdodom"]
       why: "Greek Ἀβδοδόμ (1 Chronicles 15:18), transliterated by the #182 scheme: Abdodom."
 
+- lemma: "Ἀβεδδαράμ"
+  senses:
+    - sense: name
+      gloss: ["Abeddaram"]
+      why: "(LXX, supplied.) Swete's Ἀβεδδαράμ (1 Chronicles 13:14), spelled otherwise than Ἀβεδδαρά: a different form of the name, so its own lemma (#197). Greek Ἀβεδδαράμ, transliterated by the #182 scheme: Abeddaram."
+
 - lemma: "Ἀβεί"
   senses:
     - sense: name
       person: true
       gloss: ["Abei"]
       why: "Greek Ἀβεί (3 Kingdoms 2:46h), transliterated by the #182 scheme: Abei."
+
+- lemma: "Ἀβειδά"
+  senses:
+    - sense: name
+      gloss: ["Abeida"]
+      why: "(LXX, supplied.) Swete's Ἀβειδά (1 Chronicles 1:33), spelled otherwise than Ἀβιρά: a different form of the name, so its own lemma (#197). Greek Ἀβειδά, transliterated by the #182 scheme: Abeida."
+
+- lemma: "Ἀβειήρ"
+  senses:
+    - sense: name
+      gloss: ["Abeier"]
+      why: "(LXX, supplied.) Swete's Ἀβειήρ (1 Kingdoms 14:51), spelled otherwise than Ἀβειήλ: a different form of the name, so its own lemma (#197). Greek Ἀβειήρ, transliterated by the #182 scheme: Abeier."
 
 - lemma: "Ἀβειρά"
   senses:
@@ -213,12 +272,20 @@
       gloss: ["Abeisou"]
       why: "Greek Ἀβεισού (1 Chronicles 6:4), transliterated by the #182 scheme: Abeisou."
 
+- lemma: "Ἀβεισοῦε"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Abeisoue"]
+      why: "(LXX, supplied.) Swete's Ἀβεισοῦε (2 Esdras 7:5), spelled otherwise than Ἀβεισού: a different form of the name, so its own lemma (#197). Greek Ἀβεισοῦε, transliterated by the #182 scheme: Abeisoue."
+
 - lemma: "Ἀβεισούρ"
   senses:
     - sense: name
       person: true
       gloss: ["Abeisour"]
       why: "Greek Ἀβεισούρ (1 Chronicles 2:28), transliterated by the #182 scheme: Abeisour."
+
 - lemma: "Ἅβελ"
   senses:
     - sense: name
@@ -346,6 +413,13 @@
       gloss: ["Abenezer"]
       why: "Greek Ἀβενέζερ (1 Kingdoms 4:1), transliterated by the #182 scheme: Abenezer."
 
+- lemma: "Ἀβενήρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Abener"]
+      why: "(LXX, supplied.) Swete's Ἀβενήρ (2 Kingdoms 2:12), an indeclinable form of the name beside the declined Ἀβεννήρ: a different form of the name, so its own lemma (#197). Greek Ἀβενήρ, transliterated by the #182 scheme: Abener."
+
 - lemma: "Ἀβεννήρ"
   senses:
     - sense: name
@@ -369,6 +443,13 @@
       person: true
       gloss: ["Abessalom"]
       why: "Greek Ἀβεσσαλώμ (2 Kingdoms 3:3), transliterated by the #182 scheme: Abessalom."
+
+- lemma: "Ἀβεσσαλών"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Abessalon"]
+      why: "(LXX, supplied.) Swete's Ἀβεσσαλών (2 Kingdoms 13:29), an indeclinable form of the name beside the declined Ἀβεσσαλώμ: a different form of the name, so its own lemma (#197). Greek Ἀβεσσαλών, transliterated by the #182 scheme: Abessalon."
 
 - lemma: "Ἀβθηρά"
   senses:
@@ -403,6 +484,12 @@
       gloss: ["Abiasar"]
       why: "Greek Ἀβιασάρ (Exodus 6:24), transliterated by the #182 scheme: Abiasar."
 
+- lemma: "Ἀβιασάφ"
+  senses:
+    - sense: name
+      gloss: ["Abiasaph"]
+      why: "(LXX, supplied.) Swete's Ἀβιασάφ (1 Chronicles 9:19), spelled otherwise than Ἀβιασάρ: a different form of the name, so its own lemma (#197). Greek Ἀβιασάφ, transliterated by the #182 scheme: Abiasaph."
+
 - lemma: "Ἀβιέζεκ"
   senses:
     - sense: name
@@ -432,6 +519,7 @@
       person: true
       gloss: ["Abiel"]
       why: "Greek Ἀβιήλ (1 Chronicles 11:32), transliterated by the #182 scheme: Abiel."
+
 - lemma: "Ἀβιού"
   senses:
     - sense: name
@@ -451,6 +539,12 @@
       person: true
       gloss: ["Abitob"]
       why: "Greek Ἀβιτώβ (1 Chronicles 8:11), transliterated by the #182 scheme: Abitob."
+
+- lemma: "Ἁβιώρ"
+  senses:
+    - sense: name
+      gloss: ["Habior"]
+      why: "(LXX, supplied.) Swete's Ἁβιώρ (4 Kingdoms 18:11), an indeclinable form of the name beside the declined Ἁβώρ: a different form of the name, so its own lemma (#197). Greek Ἁβιώρ, transliterated by the #182 scheme: Habior."
 
 - lemma: "Ἀβλαά"
   senses:
@@ -696,6 +790,7 @@
       person: true
       gloss: ["Hagarei"]
       why: "Greek Ἁγαρεί (1 Chronicles 11:38), transliterated by the #182 scheme: Hagarei."
+
 - lemma: "ἀγαυρίαμα"
   senses:
     - sense: pride
@@ -714,6 +809,21 @@
       person: true
       gloss: ["Hangaios"]
       why: "Greek Ἁγγαῖος (2 Esdras 5:1), transliterated by the #182 scheme: Hangaios."
+
+- lemma: "Ἁγγαρηνός"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Hangarenoi"
+      gloss: ["Hangarenos", "Hangarenoi"]
+      why: "(LXX, supplied.) Swete's Ἁγγαρηνοί (Psalms 82:7), spelled otherwise than Ἁγαρηνός: a different form of the name, so its own lemma (#197). Greek Ἁγγαρηνός, transliterated by the #182 scheme: Hangarenos, plural Hangarenoi, the Greek plural."
+
+- lemma: "Ἁγγεί"
+  senses:
+    - sense: name
+      gloss: ["Hangei"]
+      why: "(LXX, supplied.) Swete's Ἁγγεί (Numbers 26:15), spelled otherwise than Ἁγγείς: a different form of the name, so its own lemma (#197). Greek Ἁγγεί, transliterated by the #182 scheme: Hangei."
 
 - lemma: "Ἁγγείθ"
   senses:
@@ -1152,6 +1262,7 @@
       person: true
       gloss: ["Adad"]
       why: "Greek Ἀδάδ (1 Chronicles 8:30), transliterated by the #182 scheme: Adad."
+
 - lemma: "Ἀδαί"
   senses:
     - sense: name
@@ -1165,6 +1276,7 @@
       person: true
       gloss: ["Adaia"]
       why: "Greek Ἀδαιά (1 Chronicles 9:12), transliterated by the #182 scheme: Adaia."
+
 - lemma: "Ἀδαλλαί"
   senses:
     - sense: name
@@ -1227,6 +1339,7 @@
     - sense: name
       gloss: ["Hadasan"]
       why: "Greek Ἁδασάν (Joshua 15:37), transliterated by the #182 scheme: Hadasan."
+
 - lemma: "Ἁδασάν (II)"
   senses:
     - sense: name
@@ -1234,11 +1347,30 @@
       gloss: ["Hadasan"]
       why: "Greek Ἁδασάν (II) (2 Esdras 17:54), transliterated by the #182 scheme: Hadasan."
 
+- lemma: "Ἁδδά"
+  senses:
+    - sense: name
+      gloss: ["Hadda"]
+      why: "(LXX, supplied.) Swete's Ἁδδά (1 Chronicles 1:51), spelled otherwise than Ἁδάδ: a different form of the name, so its own lemma (#197). Greek Ἁδδά, transliterated by the #182 scheme: Hadda."
+
 - lemma: "Ἀδδαμείν"
   senses:
     - sense: name
       gloss: ["Addamein"]
       why: "Greek Ἀδδαμείν (Joshua 15:7), transliterated by the #182 scheme: Addamein."
+
+- lemma: "Ἀδδεί"
+  senses:
+    - sense: name
+      gloss: ["Addei"]
+      why: "(LXX, supplied.) Swete's Ἀδδεί (Numbers 26:16), spelled otherwise than Ἀηδίς: a different form of the name, so its own lemma (#197). Greek Ἀδδεί, transliterated by the #182 scheme: Addei."
+
+- lemma: "Ἀδδώ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Addo"]
+      why: "(LXX, supplied.) Swete's Ἀδδώ (Zechariah 1:1), spelled otherwise than Ἀδώ: a different form of the name, so its own lemma (#197). Greek Ἀδδώ, transliterated by the #182 scheme: Addo."
 
 - lemma: "Ἄδεβ"
   senses:
@@ -1368,6 +1500,7 @@
     - sense: name
       gloss: ["Hadi"]
       why: "Greek Ἁδί (1 Chronicles 11:27), transliterated by the #182 scheme: Hadi."
+
 - lemma: "Ἁδιά"
   senses:
     - sense: name
@@ -1392,6 +1525,7 @@
       person: true
       gloss: ["Adiel"]
       why: "Greek Ἀδιήλ (1 Chronicles 9:12), transliterated by the #182 scheme: Adiel."
+
 - lemma: "ἀδικέω"
   senses:
     - sense: wrong
@@ -1470,6 +1604,12 @@
       gloss: ["Hadraazar"]
       why: "Greek Ἁδραάζαρ (2 Kingdoms 8:3), transliterated by the #182 scheme: Hadraazar."
 
+- lemma: "Ἁδράζαρ"
+  senses:
+    - sense: name
+      gloss: ["Hadrazar"]
+      why: "(LXX, supplied.) Swete's Ἁδράζαρ (3 Kingdoms 11:23), spelled otherwise than Ἁδραάζαρ: a different form of the name, so its own lemma (#197). Greek Ἁδράζαρ, transliterated by the #182 scheme: Hadrazar."
+
 - lemma: "Ἀδραμέλεχ"
   senses:
     - sense: name
@@ -1532,12 +1672,32 @@
       gloss: ["Adonai"]
       why: "Greek Ἀδωναί (Judges 13:8), transliterated by the #182 scheme: Adonai."
 
+- lemma: "Ἀδωναῖος"
+  senses:
+    - sense: name
+      gloss: ["Adonaios"]
+      why: "(LXX, supplied.) Swete's Ἀδωναῖε (Judges 13:8), spelled otherwise than Ἀδωναί: a different form of the name, so its own lemma (#197). Greek Ἀδωναῖος, transliterated by the #182 scheme: Adonaios."
+
+- lemma: "Ἀδωνειά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Adoneia"]
+      why: "(LXX, supplied.) Swete's Ἀδωνειά (3 Kingdoms 2:21), an indeclinable form of the name beside the declined Ἀδωνείας: a different form of the name, so its own lemma (#197). Greek Ἀδωνειά, transliterated by the #182 scheme: Adoneia."
+
 - lemma: "Ἀδωνείας"
   senses:
     - sense: name
       person: true
       gloss: ["Adoneias"]
       why: "Greek Ἀδωνείας (3 Kingdoms 1:5), transliterated by the #182 scheme: Adoneias."
+
+- lemma: "Ἀδωνειού"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Adoneiou"]
+      why: "(LXX, supplied.) Swete's Ἀδωνειού (3 Kingdoms 1:7), an indeclinable form of the name beside the declined Ἀδωνείας: a different form of the name, so its own lemma (#197). Greek Ἀδωνειού, transliterated by the #182 scheme: Adoneiou."
 
 - lemma: "Ἀδωνειράμ"
   senses:
@@ -1604,6 +1764,12 @@
       gloss: ["everflowing"]
       why: "(LXX, supplied.) Ever-flowing, and so everlasting (Genesis 49:26 θινῶν ἀενάων, \"of everflowing mounds\"). \"Everflowing\" keeps it apart from αἰώνιος and ἀΐδιος."
 
+- lemma: "Ἀενδώρ"
+  senses:
+    - sense: name
+      gloss: ["Aendor"]
+      why: "(LXX, supplied.) Swete's Ἀενδώρ (Psalms 82:11), spelled otherwise than Ἀελδώρ: a different form of the name, so its own lemma (#197). Greek Ἀενδώρ, transliterated by the #182 scheme: Aendor."
+
 - lemma: "Ἀέρ"
   senses:
     - sense: name
@@ -1636,6 +1802,7 @@
       person: true
       gloss: ["Azababia"]
       why: "Greek Ἀζαβαβιά (1 Chronicles 8:15), transliterated by the #182 scheme: Azababia."
+
 - lemma: "Ἀζαβούχ"
   senses:
     - sense: name
@@ -1649,6 +1816,7 @@
       person: true
       gloss: ["Azaeba"]
       why: "Greek Ἀζαεβά (3 Kingdoms 22:42), transliterated by the #182 scheme: Azaeba."
+
 - lemma: "Ἀζαείμ"
   senses:
     - sense: name
@@ -1661,12 +1829,14 @@
       person: true
       gloss: ["Hazael"]
       why: "Greek Ἁζαήλ (3 Kingdoms 19:15), transliterated by the #182 scheme: Hazael."
+
 - lemma: "Ἁζακεί"
   senses:
     - sense: name
       person: true
       gloss: ["Hazakei"]
       why: "Greek Ἁζακεί (1 Chronicles 8:17), transliterated by the #182 scheme: Hazakei."
+
 - lemma: "Ἀζαί"
   senses:
     - sense: name
@@ -1687,6 +1857,20 @@
       person: true
       gloss: ["Azarael"]
       why: "Greek Ἀζαραήλ (1 Chronicles 25:4), transliterated by the #182 scheme: Azarael."
+
+- lemma: "Ἀζαρεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Azarei"]
+      why: "(LXX, supplied.) Swete's Ἀζαρεί (3 Kingdoms 4:2), spelled otherwise than Ἀζαριού: a different form of the name, so its own lemma (#197). Greek Ἀζαρεί, transliterated by the #182 scheme: Azarei."
+
+- lemma: "Ἀζαριά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Azaria"]
+      why: "(LXX, supplied.) Swete's Ἀζαριά (1 Chronicles 2:39), an indeclinable form of the name beside the declined Ἀζαρίας: a different form of the name, so its own lemma (#197). Greek Ἀζαριά, transliterated by the #182 scheme: Azaria."
 
 - lemma: "Ἀζαρίας"
   senses:
@@ -1718,6 +1902,13 @@
       person: true
       gloss: ["Aza"]
       why: "Greek Ἀζά (1 Chronicles 12:9), transliterated by the #182 scheme: Aza."
+
+- lemma: "Ἀζβών"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Azbon"]
+      why: "(LXX, supplied.) Swete's Ἀζβών (1 Chronicles 11:33), an indeclinable form of the name beside the declined Ἀσβώθ: a different form of the name, so its own lemma (#197). Greek Ἀζβών, transliterated by the #182 scheme: Azbon."
 
 - lemma: "Ἀζέδ"
   senses:
@@ -1765,11 +1956,24 @@
       gloss: ["Azer"]
       why: "Greek Ἀζήρ (1 Chronicles 4:4), transliterated by the #182 scheme: Azer."
 
+- lemma: "Ἀζιήλ"
+  senses:
+    - sense: name
+      gloss: ["Aziel"]
+      why: "(LXX, supplied.) Swete's Ἀζιήλ (Leviticus 10:4), spelled otherwise than Ὀζειήλ: a different form of the name, so its own lemma (#197). Greek Ἀζιήλ, transliterated by the #182 scheme: Aziel."
+
 - lemma: "Ἀζόβ"
   senses:
     - sense: name
       gloss: ["Azob"]
       why: "Greek Ἀζόβ (1 Kingdoms 7:14), transliterated by the #182 scheme: Azob."
+
+- lemma: "Ἀζουβά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Azouba"]
+      why: "(LXX, supplied.) Swete's Ἀζουβά (2 Chronicles 20:31), spelled otherwise than Ἀζαεβά: a different form of the name, so its own lemma (#197). Greek Ἀζουβά, transliterated by the #182 scheme: Azouba."
 
 - lemma: "Ἄζουρ"
   senses:
@@ -1791,6 +1995,7 @@
       person: true
       gloss: ["Azobai"]
       why: "Greek Ἀζωβαί (1 Chronicles 11:37), transliterated by the #182 scheme: Azobai."
+
 - lemma: "Ἀζώρ"
   senses:
     - sense: name
@@ -1900,12 +2105,14 @@
       person: true
       gloss: ["Athein"]
       why: "Greek Ἀθείν (1 Chronicles 8:25), transliterated by the #182 scheme: Athein."
+
 - lemma: "Ἁθεί"
   senses:
     - sense: name
       gentilic: true
       gloss: ["Hathei"]
       why: "Greek Ἁθεί (1 Chronicles 11:29), transliterated by the #182 scheme: Hathei."
+
 - lemma: "Ἀθελεί"
   senses:
     - sense: name
@@ -2093,6 +2300,12 @@
       gloss: ["Aizel"]
       why: "Greek Αἰζήλ (Genesis 10:27), transliterated by the #182 scheme: Aizel."
 
+- lemma: "Ἀίθ"
+  senses:
+    - sense: name
+      gloss: ["Aith"]
+      why: "(LXX, supplied.) Swete's Ἀίθ (1 Chronicles 1:40), spelled otherwise than Ἀιέ: a different form of the name, so its own lemma (#197). Greek Ἀίθ, transliterated by the #182 scheme: Aith."
+
 - lemma: "Αἰθαλείμ"
   senses:
     - sense: name
@@ -2100,6 +2313,7 @@
       person: true
       gloss: ["Aithaleim"]
       why: "Greek Αἰθαλείμ (1 Chronicles 2:53), transliterated by the #182 scheme: Aithaleim."
+
 - lemma: "αἰθάλη"
   senses:
     - sense: soot
@@ -2112,6 +2326,7 @@
       person: true
       gloss: ["Aitham"]
       why: "Greek Αἰθάμ (1 Chronicles 2:6), transliterated by the #182 scheme: Aitham."
+
 - lemma: "Αἰθαμείν"
   senses:
     - sense: name
@@ -2305,6 +2520,7 @@
       person: true
       gloss: ["Aimam"]
       why: "Greek Αἰμάμ (1 Chronicles 9:17), transliterated by the #182 scheme: Aimam."
+
 - lemma: "Αἱμάν"
   senses:
     - sense: name
@@ -2314,6 +2530,13 @@
       person: true
       gloss: ["Haiman"]
       why: "Greek Αἱμάν (1 Chronicles 6:33), transliterated by the #182 scheme: Haiman."
+
+- lemma: "Αἱμανεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Haimanei"]
+      why: "(LXX, supplied.) Swete's Αἱμανεί (1 Chronicles 25:4), an indeclinable form of the name beside the declined Αἱμάν: a different form of the name, so its own lemma (#197). Greek Αἱμανεί, transliterated by the #182 scheme: Haimanei."
 
 - lemma: "Αἰμαρέκ"
   senses:
@@ -2470,6 +2693,7 @@
       person: true
       gloss: ["Airei"]
       why: "Greek Αἰρεί (1 Chronicles 11:31), transliterated by the #182 scheme: Airei."
+
 - lemma: "Αἰρέμ"
   senses:
     - sense: name
@@ -2661,6 +2885,7 @@
       verb: ["take captive", "took captive", "taken captive"]
       gloss: ["take captive", "took captive", "taken captive", "takes captive", "taking captive"]
       why: "(LXX, supplied.) To make a prisoner of war, take captive: ἀνάστα, Βαράκ, καὶ αἰχμαλώτισον αἰχμαλωσίαν σου (Judges 5:12), \"take captive your captivity\"; Luke 21:24; 2 Corinthians 10:5. The verb of αἰχμαλωσία \"captivity\"."
+
 - lemma: "αἰχμαλωτίς"
   senses:
     - sense: captive
@@ -2680,6 +2905,7 @@
       person: true
       gloss: ["Aio"]
       why: "Greek Αἰώ (1 Chronicles 2:52), transliterated by the #182 scheme: Aio."
+
 - lemma: "αἰών"
   senses:
     - sense: age
@@ -2967,11 +3193,26 @@
       person: true
       gloss: ["Akor"]
       why: "Greek Ἄκορ (1 Chronicles 2:27), transliterated by the #182 scheme: Akor."
+
 - lemma: "ἄκοσμος"
   senses:
     - sense: unbecoming
       gloss: ["unbecoming"]
       why: "(LXX, supplied.) Without order or seemliness (ἀ- + κόσμος): οὕτως ἄκοσμον δίκαιον πεπτωκέναι ἐνώπιον ἀσεβοῦς (Proverbs 25:26). \"Unbecoming\" because ἀσχήμων has \"unseemly\" and ἀκαταστασία \"disorder\"."
+
+- lemma: "Ἀκού"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Akou"]
+      why: "(LXX, supplied.) Swete's Ἀκού (2 Esdras 17:45), spelled otherwise than Ἀκούμ: a different form of the name, so its own lemma (#197). Greek Ἀκού, transliterated by the #182 scheme: Akou."
+
+- lemma: "Ἀκούβ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Akoub"]
+      why: "(LXX, supplied.) Swete's Ἀκούβ (2 Esdras 21:19), spelled otherwise than Ἀκούμ: a different form of the name, so its own lemma (#197). Greek Ἀκούβ, transliterated by the #182 scheme: Akoub."
 
 - lemma: "Ἀκούμ"
   senses:
@@ -2979,6 +3220,14 @@
       person: true
       gloss: ["Akoum"]
       why: "Greek Ἀκούμ (1 Chronicles 9:17), transliterated by the #182 scheme: Akoum."
+
+- lemma: "Ἁκούς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hakous"]
+      why: "(LXX, supplied.) Swete's Ἁκούς (2 Esdras 2:61), spelled otherwise than Κώς: a different form of the name, so its own lemma (#197). Greek Ἁκούς, transliterated by the #182 scheme: Hakous."
+
 - lemma: "ἀκουστός"
   senses:
     - sense: audible
@@ -3152,11 +3401,32 @@
       gloss: ["Akcho"]
       why: "Greek Ἀκχώ (Judges 1:31), transliterated by the #182 scheme: Akcho."
 
+- lemma: "Ἁκώβ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hakob"]
+      why: "(LXX, supplied.) Swete's Ἁκώβ (2 Esdras 13:21), spelled otherwise than Κώς: a different form of the name, so its own lemma (#197). Greek Ἁκώβ, transliterated by the #182 scheme: Hakob."
+
 - lemma: "ἄκων"
   senses:
     - sense: unwilling
       gloss: ["unwilling"]
       why: "(LXX form supplied.) Against one's will, unintending: εἴ τι ἄκων παρέβην (Job 14:17), if I transgressed anything unwilling; 1 Corinthians 9:17 εἰ δὲ ἄκων. The opposite of ἑκών."
+
+- lemma: "Ἁκώς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hakos"]
+      why: "(LXX, supplied.) Swete's Ἁκώς (2 Esdras 13:4), spelled otherwise than Κώς: a different form of the name, so its own lemma (#197). Greek Ἁκώς, transliterated by the #182 scheme: Hakos."
+
+- lemma: "Ἀλά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ala"]
+      why: "(LXX, supplied.) Swete's Ἀλά (1 Chronicles 3:3), spelled otherwise than Αἰγάλ: a different form of the name, so its own lemma (#197). Greek Ἀλά, transliterated by the #182 scheme: Ala."
 
 - lemma: "ἀλάβαστρος"
   senses:
@@ -3227,6 +3497,13 @@
     - sense: salt
       gloss: ["salt"]
       why: "Salt, the neuter noun of the New Testament (Matthew 5:13; Mark 9:50), the later form of ἅλς: Leviticus 2:13 ends προσοίσετε Κυρίῳ τῷ θεῷ ὑμῶν ἅλας after ἁλί and ἅλα of ἅλς in the same verse. It shares \"salt\" with ἅλς, unavoidably: they are one word in two declensions."
+
+- lemma: "Ἀλγαθφελλασάρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Algathphellasar"]
+      why: "(LXX, supplied.) Swete's Ἀλγαθφελλασάρ (4 Kingdoms 15:29), spelled otherwise than Θαλγαθφελλασάρ: a different form of the name, so its own lemma (#197). Greek Ἀλγαθφελλασάρ, transliterated by the #182 scheme: Algathphellasar."
 
 - lemma: "ἀλγέω"
   senses:
@@ -3687,6 +3964,13 @@
       gloss: ["Aloum"]
       why: "Greek Ἀλούμ (2 Esdras 10:29), transliterated by the #182 scheme: Aloum."
 
+- lemma: "Ἀλσάλαδ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Alsalad"]
+      why: "(LXX, supplied.) Swete's Ἀλσάλαδ (1 Chronicles 2:30), spelled otherwise than Σάλαδ: a different form of the name, so its own lemma (#197). Greek Ἀλσάλαδ, transliterated by the #182 scheme: Alsalad."
+
 - lemma: "ἀλσώδης"
   senses:
     - sense: leafy
@@ -4032,6 +4316,13 @@
       gloss: ["Amaseia"]
       why: "Greek Ἀμασειά (1 Chronicles 4:34), transliterated by the #182 scheme: Amaseia."
 
+- lemma: "Ἀμασείας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Amaseias"]
+      why: "(LXX, supplied.) Swete's Ἀμασείας, Ἀμασίας, Ἀμασείαν, Ἀμασείου, Ἀμασίαν (1 Chronicles 3:12), spelled otherwise than Ἀμεσσεί, Ἀμεσσείας: a different form of the name, so its own lemma (#197). Greek Ἀμασείας, transliterated by the #182 scheme: Amaseias."
+
 - lemma: "ἁμασενείθ"
   senses:
     - sense: hamasenith
@@ -4108,6 +4399,12 @@
     - sense: name
       gloss: ["Ambram"]
       why: "Greek Ἀμβράμ (Exodus 6:18), transliterated by the #182 scheme: Ambram."
+
+- lemma: "Ἀμβράν"
+  senses:
+    - sense: name
+      gloss: ["Ambran"]
+      why: "(LXX, supplied.) Swete's Ἀμβράν (Exodus 6:20), spelled otherwise than Ἀμβράμ: a different form of the name, so its own lemma (#197). Greek Ἀμβράν, transliterated by the #182 scheme: Ambran."
 
 - lemma: "Ἀμβρεί"
   senses:
@@ -4224,6 +4521,41 @@
       gloss: ["Ameramos"]
       why: "Greek Ἀμεραμώς (2 Esdras 20:5), transliterated by the #182 scheme: Ameramos."
 
+- lemma: "Ἀμεσουλά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Amesoula"]
+      why: "(LXX, supplied.) Swete's Ἀμεσουλά (2 Esdras 21:7), spelled otherwise than Μοολλάμ: a different form of the name, so its own lemma (#197). Greek Ἀμεσουλά, transliterated by the #182 scheme: Amesoula."
+
+- lemma: "Ἀμεσσά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Amessa"]
+      why: "(LXX, supplied.) Swete's Ἀμεσσά (3 Kingdoms 2:32), an indeclinable form of the name beside the declined Ἀμεσσεί: a different form of the name, so its own lemma (#197). Greek Ἀμεσσά, transliterated by the #182 scheme: Amessa."
+
+- lemma: "Ἀμεσσάβ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Amessab"]
+      why: "(LXX, supplied.) Swete's Ἀμεσσάβ (1 Chronicles 2:17), an indeclinable form of the name beside the declined Ἀμεσσεί: a different form of the name, so its own lemma (#197). Greek Ἀμεσσάβ, transliterated by the #182 scheme: Amessab."
+
+- lemma: "Ἀμεσσαεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Amessaei"]
+      why: "(LXX, supplied.) Swete's Ἀμεσσαεί (2 Kingdoms 19:13), an indeclinable form of the name beside the declined Ἀμεσσεί: a different form of the name, so its own lemma (#197). Greek Ἀμεσσαεί, transliterated by the #182 scheme: Amessaei."
+
+- lemma: "Ἀμεσσαιά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Amessaia"]
+      why: "(LXX, supplied.) Swete's Ἀμεσσαιά (3 Kingdoms 2:5), an indeclinable form of the name beside the declined Ἀμεσσεί: a different form of the name, so its own lemma (#197). Greek Ἀμεσσαιά, transliterated by the #182 scheme: Amessaia."
+
 - lemma: "Ἀμεσσεί"
   senses:
     - sense: name
@@ -4282,6 +4614,12 @@
       gloss: ["Amiel"]
       why: "Greek Ἀμιήλ (Joshua 19:26), transliterated by the #182 scheme: Amiel."
 
+- lemma: "Ἀμιουείδ"
+  senses:
+    - sense: name
+      gloss: ["Amioueid"]
+      why: "(LXX, supplied.) Swete's Ἀμιουείδ (1 Chronicles 7:26), spelled otherwise than Ἐμιούδ: a different form of the name, so its own lemma (#197). Greek Ἀμιουείδ, transliterated by the #182 scheme: Amioueid."
+
 - lemma: "ἀμισθί"
   senses:
     - sense: without-wages
@@ -4311,6 +4649,7 @@
       gentilic: true
       gloss: ["Ammonei"]
       why: "Greek Ἀμμωνεί (1 Chronicles 11:39), transliterated by the #182 scheme: Ammonei."
+
 - lemma: "Ἀμνάν"
   senses:
     - sense: name
@@ -4356,11 +4695,36 @@
       gloss: ["Hamoreia"]
       why: "Greek Ἁμορειά (2 Chronicles 3:1), transliterated by the #182 scheme: Hamoreia."
 
+- lemma: "Ἀμορίας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Amorias"]
+      why: "(LXX, supplied.) Swete's Ἀμορίου (Zephaniah 1:1), spelled otherwise than Ἀμαρίας: a different form of the name, so its own lemma (#197). Greek Ἀμορίας, transliterated by the #182 scheme: Amorias."
+
+- lemma: "Ἄμορις"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Amoris"
+      gloss: ["Amoris"]
+      why: "(LXX, supplied.) Swete's Ἄμορις (Genesis 14:13), spelled otherwise than Ἀμορραῖος: a different form of the name, so its own lemma (#197). Greek Ἄμορις, transliterated by the #182 scheme: Amoris, the same in the plural."
+
 - lemma: "ἀμορίτης"
   senses:
     - sense: honey-cake
       gloss: ["honey cake", "honey cakes"]
       why: "(LXX, supplied.) A kind of cake given with a loaf to every Israelite when the ark came in: ἄρτον ἕνα ἀρτοκοπικὸν καὶ ἀμορείτην (1 Chronicles 16:3; Swete's ει for ι). The word is rare; taken as a sweet cake made with honey, but the exact kind is uncertain. For the owner."
+
+- lemma: "Ἀμορρεί"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Amorrei"
+      gloss: ["Amorrei"]
+      why: "(LXX, supplied.) Swete's Ἀμορρεί (Judges 10:8), an indeclinable form of the name beside the declined Ἀμορραῖος: a different form of the name, so its own lemma (#197). Greek Ἀμορρεί, transliterated by the #182 scheme: Amorrei, the same in the plural."
 
 - lemma: "ἄμπελος"
   senses:
@@ -4427,6 +4791,12 @@
       gloss: ["Amorraios", "Amorraioi"]
       why: "Greek Ἀμορραῖος (Genesis 10:16), transliterated by the #182 scheme: Amorraios, plural Amorraioi, the Greek plural."
 
+- lemma: "Ἀμράμ"
+  senses:
+    - sense: name
+      gloss: ["Amram"]
+      why: "(LXX, supplied.) Swete's Ἀμράμ (Numbers 3:19), spelled otherwise than Ἀμβράμ: a different form of the name, so its own lemma (#197). Greek Ἀμράμ, transliterated by the #182 scheme: Amram."
+
 - lemma: "Ἀμραμείς"
   senses:
     - sense: name
@@ -4442,6 +4812,7 @@
       person: true
       gloss: ["Amrei"]
       why: "Greek Ἀμρεί (1 Chronicles 9:4), transliterated by the #182 scheme: Amrei."
+
 - lemma: "Ἀμσού"
   senses:
     - sense: name
@@ -4473,6 +4844,12 @@
       verb: ["ward off", "warded off", "warded off"]
       gloss: ["ward off", "warded off", "wards off", "warding off"]
       why: "To keep off; middle, to defend oneself against, ward off: ὅπως τοὺς ... ἐπιθεμένους αὐτοῖς ἀμύνωνται (Esther E:20); Acts 7:24 ἠμύνατο. \"Ward off\" keeps it apart from βοηθέω \"help\"."
+
+- lemma: "Ἁμφείν"
+  senses:
+    - sense: name
+      gloss: ["Hamphein"]
+      why: "(LXX, supplied.) Swete's Ἁμφείν (1 Chronicles 7:15), spelled otherwise than Ὀφιμίν: a different form of the name, so its own lemma (#197). Greek Ἁμφείν, transliterated by the #182 scheme: Hamphein."
 
 - lemma: "ἀμφίασις"
   senses:
@@ -4628,6 +5005,13 @@
     - sense: go-up
       gloss: ["go up", "goes up", "going up", "went up", "gone up"]
       why: "(Supplied in Genesis 2:6, where the form is LXX-only.) To go up, ascend. \"Go up\" covers both a spring rising (Genesis 2:6) and going up to Jerusalem (Mark 10:33)."
+
+- lemma: "Ἀναβαλλάτ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Anaballat"]
+      why: "(LXX, supplied.) Swete's Ἀναβαλλάτ (2 Esdras 14:1), spelled otherwise than Σαναβαλλάτ: a different form of the name, so its own lemma (#197). Greek Ἀναβαλλάτ, transliterated by the #182 scheme: Anaballat."
 
 - lemma: "ἀναβάλλω"
   senses:
@@ -4874,6 +5258,7 @@
       gentilic: true
       gloss: ["Anathothei"]
       why: "Greek Ἀναθωθεί (1 Chronicles 11:28), transliterated by the #182 scheme: Anathothei."
+
 - lemma: "Ἀναιδειά"
   senses:
     - sense: name
@@ -5076,6 +5461,13 @@
       gloss: ["Hanameel"]
       why: "Greek Ἁναμεήλ (Jeremiah 31:38), transliterated by the #182 scheme: Hanameel."
 
+- lemma: "Ἁναμεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hanamei"]
+      why: "(LXX, supplied.) Swete's Ἁναμεί (2 Chronicles 16:7), spelled otherwise than Ἁνανεί: a different form of the name, so its own lemma (#197). Greek Ἁναμεί, transliterated by the #182 scheme: Hanamei."
+
 - lemma: "ἀναμένω"
   senses:
     - sense: bide
@@ -5120,6 +5512,7 @@
       person: true
       gloss: ["Hanan"]
       why: "Greek Ἁνάν (1 Chronicles 8:23), transliterated by the #182 scheme: Hanan."
+
 - lemma: "Ἁνανεήλ"
   senses:
     - sense: name
@@ -5166,6 +5559,7 @@
       person: true
       gloss: ["Hananias"]
       why: "Greek Ἁνανίας (1 Chronicles 3:19), transliterated by the #182 scheme: Hananias."
+
 - lemma: "ἀναντλέω"
   senses:
     - sense: drain
@@ -6397,6 +6791,7 @@
       person: true
       gloss: ["Anothaith"]
       why: "Greek Ἀνωθαίθ (1 Chronicles 8:24), transliterated by the #182 scheme: Anothaith."
+
 - lemma: "Ἀνωθείτης"
   senses:
     - sense: name
@@ -7268,6 +7663,7 @@
     - sense: unveiling
       gloss: ["unveiling", "unveilings"]
       why: "(LXX, supplied.) A thing uncovered, a disclosure, the noun of ἀποκαλύπτω: Ἀπεκαλύφθη ἀποκάλυμμα ἐν Ἰσραήλ (Judges 5:2). \"Unveiling\" because \"uncovering\" is already a form of ἀποκαλύπτω \"uncover\" in the same clause."
+
 - lemma: "ἀποκαλύπτω"
   senses:
     - sense: uncover
@@ -7573,6 +7969,7 @@
       verb: ["wash away", "washed away", "washed away"]
       gloss: ["wash away", "washed away", "washes away", "washing away"]
       why: "To wash off, wash away (Matthew 27:24, Pilate ἀπενίψατο τὰς χεῖρας): ἀπένιψαν τὸ αἷμα ἐπὶ τὴν κρήνην Σαμαρείας (3 Kingdoms 22:38), the blood washed from Ahab's chariot. \"Wash away\" because ἀποπλύνω has \"wash off\" and νίπτω \"wash\". (LXX form supplied.)"
+
 - lemma: "ἀποξενόω"
   senses:
     - sense: banish
@@ -8140,6 +8537,19 @@
       gloss: ["unfired"]
       why: "(LXX, supplied.) Not touched by fire (ἀ- + πῦρ): τὸ χρυσίον τὸ ἄπυρον (Isaiah 13:12), gold not yet put through the furnace. \"Unfired\" keeps the Greek's picture."
 
+- lemma: "Ἁπφείν"
+  senses:
+    - sense: name
+      gloss: ["Happhein"]
+      why: "(LXX, supplied.) Swete's Ἁπφείν (1 Chronicles 7:12), spelled otherwise than Ὀφιμίν: a different form of the name, so its own lemma (#197). Greek Ἁπφείν, transliterated by the #182 scheme: Happhein."
+
+- lemma: "Ἀπωβώχ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Apoboch"]
+      why: "(LXX, supplied.) Swete's Ἀπωβώχ (2 Esdras 21:11), spelled otherwise than Ἀχειτώβ: a different form of the name, so its own lemma (#197). Greek Ἀπωβώχ, transliterated by the #182 scheme: Apoboch."
+
 - lemma: "ἀπωθέω"
   senses:
     - sense: thrust-away
@@ -8257,12 +8667,19 @@
       person: true
       gloss: ["Araia"]
       why: "Greek Ἀραιά (1 Chronicles 2:25), transliterated by the #182 scheme: Araia."
+
 - lemma: "Ἀραίας"
   senses:
     - sense: name
       person: true
       gloss: ["Araias"]
       why: "Greek Ἀραίας (2 Esdras 2:2), transliterated by the #182 scheme: Araias."
+
+- lemma: "Ἁραμά"
+  senses:
+    - sense: name
+      gloss: ["Harama"]
+      why: "(LXX, supplied.) Swete's Ἁραμά (2 Esdras 17:30), spelled otherwise than Ῥαμά: a different form of the name, so its own lemma (#197). Greek Ἁραμά, transliterated by the #182 scheme: Harama."
 
 - lemma: "Ἀραμιείν"
   senses:
@@ -8334,6 +8751,7 @@
       gentilic: true
       gloss: ["Hararei"]
       why: "Greek Ἁραρεί (1 Chronicles 11:35), transliterated by the #182 scheme: Hararei."
+
 - lemma: "Ἀραρεί"
   senses:
     - sense: name
@@ -8341,6 +8759,13 @@
       person: true
       gloss: ["Ararei"]
       why: "Greek Ἀραρεί (1 Chronicles 11:44), transliterated by the #182 scheme: Ararei."
+
+- lemma: "Ἀραχεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Arachei"]
+      why: "(LXX, supplied.) Swete's Ἀραχεί, Ἁραχεί (1 Chronicles 11:34), spelled otherwise than Ἀρχί: a different form of the name, so its own lemma (#197). Greek Ἀραχεί, transliterated by the #182 scheme: Arachei."
 
 - lemma: "ἀράχνη"
   senses:
@@ -8363,12 +8788,14 @@
       person: true
       gloss: ["Arbaal"]
       why: "Greek Ἀρβάαλ (Judges 6:32), transliterated by the #182 scheme: Arbaal."
+
 - lemma: "Ἀρβεσεέρ"
   senses:
     - sense: name
       person: true
       gloss: ["Arbeseer"]
       why: "Greek Ἀρβεσεέρ (Zechariah 7:2), transliterated by the #182 scheme: Arbeseer."
+
 - lemma: "Ἀρβόκ"
   senses:
     - sense: name
@@ -8426,6 +8853,7 @@
       person: true
       gloss: ["Argathieim"]
       why: "Greek Ἀργαθιείμ (1 Chronicles 2:55), transliterated by the #182 scheme: Argathieim."
+
 - lemma: "ἀργέω"
   senses:
     - sense: stand-idle
@@ -8538,6 +8966,13 @@
       gloss: ["Hareim"]
       why: "Greek Ἁρείμ (Joshua 19:38), transliterated by the #182 scheme: Hareim."
 
+- lemma: "Ἀρειμούθ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Areimouth"]
+      why: "(LXX, supplied.) Swete's Ἀρειμούθ (1 Chronicles 12:5), spelled otherwise than Ἀρειμώθ: a different form of the name, so its own lemma (#197). Greek Ἀρειμούθ, transliterated by the #182 scheme: Areimouth."
+
 - lemma: "Ἀρειμώθ"
   senses:
     - sense: name
@@ -8622,6 +9057,20 @@
       gloss: ["Haresa"]
       why: "Greek Ἁρησά (2 Esdras 2:52), transliterated by the #182 scheme: Haresa."
 
+- lemma: "Ἀρθασεσθά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Arthasestha"]
+      why: "(LXX, supplied.) Swete's Ἀρθασεσθά (2 Esdras 7:1), an indeclinable form of the name beside the declined Ἀρταξέρξης: a different form of the name, so its own lemma (#197). Greek Ἀρθασεσθά, transliterated by the #182 scheme: Arthasestha."
+
+- lemma: "Ἀρθασθά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Arthastha"]
+      why: "(LXX, supplied.) Swete's Ἀρθασθά (2 Esdras 8:1), an indeclinable form of the name beside the declined Ἀρταξέρξης: a different form of the name, so its own lemma (#197). Greek Ἀρθασθά, transliterated by the #182 scheme: Arthastha."
+
 - lemma: "ἄρθρον"
   senses:
     - sense: joint
@@ -8696,6 +9145,12 @@
     - sense: arioth
       gloss: ["arioth"]
       why: "(LXX, supplied.) A Hebrew word the Greek keeps in its own letters, lowercase in Swete: one of the sons of the prophets went out εἰς τὸν ἀγρὸν συνλέξαι ἀριώθ (4 Kingdoms 4:39), the Hebrew oroth, herbs. Indeclinable. Transliterated, as for σαφφώθ, since the Greek does not translate it."
+
+- lemma: "Ἀριώχης"
+  senses:
+    - sense: name
+      gloss: ["Arioches"]
+      why: "(LXX, supplied.) Swete's Ἀριώχῃ, Ἀριώχης (Daniel 2:14), spelled otherwise than Ἀριώχ: a different form of the name, so its own lemma (#197). Greek Ἀριώχης, transliterated by the #182 scheme: Arioches."
 
 - lemma: "Ἁρκεσαῖος"
   senses:
@@ -8829,11 +9284,24 @@
       person: true
       gloss: ["Arobasok"]
       why: "Greek Ἀροβάσοκ (1 Chronicles 3:20), transliterated by the #182 scheme: Arobasok."
+
+- lemma: "Ἀροδεί"
+  senses:
+    - sense: name
+      gloss: ["Arodei"]
+      why: "(LXX, supplied.) Swete's Ἀροδεί (Numbers 26:17), spelled otherwise than Ἀροηδίς: a different form of the name, so its own lemma (#197). Greek Ἀροδεί, transliterated by the #182 scheme: Arodei."
+
 - lemma: "Ἀροηδίς"
   senses:
     - sense: name
       gloss: ["Aroedis"]
       why: "Greek Ἀροηδίς (Genesis 46:16), transliterated by the #182 scheme: Aroedis."
+
+- lemma: "Ἀροήλ"
+  senses:
+    - sense: name
+      gloss: ["Aroel"]
+      why: "(LXX, supplied.) Swete's Ἀροήλ (2 Kingdoms 24:5), spelled otherwise than Ἀροήρ: a different form of the name, so its own lemma (#197). Greek Ἀροήλ, transliterated by the #182 scheme: Aroel."
 
 - lemma: "Ἀροηλείς"
   senses:
@@ -8992,11 +9460,19 @@
     - sense: illness
       gloss: ["illness", "illnesses"]
       why: "(LXX, supplied.) Weakness, sickness (ἄρρωστος \"sick\"; the verb ἀρρωστέω \"fall sick\"): Jeroboam's child ἠρρώστησε ... ἀρρωστίᾳ κραταιᾷ σφόδρα, εἰ ζήσεται ἐκ τῆς ἀρρωστίας αὐτοῦ (3 Kingdoms 12:24g). \"Illness\" keeps it apart from μαλακία \"sickness\"."
+
 - lemma: "ἄρρωστος"
   senses:
     - sense: sick
       gloss: ["sick"]
       why: "Without strength, sick (ἀ- + ῥώννυμι \"strengthen\"): of a blemished offering, ἐὰν προσαγάγητε χωλὸν ἢ ἄρρωστον (Malachi 1:8); Mark 6:5; 16:18; Matthew 14:14. Kept apart from ἀσθενής \"weak\" and the noun ἀρρωστία \"illness\". (LXX form supplied.)"
+
+- lemma: "Ἀρσαθερθά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Arsathertha"]
+      why: "(LXX, supplied.) Swete's Ἀρσαθερθά (2 Esdras 12:1), spelled otherwise than Ἀρταξέρξης: a different form of the name, so its own lemma (#197). Greek Ἀρσαθερθά, transliterated by the #182 scheme: Arsathertha."
 
 - lemma: "Ἀρσαῖος"
   senses:
@@ -9005,11 +9481,45 @@
       gloss: ["Arsaios"]
       why: "Greek Ἀρσαῖος (Esther 9:9), transliterated by the #182 scheme: Arsaios."
 
+- lemma: "Ἀρσαρθά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Arsartha"]
+      why: "(LXX, supplied.) Swete's Ἀρσαρθά (2 Esdras 4:8), an indeclinable form of the name beside the declined Ἀρταξέρξης: a different form of the name, so its own lemma (#197). Greek Ἀρσαρθά, transliterated by the #182 scheme: Arsartha."
+
+- lemma: "Ἀρσαρθαθά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Arsarthatha"]
+      why: "(LXX, supplied.) Swete's Ἀρσαρθαθά (2 Esdras 7:11), an indeclinable form of the name beside the declined Ἀρταξέρξης: a different form of the name, so its own lemma (#197). Greek Ἀρσαρθαθά, transliterated by the #182 scheme: Arsarthatha."
+
+- lemma: "Ἀρσασαθά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Arsasatha"]
+      why: "(LXX, supplied.) Swete's Ἀρσασαθά (2 Esdras 23:6), an indeclinable form of the name beside the declined Ἀρταξέρξης: a different form of the name, so its own lemma (#197). Greek Ἀρσασαθά, transliterated by the #182 scheme: Arsasatha."
+
 - lemma: "Ἁρσεναείμ"
   senses:
     - sense: name
       gloss: ["Harsenaeim"]
       why: "Greek Ἁρσεναείμ (Numbers 34:9), transliterated by the #182 scheme: Harsenaeim."
+
+- lemma: "Ἁρσεναείν"
+  senses:
+    - sense: name
+      gloss: ["Harsenaein"]
+      why: "(LXX, supplied.) Swete's Ἁρσεναείν (Numbers 34:10), spelled otherwise than Ἁρσεναείμ: a different form of the name, so its own lemma (#197). Greek Ἁρσεναείν, transliterated by the #182 scheme: Harsenaein."
+
+- lemma: "Ἀρσεναθά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Arsenatha"]
+      why: "(LXX, supplied.) Swete's Ἀρσεναθά (2 Esdras 15:14), an indeclinable form of the name beside the declined Ἀρταξέρξης: a different form of the name, so its own lemma (#197). Greek Ἀρσεναθά, transliterated by the #182 scheme: Arsenatha."
 
 - lemma: "ἀρσενικός"
   senses:
@@ -9034,6 +9544,12 @@
     - sense: name
       gloss: ["Harsola"]
       why: "Greek Ἁρσωλά (Joshua 19:3), transliterated by the #182 scheme: Harsola."
+
+- lemma: "Ἁρσών"
+  senses:
+    - sense: name
+      gloss: ["Harson"]
+      why: "(LXX, supplied.) Swete's Ἁρσών (1 Chronicles 2:5), spelled otherwise than Ἑσρών: a different form of the name, so its own lemma (#197). Greek Ἁρσών, transliterated by the #182 scheme: Harson."
 
 - lemma: "ἀρτάβη"
   senses:
@@ -9126,6 +9642,7 @@
     - sense: ancient
       gloss: ["ancient", "ancients"]
       why: "(LXX, supplied.) From the beginning, of old, ancient (ἀρχή \"beginning\"): χειμάρρους ἀρχαίων (Judges 5:21), \"torrent of ancients\"; Matthew 5:21 τοῖς ἀρχαίοις; 2 Corinthians 5:17. \"Ancient\" because \"old\" is παλαιός's."
+
 - lemma: "ἀρχή"
   senses:
     - sense: beginning
@@ -9299,6 +9816,7 @@
       gentilic: true
       gloss: ["Archonei"]
       why: "Greek Ἀρχωνεί (1 Chronicles 11:12), transliterated by the #182 scheme: Archonei."
+
 - lemma: "Ἁρωδείτης"
   senses:
     - sense: name
@@ -9345,6 +9863,13 @@
       gloss: ["one thousand two hundred"]
       why: "Not a word but a numeral written with Greek letters, ͵α (1000, with the lower thousands sign) + σ (200, printed as final ς) with the keraia ʹ: 1200 (2 Esdras 17:41 υἱοὶ Φασεδοὺρ ͵αςʹ τεσσεράκοντα ἑπτά, the Hebrew 1247). Rendered as the numeral words, like σνʹ. For the owner: if Swete prints stigma (6), it is 1006; the Hebrew total supports 1200."
 
+- lemma: "Ἀσάβ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Asab"]
+      why: "(LXX, supplied.) Swete's Ἀσάβ (2 Esdras 21:22), spelled otherwise than Ἀσάφ: a different form of the name, so its own lemma (#197). Greek Ἀσάβ, transliterated by the #182 scheme: Asab."
+
 - lemma: "Ἀσαβά"
   senses:
     - sense: name
@@ -9365,18 +9890,21 @@
       person: true
       gloss: ["Asabal"]
       why: "Greek Ἀσαβάλ (1 Chronicles 8:33), transliterated by the #182 scheme: Asabal."
+
 - lemma: "Ἁσαβιά"
   senses:
     - sense: name
       person: true
       gloss: ["Hasabia"]
       why: "Greek Ἁσαβιά (1 Chronicles 9:14), transliterated by the #182 scheme: Hasabia."
+
 - lemma: "Ἁσαδιά"
   senses:
     - sense: name
       person: true
       gloss: ["Hasadia"]
       why: "Greek Ἁσαδιά (1 Chronicles 3:20), transliterated by the #182 scheme: Hasadia."
+
 - lemma: "Ἁσᾶε"
   senses:
     - sense: name
@@ -9403,12 +9931,20 @@
       gloss: ["Asa"]
       why: "Greek Ἄσα (Joshua 21:16), transliterated by the #182 scheme: Asa."
 
+- lemma: "Ἀσαί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Asai"]
+      why: "(LXX, supplied.) Swete's Ἀσαί (1 Chronicles 15:6), an indeclinable form of the name beside the declined Ἀσαίας: a different form of the name, so its own lemma (#197). Greek Ἀσαί, transliterated by the #182 scheme: Asai."
+
 - lemma: "Ἀσαιά"
   senses:
     - sense: name
       person: true
       gloss: ["Asaia"]
       why: "Greek Ἀσαιά (1 Chronicles 9:5), transliterated by the #182 scheme: Asaia."
+
 - lemma: "Ἀσαίας"
   senses:
     - sense: name
@@ -9421,6 +9957,12 @@
     - sense: unshaken
       gloss: ["unshaken"]
       why: "Not shaken, immovable (Exodus 13:16, ἀσάλευτον πρὸ ὀφθαλμῶν σου, where the Hebrew has frontlets; Acts 27:41, the bow stuck fast; Hebrews 12:28, a kingdom not to be shaken). From σαλεύω, to shake."
+
+- lemma: "Ἁσάμ"
+  senses:
+    - sense: name
+      gloss: ["Hasam"]
+      why: "(LXX, supplied.) Swete's Ἁσάμ (2 Chronicles 20:2), spelled otherwise than Ἁσασάν: a different form of the name, so its own lemma (#197). Greek Ἁσάμ, transliterated by the #182 scheme: Hasam."
 
 - lemma: "Ἀσάν"
   senses:
@@ -9456,11 +9998,25 @@
       gloss: ["Hasarai"]
       why: "Greek Ἁσαραί (2 Kingdoms 23:35), transliterated by the #182 scheme: Hasarai."
 
+- lemma: "Ἀσαρεαθών"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Asareathon"]
+      why: "(LXX, supplied.) Swete's Ἀσαρεαθών (2 Esdras 4:2), spelled otherwise than Ἀσορδάν: a different form of the name, so its own lemma (#197). Greek Ἀσαρεαθών, transliterated by the #182 scheme: Asareathon."
+
 - lemma: "ἁσαρημώθ"
   senses:
     - sense: asaremoth
       gloss: ["asaremoth"]
       why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: καὶ πάντες ἁσαρημὼθ ἕως νάχαλ Κεδρών (Jeremiah 31:40), the Hebrew sheremoth, the fields (or terraces). The Greek does not translate it, so the English transliterates it, as μαασαναί. For the owner."
+
+- lemma: "Ἀσαρθαθά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Asarthatha"]
+      why: "(LXX, supplied.) Swete's Ἀσαρθαθά (2 Esdras 4:7), an indeclinable form of the name beside the declined Ἀρταξέρξης: a different form of the name, so its own lemma (#197). Greek Ἀσαρθαθά, transliterated by the #182 scheme: Asarthatha."
 
 - lemma: "Ἁσαρμώθ"
   senses:
@@ -9587,6 +10143,13 @@
       person: true
       gloss: ["Haseboein"]
       why: "Greek Ἁσεβωείν (2 Esdras 2:57), transliterated by the #182 scheme: Haseboein."
+
+- lemma: "Ἀσεβών"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Asebon"]
+      why: "(LXX, supplied.) Swete's Ἀσεβών (1 Chronicles 1:41), spelled otherwise than Ἀσβάν: a different form of the name, so its own lemma (#197). Greek Ἀσεβών, transliterated by the #182 scheme: Asebon."
 
 - lemma: "ἁσεδέκ"
   senses:
@@ -9726,6 +10289,12 @@
       gloss: ["Aserei"]
       why: "Greek Ἀσερεί (1 Chronicles 6:23), transliterated by the #182 scheme: Aserei."
 
+- lemma: "Ἀσερειήλ"
+  senses:
+    - sense: name
+      gloss: ["Asereiel"]
+      why: "(LXX, supplied.) Swete's Ἀσερειήλ (1 Chronicles 7:14), spelled otherwise than Ἐσριήλ: a different form of the name, so its own lemma (#197). Greek Ἀσερειήλ, transliterated by the #182 scheme: Asereiel."
+
 - lemma: "Ἁσερσαθά"
   senses:
     - sense: name
@@ -9764,6 +10333,7 @@
       person: true
       gloss: ["Asel"]
       why: "Greek Ἄσηλ (1 Chronicles 8:39), transliterated by the #182 scheme: Asel."
+
 - lemma: "Ἀσήλ"
   senses:
     - sense: name
@@ -9913,11 +10483,24 @@
       gloss: ["approve", "approved", "approves", "approving"]
       why: "(LXX, supplied.) To be glad at, well content with, welcome (from ἄσμενος \"glad\"): οὐκ ἠσμένισαν οἱ υἱοὶ Ἰεχονίου (1 Kingdoms 6:19), they did not approve. \"Approve\" (one verb, so a negation can stand before it) keeps it apart from εὐφραίνω \"gladden\", χαίρω \"rejoice\" and προσδέχομαι \"welcome\"."
 
+- lemma: "Ἀσμώθ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Asmoth"]
+      why: "(LXX, supplied.) Swete's Ἀσμώθ (1 Chronicles 12:3), spelled otherwise than Ἀσβώθ: a different form of the name, so its own lemma (#197). Greek Ἀσμώθ, transliterated by the #182 scheme: Asmoth."
+
 - lemma: "Ἄσομ"
   senses:
     - sense: name
       gloss: ["Asom"]
       why: "Greek Ἄσομ (Joshua 15:29), transliterated by the #182 scheme: Asom."
+
+- lemma: "Ἁσόρ"
+  senses:
+    - sense: name
+      gloss: ["Hasor"]
+      why: "(LXX, supplied.) Swete's Ἁσόρ (Joshua 19:37), an indeclinable form of the name beside the declined Ἁσώρ: a different form of the name, so its own lemma (#197). Greek Ἁσόρ, transliterated by the #182 scheme: Hasor."
 
 - lemma: "Ἀσορδάν"
   senses:
@@ -9945,6 +10528,7 @@
       person: true
       gloss: ["Hasoube"]
       why: "Greek Ἁσουβέ (1 Chronicles 3:20), transliterated by the #182 scheme: Hasoube."
+
 - lemma: "Ἀσουήρος"
   senses:
     - sense: name
@@ -10048,6 +10632,13 @@
       gloss: ["Astad"]
       why: "Greek Ἀστάδ (2 Esdras 8:12), transliterated by the #182 scheme: Astad."
 
+- lemma: "Ἀσταρθά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Astartha"]
+      why: "(LXX, supplied.) Swete's Ἀσταρθά (2 Esdras 6:14), an indeclinable form of the name beside the declined Ἀρταξέρξης: a different form of the name, so its own lemma (#197). Greek Ἀσταρθά, transliterated by the #182 scheme: Astartha."
+
 - lemma: "Ἀσταρωθεί"
   senses:
     - sense: name
@@ -10087,6 +10678,12 @@
       verb: ["flash forth", "flashed forth", "flashed forth"]
       gloss: ["flash forth", "flashed forth", "flashes forth", "flashing forth"]
       why: "(LXX form supplied.) To lighten, send out lightning (ἀστραπή \"lightning\"): ἄστραψον ἀστραπὴν καὶ σκορπιεῖς αὐτούς (Psalm 143:6); Luke 17:24; 24:4. \"Flash forth\" because πυρσεύω has \"flash\" and \"lighten\" is κουφίζω's."
+
+- lemma: "Ἀσυβήρ"
+  senses:
+    - sense: name
+      gloss: ["Asyber"]
+      why: "(LXX, supplied.) Swete's Ἀσυβήρ (Numbers 26:38), spelled otherwise than Ἀσβήλ: a different form of the name, so its own lemma (#197). Greek Ἀσυβήρ, transliterated by the #182 scheme: Asyber."
 
 - lemma: "ἄσυλος"
   senses:
@@ -10134,18 +10731,36 @@
       gloss: ["Asphanez"]
       why: "Greek Ἀσφανέζ (Daniel 1:3), transliterated by the #182 scheme: Asphanez."
 
+- lemma: "Ἄσχαν"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Aschan"]
+      why: "(LXX, supplied.) Swete's Ἄσχαν (Joshua 15:16), spelled otherwise than Ἀσχά: a different form of the name, so its own lemma (#197). Greek Ἄσχαν, transliterated by the #182 scheme: Aschan."
+
+- lemma: "Ἀσχαναζέος"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Aschanazeoi"
+      gloss: ["Aschanazeos", "Aschanazeoi"]
+      why: "(LXX, supplied.) Swete's Ἀσχαναζέοις (Jeremiah 51:27), spelled otherwise than Ἀσχαναζαῖος: a different form of the name, so its own lemma (#197). Greek Ἀσχαναζέος, transliterated by the #182 scheme: Aschanazeos, plural Aschanazeoi, the Greek plural."
+
 - lemma: "Ἀσχώ"
   senses:
     - sense: name
       person: true
       gloss: ["Ascho"]
       why: "Greek Ἀσχώ (1 Chronicles 2:24), transliterated by the #182 scheme: Ascho."
+
 - lemma: "Ἁσώβ"
   senses:
     - sense: name
       person: true
       gloss: ["Hasob"]
       why: "Greek Ἁσώβ (1 Chronicles 9:14), transliterated by the #182 scheme: Hasob."
+
 - lemma: "Ἀσωναῖος"
   senses:
     - sense: name
@@ -10398,6 +11013,7 @@
       person: true
       gloss: ["Atara"]
       why: "Greek Ἀταρά (1 Chronicles 2:26), transliterated by the #182 scheme: Atara."
+
 - lemma: "ἀτάραχος"
   senses:
     - sense: untroubled
@@ -10531,6 +11147,7 @@
     - sense: footpath
       gloss: ["footpath", "footpaths"]
       why: "(LXX, supplied.) A short or side path, a track off the high road: ἐξέλιπον ὁδοὺς καὶ ἐπορεύθησαν ἀτραπούς (Judges 5:6), the roads given up in Shamgar's days. \"Footpath\" because \"path\" is τρίβος's and \"way\" ὁδός's."
+
 - lemma: "ἀττάκης"
   senses:
     - sense: cricket
@@ -10556,6 +11173,12 @@
       verb: ["fare ill", "fared ill", "fared ill"]
       gloss: ["fare ill", "fared ill", "fares ill", "faring ill"]
       why: "(LXX, supplied.) To be unlucky, meet misfortune (ἀ- + τύχη \"fortune\"): μὴ εἰσέλθῃς ἀτυχῶν (Proverbs 27:10), \"faring ill\"."
+
+- lemma: "Αὔα"
+  senses:
+    - sense: name
+      gloss: ["Aua"]
+      why: "(LXX, supplied.) Swete's Αὔας (1 Chronicles 2:3), spelled otherwise than Σαύα: a different form of the name, so its own lemma (#197). Greek Αὔα, transliterated by the #182 scheme: Aua."
 
 - lemma: "Ἀυάθ"
   senses:
@@ -10593,6 +11216,7 @@
     - sense: vale
       gloss: ["vale", "vales"]
       why: "(LXX, supplied.) A hollow between hills, a vale: πᾶς ἀνὴρ Ἰσραὴλ ὁ ἐν τῷ αὐλῶνι (1 Chronicles 10:7). \"Vale\" because κοιλάς has \"valley\", νάπη \"glen\" and κοῖλος \"hollow\"."
+
 - lemma: "Αὐν"
   senses:
     - sense: name
@@ -10900,6 +11524,7 @@
       person: true
       gloss: ["Aphamel"]
       why: "Greek Ἀφαμήλ (1 Chronicles 2:37), transliterated by the #182 scheme: Aphamel."
+
 - lemma: "ἀφανής"
   senses:
     - sense: unseen
@@ -10934,6 +11559,15 @@
       gloss: ["Apharsakkaios", "Apharsakkaioi"]
       why: "Greek Ἀφαρσακκαῖος (2 Esdras 5:6), transliterated by the #182 scheme: Apharsakkaios, plural Apharsakkaioi, the Greek plural."
 
+- lemma: "Ἀφαρσαχαῖος"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Apharsachaioi"
+      gloss: ["Apharsachaios", "Apharsachaioi"]
+      why: "(LXX, supplied.) Swete's Ἀφαρσαχαῖοι (2 Esdras 6:6), spelled otherwise than Ἀφαρσακκαῖος: a different form of the name, so its own lemma (#197). Greek Ἀφαρσαχαῖος, transliterated by the #182 scheme: Apharsachaios, plural Apharsachaioi, the Greek plural."
+
 - lemma: "Ἀφαρφά"
   senses:
     - sense: name
@@ -10965,6 +11599,12 @@
       owner: person
       gloss: ["menstruation", "menstruations"]
       why: "(LXX, supplied.) A woman's monthly flow, literally her \"sitting apart\" (ἀπό + ἕδρα \"seat\"): the days of the separation of her menstruation (Leviticus 12:2, 5; 15:19-33)."
+
+- lemma: "Ἀφέκα"
+  senses:
+    - sense: name
+      gloss: ["Apheka"]
+      why: "(LXX, supplied.) Swete's Ἀφέκα (3 Kingdoms 20:26), spelled otherwise than Ἀφέκ: a different form of the name, so its own lemma (#197). Greek Ἀφέκα, transliterated by the #182 scheme: Apheka."
 
 - lemma: "Ἄφερ"
   senses:
@@ -11180,6 +11820,7 @@
       person: true
       gloss: ["Achabar"]
       why: "Greek Ἀχαβάρ (1 Chronicles 2:29), transliterated by the #182 scheme: Achabar."
+
 - lemma: "Ἀχάζ"
   senses:
     - sense: name
@@ -11200,6 +11841,7 @@
       person: true
       gloss: ["Achai"]
       why: "Greek Ἀχαί (1 Chronicles 2:31), transliterated by the #182 scheme: Achai."
+
 - lemma: "Ἀχαιά"
   senses:
     - sense: name
@@ -11220,12 +11862,20 @@
       person: true
       gloss: ["Hachamanei"]
       why: "Greek Ἁχαμανεί (1 Chronicles 11:11), transliterated by the #182 scheme: Hachamanei."
+
 - lemma: "Ἀχάρ"
   senses:
     - sense: name
       person: true
       gloss: ["Achar"]
       why: "Greek Ἀχάρ (Joshua 7:1), transliterated by the #182 scheme: Achar."
+
+- lemma: "Ἀχάς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Achas"]
+      why: "(LXX, supplied.) Swete's Ἀχάς, Ἄχας (2 Chronicles 29:19), spelled otherwise than Ἀχάζ: a different form of the name, so its own lemma (#197). Greek Ἀχάς, transliterated by the #182 scheme: Achas."
 
 - lemma: "ἀχάτης"
   senses:
@@ -11252,6 +11902,13 @@
       person: true
       gloss: ["Acheia"]
       why: "Greek Ἀχειά (1 Kingdoms 14:3), transliterated by the #182 scheme: Acheia."
+
+- lemma: "Ἀχείας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Acheias"]
+      why: "(LXX, supplied.) Swete's Ἀχείας (3 Kingdoms 11:29), spelled otherwise than Ἀχειά: a different form of the name, so its own lemma (#197). Greek Ἀχείας, transliterated by the #182 scheme: Acheias."
 
 - lemma: "Ἀχειήλ"
   senses:
@@ -11305,6 +11962,7 @@
       person: true
       gloss: ["Acheim"]
       why: "Greek Ἀχείμ (1 Chronicles 24:16), transliterated by the #182 scheme: Acheim."
+
 - lemma: "Ἀχειμά"
   senses:
     - sense: name
@@ -11318,11 +11976,25 @@
       gloss: ["Acheimaas"]
       why: "Greek Ἀχειμάας (1 Kingdoms 14:50), transliterated by the #182 scheme: Acheimaas."
 
+- lemma: "Ἀχειμαίας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Acheimaias"]
+      why: "(LXX, supplied.) Swete's Ἀχειμαίας (2 Kingdoms 15:27), spelled otherwise than Ἀχειμάας: a different form of the name, so its own lemma (#197). Greek Ἀχειμαίας, transliterated by the #182 scheme: Acheimaias."
+
 - lemma: "Ἀχειμάν"
   senses:
     - sense: name
       gloss: ["Acheiman"]
       why: "Greek Ἀχειμάν (Numbers 13:22), transliterated by the #182 scheme: Acheiman."
+
+- lemma: "Ἀχειμάς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Acheimas"]
+      why: "(LXX, supplied.) Swete's Ἀχειμάς (2 Kingdoms 17:17), spelled otherwise than Ἀχειμάας: a different form of the name, so its own lemma (#197). Greek Ἀχειμάς, transliterated by the #182 scheme: Acheimas."
 
 - lemma: "Ἀχειμάχ"
   senses:
@@ -11344,6 +12016,20 @@
       person: true
       gloss: ["Acheinaab"]
       why: "Greek Ἀχειναάβ (3 Kingdoms 4:14), transliterated by the #182 scheme: Acheinaab."
+
+- lemma: "Ἀχεινάαμ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Acheinaam"]
+      why: "(LXX, supplied.) Swete's Ἀχεινάαμ (1 Kingdoms 27:3), spelled otherwise than Ἀχεινόομ: a different form of the name, so its own lemma (#197). Greek Ἀχεινάαμ, transliterated by the #182 scheme: Acheinaam."
+
+- lemma: "Ἀχεινάας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Acheinaas"]
+      why: "(LXX, supplied.) Swete's Ἀχεινάας (1 Kingdoms 14:50), spelled otherwise than Ἀχειμάας: a different form of the name, so its own lemma (#197). Greek Ἀχεινάας, transliterated by the #182 scheme: Acheinaas."
 
 - lemma: "Ἀχεινόομ"
   senses:
@@ -11385,6 +12071,7 @@
       person: true
       gloss: ["Acheisamas"]
       why: "Greek Ἀχεισαμάς (1 Chronicles 2:32), transliterated by the #182 scheme: Acheisamas."
+
 - lemma: "Ἀχειτόφελ"
   senses:
     - sense: name
@@ -11473,6 +12160,12 @@
       gloss: ["Achiouia"]
       why: "Greek Ἀχιουιά (1 Chronicles 7:34), transliterated by the #182 scheme: Achiouia."
 
+- lemma: "Ἀχισαμάκ"
+  senses:
+    - sense: name
+      gloss: ["Achisamak"]
+      why: "(LXX, supplied.) Swete's Ἀχισαμάκ (Exodus 35:34), spelled otherwise than Ἀχισαμάχ: a different form of the name, so its own lemma (#197). Greek Ἀχισαμάκ, transliterated by the #182 scheme: Achisamak."
+
 - lemma: "Ἀχισαμάχ"
   senses:
     - sense: name
@@ -11523,6 +12216,7 @@
       gentilic: true
       gloss: ["Achonei"]
       why: "Greek Ἀχωνεί (1 Chronicles 11:29), transliterated by the #182 scheme: Achonei."
+
 - lemma: "Ἀχώρ"
   senses:
     - sense: name

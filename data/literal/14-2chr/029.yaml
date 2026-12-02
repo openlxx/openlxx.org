@@ -27,9 +27,9 @@
     - ["to his/its", 20]
     - ["mother", [18, absorbed], 19]
     - ["[was]"]
-    - ["Abou", [21, name, "Ἀβού"]]
+    - ["Abba", [21, name, "Ἀββά"]]
     - ["daughter", 22]
-    - ["of Zacharias.", 23]
+    - ["of Zacharia.", [23, name, "Ζαχαριά"]]
 
 - verse: 2
   status: draft
@@ -284,7 +284,7 @@
     - ["the sons", 34, 35]
     - ["of Gedsonei", [36, name, "Γεδσωνεί"]]
     - ["from", 37]
-    - ["Zemma", [38, unrendered], [39, name, "Ζεμμά"]]
+    - ["Zemmath", [38, unrendered], [39, name, "Ζεμμάθ"]]
     - ["and", 40]
     - ["Iodan,", [41, name, "Ἰῶδαν"]]
     - ["these", 42]
@@ -320,7 +320,7 @@
     - ["Semeei,", [8, name, "Σεμεεί"]]
     - ["and", 9]
     - ["of the sons", 10, 11]
-    - ["of Ideithoum", [12, name, "Ἰδειθούμ"]]
+    - ["of Edeithom", [12, name, "Ἐδειθώμ"]]
     - ["Samaias", [13, name, "Σαμαίας"]]
     - ["and", 14]
     - ["Ozeiel;", [15, name, "Ὀζειήλ"]]
@@ -442,7 +442,7 @@
     - ["all", 2]
     - ["the gears", 3, 4]
     - ["which", 5]
-    - ["Achaz", [7, name, "Ἀχάζ"]]
+    - ["Achas", [7, name, "Ἀχάς"]]
     - ["the king", 8, 9]
     - ["defiled", [6, defile, "μιαίνω"]]
     - ["in", 10]

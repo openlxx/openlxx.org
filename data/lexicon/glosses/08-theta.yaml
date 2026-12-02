@@ -3,6 +3,7 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "Θάαθ"
   senses:
     - sense: name
@@ -27,6 +28,13 @@
     - sense: name
       gloss: ["Thabor"]
       why: "Greek Θαβώρ (Joshua 19:34), transliterated by the #182 scheme: Thabor."
+
+- lemma: "Θαγναφαμάσαρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Thagnaphamasar"]
+      why: "(LXX, supplied.) Swete's Θαγναφαμάσαρ (1 Chronicles 5:26), spelled otherwise than Θαλγαθφελλασάρ: a different form of the name, so its own lemma (#197). Greek Θαγναφαμάσαρ, transliterated by the #182 scheme: Thagnaphamasar."
 
 - lemma: "Θάεν"
   senses:
@@ -108,12 +116,39 @@
       gloss: ["Thalga"]
       why: "Greek Θαλγά (Genesis 14:1), transliterated by the #182 scheme: Thalga."
 
+- lemma: "Θαλγαβανάσαρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Thalgabanasar"]
+      why: "(LXX, supplied.) Swete's Θαλγαβανάσαρ (1 Chronicles 5:6), spelled otherwise than Θαλγαθφελλασάρ: a different form of the name, so its own lemma (#197). Greek Θαλγαβανάσαρ, transliterated by the #182 scheme: Thalgabanasar."
+
 - lemma: "Θαλγαθφελλασάρ"
   senses:
     - sense: name
       person: true
       gloss: ["Thalgathphellasar"]
       why: "Greek Θαλγαθφελλασάρ (4 Kingdoms 15:29), transliterated by the #182 scheme: Thalgathphellasar."
+
+- lemma: "Θαλγάλ"
+  senses:
+    - sense: name
+      gloss: ["Thalgal"]
+      why: "(LXX, supplied.) Swete's Θαλγάλ (Genesis 14:9), spelled otherwise than Θαλγά: a different form of the name, so its own lemma (#197). Greek Θαλγάλ, transliterated by the #182 scheme: Thalgal."
+
+- lemma: "Θαλγαλφελλασάρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Thalgalphellasar"]
+      why: "(LXX, supplied.) Swete's Θαλγαλφελλασάρ (4 Kingdoms 16:10), spelled otherwise than Θαλγαθφελλασάρ: a different form of the name, so its own lemma (#197). Greek Θαλγαλφελλασάρ, transliterated by the #182 scheme: Thalgalphellasar."
+
+- lemma: "Θαλγαφελλάδαρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Thalgaphelladar"]
+      why: "(LXX, supplied.) Swete's Θαλγαφελλάδαρ (2 Chronicles 28:20), spelled otherwise than Θαλγαθφελλασάρ: a different form of the name, so its own lemma (#197). Greek Θαλγαφελλάδαρ, transliterated by the #182 scheme: Thalgaphelladar."
 
 - lemma: "Θάλεες"
   senses:
@@ -135,6 +170,7 @@
       person: true
       gloss: ["Thalei"]
       why: "Greek Θαλεί (2 Esdras 10:28), transliterated by the #182 scheme: Thalei."
+
 - lemma: "θάλλω"
   senses:
     - sense: flourish
@@ -183,6 +219,12 @@
     - sense: name
       gloss: ["Thamar"]
       why: "Greek Θαμάρ (Genesis 14:7), transliterated by the #182 scheme: Thamar."
+
+- lemma: "Θαμαρά"
+  senses:
+    - sense: name
+      gloss: ["Thamara"]
+      why: "(LXX, supplied.) Swete's Θαμαρά (2 Chronicles 20:2), an indeclinable form of the name beside the declined Θαμάρ: a different form of the name, so its own lemma (#197). Greek Θαμαρά, transliterated by the #182 scheme: Thamara."
 
 - lemma: "Θαμαρχάρης"
   senses:
@@ -240,6 +282,12 @@
     - sense: name
       gloss: ["Thamnasarach"]
       why: "Greek Θαμνασαράχ (Joshua 21:42b), transliterated by the #182 scheme: Thamnasarach."
+
+- lemma: "Θαμνασαχαράθ"
+  senses:
+    - sense: name
+      gloss: ["Thamnasacharath"]
+      why: "(LXX, supplied.) Swete's Θαμνασαχαράθ (Joshua 21:42d), spelled otherwise than Θαμνασαράχ: a different form of the name, so its own lemma (#197). Greek Θαμνασαχαράθ, transliterated by the #182 scheme: Thamnasacharath."
 
 - lemma: "Θαμνεί"
   senses:
@@ -343,6 +391,21 @@
       gloss: ["Thanthan"]
       why: "Greek Θανθάν (4 Kingdoms 18:17), transliterated by the #182 scheme: Thanthan."
 
+- lemma: "Θανθανᾶς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Thanthanas"]
+      why: "(LXX, supplied.) Swete's Θανθανᾶς (2 Esdras 5:6), spelled otherwise than Θαναναί: a different form of the name, so its own lemma (#197). Greek Θανθανᾶς, transliterated by the #182 scheme: Thanthanas."
+
+- lemma: "Θανιείμ"
+  senses:
+    - sense: name
+      person: true
+      plural: "Thanieim"
+      gloss: ["Thanieim"]
+      why: "(LXX, supplied.) Swete's Θανιείμ (2 Esdras 2:70), spelled otherwise than Ναθεινίμ: a different form of the name, so its own lemma (#197). Greek Θανιείμ, transliterated by the #182 scheme: Thanieim, the same in the plural."
+
 - lemma: "Θανουεί"
   senses:
     - sense: name
@@ -356,6 +419,7 @@
       person: true
       gloss: ["Thapous"]
       why: "Greek Θαπούς (1 Chronicles 2:43), transliterated by the #182 scheme: Thapous."
+
 - lemma: "θάπτω"
   senses:
     - sense: bury
@@ -401,6 +465,14 @@
       person: true
       gloss: ["Tharam"]
       why: "Greek Θαράμ (1 Chronicles 2:48), transliterated by the #182 scheme: Tharam."
+
+- lemma: "Θαράχ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Tharach"]
+      why: "(LXX, supplied.) Swete's Θαράχ (1 Chronicles 9:41), spelled otherwise than Θερέε: a different form of the name, so its own lemma (#197). Greek Θαράχ, transliterated by the #182 scheme: Tharach."
+
 - lemma: "Θαρεηλά"
   senses:
     - sense: name
@@ -513,6 +585,12 @@
       gloss: ["wonderfully"]
       why: "(LXX, supplied.) The adverb of θαυμαστός \"wonderful\": καὶ ὁδηγήσει σε θαυμαστῶς ἡ δεξιά σου (Psalm 44:5); 75:5. \"Wonderfully\" keeps the pair with θαυμαστός visible and leaves \"marvelous\" for θαυμάσιος."
 
+- lemma: "Θαφέθ"
+  senses:
+    - sense: name
+      gloss: ["Thapheth"]
+      why: "(LXX, supplied.) Swete's Θαφέθ (Joshua 17:8), spelled otherwise than Θαφθώθ: a different form of the name, so its own lemma (#197). Greek Θαφέθ, transliterated by the #182 scheme: Thapheth."
+
 - lemma: "Θαφθώθ"
   senses:
     - sense: name
@@ -575,6 +653,12 @@
       plural: "theeim"
       gloss: ["theeim"]
       why: "(LXX, supplied.) Not a Greek word: a foreign plural in -είμ, kept in Greek letters, printed lowercase, indeclinable: ἐπὶ πρόσωπον τῶν θεείμ (Ezekiel 40:12; 40:14, 16), rooms measured in the temple gates, beside its singular θεέ \"thee\" (3 Kingdoms 14:28; Ezekiel 40:7-13). The Greek does not translate it, so the English transliterates it, as αἰλαμμείν \"ailammin\" beside αἰλάμ."
+
+- lemma: "Θεῖε"
+  senses:
+    - sense: name
+      gloss: ["Theie"]
+      why: "(LXX, supplied.) Swete's Θεῖε (1 Chronicles 6:34), spelled otherwise than Θόκε: a different form of the name, so its own lemma (#197). Greek Θεῖε, transliterated by the #182 scheme: Theie."
 
 - lemma: "θεῖον"
   senses:
@@ -694,6 +778,15 @@
       gloss: ["Thekonei"]
       why: "Greek Θεκωνεί (2 Kingdoms 15:12), transliterated by the #182 scheme: Thekonei."
 
+- lemma: "Θεκωνείτης"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Thekoneitai"
+      gloss: ["Thekoneites", "Thekoneitai"]
+      why: "(LXX, supplied.) Swete's Θεκωνείτης (1 Chronicles 27:9), spelled otherwise than Θεκωείτης: a different form of the name, so its own lemma (#197). Greek Θεκωνείτης, transliterated by the #182 scheme: Thekoneites, plural Thekoneitai, the Greek plural."
+
 - lemma: "θέλημα"
   senses:
     - sense: will
@@ -738,6 +831,15 @@
       person: true
       gloss: ["Thema"]
       why: "Greek Θέμα (2 Esdras 2:53), transliterated by the #182 scheme: Thema."
+
+- lemma: "Θεμανός"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Themanoi"
+      gloss: ["Themanos", "Themanoi"]
+      why: "(LXX, supplied.) Swete's Θεμανῶν (Genesis 36:34), spelled otherwise than Θαιμανός: a different form of the name, so its own lemma (#197). Greek Θεμανός, transliterated by the #182 scheme: Themanos, plural Themanoi, the Greek plural."
 
 - lemma: "θεμέλιος"
   senses:
@@ -852,6 +954,7 @@
       person: true
       gloss: ["Theree"]
       why: "Greek Θερέε (1 Chronicles 8:35), transliterated by the #182 scheme: Theree."
+
 - lemma: "Θερμά"
   senses:
     - sense: name
@@ -949,6 +1052,7 @@
       plural: "Thesbitai"
       gloss: ["Thesbites", "Thesbitai"]
       why: "Greek Θεσβίτης (3 Kingdoms 17:1), transliterated by the #182 scheme: Thesbites, plural Thesbitai, the Greek plural."
+
 - lemma: "Θεσβών"
   senses:
     - sense: name
@@ -1222,6 +1326,13 @@
       gloss: ["Thoalmei"]
       why: "Greek Θοαλμεί (Joshua 15:14), transliterated by the #182 scheme: Thoalmei."
 
+- lemma: "Θοαμαί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Thoamai"]
+      why: "(LXX, supplied.) Swete's Θοαμαί (1 Chronicles 3:2), spelled otherwise than Θομμεί: a different form of the name, so its own lemma (#197). Greek Θοαμαί, transliterated by the #182 scheme: Thoamai."
+
 - lemma: "Θόβελ"
   senses:
     - sense: name
@@ -1245,6 +1356,18 @@
     - sense: name
       gloss: ["Thokka"]
       why: "Greek Θόκκα (1 Chronicles 4:32), transliterated by the #182 scheme: Thokka."
+
+- lemma: "Θολάεκ"
+  senses:
+    - sense: name
+      gloss: ["Tholaek"]
+      why: "(LXX, supplied.) Swete's Θολάεκ (1 Chronicles 7:1), spelled otherwise than Θωλά: a different form of the name, so its own lemma (#197). Greek Θολάεκ, transliterated by the #182 scheme: Tholaek."
+
+- lemma: "Θολέ"
+  senses:
+    - sense: name
+      gloss: ["Thole"]
+      why: "(LXX, supplied.) Swete's Θολέ (1 Chronicles 7:2), spelled otherwise than Θωλά: a different form of the name, so its own lemma (#197). Greek Θολέ, transliterated by the #182 scheme: Thole."
 
 - lemma: "θολερός"
   senses:
@@ -1272,6 +1395,19 @@
       person: true
       gloss: ["Thommei"]
       why: "Greek Θομμεί (2 Kingdoms 3:3), transliterated by the #182 scheme: Thommei."
+
+- lemma: "Θόου"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Thoou"]
+      why: "(LXX, supplied.) Swete's Θόου (2 Kingdoms 8:10), spelled otherwise than Θούου: a different form of the name, so its own lemma (#197). Greek Θόου, transliterated by the #182 scheme: Thoou."
+
+- lemma: "Θοργαμά"
+  senses:
+    - sense: name
+      gloss: ["Thorgama"]
+      why: "(LXX, supplied.) Swete's Θοργαμά (1 Chronicles 1:6), spelled otherwise than Θεργαμά: a different form of the name, so its own lemma (#197). Greek Θοργαμά, transliterated by the #182 scheme: Thorgama."
 
 - lemma: "θορυβέω"
   senses:
@@ -1574,6 +1710,13 @@
     - sense: sacrifice
       gloss: ["sacrifice", "sacrificed", "sacrifices", "sacrificing"]
       why: "To sacrifice, the verb of θυσία."
+
+- lemma: "Θῶα"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Thoa"]
+      why: "(LXX, supplied.) Swete's Θῶα (1 Chronicles 18:9), spelled otherwise than Θούου: a different form of the name, so its own lemma (#197). Greek Θῶα, transliterated by the #182 scheme: Thoa."
 
 - lemma: "Θωλά"
   senses:

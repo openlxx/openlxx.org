@@ -25,7 +25,7 @@
     - ["and", 18]
     - ["name", 19]
     - ["to him", 20]
-    - ["Boes.", 21]
+    - ["Boos.", [21, name, "Βόος"]]
 
 - verse: 2
   status: draft
@@ -74,7 +74,7 @@
     - ["by accident", [13, accident, "περίπτωμα"]]
     - ["the portion", 14, [15, portion, "μερίς"]]
     - ["of the field", 16, 17]
-    - ["of Boes,", 18]
+    - ["of Boos,", [18, name, "Βόος"]]
     - ["of the [one] out of", 19, 20]
     - ["kindred", 21]
     - ["of Abimelech.", [22, name, "Ἀβιμέλεχ"]]
@@ -84,10 +84,10 @@
   literal:
     - ["And", 1]
     - ["behold", [2, behold]]
-    - ["Boes", 3]
+    - ["Boos", [3, name, "Βόος"]]
     - ["came", 4]
     - ["out of", 5]
-    - ["Bethleem", [6, name, "Βηθλέεμ"]]
+    - ["Baithleem", [6, name, "Βαιθλέεμ"]]
     - ["and", 7]
     - ["said", 8]
     - ["to the [ones] harvesting", 9, 10]
@@ -110,7 +110,7 @@
   literal:
     - ["And", 1]
     - ["said", 2]
-    - ["Boes", 3]
+    - ["Boos", [3, name, "Βόος"]]
     - ["to his", 6]
     - ["lad", [4, absorbed], [5, lad, "παιδάριον"]]
     - ["to the [one] having stood over", 7, [8, stand-over, "ἐφίστημι"]]
@@ -173,7 +173,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Boes", 3]
+    - ["Boos", [3, name, "Βόος"]]
     - ["said", 2]
     - ["to", [4, to]]
     - ["Rhouth,", 5]
@@ -264,7 +264,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Boes", 3]
+    - ["Boos", [3, name, "Βόος"]]
     - ["answered", 2]
     - ["and", 4]
     - ["said", 5]
@@ -364,7 +364,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Boes", 4]
+    - ["Boos", [4, name, "Βόος"]]
     - ["said", 2]
     - ["to her,", 3]
     - ["Already", 5]
@@ -388,7 +388,7 @@
     - ["flanks", [26, flank, "πλάγιος"]]
     - ["of the [ones] harvesting;", 27, [28, harvest, "θερίζω"]]
     - ["and", 29]
-    - ["Boes", 32]
+    - ["Boos", [32, name, "Βόος"]]
     - ["heaped up", [30, heap-up, "βουνίζω"]]
     - ["to her", 31]
     - ["groats,", [33, groats, "ἄλφιτον"]]
@@ -406,7 +406,7 @@
     - ["he/she/it stood up", 2]
     - ["to collect.", [3, infinitive], [4, collect, "συλλέγω"]]
     - ["And", 5]
-    - ["Boes", 7]
+    - ["Boos", [7, name, "Βόος"]]
     - ["commanded", 6]
     - ["his", 10]
     - ["lads", [8, absorbed], 9]
@@ -522,7 +522,7 @@
     - ["I made", 34]
     - ["today", 35]
     - ["[is]"]
-    - ["Boes.", 36]
+    - ["Boos.", [36, name, "Βόος"]]
 
 - verse: 20
   status: draft
@@ -615,7 +615,7 @@
     - ["Rhouth", 3]
     - ["was joined", 2]
     - ["to the girls", 4, [5, girl, "κοράσιον"]]
-    - ["of Boes", 6]
+    - ["of Boos", [6, name, "Βόος"]]
     - ["to collect", [7, collect, "συλλέγω"]]
     - ["until", 8]
     - ["which", 9]

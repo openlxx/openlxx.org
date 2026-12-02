@@ -3,6 +3,7 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "Σά"
   senses:
     - sense: name
@@ -28,6 +29,13 @@
       gloss: ["Saarel"]
       why: "Greek Σααρήλ (1 Chronicles 8:8), transliterated by the #182 scheme: Saarel."
 
+- lemma: "Σαβαδών"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sabadon"]
+      why: "(LXX, supplied.) Swete's Σαβαδών (1 Chronicles 9:36), spelled otherwise than Ἀβαλών: a different form of the name, so its own lemma (#197). Greek Σαβαδών, transliterated by the #182 scheme: Sabadon."
+
 - lemma: "Σαβαείμ"
   senses:
     - sense: name
@@ -47,6 +55,12 @@
       gloss: ["Sabathai"]
       why: "Greek Σαβαθαί (2 Esdras 10:15), transliterated by the #182 scheme: Sabathai."
 
+- lemma: "Σαβαί"
+  senses:
+    - sense: name
+      gloss: ["Sabai"]
+      why: "(LXX, supplied.) Swete's Σαβαί (1 Chronicles 1:32), spelled otherwise than Σαβάν: a different form of the name, so its own lemma (#197). Greek Σαβαί, transliterated by the #182 scheme: Sabai."
+
 - lemma: "Σαβανασάρ"
   senses:
     - sense: name
@@ -61,12 +75,25 @@
       gloss: ["Sabania"]
       why: "Greek Σαβανιά (2 Esdras 20:10), transliterated by the #182 scheme: Sabania."
 
+- lemma: "Σαβατά"
+  senses:
+    - sense: name
+      gloss: ["Sabata"]
+      why: "(LXX, supplied.) Swete's Σαβατά (1 Chronicles 1:9), spelled otherwise than Σαβαθά: a different form of the name, so its own lemma (#197). Greek Σαβατά, transliterated by the #182 scheme: Sabata."
+
 - lemma: "Σαβεί"
   senses:
     - sense: name
       person: true
       gloss: ["Sabei"]
       why: "Greek Σαβεί (2 Esdras 17:45), transliterated by the #182 scheme: Sabei."
+
+- lemma: "Σαβειτάλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sabeital"]
+      why: "(LXX, supplied.) Swete's Σαβειτάλ (1 Chronicles 3:3), spelled otherwise than Ἀβειτάλ: a different form of the name, so its own lemma (#197). Greek Σαβειτάλ, transliterated by the #182 scheme: Sabeital."
 
 - lemma: "Σάβερ"
   senses:
@@ -117,17 +144,57 @@
       gloss: ["dragnet", "dragnets"]
       why: "A large drawn net, the dragnet: ἥτις ἐστὶν θήρευμα καὶ σαγῆναι καρδία αὐτῆς (Ecclesiastes 7:26); Matthew 13:47. Kept apart from δίκτυον \"net\" and ἀμφίβληστρον \"casting net\"."
 
+- lemma: "Σαδδώκ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Saddok"]
+      why: "(LXX, supplied.) Swete's Σαδδώκ (2 Kingdoms 15:24), spelled otherwise than Σαδδούκ: a different form of the name, so its own lemma (#197). Greek Σαδδώκ, transliterated by the #182 scheme: Saddok."
+
+- lemma: "Σαδούχ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sadouch"]
+      why: "(LXX, supplied.) Swete's Σαδούχ (3 Kingdoms 4:4), spelled otherwise than Σαδδούκ: a different form of the name, so its own lemma (#197). Greek Σαδούχ, transliterated by the #182 scheme: Sadouch."
+
+- lemma: "Σαδώκ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sadok"]
+      why: "(LXX, supplied.) Swete's Σαδώκ (2 Kingdoms 15:27), spelled otherwise than Σαδδούκ: a different form of the name, so its own lemma (#197). Greek Σαδώκ, transliterated by the #182 scheme: Sadok."
+
 - lemma: "Σάδωμ"
   senses:
     - sense: name
       gloss: ["Sadom"]
       why: "Greek Σάδωμ (Joshua 15:62), transliterated by the #182 scheme: Sadom."
 
+- lemma: "Σαδώρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sador"]
+      why: "(LXX, supplied.) Swete's Σαδώρ (2 Chronicles 27:1), spelled otherwise than Σαδδούκ: a different form of the name, so its own lemma (#197). Greek Σαδώρ, transliterated by the #182 scheme: Sador."
+
+- lemma: "Σαείρ"
+  senses:
+    - sense: name
+      gloss: ["Saeir"]
+      why: "(LXX, supplied.) Swete's Σαείρ (1 Chronicles 2:23), an indeclinable form of the name beside the declined Ἰαείρ: a different form of the name, so its own lemma (#197). Greek Σαείρ, transliterated by the #182 scheme: Saeir."
+
 - lemma: "Σαεμηρών"
   senses:
     - sense: name
       gloss: ["Saemeron"]
       why: "Greek Σαεμηρών (3 Kingdoms 16:24), transliterated by the #182 scheme: Saemeron."
+
+- lemma: "Σαήλ"
+  senses:
+    - sense: name
+      gloss: ["Sael"]
+      why: "(LXX, supplied.) Swete's Σαήλ (Numbers 26:48), spelled otherwise than Ἁσιήλ: a different form of the name, so its own lemma (#197). Greek Σαήλ, transliterated by the #182 scheme: Sael."
 
 - lemma: "Σαηλεί"
   senses:
@@ -250,6 +317,13 @@
       gloss: ["Saddouk"]
       why: "Greek Σαδδούκ (2 Kingdoms 8:17), transliterated by the #182 scheme: Saddouk."
 
+- lemma: "Σαθαρβουζάν"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Satharbouzan"]
+      why: "(LXX, supplied.) Swete's Σαθαρβουζάν (2 Esdras 6:13), spelled otherwise than Σαθαρβουζανά: a different form of the name, so its own lemma (#197). Greek Σαθαρβουζάν, transliterated by the #182 scheme: Satharbouzan."
+
 - lemma: "Σαθαρβουζανά"
   senses:
     - sense: name
@@ -352,6 +426,7 @@
       person: true
       gloss: ["Salaimath"]
       why: "Greek Σαλαιμάθ (1 Chronicles 8:36), transliterated by the #182 scheme: Salaimath."
+
 - lemma: "Σάλαδ"
   senses:
     - sense: name
@@ -419,6 +494,14 @@
       person: true
       gloss: ["Salasath"]
       why: "Greek Σαλασάθ (1 Chronicles 8:37), transliterated by the #182 scheme: Salasath."
+
+- lemma: "Σαλεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Salei"]
+      why: "(LXX, supplied.) Swete's Σαλεί (2 Chronicles 20:31), spelled otherwise than Σελεεί: a different form of the name, so its own lemma (#197). Greek Σαλεί, transliterated by the #182 scheme: Salei."
+
 - lemma: "Σαλείμ"
   senses:
     - sense: name
@@ -452,6 +535,20 @@
       verb: ["shake", "shook", "shaken"]
       gloss: ["shake", "shook", "shaken", "shakes", "shaking"]
       why: "(LXX, supplied.) To make to totter, shake: ὄρη ἐσαλεύθησαν ἀπὸ προσώπου Κυρίου (Judges 5:5), \"mountains were shaken\"; Matthew 24:29; Acts 4:31; Hebrews 12:26-27. Kept apart from σείω \"quake\"."
+
+- lemma: "Σαλμανά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Salmana"]
+      why: "(LXX, supplied.) Swete's Σαλμανά (Judges 8:21), an indeclinable form of the name beside the declined Σελμανά: a different form of the name, so its own lemma (#197). Greek Σαλμανά, transliterated by the #182 scheme: Salmana."
+
+- lemma: "Σαλομών"
+  senses:
+    - sense: name
+      gloss: ["Salomon"]
+      why: "(LXX, supplied.) Swete's Σαλομών (Psalms 71:1), an indeclinable form of the name beside the declined Σαλωμών: a different form of the name, so its own lemma (#197). Greek Σαλομών, transliterated by the #182 scheme: Salomon."
+
 - lemma: "σάλος"
   senses:
     - sense: swaying
@@ -506,6 +603,7 @@
       person: true
       gloss: ["Salthei"]
       why: "Greek Σαλθεί (1 Chronicles 8:20), transliterated by the #182 scheme: Salthei."
+
 - lemma: "Σαλμάα"
   senses:
     - sense: name
@@ -524,6 +622,7 @@
       person: true
       gloss: ["Salmo"]
       why: "Greek Σαλμώ (1 Chronicles 8:36), transliterated by the #182 scheme: Salmo."
+
 - lemma: "Σαλμών"
   senses:
     - sense: name
@@ -630,6 +729,7 @@
       person: true
       gloss: ["Samaba"]
       why: "Greek Σαμαβά (1 Chronicles 11:33), transliterated by the #182 scheme: Samaba."
+
 - lemma: "Σαμαγάρ"
   senses:
     - sense: name
@@ -670,6 +770,7 @@
       person: true
       gloss: ["Samaeith"]
       why: "Greek Σαμαείθ (1 Chronicles 8:21), transliterated by the #182 scheme: Samaeith."
+
 - lemma: "Σαμαθιείμ"
   senses:
     - sense: name
@@ -703,6 +804,12 @@
       gloss: ["Samaias"]
       why: "Greek Σαμαίας (3 Kingdoms 12:22), transliterated by the #182 scheme: Samaias."
 
+- lemma: "Σάμαν"
+  senses:
+    - sense: name
+      gloss: ["Saman"]
+      why: "(LXX, supplied.) Swete's Σάμαν (1 Chronicles 3:5), spelled otherwise than Σαμμοῦς: a different form of the name, so its own lemma (#197). Greek Σάμαν, transliterated by the #182 scheme: Saman."
+
 - lemma: "Σαμάρ"
   senses:
     - sense: name
@@ -723,6 +830,7 @@
       person: true
       gloss: ["Samarath"]
       why: "Greek Σαμαράθ (1 Chronicles 8:21), transliterated by the #182 scheme: Samarath."
+
 - lemma: "Σαμαραῖος"
   senses:
     - sense: name
@@ -751,6 +859,7 @@
       person: true
       gloss: ["Samarei"]
       why: "Greek Σαμαρεί (1 Chronicles 8:18), transliterated by the #182 scheme: Samarei."
+
 - lemma: "Σαμαρειά"
   senses:
     - sense: name
@@ -763,6 +872,14 @@
     - sense: name
       gloss: ["Samareia"]
       why: "Greek Σαμάρεια (3 Kingdoms 13:32), transliterated by the #182 scheme: Samareia. Swete also prints Σαμαρίας, a spelling of the same form (ει and ι), kept under this lemma."
+
+- lemma: "Σαμαρειμώθ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Samareimoth"]
+      why: "(LXX, supplied.) Swete's Σαμαρειμώθ (1 Chronicles 16:5), spelled otherwise than Σεμειραμώθ: a different form of the name, so its own lemma (#197). Greek Σαμαρειμώθ, transliterated by the #182 scheme: Samareimoth."
+
 - lemma: "Σαμαρίας"
   senses:
     - sense: name
@@ -804,12 +921,28 @@
     - sense: sambuca
       gloss: ["sambuca", "sambucas"]
       why: "(LXX, supplied.) A triangular stringed instrument, the sambuca: κιθάρας σαμβύκης καὶ ψαλτηρίου (Daniel 3:5, 7, 10, 15), in the king's music. Its own English name (from the Greek) keeps it apart from κιθάρα \"harp\" and ψαλτήριον."
+
+- lemma: "Σαμεαίς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sameais"]
+      why: "(LXX, supplied.) Swete's Σαμεαίς (2 Esdras 4:17), spelled otherwise than Σαμασά: a different form of the name, so its own lemma (#197). Greek Σαμεαίς, transliterated by the #182 scheme: Sameais."
+
 - lemma: "Σαμεγάρ"
   senses:
     - sense: name
       person: true
       gloss: ["Samegar"]
       why: "Greek Σαμεγάρ (Judges 5:6), transliterated by the #182 scheme: Samegar."
+
+- lemma: "Σαμεέ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Samee"]
+      why: "(LXX, supplied.) Swete's Σαμεέ (2 Esdras 4:9), spelled otherwise than Σαμασά: a different form of the name, so its own lemma (#197). Greek Σαμεέ, transliterated by the #182 scheme: Samee."
+
 - lemma: "Σαμεί"
   senses:
     - sense: name
@@ -822,6 +955,7 @@
       person: true
       gloss: ["Sameia"]
       why: "Greek Σαμειά (1 Chronicles 9:16), transliterated by the #182 scheme: Sameia."
+
 - lemma: "Σαμείν"
   senses:
     - sense: name
@@ -834,6 +968,20 @@
       gloss: ["Sameir"]
       why: "Greek Σαμείρ (Joshua 15:48), transliterated by the #182 scheme: Sameir."
 
+- lemma: "Σαμειραμώθ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sameiramoth"]
+      why: "(LXX, supplied.) Swete's Σαμειραμώθ (1 Chronicles 15:20), spelled otherwise than Σεμειραμώθ: a different form of the name, so its own lemma (#197). Greek Σαμειραμώθ, transliterated by the #182 scheme: Sameiramoth."
+
+- lemma: "Σαμεννάσαρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Samennasar"]
+      why: "(LXX, supplied.) Swete's Σαμεννάσαρ (4 Kingdoms 17:3), spelled otherwise than Σαλαμανάσσαρ: a different form of the name, so its own lemma (#197). Greek Σαμεννάσαρ, transliterated by the #182 scheme: Samennasar."
+
 - lemma: "Σαμερεί"
   senses:
     - sense: name
@@ -841,12 +989,32 @@
       gloss: ["Samerei"]
       why: "Greek Σαμερεί (1 Chronicles 11:45), transliterated by the #182 scheme: Samerei."
 
+- lemma: "Σαμεσά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Samesa"]
+      why: "(LXX, supplied.) Swete's Σαμεσά (2 Esdras 4:23), spelled otherwise than Σαμασά: a different form of the name, so its own lemma (#197). Greek Σαμεσά, transliterated by the #182 scheme: Samesa."
+
+- lemma: "Σάμεχ"
+  senses:
+    - sense: name
+      gloss: ["Samech"]
+      why: "(LXX, supplied.) Swete's Σάμεχ (Lamentations 4:15), spelled otherwise than Σάμχ: a different form of the name, so its own lemma (#197). Greek Σάμεχ, transliterated by the #182 scheme: Samech."
+
 - lemma: "Σαμήρ"
   senses:
     - sense: name
       person: true
       gloss: ["Samer"]
       why: "Greek Σαμήρ (1 Chronicles 7:32), transliterated by the #182 scheme: Samer."
+
+- lemma: "Σαμμαίας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sammaias"]
+      why: "(LXX, supplied.) Swete's Σαμμαίας, Σαμμαίαν, Σαμμαία (2 Chronicles 12:15), spelled otherwise than Σαμαίας: a different form of the name, so its own lemma (#197). Greek Σαμμαίας, transliterated by the #182 scheme: Sammaias."
 
 - lemma: "Σάμμαυς"
   senses:
@@ -860,6 +1028,7 @@
       person: true
       gloss: ["Sammiou"]
       why: "Greek Σαμμιού (1 Chronicles 9:4), transliterated by the #182 scheme: Sammiou."
+
 - lemma: "Σαμνάν"
   senses:
     - sense: name
@@ -1026,6 +1195,12 @@
       gloss: ["make putrid", "made putrid", "makes putrid", "making putrid"]
       why: "(LXX, supplied.) To make rotten (σαπρός): μυῖαι θανατοῦσαι σαπριοῦσιν σκευασίαν ἔλαιον ἡδύσματος (Ecclesiastes 10:1), Attic future."
 
+- lemma: "Σαπφαάδ"
+  senses:
+    - sense: name
+      gloss: ["Sapphaad"]
+      why: "(LXX, supplied.) Swete's Σαπφαάδ (1 Chronicles 7:15), spelled otherwise than Σαλπαάδ: a different form of the name, so its own lemma (#197). Greek Σαπφαάδ, transliterated by the #182 scheme: Sapphaad."
+
 - lemma: "Σαπφείν"
   senses:
     - sense: name
@@ -1074,6 +1249,13 @@
       plural: "Sarathaioi"
       gloss: ["Sarathaios", "Sarathaioi"]
       why: "Greek Σαραθαῖος (1 Chronicles 2:53), transliterated by the #182 scheme: Sarathaios, plural Sarathaioi, the Greek plural."
+
+- lemma: "Σαραιά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Saraia"]
+      why: "(LXX, supplied.) Swete's Σαραιά (1 Chronicles 4:13), an indeclinable form of the name beside the declined Σαραίας: a different form of the name, so its own lemma (#197). Greek Σαραιά, transliterated by the #182 scheme: Saraia."
 
 - lemma: "Σαραίας"
   senses:
@@ -1170,6 +1352,12 @@
       gloss: ["Sarea"]
       why: "Greek Σαρεά (Jeremiah 36:26), transliterated by the #182 scheme: Sarea."
 
+- lemma: "Σάρεδ"
+  senses:
+    - sense: name
+      gloss: ["Sared"]
+      why: "(LXX, supplied.) Swete's Σάρεδ (Numbers 26:26), spelled otherwise than Σέρεδ: a different form of the name, so its own lemma (#197). Greek Σάρεδ, transliterated by the #182 scheme: Sared."
+
 - lemma: "Σαρειρά"
   senses:
     - sense: name
@@ -1195,6 +1383,7 @@
       person: true
       gloss: ["Saria"]
       why: "Greek Σαριά (1 Chronicles 9:44), transliterated by the #182 scheme: Saria."
+
 - lemma: "Σαριού"
   senses:
     - sense: name
@@ -1220,6 +1409,7 @@
     - sense: name
       gloss: ["Sarra"]
       why: "Greek Σάρρα (Genesis 17:15), transliterated by the #182 scheme: Sarra."
+
 - lemma: "σάρξ"
   senses:
     - sense: flesh
@@ -1378,6 +1568,12 @@
       gloss: ["Saph"]
       why: "Greek Σάφ (3 Kingdoms 4:6), transliterated by the #182 scheme: Saph."
 
+- lemma: "Σαφάθ"
+  senses:
+    - sense: name
+      gloss: ["Saphath"]
+      why: "(LXX, supplied.) Swete's Σαφάθ (3 Kingdoms 19:16), spelled otherwise than Σαφάτ: a different form of the name, so its own lemma (#197). Greek Σαφάθ, transliterated by the #182 scheme: Saphath."
+
 - lemma: "Σαφάλ"
   senses:
     - sense: name
@@ -1462,6 +1658,7 @@
       person: true
       gloss: ["Saphatia"]
       why: "Greek Σαφατιά (1 Chronicles 9:8), transliterated by the #182 scheme: Saphatia."
+
 - lemma: "Σαφεί"
   senses:
     - sense: name
@@ -1563,6 +1760,13 @@
       gloss: ["Sebama"]
       why: "Greek Σεβαμά (Numbers 32:3), transliterated by the #182 scheme: Sebama."
 
+- lemma: "Σεβανιά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sebania"]
+      why: "(LXX, supplied.) Swete's Σεβανιά (2 Esdras 20:12), spelled otherwise than Σαβανιά: a different form of the name, so its own lemma (#197). Greek Σεβανιά, transliterated by the #182 scheme: Sebania."
+
 - lemma: "Σεβεγών"
   senses:
     - sense: name
@@ -1575,6 +1779,12 @@
       person: true
       gloss: ["Sebee"]
       why: "Greek Σέβεε (1 Chronicles 5:13), transliterated by the #182 scheme: Sebee."
+
+- lemma: "Σεβεκαθά"
+  senses:
+    - sense: name
+      gloss: ["Sebekatha"]
+      why: "(LXX, supplied.) Swete's Σεβεκαθά (1 Chronicles 1:9), spelled otherwise than Σαβακαθά: a different form of the name, so its own lemma (#197). Greek Σεβεκαθά, transliterated by the #182 scheme: Sebekatha."
 
 - lemma: "σέβομαι"
   senses:
@@ -1613,12 +1823,27 @@
       gloss: ["Seddouk"]
       why: "Greek Σεδδούκ (Joshua 19:12), transliterated by the #182 scheme: Seddouk."
 
+- lemma: "Σεδεκιά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sedekia"]
+      why: "(LXX, supplied.) Swete's Σεδεκιά (4 Kingdoms 24:17), an indeclinable form of the name beside the declined Σεδεκίας: a different form of the name, so its own lemma (#197). Greek Σεδεκιά, transliterated by the #182 scheme: Sedekia."
+
 - lemma: "Σεδεκίας"
   senses:
     - sense: name
       person: true
       gloss: ["Sedekias"]
       why: "Greek Σεδεκίας (3 Kingdoms 22:11), transliterated by the #182 scheme: Sedekias."
+
+- lemma: "Σεδεκιού"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sedekiou"]
+      why: "(LXX, supplied.) Swete's Σεδεκιού (3 Kingdoms 22:24), an indeclinable form of the name beside the declined Σεδεκίας: a different form of the name, so its own lemma (#197). Greek Σεδεκιού, transliterated by the #182 scheme: Sedekiou."
+
 - lemma: "Σεδέμ"
   senses:
     - sense: name
@@ -1766,6 +1991,7 @@
       verb: ["make quake", "made quake", "made quake"]
       gloss: ["make quake", "made quake", "makes quake", "making quake"]
       why: "The active, to shake something, make it quake: ὁ σείων τὴν ὑπ’ οὐρανὸν ἐκ θεμελίων (Job 9:6), God shaking the earth from its foundations; Hebrews 12:26 σείσω. \"Make quake\" keeps the word of the passive sense and stays apart from σαλεύω \"shake\". Chosen by word override. For the owner."
+
 - lemma: "Σειών"
   senses:
     - sense: name
@@ -1842,6 +2068,7 @@
       person: true
       gloss: ["Sele"]
       why: "Greek Σέλη (1 Chronicles 11:39), transliterated by the #182 scheme: Sele."
+
 - lemma: "Σεληκάν"
   senses:
     - sense: name
@@ -1875,6 +2102,12 @@
     - sense: sella
       gloss: ["Sella"]
       why: "Greek Σελλά (Joshua 21:35), transliterated by the #182 scheme: Sella."
+
+- lemma: "Σελλή"
+  senses:
+    - sense: name
+      gloss: ["Selle"]
+      why: "(LXX, supplied.) Swete's Σελλή (Numbers 26:49), spelled otherwise than Συλλήμ: a different form of the name, so its own lemma (#197). Greek Σελλή, transliterated by the #182 scheme: Selle."
 
 - lemma: "Σελλήμ"
   senses:
@@ -1974,6 +2207,7 @@
       person: true
       gloss: ["Semaa"]
       why: "Greek Σεμαά (1 Chronicles 8:32), transliterated by the #182 scheme: Semaa."
+
 - lemma: "Σεμάα"
   senses:
     - sense: name
@@ -2000,6 +2234,12 @@
       person: true
       gloss: ["Semeeios"]
       why: "Greek Σεμεεῖος (Esther 1:1a), transliterated by the #182 scheme: Semeeios."
+
+- lemma: "Σεμειρά"
+  senses:
+    - sense: name
+      gloss: ["Semeira"]
+      why: "(LXX, supplied.) Swete's Σεμειρά (1 Chronicles 7:19), spelled otherwise than Συμαέρ: a different form of the name, so its own lemma (#197). Greek Σεμειρά, transliterated by the #182 scheme: Semeira."
 
 - lemma: "Σεμειραμώθ"
   senses:
@@ -2028,6 +2268,7 @@
       person: true
       gloss: ["Semer"]
       why: "Greek Σεμήρ (3 Kingdoms 22:26), transliterated by the #182 scheme: Semer."
+
 - lemma: "Σεμερών"
   senses:
     - sense: name
@@ -2046,6 +2287,12 @@
     - sense: fine-flour
       gloss: ["fine flour"]
       why: "(LXX, supplied.) The finest wheat flour (Genesis 18:6; Revelation 18:13)."
+
+- lemma: "Σεμιούδ"
+  senses:
+    - sense: name
+      gloss: ["Semioud"]
+      why: "(LXX, supplied.) Swete's Σεμιούδ (Numbers 34:20), spelled otherwise than Ἐμιούδ: a different form of the name, so its own lemma (#197). Greek Σεμιούδ, transliterated by the #182 scheme: Semioud."
 
 - lemma: "Σεμιών"
   senses:
@@ -2066,6 +2313,12 @@
     - sense: venerable
       gloss: ["venerable"]
       why: "(LXX form supplied.) Worthy of reverence, dignified: τήν τε ἐργασίαν ὡς σεμνὴν ποιεῖται (Proverbs 6:8a); ῥήσεις σεμναί (15:26); Philippians 4:8; 1 Timothy 3:8."
+
+- lemma: "Σεναάρ"
+  senses:
+    - sense: name
+      gloss: ["Senaar"]
+      why: "(LXX, supplied.) Swete's Σεναάρ (Daniel 1:2), spelled otherwise than Σενναάρ: a different form of the name, so its own lemma (#197). Greek Σεναάρ, transliterated by the #182 scheme: Senaar."
 
 - lemma: "Σενείρ"
   senses:
@@ -2111,6 +2364,18 @@
       gloss: ["Seppharouain"]
       why: "Greek Σεπφαρουάιν (4 Kingdoms 17:24), transliterated by the #182 scheme: Seppharouain."
 
+- lemma: "Σεπφαρουμάιν"
+  senses:
+    - sense: name
+      gloss: ["Seppharoumain"]
+      why: "(LXX, supplied.) Swete's Σεπφαρουμάιν (4 Kingdoms 18:34), spelled otherwise than Σεπφαρουάιν: a different form of the name, so its own lemma (#197). Greek Σεπφαρουμάιν, transliterated by the #182 scheme: Seppharoumain."
+
+- lemma: "Σεπφαρούν"
+  senses:
+    - sense: name
+      gloss: ["Seppharoun"]
+      why: "(LXX, supplied.) Swete's Σεπφαρούν (4 Kingdoms 17:31), spelled otherwise than Σεπφαρουάιν: a different form of the name, so its own lemma (#197). Greek Σεπφαρούν, transliterated by the #182 scheme: Seppharoun."
+
 - lemma: "Σεπφώρ"
   senses:
     - sense: name
@@ -2154,6 +2419,12 @@
       person: true
       gloss: ["Serei"]
       why: "Greek Σερεί (Joshua 15:27), transliterated by the #182 scheme: Serei."
+
+- lemma: "Σέρες"
+  senses:
+    - sense: name
+      gloss: ["Seres"]
+      why: "(LXX, supplied.) Swete's Σέρες (2 Esdras 21:6), spelled otherwise than Φάρες: a different form of the name, so its own lemma (#197). Greek Σέρες, transliterated by the #182 scheme: Seres."
 
 - lemma: "Σερούχ"
   senses:
@@ -2249,6 +2520,12 @@
       gloss: ["Sephpharouain"]
       why: "Greek Σεφφαρουάιν (4 Kingdoms 19:13), transliterated by the #182 scheme: Sephpharouain."
 
+- lemma: "Σεφφαρούν"
+  senses:
+    - sense: name
+      gloss: ["Sephpharoun"]
+      why: "(LXX, supplied.) Swete's Σεφφαρούν (4 Kingdoms 17:31), spelled otherwise than Σεπφαρουάιν: a different form of the name, so its own lemma (#197). Greek Σεφφαρούν, transliterated by the #182 scheme: Sephpharoun."
+
 - lemma: "Σεχεηλού"
   senses:
     - sense: name
@@ -2275,6 +2552,12 @@
       person: true
       gloss: ["Sechonias"]
       why: "Greek Σεχονίας (2 Chronicles 31:15), transliterated by the #182 scheme: Sechonias."
+
+- lemma: "Σεχχώθ"
+  senses:
+    - sense: name
+      gloss: ["Sechchoth"]
+      why: "(LXX, supplied.) Swete's Σεχχώθ (2 Chronicles 4:17), spelled otherwise than Σοκχώθ: a different form of the name, so its own lemma (#197). Greek Σεχχώθ, transliterated by the #182 scheme: Sechchoth."
 
 - lemma: "Σεωρείμ"
   senses:
@@ -2331,6 +2614,13 @@
       gloss: ["Selei"]
       why: "Greek Σηλεί (2 Esdras 21:8), transliterated by the #182 scheme: Selei."
 
+- lemma: "Σηλώ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Selo"]
+      why: "(LXX, supplied.) Swete's Σηλώ (Joshua 18:1), an indeclinable form of the name beside the declined Σηλώμ: a different form of the name, so its own lemma (#197). Greek Σηλώ, transliterated by the #182 scheme: Selo."
+
 - lemma: "Σηλώμ"
   senses:
     - sense: name
@@ -2343,6 +2633,12 @@
       person: true
       gloss: ["Selom"]
       why: "Greek Σηλώμ (2 Esdras 21:7), transliterated by the #182 scheme: Selom."
+
+- lemma: "Σηλών"
+  senses:
+    - sense: name
+      gloss: ["Selon"]
+      why: "(LXX, supplied.) Swete's Σηλών (Numbers 26:20), an indeclinable form of the name beside the declined Σηλώμ: a different form of the name, so its own lemma (#197). Greek Σηλών, transliterated by the #182 scheme: Selon."
 
 - lemma: "Σηλωνεί"
   senses:
@@ -2471,6 +2767,7 @@
       person: true
       gloss: ["Sthyr"]
       why: "Greek Σθύρ (1 Chronicles 11:35), transliterated by the #182 scheme: Sthyr."
+
 - lemma: "σιαγών"
   senses:
     - sense: jawbone
@@ -3161,6 +3458,12 @@
       gloss: ["two hundred fifty"]
       why: "Not a word but a numeral written with Greek letters, σ (200) + ν (50) with the keraia ʹ: 250 (Exodus 30:23, as Swete prints it, between the spelled-out numerals of the verse). Rendered as the numeral words, like διακόσιοι πεντήκοντα \"two hundred fifty\" later in the same verse. Other letter numerals (Numbers, Judges) get entries of their own, each lemma the letters as printed."
 
+- lemma: "Σοβάκ"
+  senses:
+    - sense: name
+      gloss: ["Sobak"]
+      why: "(LXX, supplied.) Swete's Σοβάκ (1 Chronicles 1:32), spelled otherwise than Ἰεσβόκ: a different form of the name, so its own lemma (#197). Greek Σοβάκ, transliterated by the #182 scheme: Sobak."
+
 - lemma: "Σόβαλ"
   senses:
     - sense: name
@@ -3195,6 +3498,7 @@
       person: true
       gloss: ["Sobochai"]
       why: "Greek Σοβοχαί (1 Chronicles 11:29), transliterated by the #182 scheme: Sobochai."
+
 - lemma: "Σόδομα"
   senses:
     - sense: name
@@ -3223,6 +3527,12 @@
     - sense: name
       gloss: ["Soene"]
       why: "Greek Σοήνη (Isaiah 43:3), transliterated by the #182 scheme: Soene."
+
+- lemma: "Σοκχωθά"
+  senses:
+    - sense: name
+      gloss: ["Sokchotha"]
+      why: "(LXX, supplied.) Swete's Σοκχώθα, Σοκχωθά (Exodus 12:37), spelled otherwise than Σοκχώθ: a different form of the name, so its own lemma (#197). Greek Σοκχωθά, transliterated by the #182 scheme: Sokchotha."
 
 - lemma: "Σομαιώθ"
   senses:
@@ -3264,6 +3574,7 @@
     - sense: name
       gloss: ["Somologennounein"]
       why: "Greek Σομολογεννουνείν (1 Chronicles 11:34), transliterated by the #182 scheme: Somologennounein."
+
 - lemma: "Σοννάμ"
   senses:
     - sense: name
@@ -3290,6 +3601,12 @@
     - sense: tyre
       gloss: ["Sor"]
       why: "Greek Σόρ (Ezekiel 26:2), transliterated by the #182 scheme: Sor."
+
+- lemma: "Σορέ"
+  senses:
+    - sense: name
+      gloss: ["Sore"]
+      why: "(LXX, supplied.) Swete's Σορέ (1 Chronicles 7:30), spelled otherwise than Κάρα: a different form of the name, so its own lemma (#197). Greek Σορέ, transliterated by the #182 scheme: Sore."
 
 - lemma: "Σοσομαί"
   senses:
@@ -3374,6 +3691,12 @@
       gloss: ["Sounan"]
       why: "Greek Σουνάν (Joshua 19:18), transliterated by the #182 scheme: Sounan."
 
+- lemma: "Σουνεί"
+  senses:
+    - sense: name
+      gloss: ["Sounei"]
+      why: "(LXX, supplied.) Swete's Σουνεί (Numbers 26:15), spelled otherwise than Σαυνίς: a different form of the name, so its own lemma (#197). Greek Σουνεί, transliterated by the #182 scheme: Sounei."
+
 - lemma: "Σούρ"
   senses:
     - sense: name
@@ -3437,6 +3760,12 @@
     - sense: name
       gloss: ["Sousei"]
       why: "Greek Σουσεί (Numbers 13:11), transliterated by the #182 scheme: Sousei."
+
+- lemma: "Σουτάλα"
+  senses:
+    - sense: name
+      gloss: ["Soutala"]
+      why: "(LXX, supplied.) Swete's Σουτάλα (Numbers 26:35), spelled otherwise than Σουτάλααμ: a different form of the name, so its own lemma (#197). Greek Σουτάλα, transliterated by the #182 scheme: Soutala."
 
 - lemma: "Σουτάλααμ"
   senses:
@@ -4322,6 +4651,7 @@
     - sense: warfare
       gloss: ["warfare", "warfares"]
       why: "Military service, an expedition, warfare (2 Corinthians 10:4; 1 Timothy 1:18): ὁ δοῦλός σου ἐξῆλθεν ἐπὶ τὴν στρατείαν τοῦ πολέμου (3 Kingdoms 20:39). \"Warfare\" because στρατεύομαι has \"campaign\" and πόλεμος \"war\". (LXX form supplied.)"
+
 - lemma: "στρατεύομαι"
   senses:
     - sense: campaign
@@ -4362,6 +4692,7 @@
       person: true
       gloss: ["army herald", "army heralds"]
       why: "(LXX, supplied.) A herald of the army: ἔστη ὁ στρατοκήρυξ δύνοντος τοῦ ἡλίου λέγων (3 Kingdoms 22:36). στρατός + κῆρυξ \"herald\"."
+
 - lemma: "στρατοπεδεύω"
   senses:
     - sense: encamp
@@ -5007,6 +5338,7 @@
       person: true
       gloss: ["fellow helper", "fellow helpers"]
       why: "(LXX, supplied.) A helper with others, an ally: τριάκοντα καὶ δύο βασιλεῖς συνβοηθοὶ μετ’ αὐτοῦ (3 Kingdoms 20:16, Swete's unassimilated συν-). σύν + βοηθός \"helper\"."
+
 - lemma: "συμβολή"
   senses:
     - sense: coupling
@@ -5320,6 +5652,7 @@
     - sense: escort
       gloss: ["escort", "escorted", "escorts", "escorting"]
       why: "(LXX, supplied.) To join in sending someone on the way, escort (Genesis 18:16 συνπροπέμπων αὐτούς, Swete's unassimilated spelling). The simple προπέμπω (Acts 15:3; Romans 15:24) will need its own English."
+
 - lemma: "συμπρόσειμι"
   senses:
     - sense: be-present-with
@@ -5681,6 +6014,7 @@
       person: true
       gloss: ["councilor", "councilors"]
       why: "(LXX, supplied.) One who sits with others in council, assessor, councilor (σύν + ἕδρα \"seat\"; συνέδριον \"council\"): πορευόμενοι ἐπὶ ὁδοὺς συνέδρων (Judges 5:10)."
+
 - lemma: "συνείδησις"
   senses:
     - sense: conscience
@@ -5922,6 +6256,7 @@
     - sense: enrollment
       gloss: ["enrollment", "enrollments"]
       why: "(LXX, supplied.) A grouping into companies (σύν + λόχος \"band\"), and so a muster roll, an enrollment: Καὶ πᾶς Ἰσραὴλ ὁ συνλοχισμὸς αὐτῶν (1 Chronicles 9:1), where the Hebrew has \"were enrolled by genealogies\". Swete prints the unassimilated συν-."
+
 - lemma: "συννεφέω"
   senses:
     - sense: mass
@@ -6210,6 +6545,7 @@
     - sense: whistling
       gloss: ["whistling", "whistlings"]
       why: "(LXX, supplied.) A whistling, piping (συρίζω \"whistle\"): τοῦ ἀκοῦσαι συρισμοῦ ἀγγέλων (Judges 5:16), Reuben sitting among the herds; whose pipes are meant is left as the Greek has it."
+
 - lemma: "συντριμμός"
   senses:
     - sense: shattering
@@ -6310,6 +6646,7 @@
     - sense: commotion
       gloss: ["commotion", "commotions"]
       why: "(LXX, supplied.) A shaking together, a great shaking or quake: καὶ μετὰ τὸ πνεῦμα συνσεισμός, οὐκ ἐν τῷ συνσεισμῷ Κύριος (3 Kingdoms 19:11-12; Swete's unassimilated συν-). \"Commotion\" because σείω has \"quake\" and σεισμός will want \"earthquake\"."
+
 - lemma: "συσσείω"
   senses:
     - sense: rattle
@@ -6536,6 +6873,7 @@
       actor: person
       gloss: ["hammer", "hammered", "hammers", "hammering"]
       why: "(LXX, supplied.) To strike with a hammer, hammer (σφῦρα \"hammer\" + κόπτω \"strike\"): καὶ ἐσφυροκόπησεν Σεισαρά (Judges 5:26). For the owner: \"hammer\" is also σφῦρα's English, the noun of the same root in the same verse; the verb has no other plain English, and the Greek on hover tells them apart."
+
 - lemma: "σφυροκόπος"
   senses:
     - sense: hammerer
@@ -6634,6 +6972,24 @@
       gloss: ["Soaz"]
       why: "Greek Σωάζ (1 Chronicles 26:14), transliterated by the #182 scheme: Soaz."
 
+- lemma: "Σώβ"
+  senses:
+    - sense: name
+      gloss: ["Sob"]
+      why: "(LXX, supplied.) Swete's Σώβ (1 Chronicles 1:40), spelled otherwise than Σώφ: a different form of the name, so its own lemma (#197). Greek Σώβ, transliterated by the #182 scheme: Sob."
+
+- lemma: "Σωβάν"
+  senses:
+    - sense: name
+      gloss: ["Soban"]
+      why: "(LXX, supplied.) Swete's Σωβάν (1 Chronicles 3:5), spelled otherwise than Σωβάβ: a different form of the name, so its own lemma (#197). Greek Σωβάν, transliterated by the #182 scheme: Soban."
+
+- lemma: "Σωβάρ"
+  senses:
+    - sense: name
+      gloss: ["Sobar"]
+      why: "(LXX, supplied.) Swete's Σωβάρ (1 Chronicles 2:50), spelled otherwise than Σωβάλ: a different form of the name, so its own lemma (#197). Greek Σωβάρ, transliterated by the #182 scheme: Sobar."
+
 - lemma: "Σωβήκ"
   senses:
     - sense: name
@@ -6641,11 +6997,29 @@
       gloss: ["Sobek"]
       why: "Greek Σωβήκ (2 Esdras 20:24), transliterated by the #182 scheme: Sobek."
 
+- lemma: "Σωγλάμ"
+  senses:
+    - sense: name
+      gloss: ["Soglam"]
+      why: "(LXX, supplied.) Swete's Σωγλάμ (1 Chronicles 12:20), spelled otherwise than Σεκελάκ: a different form of the name, so its own lemma (#197). Greek Σωγλάμ, transliterated by the #182 scheme: Soglam."
+
+- lemma: "Σῶε"
+  senses:
+    - sense: name
+      gloss: ["Soe"]
+      why: "(LXX, supplied.) Swete's Σῶε (1 Chronicles 1:32), spelled otherwise than Σωύε: a different form of the name, so its own lemma (#197). Greek Σῶε, transliterated by the #182 scheme: Soe."
+
 - lemma: "σῴζω"
   senses:
     - sense: save
       gloss: ["save", "saved", "saves", "saving"]
       why: "To save, rescue, keep safe (Genesis 19:17 Σώζων σῶζε τὴν σεαυτοῦ ψυχήν, 19:20, 22; Matthew 1:21). The middle σώζου, \"save [yourself]\", is rendered active."
+
+- lemma: "Σωθάλαθ"
+  senses:
+    - sense: name
+      gloss: ["Sothalath"]
+      why: "(LXX, supplied.) Swete's Σωθάλαθ (1 Chronicles 7:20), spelled otherwise than Σουτάλααμ: a different form of the name, so its own lemma (#197). Greek Σωθάλαθ, transliterated by the #182 scheme: Sothalath."
 
 - lemma: "Σωθηβά"
   senses:
@@ -6659,12 +7033,14 @@
       person: true
       gloss: ["Sokel"]
       why: "Greek Σωκήλ (1 Chronicles 8:14), transliterated by the #182 scheme: Sokel."
+
 - lemma: "Σωιήκ"
   senses:
     - sense: name
       person: true
       gloss: ["Soiek"]
       why: "Greek Σωιήκ (1 Chronicles 8:25), transliterated by the #182 scheme: Soiek."
+
 - lemma: "Σωκαθιείμ"
   senses:
     - sense: name
@@ -6673,12 +7049,24 @@
       gloss: ["Sokathieim"]
       why: "Greek Σωκαθιείμ (1 Chronicles 2:55), transliterated by the #182 scheme: Sokathieim."
 
+- lemma: "Σωκλά"
+  senses:
+    - sense: name
+      gloss: ["Sokla"]
+      why: "(LXX, supplied.) Swete's Σωκλά (1 Chronicles 12:1), spelled otherwise than Σεκελάκ: a different form of the name, so its own lemma (#197). Greek Σωκλά, transliterated by the #182 scheme: Sokla."
+
 - lemma: "Σωλά"
   senses:
     - sense: name
       person: true
       gloss: ["Sola"]
       why: "Greek Σωλά (1 Chronicles 7:32), transliterated by the #182 scheme: Sola."
+
+- lemma: "Σωλάμ"
+  senses:
+    - sense: name
+      gloss: ["Solam"]
+      why: "(LXX, supplied.) Swete's Σωλάμ (1 Chronicles 1:40), spelled otherwise than Γωλών: a different form of the name, so its own lemma (#197). Greek Σωλάμ, transliterated by the #182 scheme: Solam."
 
 - lemma: "σῶμα"
   senses:
@@ -6743,6 +7131,12 @@
       gloss: ["Soel"]
       why: "Greek Σωήλ (2 Esdras 2:44), transliterated by the #182 scheme: Soel."
 
+- lemma: "Σωμάν"
+  senses:
+    - sense: name
+      gloss: ["Soman"]
+      why: "(LXX, supplied.) Swete's Σωμάν (1 Kingdoms 28:4), spelled otherwise than Σουνάν: a different form of the name, so its own lemma (#197). Greek Σωμάν, transliterated by the #182 scheme: Soman."
+
 - lemma: "σωματοποιέω"
   senses:
     - sense: embody
@@ -6763,6 +7157,18 @@
       person: true
       gloss: ["Somaneitis"]
       why: "Greek Σωμανεῖτις (3 Kingdoms 1:3), transliterated by the #182 scheme: Somaneitis."
+
+- lemma: "Σωμμωρών"
+  senses:
+    - sense: name
+      gloss: ["Sommoron"]
+      why: "(LXX, supplied.) Swete's Σωμμωρών (2 Esdras 4:10), an indeclinable form of the name beside the declined Σαμάρεια: a different form of the name, so its own lemma (#197). Greek Σωμμωρών, transliterated by the #182 scheme: Sommoron."
+
+- lemma: "Σωνάν"
+  senses:
+    - sense: name
+      gloss: ["Sonan"]
+      why: "(LXX, supplied.) Swete's Σωνάν (1 Chronicles 1:40), an indeclinable form of the name beside the declined Ἀνά: a different form of the name, so its own lemma (#197). Greek Σωνάν, transliterated by the #182 scheme: Sonan."
 
 - lemma: "Σωρείν"
   senses:
@@ -6797,6 +7203,13 @@
     - sense: pile
       gloss: ["pile", "piles"]
       why: "(LXX, supplied.) A heap, pile: σωρὸν λίθων μέγαν raised over Achar and over the king of Gai (Joshua 7:26; 8:29; Romans 12:20 has the word's kin σωρεύω). \"Pile\" because βουνός has \"heap\"; στοιβάζω has the verb \"pile\"."
+
+- lemma: "Σωσάμ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Sosam"]
+      why: "(LXX, supplied.) Swete's Σωσάμ (1 Chronicles 2:34), spelled otherwise than Σωσάν: a different form of the name, so its own lemma (#197). Greek Σωσάμ, transliterated by the #182 scheme: Sosam."
 
 - lemma: "Σωσάν"
   senses:
@@ -6888,6 +7301,12 @@
       gloss: ["Sopheir"]
       why: "Greek Σωφείρ (3 Kingdoms 16:28f), transliterated by the #182 scheme: Sopheir."
 
+- lemma: "Σωφείρα"
+  senses:
+    - sense: name
+      gloss: ["Sopheira"]
+      why: "(LXX, supplied.) Swete's Σωφείρα (2 Chronicles 8:18), spelled otherwise than Σωφείρ: a different form of the name, so its own lemma (#197). Greek Σωφείρα, transliterated by the #182 scheme: Sopheira."
+
 - lemma: "σωφέρ"
   senses:
     - sense: sopher
@@ -6937,6 +7356,12 @@
     - sense: name
       gloss: ["Sochetha"]
       why: "Greek Σωχηθά (1 Chronicles 4:22), transliterated by the #182 scheme: Sochetha."
+
+- lemma: "Σωχώ"
+  senses:
+    - sense: name
+      gloss: ["Socho"]
+      why: "(LXX, supplied.) Swete's Σωχώ (2 Chronicles 28:18), spelled otherwise than Σωχά: a different form of the name, so its own lemma (#197). Greek Σωχώ, transliterated by the #182 scheme: Socho."
 
 - lemma: "Σωχών"
   senses:

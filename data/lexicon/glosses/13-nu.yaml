@@ -3,6 +3,7 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "Νααμιά"
   senses:
     - sense: name
@@ -30,6 +31,7 @@
       person: true
       gloss: ["Naarai"]
       why: "Greek Νααραί (1 Chronicles 11:37), transliterated by the #182 scheme: Naarai."
+
 - lemma: "Νααρνάν"
   senses:
     - sense: name
@@ -54,12 +56,25 @@
       gloss: ["Nabaal"]
       why: "Greek Ναβαάλ (Joshua 19:15), transliterated by the #182 scheme: Nabaal."
 
+- lemma: "Ναβάθ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Nabath"]
+      why: "(LXX, supplied.) Swete's Ναβάθ (3 Kingdoms 11:26), spelled otherwise than Ναβάτ: a different form of the name, so its own lemma (#197). Greek Ναβάθ, transliterated by the #182 scheme: Nabath."
+
 - lemma: "Ναβάτ"
   senses:
     - sense: name
       person: true
       gloss: ["Nabat"]
       why: "Greek Ναβάτ (3 Kingdoms 11:26), transliterated by the #182 scheme: Nabat."
+
+- lemma: "Ναβδαιήλ"
+  senses:
+    - sense: name
+      gloss: ["Nabdaiel"]
+      why: "(LXX, supplied.) Swete's Ναβδαιήλ (1 Chronicles 1:29), spelled otherwise than Ναβδεήλ: a different form of the name, so its own lemma (#197). Greek Ναβδαιήλ, transliterated by the #182 scheme: Nabdaiel."
 
 - lemma: "Ναβουζαρδάν"
   senses:
@@ -121,6 +136,12 @@
       person: true
       gloss: ["Nagargasnaser"]
       why: "Greek Ναγαργασνασέρ (Jeremiah 39:3), transliterated by the #182 scheme: Nagargasnaser."
+
+- lemma: "Νάγεθ"
+  senses:
+    - sense: name
+      gloss: ["Nageth"]
+      why: "(LXX, supplied.) Swete's Νάγεθ (1 Chronicles 14:6), spelled otherwise than Ναγέδ: a different form of the name, so its own lemma (#197). Greek Νάγεθ, transliterated by the #182 scheme: Nageth."
 
 - lemma: "Ναδασαί"
   senses:
@@ -269,6 +290,13 @@
       gloss: ["Nathalias"]
       why: "Greek Ναθαλίας (1 Chronicles 25:2), transliterated by the #182 scheme: Nathalias."
 
+- lemma: "Ναθανιά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Nathania"]
+      why: "(LXX, supplied.) Swete's Ναθανιά (2 Esdras 22:35), an indeclinable form of the name beside the declined Ναθανίας: a different form of the name, so its own lemma (#197). Greek Ναθανιά, transliterated by the #182 scheme: Nathania."
+
 - lemma: "Ναθανίας"
   senses:
     - sense: name
@@ -283,6 +311,14 @@
       plural: "Natheinim"
       gloss: ["Natheinim"]
       why: "Greek Ναθεινίμ (2 Esdras 2:43), transliterated by the #182 scheme: Natheinim, the same in the plural."
+
+- lemma: "Ναθεινίν"
+  senses:
+    - sense: name
+      person: true
+      plural: "Natheinin"
+      gloss: ["Natheinin"]
+      why: "(LXX, supplied.) Swete's Ναθεινίν (2 Esdras 2:58), spelled otherwise than Ναθεινίμ: a different form of the name, so its own lemma (#197). Greek Ναθεινίν, transliterated by the #182 scheme: Natheinin, the same in the plural."
 
 - lemma: "ναθουρείμ"
   senses:
@@ -358,12 +394,26 @@
       person: true
       gloss: ["Namesthei"]
       why: "Greek Ναμεσθεί (3 Kingdoms 19:16), transliterated by the #182 scheme: Namesthei."
+
 - lemma: "Ναμεσσεί"
   senses:
     - sense: name
       person: true
       gloss: ["Namessei"]
       why: "Greek Ναμεσσεί (4 Kingdoms 9:2), transliterated by the #182 scheme: Namessei."
+
+- lemma: "Ναμεσσείας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Namesseias"]
+      why: "(LXX, supplied.) Swete's Ναμεσσείου (4 Kingdoms 9:20), spelled otherwise than Ναμεσσεί: a different form of the name, so its own lemma (#197). Greek Ναμεσσείας, transliterated by the #182 scheme: Namesseias."
+
+- lemma: "Ναμνά"
+  senses:
+    - sense: name
+      gloss: ["Namna"]
+      why: "(LXX, supplied.) Swete's Ναμνά (1 Chronicles 1:39), spelled otherwise than Θαμνά: a different form of the name, so its own lemma (#197). Greek Ναμνά, transliterated by the #182 scheme: Namna."
 
 - lemma: "Ναμουήλ"
   senses:
@@ -445,6 +495,12 @@
       gloss: ["Nasous"]
       why: "Greek Νασούς (2 Esdras 2:54), transliterated by the #182 scheme: Nasous."
 
+- lemma: "Νασσών"
+  senses:
+    - sense: name
+      gloss: ["Nasson"]
+      why: "(LXX, supplied.) Swete's Νασσών (Numbers 1:7), spelled otherwise than Ναασσών: a different form of the name, so its own lemma (#197). Greek Νασσών, transliterated by the #182 scheme: Nasson."
+
 - lemma: "Ναυή"
   senses:
     - sense: name
@@ -468,6 +524,12 @@
     - sense: seafaring
       gloss: ["seafaring"]
       why: "(LXX, supplied.) Of ships, seafaring (ναῦς \"boat\"): ἄνδρας ναυτικοὺς ἐλαύνειν εἰδότας θάλασσαν (3 Kingdoms 9:27)."
+
+- lemma: "Νάφαθ"
+  senses:
+    - sense: name
+      gloss: ["Naphath"]
+      why: "(LXX, supplied.) Swete's Νάφαθ (1 Chronicles 3:7), spelled otherwise than Νάφεκ: a different form of the name, so its own lemma (#197). Greek Νάφαθ, transliterated by the #182 scheme: Naphath."
 
 - lemma: "Ναφεισαδαῖος"
   senses:
@@ -526,12 +588,25 @@
     - sense: nachali
       gloss: ["nachali"]
       why: "(LXX, supplied.) A Hebrew word left untranslated in the Greek, lowercase in Swete, indeclinable: Οὐρεὶ ἐκ ναχαλεὶ Γάας (1 Chronicles 11:32), the Hebrew nahale, \"brooks of\" Gaash (2 Kingdoms 23:30 has ἀπὸ χειμάρρων). Kept in transliteration as the Greek keeps it. For the owner."
+
 - lemma: "Νάχεθ"
   senses:
     - sense: name
       person: true
       gloss: ["Nacheth"]
       why: "Greek Νάχεθ (1 Chronicles 4:19), transliterated by the #182 scheme: Nacheth."
+
+- lemma: "Νάχες"
+  senses:
+    - sense: name
+      gloss: ["Naches"]
+      why: "(LXX, supplied.) Swete's Νάχες (1 Chronicles 1:37), spelled otherwise than Νάχομ: a different form of the name, so its own lemma (#197). Greek Νάχες, transliterated by the #182 scheme: Naches."
+
+- lemma: "Νάχοθ"
+  senses:
+    - sense: name
+      gloss: ["Nachoth"]
+      why: "(LXX, supplied.) Swete's Νάχοθ (Genesis 36:17), spelled otherwise than Νάχομ: a different form of the name, so its own lemma (#197). Greek Νάχοθ, transliterated by the #182 scheme: Nachoth."
 
 - lemma: "Νάχομ"
   senses:
@@ -606,11 +681,25 @@
       gloss: ["Neemios"]
       why: "Greek Νεέμιος (2 Esdras 2:2), transliterated by the #182 scheme: Neemios."
 
+- lemma: "Νεερέ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Neere"]
+      why: "(LXX, supplied.) Swete's Νεερέ (1 Chronicles 11:30), spelled otherwise than Νοερέ: a different form of the name, so its own lemma (#197). Greek Νεερέ, transliterated by the #182 scheme: Neere."
+
 - lemma: "Νεεσσαράν"
   senses:
     - sense: name
       gloss: ["Neessaran"]
       why: "Greek Νεεσσαράν (1 Kingdoms 21:7), transliterated by the #182 scheme: Neessaran."
+
+- lemma: "Νεθωφατεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Nethophatei"]
+      why: "(LXX, supplied.) Swete's Νεθωφατεί (1 Chronicles 11:30), spelled otherwise than Νετωφατεί: a different form of the name, so its own lemma (#197). Greek Νεθωφατεί, transliterated by the #182 scheme: Nethophatei."
 
 - lemma: "νεῖκος"
   senses:
@@ -735,6 +824,12 @@
       gloss: ["Netouphat"]
       why: "Greek Νετουφάτ (1 Chronicles 27:13), transliterated by the #182 scheme: Netouphat."
 
+- lemma: "Νετωφά"
+  senses:
+    - sense: name
+      gloss: ["Netopha"]
+      why: "(LXX, supplied.) Swete's Νετωφά (2 Esdras 2:22), spelled otherwise than Νετουφάτ: a different form of the name, so its own lemma (#197). Greek Νετωφά, transliterated by the #182 scheme: Netopha."
+
 - lemma: "Νετωφατεί"
   senses:
     - sense: name
@@ -785,6 +880,12 @@
       gloss: ["Nephthalei"]
       why: "Greek Νεφθαλεί (Genesis 30:8), transliterated by the #182 scheme: Nephthalei."
 
+- lemma: "Νεφθαλείμ"
+  senses:
+    - sense: name
+      gloss: ["Nephthaleim"]
+      why: "(LXX, supplied.) Swete's Νεφθαλείμ (Genesis 35:25), spelled otherwise than Νεφθαλεί: a different form of the name, so its own lemma (#197). Greek Νεφθαλείμ, transliterated by the #182 scheme: Nephthaleim."
+
 - lemma: "Νεφθαλιείμ"
   senses:
     - sense: name
@@ -827,6 +928,13 @@
       person: true
       gloss: ["Nechao"]
       why: "Greek Νεχαώ (4 Kingdoms 23:29), transliterated by the #182 scheme: Nechao."
+
+- lemma: "Νεχωδά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Nechoda"]
+      why: "(LXX, supplied.) Swete's Νεχωδά (2 Esdras 2:48), spelled otherwise than Νεκωδά: a different form of the name, so its own lemma (#197). Greek Νεχωδά, transliterated by the #182 scheme: Nechoda."
 
 - lemma: "νεχωθά"
   senses:
@@ -872,6 +980,13 @@
       person: true
       gloss: ["Ner"]
       why: "Greek Νήρ (1 Kingdoms 14:50), transliterated by the #182 scheme: Ner."
+
+- lemma: "Νηρεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Nerei"]
+      why: "(LXX, supplied.) Swete's Νηρεί (1 Kingdoms 14:50), spelled otherwise than Νήρ: a different form of the name, so its own lemma (#197). Greek Νηρεί, transliterated by the #182 scheme: Nerei."
 
 - lemma: "Νηρείας"
   senses:
@@ -999,6 +1114,12 @@
       gloss: ["Noeman"]
       why: "Greek Νοεμάν (Genesis 46:21), transliterated by the #182 scheme: Noeman."
 
+- lemma: "Νοεμανεί"
+  senses:
+    - sense: name
+      gloss: ["Noemanei"]
+      why: "(LXX, supplied.) Swete's Νοεμανεί (Numbers 26:40), spelled otherwise than Νοεμάν: a different form of the name, so its own lemma (#197). Greek Νοεμανεί, transliterated by the #182 scheme: Noemanei."
+
 - lemma: "Νοερέ"
   senses:
     - sense: name
@@ -1057,6 +1178,12 @@
       gloss: ["pasture", "pastures"]
       why: "Pasture, grazing ground (Genesis 47:4 οὐ γάρ ἐστιν νομὴ τοῖς κτήνεσιν, \"for there is not pasture for the livestock\"; John 10:9). The spreading of a sore (2 Timothy 2:17) will be its own sense. (LXX form supplied.)"
 
+- lemma: "Νόμμα"
+  senses:
+    - sense: name
+      gloss: ["Nomma"]
+      why: "(LXX, supplied.) Swete's Νόμμα (1 Kingdoms 22:11), spelled otherwise than Νόμβα: a different form of the name, so its own lemma (#197). Greek Νόμμα, transliterated by the #182 scheme: Nomma."
+
 - lemma: "νομοθέσμως"
   senses:
     - sense: by-statute
@@ -1094,6 +1221,7 @@
       person: true
       gloss: ["Nooza"]
       why: "Greek Νοοζά (1 Chronicles 11:30), transliterated by the #182 scheme: Nooza."
+
 - lemma: "Νοομά"
   senses:
     - sense: name
@@ -1107,6 +1235,13 @@
       person: true
       gloss: ["Noome"]
       why: "Greek Νοομέ (1 Chronicles 7:20), transliterated by the #182 scheme: Noome."
+
+- lemma: "Νοομμά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Noomma"]
+      why: "(LXX, supplied.) Swete's Νοομμά (2 Chronicles 12:13), spelled otherwise than Ναανάν: a different form of the name, so its own lemma (#197). Greek Νοομμά, transliterated by the #182 scheme: Noomma."
 
 - lemma: "νοσερός"
   senses:
@@ -1183,6 +1318,12 @@
     - sense: admonition
       gloss: ["admonition", "admonitions"]
       why: "(LXX, supplied.) Admonition, the noun of νουθετέω \"admonish\": παραβαλεῖς δὲ αὐτὴν ἐπὶ νουθέτησιν τῷ υἱῷ σου (Proverbs 2:2). The New Testament has νουθεσία."
+
+- lemma: "Νούμ"
+  senses:
+    - sense: name
+      gloss: ["Noum"]
+      why: "(LXX, supplied.) Swete's Νούμ (1 Chronicles 7:27), spelled otherwise than Ναυή: a different form of the name, so its own lemma (#197). Greek Νούμ, transliterated by the #182 scheme: Noum."
 
 - lemma: "Νούν"
   senses:
@@ -1367,6 +1508,13 @@
       person: true
       gloss: ["Noroel"]
       why: "Greek Νωρωήλ (1 Chronicles 4:18), transliterated by the #182 scheme: Noroel."
+
+- lemma: "Νωτεφατεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Notephatei"]
+      why: "(LXX, supplied.) Swete's Νωτεφατεί (1 Chronicles 9:16), spelled otherwise than Νετωφατεί: a different form of the name, so its own lemma (#197). Greek Νωτεφατεί, transliterated by the #182 scheme: Notephatei."
 
 - lemma: "νῶτος"
   senses:

@@ -3,6 +3,7 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "παγετός"
   senses:
     - sense: frost
@@ -441,6 +442,7 @@
       verb: ["put aside", "put aside", "put aside"]
       gloss: ["put aside", "puts aside", "putting aside"]
       why: "(LXX sense.) To lead aside, remove: πάραγε πονηρίαν ἀπὸ σαρκός σου (Ecclesiastes 11:10), put aside evil from your flesh. Its object is a thing, so neither \"lead past\" (a person) nor \"pass along\" fits. Chosen by the form row πάραγε."
+
 - lemma: "παραδείκνυμι"
   senses:
     - sense: point-out
@@ -1263,6 +1265,7 @@
     - sense: enragement
       gloss: ["enragement", "enragements"]
       why: "(LXX, supplied.) What provokes anger, a provocation: περὶ τῶν παροργισμάτων ὧν παρώργισας (3 Kingdoms 21:22). The noun of παροργίζω \"enrage\", so \"enragement\"; παροξυσμός has \"provocation\"."
+
 - lemma: "παροργισμός"
   senses:
     - sense: exasperation
@@ -1350,6 +1353,7 @@
       person: true
       gloss: ["Paschor"]
       why: "Greek Πασχώρ (1 Chronicles 9:12), transliterated by the #182 scheme: Paschor."
+
 - lemma: "πατάσσω"
   senses:
     - sense: strike
@@ -1751,6 +1755,7 @@
     - sense: five-times
       gloss: ["five times"]
       why: "Five times (2 Corinthians 11:24): Πεντάκις ἐγὼ ἐξορκίζω σε (3 Kingdoms 22:16), the king's oath to Micaiah. (LXX form supplied.)"
+
 - lemma: "πεντακισχίλιοι"
   senses:
     - sense: five-thousand
@@ -1768,6 +1773,7 @@
     - sense: five-cubit
       gloss: ["five-cubit"]
       why: "(LXX, supplied.) Five cubits high (πέντε + πῆχυς): ἄνδρα ὁρατὸν πεντάπηχυν (1 Chronicles 11:23), the Egyptian Benaiah struck down."
+
 - lemma: "πενταπλασίως"
   senses:
     - sense: fivefold
@@ -2599,6 +2605,12 @@
       gloss: ["rock", "rocks"]
       why: "Rock, a mass of rock (Exodus 17:6, the rock in Horeb struck for water; Matthew 7:24; 1 Corinthians 10:4, recalling it). \"Rock\" keeps it apart from λίθος \"stone\". (LXX form supplied.)"
 
+- lemma: "Πετρεφῆς"
+  senses:
+    - sense: name
+      gloss: ["Petrephes"]
+      why: "(LXX, supplied.) Swete's Πετρεφῆ, Πετρεφῇ (Genesis 37:36), spelled otherwise than Πετεφρῆς: a different form of the name, so its own lemma (#197). Greek Πετρεφῆς, transliterated by the #182 scheme: Petrephes."
+
 - lemma: "πέτρινος"
   senses:
     - sense: rocky
@@ -3286,6 +3298,7 @@
     - sense: lung
       gloss: ["lung", "lungs"]
       why: "(LXX, supplied.) The lung: the arrow struck the king ἀνὰ μέσον τοῦ πνεύμονος καὶ ἀνὰ μέσον τοῦ θώρακος (3 Kingdoms 22:34), between the lung and the breastplate."
+
 - lemma: "πνέω"
   senses:
     - sense: blow
@@ -3458,6 +3471,7 @@
     - sense: fleece
       gloss: ["fleece", "fleeces"]
       why: "(LXX, supplied.) A shorn fleece of wool: ἰδοὺ ἐγὼ τίθημι τὸν πόκον τοῦ ἐρίου ἐν τῇ ἅλωνι (Judges 6:37-40), Gideon's sign."
+
 - lemma: "Πολαμάχ"
   senses:
     - sense: name
@@ -5479,6 +5493,7 @@
       verb: ["become poor", "became poor", "become poor"]
       gloss: ["become poor", "became poor", "becomes poor", "becoming poor"]
       why: "(LXX, supplied.) To be or become poor (πτωχός \"poor\"): καὶ ἐπτώχευσεν Ἰσραὴλ σφόδρα ἀπὸ προσώπου Μαδιάμ (Judges 6:6); 2 Corinthians 8:9, he became poor for your sakes."
+
 - lemma: "πτωχίζω"
   senses:
     - sense: impoverish

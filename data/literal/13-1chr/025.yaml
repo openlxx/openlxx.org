@@ -21,7 +21,7 @@
     - ["and", 17]
     - ["Haiman", [18, heman, "Αἱμάν"]]
     - ["and", 19]
-    - ["Ideithoum", [20, name, "Ἰδειθούμ"]]
+    - ["Ideithon", [20, name, "Ἰδειθών"]]
     - ["the [ones] uttering", 21, [22, utter, "ἀποφθέγγομαι"]]
     - ["in", 23]
     - ["lyres", [24, lyre, "κινύρα"]]
@@ -62,9 +62,9 @@
 - verse: 3
   status: draft
   literal:
-    - ["To Ideithoum,", [1, unrendered], [2, name, "Ἰδειθούμ"]]
+    - ["To Ideithon,", [1, unrendered], [2, name, "Ἰδειθών"]]
     - ["sons", 3]
-    - ["of Ideithoum;", [4, name, "Ἰδειθούμ"]]
+    - ["of Ideithon;", [4, name, "Ἰδειθών"]]
     - ["Touna", [5, name, "Τουνά"]]
     - ["and", 6]
     - ["Sourei", [7, zeri, "Σουρεί"]]
@@ -80,7 +80,7 @@
     - ["after", [17, after]]
     - ["their", 20]
     - ["father", [18, absorbed], 19]
-    - ["Ideithoum", [21, name, "Ἰδειθούμ"]]
+    - ["Ideithon", [21, name, "Ἰδειθών"]]
     - ["in", 22]
     - ["lyre", [23, lyre, "κινύρα"]]
     - ["strumming", [24, strum, "ἀνακρούω"]]
@@ -92,7 +92,7 @@
 - verse: 4
   status: draft
   literal:
-    - ["To Haiman,", [1, unrendered], [2, heman, "Αἱμάν"]]
+    - ["To Haimanei,", [1, unrendered], [2, name, "Αἱμανεί"]]
     - ["sons", 3]
     - ["of Haiman;", [4, heman, "Αἱμάν"]]
     - ["Boukeias", [5, name, "Βουκείας"]]
@@ -175,9 +175,9 @@
     - ["and", 22]
     - ["Asaph", 23]
     - ["and", 24]
-    - ["Ideithoum", [25, name, "Ἰδειθούμ"]]
+    - ["Ideithon", [25, name, "Ἰδειθών"]]
     - ["and", 26]
-    - ["Haiman.", [27, heman, "Αἱμάν"]]
+    - ["Haimanei.", [27, name, "Αἱμανεί"]]
 
 - verse: 7
   status: draft
@@ -311,7 +311,7 @@
   status: draft
   literal:
     - ["the eighth", 1, 2]
-    - ["Ioseias,", [3, jeshaiah, "Ἰωσείας"]]
+    - ["Ioseia,", [3, name, "Ἰωσειά"]]
     - ["his", 5]
     - ["sons", 4]
     - ["and", 6]
@@ -337,7 +337,7 @@
   status: draft
   literal:
     - ["the tenth", 1, 2]
-    - ["Semeei,", [3, name, "Σεμεεί"]]
+    - ["Emeei,", [3, name, "Ἐμεεί"]]
     - ["his", 5]
     - ["sons", 4]
     - ["and", 6]
@@ -350,7 +350,7 @@
   status: draft
   literal:
     - ["the eleventh", 1, 2]
-    - ["Azarias,", [3, name, "Ἀζαρίας"]]
+    - ["Azaria,", [3, name, "Ἀζαριά"]]
     - ["his", 5]
     - ["sons", 4]
     - ["and", 6]
@@ -402,7 +402,7 @@
   status: draft
   literal:
     - ["the fifteenth", 1, [2, fifteenth, "πεντεκαιδέκατος"]]
-    - ["Ieremoth,", [3, name, "Ἰερεμώθ"]]
+    - ["Ereimoth,", [3, name, "Ἐρειμώθ"]]
     - ["his", 5]
     - ["sons", 4]
     - ["and", 6]

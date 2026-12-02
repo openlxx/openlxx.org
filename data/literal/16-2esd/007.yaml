@@ -12,16 +12,16 @@
     - ["the utterances", 3, 4]
     - ["in", 5]
     - ["kingdom", 6]
-    - ["of Artaxerxes", [7, name, "Ἀρταξέρξης"]]
+    - ["of Arthasestha", [7, name, "Ἀρθασεσθά"]]
     - ["king", 8]
     - ["of Persai", [9, name, "Πέρσης"]]
     - ["Esras", [11, name, "Ἔσρας"]]
     - ["son", 12]
     - ["of Saraias", [13, name, "Σαραίας"]]
     - ["son", 14]
-    - ["of Azarias", [15, name, "Ἀζαρίας"]]
+    - ["of Zareias", [15, name, "Ζαρείας"]]
     - ["son", 16]
-    - ["of Chelkeias", [17, name, "Χελκείας"]]
+    - ["of Helkeia", [17, name, "Ἑλκειά"]]
     - ["went up", 10]
 
 - verse: 2
@@ -52,13 +52,13 @@
     - ["son", 3]
     - ["of Saouia", [4, name, "Σαουιά"]]
     - ["son", 5]
-    - ["of Bokai", [6, name, "Βωκαί"]]
+    - ["of Bokkei", [6, name, "Βοκκεί"]]
 
 - verse: 5
   status: draft
   literal:
     - ["son", 1]
-    - ["of Abeisou", [2, name, "Ἀβεισού"]]
+    - ["of Abeisoue", [2, name, "Ἀβεισοῦε"]]
     - ["son", 3]
     - ["of Phinees", [4, name, "Φινεές"]]
     - ["son", 5]
@@ -128,7 +128,7 @@
     - ["in", 25]
     - ["year", 26]
     - ["seventh", [27, seventh, "ἕβδομος"]]
-    - ["to Artaxerxes", [28, unrendered], [29, name, "Ἀρταξέρξης"]]
+    - ["to Asarthatha", [28, unrendered], [29, name, "Ἀσαρθαθά"]]
     - ["the king.", 30, 31]
 
 - verse: 8
@@ -195,7 +195,7 @@
     - ["explanation", [3, absorbed], [4, explanation, "διασάφησις"]]
     - ["of the mandate", 5, [6, mandate, "διάταγμα"]]
     - ["which", 7]
-    - ["Artaxerxes", [9, name, "Ἀρταξέρξης"]]
+    - ["Arsarthatha", [9, name, "Ἀρσαρθαθά"]]
     - ["gave", 8]
     - ["to Esras", [10, unrendered], [11, name, "Ἔσρας"]]
     - ["the priest", 12, 13]
@@ -213,7 +213,7 @@
 - verse: 12
   status: draft
   literal:
-    - ["Artaxerxes", [1, name, "Ἀρταξέρξης"]]
+    - ["Arsarthatha", [1, name, "Ἀρσαρθαθά"]]
     - ["king", 2]
     - ["of kings", 3]
     - ["to Esras", [4, name, "Ἔσρας"]]
@@ -422,7 +422,7 @@
     - ["from", 2]
     - ["me,", 3]
     - ["I", [4, pronoun, "ἐγώ"]]
-    - ["Artaxerxes", [5, name, "Ἀρταξέρξης"]]
+    - ["Arsarthatha", [5, name, "Ἀρσαρθαθά"]]
     - ["king", 6]
     - ["put", 7]
     - ["resolution", 8]

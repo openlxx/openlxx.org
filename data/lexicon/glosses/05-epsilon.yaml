@@ -3,6 +3,7 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "ἔα"
   senses:
     - sense: ha
@@ -68,6 +69,7 @@
       person: true
       gloss: ["Ebannaia"]
       why: "Greek Ἐβανναιά (2 Esdras 8:33), transliterated by the #182 scheme: Ebannaia."
+
 - lemma: "ἑβδομάς"
   senses:
     - sense: week
@@ -643,6 +645,13 @@
       gloss: ["Heddekel"]
       why: "Greek Ἑδδέκελ (Daniel 10:4), transliterated by the #182 scheme: Heddekel."
 
+- lemma: "Ἐδειθώμ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Edeithom"]
+      why: "(LXX, supplied.) Swete's Ἐδειθώμ (2 Chronicles 29:14), spelled otherwise than Ἰδειθούμ: a different form of the name, so its own lemma (#197). Greek Ἐδειθώμ, transliterated by the #182 scheme: Edeithom."
+
 - lemma: "Ἐδείλ"
   senses:
     - sense: name
@@ -674,6 +683,12 @@
     - sense: delicacy
       gloss: ["delicacy", "delicacies"]
       why: "(LXX, supplied.) Food, a dish, especially a choice one (Genesis 27:4-31, the ἐδέσματα Isaac loves). \"Delicacy\" keeps it apart from βρῶμα \"food\" and βρῶσις."
+
+- lemma: "Ἐδισούρ"
+  senses:
+    - sense: name
+      gloss: ["Edisour"]
+      why: "(LXX, supplied.) Swete's Ἐδισούρ (Numbers 7:30), spelled otherwise than Σεδιούρ: a different form of the name, so its own lemma (#197). Greek Ἐδισούρ, transliterated by the #182 scheme: Edisour."
 
 - lemma: "Ἐδνά"
   senses:
@@ -721,6 +736,12 @@
       gloss: ["Edraei"]
       why: "Greek Ἐδραεί (3 Kingdoms 2:46h), transliterated by the #182 scheme: Edraei."
 
+- lemma: "Ἐδράειμ"
+  senses:
+    - sense: name
+      gloss: ["Edraeim"]
+      why: "(LXX, supplied.) Swete's Ἐδράειμ (Deuteronomy 3:1), spelled otherwise than Ἐδράειν: a different form of the name, so its own lemma (#197). Greek Ἐδράειμ, transliterated by the #182 scheme: Edraeim."
+
 - lemma: "Ἐδράειν"
   senses:
     - sense: name
@@ -754,12 +775,26 @@
       gloss: ["Ezekel"]
       why: "Greek Ἐζεκήλ (1 Chronicles 24:16), transliterated by the #182 scheme: Ezekel."
 
+- lemma: "Ἑζεκιά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hezekia"]
+      why: "(LXX, supplied.) Swete's Ἑζεκιά (1 Chronicles 3:23), an indeclinable form of the name beside the declined Ἑζεκίας: a different form of the name, so its own lemma (#197). Greek Ἑζεκιά, transliterated by the #182 scheme: Hezekia."
+
 - lemma: "Ἑζεκίας"
   senses:
     - sense: name
       person: true
       gloss: ["Hezekias"]
       why: "Greek Ἑζεκίας (4 Kingdoms 16:20), transliterated by the #182 scheme: Hezekias."
+
+- lemma: "Ἑζεκιού"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hezekiou"]
+      why: "(LXX, supplied.) Swete's Ἑζεκιού (4 Kingdoms 18:13), an indeclinable form of the name beside the declined Ἑζεκίας: a different form of the name, so its own lemma (#197). Greek Ἑζεκιού, transliterated by the #182 scheme: Hezekiou."
 
 - lemma: "Ἐζεκρεί"
   senses:
@@ -781,12 +816,20 @@
       gloss: ["Ezereel"]
       why: "Greek Ἐζερεέλ (Judges 6:33), transliterated by the #182 scheme: Ezereel."
 
+- lemma: "Ἐζερεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ezerei"]
+      why: "(LXX, supplied.) Swete's Ἐζερεί (2 Esdras 21:15), spelled otherwise than Ἐσρεικάν: a different form of the name, so its own lemma (#197). Greek Ἐζερεί, transliterated by the #182 scheme: Ezerei."
+
 - lemma: "Ἐζερήλ"
   senses:
     - sense: name
       person: true
       gloss: ["Ezerel"]
       why: "Greek Ἐζερήλ (2 Esdras 10:41), transliterated by the #182 scheme: Ezerel."
+
 - lemma: "Ἐθεμά"
   senses:
     - sense: name
@@ -800,6 +843,7 @@
       person: true
       gloss: ["Ezreikai"]
       why: "Greek Ἐζρεικαί (1 Chronicles 8:38), transliterated by the #182 scheme: Ezreikai."
+
 - lemma: "Ἐζρεικάν"
   senses:
     - sense: name
@@ -813,6 +857,14 @@
       gentilic: true
       gloss: ["Hethei"]
       why: "Greek Ἑθεί (2 Esdras 9:1), transliterated by the #182 scheme: Hethei."
+
+- lemma: "Ἐθθεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Eththei"]
+      why: "(LXX, supplied.) Swete's Ἐθθεί (2 Kingdoms 15:21), spelled otherwise than Σεθθεί: a different form of the name, so its own lemma (#197). Greek Ἐθθεί, transliterated by the #182 scheme: Eththei."
+
 - lemma: "Ἐθθεναῖος"
   senses:
     - sense: name
@@ -917,6 +969,7 @@
       person: true
       gloss: ["Eiiel"]
       why: "Greek Εἰιήλ (1 Chronicles 9:35), transliterated by the #182 scheme: Eiiel."
+
 - lemma: "Εἰικάν"
   senses:
     - sense: name
@@ -1052,6 +1105,7 @@
       verb: ["be at peace", "was at peace", "been at peace"]
       gloss: ["be at peace", "am at peace", "is at peace", "are at peace", "was at peace", "were at peace", "been at peace", "being at peace"]
       why: "(LXX sense.) The state, not the act: to be at peace, live undisturbed: Εἰρηνεύων ἤμην ἐν τῷ οἴκῳ μου (Old Greek, Daniel 4:4), \"being at peace I was in my house\", where \"making peace\" would invent a quarrel. Chosen by form row or word override."
+
 - lemma: "εἰρήνη"
   senses:
     - sense: peace
@@ -1070,6 +1124,12 @@
       verb: ["work peace", "worked peace", "worked peace"]
       gloss: ["work peace", "worked peace", "works peace", "working peace"]
       why: "To make peace (εἰρήνη + ποιέω): ὁ δὲ ἐλέγχων μετὰ παρρησίας εἰρηνοποιεῖ (Proverbs 10:10); Colossians 1:20 εἰρηνοποιήσας. \"Work peace\" keeps it apart from εἰρηνεύω \"make peace\". (LXX form supplied.)"
+
+- lemma: "Εἱρώθ"
+  senses:
+    - sense: name
+      gloss: ["Heiroth"]
+      why: "(LXX, supplied.) Swete's Εἱρώθ (Numbers 33:8), spelled otherwise than Ἐπιρώθ: a different form of the name, so its own lemma (#197). Greek Εἱρώθ, transliterated by the #182 scheme: Heiroth."
 
 - lemma: "εἷς"
   senses:
@@ -1204,6 +1264,12 @@
       gloss: ["enter", "entered", "enters", "entering"]
       why: "To go in, enter (Genesis 6:4; Mark 1:21). \"Enter\" to keep it apart from εἰσέρχομαι \"go in\", as ἐκπορεύομαι \"go out\" is kept apart from ἐξέρχομαι \"go forth\". In Genesis 6:4 εἰσπορεύεσθαι πρός is to go in to a woman; the literal layer keeps \"were entering to\"."
 
+- lemma: "Εἴσσα"
+  senses:
+    - sense: name
+      gloss: ["Eissa"]
+      why: "(LXX, supplied.) Swete's Εἴσσα (Numbers 21:23), spelled otherwise than Ἰάσσα: a different form of the name, so its own lemma (#197). Greek Εἴσσα, transliterated by the #182 scheme: Eissa."
+
 - lemma: "εἰσσπάω"
   senses:
     - sense: draw-in
@@ -1246,6 +1312,12 @@
     - sense: wont
       gloss: ["wont"]
       why: "A perfect with present sense, to be accustomed; the neuter participle τὸ εἰωθός is \"the custom\" (Numbers 24:1 κατὰ τὸ εἰωθός, \"according to the wont\"; Luke 4:16 κατὰ τὸ εἰωθὸς αὐτῷ; Matthew 27:15; Mark 10:1). \"Wont\" is the one English word that is both the verb and the noun of custom; rendered by word override where the participle stands as a noun."
+
+- lemma: "Ἑιώχ"
+  senses:
+    - sense: name
+      gloss: ["Heioch"]
+      why: "(LXX, supplied.) Swete's Ἑιώχ (Genesis 5:19), spelled otherwise than Ἑνώχ: a different form of the name, so its own lemma (#197). Greek Ἑιώχ, transliterated by the #182 scheme: Heioch."
 
 - lemma: "ἐκ"
   senses:
@@ -1630,6 +1702,13 @@
       gloss: ["outlawed"]
       why: "(LXX, supplied.) Proclaimed out, banished by public proclamation (ἐκ + κηρύσσω): γράψον τὸν ἄνδρα τοῦτον ἐκκήρυκτον ἄνθρωπον (Jeremiah 22:30), of Jeconiah. \"Outlawed\" keeps the proclamation; ἀποξενόω has \"banished\"."
 
+- lemma: "Ἐκκής"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ekkes"]
+      why: "(LXX, supplied.) Swete's Ἐκκής (1 Chronicles 27:9), spelled otherwise than Εἰσκά: a different form of the name, so its own lemma (#197). Greek Ἐκκής, transliterated by the #182 scheme: Ekkes."
+
 - lemma: "ἐκκινέω"
   senses:
     - sense: rouse
@@ -1995,6 +2074,7 @@
       verb: ["be enough", "was enough", "been enough"]
       gloss: ["be enough", "is enough", "was enough", "been enough", "being enough", "will be enough", "was not enough"]
       why: "(LXX, supplied.) To be sufficient, be enough for: εἰ ἐκποιήσει ὁ χοῦς Σαμαρείας ταῖς ἀλώπεξιν (3 Kingdoms 20:10), Ben-hadad's oath that Samaria's dust will not be enough for his men. \"Be enough\" because ἀρκέω has \"suffice\"."
+
 - lemma: "ἐκπολεμέω"
   senses:
     - sense: make-war-against
@@ -2075,6 +2155,7 @@
     - sense: uproot
       gloss: ["uproot", "uprooted", "uproots", "uprooting"]
       why: "(LXX, supplied.) To tear out by the roots, uproot (ἐκ + ῥίζα \"root\"): Ἐφράιμ ἐξερίζωσεν αὐτούς (Judges 5:14, Swete's spelling ἐξ-); Matthew 13:29; 15:13."
+
 - lemma: "ἐκρίπτω"
   senses:
     - sense: throw-out
@@ -2094,6 +2175,7 @@
       verb: ["carve off", "carved off", "carved off"]
       gloss: ["carve off", "carved off", "carves off", "carving off"]
       why: "(LXX, supplied.) To cut the flesh off (ἐκ + σάρξ \"flesh\"): σκέλος καὶ ὦμον ἐκσεσαρκισμένα ἀπὸ τῶν ὀστῶν (Ezekiel 24:4), meat cut from the bone for the pot. Shares \"carve\" with γλύφω, the engraver's word; the particle marks the butcher's cut."
+
 - lemma: "ἐκσιφωνίζω"
   senses:
     - sense: siphon-off
@@ -2138,6 +2220,7 @@
       verb: ["sweep away", "swept away", "swept away"]
       gloss: ["sweep away", "swept away", "sweeps away", "sweeping away"]
       why: "(LXX, supplied.) To drag out, sweep away (ἐκ + σύρω \"drag\"): χειμάρρους Κεισὼν ἐξέσυρεν αὐτούς (Judges 5:21), the torrent carrying off Sisera's army."
+
 - lemma: "Ἐκτᾶε"
   senses:
     - sense: name
@@ -2196,6 +2279,13 @@
       verb: ["melt away", "melted away", "melted away"]
       gloss: ["melt away", "melted away", "melts away", "melting away"]
       why: "(LXX, supplied.) To melt out, waste away: τὴν ψυχὴν ὑμῶν ἐκτήκουσαν (Leviticus 26:16), the soul melting away under the plague. The compound of τήκω \"melt\"."
+
+- lemma: "Ἐκτής"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ektes"]
+      why: "(LXX, supplied.) Swete's Ἐκτής (1 Chronicles 11:28), spelled otherwise than Εἰσκά: a different form of the name, so its own lemma (#197). Greek Ἐκτής, transliterated by the #182 scheme: Ektes."
 
 - lemma: "ἐκτίθημι"
   senses:
@@ -2376,6 +2466,7 @@
       verb: ["flee out", "fled out", "fled out"]
       gloss: ["flee out", "fled out", "flees out", "fleeing out"]
       why: "(LXX, supplied.) To flee out of, get away from (ἐκ + φεύγω \"flee\"): ῥαβδίζων σῖτον ἐν ληνῷ εἰς ἐκφυγεῖν ἀπὸ προσώπου τοῦ Μαδιάμ (Judges 6:11); Luke 21:36; Acts 16:27; Hebrews 2:3. \"Flee out\" keeps φεύγω \"flee\" in view; \"escape\" is ἀνασῴζω's."
+
 - lemma: "ἐκφοβέω"
   senses:
     - sense: frighten-away
@@ -2465,6 +2556,7 @@
     - sense: volunteering
       gloss: ["volunteering", "volunteerings"]
       why: "(LXX, supplied.) A freewill offering, the noun of ἑκουσιάζομαι \"volunteer\": μετὰ ἑκουσιασμοῦ τοῦ λαοῦ (2 Esdras 7:16). \"Volunteering\" keeps the verb's English."
+
 - lemma: "ἑκουσίως"
   senses:
     - sense: voluntarily
@@ -2529,6 +2621,15 @@
     - sense: olive-grove
       gloss: ["olive grove", "olive groves"]
       why: "A planting of olive trees, an olive grove (Exodus 23:11 τὸν ἐλαιῶνά σου; Acts 1:12, the mount called Ἐλαιῶνος, \"Olivet\"). Kept apart from ἐλαία \"olive\"."
+
+- lemma: "Ἐλαμείτης"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Elameitai"
+      gloss: ["Elameites", "Elameitai"]
+      why: "(LXX, supplied.) Swete's Ἐλαμεῖται (Isaiah 21:2), spelled otherwise than Αἰλαμίτης: a different form of the name, so its own lemma (#197). Greek Ἐλαμείτης, transliterated by the #182 scheme: Elameites, plural Elameitai, the Greek plural."
 
 - lemma: "Ἐλασά"
   senses:
@@ -2719,6 +2820,7 @@
       person: true
       gloss: ["Eleel"]
       why: "Greek Ἐλεήλ (1 Chronicles 8:22), transliterated by the #182 scheme: Eleel."
+
 - lemma: "ἐλεημοσύνη"
   senses:
     - sense: kindness
@@ -2758,12 +2860,19 @@
       gloss: ["Eleiaseiph"]
       why: "Greek Ἐλειασείφ (2 Esdras 10:36), transliterated by the #182 scheme: Eleiaseiph."
 
+- lemma: "Ἐλειβαμᾶς"
+  senses:
+    - sense: name
+      gloss: ["Eleibamas"]
+      why: "(LXX, supplied.) Swete's Ἐλειβαμᾶς (1 Chronicles 1:52), spelled otherwise than Ὀλιβεμά: a different form of the name, so its own lemma (#197). Greek Ἐλειβαμᾶς, transliterated by the #182 scheme: Eleibamas."
+
 - lemma: "Ἐλειδά"
   senses:
     - sense: name
       person: true
       gloss: ["Eleida"]
       why: "Greek Ἐλειδά (1 Chronicles 3:8), transliterated by the #182 scheme: Eleida."
+
 - lemma: "Ἐλειέ"
   senses:
     - sense: name
@@ -2791,6 +2900,20 @@
       person: true
       gloss: ["Eleithana"]
       why: "Greek Ἐλειθανά (1 Chronicles 3:23), transliterated by the #182 scheme: Eleithana."
+
+- lemma: "Ἐλειθενάν"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Eleithenan"]
+      why: "(LXX, supplied.) Swete's Ἐλειθενάν (1 Chronicles 3:24), spelled otherwise than Ἐλειθανά: a different form of the name, so its own lemma (#197). Greek Ἐλειθενάν, transliterated by the #182 scheme: Eleithenan."
+
+- lemma: "Ἐλειμασαί"
+  senses:
+    - sense: name
+      gloss: ["Eleimasai"]
+      why: "(LXX, supplied.) Swete's Ἐλειμασαί (1 Chronicles 7:26), spelled otherwise than Ἐλεισαμά: a different form of the name, so its own lemma (#197). Greek Ἐλειμασαί, transliterated by the #182 scheme: Eleimasai."
+
 - lemma: "Ἐλειμέλεκ"
   senses:
     - sense: name
@@ -2803,11 +2926,30 @@
       gloss: ["Eleisabeth"]
       why: "Greek Ἐλεισάβεθ (Exodus 6:23), transliterated by the #182 scheme: Eleisabeth."
 
+- lemma: "Ἐλεισαῖε"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Eleisaie"]
+      why: "(LXX, supplied.) Swete's Ἐλεισαῖε (3 Kingdoms 19:16), spelled otherwise than Ἐλισαῖος: a different form of the name, so its own lemma (#197). Greek Ἐλεισαῖε, transliterated by the #182 scheme: Eleisaie."
+
+- lemma: "Ἐλεισαμάε"
+  senses:
+    - sense: name
+      gloss: ["Eleisamae"]
+      why: "(LXX, supplied.) Swete's Ἐλεισαμάε (1 Chronicles 14:7), spelled otherwise than Ἐλεισαμά: a different form of the name, so its own lemma (#197). Greek Ἐλεισαμάε, transliterated by the #182 scheme: Eleisamae."
+
 - lemma: "Ἐλεισάφ"
   senses:
     - sense: name
       gloss: ["Eleisaph"]
       why: "Greek Ἐλεισάφ (Numbers 1:14), transliterated by the #182 scheme: Eleisaph."
+
+- lemma: "Ἐλεισαφάτ"
+  senses:
+    - sense: name
+      gloss: ["Eleisaphat"]
+      why: "(LXX, supplied.) Swete's Ἐλεισαφάτ (1 Chronicles 15:8), an indeclinable form of the name beside the declined Ἐλισαφάν: a different form of the name, so its own lemma (#197). Greek Ἐλεισαφάτ, transliterated by the #182 scheme: Eleisaphat."
 
 - lemma: "Ἐλεισούβ"
   senses:
@@ -2816,12 +2958,37 @@
       gloss: ["Eleisoub"]
       why: "Greek Ἐλεισούβ (2 Esdras 10:6), transliterated by the #182 scheme: Eleisoub."
 
+- lemma: "Ἐλεισοῦε"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Eleisoue"]
+      why: "(LXX, supplied.) Swete's Ἐλεισοῦε (2 Esdras 22:23), spelled otherwise than Ἐλεισούβ: a different form of the name, so its own lemma (#197). Greek Ἐλεισοῦε, transliterated by the #182 scheme: Eleisoue."
+
+- lemma: "Ἐλειφάζ"
+  senses:
+    - sense: name
+      gloss: ["Eleiphaz"]
+      why: "(LXX, supplied.) Swete's Ἐλειφάζ (Job 2:11), an indeclinable form of the name beside the declined Ἐλιφάς: a different form of the name, so its own lemma (#197). Greek Ἐλειφάζ, transliterated by the #182 scheme: Eleiphaz."
+
+- lemma: "Ἐλειφάλα"
+  senses:
+    - sense: name
+      gloss: ["Eleiphala"]
+      why: "(LXX, supplied.) Swete's Ἐλειφάλα (1 Chronicles 3:8), spelled otherwise than Ἐλειφάαθ: a different form of the name, so its own lemma (#197). Greek Ἐλειφάλα, transliterated by the #182 scheme: Eleiphala."
+
 - lemma: "Ἐλειφάλεθ"
   senses:
     - sense: name
       person: true
       gloss: ["Eleiphaleth"]
       why: "Greek Ἐλειφάλεθ (1 Chronicles 14:5), transliterated by the #182 scheme: Eleiphaleth."
+
+- lemma: "Ἐλειφαλήθ"
+  senses:
+    - sense: name
+      gloss: ["Eleiphaleth"]
+      why: "(LXX, supplied.) Swete's Ἐλειφαλήθ (1 Chronicles 3:6), spelled otherwise than Ἐλειφάαθ: a different form of the name, so its own lemma (#197). Greek Ἐλειφαλήθ, transliterated by the #182 scheme: Eleiphaleth."
 
 - lemma: "Ἐλειφάνεθ"
   senses:
@@ -2949,6 +3116,12 @@
       gloss: ["free"]
       why: "Free, not a slave (Exodus 21:2, the Hebrew slave goes out free in the seventh year; 21:26-27; John 8:36; Galatians 4:22-31). (LXX form supplied.)"
 
+- lemma: "Ἐλιαβά"
+  senses:
+    - sense: name
+      gloss: ["Eliaba"]
+      why: "(LXX, supplied.) Swete's Ἐλιαβά (1 Chronicles 15:18), an indeclinable form of the name beside the declined Ἐλιάβ: a different form of the name, so its own lemma (#197). Greek Ἐλιαβά, transliterated by the #182 scheme: Eliaba."
+
 - lemma: "Ἐλιαβιεί"
   senses:
     - sense: name
@@ -2984,12 +3157,25 @@
       gloss: ["Eliakim"]
       why: "Greek Ἐλιακίμ (4 Kingdoms 18:18), transliterated by the #182 scheme: Eliakim."
 
+- lemma: "Ἐλιάν"
+  senses:
+    - sense: name
+      gloss: ["Elian"]
+      why: "(LXX, supplied.) Swete's Ἐλιάν (2 Chronicles 11:18), an indeclinable form of the name beside the declined Ἐλιάβ: a different form of the name, so its own lemma (#197). Greek Ἐλιάν, transliterated by the #182 scheme: Elian."
+
 - lemma: "Ἐλιανά"
   senses:
     - sense: name
       person: true
       gloss: ["Eliana"]
       why: "Greek Ἐλιανά (2 Esdras 8:4), transliterated by the #182 scheme: Eliana."
+
+- lemma: "Ἐλιασείβ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Eliaseib"]
+      why: "(LXX, supplied.) Swete's Ἐλιασείβ, Ἐλειασείβ (2 Esdras 22:10), spelled otherwise than Ἐλεισούβ: a different form of the name, so its own lemma (#197). Greek Ἐλιασείβ, transliterated by the #182 scheme: Eliaseib."
 
 - lemma: "Ἐλιάφ"
   senses:
@@ -3005,6 +3191,18 @@
       gloss: ["Elias"]
       why: "Greek Ἐλίας (4 Kingdoms 22:3), transliterated by the #182 scheme: Elias."
 
+- lemma: "Ἐλιβεμά"
+  senses:
+    - sense: name
+      gloss: ["Elibema"]
+      why: "(LXX, supplied.) Swete's Ἐλιβέμας (Genesis 36:14), spelled otherwise than Ὀλιβεμά: a different form of the name, so its own lemma (#197). Greek Ἐλιβεμά, transliterated by the #182 scheme: Elibema."
+
+- lemma: "Ἐλιβεμᾶς"
+  senses:
+    - sense: name
+      gloss: ["Elibemas"]
+      why: "(LXX, supplied.) Swete's Ἐλιβεμᾶς (Genesis 36:41), spelled otherwise than Ὀλιβεμά: a different form of the name, so its own lemma (#197). Greek Ἐλιβεμᾶς, transliterated by the #182 scheme: Elibemas."
+
 - lemma: "Ἐλιέζερ"
   senses:
     - sense: name
@@ -3017,6 +3215,7 @@
       person: true
       gloss: ["Elielei"]
       why: "Greek Ἐλιηλεί (1 Chronicles 8:20), transliterated by the #182 scheme: Elielei."
+
 - lemma: "ἑλικτός"
   senses:
     - sense: rolled
@@ -3064,6 +3263,7 @@
       person: true
       gloss: ["Elisaios"]
       why: "Greek Ἐλισαῖος (3 Kingdoms 19:16), transliterated by the #182 scheme: Elisaios."
+
 - lemma: "Ἐλισαφάν"
   senses:
     - sense: name
@@ -3082,6 +3282,7 @@
       person: true
       gloss: ["Eliphaleis"]
       why: "Greek Ἐλιφάλεις (1 Chronicles 8:39), transliterated by the #182 scheme: Eliphaleis."
+
 - lemma: "Ἐλιφάς"
   senses:
     - sense: name
@@ -3108,12 +3309,14 @@
       person: true
       gloss: ["Eliona"]
       why: "Greek Ἐλιωνά (2 Esdras 10:22), transliterated by the #182 scheme: Eliona."
+
 - lemma: "Ἐλιώθ"
   senses:
     - sense: name
       person: true
       gloss: ["Elioth"]
       why: "Greek Ἐλιώθ (1 Chronicles 2:18), transliterated by the #182 scheme: Elioth."
+
 - lemma: "Ἐλιωναί"
   senses:
     - sense: name
@@ -3127,6 +3330,13 @@
       person: true
       gloss: ["Elionais"]
       why: "Greek Ἐλιωναίς (1 Chronicles 26:3), transliterated by the #182 scheme: Elionais."
+
+- lemma: "Ἑλκειά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Helkeia"]
+      why: "(LXX, supplied.) Swete's Ἑλκειά (2 Esdras 7:1), an indeclinable form of the name beside the declined Χελκείας: a different form of the name, so its own lemma (#197). Greek Ἑλκειά, transliterated by the #182 scheme: Helkeia."
 
 - lemma: "ἕλκος"
   senses:
@@ -3174,6 +3384,7 @@
       person: true
       gloss: ["Ellada"]
       why: "Greek Ἐλλαδά (1 Chronicles 1:33), transliterated by the #182 scheme: Ellada."
+
 - lemma: "Ἐλλαναθάμ"
   senses:
     - sense: name
@@ -3309,6 +3520,7 @@
       person: true
       gloss: ["Elphat"]
       why: "Greek Ἐλφάτ (1 Chronicles 11:35), transliterated by the #182 scheme: Elphat."
+
 - lemma: "Ἐλχά"
   senses:
     - sense: name
@@ -3321,6 +3533,7 @@
       person: true
       gloss: ["Elchaad"]
       why: "Greek Ἐλχάαδ (1 Chronicles 8:18), transliterated by the #182 scheme: Elchaad."
+
 - lemma: "Ἐλωέ"
   senses:
     - sense: name
@@ -3332,6 +3545,7 @@
     - sense: name
       gloss: ["Eloei"]
       why: "Greek Ἐλωεί (Judges 5:5), transliterated by the #182 scheme: Eloei."
+
 - lemma: "Ἐλώμ"
   senses:
     - sense: name
@@ -3430,6 +3644,12 @@
       gloss: ["indignation"]
       why: "(LXX, supplied.) A snorting in anger, indignation (ἐμβριμάομαι, Mark 14:5): παρώξυνεν ἐνβριμήματι ὀργῆς αὐτοῦ (Lamentations 2:6, Swete's ἐνβ- spelling). \"Indignation\" because φρύαγμα has \"snorting\"."
 
+- lemma: "Ἐμεεί"
+  senses:
+    - sense: name
+      gloss: ["Emeei"]
+      why: "(LXX, supplied.) Swete's Ἐμεεί (1 Chronicles 25:17), an indeclinable form of the name beside the declined Σεμεεί: a different form of the name, so its own lemma (#197). Greek Ἐμεεί, transliterated by the #182 scheme: Emeei."
+
 - lemma: "Ἐμεκαχώρ"
   senses:
     - sense: name
@@ -3447,6 +3667,12 @@
     - sense: name
       gloss: ["Hememaon"]
       why: "Greek Ἑμεμαών (Joshua 19:28), transliterated by the #182 scheme: Hememaon."
+
+- lemma: "Ἑμερών"
+  senses:
+    - sense: name
+      gloss: ["Hemeron"]
+      why: "(LXX, supplied.) Swete's Ἑμερών (1 Chronicles 1:41), spelled otherwise than Ἁμαδά: a different form of the name, so its own lemma (#197). Greek Ἑμερών, transliterated by the #182 scheme: Hemeron."
 
 - lemma: "ἔμετος"
   senses:
@@ -3466,11 +3692,18 @@
       person: true
       gloss: ["Emer"]
       why: "Greek Ἐμήρ (1 Chronicles 9:12), transliterated by the #182 scheme: Emer."
+
 - lemma: "Ἐμιούδ"
   senses:
     - sense: name
       gloss: ["Emioud"]
       why: "Greek Ἐμιούδ (Numbers 1:10), transliterated by the #182 scheme: Emioud."
+
+- lemma: "Ἑμμάθ"
+  senses:
+    - sense: name
+      gloss: ["Hemmath"]
+      why: "(LXX, supplied.) Swete's Ἑμμάθ (4 Kingdoms 14:28), spelled otherwise than Ἑμάθ: a different form of the name, so its own lemma (#197). Greek Ἑμμάθ, transliterated by the #182 scheme: Hemmath."
 
 - lemma: "Ἐμμανουήλ"
   senses:
@@ -3653,12 +3886,14 @@
     - sense: hinder
       gloss: ["hinder", "hindered", "hinders", "hindering"]
       why: "(LXX, supplied.) To put something in the way of the feet, shackle, hinder (ἐν + πούς \"foot\"): τότε ἐνεποδίσθησαν πτέρναι ἵππου (Judges 5:22), \"then heels of horse were hindered\"."
+
 - lemma: "ἐμποδοστάτης"
   senses:
     - sense: hinderer
       person: true
       gloss: ["hinderer", "hinderers"]
       why: "(LXX, supplied.) One who stands in the way, from ἐμποδών \"in the way\" and ἵστημι: Ἀχὰρ ὁ ἐμποδοστάτης Ἰσραήλ (1 Chronicles 2:7), Achar, whose sin stopped Israel at Ai (Joshua 7). \"Hinderer\", the noun of the same picture as ἐμποδίζω \"hinder\"; the Hebrew has \"troubler\", a play on Achor."
+
 - lemma: "ἐμποιέω"
   senses:
     - sense: lay-claim
@@ -3940,11 +4175,23 @@
       gloss: ["ninth"]
       why: "(LXX, supplied.) The ordinal \"ninth\" (Numbers 7:60 Τῇ ἡμέρᾳ τῇ ἐνάτῃ; Matthew 27:45-46, the ninth hour; Acts 3:1)."
 
+- lemma: "Ἐνάχ"
+  senses:
+    - sense: name
+      gloss: ["Enach"]
+      why: "(LXX, supplied.) Swete's Ἐνάχ (Numbers 13:22), spelled otherwise than Ἐνάκ: a different form of the name, so its own lemma (#197). Greek Ἐνάχ, transliterated by the #182 scheme: Enach."
+
 - lemma: "Ἐνγάδδει"
   senses:
     - sense: name
       gloss: ["Engaddei"]
       why: "Greek Ἐνγάδδει (1 Kingdoms 23:29), transliterated by the #182 scheme: Engaddei."
+
+- lemma: "Ἐνγάδει"
+  senses:
+    - sense: name
+      gloss: ["Engadei"]
+      why: "(LXX, supplied.) Swete's Ἐνγάδει (2 Chronicles 20:2), an indeclinable form of the name beside the declined Ἐνγάδδει: a different form of the name, so its own lemma (#197). Greek Ἐνγάδει, transliterated by the #182 scheme: Engadei."
 
 - lemma: "ἔνδεια"
   senses:
@@ -4114,6 +4361,7 @@
     - sense: raiment
       gloss: ["raiment"]
       why: "(LXX, supplied.) A putting on, clothing (ἐνδύω \"clothe\"): κουφίζουσα αὐτῆς τὴν ἔνδυσιν, the maid bearing up her raiment (Esther D.4); 1 Peter 3:3 ἐνδύσεως ἱματίων. \"Raiment\" because ἔνδυμα and στολισμός have \"apparel\"; apart also from ἱματισμός and ἐνδύω \"clothing\" and from περιστολή \"attire\"."
+
 - lemma: "ἐνδύω"
   senses:
     - sense: clothe
@@ -4253,6 +4501,13 @@
       person: true
       gloss: ["Enel"]
       why: "Greek Ἐνήλ (1 Chronicles 15:9), transliterated by the #182 scheme: Enel."
+
+- lemma: "Ἐνήρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ener"]
+      why: "(LXX, supplied.) Swete's Ἐνήρ (1 Chronicles 15:9), spelled otherwise than Ἐνήλ: a different form of the name, so its own lemma (#197). Greek Ἐνήρ, transliterated by the #182 scheme: Ener."
 
 - lemma: "ἔνθα"
   senses:
@@ -4446,6 +4701,7 @@
     - sense: armed
       gloss: ["armed"]
       why: "(LXX, supplied.) In arms, armed: the two kings sitting ἔνοπλοι ἐν ταῖς πύλαις Σαμαρείας (3 Kingdoms 22:10). From ὅπλον \"weapon\"."
+
 - lemma: "ἐνοράω"
   senses:
     - sense: observe
@@ -4703,6 +4959,19 @@
       dative: "to"
       gloss: ["appeal", "appealed", "appeals", "appealing"]
       why: "To fall in with, approach someone with a plea, appeal: ἐνέτυχον τῷ βασιλεῖ (Daniel 6:12, Old Greek), the men going to the king against Daniel; Acts 25:24 ἐνέτυχόν μοι; Romans 8:27, 34; 11:2 ἐντυγχάνει τῷ θεῷ κατὰ τοῦ Ἰσραήλ; Hebrews 7:25. \"Appeal\" because δικάζω has \"plead\" (the why of κατεντευκτής calls this verb \"plead\" in passing)."
+
+- lemma: "Ἐνφαναίας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Enphanaias"]
+      why: "(LXX, supplied.) Swete's Ἐνφαναίας (1 Chronicles 15:21), spelled otherwise than Ἐλειφενά: a different form of the name, so its own lemma (#197). Greek Ἐνφαναίας, transliterated by the #182 scheme: Enphanaias."
+
+- lemma: "Ἐνώ"
+  senses:
+    - sense: name
+      gloss: ["Eno"]
+      why: "(LXX, supplied.) Swete's Ἐνώ (2 Esdras 16:2), spelled otherwise than Ὠνών: a different form of the name, so its own lemma (#197). Greek Ἐνώ, transliterated by the #182 scheme: Eno."
 
 - lemma: "ἐνώπιον"
   senses:
@@ -5312,6 +5581,7 @@
     - sense: attain
       gloss: ["attain", "attained", "attains", "attaining"]
       why: "(LXX, supplied.) To reach as far as, attain to (ἐκ + ἱκνέομαι \"come\"): μεγάλοι ἐξικνούμενοι καρδίαν (Judges 5:15). Deponent, rendered active. \"Attain\" because \"reach\" is ἀφικνέομαι's."
+
 - lemma: "ἐξιλάσκομαι"
   senses:
     - sense: appease
@@ -5389,6 +5659,7 @@
       voice: active
       gloss: ["march out", "marched out", "marches out", "marching out"]
       why: "(LXX, supplied.) To go out, march out, the verb of ἔξοδος: καθὼς κατεκλίθη, ἐκεῖ ἔπεσεν ἐξοδευθείς (Judges 5:27), of Sisera, passive in form. The sense there (gone out of life, done for?) is not certain; the passive is rendered active, \"having marched out\", keeping the word's own meaning. Open question for the owner."
+
 - lemma: "ἐξοδιάζω"
   senses:
     - sense: pay-out
@@ -5480,6 +5751,7 @@
     - sense: from-behind
       gloss: ["from behind"]
       why: "(LXX, supplied.) From behind, behind, with a genitive: ἀνέστρεψεν ἐξόπισθεν αὐτοῦ (3 Kingdoms 19:21), Elisha turning back from following Elijah. \"From behind\" keeps it apart from ὄπισθεν \"at back\" and ὀπίσω \"after\"."
+
 - lemma: "ἐξοπλίζω"
   senses:
     - sense: fully-arm
@@ -5668,6 +5940,7 @@
       verb: ["keep feast", "kept feast", "kept feast"]
       gloss: ["keep feast", "kept feast", "keeps feast", "keeping feast"]
       why: "To hold a feast, keep a festival (Exodus 5:1 ἵνα μοι ἑορτάσωσιν ἐν τῇ ἐρήμῳ; 1 Corinthians 5:8 ὥστε ἑορτάζωμεν), the verb of ἑορτή."
+
 - lemma: "ἐπάγω"
   senses:
     - sense: bring-on
@@ -5983,6 +6256,7 @@
       person: true
       gloss: ["Epeiel"]
       why: "Greek Ἐπειήλ (1 Chronicles 9:6), transliterated by the #182 scheme: Epeiel."
+
 - lemma: "ἔπειμι"
   senses:
     - sense: be-on
@@ -7105,6 +7379,7 @@
     - sense: stretch
       gloss: ["stretch", "stretched", "stretches", "stretching"]
       why: "(LXX, supplied.) To stretch upon, draw tight; of a bow, to draw it: ἐπέτεινεν εἷς τὸ τόξον εὐστόχως (3 Kingdoms 22:34). Kept apart from ἐκτείνω \"stretch out\" and τείνω."
+
 - lemma: "ἐπιτελέω"
   senses:
     - sense: accomplish
@@ -7362,11 +7637,13 @@
     - sense: seven-years-old
       gloss: ["seven years old"]
       why: "(LXX, supplied.) Seven years old (ἑπτά + ἔτος \"year\"): μόσχον δεύτερον ἑπταετῆ (Judges 6:25), the second young bull Gideon is to take."
+
 - lemma: "ἑπτακαιδέκατος"
   senses:
     - sense: seventeenth
       gloss: ["seventeenth"]
       why: "(LXX, supplied.) Seventeenth: ἐν ἔτει ἑπτακαιδεκάτῳ Ἰωσαφάθ (3 Kingdoms 22:51). The ordinal of ἑπτακαίδεκα."
+
 - lemma: "ἑπτάκις"
   senses:
     - sense: seven-times
@@ -7548,11 +7825,24 @@
       gloss: ["fix", "fixed", "fixes", "fixing"]
       why: "(LXX form supplied.) To press firm, fix, set fast (Acts 27:41, the bow stuck fast): Ἐρειδέτω ὁ ἡμέτερος λόγος εἰς σὴν καρδίαν (Proverbs 4:4); ἐρείσει σὸν πόδα (3:26); τὰ δὲ ἴχνη αὐτῆς οὐκ ἐρείδεται (5:5); middle, to lean, ὃς ἐρείδεται ἐπὶ ψεύδεσιν (9:12a). \"Fix\" because κατασπεύδω and κατεπείγω have \"press\", στηρίζω \"support\", and ἐμπήγνυμι, καταπήγνυμι take \"fix in\", \"fix down\"."
 
+- lemma: "Ἐρειμώθ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ereimoth"]
+      why: "(LXX, supplied.) Swete's Ἐρειμώθ (1 Chronicles 25:22), spelled otherwise than Ἰερεμώθ: a different form of the name, so its own lemma (#197). Greek Ἐρειμώθ, transliterated by the #182 scheme: Ereimoth."
+
 - lemma: "ἔρεισμα"
   senses:
     - sense: mainstay
       gloss: ["mainstay", "mainstays"]
       why: "(LXX, supplied.) A prop, support (ἐρείδω \"prop\"): τοῖς δὲ τέκνοις αὐτοῦ καταλείπει ἔρεισμα (Proverbs 14:26). \"Mainstay\" because στήριγμα, ἐπιστήριγμα have \"prop\" and στηρίζω \"support\"."
+
+- lemma: "Ἐρειφάθ"
+  senses:
+    - sense: name
+      gloss: ["Ereiphath"]
+      why: "(LXX, supplied.) Swete's Ἐρειφάθ (1 Chronicles 1:6), spelled otherwise than Ῥιφάθ: a different form of the name, so its own lemma (#197). Greek Ἐρειφάθ, transliterated by the #182 scheme: Ereiphath."
 
 - lemma: "Ἐρεμάθ"
   senses:
@@ -7686,6 +7976,12 @@
       gloss: ["Hermath"]
       why: "Greek Ἑρμάθ (Joshua 12:14), transliterated by the #182 scheme: Hermath."
 
+- lemma: "Ἑρμάν"
+  senses:
+    - sense: name
+      gloss: ["Herman"]
+      why: "(LXX, supplied.) Swete's Ἑρμάν (Numbers 14:45), spelled otherwise than Ἑρμά: a different form of the name, so its own lemma (#197). Greek Ἑρμάν, transliterated by the #182 scheme: Herman."
+
 - lemma: "ἑρμηνεία"
   senses:
     - sense: translation
@@ -7780,6 +8076,7 @@
     - sense: rust
       gloss: ["rust"]
       why: "(LXX, supplied.) Rust, the red mildew of grain and plants: πάντα τὰ ξύλινά σου ... ἐξαναλώσει ἡ ἐρυσίβη (Deuteronomy 28:42). \"Rust\" is the plant disease's own English name and keeps it apart from ἀνεμοφθορία \"wind-blight\"; ἰός, the rust of metal (James 5:3), will need another word."
+
 - lemma: "ἔρχομαι"
   senses:
     - sense: come
@@ -7787,6 +8084,7 @@
       actor: person
       gloss: ["come", "came", "come", "comes", "coming"]
       why: "To come, go (Genesis 18:21 τὴν ἐρχομένην πρὸς μέ \"the [cry] coming to me\"; 18:22 ἦλθον εἰς Σόδομα; very common in the New Testament). It shares \"come\" with ἥκω, as that entry says, until the two are separated; the alignment shows which Greek verb stands behind it."
+
 - lemma: "ἐρωδιός"
   senses:
     - sense: heron
@@ -7825,11 +8123,31 @@
       gloss: ["Hesabana"]
       why: "Greek Ἑσαβανά (2 Esdras 20:25), transliterated by the #182 scheme: Hesabana."
 
+- lemma: "Ἐσαήλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Esael"]
+      why: "(LXX, supplied.) Swete's Ἐσαήλ (1 Chronicles 9:43), spelled otherwise than Ἐσήλ: a different form of the name, so its own lemma (#197). Greek Ἐσαήλ, transliterated by the #182 scheme: Esael."
+
 - lemma: "Ἑσβεί"
   senses:
     - sense: name
       gloss: ["Hesbei"]
       why: "Greek Ἑσβεί (Jeremiah 46:17), transliterated by the #182 scheme: Hesbei."
+
+- lemma: "Ἑσβών"
+  senses:
+    - sense: name
+      gloss: ["Hesbon"]
+      why: "(LXX, supplied.) Swete's Ἑσβών (Joshua 21:39), spelled otherwise than Ἑσεβών: a different form of the name, so its own lemma (#197). Greek Ἑσβών, transliterated by the #182 scheme: Hesbon."
+
+- lemma: "Ἐσδρά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Esdra"]
+      why: "(LXX, supplied.) Swete's Ἐσδρά (2 Esdras 22:1), an indeclinable form of the name beside the declined Ἔσρας: a different form of the name, so its own lemma (#197). Greek Ἐσδρά, transliterated by the #182 scheme: Esdra."
 
 - lemma: "Ἐσδράχ"
   senses:
@@ -7842,6 +8160,14 @@
     - sense: name
       gloss: ["Esdrei"]
       why: "Greek Ἐσδρεί (Judges 6:11), transliterated by the #182 scheme: Esdrei."
+
+- lemma: "Ἐσδρεικάν"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Esdreikan"]
+      why: "(LXX, supplied.) Swete's Ἐσδρεικάν (1 Chronicles 9:44), spelled otherwise than Ἐζρεικαί: a different form of the name, so its own lemma (#197). Greek Ἐσδρεικάν, transliterated by the #182 scheme: Esdreikan."
+
 - lemma: "Ἐσδριήλ"
   senses:
     - sense: name
@@ -7867,6 +8193,7 @@
       person: true
       gloss: ["Heseira"]
       why: "Greek Ἑσειρά (1 Chronicles 2:52), transliterated by the #182 scheme: Heseira."
+
 - lemma: "Ἐσελών"
   senses:
     - sense: name
@@ -7874,12 +8201,19 @@
       gloss: ["Eselon"]
       why: "Greek Ἐσελών (1 Chronicles 4:12), transliterated by the #182 scheme: Eselon."
 
+- lemma: "Ἑσερών"
+  senses:
+    - sense: name
+      gloss: ["Heseron"]
+      why: "(LXX, supplied.) Swete's Ἑσερών (1 Chronicles 2:9), spelled otherwise than Ἑσρών: a different form of the name, so its own lemma (#197). Greek Ἑσερών, transliterated by the #182 scheme: Heseron."
+
 - lemma: "Ἐσήλ"
   senses:
     - sense: name
       person: true
       gloss: ["Esel"]
       why: "Greek Ἐσήλ (1 Chronicles 8:37), transliterated by the #182 scheme: Esel."
+
 - lemma: "Ἑσηλεββών"
   senses:
     - sense: name
@@ -7899,6 +8233,12 @@
       gloss: ["esephin"]
       why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: κατέναντι οἴκου ἐσεφείν (1 Chronicles 26:15, 17; ἐσεφεὶμ 26:18), the Hebrew asuppim, storehouses, at the south gate. The Greek does not translate it, so the English transliterates it (ει as i), as γάρεμ \"garem\". For the owner."
 
+- lemma: "Ἐσθάαμ"
+  senses:
+    - sense: name
+      gloss: ["Esthaam"]
+      why: "(LXX, supplied.) Swete's Ἐσθάαμ (1 Chronicles 2:53), spelled otherwise than Ἐσθαόλ: a different form of the name, so its own lemma (#197). Greek Ἐσθάαμ, transliterated by the #182 scheme: Esthaam."
+
 - lemma: "Ἐσθαεί"
   senses:
     - sense: name
@@ -7911,6 +8251,12 @@
     - sense: name
       gloss: ["Esthaimon"]
       why: "Greek Ἐσθαιμών (1 Chronicles 4:17), transliterated by the #182 scheme: Esthaimon."
+
+- lemma: "Ἐσθαιμωνή"
+  senses:
+    - sense: name
+      gloss: ["Esthaimone"]
+      why: "(LXX, supplied.) Swete's Ἐσθαιμωνή (1 Chronicles 4:19), spelled otherwise than Ἐσθαιμών: a different form of the name, so its own lemma (#197). Greek Ἐσθαιμωνή, transliterated by the #182 scheme: Esthaimone."
 
 - lemma: "Ἐσθαμώ"
   senses:
@@ -8021,6 +8367,7 @@
       person: true
       gloss: ["Esreikan"]
       why: "Greek Ἐσρεικάν (1 Chronicles 9:14), transliterated by the #182 scheme: Esreikan."
+
 - lemma: "Ἐσριήλ"
   senses:
     - sense: name
@@ -8311,6 +8658,12 @@
       verb: ["be approved", "was approved", "been approved"]
       gloss: ["be approved", "is approved", "was approved", "been approved", "being approved"]
       why: "(LXX, supplied.) To be in good repute, be approved, tested and found good (Genesis 43:23 τὸ δὲ ἀργύριον ὑμῶν εὐδοκιμοῦν ἀπέχω, \"your silver, being approved, I have in full\", of coin accepted as good). Kept apart from εὐδοκέω \"be well pleased\" and δόκιμος \"approved\" (the adjective)."
+
+- lemma: "Εὐεί"
+  senses:
+    - sense: name
+      gloss: ["Euei"]
+      why: "(LXX, supplied.) Swete's Εὐεί (Joshua 13:21), spelled otherwise than Εὐείν: a different form of the name, so its own lemma (#197). Greek Εὐεί, transliterated by the #182 scheme: Euei."
 
 - lemma: "Εὐειά"
   senses:
@@ -8798,6 +9151,7 @@
     - sense: with-good-aim
       gloss: ["with good aim"]
       why: "(LXX, supplied.) Aiming well, with good aim: ἐπέτεινεν εἷς τὸ τόξον εὐστόχως (3 Kingdoms 22:34), the bowman who struck the king of Israel. From εὔστοχος, εὖ + στόχος \"aim\"."
+
 - lemma: "εὐτόνως"
   senses:
     - sense: vigorously
@@ -9091,6 +9445,12 @@
       gloss: ["ephrath"]
       why: "(LXX, supplied.) γενέσεις οἰκιῶν ἐφρὰθ ἁβάκ (1 Chronicles 4:21): lowercase in Swete, the Greek keeps untranslated the Hebrew of \"the work of\" (the house of linen work), with ἁβάκ \"habak\" after it; not the place Ephrath (Ἐφράθα). Transliterated by its sound, lowercase like ἁβάκ. Marked by a word override, since the form matches Ἐφράθ."
 
+- lemma: "Ἐφράθ"
+  senses:
+    - sense: name
+      gloss: ["Ephrath"]
+      why: "(LXX, supplied.) Swete's Ἐφράθ (1 Chronicles 2:19), an indeclinable form of the name beside the declined Ἐφράθα: a different form of the name, so its own lemma (#197). Greek Ἐφράθ, transliterated by the #182 scheme: Ephrath."
+
 - lemma: "Ἐφράθα"
   senses:
     - sense: name
@@ -9105,6 +9465,15 @@
       plural: "Ephrathaioi"
       gloss: ["Ephrathaios", "Ephrathaioi"]
       why: "Greek Ἐφραθαῖος (Ruth 1:2), transliterated by the #182 scheme: Ephrathaios, plural Ephrathaioi, the Greek plural."
+
+- lemma: "Ἐφραθεί"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Ephrathei"
+      gloss: ["Ephrathei"]
+      why: "(LXX, supplied.) Swete's Ἐφραθεί (3 Kingdoms 11:26), an indeclinable form of the name beside the declined Ἐφραθίτης: a different form of the name, so its own lemma (#197). Greek Ἐφραθεί, transliterated by the #182 scheme: Ephrathei, the same in the plural."
 
 - lemma: "Ἐφραθίτης"
   senses:
