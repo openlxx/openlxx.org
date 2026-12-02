@@ -317,7 +317,7 @@
   why: "Οὐκ ἐγὼ εἶπα ...;: a question expecting yes, \"Did I not say ...?\"; the rules gave \"Not I said ...?\", which reads as a denial (rule fault ursinia-vff.62 (3)/.66 (3): the οὐ-question inversion fires only with the verb right after the negation, not with ἐγώ between)."
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["God,", [5, unrendered], 6]
@@ -363,15 +363,15 @@
     - ["that", 4]
     - ["season", [2, absorbed], 3]
     - ["in", 5]
-    - ["David's", [8, unrendered], 9]
+    - ["Dauid's", [8, unrendered], 9]
     - ["seeing", [6, infinitive], 7]
     - ["that", 10]
     - ["he/she/it listened to", [11, listen-to, "ἐπακούω"]]
     - ["him", 12]
     - ["in", 13]
     - ["the threshing floor", 14, [15, threshing-floor, "ἅλων"]]
-    - ["of Ornan", [16, name, "Ὀρνά"]]
-    - ["the Jebusite,", 17, [18, name, "Ἰεβουσαῖος"]]
+    - ["of Orna", [16, name, "Ὀρνά"]]
+    - ["the Iebousaios,", 17, [18, name, "Ἰεβουσαῖος"]]
     - ["and", 19]
     - ["he/she/it made sacrifice", [20, make-sacrifice, "θυσιάζω"]]
     - ["there.", 21]
@@ -391,9 +391,9 @@
   why: "εἶπεν Δαυείδ Σαλωμὼν ὁ υἱός μου ...: the speech opens at Σαλωμών; the rules took the name into the subject, \"David Solomon my son lad said tender\" (rule fault: speech not opened at a capital name after εἶπεν + name subject, ursinia-vff.63 Speech). Σαλωμὼν ... παιδάριον ἁπαλόν is verbless, \"[is]\" supplied; ἁπαλόν agrees with παιδάριον (nominative). ἑτοιμάσω is the future \"I will prepare\" (one spelling with the aorist subjunctive; no ἵνα/ἐάν). αὐτοῦ at the end is David's death, but the name gives no gender: open \"his/its\"."
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["said,", 2]
-    - ["Solomon", [4, name, "Σαλωμών"]]
+    - ["Salomon", [4, name, "Σαλωμών"]]
     - ["my", 7]
     - ["son", [5, absorbed], 6]
     - ["[is]"]
@@ -417,7 +417,7 @@
     - ["I will prepare", 29]
     - ["to him/it;", 30]
     - ["and", 31]
-    - ["David", 33]
+    - ["Dauid", 33]
     - ["prepared", 32]
     - ["into", 34]
     - ["multitude", 35]
@@ -516,11 +516,11 @@
   english: "the"
   why: "τὰ Ἱεθθάρ: a neuter plural article before the town (compare τὴν Δαβείρ); the plural-article rule gave \"the [things] of Jattir\", another place. Rendered as the article, \"the Jattir\"; possibly Swete's misprint for τήν: check the scan."
 - word: "1chr.6.58#3"
-  english: "Jattir"
+  english: "Hieththar"
   why: "As 1chr.6.58#2: the town itself, no \"of\"."
 # 1 Chronicles 12-15
 - word: "1chr.12.3#3"
-  english: "Ahiezer"
+  english: "Achiezer"
   why: "ὁ ἄρχων Ἀχιέζερ: Ahiezer is the ruler, in apposition, not \"the ruler of Ahiezer\" (as 1chr.5.7#16; rule fault ursinia-vff.66 (1))."
 - word: "1chr.12.4#12"
   tag: "A-GPM"
@@ -633,7 +633,7 @@
   subject: ""
   why: "ἐτέχθησαν Δαυεὶδ ἔτι υἱοὶ καὶ θυγατέρες: the sons and daughters are the subject; no \"they\" (as 2kgdms.5.13#17)."
 - word: "1chr.14.3#10"
-  english: "to David"
+  english: "to Dauid"
   why: "ἐτέχθησαν Δαυείδ: the indeclinable name is the dative, born to David; \"were borne David\" does not read."
 - word: "1chr.14.4#2"
   after: "[are]"
@@ -688,7 +688,7 @@
   subject: ""
   why: "καὶ ἐγένετο κιβωτὸς ... καὶ ἦλθεν: the ark is the subject of both verbs; \"he/she/it came\" (from ἔρχομαι's person actor) made someone else come."
 - word: "1chr.15.29#23"
-  english: "David"
+  english: "Dauid"
   why: "τὸν βασιλέα Δαυείδ: King David in apposition, not \"the king of David\" (as 2kgdms.6.16#22)."
 - word: "1chr.12.19#40"
   english: "his/its"
@@ -700,23 +700,23 @@
   why: "τὸν πάντα Ἰσραήλ \"all Israel\": the rules give \"every the [one] Israel\", and with sense all and the article unrendered still \"all [one] Israel\" (rule fault: article + πᾶς + an indeclinable name; pinned as 2kgdms.10.17)."
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["convened", [2, convene, "ἐκκλησιάζω"]]
     - ["all", [4, unrendered], [5, all]]
     - ["Israel", 6]
     - ["from", 7]
     - ["borders", 8]
-    - ["of Egypt", 9]
+    - ["of Aigyptos", 9]
     - ["and", 10]
     - ["until", 11]
     - ["entrance", 12]
-    - ["of Hamath", [13, name, "Ἑμάθ"]]
+    - ["of Hemath", [13, name, "Ἑμάθ"]]
     - ["of carrying in", [14, infinitive], [15, carry-in, "εἰσφέρω"]]
     - ["the ark", 16, 17]
     - ["of God", [18, unrendered], 19]
     - ["out of", 20]
     - ["city", 21]
-    - ["of Jearim.", [22, name, "Ἰαρείμ"]]
+    - ["of Iareim.", [22, name, "Ἰαρείμ"]]
 - word: "1chr.13.8#4"
   sense: all
   why: "πᾶς Ἰσραήλ: \"all Israel\"."
@@ -724,12 +724,12 @@
   why: "τὸν πάντα Ἰσραήλ \"all Israel\": as the 1chr.13.5 pin."
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["convened", [2, convene, "ἐκκλησιάζω"]]
     - ["all", [4, unrendered], [5, all]]
     - ["Israel", 6]
     - ["into", 7]
-    - ["Jerusalem", [8, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [8, name, "Ἰερουσαλήμ"]]
     - ["of bringing up", [9, infinitive], 10]
     - ["the ark", 11, 12]
     - ["of [the] Lord", 13]
@@ -746,7 +746,7 @@
   why: "Καὶ ἦν Δαυεὶδ καὶ πρεσβύτεροι Ἰσραὴλ καὶ οἱ χιλίαρχοι οἱ πορευόμενοι: a periphrastic ἦν ... πορευόμενοι before its compound subject; the rules gave \"David and elders were of Israel and the commanders ... going\" (rule fault ursinia-vff.62 (4), periphrastic participle + εἰμί before its subject). πρεσβύτεροι sense elder."
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["and", 4]
     - ["elders", [5, elder]]
     - ["of Israel", 6]
@@ -759,7 +759,7 @@
     - ["of the covenant", 16, 17]
     - ["out of", 18]
     - ["house", 19]
-    - ["of Obed-edom", [20, name, "Ἀβδοδόμ"]]
+    - ["of Abdodom", [20, name, "Ἀβδοδόμ"]]
     - ["in", 21]
     - ["gladness.", [22, gladness, "εὐφροσύνη"]]
 - verse: "1chr.15.13"
@@ -788,7 +788,7 @@
     - ["in", 3]
     - ["God's", [4, infinitive], [6, unrendered], 7]
     - ["making strong", [5, make-strong, "κατισχύω"]]
-    - ["the Levites", 8, 9]
+    - ["the Leuitai", 8, 9]
     - ["lifting", [10, lift, "αἴρω"]]
     - ["the ark", 11, 12]
     - ["of the covenant", 13, 14]
@@ -934,7 +934,7 @@
   sense: because
   why: "ὅτι Κύριος εἶπεν: the reason David did not number those under twenty."
 - word: "1chr.27.24#33"
-  english: "David"
+  english: "Dauid"
   why: "τοῦ βασιλέως Δαυείδ: the name in apposition, \"of the king David\", not \"of the king of David\" (as 3kgdms.1.1#4; a (tag) override did not change it)."
 - word: "1chr.27.25#7"
   tag: "N-NSM"
@@ -970,28 +970,28 @@
     - ["upon", 2]
     - ["the tribes", 3, 4]
     - ["of Israel,", 5]
-    - ["of the [ones] of Reuben", 6, 7]
+    - ["of the [ones] of Rhouben", 6, 7]
     - ["Eliezer", 9]
-    - ["the [one] of Zichri", 10, [11, unrendered], [12, name, "Ζεχρεί"]]
+    - ["the [one] of Zechrei", 10, [11, unrendered], [12, name, "Ζεχρεί"]]
     - ["governing;", 8]
-    - ["to Simeon", [13, unrendered], 14]
-    - ["Shephatiah", [15, name, "Σαφατίας"]]
-    - ["the [one] of Maacah;", 16, [17, unrendered], [18, name, "Μαχά"]]
+    - ["to Symeon", [13, unrendered], 14]
+    - ["Saphatias", [15, name, "Σαφατίας"]]
+    - ["the [one] of Macha;", 16, [17, unrendered], [18, name, "Μαχά"]]
 - verse: "1chr.27.34"
   why: "ἐχόμενος Ἰωδᾶε ὁ τοῦ Βαναίου: next after Ahithophel was Jehoiada the [one] of Benaiah; the rules moved Jehoiada before the participle and left \"holding to the [one] Benaiah\" without its genitive \"of\", making Benaiah the one held to. The clause is verbless."
   literal:
     - ["And", 1]
     - ["after", [2, after]]
     - ["this", 3]
-    - ["Ahithophel", [4, name, "Ἀχειτόφελ"]]
+    - ["Acheitophel", [4, name, "Ἀχειτόφελ"]]
     - ["holding to", [5, hold-to, "ἔχω"]]
     - ["[was]"]
-    - ["Jehoiada", [6, name, "Ἰωδᾶε"]]
-    - ["the [one] of Benaiah", 7, [8, unrendered], [9, name, "Βαναί"]]
+    - ["Iodae", [6, name, "Ἰωδᾶε"]]
+    - ["the [one] of Banai", 7, [8, unrendered], [9, name, "Βαναί"]]
     - ["and", 10]
     - ["Abiathar;", 11]
     - ["and", 12]
-    - ["Joab", [13, name, "Ἰωάβ"]]
+    - ["Ioab", [13, name, "Ἰωάβ"]]
     - ["commander-in-chief", [14, commander-in-chief, "ἀρχιστράτηγος"]]
     - ["of the king.", 15, 16]
 # 1 Chronicles 8-11
@@ -1034,11 +1034,11 @@
   english: "formerly"
   why: "οἱ κατοικοῦντες πρότερον: the adverb, \"formerly\" (the sense's adverb gloss); the comparative tag gave \"former\"."
 - word: "1chr.9.10#5"
-  english: "Jehoiada"
+  english: "Iodae"
   why: "ἀπὸ τῶν ἱερέων Ἰωδᾶε καὶ Ἰωαρείμ ...: the list of priests begins with Ἰωδᾶε; \"the priests of Jehoiada\" made them his (as 1chr.6.58#3, the name without \"of\")."
 - word: "1chr.9.14#5"
   sense: shemaiah
-  english: "Shemaiah"
+  english: "Samaia"
   why: "ἐκ τῶν Λευειτῶν Σαμαιά: the Levite Shemaiah (Hebrew), not David's Shammah; and the first of the list, not \"the Levites of\" him."
 - word: "1chr.9.19#2"
   sense: shallum
@@ -1218,10 +1218,10 @@
   after: "[was]"
   why: "ἡ γυνὴ Ἑσερὼν Ἀβιά: a verbless clause."
 - word: "1chr.2.25#6"
-  english: "of Hezron"
+  english: "of Hesron"
   why: "Ἰραμεὴλ πρωτοτόκου Ἑσερών: Jerahmeel is Hezron's firstborn; without \"of\" the English made Hezron the firstborn."
 - word: "1chr.2.27#6"
-  english: "of Jerahmeel"
+  english: "of Ieremeel"
   why: "Ἀρὰμ πρωτοτόκου Ἰερεμαήλ: Aram is Jerahmeel's firstborn; without \"of\" the English made Jerahmeel the firstborn."
 - word: "1chr.2.29#5"
   after: "[is]"
@@ -1271,7 +1271,7 @@
   after: "[was]"
   why: "θυγάτηρ Χαλὲβ Ἀσχά: a verbless clause."
 - word: "1chr.2.50#8"
-  english: "of Ephrath"
+  english: "of Ephratha"
   why: "Ὣρ πρωτοτόκου Ἐφράθα: Hur is Ephrath's firstborn; without \"of\" the English made Ephrath the firstborn."
 - word: "1chr.2.55#4"
   tag: "N-ASF"
@@ -1322,7 +1322,7 @@
   after: "[are]"
   why: "οὗτοι υἱοὶ Ὥρ: a nominal clause."
 - word: "1chr.4.4#14"
-  english: "of Ephrath"
+  english: "of Ephratha"
   why: "Ὣρ τοῦ πρωτοτόκου Ἐφράθα: Hur is Ephrath's firstborn, as 2:50."
 - word: "1chr.4.6#17"
   after: "[are]"
@@ -1365,7 +1365,7 @@
   after: "[are]"
   why: "αὗται πόλεις αὐτῶν: a nominal clause."
 - word: "1chr.4.31#13"
-  english: "David"
+  english: "Dauid"
   why: "ἕως βασιλέως Δαυείδ: the name is in apposition to the title, \"king David\", not \"king of David\" (rule fault ursinia-vff.66 (1))."
 - word: "1chr.4.33#11"
   after: "[is]"
@@ -1575,13 +1575,13 @@
   sense: all
   why: "ἐναντίον παντὸς Ἰσραήλ: all Israel, as 1chr.9.1#2."
 - word: "1chr.29.29#7"
-  english: "David"
+  english: "Dauid"
   why: "τοῦ βασιλέως Δαυείδ: King David in apposition, not \"of the king of David\" (as 4kgdms.11.10#14; a tag override does not do it in the genitive)."
 - verse: "1chr.28.2"
   why: "στάσιν ποδῶν κυρίου ἡμῶν: the anarthrous κύριος with a possessive came out \"of our [the] Lord\"; the supplied [the] does not go with \"our\" (rule fault: the anarthrous-κύριος [the] should not be supplied when a possessive goes before it)."
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["stood", 2]
     - ["in [the] midst", 4, [5, midst]]
     - ["of the assembly", 6, 7]
@@ -1635,13 +1635,13 @@
     - ["the age;", 19, 20]
     - ["and", 21]
     - ["in", 22]
-    - ["Judah", 23]
+    - ["Ioudas", 23]
     - ["he/she/it has preferred", [24, prefer, "αἱρετίζω"]]
     - ["the kingship,", 25, [26, kingship]]
     - ["and", 27]
     - ["out of", 28]
     - ["house", 29]
-    - ["of Judah", 30]
+    - ["of Ioudas", 30]
     - ["the house", 31, 32]
     - ["of my", 35]
     - ["father;", [33, absorbed], 34]
@@ -1670,12 +1670,12 @@
   why: "Σαλωμὼν ὁ υἱός μου ...: David's speech opens at the name after \"said ... to all the assembly\"; the rules took the name as the assembly's genitive (\"the assembly of Solomon\", false) and kept the Greek order (subject-unsure). The clauses are verbless: \"[is] young and tender, and the work [is] great\". ὅτι gives the reason."
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["the king", 4, 5]
     - ["said", 2]
     - ["to all", 6]
     - ["the assembly,", 7, 8]
-    - ["Solomon", [9, name, "Σαλωμών"]]
+    - ["Salomon", [9, name, "Σαλωμών"]]
     - ["my", 12]
     - ["son,", [10, absorbed], 11]
     - ["one", 13]
@@ -1731,7 +1731,7 @@
   why: "καὶ Σαλωμὼν τῷ υἱῷ μου δός: Solomon is the dative with his apposition, \"to Solomon my son\"; the rules left \"Solomon to my son\". τοῦ ἐπὶ τέλος ἀγαγεῖν: the article belongs to the infinitive, \"to bring upon end\", not \"of the [one] upon\" (rule fault: an articular infinitive with a prepositional phrase between article and infinitive). ποιεῖν τὰς ἐντολάς: \"do\"."
   literal:
     - ["And", 1]
-    - ["to Solomon", [2, name, "Σαλωμών"]]
+    - ["to Salomon", [2, name, "Σαλωμών"]]
     - ["my", 5]
     - ["son", [3, absorbed], 4]
     - ["give", 6]
@@ -1761,7 +1761,7 @@
     - ["the potentates", 4, [5, potentate, "δυνάστης"]]
     - ["and", 6]
     - ["the sons", 7, 8]
-    - ["of David", 9]
+    - ["of Dauid", 9]
     - ["the king", 10, 11]
     - ["his", 13]
     - ["father", 12]
@@ -1789,9 +1789,9 @@
     - ["all", 20]
     - ["kingdoms", 21]
     - ["of the earth.", 22, 23]
-    - ["Solomon", [25, name, "Σαλωμών"]]
+    - ["Salomon", [25, name, "Σαλωμών"]]
     - ["son", 26]
-    - ["of David", 27]
+    - ["of Dauid", 27]
     - ["grew mighty", [24, grow-mighty, "κατισχύω"]]
     - ["upon", 28]
     - ["his", 31]
@@ -1841,9 +1841,9 @@
     - ["their", 20]
     - ["enrollment;", [18, absorbed], [19, enrollment, "καταλοχισμός"]]
     - ["these", 21]
-    - ["David", 23]
+    - ["Dauid", 23]
     - ["and", 24]
-    - ["Samuel", 25]
+    - ["Samouel", 25]
     - ["the [one] seeing", 26, 27]
     - ["stood", 22]
     - ["to their", 30]
@@ -1852,7 +1852,7 @@
   why: "οὐκ ἐβούλετο ὁ αἴρων τὰ σκεύη αὐτοῦ: the subject is the whole articular participle with its object; \"the [one] lifting was not wishing his gears\" is false. As 1kgdms.31.4 (rule fault: an articular participle subject moves with its complements, ursinia-vff.63 (6))."
   literal:
     - ["And", 1]
-    - ["Saul", 3]
+    - ["Saoul", 3]
     - ["said", 2]
     - ["to the [one] lifting", 4, [5, lift, "αἴρω"]]
     - ["his", 8]
@@ -1881,7 +1881,7 @@
     - ["he/she/it was fearing", 35]
     - ["exceedingly;", 36]
     - ["and", 37]
-    - ["Saul", 39]
+    - ["Saoul", 39]
     - ["took", 38]
     - ["the sword", 40, 41]
     - ["and", 42]
@@ -1897,7 +1897,7 @@
     - ["gears", [5, absorbed], 6]
     - ["saw", 2]
     - ["that", 8]
-    - ["Saul", 10]
+    - ["Saoul", 10]
     - ["died,", 9]
     - ["and", 11]
     - ["also", [13, also]]
@@ -1921,7 +1921,7 @@
     - ["fled,", 11]
     - ["and", 13]
     - ["that", 14]
-    - ["Saul", 16]
+    - ["Saoul", 16]
     - ["and", 17]
     - ["his", 20]
     - ["sons", [18, absorbed], 19]
@@ -1945,13 +1945,13 @@
     - ["And", 1]
     - ["all", 3]
     - ["the [ones] residing", 4, 5]
-    - ["Gilead", [6, name, "Γαλαάδ"]]
+    - ["Galaad", [6, name, "Γαλαάδ"]]
     - ["heard", 2]
     - ["entire [things]", 7]
     - ["which", 8]
     - ["Philistines", [10, name, "ἀλλόφυλος"]]
     - ["made", 9]
-    - ["to Saul", [11, unrendered], 12]
+    - ["to Saoul", [11, unrendered], 12]
     - ["and", 13]
     - ["to Israel.", [14, unrendered], 15]
 - verse: "1chr.11.2"
@@ -1961,7 +1961,7 @@
     - ["yesterday", 2]
     - ["and", 3]
     - ["third,", 4]
-    - ["Saul", 6]
+    - ["Saoul", 6]
     - ["being", 5]
     - ["king,", 7]
     - ["you", 8]
@@ -1992,7 +1992,7 @@
   why: "Κύριος Παντοκράτωρ μετ’ αὐτοῦ: Swete's capital on the title set it off with a comma, \"[the] Lord, Almighty\"; the clause is verbless and needs [was]; αὐτοῦ has only persons before it (David, the Lord), so not \"him/it\". As 2kgdms.5.10."
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["was going", 2]
     - ["going,", 4]
     - ["and", 5]
@@ -2039,15 +2039,15 @@
   literal:
     - ["his", 2]
     - ["son", 1]
-    - ["Zabad,", [3, name, "Ζαβέδ"]]
+    - ["Zabed,", [3, name, "Ζαβέδ"]]
     - ["his", 5]
     - ["sons", 4]
-    - ["Ezer", [6, name, "Ὄζαρ"]]
+    - ["Ozar", [6, name, "Ὄζαρ"]]
     - ["and", 7]
-    - ["Elead;", [8, name, "Ἐλαάδ"]]
+    - ["Elaad;", [8, name, "Ἐλαάδ"]]
     - ["and", 9]
     - ["men", 12]
-    - ["of Gath", [13, name, "Γέθ"]]
+    - ["of Geth", [13, name, "Γέθ"]]
     - ["the [ones] having been borne", 14, [15, bear, "τίκτω"]]
     - ["in", 16]
     - ["earth", 17]
@@ -2232,7 +2232,7 @@
     - ["you will say", [4, say, "λέγω"]]
     - ["to my", 7]
     - ["bondman", [5, absorbed], [6, bondman, "δοῦλος"]]
-    - ["David,", 8]
+    - ["Dauid,", 8]
     - ["These", 9]
     - ["[the]"]
     - ["Lord", 11]
@@ -2296,7 +2296,7 @@
   english: "his/its"
   why: "θρόνος αὐτοῦ: open form; \"its\" by the nearest thing (kingdom, age) is not the referent (as 2kgdms.7.16#17)."
 - word: "1chr.17.16#5"
-  english: "David"
+  english: "Dauid"
   why: "ὁ βασιλεὺς Δαυείδ: apposition, \"the king David\", not \"the king of David\" (as 2kgdms.7.18#5; rule fault ursinia-vff.66 (1))."
 - word: "1chr.17.16#19"
   after: "[is]"
@@ -2332,14 +2332,14 @@
     - ["Moab", [7, name, "Μωάβ"]]
     - ["were", 6]
     - ["servants", [8, servant, "παῖς"]]
-    - ["to David", [9, unrendered], 10]
+    - ["to Dauid", [9, unrendered], 10]
     - ["carrying", 11]
     - ["gifts.", 12]
 - verse: "1chr.18.4"
   why: "προκατελάβετο Δαυεὶδ αὐτῶν χίλια ἅρματα: the partitive αὐτῶν belongs with the object; moved before the subject it gave \"their David\" (as 2kgdms.8.4)."
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["overtook first", [2, overtake-first, "προκαταλαμβάνω"]]
     - ["of them", 4]
     - ["thousand", 5]
@@ -2353,7 +2353,7 @@
     - ["thousands", [13, thousand, "χιλιάς"]]
     - ["of men;", 14]
     - ["and", 15]
-    - ["David", 17]
+    - ["Dauid", 17]
     - ["undid", [16, undo, "παραλύω"]]
     - ["all", 18]
     - ["the chariots,", 19, [20, chariot, "ἅρμα"]]
@@ -2370,16 +2370,16 @@
   why: "ἔσωζεν Κύριος Δαυείδ: David is the object (\"[the] Lord was saving David\"), not the Lord's genitive; and ἐν πᾶσιν οἷς is \"in all which\" (as 2kgdms.8.6#27; rule fault: an indeclinable name after a nominative subject read as its genitive)."
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["put", 2]
     - ["garrison", [4, garrison, "φρουρά"]]
     - ["in", 5]
     - ["Syria", [6, name, "Συρία"]]
     - ["according to", [7, attributive], 8]
-    - ["Damascus,", 9]
+    - ["Damaskos,", 9]
     - ["and", 10]
     - ["they were", 11]
-    - ["to David", [12, unrendered], 13]
+    - ["to Dauid", [12, unrendered], 13]
     - ["into", 14]
     - ["servants", 15]
     - ["carrying", [16, carry, "φέρω"]]
@@ -2388,7 +2388,7 @@
     - ["[the]"]
     - ["Lord", 20]
     - ["was saving", [19, save, "σῴζω"]]
-    - ["David", 21]
+    - ["Dauid", 21]
     - ["in", 22]
     - ["all", 23]
     - ["which", 24]
@@ -2397,20 +2397,20 @@
   why: "Θῶα βασιλεὺς Ἡμάθ: Hamath is the king's genitive and moves with the subject (\"Toi king of Hamath heard\"); the rules left it after the verb as its object, \"heard Hamath\" (as 2kgdms.8.9); τὴν πᾶσαν δύναμιν is \"all the power\"."
   literal:
     - ["And", 1]
-    - ["Toi", [3, name, "Θούου"]]
+    - ["Thouou", [3, name, "Θούου"]]
     - ["king", 4]
-    - ["of Hamath", [5, name, "Ἑμάθ"]]
+    - ["of Hemath", [5, name, "Ἑμάθ"]]
     - ["heard", 2]
     - ["that", 6]
-    - ["David", 8]
+    - ["Dauid", 8]
     - ["struck", 7]
     - ["all", [10, all]]
     - ["the power", 9, 11]
-    - ["of Hadadezer", [12, name, "Ἁδραάζαρ"]]
+    - ["of Hadraazar", [12, name, "Ἁδραάζαρ"]]
     - ["king", 13]
-    - ["of Zobah,", [14, name, "Σουβά"]]
+    - ["of Souba,", [14, name, "Σουβά"]]
 - word: "1chr.18.10#10"
-  english: "David"
+  english: "Dauid"
   why: "πρὸς τὸν βασιλέα Δαυείδ: apposition, \"to the king David\", not \"of David\" (as 2kgdms.8.10#10)."
 - word: "1chr.18.10#19"
   tag: "V-AAN"
@@ -2422,7 +2422,7 @@
   why: "καὶ ταῦτα ἡγίασεν Δαυεὶδ τῷ κυρίῳ: ταῦτα is the object and David the subject; the rules kept the Greek order (subject-unsure), \"these sanctified David\", a wrong actor."
   literal:
     - ["And", 1]
-    - ["David", 4]
+    - ["Dauid", 4]
     - ["sanctified", 3]
     - ["these", 2]
     - ["to the Lord", 5, 6]
@@ -2436,7 +2436,7 @@
     - ["all", 16]
     - ["the nations,", 17, 18]
     - ["out of", 19]
-    - ["Idumea", 20]
+    - ["Idoumaia", 20]
     - ["and", 21]
     - ["Moab", [22, name, "Μωάβ"]]
     - ["and", 23]
@@ -2530,14 +2530,14 @@
   literal:
     - ["And", 1]
     - ["he/she/it was reported", 2]
-    - ["to David,", [3, unrendered], 4]
+    - ["to Dauid,", [3, unrendered], 4]
     - ["and", 5]
     - ["gathered", 6]
     - ["all", [7, unrendered], [8, all]]
     - ["Israel,", 9]
     - ["and", 10]
     - ["went across", [11, go-across, "διαβαίνω"]]
-    - ["Jordan", [12, unrendered], 13]
+    - ["Iordanes", [12, unrendered], 13]
     - ["and", 14]
     - ["came", 15]
     - ["upon", 16]
@@ -2547,11 +2547,11 @@
     - ["upon", 20]
     - ["them;", 21]
     - ["and", 22]
-    - ["Syrian", 24]
+    - ["Syros", 24]
     - ["lines up", [23, line-up, "παρατάσσω"]]
     - ["out of", 25]
     - ["opposite", 26]
-    - ["David", 27]
+    - ["Dauid", 27]
     - ["and", 28]
     - ["they battled", 29]
     - ["him.", 30]
@@ -2560,7 +2560,7 @@
   literal:
     - ["And", 1]
     - ["servants", [3, servant, "παῖς"]]
-    - ["of Hadadezer", [4, name, "Ἁδραάζαρ"]]
+    - ["of Hadraazar", [4, name, "Ἁδραάζαρ"]]
     - ["saw", 2]
     - ["that", 5]
     - ["they have stumbled", [6, stumble, "πταίω"]]
@@ -2570,12 +2570,12 @@
     - ["and", 10]
     - ["arranged", [11, arrange, "διατίθημι"]]
     - ["with", 12]
-    - ["David", 13]
+    - ["Dauid", 13]
     - ["and", 14]
     - ["slaved", [15, slave, "δουλεύω"]]
     - ["for him;", 16]
     - ["and", 17]
-    - ["Syrian", 20]
+    - ["Syros", 20]
     - ["did not want", 18, 19]
     - ["to help", [21, infinitive], 22]
     - ["Ammon", [23, name, "Ἀμμών"]]
@@ -2592,13 +2592,13 @@
     - ["And", 1]
     - ["after", [2, after]]
     - ["these", 3]
-    - ["Hezron", [5, name, "Ἑσρών"]]
+    - ["Hesron", [5, name, "Ἑσρών"]]
     - ["went in", 4]
     - ["to", [6, to]]
     - ["the daughter", 7, 8]
-    - ["of Machir", [9, name, "Μαχείρ"]]
+    - ["of Macheir", [9, name, "Μαχείρ"]]
     - ["father", 10]
-    - ["of Gilead,", [11, name, "Γαλαάδ"]]
+    - ["of Galaad,", [11, name, "Γαλαάδ"]]
     - ["and", 12]
     - ["this", 13]
     - ["took", 14]
@@ -2611,7 +2611,7 @@
     - ["and", 21]
     - ["he/she/it bore", 22]
     - ["to him", 23]
-    - ["Serug.", [24, unrendered], 25]
+    - ["Serouch.", [24, unrendered], 25]
 - verse: "1chr.2.26"
   why: "καὶ ἦν γυνὴ ἑτέρα τῷ Ἰερεμεήλ: ἑτέρα is attributive (\"another woman\"); the rules moved γυνή before ἦν as subject and left ἑτέρα as a predicate, \"woman was other\", which says she was different (rule fault: an anarthrous adjective right after its noun should move with it). ὄνομα αὐτῇ Ἀταρά is verbless, \"[is]\" as Genesis 36:39."
   literal:
@@ -2619,21 +2619,21 @@
     - ["other", 4]
     - ["woman", 3]
     - ["was", 2]
-    - ["to Jerahmeel,", [5, unrendered], [6, name, "Ἰερεμεήλ"]]
+    - ["to Ieremeel,", [5, unrendered], [6, name, "Ἰερεμεήλ"]]
     - ["and", 7]
     - ["name", 8]
     - ["to her", 9]
     - ["[is]"]
-    - ["Atarah;", [10, name, "Ἀταρά"]]
+    - ["Atara;", [10, name, "Ἀταρά"]]
     - ["this", 11]
     - ["is", 12]
     - ["mother", 13]
-    - ["of Onam.", [14, name, "Ὀζόμ"]]
+    - ["of Ozom.", [14, name, "Ὀζόμ"]]
 - verse: "1chr.4.10"
   why: "τοῦ μὴ ταπεινῶσαί με: με is the object of the infinitive (\"so as not to humble me\", Hebrew \"that it may not grieve me\"); the rules took it as the subject, \"of my not humbling\" (inf-subject-by-rule after a noun). καὶ ἦν ἡ χείρ σου is read as a condition (see the tag override's why, kept here)."
   literal:
     - ["And", 1]
-    - ["Jabez", [3, name, "Ἰγαβής"]]
+    - ["Igabes", [3, name, "Ἰγαβής"]]
     - ["called upon", [2, call-upon, "ἐπικαλέω"]]
     - ["God", [4, unrendered], 5]
     - ["of Israel", 6]
@@ -2669,15 +2669,15 @@
   why: "ὅτι τέκτονες ἦσαν: the reason (\"because they were artisans\", the Hebrew valley of craftsmen); the rules gave \"that artisans were\", making the artisans a subject of an existential verb (rule fault: a plural anarthrous person noun right before εἰμί is its predicate, as the singular in rule 2a)."
   literal:
     - ["And", 1]
-    - ["Meonothai", [2, name, "Μαναθεί"]]
+    - ["Manathei", [2, name, "Μαναθεί"]]
     - ["begot", 3]
-    - ["Ophrah.", [4, unrendered], [5, name, "Γοφερά"]]
+    - ["Gophera.", [4, unrendered], [5, name, "Γοφερά"]]
     - ["And", 6]
-    - ["Seraiah", [7, name, "Σαραίας"]]
+    - ["Saraias", [7, name, "Σαραίας"]]
     - ["begot", 8]
-    - ["Jobab", [9, unrendered], [10, name, "Ἰωβάβ"]]
+    - ["Iobab", [9, unrendered], [10, name, "Ἰωβάβ"]]
     - ["father", 11]
-    - ["of Ageaddair,", [12, name, "Ἀγεαδδαείρ"]]
+    - ["of Ageaddaeir,", [12, name, "Ἀγεαδδαείρ"]]
     - ["because", [13, because]]
     - ["they were", 15]
     - ["artisans.", [14, artisan, "τέκτων"]]
@@ -2688,7 +2688,7 @@
     - ["they went", 2]
     - ["until", 3]
     - ["coming", [4, infinitive], 5]
-    - ["Gerar", [6, name, "Γέραρα"]]
+    - ["Gerara", [6, name, "Γέραρα"]]
     - ["until", 7]
     - ["the easts", 8, 9]
     - ["of Gai,", [10, unrendered], [11, name, "Γαί"]]

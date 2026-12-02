@@ -174,7 +174,7 @@
     - ["[the]"]
     - ["Lord", 3]
     - ["said,", 2]
-    - ["Judah", 4]
+    - ["Ioudas", 4]
     - ["will go up,", 5]
     - ["behold", [6, behold]]
     - ["I have given", 7]
@@ -189,11 +189,11 @@
     - ["after", [2, after]]
     - ["these", 3]
     - ["the sons", 5, 6]
-    - ["of Judah", 7]
+    - ["of Ioudas", 7]
     - ["went down", 4]
     - ["to battle", [8, infinitive], 9]
     - ["to", [10, to]]
-    - ["the Canaanite", 11, [12, name, "Χαναναῖος"]]
+    - ["the Chananaios", 11, [12, name, "Χαναναῖος"]]
     - ["residing", [13, attributive], [14, reside, "κατοικέω"]]
     - ["the hill country", 15, 16]
     - ["and", 17]
@@ -208,13 +208,13 @@
     - ["from there", 3]
     - ["to", [4, to]]
     - ["the [ones] residing", 5, 6]
-    - ["Debir;", [7, name, "Δαβείρ"]]
+    - ["Dabeir;", [7, name, "Δαβείρ"]]
     - ["but", 9]
     - ["the name", 8, 10]
-    - ["of Debir", [11, unrendered], [12, name, "Δαβείρ"]]
+    - ["of Dabeir", [11, unrendered], [12, name, "Δαβείρ"]]
     - ["was", 13]
     - ["formerly", [14, formerly]]
-    - ["Kiriath-sepher,", [15, name, "Καριασσῶφαρ"]]
+    - ["Kariassophar,", [15, name, "Καριασσῶφαρ"]]
     - ["city", 16]
     - ["of letters.", [17, letter, "γράμμα"]]
 - verse: "judg.1.23"
@@ -224,26 +224,26 @@
     - ["they pitched camp", [2, pitch-camp, "παρεμβάλλω"]]
     - ["and", 3]
     - ["surveyed", [4, survey, "κατασκέπτομαι"]]
-    - ["Bethel;", [5, name, "Βαιθήλ"]]
+    - ["Baithel;", [5, name, "Βαιθήλ"]]
     - ["but", 7]
     - ["the name", 6, 8]
     - ["of their", 11]
     - ["city", [9, absorbed], 10]
     - ["was", 12]
     - ["formerly", [13, formerly]]
-    - ["Luz.", [14, name, "Λοῦζα"]]
+    - ["Louza.", [14, name, "Λοῦζα"]]
 - verse: "judg.1.22"
   why: "Rule fault: rule 2a took Κύριος before ἦν as a predicate (\"he was [the] Lord with them\"), a false statement; Κύριος is the subject, the divine name with εἰμί, as ἦν Κύριος μετὰ Ἰωσήφ."
   literal:
     - ["And", 1]
     - ["the sons", 3, 4]
-    - ["of Joseph", 5]
+    - ["of Ioseph", 5]
     - ["went up", 2]
     - ["and", 6]
     - ["even", 7]
     - ["they", 8]
     - ["into", 9]
-    - ["Bethel,", [10, name, "Βαιθήλ"]]
+    - ["Baithel,", [10, name, "Βαιθήλ"]]
     - ["and", 11]
     - ["[the]"]
     - ["Lord", 12]
@@ -292,7 +292,7 @@
   subject: "he/she/it"
   why: "καὶ ἔκρινεν after πνεῦμα Κυρίου: without a pronoun it reads as the spirit judging; the subject is open."
 - word: "judg.3.17#7"
-  english: "to Eglon"
+  english: "to Eglom"
   why: "τὰ δῶρα Ἐγλὼμ βασιλεῖ Μωάβ: the name is the dative, in apposition to βασιλεῖ, not the genitive of δῶρα (rule fault: an indeclinable name after a declined noun is taken as its genitive even when a dative apposition follows)."
 - word: "judg.3.17#8"
   english: "king"
@@ -366,7 +366,7 @@
   sense: name
   why: "ἀπὸ Καινά: the Kenite clan's name (capital in Swete), not καινός \"new\"; an override, since a form row would also catch the lowercase word."
 - word: "judg.4.12#3"
-  english: "to Sisera"
+  english: "to Seisara"
   why: "ἀνηγγέλη Σεισαρά: the name is the dative, the one told; the rules made it the subject, \"Sisera was declared\" (false)."
 - word: "judg.4.14#7"
   sense: because
@@ -432,16 +432,16 @@
   why: "Rule fault: Οὐχὶ ἐνετείλατο ... is a question expecting yes, but its question mark is at the end of 4:7, so the οὐ-question rule (which looks for \";\" in the verse) left a statement, \"The Lord God of Israel did not command to you\" (false). Written by that rule: \"Did ... not command ...\". Also ἐκ Κάδης Νεφθαλείμ is Kedesh of Naphtali, the lemma Κέδες (as judg.4.9#37)."
   literal:
     - ["And", 1]
-    - ["Deborah", [3, name, "Δεββωρά"]]
+    - ["Debbora", [3, name, "Δεββωρά"]]
     - ["sent", 2]
     - ["and", 4]
     - ["called", 5]
     - ["Barak", [6, unrendered], 7]
     - ["son", 8]
-    - ["of Abinoam", [9, name, "Ἀβεινέεμ"]]
+    - ["of Abeineem", [9, name, "Ἀβεινέεμ"]]
     - ["out of", 10]
-    - ["Kedesh", [11, name, "Κέδες"]]
-    - ["Naphtali,", [12, name, "Νεφθαλεί"]]
+    - ["Kedes", [11, name, "Κέδες"]]
+    - ["Nephthalei,", [12, name, "Νεφθαλεί"]]
     - ["and", 13]
     - ["said", 14]
     - ["to", [15, to]]
@@ -456,7 +456,7 @@
     - ["you will go away", [25, go-away, "ἀπέρχομαι"]]
     - ["into", 26]
     - ["mountain", 27]
-    - ["of Tabor,", [28, name, "Θαβώρ"]]
+    - ["of Thabor,", [28, name, "Θαβώρ"]]
     - ["and", 29]
     - ["you will take", [30, take, "λαμβάνω"]]
     - ["with", 31]
@@ -466,16 +466,16 @@
     - ["of men", 35]
     - ["out of", 36]
     - ["the sons", 37, 38]
-    - ["of Naphtali", [39, name, "Νεφθαλεί"]]
+    - ["of Nephthalei", [39, name, "Νεφθαλεί"]]
     - ["and", 40]
     - ["out of", 41]
     - ["the sons", 42, 43]
-    - ["of Zebulun,", 44]
+    - ["of Zaboulon,", 44]
 - verse: "judg.3.20"
   why: "Rule fault: in ἐξανέστη ἀπὸ τοῦ θρόνου Ἐγλὼμ the name after the noun was taken as its genitive (\"from the throne of Eglon\"), leaving the verb with an open subject; Ἐγλώμ is the subject, after a prepositional phrase. Also τῷ ὑπερῴῳ τῷ θερινῷ τῷ ἑαυτοῦ, the room \"of himself\" (the rules gave \"to the of itself\"), the reflexive of the subject αὐτός; and the verbless Λόγος θεοῦ μοι takes [is], as 3:19."
   literal:
     - ["And", 1]
-    - ["Ehud", [2, name, "Ἀώδ"]]
+    - ["Aod", [2, name, "Ἀώδ"]]
     - ["went in", 3]
     - ["to", [4, to]]
     - ["him;", 5]
@@ -489,7 +489,7 @@
     - ["of himself,", 15]
     - ["most alone.", [16, alone, "μόνος"]]
     - ["And", 17]
-    - ["Ehud", [19, name, "Ἀώδ"]]
+    - ["Aod", [19, name, "Ἀώδ"]]
     - ["said,", 18]
     - ["Word", 20]
     - ["of God", 21]
@@ -499,7 +499,7 @@
     - ["you,", 24]
     - ["king.", 25]
     - ["And", 26]
-    - ["Eglon", [31, name, "Ἐγλώμ"]]
+    - ["Eglom", [31, name, "Ἐγλώμ"]]
     - ["got up", [27, get-up, "ἐξανίστημι"]]
     - ["from", 28]
     - ["the throne", 29, 30]
@@ -563,7 +563,7 @@
   why: "Rule fault, as 3:25: οὐκ ἦν ὁ προσνοῶν αὐτῷ, the participle's dative object was left behind as a dative of the verb (\"the [one] noticing was not to him\"). Also τὰ γλυπτά, the adjective used as a noun, \"the graven [things]\"."
   literal:
     - ["And", 1]
-    - ["Ehud", [2, name, "Ἀώδ"]]
+    - ["Aod", [2, name, "Ἀώδ"]]
     - ["was rescued", [3, rescue, "διασῴζω"]]
     - ["until", 4]
     - ["they were in uproar,", [5, be-in-uproar, "θορυβέω"]]
@@ -579,7 +579,7 @@
     - ["and", 17]
     - ["was rescued", [18, rescue, "διασῴζω"]]
     - ["into", 19]
-    - ["Seirath.", [20, name, "Σετειρωθά"]]
+    - ["Seteirotha.", [20, name, "Σετειρωθά"]]
 - word: "judg.6.24#9"
   sense: surname
   why: "ἐπεκάλεσεν αὐτῷ Εἰρήνη Κυρίου: the active with a dative and a name, giving the altar a name, not the middle \"call upon\"."
@@ -792,7 +792,7 @@
   why: "ὅτι Ἰσμαηλεῖται ἦσαν: \"they were Ishmaelites\"; without the pronoun the Ishmaelites read as existing."
 - word: "judg.8.27#13"
   tag: "N-DSF"
-  english: "Ephrath"
+  english: "Ephratha"
   why: "ἐν πόλει αὐτοῦ Ἐφραθά: the city, in apposition; the rules made Ephrath the subject of ἔστησεν."
 - word: "judg.8.27#16"
   sense: all
@@ -811,7 +811,7 @@
     - ["Lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Gideon,", 5]
+    - ["Gedeon,", 5]
     - ["Many", 6]
     - ["[is]"]
     - ["the people", 7, 8]
@@ -822,7 +822,7 @@
     - ["me", 15]
     - ["not", 13]
     - ["to hand over", 14]
-    - ["Midian", [16, unrendered], 17]
+    - ["Madiam", [16, unrendered], 17]
     - ["in", 18]
     - ["their", 20]
     - ["hand,", 19]
@@ -845,7 +845,7 @@
     - ["of Ephraim", 6]
     - ["said", 2]
     - ["to", [3, to]]
-    - ["Gideon,", 4]
+    - ["Gedeon,", 4]
     - ["What", 7]
     - ["[is]"]
     - ["this", 10]
@@ -859,7 +859,7 @@
     - ["you went", [18, go, "πορεύομαι"]]
     - ["to line up", [19, line-up, "παρατάσσω"]]
     - ["in", 20]
-    - ["Midian?", 21]
+    - ["Madiam?", 21]
     - ["And", 22]
     - ["they conversed", [23, converse, "διαλέγομαι"]]
     - ["to", [24, to]]
@@ -869,7 +869,7 @@
   why: "ἐν τῷ δοῦναι Κύριον τὸν Ζέβεε: Κύριον is the infinitive's subject, Zebah and Zalmunna its object; the rules gave \"in giving [the] Lord Zebah\", the Lord as the one given (rule fault: the gerund rule should take the accusative before an articular name object as the subject). Written as the gerund rule does it, \"in [the] Lord's giving\"."
   literal:
     - ["And", 1]
-    - ["Gideon", 3]
+    - ["Gedeon", 3]
     - ["said,", 2]
     - ["Because of", [4, because-of]]
     - ["this", 5]
@@ -877,9 +877,9 @@
     - ["[the]"]
     - ["Lord's", 9]
     - ["giving", [7, infinitive], 8]
-    - ["Zebah", [10, unrendered], [11, name, "Ζέβεε"]]
+    - ["Zebee", [10, unrendered], [11, name, "Ζέβεε"]]
     - ["and", 12]
-    - ["Zalmunna", [13, name, "Σελμανά"]]
+    - ["Selmana", [13, name, "Σελμανά"]]
     - ["in", 14]
     - ["my", 16]
     - ["hand,", 15]
@@ -919,7 +919,7 @@
     - ["purple vestments", [25, purple-vestment, "πορφυρίς"]]
     - ["upon", [26, attributive], 27]
     - ["kings", [28, king, "βασιλεύς"]]
-    - ["of Midian,", 29]
+    - ["of Madiam,", 29]
     - ["and", 30]
     - ["outside of", 31]
     - ["the overlays", 32, [33, overlay, "περίθεμα"]]
@@ -1050,7 +1050,7 @@
   lemma: "Ἀστάρτη"
   tag: "N-PRI"
   sense: name
-  english: "Ashtaroth"
+  english: "Astartai"
   why: "ταῖς Ἀσταρώθ: the goddesses beside the Baals, the Hebrew plural of Ashtoreth in Greek letters, so the lemma Ἀστάρτη (Judges 2:13 ταῖς Ἀστάρταις), not the town Ἀσταρώθ \"Ashteroth\"; the name is plural already (no \"Ashtaroths\")."
 - word: "judg.10.10#11"
   sense: because
@@ -1059,7 +1059,7 @@
   sense: question
   why: "Μὴ οὐχὶ ἐξ Αἰγύπτου ...;: μή marks the question (ending at 10:12); οὐχί is the \"not\". The rules read both as negations (\"Not no\")."
 - word: "judg.10.12#2"
-  english: "Sidonians"
+  english: "Sidonioi"
   why: "καὶ Σιδωνίων: the genitive continues ἀπὸ ... of 10:11, \"from\" understood; \"of Sidonians\" would hang it on Philistines."
 - word: "judg.10.18#13"
   after: "[is]"
@@ -1082,7 +1082,7 @@
     - ["the ears", 4, 5]
     - ["of all", 6]
     - ["the men", 7, 8]
-    - ["of Shechem,", 9]
+    - ["of Sychem,", 9]
     - ["What", 10]
     - ["[is]"]
     - ["the good", 11, 12]
@@ -1093,7 +1093,7 @@
     - ["men,", 17]
     - ["all", 18]
     - ["sons", 19]
-    - ["of Jerubbaal,", [20, name, "Ἰεροβάαλ"]]
+    - ["of Ierobaal,", [20, name, "Ἰεροβάαλ"]]
     - ["or", 21]
     - ["to be lord", [22, be-lord, "κυριεύω"]]
     - ["of you", 23]
@@ -1149,14 +1149,14 @@
   why: "Ζεβοὺλ ἄρχων τῆς πόλεως: the genitive belongs to ἄρχων, \"ruler of the city\"; the subject move left it behind as an object (\"Zebul ruler heard the city\"). Rule fault: an anarthrous apposition's genitive should move with it."
   literal:
     - ["And", 1]
-    - ["Zebul", [3, name, "Ζεβούλ"]]
+    - ["Zeboul", [3, name, "Ζεβούλ"]]
     - ["ruler", 4]
     - ["of the city", 5, 6]
     - ["heard", 2]
     - ["the words", 7, 8]
-    - ["of Gilead", [9, name, "Γάλααδ"]]
+    - ["of Galaad", [9, name, "Γάλααδ"]]
     - ["son", 10]
-    - ["of Jobel,", [11, name, "Ἰώβηλ"]]
+    - ["of Iobel,", [11, name, "Ἰώβηλ"]]
     - ["and", 12]
     - ["he", 15]
     - ["became angry", 13]
@@ -1165,7 +1165,7 @@
   why: "ἀπὸ τοῦ ἐχόμενα ὀμφαλοῦ τῆς γῆς: τοῦ goes with ὀμφαλοῦ, ἐχόμενα (neuter plural, \"the [parts] holding to\") stands between; the rules made τοῦ ἐχόμενα \"the [one] being had\". ἀρχή is a column of troops."
   literal:
     - ["And", 1]
-    - ["Gilead", [4, name, "Γάλααδ"]]
+    - ["Galaad", [4, name, "Γάλααδ"]]
     - ["added", 2]
     - ["further", 3]
     - ["to speak", [5, infinitive], 6]
@@ -1186,7 +1186,7 @@
     - ["comes", 23]
     - ["through", 24]
     - ["way", 25]
-    - ["of Elon-meonenim.", [26, name, "Ἠλωνμαωνεμείν"]]
+    - ["of Elonmaonemein.", [26, name, "Ἠλωνμαωνεμείν"]]
 - verse: "judg.9.46"
   why: "πάντες οἱ ἄνδρες πύργων Συχέμ: the genitive πύργων belongs to the subject; the subject move left it behind as an object (\"all the men heard towers of Shechem\"). Rule fault: an anarthrous genitive after the subject noun should move with it."
   literal:
@@ -1194,13 +1194,13 @@
     - ["all", 3]
     - ["the men", 4, 5]
     - ["of towers", [6, tower, "πύργος"]]
-    - ["of Shechem", 7]
+    - ["of Sychem", 7]
     - ["heard,", 2]
     - ["and", 8]
     - ["came", 9]
     - ["into", 10]
     - ["concourse", [11, concourse, "συνέλευσις"]]
-    - ["of Beth-el-berith.", [12, name, "Βαιθηρβερίθ"]]
+    - ["of Baitherberith.", [12, name, "Βαιθηρβερίθ"]]
 - verse: "judg.9.52"
   why: "τοῦ ἐμπρῆσαι αὐτόν: the tower is the object of the purpose infinitive, \"to set it ablaze\"; the rules took αὐτόν as the infinitive's subject after a thing noun (\"of its setting ablaze\")."
   literal:
@@ -1232,9 +1232,9 @@
     - ["Abimelech", [4, name, "Ἀβιμέλεχ"]]
     - ["to save", [5, infinitive], 6]
     - ["Israel", [7, unrendered], 8]
-    - ["Tola", [9, name, "Θωλά"]]
+    - ["Thola", [9, name, "Θωλά"]]
     - ["son", 10]
-    - ["of Puvah,", [11, name, "Φουά"]]
+    - ["of Phoua,", [11, name, "Φουά"]]
     - ["son", 12]
     - ["of his", 14]
     - ["father's brother,", [13, fathers-brother, "πατράδελφος"]]
@@ -1244,7 +1244,7 @@
     - ["he", 18]
     - ["was dwelling", [19, dwell, "οἰκέω"]]
     - ["in", 20]
-    - ["Shamir", [21, name, "Σαμείρ"]]
+    - ["Sameir", [21, name, "Σαμείρ"]]
     - ["in", 22]
     - ["mountain", 23]
     - ["of Ephraim.", 24]
@@ -1270,7 +1270,7 @@
     - ["you will say,", [20, say, "λέγω"]]
     - ["To the Lord", 21, 22]
     - ["and", 23]
-    - ["to Gideon.", [24, unrendered], 25]
+    - ["to Gedeon.", [24, unrendered], 25]
 - word: "judg.11.1#5"
   before: "[was]"
   why: "Ἰεφθάε ... ἐπηρμένος δυνάμει: a verbless clause with a perfect passive participle; without [was] \"Jephthah lifted up\" reads as an active past verb."
@@ -1403,10 +1403,10 @@
   literal:
     - ["And", 1]
     - ["the elders", 3, [4, elder]]
-    - ["of Gilead", [5, name, "Γαλαάδ"]]
+    - ["of Galaad", [5, name, "Γαλαάδ"]]
     - ["said", 2]
     - ["to", [6, to]]
-    - ["Jephthah,", 7]
+    - ["Iephthae,", 7]
     - ["Let", 9]
     - ["[the]"]
     - ["Lord", 8]
@@ -1452,7 +1452,7 @@
     - ["Israel", 30]
     - ["sat", 29]
     - ["in", 31]
-    - ["Kadesh,", [32, name, "Καδής"]]
+    - ["Kades,", [32, name, "Καδής"]]
 - verse: "judg.11.25"
   why: "μὴ μαχόμενος ἐμαχέσατο ... ἢ πολεμῶν ἐπολέμησεν αὐτόν; a question expecting no; mark-mh does not see past the participle, and without the inverted auxiliary \"Fighting he fought\" reads as a statement. Written as the μή-question rule does it, with the participle after the verb. The first μή question is verbless: [are]."
   literal:
@@ -1466,7 +1466,7 @@
     - ["beyond", 8]
     - ["Balak", 9]
     - ["son", 10]
-    - ["of Zippor", [11, name, "Σεπφώρ"]]
+    - ["of Sepphor", [11, name, "Σεπφώρ"]]
     - ["king", 12]
     - ["of Moab?", [13, name, "Μωάβ"]]
     - ["Did he fight", [14, question], [16, fight, "μάχομαι"]]
@@ -1486,7 +1486,7 @@
     - ["of Ammon", [6, name, "Ἀμμών"]]
     - ["did not hear", 2, 3]
     - ["of the words", 7, 8]
-    - ["of Jephthah", 9]
+    - ["of Iephthae", 9]
     - ["which", 10]
     - ["he/she/it sent", 11]
     - ["to", [12, to]]
@@ -1651,7 +1651,7 @@
     - ["stronger", 23]
     - ["than lion?", 24]
     - ["And", 25]
-    - ["Samson", 28]
+    - ["Sampson", 28]
     - ["said", 26]
     - ["to them,", 27]
     - ["If", 29]
@@ -1779,7 +1779,7 @@
     - ["if", [5, if]]
     - ["the daughters", 7, 8]
     - ["of the [ones] dwelling", 9, [10, dwell, "οἰκέω"]]
-    - ["Shiloh", [11, shiloh, "Σηλώμ"]]
+    - ["Selom", [11, shiloh, "Σηλώμ"]]
     - ["go forth", [6, go-forth, "ἐξέρχομαι"]]
     - ["to dance in chorus", [12, dance-in-chorus, "χορεύω"]]
     - ["in", 13]
@@ -1795,12 +1795,12 @@
     - ["woman", 25]
     - ["from", 26]
     - ["the daughters", 27, 28]
-    - ["of Shiloh,", [29, shiloh, "Σηλώμ"]]
+    - ["of Selom,", [29, shiloh, "Σηλώμ"]]
     - ["and", 30]
     - ["go", 31]
     - ["into", 32]
     - ["land", [33, land]]
-    - ["of Benjamin.", 34]
+    - ["of Beniamin.", 34]
 - word: "judg.21.22#22"
   sense: because
   why: "ὅτι οὐκ ἐλάβομεν: the reason the fathers should show mercy."
@@ -1923,14 +1923,14 @@
   literal:
     - ["And", 1]
     - ["the sons", 3, 4]
-    - ["of Benjamin", 5]
+    - ["of Beniamin", 5]
     - ["heard", 2]
     - ["that", 6]
     - ["the sons", 8, 9]
     - ["of Israel", 10]
     - ["went up", 7]
     - ["into", 11]
-    - ["Mizpah;", [12, name, "Μασσηφάθ"]]
+    - ["Massephath;", [12, name, "Μασσηφάθ"]]
     - ["and", 13]
     - ["having come", 14]
     - ["the sons", 16, 17]
@@ -1969,7 +1969,7 @@
     - ["and", 3]
     - ["went up", 4]
     - ["into", 5]
-    - ["Bethel,", [6, name, "Βαιθήλ"]]
+    - ["Baithel,", [6, name, "Βαιθήλ"]]
     - ["and", 7]
     - ["asked", 8]
     - ["in", 9]
@@ -1987,12 +1987,12 @@
     - ["array", [23, array, "παράταξις"]]
     - ["to", [24, to]]
     - ["sons", 25]
-    - ["of Benjamin?", 26]
+    - ["of Beniamin?", 26]
     - ["And", 27]
     - ["[the]"]
     - ["Lord", 29]
     - ["said,", 28]
-    - ["Judah", 30]
+    - ["Ioudas", 30]
     - ["in", 31]
     - ["beginning", 32]
     - ["will go up", 33]
@@ -2258,7 +2258,7 @@
   why: "καὶ εἶπεν πρὸς αὐτόν Λευείτης εἰμί: Λευείτης opens the Levite's speech and is the predicate of εἰμί; the rules made it the subject of εἶπεν (\"And Levite said to him I am\"), a wrong actor (rule fault: speech opening at a capital predicate noun before εἰμί after πρὸς αὐτόν). Predicate after εἰμί as rule 2a. ἐν ᾧ ἐὰν εὕρω τόπῳ: attracted relative, \"which ... place\", as 17:8."
   literal:
     - ["And", 1]
-    - ["Micah", [4, name, "Μιχαίας"]]
+    - ["Michaias", [4, name, "Μιχαίας"]]
     - ["said", 2]
     - ["to him,", 3]
     - ["From where", 5]
@@ -2268,10 +2268,10 @@
     - ["to", [9, to]]
     - ["him,", 10]
     - ["I am", 12]
-    - ["Levite", 11]
+    - ["Leuites", 11]
     - ["from", 13]
-    - ["Bethlehem", [14, name, "Βηθλέεμ"]]
-    - ["of Judah,", 15]
+    - ["Bethleem", [14, name, "Βηθλέεμ"]]
+    - ["of Ioudas,", 15]
     - ["and", 16]
     - ["I", 17]
     - ["go", 18]
@@ -2291,7 +2291,7 @@
     - ["and", 6]
     - ["came", 7]
     - ["into", 8]
-    - ["Laish;", [9, name, "Λάισα"]]
+    - ["Laisa;", [9, name, "Λάισα"]]
     - ["and", 10]
     - ["they saw", 11]
     - ["the people", 12, 13]
@@ -2302,7 +2302,7 @@
     - ["hope,", 20]
     - ["as", 21]
     - ["judgment", 22]
-    - ["of Sidonians", [23, name, "Σιδώνιος"]]
+    - ["of Sidonioi", [23, name, "Σιδώνιος"]]
     - ["being still;", [24, be-still, "ἡσυχάζω"]]
     - ["and", 25]
     - ["[there]"]
@@ -2320,7 +2320,7 @@
     - ["and", 38]
     - ["far off", 39]
     - ["they are", 40]
-    - ["of Sidonians,", [41, name, "Σιδώνιος"]]
+    - ["of Sidonioi,", [41, name, "Σιδώνιος"]]
     - ["and", 42]
     - ["word", 43]
     - ["they do not have", 44, 45]
@@ -2344,7 +2344,7 @@
     - ["of harvest", 7]
     - ["of wheat", [8, wheat, "πυρός"]]
     - ["and", 9]
-    - ["Samson", 11]
+    - ["Sampson", 11]
     - ["visited", 10]
     - ["his", 14]
     - ["woman", [12, absorbed], 13]
@@ -2409,7 +2409,7 @@
   literal:
     - ["And", 1]
     - ["man", 3]
-    - ["of Judah", 4]
+    - ["of Ioudas", 4]
     - ["said,", 2]
     - ["Into", 5]
     - ["what", 6]
@@ -2420,7 +2420,7 @@
     - ["the Philistines", 12, [13, name, "ἀλλόφυλος"]]
     - ["said,", 11]
     - ["To tie", 14]
-    - ["Samson", [15, unrendered], 16]
+    - ["Sampson", [15, unrendered], 16]
     - ["we went up,", [17, go-up, "ἀναβαίνω"]]
     - ["and", 18]
     - ["to make", 19]
@@ -2437,14 +2437,14 @@
     - ["men", 4]
     - ["went down", 2]
     - ["from", 5]
-    - ["Judah", 6]
+    - ["Ioudas", 6]
     - ["into", 7]
     - ["crevice", [8, crevice, "τρυμαλιά"]]
     - ["of rock", 9]
     - ["of Etam,", [10, name, "Ἠτάμ"]]
     - ["and", 11]
     - ["said", 12]
-    - ["to Samson,", [13, unrendered], 14]
+    - ["to Sampson,", [13, unrendered], 14]
     - ["You do not know", 15, 16]
     - ["that", 17]
     - ["the Philistines", 19, [20, name, "ἀλλόφυλος"]]
@@ -2457,7 +2457,7 @@
     - ["you made", 25]
     - ["to us?", 26]
     - ["And", 27]
-    - ["Samson", 30]
+    - ["Sampson", 30]
     - ["said", 28]
     - ["to them,", 29]
     - ["Which", 31]

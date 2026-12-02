@@ -11,14 +11,14 @@
     - ["[the]"]
     - ["Lord", 2]
     - ["visited", 3]
-    - ["Sarah,", [4, unrendered], [5, name, "Σάρρα"]]
+    - ["Sarra,", [4, unrendered], [5, name, "Σάρρα"]]
     - ["according as", 6]
     - ["he/she/it said;", 7]
     - ["and", 8]
     - ["[the]"]
     - ["Lord", 10]
     - ["made", 9]
-    - ["to Sarah", [11, unrendered], 12]
+    - ["to Sarra", [11, unrendered], 12]
     - ["according as", 13]
     - ["he/she/it spoke.", 14]
 
@@ -27,9 +27,9 @@
   literal:
     - ["And", 1]
     - ["having conceived", 2]
-    - ["Sarah", 4]
+    - ["Sarra", 4]
     - ["bore", 3]
-    - ["to Abraham", [5, unrendered], 6]
+    - ["to Abraam", [5, unrendered], 6]
     - ["son", 7]
     - ["into", 8]
     - ["the old age,", 9, [10, old-age, "γῆρας"]]
@@ -45,7 +45,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Abraham", 3]
+    - ["Abraam", 3]
     - ["called", 2]
     - ["the name", 4, 5]
     - ["of his", 8]
@@ -53,18 +53,18 @@
     - ["having come to be", [9, attributive], 10]
     - ["to him,", 11]
     - ["whom", 12]
-    - ["Sarah", 15]
+    - ["Sarra", 15]
     - ["bore", 13]
     - ["to him,", 14]
-    - ["Isaac;", 16]
+    - ["Isaak;", 16]
 
 - verse: 4
   status: draft
   literal:
     - ["but", 2]
-    - ["Abraham", 3]
+    - ["Abraam", 3]
     - ["circumcised", 1]
-    - ["Isaac", [4, unrendered], 5]
+    - ["Isaak", [4, unrendered], 5]
     - ["on the eighth", 6, 7]
     - ["day,", 8]
     - ["according as", 9]
@@ -76,12 +76,12 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Abraham", 1]
+    - ["Abraam", 1]
     - ["was", 3]
     - ["of one hundred", 4]
     - ["years,", 5]
     - ["when", 6]
-    - ["Isaac", 9]
+    - ["Isaak", 9]
     - ["his", 12]
     - ["son", [10, absorbed], 11]
     - ["came to be", 7]
@@ -91,7 +91,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Sarah", 3]
+    - ["Sarra", 3]
     - ["said,", 1]
     - ["Laughter", [4, laughter, "γέλως"]]
     - ["[the]"]
@@ -112,9 +112,9 @@
     - ["he/she/it said,", 2]
     - ["Who", 3]
     - ["will declare", 4]
-    - ["to Abraham", [5, unrendered], 6]
+    - ["to Abraam", [5, unrendered], 6]
     - ["that", 7]
-    - ["Sarah", 10]
+    - ["Sarra", 10]
     - ["suckles", [8, suckle, "θηλάζω"]]
     - ["little child?", 9]
     - ["Because", [11, because]]
@@ -133,13 +133,13 @@
     - ["and", 5]
     - ["was weaned;", [6, wean, "ἀπογαλακτίζω"]]
     - ["and", 7]
-    - ["Abraham", 9]
+    - ["Abraam", 9]
     - ["made", 8]
     - ["reception", 10]
     - ["great", 11]
     - ["on which", 12]
     - ["day", 13]
-    - ["Isaac", 15]
+    - ["Isaak", 15]
     - ["his", 18]
     - ["son", [16, absorbed], 17]
     - ["was weaned.", [14, wean, "ἀπογαλακτίζω"]]
@@ -148,17 +148,17 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Sarah", 3]
+    - ["Sarra", 3]
     - ["having seen", 1]
     - ["the son", 4, 5]
     - ["of Hagar", 6]
-    - ["of the Egyptian,", 7, [8, name, "Αἰγύπτιος"]]
+    - ["of the Aigyptios,", 7, [8, name, "Αἰγύπτιος"]]
     - ["who", 9]
     - ["came to be", 10]
-    - ["to Abraham,", [11, unrendered], 12]
+    - ["to Abraam,", [11, unrendered], 12]
     - ["playing", [13, play, "παίζω"]]
     - ["with", 14]
-    - ["Isaac", 15]
+    - ["Isaak", 15]
     - ["the son", 16, 17]
     - ["of herself,", 18]
 
@@ -167,7 +167,7 @@
   literal:
     - ["and", 1]
     - ["he/she/it said", 2]
-    - ["to Abraham,", [3, unrendered], 4]
+    - ["to Abraam,", [3, unrendered], 4]
     - ["Cast out", 5]
     - ["this", 8]
     - ["maidservant", [6, absorbed], 7]
@@ -181,7 +181,7 @@
     - ["with", 21]
     - ["my", 24]
     - ["son", [22, absorbed], 23]
-    - ["Isaac.", 25]
+    - ["Isaak.", 25]
 
 - verse: 11
   status: draft
@@ -192,11 +192,11 @@
     - ["appeared", [3, appear]]
     - ["exceedingly", 6]
     - ["in front of", 7]
-    - ["Abraham", 8]
+    - ["Abraam", 8]
     - ["concerning", 9]
     - ["his", 12]
     - ["son", [10, absorbed], 11]
-    - ["Ishmael.", [13, name, "Ἰσμαήλ"]]
+    - ["Ismael.", [13, name, "Ἰσμαήλ"]]
 
 - verse: 12
   status: draft
@@ -204,7 +204,7 @@
     - ["But", 2]
     - ["God", [3, unrendered], 4]
     - ["said", 1]
-    - ["to Abraham,", [5, unrendered], 6]
+    - ["to Abraam,", [5, unrendered], 6]
     - ["Not", 7]
     - ["hard", 8]
     - ["let", 9]
@@ -220,7 +220,7 @@
     - ["all", 21]
     - ["as many as", 22]
     - ["ever", 23]
-    - ["Sarah", 26]
+    - ["Sarra", 26]
     - ["say", 24]
     - ["to you,", 25]
     - ["hear", 27]
@@ -228,7 +228,7 @@
     - ["voice;", [28, absorbed], 29]
     - ["because", [31, because]]
     - ["in", 32]
-    - ["Isaac", 33]
+    - ["Isaak", 33]
     - ["seed", 36]
     - ["will be called", 34]
     - ["to you.", 35]
@@ -255,7 +255,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Abraham", 3]
+    - ["Abraam", 3]
     - ["stood up", 1]
     - ["the morning,", 4, 5]
     - ["and", 6]
@@ -432,7 +432,7 @@
     - ["he/she/it resided", 2]
     - ["in", 3]
     - ["the wilderness", 4, 5]
-    - ["the Paran;", [6, unrendered], [7, name, "Φαράν"]]
+    - ["the Pharan;", [6, unrendered], [7, name, "Φαράν"]]
     - ["and", 8]
     - ["the mother", 11, 12]
     - ["took", 9]
@@ -440,7 +440,7 @@
     - ["woman", 13]
     - ["out of", 14]
     - ["land", [15, land]]
-    - ["of Egypt.", 16]
+    - ["of Aigyptos.", 16]
 
 - verse: 22
   status: draft
@@ -453,17 +453,17 @@
     - ["and", 7]
     - ["Abimelech", [9, name, "Ἀβιμέλεχ"]]
     - ["and", 10]
-    - ["Ahuzzath", [11, name, "Ὀχοζάθ"]]
+    - ["Ochozath", [11, name, "Ὀχοζάθ"]]
     - ["his", 14]
     - ["groomsman", [12, absorbed], [13, groomsman, "νυμφαγωγός"]]
     - ["and", 15]
-    - ["Phicol", [16, name, "Φικόλ"]]
+    - ["Phikol", [16, name, "Φικόλ"]]
     - ["the commander-in-chief", 17, [18, commander-in-chief, "ἀρχιστράτηγος"]]
     - ["of his", 21]
     - ["army", [19, absorbed], [20, army]]
     - ["said", 8]
     - ["to", [22, to]]
-    - ["Abraham", 23]
+    - ["Abraam", 23]
     - ["saying,", 24]
     - ["God", [25, unrendered], 26]
     - ["[is]"]
@@ -514,7 +514,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Abraham", 3]
+    - ["Abraam", 3]
     - ["said,", 2]
     - ["I", 4]
     - ["will swear.", [5, swear, "ὀμνύω"]]
@@ -523,7 +523,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Abraham", 3]
+    - ["Abraam", 3]
     - ["reproved", [2, reprove, "ἐλέγχω"]]
     - ["Abimelech", [4, unrendered], [5, name, "Ἀβιμέλεχ"]]
     - ["concerning", 6]
@@ -560,7 +560,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Abraham", 3]
+    - ["Abraam", 3]
     - ["took", 2]
     - ["sheep", 4]
     - ["and", 5]
@@ -577,7 +577,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Abraham", 3]
+    - ["Abraam", 3]
     - ["stood", 2]
     - ["seven", 4]
     - ["ewe lambs", [5, ewe-lamb, "ἀμνάς"]]
@@ -590,7 +590,7 @@
     - ["And", 1]
     - ["Abimelech", [3, name, "Ἀβιμέλεχ"]]
     - ["said", 2]
-    - ["to Abraham,", [4, unrendered], 5]
+    - ["to Abraam,", [4, unrendered], 5]
     - ["What", 6]
     - ["are", 7]
     - ["the seven", 8, 9]
@@ -605,7 +605,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Abraham", 3]
+    - ["Abraam", 3]
     - ["said", 2]
     - ["that,", 4]
     - ["These", 8]
@@ -652,11 +652,11 @@
     - ["But", 10]
     - ["Abimelech", [11, name, "Ἀβιμέλεχ"]]
     - ["and", 12]
-    - ["Ahuzzath", [13, name, "Ὀχοζάθ"]]
+    - ["Ochozath", [13, name, "Ὀχοζάθ"]]
     - ["his", 16]
     - ["groomsman", [14, absorbed], [15, groomsman, "νυμφαγωγός"]]
     - ["and", 17]
-    - ["Phicol", [18, name, "Φικόλ"]]
+    - ["Phikol", [18, name, "Φικόλ"]]
     - ["the commander-in-chief", 19, [20, commander-in-chief, "ἀρχιστράτηγος"]]
     - ["of his", 23]
     - ["army", [21, absorbed], [22, army]]
@@ -665,13 +665,13 @@
     - ["they turned again", 25]
     - ["into", 26]
     - ["the land", 27, [28, land]]
-    - ["of the Philistines.", 29, [30, name, "Φυλιστιείμ"]]
+    - ["of the Phylistieim.", 29, [30, name, "Φυλιστιείμ"]]
 
 - verse: 33
   status: draft
   literal:
     - ["And", 1]
-    - ["Abraham", 3]
+    - ["Abraam", 3]
     - ["planted", 2]
     - ["plowland", [4, plowland, "ἄρουρα"]]
     - ["upon", 5]
@@ -689,10 +689,10 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Abraham", 3]
+    - ["Abraam", 3]
     - ["sojourned", 1]
     - ["in", 4]
     - ["the land", 5, [6, land]]
-    - ["of the Philistines", 7, [8, name, "Φυλιστιείμ"]]
+    - ["of the Phylistieim", 7, [8, name, "Φυλιστιείμ"]]
     - ["many", 10]
     - ["days.", 9]

@@ -37,6 +37,7 @@
         "readable": { "$ref": "segments.schema.json#/$defs/text" },
         "verb": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "type": "string", "minLength": 1 } },
         "person": { "$ref": "#/$defs/flag" },
+        "gentilic": { "$ref": "#/$defs/flag" },
         "intransitive": { "$ref": "#/$defs/flag" },
         "apposition": { "$ref": "#/$defs/flag" },
         "dative": { "type": "string" },

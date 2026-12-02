@@ -265,7 +265,7 @@
   status: draft
   literal:
     - ["rather", 1, [2, alla-phrase]]
-    - ["the Levites", 3, [4, name, "Λευίτης"]]
+    - ["the Leuitai", 3, [4, name, "Λευίτης"]]
     - ["who", 5]
     - ["bounded away", [6, bound-away, "ἀφάλλομαι"]]
     - ["from", 7]
@@ -398,9 +398,9 @@
   status: draft
   literal:
     - ["The priests", 1, 2]
-    - ["the Levites", 3, [4, name, "Λευίτης"]]
+    - ["the Leuitai", 3, [4, name, "Λευίτης"]]
     - ["the sons", 5, 6]
-    - ["of Zadok", [7, unrendered], [8, name, "Σαδδούκ"]]
+    - ["of Saddouk", [7, unrendered], [8, name, "Σαδδούκ"]]
     - ["who", 9]
     - ["guarded", [10, guard, "φυλάσσω"]]
     - ["the custodies", 11, 12]

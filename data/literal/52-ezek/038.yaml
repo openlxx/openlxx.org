@@ -29,10 +29,10 @@
     - ["the land", 10, [11, land]]
     - ["of Magog,", [12, unrendered], 13]
     - ["ruler", 14]
-    - ["of Rosh,", [15, name, "Ῥώς"]]
-    - ["Meshech,", [16, name, "Μέσοχ"]]
+    - ["of Rhos,", [15, name, "Ῥώς"]]
+    - ["Mesoch,", [16, name, "Μέσοχ"]]
     - ["and", 17]
-    - ["Tubal,", [18, name, "Θόβελ"]]
+    - ["Thobel,", [18, name, "Θόβελ"]]
     - ["and", 19]
     - ["prophesy", 20]
     - ["upon", 21]
@@ -55,10 +55,10 @@
     - ["[am]"]
     - ["upon", 10]
     - ["ruler", 11]
-    - ["of Rosh,", [12, name, "Ῥώς"]]
-    - ["Meshech,", [13, name, "Μέσοχ"]]
+    - ["of Rhos,", [12, name, "Ῥώς"]]
+    - ["Mesoch,", [13, name, "Μέσοχ"]]
     - ["and", 14]
-    - ["Tubal,", [15, name, "Θόβελ"]]
+    - ["Thobel,", [15, name, "Θόβελ"]]
 
 - verse: 4
   status: draft
@@ -87,11 +87,11 @@
 - verse: 5
   status: draft
   literal:
-    - ["Persians", [1, name, "Πέρσης"]]
+    - ["Persai", [1, name, "Πέρσης"]]
     - ["and", 2]
-    - ["Ethiopians", [3, name, "Αἰθίοψ"]]
+    - ["Aithiopes", [3, name, "Αἰθίοψ"]]
     - ["and", 4]
-    - ["Libyans,", [5, name, "Λίβυς"]]
+    - ["Libyes,", [5, name, "Λίβυς"]]
     - ["all", 6]
     - ["to helmets", [7, helmet, "περικεφαλαία"]]
     - ["and", 8]
@@ -106,7 +106,7 @@
     - ["the [ones] around", 4, [5, around]]
     - ["him,", 6]
     - ["house", 7]
-    - ["of Togarmah", [8, unrendered], [9, name, "Θεργαμά"]]
+    - ["of Thergama", [8, unrendered], [9, name, "Θεργαμά"]]
     - ["from", 10]
     - ["last", 11]
     - ["north", 12]
@@ -297,12 +297,12 @@
 - verse: 13
   status: draft
   literal:
-    - ["Seba", [1, name, "Σαβά"]]
+    - ["Saba", [1, name, "Σαβά"]]
     - ["and", 2]
-    - ["Dedan", [3, name, "Δαιδάν"]]
+    - ["Daidan", [3, name, "Δαιδάν"]]
     - ["and", 4]
     - ["merchants", 5]
-    - ["Carthaginians", [6, name, "Καρχηδόνιος"]]
+    - ["Karchedonioi", [6, name, "Καρχηδόνιος"]]
     - ["and", 7]
     - ["all", 8]
     - ["their", 11]

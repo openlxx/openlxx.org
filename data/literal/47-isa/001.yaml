@@ -9,29 +9,29 @@
   literal:
     - ["Sight", [1, sight, "ὅρασις"]]
     - ["which", 2]
-    - ["Isaiah", 4]
+    - ["Esaias", 4]
     - ["son", 5]
-    - ["of Amoz", [6, amoz]]
+    - ["of Amos", [6, amoz]]
     - ["saw,", 3]
     - ["which", 7]
     - ["he/she/it saw", 8]
     - ["against", [9, against]]
-    - ["Judea", [10, unrendered], 11]
+    - ["Ioudaia", [10, unrendered], 11]
     - ["and", 12]
     - ["against", [13, against]]
-    - ["Jerusalem,", [14, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [14, name, "Ἰερουσαλήμ"]]
     - ["in", 15]
     - ["kingdom", 16]
-    - ["of Uzziah", [17, name, "Ὀζίας"]]
+    - ["of Ozias", [17, name, "Ὀζίας"]]
     - ["and", 18]
-    - ["Jotham", 19]
+    - ["Ioatham", 19]
     - ["and", 20]
-    - ["Ahaz", [21, name, "Ἀχάζ"]]
+    - ["Achaz", [21, name, "Ἀχάζ"]]
     - ["and", 22]
-    - ["of Hezekiah", [23, name, "Ἑζεκίας"]]
+    - ["of Hezekias", [23, name, "Ἑζεκίας"]]
     - ["who", 24]
     - ["reigned", 25]
-    - ["over Judea.", [26, unrendered], 27]
+    - ["over Ioudaia.", [26, unrendered], 27]
 
 - verse: 2
   status: draft
@@ -165,7 +165,7 @@
   status: draft
   literal:
     - ["The daughter", 2, 3]
-    - ["of Zion", [4, name, "Σειών"]]
+    - ["of Seion", [4, name, "Σειών"]]
     - ["will be forsaken", [1, forsake, "ἐγκαταλείπω"]]
     - ["as", 5]
     - ["tent", 6]
@@ -191,11 +191,11 @@
     - ["to us", 7]
     - ["seed,", 8]
     - ["as", 9]
-    - ["Sodom", 10]
+    - ["Sodoma", 10]
     - ["we would have come to be,", [11, unrendered], 12]
     - ["and", 13]
     - ["as", 14]
-    - ["Gomorrah", 15]
+    - ["Gomorra", 15]
     - ["we would have been made like.", [16, unrendered], 17]
 
 - verse: 10
@@ -205,12 +205,12 @@
     - ["word", 2]
     - ["of [the] Lord,", 3]
     - ["rulers", 4]
-    - ["of Sodom;", 5]
+    - ["of Sodoma;", 5]
     - ["give heed", 6]
     - ["law", 7]
     - ["of God,", 8]
     - ["people", 9]
-    - ["of Gomorrah.", 10]
+    - ["of Gomorra.", 10]
 
 - verse: 11
   status: draft
@@ -427,7 +427,7 @@
     - ["did", 2]
     - ["faithful", 5]
     - ["city", 4]
-    - ["Zion", [6, name, "Σειών"]]
+    - ["Seion", [6, name, "Σειών"]]
     - ["come to be", {cont: 2}]
     - ["harlot,", 3]
     - ["full", 7]
@@ -552,7 +552,7 @@
 - verse: 27
   status: draft
   literal:
-    - ["Zion.", [1, name, "Σειών"]]
+    - ["Seion.", [1, name, "Σειών"]]
     - ["For", 3]
     - ["with", 2]
     - ["decision", 4]

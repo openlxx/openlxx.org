@@ -28,14 +28,14 @@
   senses:
     - sense: name
       gloss: ["He"]
-      why: "(LXX, supplied.) The Hebrew letter he, an acrostic letter heading in Lamentations (1:5; 2:5; 3:12 printed Ἥ; 4:5 printed Ἤ). Swete's spelling coincides with the article/relative ἥ and with ἤ \"or\", so each heading is chosen by a word override (lemma Ἥ, tag N-PRI), not a form row. Indeclinable; the traditional English letter name."
+      why: "Greek Ἥ (Lamentations 1:5), transliterated by the #182 scheme: He."
 
 - lemma: "Ἠαάλ"
   senses:
     - sense: name
       person: true
       gloss: ["Eaal"]
-      why: "(LXX, supplied.) Heman's ancestor, υἱοῦ Ἠαάλ (1 Chronicles 6:34), where the Hebrew has Jeroham. Greek Ἠαάλ, indeclinable, not plainly the same name, so it is transliterated (ει as i): Eaal. For the owner. The same man as Ἰδαέρ (6:27) and Ἰερεμεήλ (1 Kingdoms 1:1), each spelled differently in the Greek."
+      why: "Greek Ἠαάλ (1 Chronicles 6:34), transliterated by the #182 scheme: Eaal."
 
 - lemma: "ἡγεμονία"
   senses:
@@ -88,15 +88,15 @@
 - lemma: "Ἠδάν"
   senses:
     - sense: name
-      gloss: ["Addan"]
-      why: "(LXX, supplied.) A place the unregistered families came up from (2 Esdras 2:59). Greek Ἠδάν, indeclinable, recognizably the Hebrew Addan; traditional English Addan."
+      gloss: ["Edan"]
+      why: "Greek Ἠδάν (2 Esdras 2:59), transliterated by the #182 scheme: Edan."
 
 - lemma: "Ἠδείν"
   senses:
     - sense: name
       person: true
-      gloss: ["Adin"]
-      why: "(LXX, supplied.) υἱοὶ Ἠδείν (2 Esdras 17:20; 2:15 Ἀδίν), the Hebrew Adin. Greek Ἠδείν, indeclinable (not the pluperfect of οἶδα); traditional English Adin."
+      gloss: ["Edein"]
+      why: "Greek Ἠδείν (2 Esdras 17:20), transliterated by the #182 scheme: Edein."
 
 - lemma: "ἡδέως"
   senses:
@@ -150,27 +150,28 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Hezir"]
-      why: "(LXX, supplied.) A chief among the sealers (2 Esdras 20:20), the Hebrew Hezir. Greek Ἡζείρ, indeclinable, the same name; traditional English Hezir."
+      gloss: ["Hezeir"]
+      why: "Greek Ἡζείρ (2 Esdras 20:20), transliterated by the #182 scheme: Hezeir."
 
 - lemma: "Ἤθ"
   senses:
     - sense: name
-      gloss: ["Heth"]
-      why: "(LXX, supplied.) The Hebrew letter heth, an acrostic letter heading in Lamentations (2:8; 3:25; 4:8); Swete accents it Ἥθ at 1:8. Indeclinable; the traditional English letter name."
+      gloss: ["Eth"]
+      why: "Greek Ἤθ (Lamentations 1:8), transliterated by the #182 scheme: Eth."
 
 - lemma: "Ἡθεί"
   senses:
     - sense: name
       person: true
-      gloss: ["Hethi"]
-      why: "(LXX, supplied.) The twenty-first lot of the singers (1 Chronicles 25:28), where the Hebrew has Hothir: the Greek lacks the ρ, a different form, so the English follows it (rule 8), transliterated (ει as i). Indeclinable. For the owner."
+      gloss: ["Hethei"]
+      why: "Greek Ἡθεί (1 Chronicles 25:28), transliterated by the #182 scheme: Hethei."
 
 - lemma: "Ἠθηρεί"
   senses:
     - sense: name
-      gloss: ["Ithrite"]
-      why: "(LXX, supplied.) The clan name of Ira among David's thirty (1 Chronicles 11:40 ὁ Ἠθηρεί), the gentilic kept as an indeclinable name. A spelling of the Hebrew Ithrite; traditional English Ithrite, as Αἰθειραῖος (2 Kingdoms 23:38, the same man)."
+      gentilic: true
+      gloss: ["Etherei"]
+      why: "Greek Ἠθηρεί (1 Chronicles 11:40), transliterated by the #182 scheme: Etherei."
 - lemma: "ἥκω"
   senses:
     - sense: come
@@ -182,81 +183,83 @@
 - lemma: "Ἠλά"
   senses:
     - sense: name
-      gloss: ["Elah"]
-      why: "(LXX, supplied.) The valley where David struck Goliath, ἐν τῇ κοιλάδι Ἠλά (1 Kingdoms 21:9). Indeclinable; traditional English Elah. The same English as Ἠλᾶς, a chief of Esau, as the Hebrew names are alike."
+      gloss: ["Ela"]
+      why: "Greek Ἠλά (1 Kingdoms 21:9), transliterated by the #182 scheme: Ela."
 
 - lemma: "Ἠλαάν"
   senses:
     - sense: name
       person: true
-      gloss: ["Elah"]
-      why: "(LXX, supplied.) Elah son of Baasha, king of Israel (3 Kingdoms 16:6 βασιλεύει Ἠλαὰν υἱὸς αὐτοῦ ἀντ’ αὐτοῦ). Greek Ἠλαάν, indeclinable, the Hebrew Elah with an added ending; traditional English Elah, the same English as Ἠλά (the valley) and Ἠλᾶς."
+      gloss: ["Elaan"]
+      why: "Greek Ἠλαάν (3 Kingdoms 16:6), transliterated by the #182 scheme: Elaan."
 
 - lemma: "Ἠλάδ"
   senses:
     - sense: name
       gloss: ["Elad"]
-      why: "(LXX, supplied.) A royal town in the list of kings Joshua struck, βασιλέα Ἠλάδ (Joshua 12:16), where the Hebrew names Makkedah and Bethel. Greek Ἠλάδ, indeclinable, is neither name, so the Greek is transliterated, Elad. For the owner."
+      why: "Greek Ἠλάδ (Joshua 12:16), transliterated by the #182 scheme: Elad."
 
 - lemma: "Ἠλάμ"
   senses:
     - sense: name
       person: true
       gloss: ["Elam"]
-      why: "(LXX, supplied.) The family head of a clan of returned exiles: ἀπὸ υἱῶν Ἠλάμ (2 Esdras 10:2, 26, Ezra 10:2, 26). Greek Ἠλάμ, indeclinable; the Hebrew Elam, traditional English Elam (as Αἰλάμ, the land)."
+      why: "Greek Ἠλάμ (2 Esdras 10:2), transliterated by the #182 scheme: Elam."
 
 - lemma: "Ἠλαμαῖος"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Elamite", "Elamites"]
-      why: "(LXX, supplied.) A man of Elam, Ἠλαμαῖοι (2 Esdras 4:9), the adjective of the land Αἰλάμ \"Elam\" (Acts 2:9 Ἐλαμῖται). Declined; traditional English Elamite. Lemma singular as Πέρσης."
+      plural: "Elamaioi"
+      gloss: ["Elamaios", "Elamaioi"]
+      why: "Greek Ἠλαμαῖος (2 Esdras 4:9), transliterated by the #182 scheme: Elamaios, plural Elamaioi, the Greek plural."
 
 - lemma: "Ἠλαμάρ"
   senses:
     - sense: name
       person: true
       gloss: ["Elamar"]
-      why: "(LXX, supplied.) υἱοὶ Ἠλαμάρ (2 Esdras 2:31), where the Hebrew has \"the other Elam\": the Greek joins Elam and the transliterated Hebrew word for \"other\" into one name (two words, Ἠλὰμ ἀάρ, at 17:34). Transliterated, Elamar. Indeclinable. For the owner."
+      why: "Greek Ἠλαμάρ (2 Esdras 2:31), transliterated by the #182 scheme: Elamar."
 
 - lemma: "Ἠλᾶς"
   senses:
     - sense: name
-      gloss: ["Elah"]
-      why: "(LXX, supplied.) A chief of Esau (Genesis 36:41), Greek Ἠλᾶς; traditional English Elah."
+      gloss: ["Elas"]
+      why: "Greek Ἠλᾶς (Genesis 36:41), transliterated by the #182 scheme: Elas."
 
 - lemma: "Ἠλασά"
   senses:
     - sense: name
       person: true
-      gloss: ["Elasah"]
-      why: "(LXX, supplied.) Of the sons of Pashhur (2 Esdras 10:22, Ezra 10:22), the Hebrew Elasah. Greek Ἠλασά, indeclinable; the same name, traditional English Elasah."
+      gloss: ["Elasa"]
+      why: "Greek Ἠλασά (2 Esdras 10:22), transliterated by the #182 scheme: Elasa."
 
 - lemma: "Ἠλεί"
   senses:
     - sense: name
-      gloss: ["Eli"]
-      why: "(LXX, supplied.) Eli the priest at Shiloh, father of Hophni and Phinehas (1 Kingdoms 1-4), Greek Ἠλεί for the Hebrew Eli: the same name in Swete's spelling (ει for ι), so traditional English Eli. Not Ἠλί/Ἠλεί of Matthew 27:46, the Hebrew \"my God\"."
+      gloss: ["Elei"]
+      why: "Greek Ἠλεί (1 Kingdoms 1:3), transliterated by the #182 scheme: Elei."
 
 - lemma: "Ἡλειά"
   senses:
     - sense: name
       person: true
-      gloss: ["Helia"]
-      why: "(LXX, supplied.) Father of Shallum, ruler of half the district of Jerusalem (2 Esdras 13:12, Nehemiah 3:12), where the Hebrew has Hallohesh. The Greek gives a different name, so the English transliterates it, Helia (Greek ει as i). Not Ἠλίας (Elijah). For the owner."
+      gloss: ["Heleia"]
+      why: "Greek Ἡλειά (2 Esdras 13:12), transliterated by the #182 scheme: Heleia."
 
 - lemma: "Ἠλείου"
   senses:
     - sense: name
-      gloss: ["Elihu"]
-      why: "(LXX, supplied.) Elkanah's great-grandfather, υἱοῦ Ἠλείου (1 Kingdoms 1:1), where the Hebrew has Elihu: the same name, so traditional English Elihu. Unsure whether Swete's form is an indeclinable name or the genitive of a declined Ἠλείας; it stands here as printed. Not Ἠλίας, Elijah."
+      gloss: ["Eleiou"]
+      why: "Greek Ἠλείου (1 Kingdoms 1:1), transliterated by the #182 scheme: Eleiou."
 
 - lemma: "Ἠλειού"
   senses:
     - sense: name
       person: true
-      gloss: ["Elijah"]
-      why: "(LXX, supplied.) The prophet of 3 Kingdoms 17-21 and 4 Kingdoms 1-2 (3 Kingdoms 17:1, 13; 2 Chronicles 21:12), indeclinable Ἠλειού as Swete prints it throughout. Its own lemma, split from Ἠλίας (Malachi 4:5) because Swete prints a different form of the name (#182)."
+      gloss: ["Eleiou"]
+      why: "Greek Ἠλειού (3 Kingdoms 17:1), transliterated by the #182 scheme: Eleiou. Swete's Ἠλίας is a different form of the name and its own lemma (#182)."
 
 - lemma: "ἤλεκτρον"
   senses:
@@ -268,8 +271,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Elijah"]
-      why: "(LXX, supplied.) A Benjaminite, son of Jeroham (1 Chronicles 8:27). Greek Ἠλιά, indeclinable; the Hebrew name is the prophet's (Ἠλίας), so traditional English Elijah. Kept apart from Ἠλίας, the prophet, by its spelling."
+      gloss: ["Elia"]
+      why: "Greek Ἠλιά (1 Chronicles 8:27), transliterated by the #182 scheme: Elia."
 - lemma: "ἡλιάζω"
   senses:
     - sense: sun
@@ -281,21 +284,21 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Eliathah"]
-      why: "(LXX, supplied.) Eliathah son of Heman (1 Chronicles 25:4). Greek Ἠλιαθάθ, indeclinable, the Hebrew name with a final θ; read as the same name, traditional English Eliathah."
+      gloss: ["Eliathath"]
+      why: "Greek Ἠλιαθάθ (1 Chronicles 25:4), transliterated by the #182 scheme: Eliathath."
 
 - lemma: "Ἡλιάμ"
   senses:
     - sense: name
       gloss: ["Heliam"]
-      why: "(LXX, supplied.) The third of the northern border names Ἀβθηρά, Σεβράμ, Ἡλιάμ (Ezekiel 47:16), with no clear counterpart in the Hebrew list there (Hamath, Berothah, Sibraim). The Greek gives a name of its own, so it is transliterated: Heliam. Indeclinable. For the owner."
+      why: "Greek Ἡλιάμ (Ezekiel 47:16), transliterated by the #182 scheme: Heliam."
 
 - lemma: "Ἠλίας"
   senses:
     - sense: name
       person: true
-      gloss: ["Elijah"]
-      why: "Elijah the Tishbite (3 Kingdoms 17-19, 21; 4 Kingdoms 1-2), Swete's indeclinable Ἠλειού; the New Testament's Ἠλίας (Matthew 11:14; 17:3; Luke 4:25-26; James 5:17). Traditional English Elijah in both testaments (rule 8), not the KJV's New Testament Elias. (LXX form supplied.)"
+      gloss: ["Elias"]
+      why: "Greek Ἠλίας (Malachi 4:5), transliterated by the #182 scheme: Elias. Swete's Ἠλειού is a different form of the name and its own lemma (#182)."
 
 - lemma: "ἡλικία"
   senses:
@@ -312,15 +315,15 @@
 - lemma: "Ἡλίου"
   senses:
     - sense: name
-      gloss: ["Sun"]
-      why: "(LXX, supplied.) The first part of the city name Ἡλίου πόλις, \"city of [the] Sun\" (Heliopolis, the Hebrew On; Genesis 46:20), which Swete capitalizes as a name. Chosen by a word override, because the lowercase form ἡλίου is the sun itself (ἥλιος)."
+      gloss: ["Heliou"]
+      why: "Greek Ἡλίου (Genesis 41:45), transliterated by the #182 scheme: Heliou."
 
 - lemma: "Ἠλκανά"
   senses:
     - sense: name
       person: true
-      gloss: ["Elkanah"]
-      why: "(LXX, supplied.) Elkanah, a Levite, the name of several men of Chronicles (1 Chronicles 9:16). Greek Ἠλκανά, indeclinable, the same name as the Hebrew; traditional English Elkanah (as Ἐλκανά, Swete's other spelling)."
+      gloss: ["Elkana"]
+      why: "Greek Ἠλκανά (1 Chronicles 9:16), transliterated by the #182 scheme: Elkana."
 - lemma: "ἧλος"
   senses:
     - sense: nail
@@ -330,48 +333,49 @@
 - lemma: "Ἠλωνμαωνεμείν"
   senses:
     - sense: name
-      gloss: ["Elon-meonenim"]
-      why: "(LXX, supplied.) The way the second company came by: διὰ ὁδοῦ Ἠλωνμαωνεμείν (Judges 9:37), the Hebrew \"oak of the diviners\" (Elon-meonenim) kept as one name in Greek letters, indeclinable. The Greek makes it a name, so the English keeps it a name, in the traditional transliteration Elon-meonenim."
+      gloss: ["Elonmaonemein"]
+      why: "Greek Ἠλωνμαωνεμείν (Judges 9:37), transliterated by the #182 scheme: Elonmaonemein."
 
 - lemma: "Ἡμά"
   senses:
     - sense: name
-      gloss: ["Hamath"]
-      why: "(LXX, supplied.) τῆς εἰσόδου Ἡμὰ Σελδαμμά (Ezekiel 47:15), \"the entrance of Hama\", read as Hamath without its last letter, as in the same formula εἰσόδου Ἡμάθ (47:20; the Hebrew Lebo-hamath). The Hebrew of 47:15 has Hethlon at this point and Hamath in 47:16; traditional English Hamath. Indeclinable. For the owner: Hamath, or a transliterated Hema."
+      gloss: ["Hema"]
+      why: "Greek Ἡμά (Ezekiel 47:15), transliterated by the #182 scheme: Hema."
 
 - lemma: "Ἧμαθ"
   senses:
     - sense: name
       person: true
       gloss: ["Hemath"]
-      why: "(LXX, supplied.) Temple servants (2 Esdras 17:55), where the Hebrew has Temah (2:53 Θέμα). The Greek gives a different name, like Hamath, so it is transliterated: Hemath. For the owner."
+      why: "Greek Ἧμαθ (2 Esdras 17:55), transliterated by the #182 scheme: Hemath."
 
 - lemma: "Ἡμαθεί"
   senses:
     - sense: name
-      gloss: ["Hamath"]
-      why: "(LXX, supplied.) ἀνὰ μέσον ὁρίων Δαμασκοῦ καὶ ἀνὰ μέσον ὁρίων Ἡμαθεί (Ezekiel 47:16), the border of Hamath (so the Hebrew), Swete's spelling with -ει of Ἡμάθ (47:20); traditional English Hamath. Indeclinable."
+      gloss: ["Hemathei"]
+      why: "Greek Ἡμαθεί (Ezekiel 47:16), transliterated by the #182 scheme: Hemathei."
 
 - lemma: "Ἡμασαραείμ"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Mishraites"]
-      why: "(LXX, supplied.) A family of Kiriath-jearim (1 Chronicles 2:53), the Hebrew Mishraites (plural -im), the same name: traditional English Mishraites. Indeclinable."
+      gloss: ["Hemasaraeim"]
+      why: "Greek Ἡμασαραείμ (1 Chronicles 2:53), transliterated by the #182 scheme: Hemasaraeim."
 
 - lemma: "Ἠμεί"
   senses:
     - sense: name
       person: true
-      gloss: ["Ami"]
-      why: "(LXX, supplied.) A family of the servants of Solomon (2 Esdras 2:57). Greek Ἠμεί, indeclinable, the Hebrew name; traditional English Ami."
+      gloss: ["Emei"]
+      why: "Greek Ἠμεί (2 Esdras 2:57), transliterated by the #182 scheme: Emei."
 
 - lemma: "Ἠμείμ"
   senses:
     - sense: name
       person: true
-      gloss: ["Ami"]
-      why: "(LXX, supplied.) Sons of Solomon's servants (2 Esdras 17:59), where the Hebrew has Amon; Ezra 2:57 has Ami (Greek Ἠμεί). Greek Ἠμείμ, indeclinable, is that name with μ added, not Amon, so the English follows the Greek name: Ami. For the owner."
+      gloss: ["Emeim"]
+      why: "Greek Ἠμείμ (2 Esdras 17:59), transliterated by the #182 scheme: Emeim."
 - lemma: "ἡμέρα"
   senses:
     - sense: day
@@ -426,42 +430,42 @@
   senses:
     - sense: name
       gloss: ["Hemisysesoram"]
-      why: "(LXX, supplied.) A town of Simeon (1 Chronicles 4:31), where the Hebrew has Hazar-susim: the Greek seems to read the first part as ἥμισυ, half, and prints one name, so it is transliterated, Hemisysesoram. Indeclinable. For the owner."
+      why: "Greek Ἡμισυσεσοράμ (1 Chronicles 4:31), transliterated by the #182 scheme: Hemisysesoram."
 
 - lemma: "Ἡναάδ"
   senses:
     - sense: name
       person: true
-      gloss: ["Henadad"]
-      why: "(LXX, supplied.) A Levite family, υἱοὶ Ἡναάδ (2 Esdras 3:9). Greek Ἡναάδ, indeclinable, recognizably the Hebrew Henadad; traditional English Henadad."
+      gloss: ["Henaad"]
+      why: "Greek Ἡναάδ (2 Esdras 3:9), transliterated by the #182 scheme: Henaad."
 
 - lemma: "Ἡναδάβ"
   senses:
     - sense: name
       person: true
-      gloss: ["Henadad"]
-      why: "(LXX, supplied.) Ancestor of Levites, ἀπὸ υἱῶν Ἡναδάβ (2 Esdras 20:9; Ἡναάδ 3:9), the Hebrew Henadad. Greek Ἡναδάβ, indeclinable, β for the final δ; read as the same name, traditional English Henadad. For the owner."
+      gloss: ["Henadab"]
+      why: "Greek Ἡναδάβ (2 Esdras 20:9), transliterated by the #182 scheme: Henadab."
 
 - lemma: "Ἡναδάδ"
   senses:
     - sense: name
       person: true
       gloss: ["Henadad"]
-      why: "(LXX, supplied.) Father of Bani and of Bedi, wall builders (2 Esdras 13:24, Nehemiah 3:24; Swete Ἡναδαλάτ at 13:18). Greek Ἡναδάδ, indeclinable, the same name as the Hebrew; traditional English Henadad. Ezra 3:9's Ἡναάδ may be the same family."
+      why: "Greek Ἡναδάδ (2 Esdras 13:18), transliterated by the #182 scheme: Henadad."
 
 - lemma: "Ἠνάμ"
   senses:
     - sense: name
       person: true
-      gloss: ["Anan"]
-      why: "(LXX, supplied.) A chief among the sealers (2 Esdras 20:26), the Hebrew Anan. Greek Ἠνάμ, indeclinable, μ for the final ν; read as the same name, traditional English Anan. For the owner."
+      gloss: ["Enam"]
+      why: "Greek Ἠνάμ (2 Esdras 20:26), transliterated by the #182 scheme: Enam."
 
 - lemma: "Ἡνειά"
   senses:
     - sense: name
       person: true
-      gloss: ["Henia"]
-      why: "(LXX, supplied.) A name after the second lot of the singers (1 Chronicles 25:9 Γαλουιὰ ὁ δεύτερος, Ἡνειά, ἀδελφοὶ αὐτοῦ ...), where the Hebrew has \"he (hu) and his brothers\": the Greek seems to have made a name of the pronoun. Capitalized by Swete, so a name, transliterated (ει as i). Indeclinable. For the owner."
+      gloss: ["Heneia"]
+      why: "Greek Ἡνειά (1 Chronicles 25:9), transliterated by the #182 scheme: Heneia."
 
 - lemma: "ἡνία"
   senses:
@@ -505,31 +509,31 @@
   senses:
     - sense: name
       gloss: ["Er"]
-      why: "(LXX, supplied.) Judah's firstborn by Shua's daughter, put to death by God (Genesis 38:3-7; 46:12); Luke 3:28 has another Ἤρ. Traditional English Er, indeclinable in Greek."
+      why: "Greek Ἤρ (Genesis 38:3), transliterated by the #182 scheme: Er."
     - sense: ar
-      gloss: ["Ar"]
-      why: "(LXX, supplied.) The town of Moab on the Arnon, κατοικίσαι Ἤρ (Numbers 21:15). The Greek spells it like Judah's son, a little differently from the Hebrew name; traditional English of Numbers, Ar. Chosen by override."
+      gloss: ["Er"]
+      why: "Greek Ἤρ (Numbers 21:15), transliterated by the #182 scheme: Er."
 
 - lemma: "Ἠρά"
   senses:
     - sense: name
       person: true
-      gloss: ["Arah"]
-      why: "(LXX, supplied.) A family of the returning exiles (2 Esdras 2:5; 17:10). Greek Ἠρά, indeclinable, the Hebrew Arah without its last guttural; traditional English Arah."
+      gloss: ["Era"]
+      why: "Greek Ἠρά (2 Esdras 2:5), transliterated by the #182 scheme: Era."
 
 - lemma: "Ἠρᾶε"
   senses:
     - sense: name
       person: true
-      gloss: ["Arah"]
-      why: "(LXX, supplied.) Father of Shecaniah, Tobiah's father-in-law (2 Esdras 16:18 τοῦ Σεχενιὰ υἱοῦ Ἠρᾶε), the Hebrew Arah, the family of 2:5 (Ἠρά). Greek Ἠρᾶε, indeclinable; traditional English Arah."
+      gloss: ["Erae"]
+      why: "Greek Ἠρᾶε (2 Esdras 16:18), transliterated by the #182 scheme: Erae."
 
 - lemma: "Ἡράμ"
   senses:
     - sense: name
       person: true
-      gloss: ["Harim"]
-      why: "(LXX, supplied.) A family of the returning exiles (2 Esdras 2:32) and a priestly house (2:39). Greek Ἡράμ, indeclinable, recognizably the Hebrew Harim; traditional English Harim."
+      gloss: ["Heram"]
+      why: "Greek Ἡράμ (2 Esdras 2:32), transliterated by the #182 scheme: Heram."
 
 - lemma: "ἠρεμάζω"
   senses:
@@ -543,45 +547,47 @@
   senses:
     - sense: name
       gloss: ["Eron"]
-      why: "(LXX, supplied.) A place the returners came from (2 Esdras 17:61), where the Hebrew has Addon (2:59 Ἠδάν). The Greek is not plainly that name (ρ for δ), so it is transliterated: Eron. For the owner."
+      why: "Greek Ἠρών (2 Esdras 17:61), transliterated by the #182 scheme: Eron."
 
 - lemma: "Ἡρώων"
   senses:
     - sense: name
-      gloss: ["Heroes"]
-      why: "(LXX, supplied.) The first part of the city name Ἡρώων πόλις, \"city of heroes\" (Heroonpolis), where the Septuagint has Joseph meet Jacob (Genesis 46:28-29; the Hebrew has Goshen). Swete capitalizes it as a name; the genitive plural of ἥρως, kept undeclined in English: \"Heroes city\"."
+      gloss: ["Heroon"]
+      why: "Greek Ἡρώων (Genesis 46:28), transliterated by the #182 scheme: Heroon."
 
 - lemma: "Ἠσαΐας"
   senses:
     - sense: name
       person: true
-      gloss: ["Isaiah"]
-      why: "The prophet Isaiah son of Amoz (4 Kingdoms 19:2-20:19; Matthew 3:3, Ἠσαΐας). Swete prints Ἠσαίας. Declined. Traditional English Isaiah."
+      gloss: ["Esaias"]
+      why: "Greek Ἠσαΐας (4 Kingdoms 19:2), transliterated by the #182 scheme: Esaias."
 
 - lemma: "Ἡσάμ"
   senses:
     - sense: name
       person: true
-      gloss: ["Hashum"]
-      why: "(LXX, supplied.) The family head: ἀπὸ υἱῶν Ἡσάμ (2 Esdras 10:33, Ezra 10:33), the Hebrew Hashum. Greek Ἡσάμ, indeclinable; taken as the same name, traditional English Hashum."
+      gloss: ["Hesam"]
+      why: "Greek Ἡσάμ (2 Esdras 10:33), transliterated by the #182 scheme: Hesam."
 
 - lemma: "Ἡσαμαθείμ"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Shumathites"]
-      why: "(LXX, supplied.) A family of Kiriath-jearim (1 Chronicles 2:53), the Hebrew Shumathites (plural -im), the same name: traditional English Shumathites. Indeclinable."
+      gloss: ["Hesamatheim"]
+      why: "Greek Ἡσαμαθείμ (1 Chronicles 2:53), transliterated by the #182 scheme: Hesamatheim."
 - lemma: "Ἡσαρεί"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Zorites"]
-      why: "(LXX, supplied.) Among Salma's sons (1 Chronicles 2:54), the Hebrew Zorites (a gentilic), the same name: traditional English Zorites. Indeclinable. For the owner."
+      gloss: ["Hesarei"]
+      why: "Greek Ἡσαρεί (1 Chronicles 2:54), transliterated by the #182 scheme: Hesarei."
 - lemma: "Ἠσαῦ"
   senses:
     - sense: name
       gloss: ["Esau"]
-      why: "Isaac's elder son, Jacob's twin (Genesis 25:25-36:43; Romans 9:13; Hebrews 11:20; 12:16). Greek Ἠσαῦ (Swete prints the grave Ἠσαὺ before another word), traditional English Esau, the same in both testaments."
+      why: "Greek Ἠσαῦ (Genesis 25:25), transliterated by the #182 scheme: Esau."
 
 - lemma: "ἥσσων"
   senses:
@@ -618,7 +624,7 @@
   senses:
     - sense: name
       gloss: ["Etam"]
-      why: "(LXX, supplied.) The rock where Samson stayed, ἐν τρυμαλιᾷ τῆς πέτρας Ἠτάμ (Judges 15:8, 11). Indeclinable; traditional English Etam, the same English as Αἰτάν, the town of Joshua 15:59a, as the Hebrew names are one."
+      why: "Greek Ἠτάμ (Judges 15:8), transliterated by the #182 scheme: Etam."
 
 - lemma: "ἡττάω"
   senses:
@@ -637,21 +643,21 @@
     - sense: name
       person: true
       gloss: ["Hephal"]
-      why: "(LXX, supplied.) A son of Ashhur (1 Chronicles 4:6 τὸν Ἡφὰλ), where the Hebrew has Hepher. The Greek ends in λ for the Hebrew r, so it is transliterated, Hephal. Indeclinable. For the owner."
+      why: "Greek Ἡφάλ (1 Chronicles 4:6), transliterated by the #182 scheme: Hephal."
 
 - lemma: "Ἦχα"
   senses:
     - sense: name
       person: true
       gloss: ["Echa"]
-      why: "(LXX, supplied.) Asaph's ancestor, υἱοῦ Ἦχα (1 Chronicles 6:43), where the Hebrew has Jahath. Greek Ἦχα, indeclinable, not plainly the same name, so it is transliterated (ει as i): Echa. For the owner."
+      why: "Greek Ἦχα (1 Chronicles 6:43), transliterated by the #182 scheme: Echa."
 
 - lemma: "Ἠχά"
   senses:
     - sense: name
       person: true
       gloss: ["Echa"]
-      why: "(LXX, supplied.) A Reubenite (1 Chronicles 5:5 Ἠχά), where the Hebrew has Micah. The Greek lacks the first consonant, so it is transliterated, Echa. Indeclinable. For the owner."
+      why: "Greek Ἠχά (1 Chronicles 5:5), transliterated by the #182 scheme: Echa."
 
 - lemma: "ἠχέω"
   senses:

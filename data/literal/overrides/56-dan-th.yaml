@@ -158,7 +158,7 @@
     - ["I saw", [11, see, "ὁράω"]]
     - ["having stood", 12]
     - ["in sight of", 13]
-    - ["Ubal,", [14, unrendered], [15, name, "Οὐβάλ"]]
+    - ["Oubal,", [14, unrendered], [15, name, "Οὐβάλ"]]
     - ["and", 16]
     - ["he/she/it ran", 17]
     - ["to", [18, to]]
@@ -553,9 +553,9 @@
     - ["the word,", 41, 42]
     - ["and", 43]
     - ["the decree", 44, 45]
-    - ["of Medes", [46, name, "Μῆδος"]]
+    - ["of Medoi", [46, name, "Μῆδος"]]
     - ["and", 47]
-    - ["Persians", [48, name, "Πέρσης"]]
+    - ["Persai", [48, name, "Πέρσης"]]
     - ["will not pass by.", 49, 50]
 - verse: "dan-th.6.13"
   why: "λέγουσιν ἐνώπιον τοῦ βασιλέως Δανιὴλ ...: the accusers' speech opens at the name; the rules read Δανιήλ as the king's genitive, \"the king of Daniel\" (rule fault: speech opening at a capital name after a verb of saying and a prepositional phrase). Daniel is the subject of ὑπετάγη and αἰτεῖ, so no pronouns."
@@ -570,7 +570,7 @@
     - ["from", 9]
     - ["the sons", 10, 11]
     - ["of the captivity", 12, [13, captivity, "αἰχμαλωσία"]]
-    - ["of Judea", [14, unrendered], 15]
+    - ["of Ioudaia", [14, unrendered], 15]
     - ["was not subordinated", 16, 17]
     - ["to your", 20]
     - ["decree,", [18, absorbed], [19, decree, "δόγμα"]]
@@ -596,9 +596,9 @@
     - ["king,", 9]
     - ["that", 10]
     - ["the decree", 11, 12]
-    - ["to Medes", [13, name, "Μῆδος"]]
+    - ["to Medoi", [13, name, "Μῆδος"]]
     - ["and", 14]
-    - ["to Persians", [15, name, "Πέρσης"]]
+    - ["to Persai", [15, name, "Πέρσης"]]
     - ["[is]"]
     - ["every", [16, unrendered], [17, every]]
     - ["determination", [18, determination, "ὁρισμός"]]
@@ -638,7 +638,7 @@
   sense: set-up
   why: "ἣν ἔστησεν: transitive, the image set up."
 - word: "dan-th.3.9#3"
-  english: "Nebuchadnezzar"
+  english: "Nabouchodonosor"
   why: "τῷ βασιλεῖ Ναβουχοδονοσόρ: in apposition, not \"the king of Nebuchadnezzar\" (as dan.3.16#9)."
 - word: "dan-th.3.10#17"
   tag: "N-GSF"
@@ -670,7 +670,7 @@
   subject: ""
   why: "ἀπεκρίθησαν Σεδράχ, Μεισάχ, Ἀβδεναγώ: the names are the subject; \"they answered Shadrach\" read Shadrach as the one answered."
 - word: "dan-th.3.16#9"
-  english: "Nebuchadnezzar"
+  english: "Nabouchodonosor"
   why: "τῷ βασιλεῖ Ναβουχοδονοσόρ: in apposition (as 3:9)."
 - word: "dan-th.3.18#18"
   sense: set-up
@@ -806,7 +806,7 @@
   why: "καὶ εἶπεν Σεδράχ, Μεισάχ, Ἀβδεναγώ, οἱ δοῦλοι ...: the names are vocatives opening the king's speech; the rules moved Shadrach before \"said\" as its subject, \"and Shadrach said\" (wrong actor; rule fault: speech opening at a capital name right after a verb of saying with no addressee)."
   literal:
     - ["At that time", 1]
-    - ["Nebuchadnezzar", [3, name, "Ναβουχοδονοσόρ"]]
+    - ["Nabouchodonosor", [3, name, "Ναβουχοδονοσόρ"]]
     - ["approached", 2]
     - ["to", [4, to]]
     - ["the door", 5, 6]
@@ -815,9 +815,9 @@
     - ["of the [one] burning", 11, 12]
     - ["and", 13]
     - ["said,", 14]
-    - ["Shadrach,", [15, name, "Σεδράχ"]]
-    - ["Meshach,", [16, name, "Μισάχ"]]
-    - ["Abednego,", [17, name, "Ἀβδεναγώ"]]
+    - ["Sedrach,", [15, name, "Σεδράχ"]]
+    - ["Misach,", [16, name, "Μισάχ"]]
+    - ["Abdenago,", [17, name, "Ἀβδεναγώ"]]
     - ["the bondmen", 18, [19, bondman, "δοῦλος"]]
     - ["of most high", [20, unrendered], [22, attributive], 23]
     - ["God,", 21]
@@ -826,9 +826,9 @@
     - ["come here.", 26]
     - ["And", 27]
     - ["went forth", 28]
-    - ["Shadrach,", [29, name, "Σεδράχ"]]
-    - ["Meshach,", [30, name, "Μισάχ"]]
-    - ["Abednego,", [31, name, "Ἀβδεναγώ"]]
+    - ["Sedrach,", [29, name, "Σεδράχ"]]
+    - ["Misach,", [30, name, "Μισάχ"]]
+    - ["Abdenago,", [31, name, "Ἀβδεναγώ"]]
     - ["out of [the] midst", 32, [33, midst]]
     - ["of the fire.", 34, 35]
 - word: "dan-th.4.3#1"
@@ -847,7 +847,7 @@
   tag: "R-GSM"
   why: "οὗ τὸ ὄνομα: the relative of Daniel, a person, \"whose name\"."
 - word: "dan-th.4.8#7"
-  english: "Belteshazzar"
+  english: "Baltasar"
   before: "[is]"
   why: "οὗ τὸ ὄνομα Βαλτασάρ: the name given, \"whose name [is] Belteshazzar\", not \"of Belteshazzar\"."
 - word: "dan-th.4.9#16"
@@ -884,7 +884,7 @@
   tag: "R-GSM"
   why: "οὗ τὸ ὄνομα: the relative of Daniel, \"whose name\"."
 - word: "dan-th.4.19#6"
-  english: "Belteshazzar"
+  english: "Baltasar"
   before: "[was]"
   why: "οὗ τὸ ὄνομα Βαλτασάρ: the name given, not \"of Belteshazzar\"."
 - word: "dan-th.4.19#7"
@@ -1004,7 +1004,7 @@
     - ["the word", 4, 5]
     - ["was completed", [6, complete, "συντελέω"]]
     - ["upon", 7]
-    - ["Nebuchadnezzar,", [8, name, "Ναβουχοδονοσόρ"]]
+    - ["Nabouchodonosor,", [8, name, "Ναβουχοδονοσόρ"]]
     - ["and", 9]
     - ["from", 10]
     - ["the humans", 11, 12]
@@ -1500,7 +1500,7 @@
   why: "τὰ σκεύη: the same temple articles as τῶν σκευῶν earlier in the verse (\"articles\"), not \"gears\"; as OG 1:2."
 - word: "dan-th.1.3#5"
   tag: "N-DSM"
-  english: "to Ashpenaz,"
+  english: "to Asphanez,"
   why: "Ἀσφανὲζ τῷ ἀρχιευνούχῳ αὐτοῦ: the chief eunuch's name, dative in apposition (\"to Ashpenaz, to his chief eunuch\"); it was read as the genitive of βασιλεύς (\"the king of Ashpenaz\"), a wrong actor."
 - word: "dan-th.1.8#25"
   sense: beseech
@@ -1519,16 +1519,16 @@
   after: "[craft]"
   why: "ἐν πάσῃ γραμματικῇ: the adjective used as a noun (the OG has γραμματικῇ τέχνῃ, \"literary craft\"); \"in every literary and wisdom\" does not read."
 - word: "dan-th.1.19#16"
-  english: "Hananiah"
+  english: "Hananias"
   why: "ὅμοιοι Δανιὴλ καὶ Ἁνανίᾳ καὶ Μεισαὴλ καὶ Ἀζαρίᾳ: one dative series after ὅμοιοι, \"like Daniel and Hananiah ...\"; the stray \"to\" broke the series."
 - word: "dan-th.1.19#20"
-  english: "Azariah"
+  english: "Azarias"
   why: "As word 16: one dative series after ὅμοιοι."
 - word: "dan-th.1.21#6"
   english: "one"
   why: "ἕως ἔτους ἑνὸς Κύρου: \"until year one of Cyrus\"; the genitive helper fell on the numeral (\"year of one Cyrus\")."
 - word: "dan-th.1.21#7"
-  english: "of Cyrus"
+  english: "of Kyros"
   why: "Κύρου, genitive of ἔτους ἑνός: \"year one of Cyrus the king\"."
 - word: "dan-th.12.2#6"
   english: "earth's"
@@ -1666,9 +1666,9 @@
     - ["In", 1]
     - ["third", [3, third, "τρίτος"]]
     - ["year", 2]
-    - ["of Belshazzar", [4, name, "Βαλτασάρ (II)"]]
+    - ["of Baltasar", [4, name, "Βαλτασάρ (II)"]]
     - ["king", 5]
-    - ["of Chaldeans,", 6]
+    - ["of Chaldaioi,", 6]
     - ["Daniel", 7]
     - ["dream", [8, dream, "ἐνύπνιον"]]
     - ["saw,", [9, see, "ὁράω"]]
@@ -2036,7 +2036,7 @@
   why: "πορφύραν ἐνδύσεται: the middle with the garment as object, \"will put on purple\" (as Lev 16:4); \"purple he will clothe\" made the purple the one clothed."
 - word: "dan-th.5.9#4"
   lemma: "Βαλτασάρ (II)"
-  english: "Belshazzar"
+  english: "Baltasar"
   why: "ὁ βασιλεὺς Βαλτασάρ: the king Belshazzar in apposition, not \"the king of Belteshazzar\"."
 - word: "dan-th.5.11#1"
   before: "[There]"
@@ -2054,7 +2054,7 @@
   english: "Daniel"
   why: "Δανιήλ names the man of 5:11 after the participles, not the owner of the fastenings (\"fastenings of Daniel\")."
 - word: "dan-th.5.12#25"
-  english: "Belteshazzar"
+  english: "Baltasar"
   why: "ἐπέθηκεν αὐτῷ ὄνομα Βαλτασάρ: the name given, Daniel's Babylonian name, not a genitive (\"name of Belteshazzar\")."
 - word: "dan-th.5.13#24"
   english: "which"
@@ -2063,7 +2063,7 @@
   sense: put-on
   why: "πορφύραν ἐνδύσῃ: the middle with the garment as object, \"you will put on purple\" (as 5:7)."
 - word: "dan-th.5.18#18"
-  english: "to Nebuchadnezzar"
+  english: "to Nabouchodonosor"
   why: "Ναβουχοδονοσὸρ τῷ πατρί σου: the indeclinable name takes the dative of its apposition, the one given to (as deut.11.3#14); \"gave Nebuchadnezzar\" made him the gift (subject-unsure)."
 - word: "dan-th.5.19#20"
   english: "whom"
@@ -2147,10 +2147,10 @@
     - ["In the", 1, 3]
     - ["night", 4]
     - ["itself", [2, intensive]]
-    - ["Belshazzar", [6, name, "Βαλτασάρ (II)"]]
+    - ["Baltasar", [6, name, "Βαλτασάρ (II)"]]
     - ["the king", 7, 8]
     - ["the [one]", 9]
-    - ["of Chaldeans", 10]
+    - ["of Chaldaioi", 10]
     - ["was slain,", [5, slay, "ἀναιρέω"]]
 - word: "dan-th.5.31#3"
   english: "the"
@@ -2213,7 +2213,7 @@
   tag: "R-GSM"
   why: "τῷ Δανιήλ, οὗ τὸ ὄνομα: masculine with Daniel, \"of whom\"."
 - word: "dan-th.2.26#12"
-  english: "Belteshazzar"
+  english: "Baltasar"
   before: "[is]"
   why: "οὗ τὸ ὄνομα Βαλτασάρ: the name given, verbless, \"whose name [is] Belteshazzar\", not \"the name of Belteshazzar\"."
 - word: "dan-th.2.26#20"
@@ -2350,7 +2350,7 @@
   literal:
     - ["At that time", 1]
     - ["the king", 2, 3]
-    - ["Nebuchadnezzar", [4, name, "Ναβουχοδονοσόρ"]]
+    - ["Nabouchodonosor", [4, name, "Ναβουχοδονοσόρ"]]
     - ["fell", 5]
     - ["upon", 6]
     - ["face", 7]
@@ -2413,7 +2413,7 @@
   literal:
     - ["And", 1]
     - ["the", 5]
-    - ["Kittim", [7, name, "Κήτιος"]]
+    - ["Ketios", [7, name, "Κήτιος"]]
     - ["going out", 6]
     - ["will go in", 2]
     - ["in", 3]

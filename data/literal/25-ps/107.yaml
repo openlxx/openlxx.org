@@ -9,7 +9,7 @@
   literal:
     - ["Song", [1, song, "ᾠδή"]]
     - ["of psalm", [2, psalm, "ψαλμός"]]
-    - ["to David.", [3, unrendered], 4]
+    - ["to Dauid.", [3, unrendered], 4]
 
 - verse: 2
   status: draft
@@ -108,7 +108,7 @@
     - ["I will be raised high", [8, raise-high, "ὑψόω"]]
     - ["and", 9]
     - ["I will divide up", [10, divide-up, "διαμερίζω"]]
-    - ["Shechem,", [11, name, "Σίκιμα"]]
+    - ["Sikima,", [11, name, "Σίκιμα"]]
     - ["and", 12]
     - ["the valley", 13, [14, valley, "κοιλάς"]]
     - ["of the tentings", 15, [16, tenting, "σκήνωμα"]]
@@ -117,11 +117,11 @@
 - verse: 9
   status: draft
   literal:
-    - ["Gilead", [3, name, "Γαλαάδ"]]
+    - ["Galaad", [3, name, "Γαλαάδ"]]
     - ["is", 2]
     - ["mine,", 1]
     - ["and", 4]
-    - ["Manasseh", 7]
+    - ["Manasse", 7]
     - ["is", 6]
     - ["mine,", 5]
     - ["and", 8]
@@ -129,7 +129,7 @@
     - ["assistance", [10, assistance, "ἀντίλημψις"]]
     - ["of my", 13]
     - ["head;", [11, absorbed], 12]
-    - ["Judah", 14]
+    - ["Ioudas", 14]
     - ["my", 16]
     - ["king,", 15]
 
@@ -141,7 +141,7 @@
     - ["of my", 5]
     - ["hope;", [3, absorbed], 4]
     - ["upon", 6]
-    - ["Idumea", [7, unrendered], [8, name, "Ἰδουμαία"]]
+    - ["Idoumaia", [7, unrendered], [8, name, "Ἰδουμαία"]]
     - ["I will stretch out", [9, stretch-out, "ἐκτείνω"]]
     - ["my", 12]
     - ["sandal,", [10, absorbed], 11]
@@ -163,7 +163,7 @@
     - ["will guide", 8]
     - ["me", 9]
     - ["until", 10]
-    - ["Idumea?", [11, unrendered], 12]
+    - ["Idoumaia?", [11, unrendered], 12]
 
 - verse: 12
   status: draft

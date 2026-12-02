@@ -10,7 +10,7 @@
     - ["In", 1]
     - ["that", 4]
     - ["season", [2, absorbed], 3]
-    - ["Merodach", [6, name, "Μαρωδάχ"]]
+    - ["Marodach", [6, name, "Μαρωδάχ"]]
     - ["Baladan", [7, name, "Βαλαδάν"]]
     - ["the son", 8, 9]
     - ["of Baladan", [10, unrendered], [11, name, "Βαλαδάν"]]
@@ -35,7 +35,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Hezekiah", 5]
+    - ["Hezekias", 5]
     - ["rejoiced", 2]
     - ["upon", 3]
     - ["them,", 4]
@@ -71,7 +71,7 @@
     - ["was not", 45, 46]
     - ["anything", [47, anything]]
     - ["which", 48]
-    - ["Hezekiah", 51]
+    - ["Hezekias", 51]
     - ["did not show", 49, 50]
     - ["in", 52]
     - ["his", 55]
@@ -81,12 +81,12 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Isaiah", 3]
+    - ["Esaias", 3]
     - ["the prophet", 4, 5]
     - ["came", 2]
     - ["to", [6, to]]
     - ["the king", 7, 8]
-    - ["Hezekiah", 9]
+    - ["Hezekias", 9]
     - ["and", 10]
     - ["said", 11]
     - ["to", [12, to]]
@@ -102,7 +102,7 @@
     - ["to", [22, to]]
     - ["you?", 23]
     - ["And", 24]
-    - ["Hezekiah", 26]
+    - ["Hezekias", 26]
     - ["said,", 25]
     - ["Out of", 27]
     - ["land", [28, land]]
@@ -117,7 +117,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Isaiah", 3]
+    - ["Esaias", 3]
     - ["said,", 2]
     - ["What", 4]
     - ["did they see", [5, see, "ὁράω"]]
@@ -125,7 +125,7 @@
     - ["your", 9]
     - ["house?", [7, absorbed], 8]
     - ["And", 10]
-    - ["Hezekiah", 12]
+    - ["Hezekias", 12]
     - ["said,", 11]
     - ["All", 13]
     - ["the [things] in", 14, 15]
@@ -150,7 +150,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Isaiah", 3]
+    - ["Esaias", 3]
     - ["said", 2]
     - ["to him/it,", 4]
     - ["Hear", [5, hear, "ἀκούω"]]
@@ -204,15 +204,15 @@
     - ["in", 13]
     - ["the house", 14, 15]
     - ["of the king", 16, 17]
-    - ["of the Babylonians.", 18, [19, name, "Βαβυλώνιος"]]
+    - ["of the Babylonioi.", 18, [19, name, "Βαβυλώνιος"]]
 
 - verse: 8
   status: draft
   literal:
     - ["And", 1]
-    - ["Hezekiah", 3]
+    - ["Hezekias", 3]
     - ["said", 2]
-    - ["to Isaiah,", 4]
+    - ["to Esaias,", 4]
     - ["Good", 5]
     - ["[is]"]
     - ["word", 6]

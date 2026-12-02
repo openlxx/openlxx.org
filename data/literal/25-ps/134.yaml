@@ -50,7 +50,7 @@
   status: draft
   literal:
     - ["because", [1, because]]
-    - ["Jacob", [2, unrendered], 3]
+    - ["Iakob", [2, unrendered], 3]
     - ["the Lord", 6, 7]
     - ["chose", 4]
     - ["to himself,", 5]
@@ -119,7 +119,7 @@
     - ["Who", 1]
     - ["struck", 2]
     - ["the firstborn", 3, 4]
-    - ["of Egypt", 5]
+    - ["of Aigyptos", 5]
     - ["from", 6]
     - ["human", 7]
     - ["until", 8]
@@ -134,9 +134,9 @@
     - ["wonders", 4]
     - ["in [the] midst", 5, [6, midst]]
     - ["of you,", 7]
-    - ["Egypt,", [8, name, "Αἴγυπτος"]]
+    - ["Aigyptos,", [8, name, "Αἴγυπτος"]]
     - ["in", 9]
-    - ["Pharaoh", 10]
+    - ["Pharao", 10]
     - ["and", 11]
     - ["in", 12]
     - ["all", 13]
@@ -157,17 +157,17 @@
 - verse: 11
   status: draft
   literal:
-    - ["Sihon", [1, unrendered], [2, name, "Σηών"]]
+    - ["Seon", [1, unrendered], [2, name, "Σηών"]]
     - ["king", 3]
-    - ["of the Amorites,", 4, [5, name, "Ἀμορραῖος"]]
+    - ["of the Amorraioi,", 4, [5, name, "Ἀμορραῖος"]]
     - ["and", 6]
     - ["Og", [7, unrendered], [8, name, "Ὤγ"]]
     - ["king", 9]
-    - ["of Bashan,", [10, unrendered], [11, name, "Βασάν"]]
+    - ["of Basan,", [10, unrendered], [11, name, "Βασάν"]]
     - ["and", 12]
     - ["all", 13]
     - ["the kingdoms", 14, 15]
-    - ["of Canaan;", 16]
+    - ["of Chanaan;", 16]
 
 - verse: 12
   status: draft
@@ -284,7 +284,7 @@
   status: draft
   literal:
     - ["house", 1]
-    - ["of Levi,", 2]
+    - ["of Leui,", 2]
     - ["bless", [3, bless, "εὐλογέω"]]
     - ["the Lord,", 4, 5]
     - ["the [ones] fearing", 6, 7]
@@ -299,6 +299,6 @@
     - ["[the]"]
     - ["Lord", 2]
     - ["out of", 3]
-    - ["Zion,", [4, name, "Σειών"]]
+    - ["Seion,", [4, name, "Σειών"]]
     - ["the [one] residing", 5, 6]
-    - ["Jerusalem.", [7, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem.", [7, name, "Ἰερουσαλήμ"]]

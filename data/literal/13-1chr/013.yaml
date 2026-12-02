@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["planned", 2]
     - ["with", 4]
     - ["the commanders of thousands", 5, 6]
@@ -21,7 +21,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["said", 2]
     - ["to every", [4, every]]
     - ["assembly", 5]
@@ -51,7 +51,7 @@
     - ["with", 29]
     - ["them", 30]
     - ["the priests", 31, 32]
-    - ["the Levites", 33, [34, name, "Λευίτης"]]
+    - ["the Leuitai", 33, [34, name, "Λευίτης"]]
     - ["in", 35]
     - ["cities", 36]
     - ["of their", 38]
@@ -76,7 +76,7 @@
     - ["it", 13]
     - ["from", 14]
     - ["days", 15]
-    - ["of Saul.", 16]
+    - ["of Saoul.", 16]
 
 - verse: 4
   status: draft
@@ -100,29 +100,29 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["convened", [2, convene, "ἐκκλησιάζω"]]
     - ["all", [4, unrendered], [5, all]]
     - ["Israel", 6]
     - ["from", 7]
     - ["borders", 8]
-    - ["of Egypt", 9]
+    - ["of Aigyptos", 9]
     - ["and", 10]
     - ["until", 11]
     - ["entrance", 12]
-    - ["of Hamath", [13, name, "Ἑμάθ"]]
+    - ["of Hemath", [13, name, "Ἑμάθ"]]
     - ["of carrying in", [14, infinitive], [15, carry-in, "εἰσφέρω"]]
     - ["the ark", 16, 17]
     - ["of God", [18, unrendered], 19]
     - ["out of", 20]
     - ["city", 21]
-    - ["of Jearim.", [22, name, "Ἰαρείμ"]]
+    - ["of Iareim.", [22, name, "Ἰαρείμ"]]
 
 - verse: 6
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 4]
+    - ["Dauid", 4]
     - ["led", [2, lead-up, "ἀνάγω"]]
     - ["her/it", 3]
     - ["up;", {cont: 2}]
@@ -132,10 +132,10 @@
     - ["went up", 8]
     - ["into", 9]
     - ["city", 10]
-    - ["of David,", 11]
+    - ["of Dauid,", 11]
     - ["which", [12, which, "ὅς"]]
     - ["was", 13]
-    - ["of Judah,", [14, unrendered], 15]
+    - ["of Ioudas,", [14, unrendered], 15]
     - ["of leading up", [16, infinitive], 17]
     - ["from there", 18]
     - ["the ark", 19, 20]
@@ -161,9 +161,9 @@
     - ["wagon", [8, wagon, "ἅμαξα"]]
     - ["out of", 10]
     - ["house", 11]
-    - ["of Amminadab;", [12, name, "Ἀμειναδάβ"]]
+    - ["of Ameinadab;", [12, name, "Ἀμειναδάβ"]]
     - ["and", 13]
-    - ["Uzzah", [14, uzzah, "Ὀζά"]]
+    - ["Oza", [14, uzzah, "Ὀζά"]]
     - ["and", 15]
     - ["his", 18]
     - ["brothers", [16, absorbed], 17]
@@ -174,7 +174,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 2]
+    - ["Dauid", 2]
     - ["and", 3]
     - ["all", 4]
     - ["Israel", 5]
@@ -210,7 +210,7 @@
     - ["until", 3]
     - ["the threshing floor;", 4, [5, threshing-floor, "ἅλων"]]
     - ["and", 6]
-    - ["Uzzah", [8, uzzah, "Ὀζά"]]
+    - ["Oza", [8, uzzah, "Ὀζά"]]
     - ["stretched out", 7]
     - ["his", 11]
     - ["hand", [9, absorbed], 10]
@@ -229,7 +229,7 @@
     - ["Lord", 3]
     - ["was angered", 2]
     - ["upon", 4]
-    - ["Uzzah,", [5, uzzah, "Ὀζά"]]
+    - ["Oza,", [5, uzzah, "Ὀζά"]]
     - ["and", 6]
     - ["struck", 7]
     - ["him", 8]
@@ -250,7 +250,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["lost heart", [2, lose-heart, "ἀθυμέω"]]
     - ["that", 4]
     - ["[the]"]
@@ -258,13 +258,13 @@
     - ["broke through", [5, break-through, "διακόπτω"]]
     - ["breakthrough", [7, breakthrough, "διακοπή"]]
     - ["in", 8]
-    - ["Uzzah,", [9, uzzah, "Ὀζά"]]
+    - ["Oza,", [9, uzzah, "Ὀζά"]]
     - ["and", 10]
     - ["he/she/it called", 11]
     - ["that", 14]
     - ["place,", [12, absorbed], 13]
     - ["Breakthrough", [15, breakthrough, "διακοπή"]]
-    - ["of Uzzah", [16, uzzah, "Ὀζά"]]
+    - ["of Oza", [16, uzzah, "Ὀζά"]]
     - ["until", 17]
     - ["this", 20]
     - ["day.", [18, absorbed], 19]
@@ -273,7 +273,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["feared", 2]
     - ["God", [4, unrendered], 5]
     - ["in", 6]
@@ -291,21 +291,21 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 4]
+    - ["Dauid", 4]
     - ["did not turn back", 2, 3]
     - ["the ark", 5, 6]
     - ["to", [7, to]]
     - ["himself", 8]
     - ["into", 9]
     - ["city", 10]
-    - ["of David,", 11]
+    - ["of Dauid,", 11]
     - ["and", 12]
     - ["turned aside", [13, turn-aside, "ἐκκλίνω"]]
     - ["it", 14]
     - ["into", 15]
     - ["house", 16]
     - ["of Abeddara", [17, name, "Ἀβεδδαρά"]]
-    - ["the Gittite.", 18, [19, name, "Γεθθαῖος"]]
+    - ["the Geththaios.", 18, [19, name, "Γεθθαῖος"]]
 
 - verse: 14
   status: draft

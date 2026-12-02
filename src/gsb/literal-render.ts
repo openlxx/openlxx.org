@@ -2190,11 +2190,15 @@ function unitEnglish(env: Env, x: Unit): string | VerbEnglish {
       return g1.endsWith("er") ? g1 : "more " + g1;
     }
     // οἱ ὑπεναντίοι "the adversaries": a plural adjective whose sense lists a
-    // plural form of its gloss (not beside its noun, nor a possessive adjective)
+    // plural form of its gloss (not beside its noun, nor a possessive adjective);
+    // a (plural ...) field gives it, as for a noun (οἱ Ἰουδαῖοι "the Ioudaioi")
     const tag = u(x, "tag");
+    const pf = field(sense, "plural");
     const pl =
       numOf(x) === "P" && !T(u(x, "has-noun")) && !(typeof tag === "string" && tag.startsWith("S-"))
-        ? englishPlural(g1)
+        ? pf !== false
+          ? str(pf)
+          : englishPlural(g1)
         : false;
     return pl !== false && glossList(sense).some((s) => s === pl) && pl !== g1 ? pl : g1;
   }

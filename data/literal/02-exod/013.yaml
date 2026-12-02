@@ -12,7 +12,7 @@
     - ["Lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["saying", 6]
 
 - verse: 2
@@ -40,7 +40,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["the people,", 5, 6]
@@ -52,7 +52,7 @@
     - ["you went forth", 13]
     - ["out of", 14]
     - ["land", [15, land]]
-    - ["of Egypt,", 16]
+    - ["of Aigyptos,", 16]
     - ["out of", 17]
     - ["house", 18]
     - ["of slavery;", [19, slavery, "δουλεία"]]
@@ -95,19 +95,19 @@
     - ["in", {cont: 5}]
     - ["into", 11]
     - ["the land", 12, [13, land]]
-    - ["of the Canaanites", 14, [15, name, "Χαναναῖος"]]
+    - ["of the Chananaioi", 14, [15, name, "Χαναναῖος"]]
     - ["and", 16]
-    - ["of Hittites", [17, name, "Χετταῖος"]]
+    - ["of Chettaioi", [17, name, "Χετταῖος"]]
     - ["and", 18]
-    - ["of Hivites", [19, name, "Εὑαῖος"]]
+    - ["of Heuaioi", [19, name, "Εὑαῖος"]]
     - ["and", 20]
-    - ["of Girgashites", [21, name, "Γεργεσαῖος"]]
+    - ["of Gergesaioi", [21, name, "Γεργεσαῖος"]]
     - ["and", 22]
-    - ["of Amorites", [23, name, "Ἀμορραῖος"]]
+    - ["of Amorraioi", [23, name, "Ἀμορραῖος"]]
     - ["and", 24]
-    - ["of Perizzites", [25, name, "Φερεζαῖος"]]
+    - ["of Pherezaioi", [25, name, "Φερεζαῖος"]]
     - ["and", 26]
-    - ["of Jebusites,", [27, name, "Ἰεβουσαῖος"]]
+    - ["of Iebousaioi,", [27, name, "Ἰεβουσαῖος"]]
     - ["which", 28]
     - ["he/she/it swore", 29]
     - ["to your", 32]
@@ -179,7 +179,7 @@
     - ["as", 18]
     - ["I was going out", [19, go-out, "ἐκπορεύομαι"]]
     - ["out of", 20]
-    - ["Egypt.", 21]
+    - ["Aigyptos.", 21]
 
 - verse: 9
   status: draft
@@ -212,7 +212,7 @@
     - ["you", 29]
     - ["out", {cont: 28}]
     - ["out of", 33]
-    - ["Egypt.", 34]
+    - ["Aigyptos.", 34]
 
 - verse: 10
   status: draft
@@ -239,7 +239,7 @@
     - ["in", {cont: 5}]
     - ["into", 11]
     - ["the land", 12, [13, land]]
-    - ["of the Canaanites,", 14, [15, name, "Χαναναῖος"]]
+    - ["of the Chananaioi,", 14, [15, name, "Χαναναῖος"]]
     - ["which", 16]
     - ["manner", 17]
     - ["he/she/it swore", 18]
@@ -327,7 +327,7 @@
     - ["out", {cont: 20}]
     - ["out of", 23]
     - ["land", [24, land]]
-    - ["of Egypt,", 25]
+    - ["of Aigyptos,", 25]
     - ["out of", 26]
     - ["house", 27]
     - ["of slavery;", [28, slavery, "δουλεία"]]
@@ -337,7 +337,7 @@
   literal:
     - ["but", 2]
     - ["when", 1]
-    - ["Pharaoh", 4]
+    - ["Pharao", 4]
     - ["hardened", [3, harden, "σκληρύνω"]]
     - ["to send", [5, send-out, "ἐξαποστέλλω"]]
     - ["us", 6]
@@ -347,7 +347,7 @@
     - ["firstborn", 9]
     - ["in", 10]
     - ["land", [11, land]]
-    - ["Egypt", 12]
+    - ["Aigyptos", 12]
     - ["from", 13]
     - ["firstborn", 14]
     - ["of humans", 15]
@@ -397,14 +397,14 @@
     - ["you", 19]
     - ["out", {cont: 18}]
     - ["out of", 21]
-    - ["Egypt.", 22]
+    - ["Aigyptos.", 22]
 
 - verse: 17
   status: draft
   literal:
     - ["But", 2]
     - ["as", 1]
-    - ["Pharaoh", 4]
+    - ["Pharao", 4]
     - ["sent out", 3]
     - ["the people,", 5, 6]
     - ["God", [10, unrendered], 11]
@@ -412,7 +412,7 @@
     - ["them", 9]
     - ["way", 12]
     - ["of land", [13, land]]
-    - ["of Philistines,", [14, name, "Φυλιστιείμ"]]
+    - ["of Phylistieim,", [14, name, "Φυλιστιείμ"]]
     - ["because", [15, because]]
     - ["near", 16]
     - ["he/she/it was;", 17]
@@ -428,7 +428,7 @@
     - ["and", 29]
     - ["turn back", [30, turn-back, "ἀποστρέφω"]]
     - ["into", 31]
-    - ["Egypt.", 32]
+    - ["Aigyptos.", 32]
 
 - verse: 18
   status: draft
@@ -451,16 +451,16 @@
     - ["went up", 19]
     - ["out of", 23]
     - ["land", [24, land]]
-    - ["of Egypt.", 25]
+    - ["of Aigyptos.", 25]
 
 - verse: 19
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["took", 2]
     - ["the bones", 4, [5, bone, "ὀστέον"]]
-    - ["of Joseph", 6]
+    - ["of Ioseph", 6]
     - ["with", 7]
     - ["himself;", 8]
     - ["for", 10]
@@ -490,10 +490,10 @@
     - ["of Israel", 5]
     - ["having set out", [1, set-out, "ἐξαίρω"]]
     - ["out of", 6]
-    - ["Succoth", [7, name, "Σοκχώθ"]]
+    - ["Sokchoth", [7, name, "Σοκχώθ"]]
     - ["encamped", [8, encamp, "στρατοπεδεύω"]]
     - ["in", 9]
-    - ["Etham", [10, name, "Ὀθόμ"]]
+    - ["Othom", [10, name, "Ὀθόμ"]]
     - ["beside", 11]
     - ["the wilderness.", 12, 13]
 

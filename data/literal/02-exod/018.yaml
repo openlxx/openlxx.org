@@ -9,11 +9,11 @@
   literal:
     - ["But", 2]
     - ["heard", 1]
-    - ["Jethro", [3, name, "Ἰοθόρ"]]
+    - ["Iothor", [3, name, "Ἰοθόρ"]]
     - ["the priest", 4, 5]
-    - ["of Midian", 6]
+    - ["of Madiam", 6]
     - ["the father-in-law", 7, [8, father-in-law, "γαμβρός"]]
-    - ["of Moses", 9]
+    - ["of Moyses", 9]
     - ["all", 10]
     - ["as many as", 11]
     - ["[the]"]
@@ -28,19 +28,19 @@
     - ["brought out", 18]
     - ["Israel", [21, unrendered], 22]
     - ["out of", 23]
-    - ["Egypt.", 24]
+    - ["Aigyptos.", 24]
 
 - verse: 2
   status: draft
   literal:
     - ["But", 2]
-    - ["Jethro", [3, name, "Ἰοθόρ"]]
+    - ["Iothor", [3, name, "Ἰοθόρ"]]
     - ["the father-in-law", 4, [5, father-in-law, "γαμβρός"]]
-    - ["of Moses", 6]
+    - ["of Moyses", 6]
     - ["took", 1]
-    - ["Zipporah", [7, name, "Σεπφώρα"]]
+    - ["Sepphora", [7, name, "Σεπφώρα"]]
     - ["the woman", 8, 9]
-    - ["of Moses,", 10]
+    - ["of Moyses,", 10]
     - ["after", [11, after]]
     - ["her", 14]
     - ["remission,", [12, absorbed], 13]
@@ -56,7 +56,7 @@
     - ["to the one", 7, 8]
     - ["their", 9]
     - ["[was]"]
-    - ["Gershom,", [10, name, "Γηρσάμ"]]
+    - ["Gersam,", [10, name, "Γηρσάμ"]]
     - ["saying,", 11]
     - ["Sojourner", 12]
     - ["I was", 13]
@@ -85,22 +85,22 @@
     - ["out", {cont: 17}]
     - ["out of", 19]
     - ["hand", 20]
-    - ["of Pharaoh.", 21]
+    - ["of Pharao.", 21]
 
 - verse: 5
   status: draft
   literal:
     - ["And", 1]
-    - ["Jethro", [3, name, "Ἰοθόρ"]]
+    - ["Iothor", [3, name, "Ἰοθόρ"]]
     - ["the father-in-law", 4, [5, father-in-law, "γαμβρός"]]
-    - ["of Moses", 6]
+    - ["of Moyses", 6]
     - ["and", 7]
     - ["the sons", 8, 9]
     - ["and", 10]
     - ["the woman", 11, 12]
     - ["went forth", 2]
     - ["to", [13, to]]
-    - ["Moses", 14]
+    - ["Moyses", 14]
     - ["into", 15]
     - ["the wilderness,", 16, 17]
     - ["where", [18, where, "οὗ"]]
@@ -114,12 +114,12 @@
   literal:
     - ["But", 2]
     - ["he/she/it was declared", 1]
-    - ["to Moses", 3]
+    - ["to Moyses", 3]
     - ["saying,", 4]
     - ["Behold", [5, behold]]
     - ["your", 8]
     - ["father-in-law", [6, absorbed], [7, father-in-law, "γαμβρός"]]
-    - ["Jethro", [9, name, "Ἰοθόρ"]]
+    - ["Iothor", [9, name, "Ἰοθόρ"]]
     - ["arrives", 10]
     - ["to", [11, to]]
     - ["you,", 12]
@@ -136,7 +136,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["went forth", 1]
     - ["for", [4, for]]
     - ["meeting", [5, meeting, "συνάντησις"]]
@@ -169,10 +169,10 @@
     - ["[the]"]
     - ["Lord", 9]
     - ["did", [8, do]]
-    - ["to Pharaoh", [10, unrendered], 11]
+    - ["to Pharao", [10, unrendered], 11]
     - ["and", 12]
     - ["to all", 13]
-    - ["the Egyptians", 14, [15, name, "Αἰγύπτιος"]]
+    - ["the Aigyptioi", 14, [15, name, "Αἰγύπτιος"]]
     - ["on account of", 16]
     - ["Israel,", [17, unrendered], 18]
     - ["and", 19]
@@ -191,17 +191,17 @@
     - ["out", {cont: 31}]
     - ["out of", 34]
     - ["hand", 35]
-    - ["of Pharaoh", 36]
+    - ["of Pharao", 36]
     - ["and", 37]
     - ["out of", 38]
     - ["hand", 39]
-    - ["of the Egyptians.", 40, 41]
+    - ["of the Aigyptioi.", 40, 41]
 
 - verse: 9
   status: draft
   literal:
     - ["But", 2]
-    - ["Jethro", [3, name, "Ἰοθόρ"]]
+    - ["Iothor", [3, name, "Ἰοθόρ"]]
     - ["was amazed", 1]
     - ["upon", 4]
     - ["all", 5]
@@ -217,17 +217,17 @@
     - ["out", {cont: 13}]
     - ["out of", 15]
     - ["hand", 16]
-    - ["of Egyptians", 17]
+    - ["of Aigyptioi", 17]
     - ["and", 18]
     - ["out of", 19]
     - ["hand", 20]
-    - ["of Pharaoh.", 21]
+    - ["of Pharao.", 21]
 
 - verse: 10
   status: draft
   literal:
     - ["And", 1]
-    - ["Jethro", [3, name, "Ἰοθόρ"]]
+    - ["Iothor", [3, name, "Ἰοθόρ"]]
     - ["said,", 2]
     - ["Blessed", 4]
     - ["[the]"]
@@ -238,11 +238,11 @@
     - ["out", {cont: 7}]
     - ["out of", 9]
     - ["hand", 10]
-    - ["of Egyptians", 11]
+    - ["of Aigyptioi", 11]
     - ["and", 12]
     - ["out of", 13]
     - ["hand", 14]
-    - ["of Pharaoh;", 15]
+    - ["of Pharao;", 15]
 
 - verse: 11
   status: draft
@@ -267,9 +267,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Jethro", [3, name, "Ἰοθόρ"]]
+    - ["Iothor", [3, name, "Ἰοθόρ"]]
     - ["the father-in-law", 4, [5, father-in-law, "γαμβρός"]]
-    - ["of Moses", 6]
+    - ["of Moyses", 6]
     - ["took", 2]
     - ["whole burnt offerings", 7]
     - ["and", 8]
@@ -286,7 +286,7 @@
     - ["bread", 21]
     - ["with", 22]
     - ["the father-in-law", 23, [24, father-in-law, "γαμβρός"]]
-    - ["of Moses", 25]
+    - ["of Moyses", 25]
     - ["in front of", 26]
     - ["God.", [27, unrendered], 28]
 
@@ -297,7 +297,7 @@
     - ["it came to be", 2]
     - ["after", [3, after]]
     - ["the morrow;", 4, 5]
-    - ["Moses", 7]
+    - ["Moyses", 7]
     - ["sat together", 6]
     - ["to judge", 8]
     - ["the people;", 9, 10]
@@ -305,7 +305,7 @@
     - ["all", 13]
     - ["the people", 14, 15]
     - ["had stood by", [11, stand-by, "παρίστημι"]]
-    - ["to Moses", 16]
+    - ["to Moyses", 16]
     - ["from", 17]
     - ["early", [18, early, "πρωίθεν"]]
     - ["until", 19]
@@ -315,7 +315,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Jethro", [3, name, "Ἰοθόρ"]]
+    - ["Iothor", [3, name, "Ἰοθόρ"]]
     - ["having seen", 2]
     - ["all", 4]
     - ["as many as", 5]
@@ -349,7 +349,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["says", 2]
     - ["to the father-in-law,", 4, [5, father-in-law, "γαμβρός"]]
     - ["Because", [6, because]]
@@ -390,7 +390,7 @@
   literal:
     - ["But", 2]
     - ["the father-in-law", 3, [4, father-in-law, "γαμβρός"]]
-    - ["of Moses", 5]
+    - ["of Moyses", 5]
     - ["said", 1]
     - ["to", [6, to]]
     - ["him,", 7]
@@ -560,7 +560,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["heard", 1]
     - ["the voice", 4, 5]
     - ["of the father-in-law,", 6, [7, father-in-law, "γαμβρός"]]
@@ -608,7 +608,7 @@
     - ["utterance;", 9]
     - ["they were bringing up", [11, bring-up, "ἀναφέρω"]]
     - ["upon", 12]
-    - ["Moses,", 13]
+    - ["Moyses,", 13]
     - ["but", 15]
     - ["every", [14, every]]
     - ["utterance", 16]
@@ -620,7 +620,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["sent out", 1]
     - ["the father-in-law", 4, [6, father-in-law, "γαμβρός"]]
     - ["of himself,", 5]

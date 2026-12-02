@@ -39,8 +39,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Pethahiah"]
-      why: "(LXX, supplied.) The king's agent for the people (2 Esdras 21:24), the Hebrew Pethahiah. Greek Παθαιά, indeclinable, the same name; traditional English Pethahiah."
+      gloss: ["Pathaia"]
+      why: "Greek Παθαιά (2 Esdras 21:24), transliterated by the #182 scheme: Pathaia."
 
 - lemma: "παθεινός"
   senses:
@@ -57,8 +57,8 @@
 - lemma: "Παθούρη"
   senses:
     - sense: name
-      gloss: ["Pathros"]
-      why: "(LXX, supplied.) Upper Egypt: ἐν γῇ Παθούρης (Jeremiah 44:1), ἐν Παθούρῃ (44:15), declined as a feminine of the first declension; the Hebrew Pathros, recognizably the same name: traditional English Pathros."
+      gloss: ["Pathoure"]
+      why: "Greek Παθούρη (Jeremiah 44:1), transliterated by the #182 scheme: Pathoure."
 
 - lemma: "παιγνία"
   senses:
@@ -1274,7 +1274,7 @@
     - sense: name
       person: true
       gloss: ["Parosom"]
-      why: "(LXX, supplied.) The head of the first Levite house in David's census: καὶ τῷ Παροσώμ, τῷ Ἐδὰν καὶ τῷ Σεμεεί (1 Chronicles 23:7), where the Hebrew has \"of the Gershonites\". The Greek gives a name the Hebrew does not, so the English follows it (rule 8), transliterated. Indeclinable. For the owner."
+      why: "Greek Παροσώμ (1 Chronicles 23:7), transliterated by the #182 scheme: Parosom."
 
 - lemma: "παρρησία"
   senses:
@@ -1348,8 +1348,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Pashhur"]
-      why: "(LXX, supplied.) A priest, son of Malchijah (1 Chronicles 9:12). Greek Πασχώρ, indeclinable, the same name as the Hebrew; traditional English Pashhur."
+      gloss: ["Paschor"]
+      why: "Greek Πασχώρ (1 Chronicles 9:12), transliterated by the #182 scheme: Paschor."
 - lemma: "πατάσσω"
   senses:
     - sense: strike
@@ -1433,9 +1433,9 @@
   senses:
     - sense: name
       person: true
-      plural: "Pathrusim"
-      gloss: ["Pathrusim"]
-      why: "(LXX, supplied.) A people descended from Mizraim (Genesis 10:14), Greek Πατροσωνιείμ; traditional English Pathrusim."
+      plural: "Patrosonieim"
+      gloss: ["Patrosonieim"]
+      why: "Greek Πατροσωνιείμ (Genesis 10:14), transliterated by the #182 scheme: Patrosonieim, the same in the plural."
 
 - lemma: "πατρῷος"
   senses:
@@ -1531,8 +1531,8 @@
 - lemma: "Πειθώ"
   senses:
     - sense: name
-      gloss: ["Pithom"]
-      why: "(LXX, supplied.) One of the store cities the sons of Israel built for Pharaoh (Exodus 1:11 τήν τε Πειθὼ καὶ Ῥαμεσσή). Greek Πειθώ for the Hebrew Pithom, the same place: traditional English Pithom. The table guessed πείθω \"persuade\"."
+      gloss: ["Peitho"]
+      why: "Greek Πειθώ (Exodus 1:11), transliterated by the #182 scheme: Peitho."
 
 - lemma: "πείθω"
   senses:
@@ -2541,15 +2541,17 @@
 - lemma: "Πέρσης"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Persian", "Persians"]
-      why: "(LXX, supplied.) A Persian; βασιλεὺς Περσῶν \"king of [the] Persians\", Cyrus (2 Chronicles 36:22-23). Traditional English."
+      plural: "Persai"
+      gloss: ["Perses", "Persai"]
+      why: "Greek Πέρσης (2 Chronicles 36:22), transliterated by the #182 scheme: Perses, plural Persai, the Greek plural."
 
 - lemma: "Περσίς"
   senses:
     - sense: name
-      gloss: ["Persia"]
-      why: "(LXX, supplied.) Persia, the land: τρεῖς βασιλεῖς ... ἐν τῇ Περσίδι (Daniel 11:2). Πέρσης \"Persian\" is its people. Traditional English."
+      gloss: ["Persis"]
+      why: "Greek Περσίς (Daniel 11:2), transliterated by the #182 scheme: Persis."
 
 - lemma: "πέσσω"
   senses:
@@ -2578,11 +2580,11 @@
 - lemma: "Πετεφρῆς"
   senses:
     - sense: name
-      gloss: ["Potiphar"]
-      why: "(LXX, supplied.) Pharaoh's officer who bought Joseph (Genesis 39:1 Πετεφρῆς; 37:36 the dative Πετρεφῇ). The Greek form of the Hebrew Potiphar, so traditional English Potiphar. Whether Πετεφρῆ the priest of On (Genesis 41:45, Hebrew Potiphera) takes this lemma is for that chapter."
+      gloss: ["Petephres"]
+      why: "Greek Πετεφρῆς (Genesis 37:36), transliterated by the #182 scheme: Petephres."
     - sense: potiphera
-      gloss: ["Potiphera"]
-      why: "(LXX, supplied.) The priest of Heliopolis, father of Asenath (Genesis 41:45, 50; 46:20, Swete's genitive Πετρεφῆ). The Greek gives him the same name as Potiphar; the Hebrew distinguishes Potiphera, and the traditional English keeps the two men apart, so the name is one lemma with two senses."
+      gloss: ["Petephres"]
+      why: "Greek Πετεφρῆς (Genesis 41:45), transliterated by the #182 scheme: Petephres."
 
 - lemma: "πέτομαι"
   senses:
@@ -2978,8 +2980,8 @@
 - lemma: "Πλειάς"
   senses:
     - sense: name
-      gloss: ["Pleiades"]
-      why: "(LXX, supplied.) The star cluster: ὁ ποιῶν Πλειάδα καὶ Ἕσπερον καὶ Ἀρκτοῦρον (Job 9:9). The Greek gives the Greek star name (singular), so the English follows it: Pleiades, its usual English."
+      gloss: ["Pleias"]
+      why: "Greek Πλειάς (Job 9:9), transliterated by the #182 scheme: Pleias."
 
 - lemma: "πλειστάκις"
   senses:
@@ -3460,7 +3462,7 @@
   senses:
     - sense: name
       gloss: ["Polamach"]
-      why: "(LXX, supplied.) A town of the fifth district beside Μεκεδώ (3 Kingdoms 4:12), where the Hebrew has Taanach. The Greek gives a different name, so it is transliterated, Polamach. Indeclinable. For the owner."
+      why: "Greek Πολαμάχ (3 Kingdoms 4:12), transliterated by the #182 scheme: Polamach."
 
 - lemma: "πολεμέω"
   senses:
@@ -5453,8 +5455,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Ptolemy"]
-      why: "(LXX, supplied.) Ptolemy, king of Egypt, in the dating of the Greek colophon (Esther F:11 βασιλεύοντος Πτολεμαίου), and Ptolemy the son of Dositheus, and Lysimachus' father, in the same verse. Usual English form of the Greek name. Declined."
+      gloss: ["Ptolemaios"]
+      why: "Greek Πτολεμαῖος (Esther 10:3k), transliterated by the #182 scheme: Ptolemaios."
 
 - lemma: "πτύω"
   senses:
@@ -5691,7 +5693,7 @@
     - sense: name
       person: true
       gloss: ["Porad"]
-      why: "(LXX, supplied.) A son of Ezrah (1 Chronicles 4:17), where the Hebrew has Mered. The Greek begins with π, so it is transliterated, Porad. Indeclinable. For the owner."
+      why: "Greek Πῶραδ (1 Chronicles 4:17), transliterated by the #182 scheme: Porad."
 
 - lemma: "πωρόω"
   senses:

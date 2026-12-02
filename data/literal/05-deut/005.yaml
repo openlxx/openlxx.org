@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["called", 2]
     - ["all", 4]
     - ["Israel", 5]
@@ -47,7 +47,7 @@
     - ["you", 7]
     - ["covenant", 8]
     - ["in", 9]
-    - ["Horeb.", [10, name, "Χωρήβ"]]
+    - ["Choreb.", [10, name, "Χωρήβ"]]
 
 - verse: 3
   status: draft
@@ -125,7 +125,7 @@
     - ["out", {cont: 7}]
     - ["out of", 9]
     - ["land", [10, land]]
-    - ["of Egypt,", 11]
+    - ["of Aigyptos,", 11]
     - ["out of", 12]
     - ["house", 13]
     - ["of slavery.", [14, slavery, "δουλεία"]]
@@ -330,7 +330,7 @@
     - ["house servant", 4]
     - ["in", 6]
     - ["land", [7, land]]
-    - ["Egypt,", 8]
+    - ["Aigyptos,", 8]
     - ["and", 9]
     - ["the Lord your God", 12, 13, 14, 15]
     - ["brought", 10]

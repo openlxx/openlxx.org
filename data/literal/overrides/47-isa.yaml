@@ -380,10 +380,10 @@
     - ["the", 3]
     - ["seed", 6]
     - ["out of", 4]
-    - ["Jacob", 5]
+    - ["Iakob", 5]
     - ["and", 7]
     - ["out of", 8]
-    - ["Judah,", 9]
+    - ["Ioudas,", 9]
     - ["and", 10]
     - ["he/she/it will inherit", 11]
     - ["my", 16]
@@ -485,7 +485,7 @@
     - ["you,", 9]
     - ["and", 10]
     - ["in", 11]
-    - ["Jerusalem", [12, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [12, name, "Ἰερουσαλήμ"]]
     - ["you will be comforted.", [13, comfort, "παρακαλέω"]]
 - verse: "isa.66.22"
   why: "ὃν τρόπον γὰρ ...: γάρ moved inside the phrase (\"Which for manner\"); μένει has the stated subject ὁ οὐρανὸς ... καὶ ἡ γῆ, and στήσεται the subject τὸ σπέρμα ὑμῶν καὶ τὸ ὄνομα ὑμῶν after it, which the rules left behind with \"he/she/it\", reading seed and name as objects (wrong actor)."
@@ -729,7 +729,7 @@
   literal:
     - ["Awake", [1, awake, "ἐξεγείρω"]]
     - ["awake,", [2, awake, "ἐξεγείρω"]]
-    - ["Jerusalem,", [3, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [3, name, "Ἰερουσαλήμ"]]
     - ["and", 4]
     - ["put on", [5, put-on, "ἐνδύω"]]
     - ["the strength", 6, 7]
@@ -874,7 +874,7 @@
   literal:
     - ["Let", [1, burst, "ῥήγνυμι"]]
     - ["the desolate", 4, [5, desolate, "ἔρημος"]]
-    - ["of Jerusalem", [6, name, "Ἰερουσαλήμ"]]
+    - ["of Ierousalem", [6, name, "Ἰερουσαλήμ"]]
     - ["burst", {cont: 1}]
     - ["gladness", [2, gladness, "εὐφροσύνη"]]
     - ["together,", 3]
@@ -885,7 +885,7 @@
     - ["it", 10]
     - ["and", 11]
     - ["delivered", 12]
-    - ["Jerusalem.", [13, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem.", [13, name, "Ἰερουσαλήμ"]]
 - verse: "isa.52.10"
   why: "πάντα ἄκρα τῆς γῆς is the subject of ὄψονται (neuter plural after a plural verb, not moved even with nominative tags: rule fault .66 (5)); the rules gave \"they will see all tops of the earth the safety\", the tops as object. τὸν βραχίονα τὸν ἅγιον αὐτοῦ: the rules took the arm itself as referent (\"its\"); the open form."
   literal:
@@ -1173,7 +1173,7 @@
   literal:
     - ["For", 2]
     - ["do not say,", 1, 3]
-    - ["Jacob,", 4]
+    - ["Iakob,", 4]
     - ["and", 5]
     - ["what", 6]
     - ["did you speak,", [7, speak, "λαλέω"]]
@@ -1273,7 +1273,7 @@
 - verse: "isa.41.14"
   why: "λέγει ὁ θεὸς ὁ λυτρούμενος Ἰσραήλ: the participle's object Ἰσραήλ moves with the subject; the rules gave \"God redeeming says Israel\", Israel read as the object of \"says\" (rule fault, ursinia-vff.70 (1))."
   literal:
-    - ["Jacob,", 1]
+    - ["Iakob,", 1]
     - ["most few", [2, few, "ὀλίγος"]]
     - ["Israel;", 3]
     - ["I", 4]
@@ -1735,7 +1735,7 @@
   after: "[one]"
   why: "τὸν ἅγιον Ἰακώβ: the holy [one] of Jacob (as isa.31.1#29)."
 - word: "isa.29.23#20"
-  english: "of Jacob"
+  english: "of Iakob"
   why: "τὸν ἅγιον Ἰακώβ: the name is the adjective's genitive, \"of Jacob\", not \"the holy Jacob\"."
 - word: "isa.29.15#2"
   english: "the [ones]"
@@ -1756,12 +1756,12 @@
     - ["as many as", 13]
     - ["campaigned against", [14, campaign-against, "ἐπιστρατεύω"]]
     - ["upon", 15]
-    - ["Jerusalem,", [16, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [16, name, "Ἰερουσαλήμ"]]
     - ["and", 17]
     - ["all", 18]
     - ["the [ones] campaigning", 19, [20, campaign, "στρατεύομαι"]]
     - ["upon", 21]
-    - ["Jerusalem,", [22, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [22, name, "Ἰερουσαλήμ"]]
     - ["and", 23]
     - ["all", 24]
     - ["the [ones] gathered", 25, 26]
@@ -1789,7 +1789,7 @@
     - ["sanctify", [17, sanctify, "ἁγιάζω"]]
     - ["the holy", 18, 19]
     - ["[one]"]
-    - ["of Jacob,", 20]
+    - ["of Iakob,", 20]
     - ["and", 21]
     - ["God", [22, unrendered], 23]
     - ["of Israel", [24, unrendered], 25]
@@ -2068,7 +2068,7 @@
     - ["you will call", 18]
     - ["his", 21]
     - ["name", [19, absorbed], 20]
-    - ["Immanuel;", 22]
+    - ["Emmanouel;", 22]
 - verse: "isa.7.15"
   why: "βούτυρον καὶ μέλι φάγεται πρὶν ἢ γνῶναι αὐτόν: the fronted objects left φάγεται with no subject (\"butter and honey will eat\"); πρὶν ἤ is one conjunction (prin-phrase) and αὐτόν the infinitive's subject, \"before his knowing\" (as Josh 2:8; the rules gave \"before or to know him\")."
   literal:
@@ -2138,13 +2138,13 @@
     - ["mother,", 10]
     - ["he/she/it will take", 11]
     - ["power", 12]
-    - ["of Damascus", [13, name, "Δαμασκός"]]
+    - ["of Damaskos", [13, name, "Δαμασκός"]]
     - ["and", 14]
     - ["the spoils", 15, 16]
-    - ["of Samaria", 17]
+    - ["of Samareia", 17]
     - ["in front of", 18]
     - ["king", 19]
-    - ["of Assyrians.", [20, name, "Ἀσσύριος"]]
+    - ["of Assyrioi.", [20, name, "Ἀσσύριος"]]
 - verse: "isa.8.16"
   why: "φανεροὶ ἔσονται οἱ σφραγιζόμενοι τὸν νόμον: the participle's object moves with it, \"the [ones] sealing the law will be apparent\"; the rules left \"will be apparent the law\" (vff.70 (1))."
   literal:
@@ -2486,7 +2486,7 @@
   after: "[is]"
   why: "Ἡμέρα θλίψεως ... ἡ σήμερον ἡμέρα is verbless (as 4 Kgdms 19:3)."
 - word: "isa.37.5#7"
-  english: "Hezekiah"
+  english: "Hezekias"
   why: "τοῦ βασιλέως Ἑζεκίου: Hezekiah in apposition, not \"the king of Hezekiah\" (as 4 Kgdms 19:5)."
 - word: "isa.37.6#9"
   sense: master
@@ -2598,15 +2598,15 @@
     - ["it came to be", 2]
     - ["of the fourteenth", 3, [4, fourteenth, "τεσσαρεσκαιδέκατος"]]
     - ["year,", [5, year, "ἔτος"]]
-    - ["Hezekiah", [7, name, "Ἑζεκίας"]]
+    - ["Hezekias", [7, name, "Ἑζεκίας"]]
     - ["reigning,", [6, reign, "βασιλεύω"]]
-    - ["Sennacherib", [9, name, "Σενναχηρείμ"]]
+    - ["Sennachereim", [9, name, "Σενναχηρείμ"]]
     - ["king", 10]
-    - ["of Assyrians", [11, name, "Ἀσσύριος"]]
+    - ["of Assyrioi", [11, name, "Ἀσσύριος"]]
     - ["went up", 8]
     - ["upon", 12]
     - ["the cities", 13, 14]
-    - ["of Judea", [15, unrendered], 16]
+    - ["of Ioudaia", [15, unrendered], 16]
     - ["the fortified", 17, [18, fortified, "ὀχυρός"]]
     - ["and", 19]
     - ["took", 20]
@@ -2642,7 +2642,7 @@
     - ["bruised", [9, attributive], [10, bruise, "θλάω"]]
     - ["this,", 11]
     - ["upon", 12]
-    - ["Egypt;", 13]
+    - ["Aigyptos;", 13]
     - ["which", 14]
     - ["ever", 15]
     - ["lean", [16, lean, "ἐπιστηρίζω"]]
@@ -2654,9 +2654,9 @@
     - ["hand;", [21, absorbed], 22]
     - ["so", 24]
     - ["is", 25]
-    - ["Pharaoh", 26]
+    - ["Pharao", 26]
     - ["king", 27]
-    - ["of Egypt", 28]
+    - ["of Aigyptos", 28]
     - ["and", 29]
     - ["all", 30]
     - ["the [ones] having relied", 31, [32, rely]]
@@ -2666,7 +2666,7 @@
   why: "Μὴ ... ἀπέσταλκέν με ὁ κύριός μου ...;: the subject ὁ κύριός μου stands after the object; the rules gave \"Has he/she/it sent ... me my Lord\". Both κύριος are human lords (sense master), as 4 Kgdms 18:27."
   literal:
     - ["And", 1]
-    - ["Rabshakeh", [3, name, "Ῥαβσάκης"]]
+    - ["Rhabsakes", [3, name, "Ῥαβσάκης"]]
     - ["said", 2]
     - ["to", [4, to]]
     - ["them,", 5]
@@ -2703,7 +2703,7 @@
   why: "τοῦ βασιλέως τοῦ μεγάλου βασιλέως Ἀσσυρίων: one king in apposition; the helper \"of\" on the apposition gave \"of the king of the great king\", a second king (as 36:4 in the nominative; ursinia-vff.63)."
   literal:
     - ["And", 1]
-    - ["Rabshakeh", [3, name, "Ῥαψάκης"]]
+    - ["Rhapsakes", [3, name, "Ῥαψάκης"]]
     - ["stood", 2]
     - ["and", 4]
     - ["cried aloud", 5]
@@ -2717,7 +2717,7 @@
     - ["of the king", 14, 15]
     - ["the great", 16, 17]
     - ["king", 18]
-    - ["of Assyrians", [19, name, "Ἀσσύριος"]]
+    - ["of Assyrioi", [19, name, "Ἀσσύριος"]]
 - verse: "isa.37.1"
   why: "ἐν τῷ ἀκοῦσαι τὸν βασιλέα Ἑζεκίαν: the king is the infinitive's subject, \"in the king Hezekiah's hearing\"; the rule took him as its object (someone hearing the king: false; ursinia-vff.63 infinitives)."
   literal:
@@ -2725,7 +2725,7 @@
     - ["it came to be", 2]
     - ["in", 3]
     - ["the king", 6, 7]
-    - ["Hezekiah's", 8]
+    - ["Hezekias's", 8]
     - ["hearing,", [4, infinitive], 5]
     - ["he/she/it split", [9, split, "σχίζω"]]
     - ["the garments", 10, 11]
@@ -2742,9 +2742,9 @@
   literal:
     - ["So", 1]
     - ["you will say", [2, say, "λέγω"]]
-    - ["to Hezekiah", [3, name, "Ἑζεκίας"]]
+    - ["to Hezekias", [3, name, "Ἑζεκίας"]]
     - ["king", 4]
-    - ["of Judea,", [5, unrendered], 6]
+    - ["of Ioudaia,", [5, unrendered], 6]
     - ["Let", 9]
     - ["not", 7]
     - ["your", 12]
@@ -2757,12 +2757,12 @@
     - ["upon", 16]
     - ["him", 17]
     - ["saying,", 18]
-    - ["Jerusalem", [22, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [22, name, "Ἰερουσαλήμ"]]
     - ["will not be handed over at all", 19, 20, [21, hand-over, "παραδίδωμι"]]
     - ["in", 23]
     - ["hand", 24]
     - ["of king", 25]
-    - ["of Assyrians.", [26, name, "Ἀσσύριος"]]
+    - ["of Assyrioi.", [26, name, "Ἀσσύριος"]]
 - verse: "isa.37.26"
   why: "οὐ ταῦτα ἤκουσα πάλαι ...;: an οὐ-question past a demonstrative (ursinia-vff.62 (3)); \"Not these I heard ...?\" read as a denial. Written as the οὐ-question rule renders it."
   literal:
@@ -2849,7 +2849,7 @@
     - ["he/she/it gave", 2]
     - ["into", 3]
     - ["prey", [4, prey, "διαρπαγή"]]
-    - ["Jacob", 5]
+    - ["Iakob", 5]
     - ["and", 6]
     - ["Israel,", 7]
     - ["to the [ones] pillaging", 8, [9, pillage, "προνομεύω"]]
@@ -3060,7 +3060,7 @@
     - ["because", [26, because]]
     - ["God", [28, unrendered], 29]
     - ["redeemed", [27, redeem, "λυτρόω"]]
-    - ["Jacob,", [30, unrendered], 31]
+    - ["Iakob,", [30, unrendered], 31]
     - ["and", 32]
     - ["Israel", 33]
     - ["will be glorified.", [34, glorify, "δοξάζω"]]
@@ -3268,7 +3268,7 @@
     - ["to campaign against", [42, campaign-against, "ἐπιστρατεύω"]]
     - ["upon", 43]
     - ["the mountain", 44, 45]
-    - ["Zion,", [46, unrendered], [47, name, "Σειών"]]
+    - ["Seion,", [46, unrendered], [47, name, "Σειών"]]
     - ["upon", 48]
     - ["its", 51]
     - ["mountains.", [49, absorbed], 50]
@@ -3284,7 +3284,7 @@
     - ["Sabaoth", 7]
     - ["will shield,", [5, shield, "ὑπερασπίζω"]]
     - ["on behalf of", [8, on-behalf-of]]
-    - ["Jerusalem", [9, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [9, name, "Ἰερουσαλήμ"]]
     - ["he/she/it will shield", [10, shield, "ὑπερασπίζω"]]
     - ["and", 11]
     - ["will take out,", [12, take-out, "ἐξαιρέω"]]
@@ -3345,14 +3345,14 @@
   why: "οὐδὲ τὰ σχοινία αὐτῆς οὐ μὴ διαρραγῶσιν: the doubled negation; \"nor ... will not be torn apart\" reversed the sense, and a (sense unrendered) override on οὐ did not drop the \"not\" (rule fault ursinia-vff.69 (6))."
   literal:
     - ["Behold", [1, behold]]
-    - ["Zion", [2, name, "Σειών"]]
+    - ["Seion", [2, name, "Σειών"]]
     - ["the city,", 3, 4]
     - ["our", 7]
     - ["salvation,", [5, absorbed], [6, salvation, "σωτήριον"]]
     - ["your", 10]
     - ["eyes", [8, absorbed], 9]
     - ["will see", 11]
-    - ["Jerusalem,", [12, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [12, name, "Ἰερουσαλήμ"]]
     - ["rich", [14, rich, "πλούσιος"]]
     - ["city,", 13]
     - ["tents", [15, tent, "σκηνή"]]
@@ -3432,7 +3432,7 @@
     - ["everlasting", 23]
     - ["covenant,", 22]
     - ["the devout [things]", 24, 25]
-    - ["of David,", 26]
+    - ["of Dauid,", 26]
     - ["the faithful [things].", 27, 28]
 - word: "isa.55.9#3"
   sense: be-distant
@@ -3862,16 +3862,16 @@
   why: "φάγεται γὰρ Μανασσὴ τοῦ Ἐφράιμ: τοῦ Ἐφράιμ is the partitive object of φάγεται, \"will eat of Ephraim\"; the rules moved it with the subject as Manasseh's genitive (\"Manasseh of Ephraim will eat\", a wrong role). The refrain ἀλλ’ ἔτι ἡ χεὶρ ὑψηλή gets \"[is]\" as in 9:12."
   literal:
     - ["For", 2]
-    - ["Manasseh", 3]
+    - ["Manasse", 3]
     - ["will eat", 1]
     - ["of Ephraim,", [4, unrendered], 5]
     - ["and", 6]
     - ["Ephraim", 7]
-    - ["of Manasseh,", [8, unrendered], 9]
+    - ["of Manasse,", [8, unrendered], 9]
     - ["that", 10]
     - ["together", 11]
     - ["they will besiege", [12, besiege, "πολιορκέω"]]
-    - ["Judah.", [13, unrendered], 14]
+    - ["Ioudas.", [13, unrendered], 14]
     - ["Upon", 15]
     - ["these", 16]
     - ["all", 17]
@@ -3974,14 +3974,14 @@
     - ["which", 1]
     - ["manner", 2]
     - ["I did", [4, do]]
-    - ["to Samaria", 5]
+    - ["to Samareia", 5]
     - ["and", 6]
     - ["to her", 9]
     - ["handmade,", [7, absorbed], 8]
     - ["so", 10]
     - ["I will do", [11, do]]
     - ["also", [12, also]]
-    - ["to Jerusalem", [13, name, "Ἰερουσαλήμ"]]
+    - ["to Ierousalem", [13, name, "Ἰερουσαλήμ"]]
     - ["and", 14]
     - ["to her", 17]
     - ["idols.", [15, absorbed], [16, idol, "εἴδωλον"]]
@@ -3998,7 +3998,7 @@
     - ["will no longer be added,", 7, 8]
     - ["and", 12]
     - ["the [ones] having been saved", 13, [14, save, "σῴζω"]]
-    - ["of Jacob", [15, unrendered], 16]
+    - ["of Iakob", [15, unrendered], 16]
     - ["will no longer at all be", 17, [18, at-all], 20]
     - ["having relied", [19, rely]]
     - ["upon", 21]
@@ -4016,10 +4016,10 @@
   why: "οἱ κατοικοῦντες Γιββείρ: Gebim is the participle's object and moves with it (rule fault .63 (1) left it after the verb: \"were amazed Gebim\")."
   literal:
     - ["and", 1]
-    - ["Madmenah", [3, name, "Μαδεβηνά"]]
+    - ["Madebena", [3, name, "Μαδεβηνά"]]
     - ["and", 4]
     - ["the [ones] residing", 5, 6]
-    - ["Gebim", [7, name, "Γιββείρ"]]
+    - ["Gibbeir", [7, name, "Γιββείρ"]]
     - ["were amazed.", 2]
 - word: "isa.11.2#2"
   subject: ""
@@ -4053,7 +4053,7 @@
     - ["people", 7]
     - ["having been left", [5, leave, "καταλείπω"]]
     - ["in", 8]
-    - ["Egypt,", 9]
+    - ["Aigyptos,", 9]
     - ["and", 10]
     - ["will be", 11]
     - ["to Israel", [12, unrendered], 13]
@@ -4063,7 +4063,7 @@
     - ["he/she/it went forth", 18]
     - ["out of", 19]
     - ["land", [20, land]]
-    - ["of Egypt.", 21]
+    - ["of Aigyptos.", 21]
 - verse: "isa.11.9"
   why: "ὅτι ἐνεπλήσθη ἡ σύμπασα τοῦ γνῶναι τὸν κύριον: ὅτι is causal, and τὸν κύριον is the object of γνῶναι, \"the all together was filled full with knowing the Lord\"; the rules put the verb between the infinitive and its object (\"with knowing was filled full the Lord\")."
   literal:
@@ -4095,7 +4095,7 @@
     - ["that", 6]
     - ["day", [4, absorbed], 5]
     - ["the root", 7, 8]
-    - ["of Jesse", [9, unrendered], 10]
+    - ["of Iessai", [9, unrendered], 10]
     - ["and", 11]
     - ["the [one] standing up", 12, 13]
     - ["to rule", 14]
@@ -4131,18 +4131,18 @@
     - ["ever", 22]
     - ["be left", [23, leave, "καταλείπω"]]
     - ["by", [24, by]]
-    - ["the Assyrians", 25, [26, name, "Ἀσσύριος"]]
+    - ["the Assyrioi", 25, [26, name, "Ἀσσύριος"]]
     - ["and", 27]
     - ["from", 28]
-    - ["Egypt", 29]
+    - ["Aigyptos", 29]
     - ["and", 30]
     - ["from", 31]
     - ["Babylonia", [32, name, "Βαβυλωνία"]]
     - ["and", 33]
-    - ["Ethiopia", [34, name, "Αἰθιοπία"]]
+    - ["Aithiopia", [34, name, "Αἰθιοπία"]]
     - ["and", 35]
     - ["from", 36]
-    - ["Elamites", [37, name, "Αἰλαμίτης"]]
+    - ["Ailamitai", [37, name, "Αἰλαμίτης"]]
     - ["and", 38]
     - ["from", 39]
     - ["sun", 40]
@@ -4217,7 +4217,7 @@
     - ["through", 12]
     - ["many", 13]
     - ["generations,", 14]
-    - ["Arabians", 19]
+    - ["Arabes", 19]
     - ["nor at all will go through", [15, nor], [16, at-all], [17, go-through, "διέρχομαι"]]
     - ["her,", 18]
     - ["not even", 20]
@@ -4471,7 +4471,7 @@
     - ["says", 2]
     - ["to my", 8]
     - ["anointed", [6, absorbed], 7]
-    - ["to Cyrus,", [9, name, "Κῦρος"]]
+    - ["to Kyros,", [9, name, "Κῦρος"]]
     - ["of whom", [10, which, "ὅς"]]
     - ["I held", [11, hold, "κρατέω"]]
     - ["the right,", 12, 13]
@@ -4625,7 +4625,7 @@
     - ["bondman", [11, bondman, "δοῦλος"]]
     - ["to himself", 12]
     - ["to gather", [13, infinitive], 14]
-    - ["Jacob", [15, unrendered], 16]
+    - ["Iakob", [15, unrendered], 16]
     - ["to", [17, to]]
     - ["him", 18]
     - ["and", 19]
@@ -4728,7 +4728,7 @@
     - ["and", 29]
     - ["laying hold", [30, lay-hold, "ἀντιλαμβάνω"]]
     - ["of strength", 31]
-    - ["of Jacob.", 32]
+    - ["of Iakob.", 32]
 # Isaiah 14-19
 - word: "isa.14.3#2"
   subject: "it"
@@ -4919,13 +4919,13 @@
   literal:
     - ["and", 1]
     - ["the trees", 2, 3]
-    - ["of Lebanon", [4, unrendered], [5, name, "Λίβανος"]]
+    - ["of Libanos", [4, unrendered], [5, name, "Λίβανος"]]
     - ["were gladdened", [6, gladden, "εὐφραίνω"]]
     - ["upon", 7]
     - ["you", 8]
     - ["and", 9]
     - ["the cedar", 10, [11, cedar, "κέδρος"]]
-    - ["of Lebanon,", [12, unrendered], [13, name, "Λίβανος"]]
+    - ["of Libanos,", [12, unrendered], [13, name, "Λίβανος"]]
     - ["From", 14]
     - ["which", 15]
     - ["you", 16]
@@ -4982,19 +4982,19 @@
   why: "ἕως Ἰάσσα ἠκούσθη ἡ φωνὴ αὐτῶν: ἕως is the preposition \"until (as far as) Jahaz\"; the rules read it as a conjunction and left the subject behind, \"until Jahaz was heard their voice\" (Jahaz heard)."
   literal:
     - ["That", 1]
-    - ["Heshbon", [3, name, "Ἑσεβών"]]
+    - ["Hesebon", [3, name, "Ἑσεβών"]]
     - ["and", 4]
-    - ["Elealeh", [5, name, "Ἐλεαλή"]]
+    - ["Eleale", [5, name, "Ἐλεαλή"]]
     - ["have shouted,", 2]
     - ["their", 11]
     - ["voice", [9, absorbed], 10]
     - ["was heard", 8]
     - ["until", 6]
-    - ["Jahaz;", [7, name, "Ἰάσσα"]]
+    - ["Iassa;", [7, name, "Ἰάσσα"]]
     - ["because of", [12, because-of]]
     - ["this", 13]
     - ["the loin", 14, [15, loin, "ὀσφῦς"]]
-    - ["of Moabitess", [16, unrendered], [17, name, "Μωαβῖτις"]]
+    - ["of Moabitis", [16, unrendered], [17, name, "Μωαβῖτις"]]
     - ["cries out,", [18, cry-out, "βοάω"]]
     - ["her", 21]
     - ["soul", [19, absorbed], 20]
@@ -5010,7 +5010,7 @@
     - ["I will bring on", [6, bring-on, "ἐπάγω"]]
     - ["upon", 8]
     - ["the ravine", 9, [10, ravine, "φάραγξ"]]
-    - ["Arabians", [11, name, "Ἄραψ"]]
+    - ["Arabes", [11, name, "Ἄραψ"]]
     - ["and", 12]
     - ["they will take", 13]
     - ["it.", 14]
@@ -5186,7 +5186,7 @@
     - ["did", 2]
     - ["faithful", 5]
     - ["city", 4]
-    - ["Zion", [6, name, "Σειών"]]
+    - ["Seion", [6, name, "Σειών"]]
     - ["come to be", {cont: 2}]
     - ["harlot,", 3]
     - ["full", 7]
@@ -5230,10 +5230,10 @@
   why: "ἀνεῖται Ἰερουσαλὴμ καὶ ἡ Ἰουδαία συμπέπτωκεν: two clauses, Jerusalem has been abandoned and Judea has fallen together; the rules joined both names as the subject of the first verb and gave the second \"he/she/it\"."
   literal:
     - ["That", 1]
-    - ["Jerusalem", [3, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [3, name, "Ἰερουσαλήμ"]]
     - ["has been abandoned,", [2, abandon, "ἀνίημι"]]
     - ["and", 4]
-    - ["Judea", [5, unrendered], 6]
+    - ["Ioudaia", [5, unrendered], 6]
     - ["has fallen together,", [7, fall-together, "συμπίπτω"]]
     - ["and", 8]
     - ["their", 11]
@@ -5360,7 +5360,7 @@
     - ["you will be called", 13]
     - ["City", 14]
     - ["of [the] Lord,", 15]
-    - ["Zion", [16, name, "Σειών"]]
+    - ["Seion", [16, name, "Σειών"]]
     - ["of [the] holy [one]", 17]
     - ["of Israel.", 18]
 - verse: "isa.62.7"
@@ -5374,7 +5374,7 @@
     - ["he/she/it rectify,", [7, rectify, "διορθόω"]]
     - ["and", 8]
     - ["make", 9]
-    - ["Jerusalem", [10, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [10, name, "Ἰερουσαλήμ"]]
     - ["pride", [11, pride, "ἀγαυρίαμα"]]
     - ["upon", 12]
     - ["the earth.", 13, 14]
@@ -5490,7 +5490,7 @@
     - ["waited", 4]
     - ["and", 5]
     - ["ships", 6]
-    - ["of Tarshish", [7, name, "Θαρσίς"]]
+    - ["of Tharsis", [7, name, "Θαρσίς"]]
     - ["in", 8]
     - ["first,", 9]
     - ["to bring", 10]

@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Samuel", 3]
+    - ["Samouel", 3]
     - ["died,", 2]
     - ["and", 4]
     - ["all", [6, all]]
@@ -24,15 +24,15 @@
     - ["his", 16]
     - ["house", 15]
     - ["in", 17]
-    - ["Ramathaim.", [18, name, "Ἁρμαθάιμ"]]
+    - ["Harmathaim.", [18, name, "Ἁρμαθάιμ"]]
     - ["And", 19]
-    - ["David", 21]
+    - ["Dauid", 21]
     - ["stood up", 20]
     - ["and", 22]
     - ["went down", 23]
     - ["into", 24]
     - ["the wilderness", 25, 26]
-    - ["of Maon.", [27, name, "Μαάν"]]
+    - ["of Maan.", [27, name, "Μαάν"]]
 
 - verse: 2
   status: draft
@@ -42,12 +42,12 @@
     - ["was", 2]
     - ["human", 3]
     - ["in", 4]
-    - ["Maon,", [5, unrendered], [6, name, "Μαάν"]]
+    - ["Maan,", [5, unrendered], [6, name, "Μαάν"]]
     - ["and", 7]
     - ["his", 10]
     - ["flocks", [8, absorbed], [9, flock, "ποίμνιον"]]
     - ["in", 11]
-    - ["Carmel;", [12, unrendered], [13, name, "Κάρμηλος"]]
+    - ["Karmelos;", [12, unrendered], [13, name, "Κάρμηλος"]]
     - ["and", 14]
     - ["the human", 15, 16]
     - ["[was]"]
@@ -68,7 +68,7 @@
     - ["his", 33]
     - ["flock", [31, absorbed], 32]
     - ["in", 34]
-    - ["Carmel.", [35, unrendered], [36, name, "Κάρμηλος"]]
+    - ["Karmelos.", [35, unrendered], [36, name, "Κάρμηλος"]]
 
 - verse: 3
   status: draft
@@ -82,7 +82,7 @@
     - ["to his", 10]
     - ["woman", [8, absorbed], 9]
     - ["[was]"]
-    - ["Abigail;", [11, name, "Ἀβειγαία"]]
+    - ["Abeigaia;", [11, name, "Ἀβειγαία"]]
     - ["and", 12]
     - ["his", 15]
     - ["woman", [13, absorbed], 14]
@@ -110,13 +110,13 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["heard", 2]
     - ["in", 4]
     - ["the wilderness", 5, 6]
     - ["that", 7]
     - ["Nabal", [9, name, "Ναβάλ"]]
-    - ["the Carmelite", 10, [11, name, "Καρμήλιος"]]
+    - ["the Karmelios", 10, [11, name, "Καρμήλιος"]]
     - ["shears", [8, shear, "κείρω"]]
     - ["his", 14]
     - ["flock;", [12, absorbed], 13]
@@ -125,7 +125,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["David", 2]
+    - ["Dauid", 2]
     - ["sent", 3]
     - ["ten", 4]
     - ["lads,", [5, lad, "παιδάριον"]]
@@ -134,7 +134,7 @@
     - ["to the lads,", 8, 9]
     - ["Go up", 10]
     - ["into", 11]
-    - ["Carmel", [12, name, "Κάρμηλος"]]
+    - ["Karmelos", [12, name, "Κάρμηλος"]]
     - ["and", 13]
     - ["go away", [14, go-away, "ἀπέρχομαι"]]
     - ["to", [15, to]]
@@ -199,7 +199,7 @@
     - ["they", 32]
     - ["being", 31]
     - ["in", 33]
-    - ["Carmel.", [34, name, "Κάρμηλος"]]
+    - ["Karmelos.", [34, name, "Κάρμηλος"]]
 
 - verse: 8
   status: draft
@@ -233,7 +233,7 @@
     - ["find", 26]
     - ["to your", 32]
     - ["son", [30, absorbed], 31]
-    - ["to David.", [33, unrendered], 34]
+    - ["to Dauid.", [33, unrendered], 34]
 
 - verse: 9
   status: draft
@@ -253,7 +253,7 @@
     - ["utterances", [14, absorbed], 15]
     - ["in", 17]
     - ["the name", 18, 19]
-    - ["of David;", 20]
+    - ["of Dauid;", 20]
     - ["and", 21]
     - ["he/she/it leaped up", [22, leap-up, "ἀναπηδάω"]]
 
@@ -264,17 +264,17 @@
     - ["Nabal", [3, name, "Ναβάλ"]]
     - ["answered", 2]
     - ["to the servants", 4, 5]
-    - ["of David", 6]
+    - ["of Dauid", 6]
     - ["and", 7]
     - ["said,", 8]
     - ["Who", 9]
     - ["[is]"]
-    - ["David", [10, unrendered], 11]
+    - ["Dauid", [10, unrendered], 11]
     - ["and", 12]
     - ["who", 13]
     - ["[is]"]
     - ["the son", 14, 15]
-    - ["of Jesse?", 16]
+    - ["of Iessai?", 16]
     - ["Today", 17]
     - ["multiplied", [18, multiply, "πληθύνω"]]
     - ["the bondmen", 20, [21, bondman, "δοῦλος"]]
@@ -318,7 +318,7 @@
   literal:
     - ["And", 1]
     - ["the lads", 3, [4, lad, "παιδάριον"]]
-    - ["of David", 5]
+    - ["of Dauid", 5]
     - ["turned back", 2]
     - ["into", 6]
     - ["their", 8]
@@ -329,7 +329,7 @@
     - ["came", 12]
     - ["and", 13]
     - ["declared", 14]
-    - ["to David", [15, unrendered], 16]
+    - ["to Dauid", [15, unrendered], 16]
     - ["according to", 17]
     - ["these", 20]
     - ["utterances.", [18, absorbed], 19]
@@ -338,7 +338,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["said", 2]
     - ["to his", 6]
     - ["men,", [4, absorbed], 5]
@@ -349,7 +349,7 @@
     - ["and", 12]
     - ["they went up", 13]
     - ["behind", 14]
-    - ["David", 15]
+    - ["Dauid", 15]
     - ["as", 16]
     - ["four hundred", [17, four-hundred, "τετρακόσιοι"]]
     - ["men,", 18]
@@ -363,7 +363,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["to Abigail", [2, unrendered], [3, name, "Ἀβειγαία"]]
+    - ["to Abeigaia", [2, unrendered], [3, name, "Ἀβειγαία"]]
     - ["woman", 4]
     - ["of Nabal", [5, name, "Ναβάλ"]]
     - ["reported", 6]
@@ -371,7 +371,7 @@
     - ["of the lads", 8, [9, lad, "παιδάριον"]]
     - ["saying,", 10]
     - ["Behold", [11, behold]]
-    - ["David", 12]
+    - ["Dauid", 12]
     - ["sent", 13]
     - ["angels", 14]
     - ["out of", 15]
@@ -469,7 +469,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Abigail", [3, name, "Ἀβειγαία"]]
+    - ["Abeigaia", [3, name, "Ἀβειγαία"]]
     - ["hastened", [2, hasten, "σπεύδω"]]
     - ["and", 4]
     - ["took", 5]
@@ -536,7 +536,7 @@
     - ["of the mountain,", 12, 13]
     - ["and", 14]
     - ["behold", [15, behold]]
-    - ["David", 16]
+    - ["Dauid", 16]
     - ["and", 17]
     - ["his", 20]
     - ["men", [18, absorbed], 19]
@@ -552,7 +552,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 2]
+    - ["Dauid", 2]
     - ["said,", 3]
     - ["Perhaps", 4]
     - ["into", 5]
@@ -583,7 +583,7 @@
     - ["may", 2]
     - ["God", [3, unrendered], 4]
     - ["make", {cont: 2}]
-    - ["to David", [5, unrendered], 6]
+    - ["to Dauid", [5, unrendered], 6]
     - ["and", 7]
     - ["these", 8]
     - ["may he/she/it add,", [9, add, "προστίθημι"]]
@@ -602,9 +602,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Abigail", [3, name, "Ἀβειγαία"]]
+    - ["Abeigaia", [3, name, "Ἀβειγαία"]]
     - ["saw", 2]
-    - ["David,", [4, unrendered], 5]
+    - ["Dauid,", [4, unrendered], 5]
     - ["and", 6]
     - ["hastened", [7, hasten, "σπεύδω"]]
     - ["and", 8]
@@ -614,7 +614,7 @@
     - ["and", 13]
     - ["fell", 14]
     - ["in sight of", 15]
-    - ["David", 16]
+    - ["Dauid", 16]
     - ["upon", 17]
     - ["her/its", 19]
     - ["face,", 18]
@@ -880,9 +880,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["said", 2]
-    - ["to Abigail,", [4, unrendered], [5, name, "Ἀβειγαία"]]
+    - ["to Abeigaia,", [4, unrendered], [5, name, "Ἀβειγαία"]]
     - ["Blessed", 6]
     - ["the Lord God", 7, 8, 9]
     - ["of Israel", 10]
@@ -958,7 +958,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["took", 2]
     - ["out of", 4]
     - ["her", 6]
@@ -989,7 +989,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Abigail", [3, name, "Ἀβειγαία"]]
+    - ["Abeigaia", [3, name, "Ἀβειγαία"]]
     - ["arrived", [2, arrive, "παραγίνομαι"]]
     - ["to", [4, to]]
     - ["Nabal;", [5, name, "Ναβάλ"]]
@@ -1068,7 +1068,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["heard", 2]
     - ["and", 4]
     - ["said,", 5]
@@ -1100,12 +1100,12 @@
     - ["his", 34]
     - ["head.", 33]
     - ["And", 35]
-    - ["David", 37]
+    - ["Dauid", 37]
     - ["sent", 36]
     - ["and", 38]
     - ["spoke", 39]
     - ["concerning", 40]
-    - ["Abigail", [41, name, "Ἀβειγαία"]]
+    - ["Abeigaia", [41, name, "Ἀβειγαία"]]
     - ["to take", 42]
     - ["her", 43]
     - ["to himself", 44]
@@ -1117,17 +1117,17 @@
   literal:
     - ["And", 1]
     - ["the servants", 3, [4, servant, "παῖς"]]
-    - ["of David", 5]
+    - ["of Dauid", 5]
     - ["came", 2]
     - ["to", [6, to]]
-    - ["Abigail", [7, name, "Ἀβειγαία"]]
+    - ["Abeigaia", [7, name, "Ἀβειγαία"]]
     - ["into", 8]
-    - ["Carmel", [9, name, "Κάρμηλος"]]
+    - ["Karmelos", [9, name, "Κάρμηλος"]]
     - ["and", 10]
     - ["spoke", 11]
     - ["to her", 12]
     - ["saying,", 13]
-    - ["David", 14]
+    - ["Dauid", 14]
     - ["sent", 15]
     - ["us", 16]
     - ["to", [17, to]]
@@ -1165,7 +1165,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Abigail", [3, name, "Ἀβειγαία"]]
+    - ["Abeigaia", [3, name, "Ἀβειγαία"]]
     - ["stood up", 2]
     - ["and", 4]
     - ["mounted", [5, mount, "ἐπιβαίνω"]]
@@ -1180,7 +1180,7 @@
     - ["he/she/it went", 15]
     - ["behind", 16]
     - ["the servants", 17, 18]
-    - ["of David,", 19]
+    - ["of Dauid,", 19]
     - ["and", 20]
     - ["he/she/it comes to be", 21]
     - ["to him", 22]
@@ -1191,8 +1191,8 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Ahinoam", [2, unrendered], [3, name, "Ἀχεινόομ"]]
-    - ["David", 5]
+    - ["Acheinoom", [2, unrendered], [3, name, "Ἀχεινόομ"]]
+    - ["Dauid", 5]
     - ["took", 4]
     - ["out of", 6]
     - ["Israel,", 7]
@@ -1206,15 +1206,15 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Saul", 2]
+    - ["Saoul", 2]
     - ["gave", 3]
-    - ["Michal", [4, name, "Μελχόλ"]]
+    - ["Melchol", [4, name, "Μελχόλ"]]
     - ["his", 7]
     - ["daughter", [5, absorbed], 6]
     - ["the woman", 8, 9]
-    - ["of David", 10]
-    - ["to Palti", [11, unrendered], [12, name, "Φαλτεί"]]
+    - ["of Dauid", 10]
+    - ["to Phaltei", [11, unrendered], [12, name, "Φαλτεί"]]
     - ["son", 13]
     - ["of Ameis", [14, name, "Ἀμείς"]]
     - ["to the [one] out of", 15, 16]
-    - ["Romma.", [17, name, "Ῥομμά"]]
+    - ["Rhomma.", [17, name, "Ῥομμά"]]

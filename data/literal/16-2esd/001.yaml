@@ -11,18 +11,18 @@
     - ["in", 2]
     - ["the first", 3, 4]
     - ["year", 5]
-    - ["of Cyrus", [6, name, "Κῦρος"]]
+    - ["of Kyros", [6, name, "Κῦρος"]]
     - ["the king", 7, 8]
-    - ["of Persians,", [9, name, "Πέρσης"]]
+    - ["of Persai,", [9, name, "Πέρσης"]]
     - ["of being finished", [10, infinitive], 11]
     - ["from", 12]
     - ["mouth", 13]
-    - ["of Jeremiah,", 14]
+    - ["of Ieremias,", 14]
     - ["he/she/it awoke", [15, awake, "ἐξεγείρω"]]
     - ["the spirit", 16, 17]
-    - ["of Cyrus", [18, name, "Κῦρος"]]
+    - ["of Kyros", [18, name, "Κῦρος"]]
     - ["king", 19]
-    - ["of Persians,", [20, name, "Πέρσης"]]
+    - ["of Persai,", [20, name, "Πέρσης"]]
     - ["and", 21]
     - ["charged", 22]
     - ["voice", 23]
@@ -40,9 +40,9 @@
   status: draft
   literal:
     - ["So", 1]
-    - ["Cyrus", [3, name, "Κῦρος"]]
+    - ["Kyros", [3, name, "Κῦρος"]]
     - ["king", 4]
-    - ["of Persians", [5, name, "Πέρσης"]]
+    - ["of Persai", [5, name, "Πέρσης"]]
     - ["said,", 2]
     - ["All", 6]
     - ["the kingdoms", 7, 8]
@@ -60,9 +60,9 @@
     - ["to him/it", 22]
     - ["house", 23]
     - ["in", 24]
-    - ["Jerusalem", [25, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [25, name, "Ἰερουσαλήμ"]]
     - ["the [one] in", 26, 27]
-    - ["Judah.", 28]
+    - ["Ioudas.", 28]
 
 - verse: 3
   status: draft
@@ -83,7 +83,7 @@
     - ["and", 16]
     - ["will go up", 17]
     - ["into", 18]
-    - ["Jerusalem.", [19, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem.", [19, name, "Ἰερουσαλήμ"]]
 
 - verse: 4
   status: draft
@@ -118,7 +118,7 @@
     - ["house", 32]
     - ["of God", [33, unrendered], 34]
     - ["in", [35, attributive], 36]
-    - ["Jerusalem.", [37, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem.", [37, name, "Ἰερουσαλήμ"]]
 
 - verse: 5
   status: draft
@@ -126,13 +126,13 @@
     - ["And", 1]
     - ["rulers", 3]
     - ["of the families", 4, [5, family, "πατριά"]]
-    - ["to Judah", [6, unrendered], 7]
+    - ["to Ioudas", [6, unrendered], 7]
     - ["and", 8]
-    - ["Benjamin", 9]
+    - ["Beniamin", 9]
     - ["and", 10]
     - ["the priests", 11, 12]
     - ["and", 13]
-    - ["the Levites", 14, [15, name, "Λευίτης"]]
+    - ["the Leuitai", 14, [15, name, "Λευίτης"]]
     - ["stood up,", 2]
     - ["of all", 16]
     - ["whom", 17]
@@ -144,7 +144,7 @@
     - ["to build", 26]
     - ["the house", 27, 28]
     - ["in", [29, attributive], 30]
-    - ["Jerusalem.", [31, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem.", [31, name, "Ἰερουσαλήμ"]]
 
 - verse: 6
   status: draft
@@ -178,15 +178,15 @@
   literal:
     - ["And", 1]
     - ["the king", 2, 3]
-    - ["Cyrus", [4, name, "Κῦρος"]]
+    - ["Kyros", [4, name, "Κῦρος"]]
     - ["brought forth", 5]
     - ["the gears", 6, 7]
     - ["of house,", 8]
     - ["which", 9]
-    - ["Nebuchadnezzar", [11, name, "Ναβουχοδονοσόρ"]]
+    - ["Nabouchodonosor", [11, name, "Ναβουχοδονοσόρ"]]
     - ["took", 10]
     - ["from", 12]
-    - ["Jerusalem", [13, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [13, name, "Ἰερουσαλήμ"]]
     - ["and", 14]
     - ["gave", 15]
     - ["them", 16]
@@ -199,22 +199,22 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Cyrus", [4, name, "Κῦρος"]]
+    - ["Kyros", [4, name, "Κῦρος"]]
     - ["king", 5]
-    - ["of Persians", [6, name, "Πέρσης"]]
+    - ["of Persai", [6, name, "Πέρσης"]]
     - ["brought", 2]
     - ["them", 3]
     - ["forth", {cont: 2}]
     - ["upon", 7]
     - ["hand", 8]
-    - ["of Mithredath", [9, name, "Μιθραδάτης"]]
-    - ["Tasbarene,", [10, name, "Τασβαρηνός"]]
+    - ["of Mithradates", [9, name, "Μιθραδάτης"]]
+    - ["Tasbarenos,", [10, name, "Τασβαρηνός"]]
     - ["and", 11]
     - ["numbered", [12, number, "ἀριθμέω"]]
     - ["them", 13]
-    - ["to Sheshbazzar", [14, unrendered], [15, name, "Σαβανασάρ"]]
+    - ["to Sabanasar", [14, unrendered], [15, name, "Σαβανασάρ"]]
     - ["ruler", 16]
-    - ["of Judah.", [17, unrendered], 18]
+    - ["of Ioudas.", [17, unrendered], 18]
 
 - verse: 9
   status: draft
@@ -267,4 +267,4 @@
     - ["out of", 18]
     - ["Babylon", 19]
     - ["into", 20]
-    - ["Jerusalem.", [21, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem.", [21, name, "Ἰερουσαλήμ"]]

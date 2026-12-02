@@ -41,7 +41,7 @@ describe("the plain-text English, /data/gsb.txt", () => {
       /\tNehemiah 1:1$/
     );
     expect(lines.find((l) => l.startsWith("Psalms 3:1\t"))).toMatch(
-      /^Psalms 3:1\tPsalm to David[^\t]*\t$/
+      /^Psalms 3:1\tPsalm to Dauid[^\t]*\t$/
     );
   });
 

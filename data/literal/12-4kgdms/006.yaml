@@ -12,7 +12,7 @@
     - ["of the prophets", 5, 6]
     - ["said", 2]
     - ["to", [7, to]]
-    - ["Elisha,", [8, name, "Ἐλισαῖος"]]
+    - ["Elisaios,", [8, name, "Ἐλισαῖος"]]
     - ["Behold", [9, behold]]
     - ["indeed", 10]
     - ["the place", 11, 12]
@@ -33,7 +33,7 @@
     - ["let us go", [1, go, "πορεύομαι"]]
     - ["indeed", 2]
     - ["until", 3]
-    - ["Jordan", [4, unrendered], 5]
+    - ["Iordanes", [4, unrendered], 5]
     - ["and", 6]
     - ["we take", 7]
     - ["from there", 8]
@@ -77,7 +77,7 @@
     - ["and", 5]
     - ["they came", 6]
     - ["into", 7]
-    - ["Jordan", [8, unrendered], 9]
+    - ["Iordanes", [8, unrendered], 9]
     - ["and", 10]
     - ["were cutting", [11, cut, "τέμνω"]]
     - ["the trees.", 12, 13]
@@ -167,7 +167,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elisha", [3, name, "Ἐλισαῖος"]]
+    - ["Elisaios", [3, name, "Ἐλισαῖος"]]
     - ["sent", 2]
     - ["to", [4, to]]
     - ["king", 5]
@@ -194,7 +194,7 @@
     - ["into", 6]
     - ["the place", 7, 8]
     - ["which", 9]
-    - ["Elisha", [12, name, "Ἐλισαῖος"]]
+    - ["Elisaios", [12, name, "Ἐλισαῖος"]]
     - ["said", 10]
     - ["to him/it,", 11]
     - ["and", 13]
@@ -245,7 +245,7 @@
     - ["lord", [8, master]]
     - ["king,", 10]
     - ["that", 11]
-    - ["Elisha", [12, name, "Ἐλισαῖος"]]
+    - ["Elisaios", [12, name, "Ἐλισαῖος"]]
     - ["the prophet", 13, 14]
     - ["in", [15, attributive], 16]
     - ["Israel", 17]
@@ -282,7 +282,7 @@
     - ["saying,", 14]
     - ["Behold", [15, behold]]
     - ["in", 16]
-    - ["Dothan.", [17, name, "Δωθάειμ"]]
+    - ["Dothaeim.", [17, name, "Δωθάειμ"]]
 
 - verse: 14
   status: draft
@@ -308,7 +308,7 @@
   literal:
     - ["And", 1]
     - ["the minister", 3, 4]
-    - ["of Elisha", [5, name, "Ἐλισαῖος"]]
+    - ["of Elisaios", [5, name, "Ἐλισαῖος"]]
     - ["rose early", [2, rise-early, "ὀρθρίζω"]]
     - ["to stand up", 6]
     - ["and", 7]
@@ -336,7 +336,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elisha", [3, name, "Ἐλισαῖος"]]
+    - ["Elisaios", [3, name, "Ἐλισαῖος"]]
     - ["said,", 2]
     - ["Do not fear,", 4, 5]
     - ["that", 6]
@@ -352,7 +352,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elisha", [3, name, "Ἐλισαῖος"]]
+    - ["Elisaios", [3, name, "Ἐλισαῖος"]]
     - ["prayed", [2, pray, "προσεύχομαι"]]
     - ["and", 4]
     - ["said,", 5]
@@ -379,7 +379,7 @@
     - ["chariot", 29]
     - ["of fire", 30]
     - ["all around", [31, all-around, "περικύκλῳ"]]
-    - ["Elisha.", [32, name, "Ἐλισαῖος"]]
+    - ["Elisaios.", [32, name, "Ἐλισαῖος"]]
 
 - verse: 18
   status: draft
@@ -406,13 +406,13 @@
     - ["with blindness", [20, blindness, "ἀορασία"]]
     - ["according to", 21]
     - ["the utterance", 22, 23]
-    - ["of Elisha.", [24, name, "Ἐλισαῖος"]]
+    - ["of Elisaios.", [24, name, "Ἐλισαῖος"]]
 
 - verse: 19
   status: draft
   literal:
     - ["And", 1]
-    - ["Elisha", [5, name, "Ἐλισαῖος"]]
+    - ["Elisaios", [5, name, "Ἐλισαῖος"]]
     - ["said", 2]
     - ["to", [3, to]]
     - ["them,", 4]
@@ -438,7 +438,7 @@
     - ["them", 27]
     - ["away", {cont: 26}]
     - ["to", [28, to]]
-    - ["Samaria.", 29]
+    - ["Samareia.", 29]
 
 - verse: 20
   status: draft
@@ -448,9 +448,9 @@
     - ["as", 3]
     - ["they went in", 4]
     - ["into", 5]
-    - ["Samaria,", 6]
+    - ["Samareia,", 6]
     - ["and", 7]
-    - ["Elisha", [9, name, "Ἐλισαῖος"]]
+    - ["Elisaios", [9, name, "Ἐλισαῖος"]]
     - ["said,", 8]
     - ["Open", 10]
     - ["indeed,", 11]
@@ -469,7 +469,7 @@
     - ["behold", [26, behold]]
     - ["they were", 27]
     - ["in [the] midst", 28, [29, midst]]
-    - ["of Samaria.", 30]
+    - ["of Samareia.", 30]
 
 - verse: 21
   status: draft
@@ -557,7 +557,7 @@
     - ["these", 4]
     - ["and", 5]
     - ["son", 7]
-    - ["of Hadad", [8, name, "Ἁδέρ"]]
+    - ["of Hader", [8, name, "Ἁδέρ"]]
     - ["king", 9]
     - ["of Syria", 10]
     - ["massed", [6, mass, "ἀθροίζω"]]
@@ -568,7 +568,7 @@
     - ["went up,", 16]
     - ["and", 17]
     - ["they sat around", [18, sit-around, "περικαθίζω"]]
-    - ["Samaria.", 19]
+    - ["Samareia.", 19]
 
 - verse: 25
   status: draft
@@ -578,7 +578,7 @@
     - ["famine", 3]
     - ["came to be", 2]
     - ["in", 5]
-    - ["Samaria,", 6]
+    - ["Samareia,", 6]
     - ["and", 7]
     - ["behold", [8, behold]]
     - ["they were sitting about", [9, sit-about, "περικάθημαι"]]
@@ -741,7 +741,7 @@
     - ["may he/she/it add,", [10, add, "προστίθημι"]]
     - ["if", 11]
     - ["the head", 13, 14]
-    - ["of Elisha", [15, name, "Ἐλισαῖος"]]
+    - ["of Elisaios", [15, name, "Ἐλισαῖος"]]
     - ["will stand", [12, stand, "ἵστημι"]]
     - ["upon", 16]
     - ["him", 17]
@@ -751,7 +751,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elisha", [2, name, "Ἐλισαῖος"]]
+    - ["Elisaios", [2, name, "Ἐλισαῖος"]]
     - ["was seated", 3]
     - ["in", 4]
     - ["his", 7]

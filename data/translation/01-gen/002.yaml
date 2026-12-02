@@ -230,7 +230,7 @@
         - ["[a]"]
         - ["paradise", 6]
         - ["in", 7]
-        - ["Eden", [8, name, "Ἐδέμ"]]
+        - ["Edem", [8, name, "Ἐδέμ"]]
         - ["toward", [9, toward]]
         - ["[the]"]
         - ["east,", [10, east, "ἀνατολή"]]
@@ -241,10 +241,10 @@
         - ["the human", [14, the], 15]
         - ["whom", 16]
         - ["he formed.", [17, form, "πλάσσω"]]
-  readable: "And the Lord God planted a paradise in Eden toward the east, and he put there the man whom he had formed."
+  readable: "And the Lord God planted a paradise in Edem toward the east, and he put there the man whom he had formed."
   notes:
     - word: 8
-      note: "Ἐδέμ: the traditional English \"Eden\"; the Greek spells the name with final μ. In 3:23-24 the Septuagint translates the name instead (τρυφή, \"delight\")."
+      note: "Ἐδέμ: rendered from the Greek, Edem (#182). In 3:23-24 the Septuagint translates the name instead (τρυφή, \"delight\")."
     - word: 10
       note: "κατὰ ἀνατολάς is plural, literally \"toward [the] risings\" (of the sun), an idiom for \"eastward\". The literal layer gives \"[the] east\"."
 
@@ -303,7 +303,7 @@
         - ["river", 1]
         - ["is going out", 3]
         - ["out of", 4]
-        - ["Eden", [5, name, "Ἐδέμ"]]
+        - ["Edem", [5, name, "Ἐδέμ"]]
         - ["to water", [6, water, "ποτίζω"]]
         - ["the paradise;", [7, the], 8]
     - clause:
@@ -312,7 +312,7 @@
         - ["into", [11, into]]
         - ["four", 12]
         - ["beginnings.", [13, beginning]]
-  readable: "But a river goes out of Eden to water the paradise; from there it is divided into four sources."
+  readable: "But a river goes out of Edem to water the paradise; from there it is divided into four sources."
   notes:
     - "**Quoted in the NT.** Revelation 22:1-2 echoes this verse: a river of water of life ἐκπορευόμενον, \"going out\", from the throne of God and of the Lamb, with the tree of life beside it. Same verb, same English."
     - word: 3
@@ -328,7 +328,7 @@
         - ["name", 1]
         - ["for the one", [2, the], 3]
         - ["[is]"]
-        - ["Pishon;", [4, name, "Φεισών"]]
+        - ["Pheison;", [4, name, "Φεισών"]]
     - clause:
         - ["this", 5]
         - ["[is]"]
@@ -338,15 +338,15 @@
         - ["all", [8, all]]
         - ["the land", [9, the], [10, land]]
         - ["[of]"]
-        - ["Havilah,", [11, name, "Εὑειλάτ"]]
+        - ["Heueilat,", [11, name, "Εὑειλάτ"]]
         - ["there", 12]
         - ["where", [13, where, "οὗ"]]
         - ["the gold", [15, the], 16]
         - ["is;", 14]
-  readable: "The name of the one is Pishon; this is the one that encircles all the land of Havilah, there where the gold is;"
+  readable: "The name of the one is Pheison; this is the one that encircles all the land of Heueilat, there where the gold is;"
   notes:
     - word: 4
-      note: "Φεισών, Εὑειλάτ: the Greek spellings of the names, which we give in their traditional English forms, Pishon and Havilah."
+      note: "Φεισών, Εὑειλάτ: rendered from the Greek spellings, Pheison and Heueilat (#182)."
     - word: 5
       note: "οὗτος ὁ κυκλῶν, \"this [is] the [one] encircling\": the demonstrative is kept as \"this\", not \"it\"."
     - word: 13
@@ -383,7 +383,7 @@
         - ["name", 2]
         - ["for the second river", [3, the], 4, [5, attributive], 6]
         - ["[is]"]
-        - ["Gihon;", [7, name, "Γηών"]]
+        - ["Geon;", [7, name, "Γηών"]]
     - clause:
         - ["this", 8]
         - ["[is]"]
@@ -392,10 +392,10 @@
         - ["encircling", [10, encircle, "κυκλόω"]]
         - ["all", [11, all]]
         - ["the land", [12, the], [13, land]]
-        - ["of Ethiopia.", [14, name, "Αἰθιοπία"]]
-  readable: "And the name of the second river is Gihon; this is the one that encircles all the land of Ethiopia."
+        - ["of Aithiopia.", [14, name, "Αἰθιοπία"]]
+  readable: "And the name of the second river is Geon; this is the one that encircles all the land of Aithiopia."
   notes:
-    - "**Differs from the Hebrew.** The Greek says Αἰθιοπία, \"Ethiopia\", where the Hebrew has Cush; we translate the Greek name. (From the translator's knowledge of the Hebrew.)"
+    - "**Differs from the Hebrew.** The Greek says Αἰθιοπία, \"Aithiopia\", where the Hebrew has Cush; we translate the Greek name. (From the translator's knowledge of the Hebrew.)"
 
 - verse: 14
   status: draft
@@ -413,14 +413,14 @@
         - ["going", 9]
         - ["opposite", 10]
         - ["[the]"]
-        - ["Assyrians.", [11, name, "Ἀσσύριος"]]
+        - ["Assyrioi.", [11, name, "Ἀσσύριος"]]
     - clause:
         - ["But", 13]
         - ["the fourth river,", [12, the], 14, [15, attributive], 16]
         - ["this", 17]
         - ["[is]"]
         - ["Euphrates.", [18, name, "Εὐφράτης"]]
-  readable: "And the third river is the Tigris; this is the one that goes opposite the Assyrians. And the fourth river, this is the Euphrates."
+  readable: "And the third river is the Tigris; this is the one that goes opposite the Assyrioi. And the fourth river, this is the Euphrates."
   notes:
     - "**Differs from the Hebrew.** The Greek gives the river its Greek name, Τίγρις, where the Hebrew has Hiddekel, and says it goes \"opposite [the] Assyrians\" where the Hebrew has \"east of Assyria\". (From the translator's knowledge of the Hebrew.)"
 

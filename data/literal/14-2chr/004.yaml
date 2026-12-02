@@ -239,7 +239,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Hiram", [3, name, "Χειράμ"]]
+    - ["Cheiram", [3, name, "Χειράμ"]]
     - ["made", 2]
     - ["the meat hooks", 4, [5, meat-hook, "κρεάγρα"]]
     - ["and", 6]
@@ -252,14 +252,14 @@
     - ["its", 18]
     - ["gears.", [16, absorbed], 17]
     - ["And", 19]
-    - ["Hiram", [21, name, "Χειράμ"]]
+    - ["Cheiram", [21, name, "Χειράμ"]]
     - ["completed", 20]
     - ["to make", 22]
     - ["all", 23]
     - ["the labor", 24, 25]
     - ["which", 26]
     - ["he/she/it made", 27]
-    - ["to Solomon", [28, name, "Σαλωμών"]]
+    - ["to Salomon", [28, name, "Σαλωμών"]]
     - ["the king", 29, 30]
     - ["in", 31]
     - ["house", 32]
@@ -357,12 +357,12 @@
     - ["their", 17]
     - ["gears", [15, absorbed], 16]
     - ["which", 18]
-    - ["Hiram", [20, name, "Χειράμ"]]
+    - ["Cheiram", [20, name, "Χειράμ"]]
     - ["made", 19]
     - ["and", 21]
     - ["brought up", 22]
     - ["to the king", 23, 24]
-    - ["Solomon", [25, name, "Σαλωμών"]]
+    - ["Salomon", [25, name, "Σαλωμών"]]
     - ["in", 26]
     - ["house", 27]
     - ["of [the] Lord", 28]
@@ -374,7 +374,7 @@
   literal:
     - ["In", 1]
     - ["the surrounding region", 2, 3]
-    - ["of Jordan", [4, unrendered], 5]
+    - ["of Iordanes", [4, unrendered], 5]
     - ["the king", 8, 9]
     - ["molded", [6, mold, "χωνεύω"]]
     - ["them", 7]
@@ -383,7 +383,7 @@
     - ["of the earth,", 13, 14]
     - ["in", 15]
     - ["house", 16]
-    - ["of Succoth", [17, name, "Σοκχώθ"]]
+    - ["of Sokchoth", [17, name, "Σοκχώθ"]]
     - ["and", 18]
     - ["Anamesirdathai.", [19, name, "Ἀναμεσιρδάθαι"]]
 
@@ -391,7 +391,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Solomon", [3, name, "Σαλωμών"]]
+    - ["Salomon", [3, name, "Σαλωμών"]]
     - ["made", 2]
     - ["all", 4]
     - ["these", 7]
@@ -408,7 +408,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Solomon", [3, name, "Σαλωμών"]]
+    - ["Salomon", [3, name, "Σαλωμών"]]
     - ["made", 2]
     - ["all", 4]
     - ["the gears", 5, 6]

@@ -7,45 +7,45 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Tahath"]
-      why: "(LXX, supplied.) Heman's ancestor, υἱοῦ Θάαθ (1 Chronicles 6:37), the Hebrew Tahath. Greek Θάαθ, indeclinable; the same name, traditional English Tahath."
+      gloss: ["Thaath"]
+      why: "Greek Θάαθ (1 Chronicles 6:37), transliterated by the #182 scheme: Thaath."
 
 - lemma: "Θααρησά"
   senses:
     - sense: name
-      gloss: ["Tel-harsha"]
-      why: "(LXX, supplied.) A place the unregistered families came up from (2 Esdras 2:59; Ἁρησά at 17:61). Greek Θααρησά, indeclinable, recognizably the Hebrew Tel-harsha; traditional English Tel-harsha."
+      gloss: ["Thaaresa"]
+      why: "Greek Θααρησά (2 Esdras 2:59), transliterated by the #182 scheme: Thaaresa."
 
 - lemma: "Θαβασών"
   senses:
     - sense: name
       gloss: ["Thabason"]
-      why: "(LXX, supplied.) A land on the census route, εἰς τὴν Θαβασὼν ἥ ἐστιν Ναδασαί (2 Kingdoms 24:6), where the Hebrew has the land of Tahtim-hodshi; the Greek gives a different name, so the English follows the Greek: Thabason. Indeclinable. For the owner."
+      why: "Greek Θαβασών (2 Kingdoms 24:6), transliterated by the #182 scheme: Thabason."
 
 - lemma: "Θαβώρ"
   senses:
     - sense: name
-      gloss: ["Tabor"]
-      why: "(LXX, supplied.) Tabor: ἕως τῆς δρυὸς Θαβώρ, \"until the oak of Tabor\" (1 Kingdoms 10:3). Greek Θαβώρ, indeclinable; traditional English Tabor."
+      gloss: ["Thabor"]
+      why: "Greek Θαβώρ (Joshua 19:34), transliterated by the #182 scheme: Thabor."
 
 - lemma: "Θάεν"
   senses:
     - sense: name
       person: true
-      gloss: ["Tahan"]
-      why: "(LXX, supplied.) Ephraim's line (1 Chronicles 7:25), the Hebrew Tahan. Greek Θάεν, indeclinable; the same name, traditional English Tahan. Τάναχ (Numbers 26:35) is a Tahan too."
+      gloss: ["Thaen"]
+      why: "Greek Θάεν (1 Chronicles 7:25), transliterated by the #182 scheme: Thaen."
 
 - lemma: "Θαεσθέν"
   senses:
     - sense: name
       gloss: ["Thaesthen"]
-      why: "(LXX, supplied.) υἱοὺς Ἔδεμ τοὺς ἐν Θαεσθέν (4 Kingdoms 19:12), where the Hebrew has Telassar; the Greek gives another name, so the English follows the Greek: Thaesthen. Indeclinable. For the owner."
+      why: "Greek Θαεσθέν (4 Kingdoms 19:12), transliterated by the #182 scheme: Thaesthen."
 
 - lemma: "Θαιγραμά"
   senses:
     - sense: name
-      gloss: ["Togarmah"]
-      why: "(LXX, supplied.) ἐξ οἴκου Θαιγραμά (Ezekiel 27:14), the Hebrew Beth-togarmah, its Beth- rendered by οἴκου \"house\". Indeclinable; the same name as Θεργαμά, Gomer's son (Genesis 10:3), in another spelling: traditional English Togarmah, shared with Θεργαμά."
+      gloss: ["Thaigrama"]
+      why: "Greek Θαιγραμά (Ezekiel 27:14), transliterated by the #182 scheme: Thaigrama."
 
 - lemma: "θαιηλαθά"
   senses:
@@ -57,33 +57,38 @@
   senses:
     - sense: name
       gloss: ["Thailam"]
-      why: "(LXX, supplied.) The place where David was when Abner's messengers came (2 Kingdoms 3:12 εἰς Θαιλὰμ οὗ ἦν παραχρῆμα). Greek Θαιλάμ, indeclinable. For the owner: where the Greek has this place-name the Hebrew has a different word (\"in his place\", on his behalf), so the English follows the Greek in a plain transliteration."
+      why: "Greek Θαιλάμ (2 Kingdoms 3:12), transliterated by the #182 scheme: Thailam."
 
 - lemma: "Θαιμάν"
   senses:
     - sense: name
-      gloss: ["Teman"]
-      why: "(LXX, supplied.) Genesis 25:3, a son of Jokshan the Greek adds, and 25:15, a son of Ishmael, where the Hebrew has Tema; elsewhere Θαιμάν is Teman (Genesis 36:11, 15). One Greek name, one English: Teman. Whether 25:15 should read Tema is a question for the owner."
+      gloss: ["Thaiman"]
+      why: "Greek Θαιμάν (Genesis 25:3), transliterated by the #182 scheme: Thaiman."
 
 - lemma: "Θαιμανίτης"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Temanite", "Temanites"]
-      why: "(LXX, supplied.) Ἐλειφὰς ὁ Θαιμανείτης (Job 4:1, Swete spells -είτης), a man of Teman (Θαιμάν). Traditional English Temanite, shared with Θαιμανός, another Greek form for the same people (Genesis 36:34, Job 6:19)."
+      plural: "Thaimanitai"
+      gloss: ["Thaimanites", "Thaimanitai"]
+      why: "Greek Θαιμανίτης (Job 4:1), transliterated by the #182 scheme: Thaimanites, plural Thaimanitai, the Greek plural."
 
 - lemma: "Θαιμανῖτις"
   senses:
     - sense: name
-      gloss: ["Temanite"]
-      why: "(LXX, supplied.) The feminine of the gentilic of Teman (Θαιμάν): ἐκ τῆς Θαιμανείτιδος χώρας (Job 42:17d), Swete's spelling, \"from the Temanite land\". The same English as Θαιμανός \"Temanite\": one name, one English (rule 8)."
+      gentilic: true
+      gloss: ["Thaimanitis"]
+      why: "Greek Θαιμανῖτις (Job 42:17d), transliterated by the #182 scheme: Thaimanitis."
 
 - lemma: "Θαιμανός"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Temanite", "Temanites"]
-      why: "(LXX, supplied.) One of the people of Teman (Θαιμάν): Genesis 36:34 γῆ Θεμανῶν, Swete's spelling, \"land of [the] Temanites\"; Job 2:11 Eliphaz the Temanite. Traditional English Temanite."
+      plural: "Thaimanoi"
+      gloss: ["Thaimanos", "Thaimanoi"]
+      why: "Greek Θαιμανός (Genesis 36:34), transliterated by the #182 scheme: Thaimanos, plural Thaimanoi, the Greek plural."
 
 - lemma: "θάλασσα"
   senses:
@@ -94,42 +99,42 @@
 - lemma: "Θαλαβείν"
   senses:
     - sense: name
-      gloss: ["Shaalbim"]
-      why: "(LXX, supplied.) A place where the Amorite began to dwell (Judges 1:35 ἐν τῷ Μυρσινῶνι καὶ ἐν Θαλαβείν), the Hebrew Shaalbim; the Greek spelling differs a little, so traditional English Shaalbim. Indeclinable."
+      gloss: ["Thalabein"]
+      why: "Greek Θαλαβείν (Judges 1:35), transliterated by the #182 scheme: Thalabein."
 
 - lemma: "Θαλγά"
   senses:
     - sense: name
-      gloss: ["Tidal"]
-      why: "(LXX, supplied.) \"King of nations\" (Genesis 14:1; spelled Θαλγάλ at 14:9), Greek Θαλγά for the Hebrew Tidal; traditional English Tidal, the same man in a Greek spelling."
+      gloss: ["Thalga"]
+      why: "Greek Θαλγά (Genesis 14:1), transliterated by the #182 scheme: Thalga."
 
 - lemma: "Θαλγαθφελλασάρ"
   senses:
     - sense: name
       person: true
-      gloss: ["Tiglath-pileser"]
-      why: "(LXX, supplied.) The king of Assyria (4 Kingdoms 16:7 πρὸς Θαλγαθφελλασὰρ βασιλέα Ἀσσυρίων); Swete also spells Ἀλγαθφελλασάρ (15:29) and Θαλγαλφελλασάρ (16:10), analyzed as this lemma. Indeclinable; traditional English Tiglath-pileser."
+      gloss: ["Thalgathphellasar"]
+      why: "Greek Θαλγαθφελλασάρ (4 Kingdoms 15:29), transliterated by the #182 scheme: Thalgathphellasar."
 
 - lemma: "Θάλεες"
   senses:
     - sense: name
       person: true
-      gloss: ["Telah"]
-      why: "(LXX, supplied.) Ephraim's line (1 Chronicles 7:25), the Hebrew Telah. Greek Θάλεες, indeclinable; the same name, traditional English Telah."
+      gloss: ["Thalees"]
+      why: "Greek Θάλεες (1 Chronicles 7:25), transliterated by the #182 scheme: Thalees."
 
 - lemma: "Θάλεθ"
   senses:
     - sense: name
       person: true
-      gloss: ["Peleth"]
-      why: "(LXX, supplied.) Jonathan's son, of Jerahmeel's line (1 Chronicles 2:33). Greek Θάλεθ, indeclinable, the Hebrew Peleth with θ for φ: read as the same name, traditional English Peleth (as Φάλεθ, Numbers 16:1, another man). For the owner."
+      gloss: ["Thaleth"]
+      why: "Greek Θάλεθ (1 Chronicles 2:33), transliterated by the #182 scheme: Thaleth."
 
 - lemma: "Θαλεί"
   senses:
     - sense: name
       person: true
-      gloss: ["Thali"]
-      why: "(LXX, supplied.) Of the sons of Bebai (2 Esdras 10:28, Ezra 10:28), where the Hebrew has Athlai. The Greek gives a different name, so the English follows the Greek: Thali (ει as i). Indeclinable. For the owner."
+      gloss: ["Thalei"]
+      why: "Greek Θαλεί (2 Esdras 10:28), transliterated by the #182 scheme: Thalei."
 - lemma: "θάλλω"
   senses:
     - sense: flourish
@@ -140,13 +145,13 @@
   senses:
     - sense: name
       gloss: ["Thalme"]
-      why: "(LXX, supplied.) A town of Manasseh (1 Chronicles 7:29), where the Hebrew has Taanach. Greek Θαλμή, indeclinable, not plainly the same name, so it is transliterated (ει as i): Thalme. For the owner."
+      why: "Greek Θαλμή (1 Chronicles 7:29), transliterated by the #182 scheme: Thalme."
 
 - lemma: "Θαλπιώθ"
   senses:
     - sense: name
       gloss: ["Thalpioth"]
-      why: "(LXX, supplied.) ὡς πύργος Δαυεὶδ ... ᾠκοδομημένος εἰς Θαλπιώθ (Song 4:4), where the Hebrew talpiyyot is a rare word English Bibles translate (armory, courses of stone). The Greek keeps it as a name, indeclinable, so it is transliterated, Thalpioth. For the owner."
+      why: "Greek Θαλπιώθ (Song of Songs 4:4), transliterated by the #182 scheme: Thalpioth."
 
 - lemma: "θάλπω"
   senses:
@@ -158,125 +163,126 @@
   senses:
     - sense: name
       gloss: ["Thalcha"]
-      why: "(LXX, supplied.) A town of Simeon (Joshua 19:7), a name the Hebrew list does not have at this place. The Greek is transliterated, Thalcha. Indeclinable. For the owner."
+      why: "Greek Θαλχά (Joshua 19:7), transliterated by the #182 scheme: Thalcha."
 
 - lemma: "Θαμααχά"
   senses:
     - sense: name
-      gloss: ["Beth-maacah"]
-      why: "(LXX, supplied.) A town Tiglath-pileser took, καὶ τὴν Ἀβὲλ καὶ τὴν Θαμααχά (4 Kingdoms 15:29), where the Hebrew has one name, Abel-beth-maacah. As with Βαιθμαχά (2 Kingdoms 20:14) each Greek name takes its part: Θαμααχά, the second part with its t-, Beth-maacah. Indeclinable. For the owner: perhaps transliterate, Thamaacha."
+      gloss: ["Thamaacha"]
+      why: "Greek Θαμααχά (4 Kingdoms 15:29), transliterated by the #182 scheme: Thamaacha."
 
 - lemma: "Θαμαθιά"
   senses:
     - sense: name
       person: true
       gloss: ["Thamathia"]
-      why: "(LXX, supplied.) Of the sons of Nebo (2 Esdras 10:43, Ezra 10:43), where the Hebrew has Mattithiah. The Greek gives a different name, so the English follows the Greek: Thamathia. Indeclinable. For the owner."
+      why: "Greek Θαμαθιά (2 Esdras 10:43), transliterated by the #182 scheme: Thamathia."
 
 - lemma: "Θαμάρ"
   senses:
     - sense: name
-      gloss: ["Tamar"]
-      why: "Tamar (Matthew 1:3; Genesis 38). In Genesis 14:7 Ἁσασὰν Θαμάρ, Hazazon-tamar, the place name's second word."
+      gloss: ["Thamar"]
+      why: "Greek Θαμάρ (Genesis 14:7), transliterated by the #182 scheme: Thamar."
 
 - lemma: "Θαμαρχάρης"
   senses:
     - sense: name
       gloss: ["Thamarchares"]
-      why: "(LXX, supplied.) The city Joshua asked for (Joshua 19:50), where the Hebrew has Timnath-serah (Timnath-heres, Judges 2:9). The Greek is not clearly the same name, so it is transliterated, Thamarchares. Indeclinable here. For the owner."
+      why: "Greek Θαμαρχάρης (Joshua 19:50), transliterated by the #182 scheme: Thamarchares."
 
 - lemma: "Θαμασί"
   senses:
     - sense: name
       gloss: ["Thamasi"]
-      why: "(LXX, supplied.) The town where a woman threw a piece of millstone on Abimelech, καὶ ἀπέθανεν ἐν Θαμασί (2 Kingdoms 11:21, 22), where the Hebrew has Thebez. The Greek gives a different name, so the English follows it (rule 8, as Μαθουσαλά). For the owner."
+      why: "Greek Θαμασί (2 Kingdoms 11:21), transliterated by the #182 scheme: Thamasi."
 
 - lemma: "Θαμμούζ"
   senses:
     - sense: name
-      gloss: ["Tammuz"]
-      why: "(LXX, supplied.) The god the women at the north gate of the Lord's house were mourning: γυναῖκες καθήμεναι θρηνοῦσαι τὸν Θαμμούζ (Ezekiel 8:14). Indeclinable; traditional English Tammuz."
+      gloss: ["Thammouz"]
+      why: "Greek Θαμμούζ (Ezekiel 8:14), transliterated by the #182 scheme: Thammouz."
 
 - lemma: "Θαμνά"
   senses:
     - sense: name
-      gloss: ["Timna"]
-      why: "(LXX, supplied.) Timna, the concubine of Eliphaz and sister of Lotan, and a chief of Esau (Genesis 36:12, 22, 40), traditional English Timna. The town Timnah (Genesis 38:12) is spelled the same in Greek; give it its own sense when met."
+      gloss: ["Thamna"]
+      why: "Greek Θαμνά (Genesis 36:12), transliterated by the #182 scheme: Thamna."
     - sense: timnah
-      gloss: ["Timnah"]
-      why: "(LXX, supplied.) The town in the hill country of Judah where Judah went up to shear his sheep (Genesis 38:12-14), Hebrew Timnah; the same Greek spelling as the woman Timna, a different name in Hebrew, so its own sense with the traditional English Timnah."
+      gloss: ["Thamna"]
+      why: "Greek Θαμνά (Genesis 38:12), transliterated by the #182 scheme: Thamna."
 
 - lemma: "Θαμνᾶθα"
   senses:
     - sense: name
-      gloss: ["Timnah"]
-      why: "(LXX, supplied.) A town of Dan (Joshua 19:43), the Hebrew Timnah (Timnathah); the same name, traditional English Timnah. Indeclinable."
+      gloss: ["Thamnatha"]
+      why: "Greek Θαμνᾶθα (Joshua 19:43), transliterated by the #182 scheme: Thamnatha."
 
 - lemma: "Θαμναθά"
   senses:
     - sense: name
-      gloss: ["Timnah"]
-      why: "(LXX, supplied.) A town of the hill country (Joshua 15:57), the Hebrew Timnah. Greek Θαμναθά, indeclinable; traditional English Timnah."
+      gloss: ["Thamnatha"]
+      why: "Greek Θαμναθά (Joshua 15:57), transliterated by the #182 scheme: Thamnatha."
 
 - lemma: "Θαμναθάρες"
   senses:
     - sense: name
-      gloss: ["Timnath-heres"]
-      why: "(LXX, supplied.) Joshua's burial place in the hill country of Ephraim (Judges 2:9 ἐν Θαμναθάρες), the Hebrew Timnath-heres. Indeclinable; traditional English Timnath-heres."
+      gloss: ["Thamnathares"]
+      why: "Greek Θαμναθάρες (Judges 2:9), transliterated by the #182 scheme: Thamnathares."
 
 - lemma: "Θαμναθασαχαρά"
   senses:
     - sense: name
-      gloss: ["Timnath-serah"]
-      why: "(LXX, supplied.) Joshua's burial place, ἐν Θαμναθασαχαρὰ ἐν τῷ ὄρει τῷ Ἐφράιμ (Joshua 24:30), the Hebrew Timnath-serah (Joshua 19:50 has Θαμαρχάρης, Judges 2:9 Θαμναθάρες). Indeclinable; the same place, so traditional English Timnath-serah."
+      gloss: ["Thamnathasachara"]
+      why: "Greek Θαμναθασαχαρά (Joshua 24:30), transliterated by the #182 scheme: Thamnathasachara."
 
 - lemma: "Θαμνασαράχ"
   senses:
     - sense: name
-      gloss: ["Timnath-serah"]
-      why: "(LXX, supplied.) The city the sons of Israel gave Joshua in the hill country of Ephraim (Joshua 21:42b τὴν Θαμνασάραχ ἔδωκαν αὐτῷ), where he laid the stone knives (21:42d, spelled Θαμνασαχαράθ). Indeclinable; the Hebrew Timnath-serah (Joshua 19:50; 24:30 Θαμναθασαχαρά), the same place, so traditional English Timnath-serah."
+      gloss: ["Thamnasarach"]
+      why: "Greek Θαμνασαράχ (Joshua 21:42b), transliterated by the #182 scheme: Thamnasarach."
 
 - lemma: "Θαμνεί"
   senses:
     - sense: name
-      gloss: ["Timnite"]
-      why: "(LXX, supplied.) The man of Timnah (Θαμναθά), Samson's father-in-law: Σαμψὼν ὁ νυμφίος τοῦ Θαμνεί (Judges 15:6). Indeclinable; traditional English \"the Timnite\"."
+      gentilic: true
+      gloss: ["Thamnei"]
+      why: "Greek Θαμνεί (Judges 15:6), transliterated by the #182 scheme: Thamnei."
     - sense: tibni
-      gloss: ["Tibni"]
-      why: "(LXX, supplied.) Tibni son of Ginath, Omri's rival for the throne: ἥμισυ τοῦ λαοῦ γίνεται ὀπίσω Θαμνεὶ υἱοῦ Γωνάθ (3 Kingdoms 16:21-22). The same Greek spelling as the Timnite; the Hebrew Tibni, traditional English (rule 8), the Greek form differing only as a transcription. Marked by a word override at each occurrence."
+      gloss: ["Thamnei"]
+      why: "Greek Θαμνεί (3 Kingdoms 16:21), transliterated by the #182 scheme: Thamnei."
 
 - lemma: "Θαναάχ"
   senses:
     - sense: name
-      gloss: ["Taanach"]
-      why: "(LXX, supplied.) ἐν Θαναὰχ ἐπὶ ὕδατι Μεγεδδώ (Judges 5:19), where the kings of Canaan fought. Indeclinable; the same town as Θανάκ (1:27) in another spelling, traditional English Taanach."
+      gloss: ["Thanaach"]
+      why: "Greek Θαναάχ (Judges 5:19), transliterated by the #182 scheme: Thanaach."
 
 - lemma: "Θαναέμαιθ"
   senses:
     - sense: name
       person: true
-      gloss: ["Tanhumeth"]
-      why: "(LXX, supplied.) Father of Seraiah (Jeremiah 40:8), Greek Θαναέμαιθ, indeclinable, the Hebrew Tanhumeth; recognizably the same name, traditional English, as Θανέμαθ (4 Kingdoms 25:23)."
+      gloss: ["Thanaemaith"]
+      why: "Greek Θαναέμαιθ (Jeremiah 40:8), transliterated by the #182 scheme: Thanaemaith."
 
 - lemma: "Θάναι"
   senses:
     - sense: name
       person: true
       gloss: ["Thanai"]
-      why: "(LXX, supplied.) A Levite overseer of the contributions under Hezekiah (2 Chronicles 31:13), standing where the Hebrew has Mahath. The Greek gives a different name, so the English follows the Greek, transliterated: Thanai. Indeclinable. For the owner."
+      why: "Greek Θάναι (2 Chronicles 31:13), transliterated by the #182 scheme: Thanai."
 
 - lemma: "Θανάκ"
   senses:
     - sense: name
-      gloss: ["Taanach"]
-      why: "(LXX, supplied.) The town Manasseh did not remove (Judges 1:27 οὐδὲ τὴν Θανάκ). Indeclinable; traditional English Taanach. Not Τάναχ \"Tahan\" (Numbers 26:35)."
+      gloss: ["Thanak"]
+      why: "Greek Θανάκ (Joshua 21:25), transliterated by the #182 scheme: Thanak."
 
 - lemma: "Θαναναί"
   senses:
     - sense: name
       person: true
-      gloss: ["Tattenai"]
-      why: "(LXX, supplied.) The prefect beyond the River who questioned the builders and wrote to Darius (2 Esdras 5:3 Θαναναὶ ἔπαρχος; 5:6 Θανθανᾶς, declined; 6:13 Τανθαναί), the Hebrew-Aramaic Tattenai; the three spellings are form rows of one lemma. Recognizably the same name, traditional English Tattenai."
+      gloss: ["Thananai"]
+      why: "Greek Θαναναί (2 Esdras 5:3), transliterated by the #182 scheme: Thananai."
 
 - lemma: "θαμβέω"
   senses:
@@ -327,29 +333,29 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Tanhumeth"]
-      why: "(LXX, supplied.) Father of Seraiah the Netophathite (4 Kingdoms 25:23), the Hebrew Tanhumeth; recognizably the same name, traditional English. Indeclinable."
+      gloss: ["Thanemath"]
+      why: "Greek Θανέμαθ (4 Kingdoms 25:23), transliterated by the #182 scheme: Thanemath."
 
 - lemma: "Θανθάν"
   senses:
     - sense: name
       person: true
-      gloss: ["Tartan"]
-      why: "(LXX, supplied.) One of the king of Assyria's envoys, τὸν Θανθάν (4 Kingdoms 18:17), the Hebrew Tartan (a title, kept as a name as the KJV does). Greek Θανθάν, indeclinable; traditional English Tartan. For the owner."
+      gloss: ["Thanthan"]
+      why: "Greek Θανθάν (4 Kingdoms 18:17), transliterated by the #182 scheme: Thanthan."
 
 - lemma: "Θανουεί"
   senses:
     - sense: name
       person: true
-      gloss: ["Thanui"]
-      why: "(LXX, supplied.) Of the sons of Pahath-moab (2 Esdras 10:30, Ezra 10:30), where the Hebrew has Binnui. The Greek gives a different name, so the English follows the Greek: Thanui (ου as u, ει as i). Indeclinable. For the owner."
+      gloss: ["Thanouei"]
+      why: "Greek Θανουεί (2 Esdras 10:30), transliterated by the #182 scheme: Thanouei."
 
 - lemma: "Θαπούς"
   senses:
     - sense: name
       person: true
-      gloss: ["Tappuah"]
-      why: "(LXX, supplied.) A son of Hebron, of Caleb's line (1 Chronicles 2:43 καὶ Θαπούς). Greek Θαπούς, indeclinable, the Hebrew Tappuah: traditional English Tappuah (the name of towns spelled Ταφού and Ἀταφούτ)."
+      gloss: ["Thapous"]
+      why: "Greek Θαπούς (1 Chronicles 2:43), transliterated by the #182 scheme: Thapous."
 - lemma: "θάπτω"
   senses:
     - sense: bury
@@ -359,60 +365,60 @@
 - lemma: "Θάρα"
   senses:
     - sense: name
-      gloss: ["Terah"]
-      why: "Abram's father (Genesis 11:24-32; Luke 3:34, Θάρα), traditional English Terah."
+      gloss: ["Thara"]
+      why: "Greek Θάρα (Genesis 11:24), transliterated by the #182 scheme: Thara."
 
 - lemma: "Θαρά"
   senses:
     - sense: name
       person: true
-      gloss: ["Tirhakah"]
-      why: "(LXX, supplied.) περὶ Θαρὰ βασιλέως Αἰθιόπων (4 Kingdoms 19:9), the Hebrew Tirhakah king of Cush, the Greek name shortened; traditional English Tirhakah. Not Θάρα, Abram's father Terah, whose spelling is close. Indeclinable. For the owner."
+      gloss: ["Thara"]
+      why: "Greek Θαρά (4 Kingdoms 19:9), transliterated by the #182 scheme: Thara."
 
 - lemma: "Θαραβά"
   senses:
     - sense: name
       person: true
       gloss: ["Tharaba"]
-      why: "(LXX, supplied.) The last of the seven eunuchs of Artaxerxes (Esther 1:10). Indeclinable. The Greek names do not match the Hebrew list one for one; the Greek gives a different name, so the English transliterates it."
+      why: "Greek Θαραβά (Esther 1:10), transliterated by the #182 scheme: Tharaba."
 
 - lemma: "Θαραβαάμ"
   senses:
     - sense: name
       gloss: ["Tharabaam"]
-      why: "(LXX, supplied.) A town of the wilderness (Joshua 15:61), where the Hebrew has Middin. Greek Θαραβαάμ, indeclinable, a different name, so the Greek is transliterated, Tharabaam. For the owner."
+      why: "Greek Θαραβαάμ (Joshua 15:61), transliterated by the #182 scheme: Tharabaam."
 
 - lemma: "Θαράκα"
   senses:
     - sense: name
       person: true
-      gloss: ["Tirhakah"]
-      why: "(LXX, supplied.) Θαράκα βασιλεὺς Αἰθιόπων (Isaiah 37:9), the Hebrew Tirhakah king of Cush; 4 Kingdoms 19:9 shortens it to Θαρά. Traditional English Tirhakah. Indeclinable."
+      gloss: ["Tharaka"]
+      why: "Greek Θαράκα (Isaiah 37:9), transliterated by the #182 scheme: Tharaka."
 
 - lemma: "Θαράμ"
   senses:
     - sense: name
       person: true
       gloss: ["Tharam"]
-      why: "(LXX, supplied.) A son of Caleb's concubine Maacah (1 Chronicles 2:48 καὶ τὸν Θαράμ), where the Hebrew has Tirhanah. The Greek gives a different, shorter name, so it is transliterated, Tharam. Indeclinable. For the owner."
+      why: "Greek Θαράμ (1 Chronicles 2:48), transliterated by the #182 scheme: Tharam."
 - lemma: "Θαρεηλά"
   senses:
     - sense: name
-      gloss: ["Taralah"]
-      why: "(LXX, supplied.) A town of Benjamin (Joshua 18:27), the Hebrew Taralah; indeclinable; traditional English Taralah."
+      gloss: ["Thareela"]
+      why: "Greek Θαρεηλά (Joshua 18:27), transliterated by the #182 scheme: Thareela."
 
 - lemma: "Θαρθάκ"
   senses:
     - sense: name
-      gloss: ["Tartak"]
-      why: "(LXX, supplied.) τὴν Θαρθάκ (4 Kingdoms 17:31), the Hebrew Tartak. Greek Θαρθάκ, indeclinable; traditional English Tartak."
+      gloss: ["Tharthak"]
+      why: "Greek Θαρθάκ (4 Kingdoms 17:31), transliterated by the #182 scheme: Tharthak."
 
 - lemma: "Θαρρά"
   senses:
     - sense: name
       person: true
       gloss: ["Tharra"]
-      why: "(LXX, supplied.) A eunuch of the king: with Gabatha the plotter (Esther A:12, where the Hebrew of 2:21 has Teresh), and one of the seven (1:10). Indeclinable; one Greek name, one lemma. The Greek gives a different name from the Hebrew, so the English transliterates it."
+      why: "Greek Θαρρά (Esther 1:1l), transliterated by the #182 scheme: Tharra."
 
 - lemma: "θαρρέω"
   senses:
@@ -425,14 +431,14 @@
 - lemma: "Θαρσά"
   senses:
     - sense: name
-      gloss: ["Tirzah"]
-      why: "(LXX, supplied.) Tirzah, the last of the kings Joshua struck, βασιλέα Θαρσά (Joshua 12:24); spelled Θερσά for Zelophehad's daughter (Numbers 26:33). Indeclinable; traditional English Tirzah."
+      gloss: ["Tharsa"]
+      why: "Greek Θαρσά (Joshua 12:24), transliterated by the #182 scheme: Tharsa."
 
 - lemma: "Θαρσειλά"
   senses:
     - sense: name
-      gloss: ["Tirzah"]
-      why: "(LXX, supplied.) Menahem came up ἐκ Θαρσειλά (4 Kingdoms 15:14, also 15:16), the Hebrew Tirzah (Θαρσά, Joshua 12:24). Greek Θαρσειλά, indeclinable, a longer spelling of the name; traditional English Tirzah. For the owner."
+      gloss: ["Tharseila"]
+      why: "Greek Θαρσειλά (4 Kingdoms 15:14), transliterated by the #182 scheme: Tharseila."
 
 - lemma: "θαρσέω"
   senses:
@@ -443,26 +449,26 @@
 - lemma: "Θασοβάν"
   senses:
     - sense: name
-      gloss: ["Ezbon"]
-      why: "(LXX, supplied.) A son of Gad (Genesis 46:16), Greek Θασοβάν for the Hebrew Ezbon (the same consonants, with a θ before them): traditional English Ezbon. The owner may prefer Thasoban."
+      gloss: ["Thasoban"]
+      why: "Greek Θασοβάν (Genesis 46:16), transliterated by the #182 scheme: Thasoban."
 
 - lemma: "Θασειρεί"
   senses:
     - sense: name
-      gloss: ["Thasiri"]
-      why: "(LXX, supplied.) One of the peoples or districts Abner made Ish-bosheth king over, ἐπὶ τὸν Θασειρεί (2 Kingdoms 2:9), between Gilead and Israel. Indeclinable. The Hebrew has a different name (the Ashurites); the Greek gives its own, so the English follows the Greek: Thasiri. For the owner."
+      gloss: ["Thaseirei"]
+      why: "Greek Θασειρεί (2 Kingdoms 2:9), transliterated by the #182 scheme: Thaseirei."
 
 - lemma: "Θασιμούθ"
   senses:
     - sense: name
-      gloss: ["Jeshimoth"]
-      why: "(LXX, supplied.) A town of Moab: οἶκον Θασιμούθ (Ezekiel 25:9), the Hebrew Beth-jeshimoth, its Beth- rendered by οἶκον \"house\". Indeclinable; the name is the Jeshimoth of Αἱσιμώθ (Numbers 33:49) and Ἁσειμώθ (Joshua 12:3), so the same English: Jeshimoth."
+      gloss: ["Thasimouth"]
+      why: "Greek Θασιμούθ (Ezekiel 25:9), transliterated by the #182 scheme: Thasimouth."
 
 - lemma: "Θαύ"
   senses:
     - sense: name
-      gloss: ["Tav"]
-      why: "(LXX, supplied.) The Hebrew letter tav, an acrostic letter heading in Lamentations (1:22; 2:22; 3:65; 4:22). Indeclinable; the traditional English letter name."
+      gloss: ["Thau"]
+      why: "Greek Θαύ (Lamentations 1:22), transliterated by the #182 scheme: Thau."
 
 - lemma: "θαῦμα"
   senses:
@@ -510,14 +516,14 @@
 - lemma: "Θαφθώθ"
   senses:
     - sense: name
-      gloss: ["Tappuah"]
-      why: "(LXX, supplied.) ἐπὶ πηγὴν Θαφθώθ (Joshua 17:7), the Hebrew En-tappuah, with πηγή for En; Swete prints Θαφέθ in 17:8 for the same place. Indeclinable; traditional English Tappuah, as Ἀταφούτ."
+      gloss: ["Thaphthoth"]
+      why: "Greek Θαφθώθ (Joshua 17:7), transliterated by the #182 scheme: Thaphthoth."
 
 - lemma: "Θαχχειά"
   senses:
     - sense: name
-      gloss: ["Thacchia"]
-      why: "(LXX, supplied.) A Levite town of Zebulun (1 Chronicles 6:77), where the Hebrew has Tabor. Greek Θαχχειά, indeclinable, not plainly the same name, so it is transliterated (ει as i): Thacchia. For the owner."
+      gloss: ["Thachcheia"]
+      why: "Greek Θαχχειά (1 Chronicles 6:77), transliterated by the #182 scheme: Thachcheia."
 
 - lemma: "θέα"
   senses:
@@ -542,19 +548,19 @@
   senses:
     - sense: name
       gloss: ["Theemath"]
-      why: "(LXX, supplied.) Γωζὰν καὶ Χαρρὰν καὶ Ῥάφεθ, αἵ εἰσιν ἐν χώρᾳ Θεεμάθ (Isaiah 37:12), where the Hebrew has the sons of Eden in Telassar (4 Kingdoms 19:12 Θαεσθέν, glossed Thaesthen). The Greek gives another name, so the English follows the Greek: Theemath. Indeclinable. For the owner."
+      why: "Greek Θεεμάθ (Isaiah 37:12), transliterated by the #182 scheme: Theemath."
 
 - lemma: "Θεησοῦς"
   senses:
     - sense: name
-      gloss: ["Theesus"]
-      why: "(LXX, supplied.) A son born to David in Jerusalem, in the Greek's second list of names (2 Kingdoms 5:16). Greek Θεησοῦς, indeclinable here. For the owner: the English transcribes the Greek, Theesus; it may answer to Ἐλεισοῦς \"Elishua\" of the first list, but the Greek name differs clearly."
+      gloss: ["Theesous"]
+      why: "Greek Θεησοῦς (2 Kingdoms 5:16), transliterated by the #182 scheme: Theesous."
 
 - lemma: "Θεθήρ"
   senses:
     - sense: name
       gloss: ["Thether"]
-      why: "(LXX, supplied.) A town of the group the Greek alone gives (Joshua 15:59a); no Hebrew counterpart, so the Greek is transliterated, Thether. For the owner: perhaps Bether."
+      why: "Greek Θεθήρ (Joshua 15:59a), transliterated by the #182 scheme: Thether."
 
 - lemma: "θεέ"
   senses:
@@ -585,8 +591,8 @@
 - lemma: "Θαρσίς"
   senses:
     - sense: name
-      gloss: ["Tarshish"]
-      why: "(LXX, supplied.) Javan's son (Genesis 10:4), Greek Θαρσίς; traditional English Tarshish."
+      gloss: ["Tharsis"]
+      why: "Greek Θαρσίς (Genesis 10:4), transliterated by the #182 scheme: Tharsis."
 
 - lemma: "θάρσος"
   senses:
@@ -603,85 +609,90 @@
 - lemma: "Θειμάθ"
   senses:
     - sense: name
-      gloss: ["Thimath"]
-      why: "(LXX, supplied.) One of the towns David sends spoil to, τοῖς ἐν Θειμάθ (1 Kingdoms 30:29), with Κειμάθ and Σαφέκ not in the Hebrew list; transliterated, Thimath. Indeclinable. For the owner."
+      gloss: ["Theimath"]
+      why: "Greek Θειμάθ (1 Kingdoms 30:29), transliterated by the #182 scheme: Theimath."
 
 - lemma: "Θειράς"
   senses:
     - sense: name
-      gloss: ["Tiras"]
-      why: "(LXX, supplied.) Japheth's son (Genesis 10:2), Greek Θειράς; traditional English Tiras."
+      gloss: ["Theiras"]
+      why: "Greek Θειράς (Genesis 10:2), transliterated by the #182 scheme: Theiras."
 
 - lemma: "Θεκέλ"
   senses:
     - sense: name
-      gloss: ["Tekel"]
-      why: "(LXX, supplied.) The second word of the writing on the wall: Μανή, φαρές, θεκέλ ... θεκέλ, ἕσταται (the Old Greek's preface to Daniel 5); Theodotion 5:25, 27. An Aramaic word (\"weighed\") that the Greek transliterates and then interprets; Swete prints it lower case. Rendered as transliterated, Tekel, the traditional English form. Indeclinable."
+      gloss: ["Thekel"]
+      why: "Greek Θεκέλ (Daniel 5:1), transliterated by the #182 scheme: Thekel."
 
 - lemma: "Θεκεμείνα"
   senses:
     - sense: name
       person: true
-      gloss: ["Tahpenes"]
-      why: "(LXX, supplied.) The queen of Egypt, Pharaoh's woman, whose sister was given to Hadad: ἀδελφὴν Θεκεμείνας τῆς μείζω (3 Kingdoms 11:19-20), and whose elder sister Ano was given to Jeroboam (12:24e). Hebrew Tahpenes; Greek Θεκεμείνα (genitive Θεκεμείνας) is taken as a corrupted spelling of the same name, so traditional English Tahpenes. For the owner: the spellings differ much."
+      gloss: ["Thekemeina"]
+      why: "Greek Θεκεμείνα (3 Kingdoms 11:19), transliterated by the #182 scheme: Thekemeina."
 
 - lemma: "Θεκκουαύ"
   senses:
     - sense: name
       person: true
-      gloss: ["Tikvah"]
-      why: "(LXX, supplied.) Father of Shallum, Huldah's husband (4 Kingdoms 22:14), the Hebrew Tikvah; traditional English Tikvah. Indeclinable."
+      gloss: ["Thekkouau"]
+      why: "Greek Θεκκουαύ (4 Kingdoms 22:14), transliterated by the #182 scheme: Thekkouau."
 
 - lemma: "Θεκοῦε"
   senses:
     - sense: name
-      gloss: ["Tekoa"]
-      why: "(LXX, supplied.) Where the king's merchants traded for horses, ἐξ Αἰγύπτου καὶ ἐκ Θεκοῦε (3 Kingdoms 10:28), where the Hebrew has Kue. The Greek gives the name of Tekoa (Θεκῶε, 2 Kingdoms 14:2), so the English follows it, traditional Tekoa (rule 8). Indeclinable. For the owner."
+      gloss: ["Thekoue"]
+      why: "Greek Θεκοῦε (3 Kingdoms 10:28), transliterated by the #182 scheme: Thekoue."
 
 - lemma: "Θεκούμ"
   senses:
     - sense: name
-      gloss: ["Eltekon"]
-      why: "(LXX, supplied.) A town of the hill country (Joshua 15:59), the Hebrew Eltekon without El-. Greek Θεκούμ, indeclinable; traditional English Eltekon. For the owner."
+      gloss: ["Thekoum"]
+      why: "Greek Θεκούμ (Joshua 15:59), transliterated by the #182 scheme: Thekoum."
 
 - lemma: "Θεκώ"
   senses:
     - sense: name
-      gloss: ["Tekoa"]
-      why: "(LXX, supplied.) First town of the group the Greek alone gives (Joshua 15:59a), Tekoa near Bethlehem (Θεκῶε, 2 Kingdoms 14:2). Greek Θεκώ, indeclinable; traditional English Tekoa."
+      gloss: ["Theko"]
+      why: "Greek Θεκώ (Joshua 15:59a), transliterated by the #182 scheme: Theko."
 
 - lemma: "Θεκῶε"
   senses:
     - sense: name
-      gloss: ["Tekoa"]
-      why: "(LXX, supplied.) The town in Judah from which Joab fetched the wise woman (2 Kingdoms 14:2). Greek Θεκῶε, indeclinable; traditional English Tekoa."
+      gloss: ["Thekoe"]
+      why: "Greek Θεκῶε (2 Kingdoms 14:2), transliterated by the #182 scheme: Thekoe."
 
 - lemma: "Θεκωείν"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      plural: "Tekoites"
-      gloss: ["Tekoites"]
-      why: "(LXX, supplied.) The men of Tekoa, the Hebrew plural gentilic ha-Teqo'im kept as an indeclinable name: οἱ Θεκωείν (2 Esdras 13:5, 27, Nehemiah 3:5, 27). Traditional English Tekoites."
+      plural: "Thekoein"
+      gloss: ["Thekoein"]
+      why: "Greek Θεκωείν (2 Esdras 13:5), transliterated by the #182 scheme: Thekoein, the same in the plural."
 
 - lemma: "Θεκωείτης"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Tekoite", "Tekoites"]
-      why: "(LXX, supplied.) A man of Tekoa (Θεκῶε): Εἴρας υἱὸς Εἰσκὰ ὁ Θεκωείτης (2 Kingdoms 23:26); traditional English Tekoite, as its feminine Θεκωεῖτις."
+      plural: "Thekoeitai"
+      gloss: ["Thekoeites", "Thekoeitai"]
+      why: "Greek Θεκωείτης (2 Kingdoms 23:26), transliterated by the #182 scheme: Thekoeites, plural Thekoeitai, the Greek plural."
 
 - lemma: "Θεκωεῖτις"
   senses:
     - sense: name
-      gloss: ["Tekoite"]
-      why: "(LXX, supplied.) A woman of Tekoa (Θεκῶε): ἡ γυνὴ ἡ Θεκωεῖτις (2 Kingdoms 14:4, 9); traditional English Tekoite."
+      gentilic: true
+      gloss: ["Thekoeitis"]
+      why: "Greek Θεκωεῖτις (2 Kingdoms 14:4), transliterated by the #182 scheme: Thekoeitis."
 
 - lemma: "Θεκωνεί"
   senses:
     - sense: name
-      gloss: ["Thekonite"]
-      why: "(LXX, supplied.) The clan name of Ahithophel: τῷ Ἀχειτόφελ τῷ Θεκωνεί (2 Kingdoms 15:12), indeclinable. The Hebrew calls him the Gilonite; the Greek gives a different name, so the English follows the Greek: Thekonite. For the owner: the Greek name looks like a form of Tekoa (Θεκῶε), but it is not spelled as Θεκωεῖτις \"Tekoite\" (14:4), so it is kept apart."
+      gentilic: true
+      gloss: ["Thekonei"]
+      why: "Greek Θεκωνεί (2 Kingdoms 15:12), transliterated by the #182 scheme: Thekonei."
 
 - lemma: "θέλημα"
   senses:
@@ -712,8 +723,8 @@
 - lemma: "Θελμέλεθ"
   senses:
     - sense: name
-      gloss: ["Tel-melah"]
-      why: "(LXX, supplied.) ἀνέβησαν ἀπὸ Θελμέλεθ (2 Esdras 17:61; 2:59 Θερμέλεθ), the Hebrew Tel-melah. Greek Θελμέλεθ, indeclinable; traditional English Tel-melah."
+      gloss: ["Thelmeleth"]
+      why: "Greek Θελμέλεθ (2 Esdras 17:61), transliterated by the #182 scheme: Thelmeleth."
 
 - lemma: "θέμα"
   senses:
@@ -725,8 +736,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Temah"]
-      why: "(LXX, supplied.) A family of the Nethinim, υἱοὶ Θέμα (2 Esdras 2:53, Ezra 2:53), the Hebrew Temah. Greek Θέμα, indeclinable, recognizably the same name; traditional English Temah. Spelled like the noun θέμα (arrangement), so the verse takes it by a (lemma) override, not a form row."
+      gloss: ["Thema"]
+      why: "Greek Θέμα (2 Esdras 2:53), transliterated by the #182 scheme: Thema."
 
 - lemma: "θεμέλιος"
   senses:
@@ -751,7 +762,7 @@
   senses:
     - sense: name
       gloss: ["Themmon"]
-      why: "(LXX, supplied.) A Levite town of Naphtali (Joshua 21:32 καὶ Θεμμὼν καὶ τὰ ἀφωρισμένα αὐτῇ), where the Hebrew has Kartan. The Greek gives a different name, so the English follows it (rule 8). Indeclinable."
+      why: "Greek Θεμμών (Joshua 21:32), transliterated by the #182 scheme: Themmon."
 
 - lemma: "θεός"
   senses:
@@ -777,7 +788,7 @@
     - sense: name
       person: true
       gloss: ["Thera"]
-      why: "(LXX, supplied.) Asher's line (1 Chronicles 7:37), where the Hebrew has Ithran. Greek Θερά, indeclinable, not plainly the same name, so it is transliterated (ει as i): Thera. For the owner."
+      why: "Greek Θερά (1 Chronicles 7:37), transliterated by the #182 scheme: Thera."
 
 - lemma: "θεράπαινα"
   senses:
@@ -820,8 +831,8 @@
 - lemma: "Θελαμείν"
   senses:
     - sense: name
-      gloss: ["Talmai"]
-      why: "(LXX, supplied.) Talmai, one of the three of the race of Anak at Hebron (Numbers 13:22). Greek Θελαμείν, indeclinable; the Greek spelling differs a little, the same man, so traditional English Talmai."
+      gloss: ["Thelamein"]
+      why: "Greek Θελαμείν (Numbers 13:22), transliterated by the #182 scheme: Thelamein."
 
 - lemma: "θέλησις"
   senses:
@@ -832,26 +843,26 @@
 - lemma: "Θεργαμά"
   senses:
     - sense: name
-      gloss: ["Togarmah"]
-      why: "(LXX, supplied.) Gomer's son (Genesis 10:3), Greek Θεργαμά; traditional English Togarmah."
+      gloss: ["Thergama"]
+      why: "Greek Θεργαμά (Genesis 10:3), transliterated by the #182 scheme: Thergama."
 
 - lemma: "Θερέε"
   senses:
     - sense: name
       person: true
-      gloss: ["Tarea"]
-      why: "(LXX, supplied.) Son of Mica, of Saul's line (1 Chronicles 8:35; Θαράχ at 9:41). Greek Θερέε, indeclinable, a spelling of the same name as the Hebrew; traditional English Tarea."
+      gloss: ["Theree"]
+      why: "Greek Θερέε (1 Chronicles 8:35), transliterated by the #182 scheme: Theree."
 - lemma: "Θερμά"
   senses:
     - sense: name
       gloss: ["Therma"]
-      why: "(LXX, supplied.) ἀπὸ βορρᾶ Θερμά (Joshua 16:6), a name with no plain counterpart in the Hebrew. Greek Θερμά, indeclinable; transliterated, Therma. For the owner."
+      why: "Greek Θερμά (Joshua 16:6), transliterated by the #182 scheme: Therma."
 
 - lemma: "Θερμαί"
   senses:
     - sense: name
       gloss: ["Thermai"]
-      why: "(LXX, supplied.) A city Solomon built in the wilderness, τὴν Θερμαί (3 Kingdoms 2:46d), where the Hebrew (1 Kings 9:18) has Tamar (Tadmor). The Greek gives a different name, so it is transliterated, Thermai, kept apart from Θερμά (Joshua 16:6). Indeclinable. For the owner."
+      why: "Greek Θερμαί (3 Kingdoms 2:46d), transliterated by the #182 scheme: Thermai."
 
 - lemma: "θερμαίνω"
   senses:
@@ -876,8 +887,8 @@
 - lemma: "Θερμέλεθ"
   senses:
     - sense: name
-      gloss: ["Tel-melah"]
-      why: "(LXX, supplied.) A place the unregistered families came up from (2 Esdras 2:59; Θελμέλεθ at 17:61). Greek Θερμέλεθ, indeclinable, recognizably the Hebrew Tel-melah; traditional English Tel-melah."
+      gloss: ["Thermeleth"]
+      why: "Greek Θερμέλεθ (2 Esdras 2:59), transliterated by the #182 scheme: Thermeleth."
 
 - lemma: "θέρμη"
   senses:
@@ -888,8 +899,8 @@
 - lemma: "Θερσά"
   senses:
     - sense: name
-      gloss: ["Tirzah"]
-      why: "(LXX, supplied.) The fifth of Zelophehad's daughters (Numbers 26:33; 27:1; 36:11). Greek Θερσά, indeclinable; traditional English Tirzah."
+      gloss: ["Thersa"]
+      why: "Greek Θερσά (Numbers 26:33), transliterated by the #182 scheme: Thersa."
 
 - lemma: "θερίζω"
   senses:
@@ -933,14 +944,16 @@
 - lemma: "Θεσβίτης"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Tishbite", "Tishbites"]
-      why: "(LXX, supplied.) A man of Tishbe, Elijah's epithet: Ἠλειοὺ τὸν Θεσβείτην (3 Kingdoms 21:17), Swete spelling it with ει, as with Ἰσραηλίτης. Traditional English Tishbite."
+      plural: "Thesbitai"
+      gloss: ["Thesbites", "Thesbitai"]
+      why: "Greek Θεσβίτης (3 Kingdoms 17:1), transliterated by the #182 scheme: Thesbites, plural Thesbitai, the Greek plural."
 - lemma: "Θεσβών"
   senses:
     - sense: name
       gloss: ["Thesbon"]
-      why: "(LXX, supplied.) Elijah's home in Gilead, ἐκ Θεσβὼν τῆς Γαλαάδ (3 Kingdoms 17:1), where the Hebrew reads \"of the settlers of Gilead\" and English versions often have Tishbe. The Greek gives a town name the Hebrew text does not, so it is transliterated. Indeclinable. For the owner: perhaps Tishbe."
+      why: "Greek Θεσβών (3 Kingdoms 17:1), transliterated by the #182 scheme: Thesbon."
 
 - lemma: "θέσις"
   senses:
@@ -958,7 +971,7 @@
   senses:
     - sense: name
       gloss: ["Thessamys"]
-      why: "(LXX, supplied.) A town of Naphtali (Joshua 19:38), where the Hebrew has Beth-shemesh (Βαιθσάμυς, 19:22). The Greek lacks the Beth-, so it is transliterated, Thessamys. Indeclinable. For the owner."
+      why: "Greek Θεσσάμυς (Joshua 19:38), transliterated by the #182 scheme: Thessamys."
 
 - lemma: "θεωρέω"
   senses:
@@ -981,15 +994,15 @@
 - lemma: "Θηβής"
   senses:
     - sense: name
-      gloss: ["Thebez"]
-      why: "(LXX, supplied.) The town where Abimelech died: παρενέβαλεν ἐν Θηβής (Judges 9:50). Greek Θηβής, indeclinable; traditional English Thebez."
+      gloss: ["Thebes"]
+      why: "Greek Θηβής (Judges 9:50), transliterated by the #182 scheme: Thebes."
 
 - lemma: "Θηζειά"
   senses:
     - sense: name
       person: true
-      gloss: ["Thezia"]
-      why: "(LXX, supplied.) A man of Judah's line (2 Esdras 21:5 υἱὸς Θηζειά), where the Hebrew has Zechariah. The Greek gives a different name, so the English follows the Greek: Thezia (ει as i). Indeclinable. For the owner."
+      gloss: ["Thezeia"]
+      why: "Greek Θηζειά (2 Esdras 21:5), transliterated by the #182 scheme: Thezeia."
 
 - lemma: "θήκη"
   senses:
@@ -1025,14 +1038,14 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Tamar"]
-      why: "(LXX, supplied.) Tamar, Absalom's sister (2 Kingdoms 13), and Absalom's daughter named after her (14:27). Swete prints Θημάρ, a spelling of the name Θαμάρ (Genesis 38; Matthew 1:3); traditional English Tamar."
+      gloss: ["Themar"]
+      why: "Greek Θημάρ (2 Kingdoms 13:1), transliterated by the #182 scheme: Themar."
 
 - lemma: "Θηνασά"
   senses:
     - sense: name
-      gloss: ["Taanath"]
-      why: "(LXX, supplied.) εἰς Θηνασὰ καὶ Σελλησά (Joshua 16:6), the Hebrew Taanath-shiloh in two names. Greek Θηνασά, indeclinable; traditional English Taanath. For the owner."
+      gloss: ["Thenasa"]
+      why: "Greek Θηνασά (Joshua 16:6), transliterated by the #182 scheme: Thenasa."
 
 - lemma: "θήρ"
   senses:
@@ -1201,37 +1214,37 @@
     - sense: name
       person: true
       gloss: ["Thoada"]
-      why: "(LXX, supplied.) A wife of Ashhur (1 Chronicles 4:5), where the Hebrew has Naarah. The Greek gives a different name, so it is transliterated, Thoada. Indeclinable. For the owner."
+      why: "Greek Θοαδά (1 Chronicles 4:5), transliterated by the #182 scheme: Thoada."
 
 - lemma: "Θοαλμεί"
   senses:
     - sense: name
-      gloss: ["Talmai"]
-      why: "(LXX, supplied.) One of the three sons of Anak, τὸν Σουσεὶ καὶ Θοαλμεὶ καὶ τὸν Ἀχειμά (Joshua 15:14). Greek Θοαλμεί, indeclinable; traditional English Talmai."
+      gloss: ["Thoalmei"]
+      why: "Greek Θοαλμεί (Joshua 15:14), transliterated by the #182 scheme: Thoalmei."
 
 - lemma: "Θόβελ"
   senses:
     - sense: name
-      gloss: ["Tubal"]
-      why: "(LXX, supplied.) Genesis 4:22: Greek Θόβελ where the Hebrew has Tubal-cain; the Greek name is Tubal alone."
+      gloss: ["Thobel"]
+      why: "Greek Θόβελ (Genesis 4:22), transliterated by the #182 scheme: Thobel."
 
 - lemma: "Θοεδομόρ"
   senses:
     - sense: name
-      gloss: ["Tadmor"]
-      why: "(LXX, supplied.) A city Solomon built, τὴν Θοεδομὸρ ἐν τῇ ἐρήμῳ (2 Chronicles 8:4), the Hebrew Tadmor. Indeclinable; the Greek keeps the letters of Tadmor (t-d-m-r), so traditional English Tadmor. 3 Kingdoms 2:46d has Θερμαί \"Thermai\" for the city of the wilderness, a different Greek name. For the owner."
+      gloss: ["Thoedomor"]
+      why: "Greek Θοεδομόρ (2 Chronicles 8:4), transliterated by the #182 scheme: Thoedomor."
 
 - lemma: "Θόκε"
   senses:
     - sense: name
-      gloss: ["Tohu"]
-      why: "(LXX, supplied.) Elkanah's ancestor, υἱοῦ Θόκε (1 Kingdoms 1:1), where the Hebrew has Tohu (Toah in 1 Chronicles 6:34): Greek Θόκε, indeclinable, the same man and near the same name, so traditional English Tohu."
+      gloss: ["Thoke"]
+      why: "Greek Θόκε (1 Kingdoms 1:1), transliterated by the #182 scheme: Thoke."
 
 - lemma: "Θόκκα"
   senses:
     - sense: name
       gloss: ["Thokka"]
-      why: "(LXX, supplied.) A village of Simeon (1 Chronicles 4:32), where the Hebrew has Tochen. The Greek lacks the final ν, so it is transliterated, Thokka. Indeclinable. For the owner."
+      why: "Greek Θόκκα (1 Chronicles 4:32), transliterated by the #182 scheme: Thokka."
 
 - lemma: "θολερός"
   senses:
@@ -1243,22 +1256,22 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Talmai"]
-      why: "(LXX, supplied.) King of Geshur, son of Ammihud (Ἐμιούδ), to whom Absalom fled (2 Kingdoms 13:37), Greek Θολμαίλημ as Swete prints it, where the Hebrew has Talmai: Θολμαι- is that name, the ending -λημ unexplained. Not the Anakite Θολμείν. For the owner: traditional English Talmai chosen; the Greek form may be followed instead."
+      gloss: ["Tholmailem"]
+      why: "Greek Θολμαίλημ (2 Kingdoms 13:37), transliterated by the #182 scheme: Tholmailem."
 
 - lemma: "Θολμείν"
   senses:
     - sense: name
       person: true
-      gloss: ["Talmai"]
-      why: "(LXX, supplied.) One of the three of the race of Anak struck at Hebron (Judges 1:10). Swete's Judges spells him Θολμείν, Numbers 13:22 Θελαμείν; the same man, so traditional English Talmai. Indeclinable."
+      gloss: ["Tholmein"]
+      why: "Greek Θολμείν (Judges 1:10), transliterated by the #182 scheme: Tholmein."
 
 - lemma: "Θομμεί"
   senses:
     - sense: name
       person: true
-      gloss: ["Talmai"]
-      why: "(LXX, supplied.) The king of Geshur, father of Absalom's mother Maacah (2 Kingdoms 3:3 θυγατρὸς Θομμεὶ βασιλέως Γεσείρ). Greek Θομμεί, indeclinable. For the owner: the Hebrew is Talmai (Θολμείν, Θελαμείν elsewhere); read as the same name with μμ for λμ, so traditional English Talmai."
+      gloss: ["Thommei"]
+      why: "Greek Θομμεί (2 Kingdoms 3:3), transliterated by the #182 scheme: Thommei."
 
 - lemma: "θορυβέω"
   senses:
@@ -1279,27 +1292,27 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Hodevah"]
-      why: "(LXX, supplied.) τοῖς υἱοῖς τοῦ Θουδουιά (2 Esdras 17:43; 2:40 Σοδουιά), the Hebrew Hodevah. Greek Θουδουιά, indeclinable; read as the same name, traditional English Hodevah."
+      gloss: ["Thoudouia"]
+      why: "Greek Θουδουιά (2 Esdras 17:43), transliterated by the #182 scheme: Thoudouia."
 
 - lemma: "Θουέ"
   senses:
     - sense: name
-      gloss: ["Thue"]
-      why: "(LXX, supplied.) The river where Ezra proclaimed a fast: ἐπὶ τὸν ποταμὸν Θουέ (2 Esdras 8:21, 31, Ezra 8:21, 31), where the Hebrew has Ahava. The Greek gives a different name, so the English follows the Greek: Thue (ου as u). Indeclinable. For the owner."
+      gloss: ["Thoue"]
+      why: "Greek Θουέ (2 Esdras 8:21), transliterated by the #182 scheme: Thoue."
 
 - lemma: "Θουλάεμ"
   senses:
     - sense: name
-      gloss: ["Thulaem"]
-      why: "(LXX, supplied.) A town of Simeon (1 Chronicles 4:29), where the Hebrew has Tolad. The Greek ends in μ for the Hebrew d, so it is transliterated with ου written u, Thulaem. Indeclinable. For the owner."
+      gloss: ["Thoulaem"]
+      why: "Greek Θουλάεμ (1 Chronicles 4:29), transliterated by the #182 scheme: Thoulaem."
 
 - lemma: "Θούου"
   senses:
     - sense: name
       person: true
-      gloss: ["Toi"]
-      why: "(LXX, supplied.) Toi, king of Hamath, who sent his son to greet David (2 Kingdoms 8:9 Θούου ὁ βασιλεὺς Ἡμάθ; 8:10 Swete prints Θόου). Greek indeclinable, the same name; traditional English Toi."
+      gloss: ["Thouou"]
+      why: "Greek Θούου (2 Kingdoms 8:9), transliterated by the #182 scheme: Thouou."
 
 - lemma: "θραέλ"
   senses:
@@ -1565,14 +1578,15 @@
 - lemma: "Θωλά"
   senses:
     - sense: name
-      gloss: ["Tola"]
-      why: "(LXX, supplied.) Issachar's firstborn (Genesis 46:13), Greek Θωλά; traditional English Tola."
+      gloss: ["Thola"]
+      why: "Greek Θωλά (Genesis 46:13), transliterated by the #182 scheme: Thola."
 
 - lemma: "Θωλαεί"
   senses:
     - sense: name
-      gloss: ["Tolaite"]
-      why: "(LXX, supplied.) The clan of Tola (Θωλά), δῆμος ὁ Θωλαεί (Numbers 26:23); traditional English Tolaites."
+      gentilic: true
+      gloss: ["Tholaei"]
+      why: "Greek Θωλαεί (Numbers 26:23), transliterated by the #182 scheme: Tholaei."
 
 - lemma: "θωλαθά"
   senses:
@@ -1590,5 +1604,6 @@
 - lemma: "Θωσαθεί"
   senses:
     - sense: name
-      gloss: ["Hushathite"]
-      why: "(LXX, supplied.) Sibbecai's clan name: ἐπάταξεν Σοβοχαὶ Θωσαθεί τὸν Σαφούτ (1 Chronicles 20:4). Greek Θωσαθεί, indeclinable, the Hebrew Hushathite in Greek letters (θ for the guttural); traditional English Hushathite. 2 Kingdoms 21:18 has another spelling, Ἁστατωθεί, kept as its own lemma."
+      gentilic: true
+      gloss: ["Thosathei"]
+      why: "Greek Θωσαθεί (1 Chronicles 20:4), transliterated by the #182 scheme: Thosathei."

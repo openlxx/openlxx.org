@@ -9,7 +9,7 @@
   literal:
     - ["But", 2]
     - ["the life", 3, 4]
-    - ["of Sarah", 5]
+    - ["of Sarra", 5]
     - ["came to be", 1]
     - ["years", 6]
     - ["one hundred", 7]
@@ -20,26 +20,26 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Sarah", 3]
+    - ["Sarra", 3]
     - ["died", 2]
     - ["in", 4]
     - ["city", 5]
-    - ["of Arba,", [6, name, "Ἀρβόκ"]]
+    - ["of Arbok,", [6, name, "Ἀρβόκ"]]
     - ["which", [7, which, "ὅς"]]
     - ["is", 8]
     - ["in", 9]
     - ["the hollow;", 10, [11, hollow, "κοίλωμα"]]
     - ["this", 12]
     - ["is", 13]
-    - ["Hebron", [14, name, "Χεβρών"]]
+    - ["Chebron", [14, name, "Χεβρών"]]
     - ["in", 15]
     - ["land", [16, land]]
-    - ["of Canaan.", 17]
+    - ["of Chanaan.", 17]
     - ["But", 19]
-    - ["Abraham", 20]
+    - ["Abraam", 20]
     - ["came", 18]
     - ["to bewail", [21, bewail, "κόπτω"]]
-    - ["Sarah", [22, name, "Σάρρα"]]
+    - ["Sarra", [22, name, "Σάρρα"]]
     - ["and", 23]
     - ["to mourn.", [24, mourn, "πενθέω"]]
 
@@ -47,16 +47,16 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Abraham", 3]
+    - ["Abraam", 3]
     - ["stood up", 2]
     - ["from", 4]
     - ["his", 7]
     - ["dead;", [5, absorbed], 6]
     - ["and", 8]
-    - ["Abraham", 10]
+    - ["Abraam", 10]
     - ["said", 9]
     - ["to the sons", 11, 12]
-    - ["of Heth", [13, name, "Χέτ"]]
+    - ["of Chet", [13, name, "Χέτ"]]
     - ["saying", 14]
 
 - verse: 4
@@ -87,10 +87,10 @@
   literal:
     - ["But", 2]
     - ["the sons", 3, 4]
-    - ["of Heth", [5, name, "Χέτ"]]
+    - ["of Chet", [5, name, "Χέτ"]]
     - ["answered", 1]
     - ["to", [6, to]]
-    - ["Abraham", 7]
+    - ["Abraam", 7]
     - ["saying,", 8]
     - ["Not,", 9]
 
@@ -132,19 +132,19 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Abraham", 3]
+    - ["Abraam", 3]
     - ["having stood up", 1]
     - ["worshiped", 4]
     - ["the people", 5, 6]
     - ["of the earth,", 7, 8]
     - ["to the sons", 9, 10]
-    - ["of Heth.", [11, name, "Χέτ"]]
+    - ["of Chet.", [11, name, "Χέτ"]]
 
 - verse: 8
   status: draft
   literal:
     - ["And", 1]
-    - ["Abraham", 5]
+    - ["Abraam", 5]
     - ["spoke", 2]
     - ["to", [3, to]]
     - ["them", 4]
@@ -168,7 +168,7 @@
     - ["me", 25]
     - ["to Ephron", [26, name, "Ἐφρών"]]
     - ["the [one]", 27]
-    - ["of Zohar;", [28, unrendered], [29, name, "Σάαρ"]]
+    - ["of Saar;", [28, unrendered], [29, name, "Σάαρ"]]
 
 - verse: 9
   status: draft
@@ -205,16 +205,16 @@
     - ["was seated", 3]
     - ["in [the] midst", 4, [5, midst]]
     - ["of the sons", 6, 7]
-    - ["of Heth;", [8, name, "Χέτ"]]
+    - ["of Chet;", [8, name, "Χέτ"]]
     - ["but", 10]
     - ["Ephron", [11, name, "Ἐφρών"]]
-    - ["the Hittite", 12, [13, name, "Χετταῖος"]]
+    - ["the Chettaios", 12, [13, name, "Χετταῖος"]]
     - ["having answered", 9]
     - ["to", [14, to]]
-    - ["Abraham", 15]
+    - ["Abraam", 15]
     - ["said,", 16]
     - ["the sons", 18, 19]
-    - ["of Heth", [20, name, "Χέτ"]]
+    - ["of Chet", [20, name, "Χέτ"]]
     - ["and", 21]
     - ["all", 22]
     - ["the [ones] entering", 23, 24]
@@ -253,7 +253,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Abraham", 3]
+    - ["Abraam", 3]
     - ["worshiped", 2]
     - ["in front of", 4]
     - ["the people", 5, 6]
@@ -294,7 +294,7 @@
     - ["But", 2]
     - ["Ephron", [3, name, "Ἐφρών"]]
     - ["answered", 1]
-    - ["to Abraham", [4, unrendered], 5]
+    - ["to Abraam", [4, unrendered], 5]
     - ["saying,", 6]
     - ["No,", 7]
 
@@ -325,11 +325,11 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Abraham", 3]
+    - ["Abraam", 3]
     - ["heard", 2]
     - ["Ephron;", [4, unrendered], [5, name, "Ἐφρών"]]
     - ["and", 6]
-    - ["Abraham", 8]
+    - ["Abraam", 8]
     - ["restored", [7, restore, "ἀποκαθίστημι"]]
     - ["to Ephron", [9, unrendered], [10, name, "Ἐφρών"]]
     - ["the silver", 11, 12]
@@ -338,7 +338,7 @@
     - ["into", 15]
     - ["the ears", 16, 17]
     - ["of the sons", 18, 19]
-    - ["of Heth,", [20, name, "Χέτ"]]
+    - ["of Chet,", [20, name, "Χέτ"]]
     - ["four hundred", 21]
     - ["didrachms", 22]
     - ["of silver", 23]
@@ -361,7 +361,7 @@
     - ["is", 13]
     - ["according to", 14]
     - ["face", 15]
-    - ["of Mamre,", [16, name, "Μαμβρή"]]
+    - ["of Mambre,", [16, name, "Μαμβρή"]]
     - ["the field", 17, 18]
     - ["and", 19]
     - ["the cave", 20, 21]
@@ -385,12 +385,12 @@
 - verse: 18
   status: draft
   literal:
-    - ["to Abraham", [1, unrendered], 2]
+    - ["to Abraam", [1, unrendered], 2]
     - ["for", [3, for]]
     - ["property", [4, property, "κτῆσις"]]
     - ["in front of", 5]
     - ["the sons", 6, 7]
-    - ["of Heth", [8, name, "Χέτ"]]
+    - ["of Chet", [8, name, "Χέτ"]]
     - ["and", 9]
     - ["all", 10]
     - ["the [ones] entering", 11, 12]
@@ -402,9 +402,9 @@
   literal:
     - ["After", [1, after]]
     - ["these", 2]
-    - ["Abraham", 4]
+    - ["Abraam", 4]
     - ["buried", [3, bury, "θάπτω"]]
-    - ["Sarah", [5, name, "Σάρρα"]]
+    - ["Sarra", [5, name, "Σάρρα"]]
     - ["his", 8]
     - ["woman", [6, absorbed], 7]
     - ["in", 9]
@@ -414,13 +414,13 @@
     - ["which", 16]
     - ["is", 17]
     - ["facing", 18]
-    - ["Mamre;", [19, name, "Μαμβρή"]]
+    - ["Mambre;", [19, name, "Μαμβρή"]]
     - ["this", 20]
     - ["is", 21]
-    - ["Hebron", [22, name, "Χεβρών"]]
+    - ["Chebron", [22, name, "Χεβρών"]]
     - ["in", 23]
     - ["the land", 24, [25, land]]
-    - ["of Canaan.", 26]
+    - ["of Chanaan.", 26]
 
 - verse: 20
   status: draft
@@ -433,10 +433,10 @@
     - ["which", 8]
     - ["was", 9]
     - ["to him/it", 10]
-    - ["to Abraham", [11, unrendered], 12]
+    - ["to Abraam", [11, unrendered], 12]
     - ["for", [13, for]]
     - ["property", [14, property, "κτῆσις"]]
     - ["of grave", 15]
     - ["from", [16, from]]
     - ["the sons", 17, 18]
-    - ["of Heth.", [19, name, "Χέτ"]]
+    - ["of Chet.", [19, name, "Χέτ"]]

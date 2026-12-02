@@ -12,12 +12,12 @@
     - ["of [the] Lord", 4]
     - ["went up", 2]
     - ["from", 5]
-    - ["Gilgal", [6, name, "Γαλγάλ"]]
+    - ["Galgal", [6, name, "Γαλγάλ"]]
     - ["upon", 7]
     - ["the Wailing-place", 8, [9, wailing-place, "κλαυθμών"]]
     - ["and", 10]
     - ["upon", 11]
-    - ["Bethel", [12, name, "Βαιθήλ"]]
+    - ["Baithel", [12, name, "Βαιθήλ"]]
     - ["and", 13]
     - ["upon", 14]
     - ["the house", 15, 16]
@@ -33,7 +33,7 @@
     - ["I made go up", [25, make-go-up, "ἀναβιβάζω"]]
     - ["you", 26]
     - ["out of", 27]
-    - ["Egypt,", 28]
+    - ["Aigyptos,", 28]
     - ["and", 29]
     - ["I brought", 30]
     - ["you", 31]
@@ -149,7 +149,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joshua", 3]
+    - ["Iesous", 3]
     - ["sent out", 2]
     - ["the people,", 4, 5]
     - ["and", 6]
@@ -170,7 +170,7 @@
     - ["for the Lord", 5, 6]
     - ["all", 7]
     - ["the days", 8, 9]
-    - ["of Joshua", 10]
+    - ["of Iesous", 10]
     - ["and", 11]
     - ["all", 12]
     - ["the days", 13, 14]
@@ -178,7 +178,7 @@
     - ["as many as", 17]
     - ["prolonged days", [18, prolong-days, "μακροημερεύω"]]
     - ["with", 19]
-    - ["Joshua,", 20]
+    - ["Iesous,", 20]
     - ["as many as", 21]
     - ["knew", 22]
     - ["all", 23]
@@ -194,9 +194,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joshua", 3]
+    - ["Iesous", 3]
     - ["son", 4]
-    - ["of Nun", [5, name, "Ναυή"]]
+    - ["of Naue", [5, name, "Ναυή"]]
     - ["bondman", [6, bondman, "δοῦλος"]]
     - ["of [the] Lord", 7]
     - ["expired,", 2]
@@ -216,14 +216,14 @@
     - ["of his", 8]
     - ["inheritance", [6, absorbed], 7]
     - ["in", 9]
-    - ["Timnath-heres", [10, name, "Θαμναθάρες"]]
+    - ["Thamnathares", [10, name, "Θαμναθάρες"]]
     - ["in", 11]
     - ["mountain", 12]
     - ["of Ephraim,", 13]
     - ["from", 14]
     - ["north", 15]
     - ["of the mountain", 16, 17]
-    - ["of Gaash.", [18, name, "Γάας"]]
+    - ["of Gaas.", [18, name, "Γάας"]]
 
 - verse: 10
   status: draft
@@ -267,7 +267,7 @@
     - ["Lord,", 9]
     - ["and", 10]
     - ["served", 11]
-    - ["the Baals.", 12, [13, name, "Βααλείμ"]]
+    - ["the Baaleim.", 12, [13, name, "Βααλείμ"]]
 
 - verse: 12
   status: draft
@@ -282,7 +282,7 @@
     - ["out", {cont: 11}]
     - ["out of", 13]
     - ["land", [14, land]]
-    - ["of Egypt,", 15]
+    - ["of Aigyptos,", 15]
     - ["and", 16]
     - ["went", 17]
     - ["behind", 18]
@@ -310,7 +310,7 @@
     - ["served", 5]
     - ["Baal", [6, unrendered], 7]
     - ["and", 8]
-    - ["the Ashtaroth.", 9, [10, name, "Ἀστάρτη"]]
+    - ["the Astartai.", 9, [10, name, "Ἀστάρτη"]]
 
 - verse: 14
   status: draft
@@ -545,9 +545,9 @@
     - ["from", 12]
     - ["the nations", 13, 14]
     - ["which", 15]
-    - ["Joshua", 17]
+    - ["Iesous", 17]
     - ["son", 18]
-    - ["of Nun", [19, name, "Ναυή"]]
+    - ["of Naue", [19, name, "Ναυή"]]
     - ["left", 16]
     - ["in", 20]
     - ["the land;", 21, [22, land]]
@@ -594,4 +594,4 @@
     - ["them", 16]
     - ["in", 17]
     - ["hand", 18]
-    - ["of Joshua.", 19]
+    - ["of Iesous.", 19]

@@ -69,7 +69,7 @@
   subject: "he/she/it"
   why: "ὤρθρισεν τὸ πρωί: τὸ πρωί is the adverbial accusative \"in the morning\", not the subject: \"the morning rose early and opened the doors\" was a wrong actor."
 - word: "1kgdms.3.15#22"
-  english: "to Eli"
+  english: "to Elei"
   why: "ἀπαγγεῖλαι τὴν ὅρασιν Ἠλεί: the indeclinable name is the dative of the one told, not a genitive of ὅρασις (\"the sight of Eli\" was a wrong sense). Rule fault: a name after a common noun is read as its genitive even after a verb of telling."
 - word: "1kgdms.3.17#10"
   english: "Do not"
@@ -134,12 +134,12 @@
   literal:
     - ["And", 1]
     - ["the lad", 2, 3]
-    - ["Samuel", 4]
+    - ["Samouel", 4]
     - ["was", 5]
     - ["ministering", 6]
     - ["to the Lord", 7, 8]
     - ["in sight of", 9]
-    - ["Eli", [10, name, "Ἠλεί"]]
+    - ["Elei", [10, name, "Ἠλεί"]]
     - ["the priest;", 11, [12, priest, "ἱερεύς"]]
     - ["and", 13]
     - ["utterance", 14]
@@ -183,7 +183,7 @@
     - ["of our", 26]
     - ["God", [24, absorbed], 25]
     - ["out of", 27]
-    - ["Shiloh,", [28, shiloh, "Σηλώμ"]]
+    - ["Selom,", [28, shiloh, "Σηλώμ"]]
     - ["and", 29]
     - ["let him/her/it go forth", [30, go-forth, "ἐξέρχομαι"]]
     - ["out of [the] midst", 31, [32, midst]]
@@ -225,11 +225,11 @@
   why: "εἶπεν Ἠλεὶ πρὸς Σαμουήλ Σαμουὴλ τέκνον: the name said twice was taken as a vocative call, leaving πρός with no object (\"said with, Samuel Samuel\"). The first Σαμουήλ is πρός's object, the second the vocative. Rule fault: a doubled name after a preposition."
   literal:
     - ["And", 1]
-    - ["Eli", [3, name, "Ἠλεί"]]
+    - ["Elei", [3, name, "Ἠλεί"]]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Samuel,", 5]
-    - ["Samuel", 6]
+    - ["Samouel,", 5]
+    - ["Samouel", 6]
     - ["child;", 7]
     - ["and", 8]
     - ["he/she/it said,", 9]
@@ -239,7 +239,7 @@
   why: "καὶ εἶπεν Ἠλεί Κύριος αὐτός: Eli is the speaker and Κύριος αὐτός his words; the rules made \"Eli [the] Lord himself\" the subject. Rule fault: speech opening at a capital Κύριος after a verb of saying and a name. The speech is verbless, so [It is]."
   literal:
     - ["And", 1]
-    - ["Samuel", 3]
+    - ["Samouel", 3]
     - ["reported", 2]
     - ["all", 4]
     - ["the words,", 5, 6]
@@ -248,7 +248,7 @@
     - ["from", 10]
     - ["him;", 11]
     - ["and", 12]
-    - ["Eli", [14, name, "Ἠλεί"]]
+    - ["Elei", [14, name, "Ἠλεί"]]
     - ["said,", 13]
     - ["[It is]"]
     - ["[the]"]
@@ -269,9 +269,9 @@
     - ["Dan", [6, name, "Δάν"]]
     - ["and", 7]
     - ["until", 8]
-    - ["Beersheba", [9, name, "Βηρσάβεε"]]
+    - ["Bersabee", [9, name, "Βηρσάβεε"]]
     - ["that", 10]
-    - ["Samuel", 12]
+    - ["Samouel", 12]
     - ["[was]"]
     - ["faithful", 11]
     - ["into", 13]
@@ -337,7 +337,7 @@
   english: "God"
   why: "Κυρίου θεοῦ σαβαώθ: God in apposition to Κυρίου, \"[the] Lord God Sabaoth\", not \"[the] Lord of God\"."
 - word: "1kgdms.1.21#5"
-  english: "Elkanah"
+  english: "Elkana"
   why: "ὁ ἄνθρωπος Ἐλκανά: the name in apposition, \"the human Elkanah\", not \"of Elkanah\"."
 - word: "1kgdms.1.23#20"
   tag: "V-AAO-3S"
@@ -407,7 +407,7 @@
   subject: "he/she/it"
   why: "καὶ ἔτεκεν: Hannah bears, not the Lord of the clause before."
 - word: "1kgdms.2.21#18"
-  english: "Samuel"
+  english: "Samouel"
   why: "τὸ παιδάριον Σαμουήλ: the name in apposition, \"the lad Samuel\", not \"of Samuel\"."
 - word: "1kgdms.2.22#2"
   after: "[was]"
@@ -422,7 +422,7 @@
   before: "[are]"
   why: "ὅτι οὐκ ἀγαθαὶ αἱ ἀκοαί: verbless, does not read without the verb."
 - word: "1kgdms.2.26#4"
-  english: "Samuel"
+  english: "Samouel"
   why: "τὸ παιδάριον Σαμουήλ: the name in apposition, \"the lad Samuel\"."
 - word: "1kgdms.2.34#2"
   after: "[is]"
@@ -539,7 +539,7 @@
     - ["of Israel", 10]
     - ["were assembled", [6, assemble, "συναθροίζω"]]
     - ["into", 11]
-    - ["Mizpah,", [12, name, "Μασσηφάθ"]]
+    - ["Massephath,", [12, name, "Μασσηφάθ"]]
     - ["and", 13]
     - ["satraps", [15, satrap, "σατράπης"]]
     - ["of Philistines", [16, name, "ἀλλόφυλος"]]
@@ -711,7 +711,7 @@
   literal:
     - ["And", 1]
     - ["the men", 4, 5]
-    - ["of Jabesh", [6, name, "Ἰαβείς"]]
+    - ["of Iabeis", [6, name, "Ἰαβείς"]]
     - ["say", 2]
     - ["to him,", 3]
     - ["Spare", [7, spare, "ἀνίημι"]]
@@ -737,7 +737,7 @@
   why: "Καὶ ἐπεκαλέσατο Σαμουὴλ τὸν κύριον: Samuel is the subject, the Lord the object; the Greek order kept by the rules (subject-unsure) read \"called upon Samuel the Lord\", which can be taken as calling upon Samuel. Κύριος is God."
   literal:
     - ["And", 1]
-    - ["Samuel", 3]
+    - ["Samouel", 3]
     - ["called upon", [2, call-upon, "ἐπικαλέω"]]
     - ["the Lord,", 4, 5]
     - ["and", 6]
@@ -757,7 +757,7 @@
     - ["the Lord", 21, 22]
     - ["exceedingly", 23]
     - ["and", 24]
-    - ["Samuel.", [25, unrendered], 26]
+    - ["Samouel.", [25, unrendered], 26]
 - verse: "1kgdms.12.21"
   why: "τῶν μηθὲν ὄντων: the article goes with the participle, \"the [ones] being nothing\" (the idols); the rules made μηθέν \"anything\" after the prohibition and joined it to the article (\"the anything of being\", and an article-disagrees error). ὅτι οὐθέν εἰσιν gives the reason, \"because they are nothing\" (rule fault: a predicate before εἰμί with a first-position οὐθέν)."
   literal:
@@ -874,9 +874,9 @@
     - ["your", 7]
     - ["hearts,", [5, absorbed], 6]
     - ["as", 8]
-    - ["Egypt", 10]
+    - ["Aigyptos", 10]
     - ["and", 11]
-    - ["Pharaoh", 12]
+    - ["Pharao", 12]
     - ["made heavy", [9, make-heavy, "βαρύνω"]]
     - ["their", 15]
     - ["heart?", [13, absorbed], 14]
@@ -1089,7 +1089,7 @@
     - ["his", 14]
     - ["going up", [13, go-up, "ἀναβαίνω"]]
     - ["into", 15]
-    - ["Bamah", [16, name, "Βαμά"]]
+    - ["Bama", [16, name, "Βαμά"]]
     - ["to eat;", [17, infinitive], 18]
     - ["because", [19, because]]
     - ["the people", 23, 24]
@@ -1118,7 +1118,7 @@
   why: "Οὐχὶ ἀνδρὸς υἱὸς Ἰεμειναίου ἐγώ εἰμι ...; a question expecting yes, \"Am I not son of Jeminite man ...?\"; the rules left οὐχί as \"No\" at the head and the verb after the long predicate (the οὐ-question rule needs the verb right after οὐχί). The adjective μικροῦ goes with σκήπτρου."
   literal:
     - ["And", 1]
-    - ["Saul", 3]
+    - ["Saoul", 3]
     - ["answered", 2]
     - ["and", 4]
     - ["said,", 5]
@@ -1126,7 +1126,7 @@
     - ["I", 10]
     - ["not", [6, not]]
     - ["son", 8]
-    - ["of Jeminite", [9, name, "Ἰεμειναῖος"]]
+    - ["of Iemeinaios", [9, name, "Ἰεμειναῖος"]]
     - ["man,", 7]
     - ["of the small", 12, 13]
     - ["scepter", [14, scepter, "σκῆπτρον"]]
@@ -1138,7 +1138,7 @@
     - ["out of", 22]
     - ["whole", 23]
     - ["scepter", [24, scepter, "σκῆπτρον"]]
-    - ["of Benjamin?", 25]
+    - ["of Beniamin?", 25]
     - ["And", 26]
     - ["why", [27, why-phrase], [28, why]]
     - ["did you speak", [29, speak, "λαλέω"]]
@@ -1151,7 +1151,7 @@
   why: "Οὐχὶ κέχρικέν σε Κύριος ...; the question inversion took the verb's auxiliary out of the speech, before its subject, \"said to him/it has [the] Lord, Not anointed you\" (rule fault: the οὐ-question move crossed the speech opening after εἶπεν αὐτῷ). φακός here is the flask of oil. αὐτόν after ἐφίλησεν is a person, not the flask: open form \"him/it\", as for σώσεις αὐτόν and ἐχθρῶν αὐτοῦ, the people."
   literal:
     - ["And", 1]
-    - ["Samuel", 3]
+    - ["Samouel", 3]
     - ["took", 2]
     - ["the flask", 4, [5, flask, "φακός"]]
     - ["of the oil", 6, 7]
@@ -1243,10 +1243,10 @@
     - ["this", 29]
     - ["the [thing] having come to be", 30, 31]
     - ["to the son", 32, 33]
-    - ["of Kish?", 34]
+    - ["of Kis?", 34]
     - ["Or", 35]
     - ["also", [36, also]]
-    - ["Saul", 37]
+    - ["Saoul", 37]
     - ["in", 38]
     - ["prophets?", 39]
 - verse: "1kgdms.9.5"
@@ -1255,9 +1255,9 @@
     - ["They", 1]
     - ["having come", 2]
     - ["into", 3]
-    - ["Zuph", [4, unrendered], [5, name, "Σείφ"]]
+    - ["Seiph", [4, unrendered], [5, name, "Σείφ"]]
     - ["and", 6]
-    - ["Saul", 7]
+    - ["Saoul", 7]
     - ["said", 8]
     - ["to his", 11]
     - ["lad", [9, absorbed], [10, lad, "παιδάριον"]]
@@ -1301,7 +1301,7 @@
     - ["today", 24]
     - ["to the people", 25, 26]
     - ["in", 27]
-    - ["Bamah.", [28, name, "Βαμά"]]
+    - ["Bama.", [28, name, "Βαμά"]]
 - verse: "1kgdms.9.24"
   why: "παρέθηκεν αὐτήν, παράθες αὐτό: \"set it before\"; the rules wrote \"set before it\", which says the food was set in front of something (rule fault: \"before\" is not among the verb particles of rule 8). ὅτι gives the reason; παρὰ τοὺς ἄλλους is plural, \"the others\" (the plural gloss was not used without a noun)."
   literal:
@@ -1314,11 +1314,11 @@
     - ["it", 9]
     - ["before", {cont: 8}]
     - ["in sight of", 10]
-    - ["Saul;", 11]
+    - ["Saoul;", 11]
     - ["and", 12]
-    - ["Samuel", 14]
+    - ["Samouel", 14]
     - ["said", 13]
-    - ["to Saul,", [15, unrendered], 16]
+    - ["to Saoul,", [15, unrendered], 16]
     - ["Behold", [17, behold]]
     - ["residue,", [18, residue, "ὑπόλειμμα"]]
     - ["set", [19, set-before, "παρατίθημι"]]
@@ -1337,10 +1337,10 @@
     - ["the others;", 31, 32]
     - ["nip off.", [33, nip-off, "ἀποκνίζω"]]
     - ["And", 34]
-    - ["Saul", 36]
+    - ["Saoul", 36]
     - ["ate", 35]
     - ["with", 37]
-    - ["Samuel", 38]
+    - ["Samouel", 38]
     - ["in", 39]
     - ["that", 42]
     - ["day.", [40, absorbed], 41]
@@ -1374,9 +1374,9 @@
     - ["Philistine,", [22, name, "ἀλλόφυλος"]]
     - ["and", 23]
     - ["you", 24]
-    - ["Hebrews", 25]
+    - ["Hebraioi", 25]
     - ["and", 26]
-    - ["Saul?", 27]
+    - ["Saoul?", 27]
     - ["Choose", [28, choose, "ἐκλέγω"]]
     - ["to yourselves", 29]
     - ["man", 30]
@@ -1391,10 +1391,10 @@
   why: "Ποιμαίνων ἦν ὁ δοῦλός σου: periphrastic imperfect with the subject after εἰμί; the rules wrote \"Tending your bondman was\", which reads as the bondman being tended (rule fault: a participle before εἰμί with the subject after it should follow the moved subject)."
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Saul,", 5]
+    - ["Saoul,", 5]
     - ["Your", 10]
     - ["bondman", [8, absorbed], [9, bondman, "δοῦλος"]]
     - ["was", 7]
@@ -1506,7 +1506,7 @@
   subject: "he/she/it"
   why: "ἀπηγγέλη Σαούλ: \"it was reported to Saul\"; the rules made Saul the subject, \"Saul was reported\" (false; rule fault: an indeclinable name after a passive of reporting is the dative)."
 - word: "1kgdms.18.20#11"
-  english: "to Saul"
+  english: "to Saoul"
   why: "ἀπηγγέλη Σαούλ: the indeclinable name is the one told, the dative."
 - word: "1kgdms.18.21#13"
   before: "[there]"
@@ -1527,11 +1527,11 @@
   why: "ἐλογίσατο αὐτὸν ἐμβαλεῖν: αὐτόν is the object of the infinitive; the rules kept \"reckoned him to throw in\", which makes David the thrower (false actor; rule fault: an object pronoun between a verb and an infinitive that takes an object should go with the infinitive)."
   literal:
     - ["And", 1]
-    - ["Saul", 3]
+    - ["Saoul", 3]
     - ["said,", 2]
     - ["These", 4]
     - ["you will say", [5, say, "λέγω"]]
-    - ["to David,", [6, unrendered], 7]
+    - ["to Dauid,", [6, unrendered], 7]
     - ["The king", 10, 11]
     - ["does not wish", 8, 9]
     - ["in", 12]
@@ -1545,7 +1545,7 @@
     - ["enemies", 21]
     - ["of the king.", 22, 23]
     - ["And", 24]
-    - ["Saul", 25]
+    - ["Saoul", 25]
     - ["reckoned", [26, reckon, "λογίζομαι"]]
     - ["to throw", 28]
     - ["him", 27]
@@ -1637,7 +1637,7 @@
   sense: son-in-law
   why: "γαμβρὸς τοῦ βασιλέως: David is Saul's son-in-law; the form row gives father-in-law (Exodus)."
 - word: "1kgdms.22.16#5"
-  english: "Saul"
+  english: "Saoul"
   why: "ὁ βασιλεὺς Σαούλ: apposition, \"the king Saul\", not \"the king of Saul\"."
 - word: "1kgdms.22.17#13"
   tag: "V-PAM-2P"
@@ -1655,7 +1655,7 @@
   why: "καὶ ἀκούουσιν οἱ ἀδελφοὶ αὐτοῦ καὶ ὁ οἶκος τοῦ πατρὸς αὐτοῦ: the rules moved only part of the second subject before the verb, \"the house hear of his father\" (false: they hear about his father). Rule fault: a subject member's genitive must move with it."
   literal:
     - ["And", 1]
-    - ["David", 4]
+    - ["Dauid", 4]
     - ["went away", 2]
     - ["from there", 3]
     - ["and", 5]
@@ -1664,7 +1664,7 @@
     - ["comes", 8]
     - ["into", 9]
     - ["the cave", 10, 11]
-    - ["Adullam;", [12, unrendered], [13, name, "Ὀδολλάμ"]]
+    - ["Odollam;", [12, unrendered], [13, name, "Ὀδολλάμ"]]
     - ["and", 14]
     - ["his", 18]
     - ["brothers", [16, absorbed], 17]
@@ -1700,7 +1700,7 @@
     - ["covenant", 21]
     - ["with", 22]
     - ["the son", 23, 24]
-    - ["of Jesse,", 25]
+    - ["of Iessai,", 25]
     - ["and", 26]
     - ["[there]"]
     - ["is not", 27, 28]
@@ -1731,7 +1731,7 @@
   why: "δοῦναί σε αὐτῷ ἄρτον: σε is the infinitive's subject; the rules wrote \"to give you to him bread\", which says Ahimelech was given (false). Written by the accusative-subject rule (\"you to give to him bread\"), with the question's \"did\" (rule fault: a first/second person pronoun before a dative and an accusative object is the subject)."
   literal:
     - ["And", 1]
-    - ["Saul", 4]
+    - ["Saoul", 4]
     - ["said", 2]
     - ["to him,", 3]
     - ["Why", [5, why-phrase], [6, why]]
@@ -1739,7 +1739,7 @@
     - ["you", 10]
     - ["and", 11]
     - ["the son", 12, 13]
-    - ["of Jesse", 14]
+    - ["of Iessai", 14]
     - ["plot", {cont: 7}]
     - ["against", [8, against]]
     - ["me,", 9]
@@ -1842,15 +1842,15 @@
   why: "ἐξέκλινεν ὁ Κειναῖος ἐκ μέσου Ἀμαλήκ: the subject move took ἐκ μέσου with the Kenite and left Ἀμαλήκ as an object, \"the Kenite out of [the] midst turned aside Amalek\" (rule fault: the phrase ἐκ μέσου with a genitive name after the subject). The genitive name goes with μέσου."
   literal:
     - ["And", 1]
-    - ["Saul", 3]
+    - ["Saoul", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["the Kenite,", 5, [6, name, "Κεναῖος"]]
+    - ["the Kenaios,", 5, [6, name, "Κεναῖος"]]
     - ["Go away", [7, go-away, "ἀπέρχομαι"]]
     - ["and", 8]
     - ["turn aside", [9, turn-aside, "ἐκκλίνω"]]
     - ["out of [the] midst", 10, [11, midst]]
-    - ["of the Amalekite,", 12, [13, name, "Ἀμαληκίτης"]]
+    - ["of the Amalekites,", 12, [13, name, "Ἀμαληκίτης"]]
     - ["lest", [14, lest]]
     - ["I add", [15, add, "προστίθημι"]]
     - ["you", 16]
@@ -1867,9 +1867,9 @@
     - ["their", [28, infinitive], 30]
     - ["going up", 29]
     - ["out of", 31]
-    - ["Egypt;", 32]
+    - ["Aigyptos;", 32]
     - ["and", 33]
-    - ["the Kenite", 35, [36, name, "Κεναῖος"]]
+    - ["the Kenaios", 35, [36, name, "Κεναῖος"]]
     - ["turned aside", [34, turn-aside, "ἐκκλίνω"]]
     - ["out of [the] midst", 37, [38, midst]]
     - ["of Amalek.", [39, name, "Ἀμαλήκ"]]
@@ -1877,10 +1877,10 @@
   why: "Οὐχὶ μικρὸς σὺ εἶ ...; a question expecting yes; the rules gave \"No small you are ...?\", which reads as a denial (rule fault: the οὐ-question inverts only with its verb right after οὐχί, not past a predicate and a pronoun)."
   literal:
     - ["And", 1]
-    - ["Samuel", 3]
+    - ["Samouel", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Saul,", 5]
+    - ["Saoul,", 5]
     - ["Are", 9]
     - ["you", 8]
     - ["not", [6, not]]
@@ -1904,10 +1904,10 @@
   why: "Διὰ τὸ ἀκοῦσαί με τῆς φωνῆς: με is the infinitive's subject (ἀκούω takes the genitive φωνῆς), \"my hearing\"; the rules made it the object, \"hearing me\" (rule fault: the gerund rule does not take διά, and ἀκούω has no genitive field). ἤγαγον: Saul speaking, first singular between ἐπορεύθην and ἐξωλέθρευσα, not \"they\" (person-unsure)."
   literal:
     - ["And", 1]
-    - ["Saul", 3]
+    - ["Saoul", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Samuel,", 5]
+    - ["Samouel,", 5]
     - ["Because of", [6, because-of]]
     - ["my", [7, infinitive], 9]
     - ["hearing", 8]
@@ -1947,15 +1947,15 @@
     - ["our", 17]
     - ["God", 16]
     - ["in", 18]
-    - ["Gilgal.", [19, name, "Γάλγαλα"]]
+    - ["Galgala.", [19, name, "Γάλγαλα"]]
 - verse: "1kgdms.15.26"
   why: "ἐξουδενώσει σε Κύριος τοῦ μὴ εἶναι βασιλέα: σε is the object and βασιλέα the infinitive's predicate; the rules made βασιλέα the gerund's subject (\"king's not being\") and put the article's \"of\" on the verb (rule fault: a predicate noun after εἶναι read as its subject)."
   literal:
     - ["And", 1]
-    - ["Samuel", 3]
+    - ["Samouel", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Saul,", 5]
+    - ["Saoul,", 5]
     - ["I do not come back", 6, [7, come-back, "ἀναστρέφω"]]
     - ["with", 8]
     - ["you,", 9]
@@ -1996,7 +1996,7 @@
   why: "ἠτέκνωσεν γυναῖκας ἡ ῥομφαία σου: \"your sword\" is the subject; the rules moved ῥομφαία without its possessive and left \"women your\" (rule fault: a subject after a plain object does not take its genitive pronoun along)."
   literal:
     - ["And", 1]
-    - ["Samuel", 3]
+    - ["Samouel", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["Agag,", [5, name, "Ἀγάγ"]]
@@ -2012,14 +2012,14 @@
     - ["out of", 14]
     - ["women;", 15]
     - ["and", 19]
-    - ["Samuel", 21]
+    - ["Samouel", 21]
     - ["slaughtered", 20]
     - ["Agag", [22, unrendered], [23, name, "Ἀγάγ"]]
     - ["in sight of", 24]
     - ["[the]"]
     - ["Lord", 25]
     - ["in", 26]
-    - ["Gilgal.", [27, name, "Γαλγάλ"]]
+    - ["Galgal.", [27, name, "Γαλγάλ"]]
 - verse: "1kgdms.16.7"
   why: "ὅτι οὐχ ὡς ἐμβλέψεται ἄνθρωπος, ὄψεται ὁ θεός: the negation goes with ὡς, \"not as human will look on, God will see\"; the rules joined it to the verb, \"human will not look on as\", which says man does not look (rule fault: οὐ before ὡς + verb)."
   literal:
@@ -2028,7 +2028,7 @@
     - ["Lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Samuel,", 5]
+    - ["Samouel,", 5]
     - ["Do not gaze", 6, [7, gaze, "ἐπιβλέπω"]]
     - ["upon", 8]
     - ["his", 11]
@@ -2212,7 +2212,7 @@
   after: "[is]"
   why: "Ἡ φωνή σου αὕτη;: a verbless question that does not read without it."
 - word: "1kgdms.24.16#20"
-  english: "David"
+  english: "Dauid"
   why: "τέκνον Δαυείδ: Saul calls David by name, a vocative with τέκνον; \"child of David\" would make David the father."
 - word: "1kgdms.24.16#22"
   subject: ""
@@ -2397,7 +2397,7 @@
     - ["plague", 4]
     - ["came to be", 2]
     - ["which", 7]
-    - ["Jonathan", [9, name, "Ἰωναθάν"]]
+    - ["Ionathan", [9, name, "Ἰωναθάν"]]
     - ["and", 10]
     - ["the [one] lifting", 11, 12]
     - ["his", 15]
@@ -2415,7 +2415,7 @@
   why: "ὁ αἴρων τὰ σκεύη αὐτοῦ is the second subject of οὐχ εὑρίσκετο; the rules left \"his gears\" after the verb, as if the gears were the subject (rule fault as 14:7)."
   literal:
     - ["And", 1]
-    - ["Saul", 3]
+    - ["Saoul", 3]
     - ["said", 2]
     - ["to the people", 4, 5]
     - ["with", [6, attributive], 7]
@@ -2432,7 +2432,7 @@
     - ["they inspected,", [18, inspect, "ἐπισκέπτομαι"]]
     - ["and", 19]
     - ["behold", [20, behold]]
-    - ["Jonathan", [23, name, "Ἰωναθάν"]]
+    - ["Ionathan", [23, name, "Ἰωναθάν"]]
     - ["and", 24]
     - ["the [one] lifting", 25, 26]
     - ["his", 29]
@@ -2445,7 +2445,7 @@
     - ["the people", 3, 4]
     - ["said", 2]
     - ["to", [5, to]]
-    - ["Saul,", 6]
+    - ["Saoul,", 6]
     - ["If", 7]
     - ["today", 8]
     - ["the [one] having made", 10, 11]
@@ -2475,7 +2475,7 @@
     - ["the people", 41, 42]
     - ["prayed", 40]
     - ["concerning", 43]
-    - ["Jonathan", [44, name, "Ἰωναθάν"]]
+    - ["Ionathan", [44, name, "Ἰωναθάν"]]
     - ["in", 45]
     - ["that", 48]
     - ["day,", [46, absorbed], 47]
@@ -2489,19 +2489,19 @@
     - ["to his", 5]
     - ["woman", [3, absorbed], 4]
     - ["[is]"]
-    - ["Ahinoam,", [6, name, "Ἀχεινόομ"]]
+    - ["Acheinoom,", [6, name, "Ἀχεινόομ"]]
     - ["daughter", 7]
-    - ["of Ahimaaz;", [8, name, "Ἀχειμάας"]]
+    - ["of Acheimaas;", [8, name, "Ἀχειμάας"]]
     - ["and", 9]
     - ["name", 10]
     - ["to the commander-in-chief", 11, [12, commander-in-chief, "ἀρχιστράτηγος"]]
     - ["[is]"]
-    - ["Abner,", [13, name, "Ἀβεννήρ"]]
+    - ["Abenner,", [13, name, "Ἀβεννήρ"]]
     - ["son", 14]
     - ["of Ner,", [15, name, "Νήρ"]]
     - ["son", 16]
     - ["of kin", [17, kin, "οἰκεῖος"]]
-    - ["of Saul.", 18]
+    - ["of Saoul.", 18]
 - word: "1kgdms.19.3#27"
   sense: whatever
   why: "ὅ τι ἐὰν ᾖ: \"whatever it ever be\"; read as ὅς + τὶς it gave \"which one\" (as exod.22.9; rule fault: ὅ τι printed apart)."
@@ -2611,7 +2611,7 @@
   before: "[there]"
   why: "καὶ οὐκ ἔστιν λόγος Κυρίου: existential; \"and is not word\" does not read."
 - word: "1kgdms.20.25#25"
-  english: "of Saul"
+  english: "of Saoul"
   why: "ἐκ πλαγίων Σαούλ: the name is the genitive of πλαγίων, \"out of flanks of Saul\"; the rules left it without its case."
 - word: "1kgdms.20.25#27"
   sense: look-for
@@ -2661,7 +2661,7 @@
   why: "συναθροίζονται πᾶς Ἰσραήλ: πᾶς Ἰσραήλ is the subject of the plural verb; the rules left it after the verb as its object (\"they assemble every Israel\"), a wrong actor. Rule fault: a πᾶς + indeclinable name subject after a plural verb is not moved. Also εἰς τὴν ἔρημον Μαάν: ἔρημον read as the adjective left Μαάν the subject of κατέβη (\"Maon went down\"); see 26.2#8."
   literal:
     - ["And", 1]
-    - ["Samuel", 3]
+    - ["Samouel", 3]
     - ["died,", 2]
     - ["and", 4]
     - ["all", [6, all]]
@@ -2677,15 +2677,15 @@
     - ["his", 16]
     - ["house", 15]
     - ["in", 17]
-    - ["Ramathaim.", [18, name, "Ἁρμαθάιμ"]]
+    - ["Harmathaim.", [18, name, "Ἁρμαθάιμ"]]
     - ["And", 19]
-    - ["David", 21]
+    - ["Dauid", 21]
     - ["stood up", 20]
     - ["and", 22]
     - ["went down", 23]
     - ["into", 24]
     - ["the wilderness", 25, 26]
-    - ["of Maon.", [27, name, "Μαάν"]]
+    - ["of Maan.", [27, name, "Μαάν"]]
 - word: "1kgdms.25.2#2"
   before: "[there]"
   why: "Καὶ ἦν ἄνθρωπος: existential; \"And was human in Maon\" does not read."
@@ -2937,7 +2937,7 @@
   subject: ""
   why: "μὴ πέσοι τὸ αἷμά μου: the blood is the stated subject; \"may he/she/it not fall my blood\" doubled it."
 - word: "1kgdms.26.21#7"
-  english: "David"
+  english: "Dauid"
   why: "τέκνον Δαυείδ: a vocative, \"child, David\", not \"child of David\"."
 - word: "1kgdms.26.21#14"
   after: "[was]"
@@ -3014,7 +3014,7 @@
   why: "ἀναβῆναί με: με is the infinitive's subject (Samuel's going up); the particle rule took it for the object of \"go up\", \"to go me up\". Rule fault: an accusative pronoun after an intransitive motion infinitive is its subject and goes before it."
   literal:
     - ["And", 1]
-    - ["Samuel", 3]
+    - ["Samouel", 3]
     - ["said,", 2]
     - ["Why", [4, why-phrase], [5, why]]
     - ["did you annoy", [6, annoy, "παρενοχλέω"]]
@@ -3022,7 +3022,7 @@
     - ["me", 9]
     - ["to go up?", [8, go-up, "ἀναβαίνω"]]
     - ["And", 10]
-    - ["Saul", 12]
+    - ["Saoul", 12]
     - ["said,", 11]
     - ["I am afflicted", [13, afflict, "θλίβω"]]
     - ["exceedingly,", 14]
@@ -3161,16 +3161,16 @@
     - ["attacked", [3, attack, "ἐπιτίθημι"]]
     - ["upon", 4]
     - ["south", 5]
-    - ["of Cherethite", [6, unrendered], [7, name, "Χελεθθεί"]]
+    - ["of Cheleththei", [6, unrendered], [7, name, "Χελεθθεί"]]
     - ["and", 8]
     - ["upon", 9]
     - ["the parts", 10, 13]
-    - ["of Judea", [11, unrendered], 12]
+    - ["of Ioudaia", [11, unrendered], 12]
     - ["and", 14]
     - ["upon", 15]
-    - ["Gilboa,", [16, unrendered], [17, name, "Γελβουέ"]]
+    - ["Gelboue,", [16, unrendered], [17, name, "Γελβουέ"]]
     - ["and", 18]
-    - ["Ziklag", [19, unrendered], [20, name, "Σεκελάκ"]]
+    - ["Sekelak", [19, unrendered], [20, name, "Σεκελάκ"]]
     - ["we set on fire", [21, set-on-fire, "ἐμπυρίζω"]]
     - ["in", 22]
     - ["fire.", 23]
@@ -3178,7 +3178,7 @@
   why: "ἠρώτησαν αὐτὸν τὰ εἰς εἰρήνην: τὰ εἰς εἰρήνην is the second object (they asked him the [things] for peace), but the rules moved it before the verb as its subject, \"the [things] into peace asked him\" (rule fault: an articular neuter phrase after a plural verb and its object pronoun taken as subject); αὐτόν is David, the open form (the nearest noun is λαοῦ); and τῷ χειμάρρῳ τῷ Βεανά is an apposition, not \"to Beana\" (rule fault: the article before a name in apposition takes the dative helper)."
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["arrives", 2]
     - ["to", [4, to]]
     - ["the two hundred", 5, 6]
@@ -3186,7 +3186,7 @@
     - ["having fainted", [8, attributive], [9, faint, "ἐκλύω"]]
     - ["to go", [10, infinitive], 11]
     - ["behind", 12]
-    - ["David,", 13]
+    - ["Dauid,", 13]
     - ["and", 14]
     - ["sat", 15]
     - ["them", 16]
@@ -3197,7 +3197,7 @@
     - ["they went forth", 23]
     - ["for", [24, for]]
     - ["encounter", 25]
-    - ["of David", 26]
+    - ["of Dauid", 26]
     - ["and", 27]
     - ["for", [28, for]]
     - ["encounter", 29]
@@ -3205,7 +3205,7 @@
     - ["with", [32, attributive], 33]
     - ["him/it,", 34]
     - ["and", 35]
-    - ["David", 37]
+    - ["Dauid", 37]
     - ["brought near", [36, bring-near, "προσάγω"]]
     - ["until", 38]
     - ["the people,", 39, 40]
@@ -3227,7 +3227,7 @@
     - ["of the warriors", 10, [11, warrior, "πολεμιστής"]]
     - ["having gone", [12, attributive], [13, go, "πορεύομαι"]]
     - ["with", 14]
-    - ["David", 15]
+    - ["Dauid", 15]
     - ["answered", 2]
     - ["and", 16]
     - ["they said,", 17]
@@ -3257,7 +3257,7 @@
   why: "μετὰ τὸ παραδοῦναι τὸν κύριον ἡμῖν: τὸν κύριον is the infinitive's subject, the Lord handing over to us, as the next clause says (παρέδωκεν Κύριος); the rules made him the object, \"after handing over the Lord to us\", which is false. Rule fault: an accusative after a transitive articular infinitive followed by a dative recipient is its subject."
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["said,", 2]
     - ["You will not make", 4, 5]
     - ["so", 6]
@@ -3283,7 +3283,7 @@
   why: "οὐκ ἐβούλετο ὁ αἴρων τὰ σκεύη αὐτοῦ: the subject is the whole articular participle with its object, \"the [one] lifting his gears\"; the rules moved only \"the [one] lifting\" and left \"was not wishing his gears\", which is false. Rule fault: an articular participle subject moves with its complements."
   literal:
     - ["And", 1]
-    - ["Saul", 3]
+    - ["Saoul", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["the [one] lifting", 5, [6, lift, "αἴρω"]]
@@ -3316,7 +3316,7 @@
     - ["he/she/it feared", 39]
     - ["exceedingly;", 40]
     - ["and", 41]
-    - ["Saul", 43]
+    - ["Saoul", 43]
     - ["took", 42]
     - ["the sword", 44, 45]
     - ["and", 46]
@@ -3332,7 +3332,7 @@
     - ["gears", [5, absorbed], 6]
     - ["saw", 2]
     - ["that", 8]
-    - ["Saul", 10]
+    - ["Saoul", 10]
     - ["has died,", 9]
     - ["and", 11]
     - ["also", [13, also]]
@@ -3349,7 +3349,7 @@
   why: "ὁ αἴρων τὰ σκεύη αὐτοῦ is the third member of the subject; the rules left \"died his gears\", which is false (rule fault: an articular participle subject moves with its complements); κατὰ τὸ αὐτό is \"the same\" (the generator renders the sense as \"it\")."
   literal:
     - ["And", 1]
-    - ["Saul", 3]
+    - ["Saoul", 3]
     - ["and", 4]
     - ["his", 8]
     - ["three", [5, absorbed], 6]
@@ -3376,7 +3376,7 @@
     - ["and", 12]
     - ["the [ones] in", 13, 14]
     - ["the [one] across", 15, 16]
-    - ["Jordan", [17, unrendered], 18]
+    - ["Iordanes", [17, unrendered], 18]
     - ["saw", 2]
     - ["that", 19]
     - ["the men", 21, 22]
@@ -3384,7 +3384,7 @@
     - ["fled,", 20]
     - ["and", 24]
     - ["that", 25]
-    - ["Saul", 27]
+    - ["Saoul", 27]
     - ["and", 28]
     - ["his", 31]
     - ["sons", [29, absorbed], 30]
@@ -3407,10 +3407,10 @@
   literal:
     - ["And", 1]
     - ["the [ones] residing", 3, 4]
-    - ["Jabesh", [5, name, "Ἰαβείς"]]
-    - ["of Gilead", [6, unrendered], [7, name, "Γαλααδῖτις"]]
+    - ["Iabeis", [5, name, "Ἰαβείς"]]
+    - ["of Galaaditis", [6, unrendered], [7, name, "Γαλααδῖτις"]]
     - ["hear", 2]
     - ["which", 8]
     - ["the Philistines", 10, [11, name, "ἀλλόφυλος"]]
     - ["made", 9]
-    - ["to Saul.", [12, unrendered], 13]
+    - ["to Saoul.", [12, unrendered], 13]

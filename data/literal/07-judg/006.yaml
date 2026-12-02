@@ -22,7 +22,7 @@
     - ["them", 12]
     - ["in", 14]
     - ["hand", 15]
-    - ["of Midian", 16]
+    - ["of Madiam", 16]
     - ["seven", 17]
     - ["years.", 18]
 
@@ -31,7 +31,7 @@
   literal:
     - ["And", 1]
     - ["hand", 3]
-    - ["of Midian", 4]
+    - ["of Madiam", 4]
     - ["had strength", 2]
     - ["upon", 5]
     - ["Israel;", 6]
@@ -42,7 +42,7 @@
     - ["to themselves", 9]
     - ["from", 13]
     - ["face", 14]
-    - ["of Midian", 15]
+    - ["of Madiam", 15]
     - ["the crevices", 16, 17]
     - ["in", [18, attributive], 19]
     - ["the mountains", 20, 21]
@@ -61,7 +61,7 @@
     - ["of Israel", 7]
     - ["sowed,", [4, sow, "σπείρω"]]
     - ["and", 8]
-    - ["Midian", 10]
+    - ["Madiam", 10]
     - ["and", 11]
     - ["Amalek", [12, name, "Ἀμαλήκ"]]
     - ["were going up,", [9, go-up, "ἀναβαίνω"]]
@@ -142,7 +142,7 @@
     - ["exceedingly", 4]
     - ["from", 5]
     - ["face", 6]
-    - ["of Midian.", 7]
+    - ["of Madiam.", 7]
 
 - verse: 7
   status: draft
@@ -156,7 +156,7 @@
     - ["Lord", 7]
     - ["from", 8]
     - ["face", 9]
-    - ["of Midian.", 10]
+    - ["of Madiam.", 10]
 
 - verse: 8
   status: draft
@@ -185,7 +185,7 @@
     - ["up", {cont: 22}]
     - ["out of", 24]
     - ["land", [25, land]]
-    - ["of Egypt,", 26]
+    - ["of Aigyptos,", 26]
     - ["and", 27]
     - ["I brought", [28, bring-out, "ἐξάγω"]]
     - ["you", 29]
@@ -203,7 +203,7 @@
     - ["you", 3]
     - ["out of", 4]
     - ["hand", 5]
-    - ["of Egypt", 6]
+    - ["of Aigyptos", 6]
     - ["and", 7]
     - ["out of", 8]
     - ["hand", 9]
@@ -233,7 +233,7 @@
     - ["the Lord your God,", 5, 6, 7, 8]
     - ["you will not fear", 9, [10, fear, "φοβέω"]]
     - ["the gods", 11, 12]
-    - ["of the Amorite,", 13, [14, name, "Ἀμορραῖος"]]
+    - ["of the Amorraios,", 13, [14, name, "Ἀμορραῖος"]]
     - ["in", 15]
     - ["whom", 16]
     - ["you", 17]
@@ -258,13 +258,13 @@
     - ["under", 7]
     - ["the terebinth", 8, [9, terebinth, "τερέμινθος"]]
     - ["in", [10, attributive], 11]
-    - ["Ephrath", [12, name, "Ἐφράθα"]]
+    - ["Ephratha", [12, name, "Ἐφράθα"]]
     - ["in", 13]
-    - ["Joash", [14, unrendered], [15, name, "Ἰωάς"]]
+    - ["Ioas", [14, unrendered], [15, name, "Ἰωάς"]]
     - ["of father", 16]
-    - ["of Esdri;", [17, unrendered], [18, name, "Ἐσδρεί"]]
+    - ["of Esdrei;", [17, unrendered], [18, name, "Ἐσδρεί"]]
     - ["and", 19]
-    - ["Gideon", 20]
+    - ["Gedeon", 20]
     - ["his", 22]
     - ["son", 21]
     - ["beating with staff", [23, beat-with-staff, "ῥαβδίζω"]]
@@ -275,7 +275,7 @@
     - ["to flee out", 28]
     - ["from", 29]
     - ["face", 30]
-    - ["of Midian.", [31, unrendered], 32]
+    - ["of Madiam.", [31, unrendered], 32]
 
 - verse: 12
   status: draft
@@ -300,7 +300,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Gideon", 5]
+    - ["Gedeon", 5]
     - ["said", 2]
     - ["to", [3, to]]
     - ["him,", 4]
@@ -340,7 +340,7 @@
     - ["lead up", {cont: 41}]
     - ["no", 38]
     - ["out of", 39]
-    - ["Egypt", 40]
+    - ["Aigyptos", 40]
     - ["us?", 42]
     - ["And", 44]
     - ["now", 45]
@@ -352,7 +352,7 @@
     - ["us", 50]
     - ["in", 51]
     - ["hand", 52]
-    - ["of Midian.", 53]
+    - ["of Madiam.", 53]
 
 - verse: 14
   status: draft
@@ -375,7 +375,7 @@
     - ["Israel", [17, unrendered], 18]
     - ["out of", 19]
     - ["hand", 20]
-    - ["of Midian;", 21]
+    - ["of Madiam;", 21]
     - ["behold", [22, behold]]
     - ["I sent", [23, send-out, "ἐξαποστέλλω"]]
     - ["you", 24]
@@ -385,7 +385,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Gideon", 5]
+    - ["Gedeon", 5]
     - ["said", 2]
     - ["to", [3, to]]
     - ["him,", 4]
@@ -402,7 +402,7 @@
     - ["thousand", [16, absorbed], [17, thousand, "χιλιάς"]]
     - ["was weak", 19]
     - ["in", 20]
-    - ["Manasseh,", 21]
+    - ["Manasse,", 21]
     - ["and", 22]
     - ["I", 23]
     - ["am", 24]
@@ -428,7 +428,7 @@
     - ["you,", 11]
     - ["and", 12]
     - ["you will strike", [13, strike, "πατάσσω"]]
-    - ["Midian", [14, unrendered], 15]
+    - ["Madiam", [14, unrendered], 15]
     - ["about", 16]
     - ["one", 18]
     - ["man.", 17]
@@ -437,7 +437,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Gideon", 5]
+    - ["Gedeon", 5]
     - ["said", 2]
     - ["to", [3, to]]
     - ["him,", 4]
@@ -489,7 +489,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Gideon", 2]
+    - ["Gedeon", 2]
     - ["went in", 3]
     - ["and", 4]
     - ["made", 5]
@@ -585,7 +585,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Gideon", 3]
+    - ["Gedeon", 3]
     - ["saw", 2]
     - ["that", 4]
     - ["angel", 5]
@@ -593,7 +593,7 @@
     - ["this", 7]
     - ["is;", 8]
     - ["and", 9]
-    - ["Gideon", 11]
+    - ["Gedeon", 11]
     - ["said,", 10]
     - ["Ah", [12, ah, "ἆ"]]
     - ["Ah,", [13, ah, "ἆ"]]
@@ -624,7 +624,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Gideon", 4]
+    - ["Gedeon", 4]
     - ["built", 2]
     - ["there", 3]
     - ["altar", 5]
@@ -641,9 +641,9 @@
     - ["he", 18]
     - ["being", 19]
     - ["in", 20]
-    - ["Ephrath", [21, name, "Ἐφράθα"]]
+    - ["Ephratha", [21, name, "Ἐφράθα"]]
     - ["of father", 22]
-    - ["of Esdri.", [23, unrendered], [24, name, "Ἐσδρεί"]]
+    - ["of Esdrei.", [23, unrendered], [24, name, "Ἐσδρεί"]]
 
 - verse: 25
   status: draft
@@ -713,7 +713,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Gideon", 3]
+    - ["Gedeon", 3]
     - ["took", 2]
     - ["ten", 4]
     - ["men", 5]
@@ -793,9 +793,9 @@
     - ["and", 17]
     - ["knew", 18]
     - ["that", 19]
-    - ["Gideon", 20]
+    - ["Gedeon", 20]
     - ["son", 21]
-    - ["of Joash", [22, name, "Ἰωάς"]]
+    - ["of Ioas", [22, name, "Ἰωάς"]]
     - ["made", 23]
     - ["this", 26]
     - ["utterance.", [24, absorbed], 25]
@@ -808,7 +808,7 @@
     - ["of the city", 5, 6]
     - ["said", 2]
     - ["to", [7, to]]
-    - ["Joash,", [8, name, "Ἰωάς"]]
+    - ["Ioas,", [8, name, "Ἰωάς"]]
     - ["Bring forth", [9, bring-forth, "ἐκφέρω"]]
     - ["your", 12]
     - ["son", [10, absorbed], 11]
@@ -829,9 +829,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Gideon", 3]
+    - ["Gedeon", 3]
     - ["son", 4]
-    - ["of Joash", [5, name, "Ἰωάς"]]
+    - ["of Ioas", [5, name, "Ἰωάς"]]
     - ["said", 2]
     - ["to all", 8]
     - ["the men", 6, 7]
@@ -874,7 +874,7 @@
     - ["in", 4]
     - ["that", 7]
     - ["day", [5, absorbed], 6]
-    - ["Jerubbaal,", [8, name, "Ἀρβάαλ"]]
+    - ["Arbaal,", [8, name, "Ἀρβάαλ"]]
     - ["saying,", 9]
     - ["Let", [10, plead, "δικάζω"]]
     - ["Baal", [13, unrendered], 14]
@@ -891,7 +891,7 @@
   literal:
     - ["And", 1]
     - ["all", 2]
-    - ["Midian", 3]
+    - ["Madiam", 3]
     - ["and", 4]
     - ["Amalek", [5, name, "Ἀμαλήκ"]]
     - ["and", 6]
@@ -904,7 +904,7 @@
     - ["pitched camp", [14, pitch-camp, "παρεμβάλλω"]]
     - ["in", 15]
     - ["valley", [16, valley, "κοιλάς"]]
-    - ["of Jezreel.", [17, name, "Ἐζερεέλ"]]
+    - ["of Ezereel.", [17, name, "Ἐζερεέλ"]]
 
 - verse: 34
   status: draft
@@ -913,7 +913,7 @@
     - ["spirit", 2]
     - ["of [the] Lord", 3]
     - ["empowered", 4]
-    - ["Gideon,", [5, unrendered], 6]
+    - ["Gedeon,", [5, unrendered], 6]
     - ["and", 7]
     - ["he/she/it blew", 8]
     - ["in", 9]
@@ -932,15 +932,15 @@
     - ["he/she/it sent", 3]
     - ["into", 4]
     - ["every", [5, every]]
-    - ["Manasseh", 6]
+    - ["Manasse", 6]
     - ["and", 7]
     - ["in", 8]
-    - ["Asher", 9]
+    - ["Aser", 9]
     - ["and", 10]
     - ["in", 11]
-    - ["Zebulun", 12]
+    - ["Zaboulon", 12]
     - ["and", 13]
-    - ["Naphtali,", [14, name, "Νεφθαλεί"]]
+    - ["Nephthalei,", [14, name, "Νεφθαλεί"]]
     - ["and", 15]
     - ["went up", 16]
     - ["for", [17, for]]
@@ -951,7 +951,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Gideon", 3]
+    - ["Gedeon", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["God,", [5, unrendered], 6]
@@ -1021,7 +1021,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Gideon", 3]
+    - ["Gedeon", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["God,", [5, unrendered], 6]

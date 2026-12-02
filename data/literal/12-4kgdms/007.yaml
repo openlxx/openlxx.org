@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elisha", [3, name, "Ἐλισαῖος"]]
+    - ["Elisaios", [3, name, "Ἐλισαῖος"]]
     - ["said,", 2]
     - ["Hear", [4, hear, "ἀκούω"]]
     - ["word", 5]
@@ -26,7 +26,7 @@
     - ["of shekel", [17, shekel, "σίκλος"]]
     - ["in", 18]
     - ["the gates", 19, [20, gate, "πύλη"]]
-    - ["of Samaria.", 21]
+    - ["of Samareia.", 21]
 
 - verse: 2
   status: draft
@@ -41,7 +41,7 @@
     - ["upon", 10]
     - ["his", 13]
     - ["hand", [11, absorbed], 12]
-    - ["to Elisha", [14, unrendered], [15, name, "Ἐλισαῖος"]]
+    - ["to Elisaios", [14, unrendered], [15, name, "Ἐλισαῖος"]]
     - ["and", 16]
     - ["said,", 17]
     - ["Behold", [18, behold]]
@@ -56,7 +56,7 @@
     - ["utterance", [26, absorbed], 27]
     - ["be?", {cont: 25}]
     - ["And", 29]
-    - ["Elisha", [30, name, "Ἐλισαῖος"]]
+    - ["Elisaios", [30, name, "Ἐλισαῖος"]]
     - ["said,", 31]
     - ["Behold", [32, behold]]
     - ["you will see", 33]
@@ -187,10 +187,10 @@
     - ["upon", 25]
     - ["us", 26]
     - ["the kings", 29, [30, king, "βασιλεύς"]]
-    - ["of the Hittites", 31, [32, name, "Χετταῖος"]]
+    - ["of the Chettaioi", 31, [32, name, "Χετταῖος"]]
     - ["and", 33]
     - ["the kings", 34, [35, king, "βασιλεύς"]]
-    - ["of Egypt", 36]
+    - ["of Aigyptos", 36]
     - ["of coming", [37, infinitive], 38]
     - ["to", [39, to]]
     - ["us.", 40]
@@ -466,7 +466,7 @@
     - ["behind", 3]
     - ["them", 4]
     - ["until", 5]
-    - ["Jordan,", [6, unrendered], 7]
+    - ["Iordanes,", [6, unrendered], 7]
     - ["and", 8]
     - ["behold", [9, behold]]
     - ["all", 10]
@@ -553,7 +553,7 @@
     - ["And", 1]
     - ["it came to be", 2]
     - ["according as", 3]
-    - ["Elisha", [5, name, "Ἐλισαῖος"]]
+    - ["Elisaios", [5, name, "Ἐλισαῖος"]]
     - ["spoke", 4]
     - ["to", [6, to]]
     - ["the king", 7, 8]
@@ -572,7 +572,7 @@
     - ["tomorrow", 22]
     - ["in", 23]
     - ["the gate", 24, 25]
-    - ["of Samaria;", 26]
+    - ["of Samareia;", 26]
 
 - verse: 19
   status: draft
@@ -580,7 +580,7 @@
     - ["and", 1]
     - ["the officer", 3, [4, officer, "τριστάτης"]]
     - ["answered", 2]
-    - ["to Elisha", [5, unrendered], [6, name, "Ἐλισαῖος"]]
+    - ["to Elisaios", [5, unrendered], [6, name, "Ἐλισαῖος"]]
     - ["and", 7]
     - ["said,", 8]
     - ["Behold", [9, behold]]
@@ -594,7 +594,7 @@
     - ["utterance", [19, absorbed], 20]
     - ["will not be at all;", 16, 17, 18]
     - ["and", 22]
-    - ["Elisha", [24, name, "Ἐλισαῖος"]]
+    - ["Elisaios", [24, name, "Ἐλισαῖος"]]
     - ["said,", 23]
     - ["Behold", [25, behold]]
     - ["you will see", 26]

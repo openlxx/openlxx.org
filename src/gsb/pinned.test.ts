@@ -49,7 +49,7 @@ describe("data/literal regenerated", () => {
 describe("pinned outputs", () => {
   it("writes the database's SQL text unchanged", () => {
     expect(sha256([...writeSql({ say: () => {} })].join(""))).toBe(
-      "c576a5860bdf1b88a616b9fb20a62f39692389160e882c76d63092e23c491a6c"
+      "286833ed20fd50805df377d4150c6de56aef7aa1ba0227d1e502846cfcc7cbd0"
     );
   }, 300_000);
 

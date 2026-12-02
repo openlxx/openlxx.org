@@ -8,10 +8,10 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["comes", 2]
     - ["into", 4]
-    - ["Nob", [5, name, "Νόμβα"]]
+    - ["Nomba", [5, name, "Νόμβα"]]
     - ["to", [6, to]]
     - ["Abimelech", [7, name, "Ἀβιμέλεχ"]]
     - ["the priest;", 8, 9]
@@ -38,7 +38,7 @@
   literal:
     - ["And", 1]
     - ["said", 2]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["to the priest,", 4, 5]
     - ["The king", 6, 7]
     - ["has commanded", 8]
@@ -70,8 +70,8 @@
     - ["being said,", [36, attributive], [37, say, "λέγω"]]
     - ["Of God", 38]
     - ["faith,", 39]
-    - ["Phellani", [40, name, "Φελλανεί"]]
-    - ["Maemoni.", [41, name, "Μαεμωνεί"]]
+    - ["Phellanei", [40, name, "Φελλανεί"]]
+    - ["Maemonei.", [41, name, "Μαεμωνεί"]]
 
 - verse: 3
   status: draft
@@ -96,7 +96,7 @@
     - ["And", 1]
     - ["the priest", 3, 4]
     - ["answered", 2]
-    - ["to David", [5, unrendered], 6]
+    - ["to Dauid", [5, unrendered], 6]
     - ["and", 7]
     - ["said,", 8]
     - ["Are not", 9, 10]
@@ -124,7 +124,7 @@
   literal:
     - ["And", 1]
     - ["answered", 2]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["to the priest", 4, 5]
     - ["and", 6]
     - ["said", 7]
@@ -197,7 +197,7 @@
     - ["was", 3]
     - ["one", 4]
     - ["of the lads", 5, [6, lad, "παιδάριον"]]
-    - ["of Saul", [7, unrendered], 8]
+    - ["of Saoul", [7, unrendered], 8]
     - ["in", 9]
     - ["that", 12]
     - ["day", [10, absorbed], 11]
@@ -209,17 +209,17 @@
     - ["and", 17]
     - ["name", 18]
     - ["to him", 19]
-    - ["Doeg", [20, name, "Δωήκ"]]
-    - ["the Syrian,", 21, 22]
+    - ["Doek", [20, name, "Δωήκ"]]
+    - ["the Syros,", 21, 22]
     - ["grazing", [23, graze, "νέμω"]]
     - ["the mules", 24, [25, mule, "ἡμίονος"]]
-    - ["of Saul.", 26]
+    - ["of Saoul.", 26]
 
 - verse: 8
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["Abimelech,", [5, name, "Ἀβιμέλεχ"]]
@@ -264,7 +264,7 @@
     - ["you struck", [12, strike, "πατάσσω"]]
     - ["in", 13]
     - ["the valley", 14, [15, valley, "κοιλάς"]]
-    - ["of Elah;", [16, name, "Ἠλά"]]
+    - ["of Ela;", [16, name, "Ἠλά"]]
     - ["and", 17]
     - ["she/it", 18]
     - ["enfolded", [19, enfold, "ἐνειλέω"]]
@@ -284,7 +284,7 @@
     - ["this", 33]
     - ["here.", [34, here, "ἐνταῦθα"]]
     - ["And", 35]
-    - ["David", 37]
+    - ["Dauid", 37]
     - ["said,", 36]
     - ["Behold", [38, behold]]
     - ["[there]"]
@@ -303,7 +303,7 @@
     - ["her/it", 3]
     - ["to him;", 4]
     - ["and", 5]
-    - ["David", 7]
+    - ["Dauid", 7]
     - ["stood up", 6]
     - ["and", 8]
     - ["fled", 9]
@@ -312,27 +312,27 @@
     - ["day", [11, absorbed], 12]
     - ["out of", 14]
     - ["face", 15]
-    - ["of Saul.", 16]
+    - ["of Saoul.", 16]
     - ["And", 17]
-    - ["David", 19]
+    - ["Dauid", 19]
     - ["came", 18]
     - ["to", [20, to]]
-    - ["Achish", [21, name, "Ἀγχούς"]]
+    - ["Anchous", [21, name, "Ἀγχούς"]]
     - ["king", 22]
-    - ["of Gath;", [23, name, "Γέθ"]]
+    - ["of Geth;", [23, name, "Γέθ"]]
 
 - verse: 11
   status: draft
   literal:
     - ["and", 1]
     - ["the servants", 3, [4, servant, "παῖς"]]
-    - ["of Achish", [5, name, "Ἀγχούς"]]
+    - ["of Anchous", [5, name, "Ἀγχούς"]]
     - ["said", 2]
     - ["to", [6, to]]
     - ["him,", 7]
     - ["[Is] not", [8, not]]
     - ["this", 9]
-    - ["David", 10]
+    - ["Dauid", 10]
     - ["the king", 11, 12]
     - ["of the land?", 13, [14, land]]
     - ["[Was it] not", [15, not]]
@@ -340,13 +340,13 @@
     - ["the [ones] dancing in chorus", 18, [19, dance-in-chorus, "χορεύω"]]
     - ["were striking up", [17, strike-up, "ἐξάρχω"]]
     - ["saying,", 20]
-    - ["Saul", 22]
+    - ["Saoul", 22]
     - ["struck", 21]
     - ["in", 23]
     - ["his", 25]
     - ["thousands,", 24]
     - ["and", 26]
-    - ["David", 27]
+    - ["Dauid", 27]
     - ["in", 28]
     - ["his", 30]
     - ["myriads?", 29]
@@ -355,7 +355,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["put", 2]
     - ["the utterances", 4, 5]
     - ["in", 6]
@@ -366,9 +366,9 @@
     - ["exceedingly", 12]
     - ["from", 13]
     - ["face", 14]
-    - ["of Achish", [15, name, "Ἀγχούς"]]
+    - ["of Anchous", [15, name, "Ἀγχούς"]]
     - ["king", 16]
-    - ["of Gath.", [17, name, "Γέθ"]]
+    - ["of Geth.", [17, name, "Γέθ"]]
 
 - verse: 13
   status: draft
@@ -411,7 +411,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Achish", [3, name, "Ἀγχούς"]]
+    - ["Anchous", [3, name, "Ἀγχούς"]]
     - ["said", 2]
     - ["to", [4, to]]
     - ["his", 7]

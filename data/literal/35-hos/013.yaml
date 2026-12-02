@@ -106,7 +106,7 @@
     - ["up", {cont: 33}]
     - ["out of", 35]
     - ["land", [36, land]]
-    - ["of Egypt,", 37]
+    - ["of Aigyptos,", 37]
     - ["and", 38]
     - ["God", 39]
     - ["except", 40]
@@ -162,7 +162,7 @@
     - ["leopard", [8, leopard, "πάρδαλις"]]
     - ["according to", 9]
     - ["the way", 10, 11]
-    - ["of Assyrians;", [12, name, "Ἀσσύριος"]]
+    - ["of Assyrioi;", [12, name, "Ἀσσύριος"]]
 
 - verse: 8
   status: draft
@@ -330,7 +330,7 @@
 - verse: 16
   status: draft
   literal:
-    - ["Samaria", 2]
+    - ["Samareia", 2]
     - ["will be obliterated,", [1, obliterate, "ἀφανίζω"]]
     - ["because", [3, because]]
     - ["he/she/it withstood", 4]

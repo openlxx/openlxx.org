@@ -13,9 +13,9 @@
     - ["Israel's", [4, infinitive], [6, unrendered], 7]
     - ["being taken captive", [5, take-captive, "αἰχμαλωτίζω"]]
     - ["and", 8]
-    - ["Jerusalem's", [9, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem's", [9, name, "Ἰερουσαλήμ"]]
     - ["being laid waste", [10, lay-waste, "ἐρημόω"]]
-    - ["Jeremiah", [12, name, "Ἰερεμίας"]]
+    - ["Ieremias", [12, name, "Ἰερεμίας"]]
     - ["sat", 11]
     - ["weeping,", 13]
     - ["and", 14]
@@ -23,7 +23,7 @@
     - ["this", 18]
     - ["dirge", [16, absorbed], [17, dirge, "θρῆνος"]]
     - ["upon", 19]
-    - ["Jerusalem", [20, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [20, name, "Ἰερουσαλήμ"]]
     - ["and", 21]
     - ["said,", 22]
     - ["Aleph.", [23, name, "Ἄλεφ"]]
@@ -85,7 +85,7 @@
   status: draft
   literal:
     - ["Gimel.", [1, name, "Γίμελ"]]
-    - ["Judea", 3]
+    - ["Ioudaia", 3]
     - ["was resettled", [2, resettle, "μετοικίζω"]]
     - ["from", 4]
     - ["her", 6]
@@ -113,7 +113,7 @@
   literal:
     - ["Daleth.", [1, name, "Δάλεθ"]]
     - ["Ways", 2]
-    - ["of Zion", [3, name, "Σειών"]]
+    - ["of Seion", [3, name, "Σειών"]]
     - ["mourn", 4]
     - ["beside", 5]
     - ["not", [6, infinitive], 7]
@@ -170,7 +170,7 @@
 - verse: 6
   status: draft
   literal:
-    - ["Vav.", [1, name, "Οὐαύ"]]
+    - ["Ouau.", [1, name, "Οὐαύ"]]
     - ["And", 2]
     - ["all", 7]
     - ["her", 10]
@@ -178,7 +178,7 @@
     - ["was removed", [3, remove, "ἐξαίρω"]]
     - ["out of", 4]
     - ["daughter", 5]
-    - ["of Zion;", [6, name, "Σειών"]]
+    - ["of Seion;", [6, name, "Σειών"]]
     - ["her", 14]
     - ["rulers", [12, absorbed], 13]
     - ["came to be", 11]
@@ -199,8 +199,8 @@
 - verse: 7
   status: draft
   literal:
-    - ["Zayin.", [1, name, "Ζάιν"]]
-    - ["Jerusalem", [3, name, "Ἰερουσαλήμ"]]
+    - ["Zain.", [1, name, "Ζάιν"]]
+    - ["Ierousalem", [3, name, "Ἰερουσαλήμ"]]
     - ["remembered", 2]
     - ["days", 4]
     - ["of her/its", 6]
@@ -239,9 +239,9 @@
 - verse: 8
   status: draft
   literal:
-    - ["Heth.", [1, name, "Ἤθ"]]
+    - ["Eth.", [1, name, "Ἤθ"]]
     - ["Sin", 2]
-    - ["Jerusalem", [4, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [4, name, "Ἰερουσαλήμ"]]
     - ["sinned,", 3]
     - ["because of", [5, because-of]]
     - ["this", 6]
@@ -295,7 +295,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["Yod.", [1, name, "Ἰώδ"]]
+    - ["Iod.", [1, name, "Ἰώδ"]]
     - ["His", 3]
     - ["hand", 2]
     - ["he spread out", [4, spread-out, "ἐκπετάννυμι"]]
@@ -323,7 +323,7 @@
 - verse: 11
   status: draft
   literal:
-    - ["Kaph.", [1, name, "Χάφ"]]
+    - ["Chaph.", [1, name, "Χάφ"]]
     - ["All", 2]
     - ["her/its", 5]
     - ["people", [3, absorbed], 4]
@@ -348,7 +348,7 @@
 - verse: 12
   status: draft
   literal:
-    - ["Lamed.", [1, name, "Λάβδ"]]
+    - ["Labd.", [1, name, "Λάβδ"]]
     - ["The [ones] to", 2, [3, to]]
     - ["you", 4]
     - ["all", 5]
@@ -413,7 +413,7 @@
 - verse: 14
   status: draft
   literal:
-    - ["Nun.", [1, name, "Νούν"]]
+    - ["Noun.", [1, name, "Νούν"]]
     - ["He/she/it stayed awake", [2, stay-awake, "γρηγορέω"]]
     - ["upon", 3]
     - ["my", 6]
@@ -443,7 +443,7 @@
 - verse: 15
   status: draft
   literal:
-    - ["Samekh.", [1, name, "Σάμχ"]]
+    - ["Samch.", [1, name, "Σάμχ"]]
     - ["The Lord", 7, 8]
     - ["removed", [2, remove, "ἐξαίρω"]]
     - ["all", 3]
@@ -464,7 +464,7 @@
     - ["trod", [21, tread, "πατέω"]]
     - ["to virgin", [23, virgin, "παρθένος"]]
     - ["to daughter", 24]
-    - ["of Judah,", 25]
+    - ["of Ioudas,", 25]
     - ["upon", 26]
     - ["these", 27]
     - ["I", 28]
@@ -473,7 +473,7 @@
 - verse: 16
   status: draft
   literal:
-    - ["Ayin.", [1, name, "Ἄιν"]]
+    - ["Ain.", [1, name, "Ἄιν"]]
     - ["My", 4]
     - ["eye", [2, absorbed], 3]
     - ["brought down", [5, bring-down, "κατάγω"]]
@@ -498,8 +498,8 @@
 - verse: 17
   status: draft
   literal:
-    - ["Pe.", [1, name, "Φή"]]
-    - ["Zion", [3, name, "Σειών"]]
+    - ["Phe.", [1, name, "Φή"]]
+    - ["Seion", [3, name, "Σειών"]]
     - ["spread wide", [2, spread-wide, "διαπετάννυμι"]]
     - ["her", 5]
     - ["hands,", 4]
@@ -510,13 +510,13 @@
     - ["[The]"]
     - ["Lord", 12]
     - ["commanded", 11]
-    - ["Jacob;", [13, unrendered], 14]
+    - ["Iakob;", [13, unrendered], 14]
     - ["round about", 15]
     - ["of him", 16]
     - ["the [ones] afflicting", 17, [18, afflict, "θλίβω"]]
     - ["him", 19]
     - ["[are],"]
-    - ["Jerusalem", [21, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [21, name, "Ἰερουσαλήμ"]]
     - ["came to be", 20]
     - ["into", 22]
     - ["sitting apart", [23, sit-apart, "ἀποκάθημαι"]]
@@ -526,7 +526,7 @@
 - verse: 18
   status: draft
   literal:
-    - ["Tsade.", [1, name, "Τιαδή"]]
+    - ["Tiade.", [1, name, "Τιαδή"]]
     - ["Righteous", 2]
     - ["[the]"]
     - ["Lord", 4]
@@ -555,7 +555,7 @@
 - verse: 19
   status: draft
   literal:
-    - ["Qoph.", [1, name, "Κώφ"]]
+    - ["Koph.", [1, name, "Κώφ"]]
     - ["I called", 2]
     - ["my", 5]
     - ["lovers,", [3, absorbed], [4, lover, "ἐραστής"]]
@@ -585,7 +585,7 @@
 - verse: 20
   status: draft
   literal:
-    - ["Resh.", [1, name, "Ῥήχς"]]
+    - ["Rhechs.", [1, name, "Ῥήχς"]]
     - ["See,", 2]
     - ["Lord,", 3]
     - ["that", 4]
@@ -613,7 +613,7 @@
 - verse: 21
   status: draft
   literal:
-    - ["Shin.", [1, name, "Χσέν"]]
+    - ["Chsen.", [1, name, "Χσέν"]]
     - ["Hear", 2]
     - ["indeed", 3]
     - ["that", 4]
@@ -645,7 +645,7 @@
 - verse: 22
   status: draft
   literal:
-    - ["Tav.", [1, name, "Θαύ"]]
+    - ["Thau.", [1, name, "Θαύ"]]
     - ["May", [2, go-in, "εἰσέρχομαι"]]
     - ["all", 3]
     - ["their", 6]

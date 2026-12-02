@@ -38,11 +38,11 @@
     - ["[The]"]
     - ["Lord", 3]
     - ["out of", 4]
-    - ["Zion", [5, name, "Σειών"]]
+    - ["Seion", [5, name, "Σειών"]]
     - ["spoke forth,", [6, speak-forth, "φθέγγομαι"]]
     - ["and", 7]
     - ["out of", 8]
-    - ["Jerusalem", [9, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [9, name, "Ἰερουσαλήμ"]]
     - ["he/she/it gave", 10]
     - ["his", 12]
     - ["voice,", 11]
@@ -52,7 +52,7 @@
     - ["mourned,", [14, mourn, "πενθέω"]]
     - ["and", 19]
     - ["the summit", 21, [22, summit, "κορυφή"]]
-    - ["of Carmel", [23, unrendered], [24, name, "Κάρμηλος"]]
+    - ["of Karmelos", [23, unrendered], [24, name, "Κάρμηλος"]]
     - ["was dried up.", 20]
 - word: "amos.1.5#10"
   lemma: "Ὤν"
@@ -119,7 +119,7 @@
     - ["these", 3]
     - ["the Lord God", 5, 6, 7]
     - ["says,", 4]
-    - ["Tyre,", [8, name, "Τύρος"]]
+    - ["Tyros,", [8, name, "Τύρος"]]
     - ["from round about", 9]
     - ["your", 12]
     - ["land", [10, absorbed], [11, land]]
@@ -253,7 +253,7 @@
     - ["live,", 5]
     - ["in order that", 6]
     - ["the house", 11, 12]
-    - ["of Joseph", 13]
+    - ["of Ioseph", 13]
     - ["may not brighten", 7, [8, brighten, "ἀναλάμπω"]]
     - ["as", 9]
     - ["fire", 10]
@@ -320,7 +320,7 @@
     - ["I will resettle", 2]
     - ["you", 3]
     - ["beyond", 4]
-    - ["Damascus,", [5, name, "Δαμασκός"]]
+    - ["Damaskos,", [5, name, "Δαμασκός"]]
     - ["[the]"]
     - ["Lord", 7]
     - ["says,", 6]
@@ -332,7 +332,7 @@
 
 # Amos 6
 - word: "amos.6.1#4"
-  english: "Zion"
+  english: "Seion"
   why: "τοῖς ἐξουθενοῦσιν Σειών: Zion is the object (accusative), not \"to Zion\"."
 - word: "amos.6.2#25"
   sense: more
@@ -437,7 +437,7 @@
     - ["will go down", 28]
     - ["as", 29]
     - ["river", 30]
-    - ["of Egypt;", 31]
+    - ["of Aigyptos;", 31]
 - word: "amos.9.6#7"
   english: "his/its"
   why: "ἀνάβασιν αὐτοῦ: the Lord's; the rules took a thing (\"its\"); the open form."

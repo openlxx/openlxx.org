@@ -8,15 +8,15 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Rehoboam", 3]
+    - ["Rhoboam", 3]
     - ["came", 2]
     - ["into", 4]
-    - ["Jerusalem,", [5, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [5, name, "Ἰερουσαλήμ"]]
     - ["and", 6]
     - ["convened out", [7, convene-out, "ἐξεκκλησιάζω"]]
-    - ["Judah", [8, unrendered], 9]
+    - ["Ioudas", [8, unrendered], 9]
     - ["and", 10]
-    - ["Benjamin,", 11]
+    - ["Beniamin,", 11]
     - ["one hundred", 12]
     - ["eighty", 13]
     - ["thousands", 14]
@@ -29,7 +29,7 @@
     - ["Israel", 21]
     - ["of the kingdom's", [22, infinitive], 24, 25]
     - ["turning again", 23]
-    - ["to Rehoboam.", [26, unrendered], 27]
+    - ["to Rhoboam.", [26, unrendered], 27]
 
 - verse: 2
   status: draft
@@ -39,7 +39,7 @@
     - ["of [the] Lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
-    - ["Shemaiah", [6, name, "Σαμαίας"]]
+    - ["Samaias", [6, name, "Σαμαίας"]]
     - ["human", 7]
     - ["of God", [8, unrendered], 9]
     - ["saying", 10]
@@ -49,14 +49,14 @@
   literal:
     - ["Say", 1]
     - ["to", [2, to]]
-    - ["Rehoboam", 3]
+    - ["Rhoboam", 3]
     - ["the [one]", 4]
-    - ["of Solomon", [5, unrendered], [6, name, "Σαλωμών"]]
+    - ["of Salomon", [5, unrendered], [6, name, "Σαλωμών"]]
     - ["and", 7]
     - ["all", 8]
-    - ["Judah", 9]
+    - ["Ioudas", 9]
     - ["and", 10]
-    - ["Benjamin", 11]
+    - ["Beniamin", 11]
     - ["saying", 12]
 
 - verse: 4
@@ -92,78 +92,78 @@
     - ["not", [33, infinitive], 34]
     - ["to go", 35]
     - ["upon", 36]
-    - ["Jeroboam.", [37, name, "Ἰεροβοάμ"]]
+    - ["Ieroboam.", [37, name, "Ἰεροβοάμ"]]
 
 - verse: 5
   status: draft
   literal:
     - ["And", 1]
-    - ["Rehoboam", 3]
+    - ["Rhoboam", 3]
     - ["resided", 2]
     - ["into", 4]
-    - ["Jerusalem,", [5, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [5, name, "Ἰερουσαλήμ"]]
     - ["and", 6]
     - ["built", 7]
     - ["walled", [9, walled, "τειχήρης"]]
     - ["cities", 8]
     - ["in", 10]
-    - ["Judea.", [11, unrendered], 12]
+    - ["Ioudaia.", [11, unrendered], 12]
 
 - verse: 6
   status: draft
   literal:
     - ["And", 1]
     - ["he/she/it built", 2]
-    - ["Bethlehem", [3, unrendered], [4, name, "Βηθλέεμ"]]
+    - ["Bethleem", [3, unrendered], [4, name, "Βηθλέεμ"]]
     - ["and", 5]
     - ["Apan", [6, name, "Ἀπάν"]]
     - ["and", 7]
-    - ["Tekoa,", [8, name, "Θεκῶε"]]
+    - ["Thekoe,", [8, name, "Θεκῶε"]]
 
 - verse: 7
   status: draft
   literal:
     - ["and", 1]
-    - ["Beth-zur", [2, name, "Βαιθσούρ"]]
+    - ["Baithsour", [2, name, "Βαιθσούρ"]]
     - ["and", 3]
-    - ["Succoth", [4, unrendered], [5, name, "Σοκχώθ"]]
+    - ["Sokchoth", [4, unrendered], [5, name, "Σοκχώθ"]]
     - ["and", 6]
-    - ["Adullam,", [7, unrendered], [8, name, "Ὀδολλάμ"]]
+    - ["Odollam,", [7, unrendered], [8, name, "Ὀδολλάμ"]]
 
 - verse: 8
   status: draft
   literal:
     - ["and", 1]
-    - ["Gath", [2, unrendered], [3, name, "Γέθ"]]
+    - ["Geth", [2, unrendered], [3, name, "Γέθ"]]
     - ["and", 4]
-    - ["Mareshah", [5, unrendered], [6, name, "Μαρεισά"]]
+    - ["Mareisa", [5, unrendered], [6, name, "Μαρεισά"]]
     - ["and", 7]
-    - ["Ziph,", [8, unrendered], [9, name, "Ζείφ"]]
+    - ["Zeiph,", [8, unrendered], [9, name, "Ζείφ"]]
 
 - verse: 9
   status: draft
   literal:
     - ["and", 1]
-    - ["Adoraim", [2, unrendered], [3, name, "Ἀδωραί"]]
+    - ["Adorai", [2, unrendered], [3, name, "Ἀδωραί"]]
     - ["and", 4]
-    - ["Lachish", [5, name, "Λαχείς"]]
+    - ["Lacheis", [5, name, "Λαχείς"]]
     - ["and", 6]
-    - ["Azekah,", [7, unrendered], [8, name, "Ἀζηκά"]]
+    - ["Azeka,", [7, unrendered], [8, name, "Ἀζηκά"]]
 
 - verse: 10
   status: draft
   literal:
     - ["and", 1]
-    - ["Zorah", [2, unrendered], [3, name, "Σαραά"]]
+    - ["Saraa", [2, unrendered], [3, name, "Σαραά"]]
     - ["and", 4]
     - ["Aldon", [5, unrendered], [6, name, "Ἀλδών"]]
     - ["and", 7]
-    - ["Hebron", [8, unrendered], [9, name, "Χεβρών"]]
+    - ["Chebron", [8, unrendered], [9, name, "Χεβρών"]]
     - ["which", [10, which, "ὅς"]]
     - ["is", 11]
-    - ["of Judah", [12, unrendered], 13]
+    - ["of Ioudas", [12, unrendered], 13]
     - ["and", 14]
-    - ["Benjamin,", 15]
+    - ["Beniamin,", 15]
     - ["walled", [17, walled, "τειχήρης"]]
     - ["cities.", 16]
 
@@ -204,9 +204,9 @@
     - ["multitude", 13]
     - ["exceedingly;", 14]
     - ["and", 15]
-    - ["Judah", 18]
+    - ["Ioudas", 18]
     - ["and", 19]
-    - ["Benjamin", 20]
+    - ["Beniamin", 20]
     - ["were", 16]
     - ["to him/it.", 17]
 
@@ -214,7 +214,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Levites", 2, [3, name, "Λευίτης"]]
+    - ["the Leuitai", 2, [3, name, "Λευίτης"]]
     - ["and", 4]
     - ["the priests", 5, 6]
     - ["who", 7]
@@ -233,7 +233,7 @@
   status: draft
   literal:
     - ["because", [1, because]]
-    - ["the Levites", 3, [4, name, "Λευίτης"]]
+    - ["the Leuitai", 3, [4, name, "Λευίτης"]]
     - ["forsook", [2, forsake, "ἐγκαταλείπω"]]
     - ["the tentings", 5, [6, tenting, "σκήνωμα"]]
     - ["of their", 9]
@@ -241,11 +241,11 @@
     - ["and", 10]
     - ["went", 11]
     - ["to", [12, to]]
-    - ["Judah", 13]
+    - ["Ioudas", 13]
     - ["into", 14]
-    - ["Jerusalem,", [15, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [15, name, "Ἰερουσαλήμ"]]
     - ["because", [16, because]]
-    - ["Jeroboam", [19, name, "Ἰεροβοάμ"]]
+    - ["Ieroboam", [19, name, "Ἰεροβοάμ"]]
     - ["and", 20]
     - ["his", 23]
     - ["sons", [21, absorbed], 22]
@@ -271,7 +271,7 @@
     - ["and", 13]
     - ["to the calves,", 14, [15, calf, "μόσχος"]]
     - ["which", 16]
-    - ["Jeroboam", [18, name, "Ἰεροβοάμ"]]
+    - ["Ieroboam", [18, name, "Ἰεροβοάμ"]]
     - ["made;", 17]
 
 - verse: 16
@@ -296,7 +296,7 @@
     - ["and", 16]
     - ["came", 17]
     - ["into", 18]
-    - ["Jerusalem", [19, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [19, name, "Ἰερουσαλήμ"]]
     - ["to sacrifice", [20, sacrifice, "θύω"]]
     - ["to [the] Lord", 21]
     - ["God", 22]
@@ -309,11 +309,11 @@
     - ["And", 1]
     - ["they made strong", [2, make-strong, "κατισχύω"]]
     - ["the kingdom", 3, 4]
-    - ["of Judah;", 5]
+    - ["of Ioudas;", 5]
     - ["and", 6]
     - ["he/she/it made strong", [7, make-strong, "κατισχύω"]]
-    - ["Rehoboam", 8]
-    - ["the [one] of Solomon", 9, [10, unrendered], [11, name, "Σαλωμών"]]
+    - ["Rhoboam", 8]
+    - ["the [one] of Salomon", 9, [10, unrendered], [11, name, "Σαλωμών"]]
     - ["into", 12]
     - ["three", 14]
     - ["years,", 13]
@@ -321,9 +321,9 @@
     - ["he/she/it went", 16]
     - ["in", 17]
     - ["the ways", 18, 19]
-    - ["of David", 20]
+    - ["of Dauid", 20]
     - ["and", 21]
-    - ["of Solomon", [22, name, "Σαλωμών"]]
+    - ["of Salomon", [22, name, "Σαλωμών"]]
     - ["three", 24]
     - ["years.", 23]
 
@@ -331,19 +331,19 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Rehoboam", 4]
+    - ["Rhoboam", 4]
     - ["took", 2]
     - ["to himself", 3]
     - ["woman", 5]
-    - ["Mahalath", [6, unrendered], [7, name, "Μολλάθ"]]
+    - ["Mollath", [6, unrendered], [7, name, "Μολλάθ"]]
     - ["daughter", 8]
-    - ["of Jerimoth", [9, name, "Ἰεριμούθ"]]
+    - ["of Ierimouth", [9, name, "Ἰεριμούθ"]]
     - ["son", 10]
-    - ["of David,", 11]
+    - ["of Dauid,", 11]
     - ["Baia", [12, name, "Βαία"]]
     - ["daughter", 13]
     - ["of Eliab", [14, name, "Ἐλιάβ"]]
-    - ["of Jesse.", [15, unrendered], 16]
+    - ["of Iessai.", [15, unrendered], 16]
 
 - verse: 19
   status: draft
@@ -352,11 +352,11 @@
     - ["he/she/it bore", 2]
     - ["to him", 3]
     - ["sons", 4]
-    - ["Jeush", [5, unrendered], [6, name, "Ἰαούθ"]]
+    - ["Iaouth", [5, unrendered], [6, name, "Ἰαούθ"]]
     - ["and", 7]
-    - ["Shemariah", [8, unrendered], [9, name, "Σαμαρίας"]]
+    - ["Samarias", [8, unrendered], [9, name, "Σαμαρίας"]]
     - ["and", 10]
-    - ["Roollam.", [11, unrendered], [12, name, "Ῥοολλάμ"]]
+    - ["Rhoollam.", [11, unrendered], [12, name, "Ῥοολλάμ"]]
 
 - verse: 20
   status: draft
@@ -366,17 +366,17 @@
     - ["these", 3]
     - ["he/she/it took", 4]
     - ["to himself/itself", 5]
-    - ["Maacah", [6, unrendered], [7, name, "Μααχά"]]
+    - ["Maacha", [6, unrendered], [7, name, "Μααχά"]]
     - ["daughter", 8]
-    - ["of Absalom,", [9, name, "Ἀβεσσαλώμ"]]
+    - ["of Abessalom,", [9, name, "Ἀβεσσαλώμ"]]
     - ["and", 10]
     - ["he/she/it bore", 11]
     - ["to him", 12]
-    - ["Abijah", [13, unrendered], 14]
+    - ["Abia", [13, unrendered], 14]
     - ["and", 15]
-    - ["Ieththi", [16, unrendered], [17, name, "Ἰεθθεί"]]
+    - ["Ieththei", [16, unrendered], [17, name, "Ἰεθθεί"]]
     - ["and", 18]
-    - ["Ziza", [19, unrendered], [20, name, "Ζειζά"]]
+    - ["Zeiza", [19, unrendered], [20, name, "Ζειζά"]]
     - ["and", 21]
     - ["Emmoth.", [22, unrendered], [23, name, "Ἐμμώθ"]]
 
@@ -384,11 +384,11 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Rehoboam", 3]
+    - ["Rhoboam", 3]
     - ["loved", 2]
-    - ["Maacah", [4, unrendered], [5, name, "Μααχά"]]
+    - ["Maacha", [4, unrendered], [5, name, "Μααχά"]]
     - ["daughter", 6]
-    - ["of Absalom", [7, name, "Ἀβεσσαλώμ"]]
+    - ["of Abessalom", [7, name, "Ἀβεσσαλώμ"]]
     - ["beyond", 8]
     - ["all", 9]
     - ["his", 12]
@@ -420,8 +420,8 @@
     - ["he/she/it installed", 2]
     - ["into", 3]
     - ["ruler", 4]
-    - ["Abijah", 5]
-    - ["the [one] of Maacah", 6, [7, unrendered], [8, name, "Μααχά"]]
+    - ["Abia", 5]
+    - ["the [one] of Maacha", 6, [7, unrendered], [8, name, "Μααχά"]]
     - ["into", 9]
     - ["governing", 10]
     - ["in", 11]
@@ -444,9 +444,9 @@
     - ["in", 10]
     - ["all", 11]
     - ["the borders", 12, 13]
-    - ["of Judah", 14]
+    - ["of Ioudas", 14]
     - ["and", 15]
-    - ["Benjamin", 16]
+    - ["Beniamin", 16]
     - ["and", 17]
     - ["in", 18]
     - ["the fortified", 19, [21, attributive], [22, fortified, "ὀχυρός"]]

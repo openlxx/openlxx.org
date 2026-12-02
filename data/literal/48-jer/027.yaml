@@ -29,7 +29,7 @@
     - ["them", 3]
     - ["to", [4, to]]
     - ["king", 5]
-    - ["of Idumea", 6]
+    - ["of Idoumaia", 6]
     - ["and", 7]
     - ["to", [8, to]]
     - ["king", 9]
@@ -42,7 +42,7 @@
     - ["and", 16]
     - ["to", [17, to]]
     - ["king", 18]
-    - ["of Tyre", 19]
+    - ["of Tyros", 19]
     - ["and", 20]
     - ["to", [21, to]]
     - ["king", 22]
@@ -56,11 +56,11 @@
     - ["their", 32]
     - ["encounter", 31]
     - ["into", 33]
-    - ["Jerusalem", [34, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [34, name, "Ἰερουσαλήμ"]]
     - ["to", [35, to]]
-    - ["Zedekiah", [36, name, "Σεδεκίας"]]
+    - ["Sedekias", [36, name, "Σεδεκίας"]]
     - ["king", 37]
-    - ["of Judah.", 38]
+    - ["of Ioudas.", 38]
 
 - verse: 4
   status: draft
@@ -113,7 +113,7 @@
   literal:
     - ["I gave", 1]
     - ["the earth", 2, 3]
-    - ["to Nebuchadnezzar", [4, unrendered], [5, name, "Ναβουχοδονοσόρ"]]
+    - ["to Nabouchodonosor", [4, unrendered], [5, name, "Ναβουχοδονοσόρ"]]
     - ["king", 6]
     - ["of Babylon", 7]
     - ["to slave", 8]
@@ -232,9 +232,9 @@
   literal:
     - ["And", 1]
     - ["to", [2, to]]
-    - ["Zedekiah", [3, name, "Σεδεκίας"]]
+    - ["Sedekias", [3, name, "Σεδεκίας"]]
     - ["king", 4]
-    - ["of Judah", 5]
+    - ["of Ioudas", 5]
     - ["I spoke", 6]
     - ["according to", 7]
     - ["all", 8]
@@ -366,9 +366,9 @@
     - ["did not take,", 2, 3]
     - ["when", 6]
     - ["he/she/it exiled", [7, exile, "ἀποικίζω"]]
-    - ["Jeconiah", [8, unrendered], 9]
+    - ["Iechonias", [8, unrendered], 9]
     - ["out of", 10]
-    - ["Jerusalem,", [11, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [11, name, "Ἰερουσαλήμ"]]
 
 - verse: 22
   status: draft

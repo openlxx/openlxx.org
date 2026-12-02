@@ -11,7 +11,7 @@
     - ["it came to be", 2]
     - ["on which", 3]
     - ["day", 4]
-    - ["Moses", 6]
+    - ["Moyses", 6]
     - ["completed", 5]
     - ["so as", 7]
     - ["to set up", [8, set-up, "ἀνίστημι"]]
@@ -96,7 +96,7 @@
     - ["Lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["saying", 6]
 
 - verse: 5
@@ -115,7 +115,7 @@
     - ["and", 15]
     - ["you will give", 16]
     - ["them", 17]
-    - ["to the Levites,", 18, [19, name, "Λευίτης"]]
+    - ["to the Leuitai,", 18, [19, name, "Λευίτης"]]
     - ["to each", 20]
     - ["according to", 21]
     - ["his/its", [22, absorbed], 23]
@@ -125,14 +125,14 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["having taken", 2]
     - ["the wagons", 4, [5, wagon, "ἅμαξα"]]
     - ["and", 6]
     - ["the oxen", 7, 8]
     - ["gave", 9]
     - ["them", 10]
-    - ["to the Levites.", 11, [12, name, "Λευίτης"]]
+    - ["to the Leuitai.", 11, [12, name, "Λευίτης"]]
 
 - verse: 7
   status: draft
@@ -144,7 +144,7 @@
     - ["oxen", 7]
     - ["he/she/it gave", 8]
     - ["to the sons", 9, 10]
-    - ["of Gershon", [11, name, "Γηρσών"]]
+    - ["of Gerson", [11, name, "Γηρσών"]]
     - ["according to", 12]
     - ["their", 15]
     - ["ministries,", [13, absorbed], 14]
@@ -160,7 +160,7 @@
     - ["oxen", 8]
     - ["he/she/it gave", 9]
     - ["to the sons", 10, 11]
-    - ["of Merari", [12, name, "Μεραρεί"]]
+    - ["of Merarei", [12, name, "Μεραρεί"]]
     - ["according to", 13]
     - ["their", 16]
     - ["ministries,", [14, absorbed], 15]
@@ -175,7 +175,7 @@
   literal:
     - ["And", 1]
     - ["to the sons", 2, 3]
-    - ["of Kohath", [4, name, "Καάθ"]]
+    - ["of Kaath", [4, name, "Καάθ"]]
     - ["he/she/it did not give,", 5, 6]
     - ["because", [7, because]]
     - ["the ministrations", 8, [9, ministration, "λειτούργημα"]]
@@ -215,7 +215,7 @@
     - ["Lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Moses,", 5]
+    - ["Moyses,", 5]
     - ["One", 7]
     - ["ruler", 6]
     - ["according to", 8]
@@ -241,12 +241,12 @@
     - ["his/its", 12]
     - ["gift", [10, absorbed], 11]
     - ["was", 2]
-    - ["Nahshon", 13]
+    - ["Naasson", 13]
     - ["son", 14]
-    - ["of Amminadab,", [15, name, "Ἀμειναδάβ"]]
+    - ["of Ameinadab,", [15, name, "Ἀμειναδάβ"]]
     - ["ruler", 16]
     - ["of the tribe", 17, 18]
-    - ["of Judah.", 19]
+    - ["of Ioudas.", 19]
 
 - verse: 13
   status: draft
@@ -336,18 +336,18 @@
     - ["five;", 14]
     - ["this", 15]
     - ["gift", [16, absorbed], 17]
-    - ["of Nahshon", 18]
+    - ["of Naasson", 18]
     - ["son", 19]
-    - ["of Amminadab.", [20, name, "Ἀμειναδάβ"]]
+    - ["of Ameinadab.", [20, name, "Ἀμειναδάβ"]]
 
 - verse: 18
   status: draft
   literal:
     - ["On the second", 1, [3, attributive], 4]
     - ["day", 2]
-    - ["Nethanel", 6]
+    - ["Nathanael", 6]
     - ["son", 7]
-    - ["of Zuar", [8, name, "Σωγάρ"]]
+    - ["of Sogar", [8, name, "Σωγάρ"]]
     - ["offered,", 5]
     - ["ruler", 9]
     - ["of the tribe", 10, 11]
@@ -440,9 +440,9 @@
     - ["five;", 13]
     - ["this", 14]
     - ["gift", [15, absorbed], 16]
-    - ["of Nethanel", 17]
+    - ["of Nathanael", 17]
     - ["son", 18]
-    - ["of Zuar.", [19, name, "Σωγάρ"]]
+    - ["of Sogar.", [19, name, "Σωγάρ"]]
 
 - verse: 24
   status: draft
@@ -451,10 +451,10 @@
     - ["day", 2]
     - ["ruler", 5]
     - ["of the sons", 6, 7]
-    - ["of Zebulun,", 8]
+    - ["of Zaboulon,", 8]
     - ["Eliab", [9, name, "Ἐλιάβ"]]
     - ["son", 10]
-    - ["of Helon.", [11, name, "Χαιλών"]]
+    - ["of Chailon.", [11, name, "Χαιλών"]]
 
 - verse: 25
   status: draft
@@ -541,7 +541,7 @@
     - ["gift", [13, absorbed], 14]
     - ["of Eliab", [15, name, "Ἐλιάβ"]]
     - ["son", 16]
-    - ["of Helon.", [17, name, "Χαιλών"]]
+    - ["of Chailon.", [17, name, "Χαιλών"]]
 
 - verse: 30
   status: draft
@@ -550,10 +550,10 @@
     - ["day", 2]
     - ["ruler", 5]
     - ["of the sons", 6, 7]
-    - ["of Reuben,", 8]
-    - ["Elizur", [9, name, "Ἐλεισούρ"]]
+    - ["of Rhouben,", 8]
+    - ["Eleisour", [9, name, "Ἐλεισούρ"]]
     - ["son", 10]
-    - ["of Shedeur.", [11, name, "Σεδιούρ"]]
+    - ["of Sediour.", [11, name, "Σεδιούρ"]]
 
 - verse: 31
   status: draft
@@ -640,9 +640,9 @@
     - ["five;", 13]
     - ["this", 14]
     - ["gift", [15, absorbed], 16]
-    - ["of Elizur", [17, name, "Ἐλεισούρ"]]
+    - ["of Eleisour", [17, name, "Ἐλεισούρ"]]
     - ["son", 18]
-    - ["of Shedeur.", [19, name, "Σεδιούρ"]]
+    - ["of Sediour.", [19, name, "Σεδιούρ"]]
 
 - verse: 36
   status: draft
@@ -651,10 +651,10 @@
     - ["day", 2]
     - ["ruler", 5]
     - ["of the sons", 6, 7]
-    - ["of Simeon,", 8]
-    - ["Shelumiel", [9, name, "Σαλαμιήλ"]]
+    - ["of Symeon,", 8]
+    - ["Salamiel", [9, name, "Σαλαμιήλ"]]
     - ["son", 10]
-    - ["of Zurishaddai.", [11, name, "Σουρεισαδαί"]]
+    - ["of Soureisadai.", [11, name, "Σουρεισαδαί"]]
 
 - verse: 37
   status: draft
@@ -739,9 +739,9 @@
     - ["five;", 11]
     - ["this", 12]
     - ["gift", [13, absorbed], 14]
-    - ["of Shelumiel", [15, name, "Σαλαμιήλ"]]
+    - ["of Salamiel", [15, name, "Σαλαμιήλ"]]
     - ["son", 16]
-    - ["of Zurishaddai.", [17, name, "Σουρεισαδαί"]]
+    - ["of Soureisadai.", [17, name, "Σουρεισαδαί"]]
 
 - verse: 42
   status: draft
@@ -751,9 +751,9 @@
     - ["ruler", 5]
     - ["of the sons", 6, 7]
     - ["of Gad,", 8]
-    - ["Eliasaph", [9, name, "Ἐλεισάφ"]]
+    - ["Eleisaph", [9, name, "Ἐλεισάφ"]]
     - ["son", 10]
-    - ["of Reuel.", [11, name, "Ῥαγουήλ"]]
+    - ["of Rhagouel.", [11, name, "Ῥαγουήλ"]]
 
 - verse: 43
   status: draft
@@ -840,9 +840,9 @@
     - ["five;", 13]
     - ["this", 14]
     - ["gift", [15, absorbed], 16]
-    - ["of Eliasaph", [17, name, "Ἐλεισάφ"]]
+    - ["of Eleisaph", [17, name, "Ἐλεισάφ"]]
     - ["son", 18]
-    - ["of Reuel.", [19, name, "Ῥαγουήλ"]]
+    - ["of Rhagouel.", [19, name, "Ῥαγουήλ"]]
 
 - verse: 48
   status: draft
@@ -852,9 +852,9 @@
     - ["ruler", 5]
     - ["of the sons", 6, 7]
     - ["of Ephraim,", 8]
-    - ["Elishama", [9, name, "Ἐλεισαμά"]]
+    - ["Eleisama", [9, name, "Ἐλεισαμά"]]
     - ["son", 10]
-    - ["of Ammihud.", [11, name, "Ἐμιούδ"]]
+    - ["of Emioud.", [11, name, "Ἐμιούδ"]]
 
 - verse: 49
   status: draft
@@ -941,9 +941,9 @@
     - ["five;", 13]
     - ["this", 14]
     - ["gift", [15, absorbed], 16]
-    - ["of Elishama", [17, name, "Ἐλεισαμά"]]
+    - ["of Eleisama", [17, name, "Ἐλεισαμά"]]
     - ["son", 18]
-    - ["of Ammihud.", [19, name, "Ἐμιούδ"]]
+    - ["of Emioud.", [19, name, "Ἐμιούδ"]]
 
 - verse: 54
   status: draft
@@ -952,10 +952,10 @@
     - ["day", 2]
     - ["ruler", 5]
     - ["of the sons", 6, 7]
-    - ["of Manasseh,", 8]
+    - ["of Manasse,", 8]
     - ["Gamaliel", 9]
     - ["son", 10]
-    - ["of Pedahzur.", [11, name, "Φαδασούρ"]]
+    - ["of Phadasour.", [11, name, "Φαδασούρ"]]
 
 - verse: 55
   status: draft
@@ -1044,7 +1044,7 @@
     - ["gift", [15, absorbed], 16]
     - ["of Gamaliel", 17]
     - ["son", 18]
-    - ["of Pedahzur.", [19, name, "Φαδασούρ"]]
+    - ["of Phadasour.", [19, name, "Φαδασούρ"]]
 
 - verse: 60
   status: draft
@@ -1053,10 +1053,10 @@
     - ["day", 2]
     - ["ruler", 5]
     - ["of the sons", 6, 7]
-    - ["of Benjamin,", 8]
-    - ["Abidan", [9, name, "Ἀβειδάν"]]
+    - ["of Beniamin,", 8]
+    - ["Abeidan", [9, name, "Ἀβειδάν"]]
     - ["son", 10]
-    - ["of Gideoni.", [11, name, "Γεδεωνεί"]]
+    - ["of Gedeonei.", [11, name, "Γεδεωνεί"]]
 
 - verse: 61
   status: draft
@@ -1143,9 +1143,9 @@
     - ["five;", 13]
     - ["this", 14]
     - ["gift", [15, absorbed], 16]
-    - ["of Abidan", [17, name, "Ἀβειδάν"]]
+    - ["of Abeidan", [17, name, "Ἀβειδάν"]]
     - ["son", 18]
-    - ["of Gideoni.", [19, name, "Γεδεωνεί"]]
+    - ["of Gedeonei.", [19, name, "Γεδεωνεί"]]
 
 - verse: 66
   status: draft
@@ -1155,9 +1155,9 @@
     - ["ruler", 5]
     - ["of the sons", 6, 7]
     - ["of Dan,", [8, name, "Δάν"]]
-    - ["Ahiezer", [9, name, "Ἀχιέζερ"]]
+    - ["Achiezer", [9, name, "Ἀχιέζερ"]]
     - ["son", 10]
-    - ["of Ammishaddai;", [11, name, "Ἀμεισαδαί"]]
+    - ["of Ameisadai;", [11, name, "Ἀμεισαδαί"]]
 
 - verse: 67
   status: draft
@@ -1244,9 +1244,9 @@
     - ["five;", 13]
     - ["this", 14]
     - ["gift", [15, absorbed], 16]
-    - ["of Ahiezer", [17, name, "Ἀχιέζερ"]]
+    - ["of Achiezer", [17, name, "Ἀχιέζερ"]]
     - ["son", 18]
-    - ["of Ammishaddai.", [19, name, "Ἀμεισαδαί"]]
+    - ["of Ameisadai.", [19, name, "Ἀμεισαδαί"]]
 
 - verse: 72
   status: draft
@@ -1255,10 +1255,10 @@
     - ["day", 2]
     - ["ruler", 5]
     - ["of the sons", 6, 7]
-    - ["of Asher,", 8]
-    - ["Pagiel", [9, name, "Φαγαιήλ"]]
+    - ["of Aser,", 8]
+    - ["Phagaiel", [9, name, "Φαγαιήλ"]]
     - ["son", 10]
-    - ["of Ocran.", [11, name, "Ἐχράν"]]
+    - ["of Echran.", [11, name, "Ἐχράν"]]
 
 - verse: 73
   status: draft
@@ -1345,9 +1345,9 @@
     - ["five;", 13]
     - ["this", 14]
     - ["gift", [15, absorbed], 16]
-    - ["of Pagiel", [17, name, "Φαγαιήλ"]]
+    - ["of Phagaiel", [17, name, "Φαγαιήλ"]]
     - ["son", 18]
-    - ["of Ocran.", [19, name, "Ἐχράν"]]
+    - ["of Echran.", [19, name, "Ἐχράν"]]
 
 - verse: 78
   status: draft
@@ -1356,10 +1356,10 @@
     - ["day", 2]
     - ["ruler", 5]
     - ["of the sons", 6, 7]
-    - ["of Naphtali,", [8, name, "Νεφθαλεί"]]
-    - ["Ahira", [9, name, "Ἀχειρέ"]]
+    - ["of Nephthalei,", [8, name, "Νεφθαλεί"]]
+    - ["Acheire", [9, name, "Ἀχειρέ"]]
     - ["son", 10]
-    - ["of Enan.", [11, enan, "Αἰνάν"]]
+    - ["of Ainan.", [11, enan, "Αἰνάν"]]
 
 - verse: 79
   status: draft
@@ -1446,9 +1446,9 @@
     - ["five;", 13]
     - ["this", 14]
     - ["gift", [15, absorbed], 16]
-    - ["of Ahira", [17, name, "Ἀχειρέ"]]
+    - ["of Acheire", [17, name, "Ἀχειρέ"]]
     - ["son", 18]
-    - ["of Enan.", [19, enan, "Αἰνάν"]]
+    - ["of Ainan.", [19, enan, "Αἰνάν"]]
 
 - verse: 84
   status: draft
@@ -1579,7 +1579,7 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["Moses's", [2, infinitive], 4]
+    - ["Moyses's", [2, infinitive], 4]
     - ["entering", [3, enter, "εἰσπορεύομαι"]]
     - ["into", 5]
     - ["the tent", 6, 7]

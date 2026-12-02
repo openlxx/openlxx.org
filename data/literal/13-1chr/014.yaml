@@ -8,13 +8,13 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Hiram", [3, name, "Χειράμ"]]
+    - ["Cheiram", [3, name, "Χειράμ"]]
     - ["king", 4]
-    - ["of Tyre", 5]
+    - ["of Tyros", 5]
     - ["sent", 2]
     - ["messengers", [6, messenger]]
     - ["to", [7, to]]
-    - ["David", 8]
+    - ["Dauid", 8]
     - ["and", 9]
     - ["cedar", [11, cedar, "κέδρινος"]]
     - ["trees", 10]
@@ -31,7 +31,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["knew", 2]
     - ["that", 4]
     - ["[the]"]
@@ -55,15 +55,15 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["took", 2]
     - ["further", 4]
     - ["women", 5]
     - ["in", 6]
-    - ["Jerusalem;", [7, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem;", [7, name, "Ἰερουσαλήμ"]]
     - ["and", 8]
     - ["were borne", [9, bear, "τίκτω"]]
-    - ["to David", 10]
+    - ["to Dauid", 10]
     - ["further", 11]
     - ["sons", 12]
     - ["and", 13]
@@ -82,21 +82,21 @@
     - ["were", 9]
     - ["to him", 10]
     - ["in", 11]
-    - ["Jerusalem;", [12, name, "Ἰερουσαλήμ"]]
-    - ["Shammua,", [13, name, "Σαμμοῦς"]]
+    - ["Ierousalem;", [12, name, "Ἰερουσαλήμ"]]
+    - ["Sammous,", [13, name, "Σαμμοῦς"]]
     - ["Isoboam,", [14, name, "Ἰσοβοάμ"]]
     - ["Nathan,", [15, name, "Ναθάν"]]
-    - ["Solomon", [16, name, "Σαλωμών"]]
+    - ["Salomon", [16, name, "Σαλωμών"]]
 
 - verse: 5
   status: draft
   literal:
     - ["and", 1]
-    - ["Ibhar", [2, name, "Ἐβεάρ"]]
+    - ["Ebear", [2, name, "Ἐβεάρ"]]
     - ["and", 3]
     - ["Ektae", [4, name, "Ἐκτᾶε"]]
     - ["and", 5]
-    - ["Eliphelet", [6, name, "Ἐλειφάλεθ"]]
+    - ["Eleiphaleth", [6, name, "Ἐλειφάλεθ"]]
 
 - verse: 6
   status: draft
@@ -104,17 +104,17 @@
     - ["and", 1]
     - ["Naged", [2, name, "Ναγέδ"]]
     - ["and", 3]
-    - ["Nepheg", [4, name, "Νάφεκ"]]
+    - ["Naphek", [4, name, "Νάφεκ"]]
     - ["and", 5]
-    - ["Januu", [6, name, "Ἰανουού"]]
+    - ["Ianouou", [6, name, "Ἰανουού"]]
 
 - verse: 7
   status: draft
   literal:
     - ["and", 1]
-    - ["Elishama", [2, name, "Ἐλεισαμά"]]
+    - ["Eleisama", [2, name, "Ἐλεισαμά"]]
     - ["and", 3]
-    - ["Beeliada", [4, name, "Βαλεγδᾶε"]]
+    - ["Balegdae", [4, name, "Βαλεγδᾶε"]]
     - ["and", 5]
     - ["Emphalet.", [6, name, "Ἐμφάλετ"]]
 
@@ -125,7 +125,7 @@
     - ["Philistines", [3, name, "ἀλλόφυλος"]]
     - ["heard", 2]
     - ["that", 4]
-    - ["David", 6]
+    - ["Dauid", 6]
     - ["king", 7]
     - ["was anointed", [5, anoint, "χρίω"]]
     - ["upon", 8]
@@ -136,9 +136,9 @@
     - ["the Philistines", 14, [15, name, "ἀλλόφυλος"]]
     - ["went up", 12]
     - ["to seek", 16]
-    - ["David;", [17, unrendered], 18]
+    - ["Dauid;", [17, unrendered], 18]
     - ["and", 19]
-    - ["David", 21]
+    - ["Dauid", 21]
     - ["heard,", 20]
     - ["and", 22]
     - ["went forth", 23]
@@ -162,7 +162,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["asked", 2]
     - ["through", 4]
     - ["God", [5, unrendered], 6]
@@ -195,14 +195,14 @@
     - ["And", 1]
     - ["he/she/it went up", 2]
     - ["into", 3]
-    - ["Baal-perazim,", [4, name, "Φααλφαθισείμ"]]
+    - ["Phaalphathiseim,", [4, name, "Φααλφαθισείμ"]]
     - ["and", 5]
-    - ["David", 9]
+    - ["Dauid", 9]
     - ["struck", 6]
     - ["them", 7]
     - ["there;", 8]
     - ["and", 10]
-    - ["David", 12]
+    - ["Dauid", 12]
     - ["said,", 11]
     - ["He/she/it broke through", [13, break-through, "διακόπτω"]]
     - ["my", 16]
@@ -220,7 +220,7 @@
     - ["of that", 30]
     - ["place,", [28, absorbed], 29]
     - ["Breakthrough", [31, breakthrough, "διακοπή"]]
-    - ["of Perazim.", [32, name, "Φαρισίν"]]
+    - ["of Pharisin.", [32, name, "Φαρισίν"]]
 
 - verse: 12
   status: draft
@@ -230,7 +230,7 @@
     - ["their", 5]
     - ["gods,", [3, absorbed], 4]
     - ["and", 6]
-    - ["David", 8]
+    - ["Dauid", 8]
     - ["said", 7]
     - ["to burn up", 9]
     - ["in", 10]
@@ -254,7 +254,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["asked", 2]
     - ["further", 4]
     - ["in", 5]
@@ -315,16 +315,16 @@
     - ["the encampment", 10, 11]
     - ["of the Philistines", 12, [13, name, "ἀλλόφυλος"]]
     - ["from", 14]
-    - ["Gibeon", [15, name, "Γαβαών"]]
+    - ["Gabaon", [15, name, "Γαβαών"]]
     - ["until", 16]
-    - ["Gezer.", [17, name, "Γαζαρά"]]
+    - ["Gazara.", [17, name, "Γαζαρά"]]
 
 - verse: 17
   status: draft
   literal:
     - ["And", 1]
     - ["name", 3]
-    - ["of David", 4]
+    - ["of Dauid", 4]
     - ["came to be", 2]
     - ["in", 5]
     - ["all", 6]

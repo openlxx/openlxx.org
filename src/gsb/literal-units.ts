@@ -266,21 +266,34 @@ export function isPersonNoun(env: Env, y: U): boolean {
   );
 }
 
-/** `plural-name?`: X's English name is a plural (a people: Φυλιστιείμ "Philistines"). */
+// Names are rendered from the Greek (#182), so their English shape says
+// nothing about number: the concordance's (plural ...) field does.
+
+/**
+ * `plural-name?`: X's name is a plural (a people: Φυλιστιείμ "Phylistieim";
+ * Σόδομα): its sense's plural is its gloss.
+ */
 export function isPluralName(env: Env, x: U): boolean {
-  const g = gloss1(unitSense(env, x));
+  const s = unitSense(env, x);
   const l = lemma(x);
-  return g !== "" && (g.endsWith("s") || (typeof l === "string" && l.endsWith("ιείμ")));
+  return (
+    (s !== false && gloss1(s) !== "" && s.plural === gloss1(s)) ||
+    (typeof l === "string" && l.endsWith("ιείμ"))
+  );
 }
 
-/** `gentilic?`: X names a people or one of it: its gloss ends -ite, -ian or -ean. */
+/**
+ * `gentilic?`: X names one of a people (Χαναναῖος "Chananaios"): a declined
+ * name whose sense is marked (gentilic).
+ */
 export function isGentilic(env: Env, x: U): boolean {
-  const g = gloss1(unitSense(env, x));
+  const s = unitSense(env, x);
   return (
     isNameLike(env, x) &&
     caseOf(x) !== false &&
     !tagField(tp(x), "indeclinable") &&
-    ["ite", "ian", "ean", "ites", "ians", "eans"].some((e) => g.endsWith(e))
+    s !== false &&
+    s.gentilic === true
   );
 }
 

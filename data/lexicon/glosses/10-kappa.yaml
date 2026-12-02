@@ -6,33 +6,36 @@
 - lemma: "Καάθ"
   senses:
     - sense: name
-      gloss: ["Kohath"]
-      why: "(LXX, supplied.) A son of Levi (Genesis 46:11), Greek Καάθ; traditional English Kohath."
+      gloss: ["Kaath"]
+      why: "Greek Καάθ (Genesis 46:11), transliterated by the #182 scheme: Kaath."
 
 - lemma: "Κααθεί"
   senses:
     - sense: name
-      gloss: ["Kohathite"]
-      why: "(LXX, supplied.) The clan of Kohath (Καάθ), δῆμος ὁ Κααθεί (Numbers 26:57); traditional English Kohathites."
+      gentilic: true
+      gloss: ["Kaathei"]
+      why: "Greek Κααθεί (Numbers 26:57), transliterated by the #182 scheme: Kaathei."
 
 - lemma: "Κααθείτης"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Kohathite", "Kohathites"]
-      why: "(LXX, supplied.) A man of the clan of Kohath (Καάθ): Βααναίας ὁ Κααθείτης (1 Chronicles 9:32). Declined; traditional English Kohathite, as the indeclinable Κααθεί."
+      plural: "Kaatheitai"
+      gloss: ["Kaatheites", "Kaatheitai"]
+      why: "Greek Κααθείτης (1 Chronicles 9:32), transliterated by the #182 scheme: Kaatheites, plural Kaatheitai, the Greek plural."
 - lemma: "Καβδιήλ"
   senses:
     - sense: name
       person: true
-      gloss: ["Kadmiel"]
-      why: "(LXX, supplied.) The Levite house of Kadmiel (2 Esdras 17:43 τῷ Καβδιήλ; 2:40 Καδμιήλ). Greek Καβδιήλ, indeclinable, the name with β for μ; read as the same name, traditional English Kadmiel."
+      gloss: ["Kabdiel"]
+      why: "Greek Καβδιήλ (2 Esdras 17:43), transliterated by the #182 scheme: Kabdiel."
 
 - lemma: "Καβεσεήλ"
   senses:
     - sense: name
-      gloss: ["Kabzeel"]
-      why: "(LXX, supplied.) Benaiah's town, ἀπὸ Καβεσεήλ (2 Kingdoms 23:20). Greek Καβεσεήλ, indeclinable, the same name as the Hebrew; traditional English Kabzeel."
+      gloss: ["Kabeseel"]
+      why: "Greek Καβεσεήλ (2 Kingdoms 23:20), transliterated by the #182 scheme: Kabeseel."
 
 - lemma: "κάβος"
   senses:
@@ -55,24 +58,24 @@
 - lemma: "Καδαμώς"
   senses:
     - sense: name
-      gloss: ["Kedemoth"]
-      why: "(LXX, supplied.) A Levite town of Reuben (1 Chronicles 6:79), the Hebrew Kedemoth. Greek Καδαμώς, indeclinable; the same name, traditional English Kedemoth. Κεδαμώθ elsewhere."
+      gloss: ["Kadamos"]
+      why: "Greek Καδαμώς (1 Chronicles 6:79), transliterated by the #182 scheme: Kadamos."
 
 - lemma: "Καδήμ"
   senses:
     - sense: name
-      gloss: ["Kadesh"]
-      why: "(LXX, supplied.) ἕως ὕδατος Μαριμὼθ Καδήμ (Ezekiel 47:19), the Hebrew Meriboth-kadesh: Swete's spelling with μ of Καδής (48:28 Βαριμὼθ Καδής; Genesis 14:7), the same place; traditional English Kadesh. Indeclinable."
+      gloss: ["Kadem"]
+      why: "Greek Καδήμ (Ezekiel 47:19), transliterated by the #182 scheme: Kadem."
 
 - lemma: "Καδής"
   senses:
     - sense: name
-      gloss: ["Kadesh"]
-      why: "(LXX, supplied.) Kadesh in the southern wilderness (Genesis 14:7; 16:14; 20:1); traditional English Kadesh."
+      gloss: ["Kades"]
+      why: "Greek Καδής (Genesis 14:7), transliterated by the #182 scheme: Kades."
     - sense: keros
       person: true
-      gloss: ["Keros"]
-      why: "(LXX sense.) A family of temple servants, υἱοὶ Καδής (2 Esdras 2:44), Keros in the Hebrew of Ezra 2:44 (Neh 7:47 Κειρά, glossed Keros). The Greek spelling looks like the place Kadesh but names the family; traditional English Keros. Chosen by word override. For the owner."
+      gloss: ["Kades"]
+      why: "Greek Καδής (2 Esdras 2:44), transliterated by the #182 scheme: Kades."
 
 - lemma: "καδησείμ"
   senses:
@@ -92,7 +95,7 @@
     - sense: name
       person: true
       gloss: ["Kadmiel"]
-      why: "(LXX, supplied.) A Levite family, υἱοὶ Ἰησοῦε καὶ Καδμιήλ (2 Esdras 2:40; 3:9). Greek Καδμιήλ, indeclinable, the Hebrew name; traditional English Kadmiel."
+      why: "Greek Καδμιήλ (2 Esdras 2:40), transliterated by the #182 scheme: Kadmiel."
 
 - lemma: "κάδος"
   senses:
@@ -104,7 +107,7 @@
   senses:
     - sense: name
       gloss: ["Kadon"]
-      why: "(LXX, supplied.) κατέβησαν εἰς Καδὼν πρὸς Δαυείδ (2 Kingdoms 23:13), where the Hebrew has \"to harvest\" (the time of harvest); the Greek reads a place name, so the English follows the Greek: Kadon. Indeclinable. For the owner."
+      why: "Greek Καδών (2 Kingdoms 23:13), transliterated by the #182 scheme: Kadon."
 
 - lemma: "καθά"
   senses:
@@ -313,8 +316,8 @@
 - lemma: "Καθοήλ"
   senses:
     - sense: name
-      gloss: ["Joktheel"]
-      why: "(LXX, supplied.) The name Amaziah gave the rock he took, ἐκάλεσεν τὸ ὄνομα αὐτῆς Καθοήλ (4 Kingdoms 14:7), the Hebrew Joktheel. Greek Καθοήλ, indeclinable, the name without its first syllable; traditional English Joktheel. For the owner: perhaps transliterate, Kathoel."
+      gloss: ["Kathoel"]
+      why: "Greek Καθοήλ (4 Kingdoms 14:7), transliterated by the #182 scheme: Kathoel."
 
 - lemma: "καθομολογέω"
   senses:
@@ -357,8 +360,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Kathual"]
-      why: "(LXX, supplied.) Father of Shallum, Huldah's husband, Σελλὴμ υἱοῦ Καθουάλ (2 Chronicles 34:22), where the Hebrew has Tokhath (Tikvah at 2 Kings 22:14, Greek Θεκκουαύ). The Greek gives a name not plainly the Hebrew one, so the English follows the Greek, transliterated (ου as u, as Ἰεμουάθ \"Iemuath\"): Kathual. Indeclinable. For the owner: the same man as Θεκκουαύ \"Tikvah\"."
+      gloss: ["Kathoual"]
+      why: "Greek Καθουάλ (2 Chronicles 34:22), transliterated by the #182 scheme: Kathoual."
 
 - lemma: "καθυβρίζω"
   senses:
@@ -415,54 +418,54 @@
 - lemma: "Καθιαιρείν"
   senses:
     - sense: name
-      gloss: ["Kathiairin"]
-      why: "(LXX, supplied.) The place far up the Jordan where the water stood in one mass (Joshua 3:16 ἕως μέρους Καθιαιρείν), indeclinable. The Hebrew names Adam, the city beside Zarethan; the Greek gives a different name, so the English follows the Greek: Kathiairin (ει as i, as in Ἰερειχώ). For the owner: the name looks like our own Καριαθιαρείν (Joshua 18:14, Kiriath-jearim) without its ρ; whether it is meant as that town, or a misreading of Zarethan, is open, and Swete's leaf should be checked for the spelling."
+      gloss: ["Kathiairein"]
+      why: "Greek Καθιαιρείν (Joshua 3:16), transliterated by the #182 scheme: Kathiairein."
 
 - lemma: "Καιθοάν"
   senses:
     - sense: name
       gloss: ["Kaithoan"]
-      why: "(LXX, supplied.) The first of Manasseh's towns in Issachar and Asher (Joshua 17:11), where the Hebrew has Beth-shean; Greek Καιθοάν, indeclinable, not recognizably that name, so the Greek is transliterated, Kaithoan. For the owner."
+      why: "Greek Καιθοάν (Joshua 17:11), transliterated by the #182 scheme: Kaithoan."
 
 - lemma: "Καιβαισελεήλ"
   senses:
     - sense: name
-      gloss: ["Kabzeel"]
-      why: "(LXX, supplied.) The first town of Judah's south (Joshua 15:21), the Hebrew Kabzeel. Greek Καιβαισελεήλ, indeclinable; traditional English Kabzeel."
+      gloss: ["Kaibaiseleel"]
+      why: "Greek Καιβαισελεήλ (Joshua 15:21), transliterated by the #182 scheme: Kaibaiseleel."
 
 - lemma: "Κάϊν"
   senses:
     - sense: name
-      gloss: ["Cain"]
-      why: "Traditional English form; also Hebrews 11:4, 1 John 3:12. Swete writes Κάιν without the diaeresis."
+      gloss: ["Kain"]
+      why: "Greek Κάϊν (Genesis 4:1), transliterated by the #182 scheme: Kain."
 
 - lemma: "Καινά"
   senses:
     - sense: name
-      gloss: ["Kain"]
-      why: "(LXX, supplied.) Heber the Kenite ἐχωρίσθη ἀπὸ Καινά (Judges 4:11), separated from Kain, the Hebrew name of the Kenite clan (Hebrew Qayin, as at Numbers 24:22). Greek Καινά, indeclinable; taken as the same name, traditional English Kain. Not καινός \"new\" (chosen by word override, since forms are matched lowercase). For the owner."
+      gloss: ["Kaina"]
+      why: "Greek Καινά (Judges 4:11), transliterated by the #182 scheme: Kaina."
     - sense: kaina
       gloss: ["Kaina"]
-      why: "(LXX sense.) A man of Benjamin who came to David at Ziklag (1 Chronicles 12:6 Ἰωζάρα, Καινὰ καὶ Σοβοκάμ), between Joezer and Jashobeam; the Hebrew list has no name answering to it. Not the Kenite clan Kain of Judges 4:11, so a sense of its own, transliterated Kaina. For the owner."
+      why: "Greek Καινά (1 Chronicles 12:6), transliterated by the #182 scheme: Kaina."
 
 - lemma: "Καῖναθ"
   senses:
     - sense: name
       person: true
       gloss: ["Kainath"]
-      why: "(LXX, supplied.) A Kohathite (1 Chronicles 6:26), where the Hebrew has Nahath. The Greek gives a different name, so it is transliterated, Kainath. Indeclinable. For the owner."
+      why: "Greek Καῖναθ (1 Chronicles 6:26), transliterated by the #182 scheme: Kainath."
 
 - lemma: "Καϊνάμ"
   senses:
     - sense: name
-      gloss: ["Cainan"]
-      why: "Arphaxad's son, Shelah's father (Genesis 10:24; 11:12-13; Luke 3:36, KJV \"Cainan\"). The Hebrew has no such generation (Arpachshad fathers Shelah); the Greek gives a name the Hebrew lacks, so the English follows the Greek and Luke: Cainan. Swete spells Καινάμ. Not Καινάν \"Kenan\" of Genesis 5."
+      gloss: ["Kainam"]
+      why: "Greek Καϊνάμ (Genesis 10:24), transliterated by the #182 scheme: Kainam."
 
 - lemma: "Καινάν"
   senses:
     - sense: name
-      gloss: ["Kenan"]
-      why: "(LXX spelling supplied.) Enosh's son (Genesis 5:9-14), Greek Καινάν; the English follows the traditional Old Testament form Kenan, as Ἐνώς is \"Enosh\". Luke 3:37 spells Καϊνάμ (KJV \"Cainan\"); whether both testaments should read \"Cainan\" is for the owner."
+      gloss: ["Kainan"]
+      why: "Greek Καινάν (Genesis 5:9), transliterated by the #182 scheme: Kainan."
 
 - lemma: "καινίζω"
   senses:
@@ -783,7 +786,7 @@
   senses:
     - sense: name
       gloss: ["Kamein"]
-      why: "(LXX, supplied.) A Levite town of Gad after Ramoth in Gilead (Joshua 21:38 τὴν Καμέιν καὶ τὰ περισπόρια αὐτῆς), where the Hebrew has Mahanaim. The Greek gives a different name, so the English follows it (rule 8); Swete accents Καμέιν, two syllables in -ειν, kept as -ein. Indeclinable."
+      why: "Greek Καμέιν (Joshua 21:38), transliterated by the #182 scheme: Kamein."
 
 - lemma: "καμμύω"
   senses:
@@ -803,8 +806,8 @@
 - lemma: "Καμουήλ"
   senses:
     - sense: name
-      gloss: ["Kemuel"]
-      why: "(LXX, supplied.) Nahor's son, father of the Syrians (Genesis 22:21); traditional English Kemuel."
+      gloss: ["Kamouel"]
+      why: "Greek Καμουήλ (Genesis 22:21), transliterated by the #182 scheme: Kamouel."
 
 - lemma: "κάμινος"
   senses:
@@ -847,19 +850,19 @@
   senses:
     - sense: name
       gloss: ["Kana"]
-      why: "(LXX, supplied.) A town Abijah took from Jeroboam, καὶ τὴν Κανὰ καὶ τὰς κώμας αὐτῆς (2 Chronicles 13:19), between Bethel and Ephron, where the Hebrew has Jeshanah. The Greek gives a different name, so it is transliterated, Kana. Indeclinable. Cana of Galilee (John 2:1, the same Greek) will need its own sense, \"Cana\". For the owner."
+      why: "Greek Κανά (2 Chronicles 13:19), transliterated by the #182 scheme: Kana."
 
 - lemma: "Καναάθ"
   senses:
     - sense: name
-      gloss: ["Kenath"]
-      why: "(LXX, supplied.) A town of Gilead taken with its villages (1 Chronicles 2:23 τὴν Καναὰθ καὶ τὰς κώμας αὐτῆς), the Hebrew Kenath: traditional English Kenath. Indeclinable."
+      gloss: ["Kanaath"]
+      why: "Greek Καναάθ (1 Chronicles 2:23), transliterated by the #182 scheme: Kanaath."
 
 - lemma: "Κανθάν"
   senses:
     - sense: name
       gloss: ["Kanthan"]
-      why: "(LXX, supplied.) A town of Asher (Joshua 19:28), where the Hebrew has Kanah. The Greek is not clearly the same name, so it is transliterated, Kanthan. Indeclinable. For the owner: perhaps Kanah."
+      why: "Greek Κανθάν (Joshua 19:28), transliterated by the #182 scheme: Kanthan."
 
 - lemma: "κάνθαρος"
   senses:
@@ -878,7 +881,7 @@
     - sense: name
       person: true
       gloss: ["Kanta"]
-      why: "(LXX, supplied.) A Levite among the sealers (2 Esdras 20:10), where the Hebrew has Kelita. The Greek gives a different name, so the English follows the Greek: Kanta. Indeclinable. For the owner."
+      why: "Greek Καντά (2 Esdras 20:10), transliterated by the #182 scheme: Kanta."
 
 - lemma: "κανών"
   senses:
@@ -908,15 +911,17 @@
 - lemma: "Καππαδοκία"
   senses:
     - sense: name
-      gloss: ["Cappadocia"]
-      why: "Cappadocia (Deuteronomy 2:23 οἱ Καππάδοκες οἱ ἐξελθόντες ἐκ Καππαδοκίας; Acts 2:9; 1 Peter 1:1). The Hebrew has Caphtor; the Greek gives a different name, so the English follows it."
+      gloss: ["Kappadokia"]
+      why: "Greek Καππαδοκία (Deuteronomy 2:23), transliterated by the #182 scheme: Kappadokia."
 
 - lemma: "Καππάδοξ"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Cappadocian", "Cappadocians"]
-      why: "(LXX, supplied.) A Cappadocian (Deuteronomy 2:23 οἱ Καππάδοκες, who rubbed out the Hivites there). The Hebrew has Caphtorim; the Greek gives a different people's name, so the English follows it."
+      plural: "Kappadokes"
+      gloss: ["Kappadox", "Kappadokes"]
+      why: "Greek Καππάδοξ (Deuteronomy 2:23), transliterated by the #182 scheme: Kappadox, plural Kappadokes, the Greek plural."
 
 - lemma: "κάππαρις"
   senses:
@@ -933,14 +938,14 @@
 - lemma: "Κάρα"
   senses:
     - sense: name
-      gloss: ["Serah"]
-      why: "(LXX, supplied.) Asher's daughter, καὶ τὸ ὄνομα θυγατρὸς Ἀσὴρ Κάρα (Numbers 26:46), where the Hebrew has Serah; our transcription reads Κάρα, which looks like a slip for Σάρα (to be checked against Swete's page). Traditional English Serah."
+      gloss: ["Kara"]
+      why: "Greek Κάρα (Numbers 26:46), transliterated by the #182 scheme: Kara."
 
 - lemma: "Καρανά"
   senses:
     - sense: name
-      gloss: ["Kanah"]
-      why: "(LXX, supplied.) ἐπὶ φάραγγα Καρανά (Joshua 17:9), the Hebrew brook Kanah; indeclinable, with an added ρ; traditional English Kanah. For the owner."
+      gloss: ["Karana"]
+      why: "Greek Καρανά (Joshua 17:9), transliterated by the #182 scheme: Karana."
 
 - lemma: "καρασείμ"
   senses:
@@ -953,7 +958,7 @@
   senses:
     - sense: name
       gloss: ["Karapha"]
-      why: "(LXX, supplied.) A town of Benjamin (Joshua 18:24), where the Hebrew has Chephar-ammoni; indeclinable, so the Greek is transliterated, Karapha. For the owner."
+      why: "Greek Καραφά (Joshua 18:24), transliterated by the #182 scheme: Karapha."
 
 - lemma: "καρδία"
   senses:
@@ -965,8 +970,8 @@
 - lemma: "Καραθαρβόκ"
   senses:
     - sense: name
-      gloss: ["Kiriath-arba"]
-      why: "(LXX, supplied.) The former name of Hebron, τὴν Καραθαρβὸκ μητρόπολιν τῶν Ἐνάκ, αὕτη ἐστὶν Χεβρών (Joshua 21:11). Indeclinable; the Hebrew Kiriath-arba \"city of Arba\" run together in Greek letters, with the final κ of Ἀρβόκ (Genesis 23:2), the same name, so traditional English Kiriath-arba."
+      gloss: ["Karatharbok"]
+      why: "Greek Καραθαρβόκ (Joshua 21:11), transliterated by the #182 scheme: Karatharbok."
 
 - lemma: "καρδιόω"
   senses:
@@ -978,104 +983,107 @@
   senses:
     - sense: name
       gloss: ["Karem"]
-      why: "(LXX, supplied.) A town of the group the Greek alone gives (Joshua 15:59a); no Hebrew counterpart, so the Greek is transliterated, Karem."
+      why: "Greek Καρέμ (Joshua 15:59a), transliterated by the #182 scheme: Karem."
 
 - lemma: "Καρῆε"
   senses:
     - sense: name
       person: true
-      gloss: ["Kareah"]
-      why: "(LXX, supplied.) Father of Johanan (Jeremiah 40:8, 13; 41:11; 43:2), Greek Καρῆε, indeclinable, the Hebrew Kareah; traditional English Kareah, as Καρήθ (4 Kingdoms 25:23)."
+      gloss: ["Karee"]
+      why: "Greek Καρῆε (Jeremiah 40:8), transliterated by the #182 scheme: Karee."
 
 - lemma: "Καρήθ"
   senses:
     - sense: name
       person: true
-      gloss: ["Kareah"]
-      why: "(LXX, supplied.) Father of Johanan (4 Kingdoms 25:23), the Hebrew Kareah; traditional English Kareah. Indeclinable."
+      gloss: ["Kareth"]
+      why: "Greek Καρήθ (4 Kingdoms 25:23), transliterated by the #182 scheme: Kareth."
 
 - lemma: "Καριαθάιμ"
   senses:
     - sense: name
-      gloss: ["Kiriathaim"]
-      why: "(LXX, supplied.) A town of Reuben, καὶ Καριαθάιμ (Joshua 13:19), the Hebrew Kiriathaim (Καριαιθάμ, Numbers 32:37). Traditional English Kiriathaim. Indeclinable."
+      gloss: ["Kariathaim"]
+      why: "Greek Καριαθάιμ (Joshua 13:19), transliterated by the #182 scheme: Kariathaim."
 
 - lemma: "Καριαθβάαλ"
   senses:
     - sense: name
-      gloss: ["Kiriath-baal"]
-      why: "(LXX, supplied.) Καριαθβάαλ, αὕτη ἡ πόλις Ἰαρείμ (Joshua 15:60), the Hebrew Kiriath-baal, that is Kiriath-jearim. Greek Καριαθβάαλ, indeclinable, one word; traditional English Kiriath-baal."
+      gloss: ["Kariathbaal"]
+      why: "Greek Καριαθβάαλ (Joshua 15:60), transliterated by the #182 scheme: Kariathbaal."
 
 - lemma: "Καριαθέμ"
   senses:
     - sense: name
-      gloss: ["Kiriathaim"]
-      why: "(LXX, supplied.) ἐλήμφθη Καριαθέμ (Jeremiah 48:1), the Hebrew Kiriathaim in Moab; Greek Καριαθέμ, indeclinable, a shorter spelling of Καριαθάιμ (48:23): traditional English Kiriathaim."
+      gloss: ["Kariathem"]
+      why: "Greek Καριαθέμ (Jeremiah 48:1), transliterated by the #182 scheme: Kariathem."
 
 - lemma: "Καριαθιαρείμ"
   senses:
     - sense: name
-      gloss: ["Kiriath-jearim"]
-      why: "(LXX, supplied.) The town the ark was taken up to from Beth-shemesh (1 Kingdoms 6:21 τοὺς κατοικοῦντας Καριαθιαρείμ), Greek Καριαθιαρείμ, indeclinable; traditional English Kiriath-jearim."
+      gloss: ["Kariathiareim"]
+      why: "Greek Καριαθιαρείμ (Joshua 18:14), transliterated by the #182 scheme: Kariathiareim."
 
 - lemma: "Καριαιθάμ"
   senses:
     - sense: name
-      gloss: ["Kiriathaim"]
-      why: "(LXX, supplied.) A town built by the sons of Reuben (Numbers 32:37 καὶ Λεαλὴμ καὶ Καριαιθάμ), Greek Καριαιθάμ; traditional English Kiriathaim. Indeclinable."
+      gloss: ["Kariaitham"]
+      why: "Greek Καριαιθάμ (Numbers 32:37), transliterated by the #182 scheme: Kariaitham."
 
 - lemma: "Καριαρβοξέφερ"
   senses:
     - sense: name
-      gloss: ["Kiriath-arba-sepher"]
-      why: "(LXX, supplied.) The former name of Hebron in Judges 1:10, τὸ ὄνομα ἦν Χεβρὼν τὸ πρότερον Καριαρβοξέφερ, where the Hebrew has Kiriath-arba. The Greek gives a longer name, Kiriath-arba joined to sepher (compare Καριασσῶφαρ, Kiriath-sepher, the next verse), so the English follows the Greek: Kiriath-arba-sepher. For the owner. Indeclinable."
+      gloss: ["Kariarboxepher"]
+      why: "Greek Καριαρβοξέφερ (Judges 1:10), transliterated by the #182 scheme: Kariarboxepher."
 
 - lemma: "Καριασσῶφαρ"
   senses:
     - sense: name
-      gloss: ["Kiriath-sepher"]
-      why: "(LXX, supplied.) The former name of Debir, \"city of letters\" (Judges 1:11 Καριασσῶφαρ, πόλις γραμμάτων), the Hebrew Kiriath-sepher; the Greek spelling differs a little, so traditional English Kiriath-sepher. Indeclinable."
+      gloss: ["Kariassophar"]
+      why: "Greek Καριασσῶφαρ (Judges 1:11), transliterated by the #182 scheme: Kariassophar."
 
 - lemma: "Καριώθ"
   senses:
     - sense: name
-      gloss: ["Kerioth"]
-      why: "(LXX, supplied.) ἐπὶ Καριὼθ καὶ ἐπὶ Βοσόρ (Jeremiah 48:24, 41), the Hebrew Kerioth in Moab; Greek Καριώθ, indeclinable, recognizably the same name: traditional English Kerioth."
+      gloss: ["Karioth"]
+      why: "Greek Καριώθ (Jeremiah 48:24), transliterated by the #182 scheme: Karioth."
 
 - lemma: "Καρκάρ"
   senses:
     - sense: name
-      gloss: ["Karkor"]
-      why: "(LXX, supplied.) Where Zebah and Zalmunna lay with their camp (Judges 8:10 Ζέβεε καὶ Σελμανὰ ἐν Καρκάρ). Greek Καρκάρ, indeclinable, the same name in Swete's spelling; traditional English Karkor."
+      gloss: ["Karkar"]
+      why: "Greek Καρκάρ (Judges 8:10), transliterated by the #182 scheme: Karkar."
 
 - lemma: "Καρμηλία"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Carmelite"]
-      why: "(LXX, supplied.) A woman of Carmel in Judah, the feminine of Καρμήλιος: Abigail τῆς Καρμηλίας (2 Kingdoms 3:3). Traditional English Carmelite."
+      gloss: ["Karmelia"]
+      why: "Greek Καρμηλία (2 Kingdoms 3:3), transliterated by the #182 scheme: Karmelia."
 
 - lemma: "Καρμήλιος"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Carmelite", "Carmelites"]
-      why: "(LXX, supplied.) A man of Carmel in Judah: Ἀβειγαία ἡ γυνὴ Ναβὰλ τοῦ Καρμηλίου (2 Kingdoms 2:2). Traditional English Carmelite, as its feminine Καρμηλία."
+      plural: "Karmelioi"
+      gloss: ["Karmelios", "Karmelioi"]
+      why: "Greek Καρμήλιος (1 Kingdoms 25:4), transliterated by the #182 scheme: Karmelios, plural Karmelioi, the Greek plural."
     - sense: carmel
-      gloss: ["Carmel"]
-      why: "The adjective of the mountain itself: εἰς ὄρος τὸ Καρμήλιον (3 Kingdoms 18:19-20), \"into the Carmel mountain\". Here it names the place, not a man of it, so \"Carmel\", the English of Κάρμηλος, whose adjective this is. Chosen by the form row."
+      gloss: ["Karmelios"]
+      why: "Greek Καρμήλιος (3 Kingdoms 18:19), transliterated by the #182 scheme: Karmelios."
 
 - lemma: "Κάρμηλος"
   senses:
     - sense: name
-      gloss: ["Carmel"]
-      why: "(LXX, supplied.) Carmel, a town in Judah: Ἥκει Σαμουὴλ εἰς Κάρμηλον (1 Kingdoms 15:12); the home of the Καρμήλιος, Carmelite. Traditional English Carmel."
+      gloss: ["Karmelos"]
+      why: "Greek Κάρμηλος (Joshua 19:26), transliterated by the #182 scheme: Karmelos."
 
 - lemma: "Καρνάιν"
   senses:
     - sense: name
-      gloss: ["Karnaim"]
-      why: "(LXX, supplied.) Ἀσταρὼθ Καρνάιν (Genesis 14:5), Ashteroth-karnaim: the place name's second word, traditional English Karnaim."
+      gloss: ["Karnain"]
+      why: "Greek Καρνάιν (Genesis 14:5), transliterated by the #182 scheme: Karnain."
 
 - lemma: "καρόω"
   senses:
@@ -1212,21 +1220,23 @@
 - lemma: "Καρχηδόνιος"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Carthaginian", "Carthaginians"]
-      why: "(LXX, supplied.) A man of Carthage: Καρχηδόνιοι ἔμποροί σου (Ezekiel 27:12; 38:13), where the Hebrew has Tarshish. As for Καρχηδών \"Carthage\" (Isaiah 23), the Greek names a different city, so the English follows the Greek: Carthaginian. For the owner."
+      plural: "Karchedonioi"
+      gloss: ["Karchedonios", "Karchedonioi"]
+      why: "Greek Καρχηδόνιος (Ezekiel 27:12), transliterated by the #182 scheme: Karchedonios, plural Karchedonioi, the Greek plural."
 
 - lemma: "Καρχηδών"
   senses:
     - sense: name
-      gloss: ["Carthage"]
-      why: "(LXX, supplied.) ὀλολύξατε, πλοῖα Καρχηδόνος (Isaiah 23:1, 10, 14), εἰς Καρχηδόνα (23:6), where the Hebrew has Tarshish. The Greek names a different city, so the English follows the Greek name: Carthage. Declined. For the owner."
+      gloss: ["Karchedon"]
+      why: "Greek Καρχηδών (Isaiah 23:1), transliterated by the #182 scheme: Karchedon."
 
 - lemma: "Κασία"
   senses:
     - sense: name
-      gloss: ["Keziah"]
-      why: "(LXX, supplied.) Job's second daughter, τὴν δὲ δευτέραν Κασίαν (Job 42:14), accusative. The Greek is the word for the spice cassia, as the Hebrew Keziah is: the same name, traditional English Keziah. For the owner (\"Cassia\" if the Greek is held to translate rather than transliterate)."
+      gloss: ["Kasia"]
+      why: "Greek Κασία (Job 42:14), transliterated by the #182 scheme: Kasia."
 
 - lemma: "κασία"
   senses:
@@ -1918,8 +1928,8 @@
 - lemma: "Κατάαθ"
   senses:
     - sense: name
-      gloss: ["Tahath"]
-      why: "(LXX, supplied.) A camp of the wandering (Numbers 33:26-27). Greek Κατάαθ, the Hebrew Tahath as the Greek heard it; traditional English Tahath (rule 8). Indeclinable."
+      gloss: ["Kataath"]
+      why: "Greek Κατάαθ (Numbers 33:26), transliterated by the #182 scheme: Kataath."
 
 - lemma: "καταμανθάνω"
   senses:
@@ -1982,8 +1992,8 @@
 - lemma: "Κατανάθ"
   senses:
     - sense: name
-      gloss: ["Kattath"]
-      why: "(LXX, supplied.) A town of Zebulun (Joshua 19:15), the Hebrew Kattath; the same name, traditional English Kattath. Indeclinable."
+      gloss: ["Katanath"]
+      why: "Greek Κατανάθ (Joshua 19:15), transliterated by the #182 scheme: Katanath."
 
 - lemma: "καταναλίσκω"
   senses:
@@ -2355,7 +2365,7 @@
   senses:
     - sense: name
       gloss: ["Katasem"]
-      why: "(LXX, supplied.) ἐπὶ πόλιν Κατασέμ (Joshua 19:13), where the Hebrew has Eth-kazin (Ittah-kazin). The Greek is not clearly the same name, so it is transliterated, Katasem. Indeclinable. For the owner."
+      why: "Greek Κατασέμ (Joshua 19:13), transliterated by the #182 scheme: Katasem."
 
 - lemma: "κατασιωπάω"
   senses:
@@ -2807,7 +2817,7 @@
   senses:
     - sense: name
       gloss: ["Katachrysea"]
-      why: "(LXX, supplied.) The last place named in the setting of Moses' words (Deuteronomy 1:1 καὶ Αὐλῶν καὶ Καταχρύσεα). The Hebrew has Di-zahab, \"of gold\"; the Greek renders its meaning as a new name, \"gold-covered [places]\" (κατά + χρύσεος), so the English follows the Greek name: Katachrysea. Analyzed as an indeclinable name."
+      why: "Greek Καταχρύσεα (Deuteronomy 1:1), transliterated by the #182 scheme: Katachrysea."
 
 - lemma: "καταχρυσόω"
   senses:
@@ -3196,7 +3206,7 @@
   senses:
     - sense: name
       gloss: ["Kaphan"]
-      why: "(LXX, supplied.) A town of Benjamin (Joshua 18:27), in a list where the Hebrew has Rekem, Irpeel and Taralah; indeclinable, so the Greek is transliterated, Kaphan. For the owner."
+      why: "Greek Καφάν (Joshua 18:27), transliterated by the #182 scheme: Kaphan."
 
 - lemma: "καφουδήθ"
   senses:
@@ -3208,8 +3218,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Kachur"]
-      why: "(LXX, supplied.) Son of Nathan, the counselor (3 Kingdoms 2:46h), where 1 Kings 4:5 has Zabud son of Nathan. The Greek gives a different name, so it is transliterated, Kachur. Indeclinable. For the owner."
+      gloss: ["Kachour"]
+      why: "Greek Καχούρ (3 Kingdoms 2:46h), transliterated by the #182 scheme: Kachour."
 
 - lemma: "καψάκης"
   senses:
@@ -3221,13 +3231,13 @@
   senses:
     - sense: name
       gloss: ["Keaph"]
-      why: "(LXX, supplied.) A town of Asher (Joshua 19:25), where the Hebrew has Achshaph. The Greek is not clearly the same name, so it is transliterated, Keaph. Indeclinable. For the owner: perhaps Achshaph."
+      why: "Greek Κεάφ (Joshua 19:25), transliterated by the #182 scheme: Keaph."
 
 - lemma: "Κεβλαάμ"
   senses:
     - sense: name
       gloss: ["Keblaam"]
-      why: "(LXX, supplied.) καὶ ἐπάταξαν αὐτὸν Κεβλαάμ (4 Kingdoms 15:10), where the Hebrew has \"before the people\". The Greek gives a name, so it is transliterated, Keblaam. Indeclinable; place or person is not clear. For the owner."
+      why: "Greek Κεβλαάμ (4 Kingdoms 15:10), transliterated by the #182 scheme: Keblaam."
 
 - lemma: "κέγχρος"
   senses:
@@ -3238,33 +3248,33 @@
 - lemma: "Κεδαμώθ"
   senses:
     - sense: name
-      gloss: ["Kedemoth"]
-      why: "(LXX, supplied.) The wilderness of Kedemoth, from which Moses sent envoys to Sihon (Deuteronomy 2:26 ἐκ τῆς ἐρήμου Κεδαμώθ); traditional English Kedemoth. Indeclinable."
+      gloss: ["Kedamoth"]
+      why: "Greek Κεδαμώθ (Deuteronomy 2:26), transliterated by the #182 scheme: Kedamoth."
 
 - lemma: "Κεδέδ"
   senses:
     - sense: name
       person: true
       gloss: ["Keded"]
-      why: "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:47), where the Hebrew has Giddel. The Greek gives a different name, so it is transliterated, Keded. Indeclinable. For the owner."
+      why: "Greek Κεδέδ (2 Esdras 2:47), transliterated by the #182 scheme: Keded."
 
 - lemma: "Κέδεμ"
   senses:
     - sense: name
       gloss: ["Kedem"]
-      why: "(LXX, supplied.) υἱοὺς Κέδεμ (Jeremiah 49:28), the Hebrew bene Qedem, \"sons of the East\". The Greek keeps the word as a name, indeclinable, so the English transliterates it: Kedem. For the owner."
+      why: "Greek Κέδεμ (Jeremiah 49:28), transliterated by the #182 scheme: Kedem."
 
 - lemma: "Κέδες"
   senses:
     - sense: name
-      gloss: ["Kedesh"]
-      why: "(LXX, supplied.) Kedesh, near which Heber pitched his tent, ἥ ἐστιν ἐχόμενα Κέδες (Judges 4:11): the town of Naphtali, Barak's home. Greek Κέδες, indeclinable; traditional English Kedesh. Judges 4:6, 9, 10 spell the same town Κάδης (ἐκ Κάδης Νεφθαλείμ), as the southern Kadesh is spelled: those words are given this lemma by override, since the town is Kedesh of Naphtali (Hebrew Kedesh-naphtali), not Kadesh. For the owner."
+      gloss: ["Kedes"]
+      why: "Greek Κέδες (Joshua 19:37), transliterated by the #182 scheme: Kedes."
 
 - lemma: "Κέδμα"
   senses:
     - sense: name
-      gloss: ["Kedemah"]
-      why: "(LXX, supplied.) The last son of Ishmael (Genesis 25:15), Greek Κέδμα; traditional English Kedemah."
+      gloss: ["Kedma"]
+      why: "Greek Κέδμα (Genesis 25:15), transliterated by the #182 scheme: Kedma."
 
 - lemma: "κέδρινος"
   senses:
@@ -3281,20 +3291,20 @@
 - lemma: "Κεδρών"
   senses:
     - sense: name
-      gloss: ["Kidron"]
-      why: "(LXX, supplied.) A town of Zebulun whose dwellers were not removed (Judges 1:30 τοὺς κατοικοῦντας Κεδρών), where the Hebrew has Kitron. The Greek gives the name of the brook Kidron (John 18:1 τοῦ χειμάρρου τῶν Κέδρων; 2 Kingdoms 15:23), so the English follows the Greek: Kidron. For the owner. Indeclinable."
+      gloss: ["Kedron"]
+      why: "Greek Κεδρών (Judges 1:30), transliterated by the #182 scheme: Kedron."
 
 - lemma: "Κεειλά"
   senses:
     - sense: name
-      gloss: ["Keilah"]
-      why: "(LXX, supplied.) The town of Judah David saved from the Philistines (1 Kingdoms 23:1-13), the same name as the Hebrew Keilah; traditional English Keilah. Joshua 15:44 prints Κεειλάμ. Indeclinable."
+      gloss: ["Keeila"]
+      why: "Greek Κεειλά (Joshua 15:44), transliterated by the #182 scheme: Keeila."
 
 - lemma: "Κεζείβ"
   senses:
     - sense: name
-      gloss: ["Chezib"]
-      why: "(LXX, supplied.) A town of the lowland (Joshua 15:44), beside Ἀκιεζεί; the name Chezib (Χασβί, Genesis 38:5), which the Hebrew gives as Achzib. Greek Κεζείβ, indeclinable; traditional English Chezib."
+      gloss: ["Kezeib"]
+      why: "Greek Κεζείβ (Joshua 15:44), transliterated by the #182 scheme: Kezeib."
 
 - lemma: "κεῖμαι"
   senses:
@@ -3307,21 +3317,21 @@
 - lemma: "Κειμάθ"
   senses:
     - sense: name
-      gloss: ["Kimath"]
-      why: "(LXX, supplied.) One of the towns David sends spoil to, τοῖς ἐν Κειμάθ (1 Kingdoms 30:29), with Σαφέκ and Θειμάθ not in the Hebrew list; transliterated, Kimath. Indeclinable. For the owner."
+      gloss: ["Keimath"]
+      why: "Greek Κειμάθ (1 Kingdoms 30:29), transliterated by the #182 scheme: Keimath."
 
 - lemma: "Κείρ"
   senses:
     - sense: name
-      gloss: ["Kir"]
-      why: "(LXX, supplied.) βοήσατε ἐπ’ ἄνδρας Κεὶρ Ἅδας αὐχμοῦ (Jeremiah 48:31), the Hebrew \"the men of Kir-heres\", split by the Greek into two names. Κείρ, indeclinable, is the Hebrew Kir (Swete's ει): traditional English Kir."
+      gloss: ["Keir"]
+      why: "Greek Κείρ (Jeremiah 48:31), transliterated by the #182 scheme: Keir."
 
 - lemma: "Κειρά"
   senses:
     - sense: name
       person: true
-      gloss: ["Keros"]
-      why: "(LXX, supplied.) Temple servants (2 Esdras 17:47; 2:44 Καδής), the Hebrew Keros. Greek Κειρά, indeclinable, with the consonants k-r of the name; read as the same name, traditional English Keros. For the owner."
+      gloss: ["Keira"]
+      why: "Greek Κειρά (2 Esdras 17:47), transliterated by the #182 scheme: Keira."
 
 - lemma: "κειράδας"
   senses:
@@ -3346,21 +3356,21 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Kishi"]
-      why: "(LXX, supplied.) Ethan's father, of Merari, Αἰθὰμ υἱὸς Κεισαί (1 Chronicles 6:44), the Hebrew Kishi. Greek Κεισαί, indeclinable; the same name, traditional English Kishi."
+      gloss: ["Keisai"]
+      why: "Greek Κεισαί (1 Chronicles 6:44), transliterated by the #182 scheme: Keisai."
 
 - lemma: "Κεισαῖος"
   senses:
     - sense: name
       person: true
-      gloss: ["Kish"]
-      why: "(LXX, supplied.) Mordecai's ancestor: τοῦ Σεμεείου τοῦ Κεισαίου ἐκ φυλῆς Βενιαμείν (Esther A:1; 2:5). Declined, genitive Κεισαίου; the Hebrew Kish (not Saul's father Κίς, though the same name), so a lemma of its own. Traditional English Kish."
+      gloss: ["Keisaios"]
+      why: "Greek Κεισαῖος (Esther 1:1a), transliterated by the #182 scheme: Keisaios."
 
 - lemma: "Κεισών"
   senses:
     - sense: name
-      gloss: ["Kishon"]
-      why: "(LXX, supplied.) The torrent Kishon, where Sisera's chariots were drawn (Judges 4:7, 13 εἰς τὸν χειμάρρουν Κεισών). Greek Κεισών, indeclinable, Swete's ει for ι; traditional English Kishon."
+      gloss: ["Keison"]
+      why: "Greek Κεισών (Joshua 19:20), transliterated by the #182 scheme: Keison."
 
 - lemma: "κεκρυμμένως"
   senses:
@@ -3371,8 +3381,8 @@
 - lemma: "Κέλεζ"
   senses:
     - sense: name
-      gloss: ["Helek"]
-      why: "(LXX, supplied.) τοῖς υἱοῖς Κέλεζ (Joshua 17:2), the Hebrew Helek (Numbers 26:30 Χέλεγ); indeclinable, another spelling; traditional English Helek."
+      gloss: ["Kelez"]
+      why: "Greek Κέλεζ (Joshua 17:2), transliterated by the #182 scheme: Kelez."
 
 - lemma: "κέλευσμα"
   senses:
@@ -3384,53 +3394,60 @@
 - lemma: "Κελμωναῖος"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Kadmonite", "Kadmonites"]
-      why: "(LXX, supplied.) Genesis 15:19, the people the Hebrew calls the Kadmonites; Swete's Greek spells Κελμωναῖοι. Taken as the same people in a Greek spelling, so traditional English Kadmonites; whether the Greek names a different people (as Μαθουσαλά does) is a question for the owner."
+      plural: "Kelmonaioi"
+      gloss: ["Kelmonaios", "Kelmonaioi"]
+      why: "Greek Κελμωναῖος (Genesis 15:19), transliterated by the #182 scheme: Kelmonaios, plural Kelmonaioi, the Greek plural."
 
 - lemma: "Κελωθεί"
   senses:
     - sense: name
-      gloss: ["Kelothite"]
-      why: "(LXX, supplied.) The clan name of Selles among David's thirty, Σελλὴς ὁ Κελωθεί (2 Kingdoms 23:26), the gentilic kept as an indeclinable name (as Ἀρχί \"Archite\"). The Hebrew has the Paltite; the Greek gives a different name, so the English follows the Greek: Kelothite (as Θεκωνεί \"Thekonite\"). For the owner."
+      gentilic: true
+      gloss: ["Kelothei"]
+      why: "Greek Κελωθεί (2 Kingdoms 23:26), transliterated by the #182 scheme: Kelothei."
 
 - lemma: "Κεναῖος"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Kenite", "Kenites"]
-      why: "(LXX, supplied.) The Kenites (Genesis 15:19), traditional English."
+      plural: "Kenaioi"
+      gloss: ["Kenaios", "Kenaioi"]
+      why: "Greek Κεναῖος (Genesis 15:19), transliterated by the #182 scheme: Kenaios, plural Kenaioi, the Greek plural."
 
 - lemma: "Κενέζ"
   senses:
     - sense: name
-      gloss: ["Kenaz"]
-      why: "(LXX, supplied.) A son of Eliphaz, and a chief of Esau (Genesis 36:11, 15, 42), Greek Κενέζ; traditional English Kenaz."
+      gloss: ["Kenez"]
+      why: "Greek Κενέζ (Genesis 36:11), transliterated by the #182 scheme: Kenez."
 
 - lemma: "Κένεζ"
   senses:
     - sense: name
       gloss: ["Kenez"]
-      why: "(LXX, supplied.) A town Tiglath-pileser took (4 Kingdoms 15:29 καὶ τὴν Κένεζ), where the Hebrew has Kedesh. The Greek gives a different name, so it is transliterated, Kenez; kept apart from the Edomite Κενέζ, Kenaz (Genesis 36:11). Indeclinable. For the owner: perhaps Kedesh."
+      why: "Greek Κένεζ (4 Kingdoms 15:29), transliterated by the #182 scheme: Kenez."
 
 - lemma: "Κενεζαῖος"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Kenizzite", "Kenizzites"]
-      why: "(LXX, supplied.) The Kenizzites (Genesis 15:19), traditional English."
+      plural: "Kenezaioi"
+      gloss: ["Kenezaios", "Kenezaioi"]
+      why: "Greek Κενεζαῖος (Genesis 15:19), transliterated by the #182 scheme: Kenezaios, plural Kenezaioi, the Greek plural."
 
 - lemma: "Κενέρεθ"
   senses:
     - sense: name
-      gloss: ["Chinnereth"]
-      why: "(LXX, supplied.) A walled city of Naphtali (Joshua 19:35), the Hebrew Chinnereth; another Greek spelling of Χενέρεθ (Joshua 12:3), the same name, traditional English Chinnereth. Indeclinable."
+      gloss: ["Kenereth"]
+      why: "Greek Κενέρεθ (Joshua 19:35), transliterated by the #182 scheme: Kenereth."
 
 - lemma: "Κενερώθ"
   senses:
     - sense: name
-      gloss: ["Chinneroth"]
-      why: "(LXX, supplied.) εἰς τὴν Ῥαβὰ ἀπέναντι Κενερώθ (Joshua 11:2), the town or district by the sea of Galilee; Greek Κενερώθ, indeclinable, the Hebrew Chinneroth (plural form) as the Greek heard it; traditional English Chinneroth. Kept apart from Chinnereth (Χενέρεθ, Χενάρα, Μαχαναρέθ) as the Hebrew keeps the two forms."
+      gloss: ["Keneroth"]
+      why: "Greek Κενερώθ (Joshua 11:2), transliterated by the #182 scheme: Keneroth."
 
 - lemma: "κενολογέω"
   senses:
@@ -3577,7 +3594,7 @@
   senses:
     - sense: name
       gloss: ["Keroe"]
-      why: "(LXX, supplied.) A town of Naphtali (Joshua 19:38), where the Hebrew has Iron. The Greek gives a different name, so it is transliterated, Keroe. Indeclinable. For the owner."
+      why: "Greek Κερωέ (Joshua 19:38), transliterated by the #182 scheme: Keroe."
 
 - lemma: "κεφάλαιον"
   senses:
@@ -3607,8 +3624,8 @@
 - lemma: "Κεφειρά"
   senses:
     - sense: name
-      gloss: ["Chephirah"]
-      why: "(LXX, supplied.) A Gibeonite town (Joshua 9:17 Γαβαὼν καὶ Κεφειρὰ καὶ Βειρών). Indeclinable; the Greek gives the Hebrew Chephirah, so the traditional English Chephirah."
+      gloss: ["Kepheira"]
+      why: "Greek Κεφειρά (Joshua 9:17), transliterated by the #182 scheme: Kepheira."
 
 - lemma: "κεφφουρῆς"
   senses:
@@ -3620,13 +3637,13 @@
   senses:
     - sense: name
       gloss: ["Kechar"]
-      why: "(LXX, supplied.) ἔδραμεν Ἀχειμάας ὁδὸν τὴν τοῦ Κεχάρ (2 Kingdoms 18:23), Ahimaaz's road. The Hebrew word here means \"the plain\" (of the Jordan) and English Bibles translate it; the Greek keeps it in its letters as a name, so the English follows the Greek, Kechar (as Ἀραβώθ is Araboth). Indeclinable. For the owner."
+      why: "Greek Κεχάρ (2 Kingdoms 18:23), transliterated by the #182 scheme: Kechar."
 
 - lemma: "Κηδάρ"
   senses:
     - sense: name
       gloss: ["Kedar"]
-      why: "(LXX, supplied.) A son of Ishmael (Genesis 25:13), traditional English Kedar."
+      why: "Greek Κηδάρ (Genesis 25:13), transliterated by the #182 scheme: Kedar."
 
 - lemma: "κηλιδόω"
   senses:
@@ -3681,9 +3698,9 @@
   senses:
     - sense: name
       person: true
-      plural: "Kittim"
-      gloss: ["Kittim"]
-      why: "(LXX, supplied.) Genesis 10:4, οἱ Κήτιοι, the people of Kition on Cyprus, among Javan's sons, where the Hebrew has Kittim. The same people, so the traditional English Kittim (a plural in itself)."
+      plural: "Ketioi"
+      gloss: ["Ketios", "Ketioi"]
+      why: "Greek Κήτιος (Genesis 10:4), transliterated by the #182 scheme: Ketios, plural Ketioi, the Greek plural."
 
 - lemma: "κθʹ"
   senses:
@@ -3728,9 +3745,9 @@
   senses:
     - sense: name
       person: true
-      plural: "Kittim"
-      gloss: ["Kittim"]
-      why: "(LXX, supplied.) The people of Kition (Numbers 24:24 ἐκ χειρὸς Κιτιαίων), the Kittim of the Hebrew; the same people as Κήτιος (Genesis 10:4) under another form of the name, so the same traditional English Kittim."
+      plural: "Kitiaioi"
+      gloss: ["Kitiaios", "Kitiaioi"]
+      why: "Greek Κιτιαῖος (Numbers 24:24), transliterated by the #182 scheme: Kitiaios, plural Kitiaioi, the Greek plural."
 
 - lemma: "κῆτος"
   senses:
@@ -3774,9 +3791,9 @@
   senses:
     - sense: name
       person: true
-      plural: "Kittim"
-      gloss: ["Kittim"]
-      why: "(LXX, supplied.) A man of Kition, Cyprus: εἰς Κιτιεῖς (Isaiah 23:12), where the Hebrew has Kittim. Another Greek form of the people Κιτιαῖος (Numbers 24:24), so the same traditional English Kittim. Declined."
+      plural: "Kitieis"
+      gloss: ["Kitieus", "Kitieis"]
+      why: "Greek Κιτιεύς (Isaiah 23:12), transliterated by the #182 scheme: Kitieus, plural Kitieis, the Greek plural."
 
 - lemma: "κίχρημι"
   senses:
@@ -3807,8 +3824,8 @@
 - lemma: "Κίς"
   senses:
     - sense: name
-      gloss: ["Kish"]
-      why: "Kish of Benjamin, Saul's father (Acts 13:21 Σαοὺλ υἱὸν Κίς; 1 Kingdoms 9:1-3; 10:11, 21, where Swete prints Κείς, ει for ι). Traditional English Kish."
+      gloss: ["Kis"]
+      why: "Greek Κίς (1 Kingdoms 9:1), transliterated by the #182 scheme: Kis."
 
 - lemma: "κλάδος"
   senses:
@@ -3858,8 +3875,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Cleopatra"]
-      why: "(LXX, supplied.) The queen with Ptolemy in the dating of the Greek colophon, βασιλεύοντος Πτολεμαίου καὶ Κλεοπάτρας (Esther F:11). Usual English form of the Greek name. Declined."
+      gloss: ["Kleopatra"]
+      why: "Greek Κλεοπάτρα (Esther 10:3k), transliterated by the #182 scheme: Kleopatra."
 
 - lemma: "κλέος"
   senses:
@@ -4134,8 +4151,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Kolaiah"]
-      why: "(LXX, supplied.) A Benjaminite ancestor of Sallu (2 Esdras 21:7), the Hebrew Kolaiah. Greek Κοδιά, indeclinable, δ for λ; read as the same name, traditional English Kolaiah. For the owner."
+      gloss: ["Kodia"]
+      why: "Greek Κοδιά (2 Esdras 21:7), transliterated by the #182 scheme: Kodia."
 
 - lemma: "κοθωνός"
   senses:
@@ -4587,29 +4604,32 @@
 - lemma: "Κόρε"
   senses:
     - sense: name
-      gloss: ["Korah"]
-      why: "A son of Esau by Oholibamah, and a chief (Genesis 36:5, 14, 16, 18); the same name as the Levite Korah (Numbers 16; Jude 11 τῇ ἀντιλογίᾳ τοῦ Κόρε). Traditional English Korah."
+      gloss: ["Kore"]
+      why: "Greek Κόρε (Genesis 36:5), transliterated by the #182 scheme: Kore."
 
 - lemma: "Κόρεε"
   senses:
     - sense: name
       person: true
-      gloss: ["Korah"]
-      why: "(LXX, supplied.) A son of Hebron, of Caleb's line (1 Chronicles 2:43 Κόρεε), the Hebrew Korah: traditional English Korah, as Κόρε. Indeclinable."
+      gloss: ["Koree"]
+      why: "Greek Κόρεε (1 Chronicles 2:43), transliterated by the #182 scheme: Koree."
 
 - lemma: "Κορεείμ"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Korahites"]
-      why: "(LXX, supplied.) Εἰς διαιρέσεις τῶν πυλῶν υἱοὶ Κορεείμ (1 Chronicles 26:1): the Hebrew plural \"Korahites\" in Greek letters, indeclinable. Traditional English Korahites. For the owner."
+      gloss: ["Koreeim"]
+      why: "Greek Κορεείμ (1 Chronicles 26:1), transliterated by the #182 scheme: Koreeim."
 
 - lemma: "Κορείτης"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Korahite", "Korahites"]
-      why: "(LXX, supplied.) A man of the clan of Korah (Κόρε): οἱ Κορεῖται (1 Chronicles 9:19), τῷ Σαλὼμ τῷ Κορείτῃ (9:31). Declined; traditional English Korahite."
+      plural: "Koreitai"
+      gloss: ["Koreites", "Koreitai"]
+      why: "Greek Κορείτης (1 Chronicles 9:19), transliterated by the #182 scheme: Koreites, plural Koreitai, the Greek plural."
 - lemma: "κορέννυμι"
   senses:
     - sense: be-sated
@@ -4700,8 +4720,8 @@
 - lemma: "Κουλόν"
   senses:
     - sense: name
-      gloss: ["Kulon"]
-      why: "(LXX, supplied.) A town of the group the Greek alone gives (Joshua 15:59a); no Hebrew counterpart, so the Greek is transliterated, Kulon."
+      gloss: ["Koulon"]
+      why: "Greek Κουλόν (Joshua 15:59a), transliterated by the #182 scheme: Koulon."
 
 - lemma: "κουρά"
   senses:
@@ -4922,14 +4942,15 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Cretan", "Cretans"]
-      why: "A Cretan, of the island of Crete: Κρῆτες καὶ Ἄραβες (Acts 2:11); Κρῆτες ἀεὶ ψεῦσται (Titus 1:12). In Ezekiel 30:5 Πέρσαι καὶ Κρῆτες καὶ Λυδοὶ καὶ Λίβυες, among Egypt's allies, where the Hebrew names other peoples: the Greek gives its own names, so the English follows the Greek, as for Λυδοί and Λίβυες. Traditional English."
+      plural: "Kretes"
+      gloss: ["Kres", "Kretes"]
+      why: "Greek Κρής (Zephaniah 2:5), transliterated by the #182 scheme: Kres, plural Kretes, the Greek plural."
 
 - lemma: "Κρήτη"
   senses:
     - sense: name
-      gloss: ["Crete"]
-      why: "The island of Crete (Acts 27:7, 12-13, 21; Titus 1:5). In Zephaniah 2:5-6 πάροικοι Κρητῶν ... καὶ ἔσται Κρήτη νομὴ ποιμνίων, where the Hebrew has the Cherethites and \"the seacoast\": the Greek gives its own name, so the English follows the Greek (rule 8). Traditional English."
+      gloss: ["Krete"]
+      why: "Greek Κρήτη (Zephaniah 2:6), transliterated by the #182 scheme: Krete."
 
 - lemma: "κριθή"
   senses:
@@ -5050,8 +5071,8 @@
 - lemma: "Κρουμά"
   senses:
     - sense: name
-      gloss: ["Kruma"]
-      why: "(LXX, supplied.) Home of Jehoiakim's mother, ἐκ Κρουμά (4 Kingdoms 23:36), where the Hebrew has Rumah; the Greek gives another name, so the English follows the Greek: Kruma (ου written u). Indeclinable. For the owner."
+      gloss: ["Krouma"]
+      why: "Greek Κρουμά (4 Kingdoms 23:36), transliterated by the #182 scheme: Krouma."
 
 - lemma: "κρούω"
   senses:
@@ -5432,8 +5453,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Cyrus"]
-      why: "(LXX, supplied.) Cyrus, king of the Persians, whose decree ends the book (2 Chronicles 36:22-23 Τάδε λέγει Κῦρος βασιλεὺς Περσῶν). Declined, genitive Κύρου (not Κυρίου). Traditional English Cyrus."
+      gloss: ["Kyros"]
+      why: "Greek Κῦρος (2 Chronicles 36:22), transliterated by the #182 scheme: Kyros."
 
 - lemma: "κυρόω"
   senses:
@@ -5496,14 +5517,14 @@
     - sense: name
       person: true
       gloss: ["Koe"]
-      why: "(LXX, supplied.) καὶ Κῶε ἐγέννησεν (1 Chronicles 4:8), where the Hebrew has Koz. The Greek lacks the final consonant, so it is transliterated, Koe. Indeclinable. For the owner."
+      why: "Greek Κῶε (1 Chronicles 4:8), transliterated by the #182 scheme: Koe."
 
 - lemma: "Κωθάν"
   senses:
     - sense: name
       person: true
-      gloss: ["Hotham"]
-      why: "(LXX, supplied.) Father of two of David's mighty men, υἱοὶ Κωθὰν τοῦ Ἀραρεί (1 Chronicles 11:44), the Hebrew Hotham. Greek Κωθάν, indeclinable, κ for the Hebrew's guttural, the same name: traditional English Hotham."
+      gloss: ["Kothan"]
+      why: "Greek Κωθάν (1 Chronicles 11:44), transliterated by the #182 scheme: Kothan."
 
 - lemma: "κώθων"
   senses:
@@ -5522,21 +5543,21 @@
   senses:
     - sense: name
       gloss: ["Koladam"]
-      why: "(LXX, supplied.) A town of Simeon, Βηρσάβεε καὶ Σάμαα καὶ Κωλαδάμ (Joshua 19:2), where the Hebrew has Moladah. The Greek name differs in its first letter, so the Greek is transliterated, Koladam. Indeclinable. For the owner: perhaps Moladah."
+      why: "Greek Κωλαδάμ (Joshua 19:2), transliterated by the #182 scheme: Koladam."
 
 - lemma: "Κωλειά"
   senses:
     - sense: name
       person: true
-      gloss: ["Kelaiah"]
-      why: "(LXX, supplied.) A Levite: Κωλειά, αὐτὸς Κωλιεύ (2 Esdras 10:23, Ezra 10:23), the Hebrew \"Kelaiah, that is Kelita\". Greek Κωλειά, indeclinable; the same name, traditional English Kelaiah."
+      gloss: ["Koleia"]
+      why: "Greek Κωλειά (2 Esdras 10:23), transliterated by the #182 scheme: Koleia."
 
 - lemma: "Κωλιεύ"
   senses:
     - sense: name
       person: true
-      gloss: ["Koliu"]
-      why: "(LXX, supplied.) Κωλειά, αὐτὸς Κωλιεύ (2 Esdras 10:23, Ezra 10:23), Kelaiah's other name, where the Hebrew has Kelita. The Greek gives a different name, so the English follows the Greek: Koliu. Indeclinable. For the owner."
+      gloss: ["Kolieu"]
+      why: "Greek Κωλιεύ (2 Esdras 10:23), transliterated by the #182 scheme: Kolieu."
 
 - lemma: "κῶλον"
   senses:
@@ -5593,33 +5614,33 @@
     - sense: name
       person: true
       gloss: ["Kore"]
-      why: "(LXX, supplied.) Kore, father of the gatekeeper Meshelemiah (1 Chronicles 26:1 υἱὸς Κωρή). Greek Κωρή, indeclinable; traditional English Kore. Kept apart from Κόρε \"Korah\"."
+      why: "Greek Κωρή (1 Chronicles 26:1), transliterated by the #182 scheme: Kore."
 
 - lemma: "Κωρήβ"
   senses:
     - sense: name
       person: true
-      gloss: ["Kore"]
-      why: "(LXX, supplied.) A Korahite, father of Shallum (1 Chronicles 9:19). Greek Κωρήβ, indeclinable, the Hebrew Kore with a final β; read as the same name, traditional English Kore. Not Κόρε \"Korah\" in the same verse. For the owner."
+      gloss: ["Koreb"]
+      why: "Greek Κωρήβ (1 Chronicles 9:19), transliterated by the #182 scheme: Koreb."
 - lemma: "Κώς"
   senses:
     - sense: name
       person: true
-      gloss: ["Hakkoz"]
-      why: "(LXX, supplied.) The priest who drew the seventh lot (1 Chronicles 24:10 τῷ Κὼς ὁ ἕβδομος). Greek Κώς, indeclinable: the Hebrew Hakkoz without the Hebrew article ha-; read as the same name, traditional English Hakkoz (KJV has Koz at Nehemiah 3:4). For the owner."
+      gloss: ["Kos"]
+      why: "Greek Κώς (1 Chronicles 24:10), transliterated by the #182 scheme: Kos."
 
 - lemma: "Κωνενιά"
   senses:
     - sense: name
       person: true
-      gloss: ["Chenaniah"]
-      why: "(LXX, supplied.) Chenaniah, chief of the Levites in song (1 Chronicles 15:22). Greek Κωνενιά, indeclinable, the same name: traditional English Chenaniah."
+      gloss: ["Konenia"]
+      why: "Greek Κωνενιά (1 Chronicles 15:22), transliterated by the #182 scheme: Konenia."
 
 - lemma: "Κώφ"
   senses:
     - sense: name
-      gloss: ["Qoph"]
-      why: "(LXX, supplied.) The Hebrew letter qoph, an acrostic letter heading in Lamentations (1:19; 2:19; 3:55; 4:19). Indeclinable; the traditional English letter name."
+      gloss: ["Koph"]
+      why: "Greek Κώφ (Lamentations 1:19), transliterated by the #182 scheme: Koph."
 
 - lemma: "κωφεύω"
   senses:
