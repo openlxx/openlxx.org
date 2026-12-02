@@ -169,6 +169,10 @@ unrendered (it is still aligned, so its color shows). A sense may add
 literal gloss (ἐπιφέρω: literal "borne", readable "moving"); it is shown in
 the concordance on the page and not checked.
 
+A `why` argues from the Greek alone: Greek usage and our own data, never the
+Hebrew, the Latin or another translation (data/AGENTS.md rule 21; `make
+gsb/lint` checks it).
+
 A sense may also carry fields for the scripted literal layer, such as
 `verb: ["bear", "bore", "borne"]`, `dative: "on"`, `person: true` or
 `with-preposition: ["εἰς", for]`; `make gsb/lint` ignores them and
@@ -219,6 +223,12 @@ whenever the owner rejects a word for the readable layer.
     this/that/these/those and the readable layer has none of those words, a
     **warning** is printed (it does not fail);
 - the readable layer avoids the words in `data/lexicon/readable-avoid.yaml`;
+- **from the Greek alone** (data/AGENTS.md rule 21): no concordance `why`,
+  verse or chapter note, or `untranslated` reason appeals to the Hebrew, MT,
+  Aramaic, Vulgate, Latin, KJV, NETS, Brenton, "English Bibles" and the like
+  (whole words, case-sensitive: "Hebrews" the book is fine), beyond the
+  appeals listed in `data/greek-only-baseline.tsv` when the rule was
+  made (#177 rewrites those; a line no longer matching must be deleted);
 - the verse exists in `data/greek/`, appears once, and every word number in
   segments, `untranslated` and word notes exists;
 - `status` is `draft` or `reviewed`; no unknown items;

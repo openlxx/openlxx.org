@@ -54,6 +54,18 @@ Swete, any English translation of the Septuagint. Do not look Greek words up
 on the web. If you are unsure of a form, say so in the row's `note` and in
 your report; do not guess silently.
 
+## Hard rule: from the Greek alone (rule 21)
+
+The English comes from the Greek alone (data/AGENTS.md rule 21, pending
+owner confirmation). Never consult or cite the Masoretic Text or any
+Hebrew (text, lexicon, "the Hebrew has"), a Latin translation, any existing
+Bible translation, or your memory of how one renders a verse, to choose a
+gloss, sense, name, rendering or reading, or to harmonize. A `why` or note
+argues from Greek usage and our own data only: not "translates Heb. X", "as
+the KJV", "as English Bibles do". `make gsb/lint` fails on such appeals
+outside `data/greek-only-baseline.tsv`; never add to that file.
+Swete's margin verse numbers are reference labels, outside the rule.
+
 ## Job 1: analyze forms
 
 ```sh
@@ -93,13 +105,14 @@ Columns: `kind form count table-lemma first context`. Kinds:
     earliest book's first row stays the default).
   - **Proper names**: tag `N-PRI` (indeclinable) or a declined tag if Greek
     declines it; lemma = the Greek name as the text gives it in the
-    nominative. Concordance sense name `name`, gloss the **traditional
-    English form of that person's name in English Old Testaments** (rule 8:
-    Moses, Eve, Enosh, Kenan, Methuselah), even where the Greek spelling
-    differs a little (Ἐνώς, Καινάν). Only where the Greek gives a
-    *different* name (Μαθουσαλά for the Hebrew Methushael, Θόβελ for
-    Tubal-cain, Αἰθιοπία for Cush) does the English follow the Greek name.
-    The `why` names the Greek form and which case applies.
+    nominative. Concordance sense name `name`, gloss **rendered from the
+    Greek form** (rule 8, owner 2026-12-01): never the traditional English
+    form because English Bibles use it; where no English form follows from
+    the Greek, coin one from the Greek. The transliteration scheme awaits
+    the owner's approval in #182: until then, reuse a name's existing gloss,
+    and for a new name write the Greek transliterated letter for letter and
+    flag it in your report. The `why` names the Greek form only, with no
+    appeal to the Hebrew name.
   - **Swete's misprints** kept in the transcription: analyze as the
     intended word (lemma and tag of the word Swete meant) and say so in the
     note: `Swete prints X, a misprint for Y`.

@@ -58,8 +58,16 @@ notes cite beads from the project's first home, jamesaorson/ursinia
    Exod 8:1-4 is `(7:26-29)`, English 8:1-4), so verse anchors match the
    usual English Bibles. Swete's own numbers and his parenthesized ones are kept in
    the page files as printed.
-8. **Proper names:** traditional English forms (Joshua, Isaiah, Moses, Eve).
-   The Greek form is visible on hover.
+8. **Proper names: from the Greek** (owner, 2026-12-01; replaces the earlier
+   ruling for traditional English forms such as Joshua, Isaiah, Moses, Eve).
+   A name is rendered from its Greek form in Swete, not from the form English
+   Bibles use: never "Moses" because English Bibles say Moses. Where no
+   English form follows from the Greek, coin one from the Greek. In the
+   owner's words: "We don't care about traditional English forms. We want to
+   be faithful to the Greek renderings in English, even making them up if we
+   must." The Greek form is visible on hover. The transliteration scheme is
+   to be proposed for the owner's approval in #182, which then re-renders
+   every name; until then, leave the existing name glosses as they are.
 9. **Two English layers per verse:**
    - `literal` (hyper-literal), done first:
      - English word order changed only as far as grammar requires.
@@ -182,6 +190,30 @@ notes cite beads from the project's first home, jamesaorson/ursinia
     and `/study/` (#161) show a verse the council has accepted straight from
     it. `chapter.json`, `/search/` and the download keep the text built from
     git until the book is exported (#126).
+21. **From the Greek alone** (owner, 2026-12-01, #174; pending owner
+    confirmation, as the issue says). The GSB is rendered from the Greek into
+    English alone, with no Hebrew at any step. To choose a gloss, sense, name,
+    rendering or reading, or to harmonize, nobody may consult or cite:
+    - the Masoretic Text or any Hebrew text, Hebrew lexicon or Hebrew-based
+      reading;
+    - Latin translations (the Vulgate or any other);
+    - existing Bible translations;
+    - an agent's or anyone's memory of how another translation renders a
+      verse.
+
+    The only inputs are Swete's Greek as we transcribed it and our own Greek
+    lexicon and grammar data. Harmonizing the GSB with the Hebrew or with
+    other translations is for others to do later, from our published
+    outputs; we do not do it for them. Verse *numbering* labels (the numbers
+    Swete prints in his margins, used for references: rule 7, #67) are
+    outside this rule: they are reference labels, not rendering inputs.
+    `make gsb/lint` fails on reasoning text (concordance `why`s, translation
+    notes, literal override and phrase `why`s) that appeals to the Hebrew,
+    MT, Aramaic, Vulgate, Latin, KJV, NETS, Brenton, ESV, NASB, NRSV, "English
+    Bibles" and the like. The appeals already in the data when the rule was
+    made are listed in `data/greek-only-baseline.tsv`, and #177
+    rewrites them from Greek evidence; never add a line to that file to
+    silence a new hit.
 
 ## How to work
 

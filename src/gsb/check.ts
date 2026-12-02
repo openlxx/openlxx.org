@@ -15,7 +15,9 @@
 import { existsSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { readLines, splitTab } from "./core.js";
 import { type AvoidEntry, type GlossEntry, isVerse, type TranslationEntry } from "./data-yaml.js";
+import { literalOverrides, literalPhrases } from "./literal-data.js";
 import {
   bookField,
   bookFileStem,
@@ -24,11 +26,14 @@ import {
   chapterFiles,
   checkChapter,
   checkGlossFiles,
+  checkGreekOnly,
   type Glosses,
   glossFiles,
+  glossReasoning,
   greekTablePath,
   parseGlosses,
   quote,
+  type Reasoning,
   readAvoid,
   readBooks,
   readGlossFile,
@@ -37,11 +42,13 @@ import {
   readTranslation,
   sortStrings,
   translationDir,
+  translationReasoning,
   verseUses,
 } from "./translation.js";
 
 const GLOSSES = "data/lexicon/glosses/";
 const AVOID = "data/lexicon/readable-avoid.yaml";
+const GREEK_ONLY_BASELINE = "data/greek-only-baseline.tsv";
 
 /** What a run printed and its exit code. */
 export interface CheckResult {
@@ -74,6 +81,9 @@ function usage(): string {
     "    demonstrative, no name the Greek does not say (warnings do not fail)",
     `  - the readable layer avoids the words in ${AVOID}`,
     "  - refs and word numbers exist in data/greek/; status is draft or reviewed",
+    "  - reasoning (concordance whys, translation notes, literal override and",
+    "    phrase whys) does not appeal to the Hebrew, the Latin or other",
+    `    translations (data/AGENTS.md rule 21), beyond the hits in ${GREEK_ONLY_BASELINE}`,
     "Exits 1 and names file, verse and fix for each problem. Run as `make gsb/lint`.",
     "",
     "--uses LEMMA lists every literal-layer use of LEMMA (as in data/greek/ and",
@@ -183,8 +193,8 @@ function readAvoidList(): [readonly AvoidEntry[], string[]] {
   return typeof entries === "string" ? [[], [entries]] : [entries, []];
 }
 
-/** `read-concordance`: [entries, errors] for the concordance files. */
-function readConcordance(): [GlossEntry[], string[]] {
+/** `read-concordance`: [entries, errors, reasoning] for the concordance files. */
+function readConcordance(): [GlossEntry[], string[], Reasoning[]] {
   const files = glossFiles();
   const read = files.map((p): [string, readonly GlossEntry[] | string] => [
     p,
@@ -201,7 +211,43 @@ function readConcordance(): [GlossEntry[], string[]] {
         : []),
       ...checkGlossFiles(good).map((m) => GLOSSES + ": " + m),
     ],
+    good.flatMap(([p, f]) => glossReasoning(p, f)),
   ];
+}
+
+/**
+ * Every piece of reasoning outside the concordance: translation notes and
+ * untranslated whys, literal overrides' and phrases' whys.
+ */
+function otherReasoning(books: BookRow[]): Reasoning[] {
+  return [
+    ...books.flatMap((b) =>
+      bookChapters(b).flatMap(([path, , forms]) =>
+        typeof forms === "string" ? [] : translationReasoning(path, forms)
+      )
+    ),
+    ...literalOverrides().map(([path, e]) => ({
+      where: `${path}: ${"word" in e ? e.word : e.verse}`,
+      text: e.why,
+    })),
+    ...literalPhrases().map((p) => ({
+      where: `data/literal/phrases.yaml: ${p.lemmas.join(" ")}`,
+      text: p.why,
+    })),
+  ];
+}
+
+/** data/greek-only-baseline.tsv: location -> its allowed terms. */
+function readGreekOnlyBaseline(): Map<string, string> {
+  if (!existsSync(GREEK_ONLY_BASELINE)) return new Map();
+  return new Map(
+    readLines(GREEK_ONLY_BASELINE)
+      .filter((l) => !l.startsWith("#"))
+      .map((l): [string, string] => {
+        const [where, terms] = splitTab(l);
+        return [where, terms ?? ""];
+      })
+  );
 }
 
 /**
@@ -305,7 +351,7 @@ function main(args: string[], out: string[], err: string[]): void {
     throw new Exit(1);
   }
   const books = readBooks();
-  const [glossEntries, glossErrors] = readConcordance();
+  const [glossEntries, glossErrors, glossWhys] = readConcordance();
   const [avoid, avoidErrors] = readAvoidList();
   const glosses = parseGlosses(glossErrors.length === 0 ? glossEntries : []);
 
@@ -333,12 +379,21 @@ function main(args: string[], out: string[], err: string[]): void {
       (d) =>
         `data/translation/${d}: not a book directory; book directories are named NN-<id> from data/books.tsv`
     );
+  // (the baseline is checked whole, so not over a concordance that did not read)
+  const other = safeRead(() => otherReasoning(books));
+  const greekOnly =
+    typeof other === "string"
+      ? [other]
+      : glossErrors.length === 0
+        ? checkGreekOnly([...glossWhys, ...other], readGreekOnlyBaseline())
+        : [];
   const errors = [
     ...glossErrors,
     ...avoidErrors,
     ...stray,
     // A broken concordance would make every chapter's lemmas look missing.
     ...(glossErrors.length === 0 ? books.flatMap((b) => checkBook(b, glosses, avoid, warn)) : []),
+    ...greekOnly,
   ];
   const chapters = books
     .map((b) => chapterFiles(b).filter((f) => chapterFileNumber(f) !== false).length)

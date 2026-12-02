@@ -40,6 +40,10 @@ against the JSON Schema (draft 2020-12) for its kind in `schema/`:
 | `literal/NN-<id>/CCC.yaml` (generated: never edit) | [`literal-chapter.schema.json`](schema/literal-chapter.schema.json) | `literal/README.md` |
 | `translation/NN-<id>/CCC.yaml`, `book.yaml` | [`translation.schema.json`](schema/translation.schema.json) | `translation/README.md` |
 
+`greek-only-baseline.tsv` lists the reasoning that appealed to the
+Hebrew or other translations when data/AGENTS.md rule 21 was made (location,
+then the terms found); `make gsb/lint` allows only those (#177).
+
 Segments, refs and names are defined once, in
 [`segments.schema.json`](schema/segments.schema.json). Each file's first line
 names its schema, so an editor with a YAML language server checks it as you

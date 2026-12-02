@@ -17,7 +17,11 @@ import {
   checkChapter,
   checkGlosses,
   checkGlossFiles,
+  checkGreekOnly,
   chapterFileNumber,
+  glossReasoning,
+  otherSourceTerms,
+  translationReasoning,
   type Glosses,
   parseGlosses,
   stripSupplied,
@@ -554,6 +558,73 @@ describe("details", () => {
       false,
       false,
       false,
+    ]);
+  });
+});
+
+describe("from the Greek alone (rule 21)", () => {
+  it("finds appeals to the Hebrew and other translations, whole-word and case-aware", () => {
+    expect(otherSourceTerms("as the Hebrew has it; MT, Heb. and the KJV agree")).toEqual([
+      "Heb.",
+      "Hebrew",
+      "KJV",
+      "MT",
+    ]);
+    expect(otherSourceTerms("Hebrews 9:14; summit; the hebrew; LXX; ESVs")).toEqual([]);
+    expect(otherSourceTerms("as English Bibles do; Vulgate and Latin; NETS")).toEqual([
+      "English Bibles",
+      "Latin",
+      "NETS",
+      "Vulgate",
+    ]);
+  });
+
+  it("names where each piece of reasoning is", () => {
+    expect(
+      glossReasoning("g.yaml", [
+        { lemma: "λόγος", senses: [{ sense: "word", gloss: ["word"], why: "w" }] },
+      ])
+    ).toEqual([{ where: "g.yaml: λόγος word", text: "w" }]);
+    expect(
+      translationReasoning("t.yaml", [
+        { note: "a" },
+        {
+          verse: 2,
+          status: "draft",
+          notes: ["b", { word: 3, note: "c" }],
+          untranslated: [{ word: 4, why: "d" }],
+        },
+      ])
+    ).toEqual([
+      { where: "t.yaml: note 1", text: "a" },
+      { where: "t.yaml: verse 2 note 1", text: "b" },
+      { where: "t.yaml: verse 2 note 2", text: "c" },
+      { where: "t.yaml: verse 2 untranslated 4", text: "d" },
+    ]);
+  });
+
+  it("allows the baseline, fails a new appeal, and fails a baseline line gone stale", () => {
+    const baseline = new Map([
+      ["a", "Hebrew"],
+      ["b", "Hebrew,KJV"],
+      ["c", "Hebrew"],
+    ]);
+    expect(
+      checkGreekOnly(
+        [
+          { where: "a", text: "the Hebrew name" },
+          { where: "b", text: "the Hebrew name" },
+          { where: "c", text: "from Greek usage" },
+          { where: "d", text: "as the NRSV has it" },
+          { where: "e", text: "Hebrews 1:1" },
+        ],
+        baseline,
+        "base.tsv"
+      )
+    ).toEqual([
+      "base.tsv: b: now appeals only to Hebrew; change its terms column to that",
+      'd: reasoning appeals to "NRSV"; the GSB is rendered from the Greek alone (data/AGENTS.md rule 21): rest it on Greek usage and our own Greek data, and drop the appeal to the Hebrew or other translations',
+      "base.tsv: c: no longer appeals to the Hebrew or other translations (or is gone); delete its line",
     ]);
   });
 });

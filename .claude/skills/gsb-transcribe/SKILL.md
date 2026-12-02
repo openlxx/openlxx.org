@@ -23,6 +23,12 @@ is settled against an enlarged crop of the image and logged.
   Perseus, Wikisource, Bible software, your own memory of "the" text). If you
   catch yourself "knowing" a word, read it from the image anyway. Swete prints
   what Codex A/B has, misprints included; we keep exactly that.
+- **Read the print, never "correct" it toward the Hebrew** (data/AGENTS.md
+  rule 21, pending owner confirmation). No Masoretic Text, Hebrew, Latin or
+  other translation, nor your memory of one, may decide a reading or a
+  decision row: a word or name that differs from the Hebrew is transcribed
+  as Swete prints it. His margin verse numbers, Hebrew-based ones included,
+  are reference labels and are kept as printed.
 - **Only your leaves.** Write only the page and decision files of the leaves you
   were given. Never edit another leaf's files, `decisions.tsv`, `provenance.tsv`
   or the `NN-<id>.tsv` tables, and never run `merge` (the coordinator does).
