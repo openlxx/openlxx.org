@@ -227,6 +227,12 @@
       gloss: ["hymning"]
       why: "(LXX, supplied.) A singing of hymns, praise, the noun of ὑμνέω \"hymn\": ἐν σοὶ ἡ ὕμνησίς μου διὰ παντός (Psalm 70:6). \"Hymning\" keeps it beside ὑμνέω and ὕμνος \"hymn\"; the form shares the verb's -ing."
 
+- lemma: "ὑμνητός"
+  senses:
+    - sense: hymned
+      gloss: ["hymned"]
+      why: "(LXX, supplied.) Praised in hymns, to be hymned, the verbal adjective of ὑμνέω \"hymn\", beside εὐλογητός and αἰνετός: εὐλογητὸς εἶ ... καὶ ὑμνητὸς καὶ δεδοξασμένος (Daniel 3:56, both texts). It shares \"hymned\" with ὑμνέω's past, its own root, as εὐλογητός shares \"blessed\" with εὐλογέω."
+
 - lemma: "ὕμνος"
   senses:
     - sense: hymn
@@ -342,6 +348,12 @@
       gloss: ["withhold", "withheld", "withholds", "withholding"]
       why: "(LXX, supplied.) To take out from under, except, keep back for oneself (Genesis 39:9, nothing withheld from Joseph except Potiphar's wife). \"Withhold\" because \"keep back\" is κωλύω's."
 
+- lemma: "ὑπεραινετός"
+  senses:
+    - sense: supremely-laudable
+      gloss: ["supremely laudable"]
+      why: "(LXX, supplied.) Praised beyond all, ὑπέρ + αἰνετός \"laudable\", of the name: καὶ ὑπεραινετὸν καὶ ὑπερυψωμένον εἰς πάντας τοὺς αἰῶνας (Daniel 3:52, both texts). \"Supremely\" renders the ὑπέρ of the Song's adjectives (ὑπερένδοξος, ὑπερυμνητός) alike; αἰνετός keeps \"laudable\"."
+
 - lemma: "ὑπεραίρω"
   senses:
     - sense: lift-above
@@ -425,6 +437,12 @@
       verb: ["pour out over", "poured out over", "poured out over"]
       gloss: ["pour out over", "poured out over", "pours out over", "pouring out over"]
       why: "(LXX, supplied.) To pour out so as to overflow: μὴ ὑπερεκχείσθω σοι ὕδατα ἐκ τῆς σῆς πηγῆς (Proverbs 5:16). ἐκχέω \"pour out\" with \"over\" for ὑπέρ; Luke 6:38 has ὑπερεκχυννόμενον."
+
+- lemma: "ὑπερένδοξος"
+  senses:
+    - sense: supremely-glorious
+      gloss: ["supremely glorious"]
+      why: "(LXX, supplied.) Glorious beyond all, ὑπέρ + ἔνδοξος \"glorious\": εὐλογημένος εἶ ... καὶ ὑπερυμνητὸς καὶ ὑπερένδοξος εἰς τοὺς αἰῶνας (Daniel 3:53, both texts). \"Supremely\" for ὑπέρ, as in ὑπεραινετός and ὑπερυμνητός."
 
 - lemma: "ὑπερέχω"
   senses:
@@ -542,6 +560,12 @@
       verb: ["put off", "put off", "put off"]
       gloss: ["put off", "puts off", "putting off"]
       why: "(LXX, supplied.) Middle, to put off, postpone, set aside: ὑπερτίθενται λογισμοὺς οἱ μὴ τιμῶντες συνέδρια (Proverbs 15:22)."
+
+- lemma: "ὑπερυμνητός"
+  senses:
+    - sense: supremely-hymned
+      gloss: ["supremely hymned"]
+      why: "(LXX, supplied.) Hymned beyond all, ὑπέρ + ὑμνητός \"hymned\": καὶ ὑπερυμνητὸς καὶ ὑπερένδοξος εἰς τοὺς αἰῶνας (Daniel 3:53, both texts; 3:55 Theodotion). \"Supremely\" for ὑπέρ, as in ὑπεραινετός and ὑπερένδοξος."
 
 - lemma: "ὑπερυψόω"
   senses:

@@ -1672,6 +1672,12 @@
       gloss: ["breakdown"]
       why: "(LXX, supplied.) A falling apart, the noun of διαπίπτω \"fall away\": the Greek's name for the place the Hebrew calls Topheth, κληθήσεται τῷ τόπῳ τούτῳ ... Διάπτωσις (Jeremiah 19:6), ἀπὸ τῆς διαπτώσεως (19:14), beside ὡς τὴν διαπίπτουσαν (19:12). \"Collapse\" is κατάπτωμα's and \"downfall\" πτῶμα's; \"breakdown\" keeps the falling-apart. Swete capitalizes it at 19:6 as a name; rendered as the word. For the owner."
 
+- lemma: "διάπυρος"
+  senses:
+    - sense: red-hot
+      gloss: ["red-hot"]
+      why: "(LXX, supplied.) Fired through, glowing with heat (διά + πῦρ \"fire\"), of the furnace: ἡ κάμινος ἦν διάπυρος κατὰ τὴν θερμασίαν αὐτῆς ἑπταπλασίως (Daniel 3:46, Old Greek). \"Red-hot\" because πύρινος has \"fiery\" and θερμός \"hot\"."
+
 - lemma: "διάραντος"
   senses:
     - sense: dappled
@@ -1818,6 +1824,14 @@
       verb: ["strew", "strewed", "strewn"]
       gloss: ["strew", "strewed", "strewn", "strews", "strewing"]
       why: "(LXX, supplied.) To spread out, strew (a couch or bedding): διέστρωσαν τῷ Σαοὺλ ἐπὶ τῷ δώματι, \"they strewed for Saul upon the housetop\" (1 Kingdoms 9:25). \"Strew\" keeps it apart from the \"spread\" verbs (ἐκπετάννυμι, διαχέω)."
+
+- lemma: "διασυρίζω"
+  senses:
+    - sense: whistle-through
+      intransitive: true
+      verb: ["whistle through", "whistled through", "whistled through"]
+      gloss: ["whistle through", "whistled through", "whistles through", "whistling through"]
+      why: "(LXX, supplied.) To whistle through (διά + συρίζω), of a wind: ὡσεὶ πνεῦμα δρόσου διασυρίζον (Daniel 3:50, both texts), a breeze of dew blowing through the furnace. \"Whistle through\" because συρίζω has \"hiss\" for scorn; it shares \"whistle\" with the noun of σύριγξ (a noun, not this verb)."
 
 - lemma: "διασφαγή"
   senses:
@@ -2260,6 +2274,14 @@
       verb: ["go out through", "went out through", "gone out through"]
       gloss: ["go out through", "went out through", "gone out through", "goes out through", "going out through"]
       why: "(LXX, supplied.) To go out through, pass right through (διά + ἐξέρχομαι): διεξῆλθεν τὸ δόρυ ἐκ τῶν ὀπίσω αὐτοῦ (2 Kingdoms 2:23), Abner's spear through Asahel. Built on ἐξέρχομαι \"go out\" and kept apart from διέρχομαι \"go through\"."
+
+- lemma: "διεξοδεύω"
+  senses:
+    - sense: travel-out-through
+      intransitive: true
+      verb: ["travel out through", "traveled out through", "traveled out through"]
+      gloss: ["travel out through", "traveled out through", "travels out through", "traveling out through"]
+      why: "(LXX, supplied.) To make one's way out through (διά + ἐξ + ὁδεύω), of the flame from the furnace: καὶ διεξώδευσε καὶ ἐνεπύρισεν οὓς εὗρεν (Daniel 3:48, Old Greek; Theodotion has διοδεύω \"travel through\"). \"Travel out through\" keeps διοδεύω's English with the ἐξ, as διεξέρχομαι is \"go out through\"."
 
 - lemma: "διέξοδος"
   senses:
