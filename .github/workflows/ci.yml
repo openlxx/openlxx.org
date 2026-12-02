@@ -15,8 +15,33 @@ permissions:
   contents: read
 
 jobs:
-  ci:
+  build:
     runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        run: make deps
+
+      - name: Build
+        run: make build
+
+  # The tests need only the database from the build, so each shard makes its
+  # own: quicker than waiting for the build job and downloading an artifact.
+  test:
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3]
 
     # The council database, on the port and with the credentials of
     # compose.yaml, so the tests find it with no settings.
@@ -47,8 +72,8 @@ jobs:
       - name: Install dependencies
         run: make deps
 
-      - name: Build
-        run: make build
+      - name: Build the database
+        run: make gsb/db
 
       - name: Migrate the council database
         run: |
@@ -56,4 +81,16 @@ jobs:
           make db/doctor
 
       - name: Test
-        run: make test
+        run: npm test -- --shard=${{ matrix.shard }}/${{ strategy.job-total }}
+
+  # The required check (see the branch ruleset). It must run even when a job
+  # above fails: a skipped required check counts as passed.
+  ci:
+    runs-on: ubuntu-latest
+    needs: [build, test]
+    if: always()
+
+    steps:
+      - name: Require the build and every test shard
+        run: |
+          [[ "${{ needs.build.result }}" == success && "${{ needs.test.result }}" == success ]]
