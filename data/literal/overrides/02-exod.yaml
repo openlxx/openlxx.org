@@ -79,61 +79,6 @@
 - word: "exod.21.2#11"
   tag: "A-DSM"
   why: "ἑβδόμῳ: the A-DSN reading added for 4 Kingdoms (ἔτει) puts the dative helper on the adjective after δέ (\"in the in seventh\"); the masculine reading keeps the old rendering. Rule fault: postpositive δέ inside article + adjective."
-# κύριος of a human master or owner: sense master, "lord" (README "κύριος").
-- word: "exod.21.4#4"
-  sense: master
-  why: "ὁ κύριος: the slave's master."
-- word: "exod.21.4#21"
-  sense: master
-  why: "τῷ κυρίῳ αὐτοῦ: the slave's master."
-- word: "exod.21.5#9"
-  sense: master
-  why: "Ἠγάπηκα τὸν κύριόν μου: the slave of his master."
-- word: "exod.21.6#4"
-  sense: master
-  why: "ὁ κύριος αὐτοῦ: the slave's master."
-- word: "exod.21.6#24"
-  sense: master
-  why: "τρυπήσει ὁ κύριος αὐτοῦ: the slave's master."
-- word: "exod.21.28#22"
-  sense: master
-  why: "ὁ κύριος τοῦ ταύρου: the bull's owner."
-- word: "exod.21.29#17"
-  sense: master
-  why: "τῷ κυρίῳ αὐτοῦ: the bull's owner."
-- word: "exod.21.29#33"
-  sense: master
-  why: "ὁ κύριος αὐτοῦ προσαποθανεῖται: the bull's owner."
-- word: "exod.21.32#14"
-  sense: master
-  why: "τῷ κυρίῳ αὐτῶν: the slaves' master."
-- word: "exod.21.34#2"
-  sense: master
-  why: "ὁ κύριος τοῦ λάκκου: the pit's owner."
-- word: "exod.21.34#9"
-  sense: master
-  why: "τῷ κυρίῳ αὐτῶν: the animals' owner."
-- word: "exod.21.36#21"
-  sense: master
-  why: "μεμαρτυρημένοι ὦσιν τῷ κυρίῳ: the bull's owner."
-- word: "exod.22.8#9"
-  sense: master
-  why: "ὁ κύριος τῆς οἰκίας: the householder (ἐνώπιον τοῦ θεοῦ follows)."
-- word: "exod.22.11#22"
-  sense: master
-  why: "προσδέξεται ὁ κύριος αὐτοῦ: the animal's owner."
-- word: "exod.22.12#8"
-  sense: master
-  why: "ἀποτίσει τῷ κυρίῳ: the animal's owner."
-- word: "exod.22.14#17"
-  sense: master
-  why: "ὁ δὲ κύριος μὴ ᾖ μετ’ αὐτοῦ: the animal's owner."
-- word: "exod.22.15#4"
-  sense: master
-  why: "ἐὰν δὲ ὁ κύριος ᾖ μετ’ αὐτοῦ: the animal's owner."
-- word: "exod.32.22#8"
-  sense: master
-  why: "Μὴ ὀργίζου, κύριε: Aaron addresses Moses."
 - word: "exod.21.4#9"
   subject: "he/she/it"
   why: "καὶ τέκῃ αὐτῷ υἱούς: the woman bears, not the lord; with no pronoun the lord would be the subject."
@@ -175,7 +120,7 @@
     - ["If", [1, if]]
     - ["he/she/it do not be well-pleasing", 2, [3, be-well-pleasing, "εὐαρεστέω"]]
     - ["to her", 6]
-    - ["lord", [4, absorbed], [5, master]]
+    - ["lord", [4, absorbed], [5, lord]]
     - ["whom", 7]
     - ["to him/it", 8]
     - ["he/she/it betrothed,", [9, betroth, "καθομολογέω"]]
@@ -187,7 +132,7 @@
     - ["nation", 12]
     - ["he is", 17]
     - ["not", 15]
-    - ["lord", [16, master]]
+    - ["lord", [16, lord]]
     - ["to sell", [18, sell, "πωλέω"]]
     - ["her,", 19]
     - ["because", [20, because]]
@@ -358,7 +303,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Moyses,", 5]
@@ -425,7 +370,7 @@
     - ["the abominations", 11, [13, abomination, "βδέλυγμα"]]
     - ["of the Aigyptioi", 14, 15]
     - ["we will sacrifice", [16, sacrifice, "θύω"]]
-    - ["to the Lord our God;", 17, 18, 19, 20]
+    - ["to the lord our God;", 17, 18, 19, 20]
     - ["for", 22]
     - ["if", [21, if]]
     - ["we sacrifice", [23, sacrifice, "θύω"]]
@@ -584,11 +529,11 @@
     - ["because of", [18, because-of]]
     - ["testing", [19, infinitive], [20, test, "πειράζω"]]
     - ["[the]"]
-    - ["Lord", 21]
+    - ["lord", 21]
     - ["saying,", 22]
     - ["If", 23]
     - ["[the]"]
-    - ["Lord", 25]
+    - ["lord", 25]
     - ["is", 24]
     - ["in", 26]
     - ["us", 27]
@@ -697,7 +642,7 @@
     - ["your", 16]
     - ["people", [14, absorbed], 15]
     - ["pass by,", 13]
-    - ["Lord,", 17]
+    - ["lord,", 17]
     - ["until", 18]
     - ["ever", 19]
     - ["this", 24]
@@ -745,7 +690,7 @@
     - ["morning", 2]
     - ["you will see", 3]
     - ["the glory", 4, 5]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["in", 7]
     - ["hearkening", [8, infinitive], [9, hearken, "εἰσακούω"]]
     - ["your", 12]
@@ -768,7 +713,7 @@
     - ["said,", 2]
     - ["In", 4]
     - ["[the]"]
-    - ["Lord's", 7]
+    - ["lord's", 7]
     - ["giving", [5, infinitive], 6]
     - ["to you", 8]
     - ["at evening", 9]
@@ -781,7 +726,7 @@
     - ["satiety,", 17]
     - ["because of", [18, because-of]]
     - ["[the]"]
-    - ["Lord's", [19, infinitive], 21]
+    - ["lord's", [19, infinitive], 21]
     - ["hearkening", [20, hearken, "εἰσακούω"]]
     - ["your", 24]
     - ["murmuring", [22, absorbed], [23, murmuring, "γογγυσμός"]]
@@ -1015,7 +960,7 @@
     - ["to Pharao,", [4, unrendered], 5]
     - ["These", 6]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["says,", 7]
     - ["My", 11]
     - ["firstborn", 10]
@@ -1268,7 +1213,7 @@
     - ["the sea;", 7, 8]
     - ["and", 9]
     - ["[the]"]
-    - ["Lord", 11]
+    - ["lord", 11]
     - ["drew back", [10, draw-back, "ὑπάγω"]]
     - ["the sea", 12, 13]
     - ["in", 14]
@@ -2205,7 +2150,7 @@
     - ["by death", 4]
     - ["will be exterminated,", [5, exterminate, "ὀλεθρεύω"]]
     - ["except", 6]
-    - ["to [the] Lord", 7]
+    - ["to [the] lord", 7]
     - ["alone.", 8]
 - verse: "exod.23.29"
   why: "ἵνα μὴ γένηται ἡ γῆ ἔρημος καὶ πολλὰ γένηται ... τὰ θηρία τῆς γῆς: each γένηται has its own nominative subject after it (ἡ γῆ; τὰ θηρία, a neuter plural with its predicate πολλά); the rules kept the Greek order with no subject before either verb. Rule fault: γίνομαι with a predicate and an articular subject after it in a ἵνα clause. ἵνα μή governs both verbs: the second gets a supplied \"[not]\", else the beasts multiplying reads as the purpose (reviewer)."
@@ -2349,7 +2294,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Moyses,", 5]
@@ -2406,7 +2351,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["gave", 3]
     - ["the grace", 4, 5]
     - ["to his", 8]
@@ -2579,7 +2524,7 @@
     - ["you will keep feast", [9, keep-feast, "ἑορτάζω"]]
     - ["it", 10]
     - ["feast", 11]
-    - ["to [the] Lord", 12]
+    - ["to [the] lord", 12]
     - ["into", 13]
     - ["all", 14]
     - ["your", 17]
@@ -2658,7 +2603,7 @@
     - ["pascha", [5, absorbed], 6]
     - ["[is]"]
     - ["sacrifice", 4]
-    - ["to [the] Lord,", 8]
+    - ["to [the] lord,", 8]
     - ["as", 9]
     - ["he/she/it sheltered", [10, shelter, "σκεπάζω"]]
     - ["the houses", 11, 12]
@@ -2901,7 +2846,7 @@
     - ["he/she/it says", 2]
     - ["to them,", 3]
     - ["These", 4]
-    - ["the Lord God", 6, 7, 8]
+    - ["the lord God", 6, 7, 8]
     - ["of Israel", 9]
     - ["says,", 5]
     - ["Put", 10]
@@ -2975,7 +2920,7 @@
     - ["my", 15]
     - ["name", [13, absorbed], 14]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["in front of", 17]
     - ["you;", 18]
     - ["and", 19]
@@ -3052,7 +2997,7 @@
     - ["the holy", 13, 14]
     - ["in front of", 15]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["and", 17]
     - ["to [him] coming out,", [18, come-out, "ἔξειμι"]]
     - ["so that", 19]
@@ -3249,7 +3194,7 @@
     - ["all", 28]
     - ["as many as", 29]
     - ["[the]"]
-    - ["Lord", 31]
+    - ["lord", 31]
     - ["directed.", 30]
 - word: "exod.36.2#13"
   english: "to whom"
@@ -3426,7 +3371,7 @@
     - ["the utterance", [11, absorbed], 12]
     - ["which", 13]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["directed", 14]
     - ["saying", 16]
 - word: "exod.35.5#4"
@@ -3626,14 +3571,14 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["passed by", 2]
     - ["before", 4]
     - ["his", 6]
     - ["face,", 5]
     - ["and", 7]
     - ["called", 8]
-    - ["the Lord God", 9, 10, 11]
+    - ["the lord God", 9, 10, 11]
     - ["compassionate", [12, compassionate, "οἰκτίρμων"]]
     - ["and", 13]
     - ["merciful,", 14]

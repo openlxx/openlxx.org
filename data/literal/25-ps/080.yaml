@@ -155,7 +155,7 @@
     - ["For", 2]
     - ["I", 1]
     - ["am", 3]
-    - ["the Lord your God,", 4, 5, 6, 7]
+    - ["the lord your God,", 4, 5, 6, 7]
     - ["the [one] having led", 8, 9]
     - ["you", 10]
     - ["up", {cont: 9}]
@@ -232,7 +232,7 @@
   status: draft
   literal:
     - ["The enemies", 1, 2]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["lied", [4, lie, "ψεύδομαι"]]
     - ["to him,", 5]
     - ["and", 6]

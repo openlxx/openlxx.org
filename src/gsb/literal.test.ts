@@ -350,11 +350,11 @@ has("gen.15.14", "after these they will go forth"); // a preposition's object is
 has("gen.14.16", "and Lot his brother he/she/it turned back"); // a fronted object with its apposition
 has("gen.18.10", "and Sarra your woman will have son"); // past a plain object
 // A4. Subjects of articular infinitives: possessive gerunds.
-has("gen.19.16", "in [the] Lord's sparing him");
+has("gen.19.16", "in [the] lord's sparing him");
 has(
   "gen.19.29",
-  "in [the] Lord's rubbing out all the cities",
-  "in [the] Lord's overturning the cities"
+  "in [the] lord's rubbing out all the cities",
+  "in [the] lord's overturning the cities"
 );
 has("gen.13.14", "after Lot's being separated from him");
 has("gen.16.3", "of Abram's dwelling");
@@ -413,17 +413,30 @@ has("gen.43.10", "For if we did not delay, already we would have returned twice"
 has("gen.31.27", "I would have sent you out");
 has("gen.44.8", "how would we steal");
 has("gen.6.4", "as ever the sons of God were entering");
-// 6. κύριος: "Lord" in either case; a human lord is sense master, by data.
-has("gen.39.3", "Lord knew that [the] Lord with him");
-has("gen.32.4", "to my Lord Esau");
-has("gen.24.50", "[the] Lord");
-has("gen.4.13", "to the Lord");
-has("gen.18.27", "to the Lord");
+// 6. κύριος: always "lord", God or a human lord (owner, 2026-12-02, #130).
+// No "[the]" for a plural, a possessed one, or one past a genitive pronoun
+// after its article; capitalized only at a sentence or speech opening.
+has("gen.19.2", "Behold, lords, turn aside");
+has("gen.49.23", "and lords of arrows");
+has("1kgdms.25.14", "to bless our lord");
+has("prov.27.18", "who guards the lord of himself/itself");
+lacks("prov.27.18", "[the] lord");
+has("judg.6.22", "Ah Ah, my lord lord, that");
+has("ps.117.25", "O lord, save indeed, O lord, prosper indeed.");
+has("3kgdms.17.20", "said, Alas lord, the testifier");
+has("dan.2.4", "in Syriac, Lord king,");
+has("deut.1.6", "The lord our God spoke to us");
+has("deut.3.24", "Lord the God, you began");
+has("gen.39.3", "lord knew that [the] lord with him");
+has("gen.32.4", "to my lord Esau");
+has("gen.24.50", "[the] lord");
+has("gen.4.13", "to the lord");
+has("gen.18.27", "to the lord");
 // 7. Speech opening at a name, a hanging nominative, a capital after a
 // preposition or article (a name, not speech).
 has("gen.16.8", "said to her, Hagar maidservant of Sara, from where do you come?");
 has("gen.17.15", "But God said to Abraam, Sara your woman,");
-has("gen.24.40", "And he/she/it said to me, The Lord God,");
+has("gen.24.40", "And he/she/it said to me, The lord God,");
 has("gen.34.8", "And Emmor spoke to them saying, Sychem my son preferred");
 has("gen.30.13", "And Leia said, Happy I");
 has("gen.31.11", "according to sleep, Iakob Iakob.");
@@ -435,12 +448,12 @@ has("gen.50.11", "And the inhabitants of the land of Chanaan saw");
 has("gen.12.15", "And the rulers of Pharao saw her");
 // Third fix round (2026-11-28, ursinia-vff.55).
 // 1. Indeclinable names.
-has("exod.5.1", "These the Lord God of Israel says");
+has("exod.5.1", "These the lord God of Israel says");
 lacks("exod.28.3", "Aaron will make");
 has("exod.28.4", "to Aaron and to his sons");
 has("exod.8.5", "Say to Aaron your brother");
 has("exod.8.16", "Say to Aaron,");
-has("exod.10.26", "to serve the Lord our God");
+has("exod.10.26", "to serve the lord our God");
 // 2. A genitive pronoun after a verb taking the genitive is its object.
 has("exod.7.4", "And Pharao will not hearken to you");
 has("exod.6.12", "how will Pharao hearken to me?");
@@ -452,7 +465,7 @@ has("exod.5.7", "let them go and let them gather to themselves straws");
 has("exod.5.9", "let them care for these");
 has("exod.19.24", "but let not the priests and the people force");
 has("exod.34.3", "And let no one go up", "and let not the sheep and the oxen graze");
-has("exod.19.22", "And let the priests drawing near to the Lord God be sanctified");
+has("exod.19.22", "And let the priests drawing near to the lord God be sanctified");
 has("exod.36.6", "Let man and woman no longer work");
 has("gen.23.9", "let him/her/it give to me the double cave");
 has("gen.27.29", "And let nations slave for you");
@@ -462,7 +475,7 @@ has("exod.23.33", "they may not make");
 lacks("exod.23.33", "not to sin");
 has("exod.22.28", "you will not say badly.");
 has("exod.33.15", "If you yourself do not go, do not lead me up");
-has("exod.22.14", "but the Lord not be with him");
+has("exod.22.14", "but the lord not be with him");
 has("exod.23.29", "so that the earth may not come to be wilderness");
 has("deut.6.12", "lest you forget");
 has("deut.6.14", "You do not go behind");
@@ -557,7 +570,7 @@ has("gen.48.6", "upon the lots of those");
 // Articular infinitives with words between the article and the infinitive.
 has("gen.35.17", "in her bearing severely");
 has("gen.47.29", "of not burying me");
-has("gen.39.23", "because of the Lord's being with him");
+has("gen.39.23", "because of the lord's being with him");
 has("gen.39.9", "because of your being his woman");
 has("gen.42.16", "until your utterances' coming to be apparent");
 // (γίνομαι's subject of members joined by καί stays after it)
@@ -654,9 +667,9 @@ has("exod.16.6", "Israel, Of evening");
 // κύριος after a verb of saying and its addressee opens speech when it
 // cannot be the verb's subject; after the frame τάδε λέγει + subject a
 // capital nominative name does.
-has("exod.3.16", "you will say to them, The Lord God");
-has("josh.24.24", "said to Iesous, To [the] Lord we will serve");
-lacks("num.11.11", "said to, [The] Lord");
+has("exod.3.16", "you will say to them, The lord God");
+has("josh.24.24", "said to Iesous, To [the] lord we will serve");
+lacks("num.11.11", "said to, [The] lord");
 has("amos.3.11", "says, Tyros");
 // A participle's object and an infinitive's subject are not speech.
 lacks("4kgdms.23.16", "standing, Ieroboam");
@@ -669,13 +682,13 @@ has("lam.4.15", "call them, Withdraw");
 has("ezek.3.27", "says, Let the [one] hearing hear");
 // Κύριος (ὁ) θεός with a possessive: inside the name; no "[the]" after a
 // possessive; after the name a nominative participle is "the [one]".
-has("jonah.2.1", "prayed to the Lord his God");
-has("2chr.14.2", "in sight of [the] Lord his God");
-has("1chr.22.19", "to the Lord your God");
-has("1chr.28.2", "of feet of our Lord");
-has("1kgdms.1.20", "from [the] Lord God Sabaoth");
-has("job.31.28", "in front of [the] Lord the most high");
-has("isa.42.5", "So the Lord God says the [one] having made the heaven");
+has("jonah.2.1", "prayed to the lord his God");
+has("2chr.14.2", "in sight of [the] lord his God");
+has("1chr.22.19", "to the lord your God");
+has("1chr.28.2", "of feet of our lord");
+has("1kgdms.1.20", "from [the] lord God Sabaoth");
+has("job.31.28", "in front of [the] lord the most high");
+has("isa.42.5", "So the lord God says the [one] having made the heaven");
 // Phrases and the adverbial καί.
 has("deut.22.10", "upon the same");
 has("deut.2.14", "until which we passed by");
@@ -739,7 +752,7 @@ has("1kgdms.25.26", "come to be as Nabal");
 lacks("jer.25.38", "lodging place forsook");
 lacks("hos.6.3", "he will come");
 has("ps.118.25", "My soul was glued to the floor");
-has("ps.68.34", "That the Lord hearkened to the needy");
+has("ps.68.34", "That the lord hearkened to the needy");
 has("ps.79.11", "Her/its shadow covered mountains");
 // Two verbs joined by καί share the subject after the second; not a
 // negated or existential second verb.
@@ -770,7 +783,7 @@ has("jer.5.22", "will not step over it");
 // verb's accusative follows, or a name after a verb of filling, or the head
 // is a title; a verb's genitive articular infinitive stays the verb's.
 has("esth.2.1", "the king abated from the fury");
-has("3kgdms.8.11", "glory of [the] Lord filled the house");
+has("3kgdms.8.11", "glory of [the] lord filled the house");
 has("4kgdms.10.21", "the house of Baal was filled");
 has("hab.2.14", "will be filled full with knowing the glory");
 has("jer.40.7", "all the chiefs of the power in field heard");
@@ -778,7 +791,7 @@ has("jer.40.7", "all the chiefs of the power in field heard");
 // a deponent; a person noun after a bare neuter object; a nominative
 // relative's object after its verb; an accusative demonstrative object.
 has("isa.60.18", "your walls will be called Salvation");
-has("isa.61.6", "you will be called priests of [the] Lord");
+has("isa.61.6", "you will be called priests of [the] lord");
 has("jer.35.14", "Sons of Ionadab son of Rhechab stood utterance, which he/she/it commanded");
 has("lam.2.17", "which he/she/it pondered");
 lacks("isa.41.22", "which it will befall");
@@ -788,11 +801,11 @@ has("ezek.30.18", "cloud will cover this");
 lacks("isa.33.8", "is lifted these");
 // R5.8: a nominative after a second person imperative is addressed, set off
 // by commas; a genitive object after a vocative takes the verb's helper.
-has("ps.102.1", "Bless, my soul, the Lord");
+has("ps.102.1", "Bless, my soul, the lord");
 has("jer.50.21", "avenge, knife, and obliterate");
 has("ps.134.1", "laud, bondmen,");
 lacks("gen.38.11", "Be seated, widow");
-has("ps.26.7", "Hearken, Lord, to my voice");
+has("ps.26.7", "Hearken, lord, to my voice");
 has("1kgdms.23.11", "Lord the God of Israel");
 // R5.1: an intransitive verb leaves the object to the participle subject; an
 // articular participle before its noun, or after its head's genitive.
@@ -805,7 +818,7 @@ lacks("ezek.42.13", "the holy of the holy will eat");
 // R5.3: the subject after an object and a prepositional phrase, after two
 // prepositional phrases, after a complementary infinitive, past a first
 // person pronoun, and shared past a predicate before γίνομαι.
-has("amos.7.4", "[the] Lord called the justice in fire");
+has("amos.7.4", "[the] lord called the justice in fire");
 has("ezek.14.1", "And men of Israel came to me out of the elders");
 has("3kgdms.20.35", "the human did not want to strike him");
 has("dan-th.10.17", "strength will not stand in me");
@@ -824,7 +837,7 @@ has("mic.4.8", "the beginning the first will go in");
 has("ps.66.4", "let peoples all acknowledge");
 has("isa.55.2", "your soul will indulge in good");
 has("ezek.36.15", "dishonor of nations will not be heard");
-has("jer.38.27", "word of [the] Lord was not heard");
+has("jer.38.27", "word of [the] lord was not heard");
 has("ezek.46.2", "the [one] heading will go in according to the way");
 has("gen.8.1", "God remembered Noe");
 // A perceiving verb with a clause after leaves the object to its participle
@@ -898,16 +911,6 @@ describe("real verses (data/, no overrides or pins)", () => {
       for (const p of parts) expect(text).not.toContain(p);
     });
   }
-  it("renders κύριος as a human lord with sense master", () => {
-    const o = new Map<string, WordOverride>();
-    for (const at of ["gen.39.3#4", "gen.32.4#8", "gen.24.50#8"])
-      o.set(at, { word: at, sense: "master", why: "test" });
-    const masterEnv = makeEnv(real.forms, real.nt, real.senses, real.phrases, o, new Map());
-    expect(gen(masterEnv, "gen.39.3")).toContain("lord knew that [the] Lord with him");
-    expect(gen(masterEnv, "gen.32.4")).toContain("to my lord Esau");
-    // master takes no supplied "[the]"
-    expect(gen(masterEnv, "gen.24.50")).not.toContain("[the] lord");
-  });
   it("shows a question verb with no concordance sense as unknown (job.15.12 threw)", () => {
     const senses = new Map(real.senses);
     senses.delete("τολμάω");
@@ -977,7 +980,7 @@ describe("override keys (#72 round 0)", () => {
         "hab.3.19",
         words
       ).map(([kind, at]) => [kind, at]);
-    // on θεός inside "The Lord God" (a phrase): lost
+    // on θεός inside "The lord God" (a phrase): lost
     expect(check({ word: "hab.3.19#3", after: "[is]", why: "t" })).toEqual([
       ["supplied-dropped", "hab.3.19#3"],
     ]);

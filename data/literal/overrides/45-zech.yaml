@@ -154,15 +154,9 @@
 - word: "zech.1.8#22"
   english: "him/it"
   why: "ὀπίσω αὐτοῦ: the nearest noun is the mountains; the rider is not named by gender for this slot. The open form."
-- word: "zech.1.9#5"
-  sense: master
-  why: "κύριε: the prophet addresses the angel, not God (1:9 ὁ ἄγγελος ὁ λαλῶν ἐν ἐμοί answers)."
 - word: "zech.1.17#19"
   tag: "N-NPF"
   why: "πόλεις is the subject of διαχυθήσονται; read as the object it gave \"they will spread cities\"."
-- word: "zech.1.19#13"
-  sense: master
-  why: "κύριε: addressed to the angel speaking with the prophet."
 - word: "zech.1.19#18"
   tag: "D-NPN"
   after: "[are]"
@@ -226,12 +220,6 @@
 - word: "zech.4.1#10"
   sense: uplift
   why: "ἐξῆρέν με: the angel lifted the prophet up, as one roused from sleep; not \"set out\"."
-- word: "zech.4.4#16"
-  sense: master
-  why: "κύριε: addressed to the angel."
-- word: "zech.4.5#22"
-  sense: master
-  why: "κύριε: addressed to the angel."
 - word: "zech.4.6#8"
   after: "[is]"
   why: "Οὗτος ὁ λόγος Κυρίου: verbless; \"This word of [the] Lord to Zerubbabel\" does not read as a clause."
@@ -247,9 +235,6 @@
 - word: "zech.4.12#23"
   tag: "A-GPM"
   why: "τῶν χρυσῶν agrees with τῶν μυξωτήρων (masculine), \"golden nozzles\"."
-- word: "zech.4.13#13"
-  sense: master
-  why: "κύριε: addressed to the angel."
 - verse: "zech.12.11"
   why: "ἐκκοπτομένου agrees with ῥοῶνος (genitive masculine), not with πεδίῳ; the rules gave \"in plain of being cut off\". The participle is put after its noun."
   literal:
@@ -323,13 +308,13 @@
     - ["and", 35]
     - ["he", 36]
     - ["will say,", [37, say, "λέγω"]]
-    - ["The Lord my God.", 38, 39, 40, 41]
+    - ["The lord my God.", 38, 39, 40, 41]
 - verse: "zech.14.9"
   why: "ἔσται Κύριος εἷς: εἷς is the predicate (\"[the] Lord will be one\"); the rules moved it with the subject, \"one [the] Lord will be\"."
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["will be", 2]
     - ["for", [4, for]]
     - ["king", 5]
@@ -340,7 +325,7 @@
     - ["that", 13]
     - ["day", [11, absorbed], 12]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["will be", 14]
     - ["one,", 16]
     - ["and", 17]
@@ -356,7 +341,7 @@
     - ["the falling", 4, 5]
     - ["which", 6]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["will cut to pieces", [7, cut-to-pieces, "κόπτω"]]
     - ["all", 9]
     - ["the peoples", 10, [11, people, "λαός"]]
@@ -413,9 +398,6 @@
 - word: "zech.5.6#14"
   after: "[is]"
   why: "Αὕτη ἡ ἀδικία αὐτῶν: verbless, \"This [is] their unrighteousness\"."
-- word: "zech.6.4#15"
-  sense: master
-  why: "κύριε: the prophet addresses the angel speaking with him, not God."
 - word: "zech.6.10#12"
   after: "[ones]"
   why: "τῶν χρησίμων αὐτῆς: the adjective as a noun of persons; \"its useful\" does not read."
@@ -633,7 +615,7 @@
     - ["the words", 3, 4]
     - ["which", 6]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["spoke", 7]
     - ["in", 9]
     - ["hands", 10]
@@ -659,7 +641,7 @@
   literal:
     - ["These", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["says,", 2]
     - ["I will turn again", 4]
     - ["upon", 5]
@@ -675,14 +657,14 @@
     - ["city,", 16]
     - ["and", 19]
     - ["the mountain", 20, 21]
-    - ["of [the] Lord Almighty", 22, 23]
+    - ["of [the] lord Almighty", 22, 23]
     - ["holy", 25]
     - ["mountain.", 24]
 - verse: "zech.8.4"
   why: "πρεσβύτεροι καὶ πρεσβύτεραι, adjectives used as nouns, masculine and feminine, are the subject of καθήσονται: \"they will be seated older and older\" reads as growing older. The Greek endings give the genders, supplied as [men] and [women]."
   literal:
     - ["These", 1]
-    - ["[the] Lord Almighty", 3, 4]
+    - ["[the] lord Almighty", 3, 4]
     - ["says,", 2]
     - ["Further", 5]
     - ["older [men]", 7]
@@ -707,7 +689,7 @@
   literal:
     - ["Since", 1]
     - ["these", 2]
-    - ["[the] Lord Almighty", 4, 5]
+    - ["[the] lord Almighty", 4, 5]
     - ["says,", 3]
     - ["Which", 6]
     - ["manner", 7]
@@ -719,7 +701,7 @@
     - ["fathers'", [16, absorbed], 17]
     - ["enraging", [13, infinitive], [14, enrage, "παροργίζω"]]
     - ["me,", 15]
-    - ["[the] Lord Almighty", 20, 21]
+    - ["[the] lord Almighty", 20, 21]
     - ["says,", 19]
     - ["and", 22]
     - ["I did not repent;", 23, [24, repent, "μετανοέω"]]
@@ -729,7 +711,7 @@
   literal:
     - ["and", 1]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["will be", 3]
     - ["upon", 4]
     - ["them,", 5]
@@ -739,7 +721,7 @@
     - ["lightning", 9]
     - ["dart,", [10, dart, "βολίς"]]
     - ["and", 11]
-    - ["[the] Lord Almighty", 12, 13]
+    - ["[the] lord Almighty", 12, 13]
     - ["in", 14]
     - ["trumpet", 15]
     - ["will blow", [16, blow, "σαλπίζω"]]
@@ -762,7 +744,7 @@
     - ["the lambs", 10, [11, lamb, "ἀμνός"]]
     - ["I will visit;", [12, visit, "ἐπισκέπτομαι"]]
     - ["and", 13]
-    - ["the Lord God", 15, 16, 17]
+    - ["the lord God", 15, 16, 17]
     - ["the Almighty", 18, 19]
     - ["will visit", 14]
     - ["his/its", 22]

@@ -151,7 +151,7 @@
     - ["Did you become angry", [1, question], [4, become-angry, "ὀργίζω"]]
     - ["in", 2]
     - ["rivers,", [3, river, "ποταμός"]]
-    - ["Lord?", 5]
+    - ["lord?", 5]
     - ["Or", 6]
     - ["in", 7]
     - ["rivers", [8, river, "ποταμός"]]
@@ -182,7 +182,7 @@
     - ["upon", 5]
     - ["scepters,", [6, scepter, "σκῆπτρον"]]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["says.", 7]
     - ["Interlude.", [9, interlude, "διάψαλμα"]]
     - ["Of rivers", 10]
@@ -367,7 +367,7 @@
     - ["But", 2]
     - ["I", 1]
     - ["in", 3]
-    - ["the Lord", 4, 5]
+    - ["the lord", 4, 5]
     - ["will be overjoyed,", [6, be-overjoyed, "ἀγαλλιάω"]]
     - ["I will rejoice", 7]
     - ["upon", 8]
@@ -378,7 +378,7 @@
 - verse: 19
   status: draft
   literal:
-    - ["The Lord God", 1, 2, 3]
+    - ["The lord God", 1, 2, 3]
     - ["[is]"]
     - ["my", 5]
     - ["power,", 4]

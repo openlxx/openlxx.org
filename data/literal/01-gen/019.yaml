@@ -39,7 +39,7 @@
     - ["and", 1]
     - ["he/she/it said,", 2]
     - ["Behold,", [3, behold]]
-    - ["lords,", [4, master]]
+    - ["lords,", 4]
     - ["turn aside", 5]
     - ["to", [6, to]]
     - ["the house", 7, 8]
@@ -310,10 +310,10 @@
     - ["was raised high", [8, raise-high, "ὑψόω"]]
     - ["in front of", 12]
     - ["[the]"]
-    - ["Lord,", 13]
+    - ["lord,", 13]
     - ["and", 14]
     - ["[the]"]
-    - ["Lord", 17]
+    - ["lord", 17]
     - ["sent", 15]
     - ["us", 16]
     - ["to rub", [18, rub-out, "ἐκτρίβω"]]
@@ -344,7 +344,7 @@
     - ["place,", [21, absorbed], 22]
     - ["because", [24, because]]
     - ["[the]"]
-    - ["Lord", 26]
+    - ["lord", 26]
     - ["rubs out", [25, rub-out, "ἐκτρίβω"]]
     - ["the city.", 27, 28]
     - ["But", 30]
@@ -403,7 +403,7 @@
     - ["daughters,", 21]
     - ["in", 23]
     - ["[the]"]
-    - ["Lord's", [24, infinitive], 26]
+    - ["lord's", [24, infinitive], 26]
     - ["sparing", [25, spare, "φείδομαι"]]
     - ["him.", 27]
 
@@ -448,7 +448,7 @@
     - ["to", [4, to]]
     - ["them,", 5]
     - ["I beg,", 6]
-    - ["Lord,", 7]
+    - ["lord,", 7]
 
 - verse: 19
   status: draft
@@ -572,7 +572,7 @@
   literal:
     - ["and", 1]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["rained", 3]
     - ["upon", 4]
     - ["Sodoma", 5]
@@ -583,7 +583,7 @@
     - ["fire", 10]
     - ["from", [11, from]]
     - ["[the]"]
-    - ["Lord", 12]
+    - ["lord", 12]
     - ["out of", 13]
     - ["the heaven,", 14, 15]
 
@@ -642,7 +642,7 @@
     - ["he/she/it had stood", [10, stand, "ἵστημι"]]
     - ["in front of", 11]
     - ["[the]"]
-    - ["Lord,", 12]
+    - ["lord,", 12]
 
 - verse: 28
   status: draft
@@ -677,7 +677,7 @@
     - ["it came to be", 2]
     - ["in", 3]
     - ["[the]"]
-    - ["Lord's", [4, infinitive], 6]
+    - ["lord's", [4, infinitive], 6]
     - ["rubbing out", [5, rub-out, "ἐκτρίβω"]]
     - ["all", 7]
     - ["the cities", 8, 9]
@@ -692,7 +692,7 @@
     - ["of the overturning,", 23, [24, overturning, "καταστροφή"]]
     - ["in", 25]
     - ["[the]"]
-    - ["Lord's", [26, infinitive], 28]
+    - ["lord's", [26, infinitive], 28]
     - ["overturning", [27, overturn, "καταστρέφω"]]
     - ["the cities", 29, 30]
     - ["in", 31]

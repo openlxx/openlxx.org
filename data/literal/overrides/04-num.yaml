@@ -428,14 +428,14 @@
     - ["expired", 2]
     - ["in front of", 6]
     - ["[the]"]
-    - ["Lord,", 7]
+    - ["lord,", 7]
     - ["they", 9]
     - ["offering", 8]
     - ["foreign", 11]
     - ["fire", 10]
     - ["in front of", 12]
     - ["[the]"]
-    - ["Lord", 13]
+    - ["lord", 13]
     - ["in", 14]
     - ["the wilderness", 15, 16]
     - ["Seina,", [17, name, "Σεινά"]]
@@ -457,7 +457,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -666,7 +666,7 @@
     - ["Moyses", 10]
     - ["said,", 9]
     - ["Awake,", [11, awake, "ἐξεγείρω"]]
-    - ["Lord,", 12]
+    - ["lord,", 12]
     - ["let", [13, disperse, "διασκορπίζω"]]
     - ["your", 16]
     - ["enemies", [14, absorbed], 15]
@@ -891,9 +891,6 @@
   tag: "A-APM"
   sense: elder
   why: "τοὺς ἑβδομήκοντα ἄνδρας τοὺς πρεσβυτέρους: attributive to ἄνδρας, \"the seventy elder men\" (the office, as num.11.16#12), not a second noun \"the men the elders\"."
-- word: "num.11.28#13"
-  sense: master
-  why: "Joshua addresses Moses: a human lord."
 - word: "num.11.28#14"
   tag: "N-VSM"
   why: "Κύριε Μωυσῆ: the vocative, not \"of Moses\"."
@@ -949,9 +946,6 @@
 - word: "num.12.10#12"
   sense: as-it-were
   why: "ὡσεί of likeness, not of number."
-- word: "num.12.11#7"
-  sense: master
-  why: "Aaron addresses Moses: a human lord."
 - word: "num.12.12#3"
   sense: as-it-were
   why: "ὡσεί of likeness, not of number."
@@ -1160,7 +1154,7 @@
   why: "Παρὰ τὸ μὴ δύνασθαι Κύριον: Κύριον is the subject of the articular infinitive (possessive gerund), but the oath rule, firing on ὤμοσεν in the stretch, made it \"by [the] Lord\" (rule fault); παρά + articular infinitive is \"owing to\". Written as the rules write a possessive gerund."
   literal:
     - ["Owing to", [1, owing-to]]
-    - ["[the] Lord's", 5]
+    - ["[the] lord's", 5]
     - ["not", [2, infinitive], 3]
     - ["being able", 4]
     - ["to bring in", 6]
@@ -1179,7 +1173,7 @@
   why: "Κύριος μακρόθυμος καὶ πολυέλεος καὶ ἀληθινός, quoting Exod 34:6-7: a verbless predicate; the attributive move split the adjectives around \"[the] Lord\" (rule fault). The same lemmas and senses as exod.34.6-7; ἀνομίας, ἀδικίας, ἁμαρτίας are accusative plurals as there; καθαρισμῷ the cognate dative \"with cleansing\"."
   literal:
     - ["[The]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["[is]"]
     - ["long-suffering", [2, long-suffering, "μακρόθυμος"]]
     - ["and", 3]
@@ -1219,7 +1213,7 @@
     - ["the plague", 12, 13]
     - ["in front of", 14]
     - ["[the]"]
-    - ["Lord;", 15]
+    - ["lord;", 15]
 - word: "num.15.14#32"
   subject: ""
   why: "οὕτως ποιήσει: its subject ἡ συναγωγή opens 15:15; no pronoun."
@@ -1343,7 +1337,7 @@
     - ["of the witness;", 15, 16]
     - ["and", 17]
     - ["the glory", 19, 20]
-    - ["of [the] Lord", 21]
+    - ["of [the] lord", 21]
     - ["appeared", [18, appear]]
     - ["to all", 22]
     - ["the gathering.", 23, 24]
@@ -1648,7 +1642,7 @@
     - ["of judgment,", 31]
     - ["according as", 32]
     - ["[the]"]
-    - ["Lord", 34]
+    - ["lord", 34]
     - ["directed", 33]
     - ["Moyses.", [35, unrendered], 36]
 - word: "num.27.13#10"
@@ -1956,7 +1950,7 @@
     - ["will be seen", 7]
     - ["in", 9]
     - ["Israel;", 10]
-    - ["[the] Lord", 11]
+    - ["[the] lord", 11]
     - ["his", 14]
     - ["God", [12, absorbed], 13]
     - ["[is]"]
@@ -2197,12 +2191,6 @@
 - word: "num.35.33#15"
   subject: ""
   why: "τὸ αἷμα τοῦτο is the subject; the γάρ move left \"this blood he/she/it pollutes\"."
-- word: "num.36.2#4"
-  sense: master
-  why: "Τῷ κυρίῳ ἡμῶν: the leaders speak to Moses, our lord, a man."
-- word: "num.36.2#20"
-  sense: master
-  why: "τῷ κυρίῳ, the same human lord Moses as #4; the Lord who directed is Κύριος after the verb."
 - verse: "num.36.8"
   why: "ἀγχιστεύσωσιν οἱ υἱοὶ Ἰσραὴλ ἕκαστος τὴν κληρονομίαν: ἕκαστος stood between the verb and its object, \"may be next of kin for each the paternal inheritance\", which reads each as the object; it goes with the subject. Also αὐτῆς is the daughter, not the nearest feminine noun κληρονομίαν: \"her\"."
   literal:
@@ -2301,15 +2289,6 @@
   lemma: "ἐκτρίβω"
   tag: "V-2APS-3S"
   why: "ἕως ἂν ἐκτριβῇ ὁ ἐχθρός: the aorist passive subjunctive of ἐκτρίβω, \"until his enemy be rubbed out\", not the noun ἐκτριβή."
-- word: "num.32.25#19"
-  sense: master
-  why: "ὁ κύριος ἡμῶν: the Reubenites and Gadites call Moses \"our lord\" (οἱ παῖδές σου): a human lord."
-- word: "num.32.27#18"
-  sense: master
-  why: "ὁ κύριος λέγει: Moses, addressed by his servants; the Lord in the verse is Κυρίου before."
-- word: "num.32.31#12"
-  sense: master
-  why: "Ὅσα ὁ κύριος λέγει τοῖς θεράπουσιν: Moses, speaking to his attendants; a human lord."
 - word: "num.32.39#10"
   english: "it"
   why: "αὐτήν is Gilead, a place: \"it\" (the rule for a thing), not \"her\"."
@@ -2457,9 +2436,6 @@
   lemma: "αὐτοῦ"
   tag: "ADV"
   why: "Καταλύσατε αὐτοῦ τὴν νύκτα: the adverb \"here\", not \"of him\"."
-- word: "num.22.13#13"
-  sense: master
-  why: "Ἀποτρέχετε πρὸς τὸν κύριον ὑμῶν: Balaam to Balak's rulers; their lord is Balak, a human."
 - word: "num.22.13#16"
   sense: allow
   why: "οὐκ ἀφίησίν με ὁ θεὸς πορεύεσθαι: God does not let me go; not \"forgive\"."
@@ -2509,7 +2485,7 @@
     - ["and", 8]
     - ["he/she/it sees", 9]
     - ["the angel", 10, 11]
-    - ["of [the] Lord", 12]
+    - ["of [the] lord", 12]
     - ["having withstood", [13, withstand, "ἀνθίστημι"]]
     - ["in", 14]
     - ["the way", 15, 16]
@@ -2881,14 +2857,14 @@
     - ["to fail,", [11, fail, "ἐκλείπω"]]
     - ["and", 12]
     - ["[the]"]
-    - ["Lord", 13]
+    - ["lord", 13]
     - ["was angered", 14]
     - ["into", 15]
     - ["his", 18]
     - ["people;", [16, absorbed], 17]
     - ["and", 19]
     - ["[the]"]
-    - ["Lord", 20]
+    - ["lord", 20]
     - ["struck", 21]
     - ["the people", 22, 23]
     - ["great", 25]
@@ -2934,7 +2910,7 @@
     - ["to minister", [20, minister, "λειτουργέω"]]
     - ["the ministries", 21, 22]
     - ["of the tent", 23, 24]
-    - ["of [the] Lord", 25]
+    - ["of [the] lord", 25]
     - ["and", 26]
     - ["to stand by", [27, stand-by, "παρίστημι"]]
     - ["in front of", 28]

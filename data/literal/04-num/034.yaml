@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -270,7 +270,7 @@
     - ["which", 16]
     - ["manner", 17]
     - ["[the]"]
-    - ["Lord", 19]
+    - ["lord", 19]
     - ["directed", 18]
     - ["Moyses", [20, unrendered], 21]
     - ["to give", 22]
@@ -331,7 +331,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -480,7 +480,7 @@
   literal:
     - ["To these", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["commanded", 2]
     - ["to portion out", [4, portion-out, "καταμερίζω"]]
     - ["to the sons", 5, 6]

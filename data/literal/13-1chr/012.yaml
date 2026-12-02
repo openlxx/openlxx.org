@@ -387,7 +387,7 @@
     - ["he/she/it will turn again", 36]
     - ["to", [37, to]]
     - ["his/its", 40]
-    - ["lord", [38, absorbed], [39, master]]
+    - ["lord", [38, absorbed], 39]
     - ["Saoul.", 41]
 
 - verse: 20
@@ -480,7 +480,7 @@
     - ["him", 21]
     - ["according to", 22]
     - ["the word", 23, 24]
-    - ["of [the] Lord.", 25]
+    - ["of [the] lord.", 25]
 
 - verse: 24
   status: draft

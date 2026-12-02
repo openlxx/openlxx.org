@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -174,7 +174,7 @@
     - ["holy", 5]
     - ["I", 6]
     - ["[am]"]
-    - ["the Lord your God;", 7, 8, 9, 10]
+    - ["the lord your God;", 7, 8, 9, 10]
 
 - verse: 8
   status: draft
@@ -189,7 +189,7 @@
     - ["I", 9]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["the [one] sanctifying", 11, 12]
     - ["you.", 13]
 
@@ -560,7 +560,7 @@
     - ["honey;", 20]
     - ["I", 21]
     - ["[am]"]
-    - ["the Lord your God,", 22, 23, 24, 25]
+    - ["the lord your God,", 22, 23, 24, 25]
     - ["who", 26]
     - ["marked", [27, mark-off, "διορίζω"]]
     - ["you", 28]
@@ -621,7 +621,7 @@
     - ["I", 6]
     - ["[am]"]
     - ["holy,", 7]
-    - ["the Lord your God,", 8, 9, 10, 11]
+    - ["the lord your God,", 8, 9, 10, 11]
     - ["the [one] having set", 12, 13]
     - ["you", 14]
     - ["apart", {cont: 13}]

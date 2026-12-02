@@ -184,7 +184,7 @@ word's whole English), `before: "[x]"`, `after: "[x]"` (supplied segments),
   were", not "they was").
 - `before:`/`after:` stay with their word's segment; on a word that merges
   into another segment (a negation and its verb, a fixed phrase such as
-  "the Lord God") they would be lost, and `check` fails with
+  "the lord God") they would be lost, and `check` fails with
   `supplied-dropped`: put them on the segment's first word.
 
 Overrides outlive the faults they work around. `npm run gsb:literal --
@@ -236,7 +236,7 @@ Consecutive lemmas rendered as one segment (ἀνὰ μέσον, ἐν μέσῳ
 Κύριος ὁ θεός [σου]). A phrase never runs across punctuation (λέγει Κύριος,
 ὁ θεὸς ὁ παντοκράτωρ), and after a rendered Greek article of its case (past
 δέ, γάρ) it drops its own leading "the"/"[the]" (ὁ δὲ κύριος ὁ θεὸς ὁ
-παντοκράτωρ "But the Lord God the Almighty", not "the the Lord").
+παντοκράτωρ "But the lord God the Almighty", not "the the lord").
 
 ### Generator fields in the concordance (all optional; `make gsb/lint` ignores them)
 
@@ -258,7 +258,7 @@ Consecutive lemmas rendered as one segment (ἀνὰ μέσον, ἐν μέσῳ
 | `female: true` | on a name sense: a woman's name (βασίλισσα Ἐσθήρ, Θαμὰρ ἡ νύμφη αὐτοῦ): a feminine title takes it in apposition, a masculine one does not, and an indeclinable woman's name is feminine for the pronouns ("her", not "her/it"). Set from the Greek (a feminine kin noun or title in apposition, ἔτεκεν with the name as subject, ὄνομα αὐτῇ), with the evidence at the end of the `why` |
 | `place: true` | on a name sense: a place's name (εἰς Ἰερουσαλήμ, ἕως Γάζης, οἱ κατοικοῦντες Σαμάρειαν), never a person: a pronoun or relative after it treats it as a thing ("its outskirts", "Babylon, which I built"), an indeclinable place agrees with no pronoun, and a person's slot (a bare dative, μετά/περί) passes over it to an agreeing noun before it. Set from the Greek with the evidence at the end of the `why`; a lemma that also names a person or a people in the Greek (Χανάαν, Σηείρ, Ἰσραήλ, Βηρσάβεε) has no mark. Not with `person` or `female` (`make gsb/lint`) |
 | `gentilic: true` | a name sense naming one of a people (Χαναναῖος "Chananaios"): its article is "the", not left unrendered, and it is not read as a genitive of another name; names are rendered from the Greek (#182), so the English ending no longer tells |
-| `anarthrous: "[the]"` | supplied before the noun without its article (κύριος: "[the] Lord") |
+| `anarthrous: "[the]"` | supplied before the noun without its article (κύριος: "[the] lord") |
 | `with-adjective: ["καθαρός", "pure"]` | on a noun sense: that adjective agreeing with the noun (before or after it, past an article) takes that sense (χρυσίον: χρυσίῳ καθαρῷ "with pure gold", not "clean") |
 | `owner: person` | on a noun sense: what it names belongs to a person (δῶρον gift, εὐχή vow, ἁμαρτία sin, ἱμάτιον garment, οἶκος house, χείρ hand, ψυχή soul, kin: γυνή, ἀνήρ, πατήρ, υἱός ...): a third person possessive on it is the person, "his gift", "her vows", even when the nearest noun is a thing (see the pronoun rules). Not on a noun an animal or a thing can have (κεφαλή, αἷμα, σάρξ, μήτηρ: Exod 23:19 "its mother", of a lamb; κύριος: "its owner", of an ox) |
 | `owner: body` | on a noun sense: a body part (πρόσωπον, κεφαλή, ὀφθαλμός, πούς, σῶμα, σάρξ, στόμα, μέτωπον, τράχηλος, ὦμος): with a thing nearest and a person of the pronoun's gender in the verse or the verse before, the possessive stays open, "his/its face" |
@@ -313,24 +313,31 @@ would have sent you out"); with an optative it is potential, "would" (πῶς �
 "ever" (ὡς ἂν εἰσεπορεύοντο "as ever ... were entering"); with a subjunctive
 it stays "ever" (ὃς ἄν).
 
-**κύριος: "Lord" unless marked human** (coordinator's decision,
-2026-11-28, awaiting the owner's confirmation; `ursinia-vff.56`). Swete's
-capital does not separate God from man: it marks the word used *without the
-article* as the divine name (Κύριος εἶπεν), while with the article he prints
-lower case even where it plainly means God (τῷ κυρίῳ, ὁ κύριος: Gen 4:3,
-18:17, Lev 1:2 and throughout Leviticus-Deuteronomy). So the generator
-ignores the case: every κύριος is "Lord", capital or lower case, and the
-article is rendered as the Greek has it (ὁ κύριος "the Lord", anarthrous
-Κύριος "[the] Lord", vocative Κύριε "Lord"). A human lord or master (a
-slave's master, an owner, a husband, a courteous "lord" to a man) is marked
-by data: sense `master` ("lord", no supplied "[the]"), by a `word:` override with
-`sense: master` or a form row, wherever the referent is a human
-being (Gen 18:12, 23-24, 39-47; Exod 21-22, 32:22). `check` warns
-`kyrios-check` for the forms a human is likely in: lower-case κύριος without
-the article, a vocative, a plural, or one followed by a genitive possessor
-(κύριός μου, τοῦ κυρίου αὐτοῦ, ὁ κύριος Ἰωσήφ). Each such word is read:
-confirm God is meant, else add the `master` override. No override is
-needed to mark God.
+**κύριος: always "lord"** (owner, 2026-12-02, #130: "just make them ALWAYS
+'lord', and context will clarify"). Every κύριος, God or a human lord, in
+any case or number, with or without the article and whatever Swete's
+capital, is the one gloss "lord" (plural "lords"); the reader tells God from
+a master by the context, as in the Greek. The article is rendered as the
+Greek has it: ὁ κύριος "the lord", τῷ κυρίῳ "to the lord"; a singular κύριος
+without the article takes a supplied "[the]" (the sense's
+`anarthrous: "[the]"`: Κύριος εἶπεν "[the] lord said", ἐγὼ Κύριος "I [am]
+[the] lord"), but not a vocative (Κύριε "lord"), a plural (κύριοι
+τοξευμάτων "lords of arrows"), one with an enclitic or plural possessive
+after it (κύριόν μου "my lord", also as an infinitive's object: εὐλογῆσαι
+κύριον ἡμῶν "to bless our lord"), nor one whose article stands before a
+genitive pronoun (τὸν ἑαυτοῦ κύριον "the lord of himself"). Κύριος ὁ θεός is
+"the lord God" (the phrases in `phrases.yaml`). "lord" is capitalized only as
+any word is: at the start of a sentence or of direct speech (εἶπεν Κύριε "said,
+Lord"; a verse opening with κύριος after a verb of saying that ends the verse
+before, Deut 3:23-24). Swete capitalizes Κύριε for itself, so a capital
+vocative κύριος opens no speech after an interjection or particle (ὦ Κύριε "O
+lord", Ὦ δὴ Κύριε), a verb not of saying (Ὁ ὢν Κύριε), or a possessive after a
+vocative (κύριέ μου Κύριε "my lord lord"). This replaces the coordinator's
+rule of 2026-11-28 ("Lord" for God, a `master` sense "lord" set by data for a
+human lord, and the `kyrios-check` warning), which the owner did not confirm.
+A predicate or complement κύριος takes "[the]" like any other anarthrous one
+(ἐποίησέν με κύριον "made me [the] lord", εἰ κύριός εἰμι "if I am [the]
+lord").
 
 **μή, decided in Greek order** (`mark-mh`):
 - *A question expecting "no".* μή opening a sentence that ends in a
@@ -465,7 +472,7 @@ auxiliaries ("will", "was", "has", "let", "did").
   a noun phrase with "'s" on its last word:
   μετὰ τὸ γεννῆσαι αὐτὸν τὸν Σήθ "after his begetting Seth", ἐν τῷ κινῆσαι
   αὐτούς "in their moving", μετὰ τὸ διαχωρισθῆναι τὸν Λώτ "after Lot's
-  being separated", ἐν τῷ φείσασθαι Κύριον αὐτοῦ "in [the] Lord's sparing
+  being separated", ἐν τῷ φείσασθαι Κύριον αὐτοῦ "in [the] lord's sparing
   him", ἕως τοῦ ξηρανθῆναι τὸ ὕδωρ "until the water's being dried up", πρὸ
   τοῦ σε εἰσελθεῖν "before your going in". An accusative after the
   infinitive is its subject when the infinitive is intransitive (εἶναι, a
@@ -533,7 +540,7 @@ noun, whose genitive it then is (εἶπεν αὐτῇ ὁ ἄγγελος Κυ
 her, Hagar"; Εἶπεν δὲ ὁ θεὸς τῷ Ἀβραάμ Σάρα "said to Abraham, Sarai"); and a
 hanging nominative right after the verb and its addressee that αὐτός takes
 up before a finite verb after a comma and a relative (εἶπέν μοι Κύριος ὁ
-θεός, ᾧ ..., αὐτὸς ἐξαποστελεῖ "he/she/it said to me, The Lord God, ..., he
+θεός, ᾧ ..., αὐτὸς ἐξαποστελεῖ "he/she/it said to me, The lord God, ..., he
 will send out"). Speech nested in a frame of the same sentence that opens
 with μή + a second person subjunctive is a prohibition even before the
 frame's question mark (Οὐκ ἐλάλησα ὑμῖν λέγων Μὴ ἀδικήσητε τὸ παιδάριον;
@@ -590,7 +597,7 @@ punctuation-delimited stretch:
    order still misleads, fix it with an override.
    The same whole-phrase move applies to an adverbial nominative participle
    and its subject, before a negation that goes with the participle: "But
-   the Lord God having seen that ...", "And the dove not having found".
+   the lord God having seen that ...", "And the dove not having found".
 2a. A nominative predicate before εἰμί goes after it: ὅτι προφήτης ἐστίν
    "that he is prophet", Ἀδελφή μού ἐστιν "She is my sister", ἀδελφὴ αὐτοῦ
    εἰμι "I am his sister" (a singular person noun right before the verb,
@@ -601,7 +608,7 @@ punctuation-delimited stretch:
    son come to be great". After εἰμί, a noun with a dative possessor is the
    subject of an existential verb (τῷ δὲ Λαβὰν ἦσαν δύο θυγατέρες "But to
    Laban two daughters were"), and so is the divine name Κύριος (ἦν Κύριος
-   μετὰ Ἰωσήφ "[the] Lord was with Joseph"); with a copula an articular
+   μετὰ Ἰωσήφ "[the] lord was with Joseph"); with a copula an articular
    apposition after a name moves with it (Σηλὼμ ὁ υἱός μου), an anarthrous
    one is the predicate (ἔσται Χανάαν παῖς αὐτοῦ "Canaan will be his
    servant").
@@ -644,13 +651,13 @@ punctuation-delimited stretch:
    woman"); an article after a name in apposition is "the" (Ἐφρὼν ὁ
    Χετταῖος "Ephron the Hittite"); with no noun the adjective gives the
    helper (τῇ πρώτῃ τοῦ μηνός "on the first"); a supplied word goes after
-   the helper ("of [the] Lord", "altar to [the] Lord"); a vocative takes no
-   "[the]" (Κύριε "Lord").
+   the helper ("of [the] lord", "altar to [the] lord"); a vocative takes no
+   "[the]" (Κύριε "lord").
 
 **Added in the third fix round** (2026-11-28; tests in the test file's
 "Third fix round" block):
-- *Names.* After Κύριος ὁ θεός (a phrase) a name is its genitive ("the Lord
-  God of Israel"); Κύριος ὁ θεὸς ἡμῶν/μου/αὐτῶν is "the Lord our/my/their
+- *Names.* After Κύριος ὁ θεός (a phrase) a name is its genitive ("the lord
+  God of Israel"); Κύριος ὁ θεὸς ἡμῶν/μου/αὐτῶν is "the lord our/my/their
   God". One indeclinable name is never the subject of a plural verb
   (ποιήσουσιν τὴν στολὴν ... Ἀαρών). A name joined by καί to a dative or
   genitive phrase takes its case (Ἀαρὼν καὶ τοῖς υἱοῖς αὐτοῦ "to Aaron and
@@ -758,8 +765,7 @@ punctuation-delimited stretch:
   genitive, not speech (τῶν φυλῶν Ἰσραὴλ λέγων "of the tribes of Israel
   saying"), except after Κυρίου/θεοῦ (ὁ ἄγγελος Κυρίου Ἁγάρ) and after πᾶς
   (παντὶ Ἰσραήλ). The verse after a pinned verse starts a sentence only if
-  the pin's Greek ends one. A human lord (sense `master`) opening a sentence
-  or speech stays "lord". The lint name check reads a hyphenated name as one
+  the pin's Greek ends one. The lint name check reads a hyphenated name as one
   word ("Baal-peor" is not "Baal").
 - *Other.* A genitive right after a comparative adjective takes "than"
   (δυνατώτερον ὑμῶν "mightier than you"); phrases ἀνθ’ ὧν "because" and ἐκ
@@ -789,7 +795,7 @@ pins retired" block):
 - *Articular infinitives with words between.* After a preposition, an
   article that does not agree with the next word governs the infinitive a
   few words on, its subject before the gerund as a possessive and the rest
-  after it: διὰ τὸ τὸν κύριον μετ’ αὐτοῦ εἶναι "because of the Lord's being
+  after it: διὰ τὸ τὸν κύριον μετ’ αὐτοῦ εἶναι "because of the lord's being
   with him", διὰ τὸ σὲ γυναῖκα αὐτοῦ εἶναι "because of your being his
   woman", ἕως τοῦ φανερὰ γενέσθαι τὰ ῥήματα ὑμῶν "until your utterances'
   coming to be apparent". Adverbs between the article and a pronoun subject
@@ -807,7 +813,7 @@ pins retired" block):
 **Added for the Pentateuch faults** (#72; tests in the test file's "#72"
 block):
 - *οὐ-questions past a demonstrative:* οὐ, a demonstrative, εἰμί: "Is this
-  not the utterance which [the] Lord spoke?" (Οὐ τοῦτό ἐστιν τὸ ῥῆμα ...;),
+  not the utterance which [the] lord spoke?" (Οὐ τοῦτό ἐστιν τὸ ῥῆμα ...;),
   the auxiliary first, a subject moved before the verb left after "not".
 - *Questions past adverbs:* an interrogative, adverbs, then its verb inverts
   with the adverbs after the verb and its object pronouns: Ἵνα τί οὕτως
@@ -891,8 +897,9 @@ tests in the test file's "Round 3" block):
 
 - *Capital titles:* Ὕψιστος, Παντοκράτωρ, Ἱκανός, Ἐκκλησιαστής
   (`CAPITAL_TITLES`) keep Swete's capital as a name's and open no speech
-  (σὺ μόνος εἶ Ὕψιστος "you are alone Most high", Κύριε Παντοκράτωρ "Lord
-  Almighty"), except right after a verb of saying (εἰπεῖν Ἱκανόν "to say,
+  (σὺ μόνος εἶ Ὕψιστος "you are alone Most high", Κύριε Παντοκράτωρ "lord
+  Almighty", "said, Lord Almighty" at the start of speech), except right
+  after a verb of saying (εἰπεῖν Ἱκανόν "to say,
   Enough"). A capital genitive noun or adjective right after its noun,
   adjective or genitive pronoun is that word's genitive (ὕδατος Ἀντιλογίας
   "water of Contention", θεοῦ μου Ὑψίστου); after a name only an adjective
@@ -902,8 +909,8 @@ tests in the test file's "Round 3" block):
   of saying and its addressee (a dative or πρός, not after another
   preposition) opens speech when it cannot be the verb's subject: not a
   nominative, or the verb is not third singular (ἐρεῖς πρὸς αὐτούς Κύριος ὁ
-  θεός ... "you will say to them, The Lord God"; εἶπεν ὁ λαὸς πρὸς Ἰησοῦν
-  Κυρίῳ λατρεύσομεν "said to Iesous, To [the] Lord we will serve"); never
+  θεός ... "you will say to them, The lord God"; εἶπεν ὁ λαὸς πρὸς Ἰησοῦν
+  Κυρίῳ λατρεύσομεν "said to Iesous, To [the] lord we will serve"); never
   the preposition's own object (πρὸς Κύριον). After the frame τάδε λέγει /
   οὕτως εἶπεν and its nominative subject, a declined nominative name opens
   it (τάδε λέγει Κύριος ὁ θεός Τύρος "says, Tyros"; a caseless name stays
@@ -920,13 +927,13 @@ tests in the test file's "Round 3" block):
   relative), is speech (ἐπικαλέσεταί με Πατήρ μου εἶ σύ "will call upon me,
   You are my father").
 - *Κύριος (ὁ) θεός with a possessive:* the possessive goes inside the name,
-  "the Lord his God", "[the] Lord our God" (any person, also αὐτοῦ, which
+  "the lord his God", "[the] lord our God" (any person, also αὐτοῦ, which
   the pronoun rules decide); anarthrous Κύριος θεός is a phrase too
-  ("[the] Lord God", after an unrendered article "the Lord God"). κύριος
+  ("[the] lord God", after an unrendered article "the lord God"). κύριος
   with an enclitic possessive takes no "[the]" (ποδῶν κυρίου ἡμῶν "of feet
-  of our Lord"). After the name Κύριος (ὁ θεός) a nominative article +
+  of our lord"). After the name Κύριος (ὁ θεός) a nominative article +
   participle is "the [one]" in apposition, not attributive (οὕτως λέγει
-  Κύριος ὁ θεὸς ὁ ποιήσας τὸν οὐρανόν "So the Lord God says the [one]
+  Κύριος ὁ θεὸς ὁ ποιήσας τὸν οὐρανόν "So the lord God says the [one]
   having made the heaven"). A phrase never runs into speech (εἶπα τῷ κυρίῳ
   Θεός μου εἶ σύ).
 - *Phrases* added: Κύριος ὁ ὕψιστος, Κύριος θεός, ἐπὶ τὸ αὐτό "upon the
@@ -1015,7 +1022,7 @@ tests in the test file's "Round 3" block):
 - *Past an object:* the subject may stand after a dative object with the
   subject's possessive moved before it (ἐκολλήθη τῷ ἐδάφει ἡ ψυχή μου "My
   soul was glued to the floor"), after the genitive object of a verb with a
-  `genitive` field or a passive (εἰσήκουσεν τῶν πενήτων ὁ κύριος "the Lord
+  `genitive` field or a passive (εἰσήκουσεν τῶν πενήτων ὁ κύριος "the lord
   hearkened to the needy", πληρωθήσεται τῆς δόξης αὐτοῦ πᾶσα ἡ γῆ), and
   after an anarthrous neuter object when an articular nominative of another
   gender follows (ἐκάλυψεν ὄρη ἡ σκιὰ αὐτῆς "her/its shadow covered
@@ -1051,7 +1058,7 @@ file's "Round 5b" lines after "Round 5"):
 - *Genitives around the subject (R5.4):* a genitive after the subject of a
   verb with a `genitive` field stays the subject's ("of") when an active
   verb's accusative follows (ἔπλησεν δόξα Κυρίου τὸν οἶκον "glory of [the]
-  Lord filled the house"), when it is a name after a verb of filling
+  lord filled the house"), when it is a name after a verb of filling
   (ἐπλήσθη ὁ οἶκος τοῦ Βάαλ), after a title noun (ἡγεμών, ἀρχηγός, στρατηγός,
   as βασιλεύς, ἄρχων), and after a passive of hearing (ἠκούσθη λόγος Κυρίου).
   A verb's genitive articular infinitive stays after it (ἐμπλησθήσεται ἡ γῆ
@@ -1060,7 +1067,7 @@ file's "Round 5b" lines after "Round 5"):
   articular nominative is the subject and the anarthrous one the name
   (κληθήσεται Σωτήριον τὰ τείχη σου "your walls will be called Salvation";
   ὑμεῖς δὲ ἱερεῖς Κυρίου κληθήσεσθε "you will be called priests of [the]
-  Lord"). An accusative relative before a deponent that takes an object is
+  lord"). An accusative relative before a deponent that takes an object is
   its object (ὃ ἐνετείλατο "which he/she/it commanded"). A person noun after
   a bare neuter object is the subject (ἔστησαν ῥῆμα υἱοὶ Ἰωναδάβ). In a
   clause opened by a nominative relative, an accusative phrase before the
@@ -1071,11 +1078,11 @@ file's "Round 5b" lines after "Round 5"):
   after a first person verb goes before it (ἐπακούσομαι ὁ θεὸς Ἰσραήλ).
 - *Address (R5.8):* a nominative or vocative phrase right after a second
   person imperative is addressed and set off by commas (Εὐλόγει ἡ ψυχή μου
-  τὸν κύριον "Bless, my soul, the Lord"; ἐκδίκησον μάχαιρα "avenge, knife");
+  τὸν κύριον "Bless, my soul, the lord"; ἐκδίκησον μάχαιρα "avenge, knife");
   not after εἰμί, γίνομαι, κάθημαι, καθίζω, μένω, a verb of seeing, a
   prohibition or a passive of naming, nor a neuter unless tagged or before
   an accusative object. A genitive or dative after a vocative takes the
-  verb's helper (εἰσάκουσον, Κύριε, τῆς φωνῆς μου "Hearken, Lord, to my
+  verb's helper (εἰσάκουσον, Κύριε, τῆς φωνῆς μου "Hearken, lord, to my
   voice").
 - *More of the subject moves (R5.1, R5.2, R5.3, R5.5):* an intransitive
   verb, or a verb of perceiving followed by its ὅτι or relative clause,
@@ -1241,8 +1248,7 @@ person (see the pronoun rules); `subject-unsure` (Greek order kept, read the
 verse); `spelling` (an -ing/-ed form whose consonant doubling the rule
 cannot decide); `person-unsure` (a first singular / third plural form with
 no cue, see the pronoun rules); `inf-subject-by-rule` (an infinitive's one
-pronoun taken as its subject); `kyrios-check` (a κύριος rendered "Lord"
-in a form a human lord is likely in: see "κύριος"); `kai-joined-after-thing`
+pronoun taken as its subject); `kai-joined-after-thing`
 (a pronoun-less καί verb after a thing subject: read it); `pronoun-open` (a
 person's slot rendered "him/it" because a thing is nearest: fine unless the
 verse names who); `form-sense-overridden` (a form row carries a sense and

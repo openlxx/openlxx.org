@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["Moyses,", 5]
@@ -51,7 +51,7 @@
     - ["I", 11]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord;", 12]
+    - ["lord;", 12]
 
 - verse: 3
   status: draft
@@ -71,7 +71,7 @@
     - ["my", 15]
     - ["name", [13, absorbed], 14]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["I did not make clear", 17, [18, make-clear, "δηλόω"]]
     - ["to them;", 19]
 
@@ -128,7 +128,7 @@
     - ["I", 7]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord,", 8]
+    - ["lord,", 8]
     - ["and", 9]
     - ["I will bring", [10, bring-out, "ἐξάγω"]]
     - ["you", 11]
@@ -169,7 +169,7 @@
     - ["that", 13]
     - ["I", 14]
     - ["[am]"]
-    - ["the Lord your God", 15, 16, 17, 18]
+    - ["the lord your God", 15, 16, 17, 18]
     - ["the [one] having brought", 19, 20]
     - ["you", 21]
     - ["out", {cont: 20}]
@@ -207,7 +207,7 @@
     - ["I", 27]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord.", 28]
+    - ["lord.", 28]
 
 - verse: 9
   status: draft
@@ -233,7 +233,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -263,7 +263,7 @@
     - ["spoke", 1]
     - ["in front of", 4]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["saying,", 6]
     - ["Behold", [7, behold]]
     - ["the sons", 8, 9]
@@ -286,7 +286,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -609,7 +609,7 @@
     - ["On which", 1]
     - ["day", 2]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["spoke", 3]
     - ["to Moyses", 5]
     - ["in", 6]
@@ -621,7 +621,7 @@
   literal:
     - ["and", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -629,7 +629,7 @@
     - ["I", 7]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord;", 8]
+    - ["lord;", 8]
     - ["speak", [9, speak, "λαλέω"]]
     - ["to", [10, to]]
     - ["Pharao", 11]
@@ -649,7 +649,7 @@
     - ["said", 2]
     - ["in front of", 4]
     - ["[the]"]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["Behold", [6, behold]]
     - ["I", 7]
     - ["am", 9]

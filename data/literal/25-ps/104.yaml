@@ -9,7 +9,7 @@
   literal:
     - ["Hallelouia.", 1]
     - ["Acknowledge", 2]
-    - ["the Lord", 3, 4]
+    - ["the lord", 3, 4]
     - ["and", 5]
     - ["call upon", 6]
     - ["his", 9]
@@ -44,14 +44,14 @@
     - ["let", [8, gladden, "εὐφραίνω"]]
     - ["heart", 9]
     - ["of seeking", 10]
-    - ["the Lord", 11, 12]
+    - ["the lord", 11, 12]
     - ["be gladdened.", {cont: 8}]
 
 - verse: 4
   status: draft
   literal:
     - ["Seek", [1, seek, "ζητέω"]]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["and", 4]
     - ["be strong,", [5, be-strong, "κραταιόω"]]
     - ["seek", [6, seek, "ζητέω"]]
@@ -92,7 +92,7 @@
   literal:
     - ["He", 1]
     - ["[is]"]
-    - ["the Lord our God;", 2, 3, 4, 5]
+    - ["the lord our God;", 2, 3, 4, 5]
     - ["in", 6]
     - ["all", 7]
     - ["the earth", 8, 9]
@@ -252,7 +252,7 @@
     - ["word's", [4, absorbed], 5]
     - ["coming,", 3]
     - ["the oracle", 7, [8, oracle, "λόγιον"]]
-    - ["of the Lord", 9, 10]
+    - ["of the lord", 9, 10]
     - ["refined", [11, refine, "πυρόω"]]
     - ["him.", 12]
 
@@ -275,7 +275,8 @@
   literal:
     - ["he/she/it installed", 1]
     - ["him", 2]
-    - ["lord", [3, master]]
+    - ["[the]"]
+    - ["lord", 3]
     - ["of his", 6]
     - ["house", [4, absorbed], 5]
     - ["and", 7]

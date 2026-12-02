@@ -15,7 +15,7 @@
   literal:
     - ["These", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["says,", 2]
     - ["Behold", [4, behold]]
     - ["waters", 5]
@@ -97,7 +97,7 @@
     - ["aid,", [22, absorbed], [23, aid, "βοήθεια"]]
     - ["that", 25]
     - ["[the]"]
-    - ["Lord", 27]
+    - ["lord", 27]
     - ["will destroy utterly", [26, destroy-utterly, "ἐξολεθρεύω"]]
     - ["the residue", 28, [29, residue, "κατάλοιπος"]]
     - ["of the islands.", 30, [31, island, "νῆσος"]]
@@ -121,7 +121,7 @@
   status: draft
   literal:
     - ["the knife", 1, 2]
-    - ["of the Lord?", 3, 4]
+    - ["of the lord?", 3, 4]
     - ["Until what", 5, 6]
     - ["will you not be still?", 7, [8, be-still, "ἡσυχάζω"]]
     - ["Restore", [9, restore, "ἀποκαθίστημι"]]
@@ -139,7 +139,7 @@
     - ["will he/she/it be still?", [2, be-still, "ἡσυχάζω"]]
     - ["And", 3]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["commanded", 5]
     - ["her", 6]
     - ["upon", 7]

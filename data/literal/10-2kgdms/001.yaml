@@ -266,7 +266,7 @@
     - ["I have carried", [35, carry, "φέρω"]]
     - ["them", 36]
     - ["to my", 39]
-    - ["lord", [37, absorbed], [38, master]]
+    - ["lord", [37, absorbed], 38]
     - ["here.", 40]
 
 - verse: 11
@@ -356,7 +356,7 @@
     - ["hand", 9]
     - ["to ravage", 11]
     - ["the anointed", 12, 13]
-    - ["of [the] Lord?", 14]
+    - ["of [the] lord?", 14]
 
 - verse: 15
   status: draft
@@ -402,7 +402,7 @@
     - ["I", 22]
     - ["put to death", [23, put-to-death, "θανατόω"]]
     - ["the anointed", 24, 25]
-    - ["of [the] Lord.", 26]
+    - ["of [the] lord.", 26]
 
 - verse: 17
   status: draft

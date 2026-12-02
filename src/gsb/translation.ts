@@ -484,7 +484,8 @@ type NameEntry = [name: string, lemmas: string[]];
  * `name-table`: proper name -> the lemmas that may stand behind it: every
  * capitalized gloss of a sense named `name`, or of any sense of a
  * capitalized lemma (a name's second sense, Θαμνά `timnah` "Timnah", is
- * still a name; ἐγώ "I" is not), plus "God" and "Lord". Sorted by name, each
+ * still a name; ἐγώ "I" is not), plus "God" (κύριος "lord" is a common
+ * word, #130). Sorted by name, each
  * name's lemmas sorted, a lemma listed once per gloss that gives the name.
  */
 function nameTable(glosses: Glosses): NameEntry[] {
@@ -495,7 +496,6 @@ function nameTable(glosses: Glosses): NameEntry[] {
       for (const g of gloss) {
         const isName =
           g === "God" ||
-          g === "Lord" ||
           ((sense === "name" || capitalLemma) && g !== "" && isCharUpperCase(Array.from(g)[0]));
         if (isName) {
           const list = byName.get(g);

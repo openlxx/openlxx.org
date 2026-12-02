@@ -213,7 +213,7 @@ whenever the owner rejects a word for the readable layer.
   - a segment aligned to a demonstrative (οὗτος, ἐκεῖνος, ὅδε) whose English
     has a personal pronoun (he, she, it, they ...) or a name but no
     this/that/these/those is an error;
-  - a name (a capitalized gloss of a sense named `name`, or "God"/"Lord") in
+  - a name (a capitalized gloss of a sense named `name`, or "God") in
     a segment none of whose Greek words has that lemma is an error, supplied
     or not (in the readable layer, a segment with no refs is checked as in
     the next point instead);

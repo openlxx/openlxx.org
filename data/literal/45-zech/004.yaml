@@ -94,7 +94,7 @@
     - ["What", 13]
     - ["are", 14]
     - ["these,", 15, {cont: 14}]
-    - ["lord?", [16, master]]
+    - ["lord?", 16]
 
 - verse: 5
   status: draft
@@ -117,7 +117,7 @@
     - ["And", 19]
     - ["I said,", 20]
     - ["No,", 21]
-    - ["lord.", [22, master]]
+    - ["lord.", 22]
 
 - verse: 6
   status: draft
@@ -132,7 +132,7 @@
     - ["This", 8]
     - ["[is]"]
     - ["word", [9, absorbed], 10]
-    - ["of [the] Lord", 11]
+    - ["of [the] lord", 11]
     - ["to", [12, to]]
     - ["Zorobabel", 13]
     - ["saying,", 14]
@@ -147,7 +147,7 @@
     - ["in", 24]
     - ["my", 26]
     - ["spirit,", 25]
-    - ["[the] Lord Almighty", 28, 29]
+    - ["[the] lord Almighty", 28, 29]
     - ["says.", 27]
 
 - verse: 7
@@ -176,7 +176,7 @@
   literal:
     - ["And", 1]
     - ["word", 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
     - ["me", 6]
@@ -198,7 +198,7 @@
     - ["and", 14]
     - ["you will recognize", [15, recognize, "ἐπιγινώσκω"]]
     - ["that", [16, that]]
-    - ["[the] Lord Almighty", 17, 18]
+    - ["[the] lord Almighty", 17, 18]
     - ["has sent", [19, send-out, "ἐξαποστέλλω"]]
     - ["me", 20]
     - ["out", {cont: 19}]
@@ -294,7 +294,7 @@
     - ["And", 10]
     - ["I said,", 11]
     - ["No,", 12]
-    - ["lord.", [13, master]]
+    - ["lord.", 13]
 
 - verse: 14
   status: draft
@@ -306,6 +306,6 @@
     - ["sons", 6]
     - ["of the fatness", 7, 8]
     - ["have stood by", [9, stand-by, "παρίστημι"]]
-    - ["to [the] Lord", 10]
+    - ["to [the] lord", 10]
     - ["of all", 11]
     - ["the earth.", 12, 13]

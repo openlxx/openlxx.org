@@ -176,7 +176,7 @@
     - ["if", [1, if]]
     - ["the [one] having stolen", 5, [6, steal, "κλέπτω"]]
     - ["not be found,", 3, 4]
-    - ["the lord", 8, [9, master]]
+    - ["the lord", 8, 9]
     - ["of the house", 10, 11]
     - ["will approach", [7, approach, "προσέρχομαι"]]
     - ["in sight of", 12]
@@ -277,7 +277,7 @@
     - ["and", 18]
     - ["so", 19]
     - ["his", 23]
-    - ["lord", [21, absorbed], [22, master]]
+    - ["lord", [21, absorbed], 22]
     - ["will welcome,", [20, welcome, "προσδέχομαι"]]
     - ["and", 24]
     - ["he/she/it will not make good.", 25, [26, make-good, "ἀποτίνω"]]
@@ -291,7 +291,7 @@
     - ["from", [4, from]]
     - ["him/it,", 5]
     - ["he/she/it will make good", [6, make-good, "ἀποτίνω"]]
-    - ["to the lord.", 7, [8, master]]
+    - ["to the lord.", 7, 8]
 
 - verse: 13
   status: draft
@@ -324,7 +324,7 @@
     - ["captive", [13, captive, "αἰχμάλωτος"]]
     - ["it come to be,", 14]
     - ["but", 16]
-    - ["the lord", 15, [17, master]]
+    - ["the lord", 15, 17]
     - ["not be", 18, 19]
     - ["with", 20]
     - ["him,", 21]
@@ -335,7 +335,7 @@
   literal:
     - ["but", 2]
     - ["if", [1, if]]
-    - ["the lord", 3, [4, master]]
+    - ["the lord", 3, 4]
     - ["be", 5]
     - ["with", 6]
     - ["him,", 7]
@@ -419,7 +419,7 @@
     - ["by death", 4]
     - ["will be exterminated,", [5, exterminate, "ὀλεθρεύω"]]
     - ["except", 6]
-    - ["to [the] Lord", 7]
+    - ["to [the] lord", 7]
     - ["alone.", 8]
 
 - verse: 21

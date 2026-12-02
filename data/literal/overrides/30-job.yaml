@@ -345,7 +345,7 @@
     - ["righteous", 4]
     - ["in front of", 6]
     - ["[the]"]
-    - ["Lord?", 7]
+    - ["lord?", 7]
     - ["Or", 8]
     - ["who", 9]
     - ["would cleanse", [10, unrendered], [11, cleanse-away, "ἀποκαθαρίζω"]]
@@ -479,9 +479,6 @@
 - word: "job.3.19#5"
   subject: ""
   why: "μικρὸς καὶ μέγας ἐκεῖ ἐστιν: small and great are the subject; the adjective gave a doubled \"he\"."
-- word: "job.3.19#10"
-  sense: master
-  why: "θεράπων δεδοικὼς τὸν κύριον αὐτοῦ: the servant's human master, among the dead."
 - word: "job.3.20#4"
   subject: ""
   why: "δέδοται ... φῶς: light is the subject after its verb; \"he/she/it has been given ... light\" doubled it."
@@ -724,7 +721,7 @@
     - ["not", [6, infinitive], 7]
     - ["wishing", [8, wish, "βούλομαι"]]
     - ["to know", 9]
-    - ["the Lord,", 11, 12]
+    - ["the lord,", 11, 12]
     - ["and", 13]
     - ["since", 14]
     - ["being admonished", [15, admonish, "νουθετέω"]]
@@ -787,7 +784,7 @@
     - ["Elious's", [5, name, "Ἐλιοῦς"]]
     - ["ceasing", [3, infinitive], 4]
     - ["from the speech", 6, [7, speech, "λέξις"]]
-    - ["the Lord", 9, 10]
+    - ["the lord", 9, 10]
     - ["said", 8]
     - ["to Iob", [11, unrendered], 12]
     - ["through", 13]
@@ -966,7 +963,7 @@
   why: "τὰ ἔσχατα Ἰὼβ ἢ τὰ ἔμπροσθεν: the last [things] of Job than the earlier, Ἰώβ the genitive and ἔμπροσθεν the adverb; the rules made Job the object (\"blessed the most last Job\") and split the numeral μύρια τετρακισχίλια around πρόβατα (\"ten thousand sheep four thousand\"; rule fault: a compound numeral after its noun). The numerals are kept after their nouns as in the rest of the verse."
   literal:
     - ["But", 2]
-    - ["the Lord", 1, 3]
+    - ["the lord", 1, 3]
     - ["blessed", 4]
     - ["the most last [things]", 5, 6]
     - ["of Iob", 7]
@@ -1179,9 +1176,6 @@
 - word: "job.7.1#2"
   sense: not
   why: "πότερον οὐχί ... ἐστιν: the negation of the question's verb, not \"no troop\", which asserted the opposite."
-- word: "job.7.2#6"
-  sense: master
-  why: "τὸν κύριον αὐτοῦ: the servant's human master."
 - word: "job.7.4#4"
   after: "[is]"
   why: "Πότε ἡμέρα; a verbless question that does not read without a verb."
@@ -1222,7 +1216,7 @@
     - ["be", {cont: 5}]
     - ["clean", 4]
     - ["in front of", 7]
-    - ["the Lord?", 8, 9]
+    - ["the lord?", 8, 9]
     - ["Or", 10]
     - ["from", 11]
     - ["his", 14]
@@ -1251,10 +1245,10 @@
     - ["I", 5]
     - ["will beg", [6, beg, "δέομαι"]]
     - ["[the]"]
-    - ["Lord,", 7]
+    - ["lord,", 7]
     - ["but", 9]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["the", 10]
     - ["Master", 12]
     - ["of all", 11]
@@ -1296,7 +1290,7 @@
   why: "ἀρξάμενος: middle of ἄρχω, having begun. μή με ἀνελέτω: a third person prohibition with an object pronoun between; the rules gave \"not me let him/her/it slay\", which reads as \"not me\" (rule fault: μή + object pronoun + third person imperative should be \"let ... not slay me\"). Otherwise as generated."
   literal:
     - ["Let", [4, wound, "τιτρώσκω"]]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["having begun", [1, begin]]
     - ["wound", {cont: 4}]
     - ["me,", 5]
@@ -1788,7 +1782,7 @@
     - ["I will say", [2, say, "λέγω"]]
     - ["to", [3, to]]
     - ["[the]"]
-    - ["Lord,", 4]
+    - ["lord,", 4]
     - ["Do not teach", 5, 8]
     - ["me", 6]
     - ["to act ungodly;", 7]
@@ -2012,9 +2006,6 @@
 - word: "job.31.39#7"
   tag: "V-2AAI-1S"
   why: "ἔφαγον μόνος: Job speaking, 'I ate alone' (as 31:17)."
-- word: "job.31.39#15"
-  sense: master
-  why: "κυρίου τῆς γῆς: the owner of the land, a human being."
 - verse: "job.28.22"
   why: "Ἀκηκόαμεν δὲ αὐτῆς τὸ κλέος: αὐτῆς is the possessive of the accusative object τὸ κλέος; the rule for a verb taking a genitive object made it the object ('heard it the fame')."
   literal:
@@ -2116,7 +2107,7 @@
     - ["I lied", [10, lie, "ψεύδομαι"]]
     - ["in front of", 11]
     - ["[the]"]
-    - ["Lord", 12]
+    - ["lord", 12]
     - ["the most high.", 13, 14]
 - verse: "job.31.31"
   why: "λίαν μου χρηστοῦ ὄντος: genitive absolute with its subject before the participle; the rules gave 'Very of me of kindhearted being'. Rendered by the genitive-absolute rule, subject first in the nominative."
@@ -2164,7 +2155,7 @@
     - ["to be,", 16]
     - ["as many as", 17]
     - ["enrage", [18, enrage, "παροργίζω"]]
-    - ["the Lord,", 19, 20]
+    - ["the lord,", 19, 20]
     - ["as", 21]
     - ["not", [22, not]]
     - ["also", [23, also]]
@@ -2698,7 +2689,7 @@
     - ["human", 4]
     - ["from", [6, from]]
     - ["[the]"]
-    - ["Lord,", 7]
+    - ["lord,", 7]
     - ["and", 8]
     - ["asset", 9]
     - ["of belonging", 10]

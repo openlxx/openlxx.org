@@ -24,7 +24,7 @@
     - ["in", 8]
     - ["evil", 10]
     - ["day", 9]
-    - ["the Lord", 13, 14]
+    - ["the lord", 13, 14]
     - ["will deliver", 11]
     - ["him.", 12]
 
@@ -33,7 +33,7 @@
   literal:
     - ["May", 2]
     - ["[the]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["guard", {cont: 2}]
     - ["him,", 3]
     - ["and", 4]
@@ -55,7 +55,7 @@
   literal:
     - ["May", 2]
     - ["[the]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["help", {cont: 2}]
     - ["him", 3]
     - ["upon", 4]
@@ -173,7 +173,7 @@
   literal:
     - ["But", 2]
     - ["you,", 1]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["have mercy on", 4]
     - ["me", 5]
     - ["and", 6]
@@ -220,7 +220,7 @@
   status: draft
   literal:
     - ["Blessed", 1]
-    - ["the Lord God", 2, 3, 4]
+    - ["the lord God", 2, 3, 4]
     - ["of Israel", 5]
     - ["from", 6]
     - ["the age", 7, 8]

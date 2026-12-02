@@ -118,7 +118,7 @@
     - ["in", 4]
     - ["which", 5]
     - ["my", 9]
-    - ["lord", [7, absorbed], [8, master]]
+    - ["lord", [7, absorbed], 8]
     - ["drinks?", 6]
     - ["But", 11]
     - ["he", 10]
@@ -151,7 +151,7 @@
     - ["to him/it,", 4]
     - ["Why", [5, why-phrase], [6, why]]
     - ["does", 7]
-    - ["the lord", 8, [9, master]]
+    - ["the lord", 8, 9]
     - ["speak", {cont: 7}]
     - ["according to", 10]
     - ["these", 13]
@@ -185,7 +185,7 @@
     - ["out of", 20]
     - ["the house", 21, 22]
     - ["of your", 25]
-    - ["lord", [23, absorbed], [24, master]]
+    - ["lord", [23, absorbed], 24]
     - ["silver", 26]
     - ["or", 27]
     - ["gold?", 28]
@@ -207,7 +207,7 @@
     - ["will be", 14]
     - ["servants", [15, servant, "παῖς"]]
     - ["to our", 18]
-    - ["lord.", [16, absorbed], [17, master]]
+    - ["lord.", [16, absorbed], 17]
 
 - verse: 10
   status: draft
@@ -342,7 +342,7 @@
     - ["said,", 1]
     - ["What", 4]
     - ["will we reply", [5, reply, "ἀντιλέγω"]]
-    - ["to the lord", 6, [7, master]]
+    - ["to the lord", 6, 7]
     - ["or", 8]
     - ["what", 9]
     - ["shall we speak", [10, speak, "λαλέω"]]
@@ -359,7 +359,7 @@
     - ["we are", 24]
     - ["house servants", 25]
     - ["to our", 28]
-    - ["lord,", [26, absorbed], [27, master]]
+    - ["lord,", [26, absorbed], 27]
     - ["and", 29]
     - ["we", 30]
     - ["and", 31]
@@ -407,7 +407,7 @@
     - ["to him", 3]
     - ["said,", 5]
     - ["I beg,", 6]
-    - ["lord;", [7, master]]
+    - ["lord;", 7]
     - ["let", [8, speak, "λαλέω"]]
     - ["your", 11]
     - ["servant", [9, absorbed], 10]
@@ -428,7 +428,7 @@
 - verse: 19
   status: draft
   literal:
-    - ["lord,", [1, master]]
+    - ["Lord,", 1]
     - ["you", 2]
     - ["asked", [3, ask, "ἐρωτάω"]]
     - ["your", 6]
@@ -445,7 +445,7 @@
   literal:
     - ["And", 1]
     - ["we said", [2, say, "λέγω"]]
-    - ["to the lord,", 3, [4, master]]
+    - ["to the lord,", 3, 4]
     - ["Older", 8]
     - ["father", 7]
     - ["is", 5]
@@ -492,7 +492,7 @@
   literal:
     - ["And", 1]
     - ["we said", [2, say, "λέγω"]]
-    - ["to the lord,", 3, [4, master]]
+    - ["to the lord,", 3, 4]
     - ["The little child", 7, 8]
     - ["will not be able", 5, 6]
     - ["to leave", [9, leave, "καταλείπω"]]
@@ -540,7 +540,7 @@
     - ["we reported", [12, report, "ἀπαγγέλλω"]]
     - ["to him", 13]
     - ["the utterances", 14, 15]
-    - ["of the lord.", 16, [17, master]]
+    - ["of the lord.", 16, 17]
 
 - verse: 25
   status: draft
@@ -743,7 +743,7 @@
     - ["in place of", 6]
     - ["the little child,", 7, 8]
     - ["house servant", 9]
-    - ["of the lord;", 10, [11, master]]
+    - ["of the lord;", 10, 11]
     - ["but", 13]
     - ["let", [15, go-up, "ἀναβαίνω"]]
     - ["the little child", 12, 14]

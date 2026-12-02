@@ -11,9 +11,9 @@
     - ["Bless,", [3, bless, "εὐλογέω"]]
     - ["my", 6]
     - ["soul,", [4, absorbed], 5]
-    - ["the Lord;", 7, 8]
-    - ["Lord,", 9]
-    - ["Lord,", 10]
+    - ["the lord;", 7, 8]
+    - ["lord,", 9]
+    - ["lord,", 10]
     - ["my", 13]
     - ["God,", [11, absorbed], 12]
     - ["how", [14, how]]
@@ -325,7 +325,7 @@
     - ["your", 5]
     - ["works", [3, absorbed], 4]
     - ["were magnified,", [2, magnify, "μεγαλύνω"]]
-    - ["Lord,", 6]
+    - ["lord,", 6]
     - ["all", 7]
     - ["in", 8]
     - ["wisdom", 9]
@@ -427,12 +427,12 @@
   literal:
     - ["Let", 1]
     - ["the glory", 2, 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["be", {cont: 1}]
     - ["into", 5]
     - ["the age,", 6, 7]
     - ["[the]"]
-    - ["Lord", 9]
+    - ["lord", 9]
     - ["will be gladdened", [8, gladden, "εὐφραίνω"]]
     - ["upon", 10]
     - ["his", 13]
@@ -457,7 +457,7 @@
   status: draft
   literal:
     - ["I will sing", [1, sing, "ᾄδω"]]
-    - ["to the Lord", 2, 3]
+    - ["to the lord", 2, 3]
     - ["in", 4]
     - ["my", 7]
     - ["life,", [5, absorbed], 6]
@@ -479,7 +479,7 @@
     - ["I", 6]
     - ["will be gladdened", [8, gladden, "εὐφραίνω"]]
     - ["upon", 9]
-    - ["the Lord.", 10, 11]
+    - ["the lord.", 10, 11]
 
 - verse: 35
   status: draft
@@ -498,4 +498,4 @@
     - ["bless,", [12, bless, "εὐλογέω"]]
     - ["my", 15]
     - ["soul,", [13, absorbed], 14]
-    - ["the Lord.", 16, 17]
+    - ["the lord.", 16, 17]

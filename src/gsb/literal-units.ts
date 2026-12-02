@@ -51,7 +51,6 @@ export interface Unit {
   "helper-set"?: string | F;
   "lower-cap"?: boolean;
   "person-unsure"?: boolean;
-  "lower-kyrios"?: boolean;
   speech?: boolean;
   english?: string | F;
   before?: string | F;
@@ -64,7 +63,6 @@ export interface Unit {
   "anarthrous-supplied"?: boolean;
   "plural-article-name"?: boolean;
   "prep-obj"?: boolean;
-  "kyrios-check"?: boolean;
   role?: string | F;
   moved?: boolean;
   "absorbed-by-pre"?: boolean;
@@ -240,9 +238,6 @@ export function isLowerCap(text: string, lem: unknown): boolean {
     lem !== "κύριος"
   );
 }
-
-/** `human-lord?`: κύριος in sense master (a human lord), by override or form row. */
-export const isHumanLord = (x: U): boolean => lemmaIn(x, "κύριος") && u(x, "sense") === "master";
 
 /** `unit-sense`: X's concordance sense (its sense, or its lemma's default). */
 export const unitSense = (env: Env, x: U): Sense | F => senseOf(env, lemma(x), u(x, "sense"));

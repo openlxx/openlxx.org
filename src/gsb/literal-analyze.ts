@@ -38,7 +38,6 @@ import {
   isFinite,
   isAppositionTitle,
   isGentilic,
-  isHumanLord,
   isInfinitive,
   isInterrogative,
   isLowerCap,
@@ -76,7 +75,7 @@ import {
   uPlus,
   unitSense,
 } from "./literal-units.js";
-import { isCharAlphabetic, isCharLowerCase, isCharUpperCase } from "./guile.js";
+import { isCharAlphabetic, isCharUpperCase } from "./guile.js";
 import type { WordRow } from "./translation.js";
 
 const KAI = ["και", "καὶ", "καί"];
@@ -682,7 +681,6 @@ function baseUnits(env: Env, ref: string, words: WordRow[]): Unit[] {
     const tag = r ? r.tag : false;
     const sense = oSense !== false ? oSense : r ? r.sense : false;
     const ptag = parseTag(tag);
-    const firstAlpha = Array.from(w.text).find(isCharAlphabetic);
     return {
       n,
       refs: [{ kind: "word", n, sense, lemma: lem }],
@@ -704,13 +702,28 @@ function baseUnits(env: Env, ref: string, words: WordRow[]): Unit[] {
       // speech in Swete: "said, Let".
       "lower-cap": isLowerCap(w.text, lem),
       "person-unsure": r ? r.unsure : false,
-      // κύριος in Swete's lower case (only for the kyrios-check warning)
-      "lower-kyrios": lem === "κύριος" && firstAlpha !== undefined && isCharLowerCase(firstAlpha),
-      // also a capital vocative (εἶπεν Κύριε): its capital is the speech's
+      // also a capital vocative (εἶπεν Κύριε): its capital is the speech's;
+      // but Swete capitalizes Κύριε for itself, so it does not open speech
+      // after an interjection or particle (ὦ Κύριε, Ὦ δὴ Κύριε), a verb not
+      // of saying (Ὁ ὢν Κύριε), or a possessive after a vocative (κύριέ μου
+      // Κύριε)
       speech:
         i > 0 &&
         (isLowerCap(w.text, lem) ||
-          (isCapital(w.text) && tagField(ptag, "case") === "V" && words[i - 1].post === "")),
+          (isCapital(w.text) &&
+            tagField(ptag, "case") === "V" &&
+            words[i - 1].post === "" &&
+            (lem !== "κύριος" ||
+              (() => {
+                const pr = readings[i - 1];
+                const pr2 = readings[i - 2];
+                const t = (pr && pr.tag) || "";
+                return !(
+                  /^(INJ|PRT)/.test(t) ||
+                  (t.startsWith("V") && ![...SAYING, "εἶπον"].includes(nfc(pr ? pr.lemma : ""))) ||
+                  (t.startsWith("P") && /^N-V/.test((pr2 && pr2.tag) || ""))
+                );
+              })()))),
       english: override(env, ref, n, "english"),
       before: override(env, ref, n, "before"),
       after: override(env, ref, n, "after"),
@@ -756,7 +769,7 @@ function collapsePhrases(env: Env, units: Unit[]): Unit[] {
     const lemmas0 = m0.lemmas;
     const k0 = lemmas0.length;
     // Κύριος ὁ θεὸς ἡμῶν / μου / αὐτῶν: the possessive goes inside the name
-    // phrase, "the Lord our God" (σου, ὑμῶν have their own phrase)
+    // phrase, "the lord our God" (σου, ὑμῶν have their own phrase)
     const poss =
       lemmas0.length === 3 &&
       lemmas0[0] === "κύριος" &&
@@ -776,7 +789,7 @@ function collapsePhrases(env: Env, units: Unit[]): Unit[] {
       ? {
           lemmas: [...lemmas0, lemma(poss) as string],
           senses: [...m0.senses, u(poss, "sense")],
-          english: "the Lord " + pronounEnglish(uPlus(poss, { role: "possessive" })) + " God",
+          english: "the lord " + pronounEnglish(uPlus(poss, { role: "possessive" })) + " God",
           ...(m0.tag !== undefined ? { tag: m0.tag } : {}),
         }
       : m0;
@@ -1279,38 +1292,32 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
     if (T(u(x, "speech")) && caseOf(x) === "V" && caseOf(at(i - 1)) === "V")
       v[i] = uPlus(x, { speech: false });
   }
-  // κύριος without the article (the divine name) takes a supplied "[the]":
-  // a sense's (anarthrous "[the]").
+  // κύριος without the article takes a supplied "[the]": a sense's
+  // (anarthrous "[the]").
   for (let i = 0; i < n; i++) {
     const x = at(i) as Unit;
     const s = is(x, "N") && !T(u(x, "phrase")) ? unitSense(env, x) : false;
     const a = s ? field(s, "anarthrous") : false;
+    const p = at(skipPost(i - 1, -1));
     if (
       T(a) &&
       !T(u(x, "before")) &&
-      !is(at(skipPost(i - 1, -1)), "T") &&
-      // a vocative takes no article: Κύριε "Lord"
-      caseOf(x) !== "V"
+      !is(p, "T") &&
+      // nor past a genitive between it and its article: τὸν ἑαυτοῦ κύριον
+      !(
+        p &&
+        is(p, "P", "F") &&
+        caseOf(p) === "G" &&
+        noPost(p) &&
+        is(at(i - 2), "T") &&
+        agree(at(i - 2), x)
+      ) &&
+      // a vocative takes no article: Κύριε "lord"
+      caseOf(x) !== "V" &&
+      // nor a plural: κύριοι τοξευμάτων "lords of arrows"
+      numOf(x) !== "P"
     ) {
       v[i] = uPlus(x, { before: a, "anarthrous-supplied": true });
-    }
-  }
-  // κύριος rendered "Lord" where a human may be meant, for the kyrios-check
-  // warning
-  for (let i = 0; i < n; i++) {
-    const x = at(i) as Unit;
-    const nx = at(skipPost(i + 1, 1));
-    if (
-      lemmaIn(x, "κύριος") &&
-      !isHumanLord(x) &&
-      !T(u(x, "phrase")) &&
-      !T(u(x, "english")) &&
-      ((T(u(x, "lower-kyrios")) && !is(at(skipPost(i - 1, -1)), "T")) ||
-        caseOf(x) === "V" ||
-        numOf(x) === "P" ||
-        (nx && caseOf(nx) === "G" && !is(nx, "T")))
-    ) {
-      v[i] = uPlus(x, { "kyrios-check": true });
     }
   }
   // ἐκ γῆς Αἰγύπτου, εἰς γῆν Χανάαν: γῆ with the name of a country after it
@@ -1880,7 +1887,7 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       v[i + 1] = uPlus(nx as Unit, { role: "absorbed" });
     }
   }
-  // ποδῶν κυρίου ἡμῶν "of feet of our Lord": the supplied "[the]" goes
+  // ποδῶν κυρίου ἡμῶν "of feet of our lord": the supplied "[the]" goes
   // with an enclitic or plural possessive (not ἐμοῦ: εἰσήκουσεν Κύριος ἐμοῦ)
   for (let i = 0; i < n - 1; i++) {
     const x = at(i) as Unit;
@@ -1888,8 +1895,9 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
     if (
       T(u(x, "anarthrous-supplied")) &&
       noPost(x) &&
-      // (not an infinitive's subject: τῷ φείσασθαι Κύριον αὐτοῦ)
-      !isInfinitive(at(i - 1)) &&
+      // (not an infinitive's subject: τῷ φείσασθαι Κύριον αὐτοῦ; but the
+      // object of one: εὐλογῆσαι κύριον ἡμῶν "to bless our lord")
+      !(isInfinitive(at(i - 1)) && genObjectVerb(at(i - 1))) &&
       u(nx, "role") === "possessive" &&
       ["μου", "σου", "ἡμῶν", "ὑμῶν", "αὐτοῦ", "αὐτῆς", "αὐτῶν"].includes(
         formKey(u(nx, "greek") as string)
@@ -2007,7 +2015,7 @@ function articleRole(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) 
       (isParticiple(nx) &&
         !(
           caseOf(x) === "N" &&
-          ((T(u(p, "phrase")) && lemma(p) === "θεός") || (lemmaIn(p, "κύριος") && !isHumanLord(p)))
+          ((T(u(p, "phrase")) && lemma(p) === "θεός") || lemmaIn(p, "κύριος"))
         )) ||
       // τῶν κτηνῶν τῶν μὴ καθαρῶν
       (lemmaIn(nx, "μή", "οὐ") && is(at(i + 2), "A")))
@@ -3597,7 +3605,7 @@ function markGerunds(env: Env, units: Unit[]): Unit[] {
       caseOf(at(j)) === "A" &&
       isInfinitive(at(j + 1)) &&
       (j === i + 1 || noPost(at(j)));
-    // διὰ τὸ τὸν κύριον μετ’ αὐτοῦ εἶναι "because of the Lord's being with
+    // διὰ τὸ τὸν κύριον μετ’ αὐτοῦ εἶναι "because of the lord's being with
     // him": the subject before the gerund as a possessive, the rest after it
     const across = preSubj || neg ? false : gerundAcross(at, i);
     if (across !== false) {
@@ -3682,7 +3690,7 @@ function markGerunds(env: Env, units: Unit[]): Unit[] {
         const end0 = np[0];
         const genObj = field(sense, "genitive") !== false && at(end0) && caseOf(at(end0)) === "G";
         // φείσασθαι Κύριον αὐτοῦ: with a verb taking a genitive, αὐτοῦ is
-        // the object, not "his Lord"
+        // the object, not "his lord"
         const possObj =
           field(sense, "genitive") !== false &&
           (() => {
@@ -4578,7 +4586,7 @@ function setHelpers(units: Unit[]): Unit[] {
 }
 
 /**
- * `mark-address`: Εὐλόγει ἡ ψυχή μου τὸν κύριον "Bless, my soul, the Lord":
+ * `mark-address`: Εὐλόγει ἡ ψυχή μου τὸν κύριον "Bless, my soul, the lord":
  * a nominative or vocative noun phrase right after a second person
  * imperative (not εἰμί, γίνομαι or a passive of naming, which take a
  * predicate) is addressed, not the object; it is vocative and set off by

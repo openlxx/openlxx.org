@@ -10,9 +10,6 @@
 - word: "1kgdms.17.1#19"
   sense: socoh
   why: "Σοκχώθ here is Socoh of Judah, not the Succoth of Exodus 12:37 that the form row's lemma defaults to."
-- word: "1kgdms.17.32#11"
-  sense: master
-  why: "καρδία τοῦ κυρίου μου: David speaking to Saul, a human lord (kyrios-check)."
 - word: "1kgdms.17.49#37"
   subject: "he/she/it"
   why: "καὶ ἔπεσεν ἐπὶ πρόσωπον αὐτοῦ: Goliath falls, not the stone of the clause before (fourth round review)."
@@ -132,13 +129,13 @@
     - ["Samouel", 4]
     - ["was", 5]
     - ["ministering", 6]
-    - ["to the Lord", 7, 8]
+    - ["to the lord", 7, 8]
     - ["in sight of", 9]
     - ["Elei", [10, name, "Ἠλεί"]]
     - ["the priest;", 11, [12, priest, "ἱερεύς"]]
     - ["and", 13]
     - ["utterance", 14]
-    - ["of [the] Lord", 15]
+    - ["of [the] lord", 15]
     - ["was", 16]
     - ["precious", 17]
     - ["in", 18]
@@ -208,7 +205,7 @@
     - ["said,", 13]
     - ["[It is]"]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["himself;", [16, intensive]]
     - ["the good", 17, 18]
     - ["in sight of", 19]
@@ -232,7 +229,7 @@
     - ["faithful", 11]
     - ["into", 13]
     - ["prophet", 14]
-    - ["to the Lord.", 15, 16]
+    - ["to the lord.", 15, 16]
 # 1 Kingdoms 1-2
 - word: "1kgdms.1.21#13"
   sense: shiloh
@@ -246,15 +243,6 @@
 - word: "1kgdms.2.14#38"
   sense: shiloh
   why: "Σηλώμ here is Shiloh, not Judah's son Shelah."
-- word: "1kgdms.1.8#14"
-  sense: master
-  why: "κύριε: Hannah to her husband Elkanah, a human lord (kyrios-check)."
-- word: "1kgdms.1.15#7"
-  sense: master
-  why: "κύριε: Hannah to Eli the priest, a human lord (kyrios-check)."
-- word: "1kgdms.1.26#5"
-  sense: master
-  why: "κύριε: Hannah to Eli the priest, a human lord (kyrios-check)."
 - word: "1kgdms.2.15#19"
   sense: roast
   why: "ὀπτῆσαι of meat: \"roast\", not the \"bake\" of bricks and bread."
@@ -480,7 +468,7 @@
   subject: ""
   why: "ἀλλ’ ἢ βασιλεὺς ἔσται ἐφ’ ἡμᾶς: βασιλεύς is the subject, \"king will be upon us\"; the rules made it a predicate with \"he\", a subject the Greek does not have."
 - verse: "1kgdms.8.18"
-  why: "καὶ οὐκ ἐπακούσεται Κύριος ὑμῶν: ὑμῶν is the genitive object of ἐπακούω, \"[the] Lord will not listen to you\"; the rules made it a possessive \"your [the] Lord\" and left the verb without its object (rule fault: a genitive pronoun after the subject of a genitive-object verb). Κύριος is God (kyrios-check). οὗ ἐξελέξασθε is the relative attracted to βασιλέως, \"whom\", not the adverb \"where\"; ὅτι gives the reason."
+  why: "καὶ οὐκ ἐπακούσεται Κύριος ὑμῶν: ὑμῶν is the genitive object of ἐπακούω, \"[the] Lord will not listen to you\"; the rules made it a possessive \"your [the] Lord\" and left the verb without its object (rule fault: a genitive pronoun after the subject of a genitive-object verb). οὗ ἐξελέξασθε is the relative attracted to βασιλέως, \"whom\", not the adverb \"where\"; ὅτι gives the reason."
   literal:
     - ["And", 1]
     - ["you will cry out", [2, cry-out, "βοάω"]]
@@ -496,7 +484,7 @@
     - ["to yourselves;", 13]
     - ["and", 14]
     - ["[the]"]
-    - ["Lord", 17]
+    - ["lord", 17]
     - ["will not listen to", 15, [16, listen-to, "ἐπακούω"]]
     - ["you", 18]
     - ["in", 19]
@@ -656,10 +644,10 @@
     - ["And", 1]
     - ["Samouel", 3]
     - ["called upon", [2, call-upon, "ἐπικαλέω"]]
-    - ["the Lord,", 4, 5]
+    - ["the lord,", 4, 5]
     - ["and", 6]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["gave", 7]
     - ["voices", 9]
     - ["and", 10]
@@ -671,7 +659,7 @@
     - ["all", 18]
     - ["the people", 19, 20]
     - ["feared", 17]
-    - ["the Lord", 21, 22]
+    - ["the lord", 21, 22]
     - ["exceedingly", 23]
     - ["and", 24]
     - ["Samouel.", [25, unrendered], 26]
@@ -747,7 +735,7 @@
     - ["the ark", 6, 7]
     - ["of covenant", 8]
     - ["of God", 9]
-    - ["of [the] Lord", 10]
+    - ["of [the] lord", 10]
     - ["of Israel,", 11]
     - ["do not", 12]
     - ["indeed", 13]
@@ -1075,7 +1063,7 @@
     - ["to him/it,", 19]
     - ["Has", [21, anoint, "χρίω"]]
     - ["[the]"]
-    - ["Lord", 23]
+    - ["lord", 23]
     - ["not", [20, not]]
     - ["anointed", {cont: 21}]
     - ["you", 22]
@@ -1091,7 +1079,7 @@
     - ["will rule", [34, rule, "ἄρχω"]]
     - ["in", 35]
     - ["people", 36]
-    - ["of [the] Lord,", 37]
+    - ["of [the] lord,", 37]
     - ["and", 38]
     - ["you", 39]
     - ["will save", 40]
@@ -1447,9 +1435,6 @@
 - word: "1kgdms.18.28#9"
   sense: all
   why: "πᾶς Ἰσραήλ: the whole people, \"all Israel\"."
-- word: "1kgdms.22.12#13"
-  sense: master
-  why: "κύριε: the priest of Nob addressing Saul, a human lord."
 - word: "1kgdms.21.1#14"
   lemma: "ἀπάντησις"
   tag: "N-DSF"
@@ -1688,9 +1673,6 @@
 - word: "1kgdms.16.15#10"
   tag: "N-NSN"
   why: "πνεῦμα Κυρίου πονηρὸν πνίγει σε: the spirit is the subject; read as an accusative it got a second subject \"he/she/it\"."
-- word: "1kgdms.16.16#11"
-  sense: master
-  why: "τῷ κυρίῳ ἡμῶν: Saul's servants speaking of Saul, a human lord (kyrios-check)."
 - word: "1kgdms.16.16#32"
   english: "his/its"
   why: "ἐν τῇ κινύρᾳ αὐτοῦ: the player's lyre; the nearest noun πνεῦμα gave \"its\". The open form."
@@ -1764,7 +1746,7 @@
     - ["of Israel?", 15]
     - ["And", 16]
     - ["[the]"]
-    - ["Lord", 19]
+    - ["lord", 19]
     - ["anointed", 17]
     - ["you", 18]
     - ["into", 20]
@@ -1789,7 +1771,7 @@
     - ["to the way", 16, 17]
     - ["which", 18]
     - ["[the]"]
-    - ["Lord", 21]
+    - ["lord", 21]
     - ["sent", 19]
     - ["me,", 20]
     - ["and", 22]
@@ -1814,7 +1796,7 @@
     - ["of the utter destruction,", 12, [13, utter-destruction, "ἐξολέθρευμα"]]
     - ["in sight of", 14]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["our", 17]
     - ["God", 16]
     - ["in", 18]
@@ -1833,10 +1815,10 @@
     - ["that", 10]
     - ["you set at naught", [11, set-at-naught, "ἐξουδενόω"]]
     - ["the utterance", 12, 13]
-    - ["of [the] Lord,", 14]
+    - ["of [the] lord,", 14]
     - ["and", 15]
     - ["[the]"]
-    - ["Lord", 18]
+    - ["lord", 18]
     - ["will set at naught", [16, set-at-naught, "ἐξουδενόω"]]
     - ["you", 17]
     - ["of not", [19, infinitive], 20]
@@ -1868,7 +1850,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["Samouel,", 5]
@@ -1982,12 +1964,6 @@
 - word: "1kgdms.24.1#15"
   after: "[is]"
   why: "ὅτι Δαυεὶδ ἐν τῇ ἐρήμῳ Ἐνγάδδει: a verbless clause that does not read without it."
-- word: "1kgdms.24.8#15"
-  sense: master
-  why: "Κύριε βασιλεῦ: David addressing Saul, a human lord (kyrios-check)."
-- word: "1kgdms.24.10#36"
-  sense: master
-  why: "ἐπὶ κύριόν μου: David of Saul, a human lord (kyrios-check)."
 - word: "1kgdms.24.11#27"
   before: "[there]"
   why: "ὅτι οὐκ ἔστιν κακία ...: existential; \"that is not wickedness\" does not read."
@@ -2023,7 +1999,7 @@
   literal:
     - ["May", 1]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["come to be", {cont: 1}]
     - ["into", 3]
     - ["judge", 4]
@@ -2036,7 +2012,7 @@
     - ["you;", 13]
     - ["may", [14, see, "ὁράω"]]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["see", {cont: 14}]
     - ["and", 16]
     - ["may judge", 17]
@@ -2241,7 +2217,7 @@
     - ["Israel", 18]
     - ["will be put to death?", [9, put-to-death, "θανατόω"]]
     - ["[The]"]
-    - ["Lord", 20]
+    - ["lord", 20]
     - ["lives,", 19]
     - ["if", 21]
     - ["he/she/it will fall", 22]
@@ -2429,9 +2405,6 @@
   lemma: "οὗ"
   tag: "ADV"
   why: "οὗ ἠκόντιζεν: the adverb \"where\"; the relative cannot agree with σχίζης."
-- word: "1kgdms.20.38#23"
-  sense: master
-  why: "πρὸς τὸν κύριον αὐτοῦ: the lad's master Jonathan, a human lord (kyrios-check)."
 - word: "1kgdms.20.41#26"
   english: "his/its"
   why: "τὸν πλησίον αὐτοῦ: each man's neighbor; the nearest noun gave \"its\". The open form (as 10:11)."
@@ -2498,27 +2471,18 @@
 - word: "1kgdms.25.10#13"
   after: "[is]"
   why: "τίς ὁ υἱὸς Ἰεσσαί: verbless."
-- word: "1kgdms.25.10#27"
-  sense: master
-  why: "τοῦ κυρίου αὐτοῦ: each runaway slave's master, a human lord (kyrios-check)."
 - word: "1kgdms.25.14#6"
   subject: ""
   why: "ἀπήγγειλεν ἓν τῶν παιδαρίων: the neuter numeral ἕν is the subject; the rules gave \"he reported one of the lads\", a wrong actor."
 - word: "1kgdms.25.14#18"
   tag: "V-AAN"
   why: "εὐλογῆσαι: the infinitive of purpose, \"to bless\", not the optative (εὐλογήσαι)."
-- word: "1kgdms.25.14#19"
-  sense: master
-  why: "κύριον ἡμῶν: Nabal, the lads' master (kyrios-check)."
 - word: "1kgdms.25.14#22"
   subject: "he/she/it"
   why: "ἐξέκλινεν: Nabal turned away from them; with no pronoun it continued David's ἀπέστειλεν."
 - word: "1kgdms.25.15#4"
   after: "[were]"
   why: "οἱ ἄνδρες ἀγαθοὶ ἡμῖν σφόδρα: verbless."
-- word: "1kgdms.25.17#15"
-  sense: master
-  why: "τὸν κύριον ἡμῶν: Nabal (kyrios-check)."
 - word: "1kgdms.25.17#23"
   after: "[is]"
   why: "οὗτος υἱὸς λοιμός: verbless; \"this pestilent son\" lost the clause."
@@ -2534,51 +2498,12 @@
 - word: "1kgdms.25.24#13"
   before: "[is]"
   why: "Ἐν ἐμοί ... ἡ ἀδικία μου: verbless."
-- word: "1kgdms.25.24#9"
-  sense: master
-  why: "κύριέ μου: Abigail to David, a human lord (kyrios-check)."
-- word: "1kgdms.25.25#5"
-  sense: master
-  why: "ὁ κύριός μου: David (kyrios-check)."
 - word: "1kgdms.25.25#22"
   after: "[is]"
   why: "Ναβὰλ ὄνομα αὐτῷ: verbless."
-- word: "1kgdms.25.26#3"
-  sense: master
-  why: "κύριε: Abigail to David (kyrios-check)."
-- word: "1kgdms.25.26#39"
-  sense: master
-  why: "τῷ κυρίῳ μου: David (kyrios-check)."
-- word: "1kgdms.25.27#12"
-  sense: master
-  why: "τῷ κυρίῳ μου: David (kyrios-check)."
-- word: "1kgdms.25.27#21"
-  sense: master
-  why: "τῷ κυρίῳ μου: David (kyrios-check)."
-- word: "1kgdms.25.28#13"
-  sense: master
-  why: "τῷ κυρίῳ μου: David; Κύριος before it is God (kyrios-check)."
-- word: "1kgdms.25.28#19"
-  sense: master
-  why: "πόλεμον κυρίου μου: David's wars; ὁ κύριος after it is God (kyrios-check)."
-- word: "1kgdms.25.29#14"
-  sense: master
-  why: "ψυχὴ κυρίου μου: David (kyrios-check)."
 - word: "1kgdms.25.30#2"
   subject: "it"
   why: "καὶ ἔσται ὅτι: impersonal \"it will be that\" (as καὶ ἔσται ὅταν)."
-- word: "1kgdms.25.30#7"
-  sense: master
-  why: "τῷ κυρίῳ μου: David (kyrios-check)."
-- word: "1kgdms.25.31#10"
-  sense: master
-  why: "τῷ κυρίῳ μου: David (kyrios-check)."
-- word: "1kgdms.25.31#19"
-  sense: master
-  why: "χεῖρα κυρίου μου: David (kyrios-check)."
-- word: "1kgdms.25.31#26"
-  sense: master
-  why: "τῷ κυρίῳ μου: David; Κύριος before it is God (kyrios-check)."
 - word: "1kgdms.25.34#33"
   tag: "N-GSN"
   why: "τοῦ πρωί: the indeclinable πρωί with a genitive article (as 2kgdms.17.22#19)."
@@ -2654,14 +2579,8 @@
 - word: "1kgdms.26.15#10"
   after: "[is]"
   why: "τίς ὡς σὺ ἐν Ἰσραήλ;: verbless τίς question."
-- word: "1kgdms.26.15#21"
-  sense: master
-  why: "τὸν κύριόν σου τὸν βασιλέα: Saul, Abner's lord (kyrios-check)."
-- word: "1kgdms.26.15#34"
-  sense: master
-  why: "τὸν βασιλέα κύριόν σου: Saul (kyrios-check)."
 - verse: "1kgdms.26.16"
-  why: "τὸν βασιλέα κύριον ὑμῶν τὸν χριστὸν Κυρίου: \"the king your lord, the anointed of [the] Lord\" (κύριον Saul, sense master); the rules moved χριστόν before κύριον as an attributive (\"your anointed lord of [the] Lord\"). Rule fault: an articular noun in apposition after an anarthrous noun was read as its adjective. Also supplies [is]/[are] in the two verbless clauses and φακός \"flask\"."
+  why: "τὸν βασιλέα κύριον ὑμῶν τὸν χριστὸν Κυρίου: \"the king your lord, the anointed of [the] Lord\" (κύριον Saul); the rules moved χριστόν before κύριον as an attributive (\"your anointed lord of [the] Lord\"). Rule fault: an articular noun in apposition after an anarthrous noun was read as its adjective. Also supplies [is]/[are] in the two verbless clauses and φακός \"flask\"."
   literal:
     - ["And", 1]
     - ["not", 2]
@@ -2672,7 +2591,7 @@
     - ["which", 7]
     - ["you have made;", [8, make, "ποιέω"]]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["lives,", 9]
     - ["that", 11]
     - ["sons", 12]
@@ -2682,9 +2601,9 @@
     - ["the [ones] guarding", 15, 16]
     - ["the king", 17, 18]
     - ["your", 20]
-    - ["lord,", [19, master]]
+    - ["lord,", [19, lord]]
     - ["the anointed", 21, 22]
-    - ["of [the] Lord;", 23]
+    - ["of [the] lord;", 23]
     - ["and", 24]
     - ["now", 25]
     - ["see", 26]
@@ -2702,15 +2621,6 @@
 - word: "1kgdms.26.17#14"
   before: "[is]"
   why: "Ἡ φωνή σου ... αὕτη;: verbless question."
-- word: "1kgdms.26.17#21"
-  sense: master
-  why: "κύριε βασιλεῦ: David to Saul (kyrios-check)."
-- word: "1kgdms.26.18#8"
-  sense: master
-  why: "ὁ κύριος ... τοῦ δούλου αὐτοῦ: Saul, David's lord, not God (David speaks of himself as Saul's slave)."
-- word: "1kgdms.26.19#5"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: Saul (kyrios-check)."
 - word: "1kgdms.26.19#28"
   after: "[are]"
   why: "ἐπικατάρατοι οὗτοι: verbless."
@@ -2842,9 +2752,6 @@
 - word: "1kgdms.29.3#42"
   tag: "N-GSF"
   why: "ἀφ’ ἧς ἡμέρας: genitive singular with ἀπό and ἧς, \"from which day\", not \"days\"."
-- word: "1kgdms.29.4#43"
-  sense: master
-  why: "τῷ κυρίῳ αὐτοῦ: David's lord Saul, a human lord."
 - word: "1kgdms.29.4#45"
   sense: not
   before: "[Is it]"
@@ -2861,15 +2768,9 @@
 - word: "1kgdms.29.8#18"
   tag: "N-GSF"
   why: "ἀφ’ ἧς ἡμέρας: genitive singular, \"from which day\"."
-- word: "1kgdms.29.8#35"
-  sense: master
-  why: "τοῦ κυρίου μου τοῦ βασιλέως: David's lord the king Achish, a human lord."
 - word: "1kgdms.29.9#9"
   after: "[are]"
   why: "ὅτι ἀγαθὸς σύ: verbless clause; \"that good you\" does not read."
-- word: "1kgdms.29.10#11"
-  sense: master
-  why: "οἱ παῖδες τοῦ κυρίου σου: David's lord Saul, a human lord."
 - word: "1kgdms.29.10#36"
   after: "[are]"
   why: "ὅτι ἀγαθὸς σύ: verbless clause; \"that good you\" does not read."
@@ -2906,12 +2807,6 @@
 - word: "1kgdms.30.13#16"
   tag: "A-NSN"
   why: "τὸ παιδάριον τὸ Αἰγύπτιον: the adjective agrees with the neuter nominative subject, so the subject phrase moves: \"the Egyptian lad said\"."
-- word: "1kgdms.30.13#26"
-  sense: master
-  why: "ὁ κύριός μου: the Amalekite master of the slave, a human lord."
-- word: "1kgdms.30.15#31"
-  sense: master
-  why: "τοῦ κυρίου μου: the slave's Amalekite master, a human lord."
 - word: "1kgdms.30.16#24"
   tag: "A-DPN"
   why: "τοῖς μεγάλοις agrees with the neuter σκύλοις."
@@ -2996,7 +2891,7 @@
     - ["You will not make", 4, 5]
     - ["so", 6]
     - ["after", [7, after]]
-    - ["the Lord's", 10, 11]
+    - ["the lord's", 10, 11]
     - ["handing over", [8, infinitive], 9]
     - ["to us", 12]
     - ["and", 13]
@@ -3004,7 +2899,7 @@
     - ["us,", 15]
     - ["and", 16]
     - ["[the]"]
-    - ["Lord", 18]
+    - ["lord", 18]
     - ["handed over", 17]
     - ["the geddour", 19, [20, geddour, "γεδδούρ"]]
     - ["coming over", [21, attributive], [22, come-over, "ἐπέρχομαι"]]

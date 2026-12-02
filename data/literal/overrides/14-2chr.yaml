@@ -249,7 +249,7 @@
     - ["relying", [26, rely]]
     - ["upon", 28]
     - ["[the]"]
-    - ["Lord", 29]
+    - ["lord", 29]
     - ["your", 31]
     - ["God,", 30]
     - ["because of", [32, because-of]]
@@ -433,13 +433,13 @@
     - ["in", 42]
     - ["Ierousalem", [43, name, "Ἰερουσαλήμ"]]
     - ["made", 24]
-    - ["to the Lord", 44, 45]
+    - ["to the lord", 44, 45]
 - verse: "2chr.36.5c"
   why: "τοῦ ἀποστῆναι αὐτόν: the second aorist ἀποστῆναι is intransitive, so αὐτόν (Judah) is its subject, \"of his withdrawing\"; the rules read it as the object, \"of withdrawing him\", a transitive sense the form does not have (rule fault: an accusative pronoun after an intransitive second aorist infinitive after a bare τοῦ is its subject)."
   literal:
     - ["Except", 1]
     - ["fury", 2]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["was", 4]
     - ["upon", 5]
     - ["Ioudas,", 6]
@@ -481,7 +481,7 @@
     - ["to turn again", 27]
     - ["to", [28, to]]
     - ["[the]"]
-    - ["Lord", 29]
+    - ["lord", 29]
     - ["God", 30]
     - ["of Israel.", 31]
 - verse: "2chr.36.22"
@@ -493,13 +493,13 @@
     - ["of Persai,", [4, name, "Πέρσης"]]
     - ["after", [5, after]]
     - ["utterance", [6, infinitive], 8]
-    - ["of [the] Lord's", 9]
+    - ["of [the] lord's", 9]
     - ["being filled", 7]
     - ["through", 10]
     - ["mouth", 11]
     - ["of Ieremias,", 12]
     - ["[the]"]
-    - ["Lord", 14]
+    - ["lord", 14]
     - ["awoke", [13, awake, "ἐξεγείρω"]]
     - ["the spirit", 15, 16]
     - ["of Kyros", [17, name, "Κῦρος"]]
@@ -685,7 +685,7 @@
   why: "οὐχὶ σὺ ὁ κύριος ἐξωλέθρευσας ...; a question expecting yes; \"No you the Lord destroyed utterly\" denied it (rule fault ursinia-vff.66 (3): pronoun between οὐχί and the verb). Written by the οὐ-question rule, \"Did ... not destroy utterly\"."
   literal:
     - ["Did you", 2]
-    - ["the Lord", 3, 4]
+    - ["the lord", 3, 4]
     - ["not destroy utterly", [1, not], [5, destroy-utterly, "ἐξολεθρεύω"]]
     - ["the [ones] residing", 6, 7]
     - ["this", 10]
@@ -1378,7 +1378,7 @@
     - ["recorder,", [31, absorbed], [32, recorder, "ὑπομνηματογράφος"]]
     - ["to make strong", [34, make-strong, "κραταιόω"]]
     - ["the house", 35, 36]
-    - ["of the Lord", 37, 38]
+    - ["of the lord", 37, 38]
     - ["his", 40]
     - ["God.", 39]
 - word: "2chr.34.10#20"
@@ -1440,7 +1440,7 @@
     - ["went up", 2]
     - ["into", 5]
     - ["house", 6]
-    - ["of [the] Lord,", 7]
+    - ["of [the] lord,", 7]
     - ["and", 8]
     - ["all", [9, all]]
     - ["Iouda", [10, name, "Ἰουδά"]]
@@ -1470,7 +1470,7 @@
     - ["the [ones] having been found", 39, [40, find, "εὑρίσκω"]]
     - ["in", 41]
     - ["house", 42]
-    - ["of [the] Lord.", 43]
+    - ["of [the] lord.", 43]
 - verse: "2chr.34.32"
   why: "ἐποίησαν οἱ κατοικοῦντες Ἰερουσαλὴμ διαθήκην: the subject moved without its participle's object, \"the [ones] residing made Jerusalem covenant\" (rule fault, ursinia-vff.63 (6)). Κυρίου θεοῦ: \"[the] Lord God\", θεοῦ in apposition (as 2chr.27.6#11)."
   literal:
@@ -1489,7 +1489,7 @@
     - ["covenant", 15]
     - ["in", 16]
     - ["house", 17]
-    - ["of [the] Lord", 18]
+    - ["of [the] lord", 18]
     - ["God", 19]
     - ["of their", 21]
     - ["father.", 20]
@@ -1783,7 +1783,7 @@
   why: "ἐν τῷ ἀγαπῆσαι Κύριον τὸν θεόν σου τὸν Ἰσραήλ: Κύριον τὸν θεόν σου is the infinitive's subject and τὸν Ἰσραήλ its object, \"in the Lord your God's loving Israel\"; the rules read the Lord as the object (\"in loving the Lord your God Israel\"), a false statement. Pinned as 3 Kgdms 10:9 (rule fault ursinia-vff.63: an accusative before a second accusative after a transitive articular infinitive is its subject). τοῦ στῆσαι αὐτόν, purpose, \"to stand him\"."
   literal:
     - ["Let", 1]
-    - ["the Lord your God", 2, 3, 4, 5]
+    - ["the lord your God", 2, 3, 4, 5]
     - ["be", {cont: 1}]
     - ["blessed", [6, bless, "εὐλογέω"]]
     - ["who", 7]
@@ -1796,11 +1796,11 @@
     - ["throne", 14]
     - ["into", 16]
     - ["king", 17]
-    - ["to the Lord", 18, 19]
+    - ["to the lord", 18, 19]
     - ["your", 21]
     - ["God;", 20]
     - ["in", 22]
-    - ["the Lord your God's", 25, 26, 27, 28]
+    - ["the lord your God's", 25, 26, 27, 28]
     - ["loving", [23, infinitive], [24, love, "ἀγαπάω"]]
     - ["Israel", [29, unrendered], 30]
     - ["to stand", [31, infinitive], 32]
@@ -2033,14 +2033,14 @@
     - ["ways", [6, absorbed], 7]
     - ["in front of", 9]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["his", 12]
     - ["God.", 11]
 - verse: "2chr.28.5"
   why: "Κύριος ὁ θεὸς αὐτοῦ came out \"his the Lord God\": the phrase rule makes \"the Lord our/my/their God\" but not with αὐτοῦ (rule fault, pinned as num.23.21). καὶ ἐπάταξεν ἐν αὐτῷ: the open pronoun, since with none the Lord would be the striker (the kings of Syria are near)."
   literal:
     - ["And", 1]
-    - ["[the] Lord", 4]
+    - ["[the] lord", 4]
     - ["his", 7]
     - ["God", [5, absorbed], 6]
     - ["handed over", 2]
@@ -2176,12 +2176,6 @@
 - word: "2chr.2.14#64"
   tag: "N-GSM"
   why: "σοφῶν Δαυεὶδ κυρίου μου: the wise men of David, genitive with its apposition."
-- word: "2chr.2.14#65"
-  sense: master
-  why: "Δαυεὶδ κυρίου μου πατρός σου: David, Hiram's lord, a man (kyrios-check)."
-- word: "2chr.2.15#17"
-  sense: master
-  why: "ὁ κύριός μου: Hiram addressing Solomon, a man (kyrios-check)."
 - word: "2chr.2.16#7"
   lemma: "Λίβανος"
   tag: "N-GSM"
@@ -2202,7 +2196,7 @@
     - ["kingdom,", [7, absorbed], 8]
     - ["and", 10]
     - ["[the]"]
-    - ["Lord", 11]
+    - ["lord", 11]
     - ["his", 14]
     - ["God", [12, absorbed], 13]
     - ["[was]"]
@@ -2220,7 +2214,7 @@
     - ["Salomon", [3, name, "Σαλωμών"]]
     - ["said,", 2]
     - ["[The]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["said", 5]
     - ["to house", [6, infinitive], [7, house, "κατασκηνόω"]]
     - ["in", 8]
@@ -2407,13 +2401,13 @@
     - ["And", 1]
     - ["in", 2]
     - ["[the]"]
-    - ["Lord's", 5]
+    - ["lord's", 5]
     - ["seeing", [3, infinitive], 4]
     - ["that", 6]
     - ["they were abashed,", [7, be-abashed, "ἐντρέπω"]]
     - ["and", 8]
     - ["word", 10]
-    - ["of [the] Lord", 11]
+    - ["of [the] lord", 11]
     - ["came to be", 9]
     - ["to", [12, to]]
     - ["Sammaias", [13, name, "Σαμμαίας"]]
@@ -2462,9 +2456,6 @@
 - word: "2chr.13.2#11"
   before: "[was]"
   why: "ὄνομα τῇ μητρὶ αὐτοῦ Μααχά: verbless (as 2chr.26.3#19)."
-- word: "2chr.13.6#16"
-  sense: master
-  why: "ἀνέστη ἀπὸ τοῦ κυρίου αὐτοῦ: Jeroboam rose against his human lord (Solomon), not God."
 - word: "2chr.13.8#17"
   before: "[are]"
   why: "καὶ ὑμεῖς πλῆθος πολύ: verbless; \"you many multitude\" does not read (on πολύ, which the adjective rule puts first)."
@@ -2518,7 +2509,7 @@
     - ["the upright", 6, [7, upright, "εὐθής"]]
     - ["in sight of", 8]
     - ["[the]"]
-    - ["Lord", 9]
+    - ["lord", 9]
     - ["his", 11]
     - ["God.", 10]
 - word: "2chr.14.6#6"
@@ -2599,7 +2590,7 @@
     - ["and", 11]
     - ["he/she/it said,", 12]
     - ["[The]"]
-    - ["Lord", 13]
+    - ["lord", 13]
     - ["[is]"]
     - ["with", 14]
     - ["you", 15]
@@ -2698,7 +2689,7 @@
     - ["their", [30, infinitive], 32]
     - ["seeing", 31]
     - ["that", 33]
-    - ["the Lord", 34, 35]
+    - ["the lord", 34, 35]
     - ["his", 37]
     - ["God", 36]
     - ["[was]"]
@@ -2769,7 +2760,7 @@
     - ["the firstfruit", 17, 18]
     - ["into", 19]
     - ["house", 20]
-    - ["of [the] Lord,", 21]
+    - ["of [the] lord,", 21]
     - ["we ate", 22]
     - ["and", 23]
     - ["we drank", 24]
@@ -2777,7 +2768,7 @@
     - ["we left;", [26, leave, "καταλείπω"]]
     - ["because", [27, because]]
     - ["[the]"]
-    - ["Lord", 28]
+    - ["lord", 28]
     - ["blessed", [29, bless, "εὐλογέω"]]
     - ["his", 32]
     - ["people,", [30, absorbed], 31]
@@ -2802,7 +2793,7 @@
     - ["and", 12]
     - ["the upright", 13, [14, upright, "εὐθής"]]
     - ["in front of", 15]
-    - ["the Lord", 16, 17]
+    - ["the lord", 16, 17]
     - ["his", 19]
     - ["God.", 18]
 - verse: "2chr.32.11"
@@ -2824,7 +2815,7 @@
     - ["into", 14]
     - ["thirst,", [15, thirst, "δίψα"]]
     - ["saying,", 16]
-    - ["The Lord our God", 17, 18, 19, 20]
+    - ["The lord our God", 17, 18, 19, 20]
     - ["will save", 21]
     - ["you", 22]
     - ["out of", 23]
@@ -2915,7 +2906,7 @@
     - ["Azarias", [38, name, "Ἀζαρίας"]]
     - ["governing", [39, attributive], 40]
     - ["house", 41]
-    - ["of [the] Lord", 42]
+    - ["of [the] lord", 42]
     - ["ordered.", 33]
 # Coordinator cross-range fixes
 - verse: "2chr.33.12"
@@ -2926,7 +2917,7 @@
     - ["he/she/it was afflicted,", [3, afflict, "θλίβω"]]
     - ["he/she/it sought", 4]
     - ["the face", 5, 6]
-    - ["of the Lord", 7, 8]
+    - ["of the lord", 7, 8]
     - ["his", 10]
     - ["God,", 9]
     - ["and", 11]
@@ -2948,7 +2939,7 @@
     - ["build", 7]
     - ["house", 8]
     - ["to the name", 9, 10]
-    - ["of [the] Lord", 11]
+    - ["of [the] lord", 11]
     - ["my", 13]
     - ["God,", 12]
     - ["to sanctify", 14]
@@ -2979,7 +2970,7 @@
     - ["and", 45]
     - ["in", 46]
     - ["the feasts", 47, [48, feast, "ἑορτή"]]
-    - ["of the Lord", 49, 50]
+    - ["of the lord", 49, 50]
     - ["our", 52]
     - ["God,", 51]
     - ["into", 53]
@@ -2995,7 +2986,7 @@
     - ["the evil", 3, 4]
     - ["in sight of", 5]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["his", 8]
     - ["God;", 7]
     - ["he/she/it did not respect", 9, [10, respect, "ἐντρέπω"]]
@@ -3006,7 +2997,7 @@
     - ["and", 16]
     - ["out of", 17]
     - ["mouth", 18]
-    - ["of [the] Lord,", 19]
+    - ["of [the] lord,", 19]
 - word: "2chr.36.23#37"
   english: "his/its"
   why: "τοῦ λαοῦ αὐτοῦ: the nearest agreeing noun, οἶκον, is not its referent; the open form."

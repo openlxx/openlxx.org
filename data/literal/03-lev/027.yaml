@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -32,7 +32,7 @@
     - ["price", [13, price]]
     - ["of his", 16]
     - ["soul", [14, absorbed], 15]
-    - ["to the Lord,", 17, 18]
+    - ["to the lord,", 17, 18]
 
 - verse: 3
   status: draft
@@ -164,13 +164,13 @@
     - ["from", 8]
     - ["them", 9]
     - ["gift", 10]
-    - ["to the Lord,", 11, 12]
+    - ["to the lord,", 11, 12]
     - ["who", 13]
     - ["ever", 14]
     - ["give", 15]
     - ["from", 16]
     - ["these", 17]
-    - ["to the Lord,", 18, 19]
+    - ["to the lord,", 18, 19]
     - ["will be", 20]
     - ["holy.", 21]
 
@@ -212,7 +212,7 @@
     - ["is not offered", 8, 9]
     - ["from", 10]
     - ["them", 11]
-    - ["to the Lord,", 13, 14]
+    - ["to the lord,", 13, 14]
     - ["will stand", 15]
     - ["the livestock", 16, 17]
     - ["in front of", 18]
@@ -263,7 +263,7 @@
     - ["his", 8]
     - ["house", [6, absorbed], 7]
     - ["holy", 9]
-    - ["to the Lord,", 10, 11]
+    - ["to the lord,", 10, 11]
     - ["and", 12]
     - ["the priest", 15, 16]
     - ["will value", [13, value, "τιμάω"]]
@@ -312,7 +312,7 @@
     - ["possession", [6, absorbed], [7, possession, "κατάσχεσις"]]
     - ["human", 10]
     - ["sanctify", 9]
-    - ["to the Lord,", 11, 12]
+    - ["to the lord,", 11, 12]
     - ["and", 13]
     - ["the price", 15, [16, price]]
     - ["will be", 14]
@@ -412,7 +412,7 @@
     - ["having gone forth", [5, go-forth, "ἐξέρχομαι"]]
     - ["will be", 2]
     - ["holy", 8]
-    - ["to the Lord", 9, 10]
+    - ["to the lord", 9, 10]
     - ["just as", [11, just-as]]
     - ["the land", 12, [13, land]]
     - ["set apart;", [14, attributive], [15, set-apart, "ἀφορίζω"]]
@@ -436,7 +436,7 @@
     - ["of his", 16]
     - ["possession,", [14, absorbed], [15, possession, "κατάσχεσις"]]
     - ["he/she/it will sanctify", [17, sanctify, "ἁγιάζω"]]
-    - ["to the Lord,", 18, 19]
+    - ["to the lord,", 18, 19]
 
 - verse: 23
   status: draft
@@ -457,7 +457,7 @@
     - ["that", 22]
     - ["day", [20, absorbed], 21]
     - ["holy", 23]
-    - ["to the Lord;", 24, 25]
+    - ["to the lord;", 24, 25]
 
 - verse: 24
   status: draft
@@ -505,7 +505,7 @@
     - ["your", 10]
     - ["livestock", [8, absorbed], [9, livestock, "κτῆνος"]]
     - ["will be", 11]
-    - ["to the Lord,", 12, 13]
+    - ["to the lord,", 12, 13]
     - ["and", 14]
     - ["anyone", [17, anyone, "οὐδείς"]]
     - ["will not consecrate", 15, [16, consecrate, "καθαγιάζω"]]
@@ -516,7 +516,7 @@
     - ["and", [23, and]]
     - ["if", [22, if]]
     - ["sheep;", 24]
-    - ["to the Lord", 25, 26]
+    - ["to the lord", 25, 26]
     - ["he/she/it is.", 27]
 
 - verse: 27
@@ -556,7 +556,7 @@
     - ["ever", 5]
     - ["human", 7]
     - ["devote", [6, devote, "ἀνατίθημι"]]
-    - ["to the Lord", 8, 9]
+    - ["to the lord", 8, 9]
     - ["from", 10]
     - ["all", 11]
     - ["as many as", 12]
@@ -579,7 +579,7 @@
     - ["holy", 30]
     - ["of holy", 31]
     - ["will be", 32]
-    - ["to the Lord.", 33, 34]
+    - ["to the lord.", 33, 34]
 
 - verse: 29
   status: draft
@@ -609,10 +609,10 @@
     - ["and", 10]
     - ["the fruit", 11, 12]
     - ["of the wooden,", 13, [14, wooden, "ξύλινος"]]
-    - ["to the Lord", 15, 16]
+    - ["to the lord", 15, 16]
     - ["he/she/it is;", 17]
     - ["holy", 18]
-    - ["to the Lord.", 19, 20]
+    - ["to the lord.", 19, 20]
 
 - verse: 31
   status: draft
@@ -654,7 +654,7 @@
     - ["the tenth", 18, 19]
     - ["will be", 20]
     - ["holy", 21]
-    - ["to the Lord.", 22, 23]
+    - ["to the lord.", 22, 23]
 
 - verse: 33
   status: draft
@@ -682,7 +682,7 @@
     - ["the commandments", 3, 4]
     - ["which", 5]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["commanded", 6]
     - ["Moyses", [8, unrendered], 9]
     - ["to", [10, to]]

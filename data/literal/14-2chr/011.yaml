@@ -36,7 +36,7 @@
   literal:
     - ["And", 1]
     - ["word", 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
     - ["Samaias", [6, name, "Σαμαίας"]]
@@ -64,7 +64,7 @@
   literal:
     - ["These", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["says,", 2]
     - ["You will not go up", 4, [5, go-up, "ἀναβαίνω"]]
     - ["and", 6]
@@ -86,7 +86,7 @@
     - ["And", 26]
     - ["they listened to", [27, listen-to, "ἐπακούω"]]
     - ["the word", 28, 29]
-    - ["of [the] Lord,", 30]
+    - ["of [the] lord,", 30]
     - ["and", 31]
     - ["turned back", 32]
     - ["not", [33, infinitive], 34]
@@ -255,7 +255,7 @@
     - ["out", {cont: 17}]
     - ["not", 24]
     - ["to minister", [25, minister, "λειτουργέω"]]
-    - ["to [the] Lord.", 26]
+    - ["to [the] lord.", 26]
 
 - verse: 15
   status: draft
@@ -290,14 +290,14 @@
     - ["their", 10]
     - ["heart", 9]
     - ["of seeking", [11, infinitive], 12]
-    - ["[the] Lord God", 13, 14]
+    - ["[the] lord God", 13, 14]
     - ["of Israel,", 15]
     - ["and", 16]
     - ["came", 17]
     - ["into", 18]
     - ["Ierousalem", [19, name, "Ἰερουσαλήμ"]]
     - ["to sacrifice", [20, sacrifice, "θύω"]]
-    - ["to [the] Lord God", 21, 22]
+    - ["to [the] lord God", 21, 22]
     - ["of their", 25]
     - ["fathers.", [23, absorbed], 24]
 

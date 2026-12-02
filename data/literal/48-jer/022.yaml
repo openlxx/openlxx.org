@@ -9,7 +9,7 @@
   literal:
     - ["These", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["says,", 2]
     - ["Go", 4]
     - ["and", 5]
@@ -31,7 +31,7 @@
     - ["you will say,", [2, say, "λέγω"]]
     - ["Hear", 3]
     - ["word", 4]
-    - ["of [the] Lord,", 5]
+    - ["of [the] lord,", 5]
     - ["king", 6]
     - ["of Ioudas", 7]
     - ["the [one] being seated", 8, 9]
@@ -55,7 +55,7 @@
   literal:
     - ["These", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["says,", 2]
     - ["Make", 4]
     - ["judgment", 5]
@@ -131,7 +131,7 @@
     - ["myself", 9]
     - ["I swore,", 10]
     - ["[the]"]
-    - ["Lord", 12]
+    - ["lord", 12]
     - ["says,", 11]
     - ["that", 13]
     - ["into", 14]
@@ -146,7 +146,7 @@
     - ["That", 1]
     - ["these", 2]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["says", 3]
     - ["against", [5, against]]
     - ["the house", 6, 7]
@@ -208,7 +208,7 @@
     - ["what", 16]
     - ["did", 17]
     - ["[the]"]
-    - ["Lord", 18]
+    - ["lord", 18]
     - ["make", {cont: 17}]
     - ["so", 19]
     - ["to this", 22]
@@ -223,7 +223,7 @@
     - ["Because", [3, because], [4, anth-phrase]]
     - ["they forsook", 5]
     - ["the covenant", 6, 7]
-    - ["of [the] Lord", 8]
+    - ["of [the] lord", 8]
     - ["their", 10]
     - ["God,", 9]
     - ["and", 11]
@@ -260,7 +260,7 @@
     - ["Since", 1]
     - ["these", 2]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["says", 3]
     - ["upon", 5]
     - ["Sellem", [6, name, "Σελλήμ"]]
@@ -383,7 +383,7 @@
     - ["knowing", 15]
     - ["me,", 17]
     - ["[the]"]
-    - ["Lord", 19]
+    - ["lord", 19]
     - ["says?", 18]
 
 - verse: 17
@@ -423,7 +423,7 @@
     - ["this", 2]
     - ["these", 3]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["says", 4]
     - ["upon", 6]
     - ["Ioakeim", [7, name, "Ἰωακείμ"]]
@@ -442,7 +442,7 @@
     - ["nor at all will they weep", [23, nor], [24, at-all], 25]
     - ["him,", 26]
     - ["Alas", [27, alas, "οἴμοι"]]
-    - ["lord.", [28, master]]
+    - ["lord.", 28]
 
 - verse: 19
   status: draft
@@ -551,7 +551,7 @@
     - ["I", 2]
     - ["live,", 1]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["says,", 3]
     - ["if", [5, if]]
     - ["having come to be", 6]
@@ -654,7 +654,7 @@
     - ["earth,", 2]
     - ["hear", 3]
     - ["word", 4]
-    - ["of [the] Lord;", 5]
+    - ["of [the] lord;", 5]
 
 - verse: 30
   status: draft

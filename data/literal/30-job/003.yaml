@@ -50,7 +50,7 @@
     - ["darkness,", 5]
     - ["and", 6]
     - ["may", 8]
-    - ["the Lord", 10, 11]
+    - ["the lord", 10, 11]
     - ["not look into", 7, {cont: 8}]
     - ["it", 9]
     - ["from above,", 12]
@@ -290,7 +290,7 @@
     - ["attendant", 7]
     - ["having been afraid of", [8, be-afraid-of, "δείδω"]]
     - ["his", 11]
-    - ["lord.", [9, absorbed], [10, master]]
+    - ["lord.", [9, absorbed], 10]
 
 - verse: 20
   status: draft

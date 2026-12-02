@@ -35,12 +35,6 @@
 - word: "mal.1.5#10"
   tag: "PREP"
   why: "ὑπεράνω τῶν ὁρίων: the improper preposition with the genitive, \"high above the borders\", not \"high above of\"."
-- word: "mal.1.6#7"
-  sense: master
-  why: "δοῦλος τὸν κύριον αὐτοῦ: a bondman's human master, \"his lord\"."
-- word: "mal.1.6#21"
-  sense: master
-  why: "εἰ κύριός εἰμι ἐγώ: the predicate of God's comparison, parallel to εἰ πατήρ εἰμι ἐγώ and to the bondman's κύριος in the same verse: \"if I am lord\", not the divine name \"[the] Lord\"."
 - word: "mal.1.10#2"
   sense: also
   why: "διότι καὶ ἐν ὑμῖν: adverbial, \"since also among you\"; \"since and in you\" does not read."
@@ -163,7 +157,7 @@
     - ["your", [6, infinitive], 8]
     - ["saying,", 7]
     - ["Table", 9]
-    - ["of [the] Lord", 10]
+    - ["of [the] lord", 10]
     - ["is", 12]
     - ["polluted,", [11, pollute, "ἀλισγέω"]]
     - ["and", 13]
@@ -184,7 +178,7 @@
     - ["I blew", [8, blow-away, "ἐκφυσάω"]]
     - ["them", 9]
     - ["away,", {cont: 8}]
-    - ["[the] Lord Almighty", 11, 12]
+    - ["[the] lord Almighty", 11, 12]
     - ["says.", 10]
     - ["And", 13]
     - ["you were carrying in", [14, carry-in, "εἰσφέρω"]]
@@ -203,7 +197,7 @@
     - ["out of", 30]
     - ["your", 33]
     - ["hands?", [31, absorbed], 32]
-    - ["[The] Lord Almighty", 35, 36]
+    - ["[The] lord Almighty", 35, 36]
     - ["says.", 34]
 - verse: "mal.2.10"
   why: "Οὐχὶ θεὸς εἷς ἔκτισεν ὑμᾶς; οὐχὶ πατὴρ εἷς ...;: questions expecting \"yes\", \"Did not one God create you?\"; the rules gave \"No one God created you?\", a denial the Greek does not make (rule fault: οὐχί before a subject and εἷς read as \"no one\"). The second is verbless: \"[Is] not one father ...?\"."
@@ -233,7 +227,7 @@
   why: "τῷ κυρίῳ Παντοκράτορι: the phrase Κύριος παντοκράτωρ supplies \"[the]\" after the Greek article, \"to the [the] Lord Almighty\" (rule fault: the phrase should drop its \"[the]\" after an article). ἕως καὶ ταπεινωθῇ: adverbial καί, \"until also he/she/it be humbled\", the man of the verse; the rules gave \"until and be humbled\". ἐκ προσαγόντων, the participle as a noun: \"out of [ones] bringing near\"."
   literal:
     - ["[The]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["will destroy utterly", [1, destroy-utterly, "ἐξολεθρεύω"]]
     - ["the human", 3, 4]
     - ["making", [5, attributive], 6]
@@ -249,7 +243,7 @@
     - ["[ones]"]
     - ["bringing near", [16, bring-near, "προσάγω"]]
     - ["sacrifice", 17]
-    - ["to the Lord Almighty.", 18, 19, [20, almighty, "παντοκράτωρ"]]
+    - ["to the lord Almighty.", 18, 19, [20, almighty, "παντοκράτωρ"]]
 - verse: "mal.2.15"
   why: "καὶ οὐ καλὸν ἐποίησεν καὶ ὑπόλιμμα πνεύματος αὐτοῦ;: a question expecting \"yes\", \"Did he/she/it not make good, and residue of his/its spirit?\"; the rules gave \"And not good also residue of his/its spirit made?\". Τί ἄλλο ἢ σπέρμα: ἤ after ἄλλο is \"than\"; the rules gave \"What does another or seed God seek?\". εἴπατε the indicative. μὴ ἐνκαταλίπῃς, μή + second person subjunctive, is a prohibition, \"do not forsake\", not \"lest\" (rule fault: the object before μή hid the clause start)."
   literal:
@@ -302,7 +296,7 @@
   why: "Ταῦτα κατελάλησαν οἱ φοβούμενοι τὸν κύριον: τὸν κύριον is the participle's object, \"the [ones] fearing the Lord defamed these [things]\"; the rules made it the object of the verb, \"These the [ones] fearing defamed the Lord\", which is false. ἐνώπιον αὐτοῦ: open \"him/it\" (the rules took βιβλίον, \"it\"). τοῖς ... εὐλαβουμένοις τὸ ὄνομα αὐτοῦ: \"being wary of his name\"."
   literal:
     - ["The [ones] fearing", 3, 4]
-    - ["the Lord", 5, 6]
+    - ["the lord", 5, 6]
     - ["defamed", [2, defame, "καταλαλέω"]]
     - ["these [things],", 1]
     - ["each", 7]
@@ -311,7 +305,7 @@
     - ["neighbor;", [9, absorbed], 10]
     - ["and", 12]
     - ["[the]"]
-    - ["Lord", 14]
+    - ["lord", 14]
     - ["gave heed", [13, give-heed, "προσέχω"]]
     - ["and", 15]
     - ["hearkened,", [16, hearken, "εἰσακούω"]]
@@ -322,7 +316,7 @@
     - ["in sight of", 21]
     - ["him/it", 22]
     - ["to the [ones] fearing", 23, 24]
-    - ["the Lord", 25, 26]
+    - ["the lord", 25, 26]
     - ["and", 27]
     - ["being wary of", [28, be-wary, "εὐλαβέομαι"]]
     - ["his", 31]
@@ -375,7 +369,7 @@
     - ["will set", [23, set-alight, "ἀνάπτω"]]
     - ["them", 24]
     - ["alight,", {cont: 23}]
-    - ["[the] Lord Almighty", 29, 30]
+    - ["[the] lord Almighty", 29, 30]
     - ["says,", 28]
     - ["and", 31]
     - ["root", 37]
@@ -424,5 +418,5 @@
     - ["and", 15]
     - ["notable", 16]
     - ["day", 11]
-    - ["of [the] Lord's", 12]
+    - ["of [the] lord's", 12]
     - ["coming,", 10]

@@ -36,16 +36,10 @@
 - word: "3kgdms.3.16#2"
   sense: appear
   why: "ὤφθησαν ... τῷ βασιλεῖ: \"appeared to the king\", as ὤφθη in 3:5."
-- word: "3kgdms.3.17#9"
-  sense: master
-  why: "κύριε: the woman addresses the king."
 - word: "3kgdms.3.20#3"
   sense: in-middle
   english: "in middle"
   why: "μέσης τῆς νυκτός: genitive of time, \"in middle of the night\"; not \"between\"."
-- word: "3kgdms.3.26#29"
-  sense: master
-  why: "κύριε: the woman addresses the king."
 - word: "3kgdms.3.26#38"
   english: "him/it"
   why: "θανάτῳ μὴ θανατώσητε αὐτόν: αὐτόν is the child, not θάνατος (the nearest masculine noun, which gave \"it\"); the open form."
@@ -133,7 +127,7 @@
     - ["his", 19]
     - ["completing", [18, complete, "συντελέω"]]
     - ["the house", 20, 21]
-    - ["of [the] Lord", 22]
+    - ["of [the] lord", 22]
     - ["and", 23]
     - ["the house", 24, 25]
     - ["of himself/itself", 26]
@@ -265,9 +259,6 @@
 - word: "3kgdms.12.24m#38"
   tag: "N-ASN"
   why: "As word 37."
-- word: "3kgdms.12.24m#41"
-  sense: master
-  why: "Οὐαὶ κύριε: the lament over a dead man (cf. 13:30 Οὐαὶ ἀδελφέ), a human lord, not God; περὶ τοῦ κυρίου after it is God."
 - word: "3kgdms.12.24o#7"
   english: "the"
   why: "Σαμαίαν τὸν Ἐνλαμεί: the article of a people's name, \"the Enlamite\"; the indeclinable name dropped it."
@@ -293,9 +284,6 @@
 - word: "3kgdms.12.25#13"
   english: "her/it"
   why: "κατῴκει ἐν αὐτῇ: the city Shechem, a thing; the feminine article made it a person (\"her\"); the open form."
-- word: "3kgdms.12.27#21"
-  sense: master
-  why: "κύριον αὐτῶν πρὸς Ῥοβοάμ: their lord is Rehoboam, a human lord."
 - word: "3kgdms.12.28#10"
   tag: "N-APF"
   why: "δύο δαμάλις χρυσᾶς: accusative plural, the object of ἐποίησεν; read as a nominative it became the subject."
@@ -554,7 +542,7 @@
     - ["to the king", 17, 18]
     - ["Salomon", [19, name, "Σαλωμών"]]
     - ["to the house", 20, 21]
-    - ["of [the] Lord;", 22]
+    - ["of [the] lord;", 22]
     - ["and", 23]
     - ["the columns", 24, 25]
     - ["forty", 26]
@@ -564,7 +552,7 @@
     - ["of the king", 31, 32]
     - ["and", 33]
     - ["of the house", 34, 35]
-    - ["of [the] Lord;", 36]
+    - ["of [the] lord;", 36]
     - ["all", 37]
     - ["the works", 38, 39]
     - ["of the king", 40, 41]
@@ -582,7 +570,7 @@
     - ["Salomon", [7, name, "Σαλωμών"]]
     - ["made", 6]
     - ["of house", 8]
-    - ["of [the] Lord;", 9]
+    - ["of [the] lord;", 9]
     - ["and", 10]
     - ["Salomon", [12, name, "Σαλωμών"]]
     - ["carried in", [11, carry-in, "εἰσφέρω"]]
@@ -601,7 +589,7 @@
     - ["into", 30]
     - ["the treasures", 31, 32]
     - ["of house", 33]
-    - ["of [the] Lord.", 34]
+    - ["of [the] lord.", 34]
 - verse: "3kgdms.8.29"
   why: "τοῦ εἶναι ὀφθαλμούς σου ἠνεῳγμένους ... ἡμέρας καὶ νυκτός: the gerund rule took the time genitive as the infinitive's subject (\"of night's being\"); the subject is your eyes, opened, and ἡμέρας καὶ νυκτός is \"of day and of night\"."
   literal:
@@ -675,13 +663,13 @@
     - ["I have begged", [7, beg, "δέομαι"]]
     - ["in sight of", 8]
     - ["[the]"]
-    - ["Lord", 9]
+    - ["lord", 9]
     - ["of our", 11]
     - ["God", 10]
     - ["drawing near", 12]
     - ["to", [13, to]]
     - ["[the]"]
-    - ["Lord", 14]
+    - ["lord", 14]
     - ["our", 16]
     - ["God", 15]
     - ["of day", 17]
@@ -742,7 +730,7 @@
   why: "διὰ τὸ ἀγαπᾷν Κύριον τὸν Ἰσραήλ: Κύριον is the infinitive's subject and τὸν Ἰσραήλ its object, \"because of [the] Lord's loving Israel\"; the rules read Κύριον as the object (\"loving [the] Lord Israel\"). Rule fault (ursinia-vff.63 infinitives): an accusative before a second accusative after a transitive articular infinitive is its subject."
   literal:
     - ["May", 1]
-    - ["the Lord your God", 2, 3, 4, 5]
+    - ["the lord your God", 2, 3, 4, 5]
     - ["come to be", {cont: 1}]
     - ["blessed", 6]
     - ["who", 7]
@@ -756,7 +744,7 @@
     - ["of Israel,", 15]
     - ["because of", [16, because-of]]
     - ["[the]"]
-    - ["Lord's", 19]
+    - ["lord's", 19]
     - ["loving", [17, infinitive], 18]
     - ["Israel", [20, unrendered], 21]
     - ["to stand", 22]
@@ -869,7 +857,7 @@
     - ["perfect", 13]
     - ["with", 14]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["his", 17]
     - ["God", 16]
     - ["just as", 18]
@@ -898,9 +886,6 @@
 - word: "3kgdms.11.19#9"
   subject: "he/she/it"
   why: "καὶ ἔδωκεν αὐτῷ γυναῖκα: Pharaoh gave; with no pronoun it read as Hadad giving."
-- word: "3kgdms.11.23#12"
-  sense: master
-  why: "Ἁδράζαρ ... κύριον αὐτοῦ: Hadadezer, Hezron's human lord."
 - word: "3kgdms.11.24#7"
   subject: "he"
   why: "καὶ ἦν ἄρχων συστρέμματος: after the plural ἄνδρες the joined verb needs its own subject; the predicate ἄρχων names a man."
@@ -985,30 +970,15 @@
 - word: "3kgdms.18.5#18"
   tag: "N-APM"
   why: "ἐπὶ πηγὰς ... καὶ ἐπὶ χειμάρρους: accusative plural like πηγάς, \"torrents\"; the nominative row gave \"torrent\"."
-- word: "3kgdms.18.7#29"
-  sense: master
-  why: "κύριέ μου Ἠλειού: Obadiah to Elijah, a human lord."
-- word: "3kgdms.18.8#9"
-  sense: master
-  why: "τῷ κυρίῳ σου: Obadiah's lord Ahab, a human lord."
 - word: "3kgdms.18.10#7"
   before: "[there]"
   why: "εἰ ἔστιν ἔθνος: existential; \"if is nation\" does not read."
-- word: "3kgdms.18.10#15"
-  sense: master
-  why: "ὁ κύριός μου: Obadiah's lord Ahab, a human lord."
 - word: "3kgdms.18.10#21"
   tag: "V-2AAI-3P"
   why: "καὶ εἰ εἶπον Οὐκ ἔστιν: the nations and kingdoms said it, not Obadiah; third plural."
-- word: "3kgdms.18.11#8"
-  sense: master
-  why: "τῷ κυρίῳ σου: Ahab, a human lord."
 - word: "3kgdms.18.12#11"
   subject: ""
   why: "πνεῦμα Κυρίου ἀρεῖ σε: the spirit is the stated subject; the pronoun made it a second subject."
-- word: "3kgdms.18.14#9"
-  sense: master
-  why: "τῷ κυρίῳ σου: Ahab, a human lord."
 - word: "3kgdms.18.15#8"
   english: "to whom"
   why: "Κύριος τῶν δυνάμεων ᾧ παρέστην: ᾧ is the Lord's, a person (rule 16a); the nearest noun δυνάμεων does not agree."
@@ -1150,7 +1120,7 @@
     - ["Iezabel's", [6, unrendered], 7]
     - ["beating", [4, infinitive], 5]
     - ["the prophets", 8, 9]
-    - ["of [the] Lord", 10]
+    - ["of [the] lord", 10]
     - ["and", 11]
     - ["Abdeiou", [13, name, "Ἀβδειού"]]
     - ["took", 12]
@@ -1172,25 +1142,25 @@
     - ["and", 29]
     - ["water.", 30]
 - verse: "3kgdms.18.13"
-  why: "ἐν τῷ ἀποκτείνειν Ἰεζάβελ τοὺς προφήτας Κυρίου: Jezebel is the subject, the prophets the object, as 18:4; the rules read τοὺς προφήτας as Jezebel's apposition and gave \"in Jezebel the prophets of [the] Lord's killing\" (rule fault: a name followed by an articular accusative after an articular infinitive). κυρίῳ μου is Elijah, a human lord (sense master). The rest as generated."
+  why: "ἐν τῷ ἀποκτείνειν Ἰεζάβελ τοὺς προφήτας Κυρίου: Jezebel is the subject, the prophets the object, as 18:4; the rules read τοὺς προφήτας as Jezebel's apposition and gave \"in Jezebel the prophets of [the] Lord's killing\" (rule fault: a name followed by an articular accusative after an articular infinitive). κυρίῳ μου is Elijah, a human lord. The rest as generated."
   literal:
     - ["And", 1]
     - ["was he/she/it not reported", 2, 3]
     - ["to you", 4]
     - ["to my", 7]
-    - ["lord", [5, absorbed], [6, master]]
+    - ["lord", [5, absorbed], [6, lord]]
     - ["such as", 8]
     - ["I have made", 9]
     - ["in", 10]
     - ["Iezabel's", 13]
     - ["killing", [11, infinitive], [12, kill, "ἀποκτείνω"]]
     - ["the prophets", 14, 15]
-    - ["of [the] Lord,", 16]
+    - ["of [the] lord,", 16]
     - ["and", 17]
     - ["I hid", 18]
     - ["from", 19]
     - ["the prophets", 20, 21]
-    - ["of [the] Lord", 22]
+    - ["of [the] lord", 22]
     - ["one hundred", 23]
     - ["men", 24]
     - ["each", [25, each]]
@@ -1225,7 +1195,7 @@
     - ["the", 16]
     - ["knee-joints?", [17, knee-joint, "ἰγνύα"]]
     - ["If", 18]
-    - ["[the] Lord", 20]
+    - ["[the] lord", 20]
     - ["is", 19]
     - ["the", 21]
     - ["God,", 22]
@@ -1356,7 +1326,7 @@
     - ["and", 9]
     - ["they said,", 10]
     - ["Truly", 11]
-    - ["[the] Lord", 12]
+    - ["[the] lord", 12]
     - ["[is]"]
     - ["the", 13]
     - ["God;", 14]
@@ -1368,9 +1338,6 @@
 - word: "3kgdms.1.1#4"
   after: "[was]"
   why: "ὁ βασιλεὺς Δαυείδ: the name in apposition, not \"the king of David\" (rule fault: a name after a declined noun taken as its genitive, as 2 Kingdoms 9:5; a nominative tag moved πρεσβύτερος before the name, so the English, as 2 Kingdoms 11:18); the clause is verbless."
-- word: "3kgdms.1.2#26"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: the servants' lord the king David."
 - word: "3kgdms.1.3#12"
   lemma: "Ἀβεισά"
   why: "τὴν Ἀβεισὰ τὴν Σωμανεῖτιν: Abishag, not Abishai (the form row of 2 Kingdoms)."
@@ -1399,9 +1366,6 @@
 - word: "3kgdms.1.13#12"
   sense: not
   why: "Οὐχὶ σύ ... ὤμοσας ...; a question expecting yes, \"not\", not the answer \"No\"."
-- word: "3kgdms.1.13#14"
-  sense: master
-  why: "κύριέ μου βασιλεῦ: Bathsheba to David."
 - word: "3kgdms.1.15#3"
   sense: bathsheba
   why: "Βηρσάβεε: Bathsheba, not the town."
@@ -1417,66 +1381,27 @@
 - word: "3kgdms.1.16#3"
   sense: bathsheba
   why: "Βηρσάβεε: Bathsheba, not the town."
-- word: "3kgdms.1.17#4"
-  sense: master
-  why: "Κύριε: Bathsheba to David."
-- word: "3kgdms.1.18#8"
-  sense: master
-  why: "κύριέ μου βασιλεῦ: Bathsheba to David."
-- word: "3kgdms.1.20#3"
-  sense: master
-  why: "κύριέ μου βασιλεῦ: Bathsheba to David."
 - word: "3kgdms.1.20#9"
   after: "[are]"
   why: "οἱ ὀφθαλμοὶ παντὸς Ἰσραὴλ πρὸς σέ: a verbless clause."
-- word: "3kgdms.1.20#20"
-  sense: master
-  why: "τοῦ κυρίου μου τοῦ βασιλέως: David."
-- word: "3kgdms.1.21#7"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: David."
-- word: "3kgdms.1.24#4"
-  sense: master
-  why: "Κύριέ μου βασιλεῦ: Nathan to David."
 - word: "3kgdms.1.25#42"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Ἀδωνειού: the name in apposition, not \"the king of Adonijah\"."
-- word: "3kgdms.1.27#4"
-  sense: master
-  why: "τοῦ κυρίου μου τοῦ βασιλέως: David."
-- word: "3kgdms.1.27#24"
-  sense: master
-  why: "τοῦ κυρίου μου βασιλέως: David."
 - word: "3kgdms.1.28#9"
   sense: bathsheba
   why: "τὴν Βηρσάβεε: Bathsheba, not the town."
 - word: "3kgdms.1.31#3"
   sense: bathsheba
   why: "Βηρσάβεε: Bathsheba, not the town."
-- word: "3kgdms.1.31#17"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεὺς Δαυείδ: Bathsheba's lord."
 - word: "3kgdms.1.31#21"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Δαυείδ: the name in apposition, not \"the king of David\"."
 - word: "3kgdms.1.32#5"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Δαυείδ: the name in apposition, not \"the king of David\"."
-- word: "3kgdms.1.33#10"
-  sense: master
-  why: "τοὺς δούλους τοῦ κυρίου ὑμῶν: David speaking of himself, the servants' lord."
 - word: "3kgdms.1.34#24"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Σαλωμών: the name in apposition, not \"the king of Solomon\"."
-- word: "3kgdms.1.36#16"
-  sense: master
-  why: "ὁ θεὸς τοῦ κυρίου μου τοῦ βασιλέως: Benaiah's lord David."
-- word: "3kgdms.1.37#6"
-  sense: master
-  why: "μετὰ τοῦ κυρίου μου τοῦ βασιλέως: David; Κύριος before it is God."
-- word: "3kgdms.1.37#23"
-  sense: master
-  why: "τοῦ κυρίου μου τοῦ βασιλέως Δαυείδ: David."
 - word: "3kgdms.1.38#21"
   sense: seat
   why: "ἐπεκάθισαν τὸν Σαλωμὼν ἐπὶ τὴν ἡμίονον: transitive, they seated Solomon; \"sat upon Solomon\" was false."
@@ -1486,9 +1411,6 @@
 - word: "3kgdms.1.40#7"
   english: "him/it"
   why: "ὀπίσω αὐτοῦ: behind Solomon (verse 39); the nearest noun λαός gave \"it\"; the open form."
-- word: "3kgdms.1.43#9"
-  sense: master
-  why: "ὁ κύριος ἡμῶν ὁ βασιλεὺς Δαυείδ: Jonathan's lord."
 - word: "3kgdms.1.43#13"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Δαυείδ: the name in apposition, not \"the king of David\"."
@@ -1504,9 +1426,6 @@
 - word: "3kgdms.1.47#7"
   tag: "V-AAN"
   why: "εἰσῆλθον ... εὐλογῆσαι: the infinitive of purpose (accent on the penult), not the optative \"may he bless\"."
-- word: "3kgdms.1.47#9"
-  sense: master
-  why: "τὸν κύριον ἡμῶν τὸν βασιλέα Δαυείδ: the servants' lord."
 - word: "3kgdms.1.47#13"
   tag: "N-ASM"
   why: "τὸν βασιλέα Δαυείδ: the name in apposition, not \"the king of David\"."
@@ -1528,9 +1447,6 @@
 - word: "3kgdms.1.11#5"
   sense: bathsheba
   why: "Βηρσάβεε: sense bathsheba here, as the verse was reviewed when pinned."
-- word: "3kgdms.1.11#18"
-  sense: master
-  why: "κύριος: sense master here, as the verse was reviewed when pinned."
 - verse: "3kgdms.1.21"
   why: "καὶ ἔσομαι ἐγὼ καὶ Σαλωμὼν ὁ υἱός μου ἁμαρτωλοί: the apposition ὁ υἱός μου was left after the verb, \"I and Solomon will be my son sinful\" (a false predicate; rule fault: a pronoun subject with a joined name and its apposition). ὁ κύριός μου ὁ βασιλεύς is a human lord."
   literal:
@@ -1539,7 +1455,7 @@
     - ["as", 3]
     - ["ever", 4]
     - ["my", 8]
-    - ["lord", [6, absorbed], [7, master]]
+    - ["lord", [6, absorbed], [7, lord]]
     - ["the king", 9, 10]
     - ["lie down", 5]
     - ["with", 11]
@@ -1706,9 +1622,6 @@
 - word: "3kgdms.2.38#7"
   after: "[is]"
   why: "Ἀγαθὸν τὸ ῥῆμα: verbless clause."
-- word: "3kgdms.2.38#12"
-  sense: master
-  why: "κύριέ μου βασιλεῦ: Shimei to the king, a human lord."
 - word: "3kgdms.2.45#4"
   after: "[is]"
   why: "Σαλωμὼν: [is] supplied after it; the verse does not read without it (as reviewed when pinned)."
@@ -1757,7 +1670,7 @@
     - ["his", 15]
     - ["completing", [14, complete, "συντελέω"]]
     - ["the house", 16, 17]
-    - ["of [the] Lord", 18]
+    - ["of [the] lord", 18]
     - ["in", 19]
     - ["first", 20]
     - ["and", 21]
@@ -1886,7 +1799,7 @@
     - ["of God", [25, unrendered], 26]
     - ["begged", 22]
     - ["the face", 27, 28]
-    - ["of [the] Lord,", 29]
+    - ["of [the] lord,", 29]
     - ["and", 30]
     - ["turned again", 31]
     - ["the hand", 32, 33]
@@ -1916,7 +1829,7 @@
     - ["who", 17]
     - ["exasperated", [18, exasperate, "παραπικραίνω"]]
     - ["the utterance", 19, 20]
-    - ["of [the] Lord.", 21]
+    - ["of [the] lord.", 21]
 - verse: "3kgdms.13.29"
   why: "ἐπέστρεψεν αὐτὸν εἰς τὴν πόλιν ὁ προφήτης τοῦ θάψαι αὐτόν: τοῦ θάψαι is the purpose of the verb, \"to bury him\"; the rules moved it with the subject (\"the prophet of burying\") and gave both masculine pronouns \"it\" (the man of God, with σῶμα neuter nearest): the open form. Rule fault ursinia-vff.62 4) (τοῦ + infinitive of purpose after a verb)."
   literal:
@@ -2108,12 +2021,6 @@
 - word: "3kgdms.16.23#7"
   tag: "A-DSN"
   why: "τῷ τριακοστῷ καὶ πρώτῳ: the ordinal agrees with ἔτει (neuter)."
-- word: "3kgdms.16.24#11"
-  sense: master
-  why: "Σέμηρ τοῦ κυρίου τοῦ ὄρους: Shemer, a man, the owner of the hill."
-- word: "3kgdms.16.24#35"
-  sense: master
-  why: "As word 11."
 - word: "3kgdms.16.24#38"
   english: "Saemeron"
   why: "ἐπεκάλεσαν τὸ ὄνομα τοῦ ὄρους ... Σαεμηρών: the name given, not a genitive \"of Saemeron\"."
@@ -2197,7 +2104,7 @@
     - ["perfect", 19]
     - ["with", 20]
     - ["[the]"]
-    - ["Lord", 21]
+    - ["lord", 21]
     - ["his", 23]
     - ["God", 22]
     - ["as", 24]
@@ -2225,7 +2132,7 @@
     - ["him/it,", 20]
     - ["according to", 21]
     - ["the utterance", 22, 23]
-    - ["of [the] Lord", 24]
+    - ["of [the] lord", 24]
     - ["which", 25]
     - ["he/she/it spoke", 26]
     - ["in", 27]
@@ -2248,7 +2155,7 @@
     - ["he/she/it caused to sin", [11, cause-to-sin, "ἐξαμαρτάνω"]]
     - ["Israel", [12, unrendered], 13]
     - ["of enraging", [14, infinitive], [15, enrage, "παροργίζω"]]
-    - ["the Lord God", 16, 17, 18]
+    - ["the lord God", 16, 17, 18]
     - ["of Israel", 19]
     - ["in", 20]
     - ["their", 23]
@@ -2283,9 +2190,6 @@
 - word: "3kgdms.20.3#26"
   english: "mine"
   why: "ἐμά ἐστιν: the possessive adjective as predicate."
-- word: "3kgdms.20.4#9"
-  sense: master
-  why: "κύριε βασιλεῦ: Ahab addressing the king of Syria, a human lord."
 - word: "3kgdms.20.4#11"
   english: "yours"
   why: "σὸς ἐγώ εἰμι: the possessive adjective as predicate, \"yours\"."
@@ -2304,9 +2208,6 @@
 - word: "3kgdms.20.9#7"
   tag: "V-PAM-2P"
   why: "Λέγετε τῷ κυρίῳ ὑμῶν: a command to the messengers, not \"You say\"."
-- word: "3kgdms.20.9#9"
-  sense: master
-  why: "τῷ κυρίῳ ὑμῶν: the messengers' king, a human lord."
 - word: "3kgdms.20.13#14"
   sense: question
   why: "Εἰ ἑόρακας ...; εἰ opening a direct question, not \"If\"."
@@ -2838,7 +2739,7 @@
     - ["to build", 10]
     - ["house", 11]
     - ["to the name", 12, 13]
-    - ["of [the] Lord", 14]
+    - ["of [the] lord", 14]
     - ["my", 16]
     - ["God", 15]
     - ["from", 17]
@@ -2905,7 +2806,7 @@
     - ["you", 15]
     - ["in", {cont: 14}]
     - ["by", [16, by]]
-    - ["the Lord", 17, 18]
+    - ["the lord", 17, 18]
     - ["and", 19]
     - ["I attested", [20, attest, "ἐπιμαρτύρομαι"]]
     - ["to you", 21]

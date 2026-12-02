@@ -173,7 +173,7 @@
     - ["yourself", 19]
     - ["the servants", 20, 21]
     - ["of your", 24]
-    - ["lord", [22, absorbed], [23, master]]
+    - ["lord", [22, absorbed], 23]
     - ["and", 25]
     - ["chase", [26, chase, "καταδιώκω"]]
     - ["behind", 27]
@@ -568,7 +568,7 @@
     - ["why", [16, why-phrase], [17, why]]
     - ["do you drown", [18, drown, "καταποντίζω"]]
     - ["inheritance", 19]
-    - ["of [the] Lord?", 20]
+    - ["of [the] lord?", 20]
 
 - verse: 20
   status: draft

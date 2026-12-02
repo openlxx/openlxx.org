@@ -179,15 +179,6 @@
 - word: "1chr.21.2#5"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Δαυείδ: the name in apposition, not \"the king of David\" (rule fault ursinia-vff.66 (1); as 2kgdms.13.37#19)."
-- word: "1chr.21.3#16"
-  sense: master
-  why: "τοῦ κυρίου μου τοῦ βασιλέως: Joab's lord, the king (as 2kgdms.24.3#24)."
-- word: "1chr.21.3#23"
-  sense: master
-  why: "τῷ κυρίῳ μου: Joab's lord, the king."
-- word: "1chr.21.3#29"
-  sense: master
-  why: "ζητεῖ κύριός μου τοῦτο: Joab's lord, the king (as 2kgdms.24.3#31)."
 - word: "1chr.21.5#14"
   sense: all
   why: "πᾶς Ἰσραήλ: \"all Israel\", the people as a whole, not \"every Israel\" (rule fault ursinia-vff.62 (4))."
@@ -216,9 +207,6 @@
 - word: "1chr.21.22#25"
   english: "him/it"
   why: "δός μοι αὐτόν: αὐτόν follows τὸν τόπον; the rules gave \"him\" from a person; open form."
-- word: "1chr.21.23#11"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: Ornan's lord, the king (as 2kgdms.24.22#10)."
 - word: "1chr.21.23#29"
   sense: timber
   why: "τὸ ἄροτρον εἰς ξύλα: the plow for firewood, timber, not trees (as 2kgdms.24.22#35)."
@@ -269,14 +257,14 @@
     - ["three", 22]
     - ["days", 23]
     - ["sword", 24]
-    - ["of [the] Lord", 25]
+    - ["of [the] lord", 25]
     - ["and", 26]
     - ["death", 27]
     - ["in", 28]
     - ["the earth,", 29, 30]
     - ["and", 31]
     - ["angel", 32]
-    - ["of [the] Lord", 33]
+    - ["of [the] lord", 33]
     - ["destroying utterly", [34, destroy-utterly, "ἐξολεθρεύω"]]
     - ["in", 35]
     - ["every", [36, every]]
@@ -331,7 +319,7 @@
     - ["people", [46, absorbed], 47]
     - ["into", 49]
     - ["loss,", 50]
-    - ["Lord.", 51]
+    - ["lord.", 51]
 - verse: "1chr.21.28"
   why: "ἐν τῷ ἰδεῖν τὸν Δαυεὶδ ὅτι ...: David is the infinitive's subject (he saw that the Lord had heard him), \"in David's seeing\"; the rules made him the object, \"in seeing David\" (rule fault ursinia-vff.66 (6): articular infinitive with an articular name subject). The main verb ἐθυσίασεν gets the open pronoun: after the ὅτι clause \"and made sacrifice\" had no subject."
   literal:
@@ -378,7 +366,7 @@
     - ["and", 10]
     - ["the house", 11, 12]
     - ["to build", [13, infinitive], 14]
-    - ["to the Lord", 15, 16]
+    - ["to the lord", 15, 16]
     - ["into", 17]
     - ["majesty", [18, majesty, "μεγαλωσύνη"]]
     - ["above,", 19]
@@ -518,9 +506,6 @@
 - word: "1chr.12.19#20"
   sense: because
   why: "ὅτι ἐν βουλῇ ἐγένετο gives the reason they did not help."
-- word: "1chr.12.19#39"
-  sense: master
-  why: "πρὸς τὸν κύριον αὐτοῦ Σαούλ: David's human lord Saul (as 1kgdms.29.4#43)."
 - word: "1chr.12.19#41"
   tag: "N-ASM"
   why: "τὸν κύριον αὐτοῦ Σαούλ: Saul is in apposition to κύριον, accusative; read as nominative he became the subject, \"Saul will turn to his lord\", a wrong actor (rule fault ursinia-vff.66 (1))."
@@ -693,7 +678,7 @@
     - ["Ierousalem", [8, name, "Ἰερουσαλήμ"]]
     - ["of bringing up", [9, infinitive], 10]
     - ["the ark", 11, 12]
-    - ["of [the] Lord", 13]
+    - ["of [the] lord", 13]
     - ["into", 14]
     - ["the place", 15, 16]
     - ["which", 17]
@@ -749,7 +734,7 @@
     - ["lifting", [10, lift, "αἴρω"]]
     - ["the ark", 11, 12]
     - ["of the covenant", 13, 14]
-    - ["of [the] Lord,", 15]
+    - ["of [the] lord,", 15]
     - ["and", 16]
     - ["they sacrificed", [17, sacrifice, "θύω"]]
     - ["each", [18, each, "ἀνά"]]
@@ -1443,7 +1428,7 @@
   why: "ᾑρέτικεν τὸ βασίλειον: τὸ βασίλειον is the object (the kingship), with the open subject (as the word overrides would give). τοῦ γενέσθαι με βασιλέα: με is the intransitive infinitive's subject, \"me to come to be king\"; the rules left \"to come to be me king\". ἐπὶ τῷ παντὶ Ἰσραήλ: \"upon all Israel\"; the rules gave \"all the [one] Israel\" (rule fault: article + πᾶς + name, ursinia-vff.62 (4))."
   literal:
     - ["And", 1]
-    - ["the Lord God", 3, 4, 5]
+    - ["the lord God", 3, 4, 5]
     - ["of Israel", 6]
     - ["chose", 2]
     - ["in", 7]
@@ -1507,7 +1492,7 @@
     - ["one", 13]
     - ["whom", 14]
     - ["[the]"]
-    - ["Lord", 18]
+    - ["lord", 18]
     - ["has preferred", [15, prefer, "αἱρετίζω"]]
     - ["in", 16]
     - ["him,", 17]
@@ -1523,7 +1508,7 @@
     - ["not", 27]
     - ["to human", 28]
     - ["rather", 29, [30, alla-phrase]]
-    - ["to [the] Lord", 31]
+    - ["to [the] lord", 31]
     - ["God.", 32]
 - verse: "1chr.29.14"
   why: "ὅτι σὰ τὰ πάντα: verbless, \"because all the [things] [are] yours\" (ὅτι the reason); the rules gave \"your all [things]\", a supplied segment holding the article (a lint error). τίς ὁ λαός σου is verbless too."
@@ -1624,7 +1609,7 @@
     - ["kingdom;", [29, absorbed], 30]
     - ["and", 32]
     - ["[the]"]
-    - ["Lord", 33]
+    - ["lord", 33]
     - ["his", 36]
     - ["God", [34, absorbed], 35]
     - ["[was]"]
@@ -1729,7 +1714,7 @@
     - ["And", 16]
     - ["Israel", 18]
     - ["[the]"]
-    - ["Lord", 19]
+    - ["lord", 19]
     - ["said", 17]
     - ["to you,", 20]
     - ["You", 21]
@@ -1753,7 +1738,7 @@
     - ["going,", 4]
     - ["and", 5]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["Almighty", 7]
     - ["[was]"]
     - ["with", 8]
@@ -1911,7 +1896,7 @@
     - ["and", 8]
     - ["worship", 9]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["in", 11]
     - ["his", 14]
     - ["holy", 13]
@@ -1931,7 +1916,7 @@
     - ["in", 10]
     - ["the nations,", 11, 12]
     - ["[The]"]
-    - ["Lord", 13]
+    - ["lord", 13]
     - ["[is]"]
     - ["reigning.", [14, reign, "βασιλεύω"]]
 - word: "1chr.17.1#26"
@@ -1970,7 +1955,7 @@
     - ["Dauid,", 8]
     - ["These", 9]
     - ["[the]"]
-    - ["Lord", 11]
+    - ["lord", 11]
     - ["Almighty", 12]
     - ["says,", 10]
     - ["I took", 13]
@@ -2118,7 +2103,7 @@
     - ["gifts;", 17]
     - ["and", 18]
     - ["[the]"]
-    - ["Lord", 20]
+    - ["lord", 20]
     - ["was saving", [19, save, "σῴζω"]]
     - ["Dauid", 21]
     - ["in", 22]
@@ -2154,7 +2139,7 @@
     - ["Dauid", 4]
     - ["sanctified", 3]
     - ["these", 2]
-    - ["to the Lord", 5, 6]
+    - ["to the lord", 5, 6]
     - ["with", 7]
     - ["the silver", 8, 9]
     - ["and", 10]

@@ -2,7 +2,7 @@
 // (an unknown form, a lemma not in the concordance, a sense it lacks, an
 // article that does not agree) and warnings (an ambiguous New Testament
 // reading, a καί-joined verb after another person, an unsure subject or
-// person, κύριος, pronouns left open ...), and the normalization `compare`
+// person, pronouns left open ...), and the normalization `compare`
 // uses (see ./literal.ts for how the generator is split). A suggested
 // override is printed as the YAML entry to paste. Function names are the
 // Guile names in camelCase.
@@ -201,12 +201,6 @@ export function verseWarnings(
       "person-unsure",
       (a) =>
         `first singular or third plural, nothing in the sentence decides: the first form row is used; check it, else override: - {word: "${a}", tag: "...", why: "..."}`
-    ),
-    ...flagged(
-      "kyrios-check",
-      "kyrios-check",
-      (a) =>
-        `rendered "Lord" (God); lower case without the article, vocative, plural or with a possessor: confirm God is meant, else for a human lord override: - {word: "${a}", sense: master, why: "..."}`
     ),
     ...flagged(
       "inf-subject-by-rule",

@@ -21,7 +21,7 @@
     - ["voice", 1]
     - ["to", [3, to]]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["I shouted,", 5]
     - ["and", 6]
     - ["my", 9]
@@ -109,7 +109,7 @@
   literal:
     - ["Will", [1, question], [5, thrust-away, "ἀπωθέω"]]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["thrust away", {cont: 5}]
     - ["into", 2]
     - ["the ages,", 3, 4]
@@ -164,7 +164,7 @@
   literal:
     - ["I remembered", 1]
     - ["the works", 2, 3]
-    - ["of [the] Lord,", 4]
+    - ["of [the] lord,", 4]
     - ["that", 5]
     - ["I will remember", 6]
     - ["from", 7]

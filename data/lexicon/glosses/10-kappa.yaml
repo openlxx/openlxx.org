@@ -5570,12 +5570,8 @@
     - sense: lord
       person: true
       anarthrous: "[the]"
-      gloss: ["Lord", "lords"]
-      why: "Lord, the divine name. Without the article it stands in the Septuagint for the divine name; Κύριος ὁ θεός is \"the Lord God\" as one segment, with the Greek article (before θεός) carrying the English \"the\" (see the Genesis book notes). The default for every κύριος, capital or lower case (Swete's capital marks only the anarthrous name; data/literal/README.md \"κύριος\")."
-    - sense: master
-      person: true
       gloss: ["lord", "lords"]
-      why: "A human lord or master: a slave's or servant's master (Genesis 24:9; Exodus 21:4-8), a courteous \"lord\" to a man (Genesis 23:6; 44:18), a husband (Genesis 18:12). Marked by data (override or form row) wherever the referent is a human being; lower-case \"lord\" against the divine \"Lord\"."
+      why: "Lord, whether God or a human lord (a slave's master, an owner, a husband, a courteous \"lord\" to a man), in any case or number, with or without the article and whatever Swete's capital: always the lower-case gloss \"lord\", and context makes clear who is meant (owner, 2026-12-02, #130: \"just make them ALWAYS 'lord', and context will clarify\"). This replaces the earlier \"Lord\" for God against a `master` sense \"lord\" for a human. The article follows the Greek: ὁ κύριος \"the lord\", anarthrous κύριος \"[the] lord\", the vocative κύριε \"lord\"; Κύριος ὁ θεός is \"the lord God\" as one segment, with the Greek article (before θεός) carrying the English \"the\" (data/literal/README.md \"κύριος\")."
 
 - lemma: "Κῦρος"
   senses:

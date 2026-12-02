@@ -23,13 +23,13 @@
     - ["voice", 1]
     - ["to", [3, to]]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["I shouted,", 5]
     - ["with my", 7]
     - ["voice", 6]
     - ["to", [8, to]]
     - ["[the]"]
-    - ["Lord", 9]
+    - ["lord", 9]
     - ["I begged.", 10]
 
 - verse: 3
@@ -98,7 +98,7 @@
   literal:
     - ["To", [1, to]]
     - ["you,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["I shouted,", 4]
     - ["and", 5]
     - ["I said,", 6]
@@ -143,7 +143,7 @@
     - ["of acknowledging", [7, infinitive], [8, acknowledge, "ἐξομολογέω"]]
     - ["your", 11]
     - ["name,", [9, absorbed], 10]
-    - ["Lord;", 12]
+    - ["lord;", 12]
     - ["righteous", 15]
     - ["will wait", [14, wait, "ὑπομένω"]]
     - ["me", 13]

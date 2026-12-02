@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -44,7 +44,7 @@
     - ["give", 24]
     - ["to you", 25]
     - ["sabbaths", 26]
-    - ["to the Lord.", 27, 28]
+    - ["to the lord.", 27, 28]
 
 - verse: 3
   status: draft
@@ -76,7 +76,7 @@
     - ["will be", 8]
     - ["to the earth,", 9, 10]
     - ["sabbaths", 11]
-    - ["to the Lord;", 12, 13]
+    - ["to the lord;", 12, 13]
     - ["your", 16]
     - ["field", [14, absorbed], 15]
     - ["you will not sow", 17, [18, sow, "σπείρω"]]
@@ -354,10 +354,10 @@
     - ["the neighbor,", 4, 5]
     - ["and", 6]
     - ["you will fear", [7, fear, "φοβέω"]]
-    - ["the Lord your God;", 8, 9, 10, 11]
+    - ["the lord your God;", 8, 9, 10, 11]
     - ["I", 12]
     - ["am", 13]
-    - ["the Lord your God.", 14, 15, 16, 17]
+    - ["the lord your God.", 14, 15, 16, 17]
 
 - verse: 18
   status: draft
@@ -775,7 +775,7 @@
     - ["God;", [11, absorbed], 12]
     - ["I", 14]
     - ["[the]"]
-    - ["Lord;", 15]
+    - ["lord;", 15]
     - ["and", 16]
     - ["your", 20]
     - ["brother", [18, absorbed], 19]
@@ -803,7 +803,7 @@
   status: draft
   literal:
     - ["I", 1]
-    - ["the Lord your God", 2, 3, 4, 5]
+    - ["the lord your God", 2, 3, 4, 5]
     - ["the [one] having brought", 6, 7]
     - ["you", 8]
     - ["out", {cont: 7}]
@@ -901,7 +901,7 @@
     - ["the hardship,", 5, 6]
     - ["and", 7]
     - ["you will fear", [8, fear, "φοβέω"]]
-    - ["the Lord your God.", 9, 10, 11, 12]
+    - ["the lord your God.", 9, 10, 11, 12]
 
 - verse: 44
   status: draft
@@ -1183,4 +1183,4 @@
     - ["land", [15, land]]
     - ["of Aigyptos.", 16]
     - ["I", 17]
-    - ["the Lord your God;", 18, 19, 20, 21]
+    - ["the lord your God;", 18, 19, 20, 21]

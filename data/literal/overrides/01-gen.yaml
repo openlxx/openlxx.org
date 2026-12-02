@@ -535,7 +535,6 @@
   after: "[things]"
   why: "τὰ γυναικεῖα is substantival, \"the womanly [things]\"."
 - word: "gen.18.12#16"
-  sense: master
   after: "[is]"
   why: "ὁ κύριός μου: Sarah's husband, not God; ὁ δὲ κύριός μου πρεσβύτερος is a nominal clause."
 - word: "gen.18.17#15"
@@ -1467,9 +1466,6 @@
 - word: "gen.24.67#9"
   english: "of his/its"
   why: "τῆς μητρὸς αὐτοῦ: Isaac's mother; the nearest noun (the house) is not the referent, so the open form."
-- word: "gen.24.52#17"
-  english: "Lord"
-  why: "προσεκύνησεν ... Κυρίῳ: the dative object of προσκυνέω, as in 24:25 and 24:48; the generator put the supplied \"[the]\" before the helper (\"[the] to Lord\")."
 - word: "gen.24.51#8"
   subject: "him/her/it"
   why: "ἔστω has no expressed subject (Rebekah, open); γυνή is the predicate."
@@ -2478,7 +2474,7 @@
     - ["saying,", 15]
     - ["Since", 16]
     - ["[the]"]
-    - ["Lord", 19]
+    - ["lord", 19]
     - ["saw", 17]
     - ["my", 18]
     - ["humiliation;", [20, absorbed], 21]
@@ -3029,7 +3025,7 @@
     - ["evil", 6]
     - ["in front of", 7]
     - ["[the]"]
-    - ["Lord,", 8]
+    - ["lord,", 8]
     - ["and", 9]
     - ["God", [12, unrendered], 13]
     - ["killed", 10]
@@ -3469,7 +3465,7 @@
   why: "τοῦ μὴ ἀνελεῖν αὐτὸν πάντα τὸν εὑρίσκοντα αὐτόν: πάντα τὸν εὑρίσκοντα is the infinitive's subject, αὐτόν (Cain) its object; the rules (one pronoun then a noun phrase: the pronoun is the object) left the subject after the gerund, \"of not taking him away all the [one] finding him\", which reads as Cain not taking away everyone. Rule fault: a noun-phrase subject after the object pronoun of a gerund is not moved before it as a possessive. Written with the subject before the gerund: \"of all the [one] finding him not taking him away\"."
   literal:
     - ["And", 1]
-    - ["the Lord God", 4, 5, 6]
+    - ["the lord God", 4, 5, 6]
     - ["said", 2]
     - ["to him/it,", 3]
     - ["Not", 7]
@@ -3481,7 +3477,7 @@
     - ["being avenged", [14, avenge, "ἐκδικέω"]]
     - ["will undo.", [15, undo, "παραλύω"]]
     - ["And", 16]
-    - ["the Lord God", 18, 19, 20]
+    - ["the lord God", 18, 19, 20]
     - ["put", 17]
     - ["sign", 21]
     - ["to Kain", [22, unrendered], 23]
@@ -3541,224 +3537,6 @@
   tag: "V-2AAI-1S"
   why: "ἴδον: Jacob is still speaking to his wives (from 31:5), \"I saw\"; the verse alone has no first person word, so the person rule took the narrative \"they\"."
 
-# κύριος of a human lord or master: sense master, "lord" (README "κύριος";
-# every other κύριος is "Lord", whatever Swete's case).
-- word: "gen.19.2#4"
-  sense: master
-  why: "Ἰδού, κύριοι: Lot's courteous address to the guests he takes for men."
-- word: "gen.23.6#1"
-  sense: master
-  why: "κύριε: the sons of Heth address Abraham."
-- word: "gen.23.11#4"
-  sense: master
-  why: "κύριε: Ephron addresses Abraham."
-- word: "gen.23.15#1"
-  sense: master
-  why: "κύριε: Ephron addresses Abraham."
-- word: "gen.24.9#13"
-  sense: master
-  why: "τοῦ κυρίου αὐτοῦ: Abraham, the servant's master."
-- word: "gen.24.10#11"
-  sense: master
-  why: "τοῦ κυρίου αὐτοῦ: Abraham, the servant's master."
-- word: "gen.24.10#19"
-  sense: master
-  why: "τοῦ κυρίου αὐτοῦ: Abraham, the servant's master."
-- word: "gen.24.12#7"
-  sense: master
-  why: "ὁ θεὸς τοῦ κυρίου Ἀβραάμ: Abraham, the servant's master."
-- word: "gen.24.12#18"
-  sense: master
-  why: "τοῦ κυρίου μου Ἀβραάμ: the servant's master."
-- word: "gen.24.14#43"
-  sense: master
-  why: "τῷ κυρίῳ μου Ἀβραάμ: the servant's master."
-- word: "gen.24.18#5"
-  sense: master
-  why: "Πίε, κύριε: Rebekah addresses Abraham's servant."
-- word: "gen.24.27#6"
-  sense: master
-  why: "τοῦ κυρίου μου Ἀβραάμ: the servant's master."
-- word: "gen.24.27#19"
-  sense: master
-  why: "ἀπὸ τοῦ κυρίου μου: Abraham, the servant's master."
-- word: "gen.24.27#29"
-  sense: master
-  why: "τοῦ ἀδελφοῦ τοῦ κυρίου μου: Abraham, the servant's master."
-- word: "gen.24.35#5"
-  sense: master
-  why: "τὸν κύριόν μου: Abraham, the servant's master."
-- word: "gen.24.36#7"
-  sense: master
-  why: "τοῦ κυρίου μου: Abraham, the servant's master."
-- word: "gen.24.36#12"
-  sense: master
-  why: "τῷ κυρίῳ μου: Abraham, the servant's master."
-- word: "gen.24.37#5"
-  sense: master
-  why: "ὁ κύριός μου: Abraham, the servant's master."
-- word: "gen.24.39#4"
-  sense: master
-  why: "τῷ κυρίῳ μου: Abraham, the servant's master."
-- word: "gen.24.42#12"
-  sense: master
-  why: "τοῦ κυρίου μου Ἀβραάμ: the servant's master."
-- word: "gen.24.44#29"
-  sense: master
-  why: "τῷ κυρίῳ μου Ἀβραάμ: the servant's master."
-- word: "gen.24.48#11"
-  sense: master
-  why: "τοῦ κυρίου μου Ἀβραάμ: the servant's master."
-- word: "gen.24.48#26"
-  sense: master
-  why: "τοῦ κυρίου μου: Abraham, the servant's master."
-- word: "gen.24.49#10"
-  sense: master
-  why: "τὸν κύριόν μου: Abraham, the servant's master."
-- word: "gen.24.51#13"
-  sense: master
-  why: "τοῦ κυρίου σου: Abraham, the servant's master."
-- word: "gen.24.54#25"
-  sense: master
-  why: "τὸν κύριόν μου: Abraham, the servant's master."
-- word: "gen.24.56#21"
-  sense: master
-  why: "τὸν κύριόν μου: Abraham, the servant's master."
-- word: "gen.24.65#25"
-  sense: master
-  why: "ὁ κύριός μου: Isaac, the servant's master."
-- word: "gen.27.29#11"
-  sense: master
-  why: "γίνου κύριος τοῦ ἀδελφοῦ σου: a master over a brother."
-- word: "gen.27.37#8"
-  sense: master
-  why: "Εἰ κύριον αὐτὸν ἐποίησά σου: Jacob made master over Esau."
-- word: "gen.31.35#9"
-  sense: master
-  why: "Μὴ βαρέως φέρε, κύριε: Rachel addresses her father Laban."
-- word: "gen.32.4#8"
-  sense: master
-  why: "τῷ κυρίῳ μου Ἠσαύ: Jacob's courtesy to Esau."
-- word: "gen.32.5#17"
-  sense: master
-  why: "τῷ κυρίῳ μου Ἠσαύ: as 32:4."
-- word: "gen.32.18#10"
-  sense: master
-  why: "τῷ κυρίῳ μου Ἠσαύ: as 32:4."
-- word: "gen.33.8#25"
-  sense: master
-  why: "κύριε: Jacob addresses Esau."
-- word: "gen.33.13#5"
-  sense: master
-  why: "Ὁ κύριός μου: Esau, addressed by Jacob."
-- word: "gen.33.14#3"
-  sense: master
-  why: "ὁ κύριός μου: Esau, addressed by Jacob."
-- word: "gen.33.14#32"
-  sense: master
-  why: "πρὸς τὸν κύριόν μου: Esau, addressed by Jacob."
-- word: "gen.33.15#25"
-  sense: master
-  why: "κύριε: Jacob addresses Esau."
-- word: "gen.39.2#17"
-  sense: master
-  why: "παρὰ τῷ κυρίῳ τῷ Αἰγυπτίῳ: Joseph's Egyptian master."
-- word: "gen.39.3#4"
-  sense: master
-  why: "ὁ κύριος αὐτοῦ: Joseph's Egyptian master."
-- word: "gen.39.4#7"
-  sense: master
-  why: "τοῦ κυρίου αὐτοῦ: Joseph's Egyptian master."
-- word: "gen.39.7#12"
-  sense: master
-  why: "ἡ γυνὴ τοῦ κυρίου αὐτοῦ: Joseph's Egyptian master."
-- word: "gen.39.8#10"
-  sense: master
-  why: "τοῦ κυρίου αὐτοῦ: Joseph's Egyptian master."
-- word: "gen.39.8#14"
-  sense: master
-  why: "ὁ κύριός μου: Joseph of his Egyptian master."
-- word: "gen.39.16#10"
-  sense: master
-  why: "ἕως ἦλθεν ὁ κύριος εἰς τὸν οἶκον αὐτοῦ: Joseph's Egyptian master."
-- word: "gen.39.19#6"
-  sense: master
-  why: "ὡς δὲ ἤκουσεν ὁ κύριος τὰ ῥήματα τῆς γυναικὸς αὐτοῦ: Joseph's Egyptian master."
-- word: "gen.39.20#4"
-  sense: master
-  why: "ὁ κύριος Ἰωσήφ: Joseph's Egyptian master."
-- word: "gen.40.1#17"
-  sense: master
-  why: "τῷ κυρίῳ αὐτῶν βασιλεῖ Αἰγύπτου: the king, their master."
-- word: "gen.40.7#15"
-  sense: master
-  why: "ἐν τῇ φυλακῇ παρὰ τῷ κυρίῳ αὐτοῦ: Joseph's master."
-- word: "gen.42.10#5"
-  sense: master
-  why: "Οὐχί, κύριε: the brothers address Joseph."
-- word: "gen.42.30#5"
-  sense: master
-  why: "ὁ κύριος τῆς γῆς: Joseph, the man who is lord of the land."
-- word: "gen.42.33#7"
-  sense: master
-  why: "ὁ κύριος τῆς γῆς: as 42:30."
-- word: "gen.43.20#3"
-  sense: master
-  why: "Δεόμεθα, κύριε: the brothers address Joseph's steward."
-- word: "gen.44.7#9"
-  sense: master
-  why: "ὁ κύριος: Ἵνα τί λαλεῖ ὁ κύριος: the brothers address the steward in the third person."
-- word: "gen.44.8#24"
-  sense: master
-  why: "ἐκ τοῦ οἴκου τοῦ κυρίου σου: Joseph, the steward's master."
-- word: "gen.44.9#17"
-  sense: master
-  why: "παῖδες τῷ κυρίῳ ἡμῶν: the brothers to the steward."
-- word: "gen.44.16#7"
-  sense: master
-  why: "τί ἀντεροῦμεν τῷ κυρίῳ: Judah addresses Joseph."
-- word: "gen.44.16#27"
-  sense: master
-  why: "οἰκέται τῷ κυρίῳ ἡμῶν: Judah addresses Joseph."
-- word: "gen.44.18#7"
-  sense: master
-  why: "Δέομαι, κύριε: Judah addresses Joseph."
-- word: "gen.44.19#1"
-  sense: master
-  why: "κύριε: Judah addresses Joseph."
-- word: "gen.44.20#4"
-  sense: master
-  why: "εἴπαμεν τῷ κυρίῳ: Judah of Joseph."
-- word: "gen.44.22#4"
-  sense: master
-  why: "εἴπαμεν τῷ κυρίῳ: Judah of Joseph."
-- word: "gen.44.24#17"
-  sense: master
-  why: "τὰ ῥήματα τοῦ κυρίου: Judah of Joseph."
-- word: "gen.44.33#11"
-  sense: master
-  why: "οἰκέτης τοῦ κυρίου: Judah of Joseph."
-- word: "gen.45.8#19"
-  sense: master
-  why: "κύριον παντὸς τοῦ οἴκου αὐτοῦ: Joseph, lord of Pharaoh's house."
-- word: "gen.45.9#21"
-  sense: master
-  why: "κύριον πάσης γῆς Αἰγύπτου: Joseph, lord of Egypt."
-- word: "gen.47.18#23"
-  sense: master
-  why: "ἀπὸ τοῦ κυρίου ἡμῶν: the Egyptians address Joseph."
-- word: "gen.47.18#40"
-  sense: master
-  why: "σὲ τὸν κύριον: the Egyptians address Joseph."
-- word: "gen.47.18#47"
-  sense: master
-  why: "ἐναντίον τοῦ κυρίου: the Egyptians address Joseph."
-- word: "gen.47.25#9"
-  sense: master
-  why: "ἐναντίον τοῦ κυρίου ἡμῶν: the Egyptians address Joseph."
-- word: "gen.49.23#8"
-  sense: master
-  why: "κύριοι τοξευμάτων: archers, masters of arrows."
 # Fourth fix round: tag overrides restored after the redundancy pass (they
 # change no English but give the parsing the study page shows).
 - word: "gen.41.37#4"
@@ -3896,9 +3674,6 @@
 - word: "gen.44.5#4"
   before: "[the one]"
   why: "ἐν ᾧ πίνει: the relative has no antecedent, \"[the one] in which\" (was in the pin)."
-- word: "gen.44.5#8"
-  sense: master
-  why: "ὁ κύριός μου is Joseph, the steward's master: \"lord\", not the divine \"Lord\" (was in the pin)."
 - word: "gen.12.8#15"
   english: "his/its"
   why: "τὴν σκηνὴν αὐτοῦ: the nearest agreeing noun, τὸ ὄρος, is not its referent; the open form."

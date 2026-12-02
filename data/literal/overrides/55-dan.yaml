@@ -94,24 +94,15 @@
 - word: "dan.10.14#18"
   after: "[is]"
   why: "ἔτι γὰρ ὥρα εἰς ἡμέρας: verbless; does not read without \"[is]\"."
-- word: "dan.10.16#24"
-  sense: master
-  why: "Κύριε: Daniel addresses the one standing before him (the figure like a man, an angel), not God; courtesy \"lord\" (as 10:17, 19)."
 - word: "dan.10.16#37"
   before: "[there]"
   why: "καὶ οὐκ ἦν ἐπ’ ἐμοὶ ἰσχύς: existential; \"and was not upon me strength\" read as a person."
-- word: "dan.10.17#9"
-  sense: master
-  why: "μετὰ τοῦ κυρίου αὐτοῦ: the servant's lord is the angel addressed in 10:16, not God."
 - word: "dan.10.17#16"
   before: "[there]"
   why: "καὶ οὐκ ἔστιν ἐν ἐμοὶ ἰσχύς: existential, as 10:16."
 - word: "dan.10.18#10"
   sense: make-strong
   why: "κατίσχυσέ με: transitive, \"made me strong\"; \"grew mighty me\" does not read."
-- word: "dan.10.19#25"
-  sense: master
-  why: "ὁ κύριός μου: Daniel to the angel, as 10:16-17."
 - word: "dan.10.19#27"
   sense: because
   why: "ὅτι ἐνίσχυσέν με: the reason he may speak."
@@ -428,7 +419,7 @@
     - ["prays", 53]
     - ["and", 54]
     - ["begs", [55, beg, "δέομαι"]]
-    - ["[the] Lord", 56]
+    - ["[the] lord", 56]
     - ["his", 59]
     - ["God", [57, absorbed], 58]
     - ["three times", 60]
@@ -557,9 +548,6 @@
 - word: "dan.3.9#5"
   english: "the"
   why: "τῷ βασιλεῖ in apposition to the name: its \"to\" is given once, on the name (#4)."
-- word: "dan.3.9#7"
-  sense: master
-  why: "Κύριε βασιλεῦ: said to Nebuchadnezzar, a human lord."
 - word: "dan.3.10#20"
   tag: "N-GSF"
   why: "κιθάρας among the genitives (as 3:5)."
@@ -777,9 +765,6 @@
     - ["out of [the] midst", 37, [38, midst]]
     - ["of the fire", 39, 40]
     - ["went forth.", 34]
-- word: "dan.2.4#9"
-  sense: master
-  why: "Κύριε βασιλεῦ: the Chaldeans address the king, a human lord."
 - word: "dan.2.5#36"
   tag: "A-ASN"
   why: "εἰς τὸ βασιλικόν: neuter, agreeing with its article."
@@ -882,7 +867,7 @@
     - ["Daniel", 17]
     - ["blessed", [18, bless, "εὐλογέω"]]
     - ["the most high", 19, [21, attributive], [22, most-high, "ὕψιστος"]]
-    - ["Lord,", 20]
+    - ["lord,", 20]
     - ["and", 23]
     - ["having cried forth", [24, cry-forth, "ἐκφωνέω"]]
     - ["he said", 25]
@@ -891,7 +876,7 @@
   literal:
     - ["The name", 2, 3]
     - ["of the great", 4, [6, attributive], 7]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["will be", 1]
     - ["blessed", [8, bless, "εὐλογέω"]]
     - ["into", 9]
@@ -1061,7 +1046,7 @@
     - ["and", 36]
     - ["your", 39]
     - ["clan,", [37, absorbed], 38]
-    - ["Lord,", 40]
+    - ["lord,", 40]
     - ["[are]"]
     - ["into", 41]
     - ["disgrace", 42]
@@ -1379,9 +1364,6 @@
 - word: "dan.1.8#21"
   sense: beseech
   why: "ἠξίωσεν τὸν ἀρχιευνοῦχον ἵνα: he asked the chief eunuch, \"besought\", not \"deemed worthy\"."
-- word: "dan.1.10#9"
-  sense: master
-  why: "τὸν κύριόν μου τὸν βασιλέα: the eunuch's human lord, the king."
 - word: "dan.1.10#35"
   tag: "N-APM"
   why: "τοὺς συντρεφομένους ὑμῖν νεανίας: accusative plural with its article, \"young men\", not the nominative singular."
@@ -1500,7 +1482,7 @@
     - ["one", 15]
     - ["from this side.", 16]
 - verse: "dan.12.8"
-  why: "παρ’ αὐτὸν τὸν καιρόν: the intensive in predicate position, \"the season itself\"; \"beside him the season\" made a person of it. Κύριε: Daniel to the man clothed in linen of 12:6-7, a courteous \"lord\" (sense master), not God. τίς ἡ λύσις: \"what [is] the untying\"; the τί rule does not cover feminine τίς of a thing, and \"who\" was wrong. τίνος: \"of whom\"."
+  why: "παρ’ αὐτὸν τὸν καιρόν: the intensive in predicate position, \"the season itself\"; \"beside him the season\" made a person of it. Κύριε: Daniel to the man clothed in linen of 12:6-7, a courteous \"lord\", not God. τίς ἡ λύσις: \"what [is] the untying\"; the τί rule does not cover feminine τίς of a thing, and \"who\" was wrong. τίνος: \"of whom\"."
   literal:
     - ["And", 1]
     - ["I", 2]
@@ -1512,7 +1494,7 @@
     - ["itself,", [8, intensive]]
     - ["and", 11]
     - ["I said,", 12]
-    - ["lord,", [13, master]]
+    - ["Lord,", [13, lord]]
     - ["what", 14]
     - ["[is]"]
     - ["the untying", 15, [16, untying, "λύσις"]]
@@ -2066,7 +2048,7 @@
     - ["his", 10]
     - ["mouth", [8, absorbed], 9]
     - ["was acknowledging", [11, acknowledge, "ἐξομολογέω"]]
-    - ["the Lord", 12, 13]
+    - ["the lord", 12, 13]
     - ["together with", 14]
     - ["his", 17]
     - ["companions", [15, absorbed], [16, companion, "συνέταιρος"]]

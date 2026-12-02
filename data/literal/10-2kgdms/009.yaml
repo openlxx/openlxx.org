@@ -246,7 +246,7 @@
     - ["I have given", 23]
     - ["to the son", 24, 25]
     - ["of your", 28]
-    - ["lord.", [26, absorbed], [27, master]]
+    - ["lord.", [26, absorbed], [27, lord]]
 
 - verse: 10
   status: draft
@@ -266,7 +266,7 @@
     - ["you will carry in", [16, carry-in, "εἰσφέρω"]]
     - ["to the son", 17, 18]
     - ["of your", 21]
-    - ["lord", [19, absorbed], [20, master]]
+    - ["lord", [19, absorbed], 20]
     - ["breads", 22]
     - ["and", 23]
     - ["he/she/it will eat", [24, eat, "ἐσθίω"]]
@@ -275,7 +275,7 @@
     - ["Memphibosthe", [27, name, "Μεμφιβόσθε"]]
     - ["son", 28]
     - ["of your", 31]
-    - ["lord", [29, absorbed], [30, master]]
+    - ["lord", [29, absorbed], 30]
     - ["will eat", 32]
     - ["through", 33]
     - ["all", 34]
@@ -306,7 +306,7 @@
     - ["all", 8]
     - ["as many as", 9]
     - ["my", 13]
-    - ["lord", [11, absorbed], [12, master]]
+    - ["lord", [11, absorbed], 12]
     - ["the king", 14, 15]
     - ["has commanded", 10]
     - ["his", 18]

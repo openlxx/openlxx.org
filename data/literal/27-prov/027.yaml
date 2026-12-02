@@ -279,7 +279,7 @@
     - ["but", 9]
     - ["who", 8]
     - ["guards", [10, guard, "φυλάσσω"]]
-    - ["the lord", 11, [13, master]]
+    - ["the lord", 11, 13]
     - ["of himself/itself", 12]
     - ["will be honored.", [14, honor, "τιμάω"]]
 
@@ -315,7 +315,7 @@
   status: draft
   literal:
     - ["Abomination", 1]
-    - ["to [the] Lord", 2]
+    - ["to [the] lord", 2]
     - ["[is]"]
     - ["[one]"]
     - ["supporting", 3]

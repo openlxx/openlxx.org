@@ -17,7 +17,7 @@
   status: draft
   literal:
     - ["You were pleased,", 1]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["your", 5]
     - ["land,", [3, absorbed], [4, land]]
     - ["you turned back", [6, turn-back, "ἀποστρέφω"]]
@@ -99,13 +99,13 @@
   literal:
     - ["Show", 1]
     - ["to us,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["your", 6]
     - ["mercy,", [4, absorbed], 5]
     - ["and", 7]
     - ["your", 10]
     - ["salvation,", [8, absorbed], [9, salvation, "σωτήριον"]]
-    - ["Lord,", 11]
+    - ["lord,", 11]
     - ["may you give", [12, give, "δίδωμι"]]
     - ["to us.", 13]
 
@@ -114,7 +114,7 @@
   literal:
     - ["I will hear", [1, hear, "ἀκούω"]]
     - ["what", 2]
-    - ["the Lord God", 6, 7, 8]
+    - ["the lord God", 6, 7, 8]
     - ["will speak", 3]
     - ["in", 4]
     - ["me,", 5]
@@ -179,7 +179,7 @@
   literal:
     - ["For", 2]
     - ["also", [1, also]]
-    - ["the Lord", 3, 4]
+    - ["the lord", 3, 4]
     - ["will give", 5]
     - ["kindliness,", 6]
     - ["and", 7]

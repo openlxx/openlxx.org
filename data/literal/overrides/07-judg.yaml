@@ -169,7 +169,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said,", 2]
     - ["Ioudas", 4]
     - ["will go up,", 5]
@@ -243,7 +243,7 @@
     - ["Baithel,", [10, name, "Βαιθήλ"]]
     - ["and", 11]
     - ["[the]"]
-    - ["Lord", 12]
+    - ["lord", 12]
     - ["was", 13]
     - ["with", 14]
     - ["them.", 15]
@@ -252,7 +252,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["became angry", 2]
     - ["with fury", [3, fury, "θυμός"]]
     - ["in", 5]
@@ -369,9 +369,6 @@
 - word: "judg.4.17#21"
   english: "king"
   why: "ἀνὰ μέσον Ἰαβεὶν βασιλέως Ἁσώρ: βασιλέως is in apposition to the name, which already has \"between\"; not \"of king\"."
-- word: "judg.4.18#11"
-  sense: master
-  why: "κύριέ μου: Jael to Sisera, a man."
 - word: "judg.4.18#21"
   english: "her/it"
   why: "πρὸς αὐτήν, Jael, named only by an indeclinable name: the rules gave \"it\"; the open form."
@@ -422,7 +419,7 @@
     - ["to", [15, to]]
     - ["him,", 16]
     - ["Did", 18]
-    - ["the Lord God", 19, 20, 21]
+    - ["the lord God", 19, 20, 21]
     - ["of Israel", 22]
     - ["not", [17, not]]
     - ["command", {cont: 18}]
@@ -529,7 +526,7 @@
     - ["and", 21]
     - ["behold", [22, behold]]
     - ["their", 25]
-    - ["lord", [23, absorbed], [24, master]]
+    - ["lord", [23, absorbed], [24, lord]]
     - ["having fallen", [26, fall, "πίπτω"]]
     - ["upon", 27]
     - ["the earth", 28, 29]
@@ -591,9 +588,6 @@
 - word: "judg.6.8#11"
   subject: "he/she/it"
   why: "καὶ εἶπεν αὐτοῖς: the prophet speaks; with no pronoun it read as the Lord speaking (kai-joined-after-another-person)."
-- word: "judg.6.15#8"
-  sense: master
-  why: "κύριέ μου, Gideon to the angel he takes for a man: a courteous \"my lord\"."
 - word: "judg.6.17#8"
   tag: "V-2AAI-1S"
   why: "Εἰ δὲ εὗρον ἔλεος ἐν ὀφθαλμοῖς σου, Gideon speaking: \"I found\"."
@@ -733,9 +727,6 @@
 - word: "judg.8.22#2"
   tag: "V-2AAI-3P"
   why: "εἶπον ἀνὴρ Ἰσραήλ: the men of Israel speak, third plural."
-- word: "judg.8.22#7"
-  sense: master
-  why: "Κύριε said to Gideon, a man."
 - word: "judg.8.24#17"
   english: "his/its"
   why: "ἀνὴρ ἐνώτιον ἐκ σκύλων αὐτοῦ: the man's spoils, not the earring's; the open form."
@@ -763,7 +754,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["Gedeon,", 5]
@@ -830,7 +821,7 @@
     - ["this", 5]
     - ["in", 6]
     - ["[the]"]
-    - ["Lord's", 9]
+    - ["lord's", 9]
     - ["giving", [7, infinitive], 8]
     - ["Zebee", [10, unrendered], [11, name, "Ζέβεε"]]
     - ["and", 12]
@@ -1150,7 +1141,7 @@
     - ["encampment,", 18]
     - ["and", 19]
     - ["you will say,", [20, say, "λέγω"]]
-    - ["To the Lord", 21, 22]
+    - ["To the lord", 21, 22]
     - ["and", 23]
     - ["to Gedeon.", [24, unrendered], 25]
 - word: "judg.11.1#5"
@@ -1271,7 +1262,7 @@
     - ["Iephthae,", 7]
     - ["Let", 9]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["be", {cont: 9}]
     - ["hearing", 10]
     - ["between", 11, 12]
@@ -1352,7 +1343,7 @@
     - ["mouth", [8, absorbed], 9]
     - ["to", [11, to]]
     - ["[the]"]
-    - ["Lord;", 12]
+    - ["lord;", 12]
     - ["make", 13]
     - ["to me", 14]
     - ["which", 15]
@@ -1363,7 +1354,7 @@
     - ["mouth,", 19]
     - ["in", 21]
     - ["[the]"]
-    - ["Lord's", 25]
+    - ["lord's", 25]
     - ["making", [22, infinitive], 23]
     - ["to you", 24]
     - ["vengeance", 26]
@@ -1542,7 +1533,7 @@
     - ["said", 2]
     - ["to him,", 3]
     - ["If", 7]
-    - ["the Lord", 9, 10]
+    - ["the lord", 9, 10]
     - ["was wanting", 8]
     - ["to put to death", 11]
     - ["us,", 12]
@@ -1683,12 +1674,6 @@
     - ["and", 28]
     - ["the two", 30, 31]
     - ["ate.", 29]
-- word: "judg.19.11#16"
-  sense: master
-  why: "τὸν κύριον αὐτοῦ: the young man's master, the Levite."
-- word: "judg.19.12#6"
-  sense: master
-  why: "ὁ κύριος αὐτοῦ: the young man's master, the Levite."
 - word: "judg.19.12#16"
   subject: ""
   before: "[there]"
@@ -1699,12 +1684,6 @@
 - word: "judg.19.20#13"
   before: "[is]"
   why: "πᾶν ὑστέρημά σου ἐπ’ ἐμέ: verbless clause."
-- word: "judg.19.22#26"
-  sense: master
-  why: "τὸν κύριον τοῦ οἴκου: the old man, master of the house."
-- word: "judg.19.23#8"
-  sense: master
-  why: "ὁ κύριος τοῦ οἴκου: the old man, master of the house."
 - word: "judg.19.25#36"
   english: "her/it"
   why: "ἐξαπέστειλαν αὐτήν: the concubine; the nearest feminine is νύκτα, which gave \"it\"; the open form."
@@ -1794,7 +1773,7 @@
     - ["of Beniamin?", 26]
     - ["And", 27]
     - ["[the]"]
-    - ["Lord", 29]
+    - ["lord", 29]
     - ["said,", 28]
     - ["Ioudas", 30]
     - ["in", 31]
@@ -2316,7 +2295,7 @@
     - ["meeting;", [12, meeting, "συνάντησις"]]
     - ["and", 14]
     - ["spirit", 18]
-    - ["of [the] Lord", 19]
+    - ["of [the] lord", 19]
     - ["jumped", 15]
     - ["upon", 16]
     - ["him,", 17]

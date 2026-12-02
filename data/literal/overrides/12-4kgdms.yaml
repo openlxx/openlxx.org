@@ -68,15 +68,9 @@
 - word: "4kgdms.19.3#13"
   after: "[is]"
   why: "Ἡμέρα θλίψεως ... ἡ ἡμέρα αὕτη is verbless: \"Day of affliction ... [is] this day\"."
-- word: "4kgdms.19.4#18"
-  sense: master
-  why: "βασιλεὺς Ἀσσυρίων ὁ κύριος αὐτοῦ: the king of Assyria, Rabshakeh's human lord."
 - word: "4kgdms.19.4#38"
   lemma: "λεῖμμα"
   why: "περὶ τοῦ λήμματος τοῦ εὑρισκομένου: Swete's λήμματος is λεῖμμα (η for ει), the remnant being found; not λῆμμα \"burden\": the prayer is for what is left, as 19:30-31 τὸ ὑπολειφθέν and κατάλειμμα."
-- word: "4kgdms.19.6#9"
-  sense: master
-  why: "πρὸς τὸν κύριον ὑμῶν: Hezekiah, the servants' human lord."
 - word: "4kgdms.19.7#15"
   english: "his/its"
   why: "εἰς τὴν γῆν αὐτοῦ: the king's land; the rule took the nearest noun πνεῦμα (\"its\"), so the open form."
@@ -216,7 +210,7 @@
     - ["will not be reserved", 25, [26, reserve, "ὑπολείπω"]]
     - ["which", 28]
     - ["[the]"]
-    - ["Lord", 30]
+    - ["lord", 30]
     - ["said;", 29]
 - word: "4kgdms.20.18#13"
   subject: "they"
@@ -257,7 +251,7 @@
     - ["not", 1]
     - ["so;", 2]
     - ["these", 3]
-    - ["the Lord God", 5, 6, 7]
+    - ["the lord God", 5, 6, 7]
     - ["of Israel", 8]
     - ["says,", 4]
     - ["Behold", [9, behold]]
@@ -471,19 +465,12 @@
   before: "[are]"
   why: "οὐχὶ ταῦτα γεγραμμένα ...; verbless question."
 # 4kgdms 5-8
-- word: "4kgdms.5.1#13"
-  sense: master
-  why: "τοῦ κυρίου αὐτοῦ: Naaman's lord, the king of Syria."
 - word: "4kgdms.5.1#20"
   english: "him/it"
   why: "ἐν αὐτῷ: the man Naaman is meant, not προσώπῳ, the nearest noun; the open form."
 - word: "4kgdms.5.3#9"
-  sense: master
   after: "[were]"
   why: "ὁ κύριός μου: the girl's master Naaman. Ὄφελον ὁ κύριός μου ἐνώπιον τοῦ προφήτου: a verbless wish, \"Would that my lord in sight of the prophet\" does not read."
-- word: "4kgdms.5.4#6"
-  sense: master
-  why: "τῷ κυρίῳ ἑαυτῆς: a human lord (her master)."
 - word: "4kgdms.5.7#17"
   after: "[am]"
   why: "Ὁ θεὸς ἐγώ ...; is verbless: \"God I [am] to put to death\"."
@@ -514,57 +501,36 @@
 - word: "4kgdms.5.18#5"
   sense: be-gracious
   why: "ἱλάσεται Κύριος τῷ δούλῳ σου: the Lord pardons the servant; \"propitiate\" reversed it."
-- word: "4kgdms.5.18#14"
-  sense: master
-  why: "τὸν κύριόν μου: Naaman's lord, the king, who worships in the house of Rimmon."
 - word: "4kgdms.5.18#41"
   sense: be-gracious
   why: "As #5: the Lord pardons."
-- word: "4kgdms.5.20#10"
-  sense: master
-  why: "ὁ κύριός μου: Gehazi's master Elisha."
 - word: "4kgdms.5.21#21"
   english: "his/its"
   why: "εἰς ἀπαντὴν αὐτοῦ: Gehazi's, not the chariot's (the nearest noun); the open form."
-- word: "4kgdms.5.22#5"
-  sense: master
-  why: "ὁ κύριός μου: Gehazi's master Elisha."
 - word: "4kgdms.5.23#21"
   english: "his/its"
   why: "δύο παιδάρια αὐτοῦ: Naaman's lads; the nearest noun is a thing (στολάς); the open form."
 - word: "4kgdms.5.23#25"
   english: "him/it"
   why: "ἔμπροσθεν αὐτοῦ: before Gehazi, not a thing; the open form."
-- word: "4kgdms.5.25#8"
-  sense: master
-  why: "τὸν κύριον αὐτοῦ: Gehazi's master Elisha."
 - word: "4kgdms.5.26#6"
   sense: not
   why: "Οὐχὶ ἡ καρδία μου ἐπορεύθη ...; a question expecting yes; the οὐ-question rule does not reach past the subject (rule fault), and \"No\" read as an answer."
 - word: "4kgdms.6.1#19"
   before: "[is]"
   why: "ὁ τόπος ... στενὸς ἀφ’ ἡμῶν: verbless, \"the place ... [is] narrow\"."
-- word: "4kgdms.6.5#18"
-  sense: master
-  why: "Ὤ, κύριε: the prophet's son to Elisha, a human lord."
 - word: "4kgdms.6.8#4"
   subject: ""
   why: "βασιλεὺς Συρίας ἦν πολεμῶν: the king is the subject of a periphrastic imperfect; \"he was king of Syria battling\" made him a predicate."
 - word: "4kgdms.6.11#12"
   subject: "he/she/it"
   why: "ἡ ψυχή ... ἐξεκινήθη, καὶ ἐκάλεσεν: the king calls, not his soul."
-- word: "4kgdms.6.12#8"
-  sense: master
-  why: "κύριέ μου βασιλεῦ: the servant to the king."
 - word: "4kgdms.6.13#6"
   after: "[is]"
   why: "ἴδετε ποῦ οὗτος: verbless, \"see where this [is]\"."
 - word: "4kgdms.6.15#24"
   english: "him/it"
   why: "πρὸς αὐτόν: to Elisha's minister's master, not the horse (the nearest noun); the open form."
-- word: "4kgdms.6.15#26"
-  sense: master
-  why: "Ὤ, κύριε: the lad to Elisha."
 - word: "4kgdms.6.16#7"
   after: "[are]"
   why: "ὅτι πλείους οἱ μεθ’ ἡμῶν: verbless, \"more [are] with us\"."
@@ -577,15 +543,6 @@
 - word: "4kgdms.6.20#24"
   tag: "V-2AAI-3P"
   why: "καὶ εἶδον: the Syrians whose eyes were opened, not \"I\"."
-- word: "4kgdms.6.22#31"
-  sense: master
-  why: "τὸν κύριον αὐτῶν: the Syrians' lord, their king."
-- word: "4kgdms.6.23#15"
-  sense: master
-  why: "τὸν κύριον αὐτῶν: the Syrians' lord, their king."
-- word: "4kgdms.6.26#17"
-  sense: master
-  why: "κύριε βασιλεῦ: the woman to the king."
 - verse: "4kgdms.6.27"
   why: "Μή σε σώσαι Κύριος: an optative wish negated by μή with an object pronoun before the verb, \"May [the] Lord not save you\"; the rules gave \"Not you may [the] Lord save\" (the wish rule does not reach past μή + pronoun: rule fault). μὴ ἀπὸ ἅλωνος ἦ ἀπὸ ληνοῦ; is a verbless μή question, μή unrendered. The transcription's ἦ is read as ἤ \"or\", two places as alternatives; ἦ \"verily\" makes no sense here (scan not rechecked)."
   literal:
@@ -594,7 +551,7 @@
     - ["to her,", 3]
     - ["May", 6]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["not", 4]
     - ["save", {cont: 6}]
     - ["you;", 5]
@@ -616,9 +573,6 @@
   sense: not
   before: "[Is]"
   why: "οὐχὶ φωνὴ τῶν ποδῶν ...; a verbless question expecting yes; \"no voice\" reversed it."
-- word: "4kgdms.6.32#63"
-  sense: master
-  why: "τοῦ κυρίου αὐτοῦ: the messenger's lord, the king."
 - word: "4kgdms.6.33#8"
   sense: messenger
   why: "ἄγγελος: the king's messenger of 6:32."
@@ -664,9 +618,6 @@
 - word: "4kgdms.8.5#16"
   subject: ""
   why: "ἧς ἐζωπύρησεν τὸν υἱὸν αὐτῆς Ἐλεισαῖε: Elisha is the subject after the verb; \"she quickened\" made the woman revive her own son."
-- word: "4kgdms.8.5#37"
-  sense: master
-  why: "Κύριε βασιλεῦ: Gehazi to the king."
 - word: "4kgdms.8.5#39"
   after: "[is]"
   why: "αὕτη ἡ γυνὴ καὶ οὗτος ὁ υἱὸς αὐτῆς: verbless, \"this [is] the woman\"."
@@ -685,12 +636,6 @@
   tag: "ADV"
   english: "of night"
   why: "νυκτός, the genitive of time with ἔστη: the subject move took it as the king's genitive, \"the king of night\"; tagged as an adverb so it stays with the verb."
-- word: "4kgdms.8.12#7"
-  sense: master
-  why: "ὁ κύριός μου: Hazael of Elisha."
-- word: "4kgdms.8.14#9"
-  sense: master
-  why: "τὸν κύριον αὐτοῦ: Hazael's lord, Ben-hadad."
 - word: "4kgdms.8.15#6"
   subject: "he/she/it"
   why: "καὶ ἐγένετο ... καὶ ἔλαβεν: after the impersonal ἐγένετο the verb read as \"it took\"."
@@ -775,7 +720,7 @@
     - ["it came to be", 2]
     - ["in", 3]
     - ["[the]"]
-    - ["Lord's", 6]
+    - ["lord's", 6]
     - ["leading up", [4, infinitive], [5, lead-up, "ἀνάγω"]]
     - ["Eleiou", [7, unrendered], [8, name, "Ἠλειού"]]
     - ["in", 9]
@@ -790,12 +735,6 @@
     - ["went", 16]
     - ["out of", 20]
     - ["Iericho.", 21]
-- word: "4kgdms.2.3#23"
-  sense: master
-  why: "τὸν κύριόν σου: Elijah, Elisha's master."
-- word: "4kgdms.2.5#23"
-  sense: master
-  why: "τὸν κύριόν σου: Elijah, Elisha's master."
 - word: "4kgdms.2.9#16"
   sense: prin-phrase
   why: "πρὶν ἢ ἀναλημφθῆναι: πρὶν ἤ is one conjunction, \"before\"; not \"before or\"."
@@ -825,11 +764,11 @@
     - ["indeed", 16]
     - ["let them seek", [17, seek, "ζητέω"]]
     - ["your", 20]
-    - ["lord,", [18, absorbed], [19, master]]
+    - ["lord,", [18, absorbed], [19, lord]]
     - ["lest", [21, lest]]
     - ["ever", 22]
     - ["spirit", 25]
-    - ["of [the] Lord", 26]
+    - ["of [the] lord", 26]
     - ["found", 23]
     - ["him", 24]
     - ["and", 27]
@@ -853,9 +792,6 @@
   lemma: "ὅς"
   tag: "R-GSN"
   why: "ἕως οὗ: \"until which\", as josh.4.10#15; not the adverb \"where\"."
-- word: "4kgdms.2.19#17"
-  sense: master
-  why: "καθὼς ὁ κύριος βλέπει: the men of the city to Elisha, \"as the lord sees\", a courteous address to a man."
 - word: "4kgdms.2.20#15"
   english: "him/it"
   why: "ἔλαβον πρὸς αὐτόν: to Elisha, not the jar, the nearest noun; the open form."
@@ -1037,9 +973,6 @@
 - word: "4kgdms.4.15#5"
   subject: "he/she/it"
   why: "καὶ ἔστη: she stands, not the caller; the open pronoun."
-- word: "4kgdms.4.16#21"
-  sense: master
-  why: "κύριε μου: the Shunammite to Elisha, a man."
 - word: "4kgdms.4.17#21"
   english: "her/it"
   why: "πρὸς αὐτήν: the woman, not the hour, the nearest noun; the open form."
@@ -1076,7 +1009,7 @@
     - ["son", 6]
     - ["from", [7, from]]
     - ["my", 10]
-    - ["lord?", [8, absorbed], [9, master]]
+    - ["lord?", [8, absorbed], [9, lord]]
     - ["That", 11]
     - ["I did not say,", 12, 13]
     - ["You will not lead astray", 14, [15, lead-astray, "πλανάω"]]
@@ -1198,7 +1131,7 @@
     - ["in", 11]
     - ["the entrance", 12, [13, entrance, "εἴσοδος"]]
     - ["of house", 14]
-    - ["of [the] Lord", 15]
+    - ["of [the] lord", 15]
     - ["into", 16]
     - ["the treasury", 17, 18]
     - ["of Nathan", [19, name, "Ναθάν"]]
@@ -1256,11 +1189,11 @@
     - ["covenant", 10]
     - ["in sight of", 11]
     - ["[the]"]
-    - ["Lord,", 12]
+    - ["lord,", 12]
     - ["of going", [13, infinitive], 14]
     - ["behind", 15]
     - ["[the]"]
-    - ["Lord,", 16]
+    - ["lord,", 16]
     - ["of guarding", [17, infinitive], 18]
     - ["his", 21]
     - ["commandments", [19, absorbed], 20]
@@ -1319,7 +1252,7 @@
     - ["it", 28]
     - ["according to", 29]
     - ["the utterance", 30, 31]
-    - ["of [the] Lord", 32]
+    - ["of [the] lord", 32]
     - ["which", 33]
     - ["the human", 35, 36]
     - ["of God", [37, unrendered], 38]
@@ -1614,12 +1547,6 @@
 - word: "4kgdms.18.21#29"
   english: "her/it"
   why: "τρήσει αὐτήν: the hand, or the staff; open form."
-- word: "4kgdms.18.23#6"
-  sense: master
-  why: "τῷ κυρίῳ μου βασιλεῖ Ἀσσυρίων: Rabshakeh's lord, the king of Assyria (kyrios-check)."
-- word: "4kgdms.18.24#11"
-  sense: master
-  why: "τῶν δούλων τοῦ κυρίου μου: the king of Assyria (kyrios-check)."
 - word: "4kgdms.18.31#2"
   tag: "V-PAM-2P"
   why: "μὴ ἀκούετε Ἑζεκίου: a prohibition, \"do not hear\", not the statement \"you do not hear\"."
@@ -1670,7 +1597,7 @@
     - ["so", 9]
     - ["against", [10, against]]
     - ["[the]"]
-    - ["Lord", 11]
+    - ["lord", 11]
     - ["their", 13]
     - ["God;", 12]
     - ["and", 14]
@@ -1693,7 +1620,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["was angered", 2]
     - ["exceedingly", 4]
     - ["in", 5]
@@ -1721,7 +1648,7 @@
     - ["me,", 5]
     - ["Upon", 6]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["God", 8]
     - ["we have relied;", [9, rely]]
     - ["no", 10]
@@ -1753,14 +1680,14 @@
     - ["did we go up", [3, question], [6, go-up, "ἀναβαίνω"]]
     - ["without", 4]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["upon", 7]
     - ["this", 10]
     - ["place", [8, absorbed], 9]
     - ["to ravage", [11, infinitive], 12]
     - ["it?", 13]
     - ["[The]"]
-    - ["Lord", 14]
+    - ["lord", 14]
     - ["said", 15]
     - ["to", [16, to]]
     - ["me,", 17]
@@ -1772,7 +1699,7 @@
     - ["ravage", [24, ravage, "διαφθείρω"]]
     - ["it.", 25]
 - verse: "4kgdms.18.27"
-  why: "Μὴ ... ἀπέστειλέν με ὁ κύριός μου ...;: the subject ὁ κύριός μου (the king of Assyria) stands after the object; the rules gave \"Did he/she/it send ... me my Lord\", an extra subject. Both κύριος are human lords (sense master): Hezekiah and the king of Assyria."
+  why: "Μὴ ... ἀπέστειλέν με ὁ κύριός μου ...;: the subject ὁ κύριός μου (the king of Assyria) stands after the object; the rules gave \"Did he/she/it send ... me my lord\", an extra subject. Both κύριος are human lords: Hezekiah and the king of Assyria."
   literal:
     - ["And", 1]
     - ["Rhapsakes", [5, name, "Ῥαψάκης"]]
@@ -1781,12 +1708,12 @@
     - ["them,", 4]
     - ["Did", [6, question]]
     - ["my", 18]
-    - ["lord", [16, absorbed], [17, master]]
+    - ["lord", [16, absorbed], [17, lord]]
     - ["send", 14]
     - ["me", 15]
     - ["upon", 7]
     - ["your", 10]
-    - ["lord", [8, absorbed], [9, master]]
+    - ["lord", [8, absorbed], [9, lord]]
     - ["and", 11]
     - ["to", [12, to]]
     - ["you", 13]
@@ -1829,16 +1756,10 @@
 - word: "4kgdms.9.5#22"
   english: "whom"
   why: "Πρὸς τίνα: the accusative after πρός, \"To whom\"."
-- word: "4kgdms.9.7#7"
-  sense: master
-  why: "Ἀχαὰβ τοῦ κυρίου σου: Ahab, Jehu's human lord."
 - word: "4kgdms.9.7#13"
   lemma: "ἐκδικέω"
   tag: "V-FAI-2S"
   why: "καὶ ἐκδικήσεις τὰ αἵματα: the future verb beside ἐξολεθρεύσεις, \"you will avenge\", not the noun \"vengeances\"."
-- word: "4kgdms.9.11#8"
-  sense: master
-  why: "τοὺς παῖδας τοῦ κυρίου αὐτοῦ: Jehu's human lord, the king."
 - word: "4kgdms.9.11#11"
   tag: "V-2AAI-3P"
   why: "καὶ εἶπον αὐτῷ: the servants speak to Jehu, third plural, not \"I said\"."
@@ -1901,7 +1822,7 @@
     - ["him,", 17]
     - ["according to", 18]
     - ["the utterance", 19, 20]
-    - ["of [the] Lord", 21]
+    - ["of [the] lord", 21]
     - ["which", 22]
     - ["he/she/it spoke", 23]
     - ["to", [24, to]]
@@ -2011,9 +1932,6 @@
 - word: "4kgdms.9.37#5"
   english: "of Iezabel"
   why: "τὸ θνησιμαῖον Ἰεζάβελ: the carrion of Jezebel, her genitive; the adjective as noun did not give the name its \"of\"."
-- word: "4kgdms.9.31#15"
-  sense: master
-  why: "ὁ φονευτὴς τοῦ κυρίου αὐτοῦ: Zimri's human lord, King Elah."
 - word: "4kgdms.9.32#11"
   english: "her/it"
   why: "εἶδεν αὐτήν: Jezebel (9:30); the rule took the nearest noun θυρίδα (\"it\"), so the open form."
@@ -2029,18 +1947,9 @@
 - word: "4kgdms.10.1#5"
   after: "[were]"
   why: "Καὶ τῷ Ἀχαὰβ ἑβδομήκοντα υἱοί is verbless."
-- word: "4kgdms.10.2#17"
-  sense: master
-  why: "οἱ υἱοὶ τοῦ κυρίου ὑμῶν: the sons of Ahab, the rulers' human lord."
-- word: "4kgdms.10.3#12"
-  sense: master
-  why: "As 10:2: Ahab's sons."
 - word: "4kgdms.10.3#24"
   tag: "V-PAM-2P"
   why: "καὶ πολεμεῖτε: a command, \"and battle\", beside the futures of instruction; not a statement."
-- word: "4kgdms.10.3#29"
-  sense: master
-  why: "τοῦ οἴκου τοῦ κυρίου ὑμῶν: Ahab's house."
 - word: "4kgdms.10.5#23"
   after: "[are]"
   why: "Παῖδές σου ἡμεῖς is verbless."
@@ -2050,9 +1959,6 @@
 - word: "4kgdms.10.6#10"
   after: "[are]"
   why: "Εἰ ἐμοὶ ὑμεῖς is verbless: \"If to me you [are]\"."
-- word: "4kgdms.10.6#24"
-  sense: master
-  why: "τῶν υἱῶν τοῦ κυρίου ὑμῶν: Ahab's sons."
 - word: "4kgdms.10.8#4"
   sense: messenger
   why: "ὁ ἄγγελος: the man who brings the heads, a human messenger."
@@ -2062,9 +1968,6 @@
 - word: "4kgdms.10.9#15"
   after: "[are]"
   why: "Δίκαιοι ὑμεῖς is verbless."
-- word: "4kgdms.10.9#22"
-  sense: master
-  why: "ἐπὶ τὸν κύριόν μου: Joram, Jehu's human lord."
 - word: "4kgdms.10.10#13"
   lemma: "ὅς"
   tag: "R-GSN"

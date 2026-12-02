@@ -52,7 +52,7 @@
   literal:
     - ["For", 2]
     - ["shafts", 1]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["in", 4]
     - ["my", 7]
     - ["body", [5, absorbed], 6]
@@ -143,14 +143,14 @@
     - ["my", 12]
     - ["hope", [10, absorbed], 11]
     - ["may", 13]
-    - ["the Lord", 14, 15]
+    - ["the lord", 14, 15]
     - ["give.", {cont: 13}]
 
 - verse: 9
   status: draft
   literal:
     - ["Let", [4, wound, "τιτρώσκω"]]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["having begun", [1, begin]]
     - ["wound", {cont: 4}]
     - ["me,", 5]
@@ -240,7 +240,7 @@
     - ["me,", 2]
     - ["but", 5]
     - ["visitation", [4, visitation, "ἐπισκοπή"]]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["overlooked", [7, overlook, "ὑπεροράω"]]
     - ["me.", 8]
 

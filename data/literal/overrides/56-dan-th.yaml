@@ -89,14 +89,11 @@
 - word: "dan-th.10.14#17"
   after: "[is]"
   why: "ἔτι ἡ ὅρασις εἰς ἡμέρας: verbless, as OG 10:14."
-- word: "dan-th.10.16#25"
-  sense: master
-  why: "Κύριε: Daniel to the one standing before him (an angel), not God, as OG 10:16."
 - word: "dan-th.10.16#38"
   tag: "V-2AAI-1S"
   why: "οὐκ ἔσχον ἰσχύν: Daniel speaking (ἐν ἐμοί), first singular, \"I did not have strength\"."
 - verse: "dan-th.10.17"
-  why: "κύριε and τοῦ κυρίου μου τούτου: Daniel to the angel, sense master (as OG); τούτου agrees with κυρίου, \"this my lord\", not \"of this\". καὶ ἐγὼ ἀπὸ τοῦ νῦν οὐ στήσεται ἐν ἐμοὶ ἰσχύς: ἰσχύς is the subject of στήσεται and ἐγώ hangs; \"I ... will not stand\" was a wrong actor. Rule fault: a subject after a prepositional phrase with a pronoun was not moved."
+  why: "κύριε and τοῦ κυρίου μου τούτου: Daniel to the angel (as OG); τούτου agrees with κυρίου, \"this my lord\", not \"of this\". καὶ ἐγὼ ἀπὸ τοῦ νῦν οὐ στήσεται ἐν ἐμοὶ ἰσχύς: ἰσχύς is the subject of στήσεται and ἐγώ hangs; \"I ... will not stand\" was a wrong actor. Rule fault: a subject after a prepositional phrase with a pronoun was not moved."
   literal:
     - ["And", 1]
     - ["how", 2]
@@ -104,12 +101,12 @@
     - ["your", 6]
     - ["servant", [4, absorbed], 5]
     - ["be able,", {cont: 3}]
-    - ["lord,", [7, master]]
+    - ["lord,", [7, lord]]
     - ["to speak", 8]
     - ["with", 9]
     - ["this", 13]
     - ["my", 12]
-    - ["lord?", [10, absorbed], [11, master]]
+    - ["lord?", [10, absorbed], [11, lord]]
     - ["And", 14]
     - ["I,", 15]
     - ["from", 16]
@@ -123,9 +120,6 @@
     - ["was not reserved", 26, [27, reserve, "ὑπολείπω"]]
     - ["in", 28]
     - ["me.", 29]
-- word: "dan-th.10.19#25"
-  sense: master
-  why: "ὁ κύριός μου: Daniel to the angel, as OG 10:19."
 - word: "dan-th.10.19#27"
   sense: because
   why: "ὅτι ἐνίσχυσάς με: the reason, as OG."
@@ -865,9 +859,6 @@
 - word: "dan-th.4.19#7"
   subject: ""
   why: "Δανιήλ is the subject of ἀπενεώθη; the added pronoun doubled it."
-- word: "dan-th.4.19#22"
-  sense: master
-  why: "Κύριε: Daniel addressing the king, a human lord."
 - word: "dan-th.4.20#12"
   sense: reach
   why: "οὗ τὸ ὕψος ἔφθανεν εἰς τὸν οὐρανόν: reached, as 4:11."
@@ -1068,7 +1059,7 @@
     - ["that", 15]
     - ["the most high", 18, 19]
     - ["is", 17]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["of the kingdom", 20, 21]
     - ["of the humans,", 22, 23]
     - ["and", 24]
@@ -1084,7 +1075,7 @@
     - ["upon", 34]
     - ["it.", 35]
 - verse: "dan-th.4.24"
-  why: "καὶ σύγκριμα Ὑψίστου ἐστίν: Swete's capital Ὑψίστου is the title, not the start of speech (the rules gave \"Of most high he/she/it is\" as a quotation); σύγκριμα here the decree of the Most High, \"verdict\" (as 4:17); ἔφθασεν \"reached\" (sense reach); τὸν κύριόν μου τὸν βασιλέα, Daniel's \"my lord the king\", a human lord (sense master). A verbless opening needs \"[is]\"."
+  why: "καὶ σύγκριμα Ὑψίστου ἐστίν: Swete's capital Ὑψίστου is the title, not the start of speech (the rules gave \"Of most high he/she/it is\" as a quotation); σύγκριμα here the decree of the Most High, \"verdict\" (as 4:17); ἔφθασεν \"reached\" (sense reach); τὸν κύριόν μου τὸν βασιλέα, Daniel's \"my lord the king\", a human lord. A verbless opening needs \"[is]\"."
   literal:
     - ["this", 1]
     - ["[is]"]
@@ -1099,7 +1090,7 @@
     - ["reached", [11, reach, "φθάνω"]]
     - ["upon", 12]
     - ["my", 15]
-    - ["lord", [13, absorbed], [14, master]]
+    - ["lord", [13, absorbed], [14, lord]]
     - ["the king,", 16, 17]
 - word: "dan-th.9.3#10"
   english: "to"
@@ -1454,9 +1445,6 @@
 - word: "dan-th.1.8#25"
   sense: beseech
   why: "ἠξίωσε τὸν ἀρχιευνοῦχον: he asked the chief eunuch, \"besought\", as OG 1:8."
-- word: "dan-th.1.10#10"
-  sense: master
-  why: "τὸν κύριόν μου τὸν βασιλέα: the eunuch's human lord, the king."
 - word: "dan-th.1.11#6"
   english: "whom"
   why: "Ἁμελσάδ, ὃν κατέστησεν: the relative of a man's name, \"whom\"; the comma kept the person rule from reaching it."
@@ -1500,9 +1488,6 @@
 - word: "dan-th.12.7#35"
   after: "[it is]"
   why: "ὅτι εἰς καιρὸν καιρῶν καὶ ἥμισυ καιροῦ: a verbless clause; \"that for season of seasons\" does not read."
-- word: "dan-th.12.8#9"
-  sense: master
-  why: "Κύριε: Daniel addresses the man clothed in baddin (the angelic speaker of 12:6-7), a courteous \"lord\", not God; as Daniel to the angel in 10:16-19."
 - word: "dan-th.12.9#5"
   sense: because
   why: "ὅτι gives the reason Daniel is to go: the words are stopped up and sealed (as OG 12:9)."
@@ -2107,9 +2092,6 @@
 - word: "dan-th.2.37#16"
   subject: ""
   why: "ὁ θεὸς τοῦ οὐρανοῦ ... ἔδωκεν: God is the stated subject."
-- word: "dan-th.2.38#23"
-  sense: master
-  why: "κατέστησεν κύριον πάντων: the king made lord of all, a human lord."
 - word: "dan-th.2.39#4"
   subject: ""
   why: "ἀναστήσεται ἑτέρα βασιλεία: the kingdom is the stated subject; \"she will stand up\" doubled it."

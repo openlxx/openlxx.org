@@ -11,18 +11,6 @@
 - word: "2kgdms.11.3#16"
   sense: uriah
   why: "Οὐρείου is Uriah the Hittite, not Uri of Exodus."
-- word: "2kgdms.11.9#13"
-  sense: master
-  why: "τοῦ κυρίου αὐτοῦ: Uriah's lord, the king David."
-- word: "2kgdms.11.11#17"
-  sense: master
-  why: "ὁ κύριός μου Ἰωάβ: Uriah's commander Joab, a human lord."
-- word: "2kgdms.11.11#24"
-  sense: master
-  why: "οἱ δοῦλοι τοῦ κυρίου μου: Joab's (or David's) servants, a human lord."
-- word: "2kgdms.11.13#27"
-  sense: master
-  why: "τοῦ κυρίου αὐτοῦ: Uriah's lord, the king David."
 - word: "2kgdms.11.14#14"
   sense: uriah
   why: "Οὐρείου is Uriah the Hittite, not Uri of Exodus."
@@ -47,12 +35,6 @@
 - word: "2kgdms.12.4#3"
   sense: passer-by
   why: "ἦλθεν πάροδος: a person came, the ξένος ὁδοιπόρος of the same verse."
-- word: "2kgdms.12.8#7"
-  sense: master
-  why: "τοῦ κυρίου σου: Saul, David's former lord."
-- word: "2kgdms.12.8#13"
-  sense: master
-  why: "τοῦ κυρίου σου: Saul, David's former lord."
 - word: "2kgdms.12.10#21"
   sense: uriah
   why: "Οὐρείου is Uriah the Hittite, not Uri of Exodus."
@@ -263,53 +245,16 @@
     - ["knows", 16]
     - ["if", 17]
     - ["[the]"]
-    - ["Lord", 20]
+    - ["lord", 20]
     - ["will have mercy on", [18, have-mercy, "ἐλεέω"]]
     - ["me,", 19]
     - ["and", 21]
     - ["the lad", 23, 24]
     - ["will live?", 22]
 # 2 Kingdoms 13-14
-- word: "2kgdms.13.32#13"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: Jonadab's lord the king David."
-- word: "2kgdms.13.33#6"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: Jonadab's lord the king David."
-- word: "2kgdms.14.9#12"
-  sense: master
-  why: "κύριέ μου βασιλεῦ: the Tekoite woman to David."
-- word: "2kgdms.14.12#10"
-  sense: master
-  why: "τὸν κύριόν μου βασιλέα: the woman's lord the king David."
-- word: "2kgdms.14.15#9"
-  sense: master
-  why: "τὸν βασιλέα κύριόν μου: the woman's lord the king David."
-- word: "2kgdms.14.17#10"
-  sense: master
-  why: "τοῦ κυρίου μου τοῦ βασιλέως: the king David."
-- word: "2kgdms.14.17#22"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς, likened to an angel of God: the king David."
-- word: "2kgdms.14.18#27"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: the king David."
-- word: "2kgdms.14.19#24"
-  sense: master
-  why: "κύριέ μου βασιλεῦ: the woman to David."
-- word: "2kgdms.14.19#41"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: the king David."
 - word: "2kgdms.14.20#20"
-  sense: master
   after: "[is]"
   why: "ὁ κύριός μου σοφός: the king David, wise as an angel of God; a verbless clause."
-- word: "2kgdms.14.22#30"
-  sense: master
-  why: "κύριέ μου βασιλεῦ: Joab to David."
-- word: "2kgdms.14.22#36"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: Joab's lord the king David."
 - word: "2kgdms.13.1#17"
   after: "[was]"
   why: "ὄνομα αὐτῇ Θημάρ: verbless clause (as Gen 16:1 \"name [was] Hagar\")."
@@ -577,21 +522,9 @@
 - word: "2kgdms.9.9#7"
   tag: "N-ASN"
   why: "τὸ παιδάριον Σαούλ: in apposition to Ziba, the object."
-- word: "2kgdms.9.9#27"
-  sense: master
-  why: "τοῦ κυρίου σου: Ziba's lord Saul."
 - word: "2kgdms.9.10#5"
   sense: land
   why: "τὴν γῆν that Ziba is to work for Mephibosheth: Saul's land, given in 9:7-9."
-- word: "2kgdms.9.10#20"
-  sense: master
-  why: "τοῦ κυρίου σου: Ziba's lord Saul."
-- word: "2kgdms.9.10#30"
-  sense: master
-  why: "τοῦ κυρίου σου: Ziba's lord Saul."
-- word: "2kgdms.9.11#12"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: Ziba's lord the king David."
 - word: "2kgdms.9.12#3"
   after: "[was]"
   why: "τῷ Μεμφιβόσθε υἱὸς μικρός: \"to Mephibosheth small son\" is no clause."
@@ -601,9 +534,6 @@
 - word: "2kgdms.9.13#6"
   sense: because
   why: "ὅτι gives the reason he lived in Jerusalem."
-- word: "2kgdms.10.3#10"
-  sense: master
-  why: "τὸν κύριον αὐτῶν: Hanun, the princes' human lord."
 - word: "2kgdms.10.5#13"
   sense: because
   why: "ὅτι ἦσαν οἱ ἄνδρες ἠτιμασμένοι: the reason David sent to meet them."
@@ -687,7 +617,7 @@
     - ["I have given", 23]
     - ["to the son", 24, 25]
     - ["of your", 28]
-    - ["lord.", [26, absorbed], [27, master]]
+    - ["lord.", [26, absorbed], [27, lord]]
 - verse: "2kgdms.10.3"
   why: "Μὴ παρὰ τὸ δοξάζειν Δαυεὶδ τὸν πατέρα σου ...; a μή question with no verb of its own, \"[Is it]\" supplied; the rules took David and your father together as the gerund's subject, \"David your father's glorifying\" (rule fault: an infinitive's name subject followed by an accusative object); τὸν κύριον αὐτῶν is Hanun, a human lord."
   literal:
@@ -699,7 +629,7 @@
     - ["to", [7, to]]
     - ["Hannon", [8, name, "Ἁννών"]]
     - ["their", 11]
-    - ["lord,", [9, absorbed], [10, master]]
+    - ["lord,", [9, absorbed], [10, lord]]
     - ["[Is it]"]
     - ["beside", [12, question], 13]
     - ["Dauid's", [14, infinitive], 16]
@@ -896,7 +826,7 @@
     - ["Israel,", [16, unrendered], 17]
     - ["and", 18]
     - ["[the]"]
-    - ["Lord", 20]
+    - ["lord", 20]
     - ["said", 19]
     - ["to", [21, to]]
     - ["you,", 22]
@@ -970,7 +900,7 @@
     - ["being magnified,", [6, magnify, "μεγαλύνω"]]
     - ["and", 7]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["Almighty", 9]
     - ["[was]"]
     - ["with", 10]
@@ -1146,12 +1076,6 @@
 - word: "2kgdms.4.2#27"
   sense: because
   why: "ὅτι Βηρὼθ ἐλογίζετο: the reason the Beerothites count as Benjamin."
-- word: "2kgdms.4.8#33"
-  sense: master
-  why: "τῷ κυρίῳ βασιλεῖ: Rechab and Baanah to David, \"to the lord king\", a human lord (kyrios-check)."
-- word: "2kgdms.3.21#13"
-  sense: master
-  why: "τὸν κύριόν μου τὸν βασιλέα: Abner to David, a human lord."
 - verse: "2kgdms.3.34"
   why: "συνήχθη πᾶς ὁ λαὸς τοῦ κλαῦσαι αὐτόν: a purpose infinitive with its object, \"was gathered to weep him\"; the rule took αὐτόν as the subject of a gerund on λαός, \"the people of him weeping\" (inf-subject-by-rule), which is false."
   literal:
@@ -1290,9 +1214,6 @@
 - word: "2kgdms.1.10#33"
   english: "his/its"
   why: "τοῦ βραχίονος αὐτοῦ: Saul's arm; the nearest noun (the diadem, the head) gave \"its\", so the open form."
-- word: "2kgdms.1.10#38"
-  sense: master
-  why: "τῷ κυρίῳ μου: David, the Amalekite's lord; a human lord."
 - word: "2kgdms.1.13#16"
   english: "sojourner"
   why: "ἀνδρὸς παροίκου Ἀμαληκείτου: one man, a sojourner, an Amalekite, in apposition; \"of man of sojourner of Amalekite\" made a chain of three owners."
@@ -1356,7 +1277,7 @@
     - ["Dauid,", 8]
     - ["These", 9]
     - ["[the]"]
-    - ["Lord", 11]
+    - ["lord", 11]
     - ["Almighty", 12]
     - ["says,", 10]
     - ["I took", 13]
@@ -1437,12 +1358,6 @@
 - word: "2kgdms.2.5#10"
   english: "of Galaaditis"
   why: "Ἰαβεὶς τῆς Γαλααδείτιδος: the genitive of the land after the town, \"Jabesh of Gilead\" as at 2:4; the rule gave no helper after the accusative name."
-- word: "2kgdms.2.5#27"
-  sense: master
-  why: "τὸν κύριον ὑμῶν Σαούλ: Saul, a human lord."
-- word: "2kgdms.2.7#15"
-  sense: master
-  why: "ὁ κύριος ὑμῶν Σαούλ: Saul, a human lord."
 - word: "2kgdms.2.9#2"
   sense: make-king
   why: "ἐβασίλευσεν αὐτόν with an object: Abner made Ish-bosheth king, not \"reigned him\"."
@@ -1696,9 +1611,6 @@
 - word: "2kgdms.18.27#22"
   before: "[is]"
   why: "Ἀνὴρ ἀγαθὸς οὗτος: a verbless clause."
-- word: "2kgdms.18.28#38"
-  sense: master
-  why: "τῷ κυρίῳ μου τῷ βασιλεῖ: David, a human lord."
 - word: "2kgdms.18.29#5"
   before: "[Is]"
   why: "Εἰρήνη τῷ παιδαρίῳ; a verbless question."
@@ -1711,15 +1623,9 @@
 - word: "2kgdms.18.29#32"
   after: "[was]"
   why: "τί ἐκεῖ: an indirect question with no verb."
-- word: "2kgdms.18.31#12"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: David, a human lord."
 - word: "2kgdms.18.32#8"
   after: "[there is]"
   why: "Εἰ εἰρήνη τῷ παιδαρίῳ; a verbless question."
-- word: "2kgdms.18.32#25"
-  sense: master
-  why: "τοῦ κυρίου μου τοῦ βασιλέως: David, a human lord."
 # 2 Kingdoms 21-22
 - word: "2kgdms.21.1#30"
   before: "[is]"
@@ -1866,9 +1772,6 @@
 - word: "2kgdms.15.12#14"
   sense: giloh
   why: "εἰς Γωλά: Ahithophel's town Giloh, not Esau's chief Alvah (see the giloh sense)."
-- word: "2kgdms.15.15#15"
-  sense: master
-  why: "ὁ κύριος ἡμῶν ὁ βασιλεύς: the servants' lord, the king David."
 - word: "2kgdms.15.16#14"
   sense: let-stay
   why: "ἀφῆκεν ... δέκα γυναῖκας ... φυλάσσειν τὸν οἶκον: left the concubines behind to guard the house, not \"forgave\"."
@@ -1890,12 +1793,6 @@
 - word: "2kgdms.15.19#27"
   sense: because
   why: "καὶ ὅτι μετῴκηκας: the second reason, parallel to the first ὅτι."
-- word: "2kgdms.15.21#13"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: Ittai's lord, the king, beside the oath by the Lord."
-- word: "2kgdms.15.21#25"
-  sense: master
-  why: "οὗ ἐὰν ᾖ ὁ κύριός μου: the king, Ittai's lord."
 - word: "2kgdms.15.23#7"
   english: "with great"
   why: "φωνῇ μεγάλῃ: the dative of means, \"with great voice\" (as gen.39.14#29), not \"to great voice\"."
@@ -1916,15 +1813,9 @@
 - word: "2kgdms.15.35#12"
   subject: "it"
   why: "καὶ ἔσται πᾶν ῥῆμα ..., καὶ ἀναγγελεῖς: the Hebraic \"and it will be\" (as καὶ ἔσται ὅταν); with no subject \"and will be\" did not read."
-- word: "2kgdms.16.3#10"
-  sense: master
-  why: "ὁ υἱὸς τοῦ κυρίου σου: Ziba's master Saul (Mephibosheth his grandson)."
 - word: "2kgdms.16.4#12"
   tag: "N-GSM"
   why: "πάντα ὅσα ἐστὶν Μεμφιβόσθε: all that is Mephibosheth's, the genitive of possession; as the subject it said \"Mephibosheth is\"."
-- word: "2kgdms.16.4#22"
-  sense: master
-  why: "κύριέ μου βασιλεῦ: Ziba addresses the king."
 - word: "2kgdms.16.5#5"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Δαυείδ: the name in apposition to the subject, not its genitive (\"the king of David\"), as 13:37."
@@ -2079,7 +1970,7 @@
     - ["having died", [14, attributive], 15]
     - ["curse", {cont: 11}]
     - ["my", 19]
-    - ["lord", [17, absorbed], [18, master]]
+    - ["lord", [17, absorbed], [18, lord]]
     - ["the king?", 20, 21]
     - ["I will go across", [22, go-across, "διαβαίνω"]]
     - ["indeed", 23]
@@ -2166,24 +2057,12 @@
   lemma: "Ἀραί"
   tag: "N-PRI"
   why: "Ἀμνὰν υἱὸς Ἀραί: the father's name, not ἀραί \"curses\" (Deuteronomy's form row; an override, since forms match lowercase)."
-- word: "2kgdms.24.3#24"
-  sense: master
-  why: "τοῦ κυρίου μου τοῦ βασιλέως: Joab's lord, the king."
-- word: "2kgdms.24.3#31"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: Joab's lord, the king."
 - word: "2kgdms.24.15#30"
   subject: ""
   why: "καὶ ἀπέθανεν ... ἑβδομήκοντα χιλιάδες ἀνδρῶν: the subject stands at the end of the clause; a pronoun would be a second subject."
 - word: "2kgdms.24.18#21"
   tag: "N-DSM"
   why: "ἐν τῷ ἅλωνι: masculine here (τῷ), as τὸν ἅλωνα in 24:21, 24; the Genesis form row is feminine."
-- word: "2kgdms.24.21#8"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: Ornan's lord, the king."
-- word: "2kgdms.24.22#10"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς: Ornan's lord, the king."
 - verse: "2kgdms.23.17"
   why: "ταῦτα ἐποίησαν οἱ τρεῖς δυνατοί: the subject is the three mighty men; the rules moved \"the three\" and left δυνατοί after the verb, \"These the three made mighty\" (a false statement). Rule fault: article + numeral + adjective after the verb moves only in part (also 23:16 \"the three tore apart mighty\")."
   literal:
@@ -2191,7 +2070,7 @@
     - ["he/she/it said,", 2]
     - ["Gracious", 3]
     - ["to me,", 4]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["of making", [6, infinitive], 7]
     - ["this;", 8]
     - ["if", 9]
@@ -2325,7 +2204,7 @@
     - ["indeed", 12]
     - ["in", 13]
     - ["hand", 14]
-    - ["of [the] Lord,", 15]
+    - ["of [the] lord,", 15]
     - ["that", 16]
     - ["many", 17]
     - ["[are]"]
@@ -2351,7 +2230,7 @@
     - ["to", [10, to]]
     - ["the king,", 11, 12]
     - ["May", [17, bless, "εὐλογέω"]]
-    - ["the Lord your God", 13, 14, 15, 16]
+    - ["the lord your God", 13, 14, 15, 16]
     - ["bless", {cont: 17}]
     - ["you.", 18]
 - word: "2kgdms.24.22#35"
@@ -2393,9 +2272,6 @@
 - word: "2kgdms.19.17#7"
   tag: "N-GSM"
   why: "χίλιοι οἱ ἄνδρες μετ’ αὐτοῦ Βενιαμείν: a thousand men of Benjamin, the genitive of the tribe."
-- word: "2kgdms.19.20#23"
-  sense: master
-  why: "τοῦ κυρίου μου τοῦ βασιλέως: Shimei's lord the king."
 - word: "2kgdms.19.22#11"
   tag: "V-PNI-2P"
   why: "ὅτι γίνεσθέ μοι σήμερον εἰς ἐπίβουλον: the indicative, \"that you come to be\", not the imperative."
@@ -2405,36 +2281,18 @@
 - word: "2kgdms.19.24#19"
   sense: nor
   why: "οὐδὲ ἐποίησεν τὸν μύστακα: \"nor\", as #17."
-- word: "2kgdms.19.26#6"
-  sense: master
-  why: "Κύριέ μου βασιλεῦ: Mephibosheth addresses the king."
 - word: "2kgdms.19.26#34"
   after: "[is]"
   why: "ὅτι χωλὸς ὁ δοῦλός σου: a verbless clause."
-- word: "2kgdms.19.27#8"
-  sense: master
-  why: "πρὸς τὸν κύριόν μου, πρὸς τὸν βασιλέα: the king."
-- word: "2kgdms.19.27#15"
-  sense: master
-  why: "ὁ κύριός μου ὁ βασιλεύς, likened to an angel of God: the king."
 - word: "2kgdms.19.30#11"
   subject: "he/she/it"
   why: "τὰ πάντα λαβέτω: \"let him take all\", τὰ πάντα the object; the rules made it the subject, \"let all the [things] take\" (a wrong actor)."
-- word: "2kgdms.19.30#16"
-  sense: master
-  why: "τὸν κύριόν μου τὸν βασιλέα: the king."
 - word: "2kgdms.19.31#15"
   tag: "V-AAN"
   why: "ἐκπέμψαι αὐτὸν τὸν Ἰορδάνην: the aorist infinitive of purpose, \"to send him off\", not the optative."
 - word: "2kgdms.19.32#2"
   after: "[was]"
   why: "καὶ Βερζελλεὶ ἀνὴρ πρεσβύτερος σφόδρα: a verbless clause."
-- word: "2kgdms.19.35#45"
-  sense: master
-  why: "τὸν κύριόν μου τὸν βασιλέα: Barzillai's lord the king."
-- word: "2kgdms.19.37#31"
-  sense: master
-  why: "τοῦ κυρίου μου τοῦ βασιλέως: the king."
 - word: "2kgdms.19.32#23"
   subject: "he"
   why: "ὅτι ἀνὴρ μέγας ἐστίν: ἀνὴρ μέγας is the predicate (a person noun gives \"he\", rule 16a); \"that great man is\" read as a subject."
@@ -2463,9 +2321,6 @@
   lemma: "αὐτοῦ"
   tag: "ADV"
   why: "σὺ δὲ αὐτοῦ στῆθι: the adverb, \"stand right here\", not \"of him\"."
-- word: "2kgdms.20.6#23"
-  sense: master
-  why: "τοὺς παῖδας τοῦ κυρίου σου: Abishai's lord, the king David."
 - word: "2kgdms.20.7#27"
   english: "son"
   why: "ὀπίσω Σάβεε υἱοῦ Βοχορεί: apposition, as 20:2."
@@ -2528,7 +2383,7 @@
     - ["the king,", 4, 5]
     - ["Let not", 6, [7, reason, "διαλογίζομαι"]]
     - ["my", 10]
-    - ["lord", [8, absorbed], [9, master]]
+    - ["lord", [8, absorbed], [9, lord]]
     - ["reason", {cont: 7}]
     - ["lawlessness,", 11]
     - ["and", 12]
@@ -2541,7 +2396,7 @@
     - ["the day", 21, 22]
     - ["which", 23]
     - ["my", 26]
-    - ["lord", [24, absorbed], [25, master]]
+    - ["lord", [24, absorbed], [25, lord]]
     - ["was going out", 27]
     - ["out of", 28]
     - ["Ierousalem,", [29, name, "Ἰερουσαλήμ"]]
@@ -2569,7 +2424,7 @@
     - ["that", 14]
     - ["he/she/it cursed", [15, curse, "καταράομαι"]]
     - ["the anointed", 16, 17]
-    - ["of [the] Lord?", 18]
+    - ["of [the] lord?", 18]
 - verse: "2kgdms.19.28"
   why: "ἐν τοῖς ἐσθίουσιν: the participle after its article, \"the [ones] eating\" (the rules read the finite \"they eat\"). καὶ τοῦ κεκραγέναι με: \"and of my having shouted\", με the gerund's subject; the rules made it the object, \"to have shouted me\" (rule fault: the pronoun after an intransitive perfect infinitive). ἀλλ’ ἢ ὅτι ἄνδρες θανάτου: verbless, [they were]. τῷ κυρίῳ μου τῷ βασιλεῖ: the king, a human lord, with the apposition \"the king\"."
   literal:
@@ -2585,7 +2440,7 @@
     - ["men", 13]
     - ["of death", 14]
     - ["to my", 17]
-    - ["lord", [15, absorbed], [16, master]]
+    - ["lord", [15, absorbed], [16, lord]]
     - ["the king,", 18, 19]
     - ["and", 20]
     - ["you put", 21]

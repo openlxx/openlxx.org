@@ -40,7 +40,6 @@ import {
   is,
   isCaselessName,
   isFinite,
-  isHumanLord,
   isInfinitive,
   isInterrogative,
   isNameLike,
@@ -57,6 +56,7 @@ import {
   numOf,
   POSTPOSITIVE,
   pronounEnglish,
+  SAYING,
   type Ref,
   setSense,
   str,
@@ -1500,7 +1500,7 @@ function findSubjects(env: Env, span0: Unit[]): Unit[] {
           return r <= Math.min(...beforeNoms) && r < i ? r : false;
         })();
       // ὑμεῖς δὲ ἱερεῖς Κυρίου κληθήσεσθε "but you will be called priests of
-      // [the] Lord": after a passive of naming, the nominatives between the
+      // [the] lord": after a passive of naming, the nominatives between the
       // stated subject and the verb are the name given (round 5b, R5.7)
       const namedStart = (() => {
         if (
@@ -2242,7 +2242,7 @@ function subjectAfter(
         (isNumeral(s) && is(np[2], "N")) ||
         isNameLike(env, s) ||
         // ἦν Κύριος μετὰ Ἰωσήφ: the divine name
-        (lemmaIn(s, "κύριος") && !isHumanLord(s)) ||
+        lemmaIn(s, "κύριος") ||
         // τῷ δὲ Λαβὰν ἦσαν δύο θυγατέρες: with a dative possessor it is existential
         c.dativePossessor()
       )) ||
@@ -3059,7 +3059,7 @@ function spanToSegments(env: Env, span0: Unit[], spanCap: boolean): Seg[] {
       return [mk(compose(e, false), refs)];
     })();
     const all = [
-      // a supplied word before the word goes after its case helper: "of [the] Lord"
+      // a supplied word before the word goes after its case helper: "of [the] lord"
       ...(T(u(x, "before")) && helper === "" ? [mk(str(u(x, "before")), [])] : []),
       ...main,
       ...(T(u(x, "after")) ? [mk(str(u(x, "after")), [])] : []),
@@ -3117,11 +3117,7 @@ function spanToSegments(env: Env, span0: Unit[], spanCap: boolean): Seg[] {
   const n = merged.length;
   return merged.map((p, k): Seg => {
     let t = p.text;
-    // a human lord (sense master) opening a sentence or speech stays "lord"
-    const masterFirst =
-      t.startsWith("lord") &&
-      p.refs.some((r) => r.kind === "word" && r.sense === "master" && r.lemma === "κύριος");
-    if (((k === 0 && spanCap) || p.speech) && !masterFirst) t = capitalizeText(t);
+    if ((k === 0 && spanCap) || p.speech) t = capitalizeText(t);
     if (k + 1 < n && merged[k + 1].speech) t = t + ",";
     if (k === n - 1) t = t + punct;
     return [t, ...p.refs];
@@ -3167,12 +3163,12 @@ function firstSecondPredicates(span0: Unit[]): Unit[] {
 
 /**
  * `lord-possessive`: Κύριος (ὁ) θεὸς αὐτοῦ: the possessive moved before the
- * name phrase goes inside it, "the Lord his God", not "his the Lord God".
+ * name phrase goes inside it, "the lord his God", not "his the lord God".
  */
 function lordPossessive(span: Unit[]): Unit[] {
   const lordGod = (z: U): RegExpExecArray | null =>
     z && T(u(z, "phrase")) && lemma(z) === "θεός" && typeof u(z, "fixed") === "string"
-      ? /^((?:the |\[the\] )?Lord) God$/.exec(u(z, "fixed") as string)
+      ? /^((?:the |\[the\] )?lord) God$/.exec(u(z, "fixed") as string)
       : null;
   // (past the article it absorbed: τῷ κυρίῳ θεῷ ὑμῶν)
   const after = (k: number): number => {
@@ -3453,9 +3449,15 @@ export function renderVerse(
 ): [Seg[], boolean] {
   const units = analyzeVerse(env, ref, words, prevWords);
   let cap = prevFullStop;
+  // Κύριος opening the verse after a verb of saying that ends the verse
+  // before (Deut 3:23-24 λέγων | Κύριε κύριε) opens speech: its capital is
+  // Swete's for the name, so `lower-cap` does not see it
+  const last = prevWords[prevWords.length - 1];
+  const kyriosSpeech =
+    !!last && last.post === "" && SAYING.includes(last.lemma) && words[0]?.lemma === "κύριος";
   const segs: Seg[] = [];
-  for (const span of splitSpans(units)) {
-    const firstCap = T(u(span[0], "lower-cap"));
+  for (const [si, span] of splitSpans(units).entries()) {
+    const firstCap = T(u(span[0], "lower-cap")) || (si === 0 && kyriosSpeech);
     const ordered = orderSpan(env, span);
     const c = cap || firstCap;
     cap = isSentenceEnd(u(span[span.length - 1], "post") as string);

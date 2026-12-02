@@ -53,7 +53,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Iakob,", 5]
@@ -783,7 +783,7 @@
     - ["father,", [3, absorbed], 4]
     - ["Do not carry", 6, 8]
     - ["heavily,", 7]
-    - ["lord;", [9, master]]
+    - ["lord;", 9]
     - ["I am not able", 10, 11]
     - ["to stand up", 12]
     - ["in sight of", 13]

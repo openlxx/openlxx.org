@@ -345,7 +345,7 @@
     - ["Behold", [10, behold]]
     - ["I;", 11]
     - ["speak,", 12]
-    - ["lord.", [13, master]]
+    - ["lord.", 13]
 
 - verse: 13
   status: draft
@@ -484,7 +484,7 @@
     - ["and", 12]
     - ["put to death", 13]
     - ["the priests", 14, 15]
-    - ["of the Lord,", 16, 17]
+    - ["of the lord,", 16, 17]
     - ["that", 18]
     - ["their", 21]
     - ["[is]"]
@@ -511,7 +511,7 @@
     - ["to sin", [47, sin, "ἁμαρτάνω"]]
     - ["into", 48]
     - ["the priests", 49, 50]
-    - ["of [the] Lord.", 51]
+    - ["of [the] lord.", 51]
 
 - verse: 18
   status: draft
@@ -533,7 +533,7 @@
     - ["and", 19]
     - ["put to death", [20, put-to-death, "θανατόω"]]
     - ["the priests", 21, 22]
-    - ["of [the] Lord", 23]
+    - ["of [the] lord", 23]
     - ["in", 24]
     - ["that", 27]
     - ["day,", [25, absorbed], 26]
@@ -602,7 +602,7 @@
     - ["put to death", [7, put-to-death, "θανατόω"]]
     - ["all", 9]
     - ["the priests", 10, 11]
-    - ["of the Lord.", 12, 13]
+    - ["of the lord.", 12, 13]
 
 - verse: 22
   status: draft

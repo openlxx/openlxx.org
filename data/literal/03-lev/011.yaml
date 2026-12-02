@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -894,7 +894,7 @@
     - ["Because", [1, because]]
     - ["I", 2]
     - ["am", 3]
-    - ["the Lord your God;", 4, 5, 6, 7]
+    - ["the lord your God;", 4, 5, 6, 7]
     - ["and", 8]
     - ["you will be sanctified", [9, sanctify, "ἁγιάζω"]]
     - ["and", 10]
@@ -904,7 +904,7 @@
     - ["holy", 14]
     - ["I", 16]
     - ["am", 15]
-    - ["the Lord your God;", 17, 18, 19, 20]
+    - ["the lord your God;", 17, 18, 19, 20]
     - ["and", 21]
     - ["you will not defile", 22, [23, defile, "μιαίνω"]]
     - ["your", 26]
@@ -923,7 +923,7 @@
     - ["I", 2]
     - ["am", 3]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["the [one] having led", 5, 6]
     - ["you", 7]
     - ["up", {cont: 6}]
@@ -941,7 +941,7 @@
     - ["I", 20]
     - ["am", 19]
     - ["[the]"]
-    - ["Lord.", 21]
+    - ["lord.", 21]
 
 - verse: 46
   status: draft
