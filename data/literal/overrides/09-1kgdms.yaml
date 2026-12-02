@@ -547,10 +547,6 @@
 - word: "1kgdms.11.11#20"
   sense: watch
   why: "ἐν φυλακῇ τῇ ἑωθινῇ: the morning watch of the night, not custody."
-- word: "1kgdms.11.11#45"
-  sense: same
-  english: "same"
-  why: "κατὰ τὸ αὐτό: \"according to the same\", together; not the pronoun \"it\"."
 - word: "1kgdms.11.12#7"
   after: "[is]"
   why: "Τίς ὁ εἴπας: verbless question; \"Who the [one] having said\" does not read."
@@ -845,9 +841,6 @@
 - word: "1kgdms.9.6#18"
   before: "[is]"
   why: "καὶ ὁ ἄνθρωπος ἔνδοξος: a verbless clause, \"and the human glorious\" does not read."
-- word: "1kgdms.9.6#24"
-  subject: ""
-  why: "πᾶν ὃ ἐὰν λαλήσῃ ... παρέσται: πᾶν is the subject; a pronoun beside it doubled the subject."
 - word: "1kgdms.9.8#11"
   subject: ""
   why: "εὕρηται ... τέταρτον σίκλου: τέταρτον is the subject after the verb; no pronoun beside it."
@@ -974,9 +967,6 @@
 - word: "1kgdms.10.24#10"
   english: "whom"
   why: "ὃν ἐκλέλεκται ἑαυτῷ Κύριος: the man chosen; a masculine relative of a person, \"whom\" (rule 16a)."
-- word: "1kgdms.10.24#12"
-  english: "to himself"
-  why: "ἑαυτῷ is reflexive to the clause's subject Κύριος, \"to himself\"."
 - word: "1kgdms.10.24#16"
   subject: ""
   before: "[there]"
@@ -2115,10 +2105,6 @@
 - word: "1kgdms.13.20#24"
   english: "his/its"
   why: "τὸ δρέπανον αὐτοῦ: each man's sickle; the nearest noun ἀξίνη gave \"its\"."
-- word: "1kgdms.13.21#26"
-  sense: same
-  english: "same"
-  why: "ὑπόστασις ἦν ἡ αὐτή: identifying αὐτός with the article, \"the same\"; \"the she\" was false."
 - word: "1kgdms.14.1#21"
   english: "of the"
   why: "εἰς Μεσσὰβ τῶν ἀλλοφύλων: the genitive after the name, \"Messaph of the Philistines\"; the rules gave no \"of\" after a name."
@@ -2935,10 +2921,6 @@
 - word: "1kgdms.30.20#17"
   tag: "D-DPN"
   why: "τοῖς σκύλοις ἐκείνοις: the demonstrative agrees with the neuter σκύλοις, \"to those spoils\"."
-- word: "1kgdms.30.24#30"
-  sense: same
-  english: "same"
-  why: "κατὰ τὸ αὐτό: the identifying αὐτός with the article, \"the same\"; the generator renders the sense as the pronoun \"it\" (rule fault)."
 - verse: "1kgdms.30.14"
   why: "ἐπὶ τὰ τῆς Ἰουδαίας μέρη: a genitive standing between the article and its noun came out \"upon the of Judea parts\", which does not read. Rule fault: an article + genitive + noun is \"the parts of Judea\"."
   literal:
@@ -2960,46 +2942,12 @@
     - ["we set on fire", [21, set-on-fire, "ἐμπυρίζω"]]
     - ["in", 22]
     - ["fire.", 23]
-- verse: "1kgdms.30.21"
-  why: "ἠρώτησαν αὐτὸν τὰ εἰς εἰρήνην: τὰ εἰς εἰρήνην is the second object (they asked him the [things] for peace), but the rules moved it before the verb as its subject, \"the [things] into peace asked him\" (rule fault: an articular neuter phrase after a plural verb and its object pronoun taken as subject); αὐτόν is David, the open form (the nearest noun is λαοῦ); and τῷ χειμάρρῳ τῷ Βεανά is an apposition, not \"to Beana\" (rule fault: the article before a name in apposition takes the dative helper)."
-  literal:
-    - ["And", 1]
-    - ["Dauid", 3]
-    - ["arrives", 2]
-    - ["to", [4, to]]
-    - ["the two hundred", 5, 6]
-    - ["men", 7]
-    - ["having fainted", [8, attributive], [9, faint, "ἐκλύω"]]
-    - ["to go", [10, infinitive], 11]
-    - ["behind", 12]
-    - ["Dauid,", 13]
-    - ["and", 14]
-    - ["sat", 15]
-    - ["them", 16]
-    - ["in", 17]
-    - ["the torrent", 18, [19, torrent, "χείμαρρος"]]
-    - ["Beana,", [20, unrendered], [21, name, "Βεανά"]]
-    - ["and", 22]
-    - ["they went forth", 23]
-    - ["for", [24, for]]
-    - ["encounter", 25]
-    - ["of Dauid", 26]
-    - ["and", 27]
-    - ["for", [28, for]]
-    - ["encounter", 29]
-    - ["of the people", 30, 31]
-    - ["with", [32, attributive], 33]
-    - ["him/it,", 34]
-    - ["and", 35]
-    - ["Dauid", 37]
-    - ["brought near", [36, bring-near, "προσάγω"]]
-    - ["until", 38]
-    - ["the people,", 39, 40]
-    - ["and", 41]
-    - ["they asked", 42]
-    - ["him/it", 43]
-    - ["the [things] into", 44, 45]
-    - ["peace.", 46]
+- word: "1kgdms.30.21#20"
+  helper: ""
+  why: "τῷ: helper \"\", as the verse was reviewed when pinned."
+- word: "1kgdms.30.21#43"
+  english: "him/it"
+  why: "αὐτὸν: \"him/it\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
 - verse: "1kgdms.30.22"
   why: "πᾶς ἀνὴρ λοιμὸς καὶ πονηρός is one subject (the rules moved \"every pestilent man\" and left \"answered and evil\"; rule fault: adjectives joined by καί after their noun move with it); and ἕκαστος τὴν γυναῖκα αὐτοῦ καὶ τὰ τέκνα αὐτοῦ ἀπαγέσθωσαν: each is to lead away his woman and children, but the rules made τὰ τέκνα the subject of \"let lead away\" (rule fault: a neuter object after a nominative ἕκαστος before a third person imperative)."
   literal:
@@ -3065,25 +3013,6 @@
     - ["into", 25]
     - ["our", 27]
     - ["hands.", 26]
-- verse: "1kgdms.31.6"
-  why: "ὁ αἴρων τὰ σκεύη αὐτοῦ is the third member of the subject; the rules left \"died his gears\", which is false (rule fault: an articular participle subject moves with its complements); κατὰ τὸ αὐτό is \"the same\" (the generator renders the sense as \"it\")."
-  literal:
-    - ["And", 1]
-    - ["Saoul", 3]
-    - ["and", 4]
-    - ["his", 8]
-    - ["three", [5, absorbed], 6]
-    - ["sons", 7]
-    - ["and", 9]
-    - ["the [one] lifting", 10, 11]
-    - ["his", 14]
-    - ["gears", [12, absorbed], 13]
-    - ["died", 2]
-    - ["in", 15]
-    - ["that", 18]
-    - ["day", [16, absorbed], 17]
-    - ["according to", 19]
-    - ["the same.", 20, [21, same]]
 - verse: "1kgdms.31.7"
   why: "οἱ ἄνδρες Ἰσραὴλ οἱ ἐν τῷ πέραν ... Ἰορδάνου is one subject: the men of Israel across the valley and the Jordan saw; the rules moved only \"the men of Israel\" and left the attributive phrases after \"saw\" as its object, which is false. Rule fault: an articular attributive phrase after a moved subject moves with it."
   literal:

@@ -70,6 +70,8 @@ export interface Unit {
   "absorbed-by-pre"?: boolean;
   "intensive-person"?: string | F;
   "intensive-subject"?: boolean;
+  /** αὐτὸ τὸ ἔργον: an intensive before its article and noun, rendered after them (round 6) */
+  "intensive-np"?: boolean;
   "has-noun"?: boolean;
   would?: boolean;
   gerund?: boolean;
@@ -96,6 +98,8 @@ export interface Unit {
   "ou-q"?: boolean;
   "in-question"?: boolean;
   "subject-before"?: boolean;
+  /** a relative with no antecedent heading the main verb's subject (round 6) */
+  "rel-head"?: boolean;
   "supplied-piece"?: boolean;
   text?: string;
   neg?: boolean;

@@ -403,18 +403,12 @@
 - word: "lev.7.7#12"
   before: "[there is]"
   why: "νόμος εἷς αὐτῶν is verbless."
-- word: "lev.7.8#16"
-  subject: ""
-  why: "τὸ δέρμα is the subject; no added pronoun (rule fault: subject before a relative clause not found)."
 - word: "lev.7.9#4"
   sense: which
   why: "ἥτις of θυσία, a thing."
 - word: "lev.7.9#11"
   sense: which
   why: "As #4."
-- word: "lev.7.9#24"
-  subject: ""
-  why: "πᾶσα θυσία is the subject; no added pronoun."
 - word: "lev.7.10#14"
   subject: ""
   why: "πᾶσα θυσία is the subject: \"she will be\" named a person."
@@ -510,9 +504,6 @@
     - ["Lord", 23]
     - ["commanded", 22]
     - ["Moses.", [24, unrendered], [25, name, "Μωσῆς"]]
-- word: "lev.7.18#33"
-  subject: ""
-  why: "ἡ δὲ ψυχὴ ... λήμψεται: the soul is the subject; no added pronoun."
 - word: "lev.7.24#6"
   subject: ""
   why: "στέαρ is the subject of ποιηθήσεται."
@@ -1270,12 +1261,6 @@
 - word: "lev.18.2#9"
   after: "[am]"
   why: "Ἐγὼ Κύριος ὁ θεὸς ὑμῶν: a nominal clause (Exodus 6:7)."
-- word: "lev.18.3#7"
-  english: "which"
-  why: "ἐν ᾗ: the land of Egypt, a thing; \"whom\" took the name Egypt as a person."
-- word: "lev.18.3#10"
-  english: "it"
-  why: "ἐπ’ αὐτῇ: the land (γῆ), a thing, resumed after the relative."
 - word: "lev.18.3#29"
   after: "[things]"
   why: "τοῖς νομίμοις αὐτῶν: the substantival neuter plural, \"lawful [things]\" (νόμιμος)."
@@ -1436,27 +1421,9 @@
 - word: "lev.20.9#20"
   english: "his/its"
   why: "μητέρα αὐτοῦ: as 20:9#17."
-- word: "lev.20.13#2"
-  english: "who"
-  why: "ὃς ἄν: whoever, a person; \"which\" reads as a thing (as 18:29)."
-- word: "lev.20.14#1"
-  english: "who"
-  why: "ὃς ἐάν: whoever, a person."
 - word: "lev.20.14#19"
   before: "[there]"
   why: "καὶ οὐκ ἔσται ἀνομία ἐν ὑμῖν: the existential verb; \"and will not be lawlessness\" does not read."
-- word: "lev.20.15#2"
-  english: "who"
-  why: "ὃς ἄν: whoever, a person."
-- word: "lev.20.17#1"
-  english: "who"
-  why: "ὃς ἐάν: whoever, a person."
-- word: "lev.20.20#1"
-  english: "who"
-  why: "ὃς ἄν: whoever, a person."
-- word: "lev.20.21#1"
-  english: "who"
-  why: "ὃς ἄν: whoever, a person."
 - word: "lev.20.21#11"
   subject: "he/she/it"
   why: "ἀκαθαρσία αὐτοῦ ἐστίν: ἀκαθαρσία is the predicate (\"it is his uncleanness\"), as 18:8."
@@ -1703,9 +1670,6 @@
   tag: "A-DPN"
   english: "by holy"
   why: "σταθμίοις ἁγίοις: agrees with the neuter στάθμιον; read as masculine it did not attach (\"to weight-stones to holy\"). The dative of standard, \"by holy weight-stones\", as 27:3; \"to\" does not read."
-- word: "lev.27.26#11"
-  subject: ""
-  why: "πᾶν πρωτότοκον ... ἔσται: the subject is πᾶν πρωτότοκον before the relative clause."
 - word: "lev.27.27#7"
   sense: exchange
   why: "ἀλλάξει κατὰ τὴν τιμήν: exchange at its price, as v10."
@@ -1718,9 +1682,6 @@
 - word: "lev.27.29#5"
   subject: ""
   why: "ὃ ἐὰν ἀνατεθῇ: the relative is the subject."
-- word: "lev.27.29#10"
-  subject: ""
-  why: "πᾶν ... οὐ λυτρωθήσεται: πᾶν before the relative clause is the subject."
 - word: "lev.27.31#4"
   english: "with ransom"
   why: "λυτρῶται λύτρῳ: the means, redeem with ransom, not \"to ransom\"."
@@ -1911,46 +1872,15 @@
 - word: "lev.24.11#23"
   before: "[was]"
   why: "τὸ ὄνομα τῆς μητρὸς αὐτοῦ Σαλωμείθ: a nominal clause."
-- verse: "lev.24.16"
-  why: "ἐν τῷ ὀνομάσαι αὐτὸν τὸ ὄνομα Κυρίου τελευτάτω: τὸ ὄνομα is the infinitive's object, but the rules moved it before \"let\" as the subject of τελευτάτω (\"let the name of the Lord expire\"), a wrong actor (rule fault: an articular infinitive's object taken as a later imperative's subject). λιθοβολείτω αὐτόν: the nearest noun ὄνομα is not the referent; the open form."
-  literal:
-    - ["but", 2]
-    - ["calling by name", 1]
-    - ["the name", 3, 4]
-    - ["of [the] Lord", 5]
-    - ["by death", 6]
-    - ["let him be put to death;", [7, put-to-death, "θανατόω"]]
-    - ["with stones", 8]
-    - ["let", [9, stone, "λιθοβολέω"]]
-    - ["every", [11, every]]
-    - ["gathering", 12]
-    - ["of Israel", 13]
-    - ["stone", {cont: 9}]
-    - ["him/it;", 10]
-    - ["and", [15, and]]
-    - ["if", [14, if]]
-    - ["proselyte", [16, proselyte, "προσήλυτος"]]
-    - ["and", [18, and]]
-    - ["if", [17, if]]
-    - ["indigenous,", [19, indigenous, "αὐτόχθων"]]
-    - ["in", 20]
-    - ["his", [21, infinitive], 23]
-    - ["calling by name", [22, call-by-name, "ὀνομάζω"]]
-    - ["the name", 24, 25]
-    - ["of [the] Lord", 26]
-    - ["let him/her/it expire.", 27]
+- word: "lev.24.16#10"
+  english: "him/it"
+  why: "αὐτὸν: \"him/it\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
 - word: "lev.24.17#9"
   subject: "he/she/it"
   why: "καὶ ἀποθάνῃ: the one struck dies, not the striker; the open pronoun."
-- word: "lev.24.18#2"
-  english: "who"
-  why: "ὃς ἄν: the masculine relative with no antecedent is the person who strikes, \"who ever\"; \"which ever\" reads as a thing."
 - word: "lev.24.18#7"
   subject: "he/she/it"
   why: "καὶ ἀποθάνῃ: the beast struck dies, not the striker; the open pronoun."
-- word: "lev.24.21#1"
-  english: "who"
-  why: "ὃς ἄν: the person who strikes, as 24:18."
 - word: "lev.24.21#6"
   subject: "he/she/it"
   why: "καὶ ἀποθάνῃ: the one struck dies, not the striker."

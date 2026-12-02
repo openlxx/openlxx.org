@@ -506,7 +506,7 @@ lacks("exod.40.38", "he/she/it was fire");
 has("lev.3.7", "If lamb he/she/it bring near his gift");
 has("num.30.5", "all her vows", "against her soul", "will cleanse her");
 has("lev.8.7", "clothed him/it the undergarment");
-has("lev.1.4", "acceptable to him/it to appease concerning him/it");
+// (round 6, R6.1: "acceptable to him to appease concerning him", below)
 has("deut.14.21", "in milk of its mother");
 has("lev.20.24", "I will give to you her/it in property");
 has("lev.26.43", "in its being laid waste");
@@ -843,6 +843,47 @@ has("1chr.2.4", "Thamar his bride");
 has("1kgdms.25.40", "spoke to her saying");
 has("1chr.21.15", "of destroying her/it utterly");
 lacks("1chr.21.15", "of her destroying");
+// R6.1: a dative after an adjective (δεκτὸν αὐτῷ) is a person's, not the
+// thing the adjective is said of. R6.2: a victim's blood passes over the
+// name after οἱ υἱοί and Κύριος after ἔναντι.
+has("lev.1.3", "acceptable to him in front of");
+has("lev.1.4", "acceptable to him to appease concerning him.");
+lacks("lev.1.11", "his blood");
+// R6.4: no antecedent in a time phrase or among the addressed.
+has("ps.105.1", "into the age his mercy");
+has("ps.148.3", "laud him, all the stars");
+// R6.5: ὁ ἄνομος is a person. R6.6: a one-word heading is no antecedent.
+has("ezek.3.18", "from his ways of his living");
+has("lam.1.13", "Out of his/its height");
+// R6.7: the intensive and the identifying αὐτός.
+has("dan.5.5", "In that hour itself fingers");
+has("2esd.14.17", "was making the work itself");
+has("job.31.15", "in the same belly");
+has("prov.9.12a", "but the same will pursue");
+has("judg.19.30", "put to you yourselves");
+has("1kgdms.9.19", "I am he");
+lacks("gen.11.11", "himself");
+// R6.8: a reflexive is its clause's subject's.
+has("song.3.9", "made to himself");
+has("job.24.22", "the life of himself");
+has("lam.1.4", "embittered in herself");
+has("2kgdms.2.7", "anointed me upon itself");
+has("gen.22.3", "took along with himself");
+// R6.9: a relative clause ends at an unjoined finite verb; a relative with no
+// antecedent heading the main verb, or after εἰμί, is "who".
+has("prov.17.9", "Who hides wrongdoings seeks friendship, but who hates to hide sets at odds");
+has("exod.30.33", "who ever give from him/it to alien, will be destroyed");
+has("prov.11.24", "They are who");
+has("2esd.4.18", "you sent to us was called");
+has("dan.6.20", "to whom you serve continually, has saved you");
+has("dan.6.7", "or deem worthy", "the king, will be thrown");
+lacks("isa.64.11", "he came to be");
+has("2chr.32.25", "gave to him/it Hezekias repaid");
+has("lev.11.34", "which is drunk in every container unclean will be");
+has("jer.36.28", "the little paper which the king");
+has("4kgdms.7.13", "the horses left behind which were");
+has("isa.65.3", "the demons which are not");
+has("zech.7.7", "these words are which");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

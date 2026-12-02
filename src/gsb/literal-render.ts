@@ -1158,7 +1158,8 @@ function pluralAgreement(verb: Unit, words: U[]): Unit {
   // τὰ ἐκπορευόμενα)
   const nouns = words.filter(
     (y, k) =>
-      (is(y, "N", "D") ||
+      // (a neuter plural relative: τοῖς δαιμονίοις ἃ οὐκ ἔστιν "which are not")
+      (is(y, "N", "D", "R") ||
         ((is(y, "A") || isParticiple(y)) &&
           k > 0 &&
           is(words[k - 1], "T") &&
@@ -2560,7 +2561,7 @@ function subjectAfter(
       ? genderPronoun(s)
       : nominativeAfter || neuterBefore
         ? ""
-        : impersonal !== false
+        : impersonal !== false && !(T(u(x, "subject-before")) && !imper)
           ? // (ἐγενήθη ἠτιμωμένη "she came to be disgraced": a nominative
             // participle or adjective right after it beats "it")
             (copula &&
@@ -2815,7 +2816,7 @@ function unitEnglish(env: Env, x: Unit): string | VerbEnglish {
   if (g1 === "") return "";
   if (is(x, "N")) return nounEnglish(sense, numOf(x));
   // the intensive: "yourselves"; standing for the verb's subject, "you yourselves"
-  if (is(x, "P") && T(u(x, "intensive-person"))) {
+  if (is(x, "P", "A") && T(u(x, "intensive-person"))) {
     const ip = u(x, "intensive-person") as string;
     const r = reflexiveEnglish(uPlus(x, { tp: { ...(tp(x) || {}), person: ip } as Unit["tp"] }));
     return T(u(x, "intensive-subject")) ? str(personalSubject(ip, numOf(x))) + " " + r : r;
@@ -3376,7 +3377,46 @@ function relativeObjectAfter(span0: Unit[]): Unit[] {
 }
 
 /** `order-span`: one punctuation-delimited span of units in English order. */
+/**
+ * αὐτῇ τῇ ὥρᾳ ἐκείνῃ "that hour itself": an intensive before its article and
+ * noun goes after them (and an agreeing demonstrative or adjective), last of
+ * the moves, so the rules before see the Greek order (round 6).
+ */
+function intensiveAfterNoun(span0: Unit[]): Unit[] {
+  let span = span0;
+  for (let i = 0; i < span.length; i++) {
+    const x = span[i];
+    if (!(T(u(x, "intensive-np")) && is(span[i + 1], "T", "D"))) continue;
+    // the noun phrase: from the article to the noun, past what moved inside it
+    let e = span.findIndex((y, k) => k > i + 1 && k <= i + 4 && is(y, "N") && agree(y, x));
+    if (e < 0) continue;
+    while (
+      e + 1 < span.length &&
+      noPost(span[e]) &&
+      is(span[e + 1], "D", "A") &&
+      agree(span[e + 1], span[e])
+    )
+      e++;
+    const moved = move(span, i, e);
+    const first = moved[i];
+    span = lsc(
+      lsc(moved, e, uPlus(x, { cap: false, speech: false, helper: "", "intensive-np": false })),
+      i,
+      uPlus(first, {
+        cap: T(u(first, "cap")) || T(u(x, "cap")),
+        speech: T(u(first, "speech")) || T(u(x, "speech")),
+        helper: (u(first, "helper") || u(x, "helper") || "") as string,
+      })
+    );
+  }
+  return span;
+}
+
 export function orderSpan(env: Env, span: Unit[]): Unit[] {
+  return intensiveAfterNoun(orderSpanBase(env, span));
+}
+
+function orderSpanBase(env: Env, span: Unit[]): Unit[] {
   return lordPossessive(
     invertQuestions(
       placeParticles(

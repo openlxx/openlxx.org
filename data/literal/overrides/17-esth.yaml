@@ -169,9 +169,6 @@
 - word: "esth.4.11#29"
   english: "to whom"
   why: "πλὴν ᾧ ἐκτείνει ὁ βασιλεύς: a dative relative of the person (πᾶς ἄνθρωπος ἢ γυνή), \"to whom\"; the rules gave \"which\" with no \"to\"."
-- word: "esth.4.15#7"
-  english: "her"
-  why: "πρὸς αὐτήν is Esther (an indeclinable woman's name, ursinia-vff.62): the feminine pronoun of a person."
 - word: "esth.4.16#40"
   sense: also
   why: "ἐὰν καὶ ἀπολέσθαι με ᾖ: adverbial καί, \"if also\", not a second clause."
@@ -212,19 +209,9 @@
     - ["and", 10]
     - ["they were prepared", [11, prepare, "ἑτοιμάζω"]]
     - ["to perish;", [12, perish]]
-- verse: "esth.1.2"
-  why: "ἐν αὐταῖς ταῖς ἡμέραις: the intensive αὐτός with article + noun, \"in the days themselves\" (as Lev 22:30; 23:28, same rule fault); the rules made it the pronoun \"In them\". ἐν Σούσοις τῇ πόλει: the apposition shares ἐν (as A:2). The rest as generated."
-  literal:
-    - ["In", 1]
-    - ["the days", 3, 4]
-    - ["themselves", [2, intensive]]
-    - ["when", 5]
-    - ["the king", 7, 8]
-    - ["Artaxerxes", [9, name, "Ἀρταξέρξης"]]
-    - ["was enthroned", [6, enthrone, "θρονίζω"]]
-    - ["in", 10]
-    - ["Sousa", [11, name, "Σοῦσα"]]
-    - ["the city,", 12, 13]
+- word: "esth.1.2#12"
+  helper: ""
+  why: "τῇ: helper \"\", as the verse was reviewed when pinned."
 - verse: "esth.1.3"
   why: "ἐν τῷ τρίτῳ ἔτει βασιλεύοντος αὐτοῦ: \"in the third year, he/it reigning\" (genitive absolute, open pronoun); the rules split τῷ τρίτῳ from ἔτει (\"the third in year it reigning\": rule fault, the dative helper of ἔτος put on the noun after its adjective, and the genitive absolute with a pronoun as A:1). τοῖς Περσῶν καὶ Μήδων ἐνδόξοις: article + genitives + adjective, \"to the glorious [ones] of Persians and of Medes\"; the rules gave \"to the [ones] of Persians and of Medes to glorious\" (rule fault: an article whose noun-less adjective stands after its genitives). The rest as generated."
   literal:
@@ -313,9 +300,6 @@
 - word: "esth.2.3#14"
   subject: "they"
   why: "ἐπιλεξάτωσαν κοράσια: the girls are the object (the village rulers pick them out); the rules made the neuter plural the subject, \"let virginal girls pick out\"."
-- word: "esth.2.4#9"
-  subject: ""
-  why: "ἡ γυνή ... βασιλεύσει: the woman is the stated subject; no pronoun."
 - word: "esth.2.4#16"
   tag: "T-NSN"
   why: "τὸ πρόσταγμα is the subject of ἤρεσεν (as ὁ λόγος in 1:21); the rules read the neuter as an object and gave \"he/she/it pleased\"."
@@ -394,9 +378,6 @@
 - word: "esth.2.9#36"
   english: "her/its"
   why: "ταῖς ἅβραις αὐτῆς: the maids are a person's; the rules took a thing and gave \"its\" (open form)."
-- word: "esth.2.10#7"
-  english: "her"
-  why: "τὸ γένος αὐτῆς: Esther, named in the clause, a woman (indeclinable name, ursinia-vff.62)."
 - word: "esth.2.10#15"
   english: "her"
   why: "ἐνετείλατο αὐτῇ: Esther, named in the verse (as #7)."
@@ -700,7 +681,6 @@
   tag: "V-2AAI-1S"
   why: "εἰ εὗρον χάριν: Esther speaking (5:7), \"if I found grace\"; \"they found\" is false."
 - word: "esth.5.8#25"
-  sense: same
   english: "same [things]"
   why: "ποιήσω τὰ αὐτά: article + αὐτός is \"the same\" (as gen.45.23#8)."
 - word: "esth.5.10#5"

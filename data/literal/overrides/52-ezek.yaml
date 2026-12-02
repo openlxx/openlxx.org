@@ -3355,40 +3355,15 @@
     - ["do you die,", [34, die, "ἀποθνῄσκω"]]
     - ["house", 35]
     - ["of Israel?", 36]
-- verse: "ezek.33.12"
-  why: "οὐ μὴ ἐξέληται αὐτόν: the rules split \"take out\" around \"at all\" and the object (a lint error; rule fault: οὐ μή with a verb whose English ends in a particle). αὐτόν (twice) and αὐτοῦ are of the righteous/ungodly [one], a person: open forms, not \"it\"/\"its\". δίκαιος is the stated subject of δύνηται: no \"he\"."
-  literal:
-    - ["Say", 1]
-    - ["to", [2, to]]
-    - ["the sons", 3, 4]
-    - ["of your", 7]
-    - ["people,", [5, absorbed], 6]
-    - ["Righteousness", 8]
-    - ["of righteous", 9]
-    - ["will not take out at all", 10, 11, 12]
-    - ["him/it", 13]
-    - ["in", 14]
-    - ["which", 15]
-    - ["ever", 16]
-    - ["day", 17]
-    - ["he/she/it wander,", 18]
-    - ["and", 19]
-    - ["lawlessness", 20]
-    - ["of ungodly", [21, ungodly, "ἀσεβής"]]
-    - ["will not mistreat at all", 22, 23, [24, mistreat, "κακόω"]]
-    - ["him/it", 25]
-    - ["in", 26]
-    - ["which", 27]
-    - ["ever", 28]
-    - ["day", 29]
-    - ["he/she/it turn back", [30, turn-back, "ἀποστρέφω"]]
-    - ["from", 31]
-    - ["his/its", 34]
-    - ["lawlessness;", [32, absorbed], 33]
-    - ["and", 35]
-    - ["righteous", 36]
-    - ["will not be able at all", 37, 38, 39]
-    - ["to be saved.", 40]
+- word: "ezek.33.12#13"
+  english: "him/it"
+  why: "αὐτὸν: \"him/it\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
+- word: "ezek.33.12#25"
+  english: "him/it"
+  why: "αὐτὸν: \"him/it\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
+- word: "ezek.33.12#34"
+  english: "his/its"
+  why: "αὐτοῦ: \"his/its\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
 - verse: "ezek.34.17"
   why: "διακρινῶ ἀνὰ μέσον: the verb's gloss \"judge between\" already says \"between\"; the rules gave \"judge between between\" (rule fault). ἀνὰ μέσον is aligned in the verb's segment."
   literal:
@@ -3655,10 +3630,6 @@
   subject: ""
   before: "[there]"
   why: "ἔσται ὑμῖν τὸ πάσχα ἑορτή: τὸ πάσχα is the subject; \"he/she/it will be\" gave a second subject; existential, as 30:16."
-- word: "ezek.45.25#14"
-  sense: same
-  english: "same"
-  why: "κατὰ τὰ αὐτά: \"the same\", with the article, not the pronoun \"them\"."
 - word: "ezek.44.3#24"
   english: "his/its"
   why: "κατὰ τὴν ὁδὸν αὐτοῦ: the prince's way or the porch's (αἰλάμ just before); the open form."

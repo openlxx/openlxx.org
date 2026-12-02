@@ -1149,6 +1149,70 @@ file's "Round 5b" lines after "Round 5"):
     evidence. The scripts were `tmp/r6/names.mts` (the occurrences) and
     `tmp/r6/score.mts`, `tmp/r6/apply-names.mts` (in the round's
     worktree, not kept).
+- *Antecedents (R6.1, R6.2, R6.4, R6.5, R6.6).* A dative pronoun right
+  after an adjective (δεκτὸν αὐτῷ "acceptable to him") takes the nearest
+  person of the verse or the verse before, not the thing the adjective is
+  said of. The possessive of a victim's blood, fat, skin, meat or head
+  passes over Κύριος after ἔναντι/ἐναντίον/ἐνώπιον and a name after οἱ υἱοί
+  (καὶ προσχεοῦσιν οἱ υἱοὶ Ἀαρὼν ... τὸ αἷμα αὐτοῦ "its blood"). No
+  antecedent: αἰών after a preposition (εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ "his
+  mercy"), a vocative, a nominative set off by a comma after a second
+  person imperative and its pronoun (αἰνεῖτε αὐτόν, ἥλιος καὶ σελήνη·
+  αἰνεῖτε αὐτόν "laud him"), a one-word heading opening the verse (Μήμ.,
+  Δάλεθ.). A masculine adjective or participle with its article and no
+  noun is a person (τῷ ἀνόμῳ ... τῶν ὁδῶν αὐτοῦ "his ways"; with a
+  genitive or dative article only a listed adjective of persons,
+  `PERSON_ADJECTIVES`, since τοῦ, τῷ are also neuter); not after its noun,
+  and a participle is no antecedent of a pronoun in its own phrase (ὁ αἴρων
+  τὰ σκεύη αὐτοῦ stays "his/its").
+- *Intensive and identifying αὐτός (R6.7).* Article + αὐτός is "the same",
+  an adjective (ἐν τῇ αὐτῇ κοιλίᾳ "in the same belly", ὁ δ’ αὐτός "but the
+  same", κατὰ τὸ αὐτό "according to the same"). αὐτός right before article
+  + noun of its case is the intensive, rendered after the noun phrase,
+  where it cannot be a pronoun of its own: a nominative with its verb after
+  the noun (ὃν αὐτὸς ὁ βασιλεὺς ἔπινεν "the king himself"), a dative of
+  time not after a verb (ἐν αὐτῇ τῇ ὥρᾳ ἐκείνῃ "in that hour itself"), a
+  neuter singular accusative not after a preposition (ἐποίει αὐτὸ τὸ ἔργον
+  "was making the work itself"). Not μετὰ τὸ γεννῆσαι αὐτὸν τὸν Ἀρφαξάδ
+  ("after his begetting Arphaxad") or before a name. A nominative αὐτοί
+  after a first or second person verb of its stretch (not εἰμί) is
+  "yourselves" (θέσθε ὑμῖν αὐτοί); Ἐγώ εἰμι αὐτός stays "I am he".
+- *Reflexives (R6.8).* A reflexive takes its clause's subject: a
+  nominative noun, an indeclinable name not after a noun, a nominative
+  participle or αὐτός of its clause, first one in its punctuation stretch
+  (καί γε ἐμὲ κέχρικεν ὁ οἶκος Ἰούδα ἐφ’ ἑαυτόν "upon itself"), else a
+  person (ἀναστὰς δὲ Ἀβραὰμ τὸ πρωί ... παρέλαβεν δὲ μεθ’ ἑαυτοῦ "with
+  himself"; φορεῖον ἐποίησεν ἑαυτῷ ὁ βασιλεύς; καὶ αὐτὴ ... ἐν ἑαυτῇ "in
+  herself").
+- *Relatives (R6.9).* A relative clause ends at a finite verb after its own
+  verb with no conjunction since (and none before its last comma), from
+  that comma, taking along the nominatives before the verb that the
+  relative clause cannot use: its subject pronoun, any nominative after a
+  nominative relative, else one not agreeing with the relative clause's
+  earlier nominative, and a copula's adjective right before it (ὁ θεός σου,
+  ᾧ λατρεύεις ἐνδελεχῶς, σέσωκέ σε "has saved you"; ἡ δόξα ἣν εὐλόγησαν οἱ
+  πατέρες ἡμῶν ἐγενήθη πυρίκαυστος; ὃ ἔδωκεν αὐτῷ ἀπέδωκεν Ἑζεκίας "Hezekias
+  repaid"; ὃ πίνεται ἐν παντὶ ἀγγίῳ ἀκάθαρτον ἔσται). Not after an
+  interrogative (οἷς οὐκ οἶδα πόθεν εἰσίν). The words after it are a clause
+  of their own; its subject stated before the relative is found by
+  mark-subject-before (now also πᾶς, a substantive adjective, a neuter
+  tagged accusative; past a verb of the subject's clause only across
+  punctuation; not for δεῖ, ἔξεστι, πρέπω, συμφέρω), and a copula's
+  predicate adjective no longer gives it "he". A nominative masculine or
+  feminine relative with no antecedent (none agreeing back to the last
+  finite verb), opening its sentence or clause (first, after a stop, after
+  καί or ἀλλά, or after a comma with δέ or γάρ after it), heads the main
+  verb's subject: the verb takes no pronoun and the relative is "who" (ὃς
+  κρύπτει ἀδικήματα ζητεῖ φιλίαν "Who hides wrongdoings seeks friendship";
+  ὃς ἂν ποιήσῃ ..., ἐξολεθρευθήσεται). A masculine or feminine relative
+  with no antecedent right after εἰμί is "who" (εἰσὶν οἵ "They are who";
+  not οὗτοι οἱ λόγοι εἰσίν, οὕς). A relative's own noun after ἄν or a
+  postpositive counts (ᾗ δ’ ἂν ἡμέρᾳ "on which ever day"). The articular
+  participle before a relative makes it "who" only when it has no noun
+  before it (τοὺς λόγους τοὺς ὄντας ... οὕς "which"). A neuter plural
+  relative subject takes a plural verb (τοῖς δαιμονίοις ἃ οὐκ ἔστιν "which
+  are not"). A verb joined by ἤ to the last verb takes its subject like
+  καί (ὃς ἂν εὔξηται εὐχὴν ἢ ἀξιώσῃ "or deem worthy").
 
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and

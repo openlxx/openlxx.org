@@ -562,9 +562,6 @@
 - word: "2esd.14.1#12"
   tag: "A-NSN"
   why: "καὶ πονηρὸν αὐτῷ ἐφάνη: πονηρόν is the subject, \"evil appeared to him\"; read as the object it left a doubled \"he/she/it appeared\"."
-- word: "2esd.14.1#13"
-  english: "to him"
-  why: "αὐτῷ: Sanballat, the only person of the verse; the wall was nearest (pronoun-open)."
 - word: "2esd.14.3#5"
   tag: "V-PMP-APN"
   sense: hold-to
@@ -640,10 +637,6 @@
 - word: "2esd.15.7#18"
   english: "With exaction"
   why: "Ἀπαιτήσει ... ὑμεῖς ἀπαιτεῖτε: the noun beside its own verb, the dative of manner (as deut.21.14#11); \"To exaction\" did not read."
-- word: "2esd.15.11#3"
-  sense: intensive
-  english: "yourselves"
-  why: "ἐπιστρέψατε δὴ αὐτοί: the nominative αὐτοί with a second person imperative is intensive, \"you yourselves\"; \"they\" made the hearers third persons."
 - word: "2esd.15.11#10"
   tag: "N-APF"
   why: "ἐλαίας αὐτῶν: accusative plural in the list of things to return, \"their olive trees\", not a genitive."
@@ -1588,28 +1581,9 @@
     - ["the places", 17, 18]
     - ["upon", 19]
     - ["us;", 20]
-- verse: "2esd.14.17"
-  why: "ἐποίει αὐτὸ τὸ ἔργον: αὐτό is the intensive with τὸ ἔργον, the object, \"was making the work itself\"; the rules made the work the subject and αὐτό the object, \"the work was making it\" (false; rule fault: αὐτό + article + noun not taken as the intensive). The subject stays open. μιᾷ: the dative of means, \"with one\" [hand]."
-  literal:
-    - ["of the [ones] building", 1, 2]
-    - ["in", 3]
-    - ["the wall.", 4, [5, wall, "τεῖχος"]]
-    - ["And", 6]
-    - ["the [ones] lifting", 7, [8, lift, "αἴρω"]]
-    - ["in", 9]
-    - ["the straps", 10, [11, strap, "ἀρτήρ"]]
-    - ["in", 12]
-    - ["weapons;", [13, weapon, "ὅπλον"]]
-    - ["in", 14]
-    - ["one", 15]
-    - ["hand", 16]
-    - ["he/she/it was making", 17]
-    - ["the work", 19, 20]
-    - ["itself,", [18, intensive]]
-    - ["and", 21]
-    - ["with one", 22]
-    - ["he/she/it was holding", [23, hold, "κρατέω"]]
-    - ["the dart.", 24, [25, dart, "βολίς"]]
+- word: "2esd.14.17#22"
+  helper: "with"
+  why: "μιᾷ: helper \"with\", as the verse was reviewed when pinned."
 - verse: "2esd.16.1"
   why: "ἠκούσθη τῷ Σαναβαλλὰτ καὶ Τωβίᾳ καὶ τῷ Γῆσαμ τῷ Ἀραβί: datives, it was heard \"to\" each of them; the rules gave the first three no \"to\" and \"Geshem to Arabian\" (false: Geshem beside an Arabian; rule fault: a dative name with article after a passive, and τῷ + people's name in apposition after a name). θύρας: accusative plural \"doors\" (16.1#33)."
   literal:
@@ -1923,9 +1897,6 @@
 - word: "2esd.4.15#23"
   tag: "N-APF"
   why: "βασιλεῖς καὶ χώρας: accusative plural, harming kings and countries, the object of κακοποιοῦσα; not \"of country\"."
-- word: "2esd.4.18#7"
-  subject: ""
-  why: "ὁ φορολόγος ... ἐκλήθη: the subject stands before the relative clause; no added pronoun."
 - word: "2esd.4.19#7"
   sense: inspect
   why: "ἐπεσκεψάμεθα: we inspected (the records), not visited."
@@ -1941,10 +1912,6 @@
 - word: "2esd.5.5#5"
   after: "[were]"
   why: "καὶ οἱ ὀφθαλμοὶ τοῦ θεοῦ ἐπὶ τὴν αἰχμάλωσιν: verbless clause; does not read without the linking verb."
-- word: "2esd.5.5#26"
-  sense: same
-  english: "same"
-  why: "ὑπὲρ τοῦ αὐτοῦ: \"on behalf of the same [matter]\"; the rules wrote \"the of him\"."
 - word: "2esd.5.8#18"
   english: "he/it"
   why: "αὐτὸς οἰκοδομεῖται: the masculine is οἶκος (or θεός, nearest); \"he is built\" read as God built. Open form."
@@ -1980,9 +1947,6 @@
   lemma: "οὗ"
   tag: "ADV"
   why: "τόπου οὗ θυσιάζουσιν: the adverb \"where\"; \"place which they make sacrifice\" does not read."
-- word: "2esd.6.5#21"
-  subject: ""
-  why: "τὰ σκεύη ... ἐτέθη: the subject stands before the relative clause; no added pronoun."
 - word: "2esd.6.7#19"
   english: "his/its"
   why: "αὐτοῦ is the house's place (or God's); the rules took θεοῦ, nearest. Open form."

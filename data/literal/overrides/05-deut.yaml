@@ -2186,10 +2186,6 @@
 - word: "deut.22.11#3"
   after: "[thing]"
   why: "κίβδηλον, the adjective as a noun; \"clothe adulterated\" does not read."
-- word: "deut.22.11#9"
-  sense: same
-  english: "same"
-  why: "ἐν τῷ αὐτῷ: \"in the same\", together (as 22:10)."
 - word: "deut.22.12#1"
   after: "[things]"
   why: "Στρεπτά, the adjective as a noun, twisted cords; \"Wreathed you will make\" does not read."
@@ -2478,9 +2474,6 @@
 - word: "deut.24.11#12"
   english: "him/it"
   why: "ἐν αὐτῷ: the man (resumptive after οὗ); the nearest noun δάνιον gave \"it\". Open form."
-- word: "deut.24.11#13"
-  subject: ""
-  why: "ὁ ἄνθρωπος ... ἐξοίσει: ὁ ἄνθρωπος is the subject; the relative clause between left a second subject \"he/she/it\"."
 - word: "deut.24.13#2"
   sense: give-back
   why: "ἀποδόσει ἀποδώσεις τὸ ἐνέχυρον: giving back the pawn, as the noun ἀπόδοσις \"giving back\"; not repaying."
@@ -2976,9 +2969,6 @@
 - word: "deut.28.58#4"
   sense: do
   why: "ποιεῖν πάντα τὰ ῥήματα τοῦ νόμου: doing the law."
-- word: "deut.28.60#9"
-  english: "which"
-  why: "ἥν: the anguish, a thing; the name Αἴγυπτος gave \"whom\"."
 - word: "deut.28.62#10"
   sense: as-it-were
   why: "ὡσεί of likeness, not of number."
@@ -3082,24 +3072,12 @@
 - word: "deut.25.14#2"
   before: "[there]"
   why: "The subject stays after ἐν τῇ οἰκίᾳ σου: \"will not be in your house measure\" has no subject before its verb."
-- verse: "deut.25.8"
-  why: "ἡ γερουσία is the subject of the plural καλέσουσιν (a collective); the rules left it after αὐτόν, \"they will call him the senate\", naming him the senate (rule fault: collective noun with a plural verb, not in %collectives)."
-  literal:
-    - ["And", 1]
-    - ["the senate", 4, [5, senate, "γερουσία"]]
-    - ["of his/its", 8]
-    - ["city", [6, absorbed], 7]
-    - ["will call", 2]
-    - ["him", 3]
-    - ["and", 9]
-    - ["will say", [10, say, "λέγω"]]
-    - ["to him/it,", 11]
-    - ["and", 12]
-    - ["having stood", 13]
-    - ["he say,", 14]
-    - ["I do not wish", 15, 16]
-    - ["to take", 17]
-    - ["her;", 18]
+- word: "deut.25.8#11"
+  english: "him/it"
+  why: "αὐτῷ: \"him/it\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
+- word: "deut.25.8#18"
+  english: "her"
+  why: "αὐτήν: \"her\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
 # Deuteronomy 29-30
 - word: "deut.29.1#1"
   after: "[are]"

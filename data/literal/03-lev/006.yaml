@@ -39,7 +39,7 @@
     - ["concerning", 22]
     - ["robbery,", 23]
     - ["or", 24]
-    - ["he/she/it wronged", 25]
+    - ["wronged", 25]
     - ["[in]"]
     - ["anything", [26, anything]]
     - ["the neighbor,", 27, 28]
@@ -112,8 +112,8 @@
     - ["unjustly,", 8]
     - ["and", 9]
     - ["he/she/it will make good", [10, make-good, "ἀποτίνω"]]
-    - ["it", 11]
-    - ["the principal,", 12, 13]
+    - ["the principal", 12, 13]
+    - ["itself,", [11, intensive]]
     - ["and", 14]
     - ["the fifth", 15, [16, fifth, "πέμπτος"]]
     - ["he/she/it will add", [17, add, "προστίθημι"]]
@@ -422,7 +422,7 @@
     - ["ever", 19]
     - ["touch", 20]
     - ["them", 21]
-    - ["he/she/it will be sanctified.", [22, sanctify, "ἁγιάζω"]]
+    - ["will be sanctified.", [22, sanctify, "ἁγιάζω"]]
 
 - verse: 19
   status: draft
@@ -659,7 +659,7 @@
     - ["to appease", [19, appease, "ἐξιλάσκομαι"]]
     - ["in", 20]
     - ["the holy,", 21, 22]
-    - ["he/she/it will not be eaten,", 23, [24, eat, "βιβρώσκω"]]
+    - ["will not be eaten,", 23, [24, eat, "βιβρώσκω"]]
     - ["in", 25]
     - ["fire", 26]
     - ["he/she/it will be burned up.", 27]

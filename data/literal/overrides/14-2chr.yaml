@@ -1583,9 +1583,6 @@
 - word: "2chr.7.7#22"
   sense: because
   why: "ὅτι τὸ θυσιαστήριον ... οὐκ ἐξεποίει: the reason he offered in the court."
-- word: "2chr.7.7#31"
-  subject: ""
-  why: "τὸ θυσιαστήριον ... ὃ ἐποίησεν Σαλωμὼν οὐκ ἐξεποίει: the altar, stated before the relative clause, is the subject; no pronoun."
 - word: "2chr.7.7#37"
   english: "manaa"
   why: "τὰ μαναά: the indeclinable foreign word kept as in 4 Kgdms 17:4, an offering named beside τὰ ὁλοκαυτώματα and τὰ στέατα; the plural article gave \"manaas\"."
@@ -2100,9 +2097,6 @@
 - word: "2chr.1.4#10"
   sense: because
   why: "ὅτι ἡτοίμασεν αὐτῇ σκηνήν gives the reason the ark was not at Gibeon."
-- word: "2chr.1.5#14"
-  subject: ""
-  why: "τὸ θυσιαστήριον ... ὃ ἐποίησεν Βεσελεήλ ... ἐκεῖ ἦν: the altar, stated before the relative clause, is the subject; \"he/she/it was\" added a pronoun."
 - word: "2chr.1.8#17"
   sense: make-king
   why: "ἐβασίλευσάς με: causative with an object, \"made me king\" (as 2chr.36.10#22)."
@@ -2365,9 +2359,6 @@
 - word: "2chr.11.4#19"
   sense: because
   why: "ὅτι παρ’ ἐμοῦ ἐγένετο: the reason not to fight."
-- word: "2chr.11.10#10"
-  english: "which"
-  why: "ἥ ἐστιν τοῦ Ἰούδα: a town (Hebron, or the cities listed), not a person; the name counted as a person gave \"who\"."
 - word: "2chr.11.12#10"
   sense: make-strong
   why: "κατίσχυσεν αὐτάς: transitive, made the cities strong (as 2chr.35.2#10)."
@@ -2885,32 +2876,6 @@
     - ["out of", 48]
     - ["my", 50]
     - ["hand.", 49]
-- verse: "2chr.32.25"
-  why: "ὃ ἔδωκεν αὐτῷ ἀπέδωκεν Ἑζεκίας: αὐτῷ belongs to ἔδωκεν inside the relative clause (what was given to him); the rules moved it after the main verb, \"Hezekiah repaid to him/it\", across the clause boundary (NEW rule fault: an object pronoun before a verb moved after the next clause's verb when that verb's subject moved)."
-  literal:
-    - ["And", 1]
-    - ["not", 2]
-    - ["according to", 3]
-    - ["the repayment", 4, 5]
-    - ["which", 6]
-    - ["he/she/it gave", 7]
-    - ["to him/it", 8]
-    - ["Hezekias", 10]
-    - ["repaid,", 9]
-    - ["rather", 11]
-    - ["his", 15]
-    - ["heart", [13, absorbed], 14]
-    - ["was raised high;", [12, raise-high, "ὑψόω"]]
-    - ["and", 16]
-    - ["wrath", 20]
-    - ["came to be", 17]
-    - ["upon", 18]
-    - ["him", 19]
-    - ["and", 21]
-    - ["upon", 22]
-    - ["Iouda", [23, name, "Ἰουδά"]]
-    - ["and", 24]
-    - ["Ierousalem.", [25, name, "Ἰερουσαλήμ"]]
 - verse: "2chr.31.13"
   why: "διὰ Χωνενίου καὶ Σεμεεὶ τοῦ ἀδελφοῦ αὐτοῦ: the apposition shares Shimei's case, \"Shimei his brother\"; the rules gave \"Shimei of his brother\", making Shimei the brother's, and an english override cannot remove the possessive's \"of\" (as 2chr.14.2)."
   literal:

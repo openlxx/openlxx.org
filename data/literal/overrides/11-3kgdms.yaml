@@ -39,10 +39,6 @@
 - word: "3kgdms.3.17#9"
   sense: master
   why: "κύριε: the woman addresses the king."
-- word: "3kgdms.3.18#20"
-  sense: same
-  english: "same"
-  why: "κατὰ τὸ αὐτό, \"according to the same\" (together), as Exodus 26:24."
 - word: "3kgdms.3.20#3"
   sense: in-middle
   english: "in middle"
@@ -283,8 +279,6 @@
   why: "ἐλάλησεν αὐτοῖς τὰ αὐτά: the object, \"spoke to them the same [things]\", not the subject."
 - word: "3kgdms.12.24r#23"
   tag: "P-APN"
-  sense: same
-  english: "same"
   after: "[things]"
   why: "τὰ αὐτά: \"the same [things]\", the object of ἐλάλησεν; the sense same still renders the pronoun \"them\" (rule fault, as κατὰ τὸ αὐτό)."
 - word: "3kgdms.12.24r#36"
@@ -312,9 +306,6 @@
   sense: present
   why: "παρέστησεν ... τοὺς ἱερεῖς: transitive, he stationed the priests; \"stood by ... the priests\" read the priests as the subject."
 # 3kgdms 7-8
-- word: "3kgdms.7.1a#4"
-  english: "to himself"
-  why: "ἑαυτῷ ᾠκοδόμησεν Σαλωμών: the reflexive is the subject Solomon, named after the verb; the rule looks for the subject only after the pronoun's own verb."
 - word: "3kgdms.7.6#3"
   tag: "N-OI"
   why: "τὸ αἰλὰμ τῶν στύλων: a foreign word left untranslated, lowercase with the article, a part of the building with its length and breadth; not the land Αἰλάμ."
@@ -357,10 +348,6 @@
 - word: "3kgdms.7.21#6"
   tag: "N-OI"
   why: "τοῦ αἰλὰμ τοῦ ναοῦ: the porch, not Elam."
-- word: "3kgdms.7.23#19"
-  sense: same
-  english: "same"
-  why: "τὸ αὐτό: αὐτός with the article is \"the same\", not \"the it\"."
 - word: "3kgdms.7.29#13"
   tag: "N-NPN"
   why: "λέοντες καὶ βόες καὶ χερουβείν: nominative, joined to the lions and oxen; the indeclinable read as a genitive."
@@ -398,9 +385,6 @@
 - word: "3kgdms.7.49#14"
   tag: "N-OI"
   why: "κατὰ πρόσωπον τοῦ δαβείρ: a foreign word left untranslated, lowercase with the article, a part of the house before which the lampstands stand; not the town Δαβείρ."
-- word: "3kgdms.8.1#14"
-  english: "of himself"
-  why: "τὸν οἶκον ἑαυτοῦ: the reflexive is Solomon, the subject of συνετέλεσεν; \"itself\" came from the nearest noun."
 - word: "3kgdms.8.1#22"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Σαλωμών: the name in apposition to the subject (rule fault as 7:13)."
@@ -967,71 +951,12 @@
 - word: "3kgdms.11.42#8"
   after: "[were]"
   why: "αἱ ἡμέραι ... τεσσεράκοντα ἔτη: verbless clause."
-- verse: "3kgdms.11.43"
-  why: "ὡς ἤκουσεν Ἰεροβοὰμ υἱὸς Ναβάτ: Nebat is the son's genitive, but the rules moved the subject without it and left \"heard Nebat\" (ursinia-vff.63: anarthrous subject's genitive left behind; a tag override does not help). Also καὶ αὐτοῦ ἔτι ὄντος, a genitive absolute with the pronoun first, \"he further being\" (the rules gave \"him further of being\"), and ὁ βασιλεὺς Σαλωμών, \"the king Solomon\" (rule fault: βασιλεύς + name)."
-  literal:
-    - ["And", 1]
-    - ["Salomon", [3, name, "Σαλωμών"]]
-    - ["lay down", 2]
-    - ["with", 4]
-    - ["his", 7]
-    - ["fathers,", [5, absorbed], 6]
-    - ["and", 8]
-    - ["they buried", 9]
-    - ["him", 10]
-    - ["in", 11]
-    - ["city", 12]
-    - ["of Dauid", 13]
-    - ["his", 16]
-    - ["father.", [14, absorbed], 15]
-    - ["And", 17]
-    - ["it came to be", 18]
-    - ["as", 19]
-    - ["Ieroboam", [21, name, "Ἰεροβοάμ"]]
-    - ["son", 22]
-    - ["of Nabat", [23, name, "Ναβάτ"]]
-    - ["heard,", 20]
-    - ["and", 24]
-    - ["he", 25]
-    - ["further", 26]
-    - ["being", 27]
-    - ["in", 28]
-    - ["Aigyptos,", 29]
-    - ["as", 30]
-    - ["he/she/it fled", 31]
-    - ["out of", 32]
-    - ["face", 33]
-    - ["of Salomon", [34, name, "Σαλωμών"]]
-    - ["and", 35]
-    - ["was seated", 36]
-    - ["in", 37]
-    - ["Aigyptos,", 38]
-    - ["to go straight;", [39, go-straight, "κατευθύνω"]]
-    - ["and", 40]
-    - ["he/she/it comes", 41]
-    - ["into", 42]
-    - ["his", 45]
-    - ["city", [43, absorbed], 44]
-    - ["into", 46]
-    - ["the land", 47, [48, land]]
-    - ["of Sareira", [49, name, "Σαρειρά"]]
-    - ["the [one] in", 50, 51]
-    - ["mountain", 52]
-    - ["of Ephraim.", 53]
-    - ["And", 54]
-    - ["the king", 55, 56]
-    - ["Salomon", [57, name, "Σαλωμών"]]
-    - ["lay down", 58]
-    - ["with", 59]
-    - ["his", 62]
-    - ["fathers,", [60, absorbed], 61]
-    - ["and", 63]
-    - ["Rhoboam", 65]
-    - ["his", 67]
-    - ["son", 66]
-    - ["reigned", 64]
-    - ["in place of", [68, in-place-of, "ἀντί"]]
-    - ["him.", 69]
+- word: "3kgdms.11.43#27"
+  helper: ""
+  why: "ὄντος: helper \"\", as the verse was reviewed when pinned."
+- word: "3kgdms.11.43#25"
+  english: "he"
+  why: "αὐτοῦ: \"he\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
 - verse: "3kgdms.11.15"
   why: "ἐν τῷ ἐξολεθρεῦσαι Δαυεὶδ τὸν Ἐδώμ: David is the infinitive's subject and Edom (with its article) its object; the rules made both a possessive, \"in David Edom's destroying utterly\". Rule fault: of two names after a transitive articular infinitive, the one with the accusative article is the object."
   literal:
@@ -2437,9 +2362,6 @@
 - word: "3kgdms.21.5#13"
   sense: why
   why: "Τί τὸ πνεῦμά σου τεταραγμένον: \"Why\", not \"What\"."
-- word: "3kgdms.21.6#4"
-  english: "her"
-  why: "πρὸς αὐτήν: Jezebel, named only by an indeclinable name in the verse before (README: such a woman stays her/it unless an override says her)."
 - word: "3kgdms.21.6#5"
   sense: because
   why: "Ὅτι ἐλάλησα: Ahab answers Jezebel's why with the reason."

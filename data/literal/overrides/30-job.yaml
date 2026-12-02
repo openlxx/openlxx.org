@@ -491,9 +491,6 @@
 - word: "job.3.23#2"
   after: "[is]"
   why: "θάνατος ἀνδρὶ ἀνάπαυμα is a verbless clause: \"Death to man [is] resting place\"."
-- word: "job.3.25#5"
-  subject: ""
-  why: "φόβος ... ἦλθέν μοι: fear, stated before the relative clause, is the subject; the rules doubled it."
 - word: "job.3.25#10"
   subject: ""
   why: "καὶ ὃν ἐδεδοίκειν, συνήντησέν μοι: the relative clause is the subject, \"and which I had been afraid of met with me\"."
@@ -1437,10 +1434,6 @@
 - word: "job.33.6#6"
   sense: also
   why: "ὡς καὶ ἐγώ: \"as also I\"."
-- word: "job.33.6#10"
-  sense: same
-  english: "same"
-  why: "ἐκ τοῦ αὐτοῦ: \"out of the same\", not the pronoun."
 - word: "job.33.12#10"
   tag: "A-NSM"
   why: "αἰώνιος (two endings) agrees with ὁ ἐπάνω βροτῶν, masculine; the feminine tag gave \"she\"."
@@ -2083,25 +2076,12 @@
     - ["my", 10]
     - ["strides", [8, absorbed], [9, stride, "διάβημα"]]
     - ["be counted?", {cont: 11}]
-- verse: "job.31.15"
-  why: "ἐν τῇ αὐτῇ κοιλίᾳ is attributive αὐτός 'the same belly'; the rules gave 'the to her/it to belly' and a (sense same) override did not remove the pronoun helper. καί twice adverbial 'also'."
-  literal:
-    - ["Whether", 1]
-    - ["not", 2]
-    - ["as", 3]
-    - ["also", [4, also]]
-    - ["I", 5]
-    - ["came to be", 6]
-    - ["in", 7]
-    - ["womb,", 8]
-    - ["also", [9, also]]
-    - ["those", 10]
-    - ["have come to be?", 11]
-    - ["But", 13]
-    - ["we have come to be", 12]
-    - ["in", 14]
-    - ["the same", 15, [16, same]]
-    - ["belly.", 17]
+- word: "job.31.15#4"
+  sense: also
+  why: "καὶ: sense also here, as the verse was reviewed when pinned."
+- word: "job.31.15#9"
+  sense: also
+  why: "καὶ: sense also here, as the verse was reviewed when pinned."
 - verse: "job.31.25"
   why: "πολλοῦ πλούτου μου γενομένου: genitive absolute with its predicate πολλοῦ first; the rules gave 'I was gladdened of many my wealth having come to be'. Rendered by the genitive-absolute rule, subject first in the nominative."
   literal:
