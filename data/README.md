@@ -44,6 +44,11 @@ against the JSON Schema (draft 2020-12) for its kind in `schema/`:
 Hebrew or other translations when data/AGENTS.md rule 21 was made (location,
 then the terms found); `make gsb/lint` allows only those (#177).
 
+`name-exceptions.tsv` lists the name senses whose gloss is set by
+hand rather than by the transliteration scheme of rule 8 (#182,
+`src/gsb/names.ts`), one `lemma<TAB>sense<TAB>why` per line;
+`make gsb/lint` checks every other name gloss against the scheme.
+
 Segments, refs and names are defined once, in
 [`segments.schema.json`](schema/segments.schema.json). Each file's first line
 names its schema, so an editor with a YAML language server checks it as you

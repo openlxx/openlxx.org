@@ -79,9 +79,18 @@ notes cite beads from the project's first home, jamesaorson/ursinia
    English form follows from the Greek, coin one from the Greek. In the
    owner's words: "We don't care about traditional English forms. We want to
    be faithful to the Greek renderings in English, even making them up if we
-   must." The Greek form is visible on hover. The transliteration scheme is
-   to be proposed for the owner's approval in #182, which then re-renders
-   every name; until then, leave the existing name glosses as they are.
+   must." The Greek form is visible on hover. **The transliteration scheme**
+   (owner-approved 2026-12-01, #182, recorded on the issue) is in
+   `src/gsb/names.ts`: a name's gloss is its lemma transliterated letter for
+   letter (Μωϋσῆς Moyses, Ἰερουσαλήμ Ierousalem, Εὕα Heua, Χαναάν Chanaan),
+   with its possessive (Abraam's); a gentilic takes its Greek plural
+   (Χαναναῖος Chananaios / Chananaioi, with `plural:` and `gentilic: true`).
+   Where Swete prints a genuinely different form of a name, that form is its
+   own lemma (Ἰερουσαλήμ beside Ἱεροσόλυμα); a pure ει/ι spelling variant
+   stays under one lemma (Ἰερειχώ under Ἰεριχώ). `make gsb/lint` checks every
+   name gloss against the scheme; a sense rendered by hand is listed, with
+   its reason, in `data/name-exceptions.tsv`. θεός "God", κύριος
+   "Lord" and the other lowercase lemmas are translated, not transliterated.
 9. **Two English layers per verse:**
    - `literal` (hyper-literal), done first:
      - English word order changed only as far as grammar requires.

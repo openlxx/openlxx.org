@@ -27,6 +27,7 @@ import {
   checkChapter,
   checkGlossFiles,
   checkGreekOnly,
+  checkNames,
   type Glosses,
   glossFiles,
   glossReasoning,
@@ -39,6 +40,7 @@ import {
   readGlossFile,
   readGreekTable,
   readLiteralChapter,
+  readNameExceptions,
   readTranslation,
   sortStrings,
   translationDir,
@@ -49,6 +51,7 @@ import {
 const GLOSSES = "data/lexicon/glosses/";
 const AVOID = "data/lexicon/readable-avoid.yaml";
 const GREEK_ONLY_BASELINE = "data/greek-only-baseline.tsv";
+const NAME_EXCEPTIONS = "data/name-exceptions.tsv";
 
 /** What a run printed and its exit code. */
 export interface CheckResult {
@@ -84,6 +87,8 @@ function usage(): string {
     "  - reasoning (concordance whys, translation notes, literal override and",
     "    phrase whys) does not appeal to the Hebrew, the Latin or other",
     `    translations (data/AGENTS.md rule 21), beyond the hits in ${GREEK_ONLY_BASELINE}`,
+    "  - each proper name's gloss is its lemma transliterated by the #182 scheme",
+    `    (data/AGENTS.md rule 8), with its possessive and Greek plural, unless ${NAME_EXCEPTIONS} lists it`,
     "Exits 1 and names file, verse and fix for each problem. Run as `make gsb/lint`.",
     "",
     "--uses LEMMA lists every literal-layer use of LEMMA (as in data/greek/ and",
@@ -394,6 +399,9 @@ function main(args: string[], out: string[], err: string[]): void {
     // A broken concordance would make every chapter's lemmas look missing.
     ...(glossErrors.length === 0 ? books.flatMap((b) => checkBook(b, glosses, avoid, warn)) : []),
     ...greekOnly,
+    ...(glossErrors.length === 0
+      ? checkNames(glossEntries, readNameExceptions(NAME_EXCEPTIONS)).map((m) => GLOSSES + ": " + m)
+      : []),
   ];
   const chapters = books
     .map((b) => chapterFiles(b).filter((f) => chapterFileNumber(f) !== false).length)

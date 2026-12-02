@@ -1,0 +1,6 @@
+# Name senses rendered by hand, not by the #182 transliteration scheme
+# (src/gsb/names.ts; data/AGENTS.md rule 8). make gsb/lint checks every other
+# name gloss against the scheme and fails on a line here that names no name
+# sense. Add a line only with a reason the scheme cannot give the gloss.
+lemma	sense	why
+Ἑβραῖος	woman	The feminine Ἑβραία (Exodus 1:16, 19) under the lemma Ἑβραῖος: the gloss is the feminine, Hebraia / Hebraiai, not the lemma.

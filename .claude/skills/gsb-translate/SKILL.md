@@ -107,12 +107,15 @@ Columns: `kind form count table-lemma first context`. Kinds:
     declines it; lemma = the Greek name as the text gives it in the
     nominative. Concordance sense name `name`, gloss **rendered from the
     Greek form** (rule 8, owner 2026-12-01): never the traditional English
-    form because English Bibles use it; where no English form follows from
-    the Greek, coin one from the Greek. The transliteration scheme awaits
-    the owner's approval in #182: until then, reuse a name's existing gloss,
-    and for a new name write the Greek transliterated letter for letter and
-    flag it in your report. The `why` names the Greek form only, with no
-    appeal to the Hebrew name.
+    form because English Bibles use it. The gloss is the lemma
+    transliterated by the owner's scheme (#182, `src/gsb/names.ts`:
+    Μωϋσῆς Moyses, Χαναάν Chanaan; `make gsb/lint` names the expected form),
+    plus its possessive if used (Abraam's). A gentilic gets its Greek plural
+    and two fields: `plural: "Chananaioi"`, `gentilic: true`, gloss
+    `["Chananaios", "Chananaioi"]`. Where Swete prints a genuinely different
+    form of a name than an existing lemma (Ἰερουσαλήμ, not Ἱεροσόλυμα), give
+    it its own lemma; an ει/ι spelling variant takes the existing lemma. The
+    `why` names the Greek form only, with no appeal to the Hebrew name.
   - **Swete's misprints** kept in the transcription: analyze as the
     intended word (lemma and tag of the word Swete meant) and say so in the
     note: `Swete prints X, a misprint for Y`.
