@@ -8,7 +8,7 @@
     "node": ">=22.0.0"
   },
   "scripts": {
-    "build": "tsc --outDir \"${BUILD_DIR:-build}\" && npm run build:web",
+    "build": "tsc -p tsconfig.build.json --outDir \"${BUILD_DIR:-build}\" && npm run build:web",
     "dev": "tsx src/main.ts",
     "council:admin": "tsx src/council/admin-cli.ts",
     "council:db": "tsx src/council/db-cli.ts",
