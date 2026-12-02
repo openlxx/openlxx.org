@@ -24,7 +24,7 @@ import {
 import { Fragment, type ReactNode } from "react";
 import { LAYERS, locate, units, type Layer, type Unit } from "../../src/council/anchors";
 import { diffWords } from "../../src/council/diff";
-import { Crumbs, names } from "./Reading";
+import { ChapterHeading, Crumbs, names, VerseNumber } from "./Reading";
 import { GreekWords } from "./Study";
 
 const signIn = (next: string) => `${SIGN_IN}?${new URLSearchParams({ next })}`;
@@ -62,7 +62,7 @@ export function ReviewPage({ review }: { review: Review }) {
           verse={one}
           at={at}
           verses={verses}
-          title={`${chapter.title}${/^\d+$/.test(chapter.label) ? ":" : ", verse "}${one.verse}`}
+          title={`${chapter.title}:${one.verse}`}
           here={reviewHref(slug, chapter.label, one.verse)}
           back={`${chapterReview}#${one.anchor}`}
           backLabel={`Verse ${one.verse} in ${chapter.title}`}
@@ -81,7 +81,7 @@ function ChapterPage({ review, verses }: { review: Review; verses: StudyVerse[] 
   const needy = verses.filter((v) => stage(council, v.ref).needs);
   return (
     <>
-      <h1>{chapter.title}</h1>
+      <ChapterHeading chapter={chapter} />
       <p className="subline">
         Review · {tally(council, verses)}. <a href={chapterHref(slug, chapter.label)}>Read</a> ·{" "}
         <a href={studyHref(slug, chapter.label)}>Study</a> ·{" "}
@@ -411,9 +411,7 @@ function ReviewVerse({
   return (
     <div className={classes.join(" ")} id={verse.anchor}>
       <div className="vhead">
-        <a className="vn" href={href} aria-label={label}>
-          {verse.verse}
-        </a>
+        <VerseNumber verse={verse} href={href} label={label} />
       </div>
       <div className="vbody">
         <GreekWords

@@ -673,8 +673,27 @@ kbd {
     text-decoration: underline;
   }
 }
-.verse:target {
+.verse:target,
+.verse:has(.anchor:target) {
   background: var(--surface);
+}
+/* A verse's numbers in English Bibles and the Septuagint where they differ
+   from its own (#67), small under it; a chapter with them widens the column. */
+.verses:has(.vn-alt) .verse {
+  grid-template-columns: var(--space-5) minmax(0, 1fr);
+}
+.vn-alt {
+  display: block;
+  line-height: 1.3;
+}
+.vn-alt span {
+  display: block;
+}
+.vn .anchor {
+  scroll-margin-top: var(--space-2);
+}
+h1 .alt {
+  color: var(--text-secondary);
 }
 .en.missing {
   font-style: italic;

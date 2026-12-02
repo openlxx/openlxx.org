@@ -19,7 +19,7 @@ import {
   type StudyWord,
 } from "./page";
 import { Options } from "./Options";
-import { Crumbs, DRAFT_NOTE, names } from "./Reading";
+import { ChapterHeading, Crumbs, DRAFT_NOTE, names, VerseNumber } from "./Reading";
 
 /**
  * What the readable choice shows here, seen only while it is chosen: only
@@ -108,7 +108,7 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
         book={{ english: chapter.book.english, href: toStudy(chapter.book.href) }}
       />
       <p className="eyebrow">Study edition</p>
-      <h1>{chapter.title}</h1>
+      <ChapterHeading chapter={chapter} />
       <p className="note">{DRAFT_NOTE}</p>
       <p className="note">
         Under each Greek word is the English it is translated by. Choose a word for its lemma,
@@ -255,9 +255,7 @@ function VerseView({
       }}
     >
       <div className="vhead">
-        <a className="vn" href={`#${anchor}`} aria-label={`Verse ${verse.verse}`}>
-          {verse.verse}
-        </a>
+        <VerseNumber verse={verse} href={`#${anchor}`} />
         {ready && spoken.length > 0 && (
           <button
             type="button"

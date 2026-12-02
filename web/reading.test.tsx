@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { renderToString } from "react-dom/server";
 import { beforeAll, describe, expect, it } from "vitest";
 import { readReading } from "./reading.js";
+import { verseNumbers } from "./src/page.js";
 import { App } from "./src/App.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
@@ -77,10 +78,81 @@ describe("the reading text from the database", () => {
     });
   });
 
+  it("shows a psalm's Hebrew number and each verse's English one, with ids in both (#67)", () => {
+    const chapter = reading.chapters.find((c) => c.title === "Psalms 22")!;
+    expect(chapter.alt).toBe("Hebrew 23");
+    const html = renderToString(<App page={{ kind: "chapter", chapter }} />).replace(
+      /<!-- -->/g,
+      ""
+    );
+    expect(html).toContain('<h1>Psalms 22<span class="alt"> (Hebrew 23)</span></h1>');
+    // Ps 22 (Heb 23): the title runs on into verse 1, so the verse numbers match.
+    expect(html).toContain('id="psalm-23-1"');
+    expect(html).toContain('id="lxx-psalm-22-1"');
+    const three = reading.chapters.find((c) => c.title === "Psalms 3")!;
+    expect(three.alt).toBeUndefined();
+    expect(three.items[0]).toMatchObject({ verse: "1", anchor: "lxx-psalm-3-1" });
+    expect(three.items[1]).toMatchObject({
+      verse: "2",
+      anchor: "psalm-3-1",
+      anchors: ["lxx-psalm-3-2"],
+      numbers: { english: "3:1" },
+    });
+    const html3 = renderToString(<App page={{ kind: "chapter", chapter: three }} />).replace(
+      /<!-- -->/g,
+      ""
+    );
+    expect(html3).toContain(
+      '<a class="vn" href="#psalm-3-1" aria-label="Verse 2, English Bibles 3:1">2<small class="vn-alt"><span>Eng 3:1</span></small><span class="anchor" id="lxx-psalm-3-2"></span></a>'
+    );
+    expect(reading.chapters.find((c) => c.title === "Psalms 9")!.alt).toBe("Hebrew 9-10");
+    expect(reading.chapters.find((c) => c.title === "2 Esdras (Ezra-Nehemiah) 14")!.alt).toBe(
+      "Nehemiah 4"
+    );
+    const dan = reading.chapters.find((c) => c.title === "Daniel 3")!;
+    expect(dan.alt).toBeUndefined();
+    expect(dan.items.find((i) => i.kind === "verse" && i.verse === "91")).toMatchObject({
+      anchor: "daniel-3-24",
+      numbers: { english: "3:24" },
+    });
+    expect(dan.items.find((i) => i.kind === "verse" && i.verse === "24")).toMatchObject({
+      anchor: "lxx-daniel-3-24",
+    });
+  });
+
   it("lists books not yet transcribed with no chapters", () => {
     const judith = reading.books.find((b) => b.english === "Judith")!;
     expect(judith.chapters).toEqual([]);
     const html = renderToString(<App page={{ kind: "books", books: reading.books }} />);
     expect(html).toMatch(/Judith<\/span> <span class="meta">Greek not yet transcribed/);
+  });
+});
+
+describe("a verse's ids and other numbers (#67)", () => {
+  it("names a verse by its English number, and by Swete's and ours where they differ", () => {
+    expect(verseNumbers("genesis", "gen.1.1", "1:1", "genesis.1.1")).toEqual({
+      anchor: "genesis-1-1",
+    });
+    expect(verseNumbers("esther", "esth.1.1a", "A:1", "esther.11.2")).toEqual({
+      anchor: "esther-11-2",
+      anchors: ["lxx-esther-a-1", "esther-1-1a"],
+      numbers: { english: "11:2", lxx: "A:1" },
+    });
+    expect(verseNumbers("jeremiah", "jer.25.15", "32:1", "jeremiah.25.15")).toEqual({
+      anchor: "jeremiah-25-15",
+      anchors: ["lxx-jeremiah-32-1"],
+      numbers: { lxx: "32:1" },
+    });
+    // Swete's number names no lettered verse: 3 Kgdms 2:35a is his 2:35a.
+    expect(verseNumbers("1-kings", "3kgdms.2.35a", "2:35", "1-kings.2.35a")).toEqual({
+      anchor: "1-kings-2-35a",
+    });
+    expect(verseNumbers("2esd", "2esd.1.1", "1:1", "ezra.1.1")).toEqual({
+      anchor: "ezra-1-1",
+      anchors: ["lxx-2esd-1-1"],
+    });
+    expect(verseNumbers("psalm", "ps.151.1", "151:1", null)).toEqual({
+      anchor: "lxx-psalm-151-1",
+    });
   });
 });

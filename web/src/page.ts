@@ -5,11 +5,11 @@
 import type { Layer } from "../../src/council/anchors";
 import type { Stats } from "./stats";
 
-/** A chapter as a link: its address and its name ("Genesis 1", "Esther, addition A"). */
+/** A chapter as a link: its address and its name ("Genesis 1"). */
 export interface ChapterLink {
   href: string;
   title: string;
-  /** The chapter's own label: "1", or a letter for a Greek addition ("A"). */
+  /** The chapter's own label: "1". */
   label: string;
 }
 
@@ -29,9 +29,13 @@ export interface Verse {
   kind: "verse";
   /** "gen.1.1", as in data/ and gsb.sqlite; the council's tables key on it. */
   ref: string;
-  /** The element id, as on the old pages: "genesis-1-1", "esther-a-1". */
+  /** The element id: the English Bible verse's, as on the KJV and BSB pages ("psalm-23-1"); see verseNumbers. */
   anchor: string;
+  /** Its ids in the other numberings, where they differ ("lxx-psalm-22-1"). */
+  anchors?: string[];
   verse: string;
+  /** Its other numbers, shown small beside its own where they differ (#67). */
+  numbers?: OtherNumbers;
   greek: string;
   /** The literal English; null while the verse is not yet translated. */
   english: string | null;
@@ -52,7 +56,56 @@ export interface Line {
 export const isTitle = (v: { lines?: Line[] }): boolean =>
   !!v.lines && v.lines.every((l) => l.kind === "T");
 
-/** Where Swete prints other chapters inside this one (Esther 3:13, addition B, 3:14). */
+/** A verse's number in English Bibles and in Swete's Septuagint, where it differs from its own. */
+export interface OtherNumbers {
+  /** "23:1" (Psalm 22:2), "11:2" (Esther 1:1a). */
+  english?: string;
+  /** "32:1" (Jeremiah 25:15), "A:1" (Esther 1:1a). */
+  lxx?: string;
+}
+
+/**
+ * A verse's ids and other numbers (#67) from its book's SLUG, its REF
+ * ("ps.22.2"), Swete's own number SWETE ("22:2", where the verse begins) and
+ * its English one ENGLISH ("psalm.23.1"; null where English Bibles have no
+ * such verse). The id is the English one, `psalm-23-1`, so links made for
+ * the KJV and BSB pages land on the same verse; Swete's number adds
+ * `lxx-psalm-22-2` where it differs, and a verse with no English number has
+ * only that. A ref that is neither (Esther's additions, `esther-1-1a`) is an
+ * id too. Swete's number names no half or lettered verse, so it differs only
+ * where its chapter or verse number does (not for 3 Kgdms 2:35a).
+ */
+export function verseNumbers(
+  slug: string,
+  ref: string,
+  swete: string | null,
+  english: string | null
+): { anchor: string; anchors?: string[]; numbers?: OtherNumbers } {
+  const own = ref.split(".").slice(1).join(":");
+  const base = (cv: string) => /^[^:]+:[0-9]+/.exec(cv)?.[0] ?? cv;
+  const id = (cv: string) => `${slug}-${cv.toLowerCase().replace(":", "-")}`;
+  const eng = english?.split(".");
+  const engCv = eng ? `${eng[1]}:${eng[2]}` : null;
+  const lxxId =
+    swete !== null && (engCv === null || swete !== base(engCv) || eng?.[0] !== slug)
+      ? `lxx-${id(swete)}`
+      : null;
+  const anchor = english ? english.replaceAll(".", "-") : (lxxId ?? id(own));
+  const anchors = [lxxId, base(own) !== swete && own !== engCv ? id(own) : null].filter(
+    (a): a is string => a !== null && a !== anchor
+  );
+  const numbers: OtherNumbers = {
+    ...(engCv !== null && engCv !== own && { english: engCv }),
+    ...(swete !== null && swete !== base(own) && { lxx: swete }),
+  };
+  return {
+    anchor,
+    ...(anchors.length > 0 && { anchors }),
+    ...(Object.keys(numbers).length > 0 && { numbers }),
+  };
+}
+
+/** Where Swete prints other chapters inside this one (Jeremiah 25:13, then 49:34). */
 export interface Interruption {
   kind: "interruption";
   chapters: ChapterLink[];
@@ -62,6 +115,8 @@ export interface Chapter {
   book: Pick<Book, "slug" | "href" | "english">;
   label: string;
   title: string;
+  /** Its number in English Bibles where that differs: "Hebrew 23" (Psalm 22), "Nehemiah 4" (2 Esdras 14). */
+  alt?: string;
   items: (Verse | Interruption)[];
   prev: ChapterLink | null;
   next: ChapterLink | null;
@@ -110,7 +165,9 @@ export interface StudyVerse {
   kind: "verse";
   ref: string;
   anchor: string;
+  anchors?: string[];
   verse: string;
+  numbers?: OtherNumbers;
   english: string | null;
   readable: string | null;
   draft: boolean;
@@ -517,8 +574,7 @@ export const READ = "/read/";
 export const bookHref = (slug: string) => `${READ}${slug}/`;
 export const chapterHref = (slug: string, label: string) =>
   `${bookHref(slug)}${label.toLowerCase()}/`;
-export const chapterTitle = (english: string, label: string) =>
-  /^\d+$/.test(label) ? `${english} ${label}` : `${english}, addition ${label}`;
+export const chapterTitle = (english: string, label: string) => `${english} ${label}`;
 
 /** The study edition's URL scheme: /study/<slug>/<chapter>/, beside the reading text's. */
 export const STUDY = "/study/";

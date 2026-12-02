@@ -19,7 +19,7 @@ export interface ReviewBook {
   english: string;
   /** The ref's book: 'gen' in 'gen.1.1'. */
   id: string;
-  /** Labels as in the ref ('1', 'A'). */
+  /** Labels as in the ref ('1'). */
   chapters: { label: string; verses: number }[];
 }
 

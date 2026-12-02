@@ -164,6 +164,14 @@ through `councilAuth()` (CSRF, session) and `requireMember` or
   `web/src/App.tsx`, rendered inside
   `web/src/Layout.tsx`; style with the tokens in `web/src/styles.css`, not new
   colors or sizes.
+- Verse ids (#67): a verse's id is its English Bible number,
+  `verses.english_ref` with hyphens (`#psalm-23-1`, `#nehemiah-4-1`), the
+  same ids as the KJV and BSB pages. Where Swete's own number differs it is
+  an id too, `lxx-<slug>-<chapter>-<verse>` (`#lxx-psalm-22-1`,
+  `#lxx-esther-a-1`), and a verse with no English number (a psalm title,
+  Dan 3:24-90) has only that one. The other numbers show small under the
+  verse number, and a chapter numbered otherwise in English says so in its
+  heading ("Psalms 22 (Hebrew 23)"); `verseNumbers` in `web/src/page.ts`.
 - JavaScript is required (#171). Pages and forms may depend on it; do not
   build or keep no-JavaScript fallbacks. `/read/` and `/study/` stay
   prerendered (and the rest of the site with them) for speed and search

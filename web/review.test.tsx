@@ -565,12 +565,12 @@ describe("progress pages", () => {
     const out = render(
       {
         book: { slug: "esther", english: "Esther" },
-        rows: [{ key: "A", name: "A", ...tally }],
+        rows: [{ key: "4", name: "4", ...tally }],
       },
       null
     );
     expect(out).toContain(`<a href="/review/">Review</a>`);
-    expect(out).toContain(`<a href="/review/esther/a/">Esther, addition A</a>`);
+    expect(out).toContain(`<a href="/review/esther/4/">Esther 4</a>`);
     expect(out).toContain(`style="width:20%"`);
   });
 });

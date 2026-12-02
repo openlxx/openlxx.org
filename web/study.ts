@@ -19,7 +19,7 @@ import {
 } from "./src/page.js";
 
 export interface WordRow {
-  anchor: string;
+  ref: string;
   n: number;
   pre: string | null;
   word: string;
@@ -38,7 +38,7 @@ export interface WordRow {
 }
 
 export interface SegmentRow {
-  anchor: string;
+  ref: string;
   layer: "literal" | "readable";
   seg: number;
   text: string;
@@ -54,8 +54,6 @@ export interface SenseRow {
   gloss: string;
   why: string;
 }
-
-const ANCHOR = "lower(b.slug) || '-' || lower(CAST(v.chapter AS TEXT)) || '-' || v.verse";
 
 /** The word audio files (data/audio/word/), to leave out links to files not there. */
 export const audioFiles = (
@@ -92,7 +90,7 @@ export async function queryStudy(
 ): Promise<StudyChapter[]> {
   const slugs = JSON.stringify([...new Set(chapters.map((c) => c.book.slug))]);
   const words = await db.all<WordRow[]>(
-    `SELECT ${ANCHOR} AS anchor, w.n, w.pre, w.word, w.post,
+    `SELECT w.ref, w.n, w.pre, w.word, w.post,
             coalesce(o.lemma, w.lemma) AS lemma, w.strong, w.morph, w.flags, o.sense, o.seg,
             pw.audio, pw.ipa, pl.audio AS lemma_audio, pl.ipa AS lemma_ipa, x.gloss AS lexicon
      FROM words w
@@ -110,7 +108,7 @@ export async function queryStudy(
     ...ids
   );
   const segments = await db.all<SegmentRow[]>(
-    `SELECT ${ANCHOR} AS anchor, s.layer, s.seg, s.text,
+    `SELECT s.ref, s.layer, s.seg, s.text,
             (SELECT group_concat(t.n, ' ') FROM translation_words t
               WHERE t.ref = s.ref AND t.layer = s.layer AND t.seg = s.seg AND t.cont = 0) AS own,
             (SELECT group_concat(t.n, ' ') FROM translation_words t
@@ -163,8 +161,8 @@ export function assembleStudy(
   senseRows: SenseRow[],
   audioFiles: Set<string>
 ): StudyChapter[] {
-  const wordsOf = groupBy(wordRows, (r) => r.anchor);
-  const segsOf = groupBy(segmentRows, (r) => r.anchor);
+  const wordsOf = groupBy(wordRows, (r) => r.ref);
+  const segsOf = groupBy(segmentRows, (r) => r.ref);
   const sensesOf = groupBy(senseRows, (r) => r.lemma);
   const file = (f: string | null) => (f && audioFiles.has(f) ? f : undefined);
   const link = (l: ChapterLink): ChapterLink => ({ ...l, href: toStudy(l.href) });
@@ -173,7 +171,7 @@ export function assembleStudy(
     const parses: Record<string, string> = {};
     const items = chapter.items.map((item): StudyChapter["items"][number] => {
       if (item.kind === "interruption") return { ...item, chapters: item.chapters.map(link) };
-      const all = segsOf.get(item.anchor) ?? [];
+      const all = segsOf.get(item.ref) ?? [];
       const segs = all.filter((s) => s.layer === "literal");
       const readableSegs = all.filter((s) => s.layer === "readable");
       // A segment's English is printed under its last own Greek word: "the
@@ -188,7 +186,7 @@ export function assembleStudy(
           english.set(n, before ? `${before} … ${s.text}` : s.text);
         }
       }
-      const words = (wordsOf.get(item.anchor) ?? []).map((r): StudyWord => {
+      const words = (wordsOf.get(item.ref) ?? []).map((r): StudyWord => {
         if (r.lemma && !lemmas[r.lemma]) {
           lemmas[r.lemma] = {
             senses: (sensesOf.get(r.lemma) ?? []).map(({ sense, gloss, why }) => ({
@@ -224,7 +222,9 @@ export function assembleStudy(
         kind: "verse",
         ref: item.ref,
         anchor: item.anchor,
+        ...(item.anchors && { anchors: item.anchors }),
         verse: item.verse,
+        ...(item.numbers && { numbers: item.numbers }),
         english: item.english,
         readable: item.readable,
         draft: item.draft,
