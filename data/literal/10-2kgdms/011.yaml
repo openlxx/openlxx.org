@@ -722,8 +722,9 @@
     - ["it", 39]
     - ["down;", {cont: 38}]
     - ["and", 40]
-    - ["make strong", [41, make-strong, "κραταιόω"]]
-    - ["it.", 42]
+    - ["make", [41, make-strong, "κραταιόω"]]
+    - ["it", 42]
+    - ["strong.", {cont: 41}]
 
 - verse: 26
   status: draft

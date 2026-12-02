@@ -52,8 +52,9 @@
   literal:
     - ["and", 1]
     - ["the Lord your God", 4, 5, 6, 7]
-    - ["will hand over", 2]
+    - ["will hand", 2]
     - ["them", 3]
+    - ["over", {cont: 2}]
     - ["into", 8]
     - ["your", 11]
     - ["hands,", [9, absorbed], 10]
@@ -109,8 +110,9 @@
     - ["into", 16]
     - ["you,", 17]
     - ["and", 18]
-    - ["will destroy utterly", [19, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["will destroy", [19, destroy-utterly, "ἐξολεθρεύω"]]
     - ["you", 20]
+    - ["utterly", {cont: 19}]
     - ["[with] the speed.", 21, [22, speed, "τάχος"]]
 
 - verse: 5
@@ -256,8 +258,9 @@
     - ["to the [ones] hating", 3, 4]
     - ["according to", 5]
     - ["face", 6]
-    - ["to destroy utterly", [7, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["them;", 8]
+    - ["to destroy", [7, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["them", 8]
+    - ["utterly;", {cont: 7}]
     - ["and", 9]
     - ["he/she/it will not delay", [10, not], 11]
     - ["to the [ones] hating;", 12, 13]
@@ -458,8 +461,9 @@
     - ["I,", 14]
     - ["how", 15]
     - ["will I be able", [16, be-able, "δύναμαι"]]
-    - ["to destroy utterly", [17, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["them?", 18]
+    - ["to destroy", [17, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["them", 18]
+    - ["utterly?", {cont: 17}]
 
 - verse: 18
   status: draft
@@ -579,8 +583,9 @@
   literal:
     - ["And", 1]
     - ["the Lord your God", 4, 5, 6, 7]
-    - ["will hand over", 2]
+    - ["will hand", 2]
     - ["them", 3]
+    - ["over", {cont: 2}]
     - ["into", 8]
     - ["your", 11]
     - ["hands,", [9, absorbed], 10]
@@ -591,8 +596,9 @@
     - ["ruin", [15, ruin, "ἀπώλεια"]]
     - ["until", 17]
     - ["ever", 18]
-    - ["he/she/it destroy utterly", [19, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["them;", 20]
+    - ["he/she/it destroy", [19, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["them", 20]
+    - ["utterly;", {cont: 19}]
 
 - verse: 24
   status: draft
@@ -618,8 +624,9 @@
     - ["face,", 23]
     - ["until", 25]
     - ["ever", 26]
-    - ["he/she/it destroy utterly", [27, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["them.", 28]
+    - ["he/she/it destroy", [27, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["them", 28]
+    - ["utterly.", {cont: 27}]
 
 - verse: 25
   status: draft

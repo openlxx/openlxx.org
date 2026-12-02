@@ -575,8 +575,9 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["I will hand over", 2]
+    - ["I will hand", 2]
     - ["you", 3]
+    - ["over", {cont: 2}]
     - ["into", 4]
     - ["hands", 5]
     - ["of the [ones] seeking", 6, 7]

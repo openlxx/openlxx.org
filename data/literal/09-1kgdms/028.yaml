@@ -258,8 +258,9 @@
     - ["ensnare", {cont: 28}]
     - ["my", 31]
     - ["soul", [29, absorbed], 30]
-    - ["to put to death", 32]
-    - ["it?", 33]
+    - ["to put", 32]
+    - ["it", 33]
+    - ["to death?", {cont: 32}]
 
 - verse: 10
   status: draft

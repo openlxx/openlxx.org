@@ -330,8 +330,9 @@
     - ["Hand over", [15, hand-over, "παραδίδωμι"]]
     - ["the men", 16, 17]
     - ["and", 18]
-    - ["we will put to death", [19, put-to-death, "θανατόω"]]
-    - ["them.", 20]
+    - ["we will put", [19, put-to-death, "θανατόω"]]
+    - ["them", 20]
+    - ["to death.", {cont: 19}]
 
 - verse: 13
   status: draft

@@ -154,8 +154,9 @@
     - ["one", [26, absorbed], 27]
     - ["brother", 28]
     - ["and", 30]
-    - ["put to death", [31, put-to-death, "θανατόω"]]
-    - ["him.", 32]
+    - ["put", [31, put-to-death, "θανατόω"]]
+    - ["him", 32]
+    - ["to death.", {cont: 31}]
 
 - verse: 7
   status: draft
@@ -175,8 +176,9 @@
     - ["his", 18]
     - ["brother", [16, absorbed], 17]
     - ["and", 19]
-    - ["we will put to death", [20, put-to-death, "θανατόω"]]
+    - ["we will put", [20, put-to-death, "θανατόω"]]
     - ["him", 21]
+    - ["to death", {cont: 20}]
     - ["in place of", 22]
     - ["the soul", 23, 24]
     - ["of his", 27]
@@ -945,8 +947,9 @@
     - ["me", 43]
     - ["unrighteousness,", 44]
     - ["and", 45]
-    - ["put to death", [46, put-to-death, "θανατόω"]]
-    - ["me.", 47]
+    - ["put", [46, put-to-death, "θανατόω"]]
+    - ["me", 47]
+    - ["to death.", {cont: 46}]
 
 - verse: 33
   status: draft

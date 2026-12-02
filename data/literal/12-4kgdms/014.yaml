@@ -474,8 +474,9 @@
     - ["into", 16]
     - ["Lacheis,", [17, name, "Λαχείς"]]
     - ["and", 18]
-    - ["put to death", [19, put-to-death, "θανατόω"]]
+    - ["put", [19, put-to-death, "θανατόω"]]
     - ["him", 20]
+    - ["to death", {cont: 19}]
     - ["there.", 21]
 
 - verse: 20

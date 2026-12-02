@@ -42,8 +42,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you will gild over", [2, gild-over, "καταχρυσόω"]]
+    - ["you will gild", [2, gild-over, "καταχρυσόω"]]
     - ["them", 3]
+    - ["over", {cont: 2}]
     - ["with pure", [5, pure]]
     - ["gold,", 4]
     - ["its", 8]
@@ -103,8 +104,9 @@
     - ["unrotting", [6, unrotting, "ἄσηπτος"]]
     - ["timbers,", [5, timber]]
     - ["and", 7]
-    - ["you will gild over", [8, gild-over, "καταχρυσόω"]]
+    - ["you will gild", [8, gild-over, "καταχρυσόω"]]
     - ["them", 9]
+    - ["over", {cont: 8}]
     - ["with gold.", 10]
 
 - verse: 6

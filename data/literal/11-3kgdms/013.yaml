@@ -344,10 +344,10 @@
     - ["which", 21]
     - ["the human", 23, 24]
     - ["of God", [25, unrendered], 26]
-    - ["came up", 22]
     - ["the [one] having come", 27, 28]
     - ["out of", 29]
-    - ["Ioudas.", 30]
+    - ["Ioudas", 30]
+    - ["came up.", 22]
 
 - verse: 13
   status: draft
@@ -617,8 +617,9 @@
     - ["in", 7]
     - ["the way", 8, 9]
     - ["and", 10]
-    - ["put to death", [11, put-to-death, "θανατόω"]]
-    - ["him/it;", 12]
+    - ["put", [11, put-to-death, "θανατόω"]]
+    - ["him/it", 12]
+    - ["to death;", {cont: 11}]
     - ["and", 13]
     - ["his/its", 17]
     - ["body", [15, absorbed], 16]

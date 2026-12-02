@@ -239,8 +239,9 @@
     - ["and", 34]
     - ["Og,", [35, name, "Ὤγ"]]
     - ["whom", 36]
-    - ["you destroyed utterly", [37, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["them.", 38]
+    - ["you destroyed", [37, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["them", 38]
+    - ["utterly.", {cont: 37}]
 
 - verse: 11
   status: draft

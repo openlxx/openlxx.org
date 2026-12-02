@@ -54,36 +54,9 @@
 - word: "josh.1.11#15"
   sense: because
   why: "ὅτι ἔτι τρεῖς ἡμέραι: the reason to prepare provisions."
-- verse: "josh.1.14"
-  why: "αἱ γυναῖκες ὑμῶν καὶ τὰ παιδία ὑμῶν καὶ τὰ κτήνη ὑμῶν κατοικείτωσαν: the three members joined by καί are together the subject of \"let reside\"; the rules split \"let\" before the last member only (rule fault: members joined by καί before a third person imperative). πρότεροι τῶν ἀδελφῶν ὑμῶν: sense earlier, \"earlier than your brothers\", not \"former of\"."
-  literal:
-    - ["Let", [12, reside, "κατοικέω"]]
-    - ["your", 3]
-    - ["women", [1, absorbed], 2]
-    - ["and", 4]
-    - ["your", 7]
-    - ["little children", [5, absorbed], 6]
-    - ["and", 8]
-    - ["your", 11]
-    - ["livestock", [9, absorbed], 10]
-    - ["reside", {cont: 12}]
-    - ["in", 13]
-    - ["the land", 14, [15, land]]
-    - ["which", 16]
-    - ["he/she/it gave", 17]
-    - ["to you;", 18]
-    - ["but", 20]
-    - ["you", 19]
-    - ["will go across", [21, go-across, "διαβαίνω"]]
-    - ["well-girded", [22, well-girded, "εὔζωνος"]]
-    - ["earlier", [23, earlier, "πρότερος"]]
-    - ["than your", 26]
-    - ["brothers,", [24, absorbed], 25]
-    - ["all", 27]
-    - ["the [one] having strength,", 28, [29, have-strength, "ἰσχύω"]]
-    - ["and", 30]
-    - ["you will ally", [31, ally, "συμμαχέω"]]
-    - ["with them", 32]
+- word: "josh.1.14#23"
+  sense: earlier
+  why: "πρότεροι: sense earlier here, as the verse was reviewed when pinned."
 - word: "josh.1.15#11"
   sense: just-as
   why: "ὥσπερ καὶ ὑμᾶς: the plain comparison, \"just as also you\"."
@@ -186,30 +159,9 @@
 - word: "josh.2.21#8"
   subject: "it"
   why: "Κατὰ τὸ ῥῆμα ὑμῶν ἔστω: impersonal, \"let it be\"; \"let be\" does not read."
-- verse: "josh.2.24"
-  why: "πᾶς ὁ κατοικῶν τὴν γῆν ἐκείνην: the participle's object moves with the subject phrase, \"all the [one] residing that land has cowered down\"; the rules left \"that land\" after the verb, reading as its object (rule fault: an articular participle's complement left behind when the subject moves). τὴν γῆν (first): the land, not the earth."
-  literal:
-    - ["And", 1]
-    - ["they said", 2]
-    - ["to", [3, to]]
-    - ["Iesous", 4]
-    - ["that,", 5]
-    - ["[The]"]
-    - ["Lord", 7]
-    - ["handed over", 6]
-    - ["all", 8]
-    - ["the land", 9, [10, land]]
-    - ["in", 11]
-    - ["our", 13]
-    - ["hand,", 12]
-    - ["and", 14]
-    - ["all", 16]
-    - ["the [one] residing", 17, 18]
-    - ["that", 21]
-    - ["land", [19, absorbed], [20, land]]
-    - ["has cowered down", [15, cower-down, "καταπτήσσω"]]
-    - ["from", 22]
-    - ["us.", 23]
+- word: "josh.2.24#10"
+  sense: land
+  why: "γῆν: sense land here, as the verse was reviewed when pinned."
 - word: "josh.3.4#3"
   subject: "it"
   why: "μακρὰν ἔστω ἀνὰ μέσον: impersonal, \"let it be far off\", as Joshua 2:21."
@@ -551,39 +503,6 @@
     - ["milk", 50]
     - ["and", 51]
     - ["honey.", 52]
-- verse: "josh.6.6"
-  why: "Ἰησοῦς ὁ τοῦ Ναυή: the article phrase is an apposition and moves with the subject; the rules left \"went in the [one] of Nun\", which reads as the place entered (rule fault: an articular genitive apposition after a name should move with it)."
-  literal:
-    - ["And", 1]
-    - ["Iesous", 3]
-    - ["the [one] of Naue", 4, [5, unrendered], [6, name, "Ναυή"]]
-    - ["went in", 2]
-    - ["to", [7, to]]
-    - ["the priests", 8, 9]
-- verse: "josh.6.10"
-  why: "μηδὲ ἀκουσάτω μηθεὶς ὑμῶν τὴν φωνήν: ὑμῶν is partitive with μηθείς, \"anyone of you\"; the rules took it as the genitive object of ἀκούω, \"hear you\" (rule fault: the partitive rule after οὐδείς/μηδείς should win over a verb's genitive object)."
-  literal:
-    - ["But", 2]
-    - ["to the people", 1, 3]
-    - ["Iesous", 5]
-    - ["commanded", 4]
-    - ["saying,", 6]
-    - ["Do not cry out,", 7, [8, cry-out, "βοάω"]]
-    - ["nor", 9]
-    - ["let", 10]
-    - ["anyone", [11, anyone, "μηδείς"]]
-    - ["of you", 12]
-    - ["hear", {cont: 10}]
-    - ["the voice,", 13, 14]
-    - ["until", 15]
-    - ["ever", 16]
-    - ["day", 17]
-    - ["he", 18]
-    - ["publish", [19, publish, "διαγγέλλω"]]
-    - ["to cry aloud;", [20, cry-aloud, "ἀναβοάω"]]
-    - ["and", 21]
-    - ["at that time", 22]
-    - ["you will cry aloud.", [23, cry-aloud, "ἀναβοάω"]]
 - verse: "josh.6.21"
   why: "καὶ ἀνεθεμάτισεν αὐτὴν· Ἰησοῦς καί ...: Ἰησοῦς is the subject of ἀνεθεμάτισεν and ὅσα its second object; our transcription has a raised dot after αὐτήν (leaf v1-0462, line 23) that splits them, and the rules then made Joshua a member of the list. Rendered as the grammar reads; the dot is reported for a scan check."
   literal:
@@ -891,36 +810,9 @@
     - ["until", 19]
     - ["this", 22]
     - ["day.", [20, absorbed], 21]
-- verse: "josh.8.5"
-  why: "οἱ κατοικοῦντες Γαί: the participle's object moves with the subject phrase; the rules left \"the [ones] residing go forth Gai\" (rule fault, as josh.7.9). καθάπερ καὶ πρώην: \"even as also previously\"."
-  literal:
-    - ["And", 1]
-    - ["I", 2]
-    - ["and", 3]
-    - ["all", 4]
-    - ["the [ones] with", 5, 6]
-    - ["me", 7]
-    - ["will bring near", [8, bring-near, "προσάγω"]]
-    - ["to", [9, to]]
-    - ["the city,", 10, 11]
-    - ["and", 12]
-    - ["it will be", 13]
-    - ["as", 14]
-    - ["ever", 15]
-    - ["the [ones] residing", 17, 18]
-    - ["Gai", [19, name, "Γαί"]]
-    - ["go forth", [16, go-forth, "ἐξέρχομαι"]]
-    - ["for", [20, for]]
-    - ["meeting", [21, meeting, "συνάντησις"]]
-    - ["to us", 22]
-    - ["even as", 23]
-    - ["also", [24, also]]
-    - ["previously,", [25, previously, "πρώην"]]
-    - ["and", 26]
-    - ["we will flee", [27, flee, "φεύγω"]]
-    - ["from", 28]
-    - ["their", 30]
-    - ["face.", 29]
+- word: "josh.8.5#24"
+  sense: also
+  why: "καὶ: sense also here, as the verse was reviewed when pinned."
 - verse: "josh.8.21"
   why: "ὅτι ἔλαβον τὰ ἔνεδρα τὴν πόλιν: τὰ ἔνεδρα is the subject of ἔλαβον (a neuter plural with a plural verb); the rules gave \"that they took the ambushes the city\", making the ambushes an object (a wrong actor; rule fault: a neuter plural nominative after a plural verb with another accusative after it is the subject). πᾶς Ἰσραήλ \"all Israel\"; μεταβαλόμενοι, the army wheeling around on its pursuers."
   literal:
@@ -1747,31 +1639,6 @@
 - word: "josh.14.15#14"
   before: "[is]"
   why: "μητρόπολις τῶν Ἐνακεὶμ αὕτη: a verbless clause; \"mother city of the Anakim this\" does not read."
-- verse: "josh.14.1"
-  why: "Ἰησοῦς ὁ τοῦ Ναυή: the apposition belongs to the subject Joshua and moves with him; the rules left it after the verb, \"allotted to them the [one] of Nun\", where it reads as the object (rule fault: an articular genitive apposition not moved with its name)."
-  literal:
-    - ["And", 1]
-    - ["these", 2]
-    - ["the [ones] having possessed", 3, [4, possess, "κατακληρονομέω"]]
-    - ["of sons", 5]
-    - ["of Israel", 6]
-    - ["in", 7]
-    - ["the land", 8, [9, land]]
-    - ["of Chanaan,", 10]
-    - ["to whom", 11]
-    - ["Eleazar", 14]
-    - ["the priest", 15, 16]
-    - ["and", 17]
-    - ["Iesous", 18]
-    - ["the [one] of Naue", 19, [20, unrendered], [21, name, "Ναυή"]]
-    - ["and", 22]
-    - ["the rulers", 23, 24]
-    - ["of families", [25, family, "πατριά"]]
-    - ["of tribes", 26]
-    - ["of the sons", 27, 28]
-    - ["of Israel", 29]
-    - ["allotted", 12]
-    - ["to them.", 13]
 - verse: "josh.14.10"
   why: "ὃν τρόπον εἶπεν τοῦτο τεσσερακοστὸν καὶ πέμπτον ἔτος: τοῦτο goes with ἔτος, \"this fortieth and fifth year\", a verbless clause after εἶπεν; the rules made τοῦτο the subject of εἶπεν, \"this said\", a wrong actor (rule fault: a neuter demonstrative before a numeral phrase read as a subject)."
   literal:

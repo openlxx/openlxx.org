@@ -268,8 +268,9 @@
   status: draft
   literal:
     - ["I", 1]
-    - ["will hand over", 2]
+    - ["will hand", 2]
     - ["you", 3]
+    - ["over", {cont: 2}]
     - ["into", 4]
     - ["knife,", 5]
     - ["all", 6]
@@ -452,13 +453,13 @@
     - ["people;", [8, absorbed], 9]
     - ["and", 11]
     - ["voice", 17]
-    - ["will no longer be heard at all", 12, [13, at-all], 14]
-    - ["in", 15]
-    - ["her/it", 16]
     - ["of wailing", [18, wailing, "κλαυθμός"]]
     - ["and", 19]
     - ["voice", 20]
-    - ["of outcry,", 21]
+    - ["of outcry", 21]
+    - ["will no longer be heard at all", 12, [13, at-all], 14]
+    - ["in", 15]
+    - ["her/it,", 16]
 
 - verse: 20
   status: draft
@@ -508,14 +509,14 @@
 - verse: 22
   status: draft
   literal:
-    - ["also", [4, also]]
+    - ["they will not build at all", 1, 2, [3, build, "οἰκοδομέω"]]
+    - ["and", 4]
     - ["others", 5]
-    - ["will not build at all", 1, 2, [3, build, "οἰκοδομέω"]]
     - ["will indwell,", [6, indwell, "ἐνοικέω"]]
     - ["and", 7]
-    - ["also", [11, also]]
+    - ["they will not plant at all", 8, 9, [10, plant, "φυτεύω"]]
+    - ["and", 11]
     - ["others", 12]
-    - ["will not plant at all", 8, 9, [10, plant, "φυτεύω"]]
     - ["will eat.", 13]
     - ["For", 15]
     - ["according to", 14]

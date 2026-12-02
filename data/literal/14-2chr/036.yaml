@@ -322,8 +322,9 @@
     - ["[the]"]
     - ["Lord", 16]
     - ["did not want", 14, 15]
-    - ["to destroy utterly", [17, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["them.", 18]
+    - ["to destroy", [17, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["them", 18]
+    - ["utterly.", {cont: 17}]
 
 - verse: 6
   status: draft

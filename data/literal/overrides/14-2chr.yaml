@@ -395,22 +395,6 @@
 - word: "2chr.19.11#33"
   tag: "V-AAM-2P"
   why: "ἰσχύσατε καὶ ποιήσατε: a command beside the imperative ποιήσατε, \"be strong\", not \"you had strength\"."
-- verse: "2chr.35.17"
-  why: "οἱ υἱοὶ Ἰσραὴλ οἱ εὑρεθέντες: the articular participle belongs to the subject (the sons of Israel who were found there); the subject moved without it, so \"made the [ones] having been found the phasek\" made them the object (rule fault: an articular attributive participle after a subject is left behind when the subject moves)."
-  literal:
-    - ["And", 1]
-    - ["the sons", 3, 4]
-    - ["of Israel", 5]
-    - ["the [ones] having been found", 6, [7, find, "εὑρίσκω"]]
-    - ["made", 2]
-    - ["the phasek", 8, [9, phasek, "φάσεκ"]]
-    - ["to that", 12]
-    - ["season", [10, absorbed], 11]
-    - ["and", 13]
-    - ["the feast", 14, 15]
-    - ["of the unleavened", 16, 17]
-    - ["seven", 18]
-    - ["days.", 19]
 - verse: "2chr.35.18"
   why: "ὃ ἐποίησεν Ἰωσείας ... ὁ εὑρεθεὶς καὶ οἱ κατοικοῦντες ἐν Ἰερουσαλὴμ τῷ κυρίῳ: the relative clause's subject runs to Ἰερουσαλήμ and τῷ κυρίῳ is the dative \"to the Lord\"; the subject move stopped early, leaving \"made the [one] having been found ... the Lord\" (part of the subject as object, the Lord without his helper). πᾶς Ἰουδά is \"all Judah\" (as 35:24)."
   literal:
@@ -578,23 +562,9 @@
 - word: "2chr.5.13#50"
   english: "his/its"
   why: "τὸ ἔλεος αὐτοῦ: the Lord's mercy (τῷ κυρίῳ in the verse); the rules took the nearest thing, τὸν αἰῶνα, \"its\". Open form."
-- verse: "2chr.5.14"
-  why: "ὅτι ἐνέπλησεν δόξα Κυρίου τὸν οἶκον: Κυρίου is δόξα's genitive; the (genitive \"with\") of ἐμπίμπλημι took it as the verb's object (\"glory filled full with [the] Lord the house\"), as 3 Kingdoms 8:11 (pinned). ὅτι gives the reason."
-  literal:
-    - ["and", 1]
-    - ["the priests", 4, 5]
-    - ["were not able", [6, infinitive], 2, 3]
-    - ["to stand", 7]
-    - ["to minister", [8, minister, "λειτουργέω"]]
-    - ["from", 9]
-    - ["face", 10]
-    - ["of the cloud,", 11, 12]
-    - ["because", [13, because]]
-    - ["glory", 15]
-    - ["of [the] Lord", 16]
-    - ["filled full", 14]
-    - ["the house", 17, 18]
-    - ["of God.", [19, unrendered], 20]
+- word: "2chr.5.14#13"
+  sense: because
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - word: "2chr.26.1#11"
   after: "[was]"
   why: "καὶ αὐτὸς δέκα καὶ ἓξ ἐτῶν: verbless (as 4 Kingdoms 14:21)."
@@ -1577,24 +1547,9 @@
   subject: ""
   before: "[there]"
   why: "καὶ οὐκ ἦν κατὰ τὰ ἀρώματα ἐκεῖνα: existential, \"[there] was not according to those aromatics\" (as 3 Kgdms 8:60); no pronoun."
-- verse: "2chr.7.2"
-  why: "ὅτι ἔπλησεν δόξα Κυρίου τὸν οἶκον: Κυρίου is δόξα's genitive; the (genitive \"with\") of ἔπλησεν took it as the verb's object (\"glory filled with [the] Lord the house\"), as at 3 Kgdms 8:11, pinned the same way. Rule fault (ursinia-vff.66): a genitive right after a nominative subject should go with it, not the verb. ὅτι gives the reason."
-  literal:
-    - ["And", 1]
-    - ["the priests", 4, 5]
-    - ["were not able", 2, 3]
-    - ["to go in", 6]
-    - ["into", 7]
-    - ["the house", 8, 9]
-    - ["of [the] Lord", 10]
-    - ["in", 11]
-    - ["that", 14]
-    - ["season,", [12, absorbed], 13]
-    - ["because", [15, because]]
-    - ["glory", 17]
-    - ["of [the] Lord", 18]
-    - ["filled", [16, fill, "πίμπλημι"]]
-    - ["the house.", 19, 20]
+- word: "2chr.7.2#15"
+  sense: because
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - word: "2chr.7.3#34"
   before: "[is]"
   why: "Ὅτι ἀγαθόν: verbless clause in the song, \"That [is] good\"."
@@ -1824,37 +1779,9 @@
 - word: "2chr.10.1#12"
   sense: make-king
   why: "βασιλεῦσαι αὐτόν: transitive, to make him king (as 3 Kgdms 12:1)."
-- verse: "2chr.10.2"
-  why: "ὡς ἤκουσεν Ἰεροβοὰμ υἱὸς Ναβάτ: Nebat is the father, the genitive of the apposition υἱός; the rules made him the object of ἤκουσεν (\"Jeroboam son heard Nebat\"), a tag override did not move him (rule fault ursinia-vff.66 (2): X υἱὸς Y splits). καὶ αὐτὸς ἐν Αἰγύπτῳ: verbless clause, \"[was]\"."
-  literal:
-    - ["And", 1]
-    - ["it came to be", 2]
-    - ["as", 3]
-    - ["Ieroboam", [5, name, "Ἰεροβοάμ"]]
-    - ["son", 6]
-    - ["of Nabat", [7, name, "Ναβάτ"]]
-    - ["heard,", 4]
-    - ["and", 8]
-    - ["he", 9]
-    - ["[was]"]
-    - ["in", 10]
-    - ["Aigyptos,", 11]
-    - ["as", 12]
-    - ["he/she/it fled", 13]
-    - ["from", 14]
-    - ["face", 15]
-    - ["of Salomon", [16, name, "Σαλωμών"]]
-    - ["the king", 17, 18]
-    - ["and", 19]
-    - ["Ieroboam", [21, name, "Ἰεροβοάμ"]]
-    - ["resided", 20]
-    - ["in", 22]
-    - ["Aigyptos,", 23]
-    - ["and", 24]
-    - ["Ieroboam", [26, name, "Ἰεροβοάμ"]]
-    - ["turned back", 25]
-    - ["out of", 27]
-    - ["Aigyptos.", 28]
+- word: "2chr.10.2#9"
+  after: "[was]"
+  why: "αὐτὸς: [was] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - verse: "2chr.9.8"
   why: "ἐν τῷ ἀγαπῆσαι Κύριον τὸν θεόν σου τὸν Ἰσραήλ: Κύριον τὸν θεόν σου is the infinitive's subject and τὸν Ἰσραήλ its object, \"in the Lord your God's loving Israel\"; the rules read the Lord as the object (\"in loving the Lord your God Israel\"), a false statement. Pinned as 3 Kgdms 10:9 (rule fault ursinia-vff.63: an accusative before a second accusative after a transitive articular infinitive is its subject). τοῦ στῆσαι αὐτόν, purpose, \"to stand him\"."
   literal:
@@ -2816,36 +2743,6 @@
 - word: "2chr.31.21#7"
   english: "in labor"
   why: "ᾧ ἤρξατο ἐργασίᾳ: a dative of manner, \"which he began in labor\"; \"to labor\" read as an infinitive (as 2chr.34.13#12)."
-- verse: "2chr.30.21"
-  why: "οἱ υἱοὶ Ἰσραὴλ οἱ εὑρεθέντες ἐν Ἰερουσαλήμ: the articular participle is the subject's apposition and moves with it; the rules left it after the verb, \"the sons of Israel made the [ones] having been found\", where it reads as the object (rule fault ursinia-vff.63 (6))."
-  literal:
-    - ["And", 1]
-    - ["the sons", 3, 4]
-    - ["of Israel,", 5]
-    - ["the [ones] having been found", 6, [7, find, "εὑρίσκω"]]
-    - ["in", 8]
-    - ["Ierousalem,", [9, name, "Ἰερουσαλήμ"]]
-    - ["made", 2]
-    - ["the feast", 10, 11]
-    - ["of the unleavened", 12, 13]
-    - ["seven", 14]
-    - ["days", 15]
-    - ["in", 16]
-    - ["great", 18]
-    - ["gladness", [17, gladness, "εὐφροσύνη"]]
-    - ["and", 19]
-    - ["singing hymns", [20, sing-hymns, "καθυμνέω"]]
-    - ["to the Lord", 21, 22]
-    - ["day", 23]
-    - ["according to", 24]
-    - ["day,", 25]
-    - ["and", 26]
-    - ["the priests", 27, 28]
-    - ["and", 29]
-    - ["the Leuitai", 30, [31, name, "Λευίτης"]]
-    - ["in", 32]
-    - ["instruments", [33, instrument, "ὄργανον"]]
-    - ["to the Lord.", 34, 35]
 - verse: "2chr.31.7"
   why: "ἤρξαντο οἱ θεμέλιοι σωροὶ θεμελιοῦσθαι: σωροί is nominative with οἱ θεμέλιοι, the foundation piles, the subject; the rules moved only οἱ θεμέλιοι and left \"began piles to be founded\", making the piles the infinitive's subject (rule fault ursinia-vff.63 (1): a subject's appositive left behind)."
   literal:

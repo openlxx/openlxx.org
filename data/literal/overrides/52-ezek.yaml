@@ -1260,36 +1260,12 @@
     - ["the [one] of Banaiou", 43, [44, unrendered], [45, name, "Βαναιού"]]
     - ["the [ones] heading", 46, [47, head, "ἀφηγέομαι"]]
     - ["the people.", 48, 49]
-- verse: "ezek.11.15"
-  why: "οἱ κατοικοῦντες Ἰερουσαλήμ: the rules opened the speech at the name (\"said to them, Jerusalem, Far off\"), and with a tag override left it after \"said to them\"; it is the participle's object and moves with the subject (rule fault). Also in the pin: ἀπέχετε sense be-distant (be far from, not \"have in full\"); ἡ γῆ εἰς κληρονομίαν sense land."
-  literal:
-    - ["Son", 1]
-    - ["of human,", 2]
-    - ["your", 5]
-    - ["brothers", [3, absorbed], 4]
-    - ["and", 6]
-    - ["the men", 7, 8]
-    - ["of your", 11]
-    - ["captivity", [9, absorbed], [10, captivity, "αἰχμαλωσία"]]
-    - ["and", 12]
-    - ["all", 13]
-    - ["the house", 14, 15]
-    - ["of Israel", [16, unrendered], 17]
-    - ["has been completed,", [18, complete, "συντελέω"]]
-    - ["to whom", 19]
-    - ["the [ones] residing", 22, 23]
-    - ["Ierousalem", [24, name, "Ἰερουσαλήμ"]]
-    - ["said", 20]
-    - ["to them,", 21]
-    - ["Far off", 25]
-    - ["you are distant", [26, be-distant]]
-    - ["from", 27]
-    - ["the Lord,", 28, 29]
-    - ["the land", 32, [33, land]]
-    - ["has been given", 31]
-    - ["to us", 30]
-    - ["into", 34]
-    - ["inheritance.", 35]
+- word: "ezek.11.15#26"
+  sense: be-distant
+  why: "ἀπέχετε: sense be-distant here, as the verse was reviewed when pinned."
+- word: "ezek.11.15#33"
+  sense: land
+  why: "γῆ: sense land here, as the verse was reviewed when pinned."
 - word: "ezek.12.19#13"
   tag: "N-ASF"
   why: "τοῖς κατοικοῦσιν Ἰερουσαλήμ: the object of the participle, not the start of the speech (Τούς opens it)."
@@ -3679,27 +3655,6 @@
   subject: ""
   before: "[there]"
   why: "ἔσται ὑμῖν τὸ πάσχα ἑορτή: τὸ πάσχα is the subject; \"he/she/it will be\" gave a second subject; existential, as 30:16."
-- verse: "ezek.45.22"
-  why: "The subject move took ὁ ἀφηγούμενος together with the phrases after it (ἐν ἐκείνῃ τῇ ἡμέρᾳ ὑπὲρ αὐτοῦ καὶ τοῦ οἴκου) before the verb, so \"and the house will make\" made the house an actor (rule fault: a subject phrase swallowing prepositional phrases after it). Greek order kept after the subject."
-  literal:
-    - ["And", 1]
-    - ["the [one] heading", 3, [4, head, "ἀφηγέομαι"]]
-    - ["will make", 2]
-    - ["in", 5]
-    - ["that", 6]
-    - ["day", [7, absorbed], 8]
-    - ["on behalf of", [9, on-behalf-of]]
-    - ["him/it", 10]
-    - ["and", 11]
-    - ["the house", 12, 13]
-    - ["and", 14]
-    - ["on behalf of", [15, on-behalf-of]]
-    - ["all", 16]
-    - ["the people", 17, 18]
-    - ["of the earth", 19, 20]
-    - ["calf", 21]
-    - ["on behalf of", [22, on-behalf-of]]
-    - ["sin.", 23]
 - word: "ezek.45.25#14"
   sense: same
   english: "same"
@@ -3710,9 +3665,6 @@
 - word: "ezek.44.4#16"
   tag: "V-2AAI-1S"
   why: "Ezekiel narrates in the first person (καὶ πίπτω ἐπὶ πρόσωπόν μου): \"I saw\"."
-- word: "ezek.44.11#2"
-  subject: "they"
-  why: "καὶ ἔσονται ... λειτουργοῦντες θυρωροί: the Levites (44:10) will be doorkeepers; θυρωροί is the predicate, not the subject (the rules made other doorkeepers the actors)."
 - word: "ezek.45.2#2"
   before: "[there]"
   why: "καὶ ἔσται ἐκ τούτου ἁγιάσματα: existential; \"And will be out of this sanctuaries\" does not read."
@@ -3723,30 +3675,12 @@
   english: "[on] one"
   why: "μιᾷ τοῦ μηνός: a dative of time, as 45:18."
 # Ezekiel 46-48
-- verse: "ezek.46.2"
-  why: "The subject move took ὁ ἀφηγούμενος together with the phrase after it (κατὰ τὴν ὁδὸν ... τῆς πύλης) before the verb and left τῆς ἔσωθεν as \"will go in inside\" (rule fault: a subject phrase swallowing prepositional phrases after it, as 45:22); τοῦ αἰλάμ is the porch, not Elam (as 40:6)."
-  literal:
-    - ["And", 1]
-    - ["the [one] heading", 3, [4, head, "ἀφηγέομαι"]]
-    - ["will go in", 2]
-    - ["according to", 5]
-    - ["the way", 6, 7]
-    - ["of the ailam", 8, [9, ailam, "αἰλάμ"]]
-    - ["of the gate", 10, 11]
-    - ["inside", [12, attributive], 13]
-    - ["and", 14]
-    - ["will stand", [15, stand, "ἵστημι"]]
-    - ["upon", 16]
-    - ["the porches", 17, [18, porch, "πρόθυρον"]]
-    - ["of the gate,", 19, 20]
-    - ["and", 21]
-    - ["the priests", 23, 24]
-    - ["will make", 22]
-    - ["his", 27]
-    - ["whole burnt offerings", [25, absorbed], 26]
-    - ["and", 28]
-    - ["the [things] of his", 29, 32]
-    - ["salvation.", [30, absorbed], [31, salvation, "σωτήριον"]]
+- word: "ezek.46.2#27"
+  english: "his"
+  why: "αὐτοῦ: of ὁ ἀφηγούμενος, masculine, as reviewed when pinned."
+- word: "ezek.46.2#32"
+  english: "his"
+  why: "αὐτοῦ: of ὁ ἀφηγούμενος, masculine, as reviewed when pinned."
 - word: "ezek.46.7#15"
   sense: ever
   why: "καθὼς ἐάν = καθὼς ἄν (46:11): \"just as ever\", not the conditional \"if\"."

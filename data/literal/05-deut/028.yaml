@@ -446,8 +446,9 @@
     - ["hand,", [18, absorbed], 19]
     - ["until", 21]
     - ["ever", 22]
-    - ["he/she/it destroy utterly", [23, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["you,", 24]
+    - ["he/she/it destroy", [23, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["you", 24]
+    - ["utterly,", {cont: 23}]
     - ["and", 25]
     - ["until", 26]
     - ["ever", 27]
@@ -994,8 +995,9 @@
     - ["you,", 14]
     - ["until", 15]
     - ["ever", 16]
-    - ["he/she/it destroy utterly", [17, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["he/she/it destroy", [17, destroy-utterly, "ἐξολεθρεύω"]]
     - ["you", 18]
+    - ["utterly", {cont: 17}]
     - ["and", 19]
     - ["until", 20]
     - ["ever", 21]
@@ -1074,8 +1076,9 @@
     - ["neck,", [22, absorbed], 23]
     - ["until", 25]
     - ["ever", 26]
-    - ["he/she/it destroy utterly", [27, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["you.", 28]
+    - ["he/she/it destroy", [27, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["you", 28]
+    - ["utterly.", {cont: 27}]
 
 - verse: 49
   status: draft
@@ -1428,8 +1431,9 @@
     - ["you,", 19]
     - ["until", 20]
     - ["ever", 21]
-    - ["he/she/it destroy utterly", [22, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["you.", 23]
+    - ["he/she/it destroy", [22, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["you", 23]
+    - ["utterly.", {cont: 22}]
 
 - verse: 62
   status: draft
@@ -1472,8 +1476,9 @@
     - ["will be gladdened", [13, gladden, "εὐφραίνω"]]
     - ["upon", 15]
     - ["you", 16]
-    - ["to destroy utterly", [17, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["you;", 18]
+    - ["to destroy", [17, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["you", 18]
+    - ["utterly;", {cont: 17}]
     - ["and", 19]
     - ["you will be uplifted", [20, uplift, "ἐξαίρω"]]
     - ["in", 21]

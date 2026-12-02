@@ -102,8 +102,9 @@
     - ["in", 7]
     - ["your", 10]
     - ["truth", [8, absorbed], 9]
-    - ["destroy utterly", [11, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["them.", 12]
+    - ["destroy", [11, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["them", 12]
+    - ["utterly.", {cont: 11}]
 
 - verse: 8
   status: draft

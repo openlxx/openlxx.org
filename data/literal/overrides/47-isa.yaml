@@ -70,15 +70,9 @@
 - word: "isa.65.22#5"
   english: "others"
   why: "ἄλλοι is plural and the subject of ἐνοικήσουσιν: \"others\" (the gloss's plural form); \"another they\" read it as the object (rule fault .69 (17))."
-- word: "isa.65.22#6"
-  subject: ""
-  why: "ἄλλοι is the stated subject (see #5)."
 - word: "isa.65.22#12"
   english: "others"
   why: "ἄλλοι φάγονται: plural subject, as #5."
-- word: "isa.65.22#13"
-  subject: ""
-  why: "ἄλλοι is the stated subject (see #12)."
 - word: "isa.65.22#22"
   before: "[are]"
   why: "κατὰ ... τοῦ ξύλου τῆς ζωῆς αἱ ἡμέραι τοῦ λαοῦ μου: verbless, does not read without it."
@@ -665,27 +659,15 @@
   lemma: "παιδεία"
   tag: "N-NSF"
   why: "ἡ παιδία κυρίου: Swete's spelling of παιδεία (as παιδίας in 50:4), \"the discipline of the Lord\"; not τὰ παιδία \"little children\" (the article ἡ disagreed)."
-- verse: "isa.50.8"
-  why: "ὁ δικαιώσας με: the participle's object με moves with it; the rules left \"me\" as the object of \"draws near\" (rule fault .70 (1)). τίς ὁ κρινόμενός μοι; is verbless: \"[is]\"."
-  literal:
-    - ["Because", [1, because]]
-    - ["the [one] having justified", 3, [4, justify, "δικαιόω"]]
-    - ["me", 5]
-    - ["draws near;", 2]
-    - ["who", 6]
-    - ["[is]"]
-    - ["the [one] being judged", 7, 8]
-    - ["to me?", 9]
-    - ["Let him/her/it withstand", [10, withstand, "ἀνθίστημι"]]
-    - ["me", 11]
-    - ["together;", 12]
-    - ["and", 13]
-    - ["who", 14]
-    - ["[is]"]
-    - ["the [one] being judged", 15, 16]
-    - ["to me?", 17]
-    - ["Let him/her/it draw near", [18, draw-near, "ἐγγίζω"]]
-    - ["to me.", 19]
+- word: "isa.50.8#1"
+  sense: because
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
+- word: "isa.50.8#6"
+  after: "[is]"
+  why: "τίς: [is] supplied after it; the verse does not read without it (as reviewed when pinned)."
+- word: "isa.50.8#14"
+  after: "[is]"
+  why: "τίς: [is] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - word: "isa.50.10#3"
   after: "[is]"
   why: "Τίς ἐν ὑμῖν ὁ φοβούμενος τὸν κύριον; verbless: \"Who in you the [one] fearing\" does not read."
@@ -1094,14 +1076,6 @@
     - ["of spinner", [30, spinner, "ἔριθος"]]
     - ["drawing near", [31, draw-near, "ἐγγίζω"]]
     - ["to cut out.", [32, cut-out, "ἐκτέμνω"]]
-- verse: "isa.40.7"
-  why: "ἐξηράνθη ὁ χόρτος καὶ τὸ ἄνθος ἐξέπεσεν: two clauses, the grass was dried up and the flower fell out; the rules joined the two nouns into one subject of ἐξηράνθη and gave ἐξέπεσεν a second pronoun (rule fault: καί + noun + its own verb is a new clause)."
-  literal:
-    - ["the grass", 2, 3]
-    - ["was dried up", 1]
-    - ["and", 4]
-    - ["the flower", 5, 6]
-    - ["fell out,", 7]
 - verse: "isa.40.26"
   why: "οὐδέν σε ἔλαθεν: οὐδέν is the subject, σε the one not escaped; the rules added \"he/she/it\" beside the subject and left \"you\" before the verb (\"nothing you he/she/it escaped notice\")."
   literal:
@@ -2171,29 +2145,9 @@
 - word: "isa.24.16#9"
   english: "to the"
   why: "Ἐλπὶς τῷ εὐσεβεῖ: the dative \"to the godly\"; the helper was lost after the capital that opens speech."
-- verse: "isa.24.6"
-  why: "οἱ κατοικοῦντες αὐτήν: the subject moved without its participle's object, giving \"sinned it\" (wrong case role, .70 (1)); ὅτι gives the reason."
-  literal:
-    - ["Because of", [1, because-of]]
-    - ["this", 2]
-    - ["imprecation", [3, imprecation, "ἀρά"]]
-    - ["will eat", [4, eat, "ἐσθίω"]]
-    - ["the earth,", 5, 6]
-    - ["because", [7, because]]
-    - ["the [ones] residing", 9, 10]
-    - ["it", 11]
-    - ["sinned;", [8, sin, "ἁμαρτάνω"]]
-    - ["because of", [12, because-of]]
-    - ["this", 13]
-    - ["the [ones] indwelling", 16, [17, indwell, "ἐνοικέω"]]
-    - ["in", 18]
-    - ["the earth", 19, 20]
-    - ["will be", 15]
-    - ["poor,", 14]
-    - ["and", 21]
-    - ["few", 24]
-    - ["humans", 23]
-    - ["will be left.", [22, leave, "καταλείπω"]]
+- word: "isa.24.6#7"
+  sense: because
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - verse: "isa.24.7"
   why: "πάντες οἱ εὐφραινόμενοι τὴν ψυχήν: the accusative of respect goes with the participle; moved without it, it read as the object of \"will sigh\" (.70 (1))."
   literal:
@@ -2572,25 +2526,9 @@
     - ["with", 38]
     - ["you", 39]
     - ["together?", 40]
-- verse: "isa.36.13"
-  why: "τοῦ βασιλέως τοῦ μεγάλου βασιλέως Ἀσσυρίων: one king in apposition; the helper \"of\" on the apposition gave \"of the king of the great king\", a second king (as 36:4 in the nominative; ursinia-vff.63)."
-  literal:
-    - ["And", 1]
-    - ["Rhapsakes", [3, name, "Ῥαψάκης"]]
-    - ["stood", 2]
-    - ["and", 4]
-    - ["cried aloud", 5]
-    - ["to great", 7]
-    - ["voice", 6]
-    - ["in Judean", [8, in-judean, "Ἰουδαιστί"]]
-    - ["and", 9]
-    - ["said,", 10]
-    - ["Hear", 11]
-    - ["the words", 12, 13]
-    - ["of the king", 14, 15]
-    - ["the great", 16, 17]
-    - ["king", 18]
-    - ["of Assyrioi", [19, name, "Ἀσσύριος"]]
+- word: "isa.36.13#16"
+  helper: ""
+  why: "τοῦ: helper \"\", as the verse was reviewed when pinned."
 - verse: "isa.37.1"
   why: "ἐν τῷ ἀκοῦσαι τὸν βασιλέα Ἑζεκίαν: the king is the infinitive's subject, \"in the king Hezekiah's hearing\"; the rule took him as its object (someone hearing the king: false; ursinia-vff.63 infinitives)."
   literal:
@@ -2859,9 +2797,6 @@
 - word: "isa.44.14#1"
   sense: chop
   why: "ἔκοψεν ξύλον ἐκ τοῦ δρυμοῦ: chopped wood out of the thicket, not beat it."
-- word: "isa.44.15#20"
-  subject: "they"
-  why: "τὸ δὲ λοιπὸν εἰργάσαντο θεούς: τὸ λοιπόν is the object; with no pronoun \"the remaining worked gods\" made it the actor (false)."
 - word: "isa.44.17#6"
   english: "god"
   why: "εἰς θεὸν γλυπτόν: an idol, lower case."
@@ -2883,34 +2818,15 @@
 - word: "isa.44.20#20"
   after: "[is]"
   why: "Ψεῦδος ἐν τῇ δεξιᾷ μου: verbless clause."
-- verse: "isa.44.23"
-  why: "σαλπίσατε τὰ θεμέλια τῆς γῆς, βοήσατε ὄρη εὐφροσύνην: the foundations and the mountains are addressed (nominatives as vocatives, like οὐρανοί before); the rules read them as objects (\"blow the foundations\": false) and a vocative tag adds no comma. Written with the addressee commas; ὅτι is the reason to rejoice, βουνοί hills beside mountains."
-  literal:
-    - ["Be gladdened,", 1]
-    - ["heavens,", 2]
-    - ["because", [3, because]]
-    - ["God", [5, unrendered], 6]
-    - ["had mercy on", 4]
-    - ["Israel;", [7, unrendered], 8]
-    - ["blow,", [9, blow, "σαλπίζω"]]
-    - ["the foundations", 10, 11]
-    - ["of the earth,", 12, 13]
-    - ["cry out,", [14, cry-out, "βοάω"]]
-    - ["mountains,", 15]
-    - ["gladness,", [16, gladness, "εὐφροσύνη"]]
-    - ["the hills", 17, [18, hill, "βουνός"]]
-    - ["and", 19]
-    - ["all", 20]
-    - ["the trees", 21, 22]
-    - ["in", [23, attributive], 24]
-    - ["them,", 25]
-    - ["because", [26, because]]
-    - ["God", [28, unrendered], 29]
-    - ["redeemed", [27, redeem, "λυτρόω"]]
-    - ["Iakob,", [30, unrendered], 31]
-    - ["and", 32]
-    - ["Israel", 33]
-    - ["will be glorified.", [34, glorify, "δοξάζω"]]
+- word: "isa.44.23#3"
+  sense: because
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
+- word: "isa.44.23#18"
+  sense: hill
+  why: "βουνοὶ: sense hill here, as the verse was reviewed when pinned."
+- word: "isa.44.23#26"
+  sense: because
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - word: "isa.44.23#10"
   tag: "T-VPN"
   why: "τὰ θεμέλια addressed: the article agrees with the vocative noun."
@@ -3231,27 +3147,6 @@
 - word: "isa.55.1#18"
   sense: price
   why: "ἄνευ ἀργυρίου καὶ τιμῆς: the price paid, beside silver, not honor."
-- verse: "isa.55.2"
-  why: "ἐντρυφήσει ἐν ἀγαθοῖς ἡ ψυχὴ ὑμῶν: the subject moved past the prepositional phrase without its article and possessive (\"soul will indulge in good your\"). Rule fault: a subject move past a phrase leaves its possessive behind."
-  literal:
-    - ["Why", [1, why-phrase], [2, why]]
-    - ["do you value", [3, value, "τιμάω"]]
-    - ["of silver,", 4]
-    - ["and", 5]
-    - ["your", 8]
-    - ["hardship", [6, absorbed], 7]
-    - ["not", 9]
-    - ["into", 10]
-    - ["satiety?", 11]
-    - ["And", 12]
-    - ["you will eat", [13, eat, "ἐσθίω"]]
-    - ["good,", 14]
-    - ["and", 15]
-    - ["your", 21]
-    - ["soul", [19, absorbed], 20]
-    - ["will indulge", [16, indulge, "ἐντρυφάω"]]
-    - ["in", 17]
-    - ["good.", 18]
 - verse: "isa.55.3"
   why: "As 55:2: ζήσεται ἐν ἀγαθοῖς ἡ ψυχὴ ὑμῶν left \"your\" behind. τὰ ὅσια Δαυεὶδ τὰ πιστά: neuter plural substantives, the devout [things] of David; the rules made David the devout one (\"the devout David the faithful\"). τοῖς ὠσίν is instrumental, \"with\" (rule fault: dative of means, ursinia-vff.70 (3))."
   literal:
@@ -5310,50 +5205,6 @@
     - ["mercy", 21]
     - ["I loved", 22]
     - ["you.", 23]
-- verse: "isa.60.18"
-  why: "κληθήσεται Σωτήριον τὰ τείχη σου: the walls are the subject and Σωτήριον the name given; \"Salvation will be called your walls\" reversed them."
-  literal:
-    - ["and", 1]
-    - ["unrighteousness", 5]
-    - ["will not be heard", 2, 3]
-    - ["further", 4]
-    - ["in", 6]
-    - ["your", 9]
-    - ["land,", [7, absorbed], [8, land]]
-    - ["not even", 10]
-    - ["crushing", 11]
-    - ["not even", 12]
-    - ["misery", 13]
-    - ["in", 14]
-    - ["your", 17]
-    - ["borders,", [15, absorbed], 16]
-    - ["rather", 18]
-    - ["your", 23]
-    - ["walls", [21, absorbed], 22]
-    - ["will be called", 19]
-    - ["Salvation,", [20, salvation, "σωτήριον"]]
-    - ["and", 24]
-    - ["your", 27]
-    - ["gates,", [25, absorbed], 26]
-    - ["Carved work.", [28, carved-work, "γλύμμα"]]
-- verse: "isa.61.6"
-  why: "ὑμεῖς δὲ ἱερεῖς Κυρίου κληθήσεσθε: ἱερεῖς is the predicate of the passive of naming; \"you priests of [the] Lord will be called\" made it part of the subject."
-  literal:
-    - ["but", 2]
-    - ["you", 1]
-    - ["will be called", [5, call, "καλέω"]]
-    - ["priests", 3]
-    - ["of [the] Lord,", 4]
-    - ["ministers", 6]
-    - ["of God;", 7]
-    - ["strength", 8]
-    - ["of nations", 9]
-    - ["you will devour", [10, devour, "κατεσθίω"]]
-    - ["and", 11]
-    - ["in", 12]
-    - ["their", 15]
-    - ["wealth", [13, absorbed], [14, wealth, "πλοῦτος"]]
-    - ["you will be marveled at.", [16, marvel-at, "θαυμάζω"]]
 - verse: "isa.63.2"
   why: "διὰ τί σου ἐρυθρὰ τὰ ἱμάτια: a verbless question with σου the possessive of ἱμάτια before the predicate adjective; \"of you red the garments\" does not read."
   literal:

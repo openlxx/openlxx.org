@@ -138,8 +138,9 @@
     - ["and", 10]
     - ["[the]"]
     - ["Lord", 11]
-    - ["handed over", 12]
+    - ["handed", 12]
     - ["him", 13]
+    - ["over", {cont: 12}]
     - ["to our", 16]
     - ["sins.", [14, absorbed], 15]
 

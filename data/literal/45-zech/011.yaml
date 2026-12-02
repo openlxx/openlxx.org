@@ -7,8 +7,8 @@
 - verse: 1
   status: draft
   literal:
-    - ["Open", [1, open, "διανοίγω"]]
-    - ["Libanos", [2, unrendered], [3, name, "Λίβανος"]]
+    - ["Open,", [1, open, "διανοίγω"]]
+    - ["Libanos,", [2, unrendered], [3, name, "Λίβανος"]]
     - ["your", 6]
     - ["doors,", [4, absorbed], 5]
     - ["and", 7]

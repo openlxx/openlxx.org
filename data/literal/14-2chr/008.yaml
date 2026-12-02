@@ -49,8 +49,9 @@
     - ["into", 4]
     - ["Baisoba", [5, name, "Βαισωβά"]]
     - ["and", 6]
-    - ["made strong", [7, make-strong, "κατισχύω"]]
-    - ["her/it.", 8]
+    - ["made", [7, make-strong, "κατισχύω"]]
+    - ["her/it", 8]
+    - ["strong.", {cont: 7}]
 
 - verse: 4
   status: draft

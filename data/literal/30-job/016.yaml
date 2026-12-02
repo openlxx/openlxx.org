@@ -166,8 +166,9 @@
   literal:
     - ["For", 2]
     - ["the Lord", 4, 5]
-    - ["handed over", 1]
+    - ["handed", 1]
     - ["me", 3]
+    - ["over", {cont: 1}]
     - ["into", 6]
     - ["hands", 7]
     - ["of unrighteous,", [8, unrighteous, "ἄδικος"]]

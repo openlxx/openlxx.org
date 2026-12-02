@@ -151,7 +151,7 @@
   literal:
     - ["Hearken,", [1, hearken, "εἰσακούω"]]
     - ["Lord,", 2]
-    - ["of my", 5]
+    - ["to my", 5]
     - ["voice", [3, absorbed], 4]
     - ["which", 6]
     - ["I shouted;", 7]
@@ -240,8 +240,9 @@
 - verse: 12
   status: draft
   literal:
-    - ["Do not hand over", 1, [2, hand-over, "παραδίδωμι"]]
+    - ["Do not hand", 1, [2, hand-over, "παραδίδωμι"]]
     - ["me", 3]
+    - ["over", {cont: 2}]
     - ["into", 4]
     - ["souls", 5]
     - ["of afflicting", [6, afflict, "θλίβω"]]

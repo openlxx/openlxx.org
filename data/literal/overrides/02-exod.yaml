@@ -356,23 +356,9 @@
 - word: "exod.7.24#7"
   english: "the"
   why: "κύκλῳ τοῦ ποταμοῦ: the adverb governs the genitive, \"round about the river\"; \"round about of\" does not read."
-- verse: "exod.7.12"
-  why: "ἡ ῥάβδος ἡ Ἀαρὼν τὰς ἐκείνων ῥάβδους: the article ἡ makes the name a genitive, \"the staff of Aaron\"; the rule left \"the staff Aaron swallowed\", making Aaron the swallower, and \"the of those staffs\". Rule faults: an indeclinable name after article + noun + repeated article is the genitive; article + genitive demonstrative + noun puts the noun after the article."
-  literal:
-    - ["and", 1]
-    - ["they threw", 2]
-    - ["each", 3]
-    - ["their", 6]
-    - ["staff,", [4, absorbed], 5]
-    - ["and", 7]
-    - ["dragons", [9, dragon, "δράκων"]]
-    - ["came to be;", 8]
-    - ["and", 10]
-    - ["the staff", 12, 13]
-    - ["of Aaron", [14, unrendered], 15]
-    - ["swallowed", 11]
-    - ["the staffs", 16, 18]
-    - ["of those.", 17]
+- word: "exod.7.12#14"
+  helper: "of"
+  why: "ἡ: helper \"of\", as the verse was reviewed when pinned."
 - verse: "exod.7.14"
   why: "Βεβάρηται ἡ καρδία Φαραὼ τοῦ μὴ ἐξαποστεῖλαι τὸν λαόν: the subject moved before the verb took the infinitive of result with it and left its object behind (\"of not sending out has been weighed down the people\"). Rule fault: a τοῦ + infinitive phrase after a subject is not part of the subject phrase."
   literal:
@@ -507,9 +493,6 @@
 - word: "exod.17.16#1"
   sense: because
   why: "ὅτι gives the reason for the altar's name."
-- word: "exod.18.1#6"
-  english: "of Madiam"
-  why: "ὁ ἱερεὺς Μαδιάμ: \"priest of Midian\", the name a genitive; ἱερεύς takes the name as an apposition by rule (\"the priest Midian\"), which would make Midian the priest."
 - word: "exod.18.1#12"
   sense: do
   why: "ὅσα ἐποίησεν Κύριος: \"did\" to Israel."
@@ -992,9 +975,6 @@
 - word: "exod.4.25#20"
   tag: "N-NSN"
   why: "Ἔστη τὸ αἷμα: the blood is the subject of the intransitive Ἔστη, not its object."
-- word: "exod.4.28#17"
-  subject: "he/she/it"
-  why: "ἃ ἐνετείλατο αὐτῷ: the relative ἃ is the object; without a pronoun the utterances read as commanding."
 - word: "exod.4.8#21"
   tag: "A-GSN"
   why: "τοῦ σημείου τοῦ ἐσχάτου: neuter, agreeing with σημείου; the masculine reading kept \"of the sign of the last\"."
@@ -1032,27 +1012,6 @@
     - ["blood", 37]
     - ["upon", 38]
     - ["the dry.", 39, [40, dry, "ξηρός"]]
-- verse: "exod.4.19"
-  why: "τεθνήκασιν γὰρ πάντες οἱ ζητοῦντές σου τὴν ψυχήν: the subject phrase moved before the verb without the participle's object, \"the [ones] seeking have died your soul\". Rule fault: an articular participle's complement (here σου τὴν ψυχήν) moves with it."
-  literal:
-    - ["But", 2]
-    - ["[the]"]
-    - ["Lord", 3]
-    - ["said", 1]
-    - ["to", [4, to]]
-    - ["Moyses", 5]
-    - ["in", 6]
-    - ["Madiam,", 7]
-    - ["Proceed", [8, proceed, "βαδίζω"]]
-    - ["go away", [9, go-away, "ἀπέρχομαι"]]
-    - ["into", 10]
-    - ["Aigyptos;", 11]
-    - ["for", 13]
-    - ["all", 14]
-    - ["the [ones] seeking", 15, 16]
-    - ["your", 17]
-    - ["soul", [18, absorbed], 19]
-    - ["have died.", 12]
 - verse: "exod.4.22"
   why: "Υἱὸς πρωτότοκός μου Ἰσραήλ: a verbless clause, \"My firstborn son [is] Israel\"; the rules left \"Son firstborn my Israel\" (the possessive after an adjective after an anarthrous noun is not moved, and the adjective not put before its noun). Rule fault: the attributive adjective and a following possessive of an anarthrous noun go before it."
   literal:
@@ -2072,28 +2031,9 @@
 - word: "exod.2.5#28"
   sense: take-up
   why: "ἀνείλατο αὐτήν: took up the basket (Acts 7:21 of the child), not took away."
-- verse: "exod.2.6"
-  why: "ἐφείσατο αὐτοῦ ἡ θυγάτηρ Φαραώ: the subject phrase is ἡ θυγάτηρ Φαραώ; because φείδομαι takes a genitive object the rules left the genitive name Φαραώ behind as if it were the object (\"the daughter spared him of Pharaoh\"). Rule fault: a genitive name right after a moved subject noun is that noun's genitive. ... τοῦτο is verbless and takes \"[is]\"."
-  literal:
-    - ["But", 2]
-    - ["having opened", [1, open, "ἀνοίγω"]]
-    - ["she sees", 3]
-    - ["little child", 4]
-    - ["weeping", [5, weep, "κλαίω"]]
-    - ["in", 6]
-    - ["the basket;", 7, [8, basket, "θῖβις"]]
-    - ["and", 9]
-    - ["the daughter", 12, 13]
-    - ["of Pharao", 14]
-    - ["spared", 10]
-    - ["him,", 11]
-    - ["and", 15]
-    - ["was affirming,", 16]
-    - ["From", 17]
-    - ["the little children", 18, 19]
-    - ["of the Hebraioi", 20, 21]
-    - ["[is]"]
-    - ["this.", 22]
+- word: "exod.2.6#21"
+  after: "[is]"
+  why: "Ἐβραίων: [is] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - verse: "exod.2.10"
   why: "ἁδρυνθέντος δὲ τοῦ παιδίου: a genitive absolute, \"the little child having grown up\"; the rules gave \"of having grown up of the little child\" (the δέ between participle and subject, or the article, defeated the rule). ἐγενήθη αὐτῇ εἰς υἱόν: the child came to be her son, not the impersonal \"it came to be\"; εἰς with the predicate is \"for\". Rule fault."
   literal:

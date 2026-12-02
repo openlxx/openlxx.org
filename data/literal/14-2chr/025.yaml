@@ -543,8 +543,9 @@
     - ["[the]"]
     - ["Lord", 7]
     - ["it came to be", 8]
-    - ["to hand over", [9, infinitive], 10]
+    - ["to hand", [9, infinitive], 10]
     - ["him", 11]
+    - ["over", {cont: 10}]
     - ["into", 12]
     - ["hands,", 13]
     - ["because", [14, because]]
@@ -721,8 +722,9 @@
     - ["into", 24]
     - ["Lacheis,", [25, name, "Λαχείς"]]
     - ["and", 26]
-    - ["put to death", [27, put-to-death, "θανατόω"]]
+    - ["put", [27, put-to-death, "θανατόω"]]
     - ["him", 28]
+    - ["to death", {cont: 27}]
     - ["there.", 29]
 
 - verse: 28

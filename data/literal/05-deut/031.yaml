@@ -100,8 +100,9 @@
     - ["to their", 26]
     - ["land,", [24, absorbed], [25, land]]
     - ["inasmuch as", 27]
-    - ["he/she/it destroyed utterly", [28, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["he/she/it destroyed", [28, destroy-utterly, "ἐξολεθρεύω"]]
     - ["them", 29]
+    - ["utterly", {cont: 28}]
 
 - verse: 5
   status: draft
@@ -109,8 +110,9 @@
     - ["and", 1]
     - ["[the]"]
     - ["Lord", 4]
-    - ["handed over", 2]
+    - ["handed", 2]
     - ["them", 3]
+    - ["over", {cont: 2}]
     - ["to you;", 5]
     - ["and", 6]
     - ["you will do", [7, do]]

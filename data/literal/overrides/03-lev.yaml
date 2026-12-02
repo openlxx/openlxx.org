@@ -616,9 +616,6 @@
 - word: "lev.5.18#8"
   sense: price
   why: "τιμῆς ἀργυρίου: the price in silver, not honor."
-- word: "lev.5.18#26"
-  subject: "he/she/it"
-  why: "ἧς ἠγνόησεν: no expressed subject; αὐτός belongs to οὐκ ᾔδει after καί."
 - word: "lev.6.2#26"
   sense: anything
   before: "[in]"
@@ -2521,29 +2518,9 @@
     - ["out of", 28]
     - ["their", 31]
     - ["people.", [29, absorbed], 30]
-- verse: "lev.20.16"
-  why: "βιβασθῆναι αὐτὴν ὑπ’ αὐτοῦ: αὐτήν is the passive infinitive's subject, the woman to be mated by the beast; \"to be mated her\" read her as an object. Rule fault as 20:5 (accusative subject of an anarthrous infinitive). The rest as generated."
-  literal:
-    - ["And", 1]
-    - ["woman", 2]
-    - ["who", 3]
-    - ["will approach", [4, approach, "προσέρχομαι"]]
-    - ["to", [5, to]]
-    - ["every", [6, every]]
-    - ["livestock", 7]
-    - ["[for]"]
-    - ["her", 9]
-    - ["to be mated", [8, mate, "βιβάζω"]]
-    - ["by", [10, by]]
-    - ["it,", 11]
-    - ["you will kill", 12]
-    - ["the woman", 13, 14]
-    - ["and", 15]
-    - ["the livestock;", 16, 17]
-    - ["by death", 18]
-    - ["let him/her/it be put to death,", [19, put-to-death, "θανατόω"]]
-    - ["liable", 20]
-    - ["they are.", 21]
+- word: "lev.20.16#7"
+  after: "[for]"
+  why: "κτῆνος: [for] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - verse: "lev.22.8"
   why: "μιανθῆναι αὐτὸν ἐν αὐτοῖς: αὐτόν is the passive infinitive's subject, the priest defiled by eating carrion; \"to be defiled him\" read him as an object. Rule fault as 20:5. The rest as generated."
   literal:
@@ -2705,29 +2682,9 @@
     - ["in front of", 17]
     - ["you", 18]
     - ["by knife.", 19]
-- verse: "lev.26.17"
-  why: "διώξονται ὑμᾶς οἱ μισοῦντες ὑμᾶς: the second ὑμᾶς is the participle's object, \"the [ones] hating you\"; the subject moved without it (\"the [ones] hating will pursue you you\"). Rule fault: the moved subject phrase leaves behind its participle's object. οὐθενὸς διώκοντος ὑμᾶς is a genitive absolute, \"no one pursuing you\", as 26:36 (the rule takes a subject only after its participle). The rest as generated."
-  literal:
-    - ["and", 1]
-    - ["I will set over", [2, set-over, "ἐφίστημι"]]
-    - ["my", 5]
-    - ["face", [3, absorbed], 4]
-    - ["upon", 6]
-    - ["you,", 7]
-    - ["and", 8]
-    - ["you will fall", [9, fall, "πίπτω"]]
-    - ["in front of", 10]
-    - ["the enemies,", 11, 12]
-    - ["and", 13]
-    - ["the [ones] hating", 16, 17]
-    - ["you", 18]
-    - ["will pursue", [14, pursue, "διώκω"]]
-    - ["you,", 15]
-    - ["and", 19]
-    - ["you will flee", [20, flee, "φεύγω"]]
-    - ["no one", 21]
-    - ["pursuing", [22, pursue, "διώκω"]]
-    - ["you.", 23]
+- word: "lev.26.17#21"
+  helper: ""
+  why: "οὐθενὸς: helper \"\", as the verse was reviewed when pinned."
 - verse: "lev.26.33"
   why: "ἐξαναλώσει ὑμᾶς ἐπιπορευομένη ἡ μάχαιρα: the feminine participle agrees with μάχαιρα, the knife going about, not with ὑμᾶς; the subject moved without it (\"will utterly consume you going about\"). Rule fault: an anarthrous participle agreeing with a following subject is not moved with it. The rest as generated."
   literal:

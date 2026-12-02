@@ -9,9 +9,9 @@
   literal:
     - ["Of intelligence", 1]
     - ["to Asaph.", [2, unrendered], 3]
-    - ["Give heed", 4]
+    - ["Give heed,", 4]
     - ["my", 6]
-    - ["people", 5]
+    - ["people,", 5]
     - ["my", 9]
     - ["law,", [7, absorbed], 8]
     - ["incline", [10, incline, "κλίνω"]]
@@ -89,8 +89,9 @@
     - ["he/she/it commanded", 12]
     - ["our", 15]
     - ["fathers", [13, absorbed], 14]
-    - ["to make known", 16]
+    - ["to make", 16]
     - ["him/it", 17]
+    - ["known", {cont: 16}]
     - ["to their", 20]
     - ["sons,", [18, absorbed], 19]
 

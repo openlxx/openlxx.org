@@ -1262,20 +1262,9 @@
     - ["Master", 12]
     - ["of all", 11]
     - ["I will call upon,", [13, call-upon, "ἐπικαλέω"]]
-- verse: "job.5.17"
-  why: "νουθέτημα δὲ Παντοκράτορος: Swete's capital title after a common noun opened speech (\"admonition, Of Almighty do not spurn\"); an (english ...) override cannot remove the speech comma (rule fault: a capital title such as Παντοκράτωρ after a noun should be its genitive, as after Κυρίου/θεοῦ). μακάριος ... ἄνθρωπος has no verb: \"[is]\". Otherwise as generated."
-  literal:
-    - ["But", 2]
-    - ["happy", 1]
-    - ["[is]"]
-    - ["human", 3]
-    - ["whom", 4]
-    - ["the Lord", 6, 7]
-    - ["reproved;", [5, reprove, "ἐλέγχω"]]
-    - ["but", 9]
-    - ["admonition", [8, admonition, "νουθέτημα"]]
-    - ["of Almighty", 10]
-    - ["do not spurn.", 11, [12, spurn, "ἀπαναίνομαι"]]
+- word: "job.5.17#1"
+  after: "[is]"
+  why: "μακάριος: [is] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - verse: "job.5.19"
   why: "οὐ μὴ ἅψηταί σου κακόν: κακόν is the subject (bad will not touch you); the rules kept it after the verb as its object and gave \"it will not touch at all you bad\", even with an A-NSN tag (rule fault: a neuter nominative subject after a verb with a genitive object pronoun is not moved, cf. ursinia-vff.66 (5)). Otherwise as generated."
   literal:

@@ -20,8 +20,9 @@
     - ["guarded", 14]
     - ["his", 17]
     - ["house", [15, absorbed], 16]
-    - ["of putting to death", [18, infinitive], 19]
-    - ["him.", 20]
+    - ["of putting", [18, infinitive], 19]
+    - ["him", 20]
+    - ["to death.", {cont: 19}]
 
 - verse: 2
   status: draft

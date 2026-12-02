@@ -197,8 +197,9 @@
     - ["upon", 15]
     - ["you,", 16]
     - ["so that", 17]
-    - ["I may not destroy utterly", 18, [19, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["you.", 20]
+    - ["I may not destroy", 18, [19, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["you", 20]
+    - ["utterly.", {cont: 19}]
 
 - verse: 10
   status: draft

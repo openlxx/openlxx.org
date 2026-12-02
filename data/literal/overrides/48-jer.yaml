@@ -423,32 +423,6 @@
 - word: "jer.50.46#1"
   sense: because
   why: "ὅτι gives the reason."
-- verse: "jer.50.21"
-  why: "ἐκδίκησον μάχαιρα: the sword is addressed (vocative); \"avenge knife\" read it as the object. A (tag \"N-VSF\") override does not open the address."
-  literal:
-    - ["Bitterly", 1]
-    - ["mount", [2, mount, "ἐπιβαίνω"]]
-    - ["upon", 3]
-    - ["her/it", 4]
-    - ["and", 5]
-    - ["upon", 6]
-    - ["the [ones] residing", 7, 8]
-    - ["upon", 9]
-    - ["her/it;", 10]
-    - ["avenge,", 11]
-    - ["knife,", 12]
-    - ["and", 13]
-    - ["obliterate,", [14, obliterate, "ἀφανίζω"]]
-    - ["[the]"]
-    - ["Lord", 16]
-    - ["says,", 15]
-    - ["and", 17]
-    - ["make", 18]
-    - ["according to", 19]
-    - ["all", 20]
-    - ["as many as", 21]
-    - ["I command", 22]
-    - ["you.", 23]
 - verse: "jer.50.28"
   why: "παρὰ Κυρίου θεοῦ ἡμῶν: \"from [the] Lord our God\"; the rules gave \"[the] Lord of our God\" (rule fault ursinia-vff.67 (3))."
   literal:
@@ -1429,25 +1403,9 @@
 - word: "jer.44.29#2"
   after: "[is]"
   why: "τοῦτο ὑμῖν τὸ σημεῖον: verbless; \"this to you the sign\" does not read."
-- verse: "jer.43.4"
-  why: "οὐκ ἤκουσεν Ἰωανὰν καὶ πάντες οἱ ἡγεμόνες τῆς δυνάμεως καὶ πᾶς ὁ λαὸς τῆς φωνῆς Κυρίου: the subject moved without its last members and left τῆς δυνάμεως as the object (\"did not hear of the power\", wrong object); the whole subject goes before the verb, φωνῆς is the object (rule fault: a subject of καί-joined members with a genitive inside it, before a genitive-object verb)."
-  literal:
-    - ["And", 1]
-    - ["Ioanan", 4]
-    - ["and", 5]
-    - ["all", 6]
-    - ["the chiefs", 7, [8, chief, "ἡγεμών"]]
-    - ["of the power", 9, 10]
-    - ["and", 11]
-    - ["all", 12]
-    - ["the people", 13, 14]
-    - ["did not hear", 2, 3]
-    - ["the voice", 15, 16]
-    - ["of [the] Lord,", 17]
-    - ["to reside", 18]
-    - ["in", 19]
-    - ["land", [20, land]]
-    - ["of Ioudas.", 21]
+- word: "jer.43.4#15"
+  helper: ""
+  why: "τῆς: helper \"\", as the verse was reviewed when pinned."
 - verse: "jer.44.15"
   why: "οἱ γνόντες ὅτι θυμιῶσιν αἱ γυναῖκες αὐτῶν: the subject moved before ἀπεκρίθησαν without the ὅτι clause of its participle, so the answer seemed to be \"that their women burn incense\" (false); the Greek order is kept (rule fault, as .70 (1): an articular participle subject moves without its complement)."
   literal:
@@ -2414,34 +2372,6 @@
     - ["upon", 31]
     - ["it.", 32]
 # Jeremiah 10-13 pins
-- verse: "jer.10.25"
-  why: "αἳ τὸ ὄνομά σου οὐκ ἐπεκαλέσαντο: in Greek order \"generations which your name did not call upon\" made the name the actor; the relative is the subject, the name the object (rule fault: object fronted inside a relative clause). ἐξανήλωσαν: the doubled trailing word of \"utterly consume\" (as Num 14:35)."
-  literal:
-    - ["Pour out", [1, pour-out, "ἐκχέω"]]
-    - ["your", 4]
-    - ["fury", [2, absorbed], 3]
-    - ["upon", 5]
-    - ["nations", 6]
-    - ["the not", 7, 8]
-    - ["knowing", 9]
-    - ["you", 10]
-    - ["and", 11]
-    - ["upon", 12]
-    - ["generations", 13]
-    - ["which", 14]
-    - ["did not call upon", 18, [19, call-upon, "ἐπικαλέω"]]
-    - ["your", 17]
-    - ["name.", [15, absorbed], 16]
-    - ["Because", [20, because]]
-    - ["they devoured", 21]
-    - ["Iakob", [22, unrendered], 23]
-    - ["and", 24]
-    - ["utterly consumed", [25, utterly-consume, "ἐξαναλίσκω"]]
-    - ["him,", 26]
-    - ["and", 27]
-    - ["his", 30]
-    - ["pasture", [28, absorbed], 29]
-    - ["they laid waste.", [31, lay-waste, "ἐρημόω"]]
 - verse: "jer.11.19"
   why: "οὐ μὴ μνησθῇ τὸ ὄνομα αὐτοῦ: a true passive, \"his/its name will not be remembered at all\"; μιμνῄσκω's (voice active) made the name remember, and an (english ...) override drops the negation (as Ps 82:5). οὐκέτι after οὐ μή is \"any longer\" (as 50:39). αὐτοῦ, αὐτόν: the speaker (Jeremiah), the rule took the nearer ξύλον/ἄρτον; open forms."
   literal:
@@ -2651,26 +2581,9 @@
     - ["libations", [36, libation, "σπονδή"]]
     - ["to foreign", 38]
     - ["gods.", 37]
-- verse: "jer.20.1"
-  why: "Πασχὼρ υἱὸς Ἐμμὴρ ὁ ἱερεύς: subject-unsure kept \"heard Pashhur son Immer the priest\" (name chain X υἱός Y split, ursinia-vff.66 (2)); the subject moves whole, Immer its genitive. τοῦ Ἰερεμίου προφητεύοντος: an articular genitive absolute, rendered subject first (README) instead of \"of Jeremiah prophesying\"."
-  literal:
-    - ["And", 1]
-    - ["Paschor", [3, name, "Πασχώρ"]]
-    - ["son", 4]
-    - ["of Emmer", [5, name, "Ἐμμήρ"]]
-    - ["the priest", 6, 7]
-    - ["heard,", 2]
-    - ["and", 8]
-    - ["this", 9]
-    - ["was", 10]
-    - ["installed", [11, install, "καθίστημι"]]
-    - ["governing", 12]
-    - ["house", 13]
-    - ["of [the] Lord,", 14]
-    - ["Ieremias", [15, unrendered], 16]
-    - ["prophesying", [17, prophesy, "προφητεύω"]]
-    - ["these", 20]
-    - ["words.", [18, absorbed], 19]
+- word: "jer.20.1#15"
+  helper: ""
+  why: "τοῦ: helper \"\", as the verse was reviewed when pinned."
 - verse: "jer.20.3"
   why: "Οὐχὶ Πασχὼρ ἐκάλεσεν Κύριος τὸ ὄνομά σου ἀλλ’ ἢ Μέτοικον: the Lord names Pashhur; the Greek order with οὐχί \"No\" read \"No Pashhur called [the] Lord\" (Pashhur the actor, false). οὐχί \"not\" negates the name given; the subject Κύριος moves before the verb. αὐτῷ: Pashhur (named in the verse), not the trapdoor the rule found nearest."
   literal:
@@ -2864,34 +2777,6 @@
     - ["into", 25]
     - ["this", 28]
     - ["place,", [26, absorbed], 27]
-- verse: "jer.29.31"
-  why: "Ἐπειδὴ ἐπροφήτευσεν ὑμῖν Σαμαίας καὶ ἐγὼ οὐκ ἀπέστειλα αὐτόν: the moved subject took καὶ ἐγώ of the next clause along (\"Shemaiah and I prophesied\", false); the clause break at καί + ἐγώ + negated verb was not seen."
-  literal:
-    - ["Send", 1]
-    - ["to", [2, to]]
-    - ["the exile", 3, [4, exile, "ἀποικία"]]
-    - ["saying,", 5]
-    - ["So", 6]
-    - ["[the]"]
-    - ["Lord", 8]
-    - ["said", 7]
-    - ["upon", 9]
-    - ["Samaias", [10, name, "Σαμαίας"]]
-    - ["the Ailamites,", 11, [12, name, "Αἰλαμίτης"]]
-    - ["Seeing that", 13]
-    - ["Samaias", [16, name, "Σαμαίας"]]
-    - ["prophesied", 14]
-    - ["to you", 15]
-    - ["and", 17]
-    - ["I", 18]
-    - ["did not send", 19, 20]
-    - ["him,", 21]
-    - ["and", 22]
-    - ["to have relied", [23, rely]]
-    - ["he/she/it made", 24]
-    - ["you", 25]
-    - ["upon", 26]
-    - ["unrighteous,", [27, unrighteous, "ἄδικος"]]
 - word: "jer.30.5#10"
   subject: "[there]"
   why: "καὶ οὐκ ἔστιν εἰρήνη: existential, \"and [there] is not peace\"."
@@ -2944,15 +2829,6 @@
 - word: "jer.31.8#18"
   tag: "V-FMI-2S"
   why: "καὶ τεκνοποιήσῃ in a main clause after futures: the future middle second singular, \"you will bear children\"; an aorist subjunctive has nothing to depend on here."
-- word: "jer.31.15#8"
-  english: "of dirge"
-  why: "Φωνὴ ... θρήνου: the genitive depends on φωνή; the helper was dropped as if ἀκούω took it as its object (Matthew 2:18)."
-- word: "jer.31.15#10"
-  english: "of wailing"
-  why: "κλαυθμοῦ: genitive of φωνή, as θρήνου."
-- word: "jer.31.15#12"
-  english: "of plaint"
-  why: "ὀδυρμοῦ: genitive of φωνή, as θρήνου."
 - word: "jer.31.18#19"
   after: "[are]"
   why: "ὅτι σὺ Κύριος ὁ θεός μου: verbless; does not read without the linking verb."
@@ -3508,35 +3384,9 @@
 - word: "jer.38.25#30"
   sense: slay
   why: "οὐ μὴ ἀνέλωμέν σε: \"we will not slay you\"; take-away split around the pronoun (\"take at all you away\") and failed the gloss check."
-- verse: "jer.38.27"
-  why: "ὅτι οὐκ ἠκούσθη λόγος Κυρίου: the subject moves with its genitive, \"word of [the] Lord was not heard\"; the rules left Κυρίου after the verb with no \"of\". ὅτι gives the reason. Rule fault: an anarthrous subject's genitive is left behind when it moves before a negated verb (ursinia-vff.63 (1))."
-  literal:
-    - ["And", 1]
-    - ["all", 3]
-    - ["the rulers", 4, 5]
-    - ["came", [2, come, "ἔρχομαι"]]
-    - ["to", [6, to]]
-    - ["Ieremias", 7]
-    - ["and", 8]
-    - ["asked", 9]
-    - ["him;", 10]
-    - ["and", 11]
-    - ["he/she/it declared", 12]
-    - ["to them", 13]
-    - ["according to", 14]
-    - ["all", 15]
-    - ["these", 18]
-    - ["words", [16, absorbed], 17]
-    - ["which", 19]
-    - ["the king", 22, 23]
-    - ["commanded", 20]
-    - ["him;", 21]
-    - ["and", 24]
-    - ["they fell silent,", [25, fall-silent, "ἀποσιωπάω"]]
-    - ["because", [26, because]]
-    - ["word", 29]
-    - ["of [the] Lord", 30]
-    - ["was not heard.", 27, 28]
+- word: "jer.38.27#26"
+  sense: because
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - word: "jer.39.3#6"
   english: "of king"
   why: "οἱ ἡγούμενοι βασιλέως Βαβυλῶνος: the king's leaders, a possessive genitive; ἡγέομαι's empty genitive helper made the king the object (\"governing king\")."
@@ -3900,35 +3750,9 @@
     - ["hearing", 18]
     - ["my", 21]
     - ["words?", [19, absorbed], 20]
-- verse: "jer.35.14"
-  why: "ἔστησαν ῥῆμα υἱοὶ Ἰωναδάβ: the sons are the subject, ῥῆμα the object (sense establish); the anarthrous object between kept the subject after it with a doubled \"They\", reading as an apposition to the object; and ὃ ἐνετείλατο has an unstated subject (Jonadab), not the relative (rule fault: a relative object before a verb whose subject is unstated)."
-  literal:
-    - ["Sons", 3]
-    - ["of Ionadab", [4, name, "Ἰωναδάβ"]]
-    - ["son", 5]
-    - ["of Rhechab", [6, name, "Ῥηχάβ"]]
-    - ["established", [1, establish]]
-    - ["utterance,", 2]
-    - ["which", 7]
-    - ["he/she/it commanded", 8]
-    - ["his", 11]
-    - ["children", [9, absorbed], 10]
-    - ["to", [12, to]]
-    - ["not", [13, infinitive], 14]
-    - ["drinking", 15]
-    - ["wine,", 16]
-    - ["and", 17]
-    - ["they did not drink;", 18, [19, drink, "πίνω"]]
-    - ["and", 20]
-    - ["I", 21]
-    - ["spoke", 22]
-    - ["to", [23, to]]
-    - ["you", 24]
-    - ["of dawn,", 25]
-    - ["and", 26]
-    - ["I spoke", 27]
-    - ["and", 28]
-    - ["you did not hear.", 29, 30]
+- word: "jer.35.14#1"
+  sense: establish
+  why: "ἔστησαν: sense establish here, as the verse was reviewed when pinned."
 - verse: "jer.36.13"
   why: "ἤκουσεν ἀναγινώσκοντος Βαρούχ: a genitive absolute (or genitive object) with the name after the participle, \"Baruch reading\"; the rules gave \"heard reading Baruch\", Baruch as what was read (ursinia-vff.69 (4)). Micaiah as 36:11."
   literal:

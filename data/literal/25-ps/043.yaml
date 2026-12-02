@@ -314,8 +314,9 @@
     - ["and", 7]
     - ["shadow", 10]
     - ["of death", 11]
-    - ["covered over", [8, cover-over, "ἐπικαλύπτω"]]
-    - ["us.", 9]
+    - ["covered", [8, cover-over, "ἐπικαλύπτω"]]
+    - ["us", 9]
+    - ["over.", {cont: 8}]
 
 - verse: 21
   status: draft

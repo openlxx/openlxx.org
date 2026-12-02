@@ -887,22 +887,9 @@
     - ["the necks", 37, [38, neck, "τράχηλος"]]
     - ["of their", 41]
     - ["camels.", [39, absorbed], [40, camel, "κάμηλος"]]
-- verse: "judg.8.34"
-  why: "οἱ υἱοὶ Ἰσραὴλ Κυρίου τοῦ θεοῦ: Israel is the genitive of υἱοί, Κυρίου the object of ἐμνήσθησαν; the rules split the subject phrase at the negated verb, \"the sons did not remember Israel\" (rule fault: a name after a subject noun should move with it before a negated verb)."
-  literal:
-    - ["And", 1]
-    - ["the sons", 4, 5]
-    - ["of Israel", 6]
-    - ["did not remember", 2, 3]
-    - ["the Lord God", 7, 8, 9]
-    - ["having delivered", [10, attributive], [11, deliver, "ῥύομαι"]]
-    - ["them", 12]
-    - ["out of", 13]
-    - ["hand", 14]
-    - ["of all", 15]
-    - ["the [ones] afflicting", 16, [17, afflict, "θλίβω"]]
-    - ["them", 18]
-    - ["from round about.", 19]
+- word: "judg.8.34#7"
+  helper: ""
+  why: "Κυρίου: helper \"\", as the verse was reviewed when pinned."
 - word: "judg.9.3#28"
   sense: because
   why: "ὅτι εἶπαν: the reason their heart inclined."

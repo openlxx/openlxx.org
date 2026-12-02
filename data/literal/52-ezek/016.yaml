@@ -612,8 +612,9 @@
     - ["you,", 19]
     - ["daughters", 20]
     - ["of Phylistieim", [21, name, "ἀλλόφυλος"]]
-    - ["the [ones] turning aside", 22, [23, turn-aside, "ἐκκλίνω"]]
+    - ["the [ones] turning", 22, [23, turn-aside, "ἐκκλίνω"]]
     - ["you", 24]
+    - ["aside", {cont: 23}]
     - ["out of", 25]
     - ["your", 28]
     - ["way.", [26, absorbed], 27]
@@ -879,8 +880,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["I will hand over", 2]
+    - ["I will hand", 2]
     - ["you", 3]
+    - ["over", {cont: 2}]
     - ["into", 4]
     - ["their", 6]
     - ["hands,", 5]

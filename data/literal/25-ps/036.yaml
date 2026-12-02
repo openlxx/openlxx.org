@@ -475,8 +475,9 @@
     - ["the righteous,", 4, 5]
     - ["and", 6]
     - ["seeks", 7]
-    - ["to put to death", [8, infinitive], 9]
-    - ["him;", 10]
+    - ["to put", [8, infinitive], 9]
+    - ["him", 10]
+    - ["to death;", {cont: 9}]
 
 - verse: 33
   status: draft

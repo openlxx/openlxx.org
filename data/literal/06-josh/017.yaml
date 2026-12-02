@@ -336,8 +336,9 @@
     - ["the Chananaioi", 11, [12, name, "Χαναναῖος"]]
     - ["obedient,", [13, obedient, "ὑπήκοος"]]
     - ["but", 15]
-    - ["to destroy utterly", [14, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["to destroy", [14, destroy-utterly, "ἐξολεθρεύω"]]
     - ["them", 16]
+    - ["utterly", {cont: 14}]
     - ["they did not destroy utterly.", 17, [18, destroy-utterly, "ἐξολεθρεύω"]]
 
 - verse: 14

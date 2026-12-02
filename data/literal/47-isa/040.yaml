@@ -330,8 +330,9 @@
     - ["and", 4]
     - ["to what", 5]
     - ["to resemblance", 6]
-    - ["you made like", [7, make-like, "ὁμοιόω"]]
-    - ["him?", 8]
+    - ["you made", [7, make-like, "ὁμοιόω"]]
+    - ["him", 8]
+    - ["like?", {cont: 7}]
 
 - verse: 19
   status: draft
@@ -447,8 +448,9 @@
     - ["Therefore", 2]
     - ["now", 1]
     - ["to what", 3]
-    - ["did you make like", [5, make-like, "ὁμοιόω"]]
-    - ["me,", 4]
+    - ["did you make", [5, make-like, "ὁμοιόω"]]
+    - ["me", 4]
+    - ["like,", {cont: 5}]
     - ["and", 6]
     - ["I will be raised high?", [7, raise-high, "ὑψόω"]]
     - ["The holy", 9, 10]

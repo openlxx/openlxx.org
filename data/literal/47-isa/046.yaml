@@ -94,8 +94,9 @@
   status: draft
   literal:
     - ["To what", 1]
-    - ["did you make like", [3, make-like, "ὁμοιόω"]]
-    - ["me?", 2]
+    - ["did you make", [3, make-like, "ὁμοιόω"]]
+    - ["me", 2]
+    - ["like?", {cont: 3}]
     - ["See,", 4]
     - ["use craft,", [5, use-craft, "τεχνάζω"]]
     - ["the [ones] wandering,", 6, 7]

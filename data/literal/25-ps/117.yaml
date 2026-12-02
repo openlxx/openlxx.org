@@ -234,8 +234,9 @@
     - ["me,", 3]
     - ["and", 5]
     - ["to the death", 6, 7]
-    - ["he/she/it did not hand over", 8, 9]
-    - ["me.", 10]
+    - ["he/she/it did not hand", 8, 9]
+    - ["me", 10]
+    - ["over.", {cont: 9}]
 
 - verse: 19
   status: draft

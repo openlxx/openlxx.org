@@ -38,8 +38,9 @@
     - ["to his", 11]
     - ["multitude,", [9, absorbed], 10]
     - ["To what", 12]
-    - ["did you make like", [13, make-like, "ὁμοιόω"]]
+    - ["did you make", [13, make-like, "ὁμοιόω"]]
     - ["yourself", 14]
+    - ["like", {cont: 13}]
     - ["in", 15]
     - ["your", 18]
     - ["height?", [16, absorbed], 17]
@@ -235,8 +236,9 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["I handed over", 2]
+    - ["I handed", 2]
     - ["him", 3]
+    - ["over", {cont: 2}]
     - ["into", 4]
     - ["hands", 5]
     - ["of ruler", 6]
@@ -250,8 +252,9 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["they destroyed utterly", [2, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["they destroyed", [2, destroy-utterly, "ἐξολεθρεύω"]]
     - ["him", 3]
+    - ["utterly", {cont: 2}]
     - ["foreign", [4, foreign, "ἀλλότριος"]]
     - ["pests", [5, pest, "λοιμός"]]
     - ["from", 6]

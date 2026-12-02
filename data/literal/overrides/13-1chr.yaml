@@ -1662,24 +1662,6 @@
     - ["stood", 22]
     - ["to their", 30]
     - ["faith.", [28, absorbed], 29]
-- verse: "1chr.10.5"
-  why: "εἶδεν ὁ αἴρων τὰ σκεύη αὐτοῦ ὅτι: the subject is \"the [one] lifting his gears\"; \"saw his/its gears\" is false. As 1kgdms.31.5."
-  literal:
-    - ["And", 1]
-    - ["the [one] lifting", 3, 4]
-    - ["his/its", 7]
-    - ["gears", [5, absorbed], 6]
-    - ["saw", 2]
-    - ["that", 8]
-    - ["Saoul", 10]
-    - ["died,", 9]
-    - ["and", 11]
-    - ["also", [13, also]]
-    - ["he", 14]
-    - ["fell", 12]
-    - ["upon", 15]
-    - ["his", 18]
-    - ["sword.", [16, absorbed], 17]
 - verse: "1chr.10.7"
   why: "πᾶς ἀνὴρ Ἰσραὴλ ὁ ἐν τῷ αὐλῶνι is one subject; the rules left the attributive phrase after \"saw\" as its object, which is false. As 1kgdms.31.7 (rule fault: an articular attributive phrase after a moved subject moves with it)."
   literal:
@@ -1808,30 +1790,9 @@
     - ["the three", 32, 33]
     - ["mighty [ones]", 34]
     - ["made.", 31]
-- verse: "1chr.7.21"
-  why: "ἀπέκτειναν αὐτὸν ἄνδρες Γὲθ οἱ τεχθέντες ἐν γῇ: οἱ τεχθέντες is in apposition to the subject ἄνδρες; the rules moved the subject without it and left \"killed him the [ones] having been borne\", which makes them the slain (rule fault as lev.18.27: an articular participle in apposition does not move with its subject)."
-  literal:
-    - ["his", 2]
-    - ["son", 1]
-    - ["Zabed,", [3, name, "Ζαβέδ"]]
-    - ["his", 5]
-    - ["sons", 4]
-    - ["Ozar", [6, name, "Ὄζαρ"]]
-    - ["and", 7]
-    - ["Elaad;", [8, name, "Ἐλαάδ"]]
-    - ["and", 9]
-    - ["men", 12]
-    - ["of Geth", [13, name, "Γέθ"]]
-    - ["the [ones] having been borne", 14, [15, bear, "τίκτω"]]
-    - ["in", 16]
-    - ["earth", 17]
-    - ["killed", 10]
-    - ["him,", 11]
-    - ["because", [18, because]]
-    - ["they went down", 19]
-    - ["to take", [20, infinitive], 21]
-    - ["their", 24]
-    - ["livestock.", [22, absorbed], 23]
+- word: "1chr.7.21#18"
+  sense: because
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 # 1 Chronicles 16-19
 - word: "1chr.16.5#21"
   english: "lutes"

@@ -131,8 +131,9 @@
 - verse: 9
   status: draft
   literal:
-    - ["Do not hand over", 1, [2, hand-over, "παραδίδωμι"]]
-    - ["me,", 3]
+    - ["Do not hand", 1, [2, hand-over, "παραδίδωμι"]]
+    - ["me", 3]
+    - ["over,", {cont: 2}]
     - ["Lord,", 4]
     - ["from", 5]
     - ["my", 8]

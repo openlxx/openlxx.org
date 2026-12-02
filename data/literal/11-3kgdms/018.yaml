@@ -213,8 +213,9 @@
     - ["into", 11]
     - ["hand", 12]
     - ["of Achaab", [13, name, "Ἀχαάβ"]]
-    - ["of putting to death", [14, infinitive], 15]
-    - ["me?", 16]
+    - ["of putting", [14, infinitive], 15]
+    - ["me", 16]
+    - ["to death?", {cont: 15}]
 
 - verse: 10
   status: draft

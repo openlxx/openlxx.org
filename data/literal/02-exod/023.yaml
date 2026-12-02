@@ -78,8 +78,9 @@
     - ["you will not pass by", 14, [15, pass-by, "παρέρχομαι"]]
     - ["it,", 16]
     - ["rather", 17]
-    - ["you will raise together", [18, raise-together, "συναίρω"]]
+    - ["you will raise", [18, raise-together, "συναίρω"]]
     - ["it", 19]
+    - ["together", {cont: 18}]
     - ["with", 20]
     - ["him/it.", 21]
 

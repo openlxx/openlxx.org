@@ -165,43 +165,6 @@
     - ["his/its", 29]
     - ["collar", [27, absorbed], [28, collar, "κλοιός"]]
     - ["stoutly.", [30, stoutly, "στιβαρῶς"]]
-- verse: "hab.2.8"
-  why: "σκυλεύσουσιν πάντες οἱ ὑπολελιμμένοι λαοί: the whole nominative phrase is the subject; the rules moved πάντες οἱ ὑπολελιμμένοι and left λαοί after the verb as if its object (\"will despoil peoples\"), a wrong actor (rule fault: πᾶς + article + participle + noun subject). Otherwise as generated."
-  literal:
-    - ["Since", 1]
-    - ["you despoiled", [2, despoil, "σκυλεύω"]]
-    - ["many", 4]
-    - ["nations,", 3]
-    - ["all", 6]
-    - ["the left behind", 7, [8, leave-behind, "ὑπολείπω"]]
-    - ["peoples", 9]
-    - ["will despoil,", [5, despoil, "σκυλεύω"]]
-    - ["because of", [10, because-of]]
-    - ["bloods", [11, blood, "αἷμα"]]
-    - ["of humans", 12]
-    - ["and", 13]
-    - ["of ungodliness", 14]
-    - ["of earth", 15]
-    - ["and", 16]
-    - ["of city", 17]
-    - ["and", 18]
-    - ["of all", 19]
-    - ["the [ones] residing", 20, 21]
-    - ["it.", 22]
-- verse: "hab.2.14"
-  why: "ἐμπλησθήσεται ἡ γῆ τοῦ γνῶναι τὴν δόξαν Κυρίου: the articular infinitive is the genitive of the verb of filling; the rules moved it with the subject before the verb (\"the earth with knowing will be filled full the glory\") (rule fault: a verb's genitive infinitive taken as the subject's genitive). Otherwise as generated."
-  literal:
-    - ["That", 1]
-    - ["the earth", 3, 4]
-    - ["will be filled full", [2, fill-full, "ἐμπίπλημι"]]
-    - ["with knowing", [5, infinitive], 6]
-    - ["the glory", 7, 8]
-    - ["of [the] Lord,", 9]
-    - ["as", 10]
-    - ["water", 11]
-    - ["will cover", [12, cover-up, "κατακαλύπτω"]]
-    - ["them", 13]
-    - ["up.", {cont: 12}]
 - verse: "hab.2.18"
   why: "Τί ὠφελεῖ γλυπτόν: the graven [thing] is the subject (the rules gave \"does it avail graven\", rule fault as 1:4: a nominative adjective as subject); ὅτι πέποιθεν ὁ πλάσας ἐπὶ τὸ πλάσμα αὐτοῦ τοῦ ποιῆσαι: the subject moved into the prepositional phrase (\"upon its formation of has relied\"); the former's own formation, open \"his/its\". Otherwise as generated."
   literal:
@@ -224,34 +187,9 @@
     - ["of making", [20, infinitive], 21]
     - ["mute", [23, mute, "κωφός"]]
     - ["idols.", 22]
-- verse: "hab.2.19"
-  why: "καὶ τῷ λίθῳ Ὑψώθητι: the stone is spoken to, \"to the stone\", like τῷ ξύλῳ before it; λίθος's (dative \"with\") gave \"with the stone\". Otherwise as generated."
-  literal:
-    - ["Woe", 1]
-    - ["the [one] saying", 2, 3]
-    - ["to the timber,", 4, [5, timber]]
-    - ["Sober up", [6, sober-up, "ἐκνήφω"]]
-    - ["awake,", [7, awake, "ἐξεγείρω"]]
-    - ["and", 8]
-    - ["to the stone,", 9, 10]
-    - ["Be raised high;", [11, raise-high, "ὑψόω"]]
-    - ["and", 12]
-    - ["it", 13]
-    - ["is", 14]
-    - ["pomp,", [15, pomp, "φαντασία"]]
-    - ["but", 17]
-    - ["this", 16]
-    - ["is", 18]
-    - ["foil", [19, foil, "ἔλασμα"]]
-    - ["of gold", 20]
-    - ["and", 21]
-    - ["of silver,", 22]
-    - ["and", 23]
-    - ["every", [24, every]]
-    - ["spirit", 25]
-    - ["is not", 26, 27]
-    - ["in", 28]
-    - ["it.", 29]
+- word: "hab.2.19#9"
+  helper: "to"
+  why: "τῷ: helper \"to\", as the verse was reviewed when pinned."
 - verse: "hab.2.20"
   why: "ὁ δὲ κύριος ἐν ναῷ ἁγίῳ αὐτοῦ: verbless, \"[is]\"; the adjective and the genitive pronoun after an anarthrous noun were left in Greek order (\"in temple holy of it\") (rule fault: noun + adjective + αὐτοῦ); the pronoun is the Lord's, open \"his/its\" by the rules' nearest-thing choice. Otherwise as generated."
   literal:

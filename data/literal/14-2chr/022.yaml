@@ -97,8 +97,9 @@
     - ["father's", [17, absorbed], 18]
     - ["dying", 16]
     - ["counselors", [20, counselor, "σύμβουλος"]]
-    - ["of destroying utterly", [21, infinitive], [22, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["him,", 23]
+    - ["of destroying", [21, infinitive], [22, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["him", 23]
+    - ["utterly,", {cont: 22}]
 
 - verse: 5
   status: draft

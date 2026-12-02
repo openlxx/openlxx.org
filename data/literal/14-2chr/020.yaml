@@ -240,8 +240,9 @@
     - ["from", 25]
     - ["them", 26]
     - ["and", 27]
-    - ["did not destroy utterly", 28, [29, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["them;", 30]
+    - ["did not destroy", 28, [29, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["them", 30]
+    - ["utterly;", {cont: 29}]
 
 - verse: 11
   status: draft

@@ -72,31 +72,10 @@
   why: "Its subject is πῦρ before it."
 
 # Joel 2
-- verse: "joel.2.1"
-  why: "πάντες οἱ κατοικοῦντες τὴν γῆν: the earth is the object of the participle; the rules moved it after \"be confused\" (rule fault, as Amos 9:5). ὅτι ἐγγύς: because [it is] near."
-  literal:
-    - ["Blow", [1, blow, "σαλπίζω"]]
-    - ["with trumpet", 2]
-    - ["in", 3]
-    - ["Seion,", [4, name, "Σειών"]]
-    - ["proclaim", 5]
-    - ["in", 6]
-    - ["mountain", 7]
-    - ["holy", 8]
-    - ["of me,", 9]
-    - ["and", 10]
-    - ["let", [11, confuse, "συγχέω"]]
-    - ["all", 12]
-    - ["the [ones] residing", 13, 14]
-    - ["the earth", 15, 16]
-    - ["be confused,", {cont: 11}]
-    - ["since", 17]
-    - ["day", 19]
-    - ["of [the] Lord", 20]
-    - ["is present,", 18]
-    - ["because", [21, because]]
-    - ["[it is]"]
-    - ["near;", 22]
+- word: "joel.2.1#21"
+  sense: because
+  after: "[it is]"
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned. ὅτι: [it is] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - word: "joel.2.2#22"
   subject: ""
   why: "ὅμοιος αὐτῷ οὐ γέγονεν: ὅμοιος is the subject; the rules added \"it\"."

@@ -217,8 +217,9 @@
     - ["the ark,", 14, 15]
     - ["and", 16]
     - ["the calf", 19, [20, calf, "μόσχος"]]
-    - ["turned aside", [17, turn-aside, "ἐκκλίνω"]]
-    - ["it.", 18]
+    - ["turned", [17, turn-aside, "ἐκκλίνω"]]
+    - ["it", 18]
+    - ["aside.", {cont: 17}]
 
 - verse: 10
   status: draft
@@ -299,8 +300,9 @@
     - ["city", 10]
     - ["of Dauid,", 11]
     - ["and", 12]
-    - ["turned aside", [13, turn-aside, "ἐκκλίνω"]]
+    - ["turned", [13, turn-aside, "ἐκκλίνω"]]
     - ["it", 14]
+    - ["aside", {cont: 13}]
     - ["into", 15]
     - ["house", 16]
     - ["of Abeddara", [17, name, "Ἀβεδδαρά"]]

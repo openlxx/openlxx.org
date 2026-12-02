@@ -28,9 +28,9 @@
   literal:
     - ["But", 2]
     - ["Elious", [3, name, "Ἐλιοῦς"]]
-    - ["became angry", 1]
     - ["the [one] of Barachiel", 4, [5, unrendered], [6, name, "Βαραχιήλ"]]
     - ["the Bouzeites", 7, [8, name, "Βουζείτης"]]
+    - ["became angry", 1]
     - ["out of", 9]
     - ["the kindred", 10, 11]
     - ["of Rham,", [12, name, "Ῥάμ"]]
@@ -108,9 +108,9 @@
   literal:
     - ["But", 2]
     - ["Elious", [3, name, "Ἐλιοῦς"]]
-    - ["having responded", [1, respond]]
     - ["the [one] of Barachiel", 4, [5, unrendered], [6, name, "Βαραχιήλ"]]
     - ["the Bouzeites", 7, [8, name, "Βουζείτης"]]
+    - ["having responded", [1, respond]]
     - ["said,", 9]
     - ["On one hand", 11]
     - ["younger", 10]

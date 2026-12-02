@@ -468,8 +468,9 @@
     - ["sight", [7, sight, "ὅρασις"]]
     - ["of human,", 8]
     - ["and", 9]
-    - ["made strong", [10, make-strong, "κατισχύω"]]
-    - ["me,", 11]
+    - ["made", [10, make-strong, "κατισχύω"]]
+    - ["me", 11]
+    - ["strong,", {cont: 10}]
 
 - verse: 19
   status: draft

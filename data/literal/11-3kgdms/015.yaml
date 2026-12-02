@@ -632,8 +632,9 @@
   literal:
     - ["And", 1]
     - ["Baasa", [4, name, "Βαασά"]]
-    - ["put to death", [2, put-to-death, "θανατόω"]]
+    - ["put", [2, put-to-death, "θανατόω"]]
     - ["him", 3]
+    - ["to death", {cont: 2}]
     - ["in", 5]
     - ["year", 6]
     - ["third", [7, third, "τρίτος"]]

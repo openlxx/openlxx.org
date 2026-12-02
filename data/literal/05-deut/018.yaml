@@ -247,8 +247,9 @@
     - ["abominations", [13, absorbed], 14]
     - ["[the]"]
     - ["Lord", 16]
-    - ["will destroy utterly", [17, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["will destroy", [17, destroy-utterly, "ἐξολεθρεύω"]]
     - ["them", 18]
+    - ["utterly", {cont: 17}]
     - ["from", 19]
     - ["you.", 20]
 

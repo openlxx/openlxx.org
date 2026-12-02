@@ -371,8 +371,9 @@
     - ["and", 24]
     - ["I struck", [25, strike, "πατάσσω"]]
     - ["and", 26]
-    - ["I put to death", [27, put-to-death, "θανατόω"]]
-    - ["him/it.", 28]
+    - ["I put", [27, put-to-death, "θανατόω"]]
+    - ["him/it", 28]
+    - ["to death.", {cont: 27}]
 
 - verse: 36
   status: draft
@@ -725,8 +726,9 @@
     - ["and", 20]
     - ["[the]"]
     - ["Lord", 22]
-    - ["will hand over", 21]
+    - ["will hand", 21]
     - ["you", 23]
+    - ["over", {cont: 21}]
     - ["into", 24]
     - ["our", 26]
     - ["hands.", 25]
@@ -797,8 +799,9 @@
     - ["his", 12]
     - ["sword", [10, absorbed], 11]
     - ["and", 13]
-    - ["put to death", [14, put-to-death, "θανατόω"]]
+    - ["put", [14, put-to-death, "θανατόω"]]
     - ["him", 15]
+    - ["to death", {cont: 14}]
     - ["and", 16]
     - ["removed", 17]
     - ["his", 20]

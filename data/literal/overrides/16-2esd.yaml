@@ -70,6 +70,9 @@
 - word: "2esd.7.25#8"
   after: "[is]"
   why: "ᾧ ἡ σοφία τοῦ θεοῦ ἐν χειρί σου: a verbless relative clause."
+- word: "2esd.7.25#13"
+  tag: "N-APM"
+  why: "κατάστησον γραμματεῖς καὶ κριτάς: γραμματεῖς is joined to the accusative κριτάς, the object of the imperative, not the one addressed."
 - word: "2esd.7.25#34"
   after: "[one]"
   why: "τῷ μὴ εἰδότι: an articular participle, \"to the [one] not knowing\"; the rules gave \"to the not to knowing\"."
@@ -569,9 +572,6 @@
 - word: "2esd.14.3#20"
   sense: not
   why: "οὐχὶ ἀναβήσεται: the negation of the question's verb, \"not\"; the default sense \"no\" failed the gloss check."
-- word: "2esd.14.4#1"
-  english: "Hear,"
-  why: "ἄκουσον ὁ θεὸς ἡμῶν: ὁ θεός is the one addressed, not the object; the comma keeps \"Hear our God\" from reading as a command to hear God."
 - word: "2esd.14.4#5"
   sense: because
   why: "ὅτι gives the reason for the prayer."
@@ -704,12 +704,6 @@
 - word: "2esd.16.12#12"
   after: "[was]"
   why: "ἡ προφητεία λόγος κατ’ ἐμοῦ: verbless, \"the prophecy word against me\" does not read."
-- word: "2esd.16.14#1"
-  english: "Remember,"
-  why: "μνήσθητι ὁ θεὸς Τωβία: ὁ θεός is addressed; \"Remember God Tobiah\" made God the one remembered."
-- word: "2esd.16.14#3"
-  english: "God,"
-  why: "The nominative of address, closed by a comma."
 - word: "2esd.16.15#2"
   sense: finish
   why: "ἐτελέσθη τὸ τεῖχος: the wall was finished; the form row's sense \"initiate\" is for Num 25:3."
@@ -976,9 +970,6 @@
 - word: "2esd.17.67#14"
   after: "[women]"
   why: "As #12: the feminine participle."
-- word: "2esd.18.1#29"
-  subject: "he/she/it"
-  why: "ὃ ἐνετείλατο τῷ Ἰσραήλ: the relative is the object; with no pronoun \"which commanded Israel\" makes the scroll the commander (a wrong actor)."
 - word: "2esd.18.4#7"
   sense: platform
   why: "ἐπὶ βήματος ξυλίνου: the wooden platform Ezra stood on, not a pace."
@@ -1505,32 +1496,9 @@
     - ["man", 18]
     - ["into", 20]
     - ["Ierousalem.", [21, name, "Ἰερουσαλήμ"]]
-- verse: "2esd.3.2"
-  why: "ἀνέστη ὁ Ἰησοῦς ὁ τοῦ Ἰωσεδὲκ καὶ οἱ ἀδελφοὶ αὐτοῦ: the apposition ὁ τοῦ Ἰωσεδέκ belongs to the subject and moves with it; the rules left \"stood up the [one] of Jehozadak and his brothers\", which reads as the object (rule fault ursinia-vff.63 (5), as josh.6.6). Ἰησοῦς is Jeshua the high priest."
-  literal:
-    - ["And", 1]
-    - ["Iesous", [3, unrendered], [4, jeshua]]
-    - ["the [one] of Iosedek", 5, [6, unrendered], [7, name, "Ἰωσεδέκ"]]
-    - ["and", 8]
-    - ["his", 11]
-    - ["brothers", [9, absorbed], 10]
-    - ["stood up", 2]
-    - ["and", 12]
-    - ["they built", [13, build, "οἰκοδομέω"]]
-    - ["the altar", 14, 15]
-    - ["of God", 16]
-    - ["of Israel,", 17]
-    - ["of bringing up", [18, infinitive], 19]
-    - ["upon", 20]
-    - ["it", 21]
-    - ["whole burnings", [22, whole-burning, "ὁλοκαύτωσις"]]
-    - ["according to", 23]
-    - ["the [things] written", 24, 25]
-    - ["in", 26]
-    - ["law", 27]
-    - ["of Moyses", 28]
-    - ["human", 29]
-    - ["of God.", [30, unrendered], 31]
+- word: "2esd.3.2#4"
+  sense: jeshua
+  why: "Ἰησοῦς: sense jeshua here, as the verse was reviewed when pinned."
 - word: "2esd.3.12#15"
   lemma: "ὅς"
   tag: "R-NPM"
@@ -2136,29 +2104,6 @@
     - ["into", 11]
     - ["evildoing", [12, evildoing, "κακοποίησις"]]
     - ["to kings.", 13]
-- verse: "2esd.5.1"
-  why: "Ζαχαρίας ὁ τοῦ Ἀδώ: the articular genitive apposition belongs to the subject; left after the verb it read as the object, \"prophesied the [one] of Iddo\" (rule fault ursinia-vff.63 (5), as josh.14.1)."
-  literal:
-    - ["And", 1]
-    - ["Hangaios", [3, name, "Ἁγγαῖος"]]
-    - ["the prophet", 4, 5]
-    - ["and", 6]
-    - ["Zacharias", 7]
-    - ["the [one] of Ado", 8, [9, unrendered], [10, name, "Ἀδώ"]]
-    - ["prophesied", 2]
-    - ["prophecy", 11]
-    - ["upon", 12]
-    - ["the Ioudaioi", 13, 14]
-    - ["in", [15, attributive], 16]
-    - ["Ioudas", 17]
-    - ["and", 18]
-    - ["Ierousalem", [19, name, "Ἰερουσαλήμ"]]
-    - ["in", 20]
-    - ["name", 21]
-    - ["of God", 22]
-    - ["of Israel", 23]
-    - ["upon", 24]
-    - ["them.", 25]
 - verse: "2esd.5.3"
   why: "ἐν αὐτῷ τῷ καιρῷ \"in the same season\" (not \"in him/it to the season\"); the subject Θαναναὶ ἔπαρχος πέραν τοῦ ποταμοῦ καὶ Σαθαρβουζανὰ καὶ οἱ σύνδουλοι αὐτῶν moved only in part, leaving \"came upon them across the river and Shethar-bozenai\" (rule fault ursinia-vff.63 (1))."
   literal:

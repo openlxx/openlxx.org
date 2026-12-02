@@ -299,8 +299,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["I will make strong", [2, make-strong, "κατισχύω"]]
+    - ["I will make", [2, make-strong, "κατισχύω"]]
     - ["them", 3]
+    - ["strong", {cont: 2}]
     - ["in", 4]
     - ["[the] Lord", 5]
     - ["their", 7]

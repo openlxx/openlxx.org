@@ -364,8 +364,9 @@
     - ["does not know", 7, 8]
     - ["couch", 9]
     - ["of male,", [10, male, "ἄρσην"]]
-    - ["catch alive", [11, catch-alive, "ζωγρέω"]]
-    - ["them.", 12]
+    - ["catch", [11, catch-alive, "ζωγρέω"]]
+    - ["them", 12]
+    - ["alive.", {cont: 11}]
 
 - verse: 19
   status: draft

@@ -39,8 +39,9 @@
     - ["saying,", 6]
     - ["Saoul", 7]
     - ["seeks", 8]
-    - ["to put to death", 9]
-    - ["you;", 10]
+    - ["to put", 9]
+    - ["you", 10]
+    - ["to death;", {cont: 9}]
     - ["therefore", 12]
     - ["guard", 11]
     - ["tomorrow", 13]
@@ -300,8 +301,9 @@
     - ["of Dauid", 7]
     - ["to guard", 8]
     - ["him,", 9]
-    - ["to put to death", [10, infinitive], 11]
+    - ["to put", [10, infinitive], 11]
     - ["him", 12]
+    - ["to death", {cont: 11}]
     - ["morning;", 13]
     - ["and", 14]
     - ["Melchol", [18, name, "Μελχόλ"]]
@@ -387,8 +389,9 @@
     - ["the bed", 10, 11]
     - ["to", [12, to]]
     - ["me", 13]
-    - ["to put to death", [14, infinitive], 15]
-    - ["him.", 16]
+    - ["to put", [14, infinitive], 15]
+    - ["him", 16]
+    - ["to death.", {cont: 15}]
 
 - verse: 16
   status: draft
@@ -438,8 +441,9 @@
     - ["but", 28]
     - ["if", 27]
     - ["not,", 29]
-    - ["I will put to death", [30, put-to-death, "θανατόω"]]
-    - ["you.", 31]
+    - ["I will put", [30, put-to-death, "θανατόω"]]
+    - ["you", 31]
+    - ["to death.", {cont: 30}]
 
 - verse: 18
   status: draft

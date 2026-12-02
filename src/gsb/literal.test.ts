@@ -258,7 +258,9 @@ const genVerses: TableVerse[] = [
   "30-job",
   "35-hos",
   "36-amos",
+  "37-mic",
   "40-jonah",
+  "42-hab",
   "45-zech",
   "47-isa",
   "48-jer",
@@ -489,7 +491,7 @@ has("exod.4.2", "What is this the [thing] in your hand?");
 has("exod.2.14", "Who installed you ruler");
 has("exod.25.11", "with pure gold");
 has("exod.30.19", "with water");
-has("exod.25.11", "you will gild over it");
+has("exod.25.11", "you will gild it over");
 has("exod.3.22", "silver and golden gears");
 // 7. Legal and cultic prose.
 has("lev.1.9", "he/she/it is fruit offering");
@@ -678,7 +680,7 @@ has("deut.22.10", "upon the same");
 has("deut.2.14", "until which we passed by");
 has("eccl.12.1", "until which the days");
 has("num.14.11", "Until what does this people provoke me?");
-has("ps.126.1", "in vain the [ones] building toiled");
+has("ps.126.1", "in vain the [ones] building it toiled");
 has("ps.61.3", "For also he");
 has("job.31.5", "but if also my foot");
 // Round 4: what can be a subject. An anarthrous nominative adjective with
@@ -710,7 +712,7 @@ lacks("1kgdms.10.12", "this came to be");
 has("lam.1.11", "she came to be disgraced");
 has("prov.31.13", "she made");
 has("gen.39.12", "he fled");
-has("job.24.14", "he handed over");
+has("job.24.14", "he handed them over");
 has("ps.77.9", "casting bow were turned");
 // Motion verbs are intransitive; a neuter plural subject of article and
 // adjective or participle takes a plural verb.
@@ -751,6 +753,84 @@ has("gen.48.4", "I will grow you");
 has("prov.4.8", "so that he/she/it may embrace you");
 lacks("4kgdms.23.25", "Like he");
 has("jer.17.18", "may they be terrified");
+// Round 5b: not πᾶς's pronoun, one of a μήτε pair, or μέλλω's/θέλω's
+// infinitive's; a dative after the verb's accusative pronoun; the object
+// pronoun before a multi-word verb's last words; a neuter after its subject.
+has("isa.54.17", "all them you will defeat");
+has("3kgdms.3.26", "Nor to me nor to her let");
+has("gen.25.22", "If so to me he/she/it is about to come to be");
+has("judg.20.5", "me they wanted to murder");
+has("deut.15.15", "I command to you to make");
+has("gen.13.15", "I will give it to you");
+has("job.10.11", "you strung me together");
+has("1kgdms.17.47", "will hand you over into");
+has("jer.5.22", "will not step over it");
+// R5.4: a genitive after the subject stays the subject's when an active
+// verb's accusative follows, or a name after a verb of filling, or the head
+// is a title; a verb's genitive articular infinitive stays the verb's.
+has("esth.2.1", "the king abated from the fury");
+has("3kgdms.8.11", "glory of [the] Lord filled the house");
+has("4kgdms.10.21", "the house of Baal was filled");
+has("hab.2.14", "will be filled full with knowing the glory");
+has("jer.40.7", "all the chiefs of the power in field heard");
+// R5.7: a passive of naming's name and subject; an accusative relative before
+// a deponent; a person noun after a bare neuter object; a nominative
+// relative's object after its verb; an accusative demonstrative object.
+has("isa.60.18", "your walls will be called Salvation");
+has("isa.61.6", "you will be called priests of [the] Lord");
+has("jer.35.14", "Sons of Ionadab son of Rhechab stood utterance, which he/she/it commanded");
+has("lam.2.17", "which he/she/it pondered");
+lacks("isa.41.22", "which it will befall");
+has("jer.10.25", "which did not call upon your name");
+has("dan-th.2.10", "who will be able to make known the utterance of the king");
+has("ezek.30.18", "cloud will cover this");
+lacks("isa.33.8", "is lifted these");
+// R5.8: a nominative after a second person imperative is addressed, set off
+// by commas; a genitive object after a vocative takes the verb's helper.
+has("ps.102.1", "Bless, my soul, the Lord");
+has("jer.50.21", "avenge, knife, and obliterate");
+has("ps.134.1", "laud, bondmen,");
+lacks("gen.38.11", "Be seated, widow");
+has("ps.26.7", "Hearken, Lord, to my voice");
+has("1kgdms.23.11", "Lord the God of Israel");
+// R5.1: an intransitive verb leaves the object to the participle subject; an
+// articular participle before its noun, or after its head's genitive.
+has("exod.4.19", "the [ones] seeking your soul have died");
+has("hab.2.8", "all the left behind peoples will despoil");
+has("2chr.35.17", "the sons of Israel the [ones] having been found made the phasek");
+has("ps.118.79", "the [ones] knowing your witnesses turn again");
+has("exod.5.14", "were scourged by the overseers");
+lacks("ezek.42.13", "the holy of the holy will eat");
+// R5.3: the subject after an object and a prepositional phrase, after two
+// prepositional phrases, after a complementary infinitive, past a first
+// person pronoun, and shared past a predicate before γίνομαι.
+has("amos.7.4", "[the] Lord called the justice in fire");
+has("ezek.14.1", "And men of Israel came to me out of the elders");
+has("3kgdms.20.35", "the human did not want to strike him");
+has("dan-th.10.17", "strength will not stand in me");
+has("ps.76.19", "the earth was shaken and atremble came to be");
+lacks("3kgdms.3.12", "as you it has");
+// R5.5: a last member with its own verb is that verb's subject.
+has("isa.40.7", "The grass was dried up and the flower fell out");
+has("isa.3.8", "Ierousalem has been abandoned and Ioudaia has fallen together");
+has("deut.20.5", "lest he/she/it die in the war and other human");
+has("2chr.10.3", "Ieroboam came and all the assembly came");
+// R5.2: what the subject keeps: an article with a genitive or adjective,
+// πᾶς after its noun, its moved possessive past a prepositional phrase, a
+// genitive after a passive of hearing; a title participle takes no phrase.
+has("dan-th.5.30", "Baltasar the king the [one] of Chaldaioi was slain");
+has("mic.4.8", "the beginning the first will go in");
+has("ps.66.4", "let peoples all acknowledge");
+has("isa.55.2", "your soul will indulge in good");
+has("ezek.36.15", "dishonor of nations will not be heard");
+has("jer.38.27", "word of [the] Lord was not heard");
+has("ezek.46.2", "the [one] heading will go in according to the way");
+has("gen.8.1", "God remembered Noe");
+// A perceiving verb with a clause after leaves the object to its participle
+// subject; a singular neuter accusative is no plural verb's subject.
+has("1kgdms.31.5", "the [one] lifting his/its gears saw that");
+has("2esd.4.1", "the [ones] afflicting Iouda and Beniamin heard that");
+has("isa.44.15", "the remaining they worked");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

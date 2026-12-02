@@ -965,24 +965,9 @@
 - word: "gen.21.6#12"
   subject: ""
   why: "The relative clause ὃς γὰρ ἐὰν ἀκούσῃ is the subject of συγχαρεῖται."
-- verse: "gen.21.7"
-  why: "ὅτι θηλάζει παιδίον Σάρρα: the subject Σάρρα follows the verb and its object, and the generator leaves it there, which reads \"he/she/it suckles little child Sarah\" (the subject as the object); pinned until the subject move reaches past an object. The second ὅτι gives the reason."
-  literal:
-    - ["And", 1]
-    - ["he/she/it said,", 2]
-    - ["Who", 3]
-    - ["will declare", 4]
-    - ["to Abraam", [5, unrendered], 6]
-    - ["that", 7]
-    - ["Sarra", 10]
-    - ["suckles", [8, suckle, "θηλάζω"]]
-    - ["little child?", 9]
-    - ["Because", [11, because]]
-    - ["I bore", [12, bear, "τίκτω"]]
-    - ["son", 13]
-    - ["in", 14]
-    - ["my", 17]
-    - ["old age.", [15, absorbed], 16]
+- word: "gen.21.7#11"
+  sense: because
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - word: "gen.21.12#31"
   sense: because
   why: "ὅτι gives the reason."
@@ -2512,25 +2497,12 @@
     - ["man", [25, absorbed], 26]
     - ["will love", 23]
     - ["me.", 24]
-- verse: "gen.30.13"
-  why: "καὶ εἶπεν Λεία Μακαρία ἐγώ: the adjective opening Leah's words was moved before the name as if attributive (\"he/she/it said, Happy Leah I\"), taking the speaker into the speech. Rule fault: an attributive move crossed the start of direct speech. Μακαρία ἐγώ is verbless (\"[am]\"); ὅτι gives the reason."
-  literal:
-    - ["And", 1]
-    - ["Leia", [3, name, "Λεία"]]
-    - ["said,", 2]
-    - ["Happy", 4]
-    - ["[am]"]
-    - ["I,", 5]
-    - ["because", [6, because]]
-    - ["all", 9]
-    - ["the women", 10, 11]
-    - ["call happy", [7, call-happy, "μακαρίζω"]]
-    - ["me;", 8]
-    - ["and", 12]
-    - ["he/she/it called", 13]
-    - ["his/its", 16]
-    - ["name", [14, absorbed], 15]
-    - ["Aser.", 17]
+- word: "gen.30.13#6"
+  sense: because
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
+- word: "gen.30.13#4"
+  after: "[am]"
+  why: "Μακαρία: [am] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - word: "gen.30.30#3"
   subject: ""
   why: "μικρὰ γὰρ ἦν ὅσα ἦν: the relative clause ὅσα ἦν is the subject; no pronoun."

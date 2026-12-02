@@ -57,8 +57,9 @@
     - ["upon the same", 4, 5, [6, same]]
     - ["in any way", 7]
     - ["if", [8, if]]
-    - ["they do not make known", 9, [10, make-known, "γνωρίζω"]]
-    - ["themselves?", 11]
+    - ["they do not make", 9, [10, make-known, "γνωρίζω"]]
+    - ["themselves", 11]
+    - ["known?", {cont: 10}]
 
 - verse: 4
   status: draft
@@ -250,10 +251,10 @@
     - ["so", 19]
     - ["the sons", 21, 22]
     - ["of Israel", 23]
-    - ["will be pulled out", [20, pull-out, "ἐκσπάω"]]
     - ["the [ones] residing", 24, 25]
     - ["in", 26]
     - ["Samareia", 27]
+    - ["will be pulled out", [20, pull-out, "ἐκσπάω"]]
     - ["opposite", 28]
     - ["the tribe", 29, 30]
     - ["and", 31]

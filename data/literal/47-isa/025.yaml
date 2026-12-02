@@ -97,8 +97,9 @@
     - ["ungodly", 9]
     - ["humans,", 8]
     - ["to whom", 10]
-    - ["you handed over", 12]
-    - ["us.", 11]
+    - ["you handed", 12]
+    - ["us", 11]
+    - ["over.", {cont: 12}]
 
 - verse: 6
   status: draft

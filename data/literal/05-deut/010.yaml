@@ -256,8 +256,9 @@
     - ["[the]"]
     - ["Lord", 23]
     - ["did not want", 21, 22]
-    - ["to destroy utterly", [24, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["you.", 25]
+    - ["to destroy", [24, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["you", 25]
+    - ["utterly.", {cont: 24}]
 
 - verse: 11
   status: draft

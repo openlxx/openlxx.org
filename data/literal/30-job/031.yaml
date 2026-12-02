@@ -359,8 +359,9 @@
   literal:
     - ["For", 2]
     - ["fear", 1]
-    - ["held together", [3, hold-together, "συνέχω"]]
-    - ["me,", 4]
+    - ["held", [3, hold-together, "συνέχω"]]
+    - ["me", 4]
+    - ["together,", {cont: 3}]
     - ["and", 5]
     - ["from", 6]
     - ["its", 9]

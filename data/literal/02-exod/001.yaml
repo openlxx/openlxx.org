@@ -408,5 +408,6 @@
     - ["and", 20]
     - ["every", [21, every]]
     - ["female,", 22]
-    - ["keep alive", [23, keep-alive, "ζωογονέω"]]
-    - ["it.", 24]
+    - ["keep", [23, keep-alive, "ζωογονέω"]]
+    - ["it", 24]
+    - ["alive.", {cont: 23}]

@@ -347,8 +347,9 @@
     - ["and", 7]
     - ["my", 10]
     - ["arm", [8, absorbed], 9]
-    - ["will make strong", [11, make-strong, "κατισχύω"]]
-    - ["him;", 12]
+    - ["will make", [11, make-strong, "κατισχύω"]]
+    - ["him", 12]
+    - ["strong;", {cont: 11}]
 
 - verse: 23
   status: draft

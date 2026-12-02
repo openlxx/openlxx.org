@@ -2037,7 +2037,7 @@ export function isNpStart(x: U, p: U): boolean {
  * of Eiou reigned"; ἤκουσεν ... οἱ ἄρχοντες τῆς δυνάμεως).
  */
 const KIN_NOUNS = ["υἱός", "θυγάτηρ", "ἀδελφός", "πατήρ", "μήτηρ"];
-const TITLE_NOUNS = ["βασιλεύς", "ἄρχων"];
+const TITLE_NOUNS = ["βασιλεύς", "ἄρχων", "ἡγεμών", "ἀρχηγός", "στρατηγός", "ἀρχιστράτηγος"];
 
 /**
  * `owns-genitive?`: the genitive right after the noun P is P's own: P is a
@@ -2135,6 +2135,11 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       (y) =>
         !(
           (caseOf(y) === "N" && !isParticiple(y)) ||
+          // (εἰσάκουσον, Κύριε, τῆς φωνῆς μου: past a vocative, R5.8; not
+          // Κύριε ὁ θεὸς Ἰσραήλ, the genitive of the noun right before)
+          (caseOf(y) === "V" &&
+            !isParticiple(y) &&
+            !(p && is(p, "N") && ["N", "V"].includes(caseOf(p) as string) && noPost(p))) ||
           u(y, "role") === "possessive" ||
           // (an indeclinable name: ἀναβλέψας Ἀβραὰμ τοῖς ὀφθαλμοῖς)
           isCaselessName(y) ||
@@ -2156,7 +2161,18 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
     const own = field(unitSense(env, head), key);
     const pField = p && is(p, "A") ? field(unitSense(env, p), key) : false;
     const govField =
-      pField !== false ? pField : gov && is(gov, "V") ? field(unitSense(env, gov), key) : false;
+      pField !== false
+        ? pField
+        : gov &&
+            is(gov, "V") &&
+            // (ἠκούσθη λόγος Κυρίου: a passive of hearing has no genitive object)
+            !(
+              key === "genitive" &&
+              tagField(tp(gov), "voice") === "P" &&
+              lemmaIn(gov, "ἀκούω", "εἰσακούω", "ἐπακούω")
+            )
+          ? field(unitSense(env, gov), key)
+          : false;
     const beforeKai =
       p && lemmaIn(p, "καί", "ἤ")
         ? prev.slice(pIdx + 1).find((y) => u(y, "role") !== "possessive")
@@ -2869,6 +2885,8 @@ export function scanNp(
         u(x, "role") === "infinitive" &&
         caseOf(x) === "G" &&
         want !== "G" &&
+        // (not the verb's genitive: ἐμπλησθήσεται ἡ γῆ τοῦ γνῶναι)
+        !noGenitive &&
         (() => {
           for (let m = k + 1; ; m++) {
             const y = at(m);
@@ -3001,19 +3019,29 @@ export function scanNp(
       // ζητοῦντες τὴν ψυχήν μου, οἱ κατοικοῦντες Χανάαν (round 5, R5.1)
       if (
         participleObject &&
-        !lemmaIn(head, lemma(participleObject) as string) &&
-        p === head &&
+        p &&
+        !lemmaIn(p, lemma(participleObject) as string) &&
+        // (also a later member's: οἱ φοβούμενοί σε καὶ οἱ γινώσκοντες τὰ μαρτύριά σου)
+        (p === head || coord) &&
         arth &&
-        isParticiple(head) &&
-        caseOf(head) === want &&
-        tagField(tp(head), "voice") !== "P" &&
+        isParticiple(p) &&
+        caseOf(p) === want &&
+        tagField(tp(p), "voice") !== "P" &&
         isPcompWord(x)
       ) {
         state = "pobj";
         continue;
       }
       // a substantival participle's complements: τῶν εἰσπορευομένων εἰς τὴν πόλιν
-      if (isParticiple(p) && is(x, "PREP") && at(k - 2) && is(at(k - 2), "T")) {
+      if (
+        isParticiple(p) &&
+        is(x, "PREP") &&
+        at(k - 2) &&
+        is(at(k - 2), "T") &&
+        // (ὁ ἀφηγούμενος "the [one] heading" is a title: the phrase is the verb's)
+        // ponytail: a word list; extend it when a diff shows a title participle
+        !lemmaIn(p, "ἀφηγέομαι", "ἡγέομαι")
+      ) {
         state = "pcomp";
         continue;
       }
@@ -3042,6 +3070,90 @@ export function scanNp(
         isAppositionTitle(env, head, x)
       ) {
         k++;
+        continue;
+      }
+      // πάντες οἱ ὑπολελιμμένοι λαοί, οἱ ἐκπορευόμενοι Κίτιοι: an articular
+      // participle before its noun (round 5b, R5.1)
+      if (
+        p === head &&
+        arth &&
+        isParticiple(head) &&
+        noPost(head) &&
+        is(x, "N") &&
+        // (ὡς ὁ ὑπνῶν Κύριος: the divine name is its own subject)
+        !lemmaIn(x, "κύριος", "θεός") &&
+        caseOf(x) === want &&
+        agree(head, x)
+      ) {
+        head = xu;
+        k++;
+        continue;
+      }
+      // ὁ βασιλεὺς ὁ τοῦ βορρᾶ, ὁ βασιλεὺς ὁ Χαλδαίων: an article agreeing
+      // with the head before a genitive; ἡ ἀρχὴ ἡ πρώτη: before an adjective
+      // (round 5b, R5.2)
+      if (
+        is(p, "N") &&
+        caseOf(p) === want &&
+        is(x, "T") &&
+        caseOf(x) === want &&
+        agree(x, p) &&
+        inCl(nx) &&
+        noPost(p) &&
+        ((caseOf(nx) === "G" && is(nx, "T", "N")) ||
+          (is(nx, "A") && !isParticiple(nx) && caseOf(nx) === want && agree(x, nx)))
+      ) {
+        k += 2;
+        while (
+          inCl(at(k)) &&
+          caseOf(at(k)) === "G" &&
+          is(at(k), "T", "N", "A") &&
+          noPost(at(k - 1))
+        )
+          k++;
+        continue;
+      }
+      // λαοὶ πάντες: πᾶς after its noun (R5.2)
+      if (
+        p === head &&
+        is(head, "N") &&
+        lemmaIn(x, "πᾶς", "ἅπας") &&
+        caseOf(x) === want &&
+        agree(head, x) &&
+        noPost(head)
+      ) {
+        k++;
+        continue;
+      }
+      // οἱ υἱοὶ Ἰσραὴλ οἱ εὑρεθέντες: an article and participle agreeing
+      // with the head after its genitive (round 5b, R5.1)
+      if (
+        !copula &&
+        is(x, "T") &&
+        caseOf(x) === want &&
+        is(head, "N") &&
+        // (not οἱ ὄντες πρότεροι ὑμῶν, with its predicate)
+        !lemmaIn(nx, "εἰμί") &&
+        agree(x, head) &&
+        isParticiple(nx) &&
+        inCl(nx) &&
+        caseOf(nx) === want &&
+        agree(x, nx) &&
+        p !== head &&
+        (caseOf(p) === "G" ||
+          // (καὶ πᾶς ὁ λαὸς οἱ εἰσελθόντες: after the last member, agreeing
+          // with the whole, R5.2)
+          (coord && is(p, "N") && caseOf(p) === want && !agree(x, p)))
+      ) {
+        // (one prepositional phrase, or an active one's object: οἱ δόντες
+        // τὴν ἰσχὺν αὐτοῦ; nothing more, the rest is the verb's)
+        k += 2;
+        state =
+          is(at(k), "PREP") && inCl(at(k))
+            ? "attr"
+            : tagField(tp(nx), "voice") === "A" && isPcompWord(at(k))
+              ? "pobj"
+              : "post";
         continue;
       }
       // an apposition: Ἰακὼβ ὁ υἱὸς αὐτοῦ, Ἀβιμέλεχ βασιλεὺς Γεράρων
@@ -4000,6 +4112,82 @@ function setHelpers(units: Unit[]): Unit[] {
   });
 }
 
+/**
+ * `mark-address`: Εὐλόγει ἡ ψυχή μου τὸν κύριον "Bless, my soul, the Lord":
+ * a nominative or vocative noun phrase right after a second person
+ * imperative (not εἰμί, γίνομαι or a passive of naming, which take a
+ * predicate) is addressed, not the object; it is vocative and set off by
+ * commas (round 5b, R5.8). A neuter only with its case tagged (σαλπίσατε τὰ
+ * θεμέλια may be the object) or before the verb's accusative object.
+ */
+function markAddress(env: Env, units: Unit[]): Unit[] {
+  const v = [...units];
+  const n = v.length;
+  for (let i = 0; i < n - 1; i++) {
+    const x = v[i];
+    if (!(
+      is(x, "V") &&
+      mood(x) === "M" &&
+      tagField(tp(x), "person") === "2" &&
+      noPost(x) &&
+      // (κάθου χήρα "sit [as] widow": a predicate; ἴδε ὁ θεός "see, God
+      // [is]": a pointer; μὴ παρεκτείνου πένης ὤν: a prohibition's predicate)
+      // ponytail: a lemma list; extend it when a diff shows a predicate
+      !lemmaIn(x, "εἰμί", "γίνομαι", "κάθημαι", "καθίζω", "μένω", "ὁράω", "εἶδον", "βλέπω") &&
+      !(i > 0 && lemmaIn(v[i - 1], "μή", "μηδέ")) &&
+      !(tagField(tp(x), "voice") === "P" && lemmaIn(x, "καλέω", "ὀνομάζω", "ἐπονομάζω"))
+    ))
+      continue;
+    // the phrase: article, adjectives, nouns of its case, a possessive
+    let e = i + 1;
+    let noun: Unit | F = false;
+    for (; e < n; e++) {
+      const y = v[e];
+      const vc = ["N", "V"].includes(caseOf(y) as string);
+      if (vc && is(y, "T", "A", "N") && !isParticiple(y)) {
+        if (is(y, "N")) noun = y;
+        if (!noPost(y)) {
+          e++;
+          break;
+        }
+        continue;
+      }
+      // (its possessive or genitive: τὰ θεμέλια τῆς γῆς)
+      if (
+        noun &&
+        ((is(y, "P") && u(y, "role") === "possessive") ||
+          (is(y, "T", "N", "A") &&
+            caseOf(y) === "G" &&
+            // (μνήσθητι ὁ θεὸς Τωβία: a name is a genitive verb's)
+            !(isNameLike(env, y) && field(unitSense(env, x), "genitive") !== false)))
+      ) {
+        if (!noPost(y)) {
+          e++;
+          break;
+        }
+        continue;
+      }
+      break;
+    }
+    if (!noun) continue;
+    const neuter = genOf(noun) === "N";
+    const nx = e < n ? v[e] : false;
+    if (
+      neuter &&
+      !T(u(noun, "case-fixed")) &&
+      !(nx && is(nx, "N") && caseOf(nx) === "A" && genOf(nx) !== "N")
+    )
+      continue;
+    for (let k = i + 1; k < e; k++)
+      if (["N", "V"].includes(caseOf(v[k]) as string)) v[k] = withCase(v[k], "V");
+    v[i] = uPlus(v[i], { post: "," });
+    const last = v[e - 1];
+    if (noPost(last) && e < n) v[e - 1] = uPlus(last, { post: "," });
+    i = e - 1;
+  }
+  return v;
+}
+
 function verseUnitsByRule(env: Env, ref: string, words: WordRow[]): Unit[] {
   return markSubjectBefore(
     markSubstantives(
@@ -4019,7 +4207,10 @@ function verseUnitsByRule(env: Env, ref: string, words: WordRow[]): Unit[] {
                     env,
                     markGenitiveAbsolutes(
                       env,
-                      assignRoles(env, collapsePhrases(env, baseUnits(env, ref, words)))
+                      markAddress(
+                        env,
+                        assignRoles(env, collapsePhrases(env, baseUnits(env, ref, words)))
+                      )
                     )
                   )
                 )

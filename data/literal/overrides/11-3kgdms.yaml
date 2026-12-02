@@ -618,22 +618,6 @@
     - ["the treasures", 31, 32]
     - ["of house", 33]
     - ["of [the] Lord.", 34]
-- verse: "3kgdms.8.11"
-  why: "ὅτι ἔπλησεν δόξα Κυρίου τὸν οἶκον: Κυρίου is δόξα's genitive; the (genitive \"with\") of ἔπλησεν took it as the verb's object (\"glory filled with [the] Lord the house\"), and an (english) override doubled the supplied [the]. Rule fault: a genitive right after a nominative subject should go with it, not the verb."
-  literal:
-    - ["and", 1]
-    - ["the priests", 4, 5]
-    - ["were not able", 2, 3]
-    - ["to stand firm", [6, stand-firm, "στήκω"]]
-    - ["to minister", [7, minister, "λειτουργέω"]]
-    - ["from", 8]
-    - ["face", 9]
-    - ["of the cloud,", 10, 11]
-    - ["because", [12, because]]
-    - ["glory", 14]
-    - ["of [the] Lord", 15]
-    - ["filled", [13, fill, "πίμπλημι"]]
-    - ["the house;", 16, 17]
 - verse: "3kgdms.8.29"
   why: "τοῦ εἶναι ὀφθαλμούς σου ἠνεῳγμένους ... ἡμέρας καὶ νυκτός: the gerund rule took the time genitive as the infinitive's subject (\"of night's being\"); the subject is your eyes, opened, and ἡμέρας καὶ νυκτός is \"of day and of night\"."
   literal:
@@ -1616,28 +1600,12 @@
 - word: "3kgdms.1.53#5"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Σαλωμών: the name in apposition, not \"the king of Solomon\"."
-- verse: "3kgdms.1.11"
-  why: "ὅτι ἐβασίλευσεν Ἀδωνείας υἱὸς Ἁγγείθ: the subject moved without its genitive name, which the verb's genitive field then made its object, \"Adonijah son reigned over Haggith\" (false; rule fault, bead ursinia-vff.63 item 1). Βηρσάβεε is Bathsheba; ὁ κύριος ἡμῶν Δαυείδ is a human lord (sense master)."
-  literal:
-    - ["And", 1]
-    - ["Nathan", [3, name, "Ναθάν"]]
-    - ["said", 2]
-    - ["to", [4, to]]
-    - ["Bersabee", [5, bathsheba, "Βηρσάβεε"]]
-    - ["mother", 6]
-    - ["of Salomon", [7, name, "Σαλωμών"]]
-    - ["saying,", 8]
-    - ["Did you not hear", 9, 10]
-    - ["that", 11]
-    - ["Adoneias", [13, name, "Ἀδωνείας"]]
-    - ["son", 14]
-    - ["of Hangeith", [15, name, "Ἁγγείθ"]]
-    - ["reigned,", 12]
-    - ["and", 16]
-    - ["our", 19]
-    - ["lord", [17, absorbed], [18, master]]
-    - ["Dauid", 20]
-    - ["did not know?", 21, 22]
+- word: "3kgdms.1.11#5"
+  sense: bathsheba
+  why: "Βηρσάβεε: sense bathsheba here, as the verse was reviewed when pinned."
+- word: "3kgdms.1.11#18"
+  sense: master
+  why: "κύριος: sense master here, as the verse was reviewed when pinned."
 - verse: "3kgdms.1.21"
   why: "καὶ ἔσομαι ἐγὼ καὶ Σαλωμὼν ὁ υἱός μου ἁμαρτωλοί: the apposition ὁ υἱός μου was left after the verb, \"I and Solomon will be my son sinful\" (a false predicate; rule fault: a pronoun subject with a joined name and its apposition). ὁ κύριός μου ὁ βασιλεύς is a human lord."
   literal:
@@ -1816,24 +1784,9 @@
 - word: "3kgdms.2.38#12"
   sense: master
   why: "κύριέ μου βασιλεῦ: Shimei to the king, a human lord."
-- verse: "3kgdms.2.45"
-  why: "καὶ ὁ βασιλεὺς Σαλωμὼν ηὐλογημένος: verbless, the name in apposition to the king, the perfect participle the predicate. Untagged the name is \"the king of Solomon\"; tagged nominative the participle moves before it, \"the king blessed Solomon\", which makes the king bless Solomon (wrong actor; rule fault as 2:46a). Pinned with \"[is]\": without it \"blessed\" reads as an active past verb."
-  literal:
-    - ["And", 1]
-    - ["the king", 2, 3]
-    - ["Salomon", [4, name, "Σαλωμών"]]
-    - ["[is]"]
-    - ["blessed,", [5, bless, "εὐλογέω"]]
-    - ["and", 6]
-    - ["the throne", 7, 8]
-    - ["of Dauid", 9]
-    - ["will be", 10]
-    - ["ready", 11]
-    - ["in sight of", 12]
-    - ["[the]"]
-    - ["Lord", 13]
-    - ["into", 14]
-    - ["the age.", 15, 16]
+- word: "3kgdms.2.45#4"
+  after: "[is]"
+  why: "Σαλωμὼν: [is] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - word: "3kgdms.2.46#5"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Σαλωμών: the name in apposition, not \"the king of Solomon\"."
@@ -1843,35 +1796,9 @@
 - word: "3kgdms.2.46#13"
   sense: slay
   why: "ἀνεῖλεν αὐτόν: killed Shimei, sense slay."
-- verse: "3kgdms.2.46a"
-  why: "Καὶ ἦν ὁ βασιλεὺς Σαλωμὼν φρόνιμος: the name is in apposition to the subject; with the name tagged nominative the subject moved without it and the predicate adjective went before it, \"the king was prudent Solomon\" (rule fault: a name in apposition after an articular title noun does not move with the subject; untagged it is \"the king of Solomon\"). Ἰουδὰ καὶ Ἰσραὴλ πολλοὶ σφόδρα is verbless: \"[were]\"."
-  literal:
-    - ["And", 1]
-    - ["the king", 3, 4]
-    - ["Salomon", [5, name, "Σαλωμών"]]
-    - ["was", 2]
-    - ["prudent", 6]
-    - ["exceedingly", 7]
-    - ["and", 8]
-    - ["wise;", 9]
-    - ["and", 10]
-    - ["Iouda", [11, name, "Ἰουδά"]]
-    - ["and", 12]
-    - ["Israel", 13]
-    - ["[were]"]
-    - ["many", 14]
-    - ["exceedingly", 15]
-    - ["as", 16]
-    - ["the sand", 17, 18]
-    - ["upon", [19, attributive], 20]
-    - ["the sea", 21, 22]
-    - ["into", 23]
-    - ["multitude,", 24]
-    - ["eating", 25]
-    - ["and", 26]
-    - ["drinking", 27]
-    - ["and", 28]
-    - ["rejoicing.", 29]
+- word: "3kgdms.2.46a#13"
+  after: "[were]"
+  why: "Ἰσραὴλ: [were] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - word: "3kgdms.2.46e#2"
   after: "[was]"
   why: "καὶ τοῦτο τὸ ἄριστον τῷ Σαλωμών: verbless heading of a list."
@@ -2670,30 +2597,6 @@
 - word: "3kgdms.22.17#23"
   after: "[is]"
   why: "Οὐ Κύριος τούτοις θεός; verbless question; \"Not [the] Lord to these God?\" does not read."
-- verse: "3kgdms.20.35"
-  why: "οὐκ ἠθέλησεν πατάξαι ὁ ἄνθρωπος αὐτόν: ὁ ἄνθρωπος is the subject of ἠθέλησεν, standing after the infinitive; the rules left it there, \"he/she/it did not want to strike the human him\", the man as the one struck (wrong actor). Rule fault: a subject after a verb's complementary infinitive is not moved."
-  literal:
-    - ["And", 1]
-    - ["one", 3]
-    - ["human", 2]
-    - ["out of", 4]
-    - ["the sons", 5, 6]
-    - ["of the prophets", 7, 8]
-    - ["said", 9]
-    - ["to", [10, to]]
-    - ["his", 13]
-    - ["neighbor", [11, absorbed], 12]
-    - ["in", 14]
-    - ["word", 15]
-    - ["of [the] Lord,", 16]
-    - ["Strike", [17, strike, "πατάσσω"]]
-    - ["indeed", 18]
-    - ["me;", 19]
-    - ["and", 20]
-    - ["the human", 24, 25]
-    - ["did not want", 21, 22]
-    - ["to strike", 23]
-    - ["him.", 26]
 - verse: "3kgdms.22.27"
   why: "ἐσθίειν αὐτὸν ἄρτον: αὐτόν is the subject of the anarthrous infinitive and ἄρτον its object; the rules gave \"to eat him bread\", Micaiah as the thing eaten (wrong actor). Pinned with the subject before the infinitive, as the rules do for a pronoun after an object pronoun (\"you to do them\"). Rule fault, as ursinia-vff.63's accusative subject of an infinitive."
   literal:

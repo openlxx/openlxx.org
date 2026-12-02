@@ -264,7 +264,7 @@
     - ["who", [15, which, "ὅς"]]
     - ["did not obey,", 16, 17]
     - ["king,", 18]
-    - ["to your", 21]
+    - ["your", 21]
     - ["decree,", [19, absorbed], [20, decree, "δόγμα"]]
     - ["to your", 24]
     - ["gods", [22, absorbed], 23]
@@ -703,8 +703,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you handed over", 2]
+    - ["you handed", 2]
     - ["us", 3]
+    - ["over", {cont: 2}]
     - ["into", 4]
     - ["hands", 5]
     - ["of lawless", 7]

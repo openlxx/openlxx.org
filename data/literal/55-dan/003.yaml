@@ -819,8 +819,9 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["you handed over", 2]
+    - ["you handed", 2]
     - ["us", 3]
+    - ["over", {cont: 2}]
     - ["into", 4]
     - ["hands", 5]
     - ["of our", 7]
@@ -860,8 +861,9 @@
 - verse: 34
   status: draft
   literal:
-    - ["Do not hand over", 1, [2, hand-over, "παραδίδωμι"]]
+    - ["Do not hand", 1, [2, hand-over, "παραδίδωμι"]]
     - ["us", 3]
+    - ["over", {cont: 2}]
     - ["into", 4]
     - ["end", 5]
     - ["because of", [6, because-of]]

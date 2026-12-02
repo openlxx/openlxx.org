@@ -173,8 +173,9 @@
     - ["to bones", [7, bone, "ὀστέον"]]
     - ["and", 9]
     - ["to sinews", [10, sinew, "νεῦρον"]]
-    - ["you strung together", [12, string-together, "ἐνείρω"]]
-    - ["me;", 11]
+    - ["you strung", [12, string-together, "ἐνείρω"]]
+    - ["me", 11]
+    - ["together;", {cont: 12}]
 
 - verse: 12
   status: draft

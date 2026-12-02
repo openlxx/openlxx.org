@@ -547,8 +547,9 @@
   status: draft
   literal:
     - ["The strong", 1, 2]
-    - ["making strong", [3, attributive], [4, make-strong, "κραταιόω"]]
+    - ["making", [3, attributive], [4, make-strong, "κραταιόω"]]
     - ["me", 5]
+    - ["strong", {cont: 4}]
     - ["to power,", 6]
     - ["and", 7]
     - ["he/she/it shook off", [8, shake-off, "ἐκτινάσσω"]]
@@ -673,8 +674,9 @@
     - ["the [ones] hating", 8, 9]
     - ["me,", 10]
     - ["and", 11]
-    - ["you put to death", [12, put-to-death, "θανατόω"]]
-    - ["them.", 13]
+    - ["you put", [12, put-to-death, "θανατόω"]]
+    - ["them", 13]
+    - ["to death.", {cont: 12}]
 
 - verse: 42
   status: draft

@@ -420,8 +420,9 @@
     - ["of the house", 12, 13]
     - ["of the king,", 14, 15]
     - ["and", 16]
-    - ["they put to death", [17, put-to-death, "θανατόω"]]
+    - ["they put", [17, put-to-death, "θανατόω"]]
     - ["her/it", 18]
+    - ["to death", {cont: 17}]
     - ["there.", 19]
 
 - verse: 16

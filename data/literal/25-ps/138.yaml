@@ -155,8 +155,9 @@
     - ["and", 9]
     - ["your", 14]
     - ["right", [12, absorbed], 13]
-    - ["will hold fast", [10, hold-fast, "κατέχω"]]
-    - ["me.", 11]
+    - ["will hold", [10, hold-fast, "κατέχω"]]
+    - ["me", 11]
+    - ["fast.", {cont: 10}]
 
 - verse: 11
   status: draft

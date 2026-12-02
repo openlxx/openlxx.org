@@ -109,8 +109,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["I will hand over", 2]
+    - ["I will hand", 2]
     - ["them", 3]
+    - ["over", {cont: 2}]
     - ["into", 4]
     - ["necessities", [5, necessity, "ἀνάγκη"]]
     - ["to all", 6]

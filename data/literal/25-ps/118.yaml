@@ -699,8 +699,9 @@
   status: draft
   literal:
     - ["Dejection", [1, dejection, "ἀθυμία"]]
-    - ["held fast", [2, hold-fast, "κατέχω"]]
+    - ["held", [2, hold-fast, "κατέχω"]]
     - ["me", 3]
+    - ["fast", {cont: 2}]
     - ["from", 4]
     - ["sinful", 5]
     - ["forsaking", [6, attributive], [7, forsake, "ἐγκαταλείπω"]]
@@ -1654,8 +1655,9 @@
     - ["decision", 2]
     - ["and", 3]
     - ["righteousness,", 4]
-    - ["do not hand over", 5, [6, hand-over, "παραδίδωμι"]]
+    - ["do not hand", 5, [6, hand-over, "παραδίδωμι"]]
     - ["me", 7]
+    - ["over", {cont: 6}]
     - ["to the [ones] wronging", 8, 9]
     - ["me.", 10]
 

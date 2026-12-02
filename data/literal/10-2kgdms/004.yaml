@@ -335,8 +335,9 @@
     - ["your", 24]
     - ["hand", 23]
     - ["and", 25]
-    - ["I will destroy utterly", [26, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["I will destroy", [26, destroy-utterly, "ἐξολεθρεύω"]]
     - ["you", 27]
+    - ["utterly", {cont: 26}]
     - ["out of", 28]
     - ["the earth.", 29, 30]
 

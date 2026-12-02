@@ -1032,6 +1032,73 @@ tests in the test file's "Round 3" block):
   joined by καί to others counts as stated (καὶ ὑμεῖς καὶ ὁ βασιλεὺς ὑμῶν
   προστεθήσεσθε: no second "you").
 
+**Added for the subject faults, round 5b** (#72-#83; tests in the test
+file's "Round 5b" lines after "Round 5"):
+
+- *Object pronouns before the verb, refined:* not πᾶς's pronoun (πάντας
+  αὐτοὺς ἡττήσεις "all them you will defeat"), one of a μήτε/οὔτε pair, an
+  intensive αὐτόν by its noun, nor the pronoun of the infinitive after
+  μέλλω, δεῖ, θέλω, βούλομαι, ζητέω (με ἠθέλησαν ἀποκτεῖναι "me they wanted to
+  murder"). A moved dative goes after the verb's accusative pronoun (σοὶ
+  δώσω αὐτήν "I will give it to you"). A neuter pronoun moves too after a
+  nominative noun (πῦρ αὐτὸ ἀναλώσῃ "fire consume it"). An object pronoun
+  goes before the last words of a multi-word verb gloss as before a
+  particle: "strung me together", "hand them over", "put him to death",
+  "make him strong", "destroy them utterly" (not a preposition: "step over
+  it", "watch over her/it"; and not with "at all", "will not put to death at
+  all us").
+- *Genitives around the subject (R5.4):* a genitive after the subject of a
+  verb with a `genitive` field stays the subject's ("of") when an active
+  verb's accusative follows (ἔπλησεν δόξα Κυρίου τὸν οἶκον "glory of [the]
+  Lord filled the house"), when it is a name after a verb of filling
+  (ἐπλήσθη ὁ οἶκος τοῦ Βάαλ), after a title noun (ἡγεμών, ἀρχηγός, στρατηγός,
+  as βασιλεύς, ἄρχων), and after a passive of hearing (ἠκούσθη λόγος Κυρίου).
+  A verb's genitive articular infinitive stays after it (ἐμπλησθήσεται ἡ γῆ
+  τοῦ γνῶναι "will be filled full with knowing").
+- *Fronted objects and order (R5.7):* after a passive of naming the
+  articular nominative is the subject and the anarthrous one the name
+  (κληθήσεται Σωτήριον τὰ τείχη σου "your walls will be called Salvation";
+  ὑμεῖς δὲ ἱερεῖς Κυρίου κληθήσεσθε "you will be called priests of [the]
+  Lord"). An accusative relative before a deponent that takes an object is
+  its object (ὃ ἐνετείλατο "which he/she/it commanded"). A person noun after
+  a bare neuter object is the subject (ἔστησαν ῥῆμα υἱοὶ Ἰωναδάβ). In a
+  clause opened by a nominative relative, an accusative phrase before the
+  verb goes after it (αἳ τὸ ὄνομά σου οὐκ ἐπεκαλέσαντο "which did not call
+  upon your name"), and the verb takes no pronoun. An accusative
+  demonstrative before a nominative and its verb is the object (ταύτην
+  νεφέλη καλύψει "cloud will cover this"). An articular nominative right
+  after a first person verb goes before it (ἐπακούσομαι ὁ θεὸς Ἰσραήλ).
+- *Address (R5.8):* a nominative or vocative phrase right after a second
+  person imperative is addressed and set off by commas (Εὐλόγει ἡ ψυχή μου
+  τὸν κύριον "Bless, my soul, the Lord"; ἐκδίκησον μάχαιρα "avenge, knife");
+  not after εἰμί, γίνομαι, κάθημαι, καθίζω, μένω, a verb of seeing, a
+  prohibition or a passive of naming, nor a neuter unless tagged or before
+  an accusative object. A genitive or dative after a vocative takes the
+  verb's helper (εἰσάκουσον, Κύριε, τῆς φωνῆς μου "Hearken, Lord, to my
+  voice").
+- *More of the subject moves (R5.1, R5.2, R5.3, R5.5):* an intransitive
+  verb, or a verb of perceiving followed by its ὅτι or relative clause,
+  leaves the object to its articular participle subject (τεθνήκασιν πάντες
+  οἱ ζητοῦντές σου τὴν ψυχήν "all the [ones] seeking your soul have died").
+  The subject keeps an articular participle before its noun (πάντες οἱ
+  ὑπολελιμμένοι λαοί), an article with a participle after its genitive (οἱ
+  υἱοὶ Ἰσραὴλ οἱ εὑρεθέντες, with one prepositional phrase or an active
+  one's object), an article with a genitive or adjective (ὁ βασιλεὺς ὁ τοῦ
+  βορρᾶ, ἡ ἀρχὴ ἡ πρώτη), πᾶς after its noun (λαοὶ πάντες), and its moved
+  possessive past a prepositional phrase (ἐν ἀγαθοῖς ἡ ψυχὴ ὑμῶν "your
+  soul ... in good"); a title participle (ὁ ἀφηγούμενος) takes no phrase.
+  The subject may stand after an object and a prepositional phrase
+  (ἐκάλεσεν τὴν δίκην ἐν πυρὶ Κύριος), after a second prepositional phrase
+  when a declined nominative follows, and after a complementary infinitive
+  (οὐκ ἠθέλησεν πατάξαι ὁ ἄνθρωπος αὐτόν "the human did not want to strike
+  him"); a first or second person pronoun is no third person verb's subject
+  when one follows. Verbs joined by καί share the subject past a predicate
+  adjective before γίνομαι (ἐσαλεύθη καὶ ἔντρομος ἐγενήθη ἡ γῆ). A last member
+  (or one after καί) with its own verb right after it is that verb's subject
+  (ἐξηράνθη ὁ χόρτος καὶ τὸ ἄνθος ἐξέπεσεν "The grass was dried up and the
+  flower fell out"). A singular neuter accusative alone before a plural verb
+  is not its subject.
+
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
 Swete's capital at the start of direct speech (which also gets a comma).

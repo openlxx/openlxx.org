@@ -828,33 +828,9 @@
     - ["the [one] going out", 32, 33]
     - ["in", 34]
     - ["the power;", 35, 36]
-- verse: "num.1.53"
-  why: "φυλάξουσιν οἱ Λευεῖται αὐτοί: the intensive αὐτοί goes with the moved subject, \"the Levites themselves will guard\"; left after the verb it read \"will guard they\" (as a pronoun) or \"will guard themselves\" (as an object). Rule fault: an intensive αὐτός after a subject should move with it. [there] supplied: \"will not be offense\" does not read."
-  literal:
-    - ["but", 2]
-    - ["let", [4, pitch-camp, "παρεμβάλλω"]]
-    - ["the Leuitai", 1, [3, name, "Λευίτης"]]
-    - ["pitch camp", {cont: 4}]
-    - ["in front of", 5]
-    - ["[the]"]
-    - ["Lord", 6]
-    - ["round about", 7]
-    - ["of the tent", 8, 9]
-    - ["of the witness,", 10, 11]
-    - ["and", 12]
-    - ["[there]"]
-    - ["will not be", 13, 14]
-    - ["offense", 15]
-    - ["in", 16]
-    - ["sons", 17]
-    - ["of Israel.", 18]
-    - ["And", 19]
-    - ["the Leuitai", 21, [22, name, "Λευίτης"]]
-    - ["themselves", [23, intensive]]
-    - ["will guard", [20, guard, "φυλάσσω"]]
-    - ["the custody", 24, 25]
-    - ["of the tent", 26, 27]
-    - ["of the witness.", 28, 29]
+- word: "num.1.53#12"
+  after: "[there]"
+  why: "καὶ: [there] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - word: "num.1.50#2"
   english: "you,"
   why: "καὶ σὺ ἐπίστησον: σύ with the imperative; without the comma \"you set over\" reads as a statement, not a command."
@@ -1232,22 +1208,6 @@
     - ["third", 25]
     - ["and", 26]
     - ["fourth.", 27]
-- verse: "num.14.21"
-  why: "ἐμπλήσει ἡ δόξα Κυρίου πᾶσαν τὴν γῆν: the verb's genitive field (\"fill full with\") took Κυρίου, the genitive of the subject ἡ δόξα, as its object: \"the glory will fill full with [the] Lord all the earth\" is false (rule fault). Written as the rules write the subject phrase moved whole."
-  literal:
-    - ["rather", 1]
-    - ["I", 3]
-    - ["live", 2]
-    - ["and", 4]
-    - ["living", 5]
-    - ["my", 8]
-    - ["name,", [6, absorbed], 7]
-    - ["and", 9]
-    - ["the glory", 11, 12]
-    - ["of [the] Lord", 13]
-    - ["will fill full", [10, fill-full, "ἐμπίπλημι"]]
-    - ["all", 14]
-    - ["the earth.", 15, 16]
 - verse: "num.14.37"
   why: "οἱ ἄνθρωποι οἱ κατείπαντες κατὰ τῆς γῆς πονηρά: πονηρά is the participle's object; the subject move left it behind the verb (\"died evil\", rule fault). Written as the rules write the subject phrase moved whole."
   literal:
@@ -1621,25 +1581,12 @@
     - ["beside", 30]
     - ["the mountain", 31, 32]
     - ["we will pass by.", [33, pass-by, "παρέρχομαι"]]
-- verse: "num.20.23"
-  why: "ἐν Ὣρ τῷ ὄρει ἐπὶ τῶν ὁρίων γῆς Ἐδὼμ λέγων: Mount Hor, the apposition τῷ ὄρει takes no \"to\", and Ἐδώμ is the genitive of γῆς; the rules opened speech at the name (\"of land, Edom saying\"), which made Edom the speaker. Rule fault: a name after γῆ is its genitive even before a participle of saying."
-  literal:
-    - ["And", 1]
-    - ["[the]"]
-    - ["Lord", 3]
-    - ["said", 2]
-    - ["to", [4, to]]
-    - ["Moyses", 5]
-    - ["and", 6]
-    - ["Aaron", 7]
-    - ["in", 8]
-    - ["Or", [9, hor, "Ὤρ"]]
-    - ["the mountain", 10, 11]
-    - ["upon", 12]
-    - ["the borders", 13, 14]
-    - ["of land", [15, land]]
-    - ["of Edom", [16, name, "Ἐδώμ"]]
-    - ["saying", 17]
+- word: "num.20.23#9"
+  sense: hor
+  why: "Ὣρ: sense hor here, as the verse was reviewed when pinned."
+- word: "num.20.23#10"
+  helper: ""
+  why: "τῷ: helper \"\", as the verse was reviewed when pinned."
 - word: "num.27.4#13"
   sense: because
   why: "ὅτι οὐκ ἔστιν αὐτῷ υἱός: the reason the name would be blotted out."
@@ -1707,27 +1654,15 @@
     - ["Lord", 34]
     - ["directed", 33]
     - ["Moyses.", [35, unrendered], 36]
-- verse: "num.27.13"
-  why: "ἐν τῷ Ὣρ τῷ ὄρει: Mount Hor (sense hor of Ὤρ, not the man Hur), with τῷ ὄρει in apposition under ἐν, \"in Hor the mountain\"; the rules rendered the article before a name's second sense \"the\" and gave the apposition its own dative \"to\" (\"in the Hor to the the mountain\": rule faults). Also αὐτήν is the land of 27:12, open form \"her/it\"; καὶ σύ is \"you also\"."
-  literal:
-    - ["and", 1]
-    - ["you will see", 2]
-    - ["her/it,", 3]
-    - ["and", 4]
-    - ["you", 11]
-    - ["will be added", [5, add, "προστίθημι"]]
-    - ["to", [6, to]]
-    - ["your", 9]
-    - ["people", [7, absorbed], 8]
-    - ["also,", [10, also]]
-    - ["according as", 12]
-    - ["Aaron", 14]
-    - ["your", 17]
-    - ["brother", [15, absorbed], 16]
-    - ["was added", 13]
-    - ["in", 18]
-    - ["Or", [19, unrendered], [20, hor, "Ὤρ"]]
-    - ["the mountain;", 21, 22]
+- word: "num.27.13#10"
+  sense: also
+  why: "καὶ: sense also here, as the verse was reviewed when pinned."
+- word: "num.27.13#20"
+  sense: hor
+  why: "Ὣρ: sense hor here, as the verse was reviewed when pinned."
+- word: "num.27.13#21"
+  helper: ""
+  why: "τῷ: helper \"\", as the verse was reviewed when pinned."
 - word: "num.27.14#9"
   sense: zin
   why: "ἐν τῇ ἐρήμῳ Σείν ... ἐν Καδής: the wilderness of Zin (20:1), not Sin."

@@ -728,12 +728,12 @@
     - ["enemies", [32, absorbed], 33]
     - ["and", 35]
     - ["the [ones] seeking", 36, 37]
-    - ["come to be", {cont: 29}]
-    - ["as", 30]
-    - ["Nabal", [31, name, "Ναβάλ"]]
     - ["to my", 40]
     - ["lord", [38, absorbed], [39, master]]
-    - ["bad.", 41]
+    - ["bad", 41]
+    - ["come to be", {cont: 29}]
+    - ["as", 30]
+    - ["Nabal.", [31, name, "Ναβάλ"]]
 
 - verse: 27
   status: draft

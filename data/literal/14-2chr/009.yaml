@@ -426,8 +426,9 @@
     - ["of teeth", 7]
     - ["great,", 8]
     - ["and", 9]
-    - ["gilded over", [10, gild-over, "καταχρυσόω"]]
+    - ["gilded", [10, gild-over, "καταχρυσόω"]]
     - ["it", 11]
+    - ["over", {cont: 10}]
     - ["with approved", [13, approved, "δόκιμος"]]
     - ["gold.", 12]
 

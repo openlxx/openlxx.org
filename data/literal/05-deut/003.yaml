@@ -46,8 +46,9 @@
     - ["into", 10]
     - ["your", 13]
     - ["hands", [11, absorbed], 12]
-    - ["I have handed over", [14, hand-over, "παραδίδωμι"]]
+    - ["I have handed", [14, hand-over, "παραδίδωμι"]]
     - ["him", 15]
+    - ["over", {cont: 14}]
     - ["and", 16]
     - ["all", 17]
     - ["his", 20]
@@ -74,8 +75,9 @@
   literal:
     - ["And", 1]
     - ["the Lord our God", 4, 5, 6, 7]
-    - ["handed over", 2]
+    - ["handed", 2]
     - ["him", 3]
+    - ["over", {cont: 2}]
     - ["into", 8]
     - ["our", 11]
     - ["hands,", [9, absorbed], 10]
@@ -144,8 +146,9 @@
 - verse: 6
   status: draft
   literal:
-    - ["We destroyed utterly", [1, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["We destroyed", [1, destroy-utterly, "ἐξολεθρεύω"]]
     - ["them", 2]
+    - ["utterly", {cont: 1}]
     - ["just as", [3, just-as]]
     - ["we made", 4]
     - ["[to]"]
@@ -665,8 +668,9 @@
     - ["command", [2, command, "ἐντέλλομαι"]]
     - ["Iesous", [3, name, "Ἰησοῦς"]]
     - ["and", 4]
-    - ["make strong", [5, make-strong, "κατισχύω"]]
+    - ["make", [5, make-strong, "κατισχύω"]]
     - ["him", 6]
+    - ["strong", {cont: 5}]
     - ["and", 7]
     - ["comfort", 8]
     - ["him,", 9]

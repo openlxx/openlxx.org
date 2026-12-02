@@ -993,9 +993,6 @@
 - word: "dan.9.15#17"
   english: "with your"
   why: "τῷ βραχίονί σου τῷ ὑψηλῷ: instrumental dative, \"with your high arm\"; \"to your high arm\" is false."
-- word: "dan.9.17#5"
-  english: "the"
-  why: "ἐπάκουσον, δέσποτα, τῆς προσευχῆς: the genitive is ἐπακούω's object (genitive \"\"); the vocative between hid it from the rule, which gave \"listen to, Master, of the prayer\" (rule fault)."
 - word: "dan.9.17#18"
   tag: "N-NSN"
   why: "ἐπιβλεψάτω τὸ πρόσωπόν σου: the face is the subject of the third person imperative, \"let your face look\"; read as object it gave \"let him/her/it gaze your face\", a false actor."
@@ -1417,23 +1414,9 @@
 - word: "dan.1.11#5"
   english: "the"
   why: "τῷ ἀναδειχθέντι ἀρχιευνούχῳ in apposition to Ἀβιεσδρί: the article was dropped (\"to Abiesdri having been shown openly chief eunuch\")."
-- verse: "dan.1.16"
-  why: "καὶ ἦν Ἀβιεσδρὶ ἀναιρούμενος: periphrastic imperfect with the name between; \"And was Abiesdri taking away\" reads as a question. Ἀβιεσδρί takes the sense abiesdri (the chief eunuch of verse 3, not Judges' Abiezrite). Rule fault: subject between ἦν and its participle."
-  literal:
-    - ["And", 1]
-    - ["Abiesdri", [3, abiesdri, "Ἀβιεσδρί"]]
-    - ["was", 2]
-    - ["taking away", [4, take-away, "ἀναιρέω"]]
-    - ["their", 7]
-    - ["supper", [5, absorbed], 6]
-    - ["and", 8]
-    - ["their", 11]
-    - ["wine,", [9, absorbed], 10]
-    - ["and", 12]
-    - ["was giving in return", [13, give-in-return, "ἀντιδίδωμι"]]
-    - ["to them", 14]
-    - ["from", 15]
-    - ["the legumes.", 16, [17, legume, "ὄσπριον"]]
+- word: "dan.1.16#3"
+  sense: abiesdri
+  why: "Ἀβιεσδρὶ: sense abiesdri here, as the verse was reviewed when pinned."
 - word: "dan.1.17#18"
   english: "to Daniel"
   why: "τῷ Δανιήλ fronted before ἔδωκε: the dative recipient; the article was left unrendered and the name lost its \"to\", reading as the object."
@@ -1884,34 +1867,9 @@
 - word: "dan.5.12#19"
   english: "to Nabouchodonosor"
   why: "Ναβουχοδονοσὸρ τῷ πατρί σου: the indeclinable name takes the dative of its apposition, the one shown to (as deut.11.3#14); \"indicated Nebuchadnezzar\" made him the object."
-- verse: "dan.5.17"
-  why: "ἔστη ἡ γράψασα χείρ: the subject is the hand with its participle, \"the hand having written stood\"; the rules split it (\"the having written stood hand\"). καὶ αὕτη ἡ σύγκρισις αὐτῶν: verbless, \"[is]\" supplied. The rest as generated."
-  literal:
-    - ["At that time", 1]
-    - ["Daniel", 2]
-    - ["stood", 3]
-    - ["opposite", 4]
-    - ["the writing", 5, 6]
-    - ["and", 7]
-    - ["read,", [8, read, "ἀναγινώσκω"]]
-    - ["and", 9]
-    - ["so", 10]
-    - ["he/she/it answered", 11]
-    - ["to the king,", 12, 13]
-    - ["This", 14]
-    - ["writing,", [15, absorbed], 16]
-    - ["He/she/it has been numbered,", [17, number, "ἀριθμέω"]]
-    - ["he/she/it was classed,", [18, class, "καταλογίζομαι"]]
-    - ["he/she/it has been uplifted;", [19, uplift, "ἐξαίρω"]]
-    - ["and", 20]
-    - ["the hand", 22, 24]
-    - ["having written", [23, write, "γράφω"]]
-    - ["stood,", 21]
-    - ["and", 25]
-    - ["this", 26]
-    - ["[is]"]
-    - ["their", [27, absorbed], 29]
-    - ["interpretation.", [28, interpretation, "σύγκρισις"]]
+- word: "dan.5.17#26"
+  after: "[is]"
+  why: "καὶ αὕτη ἡ σύγκρισις αὐτῶν: a verbless clause; \"[is]\" supplied (as reviewed when pinned)."
 - word: "dan.5.23#20"
   subject: ""
   why: "τὰ σκεύη ... ἠνέχθη: the neuter plural is the stated subject; the rules added \"he/she/it\"."

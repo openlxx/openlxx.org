@@ -593,8 +593,9 @@
     - ["and", 15]
     - ["[the]"]
     - ["Lord", 16]
-    - ["handed over", 17]
-    - ["them?", 18]
+    - ["handed", 17]
+    - ["them", 18]
+    - ["over?", {cont: 17}]
 
 - verse: 31
   status: draft
