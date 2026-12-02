@@ -30,10 +30,15 @@ export interface Finding {
   readonly why: string;
 }
 
-/** Whether a word override's FIELD is kept whatever the output says. */
-export function isKeptField(o: WordOverride, field: string): boolean {
+/**
+ * Whether a word override's FIELD is kept whatever the output says; with
+ * READINGS (the output then includes each word's reading) a tag or lemma is
+ * tried like any field.
+ */
+export function isKeptField(o: WordOverride, field: string, readings = false): boolean {
   return (
-    field === "tag" || field === "lemma" || (field === "english" && !!o.english?.includes("/"))
+    (!readings && (field === "tag" || field === "lemma")) ||
+    (field === "english" && !!o.english?.includes("/"))
   );
 }
 
@@ -57,7 +62,8 @@ export function redundancy(
   entries: readonly (readonly [string, OverrideEntry])[],
   generate: (e: Env, book: string, chapter: string) => string | false,
   books: ReadonlySet<string> = new Set(),
-  why?: RegExp
+  why?: RegExp,
+  readings = false
 ): Finding[] {
   // ponytail: mutable working copies, one entry removed and restored at a time
   const overrides = new Map(env.overrides);
@@ -115,7 +121,7 @@ export function redundancy(
         findings.push(row("masked"));
         continue;
       }
-      const removable = fields.filter((f) => !isKeptField(o, f));
+      const removable = fields.filter((f) => !isKeptField(o, f, readings));
       if (removable.length === 0) {
         findings.push(row("keep"));
         continue;
@@ -145,7 +151,7 @@ export function redundancy(
         findings.push(row("redundant"));
         continue;
       }
-      findings.push(row(left.every((f) => isKeptField(o, f)) ? "keep" : "needed"));
+      findings.push(row(left.every((f) => isKeptField(o, f, readings)) ? "keep" : "needed"));
       for (const f of dropped) {
         findings.push({
           path,

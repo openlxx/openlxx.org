@@ -27,6 +27,7 @@ import {
   type Chapter,
   chapterArg,
   chapterLess,
+  chooseReadings,
   droppedSupplied,
   type Env,
   explainVerse,
@@ -109,13 +110,15 @@ function usage(): string {
     "  show BOOK CHAPTER [--greek]  the generated chapter as plain text (with the Greek)",
     "  form-senses                  every form row that carries a sense (file, form, lemma, tag,",
     "                               sense), to audit: the sense applies in every book",
-    "  redundant [BOOK ...] [--why REGEX] [--apply]",
+    "  redundant [BOOK ...] [--why REGEX] [--readings] [--apply]",
     "                               the overrides, fields and pins whose removal leaves the",
     "                               generated chapter unchanged (TSV: status redundant, needed,",
     "                               keep for tag/lemma/open-form, masked inside a pin); --why",
-    "                               tries only entries whose why matches; --apply deletes the",
-    "                               redundant ones from the files (then run make gsb/literal",
-    "                               and again until none is left). Whole OT: about 10 minutes",
+    "                               tries only entries whose why matches; --readings also tries",
+    "                               tag/lemma fields, redundant when every word's reading stays",
+    "                               the same too; --apply deletes the redundant ones from the",
+    "                               files (then run make gsb/literal and again until none is",
+    "                               left). Whole OT: about 10 minutes",
     "",
     "Data: data/literal/forms/NN-<id>.tsv (form analyses), data/literal/overrides/NN-<id>.yaml,",
     "data/literal/phrases.yaml, data/lexicon/glosses/*.yaml. Formats: data/literal/README.md.",
@@ -641,14 +644,25 @@ function main(io: Io, args: string[]): void {
         const c = entry?.cs.find((x) => String(x) === ch);
         if (!entry || c === undefined) return false;
         if (!verses.has(id)) verses.set(id, bookVerses(io, entry.b));
-        return generatedChapter(e, entry.b, c, verses.get(id) ?? []);
+        const vs = verses.get(id) ?? [];
+        const text = generatedChapter(e, entry.b, c, vs);
+        if (!flags.readings) return text;
+        // each word's chosen lemma and tag too: a tag or lemma override is
+        // redundant only when the parsing it sets is the default anyway
+        const readings = chapterVerses(vs, id, c).map(([ref, ws]) =>
+          chooseReadings(e, ref, ws)
+            .map((r) => (r === false ? "-" : `${r.lemma} ${String(r.tag)}`))
+            .join("|")
+        );
+        return [text, ...readings].join("\n");
       };
       const findings = redundancy(
         env,
         literalOverrides(),
         generateOne,
         new Set(flags.books),
-        flags.why
+        flags.why,
+        flags.readings
       );
       io.out.push(findingsTsv(findings));
       const count = (kind: string, status: string) =>
@@ -704,13 +718,15 @@ function main(io: Io, args: string[]): void {
 function parseRedundantArgs(
   io: Io,
   args: string[]
-): { books: string[]; why?: RegExp; apply: boolean } {
+): { books: string[]; why?: RegExp; apply: boolean; readings: boolean } {
   const books: string[] = [];
   let why: RegExp | undefined;
   let apply = false;
+  let readings = false;
   for (let i = 0; i < args.length; i++) {
     const a = args[i];
     if (a === "--apply") apply = true;
+    else if (a === "--readings") readings = true;
     else if (a === "--why") {
       const r = args[++i];
       if (r === undefined)
@@ -723,7 +739,7 @@ function parseRedundantArgs(
     } else if (a.startsWith("-")) die(io, `unknown option ${quote(a)}; see ${CMD} --help`);
     else books.push(a);
   }
-  return { books, why, apply };
+  return { books, why, apply, readings };
 }
 
 function dedupe<T>(xs: T[]): T[] {

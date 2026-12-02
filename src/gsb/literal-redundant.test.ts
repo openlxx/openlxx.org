@@ -74,6 +74,12 @@ describe("the redundancy pass", () => {
     expect(status("gen.1.5#2")).toEqual([["english", "masked"]]);
     expect(status("gen.1.5", "pin")).toEqual([["", "needed"]]);
   });
+  it("with readings, tries a tag too (the caller's output then holds each reading)", () => {
+    const withReadings = redundancy(env, entries, generate, new Set(), /^tag$/, true);
+    expect(withReadings.map((f) => [f.key, f.fields.join(","), f.status])).toEqual([
+      ["gen.1.3#1", "tag", "redundant"],
+    ]);
+  });
   it("limits the pass by book and by why", () => {
     expect(redundancy(env, entries, generate, new Set(["exod"]))).toEqual([]);
     expect(redundancy(env, entries, generate, new Set(), /^same$/).map((f) => f.key)).toEqual([
