@@ -61,6 +61,8 @@ build/ts: ## Compile TypeScript and build the site (the reading text is prerende
 		$(JS_EXEC) $(JS_INSTALL); \
 	fi
 	$(MAKE) gsb/db
+	# tsc never removes old output: drop test files an earlier build compiled.
+	rm -f build/*/*.test.* build/council/testing.*
 	$(JS_EXEC) run build
 
 .PHONY: clean
