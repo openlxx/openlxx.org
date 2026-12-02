@@ -29,8 +29,8 @@
 - verse: 2
   status: draft
   literal:
-    - ["Me", 1]
-    - ["they will shout,", 2]
+    - ["They will shout", 2]
+    - ["me,", 1]
     - ["God,", [3, unrendered], 4]
     - ["we have known", 5]
     - ["you.", 6]

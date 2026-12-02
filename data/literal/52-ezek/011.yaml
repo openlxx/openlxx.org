@@ -165,8 +165,9 @@
     - ["the cauldron", 20, [21, cauldron, "λέβης"]]
     - ["is,", 22]
     - ["and", 23]
+    - ["I will bring", [25, bring-out, "ἐξάγω"]]
     - ["you", 24]
-    - ["I will bring out", [25, bring-out, "ἐξάγω"]]
+    - ["out", {cont: 25}]
     - ["out of [the] midst", 26, [27, midst]]
     - ["of her/it.", 28]
 

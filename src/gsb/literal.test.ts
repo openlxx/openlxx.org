@@ -719,6 +719,39 @@ has("isa.21.9", "her handmade were crushed");
 has("jer.17.16", "before your face are");
 has("1chr.15.29", "and came until city");
 
+// Round 5: the whole subject phrase moves. An articular participle subject
+// takes its object along when the verb needs none (not active, or its
+// object pronoun before), not when the verb is the participle's own lemma.
+has("ps.34.4", "the [ones] seeking my soul be abashed");
+has("exod.15.15", "the [ones] residing Chanaan melted");
+has("lev.26.17", "the [ones] hating you will pursue you");
+lacks("num.6.20", "having vowed wine");
+lacks("isa.45.9", "plowing the earth");
+lacks("josh.2.22", "chasing all the ways");
+// Past a comparison right after the verb, a dative object with the
+// subject's possessive, a genitive object, an anarthrous neuter object.
+has("ps.78.5", "Your zeal will be kindled as fire");
+has("hos.7.6", "their hearts were stoked as oven");
+has("1kgdms.25.26", "come to be as Nabal");
+lacks("jer.25.38", "lodging place forsook");
+lacks("hos.6.3", "he will come");
+has("ps.118.25", "My soul was glued to the floor");
+has("ps.68.34", "That the Lord hearkened to the needy");
+has("ps.79.11", "Her/its shadow covered mountains");
+// Two verbs joined by καί share the subject after the second; not a
+// negated or existential second verb.
+has("ps.83.3", "My soul yearns and fails");
+has("4kgdms.19.36", "Assyrioi departed and went and turned");
+lacks("ezek.34.6", "seeking out was scattered");
+// "let" before the whole subject: its moved possessive, all its members.
+has("prov.4.25", "Let your eyes");
+has("jonah.3.7", "Let not the humans and the livestock");
+// Object pronouns before the verb go after it; a wish's pronoun stays "they".
+has("gen.48.4", "I will grow you");
+has("prov.4.8", "so that he/she/it may embrace you");
+lacks("4kgdms.23.25", "Like he");
+has("jer.17.18", "may they be terrified");
+
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {
     it(`${ref} has ${parts.map((p) => JSON.stringify(p)).join(", ")}`, () => {

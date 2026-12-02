@@ -990,6 +990,48 @@ tests in the test file's "Round 3" block):
   participle with no noun takes the plural verb too (τὰ χειροποίητα αὐτῆς
   συνετρίβη "her handmade were crushed", τὰ ἐκπορευόμενα ... ἐστιν "are").
 
+**Added for the subject faults, moving the whole phrase** (#72-#83 round
+5; tests in the test file's "Round 5" block):
+
+- *An articular participle subject takes its object along* (one oblique
+  phrase: its genitives, its moved possessive, or a name; not a
+  prepositional phrase after it, which is the verb's) when the verb needs
+  none: a verb not active, or one whose object pronoun stands before the
+  subject (ἐπαισχυνθήτωσαν οἱ ζητοῦντες τὴν ψυχήν μου "may the [ones]
+  seeking my soul be abashed", ἐτάκησαν πάντες οἱ κατοικοῦντες Χανάαν "all
+  the [ones] residing Chanaan melted", διώξονται ὑμᾶς οἱ μισοῦντες ὑμᾶς).
+  After an active verb the object stays the verb's (ἐπιθήσουσιν οἱ
+  ἀκούσαντες τὰς χεῖρας αὐτῶν), and so after πίνω/ἐσθίω and the
+  participle's own verb (ἀροτριάσει ὁ ἀροτριῶν τὴν γῆν).
+- *Past a comparison:* a verbless ὡς/ὡσεί/ὥσπερ phrase right after a
+  finite verb, up to its punctuation, stays in the verb's clause, and the
+  subject after it moves (ἐκκαυθήσεται ὡς πῦρ ὁ ζῆλός σου "your zeal will be
+  kindled as fire"; ἀνεκαύθησαν ὡς κλίβανος αἱ καρδίαι αὐτῶν). The phrase is
+  never the subject itself (γένοιντο ὡς Ναβάλ οἱ ἐχθροί σου "may your enemies
+  ... come to be as Nabal"), gives no he/she to the verb, and past it an
+  active verb's neuter is its object (ἐνκατέλιπεν ὥσπερ λέων κατάλυμα αὐτοῦ).
+  ὡσεί before a numeral is "about" with the subject (ὡσεὶ τρισχίλιοι ἄνδρες).
+- *Past an object:* the subject may stand after a dative object with the
+  subject's possessive moved before it (ἐκολλήθη τῷ ἐδάφει ἡ ψυχή μου "My
+  soul was glued to the floor"), after the genitive object of a verb with a
+  `genitive` field or a passive (εἰσήκουσεν τῶν πενήτων ὁ κύριος "the Lord
+  hearkened to the needy", πληρωθήσεται τῆς δόξης αὐτοῦ πᾶσα ἡ γῆ), and
+  after an anarthrous neuter object when an articular nominative of another
+  gender follows (ἐκάλυψεν ὄρη ἡ σκιὰ αὐτῆς "her/its shadow covered
+  mountains").
+- *A shared subject:* verbs joined by καί, of one person, number and mood,
+  share the subject after the last; it moves before the first (ἐπιποθεῖ καὶ
+  ἐκλείπει ἡ ψυχή μου "My soul yearns and fails", ἀπῆρεν καὶ ἐπορεύθη καὶ
+  ἀπέστρεψεν Σενναχηρείμ). Not when the last is negated or εἰμί (καὶ
+  διεσπάρη ... καὶ οὐκ ἦν ὁ ἐκζητῶν), nor an active verb's neuter (its
+  object), nor with a member left after it (πλατεῖα καὶ τεῖχος).
+- *"let" before the whole subject:* before its moved possessive ("Let your
+  eyes", not "Your let eyes") and before all its members joined by καί (οἱ
+  ἄνθρωποι καὶ τὰ κτήνη ... μὴ γευσάσθωσαν "Let not the humans and the
+  livestock ... taste"). A first or second person subject before the verb
+  joined by καί to others counts as stated (καὶ ὑμεῖς καὶ ὁ βασιλεὺς ὑμῶν
+  προστεθήσεσθε: no second "you").
+
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
 Swete's capital at the start of direct speech (which also gets a comma).

@@ -656,9 +656,6 @@
 - word: "2esd.15.13#29"
   subject: "he"
   why: "καὶ ἔσται οὕτως ἐκτετιναγμένος: the curse's result, not part of the relative clause; ἐκτετιναγμένος gives the gender. Without a pronoun it read as a second condition of \"who\"."
-- word: "2esd.15.14#34"
-  subject: ""
-  why: "ἐγὼ καὶ οἱ ἀδελφοὶ ἡμῶν ... οὐκ ἔφαγον: the subject is stated before; \"I\" doubled it."
 - word: "2esd.15.15#3"
   tag: "N-APF"
   why: "τὰς βίας τὰς πρώτας: accusative plural with its article, not the genitive singular."
@@ -1293,29 +1290,9 @@
 - word: "2esd.10.17#7"
   sense: seat
   why: "οἳ ἐκάθισαν γυναῖκας ἀλλοτρίας: transitive, as 10:2."
-- verse: "2esd.9.4"
-  why: "πᾶς ὁ διώκων λόγον θεοῦ Ἰσραήλ: the subject moved without its participle's object, \"were gathered to me word of God\" (rule fault ursinia-vff.63 (6)); and καὶ ἐγὼ καθήμενος ἠρεμάζων is verbless, \"[was]\" supplied. Generated segments otherwise."
-  literal:
-    - ["And", 1]
-    - ["all", 5]
-    - ["the [one] pursuing", 6, 7]
-    - ["word", 8]
-    - ["of God", 9]
-    - ["of Israel", 10]
-    - ["were gathered", 2]
-    - ["to", [3, to]]
-    - ["me", 4]
-    - ["upon", 11]
-    - ["faithlessness", [12, faithlessness, "ἀσυνθεσία"]]
-    - ["of the exile;", 13, [14, exile, "ἀποικία"]]
-    - ["and", 15]
-    - ["I", 16]
-    - ["[was]"]
-    - ["being seated", 17]
-    - ["being quiet", [18, be-quiet, "ἠρεμάζω"]]
-    - ["until", 19]
-    - ["the evening", 20, [22, attributive], [23, evening, "ἑσπερινός"]]
-    - ["sacrifice.", 21]
+- word: "2esd.9.4#16"
+  after: "[was]"
+  why: "καὶ ἐγὼ καθήμενος ἠρεμάζων: verbless, \"and I [was] being seated\"."
 - verse: "2esd.9.11"
   why: "Ἡ γῆ ... γῆ μετακινουμένη ἐστίν: the second γῆ with its participle is the predicate after ἐστίν, \"is land being shifted away\" (the rules left it before the verb as \"earth\": \"to inherit it earth being shifted away is\"); and δούλων σου τῶν προφητῶν is an apposition, \"your bondmen the prophets\", not \"of the prophets\". Generated segments otherwise."
   literal:

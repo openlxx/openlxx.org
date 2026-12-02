@@ -18,8 +18,8 @@
   status: draft
   literal:
     - ["Who", 1]
-    - ["me", [2, unrendered], 3]
-    - ["would put", [4, put, "τίθημι"]]
+    - ["would put", [2, unrendered], [4, put, "τίθημι"]]
+    - ["me", 3]
     - ["according to", 5]
     - ["month", [6, month, "μήν"]]
     - ["ahead of", 7]
@@ -183,8 +183,8 @@
     - ["but", 7]
     - ["mouth", 6]
     - ["of widow", 8]
-    - ["me", 9]
-    - ["blessed.", 10]
+    - ["blessed", 10]
+    - ["me.", 9]
 
 - verse: 14
   status: draft
@@ -303,8 +303,8 @@
     - ["elated", [7, elated, "περιχαρής"]]
     - ["they were coming to be", [9, come-to-be, "γίνομαι"]]
     - ["whensoever", [10, whensoever, "ὁπόταν"]]
-    - ["to them", 11]
-    - ["I was speaking;", 12]
+    - ["I was speaking", 12]
+    - ["to them;", 11]
 
 - verse: 23
   status: draft

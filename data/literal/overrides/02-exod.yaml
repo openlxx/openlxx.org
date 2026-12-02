@@ -701,23 +701,6 @@
 - word: "exod.15.14#2"
   tag: "N-NPN"
   why: "ἤκουσαν ἔθνη: the nations are the subject who heard, not the object."
-- verse: "exod.15.15"
-  why: "ἐτάκησαν πάντες οἱ κατοικοῦντες Χανάαν: the participle's object Χανάαν moves with its subject phrase; the rules left it after the verb (\"melted Canaan\", as if Canaan were melted). Rule fault: an articular participle's object is not part of the moved subject phrase."
-  literal:
-    - ["At that time", 1]
-    - ["chiefs", [3, chief, "ἡγεμών"]]
-    - ["of Edom", [4, name, "Ἐδώμ"]]
-    - ["hastened;", [2, hasten, "σπεύδω"]]
-    - ["and", 5]
-    - ["rulers", 6]
-    - ["of Moabitai,", [7, name, "Μωαβίτης"]]
-    - ["trembling", 10]
-    - ["took", 8]
-    - ["them;", 9]
-    - ["all", 12]
-    - ["the [ones] residing", 13, 14]
-    - ["Chanaan", 15]
-    - ["melted.", [11, melt, "τήκω"]]
 - verse: "exod.15.16"
   why: "μεγέθει βραχίονός σου ἀπολιθωθήτωσαν: the third person imperative has no subject in its clause, so \"let them be petrified\"; the rules split \"let\" around the genitive (\"let of your arm be petrified\"). And ὁ λαός σου οὗτος: the demonstrative goes with its noun (\"this your people\"), not after the verb (\"pass by this\", which read as an object). Rule faults: the imperative split takes a genitive for a subject; a demonstrative after noun + possessive is left behind when the subject moves."
   literal:
@@ -3378,23 +3361,6 @@
 - word: "exod.36.3#30"
   before: "[in]"
   why: "τὸ πρωί: the adverbial accusative of time, \"in the morning\"; \"carrying the morning\" made it the thing carried."
-- verse: "exod.36.4"
-  why: "οἱ σοφοὶ οἱ ποιοῦντες τὰ ἔργα τοῦ ἁγίου: the participle's object moves with the subject; the rules left τὰ ἔργα after παρεγίνοντο (\"were arriving the works\"), making it that verb's object. Rule fault: an articular participle's complements are not moved with the subject phrase."
-  literal:
-    - ["And", 1]
-    - ["all", 3]
-    - ["the wise", 4, 5]
-    - ["making", [6, attributive], 7]
-    - ["the works", 8, 9]
-    - ["of the holy", 10, 11]
-    - ["were arriving,", 2]
-    - ["each", 12]
-    - ["according to", 13]
-    - ["his/its", [14, absorbed], 15]
-    - ["work", 16]
-    - ["which", 17]
-    - ["they", 19]
-    - ["were working.", 18]
 - word: "exod.36.6#15"
   sense: for
   why: "εἰς τὰς ἀπαρχάς: purpose, \"for\" (the pin this replaced, third fix round)."
@@ -3554,9 +3520,6 @@
 - word: "exod.35.2#10"
   before: "[is]"
   why: "τῇ δὲ ἡμέρᾳ τῇ ἑβδόμῃ κατάπαυσις: verbless (as 34:21); \"on the seventh day rest\" reads as a command."
-- word: "exod.35.2#21"
-  subject: ""
-  why: "πᾶς ὁ ποιῶν ... τελευτάτω: πᾶς ὁ ποιῶν is its subject (as 31:15); no pronoun."
 - verse: "exod.35.4"
   why: "υἱῶν Ἰσραὴλ λέγων Τοῦτο ...: the rules opened speech at Ἰσραήλ (a capital name after a verb of saying with its subject and addressee between), giving \"to every gathering of sons, Israel saying\", Israel as if addressed, and they split ὃ συνέταξεν Κύριος λέγων into \"which saying directed [the] Lord\". Rule faults: a name that is the genitive of a declined genitive noun should not open speech; a participle of saying after the subject should stay after it. Τοῦτο τὸ ῥῆμα ὅ is a verbless predicate clause, \"This [is] the utterance which\", as 35:1."
   literal:
@@ -3587,9 +3550,6 @@
 - word: "exod.35.10#4"
   english: "in the"
   why: "σοφὸς τῇ καρδίᾳ: dative of respect, \"wise in the heart\" (as 28:3)."
-- word: "exod.35.10#9"
-  subject: ""
-  why: "πᾶς σοφὸς ... ἐργαζέσθω: πᾶς σοφός is its subject; no pronoun."
 - word: "exod.35.13#7"
   sense: vessel
   why: "πάντα τὰ σκεύη αὐτῆς: the table's utensils, as 30:27."

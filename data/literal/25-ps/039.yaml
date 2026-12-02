@@ -296,11 +296,11 @@
   literal:
     - ["Let", [1, get, "κομίζω"]]
     - ["the [ones] saying", 5, 6]
+    - ["to me", 7]
     - ["get", {cont: 1}]
     - ["immediately", 2]
     - ["their", 4]
-    - ["ignominy", [3, ignominy, "αἰσχύνη"]]
-    - ["to me,", 7]
+    - ["ignominy,", [3, ignominy, "αἰσχύνη"]]
     - ["Well done", 8]
     - ["well done.", 9]
 

@@ -570,10 +570,10 @@
   literal:
     - ["until", 1]
     - ["which", 2]
-    - ["he/she/it peep", [3, peep, "διακύπτω"]]
-    - ["and", 4]
     - ["[the]"]
     - ["Lord", 6]
+    - ["peep", [3, peep, "διακύπτω"]]
+    - ["and", 4]
     - ["see", 5]
     - ["out of", 7]
     - ["heaven.", 8]
@@ -776,8 +776,8 @@
   status: draft
   literal:
     - ["You", 1]
-    - ["them", 2]
     - ["will chase", [3, chase, "καταδιώκω"]]
+    - ["them", 2]
     - ["in", 4]
     - ["wrath", 5]
     - ["and", 6]

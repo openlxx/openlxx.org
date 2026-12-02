@@ -102,8 +102,8 @@
     - ["you,", 11]
     - ["but", 13]
     - ["you", 12]
-    - ["to me", 14]
-    - ["answer;", [15, answer, "ἀποκρίνομαι"]]
+    - ["answer", [15, answer, "ἀποκρίνομαι"]]
+    - ["to me;", 14]
 
 - verse: 8
   status: draft
@@ -127,8 +127,8 @@
   literal:
     - ["Or", 1]
     - ["arm", 2]
-    - ["to you", 3]
     - ["is", 4]
+    - ["to you", 3]
     - ["against", [5, against]]
     - ["the Lord,", 6, 7]
     - ["or", 8]

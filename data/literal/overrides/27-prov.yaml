@@ -1013,19 +1013,9 @@
     - ["of himself/itself", 9]
     - ["he/she/it will leave", 11]
     - ["dishonor.", 12]
-- verse: "prov.12.15"
-  why: "εἰσακούει δὲ συμβουλίας σοφός: σοφός is the subject; the rules gave \"he hearkens to advice wise\" (wise read with advice). Rule fault: substantival adjective subject after its verb. Verbless first clause gets [are]."
-  literal:
-    - ["Ways", 1]
-    - ["of witless", 2]
-    - ["[are]"]
-    - ["erect", [3, erect, "ὀρθός"]]
-    - ["in sight of", 4]
-    - ["them,", 5]
-    - ["but", 7]
-    - ["wise", 9]
-    - ["hearkens", [6, hearken, "εἰσακούω"]]
-    - ["to advice.", [8, advice, "συμβουλία"]]
+- word: "prov.12.15#2"
+  after: "[are]"
+  why: "ὁδοὶ ἀφρόνων ὀρθαὶ ἐνώπιον αὐτῶν: verbless, \"Ways of witless [are] erect\"."
 - verse: "prov.12.17"
   why: "ἐπιδεικνυμένην πίστιν ἀπαγγέλλει δίκαιος: δίκαιος is the subject, the middle/passive participle agrees with πίστιν; the rules gave \"Exhibiting faith he reports righteous\" (righteous read as the object). Verbless second clause gets [is]."
   literal:
@@ -1360,26 +1350,6 @@
     - ["they were deriding", [6, deride, "μυκτηρίζω"]]
     - ["my", 8]
     - ["censures.", [9, censure, "ἔλεγχος"]]
-- verse: "prov.2.2"
-  why: "τὸ οὖς σου is the subject of ὑπακούσεται; with the genitive object σοφίας between, the subject was not moved and the verb got \"he/she/it\", a second actor (rule fault: a subject after a genitive-object verb and its genitive is not moved)."
-  literal:
-    - ["your", 5]
-    - ["ear", [3, absorbed], 4]
-    - ["will obey", [1, obey, "ὑπακούω"]]
-    - ["wisdom,", 2]
-    - ["and", 6]
-    - ["you will throw beside", [7, throw-beside, "παραβάλλω"]]
-    - ["your", 9]
-    - ["heart", 8]
-    - ["into", 10]
-    - ["intelligence,", 11]
-    - ["but", 13]
-    - ["you will throw beside", [12, throw-beside, "παραβάλλω"]]
-    - ["it", 14]
-    - ["upon", 15]
-    - ["admonition", [16, admonition, "νουθέτησις"]]
-    - ["to your", 19]
-    - ["son.", [17, absorbed], 18]
 - verse: "prov.2.16"
   why: "τοῦ μακράν σε ποιῆσαι: an articular infinitive of purpose with an adverb and its object between article and verb (\"of the far off you to make\" does not read; rule fault, cf. ursinia-vff.67 (5)); μή σε καταλάβῃ κακὴ βουλή: a third person prohibition whose subject is after the verb (\"not you she overtake bad counsel\", the verb given a second subject). Written by the rules: purpose τοῦ + infinitive \"to make\" with its object after it; let not + subject + verb + object."
   literal:
@@ -2406,33 +2376,6 @@
 - word: "prov.6.35#4"
   english: "ransom"
   why: "See #3: the helper goes on οὐδενός."
-- verse: "prov.4.8"
-  why: "ἵνα σε περιλάβῃ: an object pronoun before a verb with no stated subject stayed before it, \"so that you he/she/it may embrace\", which reads as if \"you\" embraced (rule fault: with no subject to move, the pronoun should still go after the verb)."
-  literal:
-    - ["Palisade", [1, palisade, "περιχαρακόω"]]
-    - ["her/it,", 2]
-    - ["and", 3]
-    - ["he/she/it will raise high", 4]
-    - ["you;", 5]
-    - ["honor", [6, honor, "τιμάω"]]
-    - ["her/it,", 7]
-    - ["so that", 8]
-    - ["he/she/it may embrace", [10, embrace, "περιλαμβάνω"]]
-    - ["you;", 9]
-- verse: "prov.4.25"
-  why: "οἱ ὀφθαλμοί σου ὀρθὰ βλεπέτωσαν: \"let\" landed between the moved possessive and its noun (\"Your let eyes erect see\"); written as the let-rule writes the second clause."
-  literal:
-    - ["Let", [5, see, "βλέπω"]]
-    - ["your", 3]
-    - ["eyes", [1, absorbed], 2]
-    - ["erect", [4, erect, "ὀρθός"]]
-    - ["see,", {cont: 5}]
-    - ["but", 7]
-    - ["let", [10, nod, "νεύω"]]
-    - ["your", 9]
-    - ["eyelids", [6, absorbed], [8, eyelid, "βλέφαρον"]]
-    - ["nod", {cont: 10}]
-    - ["righteous.", 11]
 - verse: "prov.5.10"
   why: "ἀλλότριοι, a substantive adjective, is the subject of πλησθῶσιν after it; not moved, the verb got \"they\" and \"foreign\" read as a predicate. The ἵνα clause goes on after δέ, so ἔλθωσιν is still \"may come\"."
   literal:

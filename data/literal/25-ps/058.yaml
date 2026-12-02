@@ -302,8 +302,8 @@
   literal:
     - ["My", 2]
     - ["helper,", 1]
-    - ["to you", 3]
-    - ["I will sing praise,", [4, sing-praise]]
+    - ["I will sing praise", [4, sing-praise]]
+    - ["to you,", 3]
     - ["my", 7]
     - ["God;", [5, absorbed], 6]
     - ["because", [8, because]]

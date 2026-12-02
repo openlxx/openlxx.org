@@ -627,9 +627,6 @@
 - word: "1kgdms.12.24#18"
   tag: "V-AAI-3S"
   why: "ἃ ἐμεγάλυνεν μεθ’ ὑμῶν: the aorist (one spelling with the imperfect), the great deeds already done."
-- word: "1kgdms.12.25#11"
-  subject: ""
-  why: "καὶ ὑμεῖς καὶ ὁ βασιλεὺς ὑμῶν προστεθήσεσθε: the subject is stated; the rules added a second \"you\"."
 - verse: "1kgdms.11.3"
   why: "ἐὰν μὴ ᾖ ὁ σώζων ἡμᾶς: \"if there be not the one saving us\"; the rules made ἡμᾶς the predicate of ᾖ (\"if the [one] saving not be us\"), a false statement (rule fault: the object of an articular participle subject after a negated subjunctive of εἰμί). Human messengers, ἄγγελος messenger."
   literal:
@@ -1876,34 +1873,6 @@
     - ["as", 13]
     - ["human", 14]
     - ["to repent.", [16, infinitive], 17]
-- verse: "1kgdms.15.33"
-  why: "ἠτέκνωσεν γυναῖκας ἡ ῥομφαία σου: \"your sword\" is the subject; the rules moved ῥομφαία without its possessive and left \"women your\" (rule fault: a subject after a plain object does not take its genitive pronoun along)."
-  literal:
-    - ["And", 1]
-    - ["Samouel", 3]
-    - ["said", 2]
-    - ["to", [4, to]]
-    - ["Agag,", [5, name, "Ἀγάγ"]]
-    - ["Inasmuch as", 6]
-    - ["your", 11]
-    - ["sword", [9, absorbed], 10]
-    - ["bereaved", [7, bereave, "ἀτεκνόω"]]
-    - ["women,", 8]
-    - ["so", 12]
-    - ["your", 18]
-    - ["mother", [16, absorbed], 17]
-    - ["will be bereaved", [13, bereave, "ἀτεκνόω"]]
-    - ["out of", 14]
-    - ["women;", 15]
-    - ["and", 19]
-    - ["Samouel", 21]
-    - ["slaughtered", 20]
-    - ["Agag", [22, unrendered], [23, name, "Ἀγάγ"]]
-    - ["in sight of", 24]
-    - ["[the]"]
-    - ["Lord", 25]
-    - ["in", 26]
-    - ["Galgal.", [27, name, "Γαλγάλ"]]
 - verse: "1kgdms.16.7"
   why: "ὅτι οὐχ ὡς ἐμβλέψεται ἄνθρωπος, ὄψεται ὁ θεός: the negation goes with ὡς, \"not as human will look on, God will see\"; the rules joined it to the verb, \"human will not look on as\", which says man does not look (rule fault: οὐ before ὡς + verb)."
   literal:
@@ -2243,32 +2212,9 @@
 - word: "1kgdms.14.52#8"
   sense: name
   why: "τοὺς ἀλλοφύλους: the Philistines, as everywhere in Kingdoms; the Exodus form row reads \"foreigners\"."
-- verse: "1kgdms.14.7"
-  why: "ὁ αἴρων τὰ σκεύη αὐτοῦ is the subject phrase, the participle with its object; the rules moved only \"the [one] lifting\" and left \"his gears\" after \"to him\", as if what was said (rule fault: an articular participle's object stays behind when its subject phrase moves). Also \"[is]\" in the verbless ὡς clause."
-  literal:
-    - ["And", 1]
-    - ["the [one] lifting", 4, 5]
-    - ["his", 8]
-    - ["gears", [6, absorbed], 7]
-    - ["said", 2]
-    - ["to him,", 3]
-    - ["Make", 9]
-    - ["every", [10, every]]
-    - ["which", 11]
-    - ["ever", 12]
-    - ["your", 15]
-    - ["heart", [13, absorbed], 14]
-    - ["turn aside;", [16, turn-aside, "ἐκκλίνω"]]
-    - ["behold", [17, behold]]
-    - ["I", 18]
-    - ["with", 19]
-    - ["you,", 20]
-    - ["as", 21]
-    - ["your", 24]
-    - ["heart", [22, absorbed], 23]
-    - ["[is]"]
-    - ["my", 26]
-    - ["heart.", 25]
+- word: "1kgdms.14.7#23"
+  after: "[is]"
+  why: "ὡς ἡ καρδία σοῦ καρδία μοῦ: a verbless comparison, \"as your heart [is] my heart\"."
 - verse: "1kgdms.14.14"
   why: "ὁ αἴρων τὰ σκεύη αὐτοῦ is the second subject of ἐπάταξεν, with its object; the rules wrote \"the [one] lifting struck his gears\", making the gears what was struck (false object; rule fault as 14:7)."
   literal:
@@ -3146,50 +3092,6 @@
     - ["into", 25]
     - ["our", 27]
     - ["hands.", 26]
-- verse: "1kgdms.31.4"
-  why: "οὐκ ἐβούλετο ὁ αἴρων τὰ σκεύη αὐτοῦ: the subject is the whole articular participle with its object, \"the [one] lifting his gears\"; the rules moved only \"the [one] lifting\" and left \"was not wishing his gears\", which is false. Rule fault: an articular participle subject moves with its complements."
-  literal:
-    - ["And", 1]
-    - ["Saoul", 3]
-    - ["said", 2]
-    - ["to", [4, to]]
-    - ["the [one] lifting", 5, [6, lift, "αἴρω"]]
-    - ["his", 9]
-    - ["gears,", [7, absorbed], 8]
-    - ["Draw", [10, draw, "σπάω"]]
-    - ["your", 13]
-    - ["sword", [11, absorbed], 12]
-    - ["and", 14]
-    - ["stab", [15, stab, "ἀποκεντέω"]]
-    - ["me", 16]
-    - ["in", 17]
-    - ["it,", 18]
-    - ["lest", [19, lest]]
-    - ["the uncircumcised", 21, 22]
-    - ["these", 23]
-    - ["come", 20]
-    - ["and", 24]
-    - ["stab", [25, stab, "ἀποκεντέω"]]
-    - ["me", 26]
-    - ["and", 27]
-    - ["mock", [28, mock, "ἐμπαίζω"]]
-    - ["me.", 29]
-    - ["And", 30]
-    - ["the [one] lifting", 33, 34]
-    - ["his", 37]
-    - ["gears", [35, absorbed], 36]
-    - ["was not wishing,", 31, 32]
-    - ["that", 38]
-    - ["he/she/it feared", 39]
-    - ["exceedingly;", 40]
-    - ["and", 41]
-    - ["Saoul", 43]
-    - ["took", 42]
-    - ["the sword", 44, 45]
-    - ["and", 46]
-    - ["fell upon", 47]
-    - ["upon", 48]
-    - ["it.", 49]
 - verse: "1kgdms.31.5"
   why: "εἶδεν ὁ αἴρων τὰ σκεύη αὐτοῦ ὅτι: the subject is \"the [one] lifting his gears\"; the rules left \"saw his gears\", which is false. Rule fault: an articular participle subject moves with its complements."
   literal:

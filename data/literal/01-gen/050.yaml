@@ -88,8 +88,9 @@
   status: draft
   literal:
     - ["The father", 1, 2]
+    - ["swore", [4, swear-in, "ὁρκίζω"]]
     - ["me", 3]
-    - ["swore in", [4, swear-in, "ὁρκίζω"]]
+    - ["in", {cont: 4}]
     - ["saying,", 5]
     - ["In", 6]
     - ["the tomb", 7, 8]
@@ -100,8 +101,8 @@
     - ["land", [13, land]]
     - ["of Chanaan,", 14]
     - ["there", 15]
-    - ["me", 16]
-    - ["you will bury.", [17, bury, "θάπτω"]]
+    - ["you will bury", [17, bury, "θάπτω"]]
+    - ["me.", 16]
     - ["Therefore", 19]
     - ["now", 18]
     - ["having gone up", 20]

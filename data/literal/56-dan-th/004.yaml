@@ -19,8 +19,8 @@
     - ["all", 13]
     - ["the earth,", 14, 15]
     - ["Peace", 16]
-    - ["to you", 17]
-    - ["may be multiplied.", 18]
+    - ["may be multiplied", 18]
+    - ["to you.", 17]
 
 - verse: 2
   status: draft
@@ -627,8 +627,9 @@
   status: draft
   literal:
     - ["and", 1]
+    - ["they will pursue", 3]
     - ["you", 2]
-    - ["they will pursue out", 3]
+    - ["out", {cont: 3}]
     - ["from", 4]
     - ["the humans,", 5, 6]
     - ["and", 7]
@@ -682,8 +683,8 @@
     - ["of the tree,", 9, [10, tree, "δένδρον"]]
     - ["your", 13]
     - ["kingdom", [11, absorbed], 12]
-    - ["to you", 14]
     - ["will stay", 15]
+    - ["to you", 14]
     - ["from", 16]
     - ["which", 17]
     - ["ever", 18]
@@ -798,8 +799,9 @@
     - ["and", 1]
     - ["from", 2]
     - ["the humans", 3, 4]
+    - ["they pursue", [6, pursue-out, "ἐκδιώκω"]]
     - ["you", 5]
-    - ["they pursue out,", [6, pursue-out, "ἐκδιώκω"]]
+    - ["out,", {cont: 6}]
     - ["and", 7]
     - ["with", 8]
     - ["wild", [10, wild, "ἄγριος"]]

@@ -35,8 +35,8 @@
     - ["in", 10]
     - ["heart,", 11]
     - ["but", 13]
-    - ["me", 12]
     - ["he/she/it supposes", [14, suppose, "οἴομαι"]]
+    - ["me", 12]
     - ["to hide?", [15, hide, "κρύπτω"]]
 
 - verse: 3
@@ -51,8 +51,8 @@
     - ["I will ask,", 7]
     - ["but", 10]
     - ["you", 9]
-    - ["to me", 11]
-    - ["answer.", [12, answer, "ἀποκρίνομαι"]]
+    - ["answer", [12, answer, "ἀποκρίνομαι"]]
+    - ["to me.", 11]
 
 - verse: 4
   status: draft
@@ -143,8 +143,8 @@
     - ["garb,", [5, garb, "ἀμφίασις"]]
     - ["but", 7]
     - ["to mist", [6, mist, "ὁμίχλη"]]
-    - ["it", 8]
-    - ["I swaddled;", [9, swaddle, "σπαργανόω"]]
+    - ["I swaddled", [9, swaddle, "σπαργανόω"]]
+    - ["it;", 8]
 
 - verse: 10
   status: draft
@@ -214,8 +214,8 @@
     - ["animal,", 7]
     - ["and", 8]
     - ["vocal", [9, vocal, "λαλητός"]]
-    - ["it", 10]
     - ["you put", 11]
+    - ["it", 10]
     - ["upon", 12]
     - ["earth?", 13]
 

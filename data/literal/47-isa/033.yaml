@@ -238,9 +238,9 @@
     - ["which", 4]
     - ["I made,", 5]
     - ["the [ones] drawing near", 7, 8]
-    - ["will know", 6]
     - ["my", 11]
-    - ["strength.", [9, absorbed], 10]
+    - ["strength", [9, absorbed], 10]
+    - ["will know.", 6]
 
 - verse: 14
   status: draft
@@ -305,8 +305,8 @@
     - ["of strong", 7]
     - ["rock;", 6]
     - ["bread", 8]
-    - ["to him/it", 9]
-    - ["will be given,", 10]
+    - ["will be given", 10]
+    - ["to him/it,", 9]
     - ["and", 11]
     - ["his/its", 14]
     - ["water", [12, absorbed], 13]
@@ -404,8 +404,8 @@
     - ["great", 5]
     - ["to you.", 6]
     - ["Place", 7]
-    - ["to you", 8]
-    - ["will be,", 9]
+    - ["will be", 9]
+    - ["to you,", 8]
     - ["rivers", 10]
     - ["and", 11]
     - ["broad", [13, broad, "πλατύς"]]
@@ -445,8 +445,8 @@
     - ["[the]"]
     - ["Lord", 19]
     - ["this", 20]
-    - ["us", 21]
-    - ["will save.", 22]
+    - ["will save", 22]
+    - ["us.", 21]
 
 - verse: 23
   status: draft

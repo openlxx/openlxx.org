@@ -264,8 +264,8 @@
   status: draft
   literal:
     - ["who", 1]
-    - ["me", 2]
-    - ["were dreading,", [3, dread, "διευλαβέομαι"]]
+    - ["were dreading", [3, dread, "διευλαβέομαι"]]
+    - ["me,", 2]
     - ["now", 4]
     - ["they have fallen upon", [5, fall-upon, "ἐπιπίπτω"]]
     - ["me", 6]
@@ -407,8 +407,8 @@
     - ["your", 4]
     - ["censure", [2, absorbed], 3]
     - ["to utterances", 5]
-    - ["me", 6]
-    - ["will cease,", [7, cease, "παύω"]]
+    - ["will cease", [7, cease, "παύω"]]
+    - ["me,", 6]
     - ["for", 9]
     - ["not even", 8]
     - ["your", 10]

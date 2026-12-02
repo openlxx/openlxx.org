@@ -595,37 +595,6 @@
     - ["you", 32]
     - ["upon", 33]
     - ["them.", 34]
-- verse: "ezek.39.9"
-  why: "οἱ κατοικοῦντες τὰς πόλεις Ἰσραήλ: the cities are the participle's object and move with it; the rules left them after the verb, \"will go forth the cities of Israel\" (rule fault: an articular participle's object left behind when its subject phrase moves)."
-  literal:
-    - ["And", 1]
-    - ["the [ones] residing", 3, 4]
-    - ["the cities", 5, 6]
-    - ["of Israel", 7]
-    - ["will go forth", 2]
-    - ["and", 8]
-    - ["will burn", [9, burn, "καίω"]]
-    - ["in", 10]
-    - ["the weapons,", 11, [12, weapon, "ὅπλον"]]
-    - ["to light shields", [13, light-shield, "πέλτη"]]
-    - ["and", 14]
-    - ["to hafts", [15, haft, "κοντός"]]
-    - ["and", 16]
-    - ["to bows", [17, bow, "τόξον"]]
-    - ["and", 18]
-    - ["to arrows", [19, arrow, "τόξευμα"]]
-    - ["and", 20]
-    - ["to staffs", [21, staff, "ῥάβδος"]]
-    - ["of hands", 22]
-    - ["and", 23]
-    - ["to spearheads,", [24, spearhead, "λόγχη"]]
-    - ["and", 25]
-    - ["will burn", [26, burn, "καίω"]]
-    - ["in", 27]
-    - ["them", 28]
-    - ["fire", 29]
-    - ["seven", 30]
-    - ["years;", 31]
 - verse: "ezek.39.11"
   why: "Γώγ is Gog (sense gog), its article unrendered (\"to Gog\", \"of Gog\") and αὐτοῦ \"his\" (the rule does not read the sense gog as a name). κληθήσεται Τὸ τέ: Swete prints τέ (scan checked, leaf 494) as the name given, beside τὸ γαί in 39:15: rendered as the name (sense name-te), not the particle \"and\", which the rules also moved before Τό. Owner question."
   literal:
@@ -1602,25 +1571,6 @@
 - word: "ezek.28.23#18"
   sense: that
   why: "γνώσονται διότι ἐγώ εἰμι Κύριος: after a verb of knowing, what is known, not \"since\"."
-- verse: "ezek.29.6"
-  why: "πάντες οἱ κατοικοῦντες Αἴγυπτον: Αἴγυπτον is the participle's object and moves with the subject phrase; the rules left it after the verb, \"will know Egypt\" (false; rule fault: an articular participle's object left behind when its subject phrase moves). Otherwise as generated."
-  literal:
-    - ["and", 1]
-    - ["all", 3]
-    - ["the [ones] residing", 4, 5]
-    - ["Aigyptos", 6]
-    - ["will know", 2]
-    - ["that", 7]
-    - ["I", 8]
-    - ["am", 9]
-    - ["[the]"]
-    - ["Lord,", 10]
-    - ["because", [11, because], [12, anth-phrase]]
-    - ["you came to be", [13, come-to-be, "γίνομαι"]]
-    - ["staff", 14]
-    - ["reeden", [15, reeden, "καλάμινος"]]
-    - ["to the house", 16, 17]
-    - ["of Israel.", 18]
 - verse: "ezek.29.7"
   why: "ἐπελάβετό σου τῇ χειρὶ αὐτῶν: σου is the genitive object of ἐπιλαμβάνομαι (\"took hold of you\"), not a second possessive on the hand (\"with your their hand\"; rule fault: the genitive-object rule missed a pronoun before an article + noun with its own possessive). ὅτι gives the reason. Otherwise as generated."
   literal:
@@ -1858,26 +1808,6 @@
 - word: "ezek.30.4#7"
   before: "[there]"
   why: "καὶ ἔσται ταραχή: existential, \"and will be turmoil\" does not read."
-- verse: "ezek.30.8"
-  why: "οἱ βοηθοῦντες αὐτῇ: the subject phrase moved before συντριβῶσι without its dative complement, \"all the [ones] helping be crushed her\" (rule fault: an articular participle's complement stays behind). Otherwise as generated."
-  literal:
-    - ["and", 1]
-    - ["they will know", 2]
-    - ["that", 3]
-    - ["I", 4]
-    - ["am", 5]
-    - ["[the]"]
-    - ["Lord,", 6]
-    - ["whenever", 7]
-    - ["I give", 8]
-    - ["fire", 9]
-    - ["upon", 10]
-    - ["Aigyptos", 11]
-    - ["and", 12]
-    - ["all", 14]
-    - ["the [ones] helping", 15, [16, help, "βοηθέω"]]
-    - ["her", 17]
-    - ["be crushed.", [13, crush, "συντρίβω"]]
 - word: "ezek.30.9#12"
   before: "[there]"
   why: "καὶ ἔσται ταραχή: existential, as 30:4."
@@ -3733,21 +3663,9 @@
 - word: "ezek.45.9#5"
   subject: "it"
   why: "Ἱκανούσθω ὑμῖν: impersonal, as 44:6 and deut.1.6#10."
-- verse: "ezek.45.10"
-  why: "ζυγὸς ... καὶ μέτρον ... καὶ χοῖνιξ ... ἔστω: the three nominatives are the subject of ἔστω; the rules split \"let\" inside the subject (\"Righteous yoke and let righteous measure ... be\", rule fault: a third person imperative after a subject of members joined by καί). ζυγός is the balance (sense scale, as Lev 19:36), not a yoke; μέτρον nominative."
-  literal:
-    - ["Let", 9]
-    - ["righteous", 2]
-    - ["scale", [1, scale]]
-    - ["and", 3]
-    - ["righteous", 5]
-    - ["measure", 4]
-    - ["and", 6]
-    - ["righteous", 8]
-    - ["choenix", 7]
-    - ["be", {cont: 9}]
-    - ["to you", 10]
-    - ["of the measure,", 11, 12]
+- word: "ezek.45.10#1"
+  sense: scale
+  why: "ζυγὸς δίκαιος beside μέτρον and χοῖνιξ: the balance for weighing, \"scale\"."
 - word: "ezek.45.11#24"
   tag: "A-NSN"
   why: "τὸ ἴσον: neuter with its article, \"the equal\", the subject of ἔσται."

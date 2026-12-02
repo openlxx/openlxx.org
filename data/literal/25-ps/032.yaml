@@ -111,8 +111,8 @@
     - ["let", [10, shake, "σαλεύω"]]
     - ["all", 11]
     - ["the [ones] residing", 12, 13]
-    - ["be shaken", {cont: 10}]
-    - ["the inhabited earth.", 14, 15]
+    - ["the inhabited earth", 14, 15]
+    - ["be shaken.", {cont: 10}]
 
 - verse: 9
   status: draft

@@ -350,10 +350,11 @@
     - ["If", 1]
     - ["you are", 3]
     - ["peaceable,", [2, peaceable, "εἰρηνικός"]]
+    - ["let", [7, hold-fast, "κατέχω"]]
     - ["your", 5]
     - ["brother", 4]
     - ["one", 6]
-    - ["let be held fast", [7, hold-fast, "κατέχω"]]
+    - ["be held fast", {cont: 7}]
     - ["in", 8]
     - ["the custody;", 9, 10]
     - ["but", 12]
@@ -391,8 +392,8 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["said", 2]
     - ["each", 3]
+    - ["said", 2]
     - ["to", [4, to]]
     - ["his", 7]
     - ["brother,", [5, absorbed], 6]

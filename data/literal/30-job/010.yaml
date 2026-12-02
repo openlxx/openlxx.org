@@ -135,8 +135,8 @@
     - ["Remember", 1]
     - ["that", 2]
     - ["clay", 3]
-    - ["me", 4]
-    - ["you formed,", [5, form, "πλάσσω"]]
+    - ["you formed", [5, form, "πλάσσω"]]
+    - ["me,", 4]
     - ["but", 7]
     - ["into", 6]
     - ["earth", 8]
@@ -151,8 +151,9 @@
     - ["not", 2]
     - ["as if", 3]
     - ["milk", 4]
+    - ["you pressed", [6, press-out, "ἀμέλγω"]]
     - ["me", 5]
-    - ["you pressed out,", [6, press-out, "ἀμέλγω"]]
+    - ["out,", {cont: 6}]
     - ["but", 8]
     - ["you curdled", [7, curdle, "τυρόω"]]
     - ["me", 9]
@@ -166,14 +167,14 @@
     - ["skin", [1, skin, "δέρμα"]]
     - ["and", 3]
     - ["meats", 4]
-    - ["me", 5]
-    - ["you clothed,", [6, clothe, "ἐνδύω"]]
+    - ["you clothed", [6, clothe, "ἐνδύω"]]
+    - ["me,", 5]
     - ["but", 8]
     - ["to bones", [7, bone, "ὀστέον"]]
     - ["and", 9]
     - ["to sinews", [10, sinew, "νεῦρον"]]
-    - ["me", 11]
-    - ["you strung together;", [12, string-together, "ἐνείρω"]]
+    - ["you strung together", [12, string-together, "ἐνείρω"]]
+    - ["me;", 11]
 
 - verse: 12
   status: draft
@@ -222,8 +223,8 @@
     - ["lawlessness", 9]
     - ["not", 10]
     - ["innocent", 11]
-    - ["me", 12]
-    - ["you have made.", [13, make, "ποιέω"]]
+    - ["you have made", [13, make, "ποιέω"]]
+    - ["me.", 12]
 
 - verse: 15
   status: draft
@@ -257,8 +258,8 @@
     - ["again", 7]
     - ["having wheeled around", [9, wheel-around, "μεταβάλλω"]]
     - ["terribly", 10]
-    - ["me", 11]
-    - ["you waste,", [12, waste, "ὀλέκω"]]
+    - ["you waste", [12, waste, "ὀλέκω"]]
+    - ["me,", 11]
 
 - verse: 17
   status: draft
@@ -286,14 +287,15 @@
     - ["why", [1, why-phrase], [2, why]]
     - ["out of", 4]
     - ["belly", 5]
+    - ["you brought", [7, bring-out, "ἐξάγω"]]
     - ["me", 6]
-    - ["you brought out,", [7, bring-out, "ἐξάγω"]]
+    - ["out,", {cont: 7}]
     - ["and", 8]
     - ["I did not die,", 9, 10]
     - ["but", 12]
     - ["eye", 11]
-    - ["me", 13]
-    - ["did not see,", 14, 15]
+    - ["did not see", 14, 15]
+    - ["me,", 13]
 
 - verse: 19
   status: draft

@@ -678,8 +678,8 @@
     - ["us", 13]
     - ["so that", 14]
     - ["well", 15]
-    - ["to us", 16]
-    - ["it may come to be.", 17]
+    - ["it may come to be", 17]
+    - ["to us.", 16]
 
 - verse: 31
   status: draft
@@ -687,8 +687,8 @@
     - ["And", 1]
     - ["all", 2]
     - ["as many as", 3]
-    - ["to us", 4]
     - ["you brought on", [5, bring-on, "ἐπάγω"]]
+    - ["to us", 4]
     - ["and", 6]
     - ["all", 7]
     - ["as many as", 8]
@@ -956,10 +956,10 @@
     - ["may", [2, be-abashed, "ἐντρέπω"]]
     - ["all", 3]
     - ["the [ones] displaying", 4, 5]
-    - ["be abashed", {cont: 2}]
     - ["to your", 8]
     - ["bondmen", [6, absorbed], [7, bondman, "δοῦλος"]]
-    - ["bad,", 9]
+    - ["bad", 9]
+    - ["be abashed,", {cont: 2}]
     - ["and", 10]
     - ["may be put to shame", [11, put-to-shame, "καταισχύνω"]]
     - ["from", 12]

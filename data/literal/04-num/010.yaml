@@ -518,8 +518,8 @@
     - ["us,", 26]
     - ["and", 27]
     - ["well", 28]
-    - ["you", 29]
-    - ["we will do,", [30, do]]
+    - ["we will do", [30, do]]
+    - ["you,", 29]
     - ["because", [31, because]]
     - ["[the]"]
     - ["Lord", 32]
@@ -586,8 +586,8 @@
     - ["us,", 16]
     - ["and", 17]
     - ["well", 18]
-    - ["you", 19]
-    - ["we will do.", [20, do]]
+    - ["we will do", [20, do]]
+    - ["you.", 19]
 
 - verse: 33
   status: draft

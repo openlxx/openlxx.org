@@ -42,12 +42,13 @@
     - ["sabbaths", 12]
     - ["rest", [13, rest, "ἀνάπαυσις"]]
     - ["to [the] Lord;", 14]
+    - ["let", 21]
     - ["all", 15]
     - ["the [one] making", 16, 17]
     - ["work", 18]
     - ["in", 19]
     - ["it", 20]
-    - ["let expire.", 21]
+    - ["expire.", {cont: 21}]
 
 - verse: 3
   status: draft
@@ -151,13 +152,14 @@
   status: draft
   literal:
     - ["And", 1]
+    - ["let", [9, work, "ἐργάζομαι"]]
     - ["every", [2, every]]
     - ["wise", 3]
     - ["in the heart", 4, 5]
     - ["in", 6]
     - ["you", 7]
     - ["having come", 8]
-    - ["let work", [9, work, "ἐργάζομαι"]]
+    - ["work", {cont: 9}]
     - ["all", 10]
     - ["as many as", 11]
     - ["[the]"]

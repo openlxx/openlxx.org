@@ -212,18 +212,6 @@
     - ["marvel", 8]
     - ["had", 7]
     - ["first [ones].", 5]
-- verse: "job.19.19"
-  why: "οἱ ἰδόντες με: the articular participle subject moved without its object, \"The [ones] having seen abhorred me me\" (rule fault ursinia-vff.67 (6))."
-  literal:
-    - ["The [ones] having seen", 3, 4]
-    - ["me", 5]
-    - ["abhorred", [1, abhor, "βδελύσσομαι"]]
-    - ["me;", 2]
-    - ["whom", 6]
-    - ["indeed", 7]
-    - ["I had loved,", [8, love, "ἀγαπάω"]]
-    - ["they uprose", [9, uprise, "ἐπανίστημι"]]
-    - ["to me.", 10]
 # Job 23-27
 - word: "job.23.4#10"
   lemma: "ἔλεγχος"
@@ -1798,20 +1786,6 @@
     - ["great", 3]
     - ["and", 4]
     - ["potentate,", [5, potentate, "δυνάστης"]]
-- verse: "job.9.34"
-  why: "ὁ δὲ φόβος αὐτοῦ μή με στροβείτω: \"let\" split inside the subject phrase (\"his/its let fear not me unsettle\"); rule fault: a third person imperative whose articular subject has a possessive. \"let\" before the subject as the rules write it elsewhere."
-  literal:
-    - ["let him/her/it rid", [1, rid, "ἀπαλλάσσω"]]
-    - ["from", 2]
-    - ["me", 3]
-    - ["the staff,", 4, 5]
-    - ["but", 7]
-    - ["let", [12, unsettle, "στροβέω"]]
-    - ["his/its", 9]
-    - ["fear", [6, absorbed], 8]
-    - ["not", 10]
-    - ["unsettle", {cont: 12}]
-    - ["me,", 11]
 - word: "job.10.1#13"
   english: "with bitterness"
   why: "λαλήσω πικρίᾳ ψυχῆς μου, the manner of speaking; \"speak to bitterness\" made bitterness the one addressed."

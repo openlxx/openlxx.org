@@ -427,9 +427,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it rode", [2, ride, "ἱππεύω"]]
-    - ["and", 3]
     - ["Eiou", [5, name, "Εἰού"]]
+    - ["rode", [2, ride, "ἱππεύω"]]
+    - ["and", 3]
     - ["went,", 4]
     - ["and", 6]
     - ["went down", 7]

@@ -832,13 +832,13 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it departed", [2, depart, "ἀπαίρω"]]
-    - ["and", 3]
-    - ["went", 4]
-    - ["and", 5]
     - ["Sennachereim", [7, name, "Σενναχηρείμ"]]
     - ["king", 8]
     - ["of Assyrioi", [9, name, "Ἀσσύριος"]]
+    - ["departed", [2, depart, "ἀπαίρω"]]
+    - ["and", 3]
+    - ["went", 4]
+    - ["and", 5]
     - ["turned back,", 6]
     - ["and", 10]
     - ["dwelt", [11, dwell, "οἰκέω"]]

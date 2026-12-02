@@ -1946,25 +1946,9 @@
 - word: "dan.11.39#9"
   english: "god"
   why: "μετὰ θεοῦ ἀλλοτρίου: a foreign god; lower case (as deut.32.12#9)."
-- verse: "dan.11.5"
-  why: "δυναστεύσει δυναστείᾳ μεγάλῃ ἡ δυναστεία αὐτοῦ: the rules moved the subject noun before its verb but left its possessive at the end, \"dominion will hold sway to great dominion his/its\" (rule fault: a possessive after a moved subject stays behind). The dative of manner is \"with\" (as dan.6.20#8). Otherwise as generated."
-  literal:
-    - ["And", 1]
-    - ["he/she/it will strengthen", [2, strengthen, "ἐνισχύω"]]
-    - ["kingdom", 3]
-    - ["of Aigyptos,", 4]
-    - ["and", 5]
-    - ["one", 6]
-    - ["out of", 7]
-    - ["the potentates", 8, [9, potentate, "δυνάστης"]]
-    - ["will overmaster", [10, overmaster, "κατισχύω"]]
-    - ["him", 11]
-    - ["and", 12]
-    - ["his/its", 18]
-    - ["dominion", [16, absorbed], [17, dominion, "δυναστεία"]]
-    - ["will hold sway", [13, hold-sway, "δυναστεύω"]]
-    - ["with great", 15]
-    - ["dominion.", [14, dominion, "δυναστεία"]]
+- word: "dan.11.5#14"
+  helper: "with"
+  why: "δυναστεύσει δυναστείᾳ μεγάλῃ: the cognate dative of manner, \"will hold sway with great dominion\"."
 - verse: "dan.11.16"
   why: "ἐπιτελεσθήσεται πάντα τὰ ἐν ταῖς χερσὶν αὐτοῦ: the rules moved the subject but split it around the verb, \"all the [things] in his will be accomplished hands\" (rule fault: a subject with an articular prepositional phrase). Otherwise as generated."
   literal:

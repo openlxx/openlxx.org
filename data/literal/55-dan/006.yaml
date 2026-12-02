@@ -516,8 +516,9 @@
     - ["may be lifted", 38]
     - ["or", 41]
     - ["the king", 42, 43]
+    - ["may haul", [45, haul-up, "ἀνασπάω"]]
     - ["him/it", 44]
-    - ["may haul up", [45, haul-up, "ἀνασπάω"]]
+    - ["up", {cont: 45}]
     - ["out of", 46]
     - ["the pit.", 47, [48, pit, "λάκκος"]]
 

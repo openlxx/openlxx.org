@@ -23,11 +23,12 @@
 - verse: 2
   status: draft
   literal:
-    - ["Let be awaited", [1, await, "προσδοκάω"]]
-    - ["as", 2]
-    - ["rain", 3]
+    - ["Let", [1, await, "προσδοκάω"]]
     - ["my", 6]
-    - ["pronouncement,", [4, absorbed], [5, pronouncement, "ἀπόφθεγμα"]]
+    - ["pronouncement", [4, absorbed], [5, pronouncement, "ἀπόφθεγμα"]]
+    - ["be awaited", {cont: 1}]
+    - ["as", 2]
+    - ["rain,", 3]
     - ["and", 7]
     - ["let go down", [8, go-down, "καταβαίνω"]]
     - ["as", 9]

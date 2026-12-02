@@ -314,8 +314,8 @@
     - ["unmercifully,", [4, unmercifully, "ἀνελεημόνως"]]
     - ["with powerful", [6, powerful, "κραταιός"]]
     - ["hand", 5]
-    - ["me", 7]
-    - ["you scourged;", [8, scourge, "μαστιγόω"]]
+    - ["you scourged", [8, scourge, "μαστιγόω"]]
+    - ["me;", 7]
 
 - verse: 22
   status: draft
@@ -339,8 +339,9 @@
     - ["I know", 1]
     - ["that", 3]
     - ["death", 4]
+    - ["will rub", [6, rub-out, "ἐκτρίβω"]]
     - ["me", 5]
-    - ["will rub out;", [6, rub-out, "ἐκτρίβω"]]
+    - ["out;", {cont: 6}]
     - ["for", 8]
     - ["house", 7]
     - ["to every", [9, every]]

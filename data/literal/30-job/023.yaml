@@ -68,13 +68,13 @@
     - ["may I know", [1, know, "γινώσκω"]]
     - ["remedies", [3, remedy, "ἴαμα"]]
     - ["which", 4]
-    - ["to me", 5]
-    - ["he/she/it will say,", [6, say, "λέγω"]]
+    - ["he/she/it will say", [6, say, "λέγω"]]
+    - ["to me,", 5]
     - ["but", 8]
     - ["may I sense", [7, sense, "αἰσθάνομαι"]]
     - ["what", 9]
-    - ["to me", 10]
-    - ["he/she/it will report.", 11]
+    - ["he/she/it will report", 11]
+    - ["to me.", 10]
 
 - verse: 6
   status: draft
@@ -88,8 +88,8 @@
     - ["thereupon", 7]
     - ["in", 8]
     - ["threat", 9]
-    - ["to me", 10]
-    - ["he/she/it will not use.", 11, [12, use, "χράομαι"]]
+    - ["he/she/it will not use", 11, [12, use, "χράομαι"]]
+    - ["to me.", 10]
 
 - verse: 7
   status: draft

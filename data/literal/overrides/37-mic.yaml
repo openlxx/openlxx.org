@@ -60,9 +60,6 @@
 - word: "mic.1.12#7"
   sense: because
   why: "ὅτι gives the reason."
-- word: "mic.1.12#8"
-  subject: ""
-  why: "Its subject is κακά after it."
 - word: "mic.1.13#14"
   sense: because
   why: "ὅτι gives the reason."
@@ -145,26 +142,6 @@
   why: "πνεῦμα ἔστησεν ψεῦδος: a spirit set up falsehood; πνεῦμα is the subject, and the verb is transitive."
 
 # Micah 3
-- verse: "mic.3.7"
-  why: "οἱ ὁρῶντες τὰ ἐνύπνια: the dreams are the object of the participle (the seers of dreams); the rules moved them after the verb, \"will be put to shame the dreams\" (rule fault, as Amos 9:5)."
-  literal:
-    - ["and", 1]
-    - ["the [ones] seeing", 3, 4]
-    - ["the dreams", 5, 6]
-    - ["will be put to shame,", [2, put-to-shame, "καταισχύνω"]]
-    - ["and", 7]
-    - ["the seers", 9, [10, seer, "μάντις"]]
-    - ["will be laughed at,", [8, laugh-at, "καταγελάω"]]
-    - ["and", 11]
-    - ["all", 15]
-    - ["they", 16]
-    - ["will defame", [12, defame, "καταλαλέω"]]
-    - ["against", [13, against]]
-    - ["them,", 14]
-    - ["since", 17]
-    - ["the [one] hearkening", 20, [21, hearken, "εἰσακούω"]]
-    - ["to them", 22]
-    - ["will not be.", 18, 19]
 - word: "mic.3.8#17"
   tag: "N-APF"
   why: "ἀπαγγεῖλαι τῷ Ἰακὼβ ἀσεβείας αὐτοῦ: the object, his ungodly acts; not \"of ungodliness\"."
@@ -322,9 +299,6 @@
 - word: "mic.7.2#1"
   sense: because
   why: "ὅτι gives the reason."
-- word: "mic.7.2#2"
-  subject: ""
-  why: "Its subject is εὐσεβής after it."
 - word: "mic.7.2#12"
   subject: ""
   why: "Its subject is κατορθῶν before it."

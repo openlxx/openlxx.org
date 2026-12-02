@@ -138,22 +138,6 @@
     - ["satiety", 13]
     - ["in", 14]
     - ["righteousness.", 15]
-- verse: "pssol.5.21"
-  why: "οἱ φοβούμενοι Κύριον: the subject moved before the verb without the participle's object, \"The [ones] fearing were gladdened [the] Lord\"; the object moves with it. Rule fault: a substantival participle subject should move with its complements."
-  literal:
-    - ["The [ones] fearing", 2, 3]
-    - ["[the]"]
-    - ["Lord", 4]
-    - ["were gladdened", [1, gladden, "εὐφραίνω"]]
-    - ["in", 5]
-    - ["good,", 6]
-    - ["and", 7]
-    - ["your", 10]
-    - ["kindliness", [8, absorbed], 9]
-    - ["upon", 11]
-    - ["Israel", 12]
-    - ["to your", 15]
-    - ["kingdom.", [13, absorbed], 14]
 # Psalms of Solomon 9
 - word: "pssol.9.1#12"
   sense: land
@@ -325,9 +309,6 @@
 - word: "pssol.12.7#2"
   after: "[is]"
   why: "τοῦ κυρίου ἡ σωτηρία: verbless, as Ps 3:9."
-- word: "pssol.12.8#12"
-  subject: ""
-  why: "ὅσιοι Κυρίου is the subject; \"devout of [the] Lord may they inherit\" added a second subject."
 - word: "pssol.12.8#13"
   tag: "N-APF"
   why: "κληρονομήσαισαν ἐπαγγελίας: the accusative plural object \"promises\", not the genitive singular."

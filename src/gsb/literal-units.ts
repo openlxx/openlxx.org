@@ -111,6 +111,8 @@ export interface Unit {
   hortatory?: boolean;
   "agree-number"?: string | F;
   "subj-moved"?: boolean;
+  /** a ὡς/ὡσεί/ὥσπερ comparison kept in its verb's clause (round 5) */
+  comparison?: boolean;
   "subject-unsure"?: boolean;
   "let-marker"?: boolean;
   "let-rest"?: boolean;

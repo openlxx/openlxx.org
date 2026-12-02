@@ -223,8 +223,8 @@
   literal:
     - ["and", 1]
     - ["this", 2]
-    - ["to me", 3]
     - ["will turn out", 4]
+    - ["to me", 3]
     - ["into", 5]
     - ["safety,", 6]
     - ["for", 8]
@@ -311,14 +311,14 @@
     - ["you will call,", 3]
     - ["but", 5]
     - ["I", 4]
-    - ["to you", 6]
-    - ["will obey;", [7, obey, "ὑπακούω"]]
+    - ["will obey", [7, obey, "ὑπακούω"]]
+    - ["to you;", 6]
     - ["or", 8]
     - ["you will speak,", [9, speak, "λαλέω"]]
     - ["but", 11]
     - ["I", 10]
-    - ["to you", 12]
     - ["will give", 13]
+    - ["to you", 12]
     - ["rejoinder.", [14, rejoinder, "ἀνταπόκρισις"]]
 
 - verse: 23

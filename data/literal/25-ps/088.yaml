@@ -697,11 +697,11 @@
     - ["you will turn back", [4, turn-back, "ἀποστρέφω"]]
     - ["into", 5]
     - ["end?", 6]
-    - ["Will be kindled", [7, kindle, "ἐκκαίω"]]
+    - ["Your", 12]
+    - ["wrath", [10, absorbed], 11]
+    - ["will be kindled", [7, kindle, "ἐκκαίω"]]
     - ["as", 8]
-    - ["fire", 9]
-    - ["your", 12]
-    - ["wrath?", [10, absorbed], 11]
+    - ["fire?", 9]
 
 - verse: 48
   status: draft

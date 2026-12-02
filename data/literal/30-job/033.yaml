@@ -241,8 +241,9 @@
     - ["shapes", [6, shape, "εἶδος"]]
     - ["of fear", 7]
     - ["to such", 8]
+    - ["he/she/it frightened", [10, frighten-away, "ἐκφοβέω"]]
     - ["them", 9]
-    - ["he/she/it frightened away,", [10, frighten-away, "ἐκφοβέω"]]
+    - ["away,", {cont: 10}]
 
 - verse: 17
   status: draft
@@ -413,8 +414,8 @@
     - ["Lord,", 4]
     - ["and", 5]
     - ["acceptable", [6, acceptable, "δεκτός"]]
-    - ["to him", 7]
-    - ["he/she/it will be,", 8]
+    - ["he/she/it will be", 8]
+    - ["to him,", 7]
     - ["but", 10]
     - ["he/she/it will go in", 9]
     - ["in cheerful", [12, cheerful, "ἱλαρός"]]

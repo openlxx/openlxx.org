@@ -455,8 +455,8 @@
     - ["the king,", 5, 6]
     - ["Your", 9]
     - ["presents", [7, absorbed], 8]
-    - ["to you", 10]
-    - ["let be,", 11]
+    - ["let be", 11]
+    - ["to you,", 10]
     - ["and", 12]
     - ["the bounty", 13, [14, bounty, "δωρεά"]]
     - ["of your", 17]
@@ -647,7 +647,7 @@
     - ["your", 31]
     - ["bedfellows", [29, absorbed], [30, bedfellow, "παράκοιτις"]]
     - ["wine", 32]
-    - ["you were drinking", [33, drink, "πίνω"]]
+    - ["were drinking", [33, drink, "πίνω"]]
     - ["in", 34]
     - ["them;", 35]
     - ["and", 36]
@@ -683,8 +683,8 @@
     - ["all", 73]
     - ["your", 76]
     - ["ways,", [74, absorbed], 75]
-    - ["him", 77]
-    - ["you did not glorify.", 78, [79, glorify, "δοξάζω"]]
+    - ["you did not glorify", 78, [79, glorify, "δοξάζω"]]
+    - ["him.", 77]
 
 - verse: 24
   status: draft

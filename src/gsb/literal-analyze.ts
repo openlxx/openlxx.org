@@ -2733,8 +2733,19 @@ function isNpWord(x: U, want: string, definite: boolean, prev?: U): boolean {
   return caseOf(x) === want || (is(x, "N") && caseOf(x) === false);
 }
 
-const movedPossessive = (y: U): boolean =>
+export const movedPossessive = (y: U): boolean =>
   ["possessive", "post-demonstrative"].includes(u(y, "role") as string) && T(u(y, "moved"));
+
+/** A word that can open a participle's object: an oblique nominal, a moved possessive, a caseless name. */
+const isPcompWord = (x: U): boolean =>
+  (!!x &&
+    (isNominal(x) || T(u(x, "phrase"))) &&
+    ["A", "D"].includes(caseOf(x) as string) &&
+    !is(x, "R") &&
+    !isParticiple(x) &&
+    u(x, "role") !== "inf-subject") ||
+  movedPossessive(x) ||
+  isCaselessName(x);
 
 /** `np-noun`: the first word from K that is not an article or a moved possessive. */
 export function npNoun(span: Unit[], k: number): U {
@@ -2759,6 +2770,12 @@ export interface ScanOptions {
   cl?: number | F;
   copula?: boolean;
   env?: Env | F;
+  /**
+   * The finite verb whose subject this is, when an articular participle head
+   * may take its object (round 5, R5.1): not when the participle is the
+   * verb's own lemma (ἀροτριάσει ὁ ἀροτριῶν τὴν γῆν: the verb's object).
+   */
+  participleObject?: Unit | F;
 }
 
 /**
@@ -2771,7 +2788,14 @@ export function scanNp(
   span: Unit[],
   j: number,
   definite: boolean,
-  { noGenitive = false, want = "N", cl = false, copula = false, env = false }: ScanOptions = {}
+  {
+    noGenitive = false,
+    want = "N",
+    cl = false,
+    copula = false,
+    env = false,
+    participleObject = false,
+  }: ScanOptions = {}
 ): Np {
   const at = (k: number): U => (k >= 0 && k < span.length ? span[k] : false);
   const inCl = (x: U): boolean => !!x && (cl === false || u(x, "cl") === cl);
@@ -2973,6 +2997,21 @@ export function scanNp(
         state = "pcomp";
         continue;
       }
+      // an articular participle heading the phrase takes its object along: οἱ
+      // ζητοῦντες τὴν ψυχήν μου, οἱ κατοικοῦντες Χανάαν (round 5, R5.1)
+      if (
+        participleObject &&
+        !lemmaIn(head, lemma(participleObject) as string) &&
+        p === head &&
+        arth &&
+        isParticiple(head) &&
+        caseOf(head) === want &&
+        tagField(tp(head), "voice") !== "P" &&
+        isPcompWord(x)
+      ) {
+        state = "pobj";
+        continue;
+      }
       // a substantival participle's complements: τῶν εἰσπορευομένων εἰς τὴν πόλιν
       if (isParticiple(p) && is(x, "PREP") && at(k - 2) && is(at(k - 2), "T")) {
         state = "pcomp";
@@ -3087,6 +3126,20 @@ export function scanNp(
         state = is(x, "T", "A", "D") ? "attr-obj" : "post";
         k++;
       } else state = "post";
+      continue;
+    }
+    // pobj: an articular participle's object, one oblique phrase with its
+    // genitives and possessives (no prepositional phrase: that is the verb's)
+    if (state === "pobj") {
+      if (
+        inCl(x) &&
+        (isPcompWord(x) ||
+          (caseOf(x) === "G" && (isNominal(x) || T(u(x, "phrase"))) && !is(x, "R")))
+      ) {
+        k++;
+        continue;
+      }
+      state = "post";
       continue;
     }
     // pcomp: a participle's complements: prepositional phrases and oblique
@@ -3848,7 +3901,46 @@ export function markClauses(units: Unit[]): Unit[] {
     if (opens) cl++;
     acc.push(uPlus(x, { cl }));
   }
-  return acc;
+  return mergeComparisons(acc);
+}
+
+/** The comparison particles: ὡς πῦρ "as fire". */
+export const COMPARISONS = ["ὡς", "ὡσεί", "ὥσπερ"];
+
+/**
+ * A verbless ὡς/ὡσεί/ὥσπερ comparison right after a finite verb (no
+ * punctuation between) is no clause of its own: it stays in the verb's, so
+ * the subject after it can move (ἐκκαυθήσεται ὡς πῦρ ὁ ζῆλός σου "your zeal
+ * will be kindled as fire"; round 5, R5.3).
+ */
+function mergeComparisons(us: readonly Unit[]): Unit[] {
+  // each comparison's stretch: from ὡς to its clause's first punctuation
+  const stretch = (i: number): number[] => {
+    const out: number[] = [];
+    for (let k = i; k < us.length && u(us[k], "cl") === u(us[i], "cl"); k++) {
+      out.push(k);
+      if (!noPost(us[k])) break;
+    }
+    return out;
+  };
+  const moved = us.flatMap((x, i) => {
+    if (!(
+      i > 0 &&
+      lemmaIn(x, ...COMPARISONS) &&
+      u(x, "cl") !== u(us[i - 1], "cl") &&
+      isFinite(us[i - 1]) &&
+      noPost(us[i - 1]) &&
+      !T(u(x, "speech"))
+    ))
+      return [];
+    const ks = stretch(i);
+    return ks.some((k) => isFinite(us[k])) ? [] : ks.map((k) => [k, u(us[i - 1], "cl")] as const);
+  });
+  if (moved.length === 0) return [...us];
+  const to = new Map(moved);
+  return us.map((y, k) =>
+    to.has(k) ? uPlus(y, { cl: to.get(k) as number, comparison: lemmaIn(y, ...COMPARISONS) }) : y
+  );
 }
 
 /**

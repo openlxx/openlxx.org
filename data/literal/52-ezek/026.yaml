@@ -510,8 +510,8 @@
   status: draft
   literal:
     - ["Loss", 1]
-    - ["you", 2]
-    - ["I will give,", 3]
+    - ["I will give", 3]
+    - ["you,", 2]
     - ["and", 4]
     - ["you will not exist", 5, [6, exist, "ὑπάρχω"]]
     - ["further", 7]

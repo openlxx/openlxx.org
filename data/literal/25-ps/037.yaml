@@ -85,10 +85,10 @@
 - verse: 6
   status: draft
   literal:
-    - ["They were growing foul", [1, grow-foul, "προσόζω"]]
-    - ["and", 2]
-    - ["my", 6]
+    - ["My", 6]
     - ["stripes", [4, absorbed], [5, stripe, "μώλωψ"]]
+    - ["were growing foul", [1, grow-foul, "προσόζω"]]
+    - ["and", 2]
     - ["rotted", [3, rot, "σήπω"]]
     - ["from", 7]
     - ["face", 8]
@@ -197,9 +197,9 @@
   literal:
     - ["and", 1]
     - ["the [ones] seeking", 3, 4]
-    - ["forced out", [2, force-out, "ἐκβιάζω"]]
     - ["my", 7]
-    - ["soul,", [5, absorbed], 6]
+    - ["soul", [5, absorbed], 6]
+    - ["forced out,", [2, force-out, "ἐκβιάζω"]]
     - ["and", 8]
     - ["the [ones] seeking", 9, 10]
     - ["the bad", 11, 12]
@@ -323,8 +323,8 @@
     - ["me,", 9]
     - ["and", 10]
     - ["the [ones] hating", 12, 13]
-    - ["were multiplied", [11, multiply, "πληθύνω"]]
     - ["me", 14]
+    - ["were multiplied", [11, multiply, "πληθύνω"]]
     - ["unjustly;", 15]
 
 - verse: 21

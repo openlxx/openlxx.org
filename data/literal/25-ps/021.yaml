@@ -474,11 +474,11 @@
 - verse: 30
   status: draft
   literal:
-    - ["They ate", 1]
-    - ["and", 2]
-    - ["all", 4]
+    - ["All", 4]
     - ["the fat", 5, [6, fat, "πίων"]]
     - ["of the earth", 7, 8]
+    - ["ate", 1]
+    - ["and", 2]
     - ["worshiped,", 3]
     - ["in sight of", 9]
     - ["him/it", 10]
@@ -490,8 +490,8 @@
     - ["and", 18]
     - ["my", 21]
     - ["soul", [19, absorbed], 20]
-    - ["to him", 22]
-    - ["lives.", 23]
+    - ["lives", 23]
+    - ["to him.", 22]
 
 - verse: 31
   status: draft
