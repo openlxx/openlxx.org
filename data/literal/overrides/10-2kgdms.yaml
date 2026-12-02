@@ -3,9 +3,6 @@
 # - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
 #   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
 # Coordinator
-- word: "2kgdms.8.12#27"
-  english: "king"
-  why: "υἱοῦ Ῥαὰβ βασιλέως Σουβά: βασιλέως stands in apposition to the indeclinable name before it, as 8:3, not as a further genitive (Ῥαάβ's sense here is not called name, #197)."
 
 # 2 Kingdoms 11-12
 - word: "2kgdms.11.3#12"
@@ -108,9 +105,6 @@
 - word: "2kgdms.11.16#21"
   after: "[were]"
   why: "ὅτι ἄνδρες δυνάμεως ἐκεῖ: a verbless clause."
-- word: "2kgdms.11.18#8"
-  english: "Dauid"
-  why: "τῷ βασιλεῖ Δαυείδ: David is the king, in apposition; the rules made him the king's genitive (rule fault: βασιλεύς + name)."
 - word: "2kgdms.11.19#4"
   sense: messenger
   why: "Joab's human messenger."
@@ -642,9 +636,6 @@
 - word: "2kgdms.9.13#6"
   sense: because
   why: "ὅτι gives the reason he lived in Jerusalem."
-- word: "2kgdms.10.2#8"
-  english: "son"
-  why: "μετὰ Ἁννὼν υἱοῦ Ναάς: υἱοῦ is in apposition to Hanun, in the genitive after μετά; \"Hanun of son of Nahash\" would make another man."
 - word: "2kgdms.10.3#10"
   sense: master
   why: "τὸν κύριον αὐτῶν: Hanun, the princes' human lord."
@@ -876,20 +867,12 @@
 - word: "2kgdms.6.3#20"
   sense: uzzah
   why: "Ὀζά son of Amminadab: Uzzah."
-- word: "2kgdms.6.7#4"
-  sense: unrendered
-  english: "to"
-  why: "τῷ Ὀζά: the article before a name is unrendered; the uzzah sense is not the lemma's name sense, so the rule gave \"the Uzzah\"."
 - word: "2kgdms.6.7#5"
   sense: uzzah
   why: "Ὀζά son of Amminadab: Uzzah."
 - word: "2kgdms.6.7#13"
   subject: "he/she/it"
   why: "ἀπέθανεν after God struck him: with no pronoun \"and died\" continues God as the subject."
-- word: "2kgdms.6.8#10"
-  sense: unrendered
-  english: ""
-  why: "ἐν τῷ Ὀζά: the article before a name is unrendered; the uzzah sense is not the lemma's name sense, so the rule gave \"the Uzzah\"."
 - word: "2kgdms.6.8#11"
   sense: uzzah
   why: "Ὀζά son of Amminadab: Uzzah."
@@ -911,9 +894,6 @@
 - word: "2kgdms.6.13#11"
   after: "[was]"
   why: "καὶ θύμα μόσχος, καὶ ἄρνα: a verbless clause."
-- word: "2kgdms.6.16#22"
-  english: "Dauid"
-  why: "τὸν βασιλέα Δαυείδ: King David in apposition, not \"the king of David\" (rule fault: a name after an articular title noun is read as its genitive)."
 - word: "2kgdms.6.16#34"
   english: "of herself"
   why: "ἐν τῇ καρδίᾳ ἑαυτῆς: the feminine reflexive is Michal's, the subject; the nearest feminine noun καρδία gave \"itself\"."
@@ -1106,9 +1086,6 @@
 - word: "2kgdms.7.16#17"
   english: "his/its"
   why: "ὁ θρόνος αὐτοῦ: open form; \"its\" by the nearest thing (kingdom) is not the referent."
-- word: "2kgdms.7.18#5"
-  english: "Dauid"
-  why: "ὁ βασιλεὺς Δαυείδ: the name is in apposition, \"the king David\", not \"the king of David\" (rule fault: an indeclinable name after an articular title)."
 - word: "2kgdms.7.18#19"
   after: "[is]"
   why: "καὶ τίς ὁ οἶκός μου is verbless: \"who my house\" does not read."
@@ -1125,15 +1102,9 @@
 - word: "2kgdms.8.6#27"
   english: "which"
   why: "ἐν πᾶσιν οἷς ἐπορεύετο: \"in all which\" (the things), not \"whom\" from David nearest."
-- word: "2kgdms.8.8#8"
-  english: "Dauid"
-  why: "ὁ βασιλεὺς Δαυείδ: apposition, \"the king David\", not \"of David\" (rule fault)."
 - word: "2kgdms.8.8#12"
   english: "cities"
   why: "τῶν ἐκλεκτῶν πόλεων: one phrase, \"the choice cities\"; the adjective was read as a noun with its own genitive."
-- word: "2kgdms.8.10#10"
-  english: "Dauid"
-  why: "πρὸς βασιλέα Δαυείδ: apposition, \"to king David\", not \"of David\" (rule fault)."
 - word: "2kgdms.8.10#17"
   tag: "V-AAN"
   why: "εὐλογῆσαι joined by καί to ἐρωτῆσαι: the infinitive \"to bless\", not the optative (Swete's circumflex marks the infinitive)."
@@ -1247,28 +1218,6 @@
     - ["was gathered", 21]
     - ["to weep", [25, infinitive], [26, weep, "κλαίω"]]
     - ["him.", 27]
-- verse: "2kgdms.4.1"
-  why: "Καὶ ἤκουσεν Μεμφιβόσθε υἱὸς Σαούλ: ἀκούω takes a genitive object, so the rule left Σαούλ after the verb as its object (\"Mephibosheth son heard Saul\"), splitting the subject phrase; Σαούλ is the genitive of υἱός."
-  literal:
-    - ["And", 1]
-    - ["Memphibosthe", [3, name, "Μεμφιβόσθε"]]
-    - ["son", 4]
-    - ["of Saoul", 5]
-    - ["heard", 2]
-    - ["that", 6]
-    - ["Abenner", [8, name, "Ἀβεννήρ"]]
-    - ["has died", 7]
-    - ["in", 9]
-    - ["Chebron,", [10, name, "Χεβρών"]]
-    - ["and", 11]
-    - ["his", 15]
-    - ["hands", [13, absorbed], 14]
-    - ["fainted,", [12, faint, "ἐκλύω"]]
-    - ["and", 16]
-    - ["all", 17]
-    - ["the men", 18, 19]
-    - ["of Israel", 20]
-    - ["were weakened.", [21, weaken, "παρίημι"]]
 - verse: "2kgdms.4.4"
   why: "Verbless opening (\"And to Jonathan ... [was] son\"); πεπληγώς, the active perfect used intransitively, \"smitten [in] the feet\" (accusative of respect, as at 9:3), not \"having smitten the feet\"; ἐν τῷ ἐλθεῖν τὴν ἀγγελίαν Σαοὺλ καὶ Ἰωναθάν: the message is the gerund's subject and Saul and Jonathan its genitives, not \"the message of Saul's coming\"; σπεύδειν ... καὶ ἀναχωρεῖν share the article, \"his hastening and retreating\"; καὶ ἔπεσεν after the impersonal ἐγένετο takes its own open pronoun."
   literal:
@@ -1530,20 +1479,6 @@
     - ["to himself", 25]
     - ["one hundred", 26]
     - ["chariots.", [27, chariot, "ἅρμα"]]
-- verse: "2kgdms.8.9"
-  why: "Θούου ὁ βασιλεὺς Ἡμάθ: Hamath is the king's genitive and moves with the subject (\"Toi the king of Hamath heard\"); the rules left it after the verb as its object (\"heard Hamath\")."
-  literal:
-    - ["And", 1]
-    - ["Thouou", [3, name, "Θούου"]]
-    - ["the king", 4, 5]
-    - ["of Hemath", [6, name, "Ἧμαθ"]]
-    - ["heard", 2]
-    - ["that", 7]
-    - ["Dauid", 9]
-    - ["struck", 8]
-    - ["all", 10]
-    - ["the power", 11, 12]
-    - ["of Hadraazar,", [13, name, "Ἁδραάζαρ"]]
 - word: "2kgdms.2.5#4"
   sense: messenger
   why: "ἀγγέλους sent by David to the men of Jabesh: human messengers."
@@ -1890,9 +1825,6 @@
 - word: "2kgdms.21.6#17"
   after: "[ones]"
   why: "ἐκλεκτοὺς Κυρίου: the adjective stands for the men, \"choice [ones] of [the] Lord\"; \"Saul choice of Lord\" does not read."
-- word: "2kgdms.21.7#27"
-  english: "son"
-  why: "ἀνὰ μέσον Ἰωναθὰν υἱοῦ Σαούλ: υἱοῦ is in apposition to Jonathan, \"Jonathan son of Saul\"; \"Jonathan of son of Saul\" made him Saul's grandson (rule fault: an apposition to a name after ἀνὰ μέσον took the genitive helper)."
 - word: "2kgdms.21.8#34"
   tag: "N-DSM"
   why: "τῷ Μωουλαθεί: the clan name with its article, \"the Meholathite\", in apposition to Barzillai; read as indeclinable it was \"to Meholathite\", another person."
@@ -2056,9 +1988,6 @@
 - word: "2kgdms.16.5#5"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Δαυείδ: the name in apposition to the subject, not its genitive (\"the king of David\"), as 13:37."
-- word: "2kgdms.16.6#13"
-  english: "Dauid"
-  why: "τοῦ βασιλέως Δαυείδ: David is the king, in apposition (as 11:18), not \"the king of David\"."
 - word: "2kgdms.16.6#25"
   english: "him/it"
   why: "ἐκ δεξιῶν αὐτοῦ: on the king's right (καὶ ἐξ εὐωνύμων τοῦ βασιλέως); the nearest noun made it \"of it\"; open form."
@@ -2521,9 +2450,6 @@
 - word: "2kgdms.19.13#11"
   after: "[are]"
   why: "Οὐχὶ ὀστοῦν μου καὶ σάρξ μου σύ; a verbless clause."
-- word: "2kgdms.19.16#20"
-  english: "Dauid"
-  why: "τοῦ βασιλέως Δαυείδ: David is the king, in apposition (as 16:6)."
 - word: "2kgdms.19.17#7"
   tag: "N-GSM"
   why: "χίλιοι οἱ ἄνδρες μετ’ αὐτοῦ Βενιαμείν: a thousand men of Benjamin, the genitive of the tribe."
@@ -2771,9 +2697,6 @@
 - word: "2kgdms.20.21#2"
   after: "[is]"
   why: "οὐχ οὗτος ὁ λόγος: a verbless clause."
-- word: "2kgdms.20.21#23"
-  english: "Dauid"
-  why: "τὸν βασιλέα Δαυείδ: apposition, as 16:6."
 - word: "2kgdms.20.22#18"
   english: "her/its"
   why: "ἐν τῇ σοφίᾳ αὐτῆς: the woman's wisdom (she speaks); the nearest noun (πόλιν) made it \"its\"; open form."

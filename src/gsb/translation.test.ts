@@ -667,6 +667,28 @@ describe("checkNames", () => {
     );
   });
 
+  it("keeps a name's marks on names and a title's on common nouns", () => {
+    const sense = (lemma: string, gloss: string, marks: object) => ({
+      lemma,
+      senses: [{ sense: "name", gloss: [gloss], why: "", ...marks }],
+    });
+    expect(
+      checkNames(
+        [
+          sense("Ἐσθήρ", "Esther", { female: true }),
+          sense("βασιλεύς", "king", { apposition: "person" }),
+        ],
+        []
+      )
+    ).toEqual([]);
+    expect(checkNames([sense("βασίλισσα", "queen", { female: true })], [])[0]).toMatch(
+      /female marks a name/
+    );
+    expect(checkNames([sense("Σαλωμών", "Salomon", { apposition: "person" })], [])[0]).toMatch(
+      /apposition marks a title/
+    );
+  });
+
   it("skips listed exceptions and reports stale ones", () => {
     const hebrew = entry("Ἑβραῖος", ["Hebraia", "Hebraiai"], "Hebraiai", "woman");
     expect(checkNames([hebrew], [{ lemma: "Ἑβραῖος", sense: "woman" }])).toEqual([]);

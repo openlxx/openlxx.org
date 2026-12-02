@@ -647,7 +647,19 @@ export function checkNames(
   const seen = new Set<string>();
   const problems = entries.flatMap(({ lemma, senses }) =>
     senses.flatMap((s): string[] => {
-      if (!isNameSense(lemma, s)) return [];
+      // a name's marks only on a name, a title's only on a common noun
+      const marks = isNameSense(lemma, s)
+        ? s.apposition !== undefined
+          ? [`lemma ${lemma} sense ${s.sense}: apposition marks a title, not a name; remove it`]
+          : []
+        : (["female", "gentilic"] as const)
+            .filter((k) => s[k] !== undefined)
+            .map(
+              (k) =>
+                `lemma ${lemma} sense ${s.sense}: ${k} marks a name (a capitalized lemma and gloss); remove it`
+            );
+      if (!isNameSense(lemma, s)) return marks;
+      if (marks.length > 0) return marks;
       const key = `${lemma}\t${s.sense}`;
       if (listed.has(key)) {
         seen.add(key);

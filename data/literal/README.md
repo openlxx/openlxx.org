@@ -248,12 +248,14 @@ Consecutive lemmas rendered as one segment (ἀνὰ μέσον, ἐν μέσῳ
 | `voice: active` | render passive forms as active (ὁράω appear, κρύπτω hide) |
 | `voice: middle` | render as active only the passive forms that are also middle forms (present, imperfect, perfect, pluperfect: ἐπικαλεῖσθαι "to call upon"); an aorist or future passive stays passive (ἐπικληθήσεται "will be called upon") |
 | `apposition: true` | on a singular title noun: an indeclinable name right after it is in apposition, in its case, not its genitive (ἡγεμὼν Θαιμάν "chief Teman"; a plural title still takes the genitive, οἱ ἡγεμόνες Ἐλιφάς "the chiefs of Eliphaz"). Only where the title never takes a genitive name (not κύριος: ὁ κύριος Ἰωσήφ is "Joseph's lord") |
+| `apposition: person` | on a singular title that also takes a land's or people's name as its genitive (βασιλεύς, βασίλισσα, προφήτης): only a name marked `person: true`, not plural, and of the title's gender (`female: true` for a feminine title) is in apposition (ὁ βασιλεὺς Σαλωμών "the king Salomon", τοῦ βασιλέως Δαυείδ "of the king Dauid", βασίλισσα Ἐσθήρ "queen Esther"); any other name stays the genitive (ὁ βασιλεὺς Ἰσραήλ "the king of Israel"), or the dative a verb of saying wants (εἶπεν ὁ βασιλεὺς Ἐσθήρ "the king said to Esther") |
 | `intransitive: true` | a neuter noun after the active verb may be its subject; an accusative right after its articular infinitive is the infinitive's subject (ἐν τῷ κινῆσαι αὐτούς "in their moving") |
 | `genitive: "over"`, `dative: "on"` | the English a genitive/dative takes: on a verb or adjective, for its object (ἄρχω `over`, ἀκούω `""`); on a noun, for itself (ἡμέρα `on`). A verb's `dative: "to"` also says it takes a recipient: a name right after a nominative in its stretch, with no dative there yet, is that dative (Ὤφθη ὁ θεὸς Ἰακώβ "God appeared to Jacob", ὁράω appear) |
 | `with-preposition: ["εἰς", "for"]` | after this preposition the noun takes that sense of it (εἰς σημεῖα "for signs") |
 | `object-case: "A"` | on a preposition sense: use it for an object in this case (μετά + acc. `after`, πρός + acc. `to`, κατά + gen. `against`) |
 | `subject: "it"` | a true impersonal: "it" for a third singular verb with no subject (γίνομαι: "it came to be"); keep the list short and say why in a comment |
-| `person: true` | the noun names a person: a relative pronoun after it is "who"/"whom" |
+| `person: true` | the noun names a person: a relative pronoun after it is "who"/"whom". On a name sense: the name is one person's and never a land's or a people's (Σαλωμών, Δαυείδ; not Ἰσραήλ, Ἰακώβ, Μωάβ, which also name a people): a title with `apposition: person` takes it in apposition. Set from the Greek (Σαλωμὼν ὁ υἱός σου; a land: ἐν Ἡμάθ), with the evidence at the end of the sense's `why`. Older data set it on many name senses without that check, so its absence says nothing |
+| `female: true` | on a name sense: a woman's name (βασίλισσα Ἐσθήρ): a feminine title takes it in apposition, a masculine one does not. Set from the Greek (a feminine title, article or adjective agreeing), with the evidence in the `why`; so far only where a rule needs it |
 | `gentilic: true` | a name sense naming one of a people (Χαναναῖος "Chananaios"): its article is "the", not left unrendered, and it is not read as a genitive of another name; names are rendered from the Greek (#182), so the English ending no longer tells |
 | `anarthrous: "[the]"` | supplied before the noun without its article (κύριος: "[the] Lord") |
 | `with-adjective: ["καθαρός", "pure"]` | on a noun sense: that adjective agreeing with the noun (before or after it, past an article) takes that sense (χρυσίον: χρυσίῳ καθαρῷ "with pure gold", not "clean") |
@@ -843,6 +845,44 @@ test file's "Round 1" block):
   (twin readings); after the interrogative τί the indicative (Ἵνα τί
   λαλεῖτε "Why do you speak"), and ἵνα τί is no subordinator that calls
   for a subjunctive.
+
+**Added for the names and appositions faults** (#72-#83 round 2; tests in
+the test file's "Round 2" block):
+
+- *A name in any sense:* a capitalized lemma whose sense has a capital
+  gloss is a name whatever the sense is called (Μιχαίας `micaiah`, Σόρ
+  `tyre`): its article is unrendered, "struck Michaias". It counts as a
+  person only in sense `name` or with `person: true` (most other senses
+  are towns: Γάζερ `jazer` "its outskirts"). Gentilics in another sense
+  need `gentilic: true` (Σύρος `syrian`: "Laban the Syros").
+- *Title + name:* see `apposition: person` above. The apposition stays in
+  its title's phrase (ἦν ὁ βασιλεὺς Σαλωμὼν βασιλεύων "the king Salomon was
+  reigning") and shares its helper ("of the king Dauid").
+- *A kin noun's or title's genitive* (υἱός, θυγάτηρ, ἀδελφός, πατήρ, μήτηρ,
+  βασιλεύς, ἄρχων) is its own even when the verb takes a genitive: the
+  subject moves whole, with "of", never the verb's "over" (ἐβασίλευσεν
+  Ἰωαχὰς υἱὸς Εἰού "Ioachas son of Eiou reigned"; Θοοὺ ὁ βασιλεὺς Ἡμάθ
+  ἤκουσεν "Thouou the king of Hemath heard"). Not with a possessive on the
+  noun (ὑπήκουσεν Ἀβραὰμ ὁ πατήρ σου τῆς ἐμῆς φωνῆς), and not for a title
+  standing as "the king" (οὐκ ἤκουσεν ὁ βασιλεὺς τοῦ λαοῦ "the king did not
+  hear the people"). The phrase is one genitive (article, adjectives, a
+  title in apposition: υἱὸς Ἀχὰζ βασιλέως Ἰούδα), not a second one.
+- *An anarthrous υἱός or θυγάτηρ before a name* is in apposition to the
+  name before it, which takes its case and shares its helper (ἐπὶ Ῥαμὼθ υἱοῦ
+  Οὐρεία "upon Rhamoth son of Oureia"); not in a list of names (υἱοῦ Μοολεὶ
+  Μοσεί).
+- *The patronymic:* after a name, the article + τοῦ + a name is "the [one]
+  of" even with a noun after it (Βαλὰκ ὁ τοῦ Σεπφὼρ βασιλεὺς Μωάβ "Balak the
+  [one] of Sepphor king of Moab"; not before a kin noun of its own, τὸν τοῦ
+  Βαραχίου υἱόν), and that article's genitive is always "of" (ἡγούμενος
+  Ἐλιέζερ ὁ τοῦ Ζεχρεί "Eliezer governing the [one] of Zechrei").
+- *A name after ἐγώ or σύ* (nominative) is in apposition: εἶδον ἐγὼ Δανιήλ
+  "I Daniel saw".
+- *A name after a person noun and its possessive* is in apposition and takes
+  no helper of its own (ἐν χειρὶ δούλου σου Μωυσῆ "in hand of your bondman
+  Moyses"); an apposition after a name shares its helper past a reflexive
+  too (Ἀβιεσδρὶ τῷ ἑαυτοῦ ἀρχιευνούχῳ "to Abiesdri the chief eunuch of
+  himself").
 
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and

@@ -35,6 +35,7 @@ import {
   isCaselessName,
   isCapital,
   isFinite,
+  isAppositionTitle,
   isGentilic,
   isHumanLord,
   isInfinitive,
@@ -824,9 +825,23 @@ function collapsePhrases(env: Env, units: Unit[]): Unit[] {
 
 /**
  * `apposition-case`: the case of article T + person noun N (not a name) in
- * apposition after a name, or false.
+ * apposition after a name, or false. An anarthrous kin noun T before a name
+ * N is one too (ἐπὶ Ῥαμὼθ υἱοῦ Οὐρεία "upon Rhamoth son of Oureia"), with
+ * KIN (not after another name: a list, υἱοῦ Μοολεὶ Μοσεὶ υἱοῦ Μερραρεί).
  */
-function appositionCase(env: Env, t: U, n: U): string | F {
+function appositionCase(env: Env, t: U, n: U, kin = true): string | F {
+  if (
+    kin &&
+    t &&
+    n &&
+    is(t, "N") &&
+    lemmaIn(t, "υἱός", "θυγάτηρ") &&
+    numOf(t) === "S" &&
+    caseOf(t) !== false &&
+    noPost(t) &&
+    isNameLike(env, n)
+  )
+    return caseOf(t);
   return t &&
     n &&
     is(t, "T") &&
@@ -1045,9 +1060,25 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
         isNameLike(env, p) ||
         (isFinite(p) && ["1", "2"].includes(tagField(tp(p), "person") as string))) &&
       noPost(x) &&
-      (c = appositionCase(env, at(i + 1), at(i + 2))) !== false
+      (c = appositionCase(
+        env,
+        at(i + 1),
+        at(i + 2),
+        !(isCaselessName(p) || isNameLike(env, p))
+      )) !== false
     ) {
       v[i] = withCase(x, c);
+    } else if (
+      // εἶδον ἐγὼ Δανιήλ "I Daniel saw": a name right after a nominative
+      // first or second person pronoun is in apposition to it
+      is(x, "N") &&
+      is(p, "P") &&
+      caseOf(p) === "N" &&
+      ["1", "2"].includes(tagField(tp(p), "person") as string) &&
+      noPost(p) &&
+      isNameLike(env, x)
+    ) {
+      v[i] = withCase(x, "N");
     } else if (is(p, "PREP") && (c = prepCase(lemma(p))) !== false) {
       v[i] = withCase(x, c);
     } else if (
@@ -1064,7 +1095,7 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       v[i] = uPlus(x, { "prep-obj": true });
     } else if (
       // a name right after a noun is its genitive (τῷ οἴκῳ Ἰακώβ), except
-      // after a title with (apposition) and after a nominative where the
+      // after a title with (apposition) (ὁ βασιλεὺς Σαλωμών) and after a nominative where the
       // verb takes a recipient and has none
       is(x, "N") &&
       is(p, "N") &&
@@ -1075,7 +1106,7 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
     ) {
       v[i] = withCase(
         x,
-        field(unitSense(env, p), "apposition") !== false && caseOf(p) !== false && numOf(p) === "S"
+        isAppositionTitle(env, p, x)
           ? (caseOf(p) as string)
           : caseOf(p) === "N" && isOpenDative(env, v, i)
             ? "D"
@@ -1751,6 +1782,21 @@ function articleRole(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) 
   // τῆς ἐμῆς φωνῆς "my voice": the possessive adjective takes the article's place
   if (nx && typeof u(nx, "tag") === "string" && (u(nx, "tag") as string).startsWith("S-"))
     return "absorbed";
+  // Βαλὰκ ὁ τοῦ Σεπφὼρ βασιλεὺς Μωάβ "Balak the [one] of Sepphor king of
+  // Moab": after a name, the article + τοῦ + a name is the patronymic, even
+  // with a noun after it (but ὁ τοῦ Ἰεσσαὶ υἱός "the son of Iessai")
+  if (
+    p &&
+    isNameLike(env, p) &&
+    noPost(p) &&
+    (caseOf(p) === false || agree(p, x)) &&
+    is(nx, "T") &&
+    caseOf(nx) === "G" &&
+    isNameLike(env, at(i + 2)) &&
+    !(is(at(i + 3), "N") && agree(x, at(i + 3)) && lemmaIn(at(i + 3), ...KIN_NOUNS))
+  ) {
+    return "the-one";
+  }
   // τὰ αὐτοῦ, πάντων τῶν αὐτοῦ: "the [things] of him"
   if (
     nx &&
@@ -1827,6 +1873,39 @@ export function isNpStart(x: U, p: U): boolean {
   if (is(x, "A", "D")) return !(is(p, "T", "A", "N", "D") && agree(p, x));
   if (isParticiple(x)) return !(is(p, "T", "N") && agree(p, x));
   return true;
+}
+
+/**
+ * Kin nouns and titles: a genitive right after one is always its own, even
+ * when the verb takes a genitive (ἐβασίλευσεν Ἰωαχὰς υἱὸς Εἰού "Ioachas son
+ * of Eiou reigned"; ἤκουσεν ... οἱ ἄρχοντες τῆς δυνάμεως).
+ */
+const KIN_NOUNS = ["υἱός", "θυγάτηρ", "ἀδελφός", "πατήρ", "μήτηρ"];
+const TITLE_NOUNS = ["βασιλεύς", "ἄρχων"];
+
+/**
+ * `owns-genitive?`: the genitive right after the noun P is P's own: P is a
+ * kin noun or title, with no possessive filling its genitive (ὁ πατήρ σου
+ * τῆς ἐμῆς φωνῆς), and a title not as "the king" opening its phrase (οὐκ
+ * ἤκουσεν ὁ βασιλεὺς τοῦ λαοῦ; but Θοοὺ ὁ βασιλεὺς Ἡμάθ). BEFORE are the
+ * words of P's phrase before it, in order.
+ */
+function ownsGenitive(p: U, before: readonly U[]): boolean {
+  return (
+    !!p &&
+    is(p, "N") &&
+    noPost(p) &&
+    lemmaIn(p, ...KIN_NOUNS, ...TITLE_NOUNS) &&
+    !(
+      lemmaIn(p, ...TITLE_NOUNS) &&
+      numOf(p) === "S" &&
+      (() => {
+        const t = before.map((y) => is(y, "T")).lastIndexOf(true);
+        return t >= 0 && !(t > 0 && is(before[t - 1], "N"));
+      })()
+    ) &&
+    !before.some((y) => u(y, "role") === "possessive")
+  );
 }
 
 /**
@@ -1951,6 +2030,40 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
     ) {
       [h, sticky] = ["", false];
     } else if (
+      // τοῦ βασιλέως Δαυείδ "of the king Dauid": a name in apposition to
+      // the title before it shares the title's helper
+      p &&
+      is(x, "N") &&
+      is(p, "N") &&
+      caseOf(p) === c &&
+      noPost(p) &&
+      isNameLike(env, x) &&
+      isAppositionTitle(env, p, x)
+    ) {
+      [h, sticky] = ["", false];
+    } else if (
+      // ἐν χειρὶ δούλου σου Μωυσῆ "in hand of your bondman Moyses": a name
+      // after a person noun and its possessive is in apposition to it
+      p &&
+      u(p, "role") === "possessive" &&
+      noPost(p) &&
+      isNameLike(env, x) &&
+      !lemmaIn(x, "θεός") &&
+      (() => {
+        const noun = prev[pIdx + 1];
+        return (
+          !!noun &&
+          is(noun, "N") &&
+          caseOf(noun) === c &&
+          numOf(noun) === "S" &&
+          noPost(noun) &&
+          !isNameLike(env, noun) &&
+          isPersonNoun(env, noun)
+        );
+      })()
+    ) {
+      [h, sticky] = ["", false];
+    } else if (
       // ἤκουσα αὐτῶν λεγόντων "I heard them saying"
       p &&
       isParticiple(x) &&
@@ -1968,8 +2081,9 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       caseOf(p) === c &&
       (() => {
         const rest = us.slice(1);
+        // (past an adjective or a reflexive: τῷ ἑαυτοῦ ἀρχιευνούχῳ)
         const noun = is(x, "T")
-          ? rest.slice(0, Math.min(2, rest.length)).find((y) => !is(y, "T", "A"))
+          ? rest.slice(0, Math.min(2, rest.length)).find((y) => !is(y, "T", "A", "F"))
           : x;
         return (
           noun &&
@@ -1997,6 +2111,35 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       (is(x, "P", "D") || (is(x, "N") && isPersonNoun(env, x) && isNpStart(x, p)))
     ) {
       [h, sticky] = ["than", false];
+    } else if (
+      // Ἐλιέζερ ὁ τοῦ Ζεχρεί "Eliezer the [one] of Zechrei": the genitive
+      // of an article standing for a person is "of", whatever the verb takes
+      c === "G" &&
+      p &&
+      is(p, "T") &&
+      u(p, "role") === "the-one" &&
+      caseOf(p) !== c &&
+      noPost(p)
+    ) {
+      [h, sticky] = ["of", false];
+    } else if (
+      // ἐβασίλευσεν Ἰωαχὰς υἱὸς Εἰού "Ioachas son of Eiou reigned": a
+      // genitive right after a kin noun is the noun's, not the verb's
+      govField !== false &&
+      c === "G" &&
+      p &&
+      caseOf(p) !== c &&
+      ownsGenitive(
+        p,
+        (() => {
+          // p's phrase: the article, possessive or name just before it
+          const b = prev.slice(pIdx + 1, pIdx + 4);
+          const t = b.findIndex((y) => is(y, "T"));
+          return (t === -1 ? b.slice(0, 1) : b.slice(0, t + 2)).reverse();
+        })()
+      )
+    ) {
+      [h, sticky] = ["of", false];
     } else if (govField !== false) {
       [h, sticky] = [govField as string, true];
     } else if (own !== false) {
@@ -2470,6 +2613,9 @@ export function scanNp(
   let head: Unit | F = false;
   let starts = [j];
   let arth = false;
+  // inside a genitive right after a kin noun (υἱὸς τοῦ Βεώρ), which stays
+  // in the phrase even when the verb takes a genitive
+  let kinGen = false;
   for (;;) {
     const x = at(k);
     const p = at(k - 1);
@@ -2582,8 +2728,21 @@ export function scanNp(
       }
       // a genitive belongs to the phrase, unless the verb takes a genitive
       // object (NO-GENITIVE) nor after a name with εἰμί
+      // (one genitive phrase: its article and adjectives, or a title in
+      // apposition, Ἀχὰζ βασιλέως Ἰούδα; not a possessive, not a second
+      // genitive, οἱ υἱοὶ Ἰσραὴλ Κυρίου)
+      if (u(x, "role") === "possessive") kinGen = false;
+      else if (
+        caseOf(x) === "G" &&
+        p &&
+        noPost(p) &&
+        (ownsGenitive(p, span.slice(Math.max(j, k - 3), k - 1)) ||
+          (kinGen && (is(p, "T", "A") || (is(x, "N") && lemmaIn(x, ...KIN_NOUNS, ...TITLE_NOUNS)))))
+      ) {
+        kinGen = true;
+      } else kinGen = false;
       if (
-        !noGenitive &&
+        (!noGenitive || kinGen) &&
         !(copula && head && T(tagField(tp(head), "indeclinable"))) &&
         // (a pronoun has no genitive; but a later member's noun has)
         !(() => {
@@ -2660,6 +2819,19 @@ export function scanNp(
         inCl(nx) &&
         caseOf(nx) === "G" &&
         is(nx, "T", "N", "A")
+      ) {
+        k++;
+        continue;
+      }
+      // a name in apposition right after its title stays in the title's
+      // phrase: ἦν ὁ βασιλεὺς Σαλωμὼν βασιλεύων "the king Salomon was reigning"
+      if (
+        env &&
+        p === head &&
+        is(x, "N") &&
+        caseOf(x) === want &&
+        isNameLike(env, x) &&
+        isAppositionTitle(env, head, x)
       ) {
         k++;
         continue;

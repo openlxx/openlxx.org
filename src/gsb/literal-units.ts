@@ -15,7 +15,7 @@
 import { isCharAlphabetic, isCharLowerCase, isCharUpperCase } from "./guile.js";
 import { isAllCaps } from "./core.js";
 import { type F, type Tag, tagField } from "./literal-english.js";
-import { type Env, gloss1, type Sense, senseOf } from "./literal-data.js";
+import { type Env, field, gloss1, type Sense, senseOf } from "./literal-data.js";
 
 /**
  * A ref of a unit: (n sense lemma), the Greek word it renders with the sense
@@ -246,6 +246,19 @@ export function setSense(x: Unit, name: string): Unit {
   return uPlus(x, { sense: name, refs: [{ ...r0, sense: name }, ...refs.slice(1)] });
 }
 
+/**
+ * `proper-name-sense?`: a name's sense: a capitalized lemma with a capital
+ * gloss, whatever the sense is called (Σαλωμών in sense shallum, #75).
+ */
+function isProperNameSense(x: U, s: Sense | F): boolean {
+  const l = lemma(x);
+  return (
+    s !== false &&
+    (s.sense === "name" || (typeof l === "string" && isCharUpperCase(Array.from(l)[0] ?? ""))) &&
+    Array.from(gloss1(s)).some(isCharUpperCase)
+  );
+}
+
 /** `name-like?`: a singular noun whose sense is a name (or θεός) with a capital gloss. */
 export function isNameLike(env: Env, x: U): boolean {
   if (!is(x, "N")) return false;
@@ -254,12 +267,16 @@ export function isNameLike(env: Env, x: U): boolean {
   const s = unitSense(env, x);
   return (
     s !== false &&
-    (s.sense === "name" || lemma(x) === "θεός") &&
-    Array.from(gloss1(s)).some(isCharUpperCase)
+    (isProperNameSense(x, s) ||
+      (lemma(x) === "θεός" && Array.from(gloss1(s)).some(isCharUpperCase)))
   );
 }
 
-/** `person-noun?`: a sense with (person), a proper name (capital gloss), or θεός. */
+/**
+ * `person-noun?`: a sense with (person), a name in sense `name` (capital
+ * gloss), or θεός. A name in another sense is a person only with (person):
+ * those senses are mostly towns (Αἰλώμ elath, Γάζερ jazer).
+ */
 export function isPersonNoun(env: Env, y: U): boolean {
   const s = unitSense(env, y);
   return (
@@ -267,6 +284,28 @@ export function isPersonNoun(env: Env, y: U): boolean {
     (s.person === true ||
       (s.sense === "name" && Array.from(gloss1(s)).some(isCharUpperCase)) ||
       lemmaIn(y, "θεός"))
+  );
+}
+
+/**
+ * `apposition-title?`: a name X right after the singular title P is in
+ * apposition to it, in its case. A title with (apposition true) takes any
+ * name (ἡγεμὼν Θαιμάν "chief Thaiman"); one with (apposition person) only a
+ * name marked (person), not plural, and of the title's gender, (female) for
+ * a feminine title (ὁ βασιλεὺς Σαλωμών "the king Salomon", ἡ βασίλισσα
+ * Ἐσθήρ; but ὁ βασιλεὺς Ἰσραήλ "the king of Israel", and εἶπεν ὁ βασιλεὺς
+ * Ἐσθήρ "the king said to Esther").
+ */
+export function isAppositionTitle(env: Env, p: U, x: U): boolean {
+  const f = field(unitSense(env, p), "apposition");
+  if (f === false || caseOf(p) === false || numOf(p) !== "S") return false;
+  if (f === true) return true;
+  const s = unitSense(env, x);
+  return (
+    s !== false &&
+    s.person === true &&
+    !isPluralName(env, x) &&
+    (genOf(p) === "F") === (s.female === true)
   );
 }
 

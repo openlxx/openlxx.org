@@ -16,12 +16,12 @@
     - ["to king", 8]
     - ["of Israel", 9]
     - ["and", 10]
-    - ["reigned", 11]
     - ["Amesseias", [12, name, "Ἀμεσσείας"]]
     - ["son", 13]
     - ["of Ioas", [14, name, "Ἰωάς"]]
     - ["king", 15]
-    - ["of Ioudas.", 16]
+    - ["of Ioudas", 16]
+    - ["reigned.", 11]
 
 - verse: 2
   status: draft
@@ -518,7 +518,7 @@
     - ["in place of", 17]
     - ["his", 20]
     - ["father", [18, absorbed], 19]
-    - ["of Amesseias.", [21, name, "Ἀμεσσείας"]]
+    - ["Amesseias.", [21, name, "Ἀμεσσείας"]]
 
 - verse: 22
   status: draft
@@ -548,10 +548,10 @@
     - ["of Ioas", [7, name, "Ἰωάς"]]
     - ["to king", 8]
     - ["of Ioudas", 9]
-    - ["reigned", 10]
     - ["Ieroboam", [11, name, "Ἰεροβοάμ"]]
     - ["son", 12]
     - ["of Ioas", [13, name, "Ἰωάς"]]
+    - ["reigned", 10]
     - ["upon", 14]
     - ["Israel", 15]
     - ["in", 16]
@@ -605,7 +605,7 @@
     - ["hand", 23]
     - ["of his", 25]
     - ["bondman", [24, bondman, "δοῦλος"]]
-    - ["of Ionas", 26]
+    - ["Ionas", 26]
     - ["son", 27]
     - ["of Amathei", [28, name, "Ἀμαθεί"]]
     - ["the prophet", 29, 30]
@@ -706,10 +706,10 @@
     - ["kings", 9]
     - ["of Israel,", 10]
     - ["and", 11]
-    - ["reigned", 12]
     - ["Azarias", [13, name, "Ἀζαρίας"]]
     - ["son", 14]
     - ["of Amesseias", [15, name, "Ἀμεσσείας"]]
+    - ["reigned", 12]
     - ["in place of", 16]
     - ["his", 19]
     - ["father.", [17, absorbed], 18]

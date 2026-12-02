@@ -259,7 +259,7 @@
     - ["of Gamarias", [15, name, "Γαμαρίας"]]
     - ["son", 16]
     - ["of Saphan", [17, shaphan, "Σαφάν"]]
-    - ["of the scribe,", 18, [19, scribe, "γραμματεύς"]]
+    - ["the scribe,", 18, [19, scribe, "γραμματεύς"]]
     - ["in", 20]
     - ["the court", 21, 22]
     - ["over", [23, attributive], 24]
@@ -279,12 +279,12 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["heard", 2]
     - ["Michaias", [3, micaiah, "Μιχαίας"]]
     - ["son", 4]
     - ["of Gamarias", [5, name, "Γαμαρίας"]]
     - ["son", 6]
     - ["of Saphan", [7, shaphan, "Σαφάν"]]
+    - ["heard", 2]
     - ["the entire", 9, 8]
     - ["words", 10]
     - ["of [the] Lord", 11]

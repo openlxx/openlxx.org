@@ -672,8 +672,9 @@
 - lemma: "Σαλωμών"
   senses:
     - sense: name
+      person: true
       gloss: ["Salomon"]
-      why: "Greek Σαλωμών (2 Kingdoms 5:14), transliterated by the #182 scheme: Salomon."
+      why: "Greek Σαλωμών (2 Kingdoms 5:14), transliterated by the #182 scheme: Salomon. A person: Σαλωμὼν ὁ υἱός σου βασιλεύσει (3 Kingdoms 1:30)."
     - sense: shallum
       person: true
       gloss: ["Salomon"]
@@ -890,6 +891,7 @@
 - lemma: "Σαμαρίτης"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Samaritai"
       gloss: ["Samarites", "Samaritai"]
@@ -1139,8 +1141,9 @@
 - lemma: "Σαούλ"
   senses:
     - sense: name
+      person: true
       gloss: ["Saoul"]
-      why: "Greek Σαούλ (Genesis 36:37), transliterated by the #182 scheme: Saoul."
+      why: "Greek Σαούλ (Genesis 36:37), transliterated by the #182 scheme: Saoul. A person: κατακληροῦται Σαοὺλ υἱὸς Κείς (1 Kingdoms 10:21)."
 
 - lemma: "Σαουλεί"
   senses:
@@ -6574,6 +6577,7 @@
 - lemma: "Σύρος"
   senses:
     - sense: syrian
+      gentilic: true
       person: true
       plural: "Syroi"
       gloss: ["Syros", "Syroi"]

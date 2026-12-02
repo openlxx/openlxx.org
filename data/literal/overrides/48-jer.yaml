@@ -567,24 +567,6 @@
     - ["treasures,", [20, absorbed], 21]
     - ["and", 23]
     - ["they will be dispersed", 24]
-- verse: "jer.50.43"
-  why: "ἤκουσεν βασιλεὺς Βαβυλῶνος: the genitive belongs to the subject, \"King of Babylon heard\"; ἀκούω's (genitive \"\") took it as the verb's object, \"King heard Babylon\" (rule fault: a genitive after a moved subject noun read as a genitive-object verb's object)."
-  literal:
-    - ["King", 2]
-    - ["of Babylon", 3]
-    - ["heard", 1]
-    - ["their", 6]
-    - ["hearing,", [4, absorbed], 5]
-    - ["and", 7]
-    - ["his", 11]
-    - ["hands", [9, absorbed], 10]
-    - ["were undone;", [8, undo, "παραλύω"]]
-    - ["affliction", 12]
-    - ["overcame", [13, overcome, "κατακρατέω"]]
-    - ["him,", 14]
-    - ["pangs", [15, pang, "ὠδίν"]]
-    - ["as", 16]
-    - ["of bearing.", [17, bear, "τίκτω"]]
 # Jeremiah 7-9
 - word: "jer.7.4#2"
   tag: "V-2RAM-2P"
@@ -1881,9 +1863,6 @@
 - word: "jer.52.9#2"
   sense: seize
   why: "συνέλαβον τὸν βασιλέα: seized, not \"conceived\" (as 4 Kgdms 25:6)."
-- word: "jer.52.20#21"
-  english: "Salomon"
-  why: "ὁ βασιλεὺς Σαλωμών: the name in apposition, not \"the king of Solomon\" (as 4 Kgdms 25:2)."
 - word: "jer.52.20#26"
   before: "[there]"
   why: "οὐκ ἦν σταθμὸς τοῦ χαλκοῦ: existential (as 4 Kgdms 25:16)."
@@ -3329,10 +3308,6 @@
 - word: "jer.46.2#27"
   tag: "N-GSM"
   why: "ἐν τῷ ἔτει τῷ τετάρτῳ Ἰωακείμ: the year of Jehoiakim, genitive, as jer.36.1#6."
-- word: "jer.46.25#4"
-  sense: unrendered
-  english: ""
-  why: "τὸν Ἀμμών: the article before a name is unrendered; sense amon is not named `name`, so the rule gave \"the Amon\" (ursinia-vff.67 (1))."
 - verse: "jer.46.13"
   why: "τοῦ ἐλθεῖν τὸν βασιλέα Βαβυλῶνος τοῦ κόψαι γῆν Αἰγύπτου: the king is the subject of the gerund, the second τοῦ + infinitive its purpose; the rules gave \"of the king of Babylon of coming cutting to pieces land\" (rule fault ursinia-vff.66 (6)). Written as the gerund rule does it."
   literal:
@@ -3568,29 +3543,6 @@
     - ["utterly consuming", [31, infinitive], [32, utterly-consume, "ἐξαναλίσκω"]]
     - ["them.", 33]
 # Jeremiah 38-41
-- verse: "jer.38.1"
-  why: "Σαφανίας υἱὸς Ναθὰν καὶ ... Σελεμίου after ἤκουσεν: the whole subject list moves, each name with its father; the rules moved only \"Zephaniah son\" and left Ναθάν after the verb as its object (\"Zephaniah son heard Nathan\": wrong actor). Rule fault: an indeclinable father's name after υἱός in a subject after the verb is left behind."
-  literal:
-    - ["And", 1]
-    - ["Saphanias", [3, name, "Σαφανίας"]]
-    - ["son", 4]
-    - ["of Nathan", [5, name, "Ναθάν"]]
-    - ["and", 6]
-    - ["Godolias", [7, name, "Γοδολίας"]]
-    - ["son", 8]
-    - ["of Paschor", [9, name, "Πασχώρ"]]
-    - ["and", 10]
-    - ["Ioachal", [11, name, "Ἰωαχάλ"]]
-    - ["son", 12]
-    - ["of Selemias", [13, name, "Σελεμίας"]]
-    - ["heard", 2]
-    - ["the words", 14, 15]
-    - ["which", 16]
-    - ["Ieremias", [17, name, "Ἰερεμίας"]]
-    - ["was speaking", 18]
-    - ["upon", 19]
-    - ["the people", 20, 21]
-    - ["saying", 22]
 - word: "jer.38.2#4"
   english: "the [one]"
   why: "Ὁ κατοικῶν opens the speech, a substantive participle \"the [one] residing\"; the rules took the article as attributive to Κύριος before it and dropped it (\"Residing ... will die\")."
@@ -3857,9 +3809,6 @@
 - word: "jer.41.9#10"
   english: "whom"
   why: "πάντας οὓς ἐπάταξεν: persons he struck."
-- word: "jer.41.9#20"
-  english: "Asa"
-  why: "ὁ βασιλεὺς Ἀσά: King Asa, the name in apposition to the title, not its genitive (\"the king of Asa\"; rule fault ursinia-vff.66 (1))."
 - verse: "jer.41.11"
   why: "Ἰωανὰν υἱὸς Καρῆε καὶ πάντες οἱ ἡγεμόνες ... οἱ μετ’ αὐτοῦ after ἤκουσεν: the whole subject moves; the rules left Καρῆε after the verb as its object (\"Johanan son heard Kareah\": wrong actor), as 38:1. κακὰ ἃ ἐποίησεν: did."
   literal:
@@ -3947,12 +3896,8 @@
 - word: "jer.35.16#2"
   sense: establish
   why: "ἔστησαν ... τὴν ἐντολήν: transitive, they established (kept) the commandment, as 35:14."
-- word: "jer.35.18#7"
-  subject: ""
-  why: "ἤκουσαν υἱοὶ Ἰωναδὰβ υἱοῦ Ῥηχάβ: moving the subject left Jonadab behind as the object, \"sons heard Jonadab\" (false; ursinia-vff.63 (1)); kept in Greek order with #9."
 - word: "jer.35.18#9"
   tag: "N-GSM"
-  english: "of Ionadab"
   why: "υἱοὶ Ἰωναδάβ: Jonadab is the sons' father (genitive), not the one heard (see #7)."
 - word: "jer.36.1#6"
   tag: "N-GSM"
@@ -3978,15 +3923,9 @@
 - word: "jer.36.3#5"
   english: "of Ioudas"
   why: "ὁ οἶκος Ἰούδα: the house of Judah; kept in Greek order (#2), the name lost its \"of\"."
-- word: "jer.36.11#2"
-  subject: ""
-  why: "ἤκουσεν Μειχαίας υἱὸς Γαμαρείου: moving the subject left the father behind as the object, \"Micaiah son heard Gemariah\" (false; ursinia-vff.63 (1)); kept in Greek order."
 - word: "jer.36.11#3"
   sense: micaiah
   why: "Μειχαίας υἱὸς Γαμαρείου: Micaiah son of Gemariah, another man than Micah of Judges; traditional English Micaiah."
-- word: "jer.36.11#5"
-  english: "of Gamarias"
-  why: "υἱὸς Γαμαρείου: the father, genitive; kept in Greek order (#2) it lost its \"of\"."
 - word: "jer.36.11#7"
   sense: shaphan
   why: "Shaphan the scribe, as 36:10."
@@ -4002,21 +3941,12 @@
 - word: "jer.36.28#16"
   english: "which"
   why: "οὓς refers to τοὺς λόγους, a thing: \"which\"; the articular participle before it gave \"whom\"."
-- word: "jer.36.28#20"
-  english: "Ioakeim"
-  why: "ὁ βασιλεὺς Ἰωακείμ: the name in apposition, \"the king Jehoiakim\", not \"the king of Jehoiakim\" (title + name rule fault, ursinia-vff.66 (1))."
 - word: "jer.36.32#24"
   english: "him/it"
   why: "προσετέθησαν αὐτῷ: the scroll or Jehoiakim; the nearest person gave \"him\": the open form."
 - word: "jer.36.32#26"
   sense: more
   why: "λόγοι πλείονες: the comparative \"more\"; sense many gave \"more many\"."
-- word: "jer.37.1#2"
-  subject: ""
-  why: "ἐβασίλευσεν Σεδεκίας υἱὸς Ἰωσεία: moving the subject left the father's name as the verb's genitive, \"Zedekiah son reigned over Josiah\" (false; ursinia-vff.66 (2)); kept in Greek order with #5, as 4 Kgdms 13:1."
-- word: "jer.37.1#5"
-  english: "of Ioseias"
-  why: "υἱὸς Ἰωσεία: Josiah is the father, not the one reigned over (see #3)."
 - word: "jer.37.1#9"
   sense: make-king
   why: "ὃν ἐβασίλευσεν Ναβουχοδονοσόρ: transitive with the relative as object, \"whom Nebuchadnezzar made king\", as 4 Kgdms 24:17."
@@ -4691,9 +4621,6 @@
     - ["of wrath", 9]
     - ["of my", 11]
     - ["fury.", 10]
-- word: "jer.26.1#4"
-  english: "Ioakeim"
-  why: "βασιλέως Ἰωακείμ: Jehoiakim in apposition to the king, not \"king of Jehoiakim\" (as 4kgdms.23.23)."
 - verse: "jer.26.2"
   why: "ἅπασι τοῖς Ἰουδαίοις: the rules moved ἅπασι into the next phrase (\"to Jews and to all entire the [ones]\"), and with Ἰουδαίοις tagged as a noun gave \"the to entire Jews\"; written as \"the entire words\" later in the verse. χρηματίσαι is \"give oracle\" as χρηματιεῖς here, not \"do business\"."
   literal:
@@ -4726,29 +4653,6 @@
     - ["to give oracle,", [29, oracle]]
     - ["do not remove", 30, [31, remove, "ἀφαιρέω"]]
     - ["utterance.", 32]
-- verse: "jer.26.10"
-  why: "οἱ ἄρχοντες Ἰούδα: the subject moved without its genitive name, \"the rulers heard Judah\" (rule fault, ursinia-vff.63 (1))."
-  literal:
-    - ["And", 1]
-    - ["the rulers", 3, 4]
-    - ["of Ioudas", 5]
-    - ["heard", 2]
-    - ["this", 8]
-    - ["word,", [6, absorbed], 7]
-    - ["and", 9]
-    - ["went up", 10]
-    - ["out of", 11]
-    - ["house", 12]
-    - ["of the king", 13, 14]
-    - ["into", 15]
-    - ["house", 16]
-    - ["of [the] Lord,", 17]
-    - ["and", 18]
-    - ["sat", 19]
-    - ["in", 20]
-    - ["porches", [21, porch, "πρόθυρον"]]
-    - ["of new", [23, attributive], 24]
-    - ["gate.", 22]
 - verse: "jer.26.18"
   why: "Οὕτως εἶπεν Κύριος Σειὼν ὡς ἀγρὸς ἀροτριαθήσεται: Σειών opens the quoted oracle (the subject of ἀροτριαθήσεται); the rules made it Κύριος's genitive, \"the Lord of Zion said as field will be plowed\" (rule fault: a capital name after Κύριος + verb of saying is speech)."
   literal:
@@ -4784,30 +4688,6 @@
     - ["into", 34]
     - ["grove", [35, grove, "ἄλσος"]]
     - ["of thicket.", [36, thicket, "δρυμός"]]
-- verse: "jer.26.21"
-  why: "ὁ βασιλεὺς Ἰωακεὶμ καὶ πάντες οἱ ἄρχοντες: the subject moved without the king's name and the rulers, \"the king heard Jehoiakim and all the rulers\" (rule fault, ursinia-vff.66 (1))."
-  literal:
-    - ["And", 1]
-    - ["the king", 3, 4]
-    - ["Ioakeim", [5, name, "Ἰωακείμ"]]
-    - ["and", 6]
-    - ["all", 7]
-    - ["the rulers", 8, 9]
-    - ["heard", 2]
-    - ["all", 10]
-    - ["his", 13]
-    - ["words,", [11, absorbed], 12]
-    - ["and", 14]
-    - ["they were seeking", 15]
-    - ["to kill", 16]
-    - ["him;", 17]
-    - ["and", 18]
-    - ["Oureias", [20, uriah, "Οὐρείας"]]
-    - ["heard,", 19]
-    - ["and", 21]
-    - ["went in", 22]
-    - ["into", 23]
-    - ["Aigyptos.", 24]
 - word: "jer.26.8#17"
   english: "him"
   why: "συνελάβοσαν αὐτόν: Jeremiah, already \"him\" at #9 (αὐτῷ); the rule took λαῷ as nearest and gave \"it\"."

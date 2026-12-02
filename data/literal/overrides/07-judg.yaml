@@ -958,9 +958,6 @@
 - word: "judg.9.25#16"
   english: "who"
   why: "πάντα ὃς παρεπορεύετο: anyone passing, a person, so \"who\" (rule 16a)."
-- word: "judg.9.25#27"
-  english: "Abimelech"
-  why: "τῷ βασιλεῖ Ἀβειμέλεχ: the name is in apposition, \"to the king Abimelech\", not his genitive."
 - word: "judg.9.31#3"
   sense: messenger
   why: "ἀγγέλους: Zebul's human messengers."
@@ -1101,22 +1098,6 @@
     - ["to move", [18, move, "κινέω"]]
     - ["upon", 19]
     - ["the trees?", 20, 21]
-- verse: "judg.9.30"
-  why: "Ζεβοὺλ ἄρχων τῆς πόλεως: the genitive belongs to ἄρχων, \"ruler of the city\"; the subject move left it behind as an object (\"Zebul ruler heard the city\"). Rule fault: an anarthrous apposition's genitive should move with it."
-  literal:
-    - ["And", 1]
-    - ["Zeboul", [3, name, "Ζεβούλ"]]
-    - ["ruler", 4]
-    - ["of the city", 5, 6]
-    - ["heard", 2]
-    - ["the words", 7, 8]
-    - ["of Galaad", [9, name, "Γάλααδ"]]
-    - ["son", 10]
-    - ["of Iobel,", [11, name, "Ἰώβηλ"]]
-    - ["and", 12]
-    - ["he", 15]
-    - ["became angry", 13]
-    - ["with fury.", [14, fury, "θυμός"]]
 - verse: "judg.9.37"
   why: "ἀπὸ τοῦ ἐχόμενα ὀμφαλοῦ τῆς γῆς: τοῦ goes with ὀμφαλοῦ, ἐχόμενα (neuter plural, \"the [parts] holding to\") stands between; the rules made τοῦ ἐχόμενα \"the [one] being had\". ἀρχή is a column of troops."
   literal:
@@ -1413,20 +1394,6 @@
     - ["did he battle", 21]
     - ["battling", [20, battle, "πολεμέω"]]
     - ["him", 22]
-- verse: "judg.11.28"
-  why: "οὐκ ἤκουσεν βασιλεὺς υἱῶν Ἀμμών: the rules split the subject at the negated verb, \"king did not hear sons of Ammon\", a wrong object (rule fault, as at 11:17)."
-  literal:
-    - ["And", 1]
-    - ["king", 4]
-    - ["of sons", 5]
-    - ["of Ammon", [6, name, "Ἀμμών"]]
-    - ["did not hear", 2, 3]
-    - ["of the words", 7, 8]
-    - ["of Iephthae", 9]
-    - ["which", 10]
-    - ["he/she/it sent", 11]
-    - ["to", [12, to]]
-    - ["him.", 13]
 - verse: "judg.11.36"
   why: "ἐν τῷ ποιῆσαί σοι Κύριον ἐκδίκησιν: Κύριον is the infinitive's subject, ἐκδίκησιν its object; the dative σοι between kept the gerund rule from seeing it, \"in making to you [the] Lord vengeance\" (rule fault: the subject accusative past a dative pronoun). Written as the gerund rule does it."
   literal:
@@ -1848,30 +1815,6 @@
   sense: intensive
   english: "yourselves"
   why: "θέσθε ὑμῖν αὐτοί: the intensive with a second person imperative, \"you yourselves\"; the rules gave \"they\"."
-- verse: "judg.20.3"
-  why: "οἱ υἱοὶ Βενιαμείν is the subject; the rules read the name as the genitive object of ἤκουσαν, \"the sons heard Benjamin\" (rule fault: a name right after its subject noun taken as a genitive verb's object)"
-  literal:
-    - ["And", 1]
-    - ["the sons", 3, 4]
-    - ["of Beniamin", 5]
-    - ["heard", 2]
-    - ["that", 6]
-    - ["the sons", 8, 9]
-    - ["of Israel", 10]
-    - ["went up", 7]
-    - ["into", 11]
-    - ["Massepha;", [12, name, "Μασσηφά"]]
-    - ["and", 13]
-    - ["having come", 14]
-    - ["the sons", 16, 17]
-    - ["of Israel", 18]
-    - ["said,", 15]
-    - ["Speak", [19, speak, "λαλέω"]]
-    - ["where", 20]
-    - ["did", 21]
-    - ["this", 24]
-    - ["malice", [22, absorbed], 23]
-    - ["come to be?", {cont: 21}]
 - word: "judg.20.5#16"
   english: "by night"
   why: "νυκτός: genitive of time, \"by night\"; \"the house of night\" misread it."

@@ -550,14 +550,6 @@
 - word: "ezek.38.10#6"
   subject: "he/she/it"
   why: "Καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ: the verb's own subject is not stated, as 38:18 \"And he/she/it will be in that day\"."
-- word: "ezek.38.14#8"
-  sense: unrendered
-  english: "to"
-  why: "τῷ Γώγ: the article before a name is unrendered (\"to Gog\"); with sense gog the rule does not read Γώγ as a name and wrote \"to the Gog\"."
-- word: "ezek.39.15#26"
-  sense: unrendered
-  english: "of"
-  why: "τοῦ Γώγ: the article before a name is unrendered (\"of Gog\"), as 38:14."
 - word: "ezek.39.4#23"
   subject: ""
   why: "τὰ ἔθνη τὰ μετὰ σοῦ δοθήσονται: the nations are the stated subject; no \"they\"."
@@ -1882,10 +1874,6 @@
 - word: "ezek.25.17#9"
   sense: that
   why: "ἐπιγνώσονται διότι: the content of knowing, \"that\", not a reason."
-- word: "ezek.26.15#6"
-  sense: unrendered
-  english: "to"
-  why: "τῇ Σόρ: the article before the city's name is unrendered, \"to Tyre\" (the name rule does not see sense tyre)."
 # Ezekiel 30-32
 - word: "ezek.30.3#1"
   sense: because
@@ -2152,9 +2140,6 @@
 - word: "ezek.32.29#19"
   before: "[ones]"
   why: "μετὰ καταβαινόντων: the participle stands as a noun; \"with going down\" does not read."
-- word: "ezek.32.31#4"
-  english: "Pharao"
-  why: "βασιλεὺς Φαραώ: king Pharaoh, the name in apposition, not \"king of Pharaoh\"."
 # Ezekiel 5-9
 - word: "ezek.5.1#12"
   tag: "V-FDI-2S"
@@ -3024,9 +3009,6 @@
 - word: "ezek.1.2#1"
   english: "[On] fifth"
   why: "πέμπτῃ τοῦ μηνός: a dative of time, as 1:1."
-- word: "ezek.1.2#13"
-  english: "Ioakeim"
-  why: "τοῦ βασιλέως Ἰωακείμ: the name is in apposition, \"the king Jehoiakim\", not \"the king of Jehoiakim\"."
 - word: "ezek.1.4#2"
   tag: "V-2AAI-1S"
   why: "Ezekiel narrates in the first person (1:1 εἶδον): \"I saw\"."
@@ -3312,7 +3294,6 @@
     - ["I will seek out.", [47, seek-out, "ἐκζητέω"]]
 # Ezekiel 5-9 (second round)
 - word: "ezek.8.11#11"
-  sense: unrendered
   english: ""
   why: "ὁ τοῦ Σαφάν: the article before the name, unrendered (\"the [one] of Shaphan\"), not \"of the Shaphan\"."
 - word: "ezek.9.1#8"
@@ -4255,14 +4236,6 @@
 - word: "ezek.27.32#10"
   sense: tyre
   why: "Σόρ in Ezekiel 26-27 is the sea city, at the entrance of the sea (27:3): sense tyre, as 26:2."
-- word: "ezek.27.3#3"
-  sense: unrendered
-  english: "to"
-  why: "τῇ Σόρ: the article before the city's name is unrendered, \"to Tyre\", as 26:15 (the name rule does not see sense tyre)."
-- word: "ezek.27.3#22"
-  sense: unrendered
-  english: "to"
-  why: "τῇ Σόρ: the article before the city's name is unrendered, \"to Tyre\", as 26:15 (the name rule does not see sense tyre)."
 - verse: "ezek.27.16"
   why: "ἀπὸ πλήθους τοῦ συμμίκτου σου: once the attributive article agreed with πλήθους the adjective moved before it and left σου between, \"from mixed your multitude\" (rule fault: a possessive after an attributive adjective). Pinned as generated before, \"multitude of your mixed\" (integration pass 2026-11-29)."
   literal:

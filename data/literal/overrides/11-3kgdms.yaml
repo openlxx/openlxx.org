@@ -188,9 +188,6 @@
 - word: "3kgdms.12.15#8"
   sense: because
   why: "ὅτι gives the reason the king did not listen."
-- word: "3kgdms.12.15#27"
-  english: "son"
-  why: "Ἰεροβοὰμ υἱοῦ Ναβάτ: υἱοῦ in apposition to Jeroboam shares his helper; \"Jeroboam of son of Nebat\" misread."
 - word: "3kgdms.12.16#2"
   tag: "V-2AAI-3P"
   why: "εἶδον πᾶς Ἰσραήλ: third plural, all Israel saw (not \"I saw\")."
@@ -506,12 +503,6 @@
 - word: "3kgdms.8.51#14"
   english: "of crucible"
   why: "ἐκ μέσου χωνευτηρίου: the phrase ἐκ μέσου lost the genitive's \"of\" (\"out of [the] midst crucible\")."
-- word: "3kgdms.8.53#19"
-  english: "Moyses"
-  why: "δούλου σου Μωυσῆ: Moses in apposition to your bondman, not his genitive (\"of Moses\")."
-- word: "3kgdms.8.56#32"
-  english: "Moyses"
-  why: "δούλου αὐτοῦ Μωυσῆ: Moses in apposition to his bondman, not his genitive."
 - word: "3kgdms.8.58#2"
   tag: "N-APF"
   why: "ἐπικλῖναι καρδίας ἡμῶν: accusative plural, the object \"our hearts\", not a genitive."
@@ -832,9 +823,6 @@
 - word: "3kgdms.10.13#4"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Σαλωμών: the name in apposition, \"the king Solomon\" (rule fault: βασιλεύς + name)."
-- word: "3kgdms.10.13#23"
-  english: "Salomon"
-  why: "τοῦ βασιλέως Σαλωμών: the name in apposition, \"of the king Solomon\"; a tag override did not stop the \"of\" (rule fault: βασιλεύς + name)."
 - word: "3kgdms.10.13#31"
   english: "her/its"
   why: "εἰς τὴν γῆν αὐτῆς: the queen is named in the verse; the rules gave \"its\" from the nearer χειρός. Open form, not resolved."
@@ -1481,7 +1469,6 @@
     - ["God;", 17]
 # 3kgdms 1
 - word: "3kgdms.1.1#4"
-  english: "Dauid"
   after: "[was]"
   why: "ὁ βασιλεὺς Δαυείδ: the name in apposition, not \"the king of David\" (rule fault: a name after a declined noun taken as its genitive, as 2 Kingdoms 9:5; a nominative tag moved πρεσβύτερος before the name, so the English, as 2 Kingdoms 11:18); the clause is verbless."
 - word: "3kgdms.1.2#26"
@@ -1563,10 +1550,6 @@
 - word: "3kgdms.1.27#24"
   sense: master
   why: "τοῦ κυρίου μου βασιλέως: David."
-- word: "3kgdms.1.28#8"
-  sense: unrendered
-  english: ""
-  why: "τὴν Βηρσάβεε: the article before a name is unrendered; the rule missed it because the name's sense is bathsheba, not name."
 - word: "3kgdms.1.28#9"
   sense: bathsheba
   why: "τὴν Βηρσάβεε: Bathsheba, not the town."
@@ -1597,15 +1580,9 @@
 - word: "3kgdms.1.37#23"
   sense: master
   why: "τοῦ κυρίου μου τοῦ βασιλέως Δαυείδ: David."
-- word: "3kgdms.1.37#27"
-  english: "Dauid"
-  why: "τοῦ βασιλέως Δαυείδ: the name in apposition, not \"the king of David\"."
 - word: "3kgdms.1.38#21"
   sense: seat
   why: "ἐπεκάθισαν τὸν Σαλωμὼν ἐπὶ τὴν ἡμίονον: transitive, they seated Solomon; \"sat upon Solomon\" was false."
-- word: "3kgdms.1.38#29"
-  english: "Dauid"
-  why: "τοῦ βασιλέως Δαυείδ: the name in apposition, not \"the king of David\"."
 - word: "3kgdms.1.39#29"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Σαλωμών: the name in apposition, not \"the king of Solomon\"."
@@ -2143,9 +2120,6 @@
 - word: "3kgdms.15.1#7"
   tag: "N-GSM"
   why: "βασιλεύοντος Ἰεροβοάμ: a genitive absolute, \"Jeroboam ... reigning\" (as 14:25)."
-- word: "3kgdms.15.1#13"
-  english: "of Ieroboam"
-  why: "υἱὸς Ἰεροβοάμ: \"son of Jeroboam\"; the name took βασιλεύω's genitive \"over\" (\"reigns ... son over Jeroboam\"), a false statement (rule fault)."
 - word: "3kgdms.15.2#10"
   before: "[was]"
   why: "ὄνομα τῆς μητρὸς αὐτοῦ Μααχά: a nominal clause."
@@ -2190,15 +2164,9 @@
 - word: "3kgdms.15.16#11"
   english: "king"
   why: "Βαασὰ βασιλέως Ἰσραήλ: βασιλέως is Baasha's apposition, \"Baasha king of Israel\"; \"Baasha of king\" does not read."
-- word: "3kgdms.15.18#30"
-  english: "Asa"
-  why: "ὁ βασιλεὺς Ἀσά: the name is in apposition, \"the king Asa\"; \"the king of Asa\" is false (rule fault: a person's name after βασιλεύς read as its genitive)."
 - word: "3kgdms.15.20#4"
   tag: "N-GSM"
   why: "υἱὸς Ἁδέρ: \"son of Hadad\" (Ben-hadad), the subject; the name was taken as the object of ἤκουσεν (\"son heard Hadad\"), a false statement."
-- word: "3kgdms.15.20#7"
-  english: "Asa"
-  why: "τοῦ βασιλέως Ἀσά: \"the king Asa\", the name in apposition (as 15:18)."
 - word: "3kgdms.15.20#14"
   english: "of the [ones]"
   why: "τῆς δυνάμεως τῶν αὐτοῦ: \"of the power of the [ones] of him\", his forces; the bare article rendered \"of the\"."
@@ -2208,15 +2176,9 @@
 - word: "3kgdms.15.20#16"
   english: "to the"
   why: "As word 14: ταῖς πόλεσιν \"to the cities\", its article no longer absorbed by a possessive."
-- word: "3kgdms.15.22#4"
-  english: "Asa"
-  why: "ὁ βασιλεὺς Ἀσά: the name in apposition (as 15:18)."
 - word: "3kgdms.15.22#19"
   english: "her/its"
   why: "τὰ ξύλα αὐτῆς: of Ramah, a town; a name counts as a person, so the open form."
-- word: "3kgdms.15.22#29"
-  english: "Asa"
-  why: "As word 4."
 - word: "3kgdms.15.23#18"
   english: "are"
   why: "ταῦτα γεγραμμένα ἐστίν: a neuter plural subject takes the plural English verb (\"these written is\")."
@@ -2235,15 +2197,9 @@
 - word: "3kgdms.15.33#6"
   tag: "A-DSN"
   why: "As word 5."
-- word: "3kgdms.15.33#12"
-  english: "of Acheia"
-  why: "υἱὸς Ἀχειά: \"son of Ahijah\"; the name took βασιλεύω's \"over\" (as 15:1)."
 - word: "3kgdms.16.2#35"
   after: "[things]"
   why: "ἐν τοῖς ματαίοις αὐτῶν: the adjective used as a noun; \"in their vain\" does not read."
-- word: "3kgdms.16.6#24"
-  english: "Asa"
-  why: "βασιλέως Ἀσά: \"of king Asa\", the name in apposition."
 - word: "3kgdms.16.9#9"
   tag: "A-GSF"
   why: "τῆς ἡμίσους τῆς ἵππου: ἡμίσους agrees with the feminine article (half of the cavalry)."
@@ -2263,10 +2219,6 @@
 - word: "3kgdms.15.3#23"
   english: "his"
   why: "As word 22: \"[the] Lord his God\", no \"of\"."
-- word: "3kgdms.15.13#2"
-  sense: unrendered
-  english: ""
-  why: "τὴν Ἀνά: the article before a name, unrendered as elsewhere; \"the Ana\" read it as a noun."
 - word: "3kgdms.16.21#6"
   tag: "A-NSN"
   why: "ἥμισυ τοῦ λαοῦ γίνεται: ἥμισυ is the subject, nominative; as an accusative the verb got an impersonal \"it\"."
@@ -2276,9 +2228,6 @@
 - word: "3kgdms.16.21#12"
   english: "son"
   why: "Θαμνεὶ υἱοῦ Γωνάθ: υἱοῦ is Tibni's apposition, \"Tibni son of Ginath\"; \"Tibni of son\" is false."
-- word: "3kgdms.16.22#9"
-  english: "son"
-  why: "As 16:21."
 - word: "3kgdms.16.13#22"
   after: "[things]"
   why: "As 16:2."
@@ -2319,9 +2268,6 @@
 - word: "3kgdms.16.23#7"
   tag: "A-DSN"
   why: "τῷ τριακοστῷ καὶ πρώτῳ: the ordinal agrees with ἔτει (neuter)."
-- word: "3kgdms.16.23#10"
-  english: "Asa"
-  why: "τοῦ βασιλέως Ἀσά: the name in apposition (as 15:18)."
 - word: "3kgdms.16.24#11"
   sense: master
   why: "Σέμηρ τοῦ κυρίου τοῦ ὄρους: Shemer, a man, the owner of the hill."
@@ -2334,9 +2280,6 @@
 - word: "3kgdms.16.26#22"
   after: "[things]"
   why: "As 16:2."
-- word: "3kgdms.16.28a#13"
-  english: "of Asa"
-  why: "υἱὸς Ἀσά: \"son of Asa\"; the name took βασιλεύω's \"over\" (as 15:1)."
 - word: "3kgdms.16.28a#15"
   english: "of years"
   why: "βασιλεύει ἐτῶν τριάκοντα καὶ πέντε: the genitive of age, \"of years\", not βασιλεύω's \"over\"."
@@ -2352,9 +2295,6 @@
 - word: "3kgdms.16.28f#15"
   sense: because
   why: "ὅτι συνετρίβη ἡ ναῦς: the reason he did not go."
-- word: "3kgdms.16.29#9"
-  english: "of Zambrei"
-  why: "υἱὸς Ζαμβρεί: \"son of Zimri\"; the name took βασιλεύω's \"over\" (as 15:1)."
 - word: "3kgdms.16.34#14"
   english: "her/it"
   why: "ἐθεμελίωσεν αὐτήν: Jericho, a town; the open form."
@@ -2424,35 +2364,6 @@
     - ["the heart", 25, 26]
     - ["of his", 29]
     - ["father.", [27, absorbed], 28]
-- verse: "3kgdms.15.20"
-  why: "ἤκουσεν υἱὸς Ἁδὲρ τοῦ βασιλέως Ἀσά: Ben-hadad (\"son of Hadad\") is the subject and King Asa the genitive object of ἤκουσεν; the rules moved υἱός alone and took Hadad as the verb's object (\"son heard Hadad\"), a false statement (rule fault ursinia-vff.63 (1): an anarthrous subject's genitive name left behind when it moves; with ἀκούω's genitive \"\" it became the object). Also τῶν αὐτοῦ \"of the [ones] of him\", his forces, and ταῖς πόλεσιν \"to the cities\"."
-  literal:
-    - ["And", 1]
-    - ["son", 3]
-    - ["of Hader", [4, name, "Ἁδέρ"]]
-    - ["heard", 2]
-    - ["the king", 5, 6]
-    - ["Asa,", [7, name, "Ἀσά"]]
-    - ["and", 8]
-    - ["sent", 9]
-    - ["the rulers", 10, 11]
-    - ["of the power", 12, 13]
-    - ["of the [ones] of him", 14, 15]
-    - ["to the cities", [16, absorbed], 17]
-    - ["of Israel;", [18, unrendered], 19]
-    - ["and", 20]
-    - ["they struck", [21, strike, "πατάσσω"]]
-    - ["Ain", [22, unrendered], [23, name, "Ἀίν"]]
-    - ["Dan", [24, unrendered], [25, name, "Δάν"]]
-    - ["and", 26]
-    - ["Adelmath", [27, unrendered], [28, name, "Ἀδελμάθ"]]
-    - ["and", 29]
-    - ["all", 30]
-    - ["Chezrath,", [31, unrendered], [32, name, "Χεζράθ"]]
-    - ["until", 33]
-    - ["all", 34]
-    - ["the land", 35, [36, land]]
-    - ["of Nephthalei.", [37, name, "Νεφθαλεί"]]
 - verse: "3kgdms.15.29"
   why: "ἕως τοῦ ἐξολεθρεῦσαι αὐτόν: Baasha destroys him, αὐτόν is the object; the rule took it as the gerund's subject (\"until his destroying utterly\"), a wrong actor (inf-subject-by-rule; no override moves the pronoun after, as Leviticus 26:26). The masculine is Jeroboam or his house (οἶκον): open, \"him/it\". Also δούλου Ἀχειά \"bondman Ahijah\", in apposition."
   literal:
@@ -2853,16 +2764,6 @@
     - ["my", 37]
     - ["brother.", [35, absorbed], 36]
 # 3kgdms 4-6
-- verse: "3kgdms.4.1"
-  why: "ὁ βασιλεὺς Σαλωμὼν βασιλεύων: the name is in apposition to the subject, and ἦν ... βασιλεύων a periphrastic imperfect; the rules gave \"the king of Solomon\" (the name as a genitive), and with the name tagged nominative \"the king was Solomon reigning\" (rule fault: a name in apposition after an articular subject noun before a periphrastic participle)."
-  literal:
-    - ["And", 1]
-    - ["the king", 3, 4]
-    - ["Salomon", [5, name, "Σαλωμών"]]
-    - ["was", 2]
-    - ["reigning", [6, reign, "βασιλεύω"]]
-    - ["upon", 7]
-    - ["Israel.", 8]
 - word: "3kgdms.4.2#2"
   after: "[were]"
   why: "καὶ οὗτοι ἄρχοντες οἳ ἦσαν αὐτοῦ: a verbless clause heading the list; \"And these rulers who were\" does not read."
@@ -2941,7 +2842,6 @@
   why: "καὶ ἦν τῷ Σαλωμὼν ἑβδομήκοντα χιλιάδες: the numbers are the subject of an existential ἦν; \"he/she/it was to Solomon\" gave a wrong subject."
 - word: "3kgdms.6.1#26"
   tag: "N-GSM"
-  english: "Salomon"
   why: "τοῦ βασιλέως Σαλωμών: the name in apposition, not its genitive (\"the king of Solomon\")."
 - word: "3kgdms.6.2#12"
   english: "his/its"

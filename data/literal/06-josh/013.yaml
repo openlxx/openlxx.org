@@ -461,7 +461,7 @@
     - ["and", 27]
     - ["Rhobok", [28, unrendered], [29, name, "Ῥόβοκ"]]
     - ["and", 30]
-    - ["the Sour", 31, [32, zur, "Σούρ"]]
+    - ["Sour", [31, unrendered], [32, zur, "Σούρ"]]
     - ["and", 33]
     - ["Our", [34, unrendered], [35, name, "Οὔρ"]]
     - ["and", 36]
@@ -478,8 +478,7 @@
   literal:
     - ["And", 1]
     - ["Balaam", [2, unrendered], 3]
-    - ["the [one]", 4]
-    - ["of Beor", [5, unrendered], [6, name, "Βεώρ"]]
+    - ["the [one] of Beor", 4, [5, unrendered], [6, name, "Βεώρ"]]
     - ["the seer", 7, [8, seer, "μάντις"]]
     - ["they killed", 9]
     - ["in", 10]

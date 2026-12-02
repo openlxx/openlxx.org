@@ -1603,8 +1603,9 @@
 - lemma: "Ἰεροβοάμ"
   senses:
     - sense: name
+      person: true
       gloss: ["Ieroboam"]
-      why: "Greek Ἰεροβοάμ (1 Kingdoms 12:11), transliterated by the #182 scheme: Ieroboam."
+      why: "Greek Ἰεροβοάμ (1 Kingdoms 12:11), transliterated by the #182 scheme: Ieroboam. A person: Ἰεροβοὰμ υἱοῦ Σολομῶντος (2 Kingdoms 8:7)."
 
 - lemma: "Ἰερουσσά"
   senses:
@@ -2289,6 +2290,7 @@
 - lemma: "Ἰουδαῖος"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Ioudaioi"
       gloss: ["Ioudaios", "Ioudaioi"]

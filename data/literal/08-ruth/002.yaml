@@ -32,7 +32,7 @@
   literal:
     - ["And", 1]
     - ["Rhouth", 3]
-    - ["the Moabitis", [4, unrendered], [5, name, "Μωαβῖτις"]]
+    - ["the Moabitis", 4, [5, name, "Μωαβῖτις"]]
     - ["said", 2]
     - ["to", [6, to]]
     - ["Noemein,", [7, name, "Νωεμείν"]]
@@ -133,7 +133,7 @@
     - ["and", 10]
     - ["said,", 11]
     - ["The girl", 12, [13, girl]]
-    - ["the Moabitis", [14, unrendered], [15, name, "Μωαβῖτις"]]
+    - ["the Moabitis", 14, [15, name, "Μωαβῖτις"]]
     - ["is,", 16]
     - ["the [one] having turned back", 17, [18, turn-back, "ἀποστρέφω"]]
     - ["with", 19]

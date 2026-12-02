@@ -8,9 +8,6 @@
   sense: not
   before: "[are]"
   why: "οὐχὶ ταῦτα γεγραμμένα ...; a verbless question expecting yes: \"[are] not these written\", as at 13:8 (the rule rendered οὐχί \"no\")."
-- word: "4kgdms.25.2#13"
-  english: "Sedekias"
-  why: "τοῦ βασιλέως Σεδεκίου: the name in apposition, not \"the king of Zedekiah\" (title + name rule fault, as 3 Kgdms 15:18 Asa)."
 - word: "4kgdms.19.2#22"
   sense: amoz
   why: "Ἠσαίαν ... υἱὸν Ἀμώς: Isaiah's father Amoz, not King Amon (21:18-25), whom the Greek spells the same."
@@ -30,9 +27,6 @@
 - word: "4kgdms.12.1#5"
   english: "to Eiou"
   why: "τῷ Εἰού: the dative of the reign the year is counted in, \"to Jehu\" as in 13:1 τῷ Ἰωάς; the helper \"on\" of ἔτει's dative was carried to the name."
-- word: "4kgdms.12.6#11"
-  english: "Ioas"
-  why: "τῷ βασιλεῖ Ἰωάς: Joash in apposition to the king, not \"the king of Joash\"."
 - word: "4kgdms.12.6#13"
   sense: make-strong
   why: "οὐκ ἐκραταίωσαν ... τὸ βέδεκ: active with an object, \"did not make strong the bedek\"."
@@ -70,12 +64,6 @@
 - word: "4kgdms.12.19#11"
   before: "[are]"
   why: "οὐκ ἰδοὺ ταῦτα γεγραμμένα ...; is verbless: \"[are] not, behold, these written\"."
-- word: "4kgdms.13.1#13"
-  subject: ""
-  why: "ἐβασίλευσεν Ἰωαχὰς υἱὸς Εἰού: moving the subject left the father's name behind as the verb's genitive, \"Jehoahaz son reigned over Jehu\" (a wrong role; rule fault ursinia-vff.63 (1)); kept in Greek order with #16."
-- word: "4kgdms.13.1#16"
-  english: "of Eiou"
-  why: "υἱὸς Εἰού: Jehu is the son's father, not the one reigned over (see #13)."
 # 4kgdms 19-21
 - word: "4kgdms.19.2#2"
   subject: "he/she/it"
@@ -89,9 +77,6 @@
 - word: "4kgdms.19.4#38"
   lemma: "λεῖμμα"
   why: "περὶ τοῦ λήμματος τοῦ εὑρισκομένου: Swete's λήμματος is λεῖμμα (η for ει), the remnant being found; not λῆμμα \"burden\": the prayer is for what is left, as 19:30-31 τὸ ὑπολειφθέν and κατάλειμμα."
-- word: "4kgdms.19.5#7"
-  english: "Hezekias"
-  why: "τοῦ βασιλέως Ἑζεκίου: Hezekiah in apposition to the king, not \"the king of Hezekiah\" (as 12:6)."
 - word: "4kgdms.19.6#9"
   sense: master
   why: "πρὸς τὸν κύριον ὑμῶν: Hezekiah, the servants' human lord."
@@ -314,9 +299,6 @@
 - word: "4kgdms.21.19#21"
   english: "his/its"
   why: "ὄνομα τῇ μητρὶ αὐτοῦ: Amon's mother (as 21:1)."
-- word: "4kgdms.21.24#13"
-  english: "Amos"
-  why: "ἐπὶ τὸν βασιλέα Ἀμώς: Amon in apposition to the king, not \"the king of Amon\"."
 - word: "4kgdms.21.24#15"
   sense: make-king
   why: "ἐβασίλευσεν ὁ λαὸς τῆς γῆς τὸν Ἰωσείαν: transitive, the people made Josiah king; \"reigned over the earth\" made the people's genitive the verb's object."
@@ -348,12 +330,6 @@
   sense: not
   before: "[are]"
   why: "οὐχὶ ταῦτα γεγραμμένα ...; a verbless question expecting yes: \"[are] not these written\"."
-- word: "4kgdms.13.10#11"
-  subject: ""
-  why: "ἐβασίλευσεν Ἰωὰς υἱὸς Ἰωαχάς: kept in Greek order so the father's name is not \"reigned over Jehoahaz\" (rule fault ursinia-vff.63 (1))."
-- word: "4kgdms.13.10#14"
-  english: "of Ioachas"
-  why: "υἱὸς Ἰωαχάς: the father, not the one reigned over."
 - word: "4kgdms.13.11#9"
   subject: "he/she/it"
   why: "οὐκ ἀπέστη ἀπὸ πάσης Ἰεροβοὰμ υἱοῦ Ναβὰτ ἁμαρτίας: Jeroboam is the genitive of the sin inside the ἀπό phrase, not the subject; the rule moved him before the verb (a wrong actor)."
@@ -361,21 +337,9 @@
   sense: not
   before: "[are]"
   why: "οὐχὶ ταῦτα γεγραμμένα ...; verbless question: \"[are] not these written\"."
-- word: "4kgdms.13.24#7"
-  subject: ""
-  why: "ἐβασίλευσεν υἱὸς Ἁδὲρ υἱὸς αὐτοῦ: kept in Greek order so the father's name is not \"reigned over Hadad\" (rule fault ursinia-vff.63 (1))."
-- word: "4kgdms.13.24#9"
-  english: "of Hader"
-  why: "υἱὸς Ἁδέρ: the son's father, not the one reigned over."
 - word: "4kgdms.13.25#29"
   english: "him/it"
   why: "ἐπάταξεν αὐτόν: Ben-hadad, a person; the nearest noun is the war (πόλεμος), so the open form, not \"it\"."
-- word: "4kgdms.14.1#11"
-  subject: ""
-  why: "ἐβασίλευσεν Ἀμεσσείας υἱὸς Ἰωάς: Greek order, so the father is not \"reigned over Joash\" (ursinia-vff.63 (1))."
-- word: "4kgdms.14.1#14"
-  english: "of Ioas"
-  why: "υἱὸς Ἰωάς: the father, not the one reigned over."
 - word: "4kgdms.14.4#5"
   subject: "he/she/it"
   why: "τὰ ὑψηλὰ οὐκ ἐξῆρεν: the high places are the object; read as the subject (\"the high did not set out\", a wrong actor)."
@@ -408,19 +372,9 @@
 - word: "4kgdms.14.21#10"
   after: "[was]"
   why: "καὶ αὐτὸς υἱὸς ἑκκαίδεκα ἐτῶν is verbless: \"and he [was] son of sixteen years\"."
-- word: "4kgdms.14.22#3"
-  sense: unrendered
-  english: ""
-  why: "τήν before the name Elath, unrendered as before other names."
 - word: "4kgdms.14.22#4"
   sense: elath
   why: "τὴν Αἰλώμ that Azariah built: the town Elath, not Elon."
-- word: "4kgdms.14.23#10"
-  subject: ""
-  why: "ἐβασίλευσεν Ἰεροβοὰμ υἱὸς Ἰωάς: Greek order, so the father is not \"reigned over Joash\" (ursinia-vff.63 (1))."
-- word: "4kgdms.14.23#13"
-  english: "of Ioas"
-  why: "υἱὸς Ἰωάς: the father, not the one reigned over."
 - word: "4kgdms.14.26#19"
   subject: ""
   before: "[there]"
@@ -429,12 +383,6 @@
   sense: not
   before: "[are]"
   why: "οὐχὶ ταῦτα γεγραμμένα ...; verbless question."
-- word: "4kgdms.14.29#12"
-  subject: ""
-  why: "ἐβασίλευσεν Ἀζαρίας υἱὸς Ἀμεσσείου: Greek order, so the father is not \"reigned over Amaziah\" (ursinia-vff.63 (1))."
-- word: "4kgdms.14.29#15"
-  english: "of Amesseias"
-  why: "υἱὸς Ἀμεσσείου: the father, not the one reigned over."
 - word: "4kgdms.15.1#5"
   tag: "A-DSN"
   why: "ἑβδόμῳ agrees with ἔτει."
@@ -444,12 +392,6 @@
 - word: "4kgdms.15.1#7"
   english: "to Ieroboam"
   why: "τῷ Ἰεροβοάμ: the reign the year is counted in, \"to Jeroboam\"; the helper \"on\" of ἔτει's dative was carried to the name."
-- word: "4kgdms.15.1#10"
-  subject: ""
-  why: "ἐβασίλευσεν Ἀζαρίας υἱὸς Ἀμεσσείου: Greek order, so the father is not \"reigned over Amaziah\" (ursinia-vff.63 (1))."
-- word: "4kgdms.15.1#13"
-  english: "of Amesseias"
-  why: "υἱὸς Ἀμεσσείου: the father, not the one reigned over."
 - word: "4kgdms.15.2#21"
   english: "his"
   why: "τῇ μητρὶ αὐτοῦ: the king's mother; \"its\" took a thing antecedent."
@@ -462,12 +404,6 @@
 - word: "4kgdms.15.6#11"
   before: "[are]"
   why: "οὐκ ἰδοὺ ταῦτα γεγραμμένα ...; verbless question."
-- word: "4kgdms.15.8#10"
-  subject: ""
-  why: "ἐβασίλευσεν Ζαχαρίας υἱὸς Ἰεροβοάμ: Greek order, so the father is not \"reigned over Jeroboam\" (ursinia-vff.63 (1))."
-- word: "4kgdms.15.8#13"
-  english: "of Ieroboam"
-  why: "υἱὸς Ἰεροβοάμ: the father, not the one reigned over."
 - word: "4kgdms.15.12#4"
   english: "which"
   why: "ὁ λόγος ... ὃν ἐλάλησεν: the word, a thing; \"whom\" took Κυρίου."
@@ -483,18 +419,13 @@
 - word: "4kgdms.15.16#18"
   sense: because
   why: "ὅτι οὐκ ἤνοιξαν: the reason he struck it."
-- word: "4kgdms.15.17#9"
-  subject: ""
-  why: "ἐβασίλευσεν Μαναὴμ υἱὸς Γαδδεί: Greek order, so the father is not \"reigned over Gadi\" (ursinia-vff.63 (1))."
 - word: "4kgdms.15.17#12"
   sense: gadi
-  english: "of Gaddei"
   why: "υἱὸς Γαδδεί: Gadi, the father, not the one reigned over."
 - word: "4kgdms.15.19#2"
   sense: pul
   why: "Φουὰ βασιλεὺς Ἀσσυρίων: Pul of Assyria, not Puvah son of Issachar."
 - word: "4kgdms.15.19#11"
-  sense: unrendered
   english: ""
   why: "τῷ before the name Pul, unrendered as before other names (#12 carries the \"to\")."
 - word: "4kgdms.15.19#12"
@@ -504,18 +435,6 @@
 - word: "4kgdms.15.21#11"
   before: "[are]"
   why: "οὐκ ἰδοὺ ταῦτα γεγραμμένα ...; verbless question."
-- word: "4kgdms.15.23#8"
-  subject: ""
-  why: "ἐβασίλευσεν Φακεσίας υἱὸς Μαναήμ: Greek order, so the father is not \"reigned over Menahem\" (ursinia-vff.63 (1))."
-- word: "4kgdms.15.23#11"
-  english: "of Manaem"
-  why: "υἱὸς Μαναήμ: the father, not the one reigned over."
-- word: "4kgdms.15.27#10"
-  subject: ""
-  why: "ἐβασίλευσεν Φάκεε υἱὸς Ῥομελίου: Greek order, so the father is not \"reigned over Remaliah\" (ursinia-vff.63 (1))."
-- word: "4kgdms.15.27#13"
-  english: "of Rhomelias"
-  why: "υἱὸς Ῥομελίου: the father, not the one reigned over."
 - verse: "4kgdms.15.30"
   why: "συνέστρεψεν στρέμμα Ὡσῆε υἱὸς Ἠλά: Hosea (nominative, with υἱός) is the subject; the rules read the name as the genitive of στρέμμα and gave the verb \"he/she/it\" (a wrong actor), and a nominative tag did not move it (rule fault: an indeclinable name after an object noun, followed by a nominative apposition). ἐν ἔτει εἰκοστῷ Ἰωαθὰμ υἱῷ Ἀχάς: Jotham is the dative of the reign, υἱῷ in apposition. Pinned."
   literal:
@@ -550,9 +469,6 @@
 - word: "4kgdms.15.32#4"
   english: "of Phakee"
   why: "ἐν ἔτει δευτέρῳ Φάκεε υἱοῦ Ῥομελίου: genitive, \"of Pekah son of Remaliah\" (υἱοῦ), not a nominative."
-- word: "4kgdms.15.32#12"
-  english: "of Azarias"
-  why: "Ἰωναθὰν υἱὸς Ἀζαρίου: the father, not \"reigned over Azariah\" (ursinia-vff.63 (1))."
 - word: "4kgdms.15.35#5"
   subject: "he/she/it"
   why: "τὰ ὑψηλὰ οὐκ ἐξῆρεν: the high places are the object, not the subject (a wrong actor)."
@@ -699,10 +615,6 @@
 - word: "4kgdms.6.32#23"
   sense: messenger
   why: "τὸν ἄγγελον: the king's human messenger."
-- word: "4kgdms.6.32#30"
-  sense: elder
-  english: "elders"
-  why: "As #10."
 - word: "4kgdms.6.32#48"
   sense: messenger
   why: "ὁ ἄγγελος: the king's messenger."
@@ -797,27 +709,18 @@
 - word: "4kgdms.8.16#3"
   tag: "A-DSN"
   why: "πέμπτῳ agrees with ἔτει: \"in fifth year\"."
-- word: "4kgdms.8.16#17"
-  english: "of Iosaphath"
-  why: "υἱὸς Ἰωσαφάθ: the son's father, not the one reigned over."
 - word: "4kgdms.8.20#11"
   sense: make-king
   why: "ἐβασίλευσαν ἐφ’ ἑαυτοὺς βασιλέα: with an object, \"made king ... a king\"."
 - word: "4kgdms.8.25#10"
   subject: ""
   why: "As 8:16: \"Ahaziah son reigned over Joram\" (ursinia-vff.63 (1)); kept in Greek order with #13."
-- word: "4kgdms.8.25#13"
-  english: "of Ioram"
-  why: "υἱὸς Ἰωράμ: the son's father, not the one reigned over."
 - word: "4kgdms.8.26#6"
   after: "[was]"
   why: "υἱὸς εἴκοσι καὶ δύο ἐτῶν Ὀχοζείας ...: verbless."
 - word: "4kgdms.8.26#22"
   before: "[was]"
   why: "ὄνομα τῆς μητρὸς αὐτοῦ Γοθολία: verbless."
-- word: "4kgdms.8.29#5"
-  english: "Ioram"
-  why: "ὁ βασιλεὺς Ἰωράμ: Joram in apposition to the king, not \"the king of Joram\" (as 12:6)."
 # 4kgdms 1-4
 - word: "4kgdms.1.2#12"
   english: "the [one]"
@@ -977,9 +880,6 @@
 - word: "4kgdms.3.2#21"
   sense: displace
   why: "μετέστησεν τὰς στήλας: transitive, he put the pillars out of their place; \"stood aside the pillars\" is the intransitive sense."
-- word: "4kgdms.3.6#5"
-  english: "Ioram"
-  why: "ὁ βασιλεὺς Ἰωράμ: Joram in apposition, not \"the king of Joram\" (as 8:29)."
 - word: "4kgdms.3.8#3"
   english: "By what sort of"
   why: "Ποίᾳ ὁδῷ: a dative of the way, \"by\"; \"To what sort of to way\" doubled the helper."
@@ -1452,59 +1352,12 @@
     - ["having spoken", [62, attributive], 63]
     - ["these", 66]
     - ["words,", [64, absorbed], 65]
-- verse: "4kgdms.25.23"
-  why: "πάντες οἱ ἄρχοντες τῆς δυνάμεως: the genitive belongs to the rulers; the subject moved without it and ἀκούω's genitive object took it (\"all the rulers heard the power\", false; rule fault: a genitive right after a subject noun moves with it, even after a verb with a genitive object)."
-  literal:
-    - ["And", 1]
-    - ["all", 3]
-    - ["the rulers", 4, 5]
-    - ["of the power", 6, 7]
-    - ["heard,", 2]
-    - ["they", 8]
-    - ["and", 9]
-    - ["their", 12]
-    - ["men,", [10, absorbed], 11]
-    - ["that", 13]
-    - ["king", 15]
-    - ["of Babylon", 16]
-    - ["installed", 14]
-    - ["Godolias;", [17, unrendered], [18, name, "Γοδολίας"]]
-    - ["and", 19]
-    - ["they came", 20]
-    - ["to", [21, to]]
-    - ["Godolias", [22, name, "Γοδολίας"]]
-    - ["into", 23]
-    - ["Massephath,", [24, name, "Μασσηφάθ"]]
-    - ["and", 25]
-    - ["Ismael", [26, name, "Ἰσμαήλ"]]
-    - ["son", 27]
-    - ["of Nathanias", [28, name, "Ναθανίας"]]
-    - ["and", 29]
-    - ["Iona", [30, name, "Ἰωνά"]]
-    - ["son", 31]
-    - ["of Kareth", [32, name, "Καρήθ"]]
-    - ["and", 33]
-    - ["Saraias", [34, name, "Σαραίας"]]
-    - ["son", 35]
-    - ["of Thanemath", [36, name, "Θανέμαθ"]]
-    - ["the Nephphathieites", 37, [38, name, "Νεφφαθιείτης"]]
-    - ["and", 39]
-    - ["Ozonias", [40, name, "Ὀζονίας"]]
-    - ["son", 41]
-    - ["of Achathei,", [42, unrendered], [43, name, "Ἀχαθεί"]]
-    - ["they", 44]
-    - ["and", 45]
-    - ["their", 48]
-    - ["men.", [46, absorbed], 47]
 - word: "4kgdms.23.19#19"
   sense: make-withdraw
   why: "ἀπέστησεν with an object (the houses): transitive, \"made withdraw\" (removed), as 23:27."
 - word: "4kgdms.23.21#16"
   subject: "it"
   why: "καθὼς γέγραπται: a true impersonal (as 14:6)."
-- word: "4kgdms.23.23#9"
-  english: "Ioseias"
-  why: "τοῦ βασιλέως Ἰωσεία: Josiah in apposition to the king, not \"the king of Josiah\" (as 8:29)."
 - word: "4kgdms.23.24#10"
   tag: "N-APN"
   why: "τὰ θεραφείν: plural here, with the plural article."
@@ -1646,9 +1499,6 @@
 - word: "4kgdms.16.1#8"
   tag: "N-NSM"
   why: "ἐβασίλευσεν Ἀχάζ: Ahaz is the subject."
-- word: "4kgdms.16.1#10"
-  english: "of Ioatham"
-  why: "υἱὸς Ἰωαθάμ: son of Jotham; βασιλεύω's genitive field made it \"reigned over Jotham\" (rule fault: the verb's genitive helper reaches a name governed by υἱός)."
 - word: "4kgdms.16.2#24"
   english: "God"
   why: "Κυρίου θεοῦ: θεοῦ in apposition to Κυρίου, not \"[the] Lord of God\"."
@@ -1697,9 +1547,6 @@
 - word: "4kgdms.16.16#13"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Ἀχάς: in apposition, not \"the king of Ahaz\"."
-- word: "4kgdms.17.1#11"
-  english: "of Ela"
-  why: "υἱὸς Ἠλά: son of Elah, not \"reigned over Elah\" (as 16:1)."
 - word: "4kgdms.17.4#11"
   sense: messenger
   why: "Hosea's human messengers."
@@ -1739,9 +1586,6 @@
 - word: "4kgdms.17.36#24"
   english: "to him/it"
   why: "αὐτῷ θύσετε: a dative, sacrifice to him; \"him/it you will sacrifice\" makes the Lord the victim."
-- word: "4kgdms.18.1#15"
-  english: "of Achaz"
-  why: "υἱὸς Ἀχάζ: son of Ahaz, not \"reigned over Ahaz\" (as 16:1)."
 - word: "4kgdms.18.2#5"
   after: "[was]"
   why: "υἱὸς εἴκοσι καὶ πέντε ἐτῶν ἐν τῷ βασιλεύειν αὐτόν: verbless, as 15:2 with ἦν."
@@ -2280,9 +2124,6 @@
   sense: not
   before: "[are]"
   why: "οὐχὶ ταῦτα γεγραμμένα ...; verbless question (as 13:8)."
-- word: "4kgdms.11.2#7"
-  english: "Ioram"
-  why: "τοῦ βασιλέως Ἰωράμ: Joram in apposition to the king, not \"the king of Joram\"."
 - word: "4kgdms.11.2#44"
   subject: "he/she/it"
   why: "ἔκρυψεν αὐτόν ... καὶ οὐκ ἐθανατώθη: Joash was not put to death, not Jehosheba."
@@ -2304,9 +2145,6 @@
 - word: "4kgdms.11.9#8"
   tag: "N-NSM"
   why: "ὅσα ἐνετείλατο Ἰωδᾶε: Jehoiada is the subject of the relative clause."
-- word: "4kgdms.11.10#14"
-  english: "Dauid"
-  why: "τοῦ βασιλέως Δαυείδ: David in apposition, not \"the king of David\"."
 - word: "4kgdms.11.12#11"
   tag: "N-ASN"
   why: "ἔδωκεν ἐπ’ αὐτὸν ἰέζερ: the thing given (accusative); read as indeclinable it was made the subject (as 8:9 μαναά)."

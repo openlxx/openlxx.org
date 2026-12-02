@@ -657,9 +657,6 @@
 - word: "1chr.15.29#7"
   subject: ""
   why: "καὶ ἐγένετο κιβωτὸς ... καὶ ἦλθεν: the ark is the subject of both verbs; \"he/she/it came\" (from ἔρχομαι's person actor) made someone else come."
-- word: "1chr.15.29#23"
-  english: "Dauid"
-  why: "τὸν βασιλέα Δαυείδ: King David in apposition, not \"the king of David\" (as 2kgdms.6.16#22)."
 - word: "1chr.12.19#40"
   english: "his/its"
   why: "τὸν κύριον αὐτοῦ: the nearest noun gave \"its\"; open form."
@@ -708,10 +705,6 @@
     - ["which", 17]
     - ["he/she/it prepared", 18]
     - ["to her/it.", 19]
-- word: "1chr.15.17#5"
-  sense: unrendered
-  english: ""
-  why: "τὸν Αἱμάν: the article before a name is unrendered; the heman sense is not the lemma's name sense, so the rule gave \"the Heman\" (as 2kgdms.6.8#10)."
 - verse: "1chr.15.25"
   why: "Καὶ ἦν Δαυεὶδ καὶ πρεσβύτεροι Ἰσραὴλ καὶ οἱ χιλίαρχοι οἱ πορευόμενοι: a periphrastic ἦν ... πορευόμενοι before its compound subject; the rules gave \"David and elders were of Israel and the commanders ... going\" (rule fault ursinia-vff.62 (4), periphrastic participle + εἰμί before its subject). πρεσβύτεροι sense elder."
   literal:
@@ -788,22 +781,6 @@
 - word: "1chr.24.10#5"
   english: "to"
   why: "τῷ Ἀβιά: \"to\", as 24.7#7; \"on\" came from the nominative ordinal ὄγδοος after it (rule fault)."
-- word: "1chr.24.12#5"
-  sense: unrendered
-  english: "to"
-  why: "τῷ Ἰακείμ: \"to Jakim\"; the article before a name's second sense was rendered \"the\" (rule fault, as num.27.13)."
-- word: "1chr.24.16#5"
-  sense: unrendered
-  english: "to"
-  why: "τῷ Ἀχείμ: \"to Achim\", as 1chr.24.12#5."
-- word: "1chr.25.5#4"
-  sense: unrendered
-  english: "to"
-  why: "τῷ Αἱμάν: \"to Heman\", as 1chr.24.12#5."
-- word: "1chr.25.5#18"
-  sense: unrendered
-  english: "to"
-  why: "τῷ Αἱμάν: \"to Heman\", as 1chr.24.12#5."
 - word: "1chr.24.5#10"
   subject: "they"
   why: "ὅτι ἦσαν ἄρχοντες: the anarthrous noun is the predicate, the subject the verb's ending; \"because were rulers\" does not read."
@@ -866,12 +843,6 @@
 - word: "1chr.26.32#25"
   english: "half"
   why: "ἐπὶ ... καὶ ἡμίσους φυλῆς: half the tribe is also under ἐπί, not a genitive \"of half\"."
-- word: "1chr.27.5#10"
-  english: "the [one]"
-  why: "Βαναίας ὁ τοῦ Ἰωδᾶε: \"the [one] of Jehoiada\" as 27:2; \"the of\" does not read."
-- word: "1chr.27.9#8"
-  english: "the [one]"
-  why: "Ὀδουίας ὁ τοῦ Ἐκκής: \"the [one] of Ikkesh\", as 27.5#10."
 - word: "1chr.27.12#5"
   tag: "T-DSM"
   why: "τῷ μηνὶ τῷ ἐνάτῳ: masculine with μηνί, \"the ninth month\"; the neuter row gave \"to the month to the ninth\"."
@@ -887,9 +858,6 @@
 - word: "1chr.27.23#12"
   sense: because
   why: "ὅτι Κύριος εἶπεν: the reason David did not number those under twenty."
-- word: "1chr.27.24#33"
-  english: "Dauid"
-  why: "τοῦ βασιλέως Δαυείδ: the name in apposition, \"of the king David\", not \"of the king of David\" (as 3kgdms.1.1#4; a (tag) override did not change it)."
 - word: "1chr.27.25#7"
   tag: "N-NSM"
   why: "ἐπὶ τῶν θησαυρῶν τοῦ βασιλέως Ἀσμώθ: Azmaveth is the one over the treasures (ὁ τοῦ Ὠδιήλ is nominative), not the king's owner \"of Azmaveth\"."
@@ -1287,9 +1255,6 @@
 - word: "1chr.4.31#8"
   after: "[are]"
   why: "αὗται πόλεις αὐτῶν: a nominal clause."
-- word: "1chr.4.31#13"
-  english: "Dauid"
-  why: "ἕως βασιλέως Δαυείδ: the name is in apposition to the title, \"king David\", not \"king of David\" (rule fault ursinia-vff.66 (1))."
 - word: "1chr.4.33#11"
   after: "[is]"
   why: "αὕτη κατάσχεσις αὐτῶν: a nominal clause."
@@ -1487,9 +1452,6 @@
 - word: "1chr.29.25#8"
   sense: all
   why: "ἐναντίον παντὸς Ἰσραήλ: all Israel, as 1chr.9.1#2."
-- word: "1chr.29.29#7"
-  english: "Dauid"
-  why: "τοῦ βασιλέως Δαυείδ: King David in apposition, not \"of the king of David\" (as 4kgdms.11.10#14; a tag override does not do it in the genitive)."
 - verse: "1chr.28.2"
   why: "στάσιν ποδῶν κυρίου ἡμῶν: the anarthrous κύριος with a possessive came out \"of our [the] Lord\"; the supplied [the] does not go with \"our\" (rule fault: the anarthrous-κύριος [the] should not be supplied when a possessive goes before it)."
   literal:
@@ -1723,14 +1685,6 @@
     - ["into", 42]
     - ["height.", 43]
 # 1 Chronicles 8-11 (articles and pins)
-- word: "1chr.8.12#9"
-  sense: unrendered
-  english: ""
-  why: "τὴν Ὠνάν: the article before a town's name is unrendered; the sense ono (not named name) let it show as \"the Ono\"."
-- word: "1chr.9.43#4"
-  sense: unrendered
-  english: ""
-  why: "τὸν Βαανά: as 1chr.9.42#20."
 - verse: "1chr.9.22"
   why: "τούτους ἔστησεν Δαυεὶδ καὶ Σαμουὴλ ὁ βλέπων: Samuel the seer is the second subject; the rules moved \"David and Samuel\" and left \"the [one] seeing\" after the verb as its object, which is false. Rule fault: an articular apposition after a moved subject name moves with it (ursinia-vff.66 (1))."
   literal:
@@ -2204,9 +2158,6 @@
 - word: "1chr.17.14#15"
   english: "his/its"
   why: "θρόνος αὐτοῦ: open form; \"its\" by the nearest thing (kingdom, age) is not the referent (as 2kgdms.7.16#17)."
-- word: "1chr.17.16#5"
-  english: "Dauid"
-  why: "ὁ βασιλεὺς Δαυείδ: apposition, \"the king David\", not \"the king of David\" (as 2kgdms.7.18#5; rule fault ursinia-vff.66 (1))."
 - word: "1chr.17.16#19"
   after: "[is]"
   why: "καὶ τίς ὁ οἶκός μου is verbless (as 2kgdms.7.18#19)."
@@ -2318,9 +2269,6 @@
     - ["of Hadraazar", [12, name, "Ἁδραάζαρ"]]
     - ["king", 13]
     - ["of Souba,", [14, name, "Σουβά"]]
-- word: "1chr.18.10#10"
-  english: "Dauid"
-  why: "πρὸς τὸν βασιλέα Δαυείδ: apposition, \"to the king David\", not \"of David\" (as 2kgdms.8.10#10)."
 - word: "1chr.18.10#19"
   tag: "V-AAN"
   why: "τοῦ εὐλογῆσαι joined to τοῦ ἐρωτῆσαι: the infinitive, not the optative (as 2kgdms.8.10#17)."
@@ -2385,9 +2333,6 @@
 - word: "1chr.18.17#13"
   before: "[were]"
   why: "καὶ υἱοὶ Δαυεὶδ οἱ πρῶτοι διάδοχοι τοῦ βασιλέως is verbless."
-- word: "1chr.19.2#8"
-  english: "son"
-  why: "μετὰ Ἁνὰν υἱοῦ Ἁνάς: υἱοῦ is in apposition to Hanan, in the genitive after μετά; \"Hanan of son of Hanas\" would make another man (as 2kgdms.10.2#8)."
 - word: "1chr.19.2#20"
   sense: messenger
   why: "ἀγγέλους: the men sent to console Hanan, human messengers."

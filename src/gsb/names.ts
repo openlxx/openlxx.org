@@ -167,6 +167,11 @@ export interface NameSense {
   readonly sense: string;
   readonly gloss: readonly string[];
   readonly plural?: string;
+  /** a name's marks (data/literal/README.md): a woman's name, one of a people */
+  readonly female?: true;
+  readonly gentilic?: true;
+  /** a title's mark: the name after it is in apposition */
+  readonly apposition?: true | "person";
 }
 
 /** A listed exception (data/name-exceptions.tsv): a sense rendered by hand. */

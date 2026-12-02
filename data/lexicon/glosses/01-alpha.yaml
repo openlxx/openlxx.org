@@ -581,8 +581,9 @@
 - lemma: "Ἀβιμέλεχ"
   senses:
     - sense: name
+      person: true
       gloss: ["Abimelech"]
-      why: "Greek Ἀβιμέλεχ (Genesis 20:2), transliterated by the #182 scheme: Abimelech."
+      why: "Greek Ἀβιμέλεχ (Genesis 20:2), transliterated by the #182 scheme: Abimelech. A person: Ἀβιμέλεχ βασιλεὺς Γεράρων (Genesis 20:2)."
 
 - lemma: "Ἀβιμεήλ"
   senses:
@@ -4630,6 +4631,7 @@
 - lemma: "Ἀμμανῖτις"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Ammanitides"
       gloss: ["Ammanitis", "Ammanitides"]
@@ -8642,6 +8644,7 @@
 - lemma: "Ἀράβισσα"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Arabissai"
       gloss: ["Arabissa", "Arabissai"]

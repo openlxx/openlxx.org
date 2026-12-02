@@ -92,7 +92,7 @@
     - ["of Eliab", [14, name, "Ἐλιάβ"]]
     - ["woman", 15]
     - ["of Oureias", [16, uriah, "Οὐρείας"]]
-    - ["of the Chettaios?", 17, [18, name, "Χετταῖος"]]
+    - ["the Chettaios?", 17, [18, name, "Χετταῖος"]]
 
 - verse: 4
   status: draft
@@ -157,12 +157,12 @@
     - ["Send", 7]
     - ["to", [8, to]]
     - ["me", 9]
-    - ["the Oureias", 10, [11, uriah, "Οὐρείας"]]
+    - ["Oureias", [10, unrendered], [11, uriah, "Οὐρείας"]]
     - ["the Chettaios;", 12, [13, name, "Χετταῖος"]]
     - ["and", 14]
-    - ["sent", 15]
     - ["Ioab", [16, name, "Ἰωάβ"]]
-    - ["the Oureias", 17, [18, uriah, "Οὐρείας"]]
+    - ["sent", 15]
+    - ["Oureias", [17, unrendered], [18, uriah, "Οὐρείας"]]
     - ["to", [19, to]]
     - ["Dauid.", 20]
 
@@ -195,9 +195,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["said", 2]
     - ["Dauid", 3]
-    - ["to the Oureias,", 4, [5, uriah, "Οὐρείας"]]
+    - ["said", 2]
+    - ["to Oureias,", [4, unrendered], [5, uriah, "Οὐρείας"]]
     - ["Go down", 6]
     - ["into", 7]
     - ["your", 10]
@@ -408,7 +408,7 @@
     - ["scroll", 4]
     - ["saying,", 5]
     - ["Bring in", 6]
-    - ["the Oureias", 7, [8, uriah, "Οὐρείας"]]
+    - ["Oureias", [7, unrendered], [8, uriah, "Οὐρείας"]]
     - ["out of", 9]
     - ["opposite", 10]
     - ["of the powerful", 11, [13, attributive], [14, powerful, "κραταιός"]]
@@ -435,7 +435,7 @@
     - ["the city", 8, 9]
     - ["and", 10]
     - ["he/she/it put", 11]
-    - ["the Oureias", 12, [13, uriah, "Οὐρείας"]]
+    - ["Oureias", [12, unrendered], [13, uriah, "Οὐρείας"]]
     - ["into", 14]
     - ["the place", 15, 16]
     - ["where", [17, where, "οὗ"]]

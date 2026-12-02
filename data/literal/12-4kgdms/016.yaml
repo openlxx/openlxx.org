@@ -15,10 +15,10 @@
     - ["of Rhomelias", [6, name, "Ῥομελίας"]]
     - ["Achaz", 8]
     - ["son", 9]
-    - ["reigned", 7]
     - ["of Ioatham", 10]
     - ["king", 11]
-    - ["of Ioudas.", 12]
+    - ["of Ioudas", 12]
+    - ["reigned.", 7]
 
 - verse: 2
   status: draft
@@ -355,8 +355,8 @@
     - ["the king", 3, 4]
     - ["Achaz", 5]
     - ["commanded", 2]
-    - ["to the Oureias", 6, [7, uriah, "Οὐρείας"]]
-    - ["to the priest", 8, 9]
+    - ["to the Oureias", [6, unrendered], [7, uriah, "Οὐρείας"]]
+    - ["the priest", 8, 9]
     - ["saying,", 10]
     - ["Upon", 11]
     - ["the great", 12, [14, attributive], 15]

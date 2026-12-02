@@ -1502,9 +1502,10 @@
 - lemma: "βασίλισσα"
   senses:
     - sense: queen
+      apposition: person
       person: true
       gloss: ["queen", "queens"]
-      why: "A queen, the feminine of βασιλεύς \"king\": βασίλισσα Σαβά (3 Kingdoms 10:1-13), recalled as βασίλισσα νότου in Matthew 12:42 and Luke 11:31; Acts 8:27."
+      why: "A queen, the feminine of βασιλεύς \"king\": βασίλισσα Σαβά (3 Kingdoms 10:1-13), recalled as βασίλισσα νότου in Matthew 12:42 and Luke 11:31; Acts 8:27. A woman's name right after it is in apposition (βασίλισσα Ἐσθήρ, Esther 5:6); a land's name is its genitive (βασίλισσα Σαβά)."
 
 - lemma: "βάσκανος"
   senses:
@@ -1574,9 +1575,10 @@
 - lemma: "βασιλεύς"
   senses:
     - sense: king
+      apposition: person
       person: true
       gloss: ["king", "kings"]
-      why: "King (Genesis 17:6, 16, kings will come out of Abraham; Matthew 1:6; 2:1)."
+      why: "King (Genesis 17:6, 16, kings will come out of Abraham; Matthew 1:6; 2:1). A name marked person right after the singular title is in apposition, in its case (ὁ βασιλεὺς Σαλωμών \"the king Salomon\"); a land or people's name stays its genitive (ὁ βασιλεὺς Ἰσραήλ \"the king of Israel\")."
 
 - lemma: "βασιλεύω"
   senses:

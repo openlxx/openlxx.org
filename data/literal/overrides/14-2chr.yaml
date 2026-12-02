@@ -98,9 +98,6 @@
 - word: "2chr.35.3#37"
   subject: "it"
   why: "Οὐκ ἔστιν ὑμῖν ἆραι: a true impersonal with the infinitive, \"it is not for you to lift\"; \"he/she/it is not\" suggested a person."
-- word: "2chr.35.4#22"
-  english: "Salomon"
-  why: "βασιλέως Σαλωμών: Solomon in apposition to the king, not \"king of Solomon\" (title + name rule fault, as 4 Kingdoms 25:2)."
 - word: "2chr.35.5#8"
   tag: "N-APF"
   why: "κατὰ τὰς διαιρέσεις: accusative after κατά with its article; the New Testament reading N-NPF failed the article agreement."
@@ -125,9 +122,6 @@
 - word: "2chr.35.15#41"
   sense: because
   why: "ὅτι οἱ ἀδελφοὶ αὐτῶν ... ἡτοίμασαν αὐτοῖς: the reason they need not leave their posts."
-- word: "2chr.35.16#30"
-  english: "Ioseias"
-  why: "τοῦ βασιλέως Ἰωσεία: Josiah in apposition to the king, not \"the king of Josiah\" (as 4 Kingdoms 23:23)."
 - word: "2chr.35.19a#9"
   tag: "N-APN"
   why: "τὰ θαραφείν: plural here, with the plural article (as 4 Kingdoms 23:24)."
@@ -199,9 +193,6 @@
 - word: "2chr.36.9#3"
   after: "[was]"
   why: "Ὀκτὼ ἐτῶν Ἰεχονίας ...: verbless (as 36:2)."
-- word: "2chr.36.10#8"
-  english: "Nabouchodonosor"
-  why: "ὁ βασιλεὺς Ναβουχοδονοσόρ: in apposition, not \"the king of Nebuchadnezzar\" (as 4 Kingdoms 8:29)."
 - word: "2chr.36.10#22"
   sense: make-king
   why: "ἐβασίλευσεν Σεδεκίαν: with an object, \"made Zedekiah king\" (as 4 Kingdoms 24:17); \"reigned Zedekiah\" was false."
@@ -226,35 +217,6 @@
 - word: "2chr.36.18#11"
   tag: "A-APN"
   why: "τὰ μικρά: neuter plural with τὰ σκεύη; the New Testament reading A-NSF failed the article agreement."
-- verse: "2chr.16.4"
-  why: "ἤκουσεν υἱὸς Ἁδὲρ τοῦ βασιλέως Ἀσά: Ben-hadad (\"son of Hadad\") is the subject and King Asa the genitive object of ἤκουσεν; the rules moved υἱός alone and took Hadad as the verb's object (\"son heard Hadad the king of Asa\"), a false statement, also with a (tag \"N-GSM\") on Ἁδέρ (rule fault ursinia-vff.63 (1); pinned as 3 Kingdoms 15:20)."
-  literal:
-    - ["And", 1]
-    - ["son", 3]
-    - ["of Hader", [4, name, "Ἁδέρ"]]
-    - ["heard", 2]
-    - ["the king", 5, 6]
-    - ["Asa,", [7, name, "Ἀσά"]]
-    - ["and", 8]
-    - ["sent", 9]
-    - ["to", [10, to]]
-    - ["the rulers", 11, 12]
-    - ["of his", 15]
-    - ["power", [13, absorbed], 14]
-    - ["upon", 16]
-    - ["the cities", 17, 18]
-    - ["of Israel,", 19]
-    - ["and", 20]
-    - ["struck", 21]
-    - ["Io", [22, unrendered], [23, name, "Ἰώ"]]
-    - ["and", 24]
-    - ["Dano", [25, unrendered], [26, name, "Δανώ"]]
-    - ["and", 27]
-    - ["Abelman", [28, unrendered], [29, name, "Ἀβελμάν"]]
-    - ["and", 30]
-    - ["all", 31]
-    - ["the surrounding regions", 32, [33, surrounding-region, "περίχωρος"]]
-    - ["of Nephthalei.", [34, name, "Νεφθαλεί"]]
 - word: "2chr.16.6#18"
   english: "her/its"
   why: "τὰ ξύλα αὐτῆς: the timbers of Ramah, a town; the feminine with a thing meant is open, not \"her\"."
@@ -330,10 +292,6 @@
 - word: "2chr.17.14#2"
   after: "[is]"
   why: "καὶ οὗτος ἀριθμὸς αὐτῶν: verbless; \"And this their number\" does not read."
-- word: "2chr.17.16#5"
-  sense: unrendered
-  english: "of"
-  why: "τοῦ Ζαρεί: the article before a father's name is unrendered (\"of Zichri\"); with the non-default sense the rules wrote \"of the Zichri\"."
 - word: "2chr.17.16#6"
   sense: zichri
   why: "Μασαίας τοῦ Ζαρεί: his father, τοῦ with a man's name after a man's name as a patronymic; sense zichri, a man, not a clan."
@@ -416,12 +374,6 @@
 - word: "2chr.18.32#11"
   subject: "he/she/it"
   why: "ὅτι οὐκ ἦν βασιλεὺς Ἰσραήλ: the predicate needs its subject; \"saw that was not king\" does not read."
-- word: "2chr.19.2#7"
-  after: "[one]"
-  why: "Ἰοὺ ὁ τοῦ Ἁνανεί: \"the [one] of Hanani\", his son; \"the of Hanani\" does not read."
-- word: "2chr.19.2#16"
-  english: "Iosaphat"
-  why: "Βασιλεὺς Ἰωσαφάτ: vocative with the name in apposition, not \"King of Jehoshaphat\"."
 - word: "2chr.19.2#17"
   sense: question
   why: "εἰ ἁμαρτωλῷ σὺ βοηθεῖς ...; εἰ opening a direct question."
@@ -655,9 +607,6 @@
 - word: "2chr.26.1#17"
   sense: make-king
   why: "ἐβασίλευσαν αὐτόν: causative, \"made him king\", as 4 Kingdoms 14:21."
-- word: "2chr.26.1#23"
-  english: "Amaseias"
-  why: "τοῦ πατρὸς αὐτοῦ Ἀμασείου: the name is in apposition to \"his father\"; \"his father of Amaziah\" made Amaziah the son (rule fault, vff.66 (1): a name apposition after a noun with a possessive)."
 - word: "2chr.26.2#7"
   english: "her/it"
   why: "ἐπέστρεψεν αὐτήν: Elath, a town; a feminine with no noun is \"her/it\" (the name counted as a person)."
@@ -931,7 +880,6 @@
   why: "ἐξεπόρνευσαν τοὺς κατοικοῦντας: causative with a person as object."
 - word: "2chr.21.12#17"
   tag: "N-GSM"
-  english: "Dauid"
   why: "θεὸς πατρός σου Δαυείδ: David is the father, genitive in apposition; left behind as nominative it read \"says David\" (a wrong speaker)."
 - word: "2chr.21.13#8"
   sense: prostitute
@@ -958,21 +906,12 @@
 - word: "2chr.22.1#23"
   tag: "T-NSN"
   why: "Agrees with λῃστήριον, the subject (#22)."
-- word: "2chr.22.1#32"
-  subject: ""
-  why: "ἐβασίλευσεν Ὀχοζείας υἱὸς Ἰωράμ: \"Ahaziah son reigned over Joram\" (ursinia-vff.66 (2)); Greek order kept with #35, as 4 Kingdoms 8:25."
-- word: "2chr.22.1#35"
-  english: "of Ioram"
-  why: "υἱὸς Ἰωράμ: the son's father, not the one reigned over (as 4 Kingdoms 8:25)."
 - word: "2chr.22.2#16"
   english: "his/its"
   why: "τῇ μητρὶ αὐτοῦ: Ahaziah's mother; open form (as 20:31)."
 - word: "2chr.22.2#17"
   before: "[was]"
   why: "ὄνομα τῇ μητρὶ αὐτοῦ Γοθολία: verbless (as 20:31)."
-- word: "2chr.22.5#11"
-  english: "son"
-  why: "μετὰ Ἰωρὰμ υἱοῦ Ἀχαάβ: υἱοῦ is in apposition to Joram and shares his helper; \"with Joram of son of Ahab\" (ursinia-vff.66 (1))."
 - word: "2chr.22.8#17"
   tag: "N-GSM"
   why: "τοὺς ἀδελφοὺς Ὀχοζεία: genitive, Ahaziah's brothers; the 4 Kingdoms row reads the vocative, which opened speech."
@@ -988,9 +927,6 @@
 - word: "2chr.22.11#7"
   tag: "N-GSM"
   why: "υἱὸν Ὀχοζεία: genitive, son of Ahaziah (as 22:8)."
-- word: "2chr.22.11#35"
-  english: "Ioram"
-  why: "τοῦ βασιλέως Ἰωράμ: in apposition, not \"the king of Joram\" (as 4 Kingdoms 11:2)."
 - word: "2chr.22.11#49"
   subject: "he/she/it"
   why: "καὶ οὐκ ἀπέκτεινεν αὐτόν: Athaliah (just named) did not kill him; with no pronoun Jehosheba was the one not killing (as 4 Kingdoms 11:2)."
@@ -1015,9 +951,6 @@
 - word: "2chr.23.8#31"
   sense: dissolve
   why: "οὐ κατέλυσεν τὰς ἐφημερίας: did not dissolve (dismiss) the shifts, not \"lodge\"."
-- word: "2chr.23.9#15"
-  english: "Dauid"
-  why: "τοῦ βασιλέως Δαυείδ: David in apposition, not \"the king of David\" (as 4 Kingdoms 11:10, ursinia-vff.66 (1))."
 - word: "2chr.23.11#12"
   tag: "A-ASN"
   why: "ἔδωκεν ἐπ’ αὐτὸν τὸ βασίλειον: the thing given (accusative); read as nominative it became the subject, \"the royal gave\" (as 4 Kingdoms 11:12)."
@@ -1094,9 +1027,6 @@
 - word: "2chr.24.20#2"
   tag: "N-NSN"
   why: "πνεῦμα θεοῦ ἐνέδυσεν τὸν Ἀζαρίαν: the spirit is the subject; read as accusative the verb got \"he/she/it\"."
-- word: "2chr.24.20#7"
-  after: "[one]"
-  why: "τὸν τοῦ Ἰωδᾶε: \"the [one] of Jehoiada\" (as josh.13.22#4)."
 - word: "2chr.24.20#13"
   subject: "he/she/it"
   why: "καὶ ἀνέστη after πνεῦμα θεοῦ ἐνέδυσεν τὸν Ἀζαρίαν: Azariah stood up, not the spirit."
@@ -1160,12 +1090,6 @@
     - ["in", 46]
     - ["the grave", 47, [48, grave, "τάφος"]]
     - ["of the kings.", 49, 50]
-- word: "2chr.24.26#7"
-  after: "[one]"
-  why: "Ζαβὲλ ὁ τοῦ Σαμά: \"the [one] of Shimeah\" (as josh.14.6#15)."
-- word: "2chr.24.26#14"
-  after: "[one]"
-  why: "Ζωζαβὲδ ὁ τοῦ Σομαιώθ: as #7."
 - word: "2chr.25.1#19"
   english: "his/its"
   why: "τῇ μητρὶ αὐτοῦ: Amaziah's mother; open form, as 24:1."
@@ -1189,7 +1113,6 @@
   why: "τί ποιήσω: \"what will I do\"."
 - word: "2chr.25.9#30"
   sense: most
-  english: "most"
   why: "πλεῖστα: the superlative of πολύς, \"most\", not \"most many\" (the superlative rule doubled it to \"most most\")."
 - word: "2chr.25.15#8"
   subject: "he/she/it"
@@ -1285,7 +1208,6 @@
   why: "ὅτι gives the reason (most of the people had not purified)."
 - word: "2chr.30.18#2"
   sense: most
-  english: "most"
   why: "πλεῖστον τοῦ λαοῦ: the superlative, \"most of the people\", not \"most many\"."
 - word: "2chr.30.18#15"
   tag: "V-2AAI-3P"
@@ -1326,9 +1248,6 @@
 - word: "2chr.31.14#5"
   sense: heman
   why: "Κωρὴ ὁ τοῦ Αἱμάν: a Levite family of the singers' name, Heman, not Hemam the Horite (Gen 36:22)."
-- word: "2chr.31.14#4"
-  english: "[son] of"
-  why: "ὁ τοῦ Αἱμάν: \"the [son] of Heman\"; the rules wrote \"the of\" (rule fault, ursinia-vff.63 (5))."
 - word: "2chr.31.14#10"
   before: "[was]"
   why: "Κωρὴ ... κατὰ ἀνατολὰς ἐπὶ τῶν δομάτων: verbless; Kore [was] over the gifts."
@@ -1466,9 +1385,6 @@
 - word: "2chr.33.23#14"
   english: "Amos"
   why: "υἱὸς Ἀμώς: Amon himself, the son (of Manasseh), is the subject; \"son of Amon\" made another man."
-- word: "2chr.33.25#12"
-  english: "Amos"
-  why: "ἐπὶ τὸν βασιλέα Ἀμώς: Amon in apposition to the king, not \"the king of Amon\" (as 4 Kgdms 21:24)."
 - word: "2chr.33.25#14"
   sense: make-king
   why: "ἐβασίλευσεν ὁ λαὸς τῆς γῆς τὸν Ἰωσείαν: transitive, the people made Josiah king; \"reigned over the earth\" made the people's genitive the verb's object (as 4 Kgdms 21:24)."
@@ -1631,17 +1547,6 @@
     - ["God", 19]
     - ["of their", 21]
     - ["father.", 20]
-- word: "2chr.34.15#21"
-  sense: unrendered
-  english: "to"
-  why: "τῷ Σαφάν: the article before a name is unrendered; the shaphan sense is not the lemma's name sense, so the rule gave \"the Shaphan\" (as 2 Kgdms 6:7)."
-- word: "2chr.34.20#18"
-  sense: unrendered
-  english: "to"
-  why: "As 34:15#21."
-- word: "2chr.34.20#20"
-  english: "the"
-  why: "τῷ Σαφὰν τῷ γραμματεῖ: the scribe is Shaphan's apposition and shares his \"to\"; \"to Shaphan to the scribe\" read as two men."
 - word: "2chr.34.33#39"
   english: "God"
   why: "Κυρίου θεοῦ πατέρων αὐτοῦ: \"[the] Lord God of his fathers\"; θεοῦ in apposition (as 2chr.27.6#11)."
@@ -1799,9 +1704,6 @@
 - word: "2chr.8.10#2"
   after: "[were]"
   why: "καὶ οὗτοι ἄρχοντες τῶν προστατῶν: verbless clause."
-- word: "2chr.8.10#7"
-  english: "Salomon"
-  why: "βασιλέως Σαλωμών: the name in apposition, \"of king Solomon\", not \"of king of Solomon\" (rule fault: βασιλεύς + name, ursinia-vff.66)."
 - word: "2chr.8.11#15"
   english: "her"
   why: "ᾠκοδόμησεν αὐτῇ: the daughter of Pharaoh, the only feminine before it; the open form came from the nearer thing οἶκον, which is masculine."
@@ -1896,7 +1798,6 @@
   sense: pure
   why: "χρυσοῖ καθαροί: pure gold pieces, as χρυσίον καθαρόν \"pure gold\"; not \"clean\"."
 - word: "2chr.9.20#7"
-  english: "Salomon"
   after: "[were]"
   why: "τοῦ βασιλέως Σαλωμών: the name in apposition, \"of the king Solomon\" (rule fault: βασιλεύς + name). πάντα τὰ σκεύη ... χρυσίου: verbless clause, \"[were] of gold\"."
 - word: "2chr.9.20#20"
@@ -1941,9 +1842,6 @@
 - word: "2chr.9.28#6"
   before: "[was]"
   why: "ἡ ἔξοδος τῶν ἵππων ἐξ Αἰγύπτου: verbless clause."
-- word: "2chr.9.29#35"
-  english: "son"
-  why: "Ἰεροβοὰμ υἱοῦ Ναβάτ: υἱοῦ in apposition shares Jeroboam's helper (as 3 Kgdms 12:15)."
 - word: "2chr.10.1#6"
   sense: because
   why: "ὅτι gives the reason Rehoboam goes to Shechem (as 3 Kgdms 12:1)."
@@ -2062,9 +1960,6 @@
 - word: "2chr.10.15#15"
   sense: set-up
   why: "Ἀνέστησεν Κύριος τὸν λόγον: transitive, set up (fulfilled) his word; \"stood up his word\" read intransitive."
-- word: "2chr.10.15#29"
-  english: "son"
-  why: "Ἰεροβοὰμ υἱοῦ Ναβάτ: υἱοῦ in apposition shares Jeroboam's helper (as 3 Kgdms 12:15)."
 - word: "2chr.10.16#2"
   sense: all
   why: "παντὸς Ἰσραήλ: \"of all Israel\"."
@@ -2094,9 +1989,6 @@
 - word: "2chr.28.5#22"
   sense: also
   why: "καὶ γάρ: \"for also\"."
-- word: "2chr.28.6#4"
-  after: "[one]"
-  why: "Φάκεε ὁ τοῦ Ῥομελιά: \"the [one] of Remaliah\" (as 24:26)."
 - word: "2chr.28.9#26"
   english: "God"
   why: "Κυρίου θεοῦ τῶν πατέρων ὑμῶν: θεοῦ in apposition, \"[the] Lord God of your fathers\" (as 19:7)."
@@ -2109,15 +2001,6 @@
 - word: "2chr.28.11#16"
   after: "[is]"
   why: "ὀργὴ Κυρίου ἐφ’ ὑμῖν: verbless."
-- word: "2chr.28.12#9"
-  after: "[one]"
-  why: "Οὐδειὰ ὁ τοῦ Ἰωανού: \"the [one] of Johanan\" (as 24:26)."
-- word: "2chr.28.12#14"
-  after: "[one]"
-  why: "As #9."
-- word: "2chr.28.12#19"
-  after: "[one]"
-  why: "As #9."
 - word: "2chr.28.13#12"
   sense: because
   why: "ὅτι εἰς τὸ ἁμαρτάνειν ...: the reason not to bring the captives in."
@@ -2196,9 +2079,6 @@
 - word: "2chr.29.11#5"
   sense: because
   why: "ὅτι ἐν ὑμῖν ᾑρέτικεν gives the reason not to pause."
-- word: "2chr.29.12#24"
-  after: "[one]"
-  why: "Κεὶς ὁ τοῦ Ἀβδεί: \"the [one] of Abdi\" (as 24:26)."
 - word: "2chr.29.14#4"
   english: "of whom"
   why: "τῶν υἱῶν ὧν Αἱμάν: \"of the sons of whom Heman\": persons, \"whom\", not \"which\"."
@@ -2709,9 +2589,6 @@
 - word: "2chr.13.2#11"
   before: "[was]"
   why: "ὄνομα τῇ μητρὶ αὐτοῦ Μααχά: verbless (as 2chr.26.3#19)."
-- word: "2chr.13.6#4"
-  after: "[one]"
-  why: "Ἰεροβοὰμ ὁ τοῦ Ναβάτ: \"the [one] of Nebat\" (as 2chr.24.26#7)."
 - word: "2chr.13.6#16"
   sense: master
   why: "ἀνέστη ἀπὸ τοῦ κυρίου αὐτοῦ: Jeroboam rose against his human lord (Solomon), not God."
@@ -3223,14 +3100,7 @@
     - ["house", 41]
     - ["of [the] Lord", 42]
     - ["ordered.", 33]
-- word: "2chr.32.32#19"
-  english: "the"
-  why: "Ἠσαίου υἱοῦ Ἀμὼς τοῦ προφήτου: apposition, \"Amoz the prophet\" as the Greek's agreement allows (Isaiah's title); \"of the prophet\" added a third person (as 2chr.29.25#25)."
 # Coordinator cross-range fixes
-- word: "2chr.5.12#10"
-  sense: unrendered
-  english: "to"
-  why: "τῷ Αἱμάν: \"to Heman\"; the article before a name's second sense was rendered \"the\" (rule fault, as 1chr.24.12#5)."
 - verse: "2chr.33.12"
   why: "τοῦ κυρίου θεοῦ αὐτοῦ: θεοῦ in apposition, \"of the Lord his God\"; the rules gave \"of the Lord of his God\", and an english override cannot remove the possessive's \"of\" (as 2chr.31.20)."
   literal:

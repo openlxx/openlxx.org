@@ -1045,28 +1045,6 @@
     - ["until", 42]
     - ["this", 45]
     - ["day.", [43, absorbed], 44]
-- verse: "josh.11.1"
-  why: "Ἰαβεὶς βασιλεὺς Ἁσώρ: Ἁσώρ is the genitive of βασιλεύς, \"king of Hazor\", and moves with the subject; the rules made it ἤκουσεν's object, \"Jabesh king heard Hazor\" (a wrong object; rule fault: an indeclinable name right after an anarthrous title noun in a moved subject is its genitive, even with a (tag \"N-GSF\") override it stayed behind the verb). Jabesh: the Greek gives that name, as at 1 Kingdoms 12:9 (Ἰαβείς)."
-  literal:
-    - ["But", 2]
-    - ["as", 1]
-    - ["Iabeis", [4, name, "Ἰαβείς"]]
-    - ["king", 5]
-    - ["of Hasor", [6, name, "Ἁσώρ"]]
-    - ["heard,", 3]
-    - ["he/she/it sent", 7]
-    - ["to", [8, to]]
-    - ["Iobab", [9, name, "Ἰωβάβ"]]
-    - ["king", 10]
-    - ["of Marron", [11, name, "Μαρρών"]]
-    - ["and", 12]
-    - ["to", [13, to]]
-    - ["king", 14]
-    - ["of Symoon", [15, name, "Συμοών"]]
-    - ["and", 16]
-    - ["to", [17, to]]
-    - ["king", 18]
-    - ["of Azeiph,", [19, name, "Ἀζείφ"]]
 - word: "josh.11.5#11"
   sense: same
   english: "same"
@@ -1792,18 +1770,12 @@
 - word: "josh.13.21#32"
   sense: zur
   why: "τὸν Σούρ: Zur the Midianite ruler, as num.31.8; not the wilderness of Shur."
-- word: "josh.13.22#4"
-  after: "[one]"
-  why: "τὸν τοῦ Βεώρ: the article with a genitive and no noun of its own, \"the [one] of Beor\"; the rules wrote \"the of Beor\" (rule fault: the article taken with the noun after the genitive, τὸν μάντιν)."
 - word: "josh.13.31#17"
   english: "to the"
   why: "τοῖς υἱοῖς Μαχείρ: the receivers, after a comma; the rules took the dative inside ἐν Βασανείτιδι and gave no \"to\" (rule fault: a preposition's reach past a comma)."
 - word: "josh.14.4#1"
   sense: because
   why: "ὅτι ἦσαν οἱ υἱοὶ Ἰωσὴφ δύο φυλαί: the reason the count comes out without Levi."
-- word: "josh.14.6#15"
-  after: "[one]"
-  why: "Χαλὲβ ὁ τοῦ Ἰεφοννή ὁ Κενεζαῖος: \"the [one] of Jephunneh\"; the rules wrote \"the of Jephunneh\" (rule fault, as josh.13.22#4)."
 - word: "josh.14.7#26"
   english: "his/its"
   why: "κατὰ τὸν νοῦν αὐτοῦ: a person's mind (Caleb's or Moses'); the rules took the nearest thing, λόγον, \"its\"; open form."

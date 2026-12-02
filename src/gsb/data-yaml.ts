@@ -141,9 +141,10 @@ export interface GlossSense {
   readonly readable?: string;
   readonly verb?: readonly string[];
   readonly person?: true;
+  readonly female?: true;
   readonly gentilic?: true;
   readonly intransitive?: true;
-  readonly apposition?: true;
+  readonly apposition?: true | "person";
   readonly dative?: string;
   readonly genitive?: string;
   readonly comparative?: string;

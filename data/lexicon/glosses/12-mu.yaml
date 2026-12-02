@@ -620,6 +620,7 @@
 - lemma: "Μακεδών"
   senses:
     - sense: macedonian
+      gentilic: true
       person: true
       plural: "Makedones"
       gloss: ["Makedon", "Makedones"]
@@ -3271,6 +3272,7 @@
 - lemma: "Μῆδος"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Medoi"
       gloss: ["Medos", "Medoi"]
@@ -4328,6 +4330,7 @@
 - lemma: "Μωαβῖτις"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Moabitides"
       gloss: ["Moabitis", "Moabitides"]

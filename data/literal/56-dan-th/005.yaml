@@ -799,7 +799,7 @@
   literal:
     - ["and", 1]
     - ["Dareios", [2, name, "Δαρεῖος"]]
-    - ["the Medos", [3, unrendered], [4, name, "Μῆδος"]]
+    - ["the Medos", 3, [4, name, "Μῆδος"]]
     - ["took along", 5]
     - ["the kingdom,", 6, 7]
     - ["being", 8]

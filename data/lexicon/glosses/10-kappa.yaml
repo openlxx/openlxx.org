@@ -3790,6 +3790,7 @@
 - lemma: "Κήτιος"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Ketioi"
       gloss: ["Ketios", "Ketioi"]
@@ -3837,6 +3838,7 @@
 - lemma: "Κιτιαῖος"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Kitiaioi"
       gloss: ["Kitiaios", "Kitiaioi"]
@@ -3883,6 +3885,7 @@
 - lemma: "Κιτιεύς"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Kitieis"
       gloss: ["Kitieus", "Kitieis"]
@@ -3891,6 +3894,7 @@
 - lemma: "Κίτιος"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Kitioi"
       gloss: ["Kitios", "Kitioi"]
@@ -5047,6 +5051,7 @@
 - lemma: "Κρής"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Kretes"
       gloss: ["Kres", "Kretes"]

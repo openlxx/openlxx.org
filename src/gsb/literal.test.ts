@@ -245,13 +245,16 @@ const genVerses: TableVerse[] = [
   "10-2kgdms",
   "11-3kgdms",
   "12-4kgdms",
+  "13-1chr",
   "14-2chr",
   "16-2esd",
+  "17-esth",
   "29-song",
   "47-isa",
   "48-jer",
   "52-ezek",
   "55-dan",
+  "56-dan-th",
 ].flatMap((b) => readGreekTable(`data/greek/${b}.tsv`));
 const verseMap = new Map<string, WordRow[]>();
 for (const [r, ws] of genVerses) if (!verseMap.has(r)) verseMap.set(r, ws);
@@ -591,6 +594,39 @@ has("jer.5.9", "my soul will not avenge");
 has("jer.2.29", "Why do you speak to me?");
 has("2kgdms.19.11", "Why do you come to be last");
 has("ruth.1.11", "why do you go with me?");
+// Round 2 (#72-#83): names and appositions.
+// A name whose sense is not called `name` is still a name: no article.
+has("2chr.18.23", "struck Michaias");
+// A person's name after a title with (apposition person) is in apposition,
+// in the title's case, with no "of"; a land's or people's name stays the
+// genitive; a woman's name only after a feminine title.
+has("3kgdms.15.18", "the king Asa sent");
+has("3kgdms.4.1", "the king Salomon was reigning");
+has("3kgdms.1.37", "of the king Dauid");
+has("isa.41.21", "the king of Iakob");
+has("esth.5.6", "queen Esther");
+has("esth.2.17", "the king fell in love with Esther");
+// The genitive right after a kin noun or title is its own, even when the
+// verb takes a genitive: the subject moves whole, and no "over".
+has("4kgdms.13.1", "Ioachas son of Eiou reigned");
+lacks("4kgdms.13.1", "over Eiou");
+has("gen.36.32", "Balak son of Beor reigned");
+has("2kgdms.8.9", "Thouou the king of Hemath heard");
+// (but "the king" alone, and a kin noun with a possessive, leave the
+// genitive to the verb)
+has("3kgdms.12.15", "the king did not hear the people");
+has("gen.26.5", "your father obeyed my voice");
+// An anarthrous υἱός before a name is in apposition to the name before it.
+has("2esd.13.4", "upon Rhamoth son of Oureia");
+// After a name, the article + τοῦ + a name is the patronymic.
+has("josh.24.9", "Balak the [one] of Sepphor king of Moab");
+has("1chr.27.16", "Eliezer governing the [one] of Zechrei");
+// A name after a person noun with a possessive is in apposition and shares
+// its helper.
+has("3kgdms.8.53", "in hand of your bondman Moyses");
+// A gentilic keeps its article; a name after ἐγώ is its apposition.
+has("dan-th.5.31", "Dareios the Medos");
+has("dan.10.7", "I Daniel saw");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

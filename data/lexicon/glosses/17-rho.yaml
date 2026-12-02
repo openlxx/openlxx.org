@@ -980,6 +980,7 @@
 - lemma: "Ῥόδιος"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Rhodioi"
       gloss: ["Rhodios", "Rhodioi"]
@@ -1211,6 +1212,7 @@
 - lemma: "Ῥωμαῖος"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Rhomaioi"
       gloss: ["Rhomaios", "Rhomaioi"]

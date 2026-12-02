@@ -482,34 +482,6 @@
 - word: "1kgdms.8.19#16"
   subject: ""
   why: "ἀλλ’ ἢ βασιλεὺς ἔσται ἐφ’ ἡμᾶς: βασιλεύς is the subject, \"king will be upon us\"; the rules made it a predicate with \"he\", a subject the Greek does not have."
-- verse: "1kgdms.7.7"
-  why: "καὶ ἀκούουσιν οἱ υἱοὶ Ἰσραήλ: Ἰσραήλ is the genitive of υἱοί, \"the sons of Israel hear\"; the rules took the name as the genitive object of ἀκούω (\"the sons hear Israel\", a wrong object: rule fault)."
-  literal:
-    - ["And", 1]
-    - ["the Phylistieim", 3, [4, name, "ἀλλόφυλος"]]
-    - ["heard", 2]
-    - ["that", 5]
-    - ["all", 7]
-    - ["the sons", 8, 9]
-    - ["of Israel", 10]
-    - ["were assembled", [6, assemble, "συναθροίζω"]]
-    - ["into", 11]
-    - ["Massephath,", [12, name, "Μασσηφάθ"]]
-    - ["and", 13]
-    - ["satraps", [15, satrap, "σατράπης"]]
-    - ["of Phylistieim", [16, name, "ἀλλόφυλος"]]
-    - ["went up", 14]
-    - ["upon", 17]
-    - ["Israel;", 18]
-    - ["and", 19]
-    - ["the sons", 21, 22]
-    - ["of Israel", 23]
-    - ["hear,", 20]
-    - ["and", 24]
-    - ["feared", 25]
-    - ["from", 26]
-    - ["face", 27]
-    - ["of Phylistieim.", [28, name, "ἀλλόφυλος"]]
 - verse: "1kgdms.8.18"
   why: "καὶ οὐκ ἐπακούσεται Κύριος ὑμῶν: ὑμῶν is the genitive object of ἐπακούω, \"[the] Lord will not listen to you\"; the rules made it a possessive \"your [the] Lord\" and left the verb without its object (rule fault: a genitive pronoun after the subject of a genitive-object verb). Κύριος is God (kyrios-check). οὗ ἐξελέξασθε is the relative attracted to βασιλέως, \"whom\", not the adverb \"where\"; ὅτι gives the reason."
   literal:
@@ -873,9 +845,6 @@
 - word: "1kgdms.9.3#29"
   tag: "N-APF"
   why: "τὰς ὄνους: feminine with the article; the form row (Genesis) is masculine."
-- word: "1kgdms.9.4#28"
-  sense: land
-  why: "τῆς γῆς Ἰακείμ: the land named, as γῆς Σελχά before it; the name's override sense hid it from the land rule."
 - word: "1kgdms.9.4#29"
   sense: jakim
   why: "διὰ τῆς γῆς Ἰακείμ: a land passed through in the search for the asses, after τῆς γῆς Σελχά and τῆς γῆς Ἐασακέμ, not the sons of Ἰακείμ, a station of the wilderness march (Deuteronomy 10:6)."
@@ -1590,9 +1559,6 @@
 - word: "1kgdms.22.14#18"
   sense: son-in-law
   why: "γαμβρὸς τοῦ βασιλέως: David is Saul's son-in-law; the form row gives father-in-law (Exodus)."
-- word: "1kgdms.22.16#5"
-  english: "Saoul"
-  why: "ὁ βασιλεὺς Σαούλ: apposition, \"the king Saul\", not \"the king of Saul\"."
 - word: "1kgdms.22.17#13"
   tag: "V-PAM-2P"
   why: "Προσαγάγετε καὶ θανατοῦτε: a command joined to an imperative, not \"you put to death\"."
