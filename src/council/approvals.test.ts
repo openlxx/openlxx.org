@@ -28,7 +28,8 @@ const accepted = async (db: Db, ref: string) => {
 async function council(db: Db, size: number) {
   await db.query("UPDATE users SET active = false WHERE active");
   const admin = await user(db, "admin");
-  const rest = await Promise.all(Array.from({ length: size - 1 }, () => user(db)));
+  const rest = [];
+  for (let i = 1; i < size; i++) rest.push(await user(db));
   return [admin, ...rest];
 }
 

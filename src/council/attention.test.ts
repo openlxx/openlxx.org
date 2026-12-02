@@ -19,7 +19,9 @@ const user = async (db: Db, name = `attention-${randomUUID()}`) =>
 /** A council of exactly these new members: everyone else is deactivated, inside the rollback. */
 async function council(db: Db, ...names: string[]) {
   await db.query("UPDATE users SET active = false WHERE active");
-  return Promise.all(names.map((n) => user(db, `${n}-${randomUUID()}`)));
+  const ids = [];
+  for (const n of names) ids.push(await user(db, `${n}-${randomUUID()}`));
+  return ids;
 }
 
 /** What needs MEMBER on the verse REF, as "kind vNUMBER (approved)" or "thread by WHO". */

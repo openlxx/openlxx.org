@@ -52,11 +52,10 @@ export function membersRouter({ render }: { render: RenderPage }): express.Route
     status = 200
   ): Promise<void> => {
     const db = councilDb(req);
-    const [members, invites, waiting] = await Promise.all([
-      listMembers(db),
-      listPendingInvites(db),
-      countWaiting(db),
-    ]);
+    // One after another: db may be a single client (#180).
+    const members = await listMembers(db);
+    const invites = await listPendingInvites(db);
+    const waiting = await countWaiting(db);
     res
       .status(status)
       .set("Cache-Control", "no-store")

@@ -7,6 +7,10 @@ import pg from "pg";
 import { CSRF_COOKIE } from "./auth.js";
 import { LOCAL_CONNECTION_STRING, poolConfig } from "./db.js";
 
+// A deprecation throws where it happens, so overlapping queries on one client
+// (pg@9 makes them an error, #180) fail the test that runs them.
+process.throwDeprecation = true;
+
 const connect = async (): Promise<pg.Client> => {
   const client = new pg.Client(poolConfig({ connectionString: LOCAL_CONNECTION_STRING }));
   await client.connect();
