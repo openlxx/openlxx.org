@@ -207,7 +207,7 @@
     - ["of Amram;", [2, name, "Ἀμβράμ"]]
     - ["Aaron", 3]
     - ["and", 4]
-    - ["Moses.", 5]
+    - ["Moses.", [5, name, "Μωσῆς"]]
     - ["And", 6]
     - ["Aaron", 8]
     - ["was parted", [9, infinitive], [7, part, "διαστέλλω"]]
@@ -410,7 +410,7 @@
     - ["and", 12]
     - ["housed", 13]
     - ["in", 14]
-    - ["Jerusalem", 15]
+    - ["Jerusalem", [15, name, "Ἰερουσαλήμ"]]
     - ["until", 16]
     - ["age.", 17]
 

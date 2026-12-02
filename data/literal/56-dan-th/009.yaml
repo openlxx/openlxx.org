@@ -42,7 +42,7 @@
     - ["into", 19]
     - ["fulfillment", [20, fulfillment, "συμπλήρωσις"]]
     - ["of desolation", 21]
-    - ["of Jerusalem,", 22]
+    - ["of Jerusalem,", [22, name, "Ἰερουσαλήμ"]]
     - ["seventy", 23]
     - ["years.", 24]
 
@@ -156,7 +156,7 @@
     - ["and", 17]
     - ["to the [ones] indwelling", 18, [19, indwell, "ἐνοικέω"]]
     - ["in", 20]
-    - ["Jerusalem", 21]
+    - ["Jerusalem", [21, name, "Ἰερουσαλήμ"]]
     - ["and", 22]
     - ["all", 23]
     - ["Israel,", 24]
@@ -302,7 +302,7 @@
     - ["according to", 30]
     - ["the [things] having come to be", 31, 32]
     - ["in", 33]
-    - ["Jerusalem.", 34]
+    - ["Jerusalem.", [34, name, "Ἰερουσαλήμ"]]
 
 - verse: 13
   status: draft
@@ -408,7 +408,7 @@
     - ["from", 15]
     - ["your", 18]
     - ["city", [16, absorbed], 17]
-    - ["Jerusalem,", 19]
+    - ["Jerusalem,", [19, name, "Ἰερουσαλήμ"]]
     - ["of mountain", 20]
     - ["holy", 21]
     - ["of you;", 22]
@@ -421,7 +421,7 @@
     - ["and", 30]
     - ["of our", 33]
     - ["fathers", [31, absorbed], 32]
-    - ["Jerusalem", 34]
+    - ["Jerusalem", [34, name, "Ἰερουσαλήμ"]]
     - ["and", 35]
     - ["your", 38]
     - ["people", [36, absorbed], 37]
@@ -687,7 +687,7 @@
     - ["of answering", [8, infinitive], 9]
     - ["and", 10]
     - ["of building", [11, infinitive], 12]
-    - ["Jerusalem", 13]
+    - ["Jerusalem", [13, name, "Ἰερουσαλήμ"]]
     - ["until", 14]
     - ["anointed", 15]
     - ["governing", [16, govern, "ἡγέομαι"]]

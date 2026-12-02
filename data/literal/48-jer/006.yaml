@@ -11,7 +11,7 @@
     - ["sons", 2]
     - ["of Benjamin,", 3]
     - ["out of [the] midst", 4, [5, midst]]
-    - ["of Jerusalem,", [6, unrendered], 7]
+    - ["of Jerusalem,", [6, unrendered], [7, name, "Ἰερουσαλήμ"]]
     - ["and", 8]
     - ["in", 9]
     - ["Tekoa", [10, name, "Θεκοῦε"]]
@@ -115,7 +115,7 @@
     - ["trees,", [6, absorbed], 7]
     - ["pour out", [9, pour-out, "ἐκχέω"]]
     - ["upon", 10]
-    - ["Jerusalem", 11]
+    - ["Jerusalem", [11, name, "Ἰερουσαλήμ"]]
     - ["power;", 12]
     - ["O", 13]
     - ["false", [15, "false", "ψευδής"]]
@@ -155,7 +155,7 @@
   status: draft
   literal:
     - ["you will be disciplined,", [1, discipline, "παιδεύω"]]
-    - ["Jerusalem;", 2]
+    - ["Jerusalem;", [2, name, "Ἰερουσαλήμ"]]
     - ["lest", [3, lest]]
     - ["my", 7]
     - ["soul", [5, absorbed], 6]

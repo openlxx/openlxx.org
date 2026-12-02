@@ -1903,7 +1903,7 @@
   why: "ἀναστὰς Μωσῆς καὶ Ἰησοῦς ὁ παρεστηκὼς αὐτῷ: the participle ἀναστάς goes with Moses, and ὁ παρεστηκώς is Joshua's apposition, \"the [one] having stood by\"; the rules moved ἀναστάς after the whole subject and dropped the article, attaching \"having stood up\" to Joshua. Rule fault: an adverbial participle before a subject of members joined by καί belongs to the first member."
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["having stood up", 2]
     - ["and", 4]
     - ["Joshua", 5]
@@ -3650,7 +3650,7 @@
   why: "υἱῶν Ἰσραὴλ λέγων Τοῦτο ...: the rules opened speech at Ἰσραήλ (a capital name after a verb of saying with its subject and addressee between), giving \"to every gathering of sons, Israel saying\", Israel as if addressed, and they split ὃ συνέταξεν Κύριος λέγων into \"which saying directed [the] Lord\". Rule faults: a name that is the genitive of a declined genitive noun should not open speech; a participle of saying after the subject should stay after it. Τοῦτο τὸ ῥῆμα ὅ is a verbless predicate clause, \"This [is] the utterance which\", as 35:1."
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["said", 2]
     - ["to", [4, to]]
     - ["every", [5, every]]

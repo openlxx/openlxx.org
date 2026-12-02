@@ -658,7 +658,7 @@
     - ["brought", 9]
     - ["Absalom", [10, unrendered], [11, name, "Ἀβεσσαλώμ"]]
     - ["into", 12]
-    - ["Jerusalem.", 13]
+    - ["Jerusalem.", [13, name, "Ἰερουσαλήμ"]]
 
 - verse: 24
   status: draft
@@ -787,7 +787,7 @@
     - ["Absalom", [3, name, "Ἀβεσσαλώμ"]]
     - ["sat", 2]
     - ["in", 4]
-    - ["Jerusalem", 5]
+    - ["Jerusalem", [5, name, "Ἰερουσαλήμ"]]
     - ["two", 6]
     - ["years", 7]
     - ["of days", 8]

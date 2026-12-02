@@ -106,7 +106,7 @@
     - ["him,", 4]
     - ["Go through", [5, go-through, "διέρχομαι"]]
     - ["middle", [6, middle, "μέσος"]]
-    - ["Jerusalem,", 7]
+    - ["Jerusalem,", [7, name, "Ἰερουσαλήμ"]]
     - ["and", 8]
     - ["give", 9]
     - ["sign", 10]
@@ -230,7 +230,7 @@
     - ["your", 30]
     - ["fury", [28, absorbed], 29]
     - ["upon", 31]
-    - ["Jerusalem?", 32]
+    - ["Jerusalem?", [32, name, "Ἰερουσαλήμ"]]
 
 - verse: 9
   status: draft

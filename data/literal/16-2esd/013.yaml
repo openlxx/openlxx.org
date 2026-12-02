@@ -158,7 +158,7 @@
     - ["of Jehoiakim,", [8, unrendered], [9, name, "Ἰωακείμ"]]
     - ["and", 10]
     - ["left", 11]
-    - ["Jerusalem", 12]
+    - ["Jerusalem", [12, name, "Ἰερουσαλήμ"]]
     - ["until", 13]
     - ["broad", [15, attributive], [16, broad, "πλατύς"]]
     - ["wall.", 14]
@@ -175,7 +175,7 @@
     - ["ruler", 7]
     - ["of half", 8]
     - ["of surrounding region", 9]
-    - ["of Jerusalem.", 10]
+    - ["of Jerusalem.", [10, name, "Ἰερουσαλήμ"]]
 
 - verse: 10
   status: draft
@@ -233,7 +233,7 @@
     - ["ruler", 9]
     - ["of half", 10]
     - ["of surrounding region", 11]
-    - ["of Jerusalem,", 12]
+    - ["of Jerusalem,", [12, name, "Ἰερουσαλήμ"]]
     - ["he", 13]
     - ["and", 14]
     - ["his", 17]

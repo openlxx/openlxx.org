@@ -313,7 +313,7 @@
     - ["of Zion,", [3, name, "Σειών"]]
     - ["proclaim,", [4, proclaim, "κηρύσσω"]]
     - ["daughter", 5]
-    - ["of Jerusalem;", 6]
+    - ["of Jerusalem;", [6, name, "Ἰερουσαλήμ"]]
     - ["be gladdened", 7]
     - ["and", 8]
     - ["take delight", [9, take-delight, "κατατέρπω"]]
@@ -322,7 +322,7 @@
     - ["whole", [12, absorbed], 11]
     - ["heart,", 13]
     - ["daughter", 15]
-    - ["of Jerusalem.", 16]
+    - ["of Jerusalem.", [16, name, "Ἰερουσαλήμ"]]
 
 - verse: 15
   status: draft
@@ -358,7 +358,7 @@
     - ["[the]"]
     - ["Lord", 6]
     - ["will say", [5, say, "λέγω"]]
-    - ["to Jerusalem,", [7, unrendered], 8]
+    - ["to Jerusalem,", [7, unrendered], [8, name, "Ἰερουσαλήμ"]]
     - ["Take courage,", 9]
     - ["Zion,", [10, name, "Σειών"]]
     - ["let not", 11, [12, weaken, "παρίημι"]]

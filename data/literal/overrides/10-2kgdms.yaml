@@ -821,7 +821,7 @@
     - ["and", 26]
     - ["arrived", 27]
     - ["into", 28]
-    - ["Jerusalem.", 29]
+    - ["Jerusalem.", [29, name, "Ἰερουσαλήμ"]]
 - word: "2kgdms.10.18#28"
   subject: "he/she/it"
   why: "ἀπέθανεν after David struck Shobach: Shobach died; with no pronoun \"and died\" would continue David."
@@ -1018,7 +1018,7 @@
     - ["and", 20]
     - ["Judah", 21]
     - ["in", 22]
-    - ["Jerusalem.", 23]
+    - ["Jerusalem.", [23, name, "Ἰερουσαλήμ"]]
 - verse: "2kgdms.5.9"
   why: "ἐκλήθη αὕτη ἡ πόλις Δαυείδ: αὕτη ἡ πόλις is the subject and Δαυείδ the name given (\"of David\"); the rule moved the whole phrase before the verb, \"this city of David was called\", which loses the predicate."
   literal:
@@ -2762,7 +2762,7 @@
     - ["lord", [24, absorbed], [25, master]]
     - ["was going out", 27]
     - ["out of", 28]
-    - ["Jerusalem,", 29]
+    - ["Jerusalem,", [29, name, "Ἰερουσαλήμ"]]
     - ["of the king's", [30, infinitive], 32, 33]
     - ["putting", [31, put, "τίθημι"]]
     - ["into", 34]

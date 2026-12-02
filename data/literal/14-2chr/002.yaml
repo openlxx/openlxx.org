@@ -209,7 +209,7 @@
     - ["Judah", 44]
     - ["and", 45]
     - ["in", 46]
-    - ["Jerusalem,", 47]
+    - ["Jerusalem,", [47, name, "Ἰερουσαλήμ"]]
     - ["which", 48]
     - ["David", 50]
     - ["my", 53]
@@ -483,7 +483,7 @@
     - ["will bring", [22, bring, "ἄγω"]]
     - ["them", 23]
     - ["into", 24]
-    - ["Jerusalem.", 25]
+    - ["Jerusalem.", [25, name, "Ἰερουσαλήμ"]]
 
 - verse: 17
   status: draft

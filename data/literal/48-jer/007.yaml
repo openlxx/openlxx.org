@@ -351,7 +351,7 @@
     - ["and", 11]
     - ["in", 12]
     - ["the ways", 13, 14]
-    - ["of Jerusalem?", 15]
+    - ["of Jerusalem?", [15, name, "Ἰερουσαλήμ"]]
 
 - verse: 18
   status: draft
@@ -757,7 +757,7 @@
     - ["and", 6]
     - ["out of", 7]
     - ["thoroughfares", [8, thoroughfare, "δίοδος"]]
-    - ["of Jerusalem", 9]
+    - ["of Jerusalem", [9, name, "Ἰερουσαλήμ"]]
     - ["voice", 10]
     - ["of being gladdened", [11, gladden, "εὐφραίνω"]]
     - ["and", 12]

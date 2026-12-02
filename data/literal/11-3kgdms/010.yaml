@@ -29,7 +29,7 @@
     - ["And", 1]
     - ["he/she/it came", 2]
     - ["in", 3]
-    - ["Jerusalem", 4]
+    - ["Jerusalem", [4, name, "Ἰερουσαλήμ"]]
     - ["in", 5]
     - ["heavy", [7, heavy, "βαρύς"]]
     - ["power", 6]
@@ -640,7 +640,7 @@
     - ["with", 24]
     - ["the king", 25, 26]
     - ["in", 27]
-    - ["Jerusalem.", 28]
+    - ["Jerusalem.", [28, name, "Ἰερουσαλήμ"]]
 
 - verse: 27
   status: draft
@@ -652,7 +652,7 @@
     - ["and", 7]
     - ["the silver", 8, 9]
     - ["in", 10]
-    - ["Jerusalem", 11]
+    - ["Jerusalem", [11, name, "Ἰερουσαλήμ"]]
     - ["as", 12]
     - ["stones,", 13]
     - ["and", 14]

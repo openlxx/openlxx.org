@@ -234,7 +234,7 @@
     - ["in", 11]
     - ["him", 12]
     - ["saying,", 13]
-    - ["Jerusalem", 17]
+    - ["Jerusalem", [17, name, "Ἰερουσαλήμ"]]
     - ["will not be handed over at all", 14, 15, [16, hand-over, "παραδίδωμι"]]
     - ["into", 18]
     - ["hands", 19]
@@ -489,7 +489,7 @@
     - ["her", 20]
     - ["head", 19]
     - ["daughter", 22]
-    - ["of Jerusalem", 23]
+    - ["of Jerusalem", [23, name, "Ἰερουσαλήμ"]]
     - ["moved.", [21, move, "κινέω"]]
 
 - verse: 22
@@ -723,7 +723,7 @@
   literal:
     - ["That", 1]
     - ["out of", 2]
-    - ["Jerusalem", 3]
+    - ["Jerusalem", [3, name, "Ἰερουσαλήμ"]]
     - ["remnant", [5, remnant, "κατάλειμμα"]]
     - ["will go forth,", 4]
     - ["and", 6]

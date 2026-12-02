@@ -52,7 +52,7 @@
   literal:
     - ["And", 1]
     - ["in", 2]
-    - ["Jerusalem", 3]
+    - ["Jerusalem", [3, name, "Ἰερουσαλήμ"]]
     - ["they resided", [4, reside, "κατοικέω"]]
     - ["from", 5]
     - ["the sons", 6, 7]
@@ -628,7 +628,7 @@
     - ["these", 9]
     - ["resided", [10, reside, "κατοικέω"]]
     - ["in", 11]
-    - ["Jerusalem.", 12]
+    - ["Jerusalem.", [12, name, "Ἰερουσαλήμ"]]
 
 - verse: 35
   status: draft
@@ -691,7 +691,7 @@
     - ["brothers", [10, absorbed], 11]
     - ["resided", [13, reside, "κατοικέω"]]
     - ["in", 14]
-    - ["Jerusalem", 15]
+    - ["Jerusalem", [15, name, "Ἰερουσαλήμ"]]
     - ["in [the] midst", 16, [17, midst]]
     - ["of their", 20]
     - ["brothers.", [18, absorbed], 19]

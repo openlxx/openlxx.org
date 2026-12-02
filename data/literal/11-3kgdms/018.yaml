@@ -17,7 +17,7 @@
     - ["of [the] Lord", 8]
     - ["came to be", 9]
     - ["to", [10, to]]
-    - ["Elijah", 11]
+    - ["Elijah", [11, name, "Ἠλειού"]]
     - ["in", 12]
     - ["the third", 13, [15, attributive], [16, third, "τρίτος"]]
     - ["year", [14, year, "ἐνιαυτός"]]
@@ -37,7 +37,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["went", [4, infinitive], 2]
     - ["to appear", [5, appear, "ὁράω"]]
     - ["to Ahab,", [6, unrendered], [7, name, "Ἀχαάβ"]]
@@ -159,7 +159,7 @@
     - ["the way", 5, 6]
     - ["alone,", 7]
     - ["and", 8]
-    - ["Elijah", 10]
+    - ["Elijah", [10, name, "Ἠλειού"]]
     - ["came", 9]
     - ["for", [11, for]]
     - ["his", 13]
@@ -181,13 +181,13 @@
     - ["he,", 28]
     - ["my", 30]
     - ["lord", [29, master]]
-    - ["Elijah?", 31]
+    - ["Elijah?", [31, name, "Ἠλειού"]]
 
 - verse: 8
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["said", 2]
     - ["to him,", 4]
     - ["I;", 5]
@@ -196,7 +196,7 @@
     - ["to your", 10]
     - ["lord,", [8, absorbed], [9, master]]
     - ["Behold", [11, behold]]
-    - ["Elijah.", 12]
+    - ["Elijah.", [12, name, "Ἠλειού"]]
 
 - verse: 9
   status: draft
@@ -341,7 +341,7 @@
     - ["to your", 10]
     - ["lord,", [8, absorbed], [9, master]]
     - ["Behold", [11, behold]]
-    - ["Elijah;", 12]
+    - ["Elijah;", [12, name, "Ἠλειού"]]
     - ["and", 13]
     - ["he/she/it will kill", 14]
     - ["me.", 15]
@@ -350,7 +350,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["said,", 2]
     - ["[The]"]
     - ["Lord", 5]
@@ -384,7 +384,7 @@
     - ["went", 15]
     - ["for", [16, for]]
     - ["meeting", [17, meeting, "συνάντησις"]]
-    - ["of Elijah.", 18]
+    - ["of Elijah.", [18, name, "Ἠλειού"]]
 
 - verse: 17
   status: draft
@@ -394,12 +394,12 @@
     - ["as", 3]
     - ["Ahab", [5, name, "Ἀχαάβ"]]
     - ["saw", 4]
-    - ["Elijah,", [6, unrendered], 7]
+    - ["Elijah,", [6, unrendered], [7, name, "Ἠλειού"]]
     - ["and", 8]
     - ["Ahab", [10, name, "Ἀχαάβ"]]
     - ["said", 9]
     - ["to", [11, to]]
-    - ["Elijah,", 12]
+    - ["Elijah,", [12, name, "Ἠλειού"]]
     - ["If", 13]
     - ["you", 14]
     - ["are", 15]
@@ -411,7 +411,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["said,", 2]
     - ["I do not pervert", 4, [5, pervert, "διαστρέφω"]]
     - ["Israel,", [6, unrendered], 7]
@@ -482,12 +482,12 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["came near", [2, come-near, "προσάγω"]]
     - ["to", [4, to]]
     - ["all;", 5]
     - ["and", 6]
-    - ["Elijah", 9]
+    - ["Elijah", [9, name, "Ἠλειού"]]
     - ["said", 7]
     - ["to them,", 8]
     - ["Until", 10]
@@ -522,7 +522,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["said", 2]
     - ["to", [4, to]]
     - ["the people,", 5, 6]
@@ -614,7 +614,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["said", 2]
     - ["to the prophets", 4, 5]
     - ["of the ignominy,", 6, 7]
@@ -685,7 +685,7 @@
     - ["midday", [3, midday, "μεσημβρία"]]
     - ["came to be", 2]
     - ["and", 4]
-    - ["Elijah", 7]
+    - ["Elijah", [7, name, "Ἠλειού"]]
     - ["the Tishbite", 8, [9, name, "Θεσβίτης"]]
     - ["derided", [5, deride, "μυκτηρίζω"]]
     - ["them", 6]
@@ -752,7 +752,7 @@
     - ["to go up", [13, infinitive], [14, go-up, "ἀναβαίνω"]]
     - ["the sacrifice,", 15, 16]
     - ["and", 17]
-    - ["Elijah", 19]
+    - ["Elijah", [19, name, "Ἠλειού"]]
     - ["spoke", 18]
     - ["to", [20, to]]
     - ["the prophets", 21, 22]
@@ -775,7 +775,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["said", 2]
     - ["to", [4, to]]
     - ["the people,", 5, 6]
@@ -793,7 +793,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["took", 2]
     - ["twelve", 4]
     - ["stones", 5]
@@ -905,7 +905,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["cried aloud", 2]
     - ["into", 4]
     - ["the heaven", 5, 6]
@@ -1025,7 +1025,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["said", 2]
     - ["to", [4, to]]
     - ["the people,", 5, 6]
@@ -1041,7 +1041,7 @@
     - ["they seized", [17, seize]]
     - ["them,", 18]
     - ["and", 19]
-    - ["Elijah", 22]
+    - ["Elijah", [22, name, "Ἠλειού"]]
     - ["brings", [20, bring-down, "κατάγω"]]
     - ["them", 21]
     - ["down", {cont: 20}]
@@ -1057,7 +1057,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["said", 2]
     - ["to Ahab,", [4, unrendered], [5, name, "Ἀχαάβ"]]
     - ["Go up", [6, go-up, "ἀναβαίνω"]]
@@ -1081,7 +1081,7 @@
     - ["and", 6]
     - ["to drink;", 7]
     - ["and", 8]
-    - ["Elijah", 9]
+    - ["Elijah", [9, name, "Ἠλειού"]]
     - ["went up", 10]
     - ["upon", 11]
     - ["Carmel,", [12, unrendered], [13, name, "Κάρμηλος"]]
@@ -1118,7 +1118,7 @@
     - ["is not", 18, 19]
     - ["anything;", [20, anything]]
     - ["and", 21]
-    - ["Elijah", 23]
+    - ["Elijah", [23, name, "Ἠλειού"]]
     - ["said,", 22]
     - ["And", 24]
     - ["you", 25]
@@ -1199,7 +1199,7 @@
     - ["of [the] Lord", 3]
     - ["[was]"]
     - ["upon", 4]
-    - ["Elijah;", [5, unrendered], 6]
+    - ["Elijah;", [5, unrendered], [6, name, "Ἠλειού"]]
     - ["and", 7]
     - ["he/she/it bound tight", [8, bind-tight, "συσφίγγω"]]
     - ["his", 11]

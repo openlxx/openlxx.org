@@ -26,7 +26,7 @@
 - verse: 2
   status: draft
   literal:
-    - ["Jerusalem", 2]
+    - ["Jerusalem", [2, name, "Ἰερουσαλήμ"]]
     - ["the Lord", 3, 4]
     - ["[is]"]
     - ["building,", 1]

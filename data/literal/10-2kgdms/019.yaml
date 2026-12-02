@@ -576,7 +576,7 @@
     - ["lord", [24, absorbed], [25, master]]
     - ["was going out", 27]
     - ["out of", 28]
-    - ["Jerusalem,", 29]
+    - ["Jerusalem,", [29, name, "Ἰερουσαλήμ"]]
     - ["of the king's", [30, infinitive], 32, 33]
     - ["putting", [31, put, "τίθημι"]]
     - ["into", 34]
@@ -724,7 +724,7 @@
     - ["when", 3]
     - ["he/she/it went in", 4]
     - ["into", 5]
-    - ["Jerusalem", 6]
+    - ["Jerusalem", [6, name, "Ἰερουσαλήμ"]]
     - ["for", [7, for]]
     - ["encounter", 8]
     - ["of the king,", 9, 10]
@@ -951,7 +951,7 @@
     - ["with", 16]
     - ["me", 17]
     - ["in", 18]
-    - ["Jerusalem.", 19]
+    - ["Jerusalem.", [19, name, "Ἰερουσαλήμ"]]
 
 - verse: 34
   status: draft
@@ -971,7 +971,7 @@
     - ["with", 14]
     - ["the king", 15, 16]
     - ["into", 17]
-    - ["Jerusalem?", 18]
+    - ["Jerusalem?", [18, name, "Ἰερουσαλήμ"]]
 
 - verse: 35
   status: draft

@@ -257,7 +257,7 @@
   literal:
     - ["The [one] having led", 1, [2, lead, "ἄγω"]]
     - ["to the right", 3, 4]
-    - ["Moses,", 5]
+    - ["Moses,", [5, name, "Μωσῆς"]]
     - ["the arm", 6, 7]
     - ["of his", 10]
     - ["glory?", [8, absorbed], 9]

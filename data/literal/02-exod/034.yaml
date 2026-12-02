@@ -193,7 +193,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["having hastened", 2]
     - ["having stooped", 4]
     - ["upon", 5]
@@ -690,7 +690,7 @@
     - ["going down", 16]
     - ["out of", 19]
     - ["the mountain,", 20, 21]
-    - ["Moses", 22]
+    - ["Moses", [22, name, "Μωσῆς"]]
     - ["did not know", 23, 24]
     - ["that", 25]
     - ["the aspect", 27, 28]
@@ -730,7 +730,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 4]
+    - ["Moses", [4, name, "Μωσῆς"]]
     - ["called", 2]
     - ["them,", 3]
     - ["and", 5]
@@ -794,7 +794,7 @@
     - ["But", 2]
     - ["when", 1]
     - ["ever", 3]
-    - ["Moses", 5]
+    - ["Moses", [5, name, "Μωσῆς"]]
     - ["was entering", 4]
     - ["in front of", 6]
     - ["[the]"]
@@ -825,7 +825,7 @@
     - ["of Israel", 5]
     - ["saw", [2, see, "ὁράω"]]
     - ["the face", 6, 7]
-    - ["of Moses", 8]
+    - ["of Moses", [8, name, "Μωσῆς"]]
     - ["that", 9]
     - ["he/she/it has been glorified;", 10]
     - ["and", 11]

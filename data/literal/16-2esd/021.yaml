@@ -12,7 +12,7 @@
     - ["of the people", 5, 6]
     - ["sat", 2]
     - ["in", 7]
-    - ["Jerusalem;", 8]
+    - ["Jerusalem;", [8, name, "Ἰερουσαλήμ"]]
     - ["and", 9]
     - ["the residue", 10, 11]
     - ["of the people", 12, 13]
@@ -24,7 +24,7 @@
     - ["the ten", 19, 20]
     - ["to sit", 21]
     - ["in", 22]
-    - ["Jerusalem,", 23]
+    - ["Jerusalem,", [23, name, "Ἰερουσαλήμ"]]
     - ["holy", [25, attributive], 26]
     - ["city,", 24]
     - ["and", 27]
@@ -44,7 +44,7 @@
     - ["volunteering", [8, attributive], [9, volunteer, "ἑκουσιάζομαι"]]
     - ["to sit", 10]
     - ["in", 11]
-    - ["Jerusalem.", 12]
+    - ["Jerusalem.", [12, name, "Ἰερουσαλήμ"]]
 
 - verse: 3
   status: draft
@@ -56,7 +56,7 @@
     - ["who", 7]
     - ["sat", 8]
     - ["in", 9]
-    - ["Jerusalem;", 10]
+    - ["Jerusalem;", [10, name, "Ἰερουσαλήμ"]]
     - ["and", 11]
     - ["in", 12]
     - ["cities", 13]
@@ -83,7 +83,7 @@
   literal:
     - ["And", 1]
     - ["in", 2]
-    - ["Jerusalem", 3]
+    - ["Jerusalem", [3, name, "Ἰερουσαλήμ"]]
     - ["they sat", 4]
     - ["from", 5]
     - ["sons", 6]
@@ -139,7 +139,7 @@
     - ["of Perez", [3, name, "Φάρες"]]
     - ["the [ones] being seated", 4, 5]
     - ["in", 6]
-    - ["Jerusalem", 7]
+    - ["Jerusalem", [7, name, "Ἰερουσαλήμ"]]
     - ["four hundred", [8, four-hundred, "τετρακόσιοι"]]
     - ["sixty", 9]
     - ["eight", 10]

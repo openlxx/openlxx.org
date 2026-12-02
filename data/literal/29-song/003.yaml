@@ -112,7 +112,7 @@
     - ["you", 2]
     - ["in,", {cont: 1}]
     - ["daughters", 3]
-    - ["of Jerusalem,", 4]
+    - ["of Jerusalem,", [4, name, "Ἰερουσαλήμ"]]
     - ["in", 5]
     - ["the powers", 6, 7]
     - ["and", 8]
@@ -214,7 +214,7 @@
     - ["love", 15]
     - ["from", 16]
     - ["daughters", 17]
-    - ["of Jerusalem.", 18]
+    - ["of Jerusalem.", [18, name, "Ἰερουσαλήμ"]]
 
 - verse: 11
   status: draft

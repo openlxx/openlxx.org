@@ -36,7 +36,7 @@
     - ["and", 8]
     - ["to", [9, to]]
     - ["the [ones] residing", 10, 11]
-    - ["Jerusalem", 12]
+    - ["Jerusalem", [12, name, "Ἰερουσαλήμ"]]
     - ["saying", 13]
 
 - verse: 3
@@ -347,7 +347,7 @@
 - verse: 18
   status: draft
   literal:
-    - ["Jerusalem", [1, unrendered], 2]
+    - ["Jerusalem", [1, unrendered], [2, name, "Ἰερουσαλήμ"]]
     - ["and", 3]
     - ["the cities", 4, 5]
     - ["of Judah", 6]

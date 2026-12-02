@@ -40,7 +40,7 @@
     - ["David", 38]
     - ["sat", 39]
     - ["in", 40]
-    - ["Jerusalem.", 41]
+    - ["Jerusalem.", [41, name, "Ἰερουσαλήμ"]]
 
 - verse: 2
   status: draft
@@ -341,7 +341,7 @@
     - ["Uriah", [17, uriah, "Οὐρείας"]]
     - ["sat", 16]
     - ["in", 18]
-    - ["Jerusalem", 19]
+    - ["Jerusalem", [19, name, "Ἰερουσαλήμ"]]
     - ["in", 20]
     - ["that", 23]
     - ["day", [21, absorbed], 22]
@@ -575,7 +575,7 @@
     - ["to", [6, to]]
     - ["the king", 7, 8]
     - ["into", 9]
-    - ["Jerusalem,", 10]
+    - ["Jerusalem,", [10, name, "Ἰερουσαλήμ"]]
     - ["and", 11]
     - ["arrived", 12]
     - ["and", 13]

@@ -68,7 +68,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["said", 2]
     - ["to", [4, to]]
     - ["every", [5, every]]
@@ -282,7 +282,7 @@
     - ["of Israel", 6]
     - ["went forth", 2]
     - ["from", 7]
-    - ["Moses.", 8]
+    - ["Moses.", [8, name, "Μωσῆς"]]
 
 - verse: 21
   status: draft

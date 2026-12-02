@@ -251,6 +251,13 @@
       gloss: ["Elihu"]
       why: "(LXX, supplied.) Elkanah's great-grandfather, υἱοῦ Ἠλείου (1 Kingdoms 1:1), where the Hebrew has Elihu: the same name, so traditional English Elihu. Unsure whether Swete's form is an indeclinable name or the genitive of a declined Ἠλείας; it stands here as printed. Not Ἠλίας, Elijah."
 
+- lemma: "Ἠλειού"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Elijah"]
+      why: "(LXX, supplied.) The prophet of 3 Kingdoms 17-21 and 4 Kingdoms 1-2 (3 Kingdoms 17:1, 13; 2 Chronicles 21:12), indeclinable Ἠλειού as Swete prints it throughout. Its own lemma, split from Ἠλίας (Malachi 4:5) because Swete prints a different form of the name (#182)."
+
 - lemma: "ἤλεκτρον"
   senses:
     - sense: amber

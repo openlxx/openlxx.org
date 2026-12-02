@@ -304,7 +304,7 @@
     - ["and", 9]
     - ["let", [10, build, "οἰκοδομέω"]]
     - ["the walls", 11, 12]
-    - ["of Jerusalem", 13]
+    - ["of Jerusalem", [13, name, "Ἰερουσαλήμ"]]
     - ["be built.", {cont: 10}]
 
 - verse: 21

@@ -39,14 +39,14 @@
     - ["years", 13]
     - ["reigned", 14]
     - ["in", 15]
-    - ["Jerusalem,", 16]
+    - ["Jerusalem,", [16, name, "Ἰερουσαλήμ"]]
     - ["and", 17]
     - ["name", 18]
     - ["to his", 21]
     - ["mother", [19, absorbed], 20]
     - ["Chalia", [22, name, "Χαλειά"]]
     - ["out of", 23]
-    - ["Jerusalem.", 24]
+    - ["Jerusalem.", [24, name, "Ἰερουσαλήμ"]]
 
 - verse: 3
   status: draft
@@ -765,7 +765,7 @@
     - ["years", 13]
     - ["reigned", 14]
     - ["in", 15]
-    - ["Jerusalem,", 16]
+    - ["Jerusalem,", [16, name, "Ἰερουσαλήμ"]]
     - ["and", 17]
     - ["name", 18]
     - ["of his", 21]

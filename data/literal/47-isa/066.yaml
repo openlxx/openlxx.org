@@ -249,7 +249,7 @@
   status: draft
   literal:
     - ["Be gladdened,", 1]
-    - ["Jerusalem,", 2]
+    - ["Jerusalem,", [2, name, "Ἰερουσαλήμ"]]
     - ["and", 3]
     - ["keep festival", [4, keep-festival, "πανηγυρίζω"]]
     - ["in", 5]
@@ -332,7 +332,7 @@
     - ["you,", 9]
     - ["and", 10]
     - ["in", 11]
-    - ["Jerusalem", 12]
+    - ["Jerusalem", [12, name, "Ἰερουσαλήμ"]]
     - ["you will be comforted.", [13, comfort, "παρακαλέω"]]
 
 - verse: 14
@@ -528,7 +528,7 @@
     - ["into", 21]
     - ["the holy", 22, 23]
     - ["city", 24]
-    - ["of Jerusalem,", 25]
+    - ["of Jerusalem,", [25, name, "Ἰερουσαλήμ"]]
     - ["[the]"]
     - ["Lord", 27]
     - ["said,", 26]
@@ -606,7 +606,7 @@
     - ["in sight of", 15]
     - ["me", 16]
     - ["in", 17]
-    - ["Jerusalem,", 18]
+    - ["Jerusalem,", [18, name, "Ἰερουσαλήμ"]]
     - ["[the]"]
     - ["Lord", 20]
     - ["said.", 19]

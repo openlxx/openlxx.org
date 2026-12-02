@@ -85,7 +85,7 @@
     - ["him", 13]
     - ["and", 14]
     - ["may stand", 15]
-    - ["Jerusalem,", [16, unrendered], 17]
+    - ["Jerusalem,", [16, unrendered], [17, name, "Ἰερουσαλήμ"]]
 
 - verse: 5
   status: draft
@@ -195,7 +195,7 @@
     - ["year", 5]
     - ["reigned", 6]
     - ["in", 7]
-    - ["Jerusalem;", 8]
+    - ["Jerusalem;", [8, name, "Ἰερουσαλήμ"]]
     - ["and", 9]
     - ["name", 10]
     - ["of his", 13]

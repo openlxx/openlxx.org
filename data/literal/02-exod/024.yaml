@@ -34,7 +34,7 @@
   literal:
     - ["And", 1]
     - ["alone", 4]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["will draw near", 2]
     - ["to", [5, to]]
     - ["God,", [6, unrendered], 7]
@@ -283,7 +283,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["having stood up", 2]
     - ["and", 4]
     - ["Joshua", 5]

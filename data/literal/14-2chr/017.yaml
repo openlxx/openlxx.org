@@ -287,7 +287,7 @@
     - ["warriors", [10, warrior, "πολεμιστής"]]
     - ["having strength", 12]
     - ["in", 13]
-    - ["Jerusalem.", 14]
+    - ["Jerusalem.", [14, name, "Ἰερουσαλήμ"]]
 
 - verse: 14
   status: draft

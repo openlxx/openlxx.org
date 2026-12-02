@@ -21,7 +21,7 @@
     - ["years", 13]
     - ["reigned", 14]
     - ["in", 15]
-    - ["Jerusalem.", 16]
+    - ["Jerusalem.", [16, name, "Ἰερουσαλήμ"]]
 
 - verse: 2
   status: draft
@@ -88,7 +88,7 @@
     - ["Lord", 9]
     - ["said,", 8]
     - ["In", 10]
-    - ["Jerusalem", 11]
+    - ["Jerusalem", [11, name, "Ἰερουσαλήμ"]]
     - ["my", 15]
     - ["name", [13, absorbed], 14]
     - ["will be", 12]
@@ -170,7 +170,7 @@
     - ["this", 27]
     - ["house", [25, absorbed], 26]
     - ["and", 28]
-    - ["Jerusalem,", 29]
+    - ["Jerusalem,", [29, name, "Ἰερουσαλήμ"]]
     - ["which", 30]
     - ["I chose", 31]
     - ["out of", 32]
@@ -225,7 +225,7 @@
     - ["and", 6]
     - ["the [ones] residing", 7, 8]
     - ["in", 9]
-    - ["Jerusalem,", 10]
+    - ["Jerusalem,", [10, name, "Ἰερουσαλήμ"]]
     - ["of making", [11, infinitive], 12]
     - ["the evil", 13, 14]
     - ["beyond", 15]
@@ -322,7 +322,7 @@
     - ["turned again", 14]
     - ["him", 15]
     - ["into", 16]
-    - ["Jerusalem", 17]
+    - ["Jerusalem", [17, name, "Ἰερουσαλήμ"]]
     - ["upon", 18]
     - ["his", 21]
     - ["kingdom;", [19, absorbed], 20]
@@ -398,7 +398,7 @@
     - ["of [the] Lord", 22]
     - ["and", 23]
     - ["in", 24]
-    - ["Jerusalem", 25]
+    - ["Jerusalem", [25, name, "Ἰερουσαλήμ"]]
     - ["and", 26]
     - ["outside", 27]
     - ["of the city.", 28, 29]
@@ -540,7 +540,7 @@
     - ["years", 13]
     - ["reigned", 14]
     - ["in", 15]
-    - ["Jerusalem.", 16]
+    - ["Jerusalem.", [16, name, "Ἰερουσαλήμ"]]
 
 - verse: 22
   status: draft

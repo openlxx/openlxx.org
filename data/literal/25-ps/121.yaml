@@ -28,12 +28,12 @@
     - ["were", 2]
     - ["in", 6]
     - ["the courts", 7, [8, court, "αὐλή"]]
-    - ["of Jerusalem.", 9]
+    - ["of Jerusalem.", [9, name, "Ἰερουσαλήμ"]]
 
 - verse: 3
   status: draft
   literal:
-    - ["Jerusalem", 1]
+    - ["Jerusalem", [1, name, "Ἰερουσαλήμ"]]
     - ["being built", 2]
     - ["as", 3]
     - ["city", 4]
@@ -82,7 +82,7 @@
     - ["indeed", 7]
     - ["the [things] into", 8, 9]
     - ["peace", 10]
-    - ["to Jerusalem.", [11, unrendered], 12]
+    - ["to Jerusalem.", [11, unrendered], [12, name, "Ἰερουσαλήμ"]]
 
 - verse: 7
   status: draft

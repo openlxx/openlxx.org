@@ -909,7 +909,7 @@
     - ["sheep,", 2]
     - ["as", 4]
     - ["sheep", 5]
-    - ["of Jerusalem", 6]
+    - ["of Jerusalem", [6, name, "Ἰερουσαλήμ"]]
     - ["in", 7]
     - ["her/its", 10]
     - ["feasts;", [8, absorbed], [9, feast, "ἑορτή"]]

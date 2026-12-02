@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["the prophet", 4, 5]
     - ["the Tishbite", 6, [7, name, "Θεσβίτης"]]
     - ["said", 2]
@@ -49,7 +49,7 @@
     - ["of [the] Lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
-    - ["Elijah", 6]
+    - ["Elijah", [6, name, "Ἠλειού"]]
 
 - verse: 3
   status: draft
@@ -87,7 +87,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["made", 2]
     - ["according to", 4]
     - ["the utterance", 5, 6]
@@ -143,7 +143,7 @@
     - ["of [the] Lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
-    - ["Elijah", 6]
+    - ["Elijah", [6, name, "Ἠλειού"]]
 
 - verse: 9
   status: draft
@@ -182,7 +182,7 @@
     - ["was collecting", [17, collect, "συλλέγω"]]
     - ["trees,", 18]
     - ["and", 19]
-    - ["Elijah", 23]
+    - ["Elijah", [23, name, "Ἠλειού"]]
     - ["cried out", 20]
     - ["behind", 21]
     - ["her", 22]
@@ -205,7 +205,7 @@
     - ["he/she/it went", 2]
     - ["to take,", 3]
     - ["and", 4]
-    - ["Elijah", 8]
+    - ["Elijah", [8, name, "Ἠλειού"]]
     - ["cried out", 5]
     - ["behind", 6]
     - ["her", 7]
@@ -266,7 +266,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 5]
+    - ["Elijah", [5, name, "Ἠλειού"]]
     - ["said", 2]
     - ["to", [3, to]]
     - ["her/it,", 4]
@@ -356,7 +356,7 @@
     - ["he/she/it spoke", 20]
     - ["in", 21]
     - ["hand", 22]
-    - ["of Elijah.", 23]
+    - ["of Elijah.", [23, name, "Ἠλειού"]]
 
 - verse: 17
   status: draft
@@ -390,7 +390,7 @@
     - ["And", 1]
     - ["he/she/it said", 2]
     - ["to", [3, to]]
-    - ["Elijah,", 4]
+    - ["Elijah,", [4, name, "Ἠλειού"]]
     - ["What", 5]
     - ["to me", 6]
     - ["and", 7]
@@ -412,7 +412,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["said", 2]
     - ["to", [4, to]]
     - ["the woman,", 5, 6]
@@ -447,7 +447,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["cried aloud", 2]
     - ["and", 4]
     - ["said,", 5]
@@ -518,7 +518,7 @@
     - ["to his/its", 15]
     - ["mother;", [13, absorbed], 14]
     - ["and", 16]
-    - ["Elijah", 18]
+    - ["Elijah", [18, name, "Ἠλειού"]]
     - ["said,", 17]
     - ["See,", 19]
     - ["your", 23]
@@ -532,7 +532,7 @@
     - ["the woman", 3, 4]
     - ["said", 2]
     - ["to", [5, to]]
-    - ["Elijah,", 6]
+    - ["Elijah,", [6, name, "Ἠλειού"]]
     - ["Behold", [7, behold]]
     - ["I have known", 8]
     - ["that", 9]

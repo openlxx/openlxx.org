@@ -40,7 +40,7 @@
     - ["of Egypt", 13]
     - ["went up", 10]
     - ["upon", 14]
-    - ["Jerusalem,", 15]
+    - ["Jerusalem,", [15, name, "Ἰερουσαλήμ"]]
     - ["because", [16, because]]
     - ["they sinned", 17]
     - ["in front of", 18]
@@ -87,7 +87,7 @@
     - ["and", 11]
     - ["he/she/it came", 12]
     - ["into", 13]
-    - ["Jerusalem.", 14]
+    - ["Jerusalem.", [14, name, "Ἰερουσαλήμ"]]
 
 - verse: 5
   status: draft
@@ -104,7 +104,7 @@
     - ["of Judah", 12]
     - ["the [ones] having been gathered", 13, [14, gather, "συνάγω"]]
     - ["into", 15]
-    - ["Jerusalem", 16]
+    - ["Jerusalem", [16, name, "Ἰερουσαλήμ"]]
     - ["from", 17]
     - ["face", 18]
     - ["of Shishak", [19, name, "Σουσακείμ"]]
@@ -172,7 +172,7 @@
     - ["fury", [30, absorbed], 31]
     - ["will not drip at all", 27, 28, [29, drip, "στάζω"]]
     - ["in", 33]
-    - ["Jerusalem,", 34]
+    - ["Jerusalem,", [34, name, "Ἰερουσαλήμ"]]
 
 - verse: 8
   status: draft
@@ -295,7 +295,7 @@
     - ["Rehoboam", 3]
     - ["grew mighty", [2, grow-mighty, "κατισχύω"]]
     - ["in", 4]
-    - ["Jerusalem", 5]
+    - ["Jerusalem", [5, name, "Ἰερουσαλήμ"]]
     - ["and", 6]
     - ["reigned;", 7]
     - ["and", 8]
@@ -314,7 +314,7 @@
     - ["years", 22]
     - ["reigned", 23]
     - ["in", 24]
-    - ["Jerusalem,", 25]
+    - ["Jerusalem,", [25, name, "Ἰερουσαλήμ"]]
     - ["in", 26]
     - ["the city", 27, 28]
     - ["which", 29]

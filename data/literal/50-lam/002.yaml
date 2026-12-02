@@ -295,7 +295,7 @@
     - ["leaders", [21, leader, "ἀρχηγός"]]
     - ["virgins", [22, virgin, "παρθένος"]]
     - ["in", 23]
-    - ["Jerusalem.", 24]
+    - ["Jerusalem.", [24, name, "Ἰερουσαλήμ"]]
 
 - verse: 11
   status: draft
@@ -369,7 +369,7 @@
     - ["I will make like", 7]
     - ["you,", 8]
     - ["daughter", 9]
-    - ["of Jerusalem?", 10]
+    - ["of Jerusalem?", [10, name, "Ἰερουσαλήμ"]]
     - ["Who", 11]
     - ["will save", 12]
     - ["and", 13]
@@ -432,7 +432,7 @@
     - ["head", [13, absorbed], 14]
     - ["upon", 16]
     - ["the daughter", 17, 18]
-    - ["of Jerusalem;", 19]
+    - ["of Jerusalem;", [19, name, "Ἰερουσαλήμ"]]
     - ["this", 20]
     - ["city,", [21, absorbed], 22]
     - ["they will say,", [23, say, "λέγω"]]

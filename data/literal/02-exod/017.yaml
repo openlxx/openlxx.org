@@ -377,7 +377,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["built", 2]
     - ["altar", 4]
     - ["to [the] Lord,", 5]

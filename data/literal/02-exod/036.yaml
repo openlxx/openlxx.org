@@ -41,7 +41,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["called", 2]
     - ["Bezalel", [4, name, "Βεσελεήλ"]]
     - ["and", 5]
@@ -73,7 +73,7 @@
     - ["and", 1]
     - ["they took", 2]
     - ["from", [3, from]]
-    - ["Moses", 4]
+    - ["Moses", [4, name, "Μωσῆς"]]
     - ["all", 5]
     - ["the removed portions", 6, [7, removed-portion, "ἀφαίρεμα"]]
     - ["which", 8]
@@ -137,7 +137,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["ordered,", 2]
     - ["and", 4]
     - ["proclaimed", 5]

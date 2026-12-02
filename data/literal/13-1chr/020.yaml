@@ -35,7 +35,7 @@
     - ["David", 33]
     - ["was seated", 34]
     - ["in", 35]
-    - ["Jerusalem;", 36]
+    - ["Jerusalem;", [36, name, "Ἰερουσαλήμ"]]
     - ["and", 37]
     - ["he/she/it struck", 38]
     - ["Rabbah", [39, unrendered], [40, name, "Ῥαββάθ"]]
@@ -110,7 +110,7 @@
     - ["people", [28, absorbed], 29]
     - ["came back", 24]
     - ["into", 31]
-    - ["Jerusalem.", 32]
+    - ["Jerusalem.", [32, name, "Ἰερουσαλήμ"]]
 
 - verse: 4
   status: draft

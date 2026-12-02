@@ -67,7 +67,7 @@
     - ["Jordan", [20, unrendered], 21]
     - ["and", 22]
     - ["until", 23]
-    - ["Jerusalem.", 24]
+    - ["Jerusalem.", [24, name, "Ἰερουσαλήμ"]]
 
 - verse: 3
   status: draft
@@ -79,7 +79,7 @@
     - ["his", 7]
     - ["house", [5, absorbed], 6]
     - ["into", 8]
-    - ["Jerusalem;", 9]
+    - ["Jerusalem;", [9, name, "Ἰερουσαλήμ"]]
     - ["and", 10]
     - ["the king", 12, 13]
     - ["took", 11]
@@ -210,7 +210,7 @@
     - ["and", 20]
     - ["they went forth", 21]
     - ["out of", 22]
-    - ["Jerusalem", 23]
+    - ["Jerusalem", [23, name, "Ἰερουσαλήμ"]]
     - ["to pursue", [24, pursue, "διώκω"]]
     - ["behind", 25]
     - ["Sheba", [26, name, "Σάβεε"]]
@@ -681,7 +681,7 @@
     - ["Joab", [49, name, "Ἰωάβ"]]
     - ["turned back", 50]
     - ["into", 51]
-    - ["Jerusalem", 52]
+    - ["Jerusalem", [52, name, "Ἰερουσαλήμ"]]
     - ["to", [53, to]]
     - ["the king.", 54, 55]
 

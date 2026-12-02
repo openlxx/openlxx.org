@@ -15,7 +15,7 @@
     - ["woman", 6]
     - ["all", 8]
     - ["which", 9]
-    - ["Elijah", 11]
+    - ["Elijah", [11, name, "Ἠλειού"]]
     - ["made", 10]
     - ["and", 12]
     - ["as", 13]
@@ -31,13 +31,13 @@
     - ["Jezebel", 3]
     - ["sent", 2]
     - ["to", [4, to]]
-    - ["Elijah", 5]
+    - ["Elijah", [5, name, "Ἠλειού"]]
     - ["and", 6]
     - ["said,", 7]
     - ["If", 8]
     - ["you", 9]
     - ["are", 10]
-    - ["Elijah", 11]
+    - ["Elijah", [11, name, "Ἠλειού"]]
     - ["and", 12]
     - ["I", 13]
     - ["Jezebel,", 14]
@@ -66,7 +66,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["feared,", 2]
     - ["and", 4]
     - ["stood up", 5]
@@ -154,7 +154,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["gazed,", 2]
     - ["and", 4]
     - ["behold", [5, behold]]
@@ -247,13 +247,13 @@
     - ["[are]"]
     - ["you", 19]
     - ["here,", [20, here, "ἐνταῦθα"]]
-    - ["Elijah?", 21]
+    - ["Elijah?", [21, name, "Ἠλειού"]]
 
 - verse: 10
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["said,", 2]
     - ["Being zealous", [4, be-zealous, "ζηλόω"]]
     - ["I have been zealous", [5, be-zealous, "ζηλόω"]]
@@ -353,7 +353,7 @@
     - ["And", 1]
     - ["it came to be", 2]
     - ["as", 3]
-    - ["Elijah", 5]
+    - ["Elijah", [5, name, "Ἠλειού"]]
     - ["heard,", 4]
     - ["and", 6]
     - ["covered over", [7, cover-over, "ἐπικαλύπτω"]]
@@ -379,13 +379,13 @@
     - ["[are]"]
     - ["you", 29]
     - ["here,", [30, here, "ἐνταῦθα"]]
-    - ["Elijah?", 31]
+    - ["Elijah?", [31, name, "Ἠλειού"]]
 
 - verse: 14
   status: draft
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["said,", 2]
     - ["Being zealous", [4, be-zealous, "ζηλόω"]]
     - ["I have been zealous", [5, be-zealous, "ζηλόω"]]
@@ -557,7 +557,7 @@
     - ["and", 6]
     - ["ran down", 7]
     - ["behind", 8]
-    - ["Elijah", 9]
+    - ["Elijah", [9, name, "Ἠλειού"]]
     - ["and", 10]
     - ["said,", 11]
     - ["I will kiss", [12, kiss, "καταφιλέω"]]
@@ -568,7 +568,7 @@
     - ["behind", 18]
     - ["you;", 19]
     - ["and", 20]
-    - ["Elijah", 22]
+    - ["Elijah", [22, name, "Ἠλειού"]]
     - ["said,", 21]
     - ["Come back,", [23, come-back, "ἀναστρέφω"]]
     - ["that", 24]
@@ -604,7 +604,7 @@
     - ["and", 29]
     - ["went", 30]
     - ["behind", 31]
-    - ["Elijah,", 32]
+    - ["Elijah,", [32, name, "Ἠλειού"]]
     - ["and", 33]
     - ["was ministering", [34, minister, "λειτουργέω"]]
     - ["to him.", 35]

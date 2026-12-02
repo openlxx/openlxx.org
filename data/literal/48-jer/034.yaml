@@ -30,7 +30,7 @@
     - ["were battling", [24, battle, "πολεμέω"]]
     - ["him", 25]
     - ["upon", 26]
-    - ["Jerusalem", 27]
+    - ["Jerusalem", [27, name, "Ἰερουσαλήμ"]]
     - ["and", 28]
     - ["upon", 29]
     - ["all", 30]
@@ -160,7 +160,7 @@
     - ["these", 11]
     - ["words", [9, absorbed], 10]
     - ["in", 12]
-    - ["Jerusalem.", 13]
+    - ["Jerusalem.", [13, name, "Ἰερουσαλήμ"]]
 
 - verse: 7
   status: draft
@@ -171,7 +171,7 @@
     - ["of Babylon", 5]
     - ["was battling", [6, battle, "πολεμέω"]]
     - ["upon", 7]
-    - ["Jerusalem", 8]
+    - ["Jerusalem", [8, name, "Ἰερουσαλήμ"]]
     - ["and", 9]
     - ["upon", 10]
     - ["the cities", 11, 12]

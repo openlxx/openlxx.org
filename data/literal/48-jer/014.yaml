@@ -31,7 +31,7 @@
     - ["the earth,", 12, 13]
     - ["and", 14]
     - ["the outcry", 15, 16]
-    - ["of Jerusalem", [17, unrendered], 18]
+    - ["of Jerusalem", [17, unrendered], [18, name, "Ἰερουσαλήμ"]]
     - ["went up?", 19]
 
 - verse: 3
@@ -379,7 +379,7 @@
     - ["thrown", [10, throw, "ῥίπτω"]]
     - ["in", 11]
     - ["the ways", 12, 13]
-    - ["of Jerusalem", 14]
+    - ["of Jerusalem", [14, name, "Ἰερουσαλήμ"]]
     - ["from", 15]
     - ["face", 16]
     - ["of knife", 17]

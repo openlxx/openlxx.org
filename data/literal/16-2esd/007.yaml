@@ -124,7 +124,7 @@
     - ["and", 20]
     - ["the Nethinim", 21, [22, name, "Ναθεινίμ"]]
     - ["into", 23]
-    - ["Jerusalem", 24]
+    - ["Jerusalem", [24, name, "Ἰερουσαλήμ"]]
     - ["in", 25]
     - ["year", 26]
     - ["seventh", [27, seventh, "ἕβδομος"]]
@@ -137,7 +137,7 @@
     - ["And", 1]
     - ["they came", [2, come, "ἔρχομαι"]]
     - ["into", 3]
-    - ["Jerusalem", 4]
+    - ["Jerusalem", [4, name, "Ἰερουσαλήμ"]]
     - ["in the fifth", 5, [7, attributive], [8, fifth, "πέμπτος"]]
     - ["month,", [6, month, "μήν"]]
     - ["this", 9]
@@ -155,7 +155,7 @@
     - ["month", [5, month, "μήν"]]
     - ["they came", [8, come, "ἔρχομαι"]]
     - ["into", 9]
-    - ["Jerusalem,", 10]
+    - ["Jerusalem,", [10, name, "Ἰερουσαλήμ"]]
     - ["because", [11, because]]
     - ["hand", 12]
     - ["of his", 14]
@@ -248,7 +248,7 @@
     - ["Levites", [17, name, "Λευίτης"]]
     - ["to go", 18]
     - ["into", 19]
-    - ["Jerusalem,", 20]
+    - ["Jerusalem,", [20, name, "Ἰερουσαλήμ"]]
     - ["with", 21]
     - ["you", 22]
     - ["to go.", 23]
@@ -268,7 +268,7 @@
     - ["Judea", [12, unrendered], 13]
     - ["and", 14]
     - ["into", 15]
-    - ["Jerusalem", 16]
+    - ["Jerusalem", [16, name, "Ἰερουσαλήμ"]]
     - ["to law", 17]
     - ["of their", 19]
     - ["God", 18]
@@ -294,7 +294,7 @@
     - ["to the Lord", 14, 15]
     - ["of Israel", [16, unrendered], 17]
     - ["to the [one] in", 18, 19]
-    - ["Jerusalem", 20]
+    - ["Jerusalem", [20, name, "Ἰερουσαλήμ"]]
     - ["tabernacling,", [21, tabernacle, "κατασκηνόω"]]
 
 - verse: 16
@@ -322,7 +322,7 @@
     - ["house", 23]
     - ["of God", 24]
     - ["the [one] in", 25, 26]
-    - ["Jerusalem;", 27]
+    - ["Jerusalem;", [27, name, "Ἰερουσαλήμ"]]
 
 - verse: 17
   status: draft
@@ -354,7 +354,7 @@
     - ["of your", 28]
     - ["God", [26, absorbed], 27]
     - ["in", [29, attributive], 30]
-    - ["Jerusalem.", 31]
+    - ["Jerusalem.", [31, name, "Ἰερουσαλήμ"]]
 
 - verse: 18
   status: draft
@@ -394,7 +394,7 @@
     - ["in sight of", 12]
     - ["God", 13]
     - ["in", 14]
-    - ["Jerusalem.", 15]
+    - ["Jerusalem.", [15, name, "Ἰερουσαλήμ"]]
 
 - verse: 20
   status: draft
@@ -611,7 +611,7 @@
     - ["having glorified", [15, attributive], [16, glorify, "δοξάζω"]]
     - ["house", 17]
     - ["in", [18, attributive], 19]
-    - ["Jerusalem,", 20]
+    - ["Jerusalem,", [20, name, "Ἰερουσαλήμ"]]
 
 - verse: 28
   status: draft

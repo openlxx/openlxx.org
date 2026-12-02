@@ -20,7 +20,7 @@
     - ["holy", [13, absorbed], [15, attributive], 16]
     - ["temple,", 14]
     - ["they put", 18]
-    - ["Jerusalem", 19]
+    - ["Jerusalem", [19, name, "Ἰερουσαλήμ"]]
     - ["into", 20]
     - ["fruit-guard hut;", [21, fruit-guard-hut, "ὀπωροφυλάκιον"]]
 
@@ -49,7 +49,7 @@
     - ["as", 5]
     - ["water", 6]
     - ["round about", 7]
-    - ["Jerusalem,", 8]
+    - ["Jerusalem,", [8, name, "Ἰερουσαλήμ"]]
     - ["and", 9]
     - ["the [one] burying", 12, [13, bury, "θάπτω"]]
     - ["was not.", 10, 11]

@@ -151,7 +151,7 @@
     - ["ahead of", 22]
     - ["me", 23]
     - ["in", 24]
-    - ["Jerusalem;", 25]
+    - ["Jerusalem;", [25, name, "Ἰερουσαλήμ"]]
 
 - verse: 8
   status: draft
@@ -195,7 +195,7 @@
     - ["ahead of", 10]
     - ["me", 11]
     - ["in", 12]
-    - ["Jerusalem;", 13]
+    - ["Jerusalem;", [13, name, "Ἰερουσαλήμ"]]
     - ["and", 14]
     - ["even", 15]
     - ["my", 17]

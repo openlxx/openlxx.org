@@ -19,7 +19,7 @@
     - ["put on", [11, put-on, "ἐνδύω"]]
     - ["your", 14]
     - ["glory,", [12, absorbed], 13]
-    - ["Jerusalem,", 15]
+    - ["Jerusalem,", [15, name, "Ἰερουσαλήμ"]]
     - ["holy", [17, attributive], 18]
     - ["city;", 16]
     - ["no longer", 19]
@@ -39,7 +39,7 @@
     - ["and", 4]
     - ["stand up,", 5]
     - ["sit,", [6, sit, "καθίζω"]]
-    - ["Jerusalem;", 7]
+    - ["Jerusalem;", [7, name, "Ἰερουσαλήμ"]]
     - ["loosen", [8, loosen, "ἐκλύω"]]
     - ["the bond", 9, [10, bond, "δεσμός"]]
     - ["of your", 13]
@@ -196,7 +196,7 @@
   literal:
     - ["Let", [1, burst, "ῥήγνυμι"]]
     - ["the desolate", 4, [5, desolate, "ἔρημος"]]
-    - ["of Jerusalem", 6]
+    - ["of Jerusalem", [6, name, "Ἰερουσαλήμ"]]
     - ["burst", {cont: 1}]
     - ["gladness", [2, gladness, "εὐφροσύνη"]]
     - ["together,", 3]
@@ -207,7 +207,7 @@
     - ["it", 10]
     - ["and", 11]
     - ["delivered", 12]
-    - ["Jerusalem.", 13]
+    - ["Jerusalem.", [13, name, "Ἰερουσαλήμ"]]
 
 - verse: 10
   status: draft

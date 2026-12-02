@@ -20,7 +20,7 @@
     - ["in", 13]
     - ["riddles", [14, riddle, "αἴνιγμα"]]
     - ["into", 15]
-    - ["Jerusalem", 16]
+    - ["Jerusalem", [16, name, "Ἰερουσαλήμ"]]
     - ["in", 17]
     - ["heavy", [19, heavy, "βαρύς"]]
     - ["power", 18]
@@ -620,7 +620,7 @@
     - ["with", 23]
     - ["the king", 24, 25]
     - ["in", 26]
-    - ["Jerusalem.", 27]
+    - ["Jerusalem.", [27, name, "Ἰερουσαλήμ"]]
 
 - verse: 26
   status: draft
@@ -651,7 +651,7 @@
     - ["and", 7]
     - ["the silver", 8, 9]
     - ["in", 10]
-    - ["Jerusalem", 11]
+    - ["Jerusalem", [11, name, "Ἰερουσαλήμ"]]
     - ["as", 12]
     - ["stones,", 13]
     - ["and", 14]

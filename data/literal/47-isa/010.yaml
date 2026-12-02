@@ -189,7 +189,7 @@
     - ["Howl,", [10, howl, "ὀλολύζω"]]
     - ["the graven", 11, [12, graven, "γλυπτός"]]
     - ["in", 13]
-    - ["Jerusalem", 14]
+    - ["Jerusalem", [14, name, "Ἰερουσαλήμ"]]
     - ["and", 15]
     - ["in", 16]
     - ["Samaria;", 17]
@@ -208,7 +208,7 @@
     - ["so", 10]
     - ["I will do", [11, do]]
     - ["also", [12, also]]
-    - ["to Jerusalem", 13]
+    - ["to Jerusalem", [13, name, "Ἰερουσαλήμ"]]
     - ["and", 14]
     - ["to her", 17]
     - ["idols.", [15, absorbed], [16, idol, "εἴδωλον"]]
@@ -228,7 +228,7 @@
     - ["the mountain", 9, 10]
     - ["of Zion", [11, name, "Σειών"]]
     - ["and", 12]
-    - ["Jerusalem,", 13]
+    - ["Jerusalem,", [13, name, "Ἰερουσαλήμ"]]
     - ["he/she/it will bring on", [14, bring-on, "ἐπάγω"]]
     - ["upon", 15]
     - ["the great", 16, [18, attributive], 19]
@@ -641,7 +641,7 @@
     - ["and", 15]
     - ["the heaps", 16, [17, heap, "βουνός"]]
     - ["in", [18, attributive], 19]
-    - ["Jerusalem.", 20]
+    - ["Jerusalem.", [20, name, "Ἰερουσαλήμ"]]
 
 - verse: 33
   status: draft

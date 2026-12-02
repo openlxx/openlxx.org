@@ -16,7 +16,7 @@
     - ["his", 9]
     - ["house", [7, absorbed], 8]
     - ["into", 10]
-    - ["Jerusalem.", 11]
+    - ["Jerusalem.", [11, name, "Ἰερουσαλήμ"]]
 
 - verse: 2
   status: draft
@@ -175,7 +175,7 @@
     - ["For", 2]
     - ["also", [1, also]]
     - ["in", 3]
-    - ["Jerusalem", 4]
+    - ["Jerusalem", [4, name, "Ἰερουσαλήμ"]]
     - ["installed", 5]
     - ["Jehoshaphat", 6]
     - ["[some] of the priests", 7, 8]
@@ -191,7 +191,7 @@
     - ["to judge", 20]
     - ["the [ones] residing", 21, 22]
     - ["in", 23]
-    - ["Jerusalem.", 24]
+    - ["Jerusalem.", [24, name, "Ἰερουσαλήμ"]]
 
 - verse: 9
   status: draft

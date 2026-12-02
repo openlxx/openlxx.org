@@ -799,7 +799,7 @@
     - ["upon", 19]
     - ["the residing", 20, 21]
     - ["Chaldeans,", [22, name, "Χαλδαῖος"]]
-    - ["Jerusalem", 24]
+    - ["Jerusalem", [24, name, "Ἰερουσαλήμ"]]
     - ["will say;", [23, say, "λέγω"]]
 
 - verse: 36
@@ -996,7 +996,7 @@
     - ["the Lord,", 11, 12]
     - ["and", 13]
     - ["let", [15, go-up, "ἀναβαίνω"]]
-    - ["Jerusalem", 14]
+    - ["Jerusalem", [14, name, "Ἰερουσαλήμ"]]
     - ["go up", {cont: 15}]
     - ["upon", 16]
     - ["your", 19]

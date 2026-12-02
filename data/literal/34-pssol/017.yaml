@@ -287,7 +287,7 @@
     - ["as many as", 3]
     - ["he/she/it made", 4]
     - ["in", 5]
-    - ["Jerusalem,", 6]
+    - ["Jerusalem,", [6, name, "Ἰερουσαλήμ"]]
     - ["just as", 7]
     - ["also", [8, also]]
     - ["the nations", 9, 10]
@@ -313,7 +313,7 @@
     - ["in", 17]
     - ["them,", 18]
     - ["in", 19]
-    - ["Jerusalem,", 20]
+    - ["Jerusalem,", [20, name, "Ἰερουσαλήμ"]]
     - ["mercy", 21]
     - ["and", 22]
     - ["truth.", 23]
@@ -464,7 +464,7 @@
   status: draft
   literal:
     - ["Cleanse", 1]
-    - ["Jerusalem", 2]
+    - ["Jerusalem", [2, name, "Ἰερουσαλήμ"]]
     - ["from", 3]
     - ["nations", 4]
     - ["trampling", [5, trample, "καταπατέω"]]
@@ -630,7 +630,7 @@
   literal:
     - ["And", 1]
     - ["he/she/it will cleanse", 2]
-    - ["Jerusalem", 3]
+    - ["Jerusalem", [3, name, "Ἰερουσαλήμ"]]
     - ["in", 4]
     - ["sanctification,", 5]
     - ["as", 6]

@@ -60,7 +60,7 @@
     - ["to him/it", 22]
     - ["house", 23]
     - ["in", 24]
-    - ["Jerusalem", 25]
+    - ["Jerusalem", [25, name, "Ἰερουσαλήμ"]]
     - ["the [one] in", 26, 27]
     - ["Judah.", 28]
 
@@ -83,7 +83,7 @@
     - ["and", 16]
     - ["will go up", 17]
     - ["into", 18]
-    - ["Jerusalem.", 19]
+    - ["Jerusalem.", [19, name, "Ἰερουσαλήμ"]]
 
 - verse: 4
   status: draft
@@ -118,7 +118,7 @@
     - ["house", 32]
     - ["of God", [33, unrendered], 34]
     - ["in", [35, attributive], 36]
-    - ["Jerusalem.", 37]
+    - ["Jerusalem.", [37, name, "Ἰερουσαλήμ"]]
 
 - verse: 5
   status: draft
@@ -144,7 +144,7 @@
     - ["to build", 26]
     - ["the house", 27, 28]
     - ["in", [29, attributive], 30]
-    - ["Jerusalem.", 31]
+    - ["Jerusalem.", [31, name, "Ἰερουσαλήμ"]]
 
 - verse: 6
   status: draft
@@ -186,7 +186,7 @@
     - ["Nebuchadnezzar", [11, name, "Ναβουχοδονοσόρ"]]
     - ["took", 10]
     - ["from", 12]
-    - ["Jerusalem", 13]
+    - ["Jerusalem", [13, name, "Ἰερουσαλήμ"]]
     - ["and", 14]
     - ["gave", 15]
     - ["them", 16]
@@ -267,4 +267,4 @@
     - ["out of", 18]
     - ["Babylon", 19]
     - ["into", 20]
-    - ["Jerusalem.", 21]
+    - ["Jerusalem.", [21, name, "Ἰερουσαλήμ"]]

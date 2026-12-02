@@ -42,7 +42,7 @@
     - ["three months", 11]
     - ["he/she/it reigned", 12]
     - ["in", 13]
-    - ["Jerusalem.", 14]
+    - ["Jerusalem.", [14, name, "Ἰερουσαλήμ"]]
 
 - verse: "2a"
   status: draft
@@ -90,7 +90,7 @@
     - ["of not", [11, infinitive], 12]
     - ["reigning", 13]
     - ["in", 14]
-    - ["Jerusalem.", 15]
+    - ["Jerusalem.", [15, name, "Ἰερουσαλήμ"]]
 
 - verse: 3
   status: draft
@@ -201,7 +201,7 @@
     - ["years", 13]
     - ["reigned", 14]
     - ["in", 15]
-    - ["Jerusalem,", 16]
+    - ["Jerusalem,", [16, name, "Ἰερουσαλήμ"]]
     - ["and", 17]
     - ["name", 18]
     - ["of his", 21]
@@ -315,7 +315,7 @@
     - ["Jehoiakim", [7, name, "Ἰωακείμ"]]
     - ["poured out;", 6]
     - ["he/she/it filled full", 8]
-    - ["Jerusalem", [9, unrendered], 10]
+    - ["Jerusalem", [9, unrendered], [10, name, "Ἰερουσαλήμ"]]
     - ["of innocent", [12, innocent, "ἀθῷος"]]
     - ["blood;", 11]
     - ["and", 13]
@@ -428,7 +428,7 @@
     - ["days", 12]
     - ["he/she/it reigned", 13]
     - ["in", 14]
-    - ["Jerusalem,", 15]
+    - ["Jerusalem,", [15, name, "Ἰερουσαλήμ"]]
     - ["and", 16]
     - ["made", 17]
     - ["the evil", 18, 19]
@@ -465,7 +465,7 @@
     - ["upon", 28]
     - ["Judah", 29]
     - ["and", 30]
-    - ["Jerusalem.", 31]
+    - ["Jerusalem.", [31, name, "Ἰερουσαλήμ"]]
 
 - verse: 11
   status: draft
@@ -483,7 +483,7 @@
     - ["years", 11]
     - ["reigned", 12]
     - ["in", 13]
-    - ["Jerusalem.", 14]
+    - ["Jerusalem.", [14, name, "Ἰερουσαλήμ"]]
 
 - verse: 12
   status: draft
@@ -559,7 +559,7 @@
     - ["the house", 22, 23]
     - ["of [the] Lord", 24]
     - ["the [one] in", 25, 26]
-    - ["Jerusalem.", 27]
+    - ["Jerusalem.", [27, name, "Ἰερουσαλήμ"]]
 
 - verse: 15
   status: draft
@@ -685,7 +685,7 @@
     - ["and", 6]
     - ["dug down", [7, dig-down, "κατασκάπτω"]]
     - ["the wall", 8, 9]
-    - ["of Jerusalem,", 10]
+    - ["of Jerusalem,", [10, name, "Ἰερουσαλήμ"]]
     - ["and", 11]
     - ["her", 14]
     - ["palaces", [12, absorbed], [13, palace, "βάρις"]]
@@ -794,7 +794,7 @@
     - ["house", 23]
     - ["to him/it", 24]
     - ["in", 25]
-    - ["Jerusalem", 26]
+    - ["Jerusalem", [26, name, "Ἰερουσαλήμ"]]
     - ["in", 27]
     - ["Judea;", [28, unrendered], 29]
     - ["who", 30]

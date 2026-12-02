@@ -436,7 +436,7 @@ form	lemma	tag	sense	note
 βάτος	βάτος (I)	N-NSM		masculine in Exodus 3 (ὁ βάτος); the New Testament's lemma name
 κατεκαίετο	κατακαίω	V-IPI-3S
 προσάγει	προσάγω	V-PAI-3S	come-near	intransitive, Exodus 3:4 ὅτι προσάγει ἰδεῖν
-Μωσεῖ	Μωϋσῆς	N-DSM		Swete's spelling (Exodus 4:27)
+Μωσεῖ	Μωσῆς	N-DSM		Swete's spelling (Exodus 4:27)
 ἐγγίσῃς	ἐγγίζω	V-AAS-2S
 εὐλαβεῖτο	εὐλαβέομαι	V-IDI-3S		imperfect without augment, as Swete prints (for ηὐλαβεῖτο)
 κατεμβλέψαι	κατεμβλέπω	V-AAN
@@ -616,7 +616,7 @@ form	lemma	tag	sense	note
 Μερρά	Μερρά	N-PRI
 Μέρρας	Μερρά	N-GSF		Swete declines it here (Exodus 15:23 ἐκ Μέρρας), Μερρά just before: one place, Marah
 διεγόγγυζεν	διαγογγύζω	V-IAI-3S
-Μωσῆν	Μωϋσῆς	N-ASM		Swete prints it without υ here (Exodus 15:24)
+Μωσῆν	Μωσῆς	N-ASM		Swete prints it without υ here (Exodus 15:24)
 πιόμεθα	πίνω	V-FDI-1P
 ἐγλυκάνθη	γλυκαίνω	V-API-3S
 ἀκούσῃς	ἀκούω	V-AAS-2S
@@ -766,7 +766,7 @@ form	lemma	tag	sense	note
 ἐξελεύσεσθε	ἐξέρχομαι	V-FDI-2P
 ὀλεθρεύοντα	ὀλοθρεύω	V-PAP-ASM		Swete's spelling ὀλεθρ- of ὀλοθρεύω (Hebrews 11:28)
 λατρία	λατρεία	N-NSF		Swete's spelling of λατρεία
-Μωσῇ	Μωϋσῆς	N-DSM
+Μωσῇ	Μωσῆς	N-DSM
 αἰχμαλωτίδος	αἰχμαλωτίς	N-GSF
 εὐλογήσατε	εὐλογέω	V-AAM-2P
 κατεβιάζοντο	καταβιάζομαι	V-INI-3P
@@ -1597,7 +1597,7 @@ form	lemma	tag	sense	note
 σκοπεύοντες	σκοπεύω	V-PAP-NPM
 κατενοοῦσαν	κατανοέω	V-IAI-3P		Swete's -οσαν ending of the imperfect
 ἀπιόντος	ἄπειμι (II)	V-PAP-GSM
-Μωσῆ	Μωϋσῆς	N-GSM		Swete prints it without υ here (Exodus 33:8)
+Μωσῆ	Μωσῆς	N-GSM		Swete prints it without υ here (Exodus 33:8)
 ἵστατο	ἵστημι	V-IMI-3S
 στάντες	ἵστημι	V-2AAP-NPM
 ἐνώπιος	ἐνώπιος	A-NSM
@@ -2051,3 +2051,4 @@ form	lemma	tag	sense	note
 θυσίας	θυσία	N-APF		ὁλοκαυτώματα καὶ θυσίας (Exodus 10:25); the genitive after its article; Leviticus 1:13 κάρπωμά ἐστιν θυσίας needs a (tag "N-GSF") override
 θυσίας	θυσία	N-GSF
 τετάρτῳ	τέταρτος	A-DSM		masculine, with μηνί "month"; integration pass 2026-11-29
+Μωσῆς	Μωσῆς	N-NSM		Swete's Μωσῆς beside Μωυσῆς, its own lemma (#182)

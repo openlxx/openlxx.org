@@ -100,7 +100,7 @@
   why: "τὸν χίμαρον ... ζητῶν ἐξεζήτησεν Μωσῆς: the rule put the subject between the participle and its verb, \"the he-goat ... seeking Moses sought out\", which makes Moses the one sought. The subject goes before the participle that goes with it, and the fronted object after the verb."
   literal:
     - ["And", 1]
-    - ["Moses", 10]
+    - ["Moses", [10, name, "Μωσῆς"]]
     - ["seeking", 8]
     - ["sought out", [9, seek-out, "ἐκζητέω"]]
     - ["the he-goat", 2, [3, he-goat, "χίμαρος"]]
@@ -110,7 +110,7 @@
     - ["this", 12]
     - ["had been set on fire;", [13, set-on-fire, "ἐμπυρίζω"]]
     - ["and", 14]
-    - ["Moses", 16]
+    - ["Moses", [16, name, "Μωσῆς"]]
     - ["was angered", 15]
     - ["upon", 17]
     - ["Eleazar", 18]
@@ -498,7 +498,7 @@
   why: "ἀφεῖλεν αὐτὸ ἐπίθεμα: as 8:27, the predicate accusative was made the subject (\"laid-on portion removed it\")."
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["having taken", 2]
     - ["the brisket,", 4, [5, brisket, "στηθύνιον"]]
     - ["removed", 6]
@@ -512,14 +512,14 @@
     - ["of the perfection;", 14, [15, perfection, "τελείωσις"]]
     - ["and", 16]
     - ["it came to be", 17]
-    - ["to Moses", 18]
+    - ["to Moses", [18, name, "Μωσῆς"]]
     - ["in", 19]
     - ["portion,", [20, portion, "μερίς"]]
     - ["according as", 21]
     - ["[the]"]
     - ["Lord", 23]
     - ["commanded", 22]
-    - ["Moses.", [24, unrendered], 25]
+    - ["Moses.", [24, unrendered], [25, name, "Μωσῆς"]]
 - word: "lev.7.18#33"
   subject: ""
   why: "ἡ δὲ ψυχὴ ... λήμψεται: the soul is the subject; no added pronoun."

@@ -94,7 +94,7 @@
     - ["to her/it", 12]
     - ["tent", 13]
     - ["into", 14]
-    - ["Jerusalem.", 15]
+    - ["Jerusalem.", [15, name, "Ἰερουσαλήμ"]]
 
 - verse: 5
   status: draft
@@ -318,7 +318,7 @@
     - ["of the [one] in", 6, 7]
     - ["Gibeon", [8, name, "Γαβαών"]]
     - ["of the [one] in", 9, 10]
-    - ["Jerusalem", 11]
+    - ["Jerusalem", [11, name, "Ἰερουσαλήμ"]]
     - ["before", 12]
     - ["face", 13]
     - ["of tent", 14]
@@ -359,7 +359,7 @@
     - ["with", 28]
     - ["the king", 29, 30]
     - ["in", 31]
-    - ["Jerusalem.", 32]
+    - ["Jerusalem.", [32, name, "Ἰερουσαλήμ"]]
 
 - verse: 15
   status: draft
@@ -371,7 +371,7 @@
     - ["and", 7]
     - ["the silver", 8, 9]
     - ["in", 10]
-    - ["Jerusalem", 11]
+    - ["Jerusalem", [11, name, "Ἰερουσαλήμ"]]
     - ["as", 12]
     - ["stones,", 13]
     - ["and", 14]

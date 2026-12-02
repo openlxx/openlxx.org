@@ -133,7 +133,7 @@
     - ["so", 24]
     - ["I have given", 25]
     - ["the [ones] residing", 26, 27]
-    - ["Jerusalem.", 28]
+    - ["Jerusalem.", [28, name, "Ἰερουσαλήμ"]]
 
 - verse: 7
   status: draft

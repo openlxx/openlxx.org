@@ -143,7 +143,7 @@
     - ["of himself/itself", 26]
     - ["and", 27]
     - ["the wall", 28, 29]
-    - ["of Jerusalem.", 30]
+    - ["of Jerusalem.", [30, name, "Ἰερουσαλήμ"]]
 # 3kgdms 12-13
 - word: "3kgdms.12.1#4"
   tag: "N-NSM"
@@ -952,7 +952,7 @@
     - ["with", 24]
     - ["the king", 25, 26]
     - ["in", 27]
-    - ["Jerusalem.", 28]
+    - ["Jerusalem.", [28, name, "Ἰερουσαλήμ"]]
 - word: "3kgdms.10.28#5"
   english: "of the"
   why: "ἡ ἔξοδος Σαλωμὼν τῶν ἱππέων: \"of the horsemen\", a genitive; the rules let Solomon's \"of\" stand for both."
@@ -1387,12 +1387,12 @@
   why: "εἰ ἔστιν Κύριος ὁ θεός: the Lord is the subject and ὁ θεός the predicate, \"if [the] Lord is the God\", answered by εἰ δὲ Βάαλ; the phrase rule gave \"If the Lord God is\", a claim of existence (rule fault: the phrase Κύριος ὁ θεός inside a predication with εἰμί or a verbless clause, as 18:39). ἐπ’ ἀμφοτέραις ταῖς ἰγνύαις: \"upon both the knee-joints\", the rules gave the article a dative \"to\" after ἐπί + adjective (rule fault). The rest as generated."
   literal:
     - ["And", 1]
-    - ["Elijah", 3]
+    - ["Elijah", [3, name, "Ἠλειού"]]
     - ["came near", [2, come-near, "προσάγω"]]
     - ["to", [4, to]]
     - ["all;", 5]
     - ["and", 6]
-    - ["Elijah", 9]
+    - ["Elijah", [9, name, "Ἠλειού"]]
     - ["said", 7]
     - ["to them,", 8]
     - ["Until", 10]
@@ -1429,7 +1429,7 @@
     - ["midday", [3, midday, "μεσημβρία"]]
     - ["came to be", 2]
     - ["and", 4]
-    - ["Elijah", 7]
+    - ["Elijah", [7, name, "Ἠλειού"]]
     - ["the Tishbite", 8, [9, name, "Θεσβίτης"]]
     - ["derided", [5, deride, "μυκτηρίζω"]]
     - ["them", 6]
@@ -1475,7 +1475,7 @@
     - ["to go up", [13, infinitive], [14, go-up, "ἀναβαίνω"]]
     - ["the sacrifice,", 15, 16]
     - ["and", 17]
-    - ["Elijah", 19]
+    - ["Elijah", [19, name, "Ἠλειού"]]
     - ["spoke", 18]
     - ["to", [20, to]]
     - ["the prophets", 21, 22]
@@ -1514,7 +1514,7 @@
     - ["is not", 18, 19]
     - ["anything;", [20, anything]]
     - ["and", 21]
-    - ["Elijah", 23]
+    - ["Elijah", [23, name, "Ἠλειού"]]
     - ["said,", 22]
     - ["And", 24]
     - ["you", 25]
@@ -2017,7 +2017,7 @@
     - ["first", 20]
     - ["and", 21]
     - ["the wall", 22, 23]
-    - ["of Jerusalem", 24]
+    - ["of Jerusalem", [24, name, "Ἰερουσαλήμ"]]
     - ["from round about;", 25]
     - ["in", 26]
     - ["seven", 27]
@@ -3362,7 +3362,7 @@
     - ["day", 26]
     - ["you go forth", 27]
     - ["out of", 28]
-    - ["Jerusalem", 29]
+    - ["Jerusalem", [29, name, "Ἰερουσαλήμ"]]
     - ["and", 30]
     - ["you go", [31, go, "πορεύομαι"]]
     - ["into", 32]

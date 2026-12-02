@@ -359,7 +359,7 @@
     - ["these", 8]
     - ["resided", [9, reside, "κατοικέω"]]
     - ["in", 10]
-    - ["Jerusalem.", 11]
+    - ["Jerusalem.", [11, name, "Ἰερουσαλήμ"]]
 
 - verse: 29
   status: draft
@@ -421,7 +421,7 @@
     - ["brothers", [10, absorbed], 11]
     - ["resided", [13, reside, "κατοικέω"]]
     - ["in", 14]
-    - ["Jerusalem", 15]
+    - ["Jerusalem", [15, name, "Ἰερουσαλήμ"]]
     - ["with", 16]
     - ["their", 19]
     - ["brothers.", [17, absorbed], 18]

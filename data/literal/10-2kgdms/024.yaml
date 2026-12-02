@@ -202,7 +202,7 @@
     - ["twenty", 14]
     - ["days", 15]
     - ["into", 16]
-    - ["Jerusalem;", 17]
+    - ["Jerusalem;", [17, name, "Ἰερουσαλήμ"]]
 
 - verse: 9
   status: draft
@@ -450,7 +450,7 @@
     - ["his", 9]
     - ["hand", [7, absorbed], 8]
     - ["into", 10]
-    - ["Jerusalem", 11]
+    - ["Jerusalem", [11, name, "Ἰερουσαλήμ"]]
     - ["of ravaging", [12, infinitive], 13]
     - ["her/it,", 14]
     - ["and", 15]

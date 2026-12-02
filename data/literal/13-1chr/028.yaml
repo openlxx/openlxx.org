@@ -37,7 +37,7 @@
     - ["and", 41]
     - ["the combatants", 42, [43, combatant, "μαχητής"]]
     - ["in", 44]
-    - ["Jerusalem.", 45]
+    - ["Jerusalem.", [45, name, "Ἰερουσαλήμ"]]
 
 - verse: 2
   status: draft
