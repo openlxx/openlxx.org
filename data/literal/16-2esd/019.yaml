@@ -97,10 +97,10 @@
   literal:
     - ["And", 1]
     - ["the Leuitai", 3, [4, name, "Λευίτης"]]
-    - ["said", [2, say, "λέγω"]]
     - ["Iesous", [5, jeshua]]
     - ["and", 6]
-    - ["Kadmiel,", [7, name, "Καδμιήλ"]]
+    - ["Kadmiel", [7, name, "Καδμιήλ"]]
+    - ["said,", [2, say, "λέγω"]]
     - ["Stand up,", [8, stand-up, "ἀνίστημι"]]
     - ["bless", 9]
     - ["the Lord our God", 10, 11, 12, 13]

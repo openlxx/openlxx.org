@@ -651,8 +651,12 @@ export function checkNames(
       const marks = isNameSense(lemma, s)
         ? s.apposition !== undefined
           ? [`lemma ${lemma} sense ${s.sense}: apposition marks a title, not a name; remove it`]
-          : []
-        : (["female", "gentilic"] as const)
+          : s.place !== undefined && (s.person !== undefined || s.female !== undefined)
+            ? [
+                `lemma ${lemma} sense ${s.sense}: place and ${s.person !== undefined ? "person" : "female"} contradict; a place is no person, so keep the one the Greek shows`,
+              ]
+            : []
+        : (["female", "gentilic", "place"] as const)
             .filter((k) => s[k] !== undefined)
             .map(
               (k) =>

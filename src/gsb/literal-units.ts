@@ -280,16 +280,37 @@ export function isNameLike(env: Env, x: U): boolean {
 /**
  * `person-noun?`: a sense with (person), a name in sense `name` (capital
  * gloss), or θεός. A name in another sense is a person only with (person):
- * those senses are mostly towns (Αἰλώμ elath, Γάζερ jazer).
+ * those senses are mostly towns (Αἰλώμ elath, Γάζερ jazer). Never a sense
+ * marked `place` (Ἰερουσαλήμ, Λίβανος).
  */
 export function isPersonNoun(env: Env, y: U): boolean {
   const s = unitSense(env, y);
   return (
     s !== false &&
+    s.place !== true &&
     (s.person === true ||
       (s.sense === "name" && Array.from(gloss1(s)).some(isCharUpperCase)) ||
       lemmaIn(y, "θεός"))
   );
+}
+
+/** `place?`: Y's sense is a place's name (`place: true`: Ἰερουσαλήμ, Κάρμηλος). */
+export function isPlace(env: Env, y: U): boolean {
+  const s = unitSense(env, y);
+  return s !== false && s.place === true;
+}
+
+/**
+ * `noun-gender`: Y's gender, from its tag; a person's name with none (an
+ * indeclinable) is masculine, or feminine when its sense says `female`. A
+ * place's indeclinable name has none: it agrees with no pronoun.
+ */
+export function nounGender(env: Env, y: U): string | F {
+  const g = genOf(y);
+  if (g !== false) return g;
+  if (!isPersonNoun(env, y)) return false;
+  const s = unitSense(env, y);
+  return s !== false && s.female === true ? "F" : "M";
 }
 
 /**

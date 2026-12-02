@@ -49,6 +49,8 @@ import {
   isNumeral,
   isParticiple,
   isPersonNoun,
+  isPlace,
+  nounGender,
   isPluralName,
   isStrongStop,
   lemma,
@@ -2398,7 +2400,7 @@ function assignVerseContext(env: Env, units: Unit[]): Unit[] {
       if (
         y &&
         subjectsOf(v).some((s) => {
-          const g = genOf(s) !== false ? genOf(s) : isPersonNoun(env, s) ? "M" : false;
+          const g = nounGender(env, s);
           return (
             numOfStar(s) === numOf(y) &&
             (isMnAmbiguous(y) ? ["M", "N"] : [genOf(y)]).includes(g as string)
@@ -2608,7 +2610,7 @@ function resolvePronouns(env: Env, units: Unit[], prevUnits: Unit[]): Unit[] {
       ];
       const agrees = (y: U): boolean => {
         if (!y) return false;
-        const g = genOf(y) !== false ? genOf(y) : isPersonNoun(env, y) ? "M" : false;
+        const g = nounGender(env, y);
         return (
           (is(y, "N") ||
             T(u(y, "phrase")) ||
@@ -2632,7 +2634,11 @@ function resolvePronouns(env: Env, units: Unit[], prevUnits: Unit[]): Unit[] {
         else break;
       }
       pool = pool.filter((y) => !(ownSubject(y) && stretch.includes(y)));
-      const inVerse = pool.find(agrees);
+      // a person's slot passes over a place for an agreeing noun before it
+      // (πρὸς Ἀβειγαίαν εἰς Κάρμηλον καὶ ἐλάλησαν αὐτῇ "to her")
+      const inVerse =
+        (sl === "person" ? pool.find((y) => agrees(y) && !isPlace(env, y)) : undefined) ??
+        pool.find(agrees);
       const revPrev = [...prevUnits].reverse();
       const prevPerson =
         !inVerse &&
@@ -3382,7 +3388,8 @@ function markGerunds(env: Env, units: Unit[]): Unit[] {
       u(s, "role") !== "possessive" &&
       !accAfter(k + 2) &&
       (lemmaIn(before, "ἐν", "ἕως", "πρό", "μετά", "ἅμα", "μέχρι") ||
-        (is(at(i - 1), "N") && !isPersonNoun(env, at(i - 1)))) &&
+        // (not a name: εἰς Ἰερουσαλὴμ τοῦ ἐξολεθρεῦσαι αὐτήν is a purpose)
+        (is(at(i - 1), "N") && !isPersonNoun(env, at(i - 1)) && !isNameLike(env, at(i - 1)))) &&
       !(
         lemmaIn(s, "αὐτός") &&
         range(i).some((m) => {

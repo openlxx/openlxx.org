@@ -21,8 +21,9 @@
 - lemma: "Λαβάν"
   senses:
     - sense: name
+      person: true
       gloss: ["Laban"]
-      why: "Greek Λαβάν (Genesis 24:29), transliterated by the #182 scheme: Laban."
+      why: "Greek Λαβάν (Genesis 24:29), transliterated by the #182 scheme: Laban. One person in the Greek: Μεσοποταμίας ἀδελφὴν Λαβὰν τοῦ Σύρου (Genesis 25:20)."
 
 - lemma: "Λαβανά"
   senses:
@@ -93,8 +94,9 @@
 - lemma: "Λαβώ"
   senses:
     - sense: name
+      place: true
       gloss: ["Labo"]
-      why: "Greek Λαβώ (Judges 3:3), transliterated by the #182 scheme: Labo."
+      why: "Greek Λαβώ (Judges 3:3), transliterated by the #182 scheme: Labo. A place in the Greek: Ἁερμὼν ἕως Λαβὼ Ἑμάθ (Judges 3:3)."
 
 - lemma: "Λαβώς"
   senses:
@@ -348,8 +350,9 @@
 - lemma: "Λάισα"
   senses:
     - sense: name
+      place: true
       gloss: ["Laisa"]
-      why: "Greek Λάισα (Judges 18:7), transliterated by the #182 scheme: Laisa."
+      why: "Greek Λάισα (Judges 18:7), transliterated by the #182 scheme: Laisa. A place in the Greek: ἦλθον εἰς Λάισα καὶ εἶδαν (Judges 18:7)."
 
 - lemma: "λάρυγξ"
   senses:
@@ -449,8 +452,9 @@
 - lemma: "Λαχείς"
   senses:
     - sense: name
+      place: true
       gloss: ["Lacheis"]
-      why: "Greek Λαχείς (Joshua 10:3), transliterated by the #182 scheme: Lacheis."
+      why: "Greek Λαχείς (Joshua 10:3), transliterated by the #182 scheme: Lacheis. A place in the Greek: Λεβνὰ εἰς Λαχείς καὶ περιεκάθισεν (Joshua 10:31)."
 
 - lemma: "λέαινα"
   senses:
@@ -473,8 +477,9 @@
 - lemma: "Λεβνά"
   senses:
     - sense: name
+      place: true
       gloss: ["Lebna"]
-      why: "Greek Λεβνά (Joshua 10:29), transliterated by the #182 scheme: Lebna."
+      why: "Greek Λεβνά (Joshua 10:29), transliterated by the #182 scheme: Lebna. A place in the Greek: Μακηδὰ εἰς Λεβνά καὶ ἐπολιόρκει (Joshua 10:29)."
 
 - lemma: "Λεβωνά"
   senses:
@@ -504,8 +509,10 @@
 - lemma: "Λεία"
   senses:
     - sense: name
+      person: true
+      female: true
       gloss: ["Leia"]
-      why: "Greek Λεία (Genesis 29:16), transliterated by the #182 scheme: Leia."
+      why: "Greek Λεία (Genesis 29:16), transliterated by the #182 scheme: Leia. One person in the Greek: καὶ λαβὼν Λείαν τὴν θυγατέρα (Genesis 29:23). A woman in the Greek: καὶ λαβὼν Λείαν τὴν θυγατέρα (Genesis 29:23)."
 
 - lemma: "λεαίνω"
   senses:
@@ -698,8 +705,9 @@
 - lemma: "Λευί"
   senses:
     - sense: name
+      person: true
       gloss: ["Leui"]
-      why: "Greek Λευί (Genesis 29:34), transliterated by the #182 scheme: Leui."
+      why: "Greek Λευί (Genesis 29:34), transliterated by the #182 scheme: Leui. One person in the Greek: Καὰθ υἱοῦ Λευεί καὶ Δαθὰν (Numbers 16:1)."
 
 - lemma: "Λευίτης"
   senses:
@@ -817,8 +825,9 @@
 - lemma: "Λίβανος"
   senses:
     - sense: name
+      place: true
       gloss: ["Libanos"]
-      why: "Greek Λίβανος (Joshua 11:17), transliterated by the #182 scheme: Libanos."
+      why: "Greek Λίβανος (Joshua 11:17), transliterated by the #182 scheme: Libanos. A place in the Greek: ἐν πεδίῳ Λιβάνῳ καὶ ἕως (Joshua 12:7)."
 
 - lemma: "λιβανωτός"
   senses:
@@ -1019,14 +1028,16 @@
 - lemma: "Λοβενί"
   senses:
     - sense: name
+      person: true
       gloss: ["Lobeni"]
-      why: "Greek Λοβενί (Exodus 6:17), transliterated by the #182 scheme: Lobeni."
+      why: "Greek Λοβενί (Exodus 6:17), transliterated by the #182 scheme: Lobeni. One person in the Greek: Γεδσών τῷ Λοβενεὶ υἱῷ αὐτοῦ (1 Chronicles 6:20)."
 
 - lemma: "Λοβνά"
   senses:
     - sense: name
+      place: true
       gloss: ["Lobna"]
-      why: "Greek Λοβνά (1 Chronicles 6:57), transliterated by the #182 scheme: Lobna."
+      why: "Greek Λοβνά (1 Chronicles 6:57), transliterated by the #182 scheme: Lobna. A place in the Greek: Ἀσσυρίων πολιορκοῦντα Λόβναν καὶ ἤκουσεν (Isaiah 37:8)."
 
 - lemma: "Λοβόν"
   senses:
@@ -1168,8 +1179,9 @@
 - lemma: "Λοῦζα"
   senses:
     - sense: name
+      place: true
       gloss: ["Louza"]
-      why: "Greek Λοῦζα (Genesis 35:6), transliterated by the #182 scheme: Louza."
+      why: "Greek Λοῦζα (Genesis 35:6), transliterated by the #182 scheme: Louza. A place in the Greek: Ἰακὼβ εἰς Λοῦζα ἥ ἐστιν (Genesis 35:6)."
 
 - lemma: "Λουκάμ"
   senses:
@@ -1347,8 +1359,9 @@
 - lemma: "Λώτ"
   senses:
     - sense: name
+      person: true
       gloss: ["Lot"]
-      why: "Greek Λώτ (Genesis 11:27), transliterated by the #182 scheme: Lot."
+      why: "Greek Λώτ (Genesis 11:27), transliterated by the #182 scheme: Lot. One person in the Greek: καὶ τὸν Λὼτ υἱὸν Ἁρράν (Genesis 11:31)."
 
 - lemma: "Λωτάν"
   senses:

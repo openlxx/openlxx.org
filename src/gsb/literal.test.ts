@@ -260,6 +260,7 @@ const genVerses: TableVerse[] = [
   "36-amos",
   "37-mic",
   "40-jonah",
+  "41-nah",
   "42-hab",
   "45-zech",
   "47-isa",
@@ -717,7 +718,7 @@ has("ps.77.9", "casting bow were turned");
 // Motion verbs are intransitive; a neuter plural subject of article and
 // adjective or participle takes a plural verb.
 has("judg.6.21", "fire went up");
-has("isa.21.9", "her handmade were crushed");
+has("isa.21.9", "its handmade were crushed");
 has("jer.17.16", "before your face are");
 has("1chr.15.29", "and came until city");
 
@@ -831,6 +832,17 @@ has("gen.8.1", "God remembered Noe");
 has("1kgdms.31.5", "the [one] lifting his/its gears saw that");
 has("2esd.4.1", "the [ones] afflicting Iouda and Beniamin heard that");
 has("isa.44.15", "the remaining they worked");
+// Round 6 (R6.3): a place is a thing for pronouns and relatives; an
+// indeclinable woman's name is feminine; a person's slot passes over a place.
+has("josh.21.13", "the [things] set apart with it");
+has("1chr.18.1", "took Geth and its villages");
+has("dan.4.30", "Babylon, which I built");
+has("nah.1.5", "from his/its face");
+has("gen.38.26", "did not give her Selom");
+has("1chr.2.4", "Thamar his bride");
+has("1kgdms.25.40", "spoke to her saying");
+has("1chr.21.15", "of destroying her/it utterly");
+lacks("1chr.21.15", "of her destroying");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

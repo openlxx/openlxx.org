@@ -151,7 +151,7 @@
     - ["Gabaon", [30, unrendered], [31, name, "Γαβαών"]]
     - ["and", 32]
     - ["were taking by siege", [33, take-by-siege, "ἐκπολιορκέω"]]
-    - ["her.", 34]
+    - ["it.", 34]
 
 - verse: 6
   status: draft
@@ -854,7 +854,7 @@
     - ["of Israel,", 9]
     - ["and", 10]
     - ["he/she/it took", 11]
-    - ["her", 12]
+    - ["it", 12]
     - ["in", 13]
     - ["the second", 14, [16, attributive], 17]
     - ["day,", 15]
@@ -918,10 +918,10 @@
     - ["Odollam,", [12, name, "Ὀδολλάμ"]]
     - ["and", 13]
     - ["sat around", [14, sit-around, "περικαθίζω"]]
-    - ["her", 15]
+    - ["her/it", 15]
     - ["and", 16]
     - ["besieged", [17, besiege, "πολιορκέω"]]
-    - ["her.", 18]
+    - ["her/it.", 18]
 
 - verse: 35
   status: draft
@@ -973,7 +973,7 @@
     - ["Chebron,", [10, name, "Χεβρών"]]
     - ["and", 11]
     - ["sat around", [12, sit-around, "περικαθίζω"]]
-    - ["her.", 13]
+    - ["her/it.", 13]
 
 - verse: 37
   status: draft
@@ -998,13 +998,13 @@
     - ["they made", 19]
     - ["Odollam,", [20, unrendered], [21, name, "Ὀδολλάμ"]]
     - ["they destroyed", [22, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["her", 23]
+    - ["it", 23]
     - ["utterly", {cont: 22}]
     - ["and", 24]
     - ["as many as", 25]
     - ["was", 26]
     - ["in", 27]
-    - ["her.", 28]
+    - ["it.", 28]
 
 - verse: 38
   status: draft
@@ -1019,7 +1019,7 @@
     - ["Dabeir,", [8, name, "Δαβείρ"]]
     - ["and", 9]
     - ["having sat around", [10, sit-around, "περικαθίζω"]]
-    - ["her", 11]
+    - ["her/it", 11]
 
 - verse: 39
   status: draft
@@ -1057,13 +1057,13 @@
     - ["they made", 33]
     - ["Chebron", [34, unrendered], [35, name, "Χεβρών"]]
     - ["and", 36]
-    - ["to her", 39]
+    - ["to its", 39]
     - ["king,", [37, absorbed], 38]
     - ["so", 40]
     - ["they made", 41]
     - ["to Dabeir", [42, unrendered], [43, name, "Δαβείρ"]]
     - ["and", 44]
-    - ["to her", 47]
+    - ["to its", 47]
     - ["king.", [45, absorbed], 46]
 
 - verse: 40

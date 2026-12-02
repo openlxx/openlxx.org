@@ -687,6 +687,13 @@ describe("checkNames", () => {
     expect(checkNames([sense("Σαλωμών", "Salomon", { apposition: "person" })], [])[0]).toMatch(
       /apposition marks a title/
     );
+    expect(checkNames([sense("Γάζα", "Gaza", { place: true })], [])).toEqual([]);
+    expect(checkNames([sense("πόλις", "city", { place: true })], [])[0]).toMatch(
+      /place marks a name/
+    );
+    expect(checkNames([sense("Θαμάρ", "Thamar", { place: true, female: true })], [])[0]).toMatch(
+      /place and female contradict/
+    );
   });
 
   it("skips listed exceptions and reports stale ones", () => {

@@ -254,8 +254,9 @@ Consecutive lemmas rendered as one segment (ἀνὰ μέσον, ἐν μέσῳ
 | `with-preposition: ["εἰς", "for"]` | after this preposition the noun takes that sense of it (εἰς σημεῖα "for signs") |
 | `object-case: "A"` | on a preposition sense: use it for an object in this case (μετά + acc. `after`, πρός + acc. `to`, κατά + gen. `against`) |
 | `subject: "it"` | a true impersonal: "it" for a third singular verb with no subject (γίνομαι: "it came to be"); keep the list short and say why in a comment |
-| `person: true` | the noun names a person: a relative pronoun after it is "who"/"whom". On a name sense: the name is one person's and never a land's or a people's (Σαλωμών, Δαυείδ; not Ἰσραήλ, Ἰακώβ, Μωάβ, which also name a people): a title with `apposition: person` takes it in apposition. Set from the Greek (Σαλωμὼν ὁ υἱός σου; a land: ἐν Ἡμάθ), with the evidence at the end of the sense's `why`. Older data set it on many name senses without that check, so its absence says nothing |
-| `female: true` | on a name sense: a woman's name (βασίλισσα Ἐσθήρ): a feminine title takes it in apposition, a masculine one does not. Set from the Greek (a feminine title, article or adjective agreeing), with the evidence in the `why`; so far only where a rule needs it |
+| `person: true` | the noun names a person: a relative pronoun after it is "who"/"whom". On a name sense: the name is one person's and never a land's or a people's (Σαλωμών, Δαυείδ; not Ἰσραήλ, Ἰακώβ, Μωάβ, which also name a people): a title with `apposition: person` takes it in apposition. Set from the Greek (Σαλωμὼν ὁ υἱός σου; a land: ἐν Ἡμάθ), with the evidence at the end of the sense's `why`. Older data set it on many name senses without that check, so its absence says nothing; round 6 added it where the Greek shows one person and took it off where it shows only a place (see "Added for the pronoun faults") |
+| `female: true` | on a name sense: a woman's name (βασίλισσα Ἐσθήρ, Θαμὰρ ἡ νύμφη αὐτοῦ): a feminine title takes it in apposition, a masculine one does not, and an indeclinable woman's name is feminine for the pronouns ("her", not "her/it"). Set from the Greek (a feminine kin noun or title in apposition, ἔτεκεν with the name as subject, ὄνομα αὐτῇ), with the evidence at the end of the `why` |
+| `place: true` | on a name sense: a place's name (εἰς Ἰερουσαλήμ, ἕως Γάζης, οἱ κατοικοῦντες Σαμάρειαν), never a person: a pronoun or relative after it treats it as a thing ("its outskirts", "Babylon, which I built"), an indeclinable place agrees with no pronoun, and a person's slot (a bare dative, μετά/περί) passes over it to an agreeing noun before it. Set from the Greek with the evidence at the end of the `why`; a lemma that also names a person or a people in the Greek (Χανάαν, Σηείρ, Ἰσραήλ, Βηρσάβεε) has no mark. Not with `person` or `female` (`make gsb/lint`) |
 | `gentilic: true` | a name sense naming one of a people (Χαναναῖος "Chananaios"): its article is "the", not left unrendered, and it is not read as a genitive of another name; names are rendered from the Greek (#182), so the English ending no longer tells |
 | `anarthrous: "[the]"` | supplied before the noun without its article (κύριος: "[the] Lord") |
 | `with-adjective: ["καθαρός", "pure"]` | on a noun sense: that adjective agreeing with the noun (before or after it, past an article) takes that sense (χρυσίον: χρυσίῳ καθαρῷ "with pure gold", not "clean") |
@@ -1098,6 +1099,56 @@ file's "Round 5b" lines after "Round 5"):
   (ἐξηράνθη ὁ χόρτος καὶ τὸ ἄνθος ἐξέπεσεν "The grass was dried up and the
   flower fell out"). A singular neuter accusative alone before a plural verb
   is not its subject.
+
+**Added for the pronoun faults** (#72-#83 round 6; tests in the test file's
+"Round 6" lines):
+
+- *Places, women, persons (R6.3).* A name sense marked `place: true` is a
+  thing for the pronouns and the relatives: "Gaza and its villages",
+  "Babylon, which I built", "Lebanon ... from his/its face" (a body part
+  with a thing nearest and a person in the verse before stays open). An
+  indeclinable place agrees with no pronoun, so a pronoun passes over it
+  (εἰς Βαιθήλ ... αὐτοῦ looks further back); a person's slot (a bare
+  dative, μετά/περί + genitive, an object of a verb done to persons) also
+  passes over a declined place to an agreeing noun before it (πρὸς
+  Ἀβειγαίαν εἰς Κάρμηλον καὶ ἐλάλησαν αὐτῇ "spoke to her"). A woman's
+  indeclinable name marked `female: true` is feminine ("did not give her",
+  not "her/it"). An articular infinitive's pronoun after a name is not its
+  subject (εἰς Ἰερουσαλὴμ τοῦ ἐξολεθρεῦσαι αὐτήν "of destroying her/it
+  utterly", a purpose). Where the place mark took away an accidental right
+  answer (a place read as a person had been nearest), the pronoun has the
+  open form by override (`english: "his/its"`, `"him/it"`).
+- *How the marks were set (round 6 audit).* By script, from the Greek
+  alone (rule 21): every occurrence of every name sense in the generated
+  analysis, with the words around it, was scored for evidence.
+  - Place: εἰς or ἕως right before it (not in a psalm title), οἱ
+    κατοικοῦντες before it, a place noun (πόλις, γῆ, χώρα, ὄρος, ποταμός,
+    χειμάρρους, ὅριον, πύλη ...) in its case beside it, a declined
+    accusative after a verb of building or besieging.
+  - One person: a singular kin noun or title in apposition after it (Σηλὼμ
+    ὁ υἱός μου, Ἀχειὰ υἱὸς Σαβά), a singular υἱός, μήτηρ, ἀδελφός, γυνή,
+    ἀνήρ before it as its genitive, ὄνομα αὐτῷ/αὐτῇ before it, a verb of
+    begetting, bearing, dying, reigning or marrying beside it, ὁ/τόν
+    before an indeclinable one (that alone sets no mark).
+  - A woman: a feminine kin noun or title in apposition (θυγάτηρ, γυνή,
+    ἀδελφή, μήτηρ, παιδίσκη, παλλακή, νύμφη, πόρνη, προφῆτις), ἔτεκεν
+    with it as subject, ὄνομα αὐτῇ, or a feminine article twice; never
+    with any masculine evidence (a masculine article, title or kin noun).
+  - A sense got `place: true` with place evidence and no person evidence
+    (287 with the hand decisions), `person: true` with person evidence beyond the article and no
+    place evidence (304; not where it follows βασιλεύς as a land: Ἀράμ,
+    Μωχά, Ὅφερ, Ἁσόμ), `female: true` likewise (82). `person: true` was
+    taken off two senses with place evidence only. The 54 senses with both
+    kinds of evidence were decided by hand from the Greek shown: 13 places
+    (Ἰερουσαλήμ, Σαμάρεια, Σειών, Οὐβάλ ...), 6 persons (Ἀβραάμ, Σάρρα
+    ...); the rest name a person and a place or people in the Greek (the
+    tribes, Χανάαν, Σηείρ, Βηρσάβεε) and stay unmarked. Senses with no
+    evidence either way (2,299, most of them names that occur once) keep
+    what they had: an unmarked name still counts as a person, as before,
+    and an older unchecked `person: true` was not removed for lack of
+    evidence. The scripts were `tmp/r6/names.mts` (the occurrences) and
+    `tmp/r6/score.mts`, `tmp/r6/apply-names.mts` (in the round's
+    worktree, not kept).
 
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
