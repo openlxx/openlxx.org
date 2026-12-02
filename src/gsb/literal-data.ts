@@ -147,6 +147,8 @@ export interface Env {
   phrases: readonly Phrase[];
   overrides: Map<string, WordOverride>;
   pins: Map<string, readonly LiteralItem[]>;
+  /** [first, last] refs of verses not generated yet (PendingVerses). */
+  pending: readonly (readonly [string, string])[];
 }
 
 /** `make-env` */
@@ -156,9 +158,10 @@ export function makeEnv(
   senses: Senses,
   phrases: readonly Phrase[],
   overrides: Map<string, WordOverride>,
-  pins: Map<string, readonly LiteralItem[]>
+  pins: Map<string, readonly LiteralItem[]>,
+  pending: readonly (readonly [string, string])[] = []
 ): Env {
-  return { forms, nt, senses, phrases, overrides, pins };
+  return { forms, nt, senses, phrases, overrides, pins, pending };
 }
 
 /**
@@ -346,8 +349,11 @@ export function loadLiteralEnv(ntTables?: TableVerse[][]): { env: Env; problems:
   // Two overrides of one word (or two pins of one verse) would silently
   // replace each other: a problem.
   const dups: string[] = [];
+  const pending: [string, string][] = [];
   for (const [path, o] of literalOverrides()) {
-    if ("word" in o) {
+    if ("pending" in o) {
+      pending.push([o.pending, o.through]);
+    } else if ("word" in o) {
       if (words.has(o.word)) {
         dups.push(
           `${path}: two overrides of - word: ${quote(o.word)}; merge their fields into one`
@@ -366,14 +372,16 @@ export function loadLiteralEnv(ntTables?: TableVerse[][]): { env: Env; problems:
       glossSenses(readGlosses()),
       literalPhrases(),
       words,
-      pins
+      pins,
+      pending
     ),
     problems: [...p1, ...dups],
   };
 }
 
-// ---- Chapters: numbers, or a capital letter for Esther's Greek additions ---------
-// (refs esth.A.1 ... esth.F.11): the generated file is 001.yaml, or A.yaml.
+// ---- Chapters: numbers, or a capital letter for a lettered chapter ---------------
+// (none at present: Esther's additions are lettered verses, esth.1.1a, since
+// #67): the generated file is 001.yaml, or A.yaml.
 
 /** A chapter: a positive number, or a capital letter. */
 export type Chapter = number | string;

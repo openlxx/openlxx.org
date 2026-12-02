@@ -187,7 +187,17 @@ export interface PinnedVerse {
   readonly why: string;
   readonly literal: readonly LiteralItem[];
 }
-export type OverrideEntry = WordOverride | PinnedVerse;
+/**
+ * Verses not generated yet (data/literal/overrides/): PENDING through
+ * THROUGH in the Greek table's order, left out of the chapter file until
+ * their words are analyzed (Dan 3:24-90, #67).
+ */
+export interface PendingVerses {
+  readonly pending: string;
+  readonly through: string;
+  readonly why: string;
+}
+export type OverrideEntry = WordOverride | PinnedVerse | PendingVerses;
 /** A fixed phrase (data/literal/phrases.yaml). */
 export interface Phrase {
   readonly lemmas: readonly string[];

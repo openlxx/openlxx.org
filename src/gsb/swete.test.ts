@@ -7,6 +7,7 @@ import {
   bookProblems,
   bookVerses,
   collate,
+  commonVerse,
   englishNumbering,
   hocrLines,
   indentHints,
@@ -18,6 +19,7 @@ import {
   ocrNormalize,
   ocrTokens,
   pageHeader,
+  parseVersificationRow,
   pageLines,
   pageTokens,
   parsePage,
@@ -550,6 +552,35 @@ describe("English chapter division", () => {
       [26, 1, "b c"],
       [26, 2, "d"],
     ]);
+  });
+
+  // Esther's additions: a lettered section becomes our lettered verses (#67).
+  it("letters a lettered section's verses after the verse they follow", () => {
+    const range = parseVersificationRow(["esth", "C:1", "C:30", "4:17a"]);
+    expect(range).toEqual(["C", 1, 30, 4, 17, true]);
+    expect(
+      englishNumbering(
+        [
+          [4, 17, "a"],
+          ["C", 1, "b"],
+          ["C", 26, "c"],
+          ["C", 27, "d"],
+          ["C", 30, "e"],
+          [5, 3, "f"],
+        ],
+        [range!]
+      )
+    ).toEqual([
+      [4, 17, "a"],
+      [4, "17a", "b"],
+      [4, "17z", "c"],
+      [4, "17aa", "d"],
+      [4, "17dd", "e"],
+      [5, 3, "f"],
+    ]);
+    expect(parseVersificationRow(["exod", "7:26", "7:29", "8:1"])).toEqual([7, 26, 29, 8, 1]);
+    expect(parseVersificationRow(["exod", "7:26", "8:2", "8:1"])).toBeNull();
+    expect(commonVerse("A", 17, [["A", 1, 17, 1, 1, true]])).toEqual([1, "1q"]);
   });
 });
 

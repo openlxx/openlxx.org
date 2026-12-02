@@ -157,6 +157,28 @@ function chapterVerses(verses: TableVerse[], id: string, chapter: Chapter): Tabl
   return verses.filter(([ref]) => ref.startsWith(prefix));
 }
 
+/**
+ * The verses of CHAPTER the generator writes and checks: all but those an
+ * override marks pending (env.pending: first and last ref, in table order).
+ * `todo` still lists the pending verses' forms.
+ */
+function generatedVerses(
+  env: Env,
+  verses: TableVerse[],
+  id: string,
+  chapter: Chapter
+): TableVerse[] {
+  const vs = chapterVerses(verses, id, chapter);
+  const refs = vs.map(([ref]) => ref);
+  const skip = new Set(
+    env.pending.flatMap(([first, last]) => {
+      const [i, j] = [refs.indexOf(first), refs.indexOf(last)];
+      return i < 0 || j < i ? [] : refs.slice(i, j + 1);
+    })
+  );
+  return vs.filter(([ref]) => !skip.has(ref));
+}
+
 /** `verse-number`: a ref's verse, a number where it reads as one. */
 function verseNumber(ref: string): number | string {
   const parts = ref.split(".");
@@ -205,7 +227,7 @@ function chapterText(
   const acc: [VerseNumber, readonly LiteralItem[]][] = [];
   let stop = true;
   let prev: WordRow[] = [];
-  for (const [ref, words] of chapterVerses(verses, bookField(book, "id"), chapter)) {
+  for (const [ref, words] of generatedVerses(env, verses, bookField(book, "id"), chapter)) {
     const pin = env.pins.get(ref);
     if (pin) {
       // (the verse after a pin starts a sentence only if the pin's Greek ends one)
@@ -403,7 +425,7 @@ function check(io: Io, env: Env, tgts: [BookRow, Chapter[]][]): void {
     const verses = bookVerses(io, book);
     for (const c of chapters) {
       let prev: WordRow[] = [];
-      for (const [ref, words] of chapterVerses(verses, bookField(book, "id"), c)) {
+      for (const [ref, words] of generatedVerses(env, verses, bookField(book, "id"), c)) {
         if (env.pins.get(ref)) {
           warning(
             `pinned-verse\t${ref}\t\tcheck it still matches the rules (data/literal/overrides)`

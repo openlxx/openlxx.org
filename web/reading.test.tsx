@@ -52,19 +52,29 @@ describe("the reading text from the database", () => {
     expect(html).toContain('href="/study/genesis/1/#genesis-1-2"');
   });
 
-  it("keeps Esther's lettered chapters in Swete's order", () => {
+  it("interleaves Esther's additions as lettered verses, in Swete's order (#67)", () => {
     const esther = reading.books.find((b) => b.slug === "esther")!;
-    expect(esther.chapters.map((c) => c.label).join(" ")).toBe("A 1 2 3 B 4 C D 5 6 7 8 E 9 10 F");
-    expect(esther.chapters[0]).toEqual({
-      href: "/read/esther/a/",
-      title: "Esther, addition A",
-      label: "A",
+    expect(esther.chapters.map((c) => c.label).join(" ")).toBe("1 2 3 4 5 6 7 8 9 10");
+    // Addition A is printed before 1:1; C runs on after 4:17 to 4:17dd.
+    const verses = (title: string) =>
+      reading.chapters
+        .find((c) => c.title === title)!
+        .items.flatMap((i) => (i.kind === "verse" ? [i.verse] : []));
+    expect(verses("Esther 1").slice(0, 18).join(" ")).toBe(
+      "1a 1b 1c 1d 1e 1f 1g 1h 1i 1j 1k 1l 1m 1n 1o 1p 1q 1"
+    );
+    expect(verses("Esther 4").slice(-3)).toEqual(["17bb", "17cc", "17dd"]);
+  });
+
+  it("names the chapters Swete prints inside another (Jeremiah 25:13, then 49:34)", () => {
+    const jer = reading.chapters.find((c) => c.title === "Jeremiah 25")!;
+    const at = jer.items.findIndex((i) => i.kind === "interruption");
+    expect(jer.items[at - 1]).toMatchObject({ verse: "13" });
+    expect(jer.items[at]).toMatchObject({
+      chapters: expect.arrayContaining([
+        { href: "/read/jeremiah/49/", label: "49", title: "Jeremiah 49" },
+      ]),
     });
-    // Swete prints addition B between 3:13 and 3:14.
-    const three = reading.chapters.find((c) => c.title === "Esther 3")!;
-    const at = three.items.findIndex((i) => i.kind === "interruption");
-    expect(three.items[at - 1]).toMatchObject({ verse: "13" });
-    expect(three.items[at]).toMatchObject({ chapters: [{ label: "B" }] });
   });
 
   it("lists books not yet transcribed with no chapters", () => {

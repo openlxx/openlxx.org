@@ -341,14 +341,64 @@ export function bookVerses(pages: readonly LeafPage[]): [VerseRow[], Problem[]] 
   return [rows.map(([c, v, t]) => [c, v, t.normalize("NFC")]), problems];
 }
 
-/** A versification.tsv range: Hebrew chapter, first and last verse, English chapter and first verse. */
+/**
+ * A versification.tsv range: Swete's chapter (or a lettered section's
+ * letter), first and last verse, the common chapter and first verse, and
+ * whether the common verse is lettered (`1:1a`: the range becomes our
+ * lettered verses 1:1a, 1:1b ... after 1:1, as Esther's additions).
+ */
 export type Range = [
-  chapter: number,
+  chapter: Chapter,
   from: number,
   to: number,
   englishChapter: number,
   englishFirst: number,
+  lettered?: boolean,
 ];
+
+/**
+ * `parse-versification-row`: a versification.tsv row (book from to english)
+ * as a Range, or null when it is malformed. FROM and TO are c:v in one
+ * chapter (or one lettered section, `A:1`), ENGLISH is c:v or c:va.
+ */
+export function parseVersificationRow(row: readonly string[]): Range | null {
+  const [, from, to, english] = row;
+  const f = /^([0-9]+|[A-Z]):([0-9]+)$/.exec(from ?? "");
+  const t = /^([0-9]+|[A-Z]):([0-9]+)$/.exec(to ?? "");
+  const e = /^([0-9]+):([0-9]+)(a?)$/.exec(english ?? "");
+  if (!f || !t || !e || f[1] !== t[1] || Number(f[2]) > Number(t[2])) return null;
+  const c = /^[0-9]+$/.test(f[1]) ? Number(f[1]) : f[1];
+  return e[3] === "a"
+    ? [c, Number(f[2]), Number(t[2]), Number(e[1]), Number(e[2]), true]
+    : [c, Number(f[2]), Number(t[2]), Number(e[1]), Number(e[2])];
+}
+
+/** `verse-letters`: our letters for the Ith lettered verse: a ... z, then aa, bb ... (Esth 4:17aa). */
+export function verseLetters(i: number): string {
+  return String.fromCharCode(97 + (i % 26)).repeat(Math.floor(i / 26) + 1);
+}
+
+/**
+ * `common-verse`: chapter C verse V of Swete's as the common reference
+ * RANGES give it (unchanged outside them). Every number in a verse ("48a",
+ * "4-5") shifts by the same amount; a lettered range gives our letters.
+ */
+export function commonVerse(
+  c: Chapter,
+  v: VerseLabel,
+  ranges: readonly Range[]
+): [Chapter, VerseLabel] {
+  const n = typeof v === "number" ? v : Number(/^[0-9]+/.exec(v)?.[0]);
+  const range = ranges.find(([rc, from, to]) => rc === c && from <= n && n <= to);
+  if (!range) return [c, v];
+  const [, from, , ec, ev, lettered] = range;
+  if (lettered) return [ec, `${ev}${verseLetters(n - from)}`];
+  const shift = ev - from;
+  return [
+    ec,
+    typeof v === "number" ? v + shift : v.replace(/[0-9]+/g, (d) => String(Number(d) + shift)),
+  ];
+}
 
 /**
  * `english-numbering`: ROWS with the verses that fall in RANGES renumbered
@@ -359,16 +409,8 @@ export type Range = [
 export function englishNumbering(rows: readonly VerseRow[], ranges: readonly Range[]): VerseRow[] {
   const mapped: VerseRow[] = rows.map((r) => {
     const [c, v, text] = r;
-    const n = typeof v === "number" ? v : Number(/^[0-9]+/.exec(v)?.[0]);
-    const range = ranges.find(([rc, from, to]) => rc === c && from <= n && n <= to);
-    if (!range) return r;
-    const [, from, , ec, ev] = range;
-    const shift = ev - from;
-    return [
-      ec,
-      typeof v === "number" ? v + shift : v.replace(/[0-9]+/g, (d) => String(Number(d) + shift)),
-      text,
-    ];
+    const [ec, ev] = commonVerse(c, v, ranges);
+    return [ec, ev, text];
   });
   // fold-right: from the end, a row joins the one after it on the same verse.
   const out: VerseRow[] = [];

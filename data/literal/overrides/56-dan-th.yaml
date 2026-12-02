@@ -693,44 +693,44 @@
 - word: "dan-th.3.23#11"
   sense: midst
   why: "εἰς μέσον τῆς καμίνου: \"into [the] midst\"."
-- word: "dan-th.3.24#7"
+- word: "dan-th.3.91#7"
   sense: marvel
   why: "ἐθαύμασεν with no object: \"marveled\" (as dan.3.24#19)."
-- word: "dan-th.3.24#17"
+- word: "dan-th.3.91#17"
   sense: not
   why: "Οὐχὶ ... ἐβάλομεν ...; a question expecting yes; \"No\" read as a denial (as dan.3.24#28)."
-- word: "dan-th.3.24#22"
+- word: "dan-th.3.91#22"
   sense: midst
   why: "εἰς μέσον τοῦ πυρός: \"into [the] midst\" (as dan.3.24#33)."
-- word: "dan-th.3.25#23"
+- word: "dan-th.3.92#23"
   after: "[was]"
   why: "ἡ ὅρασις τοῦ τετάρτου ὁμοία υἱῷ θεοῦ: verbless; \"the sight of the fourth like son of God\" does not read (as dan.3.25#25)."
-- word: "dan-th.3.26#28"
+- word: "dan-th.3.93#28"
   tag: "V-2AAI-3P"
   subject: ""
   why: "ἐξῆλθον Σεδράχ, Μεισάχ, Ἀβδεναγώ: third plural, the names its subject; no pronoun."
-- word: "dan-th.3.27#23"
+- word: "dan-th.3.94#23"
   tag: "T-NSN"
   why: "οὐκ ἐκυρίευσεν τὸ πῦρ τοῦ σώματος αὐτῶν: the fire is the subject, the body the genitive of κυριεύω."
-- word: "dan-th.3.27#24"
+- word: "dan-th.3.94#24"
   tag: "N-NSN"
   why: "As #23: nominative, the subject."
-- word: "dan-th.3.28#6"
+- word: "dan-th.3.95#6"
   after: "[is]"
   why: "Εὐλογητὸς ὁ θεός: a verbless blessing (as dan.3.28#7)."
-- word: "dan-th.3.28#25"
+- word: "dan-th.3.95#25"
   sense: because
   why: "ὅτι ἐπεποίθεισαν ἐπ’ αὐτῷ: the reason he delivered them, \"because\"."
-- word: "dan-th.3.28#48"
+- word: "dan-th.3.95#48"
   english: "god"
   why: "παντὶ θεῷ: any god, lower case per the θεός gloss (as dan.6.5)."
-- word: "dan-th.3.29#30"
+- word: "dan-th.3.96#30"
   before: "[there]"
   why: "οὐκ ἔστιν θεὸς ἕτερος: existential (as dan.3.29#33)."
-- word: "dan-th.3.29#31"
+- word: "dan-th.3.96#31"
   english: "god"
   why: "θεὸς ἕτερος: another god, lower case (as dan.3.29#34)."
-- word: "dan-th.3.30#4"
+- word: "dan-th.3.97#4"
   sense: steer
   why: "κατεύθυνεν τὸν Σεδράχ ...: transitive, with the three as object; \"went straight\" made it intransitive."
 - verse: "dan-th.3.6"
@@ -802,7 +802,7 @@
     - ["out of", 55]
     - ["my", 57]
     - ["hand?", 56]
-- verse: "dan-th.3.26"
+- verse: "dan-th.3.93"
   why: "καὶ εἶπεν Σεδράχ, Μεισάχ, Ἀβδεναγώ, οἱ δοῦλοι ...: the names are vocatives opening the king's speech; the rules moved Shadrach before \"said\" as its subject, \"and Shadrach said\" (wrong actor; rule fault: speech opening at a capital name right after a verb of saying with no addressee)."
   literal:
     - ["At that time", 1]
@@ -2493,3 +2493,8 @@
     - ["the [one] delivering", 23, 24]
     - ["him", 25]
     - ["is not.", 21, 22]
+
+# The Prayer of Azariah and the Song of the Three (Swete's 3:24-90, #67): not analyzed yet.
+- pending: "dan-th.3.24"
+  through: "dan-th.3.90"
+  why: "Greek-only verses, a lettered section until #67 and never generated; their forms are not analyzed yet (npm run gsb:literal -- todo dan-th 3 lists them). Delete this entry once they are."

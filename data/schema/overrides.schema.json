@@ -1,9 +1,9 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Greek Source Bible literal overrides and pinned verses",
-  "description": "data/literal/overrides/NN-<id>.yaml: per-word overrides ({word: \"gen.1.2#9\", ...}) and pinned verses ({verse: \"gen.1.31\", why, literal}). Format: data/literal/README.md.",
+  "description": "data/literal/overrides/NN-<id>.yaml: per-word overrides ({word: \"gen.1.2#9\", ...}) and pinned verses ({verse: \"gen.1.31\", why, literal}) and verses not generated yet ({pending: \"dan.3.24\", through: \"dan.3.90\", why}). Format: data/literal/README.md.",
   "type": "array",
-  "items": { "oneOf": [{ "$ref": "#/$defs/word" }, { "$ref": "#/$defs/verse" }] },
+  "items": { "oneOf": [{ "$ref": "#/$defs/word" }, { "$ref": "#/$defs/verse" }, { "$ref": "#/$defs/pending" }] },
   "$defs": {
     "word": {
       "type": "object",
@@ -11,7 +11,7 @@
         "word": {
           "description": "book.chapter.verse#word",
           "type": "string",
-          "pattern": "^[1-4]?[a-z]+(-[a-z]+)?\\.([1-9][0-9]*|[A-Z])\\.[0-9]+[a-z]?([-,][0-9]+[a-z]?)?#[1-9][0-9]*$"
+          "pattern": "^[1-4]?[a-z]+(-[a-z]+)?\\.[1-9][0-9]*\\.[0-9]+[a-z]{0,2}([-,][0-9]+[a-z]?)?#[1-9][0-9]*$"
         },
         "lemma": { "type": "string", "minLength": 1 },
         "tag": { "description": "A Robinson tag, as in the NT tables", "type": "string", "pattern": "^[A-Z0-9]+(-[A-Z0-9]+)*$" },
@@ -31,12 +31,23 @@
         "verse": {
           "description": "book.chapter.verse",
           "type": "string",
-          "pattern": "^[1-4]?[a-z]+(-[a-z]+)?\\.([1-9][0-9]*|[A-Z])\\.[0-9]+[a-z]?([-,][0-9]+[a-z]?)?$"
+          "pattern": "^[1-4]?[a-z]+(-[a-z]+)?\\.[1-9][0-9]*\\.[0-9]+[a-z]{0,2}([-,][0-9]+[a-z]?)?$"
         },
         "why": { "$ref": "segments.schema.json#/$defs/text" },
         "literal": { "$ref": "segments.schema.json#/$defs/literal" }
       },
       "required": ["verse", "why", "literal"],
+      "additionalProperties": false
+    },
+    "pending": {
+      "description": "Verses not generated yet: the first and the last, in the Greek table's order",
+      "type": "object",
+      "properties": {
+        "pending": { "$ref": "#/$defs/verse/properties/verse" },
+        "through": { "$ref": "#/$defs/verse/properties/verse" },
+        "why": { "$ref": "segments.schema.json#/$defs/text" }
+      },
+      "required": ["pending", "through", "why"],
       "additionalProperties": false
     }
   }

@@ -22,12 +22,13 @@ describe("the plain-text English, /data/gsb.txt", () => {
 
   it("gives one verse per line as <book> <chapter>:<verse>, a tab, the literal text", () => {
     expect(lines[1]).toBe("Genesis 1:1\tIn beginning God made the heaven and the earth.");
-    expect(lines.find((l) => l.startsWith("Esther A:1\t"))).toMatch(/^Esther A:1\tOf year second/);
+    expect(lines.find((l) => l.startsWith("Esther 1:1a\t"))).toMatch(
+      /^Esther 1:1a\tOf year second/
+    );
     expect(lines.some((l) => l.startsWith("3 Kingdoms 2:35a\t"))).toBe(true);
     expect(lines.some((l) => l.startsWith("Daniel Theodotion 1:1\t"))).toBe(true);
     expect(lines.at(-1)).toBe("");
-    for (const l of lines.slice(1, -1))
-      expect(l).toMatch(/^[^\t()]+ [0-9A-Z]+:[0-9a-z,-]+\t[^\t]+$/);
+    for (const l of lines.slice(1, -1)) expect(l).toMatch(/^[^\t()]+ [0-9]+:[0-9a-z,-]+\t[^\t]+$/);
   });
 
   it("keeps the supplied words' brackets", () => {

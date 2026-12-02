@@ -227,7 +227,7 @@ function otherReasoning(books: BookRow[]): Reasoning[] {
       )
     ),
     ...literalOverrides().map(([path, e]) => ({
-      where: `${path}: ${"word" in e ? e.word : e.verse}`,
+      where: `${path}: ${"word" in e ? e.word : "pending" in e ? e.pending : e.verse}`,
       text: e.why,
     })),
     ...literalPhrases().map((p) => ({
