@@ -572,12 +572,17 @@ describe("from the Greek alone (rule 21)", () => {
       "MT",
     ]);
     expect(otherSourceTerms("Hebrews 9:14; summit; the hebrew; LXX; ESVs")).toEqual([]);
-    expect(otherSourceTerms("as English Bibles do; Vulgate and Latin; NETS")).toEqual([
+    expect(otherSourceTerms("as English Bibles do; Vulgate and Old Latin; NETS")).toEqual([
       "English Bibles",
-      "Latin",
       "NETS",
+      "Old Latin",
       "Vulgate",
     ]);
+    expect(otherSourceTerms("the Vetus Latina and the Itala")).toEqual(["Itala", "Vetus Latina"]);
+  });
+
+  it("lets a gloss cite its English word's Latin etymology (#177)", () => {
+    expect(otherSourceTerms('"Senate" (Latin senex, old man) is made the same way')).toEqual([]);
   });
 
   it("names where each piece of reasoning is", () => {

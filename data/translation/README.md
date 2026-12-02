@@ -225,8 +225,9 @@ whenever the owner rejects a word for the readable layer.
 - the readable layer avoids the words in `data/lexicon/readable-avoid.yaml`;
 - **from the Greek alone** (data/AGENTS.md rule 21): no concordance `why`,
   verse or chapter note, or `untranslated` reason appeals to the Hebrew, MT,
-  Aramaic, Vulgate, Latin, KJV, NETS, Brenton, "English Bibles" and the like
-  (whole words, case-sensitive: "Hebrews" the book is fine), beyond the
+  Aramaic, Vulgate, Old Latin, KJV, NETS, Brenton, "English Bibles" and the
+  like (whole words, case-sensitive: "Hebrews" the book is fine; an English
+  gloss's Latin etymology is fine too), beyond the
   appeals listed in `data/greek-only-baseline.tsv` when the rule was
   made (#177 rewrites those; a line no longer matching must be deleted);
 - the verse exists in `data/greek/`, appears once, and every word number in
