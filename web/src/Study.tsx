@@ -555,7 +555,10 @@ export function WordDetails({
       {word.lemma && (
         <p className="every">
           <a href={concordanceHref(word.lemma)}>
-            Every use of <span lang="grc">{word.lemma}</span>
+            {/* One flex item, or the space before the lemma is dropped. */}
+            <span>
+              Every use of <span lang="grc">{word.lemma}</span>
+            </span>
           </a>
         </p>
       )}
