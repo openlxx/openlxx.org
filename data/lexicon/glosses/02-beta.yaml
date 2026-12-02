@@ -107,7 +107,7 @@
   senses:
     - sense: badatamen
       gloss: ["badatamen"]
-      why: "(LXX, supplied.) Ῥαοὺλ βαδαταμὲν (2 Esdras 4:8): the Aramaic be'el te'em, \"commander\", Rehum's title, transliterated and left untranslated by the Greek, printed lowercase by Swete (its first part appears as βάαλ at 4:9). Transliterated, badatamen."
+      why: "(LXX, supplied.) Ῥαοὺλ βαδαταμὲν (2 Esdras 4:8): not a Greek word but a title set after the man's name, kept in Greek letters and printed lowercase by Swete, left untranslated (its first part appears as βάαλ at 4:9; compare βαλγάμ after the same man at 4:17). Transliterated, badatamen."
 - lemma: "Βαδδαργείς"
   senses:
     - sense: name
@@ -119,7 +119,7 @@
     - sense: baddin
       plural: "baddin"
       gloss: ["baddin"]
-      why: "(LXX, supplied.) Theodotion's transliteration of the Hebrew baddim, \"linen\", indeclinable: ἐνδεδυμένος βαδδείν (Daniel 10:5; 12:6, 7), the man clothed in baddin, where the Old Greek has βύσσινα \"fine linen\". Kept transliterated as the Greek keeps it (as Mene, Tekel, Peres on the wall). For the owner."
+      why: "(LXX, supplied.) Theodotion's untranslated foreign word, indeclinable: ἐνδεδυμένος βαδδείν (Daniel 10:5; 12:6, 7), the man clothed in baddin, where the Old Greek has βύσσινα \"fine linen\". Kept transliterated as the Greek keeps it (as Mene, Tekel, Peres on the wall). For the owner."
 
 - lemma: "Βάδεε"
   senses:
@@ -293,7 +293,7 @@
   senses:
     - sense: baith
       gloss: ["baith"]
-      why: "(LXX, supplied.) A Hebrew liquid measure left untranslated and printed lowercase by Swete: εἴκοσι χιλιάδας βαὶθ ἐλαίου κεκομμένου (3 Kingdoms 5:11), where the Hebrew has bath (but Hebrew \"twenty kors\"). Transliterated as the Greek gives it, \"baith\", as νασέφ is \"nasef\". Not the town Βαίθ \"Baith\", which the lowercase form matches: chosen by word override (lemma, tag N-OI). Indeclinable."
+      why: "(LXX, supplied.) A foreign measure left untranslated and printed lowercase by Swete: εἴκοσι χιλιάδας βαὶθ ἐλαίου κεκομμένου (3 Kingdoms 5:11), a measure of oil. Transliterated as the Greek gives it, \"baith\", as νασέφ is \"nasef\". Not the town Βαίθ \"Baith\", which the lowercase form matches: chosen by word override (lemma, tag N-OI). Indeclinable."
 
 - lemma: "Βαιθά"
   senses:
@@ -677,7 +677,7 @@
     - sense: bakchuria
       plural: "bakchuria"
       gloss: ["bakchuria"]
-      why: "(LXX, supplied.) The Hebrew bikkurim \"first fruits\" in Greek letters with a Greek neuter plural ending: ἐν τοῖς βακχουρίοις (2 Esdras 23:31). The Greek does not translate it, so the literal layer transliterates it, lowercase, as with μαναά and χαβραθά."
+      why: "(LXX, supplied.) A foreign word in Greek letters given a Greek neuter plural ending: καὶ τὸ δῶρον τῶν ξυλοφόρων ἐν καιροῖς ἀπὸ χρόνων καὶ ἐν τοῖς βακχουρίοις (2 Esdras 23:31), among the offerings. The Greek does not translate it, so the literal layer transliterates it, lowercase, as with μαναά and χαβραθά."
 - lemma: "Βακώκ"
   senses:
     - sense: name
@@ -771,7 +771,7 @@
   senses:
     - sense: balgam
       gloss: ["balgam"]
-      why: "(LXX, supplied.) An Aramaic title kept in Greek letters, lowercase in Swete: πρὸς Ῥαοὺμ βαλγάμ (2 Esdras 4:17), the Aramaic be'el-teem, \"master of decree\", a commander. Indeclinable. Transliterated by its sound, as the Greek has it (like βαδαταμέν at 4:8)."
+      why: "(LXX, supplied.) A title kept in Greek letters, lowercase in Swete: πρὸς Ῥαοὺμ βαλγάμ (2 Esdras 4:17), after the man's name as βαδαταμέν is at 4:8. Indeclinable. Transliterated by its sound, as the Greek has it (like βαδαταμέν)."
 
 - lemma: "Βαλδάδ"
   senses:
@@ -918,7 +918,7 @@
   senses:
     - sense: bane
       gloss: ["bane"]
-      why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: Manasseh burned his children ἐν γὲ βανὲ Ἑννόμ (2 Chronicles 33:6), the Hebrew ge ben-Hinnom, \"valley of the son of Hinnom\"; βανέ is ben, \"son\". The Greek does not translate it, so the English transliterates it. For the owner: \"bane\" looks like the English word, as θεέ \"thee\" does."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase in Swete, indeclinable: Manasseh burned his children ἐν γὲ βανὲ Ἑννόμ (2 Chronicles 33:6), where other books have ἐν φάραγγι υἱοῦ Ἑννόμ (4 Kingdoms 23:10; Jeremiah 7:31-32): βανέ stands where they have υἱοῦ. The Greek here does not translate it, so the English transliterates it. For the owner: \"bane\" looks like the English word, as θεέ \"thee\" does."
 
 - lemma: "Βανεί"
   senses:
@@ -973,7 +973,7 @@
   senses:
     - sense: bar
       gloss: ["bar"]
-      why: "(LXX, supplied.) A Hebrew word left untranslated, indeclinable, after ἐφούδ: παιδάριον περιεζωσμένον ἐφοὺδ βάρ (1 Kingdoms 2:18), the ephod of a kind of cloth (the Hebrew has bad, linen, of which βάρ may be a scribe's or translator's misreading). Kept as the Greek gives it, \"bar\"; not the Aramaic \"son\" of Βαριωνᾶ (Matthew 16:17)."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word left untranslated, indeclinable, after ἐφούδ: παιδάριον περιεζωσμένον ἐφοὺδ βάρ (1 Kingdoms 2:18), the kind of ephod the boy wore. Kept as the Greek gives it, \"bar\"; not the Βαρ- of Βαριωνᾶ (Matthew 16:17)."
 
 - lemma: "Βάραδ"
   senses:
@@ -1022,7 +1022,7 @@
     - sense: barakenim
       plural: "barakenim"
       gloss: ["barakenim"]
-      why: "(LXX, supplied.) A Hebrew word left untranslated in the Greek, indeclinable: Gideon takes the elders of Succoth ἐν ταῖς ἀκάνθαις τῆς ἐρήμου καὶ ταῖς βαρακηνείμ (Judges 8:16), the thorny plant of 8:7, where Swete prints ἁβαρκηνείν. The Greek gives no meaning, so the literal layer transliterates it as printed; a separate entry because the spelling differs."
+      why: "(LXX, supplied.) A foreign word left untranslated in the Greek, indeclinable: Gideon takes the elders of Succoth ἐν ταῖς ἀκάνθαις τῆς ἐρήμου καὶ ταῖς βαρακηνείμ (Judges 8:16), the thorny plant of 8:7, where Swete prints ἁβαρκηνείν. The Greek gives no meaning, so the literal layer transliterates it as printed; a separate entry because the spelling differs."
 
 - lemma: "Βαραχεί"
   senses:
@@ -1068,7 +1068,7 @@
   senses:
     - sense: barbarian
       gloss: ["barbarian", "barbarians"]
-      why: "(LXX form supplied.) Of a foreign tongue, not speaking Greek (or here, Hebrew): ἐκ λαοῦ βαρβάρου (Psalm 113:1, of Egypt); Acts 28:2, 4; Romans 1:14; 1 Corinthians 14:11; Colossians 3:11. \"Barbarian\" serves as adjective and noun; \"foreign\" is ἀλλότριος's."
+      why: "(LXX form supplied.) Of a foreign tongue, not speaking Greek, and so of any people of another tongue: ἐκ λαοῦ βαρβάρου (Psalm 113:1, of Egypt); Acts 28:2, 4; Romans 1:14; 1 Corinthians 14:11; Colossians 3:11. \"Barbarian\" serves as adjective and noun; \"foreign\" is ἀλλότριος's."
 
 - lemma: "Βαργαά"
   senses:
@@ -1404,7 +1404,7 @@
   senses:
     - sense: base
       gloss: ["base", "bases"]
-      why: "A step, and so a foot, base (Acts 3:7, his feet, αἱ βάσεις): the silver bases under the columns of the tabernacle and the bronze bases of the court's columns (Exodus 26:19-37; 27:10-18; 35-40), where the Hebrew has sockets. Tabernacle term: always \"base\"."
+      why: "A step, and so a foot, base (βαίνω \"step\"; Acts 3:7, his feet, αἱ βάσεις): the silver bases under the columns of the tabernacle and the bronze bases of the court's columns (Exodus 26:19-37; 27:10-18; 35-40). Tabernacle term: always \"base\"."
 
 - lemma: "βασκαίνω"
   senses:
@@ -1571,7 +1571,7 @@
   senses:
     - sense: bedek
       gloss: ["bedek"]
-      why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: καὶ αὐτοὶ κρατήσουσιν τὸ βέδεκ τοῦ οἴκου (4 Kingdoms 12:5-12), the repair of the temple paid for by the silver; the Hebrew word is usually taken as \"breach\". The Greek does not translate it, so the English transliterates it."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase in Swete, indeclinable: καὶ αὐτοὶ κρατήσουσιν τὸ βέδεκ τοῦ οἴκου (4 Kingdoms 12:5-12), the work on the house that the silver pays for. The Greek does not translate it, so the English transliterates it."
 
 - lemma: "Βεεθλαμών"
   senses:
@@ -1656,7 +1656,7 @@
   senses:
     - sense: bira
       gloss: ["bira"]
-      why: "(LXX, supplied.) The Hebrew birah, \"citadel\", kept in Greek letters, lowercase, indeclinable: τῷ Ἁνανίᾳ ἄρχοντι τῆς βειρά (2 Esdras 17:2). The Greek does not translate it, so the English transliterates it (ει as i), as μεχωνώθ."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase, indeclinable: τῷ Ἁνανίᾳ ἄρχοντι τῆς βειρά (2 Esdras 17:2), a place with a ruler over it. The Greek does not translate it, so the English transliterates it (ει as i), as μεχωνώθ."
 - lemma: "Βειρών"
   senses:
     - sense: name
@@ -1742,7 +1742,7 @@
   senses:
     - sense: berechthan
       gloss: ["berechthan"]
-      why: "(LXX, supplied.) A Hebrew word left untranslated in the Greek, indeclinable: οὐ θήσετε ἐν θέματι βερεχθὰν ἐκ μέρους αὐτῆς (1 Kingdoms 6:8), the container set beside the ark; the Greek gives no meaning, so the literal layer transliterates it, as the Greek does. Compare ἐργάβ (6:11, 15), apparently the same word in another spelling."
+      why: "(LXX, supplied.) A foreign word left untranslated in the Greek, indeclinable: οὐ θήσετε ἐν θέματι βερεχθὰν ἐκ μέρους αὐτῆς (1 Kingdoms 6:8), the container set beside the ark; the Greek gives no meaning, so the literal layer transliterates it, as the Greek does. Compare ἐργάβ (6:11, 15), apparently the same word in another spelling."
 
 - lemma: "Βερζελλεί"
   senses:
@@ -2595,7 +2595,7 @@
       with-preposition: ["εἰς", "for"]
       dative: "with"
       gloss: ["eating"]
-      why: "The act of eating, or what is eaten. \"Eating\" (1 Corinthians 8:4) keeps it apart from βρῶμα, which will take \"food\". In Genesis 2:16 βρώσει φάγῃ is \"with eating you will eat\", a Hebrew-style intensive kept in the literal layer."
+      why: "The act of eating, or what is eaten. \"Eating\" (1 Corinthians 8:4) keeps it apart from βρῶμα, which will take \"food\". In Genesis 2:16 βρώσει φάγῃ is \"with eating you will eat\", the noun in the dative strengthening its own verb, frequent in the Septuagint (λήθῃ λάθῃ, Numbers 5:27), kept in the literal layer."
 
 - lemma: "βρωτός"
   senses:
