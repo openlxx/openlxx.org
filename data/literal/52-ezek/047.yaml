@@ -335,9 +335,7 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["[the]"]
-    - ["Lord", 3]
-    - ["God", 4]
+    - ["[the] Lord God", 3, 4]
     - ["says,", 2]
     - ["These", 5]
     - ["borders", 6]
@@ -570,7 +568,5 @@
     - ["you will give", [13, give, "δίδωμι"]]
     - ["inheritance", 14]
     - ["to them,", 15]
-    - ["[the]"]
-    - ["Lord", 17]
-    - ["God", 18]
+    - ["[the] Lord God", 17, 18]
     - ["says.", 16]

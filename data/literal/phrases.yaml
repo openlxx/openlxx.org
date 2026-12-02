@@ -64,6 +64,16 @@
   english: "the Lord God"
   why: "Κύριος ὁ θεός (any case): the article before θεός carries the English \"the\", moved to the front (hand drafts, Genesis 2 chapter note)."
 
+- lemmas: ["κύριος", "ὁ", "ὕψιστος"]
+  senses: [lord, the, most-high]
+  english: "[the] Lord the most high"
+  why: "Κύριος ὁ ὕψιστος (any case; Psalm 7:18, 96:9; Job 31:28): the articular title is in apposition, as in Κύριος ὁ παντοκράτωρ. Word for word the attributive adjective went before the name with its supplied article after it (\"most high [the] Lord\"). Round 3 of #72-#83."
+
+- lemmas: ["κύριος", "θεός"]
+  senses: [lord, god]
+  english: "[the] Lord God"
+  why: "Κύριος θεός without the article (any case), as Κύριος ὁ θεός: one name phrase, θεός in apposition, not κυρίου's genitive. Word for word the rules gave \"[the] Lord of God\" (Κυρίου θεοῦ Σαβαώθ, 1 Kingdoms 1:20; ἐνώπιον Κυρίου θεοῦ αὐτοῦ, 2 Chronicles 14:2). Round 3 of #72-#83."
+
 - lemmas: ["κύριος", "Σαβαώθ"]
   senses: [lord, name]
   english: "[the] Lord Sabaoth"
@@ -78,3 +88,32 @@
   senses: [lord, almighty]
   english: "[the] Lord Almighty"
   why: "Κύριος παντοκράτωρ (any case), the title of God in the Twelve Prophets (Haggai 1:5, Zechariah 1:3, Malachi 1:4; 2 Kingdoms 7:8; quoted in 2 Corinthians 6:18): one name phrase. Swete prints Παντοκράτωρ with a capital, and after a genitive Κυρίου the capital opened speech word for word (\"from [the] Lord, Of Almighty\", Habakkuk 2:13; Job 5:17 had to be pinned). Nahum-Malachi batch, 2026-11-29."
+
+- lemmas: ["ἐπί", "ὁ", "αὐτός"]
+  senses: [upon, the, same]
+  english: "upon the same"
+  tag: "ADV"
+  why: "ἐπὶ τὸ αὐτό, \"upon the same\", together (Genesis 29:2; Deuteronomy 22:10; Psalm 2:2): αὐτός after its article is \"same\", never the pronoun; word for word the rules gave \"upon the it\". Round 3 of #72-#83, replacing about fifty sense overrides."
+
+- lemmas: ["ἕως", "ὅστις"]
+  senses: [until, which]
+  english: "until which"
+  tag: "ADV"
+  why: "ἕως ὅτου, \"until which [time]\" (1 Kingdoms 22:3; Ecclesiastes 12:1; Daniel 7:4), as ἕως οὗ \"until which\"; ὅτου is the genitive of ὅστις, so word for word it was \"until who\". Round 3 of #72-#83."
+
+- lemmas: ["ἕως", "τίς"]
+  senses: [until, who]
+  english: "until what"
+  tag: "ADV"
+  why: "ἕως τίνος, \"until what [time]\", the question \"how long\" (Numbers 14:11; Hosea 8:5; Zechariah 1:12): τίνος is the neuter, a time, not a person; word for word the rules gave \"until who\" (with \"of\"). Round 3 of #72-#83."
+
+- lemmas: ["μέχρι", "τίς"]
+  senses: [up-to, who]
+  english: "up to what"
+  tag: "ADV"
+  why: "μέχρι τίνος, \"up to what [time]\", the question \"how long\" (Job 18:2, 19:2), as ἕως τίνος \"until what\"; word for word \"up to of who\". Round 3 of #72-#83."
+
+- lemmas: ["εἰς", "μάτην"]
+  senses: [in-vain-phrase, in-vain]
+  english: "in vain"
+  why: "εἰς μάτην, \"for nothing\", the adverb μάτην \"in vain\" with εἰς (Psalm 62:10, 126:1; Daniel 11:24): word for word \"into in vain\", which does not read. Round 3 of #72-#83."

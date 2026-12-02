@@ -34,8 +34,7 @@
 - verse: 2
   status: draft
   literal:
-    - ["Into", 1]
-    - ["in vain", 2]
+    - ["In vain", [1, in-vain-phrase], 2]
     - ["he/she/it is", 3]
     - ["to you", 4]
     - ["to rise early,", [5, infinitive], [6, rise-early, "ὀρθρίζω"]]

@@ -135,7 +135,7 @@
     - ["man.", 11]
     - ["Holy", 13]
     - ["he is", 14]
-    - ["to the Lord", 15, 16]
+    - ["to the Lord", [15, absorbed], 16]
     - ["his", 18]
     - ["God,", 17]
 
@@ -159,7 +159,7 @@
     - ["[am]"]
     - ["[the]"]
     - ["Lord", 16]
-    - ["sanctifying", [17, attributive], 18]
+    - ["the [one] sanctifying", 17, 18]
     - ["them.", 19]
 
 - verse: 9
@@ -292,7 +292,7 @@
     - ["I", 11]
     - ["[the]"]
     - ["Lord", 12]
-    - ["sanctifying", [13, attributive], 14]
+    - ["the [one] sanctifying", 13, 14]
     - ["him.", 15]
 
 - verse: 16
@@ -454,7 +454,7 @@
     - ["am", 26]
     - ["[the]"]
     - ["Lord", 27]
-    - ["sanctifying", [28, attributive], 29]
+    - ["the [one] sanctifying", 28, 29]
     - ["them.", 30]
 
 - verse: 24

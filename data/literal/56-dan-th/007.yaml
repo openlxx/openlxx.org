@@ -236,8 +236,7 @@
   status: draft
   literal:
     - ["I was viewing", 1]
-    - ["until", 2]
-    - ["which", [3, which]]
+    - ["until which", 2, [3, which]]
     - ["thrones", 4]
     - ["were put,", 5]
     - ["and", 6]

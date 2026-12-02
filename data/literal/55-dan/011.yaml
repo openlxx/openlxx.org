@@ -604,8 +604,7 @@
     - ["and", 32]
     - ["his", 35]
     - ["calculations", [33, absorbed], [34, calculation, "λογισμός"]]
-    - ["into", 36]
-    - ["in vain.", 37]
+    - ["in vain.", [36, in-vain-phrase], 37]
 
 - verse: 25
   status: draft
@@ -671,8 +670,7 @@
     - ["alone", 4]
     - ["kings", 3]
     - ["will dine", [5, dine, "δειπνέω"]]
-    - ["upon", 6]
-    - ["the same", 7, [8, same]]
+    - ["upon the same", 6, 7, [8, same]]
     - ["and", 9]
     - ["upon", 10]
     - ["one", 11]

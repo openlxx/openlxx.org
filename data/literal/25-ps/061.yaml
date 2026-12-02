@@ -32,7 +32,7 @@
   status: draft
   literal:
     - ["For", 2]
-    - ["and", 1]
+    - ["also", [1, also]]
     - ["he", 3]
     - ["my", 6]
     - ["God", [4, absorbed], 5]
@@ -163,8 +163,7 @@
     - ["they", 16]
     - ["out of", 17]
     - ["vanity", 18]
-    - ["upon", 19]
-    - ["the same.", 20, [21, same]]
+    - ["upon the same.", 19, 20, [21, same]]
 
 - verse: 11
   status: draft

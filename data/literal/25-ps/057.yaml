@@ -31,7 +31,7 @@
   status: draft
   literal:
     - ["For", 2]
-    - ["and", 1]
+    - ["also", [1, also]]
     - ["in", 3]
     - ["heart", 4]
     - ["of lawlessness", 5]
@@ -112,7 +112,7 @@
     - ["his/its", 8]
     - ["bow", [6, absorbed], 7]
     - ["until", 9]
-    - ["where", [10, where, "οὗ"]]
+    - ["which", 10]
     - ["they will be weak.", [11, be-weak, "ἀσθενέω"]]
 
 - verse: 9

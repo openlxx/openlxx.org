@@ -923,9 +923,6 @@
   sense: certain
   english: "certain [ones]"
   why: "As 16:20: plural τινες."
-- word: "exod.16.28#7"
-  english: "what"
-  why: "Ἕως τίνος: the neuter, \"until what\" (time), not \"who\"."
 - word: "exod.16.31#21"
   before: "[was]"
   why: "τὸ δὲ γεῦμα αὐτοῦ ὡς ἐνκρίς: verbless clause."
@@ -1532,9 +1529,6 @@
 - word: "exod.10.2#30"
   after: "[am]"
   why: "ὅτι ἐγὼ Κύριος: verbless clause."
-- word: "exod.10.3#19"
-  english: "what"
-  why: "Ἕως τίνος: \"until what [time]\", not a person."
 - verse: "exod.10.6"
   why: "πλησθήσονταί σου αἱ οἰκίαι: σου is the possessive of αἱ οἰκίαι, but the generator read it as πίμπλημι's genitive (\"will be filled with you\"); the subject, the three house phrases, is moved before the verb as the subject rule does. Rule fault: a genitive pronoun right after a verb with a genitive field, before article + noun, should be the noun's possessive (move 4). ἀφ’ ἧς ἡμέρας \"from which day\", the genitive singular; γῆ \"land\"."
   literal:
@@ -1579,9 +1573,6 @@
 - word: "exod.10.4#18"
   english: "much"
   why: "ἀκρίδα πολλήν: the collective singular, \"much\"."
-- word: "exod.10.7#9"
-  english: "what"
-  why: "Ἕως τίνος: as 10:3."
 - word: "exod.10.9#20"
   before: "[it]"
   why: "ἔστιν γὰρ ἑορτὴ Κυρίου: \"for is feast\" does not read."
@@ -2371,14 +2362,6 @@
   sense: same
   english: "same"
   why: "τὸ αὐτὸ μέτρον: \"the same measure\"."
-- word: "exod.26.9#8"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: \"upon the same\", together."
-- word: "exod.26.9#15"
-  sense: same
-  english: "same"
-  why: "As word 8."
 - word: "exod.26.11#18"
   subject: "it"
   why: "καὶ ἔσται ἕν: as #19, \"it will be one\"; the numeral predicate leaves the rules no pronoun."

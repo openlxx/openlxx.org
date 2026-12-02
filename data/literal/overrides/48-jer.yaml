@@ -340,10 +340,6 @@
 - word: "jer.50.3#5"
   tag: "N-NSN"
   why: "ἔθνος is the subject of ἀνέβη (\"nation went up upon her\"); read as accusative it gave \"he/she/it went up upon her nation\"."
-- word: "jer.50.4#21"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), not the pronoun \"it\" (as Gen 29:2, Exod 26:9)."
 - word: "jer.50.5#3"
   subject: "they"
   why: "ἕως Σειών is \"until Zion\", not the subject of the plural ἐρωτήσουσιν: without the pronoun Zion read as the one asking."
@@ -1014,10 +1010,6 @@
 - word: "jer.3.12#28"
   sense: because
   why: "ὅτι gives the reason."
-- word: "jer.3.18#17"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: \"upon the same\" (together), not the pronoun \"it\" (the sense alone still rendered \"it\", ursinia-vff.63)."
 - word: "jer.3.22#14"
   sense: because
   why: "ὅτι gives the reason."
@@ -1245,9 +1237,6 @@
 - word: "jer.13.27#28"
   sense: because
   why: "ὅτι gives the reason for the woe."
-- word: "jer.13.27#34"
-  english: "what"
-  why: "ἕως τίνος: until what [time], the neuter, not \"who\" (as Num 14:11)."
 # Jeremiah 4-6
 - word: "jer.4.2#16"
   tag: "N-NPN"
@@ -1512,22 +1501,6 @@
     - ["in", 19]
     - ["land", [20, land]]
     - ["of Ioudas.", 21]
-- verse: "jer.43.13"
-  why: "τοὺς στύλους Ἡλίου πόλεως: Swete's capital on Ἡλίου (Heliopolis, \"city of the sun\") opened speech (\"the columns, Of sun\"); an english override cannot remove the comma (rule fault, as .69 (8)). Otherwise as generated."
-  literal:
-    - ["and", 1]
-    - ["he/she/it will crush", 2]
-    - ["the columns", 3, [4, column, "στῦλος"]]
-    - ["of sun", 5]
-    - ["of city", 6]
-    - ["the [ones] in", 7, 8]
-    - ["On,", [9, name, "Ὤν"]]
-    - ["and", 10]
-    - ["their", 13]
-    - ["houses", [11, absorbed], 12]
-    - ["he/she/it will burn up", 14]
-    - ["in", 15]
-    - ["fire.", 16]
 - verse: "jer.44.15"
   why: "οἱ γνόντες ὅτι θυμιῶσιν αἱ γυναῖκες αὐτῶν: the subject moved before ἀπεκρίθησαν without the ὅτι clause of its participle, so the answer seemed to be \"that their women burn incense\" (false); the Greek order is kept (rule fault, as .70 (1): an articular participle subject moves without its complement)."
   literal:
@@ -3193,10 +3166,6 @@
 - word: "jer.46.12#2"
   tag: "N-NPN"
   why: "ἤκουσαν ἔθνη φωνήν σου: ἔθνη is the subject, not the object (\"they heard nations\")."
-- word: "jer.46.12#19"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), as gen.29.2#18."
 - word: "jer.46.16#13"
   english: "his/its"
   why: "ἕκαστος πρὸς τὸν πλησίον αὐτοῦ: the rule took πλῆθος, a thing, for αὐτοῦ; open form."
@@ -3227,12 +3196,6 @@
 - word: "jer.47.2#5"
   tag: "N-NPN"
   why: "ὕδατα ἀναβαίνει: the neuter plural is the subject of the singular verb."
-- word: "jer.47.5#12"
-  english: "what"
-  why: "ἕως τίνος: until what [time], not \"until who\"."
-- word: "jer.47.6#6"
-  english: "what"
-  why: "ἕως τίνος: until what [time], not \"until who\"."
 - word: "jer.48.11#27"
   english: "his/its"
   why: "γεῦμα αὐτοῦ: Moab's, named in the verse; the rule took ἀγγεῖον; open form."
@@ -3543,9 +3506,6 @@
     - ["utterly consuming", [31, infinitive], [32, utterly-consume, "ἐξαναλίσκω"]]
     - ["them.", 33]
 # Jeremiah 38-41
-- word: "jer.38.2#4"
-  english: "the [one]"
-  why: "Ὁ κατοικῶν opens the speech, a substantive participle \"the [one] residing\"; the rules took the article as attributive to Κύριος before it and dropped it (\"Residing ... will die\")."
 - word: "jer.38.3#1"
   sense: because
   why: "ὅτι gives the reason for the preceding word, \"Because so [the] Lord said\"."

@@ -723,37 +723,6 @@
     - ["the furnace", 14, 15]
     - ["of the fire", 16, 17]
     - ["the [one] burning.", 18, 19]
-- verse: "dan.3.17"
-  why: "εἷς κύριος ἡμῶν: the anarthrous κύριος takes \"[the]\" even after the possessive moved before it, \"our [the] Lord\" (rule fault: no supplied article when a possessive precedes). God is meant; rendered \"our Lord\". The rest as generated."
-  literal:
-    - ["For", 2]
-    - ["God", 3]
-    - ["is", 1]
-    - ["in", 4]
-    - ["heavens", 5]
-    - ["one", 6]
-    - ["our", 8]
-    - ["Lord,", 7]
-    - ["whom", 9]
-    - ["we fear,", 10]
-    - ["who", 11]
-    - ["is", 12]
-    - ["mighty", 13]
-    - ["to take", 14]
-    - ["us", 15]
-    - ["out", {cont: 14}]
-    - ["out of", 16]
-    - ["the furnace", 17, 18]
-    - ["of the fire", 19, 20]
-    - ["of the [one] burning;", 21, 22]
-    - ["and", 23]
-    - ["out of", 24]
-    - ["your", 27]
-    - ["hands,", [25, absorbed], 26]
-    - ["king,", 28]
-    - ["he/she/it will take", [29, take-out, "ἐξαιρέω"]]
-    - ["us", 30]
-    - ["out.", {cont: 29}]
 - verse: "dan.3.91"
   why: "ἐν τῷ ἀκοῦσαι τὸν βασιλέα ὑμνούντων αὐτῶν: the accusative is the infinitive's subject and the genitive participle with αὐτῶν its object, \"in the king's hearing them hymning\"; the rules made the king the one heard (rule fault: ἀκούω takes a genitive object, so the accusative after its articular infinitive should be the subject). The rest as generated with the word overrides of this verse."
   literal:
@@ -896,9 +865,6 @@
   tag: "A-GSN"
   sense: excellent
   why: "χρυσίου χρηστοῦ: the adjective agrees with χρυσίου, \"excellent gold\", not \"of kindhearted\"."
-- word: "dan.2.34#3"
-  sense: which
-  why: "ἕως ὅτου: \"until which\", not the person \"who\" (as 1kgdms.22.3#26)."
 - word: "dan.2.35#20"
   subject: "he/she/it"
   why: "καὶ ἐγένετο ὡσεὶ λεπτότερον: the metals of the clause before, not the impersonal \"it came to be\"."
@@ -1021,9 +987,6 @@
 - word: "dan.9.12#22"
   after: "[things]"
   why: "κακὰ μεγάλα: substantival neuter plural; \"bad great\" does not read."
-- word: "dan.9.13#19"
-  english: "our"
-  why: "Κυρίου θεοῦ ἡμῶν: θεοῦ is in apposition to Κυρίου, \"of [the] Lord our God\"; the rule gave \"of [the] Lord of our God\", as if the Lord were God's (rule fault: anarthrous genitive apposition after Κυρίου)."
 - word: "dan.9.14#13"
   sense: because
   why: "ὅτι δίκαιος ...: the reason, \"because\"."
@@ -1049,9 +1012,6 @@
 - word: "dan.9.19#11"
   sense: because
   why: "ὅτι τὸ ὄνομά σου ἐπεκλήθη: the reason for the plea."
-- word: "dan.9.20#25"
-  english: "my"
-  why: "Κυρίου θεοῦ μου: θεοῦ in apposition, \"[the] Lord my God\", not \"[the] Lord of my God\" (as 9:13)."
 - word: "dan.9.21#14"
   tag: "V-2AAI-1S"
   why: "ὃν εἶδον: Daniel speaks, \"I saw\" (ἔτι λαλοῦντός μου)."
@@ -1380,10 +1340,6 @@
 - word: "dan.11.25#35"
   english: "him/it"
   why: "ἐπ’ αὐτόν: the king, not πόλεμον/ὄχλῳ (\"it\"); open form."
-- word: "dan.11.27#8"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: \"upon the same\", together, not the pronoun \"it\"."
 - word: "dan.11.27#21"
   after: "[is]"
   why: "ἔτι γὰρ συντέλεια εἰς καιρόν: verbless; \"for further completion for season\" does not read."
@@ -1682,9 +1638,6 @@
 - word: "dan.7.4#9"
   tag: "V-IAI-1S"
   why: "ἐθεώρουν: Daniel's vision (7:2 μου), first singular."
-- word: "dan.7.4#11"
-  sense: which
-  why: "ἕως ὅτου: \"until which\", not the person \"who\" (as 3 Kgdms 10:7)."
 - word: "dan.7.4#24"
   tag: "A-GPM"
   why: "ἐπὶ ποδῶν ἀνθρωπίνων: agrees with ποδῶν (masculine), \"human feet\"."

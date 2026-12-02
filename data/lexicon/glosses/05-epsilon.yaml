@@ -1147,6 +1147,9 @@
     - sense: for
       gloss: ["for"]
       why: "Purpose or destination: \"for signs\", \"for eating\" (Genesis 1:14, 29). A different English preposition because \"into food\" would mislead; the Greek is the same word."
+    - sense: in-vain-phrase
+      gloss: [""]
+      why: "The εἰς of εἰς μάτην \"in vain\" (Psalm 126:1-2; Daniel 11:24): the phrase's English is carried by μάτην, and εἰς is aligned with it and left unrendered, as ἀνά in ἀνὰ μέσον. Chosen by the phrase (data/literal/phrases.yaml)."
 
 - lemma: "εἰσάγω"
   senses:

@@ -61,10 +61,6 @@
 - word: "amos.1.8#7"
   sense: remove
   why: "ἐξαρθήσεται φυλή: a tribe will be removed, not lifted up."
-- word: "amos.1.15#17"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: \"upon the same\", together (as Deuteronomy 12:15)."
 
 # Amos 2
 - word: "amos.2.2#17"
@@ -110,36 +106,9 @@
     - ["will save at all", [19, unrendered], [20, at-all], 21]
     - ["his", 24]
     - ["soul,", [22, absorbed], 23]
-- verse: "amos.3.11"
-  why: "τάδε λέγει Κύριος ὁ θεός Τύρος ...: Τύρος opens the speech (a vocative, Tyre); the rules took it into the subject phrase, \"these the Lord God Tyre says\" (rule fault: a name after the phrase Κύριος ὁ θεός and before the verb's object or a new clause is not its genitive after τάδε λέγει)."
-  literal:
-    - ["Because of", [1, because-of]]
-    - ["this", 2]
-    - ["these", 3]
-    - ["the Lord God", 5, 6, 7]
-    - ["says,", 4]
-    - ["Tyros,", [8, name, "Τύρος"]]
-    - ["from round about", 9]
-    - ["your", 12]
-    - ["land", [10, absorbed], [11, land]]
-    - ["will be laid waste,", [13, lay-waste, "ἐρημόω"]]
-    - ["and", 14]
-    - ["will bring down", [15, bring-down, "κατάγω"]]
-    - ["out of", 16]
-    - ["you", 17]
-    - ["your", 19]
-    - ["strength,", 18]
-    - ["and", 20]
-    - ["your", 24]
-    - ["countries", [22, absorbed], [23, country, "χώρα"]]
-    - ["will be plundered.", [21, plunder, "διαρπάζω"]]
 - word: "amos.3.1#17"
   tag: "V-2AAI-1S"
   why: "ἧς ἀνήγαγον ἐκ γῆς Αἰγύπτου: the Lord speaks, which I led up."
-- word: "amos.3.3#6"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: together, as 1:15."
 - word: "amos.3.5#17"
   sense: seize
   why: "ἄνευ τοῦ συλλαβεῖν τι: without catching anything; not \"conceiving\"."

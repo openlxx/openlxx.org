@@ -884,6 +884,56 @@ the test file's "Round 2" block):
   too (Ἀβιεσδρὶ τῷ ἑαυτοῦ ἀρχιευνούχῳ "to Abiesdri the chief eunuch of
   himself").
 
+**Added for the capitals, speech and phrases faults** (#72-#83 round 3;
+tests in the test file's "Round 3" block):
+
+- *Capital titles:* Ὕψιστος, Παντοκράτωρ, Ἱκανός, Ἐκκλησιαστής
+  (`CAPITAL_TITLES`) keep Swete's capital as a name's and open no speech
+  (σὺ μόνος εἶ Ὕψιστος "you are alone Most high", Κύριε Παντοκράτωρ "Lord
+  Almighty"), except right after a verb of saying (εἰπεῖν Ἱκανόν "to say,
+  Enough"). A capital genitive noun or adjective right after its noun,
+  adjective or genitive pronoun is that word's genitive (ὕδατος Ἀντιλογίας
+  "water of Contention", θεοῦ μου Ὑψίστου); after a name only an adjective
+  (Σειὼν Ἁγίου Ἰσραήλ), for υἱῶν Ἰσραὴλ Ἑσπέρας opens speech. A kept capital
+  is the word's, not its helper's ("of Most high").
+- *Speech:* κύριος (any case but genitive and vocative) right after a verb
+  of saying and its addressee (a dative or πρός, not after another
+  preposition) opens speech when it cannot be the verb's subject: not a
+  nominative, or the verb is not third singular (ἐρεῖς πρὸς αὐτούς Κύριος ὁ
+  θεός ... "you will say to them, The Lord God"; εἶπεν ὁ λαὸς πρὸς Ἰησοῦν
+  Κυρίῳ λατρεύσομεν "said to Iesous, To [the] Lord we will serve"); never
+  the preposition's own object (πρὸς Κύριον). After the frame τάδε λέγει /
+  οὕτως εἶπεν and its nominative subject, a declined nominative name opens
+  it (τάδε λέγει Κύριος ὁ θεός Τύρος "says, Tyros"; a caseless name stays
+  the genitive, ὁ θεὸς Ἰσραήλ). A name right after a participle or
+  infinitive is its object or subject, not speech (οἱ κατοικοῦντες
+  Ἰερουσαλήμ, ἐν τῷ ἑστάναι Ἰεροβοάμ). An article whose capital opens speech
+  is not attributive to the word before (λέγει Κύριος Ὁ ἀκούων ἀκουέτω
+  "says, Let the [one] hearing hear").
+- *Names given:* the three words back to ὄνομα or a verb of naming do not
+  count genitives (τὸ ὄνομα τοῦ τόπου ἐκείνου Πικρία "the name of that
+  place Bitterness"); a capital after καί that follows a name given is
+  another (Πειρασμός, καὶ Λοιδόρησις); a finite verb, or a capital with a
+  first or second person verb within three words after it (before καί or a
+  relative), is speech (ἐπικαλέσεταί με Πατήρ μου εἶ σύ "will call upon me,
+  You are my father").
+- *Κύριος (ὁ) θεός with a possessive:* the possessive goes inside the name,
+  "the Lord his God", "[the] Lord our God" (any person, also αὐτοῦ, which
+  the pronoun rules decide); anarthrous Κύριος θεός is a phrase too
+  ("[the] Lord God", after an unrendered article "the Lord God"). κύριος
+  with an enclitic possessive takes no "[the]" (ποδῶν κυρίου ἡμῶν "of feet
+  of our Lord"). After the name Κύριος (ὁ θεός) a nominative article +
+  participle is "the [one]" in apposition, not attributive (οὕτως λέγει
+  Κύριος ὁ θεὸς ὁ ποιήσας τὸν οὐρανόν "So the Lord God says the [one]
+  having made the heaven"). A phrase never runs into speech (εἶπα τῷ κυρίῳ
+  Θεός μου εἶ σύ).
+- *Phrases* added: Κύριος ὁ ὕψιστος, Κύριος θεός, ἐπὶ τὸ αὐτό "upon the
+  same", ἕως ὅτου "until which", ἕως τίνος "until what", μέχρι τίνος "up to what", εἰς μάτην
+  "in vain" (εἰς in sense `in-vain-phrase`, unrendered). ἕως οὗ is "until which" (οὗ after ἕως is
+  the relative, not "where"). καί right before γάρ (not καὶ γὰρ καί) or
+  right after εἰ (εἰ δὲ καί) is adverbial "also": "For also he", "but if
+  also".
+
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
 Swete's capital at the start of direct speech (which also gets a comma).

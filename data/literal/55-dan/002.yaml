@@ -440,8 +440,7 @@
     - ["succor", [7, succor, "τιμωρία"]]
     - ["to seek", 8]
     - ["from", [9, from]]
-    - ["the most high", 10, [12, attributive], 13]
-    - ["Lord", 11]
+    - ["the Lord the most high", 10, 11, 12, 13]
     - ["concerning", 14]
     - ["this", 17]
     - ["mystery,", [15, absorbed], 16]
@@ -801,8 +800,7 @@
   status: draft
   literal:
     - ["You have seen", 1]
-    - ["until", 2]
-    - ["which", [3, which]]
+    - ["until which", 2, [3, which]]
     - ["stone", 5]
     - ["was cut", [4, cut, "τέμνω"]]
     - ["out of", 6]

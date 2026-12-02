@@ -144,10 +144,6 @@
 - word: "eccl.11.6#16"
   sense: because
   why: "ὅτι gives the reason."
-- word: "eccl.11.6#31"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: \"upon the same\", together; not the pronoun \"it\"."
 - word: "eccl.11.6#32"
   before: "[are]"
   why: "ἐὰν τὰ δύο ἐπὶ τὸ αὐτὸ ἀγαθά: verbless clause."
@@ -172,9 +168,6 @@
 - word: "eccl.11.10#19"
   before: "[are]"
   why: "ἡ νεότης καὶ ἡ ἄνοια ματαιότης: verbless clause."
-- word: "eccl.12.1#11"
-  sense: which
-  why: "ἕως ὅτου \"until which\" (as 1 Kgdms 22:3); the relative rule took τοῦ κτίσαντος as a person antecedent."
 - word: "eccl.12.3#18"
   sense: because
   why: "ὅτι gives the reason."
@@ -187,9 +180,6 @@
 - word: "eccl.12.5#23"
   sense: because
   why: "ὅτι gives the reason."
-- word: "eccl.12.6#2"
-  sense: which
-  why: "ἕως ὅτου \"until which\", as 12:1."
 - verse: "eccl.12.9"
   why: "Ἐκκλησιαστής without the article after ἐγένετο opened speech (\"it came to be, Wise preacher\", rule fault: a capital common noun after a verb taken as speech); it is the subject, σοφός the predicate. [is] for the verbless περισσὸν ὅτι."
   literal:
@@ -211,19 +201,6 @@
     - ["orderly", 16]
     - ["of parables.", [17, parable, "παραβολή"]]
     - ["Many", 18]
-- verse: "eccl.12.10"
-  why: "Ἐκκλησιαστής after ἐζήτησεν opened speech (\"he/she/it sought, Preacher to find\"), as 12:9; it is the subject."
-  literal:
-    - ["preacher", [2, preacher, "ἐκκλησιαστής"]]
-    - ["sought", 1]
-    - ["to find", [3, infinitive], 4]
-    - ["words", 5]
-    - ["of will", 6]
-    - ["and", 7]
-    - ["written", 8]
-    - ["of uprightness,", 9]
-    - ["words", 10]
-    - ["of truth.", 11]
 - word: "eccl.12.11#2"
   after: "[are]"
   why: "λόγοι σοφῶν ὡς τὰ βούκεντρα: verbless clause."
@@ -1000,17 +977,6 @@
   sense: because
   why: "ὅτι gives the reason."
 # Ecclesiastes 1-3
-- verse: "eccl.1.1"
-  why: "Ἐκκλησιαστοῦ, a capital common noun after ῥήματα, opened speech (\"Utterances, Of preacher\"; rule fault, as 12:9-10); it is the genitive of ῥήματα."
-  literal:
-    - ["Utterances", 1]
-    - ["of preacher", [2, preacher, "ἐκκλησιαστής"]]
-    - ["of son", 3]
-    - ["of Dauid", 4]
-    - ["king", 5]
-    - ["of Israel", 6]
-    - ["in", 7]
-    - ["Ierousalem.", [8, name, "Ἰερουσαλήμ"]]
 - word: "eccl.1.2#10"
   before: "[are]"
   why: "τὰ πάντα ματαιότης: verbless clause."
@@ -1054,17 +1020,6 @@
 - word: "eccl.1.11#4"
   english: "to the"
   why: "τοῖς πρώτοις: dative of the ones remembered, \"to the first\", parallel to τοῖς ἐσχάτοις; not the time helper \"on\"."
-- verse: "eccl.1.12"
-  why: "Ἐκκλησιαστής after Ἐγώ opened speech (\"I, I came to be preacher king\"; rule fault, as 12:9-10); it is in apposition to Ἐγώ, the subject of ἐγενόμην, βασιλεύς the predicate."
-  literal:
-    - ["I", 1]
-    - ["preacher", [2, preacher, "ἐκκλησιαστής"]]
-    - ["came to be", 3]
-    - ["king", 4]
-    - ["upon", 5]
-    - ["Israel", 6]
-    - ["in", 7]
-    - ["Ierousalem;", [8, name, "Ἰερουσαλήμ"]]
 - word: "eccl.1.14#1"
   tag: "V-2AAI-1S"
   why: "The speaker's \"I saw\" (εἶδον), as throughout Ecclesiastes; no third plural subject."

@@ -660,9 +660,6 @@
 - word: "1chr.12.19#40"
   english: "his/its"
   why: "τὸν κύριον αὐτοῦ: the nearest noun gave \"its\"; open form."
-- word: "1chr.13.2#15"
-  english: "our"
-  why: "Κυρίου θεοῦ ἡμῶν: with #14, \"[the] Lord our God\", not \"[the] Lord of our God\" (as 4kgdms.17.16#6)."
 - verse: "1chr.13.5"
   why: "τὸν πάντα Ἰσραήλ \"all Israel\": the rules give \"every the [one] Israel\", and with sense all and the article unrendered still \"all [one] Israel\" (rule fault: article + πᾶς + an indeclinable name; pinned as 2kgdms.10.17)."
   literal:
@@ -939,9 +936,6 @@
 - word: "1chr.8.18#4"
   sense: izliah
   why: "Ζαρειά, Elpaal's son: Izliah, not Azariah of Judah."
-- word: "1chr.8.32#6"
-  sense: also
-  why: "καὶ γὰρ οὗτοι: \"for also these\"; καί is adverbial after γάρ moves, not \"For and\"."
 - word: "1chr.8.38#7"
   after: "[are]"
   why: "ταῦτα τὰ ὀνόματα αὐτῶν: a verbless clause introducing the list, as 2kgdms.5.14#2."
@@ -976,10 +970,6 @@
 - word: "1chr.10.1#7"
   subject: "they"
   why: "ἔφυγον ἀπὸ προσώπου ἀλλοφύλων: those who fled are Israel's men, not the Philistines of ἐπολέμησαν; without a pronoun the Philistines fled from themselves."
-- word: "1chr.10.6#19"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: \"upon the same\", together, as deut.12.15#33; not \"the it\"."
 - word: "1chr.10.8#4"
   tag: "V-PMP-DSF"
   sense: hold-to
@@ -1452,42 +1442,6 @@
 - word: "1chr.29.25#8"
   sense: all
   why: "ἐναντίον παντὸς Ἰσραήλ: all Israel, as 1chr.9.1#2."
-- verse: "1chr.28.2"
-  why: "στάσιν ποδῶν κυρίου ἡμῶν: the anarthrous κύριος with a possessive came out \"of our [the] Lord\"; the supplied [the] does not go with \"our\" (rule fault: the anarthrous-κύριος [the] should not be supplied when a possessive goes before it)."
-  literal:
-    - ["And", 1]
-    - ["Dauid", 3]
-    - ["stood", 2]
-    - ["in [the] midst", 4, [5, midst]]
-    - ["of the assembly", 6, 7]
-    - ["and", 8]
-    - ["said,", 9]
-    - ["Hear", 10]
-    - ["me,", 11]
-    - ["brothers", 12]
-    - ["and", 13]
-    - ["my", 15]
-    - ["people.", 14]
-    - ["To me", 16]
-    - ["it came to be", 17]
-    - ["upon", 18]
-    - ["heart", 19]
-    - ["to build", 20]
-    - ["house", 21]
-    - ["of rest", [22, rest, "ἀνάπαυσις"]]
-    - ["of the ark", 23, 24]
-    - ["of covenant", 25]
-    - ["of [the] Lord", 26]
-    - ["and", 27]
-    - ["standing", 28]
-    - ["of feet", 29]
-    - ["of our", 31]
-    - ["Lord,", 30]
-    - ["and", 32]
-    - ["I prepared", 33]
-    - ["the [things] into", 34, 35]
-    - ["the tenting", 36, [37, tenting, "κατασκήνωσις"]]
-    - ["suitable;", 38]
 - verse: "1chr.28.4"
   why: "ᾑρέτικεν τὸ βασίλειον: τὸ βασίλειον is the object (the kingship), with the open subject (as the word overrides would give). τοῦ γενέσθαι με βασιλέα: με is the intransitive infinitive's subject, \"me to come to be king\"; the rules left \"to come to be me king\". ἐπὶ τῷ παντὶ Ἰσραήλ: \"upon all Israel\"; the rules gave \"all the [one] Israel\" (rule fault: article + πᾶς + name, ursinia-vff.62 (4))."
   literal:

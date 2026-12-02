@@ -33,8 +33,7 @@
 - verse: 3
   status: draft
   literal:
-    - ["Until", 1]
-    - ["what", 2]
+    - ["Until what", 1, 2]
     - ["will I put", [3, put, "τίθημι"]]
     - ["counsels", 4]
     - ["in", 5]
@@ -110,6 +109,4 @@
     - ["and", 22]
     - ["I will sing praise", [23, sing-praise]]
     - ["to the name", 24, 25]
-    - ["of most high", [27, attributive], 28]
-    - ["[the]"]
-    - ["Lord.", 26]
+    - ["of [the] Lord the most high.", 26, 27, 28]

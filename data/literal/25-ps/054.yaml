@@ -201,8 +201,7 @@
   status: draft
   literal:
     - ["who", 1]
-    - ["upon", 2]
-    - ["the same", 3, [4, same]]
+    - ["upon the same", 2, 3, [4, same]]
     - ["sweetened", [5, sweeten, "γλυκαίνω"]]
     - ["delicacies,", [6, delicacy, "ἔδεσμα"]]
     - ["in", 7]

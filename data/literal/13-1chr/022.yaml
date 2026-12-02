@@ -137,8 +137,7 @@
     - ["him", 9]
     - ["to build", [10, infinitive], 11]
     - ["the house", 12, 13]
-    - ["to the Lord", 14, 15]
-    - ["God", 16]
+    - ["to the Lord God", [14, unrendered], 15, 16]
     - ["of Israel.", 17]
 
 - verse: 7
@@ -156,8 +155,7 @@
     - ["of building", [10, infinitive], 11]
     - ["house", 12]
     - ["to the name", 13, 14]
-    - ["of [the] Lord", 15]
-    - ["of God.", 16]
+    - ["of [the] Lord God.", 15, 16]
 
 - verse: 8
   status: draft
@@ -267,7 +265,7 @@
     - ["and", 10]
     - ["you will build", [11, build, "οἰκοδομέω"]]
     - ["house", 12]
-    - ["to the Lord", 13, 14]
+    - ["to the Lord", [13, absorbed], 14]
     - ["your", 16]
     - ["God,", 15]
     - ["as", 17]
@@ -471,7 +469,7 @@
     - ["your", 7]
     - ["souls", 6]
     - ["of seeking", [8, infinitive], 9]
-    - ["to the Lord", 10, 11]
+    - ["to the Lord", [10, absorbed], 11]
     - ["your", 13]
     - ["God,", 12]
     - ["and", 14]

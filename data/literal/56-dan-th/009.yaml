@@ -205,7 +205,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["To the Lord", 1, 2]
+    - ["To the Lord", [1, absorbed], 2]
     - ["our", 4]
     - ["God", 3]
     - ["the compassions", 5, [6, compassion, "οἰκτιρμός"]]
@@ -220,7 +220,7 @@
     - ["and", 1]
     - ["we did not hearken", 2, [3, hearken, "εἰσακούω"]]
     - ["to the voice", 4, 5]
-    - ["of the Lord", 6, 7]
+    - ["of the Lord", [6, absorbed], 7]
     - ["our", 9]
     - ["God", 8]
     - ["to go", 10]
@@ -553,7 +553,7 @@
     - ["my", 23]
     - ["mercy", [21, absorbed], 22]
     - ["in front of", 24]
-    - ["the Lord", 25, 26]
+    - ["the Lord", [25, absorbed], 26]
     - ["my", 28]
     - ["God", 27]
     - ["concerning", 29]

@@ -152,8 +152,7 @@
   literal:
     - ["But", 2]
     - ["they", 1]
-    - ["into", 3]
-    - ["in vain", 4]
+    - ["in vain", [3, in-vain-phrase], 4]
     - ["sought", 5]
     - ["my", 8]
     - ["soul,", [6, absorbed], 7]

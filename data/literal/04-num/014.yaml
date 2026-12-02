@@ -237,16 +237,14 @@
     - ["said", 2]
     - ["to", [4, to]]
     - ["Moyses,", 5]
-    - ["Until", 6]
-    - ["what", 7]
+    - ["Until what", 6, 7]
     - ["does", [8, provoke, "παροξύνω"]]
     - ["this", 12]
     - ["people", [10, absorbed], 11]
     - ["provoke", {cont: 8}]
     - ["me?", 9]
     - ["And", 13]
-    - ["until", 14]
-    - ["what", 15]
+    - ["until what", 14, 15]
     - ["do they not believe", 16, 17]
     - ["me", 18]
     - ["in", 19]
@@ -618,8 +616,7 @@
 - verse: 27
   status: draft
   literal:
-    - ["Until", 1]
-    - ["what", 2]
+    - ["Until what", 1, 2]
     - ["[is]"]
     - ["the evil", 3, [5, attributive], [6, evil, "πονηρός"]]
     - ["gathering", 4]

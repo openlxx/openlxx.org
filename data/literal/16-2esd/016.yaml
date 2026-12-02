@@ -51,8 +51,7 @@
     - ["Come here", 9]
     - ["and", 10]
     - ["let us be gathered", [11, gather, "συνάγω"]]
-    - ["upon", 12]
-    - ["the same", 13, [14, same]]
+    - ["upon the same", 12, 13, [14, same]]
     - ["in", 15]
     - ["the villages", 16, [17, village, "κώμη"]]
     - ["in", 18]
@@ -181,8 +180,7 @@
     - ["now", 24]
     - ["come here", 25]
     - ["let us plan", [26, plan, "βουλεύω"]]
-    - ["upon", 27]
-    - ["the same.", 28, [29, same]]
+    - ["upon the same.", 27, 28, [29, same]]
 
 - verse: 8
   status: draft

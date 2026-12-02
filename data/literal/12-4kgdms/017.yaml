@@ -159,7 +159,7 @@
     - ["the sons", 5, 6]
     - ["of Israel", 7]
     - ["sinned", 4]
-    - ["to the Lord", 8, 9]
+    - ["to the Lord", [8, absorbed], 9]
     - ["their", 11]
     - ["God", 10]
     - ["having led", [12, attributive], [13, lead-up, "ἀνάγω"]]
@@ -495,7 +495,7 @@
     - ["of plundering", [17, plunder, "διαρπάζω"]]
     - ["them,", 18]
     - ["until", 19]
-    - ["where", [20, where, "οὗ"]]
+    - ["which", 20]
     - ["he/she/it threw", [21, throw-away, "ἀπορρίπτω"]]
     - ["them", 22]
     - ["away", {cont: 21}]
@@ -550,7 +550,7 @@
   status: draft
   literal:
     - ["until", 1]
-    - ["where", [2, where, "οὗ"]]
+    - ["which", 2]
     - ["[the]"]
     - ["Lord", 4]
     - ["stood aside", 3]
@@ -985,7 +985,7 @@
   status: draft
   literal:
     - ["rather", 1, [2, alla-phrase]]
-    - ["the Lord", 3, 4]
+    - ["the Lord", [3, absorbed], 4]
     - ["your", 6]
     - ["God", 5]
     - ["you will fear,", [7, fear, "φοβέω"]]

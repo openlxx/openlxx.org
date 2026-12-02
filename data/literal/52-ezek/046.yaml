@@ -8,9 +8,7 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["[the]"]
-    - ["Lord", 3]
-    - ["God", 4]
+    - ["[the] Lord God", 3, 4]
     - ["says,", 2]
     - ["Gate", 5]
     - ["in", [6, attributive], 7]
@@ -384,9 +382,7 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["[the]"]
-    - ["Lord", 3]
-    - ["God", 4]
+    - ["[the] Lord God", 3, 4]
     - ["says,", 2]
     - ["If", [5, if]]
     - ["the [one] heading", 7, [8, head, "ἀφηγέομαι"]]

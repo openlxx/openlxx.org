@@ -59,6 +59,7 @@ export interface Unit {
   phrase?: boolean;
   "phrase-prep"?: boolean;
   "keep-cap"?: boolean;
+  "anarthrous-supplied"?: boolean;
   "plural-article-name"?: boolean;
   "prep-obj"?: boolean;
   "kyrios-check"?: boolean;
@@ -410,6 +411,11 @@ export function prepCase(l: unknown): string | F {
 
 export const POSTPOSITIVE = ["δέ", "γάρ", "οὖν", "μέν", "τέ"];
 export const SAYING = ["λέγω", "λαλέω", "φημί"];
+/**
+ * Divine titles Swete capitalizes as names (Ὕψιστος, Παντοκράτωρ, Ἱκανός,
+ * Ἐκκλησιαστής): their capital is a name's, not direct speech's.
+ */
+export const CAPITAL_TITLES = ["ὕψιστος", "παντοκράτωρ", "ἱκανός", "ἐκκλησιαστής"];
 export const MH_SUBORDINATORS = [
   "ἵνα",
   "ὅπως",

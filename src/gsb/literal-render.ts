@@ -2321,8 +2321,14 @@ function spanToSegments(env: Env, span0: Unit[], spanCap: boolean): Seg[] {
     const helper = str(u(x, "helper"));
     const compose = (core: unknown, subj: unknown): string =>
       nonEmpty([u(x, "pre"), helper, helper !== "" ? u(x, "before") : false, subj, core]).join(" ");
+    // a kept capital is the word's, not its helper's ("of Most high")
+    const lead = nonEmpty([u(x, "pre"), helper]).join(" ");
+    const keepCap = (t: string): string =>
+      lead !== "" && t.startsWith(lead + " ")
+        ? lead + " " + capitalizeText(t.slice(lead.length + 1))
+        : capitalizeText(t);
     const mk = (text: string, refs: Ref[]): Piece => ({
-      text: T(u(x, "keep-cap")) && refs.length > 0 ? capitalizeText(text) : text,
+      text: T(u(x, "keep-cap")) && refs.length > 0 ? keepCap(text) : text,
       refs,
       speech,
       prefix: is(x, "T") && refs.length > 0,
@@ -2508,17 +2514,72 @@ function firstSecondPredicates(span0: Unit[]): Unit[] {
   return span;
 }
 
+/**
+ * `lord-possessive`: Κύριος (ὁ) θεὸς αὐτοῦ: the possessive moved before the
+ * name phrase goes inside it, "the Lord his God", not "his the Lord God".
+ */
+function lordPossessive(span: Unit[]): Unit[] {
+  const lordGod = (z: U): RegExpExecArray | null =>
+    z && T(u(z, "phrase")) && lemma(z) === "θεός" && typeof u(z, "fixed") === "string"
+      ? /^((?:the |\[the\] )?Lord) God$/.exec(u(z, "fixed") as string)
+      : null;
+  // (past the article it absorbed: τῷ κυρίῳ θεῷ ὑμῶν)
+  const after = (k: number): number => {
+    let j = k + 1;
+    while (
+      j < span.length &&
+      is(span[j], "T") &&
+      ["absorbed", "unrendered"].includes(u(span[j], "role") as string)
+    )
+      j++;
+    return j;
+  };
+  const i = span.findIndex(
+    (y, k) => u(y, "role") === "possessive" && T(u(y, "moved")) && lordGod(span[after(k)]) !== null
+  );
+  if (i < 0) return span;
+  const y = span[i];
+  const zi = after(i);
+  const z = span[zi];
+  const refs = u(z, "refs") as Ref[];
+  const lord = uPlus(z, {
+    fixed: (lordGod(z) as RegExpExecArray)[1],
+    refs: refs.slice(0, -1),
+    helper: u(y, "helper") as string,
+    cap: T(u(y, "cap")) || T(u(z, "cap")),
+    speech: T(u(y, "speech")) || T(u(z, "speech")),
+    post: "",
+  });
+  const god = uPlus(z, {
+    fixed: "God",
+    refs: refs.slice(-1),
+    helper: "",
+    cap: false,
+    speech: false,
+  });
+  return lordPossessive([
+    ...span.slice(0, i),
+    ...span.slice(i + 1, zi),
+    lord,
+    uPlus(y, { helper: "", cap: false, speech: false }),
+    god,
+    ...span.slice(zi + 1),
+  ]);
+}
+
 /** `order-span`: one punctuation-delimited span of units in English order. */
 export function orderSpan(env: Env, span: Unit[]): Unit[] {
-  return invertQuestions(
-    placeParticles(
-      env,
-      firstSecondPredicates(
-        findSubjects(
-          env,
-          participleSubjects(
+  return lordPossessive(
+    invertQuestions(
+      placeParticles(
+        env,
+        firstSecondPredicates(
+          findSubjects(
             env,
-            moveVerbalSubjects(npInternalMoves(mergeNegation(movePostpositives(span))))
+            participleSubjects(
+              env,
+              moveVerbalSubjects(npInternalMoves(mergeNegation(movePostpositives(span))))
+            )
           )
         )
       )

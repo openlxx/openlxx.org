@@ -52,7 +52,7 @@
   status: draft
   literal:
     - ["The Lord your God", 1, 2, 3, 4]
-    - ["going before", [5, attributive], [6, go-before, "προπορεύομαι"]]
+    - ["the [one] going before", 5, [6, go-before, "προπορεύομαι"]]
     - ["before", 7]
     - ["your", 9]
     - ["face;", 8]
@@ -194,7 +194,7 @@
     - ["and", 1]
     - ["[the]"]
     - ["Lord", 2]
-    - ["traveling together", [3, attributive], [4, travel-together, "συμπορεύομαι"]]
+    - ["the [one] traveling together", 3, [4, travel-together, "συμπορεύομαι"]]
     - ["with", 5]
     - ["you", 6]
     - ["will not abandon", 7, [8, abandon, "ἀνίημι"]]

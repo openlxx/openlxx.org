@@ -54,7 +54,6 @@
   why: "Verbless φῶς ἐγγὺς ἀπὸ προσώπου σκότους."
 - word: "job.18.2#2"
   tag: "I-GSN"
-  english: "what"
   why: "μέχρι τίνος: until what [time], neuter, not \"who\"; μέχρι already gives the genitive, so no \"of\"."
 - word: "job.18.2#7"
   sense: also
@@ -141,9 +140,6 @@
 - word: "job.19.27#16"
   subject: ""
   why: "πάντα is its stated subject; no doubled pronoun."
-- word: "job.19.28#3"
-  sense: also
-  why: "εἰ δὲ καί: adverbial \"also\"."
 - word: "job.19.28#14"
   english: "him/it"
   why: "ἐν αὐτῷ: the nearest thing (λόγου) was taken; open form."
@@ -269,9 +265,6 @@
 - word: "job.23.9#8"
   tag: "A-APN"
   why: "δεξιά: neuter plural object like ἀριστερά, \"right [things]\"; read as a feminine nominative it gave the subject \"she\"."
-- word: "job.23.13#3"
-  sense: also
-  why: "εἰ δὲ καί: adverbial \"also\"."
 - word: "job.24.2#4"
   subject: ""
   why: "ἀσεβεῖς is its stated subject; no doubled pronoun."
@@ -499,9 +492,6 @@
 - word: "job.2.7#13"
   tag: "A-DSN"
   why: "ἕλκει πονηρῷ: the adjective agrees with neuter ἕλκος (\"with evil sore\"); read as masculine it took its own \"to\"."
-- word: "job.2.9a#11"
-  english: "what"
-  why: "Μέχρι τίνος: \"up to what\", how long; \"up to of who\" made it a person."
 - word: "job.2.9a#73"
   subject: "he/she/it"
   why: "πότε δύσεται: the sun's setting (τὸν ἥλιον, prolepsis); the feminine participle of the woman before gave \"she\"."
@@ -673,9 +663,6 @@
   lemma: "πράσσω"
   tag: "V-FAI-2S"
   why: "τί πράξεις; \"what will you act?\", the future of πράσσω, not the noun πρᾶξις (the 2 Chr row)."
-- word: "job.35.6#7"
-  sense: also
-  why: "εἰ δὲ καί: \"but if also\"; \"if and\" does not read."
 - word: "job.35.6#12"
   sense: do
   why: "τί δύνασαι ποιῆσαι: \"do\", parallel to πράξεις."
@@ -753,9 +740,6 @@
   lemma: "τὶς"
   tag: "X-NSF"
   why: "πόση τίς ἐστιν: the enclitic τις with the accent of ἐστιν thrown back, not interrogative \"who\"."
-- word: "job.38.20#9"
-  sense: also
-  why: "εἰ δὲ καί: \"but if also\"."
 - word: "job.38.26#5"
   lemma: "οὗ"
   tag: "ADV"
@@ -1285,9 +1269,6 @@
 - word: "job.7.18#4"
   tag: "V-FMI-2S"
   why: "ποιήσῃ: future middle second singular, addressed to God like κρινεῖς, not a third person subjunctive."
-- word: "job.7.19#2"
-  english: "what"
-  why: "ἕως τίνος: until what [time]; \"until who\" misread the neuter."
 - word: "job.6.11#1"
   english: "what"
   after: "[is]"
@@ -1655,19 +1636,6 @@
     - ["righteous", 14]
     - ["in front of", 15]
     - ["them.", 16]
-- verse: "job.32.8"
-  why: "πνοὴ δὲ Παντοκράτορος ἐστιν ἡ διδάσκουσα: the capital title opened speech (\"breath, Of Almighty\"); an english override does not stop it. Rule fault, as 3 Kgdms 19:10."
-  literal:
-    - ["rather", 1]
-    - ["spirit", 2]
-    - ["is", 3]
-    - ["in", 4]
-    - ["mortal ones,", [5, mortal-one, "βροτός"]]
-    - ["but", 7]
-    - ["breath", [6, breath, "πνοή"]]
-    - ["of Almighty", 8]
-    - ["is", 9]
-    - ["the [one] teaching;", 10, [11, teach, "διδάσκω"]]
 - verse: "job.32.11"
   why: "ἐνωτίζεσθέ μου τὰ ῥήματα ὑμῶν ἀκουόντων: ὑμῶν is the subject of the genitive absolute (\"you hearing\"), not a second possessive (\"my your utterances\"); ἄχρι οὗ is the relative, \"as far as which\" (until), and a lemma override on οὗ has no effect (as 2 Esd 6:12). Rule faults: genitive absolute with the subject before the participle; οὗ after ἄχρι."
   literal:
@@ -2414,9 +2382,6 @@
 - word: "job.13.10#3"
   subject: "he/she/it"
   why: "οὐθὲν ἧττον ἐλέγξει ὑμᾶς: οὐθέν is adverbial (\"nothing less\"), not the subject; the rules gave \"it\"."
-- word: "job.13.10#7"
-  sense: also
-  why: "εἰ δὲ καὶ κρυφῇ: adverbial καί, \"if also\"."
 - word: "job.13.11#3"
   lemma: "δεινός"
   tag: "A-NPN"

@@ -242,6 +242,7 @@ const genVerses: TableVerse[] = [
   "05-deut",
   "06-josh",
   "08-ruth",
+  "09-1kgdms",
   "10-2kgdms",
   "11-3kgdms",
   "12-4kgdms",
@@ -249,9 +250,16 @@ const genVerses: TableVerse[] = [
   "14-2chr",
   "16-2esd",
   "17-esth",
+  "25-ps",
+  "28-eccl",
   "29-song",
+  "30-job",
+  "36-amos",
+  "40-jonah",
+  "45-zech",
   "47-isa",
   "48-jer",
+  "50-lam",
   "52-ezek",
   "55-dan",
   "56-dan-th",
@@ -627,6 +635,49 @@ has("3kgdms.8.53", "in hand of your bondman Moyses");
 // A gentilic keeps its article; a name after ἐγώ is its apposition.
 has("dan-th.5.31", "Dareios the Medos");
 has("dan.10.7", "I Daniel saw");
+// Round 3 (#72-#83): capitals, speech and phrases.
+// A capital divine title, and a capital genitive after its noun, is no speech.
+has("zech.1.12", "Lord Almighty,");
+lacks("zech.1.12", "Lord, Almighty");
+has("ps.82.19", "you are alone Most high");
+has("deut.32.51", "upon the water of Contention");
+has("lam.3.38", "Out of mouth of Most high");
+has("eccl.12.10", "Preacher sought");
+// ... but a capital genitive after a name opens speech (Ἰσραήλ Ἑσπέρας).
+has("exod.16.6", "Israel, Of evening");
+// κύριος after a verb of saying and its addressee opens speech when it
+// cannot be the verb's subject; after the frame τάδε λέγει + subject a
+// capital nominative name does.
+has("exod.3.16", "you will say to them, The Lord God");
+has("josh.24.24", "said to Iesous, To [the] Lord we will serve");
+lacks("num.11.11", "said to, [The] Lord");
+has("amos.3.11", "says, Tyros");
+// A participle's object and an infinitive's subject are not speech.
+lacks("4kgdms.23.16", "standing, Ieroboam");
+// Names given: past a genitive, after καί, but not a finite verb or a
+// sentence with a first or second person verb.
+has("exod.17.7", "the name of that place Trial, and Revilement");
+has("ps.88.27", "will call upon me, You are my father");
+has("lam.4.15", "call them, Withdraw");
+// A capital article opening speech is not attributive.
+has("ezek.3.27", "says, Let the [one] hearing hear");
+// Κύριος (ὁ) θεός with a possessive: inside the name; no "[the]" after a
+// possessive; after the name a nominative participle is "the [one]".
+has("jonah.2.1", "prayed to the Lord his God");
+has("2chr.14.2", "in sight of [the] Lord his God");
+has("1chr.22.19", "to the Lord your God");
+has("1chr.28.2", "of feet of our Lord");
+has("1kgdms.1.20", "from [the] Lord God Sabaoth");
+has("job.31.28", "in front of [the] Lord the most high");
+has("isa.42.5", "So the Lord God says the [one] having made the heaven");
+// Phrases and the adverbial καί.
+has("deut.22.10", "upon the same");
+has("deut.2.14", "until which we passed by");
+has("eccl.12.1", "until which the days");
+has("num.14.11", "Until what does this people provoke me?");
+has("ps.126.1", "in vain the [ones] building toiled");
+has("ps.61.3", "For also he");
+has("job.31.5", "but if also my foot");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

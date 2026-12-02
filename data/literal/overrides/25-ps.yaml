@@ -36,12 +36,6 @@
 - word: "ps.118.22#7"
   sense: because
   why: "ὅτι gives the reason."
-- word: "ps.118.23#1"
-  sense: also
-  why: "καὶ γάρ: \"for also\", καί adverbial."
-- word: "ps.118.24#1"
-  sense: also
-  why: "καὶ γάρ: \"for also\", καί adverbial."
 - word: "ps.118.35#8"
   sense: because
   why: "ὅτι gives the reason."
@@ -348,10 +342,6 @@
 - word: "ps.120.6#1"
   tag: "N-GSF"
   why: "ἡμέρας: genitive of time (by day), parallel to τὴν νύκτα; not the plural \"days\" (rule fault ursinia-vff.62, Josh 1:8)."
-- word: "ps.121.3#11"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), as judg.6.33#12."
 - word: "ps.121.8#9"
   tag: "V-IAI-1S"
   why: "ἐλάλουν δὲ εἰρήνην περὶ σοῦ: the psalmist speaks (ἕνεκα τῶν ἀδελφῶν μου); first singular."
@@ -388,9 +378,6 @@
 - word: "ps.127.5#10"
   english: "of Ierousalem"
   why: "Ἰερουσαλήμ is the genitive of τὰ ἀγαθά; the rules read \"the good Jerusalem\"."
-- word: "ps.128.2#7"
-  sense: also
-  why: "καὶ γάρ: \"for also\"; \"for and\" does not read."
 - word: "ps.128.3#8"
   sense: lengthen
   why: "ἐμάκρυναν τὴν ἀνομίαν αὐτῶν: transitive, lengthened their lawlessness."
@@ -412,10 +399,6 @@
 - word: "ps.131.9#4"
   sense: put-on
   why: "ἐνεδύσαντο δικαιοσύνην: middle with the garment as object, \"put on\" (as Lev 16:4)."
-- word: "ps.132.1#19"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), as ps.121.3#11."
 - word: "ps.132.2#12"
   english: "of Aaron"
   why: "τὸν πώγωνα τὸν Ἀαρών: the beard of Aaron; \"the beard Aaron\" read as an apposition."
@@ -857,22 +840,6 @@
     - ["will not add", 9, [10, add, "προστίθημι"]]
     - ["to mistreat", [11, infinitive], 12]
     - ["him;", 13]
-- verse: "ps.88.27"
-  why: "ἐπικαλέσεταί με Πατήρ μου εἶ σύ: direct speech opens at Πατήρ; the predicate move lost the opening, \"He will call upon me you are my Father\"."
-  literal:
-    - ["He", 1]
-    - ["will call upon", [2, call-upon, "ἐπικαλέω"]]
-    - ["me,", 3]
-    - ["You", 7]
-    - ["are", 6]
-    - ["my", 5]
-    - ["Father,", 4]
-    - ["my", 9]
-    - ["God", 8]
-    - ["and", 10]
-    - ["upholder", [11, upholder, "ἀντιλήμπτωρ"]]
-    - ["of my", 14]
-    - ["safety;", [12, absorbed], 13]
 - verse: "ps.88.28"
   why: "κἀγὼ πρωτότοκον θήσομαι αὐτόν: πρωτότοκον is the object's predicate (\"put him firstborn\"); in Greek order after \"I\" it read as said of the speaker."
   literal:
@@ -926,25 +893,6 @@
     - ["may he/she/it be hardened", [9, harden, "σκληρύνω"]]
     - ["and", 10]
     - ["may be dried up.", [11, dry-up, "ξηραίνω"]]
-- verse: "ps.89.17"
-  why: "Κυρίου θεοῦ ἡμῶν: in apposition, \"of [the] Lord our God\"; the rules gave \"of [the] Lord of our God\" (says God has a Lord; rule fault ursinia-vff.62 (4), .67 (3))."
-  literal:
-    - ["And", 1]
-    - ["let", 2]
-    - ["the brilliance", 3, [4, splendor, "λαμπρότης"]]
-    - ["of [the] Lord", 5]
-    - ["our", 7]
-    - ["God", 6]
-    - ["be", {cont: 2}]
-    - ["upon", 8]
-    - ["us,", 9]
-    - ["and", 10]
-    - ["the works", 11, 12]
-    - ["of our", 15]
-    - ["hands", [13, absorbed], 14]
-    - ["steer", [16, steer, "κατευθύνω"]]
-    - ["upon", 17]
-    - ["us.", 18]
 # Psalms 104-106
 - word: "ps.104.1#6"
   tag: "V-PMM-2P"
@@ -1025,19 +973,6 @@
   lemma: "ἐπιθυμητός"
   tag: "A-ASF"
   why: "γῆν ἐπιθυμητήν: the adjective, desirable land, agreeing with γῆν; the Num 11:34 row is the noun desirer."
-- verse: "ps.105.32"
-  why: "ὕδατος Ἀντιλογίας, the water of Contention (Meribah, Num 20:13); Swete's capital opened speech (\"water, Of contention\"), which an (english) override cannot remove. Rule fault: a capital common noun opens speech (ursinia-vff.63)."
-  literal:
-    - ["And", 1]
-    - ["they enraged", [2, enrage, "παροργίζω"]]
-    - ["upon", 3]
-    - ["water", 4]
-    - ["of Contention,", 5]
-    - ["and", 6]
-    - ["Moyses", 8]
-    - ["was mistreated", [7, mistreat, "κακόω"]]
-    - ["because of", [9, because-of]]
-    - ["them,", 10]
 - word: "ps.105.33#1"
   sense: because
   why: "ὅτι gives the reason Moses was mistreated."
@@ -1257,10 +1192,6 @@
 - word: "ps.61.9#9"
   english: "him/it"
   why: "ἐνώπιον αὐτοῦ: God's sight (ἐπ’ αὐτόν before), not the people's; open form."
-- word: "ps.61.10#21"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: \"upon the same\", not \"the it\"."
 - word: "ps.61.11#2"
   tag: "V-PAM-2P"
   why: "μὴ ἐλπίζετε: a prohibition like μὴ ἐπιποθεῖτε, μὴ προστίθεσθε; not the statement \"you do not hope\"."
@@ -1662,10 +1593,6 @@
     - ["hear", {cont: 8}]
     - ["and", 10]
     - ["let them be gladdened.", [11, gladden, "εὐφραίνω"]]
-- word: "ps.33.4#13"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), as gen.29.2#18."
 - word: "ps.33.9#5"
   after: "[is]"
   why: "Verbless ὅτι χρηστὸς ὁ κύριος."
@@ -1782,9 +1709,6 @@
   lemma: "θέλω"
   tag: "V-FAI-3S"
   why: "καὶ τὴν ὁδὸν αὐτοῦ θελήσει: future of θέλω, \"he will want his way\", not the dative of θέλησις."
-- word: "ps.36.25#3"
-  sense: also
-  why: "καὶ γάρ \"for also\": γάρ moves before καί, which is then adverbial; \"for and\" does not read."
 - word: "ps.36.28#16"
   subject: ""
   why: "ἄμωμοι is the subject of ἐκδικηθήσονται; no second \"they\"."
@@ -1809,10 +1733,6 @@
 - word: "ps.36.36#2"
   tag: "V-2AAI-1S"
   why: "καὶ παρῆλθον: \"I passed by\", the psalmist (εἶδον v35, ἐζήτησα in this verse)."
-- word: "ps.36.38#7"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), as ps.33.4#13."
 - word: "ps.36.39#4"
   after: "[is]"
   why: "Verbless σωτηρία δὲ τῶν δικαίων παρὰ Κυρίῳ."
@@ -1974,9 +1894,6 @@
   tag: "V-AAS-1S"
   sense: tabernacle
   why: "ἐὰν ἀναλάβω ... καὶ κατασκηνώσω: the second verb of the ἐάν clause is aorist subjunctive, \"if ... and I tabernacle\", not the future \"I will tabernacle\" (the form row is only V-FAI-1S)."
-- word: "ps.138.10#1"
-  sense: also
-  why: "καὶ γάρ, \"for also\": \"for and there\" does not read."
 - word: "ps.138.11#4"
   tag: "N-NSN"
   why: "σκότος is the subject of καταπατήσει (\"darkness will trample me\"); as an accusative it got a second subject \"he/she/it\"."
@@ -2487,9 +2404,6 @@
 - word: "ps.64.10#22"
   after: "[is]"
   why: "ὅτι οὕτως ἡ ἑτοιμασία σου: verbless clause that does not read without a verb."
-- word: "ps.64.14#12"
-  sense: also
-  why: "καὶ γάρ: \"for also\" (as 2chr.19.8#1)."
 - word: "ps.65.3#4"
   sense: how
   why: "Ὡς φοβερά: exclamation before an adjective, \"How fearful\" (Num 24:5)."
@@ -2517,9 +2431,6 @@
 - word: "ps.67.5#13"
   after: "[is]"
   why: "Κύριος ὄνομα αὐτῷ: verbless clause, \"[the] Lord [is] name to him\"."
-- word: "ps.67.9#3"
-  sense: also
-  why: "καὶ γάρ: \"for also\"."
 - word: "ps.67.11#4"
   subject: ""
   why: "τὰ ζῶά σου κατοικοῦσιν: the neuter plural before the verb is its subject; the rules doubled it with \"they\" (rule fault, ursinia-vff.69 (2))."
@@ -2536,12 +2447,6 @@
 - word: "ps.67.13#7"
   english: "of the"
   why: "τοῦ ἀγαπητοῦ, τοῦ ἀγαπητοῦ: the repeated phrase, not an attributive article; \"of the beloved, of the beloved\"."
-- word: "ps.67.17#15"
-  sense: also
-  why: "καὶ γάρ: \"for also\"."
-- word: "ps.67.19#10"
-  sense: also
-  why: "καὶ γάρ: \"for also\"."
 - word: "ps.67.20#4"
   before: "[is]"
   why: "Κύριος ὁ θεὸς εὐλογητός: verbless; without a verb \"The Lord God blessed\" reads as a past verb with God as its subject."
@@ -2845,9 +2750,6 @@
 - word: "ps.11.7#4"
   before: "[are]"
   why: "Verbless clause: \"The oracles of [the] Lord oracles chaste\" does not read."
-- word: "ps.12.3#2"
-  english: "what"
-  why: "ἕως τίνος \"until what [time]\": the neuter sense, not \"who\"."
 - word: "ps.13.1#7"
   subject: ""
   why: "ἄφρων, a substantive adjective, is the subject of Εἶπεν; \"He said witless\" made another person speak (rule fault, ursinia-vff.69 (1)). Romans 3:10-12 quotes the verse loosely."
@@ -2906,9 +2808,6 @@
 - word: "ps.15.6#2"
   subject: ""
   why: "σχοινία is the subject of ἐπέπεσαν; \"Lines they fell\" doubled it."
-- word: "ps.15.6#7"
-  sense: also
-  why: "καὶ γάρ \"for also\"; \"for and\" does not read."
 - word: "ps.15.7#9"
   sense: also
   why: "ἔτι δὲ καί \"but further also\"."
@@ -3258,10 +3157,6 @@
 - word: "ps.70.10#1"
   sense: because
   why: "ὅτι gives the reason for the plea of 70:9."
-- word: "ps.70.10#16"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό \"upon the same [place]\", together; \"upon the it\" does not read."
 - word: "ps.70.11#10"
   sense: because
   why: "ὅτι gives the reason for the chase."
@@ -3283,9 +3178,6 @@
 - word: "ps.70.20#1"
   sense: because
   why: "ὅτι gives the reason for the praise."
-- word: "ps.70.22#1"
-  sense: also
-  why: "καὶ γάρ \"for also\", as 15:6."
 - word: "ps.70.22#18"
   after: "[one]"
   why: "ὁ ἅγιος τοῦ Ἰσραήλ, the adjective as a noun naming God: \"the holy of Israel\" does not read."
@@ -3384,14 +3276,6 @@
 - word: "ps.73.3#17"
   after: "[things]"
   why: "ἐν τοῖς ἁγίοις σου, the adjective as a noun (your holy places): \"in your holy\" does not read."
-- word: "ps.73.6#6"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό \"upon the same\", as 70:10."
-- word: "ps.73.8#11"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό \"upon the same\", as 70:10."
 - word: "ps.73.9#7"
   subject: "[there]"
   why: "οὐκ ἔστιν ἔτι προφήτης: existential, as 13:1; \"is not further prophet\" does not read."
@@ -3543,10 +3427,6 @@
 - word: "ps.40.5#10"
   sense: because
   why: "ὅτι ἥμαρτόν σοι: the reason for \"heal my soul\"."
-- word: "ps.40.8#3"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), as gen.29.2#18."
 - word: "ps.40.9#9"
   sense: not
   why: "Μὴ ... οὐχὶ προσθήσει; the doubled negative question: \"not add\", not \"add no\"."
@@ -3851,10 +3731,6 @@
 - word: "ps.4.4#2"
   tag: "V-2AAM-2P"
   why: "καὶ γνῶτε: imperative \"know\", in the run of commands to the sons of men (4:5-6), not \"you know\"."
-- word: "ps.4.9#5"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), as judg.6.33#12."
 - word: "ps.4.9#9"
   sense: because
   why: "ὅτι gives the reason."
@@ -4421,10 +4297,6 @@
 - word: "ps.82.6#1"
   sense: because
   why: "ὅτι gives the reason, as 82:3."
-- word: "ps.82.6#7"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), as ps.36.38#7."
 - word: "ps.82.9#3"
   sense: also
   why: "καὶ γὰρ καὶ Ἀσσούρ: the second καί adds, \"also Asshur\"."
@@ -4443,9 +4315,6 @@
 - word: "ps.83.3#1"
   subject: ""
   why: "ἐπιποθεῖ καὶ ἐκλείπει ἡ ψυχή μου: the soul is the subject of both verbs; no pronoun."
-- word: "ps.83.4#1"
-  sense: also
-  why: "καὶ γάρ: \"for also\" (as gen.9.5#1)."
 - word: "ps.83.4#3"
   tag: "N-NSN"
   why: "στρουθίον εὗρεν ἑαυτῷ οἰκίαν: the sparrow is the subject (as τρυγών after it), not the object."
@@ -4453,9 +4322,6 @@
   lemma: "ὅς"
   tag: "R-GSM"
   why: "μακάριος ἀνὴρ οὗ ... ἡ ἀντίλημψις αὐτοῦ: the relative \"of whom\" (with the resumptive αὐτοῦ), not the adverb \"where\"."
-- word: "ps.83.7#10"
-  sense: also
-  why: "καὶ γάρ: \"for also\"."
 - word: "ps.83.7#12"
   tag: "N-APF"
   why: "εὐλογίας δώσει: the accusative plural object, \"blessings\", not \"of blessing\"."
@@ -4474,41 +4340,6 @@
 - word: "ps.83.12#1"
   sense: because
   why: "ὅτι gives the reason for 83:11."
-- word: "ps.84.13#1"
-  sense: also
-  why: "καὶ γάρ: \"for also\"."
-- verse: "ps.80.8"
-  why: "Ἀντιλογίας, Swete's capital for the place (the water of Contention, Meribah), was taken as the opening of speech (\"water, Of contention\"); an (english ...) override does not reach the speech comma (rule fault, as job.9.9)."
-  literal:
-    - ["In", 1]
-    - ["affliction", 2]
-    - ["you called upon", [3, call-upon, "ἐπικαλέω"]]
-    - ["me", 4]
-    - ["and", 5]
-    - ["I delivered", [6, deliver, "ῥύομαι"]]
-    - ["you;", 7]
-    - ["I listened to", 8]
-    - ["you", 9]
-    - ["in", 10]
-    - ["concealed", [11, concealed, "ἀπόκρυφος"]]
-    - ["of squall,", [12, squall, "καταιγίς"]]
-    - ["I proved", [13, prove, "δοκιμάζω"]]
-    - ["you", 14]
-    - ["upon", 15]
-    - ["water", 16]
-    - ["of Contention.", 17]
-    - ["Interlude.", [18, interlude, "διάψαλμα"]]
-- verse: "ps.81.6"
-  why: "Ὑψίστου, Swete's capital for God's title, was taken as the opening of speech inside the speech (\"sons, Of most high all\"); a capital genitive after its noun is not speech (rule fault, as job.9.9)."
-  literal:
-    - ["I", 1]
-    - ["said,", 2]
-    - ["You are", 4]
-    - ["gods", 3]
-    - ["and", 5]
-    - ["sons", 6]
-    - ["of Most high", 7]
-    - ["all;", 8]
 - verse: "ps.82.19"
   why: "Ὕψιστος, Swete's capital for God's title, was taken as the opening of speech (\"you alone are, Most high\"); the predicate is not speech (rule fault, as job.9.9). ὄνομά σοι Κύριος is verbless: \"[is]\" as \"Name to the one [is] Pishon\"."
   literal:
@@ -4717,10 +4548,6 @@
     - ["upon", 10]
     - ["the earth", 11, 12]
     - ["gazed;", 13]
-- word: "ps.101.23#7"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), as ps.36.38#7."
 - word: "ps.101.23#9"
   tag: "N-APF"
   why: "καὶ βασιλείας: accusative plural, joined to λαούς as the subject of συναχθῆναι (\"peoples and kingdoms\"), not \"of kingdom\"."
@@ -4972,9 +4799,6 @@
 - word: "ps.91.16#11"
   before: "[there]"
   why: "καὶ οὐκ ἔστιν ἀδικία ἐν αὐτῷ: existential; \"and is not unrighteousness\" does not read."
-- word: "ps.92.1#23"
-  sense: also
-  why: "καὶ γάρ: \"for also\", not \"for and\" (as gen.9.5#1)."
 - word: "ps.92.1#28"
   sense: which
   why: "ἥτις of the inhabited earth, a thing."
@@ -5078,9 +4902,6 @@
 - word: "ps.95.8#10"
   tag: "V-PNM-2P"
   why: "εἰσπορεύεσθε: imperative beside ἐνέγκατε, ἄρατε, \"enter\", not \"you enter\"."
-- word: "ps.95.10#8"
-  sense: also
-  why: "καὶ γάρ: \"for also\", not \"for and\"."
 - word: "ps.95.10#13"
   sense: which
   why: "ἥτις of the inhabited earth, a thing."
@@ -5155,10 +4976,6 @@
     - ["the salvation", 20, [21, salvation, "σωτήριον"]]
     - ["of our", 24]
     - ["God.", [22, absorbed], 23]
-- word: "ps.97.8#6"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), as gen.29.2#18."
 # Psalms 49-55
 - word: "ps.49.1#16"
   tag: "PREP"
@@ -5373,10 +5190,6 @@
 - word: "ps.54.15#1"
   english: "who"
   why: "ὅς: the man addressed in 54:14 (ἄνθρωπε), a person: \"who\"."
-- word: "ps.54.15#4"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: \"upon the same\", together; not the pronoun."
 - word: "ps.54.16#10"
   sense: because
   why: "ὅτι gives the reason."
@@ -5492,13 +5305,6 @@
 - word: "ps.18.10#11"
   after: "[are]"
   why: "Verbless, as 18:8."
-- word: "ps.18.10#16"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), as gen.29.2#18; not the pronoun \"it\"."
-- word: "ps.18.12#1"
-  sense: also
-  why: "καὶ γάρ: \"for also\", not \"for and\"."
 - word: "ps.18.12#11"
   after: "[is]"
   why: "Verbless: \"in guarding them many recompense\" does not read."
@@ -5628,9 +5434,6 @@
 - word: "ps.23.6#6"
   english: "of [ones] seeking"
   why: "As #4."
-- word: "ps.24.3#1"
-  sense: also
-  why: "καὶ γάρ: \"for also\"."
 - word: "ps.24.5#10"
   sense: because
   why: "ὅτι gives the reason."
@@ -5955,9 +5758,6 @@
 - word: "ps.76.15#8"
   after: "[things]"
   why: "ποιῶν θαυμάσια: the adjective as a noun, as ps.74.2#14."
-- word: "ps.76.18#8"
-  sense: also
-  why: "καὶ γάρ: adverbial καί, \"for also\"; \"for and\" does not read."
 - verse: "ps.76.19"
   why: "ἐσαλεύθη καὶ ἔντρομος ἐγενήθη ἡ γῆ: ἡ γῆ is the subject of both verbs; the rules gave \"he/she/it was shaken and the earth ...\", a second actor (subject after two καί-joined verbs not moved before the first)."
   literal:
@@ -6357,10 +6157,6 @@
 - word: "ps.47.5#1"
   sense: because
   why: "ὅτι gives the reason."
-- word: "ps.47.5#9"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: \"upon the same\", together (as judg.6.33#12)."
 - word: "ps.47.8#3"
   tag: "A-DSN"
   why: "πνεύματι βιαίῳ: the adjective agrees with the neuter noun; read as masculine it got \"to\", \"In spirit to violent\"."
@@ -6386,20 +6182,12 @@
 - word: "ps.47.15#1"
   sense: because
   why: "ὅτι gives the reason for telling the next generation."
-- word: "ps.48.3#11"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: \"upon the same\", together (as ps.47.5#9)."
 - word: "ps.48.4#1"
   tag: "T-NSN"
   why: "τὸ στόμα μου is the subject of λαλήσει; read as an object the verb got a doubled \"he/she/it\"."
 - word: "ps.48.4#2"
   tag: "N-NSN"
   why: "As ps.48.4#1: the subject."
-- word: "ps.48.11#7"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: \"upon the same\", together (as ps.47.5#9)."
 - word: "ps.48.12#3"
   after: "[are]"
   why: "οἱ τάφοι αὐτῶν οἰκίαι αὐτῶν: verbless; \"their graves their houses\" does not read."

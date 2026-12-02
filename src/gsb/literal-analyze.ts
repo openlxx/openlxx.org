@@ -27,6 +27,7 @@ import {
 } from "./literal-data.js";
 import {
   agree,
+  CAPITAL_TITLES,
   CLAUSE_OPENERS,
   caseOf,
   COLLECTIVES,
@@ -739,8 +740,10 @@ function collapsePhrases(env: Env, units: Unit[]): Unit[] {
         // Κύριε ὁ θεός: a vocative is not the name phrase
         caseOf(us[0]) !== "V" &&
         ls.every((l, k) => nfc(l) === lemma(us[k])) &&
-        // λέγει Κύριος, ὁ θεὸς ὁ παντοκράτωρ: never across punctuation
-        us.slice(0, ls.length - 1).every((x) => !u(x, "post"))
+        // λέγει Κύριος, ὁ θεὸς ὁ παντοκράτωρ: never across punctuation, nor
+        // into speech (εἶπα τῷ κυρίῳ Θεός μου εἶ σύ)
+        us.slice(0, ls.length - 1).every((x) => !u(x, "post")) &&
+        us.slice(1, ls.length).every((x) => !T(u(x, "speech")) || lemmaIn(x, ...CAPITAL_TITLES))
       );
     });
     if (!m0) {
@@ -799,7 +802,10 @@ function collapsePhrases(env: Env, units: Unit[]): Unit[] {
           : e.startsWith("[the] ")
             ? e.slice(6)
             : e
-        : e;
+        : // (τῷ κυρίῳ θεῷ ὑμῶν: the unrendered article's "the", not "[the]")
+          prev && is(prev, "T") && caseOf(prev) === caseOf(parts[0]) && e.startsWith("[the] ")
+          ? "the " + e.slice(6)
+          : e;
     acc.push(
       uPlus(parts[0], {
         refs: parts.slice(0, Math.min(parts.length, senses.length)).map((x, j): Ref => ({
@@ -904,7 +910,36 @@ function markNameSpeech(env: Env, v: Unit[]): void {
       v[i] = uPlus(x, { tp: { ...(tp(x) || {}), case: "V" } as Unit["tp"], speech: true });
       const y = at(i + 1) as Unit;
       v[i + 1] = uPlus(y, { tp: { ...(tp(y) || {}), case: "V" } as Unit["tp"] });
-    } else if (T(u(x, "speech")) && T(u(x, "lower-cap")) && p && is(p, "PREP", "T") && noPost(p)) {
+    } else if (
+      T(u(x, "speech")) &&
+      T(u(x, "lower-cap")) &&
+      p &&
+      ((is(p, "PREP", "T") && noPost(p)) ||
+        // σὺ μόνος εἶ Ὕψιστος, Κύριε Παντοκράτωρ: a capital divine title is
+        // a name, not speech (but εἶπεν Ἱκανόν "said, Enough")
+        (lemmaIn(x, ...CAPITAL_TITLES) &&
+          !lemmaIn(p, ...SAYING) &&
+          !isStrongStop(u(p, "post") as string)) ||
+        // ὕδατος Ἀντιλογίας, θεοῦ μου Ὑψίστου: a capital genitive (noun,
+        // adjective, participle) right after its noun, adjective or possessive
+        // is the noun's genitive (after a
+        // name only an adjective: Σειὼν Ἁγίου Ἰσραήλ, not υἱῶν Ἰσραήλ
+        // Ἑσπέρας "Israel, At evening")
+        (caseOf(x) === "G" &&
+          (is(x, "N", "A") ||
+            // (a participle not after a name nor in a stretch with a verb of
+            // saying: πρὸς Μωυσῆν Πορευομένου σου opens speech)
+            (isParticiple(x) &&
+              (() => {
+                for (let k = i - 1; at(k) && noPost(at(k)); k--)
+                  if (lemmaIn(at(k), ...SAYING)) return false;
+                return true;
+              })())) &&
+          noPost(p) &&
+          (is(p, "N", "A") || (is(p, "P") && caseOf(p) === "G")) &&
+          !(!is(x, "A") && (isNameLike(env, p) || isCaselessName(p))) &&
+          !lemmaIn(p, ...SAYING)))
+    ) {
       v[i] = uPlus(x, { speech: false, "keep-cap": true });
     } else if (
       T(u(x, "speech")) ||
@@ -930,9 +965,27 @@ function markNameSpeech(env: Env, v: Unit[]): void {
         if (!y || !noPost(y) || T(u(y, "speech"))) break;
         if (sayingVerb(y)) {
           const beforeX = at(i - 1);
+          const frame = at(k - 1);
           if (
+            // τάδε λέγει Κύριος ὁ θεός Τύρος, Οὕτως εἶπεν Κύριος Σειών: after
+            // the frame and its subject the capital name opens the speech
+            nom &&
+            !dat &&
+            // (declined: a caseless name may be the genitive, ὁ θεὸς Ἰσραήλ)
+            caseOf(x) === "N" &&
+            !lemmaIn(x, "κύριος") &&
+            frame &&
+            noPost(frame) &&
+            lemmaIn(frame, "ὅδε", "οὕτω") &&
+            range(i - k - 1, k + 1).every((m) => caseOf(at(m)) === "N" || is(at(m), "T"))
+          ) {
+            speech(i);
+          } else if (
             nom &&
             dat &&
+            // οἱ κατοικοῦντες Ἰερουσαλήμ, ἐν τῷ ἑστάναι Ἰεροβοάμ: a participle's
+            // object, an infinitive's subject
+            !(beforeX && (isParticiple(beforeX) || isInfinitive(beforeX))) &&
             !(beforeX && lemmaIn(beforeX, "πᾶς") && caseOf(beforeX) !== false) && // παντὶ Ἰσραήλ
             !(
               beforeX &&
@@ -976,6 +1029,39 @@ function markNameSpeech(env: Env, v: Unit[]): void {
         onlyObjects = onlyObjects && is(y, "P") && caseOf(y) !== "N";
         k--;
       }
+    }
+  }
+  // ἐρεῖς πρὸς αὐτούς Κύριος ὁ θεός ..., εἶπεν ὁ λαὸς πρὸς Ἰησοῦν Κυρίῳ
+  // λατρεύσομεν: Swete's capital on κύριος cannot show speech, but κύριος
+  // right after a verb of saying and its addressee opens it when it cannot be
+  // that verb's subject (not a nominative, or the verb not third singular)
+  for (let i = 2; i < n; i++) {
+    const x = at(i) as Unit;
+    const c = caseOf(x);
+    if (
+      refLemma(x) !== "κύριος" ||
+      !T(u(x, "cap")) ||
+      T(u(x, "speech")) ||
+      c === "G" ||
+      c === "V" ||
+      c === false ||
+      // (the addressee itself: πρὸς Κύριον; an infinitive's object)
+      !is(at(i - 1), "N", "P") ||
+      !noPost(at(i - 1))
+    )
+      continue;
+    let dat = false;
+    for (let k = i - 1; ; k--) {
+      const y = at(k);
+      if (!y || !noPost(y) || T(u(y, "speech"))) break;
+      if (sayingVerb(y)) {
+        if (c === "N" ? tagField(tp(y), "person") !== "3" || numOf(y) !== "S" : dat) speech(i);
+        break;
+      }
+      if (isFinite(y)) break;
+      // (a dative after another preposition is no addressee: ἐπὶ τῷ ὀνόματι)
+      if (is(y, "PREP") && !lemmaIn(y, "πρός")) dat = false;
+      else dat = dat || caseOf(y) === "D" || lemmaIn(y, "πρός");
     }
   }
 }
@@ -1146,14 +1232,40 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
   // naming is the name given, not direct speech
   for (let i = 1; i < n; i++) {
     const x = at(i) as Unit;
-    if (!(T(u(x, "speech")) && T(u(x, "lower-cap")))) continue;
+    // (a finite verb is speech: καλεῖ ἐκ Σηείρ Φυλάσσετε)
+    if (!(T(u(x, "speech")) && T(u(x, "lower-cap"))) || isFinite(x)) continue;
     let named = false;
-    for (let k = i - 1, left = 3; ; k--, left--) {
+    // (a genitive between does not count: τὸ ὄνομα τοῦ τόπου ἐκείνου Πικρία)
+    for (let k = i - 1, left = 3; ; k--) {
       const y = at(k);
-      if (!y || left === 0 || lemmaIn(y, "λέγω") || !noPost(y)) break;
+      if (!y || left === 0 || lemmaIn(y, ...SAYING) || !noPost(y)) break;
+      if (caseOf(y) !== "G" || is(y, "V")) left--;
       if (lemmaIn(y, "ὄνομα", "καλέω", "ὀνομάζω", "ἐπονομάζω", "ἐπικαλέω")) {
         named = true;
         break;
+      }
+    }
+    // ἐπικαλέσεταί με Πατήρ μου εἶ σύ: a first or second person verb after
+    // it in its stretch makes it speech, not a name
+    if (named) {
+      // (within three words, before a relative: not Φρέαρ οὗ ἐνώπιον εἶδον)
+      for (let k = i + 1; at(k) && k <= i + 3 && !is(at(k), "R") && !lemmaIn(at(k), "καί"); k++) {
+        const y = at(k) as Unit;
+        if (isFinite(y) && ["1", "2"].includes(tagField(tp(y), "person") as string)) named = false;
+        if (!named || !noPost(y)) break;
+      }
+    }
+    // καὶ ἐπωνόμασεν ... Πειρασμός, καὶ Λοιδόρησις: a capital after καί
+    // that follows a name given (back to it within four words, no sentence
+    // end) is another name given
+    if (!named && lemmaIn(at(i - 1), "καί")) {
+      for (let k = i - 2; k >= Math.max(0, i - 5); k--) {
+        const y = at(k) as Unit;
+        if (isStrongStop(u(y, "post") as string)) break;
+        if (T(u(y, "keep-cap"))) {
+          named = true;
+          break;
+        }
       }
     }
     // it keeps its capital
@@ -1178,7 +1290,7 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       // a vocative takes no article: Κύριε "Lord"
       caseOf(x) !== "V"
     ) {
-      v[i] = uPlus(x, { before: a });
+      v[i] = uPlus(x, { before: a, "anarthrous-supplied": true });
     }
   }
   // κύριος rendered "Lord" where a human may be meant, for the kyrios-check
@@ -1242,6 +1354,24 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       }
     }
   }
+  // καὶ γάρ "for also", εἰ δὲ καί "but if also": καί before γάρ or right
+  // after εἰ is adverbial (γάρ, δέ move before it: "for and" does not read)
+  for (let i = 0; i < n; i++) {
+    const x = at(i) as Unit;
+    const pk = at(skipPost(i - 1, -1));
+    if (
+      lemmaIn(x, "καί") &&
+      !T(u(x, "sense")) &&
+      noPost(x) &&
+      // (not καὶ γὰρ καί, "for and also")
+      ((lemmaIn(at(i + 1), "γάρ") && is(at(i + 1), "CONJ") && !lemmaIn(at(i + 2), "καί")) ||
+        (pk &&
+          lemmaIn(pk, "εἰ") &&
+          range(i - skipPost(i - 1, -1), skipPost(i - 1, -1)).every((k) => noPost(at(k))))) &&
+      senseOf(env, "καί", "also")
+    )
+      v[i] = setSense(x, "also");
+  }
   // οὗ before a verb (or ἐάν, ἄν) is the adverb "where"
   for (let i = 0; i < n - 1; i++) {
     const x = at(i) as Unit;
@@ -1256,8 +1386,9 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       senseOf(env, "οὗ", "where") &&
       // after a genitive noun it is the attracted relative (τοῦ ξύλου οὗ)
       !(at(i - 1) && is(at(i - 1), "N") && caseOf(at(i - 1)) === "G") &&
-      // after a preposition the relative too
-      !(at(i - 1) && is(at(i - 1), "PREP"))
+      // after a preposition the relative too, and after ἕως (ἕως οὗ
+      // "until which")
+      !(at(i - 1) && (is(at(i - 1), "PREP") || lemmaIn(at(i - 1), "ἕως")))
     ) {
       v[i] = uPlus(x, {
         lemma: "οὗ",
@@ -1666,6 +1797,23 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       v[i + 1] = uPlus(nx as Unit, { role: "absorbed" });
     }
   }
+  // ποδῶν κυρίου ἡμῶν "of feet of our Lord": the supplied "[the]" goes
+  // with an enclitic or plural possessive (not ἐμοῦ: εἰσήκουσεν Κύριος ἐμοῦ)
+  for (let i = 0; i < n - 1; i++) {
+    const x = at(i) as Unit;
+    const nx = at(i + 1) as Unit;
+    if (
+      T(u(x, "anarthrous-supplied")) &&
+      noPost(x) &&
+      // (not an infinitive's subject: τῷ φείσασθαι Κύριον αὐτοῦ)
+      !isInfinitive(at(i - 1)) &&
+      u(nx, "role") === "possessive" &&
+      ["μου", "σου", "ἡμῶν", "ὑμῶν", "αὐτοῦ", "αὐτῆς", "αὐτῶν"].includes(
+        formKey(u(nx, "greek") as string)
+      )
+    )
+      v[i] = uPlus(x, { before: false });
+  }
   return v;
 }
 
@@ -1747,9 +1895,11 @@ function articleRole(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) 
   if (nx && isNameLike(env, nx) && !isGentilic(env, nx) && !(p && caseOf(p) === "V")) {
     return "unrendered";
   }
-  // (also past the noun's possessive: ὁ πατὴρ ὑμῶν ὁ πρεσβύτερος)
+  // (also past the noun's possessive: ὁ πατὴρ ὑμῶν ὁ πρεσβύτερος; not an
+  // article whose capital opens speech: λέγει Κύριος Ὁ ἀκούων ἀκουέτω)
   if (
     p &&
+    !T(u(x, "speech")) &&
     (() => {
       const q = u(p, "role") === "possessive" && noPost(p) && at(i - 2) ? at(i - 2) : p;
       return (
@@ -1769,7 +1919,13 @@ function articleRole(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) 
       return nn && is(nx, "A") && is(nn, "N") && !isNameLike(env, nn) && agree(nx, nn);
     })() &&
     (is(nx, "A", "PREP", "ADV") ||
-      isParticiple(nx) ||
+      // (after the name Κύριος (ὁ θεός) a nominative participle is "the
+      // [one]": οὕτως λέγει Κύριος ὁ θεὸς ὁ ποιήσας τὸν οὐρανόν)
+      (isParticiple(nx) &&
+        !(
+          caseOf(x) === "N" &&
+          ((T(u(p, "phrase")) && lemma(p) === "θεός") || (lemmaIn(p, "κύριος") && !isHumanLord(p)))
+        )) ||
       // τῶν κτηνῶν τῶν μὴ καθαρῶν
       (lemmaIn(nx, "μή", "οὐ") && is(at(i + 2), "A")))
   ) {
@@ -2349,13 +2505,24 @@ function assignVerseContext(env: Env, units: Unit[]): Unit[] {
  * open where the slot is a person's but a thing is nearest. The verse before
  * (PREV_UNITS) is searched as data/literal/README.md says.
  */
+/** The lemma of X's first word (a phrase's first). */
+const refLemma = (x: Unit): unknown => {
+  const r = (u(x, "refs") as Ref[])[0];
+  return r.kind === "word" ? r.lemma : false;
+};
+
 function resolvePronouns(env: Env, units: Unit[], prevUnits: Unit[]): Unit[] {
   // A noun with its own third person possessive (τὸν παῖδα αὐτοῦ) is the
   // thing owned, never an antecedent.
   const possessedSet = (us: Unit[]): Set<Unit> => {
     const h = new Set<Unit>();
     for (let k = 0; k + 1 < us.length; k++) {
-      if (u(us[k + 1], "role") === "possessive" && lemmaIn(us[k + 1], "αὐτός", "ἑαυτοῦ"))
+      if (
+        u(us[k + 1], "role") === "possessive" &&
+        lemmaIn(us[k + 1], "αὐτός", "ἑαυτοῦ") &&
+        // (not the name phrase Κυρίῳ θεῷ αὐτῶν, whose Κύριος owns nothing)
+        !(T(u(us[k], "phrase")) && lemmaIn(us[k], "θεός") && refLemma(us[k]) === "κύριος")
+      )
         h.add(us[k]);
     }
     // τὸ ὄνομα τοῦ υἱοῦ αὐτοῦ: the noun a genitive owned noun depends on is

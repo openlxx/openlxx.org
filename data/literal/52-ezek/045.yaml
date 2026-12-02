@@ -239,9 +239,7 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["[the]"]
-    - ["Lord", 3]
-    - ["God", 4]
+    - ["[the] Lord God", 3, 4]
     - ["says,", 2]
     - ["Let it be made sufficient", [5, make-sufficient, "ἱκανόω"]]
     - ["to you,", 6]
@@ -260,9 +258,7 @@
     - ["from", 21]
     - ["my", 24]
     - ["people,", [22, absorbed], 23]
-    - ["[the]"]
-    - ["Lord", 26]
-    - ["God", 27]
+    - ["[the] Lord God", 26, 27]
     - ["says.", 25]
 
 - verse: 10
@@ -385,9 +381,7 @@
     - ["of appeasing", [23, infinitive], [24, appease, "ἐξιλάσκομαι"]]
     - ["concerning", 25]
     - ["you,", 26]
-    - ["[the]"]
-    - ["Lord", 28]
-    - ["God", 29]
+    - ["[the] Lord God", 28, 29]
     - ["says.", 27]
 
 - verse: 16
@@ -447,9 +441,7 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["[the]"]
-    - ["Lord", 3]
-    - ["God", 4]
+    - ["[the] Lord God", 3, 4]
     - ["says,", 2]
     - ["In", 5]
     - ["the first", 6, 7]
