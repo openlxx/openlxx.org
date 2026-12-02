@@ -124,7 +124,7 @@
     - ["having gone forth", 14]
     - ["out of", 16]
     - ["land", [17, land]]
-    - ["of Egypt,", 18]
+    - ["of Aigyptos,", 18]
     - ["Hear,", 19]
     - ["Israel;", 20]
     - ["the Lord our God", 21, 22, 23, 24]
@@ -145,9 +145,9 @@
     - ["evil", 9]
     - ["wonders", 6]
     - ["in", 10]
-    - ["Egypt", 11]
+    - ["Aigyptos", 11]
     - ["in", 12]
-    - ["Pharaoh", 13]
+    - ["Pharao", 13]
     - ["and", 14]
     - ["in", 15]
     - ["his", 18]
@@ -294,7 +294,7 @@
     - ["because", [22, because]]
     - ["you will not go across", 23, [24, go-across, "διαβαίνω"]]
     - ["this", 27]
-    - ["Jordan.", [25, absorbed], 26]
+    - ["Iordanes.", [25, absorbed], 26]
 - verse: "deut.4.19"
   why: "καὶ μὴ ἀναβλέψας ... πλανηθεὶς προσκυνήσῃς αὐτοῖς καὶ λατρεύσῃς: μή with participles and then a subjunctive is \"lest\" (as 4:16, 4:23 continue the warning); the rules joined μή to the first participle and left \"you worship them and you serve them\", a statement. Rule fault: μή + participles + subjunctive with the participles first (README says it is \"lest\")."
   literal:
@@ -347,7 +347,7 @@
     - ["which", 17]
     - ["you", 18]
     - ["go across", [19, go-across, "διαβαίνω"]]
-    - ["Jordan", [20, unrendered], 21]
+    - ["Iordanes", [20, unrendered], 21]
     - ["there", 22]
     - ["to inherit;", 23]
     - ["you will not spend long", [24, not], [25, spend-long, "πολυχρονίζω"]]
@@ -533,22 +533,22 @@
   literal:
     - ["after", [1, after]]
     - ["striking", [2, infinitive], 3]
-    - ["Sihon", [4, name, "Σηών"]]
+    - ["Seon", [4, name, "Σηών"]]
     - ["king", 5]
-    - ["of Amorites", [6, name, "Ἀμορραῖος"]]
+    - ["of Amorraioi", [6, name, "Ἀμορραῖος"]]
     - ["the [one] having resided", 7, [8, reside, "κατοικέω"]]
     - ["in", 9]
-    - ["Heshbon", [10, name, "Ἑσεβών"]]
+    - ["Hesebon", [10, name, "Ἑσεβών"]]
     - ["and", 11]
     - ["Og", [12, name, "Ὤγ"]]
     - ["king", 13]
-    - ["of Bashan", [14, unrendered], [15, name, "Βασάν"]]
+    - ["of Basan", [14, unrendered], [15, name, "Βασάν"]]
     - ["the [one] having resided", 16, [17, reside, "κατοικέω"]]
     - ["in", 18]
-    - ["Ashteroth", [19, name, "Ἀσταρώθ"]]
+    - ["Astaroth", [19, name, "Ἀσταρώθ"]]
     - ["and", 20]
     - ["in", 21]
-    - ["Edrei,", [22, name, "Ἐδράειν"]]
+    - ["Edraein,", [22, name, "Ἐδράειν"]]
 - word: "deut.1.6#10"
   subject: "it"
   why: "Ἱκανούσθω ὑμῖν κατοικεῖν: the subject is the infinitive κατοικεῖν, so the impersonal \"it\", as the rules give for ἐγένετο; not a person."
@@ -652,9 +652,9 @@
   why: "παρελθεῖν ἡμᾶς δι’ αὐτοῦ: ἡμᾶς is the subject of the infinitive (Sihon would not let us pass through), so \"did not want us to pass by\"; the rules gave \"did not want to pass by us\", making Sihon the one passing (rule fault: accusative subject of an infinitive after a verb of wishing). ὅτι gives the reason; κατίσχυσεν is transitive \"made strong\"."
   literal:
     - ["And", 1]
-    - ["Sihon", [4, name, "Σηών"]]
+    - ["Seon", [4, name, "Σηών"]]
     - ["king", 5]
-    - ["of Heshbon", [6, name, "Ἑσεβών"]]
+    - ["of Hesebon", [6, name, "Ἑσεβών"]]
     - ["did not want", 2, 3]
     - ["us", 8]
     - ["to pass by", 7]
@@ -707,7 +707,7 @@
     - ["out", {cont: 22}]
     - ["out of", 24]
     - ["land", [25, land]]
-    - ["of Egypt,", 26]
+    - ["of Aigyptos,", 26]
     - ["the [one] having redeemed", 27, [28, redeem, "λυτρόω"]]
     - ["you", 29]
     - ["out of", 30]
@@ -1231,7 +1231,7 @@
   after: "[things]"
   why: "τὰ μεγαλεῖα αὐτοῦ: the adjective as a noun; \"his magnificent\" does not read."
 - word: "deut.11.3#14"
-  english: "to Pharaoh"
+  english: "to Pharao"
   why: "Φαραὼ βασιλεῖ Αἰγύπτου: the indeclinable name takes the dative of its apposition βασιλεῖ; the rule gives it no case after a third person verb (rule fault)."
 - word: "deut.11.4#43"
   tag: "N-GSF"
@@ -1411,7 +1411,7 @@
     - ["from", 14]
     - ["the wilderness", 15, 16]
     - ["and", 17]
-    - ["Anti-Lebanon,", [18, name, "Ἀντιλίβανος"]]
+    - ["Antilibanos,", [18, name, "Ἀντιλίβανος"]]
     - ["and", 19]
     - ["from", 20]
     - ["the great", 21, [23, attributive], 24]
@@ -1632,7 +1632,7 @@
     - ["all", 9]
     - ["his/its", 12]
     - ["brothers", [10, absorbed], 11]
-    - ["the Levites", 13, [14, name, "Λευίτης"]]
+    - ["the Leuitai", 13, [14, name, "Λευίτης"]]
     - ["having stood by", [15, attributive], [16, stand-by, "παρίστημι"]]
     - ["there", 17]
     - ["in front of", 18]
@@ -2396,7 +2396,7 @@
     - ["you", 15]
     - ["going out", 14]
     - ["out of", 16]
-    - ["Egypt,", 17]
+    - ["Aigyptos,", 17]
     - ["and", 18]
     - ["because", [19, because]]
     - ["they hired", [20, hire, "μισθόω"]]
@@ -2611,21 +2611,21 @@
     - ["[The]"]
     - ["Lord", 3]
     - ["out of", 4]
-    - ["Sinai", [5, name, "Σεινά"]]
+    - ["Seina", [5, name, "Σεινά"]]
     - ["comes,", 6]
     - ["and", 7]
     - ["manifested", [8, manifest, "ἐπιφαίνω"]]
     - ["out of", 9]
-    - ["Seir", [10, name, "Σηείρ"]]
+    - ["Seeir", [10, name, "Σηείρ"]]
     - ["to us;", 11]
     - ["and", 12]
     - ["he/she/it made haste", [13, make-haste, "κατασπεύδω"]]
     - ["out of", 14]
     - ["mountain", 15]
-    - ["of Paran", [16, name, "Φαράν"]]
+    - ["of Pharan", [16, name, "Φαράν"]]
     - ["with", 17]
     - ["myriads", 18]
-    - ["of Kadesh,", [19, name, "Καδής"]]
+    - ["of Kades,", [19, name, "Καδής"]]
     - ["out of", 20]
     - ["his", 22]
     - ["right", 21]
@@ -2689,14 +2689,14 @@
     - ["and", 8]
     - ["he/she/it will leap out", [9, leap-out, "ἐκπηδάω"]]
     - ["out of", 10]
-    - ["Bashan.", [11, unrendered], [12, name, "Βασάν"]]
+    - ["Basan.", [11, unrendered], [12, name, "Βασάν"]]
 - verse: "deut.33.23"
   why: "Καὶ τῷ Νεφθαλεὶμ εἶπεν Νεφθαλείμ: the second name opens the speech; the rules made it the subject of εἶπεν (rule fault, as 33:22). Verbless Νεφθαλεὶμ πλησμονὴ δεκτῶν gets [is]; δεκτῶν as a noun takes [things]."
   literal:
     - ["And", 1]
-    - ["to Naphtali", [2, unrendered], [3, name, "Νεφθαλεί"]]
+    - ["to Nephthalei", [2, unrendered], [3, name, "Νεφθαλεί"]]
     - ["he/she/it said,", 4]
-    - ["Naphtali", [5, name, "Νεφθαλεί"]]
+    - ["Nephthalei", [5, name, "Νεφθαλεί"]]
     - ["[is]"]
     - ["satiety", [6, satiety, "πλησμονή"]]
     - ["of acceptable", [7, acceptable, "δεκτός"]]
@@ -2712,7 +2712,7 @@
     - ["southwest", 15]
     - ["he/she/it will inherit.", 16]
 - word: "deut.33.24#8"
-  english: "Asher"
+  english: "Aser"
   before: "[is]"
   why: "Εὐλογητὸς ἀπὸ τέκνων Ἀσήρ: Asher is the nominative subject of the verbless clause, \"Blessed from children [is] Asher\", not a genitive of τέκνων."
 - word: "deut.33.26#2"
@@ -2994,7 +2994,7 @@
   tag: "V-AAO-3S"
   why: "As 28:22#1."
 - word: "deut.28.27#5"
-  english: "Egyptian"
+  english: "Aigyptios"
   why: "ἕλκει Αἰγυπτίῳ: the adjective of the sore; read as the people's name it took its own \"to\", a sore given to an Egyptian."
 - word: "deut.28.28#1"
   tag: "V-AAO-3S"
@@ -3097,10 +3097,10 @@
   why: "παντὶ Ἰσραὴλ λέγοντες: the name after the addressee παντί was taken as the start of the speech (rule fault in mark-name-speech!: a name right after πᾶς in the dative is that dative's noun), giving \"spoke to every, Israel saying\", as if Israel were called. πᾶς is \"all\", the people as a whole (as 34:12)."
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["and", 4]
     - ["the priests", 5, 6]
-    - ["the Levites", 7, [8, name, "Λευίτης"]]
+    - ["the Leuitai", 7, [8, name, "Λευίτης"]]
     - ["spoke", 2]
     - ["to all", [9, all]]
     - ["Israel", 10]
@@ -3357,11 +3357,11 @@
     - ["he/she/it swore", 19]
     - ["to your", 22]
     - ["fathers", [20, absorbed], 21]
-    - ["Abraham", 23]
+    - ["Abraam", 23]
     - ["and", 24]
-    - ["Isaac", 25]
+    - ["Isaak", 25]
     - ["and", 26]
-    - ["Jacob.", 27]
+    - ["Iakob.", 27]
 - word: "deut.30.8#15"
   sense: do
   why: "ποιήσεις τὰς ἐντολάς: doing the commandments."
@@ -3509,7 +3509,7 @@
     - ["which", 16]
     - ["you", 17]
     - ["go across", [18, go-across, "διαβαίνω"]]
-    - ["Jordan", [19, unrendered], 20]
+    - ["Iordanes", [19, unrendered], 20]
     - ["there", 21]
     - ["to inherit", 22]
     - ["it.", 23]
@@ -3681,7 +3681,7 @@
   why: "ἀπὸ θεοῦ σωτῆρος αὐτοῦ: σωτῆρος is in apposition to θεοῦ, \"from God his savior\"; the rules gave \"from God of his savior\", making God the savior's own (rule fault: a genitive apposition after a genitive noun takes \"of\"; an (english) override on either word keeps it)."
   literal:
     - ["And", 1]
-    - ["Jacob", 3]
+    - ["Iakob", 3]
     - ["ate", 2]
     - ["and", 4]
     - ["was filled full,", [5, fill-full, "ἐμπίπλημι"]]

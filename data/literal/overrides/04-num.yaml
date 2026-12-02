@@ -256,12 +256,12 @@
     - ["his/its", 12]
     - ["gift", [10, absorbed], 11]
     - ["was", 2]
-    - ["Nahshon", 13]
+    - ["Naasson", 13]
     - ["son", 14]
-    - ["of Amminadab,", [15, name, "Ἀμειναδάβ"]]
+    - ["of Ameinadab,", [15, name, "Ἀμειναδάβ"]]
     - ["ruler", 16]
     - ["of the tribe", 17, 18]
-    - ["of Judah.", 19]
+    - ["of Ioudas.", 19]
 - word: "num.7.78#11"
   sense: enan
   why: "Αἰνάν here is Enan, father of Ahira (Num 1:15), not the place Enaim."
@@ -457,7 +457,7 @@
     - ["And", 1]
     - ["Nadab", [3, name, "Ναδάβ"]]
     - ["and", 4]
-    - ["Abihu", 5]
+    - ["Abioud", 5]
     - ["expired", 2]
     - ["in front of", 6]
     - ["[the]"]
@@ -471,7 +471,7 @@
     - ["Lord", 13]
     - ["in", 14]
     - ["the wilderness", 15, 16]
-    - ["Sinai,", [17, name, "Σεινά"]]
+    - ["Seina,", [17, name, "Σεινά"]]
     - ["and", 18]
     - ["little children", 19]
     - ["were not", 20, 21]
@@ -493,10 +493,10 @@
     - ["Lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["in", 6]
     - ["the wilderness", 7, 8]
-    - ["Sinai", [9, name, "Σεινά"]]
+    - ["Seina", [9, name, "Σεινά"]]
     - ["saying", 10]
 - verse: "num.3.43"
   why: "πάντα τὰ πρωτότοκα τὰ ἀρσενικά is the subject, \"all the male firstborn\"; the rules left πρωτότοκα after ἐγένοντο as a predicate (\"all the male came to be firstborn\"), a false statement (rule fault: an articular noun with an articular adjective after it was split from its phrase)."
@@ -700,7 +700,7 @@
     - ["the ark's", 6, 7]
     - ["setting out", [4, infinitive], [5, set-out, "ἐξαίρω"]]
     - ["and", 8]
-    - ["Moses", 10]
+    - ["Moyses", 10]
     - ["said,", 9]
     - ["Awake,", [11, awake, "ἐξεγείρω"]]
     - ["Lord,", 12]
@@ -720,7 +720,7 @@
     - ["it came to be", 2]
     - ["on the morrow", 3, 4]
     - ["and", 5]
-    - ["Moses", 7]
+    - ["Moyses", 7]
     - ["and", 8]
     - ["Aaron", 9]
     - ["went in", 6]
@@ -734,7 +734,7 @@
     - ["sprouted", 17]
     - ["into", 21]
     - ["house", 22]
-    - ["of Levi,", 23]
+    - ["of Leui,", 23]
     - ["and", 24]
     - ["brought forth", 25]
     - ["shoot", [26, shoot, "βλαστός"]]
@@ -834,7 +834,7 @@
   literal:
     - ["And", 1]
     - ["the sons", 3, 4]
-    - ["of Reuben", 5]
+    - ["of Rhouben", 5]
     - ["of firstborn", [6, firstborn, "πρωτότοκος"]]
     - ["of Israel", 7]
     - ["came to be", 2]
@@ -870,7 +870,7 @@
   literal:
     - ["but", 2]
     - ["let", [4, pitch-camp, "παρεμβάλλω"]]
-    - ["the Levites", 1, [3, name, "Λευίτης"]]
+    - ["the Leuitai", 1, [3, name, "Λευίτης"]]
     - ["pitch camp", {cont: 4}]
     - ["in front of", 5]
     - ["[the]"]
@@ -886,7 +886,7 @@
     - ["sons", 17]
     - ["of Israel.", 18]
     - ["And", 19]
-    - ["the Levites", 21, [22, name, "Λευίτης"]]
+    - ["the Leuitai", 21, [22, name, "Λευίτης"]]
     - ["themselves", [23, intensive]]
     - ["will guard", [20, guard, "φυλάσσω"]]
     - ["the custody", 24, 25]
@@ -997,7 +997,7 @@
   literal:
     - ["And", 1]
     - ["the human", 2, 3]
-    - ["Moses", 4]
+    - ["Moyses", 4]
     - ["[was]"]
     - ["meek", 5]
     - ["exceedingly", 6]
@@ -1008,7 +1008,7 @@
     - ["upon", 13]
     - ["the earth.", 14, 15]
 - word: "num.12.8#27"
-  english: "Moses"
+  english: "Moyses"
   why: "τοῦ θεράποντός μου Μωυσῆ: the name is in apposition, \"my attendant Moses\", not \"of Moses\"."
 - word: "num.12.9#5"
   before: "[was]"
@@ -1428,7 +1428,7 @@
   why: "τὴν πᾶσαν αὐτοῦ συναγωγήν: article + πᾶς + possessive + noun came out \"all the [one] his gathering\" (rule fault: the article was taken as a substantive before the possessive). Written as the rules write πᾶσαν αὐτοῦ τὴν συναγωγήν (16:5), \"all his gathering\", the article absorbed."
   literal:
     - ["And", 1]
-    - ["Korah", 5]
+    - ["Kore", 5]
     - ["rallied", [2, rally, "ἐπισυνίστημι"]]
     - ["upon", 3]
     - ["them", 4]
@@ -1452,14 +1452,14 @@
   why: "ἐπορεύθη πρὸς Δαθὰν καὶ Ἀβειρών: Moses went to Dathan and Abiram; the rules moved \"and Abiram\" before the verb as its subject (\"and also Abiram went to Dathan\", a wrong actor: rule fault, a name joined by καί to a preposition's indeclinable object should share its case). οἱ πρεσβύτεροι Ἰσραήλ: the elders (sense elder, as Num 11:16) of Israel; the rules gave \"the elder Israel\" (a name after an article + adjective used as a noun not taken as its genitive)."
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["stood up", 2]
     - ["and", 4]
     - ["went", 5]
     - ["to", [6, to]]
     - ["Dathan", [7, name, "Δαθάν"]]
     - ["and", 8]
-    - ["Abiram,", [9, name, "Ἀβειρών"]]
+    - ["Abeiron,", [9, name, "Ἀβειρών"]]
     - ["and", 10]
     - ["they traveled together", [11, travel-together, "συμπορεύομαι"]]
     - ["with", 12]
@@ -1689,11 +1689,11 @@
     - ["Lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["and", 6]
     - ["Aaron", 7]
     - ["in", 8]
-    - ["Hor", [9, hor, "Ὤρ"]]
+    - ["Or", [9, hor, "Ὤρ"]]
     - ["the mountain", 10, 11]
     - ["upon", 12]
     - ["the borders", 13, 14]
@@ -1766,7 +1766,7 @@
     - ["[the]"]
     - ["Lord", 34]
     - ["directed", 33]
-    - ["Moses.", [35, unrendered], 36]
+    - ["Moyses.", [35, unrendered], 36]
 - verse: "num.27.13"
   why: "ἐν τῷ Ὣρ τῷ ὄρει: Mount Hor (sense hor of Ὤρ, not the man Hur), with τῷ ὄρει in apposition under ἐν, \"in Hor the mountain\"; the rules rendered the article before a name's second sense \"the\" and gave the apposition its own dative \"to\" (\"in the Hor to the the mountain\": rule faults). Also αὐτήν is the land of 27:12, open form \"her/it\"; καὶ σύ is \"you also\"."
   literal:
@@ -1786,7 +1786,7 @@
     - ["brother", [15, absorbed], 16]
     - ["was added", 13]
     - ["in", 18]
-    - ["Hor", [19, unrendered], [20, hor, "Ὤρ"]]
+    - ["Or", [19, unrendered], [20, hor, "Ὤρ"]]
     - ["the mountain;", 21, 22]
 - word: "num.27.14#9"
   sense: zin
@@ -2079,7 +2079,7 @@
     - ["will not be", 1, 2]
     - ["hardship", [3, hardship, "μόχθος"]]
     - ["in", 4]
-    - ["Jacob,", 5]
+    - ["Iakob,", 5]
     - ["not even", 6]
     - ["pain", 8]
     - ["will be seen", 7]
@@ -2105,7 +2105,7 @@
     - ["them", 4]
     - ["out", {cont: 3}]
     - ["out of", 5]
-    - ["Egypt;", 6]
+    - ["Aigyptos;", 6]
     - ["as", 7]
     - ["glory", 8]
     - ["of unicorn", [9, unicorn, "μονόκερως"]]
@@ -2191,7 +2191,7 @@
     - ["of craftiness", [7, craftiness, "πανουργία"]]
     - ["come to be", 3]
     - ["to Beor,", [4, unrendered], [5, name, "Βεώρ"]]
-    - ["Assyrians", [8, name, "Ἀσσύριος"]]
+    - ["Assyrioi", [8, name, "Ἀσσύριος"]]
     - ["will capture", [10, capture, "αἰχμαλωτεύω"]]
     - ["you.", 9]
 - verse: "num.24.23"
@@ -2469,7 +2469,7 @@
     - ["humans,", [3, absorbed], 4]
     - ["the [ones] having gone up", 6, 7]
     - ["out of", 8]
-    - ["Egypt", 9]
+    - ["Aigyptos", 9]
     - ["from", 10]
     - ["twenty years old", [11, twenty-years-old, "εἰκοσαετής"]]
     - ["and", 12]
@@ -2482,11 +2482,11 @@
     - ["the earth", 21, 22]
     - ["which", 23]
     - ["he/she/it swore", 24]
-    - ["to Abraham", [25, unrendered], 26]
+    - ["to Abraam", [25, unrendered], 26]
     - ["and", 27]
-    - ["Isaac", 28]
+    - ["Isaak", 28]
     - ["and", 29]
-    - ["Jacob;", 30]
+    - ["Iakob;", 30]
     - ["for", 32]
     - ["they did not follow along after", 31, [33, follow-along-after, "συνεπακολουθέω"]]
     - ["behind", 34]
@@ -2500,7 +2500,7 @@
     - ["them", 5]
     - ["from", 6]
     - ["the [one] across", 7, 8]
-    - ["Jordan", [9, unrendered], 10]
+    - ["Iordanes", [9, unrendered], 10]
     - ["and", 11]
     - ["beyond,", 12]
     - ["because", [13, because]]
@@ -2509,25 +2509,25 @@
     - ["lots", [15, absorbed], 16]
     - ["in", 18]
     - ["the [one] across", 19, 20]
-    - ["Jordan", [21, unrendered], 22]
+    - ["Iordanes", [21, unrendered], 22]
     - ["in", 23]
     - ["easts.", [24, east, "ἀνατολή"]]
 - verse: "num.32.42"
   why: "ἐπωνόμασεν αὐτὰς Νάβωθ: Νάβωθ is the name given, after the object pronoun; the rule moved it before the verb as subject, \"Nobah named them\". Rule fault: a name after a verb of naming and its object is the name given, as a capital common noun already is (32:41 Ἐπαύλεις Ἰαείρ). Also αὐτῆς is Kenath (Καάθ), a town: \"its\"."
   literal:
     - ["And", 1]
-    - ["Nobah", [2, name, "Νάβαυ"]]
+    - ["Nabau", [2, name, "Νάβαυ"]]
     - ["went", 3]
     - ["and", 4]
     - ["took", 5]
-    - ["Kohath", [6, unrendered], [7, name, "Καάθ"]]
+    - ["Kaath", [6, unrendered], [7, name, "Καάθ"]]
     - ["and", 8]
     - ["its", 11]
     - ["villages,", [9, absorbed], 10]
     - ["and", 12]
     - ["named", [13, name, "ἐπονομάζω"]]
     - ["them", 14]
-    - ["Nobah", [15, name, "Νάβωθ"]]
+    - ["Naboth", [15, name, "Νάβωθ"]]
     - ["out of", 16]
     - ["his", 19]
     - ["name.", [17, absorbed], 18]
@@ -2581,7 +2581,7 @@
   sense: give-back
   why: "ἀπεδόθησαν οἱ υἱοὶ αὐτῶν: handed over, given up; not \"repaid\"."
 - word: "num.21.29#21"
-  english: "Sihon"
+  english: "Seon"
   why: "τῷ βασιλεῖ τῶν Ἀμορραίων Σηών: Sihon in apposition to the king, not \"of Sihon\"."
 - word: "num.21.32#9"
   english: "it"
@@ -2801,7 +2801,7 @@
     - ["the borders", 3, 4]
     - ["will go down", 2]
     - ["upon", 5]
-    - ["Jordan,", [6, unrendered], 7]
+    - ["Iordanes,", [6, unrendered], 7]
     - ["and", 8]
     - ["the outlet", 10, [11, outlet, "διέξοδος"]]
     - ["will be", 9]

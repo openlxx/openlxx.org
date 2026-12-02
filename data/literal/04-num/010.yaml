@@ -12,7 +12,7 @@
     - ["Lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["saying", 6]
 
 - verse: 2
@@ -244,13 +244,13 @@
     - ["belongings", [7, belongings, "ἀπαρτία"]]
     - ["in", 9]
     - ["the wilderness", 10, 11]
-    - ["Sinai;", [12, name, "Σεινά"]]
+    - ["Seina;", [12, name, "Σεινά"]]
     - ["and", 13]
     - ["the cloud", 15, 16]
     - ["stood", 14]
     - ["in", 17]
     - ["the wilderness", 18, 19]
-    - ["of Paran.", [20, unrendered], [21, name, "Φαράν"]]
+    - ["of Pharan.", [20, unrendered], [21, name, "Φαράν"]]
 
 - verse: 13
   status: draft
@@ -263,7 +263,7 @@
     - ["of [the] Lord", 6]
     - ["in", 7]
     - ["hand", 8]
-    - ["of Moses.", 9]
+    - ["of Moyses.", 9]
 
 - verse: 14
   status: draft
@@ -273,7 +273,7 @@
     - ["division", [3, division, "τάγμα"]]
     - ["of encampment", 4]
     - ["of sons", 5]
-    - ["of Judah", 6]
+    - ["of Ioudas", 6]
     - ["first", 7]
     - ["with", 8]
     - ["their", 10]
@@ -282,9 +282,9 @@
     - ["upon", 12]
     - ["their", 15]
     - ["power", [13, absorbed], 14]
-    - ["Nahshon", 16]
+    - ["Naasson", 16]
     - ["son", 17]
-    - ["of Amminadab;", [18, name, "Ἀμειναδάβ"]]
+    - ["of Ameinadab;", [18, name, "Ἀμειναδάβ"]]
 
 - verse: 15
   status: draft
@@ -295,9 +295,9 @@
     - ["of tribe", 5]
     - ["of sons", 6]
     - ["of Issachar", 7]
-    - ["Nethanel", 8]
+    - ["Nathanael", 8]
     - ["son", 9]
-    - ["of Zuar;", [10, name, "Σωγάρ"]]
+    - ["of Sogar;", [10, name, "Σωγάρ"]]
 
 - verse: 16
   status: draft
@@ -307,10 +307,10 @@
     - ["the power", 3, 4]
     - ["of tribe", 5]
     - ["of sons", 6]
-    - ["of Zebulun", 7]
+    - ["of Zaboulon", 7]
     - ["Eliab", [8, name, "Ἐλιάβ"]]
     - ["son", 9]
-    - ["of Helon;", [10, name, "Χαιλών"]]
+    - ["of Chailon;", [10, name, "Χαιλών"]]
 
 - verse: 17
   status: draft
@@ -320,10 +320,10 @@
     - ["the tent", 3, 4]
     - ["and", 5]
     - ["the sons", 7, 8]
-    - ["of Gershon", [9, name, "Γηρσών"]]
+    - ["of Gerson", [9, name, "Γηρσών"]]
     - ["and", 10]
     - ["the sons", 11, 12]
-    - ["of Merari", [13, name, "Μεραρεί"]]
+    - ["of Merarei", [13, name, "Μεραρεί"]]
     - ["will set out,", [6, set-out, "ἐξαίρω"]]
     - ["lifting", [14, lift, "αἴρω"]]
     - ["the tent.", 15, 16]
@@ -335,7 +335,7 @@
     - ["set out", [2, set-out, "ἐξαίρω"]]
     - ["division", [3, division, "τάγμα"]]
     - ["of encampment", 4]
-    - ["of Reuben", 5]
+    - ["of Rhouben", 5]
     - ["with", 6]
     - ["their", 8]
     - ["power,", 7]
@@ -343,9 +343,9 @@
     - ["upon", 10]
     - ["their", 13]
     - ["power", [11, absorbed], 12]
-    - ["Elizur", [14, name, "Ἐλεισούρ"]]
+    - ["Eleisour", [14, name, "Ἐλεισούρ"]]
     - ["son", 15]
-    - ["of Shedeur;", [16, name, "Σεδιούρ"]]
+    - ["of Sediour;", [16, name, "Σεδιούρ"]]
 
 - verse: 19
   status: draft
@@ -355,10 +355,10 @@
     - ["the power", 3, 4]
     - ["of tribe", 5]
     - ["of sons", 6]
-    - ["of Simeon", 7]
-    - ["Shelumiel", [8, name, "Σαλαμιήλ"]]
+    - ["of Symeon", 7]
+    - ["Salamiel", [8, name, "Σαλαμιήλ"]]
     - ["son", 9]
-    - ["of Zurishaddai;", [10, name, "Σουρεισαδαί"]]
+    - ["of Soureisadai;", [10, name, "Σουρεισαδαί"]]
 
 - verse: 20
   status: draft
@@ -369,15 +369,15 @@
     - ["of tribe", 5]
     - ["of sons", 6]
     - ["of Gad", 7]
-    - ["Eliasaph", [8, name, "Ἐλεισάφ"]]
-    - ["the [one] of Reuel.", 9, [10, unrendered], [11, name, "Ῥαγουήλ"]]
+    - ["Eleisaph", [8, name, "Ἐλεισάφ"]]
+    - ["the [one] of Rhagouel.", 9, [10, unrendered], [11, name, "Ῥαγουήλ"]]
 
 - verse: 21
   status: draft
   literal:
     - ["And", 1]
     - ["the sons", 3, 4]
-    - ["of Kohath", [5, name, "Καάθ"]]
+    - ["of Kaath", [5, name, "Καάθ"]]
     - ["will set out", [2, set-out, "ἐξαίρω"]]
     - ["lifting", [6, lift, "αἴρω"]]
     - ["the holy,", 7, 8]
@@ -401,9 +401,9 @@
     - ["upon", 9]
     - ["their", 12]
     - ["power", [10, absorbed], 11]
-    - ["Elishama", [13, name, "Ἐλεισαμά"]]
+    - ["Eleisama", [13, name, "Ἐλεισαμά"]]
     - ["son", 14]
-    - ["of Ammihud;", [15, name, "Ἐμιούδ"]]
+    - ["of Emioud;", [15, name, "Ἐμιούδ"]]
 
 - verse: 23
   status: draft
@@ -413,9 +413,9 @@
     - ["the power", 3, 4]
     - ["of tribe", 5]
     - ["of sons", 6]
-    - ["of Manasseh", 7]
+    - ["of Manasse", 7]
     - ["Gamaliel", 8]
-    - ["the [one] of Pedahzur;", 9, [10, unrendered], [11, name, "Φαδασούρ"]]
+    - ["the [one] of Phadasour;", 9, [10, unrendered], [11, name, "Φαδασούρ"]]
 
 - verse: 24
   status: draft
@@ -425,9 +425,9 @@
     - ["the power", 3, 4]
     - ["of tribe", 5]
     - ["of sons", 6]
-    - ["of Benjamin", 7]
-    - ["Abidan", [8, name, "Ἀβειδάν"]]
-    - ["the [one] of Gideoni.", 9, [10, unrendered], [11, name, "Γεδεωνεί"]]
+    - ["of Beniamin", 7]
+    - ["Abeidan", [8, name, "Ἀβειδάν"]]
+    - ["the [one] of Gedeonei.", 9, [10, unrendered], [11, name, "Γεδεωνεί"]]
 
 - verse: 25
   status: draft
@@ -448,8 +448,8 @@
     - ["upon", 15]
     - ["their", 18]
     - ["power", [16, absorbed], 17]
-    - ["Ahiezer", [19, name, "Ἀχιέζερ"]]
-    - ["the [one] of Ammishaddai;", 20, [21, unrendered], [22, name, "Ἀμεισαδαί"]]
+    - ["Achiezer", [19, name, "Ἀχιέζερ"]]
+    - ["the [one] of Ameisadai;", 20, [21, unrendered], [22, name, "Ἀμεισαδαί"]]
 
 - verse: 26
   status: draft
@@ -459,10 +459,10 @@
     - ["the power", 3, 4]
     - ["of tribe", 5]
     - ["of sons", 6]
-    - ["of Asher", 7]
-    - ["Pagiel", [8, name, "Φαγαιήλ"]]
+    - ["of Aser", 7]
+    - ["Phagaiel", [8, name, "Φαγαιήλ"]]
     - ["son", 9]
-    - ["of Ocran;", [10, name, "Ἐχράν"]]
+    - ["of Echran;", [10, name, "Ἐχράν"]]
 
 - verse: 27
   status: draft
@@ -472,10 +472,10 @@
     - ["the power", 3, 4]
     - ["of tribe", 5]
     - ["of sons", 6]
-    - ["of Naphtali", [7, name, "Νεφθαλεί"]]
-    - ["Ahira", [8, name, "Ἀχειρέ"]]
+    - ["of Nephthalei", [7, name, "Νεφθαλεί"]]
+    - ["Acheire", [8, name, "Ἀχειρέ"]]
     - ["son", 9]
-    - ["of Enan.", [10, enan, "Αἰνάν"]]
+    - ["of Ainan.", [10, enan, "Αἰνάν"]]
 
 - verse: 28
   status: draft
@@ -494,14 +494,14 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["said", 2]
-    - ["to Hobab", [4, unrendered], [5, name, "Ὀβάβ"]]
+    - ["to Obab", [4, unrendered], [5, name, "Ὀβάβ"]]
     - ["son", 6]
-    - ["of Reuel", [7, name, "Ῥαγουήλ"]]
-    - ["to the Midianite", 8, [9, name, "Μαδιανείτης"]]
+    - ["of Rhagouel", [7, name, "Ῥαγουήλ"]]
+    - ["to the Madianeites", 8, [9, name, "Μαδιανείτης"]]
     - ["the father-in-law", 10, [11, father-in-law, "γαμβρός"]]
-    - ["of Moses,", 12]
+    - ["of Moyses,", 12]
     - ["We", 14]
     - ["set out", [13, set-out, "ἐξαίρω"]]
     - ["into", 15]
@@ -623,7 +623,7 @@
     - ["the ark's", 6, 7]
     - ["setting out", [4, infinitive], [5, set-out, "ἐξαίρω"]]
     - ["and", 8]
-    - ["Moses", 10]
+    - ["Moyses", 10]
     - ["said,", 9]
     - ["Awake,", [11, awake, "ἐξεγείρω"]]
     - ["Lord,", 12]

@@ -27,8 +27,8 @@
 - lemma: "Ὀβάβ"
   senses:
     - sense: name
-      gloss: ["Hobab"]
-      why: "(LXX, supplied.) Son of Reuel the Midianite, Moses' kinsman by marriage, asked to go with Israel from Sinai (Numbers 10:29). Swete's Ὀβάβ; the Hebrew Hobab; traditional English Hobab."
+      gloss: ["Obab"]
+      why: "Greek Ὀβάβ (Numbers 10:29), transliterated by the #182 scheme: Obab."
 
 - lemma: "ὀβελίσκος"
   senses:
@@ -58,8 +58,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Athaliah"]
-      why: "(LXX, supplied.) A Benjaminite, son of Jeroham (1 Chronicles 8:26). Greek Ὀγοθολιά, indeclinable, the name the Greek spells Γοθολία for the queen (4 Kingdoms 11), with a vowel before it: the same name as the Hebrew, traditional English Athaliah."
+      gloss: ["Ogotholia"]
+      why: "Greek Ὀγοθολιά (1 Chronicles 8:26), transliterated by the #182 scheme: Ogotholia."
 - lemma: "ὅδε"
   senses:
     - sense: this
@@ -93,28 +93,30 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Hodaviah"]
-      why: "(LXX, supplied.) Elioenai's son (1 Chronicles 3:24). Greek Ὁδολιά, indeclinable, the Hebrew Hodaviah with λ for the middle letter: read as the same name, traditional English Hodaviah. For the owner."
+      gloss: ["Hodolia"]
+      why: "Greek Ὁδολιά (1 Chronicles 3:24), transliterated by the #182 scheme: Hodolia."
 
 - lemma: "Ὀδολλάμ"
   senses:
     - sense: name
-      gloss: ["Adullam"]
-      why: "(LXX, supplied.) A Canaanite city whose king Δαβείν joined Adonizedek, and which Joshua took after Lachish (Joshua 10:3, 5, 23, 34-37). Indeclinable. The Hebrew has Eglon here; the Greek gives a different name, Adullam (as Ὀδολλαμίτης, Genesis 38:1), so the English follows the Greek. For the owner."
+      gloss: ["Odollam"]
+      why: "Greek Ὀδολλάμ (Joshua 10:3), transliterated by the #182 scheme: Odollam."
 
 - lemma: "Ὀδολλαμίτης"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Adullamite", "Adullamites"]
-      why: "(LXX, supplied.) A man of Adullam, said of Judah's friend Hirah (Genesis 38:1, 12, 20); Swete prints Ὀδολλαμίτην and Ὀδολλαμείτης. Traditional English Adullamite."
+      plural: "Odollamitai"
+      gloss: ["Odollamites", "Odollamitai"]
+      why: "Greek Ὀδολλαμίτης (Genesis 38:1), transliterated by the #182 scheme: Odollamites, plural Odollamitai, the Greek plural."
 
 - lemma: "Ὄδομ"
   senses:
     - sense: name
       person: true
       gloss: ["Odom"]
-      why: "(LXX, supplied.) First of the priests' helpers in the cities under Hezekiah, διὰ χειρὸς Ὄδομ (2 Chronicles 31:15), standing where the Hebrew has Eden. The Greek gives a different name, so the English follows the Greek, transliterated: Odom. Indeclinable. For the owner."
+      why: "Greek Ὄδομ (2 Chronicles 31:15), transliterated by the #182 scheme: Odom."
 
 - lemma: "ὁδοποιέω"
   senses:
@@ -125,8 +127,8 @@
 - lemma: "Ὁδορρά"
   senses:
     - sense: name
-      gloss: ["Hadoram"]
-      why: "(LXX, supplied.) A son of Joktan (Genesis 10:27), Greek Ὁδορρά; traditional English Hadoram."
+      gloss: ["Hodorra"]
+      why: "Greek Ὁδορρά (Genesis 10:27), transliterated by the #182 scheme: Hodorra."
 
 - lemma: "ὁδός"
   senses:
@@ -138,15 +140,15 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Hodaviah"]
-      why: "(LXX, supplied.) Over the division of the sixth month, Ὀδουίας ὁ τοῦ Ἐκκής (1 Chronicles 27:9), where the Hebrew has Ira son of Ikkesh (2 Kingdoms 23:26 Εἴρας). The Greek gives the name Hodaviah, so the English follows the Greek: Hodaviah. Declined (-ας). For the owner."
+      gloss: ["Odouias"]
+      why: "Greek Ὀδουίας (1 Chronicles 27:9), transliterated by the #182 scheme: Odouias."
 
 - lemma: "Ὁδυιά"
   senses:
     - sense: name
       person: true
-      gloss: ["Hodaviah"]
-      why: "(LXX, supplied.) A Benjaminite ancestor of Sallu (1 Chronicles 9:7). Greek Ὁδυιά, indeclinable, a spelling of the same name as the Hebrew; traditional English Hodaviah."
+      gloss: ["Hodyia"]
+      why: "Greek Ὁδυιά (1 Chronicles 9:7), transliterated by the #182 scheme: Hodyia."
 - lemma: "ὀδυνάω"
   senses:
     - sense: anguish
@@ -190,127 +192,129 @@
     - sense: name
       person: true
       gloss: ["Oebocha"]
-      why: "(LXX, supplied.) The man who struck Saph of the offspring of Rapha (2 Kingdoms 21:18 ἐπάταξεν Ὀεβοχὰ ὁ Ἁστατωθεί). Greek Ὀεβοχά, indeclinable. For the owner: the Hebrew has Sibbecai; the Greek name is too far from it to read as the same spelling, so the English transcribes the Greek: Oebocha."
+      why: "Greek Ὀεβοχά (2 Kingdoms 21:18), transliterated by the #182 scheme: Oebocha."
 
 - lemma: "Ὀζά"
   senses:
     - sense: name
-      gloss: ["Azzan"]
-      why: "(LXX, supplied.) Father of Paltiel, leader of Issachar for the dividing of the land (Numbers 34:26). Greek Ὀζά, the Hebrew Azzan as the Greek heard it; traditional English Azzan. Indeclinable. For the owner: whether it is a different name (Uzza)."
+      gloss: ["Oza"]
+      why: "Greek Ὀζά (Numbers 34:26), transliterated by the #182 scheme: Oza."
     - sense: uzzah
       person: true
-      gloss: ["Uzzah"]
-      why: "(LXX, supplied.) Uzzah son of Amminadab, who drove the cart and was struck down for touching the ark (2 Kingdoms 6:3-8, Διακοπὴ Ὀζά). The same Greek spelling as Azzan of Numbers 34:26; this man is traditionally Uzzah in English. Chosen by word override."
+      gloss: ["Oza"]
+      why: "Greek Ὀζά (2 Kingdoms 6:3), transliterated by the #182 scheme: Oza."
 
 - lemma: "Ὀζάμ"
   senses:
     - sense: name
       person: true
       gloss: ["Ozam"]
-      why: "(LXX, supplied.) Jonathan's son, of Jerahmeel's line (1 Chronicles 2:33 καὶ Ὀζάμ), where the Hebrew has Zaza. The Greek gives a different name, so it is transliterated, Ozam. Indeclinable. For the owner."
+      why: "Greek Ὀζάμ (1 Chronicles 2:33), transliterated by the #182 scheme: Ozam."
 
 - lemma: "Ὁζάν"
   senses:
     - sense: name
-      gloss: ["Ozan"]
-      why: "(LXX, supplied.) Ὁζὰν ὁ ἐκ Βαιθήλ (Joshua 6:26), the man who rebuilt Jericho and laid its foundation in his firstborn Abiram, in a sentence the Greek of Joshua adds; the Hebrew names him only in 1 Kings 16:34, as Hiel the Bethelite. Ὁζάν is a clearly different name from Hiel, so the English follows the Greek. Indeclinable. For the owner: Hiel in translations from the Hebrew."
+      gloss: ["Hozan"]
+      why: "Greek Ὁζάν (Joshua 6:26), transliterated by the #182 scheme: Hozan."
 
 - lemma: "Ὀζάν"
   senses:
     - sense: name
       person: true
-      gloss: ["Uzzen"]
-      why: "(LXX, supplied.) υἱοὶ Ὀζάν· Σεηρά (1 Chronicles 7:24), the Hebrew Uzzen(-sheerah). Greek Ὀζάν, indeclinable; the same name, traditional English Uzzen. The Hebrew names a town, Uzzen-sheerah, built by Sheerah; the Greek makes Ozan a man and Seera his son. Not Ὁζάν (Joshua 6:26)."
+      gloss: ["Ozan"]
+      why: "Greek Ὀζάν (1 Chronicles 7:24), transliterated by the #182 scheme: Ozan."
 
 - lemma: "Ὄζαρ"
   senses:
     - sense: name
       person: true
-      gloss: ["Ezer"]
-      why: "(LXX, supplied.) A son of Ephraim killed by the men of Gath (1 Chronicles 7:21), the Hebrew Ezer. Greek Ὄζαρ, indeclinable; the same name, traditional English Ezer."
+      gloss: ["Ozar"]
+      why: "Greek Ὄζαρ (1 Chronicles 7:21), transliterated by the #182 scheme: Ozar."
 
 - lemma: "Ὀζεί"
   senses:
     - sense: name
       person: true
-      gloss: ["Uzzi"]
-      why: "(LXX, supplied.) Uzzi the priest, son of Bukki (1 Chronicles 6:5-6, 51), and sons of Issachar (7:2), Benjamin (7:7) and others (9:8), the Hebrew Uzzi; not ὄζω (the table's guess). Greek Ὀζεί, indeclinable; traditional English Uzzi."
+      gloss: ["Ozei"]
+      why: "Greek Ὀζεί (1 Chronicles 6:5), transliterated by the #182 scheme: Ozei."
 
 - lemma: "Ὁζειά"
   senses:
     - sense: name
       person: true
-      gloss: ["Hazaiah"]
-      why: "(LXX, supplied.) A man of Judah's line (2 Esdras 21:5), the Hebrew Hazaiah. Greek Ὁζειά, indeclinable, the same consonants; read as the same name, traditional English Hazaiah (not Uzziah, Ὀζίας). For the owner."
+      gloss: ["Hozeia"]
+      why: "Greek Ὁζειά (2 Esdras 21:5), transliterated by the #182 scheme: Hozeia."
 
 - lemma: "Ὀζείβ"
   senses:
     - sense: name
-      gloss: ["Ziph"]
-      why: "(LXX, supplied.) A town of the hill country (Joshua 15:55), the Hebrew Ziph (Ζείφ). Greek Ὀζείβ, indeclinable; traditional English Ziph."
+      gloss: ["Ozeib"]
+      why: "Greek Ὀζείβ (Joshua 15:55), transliterated by the #182 scheme: Ozeib."
 
 - lemma: "Ὀζειήλ"
   senses:
     - sense: name
-      gloss: ["Uzziel"]
-      why: "(LXX, supplied.) A son of Kohath (Exodus 6:18, 22), Greek Ὀζειήλ; traditional English Uzziel."
+      gloss: ["Ozeiel"]
+      why: "Greek Ὀζειήλ (Exodus 6:18), transliterated by the #182 scheme: Ozeiel."
 
 - lemma: "Ὀζειηλείς"
   senses:
     - sense: name
+      gentilic: true
       person: true
-      gloss: ["Uzzielite", "Uzzielites"]
-      why: "(LXX, supplied.) The clan descended from Uzziel (Ὀζειήλ), son of Kohath: δῆμος ὁ Ὀζειηλείς (Numbers 3:27). Traditional English Uzzielites."
+      plural: "Ozeieleis"
+      gloss: ["Ozeieleis"]
+      why: "Greek Ὀζειηλείς (Numbers 3:27), transliterated by the #182 scheme: Ozeieleis, the same in the plural."
 
 - lemma: "Ὀζειού"
   senses:
     - sense: name
       person: true
-      gloss: ["Uzziah"]
-      why: "(LXX, supplied.) Father of Hoshea, over Ephraim (1 Chronicles 27:20, the Hebrew Azaziah), and father of Jonathan, over the treasuries (27:25, the Hebrew Uzziah). Greek Ὀζειού, indeclinable, gives Uzziah (-ειού for -iah) in both places, so the English follows the Greek: Uzziah. For the owner."
+      gloss: ["Ozeiou"]
+      why: "Greek Ὀζειού (1 Chronicles 27:20), transliterated by the #182 scheme: Ozeiou."
 
 - lemma: "Ὀζίας"
   senses:
     - sense: name
       person: true
-      gloss: ["Uzziah"]
-      why: "(LXX form supplied.) Uzziah, Jotham's father, ὅσα ἐποίησεν Ὀζείας ὁ πατὴρ αὐτοῦ (4 Kingdoms 15:34), elsewhere called Azariah (Ἀζαρίας, 15:1-7). Swete spells Ὀζείας; the concordance keeps the New Testament lemma Ὀζίας (Matthew 1:8-9). Traditional English Uzziah."
+      gloss: ["Ozias"]
+      why: "Greek Ὀζίας (4 Kingdoms 15:34), transliterated by the #182 scheme: Ozias. Swete also prints Ὀζείας, a spelling of the same form (ει and ι), kept under this lemma."
     - sense: uzzia
       person: true
-      gloss: ["Uzzia"]
-      why: "(LXX sense.) One of David's mighty men, Ὀζειὰ ὁ Ἀσταρωθεί (1 Chronicles 11:44), the Hebrew Uzzia the Ashterathite: not King Uzziah; traditional English Uzzia. Chosen by word override."
+      gloss: ["Ozias"]
+      why: "Greek Ὀζίας (1 Chronicles 11:44), transliterated by the #182 scheme: Ozias. Swete also prints Ὀζείας, a spelling of the same form (ει and ι), kept under this lemma."
     - sense: jaaziah
       person: true
-      gloss: ["Jaaziah"]
-      why: "(LXX sense.) A Levite of Merari's line, υἱοὶ Ὀζειά (1 Chronicles 24:26-27), the Hebrew Jaaziah: not King Uzziah; traditional English Jaaziah. Chosen by word override. For the owner."
+      gloss: ["Ozias"]
+      why: "Greek Ὀζίας (1 Chronicles 24:26), transliterated by the #182 scheme: Ozias. Swete also prints Ὀζείας, a spelling of the same form (ει and ι), kept under this lemma."
 
 - lemma: "Ὀζόμ"
   senses:
     - sense: name
       person: true
-      gloss: ["Onam"]
-      why: "(LXX, supplied.) Atarah's son, of Jerahmeel's line (1 Chronicles 2:26, 28). Greek Ὀζόμ, indeclinable, the Hebrew Onam with ζ for ν: read as the same name, traditional English Onam. For the owner: the Hebrew name Ozem (2:25) is close to the Greek; a transliteration, Ozom, could be argued."
+      gloss: ["Ozom"]
+      why: "Greek Ὀζόμ (1 Chronicles 2:26), transliterated by the #182 scheme: Ozom."
 
 - lemma: "Ὀζονίας"
   senses:
     - sense: name
       person: true
       gloss: ["Ozonias"]
-      why: "(LXX, supplied.) One of the captains who came to Gedaliah (4 Kingdoms 25:23), where the Hebrew has Jaazaniah; the Greek gives another name, so the English follows the Greek: Ozonias. Declined. For the owner."
+      why: "Greek Ὀζονίας (4 Kingdoms 25:23), transliterated by the #182 scheme: Ozonias."
 
 - lemma: "Ὀζούζ"
   senses:
     - sense: name
       person: true
-      gloss: ["Azaz"]
-      why: "(LXX, supplied.) υἱὸς Ὀζοὺζ (1 Chronicles 5:8), the Hebrew Azaz. Greek Ὀζούζ has its consonants; traditional English Azaz. Indeclinable."
+      gloss: ["Ozouz"]
+      why: "Greek Ὀζούζ (1 Chronicles 5:8), transliterated by the #182 scheme: Ozouz."
 
 - lemma: "Ὀζρειήλ"
   senses:
     - sense: name
       person: true
-      gloss: ["Azarel"]
-      why: "(LXX, supplied.) A Korahite who came to David at Ziklag (1 Chronicles 12:6), the Hebrew Azarel. Greek Ὀζρειήλ, indeclinable, the same name: traditional English Azarel."
+      gloss: ["Ozreiel"]
+      why: "Greek Ὀζρειήλ (1 Chronicles 12:6), transliterated by the #182 scheme: Ozreiel."
 
 - lemma: "ὄζω"
   senses:
@@ -330,13 +334,13 @@
   senses:
     - sense: name
       gloss: ["Othargaei"]
-      why: "(LXX, supplied.) A town of Gad in the valley, καὶ Ὀθαργαεί (Joshua 13:27), between Ἐναδώμ and Βαινθαναβρά (Beth-nimrah), where the Hebrew has Beth-haram and Beth-nimrah only. Greek Ὀθαργαεί, indeclinable, is no traditional English name, so it is transliterated, Othargaei. For the owner."
+      why: "Greek Ὀθαργαεί (Joshua 13:27), transliterated by the #182 scheme: Othargaei."
 
 - lemma: "Ὀθόμ"
   senses:
     - sense: name
-      gloss: ["Etham"]
-      why: "(LXX, supplied.) Israel's camp at the edge of the wilderness (Exodus 13:20, ἐστρατοπέδευσαν ἐν Ὀθόμ), indeclinable. The Greek spelling differs a little from the Hebrew Etham; the place is the same, so the traditional English Etham."
+      gloss: ["Othom"]
+      why: "Greek Ὀθόμ (Exodus 13:20), transliterated by the #182 scheme: Othom."
 
 - lemma: "οἰακίζω"
   senses:
@@ -682,8 +686,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Huldah"]
-      why: "(LXX, supplied.) Huldah the prophetess (4 Kingdoms 22:14), accusative Ὅλδαν; traditional English Huldah."
+      gloss: ["Holda"]
+      why: "Greek Ὅλδα (4 Kingdoms 22:14), transliterated by the #182 scheme: Holda."
 
 - lemma: "ὀλεθρεύω"
   senses:
@@ -717,8 +721,8 @@
 - lemma: "Ὀλιβεμά"
   senses:
     - sense: name
-      gloss: ["Oholibamah"]
-      why: "(LXX, supplied.) Esau's wife, daughter of Anah (Genesis 36:2, 5, 14, 18, 25), and a chief of Esau (36:41); Swete prints Ὀλιβεμά, Ἐλιβέμας and Ἐλιβεμᾶς. Traditional English Oholibamah."
+      gloss: ["Olibema"]
+      why: "Greek Ὀλιβεμά (Genesis 36:2), transliterated by the #182 scheme: Olibema."
 
 - lemma: "ὀλιγόβιος"
   senses:
@@ -937,8 +941,8 @@
 - lemma: "Ὁμαχαθεί"
   senses:
     - sense: name
-      gloss: ["Maachathi"]
-      why: "(LXX, supplied.) Deuteronomy 3:14 ἕως τῶν ὁρίων Γαρτασεὶ καὶ Ὁμαχαθεί, the Hebrew ha-Maachathi, \"the Maacathite\", with the Hebrew article taken into the Greek name. Indeclinable; traditional English Maachathi (as \"Geshuri and Maachathi\" for Γαρτασεί καὶ Ὁμαχαθεί)."
+      gloss: ["Homachathei"]
+      why: "Greek Ὁμαχαθεί (Deuteronomy 3:14), transliterated by the #182 scheme: Homachathei."
 
 - lemma: "ὄμβρημα"
   senses:
@@ -955,8 +959,9 @@
 - lemma: "Ὁμεί"
   senses:
     - sense: name
-      gloss: ["Homite"]
-      why: "(LXX, supplied.) The clan name of Samaba (1 Chronicles 11:33 ὁ Ὁμεί), where the Hebrew has the Shaalbonite. The Greek gives a different name, so the English follows the Greek: Homite. Indeclinable. For the owner."
+      gentilic: true
+      gloss: ["Homei"]
+      why: "Greek Ὁμεί (1 Chronicles 11:33), transliterated by the #182 scheme: Homei."
 - lemma: "ὁμείρομαι"
   senses:
     - sense: hanker-for
@@ -1001,16 +1006,16 @@
 - lemma: "Ὁμμόθ"
   senses:
     - sense: name
-      gloss: ["Ommoth"]
-      why: "(LXX, supplied.) Cozbi's father Zur was ἄρχοντος ἔθνους Ὁμμόθ (Numbers 25:15), where the Hebrew has \"head of the peoples\" (ummot); the Greek gives it as a name, so it is kept as a name in its Greek form, Ommoth. Indeclinable."
+      gloss: ["Hommoth"]
+      why: "Greek Ὁμμόθ (Numbers 25:15), transliterated by the #182 scheme: Hommoth."
 
 - lemma: "Ὀμμείν"
   senses:
     - sense: name
       person: true
-      plural: "Emim"
-      gloss: ["Emim"]
-      why: "(LXX, supplied.) The Emim, the earlier giant people of Moab (Deuteronomy 2:10-11 οἱ Ὀμμεὶν πρότεροι ἐνεκάθηντο ἐπ’ αὐτῆς). The Greek spelling differs a little from the Hebrew; traditional English Emim. Indeclinable; tagged plural from its article."
+      plural: "Ommein"
+      gloss: ["Ommein"]
+      why: "Greek Ὀμμείν (Deuteronomy 2:10), transliterated by the #182 scheme: Ommein, the same in the plural."
 
 - lemma: "ὀμνύω"
   senses:
@@ -1132,8 +1137,8 @@
 - lemma: "Ὀμουσεί"
   senses:
     - sense: name
-      gloss: ["Mushi"]
-      why: "(LXX, supplied.) A son of Merari (Exodus 6:19), Greek Ὀμουσεί; traditional English Mushi."
+      gloss: ["Omousei"]
+      why: "Greek Ὀμουσεί (Exodus 6:19), transliterated by the #182 scheme: Omousei."
 
 - lemma: "ὀμφακίζω"
   senses:
@@ -1201,8 +1206,8 @@
 - lemma: "Ὁνόμ"
   senses:
     - sense: name
-      gloss: ["Hinnom"]
-      why: "(LXX, supplied.) εἰς φάραγγα Ὁνόμ (Joshua 15:8), the valley of (the son of) Hinnom south of Jerusalem. Greek Ὁνόμ, indeclinable; traditional English Hinnom."
+      gloss: ["Honom"]
+      why: "Greek Ὁνόμ (Joshua 15:8), transliterated by the #182 scheme: Honom."
 
 - lemma: "ὄνομα"
   senses:
@@ -1318,15 +1323,15 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Oholah"]
-      why: "(LXX, supplied.) The elder of the two sisters of Ezekiel 23, Samaria: Ὄολλα ἡ πρεσβυτέρα ... Σαμάρεια ἦν Ὄολλα (Ezekiel 23:4), ἡ Ὄολα (23:5), τὴν Ὄολαν (23:36), πρὸς Ὄολαν (23:44); the Hebrew Oholah. Declined as a first-declension feminine; Swete prints the nominative with λλ at 23:4 and with one λ at 23:5, one name. Traditional English Oholah."
+      gloss: ["Oola"]
+      why: "Greek Ὄολα (Ezekiel 23:4), transliterated by the #182 scheme: Oola."
 
 - lemma: "Ὀόλιβα"
   senses:
     - sense: name
       person: true
-      gloss: ["Oholibah"]
-      why: "(LXX, supplied.) The younger of the two sisters of Ezekiel 23, Jerusalem: Ὀόλιβα ἡ ἀδελφὴ αὐτῆς ... Ἰερουσαλὴμ ἦν Ὀόλιβα (Ezekiel 23:4), the vocative Ὀόλιβα (23:22), τὴν Ὄλιβαν (23:36), πρὸς Ὀόλιβαν (23:44); the Hebrew Oholibah. Declined; Swete's Ὄλιβαν at 23:36 is the same name. Traditional English Oholibah, kept apart from Ὀλιβεμά \"Oholibamah\"."
+      gloss: ["Ooliba"]
+      why: "Greek Ὀόλιβα (Ezekiel 23:4), transliterated by the #182 scheme: Ooliba."
 
 - lemma: "ὀπή"
   senses:
@@ -1368,8 +1373,8 @@
 - lemma: "Ὄπλα"
   senses:
     - sense: name
-      gloss: ["Ophel"]
-      why: "(LXX, supplied.) The hill of Jerusalem south of the temple, where Jotham built: καὶ ἐν τείχει αὐτοῦ Ὄπλα ᾠκοδόμησεν πολλά (2 Chronicles 27:3), and Manasseh's wall ἐκύκλωσεν τὸ Ὄπλα (33:14); the Hebrew has Ophel. Swete capitalizes it as a name, not ὅπλα \"weapons\"; taken as the Greek spelling of Ophel, traditional English Ophel. Indeclinable. For the owner: the Greek could also be read as \"weapons\" (27:3 ὅπλα ... πολλά)."
+      gloss: ["Opla"]
+      why: "Greek Ὄπλα (2 Chronicles 27:3), transliterated by the #182 scheme: Opla."
 
 - lemma: "ὁπλίτης"
   senses:
@@ -1554,12 +1559,12 @@
 - lemma: "Ὀρέχ"
   senses:
     - sense: name
-      gloss: ["Erech"]
-      why: "(LXX, supplied.) A city of Nimrod's kingdom (Genesis 10:10), Greek Ὀρέχ; traditional English Erech."
+      gloss: ["Orech"]
+      why: "Greek Ὀρέχ (Genesis 10:10), transliterated by the #182 scheme: Orech."
     - sense: arah
       person: true
-      gloss: ["Arah"]
-      why: "(LXX sense.) A son of Ulla, of Asher, υἱοὶ Ὠλά· Ὀρέχ (1 Chronicles 7:39), the Hebrew Arah: the same Greek spelling as the city Erech, a different man and Hebrew name; recognizably Arah, so traditional English Arah. Chosen by form row."
+      gloss: ["Orech"]
+      why: "Greek Ὀρέχ (1 Chronicles 7:39), transliterated by the #182 scheme: Orech."
 
 - lemma: "ὀρεινός"
   senses:
@@ -1571,7 +1576,7 @@
   senses:
     - sense: name
       gloss: ["Ore"]
-      why: "(LXX, supplied.) καὶ Ὀρὴ Μήδων (4 Kingdoms 17:6; 18:11), where the Hebrew has \"cities of the Medes\". Swete prints a capital and the accent on the last syllable, a name, not ὄρη \"mountains\"; it is transliterated, Ore. Indeclinable. For the owner: the English word ore may mislead."
+      why: "Greek Ὀρή (4 Kingdoms 17:6), transliterated by the #182 scheme: Ore."
 
 - lemma: "ὄρθιος"
   senses:
@@ -1683,8 +1688,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Uriel"]
-      why: "(LXX, supplied.) A Kohathite (1 Chronicles 6:24), the Hebrew Uriel. Greek Ὀριήλ, indeclinable; traditional English Uriel."
+      gloss: ["Oriel"]
+      why: "Greek Ὀριήλ (1 Chronicles 6:24), transliterated by the #182 scheme: Oriel."
 
 - lemma: "ὁρισμός"
   senses:
@@ -1746,22 +1751,22 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Ornan"]
-      why: "(LXX, supplied.) The Jebusite whose threshing floor David bought: τῷ ἅλῳ Ὀρνὰ τοῦ Ἰεβουσαίου (2 Kingdoms 24:16-24). The Hebrew of Samuel has Araunah; the Greek gives the form that traditional English writes Ornan (1 Chronicles 21), so the English follows the Greek: Ornan. Indeclinable. For the owner."
+      gloss: ["Orna"]
+      why: "Greek Ὀρνά (2 Kingdoms 24:16), transliterated by the #182 scheme: Orna."
 
 - lemma: "Ὀρνειά"
   senses:
     - sense: name
       person: true
-      gloss: ["Ornia"]
-      why: "(LXX, supplied.) Solomon's officer, son of Nathan, over the appointed ones (3 Kingdoms 4:5; 2:46h, spelled Ὀρνειού), where the Hebrew has Azariah son of Nathan. The Greek gives a different name, so it is transliterated with ει as i, Ornia. Indeclinable. For the owner."
+      gloss: ["Orneia"]
+      why: "Greek Ὀρνειά (3 Kingdoms 2:46h), transliterated by the #182 scheme: Orneia."
 
 - lemma: "Ὀρνείλ"
   senses:
     - sense: name
       person: true
       gloss: ["Orneil"]
-      why: "(LXX, supplied.) David's fourth son born in Hebron, son of Haggith (2 Kingdoms 3:4 ὁ τέταρτος Ὀρνεὶλ υἱὸς Φεγγείθ). Greek Ὀρνείλ, indeclinable. For the owner: the Hebrew names this son Adonijah, a different name, so the English follows the Greek in a plain transliteration (as for Μαθουσαλά)."
+      why: "Greek Ὀρνείλ (2 Kingdoms 3:4), transliterated by the #182 scheme: Orneil."
 
 - lemma: "ὄρνεον"
   senses:
@@ -1828,8 +1833,8 @@
 - lemma: "Ὀρφά"
   senses:
     - sense: name
-      gloss: ["Orpah"]
-      why: "(LXX, supplied.) Naomi's Moabite daughter-in-law, Chilion's wife, who went back to her people (Ruth 1:4, 14), Greek Ὀρφά, indeclinable; traditional English Orpah."
+      gloss: ["Orpha"]
+      why: "Greek Ὀρφά (Ruth 1:4), transliterated by the #182 scheme: Orpha."
 
 - lemma: "ὀρφανεία"
   senses:
@@ -1869,7 +1874,7 @@
     - sense: name
       person: true
       gloss: ["Osa"]
-      why: "(LXX, supplied.) One of five more sons of Zerubbabel's line (1 Chronicles 3:20 καὶ Ὀσά), where the Hebrew has Ohel. The Greek gives a different name, so it is transliterated, Osa (as Ὠσά, another man). Indeclinable; not ὅσος. For the owner."
+      why: "Greek Ὀσά (1 Chronicles 3:20), transliterated by the #182 scheme: Osa."
 
 - lemma: "ὅσιος"
   senses:
@@ -1924,8 +1929,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Asa"]
-      why: "(LXX, supplied.) A Levite, father of Berechiah (1 Chronicles 9:16 υἱὸς Ὀσσά). Greek Ὀσσά, indeclinable, a spelling of the Hebrew Asa (the king is Ἀσά); traditional English Asa. For the owner."
+      gloss: ["Ossa"]
+      why: "Greek Ὀσσά (1 Chronicles 9:16), transliterated by the #182 scheme: Ossa."
 - lemma: "ὀστέον"
   senses:
     - sense: bone
@@ -2031,27 +2036,27 @@
 - lemma: "Οὐαύ"
   senses:
     - sense: name
-      gloss: ["Vav"]
-      why: "(LXX, supplied.) The Hebrew letter vav (waw), an acrostic letter heading in Lamentations (1:6; 2:6; 3:15; 4:6). Indeclinable; the traditional English letter name."
+      gloss: ["Ouau"]
+      why: "Greek Οὐαύ (Lamentations 1:6), transliterated by the #182 scheme: Ouau."
 
 - lemma: "Οὐαφρή"
   senses:
     - sense: name
       person: true
-      gloss: ["Hophra"]
-      why: "(LXX, supplied.) τὸν Οὐαφρὴ βασιλέα Αἰγύπτου (Jeremiah 44:30), the Hebrew Pharaoh Hophra; Greek Οὐαφρή, indeclinable, recognizably the same name: traditional English Hophra."
+      gloss: ["Ouaphre"]
+      why: "Greek Οὐαφρή (Jeremiah 44:30), transliterated by the #182 scheme: Ouaphre."
 
 - lemma: "Οὐβάλ"
   senses:
     - sense: name
-      gloss: ["Ubal"]
-      why: "(LXX, supplied.) Theodotion's name for the river by Susa in Daniel's vision: ἤμην ἐπὶ τοῦ Οὐβάλ (Daniel 8:2, 3, 6, 16 Theodotion). The Hebrew has ʾubal \"watercourse\" of the Ulai in 8:2-6 and Ulai alone in 8:16, where the Old Greek has Οὐλαί. Theodotion keeps the Hebrew common noun in Greek letters as a name, indeclinable, so the English transliterates the Greek (rule 8). For the owner."
+      gloss: ["Oubal"]
+      why: "Greek Οὐβάλ (Daniel 8:2), transliterated by the #182 scheme: Oubal."
 
 - lemma: "Οὐγανά"
   senses:
     - sense: name
-      gloss: ["Ugana"]
-      why: "(LXX, supplied.) ποῦ πόλεως Ἐπφαρουαίμ, Ἁνὰγ Οὐγανά; (Isaiah 37:13), where the Hebrew has Ivvah (4 Kingdoms 19:13 Οὐδού, glossed Udu). The Greek gives another name, so the English follows the Greek: Ugana (ου written u). Indeclinable. For the owner."
+      gloss: ["Ougana"]
+      why: "Greek Οὐγανά (Isaiah 37:13), transliterated by the #182 scheme: Ougana."
 
 - lemma: "οὐδαμοῦ"
   senses:
@@ -2065,8 +2070,8 @@
 - lemma: "Οὐδάν"
   senses:
     - sense: name
-      gloss: ["Udan"]
-      why: "(LXX, supplied.) A place on the census route, εἰς Δὰν Εἰδὰν καὶ Οὐδάν (2 Kingdoms 24:6), where the Hebrew has Dan-jaan and around to Sidon; the Greek gives other names, so the English follows the Greek: Udan. Indeclinable. For the owner."
+      gloss: ["Oudan"]
+      why: "Greek Οὐδάν (2 Kingdoms 24:6), transliterated by the #182 scheme: Oudan."
 
 - lemma: "οὐδέ"
   senses:
@@ -2081,8 +2086,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Udia"]
-      why: "(LXX, supplied.) First of the chiefs of Ephraim who stood against the captors, Οὐδειὰ ὁ τοῦ Ἰωανού (2 Chronicles 28:12), where the Hebrew has Azariah son of Johanan. The Greek gives another name, so the English transliterates it, ει as i: Udia. Indeclinable. For the owner."
+      gloss: ["Oudeia"]
+      why: "Greek Οὐδειά (2 Chronicles 28:12), transliterated by the #182 scheme: Oudeia."
 
 - lemma: "οὐδείς"
   senses:
@@ -2125,42 +2130,42 @@
 - lemma: "Οὐδού"
   senses:
     - sense: name
-      gloss: ["Udu"]
-      why: "(LXX, supplied.) ποῦ Σεφφαρουάιν, Ἁνὲς καὶ Οὐδού; (4 Kingdoms 19:13), where the Hebrew has Ivvah; the Greek gives another name, so the English follows the Greek: Udu (ου written u). Indeclinable. For the owner."
+      gloss: ["Oudou"]
+      why: "Greek Οὐδού (4 Kingdoms 19:13), transliterated by the #182 scheme: Oudou."
 
 - lemma: "Οὐεσβεί"
   senses:
     - sense: name
       person: true
-      gloss: ["Shobi"]
-      why: "(LXX, supplied.) Οὐεσβεὶ υἱὸς Ναὰς ἐκ Ῥαβὰθ υἱῶν Ἀμμών (2 Kingdoms 17:27), the Ammonite who brought provisions to David at Mahanaim, the Hebrew Shobi son of Nahash. Swete's Greek Οὐεσβεί is far from the Hebrew but keeps its σ-β consonants, the same man and name as the Greek heard it; traditional English Shobi. For the owner: the Greek form differs enough that \"Ouesbei\" could be argued."
+      gloss: ["Ouesbei"]
+      why: "Greek Οὐεσβεί (2 Kingdoms 17:27), transliterated by the #182 scheme: Ouesbei."
 
 - lemma: "Οὐήλ"
   senses:
     - sense: name
       person: true
-      gloss: ["Uel"]
-      why: "(LXX, supplied.) Of the sons of Bani (2 Esdras 10:34, Ezra 10:34), the Hebrew Uel. Greek Οὐήλ, indeclinable; the same name, traditional English Uel."
+      gloss: ["Ouel"]
+      why: "Greek Οὐήλ (2 Esdras 10:34), transliterated by the #182 scheme: Ouel."
 
 - lemma: "Οὐθί"
   senses:
     - sense: name
       person: true
-      gloss: ["Uthai"]
-      why: "(LXX, supplied.) Of the sons of Bigvai (2 Esdras 8:14 ἀπὸ υἱῶν Βαγὸ Οὐθί), the Hebrew Uthai. Greek Οὐθί, indeclinable; traditional English Uthai (as Γωθεί, 1 Chronicles 9:4)."
+      gloss: ["Outhi"]
+      why: "Greek Οὐθί (2 Esdras 8:14), transliterated by the #182 scheme: Outhi."
 
 - lemma: "Οὐιεχωά"
   senses:
     - sense: name
       person: true
-      gloss: ["Uiechoa"]
-      why: "(LXX, supplied.) Of the sons of Bani (2 Esdras 10:36, Ezra 10:36), where the Hebrew has Vaniah. The Greek gives a different name, so the English follows the Greek: Uiechoa (ου as u). Indeclinable. For the owner."
+      gloss: ["Ouiechoa"]
+      why: "Greek Οὐιεχωά (2 Esdras 10:36), transliterated by the #182 scheme: Ouiechoa."
 
 - lemma: "Οὐκάν"
   senses:
     - sense: name
-      gloss: ["Akan"]
-      why: "(LXX, supplied.) A son of Ezer, the Horite Σάαρ (Genesis 36:27), Greek Οὐκάν; traditional English Akan. See Ἰωυκάμ."
+      gloss: ["Oukan"]
+      why: "Greek Οὐκάν (Genesis 36:27), transliterated by the #182 scheme: Oukan."
 
 - lemma: "οὐκέτι"
   senses:
@@ -2174,40 +2179,40 @@
 - lemma: "Οὖλ"
   senses:
     - sense: name
-      gloss: ["Hul"]
-      why: "(LXX, supplied.) A son of Aram (Genesis 10:23), Greek Οὖλ; traditional English Hul."
+      gloss: ["Oul"]
+      why: "Greek Οὖλ (Genesis 10:23), transliterated by the #182 scheme: Oul."
 
 - lemma: "Οὐλαί"
   senses:
     - sense: name
-      gloss: ["Ulai"]
-      why: "(LXX, supplied.) The river Ulai by Susa: ἀνὰ μέσον τοῦ Οὐλαί (Daniel 8:16 Old Greek), where Theodotion has Οὐβάλ. Indeclinable; traditional English Ulai."
+      gloss: ["Oulai"]
+      why: "Greek Οὐλαί (Daniel 8:16), transliterated by the #182 scheme: Oulai."
 
 - lemma: "Οὐλαιμαδαχάρ"
   senses:
     - sense: name
       person: true
-      gloss: ["Evil-merodach"]
-      why: "(LXX, supplied.) The king of Babylon who released Jehoiachin (Jeremiah 52:31), the Hebrew Evil-merodach; 4 Kingdoms 25:27 spells him Εὐειαλμαρωδέκ. A garbled but recognizably the same name, so the same traditional English. Indeclinable."
+      gloss: ["Oulaimadachar"]
+      why: "Greek Οὐλαιμαδαχάρ (Jeremiah 52:31), transliterated by the #182 scheme: Oulaimadachar."
 
 - lemma: "Οὐλάμ"
   senses:
     - sense: name
       person: true
-      gloss: ["Ulam"]
-      why: "(LXX, supplied.) Machir's grandson, υἱὸς αὐτοῦ Οὐλάμ (1 Chronicles 7:16), the Hebrew Ulam. Greek Οὐλάμ, indeclinable; the same name, traditional English Ulam."
+      gloss: ["Oulam"]
+      why: "Greek Οὐλάμ (1 Chronicles 7:16), transliterated by the #182 scheme: Oulam."
 
 - lemma: "Οὐλαμάις"
   senses:
     - sense: name
-      gloss: ["Ulamais"]
-      why: "(LXX, supplied.) Judges 18:29, the former name of the city the Danites called Dan. The Hebrew reads \"but Laish\" (ulam Laish); the Greek took the words as one name, as Οὐλαμμαύς at Genesis 28:19. The Greek gives a different name, so the English follows the Greek. For the owner: \"Laish\" if the traditional name is preferred."
+      gloss: ["Oulamais"]
+      why: "Greek Οὐλαμάις (Judges 18:29), transliterated by the #182 scheme: Oulamais."
 
 - lemma: "Οὐλαμμαύς"
   senses:
     - sense: name
-      gloss: ["Ulammaus"]
-      why: "(LXX, supplied.) Genesis 28:19, the former name of the city at Bethel. The Hebrew reads \"Luz\" (ulam Luz, \"but Luz\"); the Greek took the words as one name, Οὐλαμμαύς. The Greek gives a different name, so the English follows the Greek, as Θόβελ is \"Tubal\". For the owner: \"Luz\" if the traditional name is preferred."
+      gloss: ["Oulammaus"]
+      why: "Greek Οὐλαμμαύς (Genesis 28:19), transliterated by the #182 scheme: Oulammaus."
 
 - lemma: "οὐλή"
   senses:
@@ -2237,8 +2242,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Jorah"]
-      why: "(LXX, supplied.) A family of the returning exiles, υἱοὶ Οὐρά (2 Esdras 2:18, Ezra 2:18), the Hebrew Jorah (Nehemiah 7:24 has Hariph). Greek Οὐρά, indeclinable, the Hebrew name without its first letter; taken as recognizably the same, traditional English Jorah. For the owner (else transliterate, Oura). Spelled like the noun οὐρά (tail), so the verse takes it by a (lemma) override, not a form row."
+      gloss: ["Oura"]
+      why: "Greek Οὐρά (2 Esdras 2:18), transliterated by the #182 scheme: Oura."
 
 - lemma: "οὐραγέω"
   senses:
@@ -2257,8 +2262,8 @@
 - lemma: "Οὐραιοερχεί"
   senses:
     - sense: name
-      gloss: ["Uraioerchi"]
-      why: "(LXX, supplied.) Ἁσαραὶ ὁ Καρμήλιος τοῦ Οὐραιοερχεί (2 Kingdoms 23:35), where the Hebrew has Hezrai the Carmelite, Paarai the Arbite: the Greek runs the next man's name and clan into one name, so the English follows the Greek in transliteration: Uraioerchi. Indeclinable. For the owner."
+      gloss: ["Ouraioerchei"]
+      why: "Greek Οὐραιοερχεί (2 Kingdoms 23:35), transliterated by the #182 scheme: Ouraioerchei."
 
 - lemma: "οὐρέω"
   senses:
@@ -2278,21 +2283,21 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Huri"]
-      why: "(LXX, supplied.) υἱοὶ Οὑρεὶ (1 Chronicles 5:14), the Hebrew Huri. Greek Οὑρεί, indeclinable; traditional English Huri."
+      gloss: ["Hourei"]
+      why: "Greek Οὑρεί (1 Chronicles 5:14), transliterated by the #182 scheme: Hourei."
 
 - lemma: "Οὐρεία"
   senses:
     - sense: name
       person: true
-      gloss: ["Uriah"]
-      why: "(LXX, supplied.) Uriah the priest, Meremoth's father: υἱοῦ Οὐρεία τοῦ ἱερέως (2 Esdras 8:33; 13:4, 21, Ezra 8:33; Nehemiah 3:4, 21). Greek Οὐρεία, indeclinable here; the Hebrew Uriah, traditional English Uriah. Kept apart from Οὐρείας \"Uri\" (Bezalel's father, genitive Οὐρείου)."
+      gloss: ["Oureia"]
+      why: "Greek Οὐρεία (2 Esdras 8:33), transliterated by the #182 scheme: Oureia."
 
 - lemma: "Οὔρ"
   senses:
     - sense: name
-      gloss: ["Hur"]
-      why: "(LXX, supplied.) One of the five kings of Midian killed by Israel (Numbers 31:8 καὶ τὸν Οὓρ καὶ τὸν Ῥόβοκ), Hebrew Hur; traditional English Hur. Another man than Moses' helper Ὤρ (Exodus 17:10), whose English is the same because the Hebrew name is. Indeclinable."
+      gloss: ["Our"]
+      why: "Greek Οὔρ (Numbers 31:8), transliterated by the #182 scheme: Our."
 
 - lemma: "οὐράνιος"
   senses:
@@ -2303,20 +2308,20 @@
 - lemma: "Οὐρείας"
   senses:
     - sense: name
-      gloss: ["Uri"]
-      why: "(LXX, supplied.) Bezalel's father, son of Hur (Exodus 31:2; 35:30; 38:22 ὁ τοῦ Οὐρείου). Only the genitive Οὐρείου occurs; the nominative Οὐρείας is assumed. The Greek adds a declinable ending to the Hebrew Uri; it is the same name, so the traditional English Uri (rule 8), not Uriah (Οὐρίας, Matthew 1:6)."
+      gloss: ["Oureias"]
+      why: "Greek Οὐρείας (Exodus 31:2), transliterated by the #182 scheme: Oureias."
     - sense: uriah
       person: true
-      gloss: ["Uriah"]
-      why: "(LXX sense.) Uriah the Hittite, Bathsheba's husband, whom David had killed (2 Kingdoms 11:3-26; 12:9-10, 15; 23:39), the Οὐρίας of Matthew 1:6. Swete spells him Οὐρείας, declined (Οὐρείαν, Οὐρείᾳ, Οὐρείου), as the Uri of Exodus; the Hebrew names differ (Uriah, Uri), so his own sense, traditional English Uriah. The form rows of 2 Kingdoms for the nominative, accusative and dative carry this sense (only the genitive occurs for Uri); the genitive Οὐρείου takes it by word override."
+      gloss: ["Oureias"]
+      why: "Greek Οὐρείας (2 Kingdoms 11:3), transliterated by the #182 scheme: Oureias."
     - sense: iri
       person: true
-      gloss: ["Iri"]
-      why: "(LXX, supplied.) A son of Bela, of Benjamin (1 Chronicles 7:7 Ἀρειμώθ, Οὐρεί), the Hebrew Iri: not Bezalel's father Uri; traditional English Iri. Chosen by word override. For the owner."
+      gloss: ["Oureias"]
+      why: "Greek Οὐρείας (1 Chronicles 7:7), transliterated by the #182 scheme: Oureias."
     - sense: hurai
       person: true
-      gloss: ["Hurai"]
-      why: "(LXX sense.) One of David's mighty men, Οὐρεὶ ἐκ ναχαλεὶ Γάας (1 Chronicles 11:32), the Hebrew Hurai of the brooks of Gaash (2 Kingdoms 23:30 has Hiddai). Not Uri or Uriah; traditional English Hurai. Chosen by word override. For the owner."
+      gloss: ["Oureias"]
+      why: "Greek Οὐρείας (1 Chronicles 11:32), transliterated by the #182 scheme: Oureias."
 
 - lemma: "οὔριος"
   senses:
@@ -2340,8 +2345,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Uzza"]
-      why: "(LXX, supplied.) A family of the Nethinim (2 Esdras 2:49; Ὀζεί at 17:51). Greek Οὐσά, indeclinable, recognizably the Hebrew Uzza; traditional English Uzza."
+      gloss: ["Ousa"]
+      why: "Greek Οὐσά (2 Esdras 2:49), transliterated by the #182 scheme: Ousa."
 
 - lemma: "οὔτε"
   senses:
@@ -2364,8 +2369,8 @@
 - lemma: "Οὐφείρ"
   senses:
     - sense: name
-      gloss: ["Ophir"]
-      why: "(LXX, supplied.) A son of Joktan (Genesis 10:29), Greek Οὐφείρ; traditional English Ophir."
+      gloss: ["Oupheir"]
+      why: "Greek Οὐφείρ (Genesis 10:29), transliterated by the #182 scheme: Oupheir."
 
 - lemma: "οὐχί"
   senses:
@@ -2380,8 +2385,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Hepher"]
-      why: "(LXX, supplied.) One of David's thirty (1 Chronicles 11:36 Ὅφαρ Μοχόρ). Greek Ὅφαρ, indeclinable, the same name as the Hebrew; traditional English Hepher (as Ὅφερ, another man)."
+      gloss: ["Hophar"]
+      why: "Greek Ὅφαρ (1 Chronicles 11:36), transliterated by the #182 scheme: Hophar."
 - lemma: "ὄφελος"
   senses:
     - sense: worth
@@ -2391,14 +2396,15 @@
 - lemma: "Ὅφερ"
   senses:
     - sense: name
-      gloss: ["Hepher"]
-      why: "(LXX, supplied.) Hepher son of Gilead, of Manasseh, father of Zelophehad (Numbers 26:32-33; 27:1); also a place (Joshua 12:17). Greek Ὅφερ, indeclinable; traditional English Hepher."
+      gloss: ["Hopher"]
+      why: "Greek Ὅφερ (Numbers 26:32), transliterated by the #182 scheme: Hopher."
 
 - lemma: "Ὁφερεί"
   senses:
     - sense: name
-      gloss: ["Hepherite"]
-      why: "(LXX, supplied.) The clan of Hepher (Ὅφερ), δῆμος ὁ Ὁφερεί (Numbers 26:32); traditional English Hepherites."
+      gentilic: true
+      gloss: ["Hopherei"]
+      why: "Greek Ὁφερεί (Numbers 26:32), transliterated by the #182 scheme: Hopherei."
 
 - lemma: "ὀφείλημα"
   senses:
@@ -2416,8 +2422,8 @@
 - lemma: "Ὀφέκ"
   senses:
     - sense: name
-      gloss: ["Aphek"]
-      why: "(LXX, supplied.) βασιλέα Ὀφὲκ τῆς Ἀρώκ (Joshua 12:18), Aphek; Greek Ὀφέκ, indeclinable, spelled Ἀφέκ at 1 Kingdoms 4:1; traditional English Aphek."
+      gloss: ["Ophek"]
+      why: "Greek Ὀφέκ (Joshua 12:18), transliterated by the #182 scheme: Ophek."
 
 - lemma: "ὄφελον"
   senses:
@@ -2441,8 +2447,8 @@
 - lemma: "Ὀφιμίν"
   senses:
     - sense: name
-      gloss: ["Huppim"]
-      why: "(LXX, supplied.) A son of Benjamin's line (Genesis 46:21), Greek Ὀφιμίν, standing where the Hebrew has Huppim; traditional English Huppim."
+      gloss: ["Ophimin"]
+      why: "Greek Ὀφιμίν (Genesis 46:21), transliterated by the #182 scheme: Ophimin."
 
 - lemma: "ὀφιομάχης"
   senses:
@@ -2460,8 +2466,8 @@
 - lemma: "Ὁφνεί"
   senses:
     - sense: name
-      gloss: ["Hophni"]
-      why: "(LXX, supplied.) Eli's elder son, priest at Shiloh with Phinehas (1 Kingdoms 1:3; 4:4, 11, 17), Greek Ὁφνεί for the Hebrew Hophni, indeclinable: the same name in Swete's spelling, so traditional English Hophni."
+      gloss: ["Hophnei"]
+      why: "Greek Ὁφνεί (1 Kingdoms 1:3), transliterated by the #182 scheme: Hophnei."
 
 - lemma: "ὀφρύς"
   senses:
@@ -2485,8 +2491,8 @@
 - lemma: "Ὀχοζάθ"
   senses:
     - sense: name
-      gloss: ["Ahuzzath"]
-      why: "(LXX, supplied.) Abimelech's νυμφαγωγός (Genesis 21:22, 32; 26:26). The Hebrew text names Ahuzzath only at 26:26; the Greek has him here as well. Ὀχοζάθ is the same name, so the traditional English Ahuzzath."
+      gloss: ["Ochozath"]
+      why: "Greek Ὀχοζάθ (Genesis 21:22), transliterated by the #182 scheme: Ochozath."
 
 - lemma: "ὄχλος"
   senses:
@@ -2498,8 +2504,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Ahaziah"]
-      why: "(LXX, supplied.) Ahaziah son of Ahab, king of Israel after him: ἐβασίλευσεν Ὀχοζείας υἱὸς αὐτοῦ ἀντ’ αὐτοῦ (3 Kingdoms 22:40). Greek Ὀχοζείας (Swete's spelling) for the Hebrew Ahaziah, the same name: traditional English Ahaziah."
+      gloss: ["Ochozeias"]
+      why: "Greek Ὀχοζείας (3 Kingdoms 22:40), transliterated by the #182 scheme: Ochozeias."
 - lemma: "ὀχυρός"
   senses:
     - sense: fortified
@@ -2522,8 +2528,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Huppah"]
-      why: "(LXX, supplied.) The priest who drew the thirteenth lot (1 Chronicles 24:13). Greek Ὁχχοφφά, indeclinable, the Hebrew Huppah with χ for the guttural; read as the same name, traditional English Huppah. For the owner: the Greek adds a syllable."
+      gloss: ["Hochchophpha"]
+      why: "Greek Ὁχχοφφά (1 Chronicles 24:13), transliterated by the #182 scheme: Hochchophpha."
 
 - lemma: "ὀψέ"
   senses:
@@ -2535,8 +2541,8 @@
   senses:
     - sense: name
       person: true
-      gloss: ["Hephzibah"]
-      why: "(LXX, supplied.) Manasseh's mother (4 Kingdoms 21:1), the Hebrew Hephzibah; the Greek spelling is recognizably the same name, traditional English Hephzibah. Indeclinable. For the owner."
+      gloss: ["Hopseiba"]
+      why: "Greek Ὁψειβά (4 Kingdoms 21:1), transliterated by the #182 scheme: Hopseiba."
 
 - lemma: "ὄψιμος"
   senses:

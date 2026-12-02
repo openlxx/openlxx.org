@@ -11,7 +11,7 @@
     - ["the people", 3, 4]
     - ["having seen", 2]
     - ["that", 5]
-    - ["Moses", 7]
+    - ["Moyses", 7]
     - ["has delayed", [6, delay, "χρονίζω"]]
     - ["to go down", 8]
     - ["out of", 9]
@@ -40,7 +40,7 @@
     - ["us", 36]
     - ["out", {cont: 35}]
     - ["out of", 37]
-    - ["Egypt,", 38]
+    - ["Aigyptos,", 38]
     - ["we do not know", 39, 40]
     - ["what", 41]
     - ["has come to be", 42]
@@ -114,7 +114,7 @@
     - ["you", 27]
     - ["out of", 28]
     - ["land", [29, land]]
-    - ["of Egypt.", 30]
+    - ["of Aigyptos.", 30]
 
 - verse: 5
   status: draft
@@ -164,7 +164,7 @@
     - ["Lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["saying,", 6]
     - ["Proceed", [7, proceed, "βαδίζω"]]
     - ["[with]"]
@@ -179,7 +179,7 @@
     - ["you brought out", [18, bring-out, "ἐξάγω"]]
     - ["out of", 19]
     - ["land", [20, land]]
-    - ["of Egypt.", 21]
+    - ["of Aigyptos.", 21]
 
 - verse: 8
   status: draft
@@ -209,7 +209,7 @@
     - ["you", 24]
     - ["out of", 25]
     - ["land", [26, land]]
-    - ["of Egypt.", 27]
+    - ["of Aigyptos.", 27]
 
 - verse: 10
   status: draft
@@ -237,7 +237,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["begged", 2]
     - ["in front of", 4]
     - ["the Lord God", 5, 6, 7]
@@ -254,7 +254,7 @@
     - ["you brought out", [20, bring-out, "ἐξάγω"]]
     - ["out of", 21]
     - ["land", [22, land]]
-    - ["of Egypt", 23]
+    - ["of Aigyptos", 23]
     - ["in", 24]
     - ["great", 26]
     - ["strength", 25]
@@ -269,7 +269,7 @@
   literal:
     - ["Lest", [1, lest]]
     - ["ever", 2]
-    - ["the Egyptians", 4, 5]
+    - ["the Aigyptioi", 4, 5]
     - ["say", 3]
     - ["saying,", 6]
     - ["With", 7]
@@ -301,11 +301,11 @@
   status: draft
   literal:
     - ["having remembered", [1, remember, "μιμνῄσκω"]]
-    - ["Abraham", 2]
+    - ["Abraam", 2]
     - ["and", 3]
-    - ["Isaac", 4]
+    - ["Isaak", 4]
     - ["and", 5]
-    - ["Jacob", 6]
+    - ["Iakob", 6]
     - ["your", [7, absorbed], [8, your, "σός"]]
     - ["house servants,", 9]
     - ["to whom", 10]
@@ -353,7 +353,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["having turned back", [2, turn-back, "ἀποστρέφω"]]
     - ["went down", 4]
     - ["from", 5]
@@ -399,14 +399,14 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joshua", 3]
+    - ["Iesous", 3]
     - ["having heard", 2]
     - ["the voice", 4, 5]
     - ["of the people", 6, 7]
     - ["shouting", 8]
     - ["says", 9]
     - ["to", [10, to]]
-    - ["Moses,", 11]
+    - ["Moyses,", 11]
     - ["Voice", 12]
     - ["of war", [13, war, "πόλεμος"]]
     - ["in", 14]
@@ -448,7 +448,7 @@
     - ["and", 12]
     - ["having become angry", 13]
     - ["with fury", [14, fury, "θυμός"]]
-    - ["Moses", 15]
+    - ["Moyses", 15]
     - ["threw", [16, throw, "ῥίπτω"]]
     - ["from", 17]
     - ["his", 20]
@@ -494,7 +494,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["said", 2]
     - ["to Aaron,", [4, unrendered], 5]
     - ["What", 6]
@@ -517,7 +517,7 @@
     - ["Aaron", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Moses,", 5]
+    - ["Moyses,", 5]
     - ["Do not become angry,", 6, [7, become-angry, "ὀργίζω"]]
     - ["lord;", [8, master]]
     - ["for", 10]
@@ -541,14 +541,14 @@
     - ["us;", 9]
     - ["for", 11]
     - ["this", 13]
-    - ["Moses", [10, absorbed], 12]
+    - ["Moyses", [10, absorbed], 12]
     - ["human", [14, absorbed], 15]
     - ["who", 16]
     - ["brought", 17]
     - ["us", 18]
     - ["out", {cont: 17}]
     - ["out of", 19]
-    - ["Egypt,", 20]
+    - ["Aigyptos,", 20]
     - ["we do not know", 21, 22]
     - ["what", 23]
     - ["has come to be", 24]
@@ -581,7 +581,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["having seen", 2]
     - ["the people", 4, 5]
     - ["that", 6]
@@ -599,7 +599,7 @@
   status: draft
   literal:
     - ["but", 2]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["stood", 1]
     - ["upon", 4]
     - ["the gate", 5, 6]
@@ -617,7 +617,7 @@
     - ["Therefore", 18]
     - ["all", 19]
     - ["the sons", 20, 21]
-    - ["of Levi", 22]
+    - ["of Leui", 22]
     - ["came together.", 17]
 
 - verse: 27
@@ -663,10 +663,10 @@
   literal:
     - ["And", 1]
     - ["the sons", 3, 4]
-    - ["of Levi", 5]
+    - ["of Leui", 5]
     - ["did", [2, do]]
     - ["according as", 6]
-    - ["Moses", 9]
+    - ["Moyses", 9]
     - ["spoke", 7]
     - ["to them;", 8]
     - ["and", 10]
@@ -684,7 +684,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 4]
+    - ["Moyses", 4]
     - ["said", 2]
     - ["to them,", 3]
     - ["You filled", [5, fill, "πληρόω"]]
@@ -732,7 +732,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["returned", 1]
     - ["to", [4, to]]
     - ["[the]"]
@@ -784,7 +784,7 @@
     - ["Lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Moses,", 5]
+    - ["Moyses,", 5]
     - ["If", 6]
     - ["one", 7]
     - ["has sinned,", [8, sin, "ἁμαρτάνω"]]

@@ -9,13 +9,13 @@
   literal:
     - ["The word", 1, 2]
     - ["which", 3]
-    - ["Jeremiah", [5, name, "Ἰερεμίας"]]
+    - ["Ieremias", [5, name, "Ἰερεμίας"]]
     - ["the prophet", 6, 7]
     - ["spoke", 4]
     - ["to", [8, to]]
-    - ["Baruch", [9, name, "Βαρούχ"]]
+    - ["Barouch", [9, name, "Βαρούχ"]]
     - ["son", 10]
-    - ["of Neriah,", [11, name, "Νηρείας"]]
+    - ["of Nereias,", [11, name, "Νηρείας"]]
     - ["when", 12]
     - ["he/she/it was writing", 13]
     - ["these", 16]
@@ -24,15 +24,15 @@
     - ["the scroll", 18, 19]
     - ["from", 20]
     - ["mouth", 21]
-    - ["of Jeremiah,", 22]
+    - ["of Ieremias,", 22]
     - ["in", 23]
     - ["the fourth", 24, [26, attributive], [27, fourth, "τέταρτος"]]
     - ["year", [25, year, "ἐνιαυτός"]]
-    - ["of Jehoiakim", [28, name, "Ἰωακείμ"]]
+    - ["of Ioakeim", [28, name, "Ἰωακείμ"]]
     - ["to son", 29]
-    - ["of Josiah", [30, name, "Ἰωσίας"]]
+    - ["of Iosias", [30, name, "Ἰωσίας"]]
     - ["king", 31]
-    - ["of Judah.", 32]
+    - ["of Ioudas.", 32]
 
 - verse: 2
   status: draft
@@ -43,7 +43,7 @@
     - ["said", 2]
     - ["upon", 4]
     - ["you,", 5]
-    - ["Baruch,", [6, name, "Βαρούχ"]]
+    - ["Barouch,", [6, name, "Βαρούχ"]]
 
 - verse: 3
   status: draft

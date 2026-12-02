@@ -79,11 +79,11 @@
   status: draft
   literal:
     - ["seed", 1]
-    - ["of Abraham", 2]
+    - ["of Abraam", 2]
     - ["his", 4]
     - ["bondmen,", [3, bondman, "δοῦλος"]]
     - ["sons", 5]
-    - ["of Jacob", 6]
+    - ["of Iakob", 6]
     - ["choice", 7]
     - ["of him.", 8]
 
@@ -120,11 +120,11 @@
   literal:
     - ["which", 1]
     - ["he/she/it arranged", 2]
-    - ["to Abraham,", [3, unrendered], 4]
+    - ["to Abraam,", [3, unrendered], 4]
     - ["and", 5]
     - ["of his", 8]
     - ["oath", [6, absorbed], 7]
-    - ["to Isaac;", [9, unrendered], 10]
+    - ["to Isaak;", [9, unrendered], 10]
 
 - verse: 10
   status: draft
@@ -132,7 +132,7 @@
     - ["and", 1]
     - ["he/she/it stood", 2]
     - ["her/it", 3]
-    - ["to Jacob", [4, unrendered], 5]
+    - ["to Iakob", [4, unrendered], 5]
     - ["into", 6]
     - ["ordinance", [7, ordinance, "πρόσταγμα"]]
     - ["and", 8]
@@ -147,7 +147,7 @@
     - ["To you", 2]
     - ["I will give", 3]
     - ["the land", 4, [5, land]]
-    - ["of Canaan,", 6]
+    - ["of Chanaan,", 6]
     - ["allotment", [7, allotment, "σχοίνισμα"]]
     - ["of your", 9]
     - ["inheritance;", 8]
@@ -228,7 +228,7 @@
     - ["human,", 4]
     - ["into", 5]
     - ["bondman", [6, bondman, "δοῦλος"]]
-    - ["Joseph", 8]
+    - ["Ioseph", 8]
     - ["was sold.", 7]
 
 - verse: 18
@@ -304,13 +304,13 @@
     - ["Israel", 3]
     - ["went in", 2]
     - ["into", 4]
-    - ["Egypt,", 5]
+    - ["Aigyptos,", 5]
     - ["and", 6]
-    - ["Jacob", 7]
+    - ["Iakob", 7]
     - ["sojourned", 8]
     - ["in", 9]
     - ["land", [10, land]]
-    - ["of Ham;", [11, name, "Χάμ"]]
+    - ["of Cham;", [11, name, "Χάμ"]]
 
 - verse: 24
   status: draft
@@ -346,7 +346,7 @@
   status: draft
   literal:
     - ["He/she/it sent out", 1]
-    - ["Moses", 2]
+    - ["Moyses", 2]
     - ["his", 5]
     - ["bondman,", [3, absorbed], [4, bondman, "δοῦλος"]]
     - ["Aaron", 6]
@@ -366,7 +366,7 @@
     - ["of the wonders", 9, 10]
     - ["in", 11]
     - ["land", [12, land]]
-    - ["of Ham.", [13, name, "Χάμ"]]
+    - ["of Cham.", [13, name, "Χάμ"]]
 
 - verse: 28
   status: draft
@@ -514,7 +514,7 @@
 - verse: 38
   status: draft
   literal:
-    - ["Egypt", 2]
+    - ["Aigyptos", 2]
     - ["was gladdened", 1]
     - ["in", 3]
     - ["their", 6]
@@ -575,7 +575,7 @@
     - ["holy", [3, absorbed], [5, attributive], 6]
     - ["word,", 4]
     - ["of the [one] to", 8, [9, to]]
-    - ["Abraham", 10]
+    - ["Abraam", 10]
     - ["his", 13]
     - ["bondman;", [11, absorbed], [12, bondman, "δοῦλος"]]
 

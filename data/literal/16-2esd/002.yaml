@@ -17,7 +17,7 @@
     - ["the captivity", 9, [10, captivity, "αἰχμαλωσία"]]
     - ["of the exile", 11, [12, exile, "ἀποικία"]]
     - ["which", 13]
-    - ["Nebuchadnezzar", [15, name, "Ναβουχοδονοσόρ"]]
+    - ["Nabouchodonosor", [15, name, "Ναβουχοδονοσόρ"]]
     - ["king", 16]
     - ["of Babylon", 17]
     - ["exiled", [14, exile, "ἀποικίζω"]]
@@ -27,9 +27,9 @@
     - ["man", 26]
     - ["turned again", 21]
     - ["into", 22]
-    - ["Jerusalem", [23, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [23, name, "Ἰερουσαλήμ"]]
     - ["and", 24]
-    - ["Judah,", 25]
+    - ["Ioudas,", 25]
     - ["into", 27]
     - ["his", 29]
     - ["city;", 28]
@@ -40,16 +40,16 @@
     - ["who", 1]
     - ["came", 2]
     - ["with", 3]
-    - ["Zerubbabel,", 4]
-    - ["Jeshua,", [5, jeshua]]
-    - ["Nehemiah,", [6, name, "Νεέμιος"]]
-    - ["Seraiah,", [7, name, "Ἀραίας"]]
-    - ["Reelaiah,", [8, name, "Ῥεελειά"]]
-    - ["Mordecai,", [9, name, "Μαραθχαῖος"]]
+    - ["Zorobabel,", 4]
+    - ["Iesous,", [5, jeshua]]
+    - ["Neemios,", [6, name, "Νεέμιος"]]
+    - ["Araias,", [7, name, "Ἀραίας"]]
+    - ["Rheeleia,", [8, name, "Ῥεελειά"]]
+    - ["Marathchaios,", [9, name, "Μαραθχαῖος"]]
     - ["Baspham,", [10, name, "Βασφάμ"]]
-    - ["Mispar,", [11, name, "Μαλσάρ"]]
-    - ["Batusi,", [12, name, "Βατουσί"]]
-    - ["Ballia.", [13, name, "Βαλλειά"]]
+    - ["Malsar,", [11, name, "Μαλσάρ"]]
+    - ["Batousi,", [12, name, "Βατουσί"]]
+    - ["Balleia.", [13, name, "Βαλλειά"]]
     - ["Of men", 14]
     - ["number", 15]
     - ["of Israel;", 16]
@@ -58,7 +58,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Perez,", 2]
+    - ["of Phares,", 2]
     - ["two thousand", 3]
     - ["one hundred", 4]
     - ["seventy", 5]
@@ -78,7 +78,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Arah,", [2, name, "Ἠρά"]]
+    - ["of Era,", [2, name, "Ἠρά"]]
     - ["seven hundred", [3, seven-hundred, "ἑπτακόσιοι"]]
     - ["seventy", 4]
     - ["five;", 5]
@@ -87,10 +87,10 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Pahath-moab,", [2, name, "Φαλαβμωάβ"]]
+    - ["of Phalabmoab,", [2, name, "Φαλαβμωάβ"]]
     - ["to the sons", 3, 4]
-    - ["of Jeshua", [5, jeshua, "Ἰησοῦς"]]
-    - ["Jobab,", [6, name, "Ἰωβάβ"]]
+    - ["of Iesous", [5, jeshua, "Ἰησοῦς"]]
+    - ["Iobab,", [6, name, "Ἰωβάβ"]]
     - ["two thousand", 7]
     - ["eight hundred", [8, eight-hundred, "ὀκτακόσιοι"]]
     - ["ten", 9]
@@ -100,7 +100,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Elam,", [2, name, "Μαλάμ"]]
+    - ["of Malam,", [2, name, "Μαλάμ"]]
     - ["thousand", [3, thousand, "χίλιοι"]]
     - ["two hundred", [4, two-hundred, "διακόσιοι"]]
     - ["fifty", 5]
@@ -110,7 +110,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Zattu,", [2, name, "Ζαθουά"]]
+    - ["of Zathoua,", [2, name, "Ζαθουά"]]
     - ["nine hundred", [3, nine-hundred, "ἐννακόσιοι"]]
     - ["forty", 4]
     - ["five;", 5]
@@ -119,7 +119,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Zaccai,", [2, name, "Ζακχού"]]
+    - ["of Zakchou,", [2, name, "Ζακχού"]]
     - ["seven hundred", [3, seven-hundred, "ἑπτακόσιοι"]]
     - ["sixty;", 4]
 
@@ -127,7 +127,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Bani,", [2, name, "Βανού"]]
+    - ["of Banou,", [2, name, "Βανού"]]
     - ["six hundred", 3]
     - ["forty", 4]
     - ["two;", 5]
@@ -136,7 +136,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Bebai,", [2, name, "Βαβεί"]]
+    - ["of Babei,", [2, name, "Βαβεί"]]
     - ["six hundred", 3]
     - ["twenty", 4]
     - ["three;", 5]
@@ -145,7 +145,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Azgad,", [2, name, "Ἀσγάδ"]]
+    - ["of Asgad,", [2, name, "Ἀσγάδ"]]
     - ["three thousand", [3, three-thousand, "τρισχίλιοι"]]
     - ["two hundred", [4, two-hundred, "διακόσιοι"]]
     - ["twenty", 5]
@@ -155,7 +155,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Adonikam,", [2, name, "Ἀδωνικάν"]]
+    - ["of Adonikan,", [2, name, "Ἀδωνικάν"]]
     - ["six hundred", 3]
     - ["sixty", 4]
     - ["six;", 5]
@@ -164,7 +164,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Bigvai,", [2, name, "Βαογεί"]]
+    - ["of Baogei,", [2, name, "Βαογεί"]]
     - ["two thousand", 3]
     - ["fifty", 4]
     - ["six;", 5]
@@ -183,7 +183,7 @@
   literal:
     - ["sons", 1]
     - ["of Ater", [2, name, "Ἀτήρ"]]
-    - ["to Hezekiah,", [3, unrendered], [4, name, "Ἑζεκίας"]]
+    - ["to Hezekias,", [3, unrendered], [4, name, "Ἑζεκίας"]]
     - ["ninety", 5]
     - ["two;", 6]
 
@@ -191,7 +191,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Bezai,", [2, name, "Βασού"]]
+    - ["of Basou,", [2, name, "Βασού"]]
     - ["three hundred", [3, three-hundred, "τριακόσιοι"]]
     - ["twenty", 4]
     - ["three;", 5]
@@ -200,7 +200,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Jorah,", [2, name, "Οὐρά"]]
+    - ["of Oura,", [2, name, "Οὐρά"]]
     - ["one hundred", 3]
     - ["ten", 4]
     - ["two;", 5]
@@ -209,7 +209,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Hashum,", [2, name, "Ἁσέμ"]]
+    - ["of Hasem,", [2, name, "Ἁσέμ"]]
     - ["two hundred", [3, two-hundred, "διακόσιοι"]]
     - ["twenty", 4]
     - ["three;", 5]
@@ -218,7 +218,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Gibbar,", [2, name, "Ταβέρ"]]
+    - ["of Taber,", [2, name, "Ταβέρ"]]
     - ["ninety", 3]
     - ["five;", 4]
 
@@ -226,7 +226,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Bethlehem,", [2, name, "Βηθλέεμ"]]
+    - ["of Bethleem,", [2, name, "Βηθλέεμ"]]
     - ["one hundred", 3]
     - ["twenty", 4]
     - ["three;", 5]
@@ -235,7 +235,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Netophah,", [2, name, "Νετουφάτ"]]
+    - ["of Netouphat,", [2, name, "Νετουφάτ"]]
     - ["fifty", 3]
     - ["six;", 4]
 
@@ -252,7 +252,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Azmaveth,", [2, name, "Ἀσβώθ"]]
+    - ["of Asboth,", [2, name, "Ἀσβώθ"]]
     - ["forty", 3]
     - ["two;", 4]
 
@@ -260,10 +260,10 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Kiriath-jearim,", [2, name, "Καριαθιαρείμ"]]
-    - ["Chephirah", [3, name, "Κεφειρά"]]
+    - ["of Kariathiareim,", [2, name, "Καριαθιαρείμ"]]
+    - ["Kepheira", [3, name, "Κεφειρά"]]
     - ["and", 4]
-    - ["Beeroth,", [5, name, "Βηρώθ"]]
+    - ["Beroth,", [5, name, "Βηρώθ"]]
     - ["seven hundred", [6, seven-hundred, "ἑπτακόσιοι"]]
     - ["forty", 7]
     - ["three;", 8]
@@ -272,9 +272,9 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Ramah", [2, name, "Ῥαμά"]]
+    - ["of Rhama", [2, name, "Ῥαμά"]]
     - ["and", 3]
-    - ["Geba,", [4, name, "Γαβεέ"]]
+    - ["Gabee,", [4, name, "Γαβεέ"]]
     - ["six hundred", 5]
     - ["twenty", 6]
     - ["one;", 7]
@@ -283,7 +283,7 @@
   status: draft
   literal:
     - ["men", 1]
-    - ["of Michmash,", [2, name, "Μαχεμάς"]]
+    - ["of Machemas,", [2, name, "Μαχεμάς"]]
     - ["one hundred", 3]
     - ["twenty", 4]
     - ["two;", 5]
@@ -292,7 +292,7 @@
   status: draft
   literal:
     - ["men", 1]
-    - ["of Bethel", [2, name, "Βαιθήλ"]]
+    - ["of Baithel", [2, name, "Βαιθήλ"]]
     - ["and", 3]
     - ["Aia,", [4, name, "Ἀιά"]]
     - ["two hundred", [5, two-hundred, "διακόσιοι"]]
@@ -303,7 +303,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Nebo,", [2, name, "Ναβού"]]
+    - ["of Nabou,", [2, name, "Ναβού"]]
     - ["fifty", 3]
     - ["two;", 4]
 
@@ -311,7 +311,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Magbish,", [2, name, "Μαγεβώς"]]
+    - ["of Magebos,", [2, name, "Μαγεβώς"]]
     - ["one hundred", 3]
     - ["fifty", 4]
     - ["six;", 5]
@@ -330,7 +330,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Harim,", [2, name, "Ἡράμ"]]
+    - ["of Heram,", [2, name, "Ἡράμ"]]
     - ["three hundred", [3, three-hundred, "τριακόσιοι"]]
     - ["twenty;", 4]
 
@@ -341,7 +341,7 @@
     - ["of Lod,", [2, name, "Λόδ"]]
     - ["Haroth", [3, name, "Ἁρώθ"]]
     - ["and", 4]
-    - ["Ono,", [5, name, "Ὠνών"]]
+    - ["Onon,", [5, name, "Ὠνών"]]
     - ["six hundred", 6]
     - ["twenty", 7]
     - ["five;", 8]
@@ -350,7 +350,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Jericho,", [2, name, "Ἰεριχώ"]]
+    - ["of Iericho,", [2, name, "Ἰεριχώ"]]
     - ["three hundred", [3, three-hundred, "τριακόσιοι"]]
     - ["forty", 4]
     - ["five;", 5]
@@ -359,7 +359,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Senaah,", [2, name, "Σαανά"]]
+    - ["of Saana,", [2, name, "Σαανά"]]
     - ["three thousand", [3, three-thousand, "τρισχίλιοι"]]
     - ["six hundred", 4]
     - ["thirty.", 5]
@@ -370,9 +370,9 @@
     - ["And", 1]
     - ["the priests", 2, 3]
     - ["sons", 4]
-    - ["of Jedaiah", [5, name, "Ἰεουδά"]]
+    - ["of Ieouda", [5, name, "Ἰεουδά"]]
     - ["to the house", 6, 7]
-    - ["of Jeshua,", [8, jeshua, "Ἰησοῦς"]]
+    - ["of Iesous,", [8, jeshua, "Ἰησοῦς"]]
     - ["nine hundred", [9, nine-hundred, "ἐννακόσιοι"]]
     - ["seventy", 10]
     - ["three;", 11]
@@ -381,7 +381,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Immer,", [2, name, "Ἐμμήρ"]]
+    - ["of Emmer,", [2, name, "Ἐμμήρ"]]
     - ["͵ thousand", [3, thousand, "χίλιοι"]]
     - ["fifty", 4]
     - ["two;", 5]
@@ -390,7 +390,7 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Pashhur,", [2, name, "Πασχώρ"]]
+    - ["of Paschor,", [2, name, "Πασχώρ"]]
     - ["͵ thousand", [3, thousand, "χίλιοι"]]
     - ["two hundred", [4, two-hundred, "διακόσιοι"]]
     - ["forty", 5]
@@ -400,13 +400,13 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["the Levites;", 2, [3, name, "Λευίτης"]]
+    - ["the Leuitai;", 2, [3, name, "Λευίτης"]]
     - ["sons", 4]
-    - ["of Jeshua", [5, jeshua, "Ἰησοῦς"]]
+    - ["of Iesous", [5, jeshua, "Ἰησοῦς"]]
     - ["and", 6]
     - ["Kadmiel", [7, name, "Καδμιήλ"]]
     - ["to the sons", 8, 9]
-    - ["of Hodaviah,", [10, name, "Σοδουιά"]]
+    - ["of Sodouia,", [10, name, "Σοδουιά"]]
     - ["seventy", 11]
     - ["four;", 12]
 
@@ -426,17 +426,17 @@
     - ["sons", 1]
     - ["of the gates", 2, [3, gate, "πύλη"]]
     - ["sons", 4]
-    - ["of Shallum,", [5, name, "Σαλούμ"]]
+    - ["of Saloum,", [5, name, "Σαλούμ"]]
     - ["sons", 6]
     - ["of Ater,", [7, name, "Ἀτήρ"]]
     - ["sons", 8]
-    - ["of Talmon,", [9, name, "Τελμών"]]
+    - ["of Telmon,", [9, name, "Τελμών"]]
     - ["sons", 10]
-    - ["of Akkub,", [11, name, "Ἀκούμ"]]
+    - ["of Akoum,", [11, name, "Ἀκούμ"]]
     - ["sons", 12]
-    - ["of Hatita,", [13, name, "Ἁτητά"]]
+    - ["of Hateta,", [13, name, "Ἁτητά"]]
     - ["sons", 14]
-    - ["of Abau,", [15, name, "Ἀβαού"]]
+    - ["of Abaou,", [15, name, "Ἀβαού"]]
     - ["all", 17]
     - ["the [ones]", 16]
     - ["one hundred", 18]
@@ -446,33 +446,33 @@
 - verse: 43
   status: draft
   literal:
-    - ["The Nethinim;", 1, [2, name, "Ναθεινίμ"]]
+    - ["The Natheinim;", 1, [2, name, "Ναθεινίμ"]]
     - ["sons", 3]
-    - ["of Ziha,", [4, name, "Σουθιά"]]
+    - ["of Southia,", [4, name, "Σουθιά"]]
     - ["sons", 5]
-    - ["of Hasupha,", [6, name, "Ἁσουφέ"]]
+    - ["of Hasouphe,", [6, name, "Ἁσουφέ"]]
     - ["sons", 7]
-    - ["of Tabbaoth,", [8, name, "Ταβώθ"]]
+    - ["of Taboth,", [8, name, "Ταβώθ"]]
 
 - verse: 44
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Keros,", [2, keros, "Καδής"]]
+    - ["of Kades,", [2, keros, "Καδής"]]
     - ["sons", 3]
     - ["of Soel,", [4, name, "Σωήλ"]]
     - ["sons", 5]
-    - ["of Padon,", [6, name, "Φαδών"]]
+    - ["of Phadon,", [6, name, "Φαδών"]]
 
 - verse: 45
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Lebanah,", [2, name, "Λαβανώ"]]
+    - ["of Labano,", [2, name, "Λαβανώ"]]
     - ["sons", 3]
-    - ["of Hagabah,", [4, name, "Ἁγαβά"]]
+    - ["of Hagaba,", [4, name, "Ἁγαβά"]]
     - ["sons", 5]
-    - ["of Akkub,", [6, name, "Ἀκαβώθ"]]
+    - ["of Akaboth,", [6, name, "Ἀκαβώθ"]]
 
 - verse: 46
   status: draft
@@ -492,47 +492,47 @@
     - ["sons", 3]
     - ["of Gael,", [4, name, "Γάελ"]]
     - ["sons", 5]
-    - ["of Reel,", [6, name, "Ῥεήλ"]]
+    - ["of Rheel,", [6, name, "Ῥεήλ"]]
 
 - verse: 48
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Rezin,", [2, name, "Ῥασών"]]
+    - ["of Rhason,", [2, name, "Ῥασών"]]
     - ["sons", 3]
     - ["of Nekoda,", [4, name, "Νεκωδά"]]
     - ["sons", 5]
-    - ["of Gazzam,", [6, name, "Γαζέμ"]]
+    - ["of Gazem,", [6, name, "Γαζέμ"]]
 
 - verse: 49
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Uzza,", [2, name, "Οὐσά"]]
+    - ["of Ousa,", [2, name, "Οὐσά"]]
     - ["sons", 3]
-    - ["of Paseah,", [4, name, "Φισόν"]]
+    - ["of Phison,", [4, name, "Φισόν"]]
     - ["sons", 5]
-    - ["of Besai,", [6, name, "Βασεί"]]
+    - ["of Basei,", [6, name, "Βασεί"]]
 
 - verse: 50
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Asnah,", [2, name, "Ἀσενά"]]
+    - ["of Asena,", [2, name, "Ἀσενά"]]
     - ["sons", 3]
-    - ["of Meunim,", [4, name, "Μανωεμείν"]]
+    - ["of Manoemein,", [4, name, "Μανωεμείν"]]
     - ["sons", 5]
-    - ["of Nephisim,", [6, name, "Ναφεισών"]]
+    - ["of Napheison,", [6, name, "Ναφεισών"]]
 
 - verse: 51
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Bakbuk,", [2, name, "Βακκούκ"]]
+    - ["of Bakkouk,", [2, name, "Βακκούκ"]]
     - ["sons", 3]
-    - ["of Hakupha,", [4, name, "Ἁφεικά"]]
+    - ["of Hapheika,", [4, name, "Ἁφεικά"]]
     - ["sons", 5]
-    - ["of Harhur,", [6, name, "Ἁρούρ"]]
+    - ["of Harour,", [6, name, "Ἁρούρ"]]
 
 - verse: 52
   status: draft
@@ -540,25 +540,25 @@
     - ["sons", 1]
     - ["of Basadoe,", [2, name, "Βασαδῶε"]]
     - ["sons", 3]
-    - ["of Mehida,", [4, name, "Μαουδά"]]
+    - ["of Maouda,", [4, name, "Μαουδά"]]
     - ["sons", 5]
-    - ["of Harsha,", [6, name, "Ἁρησά"]]
+    - ["of Haresa,", [6, name, "Ἁρησά"]]
 
 - verse: 53
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Barkos,", [2, name, "Βαρκούς"]]
+    - ["of Barkous,", [2, name, "Βαρκούς"]]
     - ["sons", 3]
-    - ["of Temah,", [4, name, "Θέμα"]]
+    - ["of Thema,", [4, name, "Θέμα"]]
 
 - verse: 54
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Neziah,", [2, name, "Νασούς"]]
+    - ["of Nasous,", [2, name, "Νασούς"]]
     - ["sons", 3]
-    - ["of Hatipha,", [4, name, "Ἁτουφά"]]
+    - ["of Hatoupha,", [4, name, "Ἁτουφά"]]
 
 - verse: 55
   status: draft
@@ -566,41 +566,41 @@
     - ["sons", 1]
     - ["of Abdesel,", [2, name, "Ἀβδησέλ"]]
     - ["sons", 3]
-    - ["of Sotai,", [4, name, "Σατεί"]]
+    - ["of Satei,", [4, name, "Σατεί"]]
     - ["sons", 5]
-    - ["of Hassophereth,", [6, name, "Ἁσεφῆραθ"]]
+    - ["of Hasepherath,", [6, name, "Ἁσεφῆραθ"]]
     - ["sons", 7]
-    - ["of Peruda,", [8, name, "Φαδουρά"]]
+    - ["of Phadoura,", [8, name, "Φαδουρά"]]
 
 - verse: 56
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Jaalah,", [2, name, "Ἰεηλά"]]
+    - ["of Ieela,", [2, name, "Ἰεηλά"]]
     - ["sons", 3]
     - ["of Darkon,", [4, name, "Δαρκών"]]
     - ["sons", 5]
-    - ["of Giddel,", [6, name, "Γεδηά"]]
+    - ["of Gedea,", [6, name, "Γεδηά"]]
 
 - verse: 57
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Shephatiah,", [2, name, "Σαφατειά"]]
+    - ["of Saphateia,", [2, name, "Σαφατειά"]]
     - ["sons", 3]
-    - ["of Hattil,", [4, name, "Ἁτειά"]]
+    - ["of Hateia,", [4, name, "Ἁτειά"]]
     - ["sons", 5]
-    - ["of Pochereth,", [6, name, "Φασράθ"]]
+    - ["of Phasrath,", [6, name, "Φασράθ"]]
     - ["sons", 7]
-    - ["of Hazzebaim,", [8, name, "Ἁσεβωείν"]]
+    - ["of Haseboein,", [8, name, "Ἁσεβωείν"]]
     - ["sons", 9]
-    - ["of Ami;", [10, name, "Ἠμεί"]]
+    - ["of Emei;", [10, name, "Ἠμεί"]]
 
 - verse: 58
   status: draft
   literal:
     - ["all", 1]
-    - ["the Nethinim", 2, [3, name, "Ναθεινίμ"]]
+    - ["the Natheinim", 2, [3, name, "Ναθεινίμ"]]
     - ["and", 4]
     - ["sons", 5]
     - ["of Asedeselma", [6, name, "Ἀσεδησελμά"]]
@@ -614,11 +614,11 @@
     - ["[are]"]
     - ["the [ones] having gone up", 3, 4]
     - ["from", 5]
-    - ["Tel-melah,", [6, name, "Θερμέλεθ"]]
-    - ["Tel-harsha,", [7, name, "Θααρησά"]]
-    - ["Cherub,", [8, name, "Χαρούς"]]
-    - ["Addan,", [9, name, "Ἠδάν"]]
-    - ["Immer;", [10, name, "Ἐμήρ"]]
+    - ["Thermeleth,", [6, name, "Θερμέλεθ"]]
+    - ["Thaaresa,", [7, name, "Θααρησά"]]
+    - ["Charous,", [8, name, "Χαρούς"]]
+    - ["Edan,", [9, name, "Ἠδάν"]]
+    - ["Emer;", [10, name, "Ἐμήρ"]]
     - ["and", 11]
     - ["they were not able", 12, [13, be-able, "δύναμαι"]]
     - ["to declare", 14]
@@ -639,9 +639,9 @@
     - ["sons", 1]
     - ["of Lachea,", [2, name, "Λαχεά"]]
     - ["sons", 3]
-    - ["of Bua,", [4, name, "Βουά"]]
+    - ["of Boua,", [4, name, "Βουά"]]
     - ["sons", 5]
-    - ["of Tobiah,", [6, name, "Τωβειά"]]
+    - ["of Tobeia,", [6, name, "Τωβειά"]]
     - ["sons", 7]
     - ["of Nekoda,", [8, name, "Νεκωδά"]]
     - ["six hundred", 9]
@@ -656,17 +656,17 @@
     - ["the sons", 3, 4]
     - ["of the priests", 5, 6]
     - ["sons", 7]
-    - ["of Habaiah,", [8, name, "Λαβειά"]]
+    - ["of Labeia,", [8, name, "Λαβειά"]]
     - ["sons", 9]
-    - ["of Hakkoz,", [10, name, "Κώς"]]
+    - ["of Kos,", [10, name, "Κώς"]]
     - ["sons", 11]
-    - ["of Zarbelthi,", [12, name, "Ζαρβελθεί"]]
+    - ["of Zarbelthei,", [12, name, "Ζαρβελθεί"]]
     - ["who", 13]
     - ["took", 14]
     - ["from", 15]
     - ["daughters", 16]
-    - ["of Barzillai", [17, name, "Βερζελλεί"]]
-    - ["the Gileadite", 18, [19, name, "Γαλααδίτης"]]
+    - ["of Berzellei", [17, name, "Βερζελλεί"]]
+    - ["the Galaadites", 18, [19, name, "Γαλααδίτης"]]
     - ["woman", 20]
     - ["and", 21]
     - ["was called", 22]
@@ -693,7 +693,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Tirshatha", [3, name, "Ἁθερσαά"]]
+    - ["Hathersaa", [3, name, "Ἁθερσαά"]]
     - ["said", 2]
     - ["to them", 4]
     - ["not", [5, infinitive], 6]
@@ -781,7 +781,7 @@
     - ["house", 10]
     - ["of [the] Lord", 11]
     - ["the [one] in", 12, 13]
-    - ["Jerusalem", [14, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [14, name, "Ἰερουσαλήμ"]]
     - ["they volunteered", [15, volunteer, "ἑκουσιάζομαι"]]
     - ["into", 16]
     - ["house", 17]
@@ -824,7 +824,7 @@
     - ["And", 1]
     - ["the priests", 3, 4]
     - ["and", 5]
-    - ["the Levites", 6, [7, name, "Λευίτης"]]
+    - ["the Leuitai", 6, [7, name, "Λευίτης"]]
     - ["and", 8]
     - ["[ones]"]
     - ["from", 9]
@@ -835,7 +835,7 @@
     - ["the gatekeepers", 16, [17, gatekeeper, "πυλωρός"]]
     - ["and", 18]
     - ["the", 19]
-    - ["Nethinim", [20, name, "Ναθεινίμ"]]
+    - ["Natheinim", [20, name, "Ναθεινίμ"]]
     - ["sat", 2]
     - ["in", 21]
     - ["their", 23]

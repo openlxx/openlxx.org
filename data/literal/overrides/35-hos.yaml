@@ -133,14 +133,14 @@
     - ["he/she/it will not call", 15, [16, call, "καλέω"]]
     - ["me", 17]
     - ["further", 18]
-    - ["Baals;", [19, name, "Βααλείμ"]]
+    - ["Baaleim;", [19, name, "Βααλείμ"]]
 - verse: "hos.2.17"
   why: "οὐ μὴ μνησθῶσιν οὐκέτι τὰ ὀνόματα αὐτῶν: the names are the subject of the passive, \"will not be remembered\"; the rules gave the deponent's active \"remember\" (names remembering) and \"not ... no longer\", a double negation that reverses the sense. οὐκέτι after the negation is \"any longer\". ἐξαρῶ is remove, as 2:2."
   literal:
     - ["and", 1]
     - ["I will remove", [2, remove, "ἐξαίρω"]]
     - ["the names", 3, 4]
-    - ["of the Baals", 5, [6, name, "Βααλείμ"]]
+    - ["of the Baaleim", 5, [6, name, "Βααλείμ"]]
     - ["out of", 7]
     - ["her", 9]
     - ["mouth,", 8]
@@ -224,7 +224,7 @@
   sense: because
   why: "ὅτι gives the reason."
 - word: "hos.4.15#7"
-  english: "Judah"
+  english: "Ioudas"
   why: "καὶ Ἰούδα, μὴ εἰσπορεύεσθε: a vocative beside Ἰσραήλ, not \"of Judah\"."
 - word: "hos.4.15#9"
   tag: "V-PNM-2P"
@@ -292,7 +292,7 @@
   sense: do
   why: "As #3."
 - word: "hos.6.4#8"
-  english: "Judah"
+  english: "Ioudas"
   why: "τί σοι ποιήσω, Ἰούδα: a vocative beside Ἐφράιμ, not \"of Judah\"."
 - word: "hos.6.6#4"
   sense: than
@@ -452,7 +452,7 @@
   sense: because
   why: "ὅτι gives the reason."
 - word: "hos.10.14#16"
-  english: "Shalman"
+  english: "Salaman"
   why: "ὡς ἄρχων Σαλαμάν: the ruler Shalman, in apposition, not \"ruler of Shalman\"."
 - word: "hos.10.15#2"
   sense: do
@@ -546,7 +546,7 @@
 - verse: "hos.14.3"
   why: "οὐκέτι μὴ εἴπωμεν: a first plural subjunctive after οὐκέτι μή is an emphatic future denial, not \"let us\"; the rules gave \"let us will no longer say at all\" (rule fault: the οὐ μή exception for \"let us\" does not cover οὐκέτι μή)."
   literal:
-    - ["Asshur", [1, name, "Ἀσσούρ"]]
+    - ["Assour", [1, name, "Ἀσσούρ"]]
     - ["will not save at all", 2, 3, [4, save, "σῴζω"]]
     - ["us,", 5]
     - ["upon", 6]

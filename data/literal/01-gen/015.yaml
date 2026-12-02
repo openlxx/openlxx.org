@@ -52,7 +52,7 @@
     - ["home-born,", [17, absorbed], [18, home-born, "οἰκογενής"]]
     - ["this", 20]
     - ["[is]"]
-    - ["Damascus", [21, name, "Δαμασκός"]]
+    - ["Damaskos", [21, name, "Δαμασκός"]]
     - ["Eliezer.", 22]
 
 - verse: 3
@@ -151,7 +151,7 @@
     - ["out", {cont: 8}]
     - ["out of", 10]
     - ["country", 11]
-    - ["of Chaldeans,", 12]
+    - ["of Chaldaioi,", 12]
     - ["so as", 13]
     - ["to give", 14]
     - ["to you", 15]
@@ -324,7 +324,7 @@
     - ["for", 7]
     - ["not yet", 6]
     - ["the sins", 9, 10]
-    - ["of the Amorites", 11, [12, name, "Ἀμορραῖος"]]
+    - ["of the Amorraioi", 11, [12, name, "Ἀμορραῖος"]]
     - ["have been filled up", [8, fill-up, "ἀναπληρόω"]]
     - ["until", 13]
     - ["the now.", 14, 15]
@@ -369,7 +369,7 @@
     - ["land,", [13, absorbed], [14, land]]
     - ["from", 16]
     - ["the river", 17, 18]
-    - ["of Egypt", 19]
+    - ["of Aigyptos", 19]
     - ["until", 20]
     - ["the great", 21, [23, attributive], 24]
     - ["river", 22]
@@ -378,32 +378,32 @@
 - verse: 19
   status: draft
   literal:
-    - ["the Kenites", 1, [2, name, "Κεναῖος"]]
+    - ["the Kenaioi", 1, [2, name, "Κεναῖος"]]
     - ["and", 3]
-    - ["the Kenizzites", 4, [5, name, "Κενεζαῖος"]]
+    - ["the Kenezaioi", 4, [5, name, "Κενεζαῖος"]]
     - ["and", 6]
-    - ["the Kadmonites", 7, [8, name, "Κελμωναῖος"]]
+    - ["the Kelmonaioi", 7, [8, name, "Κελμωναῖος"]]
 
 - verse: 20
   status: draft
   literal:
     - ["and", 1]
-    - ["the Hittites", 2, [3, name, "Χετταῖος"]]
+    - ["the Chettaioi", 2, [3, name, "Χετταῖος"]]
     - ["and", 4]
-    - ["the Perizzites", 5, [6, name, "Φερεζαῖος"]]
+    - ["the Pherezaioi", 5, [6, name, "Φερεζαῖος"]]
     - ["and", 7]
-    - ["the Rephaim", 8, [9, name, "Ῥαφαείν"]]
+    - ["the Rhaphaein", 8, [9, name, "Ῥαφαείν"]]
 
 - verse: 21
   status: draft
   literal:
     - ["and", 1]
-    - ["the Amorites", 2, [3, name, "Ἀμορραῖος"]]
+    - ["the Amorraioi", 2, [3, name, "Ἀμορραῖος"]]
     - ["and", 4]
-    - ["the Canaanites", 5, [6, name, "Χαναναῖος"]]
+    - ["the Chananaioi", 5, [6, name, "Χαναναῖος"]]
     - ["and", 7]
-    - ["the Hivites", 8, [9, name, "Εὑαῖος"]]
+    - ["the Heuaioi", 8, [9, name, "Εὑαῖος"]]
     - ["and", 10]
-    - ["the Girgashites", 11, [12, name, "Γεργεσαῖος"]]
+    - ["the Gergesaioi", 11, [12, name, "Γεργεσαῖος"]]
     - ["and", 13]
-    - ["the Jebusites.", 14, [15, name, "Ἰεβουσαῖος"]]
+    - ["the Iebousaioi.", 14, [15, name, "Ἰεβουσαῖος"]]

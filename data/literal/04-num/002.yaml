@@ -12,7 +12,7 @@
     - ["Lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["and", 6]
     - ["Aaron", 7]
     - ["saying", 8]
@@ -54,17 +54,17 @@
     - ["easts", [7, east, "ἀνατολή"]]
     - ["division", [8, division, "τάγμα"]]
     - ["of encampment", 9]
-    - ["of Judah", 10]
+    - ["of Ioudas", 10]
     - ["with", 11]
     - ["their", 13]
     - ["power,", 12]
     - ["and", 14]
     - ["the ruler", 15, 16]
     - ["of the sons", 17, 18]
-    - ["of Judah", 19]
-    - ["Nahshon", 20]
+    - ["of Ioudas", 19]
+    - ["Naasson", 20]
     - ["son", 21]
-    - ["of Amminadab;", [22, name, "Ἀμειναδάβ"]]
+    - ["of Ameinadab;", [22, name, "Ἀμειναδάβ"]]
 
 - verse: 4
   status: draft
@@ -91,9 +91,9 @@
     - ["the ruler", 8, 9]
     - ["of the sons", 10, 11]
     - ["of Issachar", 12]
-    - ["Nethanel", 13]
+    - ["Nathanael", 13]
     - ["son", 14]
-    - ["of Zuar;", [15, name, "Σωγάρ"]]
+    - ["of Sogar;", [15, name, "Σωγάρ"]]
 
 - verse: 6
   status: draft
@@ -115,14 +115,14 @@
     - ["the [ones] pitching camp", 2, [3, pitch-camp, "παρεμβάλλω"]]
     - ["holding to", [4, hold-to, "ἔχω"]]
     - ["tribe", 5]
-    - ["of Zebulun,", 6]
+    - ["of Zaboulon,", 6]
     - ["and", 7]
     - ["the ruler", 8, 9]
     - ["of the sons", 10, 11]
-    - ["of Zebulun", 12]
+    - ["of Zaboulon", 12]
     - ["Eliab", [13, name, "Ἐλιάβ"]]
     - ["son", 14]
-    - ["of Helon;", [15, name, "Χαιλών"]]
+    - ["of Chailon;", [15, name, "Χαιλών"]]
 
 - verse: 8
   status: draft
@@ -144,7 +144,7 @@
     - ["the [ones] inspected", 2, [3, inspect, "ἐπισκέπτομαι"]]
     - ["out of", 4]
     - ["the encampment", 5, 6]
-    - ["of Judah", 7]
+    - ["of Ioudas", 7]
     - ["one hundred", 8]
     - ["eighty", 9]
     - ["thousands", 10]
@@ -163,7 +163,7 @@
   literal:
     - ["Division", [1, division, "τάγμα"]]
     - ["of encampment", 2]
-    - ["of Reuben,", 3]
+    - ["of Rhouben,", 3]
     - ["to", [4, to]]
     - ["southwest", 5]
     - ["their", 7]
@@ -171,10 +171,10 @@
     - ["and", 8]
     - ["the ruler", 9, 10]
     - ["of the sons", 11, 12]
-    - ["of Reuben", 13]
-    - ["Elizur", [14, name, "Ἐλεισούρ"]]
+    - ["of Rhouben", 13]
+    - ["Eleisour", [14, name, "Ἐλεισούρ"]]
     - ["son", 15]
-    - ["of Shedeur;", [16, name, "Σεδιούρ"]]
+    - ["of Sediour;", [16, name, "Σεδιούρ"]]
 
 - verse: 11
   status: draft
@@ -197,14 +197,14 @@
     - ["holding to", [4, hold-to, "ἔχω"]]
     - ["him/it", 5]
     - ["of tribe", 6]
-    - ["of Simeon,", 7]
+    - ["of Symeon,", 7]
     - ["and", 8]
     - ["the ruler", 9, 10]
     - ["of the sons", 11, 12]
-    - ["of Simeon", 13]
-    - ["Shelumiel", [14, name, "Σαλαμιήλ"]]
+    - ["of Symeon", 13]
+    - ["Salamiel", [14, name, "Σαλαμιήλ"]]
     - ["son", 15]
-    - ["of Zurishaddai;", [16, name, "Σουρεισαδαί"]]
+    - ["of Soureisadai;", [16, name, "Σουρεισαδαί"]]
 
 - verse: 13
   status: draft
@@ -232,9 +232,9 @@
     - ["the ruler", 9, 10]
     - ["of the sons", 11, 12]
     - ["of Gad", 13]
-    - ["Eliasaph", [14, name, "Ἐλεισάφ"]]
+    - ["Eleisaph", [14, name, "Ἐλεισάφ"]]
     - ["son", 15]
-    - ["of Reuel;", [16, name, "Ῥαγουήλ"]]
+    - ["of Rhagouel;", [16, name, "Ῥαγουήλ"]]
 
 - verse: 15
   status: draft
@@ -258,7 +258,7 @@
     - ["the [ones] inspected", 2, [3, inspect, "ἐπισκέπτομαι"]]
     - ["out of", 4]
     - ["the encampment", 5, 6]
-    - ["of Reuben", 7]
+    - ["of Rhouben", 7]
     - ["one hundred", 8]
     - ["fifty", 9]
     - ["one", 10]
@@ -282,7 +282,7 @@
     - ["will be lifted,", 2]
     - ["and", 7]
     - ["the encampment", 8, [9, encampment, "παρεμβολή"]]
-    - ["of the Levites", 10, [11, name, "Λευίτης"]]
+    - ["of the Leuitai", 10, [11, name, "Λευίτης"]]
     - ["between", 12]
     - ["of the encampments;", 13, [14, encampment, "παρεμβολή"]]
     - ["as", 15]
@@ -311,9 +311,9 @@
     - ["the ruler", 10, 11]
     - ["of the sons", 12, 13]
     - ["of Ephraim", 14]
-    - ["Elishama", [15, name, "Ἐλεισαμά"]]
+    - ["Eleisama", [15, name, "Ἐλεισαμά"]]
     - ["son", 16]
-    - ["of Ammihud;", [17, name, "Ἐμιούδ"]]
+    - ["of Emioud;", [17, name, "Ἐμιούδ"]]
 
 - verse: 19
   status: draft
@@ -333,14 +333,14 @@
     - ["the [ones] pitching camp", 2, [3, pitch-camp, "παρεμβάλλω"]]
     - ["holding to", [4, hold-to, "ἔχω"]]
     - ["tribe", 5]
-    - ["of Manasseh,", 6]
+    - ["of Manasse,", 6]
     - ["and", 7]
     - ["the ruler", 8, 9]
     - ["of the sons", 10, 11]
-    - ["of Manasseh", 12]
+    - ["of Manasse", 12]
     - ["Gamaliel", 13]
     - ["son", 14]
-    - ["of Pedahzur;", [15, name, "Φαδασούρ"]]
+    - ["of Phadasour;", [15, name, "Φαδασούρ"]]
 
 - verse: 21
   status: draft
@@ -362,14 +362,14 @@
     - ["the [ones] having pitched camp", 2, [3, pitch-camp, "παρεμβάλλω"]]
     - ["holding to", [4, hold-to, "ἔχω"]]
     - ["tribe", 5]
-    - ["of Benjamin,", 6]
+    - ["of Beniamin,", 6]
     - ["and", 7]
     - ["the ruler", 8, 9]
     - ["of the sons", 10, 11]
-    - ["of Benjamin", 12]
-    - ["Abidan", [13, name, "Ἀβειδάν"]]
+    - ["of Beniamin", 12]
+    - ["Abeidan", [13, name, "Ἀβειδάν"]]
     - ["son", 14]
-    - ["of Gideoni;", [15, name, "Γεδεωνεί"]]
+    - ["of Gedeonei;", [15, name, "Γεδεωνεί"]]
 
 - verse: 23
   status: draft
@@ -418,9 +418,9 @@
     - ["the ruler", 10, 11]
     - ["of the sons", 12, 13]
     - ["of Dan", [14, name, "Δάν"]]
-    - ["Ahiezer", [15, name, "Ἀχιέζερ"]]
+    - ["Achiezer", [15, name, "Ἀχιέζερ"]]
     - ["son", 16]
-    - ["of Ammishaddai;", [17, name, "Ἀμεισαδαί"]]
+    - ["of Ameisadai;", [17, name, "Ἀμεισαδαί"]]
 
 - verse: 26
   status: draft
@@ -443,14 +443,14 @@
     - ["holding to", [4, hold-to, "ἔχω"]]
     - ["him/it", 5]
     - ["of tribe", 6]
-    - ["of Asher,", 7]
+    - ["of Aser,", 7]
     - ["and", 8]
     - ["the ruler", 9, 10]
     - ["of the sons", 11, 12]
-    - ["of Asher", 13]
-    - ["Pagiel", [14, name, "Φαγαιήλ"]]
+    - ["of Aser", 13]
+    - ["Phagaiel", [14, name, "Φαγαιήλ"]]
     - ["son", 15]
-    - ["of Ocran;", [16, name, "Ἐχράν"]]
+    - ["of Echran;", [16, name, "Ἐχράν"]]
 
 - verse: 28
   status: draft
@@ -472,14 +472,14 @@
     - ["the [ones] pitching camp", 2, [3, pitch-camp, "παρεμβάλλω"]]
     - ["holding to", [4, hold-to, "ἔχω"]]
     - ["tribe", 5]
-    - ["of Naphtali,", [6, name, "Νεφθαλεί"]]
+    - ["of Nephthalei,", [6, name, "Νεφθαλεί"]]
     - ["and", 7]
     - ["the ruler", 8, 9]
     - ["of the sons", 10, 11]
-    - ["of Naphtali", [12, name, "Νεφθαλεί"]]
-    - ["Ahira", [13, name, "Ἀχειρέ"]]
+    - ["of Nephthalei", [12, name, "Νεφθαλεί"]]
+    - ["Acheire", [13, name, "Ἀχειρέ"]]
     - ["son", 14]
-    - ["of Enan;", [15, enan, "Αἰνάν"]]
+    - ["of Ainan;", [15, enan, "Αἰνάν"]]
 
 - verse: 30
   status: draft
@@ -542,7 +542,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["the Levites", 1, [3, name, "Λευίτης"]]
+    - ["the Leuitai", 1, [3, name, "Λευίτης"]]
     - ["were not inspected together", 4, [5, inspect-together, "συνεπισκέπτομαι"]]
     - ["in", 6]
     - ["them,", 7]
@@ -550,7 +550,7 @@
     - ["[the]"]
     - ["Lord", 10]
     - ["commanded", 9]
-    - ["Moses.", [11, unrendered], 12]
+    - ["Moyses.", [11, unrendered], 12]
 
 - verse: 34
   status: draft
@@ -564,7 +564,7 @@
     - ["[the]"]
     - ["Lord", 9]
     - ["directed", 8]
-    - ["Moses;", [10, unrendered], 11]
+    - ["Moyses;", [10, unrendered], 11]
     - ["so", 12]
     - ["they pitched camp", [13, pitch-camp, "παρεμβάλλω"]]
     - ["according to", 14]

@@ -12,7 +12,7 @@
     - ["Lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["saying", 6]
 
 - verse: 2
@@ -24,7 +24,7 @@
     - ["and", 4]
     - ["let them survey", [5, survey, "κατασκέπτομαι"]]
     - ["the land", 6, [7, land]]
-    - ["of the Canaanites,", 8, [9, name, "Χαναναῖος"]]
+    - ["of the Chananaioi,", 8, [9, name, "Χαναναῖος"]]
     - ["which", 10]
     - ["I", 11]
     - ["give", 12]
@@ -51,13 +51,13 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 4]
+    - ["Moyses", 4]
     - ["sent", 2]
     - ["them", 3]
     - ["out", {cont: 2}]
     - ["out of", 5]
     - ["the wilderness", 6, 7]
-    - ["Paran", [8, name, "Φαράν"]]
+    - ["Pharan", [8, name, "Φαράν"]]
     - ["through", 9]
     - ["voice", 10]
     - ["of [the] Lord;", 11]
@@ -78,91 +78,91 @@
     - ["their", [3, absorbed], 5]
     - ["names;", 4]
     - ["of the tribe", 6, 7]
-    - ["of Reuben,", 8]
-    - ["Samuel", 9]
+    - ["of Rhouben,", 8]
+    - ["Samouel", 9]
     - ["son", 10]
-    - ["of Zaccur.", [11, name, "Ζάκχυρ"]]
+    - ["of Zakchyr.", [11, name, "Ζάκχυρ"]]
 
 - verse: 5
   status: draft
   literal:
     - ["Of the tribe", 1, 2]
-    - ["of Simeon,", 3]
-    - ["Shaphat", [4, name, "Σαφάτ"]]
+    - ["of Symeon,", 3]
+    - ["Saphat", [4, name, "Σαφάτ"]]
     - ["son", 5]
-    - ["of Hori;", [6, name, "Σουρεί"]]
+    - ["of Sourei;", [6, name, "Σουρεί"]]
 
 - verse: 6
   status: draft
   literal:
     - ["of the tribe", 1, 2]
-    - ["of Judah,", 3]
-    - ["Caleb", [4, name, "Χαλέβ"]]
+    - ["of Ioudas,", 3]
+    - ["Chaleb", [4, name, "Χαλέβ"]]
     - ["son", 5]
-    - ["of Jephunneh;", [6, name, "Ἰεφοννή"]]
+    - ["of Iephonne;", [6, name, "Ἰεφοννή"]]
 
 - verse: 7
   status: draft
   literal:
     - ["of the tribe", 1, 2]
     - ["of Issachar,", 3]
-    - ["Igal", [4, name, "Ἰλαάλ"]]
+    - ["Ilaal", [4, name, "Ἰλαάλ"]]
     - ["son", 5]
-    - ["of Joseph;", 6]
+    - ["of Ioseph;", 6]
 
 - verse: 8
   status: draft
   literal:
     - ["of the tribe", 1, 2]
     - ["of Ephraim,", 3]
-    - ["Hoshea", [4, name, "Αὑσή"]]
+    - ["Hause", [4, name, "Αὑσή"]]
     - ["son", 5]
-    - ["of Nun;", [6, name, "Ναυή"]]
+    - ["of Naue;", [6, name, "Ναυή"]]
 
 - verse: 9
   status: draft
   literal:
     - ["of the tribe", 1, 2]
-    - ["of Benjamin,", 3]
-    - ["Palti", [4, name, "Φαλτεί"]]
+    - ["of Beniamin,", 3]
+    - ["Phaltei", [4, name, "Φαλτεί"]]
     - ["son", 5]
-    - ["of Raphu;", [6, name, "Ῥαφού"]]
+    - ["of Rhaphou;", [6, name, "Ῥαφού"]]
 
 - verse: 10
   status: draft
   literal:
     - ["of the tribe", 1, 2]
-    - ["of Zebulun,", 3]
-    - ["Gaddiel", [4, name, "Γουδιήλ"]]
+    - ["of Zaboulon,", 3]
+    - ["Goudiel", [4, name, "Γουδιήλ"]]
     - ["son", 5]
-    - ["of Sodi;", [6, name, "Σουδεί"]]
+    - ["of Soudei;", [6, name, "Σουδεί"]]
 
 - verse: 11
   status: draft
   literal:
     - ["of the tribe", 1, 2]
-    - ["of Joseph", 3]
+    - ["of Ioseph", 3]
     - ["of the sons", 4, 5]
-    - ["of Manasseh,", 6]
-    - ["Gaddi", [7, gaddi, "Γαδδεί"]]
+    - ["of Manasse,", 6]
+    - ["Gaddei", [7, gaddi, "Γαδδεί"]]
     - ["son", 8]
-    - ["of Susi;", [9, name, "Σουσεί"]]
+    - ["of Sousei;", [9, name, "Σουσεί"]]
 
 - verse: 12
   status: draft
   literal:
     - ["of the tribe", 1, 2]
     - ["of Dan,", [3, name, "Δάν"]]
-    - ["Ammiel", [4, name, "Ἀμειήλ"]]
+    - ["Ameiel", [4, name, "Ἀμειήλ"]]
     - ["son", 5]
-    - ["of Gemalli;", [6, name, "Γαμαί"]]
+    - ["of Gamai;", [6, name, "Γαμαί"]]
 
 - verse: 13
   status: draft
   literal:
     - ["of the tribe", 1, 2]
-    - ["of Asher,", 3]
-    - ["Sethur", [4, name, "Σαθούρ"]]
+    - ["of Aser,", 3]
+    - ["Sathour", [4, name, "Σαθούρ"]]
     - ["son", 5]
     - ["of Michael;", [6, name, "Μιχαήλ"]]
 
@@ -170,19 +170,19 @@
   status: draft
   literal:
     - ["of the tribe", 1, 2]
-    - ["of Naphtali,", [3, name, "Νεφθαλεί"]]
-    - ["Nahbi", [4, name, "Ναβεί"]]
+    - ["of Nephthalei,", [3, name, "Νεφθαλεί"]]
+    - ["Nabei", [4, name, "Ναβεί"]]
     - ["son", 5]
-    - ["of Vophsi;", [6, name, "Ἰαβεί"]]
+    - ["of Iabei;", [6, name, "Ἰαβεί"]]
 
 - verse: 15
   status: draft
   literal:
     - ["of the tribe", 1, 2]
     - ["of Gad,", 3]
-    - ["Gaddiel", [4, name, "Γουδιήλ"]]
+    - ["Goudiel", [4, name, "Γουδιήλ"]]
     - ["son", 5]
-    - ["of Machi.", [6, name, "Μακχί"]]
+    - ["of Makchi.", [6, name, "Μακχί"]]
 
 - verse: 16
   status: draft
@@ -192,28 +192,28 @@
     - ["names", [2, absorbed], 3]
     - ["of the men", 4, 5]
     - ["whom", 6]
-    - ["Moses", 8]
+    - ["Moyses", 8]
     - ["sent", 7]
     - ["to survey", [9, survey, "κατασκέπτομαι"]]
     - ["the land.", 10, [11, land]]
     - ["And", 12]
-    - ["Moses", 14]
+    - ["Moyses", 14]
     - ["named", [13, name, "ἐπονομάζω"]]
-    - ["Hoshea", [15, unrendered], [16, name, "Αὑσή"]]
+    - ["Hause", [15, unrendered], [16, name, "Αὑσή"]]
     - ["son", 17]
-    - ["of Nun", [18, name, "Ναυή"]]
-    - ["Joshua.", 19]
+    - ["of Naue", [18, name, "Ναυή"]]
+    - ["Iesous.", 19]
 
 - verse: 17
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 4]
+    - ["Moyses", 4]
     - ["sent", 2]
     - ["them", 3]
     - ["to survey", [5, survey, "κατασκέπτομαι"]]
     - ["the land", 6, [7, land]]
-    - ["of Canaan", 8]
+    - ["of Chanaan", 8]
     - ["and", 9]
     - ["said", 10]
     - ["to", [11, to]]
@@ -326,11 +326,11 @@
     - ["the land", 4, [5, land]]
     - ["from", 6]
     - ["the wilderness", 7, 8]
-    - ["Zin", [9, zin, "Σείν"]]
+    - ["Sein", [9, zin, "Σείν"]]
     - ["until", 10]
-    - ["Rehob,", 11]
+    - ["Rhaab,", 11]
     - ["of entering", 12]
-    - ["Hamath.", [13, name, "Ἑφαάθ"]]
+    - ["Hephaath.", [13, name, "Ἑφαάθ"]]
 
 - verse: 22
   status: draft
@@ -342,25 +342,25 @@
     - ["and", 6]
     - ["came", 7]
     - ["until", 8]
-    - ["Hebron,", [9, name, "Χεβρών"]]
+    - ["Chebron,", [9, name, "Χεβρών"]]
     - ["and", 10]
     - ["there", 11]
     - ["[were]"]
-    - ["Ahiman", [12, name, "Ἀχειμάν"]]
+    - ["Acheiman", [12, name, "Ἀχειμάν"]]
     - ["and", 13]
-    - ["Sheshai", [14, name, "Σεσσεί"]]
+    - ["Sessei", [14, name, "Σεσσεί"]]
     - ["and", 15]
-    - ["Talmai,", [16, name, "Θελαμείν"]]
+    - ["Thelamein,", [16, name, "Θελαμείν"]]
     - ["generations", 17]
-    - ["of Anak;", [18, name, "Ἐνάκ"]]
+    - ["of Enak;", [18, name, "Ἐνάκ"]]
     - ["and", 19]
-    - ["Hebron", [20, name, "Χεβρών"]]
+    - ["Chebron", [20, name, "Χεβρών"]]
     - ["in seven", 21]
     - ["years", 22]
     - ["was built", 23]
     - ["before", 24]
     - ["Tanis", [25, unrendered], [26, name, "Τάνις"]]
-    - ["of Egypt.", 27]
+    - ["of Aigyptos.", 27]
 
 - verse: 23
   status: draft
@@ -430,7 +430,7 @@
     - ["having gone", 2]
     - ["they came", 3]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["and", 6]
     - ["Aaron", 7]
     - ["and", 8]
@@ -441,8 +441,8 @@
     - ["of Israel", 13]
     - ["into", 14]
     - ["the wilderness", 15, 16]
-    - ["Paran", [17, name, "Φαράν"]]
-    - ["Kadesh;", [18, name, "Καδής"]]
+    - ["Pharan", [17, name, "Φαράν"]]
+    - ["Kades;", [18, name, "Καδής"]]
     - ["and", 19]
     - ["they answered", 20]
     - ["to them", 21]
@@ -500,7 +500,7 @@
     - ["exceedingly,", 17]
     - ["and", 18]
     - ["the generation", 19, 20]
-    - ["of Anak", [21, name, "Ἐνάκ"]]
+    - ["of Enak", [21, name, "Ἐνάκ"]]
     - ["we have seen", 22]
     - ["there;", 23]
 
@@ -515,18 +515,18 @@
     - ["to", [7, attributive], [8, to]]
     - ["south,", 9]
     - ["and", 10]
-    - ["the Hittite", 11, [12, name, "Χετταῖος"]]
+    - ["the Chettaios", 11, [12, name, "Χετταῖος"]]
     - ["and", 13]
-    - ["the Hivite", 14, [15, name, "Εὑαῖος"]]
+    - ["the Heuaios", 14, [15, name, "Εὑαῖος"]]
     - ["and", 16]
-    - ["the Jebusite", 17, [18, name, "Ἰεβουσαῖος"]]
+    - ["the Iebousaios", 17, [18, name, "Ἰεβουσαῖος"]]
     - ["and", 19]
-    - ["the Amorite", 20, [21, name, "Ἀμορραῖος"]]
+    - ["the Amorraios", 20, [21, name, "Ἀμορραῖος"]]
     - ["resides", 22]
     - ["in", 23]
     - ["the hill country,", 24, 25]
     - ["and", 26]
-    - ["the Canaanite", 27, [28, name, "Χαναναῖος"]]
+    - ["the Chananaios", 27, [28, name, "Χαναναῖος"]]
     - ["resides", 29]
     - ["beside", 30]
     - ["sea.", 31]
@@ -535,11 +535,11 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Caleb", [3, name, "Χαλέβ"]]
+    - ["Chaleb", [3, name, "Χαλέβ"]]
     - ["silenced", [2, silence, "κατασιωπάω"]]
     - ["the people", 4, 5]
     - ["to", [6, to]]
-    - ["Moses", 7]
+    - ["Moyses", 7]
     - ["and", 8]
     - ["said", 9]
     - ["to him,", 10]

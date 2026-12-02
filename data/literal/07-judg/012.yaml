@@ -18,7 +18,7 @@
     - ["and", 9]
     - ["said", 10]
     - ["to", [11, to]]
-    - ["Jephthah,", 12]
+    - ["Iephthae,", 12]
     - ["Because of", [13, because-of]]
     - ["what", 14]
     - ["did you pass by", [15, pass-by, "παρέρχομαι"]]
@@ -44,7 +44,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Jephthah", 3]
+    - ["Iephthae", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["them,", 5]
@@ -115,17 +115,17 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Jephthah", 3]
+    - ["Iephthae", 3]
     - ["grouped together", [2, group-together, "συστρέφω"]]
     - ["all", 5]
     - ["the men", 4, 6]
-    - ["of Gilead", [7, name, "Γαλαάδ"]]
+    - ["of Galaad", [7, name, "Γαλαάδ"]]
     - ["and", 8]
     - ["lined up", [9, line-up, "παρατάσσω"]]
     - ["against Ephraim;", [10, unrendered], 11]
     - ["and", 12]
     - ["men", 14]
-    - ["of Gilead", [15, name, "Γαλαάδ"]]
+    - ["of Galaad", [15, name, "Γαλαάδ"]]
     - ["struck", [13, strike, "πατάσσω"]]
     - ["Ephraim,", [16, unrendered], 17]
     - ["because", [18, because]]
@@ -134,21 +134,21 @@
     - ["said,", 19]
     - ["You", 24]
     - ["[are]"]
-    - ["Gilead", [25, name, "Γαλαάδ"]]
+    - ["Galaad", [25, name, "Γαλαάδ"]]
     - ["in [the] midst", 26, [27, midst]]
     - ["of Ephraim", [28, unrendered], 29]
     - ["and", 30]
     - ["in [the] midst", 31, [32, midst]]
-    - ["of Manasseh.", [33, unrendered], 34]
+    - ["of Manasse.", [33, unrendered], 34]
 
 - verse: 5
   status: draft
   literal:
     - ["And", 1]
-    - ["Gilead", [3, name, "Γαλαάδ"]]
+    - ["Galaad", [3, name, "Γαλαάδ"]]
     - ["overtook first", [2, overtake-first, "προκαταλαμβάνω"]]
     - ["the crossings", 4, [5, crossing, "διάβασις"]]
-    - ["of Jordan", [6, unrendered], 7]
+    - ["of Iordanes", [6, unrendered], 7]
     - ["of Ephraim;", [8, unrendered], 9]
     - ["and", 10]
     - ["the [ones] being rescued", 13, [14, rescue, "διασῴζω"]]
@@ -158,11 +158,11 @@
     - ["Let us go across;", [16, go-across, "διαβαίνω"]]
     - ["and", 17]
     - ["the men", 20, 21]
-    - ["of Gilead", [22, name, "Γαλαάδ"]]
+    - ["of Galaad", [22, name, "Γαλαάδ"]]
     - ["said", 18]
     - ["to them,", 19]
     - ["Are you", [23, question], 25]
-    - ["Ephrathite?", [24, name, "Ἐφραθίτης"]]
+    - ["Ephrathites?", [24, name, "Ἐφραθίτης"]]
     - ["And", 26]
     - ["he/she/it said,", 27]
     - ["Not.", 28]
@@ -188,7 +188,7 @@
     - ["him/it", 18]
     - ["to", [19, to]]
     - ["the crossings", 20, [21, crossing, "διάβασις"]]
-    - ["of Jordan;", [22, unrendered], 23]
+    - ["of Iordanes;", [22, unrendered], 23]
     - ["and", 24]
     - ["they fell", 25]
     - ["in", 26]
@@ -204,14 +204,14 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Jephthah", 3]
+    - ["Iephthae", 3]
     - ["judged", 2]
     - ["Israel", [4, unrendered], 5]
     - ["sixty", 6]
     - ["years;", 7]
     - ["and", 8]
-    - ["Jephthah", 10]
-    - ["the Gileadite", 11, [12, name, "Γαλααδίτης"]]
+    - ["Iephthae", 10]
+    - ["the Galaadites", 11, [12, name, "Γαλααδίτης"]]
     - ["died,", 9]
     - ["and", 13]
     - ["was buried", 14]
@@ -219,19 +219,19 @@
     - ["his", 17]
     - ["city", 16]
     - ["in", 18]
-    - ["Gilead.", [19, name, "Γαλαάδ"]]
+    - ["Galaad.", [19, name, "Γαλαάδ"]]
 
 - verse: 8
   status: draft
   literal:
     - ["And", 1]
-    - ["Ibzan", [7, name, "Ἀβαισάν"]]
+    - ["Abaisan", [7, name, "Ἀβαισάν"]]
     - ["judged", 2]
     - ["after", [3, after]]
     - ["him", 4]
     - ["Israel", [5, unrendered], 6]
     - ["from", 8]
-    - ["Bethlehem.", [9, name, "Βηθλέεμ"]]
+    - ["Bethleem.", [9, name, "Βηθλέεμ"]]
 
 - verse: 9
   status: draft
@@ -264,19 +264,19 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Ibzan", [3, name, "Ἀβαισάν"]]
+    - ["Abaisan", [3, name, "Ἀβαισάν"]]
     - ["died,", 2]
     - ["and", 4]
     - ["was buried", 5]
     - ["in", 6]
-    - ["Bethlehem.", [7, name, "Βηθλέεμ"]]
+    - ["Bethleem.", [7, name, "Βηθλέεμ"]]
 
 - verse: 11
   status: draft
   literal:
     - ["And", 1]
-    - ["Elon", [7, name, "Αἰλώμ"]]
-    - ["the Zebulunite", 8, [9, name, "Ζαβουλωνίτης"]]
+    - ["Ailom", [7, name, "Αἰλώμ"]]
+    - ["the Zaboulonites", 8, [9, name, "Ζαβουλωνίτης"]]
     - ["judged", 2]
     - ["after", [3, after]]
     - ["him", 4]
@@ -288,16 +288,16 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Elon", [3, name, "Αἰλώμ"]]
-    - ["the Zebulunite", 4, [5, name, "Ζαβουλωνίτης"]]
+    - ["Ailom", [3, name, "Αἰλώμ"]]
+    - ["the Zaboulonites", 4, [5, name, "Ζαβουλωνίτης"]]
     - ["died,", 2]
     - ["and", 6]
     - ["was buried", 7]
     - ["in", 8]
-    - ["Elon", [9, name, "Αἰλώμ"]]
+    - ["Ailom", [9, name, "Αἰλώμ"]]
     - ["in", 10]
     - ["land", [11, land]]
-    - ["of Zebulun.", 12]
+    - ["of Zaboulon.", 12]
 
 - verse: 13
   status: draft
@@ -305,8 +305,8 @@
     - ["And", 1]
     - ["Abdon", [7, name, "Ἀβδών"]]
     - ["son", 8]
-    - ["of Hillel", [9, name, "Ἑλλήλ"]]
-    - ["the Pirathonite", 10, [11, name, "Φαραθωνίτης"]]
+    - ["of Hellel", [9, name, "Ἑλλήλ"]]
+    - ["the Pharathonites", 10, [11, name, "Φαραθωνίτης"]]
     - ["judged", 2]
     - ["after", [3, after]]
     - ["him", 4]
@@ -340,13 +340,13 @@
     - ["And", 1]
     - ["Abdon", [3, name, "Ἀβδών"]]
     - ["son", 4]
-    - ["of Hillel", [5, name, "Ἑλλήλ"]]
-    - ["the Pirathonite", 6, [7, name, "Φαραθωνίτης"]]
+    - ["of Hellel", [5, name, "Ἑλλήλ"]]
+    - ["the Pharathonites", 6, [7, name, "Φαραθωνίτης"]]
     - ["died,", 2]
     - ["and", 8]
     - ["was buried", 9]
     - ["in", 10]
-    - ["Pirathon", [11, name, "Φαραθώμ"]]
+    - ["Pharathom", [11, name, "Φαραθώμ"]]
     - ["in", 12]
     - ["land", [13, land]]
     - ["of Ephraim", 14]

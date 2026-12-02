@@ -8,26 +8,26 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Korah", 3]
+    - ["Kore", 3]
     - ["son", 4]
-    - ["of Izhar", [5, name, "Ἰσσαάρ"]]
+    - ["of Issaar", [5, name, "Ἰσσαάρ"]]
     - ["son", 6]
-    - ["of Kohath", [7, name, "Καάθ"]]
+    - ["of Kaath", [7, name, "Καάθ"]]
     - ["son", 8]
-    - ["of Levi", 9]
+    - ["of Leui", 9]
     - ["spoke,", 2]
     - ["and", 10]
     - ["Dathan", [11, name, "Δαθάν"]]
     - ["and", 12]
-    - ["Abiram", [13, name, "Ἀβειρών"]]
+    - ["Abeiron", [13, name, "Ἀβειρών"]]
     - ["sons", 14]
     - ["of Eliab,", [15, name, "Ἐλιάβ"]]
     - ["and", 16]
-    - ["On", [17, name, "Αὐν"]]
+    - ["Aun", [17, name, "Αὐν"]]
     - ["son", 18]
-    - ["of Peleth", [19, name, "Φάλεθ"]]
+    - ["of Phaleth", [19, name, "Φάλεθ"]]
     - ["son", 20]
-    - ["of Reuben;", 21]
+    - ["of Rhouben;", 21]
 
 - verse: 2
   status: draft
@@ -35,7 +35,7 @@
     - ["and", 1]
     - ["they stood up", 2]
     - ["in front of", 3]
-    - ["Moses,", 4]
+    - ["Moyses,", 4]
     - ["and", 5]
     - ["men", 6]
     - ["of the sons", 7, 8]
@@ -56,7 +56,7 @@
   literal:
     - ["they stood together", [1, stand-together, "συνίστημι"]]
     - ["behind", 2]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["and", 4]
     - ["Aaron", 5]
     - ["and", 6]
@@ -87,7 +87,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["having heard", 2]
     - ["fell", 4]
     - ["upon", 5]
@@ -99,7 +99,7 @@
     - ["and", 1]
     - ["he/she/it spoke", 2]
     - ["to", [3, to]]
-    - ["Korah", 4]
+    - ["Kore", 4]
     - ["and", 5]
     - ["to", [6, to]]
     - ["all", 7]
@@ -135,7 +135,7 @@
     - ["to you", 4]
     - ["yourselves", [5, intensive]]
     - ["firepans,", [6, firepan, "πυρεῖον"]]
-    - ["Korah", 7]
+    - ["Kore", 7]
     - ["and", 8]
     - ["all", 9]
     - ["his", 12]
@@ -170,20 +170,20 @@
     - ["let him/her/it be made sufficient", [23, make-sufficient, "ἱκανόω"]]
     - ["to you,", 24]
     - ["sons", 25]
-    - ["of Levi.", 26]
+    - ["of Leui.", 26]
 
 - verse: 8
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Korah,", 5]
+    - ["Kore,", 5]
     - ["Hearken", [6, hearken, "εἰσακούω"]]
     - ["to me,", 7]
     - ["sons", 8]
-    - ["of Levi.", 9]
+    - ["of Leui.", 9]
 
 - verse: 9
   status: draft
@@ -229,7 +229,7 @@
     - ["your", 8]
     - ["brothers", [6, absorbed], 7]
     - ["sons", 9]
-    - ["of Levi", 10]
+    - ["of Leui", 10]
     - ["with", 11]
     - ["you?", 12]
     - ["And", 13]
@@ -262,12 +262,12 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["sent", 2]
     - ["to call", 4]
     - ["Dathan", [5, name, "Δαθάν"]]
     - ["and", 6]
-    - ["Abiram", [7, name, "Ἀβειρών"]]
+    - ["Abeiron", [7, name, "Ἀβειρών"]]
     - ["sons", 8]
     - ["of Eliab.", [9, name, "Ἐλιάβ"]]
     - ["And", 10]
@@ -330,7 +330,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["was indignant", [2, be-indignant, "βαρυθυμέω"]]
     - ["exceedingly,", 4]
     - ["and", 5]
@@ -356,10 +356,10 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Korah,", 5]
+    - ["Kore,", 5]
     - ["Sanctify", 6]
     - ["your", 9]
     - ["gathering,", [7, absorbed], 8]
@@ -428,7 +428,7 @@
     - ["it", 15]
     - ["incense;", [16, incense, "θυμίαμα"]]
     - ["and", 17]
-    - ["Moses", 26]
+    - ["Moyses", 26]
     - ["and", 27]
     - ["Aaron", 28]
     - ["stood", 18]
@@ -441,7 +441,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Korah", 5]
+    - ["Kore", 5]
     - ["rallied", [2, rally, "ἐπισυνίστημι"]]
     - ["upon", 3]
     - ["them", 4]
@@ -467,7 +467,7 @@
     - ["Lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["and", 6]
     - ["Aaron", 7]
     - ["saying", 8]
@@ -519,7 +519,7 @@
     - ["Lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["saying", 6]
 
 - verse: 24
@@ -532,20 +532,20 @@
     - ["round about", 6]
     - ["from", 7]
     - ["the gathering", 8, 9]
-    - ["of Korah.", 10]
+    - ["of Kore.", 10]
 
 - verse: 25
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["stood up", 2]
     - ["and", 4]
     - ["went", 5]
     - ["to", [6, to]]
     - ["Dathan", [7, name, "Δαθάν"]]
     - ["and", 8]
-    - ["Abiram,", [9, name, "Ἀβειρών"]]
+    - ["Abeiron,", [9, name, "Ἀβειρών"]]
     - ["and", 10]
     - ["they traveled together", [11, travel-together, "συμπορεύομαι"]]
     - ["with", 12]
@@ -588,12 +588,12 @@
     - ["they withdrew", 2]
     - ["from", 3]
     - ["the tent", 4, 5]
-    - ["of Korah", 6]
+    - ["of Kore", 6]
     - ["round about;", 7]
     - ["and", 8]
     - ["Dathan", [9, name, "Δαθάν"]]
     - ["and", 10]
-    - ["Abiram", [11, name, "Ἀβειρών"]]
+    - ["Abeiron", [11, name, "Ἀβειρών"]]
     - ["went forth,", 12]
     - ["and", 13]
     - ["had stood", [14, stand, "ἵστημι"]]
@@ -615,7 +615,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["said,", 2]
     - ["In", 4]
     - ["this", 5]
@@ -731,7 +731,7 @@
     - ["the humans", 14, 15]
     - ["being", [16, attributive], 17]
     - ["with", 18]
-    - ["Korah", 19]
+    - ["Kore", 19]
     - ["and", 20]
     - ["their", 23]
     - ["livestock.", [21, absorbed], 22]
@@ -804,7 +804,7 @@
     - ["Lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
 
 - verse: 37
   status: draft
@@ -902,7 +902,7 @@
     - ["and", 22]
     - ["will not be", 23, 24]
     - ["as if", 25]
-    - ["Korah", 26]
+    - ["Kore", 26]
     - ["and", 27]
     - ["his", 30]
     - ["insurrection;", [28, absorbed], [29, insurrection, "ἐπισύστασις"]]
@@ -912,7 +912,7 @@
     - ["spoke", 32]
     - ["in", 34]
     - ["hand", 35]
-    - ["of Moses", 36]
+    - ["of Moyses", 36]
     - ["to him.", 37]
 
 - verse: 41
@@ -924,7 +924,7 @@
     - ["murmured", 2]
     - ["to the tomorrow", 6, 7]
     - ["upon", 8]
-    - ["Moses", 9]
+    - ["Moyses", 9]
     - ["and", 10]
     - ["Aaron", 11]
     - ["saying,", 12]
@@ -942,7 +942,7 @@
     - ["the gathering's", [4, infinitive], 6, 7]
     - ["banding together", [5, band-together, "ἐπισυστρέφω"]]
     - ["upon", 8]
-    - ["Moses", 9]
+    - ["Moyses", 9]
     - ["and", 10]
     - ["Aaron,", 11]
     - ["and", 12]
@@ -964,7 +964,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["and", 4]
     - ["Aaron", 5]
     - ["went in", 2]
@@ -981,7 +981,7 @@
     - ["Lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["and", 6]
     - ["Aaron", 7]
     - ["saying", 8]
@@ -1008,7 +1008,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["Aaron,", 5]
@@ -1053,7 +1053,7 @@
     - ["Aaron", 3]
     - ["took", 2]
     - ["even as", 4]
-    - ["Moses", 7]
+    - ["Moyses", 7]
     - ["spoke", 5]
     - ["to him,", 6]
     - ["and", 8]
@@ -1106,7 +1106,7 @@
     - ["apart from", 14]
     - ["the [ones] having died", 15, [16, die, "θνῄσκω"]]
     - ["on account of", 17]
-    - ["Korah.", 18]
+    - ["Kore.", 18]
 
 - verse: 50
   status: draft
@@ -1115,7 +1115,7 @@
     - ["Aaron", 3]
     - ["turned again", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["upon", 6]
     - ["the door", 7, 8]
     - ["of the tent", 9, 10]

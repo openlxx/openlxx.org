@@ -21,7 +21,7 @@
     - ["and", 16]
     - ["the priests", 17, 18]
     - ["and", 19]
-    - ["the Levites", 20, [21, name, "Λευίτης"]]
+    - ["the Leuitai", 20, [21, name, "Λευίτης"]]
     - ["were not detached", 11, 12]
     - ["from", 22]
     - ["peoples", 23]
@@ -29,15 +29,15 @@
     - ["in", 26]
     - ["their", 28]
     - ["estrangements;", [27, estrangement, "μάκρυμμα"]]
-    - ["to Canaanite,", [29, unrendered], [30, name, "Χανανεί"]]
-    - ["Hittite,", [31, unrendered], [32, name, "Ἑθεί"]]
-    - ["Perizzite,", [33, unrendered], [34, name, "Φερεσθεί"]]
-    - ["Jebusite,", [35, unrendered], [36, name, "Ἰεβουσεί"]]
-    - ["Ammonite,", [37, unrendered], [38, name, "Ἀμμωνεί"]]
+    - ["to Chananei,", [29, unrendered], [30, name, "Χανανεί"]]
+    - ["Hethei,", [31, unrendered], [32, name, "Ἑθεί"]]
+    - ["Pheresthei,", [33, unrendered], [34, name, "Φερεσθεί"]]
+    - ["Iebousei,", [35, unrendered], [36, name, "Ἰεβουσεί"]]
+    - ["Ammonei,", [37, unrendered], [38, name, "Ἀμμωνεί"]]
     - ["Moab,", [39, unrendered], [40, name, "Μωάβ"]]
-    - ["Egyptian", [41, unrendered], [42, name, "Μοσερεί"]]
+    - ["Moserei", [41, unrendered], [42, name, "Μοσερεί"]]
     - ["and", 43]
-    - ["Amorite;", [44, unrendered], [45, name, "Ἀμορεί"]]
+    - ["Amorei;", [44, unrendered], [45, name, "Ἀμορεί"]]
 
 - verse: 2
   status: draft
@@ -274,7 +274,7 @@
     - ["mercy", 20]
     - ["in sight of", 21]
     - ["kings", 22]
-    - ["of Persians,", [23, name, "Πέρσης"]]
+    - ["of Persai,", [23, name, "Πέρσης"]]
     - ["to give", 24]
     - ["to us", 25]
     - ["making alive,", [26, making-alive, "ζωοποίησις"]]
@@ -292,10 +292,10 @@
     - ["to us", 43]
     - ["fence", 44]
     - ["in", 45]
-    - ["Judah", 46]
+    - ["Ioudas", 46]
     - ["and", 47]
     - ["in", 48]
-    - ["Jerusalem.", [49, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem.", [49, name, "Ἰερουσαλήμ"]]
 
 - verse: 10
   status: draft

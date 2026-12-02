@@ -10,7 +10,7 @@
     - ["But", 2]
     - ["they departed", [1, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Elim,", [4, name, "Αἰλείμ"]]
+    - ["Aileim,", [4, name, "Αἰλείμ"]]
     - ["and", 5]
     - ["every", [7, every]]
     - ["gathering", 8]
@@ -19,14 +19,14 @@
     - ["came", [6, come, "ἔρχομαι"]]
     - ["into", 11]
     - ["the wilderness", 12, 13]
-    - ["Sin,", [14, name, "Σείν"]]
+    - ["Sein,", [14, name, "Σείν"]]
     - ["which", 15]
     - ["is", 16]
     - ["between", 17, 18]
-    - ["Elim", [19, name, "Αἰλείμ"]]
+    - ["Aileim", [19, name, "Αἰλείμ"]]
     - ["and", 20]
     - ["between", 21, 22]
-    - ["Sinai.", [23, name, "Σεινά"]]
+    - ["Seina.", [23, name, "Σεινά"]]
     - ["But", 25]
     - ["on the fifteenth", 24, [26, fifteenth, "πεντεκαιδέκατος"]]
     - ["day", 27]
@@ -36,7 +36,7 @@
     - ["having gone forth", [32, go-forth, "ἐξέρχομαι"]]
     - ["out of", 34]
     - ["land", [35, land]]
-    - ["of Egypt", 36]
+    - ["of Aigyptos", 36]
 
 - verse: 2
   status: draft
@@ -47,7 +47,7 @@
     - ["of Israel", 5]
     - ["was grumbling", [1, grumble, "διαγογγύζω"]]
     - ["upon", 6]
-    - ["Moses", 7]
+    - ["Moyses", 7]
     - ["and", 8]
     - ["Aaron;", 9]
 
@@ -68,7 +68,7 @@
     - ["Lord", 12]
     - ["in", 13]
     - ["land", [14, land]]
-    - ["Egypt,", 15]
+    - ["Aigyptos,", 15]
     - ["whenever", 16]
     - ["we sat", [17, sit, "καθίζω"]]
     - ["upon", 18]
@@ -101,7 +101,7 @@
     - ["Lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
-    - ["Moses,", 5]
+    - ["Moyses,", 5]
     - ["Behold", [6, behold]]
     - ["I", 7]
     - ["rain down", [8, rain-down, "ὕω"]]
@@ -154,7 +154,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["and", 4]
     - ["Aaron", 5]
     - ["said", 2]
@@ -173,7 +173,7 @@
     - ["out", {cont: 15}]
     - ["out of", 17]
     - ["land", [18, land]]
-    - ["of Egypt,", 19]
+    - ["of Aigyptos,", 19]
 
 - verse: 7
   status: draft
@@ -202,7 +202,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["said,", 2]
     - ["In", 4]
     - ["[the]"]
@@ -247,7 +247,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Aaron,", 5]
@@ -294,7 +294,7 @@
     - ["Lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["saying", 6]
 
 - verse: 12
@@ -378,7 +378,7 @@
     - ["what", 17]
     - ["was.", 18]
     - ["But", 20]
-    - ["Moses", 21]
+    - ["Moyses", 21]
     - ["said", 19]
     - ["to them,", 22]
     - ["This", 23]
@@ -460,7 +460,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["them,", 5]
@@ -477,7 +477,7 @@
   literal:
     - ["And", 1]
     - ["they did not hearken", 2, [3, hearken, "εἰσακούω"]]
-    - ["to Moses,", 4]
+    - ["to Moyses,", 4]
     - ["rather", 5]
     - ["certain [ones]", [7, certain]]
     - ["left", 6]
@@ -491,7 +491,7 @@
     - ["and", 16]
     - ["reeked;", [17, reek, "ἐπόζω"]]
     - ["and", 18]
-    - ["Moses", 22]
+    - ["Moyses", 22]
     - ["was embittered", 19]
     - ["upon", 20]
     - ["them.", 21]
@@ -583,7 +583,7 @@
     - ["into", 5]
     - ["the morning,", 6, 7]
     - ["just as", 8]
-    - ["Moses", 11]
+    - ["Moyses", 11]
     - ["directed", 9]
     - ["them;", 10]
     - ["and", 12]
@@ -598,7 +598,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["said,", 1]
     - ["Eat", 4]
     - ["today;", 5]
@@ -651,7 +651,7 @@
     - ["Lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
-    - ["Moses,", 5]
+    - ["Moyses,", 5]
     - ["Until", 6]
     - ["what", 7]
     - ["do you not wish", 8, 9]
@@ -735,7 +735,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["said,", 1]
     - ["This", 4]
     - ["[is]"]
@@ -768,7 +768,7 @@
     - ["out", {cont: 32}]
     - ["out of", 35]
     - ["land", [36, land]]
-    - ["of Egypt.", 37]
+    - ["of Aigyptos.", 37]
 
 - verse: 33
   status: draft
@@ -809,7 +809,7 @@
     - ["[the]"]
     - ["Lord", 4]
     - ["directed", 3]
-    - ["Moses.", [5, unrendered], 6]
+    - ["Moyses.", [5, unrendered], 6]
     - ["And", 7]
     - ["Aaron", 9]
     - ["put away", [8, put-away, "ἀποτίθημι"]]
@@ -838,7 +838,7 @@
     - ["they arrived", 19]
     - ["into", 20]
     - ["part", 21]
-    - ["of Phoenicia.", [22, unrendered], 23]
+    - ["of Phoinike.", [22, unrendered], 23]
 
 - verse: 36
   status: draft

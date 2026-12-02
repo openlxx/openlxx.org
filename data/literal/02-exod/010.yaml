@@ -12,11 +12,11 @@
     - ["Lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["saying,", 6]
     - ["Go in", 7]
     - ["to", [8, to]]
-    - ["Pharaoh;", 9]
+    - ["Pharao;", 9]
     - ["for", 11]
     - ["I", 10]
     - ["hardened", [12, harden, "σκληρύνω"]]
@@ -48,7 +48,7 @@
     - ["children", [12, absorbed], 13]
     - ["as many as", 15]
     - ["I have mocked", [16, mock, "ἐμπαίζω"]]
-    - ["the Egyptians,", 17, [18, name, "Αἰγύπτιος"]]
+    - ["the Aigyptioi,", 17, [18, name, "Αἰγύπτιος"]]
     - ["and", 19]
     - ["my", 22]
     - ["signs", [20, absorbed], 21]
@@ -68,18 +68,18 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["and", 4]
     - ["Aaron", 5]
     - ["went in", 1]
     - ["in front of", 6]
-    - ["Pharaoh", 7]
+    - ["Pharao", 7]
     - ["and", 8]
     - ["they said", 9]
     - ["to him,", 10]
     - ["These", 11]
     - ["the Lord God", 13, 14, 15]
-    - ["of the Hebrews", 16, 17]
+    - ["of the Hebraioi", 16, 17]
     - ["says,", 12]
     - ["Until", 18]
     - ["what", 19]
@@ -162,7 +162,7 @@
     - ["in", 16]
     - ["every", [17, every]]
     - ["land", [18, land]]
-    - ["of the Egyptians", 19, 20]
+    - ["of the Aigyptioi", 19, 20]
     - ["will be filled,", [2, fill, "πίμπλημι"]]
     - ["which", 21]
     - ["never", 22]
@@ -182,18 +182,18 @@
     - ["this", 41]
     - ["day.", [39, absorbed], 40]
     - ["And", 42]
-    - ["Moses", 44]
+    - ["Moyses", 44]
     - ["having turned aside", [43, turn-aside, "ἐκκλίνω"]]
     - ["went forth", 45]
     - ["from", 46]
-    - ["Pharaoh.", 47]
+    - ["Pharao.", 47]
 
 - verse: 7
   status: draft
   literal:
     - ["And", 1]
     - ["the attendants", 3, [4, attendant, "θεράπων"]]
-    - ["of Pharaoh", 5]
+    - ["of Pharao", 5]
     - ["say", 2]
     - ["to", [6, to]]
     - ["him,", 7]
@@ -214,7 +214,7 @@
     - ["to know", 23]
     - ["you wish", 24]
     - ["that", 25]
-    - ["Egypt", 27]
+    - ["Aigyptos", 27]
     - ["has perished?", [26, perish, "ἀπόλλυμι"]]
 
 - verse: 8
@@ -223,11 +223,11 @@
     - ["And", 1]
     - ["they turned back", [2, turn-back, "ἀποστρέφω"]]
     - ["both", 4]
-    - ["Moses", [3, unrendered], 5]
+    - ["Moyses", [3, unrendered], 5]
     - ["and", 6]
     - ["Aaron", 7]
     - ["to", [8, to]]
-    - ["Pharaoh,", 9]
+    - ["Pharao,", 9]
     - ["and", 10]
     - ["he/she/it said", 11]
     - ["to them,", 12]
@@ -247,7 +247,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["says,", 2]
     - ["With", 4]
     - ["the youths", 5, [6, youth, "νεανίσκος"]]
@@ -317,7 +317,7 @@
     - ["out", {cont: 15}]
     - ["from", 18]
     - ["face", 19]
-    - ["of Pharaoh.", 20]
+    - ["of Pharao.", 20]
 
 - verse: 12
   status: draft
@@ -327,12 +327,12 @@
     - ["Lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
-    - ["Moses,", 5]
+    - ["Moyses,", 5]
     - ["Stretch out", 6]
     - ["the hand", 7, 8]
     - ["upon", 9]
     - ["land", [10, land]]
-    - ["of Egypt,", 11]
+    - ["of Aigyptos,", 11]
     - ["and", 12]
     - ["let", [13, go-up, "ἀναβαίνω"]]
     - ["locust", [14, locust, "ἀκρίς"]]
@@ -356,7 +356,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["lifted up", 2]
     - ["the staff", 4, 5]
     - ["into", 6]
@@ -391,13 +391,13 @@
     - ["upon", 4]
     - ["every", [5, every]]
     - ["land", [6, land]]
-    - ["of Egypt,", 7]
+    - ["of Aigyptos,", 7]
     - ["and", 8]
     - ["rested", 9]
     - ["upon", 10]
     - ["all", 11]
     - ["the borders", 12, 13]
-    - ["of Egypt", 14]
+    - ["of Aigyptos", 14]
     - ["much", 15]
     - ["exceedingly;", 16]
     - ["earlier", [17, earlier, "πρότερος"]]
@@ -446,16 +446,16 @@
     - ["of plain", [39, plain, "πεδίον"]]
     - ["in", 40]
     - ["land", [41, land]]
-    - ["of Egypt.", 42]
+    - ["of Aigyptos.", 42]
 
 - verse: 16
   status: draft
   literal:
     - ["But", 2]
-    - ["Pharaoh", 3]
+    - ["Pharao", 3]
     - ["was making haste", [1, make-haste, "κατασπεύδω"]]
     - ["to call", 4]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["and", 6]
     - ["Aaron", 7]
     - ["saying,", 8]
@@ -490,10 +490,10 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["went forth", 1]
     - ["from", 4]
-    - ["Pharaoh", 5]
+    - ["Pharao", 5]
     - ["and", 6]
     - ["petitioned", [7, petition, "εὔχομαι"]]
     - ["to", [8, to]]
@@ -526,7 +526,7 @@
     - ["in", 24]
     - ["all", 25]
     - ["land", [26, land]]
-    - ["of Egypt.", 27]
+    - ["of Aigyptos.", 27]
 
 - verse: 20
   status: draft
@@ -536,7 +536,7 @@
     - ["Lord", 3]
     - ["hardened", [2, harden, "σκληρύνω"]]
     - ["the heart", 4, 5]
-    - ["of Pharaoh,", 6]
+    - ["of Pharao,", 6]
     - ["and", 7]
     - ["he/she/it did not send out", 8, 9]
     - ["the sons", 10, 11]
@@ -550,7 +550,7 @@
     - ["Lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
-    - ["Moses,", 5]
+    - ["Moyses,", 5]
     - ["Stretch out", 6]
     - ["your", 9]
     - ["hand", [7, absorbed], 8]
@@ -562,7 +562,7 @@
     - ["come to be", {cont: 14}]
     - ["upon", 16]
     - ["land", [17, land]]
-    - ["of Egypt,", 18]
+    - ["of Aigyptos,", 18]
     - ["palpable", [19, palpable, "ψηλαφητός"]]
     - ["darkness.", 20]
 
@@ -570,7 +570,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["stretched out", 1]
     - ["the hand", 4, 5]
     - ["into", 6]
@@ -583,7 +583,7 @@
     - ["upon", 14]
     - ["all", 15]
     - ["land", [16, land]]
-    - ["of Egypt", 17]
+    - ["of Aigyptos", 17]
     - ["three", 18]
     - ["days;", 19]
 
@@ -620,9 +620,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Pharaoh", 3]
+    - ["Pharao", 3]
     - ["called", 2]
-    - ["Moses", 4]
+    - ["Moyses", 4]
     - ["and", 5]
     - ["Aaron", 6]
     - ["saying,", 7]
@@ -646,7 +646,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["said,", 2]
     - ["Rather", 4]
     - ["also", [5, also]]
@@ -697,7 +697,7 @@
     - ["Lord", 3]
     - ["hardened", [1, harden, "σκληρύνω"]]
     - ["the heart", 4, 5]
-    - ["of Pharaoh,", 6]
+    - ["of Pharao,", 6]
     - ["and", 7]
     - ["he/she/it did not wish", 8, 9]
     - ["to send", [10, send-out, "ἐξαποστέλλω"]]
@@ -708,7 +708,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Pharaoh", 3]
+    - ["Pharao", 3]
     - ["says,", 2]
     - ["Go away", [4, go-away, "ἀπέρχομαι"]]
     - ["from", 5]

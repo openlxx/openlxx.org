@@ -20,14 +20,14 @@
     - ["and", 13]
     - ["Achar", [15, name, "Ἀχάρ"]]
     - ["son", 16]
-    - ["of Carmi", [17, name, "Χαρμί"]]
+    - ["of Charmi", [17, name, "Χαρμί"]]
     - ["son", 18]
-    - ["of Zimri", [19, name, "Ζαμβρεί"]]
+    - ["of Zambrei", [19, name, "Ζαμβρεί"]]
     - ["son", 20]
-    - ["of Zerah", 21]
+    - ["of Zara", 21]
     - ["out of", 22]
     - ["the tribe", 23, 24]
-    - ["of Judah", 25]
+    - ["of Ioudas", 25]
     - ["took", 14]
     - ["from", 26]
     - ["the anathema;", 27, [28, anathema, "ἀνάθεμα"]]
@@ -43,7 +43,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joshua", 3]
+    - ["Iesous", 3]
     - ["sent", 2]
     - ["men", 4]
     - ["into", 5]
@@ -51,7 +51,7 @@
     - ["which", [7, which, "ὅς"]]
     - ["is", 8]
     - ["by", [9, by]]
-    - ["Bethel,", [10, name, "Βαιθήλ"]]
+    - ["Baithel,", [10, name, "Βαιθήλ"]]
     - ["saying,", 11]
     - ["Survey", [12, survey, "κατασκέπτομαι"]]
     - ["Gai.", [13, unrendered], [14, name, "Γαί"]]
@@ -68,7 +68,7 @@
     - ["and", 1]
     - ["they came back", [2, come-back, "ἀναστρέφω"]]
     - ["to", [3, to]]
-    - ["Joshua", 4]
+    - ["Iesous", 4]
     - ["and", 5]
     - ["said", 6]
     - ["to", [7, to]]
@@ -148,12 +148,12 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joshua", 3]
+    - ["Iesous", 3]
     - ["tore apart", 2]
     - ["his", 6]
     - ["garments;", [4, absorbed], 5]
     - ["and", 7]
-    - ["Joshua", 9]
+    - ["Iesous", 9]
     - ["fell", 8]
     - ["upon", 10]
     - ["the earth", 11, 12]
@@ -179,7 +179,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joshua", 3]
+    - ["Iesous", 3]
     - ["said,", 2]
     - ["I beg,", 4]
     - ["Lord,", 5]
@@ -190,10 +190,10 @@
     - ["bring across", {cont: 8}]
     - ["this", 14]
     - ["people", [12, absorbed], 13]
-    - ["Jordan,", [15, absorbed], 16]
+    - ["Iordanes,", [15, absorbed], 16]
     - ["to hand over", 17]
     - ["him/it", 18]
-    - ["to the Amorite", 19, [20, name, "Ἀμορραῖος"]]
+    - ["to the Amorraios", 19, [20, name, "Ἀμορραῖος"]]
     - ["to destroy", 21]
     - ["us?", 22]
     - ["And", 23]
@@ -202,7 +202,7 @@
     - ["and", 26]
     - ["we were settled", [27, settle, "κατοικίζω"]]
     - ["beside", 28]
-    - ["Jordan.", [29, unrendered], 30]
+    - ["Iordanes.", [29, unrendered], 30]
 
 - verse: 8
   status: draft
@@ -222,7 +222,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Canaanite", 3, [4, name, "Χαναναῖος"]]
+    - ["the Chananaios", 3, [4, name, "Χαναναῖος"]]
     - ["and", 5]
     - ["all", 6]
     - ["the [ones] residing", 7, 8]
@@ -251,7 +251,7 @@
     - ["Lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["Joshua,", 5]
+    - ["Iesous,", 5]
     - ["Stand up;", 6]
     - ["why", [7, why-phrase], [8, why]]
     - ["[is]"]
@@ -415,7 +415,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joshua", 3]
+    - ["Iesous", 3]
     - ["rose early", [2, rise-early, "ὀρθρίζω"]]
     - ["and", 4]
     - ["brought near", [5, bring-near, "προσάγω"]]
@@ -424,7 +424,7 @@
     - ["tribes;", 9]
     - ["and", 10]
     - ["the tribe", 12, [13, tribe, "φυλή"]]
-    - ["of Judah", 14]
+    - ["of Ioudas", 14]
     - ["was displayed.", [11, display, "ἐνδείκνυμι"]]
 
 - verse: 17
@@ -436,7 +436,7 @@
     - ["clans,", [4, clan, "δῆμος"]]
     - ["and", 5]
     - ["clan", 7]
-    - ["of Zarhite", [8, name, "Ζαραεί"]]
+    - ["of Zaraei", [8, name, "Ζαραεί"]]
     - ["was displayed;", [6, display, "ἐνδείκνυμι"]]
     - ["and", 9]
     - ["he/she/it was brought near", 10]
@@ -449,16 +449,16 @@
     - ["and", 1]
     - ["Achar", [3, name, "Ἀχάρ"]]
     - ["son", 4]
-    - ["of Zimri", [5, name, "Ζαμβρεί"]]
+    - ["of Zambrei", [5, name, "Ζαμβρεί"]]
     - ["son", 6]
-    - ["of Zerah", 7]
+    - ["of Zara", 7]
     - ["was displayed.", [2, display, "ἐνδείκνυμι"]]
 
 - verse: 19
   status: draft
   literal:
     - ["And", 1]
-    - ["Joshua", 3]
+    - ["Iesous", 3]
     - ["said", 2]
     - ["to Achar,", [4, unrendered], [5, name, "Ἀχάρ"]]
     - ["Give", 6]
@@ -486,7 +486,7 @@
     - ["And", 1]
     - ["Achar", [3, name, "Ἀχάρ"]]
     - ["answered", 2]
-    - ["to Joshua", [4, unrendered], [5, name, "Ἰησοῦς"]]
+    - ["to Iesous", [4, unrendered], [5, name, "Ἰησοῦς"]]
     - ["and", 6]
     - ["said,", 7]
     - ["Truly", 8]
@@ -540,7 +540,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joshua", 3]
+    - ["Iesous", 3]
     - ["sent", 2]
     - ["messengers,", [4, messenger]]
     - ["and", 5]
@@ -572,7 +572,7 @@
     - ["and", 7]
     - ["carried", 8]
     - ["to", [9, to]]
-    - ["Joshua", 10]
+    - ["Iesous", 10]
     - ["and", 11]
     - ["the elders", 12, [13, elder]]
     - ["of Israel,", 14]
@@ -587,11 +587,11 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joshua", 3]
+    - ["Iesous", 3]
     - ["took", 2]
     - ["Achar", [4, unrendered], [5, name, "Ἀχάρ"]]
     - ["son", 6]
-    - ["of Zerah", 7]
+    - ["of Zara", 7]
     - ["and", 8]
     - ["led", [9, lead-up, "ἀνάγω"]]
     - ["him", 10]
@@ -632,13 +632,13 @@
     - ["them", 52]
     - ["up", {cont: 51}]
     - ["into", 53]
-    - ["Emek-achor.", [54, name, "Ἐμεκαχώρ"]]
+    - ["Emekachor.", [54, name, "Ἐμεκαχώρ"]]
 
 - verse: 25
   status: draft
   literal:
     - ["And", 1]
-    - ["Joshua", 3]
+    - ["Iesous", 3]
     - ["said", 2]
     - ["to Achar,", [4, unrendered], [5, name, "Ἀχάρ"]]
     - ["Why", [6, why]]
@@ -678,7 +678,7 @@
     - ["this", 15]
     - ["he/she/it named", [16, name, "ἐπονομάζω"]]
     - ["it", 17]
-    - ["Emek-achor", [18, name, "Ἐμεκαχώρ"]]
+    - ["Emekachor", [18, name, "Ἐμεκαχώρ"]]
     - ["until", 19]
     - ["this", 22]
     - ["day.", [20, absorbed], 21]

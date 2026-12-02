@@ -12,10 +12,10 @@
     - ["Lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["in", 6]
     - ["the wilderness", 7, 8]
-    - ["Sinai,", [9, unrendered], [10, name, "Σεινά"]]
+    - ["Seina,", [9, unrendered], [10, name, "Σεινά"]]
     - ["in", 11]
     - ["the tent", 12, 13]
     - ["of the witness,", 14, 15]
@@ -29,7 +29,7 @@
     - ["of them", 25]
     - ["out of", 26]
     - ["land", [27, land]]
-    - ["of Egypt,", 28]
+    - ["of Aigyptos,", 28]
     - ["saying", 29]
 
 - verse: 2
@@ -108,96 +108,96 @@
     - ["with", 9]
     - ["you;", 10]
     - ["of the sons", 11, 12]
-    - ["of Reuben", 13]
-    - ["Elizur", [14, name, "Ἐλεισούρ"]]
+    - ["of Rhouben", 13]
+    - ["Eleisour", [14, name, "Ἐλεισούρ"]]
     - ["son", 15]
-    - ["of Shedeur;", [16, name, "Σεδιούρ"]]
+    - ["of Sediour;", [16, name, "Σεδιούρ"]]
 
 - verse: 6
   status: draft
   literal:
-    - ["of the [ones] of Simeon", 1, 2]
-    - ["Shelumiel", [3, name, "Σαλαμιήλ"]]
+    - ["of the [ones] of Symeon", 1, 2]
+    - ["Salamiel", [3, name, "Σαλαμιήλ"]]
     - ["son", 4]
-    - ["of Zurishaddai;", [5, name, "Σουρεισαδαί"]]
+    - ["of Soureisadai;", [5, name, "Σουρεισαδαί"]]
 
 - verse: 7
   status: draft
   literal:
-    - ["of the [ones] of Judah", 1, 2]
-    - ["Nahshon", [3, name, "Ναασσών"]]
+    - ["of the [ones] of Ioudas", 1, 2]
+    - ["Naasson", [3, name, "Ναασσών"]]
     - ["son", 4]
-    - ["of Amminadab;", [5, name, "Ἀμειναδάβ"]]
+    - ["of Ameinadab;", [5, name, "Ἀμειναδάβ"]]
 
 - verse: 8
   status: draft
   literal:
     - ["of the [ones] of Issachar", 1, 2]
-    - ["Nethanel", 3]
+    - ["Nathanael", 3]
     - ["son", 4]
-    - ["of Zuar;", [5, name, "Σωγάρ"]]
+    - ["of Sogar;", [5, name, "Σωγάρ"]]
 
 - verse: 9
   status: draft
   literal:
-    - ["of the [ones] of Zebulun", 1, 2]
+    - ["of the [ones] of Zaboulon", 1, 2]
     - ["Eliab", [3, name, "Ἐλιάβ"]]
     - ["son", 4]
-    - ["of Helon;", [5, name, "Χαιλών"]]
+    - ["of Chailon;", [5, name, "Χαιλών"]]
 
 - verse: 10
   status: draft
   literal:
     - ["of the sons", 1, 2]
-    - ["of Joseph,", 3]
+    - ["of Ioseph,", 3]
     - ["of the [ones] of Ephraim", 4, 5]
-    - ["Elishama", [6, name, "Ἐλεισαμά"]]
+    - ["Eleisama", [6, name, "Ἐλεισαμά"]]
     - ["son", 7]
-    - ["of Ammihud,", [8, name, "Ἐμιούδ"]]
-    - ["of the [ones] of Manasseh", 9, 10]
+    - ["of Emioud,", [8, name, "Ἐμιούδ"]]
+    - ["of the [ones] of Manasse", 9, 10]
     - ["Gamaliel", 11]
     - ["son", 12]
-    - ["of Pedahzur;", [13, name, "Φαδασούρ"]]
+    - ["of Phadasour;", [13, name, "Φαδασούρ"]]
 
 - verse: 11
   status: draft
   literal:
-    - ["of the [ones] of Benjamin", 1, 2]
-    - ["Abidan", [3, name, "Ἀβειδάν"]]
+    - ["of the [ones] of Beniamin", 1, 2]
+    - ["Abeidan", [3, name, "Ἀβειδάν"]]
     - ["son", 4]
-    - ["of Gideoni;", [5, name, "Γεδεωνεί"]]
+    - ["of Gedeonei;", [5, name, "Γεδεωνεί"]]
 
 - verse: 12
   status: draft
   literal:
     - ["of the [ones] of Dan", 1, [2, name, "Δάν"]]
-    - ["Ahiezer", [3, name, "Ἀχιέζερ"]]
+    - ["Achiezer", [3, name, "Ἀχιέζερ"]]
     - ["son", 4]
-    - ["of Ammishaddai;", [5, name, "Ἀμεισαδαί"]]
+    - ["of Ameisadai;", [5, name, "Ἀμεισαδαί"]]
 
 - verse: 13
   status: draft
   literal:
-    - ["of the [ones] of Asher", 1, 2]
-    - ["Pagiel", [3, name, "Φαγαιήλ"]]
+    - ["of the [ones] of Aser", 1, 2]
+    - ["Phagaiel", [3, name, "Φαγαιήλ"]]
     - ["son", 4]
-    - ["of Ocran;", [5, name, "Ἐχράν"]]
+    - ["of Echran;", [5, name, "Ἐχράν"]]
 
 - verse: 14
   status: draft
   literal:
     - ["of the [ones] of Gad", 1, 2]
-    - ["Eliasaph", [3, name, "Ἐλεισάφ"]]
+    - ["Eleisaph", [3, name, "Ἐλεισάφ"]]
     - ["son", 4]
-    - ["of Reuel;", [5, name, "Ῥαγουήλ"]]
+    - ["of Rhagouel;", [5, name, "Ῥαγουήλ"]]
 
 - verse: 15
   status: draft
   literal:
-    - ["of the [ones] of Naphtali", 1, [2, name, "Νεφθαλεί"]]
-    - ["Ahira", [3, name, "Ἀχειρέ"]]
+    - ["of the [ones] of Nephthalei", 1, [2, name, "Νεφθαλεί"]]
+    - ["Acheire", [3, name, "Ἀχειρέ"]]
     - ["son", 4]
-    - ["of Enan.", [5, enan, "Αἰνάν"]]
+    - ["of Ainan.", [5, enan, "Αἰνάν"]]
 
 - verse: 16
   status: draft
@@ -217,7 +217,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["and", 4]
     - ["Aaron", 5]
     - ["took", 2]
@@ -269,19 +269,19 @@
     - ["[the]"]
     - ["Lord", 4]
     - ["directed", 3]
-    - ["Moses;", [5, unrendered], 6]
+    - ["Moyses;", [5, unrendered], 6]
     - ["and", 7]
     - ["they were inspected", [8, inspect, "ἐπισκέπτομαι"]]
     - ["in", 9]
     - ["the wilderness", 10, 11]
-    - ["Sinai.", [12, unrendered], [13, name, "Σεινά"]]
+    - ["Seina.", [12, unrendered], [13, name, "Σεινά"]]
 
 - verse: 20
   status: draft
   literal:
     - ["And", 1]
     - ["the sons", 3, 4]
-    - ["of Reuben", 5]
+    - ["of Rhouben", 5]
     - ["of firstborn", [6, firstborn, "πρωτότοκος"]]
     - ["of Israel", 7]
     - ["came to be", 2]
@@ -320,7 +320,7 @@
     - ["muster", [1, absorbed], [2, muster, "ἐπισκοπή"]]
     - ["out of", 4]
     - ["the tribe", 5, 6]
-    - ["of Reuben", 7]
+    - ["of Rhouben", 7]
     - ["six", 8]
     - ["and", 9]
     - ["forty", 10]
@@ -332,7 +332,7 @@
   status: draft
   literal:
     - ["To the sons", 1, 2]
-    - ["of Simeon", 3]
+    - ["of Symeon", 3]
     - ["according to", 4]
     - ["their", 6]
     - ["kindreds,", [5, kindred, "συγγένεια"]]
@@ -368,7 +368,7 @@
     - ["inspection", [1, absorbed], [2, inspection, "ἐπίσκεψις"]]
     - ["out of", 4]
     - ["the tribe", 5, 6]
-    - ["of Simeon", 7]
+    - ["of Symeon", 7]
     - ["nine", 8]
     - ["and", 9]
     - ["fifty", 10]
@@ -380,7 +380,7 @@
   status: draft
   literal:
     - ["To the sons", 1, 2]
-    - ["of Judah", 3]
+    - ["of Ioudas", 3]
     - ["according to", 4]
     - ["their", 6]
     - ["kindreds,", [5, kindred, "συγγένεια"]]
@@ -416,7 +416,7 @@
     - ["inspection", [1, absorbed], [2, inspection, "ἐπίσκεψις"]]
     - ["out of", 4]
     - ["the tribe", 5, 6]
-    - ["of Judah", 7]
+    - ["of Ioudas", 7]
     - ["four", 8]
     - ["and", 9]
     - ["seventy", 10]
@@ -476,7 +476,7 @@
   status: draft
   literal:
     - ["To the sons", 1, 2]
-    - ["of Zebulun", 3]
+    - ["of Zaboulon", 3]
     - ["according to", 4]
     - ["their", 6]
     - ["kindreds,", [5, kindred, "συγγένεια"]]
@@ -512,7 +512,7 @@
     - ["inspection", [1, absorbed], [2, inspection, "ἐπίσκεψις"]]
     - ["out of", 4]
     - ["the tribe", 5, 6]
-    - ["of Zebulun", 7]
+    - ["of Zaboulon", 7]
     - ["seven", 8]
     - ["and", 9]
     - ["fifty", 10]
@@ -524,7 +524,7 @@
   status: draft
   literal:
     - ["To the sons", 1, 2]
-    - ["of Joseph", 3]
+    - ["of Ioseph", 3]
     - ["to sons", 4]
     - ["of Ephraim", 5]
     - ["according to", 6]
@@ -572,7 +572,7 @@
   status: draft
   literal:
     - ["To the sons", 1, 2]
-    - ["of Manasseh", 3]
+    - ["of Manasse", 3]
     - ["according to", 4]
     - ["their", 6]
     - ["kindreds,", [5, kindred, "συγγένεια"]]
@@ -608,7 +608,7 @@
     - ["inspection", [1, absorbed], [2, inspection, "ἐπίσκεψις"]]
     - ["out of", 4]
     - ["the tribe", 5, 6]
-    - ["of Manasseh", 7]
+    - ["of Manasse", 7]
     - ["two", 8]
     - ["and", 9]
     - ["thirty", 10]
@@ -620,7 +620,7 @@
   status: draft
   literal:
     - ["To the sons", 1, 2]
-    - ["of Benjamin", 3]
+    - ["of Beniamin", 3]
     - ["according to", 4]
     - ["their", 6]
     - ["kindreds,", [5, kindred, "συγγένεια"]]
@@ -656,7 +656,7 @@
     - ["inspection", [1, absorbed], [2, inspection, "ἐπίσκεψις"]]
     - ["out of", 4]
     - ["the tribe", 5, 6]
-    - ["of Benjamin", 7]
+    - ["of Beniamin", 7]
     - ["five", 8]
     - ["and", 9]
     - ["thirty", 10]
@@ -766,7 +766,7 @@
   status: draft
   literal:
     - ["To the sons", 1, 2]
-    - ["of Asher", 3]
+    - ["of Aser", 3]
     - ["according to", 4]
     - ["their", 6]
     - ["kindreds,", [5, kindred, "συγγένεια"]]
@@ -802,7 +802,7 @@
     - ["inspection", [1, absorbed], [2, inspection, "ἐπίσκεψις"]]
     - ["out of", 4]
     - ["the tribe", 5, 6]
-    - ["of Asher", 7]
+    - ["of Aser", 7]
     - ["one", 8]
     - ["and", 9]
     - ["forty", 10]
@@ -814,7 +814,7 @@
   status: draft
   literal:
     - ["To the sons", 1, 2]
-    - ["of Naphtali", [3, name, "Νεφθαλεί"]]
+    - ["of Nephthalei", [3, name, "Νεφθαλεί"]]
     - ["according to", 4]
     - ["their", 6]
     - ["kindreds,", [5, kindred, "συγγένεια"]]
@@ -850,7 +850,7 @@
     - ["inspection", [1, absorbed], [2, inspection, "ἐπίσκεψις"]]
     - ["out of", 4]
     - ["the tribe", 5, 6]
-    - ["of Naphtali", [7, name, "Νεφθαλεί"]]
+    - ["of Nephthalei", [7, name, "Νεφθαλεί"]]
     - ["three", 8]
     - ["and", 9]
     - ["fifty", 10]
@@ -864,7 +864,7 @@
     - ["This", 1]
     - ["inspection", [2, absorbed], [3, inspection, "ἐπίσκεψις"]]
     - ["which", 4]
-    - ["Moses", 6]
+    - ["Moyses", 6]
     - ["and", 7]
     - ["Aaron", 8]
     - ["and", 9]
@@ -922,7 +922,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["the Levites", 1, [3, name, "Λευίτης"]]
+    - ["the Leuitai", 1, [3, name, "Λευίτης"]]
     - ["out of", 4]
     - ["the tribe", 5, 6]
     - ["of their", 9]
@@ -940,7 +940,7 @@
     - ["Lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["saying", 6]
 
 - verse: 49
@@ -948,7 +948,7 @@
   literal:
     - ["See", 1]
     - ["the tribe", 2, 3]
-    - ["Levi", [4, unrendered], 5]
+    - ["Leui", [4, unrendered], 5]
     - ["you will not inspect together,", 6, [7, inspect-together, "συνεπισκέπτομαι"]]
     - ["and", 8]
     - ["their", 11]
@@ -964,7 +964,7 @@
     - ["And", 1]
     - ["you,", 2]
     - ["set over", [3, set-over, "ἐφίστημι"]]
-    - ["the Levites", 4, 5]
+    - ["the Leuitai", 4, 5]
     - ["upon", 6]
     - ["the tent", 7, 8]
     - ["of the witness", 9, 10]
@@ -1004,7 +1004,7 @@
     - ["in", 2]
     - ["uplifting", [3, infinitive], [4, uplift, "ἐξαίρω"]]
     - ["the tent", 5, 6]
-    - ["the Levites", 9, [10, name, "Λευίτης"]]
+    - ["the Leuitai", 9, [10, name, "Λευίτης"]]
     - ["will take", [7, take-down, "καθαιρέω"]]
     - ["it", 8]
     - ["down,", {cont: 7}]
@@ -1044,7 +1044,7 @@
   literal:
     - ["but", 2]
     - ["let", [4, pitch-camp, "παρεμβάλλω"]]
-    - ["the Levites", 1, [3, name, "Λευίτης"]]
+    - ["the Leuitai", 1, [3, name, "Λευίτης"]]
     - ["pitch camp", {cont: 4}]
     - ["in front of", 5]
     - ["[the]"]
@@ -1060,7 +1060,7 @@
     - ["sons", 17]
     - ["of Israel.", 18]
     - ["And", 19]
-    - ["the Levites", 21, [22, name, "Λευίτης"]]
+    - ["the Leuitai", 21, [22, name, "Λευίτης"]]
     - ["themselves", [23, intensive]]
     - ["will guard", [20, guard, "φυλάσσω"]]
     - ["the custody", 24, 25]
@@ -1080,7 +1080,7 @@
     - ["[the]"]
     - ["Lord", 10]
     - ["commanded", 9]
-    - ["Moses", [11, unrendered], 12]
+    - ["Moyses", [11, unrendered], 12]
     - ["and", 13]
     - ["Aaron,", 14]
     - ["so", 15]

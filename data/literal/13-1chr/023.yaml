@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 2]
+    - ["Dauid", 2]
     - ["[was]"]
     - ["old man", 3]
     - ["and", 4]
@@ -16,7 +16,7 @@
     - ["of days,", 6]
     - ["and", 7]
     - ["made king", [8, make-king]]
-    - ["Solomon", [9, name, "Σαλωμών"]]
+    - ["Salomon", [9, name, "Σαλωμών"]]
     - ["his", 12]
     - ["son", [10, absorbed], 11]
     - ["in place of", [13, in-place-of, "ἀντί"]]
@@ -35,13 +35,13 @@
     - ["and", 7]
     - ["the priests", 8, 9]
     - ["and", 10]
-    - ["the Levites.", 11, 12]
+    - ["the Leuitai.", 11, 12]
 
 - verse: 3
   status: draft
   literal:
     - ["And", 1]
-    - ["the Levites", 3, [4, name, "Λευίτης"]]
+    - ["the Leuitai", 3, [4, name, "Λευίτης"]]
     - ["numbered", [2, number, "ἀριθμέω"]]
     - ["from", 5]
     - ["thirty years old", [6, thirty-years-old, "τριακονταετής"]]
@@ -97,15 +97,15 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["David", 4]
+    - ["Dauid", 4]
     - ["divided", 2]
     - ["them", 3]
     - ["shifts", 5]
     - ["to the sons", 6, 7]
-    - ["of Levi,", 8]
-    - ["to Gershon,", [9, unrendered], [10, name, "Γηρσών"]]
-    - ["Kohath,", [11, name, "Καάθ"]]
-    - ["Merari;", [12, name, "Μεραρεί"]]
+    - ["of Leui,", 8]
+    - ["to Gerson,", [9, unrendered], [10, name, "Γηρσών"]]
+    - ["Kaath,", [11, name, "Καάθ"]]
+    - ["Merarei;", [12, name, "Μεραρεί"]]
 
 - verse: 7
   status: draft
@@ -114,7 +114,7 @@
     - ["to Parosom,", [2, unrendered], [3, name, "Παροσώμ"]]
     - ["to Edan", [4, unrendered], [5, name, "Ἐδάν"]]
     - ["and", 6]
-    - ["to Shimei.", [7, unrendered], [8, name, "Σεμεεί"]]
+    - ["to Semeei.", [7, unrendered], [8, name, "Σεμεεί"]]
 
 - verse: 8
   status: draft
@@ -122,11 +122,11 @@
     - ["Sons", 1]
     - ["to Edan;", [2, unrendered], [3, name, "Ἐδάν"]]
     - ["the ruler", 4, 5]
-    - ["Jehiel", [6, name, "Ἰήλ"]]
+    - ["Iel", [6, name, "Ἰήλ"]]
     - ["and", 7]
-    - ["Zetham", [8, name, "Ζεθόμ"]]
+    - ["Zethom", [8, name, "Ζεθόμ"]]
     - ["and", 9]
-    - ["Joel.", 10]
+    - ["Ioel.", 10]
     - ["And", 11]
     - ["three", 12]
 
@@ -134,10 +134,10 @@
   status: draft
   literal:
     - ["sons", 1]
-    - ["of Shimei;", [2, name, "Σεμεεί"]]
-    - ["Alothim", [3, name, "Ἀλωθείμ"]]
+    - ["of Semeei;", [2, name, "Σεμεεί"]]
+    - ["Alotheim", [3, name, "Ἀλωθείμ"]]
     - ["and", 4]
-    - ["Hiiel", [5, name, "Εἱειήλ"]]
+    - ["Heieiel", [5, name, "Εἱειήλ"]]
     - ["and", 6]
     - ["Haidan,", [7, name, "Αἱδάν"]]
     - ["three;", 8]
@@ -151,33 +151,33 @@
   literal:
     - ["And", 1]
     - ["to the sons", 2, 3]
-    - ["of Shimei;", [4, name, "Σεμεεί"]]
-    - ["Jahath", [5, name, "Ἰέθ"]]
+    - ["of Semeei;", [4, name, "Σεμεεί"]]
+    - ["Ieth", [5, name, "Ἰέθ"]]
     - ["and", 6]
-    - ["Zizah", [7, name, "Ζιζά"]]
+    - ["Ziza", [7, name, "Ζιζά"]]
     - ["and", 8]
-    - ["Joash", [9, name, "Ἰωάς"]]
+    - ["Ioas", [9, name, "Ἰωάς"]]
     - ["and", 10]
-    - ["Beriah;", [11, name, "Βεριά"]]
+    - ["Beria;", [11, name, "Βεριά"]]
     - ["these", 12]
     - ["sons", 13]
-    - ["of Shimei,", [14, name, "Σεμεεί"]]
+    - ["of Semeei,", [14, name, "Σεμεεί"]]
     - ["four.", 15]
 
 - verse: 11
   status: draft
   literal:
     - ["And", 1]
-    - ["Jahath", [3, name, "Ἰέθ"]]
+    - ["Ieth", [3, name, "Ἰέθ"]]
     - ["the ruler", 4, 5]
     - ["was,", 2]
     - ["and", 6]
-    - ["Zizah", [7, name, "Ζιζά"]]
+    - ["Ziza", [7, name, "Ζιζά"]]
     - ["the second;", 8, 9]
     - ["and", 10]
-    - ["Joash", [11, name, "Ἰωάς"]]
+    - ["Ioas", [11, name, "Ἰωάς"]]
     - ["and", 12]
-    - ["Beriah", [13, name, "Βεριά"]]
+    - ["Beria", [13, name, "Βεριά"]]
     - ["did not multiply", 14, [15, multiply, "πληθύνω"]]
     - ["sons,", 16]
     - ["and", 17]
@@ -193,18 +193,18 @@
   status: draft
   literal:
     - ["Sons", 1]
-    - ["of Kohath;", [2, name, "Καάθ"]]
-    - ["Amram,", [3, name, "Ἀμβράμ"]]
-    - ["Izhar,", [4, name, "Ἰσσαάρ"]]
-    - ["Hebron,", [5, name, "Χεβρών"]]
-    - ["Uzziel,", [6, name, "Ὀζειήλ"]]
+    - ["of Kaath;", [2, name, "Καάθ"]]
+    - ["Ambram,", [3, name, "Ἀμβράμ"]]
+    - ["Issaar,", [4, name, "Ἰσσαάρ"]]
+    - ["Chebron,", [5, name, "Χεβρών"]]
+    - ["Ozeiel,", [6, name, "Ὀζειήλ"]]
     - ["four.", 7]
 
 - verse: 13
   status: draft
   literal:
     - ["Sons", 1]
-    - ["of Amram;", [2, name, "Ἀμβράμ"]]
+    - ["of Ambram;", [2, name, "Ἀμβράμ"]]
     - ["Aaron", 3]
     - ["and", 4]
     - ["Moses.", [5, name, "Μωσῆς"]]
@@ -236,7 +236,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 2]
+    - ["Moyses", 2]
     - ["human", 3]
     - ["of God,", [4, unrendered], 5]
     - ["his", 7]
@@ -244,14 +244,14 @@
     - ["were called", [8, call, "καλέω"]]
     - ["into", 9]
     - ["tribe", 10]
-    - ["of Levi.", [11, unrendered], 12]
+    - ["of Leui.", [11, unrendered], 12]
 
 - verse: 15
   status: draft
   literal:
     - ["Sons", 1]
-    - ["of Moses;", 2]
-    - ["Gershom", [3, name, "Γηρσάμ"]]
+    - ["of Moyses;", 2]
+    - ["Gersam", [3, name, "Γηρσάμ"]]
     - ["and", 4]
     - ["Eliezer.", 5]
 
@@ -259,8 +259,8 @@
   status: draft
   literal:
     - ["Sons", 1]
-    - ["of Gershom;", [2, name, "Γηρσάμ"]]
-    - ["Shebuel", [3, name, "Σουβαήλ"]]
+    - ["of Gersam;", [2, name, "Γηρσάμ"]]
+    - ["Soubael", [3, name, "Σουβαήλ"]]
     - ["the ruler.", 4, 5]
 
 - verse: 17
@@ -270,7 +270,7 @@
     - ["sons", 3]
     - ["were", 2]
     - ["to Eliezer", [4, unrendered], 5]
-    - ["Rehabiah", [6, name, "Ῥααβιά"]]
+    - ["Rhaabia", [6, name, "Ῥααβιά"]]
     - ["the ruler,", 7, 8]
     - ["and", 9]
     - ["[there]"]
@@ -279,7 +279,7 @@
     - ["sons;", 12]
     - ["and", 14]
     - ["sons", 15]
-    - ["of Rehabiah", [16, name, "Ῥααβιά"]]
+    - ["of Rhaabia", [16, name, "Ῥααβιά"]]
     - ["grew", [17, grow, "αὐξάνω"]]
     - ["into", 18]
     - ["height.", 19]
@@ -288,48 +288,48 @@
   status: draft
   literal:
     - ["Sons", 1]
-    - ["of Izhar;", [2, name, "Ἰσσαάρ"]]
-    - ["Shelomoth", [3, name, "Σαλωμώθ"]]
+    - ["of Issaar;", [2, name, "Ἰσσαάρ"]]
+    - ["Salomoth", [3, name, "Σαλωμώθ"]]
     - ["the ruler.", 4, 5]
 
 - verse: 19
   status: draft
   literal:
     - ["Of sons", 1]
-    - ["of Hebron;", [2, name, "Χεβρών"]]
-    - ["Idud", [3, name, "Ἰδούδ"]]
+    - ["of Chebron;", [2, name, "Χεβρών"]]
+    - ["Idoud", [3, name, "Ἰδούδ"]]
     - ["the ruler,", 4, 5]
     - ["Amadia", [6, name, "Ἀμαδιά"]]
     - ["the second,", 7, 8]
-    - ["Uzziel", [9, name, "Ὀζειήλ"]]
+    - ["Ozeiel", [9, name, "Ὀζειήλ"]]
     - ["the third,", 10, 11]
     - ["fourth", [13, attributive], 14]
-    - ["Jekameam.", [12, name, "Ἰκεμίας"]]
+    - ["Ikemias.", [12, name, "Ἰκεμίας"]]
 
 - verse: 20
   status: draft
   literal:
     - ["Sons", 1]
-    - ["of Uzziel;", [2, name, "Ὀζειήλ"]]
-    - ["Micah", [3, micah, "Μειχά"]]
+    - ["of Ozeiel;", [2, name, "Ὀζειήλ"]]
+    - ["Meicha", [3, micah, "Μειχά"]]
     - ["the ruler", 4, 5]
     - ["and", 6]
-    - ["Isshiah", [7, name, "Ἰσειά"]]
+    - ["Iseia", [7, name, "Ἰσειά"]]
     - ["the second.", 8, 9]
 
 - verse: 21
   status: draft
   literal:
     - ["Sons", 1]
-    - ["of Merari;", [2, name, "Μεραρεί"]]
-    - ["Mahli", [3, name, "Μοολεί"]]
+    - ["of Merarei;", [2, name, "Μεραρεί"]]
+    - ["Moolei", [3, name, "Μοολεί"]]
     - ["and", 4]
-    - ["Mushi;", [5, name, "Ὀμουσεί"]]
+    - ["Omousei;", [5, name, "Ὀμουσεί"]]
     - ["sons", 6]
     - ["of Moel;", [7, name, "Μοήλ"]]
     - ["Eleazar", 8]
     - ["and", 9]
-    - ["Kish.", 10]
+    - ["Kis.", 10]
 
 - verse: 22
   status: draft
@@ -345,7 +345,7 @@
     - ["daughters,", 11]
     - ["and", 12]
     - ["sons", 15]
-    - ["of Kish", 16]
+    - ["of Kis", 16]
     - ["took", 13]
     - ["them", 14]
     - ["their", 18]
@@ -355,12 +355,12 @@
   status: draft
   literal:
     - ["Sons", 1]
-    - ["of Mushi;", [2, name, "Ὀμουσεί"]]
-    - ["Mahli", [3, name, "Μοολεί"]]
+    - ["of Omousei;", [2, name, "Ὀμουσεί"]]
+    - ["Moolei", [3, name, "Μοολεί"]]
     - ["and", 4]
     - ["Aidath", [5, name, "Αἶδαθ"]]
     - ["and", 6]
-    - ["Jerimoth,", [7, name, "Ἀρειμώθ"]]
+    - ["Areimoth,", [7, name, "Ἀρειμώθ"]]
     - ["three.", 8]
 
 - verse: 24
@@ -368,7 +368,7 @@
   literal:
     - ["These", 1]
     - ["sons", 2]
-    - ["of Levi", 3]
+    - ["of Leui", 3]
     - ["according to", 4]
     - ["houses", 5]
     - ["of their", 7]
@@ -400,7 +400,7 @@
   status: draft
   literal:
     - ["Because", [1, because]]
-    - ["David", 3]
+    - ["Dauid", 3]
     - ["said,", 2]
     - ["The Lord God", 5, 6, 7]
     - ["of Israel", 8]
@@ -410,7 +410,7 @@
     - ["and", 12]
     - ["housed", 13]
     - ["in", 14]
-    - ["Jerusalem", [15, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [15, name, "Ἰερουσαλήμ"]]
     - ["until", 16]
     - ["age.", 17]
 
@@ -418,7 +418,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Levites", 2, [3, name, "Λευίτης"]]
+    - ["the Leuitai", 2, [3, name, "Λευίτης"]]
     - ["were not", 4, 5]
     - ["lifting", [6, lift, "αἴρω"]]
     - ["the tent", 7, 8]
@@ -436,11 +436,11 @@
     - ["because", [1, because]]
     - ["in", 2]
     - ["the words", 3, 4]
-    - ["of David", 5]
+    - ["of Dauid", 5]
     - ["the last", 6, [7, last, "ἔσχατος"]]
     - ["the number", 9, 10]
     - ["of sons", 11]
-    - ["of Levi", 12]
+    - ["of Leui", 12]
     - ["is", 8]
     - ["from", 13]
     - ["twenty years old", [14, twenty-years-old, "εἰκοσαετής"]]

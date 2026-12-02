@@ -9,17 +9,17 @@
   literal:
     - ["Awake", [1, awake, "ἐξεγείρω"]]
     - ["awake,", [2, awake, "ἐξεγείρω"]]
-    - ["Zion;", [3, name, "Σειών"]]
+    - ["Seion;", [3, name, "Σειών"]]
     - ["put on", [4, put-on, "ἐνδύω"]]
     - ["your", 7]
     - ["strength,", [5, absorbed], 6]
-    - ["Zion,", [8, name, "Σειών"]]
+    - ["Seion,", [8, name, "Σειών"]]
     - ["and", 9]
     - ["you", 10]
     - ["put on", [11, put-on, "ἐνδύω"]]
     - ["your", 14]
     - ["glory,", [12, absorbed], 13]
-    - ["Jerusalem,", [15, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [15, name, "Ἰερουσαλήμ"]]
     - ["holy", [17, attributive], 18]
     - ["city;", 16]
     - ["no longer", 19]
@@ -39,14 +39,14 @@
     - ["and", 4]
     - ["stand up,", 5]
     - ["sit,", [6, sit, "καθίζω"]]
-    - ["Jerusalem;", [7, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem;", [7, name, "Ἰερουσαλήμ"]]
     - ["loosen", [8, loosen, "ἐκλύω"]]
     - ["the bond", 9, [10, bond, "δεσμός"]]
     - ["of your", 13]
     - ["neck,", [11, absorbed], [12, neck, "τράχηλος"]]
     - ["the captive", 14, [15, captive, "αἰχμάλωτος"]]
     - ["daughter", 16]
-    - ["of Zion.", [17, name, "Σειών"]]
+    - ["of Seion.", [17, name, "Σειών"]]
 
 - verse: 3
   status: draft
@@ -74,7 +74,7 @@
     - ["Lord", 4]
     - ["says,", 2]
     - ["Into", 5]
-    - ["Egypt", 6]
+    - ["Aigyptos", 6]
     - ["my", 10]
     - ["people", [8, absorbed], 9]
     - ["went down", 7]
@@ -83,7 +83,7 @@
     - ["there,", 14]
     - ["and", 15]
     - ["into", 16]
-    - ["Assyrians", [17, name, "Ἀσσύριος"]]
+    - ["Assyrioi", [17, name, "Ἀσσύριος"]]
     - ["with violence", [18, violence, "βία"]]
     - ["they were brought;", [19, bring, "ἄγω"]]
 
@@ -162,7 +162,7 @@
     - ["your", 19]
     - ["safety", [17, absorbed], 18]
     - ["saying,", 20]
-    - ["Zion,", [21, name, "Σειών"]]
+    - ["Seion,", [21, name, "Σειών"]]
     - ["God", [24, unrendered], 25]
     - ["will reign", 22]
     - ["over you;", 23]
@@ -189,14 +189,14 @@
     - ["[the]"]
     - ["Lord", 20]
     - ["have mercy on", 19]
-    - ["Zion.", [21, unrendered], [22, name, "Σειών"]]
+    - ["Seion.", [21, unrendered], [22, name, "Σειών"]]
 
 - verse: 9
   status: draft
   literal:
     - ["Let", [1, burst, "ῥήγνυμι"]]
     - ["the desolate", 4, [5, desolate, "ἔρημος"]]
-    - ["of Jerusalem", [6, name, "Ἰερουσαλήμ"]]
+    - ["of Ierousalem", [6, name, "Ἰερουσαλήμ"]]
     - ["burst", {cont: 1}]
     - ["gladness", [2, gladness, "εὐφροσύνη"]]
     - ["together,", 3]
@@ -207,7 +207,7 @@
     - ["it", 10]
     - ["and", 11]
     - ["delivered", 12]
-    - ["Jerusalem.", [13, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem.", [13, name, "Ἰερουσαλήμ"]]
 
 - verse: 10
   status: draft

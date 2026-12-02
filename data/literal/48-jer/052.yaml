@@ -7,7 +7,7 @@
 - verse: 1
   status: draft
   literal:
-    - ["Zedekiah", [6, name, "Σεδεκίας"]]
+    - ["Sedekias", [6, name, "Σεδεκίας"]]
     - ["being", 1]
     - ["of twentieth", [2, twentieth, "εἰκοστός"]]
     - ["and", 3]
@@ -21,17 +21,17 @@
     - ["years", 13]
     - ["reigned", 14]
     - ["in", 15]
-    - ["Jerusalem;", [16, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem;", [16, name, "Ἰερουσαλήμ"]]
     - ["and", 17]
     - ["name", 18]
     - ["to his/its", 21]
     - ["mother", [19, absorbed], 20]
     - ["[was]"]
-    - ["Hamutal", [22, name, "Ἁμειταάλ"]]
+    - ["Hameitaal", [22, name, "Ἁμειταάλ"]]
     - ["daughter", 23]
-    - ["of Jeremiah", 24]
+    - ["of Ieremias", 24]
     - ["out of", 25]
-    - ["Libnah.", [26, name, "Λημνά"]]
+    - ["Lemna.", [26, name, "Λημνά"]]
 
 - verse: 4
   status: draft
@@ -47,7 +47,7 @@
     - ["month", [11, month, "μήν"]]
     - ["on tenth", 14]
     - ["of the month", 15, [16, month, "μήν"]]
-    - ["Nebuchadnezzar", [18, name, "Ναβουχοδονοσόρ"]]
+    - ["Nabouchodonosor", [18, name, "Ναβουχοδονοσόρ"]]
     - ["king", 19]
     - ["of Babylon", 20]
     - ["and", 21]
@@ -56,7 +56,7 @@
     - ["power", [23, absorbed], 24]
     - ["came", 17]
     - ["upon", 26]
-    - ["Jerusalem,", [27, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [27, name, "Ἰερουσαλήμ"]]
     - ["and", 28]
     - ["they palisaded", [29, palisade, "περιχαρακόω"]]
     - ["her", 30]
@@ -78,7 +78,7 @@
     - ["eleventh", [8, eleventh, "ἑνδέκατος"]]
     - ["year", [9, year, "ἔτος"]]
     - ["to the king", 10, 11]
-    - ["Zedekiah", [12, name, "Σεδεκίας"]]
+    - ["Sedekias", [12, name, "Σεδεκίας"]]
 
 - verse: 6
   status: draft
@@ -122,7 +122,7 @@
     - ["the garden", 28, 29]
     - ["of the king,", 30, 31]
     - ["and", 32]
-    - ["the Chaldeans", 33, [34, name, "Χαλδαῖος"]]
+    - ["the Chaldaioi", 33, [34, name, "Χαλδαῖος"]]
     - ["upon", 35]
     - ["the city", 36, 37]
     - ["round about.", 38]
@@ -130,14 +130,14 @@
     - ["they went", 40]
     - ["way", 41]
     - ["into", [42, attributive], 43]
-    - ["Arabah,", [44, name, "Ἀραβά"]]
+    - ["Araba,", [44, name, "Ἀραβά"]]
 
 - verse: 8
   status: draft
   literal:
     - ["and", 1]
     - ["the power", 3, 4]
-    - ["of the Chaldeans", 5, 6]
+    - ["of the Chaldaioi", 5, 6]
     - ["chased", 2]
     - ["behind", 7]
     - ["the king,", 8, 9]
@@ -146,7 +146,7 @@
     - ["him", 12]
     - ["in", 13]
     - ["the [one] across", 14, 15]
-    - ["Jericho,", 16]
+    - ["Iericho,", 16]
     - ["and", 17]
     - ["all", 18]
     - ["his", 21]
@@ -168,7 +168,7 @@
     - ["the king", 9, 10]
     - ["of Babylon", 11]
     - ["into", 12]
-    - ["Riblah;", [13, name, "Δεβλάθα"]]
+    - ["Deblatha;", [13, name, "Δεβλάθα"]]
     - ["and", 14]
     - ["he/she/it spoke", 15]
     - ["to him", 16]
@@ -183,24 +183,24 @@
     - ["of Babylon", 4]
     - ["slaughtered", 2]
     - ["the sons", 5, 6]
-    - ["of Zedekiah", [7, name, "Σεδεκίας"]]
+    - ["of Sedekias", [7, name, "Σεδεκίας"]]
     - ["according to", 8]
     - ["his", 10]
     - ["eyes,", 9]
     - ["and", 11]
     - ["all", 12]
     - ["the rulers", 13, 14]
-    - ["of Judah", 15]
+    - ["of Ioudas", 15]
     - ["he/she/it slaughtered", 16]
     - ["in", 17]
-    - ["Riblah.", [18, name, "Δεβλάθα"]]
+    - ["Deblatha.", [18, name, "Δεβλάθα"]]
 
 - verse: 11
   status: draft
   literal:
     - ["And", 1]
     - ["the eyes", 2, 3]
-    - ["of Zedekiah", [4, name, "Σεδεκίας"]]
+    - ["of Sedekias", [4, name, "Σεδεκίας"]]
     - ["he/she/it made blind", [5, make-blind, "ἐκτυφλόω"]]
     - ["and", 6]
     - ["tied", 7]
@@ -234,7 +234,7 @@
     - ["fifth", [4, fifth, "πέμπτος"]]
     - ["on tenth", 5]
     - ["of the month", 6, [7, month, "μήν"]]
-    - ["Nebuzaradan", [9, name, "Ναβουζαρδάν"]]
+    - ["Nabouzardan", [9, name, "Ναβουζαρδάν"]]
     - ["the chief cook", 10, [11, chief-cook, "ἀρχιμάγειρος"]]
     - ["came", 8]
     - ["having stood", 12]
@@ -243,7 +243,7 @@
     - ["of the king", 15, 16]
     - ["of Babylon", 17]
     - ["into", 18]
-    - ["Jerusalem,", [19, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [19, name, "Ἰερουσαλήμ"]]
 
 - verse: 13
   status: draft
@@ -273,10 +273,10 @@
     - ["And", 1]
     - ["every", [2, every]]
     - ["wall", 3]
-    - ["of Jerusalem", [4, name, "Ἰερουσαλήμ"]]
+    - ["of Ierousalem", [4, name, "Ἰερουσαλήμ"]]
     - ["round about", 5]
     - ["the power", 7, 8]
-    - ["of the Chaldeans", 9, 10]
+    - ["of the Chaldaioi", 9, 10]
     - ["the [one] with", 11, 12]
     - ["the chief cook", 13, [14, chief-cook, "ἀρχιμάγειρος"]]
     - ["took down.", 6]
@@ -312,7 +312,7 @@
     - ["in", [18, attributive], 19]
     - ["house", 20]
     - ["of [the] Lord", 21]
-    - ["the Chaldeans", 23, [24, name, "Χαλδαῖος"]]
+    - ["the Chaldaioi", 23, [24, name, "Χαλδαῖος"]]
     - ["crushed,", [22, crush, "συντρίβω"]]
     - ["and", 25]
     - ["took", 26]
@@ -386,7 +386,7 @@
     - ["the sea,", 15, 16]
     - ["which", 17]
     - ["the king", 19, 20]
-    - ["Solomon", [21, name, "Σαλωμών"]]
+    - ["Salomon", [21, name, "Σαλωμών"]]
     - ["made", 18]
     - ["into", 22]
     - ["house", 23]
@@ -532,7 +532,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Nebuzaradan", [4, name, "Ναβουζαρδάν"]]
+    - ["Nabouzardan", [4, name, "Ναβουζαρδάν"]]
     - ["the chief cook", 5, [6, chief-cook, "ἀρχιμάγειρος"]]
     - ["took", 2]
     - ["them", 3]
@@ -543,7 +543,7 @@
     - ["king", 11]
     - ["of Babylon", 12]
     - ["into", 13]
-    - ["Riblah;", [14, name, "Δεβλάθα"]]
+    - ["Deblatha;", [14, name, "Δεβλάθα"]]
 
 - verse: 27
   status: draft
@@ -554,10 +554,10 @@
     - ["struck", 2]
     - ["them", 3]
     - ["in", 6]
-    - ["Riblah", [7, name, "Δεβλάθα"]]
+    - ["Deblatha", [7, name, "Δεβλάθα"]]
     - ["in", 8]
     - ["land", [9, land]]
-    - ["of Hamath.", [10, name, "Αἱμάθ"]]
+    - ["of Haimath.", [10, name, "Αἱμάθ"]]
 
 - verse: 31
   status: draft
@@ -569,9 +569,9 @@
     - ["and", 6]
     - ["seventh", [7, seventh, "ἕβδομος"]]
     - ["year", 8]
-    - ["Jehoiakim", [10, unrendered], [11, name, "Ἰωακείμ"]]
+    - ["Ioakeim", [10, unrendered], [11, name, "Ἰωακείμ"]]
     - ["king", 12]
-    - ["of Judah", 13]
+    - ["of Ioudas", 13]
     - ["having been exiled,", [9, exile, "ἀποικίζω"]]
     - ["in", 14]
     - ["the twelfth", 15, [16, twelfth, "δωδέκατος"]]
@@ -581,7 +581,7 @@
     - ["and", 21]
     - ["twentieth", [22, twentieth, "εἰκάς"]]
     - ["of the month,", 23, [24, month, "μήν"]]
-    - ["Evil-merodach", [26, name, "Οὐλαιμαδαχάρ"]]
+    - ["Oulaimadachar", [26, name, "Οὐλαιμαδαχάρ"]]
     - ["king", 27]
     - ["of Babylon", 28]
     - ["took,", 25]
@@ -590,9 +590,9 @@
     - ["which", 32]
     - ["he/she/it reigned,", 33]
     - ["the head", 34, 35]
-    - ["of Jehoiakim", [36, name, "Ἰωακείμ"]]
+    - ["of Ioakeim", [36, name, "Ἰωακείμ"]]
     - ["king", 37]
-    - ["of Judah", 38]
+    - ["of Ioudas", 38]
     - ["and", 39]
     - ["sheared", [40, shear, "κείρω"]]
     - ["him,", 41]

@@ -10,19 +10,19 @@
     - ["The word", 1, 2]
     - ["having come to be", [3, attributive], 4]
     - ["to", [5, to]]
-    - ["Jeremiah", 6]
+    - ["Ieremias", 6]
     - ["upon", 7]
     - ["all", 8]
     - ["the people", 9, 10]
-    - ["of Judah", 11]
+    - ["of Ioudas", 11]
     - ["in", 12]
     - ["the fourth", 13, [15, attributive], [16, fourth, "τέταρτος"]]
     - ["year", 14]
-    - ["of Jehoiakim", [17, unrendered], [18, name, "Ἰωακείμ"]]
+    - ["of Ioakeim", [17, unrendered], [18, name, "Ἰωακείμ"]]
     - ["son", 19]
-    - ["of Josiah", [20, name, "Ἰωσείας"]]
+    - ["of Ioseias", [20, name, "Ἰωσείας"]]
     - ["king", 21]
-    - ["of Judah,", 22]
+    - ["of Ioudas,", 22]
 
 - verse: 2
   status: draft
@@ -32,11 +32,11 @@
     - ["to", [3, to]]
     - ["all", 4]
     - ["the people", 5, 6]
-    - ["of Judah", 7]
+    - ["of Ioudas", 7]
     - ["and", 8]
     - ["to", [9, to]]
     - ["the [ones] residing", 10, 11]
-    - ["Jerusalem", [12, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [12, name, "Ἰερουσαλήμ"]]
     - ["saying", 13]
 
 - verse: 3
@@ -45,11 +45,11 @@
     - ["In", 1]
     - ["thirteenth", [2, thirteenth, "τρισκαιδέκατος"]]
     - ["year", 3]
-    - ["of Josiah", [4, name, "Ἰωσίας"]]
+    - ["of Iosias", [4, name, "Ἰωσίας"]]
     - ["son", 5]
-    - ["of Amon", 6]
+    - ["of Amos", 6]
     - ["king", 7]
-    - ["of Judah", 8]
+    - ["of Ioudas", 8]
     - ["and", 9]
     - ["until", 10]
     - ["this", 13]
@@ -347,13 +347,13 @@
 - verse: 18
   status: draft
   literal:
-    - ["Jerusalem", [1, unrendered], [2, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [1, unrendered], [2, name, "Ἰερουσαλήμ"]]
     - ["and", 3]
     - ["the cities", 4, 5]
-    - ["of Judah", 6]
+    - ["of Ioudas", 6]
     - ["and", 7]
     - ["kings", 8]
-    - ["of Judah", 9]
+    - ["of Ioudas", 9]
     - ["and", 10]
     - ["his", 12]
     - ["rulers,", 11]
@@ -372,9 +372,9 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Pharaoh", [2, unrendered], 3]
+    - ["Pharao", [2, unrendered], 3]
     - ["king", 4]
-    - ["of Egypt", 5]
+    - ["of Aigyptos", 5]
     - ["and", 6]
     - ["his", 9]
     - ["servants", [7, absorbed], 8]
@@ -396,20 +396,20 @@
     - ["all", 11]
     - ["the kings", 12, 13]
     - ["of Philistines,", [14, name, "ἀλλόφυλος"]]
-    - ["Ashkelon", [15, unrendered], [16, name, "Ἀσκάλων"]]
+    - ["Askalon", [15, unrendered], [16, name, "Ἀσκάλων"]]
     - ["and", 17]
     - ["Gaza", [18, unrendered], 19]
     - ["and", 20]
-    - ["Ekron,", [21, unrendered], [22, name, "Ἀκκαρών"]]
+    - ["Akkaron,", [21, unrendered], [22, name, "Ἀκκαρών"]]
     - ["and", 23]
     - ["the leftover", 24, 25]
-    - ["of Ashdod,", [26, name, "Ἄζωτος"]]
+    - ["of Azotos,", [26, name, "Ἄζωτος"]]
 
 - verse: 21
   status: draft
   literal:
     - ["and", 1]
-    - ["Idumea", [2, unrendered], [3, name, "Ἰδουμαία"]]
+    - ["Idoumaia", [2, unrendered], [3, name, "Ἰδουμαία"]]
     - ["and", 4]
     - ["the Moabitis", 5, [6, land, "Μωαβῖτις"]]
     - ["and", 7]
@@ -421,7 +421,7 @@
   literal:
     - ["and", 1]
     - ["kings", 2]
-    - ["of Tyre", 3]
+    - ["of Tyros", 3]
     - ["and", 4]
     - ["kings", 5]
     - ["of Sidon", [6, name, "Σιδών"]]
@@ -435,11 +435,11 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Dedan", [2, unrendered], [3, name, "Δαιδάν"]]
+    - ["Daidan", [2, unrendered], [3, name, "Δαιδάν"]]
     - ["and", 4]
-    - ["Teman", [5, unrendered], [6, name, "Θαιμάν"]]
+    - ["Thaiman", [5, unrendered], [6, name, "Θαιμάν"]]
     - ["and", 7]
-    - ["Rosh", [8, unrendered], [9, name, "Ῥώς"]]
+    - ["Rhos", [8, unrendered], [9, name, "Ῥώς"]]
     - ["and", 10]
     - ["every", [11, every]]
     - ["clipped around", [12, clip-around, "περικείρω"]]
@@ -463,11 +463,11 @@
     - ["and", 1]
     - ["all", 2]
     - ["kings", 3]
-    - ["of Elam", [4, name, "Αἰλάμ"]]
+    - ["of Ailam", [4, name, "Αἰλάμ"]]
     - ["and", 5]
     - ["all", 6]
     - ["kings", 7]
-    - ["of Persians,", [8, name, "Πέρσης"]]
+    - ["of Persai,", [8, name, "Πέρσης"]]
 
 - verse: 26
   status: draft

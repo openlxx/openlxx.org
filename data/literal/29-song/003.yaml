@@ -112,7 +112,7 @@
     - ["you", 2]
     - ["in,", {cont: 1}]
     - ["daughters", 3]
-    - ["of Jerusalem,", [4, name, "Ἰερουσαλήμ"]]
+    - ["of Ierousalem,", [4, name, "Ἰερουσαλήμ"]]
     - ["in", 5]
     - ["the powers", 6, 7]
     - ["and", 8]
@@ -154,7 +154,7 @@
   literal:
     - ["Behold", [1, behold]]
     - ["the bed", 2, [3, bed, "κλίνη"]]
-    - ["of Solomon,", [4, unrendered], [5, name, "Σαλωμών"]]
+    - ["of Salomon,", [4, unrendered], [5, name, "Σαλωμών"]]
     - ["sixty", 6]
     - ["mighty", 7]
     - ["round about", 8]
@@ -187,12 +187,12 @@
   literal:
     - ["Litter", [1, litter, "φορεῖον"]]
     - ["the king", 4, 5]
-    - ["Solomon", [6, name, "Σαλωμών"]]
+    - ["Salomon", [6, name, "Σαλωμών"]]
     - ["made", 2]
     - ["to himself", 3]
     - ["from", 7]
     - ["trees", 8]
-    - ["of Lebanon;", [9, unrendered], [10, name, "Λίβανος"]]
+    - ["of Libanos;", [9, unrendered], [10, name, "Λίβανος"]]
 
 - verse: 10
   status: draft
@@ -214,7 +214,7 @@
     - ["love", 15]
     - ["from", 16]
     - ["daughters", 17]
-    - ["of Jerusalem.", [18, name, "Ἰερουσαλήμ"]]
+    - ["of Ierousalem.", [18, name, "Ἰερουσαλήμ"]]
 
 - verse: 11
   status: draft
@@ -224,7 +224,7 @@
     - ["see", 3]
     - ["in", 4]
     - ["the king", 5, 6]
-    - ["Solomon,", [7, name, "Σαλωμών"]]
+    - ["Salomon,", [7, name, "Σαλωμών"]]
     - ["in", 8]
     - ["the crown", 9, [10, crown, "στέφανος"]]
     - ["which", 11]

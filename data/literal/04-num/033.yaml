@@ -17,13 +17,13 @@
     - ["they went forth", 8]
     - ["out of", 9]
     - ["land", [10, land]]
-    - ["of Egypt", 11]
+    - ["of Aigyptos", 11]
     - ["with", 12]
     - ["their", 14]
     - ["power", 13]
     - ["in", 15]
     - ["hand", 16]
-    - ["of Moses", 17]
+    - ["of Moyses", 17]
     - ["and", 18]
     - ["Aaron;", 19]
 
@@ -31,7 +31,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Moses", 3]
+    - ["Moyses", 3]
     - ["wrote", 2]
     - ["their", 6]
     - ["decampments", [4, absorbed], [5, decampment, "ἄπαρσις"]]
@@ -53,7 +53,7 @@
   literal:
     - ["They departed", [1, depart, "ἀπαίρω"]]
     - ["out of", 2]
-    - ["Rameses", [3, name, "Ῥαμεσσή"]]
+    - ["Rhamesse", [3, name, "Ῥαμεσσή"]]
     - ["to the first", 4, [6, attributive], 7]
     - ["month,", [5, month, "μήν"]]
     - ["on the fifteenth", 8, [9, fifteenth, "πεντεκαιδέκατος"]]
@@ -70,13 +70,13 @@
     - ["hand", 24]
     - ["in front of", 26]
     - ["all", 27]
-    - ["the Egyptians;", 28, 29]
+    - ["the Aigyptioi;", 28, 29]
 
 - verse: 4
   status: draft
   literal:
     - ["and", 1]
-    - ["the Egyptians", 2, 3]
+    - ["the Aigyptioi", 2, 3]
     - ["were burying", [4, bury, "θάπτω"]]
     - ["out of", 5]
     - ["them", 6]
@@ -90,7 +90,7 @@
     - ["firstborn", 14]
     - ["in", 15]
     - ["land", [16, land]]
-    - ["Egypt;", 17]
+    - ["Aigyptos;", 17]
     - ["and", 18]
     - ["in", 19]
     - ["their", 22]
@@ -108,10 +108,10 @@
     - ["of Israel", 5]
     - ["having departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 6]
-    - ["Rameses", [7, name, "Ῥαμεσσή"]]
+    - ["Rhamesse", [7, name, "Ῥαμεσσή"]]
     - ["pitched camp", [8, pitch-camp, "παρεμβάλλω"]]
     - ["into", 9]
-    - ["Succoth;", [10, name, "Σοκχώθ"]]
+    - ["Sokchoth;", [10, name, "Σοκχώθ"]]
 
 - verse: 6
   status: draft
@@ -119,11 +119,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Succoth", [4, name, "Σοκχώθ"]]
+    - ["Sokchoth", [4, name, "Σοκχώθ"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Buthan,", [8, name, "Βουθάν"]]
+    - ["Bouthan,", [8, name, "Βουθάν"]]
     - ["which", 9]
     - ["is", 10]
     - ["part", 11]
@@ -135,20 +135,20 @@
     - ["And", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Buthan", [4, name, "Βουθάν"]]
+    - ["Bouthan", [4, name, "Βουθάν"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["upon", 7]
     - ["mouth", 8]
-    - ["of Hahiroth,", [9, name, "Ἐπιρώθ"]]
+    - ["of Epiroth,", [9, name, "Ἐπιρώθ"]]
     - ["which", 10]
     - ["is", 11]
     - ["facing", 12]
-    - ["Baal-zephon,", [13, name, "Βεελσεπφών"]]
+    - ["Beelsepphon,", [13, name, "Βεελσεπφών"]]
     - ["and", 14]
     - ["they pitched camp", [15, pitch-camp, "παρεμβάλλω"]]
     - ["facing", 16]
-    - ["Migdol.", [17, name, "Μάγδωλος"]]
+    - ["Magdolos.", [17, name, "Μάγδωλος"]]
 
 - verse: 8
   status: draft
@@ -156,7 +156,7 @@
     - ["And", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["facing", 3]
-    - ["Hahiroth", [4, name, "Ἐπιρώθ"]]
+    - ["Epiroth", [4, name, "Ἐπιρώθ"]]
     - ["and", 5]
     - ["went across", 6]
     - ["between", 7]
@@ -185,10 +185,10 @@
     - ["and", 5]
     - ["came", 6]
     - ["into", 7]
-    - ["Elim;", [8, name, "Αἰλείμ"]]
+    - ["Aileim;", [8, name, "Αἰλείμ"]]
     - ["and", 9]
     - ["in", 10]
-    - ["Elim", [11, name, "Αἰλείμ"]]
+    - ["Aileim", [11, name, "Αἰλείμ"]]
     - ["[were]"]
     - ["twelve", [12, twelve, "δώδεκα"]]
     - ["springs", 13]
@@ -209,7 +209,7 @@
     - ["And", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Elim", [4, name, "Αἰλείμ"]]
+    - ["Aileim", [4, name, "Αἰλείμ"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["upon", 7]
@@ -228,7 +228,7 @@
     - ["pitched camp", [7, pitch-camp, "παρεμβάλλω"]]
     - ["into", 8]
     - ["the wilderness", 9, 10]
-    - ["Sin;", [11, name, "Σείν"]]
+    - ["Sein;", [11, name, "Σείν"]]
 
 - verse: 12
   status: draft
@@ -237,11 +237,11 @@
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
     - ["the wilderness", 4, 5]
-    - ["Sin", [6, name, "Σείν"]]
+    - ["Sein", [6, name, "Σείν"]]
     - ["and", 7]
     - ["pitched camp", [8, pitch-camp, "παρεμβάλλω"]]
     - ["into", 9]
-    - ["Dophkah;", [10, name, "Ῥαφακά"]]
+    - ["Rhaphaka;", [10, name, "Ῥαφακά"]]
 
 - verse: 13
   status: draft
@@ -249,11 +249,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Dophkah", [4, name, "Ῥαφακά"]]
+    - ["Rhaphaka", [4, name, "Ῥαφακά"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["in", 7]
-    - ["Elim;", [8, name, "Αἰλείμ"]]
+    - ["Aileim;", [8, name, "Αἰλείμ"]]
 
 - verse: 14
   status: draft
@@ -261,11 +261,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Elim", [4, name, "Αἰλείμ"]]
+    - ["Aileim", [4, name, "Αἰλείμ"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["in", 7]
-    - ["Rephidim,", [8, name, "Ῥαφιδείν"]]
+    - ["Rhaphidein,", [8, name, "Ῥαφιδείν"]]
     - ["and", 9]
     - ["water", 12]
     - ["was not", 10, 11]
@@ -279,12 +279,12 @@
     - ["And", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Rephidim", [4, name, "Ῥαφιδείν"]]
+    - ["Rhaphidein", [4, name, "Ῥαφιδείν"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["in", 7]
     - ["the wilderness", 8, 9]
-    - ["Sinai;", [10, name, "Σεινά"]]
+    - ["Seina;", [10, name, "Σεινά"]]
 
 - verse: 16
   status: draft
@@ -293,7 +293,7 @@
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
     - ["the wilderness", 4, 5]
-    - ["Sinai", [6, name, "Σεινά"]]
+    - ["Seina", [6, name, "Σεινά"]]
     - ["and", 7]
     - ["pitched camp", [8, pitch-camp, "παρεμβάλλω"]]
     - ["in", 9]
@@ -311,7 +311,7 @@
     - ["and", 6]
     - ["pitched camp", [7, pitch-camp, "παρεμβάλλω"]]
     - ["in", 8]
-    - ["Hazeroth;", [9, name, "Ἁσηρώθ"]]
+    - ["Haseroth;", [9, name, "Ἁσηρώθ"]]
 
 - verse: 18
   status: draft
@@ -319,11 +319,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Hazeroth", [4, name, "Ἁσηρώθ"]]
+    - ["Haseroth", [4, name, "Ἁσηρώθ"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["in", 7]
-    - ["Rithmah;", [8, name, "Ῥαθαμά"]]
+    - ["Rhathama;", [8, name, "Ῥαθαμά"]]
 
 - verse: 19
   status: draft
@@ -331,12 +331,12 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Rithmah", [4, name, "Ῥαθαμά"]]
+    - ["Rhathama", [4, name, "Ῥαθαμά"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["in", 7]
-    - ["Rimmon", [8, name, "Ῥεμμών"]]
-    - ["Perez;", 9]
+    - ["Rhemmon", [8, name, "Ῥεμμών"]]
+    - ["Phares;", 9]
 
 - verse: 20
   status: draft
@@ -344,12 +344,12 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Rimmon", [4, name, "Ῥεμμών"]]
-    - ["Perez", 5]
+    - ["Rhemmon", [4, name, "Ῥεμμών"]]
+    - ["Phares", 5]
     - ["and", 6]
     - ["pitched camp", [7, pitch-camp, "παρεμβάλλω"]]
     - ["in", 8]
-    - ["Libnah;", [9, name, "Λεμωνά"]]
+    - ["Lemona;", [9, name, "Λεμωνά"]]
 
 - verse: 21
   status: draft
@@ -357,11 +357,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Libnah", [4, name, "Λεμωνά"]]
+    - ["Lemona", [4, name, "Λεμωνά"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Rissah;", [8, name, "Δεσσά"]]
+    - ["Dessa;", [8, name, "Δεσσά"]]
 
 - verse: 22
   status: draft
@@ -369,11 +369,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Rissah", [4, name, "Δεσσά"]]
+    - ["Dessa", [4, name, "Δεσσά"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Kehelathah;", [8, name, "Μακελλάθ"]]
+    - ["Makellath;", [8, name, "Μακελλάθ"]]
 
 - verse: 23
   status: draft
@@ -381,11 +381,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Kehelathah", [4, name, "Μακελλάθ"]]
+    - ["Makellath", [4, name, "Μακελλάθ"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Shepher;", [8, name, "Σάφαρ"]]
+    - ["Saphar;", [8, name, "Σάφαρ"]]
 
 - verse: 24
   status: draft
@@ -393,11 +393,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Shepher", [4, name, "Σάφαρ"]]
+    - ["Saphar", [4, name, "Σάφαρ"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Haradah;", [8, name, "Χαραδάθ"]]
+    - ["Charadath;", [8, name, "Χαραδάθ"]]
 
 - verse: 25
   status: draft
@@ -405,11 +405,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Haradah", [4, name, "Χαραδάθ"]]
+    - ["Charadath", [4, name, "Χαραδάθ"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Makheloth;", [8, name, "Μακηλώθ"]]
+    - ["Makeloth;", [8, name, "Μακηλώθ"]]
 
 - verse: 26
   status: draft
@@ -417,11 +417,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Makheloth", [4, name, "Μακηλώθ"]]
+    - ["Makeloth", [4, name, "Μακηλώθ"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into;", 7]
-    - ["Tahath;", [8, name, "Κατάαθ"]]
+    - ["Kataath;", [8, name, "Κατάαθ"]]
 
 - verse: 27
   status: draft
@@ -429,11 +429,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Tahath", [4, name, "Κατάαθ"]]
+    - ["Kataath", [4, name, "Κατάαθ"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Tarah;", [8, name, "Τάραθ"]]
+    - ["Tarath;", [8, name, "Τάραθ"]]
 
 - verse: 28
   status: draft
@@ -441,11 +441,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Tarah", [4, name, "Τάραθ"]]
+    - ["Tarath", [4, name, "Τάραθ"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Mithkah;", [8, name, "Ματεκκά"]]
+    - ["Matekka;", [8, name, "Ματεκκά"]]
 
 - verse: 29
   status: draft
@@ -453,11 +453,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Mithkah", [4, name, "Ματεκκά"]]
+    - ["Matekka", [4, name, "Ματεκκά"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Zalmonah;", [8, name, "Σελμωνά"]]
+    - ["Selmona;", [8, name, "Σελμωνά"]]
 
 - verse: 30
   status: draft
@@ -465,11 +465,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Zalmonah", [4, name, "Σελμωνά"]]
+    - ["Selmona", [4, name, "Σελμωνά"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Moseroth;", [8, name, "Μασσουρώθ"]]
+    - ["Massouroth;", [8, name, "Μασσουρώθ"]]
 
 - verse: 31
   status: draft
@@ -477,7 +477,7 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Moseroth", [4, name, "Μασσουρώθ"]]
+    - ["Massouroth", [4, name, "Μασσουρώθ"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
@@ -494,7 +494,7 @@
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
     - ["the mountain", 8, 9]
-    - ["of Gudgodah;", [10, name, "Γαδγάδ"]]
+    - ["of Gadgad;", [10, name, "Γαδγάδ"]]
 
 - verse: 33
   status: draft
@@ -503,11 +503,11 @@
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
     - ["the mountain", 4, 5]
-    - ["of Gudgodah", [6, name, "Γαδγάδ"]]
+    - ["of Gadgad", [6, name, "Γαδγάδ"]]
     - ["and", 7]
     - ["pitched camp", [8, pitch-camp, "παρεμβάλλω"]]
     - ["into", 9]
-    - ["Jotbathah;", [10, name, "Σετεβάθα"]]
+    - ["Setebatha;", [10, name, "Σετεβάθα"]]
 
 - verse: 34
   status: draft
@@ -515,11 +515,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Jotbathah", [4, name, "Σετεβάθα"]]
+    - ["Setebatha", [4, name, "Σετεβάθα"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Abronah;", [8, name, "Σεβρωνά"]]
+    - ["Sebrona;", [8, name, "Σεβρωνά"]]
 
 - verse: 35
   status: draft
@@ -527,12 +527,12 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Abronah", [4, name, "Σεβρωνά"]]
+    - ["Sebrona", [4, name, "Σεβρωνά"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Ezion", [8, name, "Γασιών"]]
-    - ["Geber;", [9, name, "Γάβερ"]]
+    - ["Gasion", [8, name, "Γασιών"]]
+    - ["Gaber;", [9, name, "Γάβερ"]]
 
 - verse: 36
   status: draft
@@ -540,26 +540,26 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Ezion", [4, name, "Γασιών"]]
-    - ["Geber", [5, name, "Γάβερ"]]
+    - ["Gasion", [4, name, "Γασιών"]]
+    - ["Gaber", [5, name, "Γάβερ"]]
     - ["and", 6]
     - ["pitched camp", [7, pitch-camp, "παρεμβάλλω"]]
     - ["in", 8]
     - ["the wilderness", 9, 10]
-    - ["Zin;", [11, zin, "Σείν"]]
+    - ["Sein;", [11, zin, "Σείν"]]
     - ["and", 12]
     - ["they departed", [13, depart, "ἀπαίρω"]]
     - ["out of", 14]
     - ["the wilderness", 15, 16]
-    - ["Zin", [17, zin, "Σείν"]]
+    - ["Sein", [17, zin, "Σείν"]]
     - ["and", 18]
     - ["pitched camp", [19, pitch-camp, "παρεμβάλλω"]]
     - ["into", 20]
     - ["the wilderness", 21, 22]
-    - ["Paran,", [23, name, "Φαράν"]]
+    - ["Pharan,", [23, name, "Φαράν"]]
     - ["this", 24]
     - ["is", 25]
-    - ["Kadesh;", [26, name, "Καδής"]]
+    - ["Kades;", [26, name, "Καδής"]]
 
 - verse: 37
   status: draft
@@ -567,11 +567,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Kadesh", [4, name, "Καδής"]]
+    - ["Kades", [4, name, "Καδής"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Hor", [8, hor, "Ὤρ"]]
+    - ["Or", [8, hor, "Ὤρ"]]
     - ["the mountain,", 9, 10]
     - ["near", [11, near]]
     - ["land", [12, land]]
@@ -598,7 +598,7 @@
     - ["of Israel", 20]
     - ["out of", 21]
     - ["land", [22, land]]
-    - ["of Egypt,", 23]
+    - ["of Aigyptos,", 23]
     - ["to the fifth", 24, [26, attributive], [27, fifth, "πέμπτος"]]
     - ["month,", [25, month, "μήν"]]
     - ["to one", 28]
@@ -619,14 +619,14 @@
     - ["when", 10]
     - ["he/she/it was dying", 11]
     - ["in", 12]
-    - ["Hor", [13, hor, "Ὤρ"]]
+    - ["Or", [13, hor, "Ὤρ"]]
     - ["the mountain.", 14, 15]
 
 - verse: 40
   status: draft
   literal:
     - ["And", 1]
-    - ["the Canaanite", 3, [4, name, "Χαναναῖος"]]
+    - ["the Chananaios", 3, [4, name, "Χαναναῖος"]]
     - ["having heard,", 2]
     - ["king", 5]
     - ["of Arad;", [6, name, "Ἀράδ"]]
@@ -635,7 +635,7 @@
     - ["was residing", [9, reside, "κατοικέω"]]
     - ["in", 10]
     - ["land", [11, land]]
-    - ["of Canaan,", 12]
+    - ["of Chanaan,", 12]
     - ["when", 13]
     - ["the sons", 15, 16]
     - ["of Israel", 17]
@@ -647,12 +647,12 @@
     - ["And", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Hor", [4, hor, "Ὤρ"]]
+    - ["Or", [4, hor, "Ὤρ"]]
     - ["the mountain", 5, 6]
     - ["and", 7]
     - ["pitched camp", [8, pitch-camp, "παρεμβάλλω"]]
     - ["into", 9]
-    - ["Zalmonah;", [10, name, "Σελμωνά"]]
+    - ["Selmona;", [10, name, "Σελμωνά"]]
 
 - verse: 42
   status: draft
@@ -660,11 +660,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Zalmonah", [4, name, "Σελμωνά"]]
+    - ["Selmona", [4, name, "Σελμωνά"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Punon;", [8, name, "Φεινώ"]]
+    - ["Pheino;", [8, name, "Φεινώ"]]
 
 - verse: 43
   status: draft
@@ -672,11 +672,11 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Punon", [4, name, "Φεινώ"]]
+    - ["Pheino", [4, name, "Φεινώ"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Oboth;", [8, name, "Σωβώθ"]]
+    - ["Soboth;", [8, name, "Σωβώθ"]]
 
 - verse: 44
   status: draft
@@ -684,7 +684,7 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Oboth", [4, name, "Σωβώθ"]]
+    - ["Soboth", [4, name, "Σωβώθ"]]
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["in", 7]
@@ -706,7 +706,7 @@
     - ["and", 5]
     - ["pitched camp", [6, pitch-camp, "παρεμβάλλω"]]
     - ["into", 7]
-    - ["Dibon", [8, name, "Δαιβών"]]
+    - ["Daibon", [8, name, "Δαιβών"]]
     - ["Gad;", 9]
 
 - verse: 46
@@ -715,13 +715,13 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Dibon", [4, name, "Δαιβών"]]
+    - ["Daibon", [4, name, "Δαιβών"]]
     - ["Gad", 5]
     - ["and", 6]
     - ["pitched camp", [7, pitch-camp, "παρεμβάλλω"]]
     - ["in", 8]
-    - ["Almon", [9, name, "Γελμών"]]
-    - ["Diblathaim;", [10, name, "Δεβλαθάιμ"]]
+    - ["Gelmon", [9, name, "Γελμών"]]
+    - ["Deblathaim;", [10, name, "Δεβλαθάιμ"]]
 
 - verse: 47
   status: draft
@@ -729,15 +729,15 @@
     - ["and", 1]
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["out of", 3]
-    - ["Almon", [4, name, "Γελμών"]]
-    - ["Diblathaim", [5, name, "Δεβλαθάιμ"]]
+    - ["Gelmon", [4, name, "Γελμών"]]
+    - ["Deblathaim", [5, name, "Δεβλαθάιμ"]]
     - ["and", 6]
     - ["pitched camp", [7, pitch-camp, "παρεμβάλλω"]]
     - ["upon", 8]
     - ["the mountains", 9, 10]
-    - ["the [things] of Abarim", 11, [12, name, "Ἀβαρείμ"]]
+    - ["the Abareim", 11, [12, name, "Ἀβαρείμ"]]
     - ["facing", 13]
-    - ["Nebo;", [14, name, "Ναβαύ"]]
+    - ["Nabau;", [14, name, "Ναβαύ"]]
 
 - verse: 48
   status: draft
@@ -746,16 +746,16 @@
     - ["they departed", [2, depart, "ἀπαίρω"]]
     - ["from", 3]
     - ["mountains", 4]
-    - ["of Abarim", [5, name, "Ἀβαρείμ"]]
+    - ["of Abareim", [5, name, "Ἀβαρείμ"]]
     - ["and", 6]
     - ["pitched camp", [7, pitch-camp, "παρεμβάλλω"]]
     - ["upon", 8]
     - ["settings", 9]
     - ["of Moab,", [10, name, "Μωάβ"]]
     - ["upon", 11]
-    - ["Jordan", [12, unrendered], 13]
+    - ["Iordanes", [12, unrendered], 13]
     - ["toward", [14, toward]]
-    - ["Jericho;", 15]
+    - ["Iericho;", 15]
 
 - verse: 49
   status: draft
@@ -763,9 +763,9 @@
     - ["and", 1]
     - ["they pitched camp", [2, pitch-camp, "παρεμβάλλω"]]
     - ["beside", 3]
-    - ["Jordan", [4, unrendered], 5]
+    - ["Iordanes", [4, unrendered], 5]
     - ["between", 6, 7]
-    - ["Jeshimoth", [8, name, "Αἱσιμώθ"]]
+    - ["Haisimoth", [8, name, "Αἱσιμώθ"]]
     - ["until", 9]
     - ["Belsa", [10, name, "Βελσά"]]
     - ["the [thing] toward", 11, [12, toward]]
@@ -780,15 +780,15 @@
     - ["Lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["saying", 6]
     - ["upon", 7]
     - ["settings", 8]
     - ["of Moab", [9, name, "Μωάβ"]]
     - ["beside", 10]
-    - ["Jordan", [11, unrendered], 12]
+    - ["Iordanes", [11, unrendered], 12]
     - ["toward", [13, toward]]
-    - ["Jericho", 14]
+    - ["Iericho", 14]
 
 - verse: 51
   status: draft
@@ -802,10 +802,10 @@
     - ["them,", 8]
     - ["You", 9]
     - ["go across", [10, go-across, "διαβαίνω"]]
-    - ["Jordan", [11, unrendered], 12]
+    - ["Iordanes", [11, unrendered], 12]
     - ["into", 13]
     - ["land", [14, land]]
-    - ["of Canaan;", 15]
+    - ["of Chanaan;", 15]
 
 - verse: 52
   status: draft

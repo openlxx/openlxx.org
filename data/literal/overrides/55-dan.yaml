@@ -7,7 +7,7 @@
   sense: surname
   why: "ὃς ἐπεκλήθη τὸ ὄνομα Βαλτασάρ: the further name given to Daniel (1:7), not a name called upon."
 - word: "dan.10.1#18"
-  english: "Belteshazzar"
+  english: "Baltasar"
   why: "τὸ ὄνομα Βαλτασάρ: the name given, in apposition, not \"the name of Belteshazzar\"."
 - word: "dan.10.1#20"
   after: "[is]"
@@ -192,7 +192,7 @@
   literal:
     - ["Of year", [1, year, "ἔτος"]]
     - ["third,", 2]
-    - ["Belshazzar", [4, name, "Βαλτασάρ (II)"]]
+    - ["Baltasar", [4, name, "Βαλτασάρ (II)"]]
     - ["reigning,", [3, reign, "βασιλεύω"]]
     - ["sight", [5, sight, "ὅρασις"]]
     - ["which", 6]
@@ -421,7 +421,7 @@
     - ["thirty,", 24]
     - ["rather", 25, [26, alla-phrase]]
     - ["from", [27, from]]
-    - ["Darius", [28, name, "Δαρεῖος"]]
+    - ["Dareios", [28, name, "Δαρεῖος"]]
     - ["the king;", 29, 30]
     - ["but", 32]
     - ["if", 31]
@@ -459,7 +459,7 @@
     - ["to the king", 6, 7]
     - ["and", 8]
     - ["said,", 9]
-    - ["Darius", [10, name, "Δαρεῖος"]]
+    - ["Dareios", [10, name, "Δαρεῖος"]]
     - ["king,", 11]
     - ["did you not define", 12, [14, define, "ὁρίζω"]]
     - ["determination", [13, determination, "ὁρισμός"]]
@@ -506,9 +506,9 @@
     - ["you", 60]
     - ["in", {cont: 59}]
     - ["by the decrees", 61, 65]
-    - ["of Medes", [62, name, "Μῆδος"]]
+    - ["of Medoi", [62, name, "Μῆδος"]]
     - ["and", 63]
-    - ["of Persians,", [64, name, "Πέρσης"]]
+    - ["of Persai,", [64, name, "Πέρσης"]]
     - ["so that", 66]
     - ["you may not alter", 67, [68, alter, "ἀλλοιόω"]]
     - ["the ordinance", 69, [70, ordinance, "πρόσταγμα"]]
@@ -568,7 +568,7 @@
   tag: "N-GSF"
   why: "κιθάρας among the genitives: \"of harp\" (as 3:5)."
 - word: "dan.3.9#4"
-  english: "to Nebuchadnezzar"
+  english: "to Nabouchodonosor"
   why: "εἶπον Ναβουχοδονοσὸρ τῷ βασιλεῖ: the name is dative with its apposition τῷ βασιλεῖ, the one spoken to; in Greek order it read as the subject."
 - word: "dan.3.9#5"
   english: "the"
@@ -607,7 +607,7 @@
   subject: ""
   why: "ἀποκριθέντες δὲ Σεδράχ, Μισάχ, Ἀβδεναγώ, εἶπαν: the names are the subject; no pronoun."
 - word: "dan.3.16#9"
-  english: "Nebuchadnezzar"
+  english: "Nabouchodonosor"
   why: "τῷ βασιλεῖ Ναβουχοδονοσόρ: in apposition, not \"the king of Nebuchadnezzar\" (as 2chr.36.10#8)."
 - word: "dan.3.18#3"
   tag: "A-NSN"
@@ -701,7 +701,7 @@
     - ["the dedication", 20, [21, dedication, "ἐγκαινισμός"]]
     - ["of the image", 22, 23]
     - ["which", 24]
-    - ["Nebuchadnezzar", [26, name, "Ναβουχοδονοσόρ"]]
+    - ["Nabouchodonosor", [26, name, "Ναβουχοδονοσόρ"]]
     - ["the king", 27, 28]
     - ["set up.", [25, set-up, "ἵστημι"]]
     - ["And", 29]
@@ -710,7 +710,7 @@
     - ["opposite", 33]
     - ["the image", 34, 35]
     - ["which", 36]
-    - ["Nebuchadnezzar", [38, name, "Ναβουχοδονοσόρ"]]
+    - ["Nabouchodonosor", [38, name, "Ναβουχοδονοσόρ"]]
     - ["set up.", [37, set-up, "ἵστημι"]]
 - verse: "dan.3.6"
   why: "αὐτῇ τῇ ὥρᾳ: the intensive αὐτός before article + noun, \"in the hour itself\"; the rules gave the pronoun \"her to the hour\" (rule fault, as lev.22.30, esth.8.1). πᾶς ὃς ἄν: \"every [one] who ever\", a person (rule 16a)."
@@ -779,7 +779,7 @@
     - ["them", 13]
     - ["living;", 14]
     - ["at that time", 15]
-    - ["Nebuchadnezzar", [16, name, "Ναβουχοδονοσόρ"]]
+    - ["Nabouchodonosor", [16, name, "Ναβουχοδονοσόρ"]]
     - ["the king", 17, 18]
     - ["marveled,", [19, marvel, "θαυμάζω"]]
     - ["and", 20]
@@ -817,9 +817,9 @@
     - ["them", 14]
     - ["out of", 15]
     - ["name,", 16]
-    - ["Shadrach,", [17, name, "Σεδράχ"]]
-    - ["Meshach,", [18, name, "Μισάχ"]]
-    - ["Abednego,", [19, name, "Ἀβδεναγώ"]]
+    - ["Sedrach,", [17, name, "Σεδράχ"]]
+    - ["Misach,", [18, name, "Μισάχ"]]
+    - ["Abdenago,", [19, name, "Ἀβδεναγώ"]]
     - ["the servants", 20, [21, servant, "παῖς"]]
     - ["of God", [22, unrendered], 23]
     - ["of the gods", 24, [25, god, "θεός"]]
@@ -1119,7 +1119,7 @@
     - ["from", 14]
     - ["your", 17]
     - ["city", [15, absorbed], 16]
-    - ["Jerusalem,", [18, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [18, name, "Ἰερουσαλήμ"]]
     - ["of your", 22]
     - ["holy", [20, attributive], 21]
     - ["mountain;", 19]
@@ -1132,7 +1132,7 @@
     - ["the ignorances", 30, [31, ignorance, "ἄγνοια"]]
     - ["of our", 34]
     - ["fathers", [32, absorbed], 33]
-    - ["Jerusalem", [35, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [35, name, "Ἰερουσαλήμ"]]
     - ["and", 36]
     - ["your", 39]
     - ["clan,", [37, absorbed], 38]
@@ -1250,7 +1250,7 @@
   english: "one [thing]"
   why: "λαλοῦντές τι: the indefinite neuter, \"speaking one [thing]\" (something)."
 - word: "dan.4.37#188"
-  english: "Nebuchadnezzar"
+  english: "Nabouchodonosor"
   why: "ὁ βασιλεὺς Ναβουχοδονοσόρ: the name is in apposition, \"the king Nebuchadnezzar\", not his genitive."
 - word: "dan.4.37#235"
   sense: intensive
@@ -1458,7 +1458,7 @@
   before: "[one]"
   why: "βοηθῶν with no article, the existential subject, as #26."
 - word: "dan.1.1#3"
-  english: "Jehoiakim"
+  english: "Ioakeim"
   why: "Ἐπὶ βασιλέως Ἰωακείμ: the name in apposition to βασιλέως, \"king Jehoiakim\", not \"king of Jehoiakim\" (rule fault: βασιλεύς + name, as 2chr.9.20)."
 - word: "dan.1.2#16"
   sense: certain
@@ -1524,13 +1524,13 @@
   english: "to Daniel"
   why: "τῷ Δανιήλ fronted before ἔδωκε: the dative recipient; the article was left unrendered and the name lost its \"to\", reading as the object."
 - word: "dan.1.18#19"
-  english: "Nebuchadnezzar"
+  english: "Nabouchodonosor"
   why: "τὸν βασιλέα Ναβουχοδονοσόρ: the name in apposition, \"the king Nebuchadnezzar\", not \"the king of Nebuchadnezzar\" (rule fault: βασιλεύς + name)."
 - word: "dan.1.19#8"
   subject: "he/she/it"
   why: "οὐχ εὑρέθη ... ὅμοιος: the subject is ὅμοιος (\"one like\"), not the king of the clause before; with no pronoun the English said the king was not found."
 - word: "dan.1.19#20"
-  english: "Azariah"
+  english: "Azarias"
   why: "Ἀζαρίᾳ joined by καί to τῷ Δανιήλ after ὅμοιος: one dative series, \"like Daniel and Hananiah and Mishael and Azariah\"; the stray \"to\" broke the series."
 - word: "dan.1.21#7"
   english: "year"
@@ -1656,7 +1656,7 @@
   literal:
     - ["Of first", 2]
     - ["year,", [1, year, "ἔτος"]]
-    - ["Belshazzar", [4, name, "Βαλτασάρ (II)"]]
+    - ["Baltasar", [4, name, "Βαλτασάρ (II)"]]
     - ["reigning", [3, reign, "βασιλεύω"]]
     - ["over country", 5]
     - ["of Babylonia,", [6, name, "Βαβυλωνία"]]
@@ -1878,7 +1878,7 @@
 - verse: "dan.5.1"
   why: "Swete's summary paragraph before chapter 5. Βαλτασάρ (three times) is the king Belshazzar (lemma Βαλτασάρ (II)). ἐν αὐτῇ τῇ νυκτί: the intensive αὐτός before article + noun, \"in the night itself\"; the rules gave \"In it by the night\" (rule fault, as Lev 22:30, Esth 8:1). ὡσεὶ ἀνθρώπου: likeness, \"as it were\", not a measure. ἐν τῷ τόπῳ αὐτοῦ: the rules took the wine as the antecedent (\"its place\"); the open form. τῷ θεῷ τῷ ὑψίστῳ: the dative of the one not given praise, \"to\". τοῦ λύχνους: Swete prints the accusative plural after the genitive article; read as the genitive singular λύχνου, \"the lamp\" (misprint or the manuscript's slip; check the scan, for the owner). Μανή, φαρές, θεκέλ: the words written, not genitives of the lamp; φαρές is Peres (sense peres), not Judah's son Perez."
   literal:
-    - ["Belshazzar", [1, name, "Βαλτασάρ (II)"]]
+    - ["Baltasar", [1, name, "Βαλτασάρ (II)"]]
     - ["the king", 2, 3]
     - ["made", 4]
     - ["great", 6]
@@ -1894,7 +1894,7 @@
     - ["In", 16]
     - ["that", 19]
     - ["day", [17, absorbed], 18]
-    - ["Belshazzar", [20, name, "Βαλτασάρ (II)"]]
+    - ["Baltasar", [20, name, "Βαλτασάρ (II)"]]
     - ["being elevated", [21, elevate, "ἐνυψόω"]]
     - ["from", 22]
     - ["the wine", 23, 24]
@@ -1932,20 +1932,20 @@
     - ["the plaster", 65, [66, plaster, "κονίαμα"]]
     - ["opposite", 67]
     - ["the lamp", 68, [69, lamp, "λύχνος"]]
-    - ["Mene,", [70, name, "Μανή"]]
-    - ["Peres,", [71, peres, "Φάρες"]]
-    - ["Tekel.", [72, name, "Θεκέλ"]]
+    - ["Mane,", [70, name, "Μανή"]]
+    - ["Phares,", [71, peres, "Φάρες"]]
+    - ["Thekel.", [72, name, "Θεκέλ"]]
     - ["But", 74]
     - ["their", 77]
     - ["translation", [75, absorbed], 76]
     - ["is;", 73]
-    - ["Mene,", [78, name, "Μανή"]]
+    - ["Mane,", [78, name, "Μανή"]]
     - ["he/she/it has been numbered;", [79, number, "ἀριθμέω"]]
-    - ["Peres,", [80, peres, "Φάρες"]]
+    - ["Phares,", [80, peres, "Φάρες"]]
     - ["he/she/it has been uplifted;", [81, uplift, "ἐξαίρω"]]
-    - ["Tekel,", [82, name, "Θεκέλ"]]
+    - ["Thekel,", [82, name, "Θεκέλ"]]
     - ["he/she/it has been established.", [83, establish, "ἵστημι"]]
-    - ["Belshazzar", [84, name, "Βαλτασάρ (II)"]]
+    - ["Baltasar", [84, name, "Βαλτασάρ (II)"]]
     - ["the king", 85, 86]
     - ["made", 87]
     - ["feasting", [88, feasting, "ἑστιατορεία"]]
@@ -1979,7 +1979,7 @@
     - ["the light", 23, 24]
     - ["in front of", 25]
     - ["the king", 26, 27]
-    - ["Belshazzar,", [28, name, "Βαλτασάρ (II)"]]
+    - ["Baltasar,", [28, name, "Βαλτασάρ (II)"]]
     - ["and", 29]
     - ["he/she/it saw", [30, see, "ὁράω"]]
     - ["writing", [32, write, "γράφω"]]
@@ -1994,7 +1994,7 @@
   subject: "he/she/it"
   why: "ὑπέδειξε: its subject is the man of 5:11, not stated; with Greek order kept the meanings read as the subject (subject-unsure)."
 - word: "dan.5.12#19"
-  english: "to Nebuchadnezzar"
+  english: "to Nabouchodonosor"
   why: "Ναβουχοδονοσὸρ τῷ πατρί σου: the indeclinable name takes the dative of its apposition, the one shown to (as deut.11.3#14); \"indicated Nebuchadnezzar\" made him the object."
 - verse: "dan.5.17"
   why: "ἔστη ἡ γράψασα χείρ: the subject is the hand with its participle, \"the hand having written stood\"; the rules split it (\"the having written stood hand\"). καὶ αὕτη ἡ σύγκρισις αὐτῶν: verbless, \"[is]\" supplied. The rest as generated."
@@ -2044,7 +2044,7 @@
   why: "τῆς βασιλείας αὐτοῦ: the rules took the part (μέρους) as the owner, \"its kingdom\"; the open form."
 - word: "dan.5.30#5"
   lemma: "Βαλτασάρ (II)"
-  english: "to Belshazzar"
+  english: "to Baltasar"
   why: "ἐπῆλθε Βαλτασὰρ τῷ βασιλεῖ: the king Belshazzar, the indeclinable name in the dative of its apposition (as deut.11.3#14); \"came over Belteshazzar\" made Daniel's name the object."
 - word: "dan.5.30#6"
   english: "the"
@@ -2064,7 +2064,7 @@
     - ["And", 1]
     - ["he/she/it will strengthen", [2, strengthen, "ἐνισχύω"]]
     - ["kingdom", 3]
-    - ["of Egypt,", 4]
+    - ["of Aigyptos,", 4]
     - ["and", 5]
     - ["one", 6]
     - ["out of", 7]
@@ -2246,7 +2246,7 @@
   why: "ἅμα τοῖς συνεταίροις αὐτοῦ: ἅμα with the dative, \"together with his companions\"; the rules gave the dative its \"to\" on the absorbed article, \"together to his companions\", which a word override cannot reach (rule fault: ἅμα should give its dative \"with\", as Exod 1:1, Gen 14:5). ἐν μέσῳ τῷ πυρί: μέσῳ and πυρί in the same dative, \"in [the] midst [of] the fire\", as Gen 37:7."
   literal:
     - ["But", 2]
-    - ["Azariah", [3, name, "Ἀζαρίας"]]
+    - ["Azarias", [3, name, "Ἀζαρίας"]]
     - ["having stood", 1]
     - ["prayed", 4]
     - ["so,", 5]
@@ -2264,7 +2264,7 @@
     - ["the furnace", 23, 24]
     - ["being burned under", [22, burn-under, "ὑποκαίω"]]
     - ["by", [25, by]]
-    - ["the Chaldeans", 26, 27]
+    - ["the Chaldaioi", 26, 27]
     - ["exceedingly.", 28]
     - ["And", 29]
     - ["they said", 30]

@@ -24,7 +24,7 @@
     - ["you", 4]
     - ["take", 5]
     - ["upon", 6]
-    - ["Tyre", [7, tyre, "Σόρ"]]
+    - ["Sor", [7, tyre, "Σόρ"]]
     - ["dirge,", [8, dirge, "θρῆνος"]]
 
 - verse: 3
@@ -32,7 +32,7 @@
   literal:
     - ["and", 1]
     - ["you will say", [2, say, "λέγω"]]
-    - ["to Tyre", [3, unrendered], [4, tyre, "Σόρ"]]
+    - ["to Sor", [3, unrendered], [4, tyre, "Σόρ"]]
     - ["residing", [5, attributive], [6, reside, "κατοικέω"]]
     - ["upon", 7]
     - ["the entrance", 8, 9]
@@ -46,7 +46,7 @@
     - ["[the]"]
     - ["Lord", 21]
     - ["says", 20]
-    - ["to Tyre,", [22, unrendered], [23, tyre, "Σόρ"]]
+    - ["to Sor,", [22, unrendered], [23, tyre, "Σόρ"]]
     - ["You", 24]
     - ["said,", 25]
     - ["I", 26]
@@ -61,7 +61,7 @@
     - ["in", 1]
     - ["heart", 2]
     - ["of sea", 3]
-    - ["to Beelim", [4, unrendered], [5, name, "Βεελείμ"]]
+    - ["to Beeleim", [4, unrendered], [5, name, "Βεελείμ"]]
     - ["your", 7]
     - ["sons", 6]
     - ["put around", 8]
@@ -73,14 +73,14 @@
   literal:
     - ["Cedar", [1, cedar, "κέδρος"]]
     - ["out of", 2]
-    - ["Senir", [3, name, "Σενείρ"]]
+    - ["Seneir", [3, name, "Σενείρ"]]
     - ["was built", 4]
     - ["to you,", 5]
     - ["slats", [6, slat, "ταινία"]]
     - ["of planks", [7, plank, "σανίς"]]
     - ["of cypress", [8, cypress, "κυπάρισσος"]]
     - ["out of", 9]
-    - ["Lebanon", [10, unrendered], [11, name, "Λίβανος"]]
+    - ["Libanos", [10, unrendered], [11, name, "Λίβανος"]]
     - ["were taken", [12, take, "λαμβάνω"]]
     - ["to make", [13, infinitive], 14]
     - ["to you", 15]
@@ -91,7 +91,7 @@
   status: draft
   literal:
     - ["out of", 1]
-    - ["Bashan", [2, unrendered], [3, name, "Βασανῖτις"]]
+    - ["Basanitis", [2, unrendered], [3, name, "Βασανῖτις"]]
     - ["they made", 4]
     - ["your", 7]
     - ["oars,", [5, absorbed], [6, oar, "κώπη"]]
@@ -105,7 +105,7 @@
     - ["houses", 14]
     - ["from", 16]
     - ["islands", [17, island, "νῆσος"]]
-    - ["of the Hittites.", 18, [19, name, "Χεττείν"]]
+    - ["of the Chettein.", 18, [19, name, "Χεττείν"]]
 
 - verse: 7
   status: draft
@@ -114,7 +114,7 @@
     - ["with", 2]
     - ["embroidery", [3, embroidery, "ποικιλία"]]
     - ["out of", 4]
-    - ["Egypt", 5]
+    - ["Aigyptos", 5]
     - ["came to be", 6]
     - ["to you", 7]
     - ["bedding,", [8, bedding, "στρωμνή"]]
@@ -129,7 +129,7 @@
     - ["purple", 18]
     - ["out of", 19]
     - ["the islands", 20, [21, island, "νῆσος"]]
-    - ["of Elishah,", [22, name, "Ἐλεισαί"]]
+    - ["of Eleisai,", [22, name, "Ἐλεισαί"]]
     - ["and", 23]
     - ["your", 26]
     - ["wraps", [25, wrap, "περιβόλαιον"]]
@@ -144,13 +144,13 @@
     - ["residing", [5, attributive], 6]
     - ["Sidon", [7, name, "Σιδών"]]
     - ["and", 8]
-    - ["Arvadites", [9, name, "Ἀράδιος"]]
+    - ["Aradioi", [9, name, "Ἀράδιος"]]
     - ["came to be", 10]
     - ["your", 12]
     - ["rowers;", [11, rower, "κωπηλάτης"]]
     - ["your", 15]
     - ["wise,", [13, absorbed], 14]
-    - ["Tyre,", [16, tyre, "Σόρ"]]
+    - ["Sor,", [16, tyre, "Σόρ"]]
     - ["who", 17]
     - ["were", 18]
     - ["in", 19]
@@ -164,7 +164,7 @@
   status: draft
   literal:
     - ["the elders", 1, [2, elder]]
-    - ["of Byblians", [3, name, "Βύβλιος"]]
+    - ["of Byblioi", [3, name, "Βύβλιος"]]
     - ["and", 4]
     - ["their", 7]
     - ["wise", [5, absorbed], 6]
@@ -191,11 +191,11 @@
 - verse: 10
   status: draft
   literal:
-    - ["Persians", [1, name, "Πέρσης"]]
+    - ["Persai", [1, name, "Πέρσης"]]
     - ["and", 2]
-    - ["Lydians", [3, name, "Λυδός"]]
+    - ["Lydoi", [3, name, "Λυδός"]]
     - ["and", 4]
-    - ["Libyans", [5, name, "Λίβυς"]]
+    - ["Libyes", [5, name, "Λίβυς"]]
     - ["were", 6]
     - ["in", 7]
     - ["your", 10]
@@ -218,7 +218,7 @@
   status: draft
   literal:
     - ["Sons", 1]
-    - ["of Arvadites", [2, name, "Ἀράδιος"]]
+    - ["of Aradioi", [2, name, "Ἀράδιος"]]
     - ["and", 3]
     - ["your", 6]
     - ["power", [4, absorbed], 5]
@@ -245,7 +245,7 @@
 - verse: 12
   status: draft
   literal:
-    - ["Carthaginians", [1, name, "Καρχηδόνιος"]]
+    - ["Karchedonioi", [1, name, "Καρχηδόνιος"]]
     - ["your", 3]
     - ["merchants", 2]
     - ["from", 4]
@@ -269,7 +269,7 @@
 - verse: 13
   status: draft
   literal:
-    - ["Greece,", [1, unrendered], [2, name, "Ἑλλάς"]]
+    - ["Hellas,", [1, unrendered], [2, name, "Ἑλλάς"]]
     - ["and", 3]
     - ["the all together,", 4, [5, all-together, "σύμπας"]]
     - ["and", 6]
@@ -292,7 +292,7 @@
   literal:
     - ["out of", 1]
     - ["house", 2]
-    - ["of Togarmah", [3, name, "Θαιγραμά"]]
+    - ["of Thaigrama", [3, name, "Θαιγραμά"]]
     - ["horses", [4, horse, "ἵππος"]]
     - ["and", 5]
     - ["horsemen", 6]
@@ -304,7 +304,7 @@
   status: draft
   literal:
     - ["Sons", 1]
-    - ["of Rodanim", [2, name, "Ῥόδιος"]]
+    - ["of Rhodioi", [2, name, "Ῥόδιος"]]
     - ["merchants,", 3]
     - ["from", 4]
     - ["islands", [5, island, "νῆσος"]]
@@ -333,7 +333,7 @@
     - ["and", 10]
     - ["markings", [11, marking, "ποίκιλμα"]]
     - ["out of", 12]
-    - ["Tarshish;", [13, name, "Θαρσίς"]]
+    - ["Tharsis;", [13, name, "Θαρσίς"]]
     - ["and", 14]
     - ["Lamoth", [15, name, "Λαμώθ"]]
     - ["and", 16]
@@ -345,7 +345,7 @@
 - verse: 17
   status: draft
   literal:
-    - ["Judah", 1]
+    - ["Ioudas", 1]
     - ["and", 2]
     - ["the sons", 3, 4]
     - ["of Israel,", [5, unrendered], 6]
@@ -374,7 +374,7 @@
 - verse: 18
   status: draft
   literal:
-    - ["Damascus", [1, name, "Δαμασκός"]]
+    - ["Damaskos", [1, name, "Δαμασκός"]]
     - ["your", 3]
     - ["merchant", [2, merchant, "ἔμπορος"]]
     - ["out of", 4]
@@ -384,11 +384,11 @@
     - ["power;", 7]
     - ["wine", 9]
     - ["out of", 10]
-    - ["Helbon", [11, name, "Χελβών"]]
+    - ["Chelbon", [11, name, "Χελβών"]]
     - ["and", 12]
     - ["wool", [13, wool, "ἔριον"]]
     - ["out of", 14]
-    - ["Miletus,", [15, name, "Μίλητος"]]
+    - ["Miletos,", [15, name, "Μίλητος"]]
 
 - verse: 19
   status: draft
@@ -400,7 +400,7 @@
     - ["marketplace", [4, absorbed], 5]
     - ["they gave.", 7]
     - ["Out of", 8]
-    - ["Asahel", [9, name, "Ἀσήλ"]]
+    - ["Asel", [9, name, "Ἀσήλ"]]
     - ["worked", [11, work, "ἐργάζομαι"]]
     - ["iron,", [10, iron, "σίδηρος"]]
     - ["and", 12]
@@ -413,7 +413,7 @@
 - verse: 20
   status: draft
   literal:
-    - ["Dedan", [1, name, "Δαιδάν"]]
+    - ["Daidan", [1, name, "Δαιδάν"]]
     - ["[were]"]
     - ["your", 3]
     - ["merchants", 2]
@@ -452,9 +452,9 @@
   status: draft
   literal:
     - ["Merchants", 1]
-    - ["of Seba", [2, name, "Σαβά"]]
+    - ["of Saba", [2, name, "Σαβά"]]
     - ["and", 3]
-    - ["Ramah,", 4]
+    - ["Rhama,", 4]
     - ["these", 5]
     - ["your", 7]
     - ["merchants", 6]
@@ -473,14 +473,14 @@
 - verse: 23
   status: draft
   literal:
-    - ["Haran", [1, name, "Χαρρά"]]
+    - ["Charra", [1, name, "Χαρρά"]]
     - ["and", 2]
-    - ["Canneh,", [3, name, "Χανάα"]]
+    - ["Chanaa,", [3, name, "Χανάα"]]
     - ["these", 4]
     - ["[were]"]
     - ["your", 6]
     - ["merchants.", 5]
-    - ["Asshur", [7, name, "Ἀσσούρ"]]
+    - ["Assour", [7, name, "Ἀσσούρ"]]
     - ["and", 8]
     - ["Charman", [9, name, "Χαρμάν"]]
     - ["[were]"]
@@ -652,7 +652,7 @@
     - ["you", 4]
     - ["dirge,", [8, dirge, "θρῆνος"]]
     - ["elegy", [9, elegy, "θρήνημα"]]
-    - ["of Tyre.", [10, tyre, "Σόρ"]]
+    - ["of Sor.", [10, tyre, "Σόρ"]]
 
 - verse: 33
   status: draft

@@ -10,19 +10,19 @@
     - ["And", 1]
     - ["the borders", 3, 4]
     - ["of tribe", 5]
-    - ["of Judah", 6]
+    - ["of Ioudas", 6]
     - ["came to be", 2]
     - ["according to", 7]
     - ["their", 9]
     - ["clans", [8, clan, "δῆμος"]]
     - ["from", 10]
     - ["the borders", 11, 12]
-    - ["of Judea,", [13, unrendered], 14]
+    - ["of Ioudaia,", [13, unrendered], 14]
     - ["from", 15]
     - ["the wilderness", 16, 17]
-    - ["Sin", [18, name, "Σείν"]]
+    - ["Sein", [18, name, "Σείν"]]
     - ["until", 19]
-    - ["Kadesh", [20, name, "Καδής"]]
+    - ["Kades", [20, name, "Καδής"]]
     - ["to", [21, to]]
     - ["southwest.", 22]
 
@@ -52,7 +52,7 @@
     - ["he/she/it passes through", [2, pass-through, "διαπορεύομαι"]]
     - ["facing", 3]
     - ["the climb", 4, [5, climb, "προσανάβασις"]]
-    - ["of Akrabbim,", [6, name, "Ἀκραβείν"]]
+    - ["of Akrabein,", [6, name, "Ἀκραβείν"]]
     - ["and", 7]
     - ["goes out around", [8, go-out-around, "ἐκπεριπορεύομαι"]]
     - ["Ennak,", [9, name, "Ἐννάκ"]]
@@ -61,11 +61,11 @@
     - ["upon", 12]
     - ["southwest", [13, southwest, "λίψ"]]
     - ["upon", 14]
-    - ["Kadesh", [15, name, "Καδής"]]
-    - ["Barnea,", [16, name, "Βαρνή"]]
+    - ["Kades", [15, name, "Καδής"]]
+    - ["Barne,", [16, name, "Βαρνή"]]
     - ["and", 17]
     - ["goes out", 18]
-    - ["Hezron,", [19, name, "Ἁσωρών"]]
+    - ["Hasoron,", [19, name, "Ἁσωρών"]]
     - ["and", 20]
     - ["climbs up", [21, climb-up, "προσαναβαίνω"]]
     - ["into", 22]
@@ -74,7 +74,7 @@
     - ["goes out", 25]
     - ["the [one] according to", 26, 27]
     - ["settings", [28, setting, "δυσμή"]]
-    - ["of Kadesh,", [29, name, "Καδής"]]
+    - ["of Kades,", [29, name, "Καδής"]]
 
 - verse: 4
   status: draft
@@ -82,12 +82,12 @@
     - ["and", 1]
     - ["he/she/it goes out", 2]
     - ["upon", 3]
-    - ["Azmon,", [4, name, "Σελμῶναν"]]
+    - ["Selmonan,", [4, name, "Σελμῶναν"]]
     - ["and", 5]
     - ["will run out through", [6, run-out-through, "διεκβάλλω"]]
     - ["until", 7]
     - ["ravine", [8, ravine, "φάραγξ"]]
-    - ["of Egypt,", 9]
+    - ["of Aigyptos,", 9]
     - ["and", 10]
     - ["his/its", 12]
     - ["outlet", [13, absorbed], [14, outlet, "διέξοδος"]]
@@ -114,7 +114,7 @@
     - ["the salty", 7, [9, attributive], [10, salty, "ἁλυκός"]]
     - ["sea", 8]
     - ["until", 11]
-    - ["Jordan.", [12, unrendered], 13]
+    - ["Iordanes.", [12, unrendered], 13]
     - ["And", 14]
     - ["their", 17]
     - ["borders", [15, absorbed], 16]
@@ -127,7 +127,7 @@
     - ["and", 26]
     - ["from", 27]
     - ["the part", 28, 29]
-    - ["of Jordan", [30, unrendered], 31]
+    - ["of Iordanes", [30, unrendered], 31]
 
 - verse: 6
   status: draft
@@ -135,21 +135,21 @@
     - ["the borders", 2, 3]
     - ["mount", [1, mount, "ἐπιβαίνω"]]
     - ["upon", 4]
-    - ["Beth-hoglah,", [5, name, "Βαιθαγλάαμ"]]
+    - ["Baithaglaam,", [5, name, "Βαιθαγλάαμ"]]
     - ["and", 6]
     - ["goes past", [7, go-past, "παραπορεύομαι"]]
     - ["from", 8]
     - ["north", 9]
     - ["upon", 10]
-    - ["Beth-arabah,", [11, name, "Βαιθαραβά"]]
+    - ["Baitharaba,", [11, name, "Βαιθαραβά"]]
     - ["and", 12]
     - ["the borders", 14, 15]
     - ["climb up", [13, climb-up, "προσαναβαίνω"]]
     - ["upon", 16]
     - ["stone", 17]
-    - ["of Bohan", [18, name, "Βαίων"]]
+    - ["of Baion", [18, name, "Βαίων"]]
     - ["son", 19]
-    - ["of Reuben;", 20]
+    - ["of Rhouben;", 20]
 
 - verse: 7
   status: draft
@@ -169,7 +169,7 @@
     - ["is", 16]
     - ["facing", 17]
     - ["the access", 18, [19, access, "πρόσβασις"]]
-    - ["of Adummim,", [20, name, "Ἀδδαμείν"]]
+    - ["of Addamein,", [20, name, "Ἀδδαμείν"]]
     - ["which", [21, which, "ὅς"]]
     - ["is", 22]
     - ["according to", 23]
@@ -186,7 +186,7 @@
     - ["outlet", [37, absorbed], [38, outlet, "διέξοδος"]]
     - ["will be", 35]
     - ["spring", 39]
-    - ["of Rogel;", [40, name, "Ῥωγήλ"]]
+    - ["of Rhogel;", [40, name, "Ῥωγήλ"]]
 
 - verse: 8
   status: draft
@@ -196,15 +196,15 @@
     - ["go up", 2]
     - ["into", 5]
     - ["ravine", [6, ravine, "φάραγξ"]]
-    - ["of Hinnom", [7, name, "Ὁνόμ"]]
+    - ["of Honom", [7, name, "Ὁνόμ"]]
     - ["upon", 8]
     - ["south", 9]
-    - ["of Jebus", [10, unrendered], [11, name, "Ἰεβούς"]]
+    - ["of Iebous", [10, unrendered], [11, name, "Ἰεβούς"]]
     - ["from", 12]
     - ["southwest,", [13, southwest, "λίψ"]]
     - ["this", 14]
     - ["is", 15]
-    - ["Jerusalem,", [16, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [16, name, "Ἰερουσαλήμ"]]
     - ["and", 17]
     - ["the borders", 19, 20]
     - ["run out", [18, run-out]]
@@ -216,7 +216,7 @@
     - ["according to", 26]
     - ["face", 27]
     - ["of ravine", [28, ravine, "φάραγξ"]]
-    - ["of Hinnom", [29, name, "Ὁνόμ"]]
+    - ["of Honom", [29, name, "Ὁνόμ"]]
     - ["toward", [30, toward]]
     - ["sea,", 31]
     - ["which", [32, which, "ὅς"]]
@@ -224,7 +224,7 @@
     - ["out of", 34]
     - ["part", 35]
     - ["of land", [36, land]]
-    - ["Rephaim", [37, name, "Ῥαφαείν"]]
+    - ["Rhaphaein", [37, name, "Ῥαφαείν"]]
     - ["upon", 38]
     - ["north;", 39]
 
@@ -240,7 +240,7 @@
     - ["upon", 9]
     - ["spring", [10, spring, "πηγή"]]
     - ["of water", 11]
-    - ["of Nephtoah,", [12, name, "Μαφθώ"]]
+    - ["of Maphtho,", [12, name, "Μαφθώ"]]
     - ["and", 13]
     - ["runs out through", [14, run-out-through, "διεκβάλλω"]]
     - ["into", 15]
@@ -249,11 +249,11 @@
     - ["and", 19]
     - ["the border", 21, [22, border, "ὅριον"]]
     - ["will lead", [20, lead]]
-    - ["Jebaal,", [23, name, "Ἰεβάαλ"]]
+    - ["Iebaal,", [23, name, "Ἰεβάαλ"]]
     - ["this", 24]
     - ["is", 25]
     - ["city", 26]
-    - ["of Jearim;", [27, name, "Ἰαρείμ"]]
+    - ["of Iareim;", [27, name, "Ἰαρείμ"]]
 
 - verse: 10
   status: draft
@@ -273,12 +273,12 @@
     - ["upon", 13]
     - ["back", [14, back, "νῶτος"]]
     - ["city", 15]
-    - ["of Jearim", [16, name, "Ἰαρείν"]]
+    - ["of Iarein", [16, name, "Ἰαρείν"]]
     - ["from", 17]
     - ["north,", 18]
     - ["this", 19]
     - ["is", 20]
-    - ["Chislon,", [21, name, "Χασλών"]]
+    - ["Chaslon,", [21, name, "Χασλών"]]
     - ["and", 22]
     - ["will go down", 23]
     - ["upon", 24]
@@ -297,14 +297,14 @@
     - ["will run out through", [2, run-out-through, "διεκβάλλω"]]
     - ["against", [5, against]]
     - ["back", [6, back, "νῶτος"]]
-    - ["of Ekron", [7, name, "Ἀκκαρών"]]
+    - ["of Akkaron", [7, name, "Ἀκκαρών"]]
     - ["upon", 8]
     - ["north,", [9, north, "βορρᾶς"]]
     - ["and", 10]
     - ["the borders", 12, 13]
     - ["will run out through", [11, run-out-through, "διεκβάλλω"]]
     - ["into", 14]
-    - ["Succoth,", [15, name, "Σοκχώθ"]]
+    - ["Sokchoth,", [15, name, "Σοκχώθ"]]
     - ["and", 16]
     - ["borders", 18]
     - ["will pass by", 17]
@@ -313,7 +313,7 @@
     - ["and", 21]
     - ["will run out through", [22, run-out-through, "διεκβάλλω"]]
     - ["upon", 23]
-    - ["Libnah,", [24, name, "Λεμνά"]]
+    - ["Lemna,", [24, name, "Λεμνά"]]
     - ["and", 25]
     - ["the outlet", 27, [28, outlet, "διέξοδος"]]
     - ["of the borders", 29, 30]
@@ -336,7 +336,7 @@
     - ["[are]"]
     - ["borders", [13, absorbed], 14]
     - ["of sons", 15]
-    - ["of Judah", 16]
+    - ["of Ioudas", 16]
     - ["round about", 17]
     - ["according to", 18]
     - ["their", 20]
@@ -346,60 +346,60 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["to Caleb", [2, unrendered], [3, name, "Χαλέβ"]]
+    - ["to Chaleb", [2, unrendered], [3, name, "Χαλέβ"]]
     - ["son", 4]
-    - ["of Jephunneh", [5, name, "Ἰεφοννή"]]
+    - ["of Iephonne", [5, name, "Ἰεφοννή"]]
     - ["he/she/it gave", 6]
     - ["portion", 7]
     - ["in [the] midst", 8, [9, midst]]
     - ["of sons", 10]
-    - ["of Judah", 11]
+    - ["of Ioudas", 11]
     - ["from", 12]
     - ["ordinance", [13, ordinance, "πρόσταγμα"]]
     - ["of God,", [14, unrendered], 15]
     - ["and", 16]
-    - ["Joshua", 19]
+    - ["Iesous", 19]
     - ["gave", 17]
     - ["to him", 18]
     - ["the city", 20, 21]
-    - ["of Arba", [22, name, "Ἀρβόκ"]]
+    - ["of Arbok", [22, name, "Ἀρβόκ"]]
     - ["mother city", [23, mother-city, "μητρόπολις"]]
-    - ["of Anak,", [24, name, "Ἐνάκ"]]
+    - ["of Enak,", [24, name, "Ἐνάκ"]]
     - ["this", 25]
     - ["is", 26]
-    - ["Hebron.", [27, name, "Χεβρών"]]
+    - ["Chebron.", [27, name, "Χεβρών"]]
 
 - verse: 14
   status: draft
   literal:
     - ["And", 1]
-    - ["Caleb", [4, name, "Χαλέβ"]]
+    - ["Chaleb", [4, name, "Χαλέβ"]]
     - ["son", 5]
-    - ["of Jephunneh", [6, name, "Ἰεφοννή"]]
+    - ["of Iephonne", [6, name, "Ἰεφοννή"]]
     - ["destroyed utterly", [2, destroy-utterly, "ἐξολεθρεύω"]]
     - ["from there", 3]
     - ["the three", 7, 8]
     - ["sons", 9]
-    - ["of Anak,", [10, name, "Ἐνάκ"]]
-    - ["Susi", [11, unrendered], [12, name, "Σουσεί"]]
+    - ["of Enak,", [10, name, "Ἐνάκ"]]
+    - ["Sousei", [11, unrendered], [12, name, "Σουσεί"]]
     - ["and", 13]
-    - ["Talmai", [14, name, "Θοαλμεί"]]
+    - ["Thoalmei", [14, name, "Θοαλμεί"]]
     - ["and", 15]
-    - ["Ahiman.", [16, unrendered], [17, name, "Ἀχειμά"]]
+    - ["Acheima.", [16, unrendered], [17, name, "Ἀχειμά"]]
 
 - verse: 15
   status: draft
   literal:
     - ["And", 1]
-    - ["Caleb", [4, name, "Χαλέβ"]]
+    - ["Chaleb", [4, name, "Χαλέβ"]]
     - ["went up", 2]
     - ["from there", 3]
     - ["upon", 5]
     - ["the [ones] residing", 6, 7]
-    - ["Debir;", [8, name, "Δαβείρ"]]
+    - ["Dabeir;", [8, name, "Δαβείρ"]]
     - ["but", 10]
     - ["the name", 9, 11]
-    - ["of Debir", [12, name, "Δαβείρ"]]
+    - ["of Dabeir", [12, name, "Δαβείρ"]]
     - ["the former", 14, 15]
     - ["was,", 13]
     - ["City", 16]
@@ -409,7 +409,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Caleb", [3, name, "Χαλέβ"]]
+    - ["Chaleb", [3, name, "Χαλέβ"]]
     - ["said,", 2]
     - ["Who", 4]
     - ["ever", 5]
@@ -423,7 +423,7 @@
     - ["of it,", 15]
     - ["I will give", 16]
     - ["to him", 17]
-    - ["Achsah", [18, unrendered], [19, name, "Ἀσχά"]]
+    - ["Ascha", [18, unrendered], [19, name, "Ἀσχά"]]
     - ["my", 21]
     - ["daughter", 20]
     - ["into", 22]
@@ -433,17 +433,17 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Othniel", [4, name, "Γοθονιήλ"]]
+    - ["Gothoniel", [4, name, "Γοθονιήλ"]]
     - ["son", 5]
-    - ["of Kenaz", [6, name, "Κενέζ"]]
+    - ["of Kenez", [6, name, "Κενέζ"]]
     - ["brother", 7]
-    - ["of Caleb", [8, name, "Χαλέβ"]]
+    - ["of Chaleb", [8, name, "Χαλέβ"]]
     - ["took", 2]
     - ["her;", 3]
     - ["and", 9]
     - ["he/she/it gave", 10]
     - ["to him", 11]
-    - ["Achsah", [12, unrendered], [13, name, "Ἀσχά"]]
+    - ["Ascha", [12, unrendered], [13, name, "Ἀσχά"]]
     - ["his", 15]
     - ["daughter", 14]
     - ["woman.", 16]
@@ -469,7 +469,7 @@
     - ["out of", 18]
     - ["the donkey.", 19, 20]
     - ["And", 21]
-    - ["Caleb", [24, name, "Χαλέβ"]]
+    - ["Chaleb", [24, name, "Χαλέβ"]]
     - ["said", 22]
     - ["to her,", 23]
     - ["What", 25]
@@ -488,12 +488,12 @@
     - ["because", [7, because]]
     - ["into", 8]
     - ["land", [9, land]]
-    - ["of Negeb", [10, name, "Νάγεβ"]]
+    - ["of Nageb", [10, name, "Νάγεβ"]]
     - ["you have given", 11]
     - ["me;", 12]
     - ["give", 13]
     - ["to me", 14]
-    - ["Boththanis.", [15, unrendered], [16, name, "Βοθθανείς"]]
+    - ["Boththaneis.", [15, unrendered], [16, name, "Βοθθανείς"]]
     - ["And", 17]
     - ["he/she/it gave", 18]
     - ["to her", 19]
@@ -511,7 +511,7 @@
     - ["inheritance", [2, absorbed], 3]
     - ["of tribe", 4]
     - ["of sons", 5]
-    - ["of Judah.", 6]
+    - ["of Ioudas.", 6]
 
 - verse: 21
   status: draft
@@ -524,17 +524,17 @@
     - ["at", [6, at]]
     - ["the tribe", 7, [8, tribe, "φυλή"]]
     - ["of sons", 9]
-    - ["of Judah", 10]
+    - ["of Ioudas", 10]
     - ["upon", 11]
     - ["borders", 12]
     - ["of Edom", [13, name, "Ἐδώμ"]]
     - ["upon", 14]
     - ["the wilderness,", 15, 16]
-    - ["Kabzeel", [17, name, "Καιβαισελεήλ"]]
+    - ["Kaibaiseleel", [17, name, "Καιβαισελεήλ"]]
     - ["and", 18]
     - ["Ara", [19, name, "Ἄρα"]]
     - ["and", 20]
-    - ["Hazor", [21, name, "Ἁσώρ"]]
+    - ["Hasor", [21, name, "Ἁσώρ"]]
 
 - verse: 22
   status: draft
@@ -542,15 +542,15 @@
     - ["and", 1]
     - ["Ikam", [2, name, "Ἰκάμ"]]
     - ["and", 3]
-    - ["Regma", [4, name, "Ῥεγμά"]]
+    - ["Rhegma", [4, name, "Ῥεγμά"]]
     - ["and", 5]
-    - ["Aruel", [6, name, "Ἀρουήλ"]]
+    - ["Arouel", [6, name, "Ἀρουήλ"]]
 
 - verse: 23
   status: draft
   literal:
     - ["and", 1]
-    - ["Kadesh", [2, name, "Καδής"]]
+    - ["Kades", [2, name, "Καδής"]]
     - ["and", 3]
     - ["Hasorionain", [4, name, "Ἁσοριωνάιν"]]
     - ["and", 5]
@@ -570,9 +570,9 @@
   literal:
     - ["and", 1]
     - ["the cities", 2, 3]
-    - ["of Hezron", [4, name, "Ἁσερών"]]
+    - ["of Haseron", [4, name, "Ἁσερών"]]
     - ["this", 5]
-    - ["Hazor,", [6, name, "Ἁσώρ"]]
+    - ["Hasor,", [6, name, "Ἁσώρ"]]
 
 - verse: 26
   status: draft
@@ -582,23 +582,23 @@
     - ["and", 3]
     - ["Salmaa", [4, name, "Σαλμάα"]]
     - ["and", 5]
-    - ["Moladah", [6, name, "Μωλαδά"]]
+    - ["Molada", [6, name, "Μωλαδά"]]
 
 - verse: 27
   status: draft
   literal:
     - ["and", 1]
-    - ["Seri", [2, name, "Σερεί"]]
+    - ["Serei", [2, name, "Σερεί"]]
     - ["and", 3]
-    - ["Beth-pelet", [4, name, "Βαιφάλαδ"]]
+    - ["Baiphalad", [4, name, "Βαιφάλαδ"]]
 
 - verse: 28
   status: draft
   literal:
     - ["and", 1]
-    - ["Hazar-shual", [2, name, "Χολασεωλά"]]
+    - ["Cholaseola", [2, name, "Χολασεωλά"]]
     - ["and", 3]
-    - ["Beersheba", [4, name, "Βηρσάβεε"]]
+    - ["Bersabee", [4, name, "Βηρσάβεε"]]
     - ["and", 5]
     - ["their", 8]
     - ["villages", [6, absorbed], [7, village, "κώμη"]]
@@ -609,29 +609,29 @@
 - verse: 29
   status: draft
   literal:
-    - ["Bela", [1, name, "Βάλα"]]
+    - ["Bala", [1, name, "Βάλα"]]
     - ["and", 2]
     - ["Bakok", [3, name, "Βακώκ"]]
     - ["and", 4]
-    - ["Ezem", [5, name, "Ἄσομ"]]
+    - ["Asom", [5, name, "Ἄσομ"]]
 
 - verse: 30
   status: draft
   literal:
     - ["and", 1]
-    - ["Eltolad", [2, name, "Ἐλβωυδάδ"]]
+    - ["Elboydad", [2, name, "Ἐλβωυδάδ"]]
     - ["and", 3]
-    - ["Bethel", [4, name, "Βαιθήλ"]]
+    - ["Baithel", [4, name, "Βαιθήλ"]]
     - ["and", 5]
-    - ["Hormah", [6, name, "Ἑρμά"]]
+    - ["Herma", [6, name, "Ἑρμά"]]
 
 - verse: 31
   status: draft
   literal:
     - ["and", 1]
-    - ["Ziklag", [2, name, "Σεκελάκ"]]
+    - ["Sekelak", [2, name, "Σεκελάκ"]]
     - ["and", 3]
-    - ["Macharim", [4, name, "Μαχαρείμ"]]
+    - ["Machareim", [4, name, "Μαχαρείμ"]]
     - ["and", 5]
     - ["Sethennak", [6, name, "Σεθεννάκ"]]
 
@@ -639,7 +639,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Lebaoth", [2, name, "Λαβώς"]]
+    - ["Labos", [2, name, "Λαβώς"]]
     - ["and", 3]
     - ["Sale", [4, name, "Σαλή"]]
     - ["and", 5]
@@ -655,45 +655,45 @@
   literal:
     - ["In", 1]
     - ["the lowland", 2, [3, lowland, "πεδινός"]]
-    - ["Eshtaol", [4, name, "Ἀσταώλ"]]
+    - ["Astaol", [4, name, "Ἀσταώλ"]]
     - ["and", 5]
-    - ["Zorah", [6, name, "Ῥαά"]]
+    - ["Rhaa", [6, name, "Ῥαά"]]
     - ["and", 7]
-    - ["Ashnah", [8, name, "Ἀσσά"]]
+    - ["Assa", [8, name, "Ἀσσά"]]
 
 - verse: 34
   status: draft
   literal:
     - ["and", 1]
-    - ["Ramen", [2, name, "Ῥαμέν"]]
+    - ["Rhamen", [2, name, "Ῥαμέν"]]
     - ["and", 3]
     - ["Tano", [4, name, "Τανώ"]]
     - ["and", 5]
-    - ["Iluthoth", [6, name, "Ἰλουθώθ"]]
+    - ["Ilouthoth", [6, name, "Ἰλουθώθ"]]
     - ["and", 7]
-    - ["Maiani", [8, name, "Μαιανεί"]]
+    - ["Maianei", [8, name, "Μαιανεί"]]
 
 - verse: 35
   status: draft
   literal:
     - ["and", 1]
-    - ["Jarmuth", [2, name, "Ἰερμούθ"]]
+    - ["Iermouth", [2, name, "Ἰερμούθ"]]
     - ["and", 3]
-    - ["Adullam", [4, name, "Ὀδολλάμ"]]
+    - ["Odollam", [4, name, "Ὀδολλάμ"]]
     - ["and", 5]
     - ["Membra", [6, name, "Μεμβρά"]]
     - ["and", 7]
-    - ["Socoh", [8, name, "Σαωχώ"]]
+    - ["Saocho", [8, name, "Σαωχώ"]]
     - ["and", 9]
-    - ["Azekah", [10, name, "Ἰαζηκά"]]
+    - ["Iazeka", [10, name, "Ἰαζηκά"]]
 
 - verse: 36
   status: draft
   literal:
     - ["and", 1]
-    - ["Shaaraim", [2, name, "Σακαρείμ"]]
+    - ["Sakareim", [2, name, "Σακαρείμ"]]
     - ["and", 3]
-    - ["Gederah", [4, name, "Γαδηρά"]]
+    - ["Gadera", [4, name, "Γαδηρά"]]
     - ["and", 5]
     - ["her/its", 8]
     - ["homesteads,", [6, absorbed], [7, homestead, "ἔπαυλις"]]
@@ -707,30 +707,30 @@
 - verse: 37
   status: draft
   literal:
-    - ["Zenan", [1, name, "Σεννά"]]
+    - ["Senna", [1, name, "Σεννά"]]
     - ["and", 2]
-    - ["Hadashah", [3, name, "Ἁδασάν"]]
+    - ["Hadasan", [3, name, "Ἁδασάν"]]
     - ["and", 4]
-    - ["Migdal", [5, name, "Μαγαδά"]]
+    - ["Magada", [5, name, "Μαγαδά"]]
     - ["Gad", 6]
 
 - verse: 38
   status: draft
   literal:
     - ["and", 1]
-    - ["Dilean", [2, name, "Δαλάλ"]]
+    - ["Dalal", [2, name, "Δαλάλ"]]
     - ["and", 3]
-    - ["Mizpeh", [4, name, "Μασφά"]]
+    - ["Maspha", [4, name, "Μασφά"]]
     - ["and", 5]
-    - ["Joktheel", [6, name, "Ἰακαρεήλ"]]
+    - ["Iakareel", [6, name, "Ἰακαρεήλ"]]
 
 - verse: 39
   status: draft
   literal:
     - ["and", 1]
-    - ["Lachish", [2, name, "Μαχής"]]
+    - ["Maches", [2, name, "Μαχής"]]
     - ["and", 3]
-    - ["Bozkath", [4, name, "Βασηδώθ"]]
+    - ["Basedoth", [4, name, "Βασηδώθ"]]
     - ["and", 5]
     - ["Ideadalea", [6, name, "Ἰδεαδαλεά"]]
 
@@ -748,13 +748,13 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Gedor", [2, name, "Γεδδώρ"]]
+    - ["Geddor", [2, name, "Γεδδώρ"]]
     - ["and", 3]
     - ["Bagadiel", [4, name, "Βαγαδιήλ"]]
     - ["and", 5]
-    - ["Naamah", [6, name, "Νωμάν"]]
+    - ["Noman", [6, name, "Νωμάν"]]
     - ["and", 7]
-    - ["Makkedah,", [8, name, "Μακηδά"]]
+    - ["Makeda,", [8, name, "Μακηδά"]]
     - ["cities", 9]
     - ["ten", 10]
     - ["six", 11]
@@ -765,7 +765,7 @@
 - verse: 42
   status: draft
   literal:
-    - ["Libnah", [1, name, "Λεμνά"]]
+    - ["Lemna", [1, name, "Λεμνά"]]
     - ["and", 2]
     - ["Ithak", [3, name, "Ἴθακ"]]
     - ["and", 4]
@@ -775,23 +775,23 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Jana", [2, name, "Ἰανά"]]
+    - ["Iana", [2, name, "Ἰανά"]]
     - ["and", 3]
-    - ["Nasib", [4, name, "Νασείβ"]]
+    - ["Naseib", [4, name, "Νασείβ"]]
 
 - verse: 44
   status: draft
   literal:
     - ["and", 1]
-    - ["Keilah", [2, name, "Κεειλά"]]
+    - ["Keeila", [2, name, "Κεειλά"]]
     - ["and", 3]
-    - ["Achzib", [4, name, "Ἀκιεζεί"]]
+    - ["Akiezei", [4, name, "Ἀκιεζεί"]]
     - ["and", 5]
-    - ["Chezib", [6, name, "Κεζείβ"]]
+    - ["Kezeib", [6, name, "Κεζείβ"]]
     - ["and", 7]
     - ["Bathesar", [8, name, "Βαθησάρ"]]
     - ["and", 9]
-    - ["Elath,", [10, name, "Αἰλών"]]
+    - ["Ailon,", [10, name, "Αἰλών"]]
     - ["cities", 11]
     - ["ten", 12]
     - ["and", 13]
@@ -801,7 +801,7 @@
 - verse: 45
   status: draft
   literal:
-    - ["Ekron", [1, name, "Ἀκκαρών"]]
+    - ["Akkaron", [1, name, "Ἀκκαρών"]]
     - ["and", 2]
     - ["her/its", 5]
     - ["villages", [3, absorbed], [4, village, "κώμη"]]
@@ -813,14 +813,14 @@
   status: draft
   literal:
     - ["from", 1]
-    - ["Ekron", [2, name, "Ἀκκαρών"]]
+    - ["Akkaron", [2, name, "Ἀκκαρών"]]
     - ["Gemna;", [3, name, "Γέμνα"]]
     - ["and", 4]
     - ["all", 5]
     - ["as many as", 6]
     - ["are", 7]
     - ["near", [8, near]]
-    - ["Ashdoth", [9, name, "Ἀσηδώθ"]]
+    - ["Asedoth", [9, name, "Ἀσηδώθ"]]
     - ["and", 10]
     - ["their", 13]
     - ["villages;", [11, absorbed], [12, village, "κώμη"]]
@@ -828,7 +828,7 @@
 - verse: 47
   status: draft
   literal:
-    - ["Ashdod", [1, name, "Ἀσειεδώθ"]]
+    - ["Aseiedoth", [1, name, "Ἀσειεδώθ"]]
     - ["and", 2]
     - ["her/its", 5]
     - ["villages", [3, absorbed], [4, village, "κώμη"]]
@@ -844,7 +844,7 @@
     - ["homesteads", [16, absorbed], [17, homestead, "ἔπαυλις"]]
     - ["until", 19]
     - ["the torrent", 20, 21]
-    - ["of Egypt;", 22]
+    - ["of Aigyptos;", 22]
     - ["and", 23]
     - ["the great", 24, [26, attributive], 27]
     - ["sea", 25]
@@ -856,28 +856,28 @@
     - ["And", 1]
     - ["in", 2]
     - ["the hill country", 3, 4]
-    - ["Shamir", [5, name, "Σαμείρ"]]
+    - ["Sameir", [5, name, "Σαμείρ"]]
     - ["and", 6]
-    - ["Jattir", [7, name, "Ἰεθέρ"]]
+    - ["Iether", [7, name, "Ἰεθέρ"]]
     - ["and", 8]
-    - ["Socoh", [9, name, "Σωχά"]]
+    - ["Socha", [9, name, "Σωχά"]]
 
 - verse: 49
   status: draft
   literal:
     - ["and", 1]
-    - ["Dannah", [2, name, "Ῥεννά"]]
+    - ["Rhenna", [2, name, "Ῥεννά"]]
     - ["and,", 3]
     - ["City", 4]
     - ["of letters,", [5, letter, "γράμμα"]]
     - ["this", 6]
-    - ["Debir,", [7, name, "Δαβείρ"]]
+    - ["Dabeir,", [7, name, "Δαβείρ"]]
 
 - verse: 50
   status: draft
   literal:
     - ["and", 1]
-    - ["Anab", [2, name, "Ἀνών"]]
+    - ["Anon", [2, name, "Ἀνών"]]
     - ["and", 3]
     - ["Eskaiman", [4, name, "Ἐσκαιμάν"]]
     - ["and", 5]
@@ -887,9 +887,9 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Goshen", [2, name, "Γόσομ"]]
+    - ["Gosom", [2, name, "Γόσομ"]]
     - ["and", 3]
-    - ["Holon", [4, name, "Χαλού"]]
+    - ["Chalou", [4, name, "Χαλού"]]
     - ["and", 5]
     - ["Channa,", [6, name, "Χαννά"]]
     - ["cities", 7]
@@ -903,7 +903,7 @@
   literal:
     - ["Airem", [1, name, "Αἰρέμ"]]
     - ["and", 2]
-    - ["Remna", [3, name, "Ῥεμνά"]]
+    - ["Rhemna", [3, name, "Ῥεμνά"]]
     - ["and", 4]
     - ["Soma", [5, name, "Σομά"]]
 
@@ -911,25 +911,25 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Janim", [2, name, "Ἰεμάειν"]]
+    - ["Iemaein", [2, name, "Ἰεμάειν"]]
     - ["and", 3]
-    - ["Beth-tappuah", [4, name, "Βαιθαχού"]]
+    - ["Baithachou", [4, name, "Βαιθαχού"]]
     - ["and", 5]
-    - ["Aphekah", [6, name, "Φακουά"]]
+    - ["Phakoua", [6, name, "Φακουά"]]
 
 - verse: 54
   status: draft
   literal:
     - ["and", 1]
-    - ["Humtah", [2, name, "Εὑμά"]]
+    - ["Heuma", [2, name, "Εὑμά"]]
     - ["and", 3]
     - ["city", 4]
-    - ["of Arba,", [5, name, "Ἀρβόκ"]]
+    - ["of Arbok,", [5, name, "Ἀρβόκ"]]
     - ["this", 6]
     - ["is", 7]
-    - ["Hebron,", [8, name, "Χεβρών"]]
+    - ["Chebron,", [8, name, "Χεβρών"]]
     - ["and", 9]
-    - ["Zior,", [10, name, "Σώρθ"]]
+    - ["Sorth,", [10, name, "Σώρθ"]]
     - ["cities", 11]
     - ["nine", 12]
     - ["and", 13]
@@ -939,31 +939,31 @@
 - verse: 55
   status: draft
   literal:
-    - ["Maon", [1, name, "Μαώρ"]]
+    - ["Maor", [1, name, "Μαώρ"]]
     - ["and", 2]
-    - ["Carmel", [3, name, "Χερμέλ"]]
+    - ["Chermel", [3, name, "Χερμέλ"]]
     - ["and", 4]
-    - ["Ziph", [5, name, "Ὀζείβ"]]
+    - ["Ozeib", [5, name, "Ὀζείβ"]]
     - ["and", 6]
-    - ["Juttah", [7, name, "Ἰτάν"]]
+    - ["Itan", [7, name, "Ἰτάν"]]
 
 - verse: 56
   status: draft
   literal:
     - ["and", 1]
-    - ["Jariel", [2, name, "Ἰαριήλ"]]
+    - ["Iariel", [2, name, "Ἰαριήλ"]]
     - ["and", 3]
-    - ["Jokdeam", [4, name, "Ἰαρεικάμ"]]
+    - ["Iareikam", [4, name, "Ἰαρεικάμ"]]
     - ["and", 5]
-    - ["Zakanaim", [6, name, "Ζακανάειμ"]]
+    - ["Zakanaeim", [6, name, "Ζακανάειμ"]]
 
 - verse: 57
   status: draft
   literal:
     - ["and", 1]
-    - ["Gibeah", [2, name, "Γαβαά"]]
+    - ["Gabaa", [2, name, "Γαβαά"]]
     - ["and", 3]
-    - ["Timnah,", [4, name, "Θαμναθά"]]
+    - ["Thamnatha,", [4, name, "Θαμναθά"]]
     - ["cities", 5]
     - ["nine", 6]
     - ["and", 7]
@@ -973,21 +973,21 @@
 - verse: 58
   status: draft
   literal:
-    - ["Halhul", [1, name, "Ἁλουά"]]
+    - ["Haloua", [1, name, "Ἁλουά"]]
     - ["and", 2]
-    - ["Beth-zur", [3, name, "Βαιθσούρ"]]
+    - ["Baithsour", [3, name, "Βαιθσούρ"]]
     - ["and", 4]
-    - ["Gedor", [5, name, "Γεδδών"]]
+    - ["Geddon", [5, name, "Γεδδών"]]
 
 - verse: 59
   status: draft
   literal:
     - ["and", 1]
-    - ["Maarath", [2, name, "Μαγαρώθ"]]
+    - ["Magaroth", [2, name, "Μαγαρώθ"]]
     - ["and", 3]
-    - ["Beth-anoth", [4, name, "Βαιθανάμ"]]
+    - ["Baithanam", [4, name, "Βαιθανάμ"]]
     - ["and", 5]
-    - ["Eltekon,", [6, name, "Θεκούμ"]]
+    - ["Thekoum,", [6, name, "Θεκούμ"]]
     - ["cities", 7]
     - ["six", 8]
     - ["and", 9]
@@ -997,18 +997,18 @@
 - verse: "59a"
   status: draft
   literal:
-    - ["Tekoa", [1, name, "Θεκώ"]]
+    - ["Theko", [1, name, "Θεκώ"]]
     - ["and", 2]
-    - ["Ephrath,", [3, name, "Ἐφράθα"]]
+    - ["Ephratha,", [3, name, "Ἐφράθα"]]
     - ["this", 4]
     - ["is", 5]
-    - ["Bethlehem,", [6, name, "Βηθλέεμ"]]
+    - ["Bethleem,", [6, name, "Βηθλέεμ"]]
     - ["and", 7]
     - ["Phagor", [8, name, "Φαγώρ"]]
     - ["and", 9]
-    - ["Etam", [10, name, "Αἰτάν"]]
+    - ["Aitan", [10, name, "Αἰτάν"]]
     - ["and", 11]
-    - ["Kulon", [12, name, "Κουλόν"]]
+    - ["Koulon", [12, name, "Κουλόν"]]
     - ["and", 13]
     - ["Tatam", [14, name, "Τατάμ"]]
     - ["and", 15]
@@ -1030,10 +1030,10 @@
 - verse: 60
   status: draft
   literal:
-    - ["Kiriath-baal,", [1, name, "Καριαθβάαλ"]]
+    - ["Kariathbaal,", [1, name, "Καριαθβάαλ"]]
     - ["this", 2]
     - ["city", [3, absorbed], 4]
-    - ["of Jearim,", [5, name, "Ἰαρείμ"]]
+    - ["of Iareim,", [5, name, "Ἰαρείμ"]]
     - ["and", 6]
     - ["Sotheba,", [7, name, "Σωθηβά"]]
     - ["cities", 8]
@@ -1046,11 +1046,11 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Baddargis", [2, name, "Βαδδαργείς"]]
+    - ["Baddargeis", [2, name, "Βαδδαργείς"]]
     - ["and", 3]
     - ["Tharabaam", [4, name, "Θαραβαάμ"]]
     - ["and", 5]
-    - ["Aenon", 6]
+    - ["Ainon", 6]
     - ["and", 7]
     - ["Aichioza", [8, name, "Αἰχιοζά"]]
 
@@ -1061,7 +1061,7 @@
     - ["Naphlazon", [2, name, "Ναφλαζών"]]
     - ["and", 3]
     - ["the cities", 4, 5]
-    - ["of Sodom", [6, name, "Σάδωμ"]]
+    - ["of Sadom", [6, name, "Σάδωμ"]]
     - ["and", 7]
     - ["Aknades,", [8, name, "Ἀκνάδης"]]
     - ["cities", 9]
@@ -1074,21 +1074,21 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Jebusite", 2, [3, name, "Ἰεβουσαῖος"]]
+    - ["the Iebousaios", 2, [3, name, "Ἰεβουσαῖος"]]
     - ["was residing", [4, reside, "κατοικέω"]]
     - ["in", 5]
-    - ["Jerusalem,", [6, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [6, name, "Ἰερουσαλήμ"]]
     - ["and", 7]
     - ["the sons", 10, 11]
-    - ["of Judah", 12]
+    - ["of Ioudas", 12]
     - ["were not able", 8, [9, be-able, "δύναμαι"]]
     - ["to destroy", 13]
     - ["them;", 14]
     - ["and", 15]
-    - ["the Jebusites", 17, [18, name, "Ἰεβουσαῖος"]]
+    - ["the Iebousaioi", 17, [18, name, "Ἰεβουσαῖος"]]
     - ["resided", [16, reside, "κατοικέω"]]
     - ["in", 19]
-    - ["Jerusalem", [20, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [20, name, "Ἰερουσαλήμ"]]
     - ["until", 21]
     - ["that", 24]
     - ["day.", [22, absorbed], 23]

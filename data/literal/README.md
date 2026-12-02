@@ -207,6 +207,7 @@ Consecutive lemmas rendered as one segment (ἀνὰ μέσον, ἐν μέσῳ
 | `object-case: "A"` | on a preposition sense: use it for an object in this case (μετά + acc. `after`, πρός + acc. `to`, κατά + gen. `against`) |
 | `subject: "it"` | a true impersonal: "it" for a third singular verb with no subject (γίνομαι: "it came to be"); keep the list short and say why in a comment |
 | `person: true` | the noun names a person: a relative pronoun after it is "who"/"whom" |
+| `gentilic: true` | a name sense naming one of a people (Χαναναῖος "Chananaios"): its article is "the", not left unrendered, and it is not read as a genitive of another name; names are rendered from the Greek (#182), so the English ending no longer tells |
 | `anarthrous: "[the]"` | supplied before the noun without its article (κύριος: "[the] Lord") |
 | `with-adjective: ["καθαρός", "pure"]` | on a noun sense: that adjective agreeing with the noun (before or after it, past an article) takes that sense (χρυσίον: χρυσίῳ καθαρῷ "with pure gold", not "clean") |
 | `owner: person` | on a noun sense: what it names belongs to a person (δῶρον gift, εὐχή vow, ἁμαρτία sin, ἱμάτιον garment, οἶκος house, χείρ hand, ψυχή soul, kin: γυνή, ἀνήρ, πατήρ, υἱός ...): a third person possessive on it is the person, "his gift", "her vows", even when the nearest noun is a thing (see the pronoun rules). Not on a noun an animal or a thing can have (κεφαλή, αἷμα, σάρξ, μήτηρ: Exod 23:19 "its mother", of a lamb; κύριος: "its owner", of an ox) |

@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joseph", 3]
+    - ["Ioseph", 3]
     - ["having fallen upon", 2]
     - ["upon", 4]
     - ["the face", 5, 6]
@@ -24,7 +24,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joseph", 3]
+    - ["Ioseph", 3]
     - ["ordered", 2]
     - ["his", 6]
     - ["servants", [4, absorbed], 5]
@@ -51,7 +51,7 @@
     - ["of the burial", 11, [12, burial, "ταφή"]]
     - ["are enumerated;", [8, enumerate, "καταριθμέω"]]
     - ["and", 13]
-    - ["Egypt", 16]
+    - ["Aigyptos", 16]
     - ["mourned", [14, mourn, "πενθέω"]]
     - ["him", 15]
     - ["seventy", 17]
@@ -65,11 +65,11 @@
     - ["the days", 4, 5]
     - ["of the mourning", 6, [7, mourning, "πένθος"]]
     - ["passed by,", 3]
-    - ["Joseph", 9]
+    - ["Ioseph", 9]
     - ["spoke", 8]
     - ["to", [10, to]]
     - ["the potentates", 11, 12]
-    - ["of Pharaoh", 13]
+    - ["of Pharao", 13]
     - ["saying,", 14]
     - ["If", 15]
     - ["I found", 16]
@@ -81,7 +81,7 @@
     - ["me", 22]
     - ["into", 23]
     - ["the ears", 24, 25]
-    - ["of Pharaoh", 26]
+    - ["of Pharao", 26]
     - ["saying", 27]
 
 - verse: 5
@@ -98,7 +98,7 @@
     - ["to myself", 11]
     - ["in", 12]
     - ["land", [13, land]]
-    - ["of Canaan,", 14]
+    - ["of Chanaan,", 14]
     - ["there", 15]
     - ["me", 16]
     - ["you will bury.", [17, bury, "θάπτω"]]
@@ -115,7 +115,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Pharaoh", 3]
+    - ["Pharao", 3]
     - ["said,", 2]
     - ["Go up,", [4, go-up, "ἀναβαίνω"]]
     - ["bury", [5, bury, "θάπτω"]]
@@ -130,7 +130,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joseph", 3]
+    - ["Ioseph", 3]
     - ["went up", 2]
     - ["to bury", 4]
     - ["his", 7]
@@ -138,7 +138,7 @@
     - ["and", 8]
     - ["all", 12]
     - ["the servants", 13, [14, servant, "παῖς"]]
-    - ["of Pharaoh", 15]
+    - ["of Pharao", 15]
     - ["and", 16]
     - ["the older", 17, 18]
     - ["of his", 21]
@@ -150,7 +150,7 @@
     - ["all", 23]
     - ["the older", 24, 25]
     - ["of the land", 26, [27, land]]
-    - ["of Egypt,", 28]
+    - ["of Aigyptos,", 28]
 
 - verse: 8
   status: draft
@@ -158,7 +158,7 @@
     - ["and", 1]
     - ["all", 2]
     - ["the whole household", 3, [4, whole-household, "πανοικία"]]
-    - ["of Joseph", 5]
+    - ["of Ioseph", 5]
     - ["and", 6]
     - ["his", 9]
     - ["brothers", [7, absorbed], 8]
@@ -177,7 +177,7 @@
     - ["they reserved", [27, reserve, "ὑπολείπω"]]
     - ["in", 28]
     - ["land", [29, land]]
-    - ["of Goshen.", [30, name, "Γέσεμ"]]
+    - ["of Gesem.", [30, name, "Γέσεμ"]]
 
 - verse: 9
   status: draft
@@ -207,7 +207,7 @@
     - ["which", 6]
     - ["is", 7]
     - ["across", 8]
-    - ["Jordan,", [9, unrendered], 10]
+    - ["Iordanes,", [9, unrendered], 10]
     - ["and", 11]
     - ["they bewailed", [12, bewail, "κόπτω"]]
     - ["him", 13]
@@ -230,7 +230,7 @@
     - ["And", 1]
     - ["the inhabitants", 3, [4, inhabitant, "κάτοικος"]]
     - ["of the land", 5, [6, land]]
-    - ["of Canaan", 7]
+    - ["of Chanaan", 7]
     - ["saw", [2, see, "ὁράω"]]
     - ["the mourning", 8, 9]
     - ["in", 10]
@@ -242,18 +242,18 @@
     - ["mourning", 15]
     - ["this", 17]
     - ["is", 18]
-    - ["to the Egyptians;", 19, [20, name, "Αἰγύπτιος"]]
+    - ["to the Aigyptioi;", 19, [20, name, "Αἰγύπτιος"]]
     - ["because of", [21, because-of]]
     - ["this", 22]
     - ["he/she/it called", 23]
     - ["its", 26]
     - ["name", [24, absorbed], 25]
     - ["Mourning", 27]
-    - ["of Egypt,", 28]
+    - ["of Aigyptos,", 28]
     - ["which", 29]
     - ["is", 30]
     - ["across", 31]
-    - ["Jordan.", [32, unrendered], 33]
+    - ["Iordanes.", [32, unrendered], 33]
 
 - verse: 12
   status: draft
@@ -280,7 +280,7 @@
     - ["up", {cont: 2}]
     - ["into", 7]
     - ["land", [8, land]]
-    - ["of Canaan,", 9]
+    - ["of Chanaan,", 9]
     - ["and", 10]
     - ["buried", 11]
     - ["him", 12]
@@ -288,7 +288,7 @@
     - ["the double", 14, [16, attributive], 17]
     - ["cave,", 15]
     - ["which", 18]
-    - ["Abraham", 20]
+    - ["Abraam", 20]
     - ["acquired", 19]
     - ["the cave", 21, 22]
     - ["in", 23]
@@ -296,18 +296,18 @@
     - ["of tomb", 25]
     - ["from", [26, from]]
     - ["Ephron", [27, name, "Ἐφρών"]]
-    - ["the Hittite,", 28, [29, name, "Χετταῖος"]]
+    - ["the Chettaios,", 28, [29, name, "Χετταῖος"]]
     - ["opposite", 30]
-    - ["Mamre.", [31, name, "Μαμβρή"]]
+    - ["Mambre.", [31, name, "Μαμβρή"]]
 
 - verse: 14
   status: draft
   literal:
     - ["And", 1]
-    - ["Joseph", 3]
+    - ["Ioseph", 3]
     - ["turned back", 2]
     - ["into", 4]
-    - ["Egypt,", 5]
+    - ["Aigyptos,", 5]
     - ["he", 6]
     - ["and", 7]
     - ["his", 10]
@@ -323,7 +323,7 @@
   literal:
     - ["But", 2]
     - ["the brothers", 3, 4]
-    - ["of Joseph", 5]
+    - ["of Ioseph", 5]
     - ["having seen", 1]
     - ["that", 6]
     - ["their", 10]
@@ -332,7 +332,7 @@
     - ["they said,", 11]
     - ["Lest", [12, lest]]
     - ["ever", 13]
-    - ["Joseph", 16]
+    - ["Ioseph", 16]
     - ["hold malice", [14, hold-malice, "μνησικακέω"]]
     - ["against us,", 15]
     - ["and", 17]
@@ -351,7 +351,7 @@
     - ["And", 1]
     - ["they arrived", 2]
     - ["to", [3, to]]
-    - ["Joseph", 4]
+    - ["Ioseph", 4]
     - ["saying,", 5]
     - ["Your", 8]
     - ["father", [6, absorbed], 7]
@@ -366,7 +366,7 @@
   literal:
     - ["So", 1]
     - ["say", 2]
-    - ["to Joseph,", 3]
+    - ["to Ioseph,", 3]
     - ["Forgive", 4]
     - ["to them", 5]
     - ["the unrighteousness", 6, 7]
@@ -386,7 +386,7 @@
     - ["of your", 27]
     - ["father.", [25, absorbed], 26]
     - ["And", 28]
-    - ["Joseph", 30]
+    - ["Ioseph", 30]
     - ["wept,", 29]
     - ["they", 32]
     - ["speaking", 31]
@@ -410,7 +410,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joseph", 4]
+    - ["Ioseph", 4]
     - ["said", 2]
     - ["to them,", 3]
     - ["Do not fear,", 5, 6]
@@ -470,10 +470,10 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joseph", 3]
+    - ["Ioseph", 3]
     - ["resided", 2]
     - ["in", 4]
-    - ["Egypt,", 5]
+    - ["Aigyptos,", 5]
     - ["he", 6]
     - ["and", 7]
     - ["his", 10]
@@ -484,7 +484,7 @@
     - ["of his", 17]
     - ["father;", [15, absorbed], 16]
     - ["and", 18]
-    - ["Joseph", 20]
+    - ["Ioseph", 20]
     - ["lived", 19]
     - ["years", 21]
     - ["one hundred", 22]
@@ -494,7 +494,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joseph", 3]
+    - ["Ioseph", 3]
     - ["saw", 2]
     - ["little children", 5]
     - ["of Ephraim", 4]
@@ -503,19 +503,19 @@
     - ["generation;", 8]
     - ["and", 9]
     - ["sons", 10]
-    - ["of Machir", [11, name, "Μαχείρ"]]
+    - ["of Macheir", [11, name, "Μαχείρ"]]
     - ["the son", 12, 13]
-    - ["of Manasseh", 14]
+    - ["of Manasse", 14]
     - ["were borne", [15, bear, "τίκτω"]]
     - ["upon", 16]
     - ["thighs", [17, thigh, "μηρός"]]
-    - ["of Joseph.", 18]
+    - ["of Ioseph.", 18]
 
 - verse: 24
   status: draft
   literal:
     - ["And", 1]
-    - ["Joseph", 3]
+    - ["Ioseph", 3]
     - ["said", 2]
     - ["to his", 6]
     - ["brothers", [4, absorbed], 5]
@@ -541,17 +541,17 @@
     - ["swore", 27]
     - ["to our", 32]
     - ["fathers,", [30, absorbed], 31]
-    - ["Abraham", 33]
+    - ["Abraam", 33]
     - ["and", 34]
-    - ["Isaac", 35]
+    - ["Isaak", 35]
     - ["and", 36]
-    - ["Jacob.", 37]
+    - ["Iakob.", 37]
 
 - verse: 25
   status: draft
   literal:
     - ["And", 1]
-    - ["Joseph", 3]
+    - ["Ioseph", 3]
     - ["swore in", [2, swear-in, "ὁρκίζω"]]
     - ["the sons", 4, 5]
     - ["of Israel", 6]
@@ -574,7 +574,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Joseph", 3]
+    - ["Ioseph", 3]
     - ["expired", 2]
     - ["of years", 4]
     - ["one hundred", 5]
@@ -587,4 +587,4 @@
     - ["in", 12]
     - ["the coffin", 13, [14, coffin, "σορός"]]
     - ["in", 15]
-    - ["Egypt.", 16]
+    - ["Aigyptos.", 16]

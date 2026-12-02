@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Sarai", [1, name, "Σάρα"]]
+    - ["Sara", [1, name, "Σάρα"]]
     - ["the woman", 3, 4]
     - ["of Abram", [5, name, "Ἀβράμ"]]
     - ["was not bearing", 6, [7, bear, "τίκτω"]]
@@ -17,7 +17,7 @@
     - ["maidservant", 12]
     - ["was", 9]
     - ["to her", 11]
-    - ["Egyptian", [13, name, "Αἰγύπτιος"]]
+    - ["Aigyptios", [13, name, "Αἰγύπτιος"]]
     - ["to whom", 14]
     - ["name", 15]
     - ["[was]"]
@@ -27,7 +27,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Sarai", [3, name, "Σάρα"]]
+    - ["Sara", [3, name, "Σάρα"]]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Abram,", [5, name, "Ἀβράμ"]]
@@ -58,12 +58,12 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Sarai", [3, name, "Σάρα"]]
+    - ["Sara", [3, name, "Σάρα"]]
     - ["the woman", 4, 5]
     - ["of Abram", [6, name, "Ἀβράμ"]]
     - ["having taken", 2]
     - ["Hagar", 7]
-    - ["the Egyptian", 8, [9, name, "Αἰγύπτιος"]]
+    - ["the Aigyptios", 8, [9, name, "Αἰγύπτιος"]]
     - ["the maidservant", 10, 12]
     - ["of herself,", 11]
     - ["after", [13, after]]
@@ -73,7 +73,7 @@
     - ["dwelling", [17, dwell, "οἰκέω"]]
     - ["in", 19]
     - ["land", [20, land]]
-    - ["of Canaan,", 21]
+    - ["of Chanaan,", 21]
     - ["and", 22]
     - ["he/she/it gave", 23]
     - ["her/it", 24]
@@ -108,7 +108,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Sarai", [3, name, "Σάρα"]]
+    - ["Sara", [3, name, "Σάρα"]]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Abram,", [5, name, "Ἀβράμ"]]
@@ -146,7 +146,7 @@
     - ["Abram", [3, name, "Ἀβράμ"]]
     - ["said", 1]
     - ["to", [4, to]]
-    - ["Sarai,", [5, name, "Σάρα"]]
+    - ["Sara,", [5, name, "Σάρα"]]
     - ["Behold", [6, behold]]
     - ["your", 9]
     - ["maidservant", [7, absorbed], 8]
@@ -161,7 +161,7 @@
     - ["pleasing", 18]
     - ["it be.", 19]
     - ["And", 20]
-    - ["Sarai", [23, name, "Σάρα"]]
+    - ["Sara", [23, name, "Σάρα"]]
     - ["mistreated", 21]
     - ["her,", 22]
     - ["and", 24]
@@ -187,7 +187,7 @@
     - ["the spring", 17, 18]
     - ["in", 19]
     - ["the way", 20, 21]
-    - ["of Shur.", [22, name, "Σούρ"]]
+    - ["of Sour.", [22, name, "Σούρ"]]
 
 - verse: 8
   status: draft
@@ -199,7 +199,7 @@
     - ["to her,", 3]
     - ["Hagar", 7]
     - ["maidservant", 8]
-    - ["of Sarai,", [9, name, "Σάρα"]]
+    - ["of Sara,", [9, name, "Σάρα"]]
     - ["from where", 10]
     - ["do you come?", 11]
     - ["And", 12]
@@ -209,7 +209,7 @@
     - ["he/she/it said,", 16]
     - ["From", 17]
     - ["face", 18]
-    - ["of Sarai", [19, name, "Σάρα"]]
+    - ["of Sara", [19, name, "Σάρα"]]
     - ["my", 22]
     - ["mistress", [20, absorbed], [21, mistress, "κυρία"]]
     - ["I", 23]
@@ -270,7 +270,7 @@
     - ["you will call", 16]
     - ["his", 19]
     - ["name", [17, absorbed], 18]
-    - ["Ishmael,", [20, name, "Ἰσμαήλ"]]
+    - ["Ismael,", [20, name, "Ἰσμαήλ"]]
     - ["because", [21, because]]
     - ["[the]"]
     - ["Lord", 23]
@@ -342,10 +342,10 @@
     - ["I saw;", [9, see, "ὁράω"]]
     - ["behold", [10, behold]]
     - ["between", 11, 12]
-    - ["Kadesh", [13, name, "Καδής"]]
+    - ["Kades", [13, name, "Καδής"]]
     - ["and", 14]
     - ["between", 15, 16]
-    - ["Bered.", [17, name, "Βάραδ"]]
+    - ["Barad.", [17, name, "Βάραδ"]]
 
 - verse: 15
   status: draft
@@ -365,7 +365,7 @@
     - ["Hagar", 18]
     - ["bore", 16]
     - ["to him,", 17]
-    - ["Ishmael.", [19, name, "Ἰσμαήλ"]]
+    - ["Ismael.", [19, name, "Ἰσμαήλ"]]
 
 - verse: 16
   status: draft
@@ -379,5 +379,5 @@
     - ["when", 7]
     - ["Hagar", 9]
     - ["bore", 8]
-    - ["Ishmael", [10, unrendered], [11, name, "Ἰσμαήλ"]]
+    - ["Ismael", [10, unrendered], [11, name, "Ἰσμαήλ"]]
     - ["to Abram.", [12, unrendered], [13, name, "Ἀβράμ"]]

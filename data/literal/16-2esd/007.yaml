@@ -14,53 +14,53 @@
     - ["kingdom", 6]
     - ["of Artaxerxes", [7, name, "Ἀρταξέρξης"]]
     - ["king", 8]
-    - ["of Persians", [9, name, "Πέρσης"]]
-    - ["Ezra", [11, name, "Ἔσρας"]]
+    - ["of Persai", [9, name, "Πέρσης"]]
+    - ["Esras", [11, name, "Ἔσρας"]]
     - ["son", 12]
-    - ["of Seraiah", [13, name, "Σαραίας"]]
+    - ["of Saraias", [13, name, "Σαραίας"]]
     - ["son", 14]
-    - ["of Azariah", [15, name, "Ἀζαρίας"]]
+    - ["of Azarias", [15, name, "Ἀζαρίας"]]
     - ["son", 16]
-    - ["of Hilkiah", [17, name, "Χελκείας"]]
+    - ["of Chelkeias", [17, name, "Χελκείας"]]
     - ["went up", 10]
 
 - verse: 2
   status: draft
   literal:
     - ["son", 1]
-    - ["of Shallum", [2, name, "Σαλούμ"]]
+    - ["of Saloum", [2, name, "Σαλούμ"]]
     - ["son", 3]
-    - ["of Zadok", [4, name, "Σαδδούκ"]]
+    - ["of Saddouk", [4, name, "Σαδδούκ"]]
     - ["son", 5]
-    - ["of Ahitub", [6, name, "Ἀχειτώβ"]]
+    - ["of Acheitob", [6, name, "Ἀχειτώβ"]]
 
 - verse: 3
   status: draft
   literal:
     - ["son", 1]
-    - ["of Shemariah", [2, name, "Σαμαρειά"]]
+    - ["of Samareia", [2, name, "Σαμαρειά"]]
     - ["son", 3]
-    - ["of Azariah", [4, name, "Ἐσρειά"]]
+    - ["of Esreia", [4, name, "Ἐσρειά"]]
     - ["son", 5]
-    - ["of Meraioth", [6, name, "Μαρερώθ"]]
+    - ["of Mareroth", [6, name, "Μαρερώθ"]]
 
 - verse: 4
   status: draft
   literal:
     - ["son", 1]
-    - ["of Zerahiah", [2, name, "Ζαραιά"]]
+    - ["of Zaraia", [2, name, "Ζαραιά"]]
     - ["son", 3]
-    - ["of Sauia", [4, name, "Σαουιά"]]
+    - ["of Saouia", [4, name, "Σαουιά"]]
     - ["son", 5]
-    - ["of Bukki", [6, name, "Βωκαί"]]
+    - ["of Bokai", [6, name, "Βωκαί"]]
 
 - verse: 5
   status: draft
   literal:
     - ["son", 1]
-    - ["of Abishua", [2, name, "Ἀβεισού"]]
+    - ["of Abeisou", [2, name, "Ἀβεισού"]]
     - ["son", 3]
-    - ["of Phinehas", [4, name, "Φινεές"]]
+    - ["of Phinees", [4, name, "Φινεές"]]
     - ["son", 5]
     - ["of Eleazar", 6]
     - ["son", 7]
@@ -81,7 +81,7 @@
     - ["scribe", 6]
     - ["in", 8]
     - ["law", 9]
-    - ["of Moses", 10]
+    - ["of Moyses", 10]
     - ["which", 11]
     - ["the Lord God", 13, 14, 15]
     - ["of Israel", 16]
@@ -116,15 +116,15 @@
     - ["the priests", 8, 9]
     - ["and", 10]
     - ["from", 11]
-    - ["the Levites", 12, [13, name, "Λευίτης"]]
+    - ["the Leuitai", 12, [13, name, "Λευίτης"]]
     - ["and", 14]
     - ["the [ones] singing", 15, 16]
     - ["and", 17]
     - ["the gatekeepers", 18, [19, gatekeeper, "πυλωρός"]]
     - ["and", 20]
-    - ["the Nethinim", 21, [22, name, "Ναθεινίμ"]]
+    - ["the Natheinim", 21, [22, name, "Ναθεινίμ"]]
     - ["into", 23]
-    - ["Jerusalem", [24, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [24, name, "Ἰερουσαλήμ"]]
     - ["in", 25]
     - ["year", 26]
     - ["seventh", [27, seventh, "ἕβδομος"]]
@@ -137,7 +137,7 @@
     - ["And", 1]
     - ["they came", [2, come, "ἔρχομαι"]]
     - ["into", 3]
-    - ["Jerusalem", [4, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [4, name, "Ἰερουσαλήμ"]]
     - ["in the fifth", 5, [7, attributive], [8, fifth, "πέμπτος"]]
     - ["month,", [6, month, "μήν"]]
     - ["this", 9]
@@ -155,7 +155,7 @@
     - ["month", [5, month, "μήν"]]
     - ["they came", [8, come, "ἔρχομαι"]]
     - ["into", 9]
-    - ["Jerusalem,", [10, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [10, name, "Ἰερουσαλήμ"]]
     - ["because", [11, because]]
     - ["hand", 12]
     - ["of his", 14]
@@ -169,7 +169,7 @@
   status: draft
   literal:
     - ["Because", [1, because]]
-    - ["Ezra", [2, name, "Ἔσρας"]]
+    - ["Esras", [2, name, "Ἔσρας"]]
     - ["gave", 3]
     - ["in", 4]
     - ["his", 6]
@@ -197,7 +197,7 @@
     - ["which", 7]
     - ["Artaxerxes", [9, name, "Ἀρταξέρξης"]]
     - ["gave", 8]
-    - ["to Ezra", [10, unrendered], [11, name, "Ἔσρας"]]
+    - ["to Esras", [10, unrendered], [11, name, "Ἔσρας"]]
     - ["the priest", 12, 13]
     - ["to the scribe", 14, [15, scribe, "γραμματεύς"]]
     - ["of scroll", 16]
@@ -216,7 +216,7 @@
     - ["Artaxerxes", [1, name, "Ἀρταξέρξης"]]
     - ["king", 2]
     - ["of kings", 3]
-    - ["to Ezra", [4, name, "Ἔσρας"]]
+    - ["to Esras", [4, name, "Ἔσρας"]]
     - ["scribe", [5, scribe, "γραμματεύς"]]
     - ["of law", 6]
     - ["of God", [7, unrendered], 8]
@@ -245,10 +245,10 @@
     - ["and", 14]
     - ["priests", 15]
     - ["and", 16]
-    - ["Levites", [17, name, "Λευίτης"]]
+    - ["Leuitai", [17, name, "Λευίτης"]]
     - ["to go", 18]
     - ["into", 19]
-    - ["Jerusalem,", [20, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [20, name, "Ἰερουσαλήμ"]]
     - ["with", 21]
     - ["you", 22]
     - ["to go.", 23]
@@ -265,10 +265,10 @@
     - ["he/she/it was sent", 9]
     - ["to visit", 10]
     - ["upon", 11]
-    - ["Judea", [12, unrendered], 13]
+    - ["Ioudaia", [12, unrendered], 13]
     - ["and", 14]
     - ["into", 15]
-    - ["Jerusalem", [16, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [16, name, "Ἰερουσαλήμ"]]
     - ["to law", 17]
     - ["of their", 19]
     - ["God", 18]
@@ -294,7 +294,7 @@
     - ["to the Lord", 14, 15]
     - ["of Israel", [16, unrendered], 17]
     - ["to the [one] in", 18, 19]
-    - ["Jerusalem", [20, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [20, name, "Ἰερουσαλήμ"]]
     - ["tabernacling,", [21, tabernacle, "κατασκηνόω"]]
 
 - verse: 16
@@ -322,7 +322,7 @@
     - ["house", 23]
     - ["of God", 24]
     - ["the [one] in", 25, 26]
-    - ["Jerusalem;", [27, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem;", [27, name, "Ἰερουσαλήμ"]]
 
 - verse: 17
   status: draft
@@ -354,7 +354,7 @@
     - ["of your", 28]
     - ["God", [26, absorbed], 27]
     - ["in", [29, attributive], 30]
-    - ["Jerusalem.", [31, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem.", [31, name, "Ἰερουσαλήμ"]]
 
 - verse: 18
   status: draft
@@ -394,7 +394,7 @@
     - ["in sight of", 12]
     - ["God", 13]
     - ["in", 14]
-    - ["Jerusalem.", [15, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem.", [15, name, "Ἰερουσαλήμ"]]
 
 - verse: 20
   status: draft
@@ -435,7 +435,7 @@
     - ["every", [18, every]]
     - ["which", 19]
     - ["ever", 20]
-    - ["Ezra", [23, name, "Ἔσρας"]]
+    - ["Esras", [23, name, "Ἔσρας"]]
     - ["the priest", 24, 25]
     - ["scribe", 26]
     - ["of the law", 27, 28]
@@ -508,10 +508,10 @@
     - ["all", 5]
     - ["the priests", 6, 7]
     - ["and", 8]
-    - ["the Levites,", 9, [10, name, "Λευίτης"]]
+    - ["the Leuitai,", 9, [10, name, "Λευίτης"]]
     - ["singing,", 11]
     - ["gatekeepers,", [12, gatekeeper, "πυλωρός"]]
-    - ["to Nethinim", [13, name, "Ναθεινίμ"]]
+    - ["to Natheinim", [13, name, "Ναθεινίμ"]]
     - ["and", 14]
     - ["to ministers", [15, minister, "λειτουργός"]]
     - ["of house", 16]
@@ -530,7 +530,7 @@
   literal:
     - ["And", 1]
     - ["you,", 2]
-    - ["Ezra,", [3, name, "Ἔσρας"]]
+    - ["Esras,", [3, name, "Ἔσρας"]]
     - ["to whom", 4]
     - ["the wisdom", 5, 6]
     - ["of God", [7, unrendered], 8]
@@ -611,7 +611,7 @@
     - ["having glorified", [15, attributive], [16, glorify, "δοξάζω"]]
     - ["house", 17]
     - ["in", [18, attributive], 19]
-    - ["Jerusalem,", [20, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem,", [20, name, "Ἰερουσαλήμ"]]
 
 - verse: 28
   status: draft

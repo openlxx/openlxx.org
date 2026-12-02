@@ -266,7 +266,7 @@ const lacks = (ref: string, ...parts: string[]) => LACKS.push([ref, ...parts]);
 
 // A1. μή opening a question expects "no": a plain yes/no question, not a negation.
 has("gen.18.14", "Is utterance impossible beside God?");
-has("gen.18.17", "Shall I hide from Abraham");
+has("gen.18.17", "Shall I hide from Abraam");
 has("gen.4.9", "am I guard of my brother?");
 has("gen.27.38", "Is one blessing to you, father?");
 // A2. Prohibitions: μή + second person subjunctive, no subject pronoun.
@@ -275,32 +275,32 @@ lacks("gen.18.3", "you do not pass");
 has("gen.19.7", "do not do evil");
 has("gen.19.17", "do not look around", "nor stand");
 has("gen.22.12", "Do not cast your hand upon the lad");
-has("gen.26.2", "Do not go down into Egypt");
+has("gen.26.2", "Do not go down into Aigyptos");
 has("gen.3.1", "You will not eat at all"); // οὐ μή is not a prohibition
 // μή + first/third person subjunctive, μή ποτε: "lest".
 has("gen.19.19", "lest the bad overtake me and I die");
 has("gen.20.2", "lest ever the men of the city kill him");
 // A3. The whole subject phrase moves, or nothing; never across a clause.
-has("gen.27.19", "And Jacob his son said to his father");
-has("gen.20.2", "But Abimelech king of Gerar sent and took Sarah");
+has("gen.27.19", "And Iakob his son said to his father");
+has("gen.20.2", "But Abimelech king of Gerara sent and took Sarra");
 has(
   "gen.21.22",
-  "Abimelech and Ahuzzath his groomsman and Phicol the commander-in-chief of his power said to Abraham"
+  "Abimelech and Ochozath his groomsman and Phikol the commander-in-chief of his power said to Abraam"
 );
-has("gen.24.36", "And Sarah the woman of my");
+has("gen.24.36", "And Sarra the woman of my");
 has("gen.24.12", "said, Lord the God of"); // vocative not moved, no [the]
 has("gen.27.35", "Your brother having come with deceit took your blessing");
 has("gen.24.65", "But the servant said, This is my");
 lacks("gen.28.20", "I preserve");
-has("gen.9.22", "And Ham the father of Canaan saw the nakedness of his father");
-has("gen.9.23", "And Shem and Japheth having taken the garment");
+has("gen.9.22", "And Cham the father of Chanaan saw the nakedness of his father");
+has("gen.9.23", "And Sem and Iapheth having taken the garment");
 has(
   "gen.7.21",
   "And every flesh moving upon the earth of the birds and the livestock and the beasts died"
 );
 has("gen.10.10", "beginning of his/its kingdom came to be Babylon");
-has("gen.25.11", "God blessed Isaac his son");
-has("gen.26.5", "Abraham your father obeyed");
+has("gen.25.11", "God blessed Isaak his son");
+has("gen.26.5", "Abraam your father obeyed");
 has("gen.12.7", "Abram built there altar");
 has("gen.21.20", "but he came to be archer"); // a person predicate gives the gender
 has("gen.20.7", "that he is prophet");
@@ -312,14 +312,14 @@ has("gen.12.11", "I know that");
 has("gen.19.13", "That we destroy this place");
 has("gen.22.12", "that you fear God");
 has("gen.4.26", "son came to be"); // a dative possessor: the person is the subject
-lacks("gen.22.1", "Abraham said"); // Ἀβραὰμ Ἀβραάμ is a call
+lacks("gen.22.1", "Abraam said"); // Ἀβραὰμ Ἀβραάμ is a call
 has("gen.27.1", "and called Esau his older son"); // undecidable: Greek order, no false actor
 has("gen.27.18", "who are you, child?");
 has("gen.3.8", "both Adam and his woman hid"); // ὅ τε X καὶ Y
 has("gen.18.4", "Let water be taken indeed"); // past the particle δή
 has("gen.15.14", "after these they will go forth"); // a preposition's object is no subject
 has("gen.14.16", "and Lot his brother he/she/it turned back"); // a fronted object with its apposition
-has("gen.18.10", "and Sarah your woman will have son"); // past a plain object
+has("gen.18.10", "and Sarra your woman will have son"); // past a plain object
 // A4. Subjects of articular infinitives: possessive gerunds.
 has("gen.19.16", "in [the] Lord's sparing him");
 has(
@@ -329,7 +329,7 @@ has(
 );
 has("gen.13.14", "after Lot's being separated from him");
 has("gen.16.3", "of Abram's dwelling");
-has("gen.27.1", "after Isaac's growing old");
+has("gen.27.1", "after Isaak's growing old");
 has("gen.8.7", "until the water's being dried up from the earth");
 has("gen.19.19", "of my soul's living");
 has("gen.20.6", "of your not sinning into me");
@@ -350,17 +350,17 @@ lacks("gen.13.8", "Let  not");
 has("gen.43.30", "for his bowels were being twisted together");
 has("gen.40.17", "the birds of the heaven were devouring them");
 has("gen.49.24", "And their bows were crushed with might");
-has("gen.22.20", "Milcah and she has borne");
+has("gen.22.20", "Melcha and she has borne");
 // 2. A name's case: apposition after a title or a preposition, an open dative.
-has("gen.35.9", "But God appeared to Jacob");
-has("gen.29.29", "But Laban gave to Rachel his daughter Bilhah");
-has("gen.36.15", "chief Teman, chief Omar");
-has("gen.36.16", "these chiefs of Eliphaz");
-has("gen.29.18", "concerning Rachel your younger daughter");
-has("gen.45.21", "by Pharaoh the king");
-has("gen.49.29", "in the field of Ephron the Hittite");
-has("gen.25.9", "the field of Ephron of Zohar the Hittite");
-has("gen.10.16", "And the Jebusite and the Amorite");
+has("gen.35.9", "But God appeared to Iakob");
+has("gen.29.29", "But Laban gave to Rhachel his daughter Balla");
+has("gen.36.15", "chief Thaiman, chief Omar");
+has("gen.36.16", "these chiefs of Eliphas");
+has("gen.29.18", "concerning Rhachel your younger daughter");
+has("gen.45.21", "by Pharao the king");
+has("gen.49.29", "in the field of Ephron the Chettaios");
+has("gen.25.9", "the field of Ephron of Saar the Chettaios");
+has("gen.10.16", "And the Iebousaios and the Amorraios");
 // 3. The one pronoun of a transitive articular infinitive after a
 // preposition of time or a noun is its subject; bare τοῦ is a purpose.
 has("gen.38.17", "until your sending");
@@ -371,14 +371,14 @@ has("gen.41.32", "God will hurry to make it");
 has("gen.4.15", "of not taking him away all the [one] finding him");
 has("exod.20.20", "on account of testing you");
 // 4. The subject phrase moves whole.
-has("gen.32.4", "So your servant Jacob says");
+has("gen.32.4", "So your servant Iakob says");
 has("gen.43.8", "and both we and you and our baggage may not die");
-has("gen.47.19", "and we and our land will be servants of Pharaoh");
+has("gen.47.19", "and we and our land will be servants of Pharao");
 has("gen.38.25", "these are");
 has("gen.43.27", "If your older father is healthy");
 // 5. A negation stays with its verb when δέ/γάρ moves; ἄν with a past
 // indicative is "would have", with an optative "would".
-has("gen.40.23", "But the chief cupbearer did not remember Joseph");
+has("gen.40.23", "But the chief cupbearer did not remember Ioseph");
 has("gen.8.21", "therefore I will not add further to strike");
 has("gen.43.10", "For if we did not delay, already we would have returned twice");
 has("gen.31.27", "I would have sent you out");
@@ -392,18 +392,18 @@ has("gen.4.13", "to the Lord");
 has("gen.18.27", "to the Lord");
 // 7. Speech opening at a name, a hanging nominative, a capital after a
 // preposition or article (a name, not speech).
-has("gen.16.8", "said to her, Hagar maidservant of Sarai, from where do you come?");
-has("gen.17.15", "But God said to Abraham, Sarai your woman,");
+has("gen.16.8", "said to her, Hagar maidservant of Sara, from where do you come?");
+has("gen.17.15", "But God said to Abraam, Sara your woman,");
 has("gen.24.40", "And he/she/it said to me, The Lord God,");
-has("gen.34.8", "And Hamor spoke to them saying, Shechem my son preferred");
-has("gen.30.13", "And Leah said, Happy I");
-has("gen.31.11", "according to sleep, Jacob Jacob.");
-has("gen.33.17", "And Jacob departs into Tents;");
+has("gen.34.8", "And Emmor spoke to them saying, Sychem my son preferred");
+has("gen.30.13", "And Leia said, Happy I");
+has("gen.31.11", "according to sleep, Iakob Iakob.");
+has("gen.33.17", "And Iakob departs into Tents;");
 has("gen.42.22", "saying, Do not wrong the lad");
 // 8. First singular or third plural (ἔλαβον, ἴδον): by a cue in the sentence.
 has("gen.48.22", "which I took out of hand");
-has("gen.50.11", "And the inhabitants of the land of Canaan saw");
-has("gen.12.15", "And the rulers of Pharaoh saw her");
+has("gen.50.11", "And the inhabitants of the land of Chanaan saw");
+has("gen.12.15", "And the rulers of Pharao saw her");
 // Third fix round (2026-11-28, ursinia-vff.55).
 // 1. Indeclinable names.
 has("exod.5.1", "These the Lord God of Israel says");
@@ -413,11 +413,11 @@ has("exod.8.5", "Say to Aaron your brother");
 has("exod.8.16", "Say to Aaron,");
 has("exod.10.26", "to serve the Lord our God");
 // 2. A genitive pronoun after a verb taking the genitive is its object.
-has("exod.7.4", "And Pharaoh will not hearken to you");
-has("exod.6.12", "how will Pharaoh hearken to me?");
+has("exod.7.4", "And Pharao will not hearken to you");
+has("exod.6.12", "how will Pharao hearken to me?");
 has("exod.3.18", "they will hearken to your voice", "you and the senate of Israel will go in");
 has("gen.23.6", "but hear us.", "in our choice tombs bury your dead", "no one of us");
-has("exod.2.6", "the daughter of Pharaoh spared him");
+has("exod.2.6", "the daughter of Pharao spared him");
 // 3. Third person imperatives.
 has("exod.5.7", "let them go and let them gather to themselves straws");
 has("exod.5.9", "let them care for these");
@@ -445,8 +445,8 @@ has("exod.12.6", "all the multitude of gathering of sons of Israel will slaughte
 has("exod.23.17", "every male of you will be seen");
 has("exod.11.2", "let each request");
 // 6. The rest.
-has("gen.13.12", "in land of Canaan");
-has("exod.10.19", "in all land of Egypt");
+has("gen.13.12", "in land of Chanaan");
+has("exod.10.19", "in all land of Aigyptos");
 has("gen.21.23", "swear to me by God");
 has("gen.22.16", "By myself I swore");
 has("gen.31.53", "swore by the fear");
@@ -456,7 +456,7 @@ has("gen.44.4", "But they having gone forth the city");
 has("exod.19.4", "You yourselves have seen");
 has("exod.20.23", "to you yourselves silver gods");
 has("exod.5.11", "collect to yourselves");
-has("exod.6.26", "Aaron and Moses, to whom");
+has("exod.6.26", "Aaron and Moyses, to whom");
 has("gen.42.28", "What [is] this God made to us?");
 has("gen.37.10", "What [is] this dream which you dreamed?");
 has("exod.4.2", "What is this the [thing] in your hand?");
@@ -544,7 +544,7 @@ has("exod.5.15", "Why do you make so to your house servants?");
 has("gen.31.26", "Why did you run away secretly");
 // πᾶς after its article and noun: "all the".
 has("exod.13.22", "in front of all the people.");
-lacks("deut.12.19", "all the Levite");
+lacks("deut.12.19", "all the Leuites");
 // A predicate adjective before a first or second person εἰμί.
 has("exod.6.12", "But I am speechless.");
 has("gen.3.10", "that I am naked");

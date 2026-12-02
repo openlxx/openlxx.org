@@ -12,7 +12,7 @@
     - ["[is]"]
     - ["blessing", [3, absorbed], 4]
     - ["which", 5]
-    - ["Moses", 7]
+    - ["Moyses", 7]
     - ["human", 8]
     - ["of God", [9, unrendered], 10]
     - ["blessed", 6]
@@ -30,21 +30,21 @@
     - ["[The]"]
     - ["Lord", 3]
     - ["out of", 4]
-    - ["Sinai", [5, name, "Σεινά"]]
+    - ["Seina", [5, name, "Σεινά"]]
     - ["comes,", 6]
     - ["and", 7]
     - ["manifested", [8, manifest, "ἐπιφαίνω"]]
     - ["out of", 9]
-    - ["Seir", [10, name, "Σηείρ"]]
+    - ["Seeir", [10, name, "Σηείρ"]]
     - ["to us;", 11]
     - ["and", 12]
     - ["he/she/it made haste", [13, make-haste, "κατασπεύδω"]]
     - ["out of", 14]
     - ["mountain", 15]
-    - ["of Paran", [16, name, "Φαράν"]]
+    - ["of Pharan", [16, name, "Φαράν"]]
     - ["with", 17]
     - ["myriads", 18]
-    - ["of Kadesh,", [19, name, "Καδής"]]
+    - ["of Kades,", [19, name, "Καδής"]]
     - ["out of", 20]
     - ["his", 22]
     - ["right", 21]
@@ -82,12 +82,12 @@
   literal:
     - ["law", 1]
     - ["which", 2]
-    - ["Moses", 5]
+    - ["Moyses", 5]
     - ["commanded", 3]
     - ["you,", 4]
     - ["inheritance", 6]
     - ["to gatherings", 7]
-    - ["of Jacob.", 8]
+    - ["of Iakob.", 8]
 
 - verse: 5
   status: draft
@@ -108,7 +108,7 @@
   status: draft
   literal:
     - ["Let", [1, live, "ζάω"]]
-    - ["Reuben", 2]
+    - ["Rhouben", 2]
     - ["live", {cont: 1}]
     - ["and", 3]
     - ["let him/her/it not die,", 4, [5, die, "ἀποθνῄσκω"]]
@@ -123,11 +123,11 @@
   literal:
     - ["And", 1]
     - ["this", 2]
-    - ["of Judah;", 3]
+    - ["of Ioudas;", 3]
     - ["Hearken,", [4, hearken, "εἰσακούω"]]
     - ["Lord,", 5]
     - ["to voice", 6]
-    - ["of Judah,", 7]
+    - ["of Ioudas,", 7]
     - ["and", 8]
     - ["into", 9]
     - ["his", 12]
@@ -148,10 +148,10 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["to Levi", [2, unrendered], 3]
+    - ["to Leui", [2, unrendered], 3]
     - ["he/she/it said,", 4]
     - ["Give", 5]
-    - ["Levi", 6]
+    - ["Leui", 6]
     - ["clear", [7, clear, "δῆλος"]]
     - ["[ones]"]
     - ["of him,", 8]
@@ -202,7 +202,7 @@
     - ["They will make clear", [1, make-clear, "δηλόω"]]
     - ["your", 4]
     - ["statutes", [2, absorbed], 3]
-    - ["to Jacob,", [5, unrendered], 6]
+    - ["to Iakob,", [5, unrendered], 6]
     - ["and", 7]
     - ["your", 10]
     - ["law", [8, absorbed], 9]
@@ -245,7 +245,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["to Benjamin", [2, unrendered], 3]
+    - ["to Beniamin", [2, unrendered], 3]
     - ["he/she/it said,", 4]
     - ["Loved", [5, love, "ἀγαπάω"]]
     - ["by", [6, by]]
@@ -270,7 +270,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["to Joseph", [2, unrendered], 3]
+    - ["to Ioseph", [2, unrendered], 3]
     - ["he/she/it said,", 4]
     - ["Upon", 5]
     - ["blessing", 6]
@@ -333,7 +333,7 @@
     - ["may they come", [14, come, "ἔρχομαι"]]
     - ["upon", 15]
     - ["head", 16]
-    - ["of Joseph,", 17]
+    - ["of Ioseph,", 17]
     - ["and", 18]
     - ["upon", 19]
     - ["summit,", [20, summit, "κορυφή"]]
@@ -369,16 +369,16 @@
     - ["these", 24]
     - ["[are]"]
     - ["thousands", 25]
-    - ["of Manasseh.", 26]
+    - ["of Manasse.", 26]
 
 - verse: 18
   status: draft
   literal:
     - ["And", 1]
-    - ["to Zebulun", [2, unrendered], 3]
+    - ["to Zaboulon", [2, unrendered], 3]
     - ["he/she/it said,", 4]
     - ["Be gladdened,", 5]
-    - ["Zebulun,", 6]
+    - ["Zaboulon,", 6]
     - ["in", 7]
     - ["your", 9]
     - ["outgoing,", [8, outgoing, "ἐξοδία"]]
@@ -467,15 +467,15 @@
     - ["and", 8]
     - ["he/she/it will leap out", [9, leap-out, "ἐκπηδάω"]]
     - ["out of", 10]
-    - ["Bashan.", [11, unrendered], [12, name, "Βασάν"]]
+    - ["Basan.", [11, unrendered], [12, name, "Βασάν"]]
 
 - verse: 23
   status: draft
   literal:
     - ["And", 1]
-    - ["to Naphtali", [2, unrendered], [3, name, "Νεφθαλεί"]]
+    - ["to Nephthalei", [2, unrendered], [3, name, "Νεφθαλεί"]]
     - ["he/she/it said,", 4]
-    - ["Naphtali", [5, name, "Νεφθαλεί"]]
+    - ["Nephthalei", [5, name, "Νεφθαλεί"]]
     - ["[is]"]
     - ["satiety", [6, satiety, "πλησμονή"]]
     - ["of acceptable", [7, acceptable, "δεκτός"]]
@@ -495,12 +495,12 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["to Asher", [2, unrendered], 3]
+    - ["to Aser", [2, unrendered], 3]
     - ["he/she/it said,", 4]
     - ["Blessed", 5]
     - ["from", 6]
     - ["children", 7]
-    - ["[is] Asher,", 8]
+    - ["[is] Aser,", 8]
     - ["and", 9]
     - ["will be", 10]
     - ["acceptable", 11]
@@ -575,7 +575,7 @@
     - ["alone", 5]
     - ["upon", 6]
     - ["land", [7, land]]
-    - ["of Jacob;", 8]
+    - ["of Iakob;", 8]
     - ["upon", 9]
     - ["grain", [10, grain, "σῖτος"]]
     - ["and", 11]

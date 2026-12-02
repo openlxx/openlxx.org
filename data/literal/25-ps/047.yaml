@@ -10,7 +10,7 @@
     - ["Psalm", [1, psalm, "ψαλμός"]]
     - ["of song", [2, song, "ᾠδή"]]
     - ["to the sons", 3, 4]
-    - ["of Korah,", 5]
+    - ["of Kore,", 5]
     - ["on second", 6]
     - ["of sabbath.", 7]
 
@@ -40,7 +40,7 @@
     - ["of all", 3]
     - ["the earth;", 4, 5]
     - ["mountains", 6]
-    - ["of Zion,", [7, name, "Σειών"]]
+    - ["of Seion,", [7, name, "Σειών"]]
     - ["the sides", 8, [9, side, "πλευρά"]]
     - ["of the north,", 10, 11]
     - ["the city", 12, 13]
@@ -99,7 +99,7 @@
     - ["spirit", 2]
     - ["you will crush", [4, crush, "συντρίβω"]]
     - ["ships", 5]
-    - ["of Tarshish.", [6, name, "Θαρσίς"]]
+    - ["of Tharsis.", [6, name, "Θαρσίς"]]
 
 - verse: 9
   status: draft
@@ -159,11 +159,11 @@
   literal:
     - ["Let", [1, gladden, "εὐφραίνω"]]
     - ["the mountain", 2, 3]
-    - ["of Zion", [4, name, "Σειών"]]
+    - ["of Seion", [4, name, "Σειών"]]
     - ["be gladdened,", {cont: 1}]
     - ["let", [5, be-overjoyed, "ἀγαλλιάω"]]
     - ["the daughters", 6, 7]
-    - ["of Judea", [8, unrendered], 9]
+    - ["of Ioudaia", [8, unrendered], 9]
     - ["be overjoyed", {cont: 5}]
     - ["on account of", 10]
     - ["your", 13]
@@ -174,7 +174,7 @@
   status: draft
   literal:
     - ["Encircle", [1, encircle, "κυκλόω"]]
-    - ["Zion", [2, name, "Σειών"]]
+    - ["Seion", [2, name, "Σειών"]]
     - ["and", 3]
     - ["throw around", [4, throw-around, "περιβάλλω"]]
     - ["her,", 5]
