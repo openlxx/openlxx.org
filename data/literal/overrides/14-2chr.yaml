@@ -15,7 +15,7 @@
   lemma: "αἰλάμ"
   tag: "N-OI"
   sense: ailam
-  why: "αἰλὰμ κατὰ πρόσωπον τοῦ οἴκου: the porch, a Hebrew word left untranslated, not the land Elam (as 3 Kingdoms 6:3; 7:6)."
+  why: "αἰλὰμ κατὰ πρόσωπον τοῦ οἴκου: a foreign word left untranslated, lowercase, a part of the building before the house with a length and height; not the land Αἰλάμ (as 3 Kingdoms 6:3; 7:6)."
 - word: "2chr.3.7#20"
   tag: "N-APN"
   why: "ἔγλυψεν χερουβεὶν ἐπὶ τῶν τοίχων: the carved cherubim are the object, not a genitive (as 3 Kingdoms 6:29)."
@@ -38,7 +38,7 @@
   lemma: "δαβείρ"
   tag: "N-OI"
   sense: dabir
-  why: "ἐν τῷ δαβείρ: the inner room, a Hebrew word left untranslated, not the town Debir (as 3 Kingdoms 6:5; 8:6)."
+  why: "ἐν τῷ δαβείρ: a foreign word left untranslated, lowercase with the article, a part of the house; not the town Δαβείρ (as 3 Kingdoms 6:5; 8:6)."
 - word: "2chr.4.4#1"
   english: "in which"
   why: "ᾗ ἐποίησαν αὐτούς: the casting (χωνεύσει, 4:3) in which they made them, a dative of means; \"to which\" made it a recipient."
@@ -351,7 +351,7 @@
 - word: "2chr.17.16#6"
   sense: zichri
   english: "Zarei"
-  why: "Μασαίας τοῦ Ζαρεί: his father, the Hebrew Zichri, not the clan of Zerah (\"of Zarhite\")."
+  why: "Μασαίας τοῦ Ζαρεί: his father, τοῦ with a man's name after a man's name as a patronymic; sense zichri, a man, not a clan."
 - word: "2chr.17.19#1"
   after: "[are]"
   why: "οὗτοι οἱ λειτουργοῦντες: verbless; \"These the [ones] ministering\" does not read."
@@ -714,7 +714,7 @@
   why: "τὰ τείχη: object of κατέσπασεν."
 - word: "2chr.26.6#16"
   sense: jabneh
-  why: "τὰ τείχη Ἀβεννήρ: a Philistine town (Hebrew Jabneh), not the man Abner."
+  why: "τὰ τείχη Ἀβεννήρ: a town of the ἀλλόφυλοι, its walls pulled down between those of Γέθ and Ἄζωτος, not the man Ἀβεννήρ, Σαούλ's commander (1 Kingdoms 14:50)."
 - word: "2chr.26.6#18"
   tag: "T-APN"
   why: "τὰ τείχη: object of κατέσπασεν."
@@ -986,7 +986,7 @@
 - word: "2chr.22.1#19"
   tag: "A-APM"
   sense: elder
-  why: "πάντας τοὺς πρεσβυτέρους: the elder [sons] (Heb. the older ones), not the comparative \"older\" with nothing to compare (as 4 Kingdoms 19:2)."
+  why: "πάντας τοὺς πρεσβυτέρους: the elder [sons], set against τὸν υἱὸν αὐτοῦ τὸν μικρόν made king; not the comparative \"older\" with nothing to compare (as 4 Kingdoms 19:2)."
 - word: "2chr.22.1#22"
   tag: "N-NSN"
   why: "ἀπέκτεινεν τὸ λῃστήριον: the robber band is the killer, the subject; read as accusative it became the one killed."
@@ -1491,7 +1491,7 @@
 - word: "2chr.33.6#10"
   tag: "N-OI"
   sense: ge
-  why: "γὲ βανὲ Ἑννόμ: the Hebrew ge \"valley\" in Greek letters, not the particle γέ \"even\"."
+  why: "γὲ βανὲ Ἑννόμ: a foreign word, lowercase, with βανέ before the name Ἑννόμ, the place where the children were passed through fire; not the particle γέ \"even\", which would have nothing to stress after ἐν."
 - word: "2chr.33.9#2"
   sense: lead-astray
   why: "ἐπλάνησεν Μανασσῆς τὸν Ἰούδαν: active and transitive, he led Judah astray; \"wandered Judah\" (as Deut 27:18)."
@@ -1818,7 +1818,7 @@
   why: "τὸ θυσιαστήριον ... ὃ ἐποίησεν Σαλωμὼν οὐκ ἐξεποίει: the altar, stated before the relative clause, is the subject; no pronoun."
 - word: "2chr.7.7#37"
   english: "manaa"
-  why: "τὰ μαναά: the indeclinable Hebrew word (the grain offering) kept transliterated as in 4 Kgdms 17:4; the plural article gave \"manaas\"."
+  why: "τὰ μαναά: the indeclinable foreign word kept as in 4 Kgdms 17:4, an offering named beside τὰ ὁλοκαυτώματα and τὰ στέατα; the plural article gave \"manaas\"."
 - word: "2chr.7.8#13"
   sense: all
   why: "πᾶς Ἰσραήλ: \"all Israel\"."
@@ -2273,7 +2273,7 @@
   why: "θεῷ Ἰσραήλ: the dative of the one offered to, not an apposition of τῷ ἁγίῳ."
 - word: "2chr.29.9#3"
   english: "have been smitten"
-  why: "πεπλήγασιν οἱ πατέρες ὑμῶν μαχαίρᾳ: the second perfect used intransitively, the fathers have been struck (the Hebrew has \"fell\") by the sword; \"have smitten\" made them the strikers. For the owner: the form is active."
+  why: "πεπλήγασιν οἱ πατέρες ὑμῶν μαχαίρᾳ: the second perfect used intransitively, the fathers have been struck by the sword, beside sons and daughters in captivity; \"have smitten\" made them the strikers. For the owner: the form is active."
 - word: "2chr.29.9#7"
   english: "by knife"
   why: "μαχαίρᾳ: the dative of means."

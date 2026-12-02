@@ -1900,7 +1900,7 @@
     - ["allotted", 12]
     - ["to them.", 13]
 - verse: "josh.14.10"
-  why: "ὃν τρόπον εἶπεν τοῦτο τεσσερακοστὸν καὶ πέμπτον ἔτος: τοῦτο goes with ἔτος, \"this fortieth and fifth year\", a verbless clause after εἶπεν (Hebrew \"as he said; these forty-five years\"); the rules made τοῦτο the subject of εἶπεν, \"this said\", a wrong actor (rule fault: a neuter demonstrative before a numeral phrase read as a subject)."
+  why: "ὃν τρόπον εἶπεν τοῦτο τεσσερακοστὸν καὶ πέμπτον ἔτος: τοῦτο goes with ἔτος, \"this fortieth and fifth year\", a verbless clause after εἶπεν; the rules made τοῦτο the subject of εἶπεν, \"this said\", a wrong actor (rule fault: a neuter demonstrative before a numeral phrase read as a subject)."
   literal:
     - ["And", 1]
     - ["now", 2]
@@ -2116,7 +2116,7 @@
     - ["to the fruit offerings", 19, [20, fruit-offering, "κάρπωμα"]]
     - ["and", 21]
     - ["to the sacrifices", 22, 23]
-    - ["of shelamim", [24, shelamim, "σαλαμείν"]]
+    - ["of salamein", [24, salamein, "σαλαμείν"]]
     - ["and", 25]
     - ["to the sacrifice", 26, 27]
     - ["of the salvation,", 28, [29, salvation, "σωτήριον"]]
@@ -2257,7 +2257,7 @@
 - word: "josh.19.26#15"
   lemma: "Σείων"
   sense: name
-  why: "τῷ Σειών on Asher's border, where the Hebrew has Shihor-libnath: not Zion; transliterated Seion, as Σείων (Joshua 13:19), whose lemma is used so the name check knows the English (as josh.19.28). For the owner: perhaps Shihor."
+  why: "τῷ Σειών on Aser's border, joined with τῷ Καρμήλῳ and Λαβανάθ in a list of border places (19:24-26): a place by the sea, not the city Σειών of Ierousalem; transliterated Seion, as Σείων (Joshua 13:19), whose lemma is used so the name check knows the English (as josh.19.28)."
 - word: "josh.19.29#24"
   english: "his/its"
   why: "ἡ διέξοδος αὐτοῦ: the outlet of the border; the open form, no person in the Greek."
@@ -2277,7 +2277,7 @@
   lemma: "Σαλαμείν"
   tag: "N-PRI"
   sense: name
-  why: "ἐν Σαλαμείν: a town (compare Judges 1:35), not σαλαμείν, the Hebrew shelamim of Joshua 22:29, which the form's first row gives."
+  why: "ἐν Ἐλὼμ καὶ ἐν Σαλαμείν: a town where the Amorraios stayed, capitalized by Swete (compare Judges 1:35, the same account), not the lowercase σαλαμείν of Joshua 22:29, a kind of sacrifice (ταῖς θυσίαις σαλαμείν), which the form's first row gives."
 - word: "josh.19.48#1"
   after: "[is]"
   why: "αὕτη ἡ κληρονομία ...: a verbless clause, as josh.13.14."

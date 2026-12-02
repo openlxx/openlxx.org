@@ -173,7 +173,7 @@
     - ["us", 16]
     - ["today", 18]
     - ["in sight of", 19]
-    - ["Philistines?", [20, name, "ἀλλόφυλος"]]
+    - ["Phylistieim?", [20, name, "ἀλλόφυλος"]]
     - ["Let us take", 21]
     - ["the ark", 22, 23]
     - ["of our", 26]
@@ -527,7 +527,7 @@
   why: "καὶ ἀκούουσιν οἱ υἱοὶ Ἰσραήλ: Ἰσραήλ is the genitive of υἱοί, \"the sons of Israel hear\"; the rules took the name as the genitive object of ἀκούω (\"the sons hear Israel\", a wrong object: rule fault)."
   literal:
     - ["And", 1]
-    - ["the Philistines", 3, [4, name, "ἀλλόφυλος"]]
+    - ["the Phylistieim", 3, [4, name, "ἀλλόφυλος"]]
     - ["heard", 2]
     - ["that", 5]
     - ["all", 7]
@@ -538,7 +538,7 @@
     - ["Massephath,", [12, name, "Μασσηφάθ"]]
     - ["and", 13]
     - ["satraps", [15, satrap, "σατράπης"]]
-    - ["of Philistines", [16, name, "ἀλλόφυλος"]]
+    - ["of Phylistieim", [16, name, "ἀλλόφυλος"]]
     - ["went up", 14]
     - ["upon", 17]
     - ["Israel;", 18]
@@ -550,7 +550,7 @@
     - ["feared", 25]
     - ["from", 26]
     - ["face", 27]
-    - ["of Philistines.", [28, name, "ἀλλόφυλος"]]
+    - ["of Phylistieim.", [28, name, "ἀλλόφυλος"]]
 - verse: "1kgdms.8.18"
   why: "καὶ οὐκ ἐπακούσεται Κύριος ὑμῶν: ὑμῶν is the genitive object of ἐπακούω, \"[the] Lord will not listen to you\"; the rules made it a possessive \"your [the] Lord\" and left the verb without its object (rule fault: a genitive pronoun after the subject of a genitive-object verb). Κύριος is God (kyrios-check). οὗ ἐξελέξασθε is the relative attracted to βασιλέως, \"whom\", not the adverb \"where\"; ὅτι gives the reason."
   literal:
@@ -919,7 +919,7 @@
   why: "τῆς γῆς Ἰακείμ: the land named, as γῆς Σελχά before it; the name's override sense hid it from the land rule."
 - word: "1kgdms.9.4#29"
   sense: jakim
-  why: "διὰ τῆς γῆς Ἰακείμ: a land Saul passed through (Hebrew: of the Benjamites), not the clan Jaakan of Deuteronomy 10:6."
+  why: "διὰ τῆς γῆς Ἰακείμ: a land passed through in the search for the asses, after τῆς γῆς Σελχά and τῆς γῆς Ἐασακέμ, not the sons of Ἰακείμ, a station of the wilderness march (Deuteronomy 10:6)."
 - word: "1kgdms.9.6#18"
   before: "[is]"
   why: "καὶ ὁ ἄνθρωπος ἔνδοξος: a verbless clause, \"and the human glorious\" does not read."
@@ -1367,7 +1367,7 @@
     - ["Am", 21]
     - ["I", 20]
     - ["not", 19]
-    - ["Philistine,", [22, name, "ἀλλόφυλος"]]
+    - ["Phylistieim,", [22, name, "ἀλλόφυλος"]]
     - ["and", 23]
     - ["you", 24]
     - ["Hebraioi", 25]
@@ -1428,7 +1428,7 @@
     - ["the lion,", 9, [10, lion, "λέων"]]
     - ["and", 11]
     - ["uncircumcised", [13, unrendered], [15, attributive], [16, uncircumcised, "ἀπερίτμητος"]]
-    - ["Philistine", [14, name, "ἀλλόφυλος"]]
+    - ["Phylistieim", [14, name, "ἀλλόφυλος"]]
     - ["will be", 12]
     - ["as", 17]
     - ["one", 18]
@@ -1536,7 +1536,7 @@
     - ["in", 16]
     - ["one hundred", 17]
     - ["foreskins", [18, foreskin, "ἀκροβυστία"]]
-    - ["of Philistines,", [19, name, "ἀλλόφυλος"]]
+    - ["of Phylistieim,", [19, name, "ἀλλόφυλος"]]
     - ["to avenge", 20]
     - ["enemies", 21]
     - ["of the king.", 22, 23]
@@ -1548,7 +1548,7 @@
     - ["in", {cont: 28}]
     - ["into", 29]
     - ["hands", 30]
-    - ["of the Philistines.", 31, [32, name, "ἀλλόφυλος"]]
+    - ["of the Phylistieim.", 31, [32, name, "ἀλλόφυλος"]]
 - word: "1kgdms.18.27#30"
   subject: "he/she/it"
   why: "καὶ δίδωσιν αὐτῷ τὴν Μελχόλ: Saul gives his daughter, not David of the clauses before (kai-joined-after-another-person)."
@@ -3023,7 +3023,7 @@
     - ["I am afflicted", [13, afflict, "θλίβω"]]
     - ["exceedingly,", 14]
     - ["and", 15]
-    - ["the Philistines", 16, [17, name, "ἀλλόφυλος"]]
+    - ["the Phylistieim", 16, [17, name, "ἀλλόφυλος"]]
     - ["battle", [18, battle, "πολεμέω"]]
     - ["in", 19]
     - ["me,", 20]
@@ -3392,7 +3392,7 @@
     - ["and", 37]
     - ["flee;", [38, flee, "φεύγω"]]
     - ["and", 39]
-    - ["the Philistines", 41, [42, name, "ἀλλόφυλος"]]
+    - ["the Phylistieim", 41, [42, name, "ἀλλόφυλος"]]
     - ["come", 40]
     - ["and", 43]
     - ["reside", 44]
@@ -3407,6 +3407,6 @@
     - ["of Galaaditis", [6, unrendered], [7, name, "Γαλααδῖτις"]]
     - ["hear", 2]
     - ["which", 8]
-    - ["the Philistines", 10, [11, name, "ἀλλόφυλος"]]
+    - ["the Phylistieim", 10, [11, name, "ἀλλόφυλος"]]
     - ["made", 9]
     - ["to Saoul.", [12, unrendered], 13]

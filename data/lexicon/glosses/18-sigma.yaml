@@ -278,7 +278,7 @@
   senses:
     - sense: sabaein
       gloss: ["sabaein"]
-      why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: εἰσελεύσεται εἰς τὴν γῆν τοῦ σαβαείν (Daniel 11:41 Theodotion), εἰς ὄρος σαβαεὶν ἅγιον (11:45), where the Hebrew has tsebi \"beauty, glory\" (the beautiful land). The Greek does not translate it, so the English transliterates it, like νεσσά. Kept apart from σαβείρ (11:16), Theodotion's other spelling for the same Hebrew word. For the owner."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase in Swete, indeclinable: εἰσελεύσεται εἰς τὴν γῆν τοῦ σαβαείν (Daniel 11:41 Theodotion), εἰς ὄρος σαβαεὶν ἅγιον (11:45), a land and a holy mountain, where the Old Greek has εἰς τὴν χώραν μου (11:41). The Greek does not translate it, so the English transliterates it, like νεσσά. Kept apart from σαβείρ (11:16), in the same phrase ἐν τῇ γῇ τοῦ σαβείρ, because the Greek spells it differently. For the owner."
 
 - lemma: "σάββατον"
   senses:
@@ -290,13 +290,13 @@
   senses:
     - sense: sabeir
       gloss: ["sabeir"]
-      why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: στήσεται ἐν τῇ γῇ τοῦ σαβείρ (Daniel 11:16 Theodotion), where the Hebrew has tsebi \"beauty, glory\" (the beautiful land). The Greek does not translate it, so the English transliterates it. Kept apart from σαβαείν (11:41, 45), another spelling of the same Hebrew word. For the owner."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase in Swete, indeclinable: στήσεται ἐν τῇ γῇ τοῦ σαβείρ (Daniel 11:16 Theodotion), where the Old Greek has only στήσεται ἐν τῇ χώρᾳ. The Greek does not translate it, so the English transliterates it. Kept apart from σαβαείν (11:41, 45), in the same phrase τὴν γῆν τοῦ σαβαείν, because the Greek spells it differently. For the owner."
 
 - lemma: "σαβέκ"
   senses:
     - sense: sabek
       gloss: ["sabek"]
-      why: "(LXX, supplied.) The Hebrew sebak, \"thicket\", which the Greek transliterates instead of translating (Genesis 22:13 ἐν φυτῷ σαβέκ). Rendered by its sound, as the Greek has it."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word the Greek keeps untranslated, indeclinable, naming the plant the ram was caught in by its horns (Genesis 22:13 κατεχόμενος ἐν φυτῷ σαβὲκ τῶν κεράτων). Rendered by its sound, as the Greek has it."
 
 - lemma: "σάγμα"
   senses:
@@ -367,7 +367,7 @@
   senses:
     - sense: sakacharthai
       gloss: ["sakacharthai"]
-      why: "(LXX, supplied.) A Hebrew phrase about the capital's network kept untranslated and lowercase: τριῶν πηχῶν σακαχαρθαὶ ἐπὶ τοῦ χωθάρ (4 Kingdoms 25:17). Transliterated by its sound."
+      why: "(LXX, supplied.) Not a Greek word: foreign letters kept untranslated and lowercase, something set round the bronze χωθάρ on the pillar: τριῶν πηχῶν σακαχαρθαὶ ἐπὶ τοῦ χωθὰρ κύκλῳ (4 Kingdoms 25:17). Transliterated by its sound."
 
 - lemma: "σάκκος"
   senses:
@@ -563,9 +563,9 @@
 
 - lemma: "σαλαμείν"
   senses:
-    - sense: shelamim
-      gloss: ["shelamim"]
-      why: "(LXX, supplied.) Not a Greek word but the Hebrew shelamim, the peace offerings, written in Greek letters and left undeclined: ταῖς θυσίαις σαλαμεὶν καὶ τῇ θυσίᾳ τοῦ σωτηρίου (Joshua 22:29), beside the Greek rendering θυσία σωτηρίου \"sacrifice of salvation\". Kept as a loanword, \"shelamim\", in its usual English transliteration, as the Greek keeps it untranslated. For the owner."
+    - sense: salamein
+      gloss: ["salamein"]
+      why: "(LXX, supplied.) Not a Greek word: a foreign word written in Greek letters and left undeclined after a dative: ταῖς θυσίαις σαλαμεὶν καὶ τῇ θυσίᾳ τοῦ σωτηρίου (Joshua 22:29), a kind of sacrifice named beside the Greek θυσία σωτηρίου \"sacrifice of salvation\". The Greek keeps it untranslated, so the English does, transliterated by the #182 scheme, lowercase as Swete prints it: salamein. Kept apart from the town Σαλαμείν (Joshua 19:47a) by its lowercase. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\")."
 
 - lemma: "Σαλαμείν"
   senses:
@@ -595,7 +595,7 @@
   senses:
     - sense: salemoth
       gloss: ["salemoth"]
-      why: "(LXX, supplied.) A Hebrew word (shadmoth, fields) kept untranslated and lowercase: ἐν σαλημὼθ Κεδρών (4 Kingdoms 23:4). Transliterated by its sound."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept untranslated and lowercase, a place outside Jerusalem by the Kedron where the king burned the vessels of Baal: κατέκαυσεν αὐτὰ ἔξω Ἰερουσαλὴμ ἐν σαλημὼθ Κεδρών (4 Kingdoms 23:4). Transliterated by its sound."
 
 - lemma: "Σαλθεί"
   senses:
@@ -1464,7 +1464,7 @@
     - sense: satan
       person: true
       gloss: ["satan"]
-      why: "(LXX, supplied.) The Hebrew word for an adversary, transliterated and indeclinable: Καὶ ἤγειρεν Κύριος σατὰν τῷ Σαλωμὼν τὸν Ἁδέρ (3 Kingdoms 11:14; 11:25a ἦσαν σατὰν τῷ Ἰσραήλ). The Greek keeps the Hebrew word instead of translating it (ὑπεναντίος \"adversary\"), so the English keeps it too, lower case, as a common noun. The New Testament's σατανᾶς is its own lemma. For the owner: \"satan\" or a translation."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, indeclinable, lowercase in Swete: Καὶ ἤγειρεν Κύριος σατὰν τῷ Σαλωμὼν τὸν Ἁδέρ (3 Kingdoms 11:14; 11:25a ἦσαν σατὰν τῷ Ἰσραήλ), a man the Lord raised up against Solomon, an enemy to Israel. The Greek does not translate it (it has ὑπεναντίος \"adversary\" elsewhere), so the English keeps it too, lower case, as a common noun. The New Testament's σατανᾶς is its own lemma. For the owner: \"satan\" or a translation."
 
 - lemma: "Σατεί"
   senses:
@@ -1475,9 +1475,10 @@
 
 - lemma: "σάτον"
   senses:
-    - sense: seah
-      gloss: ["seah", "seahs"]
-      why: "A dry measure, the Hebrew seah (Aramaic sata), about a third of an ephah: εἴκοσι σάτα ... δέκα σάτα (Haggai 2:16); Matthew 13:33 and Luke 13:21 ἀλεύρου σάτα τρία. \"Seah\" names the measure and keeps it apart from μέτρον \"measure\". For the owner: the English New Testament tradition says \"measures\". (LXX form supplied.)"
+    - sense: saton
+      plural: "sata"
+      gloss: ["saton", "sata"]
+      why: "A dry measure, declined as a Greek neuter noun: εἴκοσι σάτα ... δέκα σάτα (Haggai 2:16); Matthew 13:33 and Luke 13:21 ἀλεύρου σάτα τρία. The Greek uses its own declined word, so the English keeps that word, transliterated by the #182 scheme: saton, plural sata, the Greek plural. Kept apart from μέτρον \"measure\". Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"). (LXX form supplied.)"
 
 - lemma: "σατραπεία"
   senses:
@@ -1703,7 +1704,7 @@
     - sense: saphphoth
       plural: "saphphoth"
       gloss: ["saphphoth"]
-      why: "(LXX, supplied.) A Hebrew word the Greek keeps in its own letters, lower case in Swete: πρόβατα καὶ σαφφὼθ βοῶν (2 Kingdoms 17:29), among the provisions brought to David; the Hebrew word is usually taken as cheese of the herd. The Greek does not translate it, so the English keeps it transliterated, saphphoth (as ἀραφώθ, βαρακηνείμ). Indeclinable."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word the Greek keeps in its own letters, lower case in Swete: πρόβατα καὶ σαφφὼθ βοῶν (2 Kingdoms 17:29), a food \"of cattle\" among the provisions brought to David with honey, butter and sheep. The Greek does not translate it, so the English keeps it transliterated, saphphoth (as ἀραφώθ, βαρακηνείμ). Indeclinable."
 
 - lemma: "Σαφών"
   senses:
@@ -1728,7 +1729,7 @@
   senses:
     - sense: sachoch
       gloss: ["sachoch"]
-      why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: ἀνὴρ σαχὼχ ἀπὸ υἱῶν Μοολεί (2 Esdras 8:18, Ezra 8:18), where the Hebrew has \"a man of insight\" (sekel). The Greek does not translate it, so the English transliterates it, as χαββά."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase in Swete, indeclinable: ἀνὴρ σαχὼχ ἀπὸ υἱῶν Μοολεί (2 Esdras 8:18, Ezra 8:18), describing the man sent to Ezra from the sons of Mooli. The Greek does not translate it, so the English transliterates it, as χαββά."
 
 - lemma: "Σαών"
   senses:
@@ -1943,7 +1944,7 @@
   senses:
     - sense: siren
       gloss: ["siren", "sirens"]
-      why: "(LXX, supplied.) A siren, the Greek word chosen for a wilderness creature of mournful cry: ἀδελφὸς γέγονα σειρήνων (Job 30:29), beside στρουθῶν \"ostriches\"; the Hebrew has jackals. The Greek names a different creature, so the English follows the Greek: siren."
+      why: "(LXX, supplied.) A siren, the Greek word chosen for a wilderness creature of mournful cry: ἀδελφὸς γέγονα σειρήνων (Job 30:29), beside στρουθῶν \"ostriches\", Job mourning among desert creatures. The Greek names the siren, so the English follows the Greek: siren."
 
 - lemma: "Σεισαρά"
   senses:
@@ -2396,10 +2397,14 @@
 
 - lemma: "σεραφείμ"
   senses:
-    - sense: seraph
-      plural: "seraphim"
-      gloss: ["seraph", "seraphim"]
-      why: "(LXX, supplied.) The Hebrew plural seraphim kept in Greek letters, indeclinable: καὶ σεραφεὶμ εἱστήκεισαν κύκλῳ αὐτοῦ (Isaiah 6:2); ἓν τῶν σεραφείν (6:6), Swete's genitive spelling. The traditional English keeps the Hebrew word, \"seraphim\" for the plural, as Χερούβ \"cherub\"/\"cherubim\"."
+    - sense: serapheim
+      plural: "serapheim"
+      gloss: ["serapheim"]
+      why: "(LXX, supplied.) Not a Greek word: a foreign plural kept in Greek letters, not declined: καὶ σεραφεὶμ εἱστήκεισαν κύκλῳ αὐτοῦ (Isaiah 6:2), with a plural verb, each with six wings. The Greek does not translate it, so the English keeps it, transliterated by the #182 scheme, lowercase as Swete prints it: serapheim, the same in the plural, as χερουβείμ is cheroubeim. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\")."
+    - sense: seraphein
+      plural: "seraphein"
+      gloss: ["seraphein"]
+      why: "(LXX, supplied.) Swete's σεραφείν, ending in ν: ἓν τῶν σεραφείν (Isaiah 6:6), \"one of the seraphein\". A different ending from σεραφείμ in 6:2, as χερουβείν beside χερουβείμ, so the English follows the printed letters, transliterated by the #182 scheme: seraphein. Chosen by form row. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\")."
 
 - lemma: "Σέρεδ"
   senses:
@@ -2436,7 +2441,7 @@
   senses:
     - sense: serseroth
       gloss: ["serseroth"]
-      why: "(LXX, supplied.) A Hebrew word (sharsheroth, chains) kept untranslated and lowercase: καὶ ἐποίησεν σερσερὼθ ἐν τῷ δαβείρ (2 Chronicles 3:16). Transliterated by its sound, as γαβαχά and χωθάρ. Indeclinable."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept untranslated and lowercase, something made in the δαβείρ and put on the heads of the pillars: καὶ ἐποίησεν σερσερὼθ ἐν τῷ δαβεὶρ καὶ ἔδωκεν ἐπὶ τῶν κεφαλῶν τῶν στύλων (2 Chronicles 3:16). Transliterated by its sound, as γαβαχά and χωθάρ. Indeclinable."
 
 - lemma: "Σεσαθάν"
   senses:
@@ -2775,7 +2780,7 @@
       why: "The jaw, the cheek (Matthew 5:39; Luke 6:29 \"cheek\" is the same word): σιαγόνα ὄνου, the jawbone of a donkey with which Samson struck a thousand (Judges 15:15-17). \"Jawbone\" keeps it apart from σιαγόνιον \"jaw\", the priests' due. (LXX form supplied.)"
     - sense: place
       gloss: ["Jawbone"]
-      why: "The place named for the jawbone, the Hebrew Lehi (\"jaw\"), which the Greek translates: ἕως Σιαγόνος, ἐν τῇ Σιαγόνι (Judges 15:14, 19), where Swete prints a capital. Rule 8: the Greek gives a translated name, so the English follows it, Jawbone; Λεύει (15:9) is the same place transliterated, Lehi."
+      why: "The place named for the jawbone (σιαγών \"jaw\"): ἕως Σιαγόνος, ἐν τῇ Σιαγόνι (Judges 15:14, 19), where Samson found σιαγόνα ὄνου (15:15) and Swete prints a capital. Rule 8: the Greek gives a translated name, so the English follows it, Jawbone; Λεύει (15:9) is the same place transliterated, Lehi."
     - sense: cheek
       gloss: ["cheek", "cheeks"]
       why: "The cheek, the side of the face over the jaw: ὡραιώθησαν σιαγόνες σου ὡς τρυγόνες (Song 1:10; 4:3; 5:13), the beloved's beauty, where \"jawbones\" misleads; Matthew 5:39 and Luke 6:29 ῥαπίζει ... εἰς τὴν δεξιὰν σιαγόνα, \"cheek\". Chosen by the form row."
@@ -2868,9 +2873,10 @@
 
 - lemma: "σίκλος"
   senses:
-    - sense: shekel
-      gloss: ["shekel", "shekels"]
-      why: "(LXX, supplied.) The shekel, a weight (Exodus 30:23-24 πεντακοσίους σίκλους, the spices of the anointing oil; 38:24-26; Numbers passim). The Hebrew word kept in Greek; traditional English \"shekel\". Kept apart from δίδραχμον \"didrachm\", the coin the Greek uses for it at Genesis 23 and Exodus 30:13."
+    - sense: siklos
+      plural: "sikloi"
+      gloss: ["siklos", "sikloi"]
+      why: "(LXX, supplied.) A weight, declined as a Greek noun (Exodus 30:23-24 πεντακοσίους σίκλους, the spices of the anointing oil; 38:24-26; Numbers passim). The Greek declines it as its own word, so the English keeps the whole Greek word, transliterated by the #182 scheme: siklos, plural sikloi, the Greek plural. Kept apart from δίδραχμον \"didrachm\", the coin the Greek names at Genesis 23 and Exodus 30:13. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\")."
 
 - lemma: "σικυήρατον"
   senses:
@@ -2984,7 +2990,7 @@
   senses:
     - sense: hush
       gloss: ["hush", "hushes"]
-      why: "(LXX, supplied.) A keeping silent (σιωπάω): ἐκτὸς τῆς σιωπήσεώς σου (Song 4:1, 3; 6:7), where the Hebrew speaks of the veil. \"Hush\" because \"silence\" is κατασιωπάω's verb. For the owner."
+      why: "(LXX, supplied.) A keeping silent (σιωπάω): ἐκτὸς τῆς σιωπήσεώς σου (Song 4:1, 3; 6:7), ὀφθαλμοί σου περιστεραὶ \"your eyes [are] doves\" besides your hush. \"Hush\" because \"silence\" is κατασιωπάω's verb. For the owner."
 
 - lemma: "σκάλλω"
   senses:
@@ -3105,7 +3111,7 @@
       why: "Tent, tabernacle; \"tent\" in the literal layer (Hebrews 11:9). Whether the tabernacle of Exodus keeps \"tent\" is a decision for the owner."
     - sense: name
       gloss: ["Tents"]
-      why: "(LXX, supplied.) The place name the Greek gives at Genesis 33:17, εἰς Σκηνάς ... Σκηναί, \"Tents\", where the Hebrew has Succoth; we translate the Greek name (rule 8, as Σύγχυσις \"Confusion\"), capitalized as a name."
+      why: "(LXX, supplied.) The place name the Greek gives at Genesis 33:17, εἰς Σκηνάς ... Σκηναί, \"Tents\", named for the tents Jacob made there for his cattle (τοῖς κτήνεσιν αὐτοῦ ἐποίησεν σκηνάς); we translate the Greek name (rule 8, as Σύγχυσις \"Confusion\"), capitalized as a name."
 
 - lemma: "σκηνοπηγία"
   senses:
@@ -3117,7 +3123,7 @@
   senses:
     - sense: scepter
       gloss: ["scepter", "scepters"]
-      why: "(LXX, supplied.) A staff, scepter; in Kingdoms it renders the Hebrew word that means both rod and tribe, so a tribe of Israel: τοῦ μικροῦ σκήπτρου φυλῆς Ἰσραήλ (1 Kingdoms 9:21), κατὰ τὰ σκῆπτρα ὑμῶν, κατακληροῦται σκῆπτρον Βενιαμείν (10:19-20); Hebrews 1:8 quoting Psalm 44:7. \"Scepter\" keeps the Greek word and keeps it apart from φυλή \"tribe\" and ῥάβδος \"rod\"."
+      why: "(LXX, supplied.) A staff, scepter; in Kingdoms the staff stands for a tribe of Israel: τοῦ μικροῦ σκήπτρου φυλῆς Ἰσραήλ (1 Kingdoms 9:21), κατὰ τὰ σκῆπτρα ὑμῶν, κατακληροῦται σκῆπτρον Βενιαμείν (10:19-20); Hebrews 1:8 quoting Psalm 44:7. \"Scepter\" keeps the Greek word and keeps it apart from φυλή \"tribe\" and ῥάβδος \"rod\"."
 
 - lemma: "σκιά"
   senses:
@@ -3413,7 +3419,7 @@
   senses:
     - sense: emerald
       gloss: ["emerald", "emeralds"]
-      why: "Emerald (Revelation 21:19): the two shoulder stones, λίθους σμαράγδου \"stones of emerald\" (Exodus 28:9, where the Hebrew has onyx), and the third stone of the oracle's first row (28:17). The literal layer gives the stone the Greek names. The stones of the oracle keep the names the Greek gives them, in their English forms."
+      why: "Emerald (Revelation 21:19): the two shoulder stones, λίθους σμαράγδου \"stones of emerald\" (Exodus 28:9), and the third stone of the oracle's first row (28:17). The literal layer gives the stone the Greek names. The stones of the oracle keep the names the Greek gives them, in their English forms."
 
 - lemma: "σμῆγμα"
   senses:
@@ -3432,7 +3438,7 @@
   senses:
     - sense: yew
       gloss: ["yew", "yews"]
-      why: "(LXX, supplied.) A tree or shrub, the yew (also used of bindweed and holm oak): κατέφαγεν μάχαιρα τὴν σμίλακά σου (Jeremiah 46:14), where the Hebrew has \"those around you\". Unsure which plant the Greek means; \"yew\" as its usual tree sense. For the owner."
+      why: "(LXX, supplied.) A tree or shrub, the yew (also used of bindweed and holm oak): κατέφαγεν μάχαιρα τὴν σμίλακά σου (Jeremiah 46:14), the sword devouring Egypt's yew, its growth. Unsure which plant the Greek means; \"yew\" as its usual tree sense. For the owner."
 
 - lemma: "σμιρίτης"
   senses:
@@ -3591,7 +3597,7 @@
   senses:
     - sense: soom
       gloss: ["soom"]
-      why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: λίθους σόομ καὶ πληρώσεως (1 Chronicles 29:2), the Hebrew shoham, a precious stone (onyx). The Greek does not translate it, so the English transliterates it, as γάρεμ \"garem\". For the owner."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase in Swete, indeclinable: λίθους σόομ καὶ πληρώσεως (1 Chronicles 29:2), a kind of stone David prepared for the house, listed with λίθους πολυτελεῖς and πάντα λίθον τίμιον. The Greek does not translate it, so the English transliterates it, as γάρεμ \"garem\". For the owner."
 
 - lemma: "Σόρ"
   senses:
@@ -3997,7 +4003,7 @@
   senses:
     - sense: sow
       gloss: ["sow", "sows", "sowed", "sown", "sowing"]
-      why: "(Supplied in Genesis 1:11-12, 29.) To sow (Matthew 13:3). Genesis has σπεῖρον σπέρμα, \"sowing seed\", where translations from the Hebrew have \"yielding seed\"; the Greek repeats the root, and so does the literal layer."
+      why: "(Supplied in Genesis 1:11-12, 29.) To sow (Matthew 13:3). Genesis has σπεῖρον σπέρμα, \"sowing seed\", the plant that bears and scatters its own seed; the Greek repeats the root, and so does the literal layer."
 
 - lemma: "σπένδω"
   senses:
@@ -4123,7 +4129,7 @@
       why: "(LXX sense.) In Job the verb is to be hurried in alarm, dismayed: σὺ δὲ ἐσπούδασας (Job 4:5), ἐσπούδακα (21:6, 23:15), the Job uses without an object; with an object (22:10, 23:16) it is agitate. Not be-diligent, the sense of Ecclesiastes and the New Testament (2 Timothy 2:15)."
     - sense: agitate
       gloss: ["agitate", "agitated", "agitates", "agitating"]
-      why: "(LXX sense.) In Job, to hurry, flurry, put in a fright, with an object: ἐσπούδασέν σε πόλεμος ἐξαίσιος (Job 22:10); ὁ δὲ παντοκράτωρ ἐσπούδασέν με (23:16). Without an object (4:5; 21:6; 23:15) it is be-dismayed, where the Hebrew has \"be dismayed\". \"Agitate\" because σπεύδω has \"hasten\", ταχύνω \"hurry\", ὁρμάω \"rush\" and κατασπουδάζω \"dismay\"."
+      why: "(LXX sense.) In Job, to hurry, flurry, put in a fright, with an object: ἐσπούδασέν σε πόλεμος ἐξαίσιος (Job 22:10); ὁ δὲ παντοκράτωρ ἐσπούδασέν με (23:16). Without an object (4:5; 21:6; 23:15) it is be-dismayed, the passive of the same fright. \"Agitate\" because σπεύδω has \"hasten\", ταχύνω \"hurry\", ὁρμάω \"rush\" and κατασπουδάζω \"dismay\"."
 
 - lemma: "σπουδαῖος"
   senses:
@@ -4220,7 +4226,7 @@
   senses:
     - sense: crucify
       gloss: ["crucify", "crucified", "crucifies", "crucifying"]
-      why: "To put up on a stake (σταυρός), crucify: Σταυρωθήτω ἐπ’ αὐτοῦ, let him be crucified upon it, the king of Haman and the gallows-tree (Esther 7:9); Haman πρὸς ταῖς Σούσων πύλαις ἐσταυρῶσθαι (E:18); in the NT of the crucifixion of Jesus (Matthew 20:19; 27:22; John 19:6). One English word for both testaments, as the concordance asks; the Hebrew story has him hanged (κρεμάννυμι, Esther 7:10). For the owner: Esther's ξύλον is a stake fifty cubits high; \"impale\" would be closer here but would split the lemma from the NT."
+      why: "To put up on a stake (σταυρός), crucify: Σταυρωθήτω ἐπ’ αὐτοῦ, let him be crucified upon it, the king of Haman and the gallows-tree (Esther 7:9); Haman πρὸς ταῖς Σούσων πύλαις ἐσταυρῶσθαι (E:18); in the NT of the crucifixion of Jesus (Matthew 20:19; 27:22; John 19:6). One English word for both testaments, as the concordance asks; the next verse tells it with another verb, ἐκρεμάσθη Ἁμὰν ἐπὶ τοῦ ξύλου (κρεμάννυμι \"hang\", Esther 7:10). For the owner: Esther's ξύλον is a stake fifty cubits high; \"impale\" would be closer here but would split the lemma from the NT."
 
 - lemma: "σταφίς"
   senses:
@@ -4305,7 +4311,7 @@
   senses:
     - sense: groaning
       gloss: ["groaning", "groanings"]
-      why: "A groan, groaning (Genesis 3:16; Acts 7:34; Romans 8:26). Genesis 3:16 has \"your groaning\" where translations from the Hebrew have \"your conception\" or \"childbearing\"."
+      why: "A groan, groaning (Genesis 3:16; Acts 7:34; Romans 8:26). Genesis 3:16 has \"your groaning\", πληθύνων πληθυνῶ τὰς λύπας σου καὶ τὸν στεναγμόν σου, beside the woman's pains."
 
 - lemma: "στενάζω"
   senses:
@@ -4429,7 +4435,7 @@
   senses:
     - sense: pillar-inscription
       gloss: ["pillar inscription", "pillar inscriptions"]
-      why: "(LXX, supplied.) Writing cut on a pillar, a monument inscription (στήλη \"pillar\" + γράφω \"write\"), a title word: Στηλογραφία τῷ Δαυείδ (Psalm 15:1); εἰς στηλογραφίαν (55:1; 56:1; 57:1; 58:1; 59:1), where the Hebrew has miktam. The Greek takes the psalm as one to be engraved; the English follows the Greek."
+      why: "(LXX, supplied.) Writing cut on a pillar, a monument inscription (στήλη \"pillar\" + γράφω \"write\"), a title word: Στηλογραφία τῷ Δαυείδ (Psalm 15:1); εἰς στηλογραφίαν (55:1; 56:1; 57:1; 58:1; 59:1). The Greek takes the psalm as one to be engraved; the English follows the Greek."
 
 - lemma: "στηλόω"
   senses:
@@ -4891,7 +4897,7 @@
     - sense: sit-together
       dative: "with"
       gloss: ["sit together", "sat together", "sits together", "sitting together"]
-      why: "To sit down together (with someone): Genesis 15:11 συνεκάθισεν αὐτοῖς Ἀβράμ, \"Abram sat together with them\", where the Hebrew has \"drove them away\"; we translate the Greek. Luke 22:55."
+      why: "To sit down together (with someone): Genesis 15:11 συνεκάθισεν αὐτοῖς Ἀβράμ, \"Abram sat together with them\", with the birds that came down on the divided carcasses; we translate the Greek. Luke 22:55."
 
 - lemma: "συγκαθυφαίνω"
   senses:
@@ -5146,7 +5152,7 @@
       why: "Confusion, a pouring together (Acts 19:29). The noun of συγχέω \"confuse\"."
     - sense: name
       gloss: ["Confusion"]
-      why: "(LXX, supplied.) The name the Greek gives the city of Genesis 11:9, Σύγχυσις, \"Confusion\", where the Hebrew has Babel; we translate the Greek name (rule 8), capitalized as a name."
+      why: "(LXX, supplied.) The name the Greek gives the city of Genesis 11:9, Σύγχυσις, \"Confusion\", because there the Lord confused (συνέχεεν) the languages of all the earth; we translate the Greek name (rule 8), capitalized as a name."
 
 - lemma: "συζεύγνυμι"
   senses:
@@ -5159,7 +5165,7 @@
   senses:
     - sense: discuss
       gloss: ["discuss", "discussed", "discusses", "discussing"]
-      why: "To seek together, discuss, question (σύν + ζητέω \"seek\"): Mark 9:10 συζητοῦντες; Luke 24:15. The king to Nehemiah, Περὶ τίνος τοῦτο συνζητεῖς; (2 Esdras 12:4, Nehemiah 2:4, Swete's spelling συνζ-, where the Hebrew has \"what do you request?\"). Kept apart from ζητέω \"seek\"."
+      why: "To seek together, discuss, question (σύν + ζητέω \"seek\"): Mark 9:10 συζητοῦντες; Luke 24:15. The king to Nehemiah, Περὶ τίνος τοῦτο συνζητεῖς; (2 Esdras 12:4, Nehemiah 2:4, Swete's spelling συνζ-), asking what he is seeking after. Kept apart from ζητέω \"seek\"."
 
 - lemma: "συζώννυμι"
   senses:
@@ -5359,7 +5365,7 @@
   senses:
     - sense: symbol
       gloss: ["symbol", "symbols"]
-      why: "(LXX, supplied.) A token, sign, omen (συμβάλλω \"put together\"): ἐν συμβόλοις ἐπηρώτων (Hosea 4:12), where the Hebrew has \"of their wood\". \"Symbol\" because σύσσημον has \"token\" and οἰώνισμα \"omen\"."
+      why: "(LXX, supplied.) A token, sign, omen (συμβάλλω \"put together\"): ἐν συμβόλοις ἐπηρώτων (Hosea 4:12), the people consulting by signs, beside ῥάβδοις in the same verse. \"Symbol\" because σύσσημον has \"token\" and οἰώνισμα \"omen\"."
 
 - lemma: "συμβόσκω"
   senses:
@@ -5474,7 +5480,7 @@
   senses:
     - sense: intermixture
       gloss: ["intermixture", "intermixtures"]
-      why: "(LXX, supplied.) A mixing together (συμμίγνυμι \"mingle\"): Joash took τοὺς υἱοὺς τῶν συμμίξεων (4 Kingdoms 14:14), \"the sons of the intermixtures\", the Hebrew's hostages (people given in pledge). The literal layer keeps the Greek word's sense; \"intermixture\" avoids \"mingle\", the verb's gloss."
+      why: "(LXX, supplied.) A mixing together (συμμίγνυμι \"mingle\"): Joash took τοὺς υἱοὺς τῶν συμμίξεων (4 Kingdoms 14:14), \"the sons of the intermixtures\", carried off to Samaria with the gold, the silver and the vessels. The literal layer keeps the Greek word's sense; \"intermixture\" avoids \"mingle\", the verb's gloss."
 
 - lemma: "συμμολύνω"
   senses:
@@ -5743,7 +5749,7 @@
   senses:
     - sense: symphony
       gloss: ["symphony", "symphonies"]
-      why: "A sounding together; in Daniel 3:5, 15 one of the king's instruments, ψαλτηρίου συμφωνίας (Theodotion 3:15), whose Aramaic name is this Greek word taken over; Luke 15:25 ἤκουσεν συμφωνίας καὶ χορῶν, music heard from the house. \"Symphony\", the Greek word in English, serves both the instrument's name and music sounding together. Kept apart from συμφωνέω \"agree\". (LXX form supplied.)"
+      why: "A sounding together (σύν + φωνή); in Daniel 3:5, 15 one of the king's instruments, listed with σάλπιγξ, σῦριγξ, κιθάρα, σαμβύκη and ψαλτήριον (ψαλτηρίου καὶ συμφωνίας, Theodotion 3:15); Luke 15:25 ἤκουσεν συμφωνίας καὶ χορῶν, music heard from the house. \"Symphony\", the Greek word in English, serves both the instrument's name and music sounding together. Kept apart from συμφωνέω \"agree\". (LXX form supplied.)"
 
 - lemma: "συμφώνως"
   senses:
@@ -6056,7 +6062,7 @@
   senses:
     - sense: concourse
       gloss: ["concourse", "concourses"]
-      why: "(LXX, supplied.) A coming together (συνέρχομαι \"come together\"), and so the place people gather to: ἦλθον εἰς συνέλευσιν Βαιθηρβερίθ (Judges 9:46, where the Hebrew has the stronghold of the house of El-berith; 9:49). \"Concourse\" keeps both the gathering and the place, and keeps it apart from συναγωγή \"gathering\" and συνάντησις \"meeting\"."
+      why: "(LXX, supplied.) A coming together (συνέρχομαι \"come together\"), and so the place people gather to: ἦλθον εἰς συνέλευσιν Βαιθηρβερίθ (Judges 9:46, the men of the tower of Shechem going in there; 9:49, where it is set on fire over them). \"Concourse\" keeps both the gathering and the place, and keeps it apart from συναγωγή \"gathering\" and συνάντησις \"meeting\"."
 
 - lemma: "συνέλκω"
   senses:
@@ -6255,7 +6261,7 @@
   senses:
     - sense: enrollment
       gloss: ["enrollment", "enrollments"]
-      why: "(LXX, supplied.) A grouping into companies (σύν + λόχος \"band\"), and so a muster roll, an enrollment: Καὶ πᾶς Ἰσραὴλ ὁ συνλοχισμὸς αὐτῶν (1 Chronicles 9:1), where the Hebrew has \"were enrolled by genealogies\". Swete prints the unassimilated συν-."
+      why: "(LXX, supplied.) A grouping into companies (σύν + λόχος \"band\"), and so a muster roll, an enrollment: Καὶ πᾶς Ἰσραὴλ ὁ συνλοχισμὸς αὐτῶν, καὶ οὗτοι καταγεγραμμένοι ἐν βιβλίῳ (1 Chronicles 9:1), the roll that the next words say was written in a book. Swete prints the unassimilated συν-."
 
 - lemma: "συννεφέω"
   senses:
@@ -6311,7 +6317,7 @@
   senses:
     - sense: caravan
       gloss: ["caravan", "caravans"]
-      why: "A company traveling together, a caravan (Luke 2:44 ἐν τῇ συνοδίᾳ): συνῆξα ... τὸν λαὸν εἰς συνοδίας καὶ εὗρον βιβλίον τῆς συνοδίας (2 Esdras 17:5, 64), the returning companies, where the Hebrew speaks of enrolling by genealogy. (LXX form supplied.)"
+      why: "A company traveling together, a caravan (Luke 2:44 ἐν τῇ συνοδίᾳ): συνῆξα ... τὸν λαὸν εἰς συνοδίας καὶ εὗρον βιβλίον τῆς συνοδίας (2 Esdras 17:5, 64), the returning companies and the book that lists them. (LXX form supplied.)"
 
 - lemma: "σύνοδος"
   senses:
@@ -6563,7 +6569,7 @@
   senses:
     - sense: in-syriac
       gloss: ["in Syriac", "Syriac"]
-      why: "(LXX, supplied.) In the Syrian language, the adverb of Σύρος: Λάλησον δὴ πρὸς τοὺς παῖδάς σου Συριστί (4 Kingdoms 18:26), the Hebrew's Aramaic. \"In Syriac\" keeps it apart from Σύρος \"Syrian\"."
+      why: "(LXX, supplied.) In the Syrian language, the adverb of Σύρος: Λάλησον δὴ πρὸς τοὺς παῖδάς σου Συριστί (4 Kingdoms 18:26), set against Ἰουδαιστί in the same verse, the speech of the people on the wall. \"In Syriac\" keeps it apart from Σύρος \"Syrian\"."
 
 - lemma: "Σύρος"
   senses:
@@ -6753,7 +6759,7 @@
       why: "(LXX, supplied.) A strap, thong, of a sandal (Genesis 14:23, from a thread to a sandal's thong)."
     - sense: knob
       gloss: ["knob", "knobs"]
-      why: "(LXX, supplied.) A ball-shaped thing (σφαῖρα \"ball\"), a round knob: the knobs on the lampstand's stalk and small reeds (Exodus 25:31-36; 37:17-22), where the Hebrew has knops or bulbs. Chosen in the form rows of those chapters. Tabernacle term."
+      why: "(LXX, supplied.) A ball-shaped thing (σφαῖρα \"ball\"), a round knob: the knobs on the lampstand's stalk and small reeds (Exodus 25:31-36; 37:17-22), set with the κρατῆρες and the κρίνα. Chosen in the form rows of those chapters. Tabernacle term."
 
 - lemma: "σφακελίζω"
   senses:
@@ -6949,7 +6955,7 @@
       why: "(LXX, supplied.) A rush, then a rope of rushes and a measuring line, the portion it marks out (feminine here): τὴν τρίβον μου καὶ τὴν σχοῖνόν μου σὺ ἐξιχνίασας (Psalm 138:3). \"Measuring line\" because its diminutive σχοινίον has \"line\", κάλος \"rope\" and κλῶσμα \"cord\"."
     - sense: rush
       gloss: ["rush-bed", "rush-beds"]
-      why: "The plain sense, the rush plant, plural a bed of rushes: ἀπὸ τῶν σχοίνων ἕως τοῦ Γαλγάλ (Micah 6:5), where the Hebrew has the place Shittim. \"Rush-bed\" because ὁρμάω has \"rush\" and ἄχει \"sedge\". Chosen by override."
+      why: "The plain sense, the rush plant, plural a bed of rushes: ἀπὸ τῶν σχοίνων ἕως τοῦ Γαλγάλ (Micah 6:5), a starting point on the way to Galgal, lowercase in Swete. \"Rush-bed\" because ὁρμάω has \"rush\" and ἄχει \"sedge\". Chosen by override."
 
 - lemma: "σχολάζω"
   senses:
@@ -7190,7 +7196,7 @@
   senses:
     - sense: sorek
       gloss: ["sorek"]
-      why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: ἐφύτευσα ἄμπελον σωρήκ (Isaiah 5:2), the Hebrew soreq, a choice red vine. The Greek does not translate it, so the English transliterates it (as μαασαναί \"maasanai\"), lowercase, kept apart from the valley name Ἁλσωρήχ \"Sorek\"."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase in Swete, indeclinable: ἐφύτευσα ἄμπελον σωρήκ (Isaiah 5:2), a kind of vine planted in the vineyard of the song. The Greek does not translate it, so the English transliterates it (as μαασαναί \"maasanai\"), lowercase, kept apart from the valley name Ἁλσωρήχ \"Sorek\"."
 
 - lemma: "Σώρθ"
   senses:
@@ -7311,7 +7317,7 @@
   senses:
     - sense: sopher
       gloss: ["sopher"]
-      why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: ἐν φωνῇ σωφέρ (1 Chronicles 15:28), the Hebrew shophar, the ram's horn. The Greek does not translate it, so the English transliterates the Greek: sopher."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase in Swete, indeclinable: ἐν φωνῇ σωφὲρ καὶ ἐν σάλπιγξιν καὶ ἐν κυμβάλοις (1 Chronicles 15:28), an instrument sounded with trumpets and cymbals as the ark is brought up. The Greek does not translate it, so the English transliterates the Greek: sopher."
 
 - lemma: "Σωφήρα"
   senses:

@@ -903,7 +903,7 @@
   literal:
     - ["And", 1]
     - ["having measured", [2, measure, "μετρέω"]]
-    - ["with the omer,", 3, [4, omer, "γόμορ"]]
+    - ["with the gomor,", 3, [4, gomor, "γόμορ"]]
     - ["the [one with]", 7]
     - ["the many", 8, 9]
     - ["did not abound,", 5, 6]
@@ -1030,7 +1030,7 @@
   tag: "A-GSN"
   why: "τοῦ σημείου τοῦ ἐσχάτου: neuter, agreeing with σημείου; the masculine reading kept \"of the sign of the last\"."
 - verse: "exod.4.9"
-  why: "Three rule faults: καὶ ἔσται ἐάν, the impersonal \"and it will be, if\" (the Hebrew idiom), came out \"he/she/it will be\", which reads as a person; τοῖς δυσὶ σημείοις τούτοις came out \"to the two to signs these\" (the demonstrative after article + numeral + noun was not moved and the helper doubled); and the subject τὸ ὕδωρ ὃ ἐὰν λάβῃς ἀπὸ τοῦ ποταμοῦ moved before ἔσται without its relative clause (\"the water will be which ever you take from the river blood\"). Rule fix wanted: ἔσται/ἐγένετο + a subordinator is impersonal; a demonstrative after article + numeral + noun goes first; a subject's relative clause moves with it."
+  why: "Three rule faults: καὶ ἔσται ἐάν, the impersonal \"and it will be, if\", came out \"he/she/it will be\", which reads as a person; τοῖς δυσὶ σημείοις τούτοις came out \"to the two to signs these\" (the demonstrative after article + numeral + noun was not moved and the helper doubled); and the subject τὸ ὕδωρ ὃ ἐὰν λάβῃς ἀπὸ τοῦ ποταμοῦ moved before ἔσται without its relative clause (\"the water will be which ever you take from the river blood\"). Rule fix wanted: ἔσται/ἐγένετο + a subordinator is impersonal; a demonstrative after article + numeral + noun goes first; a subject's relative clause moves with it."
   literal:
     - ["And", 1]
     - ["it will be", 2]
@@ -2829,13 +2829,13 @@
     - ["this", 12]
     - ["service?", [10, absorbed], [11, service, "λατρεία"]]
 - verse: "exod.12.27"
-  why: "Θυσία τὸ πάσχα τοῦτο Κυρίῳ: a verbless clause with the predicate first, \"This Passover [is] sacrifice to [the] Lord\"; the rules gave \"Sacrifice the Passover this\", which reads as a command to sacrifice. Rule fault: τοῦτο after article + indeclinable noun is not moved before it, and a verbless clause opening with an anarthrous noun is not given its copula."
+  why: "Θυσία τὸ πάσχα τοῦτο Κυρίῳ: a verbless clause with the predicate first, \"This pascha [is] sacrifice to [the] Lord\"; the rules gave \"Sacrifice the pascha this\", which reads as a command to sacrifice. Rule fault: τοῦτο after article + indeclinable noun is not moved before it, and a verbless clause opening with an anarthrous noun is not given its copula."
   literal:
     - ["And", 1]
     - ["you will say", [2, say, "λέγω"]]
     - ["to them,", 3]
     - ["This", 7]
-    - ["Passover", [5, absorbed], 6]
+    - ["pascha", [5, absorbed], 6]
     - ["[is]"]
     - ["sacrifice", 4]
     - ["to [the] Lord,", 8]
@@ -3961,7 +3961,8 @@
   why: "ἑτέραν τῇ ἑτέρα: Swete prints no iota subscript (page decision v1-0187 line 16, kept as printed); the dative ἑτέρᾳ is meant, as 26:3."
 - word: "exod.36.37#24"
   tag: "N-GSN"
-  english: "cherubim"
+  sense: cheroubeim
+  english: "cheroubeim"
   why: "τοῦ χερουβείμ: Swete prints the singular article with the plural loanword, taken as one collective design; tagged singular so the article agrees, English kept plural as the Greek form is."
 - word: "exod.37.8#17"
   tag: "A-ASM"

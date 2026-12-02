@@ -97,13 +97,13 @@
   why: "Τούς is the name Hattush (Ezra 8:2), not the article τούς."
 - word: "2esd.8.4#6"
   sense: zerahiah
-  why: "Ἐλιανὰ υἱὸς Ζαρειά: the Hebrew Zerahiah (Ezra 8:4), not Azariah."
+  why: "Ἐλιανὰ υἱὸς Ζαρειά, of the sons of Φααθμωάβ in the company of 8:1-14: sense zerahiah, not Ἀζαρίας."
 - word: "2esd.8.13#7"
   after: "[are]"
   why: "καὶ ταῦτα τὰ ὀνόματα αὐτῶν: a nominal clause (as exod.6.16#2)."
 - word: "2esd.8.13#15"
   sense: shemaiah
-  why: "Σαμαιά of the sons of Adonikam: the Hebrew Shemaiah (Ezra 8:13), not David's Shammah."
+  why: "Σαμαιά of the sons of Ἀδανεικάμ, in the company of 8:1-14: sense shemaiah, not Dauid's mighty man Σαμαιά (2 Kingdoms 23:11)."
 - word: "2esd.8.15#31"
   tag: "V-2AAI-1S"
   why: "Ezra speaks (συνῆξα, συνῆκα): \"I did not find\", not \"they\"."
@@ -148,14 +148,14 @@
   why: "ἐν Ἰερουσαλήμ, πόλει τῇ ἁγίᾳ: the dative is in apposition to Jerusalem under ἐν, not \"to holy city\" (rule fault: an apposition after a name governed by a preposition takes its own case helper)."
 - word: "2esd.21.7#5"
   sense: name
-  why: "Σηλὼ υἱὸς Ἀμεσουλά: the man the Hebrew calls Sallu (Neh 11:7), not the town Shiloh of the 1 Kingdoms form row."
+  why: "Σηλὼ υἱὸς Ἀμεσουλά: a man, the first of the sons of Βενιαμείν in the list, with his father named; not the town Σηλώ (Joshua 18:1) of the 1 Kingdoms form row."
 - word: "2esd.21.14#11"
   english: "Badiel"
   why: "καὶ ἐπίσκοπος Βαδιήλ: the overseer is Zabdiel, a nominative in apposition, not \"overseer of Zabdiel\" (rule fault: an indeclinable name after a declined common noun is read as its genitive)."
 - word: "2esd.21.15#5"
   sense: shemaiah
   english: "Samaia"
-  why: "ἀπὸ τῶν Λευειτῶν Σαμαιά: the Levite Shemaiah (Hebrew), not David's Shammah; the first of the list, not \"the Levites of\" him (as 1chr.9.14#5)."
+  why: "ἀπὸ τῶν Λευειτῶν Σαμαιά: a Leuites, son of Ἁσούβ, not Dauid's mighty man Σαμαιά (2 Kingdoms 23:11); the first of the list, not \"the Leuitai of\" him (as 1chr.9.14#5)."
 - word: "2esd.21.19#4"
   english: "Akoub"
   why: "οἱ πυλωροὶ Ἀκούβ, Τελαμείν: the gatekeepers are Akkub and Talmon, names in apposition, not \"gatekeepers of Akkub\" (same rule fault as 21:14)."
@@ -178,7 +178,7 @@
   lemma: "Γάλα"
   tag: "N-PRI"
   sense: name
-  why: "ἀπὸ Γάλα, Μαχαμάς: the town (Hebrew Geba beside Michmash), not γάλα \"milk\" (the form match ignores the capital)."
+  why: "ἀπὸ Γάλα, Μαχαμάς: a town the sons of Βενιαμείν lived in, capitalized, beside Μαχαμάς; not γάλα \"milk\" (the form match ignores the capital)."
 - word: "2esd.22.1#12"
   english: "son"
   why: "μετὰ Ζοροβαβὲλ υἱοῦ Σαλαθιήλ: υἱοῦ is in apposition to Zerubbabel under μετά, not \"of son\" (rule fault ursinia-vff.66 (1))."
@@ -425,15 +425,15 @@
   why: "First of a list of names, not a genitive of λαοῦ (\"the people of Parosh\" was false). Φόρος heads the rulers of the people (Nehemiah 10:14 Parosh): the name, not φόρος \"tribute\"; Swete accents it Φόρος here."
 - word: "2esd.20.25#3"
   sense: maaseiah
-  why: "Μαασαιά among the sealers, the Hebrew Maaseiah (Nehemiah 10:25), not Maasai of 1 Chronicles 9:12."
+  why: "Μαασαιά among the sealers (20:1-27): sense maaseiah, not Μαασαιά son of Ἀδιήλ of 1 Chronicles 9:12."
 - word: "2esd.20.26#2"
   lemma: "Ἄρα"
   tag: "N-PRI"
   sense: name
-  why: "Ἀρά in the list of sealers (Hebrew Ahijah): the name, not ἀρά \"imprecation\"; the same lemma as the man Ἀρά of 1 Chronicles 7:38, \"Ara\"."
+  why: "Ἀρά in the list of sealers: the name, not ἀρά \"imprecation\"; the same lemma as the man Ἀρά of 1 Chronicles 7:38, \"Ara\"."
 - word: "2esd.20.26#3"
   sense: hanan
-  why: "Αἱνάν between Ἀρά and Ἠνάμ, the Hebrew Hanan (Nehemiah 10:26), not Heman the wise man."
+  why: "Αἱνάν between Ἀρά and Ἠνάμ among the sealers (20:1-27): sense hanan, not Αἱνάν the wise man of 3 Kingdoms 4:31."
 - word: "2esd.20.28#12"
   english: "the [ones]"
   why: "οἱ ᾄδοντες: the article makes the participle a noun, \"the [ones] singing\", as 20:39; the rules absorbed it."
@@ -957,7 +957,7 @@
   why: "οἱ κυκλόθεν: the article makes the adverb a noun, \"the [ones] from round about\"; \"all the from round about\" does not read."
 - word: "2esd.1.8#10"
   english: "Tasbarenos"
-  why: "Μιθραδάτου Τασβαρηνοῦ: the second name in apposition (Hebrew \"the treasurer\"), \"of Mithredath Tasbarene\"; \"of Tasbarene\" made it a place or another person."
+  why: "Μιθραδάτου Τασβαρηνοῦ: a second name or title in apposition, in the same genitive, \"of Mithradates Tasbarenos\"; \"of Tasbarenos\" made it a place or another person."
 - verse: "2esd.2.1"
   why: "Καὶ οὗτοι υἱοὶ τῆς χώρας ...: a nominal clause heading the list, \"these [are]\" (as 2esd.8.1#2). καὶ ἐπέστρεψεν εἰς Ἰερουσαλὴμ καὶ Ἰουδὰ ἀνὴρ εἰς πόλιν αὐτοῦ: Jerusalem and Judah are the places returned to and ἀνήρ (each man) the subject (Ezra 2:1); the rules read καί as \"also\" and moved \"Judah man\" before the verb as its subject, a wrong actor (rule fault: a name joined by καί to a preposition's object after the verb taken as part of the subject)."
   literal:
@@ -1125,10 +1125,10 @@
   why: "υἱοὶ Φόρος: the family name Parosh (Φορός, 2 Esdras 8:3); the lowercase φόρος row of 3 Kingdoms caught the capital and gave \"Tribute\" (rule fault ursinia-vff.66 (4), forms matched without capitals)."
 - word: "2esd.17.11#5"
   sense: jeshua
-  why: "τοῖς υἱοῖς Ἰησοῦ Ἰωβάβ: the family of Jeshua of the return list (Hebrew Jeshua), as 2 Esdras 2:6."
+  why: "τοῖς υἱοῖς Ἰησοῦ Ἰωβάβ: a family of the return list, as 2 Esdras 2:6 τοῖς υἱοῖς Ἰησοῦε Ἰωβάβ, the same line: sense jeshua."
 - word: "2esd.17.39#7"
   sense: jeshua
-  why: "εἰς οἶκον Ἰησοῦ: the priestly house of Jeshua (Hebrew Jeshua)."
+  why: "εἰς οἶκον Ἰησοῦ: the priestly house of Ἰησοῦς, as 2 Esdras 2:36 τῷ οἴκῳ Ἰησοῖ with the same count, nine hundred seventy three: sense jeshua."
 - word: "2esd.17.43#2"
   english: "[ones] of Leui"
   why: "οἱ Λευεί: the plural article with the indeclinable name, as the rules render τῶν Συμεών \"the [ones] of Simeon\"; at the verse start the rules gave \"The Levis\". The parallel 2 Esdras 2:40 has οἱ Λευεῖται \"the Levites\"."
@@ -1451,10 +1451,10 @@
   why: "ἀδελφοὶ αὐτοῦ: nominative, not vocative."
 - word: "2esd.10.21#9"
   sense: shemaiah
-  why: "Σαμαιά a son of Harim (Ezra 10:21), the Hebrew Shemaiah, not David's mighty man Shammah."
+  why: "Σαμαιά a son of Ἡράμ, among the priests' sons with foreign wives (10:18-22): sense shemaiah, not Dauid's mighty man Σαμαιά (2 Kingdoms 23:11)."
 - word: "2esd.10.22#6"
   sense: maaseiah
-  why: "Μαασαιά a son of Pashhur (Ezra 10:22), the Hebrew Maaseiah, not Maasai of 1 Chronicles 9:12."
+  why: "Μαασαιά a son of Φασούρ in the same list (10:18-22): sense maaseiah, not Μαασαιά son of Ἀδιήλ of 1 Chronicles 9:12."
 - word: "2esd.10.23#5"
   english: "Iozabad"
   why: "ἀπὸ τῶν Λευειτῶν Ἰωζαβάδ: the names are the Levites listed, not their owners; \"of the Levites of Jehozabad\" was false (rule fault: a name after a declined common noun read as its genitive)."
@@ -1469,13 +1469,13 @@
   why: "Ἀδά a son of Bani (Ezra 10:29 Adaiah), a man, not Lamech's wife Adah."
 - word: "2esd.10.31#8"
   sense: shemaiah
-  why: "Σαμαιά a son of Harim (Ezra 10:31), the Hebrew Shemaiah."
+  why: "Σαμαιά a son of Ἡράμ (10:31): sense shemaiah, as 10:21."
 - word: "2esd.10.35#3"
   tag: "N-NSM"
   why: "Χελκειά in a list of nominative names (Ezra 10:35 Cheluhi), not a genitive \"of Hilkiah\"."
 - word: "2esd.10.37#4"
   sense: do
-  why: "καὶ ἐποίησαν: \"and they did\" (the Hebrew has the name Jaasu here; the Greek a verb)."
+  why: "καὶ ἐποίησαν: \"and they did\", a verb closing the list of names."
 - word: "2esd.10.43#4"
   sense: jeiel
   why: "Ἰαήλ a son of Nebo (Ezra 10:43 Jeiel), a man, not Jael."
@@ -2181,7 +2181,7 @@
   why: "τάδε is the neuter object of ἔκρινεν; \"These judged Rehum\" read as persons judging Rehum (false actor). Greek order kept (subject-unsure)."
 - word: "2esd.4.9#4"
   english: "baal"
-  why: "Lower-case βάαλ: the Aramaic title be'el (te'em), commander, transliterated as βαδαταμέν at 4:8 and βαλγάμ at 4:17; not the god Baal. For the owner (no lemma of its own yet)."
+  why: "Lower-case βάαλ after Ῥαούμ, set beside Σαμεὲ ὁ γραμματεύς: a title, as βαδαταμέν stands after Ῥαούλ at 4:8 and βαλγάμ after Ῥαούμ at 4:17; not the god Βάαλ. For the owner (no lemma of its own yet)."
 - word: "2esd.4.10#5"
   english: "whom"
   why: "ὧν, attracted to ἐθνῶν, is the object of ἀπῴκισεν: Osnappar exiled the nations. \"which exiled Osnappar\" made the nations the actor (false); \"whom\" keeps the Greek order and the right actor."
@@ -2394,7 +2394,7 @@
     - ["is given", 19]
     - ["to them.", 20]
 - verse: "2esd.4.22"
-  why: "πεφυλαγμένοι ἦτε: periphrastic perfect (\"you were guarded\"), the participle middle/passive of being on guard; the rules gave \"Having guarded you were release to make\", which does not read (rule fault ursinia-vff.66 (7), periphrastic participle before εἰμί). ἦτε kept as the form row's imperfect; the sense is a warning (Hebrew imperative), for the owner."
+  why: "πεφυλαγμένοι ἦτε: periphrastic perfect (\"you were guarded\"), the participle middle/passive of being on guard; the rules gave \"Having guarded you were release to make\", which does not read (rule fault ursinia-vff.66 (7), periphrastic participle before εἰμί). ἦτε kept as the form row's imperfect; the sense is a warning, for the owner."
   literal:
     - ["You were", 2]
     - ["guarded", [1, guard, "φυλάσσω"]]

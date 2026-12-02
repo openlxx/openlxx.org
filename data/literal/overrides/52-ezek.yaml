@@ -763,7 +763,7 @@
   lemma: "θεέ"
   tag: "N-OI"
   sense: thee
-  why: "τὸ θεέ: the gate chamber, a Hebrew word transliterated (as 3 Kingdoms 14:28), not the vocative of θεός. An override, not a form row: a θεὲ row would turn the vocative \"God\" into \"thee\" elsewhere."
+  why: "τὸ θεέ: a foreign word left untranslated (as 3 Kingdoms 14:28), neuter with τό, a room of the gate measured with the reed, with a second one after it (τὸ θεὲ τὸ δεύτερον); not the vocative of θεός. An override, not a form row: a θεὲ row would turn the vocative \"God\" into \"thee\" elsewhere."
 - word: "ezek.40.7#26"
   lemma: "θεέ"
   tag: "N-OI"
@@ -829,7 +829,7 @@
   lemma: "αἰλάμ"
   tag: "N-OI"
   sense: ailam
-  why: "τὸ αἰλὰμ τῆς πύλης: the porch, a Hebrew word left untranslated (as 3 Kingdoms 6:3), not the land Elam."
+  why: "τὸ αἰλὰμ τῆς πύλης: a foreign word left untranslated, lowercase with the article, a part of the gate measured with the reed (as 3 Kingdoms 6:3); not the land Αἰλάμ."
 - word: "ezek.40.7#17"
   lemma: "αἰλάμ"
   tag: "N-OI"
@@ -1923,7 +1923,7 @@
   why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.25.16#14"
   sense: name
-  why: "ἐπὶ τοὺς ἀλλοφύλους: the Philistines, as ἀλλόφυλοι in 25:15 (the Hebrew's Pelishtim beside the Cretans)."
+  why: "ἐπὶ τοὺς ἀλλοφύλους: the Philistines, as ἀλλόφυλοι in 25:15, named beside the Κρῆτες and the coast."
 - word: "ezek.25.17#10"
   after: "[am]"
   why: "ἐγὼ Κύριος: a verbless clause."
@@ -1932,19 +1932,19 @@
   why: "μιᾷ τοῦ μηνός: the dative of the date, \"on one of the month\", as hag.1.1#14; not \"to one\"."
 - word: "ezek.26.2#6"
   sense: tyre
-  why: "Σόρ in Ezekiel is the city Tyre (Hebrew Tsor): sense tyre."
+  why: "Σόρ in Ezekiel 26-27 is the sea city, with walls and towers (26:4), at the entrance of the sea (27:3): sense tyre."
 - word: "ezek.26.3#7"
   after: "[am]"
   why: "ἰδοὺ ἐγὼ ἐπὶ σέ: a verbless clause."
 - word: "ezek.26.3#10"
   sense: tyre
-  why: "Σόρ in Ezekiel is the city Tyre (Hebrew Tsor): sense tyre."
+  why: "Σόρ in Ezekiel 26-27 is the sea city, with walls and towers (26:4), at the entrance of the sea (27:3): sense tyre."
 - word: "ezek.26.4#4"
   tag: "N-APN"
   why: "καταβαλοῦσιν τὰ τείχη Σόρ: the walls are the object; read as subject they made the walls cast down (a wrong actor)."
 - word: "ezek.26.4#5"
   sense: tyre
-  why: "Σόρ in Ezekiel is the city Tyre (Hebrew Tsor): sense tyre."
+  why: "Σόρ in Ezekiel 26-27 is the sea city, with walls and towers (26:4), at the entrance of the sea (27:3): sense tyre."
 - word: "ezek.26.5#7"
   sense: because
   why: "ὅτι ἐγὼ λελάληκα: gives the reason, \"because I have spoken\"."
@@ -1956,7 +1956,7 @@
   why: "ὅτι τάδε λέγει Κύριος: gives the reason; \"That these [the] Lord says\" does not read."
 - word: "ezek.26.7#10"
   sense: tyre
-  why: "Σόρ in Ezekiel is the city Tyre (Hebrew Tsor): sense tyre."
+  why: "Σόρ in Ezekiel 26-27 is the sea city, with walls and towers (26:4), at the entrance of the sea (27:3): sense tyre."
 - word: "ezek.26.8#30"
   english: "his/its"
   why: "τὰς λόγχας αὐτοῦ: Nebuchadnezzar's spears; the open form, not \"its\" from a thing nearest."
@@ -1974,7 +1974,7 @@
   why: "ὅτι ἐγὼ Κύριος ἐλάλησα: gives the reason, \"because I [the] Lord spoke\"."
 - word: "ezek.26.15#7"
   sense: tyre
-  why: "Σόρ in Ezekiel is the city Tyre (Hebrew Tsor): sense tyre."
+  why: "Σόρ in Ezekiel 26-27 is the sea city, with walls and towers (26:4), at the entrance of the sea (27:3): sense tyre."
 - word: "ezek.26.15#20"
   tag: "V-AAN"
   why: "ἐν τῷ σπάσαι μάχαιραν: the articular aorist infinitive, not a middle imperative."
@@ -2502,7 +2502,7 @@
   why: "Ezekiel narrates: \"and I saw\"."
 - word: "ezek.8.10#17"
   english: "him/it"
-  why: "ἐπ’ αὐτοῦ: no referent in the verse (the wall of the Hebrew); open."
+  why: "ἐπ’ αὐτοῦ: no referent in the verse; open."
 - word: "ezek.8.11#6"
   tag: "A-GPM"
   sense: elder
@@ -4462,19 +4462,19 @@
   why: "γνώσονται ... διότι ἐγὼ Κύριος: διότι after a verb of knowing gives what is known, \"that\", not \"since\" (book-wide)."
 - word: "ezek.27.2#7"
   sense: tyre
-  why: "Σόρ in Ezekiel is the city Tyre (Hebrew Tsor): sense tyre, as 26:2."
+  why: "Σόρ in Ezekiel 26-27 is the sea city, at the entrance of the sea (27:3): sense tyre, as 26:2."
 - word: "ezek.27.3#4"
   sense: tyre
-  why: "Σόρ in Ezekiel is the city Tyre (Hebrew Tsor): sense tyre, as 26:2."
+  why: "Σόρ in Ezekiel 26-27 is the sea city, at the entrance of the sea (27:3): sense tyre, as 26:2."
 - word: "ezek.27.3#23"
   sense: tyre
-  why: "Σόρ in Ezekiel is the city Tyre (Hebrew Tsor): sense tyre, as 26:2."
+  why: "Σόρ in Ezekiel 26-27 is the sea city, at the entrance of the sea (27:3): sense tyre, as 26:2."
 - word: "ezek.27.8#16"
   sense: tyre
-  why: "Σόρ in Ezekiel is the city Tyre (Hebrew Tsor): sense tyre, as 26:2."
+  why: "Σόρ in Ezekiel 26-27 is the sea city, with rowers from Σειδών (27:8): sense tyre, as 26:2."
 - word: "ezek.27.32#10"
   sense: tyre
-  why: "Σόρ in Ezekiel is the city Tyre (Hebrew Tsor): sense tyre, as 26:2."
+  why: "Σόρ in Ezekiel 26-27 is the sea city, at the entrance of the sea (27:3): sense tyre, as 26:2."
 - word: "ezek.27.3#3"
   sense: unrendered
   english: "to"

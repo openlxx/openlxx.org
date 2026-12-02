@@ -907,7 +907,7 @@
     - ["and", 1]
     - ["you will take", [2, take, "λαμβάνω"]]
     - ["five", 3]
-    - ["shekels", [4, shekel, "σίκλος"]]
+    - ["sikloi", [4, siklos, "σίκλος"]]
     - ["according to", 5]
     - ["head,", 6]
     - ["according to", 7]
@@ -916,7 +916,7 @@
     - ["you will take,", [12, take, "λαμβάνω"]]
     - ["twenty", 13]
     - ["obols", [14, obol, "ὀβολός"]]
-    - ["of the shekel;", 15, [16, shekel, "σίκλος"]]
+    - ["of the siklos;", 15, [16, siklos, "σίκλος"]]
 
 - verse: 48
   status: draft
@@ -959,10 +959,10 @@
     - ["three hundred", [11, three-hundred, "τριακόσιοι"]]
     - ["sixty", 12]
     - ["five", 13]
-    - ["shekels,", [14, shekel, "σίκλος"]]
+    - ["sikloi,", [14, siklos, "σίκλος"]]
     - ["according to", 15]
     - ["the holy", 16, [18, attributive], 19]
-    - ["shekel.", [17, shekel, "σίκλος"]]
+    - ["siklos.", [17, siklos, "σίκλος"]]
 
 - verse: 51
   status: draft

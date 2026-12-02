@@ -599,11 +599,11 @@
   before: "[there]"
   why: "οὐκ ἐγένοντο ... ἀνασωζόμενος καὶ καταλελειμμένος: existential, \"[there] did not come to be ... escaping and left\"; \"they did not come to be\" named someone."
 - verse: "lam.4.7"
-  why: "Ναζειραῖοι: Swete's capital opened speech once the lemma was made lower case (ναζειραῖος, so that \"Nazirite\" for ναζείρ in Judges 13 is not read as a name; integration pass 2026-11-29): \"They were made pure, Her/its Nazirites\". Pinned as generated before."
+  why: "Ναζειραῖοι: Swete's capital opened speech once the lemma was made lower case (ναζειραῖος, so that the gloss of ναζείρ in Judges 13 is not read as a name; integration pass 2026-11-29): \"They were made pure, Her/its nazeiraioi\". Pinned as generated before."
   literal:
     - ["Zain.", [1, name, "Ζάιν"]]
     - ["Her/its", 4]
-    - ["Nazirites", [3, nazirite, "ναζειραῖος"]]
+    - ["nazeiraioi", [3, nazeiraios, "ναζειραῖος"]]
     - ["were made pure", [2, make-pure, "καθαριόω"]]
     - ["beyond", 5]
     - ["snow,", [6, snow, "χιών"]]
