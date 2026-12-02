@@ -2,7 +2,7 @@
 // a temporary directory and queried (row counts, the word_english view,
 // full-text search, SQL quoting); and the whole database built from the real
 // data/ (about 25 seconds), with rows checked. The whole SQL text is pinned in
-// pinned.test.ts.
+// pinned-sql.test.ts.
 
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";

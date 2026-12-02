@@ -4,7 +4,7 @@
 // one transaction (buildDatabase); `npm run gsb:db -- sql` prints the text.
 //
 // First ported from scripts/lib/gsb-db.scm in jamesaorson/ursinia (the
-// builder half). The SQL text is pinned (pinned.test.ts hashes it). Function
+// builder half). The SQL text is pinned (pinned-sql.test.ts hashes it). Function
 // names are the Guile names in camelCase. Scheme's #f is `false`; SQL NULL is
 // written for false and for "", and EMPTY is the empty string ''.
 //
