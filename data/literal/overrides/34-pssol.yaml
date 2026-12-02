@@ -719,7 +719,7 @@
   literal:
     - ["proclaim", 1]
     - ["in", 2]
-    - ["Jerusalem", 3]
+    - ["Jerusalem", [3, name, "Ἰερουσαλήμ"]]
     - ["voice", 4]
     - ["of [one] bringing good news;", 5]
     - ["that", 6]
@@ -949,7 +949,7 @@
     - ["For", 2]
     - ["nations", 3]
     - ["taunted", [1, taunt, "ὀνειδίζω"]]
-    - ["Jerusalem", 4]
+    - ["Jerusalem", [4, name, "Ἰερουσαλήμ"]]
     - ["in", 5]
     - ["trampling;", [6, trampling, "καταπάτησις"]]
     - ["he/she/it pulled down", [7, pull-down, "κατασπάω"]]

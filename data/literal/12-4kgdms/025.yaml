@@ -26,7 +26,7 @@
     - ["power", [22, absorbed], 23]
     - ["came", 16]
     - ["upon", 25]
-    - ["Jerusalem,", 26]
+    - ["Jerusalem,", [26, name, "Ἰερουσαλήμ"]]
     - ["and", 27]
     - ["pitched camp", [28, pitch-camp, "παρεμβάλλω"]]
     - ["upon", 29]
@@ -189,7 +189,7 @@
     - ["king", 23]
     - ["of Babylon", 24]
     - ["into", 25]
-    - ["Jerusalem.", 26]
+    - ["Jerusalem.", [26, name, "Ἰερουσαλήμ"]]
 
 - verse: 9
   status: draft
@@ -204,7 +204,7 @@
     - ["and", 11]
     - ["all", 12]
     - ["the houses", 13, 14]
-    - ["of Jerusalem,", 15]
+    - ["of Jerusalem,", [15, name, "Ἰερουσαλήμ"]]
     - ["and", 16]
     - ["every", [17, every]]
     - ["house", 18]

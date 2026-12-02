@@ -17,7 +17,7 @@
     - ["Judea", [10, unrendered], 11]
     - ["and", 12]
     - ["concerning", 13]
-    - ["Jerusalem.", 14]
+    - ["Jerusalem.", [14, name, "Ἰερουσαλήμ"]]
 
 - verse: 2
   status: draft
@@ -85,7 +85,7 @@
     - ["word", 37]
     - ["of [the] Lord", 38]
     - ["out of", 39]
-    - ["Jerusalem;", 40]
+    - ["Jerusalem;", [40, name, "Ἰερουσαλήμ"]]
 
 - verse: 4
   status: draft

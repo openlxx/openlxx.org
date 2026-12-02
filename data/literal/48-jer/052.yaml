@@ -21,7 +21,7 @@
     - ["years", 13]
     - ["reigned", 14]
     - ["in", 15]
-    - ["Jerusalem;", 16]
+    - ["Jerusalem;", [16, name, "Ἰερουσαλήμ"]]
     - ["and", 17]
     - ["name", 18]
     - ["to his/its", 21]
@@ -56,7 +56,7 @@
     - ["power", [23, absorbed], 24]
     - ["came", 17]
     - ["upon", 26]
-    - ["Jerusalem,", 27]
+    - ["Jerusalem,", [27, name, "Ἰερουσαλήμ"]]
     - ["and", 28]
     - ["they palisaded", [29, palisade, "περιχαρακόω"]]
     - ["her", 30]
@@ -243,7 +243,7 @@
     - ["of the king", 15, 16]
     - ["of Babylon", 17]
     - ["into", 18]
-    - ["Jerusalem,", 19]
+    - ["Jerusalem,", [19, name, "Ἰερουσαλήμ"]]
 
 - verse: 13
   status: draft
@@ -273,7 +273,7 @@
     - ["And", 1]
     - ["every", [2, every]]
     - ["wall", 3]
-    - ["of Jerusalem", 4]
+    - ["of Jerusalem", [4, name, "Ἰερουσαλήμ"]]
     - ["round about", 5]
     - ["the power", 7, 8]
     - ["of the Chaldeans", 9, 10]

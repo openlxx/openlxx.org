@@ -733,7 +733,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["says,", 1]
     - ["You have said;", [4, say, "λέγω"]]
     - ["no longer", 5]

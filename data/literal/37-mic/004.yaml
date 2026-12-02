@@ -67,7 +67,7 @@
     - ["word", 38]
     - ["of [the] Lord", 39]
     - ["out of", 40]
-    - ["Jerusalem,", 41]
+    - ["Jerusalem,", [41, name, "Ἰερουσαλήμ"]]
 
 - verse: 3
   status: draft
@@ -218,7 +218,7 @@
     - ["out of", 18]
     - ["Babylon", 19]
     - ["to the daughter", 20, 21]
-    - ["of Jerusalem.", 22]
+    - ["of Jerusalem.", [22, name, "Ἰερουσαλήμ"]]
 
 - verse: 9
   status: draft

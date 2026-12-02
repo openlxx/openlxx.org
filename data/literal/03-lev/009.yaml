@@ -11,7 +11,7 @@
     - ["it came to be", 2]
     - ["on the eighth", 3, [5, attributive], 6]
     - ["day", 4]
-    - ["Moses", 8]
+    - ["Moses", [8, name, "Μωσῆς"]]
     - ["called", 7]
     - ["Aaron", 9]
     - ["and", 10]
@@ -124,7 +124,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["said,", 2]
     - ["This", 4]
     - ["utterance", [5, absorbed], 6]
@@ -240,7 +240,7 @@
     - ["[the]"]
     - ["Lord", 23]
     - ["commanded", 22]
-    - ["Moses;", [24, unrendered], 25]
+    - ["Moses;", [24, unrendered], [25, name, "Μωσῆς"]]
 
 - verse: 11
   status: draft
@@ -472,7 +472,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["and", 4]
     - ["Aaron", 5]
     - ["went in", 2]

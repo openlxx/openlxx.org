@@ -133,7 +133,7 @@
   literal:
     - ["Remember", 1]
     - ["law", 2]
-    - ["of Moses", 3]
+    - ["of Moses", [3, name, "Μωσῆς"]]
     - ["my", 6]
     - ["bondman,", [4, absorbed], [5, bondman, "δοῦλος"]]
     - ["inasmuch as", 7]

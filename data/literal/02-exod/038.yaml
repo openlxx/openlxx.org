@@ -240,7 +240,7 @@
     - ["of the witness,", 7, 8]
     - ["according as", 9]
     - ["he/she/it was directed", [10, direct, "συντάσσω"]]
-    - ["to Moses,", 11]
+    - ["to Moses,", [11, name, "Μωσῆς"]]
     - ["the ministry", 12, [13, ministry, "λειτουργία"]]
     - ["to be", 14]
     - ["of the Levites", 15, [16, name, "Λευίτης"]]
@@ -264,7 +264,7 @@
     - ["[the]"]
     - ["Lord", 12]
     - ["directed", 11]
-    - ["Moses,", [13, unrendered], 14]
+    - ["Moses,", [13, unrendered], [14, name, "Μωσῆς"]]
 
 - verse: 23
   status: draft

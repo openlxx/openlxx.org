@@ -181,7 +181,7 @@
     - ["to Judah", 4]
     - ["and", 5]
     - ["in", 6]
-    - ["Jerusalem", 7]
+    - ["Jerusalem", [7, name, "Ἰερουσαλήμ"]]
 
 - verse: 8
   status: draft
@@ -221,7 +221,7 @@
     - ["Benjamin", 7]
     - ["were gathered", 2]
     - ["into", 8]
-    - ["Jerusalem", 9]
+    - ["Jerusalem", [9, name, "Ἰερουσαλήμ"]]
     - ["for", [10, for]]
     - ["the three", 11, 12]
     - ["days,", 13]

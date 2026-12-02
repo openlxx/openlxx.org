@@ -20,7 +20,7 @@
     - ["year", 12]
     - ["reigned", 13]
     - ["in", 14]
-    - ["Jerusalem.", 15]
+    - ["Jerusalem.", [15, name, "Ἰερουσαλήμ"]]
 
 - verse: 2
   status: draft
@@ -74,7 +74,7 @@
     - ["to cleanse", [32, infinitive], 33]
     - ["Judah", [34, unrendered], 35]
     - ["and", 36]
-    - ["Jerusalem", [37, unrendered], 38]
+    - ["Jerusalem", [37, unrendered], [38, name, "Ἰερουσαλήμ"]]
     - ["from", 39]
     - ["the high", 40, [41, high, "ὑψηλός"]]
     - ["and", 42]
@@ -128,7 +128,7 @@
     - ["cleansed", 9]
     - ["Judah", [10, unrendered], 11]
     - ["and", 12]
-    - ["Jerusalem,", [13, unrendered], 14]
+    - ["Jerusalem,", [13, unrendered], [14, name, "Ἰερουσαλήμ"]]
 
 - verse: 6
   status: draft
@@ -171,7 +171,7 @@
     - ["and", 23]
     - ["turned back", 24]
     - ["into", 25]
-    - ["Jerusalem.", 26]
+    - ["Jerusalem.", [26, name, "Ἰερουσαλήμ"]]
 
 - verse: 8
   status: draft
@@ -248,7 +248,7 @@
     - ["and", 44]
     - ["of dwelling", [45, dwell, "οἰκέω"]]
     - ["in", 46]
-    - ["Jerusalem.", 47]
+    - ["Jerusalem.", [47, name, "Ἰερουσαλήμ"]]
 
 - verse: 10
   status: draft
@@ -575,7 +575,7 @@
     - ["this", 23]
     - ["was residing", 24]
     - ["in", 25]
-    - ["Jerusalem", 26]
+    - ["Jerusalem", [26, name, "Ἰερουσαλήμ"]]
     - ["in", 27]
     - ["maasanai;", [28, maasanai, "μαασαναί"]]
     - ["and", 29]
@@ -767,7 +767,7 @@
     - ["the elders", 7, [8, elder]]
     - ["of Judah", 9]
     - ["and", 10]
-    - ["Jerusalem.", 11]
+    - ["Jerusalem.", [11, name, "Ἰερουσαλήμ"]]
 
 - verse: 30
   status: draft
@@ -783,7 +783,7 @@
     - ["Judah", 10]
     - ["and", 11]
     - ["[ones] residing", 12]
-    - ["Jerusalem", 13]
+    - ["Jerusalem", [13, name, "Ἰερουσαλήμ"]]
     - ["and", 14]
     - ["the priests", 15, 16]
     - ["and", 17]
@@ -857,12 +857,12 @@
     - ["all", 3]
     - ["the [ones] having been found", 4, [5, find, "εὑρίσκω"]]
     - ["in", 6]
-    - ["Jerusalem", 7]
+    - ["Jerusalem", [7, name, "Ἰερουσαλήμ"]]
     - ["and", 8]
     - ["Benjamin;", 9]
     - ["and", 10]
     - ["the [ones] residing", 12, 13]
-    - ["Jerusalem", 14]
+    - ["Jerusalem", [14, name, "Ἰερουσαλήμ"]]
     - ["made", 11]
     - ["covenant", 15]
     - ["in", 16]
@@ -892,7 +892,7 @@
     - ["all", 17]
     - ["the [ones] having been found", 18, [19, find, "εὑρίσκω"]]
     - ["in", 20]
-    - ["Jerusalem", 21]
+    - ["Jerusalem", [21, name, "Ἰερουσαλήμ"]]
     - ["and", 22]
     - ["in", 23]
     - ["Israel", 24]

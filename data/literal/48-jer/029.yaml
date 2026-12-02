@@ -15,7 +15,7 @@
     - ["Jeremiah", [9, name, "Ἰερεμίας"]]
     - ["sent", 8]
     - ["out of", 10]
-    - ["Jerusalem", 11]
+    - ["Jerusalem", [11, name, "Ἰερουσαλήμ"]]
     - ["to", [12, to]]
     - ["the elders", 13, [14, elder]]
     - ["of the exile", 15, [16, exile, "ἀποικία"]]
@@ -53,7 +53,7 @@
     - ["craftsman", [18, craftsman, "τεχνίτης"]]
     - ["having gone forth", 2]
     - ["out of", 19]
-    - ["Jerusalem,", 20]
+    - ["Jerusalem,", [20, name, "Ἰερουσαλήμ"]]
 
 - verse: 3
   status: draft
@@ -91,7 +91,7 @@
     - ["which", 10]
     - ["I exiled", [11, exile, "ἀποικίζω"]]
     - ["from", 12]
-    - ["Jerusalem", 13]
+    - ["Jerusalem", [13, name, "Ἰερουσαλήμ"]]
 
 - verse: 5
   status: draft

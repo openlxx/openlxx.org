@@ -62,7 +62,7 @@
     - ["Voice", 1]
     - ["I heard", 2]
     - ["into", 3]
-    - ["Jerusalem", 4]
+    - ["Jerusalem", [4, name, "Ἰερουσαλήμ"]]
     - ["city", 5]
     - ["of sanctuary;", [6, sanctuary, "ἁγίασμα"]]
 
@@ -249,7 +249,7 @@
     - ["he/she/it judged", 1]
     - ["the war", 2, 3]
     - ["upon", 4]
-    - ["Jerusalem", 5]
+    - ["Jerusalem", [5, name, "Ἰερουσαλήμ"]]
     - ["and", 6]
     - ["her/its", 9]
     - ["land.", [7, absorbed], [8, land]]
@@ -286,7 +286,7 @@
     - ["they opened", [7, open, "ἀνοίγω"]]
     - ["gates", 8]
     - ["upon", 9]
-    - ["Jerusalem,", 10]
+    - ["Jerusalem,", [10, name, "Ἰερουσαλήμ"]]
     - ["they crowned", [11, crown, "στεφανόω"]]
     - ["her/its", 13]
     - ["walls.", 12]
@@ -318,7 +318,7 @@
     - ["tower-palaces", [2, absorbed], [3, tower-palace, "πυργόβαρις"]]
     - ["and", 5]
     - ["the wall", 6, 7]
-    - ["of Jerusalem,", 8]
+    - ["of Jerusalem,", [8, name, "Ἰερουσαλήμ"]]
 
 - verse: 22
   status: draft
@@ -348,7 +348,7 @@
     - ["he/she/it poured out", 9]
     - ["the blood", 10, 11]
     - ["of the [ones] dwelling", 12, [13, dwell, "οἰκέω"]]
-    - ["Jerusalem", 14]
+    - ["Jerusalem", [14, name, "Ἰερουσαλήμ"]]
     - ["as", 15]
     - ["water", 16]
     - ["of uncleanness.", 17]
@@ -381,7 +381,7 @@
   status: draft
   literal:
     - ["he/she/it defiled", [1, defile, "μιαίνω"]]
-    - ["Jerusalem", 2]
+    - ["Jerusalem", [2, name, "Ἰερουσαλήμ"]]
     - ["and", 3]
     - ["the [things] sanctified", 4, [5, sanctify, "ἁγιάζω"]]
     - ["to the name", 6, 7]

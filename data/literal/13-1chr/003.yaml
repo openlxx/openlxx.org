@@ -68,7 +68,7 @@
     - ["years", 10]
     - ["reigned", 11]
     - ["in", 12]
-    - ["Jerusalem.", 13]
+    - ["Jerusalem.", [13, name, "Ἰερουσαλήμ"]]
 
 - verse: 5
   status: draft
@@ -78,7 +78,7 @@
     - ["were borne", [3, bear, "τίκτω"]]
     - ["to him", 4]
     - ["in", 5]
-    - ["Jerusalem;", 6]
+    - ["Jerusalem;", [6, name, "Ἰερουσαλήμ"]]
     - ["Shammua,", [7, name, "Σαμμοῦς"]]
     - ["Shobab,", [8, name, "Σωβάβ"]]
     - ["Nathan", [9, name, "Ναθάν"]]

@@ -239,7 +239,7 @@
   literal:
     - ["Awake", [1, awake, "ἐξεγείρω"]]
     - ["awake,", [2, awake, "ἐξεγείρω"]]
-    - ["Jerusalem,", 3]
+    - ["Jerusalem,", [3, name, "Ἰερουσαλήμ"]]
     - ["and", 4]
     - ["put on", [5, put-on, "ἐνδύω"]]
     - ["the strength", 6, 7]
@@ -436,7 +436,7 @@
     - ["Awake", [1, awake, "ἐξεγείρω"]]
     - ["awake,", [2, awake, "ἐξεγείρω"]]
     - ["stand up,", 3]
-    - ["Jerusalem,", 4]
+    - ["Jerusalem,", [4, name, "Ἰερουσαλήμ"]]
     - ["the [one] having drunk", 5, 6]
     - ["out of", 7]
     - ["hand", 8]

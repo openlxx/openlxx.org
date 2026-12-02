@@ -132,7 +132,7 @@
     - ["the growth", 16, [17, growth, "φυή"]]
     - ["went up", 15]
     - ["to the walls", 18, [19, wall, "τεῖχος"]]
-    - ["of Jerusalem,", 20]
+    - ["of Jerusalem,", [20, name, "Ἰερουσαλήμ"]]
     - ["that", 21]
     - ["the gaps", 23, [24, gap, "διασφαγή"]]
     - ["began", [22, begin]]
@@ -154,7 +154,7 @@
     - ["coming", 7]
     - ["to line up", [8, line-up, "παρατάσσω"]]
     - ["in", 9]
-    - ["Jerusalem.", 10]
+    - ["Jerusalem.", [10, name, "Ἰερουσαλήμ"]]
 
 - verse: 9
   status: draft
@@ -490,7 +490,7 @@
     - ["to the people,", 7, 8]
     - ["Stay overnight", [9, stay-overnight, "αὐλίζομαι"]]
     - ["in [the] midst", 10, [11, midst]]
-    - ["of Jerusalem,", 12]
+    - ["of Jerusalem,", [12, name, "Ἰερουσαλήμ"]]
     - ["and", 13]
     - ["let", 14]
     - ["the night", 16, 17]

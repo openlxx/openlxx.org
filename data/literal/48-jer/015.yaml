@@ -14,7 +14,7 @@
     - ["to", [4, to]]
     - ["me,", 5]
     - ["If", [6, if]]
-    - ["Moses", 8]
+    - ["Moses", [8, name, "Μωσῆς"]]
     - ["and", 9]
     - ["Samuel", 10]
     - ["stand", [7, stand, "ἵστημι"]]
@@ -127,7 +127,7 @@
     - ["which", 19]
     - ["he/she/it made", 20]
     - ["in", 21]
-    - ["Jerusalem.", 22]
+    - ["Jerusalem.", [22, name, "Ἰερουσαλήμ"]]
 
 - verse: 5
   status: draft
@@ -136,7 +136,7 @@
     - ["will spare", 2]
     - ["upon", 3]
     - ["you,", 4]
-    - ["Jerusalem?", 5]
+    - ["Jerusalem?", [5, name, "Ἰερουσαλήμ"]]
     - ["And", 6]
     - ["who", 7]
     - ["will be timid", [8, be-timid, "δειλιάω"]]

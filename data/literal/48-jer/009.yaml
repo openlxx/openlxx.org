@@ -240,7 +240,7 @@
   literal:
     - ["And", 1]
     - ["I will give", 2]
-    - ["Jerusalem", [3, unrendered], 4]
+    - ["Jerusalem", [3, unrendered], [4, name, "Ἰερουσαλήμ"]]
     - ["into", 5]
     - ["deportation", [6, deportation, "μετοικία"]]
     - ["and", 7]

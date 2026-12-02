@@ -334,7 +334,7 @@
     - ["in", 27]
     - ["all", 28]
     - ["the gates", 29, [30, gate, "πύλη"]]
-    - ["of Jerusalem,", 31]
+    - ["of Jerusalem,", [31, name, "Ἰερουσαλήμ"]]
 
 - verse: 20
   status: draft
@@ -351,7 +351,7 @@
     - ["Judea", 11]
     - ["and", 12]
     - ["every", [13, every]]
-    - ["Jerusalem,", 14]
+    - ["Jerusalem,", [14, name, "Ἰερουσαλήμ"]]
     - ["the [ones] entering", 15, 16]
     - ["in", 17]
     - ["these", 20]
@@ -376,7 +376,7 @@
     - ["and", 17]
     - ["do not go out", 18, [19, go-out, "ἐκπορεύομαι"]]
     - ["to the gates", 20, [21, gate, "πύλη"]]
-    - ["of Jerusalem,", 22]
+    - ["of Jerusalem,", [22, name, "Ἰερουσαλήμ"]]
 
 - verse: 22
   status: draft
@@ -488,7 +488,7 @@
     - ["and", 30]
     - ["the [ones] residing", 31, 32]
     - ["in", 33]
-    - ["Jerusalem;", 34]
+    - ["Jerusalem;", [34, name, "Ἰερουσαλήμ"]]
     - ["and", 35]
     - ["this", 39]
     - ["city", [37, absorbed], 38]
@@ -506,7 +506,7 @@
     - ["of Judah,", 6]
     - ["and", 7]
     - ["from round about", 8]
-    - ["Jerusalem", 9]
+    - ["Jerusalem", [9, name, "Ἰερουσαλήμ"]]
     - ["and", 10]
     - ["out of", 11]
     - ["land", [12, land]]
@@ -556,7 +556,7 @@
     - ["not", 18]
     - ["to enter", [19, enter, "εἰσπορεύομαι"]]
     - ["to the gates", 20, [21, gate, "πύλη"]]
-    - ["of Jerusalem", 22]
+    - ["of Jerusalem", [22, name, "Ἰερουσαλήμ"]]
     - ["in", 23]
     - ["the day", 24, 25]
     - ["of the sabbaths,", 26, 27]
@@ -569,6 +569,6 @@
     - ["and", 35]
     - ["he/she/it will devour", 36]
     - ["quarters", [37, quarter, "ἄμφοδον"]]
-    - ["of Jerusalem,", 38]
+    - ["of Jerusalem,", [38, name, "Ἰερουσαλήμ"]]
     - ["and", 39]
     - ["will not be quenched.", 40, [41, quench, "σβέννυμι"]]

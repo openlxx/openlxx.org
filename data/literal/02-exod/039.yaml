@@ -800,7 +800,7 @@
     - ["[the]"]
     - ["Lord", 3]
     - ["directed", 2]
-    - ["Moses,", 4]
+    - ["Moses,", [4, name, "Μωσῆς"]]
     - ["so", 5]
     - ["the sons", 7, 8]
     - ["of Israel", 9]
@@ -812,7 +812,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["saw", [2, see, "ὁράω"]]
     - ["all", 4]
     - ["the works,", 5, 6]

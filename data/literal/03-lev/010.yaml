@@ -136,7 +136,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["said", 2]
     - ["to", [4, to]]
     - ["Aaron", 5]
@@ -199,7 +199,7 @@
     - ["they made", 25]
     - ["according to", 26]
     - ["the utterance", 27, 28]
-    - ["of Moses.", 29]
+    - ["of Moses.", [29, name, "Μωσῆς"]]
 
 - verse: 8
   status: draft
@@ -274,7 +274,7 @@
     - ["them", 13]
     - ["through", 14]
     - ["hand", 15]
-    - ["of Moses.", 16]
+    - ["of Moses.", [16, name, "Μωσῆς"]]
 
 - verse: 12
   status: draft
@@ -411,7 +411,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 10]
+    - ["Moses", [10, name, "Μωσῆς"]]
     - ["seeking", 8]
     - ["sought out", [9, seek-out, "ἐκζητέω"]]
     - ["the he-goat", 2, [3, he-goat, "χίμαρος"]]
@@ -421,7 +421,7 @@
     - ["this", 12]
     - ["had been set on fire;", [13, set-on-fire, "ἐμπυρίζω"]]
     - ["and", 14]
-    - ["Moses", 16]
+    - ["Moses", [16, name, "Μωσῆς"]]
     - ["was angered", 15]
     - ["upon", 17]
     - ["Eleazar", 18]

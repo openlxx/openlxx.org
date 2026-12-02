@@ -101,7 +101,7 @@
     - ["and", 14]
     - ["went up", 15]
     - ["upon", 16]
-    - ["Jerusalem.", 17]
+    - ["Jerusalem.", [17, name, "Ἰερουσαλήμ"]]
 
 - verse: 6
   status: draft
@@ -222,7 +222,7 @@
     - ["of the Chaldeans", 7, 8]
     - ["went up", 4]
     - ["from", 9]
-    - ["Jerusalem", 10]
+    - ["Jerusalem", [10, name, "Ἰερουσαλήμ"]]
     - ["from", 11]
     - ["face", 12]
     - ["of the power", 13, 14]
@@ -234,7 +234,7 @@
     - ["Jeremiah", [2, name, "Ἰερεμίας"]]
     - ["went forth", 1]
     - ["from", 3]
-    - ["Jerusalem", 4]
+    - ["Jerusalem", [4, name, "Ἰερουσαλήμ"]]
     - ["of going", [5, infinitive], 6]
     - ["into", 7]
     - ["land", [8, land]]

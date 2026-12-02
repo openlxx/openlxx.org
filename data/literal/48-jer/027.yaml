@@ -56,7 +56,7 @@
     - ["their", 32]
     - ["encounter", 31]
     - ["into", 33]
-    - ["Jerusalem", 34]
+    - ["Jerusalem", [34, name, "Ἰερουσαλήμ"]]
     - ["to", [35, to]]
     - ["Zedekiah", [36, name, "Σεδεκίας"]]
     - ["king", 37]
@@ -368,7 +368,7 @@
     - ["he/she/it exiled", [7, exile, "ἀποικίζω"]]
     - ["Jeconiah", [8, unrendered], 9]
     - ["out of", 10]
-    - ["Jerusalem,", 11]
+    - ["Jerusalem,", [11, name, "Ἰερουσαλήμ"]]
 
 - verse: 22
   status: draft

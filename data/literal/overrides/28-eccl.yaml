@@ -1015,7 +1015,7 @@
     - ["king", 5]
     - ["of Israel", 6]
     - ["in", 7]
-    - ["Jerusalem.", 8]
+    - ["Jerusalem.", [8, name, "Ἰερουσαλήμ"]]
 - word: "eccl.1.2#10"
   before: "[are]"
   why: "τὰ πάντα ματαιότης: verbless clause."
@@ -1070,7 +1070,7 @@
     - ["upon", 5]
     - ["Israel", 6]
     - ["in", 7]
-    - ["Jerusalem;", 8]
+    - ["Jerusalem;", [8, name, "Ἰερουσαλήμ"]]
 - word: "eccl.1.14#1"
   tag: "V-2AAI-1S"
   why: "The speaker's \"I saw\" (εἶδον), as throughout Ecclesiastes; no third plural subject."

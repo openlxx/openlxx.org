@@ -30,7 +30,7 @@
     - ["Samaria", 23]
     - ["and", 24]
     - ["concerning", 25]
-    - ["Jerusalem.", 26]
+    - ["Jerusalem.", [26, name, "Ἰερουσαλήμ"]]
 
 - verse: 2
   status: draft
@@ -129,7 +129,7 @@
     - ["of house", 22]
     - ["of Judah,", 23]
     - ["not", [24, not]]
-    - ["Jerusalem?", 25]
+    - ["Jerusalem?", [25, name, "Ἰερουσαλήμ"]]
 
 - verse: 6
   status: draft
@@ -228,7 +228,7 @@
     - ["of my", 15]
     - ["people,", 14]
     - ["until", 16]
-    - ["Jerusalem.", 17]
+    - ["Jerusalem.", [17, name, "Ἰερουσαλήμ"]]
 
 - verse: 10
   status: draft
@@ -284,7 +284,7 @@
     - ["Lord", 11]
     - ["upon", 12]
     - ["gates", 13]
-    - ["of Jerusalem,", 14]
+    - ["of Jerusalem,", [14, name, "Ἰερουσαλήμ"]]
 
 - verse: 13
   status: draft

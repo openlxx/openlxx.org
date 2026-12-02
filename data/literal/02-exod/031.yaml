@@ -334,7 +334,7 @@
   literal:
     - ["And", 1]
     - ["he/she/it gave", 2]
-    - ["to Moses,", 3]
+    - ["to Moses,", [3, name, "Μωσῆς"]]
     - ["when", 4]
     - ["he rested", 5]
     - ["speaking", 6]

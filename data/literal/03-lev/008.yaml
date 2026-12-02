@@ -76,7 +76,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["said", 2]
     - ["to the gathering,", 4, 5]
     - ["This", 6]
@@ -237,7 +237,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["poured on", [2, pour-on, "ἐπιχέω"]]
     - ["from", 4]
     - ["the oil", 5, 6]
@@ -306,7 +306,7 @@
     - ["he/she/it slaughtered", 2]
     - ["him/it;", 3]
     - ["and", 4]
-    - ["Moses", 6]
+    - ["Moses", [6, name, "Μωσῆς"]]
     - ["took", 5]
     - ["from", 7]
     - ["the blood", 8, 9]
@@ -416,7 +416,7 @@
     - ["slaughtered", 2]
     - ["the ram;", 4, [5, ram, "κριός"]]
     - ["and", 6]
-    - ["Moses", 8]
+    - ["Moses", [8, name, "Μωσῆς"]]
     - ["poured", [7, pour, "προσχέω"]]
     - ["the blood", 9, 10]
     - ["upon", 11]
@@ -432,7 +432,7 @@
     - ["according to", 5]
     - ["limbs,", 6]
     - ["and", 7]
-    - ["Moses", 9]
+    - ["Moses", [9, name, "Μωσῆς"]]
     - ["brought up", 8]
     - ["the head", 10, 11]
     - ["and", 12]
@@ -500,7 +500,7 @@
     - ["he/she/it slaughtered", 2]
     - ["him/it,", 3]
     - ["and", 4]
-    - ["Moses", 6]
+    - ["Moses", [6, name, "Μωσῆς"]]
     - ["took", 5]
     - ["from", 7]
     - ["his/its", 10]
@@ -553,7 +553,7 @@
     - ["feet", [33, absorbed], 34]
     - ["of the right;", 36, 37]
     - ["and", 38]
-    - ["Moses", 40]
+    - ["Moses", [40, name, "Μωσῆς"]]
     - ["poured", [39, pour, "προσχέω"]]
     - ["the blood", 41, 42]
     - ["upon", 43]
@@ -645,13 +645,13 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["took", 2]
     - ["from", 4]
     - ["their", 7]
     - ["hands,", [5, absorbed], 6]
     - ["and", 8]
-    - ["Moses", 11]
+    - ["Moses", [11, name, "Μωσῆς"]]
     - ["brought", 9]
     - ["them", 10]
     - ["up", {cont: 9}]
@@ -672,7 +672,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["having taken", 2]
     - ["the brisket,", 4, [5, brisket, "στηθύνιον"]]
     - ["removed", 6]
@@ -686,20 +686,20 @@
     - ["of the perfection;", 14, [15, perfection, "τελείωσις"]]
     - ["and", 16]
     - ["it came to be", 17]
-    - ["to Moses", 18]
+    - ["to Moses", [18, name, "Μωσῆς"]]
     - ["in", 19]
     - ["portion,", [20, portion, "μερίς"]]
     - ["according as", 21]
     - ["[the]"]
     - ["Lord", 23]
     - ["commanded", 22]
-    - ["Moses.", [24, unrendered], 25]
+    - ["Moses.", [24, unrendered], [25, name, "Μωσῆς"]]
 
 - verse: 30
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["took", 2]
     - ["from", 4]
     - ["the oil", 5, 6]
@@ -860,4 +860,4 @@
     - ["[the]"]
     - ["Lord", 13]
     - ["directed", 12]
-    - ["Moses.", [14, unrendered], 15]
+    - ["Moses.", [14, unrendered], [15, name, "Μωσῆς"]]

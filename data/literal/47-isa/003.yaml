@@ -13,7 +13,7 @@
     - ["[the] Lord Sabaoth", 5, 6]
     - ["will remove", 7]
     - ["from", 8]
-    - ["Jerusalem", 9]
+    - ["Jerusalem", [9, name, "Ἰερουσαλήμ"]]
     - ["and", 10]
     - ["from", 11]
     - ["Judea", [12, unrendered], 13]
@@ -150,7 +150,7 @@
   status: draft
   literal:
     - ["That", 1]
-    - ["Jerusalem", 3]
+    - ["Jerusalem", [3, name, "Ἰερουσαλήμ"]]
     - ["has been abandoned,", [2, abandon, "ἀνίημι"]]
     - ["and", 4]
     - ["Judea", [5, unrendered], 6]

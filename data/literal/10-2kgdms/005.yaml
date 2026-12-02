@@ -135,7 +135,7 @@
     - ["and", 20]
     - ["Judah", 21]
     - ["in", 22]
-    - ["Jerusalem.", 23]
+    - ["Jerusalem.", [23, name, "Ἰερουσαλήμ"]]
 
 - verse: 6
   status: draft
@@ -147,7 +147,7 @@
     - ["men", [5, absorbed], 6]
     - ["went away", 2]
     - ["into", 8]
-    - ["Jerusalem", 9]
+    - ["Jerusalem", [9, name, "Ἰερουσαλήμ"]]
     - ["to", [10, to]]
     - ["the Jebusite", 11, [12, name, "Ἰεβουσαῖος"]]
     - ["residing", [13, attributive], [14, reside, "κατοικέω"]]
@@ -318,7 +318,7 @@
     - ["and", 6]
     - ["concubines", [7, concubine, "παλλακή"]]
     - ["out of", 8]
-    - ["Jerusalem", 9]
+    - ["Jerusalem", [9, name, "Ἰερουσαλήμ"]]
     - ["after", [10, after]]
     - ["his", [11, infinitive], 13]
     - ["coming", 12]
@@ -342,7 +342,7 @@
     - ["of the [ones] having been begotten", 5, 6]
     - ["to him", 7]
     - ["in", 8]
-    - ["Jerusalem;", 9]
+    - ["Jerusalem;", [9, name, "Ἰερουσαλήμ"]]
     - ["Shammua", [10, name, "Σαμμοῦς"]]
     - ["and", 11]
     - ["Shobab", [12, name, "Σωβάβ"]]

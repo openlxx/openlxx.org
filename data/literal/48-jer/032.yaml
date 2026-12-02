@@ -37,7 +37,7 @@
     - ["of Babylon", 4]
     - ["stockaded", [5, stockade, "χαρακόω"]]
     - ["upon", 6]
-    - ["Jerusalem,", 7]
+    - ["Jerusalem,", [7, name, "Ἰερουσαλήμ"]]
     - ["and", 8]
     - ["Jeremiah", [9, name, "Ἰερεμίας"]]
     - ["was being guarded", [10, guard, "φυλάσσω"]]
@@ -758,7 +758,7 @@
     - ["and", 33]
     - ["the [ones] residing", 34, 35]
     - ["in", 36]
-    - ["Jerusalem,", 37]
+    - ["Jerusalem,", [37, name, "Ἰερουσαλήμ"]]
 
 - verse: 33
   status: draft
@@ -1062,7 +1062,7 @@
     - ["of Benjamin", 16]
     - ["and", 17]
     - ["round about", 18]
-    - ["of Jerusalem", [19, unrendered], 20]
+    - ["of Jerusalem", [19, unrendered], [20, name, "Ἰερουσαλήμ"]]
     - ["and", 21]
     - ["in", 22]
     - ["cities", 23]

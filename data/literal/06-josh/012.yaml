@@ -252,7 +252,7 @@
   status: draft
   literal:
     - ["king", 1]
-    - ["of Jerusalem,", 2]
+    - ["of Jerusalem,", [2, name, "Ἰερουσαλήμ"]]
     - ["king", 3]
     - ["of Hebron,", [4, name, "Χεβρών"]]
 

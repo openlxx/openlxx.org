@@ -172,7 +172,7 @@
     - ["of Judah", 5]
     - ["and", 6]
     - ["the insolence", 7, 8]
-    - ["of Jerusalem,", 9]
+    - ["of Jerusalem,", [9, name, "Ἰερουσαλήμ"]]
 
 - verse: 10
   status: draft
@@ -302,7 +302,7 @@
     - ["all", 39]
     - ["the [ones] residing", 40, 41]
     - ["in", 42]
-    - ["Jerusalem", 43]
+    - ["Jerusalem", [43, name, "Ἰερουσαλήμ"]]
     - ["to intoxicant,", [44, intoxicant, "μέθυσμα"]]
 
 - verse: 14
@@ -444,7 +444,7 @@
     - ["Take up", [1, take-up, "ἀναλαμβάνω"]]
     - ["your", 3]
     - ["eyes,", 2]
-    - ["Jerusalem,", 4]
+    - ["Jerusalem,", [4, name, "Ἰερουσαλήμ"]]
     - ["and", 5]
     - ["see", 6]
     - ["the [ones] coming", 7, 8]
@@ -605,7 +605,7 @@
     - ["abominations.", [22, absorbed], [23, abomination, "βδέλυγμα"]]
     - ["Woe", 25]
     - ["to you,", 26]
-    - ["Jerusalem,", 27]
+    - ["Jerusalem,", [27, name, "Ἰερουσαλήμ"]]
     - ["because", [28, because]]
     - ["you were not cleansed", 29, [30, cleanse, "καθαρίζω"]]
     - ["behind", 31]

@@ -885,7 +885,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["wrote", 2]
     - ["this", 6]
     - ["song", [4, absorbed], 5]

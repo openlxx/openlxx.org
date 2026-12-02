@@ -27,7 +27,7 @@
     - ["house", 19]
     - ["of [the] Lord", 20]
     - ["into", 21]
-    - ["Jerusalem", 22]
+    - ["Jerusalem", [22, name, "Ἰερουσαλήμ"]]
     - ["to make", 23]
     - ["the phasek", 24, [25, phasek, "φάσεκ"]]
     - ["to the Lord", 26, 27]
@@ -45,7 +45,7 @@
     - ["all", 9]
     - ["the assembly", 10, 11]
     - ["in", [12, attributive], 13]
-    - ["Jerusalem", 14]
+    - ["Jerusalem", [14, name, "Ἰερουσαλήμ"]]
     - ["planned", 2]
     - ["to make", 15]
     - ["the phasek", 16, [17, phasek, "φάσεκ"]]
@@ -70,7 +70,7 @@
     - ["the people", 17, 18]
     - ["was not gathered", 19, 20]
     - ["into", 21]
-    - ["Jerusalem.", 22]
+    - ["Jerusalem.", [22, name, "Ἰερουσαλήμ"]]
 
 - verse: 4
   status: draft
@@ -106,7 +106,7 @@
     - ["God", 18]
     - ["of Israel", 19]
     - ["in", 20]
-    - ["Jerusalem,", 21]
+    - ["Jerusalem,", [21, name, "Ἰερουσαλήμ"]]
     - ["because", [22, because]]
     - ["multitude", 23]
     - ["did not do", 24, [25, do]]
@@ -299,7 +299,7 @@
     - ["and", 11]
     - ["came", 12]
     - ["into", 13]
-    - ["Jerusalem", 14]
+    - ["Jerusalem", [14, name, "Ἰερουσαλήμ"]]
 
 - verse: 12
   status: draft
@@ -333,7 +333,7 @@
     - ["people", 5]
     - ["were gathered", 2]
     - ["into", 3]
-    - ["Jerusalem", 4]
+    - ["Jerusalem", [4, name, "Ἰερουσαλήμ"]]
     - ["many", 6]
     - ["of making", [7, infinitive], 8]
     - ["the feast", 9, 10]
@@ -354,7 +354,7 @@
     - ["took down", [4, take-down, "καθαιρέω"]]
     - ["the altars", 5, 6]
     - ["in", [7, attributive], 8]
-    - ["Jerusalem,", 9]
+    - ["Jerusalem,", [9, name, "Ἰερουσαλήμ"]]
     - ["and", 10]
     - ["all", 11]
     - ["in", 12]
@@ -503,7 +503,7 @@
     - ["of Israel,", 5]
     - ["the [ones] having been found", 6, [7, find, "εὑρίσκω"]]
     - ["in", 8]
-    - ["Jerusalem,", 9]
+    - ["Jerusalem,", [9, name, "Ἰερουσαλήμ"]]
     - ["made", 2]
     - ["the feast", 10, 11]
     - ["of the unleavened", 12, 13]
@@ -642,7 +642,7 @@
     - ["gladness", [3, gladness, "εὐφροσύνη"]]
     - ["came to be", 2]
     - ["in", 5]
-    - ["Jerusalem;", 6]
+    - ["Jerusalem;", [6, name, "Ἰερουσαλήμ"]]
     - ["from", 7]
     - ["days", 8]
     - ["of Solomon", [9, name, "Σαλωμών"]]
@@ -654,7 +654,7 @@
     - ["feast", 17]
     - ["did not come to be", 14, 15]
     - ["in", 18]
-    - ["Jerusalem.", 19]
+    - ["Jerusalem.", [19, name, "Ἰερουσαλήμ"]]
 
 - verse: 27
   status: draft

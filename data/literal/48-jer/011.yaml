@@ -32,7 +32,7 @@
     - ["to", [13, to]]
     - ["the [ones] residing", 14, 15]
     - ["in", 16]
-    - ["Jerusalem;", 17]
+    - ["Jerusalem;", [17, name, "Ἰερουσαλήμ"]]
 
 - verse: 3
   status: draft
@@ -140,7 +140,7 @@
     - ["of Judah", 12]
     - ["and", 13]
     - ["outside", 14]
-    - ["Jerusalem", 15]
+    - ["Jerusalem", [15, name, "Ἰερουσαλήμ"]]
     - ["saying,", 16]
     - ["Hear", 17]
     - ["the words", 18, 19]
@@ -174,7 +174,7 @@
     - ["in", 12]
     - ["the [ones] residing", 13, 14]
     - ["in", 15]
-    - ["Jerusalem;", 16]
+    - ["Jerusalem;", [16, name, "Ἰερουσαλήμ"]]
 
 - verse: 10
   status: draft
@@ -253,7 +253,7 @@
     - ["of Judah", 4]
     - ["and", 5]
     - ["the [ones] residing", 6, 7]
-    - ["Jerusalem", 8]
+    - ["Jerusalem", [8, name, "Ἰερουσαλήμ"]]
     - ["and", 9]
     - ["will shout", 10]
     - ["to", [11, to]]
@@ -285,7 +285,7 @@
     - ["according to", 12]
     - ["number", 13]
     - ["of exits", [14, exit, "ἔξοδος"]]
-    - ["of Jerusalem", [15, unrendered], 16]
+    - ["of Jerusalem", [15, unrendered], [16, name, "Ἰερουσαλήμ"]]
     - ["you appointed", [17, appoint, "τάσσω"]]
     - ["raised altars", [18, raised-altar, "βωμός"]]
     - ["to burn incense", [19, burn-incense, "θυμιάω"]]

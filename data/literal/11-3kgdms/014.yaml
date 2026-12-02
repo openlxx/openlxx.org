@@ -29,7 +29,7 @@
     - ["years", 21]
     - ["reigned", 22]
     - ["in", 23]
-    - ["Jerusalem,", 24]
+    - ["Jerusalem,", [24, name, "Ἰερουσαλήμ"]]
     - ["to the city", 25, 26]
     - ["which", 27]
     - ["[the]"]
@@ -135,7 +135,7 @@
     - ["of Egypt", 13]
     - ["went up", 10]
     - ["upon", 14]
-    - ["Jerusalem,", 15]
+    - ["Jerusalem,", [15, name, "Ἰερουσαλήμ"]]
 
 - verse: 26
   status: draft
@@ -167,7 +167,7 @@
     - ["them", 31]
     - ["in", {cont: 30}]
     - ["into", 32]
-    - ["Jerusalem,", 33]
+    - ["Jerusalem,", [33, name, "Ἰερουσαλήμ"]]
     - ["all", 35]
     - ["the [things]", 34]
     - ["which", 36]

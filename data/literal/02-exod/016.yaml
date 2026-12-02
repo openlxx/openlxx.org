@@ -529,7 +529,7 @@
     - ["went in", [15, go-in, "εἰσέρχομαι"]]
     - ["and", 22]
     - ["declared", 23]
-    - ["to Moses.", 24]
+    - ["to Moses.", [24, name, "Μωσῆς"]]
 
 - verse: 23
   status: draft
@@ -774,7 +774,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["said", 2]
     - ["to", [4, to]]
     - ["Aaron,", 5]

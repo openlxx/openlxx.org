@@ -39,7 +39,7 @@
     - ["to", [10, to]]
     - ["me,", 11]
     - ["To measure through", [12, measure-through, "διαμετρέω"]]
-    - ["Jerusalem,", [13, unrendered], 14]
+    - ["Jerusalem,", [13, unrendered], [14, name, "Ἰερουσαλήμ"]]
     - ["of seeing", [15, infinitive], 16]
     - ["how large", [17, how-large, "πηλίκος"]]
     - ["her", 20]
@@ -83,7 +83,7 @@
     - ["young man", [10, absorbed], 11]
     - ["saying,", 13]
     - ["Fruitfully", [14, fruitfully, "κατακάρπως"]]
-    - ["Jerusalem", 16]
+    - ["Jerusalem", [16, name, "Ἰερουσαλήμ"]]
     - ["will be inhabited", [15, inhabit, "κατοικέω"]]
     - ["from", 17]
     - ["multitude", 18]
@@ -260,7 +260,7 @@
     - ["and", 14]
     - ["will prefer", [15, prefer, "αἱρετίζω"]]
     - ["further", 16]
-    - ["Jerusalem.", [17, unrendered], 18]
+    - ["Jerusalem.", [17, unrendered], [18, name, "Ἰερουσαλήμ"]]
 
 - verse: 13
   status: draft

@@ -46,7 +46,7 @@
     - ["face", [8, absorbed], 9]
     - ["of battling", [11, infinitive], 12]
     - ["upon", 13]
-    - ["Jerusalem.", 14]
+    - ["Jerusalem.", [14, name, "Ἰερουσαλήμ"]]
 
 - verse: 3
   status: draft
@@ -213,7 +213,7 @@
     - ["his", 10]
     - ["servants", [8, absorbed], 9]
     - ["upon", 11]
-    - ["Jerusalem,", 12]
+    - ["Jerusalem,", [12, name, "Ἰερουσαλήμ"]]
     - ["and", 13]
     - ["he", 14]
     - ["upon", 15]
@@ -234,7 +234,7 @@
     - ["all", 31]
     - ["Judah", 32]
     - ["the [one] in", 33, 34]
-    - ["Jerusalem", 35]
+    - ["Jerusalem", [35, name, "Ἰερουσαλήμ"]]
     - ["saying", 36]
 
 - verse: 10
@@ -253,7 +253,7 @@
     - ["in", 11]
     - ["the enclosure", 12, 13]
     - ["in", 14]
-    - ["Jerusalem?", 15]
+    - ["Jerusalem?", [15, name, "Ἰερουσαλήμ"]]
 
 - verse: 11
   status: draft
@@ -301,7 +301,7 @@
     - ["and", 17]
     - ["to the [ones] residing", 18, 19]
     - ["in", 20]
-    - ["Jerusalem", 21]
+    - ["Jerusalem", [21, name, "Ἰερουσαλήμ"]]
     - ["saying,", 22]
     - ["Opposite", 23]
     - ["this", 26]
@@ -480,7 +480,7 @@
     - ["in Judean", [5, in-judean, "Ἰουδαιστί"]]
     - ["upon", 6]
     - ["people", 7]
-    - ["of Jerusalem", 8]
+    - ["of Jerusalem", [8, name, "Ἰερουσαλήμ"]]
     - ["the [one] upon", 9, 10]
     - ["the wall", 11, 12]
     - ["of helping", [13, infinitive], 14]
@@ -498,7 +498,7 @@
     - ["he/she/it spoke", 2]
     - ["upon", 3]
     - ["God", 4]
-    - ["of Jerusalem", 5]
+    - ["of Jerusalem", [5, name, "Ἰερουσαλήμ"]]
     - ["and", 6]
     - ["as", 7]
     - ["also", [8, also]]
@@ -586,7 +586,7 @@
     - ["and", 5]
     - ["the [ones] residing", 6, 7]
     - ["in", 8]
-    - ["Jerusalem", 9]
+    - ["Jerusalem", [9, name, "Ἰερουσαλήμ"]]
     - ["out of", 10]
     - ["hand", 11]
     - ["of Sennacherib", [12, name, "Σενναχηρείμ"]]
@@ -610,7 +610,7 @@
     - ["gifts", 4]
     - ["to the Lord", 5, 6]
     - ["into", 7]
-    - ["Jerusalem", 8]
+    - ["Jerusalem", [8, name, "Ἰερουσαλήμ"]]
     - ["and", 9]
     - ["presents", 10]
     - ["to Hezekiah", [11, unrendered], [12, name, "Ἑζεκίας"]]
@@ -673,7 +673,7 @@
     - ["upon", 22]
     - ["Judah", 23]
     - ["and", 24]
-    - ["Jerusalem.", 25]
+    - ["Jerusalem.", [25, name, "Ἰερουσαλήμ"]]
 
 - verse: 26
   status: draft
@@ -687,7 +687,7 @@
     - ["heart,", [7, absorbed], 8]
     - ["and", 10]
     - ["the [ones] residing", 11, 12]
-    - ["Jerusalem,", 13]
+    - ["Jerusalem,", [13, name, "Ἰερουσαλήμ"]]
     - ["and", 14]
     - ["wrath", 19]
     - ["of God", 20]
@@ -883,7 +883,7 @@
     - ["and", 28]
     - ["the [ones] residing", 29, 30]
     - ["in", 31]
-    - ["Jerusalem", 32]
+    - ["Jerusalem", [32, name, "Ἰερουσαλήμ"]]
     - ["gave", 20]
     - ["to him", 21]
     - ["in", 22]

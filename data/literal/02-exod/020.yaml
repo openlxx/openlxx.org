@@ -353,7 +353,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 4]
+    - ["Moses", [4, name, "Μωσῆς"]]
     - ["says", 2]
     - ["to them,", 3]
     - ["Take courage;", 5]

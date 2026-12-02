@@ -254,7 +254,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["Moses", 1]
+    - ["Moses", [1, name, "Μωσῆς"]]
     - ["and", 3]
     - ["Aaron", 4]
     - ["made", 5]

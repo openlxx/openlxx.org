@@ -11,7 +11,7 @@
     - ["he/she/it made", 2]
     - ["the laver,", 3, [4, laver, "λουτήρ"]]
     - ["so that", 5]
-    - ["Moses", 9]
+    - ["Moses", [9, name, "Μωσῆς"]]
     - ["and", 10]
     - ["Aaron", 11]
     - ["and", 12]
@@ -266,7 +266,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["made", 2]
     - ["all", 4]
     - ["as many as", 5]
@@ -299,7 +299,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["set up", [2, set-up]]
     - ["the tent,", 4, 5]
     - ["and", 6]
@@ -331,7 +331,7 @@
     - ["[the]"]
     - ["Lord", 19]
     - ["directed", 18]
-    - ["Moses.", [20, unrendered], 21]
+    - ["Moses.", [20, unrendered], [21, name, "Μωσῆς"]]
 
 - verse: 20
   status: draft
@@ -514,7 +514,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Moses", 4]
+    - ["Moses", [4, name, "Μωσῆς"]]
     - ["was not able", 2, 3]
     - ["to go in", 5]
     - ["into", 6]

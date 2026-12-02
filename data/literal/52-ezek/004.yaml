@@ -25,7 +25,7 @@
     - ["upon", 16]
     - ["it", 17]
     - ["city", 18]
-    - ["Jerusalem,", [19, unrendered], 20]
+    - ["Jerusalem,", [19, unrendered], [20, name, "Ἰερουσαλήμ"]]
 
 - verse: 2
   status: draft
@@ -180,7 +180,7 @@
     - ["And", 1]
     - ["into", 2]
     - ["the shutting in", 3, [4, shutting-in, "συγκλεισμός"]]
-    - ["of Jerusalem", 5]
+    - ["of Jerusalem", [5, name, "Ἰερουσαλήμ"]]
     - ["you will prepare", [6, prepare, "ἑτοιμάζω"]]
     - ["your", 9]
     - ["face,", [7, absorbed], 8]
@@ -409,7 +409,7 @@
     - ["prop", [10, prop, "στήριγμα"]]
     - ["of bread", 11]
     - ["in", 12]
-    - ["Jerusalem,", 13]
+    - ["Jerusalem,", [13, name, "Ἰερουσαλήμ"]]
     - ["and", 14]
     - ["they will eat", 15]
     - ["bread", 16]

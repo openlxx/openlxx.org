@@ -161,7 +161,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["related", 2]
     - ["to the father-in-law", 4, [5, father-in-law, "γαμβρός"]]
     - ["all", 6]
@@ -574,7 +574,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Moses", 3]
+    - ["Moses", [3, name, "Μωσῆς"]]
     - ["picked out", [2, pick-out, "ἐπιλέγω"]]
     - ["mighty", [5, mighty, "δυνατός"]]
     - ["men", 4]

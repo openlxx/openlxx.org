@@ -195,7 +195,7 @@
     - ["But", 2]
     - ["when", 1]
     - ["ever", 3]
-    - ["Moses", 5]
+    - ["Moses", [5, name, "Μωσῆς"]]
     - ["was entering", 4]
     - ["into", 6]
     - ["the tent", 7, 8]
@@ -212,7 +212,7 @@
     - ["tent;", [21, absorbed], 22]
     - ["and", 24]
     - ["they were considering", [25, consider, "κατανοέω"]]
-    - ["Moses", 27]
+    - ["Moses", [27, name, "Μωσῆς"]]
     - ["moving away", [26, move-away, "ἄπειμι (II)"]]
     - ["until", 28]
     - ["his", [29, infinitive], 31]
@@ -226,7 +226,7 @@
     - ["But", 2]
     - ["as", 1]
     - ["ever", 3]
-    - ["Moses", 5]
+    - ["Moses", [5, name, "Μωσῆς"]]
     - ["went in", 4]
     - ["into", 6]
     - ["the tent,", 7, 8]
@@ -240,7 +240,7 @@
     - ["of the tent,", 19, 20]
     - ["and", 21]
     - ["he/she/it was speaking", 22]
-    - ["to Moses;", 23]
+    - ["to Moses;", [23, name, "Μωσῆς"]]
 
 - verse: 10
   status: draft

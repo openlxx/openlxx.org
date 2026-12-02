@@ -981,7 +981,7 @@
     - ["man", 26]
     - ["turned again", 21]
     - ["into", 22]
-    - ["Jerusalem", 23]
+    - ["Jerusalem", [23, name, "Ἰερουσαλήμ"]]
     - ["and", 24]
     - ["Judah,", 25]
     - ["into", 27]
@@ -1236,7 +1236,7 @@
     - ["man", 24]
     - ["turned again", 18]
     - ["into", 19]
-    - ["Jerusalem", 20]
+    - ["Jerusalem", [20, name, "Ἰερουσαλήμ"]]
     - ["and", 21]
     - ["into", 22]
     - ["Judah", 23]
@@ -1649,7 +1649,7 @@
     - ["to build", 26]
     - ["the house", 27, 28]
     - ["in", [29, attributive], 30]
-    - ["Jerusalem.", 31]
+    - ["Jerusalem.", [31, name, "Ἰερουσαλήμ"]]
 - word: "2esd.2.6#6"
   english: "Jobab"
   why: "τοῖς υἱοῖς Ἰησοῦε Ἰωβάβ: two family names side by side (Ezra 2:6 Jeshua and Joab); \"Jeshua of Jobab\" made Jobab Jeshua's father."
@@ -1733,7 +1733,7 @@
     - ["one", 19]
     - ["man", 18]
     - ["into", 20]
-    - ["Jerusalem.", 21]
+    - ["Jerusalem.", [21, name, "Ἰερουσαλήμ"]]
 - verse: "2esd.3.2"
   why: "ἀνέστη ὁ Ἰησοῦς ὁ τοῦ Ἰωσεδὲκ καὶ οἱ ἀδελφοὶ αὐτοῦ: the apposition ὁ τοῦ Ἰωσεδέκ belongs to the subject and moves with it; the rules left \"stood up the [one] of Jehozadak and his brothers\", which reads as the object (rule fault ursinia-vff.63 (5), as josh.6.6). Ἰησοῦς is Jeshua the high priest."
   literal:
@@ -2380,7 +2380,7 @@
     - ["kings", 2]
     - ["come to be", 4]
     - ["upon", 5]
-    - ["Jerusalem,", 6]
+    - ["Jerusalem,", [6, name, "Ἰερουσαλήμ"]]
     - ["and", 7]
     - ["prevailing", [8, prevail, "ἐπικρατέω"]]
     - ["over the whole", 9, 10]
@@ -2425,7 +2425,7 @@
     - ["in", [15, attributive], 16]
     - ["Judah", 17]
     - ["and", 18]
-    - ["Jerusalem", 19]
+    - ["Jerusalem", [19, name, "Ἰερουσαλήμ"]]
     - ["in", 20]
     - ["name", 21]
     - ["of God", 22]
@@ -2576,7 +2576,7 @@
     - ["house", 22]
     - ["of God", 23]
     - ["the [one] in", 24, 25]
-    - ["Jerusalem.", 26]
+    - ["Jerusalem.", [26, name, "Ἰερουσαλήμ"]]
     - ["I", 27]
     - ["Darius", [28, name, "Δαρεῖος"]]
     - ["put", 29]

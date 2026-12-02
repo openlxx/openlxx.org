@@ -516,7 +516,7 @@
     - ["and", 39]
     - ["the [ones] residing", 40, 41]
     - ["in", 42]
-    - ["Jerusalem", 43]
+    - ["Jerusalem", [43, name, "Ἰερουσαλήμ"]]
     - ["made", 24]
     - ["to the Lord", 44, 45]
 - verse: "2chr.36.5c"
@@ -1647,7 +1647,7 @@
     - ["Judah", 10]
     - ["and", 11]
     - ["[ones] residing", 12]
-    - ["Jerusalem", 13]
+    - ["Jerusalem", [13, name, "Ἰερουσαλήμ"]]
     - ["and", 14]
     - ["the priests", 15, 16]
     - ["and", 17]
@@ -1680,12 +1680,12 @@
     - ["all", 3]
     - ["the [ones] having been found", 4, [5, find, "εὑρίσκω"]]
     - ["in", 6]
-    - ["Jerusalem", 7]
+    - ["Jerusalem", [7, name, "Ἰερουσαλήμ"]]
     - ["and", 8]
     - ["Benjamin;", 9]
     - ["and", 10]
     - ["the [ones] residing", 12, 13]
-    - ["Jerusalem", 14]
+    - ["Jerusalem", [14, name, "Ἰερουσαλήμ"]]
     - ["made", 11]
     - ["covenant", 15]
     - ["in", 16]
@@ -2014,7 +2014,7 @@
     - ["with", 23]
     - ["the king", 24, 25]
     - ["in", 26]
-    - ["Jerusalem.", 27]
+    - ["Jerusalem.", [27, name, "Ἰερουσαλήμ"]]
 - word: "2chr.9.28#6"
   before: "[was]"
   why: "ἡ ἔξοδος τῶν ἵππων ἐξ Αἰγύπτου: verbless clause."
@@ -2795,7 +2795,7 @@
     - ["fury", [30, absorbed], 31]
     - ["will not drip at all", 27, 28, [29, drip, "στάζω"]]
     - ["in", 33]
-    - ["Jerusalem,", 34]
+    - ["Jerusalem,", [34, name, "Ἰερουσαλήμ"]]
 - word: "2chr.12.12#4"
   sense: be-abashed
   why: "ἐν τῷ ἐντραπῆναι αὐτόν: no object, \"in his being abashed\" (as 12:7), not \"respecting\"."
@@ -3110,7 +3110,7 @@
     - ["of Israel,", 5]
     - ["the [ones] having been found", 6, [7, find, "εὑρίσκω"]]
     - ["in", 8]
-    - ["Jerusalem,", 9]
+    - ["Jerusalem,", [9, name, "Ἰερουσαλήμ"]]
     - ["made", 2]
     - ["the feast", 10, 11]
     - ["of the unleavened", 12, 13]
@@ -3299,7 +3299,7 @@
     - ["upon", 22]
     - ["Judah", 23]
     - ["and", 24]
-    - ["Jerusalem.", 25]
+    - ["Jerusalem.", [25, name, "Ἰερουσαλήμ"]]
 - verse: "2chr.31.13"
   why: "διὰ Χωνενίου καὶ Σεμεεὶ τοῦ ἀδελφοῦ αὐτοῦ: the apposition shares Shimei's case, \"Shimei his brother\"; the rules gave \"Shimei of his brother\", making Shimei the brother's, and an english override cannot remove the possessive's \"of\" (as 2chr.14.2)."
   literal:

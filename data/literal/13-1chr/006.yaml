@@ -130,7 +130,7 @@
     - ["Solomon", [13, name, "Σαλωμών"]]
     - ["built", 12]
     - ["in", 14]
-    - ["Jerusalem.", 15]
+    - ["Jerusalem.", [15, name, "Ἰερουσαλήμ"]]
 
 - verse: 11
   status: draft
@@ -191,7 +191,7 @@
     - ["with", 7]
     - ["Judah", 8]
     - ["and", 9]
-    - ["Jerusalem", 10]
+    - ["Jerusalem", [10, name, "Ἰερουσαλήμ"]]
     - ["in", 11]
     - ["hand", 12]
     - ["of Nebuchadnezzar.", [13, name, "Ναβουχοδονοσόρ"]]
@@ -428,7 +428,7 @@
     - ["built", 13]
     - ["the house", 15, 16]
     - ["in", 17]
-    - ["Jerusalem;", 18]
+    - ["Jerusalem;", [18, name, "Ἰερουσαλήμ"]]
     - ["and", 19]
     - ["they stood", 20]
     - ["according to", 21]

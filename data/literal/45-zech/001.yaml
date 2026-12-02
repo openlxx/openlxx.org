@@ -297,7 +297,7 @@
     - ["until", 10]
     - ["what", 11]
     - ["will you not have mercy on at all", 12, 13, [14, have-mercy, "ἐλεέω"]]
-    - ["Jerusalem", [15, unrendered], 16]
+    - ["Jerusalem", [15, unrendered], [16, name, "Ἰερουσαλήμ"]]
     - ["and", 17]
     - ["the cities", 18, 19]
     - ["of Judah,", 20]
@@ -340,7 +340,7 @@
     - ["[the] Lord Almighty", 15, 16]
     - ["says,", 14]
     - ["I have been zealous", [17, be-zealous, "ζηλόω"]]
-    - ["Jerusalem", [18, unrendered], 19]
+    - ["Jerusalem", [18, unrendered], [19, name, "Ἰερουσαλήμ"]]
     - ["and", 20]
     - ["Zion", [21, unrendered], [22, name, "Σειών"]]
     - ["great", 24]
@@ -379,7 +379,7 @@
     - ["says,", 4]
     - ["I will gaze", [6, gaze, "ἐπιβλέπω"]]
     - ["upon", 7]
-    - ["Jerusalem", 8]
+    - ["Jerusalem", [8, name, "Ἰερουσαλήμ"]]
     - ["in", 9]
     - ["compassion,", [10, compassion, "οἰκτιρμός"]]
     - ["and", 11]
@@ -394,7 +394,7 @@
     - ["measure", 22]
     - ["will be stretched out", [23, stretch-out, "ἐκτείνω"]]
     - ["upon", 24]
-    - ["Jerusalem", 25]
+    - ["Jerusalem", [25, name, "Ἰερουσαλήμ"]]
     - ["further.", 26]
 
 - verse: 17
@@ -426,7 +426,7 @@
     - ["Zion", [26, unrendered], [27, name, "Σειών"]]
     - ["and", 28]
     - ["will prefer", [29, prefer, "αἱρετίζω"]]
-    - ["Jerusalem.", [30, unrendered], 31]
+    - ["Jerusalem.", [30, unrendered], [31, name, "Ἰερουσαλήμ"]]
 
 - verse: 18
   status: draft
@@ -468,7 +468,7 @@
     - ["and", 25]
     - ["Israel", [26, unrendered], 27]
     - ["and", 28]
-    - ["Jerusalem.", 29]
+    - ["Jerusalem.", [29, name, "Ἰερουσαλήμ"]]
 
 - verse: 20
   status: draft

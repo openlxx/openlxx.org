@@ -505,7 +505,7 @@
     - ["to", [20, to]]
     - ["me", 21]
     - ["from", 22]
-    - ["Jerusalem", 23]
+    - ["Jerusalem", [23, name, "Ἰερουσαλήμ"]]
     - ["came", 17]
     - ["saying,", 24]
     - ["The city", 26, 27]
