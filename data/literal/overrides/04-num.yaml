@@ -568,9 +568,6 @@
 - word: "num.2.17#19"
   sense: also
   why: "οὕτως καὶ ἐξαροῦσιν: \"so also they will set out\"."
-- word: "num.9.1#14"
-  tag: "A-DSN"
-  why: "τῷ δευτέρῳ with neuter ἔτει, \"in the second year\"; the form row has only the masculine."
 - word: "num.9.7#8"
   after: "[are]"
   why: "Ἡμεῖς ἀκάθαρτοι: a nominal clause, \"We unclean\" does not read."
@@ -900,10 +897,6 @@
 - word: "num.11.14#9"
   sense: because
   why: "ὅτι gives the reason."
-- word: "num.11.16#12"
-  sense: elder
-  tag: "N-GPM"
-  why: "οἱ πρεσβύτεροι Ἰσραήλ, the elders as an office, not the older ones; read as a noun (as exod.17.5#15), else \"the elder Israel\"."
 - word: "num.11.16#21"
   sense: elder
   tag: "N-NPM"
@@ -925,8 +918,9 @@
   english: "him/it"
   why: "τοῦ ἐπ’ αὐτῷ: the spirit upon Moses; the nearest noun πνεύματος gave \"it\"."
 - word: "num.11.25#25"
+  tag: "A-APM"
   sense: elder
-  why: "As num.11.16#12."
+  why: "τοὺς ἑβδομήκοντα ἄνδρας τοὺς πρεσβυτέρους: attributive to ἄνδρας, \"the seventy elder men\" (the office, as num.11.16#12), not a second noun \"the men the elders\"."
 - word: "num.11.28#13"
   sense: master
   why: "Joshua addresses Moses: a human lord."

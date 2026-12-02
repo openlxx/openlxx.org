@@ -506,6 +506,9 @@
   why: "δέκα τριῶν ἐτῶν: τριῶν agrees with ἐτῶν, \"ten three\", not \"ten of three\"."
 
 # Genesis 18
+- word: "gen.18.11#5"
+  tag: "A-NPM-C"
+  why: "Ἀβραὰμ δὲ καὶ Σάρρα πρεσβύτεροι προβεβηκότες ἡμερῶν: a predicate of age, \"older\", not the office \"elders\" the plural form row gives."
 - word: "gen.18.1#9"
   english: "[of]"
   why: "τῇ δρυὶ τῇ Μαμβρή: the second article joins the name to the oak, not a dative \"to Mamre\"."
@@ -1775,9 +1778,6 @@
 - word: "gen.47.9#31"
   sense: into
   why: "ἀφίκοντο εἰς τὰς ἡμέρας: \"reach into the days\", not ἡμέρα's \"for\"."
-- word: "gen.47.18#14"
-  tag: "A-DSN"
-  why: "Agrees with ἔτει, as #13."
 - word: "gen.47.18#48"
   english: "[anything] rather than"
   why: "οὐχ ὑπολείπεται ἡμῖν ... ἀλλ’ ἢ τὸ ἴδιον σῶμα: nothing is left but our bodies; the phrase's bare \"rather\" would deny it (as 28:17)."
@@ -3304,7 +3304,6 @@
   after: "[is]"
   why: "ἰδοὺ αὐτὸς ὀπίσω ἡμῶν: verbless."
 - word: "gen.32.20#20"
-  tag: "T-DPN"
   english: "the [ones]"
   why: "τοῖς δώροις τοῖς προπορευομένοις: the attributive article agrees with δώροις; the helper \"to\" does not belong under ἐν."
 - word: "gen.32.21#4"

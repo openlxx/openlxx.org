@@ -80,10 +80,6 @@
 - word: "4kgdms.19.2#2"
   subject: "he/she/it"
   why: "ἀπέστειλεν Ἐλιακεὶμ τὸν οἰκονόμον: Eliakim is the one sent (object), not the sender; \"And sent Eliakim\" read as Eliakim sending."
-- word: "4kgdms.19.2#12"
-  tag: "A-APM"
-  sense: elder
-  why: "τοὺς πρεσβυτέρους τῶν ἱερέων: the elders of the priests, the office, not the comparative \"the older\" (ursinia-vff.63)."
 - word: "4kgdms.19.3#13"
   after: "[is]"
   why: "Ἡμέρα θλίψεως ... ἡ ἡμέρα αὕτη is verbless: \"Day of affliction ... [is] this day\"."
@@ -156,10 +152,6 @@
 - word: "4kgdms.19.23#3"
   sense: messenger
   why: "ἐν χειρὶ ἀγγέλων σου: Sennacherib's human messengers."
-- word: "4kgdms.19.23#23"
-  lemma: "Λίβανος"
-  tag: "N-GSM"
-  why: "τοῦ Λιβάνου: Lebanon, the name; the lowercase form (frankincense) matched it (as Josh 11:17)."
 - word: "4kgdms.19.23#30"
   english: "his/its"
   why: "τῆς κέδρου αὐτοῦ: Lebanon's cedar; the indeclinable-name rule made the place a person (\"his\"), so the open form."
@@ -169,12 +161,6 @@
 - word: "4kgdms.19.23#38"
   sense: midst
   why: "εἰς μέσον δρυμοῦ: into [the] midst of the thicket, not \"between\" (as 2 Kgdms 6:17)."
-- word: "4kgdms.19.24#4"
-  tag: "V-2AAI-1S"
-  why: "ἐγὼ ἔψυξα καὶ ἔπιον: first singular, joined to ἔψυξα; \"they drank\" was a wrong person."
-- word: "4kgdms.19.25#3"
-  tag: "V-2AAI-1S"
-  why: "ἔπλασα αὐτήν, συνήγαγον αὐτήν: first singular beside ἔπλασα; \"they gathered\" was a wrong person."
 - word: "4kgdms.19.28#11"
   subject: ""
   why: "τὸ στρῆνός σου ἀνέβη: the wantonness is the subject; \"he/she/it\" added a second one."
@@ -362,9 +348,6 @@
   sense: not
   before: "[are]"
   why: "οὐχὶ ταῦτα γεγραμμένα ...; a verbless question expecting yes: \"[are] not these written\"."
-- word: "4kgdms.13.10#5"
-  tag: "A-DSN"
-  why: "ἑβδόμῳ agrees with ἔτει."
 - word: "4kgdms.13.10#11"
   subject: ""
   why: "ἐβασίλευσεν Ἰωὰς υἱὸς Ἰωαχάς: kept in Greek order so the father's name is not \"reigned over Jehoahaz\" (rule fault ursinia-vff.63 (1))."
@@ -402,9 +385,6 @@
 - word: "4kgdms.14.6#9"
   subject: "it"
   why: "καθὼς γέγραπται: a true impersonal, \"it has been written\"."
-- word: "4kgdms.14.9#16"
-  lemma: "Λίβανος"
-  why: "ἐν τῷ Λιβάνῳ: Lebanon (capital in Swete), not λίβανος \"frankincense\"; the lowercase form row matched it."
 - word: "4kgdms.14.9#24"
   lemma: "Λίβανος"
   why: "Lebanon, as #16."
@@ -716,10 +696,6 @@
     - ["or", [14, or, "ἤ"]]
     - ["from", 15]
     - ["vat?", 16]
-- word: "4kgdms.6.32#10"
-  sense: elder
-  english: "elders"
-  why: "Plural: the comparative tag kept the singular gloss. οἱ πρεσβύτεροι: the elders sitting with Elisha, an office, not \"the older\"."
 - word: "4kgdms.6.32#23"
   sense: messenger
   why: "τὸν ἄγγελον: the king's human messenger."
@@ -892,9 +868,6 @@
     - ["the Thesbites", 17, [18, name, "Θεσβίτης"]]
     - ["this", 19]
     - ["is.", 20]
-- word: "4kgdms.1.14#13"
-  tag: "A-APM"
-  why: "τοὺς πρώτους: the plain ordinal; the superlative tag gave \"most first\" (also a form row now)."
 - word: "4kgdms.1.18a#16"
   english: "of Iosaphath"
   why: "Ἰωσαφὰθ βασιλέως Ἰούδα: the year of Jehoshaphat king of Judah; the name took no helper and βασιλέως took \"of\" (rule fault: indeclinable name + declined title in the genitive)."
@@ -1292,9 +1265,6 @@
 - word: "4kgdms.22.11#16"
   english: "himself/itself"
   why: "τὰ ἱμάτια ἑαυτοῦ: the king's own garments; \"itself\" took the law, the nearest noun; the open form."
-- word: "4kgdms.22.13#24"
-  tag: "T-GSN"
-  why: "τοῦ βιβλίου τοῦ εὑρεθέντος τούτου: the article agrees with βιβλίου, neuter."
 - word: "4kgdms.22.13#25"
   tag: "V-APP-GSN"
   why: "As #24."
@@ -1307,13 +1277,6 @@
 - word: "4kgdms.22.14#37"
   english: "her/it"
   why: "πρὸς αὐτήν: to Huldah; \"it\" took μασενά, the nearest noun; the open form."
-- word: "4kgdms.23.1#17"
-  tag: "A-APM"
-  sense: elder
-  why: "Not the comparative here: τοὺς πρεσβυτέρους Ἰούδα: the elders of Judah, an office; \"the older than Judah\" was false (as 6:32)."
-- word: "4kgdms.23.2#45"
-  tag: "T-GSN"
-  why: "τοῦ βιβλίου τῆς διαθήκης τοῦ εὑρεθέντος: the article agrees with βιβλίου, neuter (as 22:13)."
 - word: "4kgdms.23.2#46"
   tag: "V-APP-GSN"
   why: "As #45."
@@ -1328,7 +1291,6 @@
   tag: "ADV"
   why: "οὗ ... ἐκεῖ: where the women were weaving."
 - word: "4kgdms.23.7#17"
-  lemma: "χεττιείν"
   tag: "N-OI"
   why: "χεττιεὶν, lowercase and indeclinable in Swete: a foreign word left untranslated, what the women wove for the grove; not the people Χεττιείν."
 - verse: "4kgdms.23.11"
@@ -1638,15 +1600,11 @@
   after: "[was]"
   why: "αὐτὸς ἐνιαυτὸς ἐννεακαιδέκατος: \"it [was] year nineteenth\"; \"he year\" gave the year a person."
 - word: "4kgdms.25.14#6"
-  lemma: "ἰαμείν"
   tag: "N-OI"
   why: "ἰαμεὶν, lowercase in Swete: a foreign word left untranslated, one of the bronze vessels listed between τοὺς λέβητας and τὰς φιάλας; not the name Ἰαμείν."
 - word: "4kgdms.25.16#17"
   before: "[there]"
   why: "οὐκ ἦν σταθμὸς τοῦ χαλκοῦ: existential, \"[there] was not balance\"."
-- word: "4kgdms.25.17#16"
-  tag: "A-ASN"
-  why: "τὸ χαλκοῦν agrees with τὸ χωθάρ, neuter."
 - word: "4kgdms.25.17#35"
   sense: same
   english: "same [things]"
@@ -2246,10 +2204,6 @@
 - word: "4kgdms.10.1#5"
   after: "[were]"
   why: "Καὶ τῷ Ἀχαὰβ ἑβδομήκοντα υἱοί is verbless."
-- word: "4kgdms.10.1#23"
-  tag: "A-APM"
-  sense: elder
-  why: "τοὺς πρεσβυτέρους: the elders of the city, an office (as 19:2)."
 - word: "4kgdms.10.2#17"
   sense: master
   why: "οἱ υἱοὶ τοῦ κυρίου ὑμῶν: the sons of Ahab, the rulers' human lord."
@@ -2262,10 +2216,6 @@
 - word: "4kgdms.10.3#29"
   sense: master
   why: "τοῦ οἴκου τοῦ κυρίου ὑμῶν: Ahab's house."
-- word: "4kgdms.10.5#14"
-  tag: "A-NPM"
-  sense: elder
-  why: "οἱ πρεσβύτεροι: the elders, as 10:1."
 - word: "4kgdms.10.5#23"
   after: "[are]"
   why: "Παῖδές σου ἡμεῖς is verbless."

@@ -113,9 +113,6 @@
     - ["by", [32, by]]
     - ["us", 33]
     - ["blamelessly.", 35]
-- word: "esth.3.13e#20"
-  tag: "T-DPN"
-  why: "τοῖς ἡμετέροις πράγμασιν \"to our matters\": article and possessive agree with the neuter noun."
 - word: "esth.3.13e#21"
   tag: "S-1PDPN"
   why: "τοῖς ἡμετέροις πράγμασιν: the possessive agrees with the neuter πράγμασιν; the masculine reading gave \"to our [ones] to matters\"."
@@ -166,15 +163,9 @@
 - word: "esth.4.7#13"
   tag: "N-NSM"
   why: "ἣν ἐπηγγείλατο Ἁμὰν τῷ βασιλεῖ: Haman is the subject; the rules took him as in apposition with τῷ βασιλεῖ, \"promised Haman the king\", making Haman the king (false)."
-- word: "esth.4.7#18"
-  lemma: "γάζα"
-  why: "εἰς τὴν γάζαν: the royal hoard (treasury), not the city Gaza the New Testament form gives."
 - word: "esth.4.11#3"
   tag: "N-NPN"
   why: "Τὰ ἔθνη πάντα τῆς βασιλείας γινώσκει: the nations are the subject of the singular verb (neuter plural), not its object."
-- word: "esth.4.11#4"
-  tag: "A-NPN"
-  why: "πάντα agrees with the subject τὰ ἔθνη."
 - word: "esth.4.11#29"
   english: "to whom"
   why: "πλὴν ᾧ ἐκτείνει ὁ βασιλεύς: a dative relative of the person (πᾶς ἄνθρωπος ἢ γυνή), \"to whom\"; the rules gave \"which\" with no \"to\"."
@@ -485,7 +476,6 @@
     - ["the [ones] seeing", 35, 36]
     - ["her.", 37]
 - word: "esth.2.16#8"
-  tag: "T-DSM"
   english: "in the"
   why: "τῷ δωδεκάτῳ μηνί: the dative of time, \"in the twelfth month\" (as ἔτει \"in\"); the article and adjective are masculine with μήν, not neuter."
 - word: "esth.2.16#9"
@@ -1024,9 +1014,6 @@
 - word: "esth.4.17o#4"
   before: "[is]"
   why: "ὅτι κίνδυνός μου ἐν χειρί μου: verbless; \"that my danger in my hand\" does not read."
-- word: "esth.4.17p#2"
-  tag: "V-IAI-1S"
-  why: "ἐγὼ ἤκουον: with ἐγώ, \"I was hearing\"; the only reading (New Testament) is third plural, \"I were hearing\"."
 - word: "esth.4.17t#1"
   sense: remove
   why: "ἐξᾶραι ὁρισμὸν στόματός σου: to remove (do away with) the decree of your mouth, not \"uplift\"."
@@ -1048,9 +1035,6 @@
 - word: "esth.4.17aa#23"
   lemma: "βδελύσσομαι"
   why: "As C:26#8: \"I abhor it\"."
-- word: "esth.4.17bb#15"
-  tag: "V-2AAI-1S"
-  why: "οὐδὲ ἔπιον οἶνον σπονδῶν: Esther speaking (ἐδόξασα before), \"nor did I drink\"; not \"they\"."
 # Esther 8:12a-x (addition E) (review 2026-11-29)
 - verse: "esth.8.12a"
   why: "The letter's address: τοῖς ... χωρῶν ἄρχουσι is \"to the rulers of countries\" (the article belongs to ἄρχουσι), and τοῖς τὰ ἡμέτερα φρονοῦσι \"to the [ones] thinking our [things]\"; the rules gave \"to the our [things] to thinking\" and \"to rulers\" cut off from its article (rule fault: article separated from its participle or noun by a long phrase)."

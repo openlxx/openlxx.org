@@ -3,9 +3,6 @@
 # - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
 #   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
 
-- word: "dan-th.10.1#3"
-  tag: "A-DSN"
-  why: "ἐν ἔτει τρίτῳ: neuter, agreeing with ἔτει; the masculine row (Gen) broke the agreement and gave \"year to third\"."
 - word: "dan-th.10.1#11"
   english: "of whom"
   why: "οὗ τὸ ὄνομα: the relative's antecedent is Δανιήλ, a person; the rules gave \"of which\"."
@@ -295,9 +292,6 @@
 - word: "dan-th.8.5#27"
   tag: "PREP"
   why: "μέσον τῶν ὀφθαλμῶν: μέσον as a preposition with the genitive, \"between his eyes\", not \"between of\"."
-- word: "dan-th.8.15#12"
-  tag: "V-IAI-1S"
-  why: "ἐγὼ Δανιήλ ... καὶ ἐζήτουν σύνεσιν: Daniel sought, first singular."
 - word: "dan-th.8.16#13"
   tag: "N-VSM"
   why: "Γαβριήλ, συνέτισον: Gabriel is addressed, not the one who speaks (as OG 8:16)."
@@ -337,12 +331,6 @@
 - word: "dan-th.8.26#18"
   sense: because
   why: "σφράγισον τὴν ὅρασιν, ὅτι εἰς ἡμέρας πολλάς: the reason for sealing."
-- word: "dan-th.8.27#10"
-  tag: "V-IAI-1S"
-  why: "ἐγὼ Δανιὴλ ... ἀνέστην καὶ ἐποίουν: Daniel did the king's works, first singular."
-- word: "dan-th.8.27#16"
-  tag: "V-IAI-1S"
-  why: "καὶ ἐθαύμαζον τὴν ὅρασιν: Daniel marveled, first singular."
 # Daniel 6
 - word: "dan-th.6.1#6"
   subject: "he/she/it"
@@ -1122,12 +1110,6 @@
     - ["my", 15]
     - ["lord", [13, absorbed], [14, master]]
     - ["the king,", 16, 17]
-- word: "dan-th.9.1#2"
-  tag: "T-DSN"
-  why: "Ἐν τῷ πρώτῳ ἔτει: neuter, agreeing with ἔτει; read as masculine the helpers split, \"the first on year\" (as dan.9.2#1)."
-- word: "dan-th.9.1#3"
-  tag: "A-DSN"
-  why: "πρώτῳ agrees with ἔτει (neuter), as dan-th.9.1#2."
 - word: "dan-th.9.3#10"
   english: "to"
   why: "τοῦ ἐκζητῆσαι: the genitive articular infinitive of purpose after ἔδωκα τὸ πρόσωπον; after the noun θεόν the rule gave \"the Lord God of seeking out\", as if God's attribute (rule fault)."
@@ -1222,9 +1204,6 @@
 - word: "dan-th.9.20#28"
   english: "my"
   why: "τοῦ κυρίου θεοῦ μου: θεοῦ in apposition, \"the Lord my God\" (as dan.9.20#25)."
-- word: "dan-th.9.20#33"
-  tag: "A-GSN"
-  why: "τοῦ ὄρους τοῦ ἁγίου: ἁγίου agrees with ὄρους (neuter), \"the holy mountain\"."
 - word: "dan-th.9.21#11"
   english: "Gabriel"
   why: "ἀνὴρ Γαβριήλ: the name in apposition, \"man Gabriel\", not \"man of Gabriel\"."
@@ -1810,9 +1789,6 @@
 - word: "dan-th.7.15#3"
   tag: "N-NSN"
   why: "Ἔφριξεν τὸ πνεῦμά μου: my spirit shuddered, the subject."
-- word: "dan-th.7.15#17"
-  tag: "V-IAI-3P"
-  why: "αἱ ὁράσεις ... ἐτάρασσόν με: the visions troubled me; third plural, not \"I\"."
 - word: "dan-th.7.16#2"
   tag: "V-2AAI-1S"
   why: "προσῆλθον: Daniel goes to one of those standing (7:15 ἐγὼ Δανιήλ), first singular."
@@ -2136,9 +2112,6 @@
 - word: "dan-th.5.31#3"
   english: "the"
   why: "Δαρεῖος ὁ Μῆδος: the article before the people's name, \"Darius the Mede\" (as Ἐφρὼν ὁ Χετταῖος); \"Mede\" does not end -ite/-ian, so the rule left it unrendered."
-- word: "dan-th.2.1#4"
-  tag: "T-DSN"
-  why: "ἐν τῷ ἔτει τῷ δευτέρῳ: the article agrees with ἔτει (neuter), \"in the second year\" (as dan.2.1#5)."
 - word: "dan-th.2.1#14"
   tag: "N-NSN"
   why: "ἐξέστη τὸ πνεῦμα αὐτοῦ: the spirit is the subject of the intransitive ἐξέστη."
@@ -2345,9 +2318,6 @@
     - ["he/she/it said", 16]
     - ["to libate", [17, libate, "σπένδω"]]
     - ["to him.", 18]
-- word: "dan-th.11.1#5"
-  tag: "A-DSN"
-  why: "ἐν ἔτει πρώτῳ: πρώτῳ agrees with the neuter ἔτει (as dan.9.2#2); read as masculine it stood alone and took a helper, \"in year on first\"."
 - verse: "dan-th.11.6"
   why: "παραδοθήσεται αὕτη καὶ οἱ φέροντες αὐτήν: the rules moved the subject before the verb but left the participle's object behind, \"the [ones] carrying will be handed over her/it\" (rule fault: a participle's object in a moved subject). τὸ σπέρμα αὐτοῦ is the subject of the intransitive στήσεται. The αὐτήν pronouns open, \"her/it\": the rule took ἰσχύος, the daughter is as near. Otherwise as generated."
   literal:

@@ -178,10 +178,6 @@
 - word: "2kgdms.12.15#21"
   subject: "he/she/it"
   why: "ἠρρώστησεν: the child fell sick, not the Lord of the clause before."
-- word: "2kgdms.12.17#6"
-  sense: elder
-  english: "elders"
-  why: "οἱ πρεσβύτεροι τοῦ οἴκου: the elders of the household."
 - word: "2kgdms.12.17#10"
   english: "him/it"
   why: "ἐγεῖραι αὐτόν: David; the nearest noun is the house."
@@ -816,10 +812,6 @@
 - word: "2kgdms.5.1#20"
   before: "[are]"
   why: "ὀστᾶ σου καὶ σάρκες σου ἡμεῖς: a verbless clause; \"your bones and your fleshes we\" does not read."
-- word: "2kgdms.5.3#5"
-  tag: "N-NPM"
-  sense: elder
-  why: "οἱ πρεσβύτεροι Ἰσραήλ: the elders, the adjective used as a noun, not \"the older\"; read as a noun it takes Israel as its genitive and moves as the subject."
 - word: "2kgdms.5.3#17"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Δαυείδ: King David in apposition, not \"the king of David\" (rule fault: a name after an articular title noun is read as its genitive)."
@@ -1228,24 +1220,6 @@
 - word: "2kgdms.4.8#33"
   sense: master
   why: "τῷ κυρίῳ βασιλεῖ: Rechab and Baanah to David, \"to the lord king\", a human lord (kyrios-check)."
-- verse: "2kgdms.3.17"
-  why: "πρὸς τοὺς πρεσβυτέρους Ἰσραὴλ λέγων: the capital name after the adjective-tagged πρεσβύτερος was taken as the start of speech (\"to the elders, Of Israel saying\"); it is their genitive, the elders of Israel (sense elder, as in Exodus 17:5)."
-  literal:
-    - ["And", 1]
-    - ["Abenner", [3, name, "Ἀβεννήρ"]]
-    - ["said", 2]
-    - ["to", [4, to]]
-    - ["the elders", 5, [6, elder]]
-    - ["of Israel", 7]
-    - ["saying,", 8]
-    - ["Yesterday", 9]
-    - ["and", 10]
-    - ["third", 11]
-    - ["you were seeking", 12]
-    - ["Dauid", [13, unrendered], 14]
-    - ["to reign", 15]
-    - ["upon", 16]
-    - ["you.", 17]
 - word: "2kgdms.3.21#13"
   sense: master
   why: "τὸν κύριόν μου τὸν βασιλέα: Abner to David, a human lord."
@@ -1384,9 +1358,6 @@
 - word: "2kgdms.1.4#21"
   subject: ""
   why: "πολλοί after the verb is its subject; \"they have fallen many\" gave a second subject. Rule fault: an anarthrous nominative adjective subject after its verb is not moved."
-- word: "2kgdms.1.6#5"
-  tag: "T-NSN"
-  why: "τὸ ἀπαγγέλλον agrees with the subject τὸ παιδάριον, \"the lad, the [one] reporting\", not an object of εἶπεν."
 - word: "2kgdms.1.6#6"
   tag: "V-PAP-NSN"
   why: "Nominative with τὸ παιδάριον, as the article before it."
@@ -1412,9 +1383,6 @@
   tag: "A-ASN"
   sense: diadem
   why: "τὸ βασίλειον, the neuter as a noun: the royal headband on Saul's head, the object of ἔλαβον."
-- word: "2kgdms.1.10#21"
-  tag: "T-ASN"
-  why: "The article of τὸ ἐπὶ τὴν κεφαλήν agrees with the accusative τὸ βασίλειον."
 - word: "2kgdms.1.10#33"
   english: "his/its"
   why: "τοῦ βραχίονος αὐτοῦ: Saul's arm; the nearest noun (the diadem, the head) gave \"its\", so the open form."
@@ -1731,10 +1699,6 @@
 - word: "2kgdms.17.4#2"
   after: "[was]"
   why: "εὐθὴς ὁ λόγος: a verbless clause."
-- word: "2kgdms.17.4#13"
-  tag: "N-GPM"
-  sense: elder
-  why: "τῶν πρεσβυτέρων Ἰσραήλ: the elders of Israel, not \"the older Israel\"."
 - word: "2kgdms.17.5#10"
   english: "the"
   why: "τὸν Ἀραχεί: the article of the gentilic, \"Hushai the Archite\"."
@@ -1763,10 +1727,6 @@
   lemma: "οὗ"
   tag: "ADV"
   why: "οὗ ἐάν: the adverb \"where\", not the relative."
-- word: "2kgdms.17.15#22"
-  tag: "N-DPM"
-  sense: elder
-  why: "τοῖς πρεσβυτέροις Ἰσραήλ: the elders of Israel, not \"the older Israel\"."
 - word: "2kgdms.17.17#24"
   tag: "N-DSM"
   why: "τῷ βασιλεῖ Δαυείδ: the name is in apposition to the dative, \"to the king David\", not \"of David\"."
@@ -2084,14 +2044,6 @@
 - word: "2kgdms.15.35#12"
   subject: "it"
   why: "καὶ ἔσται πᾶν ῥῆμα ..., καὶ ἀναγγελεῖς: the Hebraic \"and it will be\" (as καὶ ἔσται ὅταν); with no subject \"and will be\" did not read."
-- word: "2kgdms.16.1#32"
-  lemma: "φοῖνιξ"
-  tag: "N-NPM"
-  why: "ἑκατὸν φοίνικες beside raisins and loaves: dates, the palm's fruit, not Phoenicians; lowercase in Swete. An override, since a form row would also catch Deuteronomy 3:9 Φοίνικες."
-- word: "2kgdms.16.2#26"
-  lemma: "φοῖνιξ"
-  tag: "N-NPM"
-  why: "οἱ φοίνικες εἰς βρῶσιν: the dates of 16:1, food, not Phoenicians."
 - word: "2kgdms.16.3#10"
   sense: master
   why: "ὁ υἱὸς τοῦ κυρίου σου: Ziba's master Saul (Mephibosheth his grandson)."
@@ -2557,22 +2509,12 @@
 - word: "2kgdms.19.11#4"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Δαυείδ: apposition to the subject, as 16:5."
-- word: "2kgdms.19.11#17"
-  tag: "N-APM"
-  sense: elder
-  why: "τοὺς πρεσβυτέρους Ἰούδα: the elders of Judah, an office; as a comparative the rules gave \"older than Judah\" (false)."
-- word: "2kgdms.19.11#22"
-  tag: "V-PNI-2P"
-  why: "Ἵνα τί γίνεσθε ἔσχατοι: a question, the indicative \"why do you come to be\", not the imperative."
 - word: "2kgdms.19.12#3"
   after: "[are]"
   why: "ἀδελφοί μοι ὑμεῖς: a verbless clause."
 - word: "2kgdms.19.12#9"
   after: "[are]"
   why: "ὀστᾶ μου καὶ σάρκες μου ὑμεῖς: a verbless clause."
-- word: "2kgdms.19.12#12"
-  tag: "V-PNI-2P"
-  why: "ἵνα τί γίνεσθε: the indicative in a question, as 19:11."
 - word: "2kgdms.19.13#5"
   sense: not
   why: "Οὐχὶ ὀστοῦν μου ... σύ; a question expecting yes, \"not my bone ...?\"; \"No\" denied it (as 16:19)."

@@ -143,9 +143,6 @@
 - word: "judg.1.36#5"
   after: "[was]"
   why: "καὶ τὸ ὅριον τοῦ Ἀμορραίου ἀπὸ ..., verbless: \"the border of the Amorite [was] from ...\"."
-- word: "judg.2.1#30"
-  tag: "V-2AAI-1S"
-  why: "εἰσήγαγον in the Lord's speech (Ἀνεβίβασα ... ὤμοσα ... εἶπα): \"I brought in\", not \"they\"."
 - word: "judg.2.2#19"
   after: "[things]"
   why: "τὰ γλυπτὰ αὐτῶν, the adjective as a noun: \"their graven [things]\"."
@@ -283,10 +280,6 @@
 - word: "judg.3.1#16"
   after: "[ones]"
   why: "πάντας τοὺς μὴ ἐγνωκότας: the article with a participle after μή gets no \"[ones]\" by rule; \"all the not having known\" does not read."
-- word: "judg.3.3#19"
-  lemma: "Λίβανος"
-  tag: "N-ASM"
-  why: "τὸν Λίβανον: the range Lebanon (capital in Swete), not λίβανος \"frankincense\"; an override, since a form row would also catch the lowercase word."
 - word: "judg.3.10#8"
   subject: "he/she/it"
   why: "καὶ ἔκρινεν after πνεῦμα Κυρίου: without a pronoun it reads as the spirit judging; the subject is open."
@@ -336,9 +329,6 @@
 - word: "judg.4.3#8"
   sense: because
   why: "ὅτι ἐννακόσια ἅρματα ... ἦν αὐτῷ: the reason Israel cried out."
-- word: "judg.4.5#5"
-  lemma: "φοῖνιξ"
-  why: "ὑπὸ φοίνικα: under a palm tree, not the people of Phoenicia."
 - word: "judg.4.8#17"
   sense: because
   why: "ὅτι οὐκ οἶδα: Barak's reason."
@@ -601,9 +591,6 @@
 - word: "judg.6.8#11"
   subject: "he/she/it"
   why: "καὶ εἶπεν αὐτοῖς: the prophet speaks; with no pronoun it read as the Lord speaking (kai-joined-after-another-person)."
-- word: "judg.6.9#15"
-  tag: "V-2AAI-1S"
-  why: "ἐξέβαλον inside the Lord's speech beside ἐρρυσάμην and ἔδωκα: \"I cast out\", not \"they\"."
 - word: "judg.6.15#8"
   sense: master
   why: "κύριέ μου, Gideon to the angel he takes for a man: a courteous \"my lord\"."
@@ -734,18 +721,10 @@
 - word: "judg.8.14#3"
   tag: "N-ASN"
   why: "παιδάριον, the object of συνέλαβεν: the rules made the lad the subject."
-- word: "judg.8.14#22"
-  tag: "N-GPM"
-  sense: elder
-  why: "τῶν πρεσβυτέρων αὐτῶν: the elders of Succoth, with the rulers."
 - word: "judg.8.15#19"
   sense: question
   after: "[Is]"
   why: "Μὴ χεὶρ ... ἐν χειρί σου, ὅτι δώσομεν ...; quoting 8:6; as there."
-- word: "judg.8.16#4"
-  tag: "N-APM"
-  sense: elder
-  why: "τοὺς πρεσβυτέρους τῆς πόλεως: the elders of 8:14."
 - word: "judg.8.18#6"
   tag: "N-ASM"
   why: "πρὸς Ζέβεε καὶ Σελμανά: both addressed; the rules made Zalmunna the speaker (\"and also Zalmunna said\")."
@@ -967,10 +946,6 @@
 - word: "judg.9.14#5"
   tag: "N-NPN"
   why: "πάντα τὰ ξύλα: the subject of εἶπαν; read as the object, the trees were what was said."
-- word: "judg.9.15#36"
-  lemma: "Λίβανος"
-  tag: "N-GSM"
-  why: "τοῦ Λιβάνου: Lebanon, the name; the lowercase form row λιβάνου (Leviticus, frankincense) matched it."
 - word: "judg.9.16#10"
   sense: make-king
   why: "ἐβασιλεύσατε τὸν Ἀβειμέλεχ: transitive, \"made Abimelech king\"."
@@ -1270,33 +1245,13 @@
 - word: "judg.11.3#14"
   sense: group-together
   why: "συνεστράφησαν πρὸς Ἰεφθάε ἄνδρες κενοί: men gathered to him, not twisted."
-- word: "judg.11.5#4"
-  tag: "N-NPM"
-  sense: elder
-  why: "οἱ πρεσβύτεροι Γαλαάδ: the elders of Gilead, an office."
-- word: "judg.11.7#5"
-  tag: "N-DPM"
-  sense: elder
-  why: "τοῖς πρεσβυτέροις Γαλαάδ: the elders of Gilead; as the adjective the rules read Γαλαάδ as the start of the speech."
 - word: "judg.11.7#7"
   sense: not
   why: "Οὐχὶ ὑμεῖς ἐμισήσατέ με ...; a question expecting yes, not the answer \"No\"."
-- word: "judg.11.8#4"
-  tag: "N-NPM"
-  sense: elder
-  why: "οἱ πρεσβύτεροι Γαλαάδ: the elders of Gilead."
-- word: "judg.11.9#6"
-  tag: "N-APM"
-  sense: elder
-  why: "τοὺς πρεσβυτέρους Γαλαάδ: the elders of Gilead."
 - word: "judg.11.10#4"
   tag: "N-NPM"
   sense: elder
   why: "οἱ πρεσβύτεροι Γαλαάδ: the elders of Gilead."
-- word: "judg.11.11#6"
-  tag: "N-GPM"
-  sense: elder
-  why: "τῶν πρεσβυτέρων Γαλαάδ: the elders of Gilead."
 - word: "judg.11.12#4"
   sense: messenger
   why: "ἀγγέλους sent by Jephthah: human messengers."

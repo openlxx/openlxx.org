@@ -72,7 +72,7 @@ import {
   uPlus,
   unitSense,
 } from "./literal-units.js";
-import { isCharAlphabetic, isCharLowerCase } from "./guile.js";
+import { isCharAlphabetic, isCharLowerCase, isCharUpperCase } from "./guile.js";
 import type { WordRow } from "./translation.js";
 
 const KAI = ["και", "καὶ", "καί"];
@@ -110,13 +110,19 @@ const lsetDifference = (xs: Reading[], ys: Reading[]): Reading[] =>
  * `word-readings`: candidate readings of word row W: an override's, ours,
  * the New Testament's, else the table's lemma with no tag.
  */
-function wordReadings(env: Env, ref: string, w: WordRow): Reading[] {
+function wordReadings(env: Env, ref: string, w: WordRow, capSignificant: boolean): Reading[] {
   const o = env.overrides.get(`${ref}#${nStr(w.n)}`);
   const key = formKey(w.text);
-  const base =
-    env.forms.get(key) ??
-    env.nt.get(key) ??
-    (w.lemma === "" ? [] : [{ lemma: w.lemma, tag: false, sense: false, unsure: false }]);
+  const found = byCapital(
+    env,
+    env.forms.get(key) ?? env.nt.get(key) ?? [],
+    env.nt.get(key) ?? [],
+    isCapital(w.text) ? (capSignificant ? "upper" : false) : "lower"
+  );
+  const base: Reading[] =
+    found.length > 0 || w.lemma === ""
+      ? withPersonTwin(found, w.text)
+      : [{ lemma: w.lemma, tag: false, sense: false, unsure: false }];
   if (o && (o.tag !== undefined || o.lemma !== undefined)) {
     {
       return [
@@ -130,6 +136,84 @@ function wordReadings(env: Env, ref: string, w: WordRow): Reading[] {
     }
   }
   return base;
+}
+
+/**
+ * An imperfect or second aorist active indicative in -ον, -ουν, -ων is
+ * first singular and third plural alike (ἔλαβον, ἐποίουν): a reading of
+ * one gets the other after it, for person-1s-3p! to decide, when no row
+ * lists it (most rows and the New Testament give only the one they met).
+ */
+function withPersonTwin(rs: readonly Reading[], text: string): Reading[] {
+  const bare = text.normalize("NFD").replace(/[\u0300-\u036f]/gu, "");
+  return withMoodTwin(rs).flatMap((r) => {
+    const m = typeof r.tag === "string" ? /^(V-(I|2A)AI-)(1S|3P)$/.exec(r.tag) : null;
+    // (-ων only for a contract imperfect, ἐτίμων: the aorist ἔγνων is 1S alone)
+    if (!m || !(bare.endsWith("ον") || (m[2] === "I" && /(ουν|ων)$/u.test(bare)))) return [r];
+    const twin: Reading = { ...r, tag: m[1] + (m[3] === "1S" ? "3P" : "1S"), twin: true };
+    return rs.some((o) => readingEq(o, twin)) ? [r] : [r, twin];
+  });
+}
+
+/**
+ * A present second plural is indicative and imperative alike (λαλεῖτε,
+ * πορεύεσθε): a reading of one gets the other after it, for the rules
+ * that decide (after τί, the indicative).
+ */
+function withMoodTwin(rs: readonly Reading[]): Reading[] {
+  return rs.flatMap((r) => {
+    const m = typeof r.tag === "string" ? /^(V-P[AMPEDNO])([IM])(-2P)$/.exec(r.tag) : null;
+    if (!m) return [r];
+    const twin: Reading = { ...r, tag: m[1] + (m[2] === "I" ? "M" : "I") + m[3], twin: true };
+    return rs.some((o) => o.lemma === r.lemma && o.tag === twin.tag) ? [r] : [r, twin];
+  });
+}
+
+const lemmaIsCapital = (lemma: string): boolean => {
+  const c = Array.from(lemma).find(isCharAlphabetic);
+  return c !== undefined && isCharUpperCase(c);
+};
+
+/** LEMMA with its first letter in the other case. */
+function caseTwin(lemma: string): string {
+  const cs = Array.from(lemma.normalize("NFD"));
+  const c = cs[0] ?? "";
+  const t = c === c.toLowerCase() ? c.toUpperCase() : c.toLowerCase();
+  return [t, ...cs.slice(1)].join("").normalize("NFC");
+}
+
+/**
+ * Form rows ignore case (formKey), so a capital is decided here: a word
+ * whose capital is a name's (WANT "upper") or a lowercase word (WANT
+ * "lower") takes the readings whose lemma's case matches; failing those,
+ * a reading's lemma in the other case where the concordance has it
+ * (λιβάνου λίβανος frankincense gives Λιβάνου Λίβανος), then the New
+ * Testament's readings in that case; failing all, ROWS as they are. A
+ * capital that only opens a sentence or speech (WANT false) decides
+ * nothing.
+ */
+function byCapital(
+  env: Env,
+  rows: readonly Reading[],
+  nt: readonly Reading[],
+  want: "upper" | "lower" | F
+): Reading[] {
+  if (want === false) return [...rows];
+  const fits = (r: Reading): boolean => lemmaIsCapital(r.lemma) === (want === "upper");
+  if (rows.every(fits)) return [...rows];
+  // a capital makes a name, a noun in the concordance: never a capital
+  // particle, nor the New Testament's letter Ὦ
+  const usable = (r: Reading): boolean =>
+    want === "lower" ||
+    (typeof r.tag === "string" && r.tag.startsWith("N-") && env.senses.has(r.lemma));
+  const same = rows.filter((r) => fits(r) && usable(r));
+  const twins = rows
+    .filter((r) => !fits(r))
+    .map((r) => ({ ...r, lemma: caseTwin(r.lemma) }))
+    .filter((r) => env.senses.has(r.lemma) && usable(r));
+  const ntSame = nt.filter((r) => fits(r) && usable(r) && env.senses.has(r.lemma));
+  const first = same.length > 0 ? same : twins.length > 0 ? twins : ntSame.length > 0 ? ntSame : [];
+  return [...first, ...lsetDifference([...rows], first)];
 }
 
 /**
@@ -166,7 +250,10 @@ const OU_KEYS = ["ου", "οὐ", "ουκ", "οὐκ", "ουχ", "οὐχ"];
  * plural (person-1s-3p!).
  */
 export function chooseReadings(env: Env, ref: string, words: WordRow[]): (Reading | F)[] {
-  const cands = words.map((w) => accusativeFirst(wordReadings(env, ref, w)));
+  // a capital after a word with no punctuation is a name's, not a sentence's
+  const cands = words.map((w, i) =>
+    accusativeFirst(wordReadings(env, ref, w, i > 0 && words[i - 1].post === ""))
+  );
   const n = cands.length;
   // Preposition case: applies to the words of the following noun phrase.
   {
@@ -327,15 +414,51 @@ export function chooseReadings(env: Env, ref: string, words: WordRow[]): (Readin
       const cs = cands[i];
       const s = cs.filter((r) => tagField(readingTag(r), "mood") === "S");
       if (subj && s.length > 0) cands[i] = [...s, ...lsetDifference(cs, s)];
+      // (not Ἵνα τί "why", a question)
+      const why = i + 1 < n && cands[i + 1].length > 0 && cands[i + 1][0].lemma === "τίς";
       subj =
         wordPost(words[i]) === "" &&
         (subj ||
           (cs.length > 0 &&
+            !why &&
             ["ἵνα", "ἐάν", "ἄν", "ὅταν", "μή", "ὅπως"].includes(cs[0].lemma as string)));
     }
   }
+  // After the interrogative τί a verb asks: the indicative, not an
+  // imperative (Ἵνα τί λαλεῖτε "Why do you speak").
+  for (let i = 1; i < n; i++) {
+    const prev = cands[i - 1];
+    if (!(
+      prev.length > 0 &&
+      prev[0].lemma === "τίς" &&
+      tagField(readingTag(prev[0]), "pos") === "I"
+    ))
+      continue;
+    const cs = cands[i];
+    if (!(cs.length > 0 && tagField(readingTag(cs[0]), "mood") === "M")) continue;
+    const ind = cs.filter((r) => tagField(readingTag(r), "mood") === "I");
+    if (ind.length > 0) cands[i] = [...ind, ...lsetDifference(cs, ind)];
+  }
+  finiteHomographs(words, cands);
   personOneS3P(words, cands);
   return cands.map((cs) => (cs.length > 0 ? cs[0] : false));
+}
+
+/**
+ * A noun or participle spelled like a finite verb (ταπεινώσει, αἰνέσει,
+ * ἐκδικήσει): right after a negation it is the verb (οὐ ταπεινώσει).
+ */
+function finiteHomographs(words: WordRow[], cands: Reading[][]): void {
+  for (let i = 1; i < cands.length; i++) {
+    const cs = cands[i];
+    if (cs.length === 0 || isFiniteReading(cs[0]) || !cs.some(isFiniteReading)) continue;
+    const t0 = readingTag(cs[0]);
+    if (!(tagField(t0, "pos") === "N" || tagField(t0, "mood") === "P")) continue;
+    const k = formKey(words[i - 1].text);
+    if (!(OU_KEYS.includes(k) || ["μη", "μή", "μὴ"].includes(k))) continue;
+    const fin = cs.filter(isFiniteReading);
+    cands[i] = [...fin, ...lsetDifference(cs, fin)];
+  }
 }
 
 function readingPersonNumber(r: Reading): [string | F, string | F] | F {
@@ -414,8 +537,10 @@ function personOneS3P(words: WordRow[], cands: Reading[][]): void {
     });
     // καὶ ἔλαβον after a verb of the sentence: its person/number
     let joined: [string | F, string | F] | F = false;
-    if (i > 0 && KAI.includes(key(i - 1))) {
-      for (let k = i - 2; ; k--) {
+    // (past a negation: ἐζήτησα αὐτόν, καὶ οὐχ εὗρον αὐτόν)
+    const kai = i > 1 && OU_KEYS.includes(key(i - 1)) ? i - 2 : i - 1;
+    if (kai >= 0 && KAI.includes(key(kai))) {
+      for (let k = kai - 1; ; k--) {
         if (!(k >= start)) {
           joined = false;
           break;
@@ -482,23 +607,51 @@ function personOneS3P(words: WordRow[], cands: Reading[][]): void {
           return t !== false && (p === "1" || p === "2") && tagField(t, "pos") !== "S";
         }
       );
-    const choice = ego
-      ? s1
-      : pluralNom || namesJoined || refl3p
-        ? p3
-        : joined !== false && joined[0] === "1" && joined[1] === "S"
-          ? s1
-          : joined !== false && joined[0] === "3" && joined[1] === "P"
-            ? p3
-            : false;
+    // asyndeton: the finite verb before it in the sentence is first
+    // singular, with no καί, subordinator or relative between (ἔπλασα
+    // αὐτήν, συνήγαγον αὐτήν "I gathered")
+    const asyndeton1s = (() => {
+      for (let k = i - 1; k >= start; k--) {
+        const r = firstReading(k);
+        if (r === false) continue;
+        if (
+          KAI.includes(key(k)) ||
+          CLAUSE_OPENERS.includes(r.lemma) ||
+          SUBORDINATORS.includes(r.lemma) ||
+          tagField(readingTag(r), "pos") === "R"
+        )
+          return false;
+        if (isFiniteReading(r)) return !amb(k) && pnIs(r, "1", "S");
+      }
+      return false;
+    })();
+    // ἐπολέμουν με: a first singular would take the reflexive, so third plural
+    const objMe = i + 1 < n && ["με", "μοι", "μου", "μέ", "μοί", "μού"].includes(key(i + 1));
+    const choice = objMe
+      ? p3
+      : ego
+        ? s1
+        : pluralNom || namesJoined || refl3p
+          ? p3
+          : joined !== false && joined[0] === "1" && joined[1] === "S"
+            ? s1
+            : joined !== false && joined[0] === "3" && joined[1] === "P"
+              ? p3
+              : asyndeton1s
+                ? s1
+                : false;
     // With no cue: in a verse with no first or second person word
     // (narrative, unless the speech began in an earlier verse) the third
     // plural, else the first form row; both marked for check.
+    // (a twin the generator made is no evidence of doubt: with no cue the
+    // listed reading stays, unmarked, as before the twin)
     cands[i] = choice
       ? [choice, ...without(cs, choice)]
-      : narrative
-        ? [{ ...p3, unsure: true }, ...without(cs, p3)]
-        : [{ ...cs[0], unsure: true }, ...cs.slice(1)];
+      : cs.some((r) => r.twin === true)
+        ? cs
+        : narrative
+          ? [{ ...p3, unsure: true }, ...without(cs, p3)]
+          : [{ ...cs[0], unsure: true }, ...cs.slice(1)];
   }
 }
 
@@ -535,7 +688,8 @@ function baseUnits(env: Env, ref: string, words: WordRow[]): Unit[] {
       tp: ptag,
       "table-lemma": w.lemma,
       greek: w.text,
-      pre: w.pre,
+      // (the lower keraia ͵ marks thousands in a numeral: no English)
+      pre: w.pre.replaceAll("͵", ""),
       post: w.post,
       cap: isCapital(w.text),
       idx: i,

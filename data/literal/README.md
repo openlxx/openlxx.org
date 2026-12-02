@@ -20,7 +20,7 @@ npm run gsb:literal -- check gen 5           # check one chapter
 npm run gsb:literal -- stats gen exod        # unanalyzed forms and lemmas per book
 npm run gsb:literal -- compare gen 1         # against the old hand literal in data/translation/
 npm run gsb:literal -- form-senses           # every form row that carries a sense, to audit
-npm run gsb:literal -- redundant gen         # overrides and pins that change nothing (--apply)
+npm run gsb:literal -- redundant gen         # overrides and pins that change nothing (--readings, --apply)
 npm run gsb:literal -- --help                # every command
 ```
 
@@ -103,7 +103,16 @@ word override's `tag`/`lemma`; else the rows for that form in any
 tables (`data/greek/6*-8*.tsv`, lemma + Robinson tag, most frequent first);
 else the table's lemma with no tag (an *unknown form*). Forms are matched
 lowercase, grave as acute, an enclitic's thrown-back accent dropped
-(σπέρματός = σπέρματος).
+(σπέρματός = σπέρματος); the capital is decided after (#72-#83 round 1). A
+lowercase word, or a capitalized one right after a word with no
+punctuation (a name's capital, not a sentence's or speech's), takes the
+readings whose lemma's case matches it; failing those, a reading's lemma
+in the other case where the concordance has it (the row λιβάνου λίβανος
+"frankincense" gives τοῦ Λιβάνου the name Λίβανος, the row Φοίνικες
+gives φοίνικες the palms φοῖνιξ), then the New Testament's readings in
+that case. A capital name is only ever a noun, never a capital particle
+(Διά, Ἄρα, Ὦ opening speech stay common words). A capital that opens a
+sentence or speech decides nothing.
 
 ### `forms/*.tsv`
 
@@ -188,7 +197,11 @@ only the entries whose `why` matches (one fault's workarounds), and
 `--apply` deletes the redundant ones from the files. It never removes a
 `tag:` or `lemma:` (it sets the parsing the database and study page show)
 or an open-form `english:` ("his/its", "him/it": a review judgment, kept
-against a later rule change); those are `keep`. A word override in a pinned
+against a later rule change); those are `keep`. With `--readings` a
+`tag:` or `lemma:` is tried too, and is redundant only when every word's
+chosen reading stays the same as well: the parsing it sets is the default
+anyway (a rule fix's workarounds, such as the lemma overrides that undid
+a lowercase form row). A word override in a pinned
 verse is `masked`: re-check it when the pin goes. After `--apply`, `make
 gsb/literal` must change no chapter. A pinned `verse:` is copied as written for verses the
 rules cannot render; keep these rare, and write them by the same rules.
@@ -805,6 +818,31 @@ block):
   adjective) goes after it: ἐγὼ δὲ ἄλογός εἰμι "But I am speechless",
   Εὐλογητὸς ἔσῃ "You will be blessed", μετὰ ἐκλεκτοῦ ἐκλεκτὸς ἔσῃ "with choice
   you will be choice".
+
+**Added for the readings and tags faults** (#72-#83 round 1; tests in the
+test file's "Round 1" block):
+- *Capitals:* see "Readings of a word" above.
+- *The thousands sign* ͵ before a numeral (͵α "thousand") has no English.
+- *Degree:* a superlative or comparative gloss already of its degree is
+  not doubled (πλεῖστα "most", not "most most"; "more", not "more more").
+- *πρεσβύτερος:* the plural forms are the office, a noun (form rows with
+  sense `elder`, tags N-...PM): οἱ πρεσβύτεροι Ἰσραήλ "the elders of
+  Israel", with no "than" and no "older Israel". A predicate of age is
+  "older" by override (Gen 18:11 πρεσβύτεροι προβεβηκότες, Job 32:4, 6).
+- *First singular or third plural:* an imperfect or second aorist in -ον
+  (a contract imperfect in -ουν, -ων) that the rows give only as one gets
+  the other as a twin reading; with no cue the listed one stays, as
+  before, and is not marked. New cues: καί past a negation (ἐζήτησα αὐτόν,
+  καὶ οὐχ εὗρον "I did not find"); asyndeton after a first singular verb,
+  with no καί, subordinator or relative between (ἔπλασα αὐτήν, συνήγαγον
+  αὐτήν "I gathered"); a first person object pronoun right after it is
+  third plural (ἐτάρασσόν με "they were troubling me").
+- *A noun or participle spelled like a finite verb* is the verb right
+  after a negation (οὐκ ἐκδικήσει "will not avenge", not "vengeance").
+- *Mood:* a present second plural is indicative and imperative alike
+  (twin readings); after the interrogative τί the indicative (Ἵνα τί
+  λαλεῖτε "Why do you speak"), and ἵνα τί is no subordinator that calls
+  for a subjunctive.
 
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and

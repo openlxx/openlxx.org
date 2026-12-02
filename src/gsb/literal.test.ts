@@ -240,7 +240,18 @@ const genVerses: TableVerse[] = [
   "03-lev",
   "04-num",
   "05-deut",
+  "06-josh",
+  "08-ruth",
+  "10-2kgdms",
   "11-3kgdms",
+  "12-4kgdms",
+  "14-2chr",
+  "16-2esd",
+  "29-song",
+  "47-isa",
+  "48-jer",
+  "52-ezek",
+  "55-dan",
 ].flatMap((b) => readGreekTable(`data/greek/${b}.tsv`));
 const verseMap = new Map<string, WordRow[]>();
 for (const [r, ws] of genVerses) if (!verseMap.has(r)) verseMap.set(r, ws);
@@ -550,6 +561,36 @@ lacks("deut.12.19", "all the Leuites");
 has("exod.6.12", "But I am speechless.");
 has("gen.3.10", "that I am naked");
 has("deut.7.14", "You will be blessed");
+// Round 1 (#72-#83): readings and tags.
+// A capital after a word with no punctuation is a name's: the lowercase
+// form row λιβάνου (frankincense) gives the name Λίβανος, and the capital
+// row Φοίνικες gives the lowercase φοίνικες "palms".
+has("josh.11.17", "the plains of Libanos");
+has("3kgdms.6.29", "and palms");
+lacks("3kgdms.6.29", "Phoinikes");
+has("isa.39.2", "the house of the nechotha");
+// a capital only opening speech decides nothing (Διά stays "Because of")
+has("exod.2.13", "Because of what do you beat");
+// The thousands sign ͵ has no English.
+lacks("2esd.2.37", "͵");
+// A superlative gloss "most" is not doubled.
+lacks("2chr.25.9", "most most");
+// The plural πρεσβύτεροι is the office, a noun: "the elders of", no "than".
+has("exod.19.7", "the elders of the people");
+has("ezek.8.1", "the elders of Ioudas were seated");
+lacks("ezek.8.1", "than");
+// First singular or third plural: καί past a negation, asyndeton, an
+// object με; a twin reading made for the form the rows give only once.
+has("song.5.6", "I sought him and I did not find him");
+has("4kgdms.19.25", "I formed her/it, I gathered her/it");
+has("isa.41.9", "I chose you and I did not forsake you");
+has("dan.7.15", "my cogitations were troubling me");
+// A noun spelled like a finite verb is the verb after a negation.
+has("jer.5.9", "my soul will not avenge");
+// After τί a present second plural asks: the indicative.
+has("jer.2.29", "Why do you speak to me?");
+has("2kgdms.19.11", "Why do you come to be last");
+has("ruth.1.11", "why do you go with me?");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

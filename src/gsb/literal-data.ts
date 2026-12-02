@@ -126,6 +126,8 @@ export interface Reading {
   tag: string | F;
   sense: string | F;
   unsure: boolean;
+  /** made by the generator, the first singular or third plural twin of a listed reading */
+  twin?: boolean;
 }
 
 /** `equal?` on readings. */

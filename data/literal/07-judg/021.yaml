@@ -360,7 +360,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the older", 3, 4]
+    - ["the elders", 3, [4, elder]]
     - ["of the gathering", 5, 6]
     - ["said,", 2]
     - ["What", 7]

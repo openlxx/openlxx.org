@@ -412,9 +412,6 @@
 - word: "josh.5.12#15"
   subject: ""
   why: "οὐκέτι ὑπῆρχεν ... μάννα: μάννα after the dative is the subject; a pronoun beside it doubles the subject."
-- word: "josh.5.12#25"
-  lemma: "Φοῖνιξ"
-  why: "τῶν Φοινίκων: Swete's capital, the Phoenicians (as τῆς Φοινίκης 5:1), not φοῖνιξ \"palm\"."
 - word: "josh.5.13#30"
   english: "Ours"
   why: "Ἡμέτερος εἶ: the possessive with no noun, predicate, \"Ours\" (a listed gloss)."
@@ -670,10 +667,6 @@
 - word: "josh.7.2#9"
   sense: by
   why: "ἥ ἐστιν κατὰ Βαιθήλ: κατά + accusative of place, Gai lies by, near Bethel; not \"according to\"."
-- word: "josh.7.6#22"
-  tag: "N-NPM"
-  sense: elder
-  why: "οἱ πρεσβύτεροι Ἰσραήλ: the elders of Israel, an office, not \"the older\"."
 - word: "josh.7.7#18"
   english: "him/it"
   why: "παραδοῦναι αὐτόν: αὐτόν is τὸν λαόν, the people; the rules gave \"him\", which reads as Joshua's servant; the open form."
@@ -710,10 +703,6 @@
 - word: "josh.7.22#4"
   sense: messenger
   why: "ἀπέστειλεν Ἰησοῦς ἀγγέλους: men Joshua sends, messengers, not angels."
-- word: "josh.7.23#13"
-  tag: "N-APM"
-  sense: elder
-  why: "τοὺς πρεσβυτέρους Ἰσραήλ: the elders of Israel."
 - word: "josh.7.25#6"
   sense: why
   why: "Τί ὠλέθρευσας ἡμᾶς; τί asks the reason, \"Why\"; \"What did you exterminate us\" does not read."
@@ -730,10 +719,6 @@
   tag: "ADV"
   sense: formerly
   why: "ὃν τρόπον καὶ ἔμπροσθεν: the adverb of time, the first flight (8:5 καθάπερ καὶ πρώην), not \"ahead of\" with no genitive."
-- word: "josh.8.10#14"
-  tag: "N-NPM"
-  sense: elder
-  why: "οἱ πρεσβύτεροι: the elders of Israel."
 - word: "josh.8.14#14"
   tag: "A-GSF"
   sense: straight
@@ -759,10 +744,6 @@
 - word: "josh.8.33#2"
   sense: all
   why: "πᾶς Ἰσραήλ: \"all Israel\"."
-- word: "josh.8.33#6"
-  tag: "N-NPM"
-  sense: elder
-  why: "οἱ πρεσβύτεροι αὐτῶν: their elders."
 - word: "josh.8.33#43"
   sense: near
   why: "πλησίον ὄρους Γαριζείν: the adverb with the genitive, \"near\", not \"neighbor\"."
@@ -1181,10 +1162,6 @@
 - word: "josh.11.17#10"
   subject: ""
   why: "ὃ προσαναβαίνει: the relative is the subject, \"which climbs up\"."
-- word: "josh.11.17#20"
-  lemma: "Λίβανος"
-  tag: "N-GSM"
-  why: "τοῦ Λιβάνου: Lebanon, the name; the lowercase form row λιβάνου (Leviticus, frankincense) matched it."
 - word: "josh.11.17#33"
   sense: slay
   why: "ἔλαβεν καὶ ἀνεῖλεν καὶ ἀπέκτεινεν: the kings were killed, \"slew\", not \"took away\"."
@@ -1224,10 +1201,6 @@
 - word: "josh.12.7#8"
   sense: slay
   why: "οὓς ἀνεῖλεν Ἰησοῦς: the kings Joshua killed, \"slew\"."
-- word: "josh.12.7#24"
-  lemma: "Λίβανος"
-  tag: "N-DSM"
-  why: "ἐν πεδίῳ Λιβάνῳ: Lebanon, the name; the lowercase form row λιβάνῳ (frankincense) matched it, and its capital opened speech."
 - word: "josh.12.7#35"
   english: "him/it"
   why: "ἔδωκεν αὐτόν: no person is meant (the land); the rules gave \"him\"."
@@ -1725,10 +1698,6 @@
 - word: "josh.23.14#7"
   sense: also
   why: "καθὰ καί: \"according as also all the [ones] upon the earth\"; \"and\" joins nothing here."
-- word: "josh.24.1#12"
-  tag: "A-APM"
-  sense: elder
-  why: "τοὺς πρεσβυτέρους αὐτῶν beside the scribes and magistrates: the elders, the office, not the comparative, so plural \"elders\"."
 - word: "josh.24.3#15"
   english: "him/it"
   why: "ὡδήγησα αὐτόν of Abraham: the rules took the river, \"guided it\"; open form."
@@ -1762,10 +1731,6 @@
 - word: "josh.24.28#12"
   english: "his/its"
   why: "εἰς τὸν τόπον αὐτοῦ: ἕκαστος of the people, not the place: open form, the rules gave \"its\"."
-- word: "josh.24.31#15"
-  tag: "A-GPM"
-  sense: elder
-  why: "τῶν πρεσβυτέρων, ὅσοι ἐφείλκυσαν τὸν χρόνον: the elders who outlived Joshua; the office, not the comparative, so plural \"elders\"."
 - word: "josh.24.33a#30"
   english: "the [one]"
   why: "ἐν Γαβαὰρ τῇ ἑαυτῶν, \"in Gibeah the [one] of themselves\"; the rules gave \"to the of themselves\"."
@@ -1812,14 +1777,6 @@
 - word: "josh.13.2#4"
   after: "[is]"
   why: "καὶ αὕτη ἡ γῆ καταλελιμμένη: a verbless clause; \"And this earth left\" does not read."
-- word: "josh.13.5#10"
-  lemma: "Λίβανος"
-  tag: "N-ASM"
-  why: "τὸν Λίβανον: Lebanon, the name, not λίβανος \"frankincense\"."
-- word: "josh.13.6#8"
-  lemma: "Λίβανος"
-  tag: "N-GSM"
-  why: "τοῦ Λιβάνου: Lebanon, the name; the lowercase form row (frankincense) matched it."
 - word: "josh.13.6#23"
   english: "her/it"
   why: "διάδος αὐτήν: the land of 13:1-2; the rules took the feminine article of the name Μασερεθμεμφωνμάιμ as a woman and wrote \"her\"; open form."
@@ -2265,10 +2222,6 @@
 - word: "josh.19.39#1"
   after: "[is]"
   why: "αὕτη ἡ κληρονομία ...: a verbless clause, as josh.13.14."
-- word: "josh.19.47a#11"
-  lemma: "Σαλαμείν"
-  tag: "N-PRI"
-  why: "ἐν Ἐλὼμ καὶ ἐν Σαλαμείν: a town where the Amorraios stayed, capitalized by Swete (compare Judges 1:35, the same account), not the lowercase σαλαμείν of Joshua 22:29, a kind of sacrifice (ταῖς θυσίαις σαλαμείν), which the form's first row gives."
 - word: "josh.19.48#1"
   after: "[is]"
   why: "αὕτη ἡ κληρονομία ...: a verbless clause, as josh.13.14."

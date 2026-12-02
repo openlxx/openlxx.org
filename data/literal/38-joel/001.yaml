@@ -20,7 +20,7 @@
   literal:
     - ["Hear", 1]
     - ["these,", 2]
-    - ["the older,", 3, 4]
+    - ["the elders,", 3, [4, elder]]
     - ["and", 5]
     - ["give ear,", 6]
     - ["all", 7]
@@ -267,7 +267,7 @@
     - ["proclaim", 3]
     - ["retinue,", 4]
     - ["gather", 5]
-    - ["older,", 6]
+    - ["elders,", [6, elder]]
     - ["all", 7]
     - ["residing", 8]
     - ["earth", 9]

@@ -468,10 +468,6 @@
 - word: "exod.17.3#6"
   english: "for water"
   why: "ἐδίψησεν ... ὕδατι: the dative of what is thirsted for; διψάω's (dative \"for\") does not reach past ἐκεῖ ὁ λαός."
-- word: "exod.17.5#15"
-  sense: elder
-  tag: "N-GPM"
-  why: "οἱ πρεσβύτεροι τοῦ λαοῦ: the elders, an office, not \"the older\"."
 - word: "exod.17.6#1"
   sense: here
   why: "ὅδε ἐγὼ ἕστηκα: deictic \"here I\", not an object \"This\" (reviewer; unintelligible before)."
@@ -538,10 +534,6 @@
 - word: "exod.18.11#4"
   after: "[is]"
   why: "ὅτι μέγας Κύριος: verbless clause."
-- word: "exod.18.12#18"
-  sense: elder
-  tag: "N-NPM"
-  why: "οἱ πρεσβύτεροι Ἰσραήλ: the elders."
 - verse: "exod.18.14"
   why: "Τί τοῦτο ὃ σὺ ποιεῖς τῷ λαῷ;: the question rule took ποιεῖς, the verb of the relative clause, as the verb of Τί and split it (\"What do this which you do\"); the question is verbless, \"What [is] this which you do\". Rule fault: a relative clause after τί τοῦτο holds its own verb. Also ποιέω \"do\" (twice), and λέγει with no pronoun: its subject is Ἰοθόρ of the participle phrase before it."
   literal:
@@ -1852,10 +1844,6 @@
   why: "γεγραμμένας τῷ δακτύλῳ τοῦ θεοῦ: the dative of means, \"by the finger\"; \"written to the finger\" says the reverse."
 
 # Exodus 24
-- word: "exod.24.1#18"
-  tag: "N-GPM"
-  sense: elder
-  why: "τῶν πρεσβυτέρων Ἰσραήλ: the elders of Israel, an office."
 - word: "exod.24.3#22"
   english: "with one"
   why: "As word 21: the helper of the phrase."
@@ -1907,10 +1895,6 @@
     - ["into", 10]
     - ["the mountain", 11, 12]
     - ["of God;", [13, unrendered], 14]
-- word: "exod.24.14#3"
-  tag: "N-DPM"
-  sense: elder
-  why: "τοῖς πρεσβυτέροις: the elders of 24:1, 9."
 - word: "exod.24.14#6"
   lemma: "αὐτοῦ"
   tag: "ADV"
@@ -1956,9 +1940,6 @@
 - word: "exod.25.19#1"
   subject: ""
   why: "ποιηθήσονται: its subject is χεροὺβ εἷς ... καὶ χεροὺβ εἷς after it; no \"they\"."
-- word: "exod.25.19#14"
-  tag: "T-GSN"
-  why: "τοῦ δευτέρου: the article agrees with τοῦ κλίτους (neuter)."
 - word: "exod.25.28#6"
   sense: timber
   why: "ἐκ ξύλων ἀσήπτων: as 25:5."
@@ -3354,7 +3335,6 @@
   after: "[things]"
   why: "τῶν ἁγίων: as 30:29."
 - word: "exod.40.17#8"
-  tag: "T-DSN"
   english: "in the"
   why: "τῷ δευτέρῳ ἔτει: neuter, agreeing with ἔτει; the dative of time, \"in the second year\" (the helper \"on\" came from μηνί before it)."
 - word: "exod.40.17#16"
@@ -3586,10 +3566,6 @@
 - word: "exod.34.25#14"
   tag: "N-NPN"
   why: "θύματα τῆς ἑορτῆς: the subject of κοιμηθήσεται, \"slain beasts ... will not lie down into the morning\"."
-- word: "exod.34.30#7"
-  tag: "N-NPM"
-  sense: elder
-  why: "οἱ πρεσβύτεροι Ἰσραήλ: the elders, the office (πρεσβύτερος sense elder), not the comparative \"older\"."
 - word: "exod.34.34#10"
   tag: "V-IMI-3S"
   why: "περιῃρεῖτο τὸ κάλυμμα: the middle, Moses taking the cover off himself, with τὸ κάλυμμα its object; not the passive."

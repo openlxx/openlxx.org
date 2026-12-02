@@ -2186,12 +2186,12 @@ function unitEnglish(env: Env, x: Unit): string | VerbEnglish {
     return lemmaIn(x, "τίς") && sense.sense === "who" ? (genOf(x) === "N" ? "what" : "who") : g1;
   if (is(x, "A")) {
     const degree = tagField(tp(x), "degree");
-    // (a gloss already superlative, "most high", is not doubled)
-    if (degree === "S") return g1.startsWith("most ") ? g1 : "most " + g1;
+    // (a gloss already superlative, "most high" or πλεῖστα "most", is not doubled)
+    if (degree === "S") return g1 === "most" || g1.startsWith("most ") ? g1 : "most " + g1;
     if (degree === "C") {
       const c = field(sense, "comparative");
       if (c !== false) return c as string;
-      return g1.endsWith("er") ? g1 : "more " + g1;
+      return g1.endsWith("er") || g1 === "more" || g1.startsWith("more ") ? g1 : "more " + g1;
     }
     // οἱ ὑπεναντίοι "the adversaries": a plural adjective whose sense lists a
     // plural form of its gloss (not beside its noun, nor a possessive adjective);

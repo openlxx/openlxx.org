@@ -151,45 +151,6 @@
 - word: "1kgdms.3.11#17"
   subject: ""
   why: "ἠχήσει ἀμφότερα τὰ ὦτα αὐτοῦ: the ears are the subject (tagged nominative, #18, #20), which the rules leave after the verb; no pronoun, so the verb does not get a second subject."
-- verse: "1kgdms.4.3"
-  why: "εἶπαν οἱ πρεσβύτεροι Ἰσραήλ: the elders of Israel are the subject of εἶπαν; the rules kept the Greek order with \"they\" (\"they said the older Israel\"), and πρεσβύτεροι here is the office (sense elder). Rule fault: a plural subject with a genitive name after a verb of saying before speech."
-  literal:
-    - ["And", 1]
-    - ["the people", 3, 4]
-    - ["came", 2]
-    - ["into", 5]
-    - ["the encampment,", 6, 7]
-    - ["and", 8]
-    - ["the elders", 10, [11, elder]]
-    - ["of Israel", 12]
-    - ["said,", 9]
-    - ["According to", 13]
-    - ["what", 14]
-    - ["did", [15, stumble, "πταίω"]]
-    - ["[the]"]
-    - ["Lord", 17]
-    - ["stumble", {cont: 15}]
-    - ["us", 16]
-    - ["today", 18]
-    - ["in sight of", 19]
-    - ["Phylistieim?", [20, name, "ἀλλόφυλος"]]
-    - ["Let us take", 21]
-    - ["the ark", 22, 23]
-    - ["of our", 26]
-    - ["God", [24, absorbed], 25]
-    - ["out of", 27]
-    - ["Selom,", [28, shiloh, "Σηλώμ"]]
-    - ["and", 29]
-    - ["let him/her/it go forth", [30, go-forth, "ἐξέρχομαι"]]
-    - ["out of [the] midst", 31, [32, midst]]
-    - ["of us", 33]
-    - ["and", 34]
-    - ["will save", 35]
-    - ["you", 36]
-    - ["out of", 37]
-    - ["hand", 38]
-    - ["of our", 40]
-    - ["enemies.", 39]
 - verse: "1kgdms.3.13"
   why: "ὅτι κακολογοῦντες θεὸν υἱοὶ αὐτοῦ: the second ὅτι gives the reason, and the verbless participle clause with its subject after it read \"that speaking evil of God his sons\". Rule fault: a nominative subject after a predicate participle in a verbless clause is not moved."
   literal:
@@ -1775,17 +1736,9 @@
 - word: "1kgdms.15.14#5"
   after: "[is]"
   why: "Καὶ τίς ἡ φωνὴ ...; a verbless τίς question: \"who the voice\" does not read."
-- word: "1kgdms.15.30#10"
-  sense: elder
-  english: "elders of"
-  why: "ἐνώπιον πρεσβυτέρων Ἰσραήλ: the elders of the people; \"older Israel\" says Israel is old, and the sense alone gave \"elder Israel\" (rule fault: the plural gloss and the name's genitive are not used for the adjective-tagged form)."
 - word: "1kgdms.15.32#21"
   after: "[is]"
   why: "Εἰ οὕτως πικρὸς ὁ θάνατος; a verbless question: \"If so bitter the death\" does not read."
-- word: "1kgdms.16.4#16"
-  sense: elder
-  english: "elders"
-  why: "οἱ πρεσβύτεροι τῆς πόλεως: the city's elders, not \"the older\"; the sense alone gave the singular \"the elder\" with a plural verb."
 - word: "1kgdms.16.6#8"
   subject: "he/she/it"
   why: "καὶ ἐγενήθη ... καὶ εἶδεν: without a pronoun \"it came to be ... and saw\" makes the impersonal \"it\" the one who saw."
@@ -2073,9 +2026,6 @@
 - word: "1kgdms.23.15#12"
   after: "[was]"
   why: "καὶ Δαυεὶδ ἐν τῷ ὄρει ...: a verbless clause that does not read without it."
-- word: "1kgdms.23.15#16"
-  tag: "T-DSN"
-  why: "τῷ ὄρει τῷ αὐχμώδει: the article agrees with ὄρει (neuter); read masculine it took a dative \"to\"."
 - word: "1kgdms.23.15#17"
   tag: "A-DSN"
   why: "τῷ ὄρει τῷ αὐχμώδει: neuter with ὄρει."
@@ -3128,9 +3078,6 @@
 - word: "1kgdms.30.15#31"
   sense: master
   why: "τοῦ κυρίου μου: the slave's Amalekite master, a human lord."
-- word: "1kgdms.30.16#23"
-  tag: "T-DPN"
-  why: "τοῖς σκύλοις τοῖς μεγάλοις: the article agrees with the neuter σκύλοις; attributive, \"the great spoils\"."
 - word: "1kgdms.30.16#24"
   tag: "A-DPN"
   why: "τοῖς μεγάλοις agrees with the neuter σκύλοις."
