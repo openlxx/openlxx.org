@@ -20,19 +20,33 @@ describe("the plain-text English, /data/gsb.txt", () => {
     expect(TITLE).toContain("https://openlxx.org");
   });
 
-  it("gives one verse per line as <book> <chapter>:<verse>, a tab, the literal text", () => {
-    expect(lines[1]).toBe("Genesis 1:1\tIn beginning God made the heaven and the earth.");
+  it("gives one verse per line: <book> <chapter>:<verse>, the literal text, the English number", () => {
+    expect(lines[1]).toBe(
+      "Genesis 1:1\tIn beginning God made the heaven and the earth.\tGenesis 1:1"
+    );
     expect(lines.find((l) => l.startsWith("Esther 1:1a\t"))).toMatch(
-      /^Esther 1:1a\tOf year second/
+      /^Esther 1:1a\tOf year second[^\t]*\tEsther 11:2$/
     );
     expect(lines.some((l) => l.startsWith("3 Kingdoms 2:35a\t"))).toBe(true);
     expect(lines.some((l) => l.startsWith("Daniel Theodotion 1:1\t"))).toBe(true);
     expect(lines.at(-1)).toBe("");
-    for (const l of lines.slice(1, -1)) expect(l).toMatch(/^[^\t()]+ [0-9]+:[0-9a-z,-]+\t[^\t]+$/);
+    for (const l of lines.slice(1, -1))
+      expect(l).toMatch(/^[^\t()]+ [0-9]+:[0-9a-z,-]+\t[^\t]+\t([^\t()]+ [0-9]+:[0-9a-z,-]+)?$/);
+  });
+
+  it("gives the English Bibles' number where it differs, and none where they have none", () => {
+    expect(lines.find((l) => l.startsWith("Psalms 22:1\t"))).toMatch(/\tPsalm 23:1$/);
+    expect(lines.find((l) => l.startsWith("Psalms 9:22\t"))).toMatch(/\tPsalm 10:1$/);
+    expect(lines.find((l) => l.startsWith("2 Esdras Ezra-Nehemiah 11:1\t"))).toMatch(
+      /\tNehemiah 1:1$/
+    );
+    expect(lines.find((l) => l.startsWith("Psalms 3:1\t"))).toMatch(
+      /^Psalms 3:1\tPsalm to David[^\t]*\t$/
+    );
   });
 
   it("keeps the supplied words' brackets", () => {
-    expect(lines).toContain("Genesis 1:2\t" + rows[1].text);
+    expect(lines).toContain("Genesis 1:2\t" + rows[1].text + "\tGenesis 1:2");
     expect(rows.some((r) => r.text.includes("[the]"))).toBe(true);
   });
 
