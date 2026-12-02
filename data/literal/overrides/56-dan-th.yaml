@@ -2494,7 +2494,153 @@
     - ["him", 25]
     - ["is not.", 21, 22]
 
-# The Prayer of Azariah and the Song of the Three (Swete's 3:24-90, #67): not analyzed yet.
-- pending: "dan-th.3.24"
-  through: "dan-th.3.90"
-  why: "Greek-only verses, a lettered section until #67 and never generated; their forms are not analyzed yet (npm run gsb:literal -- todo dan-th 3 lists them). Delete this entry once they are."
+# The Prayer of Azariah and the Song of the Three (Swete's 3:24-90, #185)
+- word: "dan-th.3.25#10"
+  english: "of himself"
+  why: "τὸ στόμα ἑαυτοῦ: the reflexive takes its clause's subject, Ἀζαρίας, masculine; the rules took the nearest noun, στόμα, \"of itself\"."
+- word: "dan-th.3.26#12"
+  after: "[is]"
+  why: "καὶ δεδοξασμένον τὸ ὄνομά σου: a verbless clause, \"and glorified your name\" does not read."
+- word: "dan-th.3.27#1"
+  sense: because
+  why: "ὅτι gives the reason for the blessing."
+- word: "dan-th.3.27#11"
+  after: "[are]"
+  why: "πάντα τὰ ἔργα σου ἀληθινά: a verbless clause."
+- word: "dan-th.3.27#15"
+  after: "[are]"
+  why: "εὐθεῖαι αἱ ὁδοί σου: a verbless clause, the predicate first."
+- word: "dan-th.3.27#22"
+  after: "[are]"
+  why: "πᾶσαι αἱ κρίσεις σου ἀλήθεια: a verbless clause."
+- word: "dan-th.3.28#21"
+  sense: because
+  why: "ὅτι gives the reason the judgments were true."
+- word: "dan-th.3.29#1"
+  sense: because
+  why: "ὅτι gives the reason for the judgments of 3:28."
+- word: "dan-th.3.30#7"
+  sense: nor
+  why: "οὐδέ joins a further negative clause."
+- word: "dan-th.3.30#9"
+  sense: nor
+  why: "οὐδέ joins a further negative clause."
+- word: "dan-th.3.36#1"
+  english: "to whom"
+  why: "οἷς: the relative names Abraham, Isaac and Israel of 3:35, persons (rule 16a: \"who\"/\"whom\" for persons); the names are in the verse before, so the rule did not see them."
+- word: "dan-th.3.37#1"
+  sense: because
+  why: "ὅτι gives the reason for the plea of 3:34-36."
+- word: "dan-th.3.38#3"
+  before: "[there]"
+  why: "οὐκ ἔστιν ... ἄρχων: existential; \"And is not in this season ruler\" does not read."
+- word: "dan-th.3.40#23"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "dan-th.3.43#6"
+  after: "[things]"
+  why: "τὰ θαυμάσιά σου: the neuter plural adjective with no noun, \"your marvelous [things]\"."
+- word: "dan-th.3.48#5"
+  english: "whom"
+  why: "οὓς ... τῶν Χαλδαίων: the masculine relative names the Chaldeans, persons (rule 16a: \"who\"/\"whom\" for persons); its noun follows it, so the rule did not see it."
+- word: "dan-th.3.49#6"
+  english: "together with"
+  why: "ἅμα τοῖς περὶ τὸν Ἀζαρίαν: ἅμα with the dative, \"together with\"."
+- word: "dan-th.3.49#7"
+  english: "the [ones]"
+  why: "The dative after ἅμα takes its \"with\" from ἅμα, not \"to\"."
+- word: "dan-th.3.51#8"
+  subject: ""
+  why: "οἱ τρεῖς is the subject of ὕμνουν; \"the three ... they were hymning\" doubled it."
+- word: "dan-th.3.52#17"
+  after: "[is]"
+  why: "καὶ εὐλογημένον τὸ ὄνομα τῆς δόξης σου: a verbless clause."
+- word: "dan-th.3.60#5"
+  after: "[things]"
+  why: "τὰ ἐπάνω τοῦ οὐρανοῦ: the article with an adverb and no noun, \"the [things] over the heaven\"."
+- word: "dan-th.3.88#14"
+  sense: because
+  why: "ὅτι gives the reason for the call to bless."
+- word: "dan-th.3.88#36"
+  english: "of fire"
+  why: "ἐκ μέσου πυρός: the genitive after μέσου, as καμίνου before it; the rules left it bare, \"out of [the] midst fire\"."
+- word: "dan-th.3.89#4"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "dan-th.3.89#5"
+  before: "[he is]"
+  why: "ὅτι χρηστός: a verbless clause; the masculine χρηστός gives \"he\"."
+- word: "dan-th.3.89#6"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "dan-th.3.89#11"
+  after: "[is]"
+  why: "εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ: a verbless clause."
+- word: "dan-th.3.89#12"
+  english: "his/its"
+  why: "αὐτοῦ: the nearest noun is αἰῶνα, not its referent; the open form (rule 16a)."
+- word: "dan-th.3.90#14"
+  sense: because
+  why: "ὅτι gives the reason."
+- word: "dan-th.3.90#19"
+  after: "[is]"
+  why: "εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ: a verbless clause."
+- word: "dan-th.3.90#20"
+  english: "his/its"
+  why: "αὐτοῦ: the nearest noun is αἰῶνα, not its referent; the open form (rule 16a)."
+- verse: "dan-th.3.34"
+  why: "μὴ δὴ παραδοῖς: μή + second person aorist subjunctive is a prohibition; with δή between them the rules missed it and made a statement, \"Not indeed you hand over us\" (rule fault: the prohibition rule should look past δή)."
+  literal:
+    - ["Do not", 1]
+    - ["indeed", 2]
+    - ["hand over", [3, hand-over, "παραδίδωμι"]]
+    - ["us", 4]
+    - ["into", 5]
+    - ["end", 6]
+    - ["because of", [7, because-of]]
+    - ["your", 10]
+    - ["name,", [8, absorbed], 9]
+    - ["and", 11]
+    - ["do not break up", 12, [13, break-up, "διασκεδάζω"]]
+    - ["your", 16]
+    - ["covenant,", [14, absorbed], 15]
+- verse: "dan-th.3.46"
+  why: "οἱ ἐμβάλλοντες αὐτοὺς ὑπηρέται τοῦ βασιλέως: the article's noun is ὑπηρέται, with the participle and its object between; the rules moved only \"the [ones] throwing in\" before the verb and left \"them underlings\" after it, \"were not pausing them underlings\" (rule fault: an attributive participle with its object between article and noun; the subject phrase should move whole)."
+  literal:
+    - ["And", 1]
+    - ["the underlings", 4, 7]
+    - ["of the king", 8, 9]
+    - ["throwing", [5, throw-in, "ἐμβάλλω"]]
+    - ["them", 6]
+    - ["in", {cont: 5}]
+    - ["were not pausing", 2, [3, pause, "διαλείπω"]]
+    - ["burning", [10, burn, "καίω"]]
+    - ["the furnace", 11, 12]
+    - ["naphtha", [13, naphtha, "νάφθα"]]
+    - ["and", 14]
+    - ["pitch", [15, pitch, "πίσσα"]]
+    - ["and", 16]
+    - ["tow", [17, tow, "στιππύον"]]
+    - ["and", 18]
+    - ["vine twig.", [19, vine-twig, "κληματίς"]]
+- verse: "dan-th.3.50"
+  why: "οὐχ ἥψατο αὐτῶν τὸ καθόλου τὸ πῦρ: τὸ πῦρ is the subject; the rules kept it last and gave the verb a pronoun too, \"he/she/it did not touch them the in any way the fire\", two subjects. The article before the adverb καθόλου is unrendered, as an absorbed article. οὐδὲ παρηνώχλησεν continues the fire's clause, \"nor annoyed\", not a new \"he/she/it\". τὸ μέσον is the midst (rule fault: a subject after an adverb with its own article was not moved)."
+  literal:
+    - ["and", 1]
+    - ["he/she/it made", 2]
+    - ["the midst", 3, [4, midst]]
+    - ["of the furnace", 5, 6]
+    - ["as", 7]
+    - ["spirit", 8]
+    - ["of dew", [9, dew, "δρόσος"]]
+    - ["whistling through;", [10, whistle-through, "διασυρίζω"]]
+    - ["and", 11]
+    - ["the fire", 17, 18]
+    - ["did not touch", 12, 13]
+    - ["them", 14]
+    - ["in any way,", [15, absorbed], 16]
+    - ["and", 19]
+    - ["did not grieve", 20, 21]
+    - ["nor", [22, nor]]
+    - ["annoyed", [23, annoy, "παρενοχλέω"]]
+    - ["them.", 24]
