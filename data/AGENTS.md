@@ -232,8 +232,11 @@ notes cite beads from the project's first home, jamesaorson/ursinia
     outside this rule: they are reference labels, not rendering inputs.
     `make gsb/lint` fails on reasoning text (concordance `why`s, translation
     notes, literal override and phrase `why`s) that appeals to the Hebrew,
-    MT, Aramaic, Vulgate, Latin, KJV, NETS, Brenton, ESV, NASB, NRSV, "English
-    Bibles" and the like. The appeals already in the data when the rule was
+    MT, Aramaic, the Vulgate, Old Latin (Vetus Latina, Itala), KJV, NETS,
+    Brenton, ESV, NASB, NRSV, "English Bibles" and the like. A why may cite
+    the Latin etymology of an English gloss ("senate", from Latin *senex*),
+    because that is not a Latin translation (owner, 2026-12-02, #177); the
+    lint does not flag bare "Latin". The appeals already in the data when the rule was
     made are listed in `data/greek-only-baseline.tsv`, and #177
     rewrites them from Greek evidence; never add a line to that file to
     silence a new hit.
