@@ -3,6 +3,7 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "Γάαδ"
   senses:
     - sense: name
@@ -41,6 +42,12 @@
       gloss: ["Gabaar"]
       why: "Greek Γαβαάρ (Joshua 24:33), transliterated by the #182 scheme: Gabaar."
 
+- lemma: "Γαβαέ"
+  senses:
+    - sense: name
+      gloss: ["Gabae"]
+      why: "(LXX, supplied.) Swete's Γαβαέ, Γάβαε (1 Kingdoms 14:5), spelled otherwise than Γαβεέ: a different form of the name, so its own lemma (#197). Greek Γαβαέ, transliterated by the #182 scheme: Gabae."
+
 - lemma: "Γαβαέθ"
   senses:
     - sense: name
@@ -59,6 +66,7 @@
       person: true
       gloss: ["Gabatha"]
       why: "Greek Γαβάθα (Esther 1:1l), transliterated by the #182 scheme: Gabatha."
+
 - lemma: "Γαβαθών"
   senses:
     - sense: name
@@ -76,6 +84,12 @@
     - sense: gabacha
       gloss: ["gabacha"]
       why: "(LXX, supplied.) A Hebrew word for part of the pillar's capital, the network, kept untranslated by the Greek and printed lowercase: ἐπὶ τῷ γαβαχά (4 Kingdoms 25:17). Transliterated by its sound, as the Greek has it."
+
+- lemma: "Γαβαώ"
+  senses:
+    - sense: name
+      gloss: ["Gabao"]
+      why: "(LXX, supplied.) Swete's Γαβαώ (2 Kingdoms 2:12), spelled otherwise than Γαβαών: a different form of the name, so its own lemma (#197). Greek Γαβαώ, transliterated by the #182 scheme: Gabao."
 
 - lemma: "Γαβαώθ"
   senses:
@@ -160,6 +174,7 @@
       person: true
       gloss: ["Gag"]
       why: "Greek Γάγ (1 Chronicles 8:39), transliterated by the #182 scheme: Gag."
+
 - lemma: "Γάδ"
   senses:
     - sense: name
@@ -179,12 +194,19 @@
       gloss: ["Gadabiel"]
       why: "Greek Γαδαβιήλ (2 Kingdoms 23:31b), transliterated by the #182 scheme: Gadabiel."
 
+- lemma: "Γαδαιωνεί"
+  senses:
+    - sense: name
+      gloss: ["Gadaionei"]
+      why: "(LXX, supplied.) Swete's Γαδαιωνεί (Numbers 7:60), spelled otherwise than Γεδεωνεί: a different form of the name, so its own lemma (#197). Greek Γαδαιωνεί, transliterated by the #182 scheme: Gadaionei."
+
 - lemma: "Γαδαλειά"
   senses:
     - sense: name
       person: true
       gloss: ["Gadaleia"]
       why: "Greek Γαδαλειά (2 Esdras 10:18), transliterated by the #182 scheme: Gadaleia."
+
 - lemma: "Γαδαραθειείμ"
   senses:
     - sense: name
@@ -212,12 +234,19 @@
       gloss: ["Gaddei"]
       why: "Greek Γαδδεί (4 Kingdoms 15:14), transliterated by the #182 scheme: Gaddei."
 
+- lemma: "Γαδεωνεί"
+  senses:
+    - sense: name
+      gloss: ["Gadeonei"]
+      why: "(LXX, supplied.) Swete's Γαδεωνεί (Numbers 2:22), spelled otherwise than Γεδεωνεί: a different form of the name, so its own lemma (#197). Greek Γαδεωνεί, transliterated by the #182 scheme: Gadeonei."
+
 - lemma: "Γαδήλ"
   senses:
     - sense: name
       person: true
       gloss: ["Gadel"]
       why: "Greek Γαδήλ (2 Esdras 17:49), transliterated by the #182 scheme: Gadel."
+
 - lemma: "Γαδηρά"
   senses:
     - sense: name
@@ -230,6 +259,7 @@
       person: true
       gloss: ["Gael"]
       why: "Greek Γάελ (2 Esdras 2:47), transliterated by the #182 scheme: Gael."
+
 - lemma: "Γάζα"
   senses:
     - sense: name
@@ -241,6 +271,7 @@
     - sense: hoard
       gloss: ["hoard", "hoards"]
       why: "(LXX, supplied.) A royal treasure, a Persian word (Acts 8:27 ἐπὶ πάσης τῆς γάζης αὐτῆς): ἐν οἴκῳ τῆς γάζης τοῦ βασιλέως (2 Esdras 5:17), ὅπου ἡ γάζα κεῖται (6:1), ταῖς γάζαις (7:21). \"Hoard\" because θησαυρός has \"treasure\" and γαζοφυλάκιον \"treasury\"."
+
 - lemma: "γαζαρηνός"
   senses:
     - sense: gazarene
@@ -254,18 +285,21 @@
       person: true
       gloss: ["Gazaoth"]
       why: "Greek Γαζάωθ (1 Chronicles 9:42), transliterated by the #182 scheme: Gazaoth."
+
 - lemma: "Γαζέμ"
   senses:
     - sense: name
       person: true
       gloss: ["Gazem"]
       why: "Greek Γαζέμ (2 Esdras 2:48), transliterated by the #182 scheme: Gazem."
+
 - lemma: "Γαζουβά"
   senses:
     - sense: name
       person: true
       gloss: ["Gazouba"]
       why: "Greek Γαζουβά (1 Chronicles 2:18), transliterated by the #182 scheme: Gazouba."
+
 - lemma: "γαζοφυλάκιον"
   senses:
     - sense: treasury
@@ -389,6 +423,12 @@
       gloss: ["Gaithbor"]
       why: "Greek Γαιθβώρ (Joshua 19:22), transliterated by the #182 scheme: Gaithbor."
 
+- lemma: "Γαιθήλ"
+  senses:
+    - sense: name
+      gloss: ["Gaithel"]
+      why: "(LXX, supplied.) Swete's Γαιθήλ (2 Esdras 2:28), an indeclinable form of the name beside the declined Βαιθήλ: a different form of the name, so its own lemma (#197). Greek Γαιθήλ, transliterated by the #182 scheme: Gaithel."
+
 - lemma: "Γαιμώλ"
   senses:
     - sense: name
@@ -407,6 +447,7 @@
       person: true
       gloss: ["Gaipha"]
       why: "Greek Γαιφά (1 Chronicles 2:47), transliterated by the #182 scheme: Gaipha."
+
 - lemma: "Γαιφαήλ"
   senses:
     - sense: name
@@ -438,6 +479,15 @@
       gloss: ["Galaad"]
       why: "Greek Γάλααδ (Judges 9:26), transliterated by the #182 scheme: Galaad."
 
+- lemma: "Γαλααδδεί"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Galaaddei"
+      gloss: ["Galaaddei"]
+      why: "(LXX, supplied.) Swete's Γαλααδδεί (2 Kingdoms 23:36), an indeclinable form of the name beside the declined Γαλααδίτης: a different form of the name, so its own lemma (#197). Greek Γαλααδδεί, transliterated by the #182 scheme: Galaaddei, the same in the plural."
+
 - lemma: "Γαλααδεί"
   senses:
     - sense: name
@@ -465,6 +515,12 @@
     - sense: name
       gloss: ["Galaath"]
       why: "Greek Γαλαάθ (3 Kingdoms 4:13), transliterated by the #182 scheme: Galaath."
+
+- lemma: "Γαλαάμ"
+  senses:
+    - sense: name
+      gloss: ["Galaam"]
+      why: "(LXX, supplied.) Swete's Γαλαάμ (1 Chronicles 5:16), spelled otherwise than Γαλαάδ: a different form of the name, so its own lemma (#197). Greek Γαλαάμ, transliterated by the #182 scheme: Galaam."
 
 - lemma: "γαλαθηνός"
   senses:
@@ -609,6 +665,13 @@
       gloss: ["father-in-law", "fathers-in-law"]
       why: "The word names a relative by marriage either way; Jethro is Moses' γαμβρός, his wife's father (Exodus 3:1; 4:18; 18:1-27), chosen by the Exodus form rows. It shares \"father-in-law\" with πενθερός (Genesis 38:13, 25): English has no second word; the alignment shows which Greek word stands behind it."
 
+- lemma: "Γαμέλεθ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Gameleth"]
+      why: "(LXX, supplied.) Swete's Γαμέλεθ (1 Chronicles 9:42), spelled otherwise than Σαλαιμάθ: a different form of the name, so its own lemma (#197). Greek Γαμέλεθ, transliterated by the #182 scheme: Gameleth."
+
 - lemma: "Γάμερ"
   senses:
     - sense: name
@@ -620,12 +683,14 @@
     - sense: name
       gloss: ["Games"]
       why: "Greek Γαμές (1 Chronicles 2:55), transliterated by the #182 scheme: Games."
+
 - lemma: "γαμέω"
   senses:
     - sense: marry
       actor: person
       gloss: ["marry", "married", "marries", "marrying"]
       why: "To marry: Ἐσθήρ ἐστιν ὁ ποταμός, ἣν ἐγάμησεν ὁ βασιλεύς (Esther F:3); Matthew 5:32; 1 Corinthians 7:9-10. (The Greek table has the form from the New Testament.) Its past form \"married\" is also the adjective ὕπανδρος: unavoidable."
+
 - lemma: "γάμος"
   senses:
     - sense: wedding
@@ -664,6 +729,7 @@
       gentilic: true
       gloss: ["Garabaiththi"]
       why: "Greek Γαραβαιθθί (1 Chronicles 11:32), transliterated by the #182 scheme: Garabaiththi."
+
 - lemma: "Γαραγάθα"
   senses:
     - sense: name
@@ -690,6 +756,13 @@
     - sense: name
       gloss: ["Gareb"]
       why: "Greek Γαρήβ (Jeremiah 31:39), transliterated by the #182 scheme: Gareb."
+
+- lemma: "Γαρηοβαί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Gareobai"]
+      why: "(LXX, supplied.) Swete's Γαρηοβαί (1 Chronicles 11:40), spelled otherwise than Γηράβ: a different form of the name, so its own lemma (#197). Greek Γαρηοβαί, transliterated by the #182 scheme: Gareobai."
 
 - lemma: "Γαριζείν"
   senses:
@@ -730,6 +803,12 @@
       gloss: ["Gaulon"]
       why: "Greek Γαυλών (Deuteronomy 4:43), transliterated by the #182 scheme: Gaulon."
 
+- lemma: "Γαυνεί"
+  senses:
+    - sense: name
+      gloss: ["Gaunei"]
+      why: "(LXX, supplied.) Swete's Γαυνεί (Numbers 26:48), spelled otherwise than Γωυνί: a different form of the name, so its own lemma (#197). Greek Γαυνεί, transliterated by the #182 scheme: Gaunei."
+
 - lemma: "γαυρίαμα"
   senses:
     - sense: swagger
@@ -742,6 +821,12 @@
       voice: active
       gloss: ["exult", "exulted", "exults", "exulting"]
       why: "(LXX, supplied.) To carry oneself proudly, prance, exult; only middle/passive (Numbers 23:24 ὡς λέων γαυριωθήσεται, \"as lion he/she/it will exult\"), so rendered active."
+
+- lemma: "Γαφέρ"
+  senses:
+    - sense: name
+      gloss: ["Gapher"]
+      why: "(LXX, supplied.) Swete's Γαφέρ (1 Chronicles 1:33), spelled otherwise than Γεφάρ: a different form of the name, so its own lemma (#197). Greek Γαφέρ, transliterated by the #182 scheme: Gapher."
 
 - lemma: "γέ"
   senses:
@@ -785,6 +870,13 @@
       gloss: ["Gedan"]
       why: "Greek Γεδάν (Judges 20:45), transliterated by the #182 scheme: Gedan."
 
+- lemma: "Γεδδεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Geddei"]
+      why: "(LXX, supplied.) Swete's Γεδδεί (1 Chronicles 12:8), spelled otherwise than Γαδδεί: a different form of the name, so its own lemma (#197). Greek Γεδδεί, transliterated by the #182 scheme: Geddei."
+
 - lemma: "γεδδούρ"
   senses:
     - sense: geddour
@@ -822,11 +914,18 @@
       person: true
       gloss: ["Gedea"]
       why: "Greek Γεδηά (2 Esdras 2:56), transliterated by the #182 scheme: Gedea."
+
 - lemma: "Γεδσούρ"
   senses:
     - sense: name
       gloss: ["Gedsour"]
       why: "Greek Γεδσούρ (2 Kingdoms 13:37), transliterated by the #182 scheme: Gedsour."
+
+- lemma: "Γεδσών"
+  senses:
+    - sense: name
+      gloss: ["Gedson"]
+      why: "(LXX, supplied.) Swete's Γεδσών (Exodus 6:16), spelled otherwise than Γηρσών: a different form of the name, so its own lemma (#197). Greek Γεδσών, transliterated by the #182 scheme: Gedson."
 
 - lemma: "Γεδσωνεί"
   senses:
@@ -850,6 +949,12 @@
       gloss: ["Gedoreites", "Gedoreitai"]
       why: "Greek Γεδωρείτης (1 Chronicles 27:28), transliterated by the #182 scheme: Gedoreites, plural Gedoreitai, the Greek plural."
 
+- lemma: "Γεεδσών"
+  senses:
+    - sense: name
+      gloss: ["Geedson"]
+      why: "(LXX, supplied.) Swete's Γεεδσών (1 Chronicles 6:43), spelled otherwise than Γηρσών: a different form of the name, so its own lemma (#197). Greek Γεεδσών, transliterated by the #182 scheme: Geedson."
+
 - lemma: "Γεεί"
   senses:
     - sense: name
@@ -862,6 +967,7 @@
       person: true
       gloss: ["Gezoue"]
       why: "Greek Γεζοῦε (1 Chronicles 2:46), transliterated by the #182 scheme: Gezoue."
+
 - lemma: "Γέθ"
   senses:
     - sense: name
@@ -886,6 +992,12 @@
       gloss: ["Getheremmon"]
       why: "Greek Γεθερεμμών (Joshua 21:24), transliterated by the #182 scheme: Getheremmon."
 
+- lemma: "Γεθθάι"
+  senses:
+    - sense: name
+      gloss: ["Geththai"]
+      why: "(LXX, supplied.) Swete's Γεθθάι (2 Kingdoms 4:3), spelled otherwise than Γεθθάιμ: a different form of the name, so its own lemma (#197). Greek Γεθθάι, transliterated by the #182 scheme: Geththai."
+
 - lemma: "Γεθθάιμ"
   senses:
     - sense: name
@@ -905,6 +1017,12 @@
     - sense: name
       gloss: ["Geththor"]
       why: "Greek Γεθθόρ (1 Kingdoms 30:27), transliterated by the #182 scheme: Geththor."
+
+- lemma: "Γεθράμ"
+  senses:
+    - sense: name
+      gloss: ["Gethram"]
+      why: "(LXX, supplied.) Swete's Γεθράμ (1 Chronicles 1:41), spelled otherwise than Ἰεθράν: a different form of the name, so its own lemma (#197). Greek Γεθράμ, transliterated by the #182 scheme: Gethram."
 
 - lemma: "Γεθρεμμών"
   senses:
@@ -993,6 +1111,7 @@
       person: true
       gloss: ["Gellem"]
       why: "Greek Γελλήμ (2 Esdras 10:24), transliterated by the #182 scheme: Gellem."
+
 - lemma: "Γελμών"
   senses:
     - sense: name
@@ -1196,6 +1315,12 @@
       gloss: ["Geseel"]
       why: "Greek Γεσεήλ (1 Chronicles 4:16), transliterated by the #182 scheme: Geseel."
 
+- lemma: "Γεσσιών"
+  senses:
+    - sense: name
+      gloss: ["Gession"]
+      why: "(LXX, supplied.) Swete's Γεσσιών (Numbers 33:35), spelled otherwise than Γασιών: a different form of the name, so its own lemma (#197). Greek Γεσσιών, transliterated by the #182 scheme: Gession."
+
 - lemma: "γεῦμα"
   senses:
     - sense: taste
@@ -1311,6 +1436,7 @@
       person: true
       gloss: ["Gezam"]
       why: "Greek Γηζάμ (2 Esdras 17:51), transliterated by the #182 scheme: Gezam."
+
 - lemma: "Γηρά"
   senses:
     - sense: name
@@ -1344,17 +1470,38 @@
       gloss: ["Gersam"]
       why: "Greek Γηρσάμ (Exodus 2:22), transliterated by the #182 scheme: Gersam."
 
+- lemma: "Γηρσόμ"
+  senses:
+    - sense: name
+      gloss: ["Gersom"]
+      why: "(LXX, supplied.) Swete's Γηρσόμ (Judges 18:30), spelled otherwise than Γηρσάμ: a different form of the name, so its own lemma (#197). Greek Γηρσόμ, transliterated by the #182 scheme: Gersom."
+
+- lemma: "Γηρσομνεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Gersomnei"]
+      why: "(LXX, supplied.) Swete's Γηρσομνεί (1 Chronicles 29:8), spelled otherwise than Γεδσωνεί: a different form of the name, so its own lemma (#197). Greek Γηρσομνεί, transliterated by the #182 scheme: Gersomnei."
+
 - lemma: "Γηρσώμ"
   senses:
     - sense: name
       person: true
       gloss: ["Gersom"]
       why: "Greek Γηρσώμ (2 Esdras 8:2), transliterated by the #182 scheme: Gersom."
+
 - lemma: "Γηρσών"
   senses:
     - sense: name
       gloss: ["Gerson"]
       why: "Greek Γηρσών (Genesis 46:11), transliterated by the #182 scheme: Gerson."
+
+- lemma: "Γηρσωνεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Gersonei"]
+      why: "(LXX, supplied.) Swete's Γηρσωνεί (1 Chronicles 26:21), spelled otherwise than Γεδσωνεί: a different form of the name, so its own lemma (#197). Greek Γηρσωνεί, transliterated by the #182 scheme: Gersonei."
 
 - lemma: "Γῆσαμ"
   senses:
@@ -1362,6 +1509,7 @@
       person: true
       gloss: ["Gesam"]
       why: "Greek Γῆσαμ (2 Esdras 12:19), transliterated by the #182 scheme: Gesam."
+
 - lemma: "Γηών"
   senses:
     - sense: name
@@ -1415,6 +1563,12 @@
     - sense: know
       gloss: ["know", "knew", "known", "knows", "knowing"]
       why: "To know, come to know. It shares \"know\" with οἶδα: no English pair keeps the two apart without distorting one of them, so the alignment, not the English, shows which verb the Greek uses (Genesis 2:9 has οἶδα, 2:17 γινώσκω). The owner may prefer \"come to know\" or \"recognize\" for γινώσκω."
+
+- lemma: "Γιόν"
+  senses:
+    - sense: name
+      gloss: ["Gion"]
+      why: "(LXX, supplied.) Swete's Γιόν (2 Chronicles 33:14), spelled otherwise than Γειών: a different form of the name, so its own lemma (#197). Greek Γιόν, transliterated by the #182 scheme: Gion."
 
 - lemma: "γιώρας"
   senses:
@@ -1572,6 +1726,7 @@
     - sense: resolution
       gloss: ["resolution", "resolutions"]
       why: "A mind made up: judgment, purpose, and from a king a decision issued (1 Corinthians 1:10; 7:25; Acts 20:3; Revelation 17:13, 17). In 2 Esdras it renders the Aramaic teem, the king's order: παρ’ ἐμοῦ ἐτέθη γνώμη, \"from me resolution was set\" (4:19), θέτε γνώμην (4:21), Κῦρος ἔθηκεν γνώμην (5:13; 6:3). \"Resolution\" because κρίσις has \"judgment\", κρίμα \"decision\", and \"decree\" is left to δόγμα and δογματίζω. For the owner."
+
 - lemma: "γνωρίζω"
   senses:
     - sense: make-known
@@ -1658,6 +1813,12 @@
       gloss: ["Godomathei"]
       why: "Greek Γοδομαθεί (1 Chronicles 25:29), transliterated by the #182 scheme: Godomathei."
 
+- lemma: "Γοθά"
+  senses:
+    - sense: name
+      gloss: ["Gotha"]
+      why: "(LXX, supplied.) Swete's Γοθά (Genesis 36:16), spelled otherwise than Γοθόμ: a different form of the name, so its own lemma (#197). Greek Γοθά, transliterated by the #182 scheme: Gotha."
+
 - lemma: "Γοθολία"
   senses:
     - sense: name
@@ -1682,6 +1843,13 @@
     - sense: name
       gloss: ["Golgol"]
       why: "Greek Γολγόλ (Deuteronomy 11:30), transliterated by the #182 scheme: Golgol."
+
+- lemma: "Γολιάδ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Goliad"]
+      why: "(LXX, supplied.) Swete's Γολιάδ (1 Kingdoms 17:42), spelled otherwise than Γολιάθ: a different form of the name, so its own lemma (#197). Greek Γολιάδ, transliterated by the #182 scheme: Goliad."
 
 - lemma: "Γολιάθ"
   senses:
@@ -1728,6 +1896,7 @@
       person: true
       gloss: ["parent", "parents"]
       why: "A parent; in the plural, parents (Luke 2:41; John 9:2; Ephesians 6:1): ἐν δὲ τῷ μεταλλάξαι αὐτῆς τοὺς γονεῖς (Esther 2:7)."
+
 - lemma: "γόνος"
   senses:
     - sense: semen
@@ -1803,6 +1972,12 @@
     - sense: name
       gloss: ["Gophera"]
       why: "Greek Γοφερά (1 Kingdoms 13:17), transliterated by the #182 scheme: Gophera."
+
+- lemma: "Γοωθάμ"
+  senses:
+    - sense: name
+      gloss: ["Gootham"]
+      why: "(LXX, supplied.) Swete's Γοωθάμ (1 Chronicles 1:36), spelled otherwise than Γοθόμ: a different form of the name, so its own lemma (#197). Greek Γοωθάμ, transliterated by the #182 scheme: Gootham."
 
 - lemma: "γράμμα"
   senses:
@@ -1881,6 +2056,7 @@
       verb: ["stay awake", "stayed awake", "stayed awake"]
       gloss: ["stay awake", "stayed awake", "stays awake", "staying awake"]
       why: "To be awake, keep awake, and so keep watch (Matthew 24:42; 26:38-41; Mark 13:35-37; 1 Thessalonians 5:6): ἔτι αὐτῶν ἐγρηγορούντων (2 Esdras 17:3), while the gatekeepers are still awake; Swete has the by-form ἐγρηγορέω, from the perfect ἐγρήγορα. \"Stay awake\" keeps it apart from ἀγρυπνέω \"keep awake\" and ἐξεγείρω \"awake\". For the owner: \"watch\" may be wanted for the New Testament. (LXX form supplied.)"
+
 - lemma: "γρηγόρησις"
   senses:
     - sense: vigilance
@@ -1931,6 +2107,7 @@
       plural: "women's quarters"
       gloss: ["women's quarters"]
       why: "(LXX, supplied.) The women's apartments of a house (γυνή \"woman\"), the king's harem: εἰς τὸν γυναικῶνα (Esther 2:3, 9, 13, 14). Masculine."
+
 - lemma: "γυνή"
   senses:
     - sense: woman
@@ -1973,12 +2150,19 @@
       gloss: ["Gozan"]
       why: "Greek Γωζάν (4 Kingdoms 17:6), transliterated by the #182 scheme: Gozan."
 
+- lemma: "Γωζάρ"
+  senses:
+    - sense: name
+      gloss: ["Gozar"]
+      why: "(LXX, supplied.) Swete's Γωζάρ (4 Kingdoms 17:6), spelled otherwise than Γωζάν: a different form of the name, so its own lemma (#197). Greek Γωζάρ, transliterated by the #182 scheme: Gozar."
+
 - lemma: "Γωθεί"
   senses:
     - sense: name
       person: true
       gloss: ["Gothei"]
       why: "Greek Γωθεί (1 Chronicles 9:4), transliterated by the #182 scheme: Gothei."
+
 - lemma: "Γωλά"
   senses:
     - sense: name
@@ -2005,6 +2189,7 @@
     - sense: golela
       gloss: ["golela"]
       why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: ἐξῆλθον ἐν πύλῃ τοῦ γωληλά (2 Esdras 12:13, Nehemiah 2:13), where the Hebrew has the Valley Gate \"by night\" (ha-gay' laylah). The Greek transliterates, so the English transliterates it. For the owner."
+
 - lemma: "Γωλών"
   senses:
     - sense: name
@@ -2017,6 +2202,12 @@
       person: true
       gloss: ["Gonath"]
       why: "Greek Γωνάθ (3 Kingdoms 16:21), transliterated by the #182 scheme: Gonath."
+
+- lemma: "Γωνεί"
+  senses:
+    - sense: name
+      gloss: ["Gonei"]
+      why: "(LXX, supplied.) Swete's Γωνεί (1 Chronicles 7:13), spelled otherwise than Γωυνί: a different form of the name, so its own lemma (#197). Greek Γωνεί, transliterated by the #182 scheme: Gonei."
 
 - lemma: "γωνία"
   senses:

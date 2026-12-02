@@ -3,6 +3,7 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "Δαββών"
   senses:
     - sense: name
@@ -40,6 +41,12 @@
       gloss: ["Dabeiron"]
       why: "Greek Δαβειρών (Joshua 19:20), transliterated by the #182 scheme: Dabeiron."
 
+- lemma: "Δαβλαθά"
+  senses:
+    - sense: name
+      gloss: ["Dablatha"]
+      why: "(LXX, supplied.) Swete's Δαβλαθά (2 Chronicles 36:2c), spelled otherwise than Δεβλάθα: a different form of the name, so its own lemma (#197). Greek Δαβλαθά, transliterated by the #182 scheme: Dablatha."
+
 - lemma: "Δαβρεί"
   senses:
     - sense: name
@@ -64,6 +71,7 @@
       person: true
       gloss: ["Dadeia"]
       why: "Greek Δαδειά (2 Esdras 21:10), transliterated by the #182 scheme: Dadeia."
+
 - lemma: "Δαήλ"
   senses:
     - sense: name
@@ -105,6 +113,12 @@
     - sense: demon
       gloss: ["demon", "demons"]
       why: "A divine being, and in the Septuagint and the New Testament a demon: ἔθυσαν δαιμονίοις καὶ οὐ θεῷ (Deuteronomy 32:17, echoed in 1 Corinthians 10:20); Matthew 9:33; Luke 4:33. (LXX form supplied.)"
+
+- lemma: "Δαισών"
+  senses:
+    - sense: name
+      gloss: ["Daison"]
+      why: "(LXX, supplied.) Swete's Δαισών (1 Chronicles 1:41), spelled otherwise than Δησών: a different form of the name, so its own lemma (#197). Greek Δαισών, transliterated by the #182 scheme: Daison."
 
 - lemma: "Δακέθ"
   senses:
@@ -231,6 +245,12 @@
       gloss: ["Daman"]
       why: "Greek Δαμάν (Jeremiah 40:1), transliterated by the #182 scheme: Daman."
 
+- lemma: "Δαμάσεκ"
+  senses:
+    - sense: name
+      gloss: ["Damasek"]
+      why: "(LXX, supplied.) Swete's Δαμάσεκ (3 Kingdoms 11:24), an indeclinable form of the name beside the declined Δαμασκός: a different form of the name, so its own lemma (#197). Greek Δαμάσεκ, transliterated by the #182 scheme: Damasek."
+
 - lemma: "Δαμασκός"
   senses:
     - sense: name
@@ -243,6 +263,7 @@
       person: true
       gloss: ["Damniel"]
       why: "Greek Δαμνιήλ (1 Chronicles 3:1), transliterated by the #182 scheme: Damniel."
+
 - lemma: "Δάν"
   senses:
     - sense: name
@@ -304,6 +325,7 @@
       person: true
       gloss: ["Daniel"]
       why: "Greek Δανιήλ (2 Esdras 8:2), transliterated by the #182 scheme: Daniel."
+
 - lemma: "Δανίτης"
   senses:
     - sense: name
@@ -313,17 +335,25 @@
       gloss: ["Danites", "Danitai"]
       why: "Greek Δανίτης (1 Chronicles 12:35), transliterated by the #182 scheme: Danites, plural Danitai, the Greek plural."
 
+- lemma: "Δανώ"
+  senses:
+    - sense: name
+      gloss: ["Dano"]
+      why: "(LXX, supplied.) Swete's Δανώ (2 Chronicles 16:4), an indeclinable form of the name beside the declined Δάν: a different form of the name, so its own lemma (#197). Greek Δανώ, transliterated by the #182 scheme: Dano."
+
 - lemma: "δαπάνη"
   senses:
     - sense: expense
       gloss: ["expense", "expenses"]
       why: "Cost, expense (Luke 14:28 ψηφίζει τὴν δαπάνην): ἡ δαπάνη ἐξ οἴκου τοῦ βασιλέως δοθήσεται, \"the expense will be given out of house of the king\" (2 Esdras 6:4, 8)."
+
 - lemma: "Δάρα"
   senses:
     - sense: name
       person: true
       gloss: ["Dara"]
       why: "Greek Δάρα (1 Chronicles 2:6), transliterated by the #182 scheme: Dara."
+
 - lemma: "Δαραλά"
   senses:
     - sense: name
@@ -337,12 +367,14 @@
       person: true
       gloss: ["Dareios"]
       why: "Greek Δαρεῖος (2 Esdras 4:5), transliterated by the #182 scheme: Dareios."
+
 - lemma: "Δαρκών"
   senses:
     - sense: name
       person: true
       gloss: ["Darkon"]
       why: "Greek Δαρκών (2 Esdras 2:56), transliterated by the #182 scheme: Darkon."
+
 - lemma: "Δασά"
   senses:
     - sense: name
@@ -537,6 +569,7 @@
       plural: "Deinaioi"
       gloss: ["Deinaios", "Deinaioi"]
       why: "Greek Δειναῖος (2 Esdras 4:9), transliterated by the #182 scheme: Deinaios, plural Deinaioi, the Greek plural."
+
 - lemma: "Δεινάχ"
   senses:
     - sense: name
@@ -603,6 +636,7 @@
       plural: "sets of ten"
       gloss: ["set of ten", "sets of ten"]
       why: "(LXX, supplied.) A group of ten, from δέκα: the Levites bring up τὴν δεκάτην τῆς δεκάδος (2 Esdras 20:38), the tenth of the tenth. \"Set of ten\" keeps it apart from δέκα \"ten\" and δέκατος \"tenth\"."
+
 - lemma: "δεκατέσσαρες"
   senses:
     - sense: fourteen
@@ -643,12 +677,14 @@
       person: true
       gloss: ["Delphon"]
       why: "Greek Δελφών (Esther 9:7), transliterated by the #182 scheme: Delphon."
+
 - lemma: "Δενεθεί"
   senses:
     - sense: name
       person: true
       gloss: ["Denethei"]
       why: "Greek Δενεθεί (1 Chronicles 3:18), transliterated by the #182 scheme: Denethei."
+
 - lemma: "δεξαμενή"
   senses:
     - sense: cistern
@@ -915,6 +951,7 @@
       person: true
       gloss: ["Delone"]
       why: "Greek Δηλωνέ (2 Esdras 21:5), transliterated by the #182 scheme: Delone."
+
 - lemma: "δήλωσις"
   senses:
     - sense: disclosure
@@ -1070,6 +1107,7 @@
     - sense: decide
       gloss: ["decide", "decided", "decides", "deciding"]
       why: "With an infinitive, to make up one's mind, decide to do: καθότι διεγνώκειν ποιῆσαι αὐτούς, ποιήσω ὑμᾶς (Numbers 33:56), \"as I had decided to do [to] them\". \"Had known thoroughly to do\" does not read; chosen by the form row."
+
 - lemma: "διαγλύφω"
   senses:
     - sense: engrave
@@ -1111,6 +1149,7 @@
     - sense: conduct
       gloss: ["conduct"]
       why: "(LXX, supplied.) A way of life, conduct (διάγω \"pass one's life\"): διαγωγὴν νόμων ξενίζουσαν, a conduct of laws being strange (Esther B.5). \"Conduct\" is the way one carries on."
+
 - lemma: "διαδέχομαι"
   senses:
     - sense: take-over
@@ -1129,6 +1168,7 @@
     - sense: diadem
       gloss: ["diadem", "diadems"]
       why: "(LXX, supplied.) A royal headband, a diadem (διαδέω \"bind around\"): περιθεῖναι αὐτῇ τὸ διάδημα (Esther 1:11; 2:17); Revelation 12:3; 13:1. It shares \"diadem\" with βασίλειος in its noun sense; διάδημα is the word itself, so it keeps it."
+
 - lemma: "διαδίδωμι"
   senses:
     - sense: deal-out
@@ -1163,6 +1203,7 @@
     - sense: condition
       gloss: ["condition", "conditions"]
       why: "(LXX, supplied.) Disposition, state, condition: τοῦ κατευθύνοντος ... τὴν βασιλείαν ἐν τῇ καλλίστῃ διαθέσει (Esther E:16). \"Condition\" because \"disposition\" is διάταξις's."
+
 - lemma: "διαθήκη"
   senses:
     - sense: covenant
@@ -1181,6 +1222,7 @@
     - sense: distribution
       gloss: ["distribution", "distributions"]
       why: "(LXX, supplied.) A dividing up, distribution, portion (the noun of διαιρέω \"divide\"): εἰς διαιρέσεις Ῥουβήν (Judges 5:16); 1 Corinthians 12:4-6 διαιρέσεις χαρισμάτων. \"Distribution\" because \"division\" is τάγμα's."
+
 - lemma: "διαιρέω"
   senses:
     - sense: divide
@@ -1256,6 +1298,7 @@
       person: true
       gloss: ["aide", "aides"]
       why: "One who serves, an attendant, waiter, minister (Matthew 20:26; John 2:5, 9; Romans 13:4): τοῖς ἑπτὰ εὐνούχοις τοῖς διακόνοις τοῦ βασιλέως (Esther 1:10; 2:2). \"Servant\" (παῖς), \"attendant\" (θεράπων), \"minister\" (λειτουργός) and \"steward\" (οἰκονόμος) are taken, so \"aide\"; an owner question for the New Testament, where \"servant\"/\"deacon\" are usual."
+
 - lemma: "διακοπή"
   senses:
     - sense: breakthrough
@@ -1311,6 +1354,7 @@
     - sense: apprehend
       gloss: ["apprehend", "apprehended", "apprehends", "apprehending"]
       why: "(LXX, supplied.) To take apart in the mind, distinguish, judge (διά + λαμβάνω): διειληφότες οὖν τόδε τὸ ἔθνος, having therefore apprehended this nation [to be] alone in opposition (Esther B.5). \"Apprehend\" (grasp with the mind) keeps it apart from λαμβάνω \"take\" and καταλαμβάνω."
+
 - lemma: "διαλανθάνω"
   senses:
     - sense: slip-past
@@ -1337,6 +1381,7 @@
     - sense: language
       gloss: ["language", "languages"]
       why: "Speech, the tongue of a people: τῇ διαλέκτῳ αὐτῶν καλοῦνται Φρουραί (Esther 9:26); Acts 1:19; 2:6, 8. \"Language\", kept apart from γλῶσσα \"tongue\"."
+
 - lemma: "διάλευκος"
   senses:
     - sense: white-flecked
@@ -1389,11 +1434,13 @@
     - sense: dissolution
       gloss: ["dissolution", "dissolutions"]
       why: "(LXX, supplied.) A loosing apart, dissolution, the noun of διαλύω \"dissolve\": διαλύσει διελύσαμεν (2 Esdras 11:7, Nehemiah 1:7), the cognate dative with the verb, \"with dissolution we dissolved\" (the Hebrew: we have acted very corruptly). \"Dissolution\" keeps the noun beside its verb and apart from the verb's -ing form."
+
 - lemma: "διαλύω"
   senses:
     - sense: dissolve
       gloss: ["dissolve", "dissolved", "dissolves", "dissolving"]
       why: "To loose apart, dissolve, break up; of a crowd, disperse (Acts 5:36): πνεῦμα μέγα κραταιὸν διαλῦον ὄρη (3 Kingdoms 19:11), the wind tearing the mountains apart. \"Dissolve\" because διασκεδάζω has \"break up\" and λύω \"loose\". (LXX form supplied.)"
+
 - lemma: "διαμαρτάνω"
   senses:
     - sense: err
@@ -1503,6 +1550,7 @@
       verb: ["embroider with flowers", "embroidered with flowers", "embroidered with flowers"]
       gloss: ["embroider with flowers", "embroidered with flowers", "embroiders with flowers", "embroidering with flowers"]
       why: "(LXX, supplied.) To work with flowers (διά + ἄνθος \"flower\"): στρωμναὶ διαφανεῖς ποικίλως διηνθισμέναι (Esther 1:6), coverings worked in many colors with flowers."
+
 - lemma: "διανίστημι"
   senses:
     - sense: rise-up
@@ -1862,11 +1910,13 @@
     - sense: directive
       gloss: ["directive", "directives"]
       why: "An ordering, something laid down (διατάσσω \"order\"): Acts 7:53 εἰς διαταγὰς ἀγγέλων; Romans 13:2 τῇ τοῦ θεοῦ διαταγῇ; αὕτη ἡ διαταγὴ τῆς ἐπιστολῆς, \"this [is] the directive of the letter\", its text as drawn up (2 Esdras 4:11). \"Directive\" because πρόσταγμα has \"ordinance\" and θέμα \"arrangement\"."
+
 - lemma: "διάταγμα"
   senses:
     - sense: mandate
       gloss: ["mandate", "mandates"]
       why: "An order laid down (διατάσσω): Hebrews 11:23 τὸ διάταγμα τοῦ βασιλέως; ἡ διασάφησις τοῦ διατάγματος οὗ ἔδωκεν Ἀρσαρθαθά (2 Esdras 7:11). \"Mandate\" keeps it apart from διαταγή \"directive\", γνώμη \"resolution\", δογματίζω \"decree\" and ἔκθεμα (proposed \"edict\"). For the owner: \"edict\" is the usual English here."
+
 - lemma: "διάταξις"
   senses:
     - sense: disposition
@@ -2032,6 +2082,7 @@
       verb: ["carry about", "carried about", "carried about"]
       gloss: ["carry about", "carried about", "carries about", "carrying about"]
       why: "To carry this way and that; passive, to be borne about: τὸ σῶμα αὐτοῦ διαφερόμενον ἐπὶ κυμάτων (Psalms of Solomon 2:31), the dragon's body borne about on the waves; Mark 11:16 (carry through); Acts 27:27 διαφερομένων ἡμῶν, driven about. \"Excel\" would make the corpse surpass the waves. \"Carry about\" because τελεσιουργέω has \"carry through\" and διαρρίπτω \"toss about\". Chosen by the form row διαφερόμενον."
+
 - lemma: "διαφεύγω"
   senses:
     - sense: elude
@@ -2107,6 +2158,7 @@
       verb: ["shine through", "shone through", "shone through"]
       gloss: ["shine through", "shone through", "shines through", "shining through"]
       why: "(LXX, supplied.) To shine through, grow light (φωτίζω \"illuminate\"): ἀπὸ τῆς ὥρας τοῦ διαφωτίσαι τὸν ἥλιον (2 Esdras 18:3), from the hour of the sun's shining through, daybreak. Intransitive, so τὸν ἥλιον after the articular infinitive is its subject. \"Dawn\" is not used: ὄρθρος has it."
+
 - lemma: "διαχέω"
   senses:
     - sense: spread
@@ -2185,6 +2237,7 @@
       person: true
       gloss: ["teacher", "teachers", "teacher's"]
       why: "A teacher: the king told τῷ διδασκάλῳ αὐτοῦ, his teacher, to bring the books of records (Esther 6:1); in the NT the common address to Jesus, Διδάσκαλε (Matthew 8:19; John 1:38, \"which translated means Teacher\")."
+
 - lemma: "διδάσκω"
   senses:
     - sense: teach
@@ -2232,12 +2285,14 @@
     - sense: mortgage
       gloss: ["mortgage", "mortgaged", "mortgages", "mortgaging"]
       why: "(LXX, supplied.) To give as security, pledge (διά + ἐγγυάω): Ἀγροὶ ἡμῶν καὶ ἀμπελῶνες ἡμῶν ... ἡμεῖς διεγγυῶμεν, the people's fields given as security for grain (2 Esdras 15:3, Nehemiah 5:3). \"Mortgage\", since \"pledge\" is the noun ἀρραβών."
+
 - lemma: "διεγείρω"
   senses:
     - sense: arouse
       verb: ["arouse", "aroused", "aroused"]
       gloss: ["arouse", "aroused", "arouses", "arousing"]
       why: "To rouse thoroughly, wake up (διά + ἐγείρω): διεγερθεὶς Μαρδοχαῖος (Esther A:11), roused from his dream; Mark 4:39; 2 Peter 1:13. \"Arouse\" because ἐγείρω has \"wake\" and ἐκκινέω \"rouse\"."
+
 - lemma: "διεκβάλλω"
   senses:
     - sense: run-out-through
@@ -2273,6 +2328,7 @@
       verb: ["carry on", "carried on", "carried on"]
       gloss: ["carry on", "carried on", "carries on", "carrying on"]
       why: "(LXX, supplied.) To carry through, conduct affairs (διά + ἐξάγω): ἐπιεικέστερον δὲ καὶ μετὰ ἠπιότητος ἀεὶ διεξάγων (Esther B:2), the king carrying on his rule. \"Carry on\" because χειρίζω (proposed) has \"manage\" and διαγωγή \"conduct\"."
+
 - lemma: "διεξέρχομαι"
   senses:
     - sense: go-out-through
@@ -2345,6 +2401,7 @@
       verb: ["nail through", "nailed through", "nailed through"]
       gloss: ["nail through", "nailed through", "nails through", "nailing through"]
       why: "(LXX, supplied.) To drive a nail through, pierce through (διά + ἧλος \"nail\"): διήλωσεν κεφαλὴν αὐτοῦ ... διήλωσεν κρόταφον αὐτοῦ (Judges 5:26), Jael's tent peg through Sisera."
+
 - lemma: "διηνεκῶς"
   senses:
     - sense: perpetually
@@ -2522,6 +2579,7 @@
       person: true
       gloss: ["administrator", "administrators"]
       why: "(LXX, supplied.) One who manages a household or a province (διά + οἰκέω), an administrator, the king's officer: τοῖς διοικηταῖς τοῦ βασιλέως (2 Esdras 8:36, Ezra 8:36), beside the ἔπαρχοι \"governors\" beyond the river. \"Administrator\" keeps it apart from οἰκονόμος and ἔπαρχος."
+
 - lemma: "διοικοδομέω"
   senses:
     - sense: build-through
@@ -2768,6 +2826,7 @@
     - sense: decree
       gloss: ["decree", "decreed", "decrees", "decreeing"]
       why: "To lay down a decree (δόγμα); passive, to submit to decrees (Colossians 2:20): εἰ δοκεῖ τῷ βασιλεῖ, δογματισάτω ἀπολέσαι αὐτούς (Esther 3:9). If δόγμα takes \"decree\" (2 Esdras), the verb shares it with its noun."
+
 - lemma: "δοκέω"
   senses:
     - sense: seem
@@ -2873,6 +2932,7 @@
     - sense: layer
       gloss: ["layer", "layers"]
       why: "(LXX, supplied.) A course of building, a layer of stones or timber (δέμω \"build\"): δόμοι λίθινοι τρεῖς, καὶ δόμος ξύλινος εἷς (2 Esdras 6:4). \"Layer\" because πορεία has \"course\"."
+
 - lemma: "δόξα"
   senses:
     - sense: glory
@@ -2949,6 +3009,7 @@
       person: true
       gloss: ["Dositheos"]
       why: "Greek Δοσίθεος (Esther 10:3k), transliterated by the #182 scheme: Dositheos."
+
 - lemma: "δόσις"
   senses:
     - sense: allowance
@@ -3016,6 +3077,7 @@
       person: true
       gloss: ["Dour"]
       why: "Greek Δούρ (1 Chronicles 8:31), transliterated by the #182 scheme: Dour."
+
 - lemma: "δοχή"
   senses:
     - sense: reception
@@ -3090,6 +3152,7 @@
     - sense: oak
       gloss: ["oak", "oaks"]
       why: "(LXX, supplied.) An oak (Genesis 18:1 πρὸς τῇ δρυὶ τῇ Μαμβρή, \"by the oak of Mamre\")."
+
 - lemma: "δύναμαι"
   senses:
     - sense: be-able
@@ -3208,6 +3271,7 @@
     - sense: malevolent
       gloss: ["malevolent"]
       why: "(LXX, supplied.) Ill-minded, hostile (δυσ- \"ill\" + μένος \"spirit\"): δυσμενῆ λαόν τινα, a certain malevolent people (Esther B.4); οἱ πάλαι καὶ νῦν δυσμενεῖς (B.7). \"Malevolent\" keeps it apart from πολέμιος \"hostile\" and from δυσνοέω \"be ill-disposed\"."
+
 - lemma: "δυσμή"
   senses:
     - sense: setting
@@ -3222,6 +3286,7 @@
       verb: ["be ill-disposed", "was ill-disposed", "been ill-disposed"]
       gloss: ["be ill-disposed", "was ill-disposed", "were ill-disposed", "is ill-disposed", "are ill-disposed", "being ill-disposed", "been ill-disposed"]
       why: "(LXX, supplied.) To be ill-minded toward (δύσνοος): δυσνοοῦν τοῖς ἡμετέροις πράγμασιν, being ill-disposed to our affairs (Esther B.5). Dative of the object."
+
 - lemma: "δυστοκέω"
   senses:
     - sense: have-hard-labor
@@ -3241,6 +3306,7 @@
       person: true
       gloss: ["Dodai"]
       why: "Greek Δωδαί (1 Chronicles 11:12), transliterated by the #182 scheme: Dodai."
+
 - lemma: "Δωδάμ"
   senses:
     - sense: name
@@ -3271,6 +3337,13 @@
     - sense: twelfth
       gloss: ["twelfth"]
       why: "(LXX, supplied.) The ordinal \"twelfth\" (Numbers 7:78 Τῇ ἡμέρᾳ τῇ δωδεκάτῃ; Revelation 21:20)."
+
+- lemma: "Δωδῶε"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Dodoe"]
+      why: "(LXX, supplied.) Swete's Δωδῶε (1 Chronicles 11:26), spelled otherwise than Δουδεί: a different form of the name, so its own lemma (#197). Greek Δωδῶε, transliterated by the #182 scheme: Dodoe."
 
 - lemma: "Δωήκ"
   senses:

@@ -3,6 +3,7 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "Ῥαά"
   senses:
     - sense: name
@@ -33,6 +34,12 @@
       gloss: ["Rhaam"]
       why: "Greek Ῥαάμ (1 Chronicles 12:7), transliterated by the #182 scheme: Rhaam."
 
+- lemma: "Ῥααμά"
+  senses:
+    - sense: name
+      gloss: ["Rhaama"]
+      why: "(LXX, supplied.) Swete's Ῥααμά (3 Kingdoms 15:17), spelled otherwise than Ῥαμά: a different form of the name, so its own lemma (#197). Greek Ῥααμά, transliterated by the #182 scheme: Rhaama."
+
 - lemma: "Ῥαασσών"
   senses:
     - sense: name
@@ -52,12 +59,24 @@
       gloss: ["Rhaba"]
       why: "Greek Ῥαβά (Joshua 11:2), transliterated by the #182 scheme: Rhaba."
 
+- lemma: "Ῥαβάθ"
+  senses:
+    - sense: name
+      gloss: ["Rhabath"]
+      why: "(LXX, supplied.) Swete's Ῥαβάθ (2 Kingdoms 17:27), an indeclinable form of the name beside the declined Ῥαββάθ: a different form of the name, so its own lemma (#197). Greek Ῥαβάθ, transliterated by the #182 scheme: Rhabath."
+
 - lemma: "Ῥαβαμάθ"
   senses:
     - sense: name
       person: true
       gloss: ["Rhabamath"]
       why: "Greek Ῥαβαμάθ (Jeremiah 39:3), transliterated by the #182 scheme: Rhabamath."
+
+- lemma: "Ῥαββά"
+  senses:
+    - sense: name
+      gloss: ["Rhabba"]
+      why: "(LXX, supplied.) Swete's Ῥαββά, Ῥάββαν (1 Chronicles 20:1), spelled otherwise than Ῥαββάθ: a different form of the name, so its own lemma (#197). Greek Ῥαββά, transliterated by the #182 scheme: Rhabba."
 
 - lemma: "Ῥαββάθ"
   senses:
@@ -169,6 +188,7 @@
     - sense: rathmen
       gloss: ["rathmen"]
       why: "(LXX, supplied.) Not a Greek word: a foreign word the Greek keeps in its own letters instead of translating, indeclinable: ἐκάθισεν ὑποκάτω ῥαθμέν (3 Kingdoms 19:4), a plant, as the next verse says, ὕπνωσεν ἐκεῖ ὑπὸ φυτόν (19:5). Rendered by its sound, as the Greek has it (like σαβέκ). Indeclinable."
+
 - lemma: "ῥᾳθυμέω"
   senses:
     - sense: idle
@@ -205,6 +225,12 @@
       gloss: ["ragged"]
       why: "(LXX, supplied.) In rags: ἐνδύσεται διερρηγμένα καὶ ῥακώδη (Proverbs 23:21). From ῥάκος \"rag\"."
 
+- lemma: "Ῥάμ"
+  senses:
+    - sense: name
+      gloss: ["Rham"]
+      why: "(LXX, supplied.) Swete's Ῥάμ (1 Chronicles 2:9), spelled otherwise than Ἀρράν: a different form of the name, so its own lemma (#197). Greek Ῥάμ, transliterated by the #182 scheme: Rham."
+
 - lemma: "Ῥαμά"
   senses:
     - sense: name
@@ -217,6 +243,12 @@
       person: true
       gloss: ["Rhamee"]
       why: "Greek Ῥάμεε (1 Chronicles 2:44), transliterated by the #182 scheme: Rhamee."
+
+- lemma: "Ῥαμεήλ"
+  senses:
+    - sense: name
+      gloss: ["Rhameel"]
+      why: "(LXX, supplied.) Swete's Ῥαμεήλ (1 Chronicles 2:33), spelled otherwise than Ἰερεμεήλ: a different form of the name, so its own lemma (#197). Greek Ῥαμεήλ, transliterated by the #182 scheme: Rhameel."
 
 - lemma: "Ῥαμέν"
   senses:
@@ -249,6 +281,12 @@
     - sense: name
       gloss: ["Rhammath"]
       why: "Greek Ῥαμμάθ (4 Kingdoms 9:16), transliterated by the #182 scheme: Rhammath."
+
+- lemma: "Ῥαμμών"
+  senses:
+    - sense: name
+      gloss: ["Rhammon"]
+      why: "(LXX, supplied.) Swete's Ῥαμμών (Numbers 33:20), spelled otherwise than Ῥεμμών: a different form of the name, so its own lemma (#197). Greek Ῥαμμών, transliterated by the #182 scheme: Rhammon."
 
 - lemma: "ῥάμνος"
   senses:
@@ -293,6 +331,13 @@
       gloss: ["speckled"]
       why: "(LXX, supplied.) Sprinkled, and so speckled, spotted (Genesis 30:32-39; 31:10-12, Jacob's wage among the goats), from ῥαίνω \"sprinkle\". Kept apart from διάραντος \"dappled\", διάλευκος \"white-flecked\" and ποικίλος \"many-colored\"."
 
+- lemma: "Ῥαούλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Rhaoul"]
+      why: "(LXX, supplied.) Swete's Ῥαούλ (2 Esdras 4:8), spelled otherwise than Ῥαούμ: a different form of the name, so its own lemma (#197). Greek Ῥαούλ, transliterated by the #182 scheme: Rhaoul."
+
 - lemma: "Ῥαούμ"
   senses:
     - sense: name
@@ -324,12 +369,20 @@
       person: true
       gloss: ["Rharaiel"]
       why: "Greek Ῥαραιήλ (1 Chronicles 9:15), transliterated by the #182 scheme: Rharaiel."
+
 - lemma: "Ῥασειά"
   senses:
     - sense: name
       person: true
       gloss: ["Rhaseia"]
       why: "Greek Ῥασειά (1 Chronicles 7:39), transliterated by the #182 scheme: Rhaseia."
+
+- lemma: "Ῥασείμ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Rhaseim"]
+      why: "(LXX, supplied.) Swete's Ῥασείμ (Isaiah 7:8), spelled otherwise than Ῥαασσών: a different form of the name, so its own lemma (#197). Greek Ῥασείμ, transliterated by the #182 scheme: Rhaseim."
 
 - lemma: "Ῥασείν"
   senses:
@@ -352,6 +405,13 @@
       gloss: ["dash to pieces", "dashed to pieces", "dashes to pieces", "dashing to pieces"]
       why: "(LXX, supplied.) To strike, dash down: τὰ τέκνα αὐτῶν ἐνώπιον αὐτῶν ῥάξουσιν (Isaiah 13:16). \"Dash to pieces\" keeps it apart from ἐνσείω \"dash\" and καταράσσω \"dash down\"."
 
+- lemma: "Ῥασσών"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Rhasson"]
+      why: "(LXX, supplied.) Swete's Ῥασσών (Isaiah 8:6), spelled otherwise than Ῥαασσών: a different form of the name, so its own lemma (#197). Greek Ῥασσών, transliterated by the #182 scheme: Rhasson."
+
 - lemma: "Ῥασών"
   senses:
     - sense: name
@@ -365,6 +425,14 @@
       person: true
       gloss: ["Rhapha"]
       why: "Greek Ῥαφά (2 Kingdoms 21:16), transliterated by the #182 scheme: Rhapha."
+
+- lemma: "Ῥαφαείμ"
+  senses:
+    - sense: name
+      person: true
+      plural: "Rhaphaeim"
+      gloss: ["Rhaphaeim"]
+      why: "(LXX, supplied.) Swete's Ῥαφαείμ (2 Kingdoms 23:13), an indeclinable form of the name beside the declined Ῥαφαείν: a different form of the name, so its own lemma (#197). Greek Ῥαφαείμ, transliterated by the #182 scheme: Rhaphaeim, the same in the plural."
 
 - lemma: "Ῥαφαείν"
   senses:
@@ -387,6 +455,7 @@
       person: true
       gloss: ["Rhaphai"]
       why: "Greek Ῥαφαί (1 Chronicles 8:37), transliterated by the #182 scheme: Rhaphai."
+
 - lemma: "Ῥαφαιά"
   senses:
     - sense: name
@@ -523,6 +592,13 @@
       gloss: ["Rhebes"]
       why: "Greek Ῥέβες (Joshua 19:20), transliterated by the #182 scheme: Rhebes."
 
+- lemma: "Ῥεβιέ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Rhebie"]
+      why: "(LXX, supplied.) Swete's Ῥεβιέ (1 Chronicles 11:31), spelled otherwise than Ῥειβά: a different form of the name, so its own lemma (#197). Greek Ῥεβιέ, transliterated by the #182 scheme: Rhebie."
+
 - lemma: "Ῥεβλάθα"
   senses:
     - sense: name
@@ -566,6 +642,7 @@
     - sense: name
       gloss: ["Rheera"]
       why: "Greek Ῥεηρά (Genesis 22:24), transliterated by the #182 scheme: Rheera."
+
 - lemma: "Ῥεηρώθ"
   senses:
     - sense: name
@@ -598,6 +675,13 @@
       person: true
       gloss: ["Rhekom"]
       why: "Greek Ῥέκομ (1 Chronicles 2:43), transliterated by the #182 scheme: Rhekom."
+
+- lemma: "Ῥεκχά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Rhekcha"]
+      why: "(LXX, supplied.) Swete's Ῥεκχά (2 Kingdoms 4:5), spelled otherwise than Ῥηχάβ: a different form of the name, so its own lemma (#197). Greek Ῥεκχά, transliterated by the #182 scheme: Rhekcha."
 
 - lemma: "ῥεμβεύω"
   senses:
@@ -749,6 +833,13 @@
       gloss: ["stated"]
       why: "(LXX, supplied.) Stated, specified; with a negative, not a single thing that could be named (Exodus 9:4 οὐ τελευτήσει ... ῥητόν, of Israel's livestock not one will die)."
 
+- lemma: "Ῥηχά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Rhecha"]
+      why: "(LXX, supplied.) Swete's Ῥηχά (1 Chronicles 2:55), spelled otherwise than Ῥηχάβ: a different form of the name, so its own lemma (#197). Greek Ῥηχά, transliterated by the #182 scheme: Rhecha."
+
 - lemma: "Ῥηχάβ"
   senses:
     - sense: name
@@ -772,6 +863,12 @@
     - sense: name
       gloss: ["Rhechs"]
       why: "Greek Ῥήχς (Lamentations 1:20), transliterated by the #182 scheme: Rhechs."
+
+- lemma: "Ῥιαζήρ"
+  senses:
+    - sense: name
+      gloss: ["Rhiazer"]
+      why: "(LXX, supplied.) Swete's Ῥιαζήρ (1 Chronicles 26:31), spelled otherwise than Ἰαζήρ: a different form of the name, so its own lemma (#197). Greek Ῥιαζήρ, transliterated by the #182 scheme: Rhiazer."
 
 - lemma: "ῥῖγος"
   senses:
@@ -867,6 +964,19 @@
       gloss: ["Rhobe"]
       why: "Greek Ῥόβε (Joshua 13:21), transliterated by the #182 scheme: Rhobe."
 
+- lemma: "Ῥοβυάμ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Rhobyam"]
+      why: "(LXX, supplied.) Swete's Ῥοβυάμ (3 Kingdoms 12:21), spelled otherwise than Ῥοβοάμ: a different form of the name, so its own lemma (#197). Greek Ῥοβυάμ, transliterated by the #182 scheme: Rhobyam."
+
+- lemma: "Ῥοβώθ"
+  senses:
+    - sense: name
+      gloss: ["Rhoboth"]
+      why: "(LXX, supplied.) Swete's Ῥοβώθ (1 Chronicles 1:51), spelled otherwise than Ῥοωβώθ: a different form of the name, so its own lemma (#197). Greek Ῥοβώθ, transliterated by the #182 scheme: Rhoboth."
+
 - lemma: "Ῥόδιος"
   senses:
     - sense: name
@@ -900,6 +1010,13 @@
     - sense: name
       gloss: ["Rhokom"]
       why: "Greek Ῥόκομ (Numbers 31:8), transliterated by the #182 scheme: Rhokom."
+
+- lemma: "Ῥομελιά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Rhomelia"]
+      why: "(LXX, supplied.) Swete's Ῥομελιά (2 Chronicles 28:6), an indeclinable form of the name beside the declined Ῥομελίας: a different form of the name, so its own lemma (#197). Greek Ῥομελιά, transliterated by the #182 scheme: Rhomelia."
 
 - lemma: "Ῥομελίας"
   senses:

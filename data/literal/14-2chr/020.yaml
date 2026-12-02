@@ -49,11 +49,11 @@
     - ["behold", [20, behold]]
     - ["they are", 21]
     - ["in", 22]
-    - ["Hasasan", [23, name, "Ἁσασάν"]]
-    - ["Thamar,", [24, name, "Θαμάρ"]]
+    - ["Hasam", [23, name, "Ἁσάμ"]]
+    - ["Thamara,", [24, name, "Θαμαρά"]]
     - ["this", 25]
     - ["is", 26]
-    - ["Engaddei.", [27, name, "Ἐνγάδδει"]]
+    - ["Engadei.", [27, name, "Ἐνγάδει"]]
 
 - verse: 3
   status: draft
@@ -301,7 +301,7 @@
   literal:
     - ["And", 1]
     - ["all", 2]
-    - ["Ioudas", 3]
+    - ["Iouda", [3, name, "Ἰουδά"]]
     - ["having stood", 4]
     - ["in front of", 5]
     - ["[the]"]
@@ -340,7 +340,7 @@
     - ["he/she/it said,", 2]
     - ["Hear,", 3]
     - ["all", 4]
-    - ["Ioudas", 5]
+    - ["Iouda", [5, name, "Ἰουδά"]]
     - ["and", 6]
     - ["the [ones] residing", 7, 8]
     - ["Ierousalem", [9, name, "Ἰερουσαλήμ"]]
@@ -431,7 +431,7 @@
     - ["face", 5]
     - ["and", 7]
     - ["all", 8]
-    - ["Ioudas", 9]
+    - ["Iouda", [9, name, "Ἰουδά"]]
     - ["and", 10]
     - ["the [ones] residing", 11, 12]
     - ["Ierousalem", [13, name, "Ἰερουσαλήμ"]]
@@ -486,7 +486,7 @@
     - ["cried out,", 17]
     - ["Hear", 18]
     - ["me,", 19]
-    - ["Ioudas", 20]
+    - ["Iouda", [20, name, "Ἰουδά"]]
     - ["and", 21]
     - ["the [ones] residing", 22, 23]
     - ["in", 24]
@@ -558,7 +558,7 @@
     - ["of Seeir", [20, name, "Σηείρ"]]
     - ["the [ones] having gone forth", 21, [22, go-forth, "ἐξέρχομαι"]]
     - ["upon", 23]
-    - ["Ioudas,", 24]
+    - ["Iouda,", [24, name, "Ἰουδά"]]
     - ["and", 25]
     - ["they were put to flight.", [26, put-to-flight, "τροπόω"]]
 
@@ -765,7 +765,7 @@
     - ["Iosaphat", 3]
     - ["reigned", 2]
     - ["upon", 4]
-    - ["Ioudas,", [5, unrendered], 6]
+    - ["Iouda,", [5, unrendered], [6, name, "Ἰουδά"]]
     - ["of years", 7]
     - ["thirty", 8]
     - ["five", 9]
@@ -784,9 +784,9 @@
     - ["to his/its", 25]
     - ["mother", [23, absorbed], 24]
     - ["[was]"]
-    - ["Azaeba", [26, name, "Ἀζαεβά"]]
+    - ["Azouba", [26, name, "Ἀζουβά"]]
     - ["daughter", 27]
-    - ["of Seleei.", [28, name, "Σελεεί"]]
+    - ["of Salei.", [28, name, "Σαλεί"]]
 
 - verse: 32
   status: draft

@@ -1841,12 +1841,6 @@
 - word: "josh.13.21#32"
   sense: zur
   why: "τὸν Σούρ: Zur the Midianite ruler, as num.31.8; not the wilderness of Shur."
-- word: "josh.13.21#41"
-  lemma: "Σηών"
-  why: "ἔναρα Σειών: Sihon, named in this verse (τοῦ Σηών), whose princes the Hebrew names here; Swete's Σειών is the spelling of Zion, which makes no sense in Moab. For the owner."
-- word: "josh.13.21#45"
-  lemma: "Σηών"
-  why: "τοὺς κατοικοῦντας Σειών: as #41, Sihon('s land), not Zion. For the owner."
 - word: "josh.13.22#4"
   after: "[one]"
   why: "τὸν τοῦ Βεώρ: the article with a genitive and no noun of its own, \"the [one] of Beor\"; the rules wrote \"the of Beor\" (rule fault: the article taken with the noun after the genitive, τὸν μάντιν)."
@@ -1958,10 +1952,6 @@
 - word: "josh.21.24#2"
   sense: aijalon
   why: "Αἰλών, the Levite town of Dan: Aijalon, as Joshua 10:12, not Elath."
-- word: "josh.21.31#8"
-  lemma: "Ῥοώβ"
-  sense: name
-  why: "καὶ Ῥαάβ, a Levite town of Asher: Rehob, spelled Ῥαάβ here; lemma Ῥοώβ so the name sense names it, as 2 Kingdoms 8:3 (Ῥαάβ is also Rahab of Jericho, and the name check accepts only a sense called name)."
 - word: "josh.21.35#2"
   sense: sella
   why: "Σελλά, a Levite town of Zebulun, not Lamech's wife Zillah."
@@ -2268,10 +2258,6 @@
   lemma: "Σείων"
   sense: name
   why: "τῷ Σειών on Asher's border, where the Hebrew has Shihor-libnath: not Zion; transliterated Seion, as Σείων (Joshua 13:19), whose lemma is used so the name check knows the English (as josh.19.28). For the owner: perhaps Shihor."
-- word: "josh.19.28#4"
-  lemma: "Ῥοώβ"
-  sense: name
-  why: "καὶ Ῥαάβ, a town of Asher: Rehob, spelled Ῥαάβ here; lemma Ῥοώβ so the name sense names it, as josh.21.31."
 - word: "josh.19.29#24"
   english: "his/its"
   why: "ἡ διέξοδος αὐτοῦ: the outlet of the border; the open form, no person in the Greek."
@@ -2287,10 +2273,6 @@
 - word: "josh.19.39#1"
   after: "[is]"
   why: "αὕτη ἡ κληρονομία ...: a verbless clause, as josh.13.14."
-- word: "josh.19.43#2"
-  lemma: "Ἀλλών"
-  sense: name
-  why: "Αἰλών in Dan's list: the town Elon (the Hebrew), not Elath; lemma Ἀλλών (Elon) so the name check knows the English (as josh.19.28). For the owner: a place sense of Αἰλών would be cleaner, but the name check reads only name senses."
 - word: "josh.19.47a#11"
   lemma: "Σαλαμείν"
   tag: "N-PRI"
@@ -2340,7 +2322,7 @@
     - ["according to", 23]
     - ["lots", 24]
     - ["in", 25]
-    - ["Selom", [26, shiloh, "Σηλώμ"]]
+    - ["Selo", [26, name, "Σηλώ"]]
     - ["in front of", 27]
     - ["the Lord", 28, 29]
     - ["beside", 30]
@@ -2351,10 +2333,6 @@
     - ["they went", 38]
     - ["to step into", [39, step-into, "ἐμβατεύω"]]
     - ["the land.", 40, [41, land]]
-- word: "josh.20.7#4"
-  lemma: "Κέδες"
-  sense: name
-  why: "τὴν Κάδης ἐν τῇ Γαλειλαίᾳ: Kedesh of Naphtali (Κέδες, Judges 4:11), not Kadesh of the southern wilderness (Καδής)."
 - word: "josh.20.7#11"
   english: ""
   why: "τῷ ὄρει τῷ Νεφθαλεί: the name in apposition with ὄρει after ἐν (as exod.31.18); its article took the dative \"to\"."

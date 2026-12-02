@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Boes", 2]
+    - ["Boos", [2, name, "Βόος"]]
     - ["went up", 3]
     - ["upon", 4]
     - ["the gate", 5, 6]
@@ -20,10 +20,10 @@
     - ["the next of kin", 12, [13, next-of-kin, "ἀγχιστευτής"]]
     - ["was going past", [14, go-past, "παραπορεύομαι"]]
     - ["whom", 15]
-    - ["Boes", 17]
+    - ["Boos", [17, name, "Βόος"]]
     - ["said.", 16]
     - ["And", 18]
-    - ["Boes", 22]
+    - ["Boos", [22, name, "Βόος"]]
     - ["said", 19]
     - ["to", [20, to]]
     - ["him,", 21]
@@ -40,7 +40,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Boes", 3]
+    - ["Boos", [3, name, "Βόος"]]
     - ["took", 2]
     - ["ten", 4]
     - ["men", 5]
@@ -59,7 +59,7 @@
   literal:
     - ["And", 1]
     - ["said", 2]
-    - ["Boes", 3]
+    - ["Boos", [3, name, "Βόος"]]
     - ["to the next of kin,", 4, [5, next-of-kin, "ἀγχιστεύς"]]
     - ["The portion", 6, 7]
     - ["of the field", 8, 9]
@@ -122,7 +122,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Boes", 3]
+    - ["Boos", [3, name, "Βόος"]]
     - ["said,", 2]
     - ["In", 4]
     - ["day", 5]
@@ -218,7 +218,7 @@
     - ["And", 1]
     - ["the next of kin", 3, [4, next-of-kin, "ἀγχιστεύς"]]
     - ["said", 2]
-    - ["to Boes,", [5, unrendered], 6]
+    - ["to Boos,", [5, unrendered], [6, name, "Βόος"]]
     - ["Acquire", [7, acquire, "κτάομαι"]]
     - ["to yourself", 8]
     - ["my", 11]
@@ -235,7 +235,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Boes", 3]
+    - ["Boos", [3, name, "Βόος"]]
     - ["said", 2]
     - ["to the older", 4, 5]
     - ["and", 6]
@@ -339,7 +339,7 @@
     - ["will be", 44]
     - ["name", 45]
     - ["in", 46]
-    - ["Bethleem.", [47, name, "Βηθλέεμ"]]
+    - ["Baithleem.", [47, name, "Βαιθλέεμ"]]
 
 - verse: 12
   status: draft
@@ -371,7 +371,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Boes", 3]
+    - ["Boos", [3, name, "Βόος"]]
     - ["took", 2]
     - ["Rhouth,", [4, unrendered], 5]
     - ["and", 6]
@@ -520,9 +520,9 @@
     - ["and", 1]
     - ["Salman", [2, name, "Σαλμάν"]]
     - ["begot", 3]
-    - ["Boes,", [4, unrendered], 5]
+    - ["Boos,", [4, unrendered], [5, name, "Βόος"]]
     - ["and", 6]
-    - ["Boes", 7]
+    - ["Boos", [7, name, "Βόος"]]
     - ["begot", 8]
     - ["Obed,", [9, unrendered], [10, name, "Ὠβήδ"]]
 

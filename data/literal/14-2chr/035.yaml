@@ -228,7 +228,7 @@
     - ["And", 1]
     - ["Chonenias", [2, name, "Χωνενίας"]]
     - ["and", 3]
-    - ["Banai", [4, name, "Βαναί"]]
+    - ["Banaias", [4, name, "Βαναίας"]]
     - ["and", 5]
     - ["Samaias", [6, name, "Σαμαίας"]]
     - ["and", 7]
@@ -390,7 +390,7 @@
     - ["and", 16]
     - ["Haiman", [17, heman, "Αἱμάν"]]
     - ["and", 18]
-    - ["Ideithoum", [19, name, "Ἰδειθούμ"]]
+    - ["Ideithom", [19, name, "Ἰδειθώμ"]]
     - ["the prophets", 20, 21]
     - ["of the king;", 22, 23]
     - ["and", 24]
@@ -485,7 +485,7 @@
     - ["the Leuitai", 30, [31, name, "Λευίτης"]]
     - ["and", 32]
     - ["all", [33, all]]
-    - ["Ioudas", 34]
+    - ["Iouda", [34, name, "Ἰουδά"]]
     - ["and", 35]
     - ["Israel", 36]
     - ["the [one] having been found", 37, 38]
@@ -603,7 +603,7 @@
     - ["all", 19]
     - ["the ordinances", 20, [21, ordinance, "πρόσταγμα"]]
     - ["which", 22]
-    - ["Manasse", 24]
+    - ["Manasses", [24, name, "Μανασσῆς"]]
     - ["enraged.", [23, enrage, "παροργίζω"]]
 
 - verse: "19d"
@@ -722,7 +722,7 @@
     - ["to battle", [26, infinitive], 27]
     - ["in", 28]
     - ["the plain", 29, [30, plain, "πεδίον"]]
-    - ["of Magedo.", [31, name, "Μαγεδώ"]]
+    - ["of Magedon.", [31, name, "Μαγεδών"]]
 
 - verse: 23
   status: draft
@@ -780,7 +780,7 @@
     - ["fathers;", [31, absorbed], 32]
     - ["and", 34]
     - ["all", 35]
-    - ["Ioudas", 36]
+    - ["Iouda", [36, name, "Ἰουδά"]]
     - ["and", 37]
     - ["Ierousalem", [38, name, "Ἰερουσαλήμ"]]
     - ["mourned", [39, mourn, "πενθέω"]]

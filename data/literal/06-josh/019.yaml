@@ -453,7 +453,7 @@
     - ["and", 1]
     - ["Elbon", [2, name, "Ἐλβών"]]
     - ["and", 3]
-    - ["Rhoob", [4, name, "Ῥοώβ"]]
+    - ["Rhaab", 4]
     - ["and", 5]
     - ["Hememaon", [6, name, "Ἑμεμαών"]]
     - ["and", 7]
@@ -612,12 +612,12 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Kedes", [2, name, "Κέδες"]]
+    - ["Kades", [2, name, "Κάδες"]]
     - ["and", 3]
     - ["Assarei", [4, name, "Ἀσσαρέι"]]
     - ["and", 5]
     - ["spring", 6]
-    - ["of Hasor", [7, name, "Ἁσώρ"]]
+    - ["of Hasor", [7, name, "Ἁσόρ"]]
 
 - verse: 38
   status: draft
@@ -678,7 +678,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Allon", [2, name, "Ἀλλών"]]
+    - ["Ailon", [2, name, "Αἰλών"]]
     - ["and", 3]
     - ["Thamnatha", [4, name, "Θαμνᾶθα"]]
     - ["and", 5]
@@ -881,7 +881,7 @@
     - ["according to", 23]
     - ["lots", 24]
     - ["in", 25]
-    - ["Selom", [26, shiloh, "Σηλώμ"]]
+    - ["Selo", [26, name, "Σηλώ"]]
     - ["in front of", 27]
     - ["the Lord", 28, 29]
     - ["beside", 30]

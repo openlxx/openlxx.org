@@ -3,6 +3,14 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
+- lemma: "Φααβμωάβ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Phaabmoab"]
+      why: "(LXX, supplied.) Swete's Φααβμωάβ (2 Esdras 13:11), spelled otherwise than Φααθμωάβ: a different form of the name, so its own lemma (#197). Greek Φααβμωάβ, transliterated by the #182 scheme: Phaabmoab."
+
 - lemma: "Φααδμωάβ"
   senses:
     - sense: name
@@ -34,6 +42,12 @@
     - sense: name
       gloss: ["Phangai"]
       why: "Greek Φαγγαί (Joshua 19:12), transliterated by the #182 scheme: Phangai."
+
+- lemma: "Φαγεήλ"
+  senses:
+    - sense: name
+      gloss: ["Phageel"]
+      why: "(LXX, supplied.) Swete's Φαγεήλ (Numbers 7:72), spelled otherwise than Φαγαιήλ: a different form of the name, so its own lemma (#197). Greek Φαγεήλ, transliterated by the #182 scheme: Phageel."
 
 - lemma: "Φαγώρ"
   senses:
@@ -74,6 +88,12 @@
       gloss: ["Phadasour"]
       why: "Greek Φαδασούρ (Numbers 1:10), transliterated by the #182 scheme: Phadasour."
 
+- lemma: "Φαδασσούρ"
+  senses:
+    - sense: name
+      gloss: ["Phadassour"]
+      why: "(LXX, supplied.) Swete's Φαδασσούρ (Numbers 2:20), spelled otherwise than Φαδασούρ: a different form of the name, so its own lemma (#197). Greek Φαδασσούρ, transliterated by the #182 scheme: Phadassour."
+
 - lemma: "Φαδουρά"
   senses:
     - sense: name
@@ -111,6 +131,13 @@
     - sense: name
       gloss: ["Phathores"]
       why: "Greek Φαθωρῆς (Ezekiel 29:14), transliterated by the #182 scheme: Phathores."
+
+- lemma: "Φαιθών"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Phaithon"]
+      why: "(LXX, supplied.) Swete's Φαιθών (1 Chronicles 9:41), spelled otherwise than Φιθών: a different form of the name, so its own lemma (#197). Greek Φαιθών, transliterated by the #182 scheme: Phaithon."
 
 - lemma: "φαίνω"
   senses:
@@ -223,12 +250,24 @@
       gloss: ["Phalek"]
       why: "Greek Φάλεκ (Genesis 10:25), transliterated by the #182 scheme: Phalek."
 
+- lemma: "Φάλεχ"
+  senses:
+    - sense: name
+      gloss: ["Phalech"]
+      why: "(LXX, supplied.) Swete's Φάλεχ (1 Chronicles 1:25), spelled otherwise than Φάλεκ: a different form of the name, so its own lemma (#197). Greek Φάλεχ, transliterated by the #182 scheme: Phalech."
+
 - lemma: "Φαλλετί"
   senses:
     - sense: name
       person: true
       gloss: ["Phalleti"]
       why: "Greek Φαλλετί (1 Chronicles 3:21), transliterated by the #182 scheme: Phalleti."
+
+- lemma: "Φαλλού"
+  senses:
+    - sense: name
+      gloss: ["Phallou"]
+      why: "(LXX, supplied.) Swete's Φαλλού (Numbers 26:5), spelled otherwise than Φαλλούδ: a different form of the name, so its own lemma (#197). Greek Φαλλού, transliterated by the #182 scheme: Phallou."
 
 - lemma: "Φαλλούδ"
   senses:
@@ -242,6 +281,12 @@
       gentilic: true
       gloss: ["Phallouei"]
       why: "Greek Φαλλουεί (Numbers 26:5), transliterated by the #182 scheme: Phallouei."
+
+- lemma: "Φαλλούς"
+  senses:
+    - sense: name
+      gloss: ["Phallous"]
+      why: "(LXX, supplied.) Swete's Φαλλούς (Exodus 6:14), spelled otherwise than Φαλλούδ: a different form of the name, so its own lemma (#197). Greek Φαλλούς, transliterated by the #182 scheme: Phallous."
 
 - lemma: "Φαλτεί"
   senses:
@@ -359,12 +404,19 @@
       gloss: ["Pharathom"]
       why: "Greek Φαραθώμ (Judges 12:15), transliterated by the #182 scheme: Pharathom."
 
+- lemma: "Φαραθών"
+  senses:
+    - sense: name
+      gloss: ["Pharathon"]
+      why: "(LXX, supplied.) Swete's Φαραθών (1 Chronicles 27:14), spelled otherwise than Φαραθώμ: a different form of the name, so its own lemma (#197). Greek Φαραθών, transliterated by the #182 scheme: Pharathon."
+
 - lemma: "Φαραθωνεί"
   senses:
     - sense: name
       gentilic: true
       gloss: ["Pharathonei"]
       why: "Greek Φαραθωνεί (1 Chronicles 11:31), transliterated by the #182 scheme: Pharathonei."
+
 - lemma: "Φαραθωνίτης"
   senses:
     - sense: name
@@ -488,6 +540,13 @@
       gloss: ["Phasga"]
       why: "Greek Φασγά (II) (Esther 9:7), transliterated by the #182 scheme: Phasga."
 
+- lemma: "Φασεδούρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Phasedour"]
+      why: "(LXX, supplied.) Swete's Φασεδούρ (2 Esdras 17:41), spelled otherwise than Πασχώρ: a different form of the name, so its own lemma (#197). Greek Φασεδούρ, transliterated by the #182 scheme: Phasedour."
+
 - lemma: "φάσεκ"
   senses:
     - sense: phasek
@@ -518,6 +577,7 @@
     - sense: name
       gloss: ["Phasodome"]
       why: "Greek Φασοδομή (1 Chronicles 11:13), transliterated by the #182 scheme: Phasodome."
+
 - lemma: "Φασούρ"
   senses:
     - sense: name
@@ -531,6 +591,13 @@
       person: true
       gloss: ["Phasrath"]
       why: "Greek Φασράθ (2 Esdras 2:57), transliterated by the #182 scheme: Phasrath."
+
+- lemma: "Φασσούρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Phassour"]
+      why: "(LXX, supplied.) Swete's Φασσούρ (2 Esdras 2:38), spelled otherwise than Πασχώρ: a different form of the name, so its own lemma (#197). Greek Φασσούρ, transliterated by the #182 scheme: Phassour."
 
 - lemma: "Φασφαί"
   senses:
@@ -601,6 +668,13 @@
       gloss: ["brightness", "brightnesses"]
       why: "Light, brightness, gleam: ἀπὸ τοῦ φέγγους ἐναντίον αὐτοῦ (2 Kingdoms 22:13); Matthew 24:29, Mark 13:24 ἡ σελήνη οὐ δώσει τὸ φέγγος αὐτῆς. \"Brightness\" keeps it apart from φῶς \"light\". (LXX form supplied.)"
 
+- lemma: "Φεδωνεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Phedonei"]
+      why: "(LXX, supplied.) Swete's Φεδωνεί (1 Chronicles 11:36), spelled otherwise than Φελωνεί: a different form of the name, so its own lemma (#197). Greek Φεδωνεί, transliterated by the #182 scheme: Phedonei."
+
 - lemma: "φείδομαι"
   senses:
     - sense: spare
@@ -634,6 +708,12 @@
       gloss: ["Pheino"]
       why: "Greek Φεινώ (Numbers 33:42), transliterated by the #182 scheme: Pheino."
 
+- lemma: "Φεινών"
+  senses:
+    - sense: name
+      gloss: ["Pheinon"]
+      why: "(LXX, supplied.) Swete's Φεινών (1 Chronicles 1:52), spelled otherwise than Φινές: a different form of the name, so its own lemma (#197). Greek Φεινών, transliterated by the #182 scheme: Pheinon."
+
 - lemma: "Φειρά"
   senses:
     - sense: name
@@ -645,6 +725,20 @@
     - sense: name
       gloss: ["Pheison"]
       why: "Greek Φεισών (Genesis 2:11), transliterated by the #182 scheme: Pheison."
+
+- lemma: "Φελεθθεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Pheleththei"]
+      why: "(LXX, supplied.) Swete's Φελεθθεί (2 Kingdoms 15:18), spelled otherwise than Φελεττεί: a different form of the name, so its own lemma (#197). Greek Φελεθθεί, transliterated by the #182 scheme: Pheleththei."
+
+- lemma: "Φελετθεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Pheletthei"]
+      why: "(LXX, supplied.) Swete's Φελετθεί (2 Kingdoms 15:18), spelled otherwise than Φελεττεί: a different form of the name, so its own lemma (#197). Greek Φελετθεί, transliterated by the #182 scheme: Pheletthei."
 
 - lemma: "Φελεττεί"
   senses:
@@ -659,6 +753,7 @@
       person: true
       gloss: ["Pheliel"]
       why: "Greek Φελιήλ (1 Chronicles 8:25), transliterated by the #182 scheme: Pheliel."
+
 - lemma: "Φελλανεί"
   senses:
     - sense: name
@@ -677,6 +772,7 @@
       gentilic: true
       gloss: ["Phelonei"]
       why: "Greek Φελωνεί (1 Chronicles 11:27), transliterated by the #182 scheme: Phelonei."
+
 - lemma: "Φεναεδδώρ"
   senses:
     - sense: name
@@ -862,6 +958,7 @@
       person: true
       gloss: ["Phithon"]
       why: "Greek Φιθών (1 Chronicles 8:35), transliterated by the #182 scheme: Phithon."
+
 - lemma: "Φικόλ"
   senses:
     - sense: name
@@ -1239,6 +1336,12 @@
       person: true
       gloss: ["Phouasoud"]
       why: "Greek Φουασούδ (3 Kingdoms 4:17), transliterated by the #182 scheme: Phouasoud."
+
+- lemma: "Φούτ"
+  senses:
+    - sense: name
+      gloss: ["Phout"]
+      why: "(LXX, supplied.) Swete's Φούτ (1 Chronicles 7:1), an indeclinable form of the name beside the declined Φουά: a different form of the name, so its own lemma (#197). Greek Φούτ, transliterated by the #182 scheme: Phout."
 
 - lemma: "Φουτιήλ"
   senses:

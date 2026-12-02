@@ -25,9 +25,9 @@
     - ["who", 4]
     - ["were", 5]
     - ["of him/it;", 6]
-    - ["Azariou", [7, name, "Ἀζαριού"]]
+    - ["Azarei", [7, name, "Ἀζαρεί"]]
     - ["son", 8]
-    - ["of Saddouk,", [9, name, "Σαδδούκ"]]
+    - ["of Sadok,", 9]
 
 - verse: 3
   status: draft
@@ -40,7 +40,7 @@
     - ["of Saba", [6, name, "Σαβά"]]
     - ["scribes,", 7]
     - ["and", 8]
-    - ["Iosaphat", [9, name, "Ἰωσαφάτ"]]
+    - ["Iosaphath", [9, name, "Ἰωσαφάθ"]]
     - ["son", 10]
     - ["of Acheiliad", [11, name, "Ἀχειλιάδ"]]
     - ["reminding,", [12, remind, "ὑπομιμνῄσκω"]]
@@ -49,7 +49,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Saddouk", [2, name, "Σαδδούκ"]]
+    - ["Sadouch", [2, name, "Σαδούχ"]]
     - ["and", 3]
     - ["Abiathar", 4]
     - ["priests,", 5]

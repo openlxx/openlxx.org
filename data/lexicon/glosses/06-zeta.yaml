@@ -3,6 +3,7 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "Ζααραί"
   senses:
     - sense: name
@@ -30,6 +31,7 @@
       person: true
       gloss: ["Zabaour"]
       why: "Greek Ζαβαούρ (2 Esdras 13:2), transliterated by the #182 scheme: Zabaour."
+
 - lemma: "Ζαβδεί"
   senses:
     - sense: name
@@ -43,6 +45,7 @@
       person: true
       gloss: ["Zabdeia"]
       why: "Greek Ζαβδειά (2 Esdras 8:8), transliterated by the #182 scheme: Zabdeia."
+
 - lemma: "Ζαβδείας"
   senses:
     - sense: name
@@ -70,6 +73,7 @@
       person: true
       gloss: ["Zabed"]
       why: "Greek Ζαβέδ (1 Chronicles 2:36), transliterated by the #182 scheme: Zabed."
+
 - lemma: "Ζαβέλ"
   senses:
     - sense: name
@@ -168,6 +172,13 @@
       person: true
       gloss: ["Zathouia"]
       why: "Greek Ζαθουιά (2 Esdras 10:27), transliterated by the #182 scheme: Zathouia."
+
+- lemma: "Ζάι"
+  senses:
+    - sense: name
+      gloss: ["Zai"]
+      why: "(LXX, supplied.) Swete's Ζάι (Lamentations 3:19), spelled otherwise than Ζάιν: a different form of the name, so its own lemma (#197). Greek Ζάι, transliterated by the #182 scheme: Zai."
+
 - lemma: "Ζαιθάν"
   senses:
     - sense: name
@@ -194,6 +205,7 @@
       person: true
       gloss: ["Zak"]
       why: "Greek Ζάκ (1 Chronicles 8:35), transliterated by the #182 scheme: Zak."
+
 - lemma: "Ζακανάειμ"
   senses:
     - sense: name
@@ -338,6 +350,14 @@
       person: true
       gloss: ["Zareia"]
       why: "Greek Ζαρειά (2 Esdras 8:4), transliterated by the #182 scheme: Zareia."
+
+- lemma: "Ζαρείας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Zareias"]
+      why: "(LXX, supplied.) Swete's Ζαρείου (2 Esdras 7:1), spelled otherwise than Ἀζαρίας: a different form of the name, so its own lemma (#197). Greek Ζαρείας, transliterated by the #182 scheme: Zareias."
+
 - lemma: "Ζαρείτης"
   senses:
     - sense: name
@@ -345,6 +365,12 @@
       person: true
       gloss: ["Zareites"]
       why: "Greek Ζαρείτης (3 Kingdoms 4:31), transliterated by the #182 scheme: Zareites."
+
+- lemma: "Ζάρες"
+  senses:
+    - sense: name
+      gloss: ["Zares"]
+      why: "(LXX, supplied.) Swete's Ζάρες (1 Chronicles 1:37), spelled otherwise than Ζάρε: a different form of the name, so its own lemma (#197). Greek Ζάρες, transliterated by the #182 scheme: Zares."
 
 - lemma: "Ζάρετ"
   senses:
@@ -365,6 +391,19 @@
       gloss: ["Zaphoei"]
       why: "Greek Ζαφωεί (Genesis 36:43), transliterated by the #182 scheme: Zaphoei."
 
+- lemma: "Ζαφωείν"
+  senses:
+    - sense: name
+      gloss: ["Zaphoein"]
+      why: "(LXX, supplied.) Swete's Ζαφωείν (1 Chronicles 1:54), spelled otherwise than Ζαφωεί: a different form of the name, so its own lemma (#197). Greek Ζαφωείν, transliterated by the #182 scheme: Zaphoein."
+
+- lemma: "Ζαχαριά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Zacharia"]
+      why: "(LXX, supplied.) Swete's Ζαχαριά, Ζαχαρειά (1 Chronicles 5:7), an indeclinable form of the name beside the declined Ζαχαρίας: a different form of the name, so its own lemma (#197). Greek Ζαχαριά, transliterated by the #182 scheme: Zacharia."
+
 - lemma: "Ζαχαρίας"
   senses:
     - sense: name
@@ -378,18 +417,27 @@
       person: true
       gloss: ["Zachrei"]
       why: "Greek Ζαχρεί (1 Chronicles 8:19), transliterated by the #182 scheme: Zachrei."
+
 - lemma: "Ζάχουρ"
   senses:
     - sense: name
       person: true
       gloss: ["Zachour"]
       why: "Greek Ζάχουρ (1 Chronicles 8:31), transliterated by the #182 scheme: Zachour."
+
 - lemma: "Ζαχχούθ"
   senses:
     - sense: name
       person: true
       gloss: ["Zachchouth"]
       why: "Greek Ζαχχούθ (1 Chronicles 25:10), transliterated by the #182 scheme: Zachchouth."
+
+- lemma: "Ζαχώρ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Zachor"]
+      why: "(LXX, supplied.) Swete's Ζαχώρ (2 Esdras 20:12), spelled otherwise than Ζακχούρ: a different form of the name, so its own lemma (#197). Greek Ζαχώρ, transliterated by the #182 scheme: Zachor."
 
 - lemma: "ζάω"
   senses:
@@ -443,6 +491,12 @@
       gloss: ["Zethom"]
       why: "Greek Ζεθόμ (1 Chronicles 23:8), transliterated by the #182 scheme: Zethom."
 
+- lemma: "Ζείβ"
+  senses:
+    - sense: name
+      gloss: ["Zeib"]
+      why: "(LXX, supplied.) Swete's Ζείβ (2 Chronicles 11:8), spelled otherwise than Ζείφ: a different form of the name, so its own lemma (#197). Greek Ζείβ, transliterated by the #182 scheme: Zeib."
+
 - lemma: "Ζειρρεί"
   senses:
     - sense: name
@@ -484,6 +538,12 @@
       gloss: ["zema"]
       why: "(LXX, supplied.) ὅτι ἐποίησαν ζέμα καὶ ἀπόπτωμα ἐν Ἰσραήλ (Judges 20:6): taken here as the Hebrew zimmah (a shameful deed) transliterated, indeclinable, beside the Greek ἀπόπτωμα \"lapse\". The spelling is also the Greek noun ζέμα, \"a boiling, decoction\", which does not fit the verse. For the owner: keep the transliteration \"zema\", or render the Greek noun."
 
+- lemma: "Ζεμβράν"
+  senses:
+    - sense: name
+      gloss: ["Zembran"]
+      why: "(LXX, supplied.) Swete's Ζεμβράν (1 Chronicles 1:32), spelled otherwise than Ζεβράν: a different form of the name, so its own lemma (#197). Greek Ζεμβράν, transliterated by the #182 scheme: Zembran."
+
 - lemma: "Ζέμη"
   senses:
     - sense: name
@@ -497,6 +557,13 @@
       person: true
       gloss: ["Zemma"]
       why: "Greek Ζεμμά (1 Chronicles 6:20), transliterated by the #182 scheme: Zemma."
+
+- lemma: "Ζεμμάθ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Zemmath"]
+      why: "(LXX, supplied.) Swete's Ζεμμάθ (2 Chronicles 29:12), spelled otherwise than Ζεμμά: a different form of the name, so its own lemma (#197). Greek Ζεμμάθ, transliterated by the #182 scheme: Zemmath."
 
 - lemma: "ζεύγνυμι"
   senses:
@@ -642,6 +709,7 @@
       person: true
       gloss: ["Zorobabel"]
       why: "Greek Ζοροβαβέλ (1 Chronicles 3:19), transliterated by the #182 scheme: Zorobabel."
+
 - lemma: "Ζοῦε"
   senses:
     - sense: name
@@ -765,6 +833,7 @@
     - sense: broth
       gloss: ["broth", "broths"]
       why: "(LXX, supplied.) The liquid meat is boiled in, broth: καὶ τὸν ζωμὸν ἔβαλεν ἐν τῇ χύτρᾳ (Judges 6:19), καὶ τὸν ζωμὸν ἐχόμενα ἔκχεε (6:20)."
+
 - lemma: "ζώνη"
   senses:
     - sense: belt

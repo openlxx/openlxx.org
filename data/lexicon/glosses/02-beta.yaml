@@ -3,11 +3,18 @@
 # in Greek alphabetical order. Format: data/translation/README.md; generator
 # fields: data/literal/README.md. Checked by `make gsb/lint`.
 
+
 - lemma: "Βαάδ"
   senses:
     - sense: name
       gloss: ["Baad"]
       why: "Greek Βαάδ (3 Kingdoms 6:38), transliterated by the #182 scheme: Baad."
+
+- lemma: "Βααθουρείμ"
+  senses:
+    - sense: name
+      gloss: ["Baathoureim"]
+      why: "(LXX, supplied.) Swete's Βααθουρείμ (3 Kingdoms 2:8), spelled otherwise than Βαουρείμ: a different form of the name, so its own lemma (#197). Greek Βααθουρείμ, transliterated by the #182 scheme: Baathoureim."
 
 - lemma: "Βάαλ"
   senses:
@@ -21,11 +28,19 @@
       person: true
       gloss: ["Baalakaim"]
       why: "Greek Βααλακαίμ (1 Chronicles 8:30), transliterated by the #182 scheme: Baalakaim."
+
 - lemma: "Βααλβερίθ"
   senses:
     - sense: name
       gloss: ["Baalberith"]
       why: "Greek Βααλβερίθ (Judges 9:4), transliterated by the #182 scheme: Baalberith."
+
+- lemma: "Βαάμ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Baam"]
+      why: "(LXX, supplied.) Swete's Βαάμ (2 Kingdoms 4:5), spelled otherwise than Βαανά: a different form of the name, so its own lemma (#197). Greek Βαάμ, transliterated by the #182 scheme: Baam."
 
 - lemma: "Βααναίας"
   senses:
@@ -33,6 +48,13 @@
       person: true
       gloss: ["Baanaias"]
       why: "Greek Βααναίας (1 Chronicles 9:32), transliterated by the #182 scheme: Baanaias."
+
+- lemma: "Βαάρ"
+  senses:
+    - sense: name
+      gloss: ["Baar"]
+      why: "(LXX, supplied.) Swete's Βαάρ (1 Chronicles 3:6), spelled otherwise than Ἐβεάρ: a different form of the name, so its own lemma (#197). Greek Βαάρ, transliterated by the #182 scheme: Baar."
+
 - lemma: "Βαασά"
   senses:
     - sense: name
@@ -61,6 +83,7 @@
       plural: "Babylonioi"
       gloss: ["Babylonios", "Babylonioi"]
       why: "Greek Βαβυλώνιος (2 Esdras 4:9), transliterated by the #182 scheme: Babylonios, plural Babylonioi, the Greek plural."
+
 - lemma: "Βαγαδιήλ"
   senses:
     - sense: name
@@ -73,24 +96,28 @@
       person: true
       gloss: ["Bagasar"]
       why: "Greek Βαγασάρ (2 Esdras 5:14), transliterated by the #182 scheme: Bagasar."
+
 - lemma: "Βαγαφής"
   senses:
     - sense: name
       person: true
       gloss: ["Bagaphes"]
       why: "Greek Βαγαφής (2 Esdras 20:20), transliterated by the #182 scheme: Bagaphes."
+
 - lemma: "Βαγό"
   senses:
     - sense: name
       person: true
       gloss: ["Bago"]
       why: "Greek Βαγό (2 Esdras 8:14), transliterated by the #182 scheme: Bago."
+
 - lemma: "Βαγοσί"
   senses:
     - sense: name
       person: true
       gloss: ["Bagosi"]
       why: "Greek Βαγοσί (2 Esdras 20:16), transliterated by the #182 scheme: Bagosi."
+
 - lemma: "Βαδαιά"
   senses:
     - sense: name
@@ -110,6 +137,7 @@
     - sense: badatamen
       gloss: ["badatamen"]
       why: "(LXX, supplied.) Ῥαοὺλ βαδαταμὲν (2 Esdras 4:8): not a Greek word but a title set after the man's name, kept in Greek letters and printed lowercase by Swete, left untranslated (its first part appears as βάαλ at 4:9; compare βαλγάμ after the same man at 4:17). Transliterated, badatamen."
+
 - lemma: "Βαδδαργείς"
   senses:
     - sense: name
@@ -143,6 +171,7 @@
       person: true
       gloss: ["Badia"]
       why: "Greek Βαδιά (2 Esdras 13:6), transliterated by the #182 scheme: Badia."
+
 - lemma: "βαδίζω"
   senses:
     - sense: proceed
@@ -155,6 +184,7 @@
       person: true
       gloss: ["Badiel"]
       why: "Greek Βαδιήλ (2 Esdras 21:14), transliterated by the #182 scheme: Badiel."
+
 - lemma: "Βαθαρώθ"
   senses:
     - sense: name
@@ -302,6 +332,7 @@
     - sense: name
       gloss: ["Baitha"]
       why: "Greek Βαιθά (1 Chronicles 2:51), transliterated by the #182 scheme: Baitha."
+
 - lemma: "Βαιθαβαρά"
   senses:
     - sense: name
@@ -314,11 +345,24 @@
       gloss: ["Baithaglaam"]
       why: "Greek Βαιθαγλάαμ (Joshua 15:6), transliterated by the #182 scheme: Baithaglaam."
 
+- lemma: "Βαιθαισάν"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Baithaisan"]
+      why: "(LXX, supplied.) Swete's Βαιθαισάν (Joshua 17:16), spelled otherwise than Βαιθσάν: a different form of the name, so its own lemma (#197). Greek Βαιθαισάν, transliterated by the #182 scheme: Baithaisan."
+
 - lemma: "Βαιθάκαθ"
   senses:
     - sense: name
       gloss: ["Baithakath"]
       why: "Greek Βαιθάκαθ (4 Kingdoms 10:12), transliterated by the #182 scheme: Baithakath."
+
+- lemma: "Βαιθαλάεμ"
+  senses:
+    - sense: name
+      gloss: ["Baithalaem"]
+      why: "(LXX, supplied.) Swete's Βαιθαλάεμ (1 Chronicles 2:51), spelled otherwise than Βεθλέεμ: a different form of the name, so its own lemma (#197). Greek Βαιθαλάεμ, transliterated by the #182 scheme: Baithalaem."
 
 - lemma: "Βαιθάν"
   senses:
@@ -369,6 +413,7 @@
     - sense: name
       gloss: ["Baithgaidon"]
       why: "Greek Βαιθγαιδών (1 Chronicles 2:51), transliterated by the #182 scheme: Baithgaidon."
+
 - lemma: "Βαιθεγενέθ"
   senses:
     - sense: name
@@ -450,11 +495,32 @@
       gloss: ["Baithladen"]
       why: "Greek Βαιθλάδεν (1 Chronicles 4:4), transliterated by the #182 scheme: Baithladen."
 
+- lemma: "Βαιθλάεμ"
+  senses:
+    - sense: name
+      gloss: ["Baithlaem"]
+      why: "(LXX, supplied.) Swete's Βαιθλάεμ (1 Chronicles 2:54), spelled otherwise than Βεθλέεμ: a different form of the name, so its own lemma (#197). Greek Βαιθλάεμ, transliterated by the #182 scheme: Baithlaem."
+
 - lemma: "Βαιθλαμάν"
   senses:
     - sense: name
       gloss: ["Baithlaman"]
       why: "Greek Βαιθλαμάν (3 Kingdoms 4:9), transliterated by the #182 scheme: Baithlaman."
+
+- lemma: "Βαιθλέεμ"
+  senses:
+    - sense: name
+      gloss: ["Baithleem"]
+      why: "(LXX, supplied.) Swete's Βαιθλέεμ (Joshua 15:59a), spelled otherwise than Βηθλέεμ: a different form of the name, so its own lemma (#197). Greek Βαιθλέεμ, transliterated by the #182 scheme: Baithleem."
+
+- lemma: "Βαιθλεεμμείτης"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Baithleemmeitai"
+      gloss: ["Baithleemmeites", "Baithleemmeitai"]
+      why: "(LXX, supplied.) Swete's Βαιθλεεμμείτης (2 Kingdoms 21:19), spelled otherwise than Βηθλεεμείτης: a different form of the name, so its own lemma (#197). Greek Βαιθλεεμμείτης, transliterated by the #182 scheme: Baithleemmeites, plural Baithleemmeitai, the Greek plural."
 
 - lemma: "Βαιθμάν"
   senses:
@@ -526,11 +592,23 @@
       gloss: ["Baithsareisa"]
       why: "Greek Βαιθσαρεῖσα (4 Kingdoms 4:42), transliterated by the #182 scheme: Baithsareisa."
 
+- lemma: "Βαιθσέεμ"
+  senses:
+    - sense: name
+      gloss: ["Baithseem"]
+      why: "(LXX, supplied.) Swete's Βαιθσέεμ (2 Chronicles 11:6), spelled otherwise than Βηθλέεμ: a different form of the name, so its own lemma (#197). Greek Βαιθσέεμ, transliterated by the #182 scheme: Baithseem."
+
 - lemma: "Βαιθσούρ"
   senses:
     - sense: name
       gloss: ["Baithsour"]
       why: "Greek Βαιθσούρ (Joshua 15:58), transliterated by the #182 scheme: Baithsour."
+
+- lemma: "Βαιθσουρά"
+  senses:
+    - sense: name
+      gloss: ["Baithsoura"]
+      why: "(LXX, supplied.) Swete's Βαιθσουρά (2 Chronicles 11:7), spelled otherwise than Βαιθσούρ: a different form of the name, so its own lemma (#197). Greek Βαιθσουρά, transliterated by the #182 scheme: Baithsoura."
 
 - lemma: "Βαιθφογώρ"
   senses:
@@ -555,6 +633,12 @@
     - sense: name
       gloss: ["Baithoram"]
       why: "Greek Βαιθωράμ (3 Kingdoms 9:17b-19), transliterated by the #182 scheme: Baithoram."
+
+- lemma: "Βαιθωρώμ"
+  senses:
+    - sense: name
+      gloss: ["Baithorom"]
+      why: "(LXX, supplied.) Swete's Βαιθωρώμ (2 Chronicles 8:5), an indeclinable form of the name beside the declined Βαιθωρών: a different form of the name, so its own lemma (#197). Greek Βαιθωρώμ, transliterated by the #182 scheme: Baithorom."
 
 - lemma: "Βαιθωρών"
   senses:
@@ -644,18 +728,21 @@
       person: true
       gloss: ["Bakar"]
       why: "Greek Βακάρ (1 Chronicles 9:15), transliterated by the #182 scheme: Bakar."
+
 - lemma: "Βακβού"
   senses:
     - sense: name
       person: true
       gloss: ["Bakbou"]
       why: "Greek Βακβού (2 Esdras 17:53), transliterated by the #182 scheme: Bakbou."
+
 - lemma: "Βακκούκ"
   senses:
     - sense: name
       person: true
       gloss: ["Bakkouk"]
       why: "Greek Βακκούκ (2 Esdras 2:51), transliterated by the #182 scheme: Bakkouk."
+
 - lemma: "βακτηρία"
   senses:
     - sense: walking-stick
@@ -687,6 +774,7 @@
       plural: "bakchuria"
       gloss: ["bakchuria"]
       why: "(LXX, supplied.) A foreign word in Greek letters given a Greek neuter plural ending: καὶ τὸ δῶρον τῶν ξυλοφόρων ἐν καιροῖς ἀπὸ χρόνων καὶ ἐν τοῖς βακχουρίοις (2 Esdras 23:31), among the offerings. The Greek does not translate it, so the literal layer transliterates it, lowercase, as with μαναά and χαβραθά."
+
 - lemma: "Βακώκ"
   senses:
     - sense: name
@@ -698,6 +786,12 @@
     - sense: name
       gloss: ["Bala"]
       why: "Greek Βάλα (Genesis 46:21), transliterated by the #182 scheme: Bala."
+
+- lemma: "Βαλαά"
+  senses:
+    - sense: name
+      gloss: ["Balaa"]
+      why: "(LXX, supplied.) Swete's Βαλαά (2 Chronicles 8:6), spelled otherwise than Βαλλάθ: a different form of the name, so its own lemma (#197). Greek Βαλαά, transliterated by the #182 scheme: Balaa."
 
 - lemma: "Βαλαάμ"
   senses:
@@ -742,6 +836,12 @@
       gloss: ["Balaennon"]
       why: "Greek Βαλαεννών (Genesis 36:38), transliterated by the #182 scheme: Balaennon."
 
+- lemma: "Βαλαεννώρ"
+  senses:
+    - sense: name
+      gloss: ["Balaennor"]
+      why: "(LXX, supplied.) Swete's Βαλαεννώρ (1 Chronicles 1:49), spelled otherwise than Βαλαεννών: a different form of the name, so its own lemma (#197). Greek Βαλαεννώρ, transliterated by the #182 scheme: Balaennor."
+
 - lemma: "Βάλαζ"
   senses:
     - sense: name
@@ -753,6 +853,13 @@
     - sense: name
       gloss: ["Balak"]
       why: "Greek Βαλάκ (Genesis 14:2), transliterated by the #182 scheme: Balak."
+
+- lemma: "Βαλάμ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Balam"]
+      why: "(LXX, supplied.) Swete's Βαλάμ (1 Chronicles 7:13), an indeclinable form of the name beside the declined Βάλλα: a different form of the name, so its own lemma (#197). Greek Βαλάμ, transliterated by the #182 scheme: Balam."
 
 - lemma: "Βαλανᾶς"
   senses:
@@ -788,6 +895,12 @@
       person: true
       gloss: ["Baldad"]
       why: "Greek Βαλδάδ (Job 2:11), transliterated by the #182 scheme: Baldad."
+
+- lemma: "Βάλε"
+  senses:
+    - sense: name
+      gloss: ["Bale"]
+      why: "(LXX, supplied.) Swete's Βάλε (Numbers 26:38), spelled otherwise than Βάλα: a different form of the name, so its own lemma (#197). Greek Βάλε, transliterated by the #182 scheme: Bale."
 
 - lemma: "Βαλεγδᾶε"
   senses:
@@ -838,6 +951,7 @@
       person: true
       gloss: ["Balleia"]
       why: "Greek Βαλλειά (2 Esdras 2:2), transliterated by the #182 scheme: Balleia."
+
 - lemma: "βάλλω"
   senses:
     - sense: cast
@@ -857,12 +971,14 @@
       person: true
       gloss: ["Balsan"]
       why: "Greek Βαλσάν (2 Esdras 17:7), transliterated by the #182 scheme: Balsan."
+
 - lemma: "Βαλτασάρ"
   senses:
     - sense: name
       person: true
       gloss: ["Baltasar"]
       why: "Greek Βαλτασάρ (Daniel 1:7), transliterated by the #182 scheme: Baltasar."
+
 - lemma: "Βαλτασάρ (II)"
   senses:
     - sense: name
@@ -887,6 +1003,14 @@
     - sense: dye
       gloss: ["dye", "dyes"]
       why: "(LXX, supplied.) What is dipped, dyed stuff, dye (βάπτω \"dip\"): σκῦλα βαμμάτων ποικιλίας, βάμματα ποικιλτῶν (Judges 5:30), the dyed spoils Sisera's mother expects."
+
+- lemma: "Βαμμά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Bamma"]
+      why: "(LXX, supplied.) Swete's Βαμμά (2 Kingdoms 4:6), spelled otherwise than Βαανά: a different form of the name, so its own lemma (#197). Greek Βαμμά, transliterated by the #182 scheme: Bamma."
+
 - lemma: "Βαμώθ"
   senses:
     - sense: name
@@ -899,12 +1023,14 @@
       person: true
       gloss: ["Bana"]
       why: "Greek Βανά (1 Chronicles 8:37), transliterated by the #182 scheme: Bana."
+
 - lemma: "Βαναάμ"
   senses:
     - sense: name
       person: true
       gloss: ["Banaam"]
       why: "Greek Βαναάμ (1 Chronicles 9:8), transliterated by the #182 scheme: Banaam."
+
 - lemma: "Βαναί"
   senses:
     - sense: name
@@ -918,11 +1044,25 @@
       gloss: ["Banaia"]
       why: "Greek Βαναία (Numbers 33:31), transliterated by the #182 scheme: Banaia."
 
+- lemma: "Βαναίας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Banaias"]
+      why: "(LXX, supplied.) Swete's Βαναίας, Βαναίαν, Βαναίου (1 Chronicles 27:34), spelled otherwise than Βαναί: a different form of the name, so its own lemma (#197). Greek Βαναίας, transliterated by the #182 scheme: Banaias."
+
 - lemma: "Βαναιβακάτ"
   senses:
     - sense: name
       gloss: ["Banaibakat"]
       why: "Greek Βαναιβακάτ (Joshua 19:45), transliterated by the #182 scheme: Banaibakat."
+
+- lemma: "Βαναιού"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Banaiou"]
+      why: "(LXX, supplied.) Swete's Βαναιού (3 Kingdoms 1:44), an indeclinable form of the name beside the declined Βαναί: a different form of the name, so its own lemma (#197). Greek Βαναιού, transliterated by the #182 scheme: Banaiou."
 
 - lemma: "βανέ"
   senses:
@@ -943,24 +1083,34 @@
       person: true
       gloss: ["Banou"]
       why: "Greek Βανού (2 Esdras 2:10), transliterated by the #182 scheme: Banou."
+
 - lemma: "Βανουεί"
   senses:
     - sense: name
       person: true
       gloss: ["Banouei"]
       why: "Greek Βανουεί (2 Esdras 10:29), transliterated by the #182 scheme: Banouei."
+
 - lemma: "Βανουί"
   senses:
     - sense: name
       person: true
       gloss: ["Banoui"]
       why: "Greek Βανουί (2 Esdras 10:38), transliterated by the #182 scheme: Banoui."
+
 - lemma: "Βαογεί"
   senses:
     - sense: name
       person: true
       gloss: ["Baogei"]
       why: "Greek Βαογεί (2 Esdras 2:14), transliterated by the #182 scheme: Baogei."
+
+- lemma: "Βαορείμ"
+  senses:
+    - sense: name
+      gloss: ["Baoreim"]
+      why: "(LXX, supplied.) Swete's Βαορείμ (2 Kingdoms 17:18), spelled otherwise than Βαουρείμ: a different form of the name, so its own lemma (#197). Greek Βαορείμ, transliterated by the #182 scheme: Baoreim."
+
 - lemma: "Βαουρείμ"
   senses:
     - sense: name
@@ -1015,6 +1165,7 @@
       person: true
       gloss: ["Baraia"]
       why: "Greek Βαραιά (1 Chronicles 8:21), transliterated by the #182 scheme: Baraia."
+
 - lemma: "Βαράκ"
   senses:
     - sense: name
@@ -1040,12 +1191,14 @@
       person: true
       gloss: ["Barachei"]
       why: "Greek Βαραχεί (1 Chronicles 9:16), transliterated by the #182 scheme: Barachei."
+
 - lemma: "Βαραχειά"
   senses:
     - sense: name
       person: true
       gloss: ["Baracheia"]
       why: "Greek Βαραχειά (2 Esdras 16:18), transliterated by the #182 scheme: Baracheia."
+
 - lemma: "Βαραχιά"
   senses:
     - sense: name
@@ -1096,6 +1249,13 @@
       gloss: ["Bardiameites", "Bardiameitai"]
       why: "Greek Βαρδιαμείτης (2 Kingdoms 23:31a), transliterated by the #182 scheme: Bardiameites, plural Bardiameitai, the Greek plural."
 
+- lemma: "Βαρειγά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Bareiga"]
+      why: "(LXX, supplied.) Swete's Βαρειγά (1 Chronicles 8:16), spelled otherwise than Βεριγά: a different form of the name, so its own lemma (#197). Greek Βαρειγά, transliterated by the #182 scheme: Bareiga."
+
 - lemma: "Βαρέκ"
   senses:
     - sense: name
@@ -1108,6 +1268,12 @@
       verb: ["weigh down", "weighed down", "weighed down"]
       gloss: ["weigh down", "weighed down", "weighs down", "weighing down"]
       why: "To weigh down, burden (Exodus 7:14 Βεβάρηται ἡ καρδία Φαραώ, \"the heart of Pharaoh has been weighed down\"; Luke 21:34; 2 Corinthians 5:4, βαρούμενοι). \"Weigh down\" keeps it apart from βαρύνω \"make heavy\". (LXX form supplied.)"
+
+- lemma: "Βαρθαλέεμ"
+  senses:
+    - sense: name
+      gloss: ["Barthaleem"]
+      why: "(LXX, supplied.) Swete's Βαρθαλέεμ (2 Esdras 2:21), spelled otherwise than Βηθλέεμ: a different form of the name, so its own lemma (#197). Greek Βαρθαλέεμ, transliterated by the #182 scheme: Barthaleem."
 
 - lemma: "Βαριά"
   senses:
@@ -1140,12 +1306,14 @@
       person: true
       gloss: ["Barkoue"]
       why: "Greek Βαρκοῦε (2 Esdras 17:55), transliterated by the #182 scheme: Barkoue."
+
 - lemma: "Βαρκούς"
   senses:
     - sense: name
       person: true
       gloss: ["Barkous"]
       why: "Greek Βαρκούς (2 Esdras 2:53), transliterated by the #182 scheme: Barkous."
+
 - lemma: "Βαρνή"
   senses:
     - sense: name
@@ -1158,11 +1326,13 @@
       person: true
       gloss: ["Barouch"]
       why: "Greek Βαρούχ (2 Esdras 13:20), transliterated by the #182 scheme: Barouch."
+
 - lemma: "Βαρσά"
   senses:
     - sense: name
       gloss: ["Barsa"]
       why: "Greek Βαρσά (Genesis 14:2), transliterated by the #182 scheme: Barsa."
+
 - lemma: "Βαρσά (II)"
   senses:
     - sense: name
@@ -1223,6 +1393,7 @@
       person: true
       gloss: ["Barcheia"]
       why: "Greek Βαρχειά (2 Esdras 13:30), transliterated by the #182 scheme: Barcheia."
+
 - lemma: "Βασά"
   senses:
     - sense: name
@@ -1239,6 +1410,13 @@
       person: true
       gloss: ["Basadoe"]
       why: "Greek Βασαδῶε (2 Esdras 2:52), transliterated by the #182 scheme: Basadoe."
+
+- lemma: "Βασάμ"
+  senses:
+    - sense: name
+      gloss: ["Basam"]
+      why: "(LXX, supplied.) Swete's Βασάμ (1 Chronicles 5:16), spelled otherwise than Βασάν: a different form of the name, so its own lemma (#197). Greek Βασάμ, transliterated by the #182 scheme: Basam."
+
 - lemma: "Βασάμυς"
   senses:
     - sense: name
@@ -1282,12 +1460,14 @@
       person: true
       gloss: ["Basaoth"]
       why: "Greek Βασαώθ (2 Esdras 17:54), transliterated by the #182 scheme: Basaoth."
+
 - lemma: "Βασεί"
   senses:
     - sense: name
       person: true
       gloss: ["Basei"]
       why: "Greek Βασεί (2 Esdras 2:49), transliterated by the #182 scheme: Basei."
+
 - lemma: "Βασελλάν"
   senses:
     - sense: name
@@ -1338,12 +1518,14 @@
       person: true
       gloss: ["Basou"]
       why: "Greek Βασού (2 Esdras 2:17), transliterated by the #182 scheme: Basou."
+
 - lemma: "Βασούθ"
   senses:
     - sense: name
       person: true
       gloss: ["Basouth"]
       why: "Greek Βασούθ (2 Esdras 13:17), transliterated by the #182 scheme: Basouth."
+
 - lemma: "Βασουρώθ"
   senses:
     - sense: name
@@ -1445,12 +1627,14 @@
       person: true
       gloss: ["Baspham"]
       why: "Greek Βασφάμ (2 Esdras 2:2), transliterated by the #182 scheme: Baspham."
+
 - lemma: "Βατοεί"
   senses:
     - sense: name
       person: true
       gloss: ["Batoei"]
       why: "Greek Βατοεί (2 Esdras 17:7), transliterated by the #182 scheme: Batoei."
+
 - lemma: "βάτος (I)"
   senses:
     - sense: bush
@@ -1463,6 +1647,7 @@
       person: true
       gloss: ["Batousi"]
       why: "Greek Βατουσί (2 Esdras 2:2), transliterated by the #182 scheme: Batousi."
+
 - lemma: "βάτραχος"
   senses:
     - sense: frog
@@ -1581,6 +1766,7 @@
       person: true
       gloss: ["Bedei"]
       why: "Greek Βεδεί (2 Esdras 13:18), transliterated by the #182 scheme: Bedei."
+
 - lemma: "βέδεκ"
   senses:
     - sense: bedek
@@ -1628,6 +1814,7 @@
     - sense: name
       gloss: ["Beermein"]
       why: "Greek Βεερμείν (1 Chronicles 11:33), transliterated by the #182 scheme: Beermein."
+
 - lemma: "Βέζεκ"
   senses:
     - sense: name
@@ -1654,6 +1841,18 @@
       gloss: ["Beerei"]
       why: "Greek Βεηρεί (Hosea 1:1), transliterated by the #182 scheme: Beerei."
 
+- lemma: "Βεηρσάβεε"
+  senses:
+    - sense: name
+      gloss: ["Beersabee"]
+      why: "(LXX, supplied.) Swete's Βεηρσάβεε (2 Chronicles 19:4), spelled otherwise than Βηρσάβεε: a different form of the name, so its own lemma (#197). Greek Βεηρσάβεε, transliterated by the #182 scheme: Beersabee."
+
+- lemma: "Βεηρωθά"
+  senses:
+    - sense: name
+      gloss: ["Beerotha"]
+      why: "(LXX, supplied.) Swete's Βεηρωθά (Joshua 18:25), spelled otherwise than Βειρών: a different form of the name, so its own lemma (#197). Greek Βεηρωθά, transliterated by the #182 scheme: Beerotha."
+
 - lemma: "Βεθεγαιώ"
   senses:
     - sense: name
@@ -1671,6 +1870,7 @@
     - sense: bira
       gloss: ["bira"]
       why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase, indeclinable: τῷ Ἁνανίᾳ ἄρχοντι τῆς βειρά (2 Esdras 17:2), a place with a ruler over it. The Greek does not translate it, so the English transliterates it (ει as i), as μεχωνώθ."
+
 - lemma: "Βειρών"
   senses:
     - sense: name
@@ -1722,6 +1922,7 @@
       person: true
       gloss: ["Belseia"]
       why: "Greek Βελσειά (2 Esdras 20:8), transliterated by the #182 scheme: Belseia."
+
 - lemma: "βέλτιστος"
   senses:
     - sense: best
@@ -1752,11 +1953,19 @@
       person: true
       gloss: ["Bennaias"]
       why: "Greek Βενναίας (1 Chronicles 11:34), transliterated by the #182 scheme: Bennaias."
+
 - lemma: "βερεχθάν"
   senses:
     - sense: berechthan
       gloss: ["berechthan"]
       why: "(LXX, supplied.) A foreign word left untranslated in the Greek, indeclinable: οὐ θήσετε ἐν θέματι βερεχθὰν ἐκ μέρους αὐτῆς (1 Kingdoms 6:8), the container set beside the ark; the Greek gives no meaning, so the literal layer transliterates it, as the Greek does. Compare ἐργάβ (6:11, 15), apparently the same word in another spelling."
+
+- lemma: "Βερζελλαεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Berzellaei"]
+      why: "(LXX, supplied.) Swete's Βερζελλαεί (2 Esdras 2:61), spelled otherwise than Βερζελλεί: a different form of the name, so its own lemma (#197). Greek Βερζελλαεί, transliterated by the #182 scheme: Berzellaei."
 
 - lemma: "Βερζελλεί"
   senses:
@@ -1778,12 +1987,20 @@
       gentilic: true
       gloss: ["Berthei"]
       why: "Greek Βερθεί (1 Chronicles 11:39), transliterated by the #182 scheme: Berthei."
+
 - lemma: "Βεριγά"
   senses:
     - sense: name
       person: true
       gloss: ["Beriga"]
       why: "Greek Βεριγά (1 Chronicles 7:30), transliterated by the #182 scheme: Beriga."
+
+- lemma: "Βεριχά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Bericha"]
+      why: "(LXX, supplied.) Swete's Βεριχά (1 Chronicles 7:31), spelled otherwise than Βεριγά: a different form of the name, so its own lemma (#197). Greek Βεριχά, transliterated by the #182 scheme: Bericha."
 
 - lemma: "Βερχειά"
   senses:
@@ -1798,6 +2015,7 @@
       person: true
       gloss: ["Besei"]
       why: "Greek Βεσεί (2 Esdras 17:23), transliterated by the #182 scheme: Besei."
+
 - lemma: "Βεσελεήλ"
   senses:
     - sense: name
@@ -1810,6 +2028,7 @@
       person: true
       gloss: ["Beselel"]
       why: "Greek Βεσελήλ (2 Esdras 10:30), transliterated by the #182 scheme: Beselel."
+
 - lemma: "Βεσεμιείν"
   senses:
     - sense: name
@@ -1836,18 +2055,26 @@
       gloss: ["Beor"]
       why: "Greek Βεώρ (Genesis 36:32), transliterated by the #182 scheme: Beor."
 
+- lemma: "Βή"
+  senses:
+    - sense: name
+      gloss: ["Be"]
+      why: "(LXX, supplied.) Swete's Βή (Lamentations 3:5), spelled otherwise than Βήθ: a different form of the name, so its own lemma (#197). Greek Βή, transliterated by the #182 scheme: Be."
+
 - lemma: "Βηβί"
   senses:
     - sense: name
       person: true
       gloss: ["Bebi"]
       why: "Greek Βηβί (2 Esdras 17:16), transliterated by the #182 scheme: Bebi."
+
 - lemma: "Βηδαί"
   senses:
     - sense: name
       person: true
       gloss: ["Bedai"]
       why: "Greek Βηδαί (2 Esdras 20:15), transliterated by the #182 scheme: Bedai."
+
 - lemma: "Βηζαίθ"
   senses:
     - sense: name
@@ -1865,11 +2092,13 @@
     - sense: name
       gloss: ["Bethabareim"]
       why: "Greek Βηθαβαρείμ (2 Esdras 13:16), transliterated by the #182 scheme: Bethabareim."
+
 - lemma: "Βηθαζαριά"
   senses:
     - sense: name
       gloss: ["Bethazaria"]
       why: "Greek Βηθαζαριά (2 Esdras 13:24), transliterated by the #182 scheme: Bethazaria."
+
 - lemma: "Βηθαλαμεί"
   senses:
     - sense: name
@@ -1881,21 +2110,31 @@
     - sense: name
       gloss: ["Bethanatheim"]
       why: "Greek Βηθαναθείμ (2 Esdras 13:31), transliterated by the #182 scheme: Bethanatheim."
+
 - lemma: "Βηθασμώθ"
   senses:
     - sense: name
       gloss: ["Bethasmoth"]
       why: "Greek Βηθασμώθ (2 Esdras 17:28), transliterated by the #182 scheme: Bethasmoth."
+
 - lemma: "Βηθαχάμ"
   senses:
     - sense: name
       gloss: ["Bethacham"]
       why: "Greek Βηθαχάμ (2 Esdras 13:14), transliterated by the #182 scheme: Bethacham."
+
 - lemma: "Βηθελισούβ"
   senses:
     - sense: name
       gloss: ["Bethelisoub"]
       why: "Greek Βηθελισούβ (2 Esdras 13:20), transliterated by the #182 scheme: Bethelisoub."
+
+- lemma: "Βηθήλ"
+  senses:
+    - sense: name
+      gloss: ["Bethel"]
+      why: "(LXX, supplied.) Swete's Βηθήλ (2 Esdras 17:32), an indeclinable form of the name beside the declined Βαιθήλ: a different form of the name, so its own lemma (#197). Greek Βηθήλ, transliterated by the #182 scheme: Bethel."
+
 - lemma: "Βηθλέεμ"
   senses:
     - sense: name
@@ -1910,6 +2149,12 @@
       plural: "Bethleemeitai"
       gloss: ["Bethleemeites", "Bethleemeitai"]
       why: "Greek Βηθλεεμείτης (1 Kingdoms 16:18), transliterated by the #182 scheme: Bethleemeites, plural Bethleemeitai, the Greek plural."
+
+- lemma: "Βηθμααλλών"
+  senses:
+    - sense: name
+      gloss: ["Bethmaallon"]
+      why: "(LXX, supplied.) Swete's Βηθμααλλών (Judges 9:20), spelled otherwise than Βηθμααλών: a different form of the name, so its own lemma (#197). Greek Βηθμααλλών, transliterated by the #182 scheme: Bethmaallon."
 
 - lemma: "Βηθμααλών"
   senses:
@@ -2001,6 +2246,12 @@
       gloss: ["beryl", "beryls"]
       why: "(LXX, supplied.) Beryl, the second stone of the oracle's fourth row (Exodus 28:20; 36:20). It shares \"beryl\" with βήρυλλος (Revelation 21:20), the same stone under the other form of its name. The stones of the oracle keep the names the Greek gives them, in their English forms."
 
+- lemma: "Βηρώς"
+  senses:
+    - sense: name
+      gloss: ["Beros"]
+      why: "(LXX, supplied.) Swete's Βηρώς (2 Esdras 17:29), spelled otherwise than Βηρώθ: a different form of the name, so its own lemma (#197). Greek Βηρώς, transliterated by the #182 scheme: Beros."
+
 - lemma: "Βησανά"
   senses:
     - sense: name
@@ -2013,6 +2264,13 @@
       person: true
       gloss: ["Besei"]
       why: "Greek Βησεί (2 Esdras 17:52), transliterated by the #182 scheme: Besei."
+
+- lemma: "Βησόρ"
+  senses:
+    - sense: name
+      gloss: ["Besor"]
+      why: "(LXX, supplied.) Swete's Βησόρ (2 Esdras 13:16), spelled otherwise than Βαιθσούρ: a different form of the name, so its own lemma (#197). Greek Βησόρ, transliterated by the #182 scheme: Besor."
+
 - lemma: "βία"
   senses:
     - sense: violence
@@ -2037,6 +2295,7 @@
     - sense: violently
       gloss: ["violently"]
       why: "(LXX, supplied.) By force, violently: βιαίως εἰς τὸν ᾅδην κατελθόντες (Esther B.7). The adverb of βίαιος \"violent\"."
+
 - lemma: "βιβάζω"
   senses:
     - sense: mate
@@ -2049,11 +2308,13 @@
       person: true
       gloss: ["letter carrier", "letter carriers"]
       why: "(LXX, supplied.) One who carries letters, a courier (βιβλίον + φέρω): ἀπεστάλη διὰ βιβλιαφόρων (Esther 3:13)."
+
 - lemma: "βιβλιοθήκη"
   senses:
     - sense: library
       gloss: ["library", "libraries"]
       why: "(LXX, supplied.) A place where books are kept (βιβλίον + θήκη \"chest\"), a record office: Darius ἐπεσκέψατο ἐν βιβλιοθήκαις, \"looked in libraries\", where the treasure lies in Babylon (2 Esdras 6:1); ἐν τῇ βασιλικῇ βιβλιοθήκῃ (Esther 2:23)."
+
 - lemma: "βιβλίον"
   senses:
     - sense: scroll
@@ -2180,6 +2441,7 @@
     - sense: aid
       gloss: ["aid", "aids"]
       why: "(LXX, supplied.) Help given, aid, the noun of βοηθέω: ὅτι οὐκ ἤλθοσαν εἰς βοήθειαν Κυρίου (Judges 5:23); Acts 27:17; Hebrews 4:16. \"Aid\" because \"help\" is βοηθέω's."
+
 - lemma: "βοηθέω"
   senses:
     - sense: help
@@ -2219,6 +2481,13 @@
       gloss: ["little ox", "little oxen"]
       why: "(LXX, supplied.) A young or small ox, the diminutive of βοῦς \"ox\": ἐσκιρτᾶτε ὡς βοίδια ἐν βοτάνῃ (Jeremiah 50:11). \"Little ox\" keeps it apart from μόσχος \"calf\" and δάμαλις."
 
+- lemma: "Βοκκεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Bokkei"]
+      why: "(LXX, supplied.) Swete's Βοκκεί (2 Esdras 7:4), spelled otherwise than Βωκαί: a different form of the name, so its own lemma (#197). Greek Βοκκεί, transliterated by the #182 scheme: Bokkei."
+
 - lemma: "βόλβιτον"
   senses:
     - sense: dropping
@@ -2244,6 +2513,12 @@
       intransitive: true
       gloss: ["boom", "boomed", "booms", "booming"]
       why: "(LXX, supplied.) To make a deep hollow sound, boom: βοββήσει ἡ θάλασσα σὺν τῷ πληρώματι (1 Chronicles 16:32, Swete's ββ spelling). \"Boom\" because ὠρύομαι has \"roar\" and ἠχέω \"resound\"."
+
+- lemma: "Βόος"
+  senses:
+    - sense: name
+      gloss: ["Boos"]
+      why: "(LXX, supplied.) Swete's Βόος (Ruth 2:1), spelled otherwise than Βόες: a different form of the name, so its own lemma (#197). Greek Βόος, transliterated by the #182 scheme: Boos."
 
 - lemma: "Βοόσαλ"
   senses:
@@ -2351,17 +2626,20 @@
       person: true
       gloss: ["Boua"]
       why: "Greek Βουά (2 Esdras 2:60), transliterated by the #182 scheme: Boua."
+
 - lemma: "Βούβαστος"
   senses:
     - sense: name
       gloss: ["Boubastos"]
       why: "Greek Βούβαστος (Ezekiel 30:17), transliterated by the #182 scheme: Boubastos."
+
 - lemma: "Βουγαθάν"
   senses:
     - sense: name
       person: true
       gloss: ["Bougathan"]
       why: "Greek Βουγαθάν (Esther 7:9), transliterated by the #182 scheme: Bougathan."
+
 - lemma: "Βουγαῖος"
   senses:
     - sense: name
@@ -2712,12 +2990,14 @@
       gloss: ["raised altar", "raised altars"]
       plural: "raised altars"
       why: "(LXX, supplied.) A raised place, a platform, and so an altar (Exodus 34:13 τοὺς βωμοὺς αὐτῶν καθελεῖτε, the Canaanites' altars; Acts 17:23, the Athenian altar to an unknown god). The Septuagint keeps θυσιαστήριον \"altar\" for the Lord's altar and uses βωμός for others; \"raised altar\" keeps the two words apart in English."
+
 - lemma: "Βωναί"
   senses:
     - sense: name
       person: true
       gloss: ["Bonai"]
       why: "Greek Βωναί (2 Esdras 20:19), transliterated by the #182 scheme: Bonai."
+
 - lemma: "Βωραζή"
   senses:
     - sense: name

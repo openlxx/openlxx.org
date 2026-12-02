@@ -68,7 +68,7 @@
     - ["struck", 2]
     - ["Hadraazar", [4, unrendered], [5, name, "Ἁδραάζαρ"]]
     - ["son", 6]
-    - ["of Rhoob", [7, name, "Ῥοώβ"]]
+    - ["of Rhaab", 7]
     - ["king", 8]
     - ["of Souba,", [9, name, "Σουβά"]]
     - ["he", 11]
@@ -233,7 +233,7 @@
     - ["And", 1]
     - ["Thouou", [3, name, "Θούου"]]
     - ["the king", 4, 5]
-    - ["of Hemath", [6, name, "Ἑμάθ"]]
+    - ["of Hemath", [6, name, "Ἧμαθ"]]
     - ["heard", 2]
     - ["that", 7]
     - ["Dauid", 9]
@@ -246,7 +246,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["Thouou", [3, name, "Θούου"]]
+    - ["Thoou", [3, name, "Θόου"]]
     - ["sent", 2]
     - ["Ieddouran", [4, name, "Ἰεδδουράν"]]
     - ["his", 7]
@@ -331,7 +331,7 @@
     - ["the spoils", 22, [23, spoil, "σκῦλον"]]
     - ["of Hadraazar", [24, name, "Ἁδραάζαρ"]]
     - ["son", 25]
-    - ["of Rhoob", [26, name, "Ῥοώβ"]]
+    - ["of Rhaab", 26]
     - ["king", 27]
     - ["of Souba.", [28, name, "Σουβά"]]
 

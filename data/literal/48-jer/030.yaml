@@ -51,7 +51,7 @@
     - ["people", 11]
     - ["Israel", 13]
     - ["and", 14]
-    - ["Ioudas,", 15]
+    - ["Iouda,", [15, name, "Ἰουδά"]]
     - ["[the]"]
     - ["Lord", 17]
     - ["said,", 16]
@@ -82,7 +82,7 @@
     - ["upon", 8]
     - ["Israel", 9]
     - ["and", 10]
-    - ["Ioudas.", 11]
+    - ["Iouda.", [11, name, "Ἰουδά"]]
 
 - verse: 5
   status: draft

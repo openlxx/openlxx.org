@@ -147,7 +147,7 @@
   english: ""
   why: "ἐν Ἰερουσαλήμ, πόλει τῇ ἁγίᾳ: the dative is in apposition to Jerusalem under ἐν, not \"to holy city\" (rule fault: an apposition after a name governed by a preposition takes its own case helper)."
 - word: "2esd.21.7#5"
-  sense: sallu
+  sense: name
   why: "Σηλὼ υἱὸς Ἀμεσουλά: the man the Hebrew calls Sallu (Neh 11:7), not the town Shiloh of the 1 Kingdoms form row."
 - word: "2esd.21.14#11"
   english: "Badiel"
@@ -157,7 +157,7 @@
   english: "Samaia"
   why: "ἀπὸ τῶν Λευειτῶν Σαμαιά: the Levite Shemaiah (Hebrew), not David's Shammah; the first of the list, not \"the Levites of\" him (as 1chr.9.14#5)."
 - word: "2esd.21.19#4"
-  english: "Akoum"
+  english: "Akoub"
   why: "οἱ πυλωροὶ Ἀκούβ, Τελαμείν: the gatekeepers are Akkub and Talmon, names in apposition, not \"gatekeepers of Akkub\" (same rule fault as 21:14)."
 - word: "2esd.21.23#1"
   sense: because
@@ -191,13 +191,13 @@
   english: "of Iesous"
   why: "ἐν ἡμέραις Ἰησοῖ: Jeshua the high priest; the dative form stands for the genitive \"in days of\"."
 - word: "2esd.22.8#4"
-  sense: jeshua
+  sense: name
   why: "The Levite Jeshua (Neh 12:8)."
 - word: "2esd.22.10#2"
   sense: jeshua
   why: "Jeshua the high priest, father of Joiakim (Neh 12:10)."
 - word: "2esd.22.24#9"
-  sense: jeshua
+  sense: name
   why: "The Levite Jeshua (Neh 12:24)."
 - word: "2esd.22.24#19"
   sense: for
@@ -659,7 +659,7 @@
   english: "the"
   why: "οἱ Καθεινείμ: the Nethinim, a class plural in English, as 2esd.20.28#14; \"the [ones] of Nethinim\" made them owners of others."
 - word: "2esd.13.26#3"
-  english: "Natheinim"
+  english: "Katheineim"
   why: "As word 2: no genitive \"of\"."
 - word: "2esd.13.29#13"
   subject: ""
@@ -983,7 +983,7 @@
     - ["into", 22]
     - ["Ierousalem", [23, name, "Ἰερουσαλήμ"]]
     - ["and", 24]
-    - ["Ioudas,", 25]
+    - ["Iouda,", [25, name, "Ἰουδά"]]
     - ["into", 27]
     - ["his", 29]
     - ["city;", 28]
@@ -1239,7 +1239,7 @@
     - ["Ierousalem", [20, name, "Ἰερουσαλήμ"]]
     - ["and", 21]
     - ["into", 22]
-    - ["Ioudas", 23]
+    - ["Iouda", [23, name, "Ἰουδά"]]
     - ["into", 25]
     - ["his", 28]
     - ["city", [26, absorbed], 27]
@@ -1657,7 +1657,7 @@
   english: "the"
   why: "πάντες οἱ Ναθεινίν: the Nethinim, a class plural in English; \"the [ones] of Nethinim\" made them owners of others (rule fault: plural article before an indeclinable plural name; as 2esd.20.28#14)."
 - word: "2esd.2.58#3"
-  english: "Natheinim"
+  english: "Natheinin"
   why: "As #2: no genitive \"of\"."
 - verse: "2esd.2.69"
   why: "μναῖ ἓξ μυριάδες καὶ χίλιαι: the numeral goes with μυριάδες, \"minas six myriads and thousand\" (61,000); the rules moved ἕξ before μναῖ, \"six minas myriads\", a false sum (rule fault: an indeclinable numeral between two nouns attached to the one before)."
@@ -1701,7 +1701,7 @@
     - ["the gatekeepers", 16, [17, gatekeeper, "πυλωρός"]]
     - ["and", 18]
     - ["the", 19]
-    - ["Natheinim", [20, name, "Ναθεινίμ"]]
+    - ["Thanieim", [20, name, "Θανιείμ"]]
     - ["sat", 2]
     - ["in", 21]
     - ["their", 23]
@@ -1739,7 +1739,7 @@
   literal:
     - ["And", 1]
     - ["Iesous", [3, unrendered], [4, jeshua]]
-    - ["the [one] of Iosadak", 5, [6, unrendered], [7, name, "Ἰωσαδάκ"]]
+    - ["the [one] of Iosedek", 5, [6, unrendered], [7, name, "Ἰωσεδέκ"]]
     - ["and", 8]
     - ["his", 11]
     - ["brothers", [9, absorbed], 10]
@@ -1929,7 +1929,7 @@
     - ["his", 14]
     - ["hand.", 13]
 - word: "2esd.13.18#8"
-  english: "of Henadad"
+  english: "of Henadalat"
   why: "Βεδεὶ υἱὸς Ἡναδαλάτ: the father; κρατέω's genitive object left it without \"of\" once the verb kept Greek order."
 - verse: "2esd.11.5"
   why: "ὁ ἰσχυρὸς ὁ μέγας καὶ φοβερός: three titles in Greek order, \"the strong, the great and fearful\"; the rules moved ἰσχυρός after the joined adjectives (\"the great and fearful strong\"), rule fault: an articular adjective chain after a noun."
@@ -2043,7 +2043,7 @@
     - ["Sanaballat", [3, name, "Σαναβαλλάτ"]]
     - ["Haronei", [4, unrendered], [5, name, "Ἁρωνεί"]]
     - ["and", 6]
-    - ["Tobias", [7, name, "Τωβίας"]]
+    - ["Tobeia", [7, name, "Τωβειά"]]
     - ["the bondman", 8, [9, bondman, "δοῦλος"]]
     - ["Ammonei", [10, name, "Ἀμμωνεί"]]
     - ["and", 11]
@@ -2360,7 +2360,7 @@
   literal:
     - ["And", 1]
     - ["the [ones] afflicting", 3, [4, afflict, "θλίβω"]]
-    - ["Ioudas", 5]
+    - ["Iouda", [5, name, "Ἰουδά"]]
     - ["and", 6]
     - ["Beniamin", 7]
     - ["heard", 2]
@@ -2470,7 +2470,7 @@
     - ["Explanation", [1, explanation, "διασάφησις"]]
     - ["of epistle", 2]
     - ["which", 3]
-    - ["Thananai", [5, name, "Θαναναί"]]
+    - ["Thanthanas", [5, name, "Θανθανᾶς"]]
     - ["governor", [6, governor, "ἔπαρχος"]]
     - ["of the [one] across", 7, 8]
     - ["and", 9]

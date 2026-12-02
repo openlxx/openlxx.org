@@ -260,7 +260,7 @@
     - ["these", 1]
     - ["[are]"]
     - ["sons", 3]
-    - ["of Olibema", [4, name, "Ὀλιβεμά"]]
+    - ["of Elibema", [4, name, "Ἐλιβεμά"]]
     - ["daughter", 5]
     - ["of Ana", [6, name, "Ἀνά"]]
     - ["the son", 7, 8]
@@ -270,7 +270,7 @@
     - ["but", 13]
     - ["he/she/it bore", 12]
     - ["to Esau", [14, unrendered], 15]
-    - ["Ieous", [16, unrendered], [17, name, "Ἰεούς"]]
+    - ["Ieus", [16, unrendered], [17, name, "Ἰεύς"]]
     - ["and", 18]
     - ["Ieglom", [19, unrendered], [20, name, "Ἰεγλόμ"]]
     - ["and", 21]
@@ -303,7 +303,7 @@
     - ["chief", 1]
     - ["Kore,", 2]
     - ["chief", 3]
-    - ["Gothom,", [4, name, "Γοθόμ"]]
+    - ["Gotha,", [4, name, "Γοθά"]]
     - ["chief", 5]
     - ["Amalek;", [6, name, "Ἀμαλήκ"]]
     - ["these", 7]
@@ -329,7 +329,7 @@
     - ["son", 5]
     - ["of Esau;", 6]
     - ["chief", 7]
-    - ["Nachom,", [8, name, "Νάχομ"]]
+    - ["Nachoth,", [8, name, "Νάχοθ"]]
     - ["chief", 9]
     - ["Zare,", [10, name, "Ζάρε"]]
     - ["chief", 11]
@@ -361,7 +361,7 @@
     - ["woman", 5]
     - ["of Esau;", 6]
     - ["chief", 7]
-    - ["Ieous,", [8, name, "Ἰεούς"]]
+    - ["Ieoul,", [8, name, "Ἰεούλ"]]
     - ["chief", 9]
     - ["Ieglom,", [10, name, "Ἰεγλόμ"]]
     - ["chief", 11]
@@ -369,7 +369,7 @@
     - ["these", 13]
     - ["[are]"]
     - ["chiefs", [14, chief, "ἡγεμών"]]
-    - ["of Olibema.", [15, name, "Ὀλιβεμά"]]
+    - ["of Elibema.", [15, name, "Ἐλιβεμά"]]
 
 - verse: 19
   status: draft
@@ -471,7 +471,7 @@
     - ["Onan;", [7, name, "Ὠνάν"]]
     - ["this", 8]
     - ["is", 9]
-    - ["Onan", [10, unrendered], [11, name, "Ὠνάν"]]
+    - ["Onas", [10, unrendered], [11, name, "Ὠνᾶς"]]
     - ["who", 12]
     - ["found", 13]
     - ["Iamein", [14, unrendered], [15, name, "Ἰαμείν"]]
@@ -618,7 +618,7 @@
     - ["Balak", 3]
     - ["died,", 1]
     - ["and", 4]
-    - ["Iobab", [8, name, "Ἰωβάβ"]]
+    - ["Iobad", [8, name, "Ἰωβάδ"]]
     - ["son", 9]
     - ["of Zara", 10]
     - ["reigned", 5]
@@ -640,7 +640,7 @@
     - ["him", 7]
     - ["out of", 9]
     - ["land", [10, land]]
-    - ["of Thaimanoi.", [11, name, "Θαιμανός"]]
+    - ["of Themanoi.", [11, name, "Θεμανός"]]
 
 - verse: 35
   status: draft
@@ -775,7 +775,7 @@
   status: draft
   literal:
     - ["chief", 1]
-    - ["Olibema,", [2, name, "Ὀλιβεμά"]]
+    - ["Elibemas,", [2, name, "Ἐλιβεμᾶς"]]
     - ["chief", 3]
     - ["Elas,", [4, name, "Ἠλᾶς"]]
     - ["chief", 5]

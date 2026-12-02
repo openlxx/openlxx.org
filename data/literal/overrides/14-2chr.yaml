@@ -257,9 +257,9 @@
     - ["of Israel,", 19]
     - ["and", 20]
     - ["struck", 21]
-    - ["Ain", [22, unrendered], [23, name, "Ἀίν"]]
+    - ["Io", [22, unrendered], [23, name, "Ἰώ"]]
     - ["and", 24]
-    - ["Dan", [25, unrendered], [26, name, "Δάν"]]
+    - ["Dano", [25, unrendered], [26, name, "Δανώ"]]
     - ["and", 27]
     - ["Abelman", [28, unrendered], [29, name, "Ἀβελμάν"]]
     - ["and", 30]
@@ -276,7 +276,7 @@
     - ["in", 2]
     - ["that", 5]
     - ["season", [3, absorbed], 4]
-    - ["Hananei", [7, name, "Ἁνανεί"]]
+    - ["Hanamei", [7, name, "Ἁναμεί"]]
     - ["the prophet", 8, 9]
     - ["came", 6]
     - ["to", [10, to]]
@@ -509,7 +509,7 @@
     - ["the Leuitai", 30, [31, name, "Λευίτης"]]
     - ["and", 32]
     - ["all", [33, all]]
-    - ["Ioudas", 34]
+    - ["Iouda", [34, name, "Ἰουδά"]]
     - ["and", 35]
     - ["Israel", 36]
     - ["the [one] having been found", 37, 38]
@@ -683,7 +683,7 @@
   sense: make-king
   why: "ἐβασίλευσαν αὐτόν: causative, \"made him king\", as 4 Kingdoms 14:21."
 - word: "2chr.26.1#23"
-  english: "Amesseias"
+  english: "Amaseias"
   why: "τοῦ πατρὸς αὐτοῦ Ἀμασείου: the name is in apposition to \"his father\"; \"his father of Amaziah\" made Amaziah the son (rule fault, vff.66 (1): a name apposition after a noun with a possessive)."
 - word: "2chr.26.2#7"
   english: "her/it"
@@ -1644,7 +1644,7 @@
     - ["of [the] Lord,", 7]
     - ["and", 8]
     - ["all", [9, all]]
-    - ["Ioudas", 10]
+    - ["Iouda", [10, name, "Ἰουδά"]]
     - ["and", 11]
     - ["[ones] residing", 12]
     - ["Ierousalem", [13, name, "Ἰερουσαλήμ"]]
@@ -1714,7 +1714,7 @@
     - ["And", 1]
     - ["it came to be", 2]
     - ["after", [3, after]]
-    - ["Amesseias's", [4, infinitive], [6, name, "Ἀμεσσείας"]]
+    - ["Amaseias's", [4, infinitive], [6, name, "Ἀμασείας"]]
     - ["coming,", 5]
     - ["having struck", [7, strike, "πατάσσω"]]
     - ["Idoumaia,", [8, unrendered], [9, name, "Ἰδουμαία"]]
@@ -1744,7 +1744,7 @@
   why: "Ἀμασείας ὁ τοῦ Ἰωὰς βασιλεὺς Ἰούδα: the articular genitive apposition and title belong to the subject and move with it; the rules left \"lived the of Joash king of Judah\" after the verb, and the same apposition after the gerund's subject Joash (rule fault ursinia-vff.63 (5)). \"the [one] of\" as josh.14.6#15."
   literal:
     - ["And", 1]
-    - ["Amesseias", [3, name, "Ἀμεσσείας"]]
+    - ["Amaseias", [3, name, "Ἀμασείας"]]
     - ["the [one] of Ioas", 4, [5, unrendered], [6, name, "Ἰωάς"]]
     - ["king", 7]
     - ["of Ioudas", 8]
@@ -2172,7 +2172,7 @@
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Ἰεροβοάμ: the name in apposition (rule fault: βασιλεύς + name). Swete prints Ἰεροβοάμ where the parallel 3 Kgdms 12:18 has Rehoboam: to check on the scan."
 - word: "2chr.28.1#3"
-  english: "Achaz"
+  english: "Achas"
   before: "[was]"
   why: "Εἴκοσι ἐτῶν Ἀχάς: Ahaz is the subject of a verbless clause, not a genitive (as 27:1)."
 - word: "2chr.28.2#8"
@@ -2208,10 +2208,6 @@
 - word: "2chr.28.12#19"
   after: "[one]"
   why: "As #9."
-- word: "2chr.28.12#23"
-  lemma: "Ἀμεσσεί"
-  sense: name
-  why: "Ἀμασείας ὁ τοῦ Χοάδ: a chief of Ephraim, the Hebrew's Amasa son of Hadlai, not King Amaziah (the form row's lemma). For the owner: or \"Amaziah\" as the Greek spells it."
 - word: "2chr.28.13#12"
   sense: because
   why: "ὅτι εἰς τὸ ἁμαρτάνειν ...: the reason not to bring the captives in."
@@ -2778,7 +2774,7 @@
     - ["of [the] Lord", 11]
     - ["came to be", 9]
     - ["to", [12, to]]
-    - ["Samaias", [13, name, "Σαμαίας"]]
+    - ["Sammaias", [13, name, "Σαμμαίας"]]
     - ["saying,", 14]
     - ["They were abashed;", [15, be-abashed, "ἐντρέπω"]]
     - ["I will not ruin", 16, [17, ruin, "καταφθείρω"]]
@@ -3157,7 +3153,7 @@
     - ["the ruler", 6, 7]
     - ["into", 8]
     - ["house", 9]
-    - ["of Saddouk,", [10, name, "Σαδδούκ"]]
+    - ["of Sadok,", [10, name, "Σαδώκ"]]
     - ["and", 11]
     - ["said,", 12]
     - ["Out of", 13]
@@ -3297,7 +3293,7 @@
     - ["him", 19]
     - ["and", 21]
     - ["upon", 22]
-    - ["Ioudas", 23]
+    - ["Iouda", [23, name, "Ἰουδά"]]
     - ["and", 24]
     - ["Ierousalem.", [25, name, "Ἰερουσαλήμ"]]
 - verse: "2chr.31.13"
@@ -3321,7 +3317,7 @@
     - ["Samacheia", [16, name, "Σαμαχειά"]]
     - ["and", 17]
     - ["Thanai,", [18, name, "Θάναι"]]
-    - ["Banai", [19, name, "Βαναί"]]
+    - ["Banaias", [19, name, "Βαναίας"]]
     - ["and", 20]
     - ["his", 23]
     - ["sons,", [21, absorbed], 22]

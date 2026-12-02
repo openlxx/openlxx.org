@@ -19,9 +19,9 @@
     - ["of Salathiel", 13]
     - ["and", 14]
     - ["Iesous;", [15, jeshua]]
-    - ["Saraias,", [16, name, "Σαραίας"]]
+    - ["Saraia,", [16, name, "Σαραιά"]]
     - ["Iermeia,", [17, name, "Ἰερμειά"]]
-    - ["Esras,", [18, name, "Ἔσρας"]]
+    - ["Esdra,", [18, name, "Ἐσδρά"]]
 
 - verse: 2
   status: draft
@@ -52,11 +52,11 @@
   literal:
     - ["And", 1]
     - ["the Leuitai;", 2, [3, name, "Λευίτης"]]
-    - ["Iesous,", [4, jeshua]]
+    - ["Iesou,", [4, name, "Ἰησού"]]
     - ["Banoui,", [5, name, "Βανουί"]]
     - ["Kadmiel,", [6, name, "Καδμιήλ"]]
     - ["Sarabia,", [7, name, "Σαραβιά"]]
-    - ["Ioudas,", 8]
+    - ["Iouda,", [8, name, "Ἰουδά"]]
     - ["Machania;", [9, name, "Μαχανιά"]]
     - ["upon", 10]
     - ["the hands", 11, 12]
@@ -77,9 +77,9 @@
     - ["and", 6]
     - ["Ioakeim", [7, name, "Ἰωακείμ"]]
     - ["begot", 8]
-    - ["Eleisoub,", [9, unrendered], [10, name, "Ἐλεισούβ"]]
+    - ["Eliaseib,", [9, unrendered], [10, name, "Ἐλιασείβ"]]
     - ["and", 11]
-    - ["Eleisoub", [12, name, "Ἐλεισούβ"]]
+    - ["Eliaseib", [12, name, "Ἐλιασείβ"]]
     - ["Ioda,", [13, unrendered], 14]
 
 - verse: 11
@@ -107,9 +107,9 @@
     - ["and", 9]
     - ["the rulers", 10, 11]
     - ["of the families;", 12, [13, family, "πατριά"]]
-    - ["to Saraias", [14, unrendered], [15, name, "Σαραίας"]]
+    - ["to Saraia", [14, unrendered], [15, name, "Σαραιά"]]
     - ["Marea,", [16, name, "Μαρεά"]]
-    - ["to Ieremias,", [17, unrendered], [18, name, "Ἰερεμίας"]]
+    - ["to Ieremeia,", [17, unrendered], [18, name, "Ἰερεμειά"]]
 
 - verse: 13
   status: draft
@@ -130,7 +130,7 @@
     - ["The Leuitai", 1, [2, name, "Λευίτης"]]
     - ["in", 3]
     - ["days", 4]
-    - ["of Eleisoub,", [5, name, "Ἐλεισούβ"]]
+    - ["of Eliaseib,", [5, name, "Ἐλιασείβ"]]
     - ["Ioada", [6, name, "Ἰωαδά"]]
     - ["and", 7]
     - ["Ioa", [8, name, "Ἰωά"]]
@@ -165,7 +165,7 @@
     - ["days", 14]
     - ["of Ioanan", 15]
     - ["son", 16]
-    - ["of Eleisoub.", [17, name, "Ἐλεισούβ"]]
+    - ["of Eleisoue.", [17, name, "Ἐλεισοῦε"]]
 
 - verse: 24
   status: draft
@@ -177,7 +177,7 @@
     - ["and", 6]
     - ["Sarabia", [7, name, "Σαραβιά"]]
     - ["and", 8]
-    - ["Iesous,", [9, jeshua]]
+    - ["Iesou,", [9, name, "Ἰησού"]]
     - ["and", 10]
     - ["sons", 11]
     - ["of Kadmiel", [12, name, "Καδμιήλ"]]
@@ -213,7 +213,7 @@
     - ["of Ioakeim", [3, name, "Ἰωακείμ"]]
     - ["son", 4]
     - ["of Iesous", [5, jeshua]]
-    - ["of Iosadak,", [6, name, "Ἰωσαδάκ"]]
+    - ["of Iosedek,", [6, name, "Ἰωσεδέκ"]]
     - ["in", 7]
     - ["days", 8]
     - ["of Neemias;", [9, name, "Νεεμίας"]]
@@ -313,7 +313,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Osaias", [5, name, "Ὠσαίας"]]
+    - ["Hosaia", [5, name, "Ὡσαιά"]]
     - ["went", 2]
     - ["behind", 3]
     - ["them", 4]
@@ -334,13 +334,13 @@
 - verse: 34
   status: draft
   literal:
-    - ["Ioudas", 1]
+    - ["Iouda", [1, name, "Ἰουδά"]]
     - ["and", 2]
     - ["Beniamin", 3]
     - ["and", 4]
-    - ["Saraias", [5, name, "Σαραίας"]]
+    - ["Saraia", [5, name, "Σαραιά"]]
     - ["and", 6]
-    - ["Ieremias;", [7, name, "Ἰερεμίας"]]
+    - ["Ieremeia;", [7, name, "Ἰερεμειά"]]
 
 - verse: 35
   status: draft
@@ -357,9 +357,9 @@
     - ["son", 11]
     - ["of Samaia", [12, shemaiah, "Σαμαιά"]]
     - ["son", 13]
-    - ["of Nathanias", [14, name, "Ναθανίας"]]
+    - ["of Nathania", [14, name, "Ναθανιά"]]
     - ["son", 15]
-    - ["of Michaias", [16, micaiah, "Μιχαίας"]]
+    - ["of Meichaia", [16, name, "Μειχαιά"]]
     - ["son", 17]
     - ["of Zakchour", [18, name, "Ζακχούρ"]]
     - ["son", 19]

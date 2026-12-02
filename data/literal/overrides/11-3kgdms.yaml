@@ -1958,7 +1958,7 @@
     - ["and", 8]
     - ["wise;", 9]
     - ["and", 10]
-    - ["Ioudas", 11]
+    - ["Iouda", [11, name, "Ἰουδά"]]
     - ["and", 12]
     - ["Israel", 13]
     - ["[were]"]
@@ -2044,7 +2044,7 @@
     - ["of Gera,", [16, name, "Γηρά"]]
     - ["son", 17]
     - ["of the seed", 18, 19]
-    - ["of Iemenei", [20, unrendered], [21, name, "Ἰεμενεί"]]
+    - ["of Iemeinei", [20, unrendered], [21, name, "Ἰεμεινεί"]]
     - ["out of", 22]
     - ["Chebron.", [23, name, "Χεβρών"]]
 # 3kgdms 13
@@ -2838,7 +2838,7 @@
   after: "[are]"
   why: "οὐκ ἰδοὺ ταῦτα ἐνγεγραμμένα: verbless question."
 - word: "3kgdms.22.51#13"
-  english: "to Iosaphat"
+  english: "to Iosaphath"
   why: "Ἰωσαφὰθ βασιλεῖ Ἰούδα: the dative of the apposition is the name's; the helper went to βασιλεῖ."
 - word: "3kgdms.22.51#14"
   english: "king"

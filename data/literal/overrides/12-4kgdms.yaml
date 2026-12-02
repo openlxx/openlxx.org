@@ -306,7 +306,7 @@
     - ["Ierousalem", [14, name, "Ἰερουσαλήμ"]]
     - ["and", 15]
     - ["upon", 16]
-    - ["Ioudas,", 17]
+    - ["Iouda,", [17, name, "Ἰουδά"]]
     - ["so as", 18]
     - ["of every", [19, every]]
     - ["hearing", 20]
@@ -570,7 +570,7 @@
     - ["year", 21]
     - ["to Ioatham", 23]
     - ["son", 24]
-    - ["of Achaz.", [25, name, "Ἀχάζ"]]
+    - ["of Achas.", [25, name, "Ἀχάς"]]
 - word: "4kgdms.15.31#12"
   subject: ""
   why: "ἰδού ἐστιν γεγραμμένα: the remaining words (stated before) are the subject; \"he/she/it is\" added another."
@@ -829,7 +829,7 @@
   tag: "A-DSN"
   why: "πέμπτῳ agrees with ἔτει: \"in fifth year\"."
 - word: "4kgdms.8.16#17"
-  english: "of Iosaphat"
+  english: "of Iosaphath"
   why: "υἱὸς Ἰωσαφάθ: the son's father, not the one reigned over."
 - word: "4kgdms.8.20#11"
   sense: make-king
@@ -903,7 +903,7 @@
   tag: "A-APM"
   why: "τοὺς πρώτους: the plain ordinal; the superlative tag gave \"most first\" (also a form row now)."
 - word: "4kgdms.1.18a#16"
-  english: "of Iosaphat"
+  english: "of Iosaphath"
   why: "Ἰωσαφὰθ βασιλέως Ἰούδα: the year of Jehoshaphat king of Judah; the name took no helper and βασιλέως took \"of\" (rule fault: indeclinable name + declined title in the genitive)."
 - word: "4kgdms.1.18a#17"
   english: "king"
@@ -926,7 +926,7 @@
     - ["and", 15]
     - ["Eleiou", [17, name, "Ἠλειού"]]
     - ["and", 18]
-    - ["Elisaios", [19, name, "Ἐλισαῖος"]]
+    - ["Eleisaie", [19, name, "Ἐλεισαῖε"]]
     - ["went", 16]
     - ["out of", 20]
     - ["Iericho.", 21]
@@ -940,7 +940,7 @@
   sense: prin-phrase
   why: "πρὶν ἢ ἀναλημφθῆναι: πρὶν ἤ is one conjunction, \"before\"; not \"before or\"."
 - word: "4kgdms.2.13#9"
-  english: "of Elisaios"
+  english: "of Eleisaie"
   why: "ἐπάνωθεν Ἐλεισαῖε: the genitive after ἐπάνωθεν, as αὐτοῦ in 2:14 \"on top of him\"."
 - word: "4kgdms.2.14#16"
   after: "[is]"
@@ -986,7 +986,7 @@
     - ["one", 40]
     - ["of the hills;", 41, [42, hill, "βουνός"]]
     - ["and", 43]
-    - ["Elisaios", [45, name, "Ἐλισαῖος"]]
+    - ["Eleisaie", [45, name, "Ἐλεισαῖε"]]
     - ["said,", 44]
     - ["You will not send.", 46, [47, send, "ἀποστέλλω"]]
 - word: "4kgdms.2.17#5"
@@ -1005,7 +1005,7 @@
   subject: "[there]"
   why: "οὐκ ἔσται ἔτι ἐκεῖθεν θάνατος: existential, death is the subject; \"he/she/it will not be ... death\" made someone else death."
 - word: "4kgdms.3.1#11"
-  english: "to Iosaphat"
+  english: "to Iosaphath"
   why: "Ἰωσαφὰθ βασιλεῖ Ἰούδα: the dative is the name's, in apposition with the king; the name took no helper."
 - word: "4kgdms.3.1#12"
   english: "king"
@@ -1141,7 +1141,7 @@
     - ["day", 3]
     - ["came to be", 2]
     - ["and", 4]
-    - ["Elisaios", [6, name, "Ἐλισαῖος"]]
+    - ["Eleisaie", [6, name, "Ἐλεισαῖε"]]
     - ["went across", [5, go-across, "διαβαίνω"]]
     - ["into", 7]
     - ["Souman,", [8, name, "Σουμάν"]]
@@ -1877,7 +1877,7 @@
   literal:
     - ["Upon", 1]
     - ["him", 2]
-    - ["Salamanassar", [4, name, "Σαλαμανάσσαρ"]]
+    - ["Samennasar", [4, name, "Σαμεννάσαρ"]]
     - ["king", 5]
     - ["of Assyrioi", [6, name, "Ἀσσύριος"]]
     - ["went up;", 3]
