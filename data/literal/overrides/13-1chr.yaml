@@ -24,7 +24,7 @@
   why: "ὅτι Ἰούδας δυνατὸς ἰσχύι is verbless."
 - word: "1chr.5.5#4"
   sense: name
-  why: "Ῥηχά here is a Reubenite (Hebrew Reaiah), not Rechab."
+  why: "Ῥηχά here is one of Rhouben's sons, of Ἰωήλ's line (5:4-6, Ἠχά υἱὸς αὐτοῦ, Ῥηχὰ υἱὸς αὐτοῦ), not Ῥηχάβ (Judges 1:19)."
 - word: "1chr.5.6#7"
   after: "[was]"
   why: "οὗτος ἄρχων τῶν Ῥουβήν is verbless: \"this ruler of\" does not read."
@@ -42,7 +42,7 @@
   why: "ἔπεσον: those who fell are the sojourners (with κατοικοῦντες), not the subject of ἐποίησαν; without a pronoun the Reubenites fell."
 - word: "1chr.5.12#4"
   sense: name
-  why: "Σαβάτ here is a Gadite (Hebrew Shapham), not Seba son of Cush."
+  why: "Σαβὰτ ὁ δεύτερος: of the sons of Γάδ (5:11 υἱοὶ Γάδ), second after Ἰωήλ, not Σαβά son of Χούς (Genesis 10:7)."
 - word: "1chr.5.15#1"
   english: "son"
   why: "υἱοῦ Ἀβδεήλ continues the chain of 5:14 (υἱοῦ Ζαβουχάμ υἱοῦ Ἀβδεήλ): \"of son\" made the son Zabucham's (rule fault: a chain of υἱοῦ across a verse boundary takes \"of\")."
@@ -147,7 +147,7 @@
   why: "οἴκων πατρικῶν: the adjective agrees with masculine οἴκων; read feminine it was left as a separate genitive, \"of houses of paternal\"."
 - word: "1chr.7.13#8"
   sense: shallum
-  why: "Σαλωμών, a son of Naphtali (Hebrew Shallum): not King Solomon."
+  why: "Σαλωμών, one of the sons of Νεφθαλεί (7:13): not the king Σαλωμών son of Δαυείδ."
 - word: "1chr.7.22#10"
   tag: "N-NPM"
   why: "ἦλθον ἀδελφοὶ αὐτῶν: the brothers are the subject, nominative, not a vocative; read as vocative they were left after \"they came\"."
@@ -161,7 +161,7 @@
   lemma: "Ἄρα"
   tag: "N-PRI"
   sense: name
-  why: "Ἀρά, a son of Jether (Hebrew Ara): the name, not ἀρά \"imprecation\" (which opened speech)."
+  why: "Ἀρά, a son of Ἰέθηρ in Ἀσήρ's line (7:30-40): the name, last in a list of sons, not ἀρά \"imprecation\" (which opened speech)."
 # 1 Chronicles 20-23
 - word: "1chr.20.1#4"
   english: "the"
@@ -508,7 +508,7 @@
   why: "τὰς φυλακὰς υἱῶν Ἀαρών: duties, as 1chr.23.32#4."
 - word: "1chr.7.24#7"
   subject: "he/she/it"
-  why: "ᾠκοδόμησεν: the builder is not stated in the verse (Hebrew: Sheerah, named after it)."
+  why: "ᾠκοδόμησεν: the builder is not stated in the verse, so the open pronoun."
 - word: "1chr.7.24#8"
   tag: "N-ASF"
   why: "ᾠκοδόμησεν Βαιθωρὼν τὴν κάτω καὶ τὴν ἄνω: Beth-horon is what was built, accusative with its feminine articles; read as nominative the town was the builder (rule fault ursinia-vff.63 (2))."
@@ -839,10 +839,10 @@
   why: "ὅτι ἦσαν ἄρχοντες: the anarthrous noun is the predicate, the subject the verb's ending; \"because were rulers\" does not read."
 - word: "1chr.24.12#6"
   sense: jakim
-  why: "Ἰακείμ: the twelfth priestly course, the Hebrew Jakim, not the clan Jaakan of Deuteronomy 10:6."
+  why: "Ἰακείμ: the twelfth priestly course (τῷ Ἰακεὶμ ὁ δωδέκατος, in the lots of 24:7-18), not the sons of Ἰακείμ, a station of the wilderness march (Deuteronomy 10:6)."
 - word: "1chr.24.16#6"
   sense: achim
-  why: "Ἀχείμ: the twentieth priestly course (Hebrew Jachin), not Ahiam of David's thirty."
+  why: "Ἀχείμ: the twentieth priestly course (the lots of 24:7-18), not Ἀχείμ of Dauid's mighty men (11:35)."
 - word: "1chr.24.24#2"
   sense: micah
   why: "Micah son of Uzziel (1 Chronicles 23:20), not Mephibosheth's son Mica."
@@ -869,7 +869,7 @@
   why: "Heman the singer, not Lotan's son Hemam."
 - word: "1chr.25.3#7"
   sense: zeri
-  why: "Σουρεί: Jeduthun's son, the Hebrew Zeri, not Hori of Numbers 13:5."
+  why: "Σουρεί: a son of Ἰδειθών, second in his list of six singers, not Σουρεί of Numbers 13:5, father of Σαφάτ of the tribe of Συμεών."
 - word: "1chr.25.4#1"
   sense: unrendered
   english: "to"
@@ -889,7 +889,7 @@
   why: "ἐχόμενα τοῦ βασιλέως: the middle \"holding to\", next to the king (as 25:2 ἐχόμενοι), not \"being had\"; as judg.6.20#24."
 - word: "1chr.25.15#3"
   sense: name
-  why: "Ἰωσειά: Jeduthun's son, the Hebrew Jeshaiah, not King Josiah."
+  why: "Ἰωσειά: the holder of the eighth lot among the singers, sons of Ἀσάφ, Αἱμάν and Ἰδειθών (25:1-31), not the king Ἰωσειά of 3:14."
 - word: "1chr.26.5#4"
   sense: because
   why: "ὅτι εὐλόγησεν αὐτὸν ὁ θεός: the reason for Obed-edom's many sons."
@@ -901,7 +901,7 @@
   why: "ὅτι δυνατοὶ ἦσαν: the reason."
 - word: "1chr.26.10#10"
   sense: rule
-  why: "φυλάσσοντες τὴν ἀρχήν: keeping the headship (Hebrew \"chief\"), not \"the beginning\"."
+  why: "φυλάσσοντες τὴν ἀρχήν: keeping the headship, as the verse goes on, his father made him ἄρχοντα though he was not firstborn; not \"the beginning\"."
 - word: "1chr.26.11#10"
   sense: unrendered
   english: "to"
@@ -1008,7 +1008,7 @@
   lemma: "Βάλε"
   tag: "N-PRI"
   sense: name
-  why: "υἱοὶ τῷ Βάλε: Bela, Benjamin's firstborn (Hebrew Bela; Βάλα Genesis 46:21), not the imperative βάλε \"cast\". Since #197 Swete's Βάλε is its own lemma, Βάλε, apart from Βάλα."
+  why: "υἱοὶ τῷ Βάλε: a son of Βενιαμείν whose sons are listed, as τῷ Βάλε among Βενιαμείν's clans in Numbers 26:38 and Βάλα with his son Γηρά in Genesis 46:21; not the imperative βάλε \"cast\". Since #197 Swete's Βάλε is its own lemma, Βάλε, apart from Βάλα."
 - word: "1chr.8.12#10"
   sense: ono
   why: "τὴν Ὠνὰν καὶ τὰς κώμας αὐτῆς: the town Ono, not the man Onan."
@@ -1036,10 +1036,10 @@
 - word: "1chr.9.14#5"
   sense: shemaiah
   english: "Samaia"
-  why: "ἐκ τῶν Λευειτῶν Σαμαιά: the Levite Shemaiah (Hebrew), not David's Shammah; and the first of the list, not \"the Levites of\" him."
+  why: "ἐκ τῶν Λευειτῶν Σαμαιά: a Leuites of the sons of Μεραρεί, son of Ἁσώβ, not Dauid's mighty man Σαμαιά (2 Kingdoms 23:11); and the first of the list, not \"the Leuitai of\" him."
 - word: "1chr.9.19#2"
   sense: shallum
-  why: "Σαλωμὼν υἱὸς Κωρήβ: Shallum the gatekeeper (Hebrew Shallum, 9:17), not King Solomon."
+  why: "Σαλωμὼν υἱὸς Κωρήβ: a gatekeeper of the Κορεῖται guarding the tent's entrance, as Σαλὼμ ὁ ἄρχων of the gatekeepers in 9:17; not the king Σαλωμών."
 - word: "1chr.9.19#26"
   sense: duty
   why: "φυλάσσοντες τὰς φυλακὰς τῆς σκηνῆς: guarding the duties (charges) of the tent, as Numbers 3:7-8."
@@ -1107,10 +1107,10 @@
   lemma: "ἀριήλ"
   tag: "N-OI"
   sense: ariel
-  why: "τοὺς δύο ἀριὴλ Μωάβ: Swete's lowercase transliteration of the Hebrew ariel, not the name Areli (Ἀριήλ, Num 26:17)."
+  why: "τοὺς δύο ἀριὴλ Μωάβ: Swete's lowercase, indeclinable after τοὺς δύο, a foreign word left untranslated for two of Μωάβ whom Βαναιά struck; not the name Ἀριήλ, a clan head (Numbers 26:17)."
 - word: "1chr.11.32#1"
   sense: name
-  why: "Οὐρεὶ ἐκ ναχαλεὶ Γάας: Hurai (Hebrew), not Bezalel's father Uri."
+  why: "Οὐρεὶ ἐκ ναχαλεὶ Γάας: one of Dauid's mighty men (the list of 11:26-47), not Οὐρεί father of Βεσελεήλ (2:20)."
 - word: "1chr.11.41#1"
   sense: name
   why: "Οὐρεὶ ὁ Χεττεί: Uriah the Hittite (2kgdms.23.39), not Uri."
@@ -1124,14 +1124,14 @@
   why: "Ὀζειὰ ὁ Ἀσταρωθεί: Uzzia the Ashterathite, not King Uzziah."
 - word: "1chr.11.46#7"
   sense: name
-  why: "Ἰωσειὰ υἱὸς αὐτοῦ: Joshaviah (Hebrew), not King Josiah."
+  why: "Ἰωσειὰ υἱὸς αὐτοῦ: one of Dauid's mighty men (the list of 11:26-47), not the king Ἰωσειά of 3:14."
 - word: "1chr.1.29#1"
   after: "[are]"
   why: "αὗται δὲ αἱ γενέσεις: a title with no verb, as Genesis 25:12-13."
 - word: "1chr.1.30#3"
   lemma: "Μανασσῆ"
   tag: "N-PRI"
-  why: "Μανασσή in Ishmael's list stands where Genesis 25:14 has Μασσή and the Hebrew Massa: a son of Ishmael, not Manasseh. For the owner: the Greek spells Manasseh's name. Since #197 Swete's Μανασσή is its own lemma, Μανασσῆ, apart from Μασσή."
+  why: "Μανασσή in Ἰσμαήλ's list (1:29-31) stands where Genesis 25:14 has Μασσή: a son of Ἰσμαήλ, not Ἰωσήφ's son Μανασσῆ (Genesis 41:51). For the owner: the Greek spells the name of Ἰωσήφ's son. Since #197 Swete's Μανασσή is its own lemma, Μανασσῆ, apart from Μασσή."
 - word: "1chr.1.31#4"
   after: "[are]"
   why: "οὗτοι υἱοὶ Ἰσμαήλ: a nominal clause (Genesis 25:16)."
@@ -1154,7 +1154,7 @@
 - word: "1chr.1.42#13"
   lemma: "Ἁρράν"
   tag: "N-PRI"
-  why: "Ἀρράν, a son of Dishan: Genesis 36:28 names him Ἀράμ (Aram; Hebrew Aran). The default Ἀρράν row is Ram, Hezron's son (2:9-10), another man. Since #197 Swete's Ἀρράν is its own lemma, Ἁρράν, apart from Ἀράμ."
+  why: "Ἀρράν, a son of Δαισών: Genesis 36:28 names the same pair Ὢς καὶ Ἀράμ (Aram). The default Ἀρράν row is the Ἀρράν who begot Ἀμειναδάβ (2:10), another man. Since #197 Swete's Ἀρράν is its own lemma, Ἁρράν, apart from Ἀράμ."
 - word: "1chr.1.43#2"
   after: "[are]"
   why: "οὗτοι οἱ βασιλεῖς, verbless, as Genesis 36:31."
@@ -1187,7 +1187,7 @@
   why: "Ταῦτα τὰ ὀνόματα: a verbless title, as Genesis 25:13."
 - word: "1chr.2.3#25"
   subject: "he/she/it"
-  why: "καὶ ἀπέκτεινεν αὐτόν: Er does not kill himself; the slayer is not named in the Greek (the Hebrew has the Lord), so the open pronoun, not a join to Er."
+  why: "καὶ ἀπέκτεινεν αὐτόν: Ἤρ does not kill himself; the slayer is not named in the Greek, so the open pronoun, not a join to Ἤρ."
 - word: "1chr.2.4#15"
   after: "[were]"
   why: "πάντες υἱοὶ Ἰούδα πέντε: a verbless clause."
@@ -1207,7 +1207,7 @@
 - word: "1chr.2.23#5"
   lemma: "Ἁρράν"
   tag: "N-PRI"
-  why: "Γεδσοὺρ καὶ Ἀρράν took the villages: the Hebrew has Geshur and Aram, the peoples; Ἀρράν is a spelling of Ἀράμ here, not Ram son of Hezron (2:9-10). For the owner: Aram the land/people shares the English of Shem's son. Since #197 Swete's Ἀρρὰν is its own lemma, Ἁρράν, apart from Ἀράμ."
+  why: "Γεδσοὺρ καὶ Ἀρράν took the villages: two takers named together, Γεδσούρ a land (2 Kingdoms 15:8 ἐν Γεδσοὺρ ἐν Συρίᾳ), so Ἀρράν here is a land or people beside it, not the man Ἀρράν who begot Ἀμειναδάβ (2:10). Since #197 Swete's Ἀρρὰν is its own lemma, Ἁρράν, apart from Ἀράμ."
 - word: "1chr.2.23#20"
   after: "[were]"
   why: "πᾶσαι αὗται υἱῶν Μαχείρ: a verbless clause."
@@ -1244,7 +1244,7 @@
 - word: "1chr.2.39#10"
   lemma: "Ἐμάς"
   tag: "N-PRI"
-  why: "τὸν Ἐμάς, a son of Helez (Hebrew Eleasah), not ἐμάς \"my\"."
+  why: "τὸν Ἐμάς, the son Χέλλης begot: a name with the article τόν after ἐγέννησεν, as every son in the line of 2:36-41, not ἐμάς \"my\"."
 - word: "1chr.2.40#2"
   lemma: "Ἐμάς"
   tag: "N-PRI"
@@ -1263,7 +1263,7 @@
   why: "Μεὼν πατὴρ Γεδσούρ: a verbless clause."
 - word: "1chr.2.49#2"
   subject: "he/she/it"
-  why: "καὶ ἐγέννησεν Σάγαε πατέρα Μαρμηνά: Sagae (Hebrew Shaaph) is the one begotten, the first of three objects; the bearer is Maacah of 2:48, unnamed here. Without a pronoun Sagae read as the begetter."
+  why: "καὶ ἐγέννησεν Σάγαε πατέρα Μαρμηνά: Σάγαε is the one begotten, the first of three objects, each a πατέρα; the bearer is Χαλέβ's concubine Μωχά of 2:48, unnamed here. Without a pronoun Σάγαε read as the begetter."
 - word: "1chr.2.49#16"
   after: "[was]"
   why: "θυγάτηρ Χαλὲβ Ἀσχά: a verbless clause."
@@ -1272,7 +1272,7 @@
   why: "Ὣρ πρωτοτόκου Ἐφράθα: Hur is Ephrath's firstborn; without \"of\" the English made Ephrath the firstborn."
 - word: "1chr.2.55#4"
   tag: "N-ASF"
-  why: "κατοικοῦντες Γαμές: the place they reside in, the participle's object (Hebrew Jabez), not its subject."
+  why: "κατοικοῦντες Γαμές: the place they reside in, the participle's accusative object (as οἱ κατοικοῦντες Σειδῶνα, Ezekiel 27:8), not its subject."
 - word: "1chr.2.55#8"
   after: "[are]"
   why: "οὗτοι οἱ Κειναῖοι: a nominal clause, as Genesis 10:31."
@@ -1289,7 +1289,7 @@
 - word: "1chr.3.22#4"
   lemma: "Σαμαιά"
   tag: "N-PRI"
-  why: "Σαμαιά, son of Shecaniah, is Shemaiah (Hebrew); the Σαμαιά row is David's mighty man Shammah (2 Kingdoms 23:11). Since #197 Swete's Σαμαιά is its own lemma, Σαμαιά, apart from Σαμαίας."
+  why: "Σαμαιά, son of Σεχενιά in the line of Ἁνανιά (3:19-22) and father of Χαττούς and five more; the Σαμαιά row is Dauid's mighty man (2 Kingdoms 23:11). Since #197 Swete's Σαμαιά is its own lemma, Σαμαιά, apart from Σαμαίας."
 - word: "1chr.3.22#7"
   lemma: "Σαμαιά"
   tag: "N-PRI"
@@ -1305,7 +1305,7 @@
   why: "ὄνομα ἀδελφῆς αὐτῶν Ἑσηλεββών: verbless, as Genesis 36:39 (before the name, since the possessive moves)."
 - word: "1chr.4.22#14"
   subject: "he/she/it"
-  why: "καὶ ἀπέστρεψεν αὐτοὺς ἁβεδηρεὶν ἀθουκιείν: the two lowercase transliterations (Hebrew \"the things are ancient\") are no subject; the rules moved ἁβεδηρείν before the verb as its actor (rule fault ursinia-vff.66 (5), an N-OI word moved as subject). The verb's own open pronoun keeps the Greek order."
+  why: "καὶ ἀπέστρεψεν αὐτοὺς ἁβεδηρεὶν ἀθουκιείν: the two lowercase foreign words, left untranslated, are no subject; the rules moved ἁβεδηρείν before the verb as its actor (rule fault ursinia-vff.66 (5), an N-OI word moved as subject). The verb's own open pronoun keeps the Greek order."
 - word: "1chr.4.28#6"
   tag: "N-DSF"
   why: "ἐν Βηρσάβεε καὶ Σάμα καὶ Μωαλδὰ ...: the towns joined by καί are all governed by ἐν, places they resided in; the rules took them as the subject, with καί \"also\" (rule fault ursinia-vff.63 (2))."
@@ -1327,7 +1327,7 @@
 - word: "1chr.4.8#10"
   lemma: "γέννησις"
   tag: "N-NPF"
-  why: "καὶ γεννήσεις ἀδελφοῦ Ῥηχάβ: the noun (Hebrew \"the families of\"), not the verb \"you will beget\"."
+  why: "καὶ γεννήσεις ἀδελφοῦ Ῥηχάβ: the plural noun with a genitive after it (\"begettings of brother of\"), as γενέσεις οἰκιῶν in 4:21; not the verb \"you will beget\", for no one is addressed in the list."
 - word: "1chr.4.10#18"
   tag: "V-PAS-3S"
   why: "ἐὰν ... καὶ ἦν ἡ χείρ σου μετ’ ἐμοῦ: one of the conditions after ἐάν, ἦν for ᾖ as in later Greek; \"was\" read as a past statement inside the prayer. Scan to be checked for ᾖ."
@@ -1346,12 +1346,12 @@
 - word: "1chr.4.20#6"
   lemma: "Ἀνά"
   tag: "N-PRI"
-  why: "Ἀνά a son of Shimon (Hebrew Rinnah), the name, not the preposition (which opened speech). For the owner: Anah, the Horite's English, by rule 8."
+  why: "Ἀνά a son of Σεμιών, capitalized in a list of sons: the name, not the preposition (which opened speech). Glossed Ana, as Ἀνά of Genesis 36:2, the same Greek form."
 - word: "1chr.4.21#15"
   lemma: "ἐφράθ"
   tag: "N-OI"
   sense: ephrath
-  why: "Lowercase ἐφρὰθ ἁβάκ: transliterated Hebrew (the work of linen), not the place Ephrath."
+  why: "Lowercase ἐφρὰθ ἁβάκ after γενέσεις οἰκιῶν: foreign words left untranslated, describing the houses; not the place Ἐφράθ (2:19), which Swete capitalizes."
 - word: "1chr.4.23#1"
   after: "[are]"
   why: "οὗτοι κεραμεῖς: a nominal clause."
@@ -1369,7 +1369,7 @@
   why: "αὕτη κατάσχεσις αὐτῶν: a nominal clause."
 - word: "1chr.4.34#6"
   sense: name
-  why: "Ἰωσειὰ υἱὸς Ἀμασειά, a Simeonite (Hebrew Joshah), not King Josiah."
+  why: "Ἰωσειὰ υἱὸς Ἀμασειά, one of the rulers of Συμεών named in 4:34-38, not the king Ἰωσειά of 3:14."
 - word: "1chr.4.35#4"
   after: "[is]"
   why: "οὗτος υἱὸς Ἰσαβιά: a nominal clause."
@@ -1930,7 +1930,7 @@
     - ["and", 26]
     - ["fled;", 27]
     - ["and", 28]
-    - ["Philistines", [30, name, "ἀλλόφυλος"]]
+    - ["Phylistieim", [30, name, "ἀλλόφυλος"]]
     - ["came", 29]
     - ["and", 31]
     - ["resided", [32, reside, "κατοικέω"]]
@@ -1946,7 +1946,7 @@
     - ["heard", 2]
     - ["entire [things]", 7]
     - ["which", 8]
-    - ["Philistines", [10, name, "ἀλλόφυλος"]]
+    - ["Phylistieim", [10, name, "ἀλλόφυλος"]]
     - ["made", 9]
     - ["to Saoul", [11, unrendered], 12]
     - ["and", 13]
@@ -2082,7 +2082,7 @@
   why: "ἔστησεν αὐτόν: the word/covenant of 16:15-16 (λόγον, ὅρκον, masculine); \"him\" from a person of the verse before is not the referent. Open form."
 - word: "1chr.16.25#1"
   sense: because
-  why: "ὅτι in the psalm gives the reason for the praise (Hebrew ki), as in 2 Kingdoms 7; \"That great\" reads as a fragment."
+  why: "ὅτι in the psalm gives the reason for the praise (16:23 ᾄσατε τῷ κυρίῳ), as in 2 Kingdoms 7; \"That great\" reads as a fragment."
 - word: "1chr.16.25#2"
   after: "[is]"
   why: "ὅτι μέγας Κύριος is verbless: \"because great [is] [the] Lord\"."
@@ -2442,7 +2442,7 @@
     - ["of Ammon", [26, name, "Ἀμμών"]]
     - ["and", 27]
     - ["out of", 28]
-    - ["the Philistines", 29, [30, name, "ἀλλόφυλος"]]
+    - ["the Phylistieim", 29, [30, name, "ἀλλόφυλος"]]
     - ["and", 31]
     - ["out of", 32]
     - ["Amalek.", [33, name, "Ἀμαλήκ"]]
@@ -2627,7 +2627,7 @@
     - ["mother", 13]
     - ["of Ozom.", [14, name, "Ὀζόμ"]]
 - verse: "1chr.4.10"
-  why: "τοῦ μὴ ταπεινῶσαί με: με is the object of the infinitive (\"so as not to humble me\", Hebrew \"that it may not grieve me\"); the rules took it as the subject, \"of my not humbling\" (inf-subject-by-rule after a noun). καὶ ἦν ἡ χείρ σου is read as a condition (see the tag override's why, kept here)."
+  why: "τοῦ μὴ ταπεινῶσαί με: με is the object of the infinitive (\"so as not to humble me\"); the rules took it as the subject, \"of my not humbling\" (inf-subject-by-rule after a noun). καὶ ἦν ἡ χείρ σου is read as a condition (see the tag override's why, kept here)."
   literal:
     - ["And", 1]
     - ["Igabes", [3, name, "Ἰγαβής"]]
@@ -2663,7 +2663,7 @@
     - ["as many as", 36]
     - ["he/she/it requested.", 37]
 - verse: "1chr.4.14"
-  why: "ὅτι τέκτονες ἦσαν: the reason (\"because they were artisans\", the Hebrew valley of craftsmen); the rules gave \"that artisans were\", making the artisans a subject of an existential verb (rule fault: a plural anarthrous person noun right before εἰμί is its predicate, as the singular in rule 2a)."
+  why: "ὅτι τέκτονες ἦσαν: the reason (\"because they were artisans\"); the rules gave \"that artisans were\", making the artisans a subject of an existential verb (rule fault: a plural anarthrous person noun right before εἰμί is its predicate, as the singular in rule 2a)."
   literal:
     - ["And", 1]
     - ["Manathei", [2, name, "Μαναθεί"]]

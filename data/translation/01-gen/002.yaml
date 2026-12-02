@@ -1,9 +1,9 @@
 # yaml-language-server: $schema=../../schema/translation.schema.json
 # Genesis 2. Format: data/translation/README.md. Check: make gsb/lint
 
-- note: "**The divine name.** From 2:4 the Greek alternates between ὁ θεός, \"God\", and Κύριος ὁ θεός, \"the Lord God\". Κύριος without the article is the Septuagint's rendering of the divine name. Κύριος ὁ θεός is one segment, \"the Lord God\": the Greek article (before θεός) carries the English \"the\", moved to the front as English requires. **Differs from the Hebrew.** The Hebrew text has \"the LORD God\" (YHWH Elohim) throughout 2:4-3:23, but the Greek has plain ὁ θεός, \"God\", at 2:5, 7, 9, 19 and 21. The English follows the Greek in each verse. (From the translator's knowledge of the Hebrew.)"
+- note: "**The divine name.** From 2:4 the Greek alternates between ὁ θεός, \"God\", and Κύριος ὁ θεός, \"the Lord God\". Κύριος ὁ θεός is one segment, \"the Lord God\": the Greek article (before θεός) carries the English \"the\", moved to the front as English requires. The Greek has plain ὁ θεός, \"God\", at 2:5, 7, 9, 19 and 21, and the English follows the Greek in each verse."
 
-- note: "**ἄνθρωπος and Ἀδάμ.** The Greek says ὁ ἄνθρωπος, \"the human\", through 2:15, and Ἀδάμ, \"Adam\", from 2:16 on, while the Hebrew says ha-adam, \"the man\", in nearly all these places. We translate the Greek word in each place: ἄνθρωπος is always \"human\" (readable \"man\"), Ἀδάμ always \"Adam\". The Greek's article with the name (τῷ Ἀδάμ, τὸν Ἀδάμ) is aligned and left unrendered, as with \"God\"."
+- note: "**ἄνθρωπος and Ἀδάμ.** The Greek says ὁ ἄνθρωπος, \"the human\", through 2:15, and Ἀδάμ, \"Adam\", from 2:16 on. We translate the Greek word in each place: ἄνθρωπος is always \"human\" (readable \"man\"), Ἀδάμ always \"Adam\". The Greek's article with the name (τῷ Ἀδάμ, τὸν Ἀδάμ) is aligned and left unrendered, as with \"God\"."
 
 - note: "**Paradise.** The Septuagint calls the garden παράδεισος, a park or orchard. Both layers keep \"paradise\", so that the New Testament's paradise (Luke 23:43; 2 Corinthians 12:4; Revelation 2:7, \"the tree of the life which is in the paradise of God\") is visibly the same word. \"Garden\" is kept for κῆπος (John 18:1)."
 
@@ -21,7 +21,7 @@
     - ["were completed.", [2, complete, "συντελέω"]]
   readable: "And the heaven and the earth were completed, and all their adornment."
   notes:
-    - "**Differs from the Hebrew.** The Greek says πᾶς ὁ κόσμος αὐτῶν, \"all their adornment\" (their ordered array), where translations from the Hebrew have \"all their host\". κόσμος here is in its root sense (order, ornament, as in 1 Peter 3:3), not yet \"world\"."
+    - "The Greek says πᾶς ὁ κόσμος αὐτῶν, \"all their adornment\" (their ordered array). κόσμος here is in its root sense (order, ornament, as in 1 Peter 3:3), not yet \"world\": what heaven and earth are furnished with."
     - word: 2
       note: "The Greek puts the verb first (\"And were completed the heaven and the earth ...\"); English needs the subject first, so the verb moves to the end of the literal line."
 
@@ -50,7 +50,7 @@
         - ["he made.", [27, make]]
   readable: "And on the sixth day God completed his works that he had made, and he rested on the seventh day from all his works that he had made."
   notes:
-    - "**Differs from the Hebrew.** The Greek says God completed his works \"in the sixth day\"; the Hebrew text says \"on the seventh day\". In the Greek nothing is done on the seventh day except resting. (From the translator's knowledge of the Hebrew.)"
+    - "The Greek says God completed his works ἐν τῇ ἡμέρᾳ τῇ ἕκτῃ, \"in the sixth day\", and rested (κατέπαυσεν) on the seventh. In the Greek nothing is done on the seventh day except resting, and the English keeps both days as the Greek has them."
     - "**Quoted in the NT.** Hebrews 4:4 quotes 2:2b: Καὶ κατέπαυσεν ὁ θεὸς ἐν τῇ ἡμέρᾳ τῇ ἑβδόμῃ ἀπὸ πάντων τῶν ἔργων αὐτοῦ, \"And God rested in the seventh day from all his works\". Against Genesis, Hebrews names the subject ὁ θεός (taken from 2:2a), puts ἐν before the day (Genesis has a bare dative, \"on the seventh day\"), and stops before ὧν ἐποίησεν, \"which he made\". Otherwise the wording matches, and so does the English: \"rested\", \"seventh\", \"all his works\"."
     - word: 17
       note: "The second day phrase is a bare dative of time (τῇ ἡμέρᾳ), \"on\"; the first has ἐν, \"in\". The English keeps the difference."
@@ -81,7 +81,7 @@
         - ["to make.", [25, make]]
   readable: "And God blessed the seventh day and sanctified it, because in it he rested from all his works that God began to make."
   notes:
-    - "**Differs from the Hebrew.** \"which God began to make\" (ὧν ἤρξατο ὁ θεὸς ποιῆσαι): the Hebrew text has \"which God created to make\" or \"had created and made\" (bara' la'asot). (From the translator's knowledge of the Hebrew.)"
+    - "\"which God began to make\" (ὧν ἤρξατο ὁ θεὸς ποιῆσαι): ἄρχομαι, middle, with an infinitive is \"begin to\", as in Genesis 11:6 (τοῦτο ἤρξαντο ποιῆσαι, \"this they began to do\") and often in the New Testament (Matthew 4:17 ἤρξατο ὁ Ἰησοῦς κηρύσσειν)."
 
 - verse: 4
   status: draft
@@ -107,7 +107,7 @@
   readable: "This is the book of the genesis of heaven and earth, when it came to be, on the day that the Lord God made the heaven and the earth,"
   notes:
     - "**Quoted in the NT.** Matthew 1:1 opens Βίβλος γενέσεως Ἰησοῦ Χριστοῦ, the same two words as αὕτη ἡ βίβλος γενέσεως here (and in Genesis 5:1, \"the book of genesis of humans\"). Genesis has the article with βίβλος, Matthew does not; γενέσεως is anarthrous in both. With one gloss for each word Matthew will read \"[The] book of genesis of Jesus Christ\", visibly the title of this verse."
-    - "**Differs from the Hebrew.** The Hebrew text has \"These are the generations (toledot) of the heavens and the earth when they were created\"; the Greek has \"This [is] the book of genesis of heaven and earth, when it came to be\": a book, a singular verb, and γένεσις, \"genesis, coming-to-be\", the noun of γίνομαι. (From the translator's knowledge of the Hebrew.)"
+    - "The Greek has \"This [is] the book of genesis of heaven and earth, when it came to be\": a book (βίβλος), a singular verb (ἐγένετο), and γένεσις, \"genesis, coming-to-be\", the noun of γίνομαι. Matthew 1:1 opens with the same words, βίβλος γενέσεως."
     - word: 4
       note: "γένεσις, \"genesis\": origin, coming into being. Chosen over \"origin\" and \"generation\" because only the English loanword shows the link with the book's name and with Matthew 1:1; a decision for the owner."
     - word: 9
@@ -155,7 +155,7 @@
         - ["the earth;", [31, the], [32, earth]]
   readable: "and every green thing of the field before it came to be upon the earth, and all the grass of the field before it sprang up. For God had not rained upon the earth, and there was no man to work the earth;"
   notes:
-    - "**Differs from the Hebrew.** In the Greek, πᾶν χλωρόν and πάντα χόρτον are accusatives and read most naturally as further objects of ἐποίησεν in 2:4: God made the heaven and the earth \"and every green [thing] of [the] field before it came to be upon the earth\", that is, made the plants before they appeared. The Hebrew text has a separate clause: \"no bush of the field was yet in the land and no plant of the field had yet sprung up\". The Greek also has \"God\" where the Hebrew has \"the LORD God\". (From the translator's knowledge of the Hebrew.)"
+    - "In the Greek, πᾶν χλωρόν and πάντα χόρτον are accusatives and read most naturally as further objects of ἐποίησεν in 2:4: God made the heaven and the earth \"and every green [thing] of [the] field before it came to be upon the earth\", that is, made the plants before they appeared."
     - word: 4
       note: "ἀγροῦ has no article; English needs one, so it is supplied: \"of [the] field\" (also word 14). The \"of\" belongs to the genitive noun, so it is not bracketed; only the article is."
     - word: 6
@@ -179,7 +179,7 @@
     - ["of the earth.", [12, the], [13, earth]]
   readable: "But a spring was going up out of the earth and watering the whole face of the earth."
   notes:
-    - "**Differs from the Hebrew.** The Greek has πηγή, \"a spring\", where translations from the Hebrew have \"a mist\" or \"a stream\" ('ed)."
+    - "πηγή is \"a spring\", water rising from the ground (ἀνέβαινεν ἐκ τῆς γῆς), as αἱ πηγαὶ τῆς ἀβύσσου, \"the springs of the abyss\", in Genesis 7:11."
     - word: 3
       note: "Imperfects (ἀνέβαινεν, ἐπότιζεν): \"was going up ... was watering\", a continuing state, against the aorists around them."
 
@@ -214,7 +214,6 @@
   notes:
     - "**Quoted in the NT.** 1 Corinthians 15:45: Ἐγένετο ὁ πρῶτος ἄνθρωπος Ἀδὰμ εἰς ψυχὴν ζῶσαν, \"The first human, Adam, came to be into [a] living soul\". Paul's words match the Greek of the last clause, adding πρῶτος (\"first\") and the name Ἀδάμ, which Genesis does not use until 2:16; then he sets \"the last Adam\" against it, \"into [a] life-making spirit\". With the same glosses (\"human\", \"came to be into\", \"living soul\") the English shows exactly what Paul added."
     - "**Quoted in the NT.** ἐνεφύσησεν, \"he breathed into\", is the verb of John 20:22, where Jesus ἐνεφύσησεν on the disciples and says \"Receive the Holy Spirit\"; it occurs nowhere else in the New Testament. Both are rendered \"breathed\"."
-    - "**Differs from the Hebrew.** The Greek has \"God\" where the Hebrew has \"the LORD God\"; and \"dust from the earth\" (γῆ) cannot show the Hebrew play between adam (man) and adamah (ground). (From the translator's knowledge of the Hebrew.)"
     - word: 7
       note: "χοῦν is a second accusative in apposition, \"formed the human, dust\": he formed him as dust. Nothing is supplied."
     - word: 24
@@ -287,12 +286,12 @@
         - ["evil.", 35]
   readable: "And God further caused to spring up out of the earth every tree beautiful to see and good for food, and the tree of life in the midst of the paradise, and the tree for knowing what is known of good and evil."
   notes:
-    - "**Differs from the Hebrew.** ἔτι, \"further\", is not in the Hebrew text (also 2:19): the Greek presents the trees and animals of chapter 2 as made in addition to those of chapter 1. The Greek also has \"God\" where the Hebrew has \"the LORD God\". (From the translator's knowledge of the Hebrew.)"
+    - "ἔτι, \"further\" (also 2:19): the Greek presents the trees and animals of chapter 2 as made in addition to those of chapter 1."
     - "**Quoted in the NT.** \"The tree of the life\" (τὸ ξύλον τῆς ζωῆς) returns in Revelation 2:7 (\"the tree of the life, which is in the paradise of God\") and 22:2, 14, 19; the article with ζωή is kept in the literal layer so both read \"the tree of the life\"."
     - word: 24
       note: "ἐν μέσῳ τῷ παραδείσῳ: μέσῳ agrees with παραδείσῳ in the dative (\"in [the] midst, the paradise\"), so the \"of\" is supplied, unlike 3:3 where the genitive provides it."
     - word: 31
-      note: "The name of this tree differs between 2:9 and 2:17. Here: τοῦ εἰδέναι γνωστὸν καλοῦ καὶ πονηροῦ, \"of knowing [what is] known of good and evil\" (οἶδα, and the adjective γνωστός). At 2:17: τοῦ γινώσκειν καλὸν καὶ πονηρόν, \"of knowing good and evil\" (γινώσκω). The Hebrew has the same phrase, \"the knowledge of good and evil\", in both places. Both Greek verbs take \"know\"; the alignment shows which is which."
+      note: "The name of this tree differs between 2:9 and 2:17. Here: τοῦ εἰδέναι γνωστὸν καλοῦ καὶ πονηροῦ, \"of knowing [what is] known of good and evil\" (οἶδα, and the adjective γνωστός). At 2:17: τοῦ γινώσκειν καλὸν καὶ πονηρόν, \"of knowing good and evil\" (γινώσκω). Both Greek verbs take \"know\"; the alignment shows which is which."
 
 - verse: 10
   status: draft
@@ -318,7 +317,7 @@
     - word: 3
       note: "ἐκπορεύεται and ἀφορίζεται are present tense in the Greek, describing the river as it still is. The literal layer keeps them present (progressive, as the concordance renders the present)."
     - word: 13
-      note: "ἀρχάς, \"beginnings\": the heads or sources where each river begins. The first sense of ἀρχή is kept in the literal layer; the readable layer says \"sources\". Translations from the Hebrew have \"four heads\" or \"four rivers\"."
+      note: "ἀρχάς, \"beginnings\": the heads or sources where each river begins. The first sense of ἀρχή is kept in the literal layer; the readable layer says \"sources\"."
 
 - verse: 11
   status: draft
@@ -372,7 +371,7 @@
         - ["stone.", 15]
   readable: "And the gold of that land is good; and there is the carbuncle and the leek-green stone."
   notes:
-    - "**Differs from the Hebrew.** The Greek names ὁ ἄνθραξ, \"the carbuncle\" (a red gem), and ὁ λίθος ὁ πράσινος, \"the leek-green stone\", where translations from the Hebrew have \"bdellium and the onyx (or carnelian) stone\". (From the translator's knowledge of the Hebrew.) Identifying ancient gems is uncertain in both languages."
+    - "The Greek names ὁ ἄνθραξ, \"the carbuncle\" (a red gem; ἄνθραξ is first \"coal\", from its glow), and ὁ λίθος ὁ πράσινος, \"the leek-green stone\" (πράσινος from πράσον, \"leek\"). Identifying ancient gems is uncertain."
 
 - verse: 13
   status: draft
@@ -395,7 +394,7 @@
         - ["of Aithiopia.", [14, name, "Αἰθιοπία"]]
   readable: "And the name of the second river is Geon; this is the one that encircles all the land of Aithiopia."
   notes:
-    - "**Differs from the Hebrew.** The Greek says Αἰθιοπία, \"Aithiopia\", where the Hebrew has Cush; we translate the Greek name. (From the translator's knowledge of the Hebrew.)"
+    - "The Greek says Αἰθιοπία, \"Aithiopia\"; we render the Greek name (rule 8)."
 
 - verse: 14
   status: draft
@@ -422,7 +421,7 @@
         - ["Euphrates.", [18, name, "Εὐφράτης"]]
   readable: "And the third river is the Tigris; this is the one that goes opposite the Assyrioi. And the fourth river, this is the Euphrates."
   notes:
-    - "**Differs from the Hebrew.** The Greek gives the river its Greek name, Τίγρις, where the Hebrew has Hiddekel, and says it goes \"opposite [the] Assyrians\" where the Hebrew has \"east of Assyria\". (From the translator's knowledge of the Hebrew.)"
+    - "The river has its Greek name, Τίγρις, \"Tigris\", and goes κατέναντι Ἀσσυρίων, \"opposite [the] Assyrians\": κατέναντι with the genitive, and a people, not a land."
 
 - verse: 15
   status: draft
@@ -446,7 +445,7 @@
         - ["to guard.", 19]
   readable: "And the Lord God took the man whom he had formed and put him in the paradise, to work it and to guard it."
   notes:
-    - "**Differs from the Hebrew.** \"whom he formed\" is not in the Hebrew text here; the Greek repeats it from 2:8. (From the translator's knowledge of the Hebrew.)"
+    - "ὃν ἔπλασεν, \"whom he formed\", repeats the words of 2:8."
     - word: 17
       note: "αὐτόν is masculine because παράδεισος is; English \"it\", since the referent is a place."
     - word: 19
@@ -470,9 +469,9 @@
   readable: "And the Lord God commanded Adam, saying, “From every tree in the paradise you may freely eat,"
   notes:
     - word: 7
-      note: "First use of Ἀδάμ, \"Adam\". The Hebrew has ha-adam, \"the man\", here; the Greek makes the word a name from this point (chapter note)."
+      note: "First use of Ἀδάμ, \"Adam\": the Greek makes the word a name from this point (chapter note)."
     - word: 16
-      note: "βρώσει φάγῃ, \"with eating you will eat\": a Greek imitation of the Hebrew emphatic infinitive (\"eating you may eat\"). The literal layer keeps it; the readable layer says \"freely eat\"."
+      note: "βρώσει φάγῃ, \"with eating you will eat\": a dative of the verb's own noun (βρῶσις) beside the verb, which strengthens it; the same pattern as θανάτῳ ἀποθανεῖσθε in 2:17. The literal layer keeps it; the readable layer says \"freely eat\"."
 
 - verse: 17
   status: draft
@@ -500,11 +499,11 @@
         - ["you will die.", 22]
   readable: "but from the tree of knowing good and evil, you shall not eat from it; for on whatever day you eat from it, you shall surely die.”"
   notes:
-    - "**Differs from the Hebrew.** The Greek switches to the plural here (φάγεσθε, φάγησθε, ἀποθανεῖσθε: \"you\" all), though the woman has not yet been made; the Hebrew text keeps the singular. English \"you\" cannot show this, so it is noted. (From the translator's knowledge of the Hebrew.)"
+    - "The Greek switches to the plural here (φάγεσθε, φάγησθε, ἀποθανεῖσθε: \"you\" all), though the woman has not yet been made. English \"you\" cannot show this, so it is noted."
     - word: 16
       note: "ἄν after a relative makes it indefinite: \"on which ever day\", readable \"on whatever day\"."
     - word: 21
-      note: "θανάτῳ ἀποθανεῖσθε, \"by death you will die\", another imitation of the Hebrew emphatic infinitive. The readable layer bends it to \"you shall surely die\"; the serpent repeats the phrase in 3:4."
+      note: "θανάτῳ ἀποθανεῖσθε, \"by death you will die\", the same pattern as βρώσει φάγῃ in 2:16: the dative of the noun strengthens its verb. The readable layer bends it to \"you shall surely die\"; the serpent repeats the phrase in 3:4."
 
 - verse: 18
   status: draft
@@ -529,7 +528,7 @@
         - ["him.", 16]
   readable: "And the Lord God said, “It is not good for the man to be alone; let us make for him a helper corresponding to him.”"
   notes:
-    - "**Differs from the Hebrew.** The Greek has ποιήσωμεν, \"let us make\" (plural, like 1:26), where the Hebrew text has \"I will make\". (From the translator's knowledge of the Hebrew.)"
+    - "The Greek has ποιήσωμεν, \"let us make\": a first-person plural hortatory subjunctive, like ποιήσωμεν in 1:26."
     - word: 15
       note: "κατ’ αὐτόν, \"according to him\", the κατά of 1:26 (\"according to our image\"): a helper that corresponds to him. The readable layer says \"corresponding to him\"."
 
@@ -578,7 +577,7 @@
         - ["name.", 40]
   readable: "And God further formed out of the earth all the beasts of the field and all the birds of heaven, and brought them to Adam to see what he would call them; and whatever Adam called it, a living soul, this was its name."
   notes:
-    - "**Differs from the Hebrew.** As in 2:9, the Greek adds ἔτι, \"further\", and has \"God\" where the Hebrew has \"the LORD God\". (From the translator's knowledge of the Hebrew.)"
+    - "As in 2:9, the Greek has ἔτι, \"further\"."
     - word: 28
       note: "καλέσει is future (\"he will call\") inside past narrative: Greek keeps the tense of the original thought. The readable layer says \"would call\"."
     - word: 37
@@ -640,9 +639,9 @@
         - ["it.", 21]
   readable: "And God cast a trance upon Adam, and he slept; and he took one of his sides and filled up flesh in its place."
   notes:
-    - "**Differs from the Hebrew.** The Greek has ἔκστασις, \"a trance\" (a standing outside oneself), where translations from the Hebrew have \"a deep sleep\"; and \"God\" where the Hebrew has \"the LORD God\". ἔκστασις is the word of Acts 10:10 and 11:5, Peter's trance. (From the translator's knowledge of the Hebrew.)"
+    - "The Greek has ἔκστασις, \"a trance\" (a standing outside oneself, from ἐξίστημι). ἔκστασις is the word of Acts 10:10 and 11:5, Peter's trance."
     - word: 15
-      note: "πλευρά, \"side\" (also \"rib\"). \"Side\" is chosen because John 19:34 uses the same word for the side of Jesus pierced on the cross, and one gloss keeps that old connection visible; the Hebrew word (tsela') is \"side\" elsewhere too. A decision for the owner."
+      note: "πλευρά, \"side\" (also \"rib\"). \"Side\" is chosen because John 19:34 uses the same word for the side of Jesus pierced on the cross, and one gloss keeps that old connection visible. A decision for the owner."
     - word: 21
       note: "αὐτῆς is feminine, agreeing with πλευρά; English \"it\"."
 
@@ -703,7 +702,7 @@
         - ["[one]."]
   readable: "And Adam said, “This now is bone out of my bones and flesh out of my flesh; this one shall be called Woman, because out of her husband this one was taken.”"
   notes:
-    - "**Differs from the Hebrew.** The Hebrew plays on ish (man) and ishshah (woman); the Greek γυνή and ἀνήρ are unrelated words, and the Greek adds αὐτῆς: \"out of her man\", where the Hebrew has \"out of man\". (From the translator's knowledge of the Hebrew.)"
+    - "ἐκ τοῦ ἀνδρὸς αὐτῆς, \"out of her man\": the Greek has the possessive αὐτῆς, and the English keeps it."
     - word: 17
       note: "αὕτη (twice) is the demonstrative \"this [one]\", not \"she\", in both layers (owner's rule). The neuter τοῦτο at the start (\"This now [is] bone\") is also a demonstrative."
 
@@ -743,7 +742,7 @@
       - **Ephesians 5:31:** ἀντὶ τούτου ("in place of this") for ἕνεκεν τούτου, then as Mark (προσκολληθήσεται πρὸς τὴν γυναῖκα αὐτοῦ), keeping αὐτοῦ after "father" but not after "mother".
 
       All four have οἱ δύο, "the two", from the Greek of Genesis.
-    - "**Differs from the Hebrew.** οἱ δύο, \"the two\", is not in the Hebrew text, which says \"and they shall become one flesh\". The New Testament quotations all follow the Greek. (From the translator's knowledge of the Hebrew.)"
+    - "οἱ δύο, \"the two\", the subject of ἔσονται; all four New Testament quotations keep it (note above)."
     - word: 4
       note: "ἄνθρωπος, \"[a] human\", not ἀνήρ \"man\": the literal layer keeps the general word; the readable layer says \"a man\", which the context (\"his woman\") requires."
     - word: 13
@@ -767,7 +766,6 @@
         - ["they were not being ashamed.", 14, [15, ashamed, "αἰσχύνω"]]
   readable: "And the two were naked, both Adam and his wife, and they were not ashamed."
   notes:
-    - "**Differs from the Hebrew.** The Hebrew plays on arummim (naked, here) and arum (crafty, of the serpent in 3:1); the Greek γυμνοί and φρονιμώτατος are unrelated. The Greek also names Adam where the Hebrew has \"the man\". (From the translator's knowledge of the Hebrew.)"
     - word: 15
       note: "ᾐσχύνοντο is imperfect: \"were not being ashamed\", a continuing state, in the literal layer."
     - word: 6

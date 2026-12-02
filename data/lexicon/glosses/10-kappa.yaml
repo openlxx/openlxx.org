@@ -47,9 +47,10 @@
 
 - lemma: "κάβος"
   senses:
-    - sense: kab
-      gloss: ["kab", "kabs"]
-      why: "(LXX, supplied.) A dry measure, the Hebrew qab: τέταρτον τοῦ κάβου κόπρου περιστερῶν (4 Kingdoms 6:25), sold in the famine of Samaria. Traditional English kab."
+    - sense: kabos
+      plural: "kaboi"
+      gloss: ["kabos", "kaboi"]
+      why: "(LXX, supplied.) A dry measure, declined as a Greek noun (τοῦ κάβου): τέταρτον τοῦ κάβου κόπρου περιστερῶν πέντε ἀργυρίου (4 Kingdoms 6:25), sold in the famine of Samaria. The Greek declines it as its own word, so the English keeps the whole Greek word, transliterated by the #182 scheme: kabos, plural kaboi, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\")."
 
 - lemma: "κἀγώ"
   senses:
@@ -96,7 +97,7 @@
     - sense: kadesim
       plural: "kadesim"
       gloss: ["kadesim"]
-      why: "(LXX, supplied.) A Hebrew word (qedeshim, the cult prostitutes) kept untranslated and lowercase: τὸν οἶκον τῶν καδησείμ (4 Kingdoms 23:7). Transliterated by its sound, ει written i."
+      why: "(LXX, supplied.) A foreign word kept untranslated and lowercase: καθεῖλεν τὸν οἶκον τῶν καδησεὶμ τῶν ἐν τῷ οἴκῳ Κυρίου, οὗ αἱ γυναῖκες ὕφαινον ἐκεῖ χεττιεὶν τῷ ἄλσει (4 Kingdoms 23:7), those whose house in the house of the Lord Josiah pulled down. Transliterated by its sound, ει written i."
 
 - lemma: "κάδιον"
   senses:
@@ -140,7 +141,7 @@
     - sense: pulling-down
       dative: "by"
       gloss: ["pulling down", "pullings down"]
-      why: "A taking down, pulling down, demolition (Exodus 23:24 καθαιρέσει καθελεῖς, \"with pulling down you will take down\", the Hebrew infinitive absolute in Greek dress; 2 Corinthians 10:4, 8; 13:10). The noun of καθαιρέω \"take down\"."
+      why: "A taking down, pulling down, demolition (Exodus 23:24 καθαιρέσει καθελεῖς, \"with pulling down you will take down\", the cognate dative, beside συντρίβων συντρίψεις in the same verse; 2 Corinthians 10:4, 8; 13:10). The noun of καθαιρέω \"take down\"."
 
 - lemma: "καθαιρέω"
   senses:
@@ -252,7 +253,7 @@
     - sense: nail-down
       verb: ["nail down", "nailed down", "nailed down"]
       gloss: ["nail down", "nailed down", "nails down", "nailing down"]
-      why: "(LXX, supplied.) To nail fast (κατά + ἧλος \"nail\"): καθήλωσον ἐκ τοῦ φόβου σου τὰς σάρκας μου (Psalm 118:120, the Hebrew \"my flesh shudders\"). Kept apart from διηλόω."
+      why: "(LXX, supplied.) To nail fast (κατά + ἧλος \"nail\"): καθήλωσον ἐκ τοῦ φόβου σου τὰς σάρκας μου, ἀπὸ γὰρ τῶν κριμάτων σου ἐφοβήθην (Psalm 118:120), the flesh fixed fast by fear. Kept apart from διηλόω."
 
 - lemma: "κάθημαι"
   senses:
@@ -555,7 +556,7 @@
   senses:
     - sense: malignity
       gloss: ["malignity"]
-      why: "Bad character, malice of disposition (κακός + ἦθος): τῷ τῆς κακοηθείας ψευδεῖ παραλογισμῷ (Esther E:6); Romans 1:29. \"Malignity\" as the KJV at Romans 1:29; \"malice\" is πονηρία's."
+      why: "Bad character, malice of disposition (κακός + ἦθος): τῷ τῆς κακοηθείας ψευδεῖ παραλογισμῷ (Esther E:6); Romans 1:29, in a list of vices beside δόλου. \"Malignity\", an evil disposition, keeps the ἦθος in the word; \"malice\" is πονηρία's."
 
 - lemma: "κακολογέω"
   senses:
@@ -618,7 +619,7 @@
     - sense: malefactor
       person: true
       gloss: ["malefactor", "malefactors"]
-      why: "An evildoer, criminal (κακός + ἔργον): εὑρίσκομεν οὐ κακούργους ὄντας (Esther E:15); Luke 23:32-33, 39. \"Malefactor\" as the KJV at Luke 23:32."
+      why: "An evildoer, criminal (κακός + ἔργον): εὑρίσκομεν οὐ κακούργους ὄντας (Esther E:15); Luke 23:32-33, 39, the two led out with Jesus to be put to death. \"Malefactor\", the evildoer under sentence, as Luke uses the word."
 
 - lemma: "κακουχέω"
   senses:
@@ -760,7 +761,7 @@
   senses:
     - sense: lid
       gloss: ["lid", "lids"]
-      why: "(LXX, supplied.) A cover, lid (καλύπτω): one of the bronze utensils of the altar (Exodus 27:3; 38), where the Hebrew has the pots for its ashes; also the lids of the lampstand's lamps. \"Lid\" keeps it apart from κάλυμμα \"cover\"."
+      why: "(LXX, supplied.) A cover, lid (καλύπτω): one of the bronze utensils of the altar, καὶ τὸν καλυπτῆρα αὐτοῦ καὶ τὰς φιάλας αὐτοῦ (Exodus 27:3; 38), beside its bowls and flesh-hooks; also the lids of the lampstand's lamps. \"Lid\" keeps it apart from κάλυμμα \"cover\"."
 
 - lemma: "καλύπτω"
   senses:
@@ -976,7 +977,7 @@
     - sense: karasim
       plural: "karasim"
       gloss: ["karasim"]
-      why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: καὶ τὰ θαραφεὶν καὶ τὰ εἴδωλα καὶ τὰ καρασείμ (2 Chronicles 35:19a), among the things Josiah burned; the parallel 4 Kingdoms 23:24 has τὰ προσοχθίσματα. The Greek does not translate it, so the English transliterates it (ει as i), as γάρεμ \"garem\". For the owner: the Hebrew word behind it is uncertain."
+      why: "(LXX, supplied.) A foreign word kept in Greek letters, lowercase in Swete, indeclinable: καὶ τὰ θαραφεὶν καὶ τὰ εἴδωλα καὶ τὰ καρασείμ (2 Chronicles 35:19a), among the things Josiah burned; the parallel 4 Kingdoms 23:24 has τὰ προσοχθίσματα. The Greek does not translate it, so the English transliterates it (ει as i), as γάρεμ \"garem\". For the owner: the Greek gives it no meaning beyond the list it stands in."
 
 - lemma: "Καραφά"
   senses:
@@ -1143,7 +1144,7 @@
   senses:
     - sense: cotton
       gloss: ["cotton"]
-      why: "(LXX, supplied.) Made of κάρπασος, fine cotton or flax (the Hebrew karpas): βυσσίνοις καὶ καρπασίνοις τεταμένοις (Esther 1:6), hangings of linen and cotton."
+      why: "(LXX, supplied.) Made of κάρπασος, fine cotton or flax, a word Greek writers use of a fine fabric: βυσσίνοις καὶ καρπασίνοις τεταμένοις (Esther 1:6), hangings of linen and cotton."
 
 - lemma: "κάρπιμος"
   senses:
@@ -1245,7 +1246,7 @@
   senses:
     - sense: little-nut
       gloss: ["little nut", "little nuts"]
-      why: "(LXX, supplied.) A little nut, diminutive of κάρυον \"nut\": the lampstand's bowls are figured like little nuts, ἐκτετυπωμένοι καρυίσκους (Exodus 25:33-34), where the Hebrew has almond blossoms."
+      why: "(LXX, supplied.) A little nut, diminutive of κάρυον \"nut\": the lampstand's bowls are figured like little nuts, κρατῆρες ἐκτετυπωμένοι καρυίσκους (Exodus 25:33-34), beside σφαιρωτὴρ καὶ κρίνον."
 
 - lemma: "καρυωτός"
   senses:
@@ -1308,7 +1309,7 @@
   senses:
     - sense: according-to
       gloss: ["according to"]
-      why: "With the accusative: standard or correspondence, \"according to\": κατὰ γένος \"according to kind\", κατ’ εἰκόνα \"according to [the] image\" (Genesis 1:26-27), βοηθὸς κατ’ αὐτόν \"a helper according to him\" (2:18). Translations from the Hebrew say \"in our image\"; the Greek preposition says \"according to\"."
+      why: "With the accusative: standard or correspondence, \"according to\": κατὰ γένος \"according to kind\", κατ’ εἰκόνα \"according to [the] image\" (Genesis 1:26-27), βοηθὸς κατ’ αὐτόν \"a helper according to him\" (2:18). The Greek preposition says \"according to\", and the literal layer keeps it; \"in\" would be ἐν."
     - sense: along
       gloss: ["along"]
       why: "With the accusative of space: along, across (Genesis 1:20, birds flying along the firmament; Luke 8:39, \"throughout the city\")."
@@ -1850,7 +1851,7 @@
   senses:
     - sense: overtake
       gloss: ["overtake", "overtook", "overtaken", "overtakes", "overtaking"]
-      why: "To seize, lay hold of, overtake. John uses the verb again in 12:35 of darkness against the light (ἵνα μὴ σκοτία ὑμᾶς καταλάβῃ, \"so that darkness may not overtake you\"), so 1:5 takes the same gloss. \"Comprehend\" (KJV) belongs to the middle voice (\"perceive\", Acts 4:13), which becomes its own sense."
+      why: "To seize, lay hold of, overtake. John uses the verb again in 12:35 of darkness against the light (ἵνα μὴ σκοτία ὑμᾶς καταλάβῃ, \"so that darkness may not overtake you\"), so 1:5 takes the same gloss. \"Comprehend\" belongs to the middle voice (\"perceive\", Acts 4:13; 10:34), which becomes its own sense."
     - sense: lay-over
       verb: ["lay over", "laid over", "laid over"]
       dative: "with"
@@ -2061,7 +2062,7 @@
   senses:
     - sense: consider
       gloss: ["consider", "considered", "considers", "considering"]
-      why: "To look closely at, consider (Matthew 7:3; Hebrews 3:1). Genesis 3:6 τοῦ κατανοῆσαι, \"to consider\", where translations from the Hebrew have \"to make one wise\"."
+      why: "To look closely at, consider (Matthew 7:3; Hebrews 3:1). Genesis 3:6 ὡραῖόν ἐστιν τοῦ κατανοῆσαι, \"it is beautiful to consider\", beside ἀρεστὸν τοῖς ὀφθαλμοῖς ἰδεῖν: the tree pleasing to the eyes and fine to look at closely."
 
 - lemma: "κατανίστημι"
   senses:
@@ -2544,7 +2545,7 @@
   senses:
     - sense: dismay
       gloss: ["dismay", "dismayed", "dismays", "dismaying"]
-      why: "(LXX, supplied.) To hurry away, put in alarm (κατά + σπουδάζω): ἀπὸ προσώπου αὐτοῦ κατασπουδασθῶ (Job 23:15), where the Hebrew has \"I am dismayed at his presence\". \"Dismay\" because σπουδάζω (in Job) has \"agitate\", ταχύνω \"hurry\" and σπεύδω \"hasten\"."
+      why: "(LXX, supplied.) To hurry away, put in alarm (κατά + σπουδάζω): ἀπὸ προσώπου αὐτοῦ κατασπουδασθῶ· κατανοήσω, καὶ πτοηθήσομαι ἐξ αὐτοῦ (Job 23:14 in Swete), beside πτοηθήσομαι \"I will be terrified\". \"Dismay\" because σπουδάζω (in Job) has \"agitate\", ταχύνω \"hurry\" and σπεύδω \"hasten\"."
 
 - lemma: "καταστασιάζω"
   senses:
@@ -2615,7 +2616,7 @@
     - sense: lay-bare
       verb: ["lay bare", "laid bare", "laid bare"]
       gloss: ["lay bare", "laid bare", "lays bare", "laying bare"]
-      why: "To drag down, strip, plunder: ὅτι ἐγὼ κατέσυρα τὸν Ἠσαύ, ἀνεκάλυψα τὰ κρυπτὰ αὐτῶν (Jeremiah 49:10), the Hebrew \"I have stripped Esau bare\". \"Lay bare\" for the stripping; \"drag\" is ἕλκω's, \"strip\" περισύρω's. Luke 12:58 \"drag (to the judge)\" will be its own sense. (LXX form supplied.)"
+      why: "To drag down, strip, plunder: ὅτι ἐγὼ κατέσυρα τὸν Ἠσαύ, ἀνεκάλυψα τὰ κρυπτὰ αὐτῶν (Jeremiah 49:10), paired with ἀνεκάλυψα \"I uncovered\". \"Lay bare\" for the stripping; \"drag\" is ἕλκω's, \"strip\" περισύρω's. Luke 12:58 \"drag (to the judge)\" will be its own sense. (LXX form supplied.)"
 
 - lemma: "κατασφάζω"
   senses:
@@ -2799,7 +2800,7 @@
     - sense: despise
       genitive: ""
       gloss: ["despise", "despised", "despises", "despising"]
-      why: "To think down on, despise (Genesis 27:12 ἔσομαι ἐναντίον αὐτοῦ ὡς καταφρονῶν, \"as despising\", where the Hebrew has \"as a mocker\"; Matthew 6:24; Hebrews 12:2). (LXX form supplied.)"
+      why: "To think down on, despise (Genesis 27:12 ἔσομαι ἐναντίον αὐτοῦ ὡς καταφρονῶν, \"as despising\", Jacob fearing to seem to make light of his father; Matthew 6:24; Hebrews 12:2). (LXX form supplied.)"
 
 - lemma: "καταφρονητής"
   senses:
@@ -3138,7 +3139,7 @@
   senses:
     - sense: establishment
       gloss: ["establishment", "establishments"]
-      why: "(LXX, supplied.) A setting upright, making firm (κατορθόω): the name of the right-hand pillar of the temple, ἐκάλεσεν τὸ ὄνομα τοῦ ἐκ δεξιῶν Κατόρθωσις, καὶ τὸ ὄνομα τοῦ ἐξ ἀριστερῶν Ἰσχύς (2 Chronicles 3:17), where the Hebrew names are Jachin and Boaz. The Greek translates the names, so the English does too, as ἰσχύς \"strength\" beside it."
+      why: "(LXX, supplied.) A setting upright, making firm (κατορθόω): the name of the right-hand pillar of the temple, ἐκάλεσεν τὸ ὄνομα τοῦ ἐκ δεξιῶν Κατόρθωσις, καὶ τὸ ὄνομα τοῦ ἐξ ἀριστερῶν Ἰσχύς (2 Chronicles 3:17). The Greek gives the pillars names that are words, so the English translates them, as ἰσχύς \"strength\" beside it."
 
 - lemma: "κατορύσσω"
   senses:
@@ -3154,7 +3155,7 @@
       intransitive: true
       verb: ["dance in triumph", "danced in triumph", "danced in triumph"]
       gloss: ["dance in triumph", "danced in triumph", "dances in triumph", "dancing in triumph"]
-      why: "(LXX, supplied.) To dance over, dance in triumph over someone, and so treat with contempt (κατά + ὀρχέομαι \"dance\"): ἐπιβλέψονται πρὸς μὲ ἀνθ’ ὧν κατωρχήσαντο (Zechariah 12:10), where the Hebrew has \"whom they pierced\" (read as \"danced\"). John 19:37 and Revelation 1:7 quote this verse after the Hebrew, ἐξεκέντησαν \"pierced\" (rule 18). \"Dance in triumph\" keeps ὀρχέομαι's \"dance\"; \"mock\" is ἐμπαίζω's."
+      why: "(LXX, supplied.) To dance over, dance in triumph over someone, and so treat with contempt (κατά + ὀρχέομαι \"dance\"): ἐπιβλέψονται πρὸς μὲ ἀνθ’ ὧν κατωρχήσαντο (Zechariah 12:10), and then κόψονται ἐπ’ αὐτὸν κοπετόν, mourning him they had danced over. John 19:37 and Revelation 1:7 give these words with ἐξεκέντησαν \"pierced\" (rule 18). \"Dance in triumph\" keeps ὀρχέομαι's \"dance\"; \"mock\" is ἐμπαίζω's."
 
 - lemma: "κατοχεύω"
   senses:
@@ -3267,7 +3268,7 @@
   senses:
     - sense: kaphudeth
       gloss: ["kaphudeth"]
-      why: "(LXX, supplied.) A Hebrew word kept in Greek letters, lowercase in Swete, indeclinable: καὶ καφουδὴθ χρυσοῖ εἴκοσι (2 Esdras 8:27, Ezra 8:27), the gold vessels Ezra weighed out; the Hebrew word is usually taken as \"bowls\". The Greek does not translate it, so the English transliterates it, as χαββά."
+      why: "(LXX, supplied.) A foreign word kept in Greek letters, lowercase in Swete, indeclinable: καὶ καφουδὴθ χρυσοῖ εἴκοσι (2 Esdras 8:27, Ezra 8:27), twenty gold vessels among those Ezra weighed out, beside σκεύη χαλκοῦ. The Greek does not translate it, so the English transliterates it, as χαββά."
 
 - lemma: "Καχούρ"
   senses:
@@ -3407,7 +3408,7 @@
   senses:
     - sense: kiradas
       gloss: ["kiradas"]
-      why: "(LXX, supplied.) ἐπ’ ἀνθρώπους κειράδας (Jeremiah 48:36), printed lowercase, where the Hebrew has \"the men of Kir-heres\"; taken as a Hebrew word in Greek letters, indeclinable, and transliterated (Greek ει written i). Unsure; for the owner: perhaps a name, Kir-heres."
+      why: "(LXX, supplied.) ἐπ’ ἀνθρώπους κειράδας (Jeremiah 48:36), printed lowercase; taken as an untranslated word, indeclinable, and transliterated (Greek ει written i). Unsure; for the owner: perhaps a name, since 48:31 in the same lament has ἐπ’ ἄνδρας Κεὶρ Ἅδας."
 
 - lemma: "κειρία"
   senses:
@@ -3711,7 +3712,7 @@
       why: "A little head (κεφαλή), the capital of a column: the gold capitals of the veil's columns and the silver capitals of the court's (Exodus 26:32, 37; 27:17; 36-38). The roll of a book (Hebrews 10:7 ἐν κεφαλίδι βιβλίου, from Psalm 39:8) will be its own sense. Tabernacle term."
     - sense: volume
       gloss: ["volume", "volumes"]
-      why: "(LXX sense.) A roll of writing, the knob-ended scroll: εὑρέθη ... κεφαλὶς μία, καὶ τοῦτο γεγραμμένον ἐν αὐτῇ (2 Esdras 6:2); ἐν κεφαλίδι βιβλίου (Psalm 39:8, quoted Hebrews 10:7, KJV \"in the volume of the book\"). \"Volume\" (KJV) because βιβλίον has \"scroll\". Chosen by form row."
+      why: "(LXX sense.) A roll of writing, the knob-ended scroll (κεφαλή \"head\"): εὑρέθη ... κεφαλὶς μία, καὶ τοῦτο γεγραμμένον ἐν αὐτῇ (2 Esdras 6:2); ἐν κεφαλίδι βιβλίου (Psalm 39:8, quoted Hebrews 10:7). \"Volume\", in its old sense of a roll, because βιβλίον has \"scroll\". Chosen by form row."
 
 - lemma: "Κεφειρά"
   senses:
@@ -3723,7 +3724,7 @@
   senses:
     - sense: kephphures
       gloss: ["kephphures"]
-      why: "(LXX, supplied.) κεφφουρῆς χρυσοῖ τριάκοντα (2 Esdras 1:10): the Hebrew kephore, bowls, transliterated and left untranslated by the Greek, printed lowercase by Swete. Transliterated like αἰλάμ \"ailam\"."
+      why: "(LXX, supplied.) κεφφουρῆς χρυσοῖ τριάκοντα καὶ ἀργυροῖ ἕξ (2 Esdras 1:10): an untranslated foreign word for vessels of gold and silver in the list of the temple vessels, printed lowercase by Swete. Transliterated like αἰλάμ \"ailam\"."
 
 - lemma: "Κεχάρ"
   senses:
@@ -3913,7 +3914,7 @@
   senses:
     - sense: lyre
       gloss: ["lyre", "lyres"]
-      why: "(LXX, supplied.) A stringed instrument, the Hebrew kinnor taken into Greek: νάβλα καὶ τύμπανον καὶ αὐλὸς καὶ κινύρα before the prophets (1 Kingdoms 10:5). \"Lyre\" keeps it apart from κιθάρα \"harp\" and νάβλα \"lute\"."
+      why: "(LXX, supplied.) A stringed instrument, a foreign word taken into Greek and declined: νάβαλ καὶ τύμπανον καὶ αὐλὸς καὶ κινύρα before the prophets (1 Kingdoms 10:5). \"Lyre\" keeps it apart from κιθάρα \"harp\" and νάβλα \"lute\"."
 
 - lemma: "κίων"
   senses:
@@ -3950,7 +3951,7 @@
   senses:
     - sense: wailing-place
       gloss: ["Wailing-place", "Wailing-places"]
-      why: "(LXX, supplied.) A place of wailing (κλαυθμός \"wailing\"), the Greek's translation of the Hebrew place name Bochim, \"weepers\": the angel went up ἐπὶ τὸν Κλαυθμῶνα (Judges 2:1), and the people named the place Κλαυθμῶνες, \"Wailing-places\" (2:5), the plural as the Greek has it. Swete prints the capital, as for a name; the English translates it as the Greek does, like Σκηναί \"Tents\". For the owner: traditional English Bochim."
+      why: "(LXX, supplied.) A place of wailing (κλαυθμός \"wailing\", with the place ending -ών as in ἀμπελών): the angel went up ἐπὶ τὸν Κλαυθμῶνα (Judges 2:1), and the people named the place Κλαυθμῶνες, \"Wailing-places\" (2:5), the plural as the Greek has it. Swete prints the capital, as for a name; the Greek gives a name that is a word, so the English translates it, like Σκηναί \"Tents\"."
 
 - lemma: "κλάσμα"
   senses:
@@ -4079,13 +4080,13 @@
   senses:
     - sense: region
       gloss: ["region", "regions"]
-      why: "(LXX form supplied.) A tract, region (Romans 15:23; 2 Corinthians 11:10; Galatians 1:21). Swete prints ἀπὸ τῶν κλιμάτων σου οὐκ ἐξέκλινα (Psalm 118:102), where the sense and the Hebrew want κριμάτων \"judgments\": Vaticanus has a likely scribal slip, kept and translated as printed. For the owner."
+      why: "(LXX form supplied.) A tract, region (Romans 15:23; 2 Corinthians 11:10; Galatians 1:21). Swete prints ἀπὸ τῶν κλιμάτων σου οὐκ ἐξέκλινα, ὅτι σὺ ἐνομοθέτησάς μοι (Psalm 118:102), where the sense wants κριμάτων \"judgments\", the psalm's own word (118:120 ἀπὸ γὰρ τῶν κριμάτων σου): Vaticanus has a likely scribal slip, kept and translated as printed. For the owner."
 
 - lemma: "κλίνη"
   senses:
     - sense: bed
       gloss: ["bed", "beds"]
-      why: "A couch, bed (Genesis 48:2 ἐκάθισεν ἐπὶ τὴν κλίνην, Israel sat up on the bed; 47:31 in the Hebrew; Matthew 9:2, 6; Mark 4:21). (LXX form supplied.)"
+      why: "A couch, bed (Genesis 48:2 ἐκάθισεν ἐπὶ τὴν κλίνην, Israel sat up on the bed; Matthew 9:2, 6; Mark 4:21). (LXX form supplied.)"
 
 - lemma: "κλίνω"
   senses:
@@ -4258,7 +4259,7 @@
   senses:
     - sense: kothon
       gloss: ["kothon", "kothons"]
-      why: "(LXX, supplied.) κοθωνοὶ τῶν ἱερέων ἑκατόν (2 Esdras 2:69), where the Hebrew has \"priests' tunics\" (kuttonet): the Hebrew word transliterated with a Greek plural ending (χοθωνώθ in the parallel, Nehemiah 7:70, 72). Transliterated, kothon. Unsure: it may be meant as the Greek κώθων, a cup. For the owner."
+      why: "(LXX, supplied.) κοθωνοὶ τῶν ἱερέων ἑκατόν (2 Esdras 2:69), last in the gifts of gold and silver for the work: a word with a Greek plural ending, either an untranslated word for something of the priests' or the Greek κώθων, a cup. In the parallel list Swete prints μεχωνὼθ τῶν ἱερέων (2 Esdras 17:70, 72), the reading of B; his apparatus gives χοθωνωθ for ℵ^c.a and A (at 17:72, ℵ^c.a in the margin), a spelling that stands between the two (Swete vol. 2, leaf 216). Transliterated, kothon. Unsure. For the owner."
 
 - lemma: "κοιλάς"
   senses:
@@ -4331,7 +4332,7 @@
     - sense: partner
       person: true
       gloss: ["partner", "partners"]
-      why: "A sharer, companion (Luke 5:10; 2 Corinthians 8:23): καὶ ἐποίησαν κοινωνούς (4 Kingdoms 17:11), where the Hebrew has evil things."
+      why: "A sharer, companion (Luke 5:10; 2 Corinthians 8:23): καὶ ἐποίησαν κοινωνοὺς καὶ ἐχάραξαν τοῦ παροργίσαι τὸν κύριον (4 Kingdoms 17:11), among the deeds on the high places, the Greek word in its own sense."
 
 - lemma: "κοιτάζομαι"
   senses:
@@ -4754,9 +4755,10 @@
 
 - lemma: "κόρος"
   senses:
-    - sense: cor
-      gloss: ["cor", "cors"]
-      why: "(LXX, supplied.) The cor, a large dry measure (Hebrew kor): ὁ τὸ ὀλίγον συνήγαγεν δέκα κόρους (Numbers 11:32); Luke 16:7 ἑκατὸν κόρους σίτου. The measure's own name, as \"ephah\" and \"omer\"."
+    - sense: koros
+      plural: "koroi"
+      gloss: ["koros", "koroi"]
+      why: "(LXX, supplied.) A large dry measure, declined as a Greek noun: ὁ τὸ ὀλίγον συνήγαγεν δέκα κόρους (Numbers 11:32); Luke 16:7 ἑκατὸν κόρους σίτου. The Greek declines it as its own word, so the English keeps the whole Greek word, transliterated by the #182 scheme: koros, plural koroi, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\")."
     - sense: surfeit
       gloss: ["surfeit"]
       why: "(LXX, supplied.) A different word of the same spelling: satiety, having too much, the insolence of plenty: τόν τε κόρον οὐ δυνάμενοι φέρειν (Esther E:3). Not the measure. Chosen by form row."
@@ -4799,7 +4801,7 @@
   senses:
     - sense: adornment
       gloss: ["adornment"]
-      why: "The root sense of κόσμος is order, arrangement, adornment (1 Peter 3:3). Genesis 2:1 πᾶς ὁ κόσμος αὐτῶν, \"all their adornment\", where translations from the Hebrew have \"all their host\". The New Testament's usual sense, \"world\", becomes its own sense when first translated; the owner may prefer \"world\" or \"array\" here."
+      why: "The root sense of κόσμος is order, arrangement, adornment (1 Peter 3:3). Genesis 2:1 συνετελέσθησαν ὁ οὐρανὸς καὶ ἡ γῆ καὶ πᾶς ὁ κόσμος αὐτῶν, \"all their adornment\", the array of heaven and earth now finished. The New Testament's usual sense, \"world\", becomes its own sense when first translated; the owner may prefer \"world\" or \"array\" here."
 
 - lemma: "κόσυμβος"
   senses:
@@ -4817,7 +4819,7 @@
   senses:
     - sense: cotyle
       gloss: ["cotyle", "cotyles"]
-      why: "(LXX, supplied.) A cup, and so a small liquid measure, the cotyle (about half a pint): κοτύλην ἐλαίου μίαν (Leviticus 14:10-24). The measure keeps its Greek name, as ephah and hin keep theirs; \"cup\" is ποτήριον's."
+      why: "(LXX, supplied.) A cup, and so a small liquid measure, the cotyle (about half a pint): κοτύλην ἐλαίου μίαν (Leviticus 14:10-24). The measure keeps its Greek name, as οἰφί and εἵν keep theirs; \"cup\" is ποτήριον's."
 
 - lemma: "Κουλόν"
   senses:
@@ -5074,7 +5076,7 @@
     - sense: clasp
       dative: "with"
       gloss: ["clasp", "clasps"]
-      why: "(LXX, supplied.) A ring-shaped fastening: the gold and bronze κρίκοι that join the curtains and skin-cloths of the tabernacle through their loops (Exodus 26:6, 11), and those of the columns of the court (27:10-11; 38), where the Hebrew has clasps and hooks. \"Clasp\" for both, kept apart from δακτύλιος \"ring\", the rings that take the carrying bars and poles. Tabernacle term: always \"clasp\"."
+      why: "(LXX, supplied.) A ring-shaped fastening: the gold and bronze κρίκοι that join the curtains and skin-cloths of the tabernacle (Exodus 26:6 συνάψεις τὰς αὐλαίας ἑτέραν τῇ ἑτέρα τοῖς κρίκοις, so that the tent is one; 26:11), and those of the columns of the court (27:10-11; 38). \"Clasp\" for both, kept apart from δακτύλιος \"ring\", the rings that take the carrying bars and poles. Tabernacle term: always \"clasp\"."
 
 - lemma: "κρίμα"
   senses:
@@ -5454,13 +5456,13 @@
   senses:
     - sense: dog-fly
       gloss: ["dog-fly", "dog-flies"]
-      why: "(LXX, supplied.) The \"dog-fly\" (κύων + μυῖα), the fourth plague (Exodus 8:21-31), where the Hebrew has a swarm. The English follows the Greek compound; the collective singular stays singular."
+      why: "(LXX, supplied.) The \"dog-fly\" (κύων + μυῖα), the fourth plague (Exodus 8:21-31), sent on Pharaoh, his servants, his people and their houses. The English follows the Greek compound; the collective singular stays singular."
 
 - lemma: "κυνικός"
   senses:
     - sense: doglike
       gloss: ["doglike"]
-      why: "(LXX, supplied.) Like a dog, currish (κύων \"dog\"): καὶ ὁ ἄνθρωπος κυνικός (1 Kingdoms 25:3), of Nabal, where the Hebrew calls him a Calebite (the Greek reads the name as kelev \"dog\"). \"Doglike\" keeps the Greek's own word."
+      why: "(LXX, supplied.) Like a dog, currish (κύων \"dog\"): καὶ ὁ ἄνθρωπος σκληρὸς καὶ πονηρὸς ἐν ἐπιτηδεύμασιν, καὶ ὁ ἄνθρωπος κυνικός (1 Kingdoms 25:3), of Nabal, after \"harsh and evil\". \"Doglike\" keeps the Greek's own word."
 
 - lemma: "κυοφορέω"
   senses:
@@ -5608,7 +5610,7 @@
   senses:
     - sense: sheepskin
       gloss: ["sheepskin", "sheepskins"]
-      why: "(LXX, supplied.) A fleece, sheepskin (κῴδιον): κολυμβήθρας τῶν κωδίων τῇ κουρᾷ τοῦ βασιλέως, \"of the pool of the sheepskins for the clipping of the king\" (2 Esdras 13:15, Nehemiah 3:15, where the Hebrew has the pool of Shelah of the king's garden). \"Sheepskin\", since \"fleece\" is πόκος, \"pelt\" δορά and \"skin\" δέρμα; it shares \"sheepskin\" with μηλωτή, unavoidably."
+      why: "(LXX, supplied.) A fleece, sheepskin (κῴδιον): κολυμβήθρας τῶν κωδίων τῇ κουρᾷ τοῦ βασιλέως, \"of the pool of the sheepskins for the clipping of the king\" (2 Esdras 13:15, Nehemiah 3:15), a pool named in the list of the wall's builders, with κουρά \"clipping\" beside it. \"Sheepskin\", since \"fleece\" is πόκος, \"pelt\" δορά and \"skin\" δέρμα; it shares \"sheepskin\" with μηλωτή, unavoidably."
 
 - lemma: "κώδων"
   senses:

@@ -524,7 +524,7 @@
 - word: "deut.1.1#25"
   lemma: "Λοβόν"
   tag: "N-PRI"
-  why: "Λοβόν is a place name here (Hebrew Laban), not λοβός \"lobe\"; the lowercase form λοβόν is analyzed as the lobe in Exodus."
+  why: "Λοβόν is a place name here, capitalized in a list of places (Φαράν, Τόφολ, Λοβόν, Αὐλών, Καταχρύσεα), not λοβός \"lobe\"; the lowercase form λοβόν is analyzed as the lobe in Exodus."
 - verse: "deut.1.4"
   why: "μετὰ τὸ πατάξαι Σηὼν βασιλέα Ἀμορραίων: Sihon is the object of the infinitive (Moses struck him), not its subject; the rules took the name after the infinitive as its subject because another accusative (βασιλέα, his apposition) follows (rule fault: an apposition is not an object)."
   literal:
@@ -1882,7 +1882,7 @@
   literal:
     - ["And", 1]
     - ["you will sacrifice", [2, sacrifice, "θύω"]]
-    - ["the Passover", 3, 4]
+    - ["the pascha", 3, 4]
     - ["to the Lord your God,", 5, 6, 7, 8]
     - ["sheep", 9]
     - ["and", 10]

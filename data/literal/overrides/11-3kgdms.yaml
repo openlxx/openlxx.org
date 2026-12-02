@@ -7,7 +7,7 @@
 - word: "3kgdms.14.28#20"
   lemma: "θεέ"
   tag: "N-OI"
-  why: "εἰς τὸ θεὲ τῶν παρατρεχόντων: the Hebrew ta (guard chamber) transliterated, not the vocative of θεός. An override, not a form row: a θεὲ row turned the vocative \"God\" into \"thee\" in Judg 16:28, 21:3, 2 Kgdms 7:25."
+  why: "εἰς τὸ θεὲ τῶν παρατρεχόντων: a foreign word left untranslated, neuter with τό and followed by a genitive, the place of the runners where they stow the shields; not the vocative of θεός. An override, not a form row: a θεὲ row turned the vocative \"God\" into \"thee\" in Judg 16:28, 21:3, 2 Kgdms 7:25."
 # 3kgdms 3-6
 - word: "3kgdms.3.3#3"
   tag: "N-NSM"
@@ -251,7 +251,7 @@
   lemma: "Ἀνά"
   tag: "N-PRI"
   sense: name
-  why: "θυγάτηρ Ἀνὰ υἱοῦ Ναάς: the name of Naamah's father, not the preposition ἀνά \"each\". Spelled as Anah of Genesis 36 (the Hebrew of this king of Ammon is Hanun): for the owner."
+  why: "θυγάτηρ Ἀνὰ υἱοῦ Ναάς: the name of Naanan's father, a son of the king of Ἀμμών, not the preposition ἀνά \"each\". Spelled as Ἀνά of Genesis 36:2, the same Greek form, so the same English: for the owner."
 - word: "3kgdms.12.24b#53"
   tag: "T-DPF"
   why: "ἐν ταῖς ἄρσεσιν: the article of the feminine ἄρσις (12:24b ἐπὶ τὰς ἄρσεις), not of ἄρσην \"male\"."
@@ -352,7 +352,7 @@
   lemma: "αἰλάμ"
   tag: "N-OI"
   sense: ailam
-  why: "τὸ αἰλάμ: the porch, a Hebrew word left untranslated, not the land Elam."
+  why: "τὸ αἰλὰμ τῶν στύλων: a foreign word left untranslated, lowercase with the article, a part of the building with its length and breadth; not the land Αἰλάμ."
 - word: "3kgdms.7.6#13"
   lemma: "αἰλάμ"
   tag: "N-OI"
@@ -450,7 +450,7 @@
   lemma: "δαβείρ"
   tag: "N-OI"
   sense: dabir
-  why: "τοῦ δαβείρ: the inner room, a Hebrew word left untranslated, not the town Debir."
+  why: "κατὰ πρόσωπον τοῦ δαβείρ: a foreign word left untranslated, lowercase with the article, a part of the house before which the lampstands stand; not the town Δαβείρ."
 - word: "3kgdms.8.1#14"
   english: "of himself"
   why: "τὸν οἶκον ἑαυτοῦ: the reflexive is Solomon, the subject of συνετέλεσεν; \"itself\" came from the nearest noun."
@@ -2973,7 +2973,7 @@
   why: "καὶ ταῦτα τὰ ὀνόματα αὐτῶν: a verbless clause heading the list."
 - word: "3kgdms.4.16#6"
   lemma: "Μααλά"
-  why: "ἐν τῇ Μααλά: a place (Hebrew Asher and Bealoth), not Zelophehad's daughter Mahlah, whose Numbers spelling the form row reads."
+  why: "ἐν τῇ Μααλά: a place, the district of one of Salomon's twelve officers (4:7-19), not the daughter of Σαλπαάδ (Μααλά, Numbers 36:11), whose Numbers spelling the form row reads."
 - word: "3kgdms.4.24#1"
   sense: because
   why: "ὅτι gives the reason for 4:23's plenty; \"That was ruler\" read as a demonstrative subject."
@@ -3043,12 +3043,12 @@
   lemma: "μαχείρ"
   tag: "N-OI"
   sense: machir
-  why: "καὶ μαχείρ: a Hebrew word (makkoleth, food) left untranslated, lowercase, not the man Machir."
+  why: "καὶ μαχεὶρ τῷ οἴκῳ αὐτοῦ: a foreign word left untranslated, lowercase in Swete, a provision Salomon gives Cheiram for his house beside the wheat; not the man Μαχείρ."
 - word: "3kgdms.5.11#18"
   lemma: "βαίθ"
   tag: "N-OI"
   sense: baith
-  why: "χιλιάδας βαὶθ ἐλαίου: the Hebrew measure bath left untranslated, lowercase, not the town Baith."
+  why: "χιλιάδας βαὶθ ἐλαίου: a foreign measure left untranslated, lowercase, counted in thousands like κόρους of wheat before it; not the town Βαίθ."
 - word: "3kgdms.5.12#11"
   subject: "[there]"
   why: "καὶ ἦν εἰρήνη ἀνὰ μέσον: existential; \"and was peace between\" does not read."
@@ -3079,7 +3079,7 @@
   lemma: "αἰλάμ"
   tag: "N-OI"
   sense: ailam
-  why: "τὸ αἰλάμ: the porch, a Hebrew word left untranslated, not the land Elam."
+  why: "τὸ αἰλὰμ κατὰ πρόσωπον τοῦ ναοῦ: a foreign word left untranslated, lowercase with the article, a part of the building before the temple, twenty cubits long; not the land Αἰλάμ."
 - word: "3kgdms.6.5#4"
   sense: same
   english: "same"
@@ -3088,7 +3088,7 @@
   lemma: "δαβείρ"
   tag: "N-OI"
   sense: dabir
-  why: "τῷ δαβείρ: the inner room, a Hebrew word left untranslated, not the town Debir."
+  why: "τῷ ναῷ καὶ τῷ δαβείρ: a foreign word left untranslated, lowercase with the article, a part of the house named beside the ναός; not the town Δαβείρ."
 - word: "3kgdms.6.6#2"
   tag: "N-NSF"
   why: "ἡ πλευρά: feminine singular with its article; the Exodus row reads the neuter plural of πλευρόν."
@@ -3304,7 +3304,7 @@
   literal:
     - ["And", 1]
     - ["both", 2]
-    - ["cherubim", 3]
+    - ["cheroubein", 3]
     - ["[were]"]
     - ["in [the] midst", 4, [5, midst]]
     - ["of the innermost", 6, [8, attributive], [9, innermost, "ἐσώτατος"]]

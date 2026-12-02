@@ -286,7 +286,7 @@
     - ["you will make", 2]
     - ["two", 3]
     - ["gold-embossed", [5, gold-embossed, "χρυσοτόρευτος"]]
-    - ["cherubim,", [4, cherub, "Χερούβ"]]
+    - ["cheroubeim,", [4, cheroubeim, "Χερούβ"]]
     - ["and", 6]
     - ["you will lay", [7, lay-on, "ἐπιτίθημι"]]
     - ["them", 8]
@@ -301,13 +301,13 @@
   literal:
     - ["will be made", [1, make, "ποιέω"]]
     - ["one", 3]
-    - ["cherub", [2, cherub, "Χερούβ"]]
+    - ["cheroub", [2, cheroub, "Χερούβ"]]
     - ["out of", 4]
     - ["this", 7]
     - ["side", [5, absorbed], [6, side, "κλίτος"]]
     - ["and", 8]
     - ["one", 10]
-    - ["cherub", [9, cherub, "Χερούβ"]]
+    - ["cheroub", [9, cheroub, "Χερούβ"]]
     - ["out of", 11]
     - ["the second", 12, [14, attributive], 15]
     - ["side", [13, side, "κλίτος"]]
@@ -315,7 +315,7 @@
     - ["and", 18]
     - ["you will make", 19]
     - ["the two", 20, 21]
-    - ["cherubim", [22, cherub, "Χερούβ"]]
+    - ["cheroubeim", [22, cheroubeim, "Χερούβ"]]
     - ["upon", 23]
     - ["the two", 24, 25]
     - ["sides.", [26, side, "κλίτος"]]
@@ -323,7 +323,7 @@
 - verse: 20
   status: draft
   literal:
-    - ["The cherubim", 2, [3, cherub, "Χερούβ"]]
+    - ["The cheroubeim", 2, [3, cheroubeim, "Χερούβ"]]
     - ["will be", 1]
     - ["stretching out", [4, stretch-out, "ἐκτείνω"]]
     - ["the wings", 5, 6]
@@ -342,7 +342,7 @@
     - ["into", 22]
     - ["the propitiatory", 23, 24]
     - ["the faces", 26, 27]
-    - ["of the cherubim", 28, 29]
+    - ["of the cheroubein", 28, 29]
     - ["will be.", 25]
 
 - verse: 21
@@ -378,7 +378,7 @@
     - ["of the propitiatory", 9, [10, propitiatory, "ἱλαστήριος"]]
     - ["between", 11, 12]
     - ["the two", 13, 14]
-    - ["cherubim", 15]
+    - ["cheroubein", 15]
     - ["being", [16, attributive], 17]
     - ["upon", 18]
     - ["the ark", 19, 20]

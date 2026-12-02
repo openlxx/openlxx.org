@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["Philistines", [3, name, "ἀλλόφυλος"]]
+    - ["Phylistieim", [3, name, "ἀλλόφυλος"]]
     - ["assemble", [2, assemble, "συναθροίζω"]]
     - ["all", 4]
     - ["their", 7]
@@ -28,7 +28,7 @@
   literal:
     - ["And", 1]
     - ["satraps", [2, satrap, "σατράπης"]]
-    - ["of Philistines", [3, name, "ἀλλόφυλος"]]
+    - ["of Phylistieim", [3, name, "ἀλλόφυλος"]]
     - ["were going past", 4]
     - ["into", 5]
     - ["hundreds", [6, hundred, "ἑκατοντάς"]]
@@ -50,7 +50,7 @@
   literal:
     - ["And", 1]
     - ["the satraps", 3, [4, satrap, "σατράπης"]]
-    - ["of the Philistines", 5, [6, name, "ἀλλόφυλος"]]
+    - ["of the Phylistieim", 5, [6, name, "ἀλλόφυλος"]]
     - ["said,", 2]
     - ["Who", 7]
     - ["[are]"]
@@ -61,7 +61,7 @@
     - ["said", 12]
     - ["to", [14, to]]
     - ["the generals", 15, 16]
-    - ["of the Philistines,", 17, [18, name, "ἀλλόφυλος"]]
+    - ["of the Phylistieim,", 17, [18, name, "ἀλλόφυλος"]]
     - ["Not", 19]
     - ["this", 20]
     - ["Dauid", 21]
@@ -97,7 +97,7 @@
   literal:
     - ["And", 1]
     - ["the generals", 5, 6]
-    - ["of the Philistines", 7, [8, name, "ἀλλόφυλος"]]
+    - ["of the Phylistieim", 7, [8, name, "ἀλλόφυλος"]]
     - ["were grieved", 2]
     - ["upon", 3]
     - ["him/it", 4]
@@ -231,7 +231,7 @@
     - ["in", 13]
     - ["eyes", 14]
     - ["of the satraps", 15, [16, satrap, "σατράπης"]]
-    - ["of the Philistines.", 17, [18, name, "ἀλλόφυλος"]]
+    - ["of the Phylistieim.", 17, [18, name, "ἀλλόφυλος"]]
 
 - verse: 8
   status: draft
@@ -286,7 +286,7 @@
     - ["eyes,", 11]
     - ["rather", 13]
     - ["the satraps", 14, [15, satrap, "σατράπης"]]
-    - ["of the Philistines", 16, [17, name, "ἀλλόφυλος"]]
+    - ["of the Phylistieim", 16, [17, name, "ἀλλόφυλος"]]
     - ["say,", 18]
     - ["He/she/it will not come", 19, 20]
     - ["with", 21]
@@ -354,9 +354,9 @@
     - ["and", 10]
     - ["to guard", 11]
     - ["the land", 12, [13, land]]
-    - ["of the Philistines,", 14, [15, name, "ἀλλόφυλος"]]
+    - ["of the Phylistieim,", 14, [15, name, "ἀλλόφυλος"]]
     - ["and", 16]
-    - ["the Philistines", 17, [18, name, "ἀλλόφυλος"]]
+    - ["the Phylistieim", 17, [18, name, "ἀλλόφυλος"]]
     - ["went up", 19]
     - ["to battle", [20, battle, "πολεμέω"]]
     - ["upon", 21]
