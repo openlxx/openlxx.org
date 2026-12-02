@@ -335,17 +335,16 @@ export function reviewRoute(
     const show = async (view: VersionView, status = 200) => {
       const refs = (one ? [one] : chapter.items).flatMap((i) => (i.ref ? [i.ref] : []));
       const { member, csrf } = res.locals;
-      const [count, rows, threads, comments, approvals, accepted, roster, waiting] =
-        await Promise.all([
-          countActiveMembers(council),
-          listVersions(council, { refs }),
-          listThreads(council, { refs }),
-          one?.ref ? listComments(council, { ref: one.ref }) : [],
-          listApprovals(council, { refs }),
-          listAccepted(council, { refs }),
-          verse === undefined ? [] : listActiveMembers(council),
-          one?.ref && member && link ? listAttention(council, { userId: member.id }) : [],
-        ]);
+      // One after another: council may be a single client (#180).
+      const count = await countActiveMembers(council);
+      const rows = await listVersions(council, { refs });
+      const threads = await listThreads(council, { refs });
+      const comments = one?.ref ? await listComments(council, { ref: one.ref }) : [];
+      const approvals = await listApprovals(council, { refs });
+      const accepted = await listAccepted(council, { refs });
+      const roster = verse === undefined ? [] : await listActiveMembers(council);
+      const waiting =
+        one?.ref && member && link ? await listAttention(council, { userId: member.id }) : [];
       const next = one?.ref && nextNeed(waiting, chapter.items, one.ref);
       const nextLink = next && link?.(next);
       res

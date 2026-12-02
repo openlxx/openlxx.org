@@ -40,10 +40,9 @@ export const attentionHandler =
   ({ render, verse }: { render: RenderPage; verse: VerseLink }): express.RequestHandler =>
   async (req, res) => {
     const db = councilDb(req);
-    const [rows, members] = await Promise.all([
-      listAttention(db, { userId: res.locals.member!.id }),
-      countActiveMembers(db),
-    ]);
+    // One after another: db may be a single client (#180).
+    const rows = await listAttention(db, { userId: res.locals.member!.id });
+    const members = await countActiveMembers(db);
     const items = rows.map((r) => {
       const link = verse(r.ref);
       const base = {
