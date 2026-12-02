@@ -13,7 +13,53 @@ import {
   type Book,
   type Chapter,
   type ChapterLink,
+  type Verse,
 } from "./page";
+
+/** A chapter's heading, with its English Bible number where that differs (#67): "Psalm 22 (Hebrew 23)". */
+export function ChapterHeading({ chapter }: { chapter: Pick<Chapter, "title" | "alt"> }) {
+  return (
+    <h1>
+      {chapter.title}
+      {chapter.alt && <span className="alt"> ({chapter.alt})</span>}
+    </h1>
+  );
+}
+
+/**
+ * A verse's number, linked to HREF and named LABEL ("Verse 2"), with its
+ * numbers in English Bibles and in the Septuagint below it where they
+ * differ, and its ids in those numberings (#67).
+ */
+export function VerseNumber({
+  verse,
+  href,
+  label = `Verse ${verse.verse}`,
+}: {
+  verse: Pick<Verse, "verse" | "numbers" | "anchors">;
+  href: string;
+  label?: string;
+}) {
+  const n = verse.numbers;
+  const other = [
+    n?.english && `English Bibles ${n.english}`,
+    n?.lxx && `Septuagint ${n.lxx}`,
+  ].filter(Boolean);
+  return (
+    <a className="vn" href={href} aria-label={[label, ...other].join(", ")}>
+      {verse.verse}
+      {n && (
+        <small className="vn-alt">
+          {n.english && <span>Eng {n.english}</span>}
+          {n.lxx && <span>LXX {n.lxx}</span>}
+        </small>
+      )}
+      {verse.anchors?.map((id) => (
+        <span className="anchor" id={id} key={id} />
+      ))}
+    </a>
+  );
+}
 
 export function Crumbs({
   root = { href: READ, label: "Read" },
@@ -146,7 +192,7 @@ export function ChapterPage({ chapter }: { chapter: Chapter }) {
   return (
     <article className="chapter">
       <Crumbs book={chapter.book} />
-      <h1>{chapter.title}</h1>
+      <ChapterHeading chapter={chapter} />
       {verses.every((v) => v.readable === null) ? (
         <p className="note">
           No verse of this chapter has accepted readable English yet.{" "}
@@ -168,9 +214,7 @@ export function ChapterPage({ chapter }: { chapter: Chapter }) {
               id={item.anchor}
               key={item.anchor}
             >
-              <a className="vn" href={`#${item.anchor}`} aria-label={`Verse ${item.verse}`}>
-                {item.verse}
-              </a>
+              <VerseNumber verse={item} href={`#${item.anchor}`} />
               {item.readable === null ? (
                 <p className="en missing">
                   Not yet translated ·{" "}

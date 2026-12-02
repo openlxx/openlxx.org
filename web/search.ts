@@ -15,6 +15,7 @@ import {
   concordanceHref,
   SEARCH_PAGE as PAGE,
   studyHref,
+  verseNumbers,
   type Search,
   type SearchKind,
 } from "./src/page.js";
@@ -228,12 +229,14 @@ export async function openSearch(path: string): Promise<SearchRun> {
         book: string;
         chapter: string;
         verse: string;
+        swete_ref: string | null;
+        english_ref: string | null;
         literal: string | null;
         readable: string | null;
       }[]
     >(
       `SELECT v.ref, b.slug, b.english AS book, CAST(v.chapter AS TEXT) AS chapter, v.verse,
-              l.text AS literal, r.text AS readable
+              v.swete_ref, v.english_ref, l.text AS literal, r.text AS readable
        FROM search JOIN verses v ON v.id = search.rowid
        JOIN books b ON b.id = v.book AND b.testament = 'OT'
        LEFT JOIN translation l ON l.ref = v.ref AND l.layer = 'literal'
@@ -280,9 +283,10 @@ export async function openSearch(path: string): Promise<SearchRun> {
         const readable = marked(englishTokens(r.readable, englishHit));
         if (readable.length > 1) english = readable;
       }
+      const { anchor, numbers } = verseNumbers(r.slug, r.ref, r.swete_ref, r.english_ref);
       return {
-        href: `${studyHref(r.slug, r.chapter)}#${r.slug}-${r.chapter.toLowerCase()}-${r.verse}`,
-        label: `${r.book} ${r.chapter}:${r.verse}`,
+        href: `${studyHref(r.slug, r.chapter)}#${anchor}`,
+        label: `${r.book} ${r.chapter}:${r.verse}${numbers?.english ? ` (English ${numbers.english})` : ""}`,
         greek,
         english,
       };

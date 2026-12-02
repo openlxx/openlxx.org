@@ -54,8 +54,7 @@ export function readStats(): Stats {
     .filter((d) => d.isDirectory() && /^\d\d-/.test(d.name))
     .reduce(
       (sum, d) =>
-        sum +
-        readdirSync(join(literal, d.name)).filter((f) => /^(\d+|[A-Z])\.yaml$/.test(f)).length,
+        sum + readdirSync(join(literal, d.name)).filter((f) => /^\d+\.yaml$/.test(f)).length,
       0
     );
   const audioSpellings = tsvRows(join(data, "audio", "words.tsv")).length;
