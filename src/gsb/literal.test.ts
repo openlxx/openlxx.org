@@ -8,6 +8,7 @@ import { describe, expect, it } from "vitest";
 import {
   chapterArg,
   chapterLess,
+  droppedSupplied,
   englishIng,
   englishPast,
   englishPlural,
@@ -579,6 +580,74 @@ describe("real verses (data/, no overrides or pins)", () => {
     const e = makeEnv(real.forms, real.nt, senses, real.phrases, new Map(), new Map());
     const [, words] = readGreekTable("data/greek/30-job.tsv").find(([r]) => r === "job.15.12")!;
     expect(english(e, "job.15.12", words)).toContain("your heart {ἐτόλμησεν}?");
+  });
+});
+
+describe("override keys (#72 round 0)", () => {
+  /** The verse REF of book file STEM rendered with only the overrides given. */
+  const withOverrides = (stem: string, ref: string, ...os: WordOverride[]): string => {
+    const e = makeEnv(
+      real.forms,
+      real.nt,
+      real.senses,
+      real.phrases,
+      new Map(os.map((o) => [o.word, o])),
+      new Map()
+    );
+    const [, words] = readGreekTable(`data/greek/${stem}.tsv`).find(([r]) => r === ref)!;
+    return english(e, ref, words);
+  };
+  it("binds a nominative tag override in the subject rules", () => {
+    // a neuter after an object pronoun is no second object once tagged nominative
+    expect(withOverrides("41-nah", "nah.3.15")).toContain("devour you fire");
+    expect(
+      withOverrides("41-nah", "nah.3.15", { word: "nah.3.15#4", tag: "N-NSN", why: "t" })
+    ).toContain("There fire will devour you,");
+    expect(
+      withOverrides("30-job", "job.6.14", { word: "job.6.14#3", tag: "N-NSN", why: "t" })
+    ).toContain("Mercy renounced me,");
+  });
+  it("sets or removes a case helper with helper:", () => {
+    expect(withOverrides("02-exod", "exod.11.7")).toContain("growl to its tongue");
+    expect(
+      withOverrides("02-exod", "exod.11.7", { word: "exod.11.7#10", helper: "with", why: "t" })
+    ).toContain("growl with its tongue");
+    expect(
+      withOverrides("02-exod", "exod.11.7", { word: "exod.11.7#10", helper: "", why: "t" })
+    ).toContain("growl its tongue");
+  });
+  it("keeps an override's subject beside its english, and plural with they", () => {
+    expect(
+      withOverrides("27-prov", "prov.22.19", {
+        word: "prov.22.19#9",
+        english: "may make known",
+        subject: "he/she/it",
+        why: "t",
+      })
+    ).toContain("and he/she/it may make known to you");
+    expect(
+      withOverrides("48-jer", "jer.51.18", { word: "jer.51.18#2", subject: "they", why: "t" })
+    ).toContain("Vain they are,");
+  });
+  it("lets a tag override make οὗ before a verb the relative", () => {
+    const o: WordOverride = { word: "2esd.6.12#4", lemma: "ὅς", tag: "R-GSM", why: "t" };
+    expect(withOverrides("16-2esd", "2esd.6.12")).toContain("God where");
+    expect(withOverrides("16-2esd", "2esd.6.12", o)).toContain("God of whom");
+  });
+  it("reports a supplied word the rendering dropped", () => {
+    const [, words] = readGreekTable("data/greek/42-hab.tsv").find(([r]) => r === "hab.3.19")!;
+    const check = (o: WordOverride) =>
+      droppedSupplied(
+        makeEnv(real.forms, real.nt, real.senses, real.phrases, new Map([[o.word, o]]), new Map()),
+        "hab.3.19",
+        words
+      ).map(([kind, at]) => [kind, at]);
+    // on θεός inside "The Lord God" (a phrase): lost
+    expect(check({ word: "hab.3.19#3", after: "[is]", why: "t" })).toEqual([
+      ["supplied-dropped", "hab.3.19#3"],
+    ]);
+    // on the phrase's first word: kept
+    expect(check({ word: "hab.3.19#1", after: "[is]", why: "t" })).toEqual([]);
   });
 });
 

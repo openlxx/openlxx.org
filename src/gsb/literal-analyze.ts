@@ -509,7 +509,7 @@ function override(
   env: Env,
   ref: string,
   n: number | F,
-  key: "sense" | "english" | "before" | "after" | "subject"
+  key: "sense" | "english" | "before" | "after" | "subject" | "helper" | "tag"
 ): string | F {
   return env.overrides.get(`${ref}#${nStr(n)}`)?.[key] ?? false;
 }
@@ -540,6 +540,8 @@ function baseUnits(env: Env, ref: string, words: WordRow[]): Unit[] {
       cap: isCapital(w.text),
       idx: i,
       helper: "",
+      "case-fixed": override(env, ref, n, "tag") !== false,
+      "helper-set": override(env, ref, n, "helper"),
       // A capital on a common word (not a name, not Κύριος) opens direct
       // speech in Swete: "said, Let".
       "lower-cap": isLowerCap(w.text, lem),
@@ -1063,6 +1065,8 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       lemmaIn(x, "ὅς") &&
       formKey(u(x, "greek") as string) === "οὗ" &&
       !T(u(x, "sense")) &&
+      // (not when an override's tag chose the relative: ὁ θεὸς οὗ κατασκηνοῖ τὸ ὄνομα)
+      !T(u(x, "case-fixed")) &&
       (isFinite(nx) || lemmaIn(nx, "ἐάν", "ἄν")) &&
       senseOf(env, "οὗ", "where") &&
       // after a genitive noun it is the attracted relative (τοῦ ξύλου οὗ)
@@ -2240,7 +2244,7 @@ export function isNom(x: U, definite: boolean, prev?: U): boolean {
   return (
     caseOf(x) === "N" ||
     (is(x, "N") && caseOf(x) === false) ||
-    (!definite && caseOf(x) === "A" && genOf(x) === "N")
+    (!definite && caseOf(x) === "A" && genOf(x) === "N" && !T(u(x, "case-fixed")))
   );
 }
 
@@ -3225,6 +3229,21 @@ function markOaths(env: Env, units: Unit[]): Unit[] {
 
 /** `verse-units`: the analysis passes before pronoun resolution. */
 export function verseUnits(env: Env, ref: string, words: WordRow[]): Unit[] {
+  return setHelpers(verseUnitsByRule(env, ref, words));
+}
+
+/**
+ * A word override's `helper:` replaces the case helper the rules left on
+ * that word ("" removes it), before word order moves it with its phrase.
+ */
+function setHelpers(units: Unit[]): Unit[] {
+  return units.map((x) => {
+    const h = u(x, "helper-set");
+    return h === false ? x : uPlus(x, { helper: h });
+  });
+}
+
+function verseUnitsByRule(env: Env, ref: string, words: WordRow[]): Unit[] {
   return markSubjectBefore(
     markClauses(
       markMh(

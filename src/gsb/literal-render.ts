@@ -1613,6 +1613,7 @@ function subjectAfter(
             // (after a neuter object only a nominative of another gender is surely the subject)
             !(
               neut &&
+              !(T(u(z, "case-fixed")) && caseOf(z) === "N") &&
               (genOf(z) === "N" ||
                 (() => {
                   const h = npNoun(orig, m);
@@ -1790,6 +1791,8 @@ function subjectAfter(
     // object pronoun is a second object or a predicate
     !(
       genOf(head) === "N" &&
+      // (a nominative tag set by an override is the subject: καταφάγεταί σε πῦρ)
+      !(T(u(head, "case-fixed")) && caseOf(head) === "N") &&
       j > 1 &&
       (() => {
         const p = at(j - 1);
@@ -1993,7 +1996,8 @@ function verbEnglish(env: Env, x: Unit): VerbEnglish {
   // τὰ ἔντερα συνεστρέφετο: a singular verb with a neuter plural subject is plural
   const an = u(x, "agree-number");
   const tn = tagField(t, "number");
-  const number = an !== false ? an : tn !== false ? tn : "S";
+  // (an override's subject "they" on a singular verb: "they were", not "they was")
+  const number = an !== false ? an : u(x, "subject") === "they" ? "P" : tn !== false ? tn : "S";
   const be = head === "be";
   const passive = voice === "P" && !isActiveVoice(sense, tense0) && !be;
   const neg = T(u(x, "neg"));
@@ -2330,7 +2334,12 @@ function spanToSegments(env: Env, span0: Unit[], spanCap: boolean): Seg[] {
       if (english !== false) {
         // an (english ...) override of a pronoun keeps its case helper
         const h = is(x, "P", "F") && HELPER_PRONOUNS.includes(english as string) ? helper : "";
-        let t = str(english);
+        // with the override's own subject on a verb: "he/she/it" + its English
+        const os = u(x, "subject");
+        let t =
+          is(x, "V") && typeof os === "string" && os !== ""
+            ? os + " " + str(english)
+            : str(english);
         const b = helper !== "" ? u(x, "before") : false;
         if (b !== false) t = str(b) + " " + t;
         if (!(h === "" || t.startsWith(h + " ") || h === t)) t = h + " " + t;

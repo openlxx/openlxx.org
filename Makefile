@@ -140,6 +140,13 @@ gsb/literal/check: ## Check the data behind the scripted literal layer and lint 
 	fi
 	$(JS_EXEC) run --silent gsb:literal -- check
 
+.PHONY: gsb/literal/redundant
+gsb/literal/redundant: ## List the literal overrides, fields and pins that change nothing (BOOKS="gen exod" to limit; npm run gsb:literal -- redundant --help)
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:literal -- redundant $(BOOKS)
+
 # The database is built under build/ (gitignored), only when an input changed.
 GSB_DB := build/gsb/gsb.sqlite
 GSB_DB_INPUTS := $(wildcard data/books.tsv data/README.md data/schema.sql data/greek/*.tsv data/lexicon/* \

@@ -43,6 +43,10 @@ export interface Unit {
   cap?: boolean;
   idx?: number | F;
   helper?: string;
+  /** a word override's tag set the case: no rule rereads it (nominative/accusative) */
+  "case-fixed"?: boolean;
+  /** a word override's helper: replaces the case helper the rules give */
+  "helper-set"?: string | F;
   "lower-cap"?: boolean;
   "person-unsure"?: boolean;
   "lower-kyrios"?: boolean;

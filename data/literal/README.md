@@ -20,6 +20,7 @@ npm run gsb:literal -- check gen 5           # check one chapter
 npm run gsb:literal -- stats gen exod        # unanalyzed forms and lemmas per book
 npm run gsb:literal -- compare gen 1         # against the old hand literal in data/translation/
 npm run gsb:literal -- form-senses           # every form row that carries a sense, to audit
+npm run gsb:literal -- redundant gen         # overrides and pins that change nothing (--apply)
 npm run gsb:literal -- --help                # every command
 ```
 
@@ -155,8 +156,41 @@ One entry per word or pinned verse, under a `# Genesis 1` comment per chapter:
 
 Word keys: `lemma`, `tag`, `sense`, `english: "text"` (replaces the
 word's whole English), `before: "[x]"`, `after: "[x]"` (supplied segments),
-`subject: "..."` (the pronoun of a verb's ending; `""` for none), and a
-required `why`. A pinned `verse:` is copied as written for verses the
+`subject: "..."` (the pronoun of a verb's ending; `""` for none), `helper:
+"..."` (the case helper, below), and a required `why`.
+
+- A `tag:` binds: a case it sets is not reread by the subject rules. A
+  neuter tagged nominative is the subject even right after an object
+  pronoun (καταφάγεταί σε πῦρ, `N-NSN` on πῦρ: "fire will devour you"), a
+  neuter tagged accusative is never read as a nominative, and a tag on οὗ before a verb
+  keeps the relative (`R-GSM`), not the adverb "where".
+- `helper:` replaces the "of"/"to"/"with" (or a field's "on", "by") the
+  rules give a genitive or dative phrase; `helper: ""` removes it. Put it
+  on the word that carries the helper: the `helper` column of `explain`
+  (for a phrase with none, its first word). It moves with the phrase: τῇ
+  γλώσσῃ αὐτοῦ with `helper: "with"` on τῇ is "with its tongue".
+- `subject:` with `english:` on a verb: the subject goes before the
+  English (`english: "may make known"`, `subject: "he/she/it"`), and
+  `subject: "they"` on a singular verb makes its English plural ("they
+  were", not "they was").
+- `before:`/`after:` stay with their word's segment; on a word that merges
+  into another segment (a negation and its verb, a fixed phrase such as
+  "the Lord God") they would be lost, and `check` fails with
+  `supplied-dropped`: put them on the segment's first word.
+
+Overrides outlive the faults they work around. `npm run gsb:literal --
+redundant [BOOK ...]` (`make gsb/literal/redundant BOOKS="gen exod"`; whole
+Old Testament about ten minutes) removes each override, each field of a
+multi-field override, and each pin in turn, regenerates its chapter, and
+lists as `redundant` those whose removal changes nothing, tried greedily
+within a chapter so that all of them can go together; `--why REGEX` tries
+only the entries whose `why` matches (one fault's workarounds), and
+`--apply` deletes the redundant ones from the files. It never removes a
+`tag:` or `lemma:` (it sets the parsing the database and study page show)
+or an open-form `english:` ("his/its", "him/it": a review judgment, kept
+against a later rule change); those are `keep`. A word override in a pinned
+verse is `masked`: re-check it when the pin goes. After `--apply`, `make
+gsb/literal` must change no chapter. A pinned `verse:` is copied as written for verses the
 rules cannot render; keep these rare, and write them by the same rules.
 `- {pending: "dan.3.24", through: "dan.3.90", why: "..."}` leaves those
 verses (first to last in the Greek table's order) out of the chapter file
@@ -784,7 +818,8 @@ with the next word; a listed chapter not generated; and every `make gsb/lint`
 check on the generated chapters (each Greek word aligned once, glosses
 present, brackets, "the" needs ὁ, demonstratives and names kept).
 
-Also errors: a form row repeating a reading (form, lemma, tag and sense)
+Also errors: an override's `before:`/`after:` missing from its verse
+(`supplied-dropped`, see the word keys); a form row repeating a reading (form, lemma, tag and sense)
 already listed in the same file (in a later book's file it is dropped); a word doubled inside one segment ("came back back"); a lemma
 listed twice in the concordance (the message names both files; `make
 gsb/lint` gives the same one); two overrides of one word or two pins of one

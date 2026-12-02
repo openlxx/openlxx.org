@@ -11,7 +11,7 @@ import { stringDowncase } from "./guile.js";
 import { type F, parseTag, tagField } from "./literal-english.js";
 import { type Env, formKey, senseOf } from "./literal-data.js";
 import { analyzeVerse, roleUnits, verseUnits } from "./literal-analyze.js";
-import { orderSpan, splitSpans } from "./literal-render.js";
+import { orderSpan, renderVerse, splitSpans } from "./literal-render.js";
 import {
   agree,
   caseOf,
@@ -218,6 +218,42 @@ export function verseWarnings(
       ? [["mostly-overrides", ref, "", `${nOver} of ${words.length} words overridden`] as Finding]
       : []),
   ];
+}
+
+/**
+ * A word override's supplied words (`before:`, `after:`) the rendering
+ * dropped: on a word that merges into another (a negation, a phrase) only
+ * the segment's head keeps them. Compared without case, by count.
+ */
+export function droppedSupplied(
+  env: Env,
+  ref: string,
+  words: WordRow[],
+  prevWords: WordRow[] = []
+): Finding[] {
+  const supplied = words.flatMap((w): [WordRow, string][] => {
+    const o = env.overrides.get(at(ref, w.n));
+    return o ? [o.before, o.after].flatMap((t) => (t ? [[w, t] as [WordRow, string]] : [])) : [];
+  });
+  if (supplied.length === 0) return [];
+  const text = stringDowncase(
+    renderVerse(env, ref, words, true, prevWords)[0]
+      .map((sg) => sg[0])
+      .join(" ")
+  );
+  const count = (t: string) => text.split(stringDowncase(t)).length - 1;
+  return supplied.flatMap(([w, t]): Finding[] =>
+    count(t) < supplied.filter(([, t2]) => t2 === t).length
+      ? [
+          [
+            "supplied-dropped",
+            at(ref, w.n),
+            w.text,
+            `${JSON.stringify(t)} from this word's override is not in the verse: the word merged into another segment; put it on that segment's first word (npm run gsb:literal -- explain ${ref})`,
+          ],
+        ]
+      : []
+  );
 }
 
 /** `verse-problems`: problems with the analyses behind one verse. */

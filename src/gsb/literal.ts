@@ -77,4 +77,9 @@ export {
   segmentsToYaml,
   writeChapter,
 } from "./literal-render.js";
-export { normalizeForCompare, verseProblems, verseWarnings } from "./literal-check.js";
+export {
+  droppedSupplied,
+  normalizeForCompare,
+  verseProblems,
+  verseWarnings,
+} from "./literal-check.js";

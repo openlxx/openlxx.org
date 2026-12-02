@@ -27,6 +27,7 @@ import {
   type Chapter,
   chapterArg,
   chapterLess,
+  droppedSupplied,
   type Env,
   explainVerse,
   formKey,
@@ -35,6 +36,7 @@ import {
   literalChapterKey,
   literalChapterPath,
   literalFormRows,
+  literalOverrides,
   loadLiteralEnv,
   normalizeForCompare,
   renderVerse,
@@ -45,6 +47,7 @@ import {
   writeChapter,
 } from "./literal.js";
 import { isVerse, type LiteralItem, type VerseNumber } from "./data-yaml.js";
+import { applyFindings, findingsTsv, redundancy } from "./literal-redundant.js";
 import {
   checkChapter,
   checkGlossFiles,
@@ -106,6 +109,13 @@ function usage(): string {
     "  show BOOK CHAPTER [--greek]  the generated chapter as plain text (with the Greek)",
     "  form-senses                  every form row that carries a sense (file, form, lemma, tag,",
     "                               sense), to audit: the sense applies in every book",
+    "  redundant [BOOK ...] [--why REGEX] [--apply]",
+    "                               the overrides, fields and pins whose removal leaves the",
+    "                               generated chapter unchanged (TSV: status redundant, needed,",
+    "                               keep for tag/lemma/open-form, masked inside a pin); --why",
+    "                               tries only entries whose why matches; --apply deletes the",
+    "                               redundant ones from the files (then run make gsb/literal",
+    "                               and again until none is left). Whole OT: about 10 minutes",
     "",
     "Data: data/literal/forms/NN-<id>.tsv (form analyses), data/literal/overrides/NN-<id>.yaml,",
     "data/literal/phrases.yaml, data/lexicon/glosses/*.yaml. Formats: data/literal/README.md.",
@@ -437,6 +447,9 @@ function check(io: Io, env: Env, tgts: [BookRow, Chapter[]][]): void {
           for (const [kind, at, greek, detail] of verseWarnings(env, ref, words, prev)) {
             warning(`${kind}\t${at}\t${greek}\t${detail}`);
           }
+          for (const [kind, at, greek, detail] of droppedSupplied(env, ref, words, prev)) {
+            problem(`${kind}\t${at}\t${greek}\t${detail}`);
+          }
         }
         prev = words;
       }
@@ -615,6 +628,44 @@ function main(io: Io, args: string[]): void {
         return;
       }
       break;
+    case "redundant": {
+      const flags = parseRedundantArgs(io, rest);
+      for (const id of flags.books) findBook(io, id);
+      const env = loadEnv(io);
+      const chapters = new Map(
+        existingChapters().map(([b, cs]) => [bookField(b, "id"), { b, cs }])
+      );
+      const verses = new Map<string, TableVerse[]>();
+      const generateOne = (e: Env, id: string, ch: string): string | false => {
+        const entry = chapters.get(id);
+        const c = entry?.cs.find((x) => String(x) === ch);
+        if (!entry || c === undefined) return false;
+        if (!verses.has(id)) verses.set(id, bookVerses(io, entry.b));
+        return generatedChapter(e, entry.b, c, verses.get(id) ?? []);
+      };
+      const findings = redundancy(
+        env,
+        literalOverrides(),
+        generateOne,
+        new Set(flags.books),
+        flags.why
+      );
+      io.out.push(findingsTsv(findings));
+      const count = (kind: string, status: string) =>
+        findings.filter((f) => f.kind === kind && f.status === status).length;
+      io.err.push(
+        `gsb-literal: redundant: ${count("word", "redundant")} word override(s), ${count("field", "redundant")} field(s), ${count("pin", "redundant")} pin(s); ${count("word", "masked")} masked in pins, ${count("word", "keep")} kept (tag/lemma/open form)\n`
+      );
+      if (flags.apply) {
+        for (const p of applyFindings(findings)) io.err.push(`rewrote ${p}\n`);
+        io.err.push(
+          `now run make gsb/literal (git diff data/literal/ must show no chapter change) and ${CMD} redundant again\n`
+        );
+      } else if (findings.some((f) => f.status === "redundant")) {
+        io.err.push(`delete them with ${[CMD, "redundant", ...rest, "--apply"].join(" ")}\n`);
+      }
+      return;
+    }
     case "explain": {
       if (rest.length !== 1) die(io, `explain needs one verse reference: ${CMD} explain gen.1.1`);
       const ref = rest[0];
@@ -647,6 +698,32 @@ function main(io: Io, args: string[]): void {
   io.err.push(`gsb-literal: unknown command ${quote(cmd)}\n\n`);
   io.err.push(usage());
   throw new Exit(2);
+}
+
+/** `redundant`'s arguments: book ids, --why REGEX, --apply. */
+function parseRedundantArgs(
+  io: Io,
+  args: string[]
+): { books: string[]; why?: RegExp; apply: boolean } {
+  const books: string[] = [];
+  let why: RegExp | undefined;
+  let apply = false;
+  for (let i = 0; i < args.length; i++) {
+    const a = args[i];
+    if (a === "--apply") apply = true;
+    else if (a === "--why") {
+      const r = args[++i];
+      if (r === undefined)
+        die(io, `--why needs a pattern: ${CMD} redundant gen --why "rule fault"`);
+      try {
+        why = new RegExp(r, "u");
+      } catch {
+        die(io, `--why ${quote(r)} is not a regular expression`);
+      }
+    } else if (a.startsWith("-")) die(io, `unknown option ${quote(a)}; see ${CMD} --help`);
+    else books.push(a);
+  }
+  return { books, why, apply };
 }
 
 function dedupe<T>(xs: T[]): T[] {

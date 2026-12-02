@@ -180,6 +180,7 @@ export interface WordOverride {
   readonly before?: string;
   readonly after?: string;
   readonly subject?: string;
+  readonly helper?: string;
   readonly why: string;
 }
 /** A pinned verse (data/literal/overrides/): its literal layer as written. */

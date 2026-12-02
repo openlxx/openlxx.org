@@ -2615,33 +2615,9 @@
     - ["firstborn", [27, firstborn, "πρωτότοκος"]]
     - ["of every", [28, every]]
     - ["livestock;", [29, livestock, "κτῆνος"]]
-- verse: "exod.11.7"
-  why: "τῇ γλώσσῃ αὐτοῦ: the dative of means, \"with its tongue\"; \"to its tongue\" misleads, and an (english \"with the\") on the article cannot reach past the possessive, which absorbs it. Rule fault: no way to give one dative noun its helper by override when a possessive absorbs its article."
-  literal:
-    - ["And", 1]
-    - ["in", 2]
-    - ["all", 3]
-    - ["the sons", 4, 5]
-    - ["of Israel", 6]
-    - ["dog", 9]
-    - ["will not growl", 7, [8, growl, "γρύζω"]]
-    - ["with its", 12]
-    - ["tongue,", [10, absorbed], 11]
-    - ["not even", 13]
-    - ["from", 14]
-    - ["human", 15]
-    - ["until", 16]
-    - ["livestock;", [17, livestock, "κτῆνος"]]
-    - ["in order that", 18]
-    - ["you may see", 19]
-    - ["as many as", 20]
-    - ["[the]"]
-    - ["Lord", 22]
-    - ["makes marvelous", [21, make-marvelous, "παραδοξάζω"]]
-    - ["between", 23, 24]
-    - ["the Aigyptioi", 25, 26]
-    - ["and", 27]
-    - ["Israel.", [28, unrendered], 29]
+- word: "exod.11.7#10"
+  helper: "with"
+  why: "τῇ γλώσσῃ αὐτοῦ: the dative of means, \"with its tongue\"; \"to its tongue\" misleads. The helper is on the article, which the possessive absorbs."
 - verse: "exod.11.8"
   why: "πάντες οἱ παῖδές σου οὗτοι: the demonstrative goes with its noun, \"all these your servants\", as 15:16; the rules left it after the verb (\"will go down these to me\"). Rule fault: a demonstrative after noun + possessive is left behind when the subject moves. οὗ σὺ ἀφηγῇ: the genitive is ἀφηγέομαι's object, \"which you head\"."
   literal:
