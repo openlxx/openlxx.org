@@ -945,9 +945,11 @@ export function checkChapter(
       // thousands of entries)
       const tokenCount = nameCounter(text);
       const segNames = names.filter(([name]) => {
+        // (the cheap test first: lowercasing every name for every segment
+        // was most of the time `make gsb/literal/check` took)
+        if (tokenCount(name) === 0) return false;
         const low = stringDowncase(name);
         return (
-          tokenCount(name) > 0 &&
           !ownGlosses.includes(low) &&
           !(firstWord === name && tokenCount(name) === 1 && commonWords.has(low))
         );
