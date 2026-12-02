@@ -39,6 +39,13 @@ import {
   type TranslationEntry,
   type TranslationVerse,
 } from "./data-yaml.js";
+import {
+  isNameSense,
+  type NameException,
+  type NameSense,
+  namePlurals,
+  transliterate,
+} from "./names.js";
 
 export type { Segment };
 
@@ -605,6 +612,77 @@ export function checkGreekOnly(
         `${baselinePath}: ${where}: no longer appeals to the Hebrew or other translations (or is gone); delete its line`
     );
   return [...appeals, ...stale];
+}
+
+// ---- Proper names from the Greek (data/AGENTS.md rule 8, #182) ---------------
+//
+// Every name gloss is the lemma transliterated by the owner's scheme
+// (./names.ts), with its possessive and Greek plural, unless
+// data/name-exceptions.tsv lists the sense as rendered by hand.
+
+/** data/name-exceptions.tsv: lemma, sense and why per line, # comments. */
+export const readNameExceptions = (path: string): NameException[] =>
+  existsSync(path)
+    ? readLines(path)
+        .filter((l) => l !== "" && !l.startsWith("#") && !l.startsWith("lemma\t"))
+        .map((l) => {
+          const [lemma, sense] = splitTab(l);
+          return { lemma: nfc(lemma), sense: sense ?? "" };
+        })
+    : [];
+
+/**
+ * `check-names`: problems with the name glosses of ENTRIES: each must follow
+ * the #182 scheme unless EXCEPTIONS lists it, and every exception must still
+ * name a name sense. EXCEPTIONS_PATH names the list in the messages.
+ */
+export function checkNames(
+  entries: readonly { readonly lemma: string; readonly senses: readonly NameSense[] }[],
+  exceptions: readonly NameException[],
+  exceptionsPath = "data/name-exceptions.tsv"
+): string[] {
+  const listed = new Set(exceptions.map((x) => `${x.lemma}\t${x.sense}`));
+  const seen = new Set<string>();
+  const problems = entries.flatMap(({ lemma, senses }) =>
+    senses.flatMap((s): string[] => {
+      if (!isNameSense(lemma, s)) return [];
+      const key = `${lemma}\t${s.sense}`;
+      if (listed.has(key)) {
+        seen.add(key);
+        return [];
+      }
+      const t = transliterate(lemma);
+      const plurals = namePlurals(lemma);
+      const allowed = new Set([t, `${t}'s`, ...plurals.flatMap((p) => [p, `${p}'s`, `${p}'`])]);
+      const where = `lemma ${lemma} sense ${s.sense}`;
+      const fix = `; render it from the Greek by the #182 scheme (src/gsb/names.ts), or list it in ${exceptionsPath} with a why`;
+      const first =
+        s.gloss[0] === t
+          ? []
+          : [`${where}: gloss ${quote(s.gloss[0])} should be ${quote(t)}${fix}`];
+      const others = s.gloss
+        .slice(1)
+        .filter((g) => isCharUpperCase(Array.from(g)[0]) && !allowed.has(g))
+        .map(
+          (g) =>
+            `${where}: gloss ${quote(g)} is not a form of ${quote(t)} (expected one of ${[...allowed].map(quote).join(", ")})${fix}`
+        );
+      const plural =
+        s.plural === undefined || plurals.includes(s.plural)
+          ? []
+          : [
+              `${where}: plural ${quote(s.plural)} should be ${plurals.map(quote).join(" or ")}, the Greek plural${fix}`,
+            ];
+      return [...first, ...others, ...plural];
+    })
+  );
+  const stale = exceptions
+    .filter((x) => !seen.has(`${x.lemma}\t${x.sense}`))
+    .map(
+      (x) =>
+        `${exceptionsPath}: ${x.lemma} ${x.sense} is not a name sense in the concordance (or is listed twice); delete its line`
+    );
+  return [...problems, ...stale];
 }
 
 // ---- The chapter checker -----------------------------------------------------

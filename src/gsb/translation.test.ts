@@ -18,6 +18,7 @@ import {
   checkGlosses,
   checkGlossFiles,
   checkGreekOnly,
+  checkNames,
   chapterFileNumber,
   glossReasoning,
   otherSourceTerms,
@@ -625,6 +626,47 @@ describe("from the Greek alone (rule 21)", () => {
       "base.tsv: b: now appeals only to Hebrew; change its terms column to that",
       'd: reasoning appeals to "NRSV"; the GSB is rendered from the Greek alone (data/AGENTS.md rule 21): rest it on Greek usage and our own Greek data, and drop the appeal to the Hebrew or other translations',
       "base.tsv: c: no longer appeals to the Hebrew or other translations (or is gone); delete its line",
+    ]);
+  });
+});
+
+describe("checkNames", () => {
+  const entry = (lemma: string, gloss: string[], plural?: string, sense = "name") => ({
+    lemma,
+    senses: [{ sense, gloss, why: "", ...(plural ? { plural } : {}) }],
+  });
+
+  it("passes names by the scheme, with possessives and Greek plurals", () => {
+    expect(
+      checkNames(
+        [
+          entry("Ἀβραάμ", ["Abraam", "Abraam's"]),
+          entry("Χαναναῖος", ["Chananaios", "Chananaioi"], "Chananaioi"),
+          entry("θεός", ["God"]),
+          entry("ἀλλόφυλος", ["Philistine"]),
+        ],
+        []
+      )
+    ).toEqual([]);
+  });
+
+  it("names the expected form", () => {
+    expect(checkNames([entry("Μωϋσῆς", ["Moses"])], [])).toEqual([
+      'lemma Μωϋσῆς sense name: gloss "Moses" should be "Moyses"; render it from the Greek by the #182 scheme (src/gsb/names.ts), or list it in data/name-exceptions.tsv with a why',
+    ]);
+    expect(
+      checkNames([entry("Χαναναῖος", ["Chananaios", "Chananaioi"], "Chananaioss")], [])[0]
+    ).toMatch(/plural "Chananaioss" should be "Chananaioi" or "Chananaios"/);
+    expect(checkNames([entry("Χαναναῖος", ["Chananaios", "Canaanites"])], [])[0]).toMatch(
+      /gloss "Canaanites" is not a form of "Chananaios"/
+    );
+  });
+
+  it("skips listed exceptions and reports stale ones", () => {
+    const hebrew = entry("Ἑβραῖος", ["Hebraia", "Hebraiai"], "Hebraiai", "woman");
+    expect(checkNames([hebrew], [{ lemma: "Ἑβραῖος", sense: "woman" }])).toEqual([]);
+    expect(checkNames([], [{ lemma: "Ἑβραῖος", sense: "woman" }])).toEqual([
+      "data/name-exceptions.tsv: Ἑβραῖος woman is not a name sense in the concordance (or is listed twice); delete its line",
     ]);
   });
 });
