@@ -10,7 +10,7 @@
 // documented in data/literal/README.md.
 //
 // First ported from scripts/gsb-literal.scm in jamesaorson/ursinia. The
-// generated chapters and the check's output are pinned (pinned.test.ts);
+// generated chapters and the check's output are pinned (pinned*.test.ts);
 // a suggested fix is printed as the YAML to paste into a data file. The
 // command first moves to the repo root; `literal` itself works under the
 // current directory, so a test can run it on a copy of the data.
