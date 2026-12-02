@@ -83,7 +83,8 @@
 - verse: 5
   status: draft
   literal:
-    - ["Righteous [one]", 3]
+    - ["Righteous", 3]
+    - ["[one]"]
     - ["will discipline", [1, discipline, "παιδεύω"]]
     - ["me", 2]
     - ["in", 4]
@@ -173,11 +174,11 @@
 - verse: 10
   status: draft
   literal:
-    - ["They will fall", 1]
+    - ["Sinful", 5]
+    - ["will fall", 1]
     - ["in", 2]
     - ["his/its", 4]
-    - ["casting net", [3, casting-net, "ἀμφίβληστρον"]]
-    - ["sinful;", 5]
+    - ["casting net;", [3, casting-net, "ἀμφίβληστρον"]]
     - ["according to", 6]
     - ["alone", 7]
     - ["I", 9]

@@ -146,11 +146,12 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["let not deceive", 2, [3, deceive, "ἀπατάω"]]
-    - ["me", 4]
+    - ["let not", 2, [3, deceive, "ἀπατάω"]]
     - ["beauty", [5, beauty, "κάλλος"]]
     - ["of acting unlawfully", [7, act-unlawfully, "παρανομέω"]]
-    - ["woman,", 6]
+    - ["woman", 6]
+    - ["deceive", {cont: 3}]
+    - ["me,", 4]
     - ["and", 8]
     - ["of every", [9, every]]
     - ["lying under", [10, lie-under, "ὑπόκειμαι"]]

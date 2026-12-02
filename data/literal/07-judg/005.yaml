@@ -116,8 +116,8 @@
 - verse: 7
   status: draft
   literal:
-    - ["They failed", [1, fail, "ἐκλείπω"]]
-    - ["mighty", 2]
+    - ["Mighty", 2]
+    - ["failed", [1, fail, "ἐκλείπω"]]
     - ["in", 3]
     - ["Israel,", 4]
     - ["they failed,", [5, fail, "ἐκλείπω"]]
@@ -418,9 +418,9 @@
     - ["of horse", 4]
     - ["were hindered,", [2, hinder, "ἐμποδίζω"]]
     - ["in haste", 5]
-    - ["they hastened", [6, hasten, "σπεύδω"]]
     - ["strong", 7]
-    - ["of it.", 8]
+    - ["of it", 8]
+    - ["hastened.", [6, hasten, "σπεύδω"]]
 
 - verse: 23
   status: draft
@@ -566,7 +566,7 @@
     - ["dividing up", [4, divide-up, "διαμερίζω"]]
     - ["spoils?", 5]
     - ["Compassionate", [6, compassionate, "οἰκτίρμων"]]
-    - ["he will pity", [7, pity, "οἰκτίρω"]]
+    - ["will pity", [7, pity, "οἰκτίρω"]]
     - ["into", 8]
     - ["head", 9]
     - ["of man;", 10]

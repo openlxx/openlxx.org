@@ -245,18 +245,6 @@
     - ["[are]"]
     - ["your", 11]
     - ["bondmen.", [10, bondman, "δοῦλος"]]
-- verse: "ps.118.110"
-  why: "ἔθεντο ἁμαρτωλοὶ παγίδα μοι: ἁμαρτωλοί is the subject; the rules read it as an adjective of the trap (\"They put sinful trap\", false actor; ursinia-vff.69 (1))."
-  literal:
-    - ["Sinful", 2]
-    - ["put", 1]
-    - ["trap", 3]
-    - ["to me,", 4]
-    - ["and", 5]
-    - ["out of", 6]
-    - ["your", 9]
-    - ["commandments", [7, absorbed], 8]
-    - ["I did not wander.", 10, [11, wander, "πλανάω"]]
 - verse: "ps.118.114"
   why: "βοηθός μου καὶ ἀντιλήμπτωρ μου εἶ σύ: two predicates joined by καί; rule 2a moved only the second, giving \"My helper and you are my upholder\". Both kept before the verb."
   literal:
@@ -272,18 +260,6 @@
     - ["your", 12]
     - ["people", [10, absorbed], 11]
     - ["I hoped.", [13, hope, "ἐλπίζω"]]
-- verse: "ps.118.122"
-  why: "μὴ συκοφαντησάτωσάν με ὑπερήφανοι: the substantive adjective is the subject; the rules gave \"let them not slander me arrogant\" (ursinia-vff.69 (1))."
-  literal:
-    - ["Accept", [1, accept, "ἐκδέχομαι"]]
-    - ["your", 4]
-    - ["bondman", [2, absorbed], [3, bondman, "δοῦλος"]]
-    - ["into", 5]
-    - ["good,", 6]
-    - ["let not", 7, [8, slander, "συκοφαντέω"]]
-    - ["arrogant", 10]
-    - ["slander", {cont: 8}]
-    - ["me.", 9]
 - verse: "ps.118.139"
   why: "ἐπελάθοντο τῶν ἐντολῶν σου οἱ ἐχθροί μου: the subject after the genitive object was not moved (\"they forgot your commandments my enemies\", the enemies readable as a second object). ὅτι gives the reason."
   literal:
@@ -605,18 +581,6 @@
     - ["[the] Lord", 11]
     - ["his", 14]
     - ["God;", [12, unrendered], 13]
-- verse: "ps.149.5"
-  why: "καυχήσονται ὅσιοι: the substantive adjective ὅσιοι is the subject; the rules gave \"They will boast devout\" (rule fault ursinia-vff.69 (1))."
-  literal:
-    - ["Devout", [2, devout, "ὅσιος"]]
-    - ["will boast", [1, boast, "καυχάομαι"]]
-    - ["in", 3]
-    - ["glory,", 4]
-    - ["and", 5]
-    - ["will be overjoyed", [6, be-overjoyed, "ἀγαλλιάω"]]
-    - ["upon", 7]
-    - ["their", 10]
-    - ["couches.", [8, absorbed], [9, couch, "κοίτη"]]
 # Psalms 85-89
 - word: "ps.85.5#4"
   before: "[are]"
@@ -827,19 +791,6 @@
     - ["of Israel,", 9]
     - ["of our", 11]
     - ["king.", 10]
-- verse: "ps.88.23"
-  why: "οὐκ ὠφελήσει ἐχθρὸς ἐν αὐτῷ: the substantive adjective ἐχθρός is the subject; the rules left it after the verb with \"he\" (\"he will not avail enemy\", wrong actor; rule fault ursinia-vff.69 (1))."
-  literal:
-    - ["enemy", 3]
-    - ["will not avail", 1, 2]
-    - ["in", 4]
-    - ["him/it,", 5]
-    - ["and", 6]
-    - ["son", 7]
-    - ["of lawlessness", 8]
-    - ["will not add", 9, [10, add, "προστίθημι"]]
-    - ["to mistreat", [11, infinitive], 12]
-    - ["him;", 13]
 - verse: "ps.88.28"
   why: "κἀγὼ πρωτότοκον θήσομαι αὐτόν: πρωτότοκον is the object's predicate (\"put him firstborn\"); in Greek order after \"I\" it read as said of the speaker."
   literal:
@@ -1045,19 +996,6 @@
   subject: "he/she/it"
   sense: lead-astray
   why: "ἐπλάνησεν αὐτούς: active transitive, made them wander; the subject is not ἐξουδένωσις (contempt), so the open pronoun."
-- verse: "ps.106.42"
-  why: "ὄψονται εὐθεῖς: the substantive adjective is the subject; the rules gave \"They will see straight\" (wrong actor). Rule fault ursinia-vff.69 (1)."
-  literal:
-    - ["Straight", [2, straight, "εὐθύς"]]
-    - ["will see", 1]
-    - ["and", 3]
-    - ["will be gladdened,", 4]
-    - ["and", 5]
-    - ["every", [6, every]]
-    - ["lawlessness", 7]
-    - ["will stop up", [8, stop-up, "ἐμφράσσω"]]
-    - ["its", 11]
-    - ["mouth.", [9, absorbed], 10]
 - word: "ps.106.43#1"
   after: "[is]"
   why: "τίς σοφός: verbless question, \"Who wise\" does not read."
@@ -1093,21 +1031,6 @@
 - word: "ps.57.9#7"
   tag: "N-NSN"
   why: "ἐπέπεσε πῦρ: fire fell (upon them); the subject, not the object of a \"he/she/it\"."
-- verse: "ps.57.11"
-  why: "εὐφρανθήσεται δίκαιος: the substantive adjective is the subject; the rules gave \"He will be gladdened righteous\". Rule fault ursinia-vff.69 (1), as Ps 106:42."
-  literal:
-    - ["Righteous", 2]
-    - ["will be gladdened", [1, gladden, "εὐφραίνω"]]
-    - ["whenever", 3]
-    - ["he/she/it see", 4]
-    - ["vengeance", 5]
-    - ["of ungodly.", 6]
-    - ["His", 9]
-    - ["hands", [7, absorbed], 8]
-    - ["he/she/it will wash", [10, wash, "νίπτω"]]
-    - ["in", 11]
-    - ["the blood", 12, 13]
-    - ["of the sinful.", 14, [15, sinful, "ἁμαρτωλός"]]
 - word: "ps.58.6#17"
   sense: not
   why: "μὴ οἰκτειρήσῃς: a prohibition, \"do not pity\" (parallel πρόσχες); the infinitive before it made the rules read a fear, \"lest\"."
@@ -1229,22 +1152,6 @@
 - word: "ps.63.9#7"
   subject: ""
   why: "ἐταράχθησαν πάντες οἱ θεωροῦντες αὐτούς: the subject moved without the participle's object, \"were troubled them\"."
-- verse: "ps.63.11"
-  why: "εὐφρανθήσεται δίκαιος: the substantive adjective is the subject, as Ps 57:11 (ursinia-vff.69 (1))."
-  literal:
-    - ["Righteous", 2]
-    - ["will be gladdened", [1, gladden, "εὐφραίνω"]]
-    - ["upon", 3]
-    - ["the Lord,", 4, 5]
-    - ["and", 6]
-    - ["will hope", [7, hope, "ἐλπίζω"]]
-    - ["upon", 8]
-    - ["him;", 9]
-    - ["and", 10]
-    - ["all", 12]
-    - ["the straight", 13, [14, straight, "εὐθύς"]]
-    - ["will be praised", [11, praise, "ἐπαινέω"]]
-    - ["to the heart.", 15, 16]
 - word: "ps.58.6#18"
   subject: ""
   why: "μὴ οἰκτειρήσῃς: a prohibition has no subject pronoun (README, μή); with ps.58.6#17."
@@ -1580,25 +1487,9 @@
 - word: "ps.33.2#10"
   after: "[is]"
   why: "Verbless ἡ αἴνεσις αὐτοῦ ἐν τῷ στόματί μου."
-- verse: "ps.33.3"
-  why: "πρᾳεῖς is the subject of ἀκουσάτωσαν; the rules left it after the verb as its object, \"let them hear meek\" (rule fault ursinia-vff.69 (1), substantive adjective subject)."
-  literal:
-    - ["In", 1]
-    - ["the Lord", 2, 3]
-    - ["my", 7]
-    - ["soul", [5, absorbed], 6]
-    - ["will be praised;", [4, praise, "ἐπαινέω"]]
-    - ["let", 8]
-    - ["meek", 9]
-    - ["hear", {cont: 8}]
-    - ["and", 10]
-    - ["let them be gladdened.", [11, gladden, "εὐφραίνω"]]
 - word: "ps.33.9#5"
   after: "[is]"
   why: "Verbless ὅτι χρηστὸς ὁ κύριος."
-- word: "ps.33.11#2"
-  subject: ""
-  why: "πλούσιοι is the subject (substantive adjective, ursinia-vff.69 (1)); no second \"they\"."
 - word: "ps.33.16#3"
   after: "[are]"
   why: "Verbless ὀφθαλμοὶ Κυρίου ἐπὶ δικαίους."
@@ -1709,12 +1600,6 @@
   lemma: "θέλω"
   tag: "V-FAI-3S"
   why: "καὶ τὴν ὁδὸν αὐτοῦ θελήσει: future of θέλω, \"he will want his way\", not the dative of θέλησις."
-- word: "ps.36.28#16"
-  subject: ""
-  why: "ἄμωμοι is the subject of ἐκδικηθήσονται; no second \"they\"."
-- word: "ps.36.29#3"
-  subject: ""
-  why: "δίκαιοι is the subject of κληρονομήσουσι; no second \"they\"."
 - word: "ps.36.30#3"
   subject: ""
   why: "στόμα δικαίου is the subject of μελετήσει; no second pronoun (ursinia-vff.69 (2))."
@@ -1952,47 +1837,15 @@
     - ["unrighteous", [2, unrighteous, "ἄδικος"]]
     - ["into", 5]
     - ["ruination.", [6, ruination, "καταφθορά"]]
-- verse: "ps.139.14"
-  why: "δίκαιοι and εὐθεῖς are substantive subjects (\"righteous [ones] will acknowledge\", \"straight [ones] will reside\"); the rules gave \"righteous they\" and \"will reside straight\", an adverb (ursinia-vff.69 (1))."
-  literal:
-    - ["Except", 1]
-    - ["righteous [ones]", 2]
-    - ["will acknowledge", [3, acknowledge, "ἐξομολογέω"]]
-    - ["your", 6]
-    - ["name,", [4, absorbed], 5]
-    - ["and", 7]
-    - ["straight [ones]", [9, straight, "εὐθύς"]]
-    - ["will reside", [8, reside, "κατοικέω"]]
-    - ["in", 10]
-    - ["your", 13]
-    - ["face.", [11, absorbed], 12]
-- verse: "ps.140.5"
-  why: "παιδεύσει με δίκαιος: the substantive adjective is the subject, \"righteous [one] will discipline me\"; the rules gave \"He will discipline me righteous\", which reads as a result (ursinia-vff.69 (1))."
-  literal:
-    - ["Righteous [one]", 3]
-    - ["will discipline", [1, discipline, "παιδεύω"]]
-    - ["me", 2]
-    - ["in", 4]
-    - ["mercy", 5]
-    - ["and", 6]
-    - ["will reprove", 7]
-    - ["me,", 8]
-    - ["but", 10]
-    - ["let not", 12, [13, make-sleek, "λιπαίνω"]]
-    - ["oil", 9]
-    - ["of sinful", [11, sinful, "ἁμαρτωλός"]]
-    - ["make sleek", {cont: 13}]
-    - ["my", 16]
-    - ["head;", [14, absorbed], 15]
-    - ["that", 17]
-    - ["further", 18]
-    - ["and", 19]
-    - ["further", 20]
-    - ["my", 23]
-    - ["prayer", [21, absorbed], 22]
-    - ["in", 24]
-    - ["their", 27]
-    - ["goodwills.", [25, absorbed], [26, goodwill, "εὐδοκία"]]
+- word: "ps.139.14#2"
+  after: "[ones]"
+  why: "πλὴν δίκαιοι ἐξομολογήσονται: the substantive adjectives are the subjects (the rule, round 4); \"[ones]\" supplied here and at #9."
+- word: "ps.139.14#9"
+  after: "[ones]"
+  why: "As #2: κατοικήσουσιν εὐθεῖς."
+- word: "ps.140.5#3"
+  after: "[one]"
+  why: "παιδεύσει με δίκαιος: the substantive adjective is the subject (the rule, round 4); \"[one]\" supplied, \"Righteous will discipline me\" reads as a name."
 - word: "ps.140.6#2"
   tag: "V-PMP-APN"
   sense: hold-to
@@ -2240,9 +2093,6 @@
 - word: "ps.111.9#16"
   english: "his/its"
   why: "The man's horn: the nearest noun αἰῶνος gave \"its\"; the open form."
-- word: "ps.111.10#2"
-  subject: ""
-  why: "ἁμαρτωλός is the subject before the verb (rule fault ursinia-vff.69 (1)): no doubled \"he\"."
 - word: "ps.112.3#5"
   english: "settings"
   why: "μέχρι governs δυσμῶν: \"up to settings\", not \"up to of settings\"."
@@ -2352,21 +2202,12 @@
 - word: "ps.117.14#9"
   subject: "he/she/it"
   why: "ἐγένετό μοι εἰς σωτηρίαν: the Lord of the clause before is the subject, not the impersonal \"it\"."
-- word: "ps.117.15#10"
-  subject: ""
-  why: "δεξιὰ Κυρίου is the subject before the verb (substantive adjective, rule fault ursinia-vff.69 (1)): no doubled \"she\"."
-- word: "ps.117.16#3"
-  subject: ""
-  why: "As ps.117.15#10."
 - word: "ps.117.18#6"
   english: "to the"
   why: "τῷ θανάτῳ οὐ παρέδωκέν με: handed over to death, the recipient, not \"by\"."
 - word: "ps.117.20#1"
   after: "[is]"
   why: "αὕτη ἡ πύλη τοῦ κυρίου, verbless: \"This gate of the Lord\" does not read."
-- word: "ps.117.20#7"
-  subject: ""
-  why: "δίκαιοι is the subject before the verb (rule fault ursinia-vff.69 (1)): no doubled \"they\"."
 - word: "ps.117.21#3"
   sense: because
   why: "ὅτι gives the reason for the acknowledging."
@@ -2690,18 +2531,6 @@
     - ["me", 13]
     - ["its", 16]
     - ["mouth.", 15]
-- verse: "ps.68.33"
-  why: "ἰδέτωσαν πτωχοί: the anarthrous substantive adjective after the verb was not taken as its subject, \"Let them see poor\" (rule fault, ursinia-vff.69 (1))."
-  literal:
-    - ["Let", [1, see, "ὁράω"]]
-    - ["poor", 2]
-    - ["see", {cont: 1}]
-    - ["and", 3]
-    - ["let them be gladdened,", [4, gladden, "εὐφραίνω"]]
-    - ["seek out", [5, seek-out, "ἐκζητέω"]]
-    - ["God", [6, unrendered], 7]
-    - ["and", 8]
-    - ["you will live.", 9]
 - verse: "ps.68.34"
   why: "εἰσήκουσεν τῶν πενήτων ὁ κύριος: the subject after the verb's genitive object was not moved and the verb was given \"he/she/it\" beside it (rule fault). ὅτι gives the reason. Written with the subject moved; the καί-joined verb then takes no pronoun."
   literal:
@@ -2741,18 +2570,12 @@
     - ["face", [9, absorbed], 10]
     - ["saw", 8]
     - ["uprightness.", [7, uprightness, "εὐθύτης"]]
-- word: "ps.11.2#5"
-  subject: ""
-  why: "ὅσιος, a substantive adjective, is the subject of ἐκλέλοιπεν; \"he has failed devout\" made another person the subject (rule fault, ursinia-vff.69 (1))."
 - word: "ps.11.5#15"
   sense: master
   why: "τίς ἡμῶν κύριός ἐστιν; the boasters ask who is lord over them: a lord in general, not the divine name; also avoids \"our [the] Lord\"."
 - word: "ps.11.7#4"
   before: "[are]"
   why: "Verbless clause: \"The oracles of [the] Lord oracles chaste\" does not read."
-- word: "ps.13.1#7"
-  subject: ""
-  why: "ἄφρων, a substantive adjective, is the subject of Εἶπεν; \"He said witless\" made another person speak (rule fault, ursinia-vff.69 (1)). Romans 3:10-12 quotes the verse loosely."
 - word: "ps.13.1#21"
   subject: "[there]"
   why: "οὐκ ἔστιν ποιῶν: existential, \"there is not [one] doing\"; \"he is not making\" asserts about some he."
@@ -3306,9 +3129,6 @@
 - word: "ps.73.16#6"
   english: "yours"
   why: "As #1."
-- word: "ps.73.18#7"
-  subject: ""
-  why: "ἐχθρός is the subject of ὠνείδισεν; \"Enemy he taunted\" doubled it."
 - word: "ps.73.18#16"
   english: "his/its"
   why: "τὸ ὄνομα αὐτοῦ: the Lord's name, not the people's (\"its\"); open form."
@@ -3476,28 +3296,6 @@
     - ["of me", 17]
     - ["from afar", 18]
     - ["stood;", 19]
-- verse: "ps.39.4"
-  why: "ὄψονται πολλοὶ καὶ φοβηθήσονται: the substantive adjective πολλοί is the subject; left after the verb it read as the object (\"they will see many\"), a wrong actor. Rule fault .69 (1)."
-  literal:
-    - ["and", 1]
-    - ["he/she/it threw in", [2, throw-in, "ἐμβάλλω"]]
-    - ["into", 3]
-    - ["my", 6]
-    - ["mouth", [4, absorbed], 5]
-    - ["chant", [7, chant, "ᾆσμα"]]
-    - ["new,", 8]
-    - ["hymn", [9, hymn, "ὕμνος"]]
-    - ["to our", 12]
-    - ["God;", [10, absorbed], 11]
-    - ["many", 14]
-    - ["will see", 13]
-    - ["and", 15]
-    - ["will fear,", [16, fear, "φοβέω"]]
-    - ["and", 17]
-    - ["will hope", 18]
-    - ["upon", 19]
-    - ["[the]"]
-    - ["Lord.", 20]
 - verse: "ps.39.13"
   why: "περιέσχον με κακά: the neuter plural κακά is the subject; the rules kept \"they encompassed me bad\", a wrong actor. Rule fault .66 (5) (neuter subject after the verb)."
   literal:
@@ -3743,19 +3541,9 @@
 - word: "ps.5.5#2"
   sense: not
   why: "οὐχὶ θεὸς θέλων ἀνομίαν σὺ εἶ: οὐχί negates the clause, \"not\", not the answer \"no\"."
-- verse: "ps.5.6"
-  why: "παράνομοι, a substantive adjective, is the subject of διαμενοῦσιν; the rules read it after the verb as its object (\"They will not remain throughout lawbreaking\", wrong actor; rule fault ursinia-vff.69 (1))."
-  literal:
-    - ["Lawbreaking [ones]", [3, lawbreaking, "παράνομος"]]
-    - ["will not remain throughout", 1, [2, remain-throughout, "διαμένω"]]
-    - ["opposite", 4]
-    - ["your", 7]
-    - ["eyes;", [5, absorbed], 6]
-    - ["you hated,", 8]
-    - ["Lord,", 9]
-    - ["all", 10]
-    - ["the [ones] working", 11, 12]
-    - ["the lawlessness.", 13, 14]
+- word: "ps.5.6#3"
+  after: "[ones]"
+  why: "παράνομοι, a substantive adjective, is the subject of διαμενοῦσιν (the rule, round 4); \"[ones]\" supplied, \"Lawbreaking will not remain\" reads as a noun."
 - word: "ps.5.10#1"
   sense: because
   why: "ὅτι gives the reason."
@@ -3936,9 +3724,6 @@
 - word: "ps.9.13#1"
   sense: because
   why: "ὅτι gives the reason."
-- word: "ps.9.13#6"
-  subject: "he"
-  why: "ἐκζητῶν τὰ αἵματα αὐτῶν ἐμνήσθη: the nominative masculine participle gives the gender (rule 16a); the rules gave the verb no subject (\"seeking out their bloods remembered\")."
 - word: "ps.9.17#13"
   tag: "A-NSM"
   why: "ὁ ἁμαρτωλός: masculine with its article; the adjective rule made it agree with ᾠδή across the sentence end (\"she was seized the sinful\")."
@@ -4694,9 +4479,6 @@
 - word: "ps.103.27#4"
   subject: ""
   why: "πάντα ... προσδοκῶσιν: the neuter plural before the verb is its subject; no pronoun beside it."
-- word: "ps.103.29#6"
-  subject: "they"
-  why: "ἀποστρέψαντος δέ σου τὸ πρόσωπον ταραχθήσονται: the third plural (the creatures of v27-28); without a pronoun the genitive absolute's \"you\" read as the subject (\"you ... will be troubled\")."
 - word: "ps.103.33#12"
   sense: while
   why: "ἕως ὑπάρχω: as long as I exist; \"until I exist\" reverses it."
@@ -4719,18 +4501,6 @@
 - word: "ps.90.9#6"
   before: "[are]"
   why: "ὅτι σύ, Κύριε, ἡ ἐλπίς μου: verbless."
-- verse: "ps.90.10"
-  why: "οὐ προσελεύσεται πρὸς σὲ κακά: κακά (neuter plural) is the subject; the rules gave \"He/she/it will not approach to you bad\" (rule fault: neuter subject after its verb, ursinia-vff.69 (2))."
-  literal:
-    - ["Bad", 5]
-    - ["will not approach", 1, [2, approach, "προσέρχομαι"]]
-    - ["to", [3, to]]
-    - ["you,", 4]
-    - ["and", 6]
-    - ["lash", [7, lash, "μάστιξ"]]
-    - ["will not draw near", 8, 9]
-    - ["to your", 12]
-    - ["tenting;", [10, absorbed], 11]
 - word: "ps.91.3#3"
   before: "[in]"
   why: "τὸ πρωί: the adverbial accusative of time; \"to declare the morning\" made it the thing declared (as exod.36.3#30)."
@@ -5060,20 +4830,6 @@
 - word: "ps.51.4#6"
   sense: as-it-were
   why: "ὡσεὶ ξυρόν: likeness, not a measure."
-- verse: "ps.51.8"
-  why: "δίκαιοι is the subject of ὄψονται and φοβηθήσονται; the rules left the substantive adjective after the verb as if its object (\"they will see righteous\", a wrong actor; rule fault ursinia-vff.69 (1)). Written by the rules otherwise."
-  literal:
-    - ["And", 1]
-    - ["righteous", 3]
-    - ["will see", 2]
-    - ["and", 4]
-    - ["will fear,", [5, fear, "φοβέω"]]
-    - ["and", 6]
-    - ["upon", 7]
-    - ["him", 8]
-    - ["they will laugh", [9, laugh, "γελάω"]]
-    - ["and", 10]
-    - ["will say", [11, say, "λέγω"]]
 - word: "ps.51.10#1"
   after: "[am]"
   why: "ἐγὼ δὲ ὡσεὶ ἐλαία: verbless; without \"[am]\" \"I as it were ... olive\" does not read."
@@ -5184,9 +4940,6 @@
 - word: "ps.54.13#1"
   sense: because
   why: "ὅτι gives the reason."
-- word: "ps.54.13#4"
-  subject: ""
-  why: "ἐχθρός is the stated subject of ὠνείδισεν; no second pronoun (rule fault ursinia-vff.69 (1))."
 - word: "ps.54.15#1"
   english: "who"
   why: "ὅς: the man addressed in 54:14 (ἄνθρωπε), a person: \"who\"."
@@ -5332,9 +5085,6 @@
 - word: "ps.20.8#1"
   sense: because
   why: "ὅτι gives the reason."
-- word: "ps.20.10#18"
-  subject: ""
-  why: "πῦρ (#20) is the subject of καταφάγεται (\"fire will devour them\"); a tag override on it is ignored (rule fault, ursinia-vff.69 (2)), so the doubled pronoun is dropped."
 - word: "ps.20.12#1"
   sense: because
   why: "ὅτι gives the reason for 20:11."
@@ -5945,21 +5695,6 @@
     - ["his", 15]
     - ["wrath?", [13, absorbed], 14]
     - ["Interlude.", [16, interlude, "διάψαλμα"]]
-- verse: "ps.76.17"
-  why: "εἴδοσάν σε ὕδατα: the neuter plural subject after the object pronoun was not taken, \"They saw you waters\" (doubled subject; rule fault ursinia-vff.69 (2))."
-  literal:
-    - ["Waters", 3]
-    - ["saw", [1, see, "ὁράω"]]
-    - ["you,", 2]
-    - ["God,", [4, unrendered], 5]
-    - ["waters", 8]
-    - ["saw", [6, see, "ὁράω"]]
-    - ["you", 7]
-    - ["and", 9]
-    - ["feared,", 10]
-    - ["and", 11]
-    - ["abysses", [13, abyss, "ἄβυσσος"]]
-    - ["were troubled;", 12]
 - verse: "ps.77.35"
   why: "ὁ θεὸς ὁ ὕψιστος λυτρωτὴς αὐτῶν ἐστιν: the possessive of λυτρωτής was put before the attributive ὁ ὕψιστος of θεός, \"God their most high redeemer\" (wrong attachment)."
   literal:

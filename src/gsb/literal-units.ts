@@ -45,6 +45,8 @@ export interface Unit {
   helper?: string;
   /** a word override's tag set the case: no rule rereads it (nominative/accusative) */
   "case-fixed"?: boolean;
+  /** an anarthrous nominative adjective heading a subject (mark-substantives) */
+  subst?: boolean;
   /** a word override's helper: replaces the case helper the rules give */
   "helper-set"?: string | F;
   "lower-cap"?: boolean;

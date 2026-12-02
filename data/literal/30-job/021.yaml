@@ -84,8 +84,9 @@
   literal:
     - ["Because of", [1, because-of]]
     - ["what", 2]
+    - ["do", 4]
     - ["ungodly", 3]
-    - ["live,", 4]
+    - ["live,", {cont: 4}]
     - ["but", 6]
     - ["they have been made old", [5, make-old, "παλαιόω"]]
     - ["also", [7, also]]

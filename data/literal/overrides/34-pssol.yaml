@@ -263,9 +263,6 @@
   lemma: "αἰνέω"
   tag: "V-FAI-3S"
   why: "καὶ Ἰσραὴλ αἰνέσει τῷ ὀνόματι Κυρίου: the future \"will laud\" with Israel as subject, not the noun αἴνεσις (the form row's first reading)."
-- word: "pssol.10.7#3"
-  subject: ""
-  why: "ὅσιοι (the adjective as a noun) is the subject; \"devout they will acknowledge\" added a second subject."
 - word: "pssol.10.7#8"
   after: "[ones]"
   why: "πτωχούς, the object, stands first; \"poor God will have mercy on\" read it as an adjective on God."
@@ -341,9 +338,6 @@
 - word: "pssol.6.1#9"
   after: "[is]"
   why: "ἡ καρδία αὐτοῦ ἑτοίμη: verbless relative clause, \"his heart ready to call upon\" does not read."
-- word: "pssol.6.2#8"
-  subject: "he/she/it"
-  why: "σωθήσεται has no stated subject; without the pronoun \"the name of [the] Lord will be saved\" makes the name the subject (false)."
 - verse: "pssol.6.3"
   why: "Κυρίου θεοῦ αὐτοῦ: θεοῦ is in apposition, \"[the] Lord his God\"; the rules gave \"[the] Lord of his God\" (says God has a Lord; rule fault as ps.89.17). καὶ πεφυλαγμένα ἔργα ...: verbless, \"[are]\" supplied."
   literal:
@@ -517,12 +511,6 @@
   before: "[is]"
   why: "ἡμῖν ... ἡ εὐδοκία: verbless, \"To us and to our children the goodwill\" does not read."
 # Psalms of Solomon 13
-- word: "pssol.13.1#9"
-  subject: ""
-  why: "Δεξιὰ Κυρίου is the subject; the adjective δεξιά gave a second subject \"she\" (rule fault: a substantival adjective subject read as a gender cue)."
-- word: "pssol.13.1#13"
-  subject: ""
-  why: "δεξιὰ Κυρίου is the subject, as pssol.13.1#9."
 - word: "pssol.13.3#1"
   tag: "N-NPN"
   why: "θηρία ... πονηρά is the subject of ἐπεδράμοσαν, nominative, not the object."
@@ -535,9 +523,6 @@
 - word: "pssol.13.6#3"
   after: "[is]"
   why: "Verbless clause: οὐχ ὁμοία ἡ παιδεία ..., the adjective the predicate."
-- word: "pssol.13.7#3"
-  subject: ""
-  why: "δίκαιος after the verb is its subject; the rules took it as a gender cue and gave \"he\" beside it (rule fault: a substantival adjective subject)."
 - word: "pssol.13.8#1"
   sense: because
   why: "ὅτι gives the reason."
@@ -547,9 +532,6 @@
 - word: "pssol.13.9#18"
   after: "[is]"
   why: "Verbless clause: ἡ γὰρ ζωὴ τῶν δικαίων εἰς τὸν αἰῶνα."
-- word: "pssol.13.10#3"
-  subject: ""
-  why: "ἁμαρτωλοί is the subject; no pronoun beside it (rule fault: a substantival adjective subject)."
 - word: "pssol.13.10#9"
   tag: "N-NSN"
   why: "μνημόσυνον is the subject of the passive εὑρεθήσεται."
@@ -569,9 +551,6 @@
 - word: "pssol.14.1#4"
   after: "[is]"
   why: "Verbless clause: Πιστὸς Κύριος, the adjective the predicate."
-- word: "pssol.14.2#3"
-  subject: ""
-  why: "ὅσιοι Κυρίου is the subject; no pronoun beside it (rule fault: a substantival adjective subject)."
 - word: "pssol.14.2#14"
   tag: "N-NPN"
   why: "τὰ ξύλα τῆς ζωῆς stands beside ὁ παράδεισος, nominative."
@@ -640,12 +619,6 @@
 - word: "pssol.15.11#8"
   tag: "N-NSN"
   why: "σκότος is nominative beside ἀπώλεια."
-- word: "pssol.15.13#8"
-  subject: ""
-  why: "ἁμαρτωλοί after the verb is its subject; no pronoun beside it (rule fault: a substantival adjective subject)."
-- word: "pssol.15.15#19"
-  subject: ""
-  why: "ἁμαρτωλοί before the verb is its subject; no pronoun beside it (rule fault: a substantival adjective subject)."
 # Psalms of Solomon 16
 - word: "pssol.16.2#6"
   tag: "A-ASN"
@@ -654,9 +627,6 @@
 - word: "pssol.16.4#9"
   english: "his/its"
   why: "αὐτοῦ may be the horse's or God's; the open form, not \"its\"."
-- word: "pssol.16.8#3"
-  subject: ""
-  why: "κάλλος γυναικός ... is the subject of ἀπατησάτω, stated after it; no pronoun beside it (rule fault: the third person imperative did not split around a subject after its object pronoun)."
 - word: "pssol.16.8#5"
   tag: "N-NSN"
   why: "κάλλος is the subject of ἀπατησάτω, not its object."
@@ -864,9 +834,6 @@
 - word: "pssol.3.2#17"
   after: "[is]"
   why: "ἀγαθὸς ψαλμὸς τῷ θεῷ: verbless, the adjective first as predicate."
-- word: "pssol.3.3#2"
-  subject: ""
-  why: "δίκαιοι before the verb is its subject; \"Righteous they keep in mind\" doubled it."
 - word: "pssol.3.8#10"
   sense: remove
   why: "τοῦ ἐξᾶραι ἀδικίαν: taking away unrighteousness, not lifting it up (\"of uplifting\")."
@@ -1001,21 +968,6 @@
     - ["of righteous", 12]
     - ["upon", 14]
     - ["sin.", 15]
-- verse: "pssol.3.11"
-  why: "προσέκοψεν ἁμαρτωλός: the substantival ἁμαρτωλός is the subject (\"Sinful tripped\"); the rules gave \"He tripped sinful\", reading it as the object, a wrong actor. Same rule fault as 3:4."
-  literal:
-    - ["Sinful", 2]
-    - ["tripped,", [1, trip, "προσκόπτω"]]
-    - ["and", 3]
-    - ["curses", [4, curse, "καταράομαι"]]
-    - ["his/its", 6]
-    - ["life,", 5]
-    - ["the day", 7, 8]
-    - ["of his/its", 10]
-    - ["genesis", 9]
-    - ["and", 11]
-    - ["pangs", 12]
-    - ["of mother;", 13]
 - verse: "pssol.3.14"
   why: "οὐ μὴ μνησθήσεται: the future passive as a true passive, \"will not be remembered\" (the sinner's ruin, when God visits the righteous; so Ezekiel 18:22 πάντα τὰ παραπτώματα ... οὐ μνησθήσεται). The concordance renders μιμνῄσκω's passive forms as the deponent \"remember\" (voice: active), which made the sinner the one who does not remember; no sense keeps the passive."
   literal:
@@ -1146,9 +1098,6 @@
 - word: "pssol.17.29#3"
   sense: allow
   why: "οὐκ ἀφήσει ἀδικίαν ... αὐλισθῆναι: will not let unrighteousness lodge, not \"forgive\"."
-- word: "pssol.17.31#6"
-  subject: ""
-  why: "πάροικος καὶ ἀλλογενής is the stated subject; \"he\" doubled it."
 - word: "pssol.17.33#7"
   sense: also
   why: "ὡς καὶ τὸ ἀπ’ ἀρχῆς: \"as also the [thing] from beginning\"."

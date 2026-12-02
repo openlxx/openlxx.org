@@ -169,7 +169,8 @@
 - verse: 9
   status: draft
   literal:
-    - ["foreign [ones]", [2, foreign, "ἀλλότριος"]]
+    - ["foreign", [2, foreign, "ἀλλότριος"]]
+    - ["[ones]"]
     - ["devoured", 1]
     - ["his/its", 5]
     - ["strength,", [3, absorbed], 4]

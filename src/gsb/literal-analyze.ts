@@ -2701,12 +2701,14 @@ export function isNom(x: U, definite: boolean, prev?: U): boolean {
     lemmaIn(x, "οὐδείς", "οὐθείς", "μηδείς", "ἕκαστος") ||
     (isNumeral(x) && caseOf(x) === "N") ||
     (prev && lemmaIn(prev, "πᾶς", "ἅπας") && agree(prev, x)) ||
-    T(u(x, "moved"))
+    T(u(x, "moved")) ||
+    T(u(x, "subst"))
   )) {
     return false;
   }
   return (
     caseOf(x) === "N" ||
+    T(u(x, "subst")) ||
     (is(x, "N") && caseOf(x) === false) ||
     (!definite && caseOf(x) === "A" && genOf(x) === "N" && !T(u(x, "case-fixed")))
   );
@@ -3651,6 +3653,176 @@ function markSubjectBefore(units: Unit[]): Unit[] {
   return v;
 }
 
+/** Adjectives that, without a noun, describe the subject rather than name it. */
+const PREDICATIVE_ADJECTIVES = [
+  "μόνος",
+  "πρῶτος",
+  "ἔσχατος",
+  "ὅλος",
+  "πᾶς",
+  "ἅπας",
+  "ἕκαστος",
+  "ὅμοιος",
+  "ἄτεκνος",
+];
+/** Ordinals, predicates of their subject: τρίτος ... ἄρξει "he will rule third". */
+const ORDINALS = [
+  "δεύτερος",
+  "τρίτος",
+  "τέταρτος",
+  "πέμπτος",
+  "ἕκτος",
+  "ἕβδομος",
+  "ὄγδοος",
+  "ἔνατος",
+  "δέκατος",
+];
+/** Neuters used as adverbs: πολὺ ἐλυπήθη, ἴσα ξύλῳ. */
+const ADVERBIAL_NEUTERS = [
+  "πολύς",
+  "ἴσος",
+  "ὀλίγος",
+  "μικρός",
+  "μέγας",
+  "βραχύς",
+  "ταχύς",
+  "λοιπός",
+];
+/**
+ * After its verb, a state the subject is in (ἐπορεύθη στυγνός "went
+ * sullen", ἐκοιμήθη ἄδειπνος). ponytail: a word list, not syntax; add a
+ * lemma when the diff shows another predicate read as the subject.
+ */
+const PREDICATIVE_AFTER = [
+  "ἄδειπνος",
+  "νῆστις",
+  "στυγνός",
+  "ἀνυπόδετος",
+  "γυμνός",
+  "λευκός",
+  "πλάγιος",
+  "πρεσβύτερος",
+  "πλήρης",
+  "κενός",
+  "ἐλεύθερος",
+  "λεπρός",
+  "αἰχμάλωτος",
+];
+
+/**
+ * `mark-substantives` (round 4, R4.1): an anarthrous nominative adjective
+ * with no agreeing nominal beside it, in a clause whose finite verbs are all
+ * third person and not εἰμί/γίνομαι/ὑπάρχω/φαίνομαι or a passive of naming
+ * (there it is the predicate: ὅτι στεῖρα ἦν), with no other nominative of its number in the clause,
+ * is a substantive and can head that verb's subject: Φεύγει ἀσεβής "Ungodly
+ * flees", κατέφαγον ἀλλότριοι "foreign devoured". A neuter only with its
+ * nominative tag set by an override, or with a passive or intransitive
+ * verb (κακά, κακόν are as often objects).
+ */
+function markSubstantives(env: Env, units: Unit[]): Unit[] {
+  const n = units.length;
+  const at = (k: number): U => (k >= 0 && k < n ? units[k] : false);
+  // (also a noun of its number and gender tagged accusative: πόλεις ἔρημοι)
+  const nomOf = (x: U, y: U): boolean =>
+    !!y &&
+    isNominal(y) &&
+    numOf(y) === numOf(x) &&
+    (caseOf(y) === "N" ||
+      // (or an indeclinable: ἕτερα τέσσαρα κέρατα)
+      (caseOf(y) === false && is(y, "A")) ||
+      (is(y, "N") && caseOf(y) === "A" && genOf(y) !== false && genOf(y) === genOf(x)));
+  // (a verb that takes no object: a passive, οὐ κινηθήσεται κακά, or one of
+  // coming, falling, being present, ἥξει ἐφ’ ἡμᾶς κακά; other intransitives
+  // take an inner object, οὐ προφητεύει ἀγαθά)
+  const objectless = (v: Unit): boolean =>
+    (tagField(tp(v), "voice") === "P" &&
+      !isActiveVoice(unitSense(env, v), tagField(tp(v), "tense"))) ||
+    /(έρχομαι|ἔρχομαι|βαίνω|ἥκω|ήκω|πίπτω|πάρειμι)$/.test(lemma(v) as string);
+  // (after a preposition, participle or infinitive the neuter is its object:
+  // εἰς κενὰ καὶ μάταια, λαλῶν ἄδικα)
+  const governed = (i: number): boolean => {
+    let k = i - 1;
+    while (at(k) && (lemmaIn(at(k), "καί") || (is(at(k), "A") && genOf(at(k)) === "N"))) k--;
+    return !!at(k) && (is(at(k), "PREP") || isParticiple(at(k)) || isInfinitive(at(k)));
+  };
+  return units.map((x, i) => {
+    if (!(
+      is(x, "A") &&
+      !T(u(x, "phrase")) &&
+      (caseOf(x) === "N" || (genOf(x) === "N" && caseOf(x) === "A" && !T(u(x, "case-fixed")))) &&
+      !isNumeral(x) &&
+      !["possessive", "attributive", "absorbed"].includes(u(x, "role") as string) &&
+      !lemmaIn(x, ...PREDICATIVE_ADJECTIVES, "οὐδείς", "οὐθείς", "μηδείς") &&
+      // (a neuter ordinal is a fraction: τέταρτον σίκλου)
+      !(lemmaIn(x, ...ORDINALS) && genOf(x) !== "N")
+    )) {
+      return x;
+    }
+    // beside a nominal of its case and number (an article, a noun, another
+    // adjective): an attributive or predicate, not a substantive
+    if (nomOf(x, at(i - 1))) return x;
+    let k = i + 1;
+    while (at(k) && lemmaIn(at(k), ...POSTPOSITIVE)) k++;
+    if (nomOf(x, at(k))) return x;
+    // δεξιὰ καὶ ἀριστερά: joined to a word of another case
+    if (
+      noPost(x) &&
+      lemmaIn(at(k), "καί") &&
+      is(at(k + 1), "A") &&
+      ![false, "N"].includes(caseOf(at(k + 1)))
+    ) {
+      return x;
+    }
+    // its clause, inside its punctuation stretch
+    let a = i;
+    while (a > 0 && noPost(at(a - 1))) a--;
+    let b = i;
+    while (b < n - 1 && noPost(at(b))) b++;
+    const inCl = units.slice(a, b + 1).filter((y) => u(y, "cl") === u(x, "cl"));
+    const verbs = inCl.filter(isFinite);
+    if (
+      verbs.length === 0 ||
+      // (a neuter, nominative or accusative alike, only when tagged by an
+      // override or its verbs take no object)
+      !(
+        genOf(x) !== "N" ||
+        T(u(x, "case-fixed")) ||
+        (verbs.every(objectless) && !governed(i) && !lemmaIn(x, ...ADVERBIAL_NEUTERS))
+      ) ||
+      // (not in a list: γονορρυὴς καὶ λεπρός)
+      (lemmaIn(x, ...PREDICATIVE_AFTER) &&
+        !lemmaIn(at(i - 1), "καί") &&
+        units.slice(0, i).some((y) => verbs.includes(y))) ||
+      verbs.some((v) => {
+        const p = tagField(tp(v), "person");
+        return (
+          lemmaIn(v, "εἰμί", "γίνομαι", "ὑπάρχω") ||
+          /φαίνομαι$/.test(lemma(v) as string) ||
+          // ἅγιοι κληθήσονται: a passive of naming takes a predicate
+          (tagField(tp(v), "voice") === "P" &&
+            lemmaIn(v, "καλέω", "ὀνομάζω", "ἐπονομάζω", "ἐπικαλέω")) ||
+          (p !== false && p !== "3") ||
+          !(numOf(v) === numOf(x) || (isNeuterPlural(x) && numOf(v) === "S"))
+        );
+      }) ||
+      inCl.some(
+        (y) =>
+          y !== x &&
+          is(y, "N", "P", "D") &&
+          (caseOf(y) === "N" ||
+            (is(y, "N") && caseOf(y) === false) ||
+            // (a neuter noun tagged accusative: ἔθνος ἀνέβη ... ἰσχυρόν)
+            (is(y, "N") && genOf(y) === "N" && genOf(x) === "N" && caseOf(y) === "A")) &&
+          [false, numOf(x)].includes(numOf(y)) &&
+          !T(u(y, "prep-obj"))
+      )
+    ) {
+      return x;
+    }
+    return uPlus(x, { subst: true });
+  });
+}
+
 /** `mark-clauses`: cl, the clause number, on every unit (after mark-questions). */
 export function markClauses(units: Unit[]): Unit[] {
   const us = markQuestions(units);
@@ -3738,22 +3910,25 @@ function setHelpers(units: Unit[]): Unit[] {
 
 function verseUnitsByRule(env: Env, ref: string, words: WordRow[]): Unit[] {
   return markSubjectBefore(
-    markClauses(
-      markMh(
-        env,
-        assignVerseContext(
+    markSubstantives(
+      env,
+      markClauses(
+        markMh(
           env,
-          markInfinitiveSubjects(
+          assignVerseContext(
             env,
-            markGerunds(
+            markInfinitiveSubjects(
               env,
-              markOaths(
+              markGerunds(
                 env,
-                assignHelpers(
+                markOaths(
                   env,
-                  markGenitiveAbsolutes(
+                  assignHelpers(
                     env,
-                    assignRoles(env, collapsePhrases(env, baseUnits(env, ref, words)))
+                    markGenitiveAbsolutes(
+                      env,
+                      assignRoles(env, collapsePhrases(env, baseUnits(env, ref, words)))
+                    )
                   )
                 )
               )

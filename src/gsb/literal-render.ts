@@ -1098,9 +1098,17 @@ function isPredicatePerson(env: Env, span: Unit[], k: number): boolean {
  * nouns of its subject WORDS are neuter plural.
  */
 function pluralAgreement(verb: Unit, words: U[]): Unit {
+  // (also an article's adjective or participle with no noun: τὰ χειροποίητα,
+  // τὰ ἐκπορευόμενα)
   const nouns = words.filter(
-    (y) =>
-      is(y, "N", "D") && ["N", "A"].includes(caseOf(y) as string) && u(y, "role") !== "possessive"
+    (y, k) =>
+      (is(y, "N", "D") ||
+        ((is(y, "A") || isParticiple(y)) &&
+          k > 0 &&
+          is(words[k - 1], "T") &&
+          !words.slice(k + 1).some((z) => is(z, "N")))) &&
+      ["N", "A"].includes(caseOf(y) as string) &&
+      u(y, "role") !== "possessive"
   );
   const p = tagField(tp(verb), "person");
   return numOf(verb) === "S" &&
@@ -1109,6 +1117,19 @@ function pluralAgreement(verb: Unit, words: U[]): Unit {
     nouns.every(isNeuterPlural)
     ? uPlus(verb, { "agree-number": "P" })
     : verb;
+}
+
+/**
+ * The word before K's phrase, in its clause, is an active participle (not
+ * an accusative one) or an infinitive that takes the phrase as its object.
+ */
+function governedBy(span: Unit[], k: number): boolean {
+  const p = phraseBefore(span, k);
+  return (
+    !!p &&
+    u(p, "cl") === u(span[k], "cl") &&
+    (isInfinitive(p) || (isParticiple(p) && tagField(tp(p), "voice") !== "P" && caseOf(p) !== "A"))
+  );
 }
 
 /**
@@ -1137,6 +1158,9 @@ function nominativeRun(
         return (
           (isNom(y, definite, prevOf(k)) &&
             !is(phraseBefore(span, k), "PREP") &&
+            // (a neuter accusative after a participle is its object:
+            // καταλείπων τὰ ἱμάτια αὐτοῦ ἔφυγεν)
+            !(caseOf(y) !== "N" && governedBy(span, k)) &&
             (definite || !is(y, "R", "P", "K") || (relativeOk && is(y, "R")))) ||
           ["possessive", "post-demonstrative", "attributive"].includes(u(y, "role") as string) ||
           (caseOf(y) === "G" && is(y, "N", "T", "A")) ||
@@ -1196,7 +1220,24 @@ function findSubjects(env: Env, span0: Unit[]): Unit[] {
         if (!inCl(y)) return k + 1;
         if (is(y, "R")) return k;
         // οἱ δὲ ἱερεῖς καὶ ὁ λαός μὴ βιαζέσθωσαν: καί between two nominatives
-        if (lemmaIn(y, "καί") && isNom(at(k - 1), false, at(k - 2)) && isNom(at(k + 1), true, y))
+        // (also δίκαιος ἀνὴρ καὶ ἄμεμπτος: an adjective of the case after it)
+        if (
+          lemmaIn(y, "καί") &&
+          isNom(at(k - 1), false, at(k - 2)) &&
+          (isNom(at(k + 1), true, y) ||
+            (is(at(k + 1), "A") &&
+              caseOf(at(k + 1)) === "N" &&
+              caseOf(at(k - 1)) === "N" &&
+              numOf(at(k - 1)) === numOf(at(k + 1))))
+        )
+          continue;
+        // (ἐντείνοντες καὶ βάλλοντες: two participles of one case)
+        if (
+          lemmaIn(y, "καί") &&
+          isParticiple(at(k - 1)) &&
+          isParticiple(at(k + 1)) &&
+          caseOf(at(k - 1)) === caseOf(at(k + 1))
+        )
           continue;
         if (is(y, "CONJ") || isFinite(y)) return k + 1;
       }
@@ -1251,7 +1292,21 @@ function findSubjects(env: Env, span0: Unit[]): Unit[] {
         if (isFinite(y) || lemmaIn(y, "καί")) break;
         afterRun.push(y);
       }
-      const w = [...before, ...afterRun].find(
+      // (back past a postpositive or a καί inside the clause and its stretch: γνοὺς δὲ ...
+      // παρέδωκεν, μηρυομένη ἔρια καὶ λίνον ἐποίησεν; not past another verb)
+      const beforeRun: Unit[] = [];
+      for (let k = i - 1; inCl(at(k)) && !isFinite(at(k)) && noPost(at(k)); k--) {
+        // (a καί only between two oblique words; ἡ κεφαλὴ αὐτοῦ ἀκάλυπτος καί
+        // ... περιβαλέσθω is another subject's)
+        if (
+          lemmaIn(at(k), "καί") &&
+          k < clauseStart &&
+          [at(k - 1), at(k + 1)].some((y) => !y || caseOf(y) === "N" || !isNominal(y))
+        )
+          break;
+        beforeRun.push(at(k) as Unit);
+      }
+      const w = [...beforeRun, ...afterRun].find(
         (y) =>
           (isParticiple(y) || is(y, "A", "P", "D")) &&
           u(y, "role") !== "possessive" &&
@@ -1505,6 +1560,44 @@ interface SubjectContext {
   dativePossessor: () => boolean;
   genderCue: () => string | F;
 }
+
+/**
+ * Verbs that take a second accusative (a thing given, put on, offered, a
+ * name or predicate) after the object pronoun: ἐψώμισέν σε τὸ μάννα,
+ * ἀνήνεγκεν αὐτὸν ὁλοκαύτωμα, ἐνέδυσέ με ἱμάτιον. After any other verb a
+ * neuter after its object pronoun is the subject: ἀνέλαβέν με πνεῦμα
+ * "spirit took me up" (round 4, R4.2). ponytail: a word list; add a verb
+ * when the diff shows its second object moved as the subject.
+ */
+const DOUBLE_ACCUSATIVE = [
+  "ψωμίζω",
+  "ποτίζω",
+  "ἐνδύω",
+  "περιβάλλω",
+  "περιτίθημι",
+  "ἐκδύω",
+  "στολίζω",
+  "ἀναφέρω",
+  "προσφέρω",
+  "ἀφορίζω",
+  "ἐπιτίθημι",
+  "τίθημι",
+  "καλέω",
+  "ἐπικαλέω",
+  "ὀνομάζω",
+  "ἐπονομάζω",
+  "πλάσσω",
+  "ἀλλάσσω",
+  "ἀφαιρέω",
+  "ἐμπίμπλημι",
+  "ἐμπίπλημι",
+  "πίμπλημι",
+  "ποιέω",
+  "διδάσκω",
+  "αἰτέω",
+  "ἐρωτάω",
+  "χρίω",
+];
 
 const OBJECT_CASE_FIRST = [
   "καί",
@@ -1800,7 +1893,7 @@ function subjectAfter(
           is(p, "P") && caseOf(p) === "A" && u(p, "role") !== "possessive" && !is(at(j - 2), "PREP")
         );
       })() &&
-      ((at(j) === head && is(head, "N")) || field(unitSense(env, x), "object") !== false)
+      (lemmaIn(x, ...DOUBLE_ACCUSATIVE) || field(unitSense(env, x), "object") !== false)
     ) &&
     // (ἐγώ is no third person verb's subject)
     !(is(head, "P") && ["1", "2"].includes(tagField(tp(head), "person") as string)) &&
@@ -1849,8 +1942,17 @@ function subjectAfter(
       ? nominativeRun(orig, i, clauseStart, false, imper || lemmaIn(x, "εἰμί") || voice !== "A")
       : false;
   // ὅσα τῷ πλησίον σού ἐστιν: a neuter subject before εἰμί, not next to it
+  // (also γίνομαι: εἰ δέ τι ῥῆμα ἀληθινὸν ἐγεγόνει, no impersonal "it")
+  // (not a preposition's object: διὰ τοῦτο ἐγενήθη)
   const neuterBefore =
-    !ok && lemmaIn(x, "εἰμί") && before.some((y) => isNom(y, false) && !is(y, "P"));
+    !ok &&
+    copula &&
+    range(i - clauseStart, clauseStart).some(
+      (k) =>
+        isNom(at(k), false) &&
+        !is(at(k), "P") &&
+        (lemmaIn(x, "εἰμί") || is(at(k), "R", "K") || !is(phraseBefore(orig, k), "PREP"))
+    );
   const subj = !ok ? personalSubject(person, number) : false;
   if (runStart !== false && runStart < i) {
     x = pluralAgreement(x, range(i - runStart, runStart).map(at));
@@ -1939,7 +2041,25 @@ function subjectAfter(
       : nominativeAfter || neuterBefore
         ? ""
         : impersonal !== false
-          ? impersonal
+          ? // (ἐγενήθη ἠτιμωμένη "she came to be disgraced": a nominative
+            // participle or adjective right after it beats "it")
+            (copula &&
+              (() => {
+                const y = at(i + 1);
+                return (
+                  inCl(y) &&
+                  (isParticiple(y) || is(y, "A")) &&
+                  !isNumeral(y) &&
+                  caseOf(y) === "N" &&
+                  numOf(y) === "S" &&
+                  ["M", "F"].includes(genOf(y) as string) &&
+                  // (not πᾶς ὁ βλέπων, ὅμοιός σοι, ἄλλος θεός)
+                  !lemmaIn(y, "πᾶς", "ὅμοιος") &&
+                  !(at(i + 2) && caseOf(at(i + 2)) === "N" && isNominal(at(i + 2))) &&
+                  genderPronoun(y)
+                );
+              })()) ||
+            impersonal
           : // καὶ ἔσται ὅταν ... "and it will be whenever"
             number === "S" &&
               lemmaIn(x, "εἰμί") &&

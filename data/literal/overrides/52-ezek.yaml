@@ -371,29 +371,9 @@
 - word: "ezek.36.32#5"
   sense: do
   why: "οὐ δι’ ὑμᾶς ἐγὼ ποιῶ: \"do\", as 36:22."
-- verse: "ezek.36.33"
-  why: "οἰκοδομηθήσονται ἔρημοι: the desolate [places] are the subject of the passive; the rules gave \"they will be built desolate\", built into desolation, the reverse (rule fault: a plural adjective standing as noun after its verb is not taken as the subject)."
-  literal:
-    - ["These", 1]
-    - ["Adonai", [3, name, "Ἀδωναί"]]
-    - ["[the]"]
-    - ["Lord", 4]
-    - ["says,", 2]
-    - ["In", 5]
-    - ["day", 6]
-    - ["which", 7]
-    - ["I will cleanse", [8, cleanse, "καθαρίζω"]]
-    - ["you", 9]
-    - ["out of", 10]
-    - ["all", 11]
-    - ["your", 13]
-    - ["lawlessnesses,", 12]
-    - ["and", 14]
-    - ["I will settle", [15, settle, "κατοικίζω"]]
-    - ["the cities,", 16, 17]
-    - ["and", 18]
-    - ["desolate [ones]", [20, desolate, "ἔρημος"]]
-    - ["will be built;", [19, build, "οἰκοδομέω"]]
+- word: "ezek.36.33#20"
+  after: "[ones]"
+  why: "οἰκοδομηθήσονται ἔρημοι: the substantive adjective is the subject of the passive (the rule, round 4); \"[ones]\" supplied, \"desolate will be built\" does not read."
 - word: "ezek.36.34#14"
   english: "journeying past"
   why: "παντὸς παροδεύοντος: one genitive phrase, \"of every journeying past\"; the helper was doubled."
@@ -1984,9 +1964,6 @@
 - word: "ezek.31.6#28"
   tag: "N-NSN"
   why: "πλῆθος: the subject of κατῴκησεν, nominative."
-- word: "ezek.31.7#2"
-  subject: "he"
-  why: "ἐγένετο καλός: the masculine adjective gives the gender (rule 16a); not the impersonal \"it came to be\"."
 - word: "ezek.31.7#14"
   sense: because
   why: "ὅτι ἐγενήθησαν αἱ ῥίζαι αὐτοῦ: the reason for its beauty."
@@ -2254,9 +2231,6 @@
   english: "the"
   after: "[ones]"
   why: "τοὺς δ’ ἐν τῇ πόλει: the accusative object of συντελέσει, \"the [ones] in the city\", not the subject \"they\"."
-- word: "ezek.7.18#5"
-  subject: ""
-  why: "καλύψει αὐτοὺς θάμβος: θάμβος is the subject; \"he/she/it will cover them\" gave it another actor (rule fault: a neuter after an object pronoun read as a second object)."
 - word: "ezek.7.23#6"
   after: "[is]"
   why: "διότι ἡ γῆ πλήρης λαῶν: a verbless clause that does not read."
@@ -3211,29 +3185,6 @@
     - ["and", 21]
     - ["woe", 22]
     - ["had been written.", [17, write, "γράφω"]]
-- verse: "ezek.3.12"
-  why: "ἀνέλαβέν με πνεῦμα: πνεῦμα is the subject (as 2:2); the rule that a bare neuter after an object pronoun is a second object made it \"he/she/it took me up spirit\"."
-  literal:
-    - ["And", 1]
-    - ["spirit", 4]
-    - ["took", [2, take-up, "ἀναλαμβάνω"]]
-    - ["me", 3]
-    - ["up,", {cont: 2}]
-    - ["and", 5]
-    - ["I heard", 6]
-    - ["in back of", [7, in-back-of, "κατόπισθεν"]]
-    - ["me,", 8]
-    - ["and", 9]
-    - ["I heard", 10]
-    - ["voice", 11]
-    - ["of great", 13]
-    - ["earthquake,", [12, earthquake, "σεισμός"]]
-    - ["Blessed", 14]
-    - ["the glory", 15, 16]
-    - ["of [the] Lord", 17]
-    - ["out of", 18]
-    - ["his", 21]
-    - ["place.", [19, absorbed], 20]
 - verse: "ezek.3.20"
   why: "ἐν τῷ ἀποστρέφειν δίκαιον: δίκαιον is the subject of the intransitive infinitive (the righteous turning back), not its object; καὶ ποιήσῃ παράπτωμα: παράπτωμα is the object (the rules made it the subject); ὅτι gives the reason; μνησθῶσιν is a true passive here, \"be remembered\" (the sense's voice active gave \"remember\")."
   literal:
@@ -4103,27 +4054,6 @@
   sense: same
   english: "the same"
   why: "τοῦ αὐτοῦ καλάμου: αὐτός between article and noun is \"the same reed\", not \"his/its reed\"."
-- verse: "ezek.43.5"
-  why: "ἀνέλαβέν με πνεῦμα: the spirit is the subject that took me up, not an object (\"he/she/it took me up spirit\"); a (tag \"N-NSN\") override did not move it (rule fault: an anarthrous neuter subject after an object pronoun is read as a second object). The rest as generated."
-  literal:
-    - ["And", 1]
-    - ["spirit", 4]
-    - ["took", [2, take-up, "ἀναλαμβάνω"]]
-    - ["me", 3]
-    - ["up", {cont: 2}]
-    - ["and", 5]
-    - ["brought", 6]
-    - ["me", 7]
-    - ["in", {cont: 6}]
-    - ["into", 8]
-    - ["the inner", 9, [11, attributive], 12]
-    - ["court,", 10]
-    - ["and", 13]
-    - ["behold", [14, behold]]
-    - ["full", 15]
-    - ["of glory", 16]
-    - ["of [the] Lord", 17]
-    - ["the house.", 18, 19]
 - word: "ezek.43.7#23"
   sense: tabernacle
   why: "κατασκηνώσει τὸ ὄνομά μου: intransitive, the name will dwell, as κατασκηνώσω in 43:9."

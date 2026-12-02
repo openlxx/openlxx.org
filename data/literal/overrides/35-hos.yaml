@@ -229,9 +229,6 @@
 - word: "hos.4.17#3"
   english: "Ephraim"
   why: "μέτοχος εἰδώλων Ἐφράιμ: Ephraim is the subject in apposition with μέτοχος, not \"of Ephraim\"."
-- word: "hos.4.17#4"
-  subject: ""
-  why: "Its subject is Ἐφράιμ (#3)."
 
 # Hosea 5
 - word: "hos.5.1#21"
@@ -316,23 +313,9 @@
 - word: "hos.7.6#17"
   subject: ""
   why: "Its subject is Ἐφράιμ (#16)."
-- verse: "hos.7.9"
-  why: "κατέφαγον ἀλλότριοι τὴν ἰσχὺν αὐτοῦ: ἀλλότριοι is the subject (foreigners devoured his strength); the rules read it as an adjective after \"they devoured\" (rule fault: a nominative plural adjective as subject after its verb)."
-  literal:
-    - ["foreign [ones]", [2, foreign, "ἀλλότριος"]]
-    - ["devoured", 1]
-    - ["his/its", 5]
-    - ["strength,", [3, absorbed], 4]
-    - ["but", 7]
-    - ["he", 6]
-    - ["did not know,", 8, 9]
-    - ["and", 10]
-    - ["gray hairs", [11, gray-hair, "πολιά"]]
-    - ["blossomed", [12, blossom, "ἐξανθέω"]]
-    - ["to him,", 13]
-    - ["and", 14]
-    - ["he", 15]
-    - ["did not know.", 16, 17]
+- word: "hos.7.9#2"
+  after: "[ones]"
+  why: "κατέφαγον ἀλλότριοι: the substantive adjective is the subject (the rule, round 4); \"[ones]\" supplied, \"foreign devoured\" does not read."
 - word: "hos.7.13#3"
   sense: because
   why: "ὅτι gives the reason."
@@ -356,9 +339,6 @@
 - word: "hos.8.7#21"
   english: "foreign [ones]"
   why: "ἀλλότριοι καταφάγονται αὐτά: ἀλλότριοι is the subject, foreigners; the rules left it as an adjective beside \"they\"."
-- word: "hos.8.7#22"
-  subject: ""
-  why: "Its subject is ἀλλότριοι (#21)."
 - word: "hos.8.8#4"
   subject: "he/she/it"
   why: "νῦν ἐγένετο ἐν τοῖς ἔθνεσιν ὡς σκεῦος: Israel (of the clause before) became like a vessel; not the impersonal \"it came to be\"."
@@ -573,9 +553,6 @@
 - word: "hos.14.9#12"
   after: "[are]"
   why: "εὐθεῖαι αἱ ὁδοὶ τοῦ κυρίου: the adjective, straight, not \"at once\"; verbless, \"Since straight the ways\" does not read."
-- word: "hos.14.9#19"
-  subject: ""
-  why: "Its subject is δίκαιοι before it; the rules added \"they\" as well."
 - word: "hos.12.5#10"
   english: "his/its"
   why: "μνημόσυνον αὐτοῦ: the rules gave \"its\" with no thing in the verse; the open form (was part of a pin for \"the the Lord\", now fixed by rule, integration pass 2026-11-29)."

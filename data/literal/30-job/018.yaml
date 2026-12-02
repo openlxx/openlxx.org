@@ -86,7 +86,8 @@
   status: draft
   literal:
     - ["May", [1, hunt, "θηρεύω"]]
-    - ["least [ones]", [2, least, "ἐλάχιστος"]]
+    - ["least", [2, least, "ἐλάχιστος"]]
+    - ["[ones]"]
     - ["hunt", {cont: 1}]
     - ["the [things] belonging", 3, 4]
     - ["of him/it,", 5]
@@ -271,8 +272,8 @@
     - ["rather", 16]
     - ["in", 17]
     - ["the [ones] of him", 18, 19]
-    - ["will live", 20]
-    - ["others.", 21]
+    - ["others", 21]
+    - ["will live.", 20]
 
 - verse: 20
   status: draft

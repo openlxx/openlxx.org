@@ -484,8 +484,9 @@
 - verse: 35
   status: draft
   literal:
-    - ["May they fail", [1, fail, "ἐκλείπω"]]
+    - ["May", [1, fail, "ἐκλείπω"]]
     - ["sinful", 2]
+    - ["fail", {cont: 1}]
     - ["from", 3]
     - ["the earth", 4, 5]
     - ["and", 6]

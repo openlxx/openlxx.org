@@ -2102,6 +2102,7 @@
 - lemma: "ἐκπορεύομαι"
   senses:
     - sense: go-out
+      intransitive: true
       gloss: ["go out", "goes out", "going out", "went out", "gone out"]
       why: "To go out, come out. Genesis 2:10 (a river going out of Eden) is echoed in Revelation 22:1 (a river ἐκπορευόμενον from the throne); one gloss keeps the echo. John 15:26 (the Spirit who ἐκπορεύεται from the Father) will read \"goes out\", not the traditional \"proceeds\"."
 
@@ -8087,7 +8088,6 @@
   senses:
     - sense: come
       intransitive: true
-      actor: person
       gloss: ["come", "came", "come", "comes", "coming"]
       why: "To come, go (Genesis 18:21 τὴν ἐρχομένην πρὸς μέ \"the [cry] coming to me\"; 18:22 ἦλθον εἰς Σόδομα; very common in the New Testament). It shares \"come\" with ἥκω, as that entry says, until the two are separated; the alignment shows which Greek verb stands behind it."
 

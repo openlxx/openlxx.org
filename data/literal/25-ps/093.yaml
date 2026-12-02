@@ -39,8 +39,9 @@
     - ["Lord,", 4]
     - ["until", 5]
     - ["when", 6]
+    - ["will", [8, boast, "καυχάομαι"]]
     - ["sinful", 7]
-    - ["they will boast?", [8, boast, "καυχάομαι"]]
+    - ["boast?", {cont: 8}]
 
 - verse: 4
   status: draft

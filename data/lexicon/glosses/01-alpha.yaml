@@ -5006,6 +5006,7 @@
 - lemma: "ἀναβαίνω"
   senses:
     - sense: go-up
+      intransitive: true
       gloss: ["go up", "goes up", "going up", "went up", "gone up"]
       why: "(Supplied in Genesis 2:6, where the form is LXX-only.) To go up, ascend. \"Go up\" covers both a spring rising (Genesis 2:6) and going up to Jerusalem (Mark 10:33)."
 
@@ -7319,6 +7320,7 @@
 - lemma: "ἀπέρχομαι"
   senses:
     - sense: go-away
+      intransitive: true
       gloss: ["go away", "goes away", "going away", "went away", "gone away"]
       why: "(Supplied in Genesis 3:19.) To go away, depart. \"Go away\" keeps the ἀπο- of the compound against πορεύομαι \"go\"."
 

@@ -268,9 +268,6 @@
 - word: "dan-th.8.3#24"
   english: "than the"
   why: "ὑψηλότερον τοῦ ἑτέρου: genitive of comparison, \"higher than the other\" (as OG 8:3)."
-- word: "dan-th.8.3#29"
-  subject: ""
-  why: "τὸ ὑψηλὸν ἀνέβαινεν: the high horn is the subject; no pronoun."
 - word: "dan-th.8.3#31"
   tag: "A-DSN"
   why: "ἐπ’ ἐσχάτῳ: ἔσχατος is itself \"last\"; the borrowed superlative tag gave \"most last\"."
@@ -1143,9 +1140,6 @@
 - word: "dan-th.9.12#21"
   after: "[things]"
   why: "κακὰ μεγάλα: substantival (as dan.9.12#22)."
-- word: "dan-th.9.12#25"
-  subject: ""
-  why: "οἷα οὐ γέγονεν: the relative οἷα is the subject; no impersonal \"it\"."
 - word: "dan-th.9.13#2"
   subject: "it"
   why: "καθὼς γέγραπται: a true impersonal, \"it has been written\" (as 2chr.23.18#36)."
@@ -1346,9 +1340,6 @@
 - word: "dan-th.11.13#20"
   subject: "he/she/it"
   why: "ἐπελεύσεται εἰσόδια: the king comes on with incursions (the noun's accusative, see εἰσόδιον); the rule made εἰσόδια the subject."
-- word: "dan-th.11.14#7"
-  subject: ""
-  why: "πολλοὶ ἐπαναστήσονται: πολλοί is the subject; \"many they\" doubles it."
 - word: "dan-th.11.15#23"
   sense: also
   why: "ἀναστήσονται καὶ οἱ ἐκλεκτοὶ αὐτοῦ: \"also his choice [ones]\", the subject; \"and\" joined it as a second verb's object."
@@ -1447,9 +1438,6 @@
 - word: "dan-th.11.39#8"
   english: "god"
   why: "μετὰ θεοῦ ἀλλοτρίου: a foreign god; lower case (as deut.32.12#9)."
-- word: "dan-th.11.41#10"
-  subject: ""
-  why: "πολλοὶ ἀσθενήσουσιν: πολλοί is the subject; \"many they\" doubles it."
 - word: "dan-th.11.43#13"
   tag: "A-DPN"
   why: "πᾶσιν ἐπιθυμητοῖς: agrees with the neuter ἐπιθυμητοῖς, \"all desirable [things]\"."
@@ -1497,9 +1485,6 @@
 - word: "dan-th.12.2#7"
   english: "soil"
   why: "χώματι after ἐν takes no \"to\"."
-- word: "dan-th.12.2#8"
-  subject: ""
-  why: "πολλοὶ τῶν καθευδόντων ... ἐξεγερθήσονται: πολλοί is the stated subject; \"they\" doubled it (as OG 12:2)."
 - word: "dan-th.12.6#17"
   after: "[is]"
   why: "Ἕως πότε τὸ πέρας ...: a verbless question, \"Until when [is] the boundary\"; does not read without it."
@@ -1723,9 +1708,6 @@
 - word: "dan-th.7.9#1"
   tag: "V-IAI-1S"
   why: "ἐθεώρουν: Daniel's vision, first singular."
-- word: "dan-th.7.9#9"
-  subject: ""
-  why: "παλαιὸς ἡμερῶν ἐκάθητο: παλαιός is the stated subject; no added \"he\"."
 - word: "dan-th.7.9#14"
   sense: as-it-were
   why: "ὡσεὶ χιών: likeness, not a measure."
@@ -1825,20 +1807,6 @@
   lemma: "ταπεινόω"
   tag: "V-FAI-3S"
   why: "καὶ τρεῖς βασιλεῖς ταπεινώσει: the future verb \"will humble\", not the noun; the open pronoun, since \"and three kings will humble\" made the kings humble (wrong actor)."
-- verse: "dan-th.7.18"
-  why: "Ὑψίστου, Swete's capital for God's title, was taken as the opening of speech (\"holy, Of most high\"); a capital genitive after its noun is not speech (rule fault, as ps.81.6, lam.3.35). ἅγιοι Ὑψίστου is the subject of παραλήμψονται and moves before it."
-  literal:
-    - ["and", 1]
-    - ["holy", 5]
-    - ["of Most high", 6]
-    - ["will take along", [2, take-along, "παραλαμβάνω"]]
-    - ["the kingdom", 3, 4]
-    - ["and", 7]
-    - ["will hold fast", [8, hold-fast, "κατέχω"]]
-    - ["it", 9]
-    - ["until", 10]
-    - ["age", 11]
-    - ["of the ages.", 12, 13]
 - verse: "dan-th.7.22"
   why: "Ὑψίστου after ἁγίοις was taken as speech (\"to holy, Of most high\"; rule fault, as ps.81.6). ἕως οὗ: \"until which\", not the adverb \"where\" (as ruth.1.13#5). ὁ καιρὸς ἔφθασεν: the season reached, arrived (φθάνω sense reach), not \"came first\"."
   literal:

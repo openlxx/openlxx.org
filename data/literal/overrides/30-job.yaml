@@ -46,9 +46,6 @@
 - word: "job.17.8#2"
   subject: ""
   why: "θαῦμα is its stated subject; no doubled pronoun."
-- word: "job.17.8#10"
-  subject: ""
-  why: "δίκαιος is its stated subject; no doubled pronoun."
 - word: "job.17.12#5"
   after: "[is]"
   why: "Verbless φῶς ἐγγὺς ἀπὸ προσώπου σκότους."
@@ -77,9 +74,6 @@
 - word: "job.18.12#4"
   subject: ""
   why: "πτῶμα is its stated subject; no doubled pronoun."
-- word: "job.18.19#20"
-  subject: ""
-  why: "ἕτεροι is its stated subject; no doubled pronoun."
 - word: "job.18.21#6"
   after: "[is]"
   why: "Verbless οὗτος δὲ ὁ τόπος ...: the first clause has εἰσιν."
@@ -191,19 +185,9 @@
     - ["my", 12]
     - ["bedding", [13, absorbed], [14, bedding, "στρωμνή"]]
     - ["has been strewn.", [11, strew, "στρωννύω"]]
-- verse: "job.18.7"
-  why: "θηρεύσαισαν ἐλάχιστοι: the substantive adjective is the subject; \"May they hunt least\" read it as an adverb. Written as the wish rule writes a stated subject."
-  literal:
-    - ["May", [1, hunt, "θηρεύω"]]
-    - ["least [ones]", [2, least, "ἐλάχιστος"]]
-    - ["hunt", {cont: 1}]
-    - ["the [things] belonging", 3, 4]
-    - ["of him/it,", 5]
-    - ["but", 7]
-    - ["may", [6, slip, "σφάλλω"]]
-    - ["his/its", 8]
-    - ["counsel", [9, absorbed], 10]
-    - ["slip.", {cont: 6}]
+- word: "job.18.7#2"
+  after: "[ones]"
+  why: "θηρεύσαισαν ἐλάχιστοι: the substantive adjective is the subject (the rule, round 4); \"[ones]\" supplied, \"least hunt\" reads as an adverb."
 - verse: "job.18.13"
   why: "κατέδεται ... θάνατος: θάνατος is the subject, at the clause end; the rules gave \"he/she/it will devour his/its beautiful death\", making death the thing devoured. The subject moves before its verb; τὰ ὡραῖα takes [things]."
   literal:
@@ -265,9 +249,6 @@
 - word: "job.23.9#8"
   tag: "A-APN"
   why: "δεξιά: neuter plural object like ἀριστερά, \"right [things]\"; read as a feminine nominative it gave the subject \"she\"."
-- word: "job.24.2#4"
-  subject: ""
-  why: "ἀσεβεῖς is its stated subject; no doubled pronoun."
 - word: "job.24.3#1"
   tag: "N-ASN"
   why: "ὑποζύγιον is the object of ἀπήγαγον; as a nominative it was the one leading away."
@@ -283,9 +264,6 @@
 - word: "job.24.12#20"
   tag: "V-RMI-3S"
   why: "ἐπισκοπὴν οὐ πεποίηται: middle with an object, \"has he not made visitation\", not passive."
-- word: "job.24.14#6"
-  subject: "he"
-  why: "παρέδωκεν: the masculine participle γνούς gives the gender; with no pronoun \"their works handed over them\" made the works the actor."
 - word: "job.24.14#12"
   subject: ""
   why: "καὶ ... ἔσται: joined to παρέδωκεν, same subject; the impersonal \"it\" was wrong."
@@ -362,31 +340,12 @@
 - word: "job.27.14#13"
   sense: also
   why: "ἐὰν δὲ καί: adverbial \"also\"."
-- word: "job.27.17#4"
-  subject: ""
-  why: "δίκαιοι is its stated subject; with \"they\" it read as \"these all-righteous\" object."
-- word: "job.27.17#10"
-  subject: ""
-  why: "ἀληθινοί is its stated subject; no doubled pronoun."
 - word: "job.27.21#9"
   english: "him/it"
   why: "λικμήσει αὐτόν: the same one as the first αὐτόν; the rules took καύσων, the clause's own subject; open form."
 - word: "job.27.21#13"
   english: "his/its"
   why: "τόπου αὐτοῦ: the rules took a thing; open form."
-- verse: "job.24.4"
-  why: "ἐκρύβησαν πρᾳεῖς γῆς: πρᾳεῖς is the subject (κρύπτω passive rendered \"hid\"); kept after the verb, \"they hid meek of earth\" made the meek the thing hidden by others. The substantive adjective subject moves before its verb (rule fault: a substantive adjective subject after its verb is not moved)."
-  literal:
-    - ["They turned aside", 1]
-    - ["powerless", [2, powerless, "ἀδύνατος"]]
-    - ["out of", 3]
-    - ["righteous", 5]
-    - ["way,", 4]
-    - ["but", 7]
-    - ["with one accord", 6]
-    - ["meek", 9]
-    - ["of earth", 10]
-    - ["hid.", [8, hide, "κρύπτω"]]
 - verse: "job.25.4"
   why: "πῶς ἔσται δίκαιος βροτός: βροτός is the subject, δίκαιος the predicate; the rules gave \"will he be righteous mortal one\", making the mortal a predicate. The subject goes between the auxiliary and the verb as in a question."
   literal:
@@ -529,9 +488,6 @@
 - word: "job.2.9a#1"
   english: "time"
   why: "χρόνου δὲ πολλοῦ προβεβηκότος: a genitive absolute, \"time much having advanced\"; \"of time\" read as a genitive of something (rule fault as 1:16)."
-- word: "job.3.17#3"
-  subject: ""
-  why: "ἐκεῖ ἀσεβεῖς ἐξέκαυσαν: the ungodly are the stated subject; the rules doubled it with \"they\"."
 - word: "job.3.19#5"
   subject: ""
   why: "μικρὸς καὶ μέγας ἐκεῖ ἐστιν: small and great are the subject; the adjective gave a doubled \"he\"."
@@ -1139,9 +1095,6 @@
 - word: "job.4.11#3"
   sense: owing-to
   why: "παρὰ τὸ μὴ ἔχειν: παρά + articular infinitive gives the cause."
-- word: "job.4.12#6"
-  subject: ""
-  why: "ῥῆμα is the stated subject of ἐγεγόνει; the impersonal \"it\" doubled it."
 - word: "job.4.12#15"
   subject: ""
   why: "οὐθὲν ... κακόν is the subject of ἀπήντησεν, not a he/she/it."
@@ -1189,9 +1142,6 @@
   lemma: "τὶς"
   tag: "X-NSM"
   why: "εἴ τίς σοι: the indefinite τις, accented before the enclitic σοι, \"if one\", not the interrogative \"who\"."
-- word: "job.5.5#6"
-  subject: ""
-  why: "δίκαιοι is the subject of ἔδονται; \"righteous they will eat\" doubled it."
 - word: "job.5.9#12"
   subject: "[there]"
   why: "ὧν οὐκ ἔστιν ἀριθμός is existential; \"of which is not number\" does not read."
@@ -1381,17 +1331,6 @@
     - ["end", 7]
     - ["let him/her/it not slay", 9, [11, slay, "ἀναιρέω"]]
     - ["me.", 10]
-- verse: "job.6.14"
-  why: "ἀπείπατό με ἔλεος: ἔλεος (neuter in the Septuagint) is the subject, \"mercy renounced me\"; the rules read the neuter after the object pronoun as a second object (\"He/she/it renounced me mercy\": wrong actor), even with an N-NSN tag (README fourth round: a bare neuter after an object pronoun is a second object). Otherwise as generated."
-  literal:
-    - ["Mercy", 3]
-    - ["renounced", [1, renounce, "ἀπεῖπον"]]
-    - ["me,", 2]
-    - ["but", 5]
-    - ["visitation", [4, visitation, "ἐπισκοπή"]]
-    - ["of [the] Lord", 6]
-    - ["overlooked", [7, overlook, "ὑπεροράω"]]
-    - ["me.", 8]
 - verse: "job.6.20"
   why: "αἰσχύνην ὀφειλήσουσιν οἱ ἐπὶ πόλεσιν καὶ χρήμασιν πεποιθότες: the articular participle subject is split by its verb (\"the [ones] upon cities will owe and goods having relied\"; rule fault ursinia-vff.67 (6)). Written with the subject whole before the verb."
   literal:
@@ -1603,9 +1542,6 @@
 - word: "job.34.19#1"
   english: "who"
   why: "ὃς οὐκ ἐπαισχυνθῇ: God, a person."
-- word: "job.34.20#4"
-  subject: ""
-  why: "ἀποβήσεται τὸ κεκραγέναι: the articular infinitive is the stated subject; \"he/she/it will turn out to have shouted\" made a person the shouter."
 - word: "job.34.24#10"
   subject: "[there]"
   why: "ὧν οὐκ ἔστιν ἀριθμός: existential."
@@ -1909,9 +1845,6 @@
 - word: "job.11.6#16"
   after: "[things]"
   why: "ἄξιά, neuter plural, is the subject of ἀπέβη: \"worthy [things] turned out to you\"."
-- word: "job.11.6#18"
-  subject: ""
-  why: "ἄξιά is the subject; the pronoun made a second subject."
 - word: "job.11.8#1"
   after: "[is]"
   why: "ὑψηλὸς ὁ οὐρανός is a verbless clause."
@@ -2007,9 +1940,6 @@
 - word: "job.29.5#5"
   after: "[were]"
   why: "κύκλῳ δέ μου οἱ παῖδες is verbless; 'but round about my servants' does not read as a clause."
-- word: "job.29.9#3"
-  subject: ""
-  why: "ἁδροί is the expressed subject of ἐπαύσαντο; no pronoun."
 - word: "job.29.11#2"
   tag: "N-NSN"
   why: "οὖς is the subject of ἤκουσεν (the ear heard), not its object."
@@ -2129,18 +2059,6 @@
 - word: "job.31.39#15"
   sense: master
   why: "κυρίου τῆς γῆς: the owner of the land, a human being."
-- verse: "job.28.7"
-  why: "οὐκ ἔγνω αὐτὴν πετεινόν: πετεινόν is the subject; the rules read a neuter right after an object pronoun as a second object ('he/she/it did not know it bird', wrong actor), and a (tag N-NSN) did not change it."
-  literal:
-    - ["Path,", [1, path, "τρίβος"]]
-    - ["bird", [5, bird, "πετεινός"]]
-    - ["did not know", 2, 3]
-    - ["it,", 4]
-    - ["and", 6]
-    - ["eye", 10]
-    - ["of vulture", [11, vulture, "γύψ"]]
-    - ["did not glance at", 7, [8, glance-at, "παραβλέπω"]]
-    - ["it;", 9]
 - verse: "job.28.22"
   why: "Ἀκηκόαμεν δὲ αὐτῆς τὸ κλέος: αὐτῆς is the possessive of the accusative object τὸ κλέος; the rule for a verb taking a genitive object made it the object ('heard it the fame')."
   literal:
@@ -2278,9 +2196,6 @@
     - ["very", 17]
     - ["kindhearted;", [19, kindhearted, "χρηστός"]]
 # Job 12-15
-- word: "job.12.4#6"
-  subject: ""
-  why: "δίκαιος ... ἀνὴρ καὶ ἄμεμπτος ἐγενήθη: the man is the stated subject before the verb; γίνομαι's impersonal \"it\" doubled it. Rule fault: impersonal it with a nominative subject before the verb."
 - word: "job.12.5#8"
   english: "others"
   why: "ὑπὸ ἄλλων: plural, \"by others\"; the rules gave the singular gloss \"another\"."
@@ -2523,9 +2438,6 @@
 - word: "job.15.2#2"
   after: "[one]"
   why: "σοφός used as a noun, the subject: \"wise [one]\"; with a pronoun it read \"wise response he will give\"."
-- word: "job.15.2#4"
-  subject: ""
-  why: "σοφός is the stated subject (#2)."
 - word: "job.15.2#10"
   sense: stomach
   why: "πόνον γαστρός: the belly filled (Eliphaz's image of windy talk), not the womb."
@@ -2568,9 +2480,6 @@
 - word: "job.15.16#8"
   tag: "N-APF"
   why: "πίνων ἀδικίας: accusative plural, the object, \"drinking unrighteousnesses\"."
-- word: "job.15.18#3"
-  subject: ""
-  why: "ἃ σοφοὶ ἐροῦσιν: σοφοί is the stated subject; the pronoun doubled it."
 - word: "job.15.19#2"
   english: "alone"
   why: "αὐτοῖς μόνοις: one dative phrase, \"to them alone\"; the helper was doubled."
@@ -2601,9 +2510,6 @@
 - word: "job.15.28#14"
   english: "others"
   why: "ἄλλοι: plural, \"others will carry off\"."
-- word: "job.15.28#15"
-  subject: ""
-  why: "ἄλλοι is the stated subject (#14)."
 - word: "job.15.29#8"
   tag: "T-NPN"
   why: "τὰ ὑπάρχοντα is the subject of μείνῃ (\"nor will his/its [things] belonging stay\"), not the object."
@@ -2626,9 +2532,6 @@
   tag: "A-NPN"
   after: "[things]"
   why: "κενὰ ἀποβήσεται αὐτῷ: empty [things] are the subject; the pronoun doubled it."
-- word: "job.15.31#7"
-  subject: ""
-  why: "κενά is the stated subject (#5)."
 - word: "job.15.32#3"
   subject: ""
   why: "φθαρήσεται: its subject ἡ τομὴ αὐτοῦ ends the verse before (15:31)."
@@ -2706,9 +2609,6 @@
 - word: "job.20.28#1"
   tag: "V-AAO-3S"
   why: "ἑλκύσαι τὸν οἶκον αὐτοῦ ἀπωλία: optative of wish beside ἐπέλθοι, with ἀπωλία its subject, not the infinitive \"To drag\"."
-- word: "job.21.7#4"
-  subject: ""
-  why: "διὰ τί ἀσεβεῖς ζῶσιν: ἀσεβεῖς is the stated subject; the added \"they\" doubled it."
 - word: "job.21.7#7"
   sense: also
   why: "πεπαλαίωνται δὲ καὶ ἐν πλούτῳ: grown old also in wealth."

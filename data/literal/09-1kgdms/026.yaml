@@ -569,9 +569,10 @@
   literal:
     - ["And", 1]
     - ["now", 2]
-    - ["may not fall", 3, [4, fall, "πίπτω"]]
+    - ["may", [4, fall, "πίπτω"]]
     - ["my", 7]
     - ["blood", [5, absorbed], 6]
+    - ["not fall", 3, {cont: 4}]
     - ["upon", 8]
     - ["the earth", 9, 10]
     - ["out of", 11]

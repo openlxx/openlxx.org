@@ -241,6 +241,7 @@ const genVerses: TableVerse[] = [
   "04-num",
   "05-deut",
   "06-josh",
+  "07-judg",
   "08-ruth",
   "09-1kgdms",
   "10-2kgdms",
@@ -251,9 +252,11 @@ const genVerses: TableVerse[] = [
   "16-2esd",
   "17-esth",
   "25-ps",
+  "27-prov",
   "28-eccl",
   "29-song",
   "30-job",
+  "35-hos",
   "36-amos",
   "40-jonah",
   "45-zech",
@@ -678,6 +681,43 @@ has("num.14.11", "Until what does this people provoke me?");
 has("ps.126.1", "in vain the [ones] building toiled");
 has("ps.61.3", "For also he");
 has("job.31.5", "but if also my foot");
+// Round 4: what can be a subject. An anarthrous nominative adjective with
+// no noun beside it heads the subject (not before εἰμί/γίνομαι, a passive
+// of naming, or a predicate of state after the verb).
+has("prov.28.1", "Ungodly");
+lacks("prov.28.1", "He flees ungodly");
+has("prov.14.15", "Guileless believes");
+has("hos.7.9", "Foreign devoured");
+has("zech.9.6", "aliens will reside");
+has("dan.11.34", "many will be gathered together");
+has("gen.25.21", "that barren was");
+has("lev.13.45", "unclean he will be called");
+has("dan.6.18", "stayed overnight unfed");
+has("2chr.34.2", "turn aside right");
+// A neuter after its object pronoun is the subject, but not after a verb
+// of two accusatives; a neuter adjective with a passive or a verb of coming.
+has("ezek.3.12", "spirit took me up");
+has("job.6.14", "Mercy renounced me");
+has("deut.8.3", "fed you the manna");
+lacks("exod.35.31", "spirit filled");
+has("jer.5.12", "bad will not come upon us");
+lacks("ps.100.7", "unrighteous did not");
+// No impersonal "it" beside a subject before γίνομαι; a gender from a
+// participle past δέ or καί; a participle's object is no subject.
+has("job.12.4", "man and blameless came to be");
+has("exod.32.1", "what has come to be");
+lacks("1kgdms.10.12", "this came to be");
+has("lam.1.11", "she came to be disgraced");
+has("prov.31.13", "she made");
+has("gen.39.12", "he fled");
+has("job.24.14", "he handed over");
+has("ps.77.9", "casting bow were turned");
+// Motion verbs are intransitive; a neuter plural subject of article and
+// adjective or participle takes a plural verb.
+has("judg.6.21", "fire went up");
+has("isa.21.9", "her handmade were crushed");
+has("jer.17.16", "before your face are");
+has("1chr.15.29", "and came until city");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {
@@ -727,7 +767,8 @@ describe("override keys (#72 round 0)", () => {
   };
   it("binds a nominative tag override in the subject rules", () => {
     // a neuter after an object pronoun is no second object once tagged nominative
-    expect(withOverrides("41-nah", "nah.3.15")).toContain("devour you fire");
+    // (since round 4 the rule itself takes it: καταφάγεταί σε πῦρ)
+    expect(withOverrides("41-nah", "nah.3.15")).toContain("There fire will devour you,");
     expect(
       withOverrides("41-nah", "nah.3.15", { word: "nah.3.15#4", tag: "N-NSN", why: "t" })
     ).toContain("There fire will devour you,");

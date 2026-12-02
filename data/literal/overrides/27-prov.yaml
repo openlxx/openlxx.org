@@ -68,9 +68,6 @@
 - word: "prov.21.24#10"
   after: "[is]"
   why: "Verbless: ὃς δὲ μνησικακεῖ παράνομος."
-- word: "prov.21.26#2"
-  subject: ""
-  why: "ἀσεβής is the subject; no second pronoun."
 - word: "prov.21.27#2"
   after: "[are]"
   why: "Verbless: θυσίαι ἀσεβῶν βδέλυγμα Κυρίῳ."
@@ -104,9 +101,6 @@
 - word: "prov.22.5#3"
   after: "[are]"
   why: "Verbless: τρίβολοι καὶ παγίδες ἐν ὁδοῖς."
-- word: "prov.22.7#3"
-  subject: ""
-  why: "πλούσιοι is the subject; no second pronoun."
 - word: "prov.22.11#3"
   tag: "A-APF"
   why: "ὁσίας καρδίας accusative plural object: devout hearts."
@@ -948,18 +942,6 @@
 - word: "prov.13.25#10"
   before: "[are]"
   why: "ψυχαὶ δὲ ἀσεβῶν ἐνδεεῖς: verbless clause."
-- verse: "prov.11.12"
-  why: "μυκτηρίζει πολίτας ἐνδεὴς φρενῶν: the substantival adjective ἐνδεής is the subject; the rules left it after the object with \"He\", which reads \"citizens destitute of wits\" (wrong case role). Rule fault: an anarthrous substantival adjective subject after its verb is not moved."
-  literal:
-    - ["Destitute", 3]
-    - ["of wits", [4, wit, "φρήν"]]
-    - ["derides", [1, deride, "μυκτηρίζω"]]
-    - ["citizens,", [2, citizen, "πολίτης"]]
-    - ["but", 6]
-    - ["prudent", 7]
-    - ["man", 5]
-    - ["quiet", 8]
-    - ["brings.", 9]
 - verse: "prov.11.25"
   why: "ψυχὴ εὐλογουμένη πᾶσα ἁπλῆ: \"every soul being blessed [is] simple\"; the rules moved ἁπλῆ before the participle (\"Soul every simple being blessed\"), losing the predicate. Both clauses verbless."
   literal:
@@ -1073,19 +1055,6 @@
     - ["of the ungodly", 13, 14]
     - ["will lead astray", [15, lead-astray, "πλανάω"]]
     - ["them.", 16]
-- verse: "prov.13.2"
-  why: "φάγεται ἀγαθός: ἀγαθός is the subject; the rules gave \"he will eat good\" (good read as the object). Rule fault: substantival adjective subject after its verb."
-  literal:
-    - ["From", 1]
-    - ["fruits", 2]
-    - ["of righteousness", 3]
-    - ["good", 5]
-    - ["will eat,", 4]
-    - ["but", 7]
-    - ["souls", 6]
-    - ["of lawbreaking", [8, lawbreaking, "παράνομος"]]
-    - ["will be wrecked", [9, be-wrecked, "ὄλλυμι"]]
-    - ["untimely.", [10, untimely, "ἄωρος"]]
 - verse: "prov.13.5"
   why: "λόγον ἄδικον μισεῖ δίκαιος: δίκαιος is the subject; the rules gave \"Word unrighteous he hates righteous\" (righteous read as the object). Rule fault: substantival adjective subject after its verb."
   literal:
@@ -1549,9 +1518,6 @@
 - word: "prov.30.21#10"
   subject: "he/she/it"
   why: "τὸ τέταρτον is the object of φέρειν; without a pronoun \"the fourth\" read as the subject of δύναται (the earth is)."
-- word: "prov.30.22#6"
-  subject: ""
-  why: "ἄφρων is the subject of πλησθῇ; the pronoun doubled it."
 - word: "prov.30.23#4"
   subject: ""
   why: "οἰκέτις, before ἐάν, is the subject of ἐκβάλῃ; the pronoun named another actor."
@@ -1649,9 +1615,6 @@
   sense: set-up
   subject: ""
   why: "ἀνέστησεν τὰ τέκνα: transitive, with ἡ ἐλεημοσύνη αὐτῆς at the end of 31:27 as its subject."
-- word: "prov.31.29#6"
-  subject: ""
-  why: "πολλαί is the subject of ἐποίησαν; the pronoun doubled it."
 - word: "prov.31.30#1"
   after: "[are]"
   why: "ψευδεῖς ἀρέσκειαι καὶ μάταιον κάλλος γυναικός: verbless; does not read as a sentence."
@@ -1755,9 +1718,6 @@
 - word: "prov.14.12#1"
   before: "[There]"
   why: "ἔστιν ὁδός existential at the head of the verse: \"Is way\" reads as a question."
-- word: "prov.14.12#13"
-  subject: ""
-  why: "τὰ τελευταῖα αὐτῆς (neuter plural, singular verb) is the subject of ἔρχεται; the pronoun doubled it."
 - word: "prov.14.19#8"
   tag: "N-APF"
   why: "θύρας δικαίων: accusative plural, the object of θεραπεύσουσιν (attend to doors), not a genitive singular."
@@ -2097,28 +2057,6 @@
     - ["intentions", [8, absorbed], [9, intention, "διανόημα"]]
     - ["good", 12]
     - ["man.", 11]
-- verse: "prov.14.18"
-  why: "μεριοῦνται ἄφρονες κακίαν: the substantive adjective subject ἄφρονες after its verb was not moved and read as attributive to κακίαν (\"They will apportion witless wickedness\"), a wrong case role. Rule fault: an anarthrous substantive adjective in the nominative after its verb is not taken as the subject. Written with the subject first."
-  literal:
-    - ["Witless", 2]
-    - ["will apportion", [1, apportion, "μερίζω"]]
-    - ["wickedness,", 3]
-    - ["but", 5]
-    - ["the crafty", 4, [6, crafty, "πανοῦργος"]]
-    - ["will hold", [7, hold, "κρατέω"]]
-    - ["perception.", [8, perception, "αἴσθησις"]]
-- verse: "prov.14.19"
-  why: "ὀλισθήσουσιν κακοί: the substantive adjective subject after its verb was not moved (\"They will slide bad\"), and ἀσεβεῖς before θεραπεύσουσιν got a doubled \"they\" (same rule fault as 14:18). Written with the subjects before their verbs."
-  literal:
-    - ["Bad", 2]
-    - ["will slide", [1, slide, "ὀλισθαίνω"]]
-    - ["in front of", 3]
-    - ["good,", 4]
-    - ["and", 5]
-    - ["ungodly", 6]
-    - ["will attend to", [7, attend-to, "θεραπεύω"]]
-    - ["doors", 8]
-    - ["of righteous.", 9]
 - verse: "prov.14.22"
   why: "Substantive subjects not taken as subjects: τεκταίνουσιν ἀγαθοί gave \"they hatch good\" (good as object), οὐκ ἐπίστανται ... τέκτονες κακῶν left the artisans after the objects (\"they do not understand mercy and faith artisans of bad\"), wrong actors; πλανώμενοι got a doubled \"they\". Rule fault as 14:18. Written with each subject before its verb; [are] in the verbless last clause."
   literal:
@@ -2217,17 +2155,6 @@
     - ["also", [10, also]]
     - ["the hearts", 11, 12]
     - ["of the humans?", 13, 14]
-- verse: "prov.15.12"
-  why: "οὐκ ἀγαπήσει ἀπαίδευτος: the substantive adjective subject after its verb was not moved (\"He will not love undisciplined the [ones] ...\"), which reads as if the undisciplined were loved. Rule fault as 14:18. Written with the subject first."
-  literal:
-    - ["Undisciplined", [3, undisciplined, "ἀπαίδευτος"]]
-    - ["will not love", 1, 2]
-    - ["the [ones] reproving", 4, [5, reprove, "ἐλέγχω"]]
-    - ["him,", 6]
-    - ["but", 8]
-    - ["with", 7]
-    - ["wise", 9]
-    - ["he/she/it will not commune.", 10, [11, commune, "ὁμιλέω"]]
 - verse: "prov.15.22"
   why: "ὑπερτίθενται λογισμοὺς οἱ μὴ τιμῶντες συνέδρια: the articular participle subject after verb and object was not moved, the verb got \"They\", and it read \"calculations the not honoring\" (wrong case role); βουλευομένων is a substantival participle, not a gerund. Rule fault: a subject after an object is not moved when it is an articular participle with μή (ursinia-vff.67 (6)). Written with the subject first."
   literal:
@@ -2769,9 +2696,6 @@
 - word: "prov.9.16#1"
   english: "Who"
   why: "As 9:4: Ὅς ἐστιν ὑμῶν ἀφρονέστατος, a person."
-- word: "prov.9.18#9"
-  subject: ""
-  why: "γηγενεῖς ... ὄλλυνται: γηγενεῖς is the subject; \"they\" doubled it."
 - word: "prov.9.18b#4"
   tag: "A-GSN"
   why: "ὕδατος ἀλλοτρίου: agrees with neuter ὕδωρ, \"from foreign water\"."
@@ -3437,20 +3361,6 @@
 - word: "prov.28.27#6"
   english: "who"
   why: "Headless ὅς of a person: \"who\", rule 16a."
-- verse: "prov.28.28"
-  why: "στένουσι δίκαιοι, πληθυνθήσονται δίκαιοι: the substantive adjective after its verb is the subject; the rules gave \"they groan righteous\", reading it as a complement (rule fault as 28:1). τῇ ἐκείνων ἀπωλείᾳ: \"the loss of those\", not \"the of those to loss\". Written by the rules."
-  literal:
-    - ["In", 1]
-    - ["places", 2]
-    - ["of ungodly", 3]
-    - ["righteous", 5]
-    - ["groan,", [4, groan, "στένω"]]
-    - ["but", 7]
-    - ["in", 6]
-    - ["the loss", 8, 10]
-    - ["of those", 9]
-    - ["righteous", 12]
-    - ["will be multiplied.", [11, multiply, "πληθύνω"]]
 - word: "prov.29.1#1"
   after: "[is]"
   why: "Verbless: κρείσσων ἀνὴρ ἐλέγχων ..."
@@ -3477,22 +3387,6 @@
 - word: "prov.29.6#3"
   before: "[is]"
   why: "Verbless: ἁμαρτάνοντι ἀνδρὶ μεγάλη παγίς."
-- verse: "prov.29.7"
-  why: "ἐπίσταται δίκαιος: the substantive adjective is the subject; the rules gave \"He understands righteous\", making it the object (false actor, as 28:1). Otherwise as generated."
-  literal:
-    - ["Righteous", 2]
-    - ["understands", 1]
-    - ["to judge", 3]
-    - ["to impoverished,", [4, impoverished, "πενιχρός"]]
-    - ["but", 6]
-    - ["the ungodly", 5, 7]
-    - ["does not perceive", 8, 9]
-    - ["knowledge,", 10]
-    - ["and", 11]
-    - ["to poor", 12]
-    - ["perceptive", [16, perceptive, "ἐπιγνώμων"]]
-    - ["intellect", 15]
-    - ["does not belong.", 13, 14]
 - word: "prov.29.10#4"
   tag: "V-PAI-3P"
   why: "μισοῦσιν is the main verb of ἄνδρες, \"hate\"; the NT reading is the participle (τοῖς μισοῦσιν), right in every other LXX use."

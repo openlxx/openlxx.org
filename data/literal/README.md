@@ -720,10 +720,11 @@ punctuation-delimited stretch:
   "they"). Existential clauses with a preposition after stay (καὶ πῦρ ἦν ἐπ’
   αὐτῆς). A genitive pronoun past a postpositive is still a possessive
   (μήτηρ γάρ σού ἐστιν "for she is your mother").
-- *Objects and subjects.* A bare neuter noun right after an object pronoun
-  (not a preposition's) is a second object or predicate, not the subject
-  (ἀνήνεγκεν αὐτὰ ἀφαίρεμα "brought them up removed portion"); so is an
-  articular one after a verb with `object: person`. An articular neuter
+- *Objects and subjects.* A neuter right after an object pronoun (not a
+  preposition's) is a second object or predicate, not the subject, after a
+  verb of two accusatives (ἀνήνεγκεν αὐτὰ ἀφαίρεμα "brought them up removed
+  portion") or one with `object: person`; after any other verb it is the
+  subject (round 4: ἀνέλαβέν με πνεῦμα "spirit took me up"). An articular neuter
   object may stand between an active verb and its masculine or feminine
   nominative subject (πλυνεῖ τὰ ἱμάτια αὐτοῦ ὁ ἱερεύς "the priest will
   launder his garments"). Object pronouns right before the verb go after it
@@ -933,6 +934,61 @@ tests in the test file's "Round 3" block):
   the relative, not "where"). καί right before γάρ (not καὶ γὰρ καί) or
   right after εἰ (εἰ δὲ καί) is adverbial "also": "For also he", "but if
   also".
+
+**Added for the subject faults** (#72-#83 round 4; tests in the test file's
+"Round 4" block):
+
+- *A substantive adjective is a subject:* an anarthrous nominative
+  adjective with no nominal of its number beside it (`mark-substantives`), in
+  a clause (inside its punctuation stretch) whose finite verbs are third
+  person, agree with it in number and are not εἰμί, γίνομαι, ὑπάρχω,
+  (κατα)φαίνομαι or a passive of naming, and with no other nominative of
+  its number, heads the subject like a noun: it moves before the verb and
+  the verb gets no pronoun (Φεύγει ἀσεβής "Ungodly flees", κατέφαγον
+  ἀλλότριοι "Foreign devoured", ἄκακος πιστεύει "Guileless believes",
+  ἐπισυναχθήσονται πολλοί "many will be gathered together"). Before εἰμί
+  or γίνομαι it stays the predicate (ὅτι στεῖρα ἦν "barren she was"), and
+  so after a passive of naming (ἀκάθαρτος κεκλήσεται). Not μόνος, πρῶτος,
+  πᾶς, ὅμοιος, ἄτεκνος or a masculine/feminine ordinal (τρίτος ... ἄρξει);
+  after the verb not a state of the subject (ἐκοιμήθη νῆστις "stayed
+  overnight unfed", ἐπορεύθη στυγνός, γυμνός, λευκός ...; a word list), nor
+  one joined by καί to a word of another case (ἐξέκλινεν δεξιὰ καὶ
+  ἀριστερά). A neuter adjective only with a nominative tag set by an
+  override, or with a passive or a verb of coming, falling or being present
+  (οὐ κινηθήσεται κακά "bad will not move", ἥξει ἐφ’ ἡμᾶς κακά), not after
+  a preposition, participle or infinitive (λαλῶν ἄδικα), nor an adverbial
+  neuter (πολύ, ἴσα).
+- *A neuter after the object pronoun is the subject* (ἀνέλαβέν με πνεῦμα
+  "spirit took me up", καλύψει αὐτοὺς θάμβος), except after a verb of two
+  accusatives, where it is the second object or predicate (ἐψώμισέν σε τὸ
+  μάννα "fed you the manna", ἐνέπλησεν αὐτὸν πνεῦμα, ἀνήνεγκεν αὐτὸν
+  ὁλοκαύτωμα; `DOUBLE_ACCUSATIVE` in `literal-render.ts`, a word list) or
+  one whose sense has `object:`.
+- *No doubled pronoun:* γίνομαι gets no impersonal "it" when a nominative
+  or neuter stands before it in its clause, not as a preposition's object
+  (εἰ δέ τι ῥῆμα ἀληθινὸν ἐγεγόνει "if one genuine utterance had come to
+  be", τί γέγονεν "what has come to be"; διὰ τοῦτο ἐγενήθη keeps "it"). A
+  subject's adjective after καί stays in its clause (δίκαιος ἀνὴρ καὶ
+  ἄμεμπτος ἐγενήθη), and so do two participles joined by καί (υἱοὶ Ἐφράιμ
+  ἐντείνοντες καὶ βάλλοντες τόξον ἐστράφησαν). A masculine or feminine
+  nominative participle or adjective right after γίνομαι gives "he"/"she",
+  not "it" (ἐγενήθη ἠτιμωμένη "she came to be disgraced"; not πᾶς ὁ βλέπων,
+  ὅμοιός σοι, nor one with its noun after it).
+- *The gender from a participle* is looked for back past a postpositive and
+  a καί between two oblique words, within the clause and its punctuation
+  stretch (γνοὺς δὲ αὐτῶν τὰ ἔργα παρέδωκεν "having known their works he
+  handed over", μηρυομένη ἔρια καὶ λίνον ἐποίησεν "she made"). A neuter
+  after an active participle (not an accusative one) or an infinitive is
+  its object, not the next verb's subject (καταλείπων τὰ ἱμάτια αὐτοῦ
+  ἔφυγεν "leaving his garments he fled").
+- *Data:* `intransitive: true` on ἀναβαίνω, διαβαίνω, ἐκπορεύομαι and
+  ἀπέρχομαι (ἀνέβη πῦρ "fire went up"; ἐν τῷ ἀναβῆναι τὴν φλόγα "in the
+  flame's going up"); `actor: person` taken off ἔρχομαι, since things come
+  too (καὶ ἐγένετο κιβωτὸς ... καὶ ἦλθεν "and came"; Ruth 3:7, after "his
+  heart was cheered", keeps the open pronoun by override).
+- *A neuter plural subject* made of an article and an adjective or
+  participle with no noun takes the plural verb too (τὰ χειροποίητα αὐτῆς
+  συνετρίβη "her handmade were crushed", τὰ ἐκπορευόμενα ... ἐστιν "are").
 
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and

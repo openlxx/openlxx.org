@@ -665,8 +665,8 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["they will fall", 2]
     - ["high", [3, high, "ὑψηλός"]]
+    - ["will fall", 2]
     - ["to knife,", 4]
     - ["but", 6]
     - ["Libanos", [5, unrendered], [7, name, "Λίβανος"]]
