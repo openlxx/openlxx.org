@@ -59,7 +59,6 @@
 - word: "deut.5.31#3"
   lemma: "αὐτοῦ"
   tag: "ADV"
-  sense: right-here
   why: "σὺ δὲ αὐτοῦ στῆθι: the adverb, \"stand right here\" (as Exod 24:14); not \"of him\"."
 - word: "deut.5.31#23"
   sense: do
@@ -508,7 +507,6 @@
 - word: "deut.14.26#6"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
   why: "οὗ ἐάν ἐπιθυμεῖ, the relative attracted to παντός, not the adverb \"where\"."
 - word: "deut.14.27#9"
   sense: because
@@ -871,7 +869,6 @@
 - word: "deut.8.7#14"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ χείμαρροι ὑδάτων: the adverb \"where\", not the relative."
 - word: "deut.8.9#20"
   after: "[are]"
@@ -885,12 +882,10 @@
 - word: "deut.8.15#13"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ ὄφις δάκνων: the adverb \"where\", not the relative."
 - word: "deut.8.15#20"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ οὐκ ἦν ὕδωρ: the adverb \"where\", not the relative."
 - word: "deut.8.17#16"
   subject: ""
@@ -1167,8 +1162,6 @@
   before: "[it is]"
   why: "γῆ χείμαρροι ὑδάτων: a verbless description of Jotbathah, \"[it is] land, torrents of waters\"."
 - word: "deut.10.9#15"
-  sense: intensive
-  english: "himself"
   after: "[is]"
   why: "Κύριος αὐτὸς κλῆρος αὐτοῦ: the intensive, \"[the] Lord himself [is] his lot\"; verbless."
 - word: "deut.10.10#14"
@@ -1572,8 +1565,6 @@
   after: "[is]"
   why: "καρπώματα Κυρίου ὁ κλῆρος αὐτῶν: verbless clause."
 - word: "deut.18.2#11"
-  sense: intensive
-  english: "himself"
   after: "[is]"
   why: "Κύριος αὐτὸς κλῆρος αὐτοῦ: the intensive, \"[the] Lord himself [is] his lot\"; verbless (as 10:9)."
 - word: "deut.18.3#2"
@@ -1585,7 +1576,6 @@
 - word: "deut.18.6#15"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ αὐτὸς παροικεῖ: the adverb \"where\", not the relative."
 - word: "deut.18.9#16"
   sense: do
@@ -1712,7 +1702,6 @@
   sense: nor
   why: "οὐδὲ λήμψονται δῶρον: \"nor\" joining the second prohibition; \"not even they\" made it an emphasis on the judges."
 - word: "deut.16.19#10"
-  subject: ""
   english: "blind"
   why: "τὰ γὰρ δῶρα ἀποτυφλοῖ: τὰ δῶρα, the neuter plural before the verb, is its subject; the rules gave \"he/she/it\" (rule fault: a neuter plural subject before a verb with a noun object)."
 - word: "deut.16.19#14"
@@ -2251,7 +2240,6 @@
   sense: do
   why: "οὕτως ποιήσεις κατὰ πᾶσαν ἀπωλίαν: do so."
 - word: "deut.22.3#17"
-  sense: perish
   subject: ""
   why: "ὅσα ἐὰν ἀπόληται: the middle, \"be lost\" (sense perish), with ὅσα as subject; \"he/she/it destroy\" reversed the sense."
 - word: "deut.22.4#19"
@@ -2480,7 +2468,6 @@
 - word: "deut.23.16#12"
   lemma: "θλίβω"
   tag: "V-FAI-2S"
-  sense: afflict
   why: "οὐ θλίψεις αὐτόν: the verb, \"you will not afflict him\"; the New Testament reading of the form is the noun θλῖψις, \"not afflictions him\"."
 - word: "deut.23.17#2"
   subject: "[there]"
@@ -3242,7 +3229,6 @@
 - word: "deut.29.18#2"
   lemma: "τὶς"
   tag: "X-NSM"
-  sense: one
   why: "μή τίς: the enclitic indefinite τις (accented before the enclitic ἐστιν), \"one\", not the interrogative \"who\"."
 - word: "deut.29.18#13"
   english: "of whom"
@@ -3253,7 +3239,6 @@
 - word: "deut.29.18#30"
   lemma: "τὶς"
   tag: "X-NSM"
-  sense: one
   why: "As 29:18#2."
 - word: "deut.29.19#17"
   tag: "A-NPN"
@@ -3269,7 +3254,6 @@
   sense: land
   why: "ἐκ γῆς μακρόθεν: a far country."
 - word: "deut.29.23#12"
-  sense: rise
   subject: ""
   why: "ἀνατελεῖ, intransitive \"rise\": its subject is πᾶν χλωρόν at the end; \"he/she/it will raise\" named another actor."
 - word: "deut.29.23#15"
@@ -3520,7 +3504,6 @@
   why: "ποιήσει ... αὐτοῖς καθὰ ἐποίησεν: ποιέω of how one treats another, \"do to them\"."
 - word: "deut.31.4#9"
   sense: do
-  subject: "he/she/it"
   why: "καθὰ ἐποίησεν Σηὼν καὶ Ὤγ, τοῖς δυσὶ βασιλεῦσιν: the Lord did to Sihon and Og; the names were taken as the subject (rule fault: an indeclinable name before a dative apposition)."
 - word: "deut.31.4#10"
   tag: "N-DSM"
@@ -3804,7 +3787,6 @@
   why: "ὅτι πῦρ ἐκκέκαυται: the reason."
 - word: "deut.32.22#18"
   sense: set-aflame
-  subject: "he/she/it"
   why: "φλέξει θεμέλια ὀρέων: the fire will set the foundations aflame; with the intransitive sense the neuter plural object was made the subject."
 - word: "deut.32.25#15"
   sense: be-installed

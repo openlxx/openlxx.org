@@ -461,8 +461,6 @@
 - word: "2kgdms.14.7#28"
   lemma: "ὅς"
   tag: "R-GSM"
-  sense: which
-  english: "whom"
   why: "οὗ ἀπέκτεινεν: the relative attracted into the genitive of ἀδελφοῦ, the one he killed; not the adverb \"where\"."
 - word: "2kgdms.14.7#31"
   sense: remove
@@ -500,18 +498,12 @@
 - word: "2kgdms.14.19#10"
   sense: all
   why: "ἐν παντὶ τούτῳ: in all this; μή here is the question, no negation."
-- word: "2kgdms.14.19#28"
-  subject: "he/she/it"
-  why: "εἰ ἔστιν: no feminine subject in the clause; \"she\" came from ψυχή in the oath."
 - word: "2kgdms.14.22#25"
   tag: "V-2AAI-1S"
   why: "εὗρον: Joab speaks of himself, \"I found grace\"."
 - word: "2kgdms.14.24#12"
   tag: "N-ASN"
   why: "τὸ πρόσωπόν μου μὴ βλεπέτω: my face is what he must not see, the object."
-- word: "2kgdms.14.24#15"
-  subject: "he/she/it"
-  why: "τὸ πρόσωπόν μου μὴ βλεπέτω: Absalom is not to see my face; the face is the object."
 - word: "2kgdms.14.25#3"
   after: "[there]"
   why: "ὡς Ἀβεσσαλὼμ οὐκ ἦν ἀνήρ: Absalom is compared, not the subject; \"as Absalom was not man\" denied he was a man."
@@ -1082,7 +1074,6 @@
     - ["it.", 29]
 - word: "2kgdms.7.3#7"
   tag: "A-APN"
-  sense: all
   why: "Πάντα ὅσα: neuter plural with ὅσα, \"all as many as\", not masculine \"every\"."
 - word: "2kgdms.7.3#17"
   sense: because
@@ -1138,7 +1129,6 @@
 - word: "2kgdms.7.23#38"
   lemma: "ὅς"
   tag: "R-GSM"
-  sense: which
   why: "οὗ ἐλυτρώσω: the relative attracted to λαοῦ, \"whom you redeemed\", not the adverb \"where\"."
 - word: "2kgdms.8.6#27"
   english: "which"
@@ -1401,7 +1391,6 @@
   tag: "V-PAP-NSN"
   why: "Nominative with τὸ παιδάριον, as the article before it."
 - word: "2kgdms.1.6#13"
-  sense: unrendered
   english: ""
   why: "ἐν τῷ ὄρει τῷ Γελβοῦε: the article before the name in apposition repeats the noun's case and is unrendered; it gave \"the mountain to Gilboa\" (rule fault: the article of a name in apposition after a preposition's noun takes the dative helper)."
 - word: "2kgdms.1.7#4"
@@ -1664,7 +1653,6 @@
 - word: "2kgdms.2.23#51"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "τοῦ τόπου οὗ ἔπεσεν ἐκεῖ: οὗ the adverb, \"where\"."
 - word: "2kgdms.2.23#58"
   subject: "he/she/it"
@@ -1774,7 +1762,6 @@
 - word: "2kgdms.17.12#9"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ ἐάν: the adverb \"where\", not the relative."
 - word: "2kgdms.17.15#22"
   tag: "N-DPM"
@@ -2089,12 +2076,10 @@
 - word: "2kgdms.15.32#8"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ προσεκύνησεν ἐκεῖ: the adverb \"where\" with the resumptive ἐκεῖ, not the relative \"which\"."
 - word: "2kgdms.15.34#2"
   lemma: "ἐάν"
   tag: "COND"
-  sense: if
   why: "καὶ ἂν ... ἐπιστρέψῃς: ἄν for ἐάν with the subjunctive, \"and if you turn again\", answering ἐὰν μέν in 15:33."
 - word: "2kgdms.15.35#12"
   subject: "it"
@@ -2102,12 +2087,10 @@
 - word: "2kgdms.16.1#32"
   lemma: "φοῖνιξ"
   tag: "N-NPM"
-  sense: palm
   why: "ἑκατὸν φοίνικες beside raisins and loaves: dates, the palm's fruit, not Phoenicians; lowercase in Swete. An override, since a form row would also catch Deuteronomy 3:9 Φοίνικες."
 - word: "2kgdms.16.2#26"
   lemma: "φοῖνιξ"
   tag: "N-NPM"
-  sense: palm
   why: "οἱ φοίνικες εἰς βρῶσιν: the dates of 16:1, food, not Phoenicians."
 - word: "2kgdms.16.3#10"
   sense: master
@@ -2339,8 +2322,6 @@
 - word: "2kgdms.23.10#9"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ ἐκοπίασεν: \"until which\" (as ruth.1.13#5), not the adverb \"where\"."
 - word: "2kgdms.23.10#36"
   english: "him/it"
@@ -2363,7 +2344,6 @@
 - word: "2kgdms.23.33#6"
   lemma: "Ἀραί"
   tag: "N-PRI"
-  sense: name
   why: "Ἀμνὰν υἱὸς Ἀραί: the father's name, not ἀραί \"curses\" (Deuteronomy's form row; an override, since forms match lowercase)."
 - word: "2kgdms.24.3#24"
   sense: master
@@ -2674,7 +2654,6 @@
 - word: "2kgdms.20.4#16"
   lemma: "αὐτοῦ"
   tag: "ADV"
-  sense: right-here
   why: "σὺ δὲ αὐτοῦ στῆθι: the adverb, \"stand right here\", not \"of him\"."
 - word: "2kgdms.20.6#23"
   sense: master

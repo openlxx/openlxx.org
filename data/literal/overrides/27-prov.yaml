@@ -10,7 +10,6 @@
 - word: "prov.21.1#10"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ ἐάν: the adverb \"where ever\", answered by ἐκεῖ."
 - word: "prov.21.2#8"
   tag: "N-APF"
@@ -138,7 +137,6 @@
 - word: "prov.22.15#8"
   lemma: "παιδεία"
   tag: "N-NSF"
-  sense: discipline
   why: "Swete prints παιδία, Vaticanus's spelling (ι for ει) of παιδεία: rod and discipline, not little children."
 - word: "prov.22.15#9"
   before: "[are]"
@@ -1238,7 +1236,6 @@
 - word: "prov.2.10#17"
   lemma: "δοκέω"
   tag: "V-AAS-3S"
-  sense: seem
   why: "δόξῃ after ἐάν with καλὴ εἶναι: the subjunctive of δοκέω, may seem good to be, not the noun glory."
 - word: "prov.2.15#3"
   after: "[are]"
@@ -1661,9 +1658,6 @@
 - word: "prov.31.30#1"
   after: "[are]"
   why: "ψευδεῖς ἀρέσκειαι καὶ μάταιον κάλλος γυναικός: verbless; does not read as a sentence."
-- word: "prov.31.16#3"
-  subject: "she"
-  why: "θεωρήσασα, feminine, gives the gender of ἐπρίατο's subject (rule 16a); the verb came out with no subject at all."
 - verse: "prov.30.9"
   why: "ἵνα μὴ πλησθεὶς ψευδὴς γένωμαι ... ἢ πενηθεὶς κλέψω καὶ ὀμόσω: the rules put the negation on the participle, \"so that not having been filled\", the reverse of the Greek, and read κλέψω, ὀμόσω (still under ἵνα μή) as statements \"I steal\" (rule fault, as Deut 19:6: ἵνα μή + nominative participle + subjunctive, the negation is the verb's). Written with \"may not\" on γένωμαι governing the rest."
   literal:
@@ -2487,7 +2481,6 @@
   why: "Verbless clause: \"replete of zeal fury of her man\" does not read."
 - word: "prov.6.35#3"
   sense: any
-  english: "for any"
   why: "οὐδενὸς λύτρου: οὐδείς with its noun after a negation, \"for any ransom\" (genitive of price); \"for anyone of ransom\" misreads it."
 - word: "prov.6.35#4"
   english: "ransom"
@@ -2887,7 +2880,6 @@
 - word: "prov.17.8#6"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ δ’ ἂν ἐπιστρέψῃ: the adverb \"where(ever)\", not the relative \"of which\"."
 - word: "prov.17.9#1"
   english: "who"
@@ -3037,7 +3029,6 @@
 - word: "prov.19.23#12"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "ἐν τόποις οὗ: the adverb \"where\", not the relative \"of which\"."
 - verse: "prov.19.24"
   why: "οὐδὲ τῷ στόματι οὐ μὴ προσενέγκῃ: the Greek doubles the negation; rendered, \"not even ... will not offer at all\" cancels into the opposite. The doubled οὐ is unrendered as in οὐδ’ οὐ μή (the rule misses it with a phrase between; a sense override on οὐ left the \"not\")."
@@ -3097,13 +3088,11 @@
   why: "τοὺς παῖδας αὐτοῦ: his children, not servants."
 - word: "prov.20.8#12"
   tag: "A-NSN"
-  sense: every
   why: "πᾶν πονηρόν is the subject of ἐναντιοῦται (\"every evil does not stand against\"); read as object it gave \"he/she/it does not go against any evil\"."
 - word: "prov.20.8#13"
   tag: "A-NSN"
   why: "Subject with πᾶν."
 - word: "prov.20.11#14"
-  sense: straight
   after: "[is]"
   why: "εὐθεῖα ἡ ὁδὸς αὐτοῦ: the adjective straight, predicate of a verbless clause; not \"at once\"."
 - word: "prov.20.12#1"

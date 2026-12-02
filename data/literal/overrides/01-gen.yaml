@@ -566,7 +566,6 @@
   before: "[are]"
   why: "ὅσα μεθ᾽ ὑμῶν: a relative clause with no verb."
 - word: "gen.9.11#21"
-  subject: ""
   before: "[there]"
   why: "οὐκ ἔσται ἔτι κατακλυσμός: κατακλυσμός is the subject; \"will not be further flood\" does not read without \"[there]\"."
 - word: "gen.9.12#8"
@@ -819,7 +818,6 @@
 - word: "gen.13.3#13"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ ἦν ἡ σκηνή: the adverb \"where\", not the relative attracted to τόπου."
 - word: "gen.13.3#17"
   english: "his/its"
@@ -847,7 +845,6 @@
 - word: "gen.13.14#23"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ νῦν σὺ εἶ: the adverb \"where\", not the relative attracted to τόπου."
 - word: "gen.13.15#1"
   sense: because
@@ -1010,7 +1007,6 @@
 - word: "gen.21.17#12"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ the adverb, \"where\", not the relative."
 - word: "gen.21.17#27"
   after: "[it]"
@@ -1018,7 +1014,6 @@
 - word: "gen.21.17#43"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ the adverb, \"where\", not the relative."
 - word: "gen.21.19#19"
   english: "with water"
@@ -1056,7 +1051,6 @@
 - word: "gen.22.5#8"
   lemma: "αὐτοῦ"
   tag: "ADV"
-  sense: right-here
   why: "Καθίσατε αὐτοῦ: the adverb, as Matthew 26:36."
 - word: "gen.22.6#5"
   sense: timber
@@ -1229,7 +1223,6 @@
   sense: do
   why: "Τί τοῦτο ἐποίησας: \"what did you do\"."
 - word: "gen.20.9#32"
-  subject: ""
   sense: do
   why: "οὐδείς is the subject of ποιήσει; ἔργον ποιεῖν is \"do work\"."
 - word: "gen.20.9#33"
@@ -1610,7 +1603,6 @@
 - word: "gen.35.13#10"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ ἐλάλησεν: the adverb \"where\", not the relative attracted to τόπου (as 13:3)."
 - word: "gen.35.14#2"
   sense: set-up
@@ -1628,7 +1620,6 @@
   english: "her/its"
   why: "αὐτῆς is Rachel's tomb (Ῥαχήλ follows), not the nearest noun στήλην (\"its tomb\", the pillar's); the open feminine form."
 - word: "gen.35.22#26"
-  sense: appear
   subject: ""
   why: "ἐφάνη, passive of φαίνω: \"appeared\" (πονηρὸν ἐφάνη, it seemed evil), not \"was shone\"; πονηρόν is the stated subject, so no pronoun."
 - word: "gen.35.23#4"
@@ -1637,7 +1628,6 @@
 - word: "gen.35.27#21"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ παρῴκησεν: the adverb \"where\" Abraham and Isaac sojourned."
 - word: "gen.35.22#16"
   english: "the"
@@ -2019,7 +2009,6 @@
 - word: "gen.33.19#7"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ the adverb \"where\", with ἐκεῖ, not the relative."
 - word: "gen.33.19#12"
   english: "his/its"
@@ -2274,7 +2263,6 @@
 - word: "gen.40.3#15"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "εἰς τὸν τόπον οὗ ... ἐκεῖ: οὗ the adverb \"where\", not the relative."
 - word: "gen.40.4#9"
   subject: "he/she/it"
@@ -2751,7 +2739,6 @@
   subject: ""
   why: "ἀδελφὸς ὑμῶν εἷς κατασχεθήτω: the brother before it is the subject; \"let it be held\" added a pronoun."
 - word: "gen.42.19#11"
-  sense: intensive
   english: "yourselves"
   why: "αὐτοὶ δὲ βαδίσατε: the intensive with a second person imperative, \"but yourselves proceed\"; \"they proceed\" made a statement about others."
 - word: "gen.42.21#2"
@@ -2935,7 +2922,6 @@
 - word: "gen.37.6#8"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
   why: "τοῦ ἐνυπνίου τούτου οὗ ἐνυπνιάσθην: the relative attracted to the genitive of its antecedent, not the adverb \"where\"."
 - word: "gen.37.7#7"
   english: "the"
@@ -3217,7 +3203,6 @@
 - word: "gen.31.4#11"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   after: "[were]"
   why: "οὗ τὰ ποίμνια: the adverb \"where\"; the clause has no verb and does not read without \"[were]\"."
 - word: "gen.31.6#2"
@@ -3251,7 +3236,6 @@
   why: "τυμπάνων: still governed by μετά; the helper \"of\" made the drums the musicians' possession."
 - word: "gen.31.27#15"
   tag: "N-GSF"
-  english: "harp"
   why: "κιθάρας: genitive singular after μετά (with τυμπάνων), not accusative plural."
 - word: "gen.31.33#35"
   sense: also
@@ -3849,7 +3833,6 @@
   why: "Ἤρεσεν δὲ τὰ ῥήματα: the words pleased; read as the object, \"he/she/it pleased the utterances\"."
 - word: "gen.38.27#8"
   tag: "A-NPN"
-  english: "twins"
   why: "ἦν δίδυμα: the subject, nominative; the neuter plural, \"twins\"."
 - word: "gen.31.27#12"
   tag: "N-GPM"
@@ -3938,7 +3921,6 @@
 - word: "gen.13.4#6"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ the adverb \"where\" (ἐκεῖ resumes it), not the relative (was in the pin)."
 - word: "gen.26.10#7"
   sense: do

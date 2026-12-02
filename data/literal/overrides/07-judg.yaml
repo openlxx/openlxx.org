@@ -286,7 +286,6 @@
 - word: "judg.3.3#19"
   lemma: "Λίβανος"
   tag: "N-ASM"
-  sense: name
   why: "τὸν Λίβανον: the range Lebanon (capital in Swete), not λίβανος \"frankincense\"; an override, since a form row would also catch the lowercase word."
 - word: "judg.3.10#8"
   subject: "he/she/it"
@@ -327,8 +326,6 @@
 - word: "judg.3.30#22"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as ruth.1.13#5; the rules give the adverb \"where\" (rule fault)."
 - word: "judg.3.31#11"
   sense: name
@@ -341,7 +338,6 @@
   why: "ὅτι ἐννακόσια ἅρματα ... ἦν αὐτῷ: the reason Israel cried out."
 - word: "judg.4.5#5"
   lemma: "φοῖνιξ"
-  sense: palm
   why: "ὑπὸ φοίνικα: under a palm tree, not the people of Phoenicia."
 - word: "judg.4.8#17"
   sense: because
@@ -355,7 +351,6 @@
 - word: "judg.4.11#7"
   lemma: "Καινά"
   tag: "N-PRI"
-  sense: name
   why: "ἀπὸ Καινά: the Kenite clan's name (capital in Swete), not καινός \"new\"; an override, since a form row would also catch the lowercase word."
 - word: "judg.4.12#3"
   english: "to Seisara"
@@ -417,8 +412,6 @@
 - word: "judg.4.24#15"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as judg.3.30#22."
 - verse: "judg.4.6"
   why: "Rule fault: Οὐχὶ ἐνετείλατο ... is a question expecting yes, but its question mark is at the end of 4:7, so the οὐ-question rule (which looks for \";\" in the verse) left a statement, \"The Lord God of Israel did not command to you\" (false). Written by that rule: \"Did ... not command ...\". Also ἐκ Κάδης Νεφθαλείμ is Kedesh of Naphtali, the lemma Κέδες (as judg.4.9#37)."
@@ -623,7 +616,6 @@
 - word: "judg.6.20#24"
   tag: "V-PMP-APN"
   sense: hold-to
-  english: "holding to"
   why: "τὸν ζωμὸν ἐχόμενα ἔκχεε: the middle \"holding to\", next to it, not \"being had\"; as judg.4.11#24."
 - word: "judg.6.27#16"
   english: "him/it"
@@ -738,7 +730,6 @@
   why: "Καὶ Ζέβεε καὶ Σελμανὰ ἐν Καρκάρ: verbless."
 - word: "judg.8.14#2"
   sense: seize
-  subject: "he/she/it"
   why: "συνέλαβεν παιδάριον: Gideon seized a lad; the lad is the object."
 - word: "judg.8.14#3"
   tag: "N-ASN"
@@ -979,7 +970,6 @@
 - word: "judg.9.15#36"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "τοῦ Λιβάνου: Lebanon, the name; the lowercase form row λιβάνου (Leviticus, frankincense) matched it."
 - word: "judg.9.16#10"
   sense: make-king
@@ -1041,7 +1031,6 @@
 - word: "judg.10.6#17"
   lemma: "Ἀσταρώθ"
   tag: "N-PRI"
-  sense: name
   english: "Astaroth"
   why: "ταῖς Ἀσταρώθ: goddesses served beside τοῖς Βααλείμ, as Judges 2:13 τῷ Βάαλ καὶ ταῖς Ἀστάρταις, not the town Ἀσταρώθ of Genesis 14:5; the plural article ταῖς shows the plural, so the English adds no ending (no \"Astaroths\"). Since #197 Swete's Ἀσταρὼθ is its own lemma, Ἀσταρώθ, apart from Ἀστάρτη."
 - word: "judg.10.10#11"
@@ -1735,9 +1724,6 @@
 - word: "judg.21.12#4"
   before: "[ones]"
   why: "ἀπὸ οἰκούντων Ἰαβείς: as judg.21.9#11."
-- word: "judg.21.12#24"
-  sense: name
-  why: "Σηλών here is Shiloh, the camp in the land of Canaan, not Judah's son Shelah of the Numbers 26:20 form row."
 - word: "judg.21.15#8"
   sense: because
   why: "ὅτι ἐποίησεν Κύριος διακοπήν: the reason the people was comforted over Benjamin."
@@ -1758,9 +1744,6 @@
   before: "[is]"
   english: "the [one]"
   why: "Ἐπικατάρατος ὁ διδούς: the article heads the participle (the one giving), the adjective is the predicate; the rules left the article unrendered, \"Cursed giving woman\"."
-- word: "judg.21.19#8"
-  sense: name
-  why: "Σηλών here is Shiloh, the feast place north of Bethel, not Judah's son Shelah."
 - verse: "judg.21.21"
   why: "αἱ θυγατέρες τῶν οἰκούντων Σηλών moved before ἐξέλθωσιν without Σηλών, the participle's object, giving \"the daughters of the [ones] dwelling go forth Shiloh\" (rule fault: the subject phrase leaves behind an indeclinable name governed by its genitive participle). Written by the rules with the name kept in the phrase; both Σηλών are Shiloh, not Judah's son Shelah."
   literal:
@@ -2010,12 +1993,10 @@
 - word: "judg.20.24#13"
   lemma: "δεύτερος"
   tag: "A-DSF"
-  sense: second
   why: "τῇ ἡμέρᾳ τῇ βʹ: the numeral letter as an ordinal, \"the second day\"."
 - word: "judg.20.25#16"
   lemma: "δεύτερος"
   tag: "A-DSF"
-  sense: second
   why: "τῇ ἡμέρᾳ τῇ βʹ: the numeral letter as an ordinal, \"the second day\"."
 - word: "judg.20.27#1"
   sense: because

@@ -294,7 +294,6 @@
   why: "καὶ τῷ τράγῳ κέρας ...: verbless, does not read without it."
 - word: "dan-th.8.5#27"
   tag: "PREP"
-  sense: between
   why: "μέσον τῶν ὀφθαλμῶν: μέσον as a preposition with the genitive, \"between his eyes\", not \"between of\"."
 - word: "dan-th.8.15#12"
   tag: "V-IAI-1S"
@@ -433,8 +432,6 @@
 - word: "dan-th.6.24#38"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as ps.71.7#11; not the adverb \"where\"."
 - word: "dan-th.6.26#9"
   sense: rule
@@ -655,7 +652,6 @@
 - word: "dan-th.3.12#15"
   lemma: "ὅς"
   tag: "R-NPM"
-  english: "who"
   why: "οἱ οὐχ ὑπήκουσαν: the relative \"who\" (the men); our transcription has οἱ unaccented, read as the relative οἵ (check the scan, v3-0537 l.20); \"the did not obey\" did not read."
 - word: "dan-th.3.12#33"
   sense: set-up
@@ -920,8 +916,6 @@
 - word: "dan-th.4.25#35"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as 4:23 and Ruth 1:13; not the adverb \"where\"."
 - word: "dan-th.4.27#23"
   subject: ""
@@ -1695,10 +1689,6 @@
 - word: "dan-th.7.3#4"
   tag: "A-NPN"
   why: "τέσσερα θηρία μεγάλα ἀνέβαινεν: the beasts are the subject."
-- word: "dan-th.7.3#5"
-  subject: ""
-  english: "were going up"
-  why: "τέσσερα θηρία μεγάλα ἀνέβαινεν: neuter plural subject with a singular verb; no added pronoun, and the plural English verb (rule fault: the neuter plural rule did not apply)."
 - word: "dan-th.7.3#9"
   sense: differ
   why: "διαφέροντα ἀλλήλων: differing from one another, not excelling."
@@ -1723,8 +1713,6 @@
 - word: "dan-th.7.4#12"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\" (as ruth.1.13#5), not the adverb \"where\" (rule fault)."
 - word: "dan-th.7.6#3"
   tag: "V-IAI-1S"
@@ -1762,10 +1750,6 @@
 - word: "dan-th.7.8#16"
   tag: "N-NPN"
   why: "τρία κέρατα ... ἐξεριζώθη: the horns are the subject."
-- word: "dan-th.7.8#20"
-  subject: ""
-  english: "were uprooted"
-  why: "τρία κέρατα ... ἐξεριζώθη: neuter plural subject with a singular verb; no added pronoun, and the plural English verb (rule fault: the neuter plural rule did not apply)."
 - word: "dan-th.7.8#27"
   sense: as-it-were
   why: "ὡσεὶ ὀφθαλμοὶ ἀνθρώπου: likeness, not a measure."
@@ -1879,7 +1863,6 @@
 - word: "dan-th.7.24#22"
   lemma: "ταπεινόω"
   tag: "V-FAI-3S"
-  subject: "he/she/it"
   why: "καὶ τρεῖς βασιλεῖς ταπεινώσει: the future verb \"will humble\", not the noun; the open pronoun, since \"and three kings will humble\" made the kings humble (wrong actor)."
 - verse: "dan-th.7.18"
   why: "Ὑψίστου, Swete's capital for God's title, was taken as the opening of speech (\"holy, Of most high\"); a capital genitive after its noun is not speech (rule fault, as ps.81.6, lam.3.35). ἅγιοι Ὑψίστου is the subject of παραλήμψονται and moves before it."
@@ -2108,8 +2091,6 @@
 - word: "dan-th.5.21#37"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as 2chr.26.15#34; not the adverb \"where\"."
 - word: "dan-th.5.21#50"
   english: "to whom"

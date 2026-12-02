@@ -146,7 +146,6 @@
 - word: "jer.16.15#17"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "πασῶν τῶν χωρῶν οὗ ἐξώσθησαν ἐκεῖ: οὗ the adverb \"where\" with ἐκεῖ, not the relative."
 - word: "jer.16.17#1"
   sense: because
@@ -182,7 +181,6 @@
   subject: "he/she/it"
   why: "καὶ ἔσται ὡς ξύλον: the man of 17:7, not the impersonal \"it\" (as 17:6)."
 - word: "jer.17.8#20"
-  subject: ""
   before: "[there]"
   why: "ἔσται ἐπ’ αὐτῷ στελέχη ἀλσώδη: existential; the stems are the subject."
 - word: "jer.17.9#1"
@@ -614,10 +612,6 @@
 - word: "jer.7.14#19"
   english: "to the"
   why: "καὶ τῷ τόπῳ: the dative continues τῷ οἴκῳ, what is done to; with no helper \"the place\" read as the object of \"make\"."
-- word: "jer.7.14#30"
-  sense: unrendered
-  english: "to"
-  why: "τῇ Σηλώ: the article before a place name is unrendered (the sense is shiloh, not name, so the name-article rule missed it); the dative helper stays."
 - word: "jer.7.16#2"
   english: "you,"
   why: "Καὶ σὺ μὴ προσεύχου: σύ fronted before a prohibition; without the comma \"And you do not pray\" reads as a statement for a command."
@@ -983,7 +977,6 @@
 - word: "jer.2.22#8"
   lemma: "πόα"
   tag: "N-ASF"
-  sense: herbage
   why: "πληθύνῃς σεαυτῇ ποίαν: ποία, the Attic form of πόα, herbage (for washing, beside νίτρον), not the interrogative ποῖος."
 - word: "jer.2.25#18"
   sense: because
@@ -1260,7 +1253,6 @@
 - word: "jer.13.7#16"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "ἐκ τοῦ τόπου οὗ κατώρυξα αὐτὸ ἐκεῖ: οὗ the adverb \"where\" with ἐκεῖ, not the relative (as 16:15)."
 - word: "jer.13.23#1"
   sense: question
@@ -1463,7 +1455,6 @@
 - word: "jer.42.22#12"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "ἐν τῷ τόπῳ οὗ ... ἐκεῖ: the adverb \"where\", not a relative \"of which\"."
 - word: "jer.43.5#19"
   sense: land
@@ -1698,7 +1689,6 @@
 - word: "jer.18.14#10"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "χιὼν ἀπὸ τοῦ Λιβάνου: Lebanon, the name; the lowercase form row λιβάνου (Leviticus, frankincense) matched it."
 - word: "jer.18.14#13"
   tag: "N-NSN"
@@ -1715,7 +1705,6 @@
 - word: "jer.19.14#7"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ ἀπέστειλεν αὐτὸν Κύριος ἐκεῖ: the adverb \"where ... there\", not the relative \"which\"."
 - word: "jer.20.10#12"
   english: "him/it"
@@ -1814,9 +1803,6 @@
 - word: "jer.51.18#2"
   english: "they are"
   why: "μάταιά ἐστιν, ἔργα μεμωκημένα: neuter plural predicate with the Greek singular verb; English plural (README: neuter plural subject). (english ...) rather than (subject \"they\"), which kept \"is\" (\"Vain they is\")."
-- word: "jer.51.16#3"
-  subject: "he/she/it"
-  why: "εἰς φωνὴν ἔθετο ἦχος ὕδατος: the subject is the one who made the earth (51:15); ἦχος is the object, not the actor."
 - word: "jer.51.16#4"
   tag: "N-ASN"
   why: "ἦχος ὕδατος, the object of ἔθετο (neuter ἦχος, accusative); read as the nominative it made the sound the one who put it."
@@ -2330,7 +2316,6 @@
 - word: "jer.32.37#9"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ ... ἐκεῖ: the adverb \"where\", not the relative."
 - word: "jer.32.37#33"
   sense: rely
@@ -4366,7 +4351,6 @@
   why: "Οἴμοι κύριε, the lament for the dead king Jehoiakim: a human lord."
 - word: "jer.22.20#4"
   lemma: "Λίβανος"
-  sense: name
   why: "τὸν Λίβανον: Lebanon, the mountain; the lowercase form row (frankincense) matched it."
 - word: "jer.22.21#12"
   after: "[is]"
@@ -4374,7 +4358,6 @@
 - word: "jer.22.23#4"
   lemma: "Λίβανος"
   tag: "N-DSM"
-  sense: name
   why: "ἐν τῷ Λιβάνῳ: Lebanon, the mountain; the lowercase form row (frankincense) matched it."
 - word: "jer.22.25#11"
   english: "of whom"
@@ -4382,7 +4365,6 @@
 - word: "jer.22.26#13"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "εἰς γῆν οὗ ... ἐκεῖ: οὗ the adverb \"where\", not the relative."
 - word: "jer.22.30#10"
   subject: ""
@@ -4393,7 +4375,6 @@
 - word: "jer.23.3#13"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ ... ἐκεῖ: the adverb \"where\", not the relative."
 - word: "jer.23.4#10"
   subject: "they"
@@ -4404,7 +4385,6 @@
 - word: "jer.23.8#18"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ ... ἐκεῖ: the adverb \"where\", not the relative."
 - word: "jer.23.11#12"
   tag: "N-APF"
@@ -4919,7 +4899,6 @@
 - word: "jer.27.4#2"
   lemma: "συντάσσω"
   tag: "V-FAI-2S"
-  sense: direct
   why: "καὶ συντάξεις αὐτοῖς ... εἰπεῖν: the verb \"you will direct\", not the noun σύνταξις."
 - word: "jer.27.5#22"
   english: "to whom"

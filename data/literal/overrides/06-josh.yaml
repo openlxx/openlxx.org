@@ -371,14 +371,10 @@
 - word: "josh.4.10#15"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: the relative, temporal \"until which\"; \"until where\" read as a place."
 - word: "josh.4.23#15"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "μέχρι οὗ: the relative, temporal \"up to which\"; \"up to where\" read as a place."
 - word: "josh.4.13#5"
   subject: ""
@@ -1819,12 +1815,10 @@
 - word: "josh.13.5#10"
   lemma: "Λίβανος"
   tag: "N-ASM"
-  sense: name
   why: "τὸν Λίβανον: Lebanon, the name, not λίβανος \"frankincense\"."
 - word: "josh.13.6#8"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "τοῦ Λιβάνου: Lebanon, the name; the lowercase form row (frankincense) matched it."
 - word: "josh.13.6#23"
   english: "her/it"
@@ -1990,7 +1984,6 @@
 - word: "josh.22.19#18"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ κατασκηνοῖ ἐκεῖ ἡ σκηνὴ Κυρίου: the adverb \"where ... there\", not the relative \"which\"."
 - word: "josh.22.19#29"
   english: "do not"
@@ -2256,7 +2249,6 @@
   why: "αὕτη ἡ κληρονομία ...: a verbless clause, as josh.13.14."
 - word: "josh.19.26#15"
   lemma: "Σείων"
-  sense: name
   why: "τῷ Σειών on Aser's border, joined with τῷ Καρμήλῳ and Λαβανάθ in a list of border places (19:24-26): a place by the sea, not the city Σειών of Ierousalem; transliterated Seion, as Σείων (Joshua 13:19), whose lemma is used so the name check knows the English (as josh.19.28)."
 - word: "josh.19.29#24"
   english: "his/its"
@@ -2276,7 +2268,6 @@
 - word: "josh.19.47a#11"
   lemma: "Σαλαμείν"
   tag: "N-PRI"
-  sense: name
   why: "ἐν Ἐλὼμ καὶ ἐν Σαλαμείν: a town where the Amorraios stayed, capitalized by Swete (compare Judges 1:35, the same account), not the lowercase σαλαμείν of Joshua 22:29, a kind of sacrifice (ταῖς θυσίαις σαλαμείν), which the form's first row gives."
 - word: "josh.19.48#1"
   after: "[is]"
@@ -2417,7 +2408,6 @@
 - word: "josh.15.26#2"
   lemma: "Σήν"
   tag: "N-PRI"
-  sense: name
   why: "καὶ Σὴν καὶ Σαλμάα: a town in the list, not the possessive σήν \"your\"."
 - word: "josh.15.46#8"
   sense: near

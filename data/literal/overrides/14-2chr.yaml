@@ -6,7 +6,6 @@
 - word: "2chr.3.1#15"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "ἐν ὄρει τοῦ Ἁμορειά, οὗ ὤφθη Κύριος: the adverb \"where\" the Lord appeared, not the relative \"which\"."
 - word: "2chr.3.2#16"
   english: "his/its"
@@ -14,7 +13,6 @@
 - word: "2chr.3.4#2"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "αἰλὰμ κατὰ πρόσωπον τοῦ οἴκου: a foreign word left untranslated, lowercase, a part of the building before the house with a length and height; not the land Αἰλάμ (as 3 Kingdoms 6:3; 7:6)."
 - word: "2chr.3.7#20"
   tag: "N-APN"
@@ -37,7 +35,6 @@
 - word: "2chr.3.16#6"
   lemma: "δαβείρ"
   tag: "N-OI"
-  sense: dabir
   why: "ἐν τῷ δαβείρ: a foreign word left untranslated, lowercase with the article, a part of the house; not the town Δαβείρ (as 3 Kingdoms 6:5; 8:6)."
 - word: "2chr.4.4#1"
   english: "in which"
@@ -48,9 +45,6 @@
 - word: "2chr.4.9#13"
   tag: "N-APF"
   why: "καὶ θύρας τῇ αὐλῇ: the doors he made, accusative plural, not the genitive singular (\"of door\")."
-- word: "2chr.4.11#27"
-  subject: "he/she/it"
-  why: "ἣν ἐποίησεν Σαλωμὼν τῷ βασιλεῖ: Hiram's work which he made for Solomon the king; with Greek order kept (subject-unsure) the verse read \"which made Solomon\", Solomon as the maker (a wrong actor). Solomon is the dative in apposition to τῷ βασιλεῖ (4:16 ἀνήνεγκεν τῷ βασιλεῖ Σαλωμών)."
 - word: "2chr.4.11#28"
   tag: "N-DSM"
   why: "Σαλωμὼν τῷ βασιλεῖ: dative, in apposition to the king, not the maker (see 4:11#27)."
@@ -70,7 +64,6 @@
 - word: "2chr.4.20#16"
   lemma: "δαβείρ"
   tag: "N-OI"
-  sense: dabir
   why: "κατὰ πρόσωπον τοῦ δαβείρ: the inner room, not the town Debir (as 3 Kingdoms 6:5)."
 - verse: "2chr.4.13"
   why: "ἐν τῷ δικτύῳ τῷ ἑνὶ τοῦ συνκαλύψαι τὰς δύο γωλὰθ τῶν χωθαρέθ: the purpose infinitive's accusative is its object (the nets cover the two golath), but the rules made it the gerund's subject, \"of the two golath of the chothareth's covering up\" (a wrong actor; rule fault as ursinia-vff.66 (6), a purpose τοῦ + infinitive after a noun phrase); also the attributive τῷ ἑνί after its noun gave \"the net to the one\" (helper doubled, ursinia-vff.63)."
@@ -159,7 +152,6 @@
 - word: "2chr.35.19c#11"
   lemma: "ὅς"
   tag: "R-GSM"
-  sense: which
   why: "θυμοῦ αὐτοῦ τοῦ μεγάλου, οὗ ὠργίσθη: the relative of θυμός, \"which\", not the adverb \"where\"."
 - word: "2chr.35.21#5"
   sense: messenger
@@ -350,7 +342,6 @@
   why: "τοῦ Ζαρεί: the article before a father's name is unrendered (\"of Zichri\"); with the non-default sense the rules wrote \"of the Zichri\"."
 - word: "2chr.17.16#6"
   sense: zichri
-  english: "Zarei"
   why: "Μασαίας τοῦ Ζαρεί: his father, τοῦ with a man's name after a man's name as a patronymic; sense zichri, a man, not a clan."
 - word: "2chr.17.19#1"
   after: "[are]"
@@ -626,7 +617,6 @@
 - word: "2chr.5.7#15"
   lemma: "δαβείρ"
   tag: "N-OI"
-  sense: dabir
   why: "εἰς τὸ δαβεὶρ τοῦ οἴκου: the inner room, not the town Debir (as 3 Kingdoms 8:6)."
 - word: "2chr.5.8#16"
   tag: "T-NPN"
@@ -637,7 +627,6 @@
 - word: "2chr.5.9#17"
   lemma: "δαβείρ"
   tag: "N-OI"
-  sense: dabir
   why: "εἰς πρόσωπον τοῦ δαβείρ: the inner room, not the town Debir."
 - word: "2chr.5.10#2"
   subject: ""
@@ -748,8 +737,6 @@
 - word: "2chr.26.15#34"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as 4kgdms.2.17#5; not the adverb \"where\"."
 - word: "2chr.26.18#28"
   sense: because
@@ -971,8 +958,6 @@
 - word: "2chr.21.15#10"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as judg.3.30#22; the rules give the adverb \"where\"."
 - word: "2chr.21.19#32"
   english: "his/its"
@@ -1116,8 +1101,6 @@
 - word: "2chr.24.10#17"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as 2chr.26.15#34; not the adverb \"where\"."
 - word: "2chr.24.11#22"
   tag: "N-NSN"
@@ -1251,15 +1234,12 @@
   why: "ἐποίησας τοῦτο: \"you did this\"."
 - word: "2chr.25.18#15"
   lemma: "Λίβανος"
-  sense: name
   why: "ἐν τῷ Λιβάνῳ: Lebanon (capital in Swete), not λίβανος \"frankincense\" (as 4 Kingdoms 14:9)."
 - word: "2chr.25.18#23"
   lemma: "Λίβανος"
-  sense: name
   why: "Lebanon, as #15."
 - word: "2chr.25.18#44"
   lemma: "Λίβανος"
-  sense: name
   why: "Lebanon, as #15."
 - word: "2chr.25.20#5"
   sense: because
@@ -1846,7 +1826,6 @@
 - word: "2chr.7.21#14"
   lemma: "χάριν"
   tag: "PREP"
-  sense: for-sake-of
   why: "Χάριν τίνος: the preposition χάριν, \"for sake of what\", not the noun \"grace\"."
 - word: "2chr.7.21#15"
   tag: "I-GSN"
@@ -1856,7 +1835,6 @@
   why: "κατίσχυσεν αὐτήν: transitive with an object, he made it strong; \"grew mighty her/it\" is the intransitive sense."
 - word: "2chr.8.6#39"
   lemma: "Λίβανος"
-  sense: name
   why: "ἐν τῷ Λιβάνῳ: Lebanon, not frankincense (capital lost in form matching, ursinia-vff.66)."
 - word: "2chr.8.7#21"
   english: "who"
@@ -1918,7 +1896,6 @@
 - word: "2chr.9.4#12"
   lemma: "λειτουργός"
   tag: "N-GPM"
-  sense: minister
   why: "στάσιν λειτουργῶν αὐτοῦ: the genitive plural noun \"of his ministers\", as 3 Kgdms 10:5; not the participle."
 - word: "2chr.9.4#33"
   english: "herself"
@@ -1966,7 +1943,6 @@
   why: "χρυσοῖ καθαροί: pure gold pieces, as χρυσίον καθαρόν \"pure gold\"; not \"clean\"."
 - word: "2chr.9.16#15"
   lemma: "Λίβανος"
-  sense: name
   why: "οἴκῳ δρυμοῦ τοῦ Λιβάνου: the house of the forest of Lebanon, not frankincense."
 - word: "2chr.9.20#7"
   english: "Salomon"
@@ -1974,7 +1950,6 @@
   why: "τοῦ βασιλέως Σαλωμών: the name in apposition, \"of the king Solomon\" (rule fault: βασιλεύς + name). πάντα τὰ σκεύη ... χρυσίου: verbless clause, \"[were] of gold\"."
 - word: "2chr.9.20#16"
   lemma: "Λίβανος"
-  sense: name
   why: "οἴκου δρυμοῦ τοῦ Λιβάνου: Lebanon, not frankincense."
 - word: "2chr.9.20#20"
   before: "[there]"
@@ -2106,7 +2081,6 @@
 - word: "2chr.10.4#26"
   lemma: "ὅς"
   tag: "R-GSM"
-  sense: which
   why: "οὗ ἔδωκεν: the relative attracted to τοῦ ζυγοῦ, \"which he gave\", not \"where\" (as 3 Kgdms 12:4)."
 - word: "2chr.10.6#5"
   tag: "N-NSM"
@@ -2268,9 +2242,6 @@
 - word: "2chr.29.7#21"
   tag: "A-DSN"
   why: "ἐν τῷ ἁγίῳ θεῷ Ἰσραήλ: \"in the holy [place] to God of Israel\"; read as masculine it made \"the holy God\", and θεῷ lost its dative."
-- word: "2chr.29.7#22"
-  english: "to God"
-  why: "θεῷ Ἰσραήλ: the dative of the one offered to, not an apposition of τῷ ἁγίῳ."
 - word: "2chr.29.9#3"
   english: "have been smitten"
   why: "πεπλήγασιν οἱ πατέρες ὑμῶν μαχαίρᾳ: the second perfect used intransitively, the fathers have been struck by the sword, beside sons and daughters in captivity; \"have smitten\" made them the strikers. For the owner: the form is active."
@@ -2322,20 +2293,14 @@
 - word: "2chr.29.28#13"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\" (as 26:15)."
 - word: "2chr.29.34#22"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\" (as 26:15)."
 - word: "2chr.29.34#28"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "As #22."
 - word: "2chr.29.34#32"
   sense: because
@@ -2430,7 +2395,6 @@
 - word: "2chr.1.3#14"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ ἐκεῖ ἦν ἡ σκηνή: the adverb \"where\" (with the Hebraic ἐκεῖ), as 2chr.3.1#15; not \"of which\"."
 - word: "2chr.1.4#10"
   sense: because
@@ -2489,7 +2453,6 @@
 - word: "2chr.2.8#12"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "ἐκ τοῦ Λιβάνου: Lebanon, the name, not λίβανος frankincense (as 4kgdms.19.23#23)."
 - word: "2chr.2.8#13"
   sense: because
@@ -2500,7 +2463,6 @@
 - word: "2chr.2.8#25"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "As 2chr.2.8#12."
 - word: "2chr.2.9#7"
   sense: because
@@ -2532,7 +2494,6 @@
 - word: "2chr.2.16#7"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "As 2chr.2.8#12."
 - word: "2chr.1.16#12"
   sense: price
@@ -2727,7 +2688,6 @@
   why: "κατίσχυσαν τὴν βασιλείαν: transitive, \"made strong the kingdom\"."
 - word: "2chr.11.17#7"
   sense: make-strong
-  subject: "he/she/it"
   why: "κατίσχυσεν Ῥοβοὰμ τὸν τοῦ Σαλωμών: Rehoboam with the accusative apposition is the object; \"Rehoboam grew mighty the [one] of Solomon\" made him the actor."
 - word: "2chr.11.17#8"
   tag: "N-ASM"
@@ -2735,9 +2695,6 @@
 - word: "2chr.11.17#15"
   sense: because
   why: "ὅτι ἐπορεύθη: the reason for the three years."
-- word: "2chr.11.17#16"
-  subject: "he/she/it"
-  why: "ἐπορεύθη ἐν ταῖς ὁδοῖς Δαυεὶδ καὶ Σαλωμών: the ways of David and Solomon; the rules made Solomon the subject (\"also Solomon went\"), a wrong actor."
 - word: "2chr.11.17#22"
   tag: "N-GSM"
   why: "ταῖς ὁδοῖς Δαυεὶδ καὶ Σαλωμών: genitive with David, \"of David and Solomon\"."

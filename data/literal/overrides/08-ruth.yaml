@@ -16,7 +16,6 @@
 - word: "ruth.1.7#6"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "ἐκ τοῦ τόπου οὗ ἦν ἐκεῖ: οὗ the adverb with ἐκεῖ, \"where she was there\", not a relative."
 - word: "ruth.1.7#12"
   sense: daughter-in-law
@@ -90,8 +89,6 @@
 - word: "ruth.1.13#5"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\" (as Genesis 26:13), not the adverb \"where\"."
 - word: "ruth.1.16#17"
   sense: ever
@@ -159,8 +156,6 @@
 - word: "ruth.2.23#9"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as ruth.1.13#5. Rule fault: οὗ R-GSN right before a verb is rendered \"where\" even after ἕως."
 - verse: "ruth.1.14"
   why: "κατεφίλησεν Ὀρφὰ τὴν πενθερὰν αὐτῆς: Orpah is the subject; the rules kept the Greek order after an indeclinable name with an article + accusative after it, \"and kissed Orpah her mother-in-law\", which makes Orpah the one kissed (wrong actor). Pinned with the subject before the verb, as rule 2 places it."

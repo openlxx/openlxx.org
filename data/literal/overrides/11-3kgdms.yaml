@@ -164,7 +164,6 @@
 - word: "3kgdms.12.4#27"
   lemma: "ὅς"
   tag: "R-GSM"
-  sense: which
   why: "οὗ ἔδωκεν: the relative attracted to τοῦ κλοιοῦ, \"which he gave\", not the adverb \"where\"."
 - word: "3kgdms.12.6#6"
   tag: "N-DPM"
@@ -250,7 +249,6 @@
 - word: "3kgdms.12.24a#49"
   lemma: "Ἀνά"
   tag: "N-PRI"
-  sense: name
   why: "θυγάτηρ Ἀνὰ υἱοῦ Ναάς: the name of Naanan's father, a son of the king of Ἀμμών, not the preposition ἀνά \"each\". Spelled as Ἀνά of Genesis 36:2, the same Greek form, so the same English: for the owner."
 - word: "3kgdms.12.24b#53"
   tag: "T-DPF"
@@ -286,9 +284,6 @@
 - word: "3kgdms.12.24m#38"
   tag: "N-ASN"
   why: "As word 37."
-- word: "3kgdms.12.24m#39"
-  subject: "he/she/it"
-  why: "τὸ παιδάριον κόψεται: the lad is the object (words 37-38); the verb's subject is unstated."
 - word: "3kgdms.12.24m#41"
   sense: master
   why: "Οὐαὶ κύριε: the lament over a dead man (cf. 13:30 Οὐαὶ ἀδελφέ), a human lord, not God; περὶ τοῦ κυρίου after it is God."
@@ -346,32 +341,26 @@
 - word: "3kgdms.7.2#7"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "δρυμῷ τοῦ Λιβάνου: Lebanon, the name; the lowercase form row λιβάνου (Leviticus, frankincense) matched it."
 - word: "3kgdms.7.6#3"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὸ αἰλὰμ τῶν στύλων: a foreign word left untranslated, lowercase with the article, a part of the building with its length and breadth; not the land Αἰλάμ."
 - word: "3kgdms.7.6#13"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "αἰλὰμ ἐπὶ πρόσωπον αὐτῶν: the porch, not Elam."
 - word: "3kgdms.7.7#3"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὸ αἰλὰμ τῶν θρόνων: the porch, not Elam."
 - word: "3kgdms.7.7#9"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "αἰλὰμ τοῦ κριτηρίου: the porch, not Elam."
 - word: "3kgdms.7.8#28"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "κατὰ τὸ αἰλὰμ τοῦτο: the porch, not Elam."
 - word: "3kgdms.7.13#5"
   tag: "N-NSM"
@@ -385,7 +374,6 @@
 - word: "3kgdms.7.15#4"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὸ αἰλὰμ τοῦ οἴκου: the porch, not Elam."
 - word: "3kgdms.7.16#17"
   sense: cap
@@ -396,7 +384,6 @@
 - word: "3kgdms.7.19#11"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "κατὰ τὸ αἰλάμ: the porch, not Elam."
 - word: "3kgdms.7.20#11"
   sense: cap
@@ -404,7 +391,6 @@
 - word: "3kgdms.7.21#6"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῦ αἰλὰμ τοῦ ναοῦ: the porch, not Elam."
 - word: "3kgdms.7.23#19"
   sense: same
@@ -431,7 +417,6 @@
 - word: "3kgdms.7.36#9"
   lemma: "φοῖνιξ"
   tag: "N-NPF"
-  sense: palm
   why: "χερουβεὶν καὶ λέοντες καὶ φοίνικες: carved palms, not the Phoenicians of the Deuteronomy form row (Φοίνικες, which the lowercase form matches)."
 - word: "3kgdms.7.38#13"
   lemma: "μέτρησις"
@@ -449,7 +434,6 @@
 - word: "3kgdms.7.49#14"
   lemma: "δαβείρ"
   tag: "N-OI"
-  sense: dabir
   why: "κατὰ πρόσωπον τοῦ δαβείρ: a foreign word left untranslated, lowercase with the article, a part of the house before which the lampstands stand; not the town Δαβείρ."
 - word: "3kgdms.8.1#14"
   english: "of himself"
@@ -460,7 +444,6 @@
 - word: "3kgdms.8.6#13"
   lemma: "δαβείρ"
   tag: "N-OI"
-  sense: dabir
   why: "εἰς τὸ δαβείρ: the inner room, not the town Debir."
 - word: "3kgdms.8.7#1"
   sense: because
@@ -474,7 +457,6 @@
 - word: "3kgdms.8.8#17"
   lemma: "δαβείρ"
   tag: "N-OI"
-  sense: dabir
   why: "τοῦ δαβείρ: the inner room, not the town Debir."
 - word: "3kgdms.8.9#2"
   subject: ""
@@ -820,7 +802,6 @@
 - word: "3kgdms.10.5#13"
   lemma: "λειτουργός"
   tag: "N-GPM"
-  sense: minister
   why: "τὴν στάσιν λειτουργῶν αὐτοῦ: the genitive plural noun \"of his ministers\", beside παίδων αὐτοῦ; not the participle."
 - word: "3kgdms.10.5#34"
   english: "herself"
@@ -899,14 +880,12 @@
   why: "τρεῖς μναῖ ... χρυσοῦ: the noun \"of gold\", not the adjective \"golden\"."
 - word: "3kgdms.10.17#23"
   lemma: "Λίβανος"
-  sense: name
   why: "οἶκον δρυμοῦ τοῦ Λιβάνου: the house of the forest of Lebanon, not frankincense."
 - word: "3kgdms.10.21#9"
   after: "[were]"
   why: "πάντα τὰ σκεύη ... χρυσᾶ: verbless clause; does not read without the verb."
 - word: "3kgdms.10.21#20"
   lemma: "Λίβανος"
-  sense: name
   why: "δρυμοῦ οἴκου τοῦ Λιβάνου: Lebanon, not frankincense."
 - word: "3kgdms.10.21#26"
   sense: because
@@ -1066,8 +1045,6 @@
 - word: "3kgdms.11.40#24"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as judg.3.30#22; not the place \"where\"."
 - word: "3kgdms.11.42#8"
   after: "[were]"
@@ -1564,9 +1541,6 @@
 - word: "3kgdms.1.6#16"
   after: "[was]"
   why: "καί γε αὐτὸς ὡραῖος: a verbless clause."
-- word: "3kgdms.1.6#23"
-  subject: "he/she/it"
-  why: "αὐτὸν ἔτεκεν ὀπίσω Ἀβεσσαλώμ: his mother bore him after Absalom; the rules made Absalom the subject (a wrong actor)."
 - word: "3kgdms.1.6#25"
   tag: "N-GSM"
   why: "ὀπίσω Ἀβεσσαλώμ: the name is ὀπίσω's genitive, not the subject of ἔτεκεν."
@@ -1977,7 +1951,6 @@
     - ["rejoicing.", 29]
 - word: "3kgdms.2.46c#8"
   lemma: "Λίβανος"
-  sense: name
   why: "τὰ δυναστεύματα τοῦ Λιβάνου: Lebanon (Swete's capital), not frankincense."
 - word: "3kgdms.2.46e#2"
   after: "[was]"
@@ -2072,7 +2045,6 @@
 - word: "3kgdms.13.25#27"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "τῇ πόλει οὗ ὁ προφήτης ... κατῴκει ἐν αὐτῇ: the adverb \"where\", not the relative."
 - word: "3kgdms.13.30#4"
   english: "of himself"
@@ -2303,7 +2275,6 @@
   tag: "A-DSN"
   why: "ἐν ἔτει τρίτῳ: the ordinal agrees with ἔτει (neuter); read masculine it took \"to\"."
 - word: "3kgdms.15.28#9"
-  sense: unrendered
   english: ""
   why: "βασιλέως τοῦ Ἀσά: the article before the name in apposition, \"of king Asa\"; \"of king of Asa\" is false."
 - word: "3kgdms.15.29#30"
@@ -2377,7 +2348,6 @@
 - word: "3kgdms.16.20#9"
   lemma: "σύναψις"
   tag: "N-APF"
-  sense: alliance
   why: "τὰς συνάψεις αὐτοῦ: the noun σύναψις (its article), not the future of συνάπτω."
 - word: "3kgdms.16.21#10"
   tag: "PREP"
@@ -2648,9 +2618,6 @@
 - word: "3kgdms.20.9#9"
   sense: master
   why: "τῷ κυρίῳ ὑμῶν: the messengers' king, a human lord."
-- word: "3kgdms.20.10#27"
-  english: "footmen"
-  why: "τοῖς πεζοῖς μου: plural, \"my footmen\"; the rule kept the singular beside λαῷ."
 - word: "3kgdms.20.13#14"
   sense: question
   why: "Εἰ ἑόρακας ...; εἰ opening a direct question, not \"If\"."
@@ -2995,7 +2962,6 @@
 - word: "3kgdms.4.33#12"
   lemma: "Λίβανος"
   tag: "N-DSM"
-  sense: name
   why: "ἐν τῷ Λιβάνῳ: Lebanon, the name; the lowercase form row λιβάνῳ (frankincense) matched it."
 - word: "3kgdms.5.4#11"
   subject: "[there]"
@@ -3009,7 +2975,6 @@
 - word: "3kgdms.5.6#10"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "ἐκ τοῦ Λιβάνου: Lebanon, the name; the lowercase form row λιβάνου (frankincense) matched it."
 - word: "3kgdms.5.6#29"
   sense: because
@@ -3029,12 +2994,10 @@
 - word: "3kgdms.5.9#8"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "ἐκ τοῦ Λιβάνου: Lebanon, not frankincense."
 - word: "3kgdms.5.9#19"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "ἕως τοῦ τόπου οὗ ἐάν: οὗ the adverb \"where\", not the relative."
 - word: "3kgdms.5.10#9"
   sense: all
@@ -3042,12 +3005,10 @@
 - word: "3kgdms.5.11#11"
   lemma: "μαχείρ"
   tag: "N-OI"
-  sense: machir
   why: "καὶ μαχεὶρ τῷ οἴκῳ αὐτοῦ: a foreign word left untranslated, lowercase in Swete, a provision Salomon gives Cheiram for his house beside the wheat; not the man Μαχείρ."
 - word: "3kgdms.5.11#18"
   lemma: "βαίθ"
   tag: "N-OI"
-  sense: baith
   why: "χιλιάδας βαὶθ ἐλαίου: a foreign measure left untranslated, lowercase, counted in thousands like κόρους of wheat before it; not the town Βαίθ."
 - word: "3kgdms.5.12#11"
   subject: "[there]"
@@ -3058,12 +3019,10 @@
 - word: "3kgdms.5.14#6"
   lemma: "Λίβανος"
   tag: "N-ASM"
-  sense: name
   why: "εἰς τὸν Λίβανον: Lebanon, not frankincense."
 - word: "3kgdms.5.14#17"
   lemma: "Λίβανος"
   tag: "N-DSM"
-  sense: name
   why: "ἐν τῷ Λιβάνῳ: Lebanon, not frankincense."
 - word: "3kgdms.5.15#2"
   subject: "[there]"
@@ -3078,7 +3037,6 @@
 - word: "3kgdms.6.3#3"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὸ αἰλὰμ κατὰ πρόσωπον τοῦ ναοῦ: a foreign word left untranslated, lowercase with the article, a part of the building before the temple, twenty cubits long; not the land Αἰλάμ."
 - word: "3kgdms.6.5#4"
   sense: same
@@ -3087,7 +3045,6 @@
 - word: "3kgdms.6.5#14"
   lemma: "δαβείρ"
   tag: "N-OI"
-  sense: dabir
   why: "τῷ ναῷ καὶ τῷ δαβείρ: a foreign word left untranslated, lowercase with the article, a part of the house named beside the ναός; not the town Δαβείρ."
 - word: "3kgdms.6.6#2"
   tag: "N-NSF"
@@ -3113,9 +3070,6 @@
 - word: "3kgdms.6.7#19"
   tag: "A-NSN"
   why: "σιδηροῦν: agrees with σκεῦος, nominative."
-- word: "3kgdms.6.7#21"
-  subject: ""
-  why: "σφῦρα καὶ πέλεκυς καὶ πᾶν σκεῦος ... οὐκ ἠκούσθη: the subject stands before the verb; \"he/she/it was not heard\" doubled it."
 - word: "3kgdms.6.8#20"
   sense: middle
   why: "εἰς τὸ μέσον: the middle storey, not \"the between\"."
@@ -3134,12 +3088,10 @@
 - word: "3kgdms.6.16#24"
   lemma: "δαβείρ"
   tag: "N-OI"
-  sense: dabir
   why: "ἐκ τοῦ δαβείρ: the inner room, not the town Debir."
 - word: "3kgdms.6.17-19#10"
   lemma: "δαβείρ"
   tag: "N-OI"
-  sense: dabir
   why: "τοῦ δαβείρ: the inner room, not the town Debir."
 - word: "3kgdms.6.21#3"
   english: "him/it"
@@ -3147,7 +3099,6 @@
 - word: "3kgdms.6.21#12"
   lemma: "δαβείρ"
   tag: "N-OI"
-  sense: dabir
   why: "τοῦ δαβείρ: the inner room, not the town Debir."
 - word: "3kgdms.6.21#15"
   english: "him/it"
@@ -3155,7 +3106,6 @@
 - word: "3kgdms.6.23#5"
   lemma: "δαβείρ"
   tag: "N-OI"
-  sense: dabir
   why: "ἐν τῷ δαβείρ: the inner room, not the town Debir."
 - word: "3kgdms.6.23#7"
   tag: "N-APN"
@@ -3180,12 +3130,10 @@
   why: "ἔγραψεν γραφίδι χερουβείν: the cherubim are what was carved, the object, not a genitive of the stylus."
 - word: "3kgdms.6.29#12"
   lemma: "φοῖνιξ"
-  sense: palm
   why: "καὶ φοίνικες: palm figures carved beside the cherubim, not Phoenicians (the capital form row Φοίνικες matched it)."
 - word: "3kgdms.6.31#5"
   lemma: "δαβείρ"
   tag: "N-OI"
-  sense: dabir
   why: "τοῦ δαβείρ: the inner room, not the town Debir."
 - word: "3kgdms.6.31#7"
   tag: "N-APF"
@@ -3198,12 +3146,10 @@
   why: "ἐκκεκολαμμένα χερουβείν: the carved cherubim, not a genitive (\"out of cherubim\")."
 - word: "3kgdms.6.35#4"
   lemma: "φοῖνιξ"
-  sense: palm
   why: "καὶ φοίνικες: palm figures, not Phoenicians."
 - word: "3kgdms.6.36#21"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῦ αἰλάμ: the porch, not the land Elam."
 - word: "3kgdms.6.37#12"
   english: "Neiso"

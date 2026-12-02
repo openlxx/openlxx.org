@@ -87,7 +87,6 @@
   why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.17.3#24"
   lemma: "Λίβανος"
-  sense: name
   why: "εἰσελθεῖν εἰς τὸν Λίβανον: the eagle goes to Lebanon and takes the cedar's top (Swete's capital); not frankincense."
 - word: "ezek.17.9#9"
   sense: not
@@ -465,7 +464,6 @@
 - word: "ezek.37.21#18"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "ἐκ μέσου τῶν ἐθνῶν οὗ εἰσήλθοσαν ἐκεῖ: the adverb \"where\" (as 36:20-22), not the relative."
 - word: "ezek.37.21#26"
   after: "[ones]"
@@ -762,243 +760,195 @@
 - word: "ezek.40.7#3"
   lemma: "θεέ"
   tag: "N-OI"
-  sense: thee
   why: "τὸ θεέ: a foreign word left untranslated (as 3 Kingdoms 14:28), neuter with τό, a room of the gate measured with the reed, with a second one after it (τὸ θεὲ τὸ δεύτερον); not the vocative of θεός. An override, not a form row: a θεὲ row would turn the vocative \"God\" into \"thee\" elsewhere."
 - word: "ezek.40.7#26"
   lemma: "θεέ"
   tag: "N-OI"
-  sense: thee
   why: "τὸ θεὲ τὸ δεύτερον: the gate chamber, not \"God\" (as 40:7#3)."
 - word: "ezek.40.8#3"
   lemma: "θεέ"
   tag: "N-OI"
-  sense: thee
   why: "τὸ θεὲ τὸ τρίτον: the gate chamber, not \"God\" (as 40:7#3)."
 - word: "ezek.40.10#3"
   lemma: "θεέ"
   tag: "N-OI"
-  sense: thee
   why: "τὰ θεὲ τῆς πύλης: the gate chambers, not \"God\" (as 40:7#3)."
 - word: "ezek.40.10#6"
   lemma: "θεέ"
   tag: "N-OI"
-  sense: thee
   english: "thee"
   why: "θεὲ κατέναντι: the gate chamber, not \"God\" (as 40:7#3); a new phrase, not the genitive of πύλης (\"of thee\")."
 - word: "ezek.40.12#13"
   lemma: "θεέ"
   tag: "N-OI"
-  sense: thee
   why: "τὸ θεὲ πηχῶν ἕξ: the gate chamber, not \"God\" (as 40:7#3)."
 - word: "ezek.40.13#9"
   lemma: "θεέ"
   tag: "N-OI"
-  sense: thee
   why: "τοῦ τοίχου τοῦ θεέ: the gate chamber, not \"God\" (as 40:7#3)."
 - word: "ezek.40.13#14"
   lemma: "θεέ"
   tag: "N-OI"
-  sense: thee
   why: "τὸν τοῖχον τοῦ θεέ: the gate chamber, not \"God\" (as 40:7#3)."
 - word: "ezek.40.21#3"
   lemma: "θεέ"
   tag: "N-OI"
-  sense: thee
   why: "τὸ θεὲ τρεῖς ἔνθεν: the gate chambers, not \"God\" (as 40:7#3)."
 - word: "ezek.40.24#17"
   lemma: "θεέ"
   tag: "N-OI"
-  sense: thee
   why: "τὰ θεέ: the gate chambers, not \"God\" (as 40:7#3)."
 - word: "ezek.40.29#3"
   lemma: "θεέ"
   tag: "N-OI"
-  sense: thee
   why: "τὰ θεέ: the gate chambers, not \"God\" (as 40:7#3)."
 - word: "ezek.40.33#3"
   lemma: "θεέ"
   tag: "N-OI"
-  sense: thee
   why: "τὰ θεέ: the gate chambers, not \"God\" (as 40:7#3)."
 - word: "ezek.40.36#3"
   lemma: "θεέ"
   tag: "N-OI"
-  sense: thee
   why: "τὰ θεέ: the gate chambers, not \"God\" (as 40:7#3)."
 - word: "ezek.40.6#16"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὸ αἰλὰμ τῆς πύλης: a foreign word left untranslated, lowercase with the article, a part of the gate measured with the reed (as 3 Kingdoms 6:3); not the land Αἰλάμ."
 - word: "ezek.40.7#17"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὸ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.40.7#40"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὸ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.40.9#3"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὸ αἰλὰμ τοῦ πυλῶνος: the porch, not Elam (as 40:6)."
 - word: "ezek.40.9#8"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῦ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.40.9#20"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὰ αἰλάμ: the porches, not Elam (as 40:6)."
 - word: "ezek.40.10#21"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῖς αἰλάμ: the porches, not Elam (as 40:6)."
 - word: "ezek.40.14#5"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῦ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.40.15#10"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "αἰλὰμ τῆς πύλης: the porch, not Elam (as 40:6)."
 - word: "ezek.40.16#10"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὰ αἰλάμ: the porches, not Elam (as 40:6)."
 - word: "ezek.40.16#20"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῖς αἰλάμ: the porches, not \"the Elams\" (as 40:6)."
 - word: "ezek.40.16#27"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "ἐπὶ τὸ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.40.22#28"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὰ αἰλάμ: the porches, not Elam (as 40:6)."
 - word: "ezek.40.25#13"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῦ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.40.31#2"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῦ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.40.40#22"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῦ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.40.48#6"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὸ αἰλὰμ τοῦ οἴκου: the porch, not Elam (as 3 Kingdoms 7:15)."
 - word: "ezek.40.48#14"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῦ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.40.48#37"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῦ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.40.49#5"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῦ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.40.49#25"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "ἐπὶ τὸ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.41.1#10"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὸ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.41.1#22"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῦ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.41.15#33"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὸ αἰλὰμ τὸ ἐξώτερον: the porch, not Elam (as 40:6)."
 - word: "ezek.41.25#25"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῦ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.41.26#13"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῦ αἰλάμ: the porch, not Elam (as 40:6)."
 - word: "ezek.40.16#28"
   lemma: "φοῖνιξ"
   tag: "N-NPM"
-  sense: palm
   why: "ἐπὶ τὸ αἰλὰμ φοίνικες: carved palms, not the Phoenicians of the Deuteronomy form row (as 3 Kingdoms 6:29)."
 - word: "ezek.40.22#10"
   lemma: "φοῖνιξ"
   tag: "N-NPM"
-  sense: palm
   why: "οἱ φοίνικες αὐτῆς: the gate's palms, not Phoenicians (as 40:16)."
 - word: "ezek.40.26#9"
   lemma: "φοῖνιξ"
   tag: "N-NPM"
-  sense: palm
   why: "φοίνικες αὐτῇ: palms, not Phoenicians (as 40:16)."
 - word: "ezek.40.31#9"
   lemma: "φοῖνιξ"
   tag: "N-NPM"
-  sense: palm
   why: "φοίνικες τῷ αἰλεύ: palms, not Phoenicians (as 40:16)."
 - word: "ezek.40.34#9"
   lemma: "φοῖνιξ"
   tag: "N-NPM"
-  sense: palm
   why: "φοίνικες ἐπὶ τοῦ αἰλεύ: palms, not Phoenicians (as 40:16)."
 - word: "ezek.40.37#10"
   lemma: "φοῖνιξ"
   tag: "N-NPM"
-  sense: palm
   why: "φοίνικες τῷ αἰλεύ: palms, not Phoenicians (as 40:16)."
 - word: "ezek.41.18#4"
   lemma: "φοῖνιξ"
   tag: "N-NPM"
-  sense: palm
   why: "φοίνικες ἀνὰ μέσον χερούβ: palms between the cherubim, not Phoenicians (as 40:16)."
 - word: "ezek.41.20#11"
   lemma: "φοῖνιξ"
   tag: "N-NPM"
-  sense: palm
   why: "τὰ χερουβεὶν καὶ οἱ φοίνικες: carved palms, not Phoenicians (as 40:16)."
 - word: "ezek.41.25#13"
   lemma: "φοῖνιξ"
   tag: "N-NPM"
-  sense: palm
   why: "φοίνικες κατὰ τὴν γλυφήν: carved palms, not Phoenicians (as 40:16)."
 - word: "ezek.40.2#18"
   sense: as-it-were
@@ -1516,7 +1466,6 @@
 - word: "ezek.11.17#19"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "ἐκ τῶν χωρῶν οὗ διέσπειρα αὐτοὺς ἐν αὐταῖς: οὗ the adverb \"where\" (feminine χωρῶν), as 11:16."
 - word: "ezek.11.18#5"
   sense: remove
@@ -1633,7 +1582,6 @@
 - word: "ezek.27.5#11"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "ἐκ τοῦ Λιβάνου: cypress out of Lebanon, not λίβανος \"frankincense\"."
 - word: "ezek.27.6#9"
   after: "[things]"
@@ -1720,7 +1668,6 @@
 - word: "ezek.28.25#12"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ διεσκορπίσθησαν ἐκεῖ: the adverb \"where\", ἐκεῖ resuming it, not the relative."
 - word: "ezek.28.26#9"
   tag: "N-APF"
@@ -1746,7 +1693,6 @@
 - word: "ezek.29.13#12"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ διεσκορπίσθησαν ἐκεῖ: the adverb \"where\", as 28:25."
 - word: "ezek.29.14#15"
   sense: land
@@ -1881,8 +1827,6 @@
 - word: "ezek.24.13#12"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as 2chr.26.15#34; not the adverb \"where\"."
 - word: "ezek.24.18#19"
   subject: "it"
@@ -2113,7 +2057,6 @@
 - word: "ezek.31.3#6"
   lemma: "Λίβανος"
   tag: "N-DSM"
-  sense: name
   why: "ἐν τῷ Λιβάνῳ: Lebanon, the name, not λίβανος \"frankincense\"."
 - word: "ezek.31.3#16"
   sense: midst
@@ -2230,7 +2173,6 @@
 - word: "ezek.31.16#34"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "τοῦ Λιβάνου: Lebanon, the name, not λίβανος \"frankincense\"."
 - word: "ezek.31.16#35"
   tag: "A-NPN"
@@ -2530,7 +2472,6 @@
 - word: "ezek.8.16#21"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "ἀνὰ μέσον τῶν αἰλάμ: the temple porch, lowercase, not the land Elam."
 - word: "ezek.8.17#8"
   sense: question
@@ -2719,7 +2660,6 @@
 - word: "ezek.23.21#15"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ οἱ μαστοὶ νεότητός σου: the adverb \"where\", in the lodging place."
 - word: "ezek.23.22#16"
   tag: "R-GPM"
@@ -2989,7 +2929,6 @@
 - word: "ezek.20.34#13"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "ἐκ τῶν χωρῶν οὗ διεσκορπίσθητε ἐν αὐταῖς: the adverb \"where\" (οὗ cannot agree with χωρῶν)."
 - word: "ezek.20.35#11"
   sense: with
@@ -3140,7 +3079,6 @@
   why: "οὐκ ἀποστρέψει οὐκέτι: the doubled negation, as 20:39#30."
 - word: "ezek.21.7#8"
   tag: "I-GSN"
-  english: "what"
   why: "Ἕνεκα τίνος: on account of what (the news), not \"who\"."
 - word: "ezek.21.19#19"
   tag: "A-NPF"
@@ -3174,8 +3112,6 @@
 - word: "ezek.21.27#11"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", not the adverb \"where\" (as ps.111.8#8)."
 - word: "ezek.21.27#13"
   english: "to whom"
@@ -3369,8 +3305,6 @@
 - word: "ezek.4.8#20"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as 2chr.26.15#34; not the adverb \"where\"."
 - word: "ezek.4.14#29"
   subject: ""
@@ -3626,7 +3560,6 @@
 - word: "ezek.34.12#30"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ διεσπάρησαν ἐκεῖ: the adverb \"where ... there\", not the relative \"which\"."
 - word: "ezek.34.14#9"
   tag: "T-DSN"
@@ -3693,9 +3626,6 @@
 - word: "ezek.35.12#17"
   after: "[are]"
   why: "Τὰ ὄρη Ἰσραὴλ ἔρημα: a verbless clause."
-- word: "ezek.33.22#17"
-  subject: "he/she/it"
-  why: "ἕως ἦλθεν πρὸς μὲ τὸ πρωί: the one who came is the escapee (33:21), τὸ πρωί the time; the rules made the morning come (a wrong actor)."
 - word: "ezek.34.14#11"
   english: "of Israel"
   why: "ἐν τῷ ὄρει τῷ ὑψηλῷ Ἰσραήλ: the name is the mountain's genitive, \"the high mountain of Israel\", as 34:13-14 ἐπὶ τὰ ὄρη Ἰσραήλ; after the moved adjective the rules lost the \"of\"."
@@ -3896,7 +3826,6 @@
 - word: "ezek.44.3#16"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τὴν ὁδὸν αἰλὰμ τῆς πύλης: the porch, not Elam (as 40:6)."
 - word: "ezek.44.5#38"
   english: "lawful [things]"
@@ -3966,7 +3895,6 @@
 - word: "ezek.44.13#31"
   lemma: "πλάνησις"
   tag: "N-DSF"
-  sense: deception
   why: "ἐν τῇ πλανήσει ᾗ ἐπλανήθησαν: the noun with its article and relative, not the verb \"will lead astray\"."
 - word: "ezek.44.15#14"
   after: "[things]"
@@ -4130,7 +4058,6 @@
 - word: "ezek.46.8#11"
   lemma: "αἰλάμ"
   tag: "N-OI"
-  sense: ailam
   why: "τοῦ αἰλάμ τῆς πύλης: the porch, not Elam (as 40:6)."
 - word: "ezek.46.12#47"
   english: "his/its"
@@ -4172,7 +4099,6 @@
 - word: "ezek.46.24#10"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ ... ἐκεῖ: the adverb \"where\", as 46:20, not the relative \"which\"."
 - word: "ezek.47.1#18"
   sense: because
@@ -4240,7 +4166,6 @@
 - word: "ezek.48.11#18"
   lemma: "πλάνησις"
   tag: "N-DSF"
-  sense: deception
   why: "ἐν τῇ πλανήσει: the noun after the article, not the verb \"he/she/it will lead astray\"."
 - word: "ezek.48.13#5"
   tag: "V-PMP-APN"
@@ -4410,12 +4335,10 @@
 - word: "ezek.43.15#9"
   lemma: "ἀριήλ"
   tag: "N-OI"
-  sense: ariel
   why: "τοῦ ἀριήλ: the altar hearth, the same word as ἁριήλ earlier in the verse, not the name Areli."
 - word: "ezek.43.16#3"
   lemma: "ἀριήλ"
   tag: "N-OI"
-  sense: ariel
   why: "τὸ ἀριήλ: the altar hearth (as 43:15), not the name Areli."
 - word: "ezek.43.17#6"
   english: "four"

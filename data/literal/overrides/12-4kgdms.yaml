@@ -25,7 +25,6 @@
   tag: "A-DSN"
   why: "ἑβδόμῳ agrees with ἔτει: \"in seventh year\"."
 - word: "4kgdms.12.1#4"
-  sense: unrendered
   english: ""
   why: "τῷ before the name, unrendered; its helper \"on\" (from ἔτει) went before the name's \"to\" (#5)."
 - word: "4kgdms.12.1#5"
@@ -93,7 +92,6 @@
   why: "βασιλεὺς Ἀσσυρίων ὁ κύριος αὐτοῦ: the king of Assyria, Rabshakeh's human lord."
 - word: "4kgdms.19.4#38"
   lemma: "λεῖμμα"
-  sense: remnant
   why: "περὶ τοῦ λήμματος τοῦ εὑρισκομένου: Swete's λήμματος is λεῖμμα (η for ει), the remnant being found; not λῆμμα \"burden\": the prayer is for what is left, as 19:30-31 τὸ ὑπολειφθέν and κατάλειμμα."
 - word: "4kgdms.19.5#7"
   english: "Hezekias"
@@ -161,7 +159,6 @@
 - word: "4kgdms.19.23#23"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "τοῦ Λιβάνου: Lebanon, the name; the lowercase form (frankincense) matched it (as Josh 11:17)."
 - word: "4kgdms.19.23#30"
   english: "his/its"
@@ -407,15 +404,12 @@
   why: "καθὼς γέγραπται: a true impersonal, \"it has been written\"."
 - word: "4kgdms.14.9#16"
   lemma: "Λίβανος"
-  sense: name
   why: "ἐν τῷ Λιβάνῳ: Lebanon (capital in Swete), not λίβανος \"frankincense\"; the lowercase form row matched it."
 - word: "4kgdms.14.9#24"
   lemma: "Λίβανος"
-  sense: name
   why: "Lebanon, as #16."
 - word: "4kgdms.14.9#44"
   lemma: "Λίβανος"
-  sense: name
   why: "Lebanon, as #16."
 - word: "4kgdms.14.9#38"
   tag: "N-NPN"
@@ -465,7 +459,6 @@
   tag: "A-DSN"
   why: "ἑβδόμῳ agrees with ἔτει."
 - word: "4kgdms.15.1#6"
-  sense: unrendered
   english: ""
   why: "τῷ before the name, unrendered; its helper \"on\" (from ἔτει) went before the name's \"to\" (#7)."
 - word: "4kgdms.15.1#7"
@@ -992,8 +985,6 @@
 - word: "4kgdms.2.17#5"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as josh.4.10#15; not the adverb \"where\"."
 - word: "4kgdms.2.19#17"
   sense: master
@@ -1230,7 +1221,6 @@
 - word: "4kgdms.4.29#6"
   lemma: "ζώννυμι"
   tag: "V-AMM-2S"
-  sense: gird
   why: "Ζῶσαι τὴν ὀσφύν σου: the aorist middle imperative \"gird\", not the participle of ζάω (the 2 Kingdoms form row)."
 - word: "4kgdms.4.30#23"
   english: "her/it"
@@ -1336,12 +1326,10 @@
 - word: "4kgdms.23.7#12"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ ... ἐκεῖ: where the women were weaving."
 - word: "4kgdms.23.7#17"
   lemma: "χεττιείν"
   tag: "N-OI"
-  sense: chettiin
   why: "χεττιεὶν, lowercase and indeclinable in Swete: a foreign word left untranslated, what the women wove for the grove; not the people Χεττιείν."
 - verse: "4kgdms.23.11"
   why: "Ναθὰν βασιλέως τοῦ εὐνούχου: Nathan is the eunuch (in apposition to Nathan) of [the] king (genitive); the rules gave \"Nathan king of the eunuch\", making the eunuch the one ruled (rule fault: an articular genitive in apposition to a name after an anarthrous genitive noun). A word override cannot drop the article's \"of\"."
@@ -1652,7 +1640,6 @@
 - word: "4kgdms.25.14#6"
   lemma: "ἰαμείν"
   tag: "N-OI"
-  sense: iamin
   why: "ἰαμεὶν, lowercase in Swete: a foreign word left untranslated, one of the bronze vessels listed between τοὺς λέβητας and τὰς φιάλας; not the name Ἰαμείν."
 - word: "4kgdms.25.16#17"
   before: "[there]"
@@ -1806,9 +1793,6 @@
 - word: "4kgdms.18.4#31"
   english: "to him/it"
   why: "θυμιῶντες αὐτῷ: the bronze serpent; the rules took Moses, the nearest person (incense to Moses). Open form."
-- word: "4kgdms.18.4#33"
-  subject: "he/she/it"
-  why: "ἐκάλεσεν: Hezekiah, not the sons of Israel; the name after αὐτόν is the name given."
 - word: "4kgdms.18.4#34"
   english: "him/it"
   why: "ἐκάλεσεν αὐτόν: the serpent, not Moses. Open form."
@@ -2309,7 +2293,6 @@
 - word: "4kgdms.10.10#13"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
   english: "which"
   why: "τοῦ ῥήματος ... οὗ ἐλάλησεν: the relative attracted to ῥήματος, \"which\"; not the adverb \"where\"."
 - word: "4kgdms.10.12#7"
@@ -2399,7 +2382,6 @@
 - word: "4kgdms.23.26#12"
   lemma: "ὅς"
   tag: "R-GSM"
-  sense: which
   why: "θυμοῦ τῆς ὀργῆς αὐτοῦ τοῦ μεγάλου, οὗ ἐθυμώθη: the relative of θυμός, \"which\", not the adverb \"where\" (as 2chr.35.19c#11)."
 - word: "4kgdms.24.2#41"
   english: "the"

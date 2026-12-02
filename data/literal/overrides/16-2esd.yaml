@@ -146,9 +146,6 @@
 - word: "2esd.21.1#25"
   english: ""
   why: "ἐν Ἰερουσαλήμ, πόλει τῇ ἁγίᾳ: the dative is in apposition to Jerusalem under ἐν, not \"to holy city\" (rule fault: an apposition after a name governed by a preposition takes its own case helper)."
-- word: "2esd.21.7#5"
-  sense: name
-  why: "Σηλὼ υἱὸς Ἀμεσουλά: a man, the first of the sons of Βενιαμείν in the list, with his father named; not the town Σηλώ (Joshua 18:1) of the 1 Kingdoms form row."
 - word: "2esd.21.14#11"
   english: "Badiel"
   why: "καὶ ἐπίσκοπος Βαδιήλ: the overseer is Zabdiel, a nominative in apposition, not \"overseer of Zabdiel\" (rule fault: an indeclinable name after a declined common noun is read as its genitive)."
@@ -177,7 +174,6 @@
 - word: "2esd.21.31#6"
   lemma: "Γάλα"
   tag: "N-PRI"
-  sense: name
   why: "ἀπὸ Γάλα, Μαχαμάς: a town the sons of Βενιαμείν lived in, capitalized, beside Μαχαμάς; not γάλα \"milk\" (the form match ignores the capital)."
 - word: "2esd.22.1#12"
   english: "son"
@@ -190,21 +186,14 @@
   sense: jeshua
   english: "of Iesous"
   why: "ἐν ἡμέραις Ἰησοῖ: Jeshua the high priest; the dative form stands for the genitive \"in days of\"."
-- word: "2esd.22.8#4"
-  sense: name
-  why: "The Levite Jeshua (Neh 12:8)."
 - word: "2esd.22.10#2"
   sense: jeshua
   why: "Jeshua the high priest, father of Joiakim (Neh 12:10)."
-- word: "2esd.22.24#9"
-  sense: name
-  why: "The Levite Jeshua (Neh 12:24)."
 - word: "2esd.22.24#19"
   sense: for
   why: "εἰς ὑμνεῖν: purpose, \"for to hymn\"; \"into to hymn\" does not read."
 - word: "2esd.22.26#5"
   sense: jeshua
-  english: "of Iesous"
   why: "Jeshua the high priest, son of Jozadak."
 - word: "2esd.22.27#13"
   sense: unrendered
@@ -407,12 +396,10 @@
 - word: "2esd.19.35#19"
   lemma: "πλατύς"
   tag: "A-DSF"
-  sense: broad
   why: "τῇ γῇ τῇ πλατείᾳ καὶ λιπαρᾷ: the adjective \"broad\" with λιπαρᾷ, not the noun πλατεῖα \"street\" (false: \"the earth to the street\")."
 - word: "2esd.20.4#1"
   lemma: "Τούς"
   tag: "N-PRI"
-  sense: name
   why: "Τούς heads the line of names (Nehemiah 10:4 Hattush): the name, not the article τούς."
 - word: "2esd.20.9#4"
   sense: jeshua
@@ -420,7 +407,6 @@
 - word: "2esd.20.14#4"
   lemma: "Φορός"
   tag: "N-PRI"
-  sense: name
   english: "Phoros"
   why: "First of a list of names, not a genitive of λαοῦ (\"the people of Parosh\" was false). Φόρος heads the rulers of the people (Nehemiah 10:14 Parosh): the name, not φόρος \"tribute\"; Swete accents it Φόρος here."
 - word: "2esd.20.25#3"
@@ -429,7 +415,6 @@
 - word: "2esd.20.26#2"
   lemma: "Ἄρα"
   tag: "N-PRI"
-  sense: name
   why: "Ἀρά in the list of sealers: the name, not ἀρά \"imprecation\"; the same lemma as the man Ἀρά of 1 Chronicles 7:38, \"Ara\"."
 - word: "2esd.20.26#3"
   sense: hanan
@@ -437,12 +422,6 @@
 - word: "2esd.20.28#12"
   english: "the [ones]"
   why: "οἱ ᾄδοντες: the article makes the participle a noun, \"the [ones] singing\", as 20:39; the rules absorbed it."
-- word: "2esd.20.28#14"
-  english: "the"
-  why: "οἱ Ναθινείμ: a class of temple servants, plural in English; \"the [ones] of Nethinim\" made them owners of others."
-- word: "2esd.20.28#15"
-  english: "Natheinim"
-  why: "As word 14: no genitive \"of\"."
 - word: "2esd.20.29#1"
   tag: "V-IAI-3P"
   why: "ἐνίσχυον: the people of 20:28 are its subject, third plural (checked)."
@@ -458,7 +437,6 @@
 - word: "2esd.20.31#32"
   lemma: "ἕβδομος"
   tag: "A-ASN"
-  sense: seventh
   why: "τὸ ἔτος τὸ ζʹ: a numeral letter after the article is the ordinal, \"the seventh year\" (Nehemiah 10:31)."
 - word: "2esd.20.34#38"
   subject: "it"
@@ -655,12 +633,6 @@
 - word: "2esd.13.24#6"
   english: "of Henadad"
   why: "υἱὸς Ἡναδάδ: the father, not the one held."
-- word: "2esd.13.26#2"
-  english: "the"
-  why: "οἱ Καθεινείμ: the Nethinim, a class plural in English, as 2esd.20.28#14; \"the [ones] of Nethinim\" made them owners of others."
-- word: "2esd.13.26#3"
-  english: "Katheineim"
-  why: "As word 2: no genitive \"of\"."
 - word: "2esd.13.29#13"
   subject: ""
   why: "ἐκράτησεν Σαμαιὰ υἱὸς Ἐχενιά: as 13:10#5, Greek order kept with #16."
@@ -878,12 +850,6 @@
 - word: "2esd.16.18#9"
   sense: son-in-law
   why: "γαμβρὸς ... τοῦ Σεχενιά: Tobiah was Shecaniah's son-in-law (his son married Meshullam's daughter); γαμβρός is any relative by marriage, and the father-in-law sense reversed the relation."
-- word: "2esd.7.7#21"
-  english: "the"
-  why: "οἱ Ναθινείμ: a class of temple servants, plural in English, as 2esd.20.28#14; \"the [ones] of Nethinim\" made them owners of others."
-- word: "2esd.7.7#22"
-  english: "Natheinim"
-  why: "As word 21: no genitive \"of\"."
 - word: "2esd.7.7#28"
   english: "to"
   why: "ἐν ἔτει ἑβδόμῳ τῷ Ἀσαρθαθὰ τῷ βασιλεῖ: the year reckoned to the king, \"to Artaxerxes\"; the year noun's helper \"on\" landed on the name (rule fault .66 (2))."
@@ -891,7 +857,6 @@
   english: "to the"
   why: "τοῦτο τὸ ἔτος ἕβδομον τῷ βασιλεῖ: \"seventh to the king\", as 7:7; \"on the king\" does not read."
 - word: "2esd.7.20#8"
-  sense: appear
   subject: ""
   why: "ὃ ἂν φανῇ σοι: whatever appears (seems right) to you; \"be shone\" does not read. The relative ὃ is its subject: no pronoun."
 - word: "2esd.8.16#7"
@@ -904,12 +869,6 @@
 - word: "2esd.8.17#22"
   english: "Athaneim"
   why: "As word 21."
-- word: "2esd.8.20#3"
-  english: "the"
-  why: "τῶν Ναθεινείμ: as 2esd.7.7#21."
-- word: "2esd.8.20#4"
-  english: "Natheinim"
-  why: "As word 3."
 - word: "2esd.8.20#5"
   english: "whom"
   why: "ὧν ἔδωκεν Δαυείδ: the Nethinim, persons, \"whom\"."
@@ -950,7 +909,6 @@
 - word: "2esd.1.4#9"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ αὐτὸς παροικεῖ ἐκεῖ: the adverb \"where\" (with ἐκεῖ), not a relative: it cannot agree with the plural τόπων (as gen.2.11#13)."
 - word: "2esd.1.6#4"
   before: "[ones]"
@@ -1001,7 +959,6 @@
 - word: "2esd.2.18#2"
   lemma: "Οὐρά"
   tag: "N-PRI"
-  sense: name
   why: "υἱοὶ Οὐρά: the family name (Ezra 2:18 Jorah), not οὐρά \"tail\" (the form match ignores the capital)."
 - word: "2esd.2.36#8"
   sense: jeshua
@@ -1013,7 +970,6 @@
 - word: "2esd.2.53#4"
   lemma: "Θέμα"
   tag: "N-PRI"
-  sense: name
   why: "υἱοὶ Θέμα: the family name (Ezra 2:53 Temah), not θέμα \"arrangement\" (the form match ignores the capital)."
 - word: "2esd.2.59#2"
   after: "[are]"
@@ -1040,7 +996,6 @@
 - word: "2esd.3.7#25"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "ἀπὸ τοῦ Λιβάνου: Lebanon, the name; the lowercase form row λιβάνου (frankincense) matched it (as 3kgdms.5.6#10)."
 - word: "2esd.3.8#5"
   tag: "T-DSN"
@@ -1144,12 +1099,6 @@
 - word: "2esd.17.54#6"
   lemma: "Ἁδασάν (II)"
   why: "υἱοὶ Ἁδασάν: the Nethinim family Harsha (2 Esdras 2:52 Ἁρησά), not the town Hadashah of Joshua 15:37."
-- word: "2esd.17.60#2"
-  english: "the"
-  why: "πάντες οἱ Ναθεινείμ: the Nethinim themselves; \"all the [ones] of Nethinim\" makes them a person's descendants."
-- word: "2esd.17.60#3"
-  english: "Natheinim"
-  why: "As 17:46: the gloss is already plural."
 - word: "2esd.17.63#11"
   sense: because
   why: "ὅτι ἔλαβεν ... γυναῖκας: the reason the family bears Barzillai's name."
@@ -1482,7 +1431,6 @@
 - word: "2esd.10.43#8"
   lemma: "Διά"
   tag: "N-PRI"
-  sense: name
   why: "Διά in the list of Nebo's sons (Ezra 10:43 Jaddai): the name, not the preposition διά \"through\"."
 - word: "2esd.10.17#7"
   sense: seat
@@ -1653,12 +1601,6 @@
 - word: "2esd.2.6#6"
   english: "Iobab"
   why: "τοῖς υἱοῖς Ἰησοῦε Ἰωβάβ: two family names side by side (Ezra 2:6 Jeshua and Joab); \"Jeshua of Jobab\" made Jobab Jeshua's father."
-- word: "2esd.2.58#2"
-  english: "the"
-  why: "πάντες οἱ Ναθεινίν: the Nethinim, a class plural in English; \"the [ones] of Nethinim\" made them owners of others (rule fault: plural article before an indeclinable plural name; as 2esd.20.28#14)."
-- word: "2esd.2.58#3"
-  english: "Natheinin"
-  why: "As #2: no genitive \"of\"."
 - verse: "2esd.2.69"
   why: "μναῖ ἓξ μυριάδες καὶ χίλιαι: the numeral goes with μυριάδες, \"minas six myriads and thousand\" (61,000); the rules moved ἕξ before μναῖ, \"six minas myriads\", a false sum (rule fault: an indeclinable numeral between two nouns attached to the one before)."
   literal:
@@ -2275,7 +2217,6 @@
 - word: "2esd.6.3#19"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "τόπου οὗ θυσιάζουσιν: the adverb \"where\"; \"place which they make sacrifice\" does not read."
 - word: "2esd.6.5#21"
   subject: ""

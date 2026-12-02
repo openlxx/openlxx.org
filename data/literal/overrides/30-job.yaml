@@ -10,9 +10,6 @@
 - word: "job.16.3#9"
   tag: "I-NSN"
   why: "τί is the subject of παρενοχλήσει: what will annoy you."
-- word: "job.16.3#10"
-  subject: ""
-  why: "τί is its subject; \"what will he/she/it annoy you\" made it the object."
 - word: "job.16.6#10"
   sense: also
   why: "ἐὰν δὲ καί: adverbial \"also\", not a second clause."
@@ -281,9 +278,6 @@
 - word: "job.24.3#1"
   tag: "N-ASN"
   why: "ὑποζύγιον is the object of ἀπήγαγον; as a nominative it was the one leading away."
-- word: "job.24.3#3"
-  subject: "they"
-  why: "ἀπήγαγον: the 3rd plural has no stated subject once ὑποζύγιον is the object."
 - word: "job.24.3#6"
   tag: "N-GSF"
   why: "βοῦν χήρας: the widow's ox, genitive singular, not \"widows\" as a second object."
@@ -346,7 +340,6 @@
   why: "γυμνὸς ὁ ᾅδης: verbless; \"Naked Hades\" is no sentence."
 - word: "job.26.7#8"
   tag: "A-GSN-N"
-  sense: nothing
   why: "ἐπὶ οὐδενός: neuter, \"upon nothing\", parallel to ἐπ’ οὐδέν."
 - word: "job.26.8#5"
   english: "his/its"
@@ -366,7 +359,6 @@
 - word: "job.27.3#10"
   lemma: "θεῖος"
   tag: "A-NSN"
-  sense: divine
   why: "πνεῦμα θεῖον: the adjective \"divine\", not θεῖον \"sulfur\"."
 - word: "job.27.8#2"
   english: "what"
@@ -767,7 +759,6 @@
 - word: "job.38.26#5"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ οὐκ ἀνήρ: the adverb \"where\"."
 - word: "job.38.26#7"
   after: "[is]"
@@ -775,7 +766,6 @@
 - word: "job.38.26#9"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "As 38.26#5."
 - word: "job.38.40#1"
   sense: be-afraid
@@ -928,7 +918,6 @@
 - word: "job.39.30#7"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ δ’ ἂν ὦσι τεθνεῶτες: where ever the dead are, the adverb."
 - word: "job.40.4#1"
   sense: why
@@ -949,7 +938,6 @@
 - word: "job.41.3#4"
   lemma: "δέησις"
   tag: "N-DSF"
-  sense: supplication
   why: "λαλήσει δέ σοι δεήσει, ἱκετηρίᾳ: the dative of δέησις beside ἱκετηρίᾳ, with supplication, not the verb δεῖ \"it will be needful\"."
 - word: "job.41.6#9"
   lemma: "Φοῖνιξ"
@@ -1048,7 +1036,6 @@
 - word: "job.42.11#51"
   lemma: "χρυσός"
   tag: "N-GSM"
-  sense: gold
   why: "τετράδραχμον χρυσοῦ: of gold, the noun."
 - verse: "job.42.12"
   why: "τὰ ἔσχατα Ἰὼβ ἢ τὰ ἔμπροσθεν: the last [things] of Job than the earlier, Ἰώβ the genitive and ἔμπροσθεν the adverb; the rules made Job the object (\"blessed the most last Job\") and split the numeral μύρια τετρακισχίλια around πρόβατα (\"ten thousand sheep four thousand\"; rule fault: a compound numeral after its noun). The numerals are kept after their nouns as in the rest of the verse."
@@ -1930,7 +1917,6 @@
 - word: "job.10.22#5"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ οὐκ ἔστιν φέγγος, the adverb \"where\" after γῆν, not the relative."
 - verse: "job.10.2"
   why: "Μή με ἀσεβεῖν δίδασκε: μή + present imperative is a prohibition, \"Do not teach me\"; with the object and infinitive between, the rules gave \"Not me to act ungodly teach\" (rule fault ursinia-vff.63, μή + words + imperative)."
@@ -2135,7 +2121,6 @@
 - word: "job.31.12#9"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ δ’ ἂν ἐπέλθῃ: the adverb, 'wherever it comes upon', not the relative."
 - word: "job.31.14#14"
   english: "what"
@@ -2685,9 +2670,6 @@
 - word: "job.15.34#5"
   tag: "N-NSN"
   why: "πῦρ δὲ καύσει: fire is the subject; as object it doubled the pronoun."
-- word: "job.15.34#7"
-  subject: ""
-  why: "πῦρ is the stated subject (#5)."
 - word: "job.15.35#6"
   subject: ""
   why: "ἀποβήσεται ... κενά: the empty [things] are the subject (#9)."

@@ -68,8 +68,6 @@
 - word: "song.2.7#19"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as judg.3.30#22; the rules give the adverb \"where\"."
 - word: "song.2.11#1"
   sense: because
@@ -93,8 +91,6 @@
 - word: "song.2.17#2"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as song.2.7#19."
 - word: "song.3.1#7"
   english: "whom"
@@ -131,8 +127,6 @@
 - word: "song.3.4#8"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as song.2.7#19."
 - word: "song.3.4#9"
   tag: "V-2AAI-1S"
@@ -146,8 +140,6 @@
 - word: "song.3.4#22"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as song.2.7#19."
 - word: "song.3.4#23"
   tag: "V-2AAI-1S"
@@ -164,7 +156,6 @@
 - word: "song.3.9#10"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "τοῦ Λιβάνου: Lebanon, the name; the lowercase row λιβάνου (frankincense) matched it."
 - word: "song.3.11#7"
   tag: "N-DSM"
@@ -211,23 +202,18 @@
 - word: "song.4.6#2"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as song.2.7#19."
 - word: "song.4.6#22"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "τοῦ Λιβάνου: Lebanon, the name, not frankincense."
 - word: "song.4.8#3"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "ἀπὸ Λιβάνου: Lebanon, the name, not frankincense."
 - word: "song.4.8#7"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "ἀπὸ Λιβάνου: Lebanon, the name, not frankincense."
 - word: "song.4.11#3"
   tag: "N-NPN"
@@ -235,7 +221,6 @@
 - word: "song.4.11#19"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "ὡς ὀσμὴ Λιβάνου: Lebanon, the name; the frankincense row's capital also opened speech."
 - word: "song.4.13#3"
   before: "[are]"
@@ -243,12 +228,10 @@
 - word: "song.4.14#11"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "τοῦ Λιβάνου: Lebanon, the name, not frankincense."
 - word: "song.4.15#11"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "ἀπὸ τοῦ Λιβάνου: Lebanon, the name, not frankincense."
 - word: "song.4.16#2"
   tag: "N-VSM"
@@ -384,7 +367,6 @@
 - word: "song.7.4#23"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "τοῦ Λιβάνου, capital: the range Lebanon (as 5:15), not the λίβανος \"frankincense\" of the lowercase form row."
 - word: "song.7.5#4"
   after: "[is]"

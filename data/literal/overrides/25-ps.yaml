@@ -646,7 +646,6 @@
   before: "[There]"
   why: "οὐκ ἔστιν ὅμοιός σοι: existential, \"[there] is not [one] like you\"; \"He is not like you\" says it of someone (as 2chr.6.14#8)."
 - word: "ps.85.8#10"
-  subject: ""
   before: "[there]"
   why: "καὶ οὐκ ἔστιν κατὰ τὰ ἔργα σου: existential, as 85:8#2."
 - word: "ps.85.13#5"
@@ -762,18 +761,15 @@
 - word: "ps.88.51#8"
   lemma: "ὅς"
   tag: "R-GSM"
-  sense: which
   why: "οὗ: the relative, attracted to ὀνειδισμοῦ, \"which you underwent\", not the adverb \"where\"."
 - word: "ps.88.52#1"
   lemma: "ὅς"
   tag: "R-GSM"
-  sense: which
   english: "which"
   why: "οὗ ὠνείδισαν: the relative of ὀνειδισμοῦ (88:51), \"which ... taunted\", not \"where\"; the genitive is attracted, no \"of\"."
 - word: "ps.88.52#7"
   lemma: "ὅς"
   tag: "R-GSM"
-  sense: which
   english: "which"
   why: "As 88:52#1 (the rules gave \"of whom\")."
 - word: "ps.88.51#3"
@@ -1041,7 +1037,6 @@
 - word: "ps.105.24#4"
   lemma: "ἐπιθυμητός"
   tag: "A-ASF"
-  sense: desirable
   why: "γῆν ἐπιθυμητήν: the adjective, desirable land, agreeing with γῆν; the Num 11:34 row is the noun desirer."
 - verse: "ps.105.32"
   why: "ὕδατος Ἀντιλογίας, the water of Contention (Meribah, Num 20:13); Swete's capital opened speech (\"water, Of contention\"), which an (english) override cannot remove. Rule fault: a capital common noun opens speech (ursinia-vff.63)."
@@ -1427,11 +1422,9 @@
   why: "ὅτι gives the reason."
 - word: "ps.28.5#10"
   lemma: "Λίβανος"
-  sense: name
   why: "τὰς κέδρους τοῦ Λιβάνου: the cedars of Lebanon (Swete's capital), not frankincense."
 - word: "ps.28.6#8"
   lemma: "Λίβανος"
-  sense: name
   why: "τὸν Λίβανον: Lebanon, as 28:5."
 - word: "ps.29.2#4"
   sense: because
@@ -1774,7 +1767,6 @@
 - word: "ps.36.1#8"
   lemma: "ζηλόω"
   tag: "V-PAM-2S"
-  sense: envy
   why: "μηδὲ ζήλου: present imperative of ζηλόω beside παραζήλου, not the genitive of ζῆλος."
 - word: "ps.36.2#5"
   subject: "they"
@@ -1839,7 +1831,6 @@
   why: "τοῦ κατακληρονομῆσαι τὴν γῆν: to take possession of the land, no receiver; not \"allot\"."
 - word: "ps.36.35#10"
   lemma: "Λίβανος"
-  sense: name
   why: "τὰς κέδρους τοῦ Λιβάνου: the cedars of Lebanon, not λίβανος frankincense (ursinia-vff.66 (4))."
 - word: "ps.36.35#1"
   tag: "V-2AAI-1S"
@@ -2209,9 +2200,6 @@
 - word: "ps.108.2#5"
   tag: "N-NSN"
   why: "As ps.108.2#2."
-- word: "ps.108.2#9"
-  subject: ""
-  why: "The subject στόμα ... καὶ στόμα stands before the verb: no pronoun (rule fault: the doubled pronoun with a stated neuter subject, ursinia-vff.69 (2))."
 - word: "ps.108.2#14"
   english: "with deceitful"
   why: "γλώσσῃ δολίᾳ is instrumental: they spoke with deceitful tongue, not to it."
@@ -2360,8 +2348,6 @@
 - word: "ps.111.8#8"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as ruth.1.13#5, not the adverb \"where\"."
 - word: "ps.111.9#16"
   english: "his/its"
@@ -2860,7 +2846,6 @@
   why: "ὁ θρόνος αὐτοῦ is the Lord's throne, not heaven's; open form."
 - word: "ps.10.4#22"
   english: "scrutinize"
-  subject: ""
   why: "τὰ βλέφαρα αὐτοῦ is the subject of ἐξετάζει (neuter plural, singular verb); the rules added \"he/she/it\" and made the eyelids the object (wrong actor)."
 - word: "ps.10.6#11"
   before: "[is]"
@@ -2931,7 +2916,6 @@
 - word: "ps.13.5#4"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "φόβῳ οὗ οὐκ ἦν φόβος: οὗ the adverb \"where\", not the relative (Romans 3:18 context; Psalm 52:6)."
 - word: "ps.13.5#10"
   after: "[is]"
@@ -3347,8 +3331,6 @@
 - word: "ps.71.7#11"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ \"until which\", not the adverb \"where\" (as ruth.1.13#5)."
 - word: "ps.71.11#10"
   subject: ""
@@ -3371,7 +3353,6 @@
 - word: "ps.71.16#13"
   lemma: "Λίβανος"
   tag: "N-ASM"
-  sense: name
   why: "τὸν Λίβανον: the range Lebanon (capital in Swete), not λίβανος \"frankincense\" (as judg.3.3#19)."
 - word: "ps.71.16#16"
   english: "his/its"
@@ -3408,7 +3389,6 @@
   why: "εἰ ἔλεγον Διηγήσομαι: the psalmist speaks of himself (72:13 εἶπα, 72:16), first singular \"I was saying\"."
 - word: "ps.72.16#2"
   tag: "V-2AAI-1S"
-  sense: think
   why: "καὶ ὑπέλαβον τοῦ γνῶναι: \"I thought to know\", the psalmist (as 72:15); not \"they caught up\"."
 - word: "ps.72.16#5"
   after: "[is]"
@@ -3580,7 +3560,6 @@
 - word: "ps.39.5#3"
   lemma: "ὅς"
   tag: "R-GSM"
-  sense: which
   why: "μακάριος ἀνὴρ οὗ ἐστιν τὸ ὄνομα Κυρίου ἐλπὶς αὐτοῦ: the relative \"of whom\" after ἀνήρ, not the adverb \"where\"."
 - word: "ps.39.6#16"
   subject: "[there]"
@@ -4254,8 +4233,6 @@
 - word: "ps.131.5#2"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ \"until which\", not the adverb \"where\" (as ps.71.7#11)."
 - word: "ps.131.13#1"
   sense: because
@@ -4514,7 +4491,6 @@
 - word: "ps.83.6#3"
   lemma: "ὅς"
   tag: "R-GSM"
-  sense: which
   why: "μακάριος ἀνὴρ οὗ ... ἡ ἀντίλημψις αὐτοῦ: the relative \"of whom\" (with the resumptive αὐτοῦ), not the adverb \"where\"."
 - word: "ps.83.7#10"
   sense: also
@@ -4766,7 +4742,6 @@
 - word: "ps.101.19#10"
   lemma: "αἰνέω"
   tag: "V-FAI-3S"
-  sense: laud
   why: "λαὸς ὁ κτιζόμενος αἰνέσει τὸν κύριον: the future \"will laud\" with its object, not the noun αἴνεσις (\"to laudation the Lord\")."
 - verse: "ps.101.20"
   why: "ἐξ ὕψους ἁγίου αὐτοῦ: the possessive after an anarthrous noun + adjective was left as \"height holy of it\" (rule fault, as ps.98.9); written as the rules write a possessive, the open form. ὅτι gives the reason."
@@ -4908,7 +4883,6 @@
   why: "τὰ πετεινὰ τοῦ οὐρανοῦ κατασκηνώσει: the neuter plural before the verb is its subject; with \"he/she/it\" the birds read as the object."
 - word: "ps.103.16#9"
   lemma: "Λίβανος"
-  sense: name
   why: "Swete's capital: the cedars of Lebanon, not frankincense."
 - word: "ps.103.20#9"
   tag: "A-NPN"
@@ -5040,7 +5014,6 @@
 - word: "ps.91.13#11"
   lemma: "Λίβανος"
   tag: "N-DSM"
-  sense: name
   why: "ἐν τῷ Λιβάνῳ: Lebanon, the name; the lowercase form row λιβάνῳ (frankincense) matched it."
 - word: "ps.91.16#4"
   after: "[is]"
@@ -5393,7 +5366,6 @@
 - word: "ps.52.6#4"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "φόβον οὗ οὐκ ἦν φόβος: the adverb \"where\", not the relative."
 - word: "ps.52.6#8"
   sense: because

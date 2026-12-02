@@ -22,9 +22,6 @@
 - word: "1chr.5.2#2"
   after: "[was]"
   why: "ὅτι Ἰούδας δυνατὸς ἰσχύι is verbless."
-- word: "1chr.5.5#4"
-  sense: name
-  why: "Ῥηχά here is one of Rhouben's sons, of Ἰωήλ's line (5:4-6, Ἠχά υἱὸς αὐτοῦ, Ῥηχὰ υἱὸς αὐτοῦ), not Ῥηχάβ (Judges 1:19)."
 - word: "1chr.5.6#7"
   after: "[was]"
   why: "οὗτος ἄρχων τῶν Ῥουβήν is verbless: \"this ruler of\" does not read."
@@ -40,9 +37,6 @@
 - word: "1chr.5.10#11"
   subject: "they"
   why: "ἔπεσον: those who fell are the sojourners (with κατοικοῦντες), not the subject of ἐποίησαν; without a pronoun the Reubenites fell."
-- word: "1chr.5.12#4"
-  sense: name
-  why: "Σαβὰτ ὁ δεύτερος: of the sons of Γάδ (5:11 υἱοὶ Γάδ), second after Ἰωήλ, not Σαβά son of Χούς (Genesis 10:7)."
 - word: "1chr.5.15#1"
   english: "son"
   why: "υἱοῦ Ἀβδεήλ continues the chain of 5:14 (υἱοῦ Ζαβουχάμ υἱοῦ Ἀβδεήλ): \"of son\" made the son Zabucham's (rule fault: a chain of υἱοῦ across a verse boundary takes \"of\")."
@@ -60,7 +54,6 @@
   why: "ὅτι παρὰ τοῦ θεοῦ ὁ πόλεμος is verbless: \"because from God [was] the war\"."
 - word: "1chr.5.23#19"
   lemma: "Λίβανος"
-  sense: name
   why: "ἐν τῷ Λιβάνῳ: the range Lebanon (Swete's capital), not λίβανος frankincense."
 - word: "1chr.5.26#18"
   subject: "he/she/it"
@@ -71,13 +64,10 @@
 - word: "1chr.6.31#14"
   lemma: "κατάπαυσις"
   tag: "N-DSF"
-  sense: rest
   why: "ἐν τῇ καταπαύσει τῆς κιβωτοῦ: the noun \"rest\" after its article, not the verb \"will rest\" (the Deuteronomy form row)."
 - word: "1chr.6.32#12"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as josh.4.10#15; not the adverb \"where\"."
 - word: "1chr.6.33#14"
   sense: heman
@@ -136,12 +126,6 @@
 - word: "1chr.7.4#19"
   sense: because
   why: "ὅτι ἐπλήθυναν γυναῖκας gives the reason of their number."
-- word: "1chr.7.7#4"
-  sense: name
-  why: "Ἀσεβών, Bela's son: Ezbon, not Eshban son of Dishon."
-- word: "1chr.7.7#11"
-  sense: name
-  why: "Οὐρεί, Bela's son: Iri, not Bezalel's father Uri."
 - word: "1chr.7.7#15"
   tag: "A-GPM"
   why: "οἴκων πατρικῶν: the adjective agrees with masculine οἴκων; read feminine it was left as a separate genitive, \"of houses of paternal\"."
@@ -160,7 +144,6 @@
 - word: "1chr.7.38#8"
   lemma: "Ἄρα"
   tag: "N-PRI"
-  sense: name
   why: "Ἀρά, a son of Ἰέθηρ in Ἀσήρ's line (7:30-40): the name, last in a list of sons, not ἀρά \"imprecation\" (which opened speech)."
 # 1 Chronicles 20-23
 - word: "1chr.20.1#4"
@@ -506,9 +489,6 @@
 - word: "1chr.23.32#10"
   sense: duty
   why: "τὰς φυλακὰς υἱῶν Ἀαρών: duties, as 1chr.23.32#4."
-- word: "1chr.7.24#7"
-  subject: "he/she/it"
-  why: "ᾠκοδόμησεν: the builder is not stated in the verse, so the open pronoun."
 - word: "1chr.7.24#8"
   tag: "N-ASF"
   why: "ᾠκοδόμησεν Βαιθωρὼν τὴν κάτω καὶ τὴν ἄνω: Beth-horon is what was built, accusative with its feminine articles; read as nominative the town was the builder (rule fault ursinia-vff.63 (2))."
@@ -536,9 +516,6 @@
 - word: "1chr.12.18#2"
   tag: "N-NSN"
   why: "πνεῦμα ἐνέδυσε τὸν Ἀμασαί: the spirit is the subject that clothed Amasai; read as accusative the verb got \"he/she/it\" and the spirit was left an object."
-- word: "1chr.12.18#10"
-  subject: "he/she/it"
-  why: "καὶ εἶπεν after the spirit clothed Amasai: the speaker is Amasai; with no pronoun the spirit spoke. Open form."
 - word: "1chr.12.18#27"
   sense: because
   why: "ὅτι ἐβοήθησέν σοι ὁ θεός σου gives the reason of the peace."
@@ -852,12 +829,6 @@
 - word: "1chr.24.25#2"
   sense: micah
   why: "As 1chr.24.24#2."
-- word: "1chr.24.26#7"
-  sense: name
-  why: "Ὀζειά: the Levite Jaaziah, not King Uzziah."
-- word: "1chr.24.27#4"
-  sense: name
-  why: "As 1chr.24.26#7."
 - word: "1chr.24.31#2"
   tag: "V-2AAI-3P"
   why: "ἔλαβον καὶ αὐτοί: third plural, the Levites, \"they also took\"."
@@ -870,10 +841,6 @@
 - word: "1chr.25.3#7"
   sense: zeri
   why: "Σουρεί: a son of Ἰδειθών, second in his list of six singers, not Σουρεί of Numbers 13:5, father of Σαφάτ of the tribe of Συμεών."
-- word: "1chr.25.4#1"
-  sense: unrendered
-  english: "to"
-  why: "τῷ Αἱμανεί: \"to Heman\"; the article before a name's second sense was rendered \"the\" (rule fault, as num.27.13)."
 - word: "1chr.25.4#4"
   sense: heman
   why: "Heman the singer, not Lotan's son Hemam."
@@ -887,9 +854,6 @@
   tag: "V-PMP-APN"
   sense: hold-to
   why: "ἐχόμενα τοῦ βασιλέως: the middle \"holding to\", next to the king (as 25:2 ἐχόμενοι), not \"being had\"; as judg.6.20#24."
-- word: "1chr.25.15#3"
-  sense: name
-  why: "Ἰωσειά: the holder of the eighth lot among the singers, sons of Ἀσάφ, Αἱμάν and Ἰδειθών (25:1-31), not the king Ἰωσειά of 3:14."
 - word: "1chr.26.5#4"
   sense: because
   why: "ὅτι εὐλόγησεν αὐτὸν ὁ θεός: the reason for Obed-edom's many sons."
@@ -1007,7 +971,6 @@
 - word: "1chr.8.3#5"
   lemma: "Βάλε"
   tag: "N-PRI"
-  sense: name
   why: "υἱοὶ τῷ Βάλε: a son of Βενιαμείν whose sons are listed, as τῷ Βάλε among Βενιαμείν's clans in Numbers 26:38 and Βάλα with his son Γηρά in Genesis 46:21; not the imperative βάλε \"cast\". Since #197 Swete's Βάλε is its own lemma, Βάλε, apart from Βάλα."
 - word: "1chr.8.12#10"
   sense: ono
@@ -1021,9 +984,6 @@
 - word: "1chr.8.38#7"
   after: "[are]"
   why: "ταῦτα τὰ ὀνόματα αὐτῶν: a verbless clause introducing the list, as 2kgdms.5.14#2."
-- word: "1chr.8.38#17"
-  sense: name
-  why: "Σαραιά, Azel's son: Sheariah (Σαριά at 9:44, the same man), not Seraiah."
 - word: "1chr.9.1#2"
   sense: all
   why: "πᾶς Ἰσραήλ: the whole people, \"all Israel\", as 1kgdms.11.15#32."
@@ -1046,12 +1006,6 @@
 - word: "1chr.9.20#9"
   sense: formerly
   why: "ἡγούμενος ἦν ἐπ’ αὐτῶν ἔμπροσθεν: the adverb of time, \"formerly\", with no genitive; not \"ahead of\"."
-- word: "1chr.9.42#21"
-  sense: name
-  why: "Μασσά, Zimri's son: Moza (Μαισά 8:36), not Ishmael's son Mibsam."
-- word: "1chr.9.43#2"
-  sense: name
-  why: "As 1chr.9.42#21."
 - word: "1chr.9.43#5"
   sense: binea
   why: "Βαανά, Moza's son: Binea (Βανά 8:37), not Baanah the Beerothite."
@@ -1106,25 +1060,11 @@
 - word: "1chr.11.22#17"
   lemma: "ἀριήλ"
   tag: "N-OI"
-  sense: ariel
   why: "τοὺς δύο ἀριὴλ Μωάβ: Swete's lowercase, indeclinable after τοὺς δύο, a foreign word left untranslated for two of Μωάβ whom Βαναιά struck; not the name Ἀριήλ, a clan head (Numbers 26:17)."
-- word: "1chr.11.32#1"
-  sense: name
-  why: "Οὐρεὶ ἐκ ναχαλεὶ Γάας: one of Dauid's mighty men (the list of 11:26-47), not Οὐρεί father of Βεσελεήλ (2:20)."
-- word: "1chr.11.41#1"
-  sense: name
-  why: "Οὐρεὶ ὁ Χεττεί: Uriah the Hittite (2kgdms.23.39), not Uri."
 - word: "1chr.11.41#3"
   lemma: "Χεττεί"
   tag: "N-NSM"
-  sense: name
   why: "ὁ Χεττεί: Swete's indeclinable spelling of the Hittite (Uriah the Hittite, 2 Kingdoms 23:39 ὁ Χετταῖος); the 2 Kingdoms 15:18 form row reads the same letters as the Cherethites. Since #197 Swete's Χεττεί is its own lemma, Χεττεί, apart from Χετταῖος."
-- word: "1chr.11.44#1"
-  sense: name
-  why: "Ὀζειὰ ὁ Ἀσταρωθεί: Uzzia the Ashterathite, not King Uzziah."
-- word: "1chr.11.46#7"
-  sense: name
-  why: "Ἰωσειὰ υἱὸς αὐτοῦ: one of Dauid's mighty men (the list of 11:26-47), not the king Ἰωσειά of 3:14."
 - word: "1chr.1.29#1"
   after: "[are]"
   why: "αὗται δὲ αἱ γενέσεις: a title with no verb, as Genesis 25:12-13."
@@ -1350,7 +1290,6 @@
 - word: "1chr.4.21#15"
   lemma: "ἐφράθ"
   tag: "N-OI"
-  sense: ephrath
   why: "Lowercase ἐφρὰθ ἁβάκ after γενέσεις οἰκιῶν: foreign words left untranslated, describing the houses; not the place Ἐφράθ (2:19), which Swete capitalizes."
 - word: "1chr.4.23#1"
   after: "[are]"
@@ -1367,9 +1306,6 @@
 - word: "1chr.4.33#11"
   after: "[is]"
   why: "αὕτη κατάσχεσις αὐτῶν: a nominal clause."
-- word: "1chr.4.34#6"
-  sense: name
-  why: "Ἰωσειὰ υἱὸς Ἀμασειά, one of the rulers of Συμεών named in 4:34-38, not the king Ἰωσειά of 3:14."
 - word: "1chr.4.35#4"
   after: "[is]"
   why: "οὗτος υἱὸς Ἰσαβιά: a nominal clause."
@@ -1463,7 +1399,6 @@
 - word: "1chr.28.12#10"
   lemma: "αὐλή"
   tag: "N-GPF"
-  sense: court
   why: "τῶν αὐλῶν οἴκου Κυρίου: the courts of the house of the Lord (plural of αὐλή, 28:6 τὴν αὐλήν μου), not the place Aulon."
 - word: "1chr.28.14#3"
   sense: balance
@@ -1811,10 +1746,6 @@
   sense: unrendered
   english: ""
   why: "τὴν Ὠνάν: the article before a town's name is unrendered; the sense ono (not named name) let it show as \"the Ono\"."
-- word: "1chr.9.42#20"
-  sense: unrendered
-  english: ""
-  why: "τὸν Μασσά: the article before a person's name is unrendered, as before the other names of the verse; the sense moza let it show."
 - word: "1chr.9.43#4"
   sense: unrendered
   english: ""

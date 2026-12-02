@@ -171,7 +171,6 @@
 - word: "isa.39.2#35"
   lemma: "γάζα"
   tag: "N-GSF"
-  sense: hoard
   why: "τῶν σκευῶν τῆς γάζης: the royal treasure (as Acts 8:27), not the city Gaza, whose name matched the lowercase form."
 - word: "isa.39.2#43"
   english: "his/its"
@@ -276,7 +275,6 @@
 - word: "isa.41.9#1"
   lemma: "ὅς"
   tag: "R-GSM"
-  sense: which
   english: "of whom"
   why: "οὗ ἀντελαβόμην: the relative, genitive object of ἀντιλαμβάνομαι (whom I laid hold of), not the adverb \"where\"."
 - word: "isa.41.9#24"
@@ -313,9 +311,6 @@
 - word: "isa.41.24#12"
   tag: "N-ASN"
   why: "βδέλυγμα ἐξελέξαντο ὑμᾶς: a neuter singular cannot be the subject of the plural verb; they chose you, an abomination."
-- word: "isa.41.24#13"
-  subject: "they"
-  why: "With #12: the verb's own subject."
 - word: "isa.41.26#11"
   tag: "ADV"
   sense: ahead
@@ -1383,7 +1378,6 @@
 - word: "isa.30.28#20"
   lemma: "πλάνησις"
   tag: "N-DSF"
-  sense: deception
   why: "ἐπὶ πλανήσει ματαίᾳ: the noun after ἐπί with its adjective, \"upon vain deception\", not the verb \"will lead astray\"."
 - word: "isa.30.28#27"
   subject: ""
@@ -1452,7 +1446,6 @@
 - word: "isa.32.20#7"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ βοῦς καὶ ὄνος πατεῖ: the adverb, where ox and donkey tread."
 - word: "isa.33.5#1"
   after: "[is]"
@@ -1496,8 +1489,6 @@
 - word: "isa.33.23#20"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as judg.3.30#22."
 - word: "isa.33.23#28"
   subject: ""
@@ -1866,7 +1857,6 @@
 - word: "isa.5.10#1"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ γὰρ ἐργῶνται: the adverb \"where\", not the relative \"of which\"."
 - word: "isa.5.10#5"
   tag: "N-NPN"
@@ -1877,7 +1867,6 @@
 - word: "isa.5.12#9"
   lemma: "αὐλός"
   tag: "N-GPM"
-  sense: pipe
   why: "αὐλῶν: genitive plural of αὐλός \"pipe\" in a list of instruments; the form row (Deut 1:1) is the place name Aulon."
 - word: "isa.5.24#39"
   after: "[one]"
@@ -2225,7 +2214,6 @@
   sense: also
   why: "καὶ γάρ: \"for also\"."
 - word: "isa.23.10#9"
-  subject: ""
   english: "come"
   why: "πλοῖα οὐκέτι ἔρχεται: the neuter plural πλοῖα is the subject; \"ships ... he/she/it comes\" gave another actor."
 - word: "isa.23.14#4"
@@ -2413,7 +2401,6 @@
 - word: "isa.35.2#12"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "ἡ δόξα τοῦ Λιβάνου beside Carmel: Lebanon, not frankincense (as 4 Kgdms 19:23)."
 - word: "isa.35.2#14"
   english: "her/it"
@@ -2533,7 +2520,6 @@
 - word: "isa.37.24#23"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "τὰ ἔσχατα τοῦ Λιβάνου: Lebanon, not frankincense (as 4 Kgdms 19:23)."
 - word: "isa.37.24#30"
   english: "his/its"
@@ -2949,7 +2935,6 @@
   english: "ancient [things]"
   why: "τὰ ἀρχαῖα: neuter, the old things; the plural gloss \"ancients\" names people."
 - word: "isa.43.19#7"
-  sense: rise
   subject: ""
   why: "ἃ νῦν ἀνατελεῖ: intransitive, the new things spring up; the relative is the subject (the Genesis form row says raise)."
 - word: "isa.43.20#24"
@@ -3597,10 +3582,6 @@
 - word: "isa.58.8#9"
   tag: "N-NPN"
   why: "τὰ ἰάματά σου is the subject of ἀνατελεῖ."
-- word: "isa.58.8#12"
-  sense: rise
-  subject: ""
-  why: "ἀνατελεῖ: the remedies spring up (intransitive); the form row's sense raise (Gen 3:18) misreads it, and the stated neuter subject needs no pronoun."
 - word: "isa.58.9#2"
   tag: "V-FMI-2S"
   why: "τότε βοήσῃ: the future middle, you will cry out (the next verb answers you), not a subjunctive."
@@ -3654,9 +3635,6 @@
 - word: "isa.59.3#15"
   tag: "N-NPN"
   why: "τὰ χείλη ὑμῶν is the subject of ἐλάλησεν."
-- word: "isa.59.3#17"
-  subject: ""
-  why: "As #15: the stated subject needs no pronoun (\"your lips he/she/it spoke\")."
 - word: "isa.59.4#5"
   subject: "[there]"
   why: "οὐδὲ ἔστιν κρίσις ἀληθινή: existential; \"not even is genuine judgment\" does not read."
@@ -3666,9 +3644,6 @@
 - word: "isa.59.8#8"
   subject: "[there]"
   why: "οὐκ ἔστιν κρίσις: existential; \"is not judgment\" does not read."
-- word: "isa.59.14#20"
-  sense: through
-  why: "δι’ εὐθείας: διά + genitive, through a straight [way]."
 - word: "isa.59.14#21"
   tag: "A-GSF"
   sense: straight
@@ -3945,7 +3920,6 @@
 - word: "isa.10.30#6"
   lemma: "Σά"
   tag: "N-PRI"
-  sense: name
   why: "ἐν Σά: a town on the march of 10:28-32, between Γαλείμ and Ἀναθώθ, not the possessive σά \"your\", which has no noun here."
 - verse: "isa.10.7"
   why: "τοῦ ἔθνη ἐξολοθρεῦσαι: an articular infinitive with its object between article and infinitive, \"to destroy utterly nations not few\"; the rules read τοῦ with ἔθνη (\"of the nations\", an article-disagrees error; rule fault)."
@@ -4778,12 +4752,10 @@
 - word: "isa.15.2#8"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   after: "[is]"
   why: "Δηβών, οὗ ὁ βωμὸς ὑμῶν: the adverb \"where\" in a verbless clause; \"of which your raised altar\" does not read."
 - word: "isa.15.9#19"
   lemma: "Ἀριήλ"
-  sense: name
   why: "Ἀριήλ beside Moab: Ariel (as Isa 29), not Ἀροηλείς \"Areli\", the son of Gad, whose form row matched the spelling."
 - word: "isa.16.3#2"
   tag: "V-PAM-2P"
@@ -4794,9 +4766,6 @@
 - word: "isa.16.8#2"
   tag: "N-NPN"
   why: "τὰ πεδία Ἑσεβὼν πενθήσει: the neuter plural is the subject of πενθήσει, not its object."
-- word: "isa.16.8#4"
-  subject: ""
-  why: "τὰ πεδία ... πενθήσει: the plains are the stated subject; \"he/she/it will mourn\" made them the object (rule fault .69 (2))."
 - word: "isa.16.12#5"
   sense: be-abashed
   why: "εἰς τὸ ἐντραπῆναί σε: \"into your being abashed\" (as 16:7 οὐκ ἐντραπήσῃ); \"respecting you\" made σε its object."
@@ -4836,9 +4805,6 @@
 - word: "isa.18.3#14"
   subject: ""
   why: "ἡ χώρα αὐτῶν ... ἀρθῇ: the country is the stated subject; \"he/she/it be lifted\" doubled it."
-- word: "isa.18.5#13"
-  subject: "he/she/it"
-  why: "ἀφελεῖ: the feminine ὀμφακίζουσα belongs to the clause before (the grape); \"she will remove\" gave the gender from another clause (rule fault .69 (17))."
 - word: "isa.18.5#17"
   tag: "A-APN"
   why: "τὰ βοτρύδια τὰ μικρά: agrees with βοτρύδια, accusative neuter plural."
@@ -4848,7 +4814,6 @@
 - word: "isa.18.7#41"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "εἰς τὸν τόπον οὗ τὸ ὄνομα Κυρίου: the adverb \"where\"; \"of which the name\" does not read."
 - word: "isa.14.3#6"
   lemma: "ἀναπαύω"
@@ -4872,7 +4837,6 @@
 - word: "isa.19.14#21"
   lemma: "ἐμέω"
   tag: "V-PAP-NSM"
-  sense: vomit
   why: "ὁ μεθύων καὶ ὁ ἐμῶν: the participle of ἐμέω \"vomit\", parallel to μεθύων; the form matched ἐμῶν \"my\"."
 - word: "isa.19.15#3"
   subject: "[there]"
@@ -5306,9 +5270,6 @@
 - word: "isa.60.2#2"
   tag: "N-NSN"
   why: "σκότος καλύψει γῆν: darkness is the subject, not the object."
-- word: "isa.60.2#3"
-  subject: ""
-  why: "σκότος is the stated subject; no \"he/she/it\" beside it."
 - word: "isa.60.2#12"
   sense: appear
   why: "φανήσεται Κύριος: the passive of φαίνω, \"will appear\", not \"will be shone\"."
@@ -5334,13 +5295,9 @@
 - word: "isa.60.12#14"
   tag: "N-NPN"
   why: "τὰ ἔθνη ἐρημίᾳ ἐρημωθήσεται: the nations are the subject of the passive."
-- word: "isa.60.12#16"
-  subject: ""
-  why: "τὰ ἔθνη is the stated subject; no \"he/she/it\"."
 - word: "isa.60.13#5"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "τοῦ Λιβάνου: Lebanon, the name (its cypress, pine and cedar follow); the lowercase form row λιβάνου (frankincense) matched it."
 - verse: "isa.60.14"
   why: "ταπεινωσάντων σε, παροξυνάντων σε: anarthrous substantival participles, \"sons of [ones] having humbled you\" (the rules read a gerund, \"sons of having humbled you\"); Σειὼν Ἁγίου Ἰσραήλ: Zion of the Holy [one] of Israel (Isaiah's title), the capital adjective substantival with the name its genitive; the rules gave \"Zion, Of holy Israel\" (capital read as speech, .69 (8))."
@@ -5443,7 +5400,6 @@
   why: "Τίς οὗτος ὁ παραγινόμενος: a verbless question that does not read without [is]."
 - word: "isa.63.1#10"
   lemma: "Βόσορ"
-  sense: name
   why: "ἐκ Βοσόρ beside Edom: the Edomite city Bozrah (Βοσόρρα, Genesis 36:33), not the torrent Besor of 1 Kingdoms 30. Since #197 Swete's Βοσόρ is its own lemma, Βόσορ, apart from Βοσόρρα."
 - word: "isa.63.3#7"
   before: "[there]"
@@ -5465,7 +5421,6 @@
   why: "ποῦ ὁ ἀναβιβάσας: a verbless question (the next has ἐστιν)."
 - word: "isa.63.12#11"
   sense: overmaster
-  subject: "he/she/it"
   why: "κατίσχυσεν ὕδωρ: the one who led Moses overpowered the water (ὕδωρ the object); the intransitive sense made the water the subject."
 - word: "isa.63.12#12"
   tag: "N-ASN"

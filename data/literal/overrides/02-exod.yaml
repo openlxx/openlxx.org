@@ -152,7 +152,6 @@
 - word: "exod.21.12#4"
   lemma: "τὶς"
   tag: "X-NSM"
-  sense: one
   why: "πατάξῃ τίς τινα: the indefinite \"one\", accented before the enclitic τινα, not the interrogative \"who\"."
 - word: "exod.21.12#7"
   subject: "he/she/it"
@@ -169,7 +168,6 @@
 - word: "exod.21.16#4"
   lemma: "τὶς"
   tag: "X-NSM"
-  sense: one
   why: "κλέψῃ τίς τινα: the indefinite \"one\" before the enclitic τινα, not the interrogative \"who\"."
 - word: "exod.21.20#15"
   subject: "he/she/it"
@@ -335,7 +333,6 @@
   subject: "he/she/it"
   why: "As 7:13: the heart is not the one who did not hearken."
 - word: "exod.8.16#21"
-  subject: ""
   before: "[there]"
   why: "καὶ ἔσονται σκνῖφες: existential, \"[there] will be gnats\"; the rule kept the anarthrous noun as a predicate."
 - word: "exod.8.18#1"
@@ -1105,7 +1102,6 @@
 - word: "exod.5.2#6"
   lemma: "ὅς"
   tag: "R-GSM"
-  sense: which
   english: "of whom"
   why: "Τίς ἐστιν οὗ εἰσακούσομαι τῆς φωνῆς αὐτοῦ: οὗ the relative, \"of whom\" (resumed by αὐτοῦ), not the adverb \"where\"."
 - word: "exod.5.4#25"
@@ -1137,7 +1133,6 @@
   english: "the"
   why: "συνέταξεν ... τοῖς ἐργοδιώκταις ... καὶ τοῖς γραμματεῦσιν: both datives are the object of συντάσσω (dative \"\"); the second took the default \"to\" (rule fault: the verb's helper reaches only its first dative)."
 - word: "exod.5.11#1"
-  sense: intensive
   english: "yourselves"
   why: "αὐτοὶ πορευόμενοι συλλέγετε: the intensive with a second person verb, \"you yourselves\"; not \"they\"."
 - word: "exod.5.11#7"
@@ -1515,7 +1510,6 @@
 - word: "exod.9.26#5"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ ἦσαν οἱ υἱοὶ Ἰσραήλ: the adverb \"where\", not the relative."
 - word: "exod.9.27#15"
   after: "[is]"
@@ -1920,7 +1914,6 @@
 - word: "exod.24.14#6"
   lemma: "αὐτοῦ"
   tag: "ADV"
-  sense: right-here
   why: "Ἡσυχάζετε αὐτοῦ: the adverb \"here\", as Genesis 22:5 Καθίσατε αὐτοῦ; not \"of him\"."
 - word: "exod.24.17#6"
   after: "[was]"
@@ -2256,7 +2249,6 @@
   english: "him/it"
   why: "αὐτῷ: the owner, not the beast; the open form."
 - word: "exod.23.8#8"
-  subject: ""
   english: "make blind"
   why: "τὰ γὰρ δῶρα ἐκτυφλοῖ: the neuter plural subject stands before the verb (the plural English verb); the rules added \"he/she/it\" as if there were none."
 - word: "exod.23.8#12"
@@ -2689,7 +2681,6 @@
   english: "of being rubbed out"
   why: "πληγὴ τοῦ ἐκτριβῆναι: the genitive infinitive after a noun, \"plague of being rubbed out\" (of destruction), as 19:12; \"plague to be rubbed out\" made the plague the thing destroyed."
 - word: "exod.12.13#25"
-  subject: ""
   before: "[there]"
   why: "καὶ οὐκ ἔσται ἐν ὑμῖν πληγή: existential; \"and will not be in you plague\" has no subject."
 - verse: "exod.12.4"
@@ -3938,7 +3929,6 @@
 - word: "exod.36.37#24"
   tag: "N-GSN"
   sense: cheroubeim
-  english: "cheroubeim"
   why: "τοῦ χερουβείμ: Swete prints the singular article with the plural loanword, taken as one collective design; tagged singular so the article agrees, English kept plural as the Greek form is."
 - word: "exod.37.8#17"
   tag: "A-ASM"
