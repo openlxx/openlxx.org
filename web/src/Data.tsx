@@ -109,8 +109,9 @@ export function DataPage({ data }: { data: DataInfo }) {
               <b>gsb.txt</b>
             </a>{" "}
             {`(${size(data.txt.bytes)})`}: the English alone as plain text, the literal layer, one
-            verse per line (<code>Genesis 1:1</code>, a tab, the verse). Verses not yet translated
-            are left out.
+            verse per line (<code>Genesis 1:1</code>, a tab, the verse, a tab, its number in English
+            Bibles where they have one, <code>Psalm 23:1</code> for our Psalms 22:1). Verses not yet
+            translated are left out.
           </li>
           <li>
             <a href={raw}>The raw data on GitHub</a>: the text files the database is built from,
