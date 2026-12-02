@@ -60,15 +60,26 @@ CREATE TABLE books (
   slug             TEXT NOT NULL         -- verse anchor prefix on the site: 'genesis' in #genesis-1-1
 );
 
--- One row per verse, in printed order. LXX verses use the common (English)
--- numbering; `swete_ref` keeps Swete's own number where the verse begins.
+-- One row per verse, in printed order. Every verse carries both numberings
+-- (owner, 2026-12-01, #67): `swete_ref` is Swete's own (Septuagint) number
+-- where the verse begins, `english_ref` the traditional English Bible one.
+-- `ref`, the stable id, is the common (English) numbering for most books;
+-- Psalms, 2 Esdras and Daniel 3:24-97 keep Swete's numbers in it, and
+-- Esther's Greek additions are our lettered verses after the verse they
+-- follow ('esth.1.1a' ... 'esth.1.1q' for addition A, Swete's 'A:1' ...).
 CREATE TABLE verses (
   id         INTEGER PRIMARY KEY,  -- printed order across the whole Bible
   ref        TEXT NOT NULL UNIQUE, -- 'gen.1.1'
   book       TEXT NOT NULL REFERENCES books(id),
-  chapter    INTEGER NOT NULL,     -- a number; Esther's Greek additions are the letters 'A'-'F' (stored as text, ref 'esth.A.1')
-  verse      TEXT NOT NULL,        -- '1', '48a', '4-5', '34,36b'
-  swete_ref  TEXT,                 -- LXX: Swete's own chapter:verse ('3:1' for common 2:25)
+  chapter    INTEGER NOT NULL,
+  verse      TEXT NOT NULL,        -- '1', '48a', '4-5', '34,36b', '17aa' (Esth 4:17aa)
+  swete_ref  TEXT,                 -- LXX: Swete's own chapter:verse ('3:1' for common 2:25; 'A:1' for esth.1.1a)
+  english_ref TEXT UNIQUE,         -- the traditional English chapter:verse as '<slug>.<chapter>.<verse>', the slug
+                                   -- naming the English book as books.slug does: 'psalm.23.1' for ps.22.1,
+                                   -- 'nehemiah.4.1' for 2esd.14.1, 'esther.11.2' (the Vulgate number Swete prints) for esth.1.1a,
+                                   -- 'daniel.3.24' for dan.3.91, else the ref's own numbers ('genesis.1.1').
+                                   -- NULL where English Bibles have no such verse (a psalm title that is its own
+                                   -- verse, Ps 151, Dan 3:24-90). From data/sources/swete/english.tsv.
   leaf_first INTEGER,              -- LXX: scan leaf and printed line where the verse starts ...
   line_first INTEGER,
   leaf_last  INTEGER,              -- ... and where it ends (see transcription_pages)
@@ -257,7 +268,7 @@ CREATE TABLE literal_overrides (
   ord     INTEGER PRIMARY KEY,  -- file order
   ref     TEXT NOT NULL,
   n       INTEGER,
-  kind    TEXT NOT NULL,        -- 'word' or 'verse'
+  kind    TEXT NOT NULL,        -- 'word', 'verse' (pinned), or 'pending' (ref through `through` not generated yet)
   lemma   TEXT,                 -- word: the lemma to use
   tag     TEXT,                 -- word: the grammar tag to use
   sense   TEXT,                 -- word: the concordance sense to use
@@ -265,6 +276,7 @@ CREATE TABLE literal_overrides (
   before  TEXT,                 -- word: supplied [words] before it
   after   TEXT,                 -- word: supplied [words] after it
   subject TEXT,                 -- word (a verb): the pronoun of its ending ('' for none)
+  through TEXT,                 -- pending: the last verse left out (ref is the first)
   why     TEXT NOT NULL,
   file    TEXT NOT NULL
 );
@@ -386,10 +398,11 @@ CREATE TABLE transcription_leaves (
 
 -- Where Swete's parenthesized numbers (Hebrew chapter division) are converted
 -- to the English one: Hebrew range `hebrew_from`..`hebrew_to` within one
--- chapter starts at English `english`.
+-- chapter starts at English `english`. A lettered section's range ('A:1'
+-- 'A:17' '1:1a') becomes our lettered verses after that verse (Esther).
 CREATE TABLE versification (
   book        TEXT NOT NULL,
-  hebrew_from TEXT NOT NULL,  -- 'c:v'
+  hebrew_from TEXT NOT NULL,  -- 'c:v', or a lettered section's 'A:1'
   hebrew_to   TEXT NOT NULL,
   english     TEXT NOT NULL
 );

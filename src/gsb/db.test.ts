@@ -342,6 +342,42 @@ describe("gsb-db on data/", () => {
     ]);
   });
 
+  // Both numberings (#67): Swete's own and the English, from english.tsv.
+  it("gives each verse its Swete and English numbers", async () => {
+    expect(
+      await q(
+        db,
+        `SELECT ref, swete_ref, english_ref FROM verses WHERE ref IN
+         ('ps.3.1', 'ps.3.2', 'ps.9.21', 'ps.9.22', 'ps.50.2', 'ps.50.3', 'ps.113.9', 'ps.151.1',
+          '2esd.10.1', '2esd.14.1', 'esth.1.1a', 'esth.1.1', 'esth.4.17aa', 'esth.5.1a',
+          'dan.3.24', 'dan.3.91', 'dan-th.3.97', 'jer.25.15', 'gen.1.1') ORDER BY id`
+      )
+    ).toEqual([
+      ["gen.1.1", "1:1", "genesis.1.1"],
+      ["2esd.10.1", "10:1", "ezra.10.1"],
+      ["2esd.14.1", "14:1", "nehemiah.4.1"],
+      ["esth.1.1a", "A:1", "esther.11.2"],
+      ["esth.1.1", "1:1", "esther.1.1"],
+      ["esth.4.17aa", "C:27", "esther.14.16"],
+      ["esth.5.1a", "D:1", "esther.15.4"],
+      ["ps.3.1", "3:1", ""],
+      ["ps.3.2", "3:2", "psalm.3.1"],
+      ["ps.9.21", "9:21", "psalm.9.20"],
+      ["ps.9.22", "9:22", "psalm.10.1"],
+      ["ps.50.2", "50:2", ""],
+      ["ps.50.3", "50:3", "psalm.51.1"],
+      ["ps.113.9", "113:9", "psalm.115.1"],
+      ["ps.151.1", "151:1", ""],
+      ["jer.25.15", "32:1", "jeremiah.25.15"],
+      ["dan.3.24", "3:24", ""],
+      ["dan.3.91", "3:91", "daniel.3.24"],
+      ["dan-th.3.97", "3:97", "dan-th.3.30"],
+    ]);
+    expect(
+      await q(db, "SELECT chapters FROM books WHERE id IN ('esth', 'dan') ORDER BY ord")
+    ).toEqual([["10"], ["12"]]);
+  });
+
   it("names the sense `empty`", async () => {
     // (a name like any other, not the empty string)
     expect(

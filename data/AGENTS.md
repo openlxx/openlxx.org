@@ -58,6 +58,20 @@ notes cite beads from the project's first home, jamesaorson/ursinia
    Exod 8:1-4 is `(7:26-29)`, English 8:1-4), so verse anchors match the
    usual English Bibles. Swete's own numbers and his parenthesized ones are kept in
    the page files as printed.
+   **Both numberings are tracked** (owner, 2026-12-01, #67): every verse
+   has Swete's own, Septuagint, number (`verses.swete_ref`) and the
+   traditional English one (`verses.english_ref`, from
+   `data/sources/swete/english.tsv`; NULL where English Bibles have no such
+   verse), and the site shows both where they differ. `ref` stays the stable
+   id: Psalms and 2 Esdras keep Swete's numbers in it (English: Hebrew psalm
+   numbers without titles; Ezra and Nehemiah). **Esther's additions are
+   interleaved**, not tacked on as sections: our own lettered verses after
+   the verse they follow (A = 1:1a-q, B = 3:13a-g, C = 4:17a-dd, D = 5:1a-p,
+   E = 8:12a-x, F = 10:3a-k; a traditional number may carry a letter), with
+   Swete's letter (`A:1`) as the LXX number and the Vulgate number he prints
+   (11:2) as the English; for D that is 15:4-19, not the KJV's 15:1-16
+   (owner, 2026-12-01). **Daniel 3 keeps Swete's numbers**: 3:24-90 (no
+   English), then 3:91-97 (English 3:24-30); same for Theodotion.
 8. **Proper names: from the Greek** (owner, 2026-12-01; replaces the earlier
    ruling for traditional English forms such as Joshua, Isaiah, Moses, Eve).
    A name is rendered from its Greek form in Swete, not from the form English

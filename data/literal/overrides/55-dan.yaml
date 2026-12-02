@@ -637,43 +637,43 @@
 - word: "dan.3.23#7"
   english: "the [ones]"
   why: "τοὺς συμποδίσαντας τοὺς περὶ τὸν Ἀζαρίαν: the second τούς is the object of the participle, \"the [ones] around Azariah\"."
-- word: "dan.3.24#19"
+- word: "dan.3.91#19"
   sense: marvel
   why: "ἐθαύμασε with no object: \"marveled\"."
-- word: "dan.3.24#28"
+- word: "dan.3.91#28"
   sense: not
   why: "Οὐχὶ ... ἐβάλομεν ...; a question expecting yes; \"No\" read as a denial (as 2kgdms.11.10#19)."
-- word: "dan.3.24#33"
+- word: "dan.3.91#33"
   sense: midst
   why: "εἰς μέσον τοῦ πυρός: \"into [the] midst\", not \"between\"."
-- word: "dan.3.24#38"
+- word: "dan.3.91#38"
   tag: "V-2AAI-3P"
   why: "καὶ εἶπον τῷ βασιλεῖ Ἀληθῶς, βασιλεῦ: the friends answer, third plural."
-- word: "dan.3.25#17"
+- word: "dan.3.92#17"
   sense: no
   why: "φθορὰ οὐδεμία: attributive, \"no destruction\", not \"no one\"."
-- word: "dan.3.25#25"
+- word: "dan.3.92#25"
   after: "[was]"
   why: "ἡ ὅρασις τοῦ τετάρτου ὁμοίωμα ἀγγέλου θεοῦ: verbless; \"the sight of the fourth resemblance\" does not read."
-- word: "dan.3.27#21"
+- word: "dan.3.94#21"
   tag: "T-NSN"
   why: "οὐχ ἥψατο τὸ πῦρ τοῦ σώματος αὐτῶν: the fire is the subject, the body the genitive object of ἅπτομαι."
-- word: "dan.3.27#22"
+- word: "dan.3.94#22"
   tag: "N-NSN"
   why: "As #21: nominative, the subject."
-- word: "dan.3.28#7"
+- word: "dan.3.95#7"
   after: "[is]"
   why: "Εὐλογητὸς Κύριος: a verbless blessing (as gen.24.27#1)."
-- word: "dan.3.28#45"
+- word: "dan.3.95#45"
   english: "god"
   why: "θεῷ ἑτέρῳ: another god, lower case per the θεός gloss."
-- word: "dan.3.29#14"
+- word: "dan.3.96#14"
   english: "who"
   why: "ὃς ἂν βλασφημήσῃ: whoever, a person (rule 16a)."
-- word: "dan.3.29#33"
+- word: "dan.3.96#33"
   before: "[there]"
   why: "οὐκ ἔστιν θεὸς ἕτερος: existential; \"since is not other god\" does not read."
-- word: "dan.3.29#34"
+- word: "dan.3.96#34"
   english: "god"
   why: "θεὸς ἕτερος: another god, lower case per the θεός gloss."
 - word: "dan.3.15#54"
@@ -763,7 +763,7 @@
     - ["he/she/it will take", [29, take-out, "ἐξαιρέω"]]
     - ["us", 30]
     - ["out.", {cont: 29}]
-- verse: "dan.3.24"
+- verse: "dan.3.91"
   why: "ἐν τῷ ἀκοῦσαι τὸν βασιλέα ὑμνούντων αὐτῶν: the accusative is the infinitive's subject and the genitive participle with αὐτῶν its object, \"in the king's hearing them hymning\"; the rules made the king the one heard (rule fault: ἀκούω takes a genitive object, so the accusative after its articular infinitive should be the subject). The rest as generated with the word overrides of this verse."
   literal:
     - ["And", 1]
@@ -802,7 +802,7 @@
     - ["to the king,", 39, 40]
     - ["Truly,", 41]
     - ["king.", 42]
-- verse: "dan.3.26"
+- verse: "dan.3.93"
   why: "ἐκάλεσεν αὐτοὺς ἐξ ὀνόματος Σεδράχ, ...: the king's call opens at the names, vocatives, \"called them out of name, Shadrach, ..., go forth\"; the rules read the names as genitives of ὀνόματος, \"out of name of Shadrach\" (rule fault: speech opening at a capital name after a verb of calling and a noun)."
   literal:
     - ["And", 1]
@@ -2103,3 +2103,8 @@
     - ["his", 30]
     - ["hands", [28, absorbed], 29]
     - ["will be accomplished.", [24, accomplish, "ἐπιτελέω"]]
+
+# The Prayer of Azariah and the Song of the Three (Swete's 3:24-90, #67): not analyzed yet.
+- pending: "dan.3.24"
+  through: "dan.3.90"
+  why: "Greek-only verses, a lettered section until #67 and never generated; their forms are not analyzed yet (npm run gsb:literal -- todo dan 3 lists them). Delete this entry once they are."

@@ -47,7 +47,7 @@ describe("review pages", () => {
     expect(gen.id).toBe("gen");
     expect(gen.chapters).toHaveLength(50);
     expect(gen.chapters[0]).toEqual({ label: "1", verses: 31 });
-    expect(books.find((b) => b.id === "esth")!.chapters.map((c) => c.label)).toContain("A");
+    expect(books.find((b) => b.id === "esth")!.chapters).toHaveLength(10);
   });
 
   it("renders every chapter of every book with all its verses", async () => {
@@ -73,7 +73,7 @@ describe("review pages", () => {
     }
   }, 300_000);
 
-  it("addresses lettered and ranged verses and lettered chapters", async () => {
+  it("addresses lettered and ranged verses", async () => {
     const gen = (await chapter("genesis", "31"))!;
     const html = page({
       chapter: gen,
@@ -93,27 +93,26 @@ describe("review pages", () => {
     expect(exod.items.some((i) => i.kind === "verse" && i.verse === "4-5")).toBe(true);
     expect(reviewHref("exodus", "37", "4-5")).toBe("/review/exodus/37/4-5/");
 
-    const esth = (await chapter("esther", "a"))!;
-    expect(esth.label).toBe("A");
+    const esth = (await chapter("esther", "4"))!;
     expect(
       page({
         chapter: esth,
-        verse: "1",
+        verse: "17aa",
         council: { members: 0, versions: {}, approvals: {}, accepted: {} },
       })
-    ).toContain("Esther, addition A, verse 1");
-    expect(reviewHref("esther", "A", "1")).toBe("/review/esther/a/1/");
+    ).toContain("Esther 4:17aa");
+    expect(reviewHref("esther", "4", "17aa")).toBe("/review/esther/4/17aa/");
     expect(reviewHref("genesis", "1", "34,36b")).toBe("/review/genesis/1/34%2C36b/");
   });
 
   it("shows a chapter printed inside another, linked to its review", async () => {
-    const esth = (await chapter("esther", "3"))!;
+    const jer = (await chapter("jeremiah", "25"))!;
     const html = page({
-      chapter: esth,
+      chapter: jer,
       council: { members: 0, versions: {}, approvals: {}, accepted: {} },
     });
     expect(html).toContain("Swete prints");
-    expect(html).toContain('href="/review/esther/b/"');
+    expect(html).toContain('href="/review/jeremiah/49/"');
   });
 
   it("links prev and next across books to their reviews, and back to the text", async () => {

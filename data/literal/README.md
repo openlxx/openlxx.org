@@ -29,9 +29,8 @@ The database loader (`src/gsb/db.ts`) loads the output and the data below.
 
 ## Output
 
-`data/literal/NN-<id>/CCC.yaml` (a lettered section, Esther's Greek
-additions `esth.A.1` ... `esth.F.11`, is `data/literal/17-esth/A.yaml`; give
-the letter as the chapter: `generate esth A 1 2`), generated, one per chapter, in the segment
+`data/literal/NN-<id>/CCC.yaml` (Esther's Greek additions are lettered
+verses of the chapter they stand in, `esth.1.1a` in `001.yaml`), generated, one per chapter, in the segment
 format of `data/translation/README.md`, valid against
 [`../schema/literal-chapter.schema.json`](../schema/literal-chapter.schema.json):
 
@@ -159,6 +158,9 @@ word's whole English), `before: "[x]"`, `after: "[x]"` (supplied segments),
 `subject: "..."` (the pronoun of a verb's ending; `""` for none), and a
 required `why`. A pinned `verse:` is copied as written for verses the
 rules cannot render; keep these rare, and write them by the same rules.
+`- {pending: "dan.3.24", through: "dan.3.90", why: "..."}` leaves those
+verses (first to last in the Greek table's order) out of the chapter file
+and its checks until their forms are analyzed; `todo` still lists them.
 
 `make gsb/literal/check` prints a suggested override as the entry to paste
 into the book's overrides file, with its `why` left to write:

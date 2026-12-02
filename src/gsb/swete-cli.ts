@@ -58,6 +58,7 @@ import {
   pageHeader,
   pageTokens,
   parsePage,
+  parseVersificationRow,
   type Range,
   reconcile,
   rowsRevision,
@@ -1187,20 +1188,13 @@ function nnOf(book: string): string {
 function versification(book: string): Range[] {
   return tsvRows(`${ROOT}/versification.tsv`).flatMap((row): Range[] => {
     if (row.length < 4) die(`${ROOT}/versification.tsv: a row needs 4 columns: ${row.join(" ")}`);
-    const [b, from, to, english] = row;
-    if (b !== book) return [];
-    const cv = (s: string) => s.split(":").map(stringToNumber);
-    const [f, t, e] = [cv(from), cv(to), cv(english)];
-    const ok = (x: (number | null)[]) => x.length === 2 && x[0] !== null && x[1] !== null;
-    if (ok(f) && ok(t) && ok(e)) {
-      const [c, fv] = f as number[];
-      const [c2, tv] = t as number[];
-      const [ec, ev] = e as number[];
-      if (c === c2 && fv <= tv) return [[c, fv, tv, ec, ev]];
-    }
-    return die(
-      `${ROOT}/versification.tsv: bad row ${b} ${from} ${to} ${english} (FROM and TO are c:v in one chapter, ENGLISH is c:v)`
-    );
+    if (row[0] !== book) return [];
+    const range = parseVersificationRow(row);
+    return range
+      ? [range]
+      : die(
+          `${ROOT}/versification.tsv: bad row ${row.join(" ")} (FROM and TO are c:v in one chapter or lettered section, ENGLISH is c:v, or c:va for our lettered verses)`
+        );
   });
 }
 

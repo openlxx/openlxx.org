@@ -15,7 +15,8 @@ are done. The procedure is `.claude/skills/gsb-transcribe/SKILL.md`.
 | `pages/<book>/v<vol>-<leaf>.decisions.tsv` | That leaf's decision log (same columns as `decisions.tsv`). |
 | `leaves.tsv` | Each book's volume, scan and leaf range (`step` 2 for Daniel's facing texts). |
 | `NN-<id>.tsv` | One row per verse (`chapter<TAB>verse<TAB>text`) in the **common** numbering (English chapter division), in Swete's printed order, generated. `verse` is a number, a half verse (`48a`), or several common verses Swete prints as one (`4-5`, `34,36b`). |
-| `versification.tsv` | Our own map (CC0) from the Hebrew chapter division Swete's parenthesized numbers follow to the English one, applied by `merge`: `book`, `from` and `to` (a Hebrew `c:v` range within one chapter), `english` (the English `c:v` of `from`). Only the known chapter-boundary differences of the books we have. |
+| `versification.tsv` | Our own map (CC0) from the Hebrew chapter division Swete's parenthesized numbers follow to the English one, applied by `merge`: `book`, `from` and `to` (a Hebrew `c:v` range within one chapter), `english` (the English `c:v` of `from`). Only the known chapter-boundary differences of the books we have. A lettered section's range with a lettered `english` (`esth A:1 A:17 1:1a`) becomes our lettered verses after that verse: 1:1a ... 1:1z, then 1:1aa, 1:1bb ... |
+| `english.tsv` | Our own map (CC0) from Swete's own numbers (`verses.swete_ref`) to the traditional English Bible chapter and verse, for the books whose refs are not the English numbering, read by `make gsb/db` into `verses.english_ref`: `book`, `from` and `to` (Swete's `c:v`, or a lettered section's `A:1`), `english` (`<slug>.<chapter>.<verse>` of `from`, the slug as `books.slug`, so `nehemiah.1.1`; chapter and verse shift alike through the range) or empty where English Bibles have no such verse. A verse outside every range has its own ref's numbers. Psalms: LXX 9 = Heb 9-10, 10-112 = 11-113, 113 = 114-115, 114-115 = 116, 116-145 = 117-146, 146-147 = 147, 151 none; a title Swete numbers as its own verse (`{T}` lines alone in his verse 1, or 1-2 in Ps 50, 51, 53, 59) has none, so his verse n is English n-1 (n-2) there. 2 Esdras 1-10 = Ezra, 11-23 = Nehemiah 1-13. Esther's additions and Daniel 3:24-97 as below. |
 | `decisions.tsv` | All decision logs, generated: every token where the readings disagreed or a mandatory check applied, the readings, what was chosen and why. |
 | `provenance.tsv` | Per book and Swete chapter: scan, leaves, printed pages, dates, method versions; generated. |
 
@@ -183,19 +184,22 @@ leaf numbers here; the images and OCR layers stay out of the repo
   letter and its own verses (`A 1` ... `A 17`, `B 1` ..., to `F 11`), with the
   Vulgate chapter and verse in parentheses beside them (`(XI) (2) A 1`,
   `(XIII) (8) C 1`). The page files mark a section `{CA}{1}` and Swete's
-  own verse numbers inside it; the tables have chapter `A`-`F` (`A 1` is
-  `A\t1`, the build's reference `esth.A.1`, the page anchor `#esther-a-1`),
-  standing in printed order between the numbered chapters: A before 1:1, B
-  after 3:13, C and D after 4:17, E after 8:12, F after 10:3. Where an
+  own verse numbers inside it (his `A:1` stays `verses.swete_ref`);
+  `versification.tsv` makes them our lettered verses after the verse they
+  follow (owner, 2026-12-01, #67), in printed order: A = 1:1a-1:1q (printed
+  before 1:1), B = 3:13a-g, C = 4:17a-z, 4:17aa-dd, D = 5:1a-p, E =
+  8:12a-x, F = 10:3a-k (`esth.1.1a`, page anchor `#esther-1-1a`). Where an
   addition ends inside a chapter Swete reprints that chapter's numeral
   (`III 14` after B 7): `{C3}{14}` resumes chapter 3. D takes the place of
   5:1-2, so chapter 5 opens at `{C5}{3!}`. The numbered chapters use
   Swete's own (= English) numbers; verses the Greek lacks stay absent. The
-  Vulgate numbers are not references: a `#` comment line above the printed
+  Vulgate numbers are not markers: a `#` comment line above the printed
   line records each margin entry with a Roman numeral and any parenthesized
   number that does not run on by one with Swete's own (the others go
-  verse for verse with his). `books.tsv` counts Esther's chapters as 16
-  (10 numbered + 6 lettered), so the book is complete when all are present.
+  verse for verse with his). They are the additions' English numbers,
+  10:4-16:24, in `english.tsv`, as Swete prints them (owner, 2026-12-01):
+  D is the Vulgate's `(XV) (4)`, 15:4-19, not the KJV Apocrypha's 15:1-16.
+  `books.tsv` counts Esther's 10 chapters.
 - **Psalms** (leaves v2 233-435). Each psalm is a chapter with Swete's own,
   Septuagint, number (`{C9}` ... `{C151}`); the Greek-numeral heading above
   a psalm (`Γʹ`, `ΡΙΓʹ`) and the Roman numeral in the margin are not text.
@@ -436,13 +440,11 @@ leaf numbers here; the images and OCR layers stay out of the repo
   the Three (3:52-90) is verse lines, `{S}` on every line (as Jonah's
   prayer). *The Prayer of Azariah and the Song* (Greek only): Swete numbers
   them with his own running 3:24-90, without parentheses, and prints his 91-97
-  with `(24)`-`(30)`. Since the table cannot hold a Greek 3:24 beside the
-  English 3:24, the Greek-only verses are a lettered section A, as Esther's
-  additions: `{P}{CA}{24!}` at his 24, his own 25-90 as printed (table chapter
-  `A`, verses 24-90: `dan.A.24`, anchor `#daniel-a-24`), and his 91, where
-  Swete prints no numeral, resumes chapter 3: `{C3}{91!}{=3:24}` (our `{C3}`,
-  with a comment), `{92}{=3:25}` ... `{97}{=3:30}`. So the table runs 3:1-23,
-  A 24-90, 3:24-30, chapter 4; `books.tsv` counts 13 chapters (12 + A).
+  with `(24)`-`(30)`. Chapter 3 keeps his numbers (owner, 2026-12-01, #67):
+  `{P}{24}` ... `{90}`, `{91}` ... `{97}`, with no `{=c:v}` (the
+  parenthesized `(24)`-`(30)` are recorded in a `#` comment), so the table
+  runs 3:1-97 (`dan.3.91`); `english.tsv` gives 3:91-97 the English 3:24-30
+  and 3:24-90 none. `books.tsv` counts 12 chapters.
   Theodotion's section A lacks 67-68 (not printed) and prints 59, 58, 60-66,
   71, 72, 69, 70, 73-76, 78, 77, 79-90 (`{n!}`, printed order kept).
   *Chapters 3-4*: Swete's own 3:98-100 are `(1)`-`(3) (IV)` and his 4:1-34
@@ -485,7 +487,7 @@ per line (`#` lines below the header are comments). Markers:
 | Mark | Meaning |
 |---|---|
 | `{C3}` | Swete's chapter 3 starts; after a lettered section, `{C3}` again where Swete reprints the numeral of the chapter it interrupted (Esth `III 14`) resumes chapter 3 at its next verse |
-| `{CA}` | Swete's lettered section A starts (Esther's Greek additions A-F, the letter printed in the margin beside verse 1); its verses are `{1}`, `{2}`, ... as printed, table chapter `A`. Sections run A, B, C ... and do not advance or reset the numbered chapters |
+| `{CA}` | Swete's lettered section A starts (Esther's Greek additions A-F, the letter printed in the margin beside verse 1); its verses are `{1}`, `{2}`, ... as printed, Swete's `A:1`; `versification.tsv` gives the table its lettered verses (`1:1a`). Sections run A, B, C ... and do not advance or reset the numbered chapters |
 | `{7}` | Swete's verse 7 starts (where his superscript stands); the common reference becomes chapter:7 |
 | `{=2:25}` | the common reference from here until Swete's next `{n}` (his parenthesized number, in the margin or the text); may go backwards, but each common verse is given once per book |
 | `{=31:48a}` | the same for a half verse (Swete's `(48 a)`, or our letters where he prints a number twice) |

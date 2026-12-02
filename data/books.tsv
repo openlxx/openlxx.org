@@ -14,8 +14,8 @@ nn	id	english	greek	testament	deuterocanonical	role	source	notes	chapters
 13	1chr	1 Chronicles	Παραλειπομένων Αʹ	OT	no	main	swete		29
 14	2chr	2 Chronicles	Παραλειπομένων Βʹ	OT	no	main	swete		36
 15	1esd	1 Esdras	Ἔσδρας Αʹ	OT	yes	main	swete
-16	2esd	2 Esdras (Ezra-Nehemiah)	Ἔσδρας Βʹ	OT	no	main	swete	Swete prints Ezra and Nehemiah as one book, 2 Esdras, chapters 1-23 (Nehemiah 1-13 = 2 Esdras 11-23); kept as he prints it.	23
-17	esth	Esther	Ἐσθήρ	OT	no	main	swete	The six Greek additions stay in place, as Swete prints them, as lettered sections A-F between the chapters; the chapter count is 10 numbered + 6 lettered.	16
+16	2esd	2 Esdras (Ezra-Nehemiah)	Ἔσδρας Βʹ	OT	no	main	swete	Swete prints Ezra and Nehemiah as one book, 2 Esdras, chapters 1-23 (Nehemiah 1-13 = 2 Esdras 11-23); kept as he prints it, with the English Ezra and Nehemiah numbers beside it.	23
+17	esth	Esther	Ἐσθήρ	OT	no	main	swete	The six Greek additions stay in place, as Swete prints them, as our lettered verses after the verse they follow: A = 1:1a-q (printed before 1:1), B = 3:13a-g, C = 4:17a-dd, D = 5:1a-p (D stands for 5:1-2), E = 8:12a-x, F = 10:3a-k; Swete's letters (A:1) and the Vulgate numbers he prints (11:2) are kept beside them.	10
 18	jdt	Judith	Ἰουδίθ	OT	yes	main	swete
 19	tob	Tobit	Τωβίτ	OT	yes	main	swete	The shorter text of Codices Vaticanus and Alexandrinus (BA).
 20	tob-s	Tobit (Sinaiticus)	Τωβίτ (ℵ)	OT	yes	comparison	swete	The longer text of Codex Sinaiticus, which Swete prints in full beside it; included for comparison only.
@@ -23,7 +23,7 @@ nn	id	english	greek	testament	deuterocanonical	role	source	notes	chapters
 22	2macc	2 Maccabees	Μακκαβαίων Βʹ	OT	yes	main	swete
 23	3macc	3 Maccabees	Μακκαβαίων Γʹ	OT	yes	main	swete
 24	4macc	4 Maccabees	Μακκαβαίων Δʹ	OT	yes	main	swete
-25	ps	Psalms	Ψαλμοί	OT	no	main	swete	Septuagint numbering (Ps 9 = Heb 9-10, and so on); includes Psalm 151, which is deuterocanonical.	151
+25	ps	Psalms	Ψαλμοί	OT	no	main	swete	Septuagint numbering (Ps 9 = Heb 9-10, and so on), with the English (Hebrew) psalm and verse beside it; includes Psalm 151, which is deuterocanonical.	151
 26	odes	Odes	Ὠιδαί	OT	yes	main	swete
 27	prov	Proverbs	Παροιμίαι	OT	no	main	swete		31
 28	eccl	Ecclesiastes	Ἐκκλησιαστής	OT	no	main	swete		12
@@ -53,8 +53,8 @@ nn	id	english	greek	testament	deuterocanonical	role	source	notes	chapters
 52	ezek	Ezekiel	Ἰεζεκιήλ	OT	no	main	swete		48
 53	sus	Susanna	Σουσάννα	OT	yes	main	swete	Old Greek: the authoritative text.
 54	sus-th	Susanna (Theodotion)	Σουσάννα (Θ)	OT	yes	comparison	swete	Theodotion's version, for comparison only.
-55	dan	Daniel	Δανιήλ	OT	no	main	swete	Old Greek: the authoritative text (Swete prints it from Codex Chisianus, 88). The Greek additions (Prayer of Azariah, Song of the Three) stay inside chapter 3 where Swete prints them, as lettered section A with his own verses 24-90 (English 3:24-30 follow); the chapter count is 12 numbered + 1 lettered.	13
-56	dan-th	Daniel (Theodotion)	Δανιήλ (Θ)	OT	no	comparison	swete	Theodotion's version, for comparison only. Numbered as the Old Greek: section A (3:24-90) between 3:23 and 3:24; 12 numbered + 1 lettered chapters.	13
+55	dan	Daniel	Δανιήλ	OT	no	main	swete	Old Greek: the authoritative text (Swete prints it from Codex Chisianus, 88). The Greek additions (Prayer of Azariah, Song of the Three) stay inside chapter 3 where Swete prints them, with his numbers: 3:24-90 (no English counterpart), then 3:91-97 (= English 3:24-30).	12
+56	dan-th	Daniel (Theodotion)	Δανιήλ (Θ)	OT	no	comparison	swete	Theodotion's version, for comparison only. Numbered as the Old Greek: 3:24-90 the additions, 3:91-97 = English 3:24-30.	12
 57	bel	Bel and the Dragon	Βὴλ καὶ Δράκων	OT	yes	main	swete	Old Greek: the authoritative text.
 58	bel-th	Bel and the Dragon (Theodotion)	Βὴλ καὶ Δράκων (Θ)	OT	yes	comparison	swete	Theodotion's version, for comparison only.
 60	matt	Matthew	Κατὰ Μαθθαῖον	NT	no	main	nestle:Matt tr:MT rp:MAT		28

@@ -389,9 +389,10 @@ where it writes "his/its"; "and said" with no pronoun after καί is right.
   One form per line; two overrides of one word, or two pins of one verse,
   are a load error: merge their keys into one entry. Word overrides on a
   pinned verse do nothing (the pin is copied as written).
-- Lettered chapters (Esther's additions A-F): give the letter as the
-  chapter, `npm run gsb:literal -- generate esth A`; the file is
-  `data/literal/17-esth/A.yaml`.
+- Esther's additions A-F are lettered verses of the chapter they stand in
+  (`esth.1.1a` ... `esth.1.1q` for A, in `data/literal/17-esth/001.yaml`;
+  `esth.4.17aa`); Daniel's Prayer of Azariah and Song are `dan.3.24` ...
+  `dan.3.90` in `003.yaml`, with Swete's 91-97 after them.
 - Concordance letter files: insert new entries at their alphabetical place;
   never reformat, move or rewrite other entries; change an existing entry
   only by adding a sense after its senses or a gloss form/field, never by

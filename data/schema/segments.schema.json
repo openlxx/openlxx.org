@@ -14,7 +14,7 @@
       "description": "A verse number, or a string for a lettered or joined verse (\"35a\", \"21-22\").",
       "oneOf": [
         { "type": "integer", "minimum": 0 },
-        { "type": "string", "pattern": "^[0-9]+[a-z]?([-,][0-9]+[a-z]?)?$" }
+        { "type": "string", "pattern": "^[0-9]+[a-z]{0,2}([-,][0-9]+[a-z]?)?$" }
       ]
     },
     "status": { "enum": ["draft", "reviewed"] },

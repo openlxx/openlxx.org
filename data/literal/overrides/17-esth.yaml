@@ -2,7 +2,7 @@
 # Per-word overrides and pinned verses for Esther (data/literal/README.md).
 # - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
 #   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
-# Esther 3, B, 4, C
+# Esther 3 (with addition B, 3:13a-g), 4 (with C, 4:17a-dd)
 
 - verse: "esth.3.4"
   why: "τοῖς τοῦ βασιλέως λόγοις ἀντιτασσόμενον: the article + genitive + noun gave \"to the of the king to words ranging against\", which does not read (rule fault ursinia-vff.63, τὰ τῆς Ἰουδαίας μέρη); written by the rules with the participle before its dative object, as English needs, and ὅτι Ἰουδαῖός ἐστιν \"that he is Jew\" (rule 2a)."
@@ -47,10 +47,10 @@
 - word: "esth.3.15#5"
   sense: also
   why: "καὶ εἰς Σουσάν: \"also into Susa\", not a second clause."
-- word: "esth.B.1#27"
+- word: "esth.3.13a#27"
   subject: ""
   why: "Βασιλεὺς μέγας Ἀρταξέρξης ... τάδε γράφει: the king named at the start of the letter is the subject of γράφει."
-- verse: "esth.B.3"
+- verse: "esth.3.13c"
   why: "πυθομένου δέ μου τῶν συμβούλων: a genitive absolute whose participle takes the genitive object τῶν συμβούλων (πυνθάνομαι, genitive \"of\"); the rules read the counselors into the subject, \"But I the counselors having inquired\", making I the counselors (a false apposition; rule fault: a genitive absolute should leave the genitive object of a verb with a (genitive ...) field). Otherwise as generated."
   literal:
     - ["But", 2]
@@ -80,7 +80,7 @@
     - ["privilege", [29, privilege, "γέρας"]]
     - ["having carried off", [30, carry-off, "ἀποφέρω"]]
     - ["Haman", [31, name, "Ἁμάν"]]
-- verse: "esth.B.4"
+- verse: "esth.3.13d"
   why: "Haman (end of B:3) is the subject of ἐπέδειξεν, so no pronoun. ταῖς κατὰ τὴν οἰκουμένην φυλαῖς gave \"the [ones] according to the inhabited earth to tribes\" (attributive phrase between article and noun, ursinia-vff.67 (6)); τά τε τῶν βασιλέων ... προστάγματα \"the [things] of the kings ... ordinances\" (ursinia-vff.63); and πρὸς τὸ μὴ κατατίθεσθαι τὴν ὑφ’ ἡμῶν κατευθυνομένην ἀμέμπτως συναρχίαν made ὑφ’ ἡμῶν the gerund's subject, \"by us' not putting down\", a false actor: the joint rule directed by us is the infinitive's object. Written by the rules."
   literal:
     - ["exhibited", 1]
@@ -113,19 +113,19 @@
     - ["by", [32, by]]
     - ["us", 33]
     - ["blamelessly.", 35]
-- word: "esth.B.5#20"
+- word: "esth.3.13e#20"
   tag: "T-DPN"
   why: "τοῖς ἡμετέροις πράγμασιν \"to our matters\": article and possessive agree with the neuter noun."
-- word: "esth.B.5#21"
+- word: "esth.3.13e#21"
   tag: "S-1PDPN"
   why: "τοῖς ἡμετέροις πράγμασιν: the possessive agrees with the neuter πράγμασιν; the masculine reading gave \"to our [ones] to matters\"."
-- word: "esth.B.6#11"
+- word: "esth.3.13f#11"
   english: "the [one]"
   why: "ὑπὸ Ἁμὰν τοῦ τεταγμένου: the articular participle is in apposition to Haman, \"by Haman the [one] appointed\"; the rules gave \"of the [one]\", Haman of someone (rule fault: an apposition after a name governed by a preposition should share its helper)."
-- word: "esth.B.6#41"
+- word: "esth.3.13f#41"
   lemma: "Ἀδάρ"
   why: "The month Adar, not the person Ard of the Numbers form row."
-- word: "esth.B.7#19"
+- word: "esth.3.13g#19"
   tag: "A-APN"
   why: "εὐσταθῆ καὶ ἀτάραχα ... τὰ πράγματα: both adjectives are neuter plural predicates of τὰ πράγματα, not attributes of χρόνον."
 - verse: "esth.4.1"
@@ -184,7 +184,7 @@
 - word: "esth.4.16#40"
   sense: also
   why: "ἐὰν καὶ ἀπολέσθαι με ᾖ: adverbial καί, \"if also\", not a second clause."
-- verse: "esth.A.1"
+- verse: "esth.1.1a"
   why: "βασιλεύοντος Ἀρταξέρξου τοῦ μεγάλου βασιλέως: a genitive absolute, \"Artaxerxes the great king reigning\"; the rules gave the verb's genitive \"over\" to the participle (\"over reigning Artaxerxes\": rule fault, as 3 Kingdoms 14:25, where a tag fixed an indeclinable name; here the name is declined and has an apposition). τῇ μιᾷ τοῦ Νεισά, the date: \"on the one\", as a day (τῇ πρώτῃ τοῦ μηνός \"on the first\"). The rest as generated."
   literal:
     - ["Of year", [1, year, "ἔτος"]]
@@ -204,10 +204,10 @@
     - ["out of", 22]
     - ["tribe", 23]
     - ["of Benjamin,", 24]
-- word: "esth.A.2#6"
+- word: "esth.1.1b#6"
   english: "the"
   why: "ἐν Σούσοις τῇ πόλει: the apposition shares ἐν, \"in Susa the city\"; the rules gave the dative its own \"to\"."
-- verse: "esth.A.8"
+- verse: "esth.1.1h"
   why: "καὶ ἐταράχθη δίκαιον πᾶν ἔθνος: the neuter phrase is the subject of the passive, \"every righteous nation was troubled\"; the rules read it as an object (neuter pair) and gave the verb its own pronoun, and with nominative tags still kept it after the verb with \"it\" (rule fault: a neuter subject with an adjective before πᾶς is not moved). τὰ ἑαυτῶν κακά: article + reflexive + adjective, \"the bad [things] of themselves\" (rule 7 with an adjective); the rules gave \"the of themselves bad\" (rule fault). The rest as generated."
   literal:
     - ["and", 1]
@@ -522,7 +522,7 @@
 - word: "esth.2.22#8"
   english: "to Esther"
   why: "The indeclinable name is the one told (dative): Esther then tells the king (καὶ αὐτὴ ἐνεφάνισεν); as subject it was a wrong actor."
-# Esther 8, E, 9, 10, F (review 2026-11-29)
+# Esther 8 (with addition E, 8:12a-x), 9, 10 (with F, 10:3a-k) (review 2026-11-29)
 - verse: "esth.8.1"
   why: "ἐν αὐτῇ τῇ ἡμέρᾳ: the intensive αὐτός before article + noun, \"in the day itself\" (rule fault, as Lev 22:30, 23:14: the rules gave \"in her/it on the day\"). ἐδωρήσατο Ἐσθὴρ ὅσα ὑπῆρχεν Ἁμάν: the indeclinable names are datives, the one given to and the owner (\"bestowed Esther\" made her the gift); αὐτῇ is Esther, \"her\"."
   literal:
@@ -667,7 +667,7 @@
 - word: "esth.9.22#22"
   lemma: "Ἀδάρ"
   why: "The month Adar, not the person Ard of the Numbers form row."
-- word: "esth.F.10#9"
+- word: "esth.10.3j#9"
   lemma: "Ἀδάρ"
   why: "The month Adar, not the person Ard of the Numbers form row."
 - word: "esth.9.7#9"
@@ -676,58 +676,58 @@
 - word: "esth.9.8#4"
   lemma: "Βαρσά (II)"
   why: "One of Haman's sons, not Birsha king of Gomorrah."
-# Esther D, 5, 6, 7
-- word: "esth.D.1#15"
+# Esther 5 (addition D, 5:1a-p), 6, 7
+- word: "esth.5.1a#15"
   sense: attendance
   why: "τὰ ἱμάτια τῆς θεραπείας: the garments of her service (in prayer), not of a body of servants."
-- word: "esth.D.1#20"
+- word: "esth.5.1a#20"
   english: "her/its"
   why: "τὴν δόξαν αὐτῆς: the rules took the thing θεραπεία as antecedent, \"its glory\"; the open feminine form."
-- word: "esth.D.6#25"
+- word: "esth.5.1f#25"
   sense: put-on
   why: "πᾶσαν στολὴν ... ἐνεδεδύκει: the intransitive pluperfect with the garment as object, \"had put on every robe\", not \"had clothed\" the robe."
-- word: "esth.D.6#28"
+- word: "esth.5.1f#28"
   lemma: "χρυσός"
   tag: "N-GSM"
   sense: gold
   why: "διὰ χρυσοῦ καὶ λίθων: the noun gold, joined to λίθων; the adjective \"golden\" has no noun here."
-- word: "esth.D.8#20"
+- word: "esth.5.1h#20"
   english: "her/it"
   why: "ἀνέλαβεν αὐτήν: the rules took πραΰτης, a thing, as antecedent (\"took it up\"); the open feminine form."
-- word: "esth.D.8#26"
+- word: "esth.5.1h#26"
   lemma: "ὅς"
   tag: "R-GSN"
   sense: which
   english: "which"
   why: "μέχρις οὗ: \"up to which\" (until), not the adverb \"where\"; as judg.3.30#22 for ἕως οὗ."
-- word: "esth.D.8#30"
+- word: "esth.5.1h#30"
   english: "her/it"
   why: "παρεκάλει αὐτήν: as #20, not \"it\" from πραΰτης."
-- word: "esth.D.9#7"
+- word: "esth.5.1i#7"
   after: "[am]"
   why: "ἐγὼ ὁ ἀδελφός σου: verbless; \"I your brother\" does not read as a clause."
-- word: "esth.D.10#4"
+- word: "esth.5.1j#4"
   sense: because
   why: "ὅτι gives the reason she will not die."
-- word: "esth.D.12#10"
+- word: "esth.5.1l#10"
   english: "her/its"
   why: "τὸν τράχηλον αὐτῆς: the rules took the staff (ῥάβδος) as antecedent, \"its neck\"; the open feminine form."
-- word: "esth.D.12#13"
+- word: "esth.5.1l#13"
   english: "her/it"
   why: "ἠσπάσατο αὐτήν: not \"it\" from the staff; the open feminine form."
-- word: "esth.D.13#6"
+- word: "esth.5.1m#6"
   sense: master
   why: "κύριε: Esther addressing the king, a human lord."
-- word: "esth.D.14#1"
+- word: "esth.5.1n#1"
   sense: because
   why: "ὅτι gives the reason for her fear."
-- word: "esth.D.14#4"
+- word: "esth.5.1n#4"
   sense: master
   why: "κύριε: Esther addressing the king, a human lord."
-- word: "esth.D.14#9"
+- word: "esth.5.1n#9"
   after: "[is]"
   why: "τὸ πρόσωπόν σου χαρίτων μεστόν: verbless; \"your face of graces replete\" does not read as a clause."
-- word: "esth.D.14#10"
+- word: "esth.5.1n#10"
   tag: "A-NSN"
   why: "μεστόν agrees with the nominative τὸ πρόσωπον, a predicate."
 - word: "esth.5.3#13"
@@ -821,7 +821,7 @@
 - word: "esth.7.4#28"
   after: "[is]"
   why: "οὐ γὰρ ἄξιος ὁ διάβολος: verbless; \"for not worthy the devil\" does not read."
-- verse: "esth.D.2"
+- verse: "esth.5.1b"
   why: "τὸν πάντων ἐπόπτην: the genitive stands between the article and its noun, \"the watcher of all\"; the rules gave \"the of all watcher\" (rule fault: article + genitive + noun, as ursinia-vff.63). The verb takes \"she\" from the feminine participles γενηθεῖσα, ἐπικαλεσαμένη of its clause (rule 16a). Otherwise as generated."
   literal:
     - ["and", 1]
@@ -938,11 +938,11 @@
     - ["Let him/her/it be crucified", 33]
     - ["upon", 34]
     - ["him/it.", 35]
-# Esther 3, C (continued)
+# Esther 3, 4:17a-dd (addition C) (continued)
 - word: "esth.3.9#2"
   subject: "it"
   why: "εἰ δοκεῖ τῷ βασιλεῖ: the impersonal δοκεῖ, \"if it seems to the king\" (as 1:19, 5:4)."
-- verse: "esth.C.2"
+- verse: "esth.4.17b"
   why: "τὸ πᾶν \"all the [thing]\" (the rules gave \"every the [thing]\"); and οὐκ ἔστιν ὁ ἀντιδοξῶν σοι: the participle's dative object σοι must move with its subject phrase; the rules left it after the verb, \"the [one] gainsaying is not you\", which says the gainsayer is not you (false; rule fault ursinia-vff.63 (6), an articular participle subject moves without its object). Otherwise as generated."
   literal:
     - ["and", 1]
@@ -968,7 +968,7 @@
     - ["wanting", 23]
     - ["to save", 25]
     - ["Israel;", [26, unrendered], 27]
-- verse: "esth.C.5"
+- verse: "esth.4.17e"
   why: "τὸ μὴ προσκυνεῖν τὸν ὑπερήφανον Ἁμάν: Haman is the object of the infinitive (Mordecai's not bowing down to Haman); the rules made the indeclinable name the gerund's subject, \"the arrogant Haman's not worshiping\" (false actor; rule fault: an indeclinable name after an article + adjective in the accusative is the object of a transitive infinitive). Written by the rules."
   literal:
     - ["you", 1]
@@ -994,68 +994,68 @@
     - ["to worship", 21]
     - ["the arrogant", 22, [23, arrogant, "ὑπερήφανος"]]
     - ["Haman.", [24, name, "Ἁμάν"]]
-- word: "esth.C.6#2"
+- word: "esth.4.17f#2"
   tag: "V-IAI-1S"
   why: "Mordecai is praying (C:5 ἐποίησα), \"I was being pleased\"; not \"they\"."
-- word: "esth.C.6#3"
+- word: "esth.4.17f#3"
   sense: kiss
   why: "φιλεῖν πέλματα ποδῶν αὐτοῦ: to kiss the soles of his feet."
-- word: "esth.C.7#17"
+- word: "esth.4.17g#17"
   english: "you"
   why: "πλὴν σοῦ τοῦ κυρίου μου: σοῦ is the object of πλήν, \"except you my Lord\", not a possessive (\"of your my Lord\")."
-- word: "esth.C.10#26"
+- word: "esth.4.17j#26"
   subject: ""
   why: "καὶ μὴ ἀφανίσῃς: a prohibition parallel to the imperatives, \"and do not obliterate\"; the rules gave the statement \"you do not obliterate\"."
-- word: "esth.C.11#2"
+- word: "esth.4.17k#2"
   sense: all
   why: "πᾶς Ἰσραήλ: all Israel, the people (ursinia-vff.62 (4), 'every Israel')."
-- word: "esth.C.11#11"
+- word: "esth.4.17k#11"
   before: "[was]"
   why: "ὅτι θάνατος αὐτῶν ἐν ὀφθαλμοῖς αὐτῶν: verbless; \"that their death in their eyes\" does not read."
-- word: "esth.C.13#18"
+- word: "esth.4.17m#18"
   english: "with ashes"
   why: "σποδοῦ καὶ κοπριῶν ἔπλησεν τὴν κεφαλήν: the genitives are what she filled her head with (πίμπλημι, genitive \"with\"), before the verb; \"spices of ashes\" made them the spices' genitive."
-- word: "esth.C.13#34"
+- word: "esth.4.17m#34"
   english: "her"
   why: "ἀγαλλιάματος αὐτῆς: Esther, the subject (ἀφελομένη, feminine); the rules gave \"its\" from a thing (as 2:10)."
-- word: "esth.C.13#38"
+- word: "esth.4.17m#38"
   english: "her"
   why: "τριχῶν αὐτῆς: Esther's hair, as #34."
-- word: "esth.C.14#4"
+- word: "esth.4.17n#4"
   english: "God"
   why: "Κυρίου θεοῦ Ἰσραήλ: θεοῦ is in apposition to Κυρίου, \"[the] Lord God of Israel\"; the rules gave \"[the] Lord of God of Israel\" (ursinia-vff.62 (4), Κυρίου θεοῦ in apposition)."
-- word: "esth.C.15#4"
+- word: "esth.4.17o#4"
   before: "[is]"
   why: "ὅτι κίνδυνός μου ἐν χειρί μου: verbless; \"that my danger in my hand\" does not read."
-- word: "esth.C.16#2"
+- word: "esth.4.17p#2"
   tag: "V-IAI-1S"
   why: "ἐγὼ ἤκουον: with ἐγώ, \"I was hearing\"; the only reading (New Testament) is third plural, \"I were hearing\"."
-- word: "esth.C.20#1"
+- word: "esth.4.17t#1"
   sense: remove
   why: "ἐξᾶραι ὁρισμὸν στόματός σου: to remove (do away with) the decree of your mouth, not \"uplift\"."
-- word: "esth.C.23#16"
+- word: "esth.4.17w#16"
   sense: rule
   why: "πάσης ἀρχῆς ἐπικρατῶν: prevailing over every rule (dominion), not \"beginning\"."
-- word: "esth.C.24#23"
+- word: "esth.4.17x#23"
   english: "his/its"
   why: "εἰς συντέλειαν αὐτοῦ: the end of the [one] battling us (or the lion), a person; the rules gave \"its\" from μῖσος."
-- word: "esth.C.26#8"
+- word: "esth.4.17z#8"
   lemma: "βδελύσσομαι"
   why: "The middle βδελύσσομαι \"abhor\" (its own lemma), not the active \"make loathsome\"."
-- word: "esth.C.27#7"
+- word: "esth.4.17aa#7"
   lemma: "βδελύσσομαι"
   why: "As C:26#8: \"I abhor\"."
-- word: "esth.C.27#21"
+- word: "esth.4.17aa#21"
   tag: "N-GSF"
   why: "ἐν ἡμέραις ὀπτασίας μου: the genitive singular, \"in days of my appearing\"; the accusative plural lost the \"of\"."
-- word: "esth.C.27#23"
+- word: "esth.4.17aa#23"
   lemma: "βδελύσσομαι"
   why: "As C:26#8: \"I abhor it\"."
-- word: "esth.C.28#15"
+- word: "esth.4.17bb#15"
   tag: "V-2AAI-1S"
   why: "οὐδὲ ἔπιον οἶνον σπονδῶν: Esther speaking (ἐδόξασα before), \"nor did I drink\"; not \"they\"."
-# Esther E (review 2026-11-29)
-- verse: "esth.E.1"
+# Esther 8:12a-x (addition E) (review 2026-11-29)
+- verse: "esth.8.12a"
   why: "The letter's address: τοῖς ... χωρῶν ἄρχουσι is \"to the rulers of countries\" (the article belongs to ἄρχουσι), and τοῖς τὰ ἡμέτερα φρονοῦσι \"to the [ones] thinking our [things]\"; the rules gave \"to the our [things] to thinking\" and \"to rulers\" cut off from its article (rule fault: article separated from its participle or noun by a long phrase)."
   literal:
     - ["Of which", 1]
@@ -1082,7 +1082,7 @@
     - ["thinking", [28, think, "φρονέω"]]
     - ["our [things],", [26, absorbed], 27]
     - ["to rejoice.", 29]
-- verse: "esth.E.2"
+- verse: "esth.8.12b"
   why: "πολλοὶ τῇ πλείστῃ τῶν εὐεργετούντων χρηστότητι πυκνότερον τιμώμενοι μεῖζον ἐφρόνησαν: πλείστῃ is the superlative of πολύς agreeing with χρηστότητι (\"the most kindliness\"), πυκνότερον the comparative adverb, μεῖζον the object of ἐφρόνησαν (\"thought greater [things]\"); the rules gave \"to the most many ... to kindliness frequent ... greater they thought\" (rule fault: article + adjective split from its noun by a genitive)."
   literal:
     - ["Many,", 1]
@@ -1093,13 +1093,13 @@
     - ["of the [ones] doing kindness,", 4, [5, do-kindness, "εὐεργετέω"]]
     - ["thought", [10, think, "φρονέω"]]
     - ["greater [things],", 9]
-- word: "esth.E.3#10"
+- word: "esth.8.12c#10"
   sense: and
   why: "τόν τε κόρον: τε joins the clause, \"and\", not \"both\" (no second member)."
-- word: "esth.E.3#15"
+- word: "esth.8.12c#15"
   sense: also
   why: "καὶ τοῖς ἑαυτῶν εὐεργέταις: \"also to their own benefactors\"."
-- verse: "esth.E.4"
+- verse: "esth.8.12d"
   why: "The participles go with ὑπολαμβάνουσιν; ἀλλὰ καί \"rather also\"; τοῖς τῶν ἀπειραγάθων κόμποις \"by the vaunts of the ignorant of good\"; τοῦ τὰ πάντα κατοπτεύοντος ἀεὶ θεοῦ μισοπόνηρον ... δίκην \"the evil-hating justice of God always overseeing all the [things]\". The rules gave \"to the of the ignorant of good to vaunts\" and \"of the all the [things] of overseeing\" (rule fault: article + genitive + noun, article + object + participle)."
   literal:
     - ["and", 1]
@@ -1123,7 +1123,7 @@
     - ["always", 21]
     - ["overseeing", [20, oversee, "κατοπτεύω"]]
     - ["all the [things].", 19, 18]
-- verse: "esth.E.5"
+- verse: "esth.8.12e"
   why: "παραμυθία ... καταστήσασα περιέβαλε: the nominative παραμυθία with its feminine participle is the subject, πολλούς the object (\"made many ... partakers of innocent bloods\"); the rules left the subject inside the object's phrase (\"many ... encouragement partakers\"). τῶν πιστευθέντων χειρίζειν φίλων τὰ πράγματα: \"having been believed to manage the matters of friends\"."
   literal:
     - ["But", 2]
@@ -1145,7 +1145,7 @@
     - ["threw around", [20, throw-around, "περιβάλλω"]]
     - ["with irremediable", [22, irremediable, "ἀνήκεστος"]]
     - ["calamities,", [21, calamity, "συμφορά"]]
-- verse: "esth.E.6"
+- verse: "esth.8.12f"
   why: "τῷ τῆς κακοηθείας ψευδεῖ παραλογισμῷ: article + genitive + adjective + noun, \"by the false fraud of the malignity\"; τὴν τῶν ἐπικρατούντων ἀκέραιον εὐγνωμοσύνην \"the harmless fair-mindedness of the [ones] prevailing\". The rules gave \"to the of the malignity\" and \"the of the [ones] prevailing\" (rule fault: article + genitive + noun)."
   literal:
     - ["by the false", 1, [4, "false", "ψευδής"]]
@@ -1155,7 +1155,7 @@
     - ["the harmless", 7, [10, harmless, "ἀκέραιος"]]
     - ["fair-mindedness", [11, fair-mindedness, "εὐγνωμοσύνη"]]
     - ["of the [ones] prevailing.", 8, [9, prevail, "ἐπικρατέω"]]
-- verse: "esth.E.7"
+- verse: "esth.8.12g"
   why: "ἐκ τῶν παλαιοτέρων ὡς παρεδώκαμεν ἱστοριῶν \"out of the more old histories, as we handed over\"; ὅσα (plural) ... συντετελεσμένα \"as many as are ... completed\"; τῇ τῶν ἀνάξια δυναστευόντων λοιμότητι \"by the pestilence of the [ones] holding sway unworthy [things]\" (ἀνάξια the participle's object). The rules gave \"to the of the unworthy of holding sway\" and an article-disagrees error (rule fault: article + genitive + noun)."
   literal:
     - ["But", 2]
@@ -1179,7 +1179,7 @@
     - ["by the pestilence", 20, [24, pestilence, "λοιμότης"]]
     - ["of the [ones] holding sway", 21, [23, hold-sway, "δυναστεύω"]]
     - ["unworthy [things],", [22, unworthy, "ἀνάξιος"]]
-- verse: "esth.E.8"
+- verse: "esth.8.12h"
   why: "εἰς τὸ τὴν βασιλείαν ἀτάραχον ... παρεξόμεθα: Swete prints the article τό with a finite verb (no infinitive); the rules doubled \"the\" (\"the the kingdom\", a check error). Rendered \"into the [end that] we will grant the kingdom untroubled\"; check the scan."
   literal:
     - ["and", 1]
@@ -1196,7 +1196,7 @@
     - ["the humans", 12, 14]
     - ["with", 15]
     - ["peace,", 16]
-- verse: "esth.E.9"
+- verse: "esth.8.12i"
   why: "τὰ δὲ ὑπὸ τὴν ὄψιν ἐρχόμενα διακρίνοντες: τά is the article of ἐρχόμενα, the object of διακρίνοντες, \"judging between the [things] coming under the aspect\"; the rules made it the pronoun \"they\", a wrong actor."
   literal:
     - ["using", 1]
@@ -1211,7 +1211,7 @@
     - ["with", 12]
     - ["more reasonable", [13, reasonable, "ἐπιεικής"]]
     - ["encounter.", [14, encounter, "ἀπάντησις"]]
-- verse: "esth.E.10"
+- verse: "esth.8.12j"
   why: "τοῦ τῶν Περσῶν αἵματος \"of the blood of the Persians\" (article + genitive + noun; the rules gave \"of the of the Persians of blood\"); πολύ adverbial \"much\"; Μακεδών the Macedonian, not Megiddo."
   literal:
     - ["For", 2]
@@ -1230,7 +1230,7 @@
     - ["kindliness,", 18]
     - ["having been received as guest", [19, receive-as-guest, "ἐπιξενόω"]]
     - ["to us", 20]
-- verse: "esth.E.11"
+- verse: "esth.8.12k"
   why: "ἔτυχεν's subject is Haman, named in E:10 (one sentence), so no pronoun; ἧς ... φιλανθρωπίας is an attracted relative, \"happened upon love for mankind which we have\"; τὸ δεύτερον τοῦ βασιλικοῦ θρόνου πρόσωπον the object of διατελεῖν. The rules gave \"he/she/it happened upon which we have ... of love for mankind\"."
   literal:
     - ["happened upon", [1, happen-upon, "τυγχάνω"]]
@@ -1255,10 +1255,10 @@
     - ["face", 23]
     - ["of the kingly", 20, [21, kingly, "βασιλικός"]]
     - ["throne;", 22]
-- word: "esth.E.12#8"
+- word: "esth.8.12l#8"
   sense: rule
   why: "τῆς ἀρχῆς στερῆσαι ἡμᾶς: to deprive us of the rule (the kingdom), not \"beginning\"."
-- verse: "esth.E.13"
+- verse: "esth.8.12m"
   why: "Ἐσθήρ is accusative, in apposition to τὴν ... κοινωνόν (\"the blameless partner of the kingdom, Esther\"), not a genitive; σὺν παντὶ τῷ τούτων ἔθνει \"with all the nation of these\"; πολυπλόκοις μεθόδων παραλογισμοῖς \"with intricate frauds of methods\" (rule fault: article + genitive + noun, as E:6)."
   literal:
     - ["both", 2]
@@ -1283,7 +1283,7 @@
     - ["having requested", [25, request, "αἰτέω"]]
     - ["into", 26]
     - ["loss;", [27, loss, "ἀπώλεια"]]
-- verse: "esth.E.14"
+- verse: "esth.8.12n"
   why: "λαβὼν ἡμᾶς ἐρήμους: the adjective \"desolate\" (sense desolate), predicate of ἡμᾶς, not the noun \"wildernesses\"; τὴν τῶν Περσῶν ἐπικράτησιν \"the mastery of the Persians\" (article + genitive + noun)."
   literal:
     - ["for", 2]
@@ -1299,7 +1299,7 @@
     - ["of the Persians", 11, [12, name, "Πέρσης"]]
     - ["into", 14]
     - ["the Macedonians.", 15, 16]
-- verse: "esth.E.15"
+- verse: "esth.8.12o"
   why: "τοὺς ... παραδεδομένους ... Ἰουδαίους: the article's noun is Ἰουδαίους at the end, \"the Jews handed over\"; δικαιοτάτοις ... νόμοις \"by most righteous laws\", split by the rules."
   literal:
     - ["But", 2]
@@ -1318,10 +1318,10 @@
     - ["living as citizen", [17, live-as-citizen, "πολιτεύομαι"]]
     - ["by most righteous", [15, righteous, "δίκαιος"]]
     - ["laws,", [18, law, "νόμος"]]
-- word: "esth.E.16#10"
+- word: "esth.8.12p#10"
   sense: steer
   why: "τοῦ κατευθύνοντος ... τὴν βασιλείαν: transitive, God directing the kingdom, \"steering\", not \"going straight\"."
-- verse: "esth.E.17"
+- verse: "esth.8.12q"
   why: "καλῶς ποιήσετε \"you will do finely\" (ποιέω do); τοῖς ὑπὸ Ἁμὰν ... ἀποσταλεῖσι γράμμασιν \"the letters sent by Haman\": the rules split the article from its noun (\"the [ones] by Haman ... to having been sent letters\")."
   literal:
     - ["Therefore", 2]
@@ -1334,7 +1334,7 @@
     - ["by", [7, by]]
     - ["Haman", [8, name, "Ἁμάν"]]
     - ["of Hammedatha,", [9, name, "Ἁμαδάθης"]]
-- verse: "esth.E.18"
+- verse: "esth.8.12r"
   why: "διὰ τὸ αὐτὸν τὸν ταῦτα ἐξεργασάμενον ... ἐσταυρῶσθαι: αὐτόν with its apposition is the infinitive's subject; πρὸς ταῖς Σούσων πύλαις \"at the gates of Susa\" (an article-disagrees error); τὴν καταξίαν τοῦ τὰ πάντα ἐπικρατοῦντος θεοῦ ... ἀποδόντος αὐτῷ κρίσιν a genitive absolute, \"God the [one] prevailing over all the [things] having repaid to him the deserved judgment\"; αὐτῷ is Haman (\"him\")."
   literal:
     - ["because of", [1, because-of], [2, absorbed]]
@@ -1358,7 +1358,7 @@
     - ["judgment", 26]
     - ["through", 22]
     - ["speed;", [23, speed, "τάχος"]]
-- verse: "esth.E.19"
+- verse: "esth.8.12s"
   why: "τοῖς ἑαυτῶν νομίμοις: article + reflexive + adjective used as noun, \"the lawful [things] of themselves\"; the rules gave \"the of themselves to lawful\"."
   literal:
     - ["but", 2]
@@ -1376,7 +1376,7 @@
     - ["to use", [16, use, "χράομαι"]]
     - ["the lawful [things]", 17, [19, lawful, "νόμιμος"]]
     - ["of themselves,", 18]
-- verse: "esth.E.20"
+- verse: "esth.8.12t"
   why: "τῇ αὐτῇ ἡμέρᾳ: αὐτός with the article is \"the same\", \"on the same day\"; the rules gave \"to the to her/it on day\". Ἀδάρ the month Adar."
   literal:
     - ["and", 1]
@@ -1396,7 +1396,7 @@
     - ["on the", 18]
     - ["same", [19, same]]
     - ["day;", 20]
-- verse: "esth.E.21"
+- verse: "esth.8.12u"
   why: "ὁ πάντα δυναστεύων θεός: article + object + participle + noun, \"God the [one] holding sway over all [things]\" (an article-disagrees error); ταύτην the day, the object of ἐποίησεν with εὐφροσύνην."
   literal:
     - ["for", 2]
@@ -1412,7 +1412,7 @@
     - ["perdition", [8, perdition, "ὀλεθρία"]]
     - ["of the choice", 9, [10, choice, "ἐκλεκτός"]]
     - ["kind.", 11]
-- verse: "esth.E.22"
+- verse: "esth.8.12v"
   why: "ἐν ταῖς ἐπωνύμοις ὑμῶν ἑορταῖς \"in your eponymous feasts\": the rules left the possessive between adjective and noun (\"the eponymous your to feasts\")."
   literal:
     - ["And", 1]
@@ -1428,7 +1428,7 @@
     - ["with", 11]
     - ["every", [12, every]]
     - ["merrymaking,", [13, merrymaking, "εὐωχία"]]
-- verse: "esth.E.23"
+- verse: "esth.8.12w"
   why: "A verbless ὅπως clause: \"[may be]\" supplied, as it does not read without it; καὶ νῦν καὶ μετὰ ταῦτα \"both now and after these\"; τοῖς εὐνοοῦσιν Πέρσαις \"to the Persians being well-disposed\"; τοῖς ἡμῖν ἐπιβουλεύουσιν \"to the [ones] plotting against us\" (the rules gave \"to the to us plotting against\")."
   literal:
     - ["in order that", 1]
@@ -1449,7 +1449,7 @@
     - ["us", 15]
     - ["memorial", 17]
     - ["of the loss.", 18, 19]
-- verse: "esth.E.24"
+- verse: "esth.8.12x"
   why: "ἥτις ... μὴ ποιήσῃ is a relative clause, \"which does not do according to these\" (the rules gave \"lest\", a fear); πᾶσα πόλις is the subject of καταναλωθήσεται and κατασταθήσεται (the rules gave \"he/she/it will be consumed\" and \"she will be installed\"); ἥτις a thing, \"which\" (not \"who\"); καί \"also\"."
   literal:
     - ["But", 2]
@@ -1482,7 +1482,7 @@
     - ["time", 31]
     - ["will be installed", [33, install, "καθίστημι"]]
     - ["most hostile.", [32, hostile, "ἐχθρός"]]
-# Esther 9, 10, F (review 2026-11-29)
+# Esther 9, 10 (with addition F, 10:3a-k) (review 2026-11-29)
 - verse: "esth.9.2"
   why: "ἐν αὐτῇ τῇ ἡμέρᾳ: the intensive, \"in the day itself\", as 8:1 (rule fault: intensive αὐτός before article + noun). οἱ ἀντικείμενοι τοῖς Ἰουδαίοις: the dative is the participle's, \"the [ones] opposing the Jews perished\"; the rules gave \"perished the Jews\"."
   literal:
@@ -1618,20 +1618,20 @@
 - word: "esth.10.2#13"
   english: "his/its"
   why: "τῆς βασιλείας αὐτοῦ: the same αὐτοῦ as τὴν ἰσχὺν αὐτοῦ (the king of 10:1); the open form, not \"its\" from the nouns between."
-- word: "esth.F.3#14"
+- word: "esth.10.3c#14"
   english: "much"
   why: "ὕδωρ πολύ: \"much water\", the mass noun's gloss."
-- word: "esth.F.3#19"
+- word: "esth.10.3c#19"
   english: "whom"
   why: "ἣν ἐγάμησεν: the relative is Esther, a person, \"whom\"."
-- word: "esth.F.5#3"
+- word: "esth.10.3e#3"
   after: "[are]"
   why: "τὰ δὲ ἔθνη, τὰ ἐπισυναχθέντα ...: the verbless identification of the dream (as F:4), which does not read without \"[are]\"."
-- word: "esth.F.5#4"
+- word: "esth.10.3e#4"
   sense: the
   english: "the [ones]"
   why: "τὰ ἐπισυναχθέντα: the article with its participle, \"the [ones] having been gathered together\"."
-- verse: "esth.F.6"
+- verse: "esth.10.3f"
   why: "τὸ ἔθνος τὸ ἐμόν \"my nation\" (the rules gave \"the my [thing] nation\"); ἃ οὐ γέγονεν: the relative ἅ is the subject, no impersonal \"it\"."
   literal:
     - ["but", 2]
@@ -1671,14 +1671,14 @@
     - ["have not come to be", 43, 44]
     - ["in", 45]
     - ["the nations.", 46, 47]
-- word: "esth.F.10#16"
+- word: "esth.10.3j#16"
   sense: same
   english: "the same"
   why: "τοῦ αὐτοῦ μηνός: \"the same month\"."
-- word: "esth.F.10#35"
+- word: "esth.10.3j#35"
   english: "his/its"
   why: "ἐν τῷ λαῷ αὐτοῦ Ἰσραήλ: God's people (θεοῦ just before); the open form, not \"its\"."
-- verse: "esth.F.11"
+- verse: "esth.10.3k"
   why: "The colophon. Ἔτους τετάρτου βασιλεύοντος Πτολεμαίου καὶ Κλεοπάτρας: a time genitive and a genitive absolute, \"Ptolemy and Cleopatra reigning\"; the rules gave βασιλεύω's \"over\" to the names (\"over reigning Ptolemy and over Cleopatra\"), a false statement. ἥν is the epistle, \"which\"; Λυσίμαχον is the subject of ἑρμηνευκέναι, Πτολεμαίου his father's genitive (\"Lysimachus of Ptolemy\"); τῶν Φρουραί \"of the Purim\"."
   literal:
     - ["Of year", [1, year, "ἔτος"]]

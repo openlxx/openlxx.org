@@ -39,7 +39,16 @@ import {
   type TranslationVerse,
   type WordOverride,
 } from "./data-yaml.js";
-import { type Page, pageHeader, pageLines, parsePage, lineItems } from "./swete.js";
+import {
+  commonVerse,
+  type Page,
+  pageHeader,
+  pageLines,
+  parsePage,
+  parseVersificationRow,
+  lineItems,
+  type Range,
+} from "./swete.js";
 import {
   bookField,
   type BookRow,
@@ -175,9 +184,9 @@ const SHARED_BOOKS: Record<string, string> = {
   "2chr": "2 Chronicles",
   esth: "Esther",
   job: "Job",
-  // ponytail: Psalms and Jeremiah keep the shared slug although Swete's
-  // numbering differs (LXX Ps 9 = Heb 9-10; Jeremiah's order); revisit with
-  // the versification decision (ursinia-vff.10).
+  // Psalms keep Swete's (LXX) numbers in their refs; the shared slug is
+  // safe because the site's verse ids follow verses.english_ref (Hebrew
+  // psalm numbers), so #psalm-23-1 is English Psalm 23 (#67).
   ps: "Psalm",
   prov: "Proverbs",
   eccl: "Ecclesiastes",
@@ -296,18 +305,71 @@ function leadingRun(pages: readonly BookPage[], first: number | null, step: numb
   return acc;
 }
 
-/** A versification range: chapter from to english-chapter english-first. */
-type Range = [number | null, number | null, number | null, number | null, number | null];
-
-/** `versification-ranges` */
+/** `versification-ranges` (malformed rows are merge's to report) */
 function versificationRanges(book: string): Range[] {
   return tsvRows(SWETE + "/versification.tsv").flatMap((r): Range[] => {
-    if (r.length < 4 || r[0] !== book) return [];
-    const parts = [r[1], r[2], r[3]].map((s) => s.split(":").map(stringToNumber));
-    if (!parts.every((p) => p.length === 2)) return [];
-    const [[c, f], [, t], [ec, ev]] = parts;
-    return [[c, f, t, ec, ev]];
+    const range = r[0] === book ? parseVersificationRow(r) : null;
+    return range ? [range] : [];
   });
+}
+
+/** An english.tsv range: Swete's first and last c:v, and the English book.c.v of the first ("" when none). */
+type EnglishRange = readonly [
+  from: readonly [Chapter, number],
+  to: readonly [Chapter, number],
+  english: readonly [string, number, number] | null,
+];
+
+/** `sweteCv`: "c:v" as (chapter verse), the chapter a number or a section's letter; null when it is not one. */
+function sweteCv(s: string): [Chapter, number] | null {
+  const m = /^([0-9]+|[A-Z]):([0-9]+)$/.exec(s);
+  return m ? [/^[0-9]+$/.test(m[1]) ? Number(m[1]) : m[1], Number(m[2])] : null;
+}
+
+/** `english-ranges`: BOOK's rows of data/sources/swete/english.tsv. */
+export function englishRanges(book: string): EnglishRange[] {
+  return tsvRows(SWETE + "/english.tsv").flatMap((r): EnglishRange[] => {
+    if (r[0] !== book) return [];
+    const [from, to] = [sweteCv(r[1] ?? ""), sweteCv(r[2] ?? "")];
+    const e = /^([a-z0-9-]+)\.([0-9]+)\.([0-9]+)$/.exec(r[3] ?? "");
+    if (!from || !to || (r[3] !== "" && r[3] !== undefined && !e)) {
+      throw new Error(
+        `${SWETE}/english.tsv: bad row ${r.join(" ")} (FROM and TO are Swete's c:v, ENGLISH is <slug>.<chapter>.<verse> or empty)`
+      );
+    }
+    return [[from, to, e ? [e[1], Number(e[2]), Number(e[3])] : null]];
+  });
+}
+
+/** (chapter verse) A is before or at B: numbered chapters in order, a lettered section only against itself. */
+function cvAtMost(a: readonly [Chapter, number], b: readonly [Chapter, number]): boolean {
+  if (typeof a[0] === "number" && typeof b[0] === "number")
+    return a[0] < b[0] || (a[0] === b[0] && a[1] <= b[1]);
+  return a[0] === b[0] && a[1] <= b[1];
+}
+
+/**
+ * `english-ref`: a verse's traditional English chapter:verse as
+ * `<slug>.<chapter>.<verse>` (data/schema.sql, verses.english_ref): by the
+ * english.tsv range holding Swete's own number SWETE (its chapter and verse
+ * shifted alike), null where the range has no English; else the verse's own
+ * REF under the book's SLUG, which is already the common numbering.
+ */
+export function englishRef(
+  ranges: readonly EnglishRange[],
+  slug: string,
+  ref: string,
+  swete: string | null
+): string | null {
+  const cv = swete === null ? null : sweteCv(swete);
+  const range =
+    cv === null ? undefined : ranges.find(([from, to]) => cvAtMost(from, cv) && cvAtMost(cv, to));
+  if (range === undefined || cv === null) return `${slug}.${ref.split(".").slice(1).join(".")}`;
+  const [from, , english] = range;
+  if (english === null) return null;
+  const [book, ec, ev] = english;
+  const chapter = typeof cv[0] === "number" ? ec + cv[0] - (from[0] as number) : ec;
+  return `${book}.${chapter}.${ev + cv[1] - from[1]}`;
 }
 
 /** Where a verse is printed: swete-ref leaf-first line-first leaf-last line-last. */
@@ -378,18 +440,8 @@ function verseLocations(book: string, pages: readonly BookPage[], run: readonly 
   }
   // english-numbering (the payloads are not text, so no rows are joined)
   const ranges = versificationRanges(book);
-  const english = (c0: Chapter, v0: number | string): string => {
-    const num = typeof v0 === "number" ? v0 : Number(/^[0-9]+/.exec(v0)![0]);
-    const range = ranges.find(
-      ([rc, from, to]) => rc === c0 && from !== null && to !== null && from <= num && num <= to
-    );
-    if (!range) return `${c0}.${v0}`;
-    const [, from, , ec, ev] = range as [number, number, number, number, number];
-    const shift = ev - from;
-    const v =
-      typeof v0 === "number" ? v0 + shift : v0.replace(/[0-9]+/g, (d) => String(Number(d) + shift));
-    return `${ec}.${v}`;
-  };
+  const english = (c0: Chapter, v0: number | string): string =>
+    commonVerse(c0, v0, ranges).join(".");
   const table = new Map<string, Loc>();
   for (const [c, v, [swete, leaf, n]] of hits) {
     const key = english(c, v);
@@ -750,6 +802,8 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
       if (r.length >= 3) printed.set(r[0] + "." + r[1], r[2]);
     }
     const { table: where, verseLines } = verseLocations(id, pages.get(id)!, runs.get(id)!);
+    const slug = bookAnchor(id);
+    const english = englishRanges(id);
     const [tr, otherNotes] = bookTranslation(book, greek, glosses);
     const translated = new Map(tr.map((t) => [t.ref, t]));
     const start = verseId;
@@ -763,6 +817,7 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
         "chapter",
         "verse",
         "swete_ref",
+        "english_ref",
         "leaf_first",
         "line_first",
         "leaf_last",
@@ -775,7 +830,6 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
         const cv = parts.slice(1).join(".");
         const loc: Value[] = where.get(cv) ?? [false, false, false, false, false];
         verseId++;
-        // A lettered chapter (Esther's additions, esth.A.1) is stored as text.
         const t = ws.map((w) => w.pre + w.text + w.post).join(" ");
         const asPrinted = printed.get(cv);
         // printed only where it differs from the published text
@@ -785,7 +839,9 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
           id,
           stringToNumber(parts[1]) ?? parts[1],
           parts[2],
-          ...loc,
+          loc[0],
+          englishRef(english, slug, ref, typeof loc[0] === "string" ? loc[0] : null),
+          ...loc.slice(1),
           asPrinted !== undefined && asPrinted !== t ? asPrinted : false,
           t,
         ];
@@ -1091,10 +1147,23 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
       "before",
       "after",
       "subject",
+      "through",
       "why",
       "file",
     ],
     literalOverrides().map(([path, o], k): Value[] => {
+      if ("pending" in o) {
+        return [
+          k + 1,
+          o.pending,
+          false,
+          "pending",
+          ...Array<F>(7).fill(false),
+          o.through,
+          o.why,
+          path,
+        ];
+      }
       if ("word" in o) {
         const parts = o.word.split("#");
         const item = (key: Exclude<keyof WordOverride, "word">): Value => {
@@ -1113,6 +1182,7 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
           item("before"),
           item("after"),
           item("subject"),
+          false,
           item("why"),
           path,
         ];
@@ -1122,6 +1192,7 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
         o.verse,
         false,
         "verse",
+        false,
         false,
         false,
         false,
