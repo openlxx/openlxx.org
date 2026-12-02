@@ -96,9 +96,9 @@
     - ["upon", 17]
     - ["the sea;", 18, 19]
     - ["this", 20]
+    - ["is", 21]
     - ["their", 22]
     - ["borders", 23]
-    - ["are", 21]
     - ["from", 24]
     - ["southwest.", [25, southwest, "λίψ"]]
 
@@ -118,6 +118,7 @@
     - ["And", 14]
     - ["their", 17]
     - ["borders", [15, absorbed], 16]
+    - ["[are]"]
     - ["from", 18]
     - ["north,", 19]
     - ["and", 20]
@@ -400,8 +401,8 @@
     - ["but", 10]
     - ["the name", 9, 11]
     - ["of Dabeir", [12, name, "Δαβείρ"]]
-    - ["the former", 14, 15]
-    - ["was,", 13]
+    - ["was", 13]
+    - ["the former,", 14, 15]
     - ["City", 16]
     - ["of letters.", [17, letter, "γράμμα"]]
 
@@ -508,7 +509,7 @@
   literal:
     - ["This", 1]
     - ["[is]"]
-    - ["inheritance", [2, absorbed], 3]
+    - ["the inheritance", 2, 3]
     - ["of tribe", 4]
     - ["of sons", 5]
     - ["of Ioudas.", 6]
@@ -871,6 +872,7 @@
     - ["City", 4]
     - ["of letters,", [5, letter, "γράμμα"]]
     - ["this", 6]
+    - ["[is]"]
     - ["Dabeir,", [7, name, "Δαβείρ"]]
 
 - verse: 50
@@ -1032,7 +1034,8 @@
   literal:
     - ["Kariathbaal,", [1, name, "Καριαθβάαλ"]]
     - ["this", 2]
-    - ["city", [3, absorbed], 4]
+    - ["[is]"]
+    - ["the city", 3, 4]
     - ["of Iareim,", [5, name, "Ἰαρείμ"]]
     - ["and", 6]
     - ["Sotheba,", [7, name, "Σωθηβά"]]

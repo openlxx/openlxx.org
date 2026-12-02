@@ -25,6 +25,7 @@
   status: draft
   literal:
     - ["And", 1]
+    - ["[there]"]
     - ["were", 2]
     - ["certain [ones]", [3, certain]]
     - ["saying,", 4]
@@ -50,6 +51,7 @@
   status: draft
   literal:
     - ["And", 1]
+    - ["[there]"]
     - ["are", 2]
     - ["certain [ones]", [3, certain]]
     - ["saying,", 4]
@@ -73,6 +75,7 @@
   status: draft
   literal:
     - ["And", 1]
+    - ["[there]"]
     - ["are", 2]
     - ["certain [ones]", [3, certain]]
     - ["saying,", 4]

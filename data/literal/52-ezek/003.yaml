@@ -149,8 +149,8 @@
     - ["all", 17]
     - ["the house", 18, 19]
     - ["of Israel", 20]
-    - ["strife-loving", [21, strife-loving, "φιλόνεικος"]]
     - ["are", 22]
+    - ["strife-loving", [21, strife-loving, "φιλόνεικος"]]
     - ["and", 23]
     - ["hard-hearted.", [24, hard-hearted, "σκληροκάρδιος"]]
 
@@ -192,9 +192,9 @@
     - ["their", 15]
     - ["face,", 14]
     - ["since", 16]
+    - ["he/she/it is", 19]
     - ["house", 17]
-    - ["exasperating", [18, exasperate, "παραπικραίνω"]]
-    - ["is.", 19]
+    - ["exasperating.", [18, exasperate, "παραπικραίνω"]]
 
 - verse: 10
   status: draft
@@ -269,6 +269,7 @@
     - ["of great", 13]
     - ["earthquake,", [12, earthquake, "σεισμός"]]
     - ["Blessed", 14]
+    - ["[is]"]
     - ["the glory", 15, 16]
     - ["of [the] lord", 17]
     - ["out of", 18]
@@ -631,9 +632,9 @@
     - ["reproving", [14, reprove, "ἐλέγχω"]]
     - ["man,", 13]
     - ["since", 15]
+    - ["he/she/it is", 18]
     - ["house", 16]
-    - ["exasperating", [17, exasperate, "παραπικραίνω"]]
-    - ["is.", 18]
+    - ["exasperating.", [17, exasperate, "παραπικραίνω"]]
 
 - verse: 27
   status: draft
@@ -663,6 +664,6 @@
     - ["the [one] disobeying", 23, 24]
     - ["disobey,", {cont: 25}]
     - ["since", 26]
+    - ["he/she/it is", 29]
     - ["house", 27]
-    - ["exasperating", [28, exasperate, "παραπικραίνω"]]
-    - ["is;", 29]
+    - ["exasperating;", [28, exasperate, "παραπικραίνω"]]

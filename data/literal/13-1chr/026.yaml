@@ -81,8 +81,8 @@
     - ["paternal", [12, absorbed], [14, attributive], [15, paternal, "πατρικός"]]
     - ["house,", 13]
     - ["because", [17, because]]
-    - ["mighty", 18]
-    - ["they were.", 19]
+    - ["they were", 19]
+    - ["mighty.", 18]
 
 - verse: 7
   status: draft
@@ -326,7 +326,8 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["distributions", [2, absorbed], 3]
+    - ["[are]"]
+    - ["the distributions", 2, 3]
     - ["of the gatekeepers", 4, [5, gatekeeper, "πυλωρός"]]
     - ["to the sons", 6, 7]
     - ["of Kaath", [8, name, "Καάθ"]]

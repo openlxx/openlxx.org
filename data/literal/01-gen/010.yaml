@@ -207,7 +207,7 @@
     - ["Chalach;", [10, name, "Χάλαχ"]]
     - ["this", 11]
     - ["[is]"]
-    - ["great", [12, absorbed], [14, attributive], 15]
+    - ["the great", 12, [14, attributive], 15]
     - ["city.", 13]
 
 - verse: 13
@@ -487,7 +487,7 @@
   literal:
     - ["These", 1]
     - ["[are]"]
-    - ["sons", [2, absorbed], 3]
+    - ["the sons", 2, 3]
     - ["of Sem", 4]
     - ["in", 5]
     - ["their", 8]

@@ -12,9 +12,6 @@
 - word: "pssol.4.12#7"
   tag: "N-GSF"
   why: "εἰς πρᾶξιν ἐπιθυμίας: genitive singular after πρᾶξιν, not an accusative plural."
-- word: "pssol.4.14#6"
-  subject: "[there]"
-  why: "ὅτι οὐκ ἔστιν ὁρῶν καὶ κρίνων: existential, \"[there] is not [one] seeing\"; \"he is not seeing\" made the speaker deny someone's sight."
 - word: "pssol.4.14#7"
   before: "[one]"
   why: "ὁρῶν with no article, the existential subject, as #6."
@@ -50,9 +47,6 @@
 - word: "pssol.5.6#1"
   sense: because
   why: "ὅτι gives the reason (man's portion is from God)."
-- word: "pssol.5.6#7"
-  before: "[are]"
-  why: "ἄνθρωπος καὶ ἡ μερὶς αὐτοῦ παρὰ σοῦ: verbless; the clause does not read without it."
 - word: "pssol.5.6#14"
   tag: "V-AAN"
   why: "τοῦ πλεονάσαι: the articular aorist infinitive, not the optative."
@@ -68,9 +62,6 @@
 - word: "pssol.5.14#4"
   sense: because
   why: "ὅτι gives the reason God will hear."
-- word: "pssol.5.14#5"
-  after: "[is]"
-  why: "τίς χρηστὸς καὶ ἐπιεικής: verbless question; \"who kindhearted\" does not read."
 - word: "pssol.5.11#15"
   sense: rising
   why: "εἰς ἀνατολὴν χλόης: the springing up of green growth, not the east."
@@ -90,12 +81,6 @@
 - word: "pssol.5.22#5"
   sense: because
   why: "ὅτι gives the reason for the blessing."
-- word: "pssol.5.22#6"
-  after: "[is]"
-  why: "αὐτὸς βασιλεὺς ἡμῶν: verbless; \"he our king\" does not read."
-- word: "pssol.4.26#2"
-  english: "the [ones]"
-  why: "μακάριοι οἱ φοβούμενοι: the article makes the participle a noun, \"Happy the [ones] fearing\"; read as attributive to μακάριοι it was dropped (\"Happy fearing\")."
 - verse: "pssol.4.9"
   why: "Works around two rule faults: the nominative plural adjective ὅσιοι after the optative is its subject but was not moved (\"may they justify devout the decision\" read devout as the object), and the accusative ἁμαρτωλούς after the passive ἐξαίρεσθαι is the infinitive's subject (\"in being uplifted sinful\" read the devout as uplifted)."
   literal:
@@ -148,9 +133,6 @@
 - word: "pssol.9.4#1"
   sense: because
   why: "ὅτι gives the reason God is justified (9:3)."
-- word: "pssol.9.4#2"
-  after: "[are]"
-  why: "σὺ κριτὴς δίκαιος: verbless; \"you righteous judge\" does not read."
 - verse: "pssol.9.5"
   why: "πᾶς ποιῶν ἄδικα is the subject phrase; the rules moved πᾶς ποιῶν before the verb and left its object ἄδικα after it, so \"will not hide ... unrighteous\" read as the verb's object. Rule fault: a subject participle's object should move with it."
   literal:
@@ -164,21 +146,12 @@
     - ["from", 4]
     - ["your", 7]
     - ["knowledge,", [5, absorbed], 6]
-- word: "pssol.9.6#5"
-  after: "[are]"
-  why: "αἱ δικαιοσύναι τῶν ὁσίων σου ἐνώπιόν σου: verbless; the clause does not read without a verb."
-- word: "pssol.9.7#2"
-  after: "[are]"
-  why: "τὰ ἔργα ἡμῶν ἐν ἐκλογῇ: verbless; \"Our works in selection\" does not read."
 - word: "pssol.9.7#16"
   english: "by works"
   why: "ἔργοις χειρῶν ἡμῶν: dative of means, \"by works of our hands\"; \"to works\" said they are the recipient."
 - word: "pssol.9.9#13"
   after: "[is]"
   why: "αὐτὸς αἴτιος τῆς ψυχῆς: verbless; \"he responsible\" does not read."
-- word: "pssol.9.10#4"
-  after: "[are]"
-  why: "τὰ κρίματα Κυρίου ἐν δικαιοσύνῃ: verbless."
 - word: "pssol.9.11#1"
   english: "To whom"
   why: "τίνι asks after persons: the answer is τοῖς ἐπικαλουμένοις \"the [ones] calling upon\"."
@@ -209,9 +182,6 @@
 - word: "pssol.9.16#3"
   after: "[are]"
   why: "σὺ ὁ θεός: verbless, \"you [are] God\", answered by ἡμεῖς λαός σου."
-- word: "pssol.9.16#7"
-  after: "[are]"
-  why: "ἡμεῖς λαός σου: verbless."
 - word: "pssol.9.16#30"
   sense: attack
   why: "ἐπιθῶνται ἡμῖν: the middle with a dative is to set upon, attack (the form row's \"attempt\" is for the middle with an infinitive, Gen 11:6)."
@@ -231,18 +201,9 @@
 - word: "pssol.10.1#14"
   subject: "he/she/it"
   why: "ἐκυκλώθη follows a relative clause whose subject is ὁ κύριος; with no pronoun \"the Lord remembered ..., and was led around\" made the Lord the one led around."
-- word: "pssol.10.2#8"
-  after: "[is]"
-  why: "χρηστὸς γὰρ ὁ κύριος: verbless."
 - word: "pssol.10.3#4"
   after: "[ones]"
   why: "δικαίων: the adjective as a noun; \"ways of righteous\" does not read."
-- word: "pssol.10.5#3"
-  after: "[is]"
-  why: "ἡ μαρτυρία ἐν νόμῳ: verbless."
-- word: "pssol.10.5#10"
-  after: "[is]"
-  why: "ἡ μαρτυρία Κυρίου ἐπὶ ὁδούς: verbless."
 - word: "pssol.10.6#13"
   lemma: "αἰνέω"
   tag: "V-FAI-3S"
@@ -319,26 +280,9 @@
 - word: "pssol.6.1#9"
   after: "[is]"
   why: "ἡ καρδία αὐτοῦ ἑτοίμη: verbless relative clause, \"his heart ready to call upon\" does not read."
-- verse: "pssol.6.3"
-  why: "Κυρίου θεοῦ αὐτοῦ: θεοῦ is in apposition, \"[the] Lord his God\"; the rules gave \"[the] Lord of his God\" (says God has a Lord; rule fault as ps.89.17). καὶ πεφυλαγμένα ἔργα ...: verbless, \"[are]\" supplied."
-  literal:
-    - ["His/its", 3]
-    - ["ways", [1, absorbed], 2]
-    - ["are steered", [4, steer, "κατευθύνω"]]
-    - ["by", [5, by]]
-    - ["[the]"]
-    - ["lord,", 6]
-    - ["and", 7]
-    - ["guarded", [8, guard, "φυλάσσω"]]
-    - ["[are]"]
-    - ["works", 9]
-    - ["of his", 11]
-    - ["hands", 10]
-    - ["by", [12, by]]
-    - ["[the]"]
-    - ["lord", 13]
-    - ["his", 15]
-    - ["God.", 14]
+- word: "pssol.6.3#8"
+  after: "[are]"
+  why: "πεφυλαγμένα: [are] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - word: "pssol.6.5#11"
   subject: ""
   why: "ἡ ψυχὴ αὐτοῦ is the subject of πτοηθήσεται, standing before it; no second \"he/she/it\"."
@@ -369,18 +313,12 @@
 - word: "pssol.7.4#10"
   sense: because
   why: "ὅτι σὺ ἐλεήμων: the reason."
-- word: "pssol.7.4#11"
-  after: "[are]"
-  why: "σὺ ἐλεήμων: verbless, \"you merciful\" does not read."
 - word: "pssol.7.6#6"
   tag: "N-NSN"
   why: "ἔθνος is the subject of ἰσχύσει (\"nation will not have strength\"); read as accusative the rules added \"he/she/it\" and left \"nation\" hanging."
 - word: "pssol.7.6#7"
   sense: because
   why: "ὅτι σὺ ὑπερασπιστὴς ἡμῶν: the reason."
-- word: "pssol.7.6#8"
-  after: "[are]"
-  why: "σὺ ὑπερασπιστὴς ἡμῶν: verbless, \"you our protector\" does not read."
 - word: "pssol.7.7#7"
   tag: "V-FDI-2S"
   why: "σὺ ἐπακούσῃ: future middle second singular, parallel to ἐπικαλεσόμεθα (\"you will listen\"), not the aorist subjunctive third singular."
@@ -451,9 +389,6 @@
 - word: "pssol.8.32#1"
   sense: because
   why: "ὅτι gives the reason for justifying God's name (8:31)."
-- word: "pssol.8.32#2"
-  after: "[are]"
-  why: "σὺ ὁ θεὸς τῆς δικαιοσύνης: verbless, \"you God of the righteousness\" does not read."
 - word: "pssol.8.35#1"
   sense: because
   why: "ὅτι gives the reason for the plea of 8:33-34."
@@ -476,9 +411,6 @@
     - ["[one]"]
     - ["not", 13]
     - ["being.", 14]
-- word: "pssol.8.37#2"
-  after: "[are]"
-  why: "καὶ σὺ ὁ θεὸς ἡμῶν ἀπ’ ἀρχῆς: verbless, does not read without the copula."
 - word: "pssol.8.37#10"
   after: "[is]"
   why: "καὶ ἐπὶ σὲ ἡ ἐλπὶς ἡμῶν: verbless, \"upon you our hope\" does not read."
@@ -535,9 +467,6 @@
 - word: "pssol.14.2#14"
   tag: "N-NPN"
   why: "τὰ ξύλα τῆς ζωῆς stands beside ὁ παράδεισος, nominative."
-- word: "pssol.14.2#17"
-  before: "[are]"
-  why: "Verbless clause: the paradise, the trees of life, are his devout."
 - word: "pssol.14.3#4"
   before: "[is]"
   why: "Verbless clause: ἡ φυτεία αὐτῶν ἐρριζωμένη, the participle the predicate."
@@ -582,18 +511,12 @@
 - word: "pssol.15.8#3"
   tag: "N-NSN"
   why: "τὸ σημεῖον is the subject of the verbless clause."
-- word: "pssol.15.8#6"
-  before: "[is]"
-  why: "Verbless clause: τὸ σημεῖον τοῦ θεοῦ ἐπὶ δικαίους."
 - word: "pssol.15.8#15"
   before: "[are]"
   why: "Verbless clause: λιμὸς καὶ ῥομφαία καὶ θάνατος ἀπὸ δικαίων μακράν."
 - word: "pssol.15.10#3"
   tag: "N-NSN"
   why: "τὸ σημεῖον is the subject of the verbless clause, nominative."
-- word: "pssol.15.10#5"
-  after: "[is]"
-  why: "Verbless clause: τὸ γὰρ σημεῖον τῆς ἀπωλείας ἐπὶ τοῦ μετώπου αὐτῶν."
 - word: "pssol.15.11#5"
   after: "[is]"
   why: "Verbless clause: ἡ κληρονομία τῶν ἁμαρτωλῶν ἀπώλεια καὶ σκότος."
@@ -630,9 +553,6 @@
 - word: "pssol.16.13#1"
   sense: because
   why: "ὅτι gives the reason."
-- word: "pssol.16.14#12"
-  before: "[is]"
-  why: "Verbless clause: ἡ δοκιμασία σου ἐν σαρκὶ αὐτοῦ."
 # Psalms of Solomon 4 (more)
 - word: "pssol.4.3#16"
   sense: variety
@@ -778,18 +698,12 @@
 - word: "pssol.2.33#14"
   before: "[is]"
   why: "ὅτι ὁ θεὸς μέγας: verbless; \"that God great\" does not read."
-- word: "pssol.2.34#1"
-  after: "[is]"
-  why: "αὐτὸς βασιλεὺς ἐπὶ τῶν οὐρανῶν: verbless."
 - word: "pssol.2.34#10"
   sense: rule
   why: "κρίνων βασιλεῖς καὶ ἀρχάς: rulers beside kings, not beginnings."
 - word: "pssol.2.35#17"
   english: "him/it"
   why: "αὐτόν is the one of 2:34 (αὐτὸς βασιλεύς), not αἰῶνος; the open form."
-- word: "pssol.2.37#13"
-  after: "[is]"
-  why: "τὸ ἔλεος Κυρίου ἐπὶ τοὺς φοβουμένους αὐτόν: verbless."
 - word: "pssol.2.40#4"
   after: "[is]"
   why: "ὅτι χρηστὸς ὁ κύριος: verbless; \"kindhearted the Lord [is]\" keeps the Greek order."
@@ -1027,15 +941,9 @@
     - ["[the]"]
     - ["lord.", 9]
 # Psalms of Solomon 17
-- word: "pssol.17.1#9"
-  after: "[are]"
-  why: "σὺ βασιλεὺς ἡμῶν: verbless; \"you our king\" does not read."
 - word: "pssol.17.1#17"
   sense: because
   why: "ὅτι gives the reason: in God our soul boasts."
-- word: "pssol.17.2#2"
-  after: "[is]"
-  why: "τίς ὁ χρόνος ζωῆς ἀνθρώπου: a verbless question; \"who the time of life\" does not read."
 - word: "pssol.17.2#14"
   sense: also
   why: "κατὰ τὸν χρόνον αὐτοῦ καὶ ἡ ἐλπίς: adverbial \"also\" (as his time, so also his hope), not joining two phrases."
@@ -1049,9 +957,6 @@
 - word: "pssol.17.11#12"
   sense: let-stay
   why: "οὐκ ἀφῆκεν αὐτῶν ἕνα: left none of them remaining, not \"forgave\"."
-- word: "pssol.17.12#1"
-  after: "[is]"
-  why: "πιστὸς ὁ κύριος: verbless; \"faithful the Lord\" does not read."
 - word: "pssol.17.16#8"
   sense: also
   why: "καθὼς καὶ τὰ ἔθνη: \"just as also the nations\"; \"just as and\" does not read."
@@ -1101,9 +1006,6 @@
   lemma: "κατάγνυμι"
   tag: "V-FAI-3S"
   why: "κατάξει γῆν τῷ λόγῳ τοῦ στόματος αὐτοῦ: future of κατάγνυμι, he will break the earth with his word; κατάγω \"bring down\" (also κατάξει) does not fit the dative of means. Unsure: both futures are spelled so."
-- word: "pssol.17.41#2"
-  after: "[is]"
-  why: "καὶ αὐτὸς καθαρὸς ἀπὸ ἁμαρτίας: verbless; \"and he clean from sin\" does not read."
 - word: "pssol.17.41#13"
   sense: remove
   why: "ἐξᾶραι ἁμαρτωλούς: to take away sinners, not \"uplift\" them."
@@ -1122,9 +1024,6 @@
 - word: "pssol.17.48#9"
   tag: "A-ASN"
   why: "χρυσίον ... τίμιον: neuter, agreeing with χρυσίον."
-- word: "pssol.17.50#2"
-  english: "the [ones]"
-  why: "μακάριοι οἱ γενόμενοι: the article makes the participle a noun, the subject; it was taken as attributive to μακάριοι and dropped (as 4:26)."
 - word: "pssol.17.50#10"
   english: "good [things]"
   why: "τὰ ἀγαθὰ Ἰσραήλ: the good things of Israel; the name is no noun of the adjective."
@@ -1158,9 +1057,6 @@
 - word: "pssol.18.6#15"
   tag: "A-GSM"
   why: "χριστοῦ αὐτοῦ: the anointed one, masculine."
-- word: "pssol.18.7#2"
-  english: "the [ones]"
-  why: "μακάριοι οἱ γενόμενοι: as 17:50."
 - word: "pssol.18.7#9"
   english: "good [things]"
   why: "τὰ ἀγαθὰ Κυρίου: the good things of the Lord."

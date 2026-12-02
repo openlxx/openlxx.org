@@ -85,6 +85,7 @@
   status: draft
   literal:
     - ["they", 1]
+    - ["[were]"]
     - ["in", 2]
     - ["house", 3]
     - ["of Michaias.", [4, name, "Μιχαίας"]]
@@ -306,6 +307,7 @@
     - ["hand,", 20]
     - ["place", 22]
     - ["where", 23]
+    - ["[there]"]
     - ["is not", 24, 25]
     - ["there", 26]
     - ["deficiency", 27]
@@ -692,8 +694,8 @@
     - ["Michaias", [11, name, "Μιχαίας"]]
     - ["saw", 10]
     - ["that", 12]
-    - ["mightier", [13, mighty, "δυνατός"]]
     - ["they are", 14]
+    - ["mightier", [13, mighty, "δυνατός"]]
     - ["beyond", 15]
     - ["him,", 16]
     - ["and", 17]
@@ -744,8 +746,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the [one] delivering", 4, 5]
-    - ["was not,", 2, 3]
+    - ["[there]"]
+    - ["was not", 2, 3]
+    - ["the [one] delivering,", 4, 5]
     - ["because", [6, because]]
     - ["far off", 7]
     - ["he/she/it is", 8]

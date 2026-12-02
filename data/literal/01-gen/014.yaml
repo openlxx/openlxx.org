@@ -205,6 +205,7 @@
     - ["the four", 17, 18]
     - ["these", 19]
     - ["kings", 20]
+    - ["[are]"]
     - ["to", [21, to]]
     - ["the five.", 22, 23]
 
@@ -396,9 +397,9 @@
     - ["the valley", 24, [25, valley, "κοιλάς"]]
     - ["Saue;", [26, unrendered], [27, name, "Σαυή"]]
     - ["this", 28]
+    - ["was", 29]
     - ["the plain", 30, [31, plain, "πεδίον"]]
-    - ["of king", 32]
-    - ["was.", 29]
+    - ["of king.", 32]
 
 - verse: 18
   status: draft

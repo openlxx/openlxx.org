@@ -579,6 +579,7 @@
     - ["and", 8]
     - ["upon", 9]
     - ["the high", 10, 11]
+    - ["[places]"]
     - ["setting", [12, set-up, "ἵστημι"]]
     - ["me", 13]
     - ["up;", {cont: 12}]
@@ -704,8 +705,9 @@
   literal:
     - ["They shouted,", [1, shout, "κράζω"]]
     - ["and", 2]
-    - ["the [one] saving", 5, [6, save, "σῴζω"]]
-    - ["was not;", 3, 4]
+    - ["[there]"]
+    - ["was not", 3, 4]
+    - ["the [one] saving;", 5, [6, save, "σῴζω"]]
     - ["to", [7, to]]
     - ["[the]"]
     - ["lord,", 8]
@@ -810,6 +812,7 @@
   literal:
     - ["my", 3]
     - ["deliverer", [1, absorbed], [2, deliverer, "ῥύστης"]]
+    - ["[is]"]
     - ["out of", 4]
     - ["wrathful", [6, wrathful, "ὀργίλος"]]
     - ["enemies;", 5]

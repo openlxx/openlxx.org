@@ -392,8 +392,8 @@
 - verse: 18
   status: draft
   literal:
-    - ["Vain", 1]
-    - ["they are,", 2]
+    - ["They are", 2]
+    - ["vain,", 1]
     - ["works", 3]
     - ["made sport of,", [4, make-sport-of, "μωκάομαι"]]
     - ["in", 5]
@@ -538,6 +538,7 @@
   literal:
     - ["Behold", [1, behold]]
     - ["I", 2]
+    - ["[am]"]
     - ["to", [3, to]]
     - ["you,", 4]
     - ["the mountain", 5, 6]
@@ -991,8 +992,7 @@
     - ["go", 4]
     - ["and", 5]
     - ["do not stand;", 6, [7, stand, "ἵστημι"]]
-    - ["the [ones]", 8]
-    - ["from afar,", 9]
+    - ["the [ones] from afar,", 8, 9]
     - ["remember", 10]
     - ["the lord,", 11, 12]
     - ["and", 13]

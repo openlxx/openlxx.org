@@ -80,6 +80,7 @@
   literal:
     - ["Except", 1]
     - ["the high", 2, 3]
+    - ["[places]"]
     - ["he/she/it did not set out;", 4, [5, set-out, "ἐξαίρω"]]
     - ["further", 6]
     - ["the people", 7, 8]
@@ -87,7 +88,8 @@
     - ["and", 10]
     - ["they were burning incense", [11, burn-incense, "θυμιάω"]]
     - ["in", 12]
-    - ["the high.", 13, 14]
+    - ["the high", 13, 14]
+    - ["[places]."]
 
 - verse: 5
   status: draft

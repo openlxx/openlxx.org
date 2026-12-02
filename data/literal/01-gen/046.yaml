@@ -154,6 +154,7 @@
     - ["the sons", 3, 4]
     - ["of his", 7]
     - ["sons", [5, absorbed], 6]
+    - ["[were]"]
     - ["with", 8]
     - ["him,", 9]
     - ["daughters", 10]
@@ -296,6 +297,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["sons", 2]
     - ["of Leia,", [3, name, "Λεία"]]
     - ["whom", 4]
@@ -364,6 +366,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["sons", 2]
     - ["of Zelpha,", [3, name, "Ζέλφα"]]
     - ["whom", 4]
@@ -476,6 +479,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["sons", 2]
     - ["of Rhachel", 3]
     - ["whom", 4]
@@ -512,6 +516,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["sons", 2]
     - ["of Balla,", [3, bilhah, "Βάλλα"]]
     - ["whom", 4]

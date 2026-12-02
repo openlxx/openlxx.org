@@ -74,7 +74,8 @@
   literal:
     - ["And", 1]
     - ["these", 2]
-    - ["words", [3, absorbed], 4]
+    - ["[are]"]
+    - ["the words", 3, 4]
     - ["which", 5]
     - ["[the]"]
     - ["lord", 7]
@@ -96,7 +97,8 @@
     - ["you will hear;", 6]
     - ["fear,", 7]
     - ["and", 8]
-    - ["[there] is not", 9, 10]
+    - ["[there]"]
+    - ["is not", 9, 10]
     - ["peace.", 11]
 
 - verse: 6
@@ -210,7 +212,8 @@
 - verse: 13
   status: draft
   literal:
-    - ["[there] is not", 1, 2]
+    - ["[there]"]
+    - ["is not", 1, 2]
     - ["[one]"]
     - ["judging", 3]
     - ["your", 5]

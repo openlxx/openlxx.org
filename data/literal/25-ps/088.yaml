@@ -121,8 +121,7 @@
     - ["fearful", [9, fearful, "φοβερός"]]
     - ["upon", 10]
     - ["all", 11]
-    - ["the [ones]", 12]
-    - ["all around", [13, all-around, "περικύκλῳ"]]
+    - ["the [ones] all around", 12, [13, all-around, "περικύκλῳ"]]
     - ["of him.", 14]
 
 - verse: 9
@@ -141,6 +140,7 @@
     - ["and", 12]
     - ["your", 15]
     - ["truth", [13, absorbed], 14]
+    - ["[is]"]
     - ["round about", 16]
     - ["of you.", 17]
 
@@ -246,6 +246,7 @@
   status: draft
   literal:
     - ["Happy", 1]
+    - ["[is]"]
     - ["the people", 2, 3]
     - ["knowing", [4, attributive], 5]
     - ["yell;", [6, yell, "ἀλαλαγμός"]]
@@ -788,6 +789,7 @@
   status: draft
   literal:
     - ["Blessed", 1]
+    - ["[is]"]
     - ["[the]"]
     - ["lord", 2]
     - ["into", 3]

@@ -35,7 +35,8 @@
   status: draft
   literal:
     - ["Happy", 1]
-    - ["the [ones] guarding", [2, attributive], 3]
+    - ["[are]"]
+    - ["the [ones] guarding", 2, 3]
     - ["judgment", 4]
     - ["and", 5]
     - ["making", 6]
@@ -684,6 +685,7 @@
   status: draft
   literal:
     - ["Blessed", 1]
+    - ["[is]"]
     - ["the lord God", 2, 3, 4]
     - ["of Israel", 5]
     - ["from", 6]

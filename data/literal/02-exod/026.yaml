@@ -408,8 +408,7 @@
   literal:
     - ["And", 1]
     - ["out of", 2]
-    - ["the [things]", 3]
-    - ["behind", 4]
+    - ["the [things] behind", 3, 4]
     - ["the tent", 5, 6]
     - ["according to", 7]
     - ["the part", 8, 9]

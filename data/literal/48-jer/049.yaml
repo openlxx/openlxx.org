@@ -108,7 +108,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["he/she/it will be", 2]
+    - ["it will be", 2]
     - ["upon", 3]
     - ["last", 4]
     - ["of the days", 5, 6]
@@ -142,7 +142,8 @@
     - ["[the]"]
     - ["lord", 5]
     - ["says,", 4]
-    - ["Is not", 6, 7]
+    - ["[There]"]
+    - ["is not", 6, 7]
     - ["further", 8]
     - ["wisdom", 9]
     - ["in", 10]
@@ -637,8 +638,9 @@
     - ["into", 17]
     - ["his", 19]
     - ["face;", 18]
-    - ["the [one] gathering", 22, 23]
-    - ["is not.", 20, 21]
+    - ["[there]"]
+    - ["is not", 20, 21]
+    - ["the [one] gathering.", 22, 23]
 
 - verse: 28
   status: draft

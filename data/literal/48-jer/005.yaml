@@ -85,8 +85,8 @@
     - ["I", 2]
     - ["said,", 3]
     - ["Perhaps", 4]
-    - ["poor", 5]
-    - ["they are,", 6]
+    - ["they are", 6]
+    - ["poor,", 5]
     - ["since", 7]
     - ["they were not able,", 8, [9, be-able, "δύναμαι"]]
     - ["that", 10]
@@ -402,7 +402,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it will be", 2]
+    - ["it will be", 2]
     - ["in", 3]
     - ["those", 6]
     - ["days,", [4, absorbed], 5]

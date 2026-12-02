@@ -8,7 +8,8 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["words", [2, absorbed], 3]
+    - ["[are]"]
+    - ["the words", 2, 3]
     - ["which", 4]
     - ["Moyses", 6]
     - ["spoke", 5]
@@ -375,8 +376,8 @@
     - ["the utterance", 26, 27]
     - ["which", 28]
     - ["ever", 29]
-    - ["hard", 30]
     - ["be", 31]
+    - ["hard", 30]
     - ["from", 32]
     - ["you,", 33]
     - ["you will bring", [34, bring-up, "ἀναφέρω"]]
@@ -561,6 +562,7 @@
     - ["and", 16]
     - ["were saying,", 17]
     - ["Good", 18]
+    - ["[is]"]
     - ["the land", 19, [20, land]]
     - ["which", 21]
     - ["the lord our God", 22, 23, 24, 25]

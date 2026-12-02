@@ -43,10 +43,10 @@
     - ["say", 10]
     - ["to my", 13]
     - ["soul,", [11, absorbed], 12]
-    - ["Your", 15]
-    - ["safety", 14]
     - ["I", 16]
-    - ["am.", 17]
+    - ["am", 17]
+    - ["your", 15]
+    - ["safety.", 14]
 
 - verse: 4
   status: draft
@@ -60,7 +60,7 @@
     - ["be abashed,", {cont: 3}]
     - ["may they turn back", [9, turn-back, "ἀποστρέφω"]]
     - ["into", 10]
-    - ["the behind", 11, 12]
+    - ["the [things] behind", 11, 12]
     - ["and", 13]
     - ["may", [14, put-to-shame, "καταισχύνω"]]
     - ["the [ones] reckoning", 15, [16, reckon, "λογίζομαι"]]

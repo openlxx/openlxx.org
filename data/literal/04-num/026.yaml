@@ -116,6 +116,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["clans", [2, clan, "δῆμος"]]
     - ["of Rhouben;", 3]
     - ["and", 4]
@@ -234,6 +235,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["clans", [2, clan, "δῆμος"]]
     - ["of Symeon", 3]
     - ["out of", 4]
@@ -302,6 +304,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["clans", [2, clan, "δῆμος"]]
     - ["to Ioudas", [3, unrendered], 4]
     - ["according to", 5]
@@ -344,6 +347,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["clans", [2, clan, "δῆμος"]]
     - ["of Issachar", 3]
     - ["out of", 4]
@@ -378,6 +382,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["clans", [2, clan, "δῆμος"]]
     - ["of Zaboulon", 3]
     - ["out of", 4]
@@ -430,6 +435,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["clans", [2, clan, "δῆμος"]]
     - ["of sons", 3]
     - ["of Gad", 4]
@@ -485,6 +491,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["clans", [2, clan, "δῆμος"]]
     - ["of Aser", 3]
     - ["out of", 4]
@@ -530,6 +537,7 @@
   literal:
     - ["And", 1]
     - ["these", 2]
+    - ["[are]"]
     - ["sons", 3]
     - ["of Galaad;", [4, name, "Γαλαάδ"]]
     - ["Achiezer,", [5, name, "Ἀχιέζερ"]]
@@ -591,6 +599,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["clans", [2, clan, "δῆμος"]]
     - ["of Manasse", 3]
     - ["out of", 4]
@@ -608,6 +617,7 @@
   literal:
     - ["And", 1]
     - ["these", 2]
+    - ["[are]"]
     - ["sons", 3]
     - ["of Ephraim;", 4]
     - ["to Soutala,", [5, unrendered], [6, name, "Σουτάλα"]]
@@ -621,6 +631,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["sons", 2]
     - ["of Soutala;", [3, name, "Σουτάλα"]]
     - ["to Eden,", [4, unrendered], [5, name, "Ἐδέν"]]
@@ -631,6 +642,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["clans", [2, clan, "δῆμος"]]
     - ["of Ephraim", 3]
     - ["out of", 4]
@@ -643,6 +655,7 @@
     - ["and", 11]
     - ["five hundred;", [12, five-hundred, "πεντακόσιοι"]]
     - ["these", 13]
+    - ["[are]"]
     - ["clans", [14, clan, "δῆμος"]]
     - ["of sons", 15]
     - ["of Ioseph", 16]
@@ -690,6 +703,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["sons", 2]
     - ["of Beniamin", 3]
     - ["according to", 4]
@@ -718,6 +732,7 @@
     - ["clan", 9]
     - ["Samei;", [10, unrendered], [11, name, "Σαμεί"]]
     - ["these", 12]
+    - ["[are]"]
     - ["clans", [13, clan, "δῆμος"]]
     - ["of Dan", [14, name, "Δάν"]]
     - ["according to", 15]
@@ -769,6 +784,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["clans", [2, clan, "δῆμος"]]
     - ["of Nephthalei", [3, name, "Νεφθαλεί"]]
     - ["out of", 4]
@@ -783,7 +799,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["inspection", [2, absorbed], [3, inspection, "ἐπίσκεψις"]]
+    - ["[is]"]
+    - ["the inspection", 2, [3, inspection, "ἐπίσκεψις"]]
     - ["of sons", 4]
     - ["of Israel,", 5]
     - ["six hundred", [6, six-hundred, "ἑξακόσιοι"]]
@@ -884,6 +901,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["clans", [2, clan, "δῆμος"]]
     - ["of sons", 3]
     - ["of Leui;", 4]
@@ -1000,7 +1018,8 @@
   literal:
     - ["And", 1]
     - ["this", 2]
-    - ["inspection", [3, absorbed], [4, inspection, "ἐπίσκεψις"]]
+    - ["[is]"]
+    - ["the inspection", 3, [4, inspection, "ἐπίσκεψις"]]
     - ["of Moyses", 5]
     - ["and", 6]
     - ["Eleazar", 7]
@@ -1023,6 +1042,7 @@
     - ["and", 1]
     - ["in", 2]
     - ["these", 3]
+    - ["[there]"]
     - ["was not", 4, 5]
     - ["human", 6]
     - ["of the [ones] inspected", 7, [8, inspect, "ἐπισκέπτομαι"]]

@@ -329,7 +329,7 @@
     - ["Charmi;", [16, name, "Χαρμί"]]
     - ["this", 17]
     - ["[is]"]
-    - ["kindred", [18, absorbed], [19, kindred, "συγγένεια"]]
+    - ["the kindred", 18, [19, kindred, "συγγένεια"]]
     - ["of Rhouben.", 20]
 
 - verse: 15
@@ -353,7 +353,7 @@
     - ["Phoinissa;", [17, unrendered], [18, name, "Φοίνισσα"]]
     - ["these", 19]
     - ["[are]"]
-    - ["families", [20, absorbed], 21]
+    - ["the families", 20, 21]
     - ["of the sons", 22, 23]
     - ["of Symeon.", 24]
 
@@ -532,7 +532,7 @@
     - ["Abiasar;", [8, name, "Ἀβιασάρ"]]
     - ["these", 9]
     - ["[are]"]
-    - ["geneses", [10, absorbed], [11, genesis, "γένεσις"]]
+    - ["the geneses", 10, [11, genesis, "γένεσις"]]
     - ["of Kore.", 12]
 
 - verse: 25

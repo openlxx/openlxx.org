@@ -216,8 +216,8 @@
     - ["mother", 19]
     - ["badly", 21]
     - ["he/she/it said,", 22]
-    - ["liable", 23]
-    - ["he will be.", 24]
+    - ["he will be", 24]
+    - ["liable.", 23]
 
 - verse: 10
   status: draft
@@ -276,8 +276,8 @@
     - ["be put to death;", {cont: 9}]
     - ["for", 12]
     - ["they have acted ungodly,", [11, act-ungodly, "ἀσεβέω"]]
-    - ["liable", 13]
-    - ["they are.", 14]
+    - ["they are", 14]
+    - ["liable.", 13]
 
 - verse: 13
   status: draft
@@ -294,8 +294,8 @@
     - ["both", 11]
     - ["made;", 10]
     - ["let them be put to death,", [12, put-to-death, "θανατόω"]]
-    - ["liable", 13]
-    - ["they are.", 14]
+    - ["they are", 14]
+    - ["liable.", 13]
 
 - verse: 14
   status: draft
@@ -361,8 +361,8 @@
     - ["the livestock;", 16, 17]
     - ["by death", 18]
     - ["let him/her/it be put to death,", [19, put-to-death, "θανατόω"]]
-    - ["liable", 20]
-    - ["they are.", 21]
+    - ["they are", 21]
+    - ["liable.", 20]
 
 - verse: 17
   status: draft
@@ -652,5 +652,5 @@
     - ["with stones", 15]
     - ["stone", [16, stone, "λιθοβολέω"]]
     - ["them,", 17]
-    - ["liable", 18]
-    - ["they are.", 19]
+    - ["they are", 19]
+    - ["liable.", 18]

@@ -32,8 +32,9 @@
     - ["and", 8]
     - ["rest,", 9]
     - ["and", 10]
-    - ["the [one] pursuing", 13, 14]
-    - ["will not be;", 11, 12]
+    - ["[there]"]
+    - ["will not be", 11, 12]
+    - ["the [one] pursuing;", 13, 14]
 
 - verse: 3
   status: draft
@@ -147,9 +148,9 @@
   literal:
     - ["On that", 3]
     - ["day", [1, absorbed], 2]
-    - ["having relied", [4, rely]]
     - ["the human", 6, 7]
     - ["will be", 5]
+    - ["having relied", [4, rely]]
     - ["upon", 8]
     - ["the [one] having made", 9, 10]
     - ["him,", 11]

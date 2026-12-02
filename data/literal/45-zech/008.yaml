@@ -350,7 +350,7 @@
   literal:
     - ["These", 1]
     - ["[are]"]
-    - ["the words", [2, absorbed], 3]
+    - ["the words", 2, 3]
     - ["which", 4]
     - ["you will make;", 5]
     - ["speak", 6]

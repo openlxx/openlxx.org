@@ -145,7 +145,8 @@
   status: draft
   literal:
     - ["Because", [1, because]]
-    - ["[there] is not", 2, 3]
+    - ["[there]"]
+    - ["is not", 2, 3]
     - ["in", 4]
     - ["their", 7]
     - ["mouth", [5, absorbed], 6]

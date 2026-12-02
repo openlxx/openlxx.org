@@ -51,7 +51,8 @@
   literal:
     - ["And", 1]
     - ["these", 2]
-    - ["rulers", [3, absorbed], 4]
+    - ["[are]"]
+    - ["the rulers", 3, 4]
     - ["of the country", 5, 6]
     - ["who", 7]
     - ["sat", 8]
@@ -151,6 +152,7 @@
   literal:
     - ["And", 1]
     - ["these", 2]
+    - ["[are]"]
     - ["sons", 3]
     - ["of Beniamin;", 4]
     - ["Selo", [5, name, "Σηλώ"]]
@@ -417,6 +419,7 @@
     - ["And", 1]
     - ["the sons", 2, 3]
     - ["of Beniamin", 4]
+    - ["[are]"]
     - ["from", 5]
     - ["Gala,", [6, name, "Γάλα"]]
     - ["Machamas.", [7, name, "Μαχαμάς"]]

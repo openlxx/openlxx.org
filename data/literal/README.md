@@ -360,12 +360,17 @@ lord").
 - After a subordinator (ἵνα, ἐάν, εἰ, ὅπως, ὅτι, the article of an
   infinitive ...) or οὐ/οὐδέ it stays "not".
 
-**Supplied words** (rule 16a: stiff is fine): the generator supplies only
-`[one]`/`[ones]`/`[thing]`/`[things]` after an article with a participle or
-preposition and no noun ("the [one] encircling"), and `[the]` before
-anarthrous κύριος. No other articles or linking verbs: "In beginning",
-"darkness over the abyss". An override adds `[is]`, `[it was]` or `[a]` only
-where a verse does not read without it.
+**Supplied words** (rule 16a: stiff is fine; changed by the owner on
+2026-12-02, #72 Q7: "supply it"): the generator supplies
+`[one]`/`[ones]`/`[thing]`/`[things]` after an article with a participle,
+preposition or adverb of place and no noun ("the [one] encircling", "the
+[things] behind"), "[places]" after τὰ ὑψηλά, `[the]` before anarthrous
+κύριος, a linking verb `[am]`/`[is]`/`[are]`/`[was]`/`[were]` in a clause
+the Greek leaves verbless, and `[there]` for an existential εἰμί; the rules
+are under "Added for the predicate faults" below. No other articles: "In
+beginning". An override adds `[is]`, `[it was]` or `[a]` where the rules
+miss a verse that does not read without it; a clause with an override's
+linking word gets none by rule.
 
 **Not bracketed, because a Greek ending says them** (as in the hand drafts):
 subject pronouns from verb endings; case helpers for a genitive ("of") or
@@ -955,8 +960,8 @@ tests in the test file's "Round 3" block):
   the verb gets no pronoun (Φεύγει ἀσεβής "Ungodly flees", κατέφαγον
   ἀλλότριοι "Foreign devoured", ἄκακος πιστεύει "Guileless believes",
   ἐπισυναχθήσονται πολλοί "many will be gathered together"). Before εἰμί
-  or γίνομαι it stays the predicate (ὅτι στεῖρα ἦν "barren she was"), and
-  so after a passive of naming (ἀκάθαρτος κεκλήσεται). Not μόνος, πρῶτος,
+  or γίνομαι it stays the predicate (ὅτι στεῖρα ἦν "that she was barren",
+  round 7), and so after a passive of naming (ἀκάθαρτος κεκλήσεται). Not μόνος, πρῶτος,
   πᾶς, ὅμοιος, ἄτεκνος or a masculine/feminine ordinal (τρίτος ... ἄρξει);
   after the verb not a state of the subject (ἐκοιμήθη νῆστις "stayed
   overnight unfed", ἐπορεύθη στυγνός, γυμνός, λευκός ...; a word list), nor
@@ -1221,6 +1226,134 @@ file's "Round 5b" lines after "Round 5"):
   are not"). A verb joined by ἤ to the last verb takes its subject like
   καί (ὃς ἂν εὔξηται εὐχὴν ἢ ἀξιώσῃ "or deem worthy").
 
+**Added for the predicate faults** (#72-#83 round 7; tests in the test
+file's "Round 7" lines). Supplied words by rule follow the owner's ruling
+(2026-12-02, #72 Q7: "supply it"): only where the Greek clause is clearly
+verbless, and always in brackets.
+
+- *Verbless clauses* (`mark-nominal`, then `supply-copula` on the English
+  order). A clause is verbless when no finite verb of its sentence is its
+  own, and it opens its sentence, speech, or a καί, ὅτι, διότι or ἀλλά
+  clause (not a comparison, a condition or a relative but ᾧ ὄνομα); a later
+  verb of the sentence in a clause a relative's closing opened, or past a
+  comma inside a relative clause (ἡ παλλακὴ αὐτοῦ ᾗ ὄνομα Ῥεηρά, ἔτεκεν),
+  may be its own, so the clause does not count; nor a καί sentence going on
+  with an earlier sentence's clause of another verb (καὶ ἐξανέτειλεν ...·
+  καὶ τὸ ξύλον ...). A stretch after a comma that repeats its clause's only
+  verbs, a present or past εἰμί, counts too (ἡ δὲ γῆ ἦν ἀόρατος ..., καὶ
+  σκότος ἐπάνω τῆς ἀβύσσου "and darkness [was] over the abyss"). The
+  linking verb goes between subject and predicate:
+  - a nominative pronoun or demonstrative, then a nominative, a
+    prepositional phrase (not εἰς, κατά) or an adverb of place: ἐγὼ Κύριος
+    "I [am] [the] lord", Αὕτη ἡ σύγκρισις αὐτοῦ "This [is] his
+    interpretation", ἰδοὺ ἐγὼ μετὰ σοῦ "behold I [am] with you"; not αὐτός
+    before a name (αὐτὸς Βαναίας), nor ἐγώ + name + participle (ἐγὼ Δανιὴλ
+    ἀσθενήσας);
+  - a predicate first: an adjective or noun before ἐγώ/σύ/ἡμεῖς/ὑμεῖς
+    (Μακαρία ἐγώ "Happy [am] I", Μάρτυρες ὑμεῖς), a blessing or curse
+    (εὐλογητός, ἐπικατάρατος, μακάριος, εὐλογημένος) before any subject
+    (Εὐλογητὸς Κύριος "Blessed [is] [the] lord", Ἐπικατάρατος ὁ ἀτιμάζων
+    "Cursed [is] the [one] dishonoring": its article is the participle's,
+    not attributive), an adjective before an articular subject of its number
+    (μέγας ὁ θεός);
+  - a subject phrase (articular, a pronoun, κύριος, θεός; with its members
+    joined by καί), then an anarthrous predicate adjective of its number (ὁ
+    κύριος δίκαιος "the lord [is] righteous", ἐγὼ δὲ καὶ ὁ λαός μου ἀσεβεῖς
+    "I and my people [are] ungodly") or a prepositional phrase with no
+    nominative after it (ὁ θεὸς μετὰ σοῦ "God [is] with you"; not ἡ ἐπίσκεψις
+    αὐτῶν ἐκ τῆς φυλῆς ... χιλιάδες, whose number is the predicate). Not a
+    name heading it (the verbless lists of Chronicles: Οὐρεὶ ἐκ Γαβαάθ), nor
+    an anarthrous noun (a title: Λῆμμα λόγου Κυρίου ἐπὶ τὸν Ἰσραήλ) but in a
+    repeated εἰμί's stretch, nor a numeral or ordinal;
+  - a name given after ὄνομα, with no genitive "of" on the name: ᾧ ὄνομα
+    Λαβάν "to whom name [was] Laban", (,) καὶ ὄνομα αὐτῇ Θημάρ "and name to
+    her [was] Themar", ὄνομα τῷ ἀδελφῷ αὐτοῦ Ἰουβάλ, Κύριος ὄνομα αὐτῷ "[the]
+    lord [is] name to him";
+  - a verbless question: τίς, τί, ποῦ, then a nominative, a pronoun, a
+    dative pronoun or a comparison: Τίς ὁ λόγος οὗτος "Who [is] this word?",
+    τίς ὅμοιός σοι "who [is] like you?", Τί ἐμοὶ καὶ σοί "What [is] to me
+    and to you?", ποῦ ὁ θεὸς αὐτῶν "where [is] their God?" (with the third
+    round's Τί τὸ ἐνύπνιον τοῦτο).
+  The first and second persons and a demonstrative subject are present
+  (Οὗτος ὁ νόμος "This [is] the law", with the article the demonstrative
+  had taken back for the predicate); otherwise the third person is "[was]"/
+  "[were]" when the nearest finite indicative, in the sentence first, then
+  the verse, not across a speech opening, is past (καὶ χεὶρ Κυρίου ἐπὶ τὸν
+  Ἠλειού· καὶ συνέσφιγξεν "[was]"), except in a ὅτι clause after a verb of
+  knowing, seeing or saying, which keeps its own time (ἔγνω ὅτι Κύριος μετ’
+  αὐτοῦ "that [the] lord [is] with him"). A clause where an override
+  supplies a linking word gets none by rule.
+- *Existentials* (owner Q7c): οὐκ ἦν βασιλεὺς ἐν Ἰσραήλ "[there] was not
+  king in Israel": a third person εἰμί with nothing nominative before it in
+  its clause (nor ἐκεῖ, "there" already), not in a question, not joined by
+  καί to an earlier verb of its subject, takes "[there]" for its pronoun
+  when negated and followed by its anarthrous noun, an articular participle
+  (οὐκ ἔστιν ὁ σώζων "[there] is not the [one] saving", which stays after
+  it), a present participle with a singular verb (οὐκ ἔστιν αὐτοῖς
+  παρακαλῶν; not οὐκ εἰσὶν ἐπιγινώσκοντες, οὐκ ἦσαν διατεταγμένοι), an
+  adjective before a comparison (οὐκ ἔστιν ἅγιος ὡς Κύριος; not οὐκ ἔσται
+  ἐπίγνωστος) or ὅμοιος, a nominative relative (οὐκ ἔστιν ὃς ...) or ὡς;
+  not negated only as the verse's first verb with its anarthrous noun right
+  after it, not a kin noun (Καὶ ἦν ἄνθρωπος ἐν Μαάν "And [there] was human";
+  ἔστιν ὁδός "[There] is way"; not καὶ ἦν σφυροκόπος after ἔτεκεν, not καὶ
+  ἦσαν υἱοὶ Ἰερεμεήλ ... Ῥάμ). Also Καὶ ἐγένετο ἀνὴρ ἐξ ὄρους Ἐφράιμ "And
+  [there] came to be man", γίνομαι as the verse's first verb with a person
+  noun after it. Not with a pronoun subject after it (οὐκ ἔστιν βασιλεὺς
+  Ἰσραὴλ οὗτος).
+- *Article + adverb* (owner Q7d, Q7e): an article before an adverb of place
+  with no noun of its own after it is "the [ones]"/"the [things]" (τὰ ὀπίσω
+  "the [things] behind", οἱ κύκλῳ αὐτοῦ "the [ones] round about him"; an
+  adverb of a place or part, ὀπίσω, ἔμπροσθεν, ἄνω, ἔξω ..., is "[things]"
+  whatever the article's gender; `ARTICLE_ADVERBS`, a word list); not a
+  time adverb (ἕως τοῦ νῦν "until the now"), nor beside a name (Βαιθωρὼν
+  τὴν κάτω). τὰ ὑψηλά with its article and no noun is "the high [places]"
+  (not πάντα τὰ ὄρη τὰ ὑψηλά).
+- *καὶ ἔσται + a time phrase* (R7.1): a future ἔσται after καί, then ἐν/μετά/
+  πρό/ἐπί + a noun of time or an articular infinitive (ἐν τῇ ἡμέρᾳ ἐκείνῃ, ἐν
+  τῷ συννεφεῖν με), μετὰ ταῦτα, τῇ ἡμέρᾳ + an ordinal, or πᾶς ὅς/ὁ ..., then a
+  verb of its own sentence (not λέγει Κύριος, not a relative's) is "it will
+  be" (Καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ ἀποσταλάξει τὰ ὄρη "And it will be in that
+  day the mountains will trickle down"), as καὶ ἔσται ὅταν. With no verb
+  after (ἐν τῇ ἡμέρᾳ ἐκείνῃ, λέγει Κύριος, φωνὴ κραυγῆς) it stays open.
+- *Predicates around εἰμί/γίνομαι* (R7.2, R7.3):
+  - with the subject before it, an anarthrous predicate right before a
+    third person copula goes after it, with its genitives, its moved
+    possessive and its own adjectives, numerals or members joined by καί
+    (ἰδὲ τοῦτο καινόν ἐστιν "See this is new", Ταῦτα τὰ θηρία ... τέσσαρες
+    βασιλεῖαι "are four kingdoms", ἡ ψυχὴ ... αἷμα αὐτοῦ ἐστιν "is his
+    blood", ἡ τράπεζα Κυρίου ἐξουδενωμένη ἐστίν "the table of [the] lord is
+    polluted"; a negation joins the verb: οἱ Γαβαωνῖται οὐχ υἱοὶ Ἰσραήλ εἰσιν
+    "are not sons of Israel"); not a member after καί (οἱ Αἰθίοπες καὶ
+    Λίβυες ἦσαν), a word of the subject's own phrase, a preposition's object
+    or after an interrogative;
+  - with no subject, a predicate adjective or participle right before the
+    copula goes after it and its pronoun (ὅτι ἅγιοί εἰσιν "that they are
+    holy", ὅτι συντετελεσμένον ἦν "that he/she/it was completed", οὐκ ἐξαίρετοι
+    ἔσονται "they will not be exempt"; μάταιά ἐστιν "they are vain"); not
+    with a subject after it (Ἔρημος ἔσται πᾶσα ἡ γῆ), before a headless
+    relative, or a participle of the verb itself. This changes the order
+    kept before ("barren she was" is now "she was barren");
+  - an anarthrous noun opening its clause before εἰμί, also past εἰ and with
+    its agreeing participle or adjective, is the predicate (εἰ τεῖχός ἐστιν
+    "If he/she/it is wall", ὅτι οἶκος παραπικραίνων ἐστίν "since he/she/it is
+    house exasperating"); so is anarthrous θεός (ὅτι θεός ἐστιν "that he is
+    God") and a plural person noun with a plural verb (ὅτι τέκτονες ἦσαν
+    "that they were artisans");
+  - a nominative after εἰμί is the predicate when a neuter subject stands
+    before it (Ταῦτα τὰ θηρία ... εἰσὶ τέσσαρες βασιλεῖαι);
+  - the subject after the copula takes the predicate participle along too
+    (Ποιμαίνων ἦν ὁ δοῦλός σου "Your bondman was tending");
+  - first and second persons: two predicate members joined by καί move
+    together (ὅτι πτωχὸς καὶ πένης εἰμὶ ἐγώ "that I am poor and needy"), and
+    the pronoun and verb after the predicate nouns go before them when they
+    open the clause (βοηθός μου καὶ ὑπερασπιστής μου σὺ εἶ "you are my helper
+    and my protector"); an enclitic genitive before εἰμί is the predicate
+    noun's possessive (σύ μου εἶ καταφυγή "You are my refuge"); an object
+    pronoun between εἰμί and its participle goes after the participle (οὐκ ἔσῃ
+    αὐτὸν κατεπείγων "you will not be pressing him");
+  - ἰδοὺ δύο γυναῖκες ἐκπορευόμεναι "behold two women going out": a
+    participle after ἰδού's noun stays after it.
+
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
 Swete's capital at the start of direct speech (which also gets a comma).
@@ -1255,8 +1388,8 @@ verse names who); `form-sense-overridden` (a form row carries a sense and
 this verse overrides another: check the row is right for its other verses;
 `npm run gsb:literal -- form-senses` lists every form row with a sense).
 
-Supplied words, the test (rule 16a "middle"): an override adds `[is]`,
-`[was]`, `[There]` where the verse, or a clause of it, cannot be read as an
-English sentence without it ("Will not be to you other gods" → "[There]
-will not be ..."; "Name to the one Pishon" → "Name to the one [is]
-Pishon"); never an article for smoothness ("In beginning" stays).
+Supplied words, the test (rule 16a "middle"): the rules, or else an
+override, add `[is]`, `[was]`, `[There]` where the verse, or a clause of it,
+cannot be read as an English sentence without it ("Will not be to you other
+gods" → "[There] will not be ..."; "Name to the one Pishon" → "Name to the
+one [is] Pishon"); never an article for smoothness ("In beginning" stays).

@@ -273,9 +273,6 @@
     - ["because", [24, because]]
     - ["she was", 26]
     - ["good.", 25]
-- word: "esth.1.14#14"
-  english: "the [ones]"
-  why: "οἱ ἐγγὺς τοῦ βασιλέως: article + adverb with no noun, \"the [ones] near\"; the rules gave \"the near\"."
 - word: "esth.1.15#10"
   english: "to Astin"
   why: "ποιῆσαι Ἀστὶν τῇ βασιλίσσῃ: the name in the dative of its apposition, \"to do to Vashti the queen\"; the rules gave \"to make Vashti to the queen\", a wrong object."
@@ -312,9 +309,6 @@
 - word: "esth.2.5#7"
   english: "the"
   why: "ἐν Σούσοις τῇ πόλει: the apposition shares ἐν (as A:2)."
-- word: "esth.2.5#12"
-  before: "[was]"
-  why: "ὄνομα αὐτῷ Μαρδοχαῖος: verbless, \"name to him Mordecai\" does not read (as Gen 4:19 [is])."
 - word: "esth.2.6#1"
   english: "who"
   why: "ὅς is Mordecai (2:5), a person; the rules gave \"which\"."
@@ -656,9 +650,6 @@
 - word: "esth.5.1n#1"
   sense: because
   why: "ὅτι gives the reason for her fear."
-- word: "esth.5.1n#9"
-  after: "[is]"
-  why: "τὸ πρόσωπόν σου χαρίτων μεστόν: verbless; \"your face of graces replete\" does not read as a clause."
 - word: "esth.5.1n#10"
   tag: "A-NSN"
   why: "μεστόν agrees with the nominative τὸ πρόσωπον, a predicate."
@@ -728,9 +719,6 @@
 - word: "esth.7.4#30"
   tag: "N-NSM"
   why: "οὐ γὰρ ἄξιος ὁ διάβολος: the noun with its article is the subject, not an attributive adjective (which dropped \"the\")."
-- word: "esth.7.5#5"
-  after: "[is]"
-  why: "Τίς οὗτος ὅστις: verbless question, \"Who [is] this who dared\"."
 - word: "esth.7.7#14"
   sense: implore
   why: "παρῃτεῖτο τὴν βασίλισσαν: Haman begging the queen for his life, not excusing himself."

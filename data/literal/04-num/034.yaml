@@ -128,18 +128,18 @@
     - ["sea", 9]
     - ["will define,", [12, define, "ὁρίζω"]]
     - ["this", 13]
-    - ["the borders", 16, 17]
-    - ["of the sea", 18, 19]
     - ["will be", 14]
-    - ["to you.", 15]
+    - ["to you", 15]
+    - ["the borders", 16, 17]
+    - ["of the sea.", 18, 19]
 
 - verse: 7
   status: draft
   literal:
     - ["And", 1]
     - ["this", 2]
-    - ["the borders", 4, 5]
     - ["will be", 3]
+    - ["the borders", 4, 5]
     - ["to you", 6]
     - ["to", [7, to]]
     - ["north;", [8, north, "βορρᾶς"]]
@@ -185,9 +185,9 @@
     - ["will be", 7]
     - ["Harsenaeim;", [11, name, "Ἁρσεναείμ"]]
     - ["this", 12]
-    - ["borders", 15]
     - ["will be", 13]
     - ["to you", 14]
+    - ["borders", 15]
     - ["from", 16]
     - ["north.", 17]
 
@@ -261,7 +261,7 @@
     - ["saying,", 7]
     - ["This", 8]
     - ["[is]"]
-    - ["the land", [9, absorbed], [10, land]]
+    - ["the land", 9, [10, land]]
     - ["which", 11]
     - ["you will possess", [12, possess, "κατακληρονομέω"]]
     - ["it", 13]

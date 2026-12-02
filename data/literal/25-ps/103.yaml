@@ -339,13 +339,15 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["great", [2, absorbed], [4, attributive], 5]
+    - ["[is]"]
+    - ["the great", 2, [4, attributive], 5]
     - ["and", 6]
     - ["spacious", 7]
     - ["sea;", 3]
     - ["there", 8]
     - ["creeping things", 9]
     - ["of which", 10]
+    - ["[there]"]
     - ["is not", 11, 12]
     - ["number,", 13]
     - ["animals", 14]

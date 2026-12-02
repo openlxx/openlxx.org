@@ -37,9 +37,6 @@
 - word: "job.16.17#11"
   before: "[is]"
   why: "Verbless εὐχὴ δέ μου καθαρά."
-- word: "job.16.19#13"
-  before: "[is]"
-  why: "Verbless ὁ δὲ συνίστωρ μου ἐν ὑψίστοις; the first clause reads after ἰδού."
 - word: "job.17.4#1"
   sense: because
   why: "ὅτι gives the reason, taken up by διὰ τοῦτο."
@@ -294,9 +291,6 @@
 - word: "job.25.6#7"
   after: "[is]"
   why: "υἱὸς ἀνθρώπου σκώληξ: verbless."
-- word: "job.26.6#1"
-  after: "[is]"
-  why: "γυμνὸς ὁ ᾅδης: verbless; \"Naked Hades\" is no sentence."
 - word: "job.26.7#8"
   tag: "A-GSN-N"
   why: "ἐπὶ οὐδενός: neuter, \"upon nothing\", parallel to ἐπ’ οὐδέν."
@@ -385,12 +379,6 @@
 - word: "job.1.1#8"
   english: "to whom"
   why: "ᾧ ὄνομα Ἰώβ: the dative relative of the man (ἄνθρωπος), a person; the nearest noun was the country."
-- word: "job.1.1#9"
-  after: "[was]"
-  why: "ᾧ ὄνομα Ἰώβ is a verbless clause (as gen.24.29)."
-- word: "job.1.1#10"
-  english: "Iob"
-  why: "The name is the predicate, nominative, not a genitive (as gen.24.29)."
 - word: "job.1.4#15"
   sense: also
   why: "ἅμα καί: adverbial καί, \"together also their three sisters\"."
@@ -851,12 +839,6 @@
   lemma: "ζώννυμι"
   tag: "V-AMM-2S"
   why: "ζῶσαι ὥσπερ ἀνὴρ τὴν ὀσφύν σου: aorist middle imperative of ζώννυμι, gird your loin (as 38:3); the 2 Kingdoms row reads it as ζάω \"living\"."
-- word: "job.40.18#2"
-  after: "[are]"
-  why: "αἱ πλευραὶ αὐτοῦ πλευραὶ χάλκειαι: verbless clause."
-- word: "job.40.18#8"
-  after: "[is]"
-  why: "ἡ ῥάχις αὐτοῦ σίδηρος χυτός: verbless clause."
 - word: "job.41.3#4"
   lemma: "δέησις"
   tag: "N-DSF"
@@ -884,9 +866,6 @@
 - word: "job.41.14#9"
   before: "[is]"
   why: "κύκλῳ ὀδόντων αὐτοῦ φόβος: verbless clause."
-- word: "job.41.15#2"
-  after: "[are]"
-  why: "τὰ ἔγκατα αὐτοῦ ἀσπίδες χάλκειαι: verbless clause."
 - word: "job.41.15#8"
   before: "[is]"
   why: "σύνδεσμος αὐτοῦ ὥσπερ σμιρίτης λίθος: verbless clause."
@@ -934,9 +913,6 @@
 - word: "job.41.30#12"
   before: "[is]"
   why: "πᾶς δὲ χρυσὸς θαλάσσης ὑπ’ αὐτὸν ὥσπερ πηλός: verbless clause."
-- word: "job.41.33#2"
-  before: "[There]"
-  why: "οὐκ ἔστιν οὐδὲν ... ὅμοιον αὐτῷ: existential statement; \"Is not anything\" reads as a question."
 - word: "job.41.34#4"
   after: "[is]"
   why: "αὐτὸς δὲ βασιλεὺς πάντων: verbless clause."
@@ -1098,9 +1074,6 @@
 - word: "job.4.16#5"
   tag: "V-2AAI-1S"
   why: "Eliphaz tells his vision in the first person (ἀνέστην, μου)."
-- word: "job.4.16#8"
-  subject: "[there]"
-  why: "οὐκ ἦν μορφή is existential; \"and was not form\" does not read."
 - word: "job.4.16#18"
   tag: "V-IAI-1S"
   why: "ἤκουον: Eliphaz was hearing (first person narrative of 4:12-16), not \"they\"."
@@ -1124,9 +1097,6 @@
   lemma: "τὶς"
   tag: "X-NSM"
   why: "εἴ τίς σοι: the indefinite τις, accented before the enclitic σοι, \"if one\", not the interrogative \"who\"."
-- word: "job.5.9#12"
-  subject: "[there]"
-  why: "ὧν οὐκ ἔστιν ἀριθμός is existential; \"of which is not number\" does not read."
 - word: "job.5.10#1"
   after: "[one]"
   why: "τὸν διδόντα ὑετόν: substantival participle with its object, \"the [one] giving rain\", as in 5:9 and 5:11; \"the giving rain\" reads as an adjective on rain."
@@ -1200,7 +1170,6 @@
   why: "ποιήσῃ: future middle second singular, addressed to God like κρινεῖς, not a third person subjunctive."
 - word: "job.6.11#1"
   english: "what"
-  after: "[is]"
   why: "τίς ... ἡ ἰσχύς: τίς of a thing is \"what\"; the verbless question does not read without a verb."
 - word: "job.6.11#9"
   english: "what"
@@ -1253,9 +1222,6 @@
     - ["Master", 12]
     - ["of all", 11]
     - ["I will call upon,", [13, call-upon, "ἐπικαλέω"]]
-- word: "job.5.17#1"
-  after: "[is]"
-  why: "μακάριος: [is] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - verse: "job.5.19"
   why: "οὐ μὴ ἅψηταί σου κακόν: κακόν is the subject (bad will not touch you); the rules kept it after the verb as its object and gave \"it will not touch at all you bad\", even with an A-NSN tag (rule fault: a neuter nominative subject after a verb with a genitive object pronoun is not moved, cf. ursinia-vff.66 (5)). Otherwise as generated."
   literal:
@@ -1401,9 +1367,6 @@
 - word: "job.32.6#18"
   tag: "A-NPM-C"
   why: "ὑμεῖς δέ ἐστε πρεσβύτεροι: a predicate of age set against νεώτερος, \"older\", not the office \"elders\" the plural form row gives."
-- word: "job.32.5#6"
-  subject: "[there]"
-  why: "οὐκ ἔστιν ἀπόκρισις: existential; \"that is not response\" does not read."
 - word: "job.32.5#16"
   english: "his/its"
   why: "ὀργῇ αὐτοῦ: the nearest noun στόματι is not the referent; open form."
@@ -1455,9 +1418,6 @@
 - word: "job.33.30#15"
   english: "him/it"
   why: "αἰνῇ αὐτόν: the nearest masculine noun θανάτου is not the referent; open form."
-- word: "job.33.32#2"
-  subject: "[there]"
-  why: "εἰ ἔστιν λόγος: existential; \"If is word\" does not read."
 - word: "job.34.3#1"
   sense: because
   why: "ὅτι gives the reason for the call to hear."
@@ -1473,15 +1433,9 @@
 - word: "job.34.6#6"
   after: "[is]"
   why: "βίαιον τὸ βέλος μου ἄνευ ἀδικίας is a verbless clause."
-- word: "job.34.7#1"
-  after: "[is]"
-  why: "τίς ἀνὴρ ὥσπερ Ἰώβ: verbless τίς question (the rule supplies [is] only for τί)."
 - word: "job.34.9#3"
   subject: ""
   why: "μὴ γὰρ εἴπῃς: a prohibition, \"For do not say\"; the γάρ kept the rule from seeing it (rule fault)."
-- word: "job.34.9#6"
-  subject: "[there]"
-  why: "Οὐκ ἔσται ἐπισκοπή: existential."
 - word: "job.34.9#10"
   after: "[is]"
   why: "καὶ ἐπισκοπὴ αὐτῷ παρὰ Κυρίου is a verbless clause."
@@ -1506,9 +1460,6 @@
 - word: "job.34.19#1"
   english: "who"
   why: "ὃς οὐκ ἐπαισχυνθῇ: God, a person."
-- word: "job.34.24#10"
-  subject: "[there]"
-  why: "ὧν οὐκ ἔστιν ἀριθμός: existential."
 - word: "job.34.26#4"
   before: "[they are]"
   why: "ὁρατοὶ δὲ ἐναντίον αὐτοῦ is a verbless clause."
@@ -2417,15 +2368,9 @@
 - word: "job.15.19#2"
   english: "alone"
   why: "αὐτοῖς μόνοις: one dative phrase, \"to them alone\"; the helper was doubled."
-- word: "job.15.20#4"
-  after: "[is]"
-  why: "Verbless clause: \"All the lifetime of ungodly [is] in concern\"."
 - word: "job.15.20#10"
   before: "[are]"
   why: "Verbless clause: \"countable years [are] given to potentate\"."
-- word: "job.15.21#5"
-  before: "[is]"
-  why: "Verbless clause: \"but his/its fear [is] in his/its ears\"."
 - word: "job.15.22#6"
   tag: "V-RPI-3S"
   why: "ἐντέταλται ... εἰς χεῖρας σιδήρου: passive sense, he has been given over (commanded) into hands of iron; the deponent tag made him the one commanding."
@@ -2549,9 +2494,6 @@
 - word: "job.21.8#4"
   before: "[is]"
   why: "ὁ σπόρος αὐτῶν κατὰ ψυχήν: verbless clause."
-- word: "job.21.8#10"
-  before: "[are]"
-  why: "τὰ δὲ τέκνα αὐτῶν ἐν ὀφθαλμοῖς: verbless clause."
 - word: "job.21.9#5"
   after: "[is]"
   why: "φόβος δὲ οὐδαμοῦ: verbless clause."
@@ -2679,23 +2621,6 @@
     - ["mistreat", {cont: 10}]
     - ["his/its", 12]
     - ["house.", [14, absorbed], 15]
-- verse: "job.20.29"
-  why: "αὕτη ἡ μερίς: the demonstrative in predicate position, \"This [is] the portion\" (\"This portion\" left the clause verbless and dropped the article)."
-  literal:
-    - ["This", 1]
-    - ["[is]"]
-    - ["the portion", 2, 3]
-    - ["of ungodly", [5, ungodly, "ἀσεβής"]]
-    - ["human", 4]
-    - ["from", [6, from]]
-    - ["[the]"]
-    - ["lord,", 7]
-    - ["and", 8]
-    - ["asset", 9]
-    - ["of belonging", 10]
-    - ["to him/it", 11]
-    - ["from", [12, from]]
-    - ["the overseer.", 13, [14, overseer, "ἐπίσκοπος"]]
 - verse: "job.21.4"
   why: "μὴ ἀνθρώπου μου ἡ ἔλεγξις;: a verbless μή question (rule fault, as ursinia-vff.63: \"Not ...\" asserted the opposite); μή unrendered, [Is] supplied."
   literal:

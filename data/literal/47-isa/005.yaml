@@ -216,10 +216,11 @@
     - ["and", 18]
     - ["good,", [19, good, "καλός"]]
     - ["and", 20]
+    - ["[there]"]
+    - ["will not be", 21, 22]
     - ["the [ones] indwelling", 23, [24, indwell, "ἐνοικέω"]]
     - ["in", 25]
-    - ["them", 26]
-    - ["will not be.", 21, 22]
+    - ["them.", 26]
 
 - verse: 10
   status: draft
@@ -597,8 +598,8 @@
   literal:
     - ["of which", 1]
     - ["the shafts", 2, 3]
+    - ["are", 5]
     - ["keen", 4]
-    - ["is", 5]
     - ["and", 6]
     - ["their", 9]
     - ["bows", [7, absorbed], [8, bow, "τόξον"]]

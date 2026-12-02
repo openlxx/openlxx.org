@@ -82,7 +82,7 @@
     - ["And", 1]
     - ["these", 2]
     - ["[are]"]
-    - ["the robes", [3, absorbed], 4]
+    - ["the robes", 3, 4]
     - ["which", 5]
     - ["they will make;", 6]
     - ["the breastpiece", 7, [8, breastpiece, "περιστήθιον"]]
@@ -327,8 +327,8 @@
 - verse: 16
   status: draft
   literal:
-    - ["squared", [1, squared, "τετράγωνος"]]
-    - ["he/she/it will be,", 2]
+    - ["he/she/it will be", 2]
+    - ["squared,", [1, squared, "τετράγωνος"]]
     - ["double;", 3]
     - ["of span", [4, span, "σπιθαμή"]]
     - ["his/its", 7]

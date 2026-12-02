@@ -252,6 +252,7 @@
   status: draft
   literal:
     - ["And", 1]
+    - ["[there]"]
     - ["was", 2]
     - ["all", 3]
     - ["the people", 4, 5]
@@ -490,6 +491,7 @@
     - ["and", 1]
     - ["thousand", [2, thousand, "χίλιοι"]]
     - ["the men", 3, 4]
+    - ["[were]"]
     - ["with", 5]
     - ["him", 6]
     - ["of Beniamin,", 7]
@@ -637,6 +639,7 @@
     - ["Dauid", 3]
     - ["said,", 2]
     - ["What", 4]
+    - ["[is]"]
     - ["to me", 5]
     - ["and", 6]
     - ["to you,", 7]

@@ -67,6 +67,7 @@
     - ["works", [3, absorbed], 4]
     - ["of the sons", 5, 6]
     - ["of Kaath", [7, name, "Καάθ"]]
+    - ["[are]"]
     - ["in", 8]
     - ["the tent", 9, 10]
     - ["of the witness;", 11, 12]
@@ -539,7 +540,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["ministry", [2, absorbed], 3]
+    - ["[is]"]
+    - ["the ministry", 2, 3]
     - ["of the clan", 4, [5, clan, "δῆμος"]]
     - ["of Gedson,", [6, unrendered], [7, name, "Γεδσών"]]
     - ["to minister", [8, minister, "λειτουργέω"]]
@@ -631,7 +633,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["ministry", [2, absorbed], 3]
+    - ["[is]"]
+    - ["the ministry", 2, 3]
     - ["of the sons", 4, 5]
     - ["of Gedson", [6, name, "Γεδσών"]]
     - ["in", 7]
@@ -640,6 +643,7 @@
     - ["and", 12]
     - ["their", 15]
     - ["duty", [13, absorbed], [14, duty]]
+    - ["[is]"]
     - ["in", 16]
     - ["hand", 17]
     - ["of Ithamar", [18, name, "Ἰθαμάρ"]]
@@ -768,7 +772,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["ministry", [2, absorbed], 3]
+    - ["[is]"]
+    - ["the ministry", 2, 3]
     - ["of clan", [4, clan, "δῆμος"]]
     - ["of sons", 5]
     - ["of Merarei", [6, name, "Μεραρεί"]]
@@ -845,7 +850,8 @@
   status: draft
   literal:
     - ["this", 1]
-    - ["inspection", [2, absorbed], [3, inspection, "ἐπίσκεψις"]]
+    - ["[is]"]
+    - ["the inspection", 2, [3, inspection, "ἐπίσκεψις"]]
     - ["of clan", [4, clan, "δῆμος"]]
     - ["of Kaath,", [5, name, "Καάθ"]]
     - ["all", 6]
@@ -923,7 +929,8 @@
   status: draft
   literal:
     - ["this", 1]
-    - ["inspection", [2, absorbed], [3, inspection, "ἐπίσκεψις"]]
+    - ["[is]"]
+    - ["the inspection", 2, [3, inspection, "ἐπίσκεψις"]]
     - ["of clan", [4, clan, "δῆμος"]]
     - ["of sons", 5]
     - ["of Gedson,", [6, name, "Γεδσών"]]
@@ -1002,7 +1009,8 @@
   status: draft
   literal:
     - ["this", 1]
-    - ["inspection", [2, absorbed], [3, inspection, "ἐπίσκεψις"]]
+    - ["[is]"]
+    - ["the inspection", 2, [3, inspection, "ἐπίσκεψις"]]
     - ["of clan", [4, clan, "δῆμος"]]
     - ["of sons", 5]
     - ["of Merarei,", [6, name, "Μεραρεί"]]

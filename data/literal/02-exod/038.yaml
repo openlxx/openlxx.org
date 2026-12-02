@@ -132,6 +132,7 @@
     - ["All", 1]
     - ["the curtains", 2, [3, curtain, "αὐλαία"]]
     - ["of the tent", 4, 5]
+    - ["[are]"]
     - ["out of", 6]
     - ["twisted", [8, twist, "κλώθω"]]
     - ["fine linen;", 7]
@@ -235,7 +236,8 @@
   literal:
     - ["And", 1]
     - ["this", 2]
-    - ["ordering", [3, absorbed], [4, ordering, "σύνταξις"]]
+    - ["[is]"]
+    - ["the ordering", 3, [4, ordering, "σύνταξις"]]
     - ["of the tent", 5, 6]
     - ["of the witness,", 7, 8]
     - ["according as", 9]

@@ -59,8 +59,8 @@
   literal:
     - ["Son", 1]
     - ["disciplined", 2]
-    - ["wise", 3]
-    - ["will be,", 4]
+    - ["will be", 4]
+    - ["wise,", 3]
     - ["but", 6]
     - ["the witless", 5, [7, witless, "ἄφρων"]]
     - ["aide", [8, aide, "διάκονος"]]
@@ -251,8 +251,8 @@
     - ["but", 6]
     - ["the [ones] bringing forth", 5, [7, bring-forth, "ἐκφέρω"]]
     - ["abuses", 8]
-    - ["most witless", [9, witless, "ἄφρων"]]
-    - ["are.", 10]
+    - ["are", 10]
+    - ["most witless.", [9, witless, "ἄφρων"]]
 
 - verse: 19
   status: draft

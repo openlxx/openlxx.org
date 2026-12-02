@@ -495,7 +495,8 @@
     - ["Iordanes", [6, name, "Ἰορδάνης"]]
     - ["border.", [7, border, "ὅριον"]]
     - ["This", 8]
-    - ["inheritance", [9, absorbed], 10]
+    - ["[is]"]
+    - ["the inheritance", 9, 10]
     - ["of sons", 11]
     - ["of Rhouben", 12]
     - ["according to", 13]
@@ -596,7 +597,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["inheritance", [2, absorbed], 3]
+    - ["[is]"]
+    - ["the inheritance", 2, 3]
     - ["of sons", 4]
     - ["of Gad", 5]
     - ["according to", 6]

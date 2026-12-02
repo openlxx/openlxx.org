@@ -79,9 +79,6 @@
   lemma: "ἐπιγινώσκω"
   tag: "V-FDI-2S"
   why: "καὶ ἐπιγνώσει ὅτι ἐγὼ Κύριος: the future middle second singular \"you will recognize\" (as ἐπιγνώσεσθε, 17:21), not the noun ἐπίγνωσις."
-- word: "ezek.16.62#12"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.17.9#9"
   sense: not
   why: "οὐχὶ αἱ ῥίζαι ... σαπήσεται ...;: οὐχί in a question expecting yes, \"not\", not the answer \"No\"."
@@ -118,16 +115,12 @@
 - word: "ezek.17.23#29"
   tag: "N-NSN"
   why: "πᾶν πετεινόν, the subject of ἀναπαύσεται."
-- word: "ezek.17.24#9"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.17.24#18"
   tag: "A-ASN"
   why: "ὑψῶν ξύλον ταπεινόν: the low tree raised, accusative agreeing with ξύλον; read as nominative it gave \"raising high tree low\", the reverse."
 # Ezekiel 18-19
 - word: "ezek.18.2#3"
   tag: "I-NSN"
-  after: "[is]"
   why: "τί ὑμῖν ἡ παραβολὴ αὕτη: τί is the predicate of a verbless question, nominative; the τί rule did not supply \"[is]\" past the dative, and \"what to you this parable\" does not read."
 - word: "ezek.18.4#1"
   sense: because
@@ -214,7 +207,6 @@
     - ["to live?", 20]
 - word: "ezek.19.2#3"
   tag: "I-NSN"
-  after: "[is]"
   why: "Τί ἡ μήτηρ σου: τί is the predicate of a verbless question, nominative; the τί rule did not supply \"[is]\" here (speech opened by ἐρεῖς), and \"What your mother?\" does not read."
 - word: "ezek.19.2#11"
   subject: "he/she/it"
@@ -280,9 +272,6 @@
 - word: "ezek.36.3#16"
   english: "your"
   why: "μισηθῆναι ὑμᾶς: the subject of the gerund, as ἀτιμασθῆναι ὑμᾶς \"your being dishonored\"."
-- word: "ezek.36.3#18"
-  after: "[ones]"
-  why: "ὑπὸ τῶν κύκλῳ ὑμῶν: article + adverb as a noun; \"by the round about of you\" does not read."
 - word: "ezek.36.3#28"
   english: "nations"
   why: "τοῖς καταλοίποις ἔθνεσιν: κατάλοιπος is attributive; the helper \"to\" was doubled (\"to the residue to nations\")."
@@ -335,9 +324,6 @@
 - word: "ezek.36.9#1"
   sense: because
   why: "ὅτι ἰδοὺ ἐγὼ ἐφ’ ὑμᾶς: the reason for 36:8."
-- word: "ezek.36.9#3"
-  after: "[am]"
-  why: "ἰδοὺ ἐγὼ ἐφ’ ὑμᾶς: a verbless clause."
 - word: "ezek.36.11#18"
   sense: do
   why: "εὖ ποιήσω ὑμᾶς: \"do\" well to you, not \"make\" (as Num 10:29)."
@@ -395,9 +381,6 @@
 - word: "ezek.36.38#21"
   subject: "they"
   why: "καὶ γνώσονται ὅτι ἐγὼ Κύριος: people know; with no pronoun the cities knew."
-- word: "ezek.36.38#23"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.37.3#7"
   sense: question
   why: "εἰ ζήσεται τὰ ὀστᾶ ταῦτα;: εἰ introducing a direct question, unrendered."
@@ -439,9 +422,6 @@
   lemma: "οὗ"
   tag: "ADV"
   why: "ἐκ μέσου τῶν ἐθνῶν οὗ εἰσήλθοσαν ἐκεῖ: the adverb \"where\" (as 36:20-22), not the relative."
-- word: "ezek.37.21#26"
-  after: "[ones]"
-  why: "ἀπὸ πάντων τῶν περικύκλῳ αὐτῶν: article + adverb as a noun; \"all the all around of them\" does not read."
 - word: "ezek.37.22#30"
   sense: any-longer
   why: "οὐδὲ μὴ ... οὐκέτι: the doubled negation; English \"nor ... no longer\" would cancel it."
@@ -476,9 +456,6 @@
 - word: "ezek.38.2#8"
   sense: gog
   why: "Γώγ in Ezekiel 38-39 is Gog, not Og of Bashan."
-- word: "ezek.38.3#9"
-  after: "[am]"
-  why: "Ἰδοὺ ἐγὼ ἐπὶ ἄρχοντα: a verbless clause; \"Behold I upon ruler\" does not read."
 - word: "ezek.38.10#12"
   tag: "N-NPN"
   why: "ἀναβήσεται ῥήματα: the utterances are the subject of the verb; read as accusative the verb took a bare pronoun."
@@ -509,9 +486,6 @@
 - word: "ezek.39.1#7"
   sense: gog
   why: "Γώγ in Ezekiel 38-39 is Gog, not Og of Bashan."
-- word: "ezek.39.1#14"
-  after: "[am]"
-  why: "Ἰδοὺ ἐγὼ ἐπὶ σέ: a verbless clause, as 38:3."
 - word: "ezek.39.1#17"
   sense: gog
   why: "Γώγ in Ezekiel 38-39 is Gog, not Og of Bashan."
@@ -661,9 +635,6 @@
 - word: "ezek.39.16#6"
   after: "[is]"
   why: "τὸ ὄνομα τῆς πόλεως Πολυάνδριον: a verbless clause."
-- word: "ezek.39.17#26"
-  after: "[ones]"
-  why: "ἀπὸ πάντων τῶν περικύκλῳ: article + adverb as a noun; \"from all the all around\" does not read."
 - word: "ezek.39.21#10"
   tag: "A-NPN"
   why: "ὄψονται πάντα τὰ ἔθνη: the nations are the subject; as accusative they were the thing seen."
@@ -831,9 +802,6 @@
   tag: "ADV"
   sense: near
   why: "τὰ πλησίον: the [things] near, the adverb, not the neighbor."
-- word: "ezek.41.16#14"
-  after: "[things]"
-  why: "τὰ πλησίον: the article with an adverb; \"the near\" does not read (as 41:7 τῶν κάτωθεν)."
 - word: "ezek.41.17#3"
   tag: "PREP"
   sense: near
@@ -894,7 +862,6 @@
   why: "διεμέτρησεν μῆκος: the object, not the subject (as 40:47)."
 - word: "ezek.41.4#19"
   tag: "D-NSN"
-  after: "[is]"
   why: "Τοῦτο τὸ ἅγιον τῶν ἁγίων: a verbless clause, \"This [is] the holy [thing] of the holy [things]\"; not the object of εἶπεν."
 - word: "ezek.41.4#21"
   tag: "A-NSN"
@@ -907,24 +874,12 @@
 - word: "ezek.41.7#6"
   english: "of the"
   why: "τῆς ἀνωτέρας τῶν πλευρῶν: a partitive genitive, \"the upper of the sides\", not \"higher than the sides\" (rule fault: \"than\" after an articular comparative)."
-- word: "ezek.41.7#25"
-  after: "[ones]"
-  why: "ἐκ τῶν κάτωθεν: the article with an adverb, \"out of the [ones] below\"; \"out of the from below\" does not read."
 - word: "ezek.41.18#2"
   tag: "N-APN"
   why: "γεγλυμμένα χερουβείν: the cherubim carved, agreeing with the participle, not a genitive."
 - word: "ezek.41.25#11"
   tag: "N-NPN"
   why: "ἐπὶ τὰ θυρώματα τοῦ ναοῦ χερουβείν: cherubim [carved] upon the doors, not \"of cherubim\"."
-- word: "ezek.41.22#34"
-  after: "[is]"
-  why: "Αὕτη ἡ τράπεζα ἡ πρὸ προσώπου: a verbless clause, \"This [is] the table ...\"."
-- word: "ezek.41.22#35"
-  english: "the"
-  why: "Αὕτη ἡ τράπεζα as a clause (word 34): the article is rendered, not absorbed into an attributive \"this table\"."
-- word: "ezek.41.4#20"
-  english: "the"
-  why: "Τοῦτο τὸ ἅγιον as a clause (word 19): the article is rendered, not absorbed."
 # Ezekiel 16-17, second round
 - word: "ezek.17.23#7"
   english: "of Israel"
@@ -1033,12 +988,6 @@
 - word: "ezek.13.9#40"
   sense: that
   why: "γνώσονται διότι: the content of knowing, \"that\", not a reason."
-- word: "ezek.13.9#41"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
-- word: "ezek.13.10#11"
-  before: "[there]"
-  why: "καὶ οὐκ ἦν εἰρήνη: existential; \"and was not peace\" does not read."
 - word: "ezek.13.11#7"
   before: "[there]"
   why: "καὶ ἔσται ὑετὸς κατακλύζων: existential; \"and will be inundating rain\" does not read."
@@ -1049,9 +998,6 @@
 - word: "ezek.13.14#27"
   sense: that
   why: "ἐπιγνώσεσθε διότι: the content of knowing, \"that\", not a reason."
-- word: "ezek.13.14#28"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.13.17#5"
   sense: set-steadfastly
   why: "στηρίζω τὸ πρόσωπον: set the face (sense set-steadfastly), not support."
@@ -1061,12 +1007,6 @@
 - word: "ezek.13.21#24"
   sense: that
   why: "ἐπιγνώσεσθε διότι: the content of knowing, \"that\", not a reason."
-- word: "ezek.13.21#25"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
-- word: "ezek.13.23#24"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.14.4#18"
   english: "who"
   why: "ἄνθρωπος ... ὃς ἄν: the relative is the man's; the rule took the nearer οἴκου, \"which\"."
@@ -1085,9 +1025,6 @@
 - word: "ezek.14.8#20"
   english: "him/it"
   why: "ἐξαρῶ αὐτόν: the rule took the thing ἀφανισμόν; open form, as the αὐτόν before it."
-- word: "ezek.14.8#29"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.14.9#10"
   sense: lead-astray
   why: "πεπλάνηκα τὸν προφήτην: active, transitive, lead astray."
@@ -1130,9 +1067,6 @@
 - word: "ezek.15.7#13"
   tag: "N-NSN"
   why: "πῦρ αὐτοὺς καταφάγεται: fire is the subject, αὐτούς the object."
-- word: "ezek.15.7#19"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.15.7#23"
   sense: set-steadfastly
   why: "στηρίζω τὸ πρόσωπον: set the face (sense set-steadfastly), not support."
@@ -1276,9 +1210,6 @@
 - word: "ezek.11.22#4"
   tag: "N-NPN"
   why: "τὰ χερουβείν is the subject of ἐξῆραν, not its object (τὰς πτέρυγας is), as 10:19."
-- word: "ezek.11.2#8"
-  after: "[are]"
-  why: "οὗτοι οἱ ἄνδρες οἱ λογιζόμενοι: verbless predication, \"these [are] the men reckoning\"."
 - word: "ezek.11.2#13"
   after: "[things]"
   why: "λογιζόμενοι μάταια: the neuter plural adjective as a noun; \"reckoning vain\" does not read."
@@ -1291,9 +1222,6 @@
 - word: "ezek.11.9#12"
   after: "[ones]"
   why: "εἰς χεῖρας ἀλλοτρίων: the adjective as a noun; \"hands of foreign\" does not read."
-- word: "ezek.11.10#14"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.11.13#21"
   english: "with great"
   why: "φωνῇ μεγάλῃ: the dative of means, \"with great voice\" (as gen.39.14#29), not \"to great voice\"."
@@ -1344,12 +1272,6 @@
 - word: "ezek.12.15#3"
   sense: that
   why: "γνώσονται διότι ἐγὼ Κύριος: what they will know, \"that\"."
-- word: "ezek.12.15#4"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
-- word: "ezek.12.16#30"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.12.19#35"
   sense: land
   why: "ὅπως ἀφανισθῇ ἡ γῆ: the land of Israel named in the verse, not the whole earth."
@@ -1362,16 +1284,11 @@
 - word: "ezek.12.20#16"
   sense: that
   why: "ἐπιγνώσεσθε διότι ἐγὼ Κύριος: what they will know, \"that\"."
-- word: "ezek.12.20#17"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.12.22#3"
   english: "what"
-  after: "[is]"
   why: "τίς ἡ παραβολὴ ὑμῖν: \"what [is] the parable\"; a verbless τίς question, not \"who\"."
 - word: "ezek.12.24#1"
   sense: because
-  after: "[there]"
   why: "ὅτι gives the reason; οὐκ ἔσται ἔτι πᾶσα ὅρασις ψευδής is existential, \"[there] will not be\"."
 - word: "ezek.12.25#16"
   sense: because
@@ -1482,12 +1399,6 @@
 - word: "ezek.28.21#3"
   sense: set-steadfastly
   why: "στηρίζω τὸ πρόσωπον: set the face (sense set-steadfastly), not support."
-- word: "ezek.28.22#7"
-  after: "[am]"
-  why: "Ἰδοὺ ἐγὼ ἐπὶ σέ: a verbless clause."
-- word: "ezek.28.24#1"
-  after: "[there]"
-  why: "οὐκ ἔσονται ... σκόλοψ ... καὶ ἄκανθα: existential, the subjects stand after a long phrase; \"And will not be\" does not read."
 - word: "ezek.28.24#4"
   sense: any-longer
   why: "οὐκ ἔσονται οὐκέτι: the doubled negation; English \"not ... no longer\" would cancel it."
@@ -1504,9 +1415,6 @@
 - word: "ezek.29.2#3"
   sense: set-steadfastly
   why: "στηρίζω τὸ πρόσωπον: set the face (sense set-steadfastly), not support."
-- word: "ezek.29.3#7"
-  after: "[am]"
-  why: "Ἰδοὺ ἐγὼ ἐπὶ Φαραώ: a verbless clause."
 - word: "ezek.29.3#19"
   english: "his/its"
   why: "ποταμῶν αὐτοῦ: the dragon is Pharaoh; the open form, not \"its\"."
@@ -1644,52 +1552,31 @@
 - word: "ezek.24.21#14"
   after: "[things]"
   why: "τὰ ἅγιά μου: the substantival neuter plural, \"my holy [things]\", as lev.20.3#27."
-- word: "ezek.24.24#18"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.24.25#5"
   sense: not
   why: "οὐχὶ ἐν τῇ ἡμέρᾳ ...; (24:25-26): the question's negation, \"not\", not the answer \"no\"."
 - word: "ezek.24.27#17"
   sense: any-longer
   why: "οὐ μὴ ἀποκωφωθῇς οὐκέτι: the doubled negation; \"not ... no longer\" would cancel it (as exod.9.33#27)."
-- word: "ezek.24.27#26"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.25.2#3"
   sense: set-steadfastly
   why: "στηρίζω τὸ πρόσωπον: set the face (sense set-steadfastly), not support."
 - word: "ezek.25.3#17"
   after: "[things]"
   why: "ἐπὶ τὰ ἅγιά μου: the substantival neuter plural, \"my holy [things]\", as 24:21."
-- word: "ezek.25.5#20"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.25.7#31"
   lemma: "ἐπιγινώσκω"
   tag: "V-FDI-2S"
   why: "καὶ ἐπιγνώσει διότι ἐγὼ Κύριος: the future second singular \"you will recognize\" (-ει for -ῃ), not the noun ἐπίγνωσις."
-- word: "ezek.25.7#33"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
-- word: "ezek.25.11#9"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.25.16#14"
   sense: name
   why: "ἐπὶ τοὺς ἀλλοφύλους: the Philistines, as ἀλλόφυλοι in 25:15, named beside the Κρῆτες and the coast."
-- word: "ezek.25.17#10"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.26.1#7"
   english: "on one"
   why: "μιᾷ τοῦ μηνός: the dative of the date, \"on one of the month\", as hag.1.1#14; not \"to one\"."
 - word: "ezek.26.2#6"
   sense: tyre
   why: "Σόρ in Ezekiel 26-27 is the sea city, with walls and towers (26:4), at the entrance of the sea (27:3): sense tyre."
-- word: "ezek.26.3#7"
-  after: "[am]"
-  why: "ἰδοὺ ἐγὼ ἐπὶ σέ: a verbless clause."
 - word: "ezek.26.3#10"
   sense: tyre
   why: "Σόρ in Ezekiel 26-27 is the sea city, with walls and towers (26:4), at the entrance of the sea (27:3): sense tyre."
@@ -1702,9 +1589,6 @@
 - word: "ezek.26.5#7"
   sense: because
   why: "ὅτι ἐγὼ λελάληκα: gives the reason, \"because I have spoken\"."
-- word: "ezek.26.6#12"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.26.7#1"
   sense: because
   why: "ὅτι τάδε λέγει Κύριος: gives the reason; \"That these [the] Lord says\" does not read."
@@ -1834,9 +1718,6 @@
     - ["daughters", [27, absorbed], 28]
     - ["captives", [30, captive, "αἰχμάλωτος"]]
     - ["will be brought.", [31, bring, "ἄγω"]]
-- word: "ezek.30.22#8"
-  after: "[am]"
-  why: "Ἰδοὺ ἐγὼ ἐπὶ Φαραώ: a verbless clause, \"Behold I upon Pharaoh\" does not read."
 - word: "ezek.30.25#29"
   english: "her/it"
   why: "ἐκτενεῖ αὐτήν: the nearest feminine is the name Babylon; the open form, not \"her\" by the nearest name."
@@ -2046,9 +1927,6 @@
 - word: "ezek.5.7#20"
   after: "[things]"
   why: "ἐν τοῖς νομίμοις μου: the substantival neuter plural."
-- word: "ezek.5.8#7"
-  after: "[am]"
-  why: "Ἰδοὺ ἐγὼ ἐπὶ σέ: a verbless clause (as 28:22)."
 - word: "ezek.5.8#14"
   english: "of you"
   why: "ἐν μέσῳ σου κρίμα: σου goes with μέσῳ, \"in [the] midst of you\"; the rules made it the possessive of κρίμα."
@@ -2096,9 +1974,6 @@
 - word: "ezek.6.2#3"
   sense: set-steadfastly
   why: "στηρίζω τὸ πρόσωπον: set the face (sense set-steadfastly), not support."
-- word: "ezek.6.7#10"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.6.9#33"
   sense: beat
   why: "κόψονται πρόσωπα αὐτῶν: beating the face, not bewailing it."
@@ -2113,18 +1988,9 @@
 - word: "ezek.6.13#3"
   sense: that
   why: "γνώσεσθε διότι: the content of knowing, \"that\", not a reason."
-- word: "ezek.6.13#4"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
-- word: "ezek.6.14#28"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.7.4#26"
   sense: that
   why: "ἐπιγνώσῃ διότι: the content of knowing, \"that\", not a reason."
-- word: "ezek.7.4#27"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.7.9#26"
   sense: that
   why: "ἐπιγνώσῃ διότι: the content of knowing, \"that\", not a reason."
@@ -2137,9 +2003,6 @@
   english: "the"
   after: "[ones]"
   why: "τοὺς δ’ ἐν τῇ πόλει: the accusative object of συντελέσει, \"the [ones] in the city\", not the subject \"they\"."
-- word: "ezek.7.23#6"
-  after: "[is]"
-  why: "διότι ἡ γῆ πλήρης λαῶν: a verbless clause that does not read."
 - word: "ezek.7.24#11"
   after: "[things]"
   why: "τὰ ἅγια αὐτῶν: the substantival neuter plural."
@@ -2155,9 +2018,6 @@
 - word: "ezek.7.27#2"
   sense: put-on
   why: "ἄρχων ἐνδύσεται ἀφανισμόν: the middle, putting on, not clothing another."
-- word: "ezek.7.27#28"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.8.1#11"
   english: "on fifth"
   why: "πέμπτῃ τοῦ μηνός: the dative of the date, \"on fifth of the month\" (as Hag 1:1), not \"to fifth\"."
@@ -2260,9 +2120,6 @@
 - word: "ezek.22.2#5"
   sense: question
   why: "εἰ κρινεῖς ...; εἰ opening a direct question, not \"if\"."
-- word: "ezek.22.5#6"
-  english: "to the [ones]"
-  why: "ταῖς μακρὰν ἀπεχούσαις: the article goes with the participle; \"to the far off to being distant\" does not read."
 - word: "ezek.22.5#8"
   english: "being distant"
   why: "ταῖς μακρὰν ἀπεχούσαις: the helper is on the article."
@@ -2296,9 +2153,6 @@
 - word: "ezek.22.16#11"
   sense: that
   why: "γνώσεσθε διότι ἐγὼ Κύριος: what is known, as ὅτι; \"since\" would make it a reason."
-- word: "ezek.22.16#12"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.22.19#19"
   sense: midst
   why: "εἰς μέσον Ἰερουσαλήμ: into the midst, not \"between\" (as Exod 14:16)."
@@ -2449,9 +2303,6 @@
 - word: "ezek.23.49#17"
   sense: that
   why: "γνώσεσθε διότι ἐγὼ Κύριος: what is known, as ὅτι; \"since\" would make it a reason."
-- word: "ezek.23.49#18"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 # Ezekiel 30-32 (second round)
 - word: "ezek.30.13#1"
   sense: because
@@ -2478,15 +2329,9 @@
 - word: "ezek.20.5#10"
   tag: "N-GSF"
   why: "Ἀφ’ ἧς ἡμέρας: genitive singular with ἧς, \"from which day\", not \"days\"."
-- word: "ezek.20.5#34"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.20.6#29"
   sense: more-than
   why: "κηρίον ἐστὶν παρὰ πᾶσαν τὴν γῆν: παρά + accusative comparing, beyond all the earth, not \"beside\"."
-- word: "ezek.20.7#17"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.20.9#2"
   sense: do
   why: "ἐποίησα ὅπως ...: I acted, \"did\", with no object made."
@@ -2554,9 +2399,6 @@
 - word: "ezek.20.20#17"
   sense: that
   why: "τοῦ γινώσκειν διότι: what is known, \"that\", not a reason."
-- word: "ezek.20.20#18"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - verse: "ezek.20.21"
   why: "παρεπίκρανάν με καὶ τὰ τέκνα αὐτῶν: the children also exasperated me (adverbial καί, τὰ τέκνα the subject of the plural verb); \"they exasperated me and their children\" made them the object, and a neuter subject after an object pronoun is not moved by rule. Subject moved before its verb; \"they\" kept on ἐφυλάξαντο (fronted object, as 20:13#23); ποιέω do (statutes)."
   literal:
@@ -2665,9 +2507,6 @@
 - word: "ezek.20.38#27"
   sense: that
   why: "ἐπιγνώσεσθε διότι: what is recognized, \"that\"."
-- word: "ezek.20.38#28"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.20.39#13"
   sense: remove
   why: "τὰ ἐπιτηδεύματα αὐτοῦ ἐξάρατε: put away, remove the practices."
@@ -2683,18 +2522,12 @@
 - word: "ezek.20.42#3"
   sense: that
   why: "As 20:38#27."
-- word: "ezek.20.42#4"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.20.43#17"
   sense: beat
   why: "κόψεσθε τὰ πρόσωπα ὑμῶν: beating the faces in grief; \"bewail your faces\" made the faces the ones mourned."
 - word: "ezek.20.44#3"
   sense: that
   why: "As 20:38#27."
-- word: "ezek.20.44#4"
-  after: "[am]"
-  why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.20.44#8"
   sense: do
   why: "ἐν τῷ ποιῆσαί με οὕτως ὑμῖν: doing so to you."
@@ -2794,9 +2627,6 @@
 - word: "ezek.21.2#16"
   english: "holy [things]"
   why: "τὰ ἅγια αὐτῶν: the adjective as a noun, their holy places/things; \"their holy\" does not read."
-- word: "ezek.21.3#9"
-  after: "[am]"
-  why: "Ἰδοὺ ἐγὼ πρὸς σέ: a verbless clause; \"Behold I to you\" does not read."
 - word: "ezek.21.5#5"
   sense: that
   why: "ἐπιγνώσεται ... διότι: what is recognized, \"that\"."
@@ -2934,9 +2764,6 @@
 - word: "ezek.1.27#18"
   tag: "V-2AAI-1S"
   why: "Ezekiel narrates in the first person: \"I saw\"."
-- word: "ezek.1.28#18"
-  after: "[was]"
-  why: "Αὕτη ἡ ὅρασις ὁμοιώματος δόξης Κυρίου: a verbless clause, unreadable without the copula."
 - word: "ezek.1.28#25"
   tag: "V-2AAI-1S"
   why: "Ezekiel narrates in the first person (καὶ πίπτω ... πρόσωπόν μου): \"I saw\"."
@@ -3241,9 +3068,6 @@
 - word: "ezek.34.6#25"
   sense: nor
   why: "οὐκ ἦν ὁ ἐκζητῶν οὐδὲ ὁ ἀποστρέφων: \"nor\", after the negation; \"not ... not even\" doubles it."
-- word: "ezek.34.10#6"
-  after: "[am]"
-  why: "Ἰδοὺ ἐγὼ ἐπὶ τοὺς ποιμένας: a verbless clause."
 - word: "ezek.34.12#1"
   sense: just-as
   why: "ὥσπερ ζητεῖ ὁ ποιμήν ..., οὕτως ἐκζητήσω: the plain comparison, not \"as if\"."
@@ -3275,15 +3099,9 @@
 - word: "ezek.34.29#9"
   sense: perish
   why: "ἔσονται ἀπολλύμενοι λιμῷ: middle/passive, \"perishing\"; the active \"destroying\" reverses it."
-- word: "ezek.34.30#11"
-  after: "[are]"
-  why: "καὶ αὐτοὶ λαός μου: a verbless clause."
 - word: "ezek.34.31#9"
   after: "[am]"
   why: "ἐγὼ Κύριος: a verbless clause."
-- word: "ezek.35.3#8"
-  after: "[am]"
-  why: "Ἰδοὺ ἐγὼ ἐπὶ σέ: a verbless clause."
 - verse: "ezek.35.6"
   why: "καὶ αἷμά σε διώξεται: blood is the subject, σε the object; the rules kept the Greek order, \"and blood you will pursue\", which reads as \"you will pursue\" (a wrong actor; rule fault: an object pronoun between a neuter subject and its verb)."
   literal:
@@ -3405,30 +3223,6 @@
     - ["between", 15, 16]
     - ["weak", 18]
     - ["sheep.", 17]
-- verse: "ezek.34.28"
-  why: "οὐκ ἔσται ὁ ἐκφοβῶν αὐτούς: αὐτούς is the participle's object; the rules moved the article and participle before the verb and left the object behind, \"the [one] frightening away will not be them\" (rule fault: an articular participle's complements). \"[there]\" because the clause is existential."
-  literal:
-    - ["and", 1]
-    - ["they will not be", 2, 3]
-    - ["further", 4]
-    - ["in", 5]
-    - ["booty", [6, booty, "προνομή"]]
-    - ["to the nations,", 7, 8]
-    - ["and", 9]
-    - ["the beasts", 10, 11]
-    - ["of the earth", 12, 13]
-    - ["will no longer eat at all", 14, [15, at-all], 16]
-    - ["them;", 17]
-    - ["and", 18]
-    - ["they will reside", [19, reside, "κατοικέω"]]
-    - ["in", 20]
-    - ["hope,", 21]
-    - ["and", 22]
-    - ["[there]"]
-    - ["will not be", 23, 24]
-    - ["the [one] frightening", 25, [26, frighten-away, "ἐκφοβέω"]]
-    - ["them", 27]
-    - ["away.", {cont: 26}]
 - verse: "ezek.35.10"
   why: "αἱ δύο χῶραι ἐμαὶ ἔσονται: ἐμαί is the predicate, \"will be mine\" (as the form row's note says for 18:4); the rules made it attributive, \"the two mine countries will be\"."
   literal:
@@ -3581,9 +3375,6 @@
 - word: "ezek.44.28#18"
   sense: because
   why: "ὅτι ἐγὼ κατάσχεσις αὐτῶν: the reason no possession is given them."
-- word: "ezek.44.28#19"
-  after: "[am]"
-  why: "ἐγὼ κατάσχεσις αὐτῶν: a verbless clause."
 - word: "ezek.44.30#28"
   tag: "N-APF"
   why: "τοῦ θεῖναι εὐλογίας ὑμῶν: the accusative plural object of θεῖναι, \"to put your blessings\", not a genitive."
@@ -3620,9 +3411,6 @@
 - word: "ezek.45.11#24"
   tag: "A-NSN"
   why: "τὸ ἴσον: neuter with its article, \"the equal\", the subject of ἔσται."
-- word: "ezek.45.13#2"
-  after: "[is]"
-  why: "αὕτη ἡ ἀπαρχή ἣν ἀφοριεῖτε: the demonstrative in predicate position, a verbless clause (as 1:5#10)."
 - word: "ezek.45.14#11"
   sense: because
   why: "ὅτι αἱ δέκα κοτύλαι εἰσὶν γόμορ: the reason, the ten cotyles making an omer."
@@ -3689,9 +3477,6 @@
     - ["ordinance", [23, ordinance, "πρόσταγμα"]]
     - ["through", 24]
     - ["all.", 25]
-- word: "ezek.46.24#5"
-  after: "[are]"
-  why: "Οὗτοι οἱ οἶκοι τῶν μαγείρων: a verbless clause, \"These houses of the butchers\" does not read."
 - word: "ezek.46.24#10"
   lemma: "οὗ"
   tag: "ADV"
@@ -3898,11 +3683,9 @@
   why: "τὸν αἰῶνα: the article, absorbed by the possessive misreading of αὐτῶν (see #19), kept: \"the age\"."
 - word: "ezek.43.13#2"
   tag: "D-NPN"
-  after: "[are]"
   why: "Καὶ ταῦτα τὰ μέτρα τοῦ θυσιαστηρίου: a verbless clause introducing the measures (as Zech 1:19)."
 - word: "ezek.43.13#30"
   tag: "D-NSN"
-  after: "[is]"
   why: "καὶ τοῦτο τὸ ὕψος τοῦ θυσιαστηρίου: a verbless clause introducing the height, as #2."
 - word: "ezek.43.14#26"
   tag: "A-GSN"
@@ -3918,7 +3701,6 @@
   why: "πηχῶν δέκα τεσσάρων: fourteen; \"ten of four\" does not read (as 40:11; rule fault: compound numeral run)."
 - word: "ezek.43.18#13"
   tag: "D-NPN"
-  after: "[are]"
   why: "Ταῦτα τὰ προστάγματα τοῦ θυσιαστηρίου: a verbless clause opening the ordinances, as 43:13."
 - verse: "ezek.43.22"
   why: "ἐρίφους δύο αἰγῶν: δύο counts the kids, \"two kids of goats\"; the indeclinable numeral took the genitive of the next noun, \"kids of two goats\", a false number (rule fault: an indeclinable numeral between a noun and a genitive)."
@@ -3947,9 +3729,6 @@
 - word: "ezek.13.8#21"
   after: "[am]"
   why: "ἰδοὺ ἐγὼ ἐφ’ ὑμᾶς: a verbless clause, \"behold I [am] upon you\", as 5:8, 28:22, 29:3."
-- word: "ezek.13.20#8"
-  after: "[am]"
-  why: "Ἰδοὺ ἐγὼ ἐπὶ τὰ προσκεφάλαια: a verbless clause, \"Behold I [am] upon\", as 5:8, 28:22, 29:3."
 - word: "ezek.17.21#17"
   sense: that
   why: "ἐπιγνώσεσθε διότι ἐγὼ Κύριος λελάληκα: διότι after a verb of knowing gives what is known, \"that\", not \"since\" (book-wide)."

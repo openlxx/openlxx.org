@@ -21,7 +21,7 @@
   status: draft
   literal:
     - ["Happy", 1]
-    - ["the [ones] searching out", [2, attributive], [3, search-out, "ἐξερευνάω"]]
+    - ["the [ones] searching out", 2, [3, search-out, "ἐξερευνάω"]]
     - ["his/its", 6]
     - ["witnesses,", [4, absorbed], [5, witness, "μαρτύριον"]]
     - ["in", 7]
@@ -267,6 +267,7 @@
     - ["You rebuked", [1, rebuke, "ἐπιτιμάω"]]
     - ["arrogant;", 2]
     - ["cursed", 3]
+    - ["[are]"]
     - ["the [ones] turning aside", 4, [5, turn-aside, "ἐκκλίνω"]]
     - ["from", 6]
     - ["your", 9]
@@ -825,9 +826,9 @@
 - verse: 63
   status: draft
   literal:
-    - ["Partaker", [1, partaker, "μέτοχος"]]
     - ["I", 2]
     - ["am", 3]
+    - ["partaker", [1, partaker, "μέτοχος"]]
     - ["of all", 4]
     - ["the [ones] fearing", 5, [6, fear, "φοβέω"]]
     - ["you", 7]
@@ -1251,9 +1252,9 @@
     - ["that", 3]
     - ["your", 6]
     - ["law", [4, absorbed], 5]
+    - ["is", 9]
     - ["my", 8]
-    - ["meditation", [7, meditation, "μελέτη"]]
-    - ["is,", 9]
+    - ["meditation,", [7, meditation, "μελέτη"]]
     - ["at that time", 10]
     - ["I would have perished", [11, unrendered], [12, perish, "ἀπόλλυμι"]]
     - ["in", 13]
@@ -1923,9 +1924,9 @@
 - verse: 141
   status: draft
   literal:
-    - ["Younger", 1]
     - ["I", 3]
     - ["am", 2]
+    - ["younger", 1]
     - ["and", 4]
     - ["set at naught;", [5, set-at-naught, "ἐξουδενόω"]]
     - ["your", 8]
@@ -2128,6 +2129,7 @@
   literal:
     - ["Your", 3]
     - ["compassions", [1, absorbed], 2]
+    - ["[are]"]
     - ["many,", 4]
     - ["lord,", 5]
     - ["exceedingly;", 6]
@@ -2141,6 +2143,7 @@
   status: draft
   literal:
     - ["Many", 1]
+    - ["[are]"]
     - ["the [ones] pursuing", [2, attributive], [3, pursue-out, "ἐκδιώκω"]]
     - ["me", 4]
     - ["out", {cont: 3}]
@@ -2299,6 +2302,7 @@
     - ["all", 10]
     - ["my", 13]
     - ["ways", [11, absorbed], 12]
+    - ["[were]"]
     - ["in front of", 14]
     - ["you.", 15]
 
@@ -2361,8 +2365,8 @@
     - ["all", 9]
     - ["your", 12]
     - ["commandments", [10, absorbed], 11]
-    - ["righteousness", 13]
-    - ["is.", 14]
+    - ["are", 14]
+    - ["righteousness.", 13]
 
 - verse: 173
   status: draft
@@ -2387,9 +2391,9 @@
     - ["and", 6]
     - ["your", 9]
     - ["law", [7, absorbed], 8]
+    - ["is", 12]
     - ["my", 11]
-    - ["meditation", [10, meditation, "μελέτη"]]
-    - ["is.", 12]
+    - ["meditation.", [10, meditation, "μελέτη"]]
 
 - verse: 175
   status: draft

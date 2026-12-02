@@ -54,6 +54,7 @@
   literal:
     - ["In", 1]
     - ["desires", 2]
+    - ["[there]"]
     - ["is", 3]
     - ["every", [4, every]]
     - ["inactive,", [5, inactive, "ἀεργός"]]
@@ -158,8 +159,8 @@
     - ["being urged", [2, urge, "ἐπισπουδάζω"]]
     - ["with", 3]
     - ["lawlessness", 4]
-    - ["lesser", [5, lesser, "ἐλάσσων"]]
-    - ["comes to be,", 6]
+    - ["comes to be", 6]
+    - ["lesser,", [5, lesser, "ἐλάσσων"]]
     - ["but", 8]
     - ["the [one] gathering", 7, 9]
     - ["to himself", 10]

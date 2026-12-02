@@ -240,7 +240,8 @@
     - ["Omousei.", [5, name, "Ὀμουσεί"]]
     - ["And", 6]
     - ["these", 7]
-    - ["families", [8, absorbed], 9]
+    - ["[are]"]
+    - ["the families", 8, 9]
     - ["of Leui", [10, unrendered], 11]
     - ["according to", 12]
     - ["their", 14]
@@ -443,6 +444,7 @@
   literal:
     - ["And", 1]
     - ["these", 2]
+    - ["[are]"]
     - ["the [ones] having stood", 3, 4]
     - ["and", 5]
     - ["their", 8]
@@ -677,6 +679,7 @@
   literal:
     - ["And", 1]
     - ["these", 2]
+    - ["[are]"]
     - ["sons", 3]
     - ["of Aaron;", 4]
     - ["Eleazar", 5]
@@ -730,6 +733,7 @@
   literal:
     - ["And", 1]
     - ["these", 2]
+    - ["[are]"]
     - ["their", [3, absorbed], 5]
     - ["habitations", [4, habitation, "κατοικία"]]
     - ["in", 6]

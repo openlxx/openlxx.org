@@ -332,7 +332,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the round about", 2, 3]
+    - ["the [ones] round about", 2, 3]
     - ["of him/it", 4]
     - ["he/she/it made withdraw", [5, make-withdraw, "ἀφίστημι"]]
     - ["of their", 8]
@@ -455,9 +455,9 @@
     - ["These", 1]
     - ["great", [2, absorbed], [4, attributive], 5]
     - ["beasts", 3]
+    - ["are", [6, be, "εἰμί"]]
     - ["four", 7]
-    - ["kingdoms", 8]
-    - ["are,", [6, be, "εἰμί"]]
+    - ["kingdoms,", 8]
     - ["which", 9]
     - ["will perish", [10, perish]]
     - ["from", 11]

@@ -309,7 +309,8 @@
     - ["and", 7]
     - ["will say,", [8, say, "λέγω"]]
     - ["This", 9]
-    - ["human", [10, absorbed], 11]
+    - ["[is]"]
+    - ["the human", 10, 11]
     - ["provoking", [12, attributive], [13, provoke, "παροξύνω"]]
     - ["the earth,", 14, 15]
     - ["making quake", [16, make-quake, "σείω"]]
@@ -511,7 +512,7 @@
   literal:
     - ["This", 1]
     - ["[is]"]
-    - ["counsel", [2, absorbed], 3]
+    - ["the counsel", 2, 3]
     - ["which", 4]
     - ["[the]"]
     - ["lord", 6]

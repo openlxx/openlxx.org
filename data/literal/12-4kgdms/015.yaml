@@ -70,6 +70,7 @@
   literal:
     - ["Except", 1]
     - ["the high", 2, [3, high, "ὑψηλός"]]
+    - ["[places]"]
     - ["he/she/it did not set out;", 4, [5, set-out, "ἐξαίρω"]]
     - ["further", 6]
     - ["the people", 7, 8]
@@ -77,7 +78,8 @@
     - ["and", 10]
     - ["they were burning incense", [11, burn-incense, "θυμιάω"]]
     - ["in", 12]
-    - ["the high.", 13, 14]
+    - ["the high", 13, 14]
+    - ["[places]."]
 
 - verse: 5
   status: draft
@@ -799,6 +801,7 @@
   literal:
     - ["Except", 1]
     - ["the high", 2, 3]
+    - ["[places]"]
     - ["he/she/it did not set out;", 4, [5, set-out, "ἐξαίρω"]]
     - ["further", 6]
     - ["the people", 7, 8]
@@ -806,13 +809,14 @@
     - ["and", 10]
     - ["was burning incense", [11, burn-incense, "θυμιάω"]]
     - ["in", 12]
-    - ["the high.", 13, 14]
+    - ["the high", 13, 14]
+    - ["[places]."]
     - ["He", 15]
     - ["built", 16]
     - ["the gate", 17, 18]
     - ["of house", 19]
     - ["of [the] lord", 20]
-    - ["the over.", 21, 22]
+    - ["the [one] over.", 21, 22]
 
 - verse: 36
   status: draft

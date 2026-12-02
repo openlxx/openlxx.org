@@ -171,8 +171,8 @@
     - ["[is]"]
     - ["[the]"]
     - ["lord;", 5]
-    - ["powerful", [6, powerful, "κραταιός"]]
-    - ["he is,", 7]
+    - ["he is", 7]
+    - ["powerful,", [6, powerful, "κραταιός"]]
     - ["and", 8]
     - ["will judge", 9]
     - ["their", 12]
@@ -250,8 +250,8 @@
     - ["my", [8, absorbed], 9]
     - ["lips,", 10]
     - ["if", [11, if]]
-    - ["erect", [12, erect, "ὀρθός"]]
-    - ["they be.", 13]
+    - ["they be", 13]
+    - ["erect.", [12, erect, "ὀρθός"]]
 
 - verse: 17
   status: draft

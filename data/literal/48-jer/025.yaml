@@ -229,7 +229,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["will be", 2]
+    - ["it will be", 2]
     - ["all", 3]
     - ["the earth", 4, 5]
     - ["into", 6]
@@ -479,7 +479,7 @@
     - ["east wind", [5, east-wind, "ἀπηλιώτης"]]
     - ["the far", 6, 7]
     - ["and", 8]
-    - ["the near,", 9, 10]
+    - ["the [ones] near,", 9, 10]
     - ["each", 11]
     - ["to", [12, to]]
     - ["his", 15]

@@ -308,8 +308,8 @@
   status: draft
   literal:
     - ["that", 1]
-    - ["good", 2]
-    - ["they are.", 3]
+    - ["they are", 3]
+    - ["good.", 2]
     - ["And", 4]
     - ["if", [5, if]]
     - ["you throw", [6, throw-in, "ἐμβάλλω"]]
@@ -385,8 +385,8 @@
     - ["Do not force away", 1, [2, force-away, "ἀποβιάζομαι"]]
     - ["needy,", [3, needy, "πένης"]]
     - ["for", 5]
-    - ["poor", 4]
-    - ["he is,", 6]
+    - ["he is", 6]
+    - ["poor,", 4]
     - ["and", 7]
     - ["do not dishonor", 8, [9, dishonor, "ἀτιμάζω"]]
     - ["weak", 10]

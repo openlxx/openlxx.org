@@ -158,7 +158,8 @@
     - ["the heaps,", 4, [5, heap, "βουνός"]]
     - ["resound", [6, resound, "ἠχέω"]]
     - ["upon", 7]
-    - ["the high,", 8, [9, high, "ὑψηλός"]]
+    - ["the high", 8, [9, high, "ὑψηλός"]]
+    - ["[places],"]
     - ["proclaim", 10]
     - ["in", 11]
     - ["the house", 12, 13]
@@ -284,8 +285,9 @@
     - ["and", 19]
     - ["I will take,", [20, take, "λαμβάνω"]]
     - ["and", 21]
-    - ["the [one] taking out", 24, 25]
-    - ["will not be.", 22, 23]
+    - ["[there]"]
+    - ["will not be", 22, 23]
+    - ["the [one] taking out.", 24, 25]
 
 - verse: 15
   status: draft

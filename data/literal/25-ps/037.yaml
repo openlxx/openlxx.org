@@ -48,7 +48,8 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["[there] is not", 2, 3]
+    - ["[there]"]
+    - ["is not", 2, 3]
     - ["cure", [4, cure, "ἴασις"]]
     - ["in", 5]
     - ["my", 8]
@@ -57,7 +58,8 @@
     - ["face", 10]
     - ["of your", 13]
     - ["wrath,", [11, absorbed], 12]
-    - ["[there] is not", 14, 15]
+    - ["[there]"]
+    - ["is not", 14, 15]
     - ["peace", 16]
     - ["to my", 19]
     - ["bones", [17, absorbed], [18, bone, "ὀστέον"]]

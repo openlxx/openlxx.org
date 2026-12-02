@@ -9,6 +9,7 @@
   literal:
     - ["And", 1]
     - ["these", 2]
+    - ["[are]"]
     - ["the [ones] having come", 3, 4]
     - ["to", [5, to]]
     - ["Dauid", 6]
@@ -23,6 +24,7 @@
     - ["of Kis.", 15]
     - ["And", 16]
     - ["these", 17]
+    - ["[are]"]
     - ["in", 18]
     - ["the mighty", 19, [20, mighty, "δυνατός"]]
     - ["helping", [21, help, "βοηθέω"]]
@@ -215,6 +217,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["out of", 2]
     - ["the sons", 3, 4]
     - ["of Gad", 5]
@@ -231,6 +234,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["the [ones] having gone across", 2, [3, go-across, "διαβαίνω"]]
     - ["Iordanes", [4, unrendered], 5]
     - ["in", 6]
@@ -238,6 +242,7 @@
     - ["month,", [8, month, "μήν"]]
     - ["and", 11]
     - ["this", 12]
+    - ["[is]"]
     - ["having filled", [13, fill, "πληρόω"]]
     - ["upon", 14]
     - ["every", [15, every]]
@@ -415,9 +420,9 @@
     - ["to him", 8]
     - ["from", 9]
     - ["Manasse;", 10]
+    - ["they are", 26]
     - ["leaders", [24, leader, "ἀρχηγός"]]
     - ["of thousands", 25]
-    - ["are", 26]
     - ["of Manasse.", [27, unrendered], 28]
 
 - verse: 21

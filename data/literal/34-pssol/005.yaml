@@ -238,6 +238,7 @@
   literal:
     - ["The kindliness", 1, 2]
     - ["of human", 3]
+    - ["[is]"]
     - ["in", 4]
     - ["sparing,", [5, sparing, "φειδώ"]]
     - ["and", 6]
@@ -342,6 +343,7 @@
   status: draft
   literal:
     - ["Blessed", 1]
+    - ["[is]"]
     - ["the glory", 2, 3]
     - ["of [the] lord,", 4]
     - ["because", [5, because]]

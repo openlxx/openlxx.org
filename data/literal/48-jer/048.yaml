@@ -27,7 +27,8 @@
 - verse: 2
   status: draft
   literal:
-    - ["Is not", 1, 2]
+    - ["[There]"]
+    - ["is not", 1, 2]
     - ["further", 3]
     - ["healing", [4, healing, "ἰατρεία"]]
     - ["of Moab,", [5, name, "Μωάβ"]]
@@ -453,7 +454,7 @@
     - ["of Moab", [12, name, "Μωάβ"]]
     - ["the far", 13, 14]
     - ["and", 15]
-    - ["the near.", 16, 17]
+    - ["the [ones] near.", 16, 17]
 
 - verse: 25
   status: draft
@@ -762,7 +763,7 @@
     - ["and", 13]
     - ["resentment", [14, resentment, "ἐγκότημα"]]
     - ["to all", 15]
-    - ["the round about", 16, 17]
+    - ["the [ones] round about", 16, 17]
     - ["of her/it.", 18]
 
 - verse: 40

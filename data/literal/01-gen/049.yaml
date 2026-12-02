@@ -48,6 +48,7 @@
     - ["firstborn", 2]
     - ["of me,", 3]
     - ["you", 4]
+    - ["[are]"]
     - ["my", 6]
     - ["strength", 5]
     - ["and", 7]
@@ -127,6 +128,7 @@
   status: draft
   literal:
     - ["Cursed", 1]
+    - ["[is]"]
     - ["their", 4]
     - ["fury", [2, absorbed], 3]
     - ["because", [5, because]]
@@ -158,6 +160,7 @@
     - ["laud;", {cont: 3}]
     - ["your", 9]
     - ["hands", [7, absorbed], 8]
+    - ["[are]"]
     - ["upon", 10]
     - ["back", [11, back, "νῶτος"]]
     - ["of your", 14]
@@ -338,7 +341,7 @@
     - ["the horseman", 15, [16, horseman, "ἱππεύς"]]
     - ["will fall", 14]
     - ["into", 17]
-    - ["the behind,", 18, 19]
+    - ["the [things] behind,", 18, 19]
 
 - verse: 18
   status: draft

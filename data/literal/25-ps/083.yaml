@@ -94,6 +94,7 @@
   status: draft
   literal:
     - ["Happy", 1]
+    - ["[is]"]
     - ["man", 2]
     - ["of whom", 3]
     - ["his", 7]
@@ -219,6 +220,7 @@
     - ["Lord", 1]
     - ["of the powers,", 2, 3]
     - ["happy", 4]
+    - ["[is]"]
     - ["human", 5]
     - ["hoping", [6, attributive], 7]
     - ["upon", 8]

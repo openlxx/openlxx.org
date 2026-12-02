@@ -81,18 +81,6 @@
 - word: "1kgdms.4.4#20"
   before: "[were]"
   why: "ἀμφότεροι οἱ υἱοὶ Ἠλεὶ μετὰ τῆς κιβωτοῦ is verbless and does not read without it."
-- word: "1kgdms.4.6#11"
-  after: "[is]"
-  why: "Τίς ἡ κραυγή ...; verbless τίς question with a nominative: the rule's \"[is]\" is not supplied after τίς + article + noun. Rule fault."
-- word: "1kgdms.4.14#10"
-  after: "[is]"
-  why: "Τίς ἡ βοὴ τῆς φωνῆς ταύτης; verbless τίς question (see 4:6). Rule fault."
-- word: "1kgdms.4.15#22"
-  after: "[is]"
-  why: "Τίς ἡ φωνὴ τοῦ ἤχους τούτου; verbless τίς question (see 4:6). Rule fault."
-- word: "1kgdms.4.8#13"
-  after: "[are]"
-  why: "οὗτοι οἱ θεοὶ οἱ πατάξαντες ...: verbless, \"These gods having struck Egypt\" does not read as a sentence."
 - word: "1kgdms.4.12#20"
   english: "torn apart"
   before: "[were]"
@@ -258,9 +246,6 @@
 - word: "1kgdms.1.9#16"
   after: "[was]"
   why: "καὶ Ἠλεὶ ὁ ἱερεὺς ἐπὶ τοῦ δίφρου: verbless, does not read without the verb."
-- word: "1kgdms.1.10#2"
-  after: "[was]"
-  why: "καὶ αὐτὴ κατώδυνος ψυχῇ: verbless, does not read without the verb."
 - word: "1kgdms.1.11#8"
   english: "Eloe"
   why: "Ἀδωναὶ Κύριε Ἐλωὲ σαβαώθ: titles in a row, all vocative; not \"Lord of Eloe\"."
@@ -292,9 +277,6 @@
 - word: "1kgdms.1.27#15"
   english: "him/it"
   why: "παρ’ αὐτοῦ: from the Lord, a person; the nearest noun αἴτημα gave \"it\"."
-- word: "1kgdms.2.2#3"
-  subject: "[there]"
-  why: "οὐκ ἔστιν ἅγιος ὡς Κύριος: \"[there] is not holy [one]\"; \"he is not holy\" asserted it of someone."
 - word: "1kgdms.2.2#4"
   after: "[one]"
   why: "οὐκ ἔστιν ἅγιος: the adjective as a noun, \"holy [one]\"."
@@ -304,9 +286,6 @@
 - word: "1kgdms.2.2#10"
   after: "[one]"
   why: "οὐκ ἔστιν δίκαιος: the adjective as a noun."
-- word: "1kgdms.2.2#16"
-  subject: "[there]"
-  why: "οὐκ ἔστιν ἅγιος πλὴν σοῦ: \"[there] is not holy [one] except you\"; \"he is not holy\" said the opposite."
 - word: "1kgdms.2.2#17"
   after: "[one]"
   why: "οὐκ ἔστιν ἅγιος: the adjective as a noun."
@@ -331,9 +310,6 @@
 - word: "1kgdms.2.12#5"
   after: "[were]"
   why: "υἱοὶ Ἠλεὶ τοῦ ἱερέως υἱοὶ λοιμοί: verbless, does not read without the verb."
-- word: "1kgdms.2.13#5"
-  after: "[was]"
-  why: "τὸ δικαίωμα τοῦ ἱερέως παρὰ τοῦ λαοῦ: verbless, does not read without the verb."
 - word: "1kgdms.2.14#20"
   subject: ""
   why: "πᾶν ὃ ἐὰν ἀνέβη: the relative is the subject, \"every [thing] which ever went up\"."
@@ -535,9 +511,6 @@
 - word: "1kgdms.11.11#20"
   sense: watch
   why: "ἐν φυλακῇ τῇ ἑωθινῇ: the morning watch of the night, not custody."
-- word: "1kgdms.11.12#7"
-  after: "[is]"
-  why: "Τίς ὁ εἴπας: verbless question; \"Who the [one] having said\" does not read."
 - word: "1kgdms.11.13#11"
   sense: because
   why: "ὅτι σήμερον Κύριος ἐποίησεν σωτηρίαν: the reason no one will die."
@@ -581,9 +554,6 @@
 - word: "1kgdms.12.17#13"
   tag: "V-2AAM-2P"
   why: "καὶ γνῶτε καὶ ἴδετε: imperative \"know and see\", as ἴδετε; not the statement \"you know\"."
-- word: "1kgdms.12.17#20"
-  before: "[is]"
-  why: "ὅτι ἡ κακία ὑμῶν μεγάλη: verbless; \"that your wickedness great\" does not read."
 - word: "1kgdms.12.19#21"
   sense: because
   why: "ὅτι προστεθείκαμεν: the reason for the plea."
@@ -611,33 +581,6 @@
 - word: "1kgdms.12.24#18"
   tag: "V-AAI-3S"
   why: "ἃ ἐμεγάλυνεν μεθ’ ὑμῶν: the aorist (one spelling with the imperfect), the great deeds already done."
-- verse: "1kgdms.11.3"
-  why: "ἐὰν μὴ ᾖ ὁ σώζων ἡμᾶς: \"if there be not the one saving us\"; the rules made ἡμᾶς the predicate of ᾖ (\"if the [one] saving not be us\"), a false statement (rule fault: the object of an articular participle subject after a negated subjunctive of εἰμί). Human messengers, ἄγγελος messenger."
-  literal:
-    - ["And", 1]
-    - ["the men", 4, 5]
-    - ["of Iabeis", [6, name, "Ἰαβείς"]]
-    - ["say", 2]
-    - ["to him,", 3]
-    - ["Spare", [7, spare, "ἀνίημι"]]
-    - ["to us", 8]
-    - ["seven", 9]
-    - ["days", 10]
-    - ["and", 11]
-    - ["we will send", [12, send, "ἀποστέλλω"]]
-    - ["messengers", [13, messenger]]
-    - ["into", 14]
-    - ["every", [15, every]]
-    - ["border", [16, border, "ὅριον"]]
-    - ["of Israel;", 17]
-    - ["if", [18, if]]
-    - ["[there]"]
-    - ["not be", 19, 20]
-    - ["the [one] saving", 21, [22, save, "σῴζω"]]
-    - ["us,", 23]
-    - ["we will go forth", [24, go-forth, "ἐξέρχομαι"]]
-    - ["to", [25, to]]
-    - ["you.", 26]
 - verse: "1kgdms.12.18"
   why: "Καὶ ἐπεκαλέσατο Σαμουὴλ τὸν κύριον: Samuel is the subject, the Lord the object; the Greek order kept by the rules (subject-unsure) read \"called upon Samuel the Lord\", which can be taken as calling upon Samuel. Κύριος is God."
   literal:
@@ -928,9 +871,6 @@
 - word: "1kgdms.10.10#21"
   subject: "he/she/it"
   why: "καὶ ἐπροφήτευσεν: the spirit of the clause before does not prophesy; open pronoun (kai-joined-after-another-person)."
-- word: "1kgdms.10.12#8"
-  after: "[is]"
-  why: "Καὶ τίς πατὴρ αὐτοῦ; a verbless question, \"And who his father?\" does not read."
 - word: "1kgdms.10.12#17"
   sense: also
   why: "Ἢ καὶ Σαούλ: \"Or also Saul\", the καί adverbial."
@@ -1263,33 +1203,6 @@
 - word: "1kgdms.17.33#17"
   sense: because
   why: "ὅτι παιδάριον εἶ σύ: the reason Saul gives."
-- verse: "1kgdms.17.34"
-  why: "Ποιμαίνων ἦν ὁ δοῦλός σου: periphrastic imperfect with the subject after εἰμί; the rules wrote \"Tending your bondman was\", which reads as the bondman being tended (rule fault: a participle before εἰμί with the subject after it should follow the moved subject)."
-  literal:
-    - ["And", 1]
-    - ["Dauid", 3]
-    - ["said", 2]
-    - ["to", [4, to]]
-    - ["Saoul,", 5]
-    - ["Your", 10]
-    - ["bondman", [8, absorbed], [9, bondman, "δοῦλος"]]
-    - ["was", 7]
-    - ["tending", [6, tend, "ποιμαίνω"]]
-    - ["to his", 13]
-    - ["father", [11, absorbed], 12]
-    - ["in", 14]
-    - ["the flock;", 15, 16]
-    - ["and", 17]
-    - ["whenever", 18]
-    - ["the lion", 20, 21]
-    - ["and", 22]
-    - ["the bear", 23, [24, bear, "ἄρκος"]]
-    - ["were coming", 19]
-    - ["and", 25]
-    - ["he/she/it was taking", [26, take, "λαμβάνω"]]
-    - ["sheep", 27]
-    - ["out of", 28]
-    - ["the herd,", 29, [30, herd, "ἀγέλη"]]
 - word: "1kgdms.17.35#7"
   english: "him/it"
   why: "ἐπάταξα αὐτόν: the lion or bear of the verse before; \"him\" is a person's pronoun: open form."
@@ -1390,9 +1303,6 @@
 - word: "1kgdms.18.23#16"
   before: "[Is it]"
   why: "Κοῦφον ἐν ὀφθαλμοῖς ὑμῶν ...; verbless question; \"Trifling in your eyes ...?\" does not read as a question."
-- word: "1kgdms.18.23#22"
-  after: "[am]"
-  why: "κἀγὼ ἀνὴρ ταπεινός: verbless clause."
 - word: "1kgdms.18.23#26"
   sense: not
   why: "οὐχὶ ἔνδοξος: \"not glorious\"; \"no glorious\" is not English."
@@ -1452,9 +1362,6 @@
 - word: "1kgdms.21.6#11"
   sense: because
   why: "ὅτι οὐκ ἦν ἐκεῖ ἄρτοι gives the reason he gave the holy bread."
-- word: "1kgdms.21.6#13"
-  before: "[there]"
-  why: "οὐκ ἦν ἐκεῖ ἄρτοι: existential; \"because was not there breads\" does not read."
 - word: "1kgdms.21.7#3"
   subject: ""
   why: "ἦν ἓν τῶν παιδαρίων: ἕν \"one\" is the subject; the participle συνεχόμενος had given \"he\" as well."
@@ -1465,10 +1372,6 @@
 - word: "1kgdms.21.9#18"
   english: "she/it"
   why: "αὐτή of the sword: the nominative open, as the oblique \"her/it\" would be."
-- word: "1kgdms.21.9#30"
-  subject: ""
-  before: "[there]"
-  why: "οὐκ ἔστιν ἑτέρα: \"[there] is not other\"; the rules gave \"she is not other\" (false: the other sword is the subject)."
 - word: "1kgdms.21.9#40"
   subject: ""
   before: "[there]"
@@ -1643,9 +1546,6 @@
 - word: "1kgdms.15.12#9"
   tag: "ADV"
   why: "πρωί after ἐπορεύθη: the adverb \"morning\"; the Genesis row's noun reading made it the subject (\"morning went\")."
-- word: "1kgdms.15.14#5"
-  after: "[is]"
-  why: "Καὶ τίς ἡ φωνὴ ...; a verbless τίς question: \"who the voice\" does not read."
 - word: "1kgdms.15.32#21"
   after: "[is]"
   why: "Εἰ οὕτως πικρὸς ὁ θάνατος; a verbless question: \"If so bitter the death\" does not read."
@@ -1964,9 +1864,6 @@
 - word: "1kgdms.24.1#15"
   after: "[is]"
   why: "ὅτι Δαυεὶδ ἐν τῇ ἐρήμῳ Ἐνγάδδει: a verbless clause that does not read without it."
-- word: "1kgdms.24.11#27"
-  before: "[there]"
-  why: "ὅτι οὐκ ἔστιν κακία ...: existential; \"that is not wickedness\" does not read."
 - word: "1kgdms.24.13#8"
   after: "[ones]"
   why: "Ἐξ ἀνόμων: the plural adjective as a noun; \"Out of lawless trespass\" would make it an adjective of πλημμελία."
@@ -2123,15 +2020,9 @@
 - word: "1kgdms.14.23#38"
   english: ""
   why: "ἐν τῷ ὄρει τῷ Ἐφράιμ: the article repeats ὄρει's before the name, not a dative \"to\" (as 23:24)."
-- word: "1kgdms.14.24#15"
-  after: "[is]"
-  why: "Ἐπικατάρατος ὁ ἄνθρωπος ὃς ...: a verbless curse that does not read without it."
 - word: "1kgdms.14.27#19"
   english: "his/its"
   why: "τοῦ σκήπτρου αὐτοῦ: Jonathan's staff; the rules gave \"its\"."
-- word: "1kgdms.14.28#17"
-  after: "[is]"
-  why: "Ἐπικατάρατος ὁ ἄνθρωπος ὃς ...: a verbless curse that does not read without it."
 - word: "1kgdms.14.33#3"
   tag: "N-DSM"
   why: "ἀπηγγέλη Σαοὺλ λέγοντες: it was reported to Saul; \"Saul was reported\" made him what was reported (false)."
@@ -2365,9 +2256,6 @@
 - word: "1kgdms.20.19#17"
   sense: working
   why: "ἐν τῇ ἡμέρᾳ τῇ ἐργασίμῃ: the working day, not a \"worked\" one."
-- word: "1kgdms.20.21#32"
-  before: "[there]"
-  why: "καὶ οὐκ ἔστιν λόγος Κυρίου: existential; \"and is not word\" does not read."
 - word: "1kgdms.20.25#25"
   english: "of Saoul"
   why: "ἐκ πλαγίων Σαούλ: the name is the genitive of πλαγίων, \"out of flanks of Saul\"; the rules left it without its case."
@@ -2440,12 +2328,6 @@
     - ["into", 24]
     - ["the wilderness", 25, 26]
     - ["of Maan.", [27, name, "Μαάν"]]
-- word: "1kgdms.25.2#2"
-  before: "[there]"
-  why: "Καὶ ἦν ἄνθρωπος: existential; \"And was human in Maon\" does not read."
-- word: "1kgdms.25.2#16"
-  after: "[was]"
-  why: "ὁ ἄνθρωπος μέγας σφόδρα: verbless (as 19:4)."
 - word: "1kgdms.25.2#20"
   after: "[were]"
   why: "τούτῳ ποίμνια τρισχίλια: verbless, a dative possessor."
@@ -2498,9 +2380,6 @@
 - word: "1kgdms.25.24#13"
   before: "[is]"
   why: "Ἐν ἐμοί ... ἡ ἀδικία μου: verbless."
-- word: "1kgdms.25.25#22"
-  after: "[is]"
-  why: "Ναβὰλ ὄνομα αὐτῷ: verbless."
 - word: "1kgdms.25.30#2"
   subject: "it"
   why: "καὶ ἔσται ὅτι: impersonal \"it will be that\" (as καὶ ἔσται ὅταν)."
@@ -2576,9 +2455,6 @@
 - word: "1kgdms.26.15#7"
   after: "[are]"
   why: "Οὐκ ἀνὴρ σύ;: verbless question."
-- word: "1kgdms.26.15#10"
-  after: "[is]"
-  why: "τίς ὡς σὺ ἐν Ἰσραήλ;: verbless τίς question."
 - verse: "1kgdms.26.16"
   why: "τὸν βασιλέα κύριον ὑμῶν τὸν χριστὸν Κυρίου: \"the king your lord, the anointed of [the] Lord\" (κύριον Saul); the rules moved χριστόν before κύριον as an attributive (\"your anointed lord of [the] Lord\"). Rule fault: an articular noun in apposition after an anarthrous noun was read as its adjective. Also supplies [is]/[are] in the two verbless clauses and φακός \"flask\"."
   literal:
@@ -2743,9 +2619,6 @@
     - ["to me", 46]
     - ["what", 47]
     - ["I will make.", 48]
-- word: "1kgdms.29.3#7"
-  after: "[are]"
-  why: "Τίνες οἱ διαπορευόμενοι οὗτοι; verbless plural question: \"Who the [ones] passing through these?\" does not read."
 - word: "1kgdms.29.3#38"
   english: "him/it"
   why: "ἐν αὐτῷ is David (the nearest noun is ἔτος \"year\"): the open form, not \"it\"."

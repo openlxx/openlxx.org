@@ -265,9 +265,9 @@
 - verse: 11
   status: draft
   literal:
+    - ["he/she/it is", 3]
     - ["leprosy", 1]
-    - ["being made old", [2, make-old, "παλαιόω"]]
-    - ["is;", 3]
+    - ["being made old;", [2, make-old, "παλαιόω"]]
     - ["in", 4]
     - ["the skin", 5, [6, skin, "δέρμα"]]
     - ["of the body", 7, [8, body]]
@@ -281,8 +281,8 @@
     - ["him", 17]
     - ["apart,", {cont: 16}]
     - ["that", 18]
-    - ["unclean", 19]
-    - ["he is.", 20]
+    - ["he is", 20]
+    - ["unclean.", 19]
 
 - verse: 12
   status: draft
@@ -362,8 +362,8 @@
     - ["will defile", [10, defile, "μιαίνω"]]
     - ["him,", 11]
     - ["that", 16]
-    - ["unclean", 17]
-    - ["he is;", 18]
+    - ["he is", 18]
+    - ["unclean;", 17]
     - ["he/she/it is", 20]
     - ["leprosy.", 19]
 
@@ -399,8 +399,8 @@
     - ["the priest", 15, 16]
     - ["will cleanse", 14]
     - ["the stroke;", 17, [18, stroke, "ἁφή"]]
-    - ["clean", 19]
-    - ["he is.", 20]
+    - ["he is", 20]
+    - ["clean.", 19]
 
 - verse: 18
   status: draft
@@ -869,8 +869,8 @@
     - ["the yellow", 18, [20, attributive], [21, yellow, "ξανθός"]]
     - ["hair,", [19, hair, "θρίξ"]]
     - ["that", 22]
-    - ["unclean", 23]
-    - ["he is;", 24]
+    - ["he is", 24]
+    - ["unclean;", 23]
 
 - verse: 37
   status: draft
@@ -890,8 +890,8 @@
     - ["him/it,", 14]
     - ["the fracture", 16, [17, fracture, "θραῦσμα"]]
     - ["has become healthy,", [15, become-healthy, "ὑγιάζω"]]
-    - ["clean", 18]
-    - ["he/she/it is,", 19]
+    - ["he/she/it is", 19]
+    - ["clean,", 18]
     - ["and", 20]
     - ["the priest", 23, 24]
     - ["will cleanse", 21]
@@ -931,15 +931,15 @@
     - ["turning whitish,", [14, turn-whitish, "λευκαθίζω"]]
     - ["he/she/it is", 16]
     - ["white rash,", [15, white-rash, "ἀλφός"]]
-    - ["clean", 17]
-    - ["he is;", 18]
+    - ["he is", 18]
+    - ["clean;", 17]
     - ["he/she/it will blossom", [19, blossom, "ἐξανθέω"]]
     - ["in", 20]
     - ["the skin", 21, [22, skin, "δέρμα"]]
     - ["of his/its", 25]
     - ["flesh,", [23, absorbed], 24]
-    - ["clean", 26]
-    - ["he is.", 27]
+    - ["he is", 27]
+    - ["clean.", 26]
 
 - verse: 40
   status: draft
@@ -950,10 +950,10 @@
     - ["his/its", 7]
     - ["head", [5, absorbed], 6]
     - ["lose hair,", [4, lose-hair, "μαδάω"]]
-    - ["bald", [8, bald, "φαλακρός"]]
-    - ["he is,", 9]
-    - ["clean", 10]
-    - ["he is;", 11]
+    - ["he is", 9]
+    - ["bald,", [8, bald, "φαλακρός"]]
+    - ["he is", 11]
+    - ["clean;", 10]
 
 - verse: 41
   status: draft
@@ -965,10 +965,10 @@
     - ["his/its", 8]
     - ["head", [6, absorbed], 7]
     - ["lose hair,", [5, lose-hair, "μαδάω"]]
-    - ["front-bald", [9, front-bald, "ἀναφάλαντος"]]
-    - ["he is,", 10]
-    - ["clean", 11]
-    - ["he is.", 12]
+    - ["he is", 10]
+    - ["front-bald,", [9, front-bald, "ἀναφάλαντος"]]
+    - ["he is", 12]
+    - ["clean.", 11]
 
 - verse: 42
   status: draft
@@ -1082,8 +1082,8 @@
     - ["him/it,", 8]
     - ["unclean", 11]
     - ["being", 12]
-    - ["unclean", 13]
-    - ["he will be;", 14]
+    - ["he will be", 14]
+    - ["unclean;", 13]
     - ["detached", 15]
     - ["he will be seated,", [16, be-seated, "κάθημαι"]]
     - ["outside", 17]
@@ -1319,8 +1319,8 @@
     - ["and", 19]
     - ["the stroke", 20, [21, stroke, "ἁφή"]]
     - ["does not spread,", 22, [23, spread, "διαχέω"]]
-    - ["unclean", 24]
-    - ["he/she/it is,", 25]
+    - ["he/she/it is", 25]
+    - ["unclean,", 24]
     - ["in", 26]
     - ["fire", 27]
     - ["he/she/it will be burned up;", 28]
@@ -1383,9 +1383,9 @@
     - ["every", [18, every]]
     - ["leather", [20, leather, "δερμάτινος"]]
     - ["article,", [19, article]]
+    - ["he/she/it is", 23]
     - ["leprosy", 21]
-    - ["blossoming", [22, blossom, "ἐξανθέω"]]
-    - ["is;", 23]
+    - ["blossoming;", [22, blossom, "ἐξανθέω"]]
     - ["in", 24]
     - ["fire", 25]
     - ["he/she/it will be burned up", 26]
@@ -1418,14 +1418,15 @@
     - ["the second", 24, 25]
     - ["[time]"]
     - ["will be laundered;", [23, launder, "πλύνω"]]
-    - ["clean", 26]
-    - ["he/she/it will be.", 27]
+    - ["he/she/it will be", 27]
+    - ["clean.", 26]
 
 - verse: 59
   status: draft
   literal:
     - ["This", 1]
-    - ["law", [2, absorbed], 3]
+    - ["[is]"]
+    - ["the law", 2, 3]
     - ["of stroke", 4]
     - ["of leprosy", 5]
     - ["of woolen", [7, woolen, "ἐρεοῦς"]]

@@ -243,8 +243,8 @@
     - ["of every", [5, every]]
     - ["soul", 6]
     - ["of human", 7]
-    - ["unclean", 8]
     - ["will be", 9]
+    - ["unclean", 8]
     - ["seven", 10]
     - ["days;", 11]
 
@@ -269,9 +269,8 @@
     - ["and", 23]
     - ["on the seventh", 24, [26, attributive], 27]
     - ["day,", 25]
-    - ["not", 28]
-    - ["clean", 29]
-    - ["he will be.", 30]
+    - ["he will not be", 28, 30]
+    - ["clean.", 29]
 
 - verse: 13
   status: draft
@@ -300,8 +299,8 @@
     - ["was not spattered around", 27, [28, spatter-around, "περιρραντίζω"]]
     - ["upon", 29]
     - ["him;", 30]
-    - ["unclean", 31]
-    - ["he is,", 32]
+    - ["he is", 32]
+    - ["unclean,", 31]
     - ["further", 33]
     - ["his", 36]
     - ["uncleanness", [34, absorbed], 35]
@@ -315,7 +314,7 @@
     - ["And", 1]
     - ["this", 2]
     - ["[is]"]
-    - ["the law;", [3, absorbed], 4]
+    - ["the law;", 3, 4]
     - ["human", 5]
     - ["if", [6, if]]
     - ["he/she/it die", 7]
@@ -372,8 +371,8 @@
     - ["sepulcher,", [17, sepulcher, "μνῆμα"]]
     - ["seven", 18]
     - ["days", 19]
-    - ["unclean", 20]
-    - ["he will be.", 21]
+    - ["he will be", 21]
+    - ["unclean.", 20]
 
 - verse: 17
   status: draft
@@ -489,8 +488,8 @@
     - ["was not spattered around", 25, [26, spatter-around, "περιρραντίζω"]]
     - ["upon", 27]
     - ["him,", 28]
-    - ["unclean", 29]
-    - ["he is.", 30]
+    - ["he is", 30]
+    - ["unclean.", 29]
 
 - verse: 21
   status: draft
@@ -512,8 +511,8 @@
     - ["the [one] touching", 16, [17, touch, "ἅπτω"]]
     - ["the water", 18, 19]
     - ["of the spattering", 20, 21]
-    - ["unclean", 22]
     - ["will be", 23]
+    - ["unclean", 22]
     - ["until", 24]
     - ["evening;", 25]
 
@@ -527,12 +526,12 @@
     - ["the unclean", 7, 8]
     - ["touch", 5]
     - ["him/it,", 6]
-    - ["unclean", 9]
-    - ["he/she/it will be,", 10]
+    - ["he/she/it will be", 10]
+    - ["unclean,", 9]
     - ["and", 11]
     - ["the soul", 12, 13]
     - ["touching", [14, attributive], [15, touch, "ἅπτω"]]
-    - ["unclean", 16]
     - ["will be", 17]
+    - ["unclean", 16]
     - ["until", 18]
     - ["evening.", 19]

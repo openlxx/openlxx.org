@@ -11,6 +11,7 @@
     - ["hope;", 2]
     - ["to Salomon.", [3, unrendered], [4, name, "Σαλωμών"]]
     - ["Happy", 5]
+    - ["[is]"]
     - ["man", 6]
     - ["of whom", 7]
     - ["his", 10]
@@ -47,8 +48,7 @@
     - ["of his", 11]
     - ["hands", 10]
     - ["by", [12, by]]
-    - ["[the]"]
-    - ["lord", 13]
+    - ["[the] lord", 13]
     - ["his", 15]
     - ["God.", 14]
 
@@ -133,6 +133,7 @@
   status: draft
   literal:
     - ["Blessed", 1]
+    - ["[is]"]
     - ["[the]"]
     - ["lord", 2]
     - ["the [one] making", 3, 4]

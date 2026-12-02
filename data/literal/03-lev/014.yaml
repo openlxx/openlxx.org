@@ -19,7 +19,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["law", [2, absorbed], 3]
+    - ["[is]"]
+    - ["the law", 2, 3]
     - ["of the leper,", 4, 5]
     - ["on which", 6]
     - ["ever", 7]
@@ -1024,10 +1025,10 @@
     - ["all", 7]
     - ["the days", 8, 9]
     - ["which", 10]
-    - ["set apart", [11, set-apart, "ἀφορίζω"]]
     - ["she is", 12]
-    - ["unclean", 13]
+    - ["set apart", [11, set-apart, "ἀφορίζω"]]
     - ["he will be", 14]
+    - ["unclean", 13]
     - ["until", 15]
     - ["evening,", 16]
 
@@ -1207,7 +1208,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["law", [2, absorbed], 3]
+    - ["[is]"]
+    - ["the law", 2, 3]
     - ["according to", 4]
     - ["every", [5, every]]
     - ["stroke", [6, stroke, "ἁφή"]]
@@ -1247,5 +1249,6 @@
     - ["day", 9]
     - ["he/she/it will be cleansed;", [10, cleanse, "καθαρίζω"]]
     - ["this", 11]
-    - ["law", [12, absorbed], 13]
+    - ["[is]"]
+    - ["the law", 12, 13]
     - ["of the leprosy.", 14, 15]

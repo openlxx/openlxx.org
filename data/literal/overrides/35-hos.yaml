@@ -7,9 +7,6 @@
 # unreadable without them; no pronoun chosen from a referent.
 
 # Hosea 1
-- word: "hos.1.5#2"
-  subject: "it"
-  why: "καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ + a finite verb: impersonal \"and it will be\" (as Isaiah 7:18)."
 - word: "hos.1.10#17"
   subject: ""
   why: "ἣ οὐκ ἐκμετρηθήσεται οὐδὲ ἐξαριθμηθήσεται: the relative (the sand) is the subject of both verbs."
@@ -19,9 +16,6 @@
 - word: "hos.1.11#23"
   sense: because
   why: "ὅτι gives the reason."
-- word: "hos.1.11#24"
-  after: "[is]"
-  why: "ὅτι μεγάλη ἡ ἡμέρα τοῦ Ἰεζραέλ: a verbless clause; \"because great the day\" does not read."
 
 # Hosea 2
 - word: "hos.2.2#7"
@@ -145,9 +139,6 @@
     - ["names", [15, absorbed], 16]
     - ["will not be remembered at all", 11, 12, [13, remember, "μιμνῄσκω"]]
     - ["any longer.", [14, any-longer]]
-- word: "hos.2.21#2"
-  subject: "it"
-  why: "καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ ... ἐπακούσομαι: impersonal \"and it will be\" (as 1:5)."
 - word: "hos.2.22#14"
   english: "they"
   why: "καὶ αὐτὰ ἐπακούσεται: αὐτά (the grain, wine and oil) is the subject, a neuter plural with a singular verb; the rules read it as an object (\"them he/she/it will listen\")."
@@ -186,9 +177,6 @@
 - word: "hos.4.1#9"
   after: "[is]"
   why: "ὅτι κρίσις τῷ κυρίῳ: a verbless clause; \"because judgment to the Lord\" does not read."
-- word: "hos.4.1#17"
-  before: "[there]"
-  why: "οὐκ ἔστιν ἀλήθεια: existential; \"since is not truth\" does not read."
 - word: "hos.4.4#4"
   subject: ""
   why: "μηδεὶς μήτε δικάζηται: μηδείς is the subject; the rules added \"he/she/it\", a second actor."
@@ -234,9 +222,6 @@
 - word: "hos.5.1#21"
   sense: because
   why: "ὅτι gives the reason."
-- word: "hos.5.2#7"
-  after: "[am]"
-  why: "ἐγὼ δὲ παιδευτὴς ὑμῶν: a verbless clause; \"But I your instructor\" does not read."
 - word: "hos.5.4#12"
   sense: because
   why: "ὅτι gives the reason."
@@ -537,9 +522,6 @@
   lemma: "Λίβανος"
   tag: "N-GSM"
   why: "ὡς οἶνος Λιβάνου: wine of Lebanon, as 14:6."
-- word: "hos.14.9#1"
-  after: "[is]"
-  why: "τίς σοφὸς καὶ συνήσει ταῦτα: \"Who wise\" does not read."
 - word: "hos.14.9#4"
   subject: ""
   why: "Its subject is τίς σοφός."

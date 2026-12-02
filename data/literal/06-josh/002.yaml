@@ -39,7 +39,8 @@
     - ["harlot", 33]
     - ["to whom", 34]
     - ["name", 35]
-    - ["[was] Rhaab,", [36, rahab]]
+    - ["[was]"]
+    - ["Rhaab,", [36, rahab]]
     - ["and", 37]
     - ["lodged", [38, lodge, "καταλύω"]]
     - ["there.", 39]
@@ -462,7 +463,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["will be", 2]
+    - ["it will be", 2]
     - ["every", [3, every]]
     - ["who", 4]
     - ["ever", 5]

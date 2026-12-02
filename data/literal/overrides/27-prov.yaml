@@ -74,9 +74,6 @@
 - word: "prov.21.29#13"
   english: "his/its"
   why: "Not the face (a thing): the upright man's ways; open form."
-- word: "prov.21.30#2"
-  before: "[There]"
-  why: "Existential οὐκ ἔστιν: \"Is not wisdom\" does not read."
 - word: "prov.21.31#8"
   after: "[is]"
   why: "Verbless: παρὰ δὲ Κυρίου ἡ βοήθεια."
@@ -119,9 +116,6 @@
 - word: "prov.22.14#12"
   english: "him/it"
   why: "αὐτόν is the trench (βόθρος), not the lawbreaker; open form."
-- word: "prov.22.14a#1"
-  before: "[There]"
-  why: "Existential εἰσίν."
 - word: "prov.22.15#8"
   lemma: "παιδεία"
   tag: "N-NSF"
@@ -428,9 +422,6 @@
 - word: "prov.26.11#20"
   english: "of himself/itself"
   why: "ἑαυτοῦ refers to ἄφρων, a person. Open form."
-- word: "prov.26.11a#1"
-  before: "[There]"
-  why: "Existential ἔστιν: \"Is ignominy bringing on sin\" reads as a question."
 - word: "prov.26.11a#6"
   before: "[there]"
   why: "Existential ἔστιν, as in the first half."
@@ -1190,9 +1181,6 @@
 - word: "prov.3.12#1"
   english: "whom"
   why: "ὃν with no antecedent, the son the Lord loves: a person (rule 16a who/whom)."
-- word: "prov.3.13#1"
-  after: "[is]"
-  why: "Verbless clause: Happy [is] human who found wisdom."
 - word: "prov.3.14#1"
   after: "[is]"
   why: "Verbless clause: better [is] her/it to trade than ..."
@@ -1235,12 +1223,6 @@
 - word: "prov.3.16#15"
   english: "her/its"
   why: "Wisdom's left hand: the open form, not \"its\"."
-- word: "prov.3.17#2"
-  after: "[are]"
-  why: "Verbless clause: Her/its ways [are] good ways."
-- word: "prov.3.17#9"
-  after: "[are]"
-  why: "Verbless clause: all her/its paths [are] in peace."
 - word: "prov.3.18#7"
   english: "her/it"
   why: "Those clinging to wisdom, not to life (the nearest noun ζωῆς): the open form."
@@ -1661,9 +1643,6 @@
 - word: "prov.14.11#6"
   english: "of [ones] setting straight"
   why: "κατορθούντων, an anarthrous substantival participle (the ones setting straight), not a gerund \"of setting straight\" (rule fault, ursinia-vff.63)."
-- word: "prov.14.12#1"
-  before: "[There]"
-  why: "ἔστιν ὁδός existential at the head of the verse: \"Is way\" reads as a question."
 - word: "prov.14.19#8"
   tag: "N-APF"
   why: "θύρας δικαίων: accusative plural, the object of θεραπεύσουσιν (attend to doors), not a genitive singular."
@@ -1688,9 +1667,6 @@
 - word: "prov.14.24#3"
   before: "[is]"
   why: "Verbless clause: crown of wise [is] crafty."
-- word: "prov.14.24#8"
-  before: "[is]"
-  why: "Verbless clause: the stopping place of witless [is] bad."
 - word: "prov.14.26#4"
   before: "[is]"
   why: "Verbless clause: in fear of [the] Lord [is] hope of strength."
@@ -1855,9 +1831,6 @@
 - word: "prov.16.11#3"
   before: "[is]"
   why: "Verbless clause: tipping of scale [is] righteousness beside [the] Lord."
-- word: "prov.16.11#11"
-  before: "[are]"
-  why: "Verbless clause: his works [are] righteous weight-stones."
 - word: "prov.16.12#3"
   before: "[is]"
   why: "Verbless clause: abomination to king [is] the [one] making bad."
@@ -2147,25 +2120,6 @@
     - ["of himself", 9]
     - ["he/she/it treasures up", [11, treasure-up, "θησαυρίζω"]]
     - ["fire.", 12]
-- verse: "prov.16.30"
-  why: "οὗτος κάμινός ἐστιν κακίας: οὗτος (masculine) does not agree with κάμινος (feminine): it is the subject, \"this [one] is furnace of wickedness\"; the rules made it attributive (\"this furnace is of wickedness\"). Written with the predicate after εἰμί (rule 2a)."
-  literal:
-    - ["But", 2]
-    - ["supporting", 1]
-    - ["his", 4]
-    - ["eyes", 3]
-    - ["he reasons", [5, reason, "διαλογίζομαι"]]
-    - ["diverted,", 6]
-    - ["but", 8]
-    - ["he/she/it defines", 7]
-    - ["with his", 11]
-    - ["lips", [9, absorbed], 10]
-    - ["all", 12]
-    - ["the bad,", 13, 14]
-    - ["this [one]", 15]
-    - ["is", 17]
-    - ["furnace", [16, furnace, "κάμινος"]]
-    - ["of wickedness.", 18]
 # Proverbs 4-6
 - word: "prov.4.1#2"
   sense: boy
@@ -2577,9 +2531,6 @@
   sense: near
   english: "[ones] near"
   why: "τοῖς πλησίον: the adverb with the article, \"the [ones] near\" (as Exodus 12:4); \"of neighbor\" misreads it."
-- word: "prov.9.13#7"
-  subject: ""
-  why: "Γυνὴ ... γίνεται: the woman is the subject; the impersonal \"it\" doubled it."
 - word: "prov.9.18b#4"
   tag: "A-GSN"
   why: "ὕδατος ἀλλοτρίου: agrees with neuter ὕδωρ, \"from foreign water\"."
@@ -3200,9 +3151,6 @@
 - word: "prov.29.1#5"
   english: "than stiff-necked"
   why: "Genitive of comparison after κρείσσων: \"than stiff-necked man\"."
-- word: "prov.29.1#8"
-  after: "[there]"
-  why: "οὐκ ἔστιν ἴασις is existential: \"[there] is not cure\"."
 - verse: "prov.29.5"
   why: "Headless ὅς of a person: \"Who\" (rule 16a). τοῦ ἑαυτοῦ φίλου gave \"of the of itself of friend\" (rule 7 should give \"of the friend of himself\"); the reflexive kept open, \"himself/itself\". Written by the rules."
   literal:
@@ -3239,9 +3187,6 @@
 - word: "prov.29.12#8"
   english: "him/it"
   why: "ὑπ’ αὐτόν is the king; the rules took λόγον, \"it\". The open form."
-- word: "prov.29.12#9"
-  before: "[are]"
-  why: "Verbless: πάντες οἱ ὑπ’ αὐτὸν παράνομοι."
 - word: "prov.29.15#1"
   sense: blow
   why: "πληγαί that give wisdom: blows of correction, not plagues."

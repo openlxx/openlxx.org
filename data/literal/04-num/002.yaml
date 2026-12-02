@@ -518,7 +518,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["inspection", [2, absorbed], [3, inspection, "ἐπίσκεψις"]]
+    - ["[is]"]
+    - ["the inspection", 2, [3, inspection, "ἐπίσκεψις"]]
     - ["of the sons", 4, 5]
     - ["of Israel", 6]
     - ["according to", 7]

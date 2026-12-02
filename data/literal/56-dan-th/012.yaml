@@ -270,7 +270,8 @@
   status: draft
   literal:
     - ["Happy", 1]
-    - ["the [one] waiting", [2, attributive], [3, wait, "ὑπομένω"]]
+    - ["[is]"]
+    - ["the [one] waiting", 2, [3, wait, "ὑπομένω"]]
     - ["and", 4]
     - ["having reached", [5, reach, "φθάνω"]]
     - ["for", [6, for]]

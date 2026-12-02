@@ -457,7 +457,8 @@
   status: draft
   literal:
     - ["Lord,", 1]
-    - ["he is not", 2, 3]
+    - ["[there]"]
+    - ["is not", 2, 3]
     - ["like", 4]
     - ["you,", 5]
     - ["and", 6]
@@ -476,7 +477,8 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it is not", 2, 3]
+    - ["[there]"]
+    - ["is not", 2, 3]
     - ["as", 4]
     - ["your", 7]
     - ["people", [5, absorbed], 6]

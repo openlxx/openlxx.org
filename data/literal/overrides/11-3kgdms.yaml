@@ -21,9 +21,6 @@
 - word: "3kgdms.3.9#23"
   sense: because
   why: "ὅτι τίς δυνήσεται κρίνειν: the reason for the request, \"because who will be able\"; \"that who\" does not read."
-- word: "3kgdms.3.4#10"
-  after: "[was]"
-  why: "ὅτι αὐτὴ ὑψηλοτάτη καὶ μεγάλη: a verbless clause, \"that she most high\" does not read."
 - word: "3kgdms.3.6#13"
   english: "my"
   why: "τοῦ δούλου σου Δαυεὶδ τοῦ πατρός μου: \"my father\" is in apposition to David, not \"David of my father\"."
@@ -46,9 +43,6 @@
 - word: "3kgdms.3.27#19"
   english: "him/it"
   why: "θανάτῳ μὴ θανατώσητε αὐτόν: as 3:26, not θάνατος; the open form."
-- word: "3kgdms.3.27#20"
-  after: "[is]"
-  why: "αὐτὴ ἡ μήτηρ αὐτοῦ: a verbless clause, \"she his/its mother\" does not read."
 - word: "3kgdms.3.27#23"
   english: "his/its"
   why: "ἡ μήτηρ αὐτοῦ: the child's, not θάνατος (nearest masculine, which gave \"its\"); the open form."
@@ -166,9 +160,6 @@
   english: "the"
   after: "[ones]"
   why: "As word 15: τῶν παρεστηκότων is a second apposition to the lads."
-- word: "3kgdms.12.10#47"
-  before: "[is]"
-  why: "Ἡ μικρότης μου παχυτέρα τῆς ὀσφύος: verbless clause."
 - word: "3kgdms.12.12#8"
   tag: "N-ASM"
   why: "τὸν βασιλέα Ῥοβοάμ: the name in apposition, not its genitive."
@@ -232,12 +223,6 @@
   lemma: "ἄρσις"
   tag: "N-DPF"
   why: "ἐν ταῖς ἄρσεσιν οἴκου Ἐφράιμ: the dative plural of ἄρσις \"lifting\", as ἐπὶ τὰς ἄρσεις οἴκου Ἰωσήφ earlier in the verse; not ἄρσην \"male\"."
-- word: "3kgdms.12.24e#18"
-  after: "[was]"
-  why: "αὕτη ἡ μεγάλη ἐν μέσῳ τῶν θυγατέρων: verbless clause."
-- word: "3kgdms.12.24h#18"
-  after: "[was]"
-  why: "καὶ ῥῆμα Κυρίου μετ’ αὐτοῦ: verbless clause."
 - word: "3kgdms.12.24i#25"
   before: "[was]"
   why: "καὶ ὁ ἄνθρωπος πρεσβύτερος: verbless clause."
@@ -447,9 +432,6 @@
 - word: "3kgdms.8.46#4"
   sense: because
   why: "ὅτι οὐκ ἔστιν ἄνθρωπος: the reason, \"for there is no human who will not sin\"."
-- word: "3kgdms.8.46#6"
-  before: "[there]"
-  why: "οὐκ ἔστιν ἄνθρωπος ὅς: existential; \"is not human who\" does not read."
 - word: "3kgdms.8.47#3"
   tag: "N-APF"
   why: "ἐπιστρέψουσιν καρδίας αὐτῶν: accusative plural, the object \"their hearts\", not a genitive."
@@ -512,12 +494,6 @@
 - word: "3kgdms.7.6#23"
   english: "her/its"
   why: "ἐπὶ πρόσωπον αὐτῆς: no feminine noun in the verse; a thing (the hall), the open form."
-- word: "3kgdms.7.47#2"
-  before: "[There]"
-  why: "οὐκ ἦν σταθμὸς τοῦ χαλκοῦ: existential; \"Was not balance\" does not read."
-- word: "3kgdms.7.47#16"
-  before: "[there]"
-  why: "οὐκ ἦν τέρμα: existential, as 7:47#2."
 - word: "3kgdms.8.7#14"
   tag: "T-NPN"
   why: "καὶ περιεκάλυπτον τὰ χερουβείν: the cherubim are the subject (as in the clause before), not the object."
@@ -720,9 +696,6 @@
 - word: "3kgdms.10.6#6"
   tag: "N-ASM"
   why: "πρὸς τὸν βασιλέα Σαλωμών: the name in apposition, \"the king Solomon\" (rule fault: βασιλεύς + name)."
-- word: "3kgdms.10.6#7"
-  after: "[is]"
-  why: "Ἀληθινὸς ὁ λόγος: verbless clause; \"Genuine the word which I heard\" does not read."
 - word: "3kgdms.10.7#14"
   tag: "V-PAP-DPM"
   why: "τοῖς λαλοῦσίν μοι: the articular participle, \"the [ones] speaking to me\"; not the finite verb."
@@ -841,30 +814,6 @@
   lemma: "Ἰδουμαῖος"
   tag: "N-APF"
   why: "Σύρας καὶ Ἰδουμαίας: Idumean women, in the list of foreign women; not the land's genitive."
-- verse: "3kgdms.11.4"
-  why: "μετὰ Κυρίου θεοῦ αὐτοῦ: θεοῦ is in apposition, \"[the] Lord his God\"; the rules gave \"[the] Lord of his God\", and the possessive keeps the \"of\" past an english override (ursinia-vff.62: Κυρίου θεοῦ in apposition)."
-  literal:
-    - ["And", 1]
-    - ["it came to be", 2]
-    - ["in", 3]
-    - ["season", 4]
-    - ["of old age", [5, old-age, "γῆρας"]]
-    - ["of Salomon", [6, name, "Σαλωμών"]]
-    - ["and", 7]
-    - ["his", 12]
-    - ["heart", [10, absorbed], 11]
-    - ["was not", 8, 9]
-    - ["perfect", 13]
-    - ["with", 14]
-    - ["[the]"]
-    - ["lord", 15]
-    - ["his", 17]
-    - ["God", 16]
-    - ["just as", 18]
-    - ["the heart", 19, 20]
-    - ["of Dauid", 21]
-    - ["his", 24]
-    - ["father;", [22, absorbed], 23]
 - word: "3kgdms.11.5#4"
   english: "abomination"
   why: "τῇ Ἀστάρτῃ βδελύγματι Σιδωνίων: in apposition to Ashtoreth (\"to Ashtoreth, abomination of Sidonians\"), not an instrument \"with abomination\"."
@@ -1003,9 +952,6 @@
 - word: "3kgdms.18.25#19"
   after: "[are]"
   why: "ὅτι πολλοὶ ὑμεῖς: a verbless clause."
-- word: "3kgdms.18.26#25"
-  after: "[there]"
-  why: "καὶ οὐκ ἦν φωνή: existential; \"and was not voice\" does not read (on καί: a supplied word before οὐκ is lost when the negation joins its verb)."
 - word: "3kgdms.18.26#29"
   after: "[there]"
   why: "καὶ οὐκ ἦν ἀκρόασις: existential, as #25."
@@ -1078,9 +1024,6 @@
 - word: "3kgdms.19.7#19"
   after: "[is]"
   why: "ὅτι πολλὴ ἀπὸ σοῦ ἡ ὁδός: a verbless clause."
-- word: "3kgdms.19.9#18"
-  after: "[are]"
-  why: "Τί σὺ ἐνταῦθα: a verbless question with a pronoun subject."
 - word: "3kgdms.19.11#23"
   tag: "N-APF"
   why: "συντρῖβον πέτρας: the object of the participle, accusative plural \"rocks\"."
@@ -1090,9 +1033,6 @@
 - word: "3kgdms.19.12#9"
   after: "[was]"
   why: "οὐκ ἐν τῷ πυρὶ Κύριος: a verbless clause."
-- word: "3kgdms.19.13#28"
-  after: "[are]"
-  why: "Τί σὺ ἐνταῦθα: as 19:9."
 - word: "3kgdms.19.15#18"
   english: "of Damaskos"
   why: "ἐρήμου Δαμασκοῦ: the genitive lost its \"of\" after the adjective-noun ἐρήμου."
@@ -1283,36 +1223,6 @@
     - ["they stood aside", [37, stand-aside, "μεθίστημι"]]
     - ["and", 38]
     - ["went away.", 39]
-- verse: "3kgdms.18.43"
-  why: "Οὐκ ἔστιν οὐθέν: existential, \"[There] is not anything\"; a supplied word before Οὐκ is lost when the negation joins its verb, and one after εἶπεν lands before the speech comma (rule fault). The rest as generated."
-  literal:
-    - ["and", 1]
-    - ["he/she/it said", 2]
-    - ["to his/its", 5]
-    - ["lad,", [3, absorbed], [4, lad, "παιδάριον"]]
-    - ["Go up", [6, go-up, "ἀναβαίνω"]]
-    - ["and", 7]
-    - ["gaze", 8]
-    - ["way", 9]
-    - ["of the sea.", 10, 11]
-    - ["And", 12]
-    - ["the lad", 14, 15]
-    - ["gazed", 13]
-    - ["and", 16]
-    - ["said,", 17]
-    - ["[There]"]
-    - ["is not", 18, 19]
-    - ["anything;", [20, anything]]
-    - ["and", 21]
-    - ["Eleiou", [23, name, "Ἠλειού"]]
-    - ["said,", 22]
-    - ["And", 24]
-    - ["you", 25]
-    - ["turn again", [26, turn-again, "ἐπιστρέφω"]]
-    - ["seven times,", [27, seven-times, "ἑπτάκις"]]
-    - ["and", 28]
-    - ["turn back", 29]
-    - ["seven times.", [30, seven-times, "ἑπτάκις"]]
 - verse: "3kgdms.18.39"
   why: "εἶπόν is third plural, the people. Ἀληθῶς Κύριος ὁ θεός· αὐτὸς ὁ θεός: two verbless predications, \"[the] Lord [is] the God; he [is] the God\"; the phrase rule gave \"the Lord God; he God\", which confesses nothing (rule fault, as 18:21)."
   literal:
@@ -1335,15 +1245,9 @@
     - ["the", 16]
     - ["God;", 17]
 # 3kgdms 1
-- word: "3kgdms.1.1#4"
-  after: "[was]"
-  why: "ὁ βασιλεὺς Δαυείδ: the name in apposition, not \"the king of David\" (rule fault: a name after a declined noun taken as its genitive, as 2 Kingdoms 9:5; a nominative tag moved πρεσβύτερος before the name, so the English, as 2 Kingdoms 11:18); the clause is verbless."
 - word: "3kgdms.1.3#12"
   lemma: "Ἀβεισά"
   why: "τὴν Ἀβεισὰ τὴν Σωμανεῖτιν: Abishag, not Abishai (the form row of 2 Kingdoms)."
-- word: "3kgdms.1.4#3"
-  after: "[was]"
-  why: "ἡ νεᾶνις καλὴ ἕως σφόδρα: a verbless clause."
 - word: "3kgdms.1.6#8"
   sense: ever
   why: "οὐκ ἀπεκώλυσεν ... οὐδέποτε: the doubled negation; \"did not ... never\" would cancel."
@@ -1566,9 +1470,6 @@
 - word: "3kgdms.2.22#17"
   lemma: "Ἀβεισά"
   why: "τὴν Ἀβεισά: Abishag, not Abishai."
-- word: "3kgdms.2.22#26"
-  after: "[is]"
-  why: "ὅτι οὗτος ἀδελφός μου ὁ μέγας: verbless; without the copula the predicate reads as an attribute."
 - word: "3kgdms.2.22#34"
   after: "[is]"
   why: "καὶ αὐτῷ Ἀβιαθὰρ ὁ ἱερεύς ...: verbless clause."
@@ -1607,9 +1508,6 @@
   subject: ""
   before: "[there]"
   why: "ἦν τῷ Σαλωμὼν ἑβδομήκοντα χιλιάδες: existential, the thousands are what was; no he/she/it."
-- word: "3kgdms.2.35h#2"
-  after: "[are]"
-  why: "καὶ οὗτοι οἱ ἄρχοντες ...: verbless heading of a list."
 - word: "3kgdms.2.35o#9"
   after: "[are]"
   why: "ὅτι ἀνὴρ φρόνιμος σύ: verbless clause."
@@ -1879,9 +1777,6 @@
 - word: "3kgdms.15.3#9"
   english: "which"
   why: "αἷς ἐποίησεν: the relative is attracted to the dative of ἁμαρτίαις (for ἅς), the object of ἐποίησεν; \"to which he made\" does not read."
-- word: "3kgdms.15.3#22"
-  english: "God"
-  why: "μετὰ Κυρίου θεοῦ αὐτοῦ: \"with [the] Lord his God\", θεοῦ in apposition; \"[the] Lord of his God\" is false."
 - word: "3kgdms.15.4#1"
   sense: because
   why: "ὅτι διὰ Δαυείδ: gives the reason the line continued after 15:3, not \"that\"."
@@ -1969,9 +1864,6 @@
 - word: "3kgdms.16.13#9"
   english: "his"
   why: "As word 6: the possessive of the apposition takes no \"of\"."
-- word: "3kgdms.15.3#23"
-  english: "his"
-  why: "As word 22: \"[the] Lord his God\", no \"of\"."
 - word: "3kgdms.16.21#6"
   tag: "A-NSN"
   why: "ἥμισυ τοῦ λαοῦ γίνεται: ἥμισυ is the subject, nominative; as an accusative the verb got an impersonal \"it\"."
@@ -2078,39 +1970,9 @@
 - word: "3kgdms.17.23#15"
   english: "his/its"
   why: "As word 12."
-- word: "3kgdms.17.24#11"
-  before: "[are]"
-  why: "ὅτι σὺ ἄνθρωπος θεοῦ: a verbless clause."
 - word: "3kgdms.17.24#19"
   before: "[is]"
   why: "ῥῆμα Κυρίου ἐν στόματί σου ἀληθινόν: a verbless clause."
-- verse: "3kgdms.15.3"
-  why: "μετὰ Κυρίου θεοῦ αὐτοῦ: \"with [the] Lord his God\", θεοῦ in apposition; the rules gave \"[the] Lord of his God\", a false relation, and an (english ...) override on the possessive keeps its \"of\" (rule fault ursinia-vff.62 4), Κυρίου θεοῦ in apposition). Word overrides of this verse are kept for when the rule is fixed."
-  literal:
-    - ["And", 1]
-    - ["he/she/it went", 2]
-    - ["in", 3]
-    - ["the sins", 4, 5]
-    - ["of his", 8]
-    - ["father", [6, absorbed], 7]
-    - ["which", 9]
-    - ["he/she/it made", 10]
-    - ["in sight of", 11]
-    - ["him,", 12]
-    - ["and", 13]
-    - ["his", 18]
-    - ["heart", [16, absorbed], 17]
-    - ["was not", 14, 15]
-    - ["perfect", 19]
-    - ["with", 20]
-    - ["[the]"]
-    - ["lord", 21]
-    - ["his", 23]
-    - ["God", 22]
-    - ["as", 24]
-    - ["the heart", 25, 26]
-    - ["of his", 29]
-    - ["father.", [27, absorbed], 28]
 - verse: "3kgdms.15.29"
   why: "ἕως τοῦ ἐξολεθρεῦσαι αὐτόν: Baasha destroys him, αὐτόν is the object; the rule took it as the gerund's subject (\"until his destroying utterly\"), a wrong actor (inf-subject-by-rule; no override moves the pronoun after, as Leviticus 26:26). The masculine is Jeroboam or his house (οἶκον): open, \"him/it\". Also δούλου Ἀχειά \"bondman Ahijah\", in apposition."
   literal:
@@ -2211,9 +2073,6 @@
 - word: "3kgdms.20.13#14"
   sense: question
   why: "Εἰ ἑόρακας ...; εἰ opening a direct question, not \"If\"."
-- word: "3kgdms.20.13#32"
-  after: "[am]"
-  why: "ὅτι ἐγὼ Κύριος: verbless clause, as at Exodus 7:17."
 - word: "3kgdms.20.18#8"
   sense: seize
   why: "συλλαβεῖν αὐτοὺς ζῶντας: take them alive, not conceive."
@@ -2233,9 +2092,6 @@
 - word: "3kgdms.20.28#20"
   after: "[is]"
   why: "Θεὸς ὀρέων Κύριος ὁ θεὸς Ἰσραήλ: verbless clause."
-- word: "3kgdms.20.28#43"
-  after: "[am]"
-  why: "ὅτι ἐγὼ Κύριος: verbless clause, as at Exodus 7:17."
 - word: "3kgdms.20.30#13"
   tag: "N-NSN"
   why: "ἔπεσεν τὸ τεῖχος: the wall is the subject of fell; read as accusative it became \"he/she/it fell the wall\"."
@@ -2278,9 +2134,6 @@
 - word: "3kgdms.21.16#35"
   english: "him/it"
   why: "κληρονομῆσαι αὐτόν: the vineyard (ἀμπελών), not Naboth; open form."
-- word: "3kgdms.21.18#13"
-  after: "[is]"
-  why: "ὅτι οὗτος ἐν ἀμπελῶνι Ναβουθαί: verbless clause."
 - word: "3kgdms.21.18#21"
   english: "him/it"
   why: "κληρονομῆσαι αὐτόν: the vineyard, not Naboth; open form."
@@ -2478,9 +2331,6 @@
     - ["my", 37]
     - ["brother.", [35, absorbed], 36]
 # 3kgdms 4-6
-- word: "3kgdms.4.2#2"
-  after: "[were]"
-  why: "καὶ οὗτοι ἄρχοντες οἳ ἦσαν αὐτοῦ: a verbless clause heading the list; \"And these rulers who were\" does not read."
 - word: "3kgdms.4.7#3"
   after: "[were]"
   why: "καὶ τῷ Σαλωμὼν δώδεκα καθεσταμένοι: a verbless clause, \"And to Solomon twelve installed\" does not read."
@@ -2508,9 +2358,6 @@
 - word: "3kgdms.4.33#3"
   sense: regarding
   why: "ἐλάλησεν ὑπὲρ τῶν ξύλων: the topic, \"regarding the trees\", not \"on behalf of\"."
-- word: "3kgdms.5.4#11"
-  subject: "[there]"
-  why: "οὐκ ἔστιν ἐπίβουλος: existential; \"is not plotter\" does not read."
 - word: "3kgdms.5.4#15"
   subject: "[there]"
   why: "οὐκ ἔστιν ἁμάρτημα πονηρόν: existential, as #11."
@@ -2523,9 +2370,6 @@
 - word: "3kgdms.5.6#38"
   sense: chop
   why: "ξύλα κόπτειν: cutting timber, as κοψάτωσάν earlier in the verse; not \"bewail\"."
-- word: "3kgdms.5.7#13"
-  after: "[is]"
-  why: "Εὐλογητὸς ὁ θεός: a verbless blessing, as Genesis 9:26."
 - word: "3kgdms.5.8#15"
   sense: all
   why: "πᾶν θέλημά σου: \"all your will\"; \"every your will\" is not English."
@@ -2703,29 +2547,6 @@
     - ["in", 20]
     - ["land", [21, land]]
     - ["of Ioudas;", 22]
-- verse: "3kgdms.5.1"
-  why: "ὅτι ἀγαπῶν ἦν Χειρὰμ τὸν Δαυείδ: a periphrastic imperfect with Hiram its subject; the rules gave \"that loving Hiram was David\", which equates Hiram and David (rule fault: a participle before εἰμί with the subject after)."
-  literal:
-    - ["And", 1]
-    - ["Cheiram", [3, name, "Χειράμ"]]
-    - ["king", 4]
-    - ["of Tyros", 5]
-    - ["sent", 2]
-    - ["his", 8]
-    - ["servants", [6, absorbed], 7]
-    - ["to anoint", [9, anoint, "χρίω"]]
-    - ["Salomon", [10, unrendered], [11, name, "Σαλωμών"]]
-    - ["in place of", 12]
-    - ["Dauid", 13]
-    - ["his", 16]
-    - ["father,", [14, absorbed], 15]
-    - ["that", 17]
-    - ["Cheiram", [20, name, "Χειράμ"]]
-    - ["was", 19]
-    - ["loving", 18]
-    - ["Dauid", [21, unrendered], 22]
-    - ["all", 23]
-    - ["the days.", 24, 25]
 - verse: "3kgdms.5.3"
   why: "ἕως τοῦ δοῦναι αὐτοὺς ὑπὸ τὰ ἴχνη τῶν ποδῶν αὐτοῦ: αὐτούς is the object (the enemies put under David's feet, by the Lord, unnamed), not the subject: \"until their giving\" made them the givers (inf-subject-by-rule). Κυρίου θεοῦ μου: \"[the] Lord my God\", θεοῦ in apposition."
   literal:

@@ -98,8 +98,8 @@
 - verse: 6
   status: draft
   literal:
-    - ["Holy", 1]
-    - ["they will be", 2]
+    - ["They will be", 2]
+    - ["holy", 1]
     - ["to their", 5]
     - ["God,", [3, absorbed], 4]
     - ["and", 6]
@@ -133,8 +133,8 @@
     - ["from", 10]
     - ["her", 12]
     - ["man.", 11]
-    - ["Holy", 13]
-    - ["he is", 14]
+    - ["He is", 14]
+    - ["holy", 13]
     - ["to the lord", [15, absorbed], 16]
     - ["his", 18]
     - ["God,", 17]
@@ -151,8 +151,8 @@
     - ["God", 7]
     - ["this", 9]
     - ["offers;", 10]
-    - ["holy", 11]
-    - ["he will be,", 12]
+    - ["he will be", 12]
+    - ["holy,", 11]
     - ["because", [13, because]]
     - ["holy", 14]
     - ["I", 15]
@@ -244,6 +244,7 @@
     - ["upon", 23]
     - ["him;", 24]
     - ["I", 25]
+    - ["[am]"]
     - ["[the]"]
     - ["lord.", 26]
 
@@ -290,6 +291,7 @@
     - ["his/its", 10]
     - ["people;", [8, absorbed], 9]
     - ["I", 11]
+    - ["[am]"]
     - ["[the]"]
     - ["lord", 12]
     - ["the [one] sanctifying", 13, 14]

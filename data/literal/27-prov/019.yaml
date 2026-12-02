@@ -38,9 +38,8 @@
   literal:
     - ["False", [2, "false", "ψευδής"]]
     - ["testifier", 1]
-    - ["not", 3]
-    - ["unpunished", [4, unpunished, "ἀτιμώρητος"]]
-    - ["will be,", 5]
+    - ["will not be", 3, 5]
+    - ["unpunished,", [4, unpunished, "ἀτιμώρητος"]]
     - ["but", 7]
     - ["the [one] accusing", 6, [8, accuse, "ἐγκαλέω"]]
     - ["unjustly", 9]
@@ -112,9 +111,8 @@
   literal:
     - ["False", [2, "false", "ψευδής"]]
     - ["testifier", 1]
-    - ["not", 3]
-    - ["unpunished", [4, unpunished, "ἀτιμώρητος"]]
-    - ["will be,", 5]
+    - ["will not be", 3, 5]
+    - ["unpunished,", [4, unpunished, "ἀτιμώρητος"]]
     - ["but", 7]
     - ["who", 6]
     - ["ever", 8]

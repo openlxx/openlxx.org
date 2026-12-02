@@ -31,8 +31,8 @@
     - ["the daughters", 7, 8]
     - ["of the humans", 9, 10]
     - ["that", 11]
-    - ["good", [12, good, "καλός"]]
-    - ["they are,", 13]
+    - ["they are", 13]
+    - ["good,", [12, good, "καλός"]]
     - ["they took", 14]
     - ["to themselves", 15]
     - ["women", 16]
@@ -183,6 +183,7 @@
   literal:
     - ["But", 2]
     - ["these", 1]
+    - ["[are]"]
     - ["the geneses", 3, [4, genesis, "γένεσις"]]
     - ["of Noe.", 5]
     - ["Noe", 6]

@@ -110,7 +110,8 @@
     - ["For", 2]
     - ["do not say", 1, 3]
     - ["that,", 4]
-    - ["[There] will not be", 5, 6]
+    - ["[There]"]
+    - ["will not be", 5, 6]
     - ["visitation", [7, visitation, "ἐπισκοπή"]]
     - ["of man;", 8]
     - ["and", 9]
@@ -293,8 +294,8 @@
   literal:
     - ["For", 2]
     - ["he", 1]
-    - ["observer", [3, observer, "ὁρατής"]]
     - ["is", 4]
+    - ["observer", [3, observer, "ὁρατής"]]
     - ["of works", 5]
     - ["of humans,", 6]
     - ["but", 8]
@@ -339,7 +340,8 @@
     - ["and", 6]
     - ["monstrous,", [7, monstrous, "ἐξαίσιος"]]
     - ["of which", 8]
-    - ["[there] is not", 9, 10]
+    - ["[there]"]
+    - ["is not", 9, 10]
     - ["number;", 11]
 
 - verse: 25

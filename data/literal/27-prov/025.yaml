@@ -8,7 +8,8 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["disciplines", [2, absorbed], [3, discipline, "παιδεία"]]
+    - ["[are]"]
+    - ["the disciplines", 2, [3, discipline, "παιδεία"]]
     - ["of Salomon", [4, name, "Σαλωμών"]]
     - ["the indiscriminate,", 5, [6, indiscriminate, "ἀδιάκριτος"]]
     - ["which", 7]
@@ -130,7 +131,7 @@
   literal:
     - ["Retreat", [1, retreat, "ἀναχωρέω"]]
     - ["into", 2]
-    - ["the behind,", 3, 4]
+    - ["the [things] behind,", 3, 4]
     - ["do not despise,", 5, [6, despise, "καταφρονέω"]]
 
 - verse: 10

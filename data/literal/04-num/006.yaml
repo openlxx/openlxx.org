@@ -108,8 +108,8 @@
     - ["as many as", 18]
     - ["he/she/it vowed", [19, vow, "εὔχομαι"]]
     - ["to [the] lord,", 20]
-    - ["holy", 21]
     - ["he will be", 22]
+    - ["holy", 21]
     - ["nourishing", [23, nourish, "τρέφω"]]
     - ["long hair", [24, long-hair, "κόμη"]]
     - ["hair", 25]
@@ -165,8 +165,8 @@
     - ["the days", 2, 3]
     - ["of his", 6]
     - ["vow", [4, absorbed], [5, vow, "εὐχή"]]
-    - ["holy", 7]
     - ["he will be", 8]
+    - ["holy", 7]
     - ["to [the] lord.", 9]
 
 - verse: 9
@@ -277,7 +277,8 @@
   literal:
     - ["And", 1]
     - ["this", 2]
-    - ["law", [3, absorbed], 4]
+    - ["[is]"]
+    - ["the law", 3, 4]
     - ["of the [one] having vowed;", 5, [6, vow, "εὔχομαι"]]
     - ["on which", 7]
     - ["ever", 8]
@@ -450,8 +451,8 @@
     - ["in front of", 7]
     - ["[the]"]
     - ["lord;", 8]
-    - ["holy", 9]
     - ["he/she/it will be", 10]
+    - ["holy", 9]
     - ["to the priest", 11, 12]
     - ["upon", 13]
     - ["the brisket", 14, [15, brisket, "στηθύνιον"]]
@@ -471,7 +472,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["law", [2, absorbed], 3]
+    - ["[is]"]
+    - ["the law", 2, 3]
     - ["of the [one] having vowed", 4, [5, vow, "εὔχομαι"]]
     - ["who", 6]
     - ["ever", 7]

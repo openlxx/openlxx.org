@@ -63,7 +63,8 @@
 - verse: 4
   status: draft
   literal:
-    - ["[There] is not", 1, 2]
+    - ["[There]"]
+    - ["is not", 1, 2]
     - ["who", [3, which, "ὅς"]]
     - ["did not take hold", 4, [5, take-hold, "ἐπιλαμβάνω"]]
     - ["of her/it;", 6]
@@ -164,9 +165,9 @@
     - ["will be removed,", 3]
     - ["and", 6]
     - ["this", 7]
+    - ["is", 8]
     - ["his", 11]
-    - ["blessing", [9, absorbed], 10]
-    - ["is,", 8]
+    - ["blessing,", [9, absorbed], 10]
     - ["whenever", 12]
     - ["I remove", 13]
     - ["his", 14]
@@ -197,8 +198,8 @@
   literal:
     - ["The being resided", 1, [2, reside, "κατοικέω"]]
     - ["flock", 3]
-    - ["let loose", [4, let-loose, "ἀνίημι"]]
-    - ["will be,", 5]
+    - ["will be", 5]
+    - ["let loose,", [4, let-loose, "ἀνίημι"]]
     - ["as", 6]
     - ["left", [8, leave, "καταλείπω"]]
     - ["flock;", 7]

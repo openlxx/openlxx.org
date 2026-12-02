@@ -283,7 +283,8 @@
 - verse: 17
   status: draft
   literal:
-    - ["[There] will not be", 1, 2]
+    - ["[There]"]
+    - ["will not be", 1, 2]
     - ["harlot", 3]
     - ["from", 4]
     - ["daughters", 5]
@@ -294,7 +295,8 @@
     - ["from", 11]
     - ["sons", 12]
     - ["of Israel;", 13]
-    - ["[there] will not be", 14, 15]
+    - ["[there]"]
+    - ["will not be", 14, 15]
     - ["initiate", [16, initiate, "τελεσφόρος"]]
     - ["from", 17]
     - ["daughters", 18]
@@ -404,7 +406,8 @@
     - ["if", [1, if]]
     - ["you do not want", 3, 4]
     - ["to vow,", [5, vow, "εὔχομαι"]]
-    - ["[there] is not", 6, 7]
+    - ["[there]"]
+    - ["is not", 6, 7]
     - ["in", 8]
     - ["you", 9]
     - ["sin.", 10]

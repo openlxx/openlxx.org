@@ -25,12 +25,14 @@
     - ["woman,", 2]
     - ["and", 4]
     - ["this", 5]
+    - ["[is]"]
     - ["from", 6]
     - ["the tribe", 7, 8]
     - ["of Nephthalei,", [9, name, "Νεφθαλεί"]]
     - ["and", 10]
     - ["his", 13]
     - ["father", [11, absorbed], 12]
+    - ["[was]"]
     - ["Tyrios", [15, name, "Τύριος"]]
     - ["man,", 14]
     - ["artisan", 16]
@@ -297,6 +299,7 @@
     - ["the house,", 31, 32]
     - ["and", 33]
     - ["the sea", 34, 35]
+    - ["[is]"]
     - ["upon", 36]
     - ["them", 37]
     - ["on top.", [38, on-top, "ἐπάνωθεν"]]
@@ -431,6 +434,7 @@
   literal:
     - ["The four", 1, 2]
     - ["shoulder-sides", [3, shoulder-side, "ὠμία"]]
+    - ["[are]"]
     - ["upon", 4]
     - ["the four", 5, 6]
     - ["of corners", [7, corner, "γωνία"]]
@@ -490,7 +494,7 @@
     - ["face", 14]
     - ["within", 15]
     - ["and", 16]
-    - ["the from round about.", 17, 18]
+    - ["the [things] from round about.", 17, 18]
 
 - verse: 37
   status: draft
@@ -524,6 +528,7 @@
     - ["by measurement;", [13, measurement, "μέτρησις"]]
     - ["the one", 14, [16, attributive], 17]
     - ["stem-pot", [15, stem-pot, "χυτρόκαυλος"]]
+    - ["[was]"]
     - ["upon", 18]
     - ["the one", 19, [21, attributive], 22]
     - ["mechonoth,", [20, mechonoth, "μεχωνώθ"]]

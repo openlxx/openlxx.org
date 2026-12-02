@@ -75,9 +75,9 @@
   literal:
     - ["And", 1]
     - ["Mosa", [2, name, "Μωσά"]]
+    - ["was", 5]
     - ["king", 3]
     - ["of Moab", [4, name, "Μωάβ"]]
-    - ["was", 5]
     - ["noketh,", [6, noketh, "νωκήθ"]]
     - ["and", 7]
     - ["turned again", 8]
@@ -300,6 +300,7 @@
     - ["king", 5]
     - ["of Israel,", 6]
     - ["What", 7]
+    - ["[is]"]
     - ["to me", 8]
     - ["and", 9]
     - ["to you?", 10]

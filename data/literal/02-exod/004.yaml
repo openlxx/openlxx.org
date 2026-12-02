@@ -41,9 +41,9 @@
     - ["What", 5]
     - ["is", 7]
     - ["this", 6]
-    - ["the [thing] in", 8, 9]
+    - ["the [thing] in", {cont: 7}, 8, 9]
     - ["your", 12]
-    - ["hand?", {cont: 7}, [10, absorbed], 11]
+    - ["hand?", [10, absorbed], 11]
     - ["But", 14]
     - ["he said,", [13, pronoun], 15]
     - ["Staff.", 16]
@@ -267,11 +267,11 @@
     - ["to speak", 23]
     - ["to your", 26]
     - ["attendant;", [24, absorbed], [25, attendant, "θεράπων"]]
+    - ["I", 30]
+    - ["am", 31]
     - ["thin-voiced", [27, thin-voiced, "ἰσχνόφωνος"]]
     - ["and", 28]
-    - ["slow-tongued", [29, slow-tongued, "βραδύγλωσσος"]]
-    - ["I", 30]
-    - ["am.", 31]
+    - ["slow-tongued.", [29, slow-tongued, "βραδύγλωσσος"]]
 
 - verse: 11
   status: draft

@@ -151,8 +151,7 @@
   literal:
     - ["And", 1]
     - ["all", 2]
-    - ["the [ones]", 3]
-    - ["from round about", 4]
+    - ["the [ones] from round about", 3, 4]
     - ["strengthened", [5, strengthen, "ἐνισχύω"]]
     - ["in", 6]
     - ["their", 8]
@@ -221,6 +220,7 @@
   literal:
     - ["And", 1]
     - ["this", 2]
+    - ["[is]"]
     - ["their", [3, absorbed], 5]
     - ["number;", 4]
     - ["to [the] lord", 6]

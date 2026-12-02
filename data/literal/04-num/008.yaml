@@ -58,7 +58,8 @@
   literal:
     - ["And", 1]
     - ["this", 2]
-    - ["furnishing", [3, absorbed], [4, furnishing, "κατασκευή"]]
+    - ["[is]"]
+    - ["the furnishing", 3, [4, furnishing, "κατασκευή"]]
     - ["of the lampstand;", 5, 6]
     - ["solid", 7]
     - ["golden,", 8]
@@ -494,9 +495,9 @@
   status: draft
   literal:
     - ["This", 1]
+    - ["is", 2]
     - ["the [thing] concerning", 3, 4]
-    - ["the Leuitai", 5, [6, name, "Λευίτης"]]
-    - ["is;", 2]
+    - ["the Leuitai;", 5, [6, name, "Λευίτης"]]
     - ["from", 7]
     - ["five", 8]
     - ["and", 9]

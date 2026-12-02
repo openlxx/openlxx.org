@@ -51,6 +51,7 @@
   literal:
     - ["Except", 1]
     - ["the high", 2, [3, high, "ὑψηλός"]]
+    - ["[places]"]
     - ["they were not displaced,", 4, [5, displace, "μεθίστημι"]]
     - ["and", 6]
     - ["there", 7]
@@ -60,7 +61,8 @@
     - ["and", 12]
     - ["were burning incense", [13, burn-incense, "θυμιάω"]]
     - ["in", 14]
-    - ["the high.", 15, 16]
+    - ["the high", 15, 16]
+    - ["[places]."]
 
 - verse: 4
   status: draft

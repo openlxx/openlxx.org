@@ -97,6 +97,7 @@
   literal:
     - ["The sight", 1, [2, sight, "ὅρασις"]]
     - ["of the four-footed", 3, 4]
+    - ["[is]"]
     - ["in", [5, attributive], 6]
     - ["the wilderness.", 7, 8]
     - ["In", 9]
@@ -411,7 +412,7 @@
     - ["the lord your God;", 18, 19, 20, 21]
     - ["happy", 22]
     - ["[are]"]
-    - ["the [ones] persisting", [23, attributive], [24, persist, "ἐμμένω"]]
+    - ["the [ones] persisting", 23, [24, persist, "ἐμμένω"]]
     - ["upon", 25]
     - ["him.", 26]
 

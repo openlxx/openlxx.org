@@ -562,9 +562,6 @@
 - word: "num.2.17#19"
   sense: also
   why: "οὕτως καὶ ἐξαροῦσιν: \"so also they will set out\"."
-- word: "num.9.7#8"
-  after: "[are]"
-  why: "Ἡμεῖς ἀκάθαρτοι: a nominal clause, \"We unclean\" does not read."
 - word: "num.9.8#7"
   lemma: "αὐτοῦ"
   tag: "ADV"
@@ -614,9 +611,6 @@
 - word: "num.10.9#21"
   tag: "V-FPI-2P"
   why: "ἀναμνησθήσεσθε: the future passive, \"you will be called to mind\" before the Lord, not the active."
-- word: "num.10.10#39"
-  after: "[am]"
-  why: "ἐγὼ Κύριος ὁ θεὸς ὑμῶν: a nominal clause."
 - word: "num.10.14#2"
   subject: ""
   why: "ἐξῆραν τάγμα: τάγμα is the subject, so no \"they\" (\"they set out division\" made someone else the actor). Rule fault: a neuter singular collective after a plural verb is not taken as its subject."
@@ -731,18 +725,12 @@
 - word: "num.18.5#9"
   sense: duty
   why: "τὰς φυλακὰς τοῦ θυσιαστηρίου: duties kept, as Num 3:7."
-- word: "num.18.5#12"
-  after: "[there]"
-  why: "οὐκ ἔσται θυμός: existential; \"and will not be fury\" does not read."
 - word: "num.18.15#19"
   english: "with ransoms"
   why: "λύτροις λυτρωθήσεται: the dative of means, redeemed with ransoms, not \"to ransoms\"."
 - word: "num.18.20#19"
   sense: because
   why: "ὅτι ἐγὼ μερίς σου: the reason Aaron has no portion."
-- word: "num.18.20#20"
-  after: "[am]"
-  why: "ἐγὼ μερίς σου: a verbless clause, \"that I your portion\" does not read."
 - word: "num.18.23#5"
   sense: intensive
   english: "himself"
@@ -828,9 +816,6 @@
     - ["the [one] going out", 32, 33]
     - ["in", 34]
     - ["the power;", 35, 36]
-- word: "num.1.53#12"
-  after: "[there]"
-  why: "καὶ: [there] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - word: "num.1.50#2"
   english: "you,"
   why: "καὶ σὺ ἐπίστησον: σύ with the imperative; without the comma \"you set over\" reads as a statement, not a command."
@@ -1293,12 +1278,6 @@
 - word: "num.15.40#5"
   sense: do
   why: "ποιήσητε πάσας τὰς ἐντολάς μου: doing the commandments."
-- word: "num.15.41#1"
-  after: "[am]"
-  why: "ἐγὼ Κύριος ὁ θεὸς ὑμῶν: a nominal clause."
-- word: "num.15.41#15"
-  after: "[am]"
-  why: "ἐγὼ Κύριος ὁ θεὸς ὑμῶν: a nominal clause."
 - word: "num.16.3#10"
   sense: because
   why: "ὅτι gives the reason: all the congregation are holy."
@@ -1453,12 +1432,6 @@
 - word: "num.19.13#38"
   english: "him/it"
   why: "ἐν αὐτῷ: as #36, the open form."
-- word: "num.19.14#2"
-  after: "[is]"
-  why: "καὶ οὗτος ὁ νόμος: verbless heading, as Lev 7:1."
-- word: "num.19.14#3"
-  english: "the"
-  why: "With the supplied [is] the article is no longer absorbed by οὗτος, as Lev 7:1."
 - word: "num.19.14#24"
   subject: ""
   why: "ἀκάθαρτα ἔσται has its subject before it (πᾶς ὁ εἰσπορευόμενος ... καὶ ὅσα ...)."
@@ -1825,9 +1798,6 @@
 - word: "num.23.14#16"
   sense: make-go-up
   why: "Offerings brought up on the altar, as ἀνεβίβασα in 23:4."
-- word: "num.23.23#2"
-  after: "[there]"
-  why: "\"For is not augury\" does not read."
 - word: "num.23.24#13"
   tag: "V-2AAS-3S"
   why: "φάγῃ after ἕως is the aorist subjunctive, the people's eating, not a future second person."
@@ -2225,7 +2195,6 @@
   why: "κατὰ Ἰερειχώ: over against, toward Jericho, a place, not \"according to\"."
 - word: "num.31.21#18"
   tag: "D-NSN"
-  after: "[is]"
   why: "Τοῦτο τὸ δικαίωμα: the demonstrative stands outside article + noun, so it is the subject and the noun its predicate: \"This [is] the statute\"; the verbless clause does not read without [is]."
 - word: "num.31.23#20"
   subject: ""
@@ -2376,7 +2345,6 @@
   why: "Ὣρ τοῦ ὄρους: Mount Hor, not the man Hur."
 - word: "num.21.5#23"
   sense: because
-  after: "[there]"
   why: "ὅτι οὐκ ἔστιν ἄρτος: the reason, existential ἔστιν; \"That is not bread\" read as a denial that something is bread."
 - word: "num.21.7#10"
   sense: because
@@ -2587,9 +2555,6 @@
 - word: "num.33.41#5"
   english: "the"
   why: "ἐξ Ὣρ τοῦ ὄρους: apposition, \"out of Hor the mountain\", not \"of the mountain\"; as num.33.39#14."
-- word: "num.33.44#11"
-  before: "[one]"
-  why: "ἐν τῷ πέρα: the article with the adverb is a place, \"in the [one] across\"; \"in the across\" does not read."
 - word: "num.33.48#14"
   sense: toward
   why: "As num.35.1#12: κατὰ Ἰερειχώ, toward Jericho."
@@ -2641,12 +2606,6 @@
     - ["its", 23]
     - ["borders", [21, absorbed], 22]
     - ["round about.", 24]
-- word: "num.34.13#8"
-  after: "[is]"
-  why: "Αὕτη ἡ γῆ ἣν ...: the demonstrative outside article + noun is the subject, the land its predicate: \"This [is] the land which\"; as num.31.21#18."
-- word: "num.34.13#9"
-  english: "the"
-  why: "As num.31.21#19: the predicate's article is rendered, not absorbed."
 - word: "num.34.14#1"
   sense: because
   why: "ὅτι ἔλαβεν: the reason the land goes to nine and a half tribes."
@@ -2789,9 +2748,6 @@
 - word: "num.26.65#12"
   subject: ""
   why: "οὐ κατελείφθη ... οὐδὲ εἷς: οὐδὲ εἷς is the subject; no \"he\" beside it."
-- word: "num.33.1#2"
-  after: "[are]"
-  why: "Καὶ οὗτοι σταθμοί: a verbless clause, \"these [are] stations\"; \"And these stations of the sons of Israel, as they went forth\" does not read as a sentence."
 - word: "num.33.2#15"
   after: "[are]"
   why: "As num.33.1#2."

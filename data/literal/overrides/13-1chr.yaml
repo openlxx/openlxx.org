@@ -22,9 +22,6 @@
 - word: "1chr.5.2#2"
   after: "[was]"
   why: "ὅτι Ἰούδας δυνατὸς ἰσχύι is verbless."
-- word: "1chr.5.6#7"
-  after: "[was]"
-  why: "οὗτος ἄρχων τῶν Ῥουβήν is verbless: \"this ruler of\" does not read."
 - word: "1chr.5.7#16"
   tag: "N-NSM"
   why: "ὁ ἄρχων Ἰωήλ: Joel is the ruler, in apposition; the rule read the genitive after a noun, \"the ruler of Joel\" (as num.3.32#9; rule fault ursinia-vff.66 (1))."
@@ -342,12 +339,6 @@
 - word: "1chr.22.3#14"
   tag: "N-APM"
   why: "τοὺς στροφεῖς: accusative with its article, an object of ἡτοίμασεν (check article-disagrees)."
-- word: "1chr.22.3#22"
-  before: "[there]"
-  why: "οὐκ ἦν σταθμός: existential, \"[there] was not balance\"; \"was not balance\" does not read."
-- word: "1chr.22.4#5"
-  before: "[there]"
-  why: "οὐκ ἦν ἀριθμός: existential, as 1chr.22.3#22."
 - word: "1chr.22.4#7"
   sense: because
   why: "ὅτι ἐφέροσαν: the reason of the cedar beyond number."
@@ -406,9 +397,6 @@
 - word: "1chr.22.12#3"
   subject: ""
   why: "δῴη σοι σοφίαν ... Κύριος: the subject stands at the end; a pronoun would be a second subject (as 2kgdms.24.15#30)."
-- word: "1chr.22.14#27"
-  before: "[there]"
-  why: "οὗ οὐκ ἔστιν σταθμός: existential, \"of which [there] is not balance\"."
 - word: "1chr.22.14#29"
   sense: because
   why: "ὅτι εἰς πλῆθός ἐστιν: the reason the bronze and iron are not weighed."
@@ -421,9 +409,6 @@
 - word: "1chr.22.15#15"
   sense: timber
   why: "τέκτονες ξύλων: workers of timber, not of trees."
-- word: "1chr.22.16#11"
-  before: "[there]"
-  why: "οὐκ ἔστιν ἀριθμός: existential, as 1chr.22.14#27."
 - word: "1chr.22.16#15"
   sense: do
   why: "ἀνάστηθι καὶ ποίει: \"stand up and do\", the work; \"make\" has no object."
@@ -603,9 +588,6 @@
   tag: "PREP"
   sense: near
   why: "πλησίον τῶν ἀπίων: the preposition \"near\", not the noun \"neighbor\" (as 2kgdms.5.23#20)."
-- word: "1chr.14.15#2"
-  subject: "it"
-  why: "καὶ ἔσται ἐν τῷ ἀκοῦσαί σε: the Hebraic impersonal \"and it will be\" (as 2kgdms.15.35#12)."
 - word: "1chr.14.15#20"
   sense: because
   why: "ὅτι ἐξῆλθεν ὁ θεός gives the reason to go out."
@@ -618,9 +600,6 @@
 - word: "1chr.15.2#15"
   sense: because
   why: "ὅτι αὐτοὺς ἐξελέξατο Κύριος gives the reason."
-- word: "1chr.15.12#4"
-  after: "[are]"
-  why: "Ὑμεῖς ἄρχοντες πατριῶν: a verbless clause."
 - word: "1chr.15.17#2"
   sense: set-up
   why: "ἔστησαν ... τὸν Αἱμάν: transitive, the Levites set up Heman (as deut.19.14#7)."
@@ -993,16 +972,10 @@
   lemma: "Χεττεί"
   tag: "N-NSM"
   why: "ὁ Χεττεί: Swete's indeclinable spelling of the Hittite (Uriah the Hittite, 2 Kingdoms 23:39 ὁ Χετταῖος); the 2 Kingdoms 15:18 form row reads the same letters as the Cherethites. Since #197 Swete's Χεττεί is its own lemma, Χεττεί, apart from Χετταῖος."
-- word: "1chr.1.29#1"
-  after: "[are]"
-  why: "αὗται δὲ αἱ γενέσεις: a title with no verb, as Genesis 25:12-13."
 - word: "1chr.1.30#3"
   lemma: "Μανασσῆ"
   tag: "N-PRI"
   why: "Μανασσή in Ἰσμαήλ's list (1:29-31) stands where Genesis 25:14 has Μασσή: a son of Ἰσμαήλ, not Ἰωσήφ's son Μανασσῆ (Genesis 41:51). For the owner: the Greek spells the name of Ἰωσήφ's son. Since #197 Swete's Μανασσή is its own lemma, Μανασσῆ, apart from Μασσή."
-- word: "1chr.1.31#4"
-  after: "[are]"
-  why: "οὗτοι υἱοὶ Ἰσμαήλ: a nominal clause (Genesis 25:16)."
 - word: "1chr.1.32#18"
   after: "[were]"
   why: "υἱοὶ Ἰεξὰν Δαιδάν: a verbless clause with no colon, as Genesis 25:4."
@@ -1023,12 +996,6 @@
   lemma: "Ἁρράν"
   tag: "N-PRI"
   why: "Ἀρράν, a son of Δαισών: Genesis 36:28 names the same pair Ὢς καὶ Ἀράμ (Aram). The default Ἀρράν row is the Ἀρράν who begot Ἀμειναδάβ (2:10), another man. Since #197 Swete's Ἀρράν is its own lemma, Ἁρράν, apart from Ἀράμ."
-- word: "1chr.1.43#2"
-  after: "[are]"
-  why: "οὗτοι οἱ βασιλεῖς, verbless, as Genesis 36:31."
-- word: "1chr.1.43#12"
-  after: "[is]"
-  why: "ὄνομα τῇ πόλει αὐτοῦ, verbless, as Genesis 36:32."
 - word: "1chr.1.43#13"
   english: "his/its"
   why: "αὐτοῦ is Balak's; the nearest noun ὄνομα gave \"its\"; the open form, as Genesis 36:32."
@@ -1047,9 +1014,6 @@
 - word: "1chr.1.51#21"
   english: "the [one]"
   why: "Ῥοβὼθ τῆς παρὰ ποταμόν: apposition to the name after ἐκ, not \"of the [one]\" (as Genesis 36:37)."
-- word: "1chr.1.54#5"
-  after: "[are]"
-  why: "οὗτοι ἡγεμόνες Ἐδώμ, verbless, as Genesis 36:43."
 - word: "1chr.2.1#1"
   after: "[are]"
   why: "Ταῦτα τὰ ὀνόματα: a verbless title, as Genesis 25:13."
@@ -1117,9 +1081,6 @@
   lemma: "Ἐμάς"
   tag: "N-PRI"
   why: "Ἐμάς the name, as 2:39 (the possessive reading opened speech)."
-- word: "1chr.2.42#10"
-  after: "[is]"
-  why: "οὗτος πατὴρ Ζείφ: a nominal clause."
 - word: "1chr.2.42#15"
   sense: person
   why: "Μαρεισά, father of Hebron: the man, not the town."
@@ -1141,9 +1102,6 @@
 - word: "1chr.2.55#4"
   tag: "N-ASF"
   why: "κατοικοῦντες Γαμές: the place they reside in, the participle's accusative object (as οἱ κατοικοῦντες Σειδῶνα, Ezekiel 27:8), not its subject."
-- word: "1chr.2.55#8"
-  after: "[are]"
-  why: "οὗτοι οἱ Κειναῖοι: a nominal clause, as Genesis 10:31."
 - word: "1chr.3.4#2"
   subject: ""
   why: "ἓξ ἐγεννήθησαν αὐτῷ: the numeral is the subject; no \"they\"."
@@ -1165,9 +1123,6 @@
 - word: "1chr.4.2#18"
   after: "[are]"
   why: "αὗται αἱ γενέσεις: a verbless title, as Genesis 10:1."
-- word: "1chr.4.3#2"
-  after: "[are]"
-  why: "οὗτοι υἱοὶ Αἰτάν: a nominal clause."
 - word: "1chr.4.3#14"
   before: "[is]"
   why: "ὄνομα ἀδελφῆς αὐτῶν Ἑσηλεββών: verbless, as Genesis 36:39 (before the name, since the possessive moves)."
@@ -1183,9 +1138,6 @@
 - word: "1chr.4.28#10"
   tag: "N-DSF"
   why: "As #6: a town after ἐν, not the subject."
-- word: "1chr.4.4#9"
-  after: "[are]"
-  why: "οὗτοι υἱοὶ Ὥρ: a nominal clause."
 - word: "1chr.4.4#14"
   english: "of Ephratha"
   why: "Ὣρ τοῦ πρωτοτόκου Ἐφράθα: Hur is Ephrath's firstborn, as 2:50."
@@ -1199,12 +1151,6 @@
 - word: "1chr.4.10#18"
   tag: "V-PAS-3S"
   why: "ἐὰν ... καὶ ἦν ἡ χείρ σου μετ’ ἐμοῦ: one of the conditions after ἐάν, ἦν for ᾖ as in later Greek; \"was\" read as a past statement inside the prayer. Scan to be checked for ᾖ."
-- word: "1chr.4.11#8"
-  after: "[is]"
-  why: "οὗτος πατὴρ Ἀσσαθών: a nominal clause."
-- word: "1chr.4.12#17"
-  after: "[are]"
-  why: "οὗτοι ἄνδρες Ῥηχάβ: a nominal clause."
 - word: "1chr.4.18#7"
   subject: ""
   why: "ἡ γυνὴ αὐτοῦ, αὕτη Ἁδειά, ἔτεκεν: the subject is stated before the verb; no pronoun."
@@ -1218,24 +1164,9 @@
 - word: "1chr.4.21#15"
   tag: "N-OI"
   why: "Lowercase ἐφρὰθ ἁβάκ after γενέσεις οἰκιῶν: foreign words left untranslated, describing the houses; not the place Ἐφράθ (2:19), which Swete capitalizes."
-- word: "1chr.4.23#1"
-  after: "[are]"
-  why: "οὗτοι κεραμεῖς: a nominal clause."
 - word: "1chr.4.27#2"
   after: "[were]"
   why: "τῷ Σεμεεὶ υἱοὶ ἑκκαίδεκα: a verbless clause."
-- word: "1chr.4.31#8"
-  after: "[are]"
-  why: "αὗται πόλεις αὐτῶν: a nominal clause."
-- word: "1chr.4.33#11"
-  after: "[is]"
-  why: "αὕτη κατάσχεσις αὐτῶν: a nominal clause."
-- word: "1chr.4.35#4"
-  after: "[is]"
-  why: "οὗτος υἱὸς Ἰσαβιά: a nominal clause."
-- word: "1chr.4.38#1"
-  after: "[are]"
-  why: "οὗτοι οἱ διελόντες: a nominal clause."
 - word: "1chr.4.39#14"
   lemma: "νομή"
   tag: "N-APF"
@@ -1361,9 +1292,6 @@
   subject: ""
   before: "[there]"
   why: "ἔστιν μοι ὃ περιπεποίημαι: existential, the relative clause is the subject: \"[there] is to me which I have preserved\"; \"he/she/it is\" gave a person."
-- word: "1chr.29.5#5"
-  after: "[is]"
-  why: "τίς ὁ προθυμούμενος ...; is verbless: \"who [is] the [one] being eager\"."
 - word: "1chr.29.8#2"
   english: "to whom"
   why: "οἷς εὑρέθη παρ’ αὐτοῖς λίθος: masculine, the people who had stones (παρ’ αὐτοῖς), persons: \"whom\" (rule 16a)."
@@ -1394,9 +1322,6 @@
 - word: "1chr.29.15#14"
   after: "[are]"
   why: "ὡς σκιὰ αἱ ἡμέραι ἡμῶν is verbless."
-- word: "1chr.29.15#22"
-  subject: "[there]"
-  why: "οὐκ ἔστιν ὑπομονή: existential, \"[there] is not endurance\" (as 2chr.36.16#29)."
 - word: "1chr.29.16#17"
   tag: "A-DSN"
   why: "τῷ ὀνόματι τῷ ἁγίῳ σου: \"to your holy name\"; masculine it was left as \"to the name to your holy\"."
@@ -1836,9 +1761,6 @@
 - word: "1chr.16.34#12"
   english: "his/its"
   why: "τὸ ἔλεος αὐτοῦ: the Lord's mercy; \"its\" took τὸν αἰῶνα, the nearest masculine noun, making it the age's mercy. Open form."
-- word: "1chr.16.36#1"
-  after: "[is]"
-  why: "εὐλογημένος Κύριος: a verbless blessing (as gen.24.27#1); \"Blessed the Lord\" reads as a verb."
 - word: "1chr.16.39#18"
   english: "the [one]"
   why: "ἐν Βαμὰ τῇ ἐν Γαβαών: the article repeats the case of Βαμά after ἐν, \"in Bamah the [one] in Gibeon\"; the dative helper \"to\" made it a recipient."
@@ -2015,9 +1937,6 @@
 - word: "1chr.17.14#15"
   english: "his/its"
   why: "θρόνος αὐτοῦ: open form; \"its\" by the nearest thing (kingdom, age) is not the referent (as 2kgdms.7.16#17)."
-- word: "1chr.17.16#19"
-  after: "[is]"
-  why: "καὶ τίς ὁ οἶκός μου is verbless (as 2kgdms.7.18#19)."
 - word: "1chr.17.19#8"
   sense: all
   why: "τὴν πᾶσαν μεγαλωσύνην: article + πᾶς, \"all the majesty\"; \"every the\" does not read (as judg.9.57#3)."
@@ -2376,22 +2295,9 @@
     - ["all", 35]
     - ["as many as", 36]
     - ["he/she/it requested.", 37]
-- verse: "1chr.4.14"
-  why: "ὅτι τέκτονες ἦσαν: the reason (\"because they were artisans\"); the rules gave \"that artisans were\", making the artisans a subject of an existential verb (rule fault: a plural anarthrous person noun right before εἰμί is its predicate, as the singular in rule 2a)."
-  literal:
-    - ["And", 1]
-    - ["Manathei", [2, name, "Μαναθεί"]]
-    - ["begot", 3]
-    - ["Gophera.", [4, unrendered], [5, name, "Γοφερά"]]
-    - ["And", 6]
-    - ["Saraia", [7, name, "Σαραιά"]]
-    - ["begot", 8]
-    - ["Iobab", [9, unrendered], [10, name, "Ἰωβάβ"]]
-    - ["father", 11]
-    - ["of Ageaddaeir,", [12, name, "Ἀγεαδδαείρ"]]
-    - ["because", [13, because]]
-    - ["they were", 15]
-    - ["artisans.", [14, artisan, "τέκτων"]]
+- word: "1chr.4.14#13"
+  sense: because
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - verse: "1chr.4.39"
   why: "ἕως τοῦ ἐλθεῖν Γέραρα: Gerar is where they went, not who came; the rules made the indeclinable name after the intransitive infinitive its subject, \"until Gerar's coming\" (false; rule fault: a place name after a motion infinitive is its goal, compare ursinia-vff.63 (2))."
   literal:

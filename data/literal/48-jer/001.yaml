@@ -118,9 +118,9 @@
     - ["I do not understand", 8, 9]
     - ["to speak,", 10]
     - ["because", [11, because]]
-    - ["younger", 12]
     - ["I", 13]
-    - ["am.", 14]
+    - ["am", 14]
+    - ["younger.", 12]
 
 - verse: 7
   status: draft
@@ -133,9 +133,9 @@
     - ["me,", 5]
     - ["Do not say", 6, 7]
     - ["that,", 8]
-    - ["Younger", 9]
     - ["I", 10]
-    - ["am,", 11]
+    - ["am", 11]
+    - ["younger,", 9]
     - ["because", [12, because]]
     - ["to", [13, to]]
     - ["all", 14]
@@ -285,6 +285,7 @@
     - ["and", 17]
     - ["his/its", 20]
     - ["face", [18, absorbed], 19]
+    - ["[is]"]
     - ["from", 21]
     - ["face", 22]
     - ["of north.", 23]

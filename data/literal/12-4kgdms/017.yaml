@@ -735,6 +735,7 @@
     - ["in", 10]
     - ["house", 11]
     - ["of the high", 12, [13, high, "ὑψηλός"]]
+    - ["[places]"]
     - ["which", 14]
     - ["the Samaritai", 16, 17]
     - ["made,", 15]
@@ -803,6 +804,7 @@
     - ["in", 11]
     - ["the houses", 12, 13]
     - ["of the high", 14, [15, high, "ὑψηλός"]]
+    - ["[places]"]
     - ["which", 16]
     - ["they made", 17]
     - ["in", 18]
@@ -823,13 +825,15 @@
     - ["and", 34]
     - ["made", 35]
     - ["priests", 36]
-    - ["of the high,", 37, [38, high, "ὑψηλός"]]
+    - ["of the high", 37, [38, high, "ὑψηλός"]]
+    - ["[places],"]
     - ["and", 39]
     - ["made", 40]
     - ["to themselves", 41]
     - ["in", 42]
     - ["house", 43]
-    - ["of the high.", 44, [45, high, "ὑψηλός"]]
+    - ["of the high", 44, [45, high, "ὑψηλός"]]
+    - ["[places]."]
 
 - verse: 33
   status: draft

@@ -13,9 +13,6 @@
 - word: "isa.64.8#6"
   before: "[are]"
   why: "πατὴρ ἡμῶν σύ: verbless, \"our father you\" does not read."
-- word: "isa.64.8#9"
-  before: "[are]"
-  why: "ἡμεῖς δὲ πηλός: verbless, \"but we clay\" does not read."
 - word: "isa.64.8#14"
   before: "[are]"
   why: "ἔργα τῶν χειρῶν σου πάντες ἡμεῖς: verbless, \"works of your hands all we\" does not read."
@@ -155,9 +152,6 @@
 - word: "isa.39.2#43"
   english: "his/its"
   why: "ἐν τοῖς θησαυροῖς αὐτοῦ: Hezekiah's treasures; the rule took the nearest thing (\"its\"), so the open form (as 4 Kgdms 20:13)."
-- word: "isa.39.2#46"
-  before: "[there]"
-  why: "οὐκ ἦν οὐθὲν ὅ ...: existential, \"[there] was not anything which\" (as 4 Kgdms 20:13)."
 - word: "isa.39.3#28"
   sense: land
   why: "Ἐκ γῆς πόρρωθεν: out of a land far away (Babylon), not the earth (as 4 Kgdms 20:14)."
@@ -260,9 +254,6 @@
 - word: "isa.41.11#4"
   sense: be-abashed
   why: "αἰσχυνθήσονται καὶ ἐντραπήσονται: passive beside αἰσχύνω, \"will be abashed\"; σοι belongs to ἀντικείμενοι, not \"respect you\"."
-- word: "isa.41.13#2"
-  after: "[am]"
-  why: "ὅτι ἐγὼ ὁ θεός σου is verbless: \"that I [am] your God\"."
 - word: "isa.41.16#16"
   after: "[ones]"
   why: "ἐν τοῖς ἁγίοις Ἰσραήλ: the plural adjective as a noun, the holy [ones] of Israel; not \"the holy Israel\"."
@@ -291,7 +282,6 @@
 - word: "isa.41.26#11"
   tag: "ADV"
   sense: ahead
-  before: "[things]"
   why: "καὶ τὰ ἔμπροσθεν: the adverb with the article, the [things] before; no object follows."
 # Isaiah 64-66 (continued)
 - word: "isa.66.24#29"
@@ -496,15 +486,6 @@
 - word: "isa.1.4#17"
   after: "[one]"
   why: "τὸν ἅγιον τοῦ Ἰσραήλ: the masculine adjective as a noun, the holy [one] of Israel (as 4 Kingdoms 19:22)."
-- word: "isa.1.6#13"
-  subject: "[there]"
-  why: "οὐκ ἔστιν μάλαγμα: existential; \"is not poultice\" does not read."
-- word: "isa.1.7#4"
-  before: "[is]"
-  why: "ἡ γῆ ὑμῶν ἔρημος: verbless clause, \"Your land wilderness\" does not read."
-- word: "isa.1.7#8"
-  before: "[are]"
-  why: "αἱ πόλεις ὑμῶν πυρίκαυστοι: verbless clause."
 - word: "isa.1.11#3"
   before: "[is]"
   why: "τί μοι πλῆθος ...: verbless question, \"What [is] to me multitude\"."
@@ -532,12 +513,6 @@
 - word: "isa.2.7#23"
   subject: "[there]"
   why: "οὐκ ἦν ἀριθμός: existential."
-- word: "isa.2.11#5"
-  before: "[are]"
-  why: "οἱ ὀφθαλμοὶ Κυρίου ὑψηλοί: verbless clause."
-- word: "isa.2.11#9"
-  before: "[is]"
-  why: "ὁ δὲ ἄνθρωπος ταπεινός: verbless clause."
 - word: "isa.2.12#5"
   before: "[is]"
   why: "ἡμέρα γὰρ Κυρίου σαβαὼθ ἐπὶ πάντα ...: verbless clause."
@@ -556,9 +531,6 @@
 - word: "isa.3.5#16"
   tag: "N-NSN"
   why: "προσκόψει τὸ παιδίον πρὸς τὸν πρεσβύτην: the child is the subject (it parallels ὁ ἄτιμος), not the object."
-- word: "isa.3.7#14"
-  subject: "[there]"
-  why: "οὐ γὰρ ἔστιν ἐν τῷ οἴκῳ μου ἄρτος: existential."
 - word: "isa.3.10#15"
   subject: "they"
   why: "τὰ γενήματα τῶν ἔργων αὐτῶν φάγονται: the neuter plural is the object of the plural verb; the products do not eat (wrong actor)."
@@ -594,9 +566,6 @@
 - word: "isa.4.4#23"
   english: "spirit"
   why: "ἐν πνεύματι κρίσεως καὶ πνεύματι καύσεως: ἐν governs both; \"to spirit\" was a stray dative helper."
-- word: "isa.4.5#12"
-  after: "[things]"
-  why: "τὰ περικύκλῳ αὐτῆς: the article with an adverb and no noun."
 - word: "isa.4.5#17"
   tag: "N-GSF"
   why: "νεφέλη ἡμέρας ... νυκτός: genitive of time, parallel to νυκτός; not accusative plural \"days\" as object."
@@ -656,9 +625,6 @@
 - word: "isa.50.8#1"
   sense: because
   why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
-- word: "isa.50.8#6"
-  after: "[is]"
-  why: "τίς: [is] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - word: "isa.50.8#14"
   after: "[is]"
   why: "τίς: [is] supplied after it; the verse does not read without it (as reviewed when pinned)."
@@ -711,39 +677,6 @@
 - word: "isa.51.13#37"
   after: "[is]"
   why: "ποῦ ὁ θυμὸς ...; verbless question."
-- word: "isa.51.15#2"
-  after: "[am]"
-  why: "ὅτι ἐγὼ ὁ θεός σου ...: verbless clause."
-- word: "isa.51.15#17"
-  before: "[is]"
-  why: "Κύριος σαβαὼθ ὄνομά μοι: verbless, \"[the] Lord Sabaoth [is] name to me\" (also 54:5); on ὄνομα because Κύριος σαβαώθ can be one phrase segment."
-- verse: "isa.51.18"
-  why: "οὐκ ἦν ὁ παρακαλῶν σε: existential \"[there] was not\", and σε is the participle's object; the rules gave \"the [one] comforting was not you\" (rule fault .70 (1))."
-  literal:
-    - ["and", 1]
-    - ["[there]"]
-    - ["was not", 2, 3]
-    - ["the [one] comforting", 4, 5]
-    - ["you", 6]
-    - ["from", 7]
-    - ["all", 8]
-    - ["your", 11]
-    - ["children", [9, absorbed], 10]
-    - ["whom", 12]
-    - ["you bore,", [13, bear, "τίκτω"]]
-    - ["and", 14]
-    - ["[there]"]
-    - ["was not", 15, 16]
-    - ["the [one] laying hold", 17, [18, lay-hold, "ἀντιλαμβάνω"]]
-    - ["of your", 21]
-    - ["hand", [19, absorbed], 20]
-    - ["not even", 22]
-    - ["from", 23]
-    - ["all", 24]
-    - ["your", 27]
-    - ["sons", [25, absorbed], 26]
-    - ["whom", 28]
-    - ["you raised high.", [29, raise-high, "ὑψόω"]]
 - word: "isa.51.19#2"
   after: "[are]"
   why: "δύο ταῦτα ἀντικείμενά σοι: verbless clause."
@@ -993,9 +926,6 @@
 - word: "isa.54.5#2"
   after: "[is]"
   why: "ὅτι Κύριος ὁ ποιῶν σε: verbless, \"[the] Lord [is] the [one] making you\"."
-- word: "isa.54.5#8"
-  before: "[is]"
-  why: "Κύριος σαβαὼθ ὄνομα αὐτῷ: verbless, as 51:15 (on ὄνομα: Κύριος σαβαώθ is one phrase segment here, which drops an (after) on σαβαώθ)."
 - word: "isa.54.5#20"
   subject: ""
   why: "κληθήσεται: the subject is stated (ὁ ῥυσάμενός σε, αὐτός); \"he/she/it will be called\" doubled it."
@@ -1259,10 +1189,6 @@
 - word: "isa.30.18#17"
   after: "[is]"
   why: "διότι κριτὴς Κύριος ὁ θεὸς ὑμῶν: verbless clause, does not read without [is]."
-- word: "isa.30.18#23"
-  before: "[are]"
-  english: "the [ones]"
-  why: "μακάριοι οἱ ἐμμένοντες: the article makes the participle a noun, \"happy [are] the [ones] persisting\"; the rules read it attributive (ursinia-vff.70 (1))."
 - word: "isa.30.25#6"
   tag: "A-GSN"
   why: "ὄρους ὑψηλοῦ: agrees with the neuter ὄρους, \"high mountain\", not \"of high\"."
@@ -1309,9 +1235,6 @@
 - word: "isa.31.1#29"
   after: "[one]"
   why: "τὸν ἅγιον τοῦ Ἰσραήλ: the holy [one] of Israel."
-- word: "isa.31.3#10"
-  subject: "[there]"
-  why: "καὶ οὐκ ἔστιν βοήθεια: existential, \"and [there] is not aid\"."
 - word: "isa.31.7#1"
   sense: because
   why: "ὅτι gives the reason for the call to turn back (31:6)."
@@ -1333,10 +1256,6 @@
 - word: "isa.32.16#6"
   tag: "N-NSN"
   why: "κρίμα: the nominative subject of ἀναπαύσεται, parallel to δικαιοσύνη."
-- word: "isa.32.20#2"
-  before: "[are]"
-  english: "the [ones]"
-  why: "μακάριοι οἱ σπείροντες: \"happy [are] the [ones] sowing\" (ursinia-vff.70 (1))."
 - word: "isa.32.20#7"
   lemma: "οὗ"
   tag: "ADV"
@@ -1394,9 +1313,6 @@
 - word: "isa.25.3#13"
   subject: ""
   why: "πόλεις ... εὐλογήσουσίν σε: the subject is stated; no doubled \"they\"."
-- word: "isa.25.7#14"
-  after: "[is]"
-  why: "ἡ γὰρ βουλὴ αὕτη ἐπὶ πάντα τὰ ἔθνη: verbless; \"for this counsel upon all the nations\" does not read."
 - word: "isa.25.8#29"
   subject: ""
   why: "τὸ γὰρ στόμα Κυρίου ἐλάλησεν: the subject is stated; no doubled pronoun."
@@ -1467,9 +1383,6 @@
 - word: "isa.27.3#14"
   subject: ""
   why: "πεσεῖται τεῖχος: τεῖχος is the subject; \"he/she/it will fall wall\" made it an object."
-- word: "isa.27.4#2"
-  subject: "[There]"
-  why: "οὐκ ἔστιν ἣ οὐκ ἐπελάβετο αὐτῆς: existential, \"[There] is not [one] which\"; \"He/she/it is not\" asserts about someone."
 - word: "isa.27.7#1"
   sense: question
   why: "Μὴ ὡς αὐτὸς ἐπάταξεν ...;: a μή question with a ὡς clause before its verb; \"Not\" asserted the opposite (rule fault, as ursinia-vff.63)."
@@ -1514,7 +1427,6 @@
   why: "τίνι ἀνηγγείλαμεν ἀγγελίαν: as #1, \"to whom\"."
 - word: "isa.28.12#3"
   tag: "D-NSN"
-  after: "[is]"
   why: "Τοῦτο τὸ ἀνάπαυμα: the demonstrative is the subject of a verbless clause, parallel to τοῦτο τὸ σύντριμμα (nominative), \"This [is] the resting place\"."
 - word: "isa.28.15#1"
   sense: because
@@ -1817,21 +1729,12 @@
 - word: "isa.7.13#8"
   before: "[is it]"
   why: "μὴ μικρὸν ὑμῖν ...; a verbless μή question expecting \"no\": without the supplied verb it read as a statement that it is small."
-- word: "isa.7.18#2"
-  subject: "it"
-  why: "καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ + a finite verb: impersonal \"and it will be\"."
 - word: "isa.7.18#10"
   tag: "R-NSN"
   why: "ὃ κυριεύσει μέρος ποταμοῦ: the relative is the subject of κυριεύσει (μέρος its object, #12); read as accusative the verb got \"he/she/it\"."
 - word: "isa.7.18#12"
   tag: "N-ASN"
   why: "ὃ κυριεύσει μέρος ποταμοῦ: μέρος is the object of κυριεύσει, not its subject."
-- word: "isa.7.21#2"
-  subject: "it"
-  why: "καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ θρέψει ἄνθρωπος: impersonal \"and it will be\"; the rules gave \"he\" from ἄνθρωπος of the next clause."
-- word: "isa.7.23#2"
-  subject: "it"
-  why: "καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ: impersonal \"and it will be\"."
 - word: "isa.7.24#7"
   sense: because
   why: "ὅτι χέρσος ... ἔσται: gives the reason they go in with weapons."
@@ -1860,18 +1763,12 @@
   sense: intensive
   english: "himself"
   why: "Κύριον αὐτὸν ἁγιάσατε: the intensive, \"[the] Lord himself\", not a second object \"him\"."
-- word: "isa.8.14#23"
-  after: "[are]"
-  why: "οἱ δὲ οἶκοι Ἰακὼβ ἐν παγίδι: verbless clause."
 - word: "isa.8.18#12"
   subject: "[there]"
   why: "καὶ ἔσται σημεῖα καὶ τέρατα: existential, \"[there] will be signs\"."
 - word: "isa.8.19#29"
   tag: "V-PAI-3P"
   why: "τί ἐκζητοῦσιν ...; the finite verb \"why do they seek out\", not a dative participle."
-- word: "isa.8.20#16"
-  subject: "[there]"
-  why: "περὶ οὗ οὐκ ἔστιν δῶρα δοῦναι: existential, \"[there] is not\"."
 - word: "isa.5.9#1"
   subject: ""
   why: "ἠκούσθη ... ταῦτα: ταῦτα is the stated subject; the rules doubled it as \"he/she/it ... these\" (a neuter plural subject after a phrase is not moved, vff.70 (5))."
@@ -1894,22 +1791,6 @@
     - ["come,", {cont: 11}]
     - ["so that", 17]
     - ["we may know.", [18, know, "γινώσκω"]]
-- verse: "isa.7.11"
-  why: "παρὰ Κυρίου θεοῦ σου: θεοῦ is in apposition, \"[the] Lord your God\"; the rules gave \"[the] Lord of your God\", making the Lord another's (vff.66 (9); an english override cannot remove the possessive's \"of\")."
-  literal:
-    - ["Request", 1]
-    - ["to yourself", 2]
-    - ["sign", 3]
-    - ["from", [4, from]]
-    - ["[the]"]
-    - ["lord", 5]
-    - ["your", 7]
-    - ["God", 6]
-    - ["into", 8]
-    - ["deepness", 9]
-    - ["or", 10]
-    - ["into", 11]
-    - ["height.", 12]
 - verse: "isa.7.14"
   why: "δώσει Κύριος αὐτὸς ὑμῖν σημεῖον: the intensive goes with its subject, \"[the] Lord himself will give\"; the rules moved only Κύριος, leaving \"will give to you himself sign\", which reads as a reflexive object."
   literal:
@@ -2613,9 +2494,6 @@
 - word: "isa.42.15#4"
   sense: hill
   why: "ὄρη καὶ βουνούς: hills beside mountains."
-- word: "isa.42.19#2"
-  after: "[is]"
-  why: "καὶ τίς τυφλὸς ἀλλ’ ἢ ...: verbless question; \"who blind\" does not read."
 - word: "isa.42.23#4"
   english: "who"
   why: "τίς ἐν ὑμῖν ὃς ...: the relative after τίς is a person; the rule gave \"which\" with no noun."
@@ -2659,9 +2537,6 @@
 - word: "isa.43.3#1"
   sense: because
   why: "ὅτι gives the reason for 43:2."
-- word: "isa.43.3#2"
-  after: "[am]"
-  why: "ἐγὼ Κύριος ὁ θεός σου: \"I [am] the Lord your God\", as in Leviticus."
 - word: "isa.43.3#8"
   english: "the holy [one]"
   why: "ὁ ἅγιος Ἰσραήλ: \"the holy [one] of Israel\"; the rule made Ἰσραήλ the noun of ἅγιος (\"holy Israel\": false)."
@@ -2683,9 +2558,6 @@
 - word: "isa.43.10#30"
   english: "god"
   why: "οὐκ ἐγένετο ἄλλος θεός: another god, lower case per the θεός gloss."
-- word: "isa.43.11#1"
-  after: "[am]"
-  why: "ἐγὼ ὁ θεός: verbless clause."
 - word: "isa.43.11#6"
   subject: "[there]"
   why: "οὐκ ἔστιν παρὲξ ἐμοῦ σώζων: existential, \"[there] is not ... saving\"; \"he is not\" from the participle named a he."
@@ -2695,9 +2567,6 @@
 - word: "isa.43.12#11"
   after: "[are]"
   why: "ὑμεῖς ἐμοὶ μάρτυρες: verbless clause."
-- word: "isa.43.12#15"
-  after: "[am]"
-  why: "καὶ ἐγὼ Κύριος ὁ θεός: verbless clause."
 - word: "isa.43.14#10"
   after: "[one]"
   why: "ὁ ἅγιος Ἰσραήλ: \"the holy [one] of Israel\", not \"the holy Israel\" (false)."
@@ -2749,9 +2618,6 @@
 - word: "isa.44.6#21"
   english: "god"
   why: "πλὴν ἐμοῦ οὐκ ἔστιν θεός: no god besides, lower case per the θεός gloss."
-- word: "isa.44.7#1"
-  after: "[is]"
-  why: "τίς ὥσπερ ἐγώ;: verbless question."
 - word: "isa.44.7#2"
   sense: just-as
   why: "τίς ὥσπερ ἐγώ: a plain comparison; \"as if\" reads counterfactual (ursinia-vff.62 (4))."
@@ -3380,9 +3246,6 @@
 - word: "isa.59.6#2"
   sense: loom
   why: "ὁ ἱστὸς αὐτῶν: the spider's web/loom of 59:5, not a mast (the lemma's why names this verse)."
-- word: "isa.59.8#8"
-  subject: "[there]"
-  why: "οὐκ ἔστιν κρίσις: existential; \"is not judgment\" does not read."
 - word: "isa.59.14#21"
   tag: "A-GSF"
   sense: straight
@@ -3390,9 +3253,6 @@
 - word: "isa.59.15#16"
   subject: "he/she/it"
   why: "καὶ οὐκ ἤρεσεν αὐτῷ: the Lord is the one displeased (αὐτῷ); with no pronoun the Lord became the subject of \"did not please him\", a wrong actor."
-- word: "isa.59.15#20"
-  subject: "[there]"
-  why: "ὅτι οὐκ ἦν κρίσις: existential; \"that was not judgment\" does not read."
 - word: "isa.59.16#5"
   subject: "[there]"
   why: "καὶ οὐκ ἦν ἀνήρ: existential, no man was there; \"and was not man\" says he was no man, false."
@@ -3465,9 +3325,6 @@
 - word: "isa.9.7#3"
   sense: rule
   why: "ἡ ἀρχή here is the rule, dominion (9:6 ἡ ἀρχὴ ἐπὶ τοῦ ὤμου αὐτοῦ), not a beginning."
-- word: "isa.9.7#10"
-  before: "[there]"
-  why: "οὐκ ἔστιν ὅριον: existential, \"[there] is not border\"; \"of his peace is not border\" does not read."
 - word: "isa.9.7#40"
   sense: do
   why: "ποιήσει ταῦτα: will do these [things], a deed, not a making."
@@ -3489,9 +3346,6 @@
 - word: "isa.9.14#22"
   english: "the"
   why: "αὕτη ἡ ἀρχή: a predicate, so the article is rendered (see #21)."
-- word: "isa.9.15#5"
-  after: "[is]"
-  why: "οὗτος ἡ οὐρά: verbless, \"this [is] the tail\"."
 - word: "isa.9.17#21"
   sense: because
   why: "ὅτι gives the reason why the Lord will not have mercy."
@@ -3620,9 +3474,6 @@
 - word: "isa.10.14#2"
   sense: make-quake
   why: "σείσω πόλεις: the active, transitive, \"I will make quake cities\"."
-- word: "isa.10.14#21"
-  subject: "[there]"
-  why: "οὐκ ἔστιν ὃς ...: existential, \"[there] is not [one] who will elude me\"; \"he/she/it is not which\" did not read."
 - word: "isa.10.14#22"
   english: "[one] who"
   why: "ὃς with no antecedent, a person (one who escapes): \"[one] who\"."
@@ -3644,9 +3495,6 @@
 - word: "isa.10.26#17"
   english: "his/its"
   why: "ὁ θυμὸς αὐτοῦ: the nearest masculine noun is τόπῳ, a thing, but the fury is God's (ὁ θεός, earlier in the verse): the open form."
-- word: "isa.10.27#2"
-  subject: "it"
-  why: "καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ + clause: the formula \"And it will be in that day\" (coordinator's convention, as Isaiah 7:18-23)."
 - word: "isa.10.27#18"
   english: "his/its"
   why: "ὁ φόβος αὐτοῦ: the nearest masculine is ζυγός, a thing; the fear is the Assyrian's, as ὁ ζυγὸς αὐτοῦ before: the open form."
@@ -3933,30 +3781,15 @@
 - word: "isa.45.2#8"
   tag: "N-APF"
   why: "θύρας χαλκᾶς: accusative plural with its adjective, the object of συντρίψω; not \"of door\"."
-- word: "isa.45.3#13"
-  after: "[am]"
-  why: "ὅτι ἐγὼ Κύριος ὁ θεὸς ὁ καλῶν ...: verbless clause."
-- word: "isa.45.5#2"
-  after: "[am]"
-  why: "ὅτι ἐγὼ Κύριος ὁ θεός: verbless clause."
 - word: "isa.45.5#8"
   subject: "[there]"
   why: "οὐκ ἔστιν ἔτι πλὴν ἐμοῦ: existential; \"he/she/it is not\" gave it a person."
 - word: "isa.45.6#13"
   subject: "[there]"
   why: "οὐκ ἔστιν πλὴν ἐμοῦ: existential."
-- word: "isa.45.6#16"
-  after: "[am]"
-  why: "ἐγὼ Κύριος ὁ θεός: verbless clause."
 - word: "isa.45.6#22"
   subject: "[there]"
   why: "οὐκ ἔστιν ἔτι: existential."
-- word: "isa.45.7#1"
-  after: "[am]"
-  why: "ἐγὼ ὁ κατασκευάσας φῶς ...: verbless clause."
-- word: "isa.45.7#14"
-  after: "[am]"
-  why: "ἐγὼ Κύριος ὁ θεὸς ὁ ποιῶν πάντα ταῦτα: verbless clause."
 - word: "isa.45.13#10"
   after: "[are]"
   why: "πᾶσαι αἱ ὁδοὶ αὐτοῦ εὐθεῖαι: verbless; without it the ways read as a second object of ἤγειρα."
@@ -3972,9 +3805,6 @@
 - word: "isa.45.19#9"
   english: "dark"
   why: "ἐν τόπῳ γῆς σκοτεινῷ: the adjective agrees with τόπῳ under ἐν; the dative helper \"to\" doubled on it (\"to dark\")."
-- word: "isa.45.21#16"
-  after: "[am]"
-  why: "Ἐγὼ ὁ θεός: verbless clause."
 - word: "isa.45.21#21"
   subject: "[there]"
   why: "οὐκ ἔστιν ἄλλος πλὴν ἐμοῦ: existential."
@@ -4017,7 +3847,6 @@
   english: "his/its"
   why: "τὴν ὁδὸν αὐτοῦ after ἤγαγον αὐτόν: the rules took the bird (πετεινόν) as referent; the open form."
 - word: "isa.47.4#8"
-  before: "[is]"
   after: "[one]"
   why: "ὄνομα αὐτῷ ἅγιος Ἰσραήλ: verbless, \"name to him [is] holy [one] of Israel\" (as 51:15); the adjective as a noun."
 - word: "isa.47.4#9"
@@ -4045,9 +3874,6 @@
 - word: "isa.47.14#19"
   sense: coal
   why: "ἔχεις ἄνθρακας πυρός, κάθισαι ἐπ’ αὐτούς: coals of fire (as 54:16), not carbuncles."
-- word: "isa.48.2#17"
-  before: "[is]"
-  why: "Κύριος σαβαὼθ ὄνομα αὐτῷ: verbless (as 51:15); on ὄνομα, since σαβαώθ is inside the Κύριος σαβαώθ phrase."
 - word: "isa.48.5#19"
   subject: ""
   why: "Τὰ εἴδωλά μοι ἐποίησεν: the idols are the subject (neuter plural, singular verb); \"he/she/it made\" made them the thing made."
@@ -4393,9 +4219,6 @@
     - ["of strength", 31]
     - ["of Iakob.", 32]
 # Isaiah 14-19
-- word: "isa.14.3#2"
-  subject: "it"
-  why: "Καὶ ἔσται τῇ ἡμέρᾳ ἐκείνῃ + clause: \"And it will be on that day\" (coordinator convention, as Isa 7:18-23)."
 - word: "isa.17.5#2"
   subject: "it"
   why: "καὶ ἔσται ὃν τρόπον ...: impersonal \"and it will be\", as καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ."
@@ -4429,9 +4252,6 @@
 - word: "isa.14.25#7"
   sense: land
   why: "τῆς γῆς τῆς ἐμῆς: \"my land\"; the land rule covers a possessive genitive, not the possessive adjective ἐμός."
-- word: "isa.14.26#1"
-  after: "[is]"
-  why: "αὕτη ἡ βουλή ...: a verbless predicate demonstrative; the verse has no verb of its own."
 - word: "isa.14.26#12"
   after: "[is]"
   why: "καὶ αὕτη ἡ χεὶρ ἡ ὑψηλή: verbless, as #1."
@@ -4969,9 +4789,6 @@
   tag: "A-NPN"
   english: "acceptable [things]"
   why: "δεκτά as a noun, the subject of ἀνενεχθήσεται: acceptable [offerings]."
-- word: "isa.60.8#1"
-  after: "[are]"
-  why: "τίνες οἵδε ...: \"Who these as clouds fly\" does not read; the verb is the relative-like clause's."
 - word: "isa.60.11#8"
   tag: "N-GSF"
   why: "ἡμέρας καὶ νυκτός: genitives of time, \"of day and of night\", not accusative plural \"days\"."
@@ -5020,9 +4837,6 @@
 - word: "isa.61.11#15"
   sense: raise
   why: "ἀνατελεῖ κύριος Κύριος δικαιοσύνην: transitive, makes righteousness spring up (as the earth its flower); \"rise\" cannot take an object."
-- word: "isa.60.16#12"
-  after: "[am]"
-  why: "ὅτι ἐγὼ Κύριος ὁ σώζων σε: a verbless clause, \"that I [the] Lord saving you\" does not read."
 - word: "isa.60.19#10"
   tag: "N-GSF"
   why: "εἰς φῶς ἡμέρας: \"light of day\", genitive, not accusative plural \"days\"."
@@ -5074,18 +4888,9 @@
 - word: "isa.62.12#6"
   english: "redeemed"
   why: "λελυτρωμένον ὑπὸ Κυρίου: a true perfect passive (ὑπό + agent); λυτρόω's (voice middle) made it \"having redeemed\"."
-- word: "isa.63.1#1"
-  after: "[is]"
-  why: "Τίς οὗτος ὁ παραγινόμενος: a verbless question that does not read without [is]."
 - word: "isa.63.1#10"
   lemma: "Βόσορ"
   why: "ἐκ Βοσόρ beside Edom: the Edomite city Bozrah (Βοσόρρα, Genesis 36:33), not the torrent Besor of 1 Kingdoms 30. Since #197 Swete's Βοσόρ is its own lemma, Βόσορ, apart from Βοσόρρα."
-- word: "isa.63.3#7"
-  before: "[there]"
-  why: "οὐκ ἔστιν ἀνὴρ μετ’ ἐμοῦ: existential; \"is not man with me\" does not read."
-- word: "isa.63.5#5"
-  before: "[there]"
-  why: "οὐκ ἦν βοηθός: existential; \"and was not helper\" does not read."
 - word: "isa.63.7#13"
   after: "[is]"
   why: "Κύριος κριτὴς ἀγαθός: a verbless clause."
@@ -5095,9 +4900,6 @@
 - word: "isa.63.10#10"
   english: "his/its"
   why: "τὸ πνεῦμα τὸ ἅγιον αὐτοῦ: no person is named in the verse, but the thing-pronoun \"its\" took the spirit itself. Open form."
-- word: "isa.63.11#5"
-  after: "[is]"
-  why: "ποῦ ὁ ἀναβιβάσας: a verbless question (the next has ἐστιν)."
 - word: "isa.63.12#11"
   sense: overmaster
   why: "κατίσχυσεν ὕδωρ: the one who led Moses overpowered the water (ὕδωρ the object); the intransitive sense made the water the subject."
@@ -5186,18 +4988,6 @@
     - ["trodden", [13, trodden, "πατητός"]]
     - ["vat?", 14]
 # Coordinator (cross-range): καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ + clause made impersonal, as Isa 7:18-23, 10:20, 10:27, 11:11
-- word: "isa.22.20#2"
-  subject: "it"
-  why: "Καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ καὶ καλέσω: impersonal \"And it will be in that day\", the convention set at 7:18 (rule fault: καὶ ἔσται + time phrase + clause)."
-- word: "isa.23.15#2"
-  subject: "it"
-  why: "Καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ καταλειφθήσεται Τύρος: impersonal \"it will be\", as 7:18."
-- word: "isa.27.12#2"
-  subject: "it"
-  why: "Καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ συμφράξει ὁ θεός: impersonal \"it will be\", as 7:18."
-- word: "isa.27.13#2"
-  subject: "it"
-  why: "Καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ σαλπιοῦσιν: impersonal \"it will be\", as 7:18."
 - word: "isa.59.5#20"
   english: "him/it"
   why: "ἐν αὐτῷ: the nearest agreeing noun, ὁ μέλλων (a person), is not its only possible referent (οὔριον, the egg); the open form."

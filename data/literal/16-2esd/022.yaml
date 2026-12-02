@@ -9,7 +9,8 @@
   literal:
     - ["And", 1]
     - ["these", 2]
-    - ["priests", [3, absorbed], 4]
+    - ["[are]"]
+    - ["the priests", 3, 4]
     - ["and", 5]
     - ["the Leuitai", 6, [7, name, "Λευίτης"]]
     - ["going up", [8, attributive], 9]
@@ -38,6 +39,7 @@
   status: draft
   literal:
     - ["these", 1]
+    - ["[are]"]
     - ["rulers", 2]
     - ["of the priests", 3, 4]
     - ["and", 5]
@@ -128,6 +130,7 @@
   status: draft
   literal:
     - ["The Leuitai", 1, [2, name, "Λευίτης"]]
+    - ["[are]"]
     - ["in", 3]
     - ["days", 4]
     - ["of Eliaseib,", [5, name, "Ἐλιασείβ"]]
@@ -143,6 +146,7 @@
     - ["of families,", [15, family, "πατριά"]]
     - ["and", 16]
     - ["the priests", 17, 18]
+    - ["[are]"]
     - ["in", 19]
     - ["kingdom", 20]
     - ["of Dareios", [21, name, "Δαρεῖος"]]
@@ -184,6 +188,7 @@
     - ["and", 13]
     - ["their", 16]
     - ["brothers", [14, absorbed], 15]
+    - ["[are]"]
     - ["right before", [17, right-before, "κατεναντίον"]]
     - ["them", 18]
     - ["for", [19, for]]

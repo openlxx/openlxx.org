@@ -16,6 +16,7 @@
     - ["Lord,", 8]
     - ["your", 11]
     - ["mercy", [9, absorbed], 10]
+    - ["[is]"]
     - ["upon", 12]
     - ["the works", 13, 14]
     - ["of your", 17]
@@ -28,6 +29,7 @@
   literal:
     - ["your", 3]
     - ["kindliness", [1, absorbed], 2]
+    - ["[is]"]
     - ["upon", 4]
     - ["rich", 6]
     - ["present", [5, present, "δόμα"]]
@@ -56,6 +58,7 @@
     - ["hope;", 9]
     - ["your", 12]
     - ["decisions", [10, absorbed], 11]
+    - ["[are]"]
     - ["upon", 13]
     - ["all", 14]
     - ["the earth", 15, 16]
@@ -75,6 +78,7 @@
     - ["of Israel.", 8]
     - ["Your", 11]
     - ["discipline", [9, absorbed], [10, discipline, "παιδεία"]]
+    - ["[is]"]
     - ["upon", 12]
     - ["us", 13]
     - ["as", 14]
@@ -117,7 +121,8 @@
   status: draft
   literal:
     - ["Happy", 1]
-    - ["the [ones] having come to be", [2, attributive], 3]
+    - ["[are]"]
+    - ["the [ones] having come to be", 2, 3]
     - ["in", 4]
     - ["days", 5]
     - ["those,", 6]

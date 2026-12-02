@@ -344,6 +344,7 @@
   literal:
     - ["Badam.", [1, name, "Βαδάμ"]]
     - ["These", 2]
+    - ["[are]"]
     - ["sons", 3]
     - ["of Galaad", [4, name, "Γαλαάδ"]]
     - ["son", 5]
@@ -475,7 +476,7 @@
     - ["Baithoron", [8, name, "Βαιθωρών"]]
     - ["below", [9, attributive], 10]
     - ["and", 11]
-    - ["the above.", 12, 13]
+    - ["the [one] above.", 12, 13]
     - ["And", 14]
     - ["sons", 15]
     - ["of Ozan;", [16, name, "Ὀζάν"]]
@@ -615,6 +616,7 @@
     - ["and", 4]
     - ["Melleie,", [5, name, "Μελλειή"]]
     - ["this", 6]
+    - ["[is]"]
     - ["father", 7]
     - ["of Bezaith.", [8, name, "Βηζαίθ"]]
 
@@ -645,6 +647,7 @@
     - ["and", 6]
     - ["Aseith;", [7, name, "Ἀσείθ"]]
     - ["these", 8]
+    - ["[are]"]
     - ["sons", 9]
     - ["of Iaphalel.", [10, name, "Ἰαφαλήλ"]]
 

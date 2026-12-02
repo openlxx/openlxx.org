@@ -661,7 +661,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["law", [2, absorbed], 3]
+    - ["[is]"]
+    - ["the law", 2, 3]
     - ["of the jealousy,", 4, [5, jealousy, "ζηλοτυπία"]]
     - ["to which", 6]
     - ["ever", 7]

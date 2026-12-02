@@ -1198,7 +1198,7 @@
     - ["And", 1]
     - ["these", 2]
     - ["[are]"]
-    - ["rulers", [3, absorbed], 4]
+    - ["the rulers", 3, 4]
     - ["installed", [5, attributive], [6, install, "καθίστημι"]]
     - ["upon", 7]
     - ["the works", 8, 9]
@@ -1360,7 +1360,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it will be", 2]
+    - ["it will be", 2]
     - ["in", 3]
     - ["the day", 4, 5]
     - ["of your", 8]
@@ -1443,6 +1443,7 @@
     - ["Behold", [24, behold]]
     - ["your", 27]
     - ["bondmen", [25, absorbed], [26, bondman, "δοῦλος"]]
+    - ["[are]"]
     - ["in", 28]
     - ["Geth.", [29, name, "Γέθ"]]
 
@@ -1861,6 +1862,7 @@
   status: draft
   literal:
     - ["and", 1]
+    - ["[there]"]
     - ["was", 2]
     - ["ruler", 3]
     - ["in", 4]

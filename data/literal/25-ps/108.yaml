@@ -348,11 +348,11 @@
   status: draft
   literal:
     - ["because", [1, because]]
+    - ["I", 5]
+    - ["am", 6]
     - ["poor", 2]
     - ["and", 3]
-    - ["needy", [4, needy, "πένης"]]
-    - ["I", 5]
-    - ["am,", 6]
+    - ["needy,", [4, needy, "πένης"]]
     - ["and", 7]
     - ["my", 10]
     - ["heart", [8, absorbed], 9]

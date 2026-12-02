@@ -28,6 +28,7 @@ import {
 import {
   agree,
   CAPITAL_TITLES,
+  BLESSING,
   CLAUSE_OPENERS,
   caseOf,
   COLLECTIVES,
@@ -1422,7 +1423,12 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
     if (T(u(x, "phrase")) || T(u(x, "absorbed-by-pre"))) {
       // nothing
     } else if (is(x, "T")) {
-      v[i] = uPlus(x, { role: articleRole(env, x, nx, p, i, at) });
+      const role = articleRole(env, x, nx, p, i, at);
+      // τὰ ὀπίσω, ἐκ τῶν ὄπισθεν: "the [things] behind" whatever the
+      // ambiguous article's gender (round 7)
+      const thing =
+        role === "the-one" && is(nx, "ADV") && lemmaIn(nx, ...THING_ADVERBS) && genOf(x) !== "F";
+      v[i] = uPlus(x, { role, ...(thing ? { "the-thing": true } : {}) });
     } else if (
       is(x, "P") &&
       caseOf(x) === "G" &&
@@ -1634,6 +1640,24 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       )
     ) {
       v[i] = uPlus(x, { "has-noun": true });
+    }
+  }
+  // τὰ ὑψηλά "the high [places]" (owner, 2026-12-02, #72 Q7e)
+  for (let i = 1; i < n; i++) {
+    const x = at(i) as Unit;
+    const nx = at(i + 1);
+    if (
+      lemmaIn(x, "ὑψηλός") &&
+      is(x, "A") &&
+      isNeuterPlural(x) &&
+      is(at(i - 1), "T") &&
+      agree(at(i - 1), x) &&
+      // (πάντα τὰ ὄρη τὰ ὑψηλά: the article of a noun before it)
+      u(at(i - 1), "role") !== "attributive" &&
+      !T(u(x, "after")) &&
+      !(nx && is(nx, "N") && agree(x, nx))
+    ) {
+      v[i] = uPlus(x, { after: "[places]" });
     }
   }
   // τὰ σά, τῶν σῶν: a possessive adjective with no noun, "your [things]"
@@ -1995,7 +2019,8 @@ function articleRole(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) 
       const q = u(p, "role") === "possessive" && noPost(p) && at(i - 2) ? at(i - 2) : p;
       return (
         (is(q, "N") ||
-          (is(q, "A") && !lemmaIn(q, "πᾶς")) ||
+          // (Ἐπικατάρατος ὁ ἀτιμάζων: a curse's predicate takes no article, round 7)
+          (is(q, "A") && !lemmaIn(q, "πᾶς") && !(lemmaIn(q, ...BLESSING) && caseOf(q) === "N")) ||
           isParticiple(q) ||
           T(u(q, "phrase"))) &&
         agree(q, x)
@@ -2026,6 +2051,20 @@ function articleRole(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) 
     return "the-one";
   // τὰ ἐν αὐτοῖς: "the [things] in them"
   if (is(nx, "PREP")) return "the-one";
+  // τὰ ὀπίσω, οἱ κύκλῳ αὐτοῦ: "the [things] behind", "the [ones] round about
+  // him" (owner, 2026-12-02, #72 Q7d); not before a noun of its own
+  if (
+    is(nx, "ADV") &&
+    (lemmaIn(nx, ...ARTICLE_ADVERBS) || (lemmaIn(nx, "πλησίον") && u(nx, "sense") === "near")) &&
+    !range(3, i + 2).some((k) => {
+      const nn = at(k);
+      return nn && is(nn, "N", "A") && agree(x, nn);
+    }) &&
+    // (τὴν ἄνω Βαιθωρών, Βαιθωρὼν τὴν κάτω: a name's attributive)
+    !isNameLike(env, at(i + 2)) &&
+    !(p && isNameLike(env, p))
+  )
+    return "the-one";
   // τῆς ἐμῆς φωνῆς "my voice": the possessive adjective takes the article's place
   if (nx && typeof u(nx, "tag") === "string" && (u(nx, "tag") as string).startsWith("S-"))
     return "absorbed";
@@ -2061,6 +2100,72 @@ function articleRole(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) 
   }
   return "the";
 }
+
+/** Nouns of time: ἐν τῇ ἡμέρᾳ ἐκείνῃ, τῇ ἡμέρᾳ τῇ ἑβδόμῃ (round 7, R7.1). */
+const TIME_PHRASE_NOUNS = [
+  "ἡμέρα",
+  "καιρός",
+  "ὥρα",
+  "ἔτος",
+  "νύξ",
+  "μήν",
+  "ἐνιαυτός",
+  "χρόνος",
+  "ἑσπέρα",
+  "πρωί",
+];
+
+/**
+ * Adverbs of place an article makes a noun of, "the [things] behind" (round
+ * 7, owner Q7d). Not time adverbs: ἕως τοῦ νῦν "until the now".
+ * ponytail: a word list; add an adverb when a diff shows "the behind".
+ */
+const ARTICLE_ADVERBS = [
+  "ὀπίσω",
+  "ὄπισθεν",
+  "ἔμπροσθεν",
+  "κύκλῳ",
+  "περικύκλῳ",
+  "κυκλόθεν",
+  "μακράν",
+  "μακρόθεν",
+  "ἐγγύς",
+  "ἄνω",
+  "ἄνωθεν",
+  "κάτω",
+  "κάτωθεν",
+  "ἔξω",
+  "ἔξωθεν",
+  "ἔσω",
+  "ἔσωθεν",
+  "ὑποκάτω",
+  "ὑποκάτωθεν",
+  "ὑπεράνω",
+  "ἐπάνω",
+  "πέραν",
+  "ἀπέναντι",
+];
+
+/** Of ARTICLE_ADVERBS, those whose article names a place or part, not persons: "the [things] behind". */
+const THING_ADVERBS = [
+  "ὀπίσω",
+  "ὄπισθεν",
+  "ἔμπροσθεν",
+  "ἄνω",
+  "ἄνωθεν",
+  "κάτω",
+  "κάτωθεν",
+  "ἔξω",
+  "ἔξωθεν",
+  "ἔσω",
+  "ἔσωθεν",
+  "ὑποκάτω",
+  "ὑποκάτωθεν",
+  "ὑπεράνω",
+  "ἐπάνω",
+  "πέραν",
+  "ἀπέναντι",
+];
 
 /** The sense of πᾶς in assign-roles: any, all, every. */
 function pasSense(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) => U): string {
@@ -2129,7 +2234,7 @@ export function isNpStart(x: U, p: U): boolean {
  * when the verb takes a genitive (ἐβασίλευσεν Ἰωαχὰς υἱὸς Εἰού "Ioachas son
  * of Eiou reigned"; ἤκουσεν ... οἱ ἄρχοντες τῆς δυνάμεως).
  */
-const KIN_NOUNS = ["υἱός", "θυγάτηρ", "ἀδελφός", "πατήρ", "μήτηρ"];
+export const KIN_NOUNS = ["υἱός", "θυγάτηρ", "ἀδελφός", "πατήρ", "μήτηρ"];
 const TITLE_NOUNS = ["βασιλεύς", "ἄρχων", "ἡγεμών", "ἀρχηγός", "στρατηγός", "ἀρχιστράτηγος"];
 
 /**
@@ -4661,28 +4766,265 @@ function markAddress(env: Env, units: Unit[]): Unit[] {
   return v;
 }
 
+/**
+ * `mark-nominal`: the clauses with no finite verb in their sentence, which
+ * may take a supplied linking verb (owner, 2026-12-02, #72 Q7: "supply it";
+ * render's supplyCopula decides where). A clause counts only when it opens
+ * its sentence, speech, or a καί, ὅτι, διότι or ἀλλά clause (a relative
+ * clause only for ᾧ ὄνομα), and no later verb of its sentence stands in a
+ * clause a relative's closing opened (that verb may be its own: ὁ θεός, ᾧ
+ * λατρεύεις, σέσωκέ σε). `nominal-past` when the nearest finite indicative
+ * of the verse, back then forward, not across a speech opening, is past
+ * (καὶ χεὶρ Κυρίου ἐπὶ τὸν Ἠλειού· καὶ συνέσφιγξεν "[was]").
+ */
+function markNominal(units: Unit[]): Unit[] {
+  const n = units.length;
+  // sentence index of each unit: a strong stop ends one
+  const sent: number[] = [];
+  for (let i = 0, s = 0; i < n; i++) {
+    sent.push(s);
+    if (isStrongStop(u(units[i], "post") as string)) s++;
+  }
+  const key = (i: number): string => `${sent[i]}.${u(units[i], "cl")}`;
+  const first = new Map<string, number>();
+  units.forEach((_, i) => {
+    if (!first.has(key(i))) first.set(key(i), i);
+  });
+  const opensProperly = (i: number): boolean => {
+    const x = units[i];
+    return (
+      i === 0 ||
+      sent[i - 1] !== sent[i] ||
+      T(u(x, "speech")) ||
+      T(u(x, "opener")) ||
+      is(x, "R") ||
+      lemmaIn(x, "καί", ...CLAUSE_OPENERS)
+    );
+  };
+  const nominalKey = (k: string): boolean => {
+    const f = first.get(k) as number;
+    const x = units[f];
+    const startOk =
+      f === 0 ||
+      sent[f - 1] !== sent[f] ||
+      T(u(x, "speech")) ||
+      lemmaIn(x, "καί", "ὅτι", "διότι", "ἀλλά");
+    if (!startOk) return false;
+    // (καὶ ἐξανέτειλεν ... ξύλον· καὶ τὸ ξύλον τῆς ζωῆς ...: a καί sentence
+    // going on with an earlier sentence's clause of another verb is that
+    // verb's)
+    if (
+      f > 0 &&
+      lemmaIn(x, "καί") &&
+      sent[f - 1] !== sent[f] &&
+      units.some((y, m) => m < f && isFinite(y) && u(y, "cl") === u(x, "cl") && !lemmaIn(y, "εἰμί"))
+    )
+      return false;
+    for (let i = 0; i < n; i++) {
+      if (!isFinite(units[i]) || sent[i] !== sent[f]) continue;
+      if (key(i) === k) return false;
+      if (i <= f) continue;
+      const o = first.get(key(i)) as number;
+      if (!opensProperly(o)) return false;
+      // (ἡ παλλακὴ αὐτοῦ ᾗ ὄνομα Ῥεηρά, ἔτεκεν: past a comma inside a
+      // relative clause the verb may be the main clause's)
+      if (is(units[o], "R") && range(i - o, o).some((m) => !noPost(units[m]))) return false;
+    }
+    return true;
+  };
+  // ᾧ ὄνομα Λαβάν, (,) καὶ ὄνομα αὐτῇ Θημάρ: a verbless stretch naming a name
+  const named = (i: number): boolean => {
+    for (let o = i; o >= 0; o--) {
+      const x = units[o];
+      if (
+        (is(x, "R") && caseOf(x) === "D" && lemmaIn(units[o + 1], "ὄνομα")) ||
+        (lemmaIn(x, "καί") &&
+          o > 0 &&
+          !noPost(units[o - 1]) &&
+          lemmaIn(units[o + 1], "ὄνομα") &&
+          is(units[o + 2], "P") &&
+          caseOf(units[o + 2]) === "D")
+      ) {
+        for (let m = o; m <= i; m++) if (isFinite(units[m])) return false;
+        for (let m = i; m < n; m++) {
+          if (isFinite(units[m])) return false;
+          if (!noPost(units[m])) return true;
+        }
+        return true;
+      }
+      if (o < i && !noPost(units[o])) return false;
+    }
+    return false;
+  };
+  const past = (f: number): boolean => {
+    // (a ὅτι clause after a verb of knowing, seeing or saying keeps its own
+    // time: ἔγνων ὅτι μέγας Κύριος "that [the] lord [is] great")
+    const content = lemmaIn(units[f], "ὅτι");
+    const indicative = (y: Unit): boolean =>
+      isFinite(y) &&
+      mood(y) === "I" &&
+      !(content && lemmaIn(y, ...SAYING, "εἶπον", "ὁράω", "εἶδον", "γινώσκω", "οἶδα", "ἀκούω"));
+    const tense = (y: Unit): boolean => ["A", "I", "L"].includes(String(tagField(tp(y), "tense")));
+    // the sentence first, then the verse; not across a speech opening
+    for (const same of [true, false]) {
+      for (let i = T(u(units[f], "speech")) ? -1 : f - 1; i >= 0; i--) {
+        if (same && sent[i] !== sent[f]) break;
+        if (indicative(units[i])) return tense(units[i]);
+        if (T(u(units[i], "speech"))) break;
+      }
+      for (let i = f + 1; i < n; i++) {
+        if (same && sent[i] !== sent[f]) break;
+        if (T(u(units[i], "speech"))) break;
+        if (indicative(units[i])) return tense(units[i]);
+      }
+    }
+    return false;
+  };
+  // ἡ δὲ γῆ ἦν ἀόρατος ..., καὶ σκότος ἐπάνω τῆς ἀβύσσου: past a comma, a καί
+  // stretch after the clause's only verbs, a present or past εἰμί,
+  // repeats that verb ("[was]"); from its καί on, the clause is nominal
+  const gapped = (i: number): [boolean, boolean] | F => {
+    if (!(i > 0 && sent[i - 1] === sent[i] && !noPost(units[i - 1]) && lemmaIn(units[i], "καί")))
+      return false;
+    const verbs = units.filter((y, m) => isFinite(y) && key(m) === key(i));
+    const last = range(i, 0).reduce(
+      (a, m) => (isFinite(units[m]) && key(m) === key(i) ? m : a),
+      -1
+    );
+    if (
+      verbs.length === 0 ||
+      units.some((y, m) => m > i && isFinite(y) && key(m) === key(i)) ||
+      !verbs.every(
+        (y) => lemmaIn(y, "εἰμί") && mood(y) === "I" && tagField(tp(y), "tense") !== "F"
+      ) ||
+      last < 0
+    )
+      return false;
+    return [true, ["A", "I", "L"].includes(String(tagField(tp(units[last]), "tense")))];
+  };
+  // καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ ἀποσταλάξει τὰ ὄρη "and it will be in that
+  // day [that] the mountains will trickle down": a future ἔσται after καί,
+  // then a time phrase (ἐν/μετά/πρό + a noun of time or an articular
+  // infinitive, μετὰ ταῦτα, τῇ ἡμέρᾳ) or πᾶς ὅς/ὁ ..., then a clause of its
+  // own (a later verb, not λέγει Κύριος) is impersonal (round 7, R7.1)
+  const estiIt = (i: number): boolean => {
+    const x = units[i];
+    if (!(
+      lemmaIn(x, "εἰμί") &&
+      mood(x) === "I" &&
+      tagField(tp(x), "tense") === "F" &&
+      tagField(tp(x), "person") === "3" &&
+      numOf(x) === "S" &&
+      (i === 0 || lemmaIn(units[i - 1], "καί"))
+    ))
+      return false;
+    const y = units[i + 1];
+    const z = units[i + 2];
+    // the first noun or infinitive after K
+    const head = (k: number): U => {
+      for (let m = k; m < n && m < k + 4; m++) {
+        const w = units[m];
+        if (is(w, "N") || isInfinitive(w)) return w;
+        if (!is(w, "T", "A", "D")) return false;
+      }
+      return false;
+    };
+    const time = (w: U): boolean => !!w && (isInfinitive(w) || lemmaIn(w, ...TIME_PHRASE_NOUNS));
+    const ok =
+      (lemmaIn(y, "ἐν", "μετά", "πρό", "ἐπί") &&
+        (time(head(i + 2)) ||
+          (lemmaIn(y, "μετά") && lemmaIn(z, "οὗτος")) ||
+          lemmaIn(z, "ἔσχατος"))) ||
+      (is(y, "T") && caseOf(y) === "D" && lemmaIn(z, ...TIME_PHRASE_NOUNS)) ||
+      (lemmaIn(y, "πᾶς") && caseOf(y) === "N" && (is(z, "R") || is(z, "T")));
+    if (!ok) return false;
+    // a later verb of its own sentence (not λέγει Κύριος, not a relative's)
+    for (let m = i + 1; m < n && sent[m] === sent[i]; m++) {
+      const w = units[m];
+      if (!isFinite(w)) continue;
+      if (lemmaIn(w, ...SAYING) && lemmaIn(units[m + 1], "κύριος")) continue;
+      const o = first.get(key(m)) as number;
+      if (o > i && is(units[o], "R") && key(m) !== key(i)) continue;
+      return true;
+    }
+    return false;
+  };
+  // a verse with no verb opening with καί, two or more of its καί members
+  // bare nouns (no preposition, adverb, comparison or anarthrous adjective of
+  // their own): a list going on from the verse before (καὶ τὰ πρόθυρα καὶ οἱ
+  // ἧλοι καὶ αἱ φιάλαι ... χρυσαῖ); not parallel nominal clauses (καὶ τὸ σῶμα
+  // αὐτοῦ ὡσεὶ θαρσείς, καὶ τὸ πρόσωπον αὐτοῦ ὡσεὶ ὅρασις ...)
+  const listVerse = (() => {
+    if (!(n > 0 && lemmaIn(units[0], "καί") && !units.some((y) => isFinite(y)))) return false;
+    const members: Unit[][] = [];
+    for (const y of units) {
+      if (lemmaIn(y, "καί")) members.push([]);
+      else if (members.length > 0) members[members.length - 1].push(y);
+    }
+    const bare = members.filter(
+      (m) =>
+        m.length > 0 &&
+        m.every(
+          (y, k) =>
+            !is(y, "PREP", "ADV") &&
+            !lemmaIn(y, "ὡς", "ὡσεί", "ὥσπερ") &&
+            !(is(y, "A") && !(k > 0 && is(m[k - 1], "T")) && !isNumeral(y) && k === m.length - 1)
+        )
+    );
+    return bare.length >= 2;
+  })();
+  const memo = new Map<string, [boolean, boolean]>();
+  let gap: [string, boolean] | F = false;
+  return units.map((x0, i) => {
+    const x1 = estiIt(i) ? uPlus(x0, { "esti-it": true }) : x0;
+    const x =
+      isFinite(x1) && !range(i).some((m) => isFinite(units[m]))
+        ? uPlus(x1, { "first-verb": true })
+        : x1;
+    const k = key(i);
+    if (!memo.has(k)) {
+      const nom = nominalKey(k);
+      memo.set(k, [nom, nom && past(first.get(k) as number)]);
+    }
+    const [nom, p] = memo.get(k) as [boolean, boolean];
+    if (nom)
+      return uPlus(x, {
+        nominal: true,
+        "nominal-past": p,
+        ...(listVerse && sent[i] === 0 ? { "nominal-list": true } : {}),
+      });
+    if (named(i)) return uPlus(x, { nominal: true, "nominal-past": past(i) });
+    if (gap && gap[0] !== k) gap = false;
+    const g = gap ? false : gapped(i);
+    if (g) gap = [k, g[1]];
+    return gap ? uPlus(x, { nominal: true, "nominal-past": gap[1], "nominal-gap": true }) : x;
+  });
+}
+
 function verseUnitsByRule(env: Env, ref: string, words: WordRow[]): Unit[] {
-  return markSubjectBefore(
-    markSubstantives(
-      env,
-      markClauses(
-        markMh(
-          env,
-          assignVerseContext(
+  return markNominal(
+    markSubjectBefore(
+      markSubstantives(
+        env,
+        markClauses(
+          markMh(
             env,
-            markInfinitiveSubjects(
+            assignVerseContext(
               env,
-              markGerunds(
+              markInfinitiveSubjects(
                 env,
-                markOaths(
+                markGerunds(
                   env,
-                  assignHelpers(
+                  markOaths(
                     env,
-                    markGenitiveAbsolutes(
+                    assignHelpers(
                       env,
-                      markAddress(
+                      markGenitiveAbsolutes(
                         env,
-                        assignRoles(env, collapsePhrases(env, baseUnits(env, ref, words)))
+                        markAddress(
+                          env,
+                          assignRoles(env, collapsePhrases(env, baseUnits(env, ref, words)))
+                        )
                       )
                     )
                   )

@@ -183,8 +183,9 @@
   status: draft
   literal:
     - ["because", [1, because]]
-    - ["the [one] helping", 4, [5, help, "βοηθέω"]]
-    - ["is not.", 2, 3]
+    - ["[there]"]
+    - ["is not", 2, 3]
+    - ["the [one] helping.", 4, [5, help, "βοηθέω"]]
 
 - verse: 13
   status: draft

@@ -357,6 +357,7 @@
   status: draft
   literal:
     - ["Cursed", 1]
+    - ["[is]"]
     - ["the day", 2, 3]
     - ["in", 4]
     - ["which", 5]
@@ -377,6 +378,7 @@
   status: draft
   literal:
     - ["cursed", 1]
+    - ["[is]"]
     - ["the human", 2, 3]
     - ["having brought good news", [4, attributive], [5, bring-good-news, "εὐαγγελίζω"]]
     - ["to my", 8]

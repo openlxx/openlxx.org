@@ -276,6 +276,7 @@
   status: draft
   literal:
     - ["This", 1]
+    - ["[is]"]
     - ["their", [2, absorbed], 4]
     - ["inspection", [3, inspection, "ἐπίσκεψις"]]
     - ["according to", 5]
@@ -416,6 +417,7 @@
     - ["and", 8]
     - ["Areimoth.", [9, name, "Ἀρειμώθ"]]
     - ["These", 10]
+    - ["[are]"]
     - ["sons", 11]
     - ["of the Leuitai", 12, [13, name, "Λευίτης"]]
     - ["according to", 14]

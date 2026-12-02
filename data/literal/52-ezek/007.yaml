@@ -258,6 +258,7 @@
   status: draft
   literal:
     - ["The war", 1, 2]
+    - ["[is]"]
     - ["in", 3]
     - ["sword", 4]
     - ["outside,", 5]
@@ -439,6 +440,7 @@
     - ["of peoples,", 8]
     - ["and", 9]
     - ["the city", 10, 11]
+    - ["[is]"]
     - ["full", 12]
     - ["of lawlessness.", 13]
 

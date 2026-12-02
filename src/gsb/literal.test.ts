@@ -259,10 +259,13 @@ const genVerses: TableVerse[] = [
   "35-hos",
   "36-amos",
   "37-mic",
+  "38-joel",
   "40-jonah",
   "41-nah",
   "42-hab",
+  "43-zeph",
   "45-zech",
+  "46-mal",
   "47-isa",
   "48-jer",
   "50-lam",
@@ -384,7 +387,7 @@ has("gen.22.20", "Melcha and she has borne");
 has("gen.35.9", "But God appeared to Iakob");
 has("gen.29.29", "But Laban gave to Rhachel his daughter Balla");
 has("gen.36.15", "chief Thaiman, chief Omar");
-has("gen.36.16", "these chiefs of Eliphas");
+has("gen.36.16", "these [are] chiefs of Eliphas");
 has("gen.29.18", "concerning Rhachel your younger daughter");
 has("gen.45.21", "by Pharao the king");
 has("gen.49.29", "in the field of Ephron the Chettaios");
@@ -427,7 +430,7 @@ has("3kgdms.17.20", "said, Alas lord, the testifier");
 has("dan.2.4", "in Syriac, Lord king,");
 has("deut.1.6", "The lord our God spoke to us");
 has("deut.3.24", "Lord the God, you began");
-has("gen.39.3", "lord knew that [the] lord with him");
+has("gen.39.3", "lord knew that [the] lord [is] with him");
 has("gen.32.4", "to my lord Esau");
 has("gen.24.50", "[the] lord");
 has("gen.4.13", "to the lord");
@@ -438,7 +441,7 @@ has("gen.16.8", "said to her, Hagar maidservant of Sara, from where do you come?
 has("gen.17.15", "But God said to Abraam, Sara your woman,");
 has("gen.24.40", "And he/she/it said to me, The lord God,");
 has("gen.34.8", "And Emmor spoke to them saying, Sychem my son preferred");
-has("gen.30.13", "And Leia said, Happy I");
+has("gen.30.13", "And Leia said, Happy [am] I");
 has("gen.31.11", "according to sleep, Iakob Iakob.");
 has("gen.33.17", "And Iakob departs into Tents;");
 has("gen.42.22", "saying, Do not wrong the lad");
@@ -892,11 +895,71 @@ has("dan.6.20", "to whom you serve continually, has saved you");
 has("dan.6.7", "or deem worthy", "the king, will be thrown");
 lacks("isa.64.11", "he came to be");
 has("2chr.32.25", "gave to him/it Hezekias repaid");
-has("lev.11.34", "which is drunk in every container unclean will be");
+has("lev.11.34", "which is drunk in every container will be unclean");
 has("jer.36.28", "the little paper which the king");
 has("4kgdms.7.13", "the horses left behind which were");
 has("isa.65.3", "the demons which are not");
 has("zech.7.7", "these words are which");
+// Round 7 (#72-#83): supplied linking verbs (owner Q7), existentials, καὶ
+// ἔσται, predicates around εἰμί.
+has("exod.6.2", "said to him, I [am] [the] lord;");
+has("gen.28.15", "behold I [am] with you");
+has("gen.40.18", "This [is] his interpretation");
+has("deut.27.16", "Cursed [is] the [one] dishonoring");
+has("exod.9.27", "the lord [is] righteous, but I and my people [are] ungodly");
+has("ps.18.8", "The law of the lord [is] unblemished");
+has("gen.1.2", "and darkness [was] over the abyss");
+has("gen.38.1", "to whom name [was] Heiras");
+has("2kgdms.13.1", "and name to her [was] Themar");
+has("gen.4.21", "And name to his brother [was] Ioubal");
+has("2kgdms.1.4", "Who [is] this word?");
+has("ps.88.9", "who [is] like you?");
+lacks("gen.27.19", "I [am] Esau");
+lacks("dan.8.27", "I [am] Daniel");
+lacks("gen.2.9", "[was] known");
+lacks("eccl.1.1", "[are] in");
+lacks("1chr.11.32", "[is]");
+lacks("num.1.21", "[is] out");
+lacks("gen.13.9", "[am] into");
+has("judg.17.6", "[there] was not king in Israel");
+has("1kgdms.25.2", "And [there] was human in Maan");
+has("deut.33.26", "[There] is not as if God");
+has("eccl.4.1", "[there] is not comforting to them");
+has("1kgdms.14.39", "[there] was not the [one] answering");
+lacks("gen.4.22", "[there]");
+lacks("2chr.5.11", "[there]");
+lacks("3kgdms.22.33", "[there]");
+lacks("ezek.8.4", "there [there]");
+lacks("job.18.19", "[There]");
+has("gen.19.26", "gazed into the [things] behind");
+has("3kgdms.3.2", "upon the high [places]");
+lacks("gen.7.20", "[places]");
+lacks("josh.16.3", "the [one] below");
+has("hos.1.5", "And it will be in that day I will crush");
+has("joel.3.18", "And it will be in that day");
+has("gen.9.14", "And it will be in my massing clouds");
+lacks("deut.28.46", "it will be");
+lacks("zeph.1.10", "And it will be");
+has("exod.22.25", "you will not be pressing him");
+has("ezek.16.14", "since he/she/it was completed");
+has("mal.1.7", "Table of [the] lord is polluted");
+has("ezek.2.5", "since he/she/it is house exasperating");
+has("song.8.9", "If he/she/it is wall");
+has("2chr.23.6", "that they are holy");
+has("1chr.4.14", "that they were artisans");
+has("dan.5.11", "The human was knowledgeable");
+has("dan.7.17", "These great beasts are four kingdoms");
+has("eccl.1.10", "See this is new");
+has("eccl.3.18", "that they are livestock");
+has("ps.85.1", "that I am poor and needy");
+has("ps.39.18", "But I am poor and needy", "you are my helper and my protector");
+has("ps.31.7", "You are my refuge");
+has("3kgdms.18.27", "that he is God");
+has("zech.5.9", "behold two women going out");
+has("2kgdms.21.2", "the Gabaoneitai are not sons of Israel");
+has("job.5.5", "will not be exempt");
+lacks("2chr.16.8", "were Libyes");
+lacks("lev.19.36", "will be weight-stones");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

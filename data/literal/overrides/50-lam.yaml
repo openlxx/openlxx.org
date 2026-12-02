@@ -4,9 +4,6 @@
 #   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
 # Lamentations 3-5
 
-- word: "lam.3.1#2"
-  after: "[am]"
-  why: "Ἐγὼ ἀνὴρ ὁ βλέπων πτωχείαν: a verbless clause; \"I man seeing poverty\" does not read."
 - word: "lam.3.12#1"
   lemma: "Ἥ"
   tag: "N-PRI"
@@ -260,10 +257,6 @@
 - word: "lam.1.8#26"
   subject: ""
   why: "καί γε αὐτὴ στενάζουσα καὶ ἀπεστράφη: αὐτή is the stated subject of ἀπεστράφη; no second pronoun."
-- word: "lam.1.9#15"
-  subject: ""
-  before: "[there]"
-  why: "οὐκ ἔστιν ὁ παρακαλῶν αὐτήν: existential; moved, the subject left its object behind, \"the [one] comforting is not her\" (false; ursinia-vff.70 (1))."
 - word: "lam.1.9#24"
   sense: because
   why: "ὅτι ἐμεγαλύνθη ἐχθρός: the reason for the plea."
@@ -401,10 +394,6 @@
 - word: "lam.1.16#23"
   sense: because
   why: "ὅτι ἐκραταιώθη ὁ ἐχθρός: the reason the sons are desolate."
-- word: "lam.1.17#7"
-  subject: ""
-  before: "[there]"
-  why: "οὐκ ἔστιν ὁ παρακαλῶν αὐτήν: existential, as 1:9."
 - word: "lam.1.17#19"
   after: "[are]"
   why: "κύκλῳ αὐτοῦ οἱ θλίβοντες αὐτόν: a verbless clause that does not read without it."
@@ -417,10 +406,6 @@
 - word: "lam.1.20#17"
   sense: because
   why: "ὅτι παραπικραίνουσα παρεπικράνθην: the reason for the turmoil."
-- word: "lam.1.21#8"
-  subject: ""
-  before: "[there]"
-  why: "οὐκ ἔστιν ὁ παρακαλῶν με: existential, as 1:9; \"the [one] comforting is not me\" was false."
 - word: "lam.1.22#22"
   sense: because
   why: "ὅτι πολλοὶ οἱ στεναγμοί μου: the reason for the plea."
@@ -452,12 +437,6 @@
 - word: "lam.2.8#21"
   tag: "N-NSN"
   why: "καὶ τεῖχος ὁμοθυμαδὸν ἠσθένησεν: τεῖχος is the subject."
-- word: "lam.2.9#21"
-  before: "[there]"
-  why: "οὐκ ἔστιν νόμος: existential; \"is not law\" does not read."
-- word: "lam.2.12#6"
-  after: "[is]"
-  why: "Ποῦ σῖτος καὶ οἶνος;: a verbless question; \"Where grain and wine?\" does not read."
 - word: "lam.2.13#19"
   sense: because
   why: "ὅτι ἐμεγαλύνθη ποτήριον συντριβῆς σου: the reason no one can heal; after \"?\" \"That cup\" read as a demonstrative."

@@ -113,6 +113,20 @@ export interface Unit {
   hortatory?: boolean;
   "agree-number"?: string | F;
   "subj-moved"?: boolean;
+  /** in a verbless clause that may take a supplied linking verb (round 7, owner Q7) */
+  nominal?: boolean;
+  /** an article before an adverb of place: "the [things] behind" (round 7) */
+  "the-thing"?: boolean;
+  /** καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ ... + a clause: the impersonal "it will be" (round 7, R7.1) */
+  "esti-it"?: boolean;
+  /** a finite verb with none before it in its verse (round 7: Καὶ ἦν ἄνθρωπος) */
+  "first-verb"?: boolean;
+  /** a verbless clause opening a verse with no verb with καί: a list going on from the verse before (round 7) */
+  "nominal-list"?: boolean;
+  /** a verbless stretch repeating its clause's εἰμί (round 7: καὶ σκότος ἐπάνω τῆς ἀβύσσου) */
+  "nominal-gap"?: boolean;
+  /** the clause's linking verb is past ("[was]"): the nearest finite verb is (round 7) */
+  "nominal-past"?: boolean;
   /** a ὡς/ὡσεί/ὥσπερ comparison kept in its verb's clause (round 5) */
   comparison?: boolean;
   "subject-unsure"?: boolean;
@@ -434,6 +448,8 @@ export function prepCase(l: unknown): string | F {
 }
 
 export const POSTPOSITIVE = ["δέ", "γάρ", "οὖν", "μέν", "τέ"];
+/** The blessing and cursing formulas, a verbless clause's predicate: Εὐλογητὸς Κύριος, Ἐπικατάρατος ὁ ... */
+export const BLESSING = ["εὐλογητός", "ἐπικατάρατος", "μακάριος", "εὐλογέω", "καταράομαι"];
 export const SAYING = ["λέγω", "λαλέω", "φημί"];
 /**
  * Divine titles Swete capitalizes as names (Ὕψιστος, Παντοκράτωρ, Ἱκανός,

@@ -746,6 +746,7 @@
   status: draft
   literal:
     - ["the shins", 1, [2, shin, "κνήμη"]]
+    - ["[are]"]
     - ["iron,", [3, iron, "σιδηροῦς"]]
     - ["the feet", 4, 5]
     - ["part", 6]
@@ -822,8 +823,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["the dream", 3, [4, dream, "ἐνύπνιον"]]
-    - ["is;", 2]
+    - ["is", 2]
+    - ["the dream;", 3, [4, dream, "ἐνύπνιον"]]
     - ["and", 5]
     - ["its", 8]
     - ["interpretation", [6, absorbed], [7, interpretation, "σύγκρισις"]]
@@ -941,9 +942,9 @@
     - ["part", 13]
     - ["one", 15]
     - ["iron,", [16, iron, "σιδηροῦς"]]
+    - ["he/she/it will be", 19]
     - ["kingdom", 17]
-    - ["divided", [18, divide, "διαιρέω"]]
-    - ["will be,", 19]
+    - ["divided,", [18, divide, "διαιρέω"]]
     - ["and", 20]
     - ["from", 21]
     - ["the iron", 22, [24, attributive], [25, iron, "σιδηροῦς"]]
@@ -991,8 +992,8 @@
     - ["the iron", 3, [4, iron, "σίδηρος"]]
     - ["intermingled", [5, intermingle, "ἀναμίγνυμι"]]
     - ["to the potsherd,", 6, [7, potsherd, "ὄστρακον"]]
-    - ["intermixed", [8, intermixed, "συμμιγής"]]
     - ["they will be", 9]
+    - ["intermixed", [8, intermixed, "συμμιγής"]]
     - ["in", 10]
     - ["seed", 11]
     - ["of humans;", 12]

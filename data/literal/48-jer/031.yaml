@@ -100,6 +100,7 @@
   status: draft
   literal:
     - ["that", 1]
+    - ["[there]"]
     - ["is", 2]
     - ["day", 3]
     - ["of calling", 4]
@@ -537,6 +538,7 @@
     - ["his", 21]
     - ["captivity,", [19, absorbed], 20]
     - ["Blessed", 22]
+    - ["[is]"]
     - ["[the]"]
     - ["lord", 23]
     - ["upon", 24]
@@ -860,9 +862,7 @@
     - ["its", 27]
     - ["waves", [25, absorbed], 26]
     - ["boomed,", [24, boom, "βομβέω"]]
-    - ["[the]"]
-    - ["lord", 28]
-    - ["Almighty", 29]
+    - ["[the] lord Almighty", 28, 29]
     - ["[is]"]
     - ["name", 30]
     - ["to him", 31]

@@ -481,7 +481,8 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["hosts", [2, absorbed], [3, host, "στρατιά"]]
+    - ["[are]"]
+    - ["the hosts", 2, [3, host, "στρατιά"]]
     - ["of sons", 4]
     - ["of Israel,", 5]
     - ["and", 6]

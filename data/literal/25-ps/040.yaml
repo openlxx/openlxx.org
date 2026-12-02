@@ -16,7 +16,7 @@
   status: draft
   literal:
     - ["Happy", 1]
-    - ["the [one] comprehending", [2, attributive], 3]
+    - ["the [one] comprehending", 2, 3]
     - ["upon", 4]
     - ["poor", 5]
     - ["and", 6]
@@ -220,6 +220,7 @@
   status: draft
   literal:
     - ["Blessed", 1]
+    - ["[is]"]
     - ["the lord God", 2, 3, 4]
     - ["of Israel", 5]
     - ["from", 6]

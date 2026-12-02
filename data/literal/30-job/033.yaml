@@ -511,7 +511,8 @@
   status: draft
   literal:
     - ["If", 1]
-    - ["[there] is", 2]
+    - ["[there]"]
+    - ["is", 2]
     - ["word,", 3]
     - ["answer", [4, answer, "ἀποκρίνομαι"]]
     - ["to me;", 5]

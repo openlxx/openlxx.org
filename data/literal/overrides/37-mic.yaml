@@ -42,11 +42,9 @@
     - ["house.", 23]
 - word: "mic.1.5#11"
   english: "What"
-  after: "[is]"
   why: "τίς ἡ ἀσέβεια τοῦ Ἰακώβ: what is the ungodliness; a verbless question about a thing."
 - word: "mic.1.5#19"
   english: "what"
-  after: "[is]"
   why: "As #11."
 - word: "mic.1.5#24"
   sense: not
@@ -107,9 +105,6 @@
     - ["our", 33]
     - ["fields", [31, absorbed], [32, field, "ἀγρός"]]
     - ["were divided up.", [34, divide-up, "διαμερίζω"]]
-- word: "mic.2.5#4"
-  before: "[there]"
-  why: "οὐκ ἔσται σοι βάλλων σχοινίον: existential; \"will not be to you casting\" does not read."
 - verse: "mic.2.8"
   why: "ἔμπροσθεν ὁ λαός μου ... ἀντέστη: ἔμπροσθεν is the adverb (formerly) and ὁ λαός μου the subject; the rules made it \"ahead of my people\" and gave the verb \"he/she/it\". τοῦ ἀφελέσθαι ἐλπίδα: to take away hope; the rules read ἐλπίδα as the infinitive's subject (\"hope's removing\"; rule fault: a middle infinitive with one accusative)."
   literal:
@@ -243,9 +238,6 @@
 - word: "mic.5.7#29"
   subject: ""
   why: "μηδεὶς μηδὲ ὑποστῇ: μηδείς is the subject of both verbs."
-- word: "mic.5.10#2"
-  subject: "it"
-  why: "καὶ ἔσται ἐν τῇ ἡμέρᾳ ... ἐξολεθρεύσω: impersonal \"and it will be\" (as Hosea 1:5)."
 - word: "mic.5.11#9"
   sense: remove
   why: "ἐξαρῶ πάντα τὰ ὀχυρώματά σου: I will remove, not lift up."
@@ -314,9 +306,6 @@
 - word: "mic.7.9#28"
   english: "his/its"
   why: "τὴν δικαιοσύνην αὐτοῦ: the Lord's; the rules took a thing (\"its\"); the open form."
-- word: "mic.7.10#13"
-  after: "[is]"
-  why: "Ποῦ Κύριος ὁ θεός σου; a verbless question, \"Where the Lord your God?\" does not read."
 - word: "mic.7.10#22"
   english: "her/it"
   why: "ἐπόψονται αὐτήν: my enemy (feminine) of the verse; the rules gave \"it\"; the open form."
@@ -326,9 +315,6 @@
 - word: "mic.7.16#1"
   subject: ""
   why: "Its subject is ἔθνη after it."
-- word: "mic.7.18#1"
-  after: "[is]"
-  why: "Τίς θεὸς ὥσπερ σύ; a verbless question."
 - word: "mic.7.18#5"
   sense: remove
   why: "ἐξαίρων ἀνομίας: removing lawless deeds."

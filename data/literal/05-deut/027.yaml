@@ -317,7 +317,7 @@
   literal:
     - ["Cursed", 1]
     - ["[is]"]
-    - ["the [one]", [2, attributive]]
+    - ["the [one]", 2]
     - ["dishonoring", [3, dishonor, "ἀτιμάζω"]]
     - ["his", 5]
     - ["father", 4]
@@ -335,7 +335,7 @@
   literal:
     - ["Cursed", 1]
     - ["[is]"]
-    - ["the [one]", [2, attributive]]
+    - ["the [one]", 2]
     - ["transferring", [3, transfer, "μετατίθημι"]]
     - ["borders", 4]
     - ["of the neighbor.", 5, 6]
@@ -350,7 +350,7 @@
   literal:
     - ["Cursed", 1]
     - ["[is]"]
-    - ["the [one]", [2, attributive]]
+    - ["the [one]", 2]
     - ["leading astray", [3, lead-astray]]
     - ["blind", 4]
     - ["[one]"]
@@ -387,7 +387,7 @@
   literal:
     - ["Cursed", 1]
     - ["[is]"]
-    - ["the [one]", [2, attributive]]
+    - ["the [one]", 2]
     - ["lying down", 3]
     - ["with", 4]
     - ["woman", 5]
@@ -410,7 +410,7 @@
   literal:
     - ["Cursed", 1]
     - ["[is]"]
-    - ["the [one]", [2, attributive]]
+    - ["the [one]", 2]
     - ["lying down", 3]
     - ["with", 4]
     - ["every", [5, every]]
@@ -426,7 +426,7 @@
   literal:
     - ["Cursed", 1]
     - ["[is]"]
-    - ["the [one]", [2, attributive]]
+    - ["the [one]", 2]
     - ["lying down", 3]
     - ["with", 4]
     - ["sister", 5]
@@ -445,7 +445,7 @@
   literal:
     - ["Cursed", 1]
     - ["[is]"]
-    - ["the [one]", [2, attributive]]
+    - ["the [one]", 2]
     - ["lying down", 3]
     - ["with", 4]
     - ["his", 6]
@@ -457,7 +457,7 @@
     - ["May it come to be.", 12]
     - ["Cursed", 13]
     - ["[is]"]
-    - ["the [one]", [14, attributive]]
+    - ["the [one]", 14]
     - ["lying down", 15]
     - ["with", 16]
     - ["sister", 17]
@@ -474,7 +474,7 @@
   literal:
     - ["Cursed", 1]
     - ["[is]"]
-    - ["the [one]", [2, attributive]]
+    - ["the [one]", 2]
     - ["beating", [3, beat, "τύπτω"]]
     - ["his", 6]
     - ["neighbor", [4, absorbed], 5]

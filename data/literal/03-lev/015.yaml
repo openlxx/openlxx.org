@@ -37,14 +37,15 @@
     - ["body,", [15, absorbed], 16]
     - ["his", 20]
     - ["flux", [18, absorbed], 19]
-    - ["unclean", 21]
-    - ["is.", 22]
+    - ["is", 22]
+    - ["unclean.", 21]
 
 - verse: 3
   status: draft
   literal:
     - ["And", 1]
     - ["this", 2]
+    - ["[is]"]
     - ["law", [3, absorbed], 4]
     - ["of his", 7]
     - ["uncleanness;", [5, absorbed], 6]
@@ -98,6 +99,7 @@
     - ["and", 13]
     - ["every", [14, every]]
     - ["gear", 15]
+    - ["[is]"]
     - ["upon", 16]
     - ["which", 17]
     - ["ever", 18]
@@ -105,8 +107,8 @@
     - ["sit", 19]
     - ["upon", 20]
     - ["it", 21]
-    - ["unclean", 24]
-    - ["will be.", 25]
+    - ["will be", 25]
+    - ["unclean.", 24]
 
 - verse: 5
   status: draft
@@ -206,8 +208,8 @@
     - ["mount", [8, mount, "ἐπιβαίνω"]]
     - ["upon", 9]
     - ["it,", 10]
-    - ["unclean", 13]
     - ["will be", 14]
+    - ["unclean", 13]
     - ["until", 15]
     - ["evening.", 16]
 
@@ -222,8 +224,8 @@
     - ["be", 7]
     - ["under", 8]
     - ["him", 9]
-    - ["unclean", 10]
     - ["he will be", 11]
+    - ["unclean", 10]
     - ["until", 12]
     - ["evening;", 13]
     - ["and", 14]
@@ -464,8 +466,8 @@
     - ["all", 23]
     - ["the [one] touching", 24, [25, touch, "ἅπτω"]]
     - ["her", 26]
-    - ["unclean", 27]
     - ["will be", 28]
+    - ["unclean", 27]
     - ["until", 29]
     - ["evening,", 30]
 
@@ -484,8 +486,8 @@
     - ["in", 9]
     - ["her", 12]
     - ["menstruation", [10, absorbed], [11, menstruation, "ἄφεδρος"]]
-    - ["unclean", 13]
-    - ["will be,", 14]
+    - ["will be", 14]
+    - ["unclean,", 13]
     - ["and", 15]
     - ["every", [16, every]]
     - ["[thing]"]
@@ -495,8 +497,8 @@
     - ["he/she/it sit upon", [20, sit-upon, "ἐπικαθίζω"]]
     - ["upon", 21]
     - ["it", 22]
-    - ["unclean", 23]
-    - ["will be.", 24]
+    - ["will be", 24]
+    - ["unclean.", 23]
 
 - verse: 21
   status: draft
@@ -569,8 +571,8 @@
     - ["his", [18, infinitive], 20]
     - ["touching", 19]
     - ["of her,", 21]
-    - ["unclean", 22]
     - ["he/she/it will be", 23]
+    - ["unclean", 22]
     - ["until", 24]
     - ["evening.", 25]
 
@@ -637,8 +639,8 @@
     - ["even as", 28]
     - ["the days", 29, 30]
     - ["of the menstruation,", 31, [32, menstruation, "ἄφεδρος"]]
-    - ["unclean", 33]
-    - ["she will be.", 34]
+    - ["she will be", 34]
+    - ["unclean.", 33]
 
 - verse: 26
   status: draft
@@ -669,8 +671,8 @@
     - ["he/she/it sit", 28]
     - ["upon", 29]
     - ["it", 30]
-    - ["unclean", 31]
     - ["will be", 32]
+    - ["unclean", 31]
     - ["according to", 33]
     - ["the uncleanness", 34, 35]
     - ["of the menstruation.", 36, [37, menstruation, "ἄφεδρος"]]
@@ -681,8 +683,8 @@
     - ["All", 1]
     - ["the [one] touching", 2, [3, touch, "ἅπτω"]]
     - ["her", 4]
-    - ["unclean", 5]
-    - ["will be,", 6]
+    - ["will be", 6]
+    - ["unclean,", 5]
     - ["and", 7]
     - ["will launder", [8, launder, "πλύνω"]]
     - ["the garments", 9, 10]
@@ -792,7 +794,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["law", [2, absorbed], 3]
+    - ["[is]"]
+    - ["the law", 2, 3]
     - ["of the seed-flowing,", 4, [5, seed-flowing, "γονορρυής"]]
     - ["and", 6]
     - ["if", [7, if]]

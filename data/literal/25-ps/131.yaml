@@ -203,6 +203,7 @@
   status: draft
   literal:
     - ["this", 1]
+    - ["[is]"]
     - ["my", [2, absorbed], 4]
     - ["rest", [3, rest, "κατάπαυσις"]]
     - ["into", 5]

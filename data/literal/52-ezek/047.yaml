@@ -381,6 +381,7 @@
     - ["these", 2]
     - ["borders", [3, absorbed], 4]
     - ["of the earth", 5, 6]
+    - ["[are]"]
     - ["to", [7, attributive], [8, to]]
     - ["north;", [9, north, "βορρᾶς"]]
     - ["from", 10]
@@ -419,6 +420,7 @@
   literal:
     - ["These", 1]
     - ["borders", [2, absorbed], 3]
+    - ["[are]"]
     - ["from", 4]
     - ["the sea;", 5, 6]
     - ["from", 7]
