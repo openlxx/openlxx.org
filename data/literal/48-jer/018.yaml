@@ -86,11 +86,10 @@
 - verse: 6
   status: draft
   literal:
-    - ["If", 1]
+    - ["Will I not be able", [1, question], 6, [7, be-able, "δύναμαι"]]
     - ["just as", 2]
     - ["this", 5]
     - ["potter", [3, absorbed], 4]
-    - ["I will not be able", 6, [7, be-able, "δύναμαι"]]
     - ["to make", [8, infinitive], 9]
     - ["you,", 10]
     - ["house", 11]
@@ -388,8 +387,7 @@
 - verse: 20
   status: draft
   literal:
-    - ["If", 1]
-    - ["he/she/it is paid back", [2, pay-back, "ἀνταποδίδωμι"]]
+    - ["Is he/she/it paid back", [1, question], [2, pay-back, "ἀνταποδίδωμι"]]
     - ["in place of", 3]
     - ["good", 4]
     - ["bad?", 5]

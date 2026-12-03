@@ -50,7 +50,7 @@
     - ["but", 8]
     - ["I will ask,", 7]
     - ["but", 10]
-    - ["you", 9]
+    - ["you,", 9]
     - ["answer", [12, answer, "ἀποκρίνομαι"]]
     - ["to me.", 11]
 
@@ -90,7 +90,7 @@
   status: draft
   literal:
     - ["Upon", 1]
-    - ["who", 2]
+    - ["whom", 2]
     - ["have", [6, be-fixed, "πήγνυμι"]]
     - ["her/its", 5]
     - ["clasps", [3, absorbed], [4, clasp, "κρίκος"]]
@@ -282,7 +282,7 @@
   literal:
     - ["But", 2]
     - ["to what sort of", 1]
-    - ["to earth", 3]
+    - ["earth", 3]
     - ["the light", 5, 6]
     - ["stays overnight,", [4, stay-overnight, "αὐλίζομαι"]]
     - ["but", 8]
@@ -300,9 +300,8 @@
     - ["their", 6]
     - ["borders?", 5]
     - ["But", 8]
-    - ["if", 7]
+    - ["do you understand", [7, question], [10, understand, "ἐπίσταμαι"]]
     - ["also", [9, also]]
-    - ["you understand", [10, understand, "ἐπίσταμαι"]]
     - ["their", 12]
     - ["paths?", 11]
 
@@ -425,7 +424,7 @@
     - ["But", 3]
     - ["out of", 1]
     - ["womb", [2, womb, "γαστήρ"]]
-    - ["of who", 4]
+    - ["of whom", 4]
     - ["does", 5]
     - ["the crystal", 6, [7, crystal, "κρύσταλλος"]]
     - ["go out?", {cont: 5}]

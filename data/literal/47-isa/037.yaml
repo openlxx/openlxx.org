@@ -213,8 +213,7 @@
     - ["to Hezekias", [3, name, "Ἑζεκίας"]]
     - ["king", 4]
     - ["of Ioudaia,", [5, unrendered], 6]
-    - ["Let", 9]
-    - ["not", 7]
+    - ["Let not", 7, 9]
     - ["your", 12]
     - ["God", [10, absorbed], 11]
     - ["deceive", {cont: 9}]
@@ -493,13 +492,13 @@
 - verse: 23
   status: draft
   literal:
-    - ["Who", 1]
+    - ["Whom", 1]
     - ["did you taunt", [2, taunt, "ὀνειδίζω"]]
     - ["and", 3]
     - ["you provoked?", [4, provoke, "παροξύνω"]]
     - ["Or", 5]
     - ["to", [6, to]]
-    - ["who", 7]
+    - ["whom", 7]
     - ["did you raise high", [8, raise-high, "ὑψόω"]]
     - ["your", 11]
     - ["voice?", [9, absorbed], 10]

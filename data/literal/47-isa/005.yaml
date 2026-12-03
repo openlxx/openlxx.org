@@ -575,14 +575,10 @@
   status: draft
   literal:
     - ["They will not hunger", 1, 2]
-    - ["not even", 3]
-    - ["they will toil", [4, toil, "κοπιάω"]]
-    - ["not even", 5]
-    - ["they will doze", [6, doze, "νυστάζω"]]
-    - ["not even", 7]
-    - ["they will lie down,", [8, lie-down, "κοιμάομαι"]]
-    - ["not even", 9]
-    - ["they will untie", [10, untie, "λύω"]]
+    - ["nor will they toil", [3, nor], [4, toil, "κοπιάω"]]
+    - ["nor will they doze", [5, nor], [6, doze, "νυστάζω"]]
+    - ["nor will they lie down,", [7, nor], [8, lie-down, "κοιμάομαι"]]
+    - ["nor will they untie", [9, nor], [10, untie, "λύω"]]
     - ["their", 13]
     - ["belts", [11, absorbed], 12]
     - ["from", 14]

@@ -162,7 +162,7 @@
     - ["holy", [16, absorbed], [19, attributive], 20]
     - ["name", 17]
     - ["will not be profaned", 14, [15, profane, "βεβηλόω"]]
-    - ["no longer;", 21]
+    - ["any longer;", [21, any-longer]]
     - ["and", 22]
     - ["the nations", 24, 25]
     - ["will know", 23]
@@ -688,7 +688,7 @@
   literal:
     - ["And", 1]
     - ["I will not turn back", 2, [3, turn-back, "ἀποστρέφω"]]
-    - ["no longer", 4]
+    - ["any longer", [4, any-longer]]
     - ["my", 7]
     - ["face", [5, absorbed], 6]
     - ["from", 8]

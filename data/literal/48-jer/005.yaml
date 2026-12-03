@@ -46,10 +46,9 @@
     - ["they say;", 3]
     - ["because of", [4, because-of]]
     - ["this", 5]
-    - ["not", 6]
     - ["in", 7]
     - ["falsehoods", [8, falsehood, "ψεῦδος"]]
-    - ["they swear?", 9]
+    - ["do they not swear?", 6, 9]
 
 - verse: 3
   status: draft
@@ -203,10 +202,9 @@
 - verse: 9
   status: draft
   literal:
-    - ["Will I visit", [1, question], [5, visit, "ἐπισκέπτομαι"]]
+    - ["Will I not visit", [1, question], 4, [5, visit, "ἐπισκέπτομαι"]]
     - ["upon", 2]
-    - ["these", 3]
-    - ["not?", 4]
+    - ["these?", 3]
     - ["[The]"]
     - ["lord", 7]
     - ["says;", 6]
@@ -481,9 +479,8 @@
 - verse: 22
   status: draft
   literal:
-    - ["Will you fear", [1, question], [4, fear, "φοβέω"]]
-    - ["me", 2]
-    - ["not?", 3]
+    - ["Will you not fear", [1, question], 3, [4, fear, "φοβέω"]]
+    - ["me?", 2]
     - ["[The]"]
     - ["lord", 6]
     - ["says,", 5]
@@ -623,10 +620,9 @@
 - verse: 29
   status: draft
   literal:
-    - ["Will I visit", [1, question], [5, visit, "ἐπισκέπτομαι"]]
+    - ["Will I not visit", [1, question], 4, [5, visit, "ἐπισκέπτομαι"]]
     - ["upon", 2]
-    - ["these", 3]
-    - ["not?", 4]
+    - ["these?", 3]
     - ["[The]"]
     - ["lord", 7]
     - ["says,", 6]

@@ -16,12 +16,6 @@
 - word: "isa.64.8#14"
   before: "[are]"
   why: "ἔργα τῶν χειρῶν σου πάντες ἡμεῖς: verbless, \"works of your hands all we\" does not read."
-- word: "isa.64.9#6"
-  english: "do not"
-  why: "καὶ μὴ ἐν καιρῷ μνησθῇς: μή + second person aorist subjunctive is a prohibition; the phrase between hid it from the rule, which gave the statement \"not ... you remember\" (rule fault: prohibition past a prepositional phrase, .70 (7))."
-- word: "isa.64.9#9"
-  subject: ""
-  why: "Prohibition (see #6): no subject pronoun, \"do not in season remember\"."
 - word: "isa.64.9#18"
   before: "[are]"
   why: "ὅτι λαός σου πάντες ἡμεῖς: verbless, \"that your people all we\" does not read."
@@ -267,9 +261,6 @@
 - word: "isa.41.20#17"
   after: "[one]"
   why: "ὁ ἅγιος τοῦ Ἰσραήλ: the holy [one] of Israel (as 4 Kgdms 19:22)."
-- word: "isa.41.22#10"
-  english: "what"
-  why: "τὰ πρότερον τίνα ἦν: the neuter plural interrogative, \"what\", not \"who\"."
 - word: "isa.41.22#19"
   after: "[are]"
   why: "γνωσόμεθα τί τὰ ἔσχατα: verbless indirect question, \"what [are] the last\"."
@@ -878,33 +869,6 @@
     - ["[the]"]
     - ["lord,", 20]
     - ["said.", 16]
-- verse: "isa.54.10"
-  why: "οὐδὲ ἡ διαθήκη ... οὐ μὴ μεταστῇ: the doubled negation (οὐ unrendered, μή \"at all\"); \"not even ... will not stand aside at all\" reversed the sense, and a (sense unrendered) override on οὐ did not change it (rule fault .69 (6), οὐδὲ X οὐ μή with a phrase between)."
-  literal:
-    - ["the mountains", 1, 2]
-    - ["to stand aside,", [3, stand-aside, "μεθίστημι"]]
-    - ["not even", 4]
-    - ["your", 7]
-    - ["heaps", [5, absorbed], [6, heap, "βουνός"]]
-    - ["will be shifted away;", [8, shift-away, "μετακινέω"]]
-    - ["so", 9]
-    - ["not even", 10]
-    - ["the [thing] from", 11, [12, from]]
-    - ["me", 13]
-    - ["to you", 14]
-    - ["mercy", 15]
-    - ["will fail,", [16, fail, "ἐκλείπω"]]
-    - ["not even", 17]
-    - ["the covenant", 18, 19]
-    - ["of your", 22]
-    - ["peace", [20, absorbed], 21]
-    - ["will stand aside", [23, unrendered], [25, stand-aside, "μεθίστημι"]]
-    - ["at all;", [24, at-all]]
-    - ["for", 27]
-    - ["he/she/it said,", 26]
-    - ["Gracious", 28]
-    - ["to you,", 29]
-    - ["lord.", 30]
 - word: "isa.54.3#11"
   tag: "N-NSN"
   why: "τὸ σπέρμα σου is the stated subject of κληρονομήσει (ἔθνη its object): \"your seed nations he/she/it will inherit\" doubled the subject."
@@ -1019,28 +983,12 @@
     - ["escaped notice", 33]
     - ["[of]"]
     - ["you.", 32]
-- verse: "isa.40.27"
-  why: "Μὴ γὰρ εἴπῃς, Ἰακώβ, καὶ τί ἐλάλησας, Ἰσραήλ ...;: μή + second person aorist subjunctive is a prohibition, \"do not say\"; Jacob and Israel are vocatives (between commas), not \"to Jacob\". The ';' at the end of the quoted complaint made the rules read a μή question (rule fault, as ursinia-vff.69 (7): prohibition before quoted speech ending in ';')."
-  literal:
-    - ["For", 2]
-    - ["do not say,", 1, 3]
-    - ["Iakob,", 4]
-    - ["and", 5]
-    - ["what", 6]
-    - ["did you speak,", [7, speak, "λαλέω"]]
-    - ["Israel,", 8]
-    - ["My", 12]
-    - ["way", [10, absorbed], 11]
-    - ["was concealed", [9, conceal, "ἀποκρύπτω"]]
-    - ["from", 13]
-    - ["God,", [14, unrendered], 15]
-    - ["and", 16]
-    - ["my", 19]
-    - ["God", [17, absorbed], 18]
-    - ["the judgment", 20, 21]
-    - ["removed", 22]
-    - ["and", 23]
-    - ["withdrew?", 24]
+- word: "isa.40.27#4"
+  helper: ""
+  why: "Ἰακώβ: helper \"\", as the verse was reviewed when pinned."
+- word: "isa.40.27#8"
+  helper: ""
+  why: "Ἰσραήλ: helper \"\", as the verse was reviewed when pinned."
 - verse: "isa.40.30"
   why: "πεινάσουσιν γὰρ νεώτεροι ... καὶ ἐκλεκτοὶ ἀνίσχυες ἔσονται: the substantive adjectives are the subjects (\"younger [ones] will hunger\", \"choice [ones] will be strengthless\"); the rules left them after the verb with a doubled \"they\" and made ἀνίσχυες an adjective of ἐκλεκτοί (rule fault, ursinia-vff.69 (1))."
   literal:
@@ -1269,9 +1217,6 @@
 - word: "isa.33.20#32"
   sense: nor
   why: "οὐδὲ τὰ σχοινία αὐτῆς οὐ μὴ διαρραγῶσιν: \"nor\"; with \"not even ... will not\" the doubled negation reversed the sense."
-- word: "isa.33.20#36"
-  sense: unrendered
-  why: "οὐδὲ ... οὐ μή: the doubled οὐ is unrendered, as in οὐδ’ οὐ μή (README); else \"will not\" reverses the sense."
 - word: "isa.33.21#5"
   before: "[is]"
   why: "ὅτι τὸ ὄνομα Κυρίου μέγα ὑμῖν: verbless clause."
@@ -1354,9 +1299,6 @@
 - word: "isa.26.14#8"
   sense: nor
   why: "οὐδὲ ἰατροὶ οὐ μὴ ἀναστήσουσιν: \"nor\"; \"not even ... will not\" reversed the sense (as isa.33.20#32)."
-- word: "isa.26.14#10"
-  sense: unrendered
-  why: "οὐδὲ ... οὐ μή: the doubled οὐ is unrendered (as isa.33.20#36)."
 - word: "isa.26.16#10"
   lemma: "παιδεία"
   tag: "N-NSF"
@@ -1383,9 +1325,6 @@
 - word: "isa.27.11#32"
   sense: nor
   why: "οὐδὲ ὁ πλάσας αὐτοὺς οὐ μὴ ἐλεήσῃ: \"nor\" (as isa.33.20#32)."
-- word: "isa.27.11#36"
-  sense: unrendered
-  why: "οὐδὲ ... οὐ μή: the doubled οὐ is unrendered (as isa.33.20#36)."
 - word: "isa.28.1#22"
   tag: "A-GSN"
   why: "τοῦ ὄρους τοῦ παχέος: neuter with ὄρους, \"of the thick mountain\"; the masculine tag gave \"than the thick\"."
@@ -1404,11 +1343,9 @@
   why: "αὕτη γὰρ ἡ βουλὴ ἕνεκεν πλεονεξίας: verbless."
 - word: "isa.28.9#1"
   tag: "I-DSM"
-  english: "To whom"
   why: "τίνι ἀνηγγείλαμεν: the answer is persons (οἱ ἀπογεγαλακτισμένοι), so the masculine, \"to whom\" (the rules gave \"To who\")."
 - word: "isa.28.9#5"
   tag: "I-DSM"
-  english: "to whom"
   why: "τίνι ἀνηγγείλαμεν ἀγγελίαν: as #1, \"to whom\"."
 - word: "isa.28.12#3"
   tag: "D-NSN"
@@ -1558,59 +1495,6 @@
     - ["God", [22, unrendered], 23]
     - ["of Israel", [24, unrendered], 25]
     - ["they will fear.", [26, fear, "φοβέω"]]
-- verse: "isa.26.14"
-  why: "οὐδὲ ἰατροὶ οὐ μὴ ἀναστήσουσιν: the doubled negation after οὐδέ; the rules join οὐ μή to the verb even with the οὐ unrendered, \"nor physicians will not set up at all\", reversing the sense (rule fault, ursinia-vff.69 (6))."
-  literal:
-    - ["But", 2]
-    - ["the dead", 1, 3]
-    - ["life", 4]
-    - ["will not see at all,", 5, 6, 7]
-    - ["nor", [8, nor]]
-    - ["physicians", [9, physician, "ἰατρός"]]
-    - ["will set up at all;", [10, unrendered], [11, at-all], [12, set-up, "ἀνίστημι"]]
-    - ["because of", [13, because-of]]
-    - ["this", 14]
-    - ["you brought on", [15, bring-on, "ἐπάγω"]]
-    - ["and", 16]
-    - ["you destroyed", [17, destroy, "ἀπόλλυμι"]]
-    - ["and", 18]
-    - ["you lifted", [19, lift, "αἴρω"]]
-    - ["every", [20, every]]
-    - ["male", 21]
-    - ["of them.", 22]
-- verse: "isa.27.11"
-  why: "οὐδὲ ὁ πλάσας αὐτοὺς οὐ μὴ ἐλεήσῃ: as isa.26.14, \"nor ... will not have mercy on at all\" reversed the sense."
-  literal:
-    - ["And", 1]
-    - ["after", [2, after]]
-    - ["time", 3]
-    - ["[there] will not be", 4, 5]
-    - ["in", 6]
-    - ["her/it", 7]
-    - ["any", [8, any]]
-    - ["green", 9]
-    - ["because of", [10, because-of]]
-    - ["being dried up.", [11, infinitive], [12, dry-up, "ξηραίνω"]]
-    - ["Women", 13]
-    - ["coming", [14, come, "ἔρχομαι"]]
-    - ["from", 15]
-    - ["spectacle,", [16, spectacle, "θέα"]]
-    - ["come here;", 17]
-    - ["for", 19]
-    - ["not", 18]
-    - ["people", 20]
-    - ["is", 21]
-    - ["having", 22]
-    - ["intelligence,", 23]
-    - ["because of", [24, because-of]]
-    - ["this", 25]
-    - ["the [one] having made", 29, 30]
-    - ["will not pity at all", 26, 27, [28, pity, "οἰκτίρω"]]
-    - ["them,", 31]
-    - ["nor", [32, nor]]
-    - ["the [one] having formed", 33, [34, form, "πλάσσω"]]
-    - ["them", 35]
-    - ["will have mercy on at all.", [36, unrendered], [37, at-all], 38]
 # Isaiah 5-8
 - word: "isa.5.6#2"
   sense: abandon
@@ -2375,32 +2259,6 @@
     - ["into", 17]
     - ["the house", 18, 19]
     - ["of [the] lord.", 20]
-- verse: "isa.37.10"
-  why: "Μή σε ἀπατάτω ὁ θεός σου: μή + pronoun + third imperative gave \"Not you let your God deceive\" (ursinia-vff.70 (7)); written as the rule renders the prohibition (as 4 Kgdms 19:10)."
-  literal:
-    - ["So", 1]
-    - ["you will say", [2, say, "λέγω"]]
-    - ["to Hezekias", [3, name, "Ἑζεκίας"]]
-    - ["king", 4]
-    - ["of Ioudaia,", [5, unrendered], 6]
-    - ["Let", 9]
-    - ["not", 7]
-    - ["your", 12]
-    - ["God", [10, absorbed], 11]
-    - ["deceive", {cont: 9}]
-    - ["you,", 8]
-    - ["upon", 13]
-    - ["whom", 14]
-    - ["you have relied", [15, rely]]
-    - ["upon", 16]
-    - ["him", 17]
-    - ["saying,", 18]
-    - ["Ierousalem", [22, name, "Ἰερουσαλήμ"]]
-    - ["will not be handed over at all", 19, 20, [21, hand-over, "παραδίδωμι"]]
-    - ["in", 23]
-    - ["hand", 24]
-    - ["of king", 25]
-    - ["of Assyrioi.", [26, name, "Ἀσσύριος"]]
 - verse: "isa.37.26"
   why: "οὐ ταῦτα ἤκουσα πάλαι ...;: an οὐ-question past a demonstrative (ursinia-vff.62 (3)); \"Not these I heard ...?\" read as a denial. Written as the οὐ-question rule renders it."
   literal:
@@ -2913,34 +2771,6 @@
     - ["is", 15]
     - ["the [one] numbering", 16, [17, number, "ἀριθμέω"]]
     - ["the [ones] being nourished", 18, [19, nourish, "τρέφω"]]
-- verse: "isa.33.20"
-  why: "οὐδὲ τὰ σχοινία αὐτῆς οὐ μὴ διαρραγῶσιν: the doubled negation; \"nor ... will not be torn apart\" reversed the sense, and a (sense unrendered) override on οὐ did not drop the \"not\" (rule fault ursinia-vff.69 (6))."
-  literal:
-    - ["Behold", [1, behold]]
-    - ["Seion", [2, name, "Σειών"]]
-    - ["the city,", 3, 4]
-    - ["our", 7]
-    - ["salvation,", [5, absorbed], [6, salvation, "σωτήριον"]]
-    - ["your", 10]
-    - ["eyes", [8, absorbed], 9]
-    - ["will see", 11]
-    - ["Ierousalem,", [12, name, "Ἰερουσαλήμ"]]
-    - ["rich", [14, rich, "πλούσιος"]]
-    - ["city,", 13]
-    - ["tents", [15, tent, "σκηνή"]]
-    - ["which", 16]
-    - ["will not quake at all,", 17, 18, [19, quake, "σείω"]]
-    - ["the pegs", 23, [24, peg, "πάσσαλος"]]
-    - ["of its", 27]
-    - ["tent", [25, absorbed], 26]
-    - ["nor at all will move", [20, nor], [21, at-all], [22, move, "κινέω"]]
-    - ["into", 28]
-    - ["the age", 29, 30]
-    - ["time,", 31]
-    - ["nor", [32, nor]]
-    - ["its", 35]
-    - ["lines", [33, absorbed], 34]
-    - ["will be torn apart at all;", [36, unrendered], [37, at-all], [38, tear-apart, "διαρρήγνυμι"]]
 - verse: "isa.33.24"
   why: "ὁ λαὸς ἐνοικῶν ἐν αὐτοῖς is the subject of εἴπωσιν, after the quoted Κοπιῶ; the rules put it inside the speech (\"I toil the people\", wrong actor)."
   literal:
@@ -3708,27 +3538,6 @@
 - word: "isa.13.12#17"
   sense: than
   why: "μᾶλλον ... ἤ: \"more than\"."
-- verse: "isa.13.20"
-  why: "οὐδὲ ποιμένες οὐ μὴ ἀναπαύσονται: the doubled negation; \"not even shepherds will not repose\" cancels into a positive in English, and a (sense unrendered) override on οὐ does not drop the \"not\" (rule fault ursinia-vff.69 (6), as Isaiah 33:20)."
-  literal:
-    - ["he/she/it will not be inhabited", 1, [2, inhabit, "κατοικέω"]]
-    - ["into", 3]
-    - ["the age", 4, 5]
-    - ["time,", 6]
-    - ["nor at all will they go in", [7, nor], [8, at-all], 9]
-    - ["into", 10]
-    - ["her", 11]
-    - ["through", 12]
-    - ["many", 13]
-    - ["generations,", 14]
-    - ["Arabes", 19]
-    - ["nor at all will go through", [15, nor], [16, at-all], [17, go-through, "διέρχομαι"]]
-    - ["her,", 18]
-    - ["not even", 20]
-    - ["shepherds", 21]
-    - ["will repose at all", [22, unrendered], [23, at-all], [24, repose, "ἀναπαύω"]]
-    - ["in", 25]
-    - ["her.", 26]
 - word: "isa.13.21#2"
   subject: ""
   why: "ἀναπαύσονται ἐκεῖ θηρία: θηρία is the subject; the added pronoun doubled it."

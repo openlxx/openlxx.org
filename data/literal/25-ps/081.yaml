@@ -60,8 +60,7 @@
   status: draft
   literal:
     - ["They did not know", 1, 2]
-    - ["not even", 3]
-    - ["they comprehended,", 4]
+    - ["nor did they comprehend,", [3, nor], 4]
     - ["in", 5]
     - ["darkness", 6]
     - ["they pass through;", [7, pass-through, "διαπορεύομαι"]]

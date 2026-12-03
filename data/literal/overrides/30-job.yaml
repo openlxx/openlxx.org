@@ -279,9 +279,6 @@
 - word: "job.25.2#8"
   english: "him/it"
   why: "παρ’ αὐτοῦ: the rules took the thing φόβος; open form."
-- word: "job.25.3#10"
-  english: "whom"
-  why: "τίνας: accusative, \"whom\" (rule fault ursinia-vff.63)."
 - word: "job.25.5#7"
   after: "[are]"
   why: "ἄστρα δὲ οὐ καθαρά: verbless; \"stars not clean\" is no sentence."
@@ -832,9 +829,6 @@
 - word: "job.40.4#1"
   sense: why
   why: "Τί ἔτι ἐγὼ κρίνομαι: why am I still judged."
-- word: "job.40.4#15"
-  english: "what"
-  why: "τίνα ἀπόκρισιν: the adjectival interrogative with a thing noun, \"what response\" (the gloss lists what); the rules gave \"who\"."
 - word: "job.40.7#3"
   lemma: "ζώννυμι"
   tag: "V-AMM-2S"
@@ -1168,11 +1162,7 @@
 - word: "job.7.18#4"
   tag: "V-FMI-2S"
   why: "ποιήσῃ: future middle second singular, addressed to God like κρινεῖς, not a third person subjunctive."
-- word: "job.6.11#1"
-  english: "what"
-  why: "τίς ... ἡ ἰσχύς: τίς of a thing is \"what\"; the verbless question does not read without a verb."
 - word: "job.6.11#9"
-  english: "what"
   after: "[is]"
   why: "τίς ... ὁ χρόνος: τίς of a thing is \"what\"; the verbless question does not read without a verb."
 - verse: "job.4.17"
@@ -1252,19 +1242,9 @@
     - ["as if", 14]
     - ["odor", 15]
     - ["of lion.", 16]
-- verse: "job.6.9"
-  why: "ἀρξάμενος: middle of ἄρχω, having begun. μή με ἀνελέτω: a third person prohibition with an object pronoun between; the rules gave \"not me let him/her/it slay\", which reads as \"not me\" (rule fault: μή + object pronoun + third person imperative should be \"let ... not slay me\"). Otherwise as generated."
-  literal:
-    - ["Let", [4, wound, "τιτρώσκω"]]
-    - ["the lord", 2, 3]
-    - ["having begun", [1, begin]]
-    - ["wound", {cont: 4}]
-    - ["me,", 5]
-    - ["but", 8]
-    - ["into", 6]
-    - ["end", 7]
-    - ["let him/her/it not slay", 9, [11, slay, "ἀναιρέω"]]
-    - ["me.", 10]
+- word: "job.6.9#1"
+  sense: begin
+  why: "ἀρξάμενος: sense begin here, as the verse was reviewed when pinned."
 - verse: "job.6.20"
   why: "αἰσχύνην ὀφειλήσουσιν οἱ ἐπὶ πόλεσιν καὶ χρήμασιν πεποιθότες: the articular participle subject is split by its verb (\"the [ones] upon cities will owe and goods having relied\"; rule fault ursinia-vff.67 (6)). Written with the subject whole before the verb."
   literal:
@@ -1433,9 +1413,6 @@
 - word: "job.34.6#6"
   after: "[is]"
   why: "βίαιον τὸ βέλος μου ἄνευ ἀδικίας is a verbless clause."
-- word: "job.34.9#3"
-  subject: ""
-  why: "μὴ γὰρ εἴπῃς: a prohibition, \"For do not say\"; the γάρ kept the rule from seeing it (rule fault)."
 - word: "job.34.9#10"
   after: "[is]"
   why: "καὶ ἐπισκοπὴ αὐτῷ παρὰ Κυρίου is a verbless clause."
@@ -1499,17 +1476,6 @@
     - ["which", [8, which, "ὅς"]]
     - ["you examine", [9, examine, "ἐτάζω"]]
     - ["words.", 10]
-- verse: "job.32.21"
-  why: "οὐδὲ βροτὸν οὐ μὴ ἐντραπῶ: the doubled negation strengthens; \"not even mortal one I will not respect\" cancels it in English (as οὐδ’ οὐ μή, the second οὐ unrendered). Rule fault: οὐδέ ... οὐ μή with a word between."
-  literal:
-    - ["for", 2]
-    - ["human", 1]
-    - ["I will not be ashamed at all,", 3, 4, [5, ashamed, "αἰσχύνω"]]
-    - ["rather", 6]
-    - ["surely", 7]
-    - ["not even", 8]
-    - ["mortal one", [9, mortal-one, "βροτός"]]
-    - ["I will respect at all;", [10, unrendered], [11, at-all], [12, respect, "ἐντρέπω"]]
 - verse: "job.33.4"
   why: "πνεῦμα θεῖον τὸ ποιῆσάν με, πνοὴ δὲ Παντοκράτορος ἡ διδάσκουσά με: two verbless clauses; the capital title opened speech (\"breath, Of Almighty\") and the article of the participle was absorbed. Rule fault as 32:8."
   literal:
@@ -1590,9 +1556,6 @@
 - word: "job.8.2#6"
   after: "[is]"
   why: "πνεῦμα πολυρῆμον τοῦ στόματός σου is a verbless clause."
-- word: "job.8.5#1"
-  english: "you,"
-  why: "σὺ δὲ ὄρθριζε: σύ with an imperative; \"But you rise early\" read as a statement (a statement for a command)."
 - word: "job.8.7#3"
   tag: "T-NPN"
   why: "τὰ μὲν πρῶτά σου is the subject of ἔσται, nominative; read as accusative it lost its place."
@@ -1924,9 +1887,6 @@
   lemma: "οὗ"
   tag: "ADV"
   why: "οὗ δ’ ἂν ἐπέλθῃ: the adverb, 'wherever it comes upon', not the relative."
-- word: "job.31.14#14"
-  english: "what"
-  why: "τίνα ἀπόκρισιν: the adjectival interrogative with a thing, 'what response'."
 - word: "job.31.16#9"
   tag: "N-GSF"
   why: "χήρας τὸν ὀφθαλμόν: the widow's eye, genitive singular, not accusative plural."
@@ -2084,35 +2044,12 @@
 - word: "job.12.5#8"
   english: "others"
   why: "ὑπὸ ἄλλων: plural, \"by others\"; the rules gave the singular gloss \"another\"."
-- verse: "job.12.6"
-  why: "μηδεὶς πεποιθέτω: \"let no one rely\". The οὐ of οὐ μὴν δὲ ἀλλά (\"but nevertheless\") is not this verb's negation, yet the doubled-negation rule gives μηδείς sense anyone (\"let anyone rely\", the reverse) even over a (sense no-one) override. Rule fault: the anyone rule should not reach past a new clause (ἀλλά) or override a sense override. οὐχί #22 \"not\", καί #23 \"also\"."
-  literal:
-    - ["both", 2]
-    - ["his/its", 3]
-    - ["houses", 1]
-    - ["to be sacked", [4, sack, "ἐκπορθέω"]]
-    - ["by", [5, by]]
-    - ["lawless.", 6]
-    - ["But", 9]
-    - ["not", 7]
-    - ["surely", 8]
-    - ["rather", 10]
-    - ["let", [12, rely, "πείθω"]]
-    - ["no one", [11, no-one]]
-    - ["rely", {cont: 12}]
-    - ["evil", 13]
-    - ["being", 14]
-    - ["innocent", 15]
-    - ["to be,", 16]
-    - ["as many as", 17]
-    - ["enrage", [18, enrage, "παροργίζω"]]
-    - ["the lord,", 19, 20]
-    - ["as", 21]
-    - ["not", [22, not]]
-    - ["also", [23, also]]
-    - ["their", 25]
-    - ["scrutiny", [24, scrutiny, "ἔτασις"]]
-    - ["will be.", 26]
+- word: "job.12.6#22"
+  sense: not
+  why: "οὐχὶ: sense not here, as the verse was reviewed when pinned."
+- word: "job.12.6#23"
+  sense: also
+  why: "καὶ: sense also here, as the verse was reviewed when pinned."
 - word: "job.12.10#6"
   before: "[is]"
   why: "Verbless clause: \"in his hand [is] soul of all living\"."
@@ -2223,20 +2160,6 @@
 - word: "job.13.26#10"
   tag: "N-APF"
   why: "νεότητος ἁμαρτίας: accusative plural, the object of περιέθηκας, \"sins of youth\"."
-- verse: "job.13.21"
-  why: "καὶ ὁ φόβος σου μή με καταπλησσέτω: the third person imperative split the possessive from its noun (\"your let fear not me astound\"). Written by the rules for μή + third imperative: \"let not ... astound me\". Rule fault: \"let\" placed between a possessive and its noun."
-  literal:
-    - ["the hand", 1, 2]
-    - ["from", 3]
-    - ["me", 4]
-    - ["keep away,", [5, keep-away, "ἀπέχω"]]
-    - ["and", 6]
-    - ["let", [12, astound, "καταπλήσσω"]]
-    - ["not", 10]
-    - ["your", 9]
-    - ["fear", [7, absorbed], 8]
-    - ["astound", {cont: 12}]
-    - ["me.", 11]
 - word: "job.14.1#5"
   before: "[is]"
   why: "Verbless clause: \"For mortal one born of woman [is] short-lived and full of wrath\"."

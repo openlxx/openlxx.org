@@ -41,10 +41,10 @@
     - ["shepherds", 23]
     - ["pasture", {cont: 22}]
     - ["themselves?", 24]
-    - ["Not", 25]
+    - ["Do", [28, pasture, "βόσκω"]]
     - ["the sheep", 26, 27]
     - ["the shepherds", 29, 30]
-    - ["pasture?", [28, pasture, "βόσκω"]]
+    - ["not pasture?", 25, {cont: 28}]
 
 - verse: 3
   status: draft

@@ -480,8 +480,7 @@
     - ["the mountains,", 4, 5]
     - ["and", 6]
     - ["you will not take omens", 7, [8, take-omens, "οἰωνίζομαι"]]
-    - ["not even", 9]
-    - ["you will watch birds.", [10, watch-birds, "ὀρνιθοσκοπέομαι"]]
+    - ["nor will you watch birds.", [9, nor], [10, watch-birds, "ὀρνιθοσκοπέομαι"]]
 
 - verse: 27
   status: draft
@@ -492,8 +491,7 @@
     - ["the long hair", 5, [6, long-hair, "κόμη"]]
     - ["of your", 9]
     - ["head,", [7, absorbed], 8]
-    - ["not even", 10]
-    - ["you will corrupt", [11, corrupt, "φθείρω"]]
+    - ["nor will you corrupt", [10, nor], [11, corrupt, "φθείρω"]]
     - ["the aspect", 12, 13]
     - ["of your", 16]
     - ["beard.", [14, absorbed], [15, beard, "πώγων"]]

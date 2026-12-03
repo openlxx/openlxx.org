@@ -125,14 +125,13 @@
 - verse: 7
   status: draft
   literal:
-    - ["Not", 1]
-    - ["if", [2, if]]
+    - ["If", [2, if]]
     - ["rightly", 3]
     - ["you offer,", [4, offer, "προσφέρω"]]
     - ["but", 6]
     - ["rightly", 5]
     - ["you do not divide,", 7, [8, divide, "διαιρέω"]]
-    - ["you sinned?", 9]
+    - ["did you not sin?", 1, 9]
     - ["Be still;", [10, be-still, "ἡσυχάζω"]]
     - ["to", [11, to]]
     - ["you", 12]

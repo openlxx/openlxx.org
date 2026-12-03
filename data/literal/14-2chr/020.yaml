@@ -142,9 +142,10 @@
 - verse: 7
   status: draft
   literal:
-    - ["Did you", 2]
+    - ["Did", [5, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["you", 2]
     - ["the lord", 3, 4]
-    - ["not destroy utterly", [1, not], [5, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["not destroy utterly", [1, not], {cont: 5}]
     - ["the [ones] residing", 6, 7]
     - ["this", 10]
     - ["land", [8, absorbed], [9, land]]

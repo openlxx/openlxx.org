@@ -118,8 +118,7 @@
     - ["says,", 3]
     - ["Does", [5, question], 9]
     - ["the [one] falling", 6, [7, fall, "πίπτω"]]
-    - ["stand up", {cont: 9}]
-    - ["not?", 8]
+    - ["not stand up?", 8, {cont: 9}]
     - ["Or", 10]
     - ["the [one] turning back", 11, [12, turn-back, "ἀποστρέφω"]]
     - ["does not come back?", 13, [14, come-back, "ἀναστρέφω"]]
@@ -404,7 +403,7 @@
     - ["is", [10, question], 13]
     - ["[the]"]
     - ["lord", 11]
-    - ["not", {cont: 13}, 12]
+    - ["not", 12, {cont: 13}]
     - ["in", 14]
     - ["Seion?", [15, name, "Σειών"]]
     - ["Or", 16]
@@ -453,9 +452,8 @@
 - verse: 22
   status: draft
   literal:
-    - ["Is", [1, question], 4]
+    - ["Is not", [1, question], 3, 4]
     - ["resin", [2, resin, "ῥητίνη"]]
-    - ["not", 3]
     - ["in", 5]
     - ["Galaad,", [6, name, "Γαλαάδ"]]
     - ["or", 7]

@@ -1443,7 +1443,100 @@ file's "Round 8" block):
   nominative noun opening its clause (φωνὴ θρηνούντων ποιμένων "Voice of
   wailing shepherds"). A participle's or adjective's own `genitive:` or
   `dative:` field is never its own case helper (ἐξουσιαζόντων "of
-  exercising authority", δίδωσιν πλουσίῳ "gives to rich").
+  exercising authority", δίδωσιν πλουσίῳ "gives to rich"). Not after εἰμί or
+  γίνομαι with its subject before it, whose genitive is a predicate (τὸ πνεῦμά
+  μου ... ἐγένετο ἐρίθου ἐγγιζούσης "came to be of spinner drawing near";
+  καὶ ἐγένετο τῆς κιβωτοῦ παραγινομένης stays "the ark arriving").
+
+**Added for the negation and question faults** (#72-#83 round 9; tests in
+the test file's "Round 9" block):
+- *A doubled negation.* A οὐ after an earlier negative word of its stretch
+  (οὐδέ, μηδέ, οὔτε, μήτε, οὐδείς, μηδείς, οὐκέτι), with no finite verb,
+  relative or καί between, is unrendered (sense `unrendered`), its verb not
+  negated: οὐδὲ ἰατροὶ οὐ μὴ ἀναστήσουσιν "not even physicians will set up
+  at all", οὐδεὶς οὐ μὴ ἐξέληται "no one will take her out at all", οὐκέτι
+  οὐ μὴ ἐκλίπῃ "will no longer fail at all". Not when οὐδέ joins two phrases
+  under the one negation (τόκον οὐδὲ πλεονασμὸν οὐκ ἔλαβεν "interest not
+  even increment he/she/it did not take"), nor past an οὐδείς an override
+  made "anything". μή after οὐδείς/μηδείς + subjunctive or future is "at
+  all" (οὐδὲν μὴ ποιήσωσιν "nothing they will make at all"). οὐκέτι after a
+  negation in its stretch is "any longer" (ὁ ὑετὸς οὐκ ἔσταξεν οὐκέτι "did
+  not drip any longer"); the anyone rule stops at ἀλλά.
+- *οὐ μή with a verb particle:* the object pronoun goes before the
+  particle and "at all" after it: οὐ μὴ καθελῶ αὐτούς "I will not take them
+  down at all". οὐκέτι μή + a first plural subjunctive is no "let us".
+  οὐκ ἔτι μή in two words: "will not go up at all further".
+- *The lint* finds a multi-word gloss with "not" or a question's subject
+  pronoun inside it ("are not next of kin" holds "are next of kin", "Is
+  he/she/it about" holds "is about"), so no gloss lists negated forms.
+- *The negation joins its verb* past an unrendered ἄν (οὐκ ἂν ἀπέκτεινα "I
+  would not have killed"), an anarthrous object noun (οὐ χρείαν ἔχομεν "we
+  do not have need"), and after ἵνα/ὅπως/ἐάν/ὅταν μή past a nominative
+  participle or an object phrase (ἵνα μὴ πιόντες ἐπιλάθωνται "so that
+  having drunk they may not forget", ἐὰν μὴ τὸ ἐνύπνιον ἀπαγγείλητε "if the
+  dream you do not report"). οὐδέ + an indicative with no subject stated
+  after it is "nor" in the question's order: οὐδὲ ἤλπισαν "nor did they
+  hope" (with no pronoun subject, "nor put").
+- *Prohibitions.* μή + a second person subjunctive is a prohibition past a
+  postpositive (μὴ γὰρ εἴπῃς "For do not say"), an accusative predicate or
+  object (μὴ ἀκύρους ποιήσῃς ἐμοὺς λόγους "do not make invalid my words"),
+  or a phrase (Κύριε, μὴ τῷ θυμῷ σου ἐλέγξῃς με "to your fury do not
+  reprove me"; also μηδέ); and after an ἐάν/ὅταν clause closed by a comma
+  (ἐὰν πέσῃ ὁ ἐχθρός σου, μὴ ἐπιχαρῇς "do not gloat"; a part opening with
+  καί, ἤ or δέ still continues the condition). μὴ πολὺς ἴσθι "Do not be
+  many"; a passive prohibition takes "do" ("do not be terrified"). μή + a
+  first plural subjunctive opening its sentence or after καί is "let us
+  not" (μὴ οὖν καταπαύσωμεν). After a command to heed, "lest" only with no
+  καί between (φύλαξαι δὴ καὶ μὴ πίῃς "and do not drink"). Opening its
+  sentence or after a vocative, μή + an object pronoun + a third person
+  subjunctive is "let not" (υἱέ, μή σε πλανήσωσιν ἄνδρες ἀσεβεῖς "let not
+  ungodly men wander you"); μή + pronoun + third person imperative or
+  optative joins the verb ("let him/her/it not slay me", "May [the] lord
+  not save you"). A μή + subjunctive in a relative clause stays "not". A
+  speech its prohibition opens keeps its own question (μὴ εἴπῃς Τί ἐγένετο
+  ...; "Do not say, What came to be ...?"). A hortatory first plural inside
+  speech is "let us" though a relative opens the clause before the speech.
+- *σύ before its imperative is an address:* "And you, direct" (Καὶ σὺ
+  σύνταξον), not with a present second plural (ὑμεῖς βλέπετε "you see") or
+  after a relative, subordinator, interrogative or negation.
+- *οὐ-questions.* οὐ/οὐχί opening a question (also after ἤ, πότερον, a
+  comma: a vocative, a conditional clause or a fronted topic, or a fronted
+  phrase) asks with its clause's first finite verb past a subject, a
+  participle, a phrase or a vocative: Οὐχὶ ἡ καρδία μου ἐπορεύθη "Did my
+  heart not go", οὐχ ὑμεῖς ἔσθετε "do you not eat", οὐχὶ πορευθεὶς λούσομαι
+  "Having gone will I not bathe", οὐκ ἐν τούτοις μοιχεύουσιν "In these do
+  they not commit adultery"; past a conditional or temporal clause, οὐκ
+  ἐὰν ὀρθῶς προσενέγκῃς, ..., ἥμαρτες; "If rightly you offer, ..., did you
+  not sin?"; past a comma, the verb asks in its own place (Οὐχὶ σύ, κύριέ
+  μου βασιλεῦ, ὤμοσας "You, my lord king, did you not swear"). εἰμί comes
+  up to the negation (Οὐχὶ Κύριος ἐν ἡμῖν ἐστιν; "Is [the] lord not in
+  us?"); ἰδού stays first (οὐκ ἰδοὺ ταῦτα γέγραπται; "behold have these not
+  been written"). A verbless οὐχί question supplies "[is]"/"[are]"/"[am]"
+  ([Is] not good Abana; [Are] not you, God). Not οὐ μή (an emphatic
+  statement), not a quoted statement after a negated verb of saying (ὅτι
+  οὐκ εἶπα Οὐ πλανήσεις), not when the question mark is that of a speech or
+  clause after it (ὅτι Οὐκ ὦπταί σοι ὁ θεός, τί ἐρῶ;), and one question per
+  sentence (Οὐκ εἶπα πρὸς σέ Οὐ προφητεύει οὗτος ...; "This does not
+  prophesy"). μή ... οὐ + verb asks with "not": μὴ ἡ ὁδός μου οὐ κατευθύνει;
+  "does my way not steer?". μήτι asks like μή.
+- *εἰ opening a question* with no other clause (a relative may follow) is
+  no "if" (sense `question`): εἰ κρινεῖς τὴν πόλιν; "will you judge the
+  city?"; not with its verb past a comma (εἰ δὲ μή, ...), a command, an
+  optative, an existential εἰμί (εἰ ἔσται κακία), or another question after
+  it (εἰ οὕτως ..., ἵνα τί μοι τοῦτο;).
+- *Interrogatives.* τίς is "whom" in an oblique case (ἐπὶ τίνα "upon whom",
+  τίνι "to whom") and "what" for a thing: with its noun (τίς ὠφελία "what
+  benefit", τίνα δόξαν "what glory"), asking about an articular noun after
+  it (τίς ἡ λύσις "what [is] the untying"), with εἰμί a noun before it, and
+  τίνα ἐστίν. Τί ἐγένετο "What came to be" (no do-support with γίνομαι),
+  σὺ τίς εἶ "Who are you". ποῖος heads its noun phrase: ἐκ ποίας χώρας "out
+  of what sort of country", ποίᾳ γῇ "to what sort of earth". A deliberative
+  subjunctive after an interrogative is "may" outside a question (οὐκ
+  οἴδαμεν τί λατρεύσωμεν "what we may serve") and "shall" in one past the
+  first (ἢ τί λαλήσωμεν "or what shall we speak"). Τί τὸ ῥῆμα τοῦτο ὑμεῖς
+  ποιεῖτε "What [is] this utterance you make"; a verbless τίς + phrase gets
+  "[is]" (Τίς ἐν τῇ αὐλῇ; "Who [is] in the court?"), after τίς + its noun
+  ("What benefit [is] in my blood").
 
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and

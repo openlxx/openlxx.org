@@ -958,7 +958,7 @@
     - ["and", 20]
     - ["fees", [21, fee, "μίσθωμα"]]
     - ["you will not give at all", 22, 23, 24]
-    - ["no longer.", 25]
+    - ["any longer.", [25, any-longer]]
 
 - verse: 42
   status: draft
@@ -979,7 +979,7 @@
     - ["I will repose,", [16, repose, "ἀναπαύω"]]
     - ["and", 17]
     - ["I will not care for at all", 18, 19, [20, care-for, "μεριμνάω"]]
-    - ["no longer.", 21]
+    - ["any longer.", [21, any-longer]]
 
 - verse: 43
   status: draft
@@ -1223,7 +1223,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you", 2]
+    - ["you,", 2]
     - ["get", [3, get, "κομίζω"]]
     - ["your", 5]
     - ["torment", [4, torment, "βάσανος"]]
@@ -1245,7 +1245,7 @@
     - ["beyond", 23]
     - ["yourself;", [24, yourself, "σεαυτοῦ"]]
     - ["and", 25]
-    - ["you", 26]
+    - ["you,", 26]
     - ["be ashamed", [27, ashamed, "αἰσχύνω"]]
     - ["and", 28]
     - ["take", 29]

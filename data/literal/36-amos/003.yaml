@@ -64,9 +64,9 @@
 - verse: 4
   status: draft
   literal:
-    - ["If", 1]
+    - ["Will", [1, question], [2, bellow, "ἐρεύγομαι"]]
     - ["lion", 3]
-    - ["will bellow", [2, bellow, "ἐρεύγομαι"]]
+    - ["bellow", {cont: 2}]
     - ["out of", 4]
     - ["its", 7]
     - ["thicket", [5, absorbed], [6, thicket, "δρυμός"]]
@@ -89,16 +89,16 @@
 - verse: 5
   status: draft
   literal:
-    - ["If", 1]
+    - ["Will", [1, question], 2]
     - ["fowl", [3, fowl, "ὄρνεον"]]
-    - ["will fall", 2]
+    - ["fall", {cont: 2}]
     - ["upon", 4]
     - ["the earth", 5, 6]
     - ["without", 7]
     - ["fowler?", [8, fowler, "ἰξευτής"]]
-    - ["If", 9]
+    - ["Will", [9, question], [10, trigger, "σχάζω"]]
     - ["trap", 11]
-    - ["will be triggered", [10, trigger, "σχάζω"]]
+    - ["be triggered", {cont: 10}]
     - ["upon", 12]
     - ["the earth", 13, 14]
     - ["without", 15]

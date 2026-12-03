@@ -93,11 +93,10 @@
   status: draft
   literal:
     - ["Whether", 1]
-    - ["not", 2]
     - ["in front of", 3]
     - ["[the]"]
     - ["lord", 4]
-    - ["you speak,", 5]
+    - ["do you not speak,", 2, 5]
     - ["but", 7]
     - ["in front of", 6]
     - ["him", 8]
@@ -296,8 +295,7 @@
     - ["me", 4]
     - ["keep away,", [5, keep-away, "ἀπέχω"]]
     - ["and", 6]
-    - ["let", [12, astound, "καταπλήσσω"]]
-    - ["not", 10]
+    - ["let not", 10, [12, astound, "καταπλήσσω"]]
     - ["your", 9]
     - ["fear", [7, absorbed], 8]
     - ["astound", {cont: 12}]

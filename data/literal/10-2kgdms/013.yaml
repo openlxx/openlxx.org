@@ -371,8 +371,9 @@
     - ["to", [21, to]]
     - ["the king,", 22, 23]
     - ["that", 24]
-    - ["he/she/it will not keep back at all", 25, 26, [27, keep-back, "κωλύω"]]
+    - ["he/she/it will not keep", 25, 26, [27, keep-back, "κωλύω"]]
     - ["me", 28]
+    - ["back at all", {cont: 27}]
     - ["from", 29]
     - ["you.", 30]
 

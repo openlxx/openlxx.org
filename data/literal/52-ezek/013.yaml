@@ -105,10 +105,9 @@
 - verse: 7
   status: draft
   literal:
-    - ["Not", 1]
-    - ["false", [3, "false", "ψευδής"]]
+    - ["False", [3, "false", "ψευδής"]]
     - ["sight", [2, sight, "ὅρασις"]]
-    - ["you have seen,", 4]
+    - ["have you not seen,", 1, 4]
     - ["and", 5]
     - ["vain", 7]
     - ["divinations", [6, divination, "μαντεία"]]
@@ -168,7 +167,7 @@
     - ["writing", 25]
     - ["of house", 26]
     - ["of Israel", 27]
-    - ["they will not be written,", 28, [29, write, "γράφω"]]
+    - ["they will be written,", [28, unrendered], [29, write, "γράφω"]]
     - ["and", 30]
     - ["into", 31]
     - ["the land", 32, [33, land]]

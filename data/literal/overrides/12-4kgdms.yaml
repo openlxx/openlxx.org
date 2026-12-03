@@ -4,10 +4,6 @@
 #   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
 # Coordinator
 
-- word: "4kgdms.16.19#9"
-  sense: not
-  before: "[are]"
-  why: "οὐχὶ ταῦτα γεγραμμένα ...; a verbless question expecting yes: \"[are] not these written\", as at 13:8 (the rule rendered οὐχί \"no\")."
 - word: "4kgdms.19.2#22"
   sense: amoz
   why: "Ἠσαίαν ... υἱὸν Ἀμώς: Isaiah's father Amoz, not King Amon (21:18-25), whom the Greek spells the same."
@@ -191,10 +187,6 @@
 - word: "4kgdms.20.19#10"
   english: "which"
   why: "ὁ λόγος ... ὃν ἐλάλησεν: the relative is the word, a thing, not Κυρίου (\"whom\")."
-- word: "4kgdms.20.20#27"
-  sense: not
-  before: "[are]"
-  why: "οὐχὶ ταῦτα γεγραμμένα ...; is a verbless question: \"[are] not these written\" (as 12:19)."
 - word: "4kgdms.21.1#4"
   english: "Manasse"
   before: "[was]"
@@ -243,10 +235,6 @@
 - word: "4kgdms.21.15#18"
   tag: "V-2AAI-1S"
   why: "ἀφ’ ἧς ἐξήγαγον τοὺς πατέρας αὐτῶν ἐξ Αἰγύπτου: the Lord speaks (21:12), \"I brought out\"; \"they brought out\" was a wrong person."
-- word: "4kgdms.21.17#17"
-  sense: not
-  before: "[are]"
-  why: "οὐχὶ ταῦτα γεγραμμένα ...; verbless question, as 20:20."
 - word: "4kgdms.21.18#18"
   sense: uzzah
   why: "ἐν κήπῳ Ὀζά: the garden of Oza, beside the king's house in Ierousalem; sense uzzah, the Ὀζά of 2 Kingdoms 6:3 who drove the ark's cart in Ἰούδα, not Ὀζά of Numbers 34:26, father of a ruler of Ἰσσαχάρ. Both senses read Oza."
@@ -284,17 +272,9 @@
 - word: "4kgdms.13.7#1"
   sense: because
   why: "ὅτι gives the reason (the Lord delivered them); \"That people was not reserved\" read as a fragment."
-- word: "4kgdms.13.8#15"
-  sense: not
-  before: "[are]"
-  why: "οὐχὶ ταῦτα γεγραμμένα ...; a verbless question expecting yes: \"[are] not these written\"."
 - word: "4kgdms.13.11#9"
   subject: "he/she/it"
   why: "οὐκ ἀπέστη ἀπὸ πάσης Ἰεροβοὰμ υἱοῦ Ναβὰτ ἁμαρτίας: Jeroboam is the genitive of the sin inside the ἀπό phrase, not the subject; the rule moved him before the verb (a wrong actor)."
-- word: "4kgdms.13.12#21"
-  sense: not
-  before: "[are]"
-  why: "οὐχὶ ταῦτα γεγραμμένα ...; verbless question: \"[are] not these written\"."
 - word: "4kgdms.13.25#29"
   english: "him/it"
   why: "ἐπάταξεν αὐτόν: Ben-hadad, a person; the nearest noun is the war (πόλεμος), so the open form, not \"it\"."
@@ -319,14 +299,6 @@
 - word: "4kgdms.14.13#8"
   sense: seize
   why: "συνέλαβεν τὸν Ἀμεσσείαν: seized (as 14:7), not \"conceived\"."
-- word: "4kgdms.14.15#18"
-  sense: not
-  before: "[are]"
-  why: "οὐχὶ ταῦτα γεγραμμένα ...; verbless question."
-- word: "4kgdms.14.18#11"
-  sense: not
-  before: "[are]"
-  why: "οὐχὶ ταῦτα γεγραμμένα ...; verbless question."
 - word: "4kgdms.14.21#10"
   after: "[was]"
   why: "καὶ αὐτὸς υἱὸς ἑκκαίδεκα ἐτῶν is verbless: \"and he [was] son of sixteen years\"."
@@ -337,10 +309,6 @@
   subject: ""
   before: "[there]"
   why: "καὶ οὐκ ἦν ὁ βοηθῶν τῷ Ἰσραήλ: existential, \"[there] was not the [one] helping Israel\"; the rules said \"the [one] helping was not Israel\" (false)."
-- word: "4kgdms.14.28#29"
-  sense: not
-  before: "[are]"
-  why: "οὐχὶ ταῦτα γεγραμμένα ...; verbless question."
 - word: "4kgdms.15.1#5"
   tag: "A-DSN"
   why: "ἑβδόμῳ agrees with ἔτει."
@@ -430,10 +398,6 @@
 - word: "4kgdms.15.35#5"
   subject: "he/she/it"
   why: "τὰ ὑψηλὰ οὐκ ἐξῆρεν: the high places are the object, not the subject (a wrong actor)."
-- word: "4kgdms.15.36#11"
-  sense: not
-  before: "[are]"
-  why: "οὐχὶ ταῦτα γεγραμμένα ...; verbless question."
 # 4kgdms 5-8
 - word: "4kgdms.5.1#20"
   english: "him/it"
@@ -625,9 +589,6 @@
 - word: "4kgdms.1.2#12"
   english: "the [one]"
   why: "τῷ ἐν Σαμαρείᾳ: the article repeats ὑπερῴῳ after ἐν; \"to the [one]\" took a dative helper the preposition already gives."
-- word: "4kgdms.1.7#5"
-  english: "What"
-  why: "Τίς ἡ κρίσις τοῦ ἀνδρός: a verbless question about a thing (the man's manner), \"Who the judgment\" does not read; as num.13.19#2."
 - word: "4kgdms.1.9#11"
   subject: "he/she/it"
   why: "καὶ ἀνέβη πρὸς αὐτόν: the commander goes up, not the king who sent him; the open pronoun."
@@ -748,9 +709,6 @@
 - word: "4kgdms.3.8#3"
   english: "By what sort of"
   why: "Ποίᾳ ὁδῷ: a dative of the way, \"by\"; \"To what sort of to way\" doubled the helper."
-- word: "4kgdms.3.8#4"
-  english: "way"
-  why: "ὁδῷ with Ποίᾳ: the helper is on the interrogative (#3)."
 - word: "4kgdms.3.8#10"
   english: "of Edom"
   why: "Ὁδὸν ἔρημον Ἐδώμ: the wilderness of Edom; the name is a genitive."
@@ -935,21 +893,6 @@
 - word: "4kgdms.4.27#25"
   after: "[is]"
   why: "ἡ ψυχὴ αὐτῆς κατώδυνος αὐτῇ: verbless."
-- verse: "4kgdms.4.28"
-  why: "ὅτι οὐκ εἶπα Οὐ πλανήσεις μετ’ ἐμοῦ;: the question mark belongs to the outer question; the quoted words are a statement, \"You will not lead astray\"; the οὐ-question rule made them \"Will you not lead astray with me?\", asking for the opposite (rule fault: an οὐ-question inside speech nested in a question). τοῦ κυρίου μου is Elisha, a master."
-  literal:
-    - ["But", 2]
-    - ["she said,", [1, pronoun], 3]
-    - ["Did I request", [4, question], [5, request, "αἰτέω"]]
-    - ["son", 6]
-    - ["from", [7, from]]
-    - ["my", 10]
-    - ["lord?", [8, absorbed], [9, lord]]
-    - ["That", 11]
-    - ["I did not say,", 12, 13]
-    - ["You will not lead astray", 14, [15, lead-astray, "πλανάω"]]
-    - ["with", 16]
-    - ["me?", 17]
 - word: "4kgdms.4.29#6"
   lemma: "ζώννυμι"
   tag: "V-AMM-2S"
@@ -1168,10 +1111,6 @@
 - word: "4kgdms.23.24#29"
   sense: establish
   why: "ἵνα στήσῃ τοὺς λόγους: transitive, \"establish the words\", not \"stand\"."
-- word: "4kgdms.23.28#11"
-  sense: not
-  before: "[are]"
-  why: "οὐχὶ ταῦτα γεγραμμένα ...; verbless question (as 14:15)."
 - word: "4kgdms.23.30#36"
   sense: make-king
   why: "ἐβασίλευσαν αὐτόν: with an object, \"made him king\"."
@@ -1630,9 +1569,6 @@
 - word: "4kgdms.9.5#12"
   after: "[is]"
   why: "Λόγος μοι πρὸς σέ is verbless: \"Word [is] to me to you\"."
-- word: "4kgdms.9.5#22"
-  english: "whom"
-  why: "Πρὸς τίνα: the accusative after πρός, \"To whom\"."
 - word: "4kgdms.9.7#13"
   lemma: "ἐκδικέω"
   tag: "V-FAI-2S"
@@ -1881,10 +1817,6 @@
   lemma: "σύναψις"
   tag: "N-APF"
   why: "τὰς συνάψεις ἃς συνῆψεν: the noun after its article, \"the engagements which he joined\"; not the verb \"you will join\"."
-- word: "4kgdms.10.34#21"
-  sense: not
-  before: "[are]"
-  why: "οὐχὶ ταῦτα γεγραμμένα ...; verbless question (as 13:8)."
 - word: "4kgdms.11.2#44"
   subject: "he/she/it"
   why: "ἔκρυψεν αὐτόν ... καὶ οὐκ ἐθανατώθη: Joash was not put to death, not Jehosheba."

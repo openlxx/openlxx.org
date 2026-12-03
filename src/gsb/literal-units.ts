@@ -140,6 +140,14 @@ export interface Unit {
   verb?: Unit;
   "tail-piece"?: boolean;
   "no-tail"?: boolean;
+  "at-all-after"?: boolean;
+  "nor-plain"?: boolean;
+  "let-prohibit"?: boolean;
+  "prohibit-far"?: boolean;
+  "ou-verbless"?: string | false;
+  "neg-q"?: boolean;
+  "tis-what"?: boolean;
+  "merged-away"?: boolean;
 }
 
 /** A unit, or false where Guile has #f (a position past either end). */

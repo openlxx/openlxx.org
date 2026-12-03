@@ -383,8 +383,7 @@
   literal:
     - ["Because", [1, because]]
     - ["he/she/it did not set at naught", 2, [3, set-at-naught, "ἐξουδενόω"]]
-    - ["not even", 4]
-    - ["he/she/it was vexed", 5]
+    - ["nor was he/she/it vexed", [4, nor], 5]
     - ["with the supplication", 6, 7]
     - ["of the poor,", 8, [9, poor, "πτωχός"]]
     - ["not even", 10]

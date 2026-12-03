@@ -129,9 +129,6 @@
 - word: "prov.23.5#17"
   subject: "he/she/it"
   why: "The wings do not return: the subject is the rich man's wealth; open pronoun."
-- word: "prov.23.7#15"
-  subject: ""
-  why: "μηδέ + subjunctive: a prohibition, \"nor bring\"."
 - word: "prov.23.7#16"
   english: "him/it"
   why: "Not τρόπον: the grudging man of 23:6; open form."
@@ -177,7 +174,6 @@
   english: "To whom"
   why: "τίνι of persons."
 - word: "prov.23.29#16"
-  english: "Of whom"
   after: "[are]"
   why: "τίνος of persons; verbless."
 - word: "prov.23.28#7"
@@ -291,9 +287,6 @@
 - word: "prov.24.13#4"
   after: "[is]"
   why: "ἀγαθὸν γὰρ κηρίον is verbless; \"for good honeycomb\" does not read."
-- word: "prov.24.17#7"
-  subject: ""
-  why: "μὴ ἐπιχαρῇς is a prohibition after the ἐάν clause has closed at the comma; rule kept \"you do not gloat\", a statement for a command."
 - word: "prov.24.18#1"
   sense: because
   why: "ὅτι gives the reason for the prohibition."
@@ -1117,9 +1110,6 @@
 - word: "prov.1.9#10"
   sense: around
   why: "περί with the dative of place, around the neck, not concerning."
-- word: "prov.1.10#2"
-  english: "let not"
-  why: "μή + third person aorist subjunctive in a main clause is a prohibition of the third person, let not; the rules left \"not ungodly men wander you\", a statement."
 - word: "prov.1.10#4"
   sense: lead-astray
   why: "Active with an object, to lead astray."
@@ -1544,18 +1534,6 @@
     - ["swear", [15, swear, "ὀμνύω"]]
     - ["the name", 16, 17]
     - ["of God.", [18, unrendered], 19]
-- verse: "prov.31.5"
-  why: "ἵνα μὴ πιόντες ἐπιλάθωνται: the rules put the negation on the participle, \"so that not having drunk\", the reverse of the Greek (rule fault, as Prov 30:9, Deut 19:6). Written with the negation on the verb."
-  literal:
-    - ["so that", 1]
-    - ["having drunk", [3, drink, "πίνω"]]
-    - ["they may not forget", 2, [4, forget, "ἐπιλανθάνομαι"]]
-    - ["the wisdom,", 5, 6]
-    - ["and", 7]
-    - ["erect", [8, erect, "ὀρθός"]]
-    - ["to judge", 9]
-    - ["they will not be able at all", 10, 11, 12]
-    - ["the weak.", 13, 14]
 - verse: "prov.31.21"
   why: "ὁ ἀνὴρ αὐτῆς, the subject, stands after φροντίζει's genitive object τῶν ἐν οἴκῳ; the rules did not move it and gave \"He/she/it does not worry of the [ones] in house her man\", which reads the man as part of the object (rule fault: a subject after a verb's genitive object is not moved). Written with the subject first."
   literal:
@@ -2116,9 +2094,6 @@
 - word: "prov.4.13#5"
   sense: let-go
   why: "μὴ ἀφῇς of discipline held fast: do not let go, not forgive."
-- word: "prov.4.15#7"
-  subject: ""
-  why: "μὴ ἐπέλθῃς after the relative clause is a prohibition of the main clause (the rule took it as inside ἐν ᾧ ἄν ...); a statement \"you do not come over\" would be false."
 - word: "prov.4.18#11"
   tag: "V-PAI-3P"
   why: "προπορεύονται καὶ φωτίζουσιν: two finite verbs, not the dative participle."
@@ -2157,12 +2132,6 @@
 - word: "prov.5.6#6"
   after: "[are]"
   why: "Verbless clause: \"but slippery its wheel tracks\" does not read."
-- word: "prov.5.7#7"
-  english: "do not"
-  why: "μὴ ἀκύρους ποιήσῃς is a prohibition; with the predicate between μή and the verb the prohibition rule did not fire and the verse read as a statement."
-- word: "prov.5.7#9"
-  subject: ""
-  why: "Prohibition (see #7): no subject pronoun."
 - word: "prov.5.9#4"
   english: "to others"
   why: "ἄλλοις is plural."
@@ -2233,12 +2202,6 @@
 - word: "prov.6.16#1"
   sense: because
   why: "ὅτι gives the reason for 6:15."
-- word: "prov.6.20#7"
-  sense: not
-  why: "καὶ μὴ ἀπώσῃ after the imperative φύλασσε is a prohibition, \"do not thrust away\", not \"lest\" (rule fault, ursinia-vff.63)."
-- word: "prov.6.20#8"
-  subject: ""
-  why: "Prohibition (see #7): no subject pronoun."
 - word: "prov.6.23#1"
   sense: because
   why: "ὅτι gives the reason for 6:20-22."
@@ -2715,19 +2678,6 @@
   lemma: "οὗ"
   tag: "ADV"
   why: "ἐν τόποις οὗ: the adverb \"where\", not the relative \"of which\"."
-- verse: "prov.19.24"
-  why: "οὐδὲ τῷ στόματι οὐ μὴ προσενέγκῃ: the Greek doubles the negation; rendered, \"not even ... will not offer at all\" cancels into the opposite. The doubled οὐ is unrendered as in οὐδ’ οὐ μή (the rule misses it with a phrase between; a sense override on οὐ left the \"not\")."
-  literal:
-    - ["The [one] hiding in", 1, [2, hide-in, "ἐγκρύπτω"]]
-    - ["into", 3]
-    - ["his", 6]
-    - ["bosom", [4, absorbed], 5]
-    - ["hands", 7]
-    - ["unjustly,", 8]
-    - ["not even", 9]
-    - ["with the mouth", 10, 11]
-    - ["he/she/it will offer at all", [12, unrendered], [13, at-all], 14]
-    - ["them.", 15]
 - word: "prov.19.25#5"
   subject: ""
   why: "ἄφρων is the subject of γίνεται; the impersonal \"it\" made a second subject (rule fault: nominative adjective subject before γίνομαι)."

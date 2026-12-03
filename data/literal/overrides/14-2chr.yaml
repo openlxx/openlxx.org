@@ -307,9 +307,6 @@
 - word: "2chr.18.23#16"
   english: "By what sort of"
   why: "Ποίᾳ τῇ ὁδῷ: the dative of the way taken; \"To what sort of to the way\" doubled the helper."
-- word: "2chr.18.23#17"
-  english: "the"
-  why: "As #16: the helper is on Ποίᾳ."
 - word: "2chr.18.24#3"
   sense: micaiah
   why: "The prophet Micaiah son of Imlah."
@@ -606,27 +603,6 @@
     - ["to", [34, to]]
     - ["you", 35]
     - ["to withstand?", 36]
-- verse: "2chr.20.7"
-  why: "οὐχὶ σὺ ὁ κύριος ἐξωλέθρευσας ...; a question expecting yes; \"No you the Lord destroyed utterly\" denied it (rule fault ursinia-vff.66 (3): pronoun between οὐχί and the verb). Written by the οὐ-question rule, \"Did ... not destroy utterly\"."
-  literal:
-    - ["Did you", 2]
-    - ["the lord", 3, 4]
-    - ["not destroy utterly", [1, not], [5, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["the [ones] residing", 6, 7]
-    - ["this", 10]
-    - ["land", [8, absorbed], [9, land]]
-    - ["from", 11]
-    - ["face", 12]
-    - ["of Israel,", 13]
-    - ["and", 14]
-    - ["you gave", 15]
-    - ["it", 16]
-    - ["to seed", 17]
-    - ["of Abraam", 18]
-    - ["to the [one] loved", 19, 20]
-    - ["of you", 21]
-    - ["into", 22]
-    - ["the age?", 23, 24]
 - word: "2chr.20.9#5"
   tag: "A-NPN"
   why: "Ἐὰν ἐπέλθῃ ἐφ’ ἡμᾶς κακά: κακά is the subject of the singular verb (neuter plural), not an object; \"If he/she/it come over upon us bad\" made a pronoun the actor."
@@ -644,7 +620,6 @@
   why: "ὅτι οὐκ ἔστιν ἡμῖν ἰσχύς: the reason for the plea, \"because\"."
 - word: "2chr.20.12#30"
   sense: do
-  english: "we may do"
   why: "οὐκ οἴδαμεν τί ποιήσωμεν: a deliberative subjunctive in an indirect question; \"what let us make\" read as an exhortation (rule fault ursinia-vff.63, deliberative subjunctive)."
 - word: "2chr.20.13#2"
   sense: all
@@ -658,9 +633,6 @@
 - word: "2chr.20.15#13"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Ἰωσαφάτ: the name in apposition, not \"the king of Jehoshaphat\" (rule fault ursinia-vff.66 (1))."
-- word: "2chr.20.17#18"
-  english: "do not be terrified"
-  why: "μὴ πτοηθῆτε μηδὲ φοβηθῆτε: a prohibition (as 20:15); the rules gave \"not be terrified\" (as Genesis 44:18)."
 - word: "2chr.20.18#8"
   sense: all
   why: "πᾶς Ἰουδά: \"all Judah\" (as 20:13)."
@@ -1143,9 +1115,6 @@
 - word: "2chr.30.17#18"
   english: "being able"
   why: "With 30.17#17: the dative helper is already on παντί."
-- word: "2chr.32.7#5"
-  english: "do not be terrified"
-  why: "μὴ πτοηθῆτε: a prohibition between two imperatives; the rules wrote \"not be terrified\" (the negated-subjunctive-of-be rule caught a passive whose gloss starts \"be\"; NEW rule fault)."
 - word: "2chr.32.32#12"
   subject: ""
   why: "τὰ κατάλοιπα ... ἰδοὺ γέγραπται: the residue is the stated subject; no pronoun beside it."
@@ -1168,9 +1137,6 @@
 - word: "2chr.32.13#5"
   sense: do
   why: "ὅ τι ἐποίησα ... πᾶσι τοῖς λαοῖς: what I did to all the peoples."
-- word: "2chr.32.14#1"
-  after: "[is]"
-  why: "τίς ἐν πᾶσι τοῖς θεοῖς ...;: a verbless question (ursinia-vff.66 (10): verbless τίς gets no [is])."
 - word: "2chr.32.15#15"
   tag: "V-PAM-2P"
   why: "καὶ μὴ πιστεύετε αὐτῷ: a prohibition in the chain of commands, \"do not believe him\", not the statement \"you do not believe\"."

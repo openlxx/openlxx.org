@@ -1489,9 +1489,6 @@
 - word: "3kgdms.13.12#9"
   english: "in what sort of"
   why: "Ποίᾳ ὁδῷ: the dative of the way taken; the helper \"to\" was doubled (\"To what sort of to way\")."
-- word: "3kgdms.13.12#10"
-  english: "way"
-  why: "As word 9."
 - word: "3kgdms.13.24#12"
   english: "him/it"
   why: "ἐθανάτωσεν αὐτόν: the nearest agreeing noun gave \"it\"; the man of God is meant by the verse before: the open form."
@@ -1683,9 +1680,6 @@
 - word: "3kgdms.15.22#19"
   english: "her/its"
   why: "τὰ ξύλα αὐτῆς: of Ramah, a town; a name counts as a person, so the open form."
-- word: "3kgdms.15.23#18"
-  english: "are"
-  why: "ταῦτα γεγραμμένα ἐστίν: a neuter plural subject takes the plural English verb (\"these written is\")."
 - word: "3kgdms.15.25#16"
   subject: "he/she/it"
   why: "ἐβασίλευσεν ἐν Ἰσραὴλ ἔτη δύο: ἔτη is the accusative of time; \"years reigned\" made it the actor."
@@ -1695,9 +1689,6 @@
 - word: "3kgdms.15.29#30"
   english: "Acheia"
   why: "δούλου Ἀχειὰ τοῦ Σηλωνείτου: Ahijah is the bondman, in apposition; \"bondman of Ahijah\" is false."
-- word: "3kgdms.15.31#15"
-  english: "are"
-  why: "As 15:23."
 - word: "3kgdms.15.33#6"
   tag: "A-DSN"
   why: "As word 5."
@@ -2466,47 +2457,6 @@
 - word: "3kgdms.15.23#34"
   sense: hurt-in
   why: "ἐπόνεσεν τοὺς πόδας αὐτοῦ: the accusative of the part that hurts; moved here from the form row, whose sense applied in every book (integration pass, 2026-11-29)."
-- verse: "3kgdms.2.42"
-  why: "Οὐχὶ ὥρκισά σε ...; the οὐ-question rule renders \"Did I not swear\" but leaves οὐχί on its default sense no (a lint error), and the (sense not) override stops the inversion (\"Not I swore you in ...?\", a statement). Rule fault: the οὐχί question should take sense not itself. Pinned as the rule renders it."
-  literal:
-    - ["And", 1]
-    - ["the king", 3, 4]
-    - ["sent", 2]
-    - ["and", 5]
-    - ["called", 6]
-    - ["Semeei", [7, unrendered], [8, name, "Σεμεεί"]]
-    - ["and", 9]
-    - ["said", 10]
-    - ["to", [11, to]]
-    - ["him,", 12]
-    - ["Did I not swear", [13, not], [14, swear-in, "ὁρκίζω"]]
-    - ["you", 15]
-    - ["in", {cont: 14}]
-    - ["by", [16, by]]
-    - ["the lord", 17, 18]
-    - ["and", 19]
-    - ["I attested", [20, attest, "ἐπιμαρτύρομαι"]]
-    - ["to you", 21]
-    - ["saying,", 22]
-    - ["In", 23]
-    - ["which", 24]
-    - ["ever", 25]
-    - ["day", 26]
-    - ["you go forth", 27]
-    - ["out of", 28]
-    - ["Ierousalem", [29, name, "Ἰερουσαλήμ"]]
-    - ["and", 30]
-    - ["you go", [31, go, "πορεύομαι"]]
-    - ["into", 32]
-    - ["right", 33]
-    - ["or", 34]
-    - ["into", 35]
-    - ["left,", 36]
-    - ["knowing", 37]
-    - ["you will know", 38]
-    - ["that", 39]
-    - ["by death", 40]
-    - ["you will die?", 41]
 - word: "3kgdms.15.10#13"
   english: "his/its"
   why: "τῆς μητρὸς αὐτοῦ: the nearest agreeing noun, ἔτος, is not its referent; the open form."

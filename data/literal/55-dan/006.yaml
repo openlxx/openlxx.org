@@ -587,9 +587,8 @@
     - ["saying,", 11]
     - ["O", 12]
     - ["Daniel,", 13]
-    - ["if", 14]
-    - ["then", 15]
-    - ["you live,", 16]
+    - ["do you live", [14, question], 16]
+    - ["then,", 15]
     - ["and", 17]
     - ["your", 20]
     - ["God,", [18, absorbed], 19]
@@ -601,7 +600,7 @@
     - ["from", 26]
     - ["the lions,", 27, 28]
     - ["and", 29]
-    - ["have they not made useless", 30, [31, make-useless, "ἀχρειόω"]]
+    - ["they have not made useless", 30, [31, make-useless, "ἀχρειόω"]]
     - ["you?", 32]
 
 - verse: 21

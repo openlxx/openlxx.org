@@ -554,12 +554,11 @@
     - ["does", [12, question], [17, go-straight, "κατευθύνω"]]
     - ["my", 15]
     - ["way", [13, absorbed], 14]
-    - ["go straight", {cont: 17}]
-    - ["not?", 16]
-    - ["No", 18]
+    - ["not go straight?", 16, {cont: 17}]
+    - ["Does", [23, go-straight, "κατευθύνω"]]
     - ["your", 21]
     - ["way", [19, absorbed], 20]
-    - ["does not go straight?", 22, [23, go-straight, "κατευθύνω"]]
+    - ["not go straight?", 22, [18, not], {cont: 23}]
 
 - verse: 26
   status: draft
@@ -633,14 +632,13 @@
     - ["Does", [12, question], [17, set-straight, "κατορθόω"]]
     - ["my", 15]
     - ["way", [13, absorbed], 14]
-    - ["set straight", {cont: 17}]
-    - ["not,", 16]
+    - ["not set straight,", 16, {cont: 17}]
     - ["house", 18]
     - ["of Israel?", 19]
-    - ["No", 20]
+    - ["Does", [25, set-straight, "κατορθόω"]]
     - ["your", 23]
     - ["way", [21, absorbed], 22]
-    - ["does not set straight?", 24, [25, set-straight, "κατορθόω"]]
+    - ["not set straight?", 24, [20, not], {cont: 25}]
 
 - verse: 30
   status: draft

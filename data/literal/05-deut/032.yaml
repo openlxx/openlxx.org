@@ -106,12 +106,12 @@
     - ["and", 7]
     - ["not", [8, not]]
     - ["wise?", 9]
-    - ["Not", 10]
+    - ["Did", 15]
     - ["he", 11]
     - ["this", 12]
     - ["your", 13]
     - ["father", 14]
-    - ["acquired", 15]
+    - ["not acquire", 10, {cont: 15}]
     - ["you,", 16]
     - ["and", 17]
     - ["made", 18]
@@ -652,10 +652,10 @@
 - verse: 34
   status: draft
   literal:
-    - ["Not", 1]
-    - ["behold", [2, behold]]
+    - ["Behold", [2, behold]]
+    - ["have", [4, gather, "συνάγω"]]
     - ["these", 3]
-    - ["have been gathered", [4, gather, "συνάγω"]]
+    - ["not been gathered", 1, {cont: 4}]
     - ["beside", 5]
     - ["me,", 6]
     - ["and", 7]

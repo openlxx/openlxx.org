@@ -310,9 +310,6 @@
 - word: "judg.4.19#24"
   english: "him/it"
   why: "περιέβαλεν αὐτόν, Sisera, as judg.4.19#21."
-- word: "judg.4.20#25"
-  sense: question
-  why: "Εἰ ἔστιν ὧδε ἀνήρ; εἰ opening a direct question, not \"if\"."
 - word: "judg.4.21#21"
   english: "him/it"
   why: "πρὸς αὐτόν, Sisera: the rules took a thing nearest (\"it\"); the open form."
@@ -611,10 +608,6 @@
 - word: "judg.7.25#33"
   subject: "they"
   why: "τὴν κεφαλὴν ... ἤνεγκαν: the head is the object; without the pronoun the head reads as the one carrying."
-- word: "judg.8.2#11"
-  sense: not
-  before: "[is]"
-  why: "ἢ οὐχὶ κρεῖσσον ... ἢ ...; \"Or [is] not better ... than ...?\": a verbless question; οὐχί is the negation."
 - word: "judg.8.2#15"
   sense: than
   why: "κρεῖσσον ... ἢ τρυγητός: than, after the comparative."
@@ -1244,21 +1237,6 @@
     - ["Israel", [16, unrendered], 17]
     - ["eight", 18]
     - ["years.", 19]
-- word: "judg.13.4#6"
-  sense: not
-  why: "καὶ μὴ πίῃς: a prohibition joined by καί to the imperative φύλαξαι, \"do not drink\" (as 13:7); the rule for μή after a command to heed made it \"lest\" (rule fault: μή + second person subjunctive after καί and an imperative is a prohibition, not a fear)."
-- word: "judg.13.4#7"
-  subject: ""
-  why: "With 13:4#6: a prohibition has no subject pronoun, \"do not drink\"."
-- word: "judg.13.4#12"
-  sense: not
-  why: "καὶ μὴ φάγῃς: as 13:4#6."
-- word: "judg.13.4#13"
-  subject: ""
-  why: "As 13:4#7."
-- word: "judg.13.8#27"
-  english: "we may make"
-  why: "συνβιβασάτω ἡμᾶς τί ποιήσωμεν: a deliberative subjunctive in an indirect question, \"what we may make\"; the rule for a first plural subjunctive with no subordinator made it a call, \"let us make\" (rule fault, as at Exodus 10:26: τί after a verb of teaching or knowing is a subordinator)."
 - word: "judg.13.12#9"
   english: "what"
   why: "τίς ἔσται κρίσις: τίς agrees with κρίσις, a thing: \"what will be\", not \"who\"."
@@ -1580,9 +1558,6 @@
 - word: "judg.20.9#3"
   after: "[is]"
   why: "καὶ νῦν τοῦτο τὸ ῥῆμα ὃ ποιηθήσεται: verbless clause."
-- word: "judg.20.12#12"
-  english: "What"
-  why: "Τίς ἡ πονηρία αὕτη: τίς agrees with πονηρία, a thing, \"What [is] this malice\"; verbless question."
 - word: "judg.20.16#7"
   before: "[were]"
   why: "πάντες οὗτοι σφενδονῆται: verbless clause."

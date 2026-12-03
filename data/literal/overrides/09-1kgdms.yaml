@@ -547,10 +547,6 @@
 - word: "1kgdms.12.15#14"
   before: "[there]"
   why: "καὶ ἔσται χεὶρ Κυρίου ἐπὶ ὑμᾶς: \"and will be hand of [the] Lord\" does not read without it."
-- word: "1kgdms.12.17#1"
-  sense: not
-  before: "[Is]"
-  why: "οὐχὶ θερισμὸς πυρῶν σήμερον; a question expecting yes; \"No harvest of wheat today?\" asserts the opposite."
 - word: "1kgdms.12.17#13"
   tag: "V-2AAM-2P"
   why: "καὶ γνῶτε καὶ ἴδετε: imperative \"know and see\", as ἴδετε; not the statement \"you know\"."
@@ -1400,9 +1396,6 @@
   lemma: "τάσσω"
   tag: "V-FAI-3S"
   why: "πάντας ὑμᾶς τάξει ἑκατοντάρχους: the future of τάσσω, \"will appoint\", not the noun τάξις."
-- word: "1kgdms.22.14#8"
-  after: "[is]"
-  why: "Καὶ τίς ... ὡς Δαυεὶδ πιστός: verbless question."
 - word: "1kgdms.22.14#18"
   sense: son-in-law
   why: "γαμβρὸς τοῦ βασιλέως: David is Saul's son-in-law; the form row gives father-in-law (Exodus)."
@@ -1626,33 +1619,6 @@
     - ["turned aside", [34, turn-aside, "ἐκκλίνω"]]
     - ["out of [the] midst", 37, [38, midst]]
     - ["of Amalek.", [39, name, "Ἀμαλήκ"]]
-- verse: "1kgdms.15.17"
-  why: "Οὐχὶ μικρὸς σὺ εἶ ...; a question expecting yes; the rules gave \"No small you are ...?\", which reads as a denial (rule fault: the οὐ-question inverts only with its verb right after οὐχί, not past a predicate and a pronoun)."
-  literal:
-    - ["And", 1]
-    - ["Samouel", 3]
-    - ["said", 2]
-    - ["to", [4, to]]
-    - ["Saoul,", 5]
-    - ["Are", 9]
-    - ["you", 8]
-    - ["not", [6, not]]
-    - ["small", 7]
-    - ["in sight of", 10]
-    - ["him,", 11]
-    - ["governing", 12]
-    - ["scepter", [13, scepter, "σκῆπτρον"]]
-    - ["of tribe", 14]
-    - ["of Israel?", 15]
-    - ["And", 16]
-    - ["[the]"]
-    - ["lord", 19]
-    - ["anointed", 17]
-    - ["you", 18]
-    - ["into", 20]
-    - ["king", 21]
-    - ["upon", 22]
-    - ["Israel.", 23]
 - verse: "1kgdms.15.20"
   why: "Διὰ τὸ ἀκοῦσαί με τῆς φωνῆς: με is the infinitive's subject (ἀκούω takes the genitive φωνῆς), \"my hearing\"; the rules made it the object, \"hearing me\" (rule fault: the gerund rule does not take διά, and ἀκούω has no genitive field). ἤγαγον: Saul speaking, first singular between ἐπορεύθην and ἐξωλέθρευσα, not \"they\" (person-unsure)."
   literal:
@@ -2032,9 +1998,6 @@
 - word: "1kgdms.14.34#21"
   english: "himself/itself"
   why: "τὸ πρόβατον ἑαυτοῦ: each man's own sheep; the rules gave \"itself\"."
-- word: "1kgdms.14.36#18"
-  sense: not
-  why: "καὶ μὴ ὑπολίπωμεν: continues the exhortations καταβῶμεν, διαρπάσωμεν, \"and let us not leave\", not a fear \"lest\" (rule fault: μή + first plural subjunctive after a hortatory subjunctive joined by καί)."
 - word: "1kgdms.14.38#12"
   tag: "V-2AAM-2P"
   why: "γνῶτε καὶ ἴδετε: a command, not \"you know\" (as 23:23)."
@@ -2520,9 +2483,6 @@
 - word: "1kgdms.27.9#4"
   sense: land
   why: "ἔτυπτε τὴν γῆν: the land he raided, not the earth."
-- word: "1kgdms.27.10#7"
-  english: "whom"
-  why: "Ἐπὶ τίνα: the accusative of τίς after a preposition, \"whom\"."
 - word: "1kgdms.27.11#23"
   after: "[was]"
   why: "καὶ τόδε τὸ δικαίωμα αὐτοῦ: verbless."
@@ -2553,9 +2513,6 @@
 - word: "1kgdms.28.9#23"
   sense: land
   why: "ἐξωλέθρευσεν ... ἀπὸ τῆς γῆς: from the land, as 28:3."
-- word: "1kgdms.28.11#5"
-  english: "Whom"
-  why: "Τίνα ἀναγάγω: the accusative of τίς, \"Whom\"."
 - word: "1kgdms.28.14#16"
   after: "[one]"
   why: "οὗτος διπλοίδα ἀναβεβλημένος: οὗτος is the man (masculine), not \"this doublet\" (διπλοΐδα is feminine, the participle's object)."

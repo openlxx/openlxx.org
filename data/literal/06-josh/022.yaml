@@ -429,7 +429,7 @@
     - ["the gathering", 4, 5]
     - ["of [the] lord", 6]
     - ["says,", 2]
-    - ["Who", 7]
+    - ["What", 7]
     - ["[is]"]
     - ["this", 10]
     - ["trespass", [8, absorbed], [9, trespass, "πλημμέλεια"]]
@@ -548,12 +548,11 @@
 - verse: 20
   status: draft
   literal:
-    - ["Not", 1]
-    - ["behold", [2, behold]]
+    - ["Behold", [2, behold]]
     - ["Achar", [3, name, "Ἀχάρ"]]
     - ["the [one] of Zara", 4, [5, unrendered], 6]
     - ["to trespass", [7, trespass, "πλημμέλεια"]]
-    - ["trespassed", [8, trespass, "πλημμελέω"]]
+    - ["did not trespass", 1, [8, trespass, "πλημμελέω"]]
     - ["from", 9]
     - ["the anathema,", 10, [11, anathema, "ἀνάθεμα"]]
     - ["and", 12]

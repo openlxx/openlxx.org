@@ -344,8 +344,7 @@
     - ["[the]"]
     - ["lord", 12]
     - ["says,", 11]
-    - ["Not", 13]
-    - ["in", 14]
+    - ["In", 14]
     - ["that", 17]
     - ["day,", [15, absorbed], 16]
     - ["in", 18]
@@ -355,7 +354,7 @@
     - ["Israel", 24]
     - ["upon", 25]
     - ["peace,", 26]
-    - ["you will wake?", [27, wake, "ἐγείρω"]]
+    - ["will you not wake?", 13, [27, wake, "ἐγείρω"]]
 
 - verse: 15
   status: draft

@@ -346,7 +346,7 @@
   literal:
     - ["And", 1]
     - ["but", 3]
-    - ["you", 2]
+    - ["you,", 2]
     - ["write", [4, write-out, "ἀπογράφω"]]
     - ["them", 5]
     - ["out", {cont: 4}]

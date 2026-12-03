@@ -32,8 +32,7 @@
   status: draft
   literal:
     - ["he/she/it will not shout", 1, [2, shout, "κράζω"]]
-    - ["not even", 3]
-    - ["he/she/it will leave off,", [4, leave-off, "ἀνίημι"]]
+    - ["nor will he/she/it leave off,", [3, nor], [4, leave-off, "ἀνίημι"]]
     - ["not even", 5]
     - ["his/its", 10]
     - ["voice", [8, absorbed], 9]
@@ -440,6 +439,7 @@
   status: draft
   literal:
     - ["Who", 1]
+    - ["[is]"]
     - ["in", 2]
     - ["you", 3]
     - ["who", 4]
@@ -501,7 +501,6 @@
     - ["they did not know", 18, 19]
     - ["each", 20]
     - ["of them", 21]
-    - ["not even", 22]
-    - ["they put", 23]
+    - ["nor put", [22, nor], 23]
     - ["upon", 24]
     - ["soul.", 25]

@@ -286,6 +286,26 @@ describe("checkChapter", () => {
     expectProblem("holds none of its glosses", draft(swap(5, ["start", 4])));
   });
 
+  it("finds a multi-word gloss past a negation or a question's subject pronoun (#72 round 9)", () => {
+    // ἀρχή glossed "in beginning": "in not beginning" and "in you beginning" hold it
+    const two = parseGlosses(
+      glossEntries.map((f) =>
+        f.lemma === "ἀρχή"
+          ? glossesFrom(
+              `- {lemma: "ἀρχή", senses: [{sense: beginning, gloss: ["in beginning"], why: "w"}]}`
+            )[0]
+          : f
+      )
+    );
+    const with4 = (text: string) =>
+      draft([...goodLiteral.slice(0, 3), [text, 3, 4], ...goodLiteral.slice(6)]);
+    expect(check(verse(with4("in not [the] beginning")), two).errors).toEqual([]);
+    expect(check(verse(with4("in you [the] beginning")), two).errors).toEqual([]);
+    expect(check(verse(with4("in such [the] beginning")), two).errors.join("\n")).toContain(
+      "holds none of its glosses"
+    );
+  });
+
   const splitLiteral: Seg[] = [
     ["This", 1],
     ["[one]"],

@@ -86,22 +86,6 @@
 - word: "amos.2.11#18"
   subject: ""
   why: "μὴ οὐκ ἔστιν ταῦτα: ταῦτα is the subject; the rules added \"he/she/it\"."
-- verse: "amos.2.15"
-  why: "οὐδὲ ὁ ἱππεὺς οὐ μὴ σώσει: the doubled negation is one negation (nor will the horseman save his soul at all); \"not even the horseman will not save\" reverses it (rule fault: οὐδέ + subject + οὐ μή, as οὐδὲ μή is handled). The second οὐ is unrendered."
-  literal:
-    - ["and", 1]
-    - ["the archer", 2, [3, archer, "τοξότης"]]
-    - ["will not stand fast at all,", 4, 5, [6, stand-fast, "ὑφίστημι"]]
-    - ["and", 7]
-    - ["the keen", 8, [9, keen, "ὀξύς"]]
-    - ["to his", 12]
-    - ["feet", [10, absorbed], 11]
-    - ["will not be rescued at all,", 13, 14, [15, rescue, "διασῴζω"]]
-    - ["not even", 16]
-    - ["the horseman", 17, [18, horseman, "ἱππεύς"]]
-    - ["will save at all", [19, unrendered], [20, at-all], 21]
-    - ["his", 24]
-    - ["soul,", [22, absorbed], 23]
 - word: "amos.3.1#17"
   tag: "V-2AAI-1S"
   why: "ἧς ἀνήγαγον ἐκ γῆς Αἰγύπτου: the Lord speaks, which I led up."
@@ -383,9 +367,6 @@
 - word: "amos.9.12#13"
   english: "has been called upon"
   why: "ἐφ’ οὓς ἐπικέκληται τὸ ὄνομά μου: the name has been called upon them, passive; the sense's middle rule gave \"has called upon\" (the name calling). Acts 15:17 quotes it with the same verb."
-- word: "amos.9.15#12"
-  sense: any-longer
-  why: "οὐ μὴ ἐκσπασθῶσιν οὐκέτι: after the negation, \"any longer\"; \"not ... no longer\" would cancel."
 - word: "amos.2.10#17"
   sense: possess
   why: "τοῦ κατακληρονομῆσαι τὴν γῆν τῶν Ἀμορραίων: to take possession of the land, not to allot it."

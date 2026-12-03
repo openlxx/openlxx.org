@@ -136,8 +136,7 @@
     - ["of my", 8]
     - ["God", 7]
     - ["Most high?", 9]
-    - ["If", 10]
-    - ["I will overtake", [11, overtake, "καταλαμβάνω"]]
+    - ["Will I overtake", [10, question], [11, overtake, "καταλαμβάνω"]]
     - ["him", 12]
     - ["in", 13]
     - ["whole burnt offerings", [14, whole-burnt-offering, "ὁλοκαύτωμα"]]
@@ -148,10 +147,10 @@
 - verse: 7
   status: draft
   literal:
-    - ["If", 1]
+    - ["Will", [1, question], [2, welcome, "προσδέχομαι"]]
     - ["[the]"]
     - ["lord", 3]
-    - ["will welcome", [2, welcome, "προσδέχομαι"]]
+    - ["welcome", {cont: 2}]
     - ["in", 4]
     - ["thousands", 5]
     - ["of rams", [6, ram, "κριός"]]
@@ -160,8 +159,7 @@
     - ["myriads", 9]
     - ["of fat", [11, fat, "πίων"]]
     - ["torrents?", [10, torrent, "χείμαρρος"]]
-    - ["If", 12]
-    - ["I give", 13]
+    - ["Shall I give", [12, question], 13]
     - ["firstborn", 14]
     - ["my", 15]
     - ["of ungodliness,", 16]
@@ -243,9 +241,9 @@
 - verse: 11
   status: draft
   literal:
-    - ["If", 1]
+    - ["Will", [1, question], 2]
     - ["lawless", 5]
-    - ["will be justified", 2]
+    - ["be justified", {cont: 2}]
     - ["in", 3]
     - ["yoke,", 4]
     - ["and", 6]

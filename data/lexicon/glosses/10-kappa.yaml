@@ -2757,9 +2757,10 @@
 - lemma: "καταφεύγω"
   senses:
     - sense: take-refuge
+      intransitive: true
       verb: ["take refuge", "took refuge", "taken refuge"]
       gloss: ["take refuge", "took refuge", "taken refuge", "takes refuge", "taking refuge"]
-      why: "To flee for refuge (Genesis 19:20 τοῦ καταφυγεῖν με ἐκεῖ; Acts 14:6; Hebrews 6:18). \"Take refuge\" keeps it apart from φεύγω \"flee\"."
+      why: "To flee for refuge (Genesis 19:20 τοῦ καταφυγεῖν με ἐκεῖ; Acts 14:6; Hebrews 6:18). \"Take refuge\" keeps it apart from φεύγω \"flee\". Intransitive: it takes εἰς/πρός/ἐκεῖ, never an object (πρὸς σὲ κατέφυγον Psalm 142:9), so an accusative with its infinitive is the one fleeing (τοῦ καταφυγεῖν με ἐκεῖ; τοῦ καταφυγεῖν Ἐφράιμ Isaiah 17:3)."
 
 - lemma: "καταφθείρω"
   senses:
@@ -5558,7 +5559,7 @@
     - sense: be-lord
       genitive: "of"
       verb: ["be lord", "was lord", "been lord"]
-      gloss: ["be lord", "being lord", "is lord", "was lord", "been lord", "are lord", "were lord", "is not lord", "was not lord", "are not lord", "were not lord"]
+      gloss: ["be lord", "being lord", "is lord", "was lord", "been lord", "are lord", "were lord"]
       why: "To be lord, have dominion over (Genesis 3:16; Romans 6:9, 14). \"Be lord\" keeps its kinship with κύριος visible; the genitive of what is ruled takes \"of\"."
     - sense: lord-over
       verb: ["lord over", "lorded over", "lorded over"]

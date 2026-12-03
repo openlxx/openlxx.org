@@ -755,7 +755,7 @@
     - ["said,", 5]
     - ["Is", 8]
     - ["this", 7]
-    - ["not", 6]
+    - ["not", 6, {cont: 8}]
     - ["great", [10, attributive], 11]
     - ["Babylon", 9]
     - ["which", 12]

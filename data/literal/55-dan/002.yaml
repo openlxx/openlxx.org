@@ -204,9 +204,8 @@
   status: draft
   literal:
     - ["If", [1, if]]
-    - ["not", 2]
     - ["the dream", 3, [4, dream, "ἐνύπνιον"]]
-    - ["you report", [5, report, "ἀπαγγέλλω"]]
+    - ["you do not report", 2, [5, report, "ἀπαγγέλλω"]]
     - ["to me", 6]
     - ["upon", 7]
     - ["truth", 8]
@@ -377,7 +376,7 @@
     - ["Ruler", 5]
     - ["of the king,", 6, 7]
     - ["concerning", 8]
-    - ["who", 9]
+    - ["whom", 9]
     - ["is it decreed", [10, decree, "δογματίζω"]]
     - ["bitterly", 11]
     - ["from", [12, from]]

@@ -493,25 +493,6 @@
   why: "ὅτι gives the reason."
 
 # Hosea 14
-- verse: "hos.14.3"
-  why: "οὐκέτι μὴ εἴπωμεν: a first plural subjunctive after οὐκέτι μή is an emphatic future denial, not \"let us\"; the rules gave \"let us will no longer say at all\" (rule fault: the οὐ μή exception for \"let us\" does not cover οὐκέτι μή)."
-  literal:
-    - ["Assour", [1, name, "Ἀσσούρ"]]
-    - ["will not save at all", 2, 3, [4, save, "σῴζω"]]
-    - ["us,", 5]
-    - ["upon", 6]
-    - ["horse", [7, horse, "ἵππος"]]
-    - ["we will not go up;", 8, [9, go-up, "ἀναβαίνω"]]
-    - ["we will no longer say at all,", 10, [11, at-all], 12]
-    - ["Our", 14]
-    - ["gods,", 13]
-    - ["to the works", 15, 16]
-    - ["of our", 19]
-    - ["hands;", [17, absorbed], 18]
-    - ["the [one] in", 20, 21]
-    - ["you", 22]
-    - ["will have mercy on", [23, have-mercy, "ἐλεέω"]]
-    - ["orphan.", [24, orphan, "ὀρφανός"]]
 - word: "hos.14.4#3"
   tag: "N-APF"
   why: "τὰς κατοικίας αὐτῶν: the object, their dwellings; not \"the [ones] of their habitation\"."
@@ -534,22 +515,3 @@
 - word: "hos.12.5#10"
   english: "his/its"
   why: "μνημόσυνον αὐτοῦ: the rules gave \"its\" with no thing in the verse; the open form (was part of a pin for \"the the Lord\", now fixed by rule, integration pass 2026-11-29)."
-- verse: "hos.5.3"
-  why: "οὐκ ἄπεστιν: the rules put the negation inside the gloss \"is absent\" (\"is not absent\"), which the lint cannot match (rule fault: negation inside a \"be X\" gloss, as Prov 25:10). Otherwise as generated."
-  literal:
-    - ["I", 1]
-    - ["knew", 2]
-    - ["Ephraim,", [3, unrendered], 4]
-    - ["and", 5]
-    - ["Israel", 6]
-    - ["is", [8, be-absent, "ἄπειμι (I)"]]
-    - ["not", 7]
-    - ["absent", {cont: 8}]
-    - ["from", 9]
-    - ["me.", 10]
-    - ["Since", 11]
-    - ["now", 12]
-    - ["Ephraim", 14]
-    - ["committed fornication,", [13, commit-fornication, "ἐκπορνεύω"]]
-    - ["Israel", 16]
-    - ["was defiled.", [15, defile, "μιαίνω"]]

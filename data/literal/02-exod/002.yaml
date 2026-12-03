@@ -329,12 +329,11 @@
     - ["feared", 23]
     - ["and", 26]
     - ["said,", 27]
-    - ["If", 28]
+    - ["Has it come to be", [28, question], 31]
     - ["so", 29]
+    - ["visible", [30, visible, "ἐμφανής"]]
     - ["this", 34]
-    - ["utterance", [32, absorbed], 33]
-    - ["has come to be", 31]
-    - ["visible?", [30, visible, "ἐμφανής"]]
+    - ["utterance?", [32, absorbed], 33]
 
 - verse: 15
   status: draft

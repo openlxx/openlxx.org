@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you", 2]
+    - ["you,", 2]
     - ["bring near", [3, bring-near, "προσάγω"]]
     - ["to", [4, to]]
     - ["yourself", 5]
@@ -55,7 +55,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you", 2]
+    - ["you,", 2]
     - ["speak", [3, speak, "λαλέω"]]
     - ["to all", 4]
     - ["the wise", 5, 6]

@@ -18,10 +18,9 @@
   status: draft
   literal:
     - ["Lord,", 1]
-    - ["do not", 2]
     - ["to your", 5]
     - ["fury", [3, absorbed], [4, fury, "θυμός"]]
-    - ["reprove", [6, reprove, "ἐλέγχω"]]
+    - ["do not reprove", 2, [6, reprove, "ἐλέγχω"]]
     - ["me,", 7]
     - ["nor", 8]
     - ["with your", 11]

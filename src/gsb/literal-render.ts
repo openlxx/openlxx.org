@@ -184,6 +184,11 @@ function mergeRefs(a: Unit, b: Unit): Unit {
   });
 }
 
+/** A negation the rules or an override left unrendered (a doubled οὐ). */
+const unrendered = (x: Unit): boolean => u(x, "sense") === "unrendered";
+/** μή after an unrendered οὐ carries the "at all" alone. */
+const atAllIfDoubled = (ou: Unit, mh: Unit): Unit => (unrendered(ou) ? setSense(mh, "at-all") : mh);
+
 /** `merge-negation`: οὐ / μή (and οὐ μή) before a finite verb join the verb: "did not rain". */
 function mergeNegation(span0: Unit[]): Unit[] {
   let span = span0;
@@ -195,35 +200,91 @@ function mergeNegation(span0: Unit[]): Unit[] {
     const z = i + 2 < len ? span[i + 2] : false;
     let k: number | F;
     let kmv: [number, number, number] | F;
-    if (T(u(x, "yn-q"))) {
+    if (T(u(x, "neg-q"))) {
+      // (an οὐ-question's verb past a comma, the negation joined in mark-mh)
+      span = lsc(span, i, uPlus(x, { neg: true, question: true, "neg-q": false }));
+      i++;
+    } else if (T(u(x, "yn-q"))) {
       // μὴ φύλαξ τοῦ ἀδελφοῦ μού εἰμι ἐγώ; the question's verb comes up to its μή
       k = indexWhere(span, (w) => T(u(w, "yn-question")));
-      if (k !== false && k > i + 1) span = move(span, k, i + 1);
+      // μὴ ἡ ὁδός μου οὐ κατευθύνει; "does my way not go straight?": a οὐ
+      // before the verb comes with it
+      if (k !== false && k > i + 2 && lemmaIn(span[k - 1], "οὐ")) {
+        const verb = uPlus(mergeRefs(span[k - 1], span[k]), { neg: true });
+        span = [...take(span, i + 1), verb, ...span.slice(i + 1, k - 1), ...span.slice(k + 1)];
+      } else if (k !== false && k > i + 2 && lemmaIn(span[i + 1], "οὐ", "οὐχί")) {
+        // μὴ οὐχὶ τὸν οὐρανὸν ... ἐγὼ πληρῶ; "Do I not fill the heaven ...?"
+        const verb = uPlus(mergeRefs(setSense(span[i + 1], "not"), span[k]), { neg: true });
+        span = [...take(span, i + 1), verb, ...span.slice(i + 2, k), ...span.slice(k + 1)];
+      } else if (k !== false && k > i + 1) span = move(span, k, i + 1);
       i++;
     } else if (u(x, "sense") === "lest" || u(x, "sense") === "question") {
       i++;
-    } else if (T(u(x, "ou-q")) && (k = indexWhere(span, (w) => T(u(w, "yn-question")))) !== false) {
-      // οὐχ οὕτως ἐποίησαν ...; the question's place (an empty marker), then
-      // the verb with its "not", then the adverb (k before i: an earlier
-      // question in the span, 3 Kgdms 22:18)
-      if (i < k && k < i + 3) {
-        const marker: Unit = {
-          "supplied-piece": true,
-          "yn-q": true,
-          text: "",
-          refs: [],
-          helper: "",
-          post: "",
-          cap: false,
+    } else if (T(u(x, "ou-verbless"))) {
+      // οὐχὶ σκότος ἡ ἡμέρα; "[Is] not the day darkness?"
+      span = [
+        ...take(span, i),
+        uPlus(supplied(u(x, "ou-verbless") as string), {
+          cap: T(u(x, "cap")),
+          speech: T(u(x, "speech")),
           idx: u(x, "idx"),
           cl: u(x, "cl") as number,
-          "in-question": true,
-        };
-        const verb = uPlus(mergeRefs(x, listRef(span, k)), { neg: true });
-        const between = take(span.slice(i + 1), k - i - 1);
-        span = [...take(span, i), marker, verb, ...between, ...span.slice(k + 1)];
-        i += 2;
-      } else i++;
+        }),
+        uPlus(x, { cap: false, speech: false, "ou-verbless": false }),
+        ...span.slice(i + 1),
+      ];
+      i += 2;
+    } else if (
+      T(u(x, "ou-q")) &&
+      (k = indexWhere(span.slice(i), (w) => T(u(w, "yn-question")))) !== false
+    ) {
+      // οὐχ οὕτως ἐποίησαν ...; the question's place (an empty marker), then
+      // the verb with its "not", then the adverb; past more words the verb
+      // stays in its place (Οὐχὶ ἡ καρδία μου ἐπορεύθη "Did my heart not go")
+      k += i;
+      const marker: Unit = {
+        "supplied-piece": true,
+        "yn-q": true,
+        text: "",
+        refs: [],
+        helper: "",
+        post: "",
+        cap: false,
+        idx: u(x, "idx"),
+        cl: u(x, "cl") as number,
+        "in-question": true,
+      };
+      const vk = listRef(span, k);
+      const between0 = take(span.slice(i + 1), k - i - 1);
+      // (οὐκ ἰδοὺ ταῦτα γέγραπται; "behold, have these not been written?")
+      const idou = between0.length > 1 && is(between0[0], "INJ") ? [between0[0]] : [];
+      const between = between0.slice(idou.length);
+      // (εἰμί comes up: Οὐχὶ Κύριος ἐν ἡμῖν ἐστιν; "Is not [the] lord in us?",
+      // its punctuation staying in place)
+      const up = between.every((y) => is(y, "ADV") || lemmaIn(y, "ἄν")) || lemmaIn(vk, "εἰμί");
+      const vpost = u(vk, "post") as string;
+      const moved =
+        up && vpost !== "" && between.length > 0
+          ? [...between.slice(0, -1), uPlus(between[between.length - 1], { post: vpost })]
+          : between;
+      // (οὐχί with its verb is "not")
+      const neg = lemmaIn(x, "οὐχί") ? setSense(x, "not") : x;
+      const verb = uPlus(mergeRefs(neg, up && moved !== between ? uPlus(vk, { post: "" }) : vk), {
+        neg: true,
+        cap: false,
+        speech: false,
+      });
+      const lead = [
+        ...idou.map((y) => uPlus(y, { cap: T(u(x, "cap")), speech: T(u(x, "speech")) })),
+        uPlus(marker, {
+          cap: idou.length === 0 && T(u(x, "cap")),
+          speech: idou.length === 0 && T(u(x, "speech")),
+        }),
+      ];
+      span = up
+        ? [...take(span, i), ...lead, verb, ...moved, ...span.slice(k + 1)]
+        : [...take(span, i), ...lead, ...between, verb, ...span.slice(k + 1)];
+      i += 1 + lead.length;
     } else if (
       // οὐ μή σε ἐγκαταλείπω: the pronoun goes after the verb
       lemmaIn(x, "οὐ") &&
@@ -237,7 +298,10 @@ function mergeNegation(span0: Unit[]): Unit[] {
       const w = span[i + 3];
       span = [
         ...take(span, i),
-        uPlus(mergeRefs(x, mergeRefs(y as Unit, w)), { neg: true, "at-all": true }),
+        uPlus(mergeRefs(x, mergeRefs(atAllIfDoubled(x, y as Unit), w)), {
+          neg: !unrendered(x),
+          "at-all": true,
+        }),
         z,
         ...span.slice(i + 4),
       ];
@@ -245,19 +309,52 @@ function mergeNegation(span0: Unit[]): Unit[] {
     } else if (lemmaIn(x, "οὐ") && lemmaIn(y, "μή") && isFinite(z)) {
       span = [
         ...take(span, i),
-        uPlus(mergeRefs(x, mergeRefs(y as Unit, z as Unit)), { neg: true, "at-all": true }),
+        uPlus(mergeRefs(x, mergeRefs(atAllIfDoubled(x, y as Unit), z as Unit)), {
+          neg: !unrendered(x),
+          "at-all": true,
+        }),
         ...span.slice(i + 3),
       ];
       i++;
-    } else if (lemmaIn(x, "οὐκέτι") && lemmaIn(y, "μή") && isFinite(z)) {
-      // οὐκέτι μὴ λυτρώσηται "will no longer redeem at all"
+    } else if (
+      // οὐκ ἔτι μὴ ἀναβῇ "will not go up at all further": οὐ μή past ἔτι
+      lemmaIn(x, "οὐ") &&
+      lemmaIn(y, "ἔτι") &&
+      lemmaIn(z, "μή") &&
+      i + 3 < len &&
+      isFinite(span[i + 3])
+    ) {
       span = [
         ...take(span, i),
-        uPlus(mergeRefs(x, mergeRefs(setSense(y as Unit, "at-all"), z as Unit)), {
+        uPlus(mergeRefs(x, mergeRefs(z as Unit, span[i + 3])), { neg: true, "at-all": true }),
+        y as Unit,
+        ...span.slice(i + 4),
+      ];
+      i++;
+    } else if (
+      // οὐκέτι μὴ λυτρώσηται "will no longer redeem at all"; οὐκέτι οὐ μὴ
+      // ἐκλίπῃ (the doubled οὐ unrendered)
+      lemmaIn(x, "οὐκέτι") &&
+      u(x, "sense") !== "any-longer" &&
+      (lemmaIn(y, "μή")
+        ? isFinite(z)
+        : lemmaIn(y, "οὐ") &&
+          unrendered(y as Unit) &&
+          lemmaIn(z, "μή") &&
+          i + 3 < len &&
+          isFinite(span[i + 3]))
+    ) {
+      const ou = lemmaIn(y, "οὐ") ? (y as Unit) : false;
+      const mh = (ou ? z : y) as Unit;
+      const verb = span[ou ? i + 3 : i + 2];
+      const merged = mergeRefs(setSense(mh, "at-all"), verb);
+      span = [
+        ...take(span, i),
+        uPlus(mergeRefs(x, ou ? mergeRefs(ou, merged) : merged), {
           neg: true,
           "no-longer": true,
         }),
-        ...span.slice(i + 3),
+        ...span.slice(ou ? i + 4 : i + 3),
       ];
       i++;
     } else if (
@@ -294,10 +391,49 @@ function mergeNegation(span0: Unit[]): Unit[] {
         ...span.slice(v + 1),
       ];
       i++;
+    } else if (
+      // οὐδὲ ἤλπισαν "nor did they hope": an indicative with no subject
+      // stated in its clause takes "nor" and the question's order
+      lemmaIn(x, "οὐδέ") &&
+      !T(u(x, "sense")) &&
+      isFinite(y) &&
+      mood(y) === "I" &&
+      !lemmaIn(y, "εἰμί") &&
+      noPost(x) &&
+      // (no subject after it: a nominative, or a neuter that may be one and
+      // is no preposition's)
+      !span.slice(i + 2).some(
+        (w, j) =>
+          u(w, "cl") === u(y, "cl") &&
+          is(w, "N", "T", "A", "P", "D") &&
+          !isParticiple(w) &&
+          (caseOf(w) === "N" ||
+            (genOf(w) === "N" &&
+              caseOf(w) === "A" &&
+              !(() => {
+                for (let m = i + 1 + j; m > i + 1; m--) {
+                  const b = span[m];
+                  if (is(b, "PREP")) return true;
+                  if (!is(b, "T", "A", "D", "N")) return false;
+                }
+                return false;
+              })()))
+      )
+    ) {
+      span = [
+        ...take(span, i),
+        uPlus(mergeRefs(setSense(x, "nor"), y as Unit), { question: true, "nor-plain": true }),
+        ...span.slice(i + 2),
+      ];
+      i++;
     } else if (lemmaIn(x, "οὐ", "μή") && isFinite(y)) {
       span = [
         ...take(span, i),
-        uPlus(mergeRefs(x, y as Unit), { neg: true }),
+        // (οὐδὲν μὴ ποιήσωσιν: μή "at all" after a negative pronoun)
+        uPlus(
+          mergeRefs(x, y as Unit),
+          u(x, "sense") === "at-all" ? { "at-all": true } : { neg: !unrendered(x) }
+        ),
         ...span.slice(i + 2),
       ];
       i++;
@@ -316,10 +452,31 @@ function mergeNegation(span0: Unit[]): Unit[] {
       z &&
       isFinite(z) &&
       noPost(y) &&
-      ((is(y, "P", "F") && caseOf(y) !== "N" && (T(u(z, "prohibit")) || lemmaIn(x, "οὐ"))) ||
+      ((is(y, "P", "F") &&
+        caseOf(y) !== "N" &&
+        (T(u(z, "prohibit")) ||
+          T(u(z, "let-prohibit")) ||
+          lemmaIn(x, "οὐ") ||
+          // μή με ἀνελέτω "let him/her/it not slay me"; Μή σε σώσαι Κύριος
+          // "May [the] lord not save you"
+          (["M", "O"].includes(mood(z) as string) && tagField(tp(z), "person") === "3"))) ||
+        // μὴ ἀκύρους ποιήσῃς "do not make invalid"; μὴ πολὺς ἴσθι "do not be much"
+        (lemmaIn(x, "μή") &&
+          is(y, "A", "N") &&
+          ((T(u(z, "prohibit")) && caseOf(y) === "A") ||
+            (mood(z) === "M" && tagField(tp(z), "person") === "2"))) ||
+        // οὐκ ἂν ἀπέκτεινα "I would not have killed": past an unrendered ἄν
+        (lemmaIn(x, "οὐ") && lemmaIn(y, "ἄν") && u(y, "sense") === "unrendered") ||
+        // οὐ χρείαν ἔχομεν "we do not have need": an anarthrous object noun
+        (lemmaIn(x, "οὐ") && is(y, "N") && caseOf(y) === "A" && !T(u(y, "phrase"))) ||
         (is(y, "ADV") && !isInterrogative(y) && !lemmaIn(y, "οὐ", "μή", "ἄν", "ποτέ", "πώποτε")))
     ) {
-      span = [...take(span, i), uPlus(mergeRefs(x, z), { neg: true }), y, ...span.slice(i + 3)];
+      span = [
+        ...take(span, i),
+        uPlus(mergeRefs(x, z), { neg: !unrendered(x) }),
+        y,
+        ...span.slice(i + 3),
+      ];
       i++;
     } else if (
       // Εἰ μὴ αὐτὸς σὺ πορεύῃ "If you yourself do not go"
@@ -346,6 +503,37 @@ function mergeNegation(span0: Unit[]): Unit[] {
       (k = indexWhere(span.slice(i + 1), (w) => isFinite(w) && u(w, "cl") === u(x, "cl"))) !== false
     ) {
       span = moveLater(span, i, i + 1 + k);
+    } else if (
+      // Κύριε, μὴ τῷ θυμῷ σου ἐλέγξῃς με "lord, with your fury do not
+      // reprove me": the negation goes to its prohibition past the phrase
+      lemmaIn(x, "μή") &&
+      (k = indexWhere(span, (w) => T(u(w, "prohibit-far")) && u(w, "cl") === u(x, "cl"))) !==
+        false &&
+      k > i + 1
+    ) {
+      span = moveLater(span, i, k);
+    } else if (
+      // ἵνα μὴ πιόντες ἐπιλάθωνται "so that having drunk they may not
+      // forget", ἐὰν μὴ τὸ ἐνύπνιον ἀπαγγείλητε "if you do not report the
+      // dream": past a nominative participle or an object noun phrase, the
+      // negation is the verb's
+      lemmaIn(x, "μή") &&
+      i > 0 &&
+      lemmaIn(span[i - 1], "ἵνα", "ὅπως", "ἐάν", "ὅταν") &&
+      y &&
+      noPost(y) &&
+      ((isParticiple(y) && caseOf(y) === "N") || (is(y, "T", "N") && caseOf(y) === "A")) &&
+      (k = (() => {
+        for (let kk = i + 1; kk < len; kk++) {
+          const w = span[kk];
+          if (u(w, "cl") !== u(x, "cl") || isInfinitive(w) || lemmaIn(w, "καί")) return false;
+          if (isFinite(w)) return kk;
+          if (!noPost(w)) return false;
+        }
+        return false;
+      })()) !== false
+    ) {
+      span = moveLater(span, i, k);
     } else i++;
   }
   return span;
@@ -904,14 +1092,7 @@ function placeParticles(env: Env, span0: Unit[]): Unit[] {
         : 0;
     const nx = listRef(span, i + 1 + skip);
     const base =
-      is(x, "V") &&
-      !T(u(x, "let-rest")) &&
-      !T(u(x, "english")) &&
-      // (οὐ μὴ θανατώσῃ ἡμᾶς: "will not put to death at all us" keeps its order)
-      !T(u(x, "at-all")) &&
-      !T(u(x, "no-longer")) &&
-      !T(u(x, "nor")) &&
-      unitSense(env, x)
+      is(x, "V") && !T(u(x, "let-rest")) && !T(u(x, "english")) && unitSense(env, x)
         ? verbBase(unitSense(env, x))
         : false;
     const tail =
@@ -926,19 +1107,22 @@ function placeParticles(env: Env, span0: Unit[]): Unit[] {
       !T(u(nx, "inf-np")) &&
       u(nx, "role") !== "inf-subject"
     ) {
+      // οὐ μὴ καθελῶ αὐτούς "will not take them down at all": "at all" goes
+      // with the particle (not with "nor at all will")
+      const atAll = (T(u(x, "at-all")) || T(u(x, "no-longer"))) && !T(u(x, "nor"));
       const piece: Unit = {
         "tail-piece": true,
         n: u(x, "n"),
         refs: [],
         idx: u(x, "idx"),
-        text: tail,
+        text: atAll ? `${tail} at all` : tail,
         helper: "",
         post: "",
         cap: false,
       };
       span = [
         ...take(span, i),
-        uPlus(x, { "no-tail": true }),
+        uPlus(x, { "no-tail": true, ...(atAll ? { "at-all-after": true } : {}) }),
         ...take(span.slice(i + 1), skip + 1),
         piece,
         ...span.slice(i + 2 + skip),
@@ -981,12 +1165,32 @@ const supplied = (text: string): Unit => ({
   cap: false,
 });
 
+/** σὺ τίς εἶ; "who are you?": a pronoun before a nominative τίς goes after its εἰμί. */
+function whoAreYou(span: Unit[]): Unit[] {
+  const t = indexWhere(
+    span,
+    (y) => lemmaIn(y, "τίς") && caseOf(y) === "N" && T(u(y, "in-question"))
+  );
+  if (t === false || t === 0 || t + 1 >= span.length) return span;
+  const pr = span[t - 1];
+  const x = span[t + 1];
+  if (!(is(pr, "P") && caseOf(pr) === "N" && noPost(pr) && noPost(span[t]) && lemmaIn(x, "εἰμί")))
+    return span;
+  return [
+    ...take(span, t - 1),
+    uPlus(span[t], { cap: T(u(pr, "cap")) || T(u(span[t], "cap")), speech: T(u(pr, "speech")) }),
+    x,
+    uPlus(pr, { cap: false, speech: false }),
+    ...span.slice(t + 2),
+  ];
+}
+
 /**
  * `invert-questions`: in a question (Greek ;) an interrogative followed by
  * its verb inverts English-style: ποῦ εἶ "where are you".
  */
 function invertQuestions(span0: Unit[]): Unit[] {
-  const span = whoObjectAfter(span0);
+  const span = whoObjectAfter(whoAreYou(span0));
   const yn = indexWhere(span, (y) => T(u(y, "yn-q")));
   const q =
     yn !== false
@@ -1026,6 +1230,18 @@ function invertQuestions(span0: Unit[]): Unit[] {
   const x = span[vi];
   const between = take(span.slice(q + 1), k);
   if (T(u(x, "let-rest"))) return span;
+  // Τί ἐγένετο "What came to be": τί/τίς is the subject of γίνομαι
+  if (
+    yn === false &&
+    k === 0 &&
+    lemmaIn(span[q], "τίς") &&
+    !(q > 0 && is(span[q - 1], "PREP")) &&
+    // (τί is often tagged accusative; γίνομαι takes no object)
+    (caseOf(span[q]) === "N" || genOf(span[q]) === "N") &&
+    lemmaIn(x, "γίνομαι") &&
+    tagField(tp(x), "person") === "3"
+  )
+    return span;
   // (an unrendered ἄν between: πῶς ἂν κλέψαιμεν "how would we steal")
   if (between.every((y) => lemmaIn(y, "ἄν") && u(y, "sense") === "unrendered")) {
     return lsc(span, vi, uPlus(x, { question: true }));
@@ -1039,7 +1255,12 @@ function invertQuestions(span0: Unit[]): Unit[] {
     genOf(between[0]) === "N" &&
     // (also with its noun: Τί τὸ πρᾶγμα τοῦτο ἐποιήσατε "What [is] this matter you did")
     ((["1", "2"].includes(tagField(tp(x), "person") as string) &&
-      between.every((y) => is(y, "D", "T", "N") && agree(y, between[0]))) ||
+      between.every(
+        (y) =>
+          (is(y, "D", "T", "N") && agree(y, between[0])) ||
+          // (Τί τὸ ῥῆμα τοῦτο ὑμεῖς ποιεῖτε "What [is] this utterance you make")
+          (is(y, "P") && caseOf(y) === "N")
+      )) ||
       (T(u(x, "subj-moved")) && between.length > 1 && !lemmaIn(x, "εἰμί")))
   ) {
     return [...take(span, q + 1), supplied("[is]"), ...span.slice(q + 1)];
@@ -1060,8 +1281,9 @@ function invertQuestions(span0: Unit[]): Unit[] {
       idx: u(between[0], "idx"),
       helper: "",
       post: "",
-      cap: T(u(x, "cap")) || T(u(between[0], "cap")),
-      speech: T(u(x, "speech")) || T(u(between[0], "speech")),
+      cap: T(u(x, "cap")) || T(u(between[0], "cap")) || (q === yn && T(u(span[q], "cap"))),
+      speech:
+        T(u(x, "speech")) || T(u(between[0], "speech")) || (q === yn && T(u(span[q], "speech"))),
       greek: u(x, "greek") as string,
       verb: uPlus(x, { question: true }),
     };
@@ -1084,11 +1306,36 @@ function invertQuestions(span0: Unit[]): Unit[] {
   if (
     between.every(
       (y) =>
-        isNom(y, false) ||
+        // (a neuter before a first or second person verb is its object:
+        // Οὐ ταῦτα ἤκουσα "Did I not hear these")
+        (isNom(y, false) &&
+          !(
+            yn !== false &&
+            genOf(y) === "N" &&
+            ["1", "2"].includes(tagField(tp(x), "person") as string)
+          )) ||
+        // (a neuter subject of a yes/no question with a passive or εἰμί:
+        // οὐκ ἰδοὺ ταῦτα γέγραπται;)
+        (yn !== false &&
+          genOf(y) === "N" &&
+          is(y, "D", "T", "N", "A") &&
+          tagField(tp(x), "person") === "3" &&
+          (tagField(tp(x), "voice") === "P" || lemmaIn(x, "εἰμί", "γίνομαι"))) ||
         ["possessive", "attributive", "absorbed"].includes(u(y, "role") as string) ||
         T(u(y, "phrase")) ||
         (caseOf(y) === "G" && is(y, "N", "T"))
     ) ||
+    // τί ἡ ἠγαπημένη ἐν τῷ οἴκῳ μου ἐποίησεν; a subject with its phrase
+    (yn === false &&
+      isNom(between[0], false) &&
+      is(between[0], "T", "N") &&
+      between.every(
+        (y) =>
+          u(y, "cl") === u(x, "cl") &&
+          !isFinite(y) &&
+          !isParticiple(y) &&
+          !lemmaIn(y, ...CLAUSE_OPENERS)
+      )) ||
     // the whole subject phrase find-subjects moved there (not past a subordinator)
     (T(u(x, "subj-moved")) &&
       between.every((y) => u(y, "cl") === u(x, "cl") && !lemmaIn(y, ...CLAUSE_OPENERS)) &&
@@ -1155,6 +1402,11 @@ function invertQuestions(span0: Unit[]): Unit[] {
       ...span.slice(e),
     ];
   }
+  // a yes/no question past a phrase, a participle or a clause: the verb asks
+  // in its place (οὐκ ἐν τούτοις μοιχεύουσιν; "in these do they not commit
+  // adultery?")
+  if (yn !== false && between.length > 0 && !T(u(x, "subj-moved")))
+    return lsc(span, vi, uPlus(x, { question: true }));
   return span;
 }
 
@@ -1349,7 +1601,8 @@ function findSubjects(env: Env, span0: Unit[]): Unit[] {
     const inCl = (y: U): boolean => !!y && u(y, "cl") === cl;
     const person = tagField(tp(x0), "person");
     const number = tagField(tp(x0), "number");
-    const imper = mood(x0) === "M";
+    // (υἱέ, μή σε πλανήσωσιν ἄνδρες: a third person subjunctive command)
+    const imper = mood(x0) === "M" || T(u(x0, "let-prohibit"));
     const copula = lemmaIn(x0, "εἰμί", "γίνομαι");
     // The clause runs back to its opening word (inclusive: ὃ ἦν), a
     // conjunction or another finite verb (exclusive).
@@ -1648,9 +1901,30 @@ function findSubjects(env: Env, span0: Unit[]): Unit[] {
             !T(u(x, "yn-question")) &&
             // (οὐ μὴ ἀποστραφῶμεν "we will not turn back at all")
             !T(u(x, "at-all")) &&
+            !T(u(x, "no-longer")) &&
             !T(u(x, "nor")) &&
-            !spBefore.some((y) => lemmaIn(y, ...SUBORDINATORS)),
-          may: mood(x) === "S" && spBefore.some((y) => lemmaIn(y, "ἵνα", "ὅπως")),
+            // (within its own speech: οἵτινες εἶπαν Κληρονομήσωμεν "who
+            // said, Let us inherit")
+            !(
+              T(u(x, "speech"))
+                ? []
+                : spBefore.slice(spBefore.reduce((a, y, j) => (T(u(y, "speech")) ? j : a), 0))
+            ).some((y) => lemmaIn(y, ...SUBORDINATORS)) &&
+            // (τί ποιήσωμεν; "what shall we make?"; οὐκ οἴδαμεν τί
+            // λατρεύσωμεν "what we may serve": deliberative)
+            !spBefore.some((y) => isInterrogative(y) && u(y, "cl") === u(x, "cl")),
+          may:
+            mood(x) === "S" &&
+            (spBefore.some((y) => lemmaIn(y, "ἵνα", "ὅπως")) ||
+              (!T(u(x, "in-question")) &&
+                spBefore.some((y) => isInterrogative(y) && u(y, "cl") === u(x, "cl")))),
+          // (ἢ τί λαλήσωμεν; "or what shall we speak?": a deliberative
+          // subjunctive past the span's first question)
+          ...(mood(x) === "S" &&
+          T(u(x, "in-question")) &&
+          spBefore.some((y) => isInterrogative(y) && u(y, "cl") === u(x, "cl"))
+            ? { question: true }
+            : {}),
         })
       );
       i = vi + 1;
@@ -3126,6 +3400,9 @@ function verbEnglish(env: Env, x: Unit): VerbEnglish {
     return passive ? w(not, "to be", pp) : w(not, "to", head);
   };
   const baseForm = (): string => (passive ? w("be", pp) : w(head));
+  // (a doubled οὐ unrendered: οὐδὲ ἰατροὶ οὐ μὴ ἀναστήσουσιν "will raise at all")
+  const will = neg ? "will not" : "will";
+  const atAll = T(u(x, "at-all-after")) ? "" : " at all";
   // οὐδὲ μή / οὐ μή with a future indicative too
   if (T(u(x, "nor")) && (m === "I" || m === "S" || m === "O")) {
     return [
@@ -3134,10 +3411,10 @@ function verbEnglish(env: Env, x: Unit): VerbEnglish {
     ];
   }
   if (T(u(x, "no-longer"))) {
-    return [false, (passive ? w("will no longer be", pp) : w("will no longer", head)) + " at all"];
+    return [false, (passive ? w("will no longer be", pp) : w("will no longer", head)) + atAll];
   }
   if (T(u(x, "at-all")) && m === "I") {
-    return [false, (passive ? w("will not be", pp) : w("will not", head)) + " at all"];
+    return [false, (passive ? w(will, "be", pp) : w(will, head)) + atAll];
   }
   if (m === "P") return [false, participial()];
   if (m === "N") return [false, infinitival()];
@@ -3154,9 +3431,13 @@ function verbEnglish(env: Env, x: Unit): VerbEnglish {
         false,
         passive ? w("nor at all will", subj, "be", pp) : w("nor at all will", subj, head),
       ];
-    if (T(u(x, "at-all")))
-      return [false, (passive ? w("will not be", pp) : w("will not", head)) + " at all"];
+    if (T(u(x, "at-all"))) return [false, (passive ? w(will, "be", pp) : w(will, head)) + atAll];
     if (neg && T(u(x, "hortatory"))) return [false, w("not", head)];
+    // υἱέ, μή σε πλανήσωσιν "son, let them not lead you astray"
+    if (T(u(x, "let-prohibit"))) {
+      if (T(u(x, "let-rest"))) return ["let", passive ? w("be", pp) : w(head)];
+      return ["let", passive ? w(not, "be", pp) : w(not, head)];
+    }
     if (T(u(x, "would")) && m === "O")
       return [false, passive ? w("would", not, "be", pp) : w("would", not, head)];
     if (T(u(x, "may")) || m === "O")
@@ -3167,7 +3448,9 @@ function verbEnglish(env: Env, x: Unit): VerbEnglish {
     }
     // ἐὰν μὴ ᾖ "if he/she/it not be" (a prohibition stays "do not be")
     if (be && neg && !T(u(x, "prohibit"))) return [false, w("not", head)];
-    return [false, passive ? w(not, "be", pp) : w(neg ? "do not" : false, head)];
+    // (μὴ πτοηθῆτε "do not be terrified": a passive prohibition takes "do")
+    const doNot = neg ? "do not" : false;
+    return [false, passive ? w(T(u(x, "prohibit")) ? doNot : not, "be", pp) : w(doNot, head)];
   }
   if (T(u(x, "would"))) {
     // ἄν + past indicative: "would have sent", "would be sending"
@@ -3290,7 +3573,14 @@ function unitEnglish(env: Env, x: Unit): string | VerbEnglish {
   if (is(x, "R"))
     return lemmaIn(x, "ὅς") && T(u(x, "person-ante")) ? (caseOf(x) === "N" ? "who" : "whom") : g1;
   if (is(x, "I"))
-    return lemmaIn(x, "τίς") && sense.sense === "who" ? (genOf(x) === "N" ? "what" : "who") : g1;
+    // (τίνα, ἐπὶ τίνα "upon whom", τίνι "to whom"; τίς of a thing "what")
+    return lemmaIn(x, "τίς") && sense.sense === "who"
+      ? genOf(x) === "N" || T(u(x, "tis-what"))
+        ? "what"
+        : caseOf(x) === "N"
+          ? "who"
+          : "whom"
+      : g1;
   if (is(x, "A")) {
     const degree = tagField(tp(x), "degree");
     // (a gloss already superlative, "most high" or πλεῖστα "most", is not doubled)
@@ -3486,6 +3776,14 @@ function spanToSegments(env: Env, span0: Unit[], spanCap: boolean): Seg[] {
         // ποῦ εἶ: "where are you" (auxiliary, subject, rest)
         if (T(u(x, "question"))) {
           const ar = splitFirst(rest);
+          if (T(u(x, "nor-plain"))) {
+            // "nor did they hope"; with no pronoun subject "nor hoped"
+            if (typeof subj === "string" && subj !== "")
+              return [mk(compose(nonEmpty(["nor", ar[0], subj, ar[1]]).join(" "), false), refs)];
+            const plain = unitEnglish(env, uPlus(x, { question: false }));
+            const pr = Array.isArray(plain) ? plain[1] : plain;
+            return [mk(compose("nor " + pr, false), refs)];
+          }
           return [mk(compose(nonEmpty([ar[0], subj, ar[1]]).join(" "), false), refs)];
         }
         if (lead === "let") {
@@ -4173,11 +4471,28 @@ function supplyCopula(env: Env, span: Unit[]): Unit[] {
       const y = at(k + 1);
       if (!y || T(u(y, "supplied-piece"))) continue;
       const pron = is(y, "P") && caseOf(y) === "N";
+      // τίς ὠφελία ἐν τῷ αἵματί μου; "What benefit [is] in my blood?": τίς
+      // with its noun
+      if (
+        lemmaIn(x, "τίς") &&
+        is(y, "N") &&
+        inCl(y) &&
+        noPost(x) &&
+        caseOf(y) === caseOf(x) &&
+        numOf(y) === numOf(x) &&
+        // (τίς is one form for masculine and feminine)
+        (genOf(y) === "N") === (genOf(x) === "N") &&
+        !isPersonNoun(env, y)
+      ) {
+        if (inCl(at(k + 2)) || !noPost(y)) add(k + 2, "3", numberOf(y), false);
+        continue;
+      }
       if (
         (inCl(y) &&
           (nominativeStart(env, y, span) ||
             pron ||
-            (is(y, "PREP") && lemmaIn(x, "ποῦ")) ||
+            // (Τίς ἐν τῇ αὐλῇ; "Who [is] in the court?")
+            is(y, "PREP") ||
             (is(y, "P") && caseOf(y) === "D" && !lemmaIn(x, "ποῦ")))) ||
         lemmaIn(y, "ὡς", "ὥσπερ")
       ) {

@@ -468,9 +468,8 @@
     - ["you had kept", [15, keep-alive, "ζωογονέω"]]
     - ["them", 16]
     - ["alive,", {cont: 15}]
-    - ["not", 17]
-    - ["I would have killed", [18, unrendered], [19, kill, "ἀποκτείνω"]]
-    - ["you.", 20]
+    - ["I would not have killed", 17, [19, kill, "ἀποκτείνω"]]
+    - ["you.", [18, unrendered], 20]
 
 - verse: 20
   status: draft

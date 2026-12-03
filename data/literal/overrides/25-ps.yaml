@@ -942,42 +942,9 @@
 - word: "ps.59.9#5"
   sense: mine
   why: "ἐμός ἐστιν Μανασσή: as 59:9#1."
-- verse: "ps.59.12"
-  why: "οὐχὶ σύ ...; a verbless question expecting yes, \"[are] not you\" (as 4 Kingdoms 16:19); the rule rendered οὐχί \"No\". The second οὐχί is inverted by rule but kept sense no (a lint error); sense not with a word override broke the inversion."
-  literal:
-    - ["[Are]"]
-    - ["not", [1, not]]
-    - ["you,", 2]
-    - ["God,", [3, unrendered], 4]
-    - ["having thrust", [5, attributive], [6, thrust-away, "ἀπωθέω"]]
-    - ["us", 7]
-    - ["away?", {cont: 6}]
-    - ["And", 8]
-    - ["will you not go forth,", [9, not], [10, go-forth, "ἐξέρχομαι"]]
-    - ["God,", [11, unrendered], 12]
-    - ["in", 13]
-    - ["our", 16]
-    - ["powers?", [14, absorbed], 15]
 - word: "ps.60.8#11"
   english: "his/its"
   why: "ἀλήθειαν αὐτοῦ: the king's or God's truth, not the mercy's; open form."
-- verse: "ps.60.9"
-  why: "ψαλῶ τῷ ὀνόματί σου: praise to God's name (sense sing-praise; \"pluck with your name\" made the name the instrument). τοῦ ἀποδοῦναί με: με is the infinitive's subject; \"of repaying me\" made it the one repaid. Written as the gerund rule writes it (Lev 4:3), \"of my repaying\"."
-  literal:
-    - ["So", 1]
-    - ["I will sing praise", [2, sing-praise, "ψάλλω"]]
-    - ["to your", 5]
-    - ["name", [3, absorbed], 4]
-    - ["into", 6]
-    - ["the age", 7, 8]
-    - ["of the age,", 9, 10]
-    - ["of my", [11, infinitive], 13]
-    - ["repaying", 12]
-    - ["my", 16]
-    - ["vows", [14, absorbed], [15, vow, "εὐχή"]]
-    - ["day", 17]
-    - ["out of", 18]
-    - ["day.", 19]
 - word: "ps.61.2#1"
   sense: not
   why: "Οὐχὶ τῷ θεῷ ὑποταγήσεται ...; a question expecting yes; \"No\" turned it into a refusal."
@@ -1140,12 +1107,6 @@
 - word: "ps.29.6#1"
   sense: because
   why: "ὅτι gives the reason."
-- word: "ps.29.10#1"
-  english: "What"
-  why: "τίς ὠφελία: τίς of a thing is \"what\" (as Job 27:8)."
-- word: "ps.29.10#2"
-  after: "[is]"
-  why: "τίς ὠφελία ἐν τῷ αἵματί μου: the verbless question does not read without a verb."
 - word: "ps.29.12#10"
   sense: sackcloth
   why: "διέρρηξας τὸν σάκκον μου ... περιέζωσάς με: the mourning sackcloth worn, not a bag."
@@ -2736,15 +2697,6 @@
   english: "his/its"
   why: "τὸ ὄνομα αὐτοῦ: the Lord's name, not the people's (\"its\"); open form."
 # Psalms 37-42
-- word: "ps.37.2#2"
-  english: "do not"
-  why: "μὴ τῷ θυμῷ σου ἐλέγξῃς με: a prohibition with words between μή and the subjunctive; the rule read \"not ... you reprove me\" as a statement (rule fault: μή + phrase + 2nd person subjunctive)."
-- word: "ps.37.2#6"
-  subject: ""
-  why: "Prohibition (#2): no subject pronoun."
-- word: "ps.37.2#12"
-  subject: ""
-  why: "μηδὲ τῇ ὀργῇ σου παιδεύσῃς με: the prohibition continued (#2)."
 - word: "ps.37.3#1"
   sense: because
   why: "ὅτι gives the reason for the plea of 37:2."
@@ -2790,9 +2742,6 @@
 - word: "ps.37.21#9"
   tag: "V-IAI-1S"
   why: "ἐπεὶ κατεδίωκον δικαιοσύνην: the psalmist pursued righteousness and is repaid evil for good; first singular, not the enemies (person-unsure form)."
-- word: "ps.38.5#13"
-  english: "what"
-  why: "τὸν ἀριθμὸν τῶν ἡμερῶν μου τίς ἐστιν: τίς agrees with ἀριθμός, a thing: \"what\", not \"who\"."
 - word: "ps.38.6#9"
   after: "[is]"
   why: "ἡ ὑπόστασίς μου ὡσεὶ οὐδέν: verbless; does not read without it."
@@ -2804,10 +2753,8 @@
   why: "τὰ σύμπαντα ματαιότης: verbless; \"the all together vanity\" does not read."
 - word: "ps.38.7#14"
   tag: "I-DSM"
-  english: "to whom"
   why: "τίνι συνάξει αὐτά: for whom he gathers his treasure, a person; the neuter reading gave \"to what\"."
 - word: "ps.38.8#3"
-  english: "what"
   after: "[is]"
   why: "τίς ἡ ὑπομονή μου; a verbless question about a thing: \"what [is] my endurance?\"; the τί/τίνος rule does not cover τίς."
 - word: "ps.38.8#7"
@@ -3562,9 +3509,6 @@
 - word: "ps.82.9#3"
   sense: also
   why: "καὶ γὰρ καὶ Ἀσσούρ: the second καί adds, \"also Asshur\"."
-- word: "ps.82.13#3"
-  english: "Let us inherit"
-  why: "Κληρονομήσωμεν: hortatory first plural subjunctive opening speech; the rules took the clause as inside the relative οἵτινες and gave no \"let us\"."
 - word: "ps.82.15#4"
   subject: ""
   why: "ὃ διαφλέξει: the relative is the subject."
@@ -4048,9 +3992,6 @@
     - ["his", 15]
     - ["hands", [13, absorbed], 14]
     - ["formed.", [16, form, "πλάσσω"]]
-- word: "ps.94.8#8"
-  subject: ""
-  why: "μὴ σκληρύνητε: a prohibition in the main clause after the ἐάν clause, \"do not harden\"; the rules gave \"you do not harden\", a statement."
 - word: "ps.95.4#2"
   after: "[is]"
   why: "ὅτι μέγας Κύριος: verbless."
@@ -4225,21 +4166,6 @@
 - word: "ps.52.4#10"
   subject: "[there]"
   why: "οὐκ ἔστιν ἕως ἑνός: existential, \"[there] is not up to one\"."
-- verse: "ps.52.5"
-  why: "οὐχὶ γνώσονται πάντες οἱ ἐργαζόμενοι τὴν ἀνομίαν: τὴν ἀνομίαν is the participle's object; the moved subject left it after the verb (\"not know the lawlessness\", wrong case role), and οὐχί needs its sense not. Written by the rules otherwise."
-  literal:
-    - ["Will", 2]
-    - ["all", 3]
-    - ["the [ones] working", 4, 5]
-    - ["the lawlessness", 6, 7]
-    - ["not know,", [1, not], {cont: 2}]
-    - ["the [ones] eating", 8, 9]
-    - ["my", 12]
-    - ["people", [10, absorbed], 11]
-    - ["with eating", 13]
-    - ["of bread?", 14]
-    - ["God", [15, unrendered], 16]
-    - ["they did not call upon.", 17, [18, call-upon, "ἐπικαλέω"]]
 - word: "ps.52.6#4"
   lemma: "οὗ"
   tag: "ADV"

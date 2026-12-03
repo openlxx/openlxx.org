@@ -623,7 +623,7 @@
   status: draft
   literal:
     - ["Or", 1]
-    - ["you do not know", 2, 3]
+    - ["do you not know", 2, 3]
     - ["the wickedness", 4, 5]
     - ["of Abenner", [6, name, "Ἀβεννήρ"]]
     - ["son", 7]
@@ -850,12 +850,12 @@
     - ["Abenner", [6, name, "Ἀβεννήρ"]]
     - ["and", 7]
     - ["said,", 8]
-    - ["If", 9]
+    - ["Will", [9, question], 14]
+    - ["Abenner", [15, name, "Ἀβεννήρ"]]
+    - ["die", {cont: 14}]
     - ["according to", 10]
     - ["the death", 11, 12]
-    - ["of Nabal", [13, name, "Ναβάλ"]]
-    - ["Abenner", [15, name, "Ἀβεννήρ"]]
-    - ["will die?", 14]
+    - ["of Nabal?", [13, name, "Ναβάλ"]]
 
 - verse: 34
   status: draft

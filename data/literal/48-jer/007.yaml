@@ -340,11 +340,10 @@
   status: draft
   literal:
     - ["Or", 1]
-    - ["you do not see", 2, [3, see, "ὁράω"]]
+    - ["do you not see", 2, [3, see, "ὁράω"]]
     - ["what", 4]
-    - ["do", [6, do]]
     - ["they", 5]
-    - ["do", {cont: 6}]
+    - ["do", [6, do]]
     - ["in", 7]
     - ["the cities", 8, 9]
     - ["of Ioudas", 10]
@@ -606,8 +605,7 @@
     - ["did not hear", 11, 12]
     - ["the voice", 13, 14]
     - ["of [the] lord", 15]
-    - ["not even", 16]
-    - ["received", 17]
+    - ["nor received", [16, nor], 17]
     - ["discipline;", 18]
     - ["the faith", 20, 21]
     - ["failed", [19, fail, "ἐκλείπω"]]

@@ -252,9 +252,9 @@
 - verse: 10
   status: draft
   literal:
-    - ["Not", 1]
+    - ["Did", [3, fence-around, "περιφράσσω"]]
     - ["you", 2]
-    - ["fenced around", [3, fence-around, "περιφράσσω"]]
+    - ["not fence around", 1, {cont: 3}]
     - ["the [things] outside", 4, 5]
     - ["of him/it", 6]
     - ["and", 7]

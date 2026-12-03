@@ -209,8 +209,9 @@
 - verse: 8
   status: draft
   literal:
-    - ["Human", 1, 3]
-    - ["will supplant", [2, supplant, "πτερνίζω"]]
+    - ["Will", 1, [2, supplant, "πτερνίζω"]]
+    - ["human", 3]
+    - ["supplant", {cont: 2}]
     - ["God?", 4]
     - ["Since", 5]
     - ["you", 6]

@@ -1688,7 +1688,8 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       (() => {
         for (let k = i - 1; ; k--) {
           const y = at(k);
-          if (!y || !noPost(y)) return false;
+          // (not past ἀλλά: οὐ μὴν δὲ ἀλλὰ μηδεὶς πεποιθέτω "let no one rely")
+          if (!y || !noPost(y) || lemmaIn(y, "ἀλλά")) return false;
           if (lemmaIn(y, "οὐ", "μή", "οὐδέ", "μηδέ")) return true;
         }
       })()
@@ -1699,6 +1700,62 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
     if (lemmaIn(x, "οὐδείς", "οὐθείς", "μηδείς") && !T(u(at(i), "sense")) && genOf(x) !== false) {
       const s = genOf(x) === "N" ? "nothing" : "no-one";
       if (senseOf(env, lemma(x), s)) v[i] = setSense(x, s);
+    }
+  }
+  // οὐδὲ ἰατροὶ οὐ μὴ ἀναστήσουσιν "not even physicians will raise at all",
+  // οὐδεὶς οὐ μὴ ἐξέληται, οὐκέτι οὐ μὴ ἐκλίπῃ: a οὐ after an earlier
+  // negative word of its stretch, with no verb, relative or καί between, is
+  // unrendered (the Greek doubles the negation; English "not ... not" would
+  // cancel it). οὐκέτι after a negation in its stretch is "any longer" (ὁ
+  // ὑετὸς οὐκ ἔσταξεν οὐκέτι "the rain did not drip any longer").
+  const NEG_FIRST = [
+    "οὐδέ",
+    "μηδέ",
+    "οὔτε",
+    "μήτε",
+    "οὐδείς",
+    "οὐθείς",
+    "μηδείς",
+    "οὐκέτι",
+    "μηκέτι",
+  ];
+  const negBefore = (i: number, words: readonly string[], blockVerb: boolean): boolean => {
+    for (let k = i - 1; ; k--) {
+      const y = at(k);
+      if (!y || !noPost(y)) return false;
+      if (lemmaIn(y, ...words)) {
+        // (not an οὐδείς an override made "anything"; nor οὐδέ joining two
+        // phrases under the one negation: τόκον οὐδὲ πλεονασμὸν οὐκ ἔλαβεν
+        // "interest nor increment he did not take")
+        const yb = at(k - 1);
+        return !(
+          ["anyone", "anything"].includes(u(y, "sense") as string) ||
+          (lemmaIn(y, "οὐδέ", "μηδέ", "οὔτε", "μήτε") &&
+            !!yb &&
+            noPost(yb) &&
+            is(yb, "N", "A", "P", "D") &&
+            !isParticiple(yb))
+        );
+      }
+      if (
+        is(y, "R") ||
+        lemmaIn(y, "καί", "ἀλλά", "ἤ", ...MH_SUBORDINATORS) ||
+        (blockVerb && isFinite(y))
+      ) {
+        return false;
+      }
+    }
+  };
+  for (let i = 0; i < n; i++) {
+    const x = at(i) as Unit;
+    if (T(u(x, "sense"))) continue;
+    if (lemmaIn(x, "οὐ") && negBefore(i, NEG_FIRST, true)) v[i] = setSense(x, "unrendered");
+    else if (
+      lemmaIn(x, "οὐκέτι") &&
+      senseOf(env, "οὐκέτι", "any-longer") &&
+      negBefore(i, ["οὐ", "μή", "οὐχί", ...NEG_FIRST], false)
+    ) {
+      v[i] = setSense(x, "any-longer");
     }
   }
   // ἄν with a past indicative is unreal, "would have"; with an optative
@@ -4173,7 +4230,22 @@ function markGenitiveAbsolutes(env: Env, units: Unit[]): Unit[] {
       !noPost(b) ||
       lemmaIn(b, "ἵνα", "ὅπως", "ἐάν", "ὅταν", "εἰ", "ὅτι", "διότι", "ἐπεί", "ὥστε", "ὡς") ||
       (is(b, "CONJ") && !(lemmaIn(b, "καί", "ἤ") && !!at(bk - 1) && caseOf(at(bk - 1)) === "G")) ||
-      (isFinite(b) && field(unitSense(env, b), "genitive") === false);
+      // (not after εἰμί/γίνομαι with its subject before it, whose genitive
+      // is a predicate: τὸ πνεῦμά μου ... ἐγένετο ἐρίθου ἐγγιζούσης "came to
+      // be of spinner drawing near"; καὶ ἐγένετο τῆς κιβωτοῦ εἰσπορευομένης
+      // stays a genitive absolute)
+      (isFinite(b) &&
+        field(unitSense(env, b), "genitive") === false &&
+        !(
+          lemmaIn(b, "εἰμί", "γίνομαι") &&
+          (() => {
+            for (let k = bk - 1; ; k--) {
+              const y = at(k);
+              if (!y || !noPost(y)) return false;
+              if (caseOf(y) === "N" && is(y, "N", "P", "D")) return true;
+            }
+          })()
+        ));
     if (
       !h ||
       is(h, "T") ||
@@ -4346,29 +4418,138 @@ function markMh(env: Env, units: Unit[]): Unit[] {
     const x = at(i) as Unit;
     const p = prevWord(i);
     const nx = at(i + 1);
+    let kf: number | F;
+    // τίς ἡ λύσις τοῦ λόγου τούτου; "what [is] the untying of this word?",
+    // τίνα ἀπόκρισιν "what response": τίς with a thing is "what" (its noun
+    // after it, past a possessive; with εἰμί also before it, τὸν ἀριθμὸν ...
+    // τίς ἐστιν); τίνα ἐστίν is a neuter plural, "what"
+    if (lemmaIn(x, "τίς") && is(x, "I") && genOf(x) !== "N") {
+      const isNoun = (y: U): boolean =>
+        is(y, "N") && caseOf(y) === caseOf(x) && numOf(y) === numOf(x) && genOf(y) !== "N";
+      let m = i + 1;
+      while (
+        at(m) &&
+        m <= i + 2 &&
+        (lemmaIn(at(m), ...POSTPOSITIVE) || (is(at(m), "P") && caseOf(at(m)) === "G"))
+      )
+        m++;
+      const be = lemmaIn(at(m), "εἰμί");
+      if (be) m++;
+      const head = (() => {
+        if (isNoun(at(m)) && !be) return at(m);
+        if (is(at(m), "T") && caseOf(at(m)) === caseOf(x) && isNoun(at(m + 1))) return at(m + 1);
+        if (!be || caseOf(x) !== "N") return false;
+        for (let b = i - 1; b >= i - 8; b--) {
+          const y = at(b);
+          if (!y || isStrongStop(u(y, "post") as string) || isFinite(y)) return false;
+          if (is(y, "N") && genOf(y) !== "N" && numOf(y) === numOf(x) && is(at(b - 1), "T"))
+            return y;
+        }
+        return false;
+      })();
+      if ((head && !isPersonNoun(env, head)) || (be && caseOf(x) === "A"))
+        v[i] = uPlus(x, { "tis-what": true });
+    }
+    // Καὶ σὺ σύνταξον "And you, direct": σύ before its imperative is an
+    // address; without the comma it reads as a statement
+    if (
+      lemmaIn(x, "σύ") &&
+      is(x, "P") &&
+      caseOf(x) === "N" &&
+      noPost(x) &&
+      // (not in a relative, subordinate or negated clause: ὃν ὑμεῖς φοβεῖσθε)
+      !(
+        p &&
+        (is(p, "R") ||
+          isInterrogative(p) ||
+          lemmaIn(p, ...MH_SUBORDINATORS, "ὡς", "καθώς", "οὐ", "μή"))
+      ) &&
+      !T(u(x, "english")) &&
+      (() => {
+        for (let k = i + 1; k <= i + 4; k++) {
+          const y = at(k);
+          if (!y) return false;
+          // (an imperative no indicative shares a form with: not the present
+          // second plural, ὑμεῖς βλέπετε "you see")
+          if (isFinite(y))
+            return (
+              mood(y) === "M" &&
+              tagField(tp(y), "person") === "2" &&
+              (tagField(tp(y), "tense") !== "P" || tagField(tp(y), "number") === "S")
+            );
+          if (
+            !noPost(y) ||
+            !(lemmaIn(y, ...POSTPOSITIVE) || (is(y, "T", "N", "A", "P") && caseOf(y) !== "N"))
+          )
+            return false;
+        }
+        return false;
+      })()
+    ) {
+      v[i] = uPlus(x, { english: "you," });
+    }
     if (lemmaIn(x, "μή") && !T(u(x, "sense"))) {
+      // (past a postpositive: μὴ γὰρ εἴπῃς "for do not say")
+      let ni = i + 1;
+      while (at(ni) && lemmaIn(at(ni), ...POSTPOSITIVE)) ni++;
+      const nx = at(ni);
+      const nx2 = at(ni + 1);
       const sub =
         (p &&
           (lemmaIn(p, ...MH_SUBORDINATORS) ||
             is(p, "T", "R") ||
-            // οὐ μή, οὐδὲ μή, οὔτε μή: the emphatic negation
-            lemmaIn(p, "οὐ", "οὐδέ", "οὔτε", "οὐκέτι"))) ||
-        // a subordinator earlier in the sentence (not before direct speech)
-        backFind(i, (y) =>
-          lemmaIn(y, "ἐάν", "ἵνα", "ὅπως", "ὅταν", "ἄν") ? true : T(u(y, "speech")) ? "stop" : false
-        );
+            // οὐ μή, οὐδὲ μή, οὔτε μή: the emphatic negation (also οὐκ ἔτι μή)
+            lemmaIn(p, "οὐ", "οὐδέ", "οὔτε", "οὐκέτι") ||
+            (lemmaIn(p, "ἔτι") && lemmaIn(at(i - 2), "οὐ")))) ||
+        // a subordinator earlier in the sentence (not before direct speech;
+        // a conditional or temporal clause closes at a comma: ἐὰν πέσῃ ὁ
+        // ἐχθρός σου, μὴ ἐπιχαρῇς "do not gloat")
+        // a relative earlier in its clause too: ἥτις κατὰ ταῦτα μὴ ποιήσῃ)
+        (() => {
+          let comma = false;
+          let verb = false;
+          for (let k = i - 1; ; k--) {
+            const y = at(k);
+            if (!y || isStrongStop(u(y, "post") as string)) return false;
+            // (a part opening with καί, ἤ or δέ goes on with the clause: ἐὰν
+            // ..., καὶ μὴ καλύψῃ "and do not cover")
+            if (
+              (u(y, "post") as string).includes(",") &&
+              !lemmaIn(at(k + 1), "καί", "ἤ", "οὐδέ", "μηδέ") &&
+              !lemmaIn(at(k + 2), "δέ")
+            )
+              comma = true;
+            if (lemmaIn(y, "ἐάν", "ὅταν", "ἄν")) return !comma;
+            if (lemmaIn(y, "ἵνα", "ὅπως")) return true;
+            if (is(y, "R") && !verb && !comma) return true;
+            if (isFinite(y)) verb = true;
+            if (T(u(y, "speech"))) return false;
+          }
+        })();
       let kq: number | F;
+      const person = (y: U): string | F => tagField(tp(y), "person");
       if (lemmaIn(nx, "ποτέ")) lest(i, x);
-      else if (sub) {
+      else if (
+        // οὐδὲν μὴ ποιήσωσιν "nothing will they make at all": μή after a
+        // negative pronoun doubles it, as οὐ μή
+        p &&
+        lemmaIn(p, "οὐδείς", "οὐθείς", "μηδείς") &&
+        isFinite(nx) &&
+        (mood(nx) === "S" || tagField(tp(nx), "tense") === "F")
+      ) {
+        v[i] = setSense(x, "at-all");
+      } else if (sub) {
         // stays "not"
       } else if (
         // πρόσεχε σεαυτῷ μὴ ἐπιλάθῃ "give heed ... lest you forget"
         isFinite(nx) &&
         mood(nx) === "S" &&
         senseOf(env, "μή", "lest") &&
-        backFind(
-          i,
-          (y) => isFinite(y) && mood(y) === "M" && lemmaIn(y, "προσέχω", "φυλάσσω", "ὁράω", "βλέπω")
+        // (not past a καί: φύλαξαι δὴ καὶ μὴ πίῃς "and do not drink")
+        backFind(i, (y) =>
+          lemmaIn(y, "καί")
+            ? "stop"
+            : isFinite(y) && mood(y) === "M" && lemmaIn(y, "προσέχω", "φυλάσσω", "ὁράω", "βλέπω")
         )
       ) {
         lest(i, x);
@@ -4383,8 +4564,23 @@ function markMh(env: Env, units: Unit[]): Unit[] {
           T(u(x, "speech")) &&
           isFinite(nx) &&
           mood(nx) === "S" &&
-          tagField(tp(nx), "person") === "2" &&
+          person(nx) === "2" &&
           backFind(i, (y) => isFinite(y))
+        ) &&
+        // (nor the question of a speech its prohibition opens: μὴ εἴπῃς Τί
+        // ἐγένετο ...; "Do not say, What came to be ...?")
+        !(
+          isFinite(nx) &&
+          mood(nx) === "S" &&
+          person(nx) === "2" &&
+          (() => {
+            for (let k = i + 1; ; k++) {
+              const y = at(k);
+              if (!y) return false;
+              if (T(u(y, "speech"))) return true;
+              if ((u(y, "post") as string).includes(";")) return false;
+            }
+          })()
         )
       ) {
         v[i] = uPlus(setSense(x, "question"), { "yn-q": true });
@@ -4394,25 +4590,114 @@ function markMh(env: Env, units: Unit[]): Unit[] {
         isParticiple(nx) &&
         caseOf(nx) === "N" &&
         noPost(nx) &&
-        isFinite(at(i + 2)) &&
-        mood(at(i + 2)) === "S"
+        isFinite(nx2) &&
+        mood(nx2) === "S"
       ) {
-        if (tagField(tp(at(i + 2)), "person") === "2")
-          v[i + 2] = uPlus(at(i + 2) as Unit, { prohibit: true });
+        if (person(nx2) === "2") v[ni + 1] = uPlus(nx2 as Unit, { prohibit: true });
         else if (senseOf(env, "μή", "lest")) lest(i, x);
       } else if (
-        // μή με ἀναγάγῃς "do not lead me up": past an object pronoun
-        ((is(nx, "P", "F") && caseOf(nx) !== "N") || (is(nx, "ADV") && !isInterrogative(nx))) &&
+        // μή με ἀναγάγῃς "do not lead me up": past an object pronoun; μὴ
+        // ἀκύρους ποιήσῃς ἐμοὺς λόγους "do not make my words invalid": past
+        // an accusative predicate or object
+        ((is(nx, "P", "F") && caseOf(nx) !== "N") ||
+          (is(nx, "ADV") && !isInterrogative(nx)) ||
+          (is(nx, "A", "N") && caseOf(nx) === "A")) &&
         noPost(nx) &&
-        isFinite(at(i + 2)) &&
-        mood(at(i + 2)) === "S" &&
-        tagField(tp(at(i + 2)), "person") === "2"
+        isFinite(nx2) &&
+        mood(nx2) === "S" &&
+        person(nx2) === "2"
       ) {
-        v[i + 2] = uPlus(at(i + 2) as Unit, { prohibit: true });
+        v[ni + 1] = uPlus(nx2 as Unit, { prohibit: true });
+      } else if (
+        // υἱέ, μή σε πλανήσωσιν ἄνδρες ἀσεβεῖς "son, let not ungodly men lead
+        // you astray": opening its sentence or after a vocative, a third
+        // person subjunctive past an object pronoun is a command, not "lest"
+        is(nx, "P") &&
+        caseOf(nx) === "A" &&
+        noPost(nx) &&
+        isFinite(nx2) &&
+        mood(nx2) === "S" &&
+        person(nx2) === "3" &&
+        (!p || caseOf(p) === "V")
+      ) {
+        v[ni + 1] = uPlus(nx2 as Unit, { "let-prohibit": true });
       } else if (isFinite(nx) && mood(nx) === "S") {
-        if (tagField(tp(nx), "person") === "2") v[i + 1] = uPlus(nx as Unit, { prohibit: true });
-        else if (senseOf(env, "μή", "lest")) lest(i, x);
+        if (person(nx) === "2") v[ni] = uPlus(nx as Unit, { prohibit: true });
+        // (μὴ οὖν καταπαύσωμεν "therefore let us not rest": a first plural
+        // opening its sentence or after καί is hortatory)
+        else if (
+          person(nx) === "1" &&
+          tagField(tp(nx), "number") === "P" &&
+          (!p || lemmaIn(p, "καί"))
+        ) {
+          // stays "not"
+        } else if (senseOf(env, "μή", "lest")) lest(i, x);
+      } else if (
+        // Κύριε, μὴ τῷ θυμῷ σου ἐλέγξῃς με "do not reprove me": past a phrase
+        // to its second person subjunctive (no verb, relative or participle
+        // between)
+        (kq = firstFinite(i)) !== false &&
+        mood(at(kq)) === "S" &&
+        person(at(kq)) === "2" &&
+        range(kq - i - 1, i + 1).every((k) => {
+          const y = at(k);
+          return (
+            noPost(y) &&
+            !isParticiple(y) &&
+            !isInfinitive(y) &&
+            is(y, "T", "N", "A", "P", "PREP", "D", "ADV", "CONJ") &&
+            !lemmaIn(y, "καί", "ἤ")
+          );
+        })
+      ) {
+        v[kq] = uPlus(at(kq) as Unit, { prohibit: true, "prohibit-far": true });
       }
+    } else if (
+      // εἰ κρινεῖς τὴν πόλιν τῶν αἱμάτων; "will you judge the city of the
+      // bloods?": εἰ opening a question with no other clause is no "if"
+      lemmaIn(x, "εἰ") &&
+      !T(u(x, "sense")) &&
+      (!p || lemmaIn(p, "καί") || T(u(x, "speech")) || T(u(x, "cap")) || !noPost(p)) &&
+      questionEnd(i) &&
+      senseOf(env, "εἰ", "question") &&
+      (kf = firstFinite(i)) !== false &&
+      // (its verb in its own span, no command, no existential εἰμί: εἰ δὲ
+      // μή, ῥιφήσεται stays "if not", εἰ ἔσται κακία "if [there] will be")
+      range(kf - i, i).every((m) => noPost(at(m))) &&
+      !lemmaIn(nx, "μή") &&
+      mood(at(kf)) !== "M" &&
+      mood(at(kf)) !== "O" &&
+      !(
+        lemmaIn(at(kf), "εἰμί") &&
+        tagField(tp(at(kf)), "person") === "3" &&
+        is(at(kf + 1), "N") &&
+        caseOf(at(kf + 1)) === "N"
+      ) &&
+      (() => {
+        // (a relative clause may follow, ἐν ταῖς ἡμέραις αἷς ἐγὼ ποιῶ; not
+        // another question, εἰ οὕτως μοι μέλλει γίνεσθαι, ἵνα τί μοι τοῦτο;)
+        let rel = false;
+        for (let m = kf + 1; ; m++) {
+          const y = at(m);
+          if (!y || isInterrogative(y) || (lemmaIn(y, "τίς") && is(y, "I"))) return false;
+          if (is(y, "R")) rel = true;
+          else if (isFinite(y) && !rel) return false;
+          if ((u(y, "post") as string).includes(";")) return true;
+        }
+      })()
+    ) {
+      v[i] = uPlus(setSense(x, "question"), { "yn-q": true });
+      v[kf] = uPlus(at(kf) as Unit, { "yn-question": true });
+    } else if (
+      // μήτι πτερνιεῖ ἄνθρωπος θεόν; "Will human supplant God?": as μή
+      lemmaIn(x, "μήτι") &&
+      u(x, "sense") !== "anything" &&
+      (!p || lemmaIn(p, "καί") || T(u(x, "speech")) || T(u(x, "cap"))) &&
+      questionEnd(i) &&
+      (kf = firstFinite(i)) !== false
+    ) {
+      v[i] = uPlus(setSense(x, "question"), { "yn-q": true });
+      v[kf] = uPlus(at(kf) as Unit, { "yn-question": true });
     } else if (
       lemmaIn(x, "μηδέ") &&
       isFinite(nx) &&
@@ -4421,45 +4706,166 @@ function markMh(env: Env, units: Unit[]): Unit[] {
     ) {
       v[i + 1] = uPlus(nx as Unit, { prohibit: true });
     } else if (
+      // μηδὲ τῇ ὀργῇ σου παιδεύσῃς με "nor with your wrath discipline me"
+      lemmaIn(x, "μηδέ") &&
+      (kf = firstFinite(i)) !== false &&
+      mood(at(kf)) === "S" &&
+      tagField(tp(at(kf)), "person") === "2" &&
+      range(kf - i - 1, i + 1).every((m) => {
+        const y = at(m);
+        return noPost(y) && !isParticiple(y) && !isInfinitive(y);
+      })
+    ) {
+      v[kf] = uPlus(at(kf) as Unit, { prohibit: true });
+    } else if (
       // οὐχ οὕτως ἐποίησαν οἱ πατέρες ὑμῶν ...; "Did your fathers not make so?"
       lemmaIn(x, "οὐ", "οὐχί") &&
       !T(u(x, "sense")) &&
-      (!p || lemmaIn(p, "καί") || T(u(x, "speech")) || T(u(x, "cap"))) &&
-      questionEnd(i)
+      (!p ||
+        lemmaIn(p, "καί", "ἤ", "πότερον") ||
+        T(u(x, "speech")) ||
+        T(u(x, "cap")) ||
+        // (after a fronted phrase: ἐκ στόματος Ὑψίστου οὐκ ἐξελεύσεται ...;)
+        (() => {
+          let m = i - 1;
+          while (at(m - 1) && !isStrongStop(u(at(m - 1), "post") as string)) m--;
+          return (
+            is(at(m), "PREP") &&
+            range(i - m, m).every((q) => !isFinite(at(q)) && !isParticiple(at(q)))
+          );
+        })() ||
+        // (after a comma: a conditional clause, καὶ εἰ ... πρὸς σέ, οὐκ ἂν
+        // ὑπελίποντο;, a vocative, Υἱὲ ἀνθρώπου, οὐκ εἶπαν ...;, or a fronted
+        // topic, καὶ τὰ λοιπὰ ..., οὐκ ἰδοὺ ταῦτα γέγραπται ...;)
+        !noPost(p)) &&
+      questionEnd(i) &&
+      // (not a quoted statement after a negated verb of saying: ὅτι οὐκ εἶπα
+      // Οὐ πλανήσεις μετ’ ἐμοῦ; "That I did not say, You will not deceive")
+      !(T(u(x, "speech")) && p && isFinite(p) && lemmaIn(prevWord(i - 1), "οὐ")) &&
+      // (one question per sentence: Οὐκ εἶπα πρὸς σέ Οὐ προφητεύει οὗτος ...;
+      // the quoted statement inside it stays a statement)
+      !backFind(i, (y) => T(u(y, "ou-q")) || T(u(y, "yn-q")))
     ) {
-      // (past one adverb, or a demonstrative before εἰμί: Οὐ τοῦτό ἐστιν τὸ ῥῆμα;)
-      const k =
-        nx &&
-        ((is(nx, "ADV") && !isInterrogative(nx)) || (is(nx, "D") && lemmaIn(at(i + 2), "εἰμί")))
-          ? i + 2
-          : i + 1;
+      // its verb: the first finite verb of its clause, past a subject, a
+      // participle, a phrase or a vocative (Οὐχὶ ἡ καρδία μου ἐπορεύθη ...;
+      // "Did my heart not go ...?", οὐχὶ πορευθεὶς λούσομαι, οὐχ ὑμεῖς
+      // ἔσθετε), or past a conditional clause (οὐκ ἐὰν ὀρθῶς προσενέγκῃς,
+      // ..., ἥμαρτες; "did you not sin, if ...?")
       const interrogative = (y: U) => isInterrogative(y) || (lemmaIn(y, "τίς") && is(y, "I"));
+      const k = ((): number | F => {
+        // (οὐ μή stays the emphatic statement: οὐ μὴ λάβητε παιδείαν;)
+        if (lemmaIn(nx, "μή")) return false;
+        let cond = lemmaIn(nx, "ἐάν", "εἰ", "ὅτε", "ὅταν", "ἡνίκα");
+        for (let m = i + 1; m <= i + 30; m++) {
+          const y = at(m);
+          if (!y) return false;
+          if (cond) {
+            if ((u(y, "post") as string).includes(";")) return false;
+            // (the clause after its last comma before the question mark)
+            if ((u(y, "post") as string).includes(",")) {
+              let c = m + 1;
+              for (let q = m + 1; ; q++) {
+                const z = at(q);
+                if (!z) return false;
+                if ((u(z, "post") as string).includes(";")) break;
+                if ((u(z, "post") as string).includes(",")) c = q + 1;
+              }
+              cond = false;
+              m = c - 1;
+            }
+            continue;
+          }
+          if (isFinite(y)) return m;
+          if (
+            interrogative(y) ||
+            is(y, "R") ||
+            (lemmaIn(y, ...MH_SUBORDINATORS, "καί") && !lemmaIn(y, "ἄν")) ||
+            isStrongStop(u(y, "post") as string)
+          )
+            return false;
+        }
+        return false;
+      })();
       const ok =
-        at(k) &&
-        isFinite(at(k)) &&
+        k !== false &&
+        // (nor the question of a speech opened after it, οὐχ οὕτως
+        // λαλήσουσιν Οὐκ ἔστιν ... λέγων Τί ἐποίησα;, or of another clause
+        // past a comma, ὅτι Οὐκ ὦπταί σοι ὁ θεός, τί ἐρῶ;)
         !(() => {
-          for (let m = i; ; m++) {
+          let apart = false;
+          for (let m = i + 1; ; m++) {
             const y = at(m);
             if (!y) return false;
-            if (interrogative(y)) return true;
-            if ((u(y, "post") as string).includes(";")) return false;
+            if (T(u(y, "speech"))) apart = true;
+            if (apart && interrogative(y)) return true;
+            if ((u(y, "post") as string).includes(",")) apart = true;
+            if (isStrongStop(u(y, "post") as string)) return false;
           }
         })() &&
-        // (nor one earlier in the sentence)
+        // (nor an interrogative earlier in the sentence)
         !(() => {
           for (let m = i - 1; ; m--) {
             const y = at(m);
-            if (!(y && !isStrongStop(u(y, "post") as string))) return false;
+            const post = y ? (u(y, "post") as string) : "";
+            if (!y || isStrongStop(post) || post.includes(";")) return false;
             if (interrogative(y)) return true;
           }
         })();
-      if (ok) {
+      // οὐχὶ σκότος ἡ ἡμέρα τοῦ κυρίου; "[Is] not the day of the lord
+      // darkness?": a verbless οὐχί question supplies "[is]"/"[are]"
+      if (
+        !ok &&
+        lemmaIn(x, "οὐχί") &&
+        (() => {
+          for (let m = i + 1; ; m++) {
+            const y = at(m);
+            if (!y || isFinite(y) || interrogative(y) || is(y, "R")) return false;
+            if ((u(y, "post") as string).includes(";")) return true;
+            if (isStrongStop(u(y, "post") as string)) return false;
+          }
+        })()
+      ) {
+        // (the first nominative, or a neuter that may be one: ταῦτα)
+        const nom = range(6, i + 1).find(
+          (m) =>
+            at(m) &&
+            is(at(m), "N", "A", "P", "D") &&
+            (caseOf(at(m)) === "N" || (genOf(at(m)) === "N" && caseOf(at(m)) === "A"))
+        );
+        const ny = nom === undefined ? false : at(nom);
+        const pers = ny && is(ny, "P") ? tagField(tp(ny), "person") : false;
+        v[i] = uPlus(setSense(x, "not"), {
+          "ou-verbless":
+            pers === "1" && ny && numOf(ny) === "S"
+              ? "[am]"
+              : (ny && numOf(ny) === "P") || pers === "2"
+                ? "[are]"
+                : "[is]",
+        });
+      }
+      // (past a comma the verb is in another span: Οὐχὶ σύ, κύριέ μου
+      // βασιλεῦ, ὤμοσας ...; "you, my lord king, did you not swear ...?";
+      // the negation joins it here, its capital going to the next word)
+      const far = ok && range((k as number) - i, i).some((m) => !noPost(at(m)));
+      if (far) {
+        const kk = k as number;
+        const neg = lemmaIn(x, "οὐχί") ? setSense(x, "not") : x;
+        v[kk] = uPlus(at(kk) as Unit, {
+          refs: [...(u(neg, "refs") as Ref[]), ...(u(at(kk), "refs") as Ref[])],
+          "neg-q": true,
+        });
+        v[i + 1] = uPlus(at(i + 1) as Unit, {
+          cap: T(u(x, "cap")) || T(u(at(i + 1), "cap")),
+          speech: T(u(x, "speech")) || T(u(at(i + 1), "speech")),
+        });
+        v[i] = uPlus(x, { "merged-away": true });
+      } else if (ok) {
         v[i] = uPlus(x, { "ou-q": true });
-        v[k] = uPlus(at(k) as Unit, { "yn-question": true });
+        v[k as number] = uPlus(at(k as number) as Unit, { "yn-question": true });
       }
     }
   }
-  return v;
+  return v.filter((y) => !T(u(y, "merged-away")));
 }
 
 // ---- Clauses ---------------------------------------------------------------------------
@@ -5009,10 +5415,28 @@ export function verseUnits(env: Env, ref: string, words: WordRow[]): Unit[] {
  * A word override's `helper:` replaces the case helper the rules left on
  * that word ("" removes it), before word order moves it with its phrase.
  */
-function setHelpers(units: Unit[]): Unit[] {
+function setHelpers(units0: Unit[]): Unit[] {
   // (an article's helper "of" makes its infinitive a gerund: "of knowing")
   const ofArticle = (y: U): boolean =>
     !!y && is(y, "T") && u(y, "role") === "infinitive" && !["", false].includes(u(y, "helper-set"));
+  // ἐκ ποίας χώρας "out of what sort of country", ποίᾳ γῇ "to what sort of
+  // earth": ποῖος heads its noun phrase, so the words of its case after it
+  // (past a postpositive) take no helper of their own
+  const units = units0.map((x, i) => {
+    let k = i - 1;
+    while (k >= 0 && lemmaIn(units0[k], ...POSTPOSITIVE)) k--;
+    let j = k;
+    while (j >= 0 && is(units0[j], "T") && caseOf(units0[j]) === caseOf(x)) j--;
+    const p = j >= 0 ? units0[j] : false;
+    return p &&
+      lemmaIn(p, "ποῖος") &&
+      is(x, "N", "T", "A") &&
+      caseOf(p) === caseOf(x) &&
+      numOf(p) === numOf(x) &&
+      noPost(p)
+      ? uPlus(x, { helper: "" })
+      : x;
+  });
   return units.map((x, i) => {
     const h = u(x, "helper-set");
     const g = isInfinitive(x) && ofArticle(i > 0 ? units[i - 1] : false);

@@ -230,7 +230,7 @@
     - ["bad?", 6]
     - ["Was", [7, question], 10]
     - ["king", 8]
-    - ["not", {cont: 10}, 9]
+    - ["not", 9, {cont: 10}]
     - ["to you?", 11]
     - ["Or", 12]
     - ["your", 15]

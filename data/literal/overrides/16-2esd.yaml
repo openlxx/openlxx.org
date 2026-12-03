@@ -265,9 +265,6 @@
 - word: "2esd.23.17#6"
   english: "the"
   why: "τοῖς υἱοῖς Ἰούδα τοῖς ἐλευθέροις: the adjective's article is in apposition under ἐμαχεσάμην's \"with\", not a second \"to\"."
-- word: "2esd.23.17#11"
-  english: "What"
-  why: "Τίς ὁ λόγος ὁ πονηρὸς οὗτος: τίς agrees with λόγος, a thing: \"What [is]\"; the verbless question does not read without [is]."
 - word: "2esd.23.22#5"
   lemma: "ὅς"
   tag: "R-NPM"
@@ -1079,9 +1076,6 @@
 - word: "2esd.9.13#12"
   tag: "A-DPN"
   why: "As word 11: attributive to ποιήμασιν, \"your evil doings\"."
-- word: "2esd.9.14#11"
-  english: "do not be provoked"
-  why: "μὴ παροξυνθῇς: a prohibition (second person aorist subjunctive), \"do not be provoked\"; the rules gave \"not be provoked\" (as Genesis 44:18)."
 - word: "2esd.9.15#21"
   subject: "it"
   why: "οὐκ ἔστιν στῆναι: impersonal ἔστιν + infinitive, \"it is not to stand\" (it is not possible)."
@@ -1571,53 +1565,9 @@
     - ["to the [ones] guarding", 27, 28]
     - ["his", 31]
     - ["commandments;", [29, absorbed], 30]
-- verse: "2esd.11.6"
-  why: "τοῦ ἀκοῦσαι προσευχὴν δούλου σου: purpose, \"to hear prayer of your bondman\"; the rules made the accusative the infinitive's subject (ἀκούω takes a genitive object) and σου its object, \"of prayer of bondman's hearing you\" (false; rule fault: τοῦ + infinitive purpose after a participle, ursinia-vff.62 (4))."
-  literal:
-    - ["let", 1]
-    - ["your", 5]
-    - ["ear", [3, absorbed], 4]
-    - ["be", {cont: 1}]
-    - ["indeed", 2]
-    - ["giving heed", [6, give-heed, "προσέχω"]]
-    - ["and", 7]
-    - ["your", 10]
-    - ["eyes", [8, absorbed], 9]
-    - ["opened", [11, open, "ἀνοίγω"]]
-    - ["to hear", [12, unrendered], 13]
-    - ["prayer", 14]
-    - ["of your", 16]
-    - ["bondman,", [15, bondman, "δοῦλος"]]
-    - ["which", 17]
-    - ["I", 18]
-    - ["pray", 19]
-    - ["in sight of", 20]
-    - ["you", 21]
-    - ["today", 22]
-    - ["day", 23]
-    - ["and", 24]
-    - ["night", 25]
-    - ["concerning", 26]
-    - ["sons", 27]
-    - ["of Israel", 28]
-    - ["your", 30]
-    - ["bondmen,", [29, bondman, "δοῦλος"]]
-    - ["and", 31]
-    - ["confessing", [32, confess, "ἐξαγορεύω"]]
-    - ["upon", 33]
-    - ["sins", 34]
-    - ["of sons", 35]
-    - ["of Israel", 36]
-    - ["which", 37]
-    - ["we sinned", [38, sin, "ἁμαρτάνω"]]
-    - ["to you,", 39]
-    - ["and", 40]
-    - ["I", 41]
-    - ["and", 42]
-    - ["the house", 43, 44]
-    - ["of my", 46]
-    - ["father", 45]
-    - ["sinned.", [47, sin, "ἁμαρτάνω"]]
+- word: "2esd.11.6#12"
+  sense: unrendered
+  why: "τοῦ: sense unrendered here, as the verse was reviewed when pinned."
 - verse: "2esd.12.6"
   why: "ἡ παλλακὴ ἡ καθημένη ἐχόμενα αὐτοῦ: the concubine seated next to the king; the subject moved without the participle's complement, \"said to me holding to him\" (rule fault: an attributive participle's complement left behind when its subject moves)."
   literal:
@@ -1650,40 +1600,6 @@
     - ["I gave", 31]
     - ["to him", 32]
     - ["limit.", [33, limit, "ὅρος"]]
-- verse: "2esd.12.19"
-  why: "Τί τὸ ῥῆμα τοῦτο ὑμεῖς ποιεῖτε: \"What [is] this utterance you make?\", as the rule for Τί τοῦτο + verb; with the noun between, the rules inverted to \"What do this utterance you make?\". Greek order otherwise (subject-unsure: the gentilics Ἁρωνεί, Ἀραβεί stay beside their names)."
-  literal:
-    - ["And", 1]
-    - ["heard", 2]
-    - ["Sanaballat", [3, name, "Σαναβαλλάτ"]]
-    - ["Haronei", [4, unrendered], [5, name, "Ἁρωνεί"]]
-    - ["and", 6]
-    - ["Tobeia", [7, name, "Τωβειά"]]
-    - ["the bondman", 8, [9, bondman, "δοῦλος"]]
-    - ["Ammonei", [10, name, "Ἀμμωνεί"]]
-    - ["and", 11]
-    - ["Gesam", [12, name, "Γῆσαμ"]]
-    - ["Arabei,", [13, unrendered], [14, name, "Ἀραβεί"]]
-    - ["and", 15]
-    - ["they ridiculed", [16, ridicule, "ἐκγελάω"]]
-    - ["us,", 17]
-    - ["and", 18]
-    - ["came", 19]
-    - ["upon", 20]
-    - ["us", 21]
-    - ["and", 22]
-    - ["said,", 23]
-    - ["What", 24]
-    - ["[is]"]
-    - ["this", 27]
-    - ["utterance", [25, absorbed], 26]
-    - ["you", 28]
-    - ["make?", 29]
-    - ["Or", 30]
-    - ["upon", 31]
-    - ["the king", 32, 33]
-    - ["you", 34]
-    - ["break away?", [35, break-away, "ἀποστατέω"]]
 - verse: "2esd.13.6"
   why: "τὴν πύλην Ἰσανὰ ἐκράτησαν Ἰοειαὰ υἱὸς Φασέκ ...: object first; the rules kept the Greek order (subject-unsure) and κρατέω took the father's name as its genitive object, \"the gate of Jeshanah held Joiada son Paseah\" (false: the gate as subject; rule fault ursinia-vff.63 (2)). Subject moved before the verb as in 13:3; ἔστησαν θύρας \"set up its doors\" (accusative plural)."
   literal:
@@ -1820,9 +1736,6 @@
 - word: "2esd.5.2#8"
   sense: jeshua
   why: "Ἰησοῦς ὁ υἱὸς Ἰωσεδέκ: the high priest Jeshua."
-- word: "2esd.5.4#5"
-  english: "What"
-  why: "Τίνα, neuter plural with τὰ ὀνόματα: \"What are the names\", not \"Who\"."
 - word: "2esd.5.5#5"
   after: "[were]"
   why: "καὶ οἱ ὀφθαλμοὶ τοῦ θεοῦ ἐπὶ τὴν αἰχμάλωσιν: verbless clause; does not read without the linking verb."
@@ -2133,35 +2046,3 @@
     - ["resolution,", 30]
     - ["diligently", 31]
     - ["he/she/it will be.", 32]
-- verse: "2esd.23.18"
-  why: "οὐχὶ οὕτως ἐποίησαν οἱ πατέρες ὑμῶν ...;: the question expecting yes, inverted by the οὐ-question rule as generated, but the rule leaves οὐχί in its default sense no (\"no\") inside \"not make\", which the lint rejects; a (sense not) override switches the inversion off (\"Not so your fathers made\"). Rule fault (ursinia-vff.66 (3)): the inversion should give οὐχί sense not. Pinned with the generated segments, οὐχί as sense not."
-  literal:
-    - ["Did", 3]
-    - ["your", 6]
-    - ["fathers", [4, absorbed], 5]
-    - ["not make", [1, not], {cont: 3}]
-    - ["so,", 2]
-    - ["and", 7]
-    - ["our", 13]
-    - ["God", [11, absorbed], 12]
-    - ["carried", 8]
-    - ["upon", 9]
-    - ["them", 10]
-    - ["and", 14]
-    - ["upon", 15]
-    - ["us", 16]
-    - ["all", 17]
-    - ["the bad", 18, 19]
-    - ["these", 20]
-    - ["and", 21]
-    - ["upon", 22]
-    - ["this", 25]
-    - ["city?", [23, absorbed], 24]
-    - ["And", 26]
-    - ["you", 27]
-    - ["add", [28, add, "προστίθημι"]]
-    - ["wrath", 29]
-    - ["upon", 30]
-    - ["Israel,", 31]
-    - ["to profane", 32]
-    - ["the sabbath?", 33, 34]

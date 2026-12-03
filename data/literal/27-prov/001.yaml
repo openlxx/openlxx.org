@@ -150,10 +150,10 @@
   status: draft
   literal:
     - ["Son,", 1]
-    - ["let not", 2]
+    - ["let not", 2, [4, lead-astray, "πλανάω"]]
     - ["ungodly", 6]
     - ["men", 5]
-    - ["lead astray", [4, lead-astray, "πλανάω"]]
+    - ["lead astray", {cont: 4}]
     - ["you,", 3]
     - ["nor", 7]
     - ["wish", [8, wish, "βούλομαι"]]

@@ -18,8 +18,7 @@
     - ["was going out", 8]
     - ["out of", 9]
     - ["her/it", 10]
-    - ["not even", 11]
-    - ["was entering.", 12]
+    - ["nor was entering.", [11, nor], 12]
 
 - verse: 2
   status: draft
@@ -49,7 +48,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["you", 1]
+    - ["you,", 1]
     - ["station around", [3, station-around, "περιΐστημι"]]
     - ["to her", 4]
     - ["the fighters", 5, [6, fighter, "μάχιμος"]]
@@ -338,7 +337,7 @@
   status: draft
   literal:
     - ["Rather", 1]
-    - ["you", 2]
+    - ["you,", 2]
     - ["guard", [3, guard, "φυλάσσω"]]
     - ["exceedingly", 4]
     - ["from", 5]

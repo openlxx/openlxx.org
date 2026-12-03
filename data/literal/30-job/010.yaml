@@ -148,10 +148,9 @@
   status: draft
   literal:
     - ["Or", 1]
-    - ["not", 2]
     - ["as if", 3]
     - ["milk", 4]
-    - ["you pressed", [6, press-out, "ἀμέλγω"]]
+    - ["did you not press", 2, [6, press-out, "ἀμέλγω"]]
     - ["me", 5]
     - ["out,", {cont: 6}]
     - ["but", 8]
@@ -319,12 +318,11 @@
   status: draft
   literal:
     - ["Or", 1]
-    - ["not", 2]
+    - ["is he not", 2, 4]
+    - ["few", 3]
     - ["the lifetime", 5, [6, lifetime, "βίος"]]
     - ["of my", 9]
-    - ["time", [7, absorbed], 8]
-    - ["is", 4]
-    - ["few?", 3]
+    - ["time?", [7, absorbed], 8]
     - ["Permit", [10, permit, "ἐάω"]]
     - ["me", 11]
     - ["to repose", [12, repose, "ἀναπαύω"]]

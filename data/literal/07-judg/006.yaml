@@ -338,8 +338,7 @@
     - ["Did", [37, question], [41, lead-up, "ἀνάγω"]]
     - ["[the]"]
     - ["lord", 43]
-    - ["lead up", {cont: 41}]
-    - ["no", 38]
+    - ["not lead up", [38, not], {cont: 41}]
     - ["out of", 39]
     - ["Aigyptos", 40]
     - ["us?", 42]
@@ -463,7 +462,7 @@
 - verse: 18
   status: draft
   literal:
-    - ["not be detached", 1, [2, detach, "χωρίζω"]]
+    - ["do not be detached", 1, [2, detach, "χωρίζω"]]
     - ["from here", 3]
     - ["until", 4]
     - ["my", 7]

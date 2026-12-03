@@ -63,10 +63,10 @@
   status: draft
   literal:
     - ["Whether", 1]
-    - ["not", 2]
+    - ["is", 6]
     - ["your", 5]
     - ["wickedness", [3, absorbed], 4]
-    - ["is", 6]
+    - ["not", 2, {cont: 6}]
     - ["many,", 7]
     - ["but", 9]
     - ["innumerable", [8, innumerable, "ἀναρίθμητος"]]

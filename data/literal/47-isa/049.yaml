@@ -276,8 +276,7 @@
   status: draft
   literal:
     - ["they will not hunger,", 1, 2]
-    - ["not even", 3]
-    - ["they will be thirsty,", [4, be-thirsty, "διψάω"]]
+    - ["nor will they be thirsty,", [3, nor], [4, be-thirsty, "διψάω"]]
     - ["not even", 5]
     - ["burning heat", 8]
     - ["will strike", [6, strike, "πατάσσω"]]

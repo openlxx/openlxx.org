@@ -444,12 +444,12 @@
     - ["say", 4]
     - ["to", [5, to]]
     - ["you,", 6]
-    - ["You do not declare", 12, [13, declare, "ἀναγγέλλω"]]
+    - ["Do you not declare", 12, [13, declare, "ἀναγγέλλω"]]
     - ["to us", 14]
     - ["what", 15]
-    - ["are", 16]
     - ["these", 17]
-    - ["to you?", {cont: 16}, 18]
+    - ["are", 16]
+    - ["to you?", 18]
 
 - verse: 19
   status: draft

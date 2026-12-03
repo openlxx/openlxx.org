@@ -621,7 +621,7 @@
     - ["and", 24]
     - ["of Aigyptos", 25]
     - ["you will not remember at all", 26, 27, 28]
-    - ["no longer.", 29]
+    - ["any longer.", [29, any-longer]]
 
 - verse: 28
   status: draft
@@ -807,7 +807,7 @@
     - ["me,", 5]
     - ["Son", 6]
     - ["of human,", 7]
-    - ["you will not judge", 8, 9]
+    - ["will you not judge", 8, 9]
     - ["Oola", [10, unrendered], [11, name, "Ὄολα"]]
     - ["and", 12]
     - ["Oliba?", [13, unrendered], [14, name, "Ὄλιβα"]]
@@ -970,10 +970,9 @@
   literal:
     - ["And", 1]
     - ["I said,", 2]
-    - ["Not", 3]
-    - ["in", 4]
+    - ["In", 4]
     - ["these", 5]
-    - ["they commit adultery?", [6, commit-adultery, "μοιχεύω"]]
+    - ["do they not commit adultery?", 3, [6, commit-adultery, "μοιχεύω"]]
     - ["And", 7]
     - ["works", 8]
     - ["of harlot", 9]

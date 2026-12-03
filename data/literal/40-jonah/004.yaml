@@ -89,10 +89,10 @@
     - ["said", 2]
     - ["to", [4, to]]
     - ["Ionas,", [5, name, "Ἰωνᾶς"]]
-    - ["If", 6]
-    - ["exceedingly", 7]
+    - ["Have", [6, question], [8, grieve, "λυπέω"]]
     - ["you", 9]
-    - ["have been grieved?", [8, grieve, "λυπέω"]]
+    - ["been grieved", {cont: 8}]
+    - ["exceedingly?", 7]
 
 - verse: 5
   status: draft
@@ -212,10 +212,10 @@
     - ["said", 2]
     - ["to", [5, to]]
     - ["Ionas,", [6, name, "Ἰωνᾶς"]]
-    - ["If", 7]
-    - ["exceedingly", 8]
+    - ["Have", [7, question], [9, grieve, "λυπέω"]]
     - ["you", 10]
-    - ["have been grieved", [9, grieve, "λυπέω"]]
+    - ["been grieved", {cont: 9}]
+    - ["exceedingly", 8]
     - ["upon", 11]
     - ["the gourd?", 12, [13, gourd, "κολόκυνθα"]]
     - ["And", 14]

@@ -880,7 +880,19 @@ export function checkChapter(
         ];
       }
       const textWords = wordsOf(text);
-      if (sense.gloss.includes("") || sense.gloss.some((g) => textWords.includes(wordsOf(g)))) {
+      // (a negation inside a multi-word gloss: "are not next of kin" holds
+      // "are next of kin", "is not amazed" "is amazed")
+      // (and a question's subject: "Is he/she/it about", "are you overjoyed")
+      const noNot = (t: string): string =>
+        t.replace(/ (not|i|you|he|she|it|we|they)(?= )/g, "").replaceAll(" he/she/it ", " ");
+      if (
+        sense.gloss.includes("") ||
+        sense.gloss.some(
+          (g) =>
+            textWords.includes(wordsOf(g)) ||
+            (wordsOf(g).trim().includes(" ") && noNot(textWords).includes(noNot(wordsOf(g))))
+        )
+      ) {
         return [];
       }
       const contPart =

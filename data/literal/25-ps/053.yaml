@@ -23,10 +23,10 @@
     - ["and", 6]
     - ["he/she/it said", 7]
     - ["to Saoul,", [8, unrendered], 9]
-    - ["Not", 10]
-    - ["behold", [11, behold]]
+    - ["Behold", [11, behold]]
+    - ["has", 13]
     - ["Dauid", 12]
-    - ["has hidden", 13]
+    - ["not hidden", 10, {cont: 13}]
     - ["beside", 14]
     - ["us?", 15]
 

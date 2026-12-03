@@ -204,9 +204,8 @@
     - ["he/she/it will say", [18, say, "λέγω"]]
     - ["to the [ones] having presided over", 19, [20, preside-over, "προΐστημι"]]
     - ["the house,", 21, 22]
-    - ["If", 23]
+    - ["Does he/she/it belong", [23, question], 25]
     - ["further", 24]
-    - ["he/she/it belongs", 25]
     - ["beside", 26]
     - ["you?", 27]
     - ["And", 28]
@@ -243,13 +242,12 @@
 - verse: 12
   status: draft
   literal:
-    - ["If", 1]
+    - ["Will", [1, question], [2, pursue, "διώκω"]]
     - ["horses", [5, horse, "ἵππος"]]
-    - ["will pursue", [2, pursue, "διώκω"]]
+    - ["pursue", {cont: 2}]
     - ["in", 3]
     - ["rocks?", 4]
-    - ["If", 6]
-    - ["they will keep silent", [7, keep-silent, "παρασιωπάω"]]
+    - ["Will they keep silent", [6, question], [7, keep-silent, "παρασιωπάω"]]
     - ["in", 8]
     - ["females?", [9, female, "θῆλυς"]]
     - ["Because", [10, because]]
@@ -271,11 +269,10 @@
     - ["no", [4, no]]
     - ["word,", 5]
     - ["the [ones] saying,", 6, 7]
-    - ["Not", 8]
-    - ["in", 9]
+    - ["In", 9]
     - ["our", 12]
     - ["strength", [10, absorbed], 11]
-    - ["we had", 13]
+    - ["did we not have", 8, 13]
     - ["horns?", 14]
 
 - verse: 14

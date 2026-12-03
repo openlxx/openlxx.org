@@ -253,7 +253,7 @@
   literal:
     - ["Or", 1]
     - ["to", [2, to]]
-    - ["who", 3]
+    - ["whom", 3]
     - ["did he/she/it consult", [4, consult, "συμβουλεύω"]]
     - ["and", 5]
     - ["instructed", [6, instruct, "συμβιβάζω"]]
@@ -531,8 +531,7 @@
     - ["the tops", 14, [15, top, "ἄκρον"]]
     - ["of the earth,", 16, 17]
     - ["will not hunger", 18, [19, hunger, "πεινάω"]]
-    - ["not even", 20]
-    - ["will toil,", [21, toil, "κοπιάω"]]
+    - ["nor will toil,", [20, nor], [21, toil, "κοπιάω"]]
     - ["not even", 22]
     - ["[there]"]
     - ["is", 23]

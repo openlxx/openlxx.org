@@ -293,9 +293,6 @@
 - word: "jer.50.39#4"
   tag: "N-NPN"
   why: "ἰνδάλματα is the subject of κατοικήσουσιν; read as accusative it gave \"they will reside phantoms\"."
-- word: "jer.50.39#17"
-  sense: any-longer
-  why: "οὐ μὴ κατοικηθῇ οὐκέτι: the Greek doubles the negation; \"not at all ... no longer\" would cancel it."
 - word: "jer.50.44#24"
   sense: just-as
   why: "τίς ὥσπερ ἐγώ: a plain comparison; \"as if I\" reads counterfactual."
@@ -1185,9 +1182,6 @@
 - word: "jer.42.18#1"
   sense: because
   why: "ὅτι οὕτως εἶπεν Κύριος: the reason; \"That so the Lord said\" is a fragment."
-- word: "jer.42.18#41"
-  sense: any-longer
-  why: "οὐ μὴ ἴδητε οὐκέτι: the Greek doubles the negation; \"not at all ... no longer\" would cancel it."
 - word: "jer.42.20#22"
   sense: do
   why: "κατὰ πάντα ... ποιήσομεν: \"we will do\"."
@@ -2639,29 +2633,6 @@
 - word: "jer.31.38#13"
   sense: hananel
   why: "πύργου Ἁναμεήλ: the tower of Hananel, not Jeremiah's cousin Hanamel."
-- verse: "jer.31.40"
-  why: "οὐκέτι οὐ μὴ ἐκλίπῃ: one negation, \"will no longer fail at all\" (the README's οὐκέτι μή); the rules gave \"no longer he/she/it will not fail at all\", a double negation reversing the sense, and an override on οὐ cannot remove μή's \"not\" (rule fault: οὐκέτι οὐ μή should read like οὐκέτι μή, as job.7.9)."
-  literal:
-    - ["and", 1]
-    - ["all", 2]
-    - ["asaremoth", [3, asaremoth, "ἁσαρημώθ"]]
-    - ["until", 4]
-    - ["nachal", [5, nachal, "νάχαλ"]]
-    - ["Kedron,", 6]
-    - ["until", 7]
-    - ["corner", 8]
-    - ["of gate", 9]
-    - ["of horses", 10]
-    - ["of east,", 11]
-    - ["sanctuary", [12, sanctuary, "ἁγίασμα"]]
-    - ["to the lord,", 13, 14]
-    - ["and", 15]
-    - ["he/she/it will no longer fail", 16, [17, unrendered], 19]
-    - ["at all", [18, at-all]]
-    - ["and", 20]
-    - ["he/she/it will not be taken down at all", 21, 22, [23, take-down, "καθαιρέω"]]
-    - ["until", 24]
-    - ["the age.", 25, 26]
 # Jeremiah 45-49
 - word: "jer.46.4#18"
   sense: put-on
@@ -3476,48 +3447,6 @@
     - ["the fire", 30, 31]
     - ["upon", [32, attributive], 33]
     - ["the grate.", 34, [35, grate, "ἐσχάρα"]]
-- verse: "jer.36.2"
-  why: "ἀφ’ ἧς ἡμέρας λαλήσαντός μου πρὸς σέ: \"from which day\" (genitive singular), then a genitive absolute, \"I having spoken\"; read with the genitive ἡμέρας the rules made the participle depend on it, \"day of having spoken of me\" (ursinia-vff.69 (4))."
-  literal:
-    - ["Take", 1]
-    - ["to yourself", 2]
-    - ["little paper", [3, little-paper, "χαρτίον"]]
-    - ["of scroll,", 4]
-    - ["and", 5]
-    - ["write", 6]
-    - ["upon", 7]
-    - ["it", 8]
-    - ["all", 9]
-    - ["the words", 10, 11]
-    - ["which", 12]
-    - ["I spoke", 13]
-    - ["to", [14, to]]
-    - ["you", 15]
-    - ["upon", 16]
-    - ["Ierousalem", [17, name, "Ἰερουσαλήμ"]]
-    - ["and", 18]
-    - ["upon", 19]
-    - ["Iouda", [20, name, "Ἰουδά"]]
-    - ["and", 21]
-    - ["upon", 22]
-    - ["all", 23]
-    - ["the nations", 24, 25]
-    - ["from", 26]
-    - ["which", 27]
-    - ["day", [28, day, "ἡμέρα"]]
-    - ["I", 30]
-    - ["having spoken", 29]
-    - ["to", [31, to]]
-    - ["you,", 32]
-    - ["from", 33]
-    - ["days", 34]
-    - ["of Ioseias", [35, name, "Ἰωσείας"]]
-    - ["king", 36]
-    - ["of Ioudas", 37]
-    - ["and", 38]
-    - ["until", 39]
-    - ["this", 42]
-    - ["day.", [40, absorbed], 41]
 - verse: "jer.36.9"
   why: "ἐν τῷ ἔτει τῷ ὀγδόῳ βασιλεῖ Ἰωακεὶμ τῷ μηνὶ τῷ ἐνάτῳ ἐξεκκλησίασαν ... πᾶς ὁ λαός: the year formula gave \"the year to the eighth king of Jehoiakim to the month to the ninth\" (the eighth king; ursinia-vff.66 (2)), and the subject at the end kept a doubled \"they\". The dative of the reign is \"to king Jehoiakim\" (as 4 Kgdms 12:1), the dative of time \"in\"; the subject goes before its verb."
   literal:
@@ -3757,28 +3686,6 @@
     - ["not", [6, not]]
     - ["God", 7]
     - ["from far away.", 8]
-- verse: "jer.23.24"
-  why: "μὴ οὐχὶ ... ἐγὼ πληρῶ;: a question expecting yes, \"Do I not fill\"; οὐχί with sense no gave \"Do I fill no the heaven\" (ursinia-vff.70 (11))."
-  literal:
-    - ["If", 1]
-    - ["one", 3]
-    - ["will hide", [2, hide, "κρύπτω"]]
-    - ["in", 4]
-    - ["secret,", [5, secret, "κρυφαῖος"]]
-    - ["and", 6]
-    - ["I", 7]
-    - ["will not see", 8, 9]
-    - ["him?", 10]
-    - ["Do", [11, question], [19, fill, "πληρόω"]]
-    - ["I", 18]
-    - ["not", [12, not]]
-    - ["fill", {cont: 19}]
-    - ["the heaven", 13, 14]
-    - ["and", 15]
-    - ["the earth,", 16, 17]
-    - ["[the]"]
-    - ["lord", 21]
-    - ["says?", 20]
 - verse: "jer.23.28"
   why: "διηγησάσθω τὸ ἐνύπνιον αὐτοῦ: the dream is the object (the prophet relates it), the rules made it the subject of \"let\"; ἐν ᾧ (twice) is the prophet, \"whom\"; ἐν ᾧ ὁ λόγος μου πρὸς αὐτόν is verbless and gets [is]."
   literal:
@@ -3848,37 +3755,6 @@
     - ["them", 40]
     - ["into", 41]
     - ["Babylon.", [42, name, "Βαβυλών"]]
-- verse: "jer.24.6"
-  why: "οὐ μὴ καθελῶ αὐτούς: \"take ... down\" split around \"at all\" and the pronoun failed the gloss check; \"at all\" goes after the particle."
-  literal:
-    - ["And", 1]
-    - ["I will support", [2, support, "στηρίζω"]]
-    - ["my", 5]
-    - ["eyes", [3, absorbed], 4]
-    - ["upon", 6]
-    - ["them", 7]
-    - ["into", 8]
-    - ["good,", 9]
-    - ["and", 10]
-    - ["I will restore", [11, restore, "ἀποκαθίστημι"]]
-    - ["them", 12]
-    - ["into", 13]
-    - ["this", 16]
-    - ["land", [14, absorbed], [15, land]]
-    - ["into", 17]
-    - ["good;", 18]
-    - ["and", 19]
-    - ["I will rebuild", 20]
-    - ["them", 21]
-    - ["and", 22]
-    - ["I will not take", 23, 24, 25]
-    - ["them", 26]
-    - ["down at all,", {cont: 25}]
-    - ["and", 27]
-    - ["I will implant", [28, implant, "καταφυτεύω"]]
-    - ["them", 29]
-    - ["and", 30]
-    - ["I will not pluck up at all.", 31, 32, [33, pluck-up, "ἐκτίλλω"]]
 - verse: "jer.24.7"
   why: "τοῦ εἰδέναι αὐτοὺς ἐμέ: αὐτούς is the infinitive's subject, ἐμέ its object, \"of their knowing me\"; the rules gave \"knowing them me\"."
   literal:

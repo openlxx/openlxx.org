@@ -224,7 +224,7 @@
     - ["said", 17]
     - ["to", [18, to]]
     - ["them,", 19]
-    - ["You will not declare", 20, [21, declare, "ἀναγγέλλω"]]
+    - ["Will you not declare", 20, [21, declare, "ἀναγγέλλω"]]
     - ["to me", 22]
     - ["who", 23]
     - ["betrays", [24, betray, "προδίδωμι"]]
@@ -481,9 +481,8 @@
     - ["as", 6]
     - ["he/she/it saw", 7]
     - ["them,", 8]
-    - ["If", 9]
-    - ["having struck", 10]
-    - ["I will strike,", 11]
+    - ["Will I strike", [9, question], 11]
+    - ["having struck,", 10]
     - ["father?", 12]
 
 - verse: 22

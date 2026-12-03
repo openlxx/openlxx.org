@@ -84,11 +84,10 @@
     - ["the grains", 11, 12]
     - ["seeking?", 13]
     - ["But", 15]
-    - ["if", 14]
+    - ["will he/she/it burst", [14, question], 17]
     - ["also", [16, also]]
-    - ["ox", 19]
-    - ["will burst", 17]
     - ["voice", 18]
+    - ["ox", 19]
     - ["upon", 20]
     - ["manger", 21]
     - ["having", 22]
@@ -97,9 +96,9 @@
 - verse: 6
   status: draft
   literal:
-    - ["If", 1]
+    - ["Will", [1, question], [2, eat, "βιβρώσκω"]]
     - ["bread", 3]
-    - ["will be eaten", [2, eat, "βιβρώσκω"]]
+    - ["be eaten", {cont: 2}]
     - ["without", 4]
     - ["salt?", [5, salt, "ἅλς"]]
     - ["But", 7]
@@ -222,10 +221,9 @@
   status: draft
   literal:
     - ["Or", 1]
-    - ["not", 2]
     - ["upon", 3]
     - ["him/it", 4]
-    - ["I had relied?", [5, rely, "πείθω"]]
+    - ["had I not relied?", 2, [5, rely, "πείθω"]]
     - ["But", 7]
     - ["aid", [6, aid, "βοήθεια"]]
     - ["from", 8]

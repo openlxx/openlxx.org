@@ -130,8 +130,7 @@
     - ["but", 11]
     - ["I", 10]
     - ["do not disobey", 12, [13, disobey, "ἀπειθέω"]]
-    - ["not even", 14]
-    - ["I speak against.", [15, speak-against, "ἀντιλέγω"]]
+    - ["nor do I speak against.", [14, nor], [15, speak-against, "ἀντιλέγω"]]
 
 - verse: 6
   status: draft

@@ -299,7 +299,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you", 2]
+    - ["you,", 2]
     - ["proceed,", [3, proceed, "βαδίζω"]]
     - ["repose;", 4]
     - ["for", 6]

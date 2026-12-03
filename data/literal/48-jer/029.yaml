@@ -133,7 +133,7 @@
     - ["and", 21]
     - ["multiply", [22, multiply, "πληθύνω"]]
     - ["and", 23]
-    - ["not be made small,", 24, [25, make-small, "σμικρύνω"]]
+    - ["do not be made small,", 24, [25, make-small, "σμικρύνω"]]
 
 - verse: 7
   status: draft
@@ -468,10 +468,9 @@
 - verse: 28
   status: draft
   literal:
-    - ["Not", 1]
-    - ["because of", [2, because-of]]
+    - ["Because of", [2, because-of]]
     - ["this", 3]
-    - ["he sent", 4]
+    - ["did he not send", 1, 4]
     - ["to", [5, to]]
     - ["you", 6]
     - ["into", 7]

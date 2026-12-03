@@ -407,7 +407,7 @@ has("gen.32.4", "So your servant Iakob says");
 has("gen.43.8", "and both we and you and our baggage may not die");
 has("gen.47.19", "and we and our land will be servants of Pharao");
 has("gen.38.25", "these are");
-has("gen.43.27", "If your older father is healthy");
+has("gen.43.27", "Is your older father healthy");
 // 5. A negation stays with its verb when δέ/γάρ moves; ἄν with a past
 // indicative is "would have", with an optative "would".
 has("gen.40.23", "But the chief cupbearer did not remember Ioseph");
@@ -549,7 +549,7 @@ has("deut.4.26", "you will not spend long days");
 has("lev.27.20", "will no longer redeem at all");
 has("num.32.8", "Did your fathers not make so");
 // a second οὐ-question after an earlier one (crashed)
-has("3kgdms.22.18", "prophesies");
+has("3kgdms.22.18", "prophesy");
 has("num.32.18", "We will not turn back at all");
 lacks("gen.9.11", "any flesh");
 // 5. Infinitives with an accusative subject.
@@ -563,7 +563,7 @@ has("gen.22.18", "because you obeyed my voice");
 has("num.16.33", "they perished out of [the] midst of the gathering");
 has("num.28.10", "through all");
 has("gen.12.1", "out of your land", "into the land which");
-has("lev.20.24", "You inherit their land");
+has("lev.20.24", "You, inherit their land");
 lacks("gen.1.1", "land");
 has("num.11.29", "And who may give");
 // Genesis pins retired (#71): README "Added in the Genesis cleanup".
@@ -899,7 +899,7 @@ has("lev.11.34", "which is drunk in every container will be unclean");
 has("jer.36.28", "the little paper which the king");
 has("4kgdms.7.13", "the horses left behind which were");
 has("isa.65.3", "the demons which are not");
-has("zech.7.7", "these words are which");
+has("zech.7.7", "Are these not words which");
 // Round 7 (#72-#83): supplied linking verbs (owner Q7), existentials, καὶ
 // ἔσται, predicates around εἰμί.
 has("exod.6.2", "said to him, I [am] [the] lord;");
@@ -912,7 +912,7 @@ has("gen.1.2", "and darkness [was] over the abyss");
 has("gen.38.1", "to whom name [was] Heiras");
 has("2kgdms.13.1", "and name to her [was] Themar");
 has("gen.4.21", "And name to his brother [was] Ioubal");
-has("2kgdms.1.4", "Who [is] this word?");
+has("2kgdms.1.4", "What [is] this word?");
 has("ps.88.9", "who [is] like you?");
 lacks("gen.27.19", "I [am] Esau");
 lacks("dan.8.27", "I [am] Daniel");
@@ -1008,6 +1008,83 @@ has("ezek.29.9", "in place of your saying");
 has("ezek.20.12", "of their knowing");
 has("jer.2.7", "of your eating");
 has("dan-th.10.12", "your heart to comprehend");
+
+// Round 8 regressions, fixed in round 9
+has("deut.13.5", "to lead astray you");
+lacks("deut.13.5", "you to wander");
+has("isa.17.3", "of Ephraim's taking refuge");
+has("isa.38.12", "came to be of spinner drawing near");
+has("2kgdms.6.16", "it came to be the ark arriving");
+
+// Round 9: negation, μή, questions
+has("isa.26.14", "not even physicians will set up at all");
+has("isa.27.11", "not even the [one] having formed them will have mercy on at all");
+has("jer.31.40", "he/she/it will no longer fail at all");
+has("hos.2.10", "no one will take her out at all");
+has("exod.9.33", "did not drip any longer");
+has("hos.2.17", "will not remember at all any longer");
+has("ezek.18.17", "interest not even increment he/she/it did not take");
+has("job.41.26", "nothing they will make at all");
+has("job.12.6", "let no one rely");
+has("jer.24.6", "I will not take them down at all");
+has("hos.14.3", "we will no longer say at all");
+has("2chr.32.7", "do not be terrified");
+has("ps.77.22", "nor did they hope");
+has("isa.42.25", "nor put upon soul");
+has("prov.31.5", "having drunk they may not forget");
+has("dan.3.16", "we do not have need");
+has("3kgdms.22.18", "Did I not say to you, This does not prophesy");
+has("judg.8.19", "I would not have killed you");
+has("prov.24.17", "do not gloat over him");
+has("eccl.10.4", "do not forgive");
+has("deut.18.22", "and it do not come to be");
+has("job.34.9", "For do not say");
+has("prov.5.7", "do not make invalid my words");
+has("prov.5.20", "Do not be many");
+has("eccl.7.10", "Do not say, What came to be");
+has("prov.6.20", "and do not thrust away");
+has("judg.13.4", "and do not drink wine");
+has("deut.4.9", "lest you forget");
+has("exod.5.5", "therefore let us not rest");
+has("prov.1.10", "let not ungodly men wander you");
+has("job.6.9", "let him/her/it not slay me");
+has("4kgdms.6.27", "May [the] lord not save you");
+has("ps.6.2", "to your fury do not reprove me, nor with your wrath discipline me");
+has("ps.82.13", "said, Let us inherit");
+has("esth.8.12x", "according to these do not make");
+has("exod.27.20", "And you, direct");
+lacks("2esd.12.17", "You, see");
+has("4kgdms.5.26", "Did my heart not go with you");
+has("4kgdms.5.12", "[Is] not good Abana", "Having gone will I not bathe");
+has("zech.7.6", "do you not eat");
+has("ezek.23.43", "In these do they not commit adultery");
+has("3kgdms.1.13", "did you not swear");
+has("gen.4.7", "did you not sin?");
+has("ezek.23.36", "will you not judge Oola");
+has("4kgdms.15.36", "[are] not these written");
+has("ps.59.12", "[Are] not you, God");
+has("3kgdms.11.41", "behold have these not been written");
+has("ezek.18.25", "does my way not steer? Does your way not steer?");
+has("mal.3.8", "Will human supplant God?");
+has("job.31.26", "Or do we not see");
+has("job.35.2", "Who are you that");
+has("exod.4.1", "they will say that, God has not appeared");
+has("1kgdms.6.6", "When he/she/it mocked them, did they not send");
+has("jer.18.20", "Is he/she/it paid back");
+has("ezek.22.14", "Will your hands hold");
+has("dan.6.12", "but if not,");
+has("exod.10.26", "we do not know what we may serve");
+has("gen.44.16", "or what shall we speak");
+has("2esd.12.19", "What [is] this utterance you make?");
+has("isa.22.1", "What came to be to you");
+has("2esd.12.3", "Because of what will it not");
+has("nah.3.19", "upon whom did your wickedness not come over");
+has("isa.6.8", "Whom shall I send");
+has("dan.12.8", "what [is] the untying");
+has("jonah.1.8", "out of what sort of country");
+has("job.38.19", "to what sort of earth");
+has("ps.29.10", "What benefit [is] in my blood");
+has("esth.6.4", "Who [is] in the court?");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

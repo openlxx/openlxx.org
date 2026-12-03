@@ -37,7 +37,6 @@
   why: "πνεῦμα is the subject of ἀναβῇ; read as accusative the verb got its own pronoun."
 - word: "eccl.10.4#11"
   sense: let-go
-  subject: ""
   why: "τόπον σου μὴ ἀφῇς: a prohibition, \"do not let go your place\" (leave it), not \"forgive\"; with the object before μή the rule gave \"you do not\", a statement for a command."
 - word: "eccl.10.4#12"
   sense: because
@@ -123,9 +122,6 @@
 - word: "eccl.11.3#26"
   tag: "N-NSN"
   why: "τὸ ξύλον is the subject of πεσεῖται."
-- word: "eccl.11.5#6"
-  english: "what"
-  why: "τίς ἡ ὁδός: of a thing, \"what\"."
 - word: "eccl.11.5#10"
   after: "[is]"
   why: "τίς ἡ ὁδὸς τοῦ πνεύματος: verbless indirect question."
@@ -261,26 +257,6 @@
 - word: "eccl.7.8#7"
   after: "[is]"
   why: "ἀγαθὸν μακρόθυμος ὑπὲρ ὑψηλόν: a second verbless clause, asyndetic."
-- verse: "eccl.7.10"
-  why: "μὴ εἴπῃς is a prohibition, \"Do not say\"; the question mark belongs to the quoted speech, and the μή-question rule made it \"Shall you say\" (with (sense not) it gave the statement \"You do not say\"). Rule fault: a μή + second person subjunctive before speech whose question mark ends the sentence."
-  literal:
-    - ["Do not say,", 1, 2]
-    - ["What", 3]
-    - ["came to be", 4]
-    - ["that", 5]
-    - ["the former", 6, [8, attributive], [9, former, "πρότερος"]]
-    - ["days", 7]
-    - ["were", 10]
-    - ["good", [11, good, "ἀγαθός"]]
-    - ["beyond", 12]
-    - ["these?", 13]
-    - ["That", 14]
-    - ["not", 15]
-    - ["in", 16]
-    - ["wisdom", 17]
-    - ["you questioned", [18, question, "ἐπερωτάω"]]
-    - ["concerning", 19]
-    - ["this.", 20]
 - word: "eccl.7.11#1"
   after: "[is]"
   why: "ἀγαθὴ σοφία μετὰ κληρονομίας: verbless; ἀγαθή is the predicate."
@@ -782,9 +758,6 @@
     - ["you,", 11]
     - ["fear", 14]
     - ["God.", [12, unrendered], 13]
-- word: "eccl.5.8#13"
-  subject: ""
-  why: "μὴ θαυμάσῃς: a prohibition, \"do not marvel\"; after the ἐάν clause the rule gave \"you do not marvel\", a statement for a command."
 - word: "eccl.5.10#15"
   after: "[is]"
   why: "καί γε τοῦτο ματαιότης: verbless."
@@ -926,12 +899,6 @@
 - word: "eccl.1.2#10"
   before: "[are]"
   why: "τὰ πάντα ματαιότης: verbless clause."
-- word: "eccl.1.3#1"
-  english: "What"
-  why: "τίς περισσεία: of a thing, \"what\" (as 11:5)."
-- word: "eccl.1.3#2"
-  after: "[is]"
-  why: "τίς περισσεία τῷ ἀνθρώπῳ: verbless question."
 - word: "eccl.1.5#14"
   lemma: "ἕλκω"
   tag: "V-PAI-3S"
@@ -1091,12 +1058,6 @@
 - word: "eccl.3.1#3"
   before: "[is]"
   why: "Τοῖς πᾶσιν ὁ χρόνος: verbless clause."
-- word: "eccl.3.9#1"
-  english: "What"
-  why: "τίς περισσεία: of a thing, \"what\", as 1:3."
-- word: "eccl.3.9#2"
-  after: "[is]"
-  why: "τίς περισσεία τοῦ ποιοῦντος: verbless question."
 - word: "eccl.3.10#1"
   tag: "V-2AAI-1S"
   why: "The speaker's \"I saw\" (εἶδον), as 1:14."

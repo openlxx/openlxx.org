@@ -324,9 +324,6 @@
 - word: "ezek.36.11#20"
   sense: just-as
   why: "ὥσπερ τὰ ἔμπροσθεν ὑμῶν: a comparison with the former days, \"just as\", not \"as if\"."
-- word: "ezek.36.15#4"
-  sense: any-longer
-  why: "οὐκ ἀκουσθήσεται οὐκέτι: the doubled negation; English \"not ... no longer\" would cancel it."
 - word: "ezek.36.20#22"
   before: "[are]"
   why: "Λαὸς Κυρίου οὗτοι: a verbless clause."
@@ -416,9 +413,6 @@
   lemma: "οὗ"
   tag: "ADV"
   why: "ἐκ μέσου τῶν ἐθνῶν οὗ εἰσήλθοσαν ἐκεῖ: the adverb \"where\" (as 36:20-22), not the relative."
-- word: "ezek.37.22#30"
-  sense: any-longer
-  why: "οὐδὲ μὴ ... οὐκέτι: the doubled negation; English \"nor ... no longer\" would cancel it."
 - word: "ezek.37.24#6"
   before: "[will be]"
   why: "ὁ δοῦλός μου Δαυεὶδ ἄρχων: a verbless clause; future as ἔσται after it."
@@ -1255,9 +1249,6 @@
 - word: "ezek.12.20#16"
   sense: that
   why: "ἐπιγνώσεσθε διότι ἐγὼ Κύριος: what they will know, \"that\"."
-- word: "ezek.12.22#3"
-  english: "what"
-  why: "τίς ἡ παραβολὴ ὑμῖν: \"what [is] the parable\"; a verbless τίς question, not \"who\"."
 - word: "ezek.12.24#1"
   sense: because
   why: "ὅτι gives the reason; οὐκ ἔσται ἔτι πᾶσα ὅρασις ψευδής is existential, \"[there] will not be\"."
@@ -1267,24 +1258,6 @@
 - word: "ezek.12.27#21"
   sense: long
   why: "εἰς καιροὺς μακρούς: long seasons, not \"farther\"."
-- word: "ezek.12.28#12"
-  sense: any-longer
-  why: "Οὐ μὴ μηκύνωσιν οὐκέτι: after another negative, \"any longer\"; \"not ... no longer\" would cancel in English."
-- verse: "ezek.11.3"
-  why: "Οὐχὶ ... οἰκοδόμηνται αἱ οἰκίαι; inside speech after οἱ λέγοντες: the οὐ-question inversion was put outside the speech (\"the [ones] saying have the houses, Not been built\"). Rule fault: the inversion must stay inside the speech it opens."
-  literal:
-    - ["the [ones] saying,", 1, 2]
-    - ["Have", [5, build, "οἰκοδομέω"]]
-    - ["the houses", 6, [7, house, "οἰκία"]]
-    - ["not", [3, not]]
-    - ["been built", {cont: 5}]
-    - ["recently?", 4]
-    - ["This", 8]
-    - ["is", 9]
-    - ["the cauldron,", 10, [11, cauldron, "λέβης"]]
-    - ["but", 13]
-    - ["we", 12]
-    - ["the meats.", 14, 15]
 - verse: "ezek.12.9"
   why: "οὐκ εἶπαν ... ; after the vocative Υἱὲ ἀνθρώπου: a question expecting yes, \"Did ... not say\"; the οὐ-question rule needs the οὐ to open the sentence, so the statement \"did not say\" reversed the sense."
   literal:
@@ -1370,9 +1343,6 @@
 - word: "ezek.28.21#3"
   sense: set-steadfastly
   why: "στηρίζω τὸ πρόσωπον: set the face (sense set-steadfastly), not support."
-- word: "ezek.28.24#4"
-  sense: any-longer
-  why: "οὐκ ἔσονται οὐκέτι: the doubled negation; English \"not ... no longer\" would cancel it."
 - word: "ezek.28.24#23"
   subject: "they"
   why: "καὶ γνώσονται: the people of Israel know, not the spike and thorn of the clause before."
@@ -1526,9 +1496,6 @@
 - word: "ezek.24.25#5"
   sense: not
   why: "οὐχὶ ἐν τῇ ἡμέρᾳ ...; (24:25-26): the question's negation, \"not\", not the answer \"no\"."
-- word: "ezek.24.27#17"
-  sense: any-longer
-  why: "οὐ μὴ ἀποκωφωθῇς οὐκέτι: the doubled negation; \"not ... no longer\" would cancel it (as exod.9.33#27)."
 - word: "ezek.25.2#3"
   sense: set-steadfastly
   why: "στηρίζω τὸ πρόσωπον: set the face (sense set-steadfastly), not support."
@@ -2238,9 +2205,6 @@
 - word: "ezek.23.34#9"
   tag: "N-APF"
   why: "τὰς νεομηνίας αὐτῆς: accusative plural with its article, \"her new moons\"."
-- word: "ezek.23.35#18"
-  english: "you,"
-  why: "καὶ σὺ λάβε: σύ with the imperative is an address, as Exod 30:23; \"and you take\" read as a statement."
 - word: "ezek.23.37#11"
   subject: "they"
   why: "τὰ ἐνθυμήματα αὐτῶν ἐμοιχῶντο: the intents are the accusative; the women are the subject, not the intents."
@@ -2478,9 +2442,6 @@
 - word: "ezek.20.39#13"
   sense: remove
   why: "τὰ ἐπιτηδεύματα αὐτοῦ ἐξάρατε: put away, remove the practices."
-- word: "ezek.20.39#30"
-  sense: any-longer
-  why: "οὐ βεβηλώσετε οὐκέτι: the doubled negation; \"not ... no longer\" would cancel it (as exod.9.33#27)."
 - word: "ezek.20.40#10"
   english: "high"
   why: "ἐπ’ ὄρους ὑψηλοῦ: the adjective agrees with ὄρους; \"of high\" read it as a second genitive noun."
@@ -2598,9 +2559,6 @@
 - word: "ezek.21.5#5"
   sense: that
   why: "ἐπιγνώσεται ... διότι: what is recognized, \"that\"."
-- word: "ezek.21.5#18"
-  sense: any-longer
-  why: "οὐκ ἀποστρέψει οὐκέτι: the doubled negation, as 20:39#30."
 - word: "ezek.21.7#8"
   tag: "I-GSN"
   why: "Ἕνεκα τίνος: on account of what (the news), not \"who\"."
@@ -2834,9 +2792,6 @@
 - word: "ezek.3.18#5"
   english: "to the"
   why: "ἐν τῷ λέγειν με τῷ ἀνόμῳ: the one spoken to, \"to the lawless\", not \"by\"."
-- word: "ezek.4.8#10"
-  english: "do not be turned"
-  why: "μὴ στραφῇς: μή + aorist subjunctive second person is a prohibition, \"do not be turned\"; the rules gave \"and not be turned\" after καί."
 - word: "ezek.4.14#6"
   sense: unrendered
   english: "of"
@@ -3337,9 +3292,6 @@
 - word: "ezek.45.7#23"
   after: "[things]"
   why: "τῶν ἀπαρχῶν τῶν ἁγίων: the substantival neuter plural."
-- word: "ezek.45.8#12"
-  sense: any-longer
-  why: "οὐ καταδυναστεύσουσιν οὐκέτι: the doubled negation, as 20:39#30."
 - word: "ezek.45.9#5"
   subject: "it"
   why: "Ἱκανούσθω ὑμῖν: impersonal, as 44:6 and deut.1.6#10."
@@ -3606,9 +3558,6 @@
 - word: "ezek.43.7#25"
   tag: "N-NSN"
   why: "τὸ ὄνομά μου: the subject of κατασκηνώσει, not its object (\"he/she/it will house my name\")."
-- word: "ezek.43.7#36"
-  sense: any-longer
-  why: "οὐ βεβηλώσουσιν οὐκέτι: the doubled negation; \"will not profane no longer\" would cancel it (as Zech 11:6)."
 - word: "ezek.43.8#16"
   tag: "V-PMP-APF"
   sense: hold-to

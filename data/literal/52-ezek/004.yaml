@@ -59,7 +59,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you", 2]
+    - ["you,", 2]
     - ["take", 3]
     - ["to yourself", 4]
     - ["iron", [6, iron, "σιδηροῦς"]]
@@ -222,7 +222,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you", 2]
+    - ["you,", 2]
     - ["take", 3]
     - ["to yourself", 4]
     - ["wheat", [5, wheat, "πυρός"]]
