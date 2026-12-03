@@ -7,7 +7,19 @@ import { Layout } from "./Layout";
 import { ListenPage } from "./Listen";
 import { ProgressPage } from "./Progress";
 import { MembersPage } from "./Members";
-import type { Page, Viewer } from "./page";
+import {
+  ACCOUNT,
+  ATTENTION,
+  DATA,
+  LISTEN,
+  MEMBERS,
+  READ,
+  REVIEW,
+  SEARCH,
+  STUDY,
+  type Page,
+  type Viewer,
+} from "./page";
 import { BookIndex, BookPage, ChapterPage } from "./Reading";
 import { ReviewPage } from "./Review";
 import { SearchPage } from "./Search";
@@ -15,7 +27,7 @@ import { StudyPage } from "./Study";
 
 export function App({ page, viewer }: { page: Page; viewer?: Viewer | null }) {
   return (
-    <Layout viewer={viewer}>
+    <Layout viewer={viewer} current={section(page)}>
       {page.kind === "home" ? (
         <Home stats={page.stats} />
       ) : page.kind === "books" ? (
@@ -49,6 +61,36 @@ export function App({ page, viewer }: { page: Page; viewer?: Viewer | null }) {
       )}
     </Layout>
   );
+}
+
+/** The masthead link of the page's section, if it has one. */
+export function section(page: Page): string | undefined {
+  switch (page.kind) {
+    case "books":
+    case "book":
+      return page.study ? STUDY : READ;
+    case "chapter":
+      return READ;
+    case "study":
+      return STUDY;
+    case "listen":
+      return LISTEN;
+    case "search":
+      return SEARCH;
+    case "data":
+      return DATA;
+    case "review":
+    case "progress":
+      return REVIEW;
+    case "attention":
+      return ATTENTION;
+    case "members":
+      return MEMBERS;
+    case "account":
+      return page.account.form === "account" ? ACCOUNT : undefined;
+    default:
+      return undefined;
+  }
 }
 
 /** The page's <title> and description. */

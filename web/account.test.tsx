@@ -82,12 +82,26 @@ describe("council account pages", () => {
   });
 
   it("shows the sign-in link when signed out, the name when signed in, and neither when prerendered", () => {
-    expect(renderToString(<App page={join} viewer={null} />)).toContain("Council members sign in");
+    expect(renderToString(<App page={join} viewer={null} />)).toContain(
+      '<a class="button signin" href="/review/sign-in/">Council members sign in</a>'
+    );
     const signedIn = renderToString(<App page={join} viewer={{ name: "Basil", admin: false }} />);
-    expect(signedIn).toContain('href="/review/account/">Basil</a>');
+    expect(signedIn).toContain('<a class="button me" href="/review/account/">Basil</a>');
     expect(signedIn).not.toContain("Council members sign in");
     expect(renderToString(<App page={join} />)).not.toContain("Council members sign in");
   });
+});
+
+it("marks the page's section in the masthead with aria-current (#223)", () => {
+  const html = renderToString(<App page={join} viewer={null} />);
+  expect(html).not.toContain('aria-current="page"');
+  const account: Page = {
+    kind: "account",
+    account: { form: "account", csrf: "t", name: "Basil", admin: false },
+  };
+  const mine = renderToString(<App page={account} viewer={{ name: "Basil", admin: false }} />);
+  expect(mine).toContain('href="/review/account/" aria-current="page">Basil</a>');
+  expect(mine.match(/aria-current="page"/g)).toHaveLength(1);
 });
 
 describe("council members page", () => {
@@ -122,7 +136,7 @@ describe("council members page", () => {
   it("draws each action as a plain post with its CSRF token, and the new link once", () => {
     const html = renderToString(<App page={page} viewer={{ name: "Anna", admin: true }} />);
     expect(html).toContain(CRUMB);
-    expect(html).toContain('href="/review/members/">Members</a>');
+    expect(html).toContain('href="/review/members/" aria-current="page">Members</a>');
     expect(html).toContain('<form method="post" action="/review/members/1/reset">');
     expect(html).toContain('name="change" value="make-member"');
     expect(html).toContain('<form method="post" action="/review/members/2">');
