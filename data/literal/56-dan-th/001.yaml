@@ -8,8 +8,8 @@
   status: draft
   literal:
     - ["In", [1, in, "ἐν"]]
-    - ["year", 2]
     - ["third", [3, third, "τρίτος"]]
+    - ["year", 2]
     - ["of the kingdom", 4, 5]
     - ["of Ioakeim", [6, name, "Ἰωακείμ"]]
     - ["king", 7]
@@ -288,8 +288,8 @@
     - ["indeed", 2]
     - ["your", 5]
     - ["servants", [3, absorbed], 4]
-    - ["days", 6]
-    - ["ten,", 7]
+    - ["ten", 7]
+    - ["days,", 6]
     - ["and", 8]
     - ["let them give", [9, give, "δίδωμι"]]
     - ["to us", 10]
@@ -335,8 +335,8 @@
     - ["and", 4]
     - ["tested", 5]
     - ["them", 6]
-    - ["days", 7]
-    - ["ten.", 8]
+    - ["ten", 8]
+    - ["days.", 7]
 
 - verse: 15
   status: draft

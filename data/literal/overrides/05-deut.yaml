@@ -338,31 +338,6 @@
     - ["rather", 29, [30, alla-phrase]]
     - ["with rubbing out", [31, rubbing-out, "ἐκτριβή"]]
     - ["you will be rubbed out.", [32, rub-out, "ἐκτρίβω"]]
-- verse: "deut.4.28"
-  why: "οὔτε μὴ ἀκούσωσιν ... : μή after οὔτε is the emphatic negation (as οὐδὲ μή \"nor at all\"), not \"lest\"; the rules gave \"nor lest they hear\". Also θεοῖς ἑτέροις \"to other gods\" (the attributive adjective was not moved, \"to gods to other\"). Rule fault: οὔτε μή + subjunctive."
-  literal:
-    - ["And", 1]
-    - ["you will serve", [2, serve, "λατρεύω"]]
-    - ["there", 3]
-    - ["to other", 5]
-    - ["gods,", 4]
-    - ["works", 6]
-    - ["of hands", 7]
-    - ["of humans,", 8]
-    - ["to trees", [9, tree, "ξύλον"]]
-    - ["and", 10]
-    - ["to stones,", 11]
-    - ["which", 12]
-    - ["will not see", 13, 14]
-    - ["nor", 15]
-    - ["at all", [16, at-all]]
-    - ["will they hear", 17]
-    - ["nor", 18]
-    - ["at all", [19, at-all]]
-    - ["will they eat", 20]
-    - ["nor", 21]
-    - ["at all", [22, at-all]]
-    - ["will they smell.", [23, smell, "ὀσφραίνομαι"]]
 - verse: "deut.4.31"
   why: "οὐδὲ μὴ ἐκτρίψει σε: with a verb whose English ends in a particle and an object pronoun the rules dropped \"nor ... at all\" (lint error); written as README's οὐδὲ μή \"nor at all will ...\". ὅτι gives the reason (\"because\"), and the verbless θεὸς οἰκτίρμων Κύριος ὁ θεός σου takes \"[is]\". Rule fault: οὐδὲ μή + particle verb + pronoun."
   literal:
@@ -2579,9 +2554,6 @@
 - word: "deut.34.12#2"
   after: "[things]"
   why: "τὰ θαυμάσια τὰ μεγάλα: the adjective as a noun."
-- word: "deut.34.12#14"
-  sense: all
-  why: "παντὸς Ἰσραήλ: all Israel, the people as a whole (as Num 16:34)."
 # Deut 25-26
 - word: "deut.25.2#6"
   sense: blow
@@ -2829,29 +2801,6 @@
 - word: "deut.28.65#6"
   tag: "D-DPN"
   why: "ἐκείνοις agrees with ἔθνεσιν, neuter: \"those nations\"."
-- verse: "deut.27.9"
-  why: "παντὶ Ἰσραὴλ λέγοντες: the name after the addressee παντί was taken as the start of the speech (rule fault in mark-name-speech!: a name right after πᾶς in the dative is that dative's noun), giving \"spoke to every, Israel saying\", as if Israel were called. πᾶς is \"all\", the people as a whole (as 34:12)."
-  literal:
-    - ["And", 1]
-    - ["Moyses", 3]
-    - ["and", 4]
-    - ["the priests", 5, 6]
-    - ["the Leuitai", 7, [8, name, "Λευίτης"]]
-    - ["spoke", 2]
-    - ["to all", [9, all]]
-    - ["Israel", 10]
-    - ["saying,", 11]
-    - ["Be silent", 12]
-    - ["and", 13]
-    - ["hear,", 14]
-    - ["Israel;", 15]
-    - ["in", 16]
-    - ["this", 19]
-    - ["day", [17, absorbed], 18]
-    - ["you have come to be", 20]
-    - ["into", 21]
-    - ["people", 22]
-    - ["to the lord your God.", 23, 24, 25, 26]
 - verse: "deut.28.65"
   why: "οὐδ’ οὐ μὴ γένηται: οὐδέ before οὐ μή gave \"not even standing will not come to be at all\", a double negative an English reader can take as a positive (rule fault, as 13:8 and 15:7). Pinned as there: the middle οὐ unrendered, μή \"at all\", \"nor at all will ... come to be\"."
   literal:
@@ -2884,9 +2833,6 @@
     - ["and", 31]
     - ["melting", [32, melt, "τήκω"]]
     - ["soul.", 33]
-- word: "deut.27.14#6"
-  sense: all
-  why: "As 27:9#9."
 - word: "deut.28.35#6"
   tag: "A-DSN"
   why: "πονηρῷ agrees with ἕλκει, neuter: \"evil sore\"."
@@ -2905,9 +2851,6 @@
 - word: "deut.27.3#19"
   sense: ever
   why: "ἡνίκα ἐάν: indefinite \"when ever\" (as 25:19)."
-- word: "deut.25.5#26"
-  english: "drawing near"
-  why: "ἀνδρὶ μὴ ἐγγίζοντι: the participle shares its noun's \"to\"; the rules gave it a second one (rule fault: doubled dative helper)."
 - word: "deut.25.6#2"
   subject: "it"
   why: "καὶ ἔσται ... κατασταθήσεται: \"and it will be\", the child being the subject of κατασταθήσεται."
@@ -2942,12 +2885,6 @@
 - word: "deut.29.15#5"
   english: "being"
   why: "The participle shares its article's \"to\" (rule fault: doubled dative helper)."
-- word: "deut.29.15#15"
-  after: "[ones]"
-  why: "As 29:15#3."
-- word: "deut.29.15#17"
-  english: "being"
-  why: "As 29:15#5."
 - word: "deut.29.16#1"
   sense: because
   why: "ὅτι gives the reason."

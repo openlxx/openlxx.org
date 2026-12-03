@@ -234,9 +234,9 @@
     - ["And", 1]
     - ["on the fifteenth", 2, [3, fifteenth, "πεντεκαιδέκατος"]]
     - ["day", 4]
-    - ["of the seventh", 5, [7, attributive], 8]
+    - ["of this", 9]
+    - ["seventh", [5, absorbed], [7, attributive], 8]
     - ["month", [6, month, "μήν"]]
-    - ["this", 9]
     - ["summoned", [10, summoned, "ἐπίκλητος"]]
     - ["holy", 11]
     - ["will be", 12]
@@ -563,8 +563,7 @@
     - ["rams,", [7, ram, "κριός"]]
     - ["yearling", [10, yearling, "ἐνιαύσιος"]]
     - ["lambs", [9, lamb, "ἀμνός"]]
-    - ["ten", 11]
-    - ["four", 12]
+    - ["fourteen", [11, teen-phrase], [12, teen]]
     - ["unblemished;", 13]
 
 - verse: 30

@@ -8,8 +8,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["year", 2]
     - ["second", 3]
+    - ["year", 2]
     - ["to Ioas", [4, unrendered], [5, name, "Ἰωάς"]]
     - ["son", 6]
     - ["of Ioachas", [7, name, "Ἰωαχάς"]]
@@ -544,8 +544,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["year", 2]
     - ["fifteenth", 3]
+    - ["year", 2]
     - ["of Amesseias", [4, unrendered], [5, name, "Ἀμεσσείας"]]
     - ["to son", 6]
     - ["of Ioas", [7, name, "Ἰωάς"]]

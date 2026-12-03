@@ -315,8 +315,7 @@
 - verse: 20
   status: draft
   literal:
-    - ["Do not", 1]
-    - ["be", 3]
+    - ["Do not be", 1, 3]
     - ["much", 2]
     - ["to", [4, to]]
     - ["foreign,", 5]

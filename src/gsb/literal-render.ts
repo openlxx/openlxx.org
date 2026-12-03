@@ -25,7 +25,10 @@ import {
   analyzeVerse,
   COMPARISONS,
   isNom,
+  ADJ_GENITIVE,
   KIN_NOUNS,
+  POSSESSIVE_ADJECTIVES,
+  looseAgree,
   movedPossessive,
   npNoun,
   phraseBefore,
@@ -35,6 +38,7 @@ import {
 import {
   agree,
   BLESSING,
+  CAPITAL_TITLES,
   caseOf,
   CLAUSE_OPENERS,
   COLLECTIVES,
@@ -539,11 +543,164 @@ function mergeNegation(span0: Unit[]): Unit[] {
   return span;
 }
 
+/** Nouns of direction and measure a numeral follows as its amount: εὖρος πεντήκοντα. */
+const MEASURE_NOUNS = [
+  "μῆκος",
+  "εὖρος",
+  "πλάτος",
+  "ὕψος",
+  "βάθος",
+  "βορρᾶς",
+  "νότος",
+  "λίψ",
+  "ἀνατολή",
+  "δυσμή",
+  "θάλασσα",
+  "ἀπηλιώτης",
+];
+
+/**
+ * A numeral NUM fits the noun X: an indeclinable one in any case (δέκα), a
+ * declined one in X's case and number, and in its gender unless the form
+ * hides it (τρεῖς, τέσσαρες: γυναῖκας δέκα τέσσαρας "fourteen women"; not
+ * μηνὶ μιᾷ, μυριάδες τέσσαρες δισχίλιοι).
+ */
+const numeralAgree = (x: U, num: U): boolean =>
+  indeclinable(num)
+    ? caseOf(num) === false || caseOf(num) === caseOf(x)
+    : caseOf(num) === caseOf(x) &&
+      numOf(num) === numOf(x) &&
+      (agree(x, num) || lemmaIn(num, "τρεῖς", "τέσσαρες", "δύο"));
+
+/** An indeclinable word (A-NUI: δέκα, εἴκοσι), whatever case the rules gave it. */
+const indeclinable = (y: U): boolean => !!y && String(u(y, "tag")).endsWith("-NUI");
+
+/**
+ * An adjective Y agrees with the noun X as far as the forms show: case and
+ * number, and gender save masculine against neuter (ἔθνος μέγα καὶ ἰσχυρόν,
+ * ἰσχυρόν tagged masculine), an adjective of two endings for a feminine noun
+ * (ἐνκρυφίαν κρίθινον), and a neuter's nominative for its accusative.
+ */
+function adjAgree(x: U, y: U): boolean {
+  if (agree(x, y) || neuterAgree(x, y)) return true;
+  if (T(u(y as Unit, "no-fem")) && looseAgree(x, y)) return true;
+  // (masculine against neuter only where the form hides it: a dative, or
+  // -ον; not a genitive, where the adjective is as often a person's,
+  // ἀπὸ προσώπου ἐχθροῦ "from face of enemy")
+  return (
+    caseOf(x) !== false &&
+    caseOf(x) === caseOf(y) &&
+    numOf(x) === numOf(y) &&
+    genOf(x) !== "F" &&
+    genOf(y) !== "F" &&
+    (caseOf(y) === "D" ||
+      (numOf(y) === "S" &&
+        String(u(y as Unit, "greek"))
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .endsWith("ον")) ||
+      // (an ordinal is no person's: ἔτους πρώτου "of first year")
+      lemmaIn(y, ...ORDINALS))
+  );
+}
+
+/** Ordinal adjectives (ἔτους πρώτου, μηνὶ τρίτῳ). */
+const ORDINALS = [
+  "πρῶτος",
+  "δεύτερος",
+  "τρίτος",
+  "τέταρτος",
+  "πέμπτος",
+  "ἕκτος",
+  "ἕβδομος",
+  "ὄγδοος",
+  "ἔνατος",
+  "δέκατος",
+  "ἑνδέκατος",
+  "δωδέκατος",
+  "εἰκοστός",
+  "τριακοστός",
+  "τεσσαρακοστός",
+  "πεντηκοστός",
+];
+
+/** A neuter's nominative and accusative are one form: θηρίον τέταρτον φοβερόν (tagged nominative). */
+const neuterAgree = (a: U, b: U): boolean =>
+  genOf(a) === "N" &&
+  genOf(b) === "N" &&
+  numOf(a) === numOf(b) &&
+  ["N", "A"].includes(caseOf(a) as string) &&
+  ["N", "A"].includes(caseOf(b) as string);
+
+/**
+ * Whether NN, right after the adjective A, is A's own complement (ὅμοιος
+ * αὐτῷ, ἄξιος θανάτου), so that A stays after its noun: a dative, unless A
+ * is of a material (-ινος, -οῦς: ῥάβδος καλαμίνη τῷ οἴκῳ); a genitive only
+ * after an adjective that takes one (ἐν ὄρει ἁγίῳ θεοῦ "in holy mountain of
+ * God").
+ */
+function adjectiveComplement(env: Env, a: U, nn: U, after: U = false): boolean {
+  if (!nn || !(isNominal(nn) || T(u(nn, "phrase"))) || u(nn, "role") === "possessive") return false;
+  const c = caseOf(nn);
+  const l = String(lemma(a));
+  // (ἐν ἔτει εἰκοστῷ καὶ τρίτῳ τῷ Ἰωάς: the year's king, not the adjective's)
+  if (is(nn, "T") && !!after && isNameLike(env, after)) return false;
+  // (nor ἕτερος and adjectives of size: γυνὴ ἑτέρα τῷ Ἰερεμεήλ "other woman to Ieremeel")
+  if (c === "D")
+    return !(
+      l.endsWith("ινος") ||
+      l.endsWith("οῦς") ||
+      ["ἕτερος", "ἄλλος", "πολύς", "μέγας", "μικρός"].includes(l)
+    );
+  if (c !== "G") return false;
+  return (
+    lemmaIn(a, ...ADJ_GENITIVE) ||
+    field(unitSense(env, a), "genitive") !== false ||
+    tagField(tp(a), "degree") === "C"
+  );
+}
+
+/**
+ * The index of the noun after article + genitive phrase (τὸ τοῦ βασιλέως
+ * πρόσταγμα, τὸν τοῦ Βαραχίου υἱόν, τὴν Ἁμὰν κακίαν, τὰ τῆς Ἰουδαίας μέρη),
+ * when the article at I agrees with that noun and not with the genitive; or
+ * false. A genitive article needs a genitive article inside (τοῦ τοῦ
+ * βασιλέως οἴκου), since τοῦ βασιλέως οἴκου is two phrases.
+ */
+function sandwichNoun(env: Env, span: readonly Unit[], i: number): number | F {
+  const x = span[i];
+  const at = (k: number): U => (k >= 0 && k < span.length ? span[k] : false);
+  let j = i + 1;
+  const innerArticle = is(at(j), "T") && caseOf(at(j)) === "G";
+  if (innerArticle) j++;
+  if (caseOf(x) === "G" && !innerArticle) return false;
+  while (at(j) && is(at(j), "A") && caseOf(at(j)) === "G" && noPost(at(j))) j++;
+  const g = at(j);
+  if (!g || !noPost(g) || T(u(g, "moved"))) return false;
+  const caseless = isCaselessName(g) && caseOf(g) === false;
+  if (!((is(g, "N") && caseOf(g) === "G") || (caseless && !innerArticle))) return false;
+  if (agree(x, g)) return false;
+  j++;
+  // (past the genitive's possessive: τὸ τοῦ ἀδελφοῦ σου ὄνομα)
+  if (at(j) && is(at(j), "P") && caseOf(at(j)) === "G" && noPost(at(j - 1))) j++;
+  const n = at(j);
+  if (
+    !n ||
+    !is(n, "N") ||
+    isNameLike(env, n) ||
+    !agree(x, n) ||
+    T(u(n, "moved")) ||
+    !range(j - i, i).every((k) => noPost(span[k]))
+  )
+    return false;
+  return j;
+}
+
 /**
  * `np-internal-moves`: possessive and demonstrative pronouns before their
  * noun (absorbing its article), attributive adjectives before their noun.
  */
-function npInternalMoves(span0: Unit[]): Unit[] {
+function npInternalMoves(env: Env, span0: Unit[]): Unit[] {
   const transferHelper = (lst: Unit[], toIdx: number, fromIdx: number): Unit[] => {
     // The phrase's helper (and a speech-opening capital) move to its new first word.
     const from = listRef(lst, fromIdx);
@@ -557,6 +714,9 @@ function npInternalMoves(span0: Unit[]): Unit[] {
   };
   let span = span0;
   let i = 0;
+  let sandwich: number | F;
+  let demStart: [number, boolean] | F;
+  let partAt: number | F;
   while (i < span.length) {
     const cur = span;
     const x = cur[i];
@@ -599,6 +759,109 @@ function npInternalMoves(span0: Unit[]): Unit[] {
       const t0 = pp && lemmaIn(pp, "μή") ? i - 2 : i - 1;
       span = move(lsc(span, i, uPlus(x, { moved: true })), i, t0 - silentArticle(span, t0));
       i++;
+    } else if (
+      // ὅπως εὖ σοι ᾖ "in order that it may be well to you": the impersonal
+      // verb goes before εὖ
+      lemmaIn(x, "εὖ") &&
+      noPost(x) &&
+      (() => {
+        const k = is(nx, "P") && caseOf(nx) === "D" && noPost(nx) ? i + 2 : i + 1;
+        return !!at(k) && T(u(at(k), "esti-it")) && lemmaIn(at(k), "εἰμί", "γίνομαι");
+      })()
+    ) {
+      const k = is(nx, "P") && caseOf(nx) === "D" ? i + 2 : i + 1;
+      const v = cur[k];
+      span = move(
+        lsc(
+          lsc(span, i, uPlus(x, { cap: false, speech: false, moved: true })),
+          k,
+          uPlus(v, { cap: T(u(x, "cap")), speech: T(u(x, "speech")) })
+        ),
+        k,
+        i
+      );
+      i = k + 1;
+    } else if (
+      // τούτου ἕνεκεν "on account of this", Τίνος ἕνεκεν "On account of what":
+      // the preposition after its genitive goes before it
+      is(x, "D", "I", "P", "N") &&
+      caseOf(x) === "G" &&
+      u(x, "role") !== "possessive" &&
+      noPost(x) &&
+      lemmaIn(nx, "ἕνεκα") &&
+      !T(u(nx, "moved")) &&
+      !(p && is(p, "T", "N", "A", "PREP") && noPost(p)) &&
+      // (not one governing the genitive after it: τούτου ἕνεκεν τοῦ λόγου)
+      !(at(i + 2) && caseOf(at(i + 2)) === "G" && isNominal(at(i + 2)))
+    ) {
+      span = move(
+        lsc(
+          lsc(
+            span,
+            i,
+            // (τίνος ἕνεκεν asks the reason: "what", not "whom")
+            uPlus(x, {
+              helper: "",
+              cap: false,
+              speech: false,
+              ...(is(x, "I") ? { fixed: "what" } : {}),
+            })
+          ),
+          i + 1,
+          uPlus(nx as Unit, { moved: true, speech: T(u(x, "speech")), cap: T(u(x, "cap")) })
+        ),
+        i + 1,
+        i
+      );
+      i += 2;
+    } else if (
+      // ἐν σίτου πράσει "in sale of grain", εἰς γῆς βάθος "into deepness of
+      // earth": after a preposition that takes no genitive, a genitive noun
+      // before the preposition's own noun follows it
+      lemmaIn(x, "ἐν", "εἰς", "πρός", "σύν") &&
+      noPost(x) &&
+      nx &&
+      is(nx, "N") &&
+      caseOf(nx) === "G" &&
+      !isNameLike(env, nx) &&
+      noPost(nx) &&
+      !T(u(nx, "moved")) &&
+      at(i + 2) &&
+      is(at(i + 2), "N") &&
+      ["D", "A"].includes(caseOf(at(i + 2)) as string) &&
+      !isNameLike(env, at(i + 2)) &&
+      !T(u(at(i + 2), "moved"))
+    ) {
+      const head = at(i + 2) as Unit;
+      span = move(
+        lsc(
+          lsc(span, i + 1, uPlus(nx as Unit, { helper: "of" })),
+          i + 2,
+          uPlus(head, { helper: "", moved: true })
+        ),
+        i + 2,
+        i + 1
+      );
+      i += 3;
+    } else if (
+      // τὸ τοῦ βασιλέως πρόσταγμα "the ordinance of the king", τὸν τοῦ
+      // Βαραχίου υἱόν "the son of Barachias", τὴν Ἁμὰν κακίαν "the evil of
+      // Aman": a genitive between an article and its noun goes after the noun
+      is(x, "T") &&
+      ["the", "unrendered"].includes(u(x, "role") as string) &&
+      noPost(x) &&
+      (sandwich = sandwichNoun(env, cur, i)) !== false
+    ) {
+      const k = sandwich;
+      const g = cur[i + 1];
+      const s0 =
+        isCaselessName(g) && caseOf(g) === false
+          ? lsc(span, i + 1, uPlus(g, { helper: "of" }))
+          : span;
+      // (the article is "the" before its noun; the noun takes no helper of its own)
+      const s1 = lsc(s0, i, uPlus(x, { role: "the" }));
+      span = move(lsc(s1, k, uPlus(cur[k], { moved: true, helper: "" })), k, i + 1);
+      i = k + 1;
     } else if (is(x, "R") && caseOf(x) === "G" && lemmaIn(nx, "ἕνεκα") && !T(u(nx, "moved"))) {
       // οὗ εἵνεκεν: "on account of which"
       span = move(
@@ -637,7 +900,9 @@ function npInternalMoves(span0: Unit[]): Unit[] {
       at(i + 2) &&
       is(at(i + 2), "N")
     ) {
-      span = move(lsc(span, i, uPlus(x, { moved: true, cap: false, speech: false })), i + 1, i);
+      // (the phrase's helper goes to the article now first: "of the entire nations")
+      const s = move(lsc(span, i, uPlus(x, { moved: true, cap: false, speech: false })), i + 1, i);
+      span = str(u(x, "helper")) !== "" ? transferHelper(s, i, i + 1) : s;
       i += 2;
     } else if (
       // τοῦ λαοῦ παντός: "all the people", πᾶς before the article
@@ -660,7 +925,16 @@ function npInternalMoves(span0: Unit[]): Unit[] {
       i += 3;
     } else if (is(x, "T") && lemmaIn(nx, "πᾶς") && agree(x, nx) && !T(u(nx, "moved"))) {
       // article + πᾶς: "all the" (τὰ πάντα); with no noun "all the [things]"
-      const nn = at(i + 2);
+      // (τὴν πᾶσαν αὐτοῦ συναγωγήν "all his gathering": a genitive pronoun
+      // between takes the article's place)
+      const possBetween =
+        !!at(i + 2) &&
+        is(at(i + 2), "P") &&
+        caseOf(at(i + 2)) === "G" &&
+        !!at(i + 3) &&
+        is(at(i + 3), "N") &&
+        agree(nx, at(i + 3));
+      const nn = possBetween ? at(i + 3) : at(i + 2);
       const alone =
         !T(u(x, "after")) &&
         !(nn && (isNominal(nn) || T(u(nn, "phrase"))) && agree(nx, nn)) &&
@@ -674,10 +948,161 @@ function npInternalMoves(span0: Unit[]): Unit[] {
                 "[" + (genOf(nx) === "N" ? "thing" : "one") + (numOf(nx) === "P" ? "s" : "") + "]",
             })
           )
-        : span;
+        : possBetween
+          ? lsc(span, i, uPlus(x, { role: "absorbed" }))
+          : span;
       s = move(lsc(s, i + 1, uPlus(nx as Unit, { moved: true })), i + 1, i);
       span = transferHelper(s, i, i + 1);
       i += 2;
+    } else if (
+      // ὁ τὸν ὅρκον φοβούμενος "the [one] fearing the oath": an article, its
+      // participle's object between them, then the participle: the participle
+      // goes right after the article
+      is(x, "T") &&
+      !["infinitive", "absorbed"].includes(u(x, "role") as string) &&
+      !T(u(x, "moved")) &&
+      noPost(x) &&
+      nx &&
+      is(nx, "T") &&
+      caseOf(nx) === "A" &&
+      !agree(x, nx) &&
+      (partAt = (() => {
+        let k = i + 1;
+        while (
+          at(k) &&
+          noPost(at(k)) &&
+          (is(at(k), "T", "N", "A", "D") || u(at(k), "role") === "possessive") &&
+          !isParticiple(at(k))
+        )
+          k++;
+        const y = at(k);
+        return k >= i + 3 && !!y && isParticiple(y) && (agree(x, y) || looseAgree(y, x))
+          ? k
+          : false;
+      })()) !== false
+    ) {
+      const k = partAt as number;
+      const s = lsc(
+        lsc(span, i, uPlus(x, { role: "the-one" })),
+        k,
+        uPlus(cur[k], { moved: true, helper: "" })
+      );
+      span = move(s, k, i + 1);
+      i += 2;
+    } else if (
+      // ἐπὶ τὴν ἡμίονον τὴν ἐμήν "upon my mule": noun + article + possessive
+      // adjective, the adjective before the noun in its articles' place
+      is(x, "T") &&
+      !T(u(x, "moved")) &&
+      nx &&
+      (String(u(nx, "tag")).startsWith("S-") || lemmaIn(nx, ...POSSESSIVE_ADJECTIVES)) &&
+      p &&
+      is(p, "N") &&
+      agree(x, p) &&
+      pp &&
+      is(pp, "T") &&
+      ["the", "unrendered"].includes(u(pp, "role") as string) &&
+      agree(pp, p) &&
+      noPost(pp) &&
+      noPost(p) &&
+      noPost(x)
+    ) {
+      const s = lsc(
+        lsc(lsc(span, i - 2, uPlus(pp, { role: "absorbed" })), i, uPlus(x, { role: "absorbed" })),
+        i + 1,
+        uPlus(nx as Unit, { moved: true, "has-noun": true })
+      );
+      span = transferHelper(move(s, i + 1, i - 2), i - 2, i - 1);
+      i += 2;
+    } else if (
+      // οἱ τρεῖς οὗτοι ἄνδρες "these three men": a demonstrative between the
+      // article + numeral and the noun goes before them, in the article's place
+      is(x, "D") &&
+      !T(u(x, "moved")) &&
+      p &&
+      isNumeral(p) &&
+      pp &&
+      is(pp, "T") &&
+      ["the", "unrendered"].includes(u(pp, "role") as string) &&
+      agree(pp, x) &&
+      nx &&
+      is(nx, "N") &&
+      agree(x, nx) &&
+      noPost(pp) &&
+      noPost(p) &&
+      noPost(x)
+    ) {
+      const s = move(
+        lsc(lsc(span, i - 2, uPlus(pp, { role: "absorbed" })), i, uPlus(x, { moved: true })),
+        i,
+        i - 2
+      );
+      span = transferHelper(s, i - 2, i - 1);
+      i++;
+    } else if (
+      // οἱ πάντες οὗτοι ἄνδρες "all these men": after article + πᾶς the
+      // demonstrative takes the article's place
+      is(x, "D") &&
+      !T(u(x, "moved")) &&
+      p &&
+      is(p, "T") &&
+      ["the", "unrendered"].includes(u(p, "role") as string) &&
+      agree(p, x) &&
+      lemmaIn(pp, "πᾶς") &&
+      T(u(pp as Unit, "moved")) &&
+      nx &&
+      is(nx, "N") &&
+      agree(x, nx) &&
+      noPost(p)
+    ) {
+      span = transferHelper(
+        lsc(lsc(span, i - 1, uPlus(p, { role: "absorbed" })), i, uPlus(x, { moved: true })),
+        i,
+        i - 1
+      );
+      i++;
+    } else if (
+      u(x, "role") === "post-demonstrative" &&
+      p &&
+      (demStart = (() => {
+        // τὰ ῥήματα τοῦ ἀλλοφύλου ταῦτα "these utterances of the Phylistieim",
+        // οἱ παῖδές σου οὗτοι "these your servants": the demonstrative goes
+        // before its whole phrase, past the noun's genitive, its moved
+        // possessive and adjectives
+        let k = i - 1;
+        while (k >= 0) {
+          const y = cur[k];
+          if (!noPost(y) && k !== i - 1) return false;
+          // the noun's article: the phrase starts there
+          if (is(y, "T") && ["the", "unrendered"].includes(u(y, "role") as string) && agree(y, x))
+            return k < i - 2 ? ([k, true] as [number, boolean]) : false;
+          // a possessive moved before the noun's absorbed article
+          if (
+            u(y, "role") === "possessive" &&
+            T(u(y, "moved")) &&
+            is(cur[k + 1], "T") &&
+            u(cur[k + 1], "role") === "absorbed"
+          )
+            return [k, false] as [number, boolean];
+          const inPhrase =
+            (!lemmaIn(y, "πᾶς", "ἅπας", "ὅλος") &&
+              (is(y, "T", "N", "A") || isParticiple(y)) &&
+              (agree(y, x) || (caseOf(x) !== "G" && caseOf(y) === "G"))) ||
+            (is(y, "P") && u(y, "role") === "possessive") ||
+            (is(y, "T") && ["attributive", "absorbed"].includes(u(y, "role") as string)) ||
+            isNumeral(y);
+          if (!inPhrase) return false;
+          k--;
+        }
+        return false;
+      })()) !== false
+    ) {
+      const [start, absorb] = demStart as [number, boolean];
+      let s = absorb ? lsc(span, start, uPlus(cur[start], { role: "absorbed" })) : span;
+      s = lsc(s, i, uPlus(x, { moved: true }));
+      s = move(s, i, start);
+      span = transferHelper(s, start, start + 1);
+      i++;
     } else if (["possessive", "post-demonstrative"].includes(u(x, "role") as string) && p) {
       // noun + possessive pronoun / demonstrative: before the article.
       const art =
@@ -721,7 +1146,24 @@ function npInternalMoves(span0: Unit[]): Unit[] {
               }
             })()
           : false;
-      const start = art ? i - 2 : numArt ? i - 3 : movedArt !== false ? movedArt : i - 1;
+      // ἐν ὄρει ἁγίῳ μου: past the moved adjective of an anarthrous noun, "my holy mountain"
+      const movedAdj =
+        !art && !numArt && movedArt === false
+          ? (() => {
+              let k = i - 2;
+              while (at(k) && is(at(k), "A") && T(u(at(k), "moved")) && agree(at(k), p)) k--;
+              return k < i - 2 ? k + 1 : false;
+            })()
+          : false;
+      const start = art
+        ? i - 2
+        : numArt
+          ? i - 3
+          : movedArt !== false
+            ? movedArt
+            : movedAdj !== false
+              ? movedAdj
+              : i - 1;
       let s =
         art || numArt || movedArt !== false
           ? lsc(span, start, uPlus(at(start) as Unit, { role: "absorbed" }))
@@ -748,7 +1190,30 @@ function npInternalMoves(span0: Unit[]): Unit[] {
       );
       span = art ? s : transferHelper(s, to, to + 3);
       i += 3;
-    } else if (u(x, "role") === "attributive" && is(nx, "A") && p) {
+    } else if (
+      u(x, "role") === "attributive" &&
+      is(nx, "A") &&
+      p &&
+      // (ἡ ἀδελφή σου ἡ νεωτέρα σου: an adjective with a possessive of its own
+      // after a noun with one stays after it, "your sister your younger")
+      // (nor one with a genitive complement: ἀνδρὶ τῷ ὁμοίῳ σου "to man the like of you")
+      !(
+        lemmaIn(nx, ...ADJ_GENITIVE) &&
+        !!at(i + 2) &&
+        caseOf(at(i + 2)) === "G" &&
+        isNominal(at(i + 2)) &&
+        u(at(i + 2), "role") !== "infinitive"
+      ) &&
+      // (nor before a name phrase: Κύριος ὁ θεὸς ὁ ἅγιος ὑμῶν "the lord God your holy")
+      !(T(u(p, "phrase")) && is(at(i + 2), "P")) &&
+      !(
+        at(i + 2) &&
+        u(at(i + 2), "role") === "possessive" &&
+        [p, at(i - 2), at(i - 3)].some(
+          (y) => !!y && u(y, "role") === "possessive" && lemma(y) === lemma(at(i + 2))
+        )
+      )
+    ) {
       // noun + attributive article + adjective: "the sixth day".
       const art = !!pp && is(pp, "T") && agree(pp, p);
       const to = i - 1;
@@ -776,21 +1241,91 @@ function npInternalMoves(span0: Unit[]): Unit[] {
       !T(u(x, "phrase")) &&
       !(p && is(p, "T") && agree(p, x)) &&
       nx &&
-      agree(x, nx) &&
+      // (an adjective's masculine or neuter form for a feminine noun, ἐνκρυφίαν
+      // κρίθινον; an indeclinable numeral, κέρατα δέκα "ten horns")
+      (agree(x, nx) ||
+        (is(nx, "A") && !isParticiple(nx) && !isNumeral(nx) && adjAgree(x, nx)) ||
+        (isNumeral(nx) &&
+          numeralAgree(x, nx) &&
+          (!indeclinable(nx) || caseOf(x) !== "G") &&
+          !isNameLike(env, x))) &&
       !T(u(nx, "moved")) &&
       // (not into direct speech: εἶπεν Λεία Μακαρία ἐγώ)
       !T(u(nx, "speech")) &&
+      // (nor an adjective after a name: Ἰερεμίαν δεύτερον "Ieremias a second [time]")
+      !(
+        isNameLike(env, x) &&
+        isPersonNoun(env, x) &&
+        !lemmaIn(x, "θεός", "κύριος") &&
+        !isNumeral(nx)
+      ) &&
+      // (nor an adjective of the noun after it: ἐν τῷ τριακοστῷ ἔτει τετάρτῳ
+      // μηνί "in the fourth month")
+      !(
+        is(nx, "A") &&
+        at(i + 2) &&
+        is(at(i + 2), "N") &&
+        noPost(nx) &&
+        adjAgree(at(i + 2), nx) &&
+        !agree(x, nx)
+      ) &&
+      // (nor a divine title after the name: Κύριος Ὕψιστος "[the] lord Most high")
+      !(lemmaIn(nx, ...CAPITAL_TITLES) && (lemmaIn(x, "κύριος", "θεός") || isNameLike(env, x))) &&
       // (ἰδοὺ δύο γυναῖκες ἐκπορευόμεναι "behold two women going out": a
       // predicate participle, round 7 R7.2)
       !(isParticiple(nx) && [at(i - 1), at(i - 2)].some((y) => !!y && is(y, "INJ"))) &&
+      // (not υἱὸς εἴκοσι ἐτῶν: an indeclinable numeral before a noun of its own)
+      !(
+        isNumeral(nx) &&
+        ((indeclinable(nx) && lemmaIn(x, "υἱός", "θυγάτηρ") && numOf(x) === "S") ||
+          // (a declined numeral that agrees is the noun's, save one whose
+          // gender hides: οἱ τρεῖς πυθμένες τρεῖς ἡμέραι)
+          ((indeclinable(nx) || lemmaIn(nx, "δύο", "τρεῖς", "τέσσαρες")) &&
+            (() => {
+              let k = i + 2;
+              const fits = (y: U): boolean => isNumeral(y) && numeralAgree(x, y);
+              while (
+                at(k) &&
+                (fits(at(k)) || (lemmaIn(at(k), "καί") && fits(at(k + 1)))) &&
+                noPost(at(k - 1))
+              )
+                k++;
+              const nn = at(k);
+              // (nor one going on into a numeral of another case: πλευρὸν ἐπὶ
+              // πλευρὸν τριάκοντα τρεῖς; nor before a noun or adjective of its
+              // own: ἐν Σοδόμοις πεντήκοντα δικαίους)
+              // (nor a date: μηνὶ μιᾷ τοῦ μηνός "on one of the month")
+              return (
+                !!nn &&
+                noPost(at(k - 1)) &&
+                ((isNumeral(nn) && !indeclinable(nn) && caseOf(nn) === caseOf(x)) ||
+                  (is(nn, "N", "A") &&
+                    !isNumeral(nn) &&
+                    !adjAgree(x, nn) &&
+                    // (for τρεῖς, a noun of its own case and number: τρεῖς ἡμέραι)
+                    (indeclinable(nx) || (caseOf(nn) === caseOf(nx) && numOf(nn) === numOf(nx))) &&
+                    // (a genitive of measure after the numerals: θυίσκην μίαν δέκα χρυσῶν)
+                    !(caseOf(nn) === "G" && caseOf(x) !== "G" && !indeclinable(nx))) ||
+                  (lemmaIn(x, "μήν") &&
+                    is(nn, "T") &&
+                    caseOf(nn) === "G" &&
+                    lemmaIn(at(k + 1), "μήν")))
+              );
+            })()))
+      ) &&
+      // (nor after a noun of direction or measure: πρὸς βορρᾶν ἑκατόν, εὖρος
+      // πεντήκοντα "width fifty")
+      !(isNumeral(nx) && lemmaIn(x, ...MEASURE_NOUNS)) &&
+      // (nor a plural numeral after a singular noun: πλευρὸν ἐπὶ πλευρὸν τριάκοντα)
+      !(isNumeral(nx) && indeclinable(nx) && numOf(x) === "S") &&
       ((is(nx, "A") &&
         !lemmaIn(nx, "πᾶς") &&
+        // (nor a verbal adjective: ὄστρακον ἡγητέον "potsherd to be regarded")
+        !String(lemma(nx)).endsWith("τέος") &&
         // not an adjective with its own complement (ὅμοιος αὐτῷ); a numeral has none
-        (isNumeral(nx) ||
-          (() => {
-            const nn = at(i + 2);
-            return !(nn && isNominal(nn) && ["G", "D"].includes(caseOf(nn) as string));
-          })())) ||
+        (isNumeral(nx) || !adjectiveComplement(env, nx, at(i + 2), at(i + 3)))) ||
+        // (a possessive adjective: χειρῶν σῶν "of your hands")
+        (String(u(nx, "tag")).startsWith("S-") && agree(x, nx)) ||
         // (with a complement it stays after: σὰρξ κινουμένη ἐπὶ τῆς γῆς)
         (isParticiple(nx) &&
           (() => {
@@ -799,39 +1334,125 @@ function npInternalMoves(span0: Unit[]): Unit[] {
           })()))
     ) {
       // a compound numeral moves whole: ἔτη τετρακόσια τριάκοντα
+      const adj = (y: U): boolean =>
+        !!y &&
+        is(y, "A") &&
+        !isNumeral(y) &&
+        !lemmaIn(y, "πᾶς", "ἅπας", "ὅλος") &&
+        !T(u(y, "speech")) &&
+        adjAgree(x, y);
       let end: number;
       if (isNumeral(nx)) {
         let k = i + 2;
         for (;;) {
           const y = at(k);
-          if (y && isNumeral(y) && (caseOf(y) === false || agree(x, y)) && noPost(at(k - 1))) k++;
+          // (a declined numeral's gender may hide: γυναῖκας δέκα τέσσαρας)
+          // (not an indeclinable numeral of a genitive after it: θυίσκην μίαν
+          // δέκα χρυσῶν "one incense-pan of ten golden")
+          const ofGenitive = (): boolean => {
+            let m = k;
+            while (at(m) && (indeclinable(at(m)) || lemmaIn(at(m), "καί")) && noPost(at(m - 1)))
+              m++;
+            const g = at(m);
+            return (
+              caseOf(x) !== "G" && !!g && caseOf(g) === "G" && (isNominal(g) || T(u(g, "phrase")))
+            );
+          };
+          if (
+            y &&
+            isNumeral(y) &&
+            numeralAgree(x, y) &&
+            noPost(at(k - 1)) &&
+            !(indeclinable(y) && ofGenitive())
+          )
+            k++;
           else if (y && lemmaIn(y, "καί") && isNumeral(at(k + 1)) && caseOf(at(k + 1)) === false)
             k += 2;
           else break;
         }
-        end = k;
-      } else {
-        // πόλεις μεγάλας καὶ καλάς "great and good cities"
+        // (and an adjective after it: εἰς ἄγγος ἓν ὀστράκινον "into one earthen vessel")
         end =
-          is(nx, "A") &&
-          at(i + 2) &&
-          lemmaIn(at(i + 2), "καί") &&
-          at(i + 3) &&
-          is(at(i + 3), "A") &&
-          !isNumeral(at(i + 3)) &&
-          agree(x, at(i + 3)) &&
-          noPost(nx) &&
-          noPost(at(i + 2)) &&
-          (() => {
-            const nn = at(i + 4);
-            return !(nn && isNominal(nn) && ["G", "D"].includes(caseOf(nn) as string));
-          })()
-            ? i + 4
-            : i + 2;
+          adj(at(k)) && noPost(at(k - 1)) && !adjectiveComplement(env, at(k), at(k + 1), at(k + 2))
+            ? k + 1
+            : k;
+      } else {
+        // πόλεις μεγάλας καὶ καλάς "great and good cities"; ἵπποι πυρροὶ καὶ
+        // ψαροὶ καὶ ποικίλοι καὶ λευκοί; θηρίον τέταρτον φοβερόν "fourth
+        // fearful beast"
+        let k = i + 2;
+        if (is(nx, "A")) {
+          for (;;) {
+            if (
+              lemmaIn(at(k), "καί") &&
+              adj(at(k + 1)) &&
+              noPost(at(k - 1)) &&
+              noPost(at(k)) &&
+              !adjectiveComplement(env, at(k + 1), at(k + 2), at(k + 3))
+            )
+              k += 2;
+            else if (
+              k === i + 2 &&
+              adj(at(k)) &&
+              noPost(at(k - 1)) &&
+              // (not a predicate before its object: ἔκγονον κακὸν δίκαιον ἑαυτὸν κρίνει)
+              !(noPost(at(k)) && is(at(k + 1), "P", "F")) &&
+              !adjectiveComplement(env, at(k), at(k + 1), at(k + 2))
+            )
+              k++;
+            else break;
+          }
+        }
+        end = k;
       }
-      const s = moveRange(lsc(span, i + 1, uPlus(nx as Unit, { moved: true })), i + 1, end, i);
+      // (not when a καί-joined adjective is left behind: καρδία ἀνήκοος καὶ ἀπειθής)
+      if (
+        !isNumeral(nx) &&
+        lemmaIn(at(end), "καί") &&
+        is(at(end + 1), "A") &&
+        !isNumeral(at(end + 1)) &&
+        !lemmaIn(at(end + 1), "πᾶς", "ἅπας", "ὅλος") &&
+        tagField(tp(at(end + 1)), "degree") !== "C" &&
+        caseOf(at(end + 1)) === caseOf(x) &&
+        numOf(at(end + 1)) === numOf(x) &&
+        // (not one with a noun of its own after it: εἰκοστῷ καὶ τρίτῳ ἔτει)
+        !(is(at(end + 2), "N") && adjAgree(at(end + 2), at(end + 1))) &&
+        noPost(at(end - 1))
+      ) {
+        i++;
+        continue;
+      }
+      // (the adjectives after the first take no helper of their own: "with
+      // great and evil examinations")
+      // (before their noun, plural adjectives are no substantives: "seven
+      // other days", not "others")
+      // (and take their noun's case where a neuter's form hid it: εἰς ἄγγια
+      // ὀστράκινα, ὀστράκινα tagged nominative)
+      const ownCase = (y: Unit): Partial<Unit> =>
+        is(y, "A") &&
+        !!p &&
+        is(p, "PREP") &&
+        caseOf(x) !== false &&
+        caseOf(y) !== caseOf(x) &&
+        neuterAgree(x, y)
+          ? { tp: { ...(tp(y) || {}), case: caseOf(x) } as Unit["tp"] }
+          : {};
+      let s0 = lsc(
+        span,
+        i + 1,
+        uPlus(nx as Unit, { moved: true, "has-noun": true, ...ownCase(nx as Unit) })
+      );
+      for (let k = i + 2; k < end; k++)
+        s0 = lsc(
+          s0,
+          k,
+          uPlus(s0[k], {
+            helper: "",
+            ...(is(s0[k], "A") ? { "has-noun": true, ...ownCase(s0[k]) } : {}),
+          })
+        );
+      const s = moveRange(s0, i + 1, end, i);
       span = transferHelper(s, i, i + (end - i - 1));
-      i = i + (end - i) + 1;
+      i = end;
     } else i++;
   }
   return span;
@@ -1261,7 +1882,11 @@ function invertQuestions(span0: Unit[]): Unit[] {
           // (Τί τὸ ῥῆμα τοῦτο ὑμεῖς ποιεῖτε "What [is] this utterance you make")
           (is(y, "P") && caseOf(y) === "N")
       )) ||
-      (T(u(x, "subj-moved")) && between.length > 1 && !lemmaIn(x, "εἰμί")))
+      (T(u(x, "subj-moved")) &&
+        between.length > 1 &&
+        !lemmaIn(x, "εἰμί") &&
+        // (not one moved before its own noun: εἰς τί εὗρεν ἡμᾶς τὰ κακὰ ταῦτα)
+        u(between[0], "role") !== "post-demonstrative"))
   ) {
     return [...take(span, q + 1), supplied("[is]"), ...span.slice(q + 1)];
   }
@@ -3590,6 +4215,14 @@ function unitEnglish(env: Env, x: Unit): string | VerbEnglish {
       if (c !== false) return c as string;
       return g1.endsWith("er") || g1 === "more" || g1.startsWith("more ") ? g1 : "more " + g1;
     }
+    // ὕδωρ πολύ "much water": singular πολύς takes its gloss list's "much"
+    if (
+      lemmaIn(x, "πολύς") &&
+      numOf(x) === "S" &&
+      !T(u(x, "count-noun")) &&
+      glossList(sense).includes("much")
+    )
+      return "much";
     // οἱ ὑπεναντίοι "the adversaries": a plural adjective whose sense lists a
     // plural form of its gloss (not beside its noun, nor a possessive adjective);
     // a (plural ...) field gives it, as for a noun (οἱ Ἰουδαῖοι "the Ioudaioi")
@@ -4706,21 +5339,82 @@ function supplyCopula(env: Env, span: Unit[]): Unit[] {
   return out;
 }
 
+/**
+ * γενοῦ ἐκείνου σοφώτερος "come to be wiser than that", ἄμμου παραλίας
+ * βαρυτέρα ἔσται "she will be heavier than coastal sand": a genitive phrase
+ * marked cmp-before (assignHelpers gave it "than") goes after its comparative,
+ * wherever the other moves put that.
+ */
+function comparativeGenitiveAfter(span0: Unit[]): Unit[] {
+  let span = span0;
+  for (let i = 0; i < span.length; i++) {
+    // (not a question's τίνος: "than whom are you better?")
+    if (!T(u(span[i], "cmp-before")) || is(span[i], "I")) continue;
+    // (with the adjectives moved before its noun: "than coastal sand")
+    let b = i;
+    while (
+      b > 0 &&
+      is(span[b - 1], "A") &&
+      caseOf(span[b - 1]) === "G" &&
+      T(u(span[b - 1], "moved")) &&
+      noPost(span[b - 1])
+    )
+      b--;
+    let e = i + 1;
+    while (
+      e < span.length &&
+      is(span[e], "N", "A") &&
+      caseOf(span[e]) === "G" &&
+      noPost(span[e - 1])
+    )
+      e++;
+    const k = span.findIndex((y, m) => m >= e && is(y, "A") && tagField(tp(y), "degree") === "C");
+    if (k < 0) continue;
+    const x = span[b];
+    const run = [
+      uPlus(x, { cap: false, speech: false }),
+      ...span.slice(b + 1, e).map((y) => uPlus(y, { "cmp-before": false })),
+    ];
+    // (the phrase's capital and the comparative's punctuation)
+    const first = uPlus(span[e], {
+      cap: T(u(span[e], "cap")) || T(u(x, "cap")),
+      speech: T(u(span[e], "speech")) || T(u(x, "speech")),
+    });
+    const rest = [first, ...span.slice(e + 1)];
+    const kk = k - e;
+    const cmp = rest[kk];
+    const last = uPlus(run[run.length - 1], { post: u(cmp, "post") as string });
+    const run2 = [...run.slice(0, -1), last];
+    span = [
+      ...span.slice(0, b),
+      ...rest.slice(0, kk),
+      uPlus(cmp, { post: u(span[e - 1], "post") as string }),
+      ...run2,
+      ...rest.slice(kk + 1),
+    ];
+  }
+  return span;
+}
+
 function orderSpanBase(env: Env, span: Unit[]): Unit[] {
-  return lordPossessive(
-    invertQuestions(
-      placeParticles(
-        env,
-        firstSecondPredicates(
-          pronounBeforePredicate(
-            periphrasticPronouns(
-              objectPronounsAfter(
-                relativeObjectAfter(
-                  findSubjects(
-                    env,
-                    participleSubjects(
+  return comparativeGenitiveAfter(
+    lordPossessive(
+      invertQuestions(
+        placeParticles(
+          env,
+          firstSecondPredicates(
+            pronounBeforePredicate(
+              periphrasticPronouns(
+                objectPronounsAfter(
+                  relativeObjectAfter(
+                    findSubjects(
                       env,
-                      moveVerbalSubjects(npInternalMoves(mergeNegation(movePostpositives(span))))
+                      participleSubjects(
+                        env,
+                        moveVerbalSubjects(
+                          npInternalMoves(env, mergeNegation(movePostpositives(span)))
+                        )
+                      )
                     )
                   )
                 )

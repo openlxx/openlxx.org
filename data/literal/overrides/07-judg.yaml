@@ -206,9 +206,6 @@
 - word: "judg.3.1#6"
   sense: let-stay
   why: "ἃ ἀφῆκεν Κύριος: the nations the Lord let remain, not forgave."
-- word: "judg.3.1#16"
-  after: "[ones]"
-  why: "πάντας τοὺς μὴ ἐγνωκότας: the article with a participle after μή gets no \"[ones]\" by rule; \"all the not having known\" does not read."
 - word: "judg.3.10#8"
   subject: "he/she/it"
   why: "καὶ ἔκρινεν after πνεῦμα Κυρίου: without a pronoun it reads as the spirit judging; the subject is open."
@@ -430,33 +427,6 @@
     - ["in", 26]
     - ["the summer", 27, [29, attributive], [30, summer, "θερινός"]]
     - ["inner room?", [28, inner-room, "ταμεῖον"]]
-- verse: "judg.3.25"
-  why: "Rule fault: in οὐκ ἔστιν ὁ ἀνοίγων τὰς θύρας the subject phrase moved without the participle's object, \"the [one] opening is not the doors\", which makes the doors the predicate (false). The participle keeps its object; [there] where the verb has no other subject before it."
-  literal:
-    - ["And", 1]
-    - ["they waited", 2]
-    - ["until", 3]
-    - ["they were ashamed.", [4, ashamed, "αἰσχύνω"]]
-    - ["And", 5]
-    - ["behold", [6, behold]]
-    - ["[there]"]
-    - ["is not", 7, 8]
-    - ["the [one] opening", 9, [10, open, "ἀνοίγω"]]
-    - ["the doors", 11, 12]
-    - ["of the upper room;", 13, [14, upper-room, "ὑπερῷον"]]
-    - ["and", 15]
-    - ["they took", 16]
-    - ["the key", 17, [18, key, "κλείς"]]
-    - ["and", 19]
-    - ["opened,", [20, open, "ἀνοίγω"]]
-    - ["and", 21]
-    - ["behold", [22, behold]]
-    - ["their", 25]
-    - ["lord", [23, absorbed], [24, lord]]
-    - ["having fallen", [26, fall, "πίπτω"]]
-    - ["upon", 27]
-    - ["the earth", 28, 29]
-    - ["having died.", 30]
 - verse: "judg.3.26"
   why: "Rule fault, as 3:25: οὐκ ἦν ὁ προσνοῶν αὐτῷ, the participle's dative object was left behind as a dative of the verb (\"the [one] noticing was not to him\"). Also τὰ γλυπτά, the adjective used as a noun, \"the graven [things]\"."
   literal:
@@ -536,9 +506,6 @@
 - word: "judg.6.32#8"
   tag: "N-ASM"
   why: "ἐκάλεσεν αὐτὸ ... Ἀρβάαλ: the name given, not the subject; the rules made Jerubbaal the caller."
-- word: "judg.6.33#2"
-  sense: all
-  why: "πᾶσα Μαδιάμ: all Midian, the whole people, not \"every\"."
 - word: "judg.6.34#4"
   subject: ""
   why: "πνεῦμα Κυρίου ἐνεδυνάμωσεν: the spirit is the subject; no pronoun."
@@ -650,9 +617,6 @@
   tag: "N-DSF"
   english: "Ephratha"
   why: "ἐν πόλει αὐτοῦ Ἐφραθά: the city, in apposition; the rules made Ephrath the subject of ἔστησεν."
-- word: "judg.8.27#16"
-  sense: all
-  why: "πᾶς Ἰσραήλ: all Israel, the whole people."
 - word: "judg.8.31#4"
   subject: ""
   why: "παλλακὴ αὐτοῦ ἦν ἐν Συχέμ: the concubine is the subject of an existential ἦν, \"his concubine was in Shechem\"; the rules read her as the predicate with a pronoun \"she\"."
@@ -843,9 +807,6 @@
 - word: "judg.9.54#35"
   subject: "he/she/it"
   why: "καὶ ἀπέθανεν: Abimelech dies, not the lad; the open pronoun."
-- word: "judg.9.57#3"
-  sense: all
-  why: "τὴν πᾶσαν πονηρίαν: article + πᾶς, \"all the\"; \"every the\" does not read."
 - word: "judg.10.3#6"
   english: "the [one] of"
   why: "Ἰαεὶρ ὁ Γαλαάδ: the article makes Gilead his place, \"Jair the [one] of Gilead\"; unrendered it read as a second name."
@@ -1048,12 +1009,6 @@
 - word: "judg.11.19#4"
   sense: messenger
   why: "ἀγγέλους sent by Israel to Sihon: human messengers."
-- word: "judg.11.20#15"
-  sense: all
-  why: "τὸν πάντα λαὸν αὐτοῦ: all his people, the whole; \"every his people\" does not read."
-- word: "judg.11.21#24"
-  sense: all
-  why: "τὴν πᾶσαν γῆν: all the land, the whole."
 - word: "judg.11.24#1"
   sense: not
   why: "οὐχὶ ... κληρονομήσεις; a question expecting yes, not the answer \"No\"."
@@ -1268,41 +1223,6 @@
 - word: "judg.14.6#8"
   subject: "he/she/it"
   why: "συνέτριψεν: after πνεῦμα Κυρίου without a pronoun the spirit reads as the one crushing the lion; the Greek leaves it open."
-- verse: "judg.14.18"
-  why: "Τί γλυκύτερον μέλιτος, καὶ τί ἰσχυρότερον λέοντος; verbless questions with a genitive of comparison: \"What sweeter of honey\" does not read (rule faults: the verbless τί question rule missed them after a comparative, and \"than\" is given only after a pronoun or person). οὐκ ἂν ἔγνωτε: \"would not have known\", as the rules write a negated unreal verb without ἄν between (rule fault, as at 13:23)."
-  literal:
-    - ["And", 1]
-    - ["the men", 4, 5]
-    - ["of the city", 6, 7]
-    - ["said", 2]
-    - ["to him/it", 3]
-    - ["in", 8]
-    - ["the seventh", 9, [11, attributive], 12]
-    - ["day", 10]
-    - ["before", 13]
-    - ["the sun's", [14, infinitive], 16, 17]
-    - ["rising,", [15, rise, "ἀνατέλλω"]]
-    - ["What", 18]
-    - ["[is]"]
-    - ["sweeter", [19, sweet, "γλυκύς"]]
-    - ["than honey,", [20, honey, "μέλι"]]
-    - ["and", 21]
-    - ["what", 22]
-    - ["[is]"]
-    - ["stronger", 23]
-    - ["than lion?", 24]
-    - ["And", 25]
-    - ["Sampson", 28]
-    - ["said", 26]
-    - ["to them,", 27]
-    - ["If", 29]
-    - ["you did not plow", 30, [31, plow, "ἀροτριάω"]]
-    - ["in", 32]
-    - ["my", 35]
-    - ["heifer,", [33, absorbed], [34, heifer, "δάμαλις"]]
-    - ["you would not have known", 36, [37, unrendered], [38, know, "γινώσκω"]]
-    - ["my", 41]
-    - ["puzzle.", [39, absorbed], [40, puzzle, "πρόβλημα"]]
 - verse: "judg.13.14"
   why: "οἶνον καὶ σίκερα μέθυσμα μὴ πιέτω, καὶ πᾶν ἀκάθαρτον μὴ φαγέτω: the objects stand before the third person imperatives, and the rules made them the subjects, \"let not strong drink ... drink\", \"let not every unclean eat\" (rule fault: an accusative, or an indeclinable joined by καί to one, before a third person imperative is its object; πᾶν after μή is \"any\"). Written as the rules write a third person imperative with no stated subject."
   literal:
@@ -1363,12 +1283,6 @@
 - word: "judg.21.5#18"
   sense: because
   why: "ὅτι ὁ ὅρκος μέγας ἦν: gives the reason for the question."
-- word: "judg.21.5#23"
-  english: "to the [ones]"
-  why: "τοῖς οὐκ ἀναβεβηκόσιν: article + negated participle, persons; the rules gave \"to the not to having gone up\" (rule fault: the negation between article and participle loses the supplied [ones] and doubles the helper)."
-- word: "judg.21.5#25"
-  english: "having gone up"
-  why: "The helper \"to\" is already on the article; see judg.21.5#23."
 - word: "judg.21.7#6"
   english: "to the [ones]"
   why: "τοῖς ὑπολειφθεῖσιν refers to τοῖς περισσοῖς, the men left of Benjamin; the rules read the participle as neuter and gave \"[things]\"."
@@ -2116,21 +2030,12 @@
 - word: "judg.16.6#10"
   after: "[is]"
   why: "ἐν τίνι ἡ ἰσχύς σου: verbless, \"in what your great strength\" does not read."
-- word: "judg.16.7#14"
-  english: "ravaged"
-  why: "μὴ διεφθαρμέναις: the participle agrees with νευρέαις inside ἐν; the dative helper \"to\" was added to it (rule fault: a negated attributive participle after its noun in a prepositional phrase)."
 - word: "judg.16.9#5"
   subject: ""
   why: "τὸ ἔνεδρον αὐτῇ ἐκάθητο: τὸ ἔνεδρον is the subject, before its verb; the rules added \"he/she/it\" (rule fault: a neuter subject before a deponent verb with a dative between)."
 - word: "judg.16.15#27"
   after: "[is]"
   why: "ἐν τίνι ἡ ἰσχύς σου: verbless, \"in what your great strength\" does not read."
-- word: "judg.16.17#5"
-  sense: all
-  why: "τὴν πᾶσαν καρδίαν αὐτοῦ: article + πᾶς + noun is the whole heart; \"every his heart\" does not read (rule fault: τὸν πάντα + noun with a possessive)."
-- word: "judg.16.18#29"
-  sense: all
-  why: "τὴν πᾶσαν καρδίαν αὐτοῦ: the whole heart; \"every his heart\" does not read (as 16:17)."
 - word: "judg.16.25#32"
   english: "him/it"
   why: "ἐράπιζον αὐτόν: the nearest noun is οἶκος δεσμωτηρίου, \"slapping it\"; the open form."

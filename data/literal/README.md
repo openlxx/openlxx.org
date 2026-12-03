@@ -1626,6 +1626,75 @@ name before article + kin noun + possessive (διὰ Χωνενίου καὶ Σ
   article before a name is unrendered unless the name is θεός/κύριος
   (Μνήσθητι, Κύριε, τοῦ Δαυείδ "Remember, lord, Dauid").
 
+**Added for the noun-phrase order faults** (#72-#83 round 11; tests in the
+test file's "Round 11" block):
+- *Adjectives after their noun.* An anarthrous adjective (or a numeral)
+  after its noun goes before it, with the adjectives joined to it by καί and
+  one more without καί before punctuation: ἐν ὄρει ἁγίῳ θεοῦ "in holy
+  mountain of God", ἵπποι πυρροὶ καὶ ψαροὶ καὶ ποικίλοι καὶ λευκοί "red and
+  dapple-gray and many-colored and white horses", θηρίον τέταρτον φοβερόν
+  "fourth fearful beast", εἰς ἄγγος ἓν ὀστράκινον "into one earthen
+  vessel". Agreement counts gender only where the forms show it (ἔθνος μέγα
+  καὶ ἰσχυρόν; an adjective of two endings for a feminine noun, ἐνκρυφίαν
+  κρίθινον; a neuter's nominative for its accusative); a genitive must agree
+  outright (ἀπὸ προσώπου ἐχθροῦ "from face of enemy"), save an ordinal
+  (ἔτους πρώτου "of first year"). It stays after: an adjective with a
+  complement (ὅμοιος αὐτῷ; a genitive only after one that takes it, ἄξιος,
+  πλήρης, γεννητός), one of the noun after it (ἔτει τετάρτῳ μηνί "fourth
+  month"), a divine title after the name (Κύριος Ὕψιστος "[the] lord Most
+  high", a phrase), any after a person's name (Ἰερεμίαν δεύτερον), a verbal
+  adjective (ὄστρακον ἡγητέον), and a set of adjectives one of which cannot
+  move (καρδία ἀνήκοος καὶ ἀπειθής). A possessive after the adjective goes
+  before both: ἐν ὄρει ἁγίῳ μου "in my holy mountain", κατ’ οἴκους
+  πατρικοὺς αὐτῶν "according to their paternal houses".
+- *Numerals.* A numeral after its noun goes before it, a compound whole:
+  κέρατα δέκα "ten horns", γυναῖκας δέκα τέσσαρας "fourteen women" (δέκα +
+  a unit is one number, a phrase: "eleven" to "nineteen"). Not one of
+  another noun after it (υἱὸς εἴκοσι ἐτῶν, ἐν Σοδόμοις πεντήκοντα δικαίους,
+  οἱ τρεῖς πυθμένες τρεῖς ἡμέραι), a date (μηνὶ μιᾷ τοῦ μηνός "on one of the
+  month"), an amount after a noun of measure or direction (εὖρος πεντήκοντα
+  "width fifty"), or a plural numeral after a singular noun.
+- *Genitive plurals.* τῶν, and an adjective's -ων where the lemma has
+  feminine forms (or a participle's -μένων), are one form for every gender:
+  τῶν ὁδῶν ὑμῶν τῶν πονηρῶν "your evil ways"; not τῶν ψυχῶν τῶν πενήτων
+  σου "the souls of your needy" (πένης has no feminine), nor τῶν ᾠδῶν τῶν
+  ᾀδόντων "of the songs of the [ones] singing".
+- *Demonstratives.* A demonstrative after its noun goes before its whole
+  phrase, past the noun's attributive, possessive and genitive: τὸ ὅραμα τὸ
+  μέγα τοῦτο "this great vision", οἱ παῖδές σου οὗτοι "these your servants",
+  τὰ ῥήματα τοῦ ἀλλοφύλου ταῦτα "these utterances of Phylistieim", ὁ
+  ἄνομος ἐκεῖνος "that lawless". Between article + numeral (or πᾶς) and
+  the noun it takes the article's place: οἱ τρεῖς οὗτοι ἄνδρες "these three
+  men", οἱ πάντες οὗτοι ἄνδρες "all these men".
+- *Article + genitive + noun.* The genitive between an article and its
+  noun goes after the noun: τὸ τοῦ βασιλέως πρόσταγμα "the ordinance of the
+  king", τὸν τοῦ Βαραχίου υἱόν "the son of Barachias", τῇ Ἀρταξέρξου
+  βασιλείᾳ "the kingdom of Artaxerxes".
+- *A genitive before its noun after ἐν, εἰς, πρός, σύν* follows it: ἐν
+  σίτου πράσει "in sale of grain", εἰς γῆς βάθος "into deepness of earth",
+  πρὸς ἡλίου δυσμάς.
+- *Postposed ἕνεκεν* goes before its genitive: τούτου ἕνεκεν "on account of
+  this", Τίνος ἕνεκεν "On account of what" (τίνος asks a reason, "what").
+- *A genitive before its comparative* takes "than" and follows it: γενοῦ
+  ἐκείνου σοφώτερος "come to be wiser than that", ἄμμου παραλίας βαρυτέρα
+  ἔσται "she will be heavier than coastal sand" (not a question's τίνος).
+- *εὖ with εἰμί/γίνομαι* is impersonal and the verb goes first: ὅπως εὖ σοι
+  ᾖ "in order that it may be well to you".
+- *πᾶς and πολύς.* Singular πᾶς after its article, before a name or with a
+  possessive is "all": τὴν πᾶσαν αὐτοῦ συναγωγήν "all his gathering", πᾶς
+  Ἰσραήλ "all Israel". Singular πολύς is "much" (ὕδωρ πολύ "much water"),
+  save with a counted noun of persons (λαός, ἔθνος, ὄχλος, ἀνήρ, ἄνθρωπος:
+  "many people").
+- *Two possessives.* ἡ ἀδελφή σου ἡ νεωτέρα σου "your sister your younger":
+  an adjective with its own possessive stays after its noun.
+- *Helpers (round 10's notes).* An article standing for persons before its
+  preposition, after καί, shares the helper of the like article before it,
+  not the empty one of that article's preposition's object: τοῖς ἐν
+  Βαιθσοὺρ καὶ τοῖς ἐν Ῥαμά "to the [ones] in Baithsour and to the [ones] in
+  Rhama". An asyndetic list member opens no new list when δέ follows it (ἐν
+  τῷ μυκτῆρι αὐτοῦ, ψελίῳ δὲ τρυπήσεις "but with bracelet you will bore
+  through": ψέλιον's dative is "with").
+
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
 Swete's capital at the start of direct speech (which also gets a comma).

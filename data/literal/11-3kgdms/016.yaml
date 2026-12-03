@@ -374,7 +374,7 @@
     - ["And", 1]
     - ["Zambrei", [3, name, "Ζαμβρεί"]]
     - ["and", 4]
-    - ["every", [5, every]]
+    - ["all", 5]
     - ["Israel", 6]
     - ["went up", 2]
     - ["with", 7]
@@ -844,8 +844,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["year", 2]
     - ["second", 3]
+    - ["year", 2]
     - ["to Iosaphath", [4, unrendered], [5, name, "Ἰωσαφάθ"]]
     - ["Achaab", [7, name, "Ἀχαάβ"]]
     - ["son", 8]

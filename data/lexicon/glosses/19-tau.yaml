@@ -702,6 +702,9 @@
     - sense: four
       gloss: ["four"]
       why: "The numeral \"four\"."
+    - sense: teen
+      gloss: ["fourteen"]
+      why: "After δέκα, the unit of one number written in two words: δέκα τέσσαρες \"fourteen\" (γυναῖκας δέκα τέσσαρας, 2 Chronicles 13:21). Chosen by the phrase (data/literal/phrases.yaml)."
 
 - lemma: "τεσσαρεσκαιδέκατος"
   senses:
@@ -1403,6 +1406,9 @@
     - sense: three
       gloss: ["three"]
       why: "The numeral three (Genesis 5:31-32; 6:10; Matthew 12:40)."
+    - sense: teen
+      gloss: ["thirteen"]
+      why: "After δέκα, the unit of one number written in two words: δέκα τρεῖς \"thirteen\" (γυναῖκας δέκα τέσσαρας, 2 Chronicles 13:21). Chosen by the phrase (data/literal/phrases.yaml)."
 
 - lemma: "τρέμω"
   senses:

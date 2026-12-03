@@ -153,8 +153,8 @@
     - ["the [one] of the Phylistieim,", 21, 22, [23, name, "ἀλλόφυλος"]]
     - ["and", 24]
     - ["many", 26]
+    - ["foreigner", [27, foreigner, "ἀλλόφυλος"]]
     - ["children", 25]
-    - ["foreigners", [27, foreigner, "ἀλλόφυλος"]]
     - ["came to be", 28]
     - ["to them.", 29]
 
@@ -314,8 +314,8 @@
     - ["and", 5]
     - ["upon", 6]
     - ["every", [7, every]]
-    - ["hill", [8, hill, "βουνός"]]
-    - ["high,", 9]
+    - ["high", 9]
+    - ["hill,", [8, hill, "βουνός"]]
 
 - verse: 15
   status: draft
@@ -323,8 +323,8 @@
     - ["and", 1]
     - ["upon", 2]
     - ["every", [3, every]]
-    - ["tower", 4]
-    - ["high,", 5]
+    - ["high", 5]
+    - ["tower,", 4]
     - ["and", 6]
     - ["upon", 7]
     - ["every", [8, every]]

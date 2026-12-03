@@ -188,11 +188,11 @@
   literal:
     - ["And", 1]
     - ["stone-set", [6, stone-set, "κατάλιθος"]]
-    - ["weaving", [5, weaving, "ὕφασμα"]]
     - ["was woven together", [2, weave-together, "συνυφαίνω"]]
     - ["in", 3]
     - ["him/it", 4]
-    - ["four-rowed,", [7, four-rowed, "τετράστιχος"]]
+    - ["four-rowed", [7, four-rowed, "τετράστιχος"]]
+    - ["weaving,", [5, weaving, "ὕφασμα"]]
     - ["row", [8, row, "στίχος"]]
     - ["of stones;", 9]
     - ["sardius", 10]

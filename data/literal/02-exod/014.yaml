@@ -304,8 +304,8 @@
     - ["than", [25, than]]
     - ["to die", 26]
     - ["in", 27]
-    - ["the wilderness", 28, 29]
-    - ["this.", 30]
+    - ["this", 30]
+    - ["wilderness.", [28, absorbed], 29]
 
 - verse: 13
   status: draft

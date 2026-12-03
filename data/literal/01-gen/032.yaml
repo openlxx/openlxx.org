@@ -316,12 +316,12 @@
   literal:
     - ["two hundred", 2]
     - ["goats,", [1, goat, "αἴξ"]]
-    - ["male goats", [3, male-goat, "τράγος"]]
-    - ["twenty,", 4]
+    - ["twenty", 4]
+    - ["male goats,", [3, male-goat, "τράγος"]]
     - ["two hundred", [6, two-hundred, "διακόσιοι"]]
     - ["sheep,", 5]
-    - ["rams", [7, ram, "κριός"]]
-    - ["twenty,", 8]
+    - ["twenty", 8]
+    - ["rams,", [7, ram, "κριός"]]
 
 - verse: 15
   status: draft
@@ -332,14 +332,14 @@
     - ["their", 6]
     - ["little children", [4, absorbed], 5]
     - ["thirty,", 7]
-    - ["oxen", 8]
-    - ["forty,", 9]
+    - ["forty", 9]
+    - ["oxen,", 8]
     - ["ten", 11]
     - ["bulls,", 10]
     - ["twenty", 13]
     - ["donkeys,", [12, donkey, "ὄνος"]]
-    - ["colts", [14, colt, "πῶλος"]]
-    - ["ten.", 15]
+    - ["ten", 15]
+    - ["colts.", [14, colt, "πῶλος"]]
 
 - verse: 16
   status: draft

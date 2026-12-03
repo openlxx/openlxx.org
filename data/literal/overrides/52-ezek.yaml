@@ -266,12 +266,6 @@
 - word: "ezek.36.2#18"
   subject: ""
   why: "ἔρημα αἰώνια ... ἐγενήθη: the neuter plural ἔρημα αἰώνια is the subject; no pronoun beside it."
-- word: "ezek.36.4#39"
-  english: "to the"
-  why: "τοῖς καταλειφθεῖσιν ἔθνεσιν: the participle is attributive to ἔθνεσιν; no \"[ones]\" (rule fault: article + participle + its noun)."
-- word: "ezek.36.4#41"
-  english: "nations"
-  why: "τοῖς καταλειφθεῖσιν ἔθνεσιν: one dative phrase, one helper."
 - verse: "ezek.36.6"
   why: "ἀντὶ τοῦ ὀνειδισμοὺς ἐθνῶν ἐνέγκαι ὑμᾶς: the article goes with the infinitive past its object, ὑμᾶς its subject, \"your carrying disgraces of nations\"; the rules joined τοῦ to ὀνειδισμούς (rule fault: object between article and infinitive). Ἰδοὺ ἐγὼ ... ἐλάλησα: one \"I\", not two."
   literal:
@@ -378,9 +372,6 @@
 - word: "ezek.37.8#15"
   tag: "N-NPN"
   why: "ἀνέβαινεν ... δέρματα: the skins are the subject; read as accusative the verb got \"he/she/it\"."
-- word: "ezek.37.10#21"
-  english: "much"
-  why: "συναγωγὴ πολλή: singular, \"much\", not \"many\"."
 - verse: "ezek.37.13"
   why: "τοῦ ἀναγαγεῖν με ... τὸν λαόν μου: με is the subject of the infinitive and τὸν λαόν its object, \"my leading up my people\"; the rules gave \"of leading me up\", the Lord led up (rule fault: a pronoun subject of an articular infinitive with another accusative after it)."
   literal:
@@ -774,12 +765,6 @@
 - word: "ezek.40.44#27"
   sense: lead
   why: "φέρουσα πρὸς νότον: of a hall facing, leading toward the south, not carrying."
-- word: "ezek.40.11#18"
-  english: "three"
-  why: "πηχῶν δέκα τριῶν: thirteen; τριῶν agrees with πηχῶν, \"ten of three\" does not read (as Gen 17:25; rule fault: compound numeral run)."
-- word: "ezek.40.48#31"
-  english: "four"
-  why: "πηχῶν δέκα τεσσάρων: fourteen, as 40:11."
 - word: "ezek.40.22#25"
   english: "him/it"
   why: "ἐπ’ αὐτόν: the steps go up upon the gate or its gateway; masculine with no noun, the open form, not \"him\"."
@@ -1800,9 +1785,6 @@
 - word: "ezek.32.20#13"
   english: "his/its"
   why: "πᾶσα ἡ ἰσχὺς αὐτοῦ: the nearest noun is a thing; the open form, as μετ’ αὐτοῦ \"with him/it\"."
-- word: "ezek.32.21#10"
-  english: "than whom"
-  why: "τίνος κρείττων εἶ: the genitive of comparison, \"than whom are you better\"; \"of who\" misleads."
 - word: "ezek.32.22#1"
   after: "[is]"
   why: "ἐκεῖ Ἀσσοὺρ καὶ πᾶσα ἡ συναγωγὴ αὐτοῦ: verbless, does not read without the verb."
@@ -2467,51 +2449,6 @@
     - ["lord", 23]
     - ["sanctifying", [24, attributive], 25]
     - ["them.", 26]
-- verse: "ezek.20.47"
-  why: "ξύλον χλωρὸν καὶ πᾶν ξύλον ξηρόν: the rule moving adjectives joined by καί put the first ξύλον after \"every\" (\"green and every tree tree dry\"); each adjective goes before its own noun."
-  literal:
-    - ["and", 1]
-    - ["you will say", [2, say, "λέγω"]]
-    - ["to the thicket", 3, [4, thicket, "δρυμός"]]
-    - ["of Nageb,", [5, name, "Νάγεβ"]]
-    - ["Hear", 6]
-    - ["word", 7]
-    - ["of [the] lord,", 8]
-    - ["These", 9]
-    - ["[the]"]
-    - ["lord", 11]
-    - ["[the]"]
-    - ["lord", 12]
-    - ["says,", 10]
-    - ["Behold", [13, behold]]
-    - ["I", 14]
-    - ["set alight", [15, set-alight, "ἀνάπτω"]]
-    - ["in", 16]
-    - ["you", 17]
-    - ["fire,", 18]
-    - ["and", 19]
-    - ["he/she/it will devour", 20]
-    - ["in", 21]
-    - ["you", 22]
-    - ["green", 24]
-    - ["tree", 23]
-    - ["and", 25]
-    - ["every", [26, every]]
-    - ["dry", [28, dry, "ξηρός"]]
-    - ["tree,", 27]
-    - ["the flame", 31, 32]
-    - ["having been lit up", [33, attributive], [34, light-up, "ἐξάπτω"]]
-    - ["will not be quenched,", 29, [30, quench, "σβέννυμι"]]
-    - ["and", 35]
-    - ["every", [39, every]]
-    - ["face", 40]
-    - ["will be burned up", 36]
-    - ["in", 37]
-    - ["it", 38]
-    - ["from", 41]
-    - ["east wind", [42, east-wind, "ἀπηλιώτης"]]
-    - ["until", 43]
-    - ["north.", 44]
 - verse: "ezek.20.49"
   why: "Οὐχὶ παραβολή ἐστιν λεγομένη αὕτη; a question expecting yes; \"No parable is this being said?\" read οὐχί as the answer \"No\". Inverted as the οὐ-question rule writes it, οὐχί sense not."
   literal:
@@ -3445,9 +3382,6 @@
 - word: "ezek.42.8#19"
   after: "[ones]"
   why: "αἱ ἀντιπρόσωποι ταύταις: a substantival adjective, \"the face to face [ones] to these\"; \"are the face to face to these\" does not read."
-- word: "ezek.42.8#22"
-  sense: all
-  why: "τὸ πᾶν: \"all the\" (as Lev 4:18); \"every the [thing]\" does not read."
 - verse: "ezek.42.13"
   why: "οἱ ἱερεῖς υἱοὶ Σαδδοὺκ οἱ ἐγγίζοντες πρὸς Κύριον: the subject move left the articular participle after the verb and ἐκεῖ, so \"will eat there the [ones] drawing near\" read as what is eaten (rule fault: an articular participle in apposition after a name is not moved with the subject). τὰ ἅγια τῶν ἁγίων: neuter, \"the holy [things] of the holy [things]\" (as 41:4); διότι ὁ τόπος ἅγιος verbless, \"[is]\". The rest as generated."
   literal:
@@ -3539,9 +3473,6 @@
 - word: "ezek.43.16#3"
   tag: "N-OI"
   why: "τὸ ἀριήλ: the altar hearth (as 43:15), not the name Areli."
-- word: "ezek.43.17#6"
-  english: "four"
-  why: "πηχῶν δέκα τεσσάρων: fourteen; \"ten of four\" does not read (as 40:11; rule fault: compound numeral run)."
 - word: "ezek.43.18#13"
   tag: "D-NPN"
   why: "Ταῦτα τὰ προστάγματα τοῦ θυσιαστηρίου: a verbless clause opening the ordinances, as 43:13."

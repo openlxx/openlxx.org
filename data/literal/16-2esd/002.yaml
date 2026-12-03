@@ -93,8 +93,7 @@
     - ["Iobab,", [6, name, "Ἰωβάβ"]]
     - ["two thousand", 7]
     - ["eight hundred", [8, eight-hundred, "ὀκτακόσιοι"]]
-    - ["ten", 9]
-    - ["two;", 10]
+    - ["twelve;", [9, teen-phrase], [10, teen]]
 
 - verse: 7
   status: draft
@@ -202,8 +201,7 @@
     - ["sons", 1]
     - ["of Oura,", [2, name, "Οὐρά"]]
     - ["one hundred", 3]
-    - ["ten", 4]
-    - ["two;", 5]
+    - ["twelve;", [4, teen-phrase], [5, teen]]
 
 - verse: 19
   status: draft

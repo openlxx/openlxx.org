@@ -599,26 +599,6 @@
     - ["[the]"]
     - ["lord", 22]
     - ["says.", 21]
-- verse: "jer.8.5"
-  why: "ὁ λαός μου οὗτος: the demonstrative goes with the subject, \"this my people\"; the rules left οὗτος behind, where it read as \"this shameless turning\" (rule fault: demonstrative after noun + possessive, ursinia-vff.66 (8))."
-  literal:
-    - ["Because of", [1, because-of]]
-    - ["what", 2]
-    - ["did", 3]
-    - ["this", 7]
-    - ["my", 6]
-    - ["people", [4, absorbed], 5]
-    - ["turn back", {cont: 3}]
-    - ["shameless", [9, shameless, "ἀναιδής"]]
-    - ["turning,", [8, turning, "ἀποστροφή"]]
-    - ["and", 10]
-    - ["they were overcome", [11, overcome, "κατακρατέω"]]
-    - ["in", 12]
-    - ["their", 15]
-    - ["preference", [13, absorbed], [14, preference, "προαίρεσις"]]
-    - ["and", 16]
-    - ["did not want", 17, 18]
-    - ["to turn again?", [19, infinitive], 20]
 - verse: "jer.8.6"
   why: "Οὐκ ἔστιν ἄνθρωπος μετανοῶν: a statement inside the speech, \"[There] is not human repenting\"; the sentence's closing ';' (from the quoted Τί ἐποίησα;) made the οὐ-question rule invert it into \"Is not human repenting\", a question for a statement. ποιέω do: what one has done."
   literal:
@@ -1079,38 +1059,6 @@
 - word: "jer.5.6#31"
   tag: "N-APF"
   why: "ἐπλήθυναν ἀσεβείας αὐτῶν: the object, accusative plural."
-- verse: "jer.5.19"
-  why: "Τίνος ἕνεκεν: the postpositive preposition governs the interrogative before it (\"On account of what\"); the rules took it as governing Κύριος (\"Of who did on account of the Lord our God make\"). Rule fault: a preposition after its object."
-  literal:
-    - ["And", 1]
-    - ["it will be", 2]
-    - ["whenever", 3]
-    - ["you say,", 4]
-    - ["On account of", 6]
-    - ["what", 5]
-    - ["did", 7]
-    - ["the lord our God", 8, 9, 10, 11]
-    - ["make", {cont: 7}]
-    - ["to us", 12]
-    - ["all", 13]
-    - ["these?", 14]
-    - ["And", 15]
-    - ["you will say", [16, say, "λέγω"]]
-    - ["to them,", 17]
-    - ["Because", [18, because], [19, anth-phrase]]
-    - ["you slaved", 20]
-    - ["for foreign", 22]
-    - ["gods", 21]
-    - ["in", 23]
-    - ["your", 26]
-    - ["land,", [24, absorbed], [25, land]]
-    - ["so", 27]
-    - ["you will slave", [28, slave, "δουλεύω"]]
-    - ["for foreign", 29]
-    - ["in", 30]
-    - ["earth", 31]
-    - ["not", 32]
-    - ["of you.", 33]
 - word: "jer.5.24#3"
   tag: "V-2AAI-3P"
   why: "ἐν τῇ καρδίᾳ αὐτῶν: they did not say."
@@ -2995,43 +2943,9 @@
 - word: "jer.38.21#7"
   after: "[is]"
   why: "οὗτος ὁ λόγος ὃν ἔδειξέν μοι Κύριος: verbless; does not read without the linking verb."
-- verse: "jer.38.22"
-  why: "δυνήσονταί σοι ἄνδρες εἰρηνικοί σου: the subject phrase moves whole; the rules moved only ἄνδρες and left \"peaceable of you\" after the dative. καταλύσουσιν ... πόδας σου: they will undo (loosen) your feet in slippery places, καταλύω dissolve, not lodge. Rule fault: an anarthrous subject's adjective and possessive are left behind past a dative (as ursinia-vff.63 (1))."
-  literal:
-    - ["And", 1]
-    - ["behold", [2, behold]]
-    - ["all", 3]
-    - ["the women", 4, 5]
-    - ["having been left", [6, attributive], [7, leave, "καταλείπω"]]
-    - ["in", 8]
-    - ["house", 9]
-    - ["of king", 10]
-    - ["of Ioudas", 11]
-    - ["were being brought out", [12, bring-out, "ἐξάγω"]]
-    - ["to", [13, to]]
-    - ["rulers", 14]
-    - ["of king", 15]
-    - ["of Babylon,", 16]
-    - ["and", 17]
-    - ["these", 18]
-    - ["were saying,", 19]
-    - ["They deceived", [20, deceive, "ἀπατάω"]]
-    - ["you,", 21]
-    - ["and", 22]
-    - ["your", 27]
-    - ["peaceable", [26, peaceable, "εἰρηνικός"]]
-    - ["men", 25]
-    - ["will be able", 23]
-    - ["to you,", 24]
-    - ["and", 28]
-    - ["will dissolve", [29, dissolve, "καταλύω"]]
-    - ["in", 30]
-    - ["slipperinesses", [31, slipperiness, "ὀλίσθημα"]]
-    - ["your", 33]
-    - ["feet,", 32]
-    - ["they turned back", [34, turn-back, "ἀποστρέφω"]]
-    - ["from", 35]
-    - ["you.", 36]
+- word: "jer.38.22#29"
+  sense: dissolve
+  why: "καταλύσουσιν: sense dissolve here, as the verse was reviewed when pinned."
 - word: "jer.38.23#18"
   sense: because
   why: "ὅτι gives the reason he will not be saved."

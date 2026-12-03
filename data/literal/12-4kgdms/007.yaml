@@ -230,8 +230,8 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the lepers", 3, 4]
     - ["these", 5]
+    - ["lepers", [3, absorbed], 4]
     - ["went in", 2]
     - ["until", 6]
     - ["part", 7]

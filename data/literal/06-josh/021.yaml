@@ -98,8 +98,8 @@
     - ["tribe", 26]
     - ["of Beniamin", 27]
     - ["by lot", [28, by-lot, "κληρωτί"]]
-    - ["cities", 29]
-    - ["thirteen;", [30, thirteen, "τρισκαίδεκα"]]
+    - ["thirteen", [30, thirteen, "τρισκαίδεκα"]]
+    - ["cities;", 29]
 
 - verse: 5
   status: draft
@@ -121,8 +121,8 @@
     - ["of tribe", 20]
     - ["of Manasse", 21]
     - ["by lot", [22, by-lot, "κληρωτί"]]
-    - ["cities", 23]
-    - ["ten;", 24]
+    - ["ten", 24]
+    - ["cities;", 23]
 
 - verse: 6
   status: draft
@@ -148,9 +148,8 @@
     - ["of Manasse", 24]
     - ["in", 25]
     - ["Basan", [26, unrendered], [27, name, "Βασάν"]]
-    - ["cities", 28]
-    - ["ten", 29]
-    - ["three;", 30]
+    - ["thirteen", [29, teen-phrase], [30, teen]]
+    - ["cities;", 28]
 
 - verse: 7
   status: draft
@@ -174,8 +173,8 @@
     - ["tribe", 18]
     - ["of Zaboulon", 19]
     - ["by lot", [20, by-lot, "κληρωτί"]]
-    - ["cities", 21]
-    - ["twelve.", 22]
+    - ["twelve", 22]
+    - ["cities.", 21]
 
 - verse: 8
   status: draft
@@ -341,8 +340,8 @@
     - ["and", 15]
     - ["the [things] set apart", 16, [17, set-apart, "ἀφορίζω"]]
     - ["to her;", 18]
-    - ["cities", 19]
     - ["nine", 20]
+    - ["cities", 19]
     - ["from", [21, from]]
     - ["these", 25]
     - ["two", [22, absorbed], 23]
@@ -389,8 +388,7 @@
     - ["of sons", 4]
     - ["of Aaron", 5]
     - ["the priests", 6, 7]
-    - ["ten", 8]
-    - ["three.", 9]
+    - ["thirteen.", [8, teen-phrase], [9, teen]]
 
 - verse: 20
   status: draft
@@ -496,15 +494,15 @@
     - ["and", 16]
     - ["the [things] set apart", 17, [18, set-apart, "ἀφορίζω"]]
     - ["to her,", 19]
-    - ["cities", 20]
-    - ["two.", 21]
+    - ["two", 21]
+    - ["cities.", 20]
 
 - verse: 26
   status: draft
   literal:
     - ["All", 1]
-    - ["cities", 2]
     - ["ten", 3]
+    - ["cities", 2]
     - ["and", 4]
     - ["the [things] set apart", 5, [6, set-apart, "ἀφορίζω"]]
     - ["to her", 7]
@@ -540,8 +538,8 @@
     - ["and", 30]
     - ["the [things] set apart", 31, [32, set-apart, "ἀφορίζω"]]
     - ["to her,", 33]
-    - ["cities", 34]
-    - ["two.", 35]
+    - ["two", 35]
+    - ["cities.", 34]
 
 - verse: 28
   status: draft
@@ -648,9 +646,8 @@
     - ["according to", 6]
     - ["their", 8]
     - ["clans", [7, clan, "δῆμος"]]
-    - ["cities", 9]
-    - ["ten", 10]
-    - ["three.", 11]
+    - ["thirteen", [10, teen-phrase], [11, teen]]
+    - ["cities.", 9]
 
 - verse: 34
   status: draft
@@ -785,8 +782,7 @@
     - ["the borders", 17, 18]
     - ["came to be", 16]
     - ["the cities", 19, 20]
-    - ["ten", 21]
-    - ["two.", 22]
+    - ["twelve.", [21, teen-phrase], [22, teen]]
 
 - verse: 41
   status: draft

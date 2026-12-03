@@ -135,8 +135,8 @@
     - ["work,", 2]
     - ["two", 4]
     - ["rows", [5, row, "στίχος"]]
-    - ["of pomegranates", [6, pomegranate, "ῥόα"]]
     - ["of bronze", [7, bronze, "χαλκοῦς"]]
+    - ["pomegranates", [6, pomegranate, "ῥόα"]]
     - ["latticed,", [8, lattice, "δικτυόω"]]
     - ["hanging", [10, hanging, "κρεμαστός"]]
     - ["work,", 9]
@@ -377,8 +377,8 @@
   literal:
     - ["And", 1]
     - ["four", 2]
-    - ["wheels", [3, wheel, "τροχός"]]
     - ["bronze", [4, bronze, "χαλκοῦς"]]
+    - ["wheels", [3, wheel, "τροχός"]]
     - ["to the one", 5, [7, attributive], 8]
     - ["mechonoth,", [6, mechonoth, "μεχωνώθ"]]
     - ["and", 9]
@@ -588,8 +588,8 @@
 - verse: 41
   status: draft
   literal:
-    - ["Columns", [1, column, "στῦλος"]]
-    - ["two", 2]
+    - ["Two", 2]
+    - ["columns", [1, column, "στῦλος"]]
     - ["and", 3]
     - ["the wreathed", 4, [5, wreathed, "στρεπτός"]]
     - ["of the columns", 6, [7, column, "στῦλος"]]
@@ -867,8 +867,8 @@
     - ["of cedar", [21, cedar, "κέδρινος"]]
     - ["columns,", [20, column, "στῦλος"]]
     - ["and", 22]
-    - ["shoulder-sides", [23, shoulder-side, "ὠμία"]]
     - ["cedar", [24, cedar, "κέδρινος"]]
+    - ["shoulder-sides", [23, shoulder-side, "ὠμία"]]
     - ["to the columns.", 25, [26, column, "στῦλος"]]
 
 - verse: 3

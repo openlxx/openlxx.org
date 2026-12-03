@@ -431,8 +431,7 @@
 - verse: 20
   status: draft
   literal:
-    - ["Ten", 1]
-    - ["five", 2]
+    - ["Fifteen", [1, teen-phrase], [2, teen]]
     - ["cubits", [3, cubit, "πῆχυς"]]
     - ["upward", [4, upward]]
     - ["the water", 6, 7]
@@ -530,6 +529,6 @@
     - ["was raised high", [2, raise-high, "ὑψόω"]]
     - ["upon", 5]
     - ["the earth", 6, 7]
-    - ["days", 8]
     - ["one hundred", 9]
-    - ["fifty.", 10]
+    - ["fifty", 10]
+    - ["days.", 8]

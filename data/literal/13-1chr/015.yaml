@@ -150,8 +150,7 @@
     - ["his", 10]
     - ["brothers", [8, absorbed], 9]
     - ["one hundred", 11]
-    - ["ten", 12]
-    - ["two.", 13]
+    - ["twelve.", [12, teen-phrase], [13, teen]]
 
 - verse: 11
   status: draft
@@ -349,8 +348,8 @@
     - ["and", 6]
     - ["Aithan", [7, name, "Αἰθάν"]]
     - ["in", 8]
-    - ["cymbals", [9, cymbal, "κύμβαλον"]]
     - ["bronze", [10, bronze, "χαλκοῦς"]]
+    - ["cymbals", [9, cymbal, "κύμβαλον"]]
     - ["to be heard", [11, infinitive], [12, hear, "ἀκούω"]]
     - ["to make;", 13]
 

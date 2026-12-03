@@ -45,8 +45,8 @@
     - ["Aigyptos,", 22]
     - ["or", 23]
     - ["in", 24]
-    - ["the wilderness", 25, 26]
     - ["this", 27]
+    - ["wilderness", [25, absorbed], 26]
     - ["if", 28]
     - ["we died;", 29]
 
@@ -617,9 +617,9 @@
   literal:
     - ["Until what", 1, 2]
     - ["[is]"]
-    - ["the evil", 3, [5, attributive], [6, evil, "πονηρός"]]
-    - ["gathering", 4]
-    - ["this?", 7]
+    - ["this", 7]
+    - ["evil", [3, absorbed], [5, attributive], [6, evil, "πονηρός"]]
+    - ["gathering?", 4]
     - ["They", 8]
     - ["murmur", 9]
     - ["in front of", 10]
@@ -658,8 +658,8 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["the wilderness", 2, 3]
     - ["this", 4]
+    - ["wilderness", [2, absorbed], 3]
     - ["your", 8]
     - ["carcasses", [6, absorbed], 7]
     - ["and", 9]
@@ -736,8 +736,8 @@
     - ["carcasses", [2, absorbed], 3]
     - ["will fall", 5]
     - ["in", 6]
-    - ["the wilderness", 7, 8]
-    - ["this;", 9]
+    - ["this", 9]
+    - ["wilderness;", [7, absorbed], 8]
 
 - verse: 33
   status: draft
@@ -796,15 +796,15 @@
     - ["if", 4]
     - ["I do not make", 5, 7]
     - ["so", 6]
-    - ["to the evil", 8, [10, attributive], 11]
+    - ["to this", 12]
+    - ["evil", [8, absorbed], [10, attributive], 11]
     - ["gathering", 9]
-    - ["this", 12]
     - ["the [one] having rallied", 13, [14, rally, "ἐπισυνίστημι"]]
     - ["upon", 15]
     - ["me;", 16]
     - ["in", 17]
-    - ["the wilderness", 18, 19]
     - ["this", 20]
+    - ["wilderness", [18, absorbed], 19]
     - ["they will be utterly consumed", [21, utterly-consume, "ἐξαναλίσκω"]]
     - ["and", 22]
     - ["there", 23]

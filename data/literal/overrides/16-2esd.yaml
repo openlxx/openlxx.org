@@ -67,12 +67,6 @@
 - word: "2esd.7.25#13"
   tag: "N-APM"
   why: "κατάστησον γραμματεῖς καὶ κριτάς: γραμματεῖς is joined to the accusative κριτάς, the object of the imperative, not the one addressed."
-- word: "2esd.7.25#34"
-  after: "[one]"
-  why: "τῷ μὴ εἰδότι: an articular participle, \"to the [one] not knowing\"; the rules gave \"to the not to knowing\"."
-- word: "2esd.7.25#36"
-  english: "knowing"
-  why: "As #34: the article carries the helper \"to\"."
 - word: "2esd.7.26#3"
   english: "who"
   why: "πᾶς ὃς ἄν: every person who does not do the law (as lev.18.29#3), not \"which\"."
@@ -218,9 +212,6 @@
 - word: "2esd.22.46#1"
   sense: because
   why: "ὅτι gives the reason (since the days of David)."
-- word: "2esd.22.47#2"
-  sense: all
-  why: "πᾶς Ἰσραήλ: \"all Israel\" (rule fault ursinia-vff.62 (4); as 1chr.21.5#14)."
 - word: "2esd.22.47#15"
   tag: "N-GSF"
   why: "λόγον ἡμέρας ἐν ἡμέρᾳ αὐτοῦ: \"word of day in its day\", the genitive singular, not accusative plural \"days\"."
@@ -426,9 +417,6 @@
 - word: "2esd.12.2#9"
   after: "[is]"
   why: "Διὰ τί τὸ πρόσωπόν σου πονηρόν: a verbless question, \"your face [is] evil\"."
-- word: "2esd.12.2#25"
-  english: "much"
-  why: "πολὺ σφόδρα: πολύ adverbial, \"much\" (a gloss of the sense), not \"many\"."
 - word: "2esd.12.3#27"
   subject: ""
   why: "ἡ πόλις, οἶκος μνημείων ..., ἠρημώθη: the city is the subject; the apposition between commas made the rules add \"he/she/it\"."
@@ -726,9 +714,6 @@
     - ["Israel,", 30]
     - ["the [ones] being found,", 31, [32, find, "εὑρίσκω"]]
     - ["raised high.", 17]
-- word: "2esd.1.1#25"
-  sense: all
-  why: "ἐν πάσῃ βασιλείᾳ αὐτοῦ: \"in all his kingdom\" (as 2chr.36.22); \"every his kingdom\" does not read."
 - word: "2esd.1.4#9"
   lemma: "οὗ"
   tag: "ADV"
@@ -922,7 +907,6 @@
   why: "ὅτι ἔκλαιεν πᾶς ὁ λαός: the reason for \"do not mourn\"."
 - word: "2esd.18.10#15"
   tag: "V-PAP-DPM"
-  english: "having"
   why: "τοῖς μὴ ἔχουσιν: the dative participle with its article, \"to the [ones] not having\"; the indicative gave \"to the they do not have\", and then the helper doubled, \"to the not to having\" (rule fault ursinia-vff.63 τοῖς οὐκ ἀναβεβηκόσιν): the helper and [ones] are on the article (#13)."
 - word: "2esd.18.10#16"
   sense: because
@@ -939,9 +923,6 @@
 - word: "2esd.18.12#16"
   sense: because
   why: "ὅτι συνῆκαν: the reason for the gladness."
-- word: "2esd.18.13#14"
-  sense: all
-  why: "σὺν τῷ παντὶ λαῷ: article + πᾶς, the whole people; \"every the people\" does not read (as Judges 9:57)."
 - word: "2esd.18.15#4"
   english: "with trumpets"
   why: "σημαίνωσιν σάλπιγξιν: the dative of means, signal with trumpets; bare \"signify trumpets\" reads as the object."
@@ -951,9 +932,6 @@
 - word: "2esd.18.4#12"
   english: "him/it"
   why: "ἐχόμενα αὐτοῦ: next to Ezra or the platform; the rules took the nearest thing, \"holding to it\"; the open form."
-- word: "2esd.18.10#13"
-  english: "to the [ones]"
-  why: "τοῖς μὴ ἔχουσιν: the article makes the participle a noun; the rules gave \"to the not to having\" (helper doubled, rule fault ursinia-vff.63 τοῖς οὐκ ἀναβεβηκόσιν)."
 - verse: "2esd.17.6"
   why: "Καὶ οὗτοι υἱοὶ τῆς χώρας ... καὶ ἐπέστρεψεν ... ἀνὴρ εἰς τὴν πόλιν αὐτοῦ: ἀνήρ (each man) is the subject of ἐπέστρεψεν, but stands after the two εἰς phrases, so the rules left it there and \"and turned again\" read as Nebuchadnezzar's act (a wrong actor; rule fault: a subject after two prepositional phrases is not moved). Also \"[are]\" for the verbless opening (\"And these sons\" reads as a demonstrative)."
   literal:
@@ -1802,9 +1780,6 @@
 - word: "2esd.6.17#5"
   tag: "N-APN"
   why: "Accusative after εἰς, as 2esd.6.17#4."
-- word: "2esd.6.17#21"
-  sense: all
-  why: "ὑπὲρ παντὸς Ἰσραήλ: all Israel (ursinia-vff.62 (4) πᾶς before a name)."
 - word: "2esd.6.18#2"
   sense: set-up
   why: "ἔστησαν τοὺς ἱερεῖς: transitive, they set up (appointed) the priests, not \"stood\"."
@@ -1829,44 +1804,6 @@
 - word: "2esd.6.22#11"
   sense: because
   why: "ὅτι εὔφρανεν αὐτούς: the reason for the gladness."
-- verse: "2esd.4.1"
-  why: "οἱ θλίβοντες Ἰουδὰ καὶ Βενιαμίν: the names are the participle's object (the afflicters of Judah and Benjamin); the subject moved without them and left \"heard Judah and Benjamin\" (false; rule fault ursinia-vff.63 (6), an articular participle subject moving without its object)."
-  literal:
-    - ["And", 1]
-    - ["the [ones] afflicting", 3, [4, afflict, "θλίβω"]]
-    - ["Iouda", [5, name, "Ἰουδά"]]
-    - ["and", 6]
-    - ["Beniamin", 7]
-    - ["heard", 2]
-    - ["that", 8]
-    - ["the sons", 9, 10]
-    - ["of the exile", 11, [12, exile, "ἀποικία"]]
-    - ["build", [13, build, "οἰκοδομέω"]]
-    - ["house", 14]
-    - ["to the lord", 15, 16]
-    - ["God", 17]
-    - ["of Israel;", 18]
-- verse: "2esd.4.20"
-  why: "ἐπικρατοῦντες ὅλης τῆς ἑσπέρας: the verb's genitive helper landed between the article and ὅλος, \"prevailing the over whole evening\" (rule fault: ὅλος + article with a genitive-object helper)."
-  literal:
-    - ["and", 1]
-    - ["strong", 3]
-    - ["kings", 2]
-    - ["come to be", 4]
-    - ["upon", 5]
-    - ["Ierousalem,", [6, name, "Ἰερουσαλήμ"]]
-    - ["and", 7]
-    - ["prevailing", [8, prevail, "ἐπικρατέω"]]
-    - ["over the whole", 9, 10]
-    - ["evening", 11]
-    - ["of the river,", 12, 13]
-    - ["and", 14]
-    - ["full", 16]
-    - ["tributes", [15, tribute, "φόρος"]]
-    - ["and", 17]
-    - ["part", 18]
-    - ["is given", 19]
-    - ["to them.", 20]
 - verse: "2esd.4.22"
   why: "πεφυλαγμένοι ἦτε: periphrastic perfect (\"you were guarded\"), the participle middle/passive of being on guard; the rules gave \"Having guarded you were release to make\", which does not read (rule fault ursinia-vff.66 (7), periphrastic participle before εἰμί). ἦτε kept as the form row's imperfect; the sense is a warning, for the owner."
   literal:

@@ -245,7 +245,7 @@
     - ["[is]"]
     - ["having filled", [13, fill, "πληρόω"]]
     - ["upon", 14]
-    - ["every", [15, every]]
+    - ["all", 15]
     - ["its", 17]
     - ["bank,", [16, bank, "κρηπίς"]]
     - ["and", 18]
@@ -551,9 +551,9 @@
     - ["of his", 10]
     - ["paternal", [7, absorbed], [8, paternal, "πατρικός"]]
     - ["house", 9]
-    - ["rulers", 11]
     - ["twenty", 12]
-    - ["two.", 13]
+    - ["two", 13]
+    - ["rulers.", 11]
 
 - verse: 29
   status: draft
@@ -602,8 +602,7 @@
     - ["the half", 3, 4]
     - ["of tribe", 5]
     - ["of Manasse", 6]
-    - ["ten", 7]
-    - ["eight", 8]
+    - ["eighteen", [7, teen-phrase], [8, teen]]
     - ["thousands,", 9]
     - ["and", 10]
     - ["who", 11]

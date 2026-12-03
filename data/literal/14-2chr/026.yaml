@@ -49,8 +49,7 @@
   status: draft
   literal:
     - ["Son", 1]
-    - ["of ten", 2]
-    - ["six", 3]
+    - ["of sixteen", [2, teen-phrase], [3, teen]]
     - ["years", 4]
     - ["[was]"]
     - ["Ozias,", 5]

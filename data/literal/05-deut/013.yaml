@@ -279,7 +279,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["every", [2, every]]
+    - ["all", 2]
     - ["Israel", 3]
     - ["having heard", 4]
     - ["will fear,", [5, fear, "φοβέω"]]
@@ -288,9 +288,9 @@
     - ["further", 9]
     - ["to do", [10, do]]
     - ["according to", 11]
-    - ["the evil", 12, [14, attributive], 15]
-    - ["utterance", 13]
     - ["this", 16]
+    - ["evil", [12, absorbed], [14, attributive], 15]
+    - ["utterance", 13]
     - ["in", 17]
     - ["you.", 18]
 

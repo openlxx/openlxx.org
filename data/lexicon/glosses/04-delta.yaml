@@ -623,7 +623,10 @@
   senses:
     - sense: ten
       gloss: ["ten"]
-      why: "The numeral ten (Genesis 5:10, δέκα πέντε \"ten five\" = fifteen, kept word for word; Matthew 25:1)."
+      why: "The numeral ten (Matthew 25:1). δέκα before a unit (δέκα πέντε, Genesis 5:10) is one number, \"fifteen\": sense teen-phrase, by the phrases."
+    - sense: teen-phrase
+      gloss: [""]
+      why: "The δέκα of δέκα δύο, δέκα τέσσαρες and the like, one number written in two words (γυναῖκας δέκα τέσσαρας, 2 Chronicles 13:21): the English \"fourteen\" is carried by the unit word, and δέκα is aligned with it, as ἀνά in ἀνὰ μέσον. Chosen by the phrase (data/literal/phrases.yaml)."
 
 - lemma: "δεκάπηχυς"
   senses:
@@ -3251,6 +3254,9 @@
     - sense: two
       gloss: ["two"]
       why: "The numeral. οἱ δύο, \"the two\", in Genesis 2:24-25 and 3:7, is kept because the New Testament quotes it (Matthew 19:5; Mark 10:8; 1 Corinthians 6:16; Ephesians 5:31)."
+    - sense: teen
+      gloss: ["twelve"]
+      why: "After δέκα, the unit of one number written in two words: δέκα δύο \"twelve\" (γυναῖκας δέκα τέσσαρας, 2 Chronicles 13:21). Chosen by the phrase (data/literal/phrases.yaml)."
 
 - lemma: "δυσβάστακτος"
   senses:

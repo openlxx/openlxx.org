@@ -10,9 +10,9 @@
     - ["And", 1]
     - ["in", 2]
     - ["twentieth", [4, twentieth, "εἰκοστός"]]
-    - ["day", 3]
     - ["and", 5]
     - ["fourth", 6]
+    - ["day", 3]
     - ["of this", 9]
     - ["month", [7, absorbed], [8, month, "μήν"]]
     - ["the sons", 11, 12]
@@ -1008,7 +1008,7 @@
     - ["kingdom", 4]
     - ["and", 6]
     - ["in", 7]
-    - ["many", [9, attributive], 10]
+    - ["much", [9, attributive], 10]
     - ["goodness", 8]
     - ["which", 11]
     - ["you gave", 12]
@@ -1029,8 +1029,8 @@
     - ["did not turn back", 30, [31, turn-back, "ἀποστρέφω"]]
     - ["from", 32]
     - ["their", 34]
-    - ["practices", [33, practice, "ἐπιτήδευμα"]]
-    - ["of the evil.", 35, 36]
+    - ["evil", [35, attributive], 36]
+    - ["practices.", [33, practice, "ἐπιτήδευμα"]]
 
 - verse: 36
   status: draft

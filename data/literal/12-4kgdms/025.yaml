@@ -177,8 +177,8 @@
     - ["of the month,", 8, [9, month, "μήν"]]
     - ["it", 10]
     - ["[was]"]
-    - ["year", [11, year, "ἐνιαυτός"]]
     - ["nineteenth", [12, nineteenth, "ἐννεακαιδέκατος"]]
+    - ["year", [11, year, "ἐνιαυτός"]]
     - ["to Nabouchodonosor", [13, unrendered], [14, name, "Ναβουχοδονοσόρ"]]
     - ["king", 15]
     - ["of Babylon,", 16]
@@ -318,8 +318,8 @@
 - verse: 16
   status: draft
   literal:
-    - ["columns", [1, column, "στῦλος"]]
-    - ["two,", 2]
+    - ["two", 2]
+    - ["columns,", [1, column, "στῦλος"]]
     - ["the one", 3, [5, attributive], 6]
     - ["sea,", 4]
     - ["and", 7]

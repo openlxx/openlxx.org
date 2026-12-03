@@ -359,9 +359,6 @@
 - word: "dan-th.6.11#10"
   sense: beseech
   why: "ἀξιοῦντα καὶ δεόμενον τοῦ θεοῦ αὐτοῦ: begging, beside δέομαι (Phase 1 review note)."
-- word: "dan-th.6.14#8"
-  english: "much"
-  why: "πολὺ ἐλυπήθη: the adverbial neuter singular, \"much\"."
 - word: "dan-th.6.14#9"
   subject: ""
   why: "ὁ βασιλεύς, ὡς ..., πολὺ ἐλυπήθη: the king, stated before the ὡς clause, is the subject; no pronoun."
@@ -377,9 +374,6 @@
 - word: "dan-th.6.22#18"
   sense: because
   why: "ὅτι κατέναντι αὐτοῦ εὐθύτης ηὑρέθη μοι: the reason the lions did not harm him."
-- word: "dan-th.6.23#4"
-  english: "much"
-  why: "πολὺ ἠγαθύνθη: the adverbial neuter singular, \"much\"."
 - word: "dan-th.6.23#23"
   sense: any
   why: "πᾶσα διαφθορὰ οὐχ εὑρέθη: πᾶς under the negation, \"any\"; \"every corruption was not found\" would say some was."
@@ -1050,18 +1044,12 @@
 - word: "dan-th.9.3#18"
   sense: sackcloth
   why: "ἐν νηστείαις καὶ σάκκῳ: the sackcloth of mourning, not a bag (as dan.9.3#17)."
-- word: "dan-th.9.7#23"
-  sense: all
-  why: "παντὶ Ἰσραήλ: all Israel, the people as a whole (as 2chr.30.5#7)."
 - word: "dan-th.9.9#10"
   sense: because
   why: "ὅτι ἀπέστημεν gives the reason (as dan.9.9#8)."
 - word: "dan-th.9.10#24"
   english: "his/its"
   why: "τῶν δούλων αὐτοῦ: the Lord's servants; the nearest noun χερσίν gave \"its\"; the open form."
-- word: "dan-th.9.11#2"
-  sense: all
-  why: "πᾶς Ἰσραήλ: all Israel (as dan.9.11#2)."
 - word: "dan-th.9.11#33"
   sense: because
   why: "ὅτι ἡμάρτομεν αὐτῷ gives the reason (as dan.9.11#34)."
@@ -1074,18 +1062,12 @@
 - word: "dan-th.9.13#2"
   subject: "it"
   why: "καθὼς γέγραπται: a true impersonal, \"it has been written\" (as 2chr.23.18#36)."
-- word: "dan-th.9.13#32"
-  sense: all
-  why: "ἐν πάσῃ ἀληθείᾳ σου: \"in all your truth\"; \"every your truth\" does not read."
 - word: "dan-th.9.14#9"
   sense: because
   why: "ὅτι δίκαιος ...: the reason (as dan.9.14#13)."
 - word: "dan-th.9.14#10"
   after: "[is]"
   why: "ὅτι δίκαιος Κύριος ὁ θεὸς ἡμῶν: verbless clause (as dan.9.14#14)."
-- word: "dan-th.9.16#3"
-  sense: all
-  why: "ἐν πάσῃ ἐλεημοσύνῃ σου: \"in all your kindness\"."
 - word: "dan-th.9.16#23"
   sense: because
   why: "ὅτι ἡμάρτομεν: the reason for the plea."
@@ -1407,9 +1389,6 @@
 - word: "dan-th.12.2#6"
   english: "earth's"
   why: "ἐν γῆς χώματι: the genitive before its noun, \"in earth's soil\"; \"in earth to soil\" put a dative helper on χώματι after ἐν."
-- word: "dan-th.12.2#7"
-  english: "soil"
-  why: "χώματι after ἐν takes no \"to\"."
 - word: "dan-th.12.6#17"
   after: "[is]"
   why: "Ἕως πότε τὸ πέρας ...: a verbless question, \"Until when [is] the boundary\"; does not read without it."
@@ -1796,32 +1775,6 @@
 - word: "dan-th.5.2#1"
   lemma: "Βαλτασάρ (II)"
   why: "The king Belshazzar, not Daniel's name Belteshazzar."
-- verse: "dan-th.5.5"
-  why: "ἐν αὐτῇ τῇ ὥρᾳ: the intensive αὐτός before article + noun, \"in the hour itself\"; the rules gave \"In her/it to the hour\" (rule fault, as Lev 22:30, Esth 8:1). The rest as generated."
-  literal:
-    - ["In the", 1, 3]
-    - ["hour", 4]
-    - ["itself", [2, intensive]]
-    - ["fingers", [6, finger, "δάκτυλος"]]
-    - ["of hand", 7]
-    - ["of human", 8]
-    - ["went forth", 5]
-    - ["and", 9]
-    - ["were writing", [10, write, "γράφω"]]
-    - ["opposite", 11]
-    - ["the torch", 12, [13, torch, "λαμπάς"]]
-    - ["upon", 14]
-    - ["the plaster", 15, [16, plaster, "κονίαμα"]]
-    - ["of the wall", 17, [18, wall, "τοῖχος"]]
-    - ["and", 19]
-    - ["house", 20]
-    - ["of the king,", 21, 22]
-    - ["and", 23]
-    - ["the king", 24, 25]
-    - ["was viewing", 26]
-    - ["the knuckles", 27, [28, knuckle, "ἀστράγαλος"]]
-    - ["of the hand", 29, 30]
-    - ["writing.", [31, attributive], [32, write, "γράφω"]]
 - word: "dan-th.5.7#29"
   sense: put-on
   why: "πορφύραν ἐνδύσεται: the middle with the garment as object, \"will put on purple\" (as Lev 16:4); \"purple he will clothe\" made the purple the one clothed."
@@ -1923,17 +1876,6 @@
 - word: "dan-th.5.29#24"
   english: "him/it"
   why: "εἶναι αὐτὸν ἄρχοντα: Daniel, the subject of the infinitive; the rules took the neck as the antecedent (\"it\"). The open form."
-- verse: "dan-th.5.30"
-  why: "ἐν αὐτῇ τῇ νυκτί: the intensive αὐτός before article + noun, \"in the night itself\" (as 5:5); the rules gave \"In her/it by the night\". Βαλτασὰρ ὁ βασιλεὺς ὁ Χαλδαίων: the king Belshazzar (lemma Βαλτασάρ (II)), and ὁ Χαλδαίων his title, kept with him; the rules split it around the verb (\"the [one] was slain of Chaldeans\")."
-  literal:
-    - ["In the", 1, 3]
-    - ["night", 4]
-    - ["itself", [2, intensive]]
-    - ["Baltasar", [6, name, "Βαλτασάρ (II)"]]
-    - ["the king", 7, 8]
-    - ["the [one]", 9]
-    - ["of Chaldaioi", 10]
-    - ["was slain,", [5, slay, "ἀναιρέω"]]
 - word: "dan-th.2.1#14"
   tag: "N-NSN"
   why: "ἐξέστη τὸ πνεῦμα αὐτοῦ: the spirit is the subject of the intransitive ἐξέστη."
@@ -1949,9 +1891,6 @@
 - word: "dan-th.2.3#10"
   tag: "N-NSN"
   why: "ἐξέστη τὸ πνεῦμά μου: the subject of the intransitive ἐξέστη (as 2:1)."
-- word: "dan-th.2.6#16"
-  english: "much"
-  why: "τιμὴν πολλήν: singular, \"much honor\" (a gloss form of πολύς)."
 - word: "dan-th.2.8#22"
   tag: "N-NSN"
   why: "ἀπέστη ἀπ’ ἐμοῦ τὸ ῥῆμα: the subject of the intransitive ἀπέστη (as dan.2.8#20)."
@@ -2176,39 +2115,9 @@
     - ["the [ones] having left", 24, [25, leave, "καταλείπω"]]
     - ["holy", 27]
     - ["covenant.", 26]
-- verse: "dan-th.11.40"
-  why: "ἐν καιροῦ πέρατι: the genitive stands before its noun; the rules gave \"in season to boundary\" (rule fault: a genitive before its noun after a preposition). ὁ βασιλεὺς ὁ τοῦ βορρᾶ: the subject was split around the verb, \"the king will be gathered upon it the [one] of the north\" (rule fault). ἐπ’ αὐτόν open, \"him/it\" (the rule took βορρᾶ). Otherwise as generated."
-  literal:
-    - ["And", 1]
-    - ["in", 2]
-    - ["boundary", [4, boundary, "πέρας"]]
-    - ["of season", 3]
-    - ["he/she/it will lock horns", [5, lock-horns, "συγκερατίζομαι"]]
-    - ["with", 6]
-    - ["the king", 7, 8]
-    - ["of the south,", 9, 10]
-    - ["and", 11]
-    - ["the king", 15, 16]
-    - ["the [one] of the north", 17, 18, 19]
-    - ["will be gathered", 12]
-    - ["upon", 13]
-    - ["him/it", 14]
-    - ["in", 20]
-    - ["chariots", [21, chariot, "ἅρμα"]]
-    - ["and", 22]
-    - ["horsemen", [23, horseman, "ἱππεύς"]]
-    - ["and", 24]
-    - ["in", 25]
-    - ["many", 27]
-    - ["boats,", [26, boat, "ναῦς"]]
-    - ["and", 28]
-    - ["they will go in", 29]
-    - ["into", 30]
-    - ["the earth", 31, 32]
-    - ["and", 33]
-    - ["he/she/it will crush", 34]
-    - ["and", 35]
-    - ["will pass by.", 36]
+- word: "dan-th.11.40#14"
+  english: "him/it"
+  why: "αὐτὸν: \"him/it\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
 - verse: "dan-th.11.45"
   why: "οὐκ ἔστιν ὁ ῥυόμενος αὐτόν: the participle's object stays with it, \"the [one] delivering him is not\"; the rules gave \"the [one] delivering is not him\" (rule fault, as dan-th.11.6). Otherwise as generated."
   literal:

@@ -8,8 +8,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["year", 2]
     - ["seventeenth", [3, seventeenth, "ἑπτακαιδέκατος"]]
+    - ["year", 2]
     - ["of Phakee", [4, name, "Φάκεε"]]
     - ["son", 5]
     - ["of Rhomelias", [6, name, "Ῥομελίας"]]
@@ -264,7 +264,7 @@
     - ["its", 36]
     - ["fashion", [34, absorbed], [35, fashion, "ῥυθμός"]]
     - ["into", 37]
-    - ["every", [38, every]]
+    - ["all", 38]
     - ["its", 40]
     - ["making.", [39, making, "ποίησις"]]
 

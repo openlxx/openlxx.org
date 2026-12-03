@@ -247,9 +247,9 @@
     - ["saying,", 27]
     - ["Will I live", [28, question], [29, live, "ζάω"]]
     - ["out of", 30]
+    - ["this", 34]
     - ["my", 33]
-    - ["illness", [31, absorbed], [32, illness, "ἀρρωστία"]]
-    - ["of this?", 34]
+    - ["illness?", [31, absorbed], [32, illness, "ἀρρωστία"]]
 
 - verse: 9
   status: draft
@@ -298,9 +298,9 @@
     - ["saying,", 44]
     - ["Will I live", [45, question], [46, live, "ζάω"]]
     - ["out of", 47]
+    - ["this", 51]
     - ["my", 50]
-    - ["illness", [48, absorbed], [49, illness, "ἀρρωστία"]]
-    - ["of this?", 51]
+    - ["illness?", [48, absorbed], [49, illness, "ἀρρωστία"]]
 
 - verse: 10
   status: draft
@@ -463,8 +463,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["year", 2]
     - ["fifth", [3, fifth, "πέμπτος"]]
+    - ["year", 2]
     - ["to Ioram", [4, unrendered], 5]
     - ["son", 6]
     - ["of Achaab", [7, name, "Ἀχαάβ"]]
@@ -670,8 +670,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["year", 2]
     - ["twelfth", [3, twelfth, "δωδέκατος"]]
+    - ["year", 2]
     - ["to Ioram", [4, unrendered], 5]
     - ["son", 6]
     - ["of Achaab", [7, name, "Ἀχαάβ"]]

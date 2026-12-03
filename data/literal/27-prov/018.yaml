@@ -54,8 +54,8 @@
 - verse: 4
   status: draft
   literal:
-    - ["Water", 1]
-    - ["deep", 2]
+    - ["Deep", 2]
+    - ["water", 1]
     - ["word", 3]
     - ["in", 4]
     - ["heart", 5]
@@ -127,7 +127,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["The not", 1, 2]
+    - ["The [one] not", 1, 2]
     - ["healing", 3]
     - ["him", 4]
     - ["in", 5]

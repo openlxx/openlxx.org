@@ -124,7 +124,7 @@
   literal:
     - ["And", 1]
     - ["I will give", 2]
-    - ["every", [4, every]]
+    - ["all", 4]
     - ["the strength", 3, 5]
     - ["of this", 8]
     - ["city", [6, absorbed], 7]
@@ -218,7 +218,7 @@
     - ["to me", 16]
     - ["and", 17]
     - ["gibe", [18, gibe, "χλευασμός"]]
-    - ["every", [19, every]]
+    - ["all", 19]
     - ["my", 21]
     - ["day.", 20]
 

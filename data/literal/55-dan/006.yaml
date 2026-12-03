@@ -9,10 +9,10 @@
   literal:
     - ["And", 1]
     - ["he/she/it installed", [2, install, "καθίστημι"]]
-    - ["satraps", [3, satrap, "σατράπης"]]
     - ["one hundred", 4]
     - ["twenty", 5]
     - ["seven", 6]
+    - ["satraps", [3, satrap, "σατράπης"]]
     - ["upon", 7]
     - ["all", 8]
     - ["his/its", 11]
@@ -93,10 +93,10 @@
     - ["with", 60]
     - ["him,", 61]
     - ["and", 62]
-    - ["satraps", [63, satrap, "σατράπης"]]
     - ["one hundred", 64]
     - ["twenty", 65]
-    - ["seven.", 66]
+    - ["seven", 66]
+    - ["satraps.", [63, satrap, "σατράπης"]]
 
 - verse: 4
   status: draft

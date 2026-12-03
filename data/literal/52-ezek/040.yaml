@@ -300,9 +300,8 @@
     - ["and", 11]
     - ["the width", 12, [13, width, "εὖρος"]]
     - ["of the gateway", 14, 15]
-    - ["of cubits", 16]
-    - ["ten", 17]
-    - ["three.", 18]
+    - ["of thirteen", [17, teen-phrase], [18, teen]]
+    - ["cubits.", 16]
 
 - verse: 12
   status: draft
@@ -339,9 +338,9 @@
     - ["the wall", 11, [12, wall, "τοῖχος"]]
     - ["of the thee,", 13, [14, thee, "θεέ"]]
     - ["breadth", 15]
-    - ["cubits", [16, cubit, "πῆχυς"]]
     - ["twenty", 17]
-    - ["five;", 18]
+    - ["five", 18]
+    - ["cubits;", [16, cubit, "πῆχυς"]]
     - ["this", 19]
     - ["[is]"]
     - ["gate", 20]
@@ -356,8 +355,8 @@
     - ["of the ailam", 4, [5, ailam, "αἰλάμ"]]
     - ["of the gate", 6, 7]
     - ["outside,", 8]
-    - ["cubits", [9, cubit, "πῆχυς"]]
-    - ["twenty,", 10]
+    - ["twenty", 10]
+    - ["cubits,", [9, cubit, "πῆχυς"]]
     - ["theeim", [11, theeim, "θεείμ"]]
     - ["of the gate", 12, 13]
     - ["round about.", 14]
@@ -459,8 +458,8 @@
     - ["of the gate", 18, 19]
     - ["seeing", [20, attributive], [21, see, "βλέπω"]]
     - ["outside,", 22]
-    - ["cubits", [23, cubit, "πῆχυς"]]
-    - ["one hundred,", 24]
+    - ["one hundred", 24]
+    - ["cubits,", [23, cubit, "πῆχυς"]]
     - ["of the [one] seeing", 25, [26, see, "βλέπω"]]
     - ["according to", 27]
     - ["easts.", [28, east, "ἀνατολή"]]
@@ -577,8 +576,8 @@
     - ["gate", 25]
     - ["upon", 26]
     - ["gate,", 27]
-    - ["cubits", [28, cubit, "πῆχυς"]]
-    - ["one hundred.", 29]
+    - ["one hundred", 29]
+    - ["cubits.", [28, cubit, "πῆχυς"]]
 
 - verse: 24
   status: draft
@@ -669,8 +668,8 @@
     - ["gate", 16]
     - ["upon", 17]
     - ["gate,", 18]
-    - ["cubits", [19, cubit, "πῆχυς"]]
     - ["one hundred", 20]
+    - ["cubits", [19, cubit, "πῆχυς"]]
     - ["the width", 21, [22, width, "εὖρος"]]
     - ["to", [23, to]]
     - ["south.", 24]
@@ -713,15 +712,15 @@
     - ["and", 17]
     - ["to the ailammon", 18, [19, ailammon, "αἰλαμμών"]]
     - ["round about;", 20]
-    - ["cubits", [21, cubit, "πῆχυς"]]
     - ["fifty", 22]
+    - ["cubits", [21, cubit, "πῆχυς"]]
     - ["her/its", 25]
     - ["length,", [23, absorbed], 24]
     - ["and", 26]
     - ["the width", 27, [28, width, "εὖρος"]]
-    - ["cubits", [29, cubit, "πῆχυς"]]
     - ["twenty", 30]
     - ["five", 31]
+    - ["cubits", [29, cubit, "πῆχυς"]]
 
 - verse: 31
   status: draft
@@ -780,9 +779,9 @@
     - ["length,", 22]
     - ["and", 24]
     - ["width", [25, width, "εὖρος"]]
-    - ["cubits", [26, cubit, "πῆχυς"]]
     - ["twenty", 27]
-    - ["five.", 28]
+    - ["five", 28]
+    - ["cubits.", [26, cubit, "πῆχυς"]]
 
 - verse: 34
   status: draft
@@ -843,9 +842,9 @@
     - ["length,", 20]
     - ["and", 22]
     - ["width", [23, width, "εὖρος"]]
-    - ["cubits", [24, cubit, "πῆχυς"]]
     - ["twenty", 25]
-    - ["five;", 26]
+    - ["five", 26]
+    - ["cubits;", [24, cubit, "πῆχυς"]]
 
 - verse: 37
   status: draft
@@ -1091,8 +1090,8 @@
     - ["one hundred", 7]
     - ["and", 8]
     - ["width", [9, width, "εὖρος"]]
-    - ["cubits", [10, cubit, "πῆχυς"]]
     - ["one hundred", 11]
+    - ["cubits", [10, cubit, "πῆχυς"]]
     - ["upon", 12]
     - ["its", 16]
     - ["four", [13, absorbed], 14]
@@ -1127,9 +1126,8 @@
     - ["and", 24]
     - ["the width", 25, [26, width, "εὖρος"]]
     - ["of the doorway", 27, [28, doorway, "θύρωμα"]]
-    - ["of cubits", 29]
-    - ["ten", 30]
-    - ["four,", 31]
+    - ["of fourteen", [30, teen-phrase], [31, teen]]
+    - ["cubits,", 29]
     - ["and", 32]
     - ["shoulder-pieces", [33, shoulder-piece, "ἐπωμίς"]]
     - ["of the door", 34, 35]

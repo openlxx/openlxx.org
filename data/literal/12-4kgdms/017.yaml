@@ -8,8 +8,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["year", 2]
     - ["twelfth", [3, twelfth, "δωδέκατος"]]
+    - ["year", 2]
     - ["to Achaz", [4, unrendered], 5]
     - ["of king", 6]
     - ["of Ioudas", 7]
@@ -124,8 +124,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["year", 2]
     - ["ninth", [3, ninth, "ἔνατος"]]
+    - ["year", 2]
     - ["of Hosee", 4]
     - ["king", 6]
     - ["of Assyrioi", [7, name, "Ἀσσύριος"]]
@@ -314,8 +314,8 @@
     - ["Turn back", [20, turn-back, "ἀποστρέφω"]]
     - ["from", 21]
     - ["your", 24]
-    - ["ways", [22, absorbed], 23]
-    - ["of the evil,", 25, 26]
+    - ["evil", [22, absorbed], [25, attributive], 26]
+    - ["ways,", 23]
     - ["and", 27]
     - ["guard", 28]
     - ["my", 31]

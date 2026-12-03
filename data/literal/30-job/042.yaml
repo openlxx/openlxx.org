@@ -322,13 +322,13 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["sons", 4]
-    - ["are begotten", [1, beget, "γεννάω"]]
-    - ["to him", 3]
     - ["seven", 5]
+    - ["sons", 4]
     - ["and", 6]
     - ["three", 8]
-    - ["daughters;", 7]
+    - ["daughters", 7]
+    - ["are begotten", [1, beget, "γεννάω"]]
+    - ["to him;", 3]
 
 - verse: 14
   status: draft
@@ -375,9 +375,9 @@
     - ["lived", 1]
     - ["after", [4, after]]
     - ["the plague", 5, 6]
-    - ["years", 7]
     - ["one hundred", 8]
-    - ["seventy,", 9]
+    - ["seventy", 9]
+    - ["years,", 7]
     - ["but", 11]
     - ["all", 12]
     - ["the years", 10, 13]

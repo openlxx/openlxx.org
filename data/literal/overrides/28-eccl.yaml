@@ -200,12 +200,6 @@
 - word: "eccl.12.12#16"
   after: "[is]"
   why: "μελέτη πολλὴ κόπωσις σαρκός: verbless clause."
-- word: "eccl.12.12#17"
-  english: "much"
-  why: "μελέτη πολλή: singular, \"much\"; verbless clause \"much meditation [is] weariness of flesh\"."
-- word: "eccl.12.13#4"
-  sense: all
-  why: "τὸ πᾶν: \"the whole\", all; not \"every\"."
 - word: "eccl.12.13#14"
   sense: because
   why: "ὅτι gives the reason."
@@ -270,12 +264,6 @@
 - word: "eccl.7.15#15"
   before: "[there]"
   why: "ἔστιν ἀσεβὴς μένων: existential, as eccl.7.15#8."
-- word: "eccl.7.16#4"
-  english: "much"
-  why: "πολύ adverbial, \"much\"; \"righteous many\" does not read."
-- word: "eccl.7.17#3"
-  english: "much"
-  why: "πολύ adverbial, \"much\", as eccl.7.16#4."
 - verse: "eccl.7.18"
   why: "τὸ ἀντέχεσθαί σε: σε is the infinitive's accusative subject (ἀντέχομαι takes a genitive object); the rules gave \"to cling you\", an object. Written \"you to cling\" as the rules write an accusative subject of εἶναι."
   literal:
@@ -708,34 +696,6 @@
     - ["and", 10]
     - ["not", 11]
     - ["to repay.", 12]
-- verse: "eccl.5.6"
-  why: "χειρῶν σῶν: the possessive adjective after an anarthrous noun stayed after it, \"of hands of your\" (rule fault: σός after its noun without the article should go before it, \"of your hands\"); τοῦ ἐξαμαρτῆσαι after δῷς τὸ στόμα σου is purpose, \"to cause to sin\", not \"of causing\"."
-  literal:
-    - ["Do not give", 1, 2]
-    - ["your", 5]
-    - ["mouth", [3, absorbed], 4]
-    - ["to cause to sin", [6, infinitive], [7, cause-to-sin, "ἐξαμαρτάνω"]]
-    - ["your", 10]
-    - ["flesh,", [8, absorbed], 9]
-    - ["and", 11]
-    - ["do not say", 12, 13]
-    - ["before", 14]
-    - ["face", 15]
-    - ["of God", [16, unrendered], 17]
-    - ["that,", 18]
-    - ["He/she/it is", 20]
-    - ["ignorance,", 19]
-    - ["so that", 21]
-    - ["God", [24, unrendered], 25]
-    - ["may not become angry", 22, [23, become-angry, "ὀργίζω"]]
-    - ["upon", 26]
-    - ["your", 28]
-    - ["voice", 27]
-    - ["and", 29]
-    - ["may ravage", [30, ravage, "διαφθείρω"]]
-    - ["the doings", 31, [32, doing, "ποίημα"]]
-    - ["of your", [34, your, "σός"]]
-    - ["hands.", 33]
 - verse: "eccl.5.7"
   why: "σὺ τὸν θεὸν φοβοῦ: φοβοῦ is an imperative; in Greek order \"that you God fear\" read as a statement (a statement for a command). The imperative goes before its object, σύ set off as the one addressed. ὅτι twice gives the reason."
   literal:

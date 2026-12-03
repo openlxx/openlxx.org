@@ -477,8 +477,8 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["the three", 2, 3]
     - ["these", 4]
+    - ["three", [2, absorbed], 3]
     - ["men", 5]
     - ["in [the] midst", 6, [7, midst]]
     - ["of her/it,", 8]

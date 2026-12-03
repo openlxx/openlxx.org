@@ -177,10 +177,10 @@
 - verse: 10
   status: draft
   literal:
-    - ["the many", 1, 2]
     - ["this", 3]
+    - ["much", [1, absorbed], 2]
     - ["insolence,", 4]
-    - ["the not", 5, 6]
+    - ["the [ones] not", 5, 6]
     - ["wishing", 7]
     - ["to obey", 8]
     - ["my", 11]
@@ -188,8 +188,8 @@
     - ["and", 12]
     - ["having gone", [13, go, "πορεύομαι"]]
     - ["behind", 14]
-    - ["gods", [15, god, "θεός"]]
     - ["foreign", 16]
+    - ["gods", [15, god, "θεός"]]
     - ["to slave", [17, infinitive], 18]
     - ["for them", 19]
     - ["and", 20]

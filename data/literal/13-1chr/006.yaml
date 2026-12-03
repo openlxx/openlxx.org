@@ -884,8 +884,8 @@
     - ["of tribe", 16]
     - ["of Manasse", 17]
     - ["to lot", [18, lot, "κλῆρος"]]
-    - ["cities", 19]
-    - ["ten.", 20]
+    - ["ten", 20]
+    - ["cities.", 19]
 
 - verse: 62
   status: draft
@@ -910,8 +910,8 @@
     - ["of Manasse", 19]
     - ["in", 20]
     - ["Basan", [21, unrendered], [22, name, "Βασάν"]]
-    - ["cities", 23]
-    - ["thirteen.", [24, thirteen, "τρισκαίδεκα"]]
+    - ["thirteen", [24, thirteen, "τρισκαίδεκα"]]
+    - ["cities.", 23]
 
 - verse: 63
   status: draft
@@ -932,9 +932,8 @@
     - ["tribe", 15]
     - ["of Zaboulon", 16]
     - ["to lot", [17, lot, "κλῆρος"]]
-    - ["cities", 18]
-    - ["ten", 19]
-    - ["two.", 20]
+    - ["twelve", [19, teen-phrase], [20, teen]]
+    - ["cities.", 18]
 
 - verse: 64
   status: draft

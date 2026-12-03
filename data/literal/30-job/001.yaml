@@ -35,13 +35,13 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["sons", 4]
-    - ["came to be", 1]
-    - ["to him/it", 3]
     - ["seven", 5]
+    - ["sons", 4]
     - ["and", 6]
     - ["three", 8]
-    - ["daughters.", 7]
+    - ["daughters", 7]
+    - ["came to be", 1]
+    - ["to him/it.", 3]
 
 - verse: 3
   status: draft
@@ -62,7 +62,7 @@
     - ["grazing", [15, grazing, "νομάς"]]
     - ["five hundred.", [16, five-hundred, "πεντακόσιοι"]]
     - ["And", 17]
-    - ["many", 19]
+    - ["much", 19]
     - ["servantry", [18, servantry, "ὑπηρεσία"]]
     - ["exceedingly", 20]
     - ["and", 21]
@@ -434,8 +434,8 @@
     - ["The horsemen", 11, 12]
     - ["made", 13]
     - ["to us", 14]
-    - ["heads", 15]
-    - ["three,", [16, three, "τρεῖς"]]
+    - ["three", [16, three, "τρεῖς"]]
+    - ["heads,", 15]
     - ["and", 17]
     - ["encircled", 18]
     - ["the camels", 19, [20, camel, "κάμηλος"]]

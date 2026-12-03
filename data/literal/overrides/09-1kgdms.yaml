@@ -514,9 +514,6 @@
 - word: "1kgdms.11.15#25"
   after: "[ones]"
   why: "θυσίας καὶ εἰρηνικάς: the adjective stands for its noun (peace offerings); \"sacrifices and peaceable\" does not read."
-- word: "1kgdms.11.15#32"
-  sense: all
-  why: "πᾶς Ἰσραήλ: the whole people, \"all Israel\"; \"every Israel\" does not read."
 - word: "1kgdms.12.1#14"
   tag: "V-2AAI-2P"
   why: "ὅσα εἴπατέ μοι: \"you said\", the aorist indicative in a relative clause, not the imperative."
@@ -1256,9 +1253,6 @@
 - word: "1kgdms.17.47#17"
   after: "[is]"
   why: "τοῦ Κυρίου ὁ πόλεμος: verbless clause, \"of the Lord the war\" does not read."
-- word: "1kgdms.17.11#5"
-  sense: all
-  why: "πᾶς Ἰσραήλ: the whole people, \"all Israel\"."
 - word: "1kgdms.17.39#29"
   sense: because
   why: "ὅτι οὐ πεπείραμαι: the reason David cannot go in the armor."
@@ -1272,9 +1266,6 @@
 - word: "1kgdms.18.15#4"
   sense: how
   why: "εἶδεν ... ὡς αὐτὸς συνίει σφόδρα: \"saw how he was comprehending\"; \"saw as\" reads as time."
-- word: "1kgdms.18.16#2"
-  sense: all
-  why: "πᾶς Ἰσραήλ: the whole people, \"all Israel\"."
 - word: "1kgdms.18.16#9"
   sense: because
   why: "ὅτι αὐτὸς εἰσεπορεύετο: the reason they loved him."
@@ -1332,9 +1323,6 @@
 - word: "1kgdms.18.28#5"
   after: "[was]"
   why: "ὅτι Κύριος μετὰ Δαυείδ: verbless; without it the clause runs into \"and all Israel was loving him\"."
-- word: "1kgdms.18.28#9"
-  sense: all
-  why: "πᾶς Ἰσραήλ: the whole people, \"all Israel\"."
 - word: "1kgdms.21.1#14"
   lemma: "ἀπάντησις"
   tag: "N-DSF"
@@ -2132,9 +2120,6 @@
 - word: "1kgdms.19.5#12"
   english: "the"
   why: "τὸν ἀλλόφυλον: the article before the singular people's name is rendered, as for a people's name in -ite (rule fault: \"Philistine\" does not end -ite/-ian/-ean)."
-- word: "1kgdms.19.5#20"
-  sense: all
-  why: "πᾶς Ἰσραήλ: the whole people, \"all Israel\" (as 18:28)."
 - word: "1kgdms.19.5#22"
   tag: "V-2AAI-3P"
   why: "πᾶς Ἰσραὴλ εἶδον καὶ ἐχάρησαν: third plural with the collective, joined to ἐχάρησαν; not \"I saw\"."
@@ -2483,9 +2468,6 @@
 - word: "1kgdms.27.12#18"
   subject: "he/she/it"
   why: "καὶ ἔσται μοι δοῦλος: Achish says David will be his slave; \"bondman will be to me\" read δοῦλος as the subject of an existential verb."
-- word: "1kgdms.28.3#7"
-  sense: all
-  why: "πᾶς Ἰσραήλ: all Israel, the whole people, subject of ἐκόψαντο (as 25:1)."
 - word: "1kgdms.28.3#27"
   sense: land
   why: "περιεῖλεν ... ἀπὸ τῆς γῆς: Saul removed them from the land (Israel), not the earth."
@@ -2592,27 +2574,6 @@
 - word: "1kgdms.30.20#17"
   tag: "D-DPN"
   why: "τοῖς σκύλοις ἐκείνοις: the demonstrative agrees with the neuter σκύλοις, \"to those spoils\"."
-- verse: "1kgdms.30.14"
-  why: "ἐπὶ τὰ τῆς Ἰουδαίας μέρη: a genitive standing between the article and its noun came out \"upon the of Judea parts\", which does not read. Rule fault: an article + genitive + noun is \"the parts of Judea\"."
-  literal:
-    - ["And", 1]
-    - ["we", 2]
-    - ["attacked", [3, attack, "ἐπιτίθημι"]]
-    - ["upon", 4]
-    - ["south", 5]
-    - ["of Cholthei", [6, unrendered], [7, name, "Χολθεί"]]
-    - ["and", 8]
-    - ["upon", 9]
-    - ["the parts", 10, 13]
-    - ["of Ioudaia", [11, unrendered], 12]
-    - ["and", 14]
-    - ["upon", 15]
-    - ["Gelboue,", [16, unrendered], [17, name, "Γελβουέ"]]
-    - ["and", 18]
-    - ["Sekelak", [19, unrendered], [20, name, "Σεκελάκ"]]
-    - ["we set on fire", [21, set-on-fire, "ἐμπυρίζω"]]
-    - ["in", 22]
-    - ["fire.", 23]
 - word: "1kgdms.30.21#20"
   helper: ""
   why: "τῷ: helper \"\", as the verse was reviewed when pinned."

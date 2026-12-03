@@ -1145,6 +1145,9 @@
     - sense: one
       gloss: ["one"]
       why: "The numeral, kept as \"one\" so emphatic uses (οὐδὲ ἕν, \"not even one\") stay visible. Genesis 1:5 ἡμέρα μία is \"day one\", a cardinal, not \"the first day\"."
+    - sense: teen
+      gloss: ["eleven"]
+      why: "After δέκα, the unit of one number written in two words: δέκα εἷς \"eleven\" (γυναῖκας δέκα τέσσαρας, 2 Chronicles 13:21). Chosen by the phrase (data/literal/phrases.yaml)."
 
 - lemma: "εἰς"
   senses:
@@ -4636,6 +4639,9 @@
     - sense: nine
       gloss: ["nine"]
       why: "The numeral nine (Genesis 5:27; Luke 17:17)."
+    - sense: teen
+      gloss: ["nineteen"]
+      why: "After δέκα, the unit of one number written in two words: δέκα ἐννέα \"nineteen\" (γυναῖκας δέκα τέσσαρας, 2 Chronicles 13:21). Chosen by the phrase (data/literal/phrases.yaml)."
 
 - lemma: "ἐννεακαιδέκατος"
   senses:
@@ -5059,6 +5065,9 @@
     - sense: six
       gloss: ["six"]
       why: "Six."
+    - sense: teen
+      gloss: ["sixteen"]
+      why: "After δέκα, the unit of one number written in two words: δέκα ἕξ \"sixteen\" (γυναῖκας δέκα τέσσαρας, 2 Chronicles 13:21). Chosen by the phrase (data/literal/phrases.yaml)."
 
 - lemma: "ἐξαγγέλλω"
   senses:
@@ -7673,6 +7682,9 @@
     - sense: seven
       gloss: ["seven"]
       why: "Seven."
+    - sense: teen
+      gloss: ["seventeen"]
+      why: "After δέκα, the unit of one number written in two words: δέκα ἑπτά \"seventeen\" (γυναῖκας δέκα τέσσαρας, 2 Chronicles 13:21). Chosen by the phrase (data/literal/phrases.yaml)."
 
 - lemma: "ἑπταετής"
   senses:

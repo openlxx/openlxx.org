@@ -228,12 +228,6 @@
 - word: "isa.40.28#23"
   before: "[there]"
   why: "οὐδὲ ἔστιν ἐξεύρεσις: existential, \"[there] is not finding out\"."
-- word: "isa.40.29#7"
-  before: "[ones]"
-  why: "τοῖς μὴ ὀδυνωμένοις: \"to the [ones] not being anguished\"; the rules wrote \"to the not to being anguished\" (rule fault, ursinia-vff.63)."
-- word: "isa.40.29#8"
-  english: "being anguished"
-  why: "With #7: the dative helper doubled, \"to the [ones] not to being anguished\"."
 - word: "isa.41.2#18"
   subject: "he/she/it"
   why: "καὶ βασιλεῖς ἐκστήσει: the kings are the object; with no pronoun \"kings will confound\" made them the actor."
@@ -875,9 +869,6 @@
 - word: "isa.54.5#20"
   subject: ""
   why: "κληθήσεται: the subject is stated (ὁ ῥυσάμενός σε, αὐτός); \"he/she/it will be called\" doubled it."
-- word: "isa.54.13#10"
-  english: "much"
-  why: "ἐν πολλῇ εἰρήνῃ: singular, \"much\" (gloss form of πολύς)."
 - word: "isa.54.16#9"
   sense: coal
   why: "φυσῶν ἄνθρακας: a smith blowing on coals, not carbuncles."
@@ -1438,36 +1429,6 @@
 - word: "isa.29.15#2"
   english: "the [ones]"
   why: "οἱ βαθέως βουλὴν ποιοῦντες: the article goes with the participle past the adverb and object, \"the [ones] deeply making counsel\" (as isa.33.13#2)."
-- verse: "isa.29.7"
-  why: "ὁ πλοῦτος ἁπάντων τῶν ἐθνῶν: ἅπας + article + noun gave \"the of entire nations\" (rule fault: ἅπας before an article should go like πᾶς, \"all the\")."
-  literal:
-    - ["And", 1]
-    - ["it will be", 2]
-    - ["as", 3]
-    - ["dreaming", [4, dream, "ἐνυπνιάζομαι"]]
-    - ["according to", 5]
-    - ["sleeps", [6, sleep, "ὕπνος"]]
-    - ["of night", 7]
-    - ["the wealth", 8, 9]
-    - ["of entire", 10]
-    - ["the nations", 11, 12]
-    - ["as many as", 13]
-    - ["campaigned against", [14, campaign-against, "ἐπιστρατεύω"]]
-    - ["upon", 15]
-    - ["Ierousalem,", [16, name, "Ἰερουσαλήμ"]]
-    - ["and", 17]
-    - ["all", 18]
-    - ["the [ones] campaigning", 19, [20, campaign, "στρατεύομαι"]]
-    - ["upon", 21]
-    - ["Ierousalem,", [22, name, "Ἰερουσαλήμ"]]
-    - ["and", 23]
-    - ["all", 24]
-    - ["the [ones] gathered", 25, 26]
-    - ["upon", 27]
-    - ["it", 28]
-    - ["and", 29]
-    - ["the [ones] afflicting", 30, [31, afflict, "θλίβω"]]
-    - ["it.", 32]
 - verse: "isa.29.23"
   why: "ὅταν ἴδωσιν τὰ τέκνα αὐτῶν τὰ ἔργα μου: the neuter subject was left after the verb with \"they\", reading \"they see their children\" (wrong actor; rule fault, neuter subject after its verb, ursinia-vff.66 (5))."
   literal:
@@ -1941,9 +1902,6 @@
 - word: "isa.34.10#3"
   tag: "N-GSF"
   why: "νυκτὸς καὶ ἡμέρας: genitive of time, \"of night and of day\", not the accusative plural \"days\"."
-- word: "isa.34.10#24"
-  english: "much"
-  why: "εἰς χρόνον πολύν: singular, \"much\" (gloss form of πολύς), as isa.54.13."
 - word: "isa.34.12#15"
   sense: ruin
   why: "ἔσονται εἰς ἀπώλειαν: will be for ruin, of kings and nobles, not \"loss\"."
@@ -1998,9 +1956,6 @@
 - word: "isa.35.10#16"
   sense: above
   why: "ὑπὲρ κεφαλῆς αὐτῶν: over (above) their head, of place, as Deut 28:23."
-- word: "isa.36.2#16"
-  english: "much"
-  why: "μετὰ δυνάμεως πολλῆς: singular, \"much\" (gloss form of πολύς)."
 - word: "isa.36.2#18"
   subject: "he/she/it"
   why: "καὶ ἔστη: Rabshakeh, the one sent; with no pronoun it read as the king of Assyria standing (as 4 Kgdms 19:2)."
@@ -3116,9 +3071,6 @@
 - word: "isa.9.12#28"
   after: "[is]"
   why: "ἀλλ’ ἔτι ἡ χεὶρ ὑψηλή: verbless; \"rather further the hand high\" does not read. The refrain of 9:12, 17, 21; 10:4."
-- word: "isa.9.14#17"
-  english: "the [ones]"
-  why: "τοὺς τὰ πρόσωπα θαυμάζοντας: the first article goes with the participle, \"the [ones] marveling at the faces\"; the rules ran both articles together (\"the the faces\", a doubled-word error; rule fault)."
 - word: "isa.9.14#21"
   after: "[is]"
   why: "αὕτη ἡ ἀρχή: the demonstrative is the subject and ἡ ἀρχή the predicate, \"this [is] the beginning\", parallel to οὗτος ἡ οὐρά (9:15); \"this beginning\" read it as attributive."
@@ -3398,28 +3350,9 @@
     - ["out of", 19]
     - ["land", [20, land]]
     - ["of Aigyptos.", 21]
-- verse: "isa.11.9"
-  why: "ὅτι ἐνεπλήσθη ἡ σύμπασα τοῦ γνῶναι τὸν κύριον: ὅτι is causal, and τὸν κύριον is the object of γνῶναι, \"the all together was filled full with knowing the Lord\"; the rules put the verb between the infinitive and its object (\"with knowing was filled full the Lord\")."
-  literal:
-    - ["And", 1]
-    - ["they will not do harm at all", 2, 3, [4, do-harm, "κακοποιέω"]]
-    - ["nor at all will they be able", [5, nor], [6, at-all], 7]
-    - ["to destroy", 8]
-    - ["anyone", [9, anyone]]
-    - ["upon", 10]
-    - ["my", 15]
-    - ["holy", [11, absorbed], [13, attributive], 14]
-    - ["mountain,", 12]
-    - ["because", [16, because]]
-    - ["the all together", 18, [19, all-together, "σύμπας"]]
-    - ["was filled full", [17, fill-full, "ἐμπίπλημι"]]
-    - ["with knowing", [20, infinitive], 21]
-    - ["the lord,", 22, 23]
-    - ["as", 24]
-    - ["much", 26]
-    - ["water", 25]
-    - ["to cover up", [27, cover-up, "κατακαλύπτω"]]
-    - ["seas.", [28, sea, "θάλασσα"]]
+- word: "isa.11.9#16"
+  sense: because
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - verse: "isa.11.10"
   why: "καὶ ἔσται ... ἡ ῥίζα τοῦ Ἰεσσαὶ καὶ ὁ ἀνιστάμενος ἄρχειν ἐθνῶν: ἄρχειν goes with ὁ ἀνιστάμενος, \"the [one] standing up to rule over nations\" (Romans 15:12 quotes these words); the rules moved the subject before ἔσται without its infinitive. ἐλπιοῦσιν has ἔθνη as subject; the added pronoun doubled it."
   literal:
@@ -4130,26 +4063,6 @@
     - ["the [ones] having been lord", 30, [31, be-lord, "κυριεύω"]]
     - ["of them", 32]
     - ["will be lorded over.", [29, lord-over, "κυριεύω"]]
-- verse: "isa.14.8"
-  why: "οὐκ ἀνέβη ὁ κόπτων ἡμᾶς: ἡμᾶς is the participle's object; the rules left it after the verb, \"did not go us up\" (rule fault .70 (1))."
-  literal:
-    - ["and", 1]
-    - ["the trees", 2, 3]
-    - ["of Libanos", [4, unrendered], [5, name, "Λίβανος"]]
-    - ["were gladdened", [6, gladden, "εὐφραίνω"]]
-    - ["upon", 7]
-    - ["you", 8]
-    - ["and", 9]
-    - ["the cedar", 10, [11, cedar, "κέδρος"]]
-    - ["of Libanos,", [12, unrendered], [13, name, "Λίβανος"]]
-    - ["From", 14]
-    - ["which", 15]
-    - ["you", 16]
-    - ["have fallen asleep,", [17, fall-asleep, "κοιμάομαι"]]
-    - ["the [one] chopping", 20, [21, chop, "κόπτω"]]
-    - ["us", 22]
-    - ["did not go", 18, 19]
-    - ["up.", {cont: 19}]
 - verse: "isa.14.12"
   why: "ὁ ἑωσφόρος ὁ πρωὶ ἀνατέλλων: the article goes with the participle, πρωί the adverb inside it, \"the [one] rising [in] morning\"; the rules split it (\"the day star morning ... rising\")."
   literal:
@@ -4637,9 +4550,6 @@
 - word: "isa.63.7#13"
   after: "[is]"
   why: "Κύριος κριτὴς ἀγαθός: a verbless clause."
-- word: "isa.63.9#2"
-  sense: all
-  why: "ἐκ πάσης θλίψεως αὐτῶν: \"all their affliction\"; \"every their\" does not read."
 - word: "isa.63.10#10"
   english: "his/its"
   why: "τὸ πνεῦμα τὸ ἅγιον αὐτοῦ: no person is named in the verse, but the thing-pronoun \"its\" took the spirit itself. Open form."

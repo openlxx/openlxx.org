@@ -487,9 +487,6 @@
 - word: "exod.18.24#9"
   sense: do
   why: "ἐποίησεν ὅσα αὐτῷ εἶπεν: \"did\"."
-- word: "exod.18.25#7"
-  sense: all
-  why: "ἀπὸ παντὸς Ἰσραήλ: \"all Israel\", the whole people."
 - word: "exod.18.27#8"
   subject: "he/she/it"
   why: "καὶ ἀπῆλθεν: Jethro goes away, not Moses who sent him; the open pronoun so the καί-joined verb does not continue Moses."
@@ -594,34 +591,6 @@
 - word: "exod.15.14#2"
   tag: "N-NPN"
   why: "ἤκουσαν ἔθνη: the nations are the subject who heard, not the object."
-- verse: "exod.15.16"
-  why: "μεγέθει βραχίονός σου ἀπολιθωθήτωσαν: the third person imperative has no subject in its clause, so \"let them be petrified\"; the rules split \"let\" around the genitive (\"let of your arm be petrified\"). And ὁ λαός σου οὗτος: the demonstrative goes with its noun (\"this your people\"), not after the verb (\"pass by this\", which read as an object). Rule faults: the imperative split takes a genitive for a subject; a demonstrative after noun + possessive is left behind when the subject moves."
-  literal:
-    - ["May", [1, fall-upon, "ἐπιπίπτω"]]
-    - ["trembling", 4]
-    - ["and", 5]
-    - ["fear", 6]
-    - ["fall upon", {cont: 1}]
-    - ["upon", 2]
-    - ["them,", 3]
-    - ["by greatness", [7, greatness, "μέγεθος"]]
-    - ["of your", 9]
-    - ["arm", 8]
-    - ["let them be petrified;", [10, petrify, "ἀπολιθόω"]]
-    - ["until", 11]
-    - ["ever", 12]
-    - ["your", 16]
-    - ["people", [14, absorbed], 15]
-    - ["pass by,", 13]
-    - ["lord,", 17]
-    - ["until", 18]
-    - ["ever", 19]
-    - ["this", 24]
-    - ["your", 23]
-    - ["people", [21, absorbed], 22]
-    - ["pass by", 20]
-    - ["which", 25]
-    - ["you acquired.", [26, acquire, "κτάομαι"]]
 - word: "exod.15.18#2"
   before: "[is]"
   why: "Κύριος βασιλεύων: verbless clause, the participle is the predicate."
@@ -891,22 +860,9 @@
     - ["blood", 37]
     - ["upon", 38]
     - ["the dry.", 39, [40, dry, "ξηρός"]]
-- verse: "exod.4.22"
-  why: "Υἱὸς πρωτότοκός μου Ἰσραήλ: a verbless clause, \"My firstborn son [is] Israel\"; the rules left \"Son firstborn my Israel\" (the possessive after an adjective after an anarthrous noun is not moved, and the adjective not put before its noun). Rule fault: the attributive adjective and a following possessive of an anarthrous noun go before it."
-  literal:
-    - ["But", 2]
-    - ["you", 1]
-    - ["will say", [3, say, "λέγω"]]
-    - ["to Pharao,", [4, unrendered], 5]
-    - ["These", 6]
-    - ["[the]"]
-    - ["lord", 8]
-    - ["says,", 7]
-    - ["My", 11]
-    - ["firstborn", 10]
-    - ["son", 9]
-    - ["[is]"]
-    - ["Israel;", 12]
+- word: "exod.4.22#9"
+  after: "[is]"
+  why: "Υἱὸς: [is] supplied after it; the verse does not read without it (as reviewed when pinned)."
 
 # Exodus 5-6
 - word: "exod.5.2#6"
@@ -1223,9 +1179,6 @@
   subject: ""
   before: "[there]"
   why: "οὐκ ἔστιν ὡς ἐγὼ ἄλλος: the subject is ἄλλος, after ὡς ἐγώ; \"he/she/it is not\" gave a wrong subject; existential \"[there] is not ... another\"."
-- word: "exod.9.18#9"
-  english: "much"
-  why: "χάλαζαν πολλήν: singular of a mass, the gloss \"much\"."
 - word: "exod.9.18#11"
   sense: which
   why: "ἥτις after χάλαζαν: a thing, \"which\"."
@@ -1256,9 +1209,6 @@
 - word: "exod.9.24#14"
   after: "[was]"
   why: "ἡ δὲ χάλαζα πολλὴ σφόδρα: verbless clause."
-- word: "exod.9.24#15"
-  english: "much"
-  why: "As 9:18."
 - word: "exod.9.24#17"
   sense: which
   why: "ἥτις after χάλαζα: a thing."
@@ -1327,9 +1277,6 @@
     - ["went forth", 45]
     - ["from", 46]
     - ["Pharao.", 47]
-- word: "exod.10.4#18"
-  english: "much"
-  why: "ἀκρίδα πολλήν: the collective singular, \"much\"."
 - word: "exod.10.9#20"
   before: "[it]"
   why: "ἔστιν γὰρ ἑορτὴ Κυρίου: \"for is feast\" does not read."
@@ -2074,9 +2021,6 @@
 - word: "exod.26.32#7"
   english: "unrotting"
   why: "στύλων ἀσήπτων κεχρυσωμένων: the adjective agrees with στύλων; \"of unrotting\" made it a second genitive noun."
-- word: "exod.26.32#8"
-  english: "gilded"
-  why: "As word 7: the participle agrees with στύλων."
 - word: "exod.26.33#21"
   tag: "N-NSN"
   why: "As word 20: nominative, the subject of διοριεῖ."
@@ -2187,37 +2131,6 @@
     - ["golden", 18]
     - ["and", 19]
     - ["clothing.", 20]
-- verse: "exod.11.3"
-  why: "ὁ ἄνθρωπος Μωυσῆς μέγας ἐγενήθη σφόδρα: μέγας is the predicate of ἐγενήθη, \"came to be great exceedingly\"; the rules made it attributive (\"the human great Moses came to be exceedingly\"), losing the predicate. Rule fault: an anarthrous adjective after a name and before γίνομαι is its predicate. Κύριος at the start is God (the capital stands)."
-  literal:
-    - ["But", 2]
-    - ["[the]"]
-    - ["lord", 1]
-    - ["gave", 3]
-    - ["the grace", 4, 5]
-    - ["to his", 8]
-    - ["people", [6, absorbed], 7]
-    - ["in front of", 9]
-    - ["the Aigyptioi,", 10, 11]
-    - ["and", 12]
-    - ["they lent", [13, lend, "κίχρημι"]]
-    - ["to them;", 14]
-    - ["and", 15]
-    - ["the human", 16, 17]
-    - ["Moyses", 18]
-    - ["came to be", 20]
-    - ["great", 19]
-    - ["exceedingly", 21]
-    - ["in front of", 22]
-    - ["the Aigyptioi", 23, 24]
-    - ["and", 25]
-    - ["in front of", 26]
-    - ["Pharao", 27]
-    - ["and", 28]
-    - ["in front of", 29]
-    - ["all", 30]
-    - ["his", 33]
-    - ["attendants.", [31, absorbed], [32, attendant, "θεράπων"]]
 - verse: "exod.11.5"
   why: "τελευτήσει πᾶν πρωτότοκον: πᾶν πρωτότοκον is the subject, \"every firstborn will expire\"; the rules moved only \"every\" before the verb, even with πρωτότοκον tagged nominative. ἀπὸ πρωτοτόκου Φαραώ: the name is the genitive of the substantival adjective, \"of Pharaoh\", and ὅς is Pharaoh, \"who\". Rule faults: an adjective used as a noun (πρωτότοκος) is neither moved with πᾶς as a subject nor given a genitive name."
   literal:
@@ -2246,41 +2159,9 @@
     - ["firstborn", [27, firstborn, "πρωτότοκος"]]
     - ["of every", [28, every]]
     - ["livestock;", [29, livestock, "κτῆνος"]]
-- verse: "exod.11.8"
-  why: "πάντες οἱ παῖδές σου οὗτοι: the demonstrative goes with its noun, \"all these your servants\", as 15:16; the rules left it after the verb (\"will go down these to me\"). Rule fault: a demonstrative after noun + possessive is left behind when the subject moves. οὗ σὺ ἀφηγῇ: the genitive is ἀφηγέομαι's object, \"which you head\"."
-  literal:
-    - ["And", 1]
-    - ["all", 3]
-    - ["these", 7]
-    - ["your", 6]
-    - ["servants", [4, absorbed], [5, servant, "παῖς"]]
-    - ["will go down", [2, go-down, "καταβαίνω"]]
-    - ["to", [8, to]]
-    - ["me", 9]
-    - ["and", 10]
-    - ["will worship", 11]
-    - ["me", 12]
-    - ["saying,", 13]
-    - ["Go forth", 14]
-    - ["you", 15]
-    - ["and", 16]
-    - ["all", 17]
-    - ["your", 20]
-    - ["people", [18, absorbed], 19]
-    - ["which", 21]
-    - ["you", 22]
-    - ["head;", [23, head, "ἀφηγέομαι"]]
-    - ["and", 24]
-    - ["after", [25, after]]
-    - ["these", 26]
-    - ["I will go forth.", [27, go-forth, "ἐξέρχομαι"]]
-    - ["But", 29]
-    - ["Moyses", 30]
-    - ["went forth", 28]
-    - ["from", 31]
-    - ["Pharao", 32]
-    - ["with", 33]
-    - ["fury.", 34]
+- word: "exod.11.8#21"
+  helper: ""
+  why: "οὗ: helper \"\", as the verse was reviewed when pinned."
 - word: "exod.11.4#8"
   sense: middle
   why: "Περὶ μέσας νύκτας: the adjective, \"around middle nights\", midnight; not ἀνὰ μέσον \"between\"."
@@ -2961,9 +2842,6 @@
 - word: "exod.40.35#18"
   english: "with glory"
   why: "As 40:34."
-- word: "exod.40.38#15"
-  sense: all
-  why: "παντὸς Ἰσραήλ: the whole of Israel, \"all Israel\"."
 
 # Exodus 36-37
 - verse: "exod.36.1"

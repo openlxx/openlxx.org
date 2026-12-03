@@ -35,10 +35,10 @@
   literal:
     - ["and", 1]
     - ["indeed", 2]
-    - ["of coastal", [4, coastal, "παράλιος"]]
-    - ["sand", [3, sand, "ἄμμος"]]
     - ["she will be", 6]
-    - ["heavier;", 5]
+    - ["heavier", 5]
+    - ["than coastal", [4, coastal, "παράλιος"]]
+    - ["sand;", [3, sand, "ἄμμος"]]
     - ["rather", 7]
     - ["as", 8]
     - ["it has been likely", 9]
@@ -107,8 +107,8 @@
     - ["is", 9]
     - ["taste", [10, taste, "γεῦμα"]]
     - ["in", 11]
-    - ["utterances", 12]
-    - ["empty?", 13]
+    - ["empty", 13]
+    - ["utterances?", 12]
 
 - verse: 7
   status: draft
@@ -178,8 +178,8 @@
     - ["I will not spare;", 13, 14]
     - ["for", 16]
     - ["I did not lie", 15, [17, lie, "ψεύδομαι"]]
-    - ["utterances", 18]
     - ["holy", 19]
+    - ["utterances", 18]
     - ["of my", 21]
     - ["God.", 20]
 

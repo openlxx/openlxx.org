@@ -421,7 +421,7 @@
     - ["Not", 3]
     - ["so;", 4]
     - ["I have seen", 5]
-    - ["every", [7, every]]
+    - ["all", 7]
     - ["the [one]", 6]
     - ["Israel", 8]
     - ["scattered", [9, scatter, "διασπείρω"]]
@@ -976,8 +976,8 @@
     - ["which", 9]
     - ["he/she/it made,", 10]
     - ["and", 11]
-    - ["house", 12]
     - ["ivory", 13]
+    - ["house", 12]
     - ["which", 14]
     - ["he/she/it built", 15]
     - ["and", 16]
@@ -1023,8 +1023,8 @@
     - ["reigned", 5]
     - ["upon", 6]
     - ["Iouda;", [7, name, "Ἰουδά"]]
-    - ["in year", 8]
-    - ["fourth", [9, fourth, "τέταρτος"]]
+    - ["in fourth", [9, fourth, "τέταρτος"]]
+    - ["year", 8]
     - ["to Achaab", [10, unrendered], [11, name, "Ἀχαάβ"]]
     - ["he/she/it reigned.", 12]
 
@@ -1167,8 +1167,8 @@
     - ["he/she/it reigned", 17]
     - ["in", 18]
     - ["Israel", 19]
-    - ["years", 20]
-    - ["two.", 21]
+    - ["two", 21]
+    - ["years.", 20]
 
 - verse: 52
   status: draft

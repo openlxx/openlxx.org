@@ -759,9 +759,6 @@
 - word: "prov.11.24#10"
   english: "who"
   why: "οἵ, persons (συνάγοντες): \"who\"."
-- word: "prov.11.29#1"
-  english: "The [one]"
-  why: "ὁ μὴ συνπεριφερόμενος: the article of a substantival participle; the rules dropped \"[one]\"."
 - word: "prov.11.30#7"
   tag: "V-PPI-3P"
   subject: ""
@@ -2012,20 +2009,6 @@
     - ["of himself", 16]
     - ["wears", 18]
     - ["the loss.", 19, 20]
-- verse: "prov.16.27"
-  why: "ἐπὶ δὲ τῶν ἑαυτοῦ χειλέων came out \"upon the of himself of lips\" (rule fault, ursinia-vff.68 (4)). Written by rule 7, \"upon the lips of himself\"."
-  literal:
-    - ["Witless", 2]
-    - ["man", 1]
-    - ["digs", [3, dig, "ὀρύσσω"]]
-    - ["to himself", 4]
-    - ["bad,", 5]
-    - ["but", 7]
-    - ["upon", 6]
-    - ["the lips", 8, 10]
-    - ["of himself", 9]
-    - ["he/she/it treasures up", [11, treasure-up, "θησαυρίζω"]]
-    - ["fire.", 12]
 # Proverbs 4-6
 - word: "prov.4.1#2"
   sense: boy
@@ -2109,9 +2092,6 @@
 - word: "prov.6.3#22"
   sense: also
   why: "παρόξυνε δὲ καὶ τὸν φίλον σου: adverbial καί, \"also your friend\"."
-- word: "prov.6.6#15"
-  english: "than that"
-  why: "Genitive of comparison before σοφώτερος, \"wiser than that [one]\"; the than-rule looks only after the comparative."
 - word: "prov.6.8#1"
   tag: "V-PMI-3S"
   why: "Middle: the ant prepares its food (form row note)."
@@ -2212,19 +2192,6 @@
     - ["being carried along with", [25, carry-along-with, "συμπεριφέρω"]]
     - ["manifold", [26, manifold, "πολλοστός"]]
     - ["you will be.", 27]
-- verse: "prov.5.20"
-  why: "μὴ πολὺς ἴσθι: μή + present imperative with the predicate between; the prohibition rule did not fire (\"Not many be\", a statement). πολύς singular is \"much\"."
-  literal:
-    - ["Do not", 1]
-    - ["be", 3]
-    - ["much", 2]
-    - ["to", [4, to]]
-    - ["foreign,", 5]
-    - ["nor", 6]
-    - ["come together", [7, come-together, "συνέρχομαι"]]
-    - ["to arms", [8, arm, "ἀγκάλη"]]
-    - ["of the not", 9, 10]
-    - ["own;", 11]
 - verse: "prov.5.21"
   why: "ἐνώπιον τῶν τοῦ θεοῦ ὀφθαλμῶν: an articular genitive between article and noun under an improper preposition came out \"in sight of they are of the of God of eyes\", and the subject ὁδοὶ ἀνδρός after the verb was not moved. Written by rules 2 and 7."
   literal:
@@ -2242,18 +2209,6 @@
     - ["his", 15]
     - ["wheel tracks", [13, absorbed], 14]
     - ["he/she/it keeps watch.", [16, keep-watch, "σκοπεύω"]]
-- verse: "prov.5.22"
-  why: "σειραῖς τῶν ἑαυτοῦ ἁμαρτιῶν: article + reflexive genitive + noun under a genitive came out \"of the of himself of sins\"; written by rule 7."
-  literal:
-    - ["Transgressions", [1, transgression, "παρανομία"]]
-    - ["man", 2]
-    - ["waylay,", [3, waylay, "ἀγρεύω"]]
-    - ["but", 5]
-    - ["to locks", [4, lock, "σειρά"]]
-    - ["of the sins", 6, 8]
-    - ["of himself", 7]
-    - ["each", 9]
-    - ["is bound tight.", [10, bind-tight, "σφίγγω"]]
 - verse: "prov.6.7"
   why: "ἐκείνῳ γὰρ γεωργίου μὴ ὑπάρχοντος: a genitive absolute with its dative before it and μή between, which the rule does not see (\"to that of farmland not of belonging\"); and δεσπότης came out \"Master\" (its first gloss, capital) of a human master."
   literal:

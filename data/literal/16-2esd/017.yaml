@@ -230,8 +230,7 @@
     - ["Iobab,", [6, name, "Ἰωβάβ"]]
     - ["two thousand", 7]
     - ["eight hundred", [8, eight-hundred, "ὀκτακόσιοι"]]
-    - ["ten", 9]
-    - ["eight;", 10]
+    - ["eighteen;", [9, teen-phrase], [10, teen]]
 
 - verse: 12
   status: draft
@@ -500,8 +499,7 @@
     - ["sons", 1]
     - ["of Heram,", [2, name, "Ἡράμ"]]
     - ["thousand", [3, thousand, "χίλιοι"]]
-    - ["ten", 4]
-    - ["seven.", 5]
+    - ["seventeen.", [4, teen-phrase], [5, teen]]
 
 - verse: 43
   status: draft
@@ -861,8 +859,8 @@
     - ["treasure", 14]
     - ["golden", 15]
     - ["thousand,", [16, thousand, "χίλιοι"]]
-    - ["bowls", 17]
     - ["fifty", 18]
+    - ["bowls", 17]
     - ["and", 19]
     - ["mechonoth", [20, mechonoth, "μεχωνώθ"]]
     - ["of the priests", 21, 22]

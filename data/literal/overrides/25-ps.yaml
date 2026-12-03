@@ -1157,12 +1157,6 @@
 - word: "ps.31.6#17"
   english: "him/it"
   why: "πρὸς αὐτόν: the devout one (πᾶς ὅσιος); the nearest noun κατακλυσμῷ gave \"it\". The open form."
-- word: "ps.31.9#19"
-  english: "of the [ones]"
-  why: "τῶν μὴ ἐγγιζόντων: the article with its participle past μή; the rules gave \"of the not of drawing near\"."
-- word: "ps.31.9#21"
-  english: "drawing near"
-  why: "As 31:9#19: the helper \"of\" is on the article."
 - word: "ps.31.10#12"
   subject: ""
   why: "ἔλεος κυκλώσει: ἔλεος is the subject; no pronoun."
@@ -2106,23 +2100,9 @@
     - ["peoples", 8]
     - ["acknowledge", {cont: 6}]
     - ["you.", 7]
-- verse: "ps.67.6"
-  why: "ἐν τόπῳ ἁγίῳ αὐτοῦ: the possessive after noun + adjective was not moved and took the nearest thing, \"in place holy of it\" (rule fault: rule 4 past an attributive adjective). Written by rules 4 and 6, the person θεός nearest."
-  literal:
-    - ["They will be troubled", [1, trouble, "ταράσσω"]]
-    - ["from", 2]
-    - ["his", 4]
-    - ["face,", 3]
-    - ["of the father", 5, 6]
-    - ["of the orphans", 7, [8, orphan, "ὀρφανός"]]
-    - ["and", 9]
-    - ["judge", [10, judge, "κριτής"]]
-    - ["of the widows;", 11, 12]
-    - ["God", [13, unrendered], 14]
-    - ["in", 15]
-    - ["his", 18]
-    - ["holy", 17]
-    - ["place.", 16]
+- word: "ps.67.6#18"
+  english: "his"
+  why: "αὐτοῦ: \"his\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
 - verse: "ps.67.15"
   why: "ἐν τῷ διαστέλλειν τὸν ἐπουράνιον βασιλεῖς: the singular τὸν ἐπουράνιον is the infinitive's subject and βασιλεῖς its object; the rules made one phrase, \"the heavenly kings\" (rule fault: an accusative followed by another accusative is the subject). Written as the possessive gerund."
   literal:
@@ -2911,37 +2891,12 @@
     - ["they uprise", [8, uprise, "ἐπανίστημι"]]
     - ["upon", 9]
     - ["me;", 10]
-- verse: "ps.3.5"
-  why: "φωνῇ μου is the instrument (\"with my voice\"), not a recipient beside πρὸς Κύριον; ἐξ ὄρους ἁγίου αὐτοῦ gave \"mountain holy of it\" (rule fault: attributive adjective between noun and possessive), \"it\" taking the mountain: open form \"his/its\"."
-  literal:
-    - ["With my", 2]
-    - ["voice", 1]
-    - ["to", [3, to]]
-    - ["[the]"]
-    - ["lord", 4]
-    - ["I shouted,", 5]
-    - ["and", 6]
-    - ["he/she/it listened to", [7, listen-to, "ἐπακούω"]]
-    - ["me", 8]
-    - ["out of", 9]
-    - ["his/its", 12]
-    - ["holy", 11]
-    - ["mountain.", 10]
-    - ["Interlude.", [13, interlude, "διάψαλμα"]]
+- word: "ps.3.5#12"
+  english: "his/its"
+  why: "αὐτοῦ: \"his/its\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
 - word: "ps.3.6#6"
   sense: because
   why: "ὅτι gives the reason."
-- verse: "ps.3.7"
-  why: "τῶν κύκλῳ ἐπιτιθεμένων μοι: one articular participle phrase with an adverb inside; the rules gave \"of the round about of attacking me\", which does not read (rule fault: article split from its participle by an adverb)."
-  literal:
-    - ["I will not fear", 1, 2]
-    - ["from", 3]
-    - ["myriads", 4]
-    - ["of people", 5]
-    - ["of the [ones]", 6]
-    - ["round about", 7]
-    - ["attacking", [8, attack, "ἐπιτίθημι"]]
-    - ["me.", 9]
 - word: "ps.3.8#8"
   sense: because
   why: "ὅτι gives the reason."
@@ -3340,20 +3295,6 @@
     - ["in vain", 21]
     - ["the [one] guarding", 23, 24]
     - ["kept awake.", [22, keep-awake, "ἀγρυπνέω"]]
-- verse: "ps.128.7"
-  why: "ὁ τὰ δράγματα συλλέγων: the object stands between the article and its participle; the rules gave \"the the sheaves collecting\" (doubled word; rule fault ursinia-vff.67 (5)-like, object between article and participle)."
-  literal:
-    - ["of which", 1]
-    - ["the [one] harvesting", 7, 8]
-    - ["did not fill", 2, 3]
-    - ["his", 6]
-    - ["hand,", [4, absorbed], 5]
-    - ["and", 9]
-    - ["his", 12]
-    - ["bosom", [10, absorbed], 11]
-    - ["the [one]", 13]
-    - ["collecting", [16, collect, "συλλέγω"]]
-    - ["the sheaves;", 14, [15, sheaf, "δράγμα"]]
 # Psalms 78-84
 - word: "ps.78.6#13"
   tag: "N-APF"
@@ -3652,22 +3593,9 @@
   lemma: "αἰνέω"
   tag: "V-FAI-3S"
   why: "λαὸς ὁ κτιζόμενος αἰνέσει τὸν κύριον: the future \"will laud\" with its object, not the noun αἴνεσις (\"to laudation the Lord\")."
-- verse: "ps.101.20"
-  why: "ἐξ ὕψους ἁγίου αὐτοῦ: the possessive after an anarthrous noun + adjective was left as \"height holy of it\" (rule fault, as ps.98.9); written as the rules write a possessive, the open form. ὅτι gives the reason."
-  literal:
-    - ["because", [1, because]]
-    - ["he/she/it stooped out", [2, stoop-out, "ἐκκύπτω"]]
-    - ["out of", 3]
-    - ["his/its", 6]
-    - ["holy", 5]
-    - ["height,", 4]
-    - ["[the]"]
-    - ["lord", 7]
-    - ["out of", 8]
-    - ["heaven", 9]
-    - ["upon", 10]
-    - ["the earth", 11, 12]
-    - ["gazed;", 13]
+- word: "ps.101.20#1"
+  sense: because
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - word: "ps.101.23#9"
   tag: "N-APF"
   why: "καὶ βασιλείας: accusative plural, joined to λαούς as the subject of συναχθῆναι (\"peoples and kingdoms\"), not \"of kingdom\"."
@@ -4922,19 +4850,6 @@
 - word: "ps.46.8#5"
   after: "[is]"
   why: "βασιλεὺς πάσης τῆς γῆς ὁ θεός: verbless; \"king of all the earth God\" does not read."
-- verse: "ps.46.9"
-  why: "ἐπὶ θρόνου ἁγίου αὐτοῦ: the possessive after an attributive adjective after its noun was left as \"holy of it\", taking θρόνου as antecedent (it is God's throne; rule fault: noun + adjective + αὐτοῦ). Written by the possessive and adjective rules."
-  literal:
-    - ["God", [2, unrendered], 3]
-    - ["reigned", 1]
-    - ["upon", 4]
-    - ["the nations,", 5, 6]
-    - ["God", [7, unrendered], 8]
-    - ["is seated", 9]
-    - ["upon", 10]
-    - ["his", 13]
-    - ["holy", 12]
-    - ["throne.", 11]
 - word: "ps.47.1#6"
   english: "on second"
   why: "δευτέρᾳ σαββάτου: dative of time, \"on [the] second [day] of [the] week\" (Mark 16:9 πρώτῃ σαββάτου); \"to second\" made it a recipient."
@@ -5005,9 +4920,6 @@
 - word: "ps.91.2#7"
   sense: sing-praise
   why: "ψάλλειν τῷ ὀνόματί σου: the dative is the one praised, not an accompaniment (\"pluck with your name\"); sing-praise as ψαλῶ σοι elsewhere in the Psalms."
-- word: "ps.67.12#8"
-  helper: ""
-  why: "δυνάμει πολλῇ: the dative of manner, \"with much power\", not a recipient \"to\" (δύναμις also means a host, so it has no dative field of its own); the helper goes on πολλῇ, which English puts first (#9)."
 - word: "ps.67.12#9"
   english: "with much"
   why: "πολλῇ with a singular mass noun: \"much\", the singular of the sense many/much; it carries the phrase's \"with\" (see #8), as an english override drops a helper."

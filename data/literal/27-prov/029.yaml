@@ -171,8 +171,8 @@
   literal:
     - ["King", 1]
     - ["listening to", [2, listen-to, "ἐπακούω"]]
-    - ["word", 3]
-    - ["unrighteous,", [4, unrighteous, "ἄδικος"]]
+    - ["unrighteous", [4, unrighteous, "ἄδικος"]]
+    - ["word,", 3]
     - ["all", 5]
     - ["the [ones] under", 6, 7]
     - ["him/it", 8]
@@ -257,8 +257,8 @@
   literal:
     - ["Expounder", [4, expounder, "ἐξηγητής"]]
     - ["will not exist at all", 1, 2, [3, exist, "ὑπάρχω"]]
-    - ["to nation", 5]
-    - ["lawbreaking,", [6, lawbreaking, "παράνομος"]]
+    - ["to lawbreaking", [6, lawbreaking, "παράνομος"]]
+    - ["nation,", 5]
     - ["but", 8]
     - ["the [one] guarding", 7, 9]
     - ["the law", 10, 11]

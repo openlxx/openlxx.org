@@ -501,8 +501,8 @@
     - ["the seventh", 9, [11, attributive], 12]
     - ["day", 10]
     - ["before", 13]
-    - ["the sun's", [14, infinitive], 16, 17]
-    - ["rising,", [15, rise, "ἀνατέλλω"]]
+    - ["the sun's", 16, 17]
+    - ["rising,", [14, infinitive], [15, rise, "ἀνατέλλω"]]
     - ["What", 18]
     - ["[is]"]
     - ["sweeter", [19, sweet, "γλυκύς"]]
@@ -521,8 +521,8 @@
     - ["in", 32]
     - ["my", 35]
     - ["heifer,", [33, absorbed], [34, heifer, "δάμαλις"]]
-    - ["you would not have known", 36, [37, unrendered], [38, know, "γινώσκω"]]
-    - ["my", 41]
+    - ["you would not have known", 36, [38, know, "γινώσκω"]]
+    - ["my", [37, unrendered], 41]
     - ["puzzle.", [39, absorbed], [40, puzzle, "πρόβλημα"]]
 
 - verse: 19

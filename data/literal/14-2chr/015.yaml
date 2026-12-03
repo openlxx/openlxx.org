@@ -60,9 +60,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["days", 2]
     - ["many", 3]
     - ["[are]"]
+    - ["days", 2]
     - ["to Israel", [4, unrendered], 5]
     - ["in", 6]
     - ["not", 7]

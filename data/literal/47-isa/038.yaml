@@ -120,9 +120,8 @@
     - ["to", [25, to]]
     - ["your", 28]
     - ["time", [26, absorbed], 27]
-    - ["years", 29]
-    - ["ten", 30]
-    - ["five;", 31]
+    - ["fifteen", [30, teen-phrase], [31, teen]]
+    - ["years;", 29]
 
 - verse: 6
   status: draft

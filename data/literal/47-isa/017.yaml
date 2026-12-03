@@ -284,13 +284,13 @@
   status: draft
   literal:
     - ["as", 1]
-    - ["many", 3]
+    - ["much", 3]
     - ["water", 2]
-    - ["nations", 4]
-    - ["many,", 5]
+    - ["many", 5]
+    - ["nations,", 4]
     - ["as", 6]
-    - ["of water", 7]
-    - ["many", 8]
+    - ["of much", 8]
+    - ["water", 7]
     - ["with violence", [9, violence, "βία"]]
     - ["of being carried.", [10, carry, "φέρω"]]
     - ["And", 11]

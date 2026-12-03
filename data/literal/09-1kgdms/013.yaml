@@ -72,7 +72,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["every", [2, every]]
+    - ["all", 2]
     - ["Israel", 3]
     - ["heard", 4]
     - ["saying,", 5]
@@ -505,7 +505,7 @@
   literal:
     - ["And", 1]
     - ["were going down", [2, go-down, "καταβαίνω"]]
-    - ["every", [3, every]]
+    - ["all", 3]
     - ["Israel", 4]
     - ["into", 5]
     - ["land", [6, land]]

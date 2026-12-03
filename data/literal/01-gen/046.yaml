@@ -379,8 +379,7 @@
     - ["bore", 12]
     - ["these", 13]
     - ["to Iakob,", [14, unrendered], 15]
-    - ["ten", 16]
-    - ["six", 17]
+    - ["sixteen", [16, teen-phrase], [17, teen]]
     - ["souls.", 18]
 
 - verse: 19
@@ -486,9 +485,8 @@
     - ["Iakob", 6]
     - ["begot;", 5]
     - ["all", 7]
-    - ["souls", 8]
-    - ["ten", 9]
-    - ["eight.", 10]
+    - ["eighteen", [9, teen-phrase], [10, teen]]
+    - ["souls.", 8]
 
 - verse: 23
   status: draft
@@ -530,8 +528,8 @@
     - ["these", 13]
     - ["to Iakob;", [14, unrendered], 15]
     - ["all", 16]
-    - ["souls", 17]
-    - ["seven.", 18]
+    - ["seven", 18]
+    - ["souls.", 17]
 
 - verse: 26
   status: draft
@@ -553,9 +551,9 @@
     - ["of sons", 19]
     - ["of Iakob,", 20]
     - ["all", 21]
-    - ["souls", 22]
     - ["sixty", 23]
-    - ["six.", 24]
+    - ["six", 24]
+    - ["souls.", 22]
 
 - verse: 27
   status: draft
@@ -568,8 +566,8 @@
     - ["in", 7]
     - ["land", [8, land]]
     - ["Aigyptos", 9]
-    - ["souls", 10]
-    - ["nine.", 11]
+    - ["nine", 11]
+    - ["souls.", 10]
     - ["All", 12]
     - ["souls", 13]
     - ["of house", 14]

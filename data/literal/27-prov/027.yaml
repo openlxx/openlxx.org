@@ -143,8 +143,8 @@
 - verse: 10
   status: draft
   literal:
-    - ["Friend", 1]
-    - ["your", 2]
+    - ["Your", 2]
+    - ["friend", 1]
     - ["or", 3]
     - ["ancestral", [5, ancestral, "πατρῷος"]]
     - ["friend", 4]
@@ -351,8 +351,8 @@
     - ["seeks out", [3, seek-out, "ἐκζητέω"]]
     - ["bad,", 4]
     - ["but", 6]
-    - ["heart", 5]
     - ["upright", [7, upright, "εὐθής"]]
+    - ["heart", 5]
     - ["seeks", 8]
     - ["knowledge.", 9]
 

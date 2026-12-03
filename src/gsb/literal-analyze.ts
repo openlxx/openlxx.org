@@ -672,6 +672,20 @@ function override(
 }
 
 /** `base-units`: one unit per word of the verse, with its chosen reading. */
+/** Lemmas with a feminine adjective form among the form rows (ἀγαθός, not πένης). */
+const feminineMemo = new WeakMap<Env, ReadonlySet<string>>();
+function feminineAdjectives(env: Env): ReadonlySet<string> {
+  const m = feminineMemo.get(env);
+  if (m) return m;
+  const set = new Set<string>();
+  for (const rs of [...env.forms.values(), ...env.nt.values()])
+    for (const r of rs)
+      if (typeof r.tag === "string" && /^(A-[NGDAV][SPD]F|S-\d[SP][NGDAV][SPD]F)$/.test(r.tag))
+        set.add(nfc(r.lemma));
+  feminineMemo.set(env, set);
+  return set;
+}
+
 function baseUnits(env: Env, ref: string, words: WordRow[]): Unit[] {
   const readings = chooseReadings(env, ref, words);
   return words.map((w, i) => {
@@ -699,6 +713,19 @@ function baseUnits(env: Env, ref: string, words: WordRow[]): Unit[] {
       helper: "",
       "case-fixed": override(env, ref, n, "tag") !== false,
       "helper-set": override(env, ref, n, "helper"),
+      // (a genitive plural adjective of three endings, ἀγαθῶν, πονηρῶν, is
+      // one form for every gender: agree ignores its tag's gender)
+      // (an adjective of two endings, κρίθινος: its masculine form serves a
+      // feminine noun, ἐνκρυφίαν κρίθινον)
+      "no-fem": tagField(ptag, "pos") === "A" && !feminineAdjectives(env).has(lem),
+      // (so a middle or passive participle's -μένων: τῶν ἐτῶν τῶν ἐρχομένων)
+      "gp-any":
+        tagField(ptag, "case") === "G" &&
+        tagField(ptag, "number") === "P" &&
+        ((tagField(ptag, "pos") === "A" &&
+          !["πᾶς", "ἅπας"].includes(lem) &&
+          feminineAdjectives(env).has(lem)) ||
+          (tagField(ptag, "pos") === "V" && nfc(w.text).endsWith("μένων"))),
       // A capital on a common word (not a name, not Κύριος) opens direct
       // speech in Swete: "said, Let".
       "lower-cap": isLowerCap(w.text, lem),
@@ -1364,6 +1391,21 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       }
     }
   }
+  // λαὸς πολύς "many people", ἔθνος πολύ "many nation": singular πολύς with
+  // a noun of persons counted keeps "many" (render gives others "much")
+  for (let i = 0; i < n; i++) {
+    const x = at(i) as Unit;
+    if (!(lemmaIn(x, "πολύς") && numOf(x) === "S")) continue;
+    // (past adjectives joined by καί: ἔθνος μέγα καὶ ἰσχυρὸν καὶ πολύ)
+    let k = i - 1;
+    while (at(k) && (is(at(k), "A") || lemmaIn(at(k), "καί")) && noPost(at(k))) k--;
+    if (
+      [at(k), at(i + 1)].some(
+        (y) => !!y && is(y, "N") && lemmaIn(y, ...COUNT_NOUNS) && numOf(y) === "S"
+      )
+    )
+      v[i] = uPlus(x, { "count-noun": true });
+  }
   // καὶ γάρ "for also", εἰ δὲ καί "but if also": καί before γάρ or right
   // after εἰ is adverbial (γάρ, δέ move before it: "for and" does not read)
   for (let i = 0; i < n; i++) {
@@ -1437,10 +1479,25 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
         (T(u(p, "phrase")) && !T(u(p, "phrase-prep"))) ||
         // τὸν νεκρόν σου "your dead": an adjective as a noun
         (is(p, "A") &&
-          !lemmaIn(p, "πᾶς", "ἅπας") &&
+          !lemmaIn(p, "πᾶς", "ἅπας", ...ADJ_COMPLEMENT) &&
           !isNumeral(p) &&
           at(i - 2) &&
           is(at(i - 2), "T") &&
+          agree(at(i - 2), p) &&
+          !(nx && is(nx, "N") && agree(p, nx))) ||
+        // ἐν ὄρει ἁγίῳ μου "in my holy mountain", κατ’ οἴκους πατρικοὺς
+        // αὐτῶν: past an attributive adjective after its noun
+        (is(p, "A") &&
+          !isParticiple(p) &&
+          !lemmaIn(p, "πᾶς", "ἅπας", "ὅλος", ...ADJ_GENITIVE) &&
+          !isNumeral(p) &&
+          tagField(tp(p), "degree") !== "C" &&
+          field(unitSense(env, p), "genitive") === false &&
+          noPost(p) &&
+          at(i - 2) &&
+          is(at(i - 2), "N") &&
+          !isNameLike(env, at(i - 2)) &&
+          noPost(at(i - 2)) &&
           agree(at(i - 2), p) &&
           !(nx && is(nx, "N") && agree(p, nx))))
     ) {
@@ -1476,7 +1533,17 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
         const y = at(sk);
         return y && isParticiple(y) && caseOf(y) === "G" && agree(y, x) && !is(at(sk - 1), "T");
       })() &&
-      !lemmaIn(at(skipPost(i - 1, -1)), "οὐδείς", "οὐθείς", "μηδείς", "εἷς", "ἕκαστος", "τὶς")
+      !lemmaIn(
+        at(skipPost(i - 1, -1)),
+        "οὐδείς",
+        "οὐθείς",
+        "μηδείς",
+        "εἷς",
+        "ἕκαστος",
+        "τὶς",
+        // (nor an adjective's complement: τῷ ὁμοίῳ σου ἡ ἀσέβειά σου)
+        ...ADJ_COMPLEMENT
+      )
     ) {
       v[i] = uPlus(x, { role: "possessive", moved: true });
       v[i + 1] = uPlus(nx as Unit, { role: "absorbed", "absorbed-by-pre": true });
@@ -1510,17 +1577,44 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
     } else if (
       is(x, "D") &&
       p &&
-      is(p, "N") &&
-      agree(p, x) &&
-      // (past δέ: ὁ δὲ λάκκος ἐκεῖνος "but that pit")
-      (() => {
-        const k = skipPost(i - 2, -1);
-        const a = isNumeral(at(k)) ? at(skipPost(k - 1, -1)) : at(k);
-        return a && is(a, "T") && agree(a, p);
-      })() &&
       // εἶπεν δὲ ὁ παῖς Οὗτός ἐστιν: a demonstrative opening speech is not the noun's
       !T(u(x, "speech")) &&
-      noPost(p)
+      noPost(p) &&
+      (() => {
+        // the head: an articular noun right before, or past its possessive
+        // (οἱ παῖδές σου οὗτοι), its attributive adjective (τὸ ὅραμα τὸ μέγα
+        // τοῦτο) or its genitive (τὰ ῥήματα τοῦ ἀλλοφύλου ταῦτα); or an
+        // articular adjective as a noun (ὁ ἄνομος ἐκεῖνος)
+        let h = i - 1;
+        if (u(at(h), "role") === "possessive") h--;
+        else if (
+          is(at(h), "A") &&
+          is(at(h - 1), "T") &&
+          agree(at(h - 1), at(h)) &&
+          is(at(h - 2), "N")
+        )
+          h -= 2;
+        else if (caseOf(x) !== "G" && caseOf(at(h)) === "G" && is(at(h), "N")) {
+          h--;
+          while (at(h) && is(at(h), "T", "A") && caseOf(at(h)) === "G" && noPost(at(h))) h--;
+        }
+        const head = at(h);
+        if (!head || !noPost(head) || !agree(head, x)) return false;
+        if (is(head, "N")) {
+          // (past δέ: ὁ δὲ λάκκος ἐκεῖνος "but that pit")
+          const k = skipPost(h - 1, -1);
+          const a = isNumeral(at(k)) ? at(skipPost(k - 1, -1)) : at(k);
+          return !!a && is(a, "T") && agree(a, head);
+        }
+        return (
+          h === i - 1 &&
+          is(head, "A") &&
+          !lemmaIn(head, "πᾶς", "ἅπας") &&
+          !isNumeral(head) &&
+          is(at(h - 1), "T") &&
+          agree(at(h - 1), head)
+        );
+      })()
     ) {
       v[i] = uPlus(x, { role: "post-demonstrative" });
     } else if (
@@ -1674,7 +1768,9 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       t.startsWith("S-") &&
       is(at(i - 1), "T") &&
       !T(u(x, "after")) &&
-      !(nx && is(nx, "N") && agree(x, nx))
+      !(nx && is(nx, "N") && agree(x, nx)) &&
+      // (nor after its noun: τὴν ἡμίονον τὴν ἐμήν "my mule")
+      !(is(at(i - 2), "N") && agree(at(i - 2), x) && agree(at(i - 1), x))
     ) {
       v[i] = uPlus(x, {
         after: "[" + (genOf(x) === "N" ? "thing" : "one") + (numOf(x) === "P" ? "s" : "") + "]",
@@ -2147,7 +2243,19 @@ function articleRole(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) 
           (is(q, "A") && !lemmaIn(q, "πᾶς") && !(lemmaIn(q, ...BLESSING) && caseOf(q) === "N")) ||
           isParticiple(q) ||
           T(u(q, "phrase"))) &&
-        agree(q, x)
+        // (τὸ ὄνομα τὸ ἔντιμον τὸ θαυμαστόν: ἔντιμον's masculine tag hides its neuter)
+        (agree(q, x) ||
+          (is(q, "A") &&
+            noPost(q) &&
+            numOf(q) === "S" &&
+            caseOf(q) === caseOf(x) &&
+            numOf(x) === "S" &&
+            genOf(q) !== "F" &&
+            genOf(x) !== "F" &&
+            String(u(q, "greek"))
+              .normalize("NFD")
+              .replace(/[\u0300-\u036f]/g, "")
+              .endsWith("ον")))
       );
     })() &&
     // τοῦ Νῶε, τοῦ δευτέρου μηνός: an adjective with its own noun after it
@@ -2156,12 +2264,36 @@ function articleRole(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) 
       let k = i + 1;
       while (at(k) && lemmaIn(at(k), ...POSTPOSITIVE)) k++;
       const nn = at(k + 1);
-      return nn && is(nx, "A") && is(nn, "N") && !isNameLike(env, nn) && agree(nx, nn);
+      return (
+        nn &&
+        is(nx, "A") &&
+        is(nn, "N") &&
+        !isNameLike(env, nn) &&
+        agree(nx, nn) &&
+        // (but ὁ θεὸς ὁ ὕψιστος λυτρωτὴς αὐτῶν: the title is God's)
+        !(lemmaIn(nx, ...CAPITAL_TITLES) && lemmaIn(p, "θεός", "κύριος"))
+      );
     })() &&
-    (is(nx, "A", "PREP", "ADV") ||
+    (is(nx, "PREP", "ADV") ||
+      (is(nx, "A") &&
+        !isParticiple(nx) &&
+        // (τῶν, every gender, before an adjective of another gender than the
+        // noun: τῶν ψυχῶν τῶν πενήτων σου "the souls of your needy")
+        !(
+          caseOf(x) === "G" &&
+          numOf(x) === "P" &&
+          !agree(u(p, "role") === "possessive" && noPost(p) && at(i - 2) ? at(i - 2) : p, nx)
+        )) ||
       // (after the name Κύριος (ὁ θεός) a nominative participle is "the
       // [one]": οὕτως λέγει Κύριος ὁ θεὸς ὁ ποιήσας τὸν οὐρανόν)
       (isParticiple(nx) &&
+        // (τῶν, every gender, before a participle of another gender than
+        // the noun: τῶν ᾠδῶν τῶν ᾀδόντων "of the [ones] singing")
+        !(
+          caseOf(x) === "G" &&
+          numOf(x) === "P" &&
+          !agree(u(p, "role") === "possessive" && noPost(p) && at(i - 2) ? at(i - 2) : p, nx)
+        ) &&
         !(
           caseOf(x) === "N" &&
           ((T(u(p, "phrase")) && lemma(p) === "θεός") || lemmaIn(p, "κύριος"))
@@ -2171,7 +2303,13 @@ function articleRole(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) 
   ) {
     return "attributive";
   }
-  if (isParticiple(nx) && !(at(i + 2) && is(at(i + 2), "N") && agree(nx, at(i + 2))))
+  // τῷ μὴ θυσιάζοντι "to the [one] not making sacrifice": article + not + participle
+  if (lemmaIn(nx, "μή", "οὐ") && isParticiple(at(i + 2)) && agree(x, at(i + 2))) return "the-one";
+  // (τῷ ἐπιόντι ἔτει "in the coming year": -οντι is masculine and neuter)
+  if (
+    isParticiple(nx) &&
+    !(at(i + 2) && is(at(i + 2), "N") && (agree(nx, at(i + 2)) || looseAgree(at(i + 2), nx)))
+  )
     return "the-one";
   // τὰ ἐν αὐτοῖς: "the [things] in them"
   if (is(nx, "PREP")) return "the-one";
@@ -2190,7 +2328,12 @@ function articleRole(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) 
   )
     return "the-one";
   // τῆς ἐμῆς φωνῆς "my voice": the possessive adjective takes the article's place
-  if (nx && typeof u(nx, "tag") === "string" && (u(nx, "tag") as string).startsWith("S-"))
+  if (
+    nx &&
+    ((typeof u(nx, "tag") === "string" && (u(nx, "tag") as string).startsWith("S-")) ||
+      // (ὁ ἡμέτερος λόγος "our word", the possessive adjective tagged A)
+      lemmaIn(nx, ...POSSESSIVE_ADJECTIVES))
+  )
     return "absorbed";
   // Βαλὰκ ὁ τοῦ Σεπφὼρ βασιλεὺς Μωάβ "Balak the [one] of Sepphor king of
   // Moab": after a name, the article + τοῦ + a name is the patronymic, even
@@ -2224,6 +2367,44 @@ function articleRole(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) 
   }
   return "the";
 }
+
+/**
+ * Adjectives that take a genitive complement (ἄξιος αὐτοῦ "worthy of him"):
+ * a genitive pronoun after one is not its noun's possessive.
+ * ponytail: a word list; add one when a diff shows "his worthy".
+ */
+/** Of ADJ_GENITIVE, those whose genitive pronoun is never a possessive (ὅμοιός σου "like you"). */
+const ADJ_COMPLEMENT = ["ὅμοιος", "ἄξιος", "ἀνάξιος", "πλήρης", "μεστός", "ἔνοχος", "γεννητός"];
+
+export const ADJ_GENITIVE = [
+  "ἄξιος",
+  "ἀνάξιος",
+  "πλήρης",
+  "μεστός",
+  "ἔνοχος",
+  "ἐνδεής",
+  "κενός",
+  "ἀθῷος",
+  "μέτοχος",
+  "ἔρημος",
+  "ὅμοιος",
+  "ἐγγύς",
+  "καθαρός",
+  "ἀπείραστος",
+  "ἐλεύθερος",
+  "πρότερος",
+  "γεννητός",
+];
+
+/**
+ * Collective nouns of persons, counted: singular πολύς with one is "many"
+ * (λαὸς πολύς "many people"), not "much".
+ * ponytail: a word list; add a noun when a diff shows "much nation".
+ */
+const COUNT_NOUNS = ["λαός", "ἔθνος", "ὄχλος", "στρατός", "στρατιά", "ἀνήρ", "ἄνθρωπος"];
+
+/** The possessive adjectives: ἐμός, σός, ἡμέτερος, ὑμέτερος. */
+export const POSSESSIVE_ADJECTIVES = ["ἐμός", "σός", "ἡμέτερος", "ὑμέτερος"];
 
 /** Nouns of time: ἐν τῇ ἡμέρᾳ ἐκείνῃ, τῇ ἡμέρᾳ τῇ ἑβδόμῃ (round 7, R7.1). */
 const TIME_PHRASE_NOUNS = [
@@ -2332,6 +2513,22 @@ function pasSense(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) => 
     !(is(nx, "T") && agree(x, nx) && is(at(i + 2), "N"))
   )
     return "all";
+  // ὁ πᾶς λαός, τὴν πᾶσαν αὐτοῦ συναγωγήν "all his gathering", πᾶς Ἰσραήλ
+  // "all Israel", πᾶν τὸ στέαρ αὐτοῦ, πᾶσαν τὴν ἰσχύν σου: after its article,
+  // before a name, or with a possessive, πᾶς is "all"
+  const possessiveAfter = (k: number): boolean =>
+    is(at(k), "P") &&
+    caseOf(at(k)) === "G" &&
+    lemmaIn(at(k), "ἐγώ", "σύ", "αὐτός", "ἡμεῖς", "ὑμεῖς") &&
+    noPost(at(k - 1));
+  if (
+    numOf(x) === "S" &&
+    ((p && is(p, "T") && agree(p, x) && noPost(p)) ||
+      (nx && isNameLike(env, nx) && !lemmaIn(nx, "θεός", "κύριος")) ||
+      possessiveAfter(i + 1) ||
+      (nx && is(nx, "N") && agree(x, nx) && possessiveAfter(i + 2)))
+  )
+    return "all";
   if (numOf(x) === "S" && !is(nx, "T") && !(nx && u(nx, "sense") === "land")) return "every";
   return "all";
 }
@@ -2347,7 +2544,11 @@ export function isNpStart(x: U, p: U): boolean {
     );
   }
   if (!p) return true;
-  if (is(x, "N")) return !((is(p, "T", "A", "D", "R") || isParticiple(p)) && agree(p, x));
+  if (is(x, "N"))
+    return !(
+      (is(p, "T", "A", "D", "R") || isParticiple(p)) &&
+      (agree(p, x) || (isParticiple(p) && looseAgree(x, p)))
+    );
   if (is(x, "A", "D")) return !(is(p, "T", "A", "N", "D") && agree(p, x));
   if (isParticiple(x)) return !(is(p, "T", "N") && agree(p, x));
   return true;
@@ -2413,7 +2614,7 @@ export function isComparative(env: Env, y: U): boolean {
  * outright (ἐκ χειρὸς ἐχθροῦ is "of enemy"), save after a numeral or an
  * adjective of the masculine/neuter form (τοῦ πρώτου ἔτους).
  */
-function looseAgree(head: U, mod: U): boolean {
+export function looseAgree(head: U, mod: U): boolean {
   if (!head || !mod || caseOf(head) === false || caseOf(head) !== caseOf(mod)) return false;
   if (numOf(head) !== numOf(mod)) return false;
   const gh = genOf(head);
@@ -2468,7 +2669,15 @@ function attributiveAfter(x: Unit, prev: readonly Unit[]): boolean {
   if (is(x, "N") && is(p, "A") && !isParticiple(p))
     return (
       looseAgree(p, x) &&
-      !(is(prev[k + 1], "T") && is(prev[k + 2], "N") && agree(prev[k + 2], p as Unit))
+      !(is(prev[k + 1], "T") && is(prev[k + 2], "N") && agree(prev[k + 2], p as Unit)) &&
+      // (nor an adjective after its own noun: ἔτους πρώτου βασιλέως "of
+      // first year of king")
+      !(
+        is(prev[k + 1], "N") &&
+        noPost(prev[k + 1]) &&
+        caseOf(prev[k + 1]) === caseOf(p) &&
+        numOf(prev[k + 1]) === numOf(p)
+      )
     );
   if (!xAdj || caseOf(p) !== "G") return false;
   // (a genitive only as a plural participle past a singular genitive:
@@ -2541,8 +2750,9 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       (y) =>
         !(
           lemmaIn(y, "ἄν", ...POSTPOSITIVE) ||
-          // τῶν μὴ καθαρῶν: the adjective is still the article's
-          (lemmaIn(y, "μή", "οὐ") && is(x, "A")) ||
+          // τῶν μὴ καθαρῶν: the adjective is still the article's (so a
+          // participle: τῷ μὴ θυσιάζοντι "to the [one] not making sacrifice")
+          (lemmaIn(y, "μή", "οὐ") && (is(x, "A") || isParticiple(x))) ||
           // ἐν οὐ θεῷ ἀληθινῷ "in not genuine God": still the preposition's
           (lemmaIn(y, "οὐ", "μή") && noPost(y) && is(prev[prev.indexOf(y) + 1], "PREP"))
         )
@@ -2763,6 +2973,8 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
     let lh: [string, string] | undefined;
     let cmpHelper: string | F;
     let listHelper: string | F;
+    let oneHelper: string | F;
+    let cmpBefore = false;
     if (T(u(x, "intensive-person")) && !T(u(x, "intensive-subject")) && !T(u(x, "intensive-np"))) {
       // ὑμῖν αὐτοῖς "to you yourselves": the intensive shares its pronoun's helper
       [h, sticky] = ["", false];
@@ -2940,6 +3152,8 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       // one with a helper of its own, ἐν στολῇ, βίᾳ "with violence")
       verbK < 0 &&
       own === false &&
+      // (nor one opening a clause with δέ: κρίκον ἐν τῷ μυκτῆρι αὐτοῦ, ψελίῳ δὲ)
+      !lemmaIn(us[1], ...POSTPOSITIVE) &&
       (listHelper = (() => {
         const qi = u(p, "role") === "possessive" ? pIdx + 1 : pIdx;
         const q = prev[qi];
@@ -2960,6 +3174,36 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
     ) {
       [h, sticky] = [listHelper as string, true];
     } else if (
+      // τοῖς ἐν Βαιθσοὺρ καὶ τοῖς ἐν Ῥαμά "to the [ones] in Baithsour and to
+      // the [ones] in Rhama": an article standing for persons, before its
+      // preposition, after καί shares the helper of the like article before,
+      // not the empty one of that article's preposition's object
+      p &&
+      lemmaIn(p, "καί") &&
+      is(x, "T") &&
+      u(x, "role") === "the-one" &&
+      !!us[1] &&
+      is(us[1], "PREP") &&
+      (oneHelper = (() => {
+        for (let m = pIdx + 1; m < prev.length; m++) {
+          const y = prev[m];
+          if (isStrongStop(u(y, "post") as string)) return false;
+          if (
+            is(y, "T") &&
+            u(y, "role") === "the-one" &&
+            caseOf(y) === c &&
+            !!prev[m - 1] &&
+            is(prev[m - 1], "PREP")
+          ) {
+            const hy = u(acc[acc.length - 1 - m], "helper");
+            return typeof hy === "string" ? hy : false;
+          }
+        }
+        return false;
+      })()) !== false
+    ) {
+      [h, sticky] = [oneHelper as string, true];
+    } else if (
       // "of the sea and the birds": a phrase joined by καί to one in the
       // same case shares its helper (not a phrase opening a clause of its own
       // after a comma: ἐν τῷ στόματι αὐτῶν, καὶ τῇ γλώσσῃ αὐτῶν ἐψεύσαντο)
@@ -2969,6 +3213,28 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       (lh = lastHelper.find(([k]) => k === c))
     ) {
       [h, sticky] = [lh[1], true];
+    } else if (
+      // γενοῦ ἐκείνου σοφώτερος "come to be wiser than that", ἄμμου παραλίας
+      // βαρυτέρα "heavier than coastal sand": a genitive phrase right before
+      // a comparative with no genitive after it (render moves it after)
+      c === "G" &&
+      is(x, "P", "D", "N", "I") &&
+      noPost(x) &&
+      !(p && (is(p, "T", "N", "A", "PREP") || T(u(p, "phrase"))) && noPost(p)) &&
+      (cmpBefore = (() => {
+        let k = 1;
+        while (us[k] && is(us[k], "N", "A") && caseOf(us[k]) === "G" && noPost(us[k - 1])) k++;
+        const cmp = us[k];
+        return (
+          !!cmp &&
+          is(cmp, "A") &&
+          isComparative(env, cmp) &&
+          noPost(us[k - 1]) &&
+          !(us[k + 1] && caseOf(us[k + 1]) === "G" && isNominal(us[k + 1]))
+        );
+      })())
+    ) {
+      [h, sticky] = ["than", false];
     } else if (
       // ἰσχυρότερα ὑμῶν "mightier than you", πικρότερον χολῆς "more bitter
       // than gall", μᾶλλον μαχαίρας "more than knife"; past εἰμί and its
@@ -3052,6 +3318,7 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
     acc.push(
       uPlus(x, {
         helper: h,
+        ...(cmpBefore ? { "cmp-before": true } : {}),
         gerund: articularInf && (h !== "" || (!!gov && (is(gov, "PREP") || advPrep) && gov === p)),
       })
     );
@@ -3768,7 +4035,8 @@ export function scanNp(
         continue;
       }
       if (
-        !T(u(x, "phrase")) &&
+        // (a numeral phrase too: δέκα ὀκτὼ χιλιάδες "eighteen thousands")
+        (!T(u(x, "phrase")) || isNumeral(x)) &&
         ((is(x, "T") && nx) ||
           (is(x, "D") && word(nx, x)) ||
           (is(x, "A") &&
@@ -6184,7 +6452,17 @@ function markNominal(units: Unit[]): Unit[] {
   const memo = new Map<string, [boolean, boolean]>();
   let gap: [string, boolean] | F = false;
   return units.map((x0, i) => {
-    const x1 = estiIt(i) ? uPlus(x0, { "esti-it": true }) : x0;
+    // ὅπως εὖ σοι ᾖ "in order that it may be well to you": εἰμί/γίνομαι
+    // after εὖ (past a dative) is impersonal
+    const wellIt =
+      lemmaIn(x0, "εἰμί", "γίνομαι") &&
+      isFinite(x0) &&
+      tagField(tp(x0), "person") === "3" &&
+      numOf(x0) === "S" &&
+      (lemmaIn(units[i - 1], "εὖ") ||
+        (lemmaIn(units[i - 2], "εὖ") && caseOf(units[i - 1]) === "D" && is(units[i - 1], "P"))) &&
+      noPost(units[i - 1]);
+    const x1 = estiIt(i) || wellIt ? uPlus(x0, { "esti-it": true }) : x0;
     const x =
       isFinite(x1) && !range(i).some((m) => isFinite(units[m]))
         ? uPlus(x1, { "first-verb": true })

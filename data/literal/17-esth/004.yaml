@@ -70,9 +70,9 @@
     - ["and", 10]
     - ["lamentation", [11, lamentation, "κοπετός"]]
     - ["and", 12]
-    - ["mourning", 13]
     - ["great", 14]
     - ["[was]"]
+    - ["mourning", 13]
     - ["to the Ioudaioi,", 15, 16]
     - ["bag", [17, bag, "σάκκος"]]
     - ["and", 18]
@@ -272,9 +272,9 @@
     - ["to", [42, to]]
     - ["the king,", 43, 44]
     - ["these", 46]
-    - ["days", 47]
     - ["are", 45]
-    - ["thirty.", 48]
+    - ["thirty", 48]
+    - ["days.", 47]
 
 - verse: 12
   status: draft
@@ -848,8 +848,8 @@
     - ["lord,", 3]
     - ["your", 6]
     - ["scepter", [4, absorbed], [5, scepter, "σκῆπτρον"]]
-    - ["to the not", 7, 8]
-    - ["to being,", 9]
+    - ["to the [ones] not", 7, 8]
+    - ["being,", 9]
     - ["and", 10]
     - ["let them not laugh at", 11, [12, laugh-at, "καταγελάω"]]
     - ["in", 13]

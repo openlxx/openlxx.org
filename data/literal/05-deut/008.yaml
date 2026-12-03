@@ -166,7 +166,7 @@
     - ["into", 9]
     - ["good", 11]
     - ["and", 12]
-    - ["many", 13]
+    - ["much", 13]
     - ["earth,", 10]
     - ["where", [14, where, "οὗ"]]
     - ["torrents", [15, torrent, "χείμαρρος"]]
@@ -332,8 +332,8 @@
     - ["the great", 5, [7, attributive], 8]
     - ["wilderness", 6]
     - ["and", 9]
-    - ["the fearful", 10, [11, fearful, "φοβερός"]]
-    - ["that,", 12]
+    - ["that", 12]
+    - ["fearful,", [10, absorbed], [11, fearful, "φοβερός"]]
     - ["where", [13, where, "οὗ"]]
     - ["biting", [15, bite, "δάκνω"]]
     - ["serpent", 14]
@@ -396,9 +396,9 @@
     - ["hand", [13, absorbed], 14]
     - ["made", 16]
     - ["to me", 17]
-    - ["the great", 18, [20, attributive], 21]
-    - ["power", 19]
-    - ["this.", 22]
+    - ["this", 22]
+    - ["great", [18, absorbed], [20, attributive], 21]
+    - ["power.", 19]
 
 - verse: 18
   status: draft

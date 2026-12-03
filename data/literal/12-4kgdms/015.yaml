@@ -9,9 +9,9 @@
   literal:
     - ["In", 1]
     - ["twentieth", [3, twentieth, "εἰκοστός"]]
-    - ["year", 2]
     - ["and", 4]
     - ["seventh", [5, seventh, "ἕβδομος"]]
+    - ["year", 2]
     - ["to Ieroboam", [6, unrendered], [7, name, "Ἰεροβοάμ"]]
     - ["king", 8]
     - ["of Israel", 9]
@@ -166,9 +166,9 @@
   literal:
     - ["In", 1]
     - ["thirtieth", [3, thirtieth, "τριακοστός"]]
-    - ["year", 2]
     - ["and", 4]
     - ["eighth", [5, eighth, "ὄγδοος"]]
+    - ["year", 2]
     - ["to Azarias", [6, unrendered], [7, name, "Ἀζαρίας"]]
     - ["king", 8]
     - ["of Ioudas", 9]
@@ -507,8 +507,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["year", 2]
     - ["fiftieth", [3, fiftieth, "πεντηκοστός"]]
+    - ["year", 2]
     - ["of Azarias", [4, unrendered], [5, name, "Ἀζαρίας"]]
     - ["to king", 6]
     - ["of Ioudas", 7]
@@ -610,9 +610,9 @@
   literal:
     - ["In", 1]
     - ["fiftieth", [3, fiftieth, "πεντηκοστός"]]
-    - ["year", 2]
     - ["and", 4]
     - ["second", 5]
+    - ["year", 2]
     - ["of Azarias", [6, unrendered], [7, name, "Ἀζαρίας"]]
     - ["to king", 8]
     - ["of Ioudas", 9]

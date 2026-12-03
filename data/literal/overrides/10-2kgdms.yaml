@@ -50,9 +50,6 @@
 - word: "2kgdms.12.31#16"
   sense: caltrop
   why: "τρίβολοι of iron: the implement, not the plant."
-- word: "2kgdms.11.1#26"
-  sense: all
-  why: "τὸν πάντα Ἰσραήλ: the whole of Israel, not \"every\"."
 - word: "2kgdms.11.2#30"
   after: "[was]"
   why: "καὶ ἡ γυνὴ καλή: a verbless clause; \"and the woman fair\" does not read."
@@ -144,9 +141,6 @@
 - word: "2kgdms.12.5#17"
   after: "[is]"
   why: "ὅτι υἱὸς θανάτου ὁ ἀνήρ: a verbless clause."
-- word: "2kgdms.12.12#11"
-  sense: all
-  why: "παντὸς Ἰσραήλ: all Israel, the people; not \"every\"."
 - word: "2kgdms.12.15#21"
   subject: "he/she/it"
   why: "ἠρρώστησεν: the child fell sick, not the Lord of the clause before."
@@ -569,31 +563,6 @@
     - ["the [one]", 18]
     - ["like", 19]
     - ["me?", 20]
-- verse: "2kgdms.9.9"
-  why: "ἐκάλεσεν ὁ βασιλεὺς Σειβά: the rules give \"the king of Ziba\" (rule fault: a name after a declined noun taken as its genitive); ὅλῳ τῷ οἴκῳ αὐτοῦ came out \"his to whole house\"; τοῦ κυρίου σου is Saul, a human lord."
-  literal:
-    - ["And", 1]
-    - ["the king", 3, 4]
-    - ["called", 2]
-    - ["Seiba", [5, name, "Σειβά"]]
-    - ["the lad", 6, 7]
-    - ["of Saoul", 8]
-    - ["and", 9]
-    - ["said", 10]
-    - ["to", [11, to]]
-    - ["him,", 12]
-    - ["All", 13]
-    - ["as many as", 14]
-    - ["is", 15]
-    - ["to Saoul", [16, unrendered], 17]
-    - ["and", 18]
-    - ["to his", [20, absorbed], 22]
-    - ["whole", 19]
-    - ["house", 21]
-    - ["I have given", 23]
-    - ["to the son", 24, 25]
-    - ["of your", 28]
-    - ["lord.", [26, absorbed], [27, lord]]
 - verse: "2kgdms.10.3"
   why: "Μὴ παρὰ τὸ δοξάζειν Δαυεὶδ τὸν πατέρα σου ...; a μή question with no verb of its own, \"[Is it]\" supplied; the rules took David and your father together as the gerund's subject, \"David your father's glorifying\" (rule fault: an infinitive's name subject followed by an accusative object); τὸν κύριον αὐτῶν is Hanun, a human lord."
   literal:
@@ -923,9 +892,6 @@
 - word: "2kgdms.7.7#4"
   tag: "V-2AAI-1S"
   why: "διῆλθον: God speaking, \"I went through\" (person-unsure)."
-- word: "2kgdms.7.7#6"
-  sense: all
-  why: "παντὶ Ἰσραήλ: \"all Israel\"; \"every\" with a name does not read."
 - word: "2kgdms.7.7#24"
   sense: why
   why: "Ὅτι opening a direct question is \"why\" (as Mark 9:11): the question is why no house was built."
@@ -951,9 +917,6 @@
 - word: "2kgdms.8.6#27"
   english: "which"
   why: "ἐν πᾶσιν οἷς ἐπορεύετο: \"in all which\" (the things), not \"whom\" from David nearest."
-- word: "2kgdms.8.8#12"
-  english: "cities"
-  why: "τῶν ἐκλεκτῶν πόλεων: one phrase, \"the choice cities\"; the adjective was read as a noun with its own genitive."
 - word: "2kgdms.8.10#17"
   tag: "V-AAN"
   why: "εὐλογῆσαι joined by καί to ἐρωτῆσαι: the infinitive \"to bless\", not the optative (Swete's circumflex marks the infinitive)."

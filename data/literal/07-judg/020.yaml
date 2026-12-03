@@ -828,7 +828,7 @@
     - ["of choice", 9]
     - ["men", 8]
     - ["out of", 10]
-    - ["every", [11, every]]
+    - ["all", 11]
     - ["Israel;", 12]
     - ["and", 13]
     - ["heavy", [15, heavy, "βαρύς"]]
@@ -1074,15 +1074,14 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["ten", 5]
-    - ["eight", 6]
+    - ["eighteen", [5, teen-phrase], [6, teen]]
     - ["thousands", 7]
     - ["of men", 8]
     - ["fell", 2]
     - ["from", 3]
     - ["Beniamin,", 4]
     - ["all", 10]
-    - ["the these", 9, 11]
+    - ["these", [9, absorbed], 11]
     - ["men", 12]
     - ["of power.", 13]
 
@@ -1141,7 +1140,7 @@
     - ["that", 17]
     - ["day,", [15, absorbed], 16]
     - ["all", 19]
-    - ["the these", 18, 20]
+    - ["these", [18, absorbed], 20]
     - ["men", 21]
     - ["of power.", 22]
 

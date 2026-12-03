@@ -39,34 +39,6 @@
 - word: "dan.10.6#34"
   english: "his/its"
   why: "φωνὴ λαλιᾶς αὐτοῦ: the man of 10:5 speaking; the nearest noun (χαλκός) gave \"its\"; open form."
-- verse: "dan.10.7"
-  why: "καὶ εἶδον ἐγὼ Δανιήλ: the rules moved ἐγώ but left Δανιήλ after the verb, \"I saw Daniel\" (false: Daniel as the object). Rule fault: a name in apposition to a moved subject pronoun should move with it. Also τὴν ὅρασιν τὴν μεγάλην ταύτην \"this great sight\" (rule 5 with an attributive adjective between)."
-  literal:
-    - ["And", 1]
-    - ["I", 3]
-    - ["Daniel", 4]
-    - ["saw", 2]
-    - ["this", 9]
-    - ["great", [7, attributive], 8]
-    - ["sight,", [5, absorbed], [6, sight, "ὅρασις"]]
-    - ["and", 10]
-    - ["the humans", 11, 12]
-    - ["being", [13, attributive], 14]
-    - ["with", 15]
-    - ["me", 16]
-    - ["did not see", 17, [18, see, "ὁράω"]]
-    - ["this", 21]
-    - ["sight,", [19, absorbed], [20, sight, "ὅρασις"]]
-    - ["and", 22]
-    - ["strong", 24]
-    - ["fear", 23]
-    - ["fell upon", 25]
-    - ["upon", 26]
-    - ["them,", 27]
-    - ["and", 28]
-    - ["they ran away", [29, run-away, "ἀποδιδράσκω"]]
-    - ["in", 30]
-    - ["haste.", 31]
 - word: "dan.10.8#27"
   sense: grow-mighty
   why: "οὐ κατίσχυσα: intransitive, \"I did not grow mighty\"; there is no object to \"make strong\"."
@@ -908,9 +880,6 @@
 - word: "dan.9.9#8"
   sense: because
   why: "ὅτι ἀπέστημεν ἀπὸ σοῦ gives the reason (\"for we withdrew\")."
-- word: "dan.9.11#2"
-  sense: all
-  why: "πᾶς Ἰσραήλ: all Israel, the people as a whole (as 2chr.5.3#6; rule fault ursinia-vff.62)."
 - word: "dan.9.11#34"
   sense: because
   why: "ὅτι ἡμάρτομεν αὐτῷ gives the reason the curse came."

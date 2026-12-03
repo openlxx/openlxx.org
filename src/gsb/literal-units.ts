@@ -108,6 +108,14 @@ export interface Unit {
   nor?: boolean;
   "poss-s"?: boolean;
   "after-inf"?: boolean;
+  /** singular πολύς with a counted noun of persons, "many" (round 11) */
+  "count-noun"?: boolean;
+  /** an adjective with no feminine form among the form rows (round 11) */
+  "no-fem"?: boolean;
+  /** a genitive plural adjective whose form serves every gender (round 11) */
+  "gp-any"?: boolean;
+  /** a genitive before its comparative, "than" (round 11): render puts it after */
+  "cmp-before"?: boolean;
   "subj-done"?: boolean;
   subj?: string | F;
   may?: boolean;
@@ -207,7 +215,11 @@ export function agree(a: U, b: U): boolean {
   if (ca === false || ca !== caseOf(b) || numOf(a) !== numOf(b)) return false;
   const ga = genOf(a);
   const gb = genOf(b);
-  return ga === false || gb === false || ga === gb;
+  // τῶν, and an adjective's -ων, are one form for every gender: τῶν ὁδῶν
+  // ὑμῶν τῶν πονηρῶν "your evil ways" (the form rows tag them masculine)
+  const genderless = (y: U): boolean =>
+    ca === "G" && numOf(y) === "P" && (is(y, "T") || T(u(y, "gp-any")));
+  return ga === false || gb === false || ga === gb || genderless(a) || genderless(b);
 }
 
 /** `lemma-in?` */

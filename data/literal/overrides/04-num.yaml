@@ -848,21 +848,9 @@
 - word: "num.12.2#9"
   sense: also
   why: "καί adverbial: also to us."
-- verse: "num.12.3"
-  why: "Verbless καὶ ὁ ἄνθρωπος Μωυσῆς πραὺς σφόδρα: the predicate adjective after the name was moved before it as attributive, \"the human meek Moses\", and the clause had no verb. Pinned in Greek order with [was] before the predicate."
-  literal:
-    - ["And", 1]
-    - ["the human", 2, 3]
-    - ["Moyses", 4]
-    - ["[was]"]
-    - ["meek", 5]
-    - ["exceedingly", 6]
-    - ["beside", 7]
-    - ["all", 8]
-    - ["the humans", 9, 10]
-    - ["being", [11, attributive], 12]
-    - ["upon", 13]
-    - ["the earth.", 14, 15]
+- word: "num.12.3#4"
+  after: "[was]"
+  why: "Μωυσῆς: [was] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - word: "num.12.9#5"
   before: "[was]"
   why: "Verbless καὶ ὀργὴ θυμοῦ Κυρίου ἐπ’ αὐτοῖς."
@@ -1213,9 +1201,6 @@
 - word: "num.16.3#18"
   after: "[is]"
   why: "Verbless clause: \"and in them [the] Lord\" does not read."
-- word: "num.16.5#7"
-  sense: all
-  why: "πᾶσαν αὐτοῦ τὴν συναγωγήν: all his congregation, not every."
 - word: "num.16.6#2"
   sense: do
   why: "τοῦτο ποιήσατε: do this."
@@ -1225,27 +1210,6 @@
 - word: "num.16.13#8"
   sense: land
   why: "εἰς γῆν ῥέουσαν γάλα καὶ μέλι: a land."
-- verse: "num.16.19"
-  why: "τὴν πᾶσαν αὐτοῦ συναγωγήν: article + πᾶς + possessive + noun came out \"all the [one] his gathering\" (rule fault: the article was taken as a substantive before the possessive). Written as the rules write πᾶσαν αὐτοῦ τὴν συναγωγήν (16:5), \"all his gathering\", the article absorbed."
-  literal:
-    - ["And", 1]
-    - ["Kore", 5]
-    - ["rallied", [2, rally, "ἐπισυνίστημι"]]
-    - ["upon", 3]
-    - ["them", 4]
-    - ["all", [7, all]]
-    - ["his", [6, absorbed], 8]
-    - ["gathering", 9]
-    - ["beside", 10]
-    - ["the door", 11, 12]
-    - ["of the tent", 13, 14]
-    - ["of the witness;", 15, 16]
-    - ["and", 17]
-    - ["the glory", 19, 20]
-    - ["of [the] lord", 21]
-    - ["appeared", [18, appear]]
-    - ["to all", 22]
-    - ["the gathering.", 23, 24]
 - word: "num.16.21#8"
   tag: "V-FAI-1S"
   why: "καὶ ἐξαναλώσω αὐτούς: a main-clause future, I will consume, not a subjunctive."
@@ -1280,9 +1244,6 @@
 - word: "num.16.32#18"
   sense: with
   why: "μετὰ Κόρε: with Korah; the indeclinable name is genitive."
-- word: "num.16.34#2"
-  sense: all
-  why: "πᾶς Ἰσραήλ: all Israel, the people as a whole."
 - word: "num.16.34#12"
   sense: because
   why: "ὅτι λέγοντες: the reason they fled."

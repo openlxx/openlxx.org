@@ -8,8 +8,7 @@
   status: draft
   literal:
     - ["Being", 1]
-    - ["of ten", 2]
-    - ["two", 3]
+    - ["of twelve", [2, teen-phrase], [3, teen]]
     - ["years", 4]
     - ["Manasses", [5, name, "Μανασσῆς"]]
     - ["in", 6]

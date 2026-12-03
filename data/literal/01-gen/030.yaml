@@ -140,8 +140,8 @@
     - ["further", 3]
     - ["and", 8]
     - ["bore", 9]
-    - ["son", 10]
     - ["second", 11]
+    - ["son", 10]
     - ["to Iakob.", [12, unrendered], 13]
 
 - verse: 8
@@ -230,8 +230,8 @@
     - ["bore", 9]
     - ["further", 10]
     - ["to Iakob", [11, unrendered], 12]
-    - ["son", 13]
-    - ["second.", 14]
+    - ["second", 14]
+    - ["son.", 13]
 
 - verse: 13
   status: draft
@@ -365,8 +365,8 @@
     - ["having conceived", 7]
     - ["she bore", 8]
     - ["to Iakob", [9, unrendered], 10]
-    - ["son", 11]
-    - ["fifth.", [12, fifth, "πέμπτος"]]
+    - ["fifth", [12, fifth, "πέμπτος"]]
+    - ["son.", 11]
 
 - verse: 18
   status: draft
@@ -403,8 +403,8 @@
     - ["further", 3]
     - ["and", 5]
     - ["bore", 6]
-    - ["son", 7]
     - ["sixth", [8, sixth, "ἕκτος"]]
+    - ["son", 7]
     - ["to Iakob.", [9, unrendered], 10]
 
 - verse: 20
@@ -428,8 +428,8 @@
     - ["for", 20]
     - ["I have borne", [19, bear, "τίκτω"]]
     - ["to him", 21]
-    - ["sons", 22]
-    - ["six;", 23]
+    - ["six", 23]
+    - ["sons;", 22]
     - ["and", 24]
     - ["he/she/it called", 25]
     - ["his", 28]
@@ -800,10 +800,10 @@
     - ["took", 1]
     - ["to him", 3]
     - ["storax", [6, storax, "στυράκινος"]]
-    - ["staff", 5]
     - ["green", [7, green, "χλωρός"]]
     - ["and", 8]
     - ["walnut", [9, walnut, "καρύϊνος"]]
+    - ["staff", 5]
     - ["and", 10]
     - ["of plane tree,", [11, plane-tree, "πλάτανος"]]
     - ["and", 12]

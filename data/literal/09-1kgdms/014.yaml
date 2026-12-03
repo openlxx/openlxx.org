@@ -570,7 +570,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["every", [2, every]]
+    - ["all", 2]
     - ["Israel", 3]
     - ["the [ones] hiding", 4, [5, hide, "κρύπτω"]]
     - ["in", 6]
@@ -1052,7 +1052,7 @@
   literal:
     - ["And", 1]
     - ["he/she/it said", 2]
-    - ["to every", [3, every]]
+    - ["to all", 3]
     - ["Israel,", 4]
     - ["You", 5]
     - ["will be", 6]
@@ -1427,8 +1427,8 @@
     - ["Saoul", 15]
     - ["having seen", 14]
     - ["every", [16, every]]
-    - ["man", 17]
     - ["mighty", 18]
+    - ["man", 17]
     - ["and", 19]
     - ["every", [20, every]]
     - ["man", 21]

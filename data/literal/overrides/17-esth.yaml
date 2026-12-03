@@ -285,30 +285,6 @@
     - ["was", 28]
     - ["good", 31]
     - ["in the shape.", 32, 33]
-- verse: "esth.2.8"
-  why: "ὅτε ἠκούσθη τὸ τοῦ βασιλέως πρόσταγμα: the article + genitive + noun is the subject of the passive, \"when the ordinance of the king was heard\"; the rules kept it after the verb with \"he/she/it\" (and, tagged nominative, gave \"the the king\": rule fault, a neuter subject with an attributive genitive between article and noun). The rest as generated."
-  literal:
-    - ["And", 1]
-    - ["when", 2]
-    - ["the ordinance", 4, [7, ordinance, "πρόσταγμα"]]
-    - ["of the king", 5, 6]
-    - ["was heard,", 3]
-    - ["many", 10]
-    - ["girls", [9, girl, "κοράσιον"]]
-    - ["were gathered", 8]
-    - ["into", 11]
-    - ["Sousan", [12, name, "Σουσάν"]]
-    - ["the city", 13, 14]
-    - ["under", 15]
-    - ["hand", 16]
-    - ["of Gai,", [17, name, "Γαί"]]
-    - ["and", 18]
-    - ["Esther", [20, name, "Ἐσθήρ"]]
-    - ["was brought", 19]
-    - ["to", [21, to]]
-    - ["Gai", [22, name, "Γαί"]]
-    - ["the guard", 23, [24, guard, "φύλαξ"]]
-    - ["of the women.", 25, 26]
 - word: "esth.2.9#36"
   english: "her/its"
   why: "ταῖς ἅβραις αὐτῆς: the maids are a person's; the rules took a thing and gave \"its\" (open form)."
@@ -849,9 +825,6 @@
 - word: "esth.4.17j#26"
   subject: ""
   why: "καὶ μὴ ἀφανίσῃς: a prohibition parallel to the imperatives, \"and do not obliterate\"; the rules gave the statement \"you do not obliterate\"."
-- word: "esth.4.17k#2"
-  sense: all
-  why: "πᾶς Ἰσραήλ: all Israel, the people (ursinia-vff.62 (4), 'every Israel')."
 - word: "esth.4.17k#11"
   before: "[was]"
   why: "ὅτι θάνατος αὐτῶν ἐν ὀφθαλμοῖς αὐτῶν: verbless; \"that their death in their eyes\" does not read."
@@ -1317,20 +1290,6 @@
     - ["will be installed", [33, install, "καθίστημι"]]
     - ["most hostile.", [32, hostile, "ἐχθρός"]]
 # Esther 9, 10 (with addition F, 10:3a-k) (review 2026-11-29)
-- verse: "esth.9.2"
-  why: "ἐν αὐτῇ τῇ ἡμέρᾳ: the intensive, \"in the day itself\", as 8:1 (rule fault: intensive αὐτός before article + noun). οἱ ἀντικείμενοι τοῖς Ἰουδαίοις: the dative is the participle's, \"the [ones] opposing the Jews perished\"; the rules gave \"perished the Jews\"."
-  literal:
-    - ["In the", 1, 3]
-    - ["day", 4]
-    - ["itself", [2, intensive]]
-    - ["the [ones] opposing", 6, 7]
-    - ["the Ioudaioi", 8, 9]
-    - ["perished;", [5, perish]]
-    - ["for", 11]
-    - ["no one", 10]
-    - ["withstood,", 12]
-    - ["fearing", 13]
-    - ["them.", 14]
 - word: "esth.9.4#3"
   tag: "T-NSN"
   why: "προσέπεσεν γὰρ τὸ πρόσταγμα: the ordinance is the subject of the intransitive verb (\"the ordinance fell forward\"), not its object; the rules gave \"he/she/it fell forward the ordinance\"."
@@ -1403,9 +1362,6 @@
 - word: "esth.9.20#17"
   english: "Artaxerxes'"
   why: "ἐν τῇ Ἀρταξέρξου βασιλείᾳ: the genitive between article and noun, \"in Artaxerxes' kingdom\"; the rules gave \"in of Artaxerxes to kingdom\"."
-- word: "esth.9.20#18"
-  english: "kingdom"
-  why: "As #17: after ἐν no dative \"to\", \"in Artaxerxes' kingdom\"."
 - verse: "esth.9.24"
   why: "ἔθετο ψήφισμα καὶ κλῆρον: the enactment is the object, with κλῆρον; the rules moved it before the verb as its subject (\"just as enactment put\"), even with an accusative tag (rule fault: an anarthrous neuter after a middle verb taken as subject)."
   literal:
@@ -1452,9 +1408,6 @@
 - word: "esth.10.2#13"
   english: "his/its"
   why: "τῆς βασιλείας αὐτοῦ: the same αὐτοῦ as τὴν ἰσχὺν αὐτοῦ (the king of 10:1); the open form, not \"its\" from the nouns between."
-- word: "esth.10.3c#14"
-  english: "much"
-  why: "ὕδωρ πολύ: \"much water\", the mass noun's gloss."
 - word: "esth.10.3c#19"
   english: "whom"
   why: "ἣν ἐγάμησεν: the relative is Esther, a person, \"whom\"."

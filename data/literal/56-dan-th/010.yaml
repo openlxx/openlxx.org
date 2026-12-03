@@ -8,8 +8,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["year", 2]
     - ["third", [3, third, "τρίτος"]]
+    - ["year", 2]
     - ["of Kyros", [4, name, "Κῦρος"]]
     - ["king", 5]
     - ["of Persai", [6, name, "Πέρσης"]]
@@ -76,9 +76,9 @@
   literal:
     - ["In", 1]
     - ["twentieth", [3, twentieth, "εἰκοστός"]]
-    - ["day", 2]
     - ["and", 4]
     - ["fourth", 5]
+    - ["day", 2]
     - ["of the first", 6, [8, attributive], 9]
     - ["month,", [7, month, "μήν"]]
     - ["and", 10]
@@ -187,9 +187,9 @@
     - ["was reserved", 4]
     - ["and", 5]
     - ["I saw", [6, see, "ὁράω"]]
-    - ["the great", 7, [9, attributive], 10]
-    - ["appearing", 8]
-    - ["this,", 11]
+    - ["this", 11]
+    - ["great", [7, absorbed], [9, attributive], 10]
+    - ["appearing,", 8]
     - ["and", 12]
     - ["strength", 17]
     - ["was not reserved", 13, [14, reserve, "ὑπολείπω"]]

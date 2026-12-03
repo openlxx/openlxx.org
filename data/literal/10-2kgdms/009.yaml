@@ -239,13 +239,13 @@
     - ["is", 15]
     - ["to Saoul", [16, unrendered], 17]
     - ["and", 18]
-    - ["to his", [20, absorbed], 22]
-    - ["whole", 19]
+    - ["to his", 22]
+    - ["whole", [20, absorbed], 19]
     - ["house", 21]
     - ["I have given", 23]
     - ["to the son", 24, 25]
     - ["of your", 28]
-    - ["lord.", [26, absorbed], [27, lord]]
+    - ["lord.", [26, absorbed], 27]
 
 - verse: 10
   status: draft

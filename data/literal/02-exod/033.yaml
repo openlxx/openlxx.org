@@ -98,9 +98,9 @@
     - ["And", 1]
     - ["the people", 3, 4]
     - ["having heard", 2]
-    - ["the evil", 5, [7, attributive], 8]
-    - ["utterance", 6]
     - ["this", 9]
+    - ["evil", [5, absorbed], [7, attributive], 8]
+    - ["utterance", 6]
     - ["lamented", [10, lament, "καταπενθέω"]]
     - ["in", 11]
     - ["mournful [things].", [12, mournful, "πενθικός"]]
@@ -364,9 +364,9 @@
     - ["your", 25]
     - ["people", 24]
     - ["[is]"]
-    - ["the great", 26, [28, attributive], 29]
-    - ["nation", 27]
-    - ["this.", 30]
+    - ["this", 30]
+    - ["great", [26, absorbed], [28, attributive], 29]
+    - ["nation.", 27]
 
 - verse: 14
   status: draft

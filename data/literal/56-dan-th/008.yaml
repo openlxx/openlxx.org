@@ -8,8 +8,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["year", 2]
     - ["third", [3, third, "τρίτος"]]
+    - ["year", 2]
     - ["of the kingdom", 4, 5]
     - ["of Baltasar", [6, name, "Βαλτασάρ (II)"]]
     - ["the king", 7, 8]
@@ -241,9 +241,9 @@
     - ["the one", 3, 4]
     - ["of them", 5]
     - ["one", 8]
-    - ["horn", 7]
     - ["went forth", 6]
-    - ["strong,", 9]
+    - ["strong", 9]
+    - ["horn,", 7]
     - ["and", 10]
     - ["was magnified", [11, magnify, "μεγαλύνω"]]
     - ["excessively", 12]

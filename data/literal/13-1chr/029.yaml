@@ -69,7 +69,7 @@
     - ["stone,", 26]
     - ["and", 28]
     - ["Parian", [29, parian, "πάριος"]]
-    - ["many.", 30]
+    - ["much.", 30]
 
 - verse: 3
   status: draft
@@ -192,8 +192,8 @@
     - ["and", 24]
     - ["of iron", 25]
     - ["of talents", 26]
-    - ["thousands", [27, thousand, "χιλιάς"]]
-    - ["one hundred.", 28]
+    - ["one hundred", 28]
+    - ["thousands.", [27, thousand, "χιλιάς"]]
 
 - verse: 8
   status: draft
@@ -667,17 +667,17 @@
 - verse: 27
   status: draft
   literal:
-    - ["years", 1]
-    - ["forty,", 2]
+    - ["forty", 2]
+    - ["years,", 1]
     - ["in", 3]
     - ["Chebron", [4, name, "Χεβρών"]]
-    - ["years", 5]
-    - ["seven,", 6]
+    - ["seven", 6]
+    - ["years,", 5]
     - ["in", 7]
     - ["Ierousalem", [8, name, "Ἰερουσαλήμ"]]
-    - ["years", 9]
     - ["thirty", 10]
-    - ["three.", 11]
+    - ["three", 11]
+    - ["years.", 9]
 
 - verse: 28
   status: draft
