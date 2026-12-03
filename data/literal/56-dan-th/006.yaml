@@ -494,8 +494,8 @@
   literal:
     - ["And", 1]
     - ["in", 2]
-    - ["his", [3, infinitive], 5]
-    - ["drawing near", 4]
+    - ["his", 5]
+    - ["drawing near", [3, infinitive], 4]
     - ["to the pit", 6, [7, pit, "λάκκος"]]
     - ["he/she/it cried out", 8]
     - ["with strong", 10]

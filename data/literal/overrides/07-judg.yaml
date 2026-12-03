@@ -176,24 +176,6 @@
     - ["in", 10]
     - ["his", 13]
     - ["hand.", [11, absorbed], 12]
-- verse: "judg.1.9"
-  why: "Rule fault: the purpose infinitive τοῦ πολεμῆσαι after κατέβησαν was carried with the moved subject (\"the sons of Judah of battling went down\"), attaching it to the sons. A bare τοῦ after the verb is purpose, \"to battle\", as in 1:1."
-  literal:
-    - ["And", 1]
-    - ["after", [2, after]]
-    - ["these", 3]
-    - ["the sons", 5, 6]
-    - ["of Ioudas", 7]
-    - ["went down", 4]
-    - ["to battle", [8, infinitive], 9]
-    - ["to", [10, to]]
-    - ["the Chananaios", 11, [12, name, "Χαναναῖος"]]
-    - ["residing", [13, attributive], [14, reside, "κατοικέω"]]
-    - ["the hill country", 15, 16]
-    - ["and", 17]
-    - ["the south", 18, 19]
-    - ["and", 20]
-    - ["the lowland.", 21, [22, lowland, "πεδινός"]]
 - verse: "judg.2.20"
   why: "Rule fault: ὅσα ἐγκατέλιπον τὸ ἔθνος τοῦτο τὴν διαθήκην μου, a collective neuter subject after a plural verb (README: a collective can be the subject of a plural verb, but ἔθνος is not among them); the rules gave \"they forsook this nation\", the nation as the object. The nation forsook the covenant."
   literal:
@@ -674,9 +656,6 @@
 - word: "judg.8.24#20"
   after: "[were]"
   why: "ὅτι ἐνώτια χρυσᾶ αὐτοῖς: verbless."
-- word: "judg.8.24#24"
-  subject: "they"
-  why: "ὅτι Ἰσμαηλεῖται ἦσαν: \"they were Ishmaelites\"; without the pronoun the Ishmaelites read as existing."
 - word: "judg.8.27#13"
   tag: "N-DSF"
   english: "Ephratha"
@@ -752,35 +731,6 @@
     - ["to", [24, to]]
     - ["him", 25]
     - ["strongly.", [26, strongly, "ἰσχυρῶς"]]
-- verse: "judg.8.7"
-  why: "ἐν τῷ δοῦναι Κύριον τὸν Ζέβεε: Κύριον is the infinitive's subject, Zebah and Zalmunna its object; the rules gave \"in giving [the] Lord Zebah\", the Lord as the one given (rule fault: the gerund rule should take the accusative before an articular name object as the subject). Written as the gerund rule does it, \"in [the] Lord's giving\"."
-  literal:
-    - ["And", 1]
-    - ["Gedeon", 3]
-    - ["said,", 2]
-    - ["Because of", [4, because-of]]
-    - ["this", 5]
-    - ["in", 6]
-    - ["[the]"]
-    - ["lord's", 9]
-    - ["giving", [7, infinitive], 8]
-    - ["Zebee", [10, unrendered], [11, name, "Ζέβεε"]]
-    - ["and", 12]
-    - ["Selmana", [13, name, "Σελμανά"]]
-    - ["in", 14]
-    - ["my", 16]
-    - ["hand,", 15]
-    - ["and", 17]
-    - ["I", 18]
-    - ["will thresh", [19, thresh, "ἀλοάω"]]
-    - ["your", 22]
-    - ["fleshes", [20, absorbed], 21]
-    - ["in", 23]
-    - ["the thorns", 24, [25, thorn, "ἄκανθα"]]
-    - ["of the wilderness", 26, 27]
-    - ["and", 28]
-    - ["in", 29]
-    - ["the habarkenin.", 30, [31, habarkenin, "ἁβαρκηνείν"]]
 - verse: "judg.8.26"
   why: "ὁ σταθμὸς τῶν ἐνωτίων τῶν χρυσῶν ὧν ᾔτησεν χίλιοι καὶ πεντακόσιοι χρυσοῖ: the numerals are the predicate of ἐγένετο, not the subject of ᾔτησεν (Gideon asked); the rules gave \"which thousand and five hundred requested\", a wrong actor, and left τῶν χρυσῶν as \"of the golden\". ἃ ἦν after a neuter plural: \"were\", as the neuter plural rule renders it."
   literal:
@@ -2253,37 +2203,6 @@
 - word: "judg.16.30#40"
   sense: than
   why: "πλείους ἢ οὕς: \"more than whom\", after the comparative."
-- verse: "judg.19.27"
-  why: "ἐξῆλθεν τοῦ πορευθῆναι τὴν ὁδὸν αὐτοῦ: τὴν ὁδόν is the accusative of the way, not the infinitive's subject; πορεύομαι's (intransitive) field (added in Ezekiel) gave \"of his/its way's going\". Pinned as generated before (integration pass 2026-11-29); rule fault: an intransitive infinitive's accusative of the way."
-  literal:
-    - ["And", 1]
-    - ["her", 5]
-    - ["man", [3, absorbed], 4]
-    - ["stood up", 2]
-    - ["the morning", 6, 7]
-    - ["and", 8]
-    - ["opened", 9]
-    - ["the doors", 10, 11]
-    - ["of the house,", 12, 13]
-    - ["and", 14]
-    - ["went forth", 15]
-    - ["to go", [16, infinitive], 17]
-    - ["his/its", 20]
-    - ["way;", [18, absorbed], 19]
-    - ["and", 21]
-    - ["behold", [22, behold]]
-    - ["the woman", 23, 24]
-    - ["his", 27]
-    - ["concubine", [25, absorbed], [26, concubine, "παλλακή"]]
-    - ["having fallen", [28, fall, "πίπτω"]]
-    - ["beside", 29]
-    - ["the doors", 30, 31]
-    - ["of the house,", 32, 33]
-    - ["and", 34]
-    - ["her", 37]
-    - ["hands", [35, absorbed], 36]
-    - ["upon", 38]
-    - ["the porch.", 39, [40, porch, "πρόθυρον"]]
 - word: "judg.4.14#38"
   english: "him/it"
   why: "ὀπίσω αὐτοῦ: the nearest agreeing noun, τοῦ ὄρους, is not its referent; the open form."

@@ -1040,30 +1040,6 @@
 - word: "2kgdms.4.2#27"
   sense: because
   why: "ὅτι Βηρὼθ ἐλογίζετο: the reason the Beerothites count as Benjamin."
-- verse: "2kgdms.3.34"
-  why: "συνήχθη πᾶς ὁ λαὸς τοῦ κλαῦσαι αὐτόν: a purpose infinitive with its object, \"was gathered to weep him\"; the rule took αὐτόν as the subject of a gerund on λαός, \"the people of him weeping\" (inf-subject-by-rule), which is false."
-  literal:
-    - ["Your", 3]
-    - ["hands", [1, absorbed], 2]
-    - ["were not tied,", 4, [5, tie, "δέω"]]
-    - ["your", 8]
-    - ["feet", [6, absorbed], 7]
-    - ["not", 9]
-    - ["in", 10]
-    - ["shackles;", 11]
-    - ["he/she/it did not bring near", 12, [13, bring-near, "προσάγω"]]
-    - ["as", 14]
-    - ["Nabal,", [15, name, "Ναβάλ"]]
-    - ["in sight of", 16]
-    - ["sons", 17]
-    - ["of unrighteousness", 18]
-    - ["you fell.", [19, fall, "πίπτω"]]
-    - ["And", 20]
-    - ["all", 22]
-    - ["the people", 23, 24]
-    - ["was gathered", 21]
-    - ["to weep", [25, infinitive], [26, weep, "κλαίω"]]
-    - ["him.", 27]
 - verse: "2kgdms.4.4"
   why: "Verbless opening (\"And to Jonathan ... [was] son\"); πεπληγώς, the active perfect used intransitively, \"smitten [in] the feet\" (accusative of respect, as at 9:3), not \"having smitten the feet\"; ἐν τῷ ἐλθεῖν τὴν ἀγγελίαν Σαοὺλ καὶ Ἰωναθάν: the message is the gerund's subject and Saul and Jonathan its genitives, not \"the message of Saul's coming\"; σπεύδειν ... καὶ ἀναχωρεῖν share the article, \"his hastening and retreating\"; καὶ ἔπεσεν after the impersonal ἐγένετο takes its own open pronoun."
   literal:
@@ -1252,35 +1228,12 @@
     - ["people", [26, absorbed], 27]
     - ["upon", 29]
     - ["Israel,", [30, unrendered], 31]
-- verse: "2kgdms.7.10"
-  why: "τοῦ ταπεινῶσαι αὐτόν after υἱὸς ἀδικίας: αὐτόν is the object (\"to humble him\"), not the gerund's subject, and the infinitive goes with προσθήσει; οὐκέτι after οὐ is \"any longer\" (rule faults: inf-subject-by-rule after a noun, and οὐ ... οὐκέτι)."
-  literal:
-    - ["And", 1]
-    - ["I will put", [2, put, "τίθημι"]]
-    - ["place", 3]
-    - ["to my", 6]
-    - ["people", [4, absorbed], 5]
-    - ["to Israel", [7, unrendered], 8]
-    - ["and", 9]
-    - ["I will implant", [10, implant, "καταφυτεύω"]]
-    - ["him,", 11]
-    - ["and", 12]
-    - ["he/she/it will house", 13]
-    - ["according to", 14]
-    - ["himself", 15]
-    - ["and", 16]
-    - ["will not care for", 17, 18]
-    - ["any longer,", [19, any-longer]]
-    - ["and", 20]
-    - ["son", 24]
-    - ["of unrighteousness", 25]
-    - ["will not add", 21, [22, add, "προστίθημι"]]
-    - ["any longer", [23, any-longer]]
-    - ["to humble", [26, infinitive], [27, humble, "ταπεινόω"]]
-    - ["him", 28]
-    - ["just as", 29]
-    - ["from", 30]
-    - ["beginning,", 31]
+- word: "2kgdms.7.10#19"
+  sense: any-longer
+  why: "οὐκέτι: sense any-longer here, as the verse was reviewed when pinned."
+- word: "2kgdms.7.10#23"
+  sense: any-longer
+  why: "οὐκέτι: sense any-longer here, as the verse was reviewed when pinned."
 - verse: "2kgdms.8.4"
   why: "προκατελάβετο Δαυεὶδ τῶν αὐτοῦ: the partitive τῶν αὐτοῦ (\"of his [ones]\") belongs with the object, not with the moved subject (\"David of the of him overtook\")."
   literal:
@@ -1530,9 +1483,6 @@
 - word: "2kgdms.18.12#10"
   sense: weigh
   why: "ἵστημι ... χιλίους σίκλους ἀργυρίου: of money, to weigh."
-- word: "2kgdms.18.14#29"
-  english: "he"
-  why: "ἔτι αὐτοῦ ζῶντος: a genitive absolute with the pronoun before the participle, \"he further living\" (rule fault: the rule takes only pronoun after participle)."
 - word: "2kgdms.18.17#22"
   english: "him/it"
   why: "ἐπ’ αὐτόν: Absalom; the nearest thing (the ditch) gave \"it\"."

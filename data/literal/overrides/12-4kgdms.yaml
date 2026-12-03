@@ -83,27 +83,6 @@
 - word: "4kgdms.19.9#17"
   sense: messenger
   why: "ἀπέστειλεν ἀγγέλους: the king of Assyria's human messengers."
-- word: "4kgdms.19.11#14"
-  english: "them"
-  why: "Pinned verse; see the pin."
-- verse: "4kgdms.19.11"
-  why: "τοῦ ἀναθεματίσαι αὐτάς: αὐτάς (the lands) is the infinitive's object, \"to anathematize them\"; the rule took it as the subject, \"of their anathematizing\" (inf-subject-by-rule after a dative noun; a false actor)."
-  literal:
-    - ["Behold", [1, behold]]
-    - ["you", 2]
-    - ["heard", 3]
-    - ["all", 4]
-    - ["as many as", 5]
-    - ["kings", 7]
-    - ["of Assyrioi", [8, name, "Ἀσσύριος"]]
-    - ["made", 6]
-    - ["to all", 9]
-    - ["the lands,", 10, [11, land, "γῆ"]]
-    - ["to anathematize", [12, infinitive], [13, anathematize, "ἀναθεματίζω"]]
-    - ["them;", 14]
-    - ["and", 15]
-    - ["you", 16]
-    - ["will be delivered?", [17, deliver, "ῥύομαι"]]
 - word: "4kgdms.19.14#9"
   sense: messenger
   why: "ἐκ χειρὸς τῶν ἀγγέλων: the human messengers of 19:9."
@@ -697,28 +676,6 @@
 - word: "4kgdms.1.18a#17"
   english: "king"
   why: "βασιλέως in apposition to Jehoshaphat."
-- verse: "4kgdms.2.1"
-  why: "ἐν τῷ ἀνάγειν Κύριον τὸν Ἠλειού: Κύριον is the infinitive's subject and Elijah its object, \"in [the] Lord's leading up Elijah\"; the rules left \"in leading up [the] Lord Elijah\", which reads as the Lord being led up (rule fault: the gerund subject rule does not see an articular name as the second accusative)."
-  literal:
-    - ["And", 1]
-    - ["it came to be", 2]
-    - ["in", 3]
-    - ["[the]"]
-    - ["lord's", 6]
-    - ["leading up", [4, infinitive], [5, lead-up, "ἀνάγω"]]
-    - ["Eleiou", [7, unrendered], [8, name, "Ἠλειού"]]
-    - ["in", 9]
-    - ["commotion", [10, commotion, "συσσεισμός"]]
-    - ["as", 11]
-    - ["into", 12]
-    - ["the heaven,", 13, 14]
-    - ["and", 15]
-    - ["Eleiou", [17, name, "Ἠλειού"]]
-    - ["and", 18]
-    - ["Eleisaie", [19, name, "Ἐλεισαῖε"]]
-    - ["went", 16]
-    - ["out of", 20]
-    - ["Iericho.", 21]
 - word: "4kgdms.2.9#16"
   sense: prin-phrase
   why: "πρὶν ἢ ἀναλημφθῆναι: πρὶν ἤ is one conjunction, \"before\"; not \"before or\"."
@@ -1199,58 +1156,6 @@
     - ["stood", 51]
     - ["in", 55]
     - ["the covenant.", 56, 57]
-- verse: "4kgdms.23.16"
-  why: "ἐν τῷ ἑστάναι Ἰεροβοάμ: Jeroboam is the infinitive's subject (\"in Jeroboam's standing\", the gerund rule for an indeclinable name); the rules opened speech at the name (\"in standing, Jeroboam\"), as if the man of God addressed him (rule fault: a name after an articular infinitive is not speech)."
-  literal:
-    - ["And", 1]
-    - ["Iosias", 3]
-    - ["turned round", 2]
-    - ["and", 4]
-    - ["saw", 5]
-    - ["the graves", 6, 7]
-    - ["there", 8]
-    - ["in", 9]
-    - ["the city,", 10, 11]
-    - ["and", 12]
-    - ["sent", 13]
-    - ["and", 14]
-    - ["took", 15]
-    - ["the bones", 16, [17, bone, "ὀστέον"]]
-    - ["out of", 18]
-    - ["the graves", 19, [20, grave, "τάφος"]]
-    - ["and", 21]
-    - ["burned up", [22, burn-up, "κατακαίω"]]
-    - ["upon", 23]
-    - ["the altar,", 24, 25]
-    - ["and", 26]
-    - ["defiled", [27, defile, "μιαίνω"]]
-    - ["it", 28]
-    - ["according to", 29]
-    - ["the utterance", 30, 31]
-    - ["of [the] lord", 32]
-    - ["which", 33]
-    - ["the human", 35, 36]
-    - ["of God", [37, unrendered], 38]
-    - ["spoke", 34]
-    - ["in", 39]
-    - ["Ieroboam's", [42, name, "Ἰεροβοάμ"]]
-    - ["standing", [40, infinitive], 41]
-    - ["in", 43]
-    - ["the feast", 44, 45]
-    - ["upon", 46]
-    - ["the altar.", 47, 48]
-    - ["And", 49]
-    - ["having turned again", 50]
-    - ["he lifted", 51]
-    - ["his/its", 54]
-    - ["eyes", [52, absorbed], 53]
-    - ["upon", 55]
-    - ["the grave", 56, 57]
-    - ["of the human", 58, 59]
-    - ["of God", [60, unrendered], 61]
-    - ["having spoken", [62, attributive], 63]
-    - ["these", 66]
-    - ["words,", [64, absorbed], 65]
 - word: "4kgdms.23.19#19"
   sense: make-withdraw
   why: "ἀπέστησεν with an object (the houses): transitive, \"made withdraw\" (removed), as 23:27."

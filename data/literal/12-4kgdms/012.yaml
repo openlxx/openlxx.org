@@ -178,8 +178,8 @@
   literal:
     - ["And", 1]
     - ["the priests", 3, 4]
-    - ["agreed", [5, infinitive], [2, agree, "συμφωνέω"]]
-    - ["not", 6]
+    - ["agreed", [2, agree, "συμφωνέω"]]
+    - ["not", [5, infinitive], 6]
     - ["to take", 7]
     - ["silver", 8]
     - ["from", [9, from]]
@@ -290,7 +290,7 @@
     - ["and", 4]
     - ["to the quarriers", 5, [6, quarrier, "λατόμος"]]
     - ["of the stones,", 7, 8]
-    - ["of acquiring", [9, infinitive], [10, acquire, "κτάομαι"]]
+    - ["to acquire", [9, infinitive], [10, acquire, "κτάομαι"]]
     - ["trees", 11]
     - ["and", 12]
     - ["stones", 13]
@@ -305,7 +305,7 @@
     - ["was paid out", [24, pay-out, "ἐξοδιάζω"]]
     - ["upon", 25]
     - ["the house", 26, 27]
-    - ["of making strong.", [28, infinitive], [29, make-strong, "κραταιόω"]]
+    - ["to make strong.", [28, infinitive], [29, make-strong, "κραταιόω"]]
 
 - verse: 13
   status: draft

@@ -118,8 +118,8 @@
   literal:
     - ["And", 1]
     - ["in", 2]
-    - ["my", [3, infinitive], 5]
-    - ["being afflicted", 4]
+    - ["my", 5]
+    - ["being afflicted", [3, infinitive], 4]
     - ["I called upon", [6, call-upon, "ἐπικαλέω"]]
     - ["the lord,", 7, 8]
     - ["and", 9]

@@ -27,15 +27,6 @@
 - word: "lev.2.13#4"
   tag: "N-GSF"
   why: "δῶρον θυσίας ὑμῶν: gift of your sacrifice, a genitive singular."
-- word: "lev.2.1#25"
-  subject: "he/she/it"
-  why: "θυσία ἐστίν: θυσία is the predicate; \"sacrifice is\" reads as existence."
-- word: "lev.2.6#11"
-  subject: "he/she/it"
-  why: "θυσία ἐστὶν Κυρίῳ: θυσία is the predicate; \"sacrifice is to [the] Lord\" reads as existence."
-- word: "lev.2.15#12"
-  subject: "he/she/it"
-  why: "θυσία ἐστίν: θυσία is the predicate; \"sacrifice is\" reads as existence."
 # Leviticus 9-10
 - word: "lev.9.12#10"
   sense: also
@@ -546,9 +537,6 @@
     - ["concerning", 40]
     - ["sin", 41]
     - ["he/she/it is;", 42]
-- word: "lev.5.12#27"
-  subject: "he/she/it"
-  why: "ἁμαρτία ἐστίν: the noun is the predicate, \"he/she/it is sin\"; \"sin is\" read as existence. The anarthrous-predicate rule covers only neuter nouns."
 - verse: "lev.5.15"
   why: "περὶ οὗ ἐπλημμέλησεν: οὗ after περί is the relative, \"concerning which\", not the adverb \"where\" (rule fault, as 5:11). τιμῆς is the price, not honor."
   literal:
@@ -1246,9 +1234,6 @@
 - word: "lev.18.16#10"
   subject: "he/she/it"
   why: "ἀσχημοσύνη ἀδελφοῦ σού ἐστιν: the predicate, as 18:8."
-- word: "lev.18.17#30"
-  subject: "he/she/it"
-  why: "ἀσέβημά ἐστιν: the predicate; \"impiety is\" says that impiety exists."
 - word: "lev.18.20#15"
   english: "her"
   why: "πρὸς αὐτήν: the neighbor's woman, not the couch (κοίτην, a thing, gave \"it\")."
@@ -2299,9 +2284,6 @@
 - word: "lev.26.16#31"
   after: "[purpose]"
   why: "διὰ κενῆς: in vain, word for word \"through empty [purpose]\"; \"you will sow through empty\" does not read."
-- word: "lev.26.36#32"
-  english: "no one"
-  why: "οὐθενὸς διώκοντος: a genitive absolute, \"no one pursuing\"; the rule takes a subject only after its participle, so \"of no one pursuing\" read as a genitive."
 - word: "lev.26.37#10"
   english: "no one"
   why: "οὐθενὸς κατατρέχοντος: a genitive absolute, as 26:36."
@@ -2531,9 +2513,6 @@
     - ["in front of", 17]
     - ["you", 18]
     - ["by knife.", 19]
-- word: "lev.26.17#21"
-  helper: ""
-  why: "οὐθενὸς: helper \"\", as the verse was reviewed when pinned."
 - verse: "lev.26.33"
   why: "ἐξαναλώσει ὑμᾶς ἐπιπορευομένη ἡ μάχαιρα: the feminine participle agrees with μάχαιρα, the knife going about, not with ὑμᾶς; the subject moved without it (\"will utterly consume you going about\"). Rule fault: an anarthrous participle agreeing with a following subject is not moved with it. The rest as generated."
   literal:

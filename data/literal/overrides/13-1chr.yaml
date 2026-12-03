@@ -701,28 +701,6 @@
     - ["we did not seek", 15, 16]
     - ["in", 17]
     - ["decision.", 18]
-- verse: "1chr.15.26"
-  why: "ἐν τῷ κατισχῦσαι τὸν θεὸν τοὺς Λευείτας: God is the infinitive's subject, the Levites its object; the rules gave \"in God the Levites' making strong\", the Levites as subject (a wrong actor; rule fault: of two accusatives after a transitive infinitive the first is the subject)."
-  literal:
-    - ["And", 1]
-    - ["it came to be", 2]
-    - ["in", 3]
-    - ["God's", [4, infinitive], [6, unrendered], 7]
-    - ["making strong", [5, make-strong, "κατισχύω"]]
-    - ["the Leuitai", 8, 9]
-    - ["lifting", [10, lift, "αἴρω"]]
-    - ["the ark", 11, 12]
-    - ["of the covenant", 13, 14]
-    - ["of [the] lord,", 15]
-    - ["and", 16]
-    - ["they sacrificed", [17, sacrifice, "θύω"]]
-    - ["each", [18, each, "ἀνά"]]
-    - ["seven", 19]
-    - ["calves", [20, calf, "μόσχος"]]
-    - ["and", 21]
-    - ["each", [22, each, "ἀνά"]]
-    - ["seven", 23]
-    - ["rams.", [24, ram, "κριός"]]
 # 1 Chronicles 24-27
 - word: "1chr.24.1#6"
   tag: "N-ASM"
@@ -1792,19 +1770,12 @@
     - ["his/its", 11]
     - ["goodwill", [9, absorbed], 10]
     - ["will be gladdened.", [6, gladden, "εὐφραίνω"]]
-- verse: "1chr.16.21"
-  why: "οὐκ ἀφῆκεν ἄνδρα τοῦ δυναστεῦσαι αὐτούς: ἀφίημι here is \"allow\" (not \"forgive\"), and τοῦ + infinitive after the object is its complement, \"to hold sway [over] them\"; the rules gave \"did not forgive man of holding sway them\" (rule fault: τοῦ + infinitive after a verb's object)."
-  literal:
-    - ["He/she/it did not allow", 1, [2, allow]]
-    - ["man", 3]
-    - ["to hold sway", [4, infinitive], [5, hold-sway, "δυναστεύω"]]
-    - ["[over]"]
-    - ["them,", 6]
-    - ["and", 7]
-    - ["reproved", [8, reprove, "ἐλέγχω"]]
-    - ["concerning", 9]
-    - ["them", 10]
-    - ["kings", 11]
+- word: "1chr.16.21#2"
+  sense: allow
+  why: "ἀφῆκεν: sense allow here, as the verse was reviewed when pinned."
+- word: "1chr.16.21#5"
+  after: "[over]"
+  why: "δυναστεῦσαι: [over] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - verse: "1chr.16.29"
   why: "ἐν αὐλαῖς ἁγίαις αὐτοῦ: \"in courts holy of him\" (rule fault as 1chr.16.10: the attributive adjective between a noun and its possessive is not moved)."
   literal:
@@ -1893,32 +1864,6 @@
     - ["my", 28]
     - ["people", [26, absorbed], 27]
     - ["Israel,", 29]
-- verse: "1chr.17.9"
-  why: "καὶ οὐ προσθήσει ἀδικία τοῦ ταπεινῶσαι αὐτόν: αὐτόν is the object (\"to humble him\"), not the gerund's subject, and the infinitive goes with προσθήσει; the rules gave \"unrighteousness of his humbling will not add\" (as 2kgdms.7.10; rule fault: inf-subject-by-rule after a noun)."
-  literal:
-    - ["And", 1]
-    - ["I will put", [2, put, "τίθημι"]]
-    - ["place", 3]
-    - ["to my", 6]
-    - ["people", [4, absorbed], 5]
-    - ["Israel", 7]
-    - ["and", 8]
-    - ["I will implant", [9, implant, "καταφυτεύω"]]
-    - ["him,", 10]
-    - ["and", 11]
-    - ["he/she/it will house", 12]
-    - ["according to", 13]
-    - ["himself", 14]
-    - ["and", 15]
-    - ["will not care for", 16, 17]
-    - ["further,", 18]
-    - ["and", 19]
-    - ["unrighteousness", 22]
-    - ["will not add", 20, [21, add, "προστίθημι"]]
-    - ["to humble", [23, infinitive], [24, humble, "ταπεινόω"]]
-    - ["him", 25]
-    - ["just as", 26]
-    - ["of beginning.", 27]
 - word: "1chr.17.11#27"
   tag: "V-FAI-1S"
   why: "ἑτοιμάσω in the apodosis, joined to the future ἀναστήσω: future, not a subjunctive (as 2kgdms.7.12#26)."
@@ -2185,31 +2130,6 @@
     - ["and", 28]
     - ["they battled", 29]
     - ["him.", 30]
-- verse: "1chr.19.19"
-  why: "οὐκ ἠθέλησεν Σύρος τοῦ βοηθῆσαι Ἀμμών: the Syrian is the one who would help; the gerund rule made the indeclinable Ammon the infinitive's subject, \"did not want Ammon's helping\", a wrong actor, and left \"of\" before the verb (rule fault: τοῦ + infinitive after a verb of wanting is its complement; a name after a transitive infinitive is its object)."
-  literal:
-    - ["And", 1]
-    - ["servants", [3, servant, "παῖς"]]
-    - ["of Hadraazar", [4, name, "Ἁδραάζαρ"]]
-    - ["saw", 2]
-    - ["that", 5]
-    - ["they have stumbled", [6, stumble, "πταίω"]]
-    - ["from", 7]
-    - ["face", 8]
-    - ["of Israel,", 9]
-    - ["and", 10]
-    - ["arranged", [11, arrange, "διατίθημι"]]
-    - ["with", 12]
-    - ["Dauid", 13]
-    - ["and", 14]
-    - ["slaved", [15, slave, "δουλεύω"]]
-    - ["for him;", 16]
-    - ["and", 17]
-    - ["Syros", 20]
-    - ["did not want", 18, 19]
-    - ["to help", [21, infinitive], 22]
-    - ["Ammon", [23, name, "Ἀμμών"]]
-    - ["further.", 24]
 - word: "1chr.5.20#17"
   sense: because
   why: "ὅτι πρὸς τὸν θεὸν ἐβόησαν gives the reason they prevailed."

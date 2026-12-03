@@ -44,8 +44,8 @@
     - ["bones", [4, absorbed], [5, bone, "ὀστέον"]]
     - ["were made old", [3, make-old, "παλαιόω"]]
     - ["from", 7]
-    - ["my", [8, infinitive], 10]
-    - ["shouting", 9]
+    - ["my", 10]
+    - ["shouting", [8, infinitive], 9]
     - ["the whole", 12, 11]
     - ["day.", 13]
 
@@ -65,8 +65,8 @@
     - ["into", 12]
     - ["misery", [13, misery, "ταλαιπωρία"]]
     - ["in", 14]
-    - ["thorn's", [15, infinitive], [17, thorn, "ἄκανθα"]]
-    - ["being fixed in.", [16, fix-in, "ἐμπήγνυμι"]]
+    - ["thorn's", [17, thorn, "ἄκανθα"]]
+    - ["being fixed in.", [15, infinitive], [16, fix-in, "ἐμπήγνυμι"]]
     - ["Interlude.", [18, interlude, "διάψαλμα"]]
 
 - verse: 5

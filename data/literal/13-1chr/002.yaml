@@ -367,8 +367,8 @@
   literal:
     - ["And", 1]
     - ["after", [2, after]]
-    - ["Heseron's", [3, infinitive], [5, name, "Ἑσερών"]]
-    - ["dying", 4]
+    - ["Heseron's", [5, name, "Ἑσερών"]]
+    - ["dying", [3, infinitive], 4]
     - ["Chaleb", [7, name, "Χαλέβ"]]
     - ["came", 6]
     - ["into", 8]

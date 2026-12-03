@@ -138,8 +138,8 @@
   literal:
     - ["And", 1]
     - ["Amessaei", [3, name, "Ἀμεσσαεί"]]
-    - ["went", [4, infinitive], 2]
-    - ["to cry out", [5, cry-out, "βοάω"]]
+    - ["went", 2]
+    - ["to cry out", [4, infinitive], [5, cry-out, "βοάω"]]
     - ["Ioudas,", [6, unrendered], 7]
     - ["and", 8]
     - ["delayed", [9, delay, "χρονίζω"]]
@@ -278,7 +278,7 @@
     - ["held", 10]
     - ["the beard", 16, [17, beard, "πώγων"]]
     - ["of Amessaei", [18, name, "Ἀμεσσαεί"]]
-    - ["of kissing", [19, infinitive], [20, kiss, "καταφιλέω"]]
+    - ["to kiss", [19, infinitive], [20, kiss, "καταφιλέω"]]
     - ["him.", 21]
 
 - verse: 10

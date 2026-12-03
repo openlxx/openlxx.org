@@ -46,7 +46,7 @@
     - ["seed", 4]
     - ["of traders?", [5, trader, "μεταβόλος"]]
     - ["As", 6]
-    - ["of reaping", [7, reaping, "ἄμητος"]]
+    - ["reaping", [7, reaping, "ἄμητος"]]
     - ["being carried in", [8, carry-in, "εἰσφέρω"]]
     - ["the traders", 9, [10, trader, "μεταβόλος"]]
     - ["of the nations.", 11, 12]
@@ -108,10 +108,9 @@
     - ["insolence", [5, absorbed], [6, insolence, "ὕβρις"]]
     - ["from", 7]
     - ["beginning", 8]
-    - ["before", 9]
-    - ["or", 10]
-    - ["it", 12]
-    - ["to be handed over?", 11]
+    - ["before", 9, [10, prin-phrase]]
+    - ["its", 12]
+    - ["being handed over?", 11]
 
 - verse: 8
   status: draft

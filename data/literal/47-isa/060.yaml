@@ -317,8 +317,8 @@
   status: draft
   literal:
     - ["Because of", [1, because-of]]
-    - ["your", [2, infinitive], 4]
-    - ["being come to be", 3]
+    - ["your", 4]
+    - ["being come to be", [2, infinitive], 3]
     - ["forsaken", [5, forsake, "ἐγκαταλείπω"]]
     - ["and", 6]
     - ["hated,", [7, hate, "μισέω"]]

@@ -1605,28 +1605,9 @@
 - word: "jer.52.33#15"
   english: "his/its"
   why: "κατὰ πρόσωπον αὐτοῦ: before the king; \"its\" took ἄρτον; the open form (as 4 Kgdms 25:29)."
-- verse: "jer.51.29"
-  why: "λογισμὸς Κυρίου τοῦ θεῖναι τὴν γῆν ...: the subject moved before ἐξανέστη took the purpose infinitive along without its object, leaving \"got up upon Babylon the land of Babylon\" (rule fault: τοῦ + infinitive purpose, ursinia-vff.62). ἐπόνεσεν takes sense toil: the 3 Kgdms row's \"hurt in\" needs an object."
-  literal:
-    - ["The earth", 2, 3]
-    - ["quaked", 1]
-    - ["and", 4]
-    - ["toiled,", [5, toil, "πονέω"]]
-    - ["since", 6]
-    - ["calculation", [10, calculation, "λογισμός"]]
-    - ["of [the] lord", 11]
-    - ["got up", [7, get-up, "ἐξανίστημι"]]
-    - ["upon", 8]
-    - ["Babylon", [9, name, "Βαβυλών"]]
-    - ["to put", [12, infinitive], 13]
-    - ["the land", 14, [15, land]]
-    - ["of Babylon", 16]
-    - ["into", 17]
-    - ["obliteration", [18, obliteration, "ἀφανισμός"]]
-    - ["and", 19]
-    - ["not", 20]
-    - ["her", 22]
-    - ["to be inhabited.", [21, inhabit, "κατοικέω"]]
+- word: "jer.51.29#22"
+  english: "her"
+  why: "αὐτήν: \"her\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
 - verse: "jer.51.41"
   why: "πῶς ἑάλω καὶ ἐθηρεύθη τὸ καύχημα: the question inversion put \"he/she/it\" inside \"was caught\" (a lint error) though the boast is the subject of both verbs; Greek order kept."
   literal:
@@ -2024,31 +2005,6 @@
 - word: "jer.32.44#40"
   tag: "N-APF"
   why: "τὰς ἀποικίας αὐτῶν: accusative plural with its article."
-- verse: "jer.32.40"
-  why: "πρὸς τὸ μὴ ἀποστῆναι αὐτούς: the intransitive second aorist's accusative is its subject, \"their not withdrawing\"; the rules made it the object (\"withdrawing them\"), reversing who withdraws (rule fault, as .67 (5))."
-  literal:
-    - ["And", 1]
-    - ["I will arrange", 2]
-    - ["to them", 3]
-    - ["everlasting", 5]
-    - ["covenant,", 4]
-    - ["which", 6]
-    - ["I will not turn back at all", 7, 8, [9, turn-back, "ἀποστρέφω"]]
-    - ["at back", 10]
-    - ["of them;", 11]
-    - ["and", 12]
-    - ["my", 15]
-    - ["fear", [13, absorbed], 14]
-    - ["I will give", 16]
-    - ["into", 17]
-    - ["their", 20]
-    - ["heart", [18, absorbed], 19]
-    - ["to", [21, to]]
-    - ["their", 25]
-    - ["not", [22, infinitive], 23]
-    - ["withdrawing", 24]
-    - ["from", 26]
-    - ["me.", 27]
 - word: "jer.33.2#12"
   after: "[is]"
   why: "Κύριος ὄνομα αὐτῷ: verbless, unreadable without [is]."
@@ -2358,20 +2314,12 @@
     - ["into", 29]
     - ["darkness.", 30]
 # Jeremiah 18-21 (pins)
-- verse: "jer.18.7"
-  why: "πέρας as an adverb (\"finally\"); τοῦ ἐξᾶραι αὐτούς: αὐτούς is the object (God removes the nations), but inf-subject-by-rule made it the subject, \"of their uplifting\" (wrong actor; no data turns the rule off for one word, as Josh 9:15). ἐξαίρω remove: a people taken away."
-  literal:
-    - ["Finally", [1, finally]]
-    - ["I will speak", 2]
-    - ["upon", 3]
-    - ["nation", 4]
-    - ["or", 5]
-    - ["upon", 6]
-    - ["kingdom", 7]
-    - ["to remove", [8, infinitive], [9, remove, "ἐξαίρω"]]
-    - ["them", 10]
-    - ["and", 11]
-    - ["to destroy,", [12, infinitive], [13, destroy, "ἀπόλλυμι"]]
+- word: "jer.18.7#1"
+  sense: finally
+  why: "πέρας: sense finally here, as the verse was reviewed when pinned."
+- word: "jer.18.7#9"
+  sense: remove
+  why: "ἐξᾶραι: sense remove here, as the verse was reviewed when pinned."
 - verse: "jer.19.13"
   why: "οἶκοι Ἰερουσαλὴμ καὶ οἶκοι βασιλέων Ἰούδα ἔσονται: both houses are the subject; the rules split the members, made the second a predicate after the verb and gave \"they\" (\"houses of Jerusalem and they will be houses of kings\", false). Members joined by καί move together."
   literal:
@@ -2406,9 +2354,6 @@
     - ["libations", [36, libation, "σπονδή"]]
     - ["to foreign", 38]
     - ["gods.", 37]
-- word: "jer.20.1#15"
-  helper: ""
-  why: "τοῦ: helper \"\", as the verse was reviewed when pinned."
 - verse: "jer.20.3"
   why: "Οὐχὶ Πασχὼρ ἐκάλεσεν Κύριος τὸ ὄνομά σου ἀλλ’ ἢ Μέτοικον: the Lord names Pashhur; the Greek order with οὐχί \"No\" read \"No Pashhur called [the] Lord\" (Pashhur the actor, false). οὐχί \"not\" negates the name given; the subject Κύριος moves before the verb. αὐτῷ: Pashhur (named in the verse), not the trapdoor the rule found nearest."
   literal:
@@ -2832,23 +2777,6 @@
 - word: "jer.46.2#27"
   tag: "N-GSM"
   why: "ἐν τῷ ἔτει τῷ τετάρτῳ Ἰωακείμ: the year of Jehoiakim, genitive, as jer.36.1#6."
-- verse: "jer.46.13"
-  why: "τοῦ ἐλθεῖν τὸν βασιλέα Βαβυλῶνος τοῦ κόψαι γῆν Αἰγύπτου: the king is the subject of the gerund, the second τοῦ + infinitive its purpose; the rules gave \"of the king of Babylon of coming cutting to pieces land\" (rule fault ursinia-vff.66 (6)). Written as the gerund rule does it."
-  literal:
-    - ["Which", 1]
-    - ["[the]"]
-    - ["lord", 3]
-    - ["spoke", 2]
-    - ["in", 4]
-    - ["hand", 5]
-    - ["of Ieremias,", 6]
-    - ["of", [7, infinitive]]
-    - ["the king", 9, 10]
-    - ["of Babylon's", 11]
-    - ["coming", 8]
-    - ["to cut to pieces", [12, infinitive], [13, cut-to-pieces, "κόπτω"]]
-    - ["land", [14, land]]
-    - ["of Aigyptos.", 15]
 - verse: "jer.46.27"
   why: "οὐκ ἔσται ὁ παρενοχλῶν αὐτόν: existential, \"[there] will not be the one annoying him\"; moving the subject left αὐτόν after the verb, \"the [one] annoying will not be him\", which is false (rule fault ursinia-vff.63 (6), .70 (1))."
   literal:
@@ -3767,26 +3695,6 @@
     - ["cities", 22]
     - ["not", 23]
     - ["about to be resided;", [24, reside, "κατοικέω"]]
-- verse: "jer.22.16"
-  why: "οὐ τοῦτό ἐστιν τὸ μὴ γνῶναί σε ἐμέ;: σε is the infinitive's subject, ἐμέ its object, \"your not knowing me\"; the rules gave \"me to know you\", reversed (οὐ-question past a demonstrative, ursinia-vff.62 (3))."
-  literal:
-    - ["They did not know,", 1, 2]
-    - ["they did not judge", 3, [4, judge, "κρίνω"]]
-    - ["judgment", 5]
-    - ["to low", [6, low, "ταπεινός"]]
-    - ["not even", 7]
-    - ["judgment", 8]
-    - ["of needy;", [9, needy, "πένης"]]
-    - ["is", 12]
-    - ["this", 11]
-    - ["not", 10]
-    - ["your", 16]
-    - ["not", [13, infinitive], 14]
-    - ["knowing", 15]
-    - ["me,", 17]
-    - ["[the]"]
-    - ["lord", 19]
-    - ["says?", 18]
 - verse: "jer.22.24"
   why: "υἱὸς Ἰωακεὶμ βασιλεὺς Ἰούδα is Jeconiah's apposition and moves with him; left after γένηται it read as the predicate (\"come to be son of Jehoiakim\"); ἀποσφράγισμα is the predicate."
   literal:

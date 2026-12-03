@@ -158,8 +158,8 @@
     - ["Sousa", [6, name, "Σοῦσα"]]
     - ["having been put out", [7, put-out, "ἐκτίθημι"]]
     - ["on behalf of", [8, on-behalf-of]]
-    - ["their", [9, infinitive], 11]
-    - ["perishing", [10, perish]]
+    - ["their", 11]
+    - ["perishing", [9, infinitive], [10, perish]]
     - ["he/she/it gave", 12]
     - ["to him/it", 13]
     - ["to show", 14]
@@ -393,8 +393,8 @@
     - ["the law,", 37, 38]
     - ["if", [39, if]]
     - ["also", [40, also]]
-    - ["to perish", [41, perish]]
     - ["me", 42]
+    - ["to perish", [41, perish]]
     - ["he/she/it be.", 43]
 
 - verse: 17

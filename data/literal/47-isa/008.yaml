@@ -109,9 +109,9 @@
   status: draft
   literal:
     - ["Because of", [1, because-of]]
-    - ["this", [2, infinitive], 7]
+    - ["this", 7]
     - ["people's", [5, absorbed], 6]
-    - ["not", 3]
+    - ["not", [2, infinitive], 3]
     - ["wishing", [4, wish, "βούλομαι"]]
     - ["the water", 8, 9]
     - ["of Siloam", [10, unrendered], [11, name, "Σιλωάμ"]]

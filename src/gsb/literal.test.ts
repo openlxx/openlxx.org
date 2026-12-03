@@ -400,7 +400,7 @@ has("gen.38.28", "in her bearing");
 has("gen.25.24", "And the days of her bearing were filled");
 has("gen.39.15", "But in his hearing that");
 has("gen.41.32", "God will hurry to make it");
-has("gen.4.15", "of not taking him away all the [one] finding him");
+has("gen.4.15", "to Kain not to take him away all the [one] finding him");
 has("exod.20.20", "on account of testing you");
 // 4. The subject phrase moves whole.
 has("gen.32.4", "So your servant Iakob says");
@@ -572,7 +572,7 @@ has("gen.44.30", "out of the soul of this;");
 has("gen.48.6", "upon the lots of those");
 // Articular infinitives with words between the article and the infinitive.
 has("gen.35.17", "in her bearing severely");
-has("gen.47.29", "of not burying me");
+has("gen.47.29", "kindness and truth not to bury me");
 has("gen.39.23", "because of the lord's being with him");
 has("gen.39.9", "because of your being his woman");
 has("gen.42.16", "until your utterances' coming to be apparent");
@@ -857,7 +857,7 @@ has("nah.1.5", "from his/its face");
 has("gen.38.26", "did not give her Selom");
 has("1chr.2.4", "Thamar his bride");
 has("1kgdms.25.40", "spoke to her saying");
-has("1chr.21.15", "of destroying her/it utterly");
+has("1chr.21.15", "into Ierousalem to destroy her/it utterly");
 lacks("1chr.21.15", "of her destroying");
 // R6.1: a dative after an adjective (δεκτὸν αὐτῷ) is a person's, not the
 // thing the adjective is said of. R6.2: a victim's blood passes over the
@@ -960,6 +960,54 @@ has("2kgdms.21.2", "the Gabaoneitai are not sons of Israel");
 has("job.5.5", "will not be exempt");
 lacks("2chr.16.8", "were Libyes");
 lacks("lev.19.36", "will be weight-stones");
+// Round 8: infinitives and genitive absolutes
+has("ezek.18.23", "and him to live");
+has("3kgdms.2.1", "drew near him to die");
+has("deut.28.27", "so as not you to be able to be healed");
+has("isa.7.15", "before his knowing");
+has("isa.7.16", "before the little child's knowing good");
+has("josh.2.8", "before their lying down");
+has("4kgdms.6.32", "before the angel's coming");
+lacks("isa.8.4", "before or");
+has("josh.23.1", "after [the] lord's resting Israel");
+has("1kgdms.20.15", "in [the] lord's uplifting the enemies of Dauid");
+has("exod.16.8", "In [the] lord's giving to you");
+has("1chr.21.28", "in Dauid's seeing that");
+has("2kgdms.15.5", "in man's drawing near to worship him");
+has("judg.9.52", "the tower to set it ablaze");
+has("4kgdms.19.11", "to anathematize them");
+has("2kgdms.7.5", "house of my residing");
+has("judg.1.9", "went down to battle");
+has("ezek.44.11", "in front of the people to minister to them");
+lacks("ps.101.21", "shackled hearing");
+has("job.1.16", "Further this speaking");
+has("job.39.25", "But trumpet signifying");
+has("prov.28.1", "nothing pursuing");
+has("prov.3.28", "you being mighty");
+has("job.31.25", "my wealth having come to be many");
+has("job.41.25", "But he/it having been turned");
+has("dan.8.23", "their sins being filled");
+has("dan.8.1", "Baltasar reigning");
+has("hos.3.4", "not even altar being");
+has("zech.11.3", "Voice of wailing shepherds");
+lacks("exod.26.31", "fine linen twisted");
+has("eccl.9.17", "outcry of exercising authority");
+has("prov.22.16", "gives to rich");
+has("ezek.39.27", "my turning them back", "and my gathering them");
+has("2chr.16.7", "and your not relying upon");
+has("1kgdms.30.23", "and guarding us");
+has("dan-th.2.30", "on account of making known the interpretation");
+has("1chr.29.19", "and to bring upon end the furnishing");
+has("ezek.46.8", "in the [one] heading's entering");
+has("2chr.36.5c", "of his withdrawing");
+has("amos.4.12", "to call upon your God");
+has("ezek.16.59", "to transgress my covenant");
+has("2esd.11.6", "to hear prayer of");
+has("3kgdms.8.29", "your eyes' being opened into");
+has("ezek.29.9", "in place of your saying");
+has("ezek.20.12", "of their knowing");
+has("jer.2.7", "of your eating");
+has("dan-th.10.12", "your heart to comprehend");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

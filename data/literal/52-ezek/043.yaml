@@ -192,8 +192,8 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["their", [2, infinitive], 4]
-    - ["putting", 3]
+    - ["their", 4]
+    - ["putting", [2, infinitive], 3]
     - ["my", 7]
     - ["porch", [5, absorbed], [6, porch, "πρόθυρον"]]
     - ["in", 8]
@@ -497,7 +497,7 @@
     - ["day", 19]
     - ["of its", 21]
     - ["making,", [20, making, "ποίησις"]]
-    - ["of bringing up", [22, infinitive], 23]
+    - ["to bring up", [22, infinitive], 23]
     - ["upon", 24]
     - ["it", 25]
     - ["whole burnt offerings", 26]
@@ -599,8 +599,8 @@
   literal:
     - ["And", 1]
     - ["after", [2, after]]
-    - ["your", [3, infinitive], 5]
-    - ["completing", [4, complete, "συντελέω"]]
+    - ["your", 5]
+    - ["completing", [3, infinitive], [4, complete, "συντελέω"]]
     - ["the appeasement", 6, [7, appeasement, "ἐξιλασμός"]]
     - ["they will offer", [8, offer, "προσφέρω"]]
     - ["calf", 9]

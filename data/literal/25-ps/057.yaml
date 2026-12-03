@@ -132,9 +132,9 @@
   status: draft
   literal:
     - ["Before", 1]
-    - ["your", [2, infinitive], 6]
+    - ["your", 6]
     - ["thorns'", [4, absorbed], 5]
-    - ["comprehending", [3, comprehend, "συνίημι"]]
+    - ["comprehending", [2, infinitive], [3, comprehend, "συνίημι"]]
     - ["the bramble,", 7, [8, bramble, "ῥάμνος"]]
     - ["about", 9]
     - ["living,", 10]

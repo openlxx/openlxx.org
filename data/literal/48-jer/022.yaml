@@ -377,7 +377,7 @@
     - ["of needy;", [9, needy, "πένης"]]
     - ["is", 12]
     - ["this", 11]
-    - ["not", 10]
+    - ["not", 10, {cont: 12}]
     - ["your", 16]
     - ["not", [13, infinitive], 14]
     - ["knowing", 15]
@@ -414,7 +414,7 @@
     - ["and", 29]
     - ["into", 30]
     - ["killing", 31]
-    - ["of making.", [32, infinitive], 33]
+    - ["to make.", [32, infinitive], 33]
 
 - verse: 18
   status: draft

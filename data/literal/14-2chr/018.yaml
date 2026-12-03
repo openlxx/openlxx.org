@@ -623,7 +623,7 @@
     - ["inner room", 11]
     - ["out of", 12]
     - ["inner room", [13, inner-room, "ταμεῖον"]]
-    - ["of being hidden away.", [14, infinitive], [15, hide-away, "κατακρύπτω"]]
+    - ["to be hidden away.", [14, infinitive], [15, hide-away, "κατακρύπτω"]]
 
 - verse: 25
   status: draft
@@ -668,8 +668,8 @@
     - ["water", 17]
     - ["of affliction", 18]
     - ["until", 19]
-    - ["my", [20, infinitive], 22]
-    - ["turning again", 21]
+    - ["my", 22]
+    - ["turning again", [20, infinitive], 21]
     - ["in", 23]
     - ["peace.", 24]
 

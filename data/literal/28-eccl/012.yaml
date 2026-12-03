@@ -211,8 +211,8 @@
   status: draft
   literal:
     - ["Preacher", [2, preacher, "ἐκκλησιαστής"]]
-    - ["sought", [3, infinitive], 1]
-    - ["to find", 4]
+    - ["sought", 1]
+    - ["to find", [3, infinitive], 4]
     - ["words", 5]
     - ["of will", 6]
     - ["and", 7]

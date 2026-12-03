@@ -256,9 +256,9 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["all", [2, infinitive], 4]
+    - ["all", 4]
     - ["Israel's", 5]
-    - ["traveling together", [3, travel-together, "συμπορεύομαι"]]
+    - ["traveling together", [2, infinitive], [3, travel-together, "συμπορεύομαι"]]
     - ["to appear", [6, appear, "ὁράω"]]
     - ["in sight of", 7]
     - ["the lord your God,", 8, 9, 10, 11]
@@ -607,8 +607,8 @@
     - ["here", 26]
     - ["today", 27]
     - ["before", 28]
-    - ["my", [29, infinitive], 31]
-    - ["bringing", 30]
+    - ["my", 31]
+    - ["bringing", [29, infinitive], 30]
     - ["them", 32]
     - ["in", {cont: 30}]
     - ["into", 33]

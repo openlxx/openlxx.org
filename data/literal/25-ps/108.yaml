@@ -94,8 +94,8 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["his", [2, infinitive], 4]
-    - ["being judged", 3]
+    - ["his", 4]
+    - ["being judged", [2, infinitive], 3]
     - ["may he go forth", [5, go-forth, "ἐξέρχομαι"]]
     - ["sentenced,", [6, sentence, "καταδικάζω"]]
     - ["and", 7]
@@ -366,8 +366,8 @@
     - ["About", 1]
     - ["shadow", 2]
     - ["in", 3]
-    - ["its", [4, infinitive], 6]
-    - ["turning aside", [5, turn-aside, "ἐκκλίνω"]]
+    - ["its", 6]
+    - ["turning aside", [4, infinitive], [5, turn-aside, "ἐκκλίνω"]]
     - ["was taken away in turn,", [7, take-away-in-turn, "ἀνταναιρέω"]]
     - ["I was shaken off,", [8, shake-off, "ἐκτινάσσω"]]
     - ["about", 9]

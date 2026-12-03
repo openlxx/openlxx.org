@@ -37,8 +37,8 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["my", [2, infinitive], 4]
-    - ["shouting", [3, shout, "κράζω"]]
+    - ["my", 4]
+    - ["shouting", [2, infinitive], [3, shout, "κράζω"]]
     - ["to", [5, to]]
     - ["you", 6]
     - ["do not keep silent", 7, [8, keep-silent, "παρασιωπάω"]]
@@ -93,8 +93,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["our", [2, infinitive], 4]
-    - ["being afflicted", 3]
+    - ["our", 4]
+    - ["being afflicted", [2, infinitive], 3]
     - ["we will call upon", [5, call-upon, "ἐπικαλέω"]]
     - ["into", 6]
     - ["aid,", 7]
@@ -160,8 +160,8 @@
     - ["you", 6]
     - ["nourish,", [7, nourish, "τρέφω"]]
     - ["in", 8]
-    - ["your", [9, infinitive], 11]
-    - ["giving", 10]
+    - ["your", 11]
+    - ["giving", [9, infinitive], 10]
     - ["rain", 12]
     - ["to wildernesses", 13]
     - ["into", 14]

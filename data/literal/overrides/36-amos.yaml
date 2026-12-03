@@ -143,25 +143,12 @@
 - word: "amos.4.11#19"
   sense: thus
   why: "As 4:9."
-- verse: "amos.4.12"
-  why: "ἑτοιμάζου τοῦ ἐπικαλεῖσθαι τὸν θεόν σου: prepare to call upon your God; the rules read τὸν θεόν as the subject of the articular infinitive (\"your God's calling upon\"), which reverses who calls (rule fault: a middle infinitive with an accusative after it). ποιήσω is \"do\"."
-  literal:
-    - ["Because of", [1, because-of]]
-    - ["this", 2]
-    - ["so", 3]
-    - ["I will do", [4, do]]
-    - ["to you,", 5]
-    - ["Israel;", 6]
-    - ["except", 7]
-    - ["that", 8]
-    - ["so", 9]
-    - ["I will do", [10, do]]
-    - ["to you,", 11]
-    - ["prepare", [12, prepare, "ἑτοιμάζω"]]
-    - ["to call upon", [13, infinitive], 14]
-    - ["your", 17]
-    - ["God,", [15, absorbed], 16]
-    - ["Israel.", 18]
+- word: "amos.4.12#4"
+  sense: do
+  why: "ποιήσω: sense do here, as the verse was reviewed when pinned."
+- word: "amos.4.12#10"
+  sense: do
+  why: "ποιήσω: sense do here, as the verse was reviewed when pinned."
 - word: "amos.4.13#2"
   lemma: "στερεόω"
   tag: "V-PAP-NSM"
@@ -344,6 +331,9 @@
   why: "Its subject is πάντα τὰ ἔργα ὑμῶν after it."
 
 # Amos 9
+- word: "amos.8.11#20"
+  helper: "of"
+  why: "λιμὸν τοῦ ἀκοῦσαι λόγον Κυρίου: the famine is of hearing, beside λιμὸν ἄρτου \"famine of bread\"; not a purpose (\"to hear\")."
 - verse: "amos.9.5"
   why: "πάντες οἱ κατοικοῦντες αὐτήν: αὐτήν is the object of the participle (those dwelling in it); the rules moved it after \"will mourn\" (\"will mourn it\"; rule fault: an articular participle's object pronoun goes with the subject). συντέλεια αὐτῆς is the subject of ἀναβήσεται."
   literal:

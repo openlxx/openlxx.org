@@ -12,8 +12,8 @@
     - ["years", 3]
     - ["Ioas", [4, name, "Ἰωάς"]]
     - ["in", 5]
-    - ["his", [6, infinitive], 8]
-    - ["reigning,", 7]
+    - ["his", 8]
+    - ["reigning,", [6, infinitive], 7]
     - ["and", 9]
     - ["forty", 10]
     - ["years", 11]
@@ -125,7 +125,7 @@
     - ["did you not visit", 15, [16, visit, "ἐπισκέπτομαι"]]
     - ["concerning", 17]
     - ["the Leuitai", 18, [19, name, "Λευίτης"]]
-    - ["of carrying in", [20, infinitive], [21, carry-in, "εἰσφέρω"]]
+    - ["to carry in", [20, infinitive], [21, carry-in, "εἰσφέρω"]]
     - ["from", 22]
     - ["Ioudas", 23]
     - ["and", 24]
@@ -381,8 +381,8 @@
     - ["of thirty", 11]
     - ["years", 12]
     - ["in", 13]
-    - ["his", [14, infinitive], 16]
-    - ["expiring.", 15]
+    - ["his", 16]
+    - ["expiring.", [14, infinitive], 15]
 
 - verse: 16
   status: draft

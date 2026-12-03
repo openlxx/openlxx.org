@@ -13,8 +13,8 @@
     - ["in", 4]
     - ["Israel", 5]
     - ["after", [6, after]]
-    - ["Achaab's", [7, infinitive], [9, name, "Ἀχαάβ"]]
-    - ["dying.", 8]
+    - ["Achaab's", [9, name, "Ἀχαάβ"]]
+    - ["dying.", [7, infinitive], 8]
 
 - verse: 2
   status: draft
@@ -82,8 +82,8 @@
     - ["them,", 21]
     - ["If", 22]
     - ["beside", 23]
-    - ["God's", [24, infinitive], 27]
-    - ["not", 25]
+    - ["God's", 27]
+    - ["not", [24, infinitive], 25]
     - ["being", 26]
     - ["in", 28]
     - ["Israel", 29]
@@ -174,8 +174,8 @@
     - ["says,", 27]
     - ["If", 29]
     - ["beside", 30]
-    - ["God's", [31, infinitive], 34]
-    - ["not", 32]
+    - ["God's", 34]
+    - ["not", [31, infinitive], 32]
     - ["being", 33]
     - ["in", 35]
     - ["Israel", 36]

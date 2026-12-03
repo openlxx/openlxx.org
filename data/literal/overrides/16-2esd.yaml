@@ -180,11 +180,7 @@
   why: "Jeshua the high priest, son of Jozadak."
 - word: "2esd.22.27#13"
   sense: unrendered
-  english: ""
   why: "τοῦ ἐνέγκαι αὐτούς: τοῦ + infinitive of purpose after ἐζήτησαν (\"sought ... to carry them\"), not a gerund \"of carrying\" depending on τόποις (rule fault ursinia-vff.62 (4))."
-- word: "2esd.22.27#14"
-  english: "to carry"
-  why: "Purpose infinitive, see #13."
 - word: "2esd.22.29#4"
   sense: because
   why: "ὅτι gives the reason the singers came from the villages."
@@ -401,12 +397,6 @@
 - word: "2esd.20.29#1"
   tag: "V-IAI-3P"
   why: "ἐνίσχυον: the people of 20:28 are its subject, third plural (checked)."
-- word: "2esd.20.29#15"
-  english: ""
-  why: "Τοῦ πορεύεσθαι: the content of the oath (Swete's capital), \"To go\"; \"Of going\" does not read."
-- word: "2esd.20.29#16"
-  english: "To go"
-  why: "As word 15."
 - word: "2esd.20.29#21"
   english: "which"
   why: "ὃς ἐδόθη: the antecedent is νόμῳ, not θεοῦ; \"God who was given\" was false (rule fault: the relative takes the nearest person noun though a thing of its gender stands before it)."
@@ -1316,24 +1306,6 @@
     - ["from", 25]
     - ["assembly", 26]
     - ["of the exile.", 27, [28, exile, "ἀποικία"]]
-- verse: "2esd.10.19"
-  why: "τοῦ ἐξενέγκαι γυναῖκας αὐτῶν καὶ πλημμελείας κριόν: the purpose infinitive \"to bring forth their women\", then \"and of trespass ram\" (the guilt-offering ram); the rules made πλημμελείας the gerund's subject, \"of trespass's bringing forth ram\", false. Generated segments otherwise."
-  literal:
-    - ["and", 1]
-    - ["they gave", 2]
-    - ["their", 4]
-    - ["hand", 3]
-    - ["to bring forth", [5, infinitive], [6, bring-forth, "ἐκφέρω"]]
-    - ["their", 8]
-    - ["women", 7]
-    - ["and", 9]
-    - ["of trespass", [10, trespass, "πλημμέλεια"]]
-    - ["ram", [11, ram, "κριός"]]
-    - ["out of", 12]
-    - ["sheep", 13]
-    - ["concerning", 14]
-    - ["their", 16]
-    - ["trespassing;", [15, trespassing, "πλημμέλησις"]]
 - verse: "2esd.1.5"
   why: "ἀνέστησαν ἄρχοντες τῶν πατριῶν τῷ Ἰούδᾳ καὶ Βενιαμεὶν καὶ οἱ ἱερεῖς καὶ οἱ Λευεῖται: the whole list is the subject; the rules moved only \"rulers of the families\", leaving \"stood up to Judah and Benjamin and the priests and the Levites\", which makes the priests and Levites the ones stood up to (wrong actor; rule fault: the subject's dative of belonging τῷ Ἰούδᾳ breaks the καί-joined subject). πάντων ὧν: persons, \"whom\" (the relative's nearest noun is Λευεῖται)."
   literal:

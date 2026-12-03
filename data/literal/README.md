@@ -487,7 +487,7 @@ auxiliaries ("will", "was", "has", "let", "did").
   Ἰσαάκ). The one pronoun of a transitive infinitive, with no other
   accusative, is its subject after a preposition of time (ἐν, ἕως, πρό,
   μετά, ἅμα, μέχρι: ἕως τοῦ ἀποστεῖλαί σε "until your sending", ἐν τῷ τίκτειν
-  αὐτήν "in her bearing") or after a noun that is not a person (αἱ ἡμέραι τοῦ
+  αὐτήν "in her bearing") or after a noun of time or dwelling (αἱ ἡμέραι τοῦ
   τεκεῖν αὐτήν "the days of her bearing"), unless a third person pronoun
   repeats a finite verb of the same lemma earlier in the verse (εὐλόγησεν
   Ἰσαὰκ τὸν Ἰακὼβ ... ἐν τῷ εὐλογεῖν αὐτόν "in blessing him"); `check` warns
@@ -806,7 +806,7 @@ pins retired" block):
   coming to be apparent". Adverbs between the article and a pronoun subject
   go after the infinitive (ἐν τῷ σκληρῶς αὐτὴν τίκτειν "in her bearing
   severely"); after μή the pronoun of a transitive infinitive with no other
-  object is its object (τοῦ μή με θάψαι "of not burying me"). An accusative
+  object is its object (τοῦ μή με θάψαι "not to bury me"). An accusative
   after γίνομαι is its subject as after εἰμί, unless members joined by καί
   follow (τοῦ γενέσθαι φωνὰς θεοῦ καὶ χάλαζαν stays in order).
 - *Article + genitive demonstrative + noun:* the demonstrative after its
@@ -1353,6 +1353,97 @@ verbless, and always in brackets.
     αὐτὸν κατεπείγων "you will not be pressing him");
   - ἰδοὺ δύο γυναῖκες ἐκπορευόμεναι "behold two women going out": a
     participle after ἰδού's noun stays after it.
+
+**Added for the infinitive faults** (#72-#83 round 8; tests in the test
+file's "Round 8" block):
+- *Anarthrous infinitives* (R8.1): an accusative personal pronoun right after
+  an `intransitive: true` infinitive, or after a second aorist active
+  infinitive of a compound of ἵστημι (ἀποστῆναι, ἀναστῆναι: always
+  intransitive), is its subject and goes before it (καὶ ζῆν αὐτόν "and him to
+  live", ἤγγισαν αἱ ἡμέραι ... ἀποθανεῖν αὐτόν "drew near him to die"); so
+  is the pronoun after δύνασθαι before its own infinitive (ὥστε μὴ δύνασθαί
+  σε ἰαθῆναι "so as not you to be able to be healed"). A verb's particle
+  ("drew near") does not go after such a subject.
+- *πρίν (ἤ) and ἕως + infinitive* (R8.1): πρίν, with ἤ after it (sense
+  `prin-phrase`, unrendered and aligned with "before"), and an ἕως with no
+  article govern their infinitive as πρό τοῦ does: a gerund with its subject
+  as a possessive (πρὶν ἢ γνῶναι αὐτόν "before his knowing", πρὶν ἢ γνῶναι
+  τὸ παιδίον ἀγαθόν "before the little child's knowing good", πρὶν ἐλθεῖν τὸν
+  ἄγγελον "before the angel's coming", ἕως ἐλθεῖν εἰς Ζόγορα "until coming
+  into Zogora").
+- *A second infinitive sharing the article* (R8.3): an infinitive right
+  after καί or ἤ (or καὶ μή), with no verb, infinitive or sentence end since
+  the gerund before it, is a gerund too (ἐν τῷ ἀποστρέψαι με αὐτοὺς ... καὶ
+  συναγαγεῖν με αὐτούς "in my turning them back ... and my gathering them",
+  πρὶν ἢ γνῶναι αὐτὸν ἢ προελέσθαι "or preferring"); when the first gerund
+  has its own subject, a pronoun after the second is its object unless it
+  repeats that subject (καὶ φυλάξαι ἡμᾶς "and guarding us").
+- *The subject of an articular infinitive* (R8.1, R8.3): besides the rules
+  above, after a preposition κύριος or θεός followed by a name (with or
+  without its article) or by an article of another number is the subject,
+  the name or the article's phrase the object (μετὰ τὸ καταπαῦσαι Κύριον τὸν
+  Ἰσραήλ "after [the] lord's resting Israel", ἐν τῷ ἐξαίρειν Κύριον τοὺς
+  ἐχθρούς "in [the] lord's uplifting the enemies"); after a preposition of
+  time or cause κύριος or θεός before a dative (ἐν τῷ διδόναι Κύριον ὑμῖν
+  "in [the] lord's giving to you"), and a person before ὅτι (ἐν τῷ ἰδεῖν τὸν
+  Δαυεὶδ ὅτι "in Dauid's seeing that"), is the subject; a first or second
+  person pronoun before another accusative is the subject after any article
+  (τοῦ φαγεῖν ὑμᾶς τοὺς καρπούς "of your eating the fruits", τὸ καταλιπεῖν σε
+  ἐμέ "your leaving me"), and any pronoun before ὅτι/διότι or speech (τοῦ
+  γνῶναι αὐτοὺς διότι "of their knowing that", ἀντὶ τοῦ λέγειν σε Οἱ ποταμοί
+  "in place of your saying, The rivers"). Not: ὁδός, the way gone (τοῦ
+  πορευθῆναι τὴν ὁδὸν αὐτοῦ "to go his way"); an accusative past a comma; a
+  genitive noun after the object of a verb taking the genitive (only a
+  pronoun is that object: ἀκοῦσαι προσευχὴν δούλου σου "to hear prayer of
+  your bondman"); an indeclinable name after a bare τοῦ (a purpose, not
+  after a preposition or a noun of time: οὐκ ἠθέλησεν Σύρος τοῦ βοηθῆσαι
+  Ἀμμών "to help Ammon"). The one pronoun is the subject after a noun only
+  for a noun of time or dwelling (οἶκον τοῦ κατοικῆσαί με "house of my
+  residing"). The subject phrase stops before an anarthrous participle, the
+  article of another τοῦ + infinitive, and καί + a genitive after an
+  accusative head (ἐν τῷ ἐγγίζειν ἄνδρα τοῦ προσκυνῆσαι αὐτῷ "in man's
+  drawing near to worship him"). A participle subject takes the "'s" too
+  ("the [one] heading's entering"). The subject goes before the infinitive's
+  silent article, which stays aligned with "giving".
+- *Words between the article and its infinitive*: a transitive infinitive's
+  thing (no person, name or pronoun) between them is its object, after it
+  (ἕνεκεν τοῦ τὴν σύγκρισιν γνωρίσαι "on account of making known the
+  interpretation", πρὸ τοῦ τὴν γῆν ποιῆσαι "before making the earth"), and a
+  pronoun after the infinitive is then its subject (ἀντὶ τοῦ ὀνειδισμὸν
+  ἐθνῶν ἐνέγκαι ὑμᾶς "of your carrying"); a bare τοῦ before a prepositional
+  phrase governs the infinitive after it (καὶ τοῦ ἐπὶ τέλος ἀγαγεῖν "and to
+  bring upon end").
+- *τοῦ + infinitive after a noun is a purpose* (R8.4): "to X", not "of
+  X-ing", after any noun but a noun of time (στήσονται ἐναντίον τοῦ λαοῦ τοῦ
+  λειτουργεῖν αὐτοῖς "to minister to them", ἔδωκα τὴν καρδίαν μου τοῦ
+  ἐκζητῆσαι "to seek out", ἐπὶ τὴν θύραν τοῦ πύργου τοῦ ἐμπρῆσαι αὐτόν "to
+  set it ablaze"; καιρὸς τοῦ περιλαβεῖν "season of embracing" keeps "of").
+  A gerund only right after a preposition, not after its object (ἐπὶ
+  Ἰερουσαλὴμ τοῦ βαλεῖν χάρακα "to cast palisade"). Where the noun's own
+  genitive is meant, `helper: "of"` on the article gives "of" and a gerund
+  (τὸ ξύλον τοῦ εἰδέναι "the tree of knowing", λιμὸν τοῦ ἀκοῦσαι).
+- *Genitive absolutes* (R8.5): the subject may stand before its participle,
+  past δέ or μή: a pronoun, a demonstrative or μηδείς unless a governing word
+  stands before it (ἔτι τούτου λαλοῦντος "Further this speaking", Φεύγει
+  ἀσεβὴς μηδενὸς διώκοντος "nothing pursuing"); a noun phrase only at a
+  clause's start, after punctuation, a conjunction (not καί/ἤ after a
+  genitive), a subordinator or a finite verb taking no genitive (σάλπιγγος δὲ
+  σημαινούσης "But trumpet signifying", τοῦ βασιλέως ἐπιτάξαντος); never a
+  time genitive (Ἔτους δευτέρου βασιλεύοντος). With εἰμί/γίνομαι an adjective
+  first is the predicate, after the participle (δυνατοῦ σου ὄντος "you being
+  mighty", πολλοῦ πλούτου μου γενομένου "my wealth having come to be many").
+  After its participle the subject may be the pronoun the rules took as the
+  next noun's possessive (στραφέντος δὲ αὐτοῦ φόβος "But he/it having been
+  turned, fear"), an anarthrous noun (τελευτήσαντος ἀνδρὸς δικαίου), a noun
+  of another gender where the participle's form is both (οὐδὲ ὄντος
+  θυσιαστηρίου), or after a time genitive an indeclinable name (Ἔτους
+  τρίτου βασιλεύοντος Βαλτασάρ "Baltasar reigning"). A possessive in the
+  subject stays a possessive (πληρουμένων τῶν ἁμαρτιῶν αὐτῶν "their sins
+  being filled"). Not a genitive absolute: a participle right after a
+  nominative noun opening its clause (φωνὴ θρηνούντων ποιμένων "Voice of
+  wailing shepherds"). A participle's or adjective's own `genitive:` or
+  `dative:` field is never its own case helper (ἐξουσιαζόντων "of
+  exercising authority", δίδωσιν πλουσίῳ "gives to rich").
 
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and

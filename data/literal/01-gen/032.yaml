@@ -441,8 +441,8 @@
     - ["speak", [24, speak, "λαλέω"]]
     - ["to Esau", [25, unrendered], 26]
     - ["in", 27]
-    - ["your", [28, infinitive], 30]
-    - ["finding", 29]
+    - ["your", 30]
+    - ["finding", [28, infinitive], 29]
     - ["him,", 31]
 
 - verse: 20
@@ -566,8 +566,8 @@
     - ["of the thigh", 19, [20, thigh, "μηρός"]]
     - ["of Iakob", 21]
     - ["in", 22]
-    - ["his", [23, infinitive], 25]
-    - ["wrestling", [24, wrestle, "παλαίω"]]
+    - ["his", 25]
+    - ["wrestling", [23, infinitive], [24, wrestle, "παλαίω"]]
     - ["with", 26]
     - ["him;", 27]
 

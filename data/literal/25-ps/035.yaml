@@ -17,8 +17,8 @@
   status: draft
   literal:
     - ["The lawbreaking", 2, [3, lawbreaking, "παράνομος"]]
-    - ["affirms", [4, infinitive], 1]
-    - ["to sin", 5]
+    - ["affirms", 1]
+    - ["to sin", [4, infinitive], 5]
     - ["in", 6]
     - ["himself/itself,", 7]
     - ["[there]"]

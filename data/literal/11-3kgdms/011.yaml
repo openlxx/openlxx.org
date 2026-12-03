@@ -73,8 +73,8 @@
     - ["into", 28]
     - ["them", 29]
     - ["Salomon", [31, name, "Σαλωμών"]]
-    - ["was glued", [32, infinitive], 30]
-    - ["to love.", [33, love, "ἀγαπάω"]]
+    - ["was glued", 30]
+    - ["to love.", [32, infinitive], [33, love, "ἀγαπάω"]]
 
 - verse: 4
   status: draft
@@ -197,7 +197,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["having commanded", [2, command, "ἐντέλλομαι"]]
+    - ["to having commanded", [2, command, "ἐντέλλομαι"]]
     - ["him", 3]
     - ["on behalf of", [4, on-behalf-of]]
     - ["this", 7]
@@ -812,7 +812,7 @@
     - ["in", 29]
     - ["my", 32]
     - ["ways", [30, absorbed], 31]
-    - ["of making", [33, infinitive], 34]
+    - ["to make", [33, infinitive], 34]
     - ["the upright", 35, [36, upright, "εὐθής"]]
     - ["in sight of", 37]
     - ["me", 38]

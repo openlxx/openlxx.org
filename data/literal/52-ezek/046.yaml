@@ -171,8 +171,8 @@
   literal:
     - ["And", 1]
     - ["in", 2]
-    - ["the [one] heading", [3, infinitive], 5, [6, head, "ἀφηγέομαι"]]
-    - ["entering,", [4, enter, "εἰσπορεύομαι"]]
+    - ["the [one] heading's", 5, [6, head, "ἀφηγέομαι"]]
+    - ["entering,", [3, infinitive], [4, enter, "εἰσπορεύομαι"]]
     - ["according to", 7]
     - ["the way", 8, 9]
     - ["of the ailam", 10, [11, ailam, "αἰλάμ"]]
@@ -244,15 +244,15 @@
     - ["in [the] midst", 4, [5, midst]]
     - ["of them", 6]
     - ["in", 7]
-    - ["their", [8, infinitive], 10]
-    - ["entering", [9, enter, "εἰσπορεύομαι"]]
+    - ["their", 10]
+    - ["entering", [8, infinitive], [9, enter, "εἰσπορεύομαι"]]
     - ["will go in", 11]
     - ["with", 12]
     - ["them,", 13]
     - ["and", 14]
     - ["in", 15]
-    - ["their", [16, infinitive], 18]
-    - ["going out", 17]
+    - ["their", 18]
+    - ["going out", [16, infinitive], 17]
     - ["he/she/it will go forth.", 19]
 
 - verse: 11
@@ -320,8 +320,8 @@
     - ["will shut", 41]
     - ["the doors", 42, 43]
     - ["after", [44, after]]
-    - ["his/its", [45, infinitive], 47]
-    - ["going forth.", 46]
+    - ["his/its", 47]
+    - ["going forth.", [45, infinitive], 46]
 
 - verse: 13
   status: draft

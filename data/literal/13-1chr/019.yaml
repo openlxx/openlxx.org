@@ -46,7 +46,7 @@
     - ["he/she/it sent", 19]
     - ["messengers", [20, messenger]]
     - ["of Dauid", 21]
-    - ["of comforting", [22, infinitive], 23]
+    - ["to comfort", [22, infinitive], 23]
     - ["him", 24]
     - ["concerning", 25]
     - ["his", 28]
@@ -59,7 +59,7 @@
     - ["land", [34, land]]
     - ["of sons", 35]
     - ["of Ammon", [36, name, "Ἀμμών"]]
-    - ["of comforting", [37, infinitive], 38]
+    - ["to comfort", [37, infinitive], 38]
     - ["him.", 39]
 
 - verse: 3
@@ -138,9 +138,9 @@
     - ["in", 23]
     - ["Iericho", 24]
     - ["until", 25]
-    - ["your", [26, infinitive], 30]
+    - ["your", 30]
     - ["beards'", [28, absorbed], [29, beard, "πώγων"]]
-    - ["rising,", [27, rise, "ἀνατέλλω"]]
+    - ["rising,", [26, infinitive], [27, rise, "ἀνατέλλω"]]
     - ["and", 31]
     - ["bend back.", [32, bend-back, "ἀνακάμπτω"]]
 
@@ -164,7 +164,7 @@
     - ["thousand", 17]
     - ["talents", 18]
     - ["of silver", 19]
-    - ["of hiring", [20, infinitive], 21]
+    - ["to hire", [20, infinitive], 21]
     - ["to themselves", 22]
     - ["out of", 23]
     - ["Syria", 24]

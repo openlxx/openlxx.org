@@ -205,12 +205,12 @@
     - ["with", 23]
     - ["the king", 24, 25]
     - ["in", 26]
-    - ["his", [27, infinitive], 29]
-    - ["going out", 28]
+    - ["his", 29]
+    - ["going out", [27, infinitive], 28]
     - ["and", 30]
     - ["in", 31]
-    - ["his", [32, infinitive], 34]
-    - ["entering.", [33, enter, "εἰσπορεύομαι"]]
+    - ["his", 34]
+    - ["entering.", [32, infinitive], [33, enter, "εἰσπορεύομαι"]]
 
 - verse: 9
   status: draft
@@ -435,7 +435,7 @@
     - ["and", 13]
     - ["between", 14, 15]
     - ["the people", 16, 17]
-    - ["of being", [18, infinitive], 19]
+    - ["to be", [18, infinitive], 19]
     - ["into", 20]
     - ["people", 21]
     - ["to the lord,", 22, 23]

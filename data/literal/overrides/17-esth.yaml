@@ -50,36 +50,6 @@
 - word: "esth.3.13a#27"
   subject: ""
   why: "Βασιλεὺς μέγας Ἀρταξέρξης ... τάδε γράφει: the king named at the start of the letter is the subject of γράφει."
-- verse: "esth.3.13c"
-  why: "πυθομένου δέ μου τῶν συμβούλων: a genitive absolute whose participle takes the genitive object τῶν συμβούλων (πυνθάνομαι, genitive \"of\"); the rules read the counselors into the subject, \"But I the counselors having inquired\", making I the counselors (a false apposition; rule fault: a genitive absolute should leave the genitive object of a verb with a (genitive ...) field). Otherwise as generated."
-  literal:
-    - ["But", 2]
-    - ["I", 3]
-    - ["having inquired", [1, inquire, "πυνθάνομαι"]]
-    - ["of the counselors", 4, [5, counselor, "σύμβουλος"]]
-    - ["how", 6]
-    - ["this", [7, unrendered], 9]
-    - ["would be brought", [8, bring, "ἄγω"]]
-    - ["upon", 10]
-    - ["boundary,", 11]
-    - ["to sobriety", [12, sobriety, "σωφροσύνη"]]
-    - ["beside", 13]
-    - ["us", 14]
-    - ["having excelled", [15, excel, "διαφέρω"]]
-    - ["and", 16]
-    - ["in", 17]
-    - ["the benevolence", 18, [19, benevolence, "εὔνοια"]]
-    - ["unchangingly", [20, unchangingly, "ἀπαραλλάκτως"]]
-    - ["and", 21]
-    - ["to firm", 22]
-    - ["faith", 23]
-    - ["designated", [24, designate, "ἀποδείκνυμι"]]
-    - ["and", 25]
-    - ["second", 26]
-    - ["of the kingdoms", 27, [28, kingdom, "βασιλεία"]]
-    - ["privilege", [29, privilege, "γέρας"]]
-    - ["having carried off", [30, carry-off, "ἀποφέρω"]]
-    - ["Haman", [31, name, "Ἁμάν"]]
 - verse: "esth.3.13d"
   why: "Haman (end of B:3) is the subject of ἐπέδειξεν, so no pronoun. ταῖς κατὰ τὴν οἰκουμένην φυλαῖς gave \"the [ones] according to the inhabited earth to tribes\" (attributive phrase between article and noun, ursinia-vff.67 (6)); τά τε τῶν βασιλέων ... προστάγματα \"the [things] of the kings ... ordinances\" (ursinia-vff.63); and πρὸς τὸ μὴ κατατίθεσθαι τὴν ὑφ’ ἡμῶν κατευθυνομένην ἀμέμπτως συναρχίαν made ὑφ’ ἡμῶν the gerund's subject, \"by us' not putting down\", a false actor: the joint rule directed by us is the infinitive's object. Written by the rules."
   literal:
@@ -249,30 +219,9 @@
 - word: "esth.1.9#15"
   after: "[was]"
   why: "ὅπου ὁ βασιλεὺς Ἀρταξέρξης: a verbless clause, \"where the king Artaxerxes\" does not read."
-- verse: "esth.1.11"
-  why: "βασιλεύειν αὐτήν: the accusative is the infinitive's subject (βασιλεύω takes a genitive, never an accusative object), \"her to reign\", not \"to reign her\". ὅτι καλὴ ἦν gives the reason, \"because she was good\" (predicate after εἰμί, rule 2a). The rest as generated."
-  literal:
-    - ["to bring in", 1]
-    - ["the queen", 2, [3, queen, "βασίλισσα"]]
-    - ["to", [4, to]]
-    - ["him,", 5]
-    - ["her", 7]
-    - ["to reign", 6]
-    - ["and", 8]
-    - ["to put around", [9, put-around, "περιτίθημι"]]
-    - ["to her", 10]
-    - ["the diadem", 11, [12, diadem, "διάδημα"]]
-    - ["and", 13]
-    - ["to show", 14]
-    - ["her", 15]
-    - ["to the rulers", 16, 17]
-    - ["and", 18]
-    - ["to the nations", 19, 20]
-    - ["her", 23]
-    - ["beauty;", [21, absorbed], [22, beauty, "κάλλος"]]
-    - ["because", [24, because]]
-    - ["she was", 26]
-    - ["good.", 25]
+- word: "esth.1.11#24"
+  sense: because
+  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - word: "esth.1.15#10"
   english: "to Astin"
   why: "ποιῆσαι Ἀστὶν τῇ βασιλίσσῃ: the name in the dative of its apposition, \"to do to Vashti the queen\"; the rules gave \"to make Vashti to the queen\", a wrong object."

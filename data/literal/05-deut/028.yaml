@@ -103,15 +103,15 @@
     - ["[are]"]
     - ["you", 2]
     - ["in", 3]
-    - ["your", [4, infinitive], 6]
-    - ["entering,", [5, enter, "εἰσπορεύομαι"]]
+    - ["your", 6]
+    - ["entering,", [4, infinitive], [5, enter, "εἰσπορεύομαι"]]
     - ["and", 7]
     - ["blessed", 8]
     - ["[are]"]
     - ["you", 9]
     - ["in", 10]
-    - ["your", [11, infinitive], 13]
-    - ["going out.", 12]
+    - ["your", 13]
+    - ["going out.", [11, infinitive], 12]
 
 - verse: 7
   status: draft
@@ -413,15 +413,15 @@
     - ["[are]"]
     - ["you", 2]
     - ["in", 3]
-    - ["your", [4, infinitive], 6]
-    - ["going out,", 5]
+    - ["your", 6]
+    - ["going out,", [4, infinitive], 5]
     - ["and", 7]
     - ["cursed", 8]
     - ["[are]"]
     - ["you", 9]
     - ["in", 10]
-    - ["your", [11, infinitive], 13]
-    - ["entering.", [12, enter, "εἰσπορεύομαι"]]
+    - ["your", 13]
+    - ["entering.", [11, infinitive], [12, enter, "εἰσπορεύομαι"]]
 
 - verse: 20
   status: draft
@@ -630,8 +630,8 @@
     - ["with rash,", [13, rash, "κνήφη"]]
     - ["so as", 14]
     - ["not", 15]
-    - ["to be able", 16]
     - ["you", 17]
+    - ["to be able", 16]
     - ["to be healed.", 18]
 
 - verse: 28
@@ -796,8 +796,8 @@
     - ["the shins,", 12, [13, shin, "κνήμη"]]
     - ["so as", 14]
     - ["not", 15]
-    - ["to be able", 16]
     - ["you", 17]
+    - ["to be able", 16]
     - ["to be healed,", 18]
     - ["from", 19]
     - ["track", [20, track, "ἴχνος"]]

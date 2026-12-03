@@ -344,8 +344,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["the ungodly's", [2, infinitive], 4, 5]
-    - ["acting haughtily", [3, act-haughtily, "ὑπερηφανεύομαι"]]
+    - ["the ungodly's", 4, 5]
+    - ["acting haughtily", [2, infinitive], [3, act-haughtily, "ὑπερηφανεύομαι"]]
     - ["the poor", 7, 8]
     - ["is set on fire;", [6, set-on-fire, "ἐμπυρίζω"]]
     - ["they are seized", [9, seize, "συλλαμβάνω"]]
@@ -506,8 +506,8 @@
     - ["he/she/it turned back", 10]
     - ["his", 13]
     - ["face", [11, absorbed], 12]
-    - ["of not", [14, infinitive], 15]
-    - ["seeing", 16]
+    - ["not", [14, infinitive], 15]
+    - ["to see", 16]
     - ["into", 17]
     - ["end.", 18]
 

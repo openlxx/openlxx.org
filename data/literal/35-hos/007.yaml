@@ -8,8 +8,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["my", [2, infinitive], 4]
-    - ["healing", 3]
+    - ["my", 4]
+    - ["healing", [2, infinitive], 3]
     - ["Israel.", [5, unrendered], 6]
     - ["And", 7]
     - ["the unrighteousness", 9, 10]
@@ -86,8 +86,8 @@
     - ["batch", [13, batch, "φύρασις"]]
     - ["of fat,", [14, fat, "στέαρ"]]
     - ["until", 15]
-    - ["its", [16, infinitive], 18]
-    - ["being fermented.", [17, ferment, "ζυμόω"]]
+    - ["its", 18]
+    - ["being fermented.", [16, infinitive], [17, ferment, "ζυμόω"]]
 
 - verse: 5
   status: draft
@@ -116,8 +116,8 @@
     - ["their", 7]
     - ["hearts,", [5, absorbed], 6]
     - ["in", 8]
-    - ["their", [9, infinitive], 11]
-    - ["dashing down", [10, dash-down, "καταράσσω"]]
+    - ["their", 11]
+    - ["dashing down", [9, infinitive], [10, dash-down, "καταράσσω"]]
     - ["the whole", 13, 12]
     - ["night", 14]
     - ["of sleep", 15]

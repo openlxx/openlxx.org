@@ -373,7 +373,7 @@
     - ["and", 5]
     - ["to the way", 6, 7]
     - ["of Aigyptos", 8]
-    - ["of drinking", [9, infinitive], 10]
+    - ["to drink", [9, infinitive], 10]
     - ["water", 11]
     - ["of Geon?", [12, name, "Γηών"]]
     - ["And", 13]
@@ -383,7 +383,7 @@
     - ["and", 16]
     - ["to the way", 17, 18]
     - ["of Assyrioi", [19, name, "Ἀσσύριος"]]
-    - ["of drinking", [20, infinitive], 21]
+    - ["to drink", [20, infinitive], 21]
     - ["water", 22]
     - ["of rivers?", 23]
 
@@ -766,7 +766,7 @@
     - ["in", 5]
     - ["your", 8]
     - ["ways", [6, absorbed], 7]
-    - ["of seeking", [9, infinitive], 10]
+    - ["to seek", [9, infinitive], 10]
     - ["affection?", [11, affection, "ἀγάπησις"]]
     - ["Not", 12]
     - ["so;", 13]
@@ -819,8 +819,8 @@
     - ["to", [15, to]]
     - ["you,", 16]
     - ["in", 17]
-    - ["your", [18, infinitive], 20]
-    - ["saying,", 19]
+    - ["your", 20]
+    - ["saying,", [18, infinitive], 19]
     - ["I did not sin;", 21, 22]
 
 - verse: 36

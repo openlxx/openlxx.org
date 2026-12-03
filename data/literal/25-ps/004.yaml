@@ -18,8 +18,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["my", [2, infinitive], 4]
-    - ["calling upon", 3]
+    - ["my", 4]
+    - ["calling upon", [2, infinitive], 3]
     - ["God", [7, unrendered], 8]
     - ["of my", 11]
     - ["righteousness", [9, absorbed], 10]
@@ -68,8 +68,8 @@
     - ["will hearken", [10, hearken, "εἰσακούω"]]
     - ["to me", 11]
     - ["in", 12]
-    - ["my", [13, infinitive], 15]
-    - ["shouting", [14, shout, "κράζω"]]
+    - ["my", 15]
+    - ["shouting", [13, infinitive], [14, shout, "κράζω"]]
     - ["to", [16, to]]
     - ["him.", 17]
 

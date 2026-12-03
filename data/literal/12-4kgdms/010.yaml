@@ -491,8 +491,8 @@
     - ["and", 8]
     - ["see", 9]
     - ["in", 10]
-    - ["my", [11, infinitive], 13]
-    - ["being zealous", [12, be-zealous, "ζηλόω"]]
+    - ["my", 13]
+    - ["being zealous", [11, infinitive], [12, be-zealous, "ζηλόω"]]
     - ["to the lord;", 14, 15]
     - ["and", 16]
     - ["he/she/it seated", [17, seat]]
@@ -799,8 +799,9 @@
     - ["the robe", 3, 4]
     - ["of Baal", [5, unrendered], 6]
     - ["and", 7]
-    - ["set ablaze", [8, set-ablaze, "ἐμπίμπρημι"]]
-    - ["it.", 9]
+    - ["set", [8, set-ablaze, "ἐμπίμπρημι"]]
+    - ["it", 9]
+    - ["ablaze.", {cont: 8}]
 
 - verse: 27
   status: draft

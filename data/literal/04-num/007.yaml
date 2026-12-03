@@ -1576,15 +1576,15 @@
     - ["hands", [27, absorbed], 28]
     - ["and", 30]
     - ["after", [31, after]]
-    - ["his", [32, infinitive], 34]
-    - ["anointing.", [33, anoint, "χρίω"]]
+    - ["his", 34]
+    - ["anointing.", [32, infinitive], [33, anoint, "χρίω"]]
 
 - verse: 89
   status: draft
   literal:
     - ["In", 1]
-    - ["Moyses's", [2, infinitive], 4]
-    - ["entering", [3, enter, "εἰσπορεύομαι"]]
+    - ["Moyses's", 4]
+    - ["entering", [2, infinitive], [3, enter, "εἰσπορεύομαι"]]
     - ["into", 5]
     - ["the tent", 6, 7]
     - ["of the witness", 8, 9]

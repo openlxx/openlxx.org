@@ -217,46 +217,6 @@
 - word: "2chr.16.6#18"
   english: "her/its"
   why: "τὰ ξύλα αὐτῆς: the timbers of Ramah, a town; the feminine with a thing meant is open, not \"her\"."
-- verse: "2chr.16.7"
-  why: "Ἐν τῷ πεποιθέναι σε ... καὶ μὴ πεποιθέναι σε: the second perfect, rely (as Ruth 2:12), not \"persuade\"; the second infinitive shares the first's article and preposition, so it is a gerund too, \"and your not relying\", where the rules gave \"and not to have relied you\" (rule fault: an articular infinitive's article and preposition do not carry over καί to a second infinitive)."
-  literal:
-    - ["And", 1]
-    - ["in", 2]
-    - ["that", 5]
-    - ["season", [3, absorbed], 4]
-    - ["Hanamei", [7, name, "Ἁναμεί"]]
-    - ["the prophet", 8, 9]
-    - ["came", 6]
-    - ["to", [10, to]]
-    - ["Asa", [11, name, "Ἀσά"]]
-    - ["king", 12]
-    - ["of Ioudas", 13]
-    - ["and", 14]
-    - ["said", 15]
-    - ["to him,", 16]
-    - ["In", 17]
-    - ["your", [18, infinitive], 20]
-    - ["relying", [19, rely]]
-    - ["upon", 21]
-    - ["king", 22]
-    - ["of Syria", 23]
-    - ["and", 24]
-    - ["your", 27]
-    - ["not", 25]
-    - ["relying", [26, rely]]
-    - ["upon", 28]
-    - ["[the]"]
-    - ["lord", 29]
-    - ["your", 31]
-    - ["God,", 30]
-    - ["because of", [32, because-of]]
-    - ["this", 33]
-    - ["power", 35]
-    - ["of Syria", 36]
-    - ["was saved", 34]
-    - ["from", 37]
-    - ["your", 40]
-    - ["hand.", [38, absorbed], 39]
 - word: "2chr.16.9#1"
   sense: because
   why: "ὅτι οἱ ὀφθαλμοὶ Κυρίου: the reason for 16:8, opening its sentence; \"That the eyes ...\" is no sentence."
@@ -419,26 +379,6 @@
     - ["Ierousalem", [43, name, "Ἰερουσαλήμ"]]
     - ["made", 24]
     - ["to the lord", 44, 45]
-- verse: "2chr.36.5c"
-  why: "τοῦ ἀποστῆναι αὐτόν: the second aorist ἀποστῆναι is intransitive, so αὐτόν (Judah) is its subject, \"of his withdrawing\"; the rules read it as the object, \"of withdrawing him\", a transitive sense the form does not have (rule fault: an accusative pronoun after an intransitive second aorist infinitive after a bare τοῦ is its subject)."
-  literal:
-    - ["Except", 1]
-    - ["fury", 2]
-    - ["of [the] lord", 3]
-    - ["was", 4]
-    - ["upon", 5]
-    - ["Ioudas,", 6]
-    - ["of his", [7, infinitive], 9]
-    - ["withdrawing", 8]
-    - ["from", 10]
-    - ["his", 12]
-    - ["face", 11]
-    - ["through", 13]
-    - ["Manasse", 14]
-    - ["in", 15]
-    - ["all", 16]
-    - ["which", 17]
-    - ["he/she/it made,", 18]
 - verse: "2chr.36.13"
   why: "ἐν τῷ τὰ πρὸς τὸν βασιλέα Ναβουχοδονοσὸρ ἀθετῆσαι: the articular infinitive with its object τὰ πρός ... between article and infinitive, \"in rejecting the [things] toward the king\"; the rules gave \"the the [things] to\" (doubled article) and \"the king of Nebuchadnezzar\" (title + name rule fault, as 36:10). κατίσχυσεν τὴν καρδίαν αὐτοῦ: transitive, \"made strong his heart\" (as 35:2)."
   literal:
@@ -2229,30 +2169,6 @@
 - word: "2chr.6.21#31"
   tag: "V-FMI-2S"
   why: "καὶ ἀκούσῃ καὶ ἵλεως ἔσῃ: \"you will hear\", with ἔσῃ."
-- verse: "2chr.6.22"
-  why: "ἀρὰν τοῦ ἀρᾶσθαι αὐτόν: the pronoun is the infinitive's object, an oath to curse him; the rule made it the subject after a noun that is not a person (\"imprecation of his imprecating\"), as 3 Kingdoms 8:31 (pinned)."
-  literal:
-    - ["If", [1, if]]
-    - ["man", 3]
-    - ["sin", 2]
-    - ["to his", 6]
-    - ["neighbor", [4, absorbed], 5]
-    - ["and", 7]
-    - ["take", 8]
-    - ["upon", 9]
-    - ["him", 10]
-    - ["imprecation", [11, imprecation, "ἀρά"]]
-    - ["to imprecate", [12, infinitive], [13, imprecate, "ἀράομαι"]]
-    - ["him,", 14]
-    - ["and", 15]
-    - ["come", 16]
-    - ["and", 17]
-    - ["imprecate", [18, imprecate, "ἀράομαι"]]
-    - ["opposite", 19]
-    - ["the altar", 20, 21]
-    - ["in", 22]
-    - ["this", 25]
-    - ["house,", [23, absorbed], 24]
 - word: "2chr.6.23#23"
   english: "his/its"
   why: "ὁδοὺς αὐτοῦ: the lawless one's ways (τῷ ἀνόμῳ, an adjective with no person field), \"its\" by the rules. Open form."
@@ -2331,39 +2247,6 @@
 - word: "2chr.12.2#16"
   sense: because
   why: "ὅτι ἥμαρτον: the reason Shishak came up."
-- verse: "2chr.12.7"
-  why: "ἐν τῷ ἰδεῖν Κύριον ὅτι: Κύριον is the infinitive's subject, \"in [the] Lord's seeing that\"; the rules gave \"in seeing [the] Lord\", making the Lord the one seen (a wrong actor; rule fault: an accusative name after an articular infinitive of perception followed by ὅτι is its subject)."
-  literal:
-    - ["And", 1]
-    - ["in", 2]
-    - ["[the]"]
-    - ["lord's", 5]
-    - ["seeing", [3, infinitive], 4]
-    - ["that", 6]
-    - ["they were abashed,", [7, be-abashed, "ἐντρέπω"]]
-    - ["and", 8]
-    - ["word", 10]
-    - ["of [the] lord", 11]
-    - ["came to be", 9]
-    - ["to", [12, to]]
-    - ["Sammaias", [13, name, "Σαμμαίας"]]
-    - ["saying,", 14]
-    - ["They were abashed;", [15, be-abashed, "ἐντρέπω"]]
-    - ["I will not ruin", 16, [17, ruin, "καταφθείρω"]]
-    - ["them,", 18]
-    - ["and", 19]
-    - ["I will give", 20]
-    - ["them", 21]
-    - ["as", 22]
-    - ["small", 23]
-    - ["into", 24]
-    - ["safety,", 25]
-    - ["and", 26]
-    - ["my", 32]
-    - ["fury", [30, absorbed], 31]
-    - ["will not drip at all", 27, 28, [29, drip, "στάζω"]]
-    - ["in", 33]
-    - ["Ierousalem,", [34, name, "Ἰερουσαλήμ"]]
 - word: "2chr.12.12#4"
   sense: be-abashed
   why: "ἐν τῷ ἐντραπῆναι αὐτόν: no object, \"in his being abashed\" (as 12:7), not \"respecting\"."

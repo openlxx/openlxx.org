@@ -291,8 +291,8 @@
     - ["that", 2]
     - ["[the]"]
     - ["lord", 6]
-    - ["will not add at all", [7, infinitive], 3, 4, [5, add, "προστίθημι"]]
-    - ["to destroy utterly", [8, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["will not add at all", 3, 4, [5, add, "προστίθημι"]]
+    - ["to destroy utterly", [7, infinitive], [8, destroy-utterly, "ἐξολεθρεύω"]]
     - ["these", 11]
     - ["nations", [9, absorbed], 10]
     - ["from", 12]
@@ -413,8 +413,8 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["your", [2, infinitive], 4]
-    - ["transgressing", [3, transgress, "παραβαίνω"]]
+    - ["your", 4]
+    - ["transgressing", [2, infinitive], [3, transgress, "παραβαίνω"]]
     - ["the covenant", 5, 6]
     - ["of the lord our God", 7, 8, 9, 10]
     - ["which", 11]

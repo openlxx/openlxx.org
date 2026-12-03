@@ -10,13 +10,13 @@
     - ["But", 2]
     - ["it came to be", 1]
     - ["after", [3, after]]
-    - ["Isaak's", [4, infinitive], 6]
-    - ["growing old", [5, grow-old, "γηράσκω"]]
+    - ["Isaak's", 6]
+    - ["growing old", [4, infinitive], [5, grow-old, "γηράσκω"]]
     - ["and", 7]
     - ["his", 11]
     - ["eyes", [9, absorbed], 10]
-    - ["were dulled", [12, infinitive], [8, dull, "ἀμβλύνω"]]
-    - ["to see,", [13, see, "ὁράω"]]
+    - ["were dulled", [8, dull, "ἀμβλύνω"]]
+    - ["to see,", [12, infinitive], [13, see, "ὁράω"]]
     - ["and", 14]
     - ["he/she/it called", 15]
     - ["Esau", 16]
@@ -88,8 +88,8 @@
     - ["may bless", [14, bless, "εὐλογέω"]]
     - ["you", 15]
     - ["before", 19]
-    - ["my", [20, infinitive], 22]
-    - ["dying.", 21]
+    - ["my", 22]
+    - ["dying.", [20, infinitive], 21]
 
 - verse: 5
   status: draft
@@ -154,8 +154,8 @@
     - ["[the]"]
     - ["lord", 13]
     - ["before", 14]
-    - ["my", [15, infinitive], 17]
-    - ["dying.", 16]
+    - ["my", 17]
+    - ["dying.", [15, infinitive], 16]
 
 - verse: 8
   status: draft
@@ -209,8 +209,8 @@
     - ["may bless", [9, bless, "εὐλογέω"]]
     - ["you", 10]
     - ["before", 14]
-    - ["his", [15, infinitive], 17]
-    - ["dying.", 16]
+    - ["his", 17]
+    - ["dying.", [15, infinitive], 16]
 
 - verse: 11
   status: draft
@@ -651,8 +651,8 @@
     - ["And", 1]
     - ["it came to be", 2]
     - ["after", [3, after]]
-    - ["Isaak's", [4, infinitive], 6]
-    - ["ceasing", 5]
+    - ["Isaak's", 6]
+    - ["ceasing", [4, infinitive], 5]
     - ["blessing", 7]
     - ["Iakob", [8, unrendered], 9]
     - ["his", 12]

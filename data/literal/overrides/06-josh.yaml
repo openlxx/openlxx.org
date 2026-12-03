@@ -81,29 +81,6 @@
 - word: "josh.2.3#25"
   sense: land
   why: "κατασκοπεῦσαι τὴν γῆν: the land, not the earth."
-- verse: "josh.2.8"
-  why: "πρὶν ἢ κοιμηθῆναι αὐτούς: πρὶν ἤ is one conjunction, \"before\" (ἤ sense prin-phrase, as Numbers 11:33), and αὐτούς is the infinitive's subject, a gerund as after πρό, \"before their lying down\"; the rules gave \"before or to lie them down\" (rule fault: no πρὶν ἤ phrase; its infinitive is not treated like πρό's)."
-  literal:
-    - ["And", 1]
-    - ["it came to be", 2]
-    - ["as", 3]
-    - ["the [ones] pursuing", 5, 6]
-    - ["went forth", [4, go-forth, "ἐξέρχομαι"]]
-    - ["behind", 7]
-    - ["them,", 8]
-    - ["and", 9]
-    - ["but", 11]
-    - ["they", 10]
-    - ["before", 12, [13, prin-phrase]]
-    - ["their", 15]
-    - ["lying down,", [14, lie-down, "κοιμάομαι"]]
-    - ["but", 17]
-    - ["this", 16]
-    - ["went up", 18]
-    - ["upon", 19]
-    - ["the housetop", 20, 21]
-    - ["to", [22, to]]
-    - ["them", 23]
 - word: "josh.2.9#11"
   sense: land
   why: "δέδωκεν ὑμῖν Κύριος τὴν γῆν: the land of Canaan, not the earth."
@@ -963,34 +940,6 @@
 - word: "josh.11.13#11"
   tag: "N-ASF"
   why: "πλὴν Ἁσὼρ μόνην ἐνέπρησεν Ἰσραήλ: Hazor (μόνην, accusative) is the object and Israel the subject; the rules gave \"Hazor alone set ablaze Israel\" (a wrong actor)."
-- verse: "josh.11.15"
-  why: "οὐ παρέβη οὐδέν: οὐδέν after the verb is its object, \"did not transgress anything\" (Joshua the subject, from the clause before); the rules put it before the verb as the subject, \"anything did not transgress\" (a wrong actor; rule fault: οὐδείς after a negated verb moved before it as a subject even when it follows the verb)."
-  literal:
-    - ["Which", 1]
-    - ["manner", 2]
-    - ["[the]"]
-    - ["lord", 4]
-    - ["directed", 3]
-    - ["Moyses", [5, unrendered], 6]
-    - ["his", 9]
-    - ["servant,", [7, absorbed], [8, servant, "παῖς"]]
-    - ["and", 10]
-    - ["Moyses", 11]
-    - ["likewise", 12]
-    - ["commanded", 13]
-    - ["Iesous,", [14, unrendered], [15, name, "Ἰησοῦς"]]
-    - ["and", 16]
-    - ["so", 17]
-    - ["Iesous", 19]
-    - ["made;", 18]
-    - ["he/she/it did not transgress", 20, 21]
-    - ["anything", [22, anything]]
-    - ["from", 23]
-    - ["all", 24]
-    - ["which", 25]
-    - ["Moyses", 28]
-    - ["directed", 26]
-    - ["him.", 27]
 - verse: "josh.11.16"
   why: "πᾶσαν τὴν γῆν τὴν ὀρεινήν: the rules moved the attributive ὀρεινήν (glossed as a noun, \"hill country\") before γῆν and left γῆν after the next καὶ πᾶσαν, \"all the hill country and all earth Adeb\" (rule fault: a noun displaced across καί when an attributive adjective with a noun-like gloss moves). Written in Greek order, γῆ \"land\" as in γῆν Γόσομ."
   literal:

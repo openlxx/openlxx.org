@@ -86,6 +86,8 @@ export interface Unit {
   "gabs-subj"?: boolean;
   "gabs-start"?: boolean;
   "gabs-in"?: boolean;
+  /** an adjective before a genitive absolute's subject that is its predicate */
+  "gabs-pred"?: boolean;
   "gabs-done"?: boolean;
   "as-nominative"?: boolean;
   vocative?: boolean;

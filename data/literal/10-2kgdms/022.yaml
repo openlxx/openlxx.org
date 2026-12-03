@@ -122,8 +122,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["my", [2, infinitive], 4]
-    - ["being afflicted", 3]
+    - ["my", 4]
+    - ["being afflicted", [2, infinitive], 3]
     - ["I will call upon", [5, call-upon, "ἐπικαλέω"]]
     - ["[the]"]
     - ["lord,", 6]

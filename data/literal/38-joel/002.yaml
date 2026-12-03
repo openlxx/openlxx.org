@@ -517,8 +517,8 @@
     - ["because", [6, because]]
     - ["[the]"]
     - ["lord", 8]
-    - ["magnified", [9, infinitive], 7]
-    - ["to make.", 10]
+    - ["magnified", 7]
+    - ["to make.", [9, infinitive], 10]
 
 - verse: 22
   status: draft
@@ -744,9 +744,9 @@
     - ["into", 9]
     - ["blood", 10]
     - ["before", 11]
-    - ["to come", 12]
     - ["day", 13]
-    - ["of [the] lord", 14]
+    - ["of [the] lord's", 14]
+    - ["coming", 12]
     - ["the great", 15, 16]
     - ["and", 17]
     - ["notable;", 18]

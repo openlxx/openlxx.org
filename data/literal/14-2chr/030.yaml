@@ -215,8 +215,8 @@
   literal:
     - ["Because", [1, because]]
     - ["in", 2]
-    - ["your", [3, infinitive], 5]
-    - ["turning again", 4]
+    - ["your", 5]
+    - ["turning again", [3, infinitive], 4]
     - ["to", [6, to]]
     - ["[the]"]
     - ["lord", 7]
@@ -332,7 +332,7 @@
     - ["into", 3]
     - ["Ierousalem", [4, name, "Ἰερουσαλήμ"]]
     - ["many", 6]
-    - ["of making", [7, infinitive], 8]
+    - ["to make", [7, infinitive], 8]
     - ["the feast", 9, 10]
     - ["of the unleavened", 11, 12]
     - ["in", 13]
@@ -467,7 +467,7 @@
 - verse: 19
   status: draft
   literal:
-    - ["of every", [1, every]]
+    - ["every", [1, every]]
     - ["heart", 2]
     - ["going straight", [3, go-straight, "κατευθύνω"]]
     - ["about to seek out", [4, seek-out, "ἐκζητέω"]]

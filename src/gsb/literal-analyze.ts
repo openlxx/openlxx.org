@@ -1951,7 +1951,11 @@ function gerundAcross(at: (i: number) => U, i: number): number | F {
   const nx = at(i + 1);
   if (
     !(is(x, "T") && numOf(x) === "S" && genOf(x) !== "F" && noPost(x)) ||
-    !(b && (is(b, "PREP") || prepCase(lemma(b)) !== false)) ||
+    // (or τοῦ before a prepositional phrase: καὶ τοῦ ἐπὶ τέλος ἀγαγεῖν)
+    !(
+      (b && (is(b, "PREP") || prepCase(lemma(b)) !== false)) ||
+      (caseOf(x) === "G" && is(nx, "PREP"))
+    ) ||
     !nx ||
     isInfinitive(nx) ||
     lemmaIn(nx, "μή") ||
@@ -2356,7 +2360,12 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       phrase.find((y) => is(y, "N") && (caseOf(y) === c || caseOf(y) === false)) ??
       phrase.find((y) => is(y, "A") && caseOf(y) === c) ??
       x;
-    const own = field(unitSense(env, head), key);
+    // (not a participle's own verb field, ἐξουσιαζόντων "of [ones] exercising
+    // authority", nor an adjective's after a verb, πλουσίῳ "to rich")
+    const own =
+      is(head, "V") || (is(head, "A") && head === x && gov && is(gov, "V"))
+        ? false
+        : field(unitSense(env, head), key);
     const pField = p && is(p, "A") ? field(unitSense(env, p), key) : false;
     const govField =
       pField !== false
@@ -2526,11 +2535,20 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       [h, sticky] = ["to", true];
     }
     const articularInf = is(x, "T") && u(x, "role") === "infinitive";
-    if (articularInf && h === "of" && !(gov && is(gov, "N"))) h = "";
+    // (after a noun too the τοῦ + infinitive is a purpose: στήσονται ἐναντίον
+    // τοῦ λαοῦ τοῦ λειτουργεῖν αὐτοῖς "to minister to them", ἔδωκα τὴν
+    // καρδίαν μου τοῦ ἐκζητῆσαι "I gave my heart to seek out"; only a noun of
+    // time keeps "of": καιρὸς τοῦ περιλαβεῖν "season of embracing")
+    const timeNoun = (y: U): boolean => !!y && lemmaIn(y, ...TIME_NOUNS, "χρόνος");
+    if (articularInf && h === "of" && !(gov && is(gov, "N") && (timeNoun(gov) || timeNoun(p))))
+      h = "";
     prev.unshift(x);
     if (sticky) lastHelper = [[c as string, h], ...lastHelper.filter(([k]) => k !== c)];
     acc.push(
-      uPlus(x, { helper: h, gerund: articularInf && (h !== "" || (!!gov && is(gov, "PREP"))) })
+      uPlus(x, {
+        helper: h,
+        gerund: articularInf && (h !== "" || (!!gov && is(gov, "PREP") && gov === p)),
+      })
     );
   }
   return possessiveFirst(acc);
@@ -3358,6 +3376,8 @@ export function scanNp(
         caseOf(x) === "G" &&
         (isNominal(x) || T(u(x, "phrase"))) &&
         !is(x, "R") &&
+        // (not the article of a τοῦ + infinitive of purpose)
+        !(is(x, "T") && u(x, "role") === "infinitive") &&
         // (a possessive moved before its own genitive noun only)
         (u(x, "role") !== "possessive" ||
           (T(u(x, "moved")) &&
@@ -3682,23 +3702,69 @@ export function scanNp(
  * gerund ("of knowing", "after begetting"); its subject (a pronoun or a noun
  * phrase) is found by the rules of data/literal/README.md.
  */
+/**
+ * ἀποστῆναι, στῆναι, ἀναστῆναι: the second aorist active infinitive of a
+ * compound of ἵστημι is intransitive ("to withdraw", "to stand").
+ */
+const isStandAorist = (x: U): boolean =>
+  isInfinitive(x) &&
+  /(ίστημι|ἵστημι)$/.test(String(lemma(x))) &&
+  String(u(x, "tag")).startsWith("V-2AAN");
+
 function markGerunds(env: Env, units: Unit[]): Unit[] {
   const v = [...units];
   const n = v.length;
   const at = (i: number): U => (i >= 0 && i < n ? v[i] : false);
   const accAfter = (k: number): boolean => {
     // an accusative noun phrase (the infinitive's object) starts at K
+    // (not past a comma: τοῦ ἐπικαλεῖσθαι τὸν θεόν σου, Ἰσραήλ)
     const y = at(k);
     return (
       !!y &&
+      noPost(at(k - 1)) &&
       (caseOf(y) === "A" || isCaselessName(y)) &&
       (isNominal(y) || T(u(y, "phrase"))) &&
       !is(y, "R")
     );
   };
+  // the last gerund and the word governing its article, for an infinitive
+  // that shares the article (ἐν τῷ ἀποστρέψαι με ... καὶ συναγαγεῖν με)
+  let lastGer: { k: number; before: U; subject: U } | false = false;
   for (let i = 0; i < n; i++) {
     const x = at(i) as Unit;
-    if (!(is(x, "T") && u(x, "role") === "infinitive")) continue;
+    // πρὶν (ἢ) γνῶναι αὐτόν "before his knowing": πρίν (with ἤ after it,
+    // unrendered) governs its infinitive as a time preposition and article do
+    // (ἕως ἐλθεῖν "until coming" too)
+    const prin =
+      lemmaIn(x, "πρίν") ||
+      (lemmaIn(x, "ἕως") && !is(at(i + 1), "T")) ||
+      (lemmaIn(x, "ἤ") && lemmaIn(at(i - 1), "πρίν") && !T(u(x, "sense")));
+    if (prin && lemmaIn(x, "πρίν") && lemmaIn(at(i + 1), "ἤ")) continue;
+    if (prin && !isInfinitive(at(i + 1)) && !(is(at(i + 1), "P") && isInfinitive(at(i + 2))))
+      continue;
+    if (prin && lemmaIn(x, "ἤ") && senseOf(env, "ἤ", "prin-phrase"))
+      v[i] = setSense(x, "prin-phrase");
+    // ἐν τῷ πεποιθέναι σε ... καὶ μὴ πεποιθέναι σε "and your not relying": an
+    // infinitive after καί or ἤ shares the gerund's article, with no verb
+    // or sentence end between
+    const lg = lastGer as { k: number; before: U; subject: U } | false;
+    const shared: boolean =
+      !prin &&
+      lg !== false &&
+      lemmaIn(x, "καί", "ἤ") &&
+      (isInfinitive(at(i + 1)) || (lemmaIn(at(i + 1), "μή") && isInfinitive(at(i + 2)))) &&
+      !range(i - lg.k - 1, lg.k + 1).some((m) => {
+        const y = at(m);
+        return (
+          isFinite(y) ||
+          isInfinitive(y) ||
+          (is(y, "T") && u(y, "role") === "infinitive") ||
+          isStrongStop(String(u(y, "post")))
+        );
+      }) &&
+      isStrongStop(String(u(at(lg.k), "post"))) === false;
+    const virt = prin || shared;
+    if (!virt && !(is(x, "T") && u(x, "role") === "infinitive")) continue;
     // τοῦ μή με θάψαι, ἐν τῷ σκληρῶς αὐτὴν τίκτειν: past μή and adverbs to
     // the pronoun before the infinitive
     const neg = lemmaIn(at(i + 1), "μή");
@@ -3717,28 +3783,63 @@ function markGerunds(env: Env, units: Unit[]): Unit[] {
       const y = at(i + 1) as Unit;
       const np =
         caseOf(y) === "A" && !is(y, "P") ? scanNp([...v], i + 1, false, { want: "A", env }) : false;
+      // (a transitive infinitive's thing before it is its object, after it:
+      // ἕνεκεν τοῦ τὴν σύγκρισιν γνωρίσαι "of making known the interpretation")
+      const ai = at(across);
+      const aSense = unitSense(env, ai);
+      const transitive =
+        !lemmaIn(ai, "εἰμί", "γίνομαι") &&
+        !(aSense !== false && aSense.intransitive === true) &&
+        tagField(tp(ai), "voice") !== "P";
+      const thing =
+        np &&
+        np !== "name-oblique" &&
+        !lemmaIn(np[2], "κύριος", "θεός") &&
+        !isNameLike(env, np[2]) &&
+        !isPersonNoun(env, np[2]) &&
+        !is(np[2], "P");
       const end =
-        is(y, "P") && caseOf(y) === "A" ? i + 2 : np && np !== "name-oblique" ? np[0] : i + 1;
+        is(y, "P") && caseOf(y) === "A"
+          ? i + 2
+          : np && np !== "name-oblique" && !(transitive && thing)
+            ? np[0]
+            : i + 1;
       if (end > i + 1 && end <= across) {
         if (is(y, "P")) v[i + 1] = uPlus(y, { role: "inf-subject" });
         else v[end - 1] = uPlus(at(end - 1) as Unit, { "poss-s": true });
       }
       for (const m of range(across - end, end)) v[m] = uPlus(at(m) as Unit, { "after-inf": true });
-      v[across] = uPlus(at(across) as Unit, { gerund: true });
+      // (a gerund after a preposition; a bare τοῦ is a purpose: "to bring")
+      const bx = at(i - 1);
+      if (bx && (is(bx, "PREP") || prepCase(lemma(bx)) !== false))
+        v[across] = uPlus(at(across) as Unit, { gerund: true });
+      // (ἀντὶ τοῦ ὀνειδισμὸν ἐθνῶν ἐνέγκαι ὑμᾶς: the object before it, the
+      // pronoun after it its subject)
+      const sa = at(across + 1);
+      if (end === i + 1 && transitive && thing && is(sa, "P") && caseOf(sa) === "A") {
+        v[across + 1] = uPlus(sa as Unit, { role: "inf-subject" });
+        continue;
+      }
       if (end > i + 1) continue;
     }
     const k = across !== false ? across : preSubj ? j + 1 : neg ? i + 2 : i + 1;
     const inf = at(k);
     // (past δέ: ἐν δὲ τῷ ἀκοῦσαι αὐτόν)
     let m = i - 1;
-    let before = at(m);
-    while (before && lemmaIn(before, ...POSTPOSITIVE)) before = at(--m);
-    const afterPrep = !!before && (is(before, "PREP") || prepCase(lemma(before)) !== false);
+    let before: U = prin ? at(lemmaIn(x, "ἤ") ? i - 1 : i) : shared && lg ? lg.before : at(m);
+    while (!virt && before && lemmaIn(before, ...POSTPOSITIVE)) before = at(--m);
+    const afterPrep =
+      virt || (!!before && (is(before, "PREP") || prepCase(lemma(before)) !== false));
+    // (ἐν, μετά, διά ...: not εἰς or πρός, a purpose)
+    const afterTimePrep =
+      afterPrep &&
+      lemmaIn(before, "ἐν", "ἕως", "πρό", "μετά", "ἅμα", "μέχρι", "πρίν", "διά", "παρά");
     // (on no word, (unit-sense env #f) fails in Guile, and here)
     const sense = unitSense(env, inf);
     const intrans =
       lemmaIn(inf, "εἰμί", "γίνομαι") ||
       (sense !== false && sense.intransitive === true) ||
+      isStandAorist(inf) ||
       // a true passive (not a passive deponent, V-AON: μνησθῆναι)
       (!!inf &&
         tagField(tp(inf), "voice") === "P" &&
@@ -3755,8 +3856,10 @@ function markGerunds(env: Env, units: Unit[]): Unit[] {
     }
     if (!isInfinitive(inf)) continue;
     const s = at(k + 1);
-    const gerund = T(u(x, "gerund")) || afterPrep || preSubj;
+    const gerund =
+      T(u(x, "gerund")) || afterPrep || (preSubj && u(at(j), "role") === "inf-subject");
     const subjectFound = () => {
+      if (lastGer !== false && lastGer.k === k) lastGer = { ...lastGer, subject: at(k + 1) };
       // τοῦ ζῆσαι τὴν ψυχήν μου: with a subject the infinitive is a
       // possessive gerund too, "of my soul's living"
       if (!gerund) {
@@ -3766,8 +3869,27 @@ function markGerunds(env: Env, units: Unit[]): Unit[] {
       }
     };
     if (gerund) v[k] = uPlus(inf as Unit, { gerund: true });
+    if (gerund)
+      lastGer = {
+        k,
+        before,
+        subject: preSubj && u(at(j), "role") === "inf-subject" ? at(j) : false,
+      };
     if (preSubj) continue;
-    if (s && is(s, "P") && caseOf(s) === "A" && (intrans || (afterPrep && accAfter(k + 2)))) {
+    // (τοῦ φαγεῖν ὑμᾶς τοὺς καρπούς, τὸ καταλιπεῖν σε ἐμέ: a first or second
+    // person pronoun before another accusative is the subject after any article)
+    // (τοῦ γνῶναι αὐτοὺς διότι "of their knowing that", ἀντὶ τοῦ λέγειν σε
+    // Οἱ ποταμοί "in place of your saying, The rivers": before ὅτι or speech)
+    if (
+      s &&
+      is(s, "P") &&
+      caseOf(s) === "A" &&
+      (intrans ||
+        ((afterPrep || ["1", "2"].includes(tagField(tp(s), "person") as string)) &&
+          accAfter(k + 2)) ||
+        (noPost(inf) && noPost(s) && lemmaIn(at(k + 2), "ὅτι", "διότι")) ||
+        (noPost(s) && !!at(k + 2) && T(u(at(k + 2), "speech")) && T(u(at(k + 2), "cap"))))
+    ) {
       v[k + 1] = uPlus(s, { role: "inf-subject" });
       subjectFound();
     } else if (
@@ -3776,9 +3898,23 @@ function markGerunds(env: Env, units: Unit[]): Unit[] {
       caseOf(s) === "A" &&
       u(s, "role") !== "possessive" &&
       !accAfter(k + 2) &&
-      (lemmaIn(before, "ἐν", "ἕως", "πρό", "μετά", "ἅμα", "μέχρι") ||
-        // (not a name: εἰς Ἰερουσαλὴμ τοῦ ἐξολεθρεῦσαι αὐτήν is a purpose)
-        (is(at(i - 1), "N") && !isPersonNoun(env, at(i - 1)) && !isNameLike(env, at(i - 1)))) &&
+      // (not when the shared article's first gerund has its subject: μετὰ
+      // τὸ παραδοῦναι τὸν κύριον ... καὶ φυλάξαι ἡμᾶς "and guarding us")
+      !(
+        shared &&
+        lg !== false &&
+        lg.subject !== false &&
+        !(
+          lemmaIn(lg.subject, lemma(s) as string) &&
+          tagField(tp(lg.subject), "person") === tagField(tp(s), "person") &&
+          numOf(lg.subject) === numOf(s)
+        )
+      ) &&
+      (lemmaIn(before, "ἐν", "ἕως", "πρό", "μετά", "ἅμα", "μέχρι", "πρίν") ||
+        // (a noun of time or dwelling only: αἱ ἡμέραι τοῦ τεκεῖν αὐτήν, οἶκον
+        // τοῦ κατοικῆσαί με; after another noun it is a purpose, ἐπὶ τὴν
+        // θύραν τοῦ πύργου τοῦ ἐμπρῆσαι αὐτόν "to set it ablaze")
+        (lemmaIn(at(i - 1), ...TIME_NOUNS, "χρόνος", "οἶκος", "τόπος") && noPost(at(i - 1)))) &&
       !(
         lemmaIn(s, "αὐτός") &&
         range(i).some((m) => {
@@ -3792,21 +3928,95 @@ function markGerunds(env: Env, units: Unit[]): Unit[] {
     } else if (s && !is(s, "P", "R") && (caseOf(s) === "A" || isCaselessName(s))) {
       const np = scanNp([...v], k + 1, false, { want: "A", env });
       if (np && np !== "name-oblique") {
-        const end0 = np[0];
-        const genObj = field(sense, "genitive") !== false && at(end0) && caseOf(at(end0)) === "G";
+        // μετὰ τὸ καταπαῦσαι Κύριον τὸν Ἰσραήλ, πρὸ τοῦ καταστρέψαι τὸν θεὸν
+        // Σόδομα: κύριος or θεός, then a name (with its article): the subject
+        // and the object, not one phrase
+        const head = np[2];
+        const hi = v.indexOf(head as Unit);
+        const cut =
+          afterPrep && !intrans && lemmaIn(head, "κύριος", "θεός")
+            ? [hi + 1, hi + 2].find(
+                (mm) =>
+                  mm < np[0] &&
+                  ((isNameLike(env, at(mm)) &&
+                    !lemmaIn(at(mm), "κύριος", "θεός") &&
+                    (mm === hi + 1 || is(at(hi + 1), "T"))) ||
+                    // (ἐν τῷ ἐξαίρειν Κύριον τοὺς ἐχθρούς: an article of
+                    // another number is no apposition)
+                    (mm === hi + 2 &&
+                      is(at(hi + 1), "T") &&
+                      caseOf(at(hi + 1)) === "A" &&
+                      numOf(at(hi + 1)) !== numOf(head)))
+              )
+            : undefined;
+        // (the article of a following τοῦ + infinitive is not the phrase's:
+        // ἐν τῷ ἐγγίζειν ἄνδρα τοῦ προσκυνῆσαι αὐτῷ)
+        // (nor an anarthrous participle after the noun, a predicate or its
+        // own clause: τοῦ εἶναι ὀφθαλμούς σου ἠνεῳγμένους, μετὰ τὸ ἐλθεῖν
+        // Ἀμασείαν πατάξαντος; nor a genitive joined by καί to an accusative
+        // head: τοῦ ἐξενέγκαι γυναῖκας αὐτῶν καὶ πλημμελείας κριόν)
+        const npEnd = (e0: number): number => {
+          const h0 = hi < 0 ? k + 1 : hi;
+          const stop = range(Math.max(e0 - h0 - 1, 0), h0 + 1).find(
+            (mm) =>
+              (isParticiple(at(mm)) && !is(at(mm - 1), "T")) ||
+              (lemmaIn(at(mm), "καί") &&
+                !!at(mm + 1) &&
+                caseOf(at(mm + 1)) === "G" &&
+                caseOf(head) === "A")
+          );
+          const e = stop === undefined ? e0 : stop;
+          return e > k + 2 && is(at(e - 1), "T") && u(at(e - 1), "role") === "infinitive"
+            ? e - 1
+            : e;
+        };
+        const end0 = npEnd(cut === undefined ? np[0] : is(at(cut - 1), "T") ? cut - 1 : cut);
+        // (a pronoun: ἀκοῦσαι προσευχὴν δούλου σου keeps δούλου the prayer's)
+        const genObj =
+          field(sense, "genitive") !== false && is(at(end0), "P") && caseOf(at(end0)) === "G";
         // φείσασθαι Κύριον αὐτοῦ: with a verb taking a genitive, αὐτοῦ is
         // the object, not "his lord"
         const possObj =
           field(sense, "genitive") !== false &&
           (() => {
             const y = at(end0 - 1);
-            return is(y, "P") && u(y, "role") === "possessive" && end0 - 1 > k + 1;
+            // (right after its noun: not δούλου σου after προσευχήν)
+            return (
+              is(y, "P") && u(y, "role") === "possessive" && end0 - 1 > k + 1 && end0 - 1 === hi + 1
+            );
           })();
         const end = possObj ? end0 - 1 : end0;
         // (γίνομαι: not a subject of members joined by καί, τοῦ γενέσθαι
         // φωνὰς θεοῦ καὶ χάλαζαν, which the possessive would split)
-        const intransNp = intrans && !(lemmaIn(inf, "γίνομαι") && lemmaIn(at(end), "καί"));
-        if (intransNp || genObj || possObj || accAfter(end) || isCaselessName(np[2])) {
+        // (nor ὁδός, the way gone: τοῦ πορευθῆναι τὴν ὁδὸν αὐτοῦ "to go his way")
+        const intransNp =
+          intrans &&
+          !(lemmaIn(inf, "γίνομαι") && lemmaIn(at(end), "καί")) &&
+          !lemmaIn(head, "ὁδός");
+        // ἐν τῷ διδόναι Κύριον ὑμῖν, ἐν τῷ ἰδεῖν τὸν Δαυεὶδ ὅτι: after a
+        // preposition of time or cause, κύριος or θεός before a dative, a
+        // person before ὅτι, is the subject
+        const nx = at(end);
+        const personSubject =
+          afterTimePrep &&
+          ((lemmaIn(head, "κύριος", "θεός") &&
+            !!nx &&
+            caseOf(nx) === "D" &&
+            (isNominal(nx) || T(u(nx, "phrase"))) &&
+            !is(nx, "R")) ||
+            ((lemmaIn(head, "κύριος", "θεός") ||
+              isNameLike(env, head) ||
+              isPersonNoun(env, head)) &&
+              lemmaIn(nx, "ὅτι")));
+        if (
+          intransNp ||
+          genObj ||
+          possObj ||
+          accAfter(end) ||
+          (isCaselessName(np[2]) &&
+            (afterPrep || (lemmaIn(at(i - 1), ...TIME_NOUNS) && noPost(at(i - 1))))) ||
+          personSubject
+        ) {
           if (possObj) v[end] = uPlus(at(end) as Unit, { role: false });
           for (const mm of range(end - k - 1, k + 1))
             v[mm] = uPlus(at(mm) as Unit, { "inf-np": true });
@@ -3851,8 +4061,17 @@ function markInfinitiveSubjects(env: Env, units: Unit[]): Unit[] {
       (tagField(tp(x), "voice") === "P" && !isActiveVoice(sense, tagField(tp(x), "tense"))) ||
       (k === i + 2 && sense !== false && sense.intransitive === true);
     const s = at(k);
+    // ζῆν αὐτόν "him to live", μὴ δύνασθαί σε ἰαθῆναι "you not to be able to
+    // be healed": the accusative pronoun right after an intransitive
+    // infinitive, or after δύναμαι before its infinitive, is the subject
+    const pronSubject =
+      k === i + 1 &&
+      is(s, "P") &&
+      ((sense !== false && sense.intransitive === true) ||
+        isStandAorist(x) ||
+        (lemmaIn(x, "δύναμαι") && isInfinitive(at(k + 1))));
     if (
-      intrans &&
+      (intrans || pronSubject) &&
       s &&
       caseOf(s) === "A" &&
       !is(s, "R") &&
@@ -3899,29 +4118,97 @@ function markGenitiveAbsolutes(env: Env, units: Unit[]): Unit[] {
     while (at(k) && (lemmaIn(at(k), "ἔτι") || lemmaIn(at(k), ...POSTPOSITIVE))) k--;
     return k;
   };
-  // ἔτι αὐτοῦ λαλοῦντος: the pronoun subject before its participle
-  for (let i = 0; i < n - 1; i++) {
+  // (a genitive participle's masculine and neuter forms are one: ὄντος)
+  const genAgree = (y: U, x: U): boolean => {
+    const gy = genOf(y);
+    const gx = genOf(x);
+    return gy === false || gy === gx || (gy !== "F" && gx !== "F" && gx !== false);
+  };
+  const governs = (p: U): boolean =>
+    !!p &&
+    (is(p, "PREP", "T", "N") ||
+      T(u(p, "phrase")) ||
+      (is(p, "V", "A") && field(unitSense(env, p), "genitive") !== false) ||
+      (is(p, "A") && tagField(tp(p), "degree") === "C"));
+  // ἔτι αὐτοῦ λαλοῦντος, ἔτι τούτου λαλοῦντος, σάλπιγγος δὲ σημαινούσης,
+  // τοῦ βασιλέως ἐπιτάξαντος, μηδενὸς διώκοντος, γεωργίου μὴ ὑπάρχοντος:
+  // the subject before its participle (past δέ or μή), not governed by the
+  // word before it
+  for (let i = 1; i < n; i++) {
     const x = at(i) as Unit;
-    const nx = at(i + 1);
-    const p = at(skipBack(i - 1));
+    if (!(isParticiple(x) && caseOf(x) === "G")) continue;
+    let j = i - 1;
+    while (at(j) && lemmaIn(at(j), "μή", ...POSTPOSITIVE)) j--;
+    const y = at(j);
     if (
-      is(x, "P") &&
-      caseOf(x) === "G" &&
-      u(x, "role") !== "possessive" &&
-      noPost(x) &&
-      isParticiple(nx) &&
-      caseOf(nx) === "G" &&
-      numOf(x) === numOf(nx) &&
-      (genOf(x) === genOf(nx) || genOf(x) === false) &&
-      !(
-        p &&
-        (is(p, "PREP", "T", "N") ||
-          (is(p, "V", "A") && field(unitSense(env, p), "genitive") !== false))
-      )
+      !y ||
+      !noPost(y) ||
+      caseOf(y) !== "G" ||
+      !is(y, "P", "N", "A", "D") ||
+      (j === i - 1 && is(at(j), "T"))
     ) {
-      v[i] = uPlus(x, { "gabs-subj": true, "gabs-start": true, "as-nominative": true });
-      v[i + 1] = uPlus(nx as Unit, { gabs: true, "gabs-done": true });
+      continue;
     }
+    let start = j;
+    while (
+      start > 0 &&
+      caseOf(at(start - 1)) === "G" &&
+      is(at(start - 1), "T", "N", "A", "D", "P") &&
+      noPost(at(start - 1))
+    ) {
+      start--;
+    }
+    const run = range(j - start + 1, start);
+    // the head: the last word of the run that is no possessive
+    const hk = [...run].reverse().find((m) => u(at(m), "role") !== "possessive");
+    const h = hk === undefined ? false : at(hk);
+    const bk = skipBack(start - 1);
+    const b = at(bk);
+    // a pronoun, demonstrative or μηδείς is a subject unless governed; a
+    // noun phrase only at a clause's start (else it is a genitive with its
+    // attributive participle: ἐκ βύσσου κεκλωσμένης "of twisted fine linen")
+    const pronominal = run.length === 1 && (is(h, "P", "D") || lemmaIn(h, "μηδείς", "οὐδείς"));
+    const clauseStart =
+      !b ||
+      !noPost(b) ||
+      lemmaIn(b, "ἵνα", "ὅπως", "ἐάν", "ὅταν", "εἰ", "ὅτι", "διότι", "ἐπεί", "ὥστε", "ὡς") ||
+      (is(b, "CONJ") && !(lemmaIn(b, "καί", "ἤ") && !!at(bk - 1) && caseOf(at(bk - 1)) === "G")) ||
+      (isFinite(b) && field(unitSense(env, b), "genitive") === false);
+    if (
+      !h ||
+      is(h, "T") ||
+      numOf(h) !== numOf(x) ||
+      (genOf(h) !== genOf(x) && !(is(h, "P", "D", "A") && genAgree(h, x))) ||
+      // (ἔτους δευτέρου βασιλεύοντος: a time genitive)
+      run.some((m) => lemmaIn(at(m), ...TIME_NOUNS, "χρόνος")) ||
+      // (ἐν τῷ στόματι τοῦ βασιλέως ὄντος: a genitive governed before it)
+      (governs(b) && noPost(b)) ||
+      !(pronominal || clauseStart) ||
+      run.some((m) => is(at(m), "R"))
+    ) {
+      continue;
+    }
+    // πολλοῦ πλούτου μου γενομένου "my wealth having come to be much":
+    // with εἰμί/γίνομαι, an adjective before the noun is the predicate
+    const pred =
+      lemmaIn(x, "εἰμί", "γίνομαι", "ὑπάρχω") &&
+      run.length > 1 &&
+      is(at(start), "A") &&
+      !lemmaIn(at(start), "πᾶς", "ἅπας");
+    run.forEach((m, k) => {
+      const w = at(m) as Unit;
+      // (δυνατοῦ σου ὄντος "you being mighty": the pronoun after the
+      // predicate is the subject, not its possessive)
+      const subj = is(w, "P") && (u(w, "role") !== "possessive" || (pred && k === 1));
+      v[m] = uPlus(w, {
+        "gabs-subj": true,
+        "gabs-start": true,
+        ...(k > 0 ? { "gabs-in": true } : {}),
+        ...(subj ? { "as-nominative": true, role: false } : {}),
+        ...(pred && k === 0 ? { "gabs-pred": true } : {}),
+      });
+    });
+    v[i] = uPlus(x, { gabs: true, "gabs-done": true });
   }
   for (let i = 0; i < n; i++) {
     const x = at(i) as Unit;
@@ -3931,6 +4218,19 @@ function markGenitiveAbsolutes(env: Env, units: Unit[]): Unit[] {
     let si = i + 1;
     while (at(si) && lemmaIn(at(si), ...POSTPOSITIVE)) si++;
     const s = at(si);
+    // Ἔτους τρίτου βασιλεύοντος Βαλτασάρ: after a time genitive, an
+    // indeclinable name is the subject
+    const timeName =
+      isCaselessName(s) &&
+      noPost(x) &&
+      !!p &&
+      pk === i - 1 &&
+      (lemmaIn(p, ...TIME_NOUNS) || lemmaIn(at(pk - 1), ...TIME_NOUNS));
+    if (timeName && isParticiple(x) && caseOf(x) === "G" && !T(u(x, "gabs-done"))) {
+      v[i] = uPlus(x, { gabs: true });
+      v[si] = uPlus(s as Unit, { "gabs-subj": true, "gabs-start": true });
+      continue;
+    }
     if (
       isParticiple(x) &&
       caseOf(x) === "G" &&
@@ -3938,25 +4238,51 @@ function markGenitiveAbsolutes(env: Env, units: Unit[]): Unit[] {
       !(
         p &&
         (is(p, "PREP", "T") ||
-          // (an attributive participle follows its noun directly)
-          (pk === i - 1 && noPost(p) && caseOf(p) === "G" && (isNominal(p) || T(u(p, "phrase")))) ||
+          // (an attributive participle follows its noun directly, agreeing;
+          // after a noun of another case it is the noun's genitive: φωνὴ
+          // θρηνούντων ποιμένων "voice of shepherds wailing")
+          (pk === i - 1 &&
+            noPost(p) &&
+            ((caseOf(p) === "G" &&
+              (isNominal(p) || T(u(p, "phrase"))) &&
+              // (Ἔτους δευτέρου βασιλεύοντος Ἀρταξέρξου: a time genitive of
+              // another gender is no attribute)
+              !(
+                genOf(p) !== false &&
+                genOf(p) !== genOf(x) &&
+                (lemmaIn(p, ...TIME_NOUNS) || lemmaIn(at(pk - 1), ...TIME_NOUNS))
+              )) ||
+              (is(p, "N") &&
+                caseOf(p) === "N" &&
+                !isNameLike(env, p) &&
+                (pk === 0 || !noPost(at(pk - 1)))))) ||
           (is(p, "V", "A") && field(unitSense(env, p), "genitive") !== false))
       ) &&
       s &&
       caseOf(s) === "G" &&
       is(s, "P", "T", "N") &&
-      u(s, "role") !== "possessive" &&
+      // (στραφέντος δὲ αὐτοῦ φόβος: the pronoun right after the participle
+      // is its subject, not the next noun's possessive)
+      (u(s, "role") !== "possessive" || (is(s, "P") && noPost(x))) &&
       numOf(s) === numOf(x) &&
-      (genOf(s) === genOf(x) || genOf(s) === false)
+      genAgree(s, x)
     ) {
-      const np = scanNp([...v], si, true, { want: "G", env });
+      const np0 = is(s, "P")
+        ? ([si + 1, false, s, [si]] as Np)
+        : scanNp([...v], si, true, { want: "G", env });
+      // (an anarthrous subject: τελευτήσαντος ἀνδρὸς δικαίου)
+      const np = np0 ? np0 : scanNp([...v], si, false, { want: "G", env });
       if (np && np !== "name-oblique") {
         v[i] = uPlus(x, { gabs: true });
         for (const m of range(np[0] - si, si)) {
           v[m] = uPlus(
             at(m) as Unit,
             np[3].includes(m)
-              ? { "gabs-subj": true, "gabs-start": true }
+              ? {
+                  "gabs-subj": true,
+                  "gabs-start": true,
+                  ...(u(at(m), "role") === "possessive" ? { role: false } : {}),
+                }
               : { "gabs-subj": true, "gabs-in": true }
           );
         }
@@ -4684,9 +5010,14 @@ export function verseUnits(env: Env, ref: string, words: WordRow[]): Unit[] {
  * that word ("" removes it), before word order moves it with its phrase.
  */
 function setHelpers(units: Unit[]): Unit[] {
-  return units.map((x) => {
+  // (an article's helper "of" makes its infinitive a gerund: "of knowing")
+  const ofArticle = (y: U): boolean =>
+    !!y && is(y, "T") && u(y, "role") === "infinitive" && !["", false].includes(u(y, "helper-set"));
+  return units.map((x, i) => {
     const h = u(x, "helper-set");
-    return h === false ? x : uPlus(x, { helper: h });
+    const g = isInfinitive(x) && ofArticle(i > 0 ? units[i - 1] : false);
+    const y = g ? uPlus(x, { gerund: true }) : x;
+    return h === false ? y : uPlus(y, { helper: h });
   });
 }
 

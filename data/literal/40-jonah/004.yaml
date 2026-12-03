@@ -74,11 +74,11 @@
     - ["because", [11, because]]
     - ["good", 12]
     - ["[is]"]
-    - ["my", [13, infinitive], 15]
-    - ["dying", 14]
+    - ["my", 15]
+    - ["dying", [13, infinitive], 14]
     - ["than", [16, than]]
-    - ["to live", 17]
-    - ["me.", 18]
+    - ["me", 18]
+    - ["to live.", 17]
 
 - verse: 4
   status: draft
@@ -141,7 +141,7 @@
     - ["high above", 16]
     - ["of his", 19]
     - ["head,", [17, absorbed], 18]
-    - ["of shadowing", [20, infinitive], [21, shadow, "σκιάζω"]]
+    - ["to shadow", [20, infinitive], [21, shadow, "σκιάζω"]]
     - ["with him", 22]
     - ["from", 23]
     - ["his", 26]
@@ -199,8 +199,8 @@
     - ["said,", 31]
     - ["Good", 32]
     - ["to me", 33]
-    - ["to die", 34]
     - ["me", 35]
+    - ["to die", 34]
     - ["than", [36, than]]
     - ["to live.", 37]
 

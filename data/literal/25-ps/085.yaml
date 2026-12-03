@@ -178,8 +178,8 @@
     - ["let", [12, gladden, "εὐφραίνω"]]
     - ["my", 15]
     - ["heart", [13, absorbed], 14]
-    - ["be gladdened", [16, infinitive], {cont: 12}]
-    - ["to fear", 17]
+    - ["be gladdened", {cont: 12}]
+    - ["to fear", [16, infinitive], 17]
     - ["your", 20]
     - ["name.", [18, absorbed], 19]
 

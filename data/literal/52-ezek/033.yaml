@@ -166,8 +166,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["my", [2, infinitive], 4]
-    - ["saying", [3, say, "λέγω"]]
+    - ["my", 4]
+    - ["saying", [2, infinitive], [3, say, "λέγω"]]
     - ["to the sinful,", 5, 6]
     - ["Death", 7]
     - ["you will be put to death,", [8, put-to-death, "θανατόω"]]
@@ -322,8 +322,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["my", [2, infinitive], 4]
-    - ["saying", [3, say, "λέγω"]]
+    - ["my", 4]
+    - ["saying", [2, infinitive], [3, say, "λέγω"]]
     - ["to the righteous,", 5, 6]
     - ["This", 7]
     - ["has relied", [8, rely]]
@@ -351,8 +351,8 @@
   literal:
     - ["And", 1]
     - ["in", 2]
-    - ["my", [3, infinitive], 5]
-    - ["saying", [4, say, "λέγω"]]
+    - ["my", 5]
+    - ["saying", [3, infinitive], [4, say, "λέγω"]]
     - ["to the ungodly,", 6, [7, ungodly, "ἀσεβής"]]
     - ["Death", 8]
     - ["you will be put to death,", [9, put-to-death, "θανατόω"]]
@@ -522,8 +522,8 @@
     - ["upon", 3]
     - ["me", 4]
     - ["before", 8]
-    - ["to come", 9]
-    - ["him,", 10]
+    - ["his", 10]
+    - ["coming,", 9]
     - ["and", 11]
     - ["opened", 12]
     - ["my", 13]

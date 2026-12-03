@@ -70,8 +70,8 @@
   literal:
     - ["And", 1]
     - ["Ionas", 3]
-    - ["began", [4, infinitive], [2, begin]]
-    - ["to go in", 5]
+    - ["began", [2, begin]]
+    - ["to go in", [4, infinitive], 5]
     - ["into", 6]
     - ["the city", 7, 8]
     - ["about", 9]

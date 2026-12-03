@@ -123,8 +123,8 @@
     - ["my", 7]
     - ["grace", 8]
     - ["before", 9]
-    - ["my", [10, infinitive], 12]
-    - ["dying;", 11]
+    - ["my", 12]
+    - ["dying;", [10, infinitive], 11]
 
 - verse: 8
   status: draft

@@ -566,67 +566,9 @@
     - ["the treasures", 31, 32]
     - ["of house", 33]
     - ["of [the] lord.", 34]
-- verse: "3kgdms.8.29"
-  why: "τοῦ εἶναι ὀφθαλμούς σου ἠνεῳγμένους ... ἡμέρας καὶ νυκτός: the gerund rule took the time genitive as the infinitive's subject (\"of night's being\"); the subject is your eyes, opened, and ἡμέρας καὶ νυκτός is \"of day and of night\"."
-  literal:
-    - ["of your", [1, infinitive], 4]
-    - ["eyes'", 3]
-    - ["being", 2]
-    - ["opened", [5, open, "ἀνοίγω"]]
-    - ["into", 6]
-    - ["this", 9]
-    - ["house", [7, absorbed], 8]
-    - ["of day", 10]
-    - ["and", 11]
-    - ["of night,", 12]
-    - ["into", 13]
-    - ["the place", 14, 15]
-    - ["which", 16]
-    - ["you said,", 17]
-    - ["My", 21]
-    - ["name", [19, absorbed], 20]
-    - ["will be", 18]
-    - ["there,", 22]
-    - ["to hearken", [23, infinitive], [24, hearken, "εἰσακούω"]]
-    - ["to the prayer", 25, 26]
-    - ["which", 27]
-    - ["your", 31]
-    - ["bondman", [29, absorbed], [30, bondman, "δοῦλος"]]
-    - ["prays", 28]
-    - ["into", 32]
-    - ["this", 35]
-    - ["place", [33, absorbed], 34]
-    - ["of day", 36]
-    - ["and", 37]
-    - ["of night.", 38]
-- verse: "3kgdms.8.31"
-  why: "ἀρὰν τοῦ ἀρᾶσθαι αὐτόν: the pronoun is the infinitive's object, an oath to curse him; the rule made it the subject after a noun that is not a person (\"imprecation of his imprecating\")."
-  literal:
-    - ["As many as", 1]
-    - ["ever", 2]
-    - ["each", 4]
-    - ["sin", 3]
-    - ["to his/its", 7]
-    - ["neighbor,", [5, absorbed], 6]
-    - ["and", 8]
-    - ["if", [9, if]]
-    - ["he/she/it take", 10]
-    - ["upon", 11]
-    - ["him", 12]
-    - ["imprecation", [13, imprecation, "ἀρά"]]
-    - ["to imprecate", [14, infinitive], [15, imprecate, "ἀράομαι"]]
-    - ["him,", 16]
-    - ["and", 17]
-    - ["come", 18]
-    - ["and", 19]
-    - ["confess", [20, confess, "ἐξαγορεύω"]]
-    - ["according to", 21]
-    - ["face", 22]
-    - ["of your", 25]
-    - ["altar", [23, absorbed], 24]
-    - ["in", 26]
-    - ["this", 29]
-    - ["house;", [27, absorbed], 28]
+- word: "3kgdms.8.31#7"
+  english: "his/its"
+  why: "αὐτοῦ: \"his/its\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
 - verse: "3kgdms.8.59"
   why: "τοῦ ποιεῖν τὸ δικαίωμα τοῦ δούλου σου Ἰσραὴλ ῥῆμα ἡμέρας ἐν ἡμέρᾳ: the gerund rule made τὸ δικαίωμα the infinitive's subject because ῥῆμα, an apposition, followed (\"of the statute of your bondman's making\"); the statute is the object: \"to make the statute of your bondman Israel, utterance of day in its day\"."
   literal:
@@ -699,44 +641,6 @@
 - word: "3kgdms.10.7#14"
   tag: "V-PAP-DPM"
   why: "τοῖς λαλοῦσίν μοι: the articular participle, \"the [ones] speaking to me\"; not the finite verb."
-- verse: "3kgdms.10.9"
-  why: "διὰ τὸ ἀγαπᾷν Κύριον τὸν Ἰσραήλ: Κύριον is the infinitive's subject and τὸν Ἰσραήλ its object, \"because of [the] Lord's loving Israel\"; the rules read Κύριον as the object (\"loving [the] Lord Israel\"). Rule fault (ursinia-vff.63 infinitives): an accusative before a second accusative after a transitive articular infinitive is its subject."
-  literal:
-    - ["May", 1]
-    - ["the lord your God", 2, 3, 4, 5]
-    - ["come to be", {cont: 1}]
-    - ["blessed", 6]
-    - ["who", 7]
-    - ["wanted", 8]
-    - ["in", 9]
-    - ["you", 10]
-    - ["to give", 11]
-    - ["you", 12]
-    - ["upon", 13]
-    - ["throne", 14]
-    - ["of Israel,", 15]
-    - ["because of", [16, because-of]]
-    - ["[the]"]
-    - ["lord's", 19]
-    - ["loving", [17, infinitive], 18]
-    - ["Israel", [20, unrendered], 21]
-    - ["to stand", 22]
-    - ["into", 23]
-    - ["the age;", 24, 25]
-    - ["and", 26]
-    - ["he/she/it put", 27]
-    - ["you", 28]
-    - ["king", 29]
-    - ["upon", 30]
-    - ["them", 31]
-    - ["to make", [32, infinitive], 33]
-    - ["decision", 34]
-    - ["in", 35]
-    - ["righteousness", 36]
-    - ["and", 37]
-    - ["in", 38]
-    - ["their", 40]
-    - ["decisions.", [39, decision, "κρίμα"]]
 - word: "3kgdms.10.10#31"
   tag: "N-DSM"
   why: "τῷ βασιλεῖ Σαλωμών: the name in apposition, \"to the king Solomon\" (rule fault: βασιλεύς + name)."
@@ -1550,37 +1454,6 @@
 - word: "3kgdms.2.46h#29"
   sense: basa
   why: "Βασὰ υἱὸς Ἀχειθάλαμ: a person, not the land Bashan."
-- verse: "3kgdms.2.35c"
-  why: "ἕως συντελέσαι αὐτὸν τὸν οἶκον Κυρίου: αὐτόν is the subject of the anarthrous infinitive after ἕως and τὸν οἶκον its object; the rules gave \"until to complete him the house\", Solomon as the thing completed (wrong actor; rule fault, as ursinia-vff.63's accusative subject of an infinitive). Pinned with the gerund the rules give after a preposition, \"until his completing the house\" (as 2:35k μετὰ τὸ οἰκοδομῆσαι αὐτόν)."
-  literal:
-    - ["And", 1]
-    - ["he/she/it took", 2]
-    - ["the daughter", 3, 4]
-    - ["of Pharao,", 5]
-    - ["and", 6]
-    - ["brought", 7]
-    - ["her", 8]
-    - ["in", {cont: 7}]
-    - ["into", 9]
-    - ["the city", 10, 11]
-    - ["of Dauid", 12]
-    - ["until", 13]
-    - ["his", 15]
-    - ["completing", [14, complete, "συντελέω"]]
-    - ["the house", 16, 17]
-    - ["of [the] lord", 18]
-    - ["in", 19]
-    - ["first", 20]
-    - ["and", 21]
-    - ["the wall", 22, 23]
-    - ["of Ierousalem", [24, name, "Ἰερουσαλήμ"]]
-    - ["from round about;", 25]
-    - ["in", 26]
-    - ["seven", 27]
-    - ["years", 28]
-    - ["he/she/it made", 29]
-    - ["and", 30]
-    - ["completed.", 31]
 - verse: "3kgdms.2.35l"
   why: "ἐν τῷ ἔτι Δαυεὶδ ζῆν: an articular infinitive with ἔτι after the article; the rules gave \"in the further David to live\" (rule fault, as 2 Kingdoms 12:18, pinned there the same way). Pinned with the gerund, \"in David's further living\"."
   literal:
@@ -1728,29 +1601,12 @@
     - ["exasperated", [18, exasperate, "παραπικραίνω"]]
     - ["the utterance", 19, 20]
     - ["of [the] lord.", 21]
-- verse: "3kgdms.13.29"
-  why: "ἐπέστρεψεν αὐτὸν εἰς τὴν πόλιν ὁ προφήτης τοῦ θάψαι αὐτόν: τοῦ θάψαι is the purpose of the verb, \"to bury him\"; the rules moved it with the subject (\"the prophet of burying\") and gave both masculine pronouns \"it\" (the man of God, with σῶμα neuter nearest): the open form. Rule fault ursinia-vff.62 4) (τοῦ + infinitive of purpose after a verb)."
-  literal:
-    - ["And", 1]
-    - ["the prophet", 3, 4]
-    - ["lifted", 2]
-    - ["the body", 5, 6]
-    - ["of the human", 7, 8]
-    - ["of God", [9, unrendered], 10]
-    - ["and", 11]
-    - ["laid", 12]
-    - ["it", 13]
-    - ["on", {cont: 12}]
-    - ["upon", 14]
-    - ["the donkey,", 15, 16]
-    - ["and", 17]
-    - ["the prophet", 23, 24]
-    - ["turned again", 18]
-    - ["him/it", 19]
-    - ["into", 20]
-    - ["the city", 21, 22]
-    - ["to bury", [25, infinitive], 26]
-    - ["him/it", 27]
+- word: "3kgdms.13.29#19"
+  english: "him/it"
+  why: "αὐτὸν: \"him/it\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
+- word: "3kgdms.13.29#27"
+  english: "him/it"
+  why: "αὐτὸν: \"him/it\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
 # 3kgdms 14-17
 - word: "3kgdms.14.21#13"
   english: "Rhoboam"

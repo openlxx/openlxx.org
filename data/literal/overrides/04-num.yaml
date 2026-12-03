@@ -418,40 +418,6 @@
 - word: "num.4.42#1"
   subject: ""
   why: "The subject is δῆμος (a collective with the plural verb), which the rule did not move; no \"they\" beside it."
-- verse: "num.3.4"
-  why: "προσφερόντων αὐτῶν πῦρ ἀλλότριον: a genitive absolute, \"they offering foreign fire\"; the rule took Κυρίου before it as its governing noun and gave \"of offering their fire\" (rule fault: a genitive after ἔναντι + noun should not block the absolute). ἀλλότριον is neuter with πῦρ."
-  literal:
-    - ["And", 1]
-    - ["Nadab", [3, name, "Ναδάβ"]]
-    - ["and", 4]
-    - ["Abioud", 5]
-    - ["expired", 2]
-    - ["in front of", 6]
-    - ["[the]"]
-    - ["lord,", 7]
-    - ["they", 9]
-    - ["offering", 8]
-    - ["foreign", 11]
-    - ["fire", 10]
-    - ["in front of", 12]
-    - ["[the]"]
-    - ["lord", 13]
-    - ["in", 14]
-    - ["the wilderness", 15, 16]
-    - ["Seina,", [17, name, "Σεινά"]]
-    - ["and", 18]
-    - ["little children", 19]
-    - ["were not", 20, 21]
-    - ["to them;", 22]
-    - ["and", 23]
-    - ["Eleazar", 25]
-    - ["and", 26]
-    - ["Ithamar", [27, name, "Ἰθαμάρ"]]
-    - ["served as priest", [24, serve-as-priest, "ἱερατεύω"]]
-    - ["with", 28]
-    - ["Aaron", 29]
-    - ["their", 32]
-    - ["father.", [30, absorbed], 31]
 - verse: "num.3.14"
   why: "ἐν τῇ ἐρήμῳ Σεινὰ λέγων: the rules put a comma before Σεινά as if speech opened at the name (\"in the wilderness, Sinai saying\"), which reads as Sinai speaking; the name is the wilderness's, as 3:4 (rule fault in mark-name-speech)."
   literal:
@@ -648,28 +614,9 @@
   lemma: "κατάπαυσις"
   tag: "N-DSF"
   why: "ἐν τῇ καταπαύσει: the noun \"rest\" after the article, not the verb \"he/she/it will rest\" of the Deuteronomy form row."
-- verse: "num.10.35"
-  why: "φυγέτωσαν πάντες οἱ μισοῦντές σε: σε is the object of μισοῦντες, but the split of the third person imperative put it after the verb, \"let all the [ones] hating flee you\". Rule fault: a third imperative's subject phrase must keep its participle's object. Also ἐν τῷ ἐξαίρειν τὴν κιβωτόν: the ark's setting out (intransitive, as 10:34 and 10:33), the possessive gerund."
-  literal:
-    - ["And", 1]
-    - ["it came to be", 2]
-    - ["in", 3]
-    - ["the ark's", 6, 7]
-    - ["setting out", [4, infinitive], [5, set-out, "ἐξαίρω"]]
-    - ["and", 8]
-    - ["Moyses", 10]
-    - ["said,", 9]
-    - ["Awake,", [11, awake, "ἐξεγείρω"]]
-    - ["lord,", 12]
-    - ["let", [13, disperse, "διασκορπίζω"]]
-    - ["your", 16]
-    - ["enemies", [14, absorbed], 15]
-    - ["be dispersed,", {cont: 13}]
-    - ["let", [17, flee, "φεύγω"]]
-    - ["all", 18]
-    - ["the [ones] hating", 19, 20]
-    - ["you", 21]
-    - ["flee.", {cont: 17}]
+- word: "num.10.35#5"
+  sense: set-out
+  why: "ἐξαίρειν: sense set-out here, as the verse was reviewed when pinned."
 - verse: "num.17.8"
   why: "ἐξήνθησεν ἄνθη: the cognate accusative, the rod blossomed flowers; because ἐξανθέω is (intransitive) the rules made the neuter plural its subject, \"flowers blossomed\" (wrong actor). Rule fault: a neuter plural after an intransitive verb whose subject is carried by καί from the verb before is its cognate object. Also τῇ ἐπαύριον \"on the morrow\" (ἐπαύριον's dative \"on\"); after ἐγένετο the rules gave \"to the morrow\"."
   literal:
@@ -2468,41 +2415,6 @@
     - ["he worshiped", 27]
     - ["with his", 30]
     - ["face.", [28, absorbed], 29]
-- verse: "num.22.23"
-  why: "τοῦ εὐθῦναι αὐτήν: a purpose, the donkey the object; the gerund rule after a noun (τῇ ῥάβδῳ) made it the subject, \"of it straightening\". Rule fault: τοῦ + infinitive after a verb's object or instrument is a purpose, as after the verb."
-  literal:
-    - ["And", 1]
-    - ["the donkey", 3, 4]
-    - ["having seen", 2]
-    - ["the angel", 5, 6]
-    - ["of God", [7, unrendered], 8]
-    - ["having withstood", [9, withstand, "ἀνθίστημι"]]
-    - ["in", 10]
-    - ["the way", 11, 12]
-    - ["and", 13]
-    - ["the sword", 14, 15]
-    - ["drawn", [16, draw, "σπάω"]]
-    - ["in", 17]
-    - ["his", 20]
-    - ["hand,", [18, absorbed], 19]
-    - ["and", 21]
-    - ["the donkey", 23, 24]
-    - ["turned aside", [22, turn-aside, "ἐκκλίνω"]]
-    - ["out of", 25]
-    - ["its", 28]
-    - ["way", [26, absorbed], 27]
-    - ["and", 29]
-    - ["was going", 30]
-    - ["into", 31]
-    - ["the plain;", 32, [33, plain, "πεδίον"]]
-    - ["and", 34]
-    - ["he/she/it struck", 35]
-    - ["the donkey", 36, 37]
-    - ["with the staff,", 38, 39]
-    - ["to straighten", [40, infinitive], [41, straighten, "εὐθύνω"]]
-    - ["it", 42]
-    - ["in", 43]
-    - ["the way.", 44, 45]
 - word: "num.22.32#23"
   sense: because
   why: "ὅτι οὐκ ἀστεία ἡ ὁδός σου: the reason."

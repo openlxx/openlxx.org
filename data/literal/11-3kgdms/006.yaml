@@ -192,8 +192,8 @@
     - ["And", 1]
     - ["the house", 2, 3]
     - ["in", 4]
-    - ["its", [5, infinitive], 7]
-    - ["being built", [6, build, "οἰκοδομέω"]]
+    - ["its", 7]
+    - ["being built", [5, infinitive], [6, build, "οἰκοδομέω"]]
     - ["with stones", 8]
     - ["flinty", [9, flinty, "ἀκρότομος"]]
     - ["unwrought", [10, unwrought, "ἀργός"]]
@@ -210,8 +210,8 @@
     - ["in", 22]
     - ["the house", 23, 24]
     - ["in", 25]
-    - ["its", [26, infinitive], 28]
-    - ["being built.", [27, build, "οἰκοδομέω"]]
+    - ["its", 28]
+    - ["being built.", [26, infinitive], [27, build, "οἰκοδομέω"]]
 
 - verse: 8
   status: draft

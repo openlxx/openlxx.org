@@ -361,24 +361,9 @@
     - ["and", 26]
     - ["will reside", [27, reside, "κατοικέω"]]
     - ["there.", 28]
-- verse: "isa.65.24"
-  why: "πρὶν κεκράξαι αὐτούς: the accusative is the infinitive's subject, \"before their shouting\" (as 1 Kgdms 9:13); the rules gave \"before to shout them\", making them the object (rule fault .66 (6)). Τί ἐστιν; \"What is [it]?\": \"What is?\" does not read."
-  literal:
-    - ["And", 1]
-    - ["he/she/it will be", 2]
-    - ["before", 3]
-    - ["their", 5]
-    - ["shouting", [4, shout, "κράζω"]]
-    - ["I", 6]
-    - ["will obey", [7, obey, "ὑπακούω"]]
-    - ["them,", 8]
-    - ["they", 11]
-    - ["further", 9]
-    - ["speaking", 10]
-    - ["I will say,", [12, say, "λέγω"]]
-    - ["What", 13]
-    - ["is", 14]
-    - ["[it]?"]
+- word: "isa.65.24#14"
+  after: "[it]"
+  why: "ἐστιν: [it] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - verse: "isa.66.2"
   why: "καί ἐστιν ἐμὰ πάντα ταῦτα: πάντα ταῦτα is the subject, ἐμά the predicate, \"and all these are mine\"; the rules gave \"and is my all these\" (subject after the verb not moved past the predicate adjective; ἐμά read attributive)."
   literal:
@@ -1830,30 +1815,6 @@
     - ["evil [things],", 11]
     - ["to choose", [12, choose, "ἐκλέγω"]]
     - ["the good;", 13, 14]
-- verse: "isa.7.16"
-  why: "πρὶν ἢ γνῶναι τὸ παιδίον: πρὶν ἤ is one conjunction and τὸ παιδίον the infinitive's subject, \"before the little child's knowing\"; the rules gave \"before or to know the little child\", making the child the object."
-  literal:
-    - ["since", 1]
-    - ["before", 2, [3, prin-phrase]]
-    - ["the little child's", 5, 6]
-    - ["knowing", 4]
-    - ["good", 7]
-    - ["or", 8]
-    - ["bad,", 9]
-    - ["he/she/it disobeys", [10, disobey, "ἀπειθέω"]]
-    - ["malice", 11]
-    - ["to choose", [12, choose, "ἐκλέγω"]]
-    - ["the good,", 13, 14]
-    - ["and", 15]
-    - ["the land", 17, [18, land]]
-    - ["will be left", [16, leave, "καταλείπω"]]
-    - ["which", 19]
-    - ["you", 20]
-    - ["fear", 21]
-    - ["from", 22]
-    - ["face", 23]
-    - ["of the two", 24, 25]
-    - ["kings.", 26]
 - verse: "isa.7.22"
   why: "καὶ ἔσται ἀπὸ τοῦ πλεῖστον ποιεῖν γάλα: τοῦ goes with the infinitive (πλεῖστον is adverbial), \"from making most milk\"; the rules paired τοῦ with πλεῖστον (article-disagrees). καὶ ἔσται impersonal \"it will be\" (as 7:18, 21, 23)."
   literal:
@@ -3741,9 +3702,6 @@
 - word: "isa.13.8#25"
   subject: "they"
   why: "καὶ τὸ πρόσωπον αὐτῶν ὡς φλὸξ μεταβαλοῦσιν: τὸ πρόσωπον is the object of the plural verb; without the pronoun the face read as the subject."
-- word: "isa.13.10#21"
-  english: "the"
-  why: "σκοτισθήσεται τοῦ ἡλίου ἀνατέλλοντος: a genitive absolute with its subject first, \"the sun rising\"; \"of the sun rising\" read as a possessive (rule fault .69 (4))."
 - word: "isa.13.12#7"
   sense: than
   why: "μᾶλλον ἤ: \"more than\"."

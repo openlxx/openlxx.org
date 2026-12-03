@@ -16,14 +16,14 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["Doek", [2, infinitive], [4, name, "Δωήκ"]]
+    - ["Doek", [4, name, "Δωήκ"]]
     - ["the Idoumaios's", 5, [6, name, "Ἰδουμαῖος"]]
-    - ["coming", 3]
+    - ["coming", [2, infinitive], 3]
     - ["and", 7]
-    - ["to declare", 8]
+    - ["declaring", 8]
     - ["to Saoul", [9, unrendered], 10]
     - ["and", 11]
-    - ["to say", 12]
+    - ["saying", 12]
     - ["to him,", 13]
     - ["Dauid", 15]
     - ["came", 14]

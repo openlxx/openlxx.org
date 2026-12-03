@@ -560,9 +560,9 @@
   status: draft
   literal:
     - ["until", 1]
-    - ["the old", [2, infinitive], 4, 5]
+    - ["the old", 4, 5]
     - ["of days'", 6]
-    - ["coming,", 3]
+    - ["coming,", [2, infinitive], 3]
     - ["and", 7]
     - ["the judgment", 8, 9]
     - ["he/she/it gave", [10, give, "δίδωμι"]]

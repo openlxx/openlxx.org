@@ -9,8 +9,8 @@
   literal:
     - ["And", 1]
     - ["in", 2]
-    - ["your", [3, infinitive], 5]
-    - ["measuring out", [4, measure-out, "καταμετρέω"]]
+    - ["your", 5]
+    - ["measuring out", [3, infinitive], [4, measure-out, "καταμετρέω"]]
     - ["the earth", 6, 7]
     - ["in", 8]
     - ["inheritance", 9]
@@ -129,7 +129,7 @@
     - ["for", [18, for]]
     - ["possession", 19]
     - ["cities", 20]
-    - ["of residing.", [21, infinitive], 22]
+    - ["to reside.", [21, infinitive], 22]
 
 - verse: 6
   status: draft
@@ -378,7 +378,7 @@
     - ["and", 20]
     - ["into", 21]
     - ["salvation,", [22, salvation, "σωτήριον"]]
-    - ["of appeasing", [23, infinitive], [24, appease, "ἐξιλάσκομαι"]]
+    - ["to appease", [23, infinitive], [24, appease, "ἐξιλάσκομαι"]]
     - ["concerning", 25]
     - ["you,", 26]
     - ["[the] lord God", 28, 29]
@@ -432,7 +432,7 @@
     - ["the whole burnt offerings", 41, 42]
     - ["and", 43]
     - ["the [things] of the salvation,", 44, 45, [46, salvation, "σωτήριον"]]
-    - ["of appeasing", [47, infinitive], [48, appease, "ἐξιλάσκομαι"]]
+    - ["to appease", [47, infinitive], [48, appease, "ἐξιλάσκομαι"]]
     - ["on behalf of", [49, on-behalf-of]]
     - ["the house", 50, 51]
     - ["of Israel.", 52]

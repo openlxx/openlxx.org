@@ -401,17 +401,15 @@ function npInternalMoves(span0: Unit[]): Unit[] {
       else {
         // (past the subject after it, which moves before it next)
         let z = k + 1;
-        while (z < cur.length && T(u(cur[z], "inf-np"))) z++;
+        while (z < cur.length && (T(u(cur[z], "inf-np")) || u(cur[z], "role") === "inf-subject"))
+          z++;
         const run = cur.slice(i, e).map((y) => uPlus(y, { "after-inf": false }));
         span = [...cur.slice(0, i), ...cur.slice(e, z), ...run, ...cur.slice(z)];
       }
     } else if (u(x, "role") === "inf-subject" && !T(u(x, "moved")) && p && isInfinitive(p)) {
       // an articular infinitive's subject goes before it as a possessive
-      span = move(
-        lsc(span, i, uPlus(x, { moved: true })),
-        i,
-        pp && lemmaIn(pp, "μή") ? i - 2 : i - 1
-      );
+      const t0 = pp && lemmaIn(pp, "μή") ? i - 2 : i - 1;
+      span = move(lsc(span, i, uPlus(x, { moved: true })), i, t0 - silentArticle(span, t0));
       i++;
     } else if (is(x, "R") && caseOf(x) === "G" && lemmaIn(nx, "ἕνεκα") && !T(u(nx, "moved"))) {
       // οὗ εἵνεκεν: "on account of which"
@@ -652,6 +650,16 @@ function npInternalMoves(span0: Unit[]): Unit[] {
 }
 
 /**
+ * 1 when the word before index K is an infinitive's silent article (ἐν τῷ
+ * διδόναι: no English, no helper): the subject goes before it, so that the
+ * article stays aligned with its infinitive ("in [the] lord's giving").
+ */
+const silentArticle = (span: Unit[], k: number): number => {
+  const t = k > 0 ? span[k - 1] : undefined;
+  return t && is(t, "T") && u(t, "role") === "infinitive" && str(u(t, "helper")) === "" ? 1 : 0;
+};
+
+/**
  * `move-verbal-subjects`: the subject phrase of an articular infinitive goes
  * before it as a possessive ("after Lot's being separated"); a genitive
  * absolute's subject goes before its participle in the nominative ("he being
@@ -676,7 +684,8 @@ function moveVerbalSubjects(span0: Unit[]): Unit[] {
     ) {
       const end = blockEnd(span, i + 1, "inf-np");
       const sp = lsc(span, end - 1, uPlus(span[end - 1], { "poss-s": true }));
-      const to = i > 0 && lemmaIn(sp[i - 1], "μή") ? i - 1 : i;
+      const t0 = i > 0 && lemmaIn(sp[i - 1], "μή") ? i - 1 : i;
+      const to = t0 - silentArticle(sp, t0);
       span = moveRange(sp, i + 1, end, to);
       i = i + 1 + (end - i - 1);
     } else if (
@@ -691,13 +700,28 @@ function moveVerbalSubjects(span0: Unit[]): Unit[] {
       const end = blockEnd(span, s, "inf-np");
       span = moveRange(span, s, end, i);
       i = i + 1 + (end - s);
+    } else if (T(u(x, "gabs-pred")) && !T(u(x, "moved"))) {
+      // πολλοῦ πλούτου μου γενομένου "my wealth having come to be much"
+      const k = span.findIndex((y, m) => m > i && T(u(y, "gabs")));
+      if (k < 0) i++;
+      else {
+        span = move(lsc(span, i, uPlus(x, { moved: true, "gabs-subj": false })), i, k);
+        // (the subject's first word takes the phrase's capital)
+        if (T(u(x, "cap")))
+          span = lsc(
+            lsc(span, i, uPlus(span[i], { cap: true })),
+            k,
+            uPlus(span[k], { cap: false })
+          );
+      }
     } else if (T(u(x, "gabs")) && i + 1 < span.length && T(u(span[i + 1], "gabs-subj"))) {
       const end = blockEnd(span, i + 1, "gabs-subj");
       const to = i > 0 && lemmaIn(span[i - 1], "ἔτι") ? i - 1 : i;
       let sp = [
         ...take(span, i + 1),
         ...take(span.slice(i + 1), end - i - 1).map((y) =>
-          is(y, "P", "F") ? uPlus(y, { "as-nominative": true }) : y
+          // (not a possessive: πληρουμένων τῶν ἁμαρτιῶν αὐτῶν "their sins")
+          is(y, "P", "F") && u(y, "role") !== "possessive" ? uPlus(y, { "as-nominative": true }) : y
         ),
         ...span.slice(end),
       ];
@@ -824,6 +848,7 @@ const PARTICLES = [
   "apart",
   "on",
   "near",
+  "ablaze",
   // (not particles, but the object pronoun goes before them too: "strung me
   // together", "make me like", "put me to death", "handed us over")
   "together",
@@ -896,7 +921,10 @@ function placeParticles(env: Env, span0: Unit[]): Unit[] {
       PARTICLES.includes(tail) &&
       is(nx, "P", "F") &&
       caseOf(nx) === "A" &&
-      u(nx, "role") !== "possessive"
+      u(nx, "role") !== "possessive" &&
+      // (not an infinitive's subject moved before it: "drew near him to die")
+      !T(u(nx, "inf-np")) &&
+      u(nx, "role") !== "inf-subject"
     ) {
       const piece: Unit = {
         "tail-piece": true,
@@ -3308,6 +3336,8 @@ interface Piece {
   refs: Ref[];
   speech: boolean;
   prefix: boolean;
+  /** an empty piece that joins the piece before it (πρὶν ἤ: ἤ with "before") */
+  back?: boolean;
 }
 
 /** A generated segment: its English and its refs. */
@@ -3411,6 +3441,7 @@ function spanToSegments(env: Env, span0: Unit[], spanCap: boolean): Seg[] {
       refs,
       speech,
       prefix: is(x, "T") && refs.length > 0,
+      back: lemmaIn(x, "ἤ") && u(x, "sense") === "prin-phrase",
     });
     const refs = u(x, "refs") as Ref[];
     const subj = u(x, "subj");
@@ -3486,10 +3517,19 @@ function spanToSegments(env: Env, span0: Unit[], spanCap: boolean): Seg[] {
       }
       return [mk(compose(e, false), refs)];
     })();
+    // (a participle subject's "'s" on its last piece: "the [one] heading's entering")
+    const mainS =
+      T(u(x, "poss-s")) && typeof e !== "string" && main.length > 0
+        ? main.map((pc, j) =>
+            j === main.length - 1 && pc.text !== ""
+              ? { ...pc, text: pc.text + (numOf(x) === "P" && pc.text.endsWith("s") ? "'" : "'s") }
+              : pc
+          )
+        : main;
     const all = [
       // a supplied word before the word goes after its case helper: "of [the] lord"
       ...(T(u(x, "before")) && helper === "" ? [mk(str(u(x, "before")), [])] : []),
-      ...main,
+      ...mainS,
       ...(T(u(x, "after")) ? [mk(str(u(x, "after")), [])] : []),
     ];
     // only the first piece opens direct speech
@@ -3504,7 +3544,10 @@ function spanToSegments(env: Env, span0: Unit[], spanCap: boolean): Seg[] {
   for (let pi = 0; pi < pieces.length; pi++) {
     const p = pieces[pi];
     const more = pi + 1 < pieces.length;
-    if (stringTrimBoth(p.text) === "") {
+    if (stringTrimBoth(p.text) === "" && p.back && merged.length > 0 && carry.length === 0) {
+      const last = merged[merged.length - 1];
+      merged[merged.length - 1] = { ...last, refs: [...last.refs, ...p.refs] };
+    } else if (stringTrimBoth(p.text) === "") {
       carry = [...carry, ...p.refs];
       sp = sp || p.speech;
     } else if (

@@ -935,8 +935,8 @@
   status: draft
   literal:
     - ["Because of", [1, because-of]]
-    - ["his", [2, infinitive], 4]
-    - ["loving", [3, love, "ἀγαπάω"]]
+    - ["his", 4]
+    - ["loving", [2, infinitive], [3, love, "ἀγαπάω"]]
     - ["your", 7]
     - ["fathers,", [5, absorbed], 6]
     - ["and", 8]

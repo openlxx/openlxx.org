@@ -206,8 +206,8 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["my", [2, infinitive], 4]
-    - ["gathering", 3]
+    - ["my", 4]
+    - ["gathering", [2, infinitive], 3]
     - ["the gatekeepers", 5, [6, gatekeeper, "πυλωρός"]]
 
 - verse: 26
@@ -396,7 +396,7 @@
   literal:
     - ["Upon", 1]
     - ["gate", 2]
-    - ["of lauding", [3, infinitive], 4]
+    - ["to laud", [3, infinitive], 4]
     - ["opposite", 5]
     - ["them", 6]
     - ["they went up", 7]

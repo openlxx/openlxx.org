@@ -123,12 +123,6 @@
 - word: "prov.22.15#9"
   before: "[are]"
   why: "Verbless: ῥάβδος δὲ καὶ παιδεία μακρὰν ἀπ’ αὐτοῦ."
-- word: "prov.22.16#10"
-  english: "to rich"
-  why: "Substantive πλουσίῳ, the recipient; the adjective's (dative \"in\") is for its own object."
-- word: "prov.23.4#5"
-  english: "to rich"
-  why: "Substantive πλουσίῳ; the adjective's (dative \"in\") is for its own object."
 - word: "prov.23.5#13"
   tag: "N-NPF"
   why: "πτέρυγες nominative plural, the subject of κατεσκεύασται."
@@ -1365,24 +1359,9 @@
     - ["not", 20]
     - ["worthy", 21]
     - ["of her/it.", 22]
-- verse: "prov.3.28"
-  why: "δυνατοῦ σου ὄντος εὖ ποιεῖν: a genitive absolute with its predicate adjective first; the rules gave \"of mighty you being well to make\" (rule fault: the genitive absolute with a predicate before its subject); εὖ ποιεῖν is to do well (ποιέω do). Written by the rules: subject, participle, predicate, no \"of\"."
-  literal:
-    - ["Do not say,", 1, 2]
-    - ["Having gone back", [3, go-back, "ἐπανέρχομαι"]]
-    - ["come again,", [4, come-again, "ἐπανήκω"]]
-    - ["tomorrow", 5]
-    - ["I will give,", 6]
-    - ["you", 8]
-    - ["being", 9]
-    - ["mighty", [7, mighty, "δυνατός"]]
-    - ["well", 10]
-    - ["to do;", [11, do]]
-    - ["for", 13]
-    - ["you do not know", 12, 14]
-    - ["what", 15]
-    - ["the [one] coming on", 17, [18, come-on, "ἔπειμι"]]
-    - ["will bear.", 16]
+- word: "prov.3.28#11"
+  sense: do
+  why: "ποιεῖν: sense do here, as the verse was reviewed when pinned."
 - verse: "prov.3.30"
   why: "μή τί σε ἐργάσηται κακόν: lest he/she/it work you anything bad; with the indefinite τι before the object pronoun the rules kept \"lest anything you he/she/it work bad\", which does not read. Written with the verb before its objects."
   literal:
@@ -2582,29 +2561,6 @@
     - ["treasures", [8, absorbed], 9]
     - ["I will fill full", [11, fill-full, "ἐμπίπλημι"]]
     - ["with good.", 12]
-- verse: "prov.8.23"
-  why: "πρὸ τοῦ τὴν γῆν ποιῆσαι: the articular infinitive with its object between article and infinitive, \"before making the earth\"; the rules gave \"the the earth to make\" (doubled article, rule fault; as 2 Chronicles 36:13)."
-  literal:
-    - ["before", 1]
-    - ["the age", 2, 3]
-    - ["he/she/it founded", [4, found, "θεμελιόω"]]
-    - ["me", 5]
-    - ["in", 6]
-    - ["beginning,", 7]
-    - ["before", 8]
-    - ["making", [9, infinitive], 12]
-    - ["the earth", 10, 11]
-- verse: "prov.8.24"
-  why: "πρὸ τοῦ τὰς ἀβύσσους ποιῆσαι: as 8:23, \"before making the abysses\"."
-  literal:
-    - ["and", 1]
-    - ["before", 2]
-    - ["making", [3, infinitive], 6]
-    - ["the abysses,", 4, [5, abyss, "ἄβυσσος"]]
-    - ["before", 7]
-    - ["going forward", [8, infinitive], [9, go-forward, "προέρχομαι"]]
-    - ["the springs", 10, 11]
-    - ["of the waters,", 12, 13]
 # Proverbs 17-20
 - word: "prov.17.1#7"
   sense: than
@@ -3227,9 +3183,6 @@
 - word: "prov.29.24#2"
   tag: "V-PMI-3S"
   why: "μερίζεται κλέπτῃ is middle, \"apportions with a thief\", not passive."
-- word: "prov.29.26#4"
-  english: "of governing"
-  why: "πρόσωπα ἡγουμένων: the genitive participle is the faces' owner; \"faces governing\" made the faces govern."
 - word: "prov.29.27#2"
   before: "[is]"
   why: "Verbless: βδέλυγμα δίκαιος ἀνὴρ ἀδίκῳ."

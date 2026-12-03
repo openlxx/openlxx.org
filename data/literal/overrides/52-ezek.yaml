@@ -266,12 +266,6 @@
 - word: "ezek.36.2#18"
   subject: ""
   why: "ἔρημα αἰώνια ... ἐγενήθη: the neuter plural ἔρημα αἰώνια is the subject; no pronoun beside it."
-- word: "ezek.36.3#15"
-  english: "being hated"
-  why: "ἀντὶ τοῦ ἀτιμασθῆναι ὑμᾶς καὶ μισηθῆναι ὑμᾶς: the second infinitive shares the article, a gerund like the first."
-- word: "ezek.36.3#16"
-  english: "your"
-  why: "μισηθῆναι ὑμᾶς: the subject of the gerund, as ἀτιμασθῆναι ὑμᾶς \"your being dishonored\"."
 - word: "ezek.36.3#28"
   english: "nations"
   why: "τοῖς καταλοίποις ἔθνεσιν: κατάλοιπος is attributive; the helper \"to\" was doubled (\"to the residue to nations\")."
@@ -606,29 +600,6 @@
     - ["Te,", [41, name-te]]
     - ["the mass grave", 42, [43, mass-grave, "πολυάνδριον"]]
     - ["of Gog;", [44, unrendered], [45, gog, "Γώγ"]]
-- verse: "ezek.39.27"
-  why: "ἐν τῷ ἀποστρέψαι με ... καὶ συναγαγεῖν με αὐτούς: the second infinitive shares the article and its subject με, a gerund like the first, \"and my gathering them\"; the rules gave \"to gather me them\" (rule fault, as Gen 19:33 ἀναστῆναι)."
-  literal:
-    - ["in", 1]
-    - ["my", [2, infinitive], 4]
-    - ["turning", [3, turn-back, "ἀποστρέφω"]]
-    - ["them", 5]
-    - ["back", {cont: 3}]
-    - ["out of", 6]
-    - ["the nations", 7, 8]
-    - ["and", 9]
-    - ["my", 11]
-    - ["gathering", 10]
-    - ["them", 12]
-    - ["out of", 13]
-    - ["the countries", 14, [15, country, "χώρα"]]
-    - ["of the nations,", 16, 17]
-    - ["and", 18]
-    - ["I will be sanctified", [19, sanctify, "ἁγιάζω"]]
-    - ["in", 20]
-    - ["them", 21]
-    - ["in sight of", 22]
-    - ["the nations;", 23, 24]
 - word: "ezek.39.15#27"
   sense: gog
   why: "Γώγ in Ezekiel 38-39 is Gog, not Og of Bashan."
@@ -2297,9 +2268,6 @@
 - word: "ezek.23.45#14"
   tag: "N-NPF"
   why: "μοιχαλίδες εἰσίν: nominative predicate, not the vocative of James 4:4."
-- word: "ezek.23.45#15"
-  subject: "they"
-  why: "μοιχαλίδες εἰσίν: the predicate moved after the verb left \"adulteresses are\" with no subject."
 - word: "ezek.23.49#17"
   sense: that
   why: "γνώσεσθε διότι ἐγὼ Κύριος: what is known, as ὅτι; \"since\" would make it a reason."
@@ -2639,9 +2607,6 @@
 - word: "ezek.21.19#19"
   tag: "A-NPF"
   why: "αἱ δύο: the indeclinable numeral as the nominative subject with αἱ; the indeclinable tag failed the article agreement check."
-- word: "ezek.21.22#7"
-  english: "of casting"
-  why: "τοῦ βαλεῖν χάρακα: the articular infinitive as in the rest of the verse (\"of opening\", \"of casting\"); after the name it lost its \"of\"."
 - word: "ezek.21.23#2"
   after: "[is]"
   why: "καὶ αὐτὸς αὐτοῖς ὡς μαντευόμενος: verbless; \"And he to them as divining\" does not read."
@@ -3140,39 +3105,12 @@
 - word: "ezek.35.15#10"
   english: "he/she/it will be utterly consumed"
   why: "ἐξαναλωθήσεται: the future passive; the rule doubled the verb's last word (\"utterly consumed consume\") from the multi-word (verb ...) field (rule fault)."
-- verse: "ezek.33.11"
-  why: "καὶ ζῇν αὐτόν: αὐτόν is the subject of the intransitive infinitive (\"and him/it to live\"); the rules made it the object, \"to live it\" (rule fault: an accusative after an intransitive infinitive past καί). αὐτοῦ of the ungodly [one], a person: open form, not \"its\"."
-  literal:
-    - ["Say", 1]
-    - ["to them,", 2]
-    - ["I", 4]
-    - ["live,", 3]
-    - ["these", 5]
-    - ["[the]"]
-    - ["lord", 7]
-    - ["says,", 6]
-    - ["I do not wish", 8, 9]
-    - ["the death", 10, 11]
-    - ["of the ungodly,", 12, [13, ungodly, "ἀσεβής"]]
-    - ["as", 14]
-    - ["to turn back", [15, turn-back, "ἀποστρέφω"]]
-    - ["the ungodly", 16, 17]
-    - ["from", 18]
-    - ["his/its", 21]
-    - ["way", [19, absorbed], 20]
-    - ["and", 22]
-    - ["him/it", 24]
-    - ["to live.", 23]
-    - ["To turning", [25, turning, "ἀποστροφή"]]
-    - ["turn back", [26, turn-back, "ἀποστρέφω"]]
-    - ["from", 27]
-    - ["your", 30]
-    - ["way;", [28, absorbed], 29]
-    - ["and", 31]
-    - ["why", [32, why-phrase], [33, why]]
-    - ["do you die,", [34, die, "ἀποθνῄσκω"]]
-    - ["house", 35]
-    - ["of Israel?", 36]
+- word: "ezek.33.11#21"
+  english: "his/its"
+  why: "αὐτοῦ: \"his/its\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
+- word: "ezek.33.11#24"
+  english: "him/it"
+  why: "αὐτόν: \"him/it\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
 - word: "ezek.33.12#13"
   english: "him/it"
   why: "αὐτὸν: \"him/it\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
