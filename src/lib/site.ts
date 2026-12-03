@@ -167,6 +167,11 @@ export async function loadRead(ssrDir = SSR_DIR, dir = WEB_DIR): Promise<express
   return readHandler((page) => ssr.pageHtml(template, page, page), dir);
 }
 
+/** A search's query string answered as data (web/search.ts SearchRun), for the page and the API. */
+export type SearchRun = (
+  query: Record<string, unknown>
+) => Promise<{ status: number; search: unknown }>;
+
 /** Answers a search's query string with the HTTP status and the page. */
 export type SearchAnswer = (
   query: Record<string, unknown>
@@ -187,9 +192,7 @@ export type RenderPage = (
 
 interface Ssr {
   pageHtml: (template: string, page: unknown, embed: unknown, viewer?: Viewer | null) => string;
-  openSearch: (
-    path: string
-  ) => Promise<(query: Record<string, unknown>) => Promise<{ status: number; search: unknown }>>;
+  openSearch: (path: string) => Promise<SearchRun>;
   openReview: (path: string, audio: string) => Promise<Omit<ReviewPages, "render">>;
   openVerseLinks: (path: string) => Promise<VerseLink>;
 }
@@ -217,12 +220,18 @@ export async function loadPages(ssrDir = SSR_DIR): Promise<RenderPage> {
  * The search page's answers (web/search.ts), rendered with the same React
  * components as the prerendered pages. The database is opened once, here.
  */
-export async function loadSearch(ssrDir = SSR_DIR, db = GSB_DB): Promise<SearchAnswer> {
+export async function loadSearch(
+  ssrDir = SSR_DIR,
+  db = GSB_DB
+): Promise<{ answer: SearchAnswer; run: SearchRun }> {
   const { ssr, render } = await loadSsr(ssrDir);
   const run = await ssr.openSearch(db);
-  return async (query) => {
-    const { status, search } = await run(query);
-    return { status, html: render({ kind: "search", search }) };
+  return {
+    run,
+    answer: async (query) => {
+      const { status, search } = await run(query);
+      return { status, html: render({ kind: "search", search }) };
+    },
   };
 }
 

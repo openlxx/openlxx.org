@@ -7,7 +7,7 @@ import express from "express";
 import { existsSync } from "node:fs";
 import * as sqlite from "sqlite";
 import sqlite3 from "sqlite3";
-import { GSB_DB } from "./site.js";
+import { GSB_DB, type SearchRun } from "./site.js";
 
 /** Verse refs per page of a lemma's verses. */
 export const LEMMA_PAGE = 500;
@@ -59,6 +59,31 @@ export interface ApiVerse {
   readonly readable: string | null;
 }
 
+/** What the API reads of a search's answer (web/src/page.ts Search). */
+interface Search {
+  q: string;
+  in: string;
+  failed?: boolean;
+  results?: {
+    total: number;
+    books: { english: string; count: number }[];
+    lemmas: { lemma: string }[];
+    hits: {
+      ref: string;
+      label: string;
+      href: string;
+      words: number[];
+      greek: string[];
+      english: string[] | null;
+    }[];
+    page: number;
+    pages: number;
+    note?: string;
+  };
+}
+
+const KINDS = ["greek", "lemma", "english"];
+
 interface BookRow {
   id: string;
   slug: string;
@@ -89,8 +114,11 @@ export function verseRange(labels: readonly string[], range: string): [number, n
   return i >= 0 && j >= i ? [i, j] : null;
 }
 
-/** Opens the database once, read only, and returns the /api/v1 routes. */
-export async function loadApi(path = GSB_DB): Promise<express.Router> {
+/**
+ * Opens the database once, read only, and returns the /api/v1 routes; with
+ * SEARCH (the /search/ page's, web/search.ts) /api/v1/search too.
+ */
+export async function loadApi(path = GSB_DB, search?: SearchRun): Promise<express.Router> {
   const router = express.Router();
   router.use((_req, res, next) => {
     res.set("Access-Control-Allow-Origin", "*");
@@ -151,6 +179,7 @@ export async function loadApi(path = GSB_DB): Promise<express.Router> {
         chapter: "/api/v1/books/{book}/{chapter}",
         verses: "/api/v1/books/{book}/{chapter}/{verse or from-to}",
         lemma: "/api/v1/lemmas/{lemma}?page={n}",
+        search: "/api/v1/search?q={query}&kind={greek|lemma|english}&page={n}",
       },
       docs: "https://github.com/openlxx/openlxx.org#the-api",
     })
@@ -191,6 +220,43 @@ export async function loadApi(path = GSB_DB): Promise<express.Router> {
       answer(res, entry);
     })
   );
+
+  if (search)
+    router.get(
+      "/search",
+      safe(async (req, res) => {
+        const [q, kind] = [param(req.query.q).trim(), param(req.query.kind)];
+        if (kind && !KINDS.includes(kind))
+          return fail(res, 400, "kind is greek, lemma or english; leave it out to guess.");
+        const { status, search: found } = await search({ q, kind, page: param(req.query.page) });
+        const { q: asked, in: as, failed, results: r } = found as Search;
+        if (failed) return fail(res, status, "The search failed; try again later.");
+        if (!r)
+          return fail(
+            res,
+            400,
+            "Give q some letters or digits: /api/v1/search?q=κῆτος&kind=lemma."
+          );
+        answer(res, {
+          q: asked,
+          kind: as,
+          total: r.total,
+          page: r.page,
+          pages: r.pages,
+          ...(r.note && { note: r.note }),
+          books: r.books,
+          lemmas: r.lemmas.map((l) => l.lemma),
+          hits: r.hits.map(({ ref, label, href, words, greek, english }) => ({
+            ref,
+            label,
+            href,
+            words,
+            greek,
+            english,
+          })),
+        });
+      })
+    );
 
   router.use((_req, res) => fail(res, 404, "No such route: see /api/v1/ for the routes."));
   return router;

@@ -248,9 +248,16 @@ export async function openSearch(path: string): Promise<SearchRun> {
     );
     // The Greek word by word, to mark the words that matched.
     const words = await db.all<
-      { ref: string; pre: string | null; word: string; post: string | null; lemma: string | null }[]
+      {
+        ref: string;
+        n: number;
+        pre: string | null;
+        word: string;
+        post: string | null;
+        lemma: string | null;
+      }[]
     >(
-      `SELECT w.ref, w.pre, w.word, w.post, coalesce(o.lemma, w.lemma) AS lemma
+      `SELECT w.ref, w.n, w.pre, w.word, w.post, coalesce(o.lemma, w.lemma) AS lemma
        FROM words w
        LEFT JOIN translation_words o ON o.ref = w.ref AND o.n = w.n AND o.layer = 'literal' AND o.cont = 0
        WHERE w.ref IN (SELECT value FROM json_each(?)) ORDER BY w.ref, w.n`,
@@ -261,16 +268,12 @@ export async function openSearch(path: string): Promise<SearchRun> {
     const wanted = new Set(found.flat());
 
     const hits = rows.map((r) => {
-      const greek = marked(
-        (wordsOf.get(r.ref) ?? []).map((w) => [
-          w.pre ?? "",
-          w.word,
-          w.post ?? "",
-          kind === "lemma"
-            ? wanted.has(w.lemma ?? "")
-            : kind === "greek" && ts.some((t) => matches(fold(w.word), t)),
-        ])
-      );
+      const verseWords = wordsOf.get(r.ref) ?? [];
+      const hit = (w: (typeof words)[number]) =>
+        kind === "lemma"
+          ? wanted.has(w.lemma ?? "")
+          : kind === "greek" && ts.some((t) => matches(fold(w.word), t));
+      const greek = marked(verseWords.map((w) => [w.pre ?? "", w.word, w.post ?? "", hit(w)]));
       const englishHit = (word: string) =>
         kind === "english" &&
         word
@@ -285,6 +288,8 @@ export async function openSearch(path: string): Promise<SearchRun> {
       }
       const { anchor, numbers } = verseNumbers(r.slug, r.ref, r.swete_ref, r.english_ref);
       return {
+        ref: r.ref,
+        words: verseWords.filter(hit).map((w) => w.n),
         href: `${studyHref(r.slug, r.chapter)}#${anchor}`,
         label: `${r.book} ${r.chapter}:${r.verse}${numbers?.english ? ` (English ${numbers.english})` : ""}`,
         greek,

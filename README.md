@@ -102,8 +102,43 @@ slug, english, greek }, chapter, verses }`. `{book}` is the slug
 - `GET /api/v1/lemmas/{lemma}?page={n}`: `{ lemma, senses: [{ sense, gloss,
 readable, why }], uses, forms: [{ form, uses }], verses: { total, page,
 pages, refs } }`, the lemma exactly as the concordance spells it (`ἀρχή`),
-  with its verses' refs 500 to a page. `/search/?kind=lemma` finds a lemma
-  typed without accents.
+  with its verses' refs 500 to a page. `/api/v1/search?kind=lemma` finds a
+  lemma typed without accents.
+
+- `GET /api/v1/search?q={query}&kind={greek|lemma|english}&page={n}` (#133):
+  the `/search/` page's search (`web/search.ts`) as JSON, 100 verses to a
+  page. `kind` is guessed from the query when left out (Latin letters:
+  `english`, else `greek`); accents are optional, and a trailing `*` matches
+  a prefix.
+
+  ```json
+  {
+    "q": "κητος",
+    "kind": "lemma",
+    "total": 9,
+    "page": 1,
+    "pages": 1,
+    "books": [{ "english": "Genesis", "count": 1 }],
+    "lemmas": ["κῆτος"],
+    "hits": [
+      {
+        "ref": "gen.1.21",
+        "label": "Genesis 1:21",
+        "href": "/study/genesis/1/#genesis-1-21",
+        "words": [6],
+        "greek": ["καὶ ἐποίησεν ὁ θεὸς τὰ ", "κήτη", " τὰ μεγάλα …"],
+        "english": ["And God made the great sea monsters …"]
+      }
+    ]
+  }
+  ```
+
+  `words` are the numbers of the Greek words that matched (none for an
+  English search); `greek` and `english` (the literal layer, or the approved
+  readable one where only it matched) alternate text and matched words, so
+  the odd indexes are the matches. `note` says why nothing was searched (a
+  lemma prefix matching over 200 lemmas). An empty query or an unknown `kind`
+  is a 400.
 
 ## The review council
 
