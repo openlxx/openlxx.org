@@ -8,14 +8,17 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { Ajv2020 } from "ajv/dist/2020.js";
 import { dataFiles, kindOf, yamlProblems } from "./data-yaml.js";
+import { parseApparatus } from "./swete-apparatus.js";
 
 const USAGE = `Usage: npm run gsb:validate [-- -h|--help]
 
 Checks every YAML data file under data/ against the JSON Schema for its kind
 (data/schema/*.schema.json): the concordance, the avoid list, the literal
 overrides and phrases, the generated literal chapters and the translation
-files. Each problem names the file and the place in it (/0/senses/1 is the
+files, and every Swete apparatus leaf (data/sources/swete/apparatus/, parsed
+and checked against swete-apparatus.schema.json). Each problem names the file and the place in it (/0/senses/1 is the
 first entry's second sense). A YAML file there with no schema, or an .scm
 file, is an error too. Run as \`make check/data\` (part of \`make check\`).
 `;
@@ -27,10 +30,39 @@ function allFiles(dir: string): string[] {
   );
 }
 
+/** Problems with each Swete apparatus leaf: its parse problems, then the schema's. */
+function apparatusProblems(paths: readonly string[]): string[] {
+  if (paths.length === 0) return [];
+  const ajv = new Ajv2020({
+    allErrors: true,
+    strict: true,
+    strictTuples: false,
+    unicodeRegExp: true,
+  });
+  const check = ajv.compile(
+    JSON.parse(readFileSync("data/schema/swete-apparatus.schema.json", "utf8")) as object
+  );
+  return paths.flatMap((p) => {
+    const file = parseApparatus(readFileSync(p, "utf8"));
+    if (file.problems.length) return file.problems.map((m) => `${p}: ${m}`);
+    return check(file)
+      ? []
+      : (check.errors ?? []).map(
+          (e) => `${p}: ${e.instancePath || "/"}: ${e.message ?? "invalid"}`
+        );
+  });
+}
+
 /** The problems with data/ (empty when every file is valid), and how many files were checked. */
 export function validate(): { problems: string[]; checked: number } {
+  const apparatus = allFiles("data")
+    .map((p) => p.replaceAll("\\", "/"))
+    .filter((p) => /^data\/sources\/swete\/apparatus\/[^/]+\/v[0-9]+-[0-9]+\.txt$/.test(p));
   const files = dataFiles();
-  const problems = files.flatMap((p) => yamlProblems(p, readFileSync(p, "utf8"), kindOf(p)!));
+  const problems = [
+    ...files.flatMap((p) => yamlProblems(p, readFileSync(p, "utf8"), kindOf(p)!)),
+    ...apparatusProblems(apparatus),
+  ];
   for (const p of allFiles("data")) {
     if (p.endsWith(".scm")) {
       problems.push(`${p}: the data files are YAML now; write it as .yaml (data/README.md)`);
@@ -40,7 +72,7 @@ export function validate(): { problems: string[]; checked: number } {
       );
     }
   }
-  return { problems, checked: files.length };
+  return { problems, checked: files.length + apparatus.length };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

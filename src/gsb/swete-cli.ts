@@ -38,6 +38,15 @@ import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { readText } from "./core.js";
 import { stringLess, stringToNumber } from "./guile.js";
+import {
+  type ApparatusFile,
+  apparatusRows,
+  comparable,
+  editDistance,
+  parseApparatus,
+  ROWS_HEADER,
+  type Status,
+} from "./swete-apparatus.js";
 import { basisGaps, compareReadings, scoreSeeds, type Seed, seedErrors } from "./swete-audit.js";
 import {
   type Box,
@@ -135,6 +144,21 @@ Standing audit (one done leaf in twenty; the gsb-transcribe skill, "Standing aud
                                 detection rate, the seeded errors missed
   audit lint BOOK [LEAF]        decision rows whose basis does not name the change
                                 they record (both OCRs agree, the chosen marks differ)
+
+Apparatus (the notes at the foot of each leaf; ${ROOT}/README.md, "The apparatus"):
+  apparatus ocr BOOK LEAF [Y0 Y1 X0 X1]
+                                create the leaf's apparatus file, set or suggest the
+                                band below the main text, cut reading strips and OCR
+                                it (Tesseract grc); prints the OCR to start from
+  apparatus flag BOOK LEAF LINE TEXT BASIS
+                                log a decision: BASIS 'image: ...', 'ambiguous: ...'
+                                or 'dropped: ...' (a version or the Three, rule 21)
+  apparatus done BOOK LEAF      check the file parses and stamp it done
+  apparatus status BOOK         done / wip / missing / FAIL per leaf, notes, and how
+                                much of the OCR was corrected; exit 1 on FAIL
+  apparatus rows BOOK           write ${ROOT}/apparatus/NN-<id>.tsv (one row per
+                                witness) from the done leaves, and report every
+                                lemma that matches no word span of its verse
 
 Images go to $GSB_SWETE_CACHE (default ~/.cache/gsb-swete)/<scan>/work/<book>-LLLL/.
 Example session:
@@ -1341,6 +1365,244 @@ function provenance(info: Info, run: readonly LeafPage[]): string[][] {
   });
 }
 
+// ---- apparatus (#218) ----------------------------------------------------------
+// Swete's notes at the foot of each leaf, one file per leaf beside the page
+// files: apparatus/<book>/vN-LLLL.txt and its .decisions.tsv. Format and
+// method in data/sources/swete/README.md ("The apparatus").
+
+const APPARATUS_METHOD = "swete-apparatus-1";
+const APPARATUS_DECISIONS_HEADER = "book\tscan\tleaf\tline\ttext\tbasis";
+const apparatusDir = (info: Info) => `${ROOT}/apparatus/${info.book}`;
+const apparatusPath = (info: Info, leaf: number) =>
+  `${apparatusDir(info)}/${leafName(info, leaf)}.txt`;
+const apparatusDecisionsPath = (info: Info, leaf: number) =>
+  `${apparatusDir(info)}/${leafName(info, leaf)}.decisions.tsv`;
+const apparatusOcrPath = (info: Info, leaf: number) =>
+  `${cacheDir()}/${info.scan}/work/${info.book}-${pad(leaf, 4)}/apparatus.ocr.txt`;
+
+function loadApparatus(info: Info, leaf: number): ApparatusFile {
+  const path = apparatusPath(info, leaf);
+  if (!existsSync(path))
+    die(`${path} does not exist: run ${SWETE} apparatus ocr ${info.book} ${leaf} first`);
+  return parseApparatus(readText(path));
+}
+
+/** The band below the main text: the OCR lines under the page file's box, less the page number. */
+function suggestBand(info: Info, leaf: number): Box {
+  const main = pageBox(info, leaf, loadPage(info, leaf));
+  const lines = (hocrOf(info, leaf, "tess.hocr") ?? []).filter(
+    ([y0, , ws]) => y0 > main[1] + 10 && !ws.every(([, , , , t]) => /^[0-9]+$/.test(t))
+  );
+  if (lines.length === 0)
+    die(
+      `the OCR finds no lines below the main text: give the band by hand, Y0 Y1 X0 X1 in page pixels`
+    );
+  return [
+    Math.min(...lines.map(([y0]) => y0)) - 12,
+    Math.max(...lines.map(([, y1]) => y1)) + 12,
+    // The notes run to the full measure, past the main box's right edge (which
+    // stops short of the margin numbers); the left margin siglum stays out.
+    main[2] - 25,
+    main[3] + 70,
+  ];
+}
+
+function cmdApparatusOcr(book: string, leafS: string, coords: string[]): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const img = needFile(scanFile(info, leaf, "jpg"), info, leaf);
+  const path = apparatusPath(info, leaf);
+  if (coords.length !== 0 && coords.length !== 4)
+    die("apparatus ocr takes BOOK LEAF, optionally followed by all four of Y0 Y1 X0 X1");
+  mkdirP(apparatusDir(info));
+  if (!existsSync(path)) {
+    writeFile(
+      path,
+      `# ${info.scan} leaf ${pad(leaf, 4)} (printed page ${printedPage(info, leaf)})\n`
+    );
+    say(`created ${path}`);
+  }
+  const box: Box =
+    coords.length === 4
+      ? (coords.map(
+          (s) => stringToNumber(s) ?? die("box values must be numbers: Y0 Y1 X0 X1")
+        ) as Box)
+      : ((loadApparatus(info, leaf).box as Box | null) ?? suggestBand(info, leaf));
+  const [y0, y1, x0, x1] = box;
+  writeFile(path, setHeaderLine(readText(path), "box", `# box ${y0} ${y1} ${x0} ${x1}`));
+  const dir = workDir(info, leaf);
+  ffmpeg(
+    "-i",
+    img,
+    "-vf",
+    `drawbox=x=${x0}:y=${y0}:w=${x1 - x0}:h=${y1 - y0}:color=red@0.8:t=5,scale=1000:-1`,
+    `${dir}/apparatus-box.png`
+  );
+  // Strips of about three lines at full size, overlapping, for reading.
+  deletePrefixed(dir, "apparatus-strip-");
+  const step = 150;
+  for (let top = y0, k = 1; top < y1; top += step, k++) {
+    const file = `${dir}/apparatus-strip-${pad(k, 2)}.png`;
+    ffmpeg(
+      "-i",
+      img,
+      "-vf",
+      cropFilter(x0, Math.max(0, top - 20), x1, Math.min(y1, top + step + 20), 1),
+      file
+    );
+    say(file);
+  }
+  // Tesseract grc on the band at 2x (reads the small type better than 1x).
+  const band = `${dir}/apparatus-band.png`;
+  ffmpeg("-i", img, "-vf", cropFilter(x0, y0, x1, y1, 2), band);
+  const tess = spawnSync("tesseract", [band, "-", "-l", "grc", "--psm", "6"], {
+    encoding: "utf8",
+    env: { ...process.env, TESSDATA_PREFIX: `${cacheDir()}/tessdata` },
+  });
+  if (tess.status !== 0)
+    die(`tesseract failed on the apparatus of leaf ${leaf}: run make gsb/swete/doctor`);
+  writeFileSync(apparatusOcrPath(info, leaf), tess.stdout);
+  say(`box ${y0} ${y1} ${x0} ${x1} in ${path}; preview ${dir}/apparatus-box.png`);
+  say(`OCR (Tesseract grc, ${apparatusOcrPath(info, leaf)}):`);
+  out.push(tess.stdout);
+  say(
+    `Check the preview (every apparatus line of this book, no page number), read the strips, and write the notes below the header: one line per verse, 1:11 NOTE | NOTE ... (data/sources/swete/README.md, "The apparatus"). To change the band: ${SWETE} apparatus ocr ${book} ${leaf} Y0 Y1 X0 X1`
+  );
+}
+
+function cmdApparatusFlag(
+  book: string,
+  leafS: string,
+  lineS: string,
+  text: string,
+  basis: string
+): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const file = loadApparatus(info, leaf);
+  const line = stringToNumber(lineS) ?? die("LINE must be a number");
+  const e =
+    file.lines.find((l) => l.line === line) ??
+    die(`${apparatusPath(info, leaf)} has no line ${line}`);
+  if (!/^(image( \([0-9]+x\))?|ambiguous|dropped):/.test(basis) || /[\t\n]/.test(basis + text))
+    die(
+      "BASIS starts 'image:', 'ambiguous:' or 'dropped:' (a version or the Three, rule 21), with no tabs"
+    );
+  if (!basis.startsWith("dropped:") && !e.text.includes(text.normalize("NFC")))
+    die(`line ${line} has no ${text}: ${e.ref} ${e.text}`);
+  const path = apparatusDecisionsPath(info, leaf);
+  const rows = existsSync(path) ? readText(path) : APPARATUS_DECISIONS_HEADER + "\n";
+  writeFile(
+    path,
+    rows +
+      [book, info.scan, String(leaf), String(line), text.normalize("NFC"), basis].join("\t") +
+      "\n"
+  );
+  say(`logged in ${path}: line ${line} ${text}  ${basis}`);
+}
+
+function cmdApparatusDone(book: string, leafS: string): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const file = loadApparatus(info, leaf);
+  for (const p of file.problems) say(`fail: ${p}`);
+  if (file.lines.length === 0) say("fail: no notes yet: write them below the header");
+  if (file.problems.length || file.lines.length === 0)
+    die(`leaf ${leaf} is not done: fix the lines above and rerun`);
+  const path = apparatusPath(info, leaf);
+  writeFile(path, setHeaderLine(readText(path), "done", `# done ${today()} ${APPARATUS_METHOD}`));
+  say(`${path} stamped done. Next: ${SWETE} apparatus status ${book}`);
+}
+
+function cmdApparatusStatus(book: string): void {
+  const info = bookInfo(book);
+  let fails = 0;
+  let chars = 0;
+  let edits = 0;
+  const counts = new Map<string, number>();
+  say(`${book} apparatus: leaves ${info.first}-${info.last}`);
+  for (let leaf = info.first as number; leaf <= (info.last as number); leaf += info.step) {
+    const path = apparatusPath(info, leaf);
+    const file = existsSync(path) ? parseApparatus(readText(path)) : null;
+    const state =
+      file === null ? "missing" : file.problems.length ? "FAIL" : file.done ? "done" : "wip";
+    counts.set(state, (counts.get(state) ?? 0) + 1);
+    if (state === "FAIL") fails++;
+    const ocr = apparatusOcrPath(info, leaf);
+    let quality = "";
+    if (file?.done && existsSync(ocr)) {
+      const a = comparable(readText(ocr), false);
+      const b = comparable(readText(path), true);
+      const d = editDistance(a, b);
+      chars += b.length;
+      edits += d;
+      quality = `  OCR ${d}/${b.length} characters corrected (${((100 * d) / b.length).toFixed(1)}%)`;
+    }
+    const notes = file ? file.lines.reduce((n, l) => n + l.notes.length, 0) : 0;
+    say(`${leafName(info, leaf)}  ${padRight(state, 7)}${file ? ` ${notes} notes` : ""}${quality}`);
+    for (const p of file?.problems ?? []) say(`    fail: ${p}`);
+  }
+  say(["done", "wip", "FAIL", "missing"].map((s) => `${counts.get(s) ?? 0} ${s}`).join(", "));
+  if (chars)
+    say(`OCR: ${edits} of ${chars} characters corrected (${((100 * edits) / chars).toFixed(1)}%)`);
+  throw new Exit(fails > 0 ? 1 : 0);
+}
+
+/** Swete's own `c:v` -> verse text, from the book's page files (his numbers, not the common ones). */
+function sweteVerses(info: Info): Map<string, string> {
+  const own = presentPages(info).map(([leaf, page]): LeafPage => [
+    leaf,
+    {
+      ...page,
+      lines: page.lines.map(([n, t]): [number, string] => [n, t.replace(/\{=[^}]*\}/g, "")]),
+    },
+  ]);
+  return new Map(bookVerses(own)[0].map(([c, v, t]) => [`${c}:${v}`, t]));
+}
+
+function cmdApparatusRows(book: string): void {
+  const info = bookInfo(book);
+  const leaves = listDir(apparatusDir(info))
+    .flatMap((f) => {
+      const m = /^v[0-9]+-([0-9]+)\.txt$/.exec(f);
+      return m ? [Number(m[1])] : [];
+    })
+    .sort((a, b) => a - b)
+    .map((leaf): [number, ApparatusFile] => [leaf, loadApparatus(info, leaf)])
+    .filter(([, f]) => f.done !== null);
+  const { rows, status } = apparatusRows(book, leaves, sweteVerses(info));
+  const file = `${ROOT}/apparatus/${nnOf(book)}-${book}.tsv`;
+  if (writeFile(file, ROWS_HEADER + "\n" + rows.map((r) => r.join("\t") + "\n").join("")))
+    say(`wrote ${file}`);
+  const notes = leaves.reduce((n, [, f]) => n + f.lines.reduce((k, l) => k + l.notes.length, 0), 0);
+  // One line per note in the report (a note's rows share its status).
+  const seen = new Set<string>();
+  for (const [i, r] of rows.entries()) {
+    const key = `${r[2]}:${r[3]}:${r[4]}:${r[1]}`;
+    if (status[i] === "ok" || status[i] === "title" || seen.has(key)) continue;
+    seen.add(key);
+    say(`${status[i]}  ${r[1]} leaf ${r[2]} line ${r[3]} note ${r[4]}: ${r[5] || "(no lemma)"}`);
+  }
+  const by = (s: Status) => status.filter((x) => x === s).length;
+  const lemmaRows = rows.length - by("no-lemma") - by("title");
+  say(
+    `${leaves.length} done leaves, ${notes} notes, ${rows.length} rows; lemma matched in ${by("ok")} of ${lemmaRows} rows with a lemma (${lemmaRows ? ((100 * by("ok")) / lemmaRows).toFixed(1) : "0"}%): ${by("unmatched")} unmatched, ${by("ambiguous")} ambiguous, ${by("no-verse")} no such verse; ${by("no-lemma")} rows with no lemma, ${by("title")} title rows`
+  );
+}
+
+function cmdApparatus(args: string[]): void {
+  const [sub, ...r] = args;
+  const n = r.length;
+  if (sub === "ocr" && n >= 2) return cmdApparatusOcr(r[0], r[1], r.slice(2));
+  if (sub === "flag" && n === 5) return cmdApparatusFlag(r[0], r[1], r[2], r[3], r[4]);
+  if (sub === "done" && n === 2) return cmdApparatusDone(r[0], r[1]);
+  if (sub === "status" && n === 1) return cmdApparatusStatus(r[0]);
+  if (sub === "rows" && n === 1) return cmdApparatusRows(r[0]);
+  err.push(`${PROGRAM}: unknown apparatus command or wrong arguments: ${args.join(" ")}\n\n`);
+  err.push(usage());
+  throw new Exit(2);
+}
+
 // ---- main ----------------------------------------------------------------------
 
 function main(args: string[]): void {
@@ -1365,6 +1627,7 @@ function main(args: string[]): void {
     return cmdStatus(rest[0], rest.slice(1));
   }
   if (cmd === "merge" && n === 0) return cmdMerge();
+  if (cmd === "apparatus") return cmdApparatus(rest);
   if (cmd === "audit" && rest[0] === "blind" && n === 3) return cmdAuditBlind(rest[1], rest[2]);
   if (cmd === "audit" && rest[0] === "compare" && (n === 4 || n === 5))
     return cmdAuditCompare(rest[1], rest[2], rest[3], rest[4]);

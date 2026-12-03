@@ -491,6 +491,32 @@ follow from the done leaf before it.
 first leaf up to the first gap, so a verse or word that crosses into a leaf
 another agent did comes out whole once both are done.
 
+## The apparatus (#218)
+
+Swete's notes at the foot of a leaf go in their own file,
+`data/sources/swete/apparatus/<book>/vN-LLLL.txt`, after the leaf's page file
+has its box. Format, rules and method: `data/sources/swete/README.md`, "The
+apparatus"; read it first. Per leaf:
+
+```sh
+npm run gsb:swete -- apparatus ocr ruth 571     # band, strips, OCR (printed)
+# read box preview and every apparatus-strip-NN.png; write the notes from the
+# OCR, corrected word by word against the image (zoom X0 Y0 X1 Y1 4 where unsure)
+npm run gsb:swete -- apparatus flag ruth 571 3 'εκλαυσᾱ|' 'image (4x): ...'
+npm run gsb:swete -- apparatus done ruth 571
+npm run gsb:swete -- apparatus rows ruth        # every lemma must match; fix or leave reported
+make gsb/swete/apparatus/status BOOK=ruth
+```
+
+Hazards from the Ruth pilot: Tesseract reads the siglum `A` as Greek `Α` or
+`ἃ`, puts accents on the unaccented Greek, reads `om` as `οἵη`, `pr` as `ΡΥ`
+and `+` as `Ἔ`; the margin siglum (`A` at the start or end of the first
+apparatus line) is not a note; a thin stroke against a word (`πληρης|`) is
+not a separator; `(item 2)`, `(bis)`, `1°` and `2°` decide where the note
+applies; a lemma in `{...}` is ours, supplied only where one word of the
+verse is plainly meant. Drop and flag (`'dropped: ...'`) any version or the
+Three (rule 21). About 1.5 minutes and 4-6 image reads per leaf.
+
 ## Standing audit (one done leaf in twenty)
 
 The coordinator audits one done leaf in twenty, picked at random
