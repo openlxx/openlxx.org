@@ -207,6 +207,28 @@ describe("gsb-swete audit compare", () => {
   });
 });
 
+describe("gsb-swete apparatus on data/", () => {
+  const rows = `${SWETE}/apparatus/08-ruth.tsv`;
+  it("reproduces the committed rows of Ruth and matches every lemma", () => {
+    rmSync(join(root, rows));
+    const r = inCopy(() => swete(["apparatus", "rows", "ruth"]));
+    expect([r.code, r.stderr]).toEqual([0, ""]);
+    expect(r.stdout).toMatch(/7 done leaves, .* \(100\.0%\): 0 unmatched, 0 ambiguous/);
+    expect(readFileSync(join(root, rows)).equals(readFileSync(rows))).toBe(true);
+  });
+  it("shows every leaf of Ruth done", () => {
+    const r = inCopy(() => swete(["apparatus", "status", "ruth"]));
+    expect([r.code, r.stdout.split("\n").at(-2)]).toEqual([0, "7 done, 0 wip, 0 FAIL, 0 missing"]);
+  });
+  it("answers bad arguments with its usage", () => {
+    const r = swete(["apparatus", "nope"]);
+    expect([r.code, r.stderr.split("\n")[0]]).toEqual([
+      2,
+      "gsb-swete: unknown apparatus command or wrong arguments: nope",
+    ]);
+  });
+});
+
 describe("gsb-swete-verses on data/", () => {
   it("previews a book's table from its pages", () => {
     const r = sweteVerses([`${SWETE}/pages/obad`]);

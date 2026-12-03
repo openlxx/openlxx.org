@@ -45,7 +45,7 @@ leaf numbers here; the images and OCR layers stay out of the repo
 
 ## Transcription conventions
 
-- **Main text only.** Running heads, the critical apparatus, marginal chapter
+- **Main text only.** Running heads, the critical apparatus (transcribed apart: *The apparatus* below), marginal chapter
   and verse numbers and the marginal manuscript sigla are left out.
 - **Spelling, accents, breathings, iota subscripts and capitals exactly as
   printed**, including Swete's habits: the acute before a capitalized
@@ -546,6 +546,119 @@ Version `swete-pilot-1` (Genesis leaves 33–37, Daniel 522–525; the pilot's
 526-527 held only their first two lines and were redone with `swete-2`) did steps 1–4 by
 hand with throwaway scripts; its measured accuracy, cost and hazards are in the
 beads issue `ursinia-vff.6` in jamesaorson/ursinia, the project's first home.
+
+## The apparatus
+
+Swete's critical apparatus, the small notes at the foot of each leaf, is
+transcribed beside the page files (#218, part of #217). Pilot: Ruth, leaves
+570-576 (`make gsb/swete/apparatus/status BOOK=ruth`). It is not yet loaded
+into `gsb.sqlite` or shown on the site (#217).
+
+| File | What |
+|---|---|
+| `apparatus/<book>/v<vol>-<leaf>.txt` | One leaf's notes for this book, as printed (the source of truth). |
+| `apparatus/<book>/v<vol>-<leaf>.decisions.tsv` | That leaf's decisions: `book scan leaf line text basis`, written by `apparatus flag`. |
+| `apparatus/NN-<id>.tsv` | Generated (`make gsb/swete/apparatus/rows BOOK=ruth`): one row per witness of each note, from the done leaves. |
+
+### Apparatus file format
+
+```text
+# theoldtestamenti00unknuoft leaf 0571 (printed page 539)
+# box 2591 3047 159 2013
+# done 2026-12-03 swete-apparatus-1
+1:11 {Νωεμείν} Νοομμειν A | θυγ. μου] + πορευθηται A | {ἄνδρας} ανδρες A
+1:15 {Νωεμεὶν} Νοεμμειν A | συννυμφος] pr η A | επιστραφητι B*A] επιστραφηθι B¹ᵇ
+```
+
+The header is as in the page files (`box` is the apparatus band, `Y0 Y1 X0
+X1`). Then **one line per verse entry**: Swete's own `chapter:verse` (his
+Roman numeral is printed only where the chapter changes, his verse number in
+bold; we write both on every line), a space, and the notes **as printed**,
+separated by ` | `. `inscr` and `subscr` are the title notes (`Subscr Ρουθ B
+τελος της Ρουθ A` is `subscr Ρουθ B τελος της Ρουθ A`). A note wrapped over
+printed lines is one line; a word hyphenated at a line end is joined
+(`Νοομ-μειν` is `Νοομμειν`).
+
+As printed: the Greek unaccented, as Swete sets it; his sigla with their
+correctors and marks in Unicode modifier letters (`B*`, `Bᵃᵇ`, `B¹ᵇ`, `Aᵐᵍ`,
+`ℵᶜ·ᵃ`, `B?ᵛⁱᵈ`: a superscript `?` is written on the line); his Latin
+(`om`, `pr`, `+`, `sup ras`, `in mg`, `seq ras 1 lit`, `(sic)`, `(superscr)`,
+`(item 2)`, `(bis)`, `1°`, `2°`); abbreviations with their point (`θυγ. μου`,
+`συλλ.`) or bar (`κ̅ς̅`, `π̅ρ̅ς̅`, a combining overline U+0305 on each letter;
+`Δᾱδ` with ᾱ); a thin upright stroke printed against a word (`εκλαυσᾱ|`,
+`πληρης|`) is kept against it, and is not a separator. Codex A is Latin `A`,
+never Greek `Α`. The margin siglum beside the first apparatus line (the
+manuscript the apparatus collates, left on even pages, right on odd) is not
+a note and is left out.
+
+A note is one of:
+
+- `lemma] readings`: the words of our text before `]`, perhaps with
+  witnesses that read them (`επιστραφητι B*A]`), an occurrence (`αυτου 2°]`),
+  an abbreviation (`θυγ. μου]`) or a remark (`ενκατελιπεν (εγκ. Bᵇ)]`);
+- `om words sigla`: the words omitted are the lemma (`om και γε A`);
+- `{lemma} readings`: Swete prints the reading alone (`Νοομμειν A`); the
+  lemma in braces is **ours**, the word of our verse text the reading stands
+  for, written as in our text, never printed by Swete. Supply it only where
+  one word or span of the verse is plainly the one meant; otherwise leave
+  the note without a lemma (its rows say `no-lemma`).
+
+Readings are words followed by their witnesses: `pr X` adds X before the
+lemma, `+ X` after it, `om` omits it, plain words replace it. A
+parenthesized group with sigla, `(τις BᵃᵇA)`, gives more readings.
+
+**Rule 21.** Only Greek manuscripts. A note's citation of a version (Latin,
+Syriac, Coptic, Armenian, Ethiopic and the like) or of Aquila, Symmachus or
+Theodotion (α′ σ′ θ′, οἱ γ′) is left out of the file and recorded with
+`apparatus flag BOOK LEAF LINE TEXT 'dropped: ...'`; `make check/data`
+fails on a capitalized Latin abbreviation (`Syr`, `Aq`) or a primed Greek
+letter in a note. Ruth has none.
+
+`make check/data` parses every apparatus file and checks it against
+`data/schema/swete-apparatus.schema.json`.
+
+### Rows
+
+`apparatus rows BOOK` writes `apparatus/NN-<id>.tsv`, one row per witness of
+each reading (and per witness printed with a lemma): `book ref leaf line
+note lemma words matched witness kind op reading marks status`. `ref` is
+Swete's own numbering; `words` the lemma's word span in our verse text
+(`n` or `n-m`, the numbering of `data/greek/`, `<ref>#<n>`) and `matched`
+those words; `kind` is `substitution`, `omission`, `addition`,
+`transposition` (the same words in another order) or `agrees` (the witness
+reads our text: lemma witnesses, `θυγατηρ BA`, a correction written over an
+erasure that gives our text). A parenthesized reading inside the lemma
+(`(πειν B*)`) is anchored to the whole lemma. `(item N)` repeats the note's
+rows at verse N; `(bis)` gives a row for each of the two places.
+
+Lemmas are matched without accents, breathings or punctuation; `θυγ.`
+matches by prefix, a barred `κ̅ς̅` as a nomen sacrum. A lemma that matches
+no span (`unmatched`), or more than one with no `1°`/`2°` (`ambiguous`), is
+reported by `apparatus rows` and never guessed. Ruth: 155 notes, 178 rows,
+every lemma matched.
+
+### Method (version `swete-apparatus-1`)
+
+1. `npm run gsb:swete -- apparatus ocr BOOK LEAF` (after the leaf's page
+   file has its box): suggests the band below the main text, writes
+   `apparatus-box.png`, reading strips `apparatus-strip-NN.png` and the
+   Tesseract `grc` OCR of the band at 2x (`apparatus.ocr.txt`) in the leaf's
+   work directory, and prints the OCR. Check the preview; set the band with
+   `... apparatus ocr BOOK LEAF Y0 Y1 X0 X1` if it misses a line.
+2. Read every strip and write the notes, starting from the OCR, checking each
+   word, siglum and mark against the image; zoom (`zoom BOOK LEAF X0 Y0 X1 Y1
+   4`) wherever unsure.
+3. Record each uncertain or unusual reading, and every dropped citation,
+   with `apparatus flag`.
+4. `apparatus done BOOK LEAF`, then `apparatus rows BOOK`: settle every
+   `unmatched` or `ambiguous` lemma against the image (a misread lemma, a
+   missing `2°`) or leave it reported.
+
+`apparatus status BOOK` gives each leaf's state and how much of the OCR was
+corrected (the edit distance between the OCR and the file, spaces, digits
+and our refs and supplied lemmas left out). Ruth: 598 of 2283 characters
+(26%); 20% with Greek `Α` read as the siglum `A`, 17% with diacritics
+ignored as well (the OCR accents the unaccented apparatus).
 
 ## License
 

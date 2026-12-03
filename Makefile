@@ -199,6 +199,20 @@ gsb/swete/status: ## Show done/missing/failing Swete leaves (BOOK=gen)
 	fi
 	$(JS_EXEC) run --silent gsb:swete -- status $(or $(BOOK),gen)
 
+.PHONY: gsb/swete/apparatus/status
+gsb/swete/apparatus/status: ## Show done/missing/failing Swete apparatus leaves and OCR quality (BOOK=ruth)
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:swete -- apparatus status $(or $(BOOK),ruth)
+
+.PHONY: gsb/swete/apparatus/rows
+gsb/swete/apparatus/rows: ## Rebuild a book's apparatus rows (NN-<id>.tsv) and report unmatched lemmas (BOOK=ruth)
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:swete -- apparatus rows $(or $(BOOK),ruth)
+
 # Concurrent agents take the lock first: /bin/mkdir ~/.cache/gsb-swete/merge.lock
 # (never plain mkdir, which may be aliased to mkdir -p); remove it after.
 .PHONY: gsb/swete/merge
