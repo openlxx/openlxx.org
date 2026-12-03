@@ -541,6 +541,10 @@ export type SearchKind = "greek" | "lemma" | "english";
 
 /** A verse found: text and matched words alternate, so odd indexes are the matches. */
 export interface SearchHit {
+  /** "gen.1.21" */
+  ref: string;
+  /** The numbers (words.n) of the Greek words that matched; none for an English search. */
+  words: number[];
   href: string;
   /** "Genesis 1:21" */
   label: string;

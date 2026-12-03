@@ -17,6 +17,7 @@ import {
   loadRead,
   loadReview,
   loadSearch,
+  GSB_DB,
   progressHandler,
   reviewHandler,
   saveVersionHandler,
@@ -52,9 +53,10 @@ async function main() {
     registerController(app, controller);
   }
   app.use("/audio/word", audioHandler());
-  app.get("/search/", searchHandler(await loadSearch()));
-  // The public read API (#132): JSON over gsb.sqlite, documented in README.md.
-  app.use("/api/v1", await loadApi());
+  const search = await loadSearch();
+  app.get("/search/", searchHandler(search.answer));
+  // The public API (#132, #133): JSON over gsb.sqlite, documented in README.md.
+  app.use("/api/v1", await loadApi(GSB_DB, search.run));
   // The review council (#89): every /review/ route has the member and a CSRF check.
   app.use("/review", councilAuth(), attentionCount);
   const render = await loadPages();

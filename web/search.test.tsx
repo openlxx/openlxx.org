@@ -4,6 +4,7 @@ import type { AddressInfo } from "node:net";
 import { join } from "node:path";
 import { renderToString } from "react-dom/server";
 import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
+import { loadApi } from "../src/lib/api.js";
 import { searchHandler } from "../src/lib/site.js";
 import { openSearch, type SearchRun } from "./search.js";
 import { App } from "./src/App.js";
@@ -17,13 +18,15 @@ describe("search", () => {
   beforeAll(async () => {
     if (!existsSync(DB)) throw new Error(`${DB} is missing: run \`make gsb/db\` first.`);
     run = await openSearch(DB);
-    const app = express().get(
-      "/search/",
-      searchHandler(async (query) => {
-        const { status, search } = await run(query);
-        return { status, html: renderToString(<App page={{ kind: "search", search }} />) };
-      })
-    );
+    const app = express()
+      .get(
+        "/search/",
+        searchHandler(async (query) => {
+          const { status, search } = await run(query);
+          return { status, html: renderToString(<App page={{ kind: "search", search }} />) };
+        })
+      )
+      .use("/api/v1", await loadApi(DB, run));
     const server = await new Promise<ReturnType<typeof app.listen>>((resolve) => {
       const s = app.listen(0, "127.0.0.1", () => resolve(s));
     });
@@ -42,6 +45,7 @@ describe("search", () => {
       label: "Genesis 1:21",
     });
     expect(r.hits[0].greek[1]).toBe("κήτη");
+    expect(r.hits[0]).toMatchObject({ ref: "gen.1.21", words: [6] });
     expect(r.hits.map((h) => h.label)).toContain("Jonah 2:1");
   });
 
@@ -95,6 +99,45 @@ describe("search", () => {
       }
     }
   );
+
+  describe("as JSON (#133)", () => {
+    interface Found {
+      error: string;
+      kind: string;
+      total: number;
+      page: number;
+      pages: number;
+      lemmas: string[];
+      hits: { ref: string; label: string; words: number[]; english: string[] | null }[];
+    }
+    const api = async (query: string) => {
+      const res = await fetch(`${base}/api/v1/search?${query}`);
+      return { status: res.status, body: (await res.json()) as Found };
+    };
+
+    it("gives a lemma's verses with the matched words' numbers", async () => {
+      const { status, body } = await api(`q=${encodeURIComponent("κητος")}&kind=lemma`);
+      expect(status).toBe(200);
+      expect(body).toMatchObject({ kind: "lemma", lemmas: ["κῆτος"], page: 1, license: "CC0-1.0" });
+      expect(body.hits[0]).toMatchObject({ ref: "gen.1.21", label: "Genesis 1:21", words: [6] });
+    });
+
+    it("finds English, guessing the kind, and pages", async () => {
+      const { body } = await api("q=God&page=2");
+      expect(body).toMatchObject({ kind: "english", page: 2 });
+      expect(body.pages).toBeGreaterThan(2);
+      expect(body.hits[0].words).toEqual([]);
+      expect(body.hits[0].english?.length).toBeGreaterThan(1);
+    });
+
+    it("refuses an empty query or an unknown kind with a 400 that says what to send", async () => {
+      for (const query of ["", "q=%21%21", "q=God&kind=hebrew"]) {
+        const { status, body } = await api(query);
+        expect(status, query).toBe(400);
+        expect(body.error, query).toMatch(/q|kind/);
+      }
+    });
+  });
 
   it("says nothing matched, honestly", async () => {
     const html = await (await fetch(`${base}/search/?q=zzzzqx&kind=english`)).text();
