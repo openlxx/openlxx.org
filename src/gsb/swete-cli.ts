@@ -65,6 +65,7 @@ import {
   rowsRevision,
   staleRows,
   suggestBox,
+  type Word,
 } from "./swete.js";
 
 const PROGRAM = "gsb-swete";
@@ -643,15 +644,25 @@ function makeSheets(
   const lines = mainLines(info, leaf, box);
   const todo = rows.filter((r) => isTodo(decisions[r.decision]));
   deletePrefixed(dir, "sheet-");
-  // Word box (with the next word for an enclitic), else the whole line.
+  const toks = pageTokens(page);
+  const oToks = ocrTokens(lines);
+  const lineOf = new Map<number, number | null>();
+  const ocrLine = (n: number) => {
+    if (!lineOf.has(n)) lineOf.set(n, ocrLineOf(toks, oToks, n));
+    return lineOf.get(n) ?? null;
+  };
+  // Word box (with the next word for an enclitic), else the whole line. A
+  // word whose middle lies off the OCR line the page line aligns to was
+  // aligned across a drifted line break: crop the whole line instead.
   const rect = (r: Row): [number, number, number, number] | null => {
+    const k = ocrLine(r.line);
+    const l = k === null ? null : lines[k];
+    const onLine = (w: Word) =>
+      l === null || (l[0] <= (w[1] + w[3]) / 2 && (w[1] + w[3]) / 2 <= l[1]);
     const w = r.word;
     const nw = r.nextWord ?? w;
-    if (w && nw) return [w[0], w[1], nw[2], Math.max(w[3], nw[3])];
-    const k = ocrLineOf(pageTokens(page), ocrTokens(lines), r.line);
-    if (k === null) return null;
-    const l = lines[k];
-    return [box[2], l[0], box[3], l[1]];
+    if (w && nw && onLine(w) && onLine(nw)) return [w[0], w[1], nw[2], Math.max(w[3], nw[3])];
+    return l === null ? null : [box[2], l[0], box[3], l[1]];
   };
   const half = (x0: number, x1: number) => Math.max(260, 60 + quotient(x1 - x0, 2));
   // Rows with no crop are left out up front, so ffmpeg labels [c0]..[cN-1]
