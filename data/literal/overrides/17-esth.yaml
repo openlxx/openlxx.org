@@ -162,9 +162,6 @@
     - ["out of", 22]
     - ["tribe", 23]
     - ["of Beniamin,", 24]
-- word: "esth.1.1b#6"
-  english: "the"
-  why: "ἐν Σούσοις τῇ πόλει: the apposition shares ἐν, \"in Susa the city\"; the rules gave the dative its own \"to\"."
 - verse: "esth.1.1h"
   why: "καὶ ἐταράχθη δίκαιον πᾶν ἔθνος: the neuter phrase is the subject of the passive, \"every righteous nation was troubled\"; the rules read it as an object (neuter pair) and gave the verb its own pronoun, and with nominative tags still kept it after the verb with \"it\" (rule fault: a neuter subject with an adjective before πᾶς is not moved). τὰ ἑαυτῶν κακά: article + reflexive + adjective, \"the bad [things] of themselves\" (rule 7 with an adjective); the rules gave \"the of themselves bad\" (rule fault). The rest as generated."
   literal:
@@ -179,9 +176,6 @@
     - ["and", 10]
     - ["they were prepared", [11, prepare, "ἑτοιμάζω"]]
     - ["to perish;", [12, perish]]
-- word: "esth.1.2#12"
-  helper: ""
-  why: "τῇ: helper \"\", as the verse was reviewed when pinned."
 - verse: "esth.1.3"
   why: "ἐν τῷ τρίτῳ ἔτει βασιλεύοντος αὐτοῦ: \"in the third year, he/it reigning\" (genitive absolute, open pronoun); the rules split τῷ τρίτῳ from ἔτει (\"the third in year it reigning\": rule fault, the dative helper of ἔτος put on the noun after its adjective, and the genitive absolute with a pronoun as A:1). τοῖς Περσῶν καὶ Μήδων ἐνδόξοις: article + genitives + adjective, \"to the glorious [ones] of Persians and of Medes\"; the rules gave \"to the [ones] of Persians and of Medes to glorious\" (rule fault: an article whose noun-less adjective stands after its genitives). The rest as generated."
   literal:
@@ -255,9 +249,6 @@
 - word: "esth.2.4#19"
   subject: "he/she/it"
   why: "καὶ ἐποίησεν οὕτως: the king acts, not the ordinance; without a pronoun it read as continuing τὸ πρόσταγμα."
-- word: "esth.2.5#7"
-  english: "the"
-  why: "ἐν Σούσοις τῇ πόλει: the apposition shares ἐν (as A:2)."
 - word: "esth.2.6#1"
   english: "who"
   why: "ὅς is Mordecai (2:5), a person; the rules gave \"which\"."
@@ -372,9 +363,6 @@
     - ["all", 34]
     - ["the [ones] seeing", 35, 36]
     - ["her.", 37]
-- word: "esth.2.16#8"
-  english: "in the"
-  why: "τῷ δωδεκάτῳ μηνί: the dative of time, \"in the twelfth month\" (as ἔτει \"in\"); the article and adjective are masculine with μήν, not neuter."
 - word: "esth.2.16#9"
   tag: "A-DSM"
   why: "Agrees with μηνί (masculine)."
@@ -579,7 +567,6 @@
 - word: "esth.5.1h#26"
   lemma: "ὅς"
   tag: "R-GSN"
-  english: "which"
   why: "μέχρις οὗ: \"up to which\" (until), not the adverb \"where\"; as judg.3.30#22 for ἕως οὗ."
 - word: "esth.5.1h#30"
   english: "her/it"
@@ -1561,3 +1548,6 @@
 - word: "esth.2.18#28"
   english: "his/its"
   why: "ὑπὸ τὴν βασιλείαν αὐτοῦ: the nearest agreeing noun is a thing, not the kingdom's owner; the open form, as τοῖς φίλοις αὐτοῦ."
+- word: "esth.2.5#3"
+  subject: ""
+  why: "ἄνθρωπος ἦν Ἰουδαῖος: ἄνθρωπος is the subject before the verb, \"human was Ioudaios\"; no pronoun."

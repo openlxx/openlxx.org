@@ -3270,8 +3270,9 @@
 - lemma: "μέχρι"
   senses:
     - sense: up-to
+      genitive: ""
       gloss: ["up to"]
-      why: "Up to, as far as, until, of place or time; μέχρι οὗ \"up to which\", until (Joshua 4:23 μέχρι οὗ διέβησαν; Matthew 11:23; Ephesians 4:13 μέχρι καταντήσωμεν). \"Up to\" keeps it apart from ἕως \"until\" and ἄχρι."
+      why: "Up to, as far as, until, of place or time; μέχρι οὗ \"up to which\", until (Joshua 4:23 μέχρι οὗ διέβησαν; Matthew 11:23; Ephesians 4:13 μέχρι καταντήσωμεν). \"Up to\" keeps it apart from ἕως \"until\" and ἄχρι. Its genitive takes no \"of\" (an improper preposition)."
 
 - lemma: "μεχωνώθ"
   senses:
@@ -3405,8 +3406,9 @@
 - lemma: "μήν"
   senses:
     - sense: month
+      dative: "in"
       gloss: ["month", "months"]
-      why: "(LXX, supplied.) A month (Genesis 7:11; 8:4-5, 13-14; Luke 1:24, 26). The table's lemma is \"μήν (II)\", to keep it apart from the particle μήν (Hebrews 6:14), which will be its own entry or sense."
+      why: "(LXX, supplied.) A month (Genesis 7:11; 8:4-5, 13-14; Luke 1:24, 26). The table's lemma is \"μήν (II)\", to keep it apart from the particle μήν (Hebrews 6:14), which will be its own entry or sense. A dative of time is \"in\" (μηνὶ τῷ πρώτῳ \"in the first month\")."
 
 - lemma: "μήν (I)"
   senses:

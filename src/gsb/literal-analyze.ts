@@ -1467,6 +1467,8 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       at(i + 2) &&
       is(at(i + 2), "N") &&
       !is(p, "PREP") &&
+      // (nor after ἐν μέσῳ: ἐν μέσῳ αὐτῶν τὸν Ἰεχονίαν "in [the] midst of them")
+      !(p && T(u(p, "phrase-prep"))) &&
       noPost(x) &&
       !(genObjectVerb(at(skipPost(i - 1, -1))) && caseOf(nx) === "N") &&
       !(() => {
@@ -1483,8 +1485,10 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       caseOf(x) === "G" &&
       is(nx, "N") &&
       !is(p, "N", "PREP") &&
-      // (nor an adverb used as a preposition: ὀπίσω αὐτοῦ "behind him")
+      // (nor an adverb used as a preposition: ὀπίσω αὐτοῦ "behind him"; nor
+      // ἐν μέσῳ σου κρίμα "in [the] midst of you decision")
       !(p && T(lemma(p)) && prepCase(lemma(p)) !== false) &&
+      !(p && T(u(p, "phrase-prep"))) &&
       noPost(x) &&
       !genObjectVerb(at(skipPost(i - 1, -1)))
     ) {
@@ -1758,6 +1762,56 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       v[i] = setSense(x, "any-longer");
     }
   }
+  // ἡμέρας καὶ νυκτός, νυκτὸς καὶ ἡμέρας: ἡμέρας is the genitive of time
+  // (not the accusative plural) beside νυκτός
+  for (let i = 0; i < n; i++) {
+    const x = at(i) as Unit;
+    if (!(
+      lemmaIn(x, "ἡμέρα") &&
+      String(u(x, "greek"))
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .startsWith("ημερας")
+    ))
+      continue;
+    const other = (y: U): boolean => lemmaIn(y, "νύξ") && caseOf(y) === "G";
+    if (
+      (lemmaIn(at(i + 1), "καί") && other(at(i + 2))) ||
+      (lemmaIn(at(i - 1), "καί") && other(at(i - 2)))
+    )
+      v[i] = uPlus(x, { tp: { ...(tp(x) || {}), case: "G", number: "S" } as Unit["tp"] });
+  }
+  // ἤ after a comparative earlier in its sentence is "than" (κρεῖσσον οἰκεῖν
+  // ἐπὶ γωνίας ὑπαίθρου ἢ ἐν κεκονιαμένοις, ἠγάπησεν δὲ Ῥαχὴλ μᾶλλον ἢ Λείαν),
+  // not where it joins two adjectives (μείζων ἢ ἐλάσσων, ἰσχυρότερός ἐστιν ἢ
+  // ἀσθενής), before a verb or negation (ἥσσων ἐστίν, ἢ οὐκ ἰσχύει;), past
+  // a relative or another ἤ, or when the comparative has its
+  // genitive (μακρότερα μέτρου γῆς ἢ εὔρους θαλάσσης "or breadth")
+  for (let i = 1; i < n; i++) {
+    const x = at(i) as Unit;
+    if (!lemmaIn(x, "ἤ") || T(u(x, "sense")) || !senseOf(env, "ἤ", "than")) continue;
+    const nx = at(i + 1);
+    if (
+      !nx ||
+      lemmaIn(nx, "οὐ", "οὐχί", "μή") ||
+      isFinite(nx) ||
+      (is(nx, "A") &&
+        !isParticiple(nx) &&
+        !(at(i + 2) && is(at(i + 2), "N", "A") && agree(at(i + 2), nx)))
+    )
+      continue;
+    for (let k = i - 1; k >= 0; k--) {
+      const y = at(k);
+      if (!y || isStrongStop(u(y, "post") as string) || lemmaIn(y, "ἤ") || is(y, "R")) break;
+      if (isComparative(env, y)) {
+        const g = at(k + 1);
+        if (!(g && caseOf(g) === "G" && is(g, "N", "P", "D", "T") && !is(y, "ADV")))
+          v[i] = setSense(x, "than");
+        break;
+      }
+    }
+  }
   // ἄν with a past indicative is unreal, "would have"; with an optative
   // potential, "would"; ἄν itself is unrendered. With a subjunctive it
   // stays "ever" (ὃς ἄν).
@@ -1839,8 +1893,11 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
           }
           return false;
         })()) ||
-        // (not a verb's dative object: ἐσιώπησεν αὐτῇ τῇ ἡμέρᾳ)
-        (caseOf(x) === "D" && lemmaIn(noun, ...TIME_NOUNS) && !is(at(i - 1), "V")) ||
+        // (not a verb's dative object: ἐσιώπησεν αὐτῇ τῇ ἡμέρᾳ; past a comma
+        // it is: προσκυνήσῃ, αὐτῇ τῇ ὥρᾳ ἐμβαλοῦσιν "in the hour itself")
+        (caseOf(x) === "D" &&
+          lemmaIn(noun, ...TIME_NOUNS) &&
+          !(is(at(i - 1), "V") && noPost(at(i - 1)))) ||
         (caseOf(x) === "A" && genOf(x) === "N" && numOf(x) === "S" && !is(at(i - 1), "PREP")))
     ) {
       // (an adjective of its noun phrase now, for the helpers: ἐν αὐτῇ τῇ ὥρᾳ "in the hour itself")
@@ -2067,8 +2124,14 @@ function articleRole(env: Env, x: Unit, nx: U, p: U, i: number, at: (i: number) 
     return "the-one";
   }
   // The article before a name is unrendered, but before the name of a
-  // people it is "the" (Κύριε ὁ θεός: after a vocative, "the God")
-  if (nx && isNameLike(env, nx) && !isGentilic(env, nx) && !(p && caseOf(p) === "V")) {
+  // people it is "the" (Κύριε ὁ θεός: after a vocative, "the God"; but
+  // Μνήσθητι, Κύριε, τοῦ Δαυείδ "Remember, lord, Dauid")
+  if (
+    nx &&
+    isNameLike(env, nx) &&
+    !isGentilic(env, nx) &&
+    !(p && caseOf(p) === "V" && lemmaIn(nx, "θεός", "κύριος"))
+  ) {
     return "unrendered";
   }
   // (also past the noun's possessive: ὁ πατὴρ ὑμῶν ὁ πρεσβύτερος; not an
@@ -2324,6 +2387,112 @@ function ownsGenitive(p: U, before: readonly U[]): boolean {
 }
 
 /**
+ * A comparative: an adjective or adverb of degree C (not πρεσβύτερος
+ * "elder"), an adjective whose genitive is "than" (ἀνώτερος), or μᾶλλον
+ * "more".
+ */
+export function isComparative(env: Env, y: U): boolean {
+  if (!y) return false;
+  if (is(y, "ADV")) return lemmaIn(y, "μᾶλλον") || tagField(tp(y), "degree") === "C";
+  return (
+    is(y, "A") &&
+    // (ἐσώτερος "inner" places, it does not compare: ἐσώτερον τοῦ σπηλαίου)
+    !lemmaIn(y, "ἐσώτερος", "ἐξώτερος") &&
+    ((tagField(tp(y), "degree") === "C" &&
+      !["elder", "old-man"].includes(field(unitSense(env, y), "sense") as string)) ||
+      field(unitSense(env, y), "genitive") === "than")
+  );
+}
+
+/**
+ * HEAD and MOD (an adjective, participle or noun next to it) agree in case
+ * and number, and their genders differ only as a form can hide: masculine
+ * and neuter share most dative and genitive forms; an adjective's masculine
+ * or neuter form may serve a feminine noun (two terminations: γῇ ἀκαθάρτῳ);
+ * a numeral's form serves every gender (τρισίν). A genitive must agree
+ * outright (ἐκ χειρὸς ἐχθροῦ is "of enemy"), save after a numeral or an
+ * adjective of the masculine/neuter form (τοῦ πρώτου ἔτους).
+ */
+function looseAgree(head: U, mod: U): boolean {
+  if (!head || !mod || caseOf(head) === false || caseOf(head) !== caseOf(mod)) return false;
+  if (numOf(head) !== numOf(mod)) return false;
+  const gh = genOf(head);
+  const gm = genOf(mod);
+  if (gh === false || gm === false || gh === gm) return true;
+  const adj = (y: U): boolean => is(y, "A") && !isParticiple(y);
+  if (adj(head) && isNumeral(head)) return true;
+  if (caseOf(head) === "G") return adj(head) && gh !== "F" && gm !== "F" && !isParticiple(mod);
+  return (gh !== "F" && gm !== "F") || (adj(mod) && gm !== "F");
+}
+
+/**
+ * An anarthrous adjective or participle right after the noun it describes
+ * (past the noun's genitive phrase for a participle), or a noun right after
+ * its adjective or numeral, takes no helper of its own: γλώσσῃ ψευδεῖ
+ * "with false tongue", ἔθνει παρανόμῳ, ἐν τρισὶν ἔτεσιν "in three years",
+ * πνεύματι καύσωνος συνκαίοντι "spirit of burning heat scorching". Not πᾶς,
+ * ὅλος, τις, ἕκαστος or ἥμισυς, which head phrases of their own (ἐπὶ
+ * προσώπου πάσης τῆς γῆς), and an adjective after a genitive noun only as
+ * the genitive's own adjective, which agrees. PREV is the words before,
+ * most recent first.
+ */
+function attributiveAfter(x: Unit, prev: readonly Unit[]): boolean {
+  if (lemmaIn(x, "πᾶς", "ἅπας", "ὅλος", "τὶς", "τις", "ἕκαστος", "ἥμισυς")) return false;
+  if (is(x, "N") && lemmaIsCapital(lemma(x) as string)) return false;
+  const xAdj = is(x, "A") || isParticiple(x);
+  if (!(xAdj || is(x, "N"))) return false;
+  let k = 0;
+  while (k < prev.length && lemmaIn(prev[k], ...POSTPOSITIVE)) k++;
+  const p = prev[k];
+  if (!p || !noPost(p) || u(p, "role") === "possessive") return false;
+  // (nor μέσος: ἐκ μέσου Ἰούδα "out of [the] midst of Ioudas")
+  if (lemmaIn(p, "πᾶς", "ἅπας", "ὅλος", "τὶς", "τις", "ἕκαστος", "ἥμισυς", "μέσος")) return false;
+  // (a genitive plural participle's form serves every gender, past a
+  // singular genitive: ἀνθράκων πυρὸς καιομένων "of coals of fire burning";
+  // not right after its noun, which may be a substantive's: ἐκ χειρῶν
+  // μισούντων "out of hands of [ones] hating")
+  const gplParticiple = (h: U): boolean =>
+    isParticiple(x) &&
+    caseOf(x) === "G" &&
+    numOf(x) === "P" &&
+    caseOf(h) === "G" &&
+    numOf(h) === "P";
+  if (
+    xAdj &&
+    (is(p, "N") || (isParticiple(x) && is(p, "A"))) &&
+    (caseOf(x) === "G" ? agree(p, x) : looseAgree(p, x))
+  )
+    return true;
+  // (not an articular adjective after its own noun: τοῦ μηνὸς τοῦ δευτέρου
+  // ἔτους δευτέρου, "of the second month, of year second")
+  if (is(x, "N") && is(p, "A") && !isParticiple(p))
+    return (
+      looseAgree(p, x) &&
+      !(is(prev[k + 1], "T") && is(prev[k + 2], "N") && agree(prev[k + 2], p as Unit))
+    );
+  if (!xAdj || caseOf(p) !== "G") return false;
+  // (a genitive only as a plural participle past a singular genitive:
+  // ἀνθράκων πυρὸς καιομένων "of coals of fire burning")
+  if (caseOf(x) === "G") {
+    if (!(isParticiple(x) && numOf(x) === "P" && numOf(p) === "S" && is(p, "N"))) return false;
+    const j = is(prev[k + 1], "T") && agree(prev[k + 1], p) ? k + 2 : k + 1;
+    return !!prev[j] && noPost(prev[j]) && is(prev[j], "N") && gplParticiple(prev[j]);
+  }
+  // past the head's genitive phrase
+  while (
+    k < prev.length &&
+    noPost(prev[k]) &&
+    caseOf(prev[k]) === "G" &&
+    (is(prev[k], "T", "N", "A") || u(prev[k], "role") === "possessive")
+  )
+    k++;
+  const h = prev[k];
+  return (
+    !!h && noPost(h) && is(h, "N") && (caseOf(x) === "G" ? gplParticiple(h) : looseAgree(h, x))
+  );
+}
+
+/**
  * `assign-helpers`: the English preposition a genitive or dative noun phrase
  * needs ("of", "to"), on the phrase's first word, in Greek order.
  */
@@ -2344,6 +2513,18 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       ) {
         out[k] = uPlus(x, { helper: u(y, "helper") as string });
         out[k + 1] = uPlus(y, { helper: "" });
+      } else if (
+        // ὅλῳ τῷ στόματι "with the whole mouth": "whole" goes after the
+        // article in English, so the article takes the helper
+        lemmaIn(x, "ὅλος") &&
+        is(y, "T") &&
+        agree(x, y) &&
+        noPost(x) &&
+        !["", false].includes(u(x, "helper")) &&
+        u(y, "helper") === ""
+      ) {
+        out[k] = uPlus(x, { helper: "" });
+        out[k + 1] = uPlus(y, { helper: u(x, "helper") as string });
       }
     }
     return out;
@@ -2361,7 +2542,9 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
         !(
           lemmaIn(y, "ἄν", ...POSTPOSITIVE) ||
           // τῶν μὴ καθαρῶν: the adjective is still the article's
-          (lemmaIn(y, "μή", "οὐ") && is(x, "A"))
+          (lemmaIn(y, "μή", "οὐ") && is(x, "A")) ||
+          // ἐν οὐ θεῷ ἀληθινῷ "in not genuine God": still the preposition's
+          (lemmaIn(y, "οὐ", "μή") && noPost(y) && is(prev[prev.indexOf(y) + 1], "PREP"))
         )
     );
     const pIdx = p ? prev.indexOf(p) : -1;
@@ -2374,6 +2557,7 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       !T(u(x, "gabs-start")) &&
       u(x, "role") !== "possessive" &&
       isNpStart(x, p) &&
+      !attributiveAfter(x, prev) &&
       // ταῖς ἑαυτοῦ γυναιξίν: the article two back starts the phrase
       !(
         p &&
@@ -2387,12 +2571,33 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       );
     if (!takes) {
       prev.unshift(x);
-      acc.push(x);
+      // ἐν μέσῳ Ἰερουσαλήμ "in [the] midst of Ierousalem": an indeclinable
+      // name after ἐν μέσῳ / ἐκ μέσου is its genitive
+      acc.push(
+        p &&
+          lemmaIn(p, "μέσος") &&
+          u(p, "sense") === "midst" &&
+          T(u(p, "phrase-prep")) &&
+          isCaselessName(x) &&
+          c === false
+          ? uPlus(x, { helper: "of" })
+          : x
+      );
       continue;
+    }
+    // ἐμνήσθη εἰς τὸν αἰῶνα διαθήκης αὐτοῦ "he remembered into the age his
+    // covenant": the adverbial εἰς (τὸν) αἰῶνα / εἰς τέλος governs nothing
+    const adverbial = new Set<Unit>();
+    for (let j = 0; j < prev.length; j++) {
+      const y = prev[j];
+      if (!(lemmaIn(y, "αἰών", "τέλος") && caseOf(y) === "A" && noPost(y))) continue;
+      const t = prev[j + 1] && is(prev[j + 1], "T") ? j + 1 : j;
+      if (lemmaIn(prev[t + 1], "εἰς")) [y, prev[t], prev[t + 1]].forEach((z) => adverbial.add(z));
     }
     const gov = prev.find(
       (y) =>
         !(
+          adverbial.has(y) ||
           (caseOf(y) === "N" && !isParticiple(y)) ||
           // (εἰσάκουσον, Κύριε, τῆς φωνῆς μου: past a vocative, R5.8; not
           // Κύριε ὁ θεὸς Ἰσραήλ, the genitive of the noun right before)
@@ -2406,6 +2611,35 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
         )
     );
     const key = c === "G" ? "genitive" : "dative";
+    const verbK = (() => {
+      let k = 1;
+      while (
+        k < us.length &&
+        (is(us[k], "T", "A", "N", "D") || u(us[k], "role") === "possessive") &&
+        noPost(us[k - 1])
+      )
+        k++;
+      return us[k] && isFinite(us[k]) && noPost(us[k - 1]) ? k : -1;
+    })();
+    // (a governing verb across a clause break is not this phrase's)
+    // (nor one past a comma and a nominative noun opening a clause of its
+    // own: ἐπιλησθήσεται ὁ πτωχός, ἡ ὑπομονὴ τῶν πενήτων "of the needy")
+    const govAcross =
+      !!gov &&
+      (() => {
+        const between = prev.slice(0, prev.indexOf(gov) + 1);
+        if (between.some((y) => isStrongStop(u(y, "post") as string))) return true;
+        const comma = between.findIndex((y) => !noPost(y));
+        // (or a phrase before its own verb past a comma: προσκυνήσῃ, αὐτῇ τῇ
+        // ὥρᾳ ἐμβαλοῦσιν "in the hour itself they will throw")
+        return (
+          (comma >= 0 && verbK >= 0 && isFinite(gov)) ||
+          (comma > 0 &&
+            between
+              .slice(0, comma)
+              .some((y) => is(y, "N") && caseOf(y) === "N" && !isNameLike(env, y)))
+        );
+      })();
     // The phrase's own helper comes from its noun (τῇ ἡμέρᾳ "on").
     const phrase: Unit[] = [];
     for (const y of us.slice(0, Math.min(4, us.length))) {
@@ -2419,16 +2653,42 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       x;
     // (not a participle's own verb field, ἐξουσιαζόντων "of [ones] exercising
     // authority", nor an adjective's after a verb, πλουσίῳ "to rich")
-    const own =
-      is(head, "V") || (is(head, "A") && head === x && gov && is(gov, "V"))
-        ? false
-        : field(unitSense(env, head), key);
-    const pField = p && is(p, "A") ? field(unitSense(env, p), key) : false;
+    // πέμπτῃ τοῦ μηνός, μιᾷ τοῦ μηνός "on fifth of the month": a dative
+    // ordinal or numeral with no noun before τοῦ μηνός is a date
+    const date =
+      c === "D" &&
+      is(head, "A") &&
+      !phrase.some((y) => is(y, "N") && caseOf(y) === "D") &&
+      us.slice(1, 4).some((y) => lemmaIn(y, "μήν") && caseOf(y) === "G");
+    // ἡμέρας καὶ νυκτός "by day and by night": the genitive of time
+    const dayNight =
+      c === "G" &&
+      is(x, "N") &&
+      lemmaIn(x, "ἡμέρα", "νύξ") &&
+      ((lemmaIn(us[1], "καί") && lemmaIn(us[2], "ἡμέρα", "νύξ") && caseOf(us[2]) === "G") ||
+        (!!p &&
+          lemmaIn(p, "καί") &&
+          lemmaIn(prev[pIdx + 1], "ἡμέρα", "νύξ") &&
+          caseOf(prev[pIdx + 1]) === "G"));
+    const own = dayNight
+      ? "by"
+      : date
+        ? "on"
+        : is(head, "V") || (is(head, "A") && head === x && gov && is(gov, "V"))
+          ? false
+          : field(unitSense(env, head), key);
+    // (an adjective's field, or an adverb used as a preposition: ἐγγύς
+    // `genitive: ""`, ἔξω τῆς πόλεως "outside the city", ἅμα `dative: "with"`)
+    const pField = p && is(p, "A", "ADV") ? field(unitSense(env, p), key) : false;
+    // (ἐγγὺς τοῦ καταφυγεῖν με "near my taking refuge": a gerund; after κύκλῳ
+    // or another adverb τοῦ + infinitive stays a purpose)
+    const advPrep = !!p && lemmaIn(p, "ἐγγύς", "σύνεγγυς") && pField !== false;
     const govField =
       pField !== false
         ? pField
         : gov &&
             is(gov, "V") &&
+            !govAcross &&
             // (ἠκούσθη λόγος Κυρίου: a passive of hearing has no genitive object)
             !(
               key === "genitive" &&
@@ -2437,18 +2697,83 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
             )
           ? field(unitSense(env, gov), key)
           : false;
+    // (past a genitive phrase, when it is a verb's object with no helper:
+    // συνέταξεν ... τοῖς ἐργοδιώκταις τοῦ λαοῦ καὶ τοῖς γραμματεῦσιν "the
+    // taskmasters of the people and the scribes")
     const beforeKai =
       p && lemmaIn(p, "καί", "ἤ")
-        ? prev.slice(pIdx + 1).find((y) => u(y, "role") !== "possessive")
+        ? (() => {
+            const rest = prev
+              .slice(pIdx + 1)
+              .filter((y) => u(y, "role") !== "possessive" && !lemmaIn(y, ...POSTPOSITIVE));
+            const g = rest.findIndex((y) => !(caseOf(y) === "G" && is(y, "T", "N", "A")));
+            // (not a preposition's object: τοῖς ἐν Ῥαμὰ νότου καὶ τοῖς ...)
+            return c !== "G" &&
+              g > 0 &&
+              caseOf(rest[g]) === c &&
+              is(rest[g], "N", "A", "P") &&
+              !is(
+                rest.slice(g + 1).find((y) => !(is(y, "T", "A") && caseOf(y) === c)),
+                "PREP"
+              ) &&
+              lastHelper.some(([k, hh]) => k === c && hh === "")
+              ? rest[g]
+              : rest[0];
+          })()
         : undefined;
+    // τίς οὖν κρίματι αὐτοῦ ἀντιστήσεται "who his decision will withstand":
+    // a dative phrase with nothing governing it before, the only dative of
+    // its stretch, right before an active finite verb whose dative is its
+    // object (dative "") and with no dative after that verb in its clause,
+    // is that object, when the noun has no dative of its own (τῷ δακτύλῳ
+    // ἐπιθήσει keeps "with", προτέραις ἡμέραις ἤκουσας "on")
+    const verbAfter: string | F = (() => {
+      if (c !== "D" || (gov && is(gov, "V", "PREP") && !govAcross) || verbK < 0) return false;
+      const k = verbK;
+      const vb = us[k];
+      const f = field(unitSense(env, vb), "dative");
+      if (f !== "" || tagField(tp(vb), "voice") === "P") return false;
+      const dat = (y: U): boolean => caseOf(y) === "D" && is(y, "N", "P", "T", "A");
+      for (let j = k + 1; j < us.length && !isStrongStop(u(us[j - 1], "post") as string); j++)
+        if (dat(us[j])) return false;
+      // (the one dative of its stretch: δεινῶς δέ μοι ὀργῇ ἐχρήσατο keeps "with")
+      if (
+        us
+          .slice(1, k)
+          .some(
+            (y) =>
+              dat(y) && u(y, "role") !== "possessive" && (!agree(y, x) || is(y, "P") !== is(x, "P"))
+          )
+      )
+        return false;
+      for (const y of prev) {
+        if (!noPost(y)) break;
+        if (dat(y)) return false;
+      }
+      // (nor a cognate dative: ἀκοῇ ἀκούσητε "by hearing you hear")
+      const stem = (y: U): string =>
+        String(lemma(y))
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .slice(0, 3);
+      return stem(head) === stem(vb) ? false : f;
+    })();
     let h: string;
     let sticky: boolean;
     let lh: [string, string] | undefined;
+    let cmpHelper: string | F;
+    let listHelper: string | F;
     if (T(u(x, "intensive-person")) && !T(u(x, "intensive-subject")) && !T(u(x, "intensive-np"))) {
       // ὑμῖν αὐτοῖς "to you yourselves": the intensive shares its pronoun's helper
       [h, sticky] = ["", false];
-    } else if (is(x, "F") && p && is(p, "P") && caseOf(p) === c && noPost(p)) {
-      // ὑμῖν ἑαυτοῖς "to you yourselves"
+    } else if (
+      // ὑμῖν ἑαυτοῖς "to you yourselves", σοὶ μόνῳ "to you alone"
+      p &&
+      is(p, "P") &&
+      caseOf(p) === c &&
+      noPost(p) &&
+      (is(x, "F") || (lemmaIn(x, "μόνος", "πᾶς", "ἅπας", "ὅλος") && agree(p, x)))
+    ) {
       [h, sticky] = ["", false];
     } else if (p && (is(p, "PREP") || (is(p, "ADV") && prepCase(lemma(p)) !== false))) {
       // after a preposition, or an adverb used as one (ἐπάνω τῆς ἀβύσσου)
@@ -2456,10 +2781,27 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
     } else if (
       // ἐν γῇ Αἰγύπτῳ "in earth Egypt": a declined name in the dative right
       // after a dative noun is its apposition
+      // (or its article before a place's name: ἐν τῇ γῇ τῇ Γαλιλαίᾳ)
       p &&
-      isNameLike(env, x) &&
+      (isNameLike(env, x) ||
+        (is(x, "T") &&
+          !!us[1] &&
+          isNameLike(env, us[1]) &&
+          looseAgree(x, us[1]) &&
+          // (a place's, agreeing outright: not ἐν ἔτει ἑβδόμῳ τῷ Εἰού "to
+          // Eiou", ἐν πυρὶ τῷ Ἀδραμέλεχ; ἐν τῷ ὄρει τῷ Γελβουέ "in the
+          // mountain Gelboue")
+          (field(unitSense(env, us[1]), "place") === true || isGentilic(env, us[1])) &&
+          agree(p, x) &&
+          genOf(p) === genOf(x))) &&
       c === "D" &&
-      is(p, "N") &&
+      (is(p, "N") ||
+        // (a substantive adjective with its article: τῇ ἐρήμῳ)
+        (is(x, "T") &&
+          is(p, "A") &&
+          !isParticiple(p) &&
+          is(prev[pIdx + 1], "T") &&
+          agree(prev[pIdx + 1], p))) &&
       caseOf(p) === "D" &&
       !isNameLike(env, p) &&
       noPost(p)
@@ -2500,6 +2842,31 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
     ) {
       [h, sticky] = ["", false];
     } else if (
+      // τῶν παίδων σου τῶν προφητῶν "your servants the prophets": an
+      // articular person noun after a person noun and its possessive, in its
+      // case and number, is in apposition to it
+      p &&
+      u(p, "role") === "possessive" &&
+      noPost(p) &&
+      is(x, "T") &&
+      (() => {
+        const noun = prev[pIdx + 1];
+        const nx = us[1];
+        return (
+          !!noun &&
+          is(noun, "N") &&
+          noPost(noun) &&
+          isPersonNoun(env, noun) &&
+          agree(noun, x) &&
+          !!nx &&
+          is(nx, "N") &&
+          agree(x, nx) &&
+          isPersonNoun(env, nx)
+        );
+      })()
+    ) {
+      [h, sticky] = ["", false];
+    } else if (
       // ἤκουσα αὐτῶν λεγόντων "I heard them saying"
       p &&
       isParticiple(x) &&
@@ -2510,43 +2877,122 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
     ) {
       [h, sticky] = ["", false];
     } else if (
-      // an apposition shares its name's helper: ἀπὸ Ἀβραὰμ τοῦ παιδός μου
+      // an apposition shares its name's helper: ἀπὸ Ἀβραὰμ τοῦ παιδός μου,
+      // ἐπὶ τῷ θεῷ τῷ σωτῆρί μου; after a preposition a place's too: ἐν
+      // Σούσοις τῇ πόλει "in Sousa the city", ἐν Ἰερουσαλήμ, πόλει τῇ ἁγίᾳ,
+      // ἐν Βαμὰ τῇ ἐν Γαβαών "in Bama the [one] in Gabaon"
       p &&
-      isNameLike(env, p) &&
-      !lemmaIn(p, "θεός") &&
-      caseOf(p) === c &&
+      (isNameLike(env, p) || (is(p, "N") && lemmaIsCapital(lemma(p) as string))) &&
+      // (θεός only before an articular apposition: not θεῷ, θεοῖς οἷς)
+      !(lemmaIn(p, "θεός") && (c === "G" || !is(x, "T"))) &&
       (() => {
+        const pb = prev[pIdx + 1];
+        // (only ἐν and the like: ἐξ Αἰγύπτου νυκτός is "of night")
+        const afterPrep = !!pb && is(pb, "PREP") && prepCase(lemma(pb)) === c && c === "D";
+        // (a plural name, Σοῦσα, only after a preposition)
+        if (!isNameLike(env, p) && !afterPrep) return false;
+        const comma = u(p, "post") === ",";
+        // (an indeclinable name before an article or a comma: not ἐν
+        // Ἰερουσαλὴμ μεθύσματι, "in Ierousalem with intoxicant")
+        // (or before its article + kin noun + possessive: Σεμεεὶ τοῦ ἀδελφοῦ
+        // αὐτοῦ "Semeei his brother", Ἠλὰ τοῦ υἱοῦ αὐτοῦ)
+        // (a genitive only: Ἰσαὰκ τῷ πατρὶ αὐτοῦ after εἶπεν is "to his father")
+        const kinPoss =
+          c === "G" &&
+          caseOf(p) === false &&
+          is(x, "T") &&
+          lemmaIn(us[1], ...KIN_NOUNS) &&
+          agree(x, us[1]) &&
+          u(us[2], "role") === "possessive";
+        if (!(
+          caseOf(p) === c ||
+          kinPoss ||
+          (afterPrep && caseOf(p) === false && (is(x, "T") || comma))
+        ))
+          return false;
         const rest = us.slice(1);
+        if (afterPrep && is(x, "T") && rest[0] && is(rest[0], "PREP")) return true;
         // (past an adjective or a reflexive: τῷ ἑαυτοῦ ἀρχιευνούχῳ)
         const noun = is(x, "T")
           ? rest.slice(0, Math.min(2, rest.length)).find((y) => !is(y, "T", "A", "F"))
           : x;
         return (
-          noun &&
+          !!noun &&
           is(noun, "N") &&
           (!isNameLike(env, noun) || (is(x, "T") && isGentilic(env, noun))) &&
-          isPersonNoun(env, noun)
+          (isPersonNoun(env, noun) ||
+            // (not a noun of time: ἐν Χωρὴβ τῇ ἡμέρᾳ "on the day")
+            (afterPrep && field(unitSense(env, noun), key) === false))
         );
       })()
     ) {
       [h, sticky] = ["", false];
     } else if (
+      // ἐν ὀργάνοις, νάβλαις, κινύραις "in instruments, lutes, lyres": an
+      // anarthrous noun after a comma and a noun of its case, with no
+      // conjunction, is the next of a list and shares its helper
+      // (past the noun's possessive: περὶ τῶν ἀδελφῶν ὑμῶν, υἱῶν ὑμῶν)
+      p &&
+      is(x, "N") &&
+      u(p, "post") === "," &&
+      !isNameLike(env, x) &&
+      // (not a noun before its own verb, ἄρχοντι, θανάτῳ θανατούσθω, nor
+      // one with a helper of its own, ἐν στολῇ, βίᾳ "with violence")
+      verbK < 0 &&
+      own === false &&
+      (listHelper = (() => {
+        const qi = u(p, "role") === "possessive" ? pIdx + 1 : pIdx;
+        const q = prev[qi];
+        if (!q || !is(q, "N") || caseOf(q) !== c || isNameLike(env, q)) return false;
+        if (q !== p && !noPost(q)) return false;
+        // the helper on the start of q's phrase
+        let k = qi;
+        while (
+          k + 1 < prev.length &&
+          noPost(prev[k + 1]) &&
+          caseOf(prev[k + 1]) === c &&
+          is(prev[k + 1], "T", "A", "D")
+        )
+          k++;
+        const hq = u(acc[acc.length - 1 - k], "helper");
+        return typeof hq === "string" ? hq : false;
+      })()) !== false
+    ) {
+      [h, sticky] = [listHelper as string, true];
+    } else if (
       // "of the sea and the birds": a phrase joined by καί to one in the
-      // same case shares its helper.
+      // same case shares its helper (not a phrase opening a clause of its own
+      // after a comma: ἐν τῷ στόματι αὐτῶν, καὶ τῇ γλώσσῃ αὐτῶν ἐψεύσαντο)
       beforeKai &&
       caseOf(beforeKai) === c &&
+      !(verbK >= 0 && !noPost(prev[pIdx + 1])) &&
       (lh = lastHelper.find(([k]) => k === c))
     ) {
       [h, sticky] = [lh[1], true];
     } else if (
-      // ἰσχυρότερα ὑμῶν "mightier than you"
-      p &&
-      is(p, "A") &&
-      tagField(tp(p), "degree") === "C" &&
+      // ἰσχυρότερα ὑμῶν "mightier than you", πικρότερον χολῆς "more bitter
+      // than gall", μᾶλλον μαχαίρας "more than knife"; past εἰμί and its
+      // subject pronoun (ἀσυνετώτερός εἰμι ὑμῶν, σοφώτερος εἶ σὺ τοῦ Δανιήλ);
+      // not a partitive, an articular genitive after an articular comparative
+      // (ἡ ἀνωτέρα τῶν πλευρῶν "the higher of the sides", τῷ πρεσβυτέρῳ τῆς
+      // οἰκίας αὐτοῦ "the older of his house")
       c === "G" &&
-      (is(x, "P", "D") || (is(x, "N") && isPersonNoun(env, x) && isNpStart(x, p)))
+      (cmpHelper = (() => {
+        const k = prev.findIndex(
+          (y) =>
+            !(
+              lemmaIn(y, "εἰμί", "οὐ", ...POSTPOSITIVE) ||
+              (is(y, "P") && caseOf(y) === "N" && !lemmaIn(y, "αὐτός"))
+            )
+        );
+        const cmp = k >= 0 ? prev[k] : undefined;
+        if (!cmp || !isComparative(env, cmp) || !noPost(cmp)) return false;
+        if (k > 0 && prev.slice(0, k).some((y) => !noPost(y))) return false;
+        const articular = !!prev[k + 1] && is(prev[k + 1], "T") && agree(prev[k + 1], cmp);
+        return articular && is(x, "T") ? "of" : "than";
+      })()) !== false
     ) {
-      [h, sticky] = ["than", false];
+      [h, sticky] = [cmpHelper as string, true];
     } else if (
       // Ἐλιέζερ ὁ τοῦ Ζεχρεί "Eliezer the [one] of Zechrei": the genitive
       // of an article standing for a person is "of", whatever the verb takes
@@ -2578,6 +3024,8 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
       [h, sticky] = ["of", false];
     } else if (govField !== false) {
       [h, sticky] = [govField as string, true];
+    } else if (verbAfter !== false && own === false) {
+      [h, sticky] = [verbAfter, true];
     } else if (own !== false) {
       [h, sticky] = [own as string, true];
     } else if (is(x, "R")) {
@@ -2604,7 +3052,7 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
     acc.push(
       uPlus(x, {
         helper: h,
-        gerund: articularInf && (h !== "" || (!!gov && is(gov, "PREP") && gov === p)),
+        gerund: articularInf && (h !== "" || (!!gov && (is(gov, "PREP") || advPrep) && gov === p)),
       })
     );
   }
@@ -4037,9 +4485,14 @@ function markGerunds(env: Env, units: Unit[]): Unit[] {
           field(sense, "genitive") !== false &&
           (() => {
             const y = at(end0 - 1);
-            // (right after its noun: not δούλου σου after προσευχήν)
+            // (right after its noun: not δούλου σου after προσευχήν; nor
+            // after an articular noun, τοῦ ἀκούειν τοὺς λόγους μου "my words")
             return (
-              is(y, "P") && u(y, "role") === "possessive" && end0 - 1 > k + 1 && end0 - 1 === hi + 1
+              is(y, "P") &&
+              u(y, "role") === "possessive" &&
+              end0 - 1 > k + 1 &&
+              end0 - 1 === hi + 1 &&
+              !is(at(hi - 1), "T")
             );
           })();
         const end = possObj ? end0 - 1 : end0;

@@ -293,7 +293,7 @@
     - ["he/she/it was afflicted,", [3, afflict, "θλίβω"]]
     - ["he/she/it sought", 4]
     - ["the face", 5, 6]
-    - ["of the lord", 7, 8]
+    - ["of the lord", [7, absorbed], 8]
     - ["his", 10]
     - ["God,", 9]
     - ["and", 11]
@@ -346,7 +346,7 @@
     - ["these", 4]
     - ["wall", 5]
     - ["outside", 6]
-    - ["of the city", 7, 8]
+    - ["the city", 7, 8]
     - ["of Dauid", 9]
     - ["from", 10]
     - ["southwest", [11, southwest, "λίψ"]]
@@ -402,7 +402,7 @@
     - ["Ierousalem", [25, name, "Ἰερουσαλήμ"]]
     - ["and", 26]
     - ["outside", 27]
-    - ["of the city.", 28, 29]
+    - ["the city.", 28, 29]
 
 - verse: 16
   status: draft

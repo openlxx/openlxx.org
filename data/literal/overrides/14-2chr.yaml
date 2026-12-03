@@ -184,9 +184,6 @@
 - word: "2chr.36.5#22"
   before: "[was]"
   why: "ὄνομα τῆς μητρὸς αὐτοῦ Ζεχωρά: verbless (as 36:2a)."
-- word: "2chr.36.5b#35"
-  english: "the"
-  why: "τῶν παίδων αὐτοῦ τῶν προφητῶν: the prophets are in apposition to his servants, \"his servants the prophets\"; \"of the prophets\" made them the servants' masters."
 - word: "2chr.36.8#11"
   before: "[are]"
   why: "οὐκ ἰδοὺ ταῦτα γεγραμμένα ...; is verbless: \"[are] not, behold, these written\" (as 4 Kingdoms 12:19)."
@@ -1131,9 +1128,6 @@
   sense: more
   after: "[are]"
   why: "πλείονες ἢ μετ’ αὐτοῦ: \"more [are] with us than with him\"; verbless, the comparative sense."
-- word: "2chr.32.7#23"
-  sense: than
-  why: "ἢ after the comparative πλείονες: \"than\"."
 - word: "2chr.32.13#5"
   sense: do
   why: "ὅ τι ἐποίησα ... πᾶσι τοῖς λαοῖς: what I did to all the peoples."
@@ -1610,9 +1604,6 @@
 - word: "2chr.9.21#2"
   tag: "N-NSF"
   why: "ναῦς τῷ βασιλεῖ ἐπορεύετο: one ship, the nominative singular subject of ἐπορεύετο (as 3 Kgdms 10:22)."
-- word: "2chr.9.21#15"
-  english: "years"
-  why: "διὰ τριῶν ἐτῶν: \"through three years\", as 3 Kgdms 10:22."
 - verse: "2chr.9.25"
   why: "τέσσαρες χιλιάδες θήλειαι ἵπποι: θήλειαι goes with ἵπποι (mares), not with χιλιάδες; the rules gave \"four female thousands were to Solomon horses\". Pinned as 3 Kgdms 10:26. Rule fault: an adjective between a numeral noun and its noun."
   literal:
@@ -2098,37 +2089,6 @@
 - word: "2chr.6.18#23"
   after: "[is]"
   why: "τίς ὁ οἶκος οὗτος: verbless question, \"who this house\" does not read."
-- verse: "2chr.6.20"
-  why: "τοῦ εἶναι ὀφθαλμούς σου ἀνεῳγμένους ... ἡμέρας καὶ νυκτός: the gerund rule took the time genitive as the infinitive's subject (\"of night's being\", also \"days' being\" when ἡμέρας was read accusative); the subject is your eyes, opened, and ἡμέρας καὶ νυκτός is \"of day and of night\" (as 3 Kingdoms 8:29, pinned)."
-  literal:
-    - ["of your", [1, infinitive], 4]
-    - ["eyes'", 3]
-    - ["being", 2]
-    - ["opened", 5]
-    - ["upon", 6]
-    - ["this", 9]
-    - ["house", [7, absorbed], 8]
-    - ["of day", 10]
-    - ["and", 11]
-    - ["of night,", 12]
-    - ["into", 13]
-    - ["this", 16]
-    - ["place", [14, absorbed], 15]
-    - ["which", 17]
-    - ["you said", 18]
-    - ["your", 22]
-    - ["name", [20, absorbed], 21]
-    - ["to be called upon", [19, call-upon, "ἐπικαλέω"]]
-    - ["there,", 23]
-    - ["to hear", [24, infinitive], 25]
-    - ["the prayer", 26, 27]
-    - ["which", 28]
-    - ["your", 31]
-    - ["servant", [29, absorbed], 30]
-    - ["prays", 32]
-    - ["into", 33]
-    - ["this", 36]
-    - ["place.", [34, absorbed], 35]
 - word: "2chr.6.21#2"
   tag: "V-FMI-2S"
   why: "καὶ ἀκούσῃ τῆς δεήσεως: Solomon asks God, \"you will hear\" (future middle second singular, as εἰσακούσῃ after), not \"he/she/it hear\"."
@@ -2384,22 +2344,9 @@
     - ["him,", 31]
     - ["he/she/it will forsake", [32, forsake, "ἐγκαταλείπω"]]
     - ["you.", 33]
-- verse: "2chr.15.3"
-  why: "ἐν οὐ θεῷ ἀληθινῷ καὶ ἐν οὐ νόμῳ: the dative helper was doubled after ἐν (\"in not to genuine God\", rule fault ursinia-vff.63); the clause is verbless and does not read without \"[are]\" (present, as ἔστιν in 15:5; the Greek states no tense)."
-  literal:
-    - ["And", 1]
-    - ["days", 2]
-    - ["many", 3]
-    - ["[are]"]
-    - ["to Israel", [4, unrendered], 5]
-    - ["in", 6]
-    - ["not", 7]
-    - ["genuine", 9]
-    - ["God", 8]
-    - ["and", 10]
-    - ["in", 11]
-    - ["not", 12]
-    - ["law.", 13]
+- word: "2chr.15.3#3"
+  after: "[are]"
+  why: "πολλαὶ: [are] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - word: "2chr.15.5#12"
   tag: "T-DSM"
   why: "τῷ ἐκπορευομένῳ: a person like τῷ εἰσπορευομένῳ, \"the [one] going out\", not \"the [thing]\"."
@@ -2639,120 +2586,13 @@
     - ["out of", 48]
     - ["my", 50]
     - ["hand.", 49]
-- verse: "2chr.31.13"
-  why: "διὰ Χωνενίου καὶ Σεμεεὶ τοῦ ἀδελφοῦ αὐτοῦ: the apposition shares Shimei's case, \"Shimei his brother\"; the rules gave \"Shimei of his brother\", making Shimei the brother's, and an english override cannot remove the possessive's \"of\" (as 2chr.14.2)."
-  literal:
-    - ["and", 1]
-    - ["Eiel", [2, name, "Εἰήλ"]]
-    - ["and", 3]
-    - ["Ozias", 4]
-    - ["and", 5]
-    - ["Maeth", [6, name, "Μάεθ"]]
-    - ["and", 7]
-    - ["Asael", [8, name, "Ἀσαήλ"]]
-    - ["and", 9]
-    - ["Iereimoth", [10, name, "Ἰερειμώθ"]]
-    - ["and", 11]
-    - ["Ezabath", [12, name, "Ἐζαβάθ"]]
-    - ["and", 13]
-    - ["Ieeiel", [14, name, "Ἰεειήλ"]]
-    - ["and", 15]
-    - ["Samacheia", [16, name, "Σαμαχειά"]]
-    - ["and", 17]
-    - ["Thanai,", [18, name, "Θάναι"]]
-    - ["Banaias", [19, name, "Βαναίας"]]
-    - ["and", 20]
-    - ["his", 23]
-    - ["sons,", [21, absorbed], 22]
-    - ["installed", [24, install, "καθίστημι"]]
-    - ["through", 25]
-    - ["Chonenias", [26, name, "Χωνενίας"]]
-    - ["and", 27]
-    - ["Semeei", [28, name, "Σεμεεί"]]
-    - ["his", 31]
-    - ["brother,", [29, absorbed], 30]
-    - ["just as", 32]
-    - ["the king", 34, 35]
-    - ["Hezekias", 36]
-    - ["and", 37]
-    - ["Azarias", [38, name, "Ἀζαρίας"]]
-    - ["governing", [39, attributive], 40]
-    - ["house", 41]
-    - ["of [the] lord", 42]
-    - ["ordered.", 33]
 # Coordinator cross-range fixes
-- verse: "2chr.33.12"
-  why: "τοῦ κυρίου θεοῦ αὐτοῦ: θεοῦ in apposition, \"of the Lord his God\"; the rules gave \"of the Lord of his God\", and an english override cannot remove the possessive's \"of\" (as 2chr.31.20)."
-  literal:
-    - ["And", 1]
-    - ["as", 2]
-    - ["he/she/it was afflicted,", [3, afflict, "θλίβω"]]
-    - ["he/she/it sought", 4]
-    - ["the face", 5, 6]
-    - ["of the lord", 7, 8]
-    - ["his", 10]
-    - ["God,", 9]
-    - ["and", 11]
-    - ["was humbled", [12, humble, "ταπεινόω"]]
-    - ["exceedingly", 13]
-    - ["from", 14]
-    - ["face", 15]
-    - ["of God", 16]
-    - ["of his", 19]
-    - ["fathers;", [17, absorbed], 18]
-- verse: "2chr.2.4"
-  why: "Κυρίου θεοῦ μου and τοῦ κυρίου θεοῦ ἡμῶν: θεοῦ in apposition, \"[the] Lord my God\", \"the Lord our God\"; the rules gave \"of [the] Lord of my God\", and an english override cannot remove the possessive's \"of\" (as 2chr.31.20). Otherwise as generated (αὐτόν the house: \"him/it\", as the 2chr.2.4#15 override had it)."
-  literal:
-    - ["and", 1]
-    - ["behold", [2, behold]]
-    - ["I", 3]
-    - ["his", 6]
-    - ["son", [4, absorbed], 5]
-    - ["build", 7]
-    - ["house", 8]
-    - ["to the name", 9, 10]
-    - ["of [the] lord", 11]
-    - ["my", 13]
-    - ["God,", 12]
-    - ["to sanctify", 14]
-    - ["him/it", 15]
-    - ["to him", 16]
-    - ["to burn incense", [17, infinitive], [18, burn-incense, "θυμιάω"]]
-    - ["facing", 19]
-    - ["him", 20]
-    - ["incense", [21, incense, "θυμίαμα"]]
-    - ["and", 22]
-    - ["setting forth", 23]
-    - ["through", 24]
-    - ["all,", 25]
-    - ["and", 26]
-    - ["to bring up", [27, infinitive], 28]
-    - ["whole burnt offerings", 29]
-    - ["through", 30]
-    - ["all", 31]
-    - ["the morning", 32, 33]
-    - ["and", 34]
-    - ["the [thing] of afternoon,", 35, [36, afternoon, "δείλη"]]
-    - ["and", 37]
-    - ["in", 38]
-    - ["the sabbaths", 39, [40, sabbath, "σάββατον"]]
-    - ["and", 41]
-    - ["in", 42]
-    - ["the new moons", 43, [44, new-moon, "νεομηνία"]]
-    - ["and", 45]
-    - ["in", 46]
-    - ["the feasts", 47, [48, feast, "ἑορτή"]]
-    - ["of the lord", 49, 50]
-    - ["our", 52]
-    - ["God,", 51]
-    - ["into", 53]
-    - ["the age", 54, 55]
-    - ["this", 56]
-    - ["upon", 57]
-    - ["Israel.", [58, unrendered], 59]
 - word: "2chr.36.23#37"
   english: "his/its"
   why: "τοῦ λαοῦ αὐτοῦ: the nearest agreeing noun, οἶκον, is not its referent; the open form."
 - word: "2chr.8.6#45"
   english: "his/its"
   why: "τῇ βασιλείᾳ αὐτοῦ: the nearest agreeing noun is a thing, not the kingdom's owner; the open form."
+- word: "2chr.29.7#22"
+  helper: "to"
+  why: "ὁλοκαυτώματα οὐ προσήνεγκαν ἐν τῷ ἁγίῳ θεῷ Ἰσραήλ: ἐν τῷ ἁγίῳ is the holy place and θεῷ the one offered to, \"to God of Israel\"; read as the adjective's noun it lost its \"to\"."

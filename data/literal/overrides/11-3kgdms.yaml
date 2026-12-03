@@ -672,9 +672,6 @@
 - word: "3kgdms.10.22#3"
   after: "[was]"
   why: "ναῦς Θαρσεὶς τῷ βασιλεῖ ἐν τῇ θαλάσσῃ: verbless clause."
-- word: "3kgdms.10.22#16"
-  english: "years"
-  why: "διὰ τριῶν ἐτῶν: \"through three years\"; the numeral and noun share the preposition's case, no \"of\"."
 - word: "3kgdms.10.22#20"
   tag: "N-NSF"
   why: "μία ... ἤρχετο ... ναῦς: singular, the subject of ἤρχετο, agreeing with μία."
@@ -779,9 +776,6 @@
 - word: "3kgdms.11.33#23"
   english: "vexation"
   why: "τῷ βασιλεῖ αὐτῶν προσοχθίσματι: in apposition to their king, not an instrument \"with vexation\"."
-- word: "3kgdms.11.36#23"
-  english: "the"
-  why: "ἐν Ἰερουσαλὴμ τῇ πόλει: the city is in apposition to Jerusalem after ἐν, not \"to the city\"."
 - word: "3kgdms.11.40#24"
   lemma: "ὅς"
   tag: "R-GSN"
@@ -1849,27 +1843,6 @@
     - ["of bondman", [29, bondman, "δοῦλος"]]
     - ["Acheia", [30, name, "Ἀχειά"]]
     - ["the Selonites", 31, [32, name, "Σηλωνίτης"]]
-- verse: "3kgdms.16.13"
-  why: "Βαασὰ καὶ Ἠλὰ τοῦ υἱοῦ αὐτοῦ: \"of Baasha and of Elah his son\"; the rules gave \"Elah of his son\", a false relation, and an (english ...) override on the possessive keeps its \"of\" (rule fault: a possessive inside an apposition after a name takes the name's helper again). Also ματαίοις \"vain [things]\"."
-  literal:
-    - ["concerning", 1]
-    - ["all", 2]
-    - ["sins", 3]
-    - ["of Baasa", [4, name, "Βαασά"]]
-    - ["and", 5]
-    - ["of Ela", [6, name, "Ἠλά"]]
-    - ["his", 9]
-    - ["son,", [7, unrendered], 8]
-    - ["as", 10]
-    - ["he/she/it caused to sin", [11, cause-to-sin, "ἐξαμαρτάνω"]]
-    - ["Israel", [12, unrendered], 13]
-    - ["of enraging", [14, infinitive], [15, enrage, "παροργίζω"]]
-    - ["the lord God", 16, 17, 18]
-    - ["of Israel", 19]
-    - ["in", 20]
-    - ["their", 23]
-    - ["vain", [21, absorbed], [22, vain, "μάταιος"]]
-    - ["[things]."]
 - verse: "3kgdms.16.21"
   why: "ἥμισυ τοῦ λαοῦ γίνεται ὀπίσω Θαμνεὶ υἱοῦ Γωνὰθ τοῦ βασιλεῦσαι αὐτόν: ἥμισυ is the subject (a (tag \"A-NSN\") override did not stop γίνομαι's impersonal \"it\": \"half of the people it comes to be\", a wrong actor); τοῦ βασιλεῦσαι αὐτόν is a purpose with the transitive sense, \"to make him king\", αὐτόν the object (the rule read \"of his reigning\", rule fault ursinia-vff.62 4), τοῦ + infinitive of purpose). Tibni, not the Timnite; ὀπίσω the preposition."
   literal:

@@ -127,7 +127,7 @@
     - ["He", 1]
     - ["Banaias", [2, name, "Βαναίας"]]
     - ["mightier", [3, mighty, "δυνατός"]]
-    - ["of the thirty", 4, 5]
+    - ["than the thirty", 4, 5]
     - ["and", 6]
     - ["upon", 7]
     - ["the thirty,", 8, 9]
@@ -168,7 +168,7 @@
   status: draft
   literal:
     - ["The fifth", 1, 2]
-    - ["to the fifth", 3, [5, attributive], [6, fifth, "πέμπτος"]]
+    - ["in the fifth", 3, [5, attributive], [6, fifth, "πέμπτος"]]
     - ["month", [4, month, "μήν"]]
     - ["the [one] governing", 7, 8]
     - ["Salaoth", [9, name, "Σαλαώθ"]]
@@ -185,7 +185,7 @@
   status: draft
   literal:
     - ["The sixth", 1, 2]
-    - ["to the sixth", 3, [5, attributive], 6]
+    - ["in the sixth", 3, [5, attributive], 6]
     - ["month", [4, month, "μήν"]]
     - ["Odouias", [7, name, "Ὀδουίας"]]
     - ["the [one] of Ekkes", 8, [9, unrendered], [10, name, "Ἐκκής"]]
@@ -224,7 +224,7 @@
   status: draft
   literal:
     - ["The eighth", 1, 2]
-    - ["to the eighth", 3, [5, attributive], [6, eighth, "ὄγδοος"]]
+    - ["in the eighth", 3, [5, attributive], [6, eighth, "ὄγδοος"]]
     - ["month", [4, month, "μήν"]]
     - ["Sobochai", [7, name, "Σοβοχαί"]]
     - ["Hisathei", [8, unrendered], [9, name, "Ἱσαθεί"]]
@@ -242,7 +242,7 @@
   status: draft
   literal:
     - ["The ninth", 1, 2]
-    - ["to the ninth", 3, [5, attributive], [6, ninth, "ἔνατος"]]
+    - ["in the ninth", 3, [5, attributive], [6, ninth, "ἔνατος"]]
     - ["month", [4, month, "μήν"]]
     - ["Abiezer", [7, name, "Ἀβιέζερ"]]
     - ["out of", 8]
@@ -282,7 +282,7 @@
   status: draft
   literal:
     - ["The eleventh", 1, 2]
-    - ["to the eleventh", 3, [5, attributive], [6, eleventh, "ἑνδέκατος"]]
+    - ["in the eleventh", 3, [5, attributive], [6, eleventh, "ἑνδέκατος"]]
     - ["month", [4, month, "μήν"]]
     - ["Banaias", [7, name, "Βαναίας"]]
     - ["out of", [8, attributive], 9]

@@ -255,7 +255,7 @@
     - ["and", 30]
     - ["Tholmein,", [31, name, "Θολμείν"]]
     - ["broods", 32]
-    - ["of the Enak.", 33, [34, name, "Ἐνάκ"]]
+    - ["of Enak.", [33, unrendered], [34, name, "Ἐνάκ"]]
 
 - verse: 11
   status: draft

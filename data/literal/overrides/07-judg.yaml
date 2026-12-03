@@ -608,9 +608,6 @@
 - word: "judg.7.25#33"
   subject: "they"
   why: "τὴν κεφαλὴν ... ἤνεγκαν: the head is the object; without the pronoun the head reads as the one carrying."
-- word: "judg.8.2#15"
-  sense: than
-  why: "κρεῖσσον ... ἢ τρυγητός: than, after the comparative."
 - word: "judg.8.3#21"
   sense: let-loose
   why: "ἀνέθη τὸ πνεῦμα αὐτῶν: their spirit was let go, slackened; not \"spared\"."
@@ -1002,29 +999,6 @@
     - ["in", 22]
     - ["mountain", 23]
     - ["of Ephraim.", 24]
-- verse: "judg.7.18"
-  why: "κύκλῳ ὅλης τῆς παρεμβολῆς: the rules put the genitive helper inside \"the whole\", \"the of whole\" (rule fault: ὅλος + article with a case helper; word overrides do not reach the phrase)."
-  literal:
-    - ["and", 1]
-    - ["I", 6]
-    - ["will blow", [2, blow, "σαλπίζω"]]
-    - ["in", 3]
-    - ["the horn trumpet,", 4, [5, horn-trumpet, "κερατίνη"]]
-    - ["and", 7]
-    - ["all", 8]
-    - ["with", 9]
-    - ["me", 10]
-    - ["you will blow", [11, blow, "σαλπίζω"]]
-    - ["in", 12]
-    - ["the horn trumpets", 13, [14, horn-trumpet, "κερατίνη"]]
-    - ["round about", 15]
-    - ["of the whole", 17, 16]
-    - ["encampment,", 18]
-    - ["and", 19]
-    - ["you will say,", [20, say, "λέγω"]]
-    - ["To the lord", 21, 22]
-    - ["and", 23]
-    - ["to Gedeon.", [24, unrendered], 25]
 - word: "judg.11.1#5"
   before: "[was]"
   why: "Ἰεφθάε ... ἐπηρμένος δυνάμει: a verbless clause with a perfect passive participle; without [was] \"Jephthah lifted up\" reads as an active past verb."
@@ -2175,9 +2149,6 @@
 - word: "judg.16.29#28"
   english: "his/its"
   why: "τῇ ἀριστερᾷ αὐτοῦ: the nearest noun is ὁ οἶκος, \"its left\"; the open form."
-- word: "judg.16.30#40"
-  sense: than
-  why: "πλείους ἢ οὕς: \"more than whom\", after the comparative."
 - word: "judg.4.14#38"
   english: "him/it"
   why: "ὀπίσω αὐτοῦ: the nearest agreeing noun, τοῦ ὄρους, is not its referent; the open form."

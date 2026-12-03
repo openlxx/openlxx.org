@@ -204,9 +204,10 @@
 - lemma: "ἐγγύς"
   senses:
     - sense: near
+      genitive: ""
       comparative: "nearer"
       gloss: ["near", "nearest", "nearer"]
-      why: "Near, close by, with the genitive (Genesis 19:20 ἡ πόλις αὕτη ἐγγὺς τοῦ καταφυγεῖν με ἐκεῖ; John 3:23; Romans 10:8). The adverb of ἐγγίζω \"draw near\"."
+      why: "Near, close by, with the genitive (Genesis 19:20 ἡ πόλις αὕτη ἐγγὺς τοῦ καταφυγεῖν με ἐκεῖ; John 3:23; Romans 10:8). The adverb of ἐγγίζω \"draw near\". Its genitive takes no \"of\" (an improper preposition). ἐγγὺς τοῦ καταφυγεῖν με \"near my taking refuge\"."
 
 - lemma: "ἐγγράφω"
   senses:
@@ -4591,9 +4592,10 @@
 - lemma: "ἐνιαυτός"
   senses:
     - sense: year
+      dative: "in"
       with-preposition: ["εἰς", "for"]
       gloss: ["year", "years"]
-      why: "A year, a cycle of seasons (Genesis 1:14; Luke 4:19). ἔτος, the other word for year, will be distinguished in a note if needed."
+      why: "A year, a cycle of seasons (Genesis 1:14; Luke 4:19). ἔτος, the other word for year, will be distinguished in a note if needed. A dative of time is \"in\" (τούτῳ τῷ ἐνιαυτῷ \"in this year\")."
 
 - lemma: "ἐνίστημι"
   senses:
@@ -5786,8 +5788,9 @@
 - lemma: "ἐξόπισθεν"
   senses:
     - sense: from-behind
+      genitive: ""
       gloss: ["from behind"]
-      why: "(LXX, supplied.) From behind, behind, with a genitive: ἀνέστρεψεν ἐξόπισθεν αὐτοῦ (3 Kingdoms 19:21), Elisha turning back from following Elijah. \"From behind\" keeps it apart from ὄπισθεν \"at back\" and ὀπίσω \"after\"."
+      why: "(LXX, supplied.) From behind, behind, with a genitive: ἀνέστρεψεν ἐξόπισθεν αὐτοῦ (3 Kingdoms 19:21), Elisha turning back from following Elijah. \"From behind\" keeps it apart from ὄπισθεν \"at back\" and ὀπίσω \"after\". Its genitive takes no \"of\" (an improper preposition)."
 
 - lemma: "ἐξοπλίζω"
   senses:
@@ -5887,8 +5890,9 @@
 - lemma: "ἔξω"
   senses:
     - sense: outside
+      genitive: ""
       gloss: ["outside"]
-      why: "Outside, out of doors (Genesis 9:22, he told his two brothers ἔξω; Matthew 26:69; John 6:37). It shares \"outside\" with ἔξωθεν, unavoidably: English has one word for both; ἔξωθεν, \"from outside\", is the rarer."
+      why: "Outside, out of doors (Genesis 9:22, he told his two brothers ἔξω; Matthew 26:69; John 6:37). It shares \"outside\" with ἔξωθεν, unavoidably: English has one word for both; ἔξωθεν, \"from outside\", is the rarer. Its genitive takes no \"of\" (an improper preposition). ἔξω τῆς παρεμβολῆς \"outside the camp\"."
 
 - lemma: "ἐξυπνίζω"
   senses:
@@ -5914,8 +5918,9 @@
 - lemma: "ἔξωθεν"
   senses:
     - sense: outside
+      genitive: ""
       gloss: ["outside"]
-      why: "From outside, on the outside (Genesis 6:14, the ark pitched ἔσωθεν καὶ ἔξωθεν; Matthew 23:27). Paired with ἔσωθεν \"inside\"."
+      why: "From outside, on the outside (Genesis 6:14, the ark pitched ἔσωθεν καὶ ἔξωθεν; Matthew 23:27). Paired with ἔσωθεν \"inside\". Its genitive takes no \"of\" (an improper preposition)."
 
 - lemma: "ἔξωσμα"
   senses:
@@ -8479,8 +8484,9 @@
 - lemma: "ἔσω"
   senses:
     - sense: within
+      genitive: ""
       gloss: ["within"]
-      why: "Within, inside (Genesis 39:11, no one in the house within; Matthew 26:58; John 20:26). \"Within\" because \"inside\" is ἔσωθεν's."
+      why: "Within, inside (Genesis 39:11, no one in the house within; Matthew 26:58; John 20:26). \"Within\" because \"inside\" is ἔσωθεν's. Its genitive takes no \"of\" (an improper preposition)."
 
 - lemma: "Ἕσωθ"
   senses:
@@ -8492,8 +8498,9 @@
 - lemma: "ἔσωθεν"
   senses:
     - sense: inside
+      genitive: ""
       gloss: ["inside"]
-      why: "From inside, on the inside (Genesis 6:14; Matthew 23:25). Paired with ἔξωθεν \"outside\"."
+      why: "From inside, on the inside (Genesis 6:14; Matthew 23:25). Paired with ἔξωθεν \"outside\". Its genitive takes no \"of\" (an improper preposition)."
 
 - lemma: "ἐσώτατος"
   senses:

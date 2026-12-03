@@ -282,9 +282,6 @@
 - word: "ps.129.3#2"
   tag: "N-APF"
   why: "ἐὰν ἀνομίας παρατηρήσῃ: the accusative plural object, \"lawlessnesses\", not \"of lawlessness\"."
-- word: "ps.129.6#12"
-  english: "night"
-  why: "μέχρι governs the genitive; its \"up to\" already gives the case, as job.4.20#5."
 - word: "ps.129.7#4"
   after: "[is]"
   why: "Verbless clause: \"that beside the Lord the mercy\" does not read as a sentence."
@@ -442,9 +439,6 @@
 - word: "ps.148.13#5"
   sense: because
   why: "ὅτι gives the reason for the call to laud."
-- word: "ps.148.13#10"
-  english: "alone"
-  why: "αὐτοῦ μόνου, \"of him alone\": \"his name of alone\" does not read; \"his name alone\"."
 - word: "ps.149.1#9"
   english: "his/its"
   why: "ἡ αἴνεσις αὐτοῦ: the nearest thing ᾆσμα gave \"its\"; open form."
@@ -769,20 +763,6 @@
 - word: "ps.104.7#9"
   after: "[are]"
   why: "ἐν πάσῃ τῇ γῇ τὰ κρίματα αὐτοῦ: verbless clause."
-- verse: "ps.104.8"
-  why: "διαθήκης αὐτοῦ, λόγου: genitive objects of ἐμνήσθη; after εἰς τὸν αἰῶνα the rules gave \"the age of his covenant\" (wrong case role), and an (english) override cannot remove the helper \"of\". Rule fault: a genitive object of a (genitive \"\") verb after an intervening accusative phrase."
-  literal:
-    - ["He/she/it remembered", 1]
-    - ["into", 2]
-    - ["the age", 3, 4]
-    - ["his", 6]
-    - ["covenant,", 5]
-    - ["word", 7]
-    - ["which", 8]
-    - ["he/she/it commanded", 9]
-    - ["into", 10]
-    - ["thousand", 11]
-    - ["generations,", 12]
 - word: "ps.104.14#2"
   sense: allow
   why: "ἀφῆκεν + infinitive: allow (Genesis 20:6), not forgive."
@@ -1657,21 +1637,6 @@
 - word: "ps.140.8#1"
   sense: because
   why: "ὅτι opening the sentence, the reason: \"Because\", as ps.138.13#1."
-- verse: "ps.141.2"
-  why: "Φωνῇ μου πρὸς Κύριον ἐκέκραξα: a dative of means, \"with my voice\"; the dative helper gave \"To my voice to [the] Lord\", making the voice the one addressed. A word override cannot change the helper on the possessive's segment."
-  literal:
-    - ["With my", 2]
-    - ["voice", 1]
-    - ["to", [3, to]]
-    - ["[the]"]
-    - ["lord", 4]
-    - ["I shouted,", 5]
-    - ["with my", 7]
-    - ["voice", 6]
-    - ["to", [8, to]]
-    - ["[the]"]
-    - ["lord", 9]
-    - ["I begged.", 10]
 - verse: "ps.141.5"
   why: "οὐκ ἦν ὁ ἐπιγινώσκων με / οὐκ ἔστιν ὁ ἐκζητῶν τὴν ψυχήν μου: existential, \"there was not [one] recognizing me\"; the rules split the participle from its object (\"the [one] recognizing was not me\", \"the [one] seeking out is not my soul\"), which says the opposite. κατενόουν and ἐπέβλεπον stay first singular (the psalmist; person-unsure checked)."
   literal:
@@ -1742,9 +1707,6 @@
 - word: "ps.108.2#5"
   tag: "N-NSN"
   why: "As ps.108.2#2."
-- word: "ps.108.2#14"
-  english: "with deceitful"
-  why: "γλώσσῃ δολίᾳ is instrumental: they spoke with deceitful tongue, not to it."
 - word: "ps.108.3#2"
   english: "with words"
   why: "λόγοις μίσους is instrumental: encircled with words of hatred."
@@ -1845,18 +1807,6 @@
 - word: "ps.110.3#3"
   after: "[is]"
   why: "ἐξομολόγησις καὶ μεγαλοπρέπεια τὸ ἔργον αὐτοῦ, verbless: it does not read without [is]."
-- verse: "ps.110.5"
-  why: "μνησθήσεται ... διαθήκης αὐτοῦ: the genitive is the verb's object; its helper \"of\" after εἰς τὸν αἰῶνα read \"the age of his covenant\" (word overrides of the helper had no effect). Rule fault: μιμνῄσκω's genitive object should take no \"of\" (a (genitive \"\") field) also past a phrase."
-  literal:
-    - ["nourishment", 1]
-    - ["he/she/it gave", 2]
-    - ["to the [ones] fearing", 3, 4]
-    - ["him,", 5]
-    - ["he/she/it will remember", [6, remember, "μιμνῄσκω"]]
-    - ["into", 7]
-    - ["the age", 8, 9]
-    - ["his", 11]
-    - ["covenant.", 10]
 - word: "ps.110.6#7"
   english: "of himself/itself"
   why: "ἑαυτοῦ is the subject's own people; the rules took the nearest thing (ἔργων), \"of itself\"; the open form."
@@ -1882,9 +1832,6 @@
 - word: "ps.111.9#16"
   english: "his/its"
   why: "The man's horn: the nearest noun αἰῶνος gave \"its\"; the open form."
-- word: "ps.112.3#5"
-  english: "settings"
-  why: "μέχρι governs δυσμῶν: \"up to settings\", not \"up to of settings\"."
 - word: "ps.112.5#7"
   english: "the [one]"
   why: "ὁ ... κατοικῶν after the ';' is substantival, not attributive to θεός; the rules dropped the article."
@@ -2055,16 +2002,6 @@
 - word: "ps.67.11#4"
   subject: ""
   why: "τὰ ζῶά σου κατοικοῦσιν: the neuter plural before the verb is its subject; the rules doubled it with \"they\" (rule fault, ursinia-vff.69 (2))."
-- verse: "ps.67.12"
-  why: "δυνάμει πολλῇ: dative of manner, \"with much power\"; the rules gave \"to many power\", a recipient, and word overrides leave the adjective before the helper (\"much with power\"). πολύς's singular gloss \"much\"."
-  literal:
-    - ["God", [1, unrendered], 2]
-    - ["[the]"]
-    - ["lord", 3]
-    - ["will give", 4]
-    - ["utterance", 5]
-    - ["to the [ones] bringing good news", 6, [7, bring-good-news, "εὐαγγελίζω"]]
-    - ["with much power,", 9, 8]
 - word: "ps.67.13#7"
   english: "of the"
   why: "τοῦ ἀγαπητοῦ, τοῦ ἀγαπητοῦ: the repeated phrase, not an attributive article; \"of the beloved, of the beloved\"."
@@ -3212,9 +3149,6 @@
 - word: "ps.9.19#1"
   sense: because
   why: "ὅτι gives the reason."
-- word: "ps.9.19#10"
-  english: "of the"
-  why: "ἡ ὑπομονὴ τῶν πενήτων: the genitive is ὑπομονή's, \"of the needy\"; the rules took it as the object of ἐπιλανθάνομαι across the comma and dropped \"of\"."
 - verse: "ps.9.21"
   why: "ὅτι ἄνθρωποί εἰσιν: the noun is the predicate, \"that they are the humans\"; \"that the humans are\" asserts their existence (rule fault: articular plural predicate before εἰμί)."
   literal:
@@ -3537,9 +3471,6 @@
 - word: "ps.83.11#2"
   after: "[is]"
   why: "κρείσσων ἡμέρα μία ...: verbless, does not read without [is]."
-- word: "ps.83.11#19"
-  sense: than
-  why: "μᾶλλον ἤ: \"more than\", not \"or\"."
 - word: "ps.83.12#1"
   sense: because
   why: "ὅτι gives the reason for 83:11."
@@ -4709,23 +4640,6 @@
 - word: "ps.75.11#7"
   tag: "N-NSN"
   why: "ἐνκατάλιμμα ἐνθυμίου is the subject of ἑορτάσει; read as accusative it got a second subject \"he/she/it\" (rule fault ursinia-vff.69 (2))."
-- verse: "ps.76.2"
-  why: "Φωνῇ μου ... ἐκέκραξα: the dative of means, \"With my voice I shouted\"; the default helper gave \"To my voice\", a direction, and a word override cannot move the helper off the possessive."
-  literal:
-    - ["With my", 2]
-    - ["voice", 1]
-    - ["to", [3, to]]
-    - ["[the]"]
-    - ["lord", 4]
-    - ["I shouted,", 5]
-    - ["and", 6]
-    - ["my", 9]
-    - ["voice", [7, absorbed], 8]
-    - ["to", [10, to]]
-    - ["God,", [11, unrendered], 12]
-    - ["and", 13]
-    - ["he/she/it gave heed", [14, give-heed, "προσέχω"]]
-    - ["me.", 15]
 - word: "ps.76.7#9"
   tag: "V-IAI-1S"
   why: "ἠδολέσχουν: the psalmist speaks of himself (ἐμνήσθην καὶ ἐμελέτησα ... μετὰ τῆς καρδίας μου), first singular."
@@ -4802,20 +4716,6 @@
 - word: "ps.77.32#10"
   after: "[things]"
   why: "τοῖς θαυμασίοις αὐτοῦ: the adjective as a noun, as ps.74.2#14."
-- verse: "ps.77.36"
-  why: "τῇ γλώσσῃ αὐτῶν ἐψεύσαντο: the dative of means, \"with their tongue they lied\"; bare \"their tongue\" read as the object, and a word override cannot put the helper before the possessive."
-  literal:
-    - ["And", 1]
-    - ["they loved", 2]
-    - ["him", 3]
-    - ["in", 4]
-    - ["their", 7]
-    - ["mouth,", [5, absorbed], 6]
-    - ["and", 8]
-    - ["with their", 11]
-    - ["tongue", [9, absorbed], 10]
-    - ["they lied", [12, lie, "ψεύδομαι"]]
-    - ["to him;", 13]
 - word: "ps.77.37#3"
   after: "[was]"
   why: "ἡ δὲ καρδία αὐτῶν οὐκ εὐθεῖα μετ’ αὐτοῦ: a verbless clause; \"but their heart not straight\" does not read."
@@ -4922,9 +4822,6 @@
 - word: "ps.43.5#14"
   tag: "N-APF"
   why: "τὰς σωτηρίας: accusative plural with its article, the object of ἐντελλόμενος, \"commanding the safeties of Jacob\"; read as a genitive it gave \"the [ones] of safety\"."
-- word: "ps.43.14#12"
-  english: "us"
-  why: "κύκλῳ governs the genitive, \"round about us\"; \"round about of us\" does not read (as exod.7.24#7)."
 - word: "ps.43.19#13"
   tag: "N-APM"
   why: "Swete prints τοὺς τρίβους, masculine; the noun agrees with its article (article-disagrees error)."
@@ -5002,9 +4899,6 @@
 - word: "ps.45.9#7"
   subject: "he/she/it"
   why: "ἃ ἔθετο τέρατα: τέρατα is the object (predicate) of ἔθετο, whose subject is unstated; with no pronoun \"which wonders put\" made the wonders the actor."
-- word: "ps.45.10#4"
-  english: "the"
-  why: "μέχρι τῶν περάτων: μέχρι governs the genitive, \"up to the boundaries\"; \"up to of the\" does not read."
 - word: "ps.45.11#3"
   tag: "V-2AAM-2P"
   why: "σχολάσατε, καὶ γνῶτε: imperative after the imperative, \"and know\"; read as a subjunctive it was a statement, \"and you know\"."
@@ -5111,3 +5005,9 @@
 - word: "ps.91.2#7"
   sense: sing-praise
   why: "ψάλλειν τῷ ὀνόματί σου: the dative is the one praised, not an accompaniment (\"pluck with your name\"); sing-praise as ψαλῶ σοι elsewhere in the Psalms."
+- word: "ps.67.12#8"
+  helper: ""
+  why: "δυνάμει πολλῇ: the dative of manner, \"with much power\", not a recipient \"to\" (δύναμις also means a host, so it has no dative field of its own); the helper goes on πολλῇ, which English puts first (#9)."
+- word: "ps.67.12#9"
+  english: "with much"
+  why: "πολλῇ with a singular mass noun: \"much\", the singular of the sense many/much; it carries the phrase's \"with\" (see #8), as an english override drops a helper."

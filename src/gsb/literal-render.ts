@@ -3718,8 +3718,18 @@ function spanToSegments(env: Env, span0: Unit[], spanCap: boolean): Seg[] {
     const speech =
       T(u(x, "speech")) && T(u(x, "cap")) && u(x, "idx") !== u(firstGreek, "idx") && k > 0;
     const helper = str(u(x, "helper"));
+    // a crasis with καί takes its helper after "and": κἀκείνοις "and to those"
+    const crasis =
+      helper !== "" &&
+      String(lemma(x)).startsWith("κἀ") &&
+      typeof e === "string" &&
+      e.startsWith("and ");
     const compose = (core: unknown, subj: unknown): string =>
-      nonEmpty([u(x, "pre"), helper, helper !== "" ? u(x, "before") : false, subj, core]).join(" ");
+      crasis && core === e && subj === false && u(x, "before") === false
+        ? nonEmpty([u(x, "pre"), "and", helper, (e as string).slice(4)]).join(" ")
+        : nonEmpty([u(x, "pre"), helper, helper !== "" ? u(x, "before") : false, subj, core]).join(
+            " "
+          );
     // a kept capital is the word's, not its helper's ("of Most high")
     const lead = nonEmpty([u(x, "pre"), helper]).join(" ");
     const keepCap = (t: string): string =>

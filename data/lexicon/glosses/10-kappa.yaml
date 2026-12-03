@@ -528,9 +528,10 @@
 - lemma: "καιρός"
   senses:
     - sense: season
+      dative: "in"
       with-preposition: ["εἰς", "for"]
       gloss: ["season", "seasons"]
-      why: "A fixed or fitting time, a season (Genesis 1:14; Acts 14:17, fruitful seasons). \"Season\" everywhere, so that χρόνος can keep \"time\"; \"the season is fulfilled\" (Mark 1:15) is the cost. The owner may prefer \"time\" for καιρός and \"span\" or \"while\" for χρόνος."
+      why: "A fixed or fitting time, a season (Genesis 1:14; Acts 14:17, fruitful seasons). \"Season\" everywhere, so that χρόνος can keep \"time\"; \"the season is fulfilled\" (Mark 1:15) is the cost. The owner may prefer \"time\" for καιρός and \"span\" or \"while\" for χρόνος. A dative of time is \"in\" (καιρῷ δεκτῷ \"in acceptable season\")."
 
 - lemma: "καίω"
   senses:
@@ -5388,8 +5389,9 @@
 - lemma: "κυκλόθεν"
   senses:
     - sense: from-round-about
+      genitive: ""
       gloss: ["from round about"]
-      why: "From all sides, round about (κύκλος + -θεν \"from\"): τῶν ἐχθρῶν ὑμῶν τῶν κυκλόθεν (1 Kingdoms 12:11), the enemies on every side; Revelation 4:3, 8. \"From round about\" keeps the -θεν and keeps it apart from κύκλῳ \"round about\" and περικύκλῳ \"all around\"."
+      why: "From all sides, round about (κύκλος + -θεν \"from\"): τῶν ἐχθρῶν ὑμῶν τῶν κυκλόθεν (1 Kingdoms 12:11), the enemies on every side; Revelation 4:3, 8. \"From round about\" keeps the -θεν and keeps it apart from κύκλῳ \"round about\" and περικύκλῳ \"all around\". Its genitive takes no \"of\" (an improper preposition)."
 
 - lemma: "κύκλος"
   senses:
@@ -5410,8 +5412,9 @@
 - lemma: "κύκλῳ"
   senses:
     - sense: round-about
+      genitive: ""
       gloss: ["round about"]
-      why: "The dative of κύκλος as an adverb: in a circle, round about (Genesis 23:17, the trees in its borders round about; Mark 3:34; Revelation 4:6)."
+      why: "The dative of κύκλος as an adverb: in a circle, round about (Genesis 23:17, the trees in its borders round about; Mark 3:34; Revelation 4:6). Its genitive takes no \"of\" (an improper preposition). κύκλῳ τῆς πόλεως \"round about the city\"."
 
 - lemma: "κύκλωμα"
   senses:

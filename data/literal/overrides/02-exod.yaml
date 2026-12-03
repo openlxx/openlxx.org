@@ -65,17 +65,11 @@
 - word: "exod.19.16#8"
   sense: toward
   why: "πρὸς ὄρθρον: of time, toward dawn."
-- word: "exod.19.19#17"
-  english: "with voice"
-  why: "ἀπεκρίνατο αὐτῷ φωνῇ: the dative of means, \"answered him with voice\"; \"to voice\" does not read."
 
 # Exodus 21
 - word: "exod.21.1#2"
   after: "[are]"
   why: "Καὶ ταῦτα τὰ δικαιώματα: a verbless heading, \"And these [are] the statutes\"; without the verb the clause does not read."
-- word: "exod.21.2#12"
-  english: "year"
-  why: "τῷ δὲ ἑβδόμῳ ἔτει: one helper for the phrase; the article's and the noun's helpers made \"in the seventh on year\". Rule fault: an attributive adjective between article and a noun with a dative field doubles the helper."
 - word: "exod.21.2#11"
   tag: "A-DSM"
   why: "ἑβδόμῳ: the A-DSN reading added for 4 Kingdoms (ἔτει) puts the dative helper on the adjective after δέ (\"in the in seventh\"); the masculine reading keeps the old rendering. Rule fault: postpositive δέ inside article + adjective."
@@ -285,9 +279,6 @@
 - word: "exod.8.32#7"
   sense: also
   why: "καὶ ἐπὶ τοῦ καιροῦ τούτου: \"also at this season\", adverbial."
-- word: "exod.7.24#7"
-  english: "the"
-  why: "κύκλῳ τοῦ ποταμοῦ: the adverb governs the genitive, \"round about the river\"; \"round about of\" does not read."
 - word: "exod.7.12#14"
   helper: "of"
   why: "ἡ: helper \"of\", as the verse was reviewed when pinned."
@@ -648,9 +639,6 @@
   why: "καὶ ἦσαν ἐκεῖ ιβʹ πηγαί: existential; \"and were there twelve springs\" does not read and would join the springs to the people's coming."
 
 # Exodus 16
-- word: "exod.16.1#28"
-  english: "in the"
-  why: "τῷ μηνὶ τῷ δευτέρῳ: the dative of time, \"in the second month\"; \"to\" does not read."
 - word: "exod.16.3#28"
   sense: because
   why: "ὅτι ἐξηγάγετε ἡμᾶς: the reason for the wish, \"because you brought us out\"."
@@ -663,28 +651,6 @@
 - word: "exod.16.6#11"
   english: "At evening"
   why: "Ἑσπέρας γνώσεσθε: the genitive of time, \"at evening\"; \"Of evening\" does not read."
-- verse: "exod.16.7"
-  why: "ἐν τῷ εἰσακοῦσαι τὸν γογγυσμὸν ὑμῶν: the murmuring is the object heard, not the infinitive's subject (\"in the murmuring's hearkening you\"); rule fault: εἰσακούω's (genitive \"to\") field makes the accusative after its infinitive the subject."
-  literal:
-    - ["and", 1]
-    - ["morning", 2]
-    - ["you will see", 3]
-    - ["the glory", 4, 5]
-    - ["of [the] lord", 6]
-    - ["in", 7]
-    - ["hearkening", [8, infinitive], [9, hearken, "εἰσακούω"]]
-    - ["your", 12]
-    - ["murmuring", [10, absorbed], [11, murmuring, "γογγυσμός"]]
-    - ["upon", 13]
-    - ["God;", [14, unrendered], 15]
-    - ["but", 17]
-    - ["we", 16]
-    - ["what", 18]
-    - ["are", 19]
-    - ["that", 20]
-    - ["you grumble", [21, grumble, "διαγογγύζω"]]
-    - ["against", [22, against]]
-    - ["us?", 23]
 - verse: "exod.16.8"
   why: "Ἐν τῷ διδόναι Κύριον ὑμῖν ἑσπέρας κρέα: Κύριον is the infinitive's subject, \"in [the] Lord's giving\", as διὰ τὸ εἰσακοῦσαι Κύριον later in the verse; the rules made him the thing given (\"In giving [the] Lord to you\"). Rule fault: the accusative object κρέα three words on is not seen. ἑσπέρας is the genitive of time, \"at evening\"."
   literal:
@@ -813,9 +779,6 @@
   why: "Τοῦτο τὸ ῥῆμα: verbless clause, as 16:16."
 
 # Exodus 3-4
-- word: "exod.3.1#11"
-  english: "the"
-  why: "τοῦ ἱερέως Μαδιάμ is in apposition to Jethro; \"his father-in-law of the priest\" would make Jethro the priest's father-in-law."
 - word: "exod.3.4#15"
   tag: "N-VSM"
   why: "Μωυσῆ Μωυσῆ: the call, vocative; the form's first row is the genitive, its usual case in Exodus."
@@ -976,9 +939,6 @@
     - ["let them gather", [18, gather, "συνάγω"]]
     - ["to themselves", 19]
     - ["straws.", [20, straw, "ἄχυρον"]]
-- word: "exod.5.6#9"
-  english: "the"
-  why: "συνέταξεν ... τοῖς ἐργοδιώκταις ... καὶ τοῖς γραμματεῦσιν: both datives are the object of συντάσσω (dative \"\"); the second took the default \"to\" (rule fault: the verb's helper reaches only its first dative)."
 - word: "exod.5.11#1"
   english: "yourselves"
   why: "αὐτοὶ πορευόμενοι συλλέγετε: the intensive with a second person verb, \"you yourselves\"; not \"they\"."
@@ -1125,9 +1085,6 @@
 - word: "exod.14.12#19"
   after: "[is]"
   why: "κρεῖσσον γὰρ ἡμᾶς δουλεύειν: verbless; \"For better us to slave\" does not read."
-- word: "exod.14.12#25"
-  sense: than
-  why: "ἤ after the comparative κρεῖσσον: \"than\"."
 - word: "exod.14.16#24"
   sense: midst
   why: "εἰς μέσον τῆς θαλάσσης: into the midst of the sea, not \"between\"."
@@ -1464,9 +1421,6 @@
 - word: "exod.30.4#5"
   sense: pure
   why: "δακτυλίους χρυσοῦς καθαρούς: of gold, \"pure\" (καθαρός sense pure)."
-- word: "exod.30.4#20"
-  english: "sides"
-  why: "ἐν τοῖς δυσὶ πλευροῖς: governed by ἐν; the numeral between article and noun left the dative \"to\" on the noun."
 - word: "exod.30.6#7"
   english: "the"
   after: "[one]"
@@ -1600,17 +1554,11 @@
 - word: "exod.31.15#10"
   before: "[are]"
   why: "τῇ δὲ ἡμέρᾳ τῇ ἑβδόμῃ σάββατα: verbless clause (as 20:10)."
-- word: "exod.31.18#11"
-  english: ""
-  why: "τῷ ὄρει τῷ Σεινά: the name in apposition with ὄρει after ἐν; its article took the dative \"to\"."
 - word: "exod.31.18#21"
   english: "by the"
   why: "γεγραμμένας τῷ δακτύλῳ τοῦ θεοῦ: the dative of means, \"by the finger\"; \"written to the finger\" says the reverse."
 
 # Exodus 24
-- word: "exod.24.3#22"
-  english: "with one"
-  why: "As word 21: the helper of the phrase."
 - word: "exod.24.4#21"
   sense: for
   why: "δώδεκα λίθους εἰς τὰς δώδεκα φυλάς: the stones stand for the tribes; \"into the tribes\" misleads (as 8:10 Εἰς αὔριον)."
@@ -2150,9 +2098,6 @@
 - word: "exod.27.1#5"
   sense: timber
   why: "As 26:15."
-- word: "exod.27.2#8"
-  english: "corners"
-  why: "ἐπὶ τῶν τεσσάρων γωνιῶν: the noun of the numeral run; the numeral took the helper, giving \"the four of corners\"."
 - word: "exod.27.3#25"
   sense: vessel
   why: "πάντα τὰ σκεύη αὐτοῦ: the altar's utensils, \"vessels\", as 25:39."
@@ -2301,9 +2246,6 @@
     - ["firstborn", [27, firstborn, "πρωτότοκος"]]
     - ["of every", [28, every]]
     - ["livestock;", [29, livestock, "κτῆνος"]]
-- word: "exod.11.7#10"
-  helper: "with"
-  why: "τῇ γλώσσῃ αὐτοῦ: the dative of means, \"with its tongue\"; \"to its tongue\" misleads. The helper is on the article, which the possessive absorbs."
 - verse: "exod.11.8"
   why: "πάντες οἱ παῖδές σου οὗτοι: the demonstrative goes with its noun, \"all these your servants\", as 15:16; the rules left it after the verb (\"will go down these to me\"). Rule fault: a demonstrative after noun + possessive is left behind when the subject moves. οὗ σὺ ἀφηγῇ: the genitive is ἀφηγέομαι's object, \"which you head\"."
   literal:
@@ -2814,9 +2756,6 @@
 - word: "exod.28.3#19"
   tag: "N-DSM"
   why: "ποιήσουσιν τὴν στολὴν τὴν ἁγίαν Ἀαρών: the robe is for Aaron, as 28:2; the indeclinable name was read as the subject (\"Aaron will make\"), a wrong actor: the subject is \"they\"."
-- word: "exod.28.7#12"
-  english: "parts"
-  why: "ἐπὶ τοῖς δυσὶ μέρεσιν: the dative after ἐπί takes no helper; \"upon the two to parts\" does not read."
 - word: "exod.28.12#1"
   english: "the"
   why: "ἐπὶ (end of 28:11) τῶν ὤμων: the preposition stands at the end of the verse before, so the genitive takes no \"of\"."

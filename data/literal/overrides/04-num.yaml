@@ -459,9 +459,6 @@
     - ["seventy", 26]
     - ["and", 27]
     - ["two hundred.", [28, two-hundred, "διακόσιοι"]]
-- word: "num.1.1#9"
-  english: ""
-  why: "ἐν τῇ ἐρήμῳ τῇ Σεινά: the article repeats ἐρήμῳ's before the name in apposition, not a dative \"to\" (as exod.31.18#11)."
 - word: "num.1.1#21"
   tag: "A-GSM"
   why: "δευτέρου agrees with μηνός (masculine), not ἔτους: \"of the second month, of second year\"."
@@ -480,9 +477,6 @@
 - word: "num.1.18#16"
   tag: "N-APF"
   why: "κατὰ γενέσεις αὐτῶν: accusative after κατά, not a nominative subject."
-- word: "num.1.19#12"
-  english: ""
-  why: "ἐν τῇ ἐρήμῳ τῇ Σεινά: as num.1.1#9."
 - word: "num.1.22#5"
   tag: "N-APF"
   why: "κατὰ συγγενίας: as num.1.2#7."
@@ -986,9 +980,6 @@
 - word: "num.14.9#28"
   after: "[is]"
   why: "Verbless: \"but the Lord in us\" does not read."
-- word: "num.14.12#22"
-  sense: than
-  why: "μᾶλλον ἤ, \"more than\"."
 - word: "num.14.14#2"
   sense: also
   why: "ἀλλὰ καί, \"but also\"."
@@ -1429,9 +1420,6 @@
 - word: "num.20.13#4"
   sense: because
   why: "ὅτι gives the reason for the name."
-- word: "num.20.16#23"
-  english: "city"
-  why: "πόλει in apposition to Καδής after ἐν: no \"to\"."
 - word: "num.20.19#23"
   sense: price
   why: "δώσω τιμήν: pay the price for the water, not honor."
@@ -1483,9 +1471,6 @@
 - word: "num.20.23#9"
   sense: hor
   why: "Ὣρ: sense hor here, as the verse was reviewed when pinned."
-- word: "num.20.23#10"
-  helper: ""
-  why: "τῷ: helper \"\", as the verse was reviewed when pinned."
 - word: "num.27.4#13"
   sense: because
   why: "ὅτι οὐκ ἔστιν αὐτῷ υἱός: the reason the name would be blotted out."
@@ -1607,9 +1592,6 @@
 - word: "num.28.14#34"
   after: "[is]"
   why: "τοῦτο ὁλοκαύτωμα μῆνα ἐκ μηνός: verbless; \"this whole burnt offering month out of month\" has no clause."
-- word: "num.29.1#2"
-  english: "in the"
-  why: "τῷ μηνὶ τῷ ἑβδόμῳ without ἐν: dative of time, \"in the seventh month\"; \"to the\" read as a recipient."
 - word: "num.29.1#11"
   subject: ""
   why: "ἐπίκλητος ἁγία ἔσται: the feminine adjectives are the subject; \"she\" made them a predicate of a woman."
@@ -2272,9 +2254,6 @@
     - ["out of", 16]
     - ["his", 19]
     - ["name.", [17, absorbed], 18]
-- word: "num.21.1#6"
-  english: "of Arad"
-  why: "βασιλεὺς Ἀράδ: king of the city Arad; \"king Arad\" named the king Arad."
 - word: "num.21.4#4"
   sense: hor
   why: "Ὣρ τοῦ ὄρους: Mount Hor, not the man Hur."
@@ -2443,12 +2422,6 @@
 - word: "num.33.39#13"
   sense: hor
   why: "As num.33.37#8."
-- word: "num.33.39#14"
-  english: "the"
-  why: "ἐν Ὣρ τῷ ὄρει: τῷ ὄρει is in apposition to Hor under ἐν, \"in Hor the mountain\"; its own dative \"to\" made \"in Hur to the mountain\" (rule fault: an apposition after an indeclinable name in a prepositional phrase should share the name's helper; see num.27.13)."
-- word: "num.33.40#6"
-  english: "of Arad"
-  why: "βασιλεὺς Ἀράδ: the king of Arad (the city), not a king named Arad; the name after βασιλεύς was taken as an apposition."
 - word: "num.33.41#4"
   sense: hor
   why: "As num.33.37#8."
@@ -2691,12 +2664,6 @@
 - word: "num.6.2#17"
   after: "[oneself in]"
   why: "ἀφαγνίσασθαι ἁγνείαν, middle with a cognate accusative: to purge oneself in purity; \"to purge purity\" said the purity was removed."
-- word: "num.4.16#29"
-  english: "whole"
-  why: "ὅλης τῆς σκηνῆς: the article was moved before ὅλης's helper (\"the of whole tent\"); the helper goes on the article, #30. Rule fault: ὅλος + article after a genitive."
-- word: "num.4.16#30"
-  english: "of the"
-  why: "As #29: \"of the whole tent\"."
 - word: "num.11.2#8"
   sense: petition
   why: "ηὔξατο Μωυσῆς πρὸς Κύριον: Moses prays for the people, as num.21.7#29; no vow is made."

@@ -245,16 +245,10 @@
     - ["in", 18]
     - ["their", 21]
     - ["strength.", [19, absorbed], 20]
-- word: "dan-th.8.2#5"
-  english: "the"
-  why: "Σούσοις τῇ βάρει: the palace in apposition to Susa under the one ἐν, no dative \"to\" (as OG 8:2)."
 - word: "dan-th.8.3#17"
   english: "him/it"
   after: "[were]"
   why: "αὐτῷ: the ram, an animal; the rule took the river name Οὐβάλ as a masculine person. Open form. καὶ αὐτῷ κέρατα ὑψηλά is verbless and does not read without \"[were]\"."
-- word: "dan-th.8.3#24"
-  english: "than the"
-  why: "ὑψηλότερον τοῦ ἑτέρου: genitive of comparison, \"higher than the other\" (as OG 8:3)."
 - word: "dan-th.8.3#31"
   tag: "A-DSN"
   why: "ἐπ’ ἐσχάτῳ: ἔσχατος is itself \"last\"; the borrowed superlative tag gave \"most last\"."
@@ -377,9 +371,6 @@
 - word: "dan-th.6.19#13"
   subject: ""
   why: "ὁ βασιλεὺς ἀνέστη ..., καὶ ἐν σπουδῇ ἦλθεν: the same subject continues; no pronoun."
-- word: "dan-th.6.20#10"
-  english: "with strong"
-  why: "φωνῇ ἰσχυρᾷ: the dative of means, \"with strong voice\" (as φωνῇ μεγάλῃ, gen.39.14#29), not \"to strong voice\"."
 - word: "dan-th.6.20#11"
   tag: "N-VSM"
   why: "ἐβόησεν φωνῇ ἰσχυρᾷ Δανιὴλ ὁ δοῦλος τοῦ θεοῦ: Daniel addressed, the start of the king's speech, not the subject of ἐβόησεν."
@@ -1699,9 +1690,6 @@
 - word: "dan-th.7.20#22"
   english: "to which"
   why: "ᾧ: the horn (a thing), \"to which\" [were] the eyes."
-- word: "dan-th.7.20#34"
-  english: "than the"
-  why: "μείζων τῶν λοιπῶν: the genitive of comparison after μείζων, \"greater than the remaining\" (the rule gives \"than\" only for persons and pronouns)."
 - word: "dan-th.7.21#1"
   tag: "V-IAI-1S"
   why: "ἐθεώρουν: Daniel's vision, first singular."
@@ -2386,3 +2374,6 @@
     - ["nor", [22, nor]]
     - ["annoyed", [23, annoy, "παρενοχλέω"]]
     - ["them.", 24]
+- word: "dan-th.6.25#10"
+  helper: "to"
+  why: "τοῖς λαοῖς φυλαῖς γλώσσαις: three recipients listed without καί; γλώσσαις is one of them, \"to tongues\", not the means \"with\"."

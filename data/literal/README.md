@@ -250,7 +250,7 @@ Consecutive lemmas rendered as one segment (ἀνὰ μέσον, ἐν μέσῳ
 | `apposition: true` | on a singular title noun: an indeclinable name right after it is in apposition, in its case, not its genitive (ἡγεμὼν Θαιμάν "chief Teman"; a plural title still takes the genitive, οἱ ἡγεμόνες Ἐλιφάς "the chiefs of Eliphaz"). Only where the title never takes a genitive name (not κύριος: ὁ κύριος Ἰωσήφ is "Joseph's lord") |
 | `apposition: person` | on a singular title that also takes a land's or people's name as its genitive (βασιλεύς, βασίλισσα, προφήτης): only a name marked `person: true`, not plural, and of the title's gender (`female: true` for a feminine title) is in apposition (ὁ βασιλεὺς Σαλωμών "the king Salomon", τοῦ βασιλέως Δαυείδ "of the king Dauid", βασίλισσα Ἐσθήρ "queen Esther"); any other name stays the genitive (ὁ βασιλεὺς Ἰσραήλ "the king of Israel"), or the dative a verb of saying wants (εἶπεν ὁ βασιλεὺς Ἐσθήρ "the king said to Esther") |
 | `intransitive: true` | a neuter noun after the active verb may be its subject; an accusative right after its articular infinitive is the infinitive's subject (ἐν τῷ κινῆσαι αὐτούς "in their moving") |
-| `genitive: "over"`, `dative: "on"` | the English a genitive/dative takes: on a verb or adjective, for its object (ἄρχω `over`, ἀκούω `""`); on a noun, for itself (ἡμέρα `on`). A verb's `dative: "to"` also says it takes a recipient: a name right after a nominative in its stretch, with no dative there yet, is that dative (Ὤφθη ὁ θεὸς Ἰακώβ "God appeared to Jacob", ὁράω appear) |
+| `genitive: "over"`, `dative: "on"` | the English a genitive/dative takes: on a verb or adjective, for its object (ἄρχω `over`, ἀκούω `""`); on an adverb used as a preposition, for the phrase right after it (κύκλῳ `""`, ἅμα `with`); on a noun, for itself (ἡμέρα `on`). A verb's `dative: "to"` also says it takes a recipient: a name right after a nominative in its stretch, with no dative there yet, is that dative (Ὤφθη ὁ θεὸς Ἰακώβ "God appeared to Jacob", ὁράω appear) |
 | `with-preposition: ["εἰς", "for"]` | after this preposition the noun takes that sense of it (εἰς σημεῖα "for signs") |
 | `object-case: "A"` | on a preposition sense: use it for an object in this case (μετά + acc. `after`, πρός + acc. `to`, κατά + gen. `against`) |
 | `subject: "it"` | a true impersonal: "it" for a third singular verb with no subject (γίνομαι: "it came to be"); keep the list short and say why in a comment |
@@ -773,7 +773,8 @@ punctuation-delimited stretch:
   the pin's Greek ends one. The lint name check reads a hyphenated name as one
   word ("Baal-peor" is not "Baal").
 - *Other.* A genitive right after a comparative adjective takes "than"
-  (δυνατώτερον ὑμῶν "mightier than you"); phrases ἀνθ’ ὧν "because" and ἐκ
+  (δυνατώτερον ὑμῶν "mightier than you"; round 10 widened it, see "Added
+  for the case-helper and comparative faults"); phrases ἀνθ’ ὧν "because" and ἐκ
   μέσου "out of [the] midst"; διὰ παντός is "through all" everywhere (a lone
   singular genitive πᾶς after διά); γῆ is "land" (sense `land`) when the
   words after it narrow it to one land: a possessive, a demonstrative, a
@@ -1537,6 +1538,93 @@ the test file's "Round 9" block):
   ποιεῖτε "What [is] this utterance you make"; a verbless τίς + phrase gets
   "[is]" (Τίς ἐν τῇ αὐλῇ; "Who [is] in the court?"), after τίς + its noun
   ("What benefit [is] in my blood").
+
+**Added for the case-helper and comparative faults** (#72-#83 round 10;
+tests in the test file's "Round 10" block):
+- *Comparatives.* A genitive phrase right after a comparative (an adjective
+  or adverb of degree C, an adjective whose `genitive` field is "than", or
+  μᾶλλον), or past εἰμί, οὐ and a subject pronoun, is "than": πικρότερον
+  χολῆς "more bitter than gall", μᾶλλον μαχαίρας "more than knife",
+  ἀσυνετώτερός εἰμι ὑμῶν "more unintelligent I am than you", σοφώτερος εἶ σὺ
+  τοῦ Δανιήλ; a phrase joined to it by καί shares it ("than the sons of
+  Israel and than their glory"). Not a partitive, an articular genitive
+  after an articular comparative (ἡ ἀνωτέρα τῶν πλευρῶν "the higher of the
+  sides", τῷ πρεσβυτέρῳ τῆς οἰκίας "the older of his house"), nor ἐσώτερος
+  "inner", nor πρεσβύτερος "elder". ἤ after a comparative earlier in its
+  sentence (past a comma or a verb, not a relative or another ἤ) is "than":
+  κρεῖσσον οἰκεῖν ἐπὶ γωνίας ὑπαίθρου ἢ ἐν κεκονιαμένοις "Better to dwell
+  upon open-air corner than in whitewashed", ἠγάπησεν Ῥαχὴλ μᾶλλον ἢ Λείαν;
+  not before a verb or a negation (ἥσσων ἐστίν, ἢ οὐκ ἰσχύει;), between two
+  adjectives (ἰσχυρότερός ἐστιν ἢ ἀσθενής "stronger or weak"), or when the
+  comparative has its genitive already (μακρότερα μέτρου γῆς ἢ εὔρους).
+- *Improper prepositions.* An adverb's `genitive`/`dative` field is the
+  helper of the phrase right after it: κύκλῳ, περικύκλῳ, ἔξω, ἔξωθεν, ἔσω,
+  ἔσωθεν, ἐγγύς, ὑπεράνω, κυκλόθεν, ἐξόπισθεν, ἄνωθεν (`genitive: ""`:
+  περικύκλῳ ὑμῶν "all around you", ἔξω τῆς παρεμβολῆς "outside the camp"),
+  ἅμα (`dative: "with"`: "together with them"); ὄπισθεν "at back of",
+  ἐπάνωθεν "on top of" keep "of". μέχρι and ἄχρι govern the genitive like
+  ἕως (μέχρι τοῦ ἐλθεῖν τὸν λόγον αὐτοῦ "up to his word's coming"); ἐγγὺς
+  τοῦ + infinitive is a gerund ("near my taking refuge there"). After ἐν
+  μέσῳ / ἐκ μέσου ("midst", not ἀνὰ μέσον "between") an indeclinable name
+  takes "of" and a pronoun is no possessive of the next noun: ἐν μέσῳ
+  Ἰερουσαλήμ "in [the] midst of Ierousalem", ἐν μέσῳ σου κρίμα "in [the]
+  midst of you decision".
+- *Datives.* Time nouns take "in" (μήν, ἐνιαυτός, καιρός, ὥρα: καιρῷ δεκτῷ
+  "in acceptable season"); a dative ordinal or numeral with no noun before
+  τοῦ μηνός is a date, "on" (πέμπτῃ τοῦ μηνός "on fifth of the month"); the
+  means φωνή, γλῶσσα, ῥομφαία, φόβος take "with", σοφία and φρόνησις "by".
+  A dative phrase with nothing governing it, the only dative of its stretch,
+  right before an active verb whose dative is its object (`dative: ""`),
+  with no dative after that verb and no dative of its own, is the object:
+  τίς κρίματι αὐτοῦ ἀντιστήσεται "who his/its decision will withstand",
+  ταῦτα ἐγώ σοι ἐντέλλομαι "this I command you"; not a cognate (ἀκοῇ
+  ἀκούσητε). A verb across a strong stop, or across a comma when the phrase
+  has its own verb after it or a nominative noun opens the new clause, does
+  not govern (προσκυνήσῃ, αὐτῇ τῇ ὥρᾳ ἐμβαλοῦσιν "in the hour itself";
+  ἐπιλησθήσεται ὁ πτωχός, ἡ ὑπομονὴ τῶν πενήτων "of the needy").
+- *No second helper inside a phrase.* An anarthrous adjective or
+  participle right after its noun, or a noun right after its adjective or
+  numeral, takes none: γλώσσῃ ψευδεῖ "with tongue false", ἔθνει παρανόμῳ,
+  ἐν τρισὶν ἔτεσιν "in three years", τοῦ πρώτου ἔτους, πνεύματι καύσωνος
+  συνκαίοντι, ἀνθράκων πυρὸς καιομένων "of coals of fire burning". Gender may
+  differ only as the forms hide it (masculine/neuter; an adjective's
+  masculine or neuter for a feminine noun, γῇ ἀκαθάρτῳ; a numeral), and a
+  genitive must agree outright (ἐκ χειρὸς ἐχθροῦ keeps "of enemy"). Not
+  πᾶς, ὅλος, τις, ἕκαστος, ἥμισυς or μέσος, nor a name, nor an articular
+  adjective after its own noun (τοῦ μηνὸς τοῦ δευτέρου ἔτους). σοὶ μόνῳ "to
+  you alone" (μόνος, πᾶς, ὅλος after a pronoun). After ἐν, οὐ/μή keeps the
+  preposition's phrase (ἐν οὐ θεῷ ἀληθινῷ "in not genuine God"). ὅλῳ τῷ
+  στόματι "with the whole mouth": "whole" follows the article, which takes
+  the helper. A crasis takes its helper after "and" (κἀκείνοις "and to
+  those").
+- *Appositions and lists.* An articular person noun after a person noun
+  and its possessive is in apposition (τῶν παίδων σου τῶν προφητῶν "your
+  servants the prophets", "of my lord the king"); an indeclinable genitive
+name before article + kin noun + possessive (διὰ Χωνενίου καὶ Σεμεεὶ τοῦ
+ἀδελφοῦ αὐτοῦ "Semeei his brother"); θεός before an articular
+  apposition (ἐπὶ τῷ θεῷ τῷ σωτῆρί μου "upon God my savior"); after ἐν a
+  noun after a declined name (ἐν Σούσοις τῇ πόλει "in Sousa the city", ἐν
+  Ἐλυμαίδι χώρᾳ), or after an indeclinable one before an article or comma
+  (ἐν Ἰερουσαλήμ, πόλει τῇ ἁγίᾳ; ἐν Βαμὰ τῇ ἐν Γαβαών), not a noun of time
+  (ἐν Χωρὴβ τῇ ἡμέρᾳ "on the day"); a place's or people's name with its
+  article after a dative noun (ἐν τῇ γῇ τῇ Γαλιλαίᾳ "in the land
+  Galilaia"). An anarthrous noun after a comma and a noun of its case, with
+  no conjunction, is the next of a list and shares the helper of the
+  previous member's phrase (ἐν ὀργάνοις, νάβλαις, κινύραις "in
+  instruments, lutes, lyres"; περὶ τῶν ἀδελφῶν ὑμῶν, υἱῶν ὑμῶν "your
+  brothers, your sons"), unless it has its own helper or verb. A phrase
+  joined by καί past a genitive shares the verb object's empty helper
+  (συνέταξεν τοῖς ἐργοδιώκταις τοῦ λαοῦ καὶ τοῖς γραμματεῦσιν "the
+  taskmasters of the people and the scribes"), not a preposition's; a
+  phrase after a comma with its own verb after it shares nothing (ἐν τῷ
+  στόματι αὐτῶν, καὶ τῇ γλώσσῃ αὐτῶν ἐψεύσαντο "and with their tongue").
+- *Genitives.* εἰς (τὸν) αἰῶνα and εἰς τέλος govern nothing: ἐμνήσθη εἰς
+  τὸν αἰῶνα διαθήκης αὐτοῦ "he/she/it remembered into the age his
+  covenant". ἡμέρας καὶ νυκτός "by day and by night". A possessive after an
+  articular noun is not an articular infinitive's genitive object (τοῦ
+  ἀκούειν τοὺς λόγους μου "to hear my words"). After a vocative the
+  article before a name is unrendered unless the name is θεός/κύριος
+  (Μνήσθητι, Κύριε, τοῦ Δαυείδ "Remember, lord, Dauid").
 
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and

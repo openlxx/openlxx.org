@@ -632,7 +632,7 @@ has("2chr.18.23", "struck Michaias");
 // genitive; a woman's name only after a feminine title.
 has("3kgdms.15.18", "the king Asa sent");
 has("3kgdms.4.1", "the king Salomon was reigning");
-has("3kgdms.1.37", "of the king Dauid");
+has("3kgdms.1.37", "of my lord the king Dauid");
 has("isa.41.21", "the king of Iakob");
 has("esth.5.6", "queen Esther");
 has("esth.2.17", "the king fell in love with Esther");
@@ -671,7 +671,7 @@ has("exod.16.6", "Israel, Of evening");
 // cannot be the verb's subject; after the frame τάδε λέγει + subject a
 // capital nominative name does.
 has("exod.3.16", "you will say to them, The lord God");
-has("josh.24.24", "said to Iesous, To [the] lord we will serve");
+has("josh.24.24", "said to Iesous, [The] lord we will serve");
 lacks("num.11.11", "said to, [The] lord");
 has("amos.3.11", "says, Tyros");
 // A participle's object and an infinitive's subject are not speech.
@@ -777,7 +777,7 @@ has("isa.54.17", "all them you will defeat");
 has("3kgdms.3.26", "Nor to me nor to her let");
 has("gen.25.22", "If so to me he/she/it is about to come to be");
 has("judg.20.5", "me they wanted to murder");
-has("deut.15.15", "I command to you to make");
+has("deut.15.15", "I command you to make");
 has("gen.13.15", "I will give it to you");
 has("job.10.11", "you strung me together");
 has("1kgdms.17.47", "will hand you over into");
@@ -891,7 +891,7 @@ has("prov.17.9", "Who hides wrongdoings seeks friendship, but who hates to hide 
 has("exod.30.33", "who ever give from him/it to alien, will be destroyed");
 has("prov.11.24", "They are who");
 has("2esd.4.18", "you sent to us was called");
-has("dan.6.20", "to whom you serve continually, has saved you");
+has("dan.6.20", "whom you serve continually, has saved you");
 has("dan.6.7", "or deem worthy", "the king, will be thrown");
 lacks("isa.64.11", "he came to be");
 has("2chr.32.25", "gave to him/it Hezekias repaid");
@@ -1086,6 +1086,63 @@ has("job.38.19", "to what sort of earth");
 has("ps.29.10", "What benefit [is] in my blood");
 has("esth.6.4", "Who [is] in the court?");
 
+// Round 10: case helpers, comparatives, improper prepositions
+has("gen.19.20", "near my taking refuge there");
+has("deut.6.14", "the nations all around you");
+has("exod.7.24", "round about the river");
+has("ps.104.19", "Up to his word's coming");
+has("prov.5.4", "more bitter than gall", "more than two-mouthed knife");
+has("prov.16.16", "more preferable than gold");
+has("job.13.2", "I am than you");
+has("ezek.28.3", "wiser than Daniel");
+has("isa.17.3", "better than the sons of Israel and than their glory");
+has("ezek.41.7", "the higher of the sides");
+has("gen.24.2", "the older of his house");
+lacks("lev.16.2", "inner than");
+has("prov.21.9", "Better to dwell upon open-air corner than in whitewashed");
+has("num.13.18", "stronger or weak");
+has("jonah.4.11", "right of them or left");
+has("ezek.1.2", "On fifth of the month");
+has("ezek.26.1", "on one of the month");
+has("esth.3.12", "in month first");
+has("isa.49.8", "In acceptable season");
+has("prov.3.19", "God by the wisdom", "by prudence");
+has("ezek.27.28", "with fear will fear");
+has("ps.50.6", "To you alone I sinned");
+has("exod.5.6", "the taskmasters of the people and the scribes");
+has("job.9.19", "who his/its decision will withstand");
+has("ps.77.36", "and with their tongue they lied to him");
+has("prov.21.6", "with tongue false");
+has("amos.7.17", "in earth unclean");
+has("jonah.4.8", "spirit of burning heat scorching");
+has("isa.16.14", "In three years");
+has("dan.1.21", "until the first year");
+has("hab.3.18", "upon God my savior");
+has("2esd.21.1", "in Ierousalem, holy city");
+has("esth.1.2", "in Sousa the city");
+has("1chr.16.39", "in Bama the [one] in Gabaon");
+has("isa.9.12", "with the whole mouth");
+has("2esd.4.20", "over the whole evening");
+has("isa.57.6", "and to those you poured out");
+has("1chr.16.5", "in instruments, lutes, lyres");
+has("2esd.14.14", "your brothers, your sons, your daughters");
+has("2esd.14.22", "in [the] midst of Ierousalem");
+has("ezek.5.8", "in [the] midst of you");
+has("ps.104.8", "into the age his covenant");
+has("ps.9.19", "the endurance of the needy");
+has("ps.131.1", "Remember, lord, Dauid");
+has("ps.1.2", "by day and by night");
+has("dan.9.6", "your servants the prophets");
+has("ezek.1.13", "coals of fire burning");
+has("dan.3.6", "in the hour itself");
+has("2chr.15.3", "in not genuine God");
+has("3kgdms.9.11", "in the earth Galilaia");
+has("2chr.31.13", "through Chonenias and Semeei his brother");
+lacks("gen.27.20", "said Isaak his father");
+lacks("judg.17.7", "Bethleem clan");
+lacks("ps.105.10", "hands hating");
+lacks("esth.9.1", "month thirteenth");
+
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {
     it(`${ref} has ${parts.map((p) => JSON.stringify(p)).join(", ")}`, () => {
@@ -1134,10 +1191,10 @@ describe("override keys (#72 round 0)", () => {
     ).toContain("Mercy renounced me,");
   });
   it("sets or removes a case helper with helper:", () => {
-    expect(withOverrides("02-exod", "exod.11.7")).toContain("growl to its tongue");
+    expect(withOverrides("02-exod", "exod.11.7")).toContain("growl with its tongue");
     expect(
-      withOverrides("02-exod", "exod.11.7", { word: "exod.11.7#10", helper: "with", why: "t" })
-    ).toContain("growl with its tongue");
+      withOverrides("02-exod", "exod.11.7", { word: "exod.11.7#10", helper: "to", why: "t" })
+    ).toContain("growl to its tongue");
     expect(
       withOverrides("02-exod", "exod.11.7", { word: "exod.11.7#10", helper: "", why: "t" })
     ).toContain("growl its tongue");
