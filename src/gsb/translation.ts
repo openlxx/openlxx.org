@@ -704,6 +704,66 @@ export function checkNames(
   return [...problems, ...stale];
 }
 
+// ---- Foreign words kept in Greek letters (#177, #215) ------------------------
+//
+// A lowercase lemma the literal data tags N-OI (an indeclinable noun) is a
+// foreign word the Greek keeps in its own letters: every one of its glosses
+// is the lemma transliterated by the #182 scheme, lowercase (ἁβειρά habeira,
+// εἵν hein), and its plural, if any, the Greek plural or the same word,
+// unless data/loanword-exceptions.tsv lists the sense (same format as the
+// name exceptions). ponytail: declined loanwords (σάββατον sabbaton, σίκλος
+// siklos) carry no N-OI tag and are not checked; a `transliterated: true`
+// mark on their senses would bring them in.
+
+/**
+ * `check-loanwords`: problems with the glosses of ENTRIES whose lemma is in
+ * FOREIGN (lowercase, tagged N-OI): each sense's first gloss must be the
+ * lemma transliterated, lowercase, unless EXCEPTIONS lists it; every
+ * exception must still name such a sense.
+ */
+export function checkLoanwords(
+  entries: readonly { readonly lemma: string; readonly senses: readonly NameSense[] }[],
+  foreign: ReadonlySet<string>,
+  exceptions: readonly NameException[],
+  exceptionsPath = "data/loanword-exceptions.tsv"
+): string[] {
+  const listed = new Set(exceptions.map((x) => `${x.lemma}\t${x.sense}`));
+  const seen = new Set<string>();
+  const problems = entries
+    .filter(({ lemma }) => foreign.has(lemma) && !/^\p{Lu}/u.test(lemma))
+    .flatMap(({ lemma, senses }) =>
+      senses.flatMap((s): string[] => {
+        const key = `${lemma}\t${s.sense}`;
+        if (listed.has(key)) {
+          seen.add(key);
+          return [];
+        }
+        const t = transliterate(lemma).toLowerCase();
+        const plurals = namePlurals(lemma).map((p) => p.toLowerCase());
+        const where = `lemma ${lemma} sense ${s.sense}`;
+        const fix = `; a foreign word the Greek keeps in its own letters (tagged N-OI) is rendered from the Greek by the #182 scheme (src/gsb/names.ts), lowercase, or list it in ${exceptionsPath} with a why`;
+        const first =
+          s.gloss[0] === t
+            ? []
+            : [`${where}: gloss ${quote(s.gloss[0])} should be ${quote(t)}${fix}`];
+        const plural =
+          s.plural === undefined || plurals.includes(s.plural)
+            ? []
+            : [
+                `${where}: plural ${quote(s.plural)} should be ${plurals.map(quote).join(" or ")}${fix}`,
+              ];
+        return [...first, ...plural];
+      })
+    );
+  const stale = exceptions
+    .filter((x) => !seen.has(`${x.lemma}\t${x.sense}`))
+    .map(
+      (x) =>
+        `${exceptionsPath}: ${x.lemma} ${x.sense} is not a sense of a lowercase N-OI lemma in the concordance (or is listed twice); delete its line`
+    );
+  return [...problems, ...stale];
+}
+
 // ---- The chapter checker -----------------------------------------------------
 
 /**

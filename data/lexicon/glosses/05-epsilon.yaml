@@ -75,7 +75,7 @@
   senses:
     - sense: week
       gloss: ["week", "weeks"]
-      why: "(LXX, supplied.) A group of seven, a week (Exodus 34:22 ἑορτὴν ἑβδομάδων, \"feast of weeks\"). Kept apart from σάββατον \"sabbath\", which the New Testament also uses for the week."
+      why: "(LXX, supplied.) A group of seven, a week (Exodus 34:22 ἑορτὴν ἑβδομάδων, \"feast of weeks\"). Kept apart from σάββατον \"sabbaton\", which the New Testament also uses for the week."
 
 - lemma: "ἑβδομήκοντα"
   senses:
@@ -1058,9 +1058,10 @@
 
 - lemma: "εἵν"
   senses:
-    - sense: hin
-      gloss: ["hin", "hins"]
-      why: "(LXX, supplied.) A liquid measure, a foreign word the Greek keeps in its own letters, indeclinable: τῷ τετάρτῳ τοῦ εἵν \"with the fourth of the hin\" of oil, and σπονδὴν τὸ τέταρτον τοῦ εἳν οἴνου, a fourth of the hin of wine (Exodus 29:40; 30:24). Transliterated by its sound, the rough breathing as h and ει as i: hin."
+    - sense: hein
+      plural: "hein"
+      gloss: ["hein"]
+      why: "(LXX, supplied.) A liquid measure, a foreign word the Greek keeps in its own letters, indeclinable: τῷ τετάρτῳ τοῦ εἵν \"with the fourth of the hein\" of oil, and σπονδὴν τὸ τέταρτον τοῦ εἳν οἴνου, a fourth of the hein of wine (Exodus 29:40; 30:24). The Greek does not translate it, so the English keeps the Greek word, transliterated by the #182 scheme: hein, the rough breathing as h. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
 
 - lemma: "Εἰού"
   senses:
@@ -8248,9 +8249,9 @@
 
 - lemma: "ἐσεφείν"
   senses:
-    - sense: esephin
-      gloss: ["esephin"]
-      why: "(LXX, supplied.) A foreign word kept in Greek letters, lowercase in Swete, indeclinable: κατέναντι οἴκου ἐσεφείν (1 Chronicles 26:15; εἰς τὸ ἐσεφεὶν 26:17; ἐσεφεὶμ 26:18), a house on the south side in the list of the gatekeepers' posts. The Greek does not translate it, so the English transliterates it (ει as i), as γάρεμ \"garem\". For the owner."
+    - sense: esephein
+      gloss: ["esephein"]
+      why: "(LXX, supplied.) A foreign word kept in Greek letters, lowercase in Swete, indeclinable: κατέναντι οἴκου ἐσεφείν (1 Chronicles 26:15; εἰς τὸ ἐσεφεὶν 26:17; ἐσεφεὶμ 26:18), a house on the south side in the list of the gatekeepers' posts. The Greek does not translate it, so the English transliterates it, as γάρεμ \"garem\". For the owner. Transliterated by the #182 scheme: esephein. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
 
 - lemma: "Ἐσθάαμ"
   senses:

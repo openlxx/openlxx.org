@@ -1,0 +1,10 @@
+# Senses of a foreign word kept in Greek letters (a lowercase lemma tagged N-OI)
+# rendered by hand, not by the #182 transliteration scheme (src/gsb/names.ts;
+# #177, #215). make gsb/lint checks every other such gloss against the scheme
+# and fails on a line here that names no such sense. Add a line only with a
+# reason the scheme cannot give the gloss.
+lemma	sense	why
+ἐφούδ	ephod	Swete's other spelling ἐφώδ, its own sense (owner, #177): the gloss follows the printed form, not the lemma
+ἐφούδ	ephoth	Swete's other spelling ἐφώθ, its own sense (owner, #177): the gloss follows the printed form, not the lemma
+πλησίον	near	a Greek word, not a foreign one: the adverb, tagged N-OI only where it stands as an indeclinable noun
+πλησίον	neighbor	a Greek word, not a foreign one: ὁ πλησίον "the neighbor", tagged N-OI as an indeclinable noun
