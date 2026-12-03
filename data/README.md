@@ -10,9 +10,13 @@ built from public-domain and CC0 sources only:
 | `sources/tr/` (PD)                      | Textus Receptus (Scrivener 1894) longer readings          |
 | `sources/rp/` (PD / CC0)                | accents for restored TR words (Robinson-Pierpont)         |
 | `sources/dodson/`, `sources/strongs/`   | `lexicon/strongs.tsv` glosses and definitions             |
+| `sources/liddell-scott/` (PD)           | classical senses cited in concordance `why`s (1883 ed.)   |
+| `sources/herodotus-weale/` (PD)         | Herodotus's Greek quoted in concordance `why`s            |
+| `sources/aristotle-thompson/` (PD)      | Aristotle (tr. 1910) cited in concordance `why`s          |
 
 Each `sources/*/README.md` gives the upstream URL, pinned commit and the
-upstream public-domain or CC0 statement.
+upstream public-domain or CC0 statement; a scan read by hand gives its
+archive.org record instead.
 
 ## Commands
 
