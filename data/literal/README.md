@@ -24,6 +24,12 @@ npm run gsb:literal -- redundant gen         # overrides and pins that change no
 npm run gsb:literal -- --help                # every command
 ```
 
+`check` over every chapter and `redundant` over several books split the work
+by book across worker processes, one per CPU by default; `--jobs N` sets how
+many, and `--jobs 1` runs in one process. The output, exit code and `--apply`
+edits are the same either way. Each worker loads the data itself (a few
+hundred MB each), so on a small machine use `--jobs 1` or a small N.
+
 Code: `src/gsb/literal-cli.ts` (the command) and `src/gsb/literal*.ts` (the
 rules), tests `src/gsb/literal.test.ts` and `src/gsb/pinned.test.ts`.
 The database loader (`src/gsb/db.ts`) loads the output and the data below.
@@ -189,7 +195,7 @@ word's whole English), `before: "[x]"`, `after: "[x]"` (supplied segments),
 
 Overrides outlive the faults they work around. `npm run gsb:literal --
 redundant [BOOK ...]` (`make gsb/literal/redundant BOOKS="gen exod"`; whole
-Old Testament about ten minutes) removes each override, each field of a
+Old Testament about ten minutes in one process, `--jobs 1`) removes each override, each field of a
 multi-field override, and each pin in turn, regenerates its chapter, and
 lists as `redundant` those whose removal changes nothing, tried greedily
 within a chapter so that all of them can go together; `--why REGEX` tries

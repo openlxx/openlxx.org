@@ -51,6 +51,32 @@ const chapterOf = (key: string): [string, string] => {
   return [book, ch];
 };
 
+/** A finding's chapter, "gen.1": the group `redundancy` tried it in. */
+export const findingChapter = (f: Finding): string => chapterOf(f.key).join(".");
+
+/**
+ * The entries the pass tries, by chapter ("gen.1"), chapters in the order
+ * of their first entry: the order of the findings.
+ */
+export function chapterGroups(
+  entries: readonly (readonly [string, OverrideEntry])[],
+  books: ReadonlySet<string> = new Set(),
+  why?: RegExp
+): Map<string, (readonly [string, OverrideEntry])[]> {
+  const groups = new Map<string, (readonly [string, OverrideEntry])[]>();
+  for (const pe of entries) {
+    const e = pe[1];
+    if ("pending" in e) continue;
+    const key = "word" in e ? e.word : e.verse;
+    const [book, ch] = chapterOf(key);
+    if (books.size > 0 && !books.has(book)) continue;
+    if (why && !why.test(e.why)) continue;
+    const g = `${book}.${ch}`;
+    groups.set(g, [...(groups.get(g) ?? []), pe]);
+  }
+  return groups;
+}
+
 /**
  * The pass. ENTRIES are the override files' entries with their paths, in
  * file order; GENERATE renders a chapter (book id, chapter as in a ref) with
@@ -69,19 +95,8 @@ export function redundancy(
   const overrides = new Map(env.overrides);
   const pins = new Map(env.pins);
   const work: Env = { ...env, overrides, pins };
-  const groups = new Map<string, (readonly [string, OverrideEntry])[]>();
-  for (const pe of entries) {
-    const e = pe[1];
-    if ("pending" in e) continue;
-    const key = "word" in e ? e.word : e.verse;
-    const [book, ch] = chapterOf(key);
-    if (books.size > 0 && !books.has(book)) continue;
-    if (why && !why.test(e.why)) continue;
-    const g = `${book}.${ch}`;
-    groups.set(g, [...(groups.get(g) ?? []), pe]);
-  }
   const findings: Finding[] = [];
-  for (const [g, group] of groups) {
+  for (const [g, group] of chapterGroups(entries, books, why)) {
     const [book, ch] = g.split(".");
     const baseline = generate(work, book, ch);
     if (baseline === false) continue;
