@@ -76,9 +76,9 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["your", [2, infinitive], 6]
+    - ["your", 6]
     - ["name's", [4, absorbed], 5]
-    - ["tabernacling", [3, tabernacle]]
+    - ["tabernacling", [2, infinitive], [3, tabernacle]]
     - ["in [the] midst", 7, [8, midst]]
     - ["of us", 9]
     - ["we will be had mercy on,", [10, have-mercy, "ἐλεέω"]]
@@ -142,7 +142,7 @@
     - ["season", 4]
     - ["of your", 6]
     - ["assistance,", [5, assistance, "ἀντίλημψις"]]
-    - ["of having mercy on", [7, infinitive], 8]
+    - ["to have mercy on", [7, infinitive], 8]
     - ["the house", 9, 10]
     - ["of Iakob", 11]
     - ["for", [12, for]]

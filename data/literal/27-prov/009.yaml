@@ -13,8 +13,8 @@
     - ["house,", 5]
     - ["and", 6]
     - ["underpropped", [7, underprop, "ὑπερείδω"]]
-    - ["columns", [8, column, "στῦλος"]]
-    - ["seven;", 9]
+    - ["seven", 9]
+    - ["columns;", [8, column, "στῦλος"]]
 
 - verse: 2
   status: draft
@@ -98,7 +98,7 @@
     - ["The [one] disciplining", 1, [2, discipline, "παιδεύω"]]
     - ["bad", 3]
     - ["will take", 4]
-    - ["to himself/itself", 5]
+    - ["to himself", 5]
     - ["dishonor;", 6]
     - ["but", 8]
     - ["reproving", [7, reprove, "ἐλέγχω"]]
@@ -142,7 +142,7 @@
     - ["of wisdom", 2]
     - ["[is]"]
     - ["fear", 3]
-    - ["of [the] Lord,", 4]
+    - ["of [the] lord,", 4]
     - ["and", 5]
     - ["counsel", 6]
     - ["of holy", 7]
@@ -161,7 +161,7 @@
     - ["For", 2]
     - ["to this", 1]
     - ["manner", [3, unrendered], 4]
-    - ["many", 5]
+    - ["much", 5]
     - ["you will live", [6, live, "ζάω"]]
     - ["time,", 7]
     - ["and", 8]
@@ -188,8 +188,7 @@
     - ["bad", 13]
     - ["you turn out,", [14, turn-out, "ἀποβαίνω"]]
     - ["alone", 15]
-    - ["ever", 16]
-    - ["you will draw", [17, draw, "ἀντλέω"]]
+    - ["you will draw", [16, unrendered], [17, draw, "ἀντλέω"]]
     - ["bad.", 18]
 
 - verse: "12a"
@@ -361,7 +360,7 @@
   status: draft
   literal:
     - ["so that", 1]
-    - ["many", 2]
+    - ["much", 2]
     - ["you may live", [3, live, "ζάω"]]
     - ["time,", 4]
     - ["but", 6]

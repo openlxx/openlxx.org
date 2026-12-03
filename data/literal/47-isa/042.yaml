@@ -32,8 +32,7 @@
   status: draft
   literal:
     - ["he/she/it will not shout", 1, [2, shout, "κράζω"]]
-    - ["not even", 3]
-    - ["he/she/it will leave off,", [4, leave-off, "ἀνίημι"]]
+    - ["nor will he/she/it leave off,", [3, nor], [4, leave-off, "ἀνίημι"]]
     - ["not even", 5]
     - ["his/its", 10]
     - ["voice", [8, absorbed], 9]
@@ -79,10 +78,10 @@
   status: draft
   literal:
     - ["So", 1]
-    - ["the Lord God", 3, 4, 5]
-    - ["having made", [6, attributive], 7]
-    - ["the heaven", 8, 9]
+    - ["the lord God", 3, 4, 5]
     - ["says", 2]
+    - ["the [one] having made", 6, 7]
+    - ["the heaven", 8, 9]
     - ["and", 10]
     - ["having pitched", [11, pitch, "πήγνυμι"]]
     - ["it,", 12]
@@ -106,7 +105,7 @@
   status: draft
   literal:
     - ["I", 1]
-    - ["the Lord God", 2, 3, 4]
+    - ["the lord God", 2, 3, 4]
     - ["called", 5]
     - ["you", 6]
     - ["in", 7]
@@ -147,11 +146,11 @@
   status: draft
   literal:
     - ["I", 1]
-    - ["the Lord God,", 2, 3, 4]
+    - ["the lord God,", 2, 3, 4]
     - ["this", 5]
     - ["of me", 6]
-    - ["the name", 8, 9]
-    - ["is,", 7]
+    - ["is", 7]
+    - ["the name,", 8, 9]
     - ["my", 12]
     - ["glory", [10, absorbed], 11]
     - ["to other", 13]
@@ -183,7 +182,7 @@
   status: draft
   literal:
     - ["Hymn", [1, hymn, "ὑμνέω"]]
-    - ["to the Lord", 2, 3]
+    - ["to the lord", 2, 3]
     - ["new", 5]
     - ["hymn;", [4, hymn, "ὕμνος"]]
     - ["his/its", 8]
@@ -240,7 +239,7 @@
 - verse: 13
   status: draft
   literal:
-    - ["The Lord God", 1, 2, 3]
+    - ["The lord God", 1, 2, 3]
     - ["of the powers", 4, 5]
     - ["will go forth", 6]
     - ["and", 7]
@@ -264,7 +263,7 @@
     - ["also", [3, also]]
     - ["always", 4]
     - ["and", 6]
-    - ["I will bear with?", [7, bear-with, "ἀνέχομαι"]]
+    - ["I will bear?", [7, bear-with, "ἀνέχομαι"]]
     - ["As", 8]
     - ["the [one] bearing", 9, 10]
     - ["I held out,", [11, hold-out, "καρτερέω"]]
@@ -281,7 +280,7 @@
     - ["and", 3]
     - ["hills,", [4, hill, "βουνός"]]
     - ["and", 5]
-    - ["every", [6, every]]
+    - ["all", 6]
     - ["their", 8]
     - ["grass", 7]
     - ["I will dry up", [9, dry-up, "ξηραίνω"]]
@@ -321,7 +320,7 @@
     - ["straight.", [26, straight]]
     - ["These", 27]
     - ["utterances", [28, absorbed], 29]
-    - ["I will make", 30]
+    - ["I will do", [30, do]]
     - ["and", 31]
     - ["I will not forsake", 32, [33, forsake, "ἐγκαταλείπω"]]
     - ["them;", 34]
@@ -333,7 +332,7 @@
     - ["they", 1]
     - ["turned back", 3]
     - ["into", 4]
-    - ["the behind.", 5, 6]
+    - ["the [things] behind.", 5, 6]
     - ["Be ashamed", [7, ashamed, "αἰσχύνω"]]
     - ["ignominy,", [8, ignominy, "αἰσχύνη"]]
     - ["the [ones] having relied", 9, [10, rely]]
@@ -391,7 +390,7 @@
 - verse: 21
   status: draft
   literal:
-    - ["The Lord God", 1, 2, 3]
+    - ["The lord God", 1, 2, 3]
     - ["planned", 4]
     - ["so that", 5]
     - ["he/she/it may be justified", [6, justify, "δικαιόω"]]
@@ -412,6 +411,7 @@
     - ["plundered;", [9, plunder, "διαρπάζω"]]
     - ["for", 11]
     - ["the trap", 10, 12]
+    - ["[was]"]
     - ["in", 13]
     - ["the inner rooms", 14, 15]
     - ["everywhere,", 16]
@@ -426,7 +426,8 @@
     - ["into", 25]
     - ["booty;", [26, booty, "προνομή"]]
     - ["and", 27]
-    - ["he was not", 28, 29]
+    - ["[there]"]
+    - ["was not", 28, 29]
     - ["taking out", 30]
     - ["thing snatched,", [31, thing-snatched, "ἅρπαγμα"]]
     - ["and", 32]
@@ -438,6 +439,7 @@
   status: draft
   literal:
     - ["Who", 1]
+    - ["[is]"]
     - ["in", 2]
     - ["you", 3]
     - ["who", 4]
@@ -491,14 +493,14 @@
     - ["overmastered", [9, overmaster, "κατισχύω"]]
     - ["them,", 10]
     - ["and", 12]
-    - ["the [ones] burning together", 13, [14, burn-together, "συμφλέγω"]]
+    - ["the [ones] burning", 13, [14, burn-together, "συμφλέγω"]]
     - ["them", 15]
+    - ["together", {cont: 14}]
     - ["round about,", 16]
     - ["and", 17]
     - ["they did not know", 18, 19]
     - ["each", 20]
     - ["of them", 21]
-    - ["not even", 22]
-    - ["they put", 23]
+    - ["nor put", [22, nor], 23]
     - ["upon", 24]
     - ["soul.", 25]

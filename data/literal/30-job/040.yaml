@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Lord God", 3, 4, 5]
+    - ["the lord God", 3, 4, 5]
     - ["answered", 2]
     - ["to Iob", [6, unrendered], 7]
     - ["and", 8]
@@ -34,7 +34,7 @@
     - ["Iob", 3]
     - ["having responded", [1, respond]]
     - ["says", 4]
-    - ["to the Lord", 5, 6]
+    - ["to the lord", 5, 6]
 
 - verse: 4
   status: draft
@@ -47,7 +47,7 @@
     - ["and", 6]
     - ["reproving", [7, reprove, "ἐλέγχω"]]
     - ["[the]"]
-    - ["Lord,", 8]
+    - ["lord,", 8]
     - ["hearing", 9]
     - ["such", 10]
     - ["nothing", [11, nothing]]
@@ -80,7 +80,7 @@
   literal:
     - ["But", 2]
     - ["further", 1]
-    - ["the Lord", 4, 5]
+    - ["the lord", 4, 5]
     - ["having responded", [3, respond]]
     - ["said", 6]
     - ["to Iob", [7, unrendered], 8]
@@ -101,9 +101,9 @@
     - ["I will ask", 9]
     - ["you,", 11]
     - ["but", 13]
-    - ["you", 12]
-    - ["to me", 14]
-    - ["answer;", [15, answer, "ἀποκρίνομαι"]]
+    - ["you,", 12]
+    - ["answer", [15, answer, "ἀποκρίνομαι"]]
+    - ["to me;", 14]
 
 - verse: 8
   status: draft
@@ -127,12 +127,12 @@
   literal:
     - ["Or", 1]
     - ["arm", 2]
-    - ["to you", 3]
     - ["is", 4]
+    - ["to you", 3]
     - ["against", [5, against]]
-    - ["the Lord,", 6, 7]
+    - ["the lord,", 6, 7]
     - ["or", 8]
-    - ["to voice", 9]
+    - ["with voice", 9]
     - ["against", [10, against]]
     - ["him", 11]
     - ["you thunder?", [12, thunder, "βροντάω"]]
@@ -192,7 +192,7 @@
   status: draft
   literal:
     - ["I will profess", 1]
-    - ["that", 2]
+    - ["because", [2, because]]
     - ["your", 6]
     - ["right", [4, absorbed], 5]
     - ["is able", 3]
@@ -224,6 +224,7 @@
     - ["loin,", 6]
     - ["but", 8]
     - ["the power", 7, 9]
+    - ["[is]"]
     - ["upon", 10]
     - ["navel", [11, navel, "ὀμφαλός"]]
     - ["of womb;", [12, womb, "γαστήρ"]]
@@ -262,7 +263,7 @@
     - ["is", 2]
     - ["beginning", 3]
     - ["of formation", [4, formation, "πλάσμα"]]
-    - ["of [the] Lord,", 5]
+    - ["of [the] lord,", 5]
     - ["made", [6, make, "ποιέω"]]
     - ["to be made game of", [7, make-game-of, "ἐγκαταπαίζω"]]
     - ["by", [8, by]]
@@ -320,18 +321,18 @@
     - ["come to be,", 2]
     - ["he/she/it will not sense at all,", 4, 5, [6, sense, "αἰσθάνομαι"]]
     - ["he/she/it has relied", [7, rely]]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["Iordanes", [10, unrendered], [11, name, "Ἰορδάνης"]]
     - ["will knock against", [9, knock-against, "προσκρούω"]]
     - ["into", 12]
-    - ["his", 15]
+    - ["its", 15]
     - ["mouth;", [13, absorbed], 14]
 
 - verse: 24
   status: draft
   literal:
     - ["in", 1]
-    - ["his", 4]
+    - ["his/its", 4]
     - ["eye", [2, absorbed], 3]
     - ["he/she/it will receive", [5, receive, "δέχομαι"]]
     - ["him?", 6]

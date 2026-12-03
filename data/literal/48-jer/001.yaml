@@ -78,7 +78,7 @@
   literal:
     - ["And", 1]
     - ["word", 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
     - ["him", 6]
@@ -113,29 +113,29 @@
     - ["I said,", 2]
     - ["The [one] being", 3, 4]
     - ["Master", 5]
-    - ["Lord,", 6]
+    - ["lord,", 6]
     - ["behold", [7, behold]]
     - ["I do not understand", 8, 9]
     - ["to speak,", 10]
     - ["because", [11, because]]
-    - ["younger", 12]
     - ["I", 13]
-    - ["am.", 14]
+    - ["am", 14]
+    - ["younger.", 12]
 
 - verse: 7
   status: draft
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["me,", 5]
     - ["Do not say", 6, 7]
     - ["that,", 8]
-    - ["Younger", 9]
     - ["I", 10]
-    - ["am,", 11]
+    - ["am", 11]
+    - ["younger,", 9]
     - ["because", [12, because]]
     - ["to", [13, to]]
     - ["all", 14]
@@ -170,7 +170,7 @@
     - ["you", 13]
     - ["out,", {cont: 12}]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["says.", 14]
 
 - verse: 9
@@ -178,7 +178,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["stretched out", 2]
     - ["his", 6]
     - ["hand", [4, absorbed], 5]
@@ -190,7 +190,7 @@
     - ["mouth,", [11, absorbed], 12]
     - ["and", 14]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["said", 15]
     - ["to", [17, to]]
     - ["me,", 18]
@@ -228,7 +228,7 @@
   literal:
     - ["And", 1]
     - ["word", 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
     - ["me", 6]
@@ -247,7 +247,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["me,", 5]
@@ -259,7 +259,7 @@
     - ["upon", 11]
     - ["my", 14]
     - ["words", [12, absorbed], 13]
-    - ["of making", [15, infinitive], 16]
+    - ["to do", [15, infinitive], [16, do]]
     - ["them.", 17]
 
 - verse: 13
@@ -267,7 +267,7 @@
   literal:
     - ["And", 1]
     - ["word", 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
     - ["me", 6]
@@ -285,6 +285,7 @@
     - ["and", 17]
     - ["his/its", 20]
     - ["face", [18, absorbed], 19]
+    - ["[is]"]
     - ["from", 21]
     - ["face", 22]
     - ["of north.", 23]
@@ -294,7 +295,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["me,", 5]
@@ -321,7 +322,7 @@
     - ["north", 9]
     - ["of the earth,", 10, 11]
     - ["[the]"]
-    - ["Lord", 13]
+    - ["lord", 13]
     - ["says,", 12]
     - ["and", 14]
     - ["they will come", 15]
@@ -339,7 +340,7 @@
     - ["all", 30]
     - ["the walls", 31, 32]
     - ["round about", [33, attributive], 34]
-    - ["of it", 35]
+    - ["it", 35]
     - ["and", 36]
     - ["upon", 37]
     - ["all", 38]
@@ -376,7 +377,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you", 2]
+    - ["you,", 2]
     - ["gird about", 3]
     - ["your", 6]
     - ["loin", [4, absorbed], 5]
@@ -405,7 +406,7 @@
     - ["you", 31]
     - ["out,", {cont: 30}]
     - ["[the]"]
-    - ["Lord", 33]
+    - ["lord", 33]
     - ["says.", 32]
 
 - verse: 18
@@ -454,5 +455,5 @@
     - ["you", 17]
     - ["out,", {cont: 16}]
     - ["[the]"]
-    - ["Lord", 19]
+    - ["lord", 19]
     - ["said.", 18]

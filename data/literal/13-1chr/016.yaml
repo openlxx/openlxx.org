@@ -43,7 +43,7 @@
     - ["the people", 10, 11]
     - ["in", 12]
     - ["name", 13]
-    - ["of [the] Lord.", 14]
+    - ["of [the] lord.", 14]
 
 - verse: 3
   status: draft
@@ -60,8 +60,8 @@
     - ["woman,", 10]
     - ["to the man", 11, 12]
     - ["one", 14]
-    - ["bread", 13]
     - ["bakery", [15, bakery, "ἀρτοκοπικός"]]
+    - ["bread", 13]
     - ["and", 16]
     - ["honey cake.", [17, honey-cake, "ἀμορίτης"]]
 
@@ -74,7 +74,7 @@
     - ["face", 4]
     - ["of the ark", 5, 6]
     - ["of covenant", 7]
-    - ["of [the] Lord", 8]
+    - ["of [the] lord", 8]
     - ["out of", 9]
     - ["the Leuitai", 10, [11, name, "Λευίτης"]]
     - ["ministering,", [12, minister, "λειτουργέω"]]
@@ -83,7 +83,7 @@
     - ["to acknowledge", [15, acknowledge, "ἐξομολογέω"]]
     - ["and", 16]
     - ["to laud", 17]
-    - ["the Lord God", 18, 19, 20]
+    - ["the lord God", 18, 19, 20]
     - ["of Israel;", 21]
 
 - verse: 5
@@ -144,8 +144,8 @@
     - ["appointed", [6, appoint, "τάσσω"]]
     - ["in", 8]
     - ["beginning", 9]
-    - ["of lauding", [10, infinitive], 11]
-    - ["the Lord", 12, 13]
+    - ["to laud", [10, infinitive], 11]
+    - ["the lord", 12, 13]
     - ["in", 14]
     - ["hand", 15]
     - ["of Asaph", 16]
@@ -184,8 +184,8 @@
     - ["[things]"]
     - ["which", 11]
     - ["[the]"]
-    - ["Lord", 13]
-    - ["made.", 12]
+    - ["lord", 13]
+    - ["did.", [12, do]]
 
 - verse: 10
   status: draft
@@ -243,7 +243,7 @@
 - verse: 14
   status: draft
   literal:
-    - ["The Lord our God,", 1, 2, 3, 4]
+    - ["The lord our God,", 1, 2, 3, 4]
     - ["in", 5]
     - ["all", 6]
     - ["the earth", 7, 8]
@@ -256,7 +256,7 @@
     - ["We keep in mind", [1, keep-in-mind, "μνημονεύω"]]
     - ["into", 2]
     - ["age", 3]
-    - ["of his", 5]
+    - ["his", 5]
     - ["covenant,", 4]
     - ["his", 7]
     - ["word", 6]
@@ -305,8 +305,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["their", [2, infinitive], 4]
-    - ["coming to be", 3]
+    - ["their", 4]
+    - ["coming to be", [2, infinitive], 3]
     - ["very few", [5, very-few, "ὀλιγοστός"]]
     - ["to number", 6]
     - ["as", 7]
@@ -337,9 +337,10 @@
   literal:
     - ["He/she/it did not allow", 1, [2, allow]]
     - ["man", 3]
-    - ["to hold sway", [4, infinitive], [5, hold-sway, "δυναστεύω"]]
+    - ["to hold", [4, infinitive], [5, hold-sway, "δυναστεύω"]]
     - ["[over]"]
-    - ["them,", 6]
+    - ["them", 6]
+    - ["sway,", {cont: 5}]
     - ["and", 7]
     - ["reproved", [8, reprove, "ἐλέγχω"]]
     - ["concerning", 9]
@@ -361,7 +362,7 @@
   status: draft
   literal:
     - ["Sing", [1, sing, "ᾄδω"]]
-    - ["to the Lord", 2, 3]
+    - ["to the lord", 2, 3]
     - ["all", 4]
     - ["the earth,", 5, 6]
     - ["declare", [7, declare, "ἀναγγέλλω"]]
@@ -379,12 +380,12 @@
     - ["great", 2]
     - ["[is]"]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["and", 4]
     - ["laudable", [5, laudable, "αἰνετός"]]
     - ["exceedingly,", 6]
-    - ["fearful", [7, fearful, "φοβερός"]]
     - ["he is", 8]
+    - ["fearful", [7, fearful, "φοβερός"]]
     - ["upon", 9]
     - ["all", 10]
     - ["the gods.", 11, 12]
@@ -424,11 +425,11 @@
   status: draft
   literal:
     - ["Give", 1]
-    - ["to the Lord", 2, 3]
+    - ["to the lord", 2, 3]
     - ["to father", 4]
     - ["of the nations,", 5, 6]
     - ["give", 7]
-    - ["to the Lord", 8, 9]
+    - ["to the lord", 8, 9]
     - ["glory", 10]
     - ["and", 11]
     - ["strength,", 12]
@@ -446,7 +447,7 @@
     - ["and", 8]
     - ["worship", 9]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["in", 11]
     - ["his", 14]
     - ["holy", 13]
@@ -483,7 +484,7 @@
     - ["in", 10]
     - ["the nations,", 11, 12]
     - ["[The]"]
-    - ["Lord", 13]
+    - ["lord", 13]
     - ["[is]"]
     - ["reigning.", [14, reign, "βασιλεύω"]]
 
@@ -510,7 +511,7 @@
     - ["will be gladdened", [2, gladden, "εὐφραίνω"]]
     - ["from", 7]
     - ["face", 8]
-    - ["of [the] Lord,", 9]
+    - ["of [the] lord,", 9]
     - ["because", [10, because]]
     - ["he/she/it came", 11]
     - ["to judge", 12]
@@ -520,7 +521,7 @@
   status: draft
   literal:
     - ["Acknowledge", 1]
-    - ["the Lord,", 2, 3]
+    - ["the lord,", 2, 3]
     - ["because", [4, because]]
     - ["[it is]"]
     - ["good,", 5]
@@ -547,7 +548,7 @@
     - ["out", {cont: 11}]
     - ["out of", 13]
     - ["the nations,", 14, 15]
-    - ["of lauding", [16, infinitive], 17]
+    - ["to laud", [16, infinitive], 17]
     - ["your", 22]
     - ["holy", [18, absorbed], [20, attributive], 21]
     - ["name", 19]
@@ -562,7 +563,7 @@
   literal:
     - ["Blessed", 1]
     - ["[is]"]
-    - ["the Lord God", 2, 3, 4]
+    - ["the lord God", 2, 3, 4]
     - ["of Israel", 5]
     - ["from", 6]
     - ["the age.", 7, 8]
@@ -573,7 +574,7 @@
     - ["Amen.", 14]
     - ["And", 15]
     - ["they lauded", [16, laud, "αἰνέω"]]
-    - ["to the Lord.", 17, 18]
+    - ["to the lord.", 17, 18]
 
 - verse: 37
   status: draft
@@ -584,12 +585,12 @@
     - ["in front of", 4]
     - ["the ark", 5, 6]
     - ["of covenant", 7]
-    - ["of [the] Lord", 8]
+    - ["of [the] lord", 8]
     - ["Asaph", [9, unrendered], 10]
     - ["and", 11]
     - ["his", 14]
     - ["brothers", [12, absorbed], 13]
-    - ["of ministering", [15, infinitive], [16, minister, "λειτουργέω"]]
+    - ["to minister", [15, infinitive], [16, minister, "λειτουργέω"]]
     - ["in front of", 17]
     - ["the ark", 18, 19]
     - ["through", 20]
@@ -630,7 +631,7 @@
     - ["the priests", 10, 11]
     - ["in front of", 12]
     - ["the tent", 13, 14]
-    - ["of [the] Lord", 15]
+    - ["of [the] lord", 15]
     - ["in", 16]
     - ["Bama", [17, name, "Βαμά"]]
     - ["the [one] in", 18, 19]
@@ -641,7 +642,7 @@
   literal:
     - ["to bring up", [1, infinitive], 2]
     - ["whole burnt offerings", 3]
-    - ["to the Lord", 4, 5]
+    - ["to the lord", 4, 5]
     - ["upon", 6]
     - ["the altar", 7, 8]
     - ["of the whole burnt offerings", 9, 10]
@@ -656,7 +657,7 @@
     - ["the [things] written", 21, 22]
     - ["in", 23]
     - ["law", 24]
-    - ["of [the] Lord", 25]
+    - ["of [the] lord", 25]
     - ["as many as", 26]
     - ["he/she/it commanded", 27]
     - ["upon", 28]
@@ -682,8 +683,8 @@
     - ["having been chosen", [10, choose, "ἐκλέγω"]]
     - ["upon", 11]
     - ["name", 12]
-    - ["of lauding", [13, infinitive], 14]
-    - ["the Lord,", 15, 16]
+    - ["to laud", [13, infinitive], 14]
+    - ["the lord,", 15, 16]
     - ["Because", [17, because]]
     - ["into", 18]
     - ["the age", 19, 20]
@@ -700,7 +701,7 @@
     - ["trumpets", 4]
     - ["and", 5]
     - ["cymbals", [6, cymbal, "κύμβαλον"]]
-    - ["of crying aloud", [7, infinitive], [8, cry-aloud, "ἀναφωνέω"]]
+    - ["to cry aloud", [7, infinitive], [8, cry-aloud, "ἀναφωνέω"]]
     - ["and", 9]
     - ["instruments", [10, instrument, "ὄργανον"]]
     - ["of the songs", 11, [12, song, "ᾠδή"]]
@@ -723,7 +724,7 @@
     - ["house,", [8, absorbed], 9]
     - ["and", 11]
     - ["Dauid", 13]
-    - ["turned again", [14, infinitive], 12]
-    - ["to bless", [15, bless, "εὐλογέω"]]
+    - ["turned again", 12]
+    - ["to bless", [14, infinitive], [15, bless, "εὐλογέω"]]
     - ["his", 18]
     - ["house.", [16, absorbed], 17]

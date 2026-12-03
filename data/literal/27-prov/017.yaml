@@ -19,7 +19,7 @@
     - ["good", 10]
     - ["and", 11]
     - ["of unrighteous", 12]
-    - ["of slain beasts", [13, slain-beast, "θῦμα"]]
+    - ["slain beasts", [13, slain-beast, "θῦμα"]]
     - ["with", 14]
     - ["quarrel.", [15, quarrel, "μάχη"]]
 
@@ -52,18 +52,18 @@
     - ["hearts", 10]
     - ["beside", 11]
     - ["[the]"]
-    - ["Lord.", 12]
+    - ["lord.", 12]
 
 - verse: 4
   status: draft
   literal:
     - ["Bad", 1]
-    - ["he obeys", 2]
+    - ["obeys", 2]
     - ["tongue", 3]
     - ["of lawbreaking,", [4, lawbreaking, "παράνομος"]]
     - ["but", 6]
     - ["righteous", 5]
-    - ["he does not give heed", 7, [8, give-heed, "προσέχω"]]
+    - ["does not give heed", 7, [8, give-heed, "προσέχω"]]
     - ["false", 10]
     - ["lips.", 9]
 
@@ -139,13 +139,13 @@
     - ["Who", 1]
     - ["hides", [2, hide, "κρύπτω"]]
     - ["wrongdoings", 3]
-    - ["he/she/it seeks", 4]
+    - ["seeks", 4]
     - ["friendship,", [5, friendship, "φιλία"]]
     - ["but", 7]
     - ["who", 6]
     - ["hates", 8]
     - ["to hide", [9, hide, "κρύπτω"]]
-    - ["he/she/it sets at odds", [10, set-at-odds, "διΐστημι"]]
+    - ["sets at odds", [10, set-at-odds, "διΐστημι"]]
     - ["friends", 11]
     - ["and", 12]
     - ["kin.", 13]
@@ -170,7 +170,7 @@
     - ["bad", 4]
     - ["wakes,", 2]
     - ["but", 6]
-    - ["the Lord", 5, 7]
+    - ["the lord", 5, 7]
     - ["unmerciful", [9, unmerciful, "ἀνελεήμων"]]
     - ["angel", 8]
     - ["will send off", [10, send-off, "ἐκπέμπω"]]
@@ -246,7 +246,7 @@
     - ["to acquire", [6, acquire, "κτάομαι"]]
     - ["wisdom", 8]
     - ["heartless", [9, heartless, "ἀκάρδιος"]]
-    - ["he will not be able.", 10, 11]
+    - ["will not be able.", 10, 11]
 
 - verse: "19a"
   status: draft
@@ -256,7 +256,7 @@
     - ["makes", 3]
     - ["the house", 4, 6]
     - ["of himself/itself", 5]
-    - ["he/she/it seeks", 7]
+    - ["seeks", 7]
     - ["rupture,", [8, rupture, "συντριβή"]]
 
 - verse: "20a"
@@ -310,7 +310,7 @@
   status: draft
   literal:
     - ["Sin-loving", [1, sin-loving, "φιλαμαρτήμων"]]
-    - ["he rejoices", 2]
+    - ["rejoices", 2]
     - ["to quarrels,", [3, quarrel, "μάχη"]]
 
 - verse: "20b"
@@ -322,7 +322,7 @@
     - ["good.", 6]
     - ["Man", 7]
     - ["fickle", [8, fickle, "εὐμετάβολος"]]
-    - ["to tongue", 9]
+    - ["with tongue", 9]
     - ["will fall in", 10]
     - ["into", 11]
     - ["bad,", 12]
@@ -354,7 +354,7 @@
     - ["Heart", 1]
     - ["being gladdened", [2, gladden, "εὐφραίνω"]]
     - ["to be hale", [3, be-hale, "εὐεκτέω"]]
-    - ["makes,", 4]
+    - ["does,", [4, do]]
     - ["but", 6]
     - ["of grievous", [7, grievous, "λυπηρός"]]
     - ["man", 5]
@@ -373,20 +373,21 @@
     - ["do not thrive,", 6, [7, thrive, "κατευοδόω"]]
     - ["but", 10]
     - ["ungodly", 9]
-    - ["he turns aside", [11, turn-aside, "ἐκκλίνω"]]
+    - ["turns aside", [11, turn-aside, "ἐκκλίνω"]]
     - ["ways", 12]
     - ["of righteousness.", 13]
 
 - verse: 24
   status: draft
   literal:
-    - ["Face", 1]
-    - ["intelligent", [2, intelligent, "συνετός"]]
+    - ["Intelligent", [2, intelligent, "συνετός"]]
+    - ["face", 1]
     - ["of wise", [4, wise, "σοφός"]]
     - ["man,", 3]
     - ["but", 6]
     - ["the eyes", 5, 7]
     - ["of the witless", 8, [9, witless, "ἄφρων"]]
+    - ["[are]"]
     - ["upon", 10]
     - ["tops", [11, top, "ἄκρον"]]
     - ["of earth.", 12]

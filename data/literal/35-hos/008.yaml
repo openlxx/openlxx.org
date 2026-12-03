@@ -16,7 +16,7 @@
     - ["eagle", [7, eagle, "ἀετός"]]
     - ["upon", 8]
     - ["house", 9]
-    - ["of [the] Lord,", 10]
+    - ["of [the] lord,", 10]
     - ["because", [11, because], [12, anth-phrase]]
     - ["they transgressed", [13, transgress, "παραβαίνω"]]
     - ["my", 16]
@@ -29,8 +29,8 @@
 - verse: 2
   status: draft
   literal:
-    - ["Me", 1]
-    - ["they will shout,", 2]
+    - ["They will shout", 2]
+    - ["me,", 1]
     - ["God,", [3, unrendered], 4]
     - ["we have known", 5]
     - ["you.", 6]
@@ -81,8 +81,7 @@
     - ["was provoked", [6, provoke, "παροξύνω"]]
     - ["upon", 10]
     - ["them;", 11]
-    - ["until", 12]
-    - ["what", 13]
+    - ["until what", 12, 13]
     - ["they will not be able at all", 14, 15, 16]
     - ["to be cleansed", [17, cleanse, "καθαρίζω"]]
 
@@ -96,14 +95,14 @@
     - ["artisan", 6]
     - ["made", 7]
     - ["and", 8]
+    - ["he is", 11]
     - ["not", 9]
-    - ["God", 10]
-    - ["is;", 11]
+    - ["God;", 10]
     - ["since", 12]
-    - ["leading astray", [13, lead-astray]]
     - ["your", 17]
     - ["calf", [15, absorbed], [16, calf, "μόσχος"]]
-    - ["was,", 14]
+    - ["was", 14]
+    - ["leading astray,", [13, lead-astray]]
     - ["Samareia.", 18]
 
 - verse: 7
@@ -121,7 +120,7 @@
     - ["not", 11]
     - ["having", 12]
     - ["strength", 13]
-    - ["of making", [14, infinitive], 15]
+    - ["to make", [14, infinitive], 15]
     - ["meal;", [16, meal, "ἄλευρον"]]
     - ["but", 18]
     - ["if", [17, if]]
@@ -141,8 +140,8 @@
     - ["in", 5]
     - ["the nations", 6, 7]
     - ["as", 8]
-    - ["gear", 9]
-    - ["unusable.", 10]
+    - ["unusable", 10]
+    - ["gear.", 9]
 
 - verse: 9
   status: draft
@@ -204,7 +203,7 @@
     - ["lawful", [5, absorbed], [6, lawful, "νόμιμος"]]
     - ["into", 8]
     - ["foreign", 9]
-    - ["they were reckoned;", [10, reckon, "λογίζομαι"]]
+    - ["were reckoned;", [10, reckon, "λογίζομαι"]]
     - ["altars", 11]
     - ["loved.", [12, attributive], [13, love, "ἀγαπάω"]]
 
@@ -219,7 +218,7 @@
     - ["eat", 6]
     - ["meats,", 7]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["will not welcome", 9, [10, welcome, "προσδέχομαι"]]
     - ["them;", 11]
     - ["now", 12]

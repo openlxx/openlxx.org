@@ -154,6 +154,7 @@
     - ["the sons", 3, 4]
     - ["of his", 7]
     - ["sons", [5, absorbed], 6]
+    - ["[were]"]
     - ["with", 8]
     - ["him,", 9]
     - ["daughters", 10]
@@ -296,6 +297,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["sons", 2]
     - ["of Leia,", [3, name, "Λεία"]]
     - ["whom", 4]
@@ -364,6 +366,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["sons", 2]
     - ["of Zelpha,", [3, name, "Ζέλφα"]]
     - ["whom", 4]
@@ -376,8 +379,7 @@
     - ["bore", 12]
     - ["these", 13]
     - ["to Iakob,", [14, unrendered], 15]
-    - ["ten", 16]
-    - ["six", 17]
+    - ["sixteen", [16, teen-phrase], [17, teen]]
     - ["souls.", 18]
 
 - verse: 19
@@ -476,15 +478,15 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["sons", 2]
     - ["of Rhachel", 3]
     - ["whom", 4]
     - ["Iakob", 6]
     - ["begot;", 5]
     - ["all", 7]
-    - ["souls", 8]
-    - ["ten", 9]
-    - ["eight.", 10]
+    - ["eighteen", [9, teen-phrase], [10, teen]]
+    - ["souls.", 8]
 
 - verse: 23
   status: draft
@@ -512,6 +514,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["sons", 2]
     - ["of Balla,", [3, bilhah, "Βάλλα"]]
     - ["whom", 4]
@@ -525,8 +528,8 @@
     - ["these", 13]
     - ["to Iakob;", [14, unrendered], 15]
     - ["all", 16]
-    - ["souls", 17]
-    - ["seven.", 18]
+    - ["seven", 18]
+    - ["souls.", 17]
 
 - verse: 26
   status: draft
@@ -548,9 +551,9 @@
     - ["of sons", 19]
     - ["of Iakob,", 20]
     - ["all", 21]
-    - ["souls", 22]
     - ["sixty", 23]
-    - ["six.", 24]
+    - ["six", 24]
+    - ["souls.", 22]
 
 - verse: 27
   status: draft
@@ -563,8 +566,8 @@
     - ["in", 7]
     - ["land", [8, land]]
     - ["Aigyptos", 9]
-    - ["souls", 10]
-    - ["nine.", 11]
+    - ["nine", 11]
+    - ["souls.", 10]
     - ["All", 12]
     - ["souls", 13]
     - ["of house", 14]
@@ -669,7 +672,7 @@
     - ["in", 26]
     - ["land", [27, land]]
     - ["of Chanaan,", 28]
-    - ["they have come", 29]
+    - ["have come", 29]
     - ["to", [30, to]]
     - ["me;", 31]
 

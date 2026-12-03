@@ -87,7 +87,7 @@
   literal:
     - ["And", 1]
     - ["glory", 2]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["went in", 4]
     - ["into", 5]
     - ["the house", 6, 7]
@@ -117,7 +117,7 @@
     - ["behold", [14, behold]]
     - ["full", 15]
     - ["of glory", 16]
-    - ["of [the] Lord", 17]
+    - ["of [the] lord", 17]
     - ["the house.", 18, 19]
 
 - verse: 6
@@ -192,8 +192,8 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["their", [2, infinitive], 4]
-    - ["putting", 3]
+    - ["their", 4]
+    - ["putting", [2, infinitive], 3]
     - ["my", 7]
     - ["porch", [5, absorbed], [6, porch, "πρόθυρον"]]
     - ["in", 8]
@@ -223,7 +223,7 @@
     - ["their", 40]
     - ["lawlessnesses", [38, absorbed], [39, lawlessness, "ἀνομία"]]
     - ["which", 41]
-    - ["they were making;", 42]
+    - ["they were doing;", [42, do]]
     - ["and", 43]
     - ["I rubbed", [44, rub-out, "ἐκτρίβω"]]
     - ["them", 45]
@@ -253,7 +253,7 @@
     - ["I will tabernacle", [16, tabernacle, "κατασκηνόω"]]
     - ["in [the] midst", 17, [18, midst]]
     - ["of them", 19]
-    - ["the age.", [20, absorbed], 21]
+    - ["the age.", 20, 21]
 
 - verse: 10
   status: draft
@@ -289,7 +289,7 @@
     - ["concerning", 7]
     - ["all", 8]
     - ["which", 9]
-    - ["they made.", 10]
+    - ["they did.", [10, do]]
     - ["And", 11]
     - ["you will describe", [12, describe, "διαγράφω"]]
     - ["the house", 13, 14]
@@ -323,7 +323,7 @@
     - ["my", 49]
     - ["ordinances", [47, absorbed], [48, ordinance, "πρόσταγμα"]]
     - ["and", 50]
-    - ["will make", 51]
+    - ["will do", [51, do]]
     - ["them.", 52]
 
 - verse: 12
@@ -368,7 +368,7 @@
     - ["its", 26]
     - ["lip", [24, absorbed], 25]
     - ["from round about", 27]
-    - ["of span.", [28, span, "σπιθαμή"]]
+    - ["span.", [28, span, "σπιθαμή"]]
     - ["And", 29]
     - ["this", 30]
     - ["[is]"]
@@ -384,9 +384,9 @@
     - ["of his/its", 7]
     - ["hollow", [5, absorbed], [6, hollow, "κοίλωμα"]]
     - ["to", [8, to]]
-    - ["the great", 9, [11, attributive], 12]
-    - ["propitiatory", 10]
     - ["this", 13]
+    - ["great", [9, absorbed], [11, attributive], 12]
+    - ["propitiatory", 10]
     - ["from under", [14, from-under, "ὑποκάτωθεν"]]
     - ["cubits", 15]
     - ["two,", 16]
@@ -418,7 +418,7 @@
     - ["the ariel", 8, [9, ariel, "ἀριήλ"]]
     - ["and", 10]
     - ["high above", 11]
-    - ["of the horns", 12, 13]
+    - ["the horns", 12, 13]
     - ["cubit.", [14, cubit, "πῆχυς"]]
 
 - verse: 16
@@ -430,8 +430,8 @@
     - ["of twelve", 5]
     - ["length,", [6, length, "μῆκος"]]
     - ["upon", 7]
-    - ["cubits", [8, cubit, "πῆχυς"]]
-    - ["twelve;", 9]
+    - ["twelve", 9]
+    - ["cubits;", [8, cubit, "πῆχυς"]]
     - ["squared", [10, squared, "τετράγωνος"]]
     - ["upon", 11]
     - ["its", 15]
@@ -443,14 +443,12 @@
   literal:
     - ["And", 1]
     - ["the propitiatory", 2, 3]
-    - ["of cubits", 4]
-    - ["ten", 5]
-    - ["four", 6]
+    - ["of fourteen", [5, teen-phrase], [6, teen]]
+    - ["cubits", 4]
     - ["the length,", 7, 8]
     - ["upon", 9]
     - ["cubits", [10, cubit, "πῆχυς"]]
-    - ["ten", 11]
-    - ["four", 12]
+    - ["fourteen", [11, teen-phrase], [12, teen]]
     - ["the width", 13, [14, width, "εὖρος"]]
     - ["upon", 15]
     - ["four", 16]
@@ -486,7 +484,7 @@
     - ["Son", 5]
     - ["of human,", 6]
     - ["these", 7]
-    - ["the Lord God", 9, 10, 11]
+    - ["the lord God", 9, 10, 11]
     - ["of Israel", 12]
     - ["says,", 8]
     - ["These", 13]
@@ -497,7 +495,7 @@
     - ["day", 19]
     - ["of its", 21]
     - ["making,", [20, making, "ποίησις"]]
-    - ["of bringing up", [22, infinitive], 23]
+    - ["to bring up", [22, infinitive], 23]
     - ["upon", 24]
     - ["it", 25]
     - ["whole burnt offerings", 26]
@@ -520,7 +518,7 @@
     - ["to the [ones] drawing near", 12, [13, draw-near, "ἐγγίζω"]]
     - ["to", [14, to]]
     - ["me,", 15]
-    - ["the Lord God", 17, 18, 19]
+    - ["the lord God", 17, 18, 19]
     - ["says,", 16]
     - ["to minister", [20, infinitive], [21, minister, "λειτουργέω"]]
     - ["to me,", 22]
@@ -571,7 +569,7 @@
     - ["the [thing] parted off", 11, [12, part-off, "ἀποχωρίζω"]]
     - ["of the house", 13, 14]
     - ["outside", 15]
-    - ["of the holy.", 16, 17]
+    - ["the holy.", 16, 17]
 
 - verse: 22
   status: draft
@@ -599,8 +597,8 @@
   literal:
     - ["And", 1]
     - ["after", [2, after]]
-    - ["your", [3, infinitive], 5]
-    - ["completing", [4, complete, "συντελέω"]]
+    - ["your", 5]
+    - ["completing", [3, infinitive], [4, complete, "συντελέω"]]
     - ["the appeasement", 6, [7, appeasement, "ἐξιλασμός"]]
     - ["they will offer", [8, offer, "προσφέρω"]]
     - ["calf", 9]
@@ -620,7 +618,7 @@
     - ["you will offer", [2, offer, "προσφέρω"]]
     - ["in front of", 3]
     - ["[the]"]
-    - ["Lord;", 4]
+    - ["lord;", 4]
     - ["and", 5]
     - ["the priests", 7, 8]
     - ["will fling", [6, fling, "ἐπιρίπτω"]]
@@ -632,7 +630,7 @@
     - ["them", 14]
     - ["up", {cont: 13}]
     - ["whole burnt offerings", 15]
-    - ["to the Lord.", 16, 17]
+    - ["to the lord.", 16, 17]
 
 - verse: 25
   status: draft
@@ -695,5 +693,5 @@
     - ["I will welcome", [25, welcome, "προσδέχομαι"]]
     - ["you,", 26]
     - ["[the]"]
-    - ["Lord", 28]
+    - ["lord", 28]
     - ["says.", 27]

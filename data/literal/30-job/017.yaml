@@ -23,7 +23,7 @@
     - ["being weary,", [2, be-weary, "κάμνω"]]
     - ["and", 3]
     - ["what", 4]
-    - ["having made?", 5]
+    - ["having done?", [5, do]]
 
 - verse: 3
   status: draft
@@ -51,8 +51,9 @@
     - ["prudence,", [6, prudence, "φρόνησις"]]
     - ["because of", [7, because-of]]
     - ["this", 8]
-    - ["you will not raise high at all", 9, 10, [11, raise-high, "ὑψόω"]]
-    - ["them.", 12]
+    - ["you will not raise", 9, 10, [11, raise-high, "ὑψόω"]]
+    - ["them", 12]
+    - ["high at all.", {cont: 11}]
 
 - verse: 5
   status: draft
@@ -77,8 +78,8 @@
     - ["nations,", 6]
     - ["but", 8]
     - ["laughter", 7]
-    - ["to them", 9]
-    - ["I turned out;", [10, turn-out, "ἀποβαίνω"]]
+    - ["I turned out", [10, turn-out, "ἀποβαίνω"]]
+    - ["to them;", 9]
 
 - verse: 7
   status: draft

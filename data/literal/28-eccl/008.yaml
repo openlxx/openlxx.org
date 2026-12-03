@@ -24,7 +24,7 @@
     - ["shameless", [15, shameless, "ἀναιδής"]]
     - ["in his", 17]
     - ["face", 16]
-    - ["he will be hated.", [18, hate, "μισέω"]]
+    - ["will be hated.", [18, hate, "μισέω"]]
 
 - verse: 2
   status: draft
@@ -50,12 +50,12 @@
     - ["in", 9]
     - ["evil", 11]
     - ["word;", 10]
-    - ["that", 12]
+    - ["because", [12, because]]
     - ["every", [13, every]]
     - ["which", 14]
     - ["ever", 15]
     - ["he/she/it will want", [16, want, "θέλω"]]
-    - ["he/she/it will do,", [17, do]]
+    - ["will do,", [17, do]]
 
 - verse: 4
   status: draft
@@ -88,14 +88,14 @@
 - verse: 6
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["to every", [2, every]]
     - ["matter", 3]
     - ["season", 5]
     - ["and", 6]
     - ["judgment", 7]
     - ["are,", 4]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["knowledge", 9]
     - ["of the human", 10, 11]
     - ["[is]"]
@@ -106,7 +106,7 @@
 - verse: 7
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["he is not", 2, 3]
     - ["knowing", 4]
     - ["what", 5]
@@ -128,7 +128,7 @@
     - ["exercising authority", [4, exercise-authority, "ἐξουσιάζω"]]
     - ["in", 5]
     - ["spirit", 6]
-    - ["of keeping back", [7, infinitive], 8]
+    - ["to keep back", [7, infinitive], 8]
     - ["with", 9]
     - ["the spirit;", 10, 11]
     - ["and", 12]
@@ -166,7 +166,7 @@
     - ["all", 11]
     - ["the doing", 12, 13]
     - ["which", 14]
-    - ["has been made", [15, make, "ποιέω"]]
+    - ["has been done", [15, do, "ποιέω"]]
     - ["under", 16]
     - ["the sun,", 17, 18]
     - ["the as many as", 19, 20]
@@ -174,7 +174,7 @@
     - ["exercised authority", [21, exercise-authority, "ἐξουσιάζω"]]
     - ["in", 24]
     - ["human", 25]
-    - ["of mistreating", [26, infinitive], 27]
+    - ["to mistreat", [26, infinitive], 27]
     - ["him;", 28]
 
 - verse: 10
@@ -208,7 +208,7 @@
 - verse: 11
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["[there]"]
     - ["is not", 2, 3]
     - ["contradiction", [5, contradiction, "ἀντίρρησις"]]
@@ -233,7 +233,7 @@
   literal:
     - ["Who", 1]
     - ["sinned,", 2]
-    - ["he/she/it did", [3, do]]
+    - ["did", [3, do]]
     - ["the evil", 4, 5]
     - ["from", 6]
     - ["at that time", 7]
@@ -241,7 +241,7 @@
     - ["from", 9]
     - ["their", 11]
     - ["longness;", [10, longness, "μακρότης"]]
-    - ["that", 12]
+    - ["because", [12, because]]
     - ["and", 13]
     - ["even", 14]
     - ["I", 16]
@@ -370,10 +370,10 @@
     - ["and", 10]
     - ["to see", [11, infinitive], 12]
     - ["the distraction", 13, [14, distraction, "περισπασμός"]]
-    - ["made", [15, attributive], [16, make, "ποιέω"]]
+    - ["done", [15, attributive], [16, do, "ποιέω"]]
     - ["upon", 17]
     - ["the earth;", 18, 19]
-    - ["that", 20]
+    - ["because", [20, because]]
     - ["and", 21]
     - ["in", 22]
     - ["day", 23]
@@ -383,7 +383,8 @@
     - ["sleep", [27, sleep, "ὕπνος"]]
     - ["to his/its", 29]
     - ["eyes", 28]
-    - ["he is not", 30, 31]
+    - ["[there]"]
+    - ["is not", 30, 31]
     - ["seeing;", 32]
 
 - verse: 17
@@ -396,26 +397,26 @@
     - ["of God,", [6, unrendered], 7]
     - ["that", 8]
     - ["human", 11]
-    - ["will not be able", [12, infinitive], 9, 10]
-    - ["to find", 13]
+    - ["will not be able", 9, 10]
+    - ["to find", [12, infinitive], 13]
     - ["with", 14]
     - ["the doing", 15, 16]
-    - ["made", [17, attributive], [18, make, "ποιέω"]]
+    - ["done", [17, attributive], [18, do, "ποιέω"]]
     - ["under", 19]
     - ["the sun;", 20, 21]
     - ["as many as", 22]
     - ["ever", 23]
     - ["human", 25]
-    - ["endure hardship", [26, infinitive], [24, endure-hardship, "μοχθέω"]]
-    - ["to seek,", 27]
+    - ["endure hardship", [24, endure-hardship, "μοχθέω"]]
+    - ["to seek,", [26, infinitive], 27]
     - ["and", 28]
     - ["will not find;", 29, 30]
     - ["and", 31]
     - ["even", 32]
     - ["as many as", 33]
     - ["ever", 34]
-    - ["he say", 35]
     - ["wise", 36]
+    - ["say", 35]
     - ["to know,", [37, infinitive], 38]
     - ["he/she/it will not be able", 39, 40]
     - ["to find;", [41, infinitive], 42]

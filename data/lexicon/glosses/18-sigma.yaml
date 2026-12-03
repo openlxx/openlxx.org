@@ -19,8 +19,9 @@
 - lemma: "Σάαρ"
   senses:
     - sense: name
+      person: true
       gloss: ["Saar"]
-      why: "Greek Σάαρ (Genesis 23:8), transliterated by the #182 scheme: Saar."
+      why: "Greek Σάαρ (Genesis 23:8), transliterated by the #182 scheme: Saar. One person in the Greek: Βαριὰ καὶ Σάαρ ἀδελφὴ αὐτῶν (Genesis 46:17)."
 
 - lemma: "Σααρήλ"
   senses:
@@ -187,8 +188,9 @@
 - lemma: "Σαεμηρών"
   senses:
     - sense: name
+      place: true
       gloss: ["Saemeron"]
-      why: "Greek Σαεμηρών (3 Kingdoms 16:24), transliterated by the #182 scheme: Saemeron."
+      why: "Greek Σαεμηρών (3 Kingdoms 16:24), transliterated by the #182 scheme: Saemeron. A place in the Greek: τοῦ ὄρους Σαεμηρών (3 Kingdoms 16:24)."
 
 - lemma: "Σαήλ"
   senses:
@@ -206,8 +208,9 @@
 - lemma: "Σαβά"
   senses:
     - sense: name
+      person: true
       gloss: ["Saba"]
-      why: "Greek Σαβά (Genesis 10:7), transliterated by the #182 scheme: Saba."
+      why: "Greek Σαβά (Genesis 10:7), transliterated by the #182 scheme: Saba. One person in the Greek: Ἀχειὰ υἱὸς Σαβὰ γραμματεῖς καὶ (3 Kingdoms 4:3)."
     - sense: shapham
       person: true
       gloss: ["Saba"]
@@ -219,8 +222,9 @@
       gloss: ["Sabatha"]
       why: "Greek Σαβαθά (Genesis 10:7), transliterated by the #182 scheme: Sabatha."
     - sense: shiphtan
+      person: true
       gloss: ["Sabatha"]
-      why: "Greek Σαβαθά (Numbers 34:24), transliterated by the #182 scheme: Sabatha."
+      why: "Greek Σαβαθά (Numbers 34:24), transliterated by the #182 scheme: Sabatha. One person in the Greek: Καμουὴλ υἱὸς Σαβαθά (Numbers 34:24)."
 
 - lemma: "Σαβακαθά"
   senses:
@@ -382,8 +386,9 @@
 - lemma: "Σαθούρ"
   senses:
     - sense: name
+      person: true
       gloss: ["Sathour"]
-      why: "Greek Σαθούρ (Numbers 13:13), transliterated by the #182 scheme: Sathour."
+      why: "Greek Σαθούρ (Numbers 13:13), transliterated by the #182 scheme: Sathour. One person in the Greek: φυλῆς Ἀσήρ Σαθοὺρ υἱὸς Μειχαήλ (Numbers 13:13)."
 
 - lemma: "Σαιά"
   senses:
@@ -576,8 +581,9 @@
 - lemma: "Σαλαμιήλ"
   senses:
     - sense: name
+      person: true
       gloss: ["Salamiel"]
-      why: "Greek Σαλαμιήλ (Numbers 1:6), transliterated by the #182 scheme: Salamiel."
+      why: "Greek Σαλαμιήλ (Numbers 1:6), transliterated by the #182 scheme: Salamiel. One person in the Greek: τῶν Συμεὼν Σαλαμιὴλ υἱὸς Σουρεισαδαί (Numbers 1:6)."
 
 - lemma: "Σαλή"
   senses:
@@ -588,8 +594,9 @@
 - lemma: "Σαλήμ"
   senses:
     - sense: name
+      place: true
       gloss: ["Salem"]
-      why: "Greek Σαλήμ (Genesis 14:18), transliterated by the #182 scheme: Salem."
+      why: "Greek Σαλήμ (Genesis 14:18), transliterated by the #182 scheme: Salem. A place in the Greek: Ἰακὼβ εἰς Σαλὴμ πόλιν Σικίμων (Genesis 33:18)."
 
 - lemma: "σαλημώθ"
   senses:
@@ -613,8 +620,9 @@
 - lemma: "Σαλμάν"
   senses:
     - sense: name
+      person: true
       gloss: ["Salman"]
-      why: "Greek Σαλμάν (Ruth 4:20), transliterated by the #182 scheme: Salman."
+      why: "Greek Σαλμάν (Ruth 4:20), transliterated by the #182 scheme: Salman. One person in the Greek: καὶ Σαλμὰν ἐγέννησεν τὸν (Ruth 4:21)."
 
 - lemma: "Σαλμώ"
   senses:
@@ -626,8 +634,9 @@
 - lemma: "Σαλμών"
   senses:
     - sense: name
+      person: true
       gloss: ["Salmon"]
-      why: "Greek Σαλμών (Numbers 25:14), transliterated by the #182 scheme: Salmon."
+      why: "Greek Σαλμών (Numbers 25:14), transliterated by the #182 scheme: Salmon. One person in the Greek: Ζαμβρεί υἱὸς Σαλμών ἄρχων οἴκου (Numbers 25:14)."
 
 - lemma: "Σαλουιά"
   senses:
@@ -646,21 +655,25 @@
 - lemma: "Σαλπαάδ"
   senses:
     - sense: name
+      person: true
       gloss: ["Salpaad"]
-      why: "Greek Σαλπαάδ (Numbers 26:33), transliterated by the #182 scheme: Salpaad."
+      why: "Greek Σαλπαάδ (Numbers 26:33), transliterated by the #182 scheme: Salpaad. One person in the Greek: καὶ τῷ Σαλπαὰδ υἱῷ Ὅφερ (Numbers 26:33)."
 
 - lemma: "Σαλωμεθεί"
   senses:
     - sense: name
+      female: true
       person: true
       gloss: ["Salomethei"]
-      why: "Greek Σαλωμεθεί (1 Chronicles 3:19), transliterated by the #182 scheme: Salomethei."
+      why: "Greek Σαλωμεθεί (1 Chronicles 3:19), transliterated by the #182 scheme: Salomethei. A woman in the Greek: Ἁνανιά καὶ Σαλωμεθεὶ ἀδελφὴ αὐτῶν (1 Chronicles 3:19)."
 
 - lemma: "Σαλωμείθ"
   senses:
     - sense: name
+      person: true
+      female: true
       gloss: ["Salomeith"]
-      why: "Greek Σαλωμείθ (Leviticus 24:11), transliterated by the #182 scheme: Salomeith."
+      why: "Greek Σαλωμείθ (Leviticus 24:11), transliterated by the #182 scheme: Salomeith. One person in the Greek: μητρὸς αὐτοῦ Σαλωμεὶθ θυγάτηρ Δαβρεὶ (Leviticus 24:11). A woman in the Greek: μητρὸς αὐτοῦ Σαλωμεὶθ θυγάτηρ Δαβρεὶ (Leviticus 24:11)."
 
 - lemma: "Σαλωμώθ"
   senses:
@@ -672,8 +685,9 @@
 - lemma: "Σαλωμών"
   senses:
     - sense: name
+      person: true
       gloss: ["Salomon"]
-      why: "Greek Σαλωμών (2 Kingdoms 5:14), transliterated by the #182 scheme: Salomon."
+      why: "Greek Σαλωμών (2 Kingdoms 5:14), transliterated by the #182 scheme: Salomon. A person: Σαλωμὼν ὁ υἱός σου βασιλεύσει (3 Kingdoms 1:30)."
     - sense: shallum
       person: true
       gloss: ["Salomon"]
@@ -682,8 +696,9 @@
 - lemma: "Σάμα"
   senses:
     - sense: name
+      person: true
       gloss: ["Sama"]
-      why: "Greek Σάμα (1 Chronicles 4:28), transliterated by the #182 scheme: Sama."
+      why: "Greek Σάμα (1 Chronicles 4:28), transliterated by the #182 scheme: Sama. One person in the Greek: Ἰωναδὰβ υἱὸς Σαμὰ ἀδελφοῦ Δαυεὶδ (2 Kingdoms 13:32)."
 
 - lemma: "σάλπιγξ"
   senses:
@@ -870,8 +885,9 @@
 - lemma: "Σαμάρεια"
   senses:
     - sense: name
+      place: true
       gloss: ["Samareia"]
-      why: "Greek Σαμάρεια (3 Kingdoms 13:32), transliterated by the #182 scheme: Samareia. Swete also prints Σαμαρίας, a spelling of the same form (ει and ι), kept under this lemma."
+      why: "Greek Σαμάρεια (3 Kingdoms 13:32), transliterated by the #182 scheme: Samareia. Swete also prints Σαμαρίας, a spelling of the same form (ει and ι), kept under this lemma. A place in the Greek: εἰς Σαμάρειαν, ἐν Σαμαρείᾳ throughout."
 
 - lemma: "Σαμαρειμώθ"
   senses:
@@ -890,6 +906,7 @@
 - lemma: "Σαμαρίτης"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Samaritai"
       gloss: ["Samarites", "Samaritai"]
@@ -1139,8 +1156,9 @@
 - lemma: "Σαούλ"
   senses:
     - sense: name
+      person: true
       gloss: ["Saoul"]
-      why: "Greek Σαούλ (Genesis 36:37), transliterated by the #182 scheme: Saoul."
+      why: "Greek Σαούλ (Genesis 36:37), transliterated by the #182 scheme: Saoul. A person: κατακληροῦται Σαοὺλ υἱὸς Κείς (1 Kingdoms 10:21)."
 
 - lemma: "Σαουλεί"
   senses:
@@ -1165,8 +1183,9 @@
 - lemma: "Σαμουήλ"
   senses:
     - sense: name
+      person: true
       gloss: ["Samouel"]
-      why: "Greek Σαμουήλ (Genesis 46:10), transliterated by the #182 scheme: Samouel."
+      why: "Greek Σαμουήλ (Genesis 46:10), transliterated by the #182 scheme: Samouel. One person in the Greek: Σάαρ καὶ Σαμουὴλ υἱὸς τῆς (Genesis 46:10)."
 
 - lemma: "Σαμψών"
   senses:
@@ -1217,8 +1236,9 @@
 - lemma: "Σαραά"
   senses:
     - sense: name
+      place: true
       gloss: ["Saraa"]
-      why: "Greek Σαραά (Judges 13:25), transliterated by the #182 scheme: Saraa."
+      why: "Greek Σαραά (Judges 13:25), transliterated by the #182 scheme: Saraa. A place in the Greek: αὐτῶν εἰς Σαραὰ καὶ Ἐσθαόλ (Judges 18:8)."
 
 - lemma: "Σαρααύ"
   senses:
@@ -1283,8 +1303,9 @@
 - lemma: "Σαράδα"
   senses:
     - sense: name
+      place: true
       gloss: ["Sarada"]
-      why: "Greek Σαράδα (Joshua 15:3), transliterated by the #182 scheme: Sarada."
+      why: "Greek Σαράδα (Joshua 15:3), transliterated by the #182 scheme: Sarada. A place in the Greek: προσαναβαίνει εἰς Σαράδα καὶ ἐκπορεύεται (Joshua 15:3)."
 
 - lemma: "Σαραουρείτης"
   senses:
@@ -1339,8 +1360,9 @@
 - lemma: "Σάρα"
   senses:
     - sense: name
+      person: true
       gloss: ["Sara"]
-      why: "Greek Σάρα (Genesis 11:29), transliterated by the #182 scheme: Sara."
+      why: "Greek Σάρα (Genesis 11:29), transliterated by the #182 scheme: Sara. One person in the Greek: καὶ τὴν Σάραν τὴν νύμφην (Genesis 11:31)."
     - sense: town
       gloss: ["Sara"]
       why: "Greek Σάρα, transliterated by the #182 scheme: Sara."
@@ -1361,8 +1383,9 @@
 - lemma: "Σαρειρά"
   senses:
     - sense: name
+      place: true
       gloss: ["Sareira"]
-      why: "Greek Σαρειρά (3 Kingdoms 11:26), transliterated by the #182 scheme: Sareira."
+      why: "Greek Σαρειρά (3 Kingdoms 11:26), transliterated by the #182 scheme: Sareira. A place in the Greek: πύλην εἰς Σαρειρά καὶ τὰ (3 Kingdoms 12:24l)."
 
 - lemma: "Σαρεισά"
   senses:
@@ -1374,8 +1397,9 @@
 - lemma: "Σάρεπτα"
   senses:
     - sense: name
+      place: true
       gloss: ["Sarepta"]
-      why: "Greek Σάρεπτα (3 Kingdoms 17:9), transliterated by the #182 scheme: Sarepta."
+      why: "Greek Σάρεπτα (3 Kingdoms 17:9), transliterated by the #182 scheme: Sarepta. A place in the Greek: πορεύου εἰς Σάρεπτα τῆς Σειδωνίας (3 Kingdoms 17:9)."
 
 - lemma: "Σαριά"
   senses:
@@ -1407,8 +1431,10 @@
 - lemma: "Σάρρα"
   senses:
     - sense: name
+      person: true
+      female: true
       gloss: ["Sarra"]
-      why: "Greek Σάρρα (Genesis 17:15), transliterated by the #182 scheme: Sarra."
+      why: "Greek Σάρρα (Genesis 17:15), transliterated by the #182 scheme: Sarra. One person in the Greek: Ναί ἰδοὺ Σάρρα ἡ γυνή (Genesis 17:19). A woman in the Greek: Ναί ἰδοὺ Σάρρα ἡ γυνή (Genesis 17:19)."
 
 - lemma: "σάρξ"
   senses:
@@ -1502,8 +1528,10 @@
 - lemma: "Σαύα"
   senses:
     - sense: name
+      person: true
+      female: true
       gloss: ["Saua"]
-      why: "Greek Σαύα (Genesis 38:2), transliterated by the #182 scheme: Saua."
+      why: "Greek Σαύα (Genesis 38:2), transliterated by the #182 scheme: Saua. One person in the Greek: καὶ ἀπέθανεν Σαύα ἡ γυνὴ (Genesis 38:12). A woman in the Greek: καὶ ἀπέθανεν Σαύα ἡ γυνὴ (Genesis 38:12)."
 
 - lemma: "Σαράδακ"
   senses:
@@ -1523,8 +1551,9 @@
 - lemma: "Σαυή"
   senses:
     - sense: name
+      place: true
       gloss: ["Saue"]
-      why: "Greek Σαυή (Genesis 14:5), transliterated by the #182 scheme: Saue."
+      why: "Greek Σαυή (Genesis 14:5), transliterated by the #182 scheme: Saue. A place in the Greek: τοὺς ἐν Σαυὴ τῇ πόλει (Genesis 14:5)."
 
 - lemma: "Σαυνάν"
   senses:
@@ -1572,8 +1601,9 @@
 - lemma: "Σαφάθ"
   senses:
     - sense: name
+      person: true
       gloss: ["Saphath"]
-      why: "(LXX, supplied.) Swete's Σαφάθ (3 Kingdoms 19:16), spelled otherwise than Σαφάτ: a different form of the name, so its own lemma (#197). Greek Σαφάθ, transliterated by the #182 scheme: Saphath."
+      why: "(LXX, supplied.) Swete's Σαφάθ (3 Kingdoms 19:16), spelled otherwise than Σαφάτ: a different form of the name, so its own lemma (#197). Greek Σαφάθ, transliterated by the #182 scheme: Saphath. One person in the Greek: Ἐλεισαῖε υἱὸν Σαφὰθ χρίσεις ἐξ (3 Kingdoms 19:16)."
 
 - lemma: "Σαφάλ"
   senses:
@@ -1585,8 +1615,9 @@
 - lemma: "Σαφάν"
   senses:
     - sense: name
+      person: true
       gloss: ["Saphan"]
-      why: "Greek Σαφάν (Joshua 13:27), transliterated by the #182 scheme: Saphan."
+      why: "Greek Σαφάν (Joshua 13:27), transliterated by the #182 scheme: Saphan. One person in the Greek: οἶκον ἀπέστειλεν Σαφὰν υἱὸν Σελιὰ (2 Chronicles 34:8)."
     - sense: shaphan
       person: true
       gloss: ["Saphan"]
@@ -1609,8 +1640,9 @@
 - lemma: "Σάφαρ"
   senses:
     - sense: name
+      place: true
       gloss: ["Saphar"]
-      why: "Greek Σάφαρ (Numbers 33:23), transliterated by the #182 scheme: Saphar."
+      why: "Greek Σάφαρ (Numbers 33:23), transliterated by the #182 scheme: Saphar. A place in the Greek: παρενέβαλον εἰς Σάφαρ (Numbers 33:23)."
 
 - lemma: "Σαφάρ"
   senses:
@@ -1629,8 +1661,9 @@
 - lemma: "Σαφάτ"
   senses:
     - sense: name
+      person: true
       gloss: ["Saphat"]
-      why: "Greek Σαφάτ (Numbers 13:5), transliterated by the #182 scheme: Saphat."
+      why: "Greek Σαφάτ (Numbers 13:5), transliterated by the #182 scheme: Saphat. One person in the Greek: φυλῆς Συμεών Σαφὰτ υἱὸς Σουρεί (Numbers 13:5)."
 
 - lemma: "Σαφατειά"
   senses:
@@ -1771,8 +1804,9 @@
 - lemma: "Σεβεγών"
   senses:
     - sense: name
+      person: true
       gloss: ["Sebegon"]
-      why: "Greek Σεβεγών (Genesis 36:2), transliterated by the #182 scheme: Sebegon."
+      why: "Greek Σεβεγών (Genesis 36:2), transliterated by the #182 scheme: Sebegon. One person in the Greek: τοῦ υἱοῦ Σεβεγὼν τοῦ Εὑαίου (Genesis 36:2)."
 
 - lemma: "Σέβεε"
   senses:
@@ -1803,8 +1837,9 @@
 - lemma: "Σεβρωνά"
   senses:
     - sense: name
+      place: true
       gloss: ["Sebrona"]
-      why: "Greek Σεβρωνά (Numbers 33:34), transliterated by the #182 scheme: Sebrona."
+      why: "Greek Σεβρωνά (Numbers 33:34), transliterated by the #182 scheme: Sebrona. A place in the Greek: παρενέβαλον εἰς Σεβρωνά (Numbers 33:34)."
 
 - lemma: "Σεβωίμ"
   senses:
@@ -1905,8 +1940,9 @@
 - lemma: "Σεδιούρ"
   senses:
     - sense: name
+      person: true
       gloss: ["Sediour"]
-      why: "Greek Σεδιούρ (Numbers 1:5), transliterated by the #182 scheme: Sediour."
+      why: "Greek Σεδιούρ (Numbers 1:5), transliterated by the #182 scheme: Sediour. One person in the Greek: Ἐλεισοὺρ υἱὸς Σεδιούρ (Numbers 1:5)."
 
 - lemma: "Σεεί"
   senses:
@@ -1925,14 +1961,16 @@
 - lemma: "Σειβά"
   senses:
     - sense: name
+      person: true
       gloss: ["Seiba"]
-      why: "Greek Σειβά (2 Kingdoms 9:2), transliterated by the #182 scheme: Seiba."
+      why: "Greek Σειβά (2 Kingdoms 9:2), transliterated by the #182 scheme: Seiba. One person in the Greek: ὄνομα αὐτῷ Σειβά καὶ καλοῦσιν (2 Kingdoms 9:2)."
 
 - lemma: "Σεινά"
   senses:
     - sense: name
+      place: true
       gloss: ["Seina"]
-      why: "Greek Σεινά (Exodus 16:1), transliterated by the #182 scheme: Seina."
+      why: "Greek Σεινά (Exodus 16:1), transliterated by the #182 scheme: Seina. A place in the Greek: τὸ ὄρος Σεινά (Exodus 19:16), ἡ ἔρημος τοῦ Σεινά."
 
 - lemma: "Σειρά"
   senses:
@@ -1949,8 +1987,9 @@
 - lemma: "Σεισαρά"
   senses:
     - sense: name
+      person: true
       gloss: ["Seisara"]
-      why: "Greek Σεισαρά (Judges 4:2), transliterated by the #182 scheme: Seisara."
+      why: "Greek Σεισαρά (Judges 4:2), transliterated by the #182 scheme: Seisara. One person in the Greek: ἐπὶ τὸν Σεισαρὰ ἄρχοντα τῆς (Judges 4:7)."
 
 - lemma: "σεισμός"
   senses:
@@ -1961,8 +2000,9 @@
 - lemma: "Σείφ"
   senses:
     - sense: name
+      place: true
       gloss: ["Seiph"]
-      why: "Greek Σείφ (Judges 11:16), transliterated by the #182 scheme: Seiph."
+      why: "Greek Σείφ (Judges 11:16), transliterated by the #182 scheme: Seiph. A place in the Greek: εἰς τὴν Σεὶφ καὶ Σαοὺλ (1 Kingdoms 9:5)."
 
 - lemma: "Σειφά"
   senses:
@@ -1996,8 +2036,9 @@
 - lemma: "Σειών"
   senses:
     - sense: name
+      place: true
       gloss: ["Seion"]
-      why: "Greek Σειών (2 Kingdoms 5:7), transliterated by the #182 scheme: Seion."
+      why: "Greek Σειών (2 Kingdoms 5:7), transliterated by the #182 scheme: Seion. A place in the Greek: τὸ ὄρος Σειών, οἱ κατοικοῦντες Σειών, εἰς Σειών; a city spoken to and of as a mother (Psalms 86:5, Isaiah 66:8), but a place."
 
 - lemma: "Σείων"
   senses:
@@ -2008,14 +2049,16 @@
 - lemma: "Σειώρ"
   senses:
     - sense: name
+      place: true
       gloss: ["Seior"]
-      why: "Greek Σειώρ (4 Kingdoms 8:21), transliterated by the #182 scheme: Seior."
+      why: "Greek Σειώρ (4 Kingdoms 8:21), transliterated by the #182 scheme: Seior. A place in the Greek: Ἰωρὰμ εἰς Σειὼρ καὶ πάντα (4 Kingdoms 8:21)."
 
 - lemma: "Σεκελάκ"
   senses:
     - sense: name
+      place: true
       gloss: ["Sekelak"]
-      why: "Greek Σεκελάκ (Joshua 15:31), transliterated by the #182 scheme: Sekelak."
+      why: "Greek Σεκελάκ (Joshua 15:31), transliterated by the #182 scheme: Sekelak. A place in the Greek: εἰς Σεκελάκ (1 Kingdoms 30:26), ἡ Σεκελάκ."
 
 - lemma: "Σεκχαί"
   senses:
@@ -2046,8 +2089,9 @@
 - lemma: "Σελεμεί"
   senses:
     - sense: name
+      person: true
       gloss: ["Selemei"]
-      why: "Greek Σελεμεί (Numbers 34:27), transliterated by the #182 scheme: Selemei."
+      why: "Greek Σελεμεί (Numbers 34:27), transliterated by the #182 scheme: Selemei. One person in the Greek: Ἀχιὼρ υἱὸς Σελεμεί (Numbers 34:27)."
 
 - lemma: "Σελεμιά"
   senses:
@@ -2160,8 +2204,9 @@
 - lemma: "Σελμωνά"
   senses:
     - sense: name
+      place: true
       gloss: ["Selmona"]
-      why: "Greek Σελμωνά (Numbers 33:29), transliterated by the #182 scheme: Selmona."
+      why: "Greek Σελμωνά (Numbers 33:29), transliterated by the #182 scheme: Selmona. A place in the Greek: παρενέβαλον εἰς Σελμωνά (Numbers 33:29)."
 
 - lemma: "Σελμῶναν"
   senses:
@@ -2178,8 +2223,9 @@
 - lemma: "Σελχά"
   senses:
     - sense: name
+      place: true
       gloss: ["Selcha"]
-      why: "Greek Σελχά (1 Kingdoms 9:4), transliterated by the #182 scheme: Selcha."
+      why: "Greek Σελχά (1 Kingdoms 9:4), transliterated by the #182 scheme: Selcha. A place in the Greek: τῆς γῆς Σελχά καὶ οὐχ (1 Kingdoms 9:4)."
 
 - lemma: "Σελώμ"
   senses:
@@ -2226,8 +2272,9 @@
 - lemma: "Σεμεεί"
   senses:
     - sense: name
+      person: true
       gloss: ["Semeei"]
-      why: "Greek Σεμεεί (Exodus 6:17), transliterated by the #182 scheme: Semeei."
+      why: "Greek Σεμεεί (Exodus 6:17), transliterated by the #182 scheme: Semeei. One person in the Greek: ὄνομα αὐτῷ Σεμεεὶ υἱὸς Γηρά (2 Kingdoms 16:5)."
 
 - lemma: "Σεμεεῖος"
   senses:
@@ -2292,8 +2339,9 @@
 - lemma: "Σεμιούδ"
   senses:
     - sense: name
+      person: true
       gloss: ["Semioud"]
-      why: "(LXX, supplied.) Swete's Σεμιούδ (Numbers 34:20), spelled otherwise than Ἐμιούδ: a different form of the name, so its own lemma (#197). Greek Σεμιούδ, transliterated by the #182 scheme: Semioud."
+      why: "(LXX, supplied.) Swete's Σεμιούδ (Numbers 34:20), spelled otherwise than Ἐμιούδ: a different form of the name, so its own lemma (#197). Greek Σεμιούδ, transliterated by the #182 scheme: Semioud. One person in the Greek: Σαλαμιὴλ υἱὸς Σεμιούδ (Numbers 34:20)."
 
 - lemma: "Σεμιών"
   senses:
@@ -2336,8 +2384,9 @@
 - lemma: "Σενναάρ"
   senses:
     - sense: name
+      place: true
       gloss: ["Sennaar"]
-      why: "Greek Σενναάρ (Genesis 10:10), transliterated by the #182 scheme: Sennaar."
+      why: "Greek Σενναάρ (Genesis 10:10), transliterated by the #182 scheme: Sennaar. A place in the Greek: ἐξῆλθεν κατοικοῦσα Σενναάρ κόψασθαι οἶκον (Micah 1:11)."
 
 - lemma: "Σενναχηρείμ"
   senses:
@@ -2380,8 +2429,9 @@
 - lemma: "Σεπφώρ"
   senses:
     - sense: name
+      person: true
       gloss: ["Sepphor"]
-      why: "Greek Σεπφώρ (Numbers 22:2), transliterated by the #182 scheme: Sepphor."
+      why: "Greek Σεπφώρ (Numbers 22:2), transliterated by the #182 scheme: Sepphor. One person in the Greek: Βαλὰκ υἱὸς Σεπφὼρ πάντα ὅσα (Numbers 22:2)."
 
 - lemma: "Σεπφωρά"
   senses:
@@ -2392,8 +2442,10 @@
 - lemma: "Σεπφώρα"
   senses:
     - sense: name
+      person: true
+      female: true
       gloss: ["Sepphora"]
-      why: "Greek Σεπφώρα (Exodus 2:21), transliterated by the #182 scheme: Sepphora."
+      why: "Greek Σεπφώρα (Exodus 2:21), transliterated by the #182 scheme: Sepphora. One person in the Greek: καὶ ἐξέδοτο Σεπφώραν τὴν θυγατέρα (Exodus 2:21). A woman in the Greek: καὶ ἐξέδοτο Σεπφώραν τὴν θυγατέρα (Exodus 2:21)."
 
 - lemma: "σεραφείμ"
   senses:
@@ -2434,8 +2486,9 @@
 - lemma: "Σερούχ"
   senses:
     - sense: name
+      person: true
       gloss: ["Serouch"]
-      why: "Greek Σερούχ (Genesis 11:20), transliterated by the #182 scheme: Serouch."
+      why: "Greek Σερούχ (Genesis 11:20), transliterated by the #182 scheme: Serouch. One person in the Greek: καὶ Σεροὺχ ἐγέννησεν τὸν (1 Chronicles 2:22)."
 
 - lemma: "σερσερώθ"
   senses:
@@ -2491,20 +2544,23 @@
 - lemma: "Σεφέκ"
   senses:
     - sense: name
+      place: true
       gloss: ["Sephek"]
-      why: "Greek Σεφέκ (Judges 1:17), transliterated by the #182 scheme: Sephek."
+      why: "Greek Σεφέκ (Judges 1:17), transliterated by the #182 scheme: Sephek. A place in the Greek: τὸν κατοικοῦντα Σεφέκ καὶ ἐξωλέθρευσαν (Judges 1:17)."
 
 - lemma: "Σετεβάθα"
   senses:
     - sense: name
+      place: true
       gloss: ["Setebatha"]
-      why: "Greek Σετεβάθα (Numbers 33:33), transliterated by the #182 scheme: Setebatha."
+      why: "Greek Σετεβάθα (Numbers 33:33), transliterated by the #182 scheme: Setebatha. A place in the Greek: παρενέβαλον εἰς Σετεβάθα (Numbers 33:33)."
 
 - lemma: "Σετειρωθά"
   senses:
     - sense: name
+      place: true
       gloss: ["Seteirotha"]
-      why: "Greek Σετειρωθά (Judges 3:26), transliterated by the #182 scheme: Seteirotha."
+      why: "Greek Σετειρωθά (Judges 3:26), transliterated by the #182 scheme: Seteirotha. A place in the Greek: διεσώθη εἰς Σετειρῶθα (Judges 3:26)."
 
 - lemma: "Σεφηλά"
   senses:
@@ -2581,8 +2637,9 @@
 - lemma: "Σήγωρ"
   senses:
     - sense: name
+      place: true
       gloss: ["Segor"]
-      why: "Greek Σήγωρ (Genesis 14:2), transliterated by the #182 scheme: Segor."
+      why: "Greek Σήγωρ (Genesis 14:2), transliterated by the #182 scheme: Segor. A place in the Greek: εἰσῆλθεν εἰς Σήγωρ (Genesis 19:23)."
 
 - lemma: "Σηγώρ"
   senses:
@@ -2622,18 +2679,19 @@
 - lemma: "Σηλώ"
   senses:
     - sense: name
-      person: true
       gloss: ["Selo"]
       why: "(LXX, supplied.) Swete's Σηλώ (Joshua 18:1), an indeclinable form of the name beside the declined Σηλώμ: a different form of the name, so its own lemma (#197). Greek Σηλώ, transliterated by the #182 scheme: Selo."
 
 - lemma: "Σηλώμ"
   senses:
     - sense: name
+      person: true
       gloss: ["Selom"]
-      why: "Greek Σηλώμ (Genesis 38:5), transliterated by the #182 scheme: Selom."
+      why: "Greek Σηλώμ (Genesis 38:5), transliterated by the #182 scheme: Selom. One person in the Greek: μέγας γένηται Σηλὼμ ὁ υἱός (Genesis 38:11)."
     - sense: shiloh
+      place: true
       gloss: ["Selom"]
-      why: "Greek Σηλώμ (Joshua 18:1), transliterated by the #182 scheme: Selom."
+      why: "Greek Σηλώμ (Joshua 18:1), transliterated by the #182 scheme: Selom. A place in the Greek: αὐτοῦ εἰς Σηλὼμ ἐν μόσχῳ (1 Kingdoms 1:24)."
     - sense: sallu
       person: true
       gloss: ["Selom"]
@@ -2642,8 +2700,9 @@
 - lemma: "Σηλών"
   senses:
     - sense: name
+      place: true
       gloss: ["Selon"]
-      why: "(LXX, supplied.) Swete's Σηλών (Numbers 26:20), an indeclinable form of the name beside the declined Σηλώμ: a different form of the name, so its own lemma (#197). Greek Σηλών, transliterated by the #182 scheme: Selon."
+      why: "(LXX, supplied.) Swete's Σηλών (Numbers 26:20), an indeclinable form of the name beside the declined Σηλώμ: a different form of the name, so its own lemma (#197). Greek Σηλών, transliterated by the #182 scheme: Selon. A place in the Greek: παρεμβολὴν εἰς Σηλὼν τὴν ἐν (Judges 21:12)."
 
 - lemma: "Σηλωνεί"
   senses:
@@ -2664,8 +2723,9 @@
 - lemma: "Σήμ"
   senses:
     - sense: name
+      person: true
       gloss: ["Sem"]
-      why: "Greek Σήμ (Genesis 5:32), transliterated by the #182 scheme: Sem."
+      why: "Greek Σήμ (Genesis 5:32), transliterated by the #182 scheme: Sem. One person in the Greek: γενέσεις Σήμ Σὴμ υἱὸς ἐτῶν (Genesis 11:10)."
 
 - lemma: "σημαία"
   senses:
@@ -2757,8 +2817,9 @@
 - lemma: "Σηών"
   senses:
     - sense: name
+      person: true
       gloss: ["Seon"]
-      why: "Greek Σηών (Numbers 21:21), transliterated by the #182 scheme: Seon."
+      why: "Greek Σηών (Numbers 21:21), transliterated by the #182 scheme: Seon. One person in the Greek: πρέσβεις πρὸς Σηὼν βασιλέα Ἀμορραίων (Numbers 21:21)."
 
 - lemma: "σθένος"
   senses:
@@ -3537,8 +3598,9 @@
 - lemma: "Σοκχωθά"
   senses:
     - sense: name
+      place: true
       gloss: ["Sokchotha"]
-      why: "(LXX, supplied.) Swete's Σοκχώθα, Σοκχωθά (Exodus 12:37), spelled otherwise than Σοκχώθ: a different form of the name, so its own lemma (#197). Greek Σοκχωθά, transliterated by the #182 scheme: Sokchotha."
+      why: "(LXX, supplied.) Swete's Σοκχώθα, Σοκχωθά (Exodus 12:37), spelled otherwise than Σοκχώθ: a different form of the name, so its own lemma (#197). Greek Σοκχωθά, transliterated by the #182 scheme: Sokchotha. A place in the Greek: Ῥαμεσσὴ εἰς Σοκχώθα εἰς ἑξακοσίας (Exodus 12:37)."
 
 - lemma: "Σομαιώθ"
   senses:
@@ -3648,8 +3710,9 @@
 - lemma: "Σουδεί"
   senses:
     - sense: name
+      person: true
       gloss: ["Soudei"]
-      why: "Greek Σουδεί (Numbers 13:10), transliterated by the #182 scheme: Soudei."
+      why: "Greek Σουδεί (Numbers 13:10), transliterated by the #182 scheme: Soudei. One person in the Greek: Γουδιὴλ υἱὸς Σουδεί (Numbers 13:10)."
 
 - lemma: "Σοῦε"
   senses:
@@ -3660,8 +3723,9 @@
 - lemma: "Σουήλ"
   senses:
     - sense: name
+      place: true
       gloss: ["Souel"]
-      why: "Greek Σουήλ (Genesis 25:18), transliterated by the #182 scheme: Souel."
+      why: "Greek Σουήλ (Genesis 25:18), transliterated by the #182 scheme: Souel. A place in the Greek: Εὑειλὰτ ἕως Σουήλ ἥ ἐστιν (Genesis 25:18)."
 
 - lemma: "Σουθιά"
   senses:
@@ -3680,8 +3744,9 @@
 - lemma: "Σουμάν"
   senses:
     - sense: name
+      place: true
       gloss: ["Souman"]
-      why: "Greek Σουμάν (4 Kingdoms 4:8), transliterated by the #182 scheme: Souman."
+      why: "Greek Σουμάν (4 Kingdoms 4:8), transliterated by the #182 scheme: Souman. A place in the Greek: Ἐλεισαῖε εἰς Σουμάν καὶ ἐκεῖ (4 Kingdoms 4:8)."
 
 - lemma: "Σουμανεῖτις"
   senses:
@@ -3709,14 +3774,16 @@
       gloss: ["Sour"]
       why: "Greek Σούρ (Genesis 16:7), transliterated by the #182 scheme: Sour."
     - sense: zur
+      person: true
       gloss: ["Sour"]
-      why: "Greek Σούρ (Numbers 25:15), transliterated by the #182 scheme: Sour."
+      why: "Greek Σούρ (Numbers 25:15), transliterated by the #182 scheme: Sour. One person in the Greek: Χασβεί θυγάτηρ Σοὺρ ἄρχοντος ἔθνους (Numbers 25:15)."
 
 - lemma: "Σουρεί"
   senses:
     - sense: name
+      person: true
       gloss: ["Sourei"]
-      why: "Greek Σουρεί (Numbers 13:5), transliterated by the #182 scheme: Sourei."
+      why: "Greek Σουρεί (Numbers 13:5), transliterated by the #182 scheme: Sourei. One person in the Greek: Σαφὰτ υἱὸς Σουρεί (Numbers 13:5)."
     - sense: zeri
       person: true
       gloss: ["Sourei"]
@@ -3725,14 +3792,16 @@
 - lemma: "Σουρεισαδαί"
   senses:
     - sense: name
+      person: true
       gloss: ["Soureisadai"]
-      why: "Greek Σουρεισαδαί (Numbers 1:6), transliterated by the #182 scheme: Soureisadai."
+      why: "Greek Σουρεισαδαί (Numbers 1:6), transliterated by the #182 scheme: Soureisadai. One person in the Greek: Σαλαμιὴλ υἱὸς Σουρεισαδαί (Numbers 1:6)."
 
 - lemma: "Σουριήλ"
   senses:
     - sense: name
+      person: true
       gloss: ["Souriel"]
-      why: "Greek Σουριήλ (Numbers 3:35), transliterated by the #182 scheme: Souriel."
+      why: "Greek Σουριήλ (Numbers 3:35), transliterated by the #182 scheme: Souriel. One person in the Greek: τοῦ Μεραρεὶ Σουριὴλ υἱὸς Ἀβειχάιλ (Numbers 3:35)."
 
 - lemma: "Σοῦρος"
   senses:
@@ -3758,14 +3827,16 @@
 - lemma: "Σουσάν"
   senses:
     - sense: name
+      place: true
       gloss: ["Sousan"]
-      why: "Greek Σουσάν (2 Esdras 11:1), transliterated by the #182 scheme: Sousan."
+      why: "Greek Σουσάν (2 Esdras 11:1), transliterated by the #182 scheme: Sousan. A place in the Greek: εἴδει εἰς Σουσὰν τὴν πόλιν (Esther 2:3)."
 
 - lemma: "Σουσεί"
   senses:
     - sense: name
+      person: true
       gloss: ["Sousei"]
-      why: "Greek Σουσεί (Numbers 13:11), transliterated by the #182 scheme: Sousei."
+      why: "Greek Σουσεί (Numbers 13:11), transliterated by the #182 scheme: Sousei. One person in the Greek: Γαδδεὶ υἱὸς Σουσεί (Numbers 13:11)."
 
 - lemma: "Σουτάλα"
   senses:
@@ -3809,17 +3880,20 @@
 - lemma: "Σουφί"
   senses:
     - sense: name
+      person: true
       gloss: ["Souphi"]
-      why: "Greek Σουφί (Numbers 34:23), transliterated by the #182 scheme: Souphi."
+      why: "Greek Σουφί (Numbers 34:23), transliterated by the #182 scheme: Souphi. One person in the Greek: Ἁνειὴλ υἱὸς Σουφί (Numbers 34:23)."
 
 - lemma: "Σοκχώθ"
   senses:
     - sense: name
+      place: true
       gloss: ["Sokchoth"]
-      why: "Greek Σοκχώθ (Exodus 12:37), transliterated by the #182 scheme: Sokchoth."
+      why: "Greek Σοκχώθ (Exodus 12:37), transliterated by the #182 scheme: Sokchoth. A place in the Greek: παρενέβαλον εἰς Σοκχώθ (Numbers 33:5)."
     - sense: socoh
+      place: true
       gloss: ["Sokchoth"]
-      why: "Greek Σοκχώθ (1 Kingdoms 17:1), transliterated by the #182 scheme: Sokchoth."
+      why: "Greek Σοκχώθ (1 Kingdoms 17:1), transliterated by the #182 scheme: Sokchoth. A place in the Greek: συνάγονται εἰς Σοκχὼθ τῆς Ἰδουμαίας (1 Kingdoms 17:1)."
 
 - lemma: "Σολομών"
   senses:
@@ -3852,8 +3926,9 @@
 - lemma: "Σομορών"
   senses:
     - sense: name
+      place: true
       gloss: ["Somoron"]
-      why: "Greek Σομορών (2 Chronicles 13:4), transliterated by the #182 scheme: Somoron."
+      why: "Greek Σομορών (2 Chronicles 13:4), transliterated by the #182 scheme: Somoron. A place in the Greek: τοῦ ὄρους Σομορών ὅ ἐστιν (2 Chronicles 13:4)."
     - sense: samaria
       gloss: ["Somoron"]
       why: "Greek Σομορών (Isaiah 7:9), transliterated by the #182 scheme: Somoron."
@@ -3883,8 +3958,9 @@
 - lemma: "σοφία"
   senses:
     - sense: wisdom
+      dative: "by"
       gloss: ["wisdom"]
-      why: "Wisdom, also skill of hand (Exodus 31:3 πνεῦμα θεῖον σοφίας, Bezalel's; 28:3; 35:31, 35; Luke 2:40; 1 Corinthians 1-2). One gloss for every use. (LXX form supplied.)"
+      why: "Wisdom, also skill of hand (Exodus 31:3 πνεῦμα θεῖον σοφίας, Bezalel's; 28:3; 35:31, 35; Luke 2:40; 1 Corinthians 1-2). One gloss for every use. (LXX form supplied.) A dative of means is \"by\", as ἰσχύς (ὁ θεὸς τῇ σοφίᾳ ἐθεμελίωσεν τὴν γῆν \"by the wisdom\")."
 
 - lemma: "σοφίζω"
   senses:
@@ -5178,8 +5254,9 @@
 - lemma: "Συήνη"
   senses:
     - sense: name
+      place: true
       gloss: ["Syene"]
-      why: "Greek Συήνη (Ezekiel 29:10), transliterated by the #182 scheme: Syene."
+      why: "Greek Συήνη (Ezekiel 29:10), transliterated by the #182 scheme: Syene. A place in the Greek: Μαγδώλου ἕως Συήνης μαχαίρᾳ πεσοῦνται (Ezekiel 30:6)."
 
 - lemma: "συκάμινος"
   senses:
@@ -5429,8 +5506,9 @@
 - lemma: "Συμεών"
   senses:
     - sense: name
+      person: true
       gloss: ["Symeon"]
-      why: "Greek Συμεών (Genesis 29:33), transliterated by the #182 scheme: Symeon."
+      why: "Greek Συμεών (Genesis 29:33), transliterated by the #182 scheme: Symeon. One person in the Greek: Ἰούδας τῷ Συμεὼν ἀδελφῷ αὐτοῦ (Judges 1:3)."
 
 - lemma: "συμμαχέω"
   senses:
@@ -6122,7 +6200,7 @@
   senses:
     - sense: be-conscious
       verb: ["be conscious", "was conscious", "been conscious"]
-      gloss: ["be conscious", "is conscious", "am conscious", "was conscious", "been conscious", "being conscious", "am not conscious"]
+      gloss: ["be conscious", "is conscious", "am conscious", "was conscious", "been conscious", "being conscious"]
       why: "(LXX, supplied.) To know with oneself, be conscious of: οὐ γὰρ οὕτω συνεπίσταμαι (Job 9:35). Be conscious, kept apart from σύνοιδα \"be aware\" and ἐπίσταμαι \"understand\"."
 
 - lemma: "συνεπισχύω"
@@ -6488,8 +6566,9 @@
 - lemma: "Συρία"
   senses:
     - sense: name
+      place: true
       gloss: ["Syria"]
-      why: "Greek Συρία (Genesis 28:2), transliterated by the #182 scheme: Syria."
+      why: "Greek Συρία (Genesis 28:2), transliterated by the #182 scheme: Syria. A place in the Greek: βασιλέως ποταμῶν Συρίας καὶ ἐδούλευσαν (Judges 3:8)."
 
 - lemma: "συντίμησις"
   senses:
@@ -6574,6 +6653,7 @@
 - lemma: "Σύρος"
   senses:
     - sense: syrian
+      gentilic: true
       person: true
       plural: "Syroi"
       gloss: ["Syros", "Syroi"]
@@ -6993,8 +7073,9 @@
 - lemma: "Σωβάρ"
   senses:
     - sense: name
+      person: true
       gloss: ["Sobar"]
-      why: "(LXX, supplied.) Swete's Σωβάρ (1 Chronicles 2:50), spelled otherwise than Σωβάλ: a different form of the name, so its own lemma (#197). Greek Σωβάρ, transliterated by the #182 scheme: Sobar."
+      why: "(LXX, supplied.) Swete's Σωβάρ (1 Chronicles 2:50), spelled otherwise than Σωβάλ: a different form of the name, so its own lemma (#197). Greek Σωβάρ, transliterated by the #182 scheme: Sobar. One person in the Greek: πρωτοτόκου Ἐφράθα Σωβὰρ πατὴρ Καριαθιαρείμ (1 Chronicles 2:50)."
 
 - lemma: "Σωβήκ"
   senses:
@@ -7006,8 +7087,9 @@
 - lemma: "Σωγλάμ"
   senses:
     - sense: name
+      place: true
       gloss: ["Soglam"]
-      why: "(LXX, supplied.) Swete's Σωγλάμ (1 Chronicles 12:20), spelled otherwise than Σεκελάκ: a different form of the name, so its own lemma (#197). Greek Σωγλάμ, transliterated by the #182 scheme: Soglam."
+      why: "(LXX, supplied.) Swete's Σωγλάμ (1 Chronicles 12:20), spelled otherwise than Σεκελάκ: a different form of the name, so its own lemma (#197). Greek Σωγλάμ, transliterated by the #182 scheme: Soglam. A place in the Greek: αὐτὸν εἰς Σωγλὰμ προσεχώρησαν αὐτῷ (1 Chronicles 12:20)."
 
 - lemma: "Σῶε"
   senses:
@@ -7058,15 +7140,17 @@
 - lemma: "Σωκλά"
   senses:
     - sense: name
+      place: true
       gloss: ["Sokla"]
-      why: "(LXX, supplied.) Swete's Σωκλά (1 Chronicles 12:1), spelled otherwise than Σεκελάκ: a different form of the name, so its own lemma (#197). Greek Σωκλά, transliterated by the #182 scheme: Sokla."
+      why: "(LXX, supplied.) Swete's Σωκλά (1 Chronicles 12:1), spelled otherwise than Σεκελάκ: a different form of the name, so its own lemma (#197). Greek Σωκλά, transliterated by the #182 scheme: Sokla. A place in the Greek: Δαυεὶδ εἰς Σωκλά ἔτι συνεχομένου (1 Chronicles 12:1)."
 
 - lemma: "Σωλά"
   senses:
     - sense: name
+      female: true
       person: true
       gloss: ["Sola"]
-      why: "Greek Σωλά (1 Chronicles 7:32), transliterated by the #182 scheme: Sola."
+      why: "Greek Σωλά (1 Chronicles 7:32), transliterated by the #182 scheme: Sola. A woman in the Greek: καὶ τὴν Σωλὰ ἀδελφὴν αὐτῶν (1 Chronicles 7:32)."
 
 - lemma: "Σωλάμ"
   senses:
@@ -7103,20 +7187,23 @@
 - lemma: "Σωβάκ"
   senses:
     - sense: name
+      person: true
       gloss: ["Sobak"]
-      why: "Greek Σωβάκ (2 Kingdoms 10:16), transliterated by the #182 scheme: Sobak."
+      why: "Greek Σωβάκ (2 Kingdoms 10:16), transliterated by the #182 scheme: Sobak. One person in the Greek: Αἰλάμ καὶ Σωβὰκ ἄρχων τῆς (2 Kingdoms 10:16)."
 
 - lemma: "Σωβάλ"
   senses:
     - sense: name
+      person: true
       gloss: ["Sobal"]
-      why: "Greek Σωβάλ (Genesis 36:20), transliterated by the #182 scheme: Sobal."
+      why: "Greek Σωβάλ (Genesis 36:20), transliterated by the #182 scheme: Sobal. One person in the Greek: υἱοὶ τῷ Σωβὰλ πατρὶ Καριαθιαρείμ (1 Chronicles 2:52)."
 
 - lemma: "Σωβώθ"
   senses:
     - sense: name
+      place: true
       gloss: ["Soboth"]
-      why: "Greek Σωβώθ (Numbers 33:43), transliterated by the #182 scheme: Soboth."
+      why: "Greek Σωβώθ (Numbers 33:43), transliterated by the #182 scheme: Soboth. A place in the Greek: παρενέβαλον εἰς Σωβώθ (Numbers 33:43)."
 
 - lemma: "Σωγάλ"
   senses:
@@ -7127,8 +7214,9 @@
 - lemma: "Σωγάρ"
   senses:
     - sense: name
+      person: true
       gloss: ["Sogar"]
-      why: "Greek Σωγάρ (Numbers 1:8), transliterated by the #182 scheme: Sogar."
+      why: "Greek Σωγάρ (Numbers 1:8), transliterated by the #182 scheme: Sogar. One person in the Greek: Ναθαναὴλ υἱὸς Σωγάρ (Numbers 1:8)."
 
 - lemma: "Σωήλ"
   senses:
@@ -7140,8 +7228,9 @@
 - lemma: "Σωμάν"
   senses:
     - sense: name
+      place: true
       gloss: ["Soman"]
-      why: "(LXX, supplied.) Swete's Σωμάν (1 Kingdoms 28:4), spelled otherwise than Σουνάν: a different form of the name, so its own lemma (#197). Greek Σωμάν, transliterated by the #182 scheme: Soman."
+      why: "(LXX, supplied.) Swete's Σωμάν (1 Kingdoms 28:4), spelled otherwise than Σουνάν: a different form of the name, so its own lemma (#197). Greek Σωμάν, transliterated by the #182 scheme: Soman. A place in the Greek: παρεμβάλλουσιν εἰς Σωμάν καὶ συναθροίζει (1 Kingdoms 28:4)."
 
 - lemma: "σωματοποιέω"
   senses:
@@ -7220,9 +7309,10 @@
 - lemma: "Σωσάν"
   senses:
     - sense: name
+      female: true
       person: true
       gloss: ["Sosan"]
-      why: "Greek Σωσάν (1 Chronicles 2:31), transliterated by the #182 scheme: Sosan."
+      why: "Greek Σωσάν (1 Chronicles 2:31), transliterated by the #182 scheme: Sosan. A woman in the Greek: καὶ ἔδωκεν Σωσὰν τὴν θυγατέρα (1 Chronicles 2:35)."
 
 - lemma: "Σωσίν"
   senses:
@@ -7284,8 +7374,9 @@
 - lemma: "Σωφάρ"
   senses:
     - sense: name
+      person: true
       gloss: ["Sophar"]
-      why: "Greek Σωφάρ (Genesis 36:11), transliterated by the #182 scheme: Sophar."
+      why: "Greek Σωφάρ (Genesis 36:11), transliterated by the #182 scheme: Sophar. One person in the Greek: ποταμοῦ καὶ Σωφὰρ ἀρχιστράτηγος δυνάμεως (1 Chronicles 19:16)."
 
 - lemma: "Σωφαρφάκ"
   senses:
@@ -7304,14 +7395,16 @@
 - lemma: "Σωφείρ"
   senses:
     - sense: name
+      place: true
       gloss: ["Sopheir"]
-      why: "Greek Σωφείρ (3 Kingdoms 16:28f), transliterated by the #182 scheme: Sopheir."
+      why: "Greek Σωφείρ (3 Kingdoms 16:28f), transliterated by the #182 scheme: Sopheir. A place in the Greek: πορεύεσθαι εἰς Σωφείρ πορεύεσθαι ἐπὶ (3 Kingdoms 16:28f)."
 
 - lemma: "Σωφείρα"
   senses:
     - sense: name
+      place: true
       gloss: ["Sopheira"]
-      why: "(LXX, supplied.) Swete's Σωφείρα (2 Chronicles 8:18), spelled otherwise than Σωφείρ: a different form of the name, so its own lemma (#197). Greek Σωφείρα, transliterated by the #182 scheme: Sopheira."
+      why: "(LXX, supplied.) Swete's Σωφείρα (2 Chronicles 8:18), spelled otherwise than Σωφείρ: a different form of the name, so its own lemma (#197). Greek Σωφείρα, transliterated by the #182 scheme: Sopheira. A place in the Greek: Σαλωμὼν εἰς Σωφείρα καὶ ἔλαβεν (2 Chronicles 8:18)."
 
 - lemma: "σωφέρ"
   senses:
@@ -7322,14 +7415,16 @@
 - lemma: "Σωφήρα"
   senses:
     - sense: name
+      place: true
       gloss: ["Sophera"]
-      why: "Greek Σωφήρα (Genesis 10:30), transliterated by the #182 scheme: Sophera."
+      why: "Greek Σωφήρα (Genesis 10:30), transliterated by the #182 scheme: Sophera. A place in the Greek: ἐλθεῖν εἰς Σωφήρα ὄρος ἀνατολῶν (Genesis 10:30)."
 
 - lemma: "Σωφηρά"
   senses:
     - sense: name
+      place: true
       gloss: ["Sophera"]
-      why: "Greek Σωφηρά (3 Kingdoms 9:28), transliterated by the #182 scheme: Sophera."
+      why: "Greek Σωφηρά (3 Kingdoms 9:28), transliterated by the #182 scheme: Sophera. A place in the Greek: ἦλθον εἰς Σωφηρά καὶ ἔλαβον (3 Kingdoms 9:28)."
 
 - lemma: "σωφροσύνη"
   senses:

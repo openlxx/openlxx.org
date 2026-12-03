@@ -15,8 +15,8 @@
     - ["he/she/it installed", 6]
     - ["upon", 7]
     - ["the kingdom", 8, 9]
-    - ["satraps", [10, satrap, "σατράπης"]]
     - ["one hundred", 11]
+    - ["satraps", [10, satrap, "σατράπης"]]
     - ["twenty", 12]
     - ["of their", [13, infinitive], 15]
     - ["being", 14]
@@ -94,8 +94,8 @@
     - ["against", [21, against]]
     - ["him/it,", 22]
     - ["because", [23, because]]
-    - ["faithful", 24]
-    - ["he was.", 25]
+    - ["he was", 25]
+    - ["faithful.", 24]
 
 - verse: 5
   status: draft
@@ -494,8 +494,8 @@
   literal:
     - ["And", 1]
     - ["in", 2]
-    - ["his", [3, infinitive], 5]
-    - ["drawing near", 4]
+    - ["his", 5]
+    - ["drawing near", [3, infinitive], 4]
     - ["to the pit", 6, [7, pit, "λάκκος"]]
     - ["he/she/it cried out", 8]
     - ["with strong", 10]
@@ -510,8 +510,7 @@
     - ["you", 22]
     - ["serve", [23, serve, "λατρεύω"]]
     - ["continually,", [24, continually, "ἐνδελεχῶς"]]
-    - ["if", 25]
-    - ["he/she/it was able", 26]
+    - ["was he/she/it able", [25, question], 26]
     - ["to take", 27]
     - ["you", 28]
     - ["out", {cont: 27}]
@@ -558,7 +557,7 @@
     - ["you,", 27]
     - ["king,", 28]
     - ["misstep", 29]
-    - ["I did not make.", 30, 31]
+    - ["I did not do.", 30, [31, do]]
 
 - verse: 23
   status: draft
@@ -647,8 +646,8 @@
     - ["all", 14]
     - ["the earth,", 15, 16]
     - ["Peace", 17]
-    - ["to you", 18]
-    - ["may be multiplied.", 19]
+    - ["may be multiplied", 19]
+    - ["to you.", 18]
 
 - verse: 26
   status: draft

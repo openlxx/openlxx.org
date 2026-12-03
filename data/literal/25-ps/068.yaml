@@ -110,7 +110,7 @@
     - ["not be ashamed", 1, {cont: 2}]
     - ["upon", 3]
     - ["me,", 4]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["of the powers;", 9, 10]
     - ["may", [12, be-abashed, "ἐντρέπω"]]
     - ["the [ones] seeking", 15, 16]
@@ -218,7 +218,7 @@
     - ["prayer", [3, absorbed], 4]
     - ["to", [6, to]]
     - ["you,", 7]
-    - ["Lord;", 8]
+    - ["lord;", 8]
     - ["season", 9]
     - ["of goodwill,", 10]
     - ["God;", [11, unrendered], 12]
@@ -278,7 +278,7 @@
   literal:
     - ["Hearken", [1, hearken, "εἰσακούω"]]
     - ["to me,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["because", [4, because]]
     - ["kindhearted", 5]
     - ["[is]"]
@@ -368,8 +368,9 @@
     - ["into", 9]
     - ["my", 12]
     - ["thirst", [10, absorbed], [11, thirst, "δίψα"]]
-    - ["they gave to drink", [13, give-drink, "ποτίζω"]]
+    - ["they gave", [13, give-drink, "ποτίζω"]]
     - ["me", 14]
+    - ["to drink", {cont: 13}]
     - ["vinegar.", 15]
 
 - verse: 23
@@ -396,8 +397,8 @@
     - ["let", 1]
     - ["their", 4]
     - ["eyes", [2, absorbed], 3]
-    - ["be made dark", [5, infinitive], {cont: 1}]
-    - ["not", 6]
+    - ["be made dark", {cont: 1}]
+    - ["not", [5, infinitive], 6]
     - ["to see,", 7]
     - ["and", 8]
     - ["their", 11]
@@ -517,8 +518,8 @@
     - ["beyond", 5]
     - ["young", 7]
     - ["calf", 6]
-    - ["horns", 8]
     - ["bringing forth", [9, bring-forth, "ἐκφέρω"]]
+    - ["horns", 8]
     - ["and", 10]
     - ["hoofs.", [11, hoof, "ὁπλή"]]
 
@@ -539,7 +540,7 @@
   status: draft
   literal:
     - ["Because", [1, because]]
-    - ["the Lord", 5, 6]
+    - ["the lord", 5, 6]
     - ["hearkened", [2, hearken, "εἰσακούω"]]
     - ["to the needy,", 3, [4, needy, "πένης"]]
     - ["and", 7]
@@ -579,7 +580,7 @@
     - ["there", 15]
     - ["and", 16]
     - ["will inherit", 17]
-    - ["her;", 18]
+    - ["it;", 18]
 
 - verse: 37
   status: draft
@@ -588,12 +589,13 @@
     - ["the seed", 2, 3]
     - ["of his/its", 6]
     - ["bondmen", [4, absorbed], [5, bondman, "δοῦλος"]]
-    - ["will hold fast", [7, hold-fast, "κατέχω"]]
-    - ["her,", 8]
+    - ["will hold", [7, hold-fast, "κατέχω"]]
+    - ["her/it", 8]
+    - ["fast,", {cont: 7}]
     - ["and", 9]
     - ["the [ones] loving", 10, [11, love, "ἀγαπάω"]]
     - ["his/its", 14]
     - ["name", [12, absorbed], 13]
     - ["will tabernacle", [15, tabernacle, "κατασκηνόω"]]
     - ["in", 16]
-    - ["her.", 17]
+    - ["her/it.", 17]

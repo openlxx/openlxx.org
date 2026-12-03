@@ -8,8 +8,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["year", 2]
     - ["seventh", [3, seventh, "ἕβδομος"]]
+    - ["year", 2]
     - ["to Eiou", [4, unrendered], [5, name, "Εἰού"]]
     - ["Ioas", [7, name, "Ἰωάς"]]
     - ["reigned,", 6]
@@ -33,11 +33,11 @@
   literal:
     - ["And", 1]
     - ["Ioas", [3, name, "Ἰωάς"]]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["the upright", 4, [5, upright, "εὐθής"]]
     - ["in sight of", 6]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["all", 8]
     - ["the days", 9, 10]
     - ["which", 11]
@@ -51,6 +51,7 @@
   literal:
     - ["Except", 1]
     - ["the high", 2, [3, high, "ὑψηλός"]]
+    - ["[places]"]
     - ["they were not displaced,", 4, [5, displace, "μεθίστημι"]]
     - ["and", 6]
     - ["there", 7]
@@ -60,7 +61,8 @@
     - ["and", 12]
     - ["were burning incense", [13, burn-incense, "θυμιάω"]]
     - ["in", 14]
-    - ["the high.", 15, 16]
+    - ["the high", 15, 16]
+    - ["[places]."]
 
 - verse: 4
   status: draft
@@ -76,7 +78,7 @@
     - ["the [thing] being paid in", 12, [13, pay-in, "εἰσοδιάζω"]]
     - ["in", 14]
     - ["the house", 15, 16]
-    - ["of [the] Lord", 17]
+    - ["of [the] lord", 17]
     - ["silver", 18]
     - ["of valuation,", [19, valuation, "συντίμησις"]]
     - ["man", 20]
@@ -94,7 +96,7 @@
     - ["to carry", 32]
     - ["in", 33]
     - ["house", 34]
-    - ["of [the] Lord,", 35]
+    - ["of [the] lord,", 35]
 
 - verse: 5
   status: draft
@@ -164,7 +166,7 @@
     - ["from", 29]
     - ["your", 32]
     - ["sales,", [30, absorbed], [31, sale, "πρᾶσις"]]
-    - ["that", 33]
+    - ["because", [33, because]]
     - ["into", 34]
     - ["the bedek", 35, [36, bedek, "βέδεκ"]]
     - ["of the house", 37, 38]
@@ -176,8 +178,8 @@
   literal:
     - ["And", 1]
     - ["the priests", 3, 4]
-    - ["agreed", [5, infinitive], [2, agree, "συμφωνέω"]]
-    - ["not", 6]
+    - ["agreed", [2, agree, "συμφωνέω"]]
+    - ["not", [5, infinitive], 6]
     - ["to take", 7]
     - ["silver", 8]
     - ["from", [9, from]]
@@ -212,7 +214,7 @@
     - ["the house", 21, 22]
     - ["of man,", 23]
     - ["to house", 24]
-    - ["of [the] Lord;", 25]
+    - ["of [the] lord;", 25]
     - ["and", 26]
     - ["gave", 27]
     - ["the priests", 28, 29]
@@ -223,7 +225,7 @@
     - ["having been found", [37, attributive], [38, find, "εὑρίσκω"]]
     - ["in", 39]
     - ["house", 40]
-    - ["of [the] Lord.", 41]
+    - ["of [the] lord.", 41]
 
 - verse: 10
   status: draft
@@ -233,7 +235,7 @@
     - ["as", 3]
     - ["he/she/it saw", 4]
     - ["that", 5]
-    - ["many", 6]
+    - ["much", 6]
     - ["[was]"]
     - ["the silver", 7, 8]
     - ["in", 9]
@@ -253,7 +255,7 @@
     - ["having been found", [29, attributive], [30, find, "εὑρίσκω"]]
     - ["in", 31]
     - ["house", 32]
-    - ["of [the] Lord.", 33]
+    - ["of [the] lord.", 33]
 
 - verse: 11
   status: draft
@@ -264,21 +266,21 @@
     - ["having been prepared", [5, attributive], [6, prepare, "ἑτοιμάζω"]]
     - ["upon", 7]
     - ["hands", 8]
-    - ["of making", [9, make, "ποιέω"]]
+    - ["of doing", [9, do, "ποιέω"]]
     - ["the works", 10, 11]
     - ["of the overseers", 12, [13, overseer, "ἐπίσκοπος"]]
     - ["of house", 14]
-    - ["of [the] Lord;", 15]
+    - ["of [the] lord;", 15]
     - ["and", 16]
     - ["they gave out", [17, give-out, "ἐκδίδωμι"]]
     - ["to the artisans", 18, [19, artisan, "τέκτων"]]
     - ["of the trees", 20, 21]
     - ["and", 22]
     - ["to the builders", 23, [24, builder, "οἰκοδόμος"]]
-    - ["making", [25, attributive], 26]
+    - ["doing", [25, attributive], [26, do]]
     - ["in", 27]
     - ["house", 28]
-    - ["of [the] Lord", 29]
+    - ["of [the] lord", 29]
 
 - verse: 12
   status: draft
@@ -288,22 +290,22 @@
     - ["and", 4]
     - ["to the quarriers", 5, [6, quarrier, "λατόμος"]]
     - ["of the stones,", 7, 8]
-    - ["of acquiring", [9, infinitive], [10, acquire, "κτάομαι"]]
+    - ["to acquire", [9, infinitive], [10, acquire, "κτάομαι"]]
     - ["trees", 11]
     - ["and", 12]
-    - ["stones", 13]
     - ["quarried", [14, quarried, "λατομητός"]]
+    - ["stones", 13]
     - ["to hold fast", [15, infinitive], [16, hold-fast, "κατέχω"]]
     - ["the bedek", 17, [18, bedek, "βέδεκ"]]
     - ["of house", 19]
-    - ["of [the] Lord,", 20]
+    - ["of [the] lord,", 20]
     - ["into", 21]
     - ["all", 22]
     - ["as many as", 23]
     - ["was paid out", [24, pay-out, "ἐξοδιάζω"]]
     - ["upon", 25]
     - ["the house", 26, 27]
-    - ["of making strong.", [28, infinitive], [29, make-strong, "κραταιόω"]]
+    - ["to make strong.", [28, infinitive], [29, make-strong, "κραταιόω"]]
 
 - verse: 13
   status: draft
@@ -312,7 +314,7 @@
     - ["[there]"]
     - ["will not be made", 2, [3, make, "ποιέω"]]
     - ["to house", 4]
-    - ["of [the] Lord", 5]
+    - ["of [the] lord", 5]
     - ["silver", [7, silver, "ἀργυροῦς"]]
     - ["doors,", 6]
     - ["nails,", [8, nail, "ἧλος"]]
@@ -330,13 +332,13 @@
     - ["having been carried in", [21, attributive], [22, carry-in, "εἰσφέρω"]]
     - ["in", 23]
     - ["house", 24]
-    - ["of [the] Lord;", 25]
+    - ["of [the] lord;", 25]
 
 - verse: 14
   status: draft
   literal:
-    - ["that", 1]
-    - ["to the [ones] making", 2, 3]
+    - ["because", [1, because]]
+    - ["to the [ones] doing", 2, [3, do]]
     - ["the works", 4, 5]
     - ["they will give", 6]
     - ["it.", 7]
@@ -345,7 +347,7 @@
     - ["in", 10]
     - ["him/it", 11]
     - ["the house", 12, 13]
-    - ["of [the] Lord.", 14]
+    - ["of [the] lord.", 14]
 
 - verse: 15
   status: draft
@@ -360,7 +362,7 @@
     - ["their", 12]
     - ["hands", 11]
     - ["to give", 13]
-    - ["to the [ones] making", 14, 15]
+    - ["to the [ones] doing", 14, [15, do]]
     - ["the works,", 16, 17]
     - ["because", [18, because]]
     - ["in", 19]
@@ -382,9 +384,9 @@
     - ["was carried in", [9, with-relative], [10, carry-in, "εἰσφέρω"]]
     - ["in", 11]
     - ["house", 12]
-    - ["of [the] Lord,", 13]
+    - ["of [the] lord,", 13]
     - ["to the priests", 14, 15]
-    - ["it came to be.", 16]
+    - ["came to be.", 16]
 
 - verse: 17
   status: draft
@@ -399,8 +401,9 @@
     - ["upon", 8]
     - ["Geth,", [9, name, "Γέθ"]]
     - ["and", 10]
-    - ["overtook first", [11, overtake-first, "προκαταλαμβάνω"]]
-    - ["her.", 12]
+    - ["overtook", [11, overtake-first, "προκαταλαμβάνω"]]
+    - ["it", 12]
+    - ["first.", {cont: 11}]
     - ["And", 13]
     - ["Hazael", [15, name, "Ἁζαήλ"]]
     - ["appointed", [14, appoint, "τάσσω"]]
@@ -442,7 +445,7 @@
     - ["in", 32]
     - ["treasures", [33, treasure, "θησαυρός"]]
     - ["of house", 34]
-    - ["of [the] Lord", 35]
+    - ["of [the] lord", 35]
     - ["and", 36]
     - ["of house", 37]
     - ["of the king,", 38, 39]
@@ -466,7 +469,7 @@
     - ["and", 7]
     - ["all", 8]
     - ["as many as", 9]
-    - ["he/she/it made,", 10]
+    - ["he/she/it did,", [10, do]]
     - ["[are]"]
     - ["not", 11]
     - ["behold", [12, behold]]

@@ -16,8 +16,8 @@
     - ["and", 9]
     - ["we wept", [10, weep, "κλαίω"]]
     - ["in", 11]
-    - ["our", [12, infinitive], 14]
-    - ["remembering", 13]
+    - ["our", 14]
+    - ["remembering", [12, infinitive], 13]
     - ["of Seion;", [15, unrendered], [16, name, "Σειών"]]
 
 - verse: 2
@@ -26,7 +26,7 @@
     - ["upon", 1]
     - ["the willows", 2, [3, willow, "ἰτέα"]]
     - ["in [the] midst", 4, [5, midst]]
-    - ["of her", 6]
+    - ["of her/it", 6]
     - ["we hanged", [7, hang, "κρεμάννυμι"]]
     - ["our", 10]
     - ["instruments.", [8, absorbed], [9, instrument, "ὄργανον"]]
@@ -58,7 +58,7 @@
     - ["How", 1]
     - ["shall we sing", [2, sing, "ᾄδω"]]
     - ["the song", 3, 4]
-    - ["of [the] Lord", 5]
+    - ["of [the] lord", 5]
     - ["upon", 6]
     - ["foreign", [8, foreign, "ἀλλότριος"]]
     - ["earth?", 7]
@@ -100,8 +100,8 @@
   status: draft
   literal:
     - ["Remember,", 1]
-    - ["Lord,", 2]
-    - ["of the sons", 3, 4]
+    - ["lord,", 2]
+    - ["the sons", 3, 4]
     - ["of Edom", [5, name, "Ἐδώμ"]]
     - ["the day", 6, 7]
     - ["of Ierousalem,", [8, name, "Ἰερουσαλήμ"]]

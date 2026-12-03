@@ -16,16 +16,16 @@
     - ["to me,", 10]
     - ["Into", 11]
     - ["house", 12]
-    - ["of [the] Lord", 13]
+    - ["of [the] lord", 13]
     - ["we will go;", 14]
 
 - verse: 2
   status: draft
   literal:
-    - ["having stood", 1]
     - ["our", 5]
     - ["feet", [3, absorbed], 4]
     - ["were", 2]
+    - ["having stood", 1]
     - ["in", 6]
     - ["the courts", 7, [8, court, "αὐλή"]]
     - ["of Ierousalem.", [9, name, "Ἰερουσαλήμ"]]
@@ -40,8 +40,7 @@
     - ["of which", 5]
     - ["its", 8]
     - ["sharing", [6, absorbed], 7]
-    - ["upon", 9]
-    - ["the same.", 10, [11, same]]
+    - ["upon the same.", 9, 10, [11, same]]
 
 - verse: 4
   status: draft
@@ -49,13 +48,13 @@
     - ["For", 2]
     - ["there", 1]
     - ["the tribes", 4, 5]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["went up,", 3]
     - ["witness", 7]
     - ["of Israel,", [8, unrendered], 9]
-    - ["of acknowledging", [10, infinitive], [11, acknowledge, "ἐξομολογέω"]]
+    - ["to acknowledge", [10, infinitive], [11, acknowledge, "ἐξομολογέω"]]
     - ["the name", 12, 13]
-    - ["of [the] Lord;", 14]
+    - ["of [the] lord;", 14]
 
 - verse: 5
   status: draft
@@ -121,6 +120,6 @@
   literal:
     - ["on account of", 1]
     - ["the house", 2, 3]
-    - ["of the Lord our God", 4, 5, 6, 7]
+    - ["of the lord our God", 4, 5, 6, 7]
     - ["I sought out", [8, seek-out, "ἐκζητέω"]]
     - ["to you.", 9]

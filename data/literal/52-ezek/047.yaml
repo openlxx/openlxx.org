@@ -52,8 +52,9 @@
     - ["to", [9, attributive], [10, to]]
     - ["north,", [11, north, "βορρᾶς"]]
     - ["and", 12]
-    - ["led about", [13, lead-about, "περιάγω"]]
+    - ["led", [13, lead-about, "περιάγω"]]
     - ["me", 14]
+    - ["about", {cont: 13}]
     - ["the way", 15, 16]
     - ["outside", 17]
     - ["to", [18, to]]
@@ -218,7 +219,7 @@
     - ["and", 19]
     - ["will be", 20]
     - ["there", 21]
-    - ["many", 23]
+    - ["much", 23]
     - ["fish", [22, fish, "ἰχθύς"]]
     - ["exceedingly,", 24]
     - ["because", [25, because]]
@@ -237,7 +238,7 @@
     - ["the river", 40, 41]
     - ["come", 39]
     - ["there,", 42]
-    - ["he/she/it will live.", 43]
+    - ["will live.", 43]
 
 - verse: 10
   status: draft
@@ -263,7 +264,7 @@
     - ["the fish", 20, 21]
     - ["of the great", 22, [24, attributive], 25]
     - ["sea,", 23]
-    - ["many", 27]
+    - ["much", 27]
     - ["multitude", 26]
     - ["exceedingly.", 28]
 
@@ -335,9 +336,7 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["[the]"]
-    - ["Lord", 3]
-    - ["God", 4]
+    - ["[the] lord God", 3, 4]
     - ["says,", 2]
     - ["These", 5]
     - ["borders", 6]
@@ -365,7 +364,7 @@
     - ["I lifted", [11, lift, "αἴρω"]]
     - ["my", 14]
     - ["hand", [12, absorbed], 13]
-    - ["of giving", [15, infinitive], 16]
+    - ["to give", [15, infinitive], 16]
     - ["to their", 19]
     - ["fathers,", [17, absorbed], 18]
     - ["and", 20]
@@ -383,6 +382,7 @@
     - ["these", 2]
     - ["borders", [3, absorbed], 4]
     - ["of the earth", 5, 6]
+    - ["[are]"]
     - ["to", [7, attributive], [8, to]]
     - ["north;", [9, north, "βορρᾶς"]]
     - ["from", 10]
@@ -421,6 +421,7 @@
   literal:
     - ["These", 1]
     - ["borders", [2, absorbed], 3]
+    - ["[are]"]
     - ["from", 4]
     - ["the sea;", 5, 6]
     - ["from", 7]
@@ -570,7 +571,5 @@
     - ["you will give", [13, give, "δίδωμι"]]
     - ["inheritance", 14]
     - ["to them,", 15]
-    - ["[the]"]
-    - ["Lord", 17]
-    - ["God", 18]
+    - ["[the] lord God", 17, 18]
     - ["says.", 16]

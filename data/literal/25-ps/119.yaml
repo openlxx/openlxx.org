@@ -11,10 +11,10 @@
     - ["of the steps.", 2, 3]
     - ["To", [4, to]]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["in", 6]
-    - ["my", [7, infinitive], 9]
-    - ["being afflicted", 8]
+    - ["my", 9]
+    - ["being afflicted", [7, infinitive], 8]
     - ["I shouted,", 10]
     - ["and", 11]
     - ["he/she/it hearkened", [12, hearken, "εἰσακούω"]]
@@ -63,7 +63,7 @@
   status: draft
   literal:
     - ["Alas", [1, alas, "οἴμοι"]]
-    - ["that", 2]
+    - ["because", [2, because]]
     - ["my", 5]
     - ["alien residence", [3, absorbed], 4]
     - ["was lengthened,", [6, lengthen, "μακρύνω"]]

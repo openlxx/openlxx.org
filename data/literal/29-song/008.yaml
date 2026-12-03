@@ -29,8 +29,9 @@
 - verse: 2
   status: draft
   literal:
-    - ["I will take along", 1]
-    - ["you,", 2]
+    - ["I will take", 1]
+    - ["you", 2]
+    - ["along,", {cont: 1}]
     - ["I will bring", [3, bring-in, "εἰσάγω"]]
     - ["you", 4]
     - ["in", {cont: 3}]
@@ -166,14 +167,15 @@
     - ["If", [13, if]]
     - ["man", 15]
     - ["give", 14]
-    - ["every", [17, every]]
+    - ["all", 17]
     - ["his", 19]
     - ["livelihood", [16, absorbed], 18]
     - ["in", 20]
     - ["the love,", 21, 22]
     - ["with contempt", [23, contempt, "ἐξουδένωσις"]]
-    - ["they will set at naught", [24, set-at-naught, "ἐξουδενόω"]]
-    - ["him.", 25]
+    - ["they will set", [24, set-at-naught, "ἐξουδενόω"]]
+    - ["him", 25]
+    - ["at naught.", {cont: 24}]
 
 - verse: 8
   status: draft

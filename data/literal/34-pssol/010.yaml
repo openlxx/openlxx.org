@@ -11,9 +11,10 @@
     - ["hymns", 2]
     - ["to Salomon.", [3, unrendered], [4, name, "Σαλωμών"]]
     - ["Happy", 5]
+    - ["[is]"]
     - ["man", 6]
     - ["whom", 7]
-    - ["the Lord", 8, 9]
+    - ["the lord", 8, 9]
     - ["remembered", 10]
     - ["in", 11]
     - ["reproof,", [12, reproof, "ἐλεγμός"]]
@@ -27,8 +28,8 @@
     - ["to be cleansed", [20, cleanse, "καθαρίζω"]]
     - ["from", 21]
     - ["sin,", 22]
-    - ["of not", [23, infinitive], 24]
-    - ["multiplying.", 25]
+    - ["not", [23, infinitive], 24]
+    - ["to multiply.", 25]
 
 - verse: 2
   status: draft
@@ -42,7 +43,7 @@
     - ["for", 9]
     - ["kindhearted", 8]
     - ["[is]"]
-    - ["the Lord", 10, 11]
+    - ["the lord", 10, 11]
     - ["to the [ones] waiting", 12, [13, wait, "ὑπομένω"]]
     - ["discipline.", 14]
 
@@ -64,7 +65,8 @@
   literal:
     - ["And", 1]
     - ["the mercy", 2, 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
+    - ["[is]"]
     - ["upon", 5]
     - ["the [ones] loving", 6, 7]
     - ["him", 8]
@@ -72,7 +74,7 @@
     - ["truth,", 10]
     - ["and", 11]
     - ["[the]"]
-    - ["Lord", 13]
+    - ["lord", 13]
     - ["will remember", [12, remember, "μιμνῄσκω"]]
     - ["his", 16]
     - ["bondmen", [14, absorbed], [15, bondman, "δοῦλος"]]
@@ -90,7 +92,7 @@
     - ["of everlasting", 7]
     - ["covenant,", 6]
     - ["the testimony", 8, 9]
-    - ["of [the] Lord", 10]
+    - ["of [the] lord", 10]
     - ["[is]"]
     - ["upon", 11]
     - ["ways", 12]
@@ -106,7 +108,7 @@
     - ["devout", 3]
     - ["[is]"]
     - ["our", 5]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["in his", 7]
     - ["decisions", [6, decision, "κρίμα"]]
     - ["into", 8]
@@ -115,7 +117,7 @@
     - ["Israel", 12]
     - ["will laud", [13, laud, "αἰνέω"]]
     - ["to the name", 14, 15]
-    - ["of [the] Lord", 16]
+    - ["of [the] lord", 16]
     - ["in", 17]
     - ["gladness.", [18, gladness, "εὐφροσύνη"]]
 
@@ -153,12 +155,12 @@
     - ["of Israel", 12]
     - ["will glorify", [13, glorify, "δοξάζω"]]
     - ["the name", 14, 15]
-    - ["of [the] Lord.", 16]
+    - ["of [the] lord.", 16]
 
 - verse: 9
   status: draft
   literal:
-    - ["Of the Lord", 1, 2]
+    - ["Of the lord", 1, 2]
     - ["[is]"]
     - ["the safety", 3, 4]
     - ["upon", 5]

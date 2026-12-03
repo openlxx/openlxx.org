@@ -46,13 +46,12 @@
     - ["said", 2]
     - ["to the sons", 4, 5]
     - ["of Israel,", 6]
-    - ["Until", 7]
-    - ["what", 8]
+    - ["Until what", 7, 8]
     - ["will you faint", [9, faint, "ἐκλύω"]]
     - ["to inherit", 10]
     - ["the land", 11, [12, land]]
     - ["which", 13]
-    - ["the Lord our God", 15, 16, 17, 18]
+    - ["the lord our God", 15, 16, 17, 18]
     - ["gave?", 14]
 
 - verse: 4
@@ -109,7 +108,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["you", 1]
+    - ["you,", 1]
     - ["apportion", [3, apportion, "μερίζω"]]
     - ["the land", 4, [5, land]]
     - ["seven", 6]
@@ -124,7 +123,7 @@
     - ["to you", 15]
     - ["lot", 16]
     - ["in front of", 17]
-    - ["the Lord our God.", 18, 19, 20, 21]
+    - ["the lord our God.", 18, 19, 20, 21]
 
 - verse: 7
   status: draft
@@ -138,7 +137,7 @@
     - ["you,", 9]
     - ["for", 11]
     - ["priestly office", [10, priestly-office, "ἱερατεία"]]
-    - ["of [the] Lord", 12]
+    - ["of [the] lord", 12]
     - ["[is]"]
     - ["his", 14]
     - ["portion;", 13]
@@ -160,7 +159,7 @@
     - ["which", 33]
     - ["Moyses", 36]
     - ["the servant", 37, 38]
-    - ["of [the] Lord", 39]
+    - ["of [the] lord", 39]
     - ["gave", 34]
     - ["to them.", 35]
 
@@ -194,7 +193,7 @@
     - ["lot", 30]
     - ["in front of", 31]
     - ["[the]"]
-    - ["Lord", 32]
+    - ["lord", 32]
     - ["in", 33]
     - ["Selo.", [34, name, "Σηλώ"]]
 
@@ -235,7 +234,7 @@
     - ["Selo", [7, name, "Σηλώ"]]
     - ["in front of", 8]
     - ["[the]"]
-    - ["Lord.", 9]
+    - ["lord.", 9]
 
 - verse: 11
   status: draft
@@ -355,8 +354,8 @@
     - ["of sons", 34]
     - ["of Ioudas;", 35]
     - ["this", 36]
-    - ["the part", 38, 39]
     - ["is", 37]
+    - ["the part", 38, 39]
     - ["the [thing] to", 40, [41, to]]
     - ["sea.", 42]
 
@@ -496,7 +495,7 @@
     - ["of easts.", 7]
     - ["This", 8]
     - ["[is]"]
-    - ["inheritance", [9, absorbed], 10]
+    - ["the inheritance", 9, 10]
     - ["of sons", 11]
     - ["of Beniamin,", 12]
     - ["its", 15]
@@ -553,9 +552,8 @@
     - ["Monei", [6, name, "Μονεί"]]
     - ["and", 7]
     - ["Gabaa,", [8, name, "Γαβαά"]]
+    - ["twelve", [10, teen-phrase], [11, teen]]
     - ["cities", 9]
-    - ["ten", 10]
-    - ["two", 11]
     - ["and", 12]
     - ["their", 15]
     - ["villages;", [13, absorbed], [14, village, "κώμη"]]
@@ -614,7 +612,7 @@
     - ["villages.", [15, absorbed], [16, village, "κώμη"]]
     - ["This", 18]
     - ["[is]"]
-    - ["inheritance", [19, absorbed], 20]
+    - ["the inheritance", 19, 20]
     - ["of sons", 21]
     - ["of Beniamin", 22]
     - ["according to", 23]

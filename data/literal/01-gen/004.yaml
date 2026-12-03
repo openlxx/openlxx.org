@@ -58,7 +58,7 @@
     - ["the fruits", 8, 9]
     - ["of the earth", 10, 11]
     - ["sacrifice", 12]
-    - ["to the Lord;", 13, 14]
+    - ["to the lord;", 13, 14]
 
 - verse: 4
   status: draft
@@ -109,7 +109,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Lord God", 3, 4, 5]
+    - ["the lord God", 3, 4, 5]
     - ["said", 2]
     - ["to Kain,", [6, unrendered], 7]
     - ["Why", [8, why-phrase], [9, why]]
@@ -125,14 +125,13 @@
 - verse: 7
   status: draft
   literal:
-    - ["Not", 1]
-    - ["if", [2, if]]
+    - ["If", [2, if]]
     - ["rightly", 3]
     - ["you offer,", [4, offer, "προσφέρω"]]
     - ["but", 6]
     - ["rightly", 5]
     - ["you do not divide,", 7, [8, divide, "διαιρέω"]]
-    - ["you sinned?", 9]
+    - ["did you not sin?", 1, 9]
     - ["Be still;", [10, be-still, "ἡσυχάζω"]]
     - ["to", [11, to]]
     - ["you", 12]
@@ -159,8 +158,8 @@
     - ["And", 13]
     - ["it came to be", 14]
     - ["in", 15]
-    - ["their", [16, infinitive], 18]
-    - ["being", 17]
+    - ["their", 18]
+    - ["being", [16, infinitive], 17]
     - ["in", 19]
     - ["the plain", 20, [21, plain, "πεδίον"]]
     - ["and", 22]
@@ -261,7 +260,7 @@
     - ["Kain", 3]
     - ["said", 2]
     - ["to", [4, to]]
-    - ["the Lord,", 5, 6]
+    - ["the lord,", 5, 6]
     - ["Greater", 7]
     - ["my", 10]
     - ["charge", [8, absorbed], 9]
@@ -302,7 +301,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Lord God", 4, 5, 6]
+    - ["the lord God", 4, 5, 6]
     - ["said", 2]
     - ["to him/it,", 3]
     - ["Not", 7]
@@ -314,7 +313,7 @@
     - ["being avenged", [14, avenge, "ἐκδικέω"]]
     - ["will undo.", [15, undo, "παραλύω"]]
     - ["And", 16]
-    - ["the Lord God", 18, 19, 20]
+    - ["the lord God", 18, 19, 20]
     - ["put", 17]
     - ["sign", 21]
     - ["to Kain", [22, unrendered], 23]
@@ -430,6 +429,7 @@
     - ["name", 2]
     - ["to his", 5]
     - ["brother", [3, absorbed], 4]
+    - ["[was]"]
     - ["Ioubal;", [6, name, "Ἰουβάλ"]]
     - ["this", 7]
     - ["was", 8]
@@ -479,7 +479,7 @@
     - ["give ear", 16]
     - ["my", 17]
     - ["words;", [18, absorbed], 19]
-    - ["that", 20]
+    - ["because", [20, because]]
     - ["man", 21]
     - ["I killed", [22, kill, "ἀποκτείνω"]]
     - ["into", 23]
@@ -494,7 +494,7 @@
 - verse: 24
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["seven times", 2]
     - ["he/she/it has been avenged", [3, avenge, "ἐκδικέω"]]
     - ["out of", 4]
@@ -552,4 +552,4 @@
     - ["hoped", [13, hope, "ἐλπίζω"]]
     - ["to call upon", 14]
     - ["the name", 15, 16]
-    - ["of the Lord God.", 17, 18, 19]
+    - ["of the lord God.", 17, 18, 19]

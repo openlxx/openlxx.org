@@ -13,7 +13,7 @@
     - ["of Zacharias.", 4]
     - ["Praise,", [5, praise, "ἐπαινέω"]]
     - ["Ierousalem,", [6, name, "Ἰερουσαλήμ"]]
-    - ["the Lord,", 7, 8]
+    - ["the lord,", 7, 8]
     - ["laud", [9, laud, "αἰνέω"]]
     - ["your", 12]
     - ["God,", [10, absorbed], 11]
@@ -43,8 +43,9 @@
     - ["and", 7]
     - ["fat", [8, fat, "στέαρ"]]
     - ["of wheat", [9, wheat, "πυρός"]]
-    - ["filling full", 10]
-    - ["you;", 11]
+    - ["filling", 10]
+    - ["you", 11]
+    - ["full;", {cont: 10}]
 
 - verse: 4
   status: draft

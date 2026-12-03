@@ -59,7 +59,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you", 2]
+    - ["you,", 2]
     - ["take", 3]
     - ["to yourself", 4]
     - ["iron", [6, iron, "σιδηροῦς"]]
@@ -89,8 +89,8 @@
     - ["it", 33]
     - ["up;", {cont: 32}]
     - ["sign", 34]
-    - ["this", 36]
     - ["is", 35]
+    - ["this", 36]
     - ["to the sons", 37, 38]
     - ["of Israel.", 39]
 
@@ -222,7 +222,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you", 2]
+    - ["you,", 2]
     - ["take", 3]
     - ["to yourself", 4]
     - ["wheat", [5, wheat, "πυρός"]]
@@ -242,8 +242,8 @@
     - ["in", {cont: 17}]
     - ["into", 19]
     - ["one", 21]
-    - ["vessel", [20, vessel, "ἄγγος"]]
-    - ["earthen,", [22, earthen, "ὀστράκινος"]]
+    - ["earthen", [22, earthen, "ὀστράκινος"]]
+    - ["vessel,", [20, vessel, "ἄγγος"]]
     - ["and", 23]
     - ["you will make", 24]
     - ["them", 25]
@@ -306,8 +306,8 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["ash-cake", [2, ash-cake, "ἐγκρυφίας"]]
     - ["barley", [3, barley, "κρίθινος"]]
+    - ["ash-cake", [2, ash-cake, "ἐγκρυφίας"]]
     - ["you will eat", 4]
     - ["them,", 5]
     - ["in", 6]
@@ -327,7 +327,7 @@
     - ["and", 1]
     - ["you will say,", [2, say, "λέγω"]]
     - ["These", 3]
-    - ["the Lord God", 5, 6, 7]
+    - ["the lord God", 5, 6, 7]
     - ["of Israel", 8]
     - ["says,", 4]
     - ["So", 9]
@@ -344,7 +344,7 @@
     - ["And", 1]
     - ["I said,", 2]
     - ["By no means,", 3]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["God", 5]
     - ["of Israel;", [6, unrendered], 7]
     - ["if", 8]
@@ -431,8 +431,8 @@
   status: draft
   literal:
     - ["in order that", 1]
-    - ["destitute", [2, destitute, "ἐνδεής"]]
     - ["they may come to be", 3]
+    - ["destitute", [2, destitute, "ἐνδεής"]]
     - ["of bread", 4]
     - ["and", 5]
     - ["of water;", 6]

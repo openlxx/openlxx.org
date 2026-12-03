@@ -11,8 +11,8 @@
     - ["to Dauid.", [2, unrendered], 3]
     - ["Guard", 4]
     - ["me,", 5]
-    - ["Lord,", 6]
-    - ["that", 7]
+    - ["lord,", 6]
+    - ["because", [7, because]]
     - ["upon", 8]
     - ["you", 9]
     - ["I hoped.", [10, hope, "ἐλπίζω"]]
@@ -21,12 +21,11 @@
   status: draft
   literal:
     - ["I said", 1]
-    - ["to the Lord", 2, 3]
-    - ["you", 7]
+    - ["to the lord,", 2, 3]
+    - ["You", 7]
     - ["are", 6]
     - ["my", 5]
-    - ["[the]"]
-    - ["Lord.", 4]
+    - ["lord.", 4]
 
 - verse: 3
   status: draft
@@ -67,7 +66,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["[is]"]
     - ["the portion", 2, 3]
     - ["of my", 6]
@@ -95,14 +94,14 @@
     - ["my", 11]
     - ["inheritance", [9, absorbed], 10]
     - ["most excellent", [12, most-excellent, "κράτιστος"]]
-    - ["to me", 13]
-    - ["is.", 14]
+    - ["is", 14]
+    - ["to me.", 13]
 
 - verse: 7
   status: draft
   literal:
     - ["I will bless", 1]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["having enlightened", [4, attributive], [5, enlighten, "συνετίζω"]]
     - ["me;", 6]
     - ["but", 8]
@@ -119,12 +118,12 @@
   status: draft
   literal:
     - ["I was foreseeing", 1]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["in sight of", 4]
     - ["me", 5]
     - ["through", 6]
     - ["all,", 7]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["out of", 9]
     - ["right", 10]
     - ["of me", 11]
@@ -156,14 +155,13 @@
 - verse: 10
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["you will not forsake", 2, 3]
     - ["my", 6]
     - ["soul", [4, absorbed], 5]
     - ["into", 7]
     - ["Hades,", [8, name, "ᾅδης"]]
-    - ["not even", 9]
-    - ["you will give", 10]
+    - ["nor will you give", [9, nor], 10]
     - ["your", 13]
     - ["devout", [11, absorbed], 12]
     - ["to see", 14]

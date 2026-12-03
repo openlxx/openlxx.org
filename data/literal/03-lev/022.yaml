@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -39,8 +39,9 @@
     - ["sanctify", [25, sanctify, "ἁγιάζω"]]
     - ["to me;", 26]
     - ["I", 27]
+    - ["[am]"]
     - ["[the]"]
-    - ["Lord.", 28]
+    - ["lord.", 28]
 
 - verse: 3
   status: draft
@@ -65,7 +66,7 @@
     - ["the sons", 22, 23]
     - ["of Israel", 24]
     - ["sanctify", [21, sanctify, "ἁγιάζω"]]
-    - ["to the Lord,", 25, 26]
+    - ["to the lord,", 25, 26]
     - ["and", 27]
     - ["his", 30]
     - ["uncleanness", [28, absorbed], 29]
@@ -78,7 +79,8 @@
     - ["from", 38]
     - ["me;", 39]
     - ["I", 40]
-    - ["the Lord your God.", 41, 42, 43, 44]
+    - ["[am]"]
+    - ["the lord your God.", 41, 42, 43, 44]
 
 - verse: 4
   status: draft
@@ -134,7 +136,7 @@
     - ["he/she/it will defile", [15, defile, "μιαίνω"]]
     - ["him", 16]
     - ["according to", 17]
-    - ["every", [18, every]]
+    - ["all", 18]
     - ["his", 20]
     - ["uncleanness,", 19]
 
@@ -154,7 +156,7 @@
     - ["from", 12]
     - ["the holy,", 13, 14]
     - ["if", [15, if]]
-    - ["he/she/it do not bathe", 16, [17, bathe, "λούω"]]
+    - ["he/she/it does not bathe", 16, [17, bathe, "λούω"]]
     - ["his", 20]
     - ["body", [18, absorbed], 19]
     - ["with water", 21]
@@ -191,7 +193,7 @@
     - ["them;", 9]
     - ["I", 10]
     - ["[the]"]
-    - ["Lord.", 11]
+    - ["lord.", 11]
 
 - verse: 9
   status: draft
@@ -206,7 +208,7 @@
     - ["them", 10]
     - ["sin,", 11]
     - ["and", 12]
-    - ["die", [13, die, "ἀποθνῄσκω"]]
+    - ["may die", [13, die, "ἀποθνῄσκω"]]
     - ["because of", [14, because-of]]
     - ["it;", 15]
     - ["but", 17]
@@ -214,8 +216,8 @@
     - ["they will profane", [18, profane, "βεβηλόω"]]
     - ["them,", 19]
     - ["I", 20]
-    - ["the Lord God", 21, 22, 23]
-    - ["sanctifying", [24, attributive], 25]
+    - ["the lord God", 21, 22, 23]
+    - ["the [one] sanctifying", 24, 25]
     - ["them.", 26]
 
 - verse: 10
@@ -240,8 +242,8 @@
     - ["if", [1, if]]
     - ["priest", 3]
     - ["acquire", [4, acquire, "κτάομαι"]]
-    - ["soul", 5]
     - ["possessed", [6, possessed, "ἔγκτητος"]]
+    - ["soul", 5]
     - ["of silver,", 7]
     - ["this", 8]
     - ["will eat", 9]
@@ -339,7 +341,7 @@
     - ["which", 9]
     - ["they", 10]
     - ["remove", [11, remove, "ἀφαιρέω"]]
-    - ["to the Lord,", 12, 13]
+    - ["to the lord,", 12, 13]
 
 - verse: 16
   status: draft
@@ -351,16 +353,16 @@
     - ["lawlessness", 5]
     - ["of trespass", [6, trespass, "πλημμέλεια"]]
     - ["in", 7]
-    - ["their", [8, infinitive], 10]
-    - ["eating", 9]
+    - ["their", 10]
+    - ["eating", [8, infinitive], 9]
     - ["their", 13]
     - ["holy;", [11, absorbed], 12]
     - ["because", [14, because]]
     - ["I", 15]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord", 16]
-    - ["sanctifying", [17, attributive], 18]
+    - ["lord", 16]
+    - ["the [one] sanctifying", 17, 18]
     - ["them.", 19]
 
 - verse: 17
@@ -368,7 +370,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -409,12 +411,12 @@
     - ["his", 37]
     - ["gifts", [35, absorbed], 36]
     - ["according to", 38]
-    - ["every", [39, every]]
+    - ["all", 39]
     - ["their", 41]
     - ["confession", 40]
     - ["or", 42]
     - ["according to", 43]
-    - ["every", [44, every]]
+    - ["all", 44]
     - ["their", 46]
     - ["choosing,", 45]
     - ["as many as", 47]
@@ -451,7 +453,7 @@
     - ["in", 6]
     - ["it", 7]
     - ["they will not bring near", 8, [9, bring-near, "προσάγω"]]
-    - ["to [the] Lord,", 10]
+    - ["to [the] lord,", 10]
     - ["since", 11]
     - ["not", 12]
     - ["acceptable", 13]
@@ -468,7 +470,7 @@
     - ["offer", 5]
     - ["sacrifice", 6]
     - ["of salvation", [7, salvation, "σωτήριον"]]
-    - ["to the Lord,", 8, 9]
+    - ["to the lord,", 8, 9]
     - ["having specified", [10, specify, "διαστέλλω"]]
     - ["vow", 11]
     - ["according to", 12]
@@ -508,7 +510,7 @@
     - ["having,", 12]
     - ["they will not bring near", 13, [14, bring-near, "προσάγω"]]
     - ["these", 15]
-    - ["to the Lord,", 16, 17]
+    - ["to the lord,", 16, 17]
     - ["and", 18]
     - ["into", 19]
     - ["offering of fruit", [20, offering-of-fruit, "κάρπωσις"]]
@@ -517,7 +519,7 @@
     - ["them", 24]
     - ["upon", 25]
     - ["the altar", 26, 27]
-    - ["to the Lord.", 28, 29]
+    - ["to the lord.", 28, 29]
 
 - verse: 23
   status: draft
@@ -552,12 +554,12 @@
     - ["you will not bring", 8, [9, bring-near, "προσάγω"]]
     - ["them", 10]
     - ["near", {cont: 9}]
-    - ["to the Lord,", 11, 12]
+    - ["to the lord,", 11, 12]
     - ["and", 13]
     - ["upon", 14]
     - ["your", 17]
     - ["land", [15, absorbed], [16, land]]
-    - ["you will not make.", 18, 19]
+    - ["you will not do.", 18, [19, do]]
 
 - verse: 25
   status: draft
@@ -574,8 +576,8 @@
     - ["all", 13]
     - ["these,", 14]
     - ["because", [15, because]]
-    - ["corruptible", [16, corruptible, "φθαρτός"]]
     - ["he/she/it is", 17]
+    - ["corruptible", [16, corruptible, "φθαρτός"]]
     - ["in", 18]
     - ["them,", 19]
     - ["blemish", [20, blemish, "μῶμος"]]
@@ -589,7 +591,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -621,7 +623,7 @@
     - ["into", 24]
     - ["gifts,", 25]
     - ["fruit offering", [26, fruit-offering, "κάρπωμα"]]
-    - ["to [the] Lord.", 27]
+    - ["to [the] lord.", 27]
 
 - verse: 28
   status: draft
@@ -648,7 +650,7 @@
     - ["sacrifice", 4]
     - ["vow", 5]
     - ["of joyfulness", [6, joyfulness, "χαρμοσύνη"]]
-    - ["to [the] Lord,", 7]
+    - ["to [the] lord,", 7]
     - ["admissible", [8, admissible, "εἰσδεκτός"]]
     - ["to you", 9]
     - ["you will sacrifice", [10, sacrifice, "θύω"]]
@@ -669,7 +671,7 @@
     - ["I", 14]
     - ["am", 15]
     - ["[the]"]
-    - ["Lord.", 16]
+    - ["lord.", 16]
 
 - verse: 31
   status: draft
@@ -679,7 +681,7 @@
     - ["my", 5]
     - ["commandments", [3, absorbed], 4]
     - ["and", 6]
-    - ["you will make", 7]
+    - ["you will do", [7, do]]
     - ["them.", 8]
 
 - verse: 32
@@ -695,9 +697,10 @@
     - ["of the sons", 12, 13]
     - ["of Israel;", 14]
     - ["I", 15]
+    - ["[am]"]
     - ["[the]"]
-    - ["Lord", 16]
-    - ["sanctifying", [17, attributive], 18]
+    - ["lord", 16]
+    - ["the [one] sanctifying", 17, 18]
     - ["you,", 19]
 
 - verse: 33
@@ -714,5 +717,6 @@
     - ["your", 9]
     - ["God;", 10]
     - ["I", 11]
+    - ["[am]"]
     - ["[the]"]
-    - ["Lord.", 12]
+    - ["lord.", 12]

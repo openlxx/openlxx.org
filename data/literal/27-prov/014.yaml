@@ -23,7 +23,7 @@
     - ["The [one] going", 1, 2]
     - ["rightly", 3]
     - ["fears", [4, fear, "φοβέω"]]
-    - ["the Lord,", 5, 6]
+    - ["the lord,", 5, 6]
     - ["but", 8]
     - ["the [one] going crooked", 7, [9, go-crooked, "σκολιάζω"]]
     - ["to his", 12]
@@ -215,7 +215,7 @@
   status: draft
   literal:
     - ["Guileless", 1]
-    - ["he believes", 2]
+    - ["believes", 2]
     - ["every", [3, every]]
     - ["word,", 4]
     - ["but", 6]
@@ -234,7 +234,7 @@
     - ["bad,", 5]
     - ["but", 7]
     - ["the witless", 6, 8]
-    - ["to himself/itself", 9]
+    - ["to himself", 9]
     - ["having relied", [10, rely]]
     - ["is mixed", [11, mix, "μίγνυμι"]]
     - ["with lawless.", [12, lawless, "ἄνομος"]]
@@ -243,7 +243,7 @@
   status: draft
   literal:
     - ["Quick-tempered", [1, quick-tempered, "ὀξύθυμος"]]
-    - ["he acts", 2]
+    - ["acts", 2]
     - ["with", 3]
     - ["thoughtlessness,", [4, thoughtlessness, "ἀβουλία"]]
     - ["but", 6]
@@ -377,7 +377,7 @@
   literal:
     - ["In", 1]
     - ["fear", 2]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["[is]"]
     - ["hope", 4]
     - ["of strength,", 5]
@@ -391,12 +391,12 @@
   status: draft
   literal:
     - ["Ordinance", [1, ordinance, "πρόσταγμα"]]
-    - ["of [the] Lord", 2]
+    - ["of [the] lord", 2]
     - ["[is]"]
     - ["spring", 3]
     - ["of life,", 4]
     - ["but", 6]
-    - ["he/she/it makes", 5]
+    - ["he/she/it does", [5, do]]
     - ["to turn aside", [7, turn-aside, "ἐκκλίνω"]]
     - ["out of", 8]
     - ["trap", 9]
@@ -482,8 +482,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["heart", 2]
     - ["good", 3]
+    - ["heart", 2]
     - ["of man", 4]
     - ["[is]"]
     - ["wisdom,", 5]

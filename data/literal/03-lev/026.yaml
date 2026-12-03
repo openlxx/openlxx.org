@@ -28,7 +28,7 @@
     - ["him/it;", 21]
     - ["I", 22]
     - ["am", 23]
-    - ["the Lord your God.", 24, 25, 26, 27]
+    - ["the lord your God.", 24, 25, 26, 27]
 
 - verse: 2
   status: draft
@@ -45,7 +45,7 @@
     - ["I", 11]
     - ["am", 12]
     - ["[the]"]
-    - ["Lord.", 13]
+    - ["lord.", 13]
 
 - verse: 3
   status: draft
@@ -59,7 +59,7 @@
     - ["commandments", [7, absorbed], 8]
     - ["you guard", [10, guard, "φυλάσσω"]]
     - ["and", 11]
-    - ["you make", 12]
+    - ["you do", [12, do]]
     - ["them,", 13]
 
 - verse: 4
@@ -248,7 +248,7 @@
   literal:
     - ["I", 1]
     - ["am", 2]
-    - ["the Lord your God", 3, 4, 5, 6]
+    - ["the lord your God", 3, 4, 5, 6]
     - ["having brought", [7, attributive], 8]
     - ["you", 9]
     - ["out", {cont: 8}]
@@ -277,10 +277,10 @@
     - ["you do not obey", 3, [4, obey, "ὑπακούω"]]
     - ["me,", 5]
     - ["nor", 6]
-    - ["make", 7]
+    - ["do", [7, do]]
+    - ["these", 11]
     - ["my", 10]
-    - ["ordinances", [8, absorbed], [9, ordinance, "πρόσταγμα"]]
-    - ["these,", 11]
+    - ["ordinances,", [8, absorbed], [9, ordinance, "πρόσταγμα"]]
 
 - verse: 15
   status: draft
@@ -297,7 +297,7 @@
     - ["so as", 12]
     - ["you", 13]
     - ["not", 14]
-    - ["to make", 15]
+    - ["to do", [15, do]]
     - ["all", 16]
     - ["my", 19]
     - ["commandments,", [17, absorbed], 18]
@@ -311,7 +311,7 @@
   literal:
     - ["and", 1]
     - ["I", 2]
-    - ["will make", 3]
+    - ["will do", [3, do]]
     - ["so", 4]
     - ["to you,", 5]
     - ["and", 6]
@@ -442,8 +442,8 @@
     - ["me,", 11]
     - ["I will add", [12, add, "προστίθημι"]]
     - ["to you", 13]
-    - ["plagues", 14]
     - ["seven", 15]
+    - ["plagues", 14]
     - ["according to", 16]
     - ["your", 19]
     - ["sins;", [17, absorbed], 18]
@@ -838,13 +838,13 @@
     - ["the sins", 7, 8]
     - ["of their", 11]
     - ["fathers,", [9, absorbed], 10]
-    - ["that", 12]
+    - ["because", [12, because]]
     - ["they transgressed", [13, transgress, "παραβαίνω"]]
     - ["and", 14]
     - ["overlooked", [15, overlook, "ὑπεροράω"]]
     - ["me,", 16]
     - ["and", 17]
-    - ["that", 18]
+    - ["because", [18, because]]
     - ["they went", 19]
     - ["in front of", 20]
     - ["me", 21]
@@ -912,8 +912,8 @@
     - ["its", 13]
     - ["sabbaths", [11, absorbed], 12]
     - ["in", 14]
-    - ["its", [15, infinitive], 17]
-    - ["being laid waste", [16, lay-waste, "ἐρημόω"]]
+    - ["its", 17]
+    - ["being laid waste", [15, infinitive], [16, lay-waste, "ἐρημόω"]]
     - ["because of", [18, because-of]]
     - ["them,", 19]
     - ["and", 20]
@@ -944,10 +944,9 @@
     - ["the land", 7, [8, land]]
     - ["of their", 11]
     - ["enemies", [9, absorbed], 10]
-    - ["I did not overlook", 12, [13, overlook, "ὑπεροράω"]]
+    - ["I overlooked", [12, unrendered], [13, overlook, "ὑπεροράω"]]
     - ["them,", 14]
-    - ["not even", 15]
-    - ["I was vexed", 16]
+    - ["nor was I vexed", [15, nor], 16]
     - ["with them", 17]
     - ["so as", 18]
     - ["to utterly consume", [19, utterly-consume, "ἐξαναλίσκω"]]
@@ -960,7 +959,7 @@
     - ["because", [29, because]]
     - ["I", 30]
     - ["am", 31]
-    - ["the Lord their God.", 32, 33, 34, 35]
+    - ["the lord their God.", 32, 33, 34, 35]
 
 - verse: 45
   status: draft
@@ -982,13 +981,13 @@
     - ["of slavery", [16, slavery, "δουλεία"]]
     - ["in front of", 17]
     - ["the nations,", 18, 19]
-    - ["of being", [20, infinitive], 21]
+    - ["to be", [20, infinitive], 21]
     - ["their", 22]
     - ["God;", 23]
     - ["I", 24]
     - ["am", 25]
     - ["[the]"]
-    - ["Lord.", 26]
+    - ["lord.", 26]
 
 - verse: 46
   status: draft
@@ -1003,7 +1002,7 @@
     - ["the law", 10, 11]
     - ["which", 12]
     - ["[the]"]
-    - ["Lord", 14]
+    - ["lord", 14]
     - ["gave", 13]
     - ["between", 15, 16]
     - ["him", 17]

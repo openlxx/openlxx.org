@@ -40,7 +40,7 @@
     - ["their", 3]
     - ["little children", [4, absorbed], 5]
     - ["outside", 6]
-    - ["of fear?", 7]
+    - ["fear?", 7]
     - ["Their", 9]
     - ["pangs", 8]
     - ["you will send out?", [10, send-out, "ἐξαποστέλλω"]]
@@ -70,7 +70,7 @@
     - ["wild", 7]
     - ["free,", [8, free, "ἐλεύθερος"]]
     - ["but", 10]
-    - ["his/its", 11]
+    - ["his", 11]
     - ["bonds", [9, bond]]
     - ["who", 12]
     - ["untied?", 13]
@@ -150,8 +150,8 @@
     - ["you have relied", [1, rely]]
     - ["upon", 3]
     - ["him/it,", 4]
-    - ["that", 5]
-    - ["many", 6]
+    - ["because", [5, because]]
+    - ["much", 6]
     - ["[is]"]
     - ["his/its", 8]
     - ["strength,", 7]
@@ -189,7 +189,7 @@
 - verse: 14
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["he/she/it will let go", [2, let-go]]
     - ["into", 3]
     - ["earth", 4]
@@ -231,7 +231,7 @@
 - verse: 17
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["God", [4, unrendered], 5]
     - ["silenced", [2, silence, "κατασιωπάω"]]
     - ["to her", 3]
@@ -336,7 +336,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["of trumpet", 1]
+    - ["trumpet", 1]
     - ["signifying", [3, signify, "σημαίνω"]]
     - ["he/she/it says,", 4]
     - ["Well done;", 5]

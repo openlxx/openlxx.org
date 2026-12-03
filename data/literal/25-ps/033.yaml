@@ -24,7 +24,7 @@
   status: draft
   literal:
     - ["I will bless", 1]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["in", 4]
     - ["every", [5, every]]
     - ["season,", 6]
@@ -41,7 +41,7 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["my", 7]
     - ["soul", [5, absorbed], 6]
     - ["will be praised;", [4, praise, "ἐπαινέω"]]
@@ -55,21 +55,20 @@
   status: draft
   literal:
     - ["Magnify", [1, magnify, "μεγαλύνω"]]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["with", 4]
     - ["me,", 5]
     - ["and", 6]
     - ["let us raise high", [7, raise-high, "ὑψόω"]]
     - ["his", 10]
     - ["name", [8, absorbed], 9]
-    - ["upon", 11]
-    - ["the same.", 12, [13, same]]
+    - ["upon the same.", 11, 12, [13, same]]
 
 - verse: 5
   status: draft
   literal:
     - ["I sought out", [1, seek-out, "ἐκζητέω"]]
-    - ["the Lord,", 2, 3]
+    - ["the lord,", 2, 3]
     - ["and", 4]
     - ["he/she/it listened to", [5, listen-to, "ἐπακούω"]]
     - ["me", 6]
@@ -101,7 +100,7 @@
     - ["poor", [2, absorbed], 3]
     - ["shouted,", [4, shout, "κράζω"]]
     - ["and", 5]
-    - ["the Lord", 6, 7]
+    - ["the lord", 6, 7]
     - ["hearkened", [8, hearken, "εἰσακούω"]]
     - ["to him", 9]
     - ["and", 10]
@@ -116,10 +115,10 @@
   status: draft
   literal:
     - ["Angel", 2]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["will pitch camp", [1, pitch-camp, "παρεμβάλλω"]]
     - ["round about", 4]
-    - ["of the [ones] fearing", 5, [6, fear, "φοβέω"]]
+    - ["the [ones] fearing", 5, [6, fear, "φοβέω"]]
     - ["him", 7]
     - ["and", 8]
     - ["will deliver", 9]
@@ -134,8 +133,9 @@
     - ["that", 4]
     - ["kindhearted", 5]
     - ["[is]"]
-    - ["the Lord;", 6, 7]
+    - ["the lord;", 6, 7]
     - ["happy", 8]
+    - ["[is]"]
     - ["man", 9]
     - ["who", 10]
     - ["hopes", 11]
@@ -146,11 +146,11 @@
   status: draft
   literal:
     - ["Fear", 1]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["all", 4]
     - ["his", 7]
     - ["holy,", [5, absorbed], 6]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["deficiency", 11]
     - ["is not", 9, 10]
     - ["to the [ones] fearing", 12, 13]
@@ -165,7 +165,7 @@
     - ["hungered,", 4]
     - ["but", 6]
     - ["the [ones] seeking out", 5, [7, seek-out, "ἐκζητέω"]]
-    - ["the Lord", 8, 9]
+    - ["the lord", 8, 9]
     - ["will not be short", 10, [11, be-short, "ἐλαττόω"]]
     - ["of any", [12, any]]
     - ["good.", 13]
@@ -179,7 +179,7 @@
     - ["hear", 3]
     - ["me,", 4]
     - ["fear", 5]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["I will teach", [7, teach, "διδάσκω"]]
     - ["you.", 8]
 
@@ -206,8 +206,8 @@
     - ["bad,", 6]
     - ["and", 7]
     - ["lips", 8]
-    - ["of not", [9, infinitive], 10]
-    - ["speaking", 11]
+    - ["not", [9, infinitive], 10]
+    - ["to speak", 11]
     - ["deceit;", 12]
 
 - verse: 15
@@ -217,7 +217,7 @@
     - ["from", 2]
     - ["bad", 3]
     - ["and", 4]
-    - ["make", 5]
+    - ["do", [5, do]]
     - ["good,", 6]
     - ["seek", 7]
     - ["peace", 8]
@@ -228,9 +228,9 @@
 - verse: 16
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["eyes", 2]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["[are]"]
     - ["upon", 4]
     - ["righteous,", 5]
@@ -246,7 +246,7 @@
   literal:
     - ["but", 2]
     - ["face", 1]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["[is]"]
     - ["upon", 4]
     - ["[ones]"]
@@ -264,7 +264,7 @@
     - ["The righteous", 2, 3]
     - ["shouted,", [1, shout, "κράζω"]]
     - ["and", 4]
-    - ["the Lord", 5, 6]
+    - ["the lord", 5, 6]
     - ["hearkened", [7, hearken, "εἰσακούω"]]
     - ["to them", 8]
     - ["and", 9]
@@ -281,7 +281,7 @@
     - ["Near", 1]
     - ["[is]"]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["to the [ones] crushed", 3, [4, crush, "συντρίβω"]]
     - ["the heart,", 5, 6]
     - ["and", 7]
@@ -307,7 +307,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["guards", [2, guard, "φυλάσσω"]]
     - ["all", 3]
     - ["their", 6]
@@ -333,7 +333,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["will redeem", [1, redeem, "λυτρόω"]]
     - ["souls", 3]
     - ["of his", 5]

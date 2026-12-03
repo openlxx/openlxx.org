@@ -2,7 +2,7 @@
 // (an unknown form, a lemma not in the concordance, a sense it lacks, an
 // article that does not agree) and warnings (an ambiguous New Testament
 // reading, a καί-joined verb after another person, an unsure subject or
-// person, κύριος, pronouns left open ...), and the normalization `compare`
+// person, pronouns left open ...), and the normalization `compare`
 // uses (see ./literal.ts for how the generator is split). A suggested
 // override is printed as the YAML entry to paste. Function names are the
 // Guile names in camelCase.
@@ -11,7 +11,7 @@ import { stringDowncase } from "./guile.js";
 import { type F, parseTag, tagField } from "./literal-english.js";
 import { type Env, formKey, senseOf } from "./literal-data.js";
 import { analyzeVerse, roleUnits, verseUnits } from "./literal-analyze.js";
-import { orderSpan, splitSpans } from "./literal-render.js";
+import { orderSpan, renderVerse, splitSpans } from "./literal-render.js";
 import {
   agree,
   caseOf,
@@ -203,12 +203,6 @@ export function verseWarnings(
         `first singular or third plural, nothing in the sentence decides: the first form row is used; check it, else override: - {word: "${a}", tag: "...", why: "..."}`
     ),
     ...flagged(
-      "kyrios-check",
-      "kyrios-check",
-      (a) =>
-        `rendered "Lord" (God); lower case without the article, vocative, plural or with a possessor: confirm God is meant, else for a human lord override: - {word: "${a}", sense: master, why: "..."}`
-    ),
-    ...flagged(
       "inf-subject-by-rule",
       "inf-subject-by-rule",
       (a) =>
@@ -218,6 +212,42 @@ export function verseWarnings(
       ? [["mostly-overrides", ref, "", `${nOver} of ${words.length} words overridden`] as Finding]
       : []),
   ];
+}
+
+/**
+ * A word override's supplied words (`before:`, `after:`) the rendering
+ * dropped: on a word that merges into another (a negation, a phrase) only
+ * the segment's head keeps them. Compared without case, by count.
+ */
+export function droppedSupplied(
+  env: Env,
+  ref: string,
+  words: WordRow[],
+  prevWords: WordRow[] = []
+): Finding[] {
+  const supplied = words.flatMap((w): [WordRow, string][] => {
+    const o = env.overrides.get(at(ref, w.n));
+    return o ? [o.before, o.after].flatMap((t) => (t ? [[w, t] as [WordRow, string]] : [])) : [];
+  });
+  if (supplied.length === 0) return [];
+  const text = stringDowncase(
+    renderVerse(env, ref, words, true, prevWords)[0]
+      .map((sg) => sg[0])
+      .join(" ")
+  );
+  const count = (t: string) => text.split(stringDowncase(t)).length - 1;
+  return supplied.flatMap(([w, t]): Finding[] =>
+    count(t) < supplied.filter(([, t2]) => t2 === t).length
+      ? [
+          [
+            "supplied-dropped",
+            at(ref, w.n),
+            w.text,
+            `${JSON.stringify(t)} from this word's override is not in the verse: the word merged into another segment; put it on that segment's first word (npm run gsb:literal -- explain ${ref})`,
+          ],
+        ]
+      : []
+  );
 }
 
 /** `verse-problems`: problems with the analyses behind one verse. */

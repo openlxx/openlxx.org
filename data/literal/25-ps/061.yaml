@@ -32,8 +32,9 @@
   status: draft
   literal:
     - ["For", 2]
-    - ["and", 1]
+    - ["also", [1, also]]
     - ["he", 3]
+    - ["[is]"]
     - ["my", 6]
     - ["God", [4, absorbed], 5]
     - ["and", 7]
@@ -100,6 +101,7 @@
   literal:
     - ["Because", [1, because]]
     - ["he", 2]
+    - ["[is]"]
     - ["my", 4]
     - ["God", 3]
     - ["and", 5]
@@ -125,6 +127,7 @@
     - ["and", 16]
     - ["my", 19]
     - ["hope", [17, absorbed], 18]
+    - ["[is]"]
     - ["upon", 20]
     - ["God.", [21, unrendered], 22]
 
@@ -159,12 +162,12 @@
     - ["of the humans", 10, 11]
     - ["in", 12]
     - ["scales", [13, scale, "ζυγός"]]
-    - ["of wronging,", [14, infinitive], 15]
+    - ["to wrong,", [14, infinitive], 15]
     - ["they", 16]
+    - ["[are]"]
     - ["out of", 17]
     - ["vanity", 18]
-    - ["upon", 19]
-    - ["the same.", 20, [21, same]]
+    - ["upon the same.", 19, 20, [21, same]]
 
 - verse: 11
   status: draft
@@ -200,7 +203,7 @@
   literal:
     - ["and", 1]
     - ["of you,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["the mercy,", 4, 5]
     - ["that", 6]
     - ["you", 7]

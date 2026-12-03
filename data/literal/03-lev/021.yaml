@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -36,7 +36,7 @@
     - ["in", 3]
     - ["the kin", 4, [5, kin, "οἰκεῖος"]]
     - ["near", [6, attributive], [7, near, "ἐγγύς"]]
-    - ["of them,", 8]
+    - ["them,", 8]
     - ["upon", 9]
     - ["father", 10]
     - ["and", 11]
@@ -98,8 +98,8 @@
 - verse: 6
   status: draft
   literal:
-    - ["Holy", 1]
-    - ["they will be", 2]
+    - ["They will be", 2]
+    - ["holy", 1]
     - ["to their", 5]
     - ["God,", [3, absorbed], 4]
     - ["and", 6]
@@ -109,7 +109,7 @@
     - ["God;", [11, absorbed], 12]
     - ["for", 15]
     - ["the sacrifices", 14, 16]
-    - ["of [the] Lord", 17]
+    - ["of [the] lord", 17]
     - ["gifts", 18]
     - ["of their", 21]
     - ["God", [19, absorbed], 20]
@@ -133,9 +133,9 @@
     - ["from", 10]
     - ["her", 12]
     - ["man.", 11]
-    - ["Holy", 13]
-    - ["he is", 14]
-    - ["to the Lord", 15, 16]
+    - ["He is", 14]
+    - ["holy", 13]
+    - ["to the lord", [15, absorbed], 16]
     - ["his", 18]
     - ["God,", 17]
 
@@ -146,20 +146,20 @@
     - ["he/she/it will sanctify", [2, sanctify, "ἁγιάζω"]]
     - ["him;", 3]
     - ["the gifts", 4, 5]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["your", 8]
     - ["God", 7]
     - ["this", 9]
     - ["offers;", 10]
-    - ["holy", 11]
-    - ["he will be,", 12]
+    - ["he will be", 12]
+    - ["holy,", 11]
     - ["because", [13, because]]
     - ["holy", 14]
     - ["I", 15]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord", 16]
-    - ["sanctifying", [17, attributive], 18]
+    - ["lord", 16]
+    - ["the [one] sanctifying", 17, 18]
     - ["them.", 19]
 
 - verse: 9
@@ -244,8 +244,9 @@
     - ["upon", 23]
     - ["him;", 24]
     - ["I", 25]
+    - ["[am]"]
     - ["[the]"]
-    - ["Lord.", 26]
+    - ["lord.", 26]
 
 - verse: 13
   status: draft
@@ -290,9 +291,10 @@
     - ["his/its", 10]
     - ["people;", [8, absorbed], 9]
     - ["I", 11]
+    - ["[am]"]
     - ["[the]"]
-    - ["Lord", 12]
-    - ["sanctifying", [13, attributive], 14]
+    - ["lord", 12]
+    - ["the [one] sanctifying", 13, 14]
     - ["him.", 15]
 
 - verse: 16
@@ -300,7 +302,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -403,7 +405,7 @@
     - ["the seed", 8, 9]
     - ["of Aaron", 10]
     - ["the priest", 11, [12, priest, "ἱερεύς"]]
-    - ["he/she/it will not approach", 13, [14, approach, "προσεγγίζω"]]
+    - ["will not approach", 13, [14, approach, "προσεγγίζω"]]
     - ["to offer", [15, infinitive], [16, offer, "προσφέρω"]]
     - ["the sacrifices", 17, 18]
     - ["to your", 21]
@@ -453,8 +455,8 @@
     - ["I", 25]
     - ["am", 26]
     - ["[the]"]
-    - ["Lord", 27]
-    - ["sanctifying", [28, attributive], 29]
+    - ["lord", 27]
+    - ["the [one] sanctifying", 28, 29]
     - ["them.", 30]
 
 - verse: 24

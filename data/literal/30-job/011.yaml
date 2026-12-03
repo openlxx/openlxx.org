@@ -64,7 +64,7 @@
   literal:
     - ["Rather", 1]
     - ["how", 2]
-    - ["the Lord", [3, unrendered], 4, 5]
+    - ["the lord", [3, unrendered], 4, 5]
     - ["would speak", 6]
     - ["to", [7, to]]
     - ["you?", 8]
@@ -84,8 +84,8 @@
     - ["power", 4]
     - ["of wisdom,", 5]
     - ["that", 6]
-    - ["double", [7, double, "διπλοῦς"]]
     - ["he will be", 8]
+    - ["double", [7, double, "διπλοῦς"]]
     - ["of the [ones] according to", 9, 10]
     - ["you;", 11]
     - ["and", 12]
@@ -98,7 +98,7 @@
     - ["turned out", [18, turn-out, "ἀποβαίνω"]]
     - ["from", 19]
     - ["[the]"]
-    - ["Lord", 20]
+    - ["lord", 20]
     - ["which", 21]
     - ["you have sinned.", [22, sin, "ἁμαρτάνω"]]
 
@@ -107,7 +107,7 @@
   literal:
     - ["Or", 1]
     - ["track", [2, track, "ἴχνος"]]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["you will find?", 4]
     - ["Or", 5]
     - ["into", 6]
@@ -115,7 +115,7 @@
     - ["you reached", [9, reach, "ἀφικνέομαι"]]
     - ["which", 10]
     - ["the Almighty", 12, 13]
-    - ["made?", 11]
+    - ["did?", [11, do]]
 
 - verse: 8
   status: draft
@@ -128,7 +128,7 @@
     - ["will you do?", [6, do]]
     - ["But", 8]
     - ["deeper", [7, deep, "βαθύς"]]
-    - ["of the [ones] in", 9, 10]
+    - ["than the [ones] in", 9, 10]
     - ["Hades;", 11]
     - ["what", 12]
     - ["do you know?", 13]
@@ -138,10 +138,10 @@
   literal:
     - ["Or", 1]
     - ["longer", [2, long, "μακρός"]]
-    - ["of measure", 3]
+    - ["than measure", 3]
     - ["of earth", 4]
     - ["or", 5]
-    - ["of width", [6, width, "εὖρος"]]
+    - ["than width", [6, width, "εὖρος"]]
     - ["of sea.", 7]
 
 - verse: 10
@@ -311,8 +311,8 @@
   literal:
     - ["But", 2]
     - ["safety", 1]
-    - ["them", 3]
-    - ["will desert;", [4, desert, "ἀπολείπω"]]
+    - ["will desert", [4, desert, "ἀπολείπω"]]
+    - ["them;", 3]
     - ["for", 6]
     - ["their", 8]
     - ["hope", [5, absorbed], 7]

@@ -51,7 +51,7 @@
   literal:
     - ["righteous", 2]
     - ["[the]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["cut up", [3, cut-up, "συγκόπτω"]]
     - ["nape", [4, nape, "αὐχήν"]]
     - ["of sinful.", 5]
@@ -67,7 +67,7 @@
     - ["Seion", [10, name, "Σειών"]]
     - ["turn back", {cont: 3}]
     - ["into", 4]
-    - ["the behind;", 5, 6]
+    - ["the [things] behind;", 5, 6]
 
 - verse: 6
   status: draft
@@ -92,8 +92,7 @@
     - ["and", 9]
     - ["his", 12]
     - ["bosom", [10, absorbed], 11]
-    - ["the [one]", 13]
-    - ["collecting", [16, collect, "συλλέγω"]]
+    - ["the [one] collecting", 13, [16, collect, "συλλέγω"]]
     - ["the sheaves;", 14, [15, sheaf, "δράγμα"]]
 
 - verse: 8
@@ -103,11 +102,11 @@
     - ["the [ones] passing along", 4, [5, pass-along, "παράγω"]]
     - ["did not say,", 2, 3]
     - ["Blessing", 6]
-    - ["of [the] Lord", 7]
+    - ["of [the] lord", 7]
     - ["upon", 8]
     - ["us,", 9]
     - ["we will bless", [10, bless, "εὐλογέω"]]
     - ["you", 11]
     - ["in", 12]
     - ["name", 13]
-    - ["of [the] Lord.", 14]
+    - ["of [the] lord.", 14]

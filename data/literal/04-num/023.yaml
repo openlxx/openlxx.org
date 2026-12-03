@@ -31,7 +31,7 @@
   literal:
     - ["And", 1]
     - ["Balak", 3]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["which", 4]
     - ["manner", 5]
     - ["Balaam", 8]
@@ -69,8 +69,8 @@
     - ["utterance", 21]
     - ["which", 22]
     - ["ever", 23]
-    - ["to me", 24]
     - ["he/she/it show", [25, show, "δείκνυμι"]]
+    - ["to me", 24]
     - ["I will declare", 26]
     - ["to you.", 27]
     - ["And", 28]
@@ -192,7 +192,7 @@
     - ["shall I imprecate", [2, imprecate, "ἀράομαι"]]
     - ["which", 3]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["does not curse?", 4, [5, curse, "καταράομαι"]]
     - ["Or", 7]
     - ["what", 8]
@@ -204,7 +204,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["from", 2]
     - ["summit", [3, summit, "κορυφή"]]
     - ["of mountains", 4]
@@ -261,7 +261,7 @@
     - ["to", [4, to]]
     - ["Balaam,", 5]
     - ["What", 6]
-    - ["have you made", [7, make, "ποιέω"]]
+    - ["have you done", [7, do, "ποιέω"]]
     - ["to me?", 8]
     - ["Into", 9]
     - ["malediction", [10, malediction, "κατάρασις"]]
@@ -418,7 +418,7 @@
     - ["What", 23]
     - ["did", 24]
     - ["[the]"]
-    - ["Lord", 25]
+    - ["lord", 25]
     - ["speak?", {cont: 24}]
 
 - verse: 18
@@ -433,7 +433,7 @@
     - ["Balak,", 8]
     - ["and", 9]
     - ["hear;", 10]
-    - ["give ear", [11, give-ear, "ἐνωτίζομαι"]]
+    - ["give ear,", [11, give-ear, "ἐνωτίζομαι"]]
     - ["testifier,", 12]
     - ["son", 13]
     - ["of Sepphor.", [14, name, "Σεπφώρ"]]
@@ -482,7 +482,7 @@
     - ["will be seen", 7]
     - ["in", 9]
     - ["Israel;", 10]
-    - ["[the] Lord", 11]
+    - ["[the] lord", 11]
     - ["his", 14]
     - ["God", [12, absorbed], 13]
     - ["[is]"]
@@ -588,7 +588,7 @@
     - ["God", [16, unrendered], 17]
     - ["speak,", 15]
     - ["this", 18]
-    - ["I will make?", 19]
+    - ["I will do?", [19, do]]
 
 - verse: 27
   status: draft
@@ -655,7 +655,7 @@
   literal:
     - ["And", 1]
     - ["Balak", 3]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["even as", 4]
     - ["Balaam", 7]
     - ["said", 5]

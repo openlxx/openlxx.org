@@ -38,9 +38,8 @@
   literal:
     - ["False", [2, "false", "ψευδής"]]
     - ["testifier", 1]
-    - ["not", 3]
-    - ["unpunished", [4, unpunished, "ἀτιμώρητος"]]
-    - ["will be,", 5]
+    - ["will not be", 3, 5]
+    - ["unpunished,", [4, unpunished, "ἀτιμώρητος"]]
     - ["but", 7]
     - ["the [one] accusing", 6, [8, accuse, "ἐγκαλέω"]]
     - ["unjustly", 9]
@@ -50,7 +49,7 @@
   status: draft
   literal:
     - ["Many", 1]
-    - ["they attend to", [2, attend-to, "θεραπεύω"]]
+    - ["attend to", [2, attend-to, "θεραπεύω"]]
     - ["faces", 3]
     - ["of kings,", 4]
     - ["but", 6]
@@ -104,7 +103,7 @@
     - ["who", 6]
     - ["guards", [8, guard, "φυλάσσω"]]
     - ["prudence", [9, prudence, "φρόνησις"]]
-    - ["he/she/it will find", 10]
+    - ["will find", 10]
     - ["good.", 11]
 
 - verse: 9
@@ -112,15 +111,14 @@
   literal:
     - ["False", [2, "false", "ψευδής"]]
     - ["testifier", 1]
-    - ["not", 3]
-    - ["unpunished", [4, unpunished, "ἀτιμώρητος"]]
-    - ["will be,", 5]
+    - ["will not be", 3, 5]
+    - ["unpunished,", [4, unpunished, "ἀτιμώρητος"]]
     - ["but", 7]
     - ["who", 6]
     - ["ever", 8]
     - ["kindle", [9, kindle, "ἐκκαίω"]]
     - ["wickedness", 10]
-    - ["he/she/it will perish", [11, perish]]
+    - ["will perish", [11, perish]]
     - ["by", [12, by]]
     - ["it.", 13]
 
@@ -214,13 +212,13 @@
     - ["Who", 1]
     - ["guards", [2, guard, "φυλάσσω"]]
     - ["commandment", 3]
-    - ["he/she/it watches", 4]
+    - ["watches", 4]
     - ["the soul", 5, 7]
     - ["of himself/itself,", 6]
     - ["but", 9]
     - ["the [one] despising", 8, [10, despise, "καταφρονέω"]]
-    - ["the of himself/itself", 11, 12]
-    - ["of ways", 13]
+    - ["the ways", 11, 13]
+    - ["of himself", 12]
     - ["will perish.", [14, perish]]
 
 - verse: 17
@@ -293,7 +291,7 @@
     - ["of man,", 5]
     - ["but", 7]
     - ["the counsel", 6, 8]
-    - ["of the Lord", 9, 10]
+    - ["of the lord", 9, 10]
     - ["into", 11]
     - ["the age", 12, 13]
     - ["stays.", 14]
@@ -316,7 +314,7 @@
   status: draft
   literal:
     - ["Fear", 1]
-    - ["of [the] Lord", 2]
+    - ["of [the] lord", 2]
     - ["into", 3]
     - ["life", 4]
     - ["to man,", 5]
@@ -346,7 +344,7 @@
 - verse: 25
   status: draft
   literal:
-    - ["Of pestilent", [1, pestilent, "λοιμός"]]
+    - ["Pestilent", [1, pestilent, "λοιμός"]]
     - ["being scourged", [2, scourge, "μαστιγόω"]]
     - ["witless", 3]
     - ["craftier", [4, crafty, "πανοῦργος"]]

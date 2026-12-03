@@ -13,7 +13,7 @@
     - ["offer", 4]
     - ["gift", 5]
     - ["sacrifice", 6]
-    - ["to the Lord,", 7, 8]
+    - ["to the lord,", 7, 8]
     - ["fine flour", [9, fine-flour, "σεμίδαλις"]]
     - ["will be", 10]
     - ["his", 13]
@@ -28,8 +28,8 @@
     - ["upon", 21]
     - ["it", 22]
     - ["frankincense;", 23]
-    - ["sacrifice", 24]
-    - ["he/she/it is.", 25]
+    - ["he/she/it is", 25]
+    - ["sacrifice.", 24]
 
 - verse: 2
   status: draft
@@ -64,7 +64,7 @@
     - ["sacrifice,", 37]
     - ["odor", 38]
     - ["of fragrance", 39]
-    - ["to the Lord.", 40, 41]
+    - ["to the lord.", 40, 41]
 
 - verse: 3
   status: draft
@@ -81,7 +81,7 @@
     - ["of the holy", 13, 14]
     - ["from", 15]
     - ["the sacrifices", 16, 17]
-    - ["of [the] Lord.", 18]
+    - ["of [the] lord.", 18]
 
 - verse: 4
   status: draft
@@ -95,7 +95,7 @@
     - ["out of", 7]
     - ["frankincense,", [8, frankincense, "λίβανος"]]
     - ["gift", 9]
-    - ["to [the] Lord", 10]
+    - ["to [the] lord", 10]
     - ["out of", 11]
     - ["fine flour,", [12, fine-flour, "σεμίδαλις"]]
     - ["unleavened", [14, unleavened, "ἄζυμος"]]
@@ -104,8 +104,8 @@
     - ["in", 16]
     - ["oil", 17]
     - ["and", 18]
-    - ["wafers", [19, wafer, "λάγανον"]]
     - ["unleavened", 20]
+    - ["wafers", [19, wafer, "λάγανον"]]
     - ["smeared over", [21, smear-over, "διαχρίω"]]
     - ["in", 22]
     - ["oil.", 23]
@@ -125,8 +125,8 @@
     - ["kneaded", [10, knead, "φυράω"]]
     - ["in", 11]
     - ["oil,", 12]
-    - ["unleavened", 13]
-    - ["he/she/it is;", 14]
+    - ["he/she/it is", 14]
+    - ["unleavened;", 13]
 
 - verse: 6
   status: draft
@@ -140,9 +140,9 @@
     - ["upon", 7]
     - ["them", 8]
     - ["oil;", 9]
-    - ["sacrifice", 10]
     - ["he/she/it is", 11]
-    - ["to [the] Lord.", 12]
+    - ["sacrifice", 10]
+    - ["to [the] lord.", 12]
 
 - verse: 7
   status: draft
@@ -170,7 +170,7 @@
     - ["he/she/it make", 7]
     - ["out of", 8]
     - ["these", 9]
-    - ["to the Lord,", 10, 11]
+    - ["to the lord,", 10, 11]
     - ["and", 12]
     - ["will offer", [13, offer, "προσφέρω"]]
     - ["to", [14, to]]
@@ -197,7 +197,7 @@
     - ["fruit offering,", [17, fruit-offering, "κάρπωμα"]]
     - ["odor", 18]
     - ["of fragrance", 19]
-    - ["to [the] Lord.", 20]
+    - ["to [the] lord.", 20]
 
 - verse: 10
   status: draft
@@ -214,7 +214,7 @@
     - ["of the holy", 13, 14]
     - ["from", 15]
     - ["the fruit offerings", 16, [17, fruit-offering, "κάρπωμα"]]
-    - ["of [the] Lord.", 18]
+    - ["of [the] lord.", 18]
 
 - verse: 11
   status: draft
@@ -224,7 +224,7 @@
     - ["which", 3]
     - ["ever", 4]
     - ["you offer", [5, offer, "προσφέρω"]]
-    - ["to [the] Lord", 6]
+    - ["to [the] lord", 6]
     - ["you will not make", 7, 8]
     - ["leavened;", [9, leavened, "ζυμωτός"]]
     - ["for", 11]
@@ -237,7 +237,7 @@
     - ["from", 18]
     - ["it", 19]
     - ["to make fruit offering", [20, make-fruit-offering, "καρπόω"]]
-    - ["to [the] Lord.", 21]
+    - ["to [the] lord.", 21]
 
 - verse: 12
   status: draft
@@ -246,7 +246,7 @@
     - ["of firstfruit", [2, firstfruit, "ἀπαρχή"]]
     - ["you will offer", [3, offer, "προσφέρω"]]
     - ["them", 4]
-    - ["to [the] Lord;", 5]
+    - ["to [the] lord;", 5]
     - ["but", 7]
     - ["upon", 6]
     - ["the altar", 8, 9]
@@ -254,7 +254,7 @@
     - ["into", 12]
     - ["odor", 13]
     - ["of fragrance", 14]
-    - ["to [the] Lord.", 15]
+    - ["to [the] lord.", 15]
 
 - verse: 13
   status: draft
@@ -269,16 +269,16 @@
     - ["you will not stop", 8, [9, stop, "διαπαύω"]]
     - ["salt", [10, salt, "ἅλς"]]
     - ["of covenant", 11]
-    - ["of [the] Lord", 12]
+    - ["of [the] lord", 12]
     - ["from", 13]
     - ["your", 15]
     - ["oblations;", [14, oblation, "θυσίασμα"]]
     - ["upon", 16]
-    - ["every", [17, every]]
+    - ["all", 17]
     - ["your", 19]
     - ["gift", [18, gift, "δῶρον"]]
     - ["you will offer", [20, offer, "προσφέρω"]]
-    - ["to the Lord your God", 21, 22, 23, 24]
+    - ["to the lord your God", 21, 22, 23, 24]
     - ["salt.", 25]
 
 - verse: 14
@@ -289,13 +289,13 @@
     - ["you offer", 3]
     - ["sacrifice", 4]
     - ["of first products", [5, first-product, "πρωτογένημα"]]
-    - ["to the Lord,", 6, 7]
+    - ["to the lord,", 6, 7]
     - ["tender,", [8, tender, "ἁπαλός"]]
     - ["new", [9, new, "νέος"]]
     - ["parched", [10, parch, "φρύγω"]]
     - ["grits", [11, grits, "χίδρον"]]
     - ["bruised", [12, bruised, "ἐρικτός"]]
-    - ["to the Lord;", 13, 14]
+    - ["to the lord;", 13, 14]
     - ["and", 15]
     - ["you will offer", [16, offer, "προσφέρω"]]
     - ["the sacrifice", 17, 18]
@@ -314,8 +314,8 @@
     - ["upon", 8]
     - ["her/it", 9]
     - ["frankincense;", 10]
-    - ["sacrifice", 11]
-    - ["he/she/it is.", 12]
+    - ["he/she/it is", 12]
+    - ["sacrifice.", 11]
 
 - verse: 16
   status: draft
@@ -335,4 +335,4 @@
     - ["frankincense;", [16, absorbed], 17]
     - ["he/she/it is", 20]
     - ["fruit offering", [19, fruit-offering, "κάρπωμα"]]
-    - ["to [the] Lord.", 21]
+    - ["to [the] lord.", 21]

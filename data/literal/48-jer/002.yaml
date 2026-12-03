@@ -11,7 +11,7 @@
     - ["he/she/it said,", 2]
     - ["These", 3]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["says,", 4]
     - ["I remembered", 6]
     - ["mercy", 7]
@@ -28,7 +28,7 @@
     - ["[one]"]
     - ["of Israel,", 18]
     - ["[the]"]
-    - ["Lord", 20]
+    - ["lord", 20]
     - ["says.", 19]
 
 - verse: 3
@@ -37,7 +37,7 @@
     - ["Holy", 1]
     - ["[is]"]
     - ["Israel", 2]
-    - ["to the Lord,", 3, 4]
+    - ["to the lord,", 3, 4]
     - ["beginning", 5]
     - ["of his", 7]
     - ["products;", [6, product, "γένημα"]]
@@ -50,7 +50,7 @@
     - ["upon", 15]
     - ["them,", 16]
     - ["[the]"]
-    - ["Lord", 18]
+    - ["lord", 18]
     - ["affirms.", 17]
 
 - verse: 4
@@ -58,7 +58,7 @@
   literal:
     - ["Hear", 1]
     - ["word", 2]
-    - ["of [the] Lord,", 3]
+    - ["of [the] lord,", 3]
     - ["house", 4]
     - ["of Iakob", 5]
     - ["and", 6]
@@ -72,7 +72,7 @@
   literal:
     - ["These", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["says,", 2]
     - ["What", 4]
     - ["did", [5, find, "εὑρίσκω"]]
@@ -101,7 +101,7 @@
     - ["they did not say,", 2, 3]
     - ["Where", 4]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["having led", [7, attributive], 8]
     - ["us", 9]
     - ["up", {cont: 8}]
@@ -173,7 +173,7 @@
     - ["Where", 5]
     - ["is", 6]
     - ["[the]"]
-    - ["Lord?", 7, {cont: 6}]
+    - ["lord?", 7, {cont: 6}]
     - ["And", 8]
     - ["the [ones] clinging", 9, [10, cling, "ἀντέχω"]]
     - ["to the law", 11, 12]
@@ -267,7 +267,7 @@
     - ["more", [9, more]]
     - ["exceedingly,", 10]
     - ["[the]"]
-    - ["Lord", 12]
+    - ["lord", 12]
     - ["says.", 11]
 
 - verse: 13
@@ -279,9 +279,9 @@
     - ["evil", 4]
     - ["my", 8]
     - ["people", [6, absorbed], 7]
-    - ["made;", 5]
-    - ["me", 9]
-    - ["they forsook,", [10, forsake, "ἐγκαταλείπω"]]
+    - ["did;", [5, do]]
+    - ["they forsook", [10, forsake, "ἐγκαταλείπω"]]
+    - ["me,", 9]
     - ["spring", [11, spring, "πηγή"]]
     - ["of water", 12]
     - ["of life,", 13]
@@ -360,7 +360,7 @@
 - verse: 17
   status: draft
   literal:
-    - ["The Lord your God", 2, 3, 4, 5]
+    - ["The lord your God", 2, 3, 4, 5]
     - ["says.", 1]
 
 - verse: 18
@@ -373,16 +373,17 @@
     - ["and", 5]
     - ["to the way", 6, 7]
     - ["of Aigyptos", 8]
-    - ["of drinking", [9, infinitive], 10]
+    - ["to drink", [9, infinitive], 10]
     - ["water", 11]
     - ["of Geon?", [12, name, "Γηών"]]
     - ["And", 13]
     - ["what", 14]
+    - ["[is]"]
     - ["to you", 15]
     - ["and", 16]
     - ["to the way", 17, 18]
     - ["of Assyrioi", [19, name, "Ἀσσύριος"]]
-    - ["of drinking", [20, infinitive], 21]
+    - ["to drink", [20, infinitive], 21]
     - ["water", 22]
     - ["of rivers?", 23]
 
@@ -409,13 +410,13 @@
     - ["[is]"]
     - ["bitter", 17]
     - ["to you,", 18]
-    - ["the Lord your God", 24, 25, 26, 27]
+    - ["the lord your God", 24, 25, 26, 27]
     - ["says;", 23]
     - ["and", 28]
     - ["I was not pleased", 29, 30]
     - ["upon", 31]
     - ["you,", 32]
-    - ["the Lord your God", 34, 35, 36, 37]
+    - ["the lord your God", 34, 35, 36, 37]
     - ["says.", 33]
 
 - verse: 20
@@ -438,8 +439,8 @@
     - ["I will go", 18]
     - ["upon", 19]
     - ["every", [20, every]]
-    - ["heap", [21, heap, "βουνός"]]
     - ["high", 22]
+    - ["heap", [21, heap, "βουνός"]]
     - ["and", 23]
     - ["under", 24]
     - ["every", [25, every]]
@@ -487,7 +488,7 @@
     - ["in front of", 14]
     - ["me,", 15]
     - ["[the]"]
-    - ["Lord", 17]
+    - ["lord", 17]
     - ["says.", 16]
 
 - verse: 23
@@ -508,7 +509,7 @@
     - ["and", 18]
     - ["know", 19]
     - ["what", 20]
-    - ["you made.", 21]
+    - ["you did.", [21, do]]
     - ["Late", 22]
     - ["her", 24]
     - ["voice", 23]
@@ -530,8 +531,9 @@
     - ["he/she/it was being carried by wind,", [12, carry-by-wind, "πνευματοφορέω"]]
     - ["he/she/it was handed over;", 13]
     - ["who", 14]
-    - ["will turn again", 15]
-    - ["her?", 16]
+    - ["will turn", 15]
+    - ["her", 16]
+    - ["again?", {cont: 15}]
     - ["All", 17]
     - ["the [ones] seeking", 18, 19]
     - ["her", 20]
@@ -681,7 +683,7 @@
     - ["into", 13]
     - ["me,", 14]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["says.", 15]
 
 - verse: 30
@@ -708,10 +710,10 @@
   literal:
     - ["Hear", 1]
     - ["word", 2]
-    - ["of [the] Lord,", 3]
+    - ["of [the] lord,", 3]
     - ["These", 4]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["says,", 5]
     - ["Did I come to be", [7, question], 9]
     - ["wilderness", 8]
@@ -765,7 +767,7 @@
     - ["in", 5]
     - ["your", 8]
     - ["ways", [6, absorbed], 7]
-    - ["of seeking", [9, infinitive], 10]
+    - ["to seek", [9, infinitive], 10]
     - ["affection?", [11, affection, "ἀγάπησις"]]
     - ["Not", 12]
     - ["so;", 13]
@@ -818,14 +820,14 @@
     - ["to", [15, to]]
     - ["you,", 16]
     - ["in", 17]
-    - ["your", [18, infinitive], 20]
-    - ["saying,", 19]
+    - ["your", 20]
+    - ["saying,", [18, infinitive], 19]
     - ["I did not sin;", 21, 22]
 
 - verse: 36
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["you despised", [2, despise, "καταφρονέω"]]
     - ["exceedingly", 3]
     - ["to repeat", [4, infinitive], [5, repeat, "δευτερόω"]]
@@ -851,7 +853,7 @@
     - ["head;", [26, absorbed], 27]
     - ["because", [29, because]]
     - ["[the]"]
-    - ["Lord", 31]
+    - ["lord", 31]
     - ["thrust away", 30]
     - ["your", 34]
     - ["hope,", [32, absorbed], 33]

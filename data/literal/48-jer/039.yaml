@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["it came to be", 2]
-    - ["to the ninth", 3, [5, attributive], [6, ninth, "ἔνατος"]]
+    - ["in the ninth", 3, [5, attributive], [6, ninth, "ἔνατος"]]
     - ["month", [4, month, "μήν"]]
     - ["of Sedekias", [7, unrendered], [8, name, "Σεδεκίας"]]
     - ["king", 9]
@@ -26,7 +26,7 @@
     - ["Ierousalem,", [21, name, "Ἰερουσαλήμ"]]
     - ["and", 22]
     - ["they were besieging", [23, besiege, "πολιορκέω"]]
-    - ["her.", 24]
+    - ["it.", 24]
 
 - verse: 2
   status: draft
@@ -39,7 +39,7 @@
     - ["in", 8]
     - ["the fourth", 9, [11, attributive], [12, fourth, "τέταρτος"]]
     - ["month", [10, month, "μήν"]]
-    - ["to ninth", 13]
+    - ["on ninth", 13]
     - ["of the month", 14, [15, month, "μήν"]]
     - ["the city", 17, 18]
     - ["burst,", [16, burst, "ῥήγνυμι"]]
@@ -109,7 +109,7 @@
     - ["to", [2, to]]
     - ["Ieremias", 3]
     - ["word", 5]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["came to be", 4]
     - ["in", 7]
     - ["the court", 8, 9]
@@ -126,7 +126,7 @@
     - ["Abdemelech", [5, name, "Ἀβδεμέλεχ"]]
     - ["the Aithiops,", 6, [7, name, "Αἰθίοψ"]]
     - ["So", 8]
-    - ["the Lord God", 10, 11, 12]
+    - ["the lord God", 10, 11, 12]
     - ["of Israel", 13]
     - ["said,", 9]
     - ["Behold", [14, behold]]
@@ -188,5 +188,5 @@
     - ["upon", 20]
     - ["me,", 21]
     - ["[the]"]
-    - ["Lord", 23]
+    - ["lord", 23]
     - ["affirms.", 22]

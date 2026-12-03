@@ -35,13 +35,13 @@
   literal:
     - ["and", 1]
     - ["indeed", 2]
-    - ["of coastal", [4, coastal, "παράλιος"]]
-    - ["sand", [3, sand, "ἄμμος"]]
+    - ["she will be", 6]
     - ["heavier", 5]
-    - ["she will be;", 6]
+    - ["than coastal", [4, coastal, "παράλιος"]]
+    - ["sand;", [3, sand, "ἄμμος"]]
     - ["rather", 7]
     - ["as", 8]
-    - ["it has been likely", 9]
+    - ["it is likely", 9]
     - ["my", 12]
     - ["utterances", [10, absorbed], 11]
     - ["are", 13]
@@ -52,7 +52,7 @@
   literal:
     - ["For", 2]
     - ["shafts", 1]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["in", 4]
     - ["my", 7]
     - ["body", [5, absorbed], 6]
@@ -84,11 +84,10 @@
     - ["the grains", 11, 12]
     - ["seeking?", 13]
     - ["But", 15]
-    - ["if", 14]
-    - ["and", 16]
-    - ["ox", 19]
-    - ["will burst", 17]
+    - ["will he/she/it burst", [14, question], 17]
+    - ["also", [16, also]]
     - ["voice", 18]
+    - ["ox", 19]
     - ["upon", 20]
     - ["manger", 21]
     - ["having", 22]
@@ -97,19 +96,19 @@
 - verse: 6
   status: draft
   literal:
-    - ["If", 1]
+    - ["Will", [1, question], [2, eat, "βιβρώσκω"]]
     - ["bread", 3]
-    - ["will be eaten", [2, eat, "βιβρώσκω"]]
+    - ["be eaten", {cont: 2}]
     - ["without", 4]
     - ["salt?", [5, salt, "ἅλς"]]
     - ["But", 7]
     - ["if", 6]
-    - ["and", 8]
-    - ["taste", [10, taste, "γεῦμα"]]
+    - ["also", [8, also]]
     - ["is", 9]
+    - ["taste", [10, taste, "γεῦμα"]]
     - ["in", 11]
-    - ["utterances", 12]
-    - ["empty?", 13]
+    - ["empty", 13]
+    - ["utterances?", 12]
 
 - verse: 7
   status: draft
@@ -143,14 +142,14 @@
     - ["my", 12]
     - ["hope", [10, absorbed], 11]
     - ["may", 13]
-    - ["the Lord", 14, 15]
+    - ["the lord", 14, 15]
     - ["give.", {cont: 13}]
 
 - verse: 9
   status: draft
   literal:
     - ["Let", [4, wound, "τιτρώσκω"]]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["having begun", [1, begin]]
     - ["wound", {cont: 4}]
     - ["me,", 5]
@@ -179,8 +178,8 @@
     - ["I will not spare;", 13, 14]
     - ["for", 16]
     - ["I did not lie", 15, [17, lie, "ψεύδομαι"]]
-    - ["utterances", 18]
     - ["holy", 19]
+    - ["utterances", 18]
     - ["of my", 21]
     - ["God.", 20]
 
@@ -222,10 +221,9 @@
   status: draft
   literal:
     - ["Or", 1]
-    - ["not", 2]
     - ["upon", 3]
     - ["him/it", 4]
-    - ["I had relied?", [5, rely, "πείθω"]]
+    - ["had I not relied?", 2, [5, rely, "πείθω"]]
     - ["But", 7]
     - ["aid", [6, aid, "βοήθεια"]]
     - ["from", 8]
@@ -240,7 +238,7 @@
     - ["me,", 2]
     - ["but", 5]
     - ["visitation", [4, visitation, "ἐπισκοπή"]]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["overlooked", [7, overlook, "ὑπεροράω"]]
     - ["me.", 8]
 
@@ -264,10 +262,10 @@
   status: draft
   literal:
     - ["who", 1]
-    - ["me", 2]
-    - ["were dreading,", [3, dread, "διευλαβέομαι"]]
+    - ["were dreading", [3, dread, "διευλαβέομαι"]]
+    - ["me,", 2]
     - ["now", 4]
-    - ["they have fallen upon", [5, fall-upon, "ἐπιπίπτω"]]
+    - ["have fallen upon", [5, fall-upon, "ἐπιπίπτω"]]
     - ["me", 6]
     - ["as if", 7]
     - ["snow", 8]
@@ -388,7 +386,7 @@
   literal:
     - ["Rather", 1]
     - ["as", 2]
-    - ["it has been likely", 3]
+    - ["it is likely", 3]
     - ["worthless", 4]
     - ["[are]"]
     - ["of genuine", [5, genuine, "ἀληθινός"]]
@@ -407,8 +405,8 @@
     - ["your", 4]
     - ["censure", [2, absorbed], 3]
     - ["to utterances", 5]
-    - ["me", 6]
-    - ["will cease,", [7, cease, "παύω"]]
+    - ["will cease", [7, cease, "παύω"]]
+    - ["me,", 6]
     - ["for", 9]
     - ["not even", 8]
     - ["your", 10]

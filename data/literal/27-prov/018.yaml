@@ -18,18 +18,17 @@
     - ["in", 8]
     - ["every", [9, every]]
     - ["season", 11]
-    - ["reproachable", [12, reproachable, "ἐπονείδιστος"]]
-    - ["he will be.", 13]
+    - ["he will be", 13]
+    - ["reproachable.", [12, reproachable, "ἐπονείδιστος"]]
 
 - verse: 2
   status: draft
   literal:
-    - ["Not", 1]
+    - ["Destitute", 5]
+    - ["of wits", [6, wit, "φρήν"]]
+    - ["does not have", 1, 3]
     - ["need", 2]
-    - ["he has", 3]
-    - ["of wisdom", 4]
-    - ["destitute", 5]
-    - ["of wits,", [6, wit, "φρήν"]]
+    - ["of wisdom,", 4]
     - ["for", 8]
     - ["more", 7]
     - ["he/she/it is brought", [9, bring, "ἄγω"]]
@@ -39,8 +38,8 @@
   status: draft
   literal:
     - ["Whenever", 1]
-    - ["he come", 2]
     - ["ungodly", 3]
+    - ["come", 2]
     - ["into", 4]
     - ["deepness", 5]
     - ["of bad,", 6]
@@ -55,8 +54,8 @@
 - verse: 4
   status: draft
   literal:
-    - ["Water", 1]
-    - ["deep", 2]
+    - ["Deep", 2]
+    - ["water", 1]
     - ["word", 3]
     - ["in", 4]
     - ["heart", 5]
@@ -128,14 +127,14 @@
 - verse: 9
   status: draft
   literal:
-    - ["The not", 1, 2]
+    - ["The [one] not", 1, 2]
     - ["healing", 3]
     - ["him", 4]
     - ["in", 5]
     - ["his/its", 8]
     - ["works", [6, absorbed], 7]
-    - ["brother", 9]
     - ["is", 10]
+    - ["brother", 9]
     - ["of the [one] marring", 11, [12, mar, "λυμαίνομαι"]]
     - ["himself.", 13]
 
@@ -146,7 +145,7 @@
     - ["majesty", 2]
     - ["of strength", 3]
     - ["name", 4]
-    - ["of [the] Lord,", 5]
+    - ["of [the] lord,", 5]
     - ["but", 7]
     - ["to him", 6]
     - ["having run to", [8, run-to, "προστρέχω"]]
@@ -187,10 +186,10 @@
     - ["answers", 2]
     - ["word", 3]
     - ["before", 4]
-    - ["to hear,", 5]
+    - ["hearing,", 5]
     - ["folly", 6]
-    - ["to him/it", 7]
     - ["is", 8]
+    - ["to him/it", 7]
     - ["and", 9]
     - ["reproach.", 10]
 
@@ -255,8 +254,8 @@
   status: draft
   literal:
     - ["Contentions", 1]
-    - ["he ceases", [2, cease, "παύω"]]
-    - ["taciturn,", [3, taciturn, "σιγηρός"]]
+    - ["taciturn", [3, taciturn, "σιγηρός"]]
+    - ["ceases,", [2, cease, "παύω"]]
     - ["but", 5]
     - ["in", 4]
     - ["dominions", [6, dominion, "δυναστεία"]]
@@ -320,7 +319,7 @@
     - ["found", 2]
     - ["good", 4]
     - ["woman", 3]
-    - ["he/she/it found", 5]
+    - ["found", 5]
     - ["graces,", 6]
     - ["but", 8]
     - ["he/she/it took", 7]
@@ -335,7 +334,7 @@
     - ["casts out", 2]
     - ["good", 4]
     - ["woman", 3]
-    - ["he/she/it casts out", 5]
+    - ["casts out", 5]
     - ["the good,", 6, 7]
     - ["but", 9]
     - ["the [one] holding fast", 8, 10]

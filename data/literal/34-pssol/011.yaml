@@ -54,7 +54,7 @@
     - ["once", 16]
     - ["from", 17]
     - ["[the]"]
-    - ["Lord.", 18]
+    - ["lord.", 18]
 
 - verse: 4
   status: draft
@@ -127,7 +127,7 @@
     - ["the robe", 9, 10]
     - ["of your", 13]
     - ["sanctuary;", [11, absorbed], [12, sanctuary, "ἁγίασμα"]]
-    - ["that", 14]
+    - ["because", [14, because]]
     - ["God", [15, unrendered], 16]
     - ["spoke", 17]
     - ["good", 18]
@@ -141,10 +141,10 @@
 - verse: 9
   status: draft
   literal:
-    - ["May", 1]
+    - ["May", [1, do]]
     - ["[the]"]
-    - ["Lord", 2]
-    - ["make", {cont: 1}]
+    - ["lord", 2]
+    - ["do", {cont: 1}]
     - ["which", 3]
     - ["he/she/it spoke", 4]
     - ["upon", 5]
@@ -153,14 +153,14 @@
     - ["Ierousalem;", [8, name, "Ἰερουσαλήμ"]]
     - ["may", [9, stand-up, "ἀνίστημι"]]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["stand up", {cont: 9}]
     - ["Israel", [11, unrendered], 12]
     - ["in", 13]
     - ["name", 14]
     - ["of his", 16]
     - ["glory.", 15]
-    - ["Of the Lord", 17, 18]
+    - ["Of the lord", 17, 18]
     - ["[is]"]
     - ["the mercy", 19, 20]
     - ["upon", 21]

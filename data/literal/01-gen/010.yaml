@@ -147,7 +147,7 @@
     - ["giant", [3, giant, "γίγας"]]
     - ["hunter", [4, hunter, "κυνηγός"]]
     - ["in front of", 5]
-    - ["the Lord God;", 6, 7, 8]
+    - ["the lord God;", 6, 7, 8]
     - ["because of", [9, because-of]]
     - ["this", 10]
     - ["they will say,", [11, say, "λέγω"]]
@@ -157,7 +157,7 @@
     - ["hunter", [15, hunter, "κυνηγός"]]
     - ["in front of", 16]
     - ["[the]"]
-    - ["Lord.", 17]
+    - ["lord.", 17]
 
 - verse: 10
   status: draft
@@ -207,7 +207,7 @@
     - ["Chalach;", [10, name, "Χάλαχ"]]
     - ["this", 11]
     - ["[is]"]
-    - ["great", [12, absorbed], [14, attributive], 15]
+    - ["the great", 12, [14, attributive], 15]
     - ["city.", 13]
 
 - verse: 13
@@ -295,13 +295,13 @@
     - ["from", 6]
     - ["Sidon", 7]
     - ["until", 8]
-    - ["to come", 9]
+    - ["coming", 9]
     - ["into", 10]
     - ["Gerara", [11, name, "Γέραρα"]]
     - ["and", 12]
     - ["Gaza,", 13]
     - ["until", 14]
-    - ["to come", 15]
+    - ["coming", 15]
     - ["until", 16]
     - ["Sodoma", 17]
     - ["and", 18]
@@ -476,7 +476,7 @@
     - ["from", 6]
     - ["Massee", [7, name, "Μασσηέ"]]
     - ["until", 8]
-    - ["to come", 9]
+    - ["coming", 9]
     - ["into", 10]
     - ["Sophera,", [11, name, "Σωφήρα"]]
     - ["mountain", 12]
@@ -487,7 +487,7 @@
   literal:
     - ["These", 1]
     - ["[are]"]
-    - ["sons", [2, absorbed], 3]
+    - ["the sons", 2, 3]
     - ["of Sem", 4]
     - ["in", 5]
     - ["their", 8]

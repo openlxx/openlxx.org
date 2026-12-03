@@ -15,8 +15,7 @@
     - ["days", 7]
     - ["of your", 9]
     - ["youth,", 8]
-    - ["until", 10]
-    - ["which", [11, which]]
+    - ["until which", 10, [11, which]]
     - ["the days", 14, 15]
     - ["of the wickedness", 16, 17]
     - ["do not come,", 12, 13]
@@ -136,8 +135,7 @@
 - verse: 6
   status: draft
   literal:
-    - ["until", 1]
-    - ["which", [2, which]]
+    - ["until which", 1, [2, which]]
     - ["the line", 5, [6, line, "σχοινίον"]]
     - ["of the silver", 7, 8]
     - ["not be upset,", 3, [4, upset, "ἀνατρέπω"]]
@@ -212,7 +210,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["preacher", [2, preacher, "ἐκκλησιαστής"]]
+    - ["Preacher", [2, preacher, "ἐκκλησιαστής"]]
     - ["sought", 1]
     - ["to find", [3, infinitive], 4]
     - ["words", 5]

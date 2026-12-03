@@ -4,13 +4,9 @@
 #   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
 # Lamentations 3-5
 
-- word: "lam.3.1#2"
-  after: "[am]"
-  why: "Ἐγὼ ἀνὴρ ὁ βλέπων πτωχείαν: a verbless clause; \"I man seeing poverty\" does not read."
 - word: "lam.3.12#1"
   lemma: "Ἥ"
   tag: "N-PRI"
-  sense: name
   why: "Ἥ: the acrostic letter heading He, not the relative \"Which\" (as the He headings of 1:5, 2:5)."
 - word: "lam.3.12#4"
   english: "his/its"
@@ -27,15 +23,6 @@
 - word: "lam.3.27#9"
   english: "his/its"
   why: "ἐν νεότητι αὐτοῦ: the youth of the man (ἀνδρί), not of the yoke, the nearest noun; the open form, not a referent."
-- verse: "lam.3.35"
-  why: "Ὑψίστου, Swete's capital for God's title, was taken as the opening of speech (\"face, Of most high\"); a capital genitive after its noun is not speech (rule fault, as ps.81.6)."
-  literal:
-    - ["to turn aside", [1, infinitive], [2, turn-aside, "ἐκκλίνω"]]
-    - ["judgment", 3]
-    - ["of man", 4]
-    - ["opposite", 5]
-    - ["face", 6]
-    - ["of Most high,", 7]
 - verse: "lam.3.38"
   why: "Ὑψίστου after its noun was taken as speech (\"mouth, Of most high\"; rule fault, as ps.81.6). The sentence ends in \";\": a question with οὐκ, inverted like an οὐ-question (\"will ... not\"); the rules left it a negative statement, since οὐ does not open the sentence."
   literal:
@@ -81,8 +68,6 @@
 - word: "lam.3.50#2"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as ruth.1.13#5; not the adverb \"where\"."
 - verse: "lam.3.52"
   why: "πάντες οἱ ἐχθροί μου is the subject of ἐθήρευσαν; past με and the ὡς phrase the rules left it behind (\"they hunted me as sparrow all my enemies\", reading as the object: rule fault, ursinia-vff.70 (5))."
@@ -118,7 +103,6 @@
 - word: "lam.4.5#1"
   lemma: "Ἥ"
   tag: "N-PRI"
-  sense: name
   why: "Ἤ (Swete's accent): the acrostic letter heading He, not ἤ \"or\" (as the He headings of 1:5, 2:5)."
 - word: "lam.4.5#15"
   tag: "N-APF"
@@ -129,9 +113,6 @@
 - word: "lam.4.11#16"
   subject: "he/she/it"
   why: "καὶ κατέφαγεν τὰ θεμέλια αὐτῆς: the fire devours, not the Lord of the clause before; the Greek states no subject, so the open pronoun."
-- word: "lam.4.12#12"
-  subject: ""
-  why: "εἰσελεύσεται ἐχθρὸς καὶ ἐκθλίβων: ἐχθρός is the stated subject; the rules gave \"he will go in enemy\" (substantive adjective subject not taken, ursinia-vff.69 (1))."
 - verse: "lam.4.14"
   why: "ἐγρήγοροι αὐτῆς, a substantive adjective, is the subject of ἐσαλεύθησαν; the rules gave \"They were shaken wakeful of her/it\" (ursinia-vff.69 (1)). \"[ones]\" supplied as for an article with a participle and no noun."
   literal:
@@ -153,37 +134,9 @@
 - word: "lam.4.16#13"
   tag: "V-2AAI-3P"
   why: "ἔλαβον: third plural, parallel to ἠλέησαν; no first person in the verse."
-- verse: "lam.4.19"
-  why: "οἱ διώκοντες ἡμᾶς: the participle's object moves with it (rule fault, ursinia-vff.70 (1)); the rules gave \"the [ones] pursuing came to be nimble us\"."
-  literal:
-    - ["Koph.", [1, name, "Κώφ"]]
-    - ["Our", 5]
-    - ["season", [3, absorbed], 4]
-    - ["has drawn near,", 2]
-    - ["our", 9]
-    - ["days", [7, absorbed], 8]
-    - ["were filled,", [6, fill, "πληρόω"]]
-    - ["our", 13]
-    - ["season", [11, absorbed], 12]
-    - ["is present;", 10]
-    - ["the [ones] pursuing", 16, 17]
-    - ["us", 18]
-    - ["came to be", 15]
-    - ["nimble", [14, nimble, "κοῦφος"]]
-    - ["beyond", 19]
-    - ["eagles", [20, eagle, "ἀετός"]]
-    - ["of heaven,", 21]
-    - ["upon", 22]
-    - ["the mountains", 23, 24]
-    - ["they flew away,", [25, fly-away, "ἐκπέτομαι"]]
-    - ["in", 26]
-    - ["wilderness", 27]
-    - ["they ambushed", [28, ambush, "ἐνεδρεύω"]]
-    - ["us.", 29]
 - word: "lam.4.20#12"
   lemma: "ὅς"
   tag: "R-GSM"
-  sense: which
   english: "of whom"
   why: "οὗ εἴπαμεν Ἐν τῇ σκιᾷ αὐτοῦ: the relative, of the anointed (resumed by αὐτοῦ), not the adverb \"where\" (as exod.5.2#6)."
 - word: "lam.4.21#15"
@@ -205,22 +158,12 @@
   tag: "V-PAI-3P"
   sense: exist
   why: "οὐχ ὑπάρχουσιν: the finite verb \"they do not exist\" (the fathers), not the dative participle \"not to belonging\"."
-- word: "lam.5.12#6"
-  tag: "N-NPM"
-  sense: elder
-  why: "πρεσβύτεροι οὐκ ἐδοξάσθησαν: the elders, subject (as judg.11.5#4), not the comparative \"older\"."
 - word: "lam.5.13#1"
   after: "[ones]"
   why: "ἐκλεκτοί, a substantive adjective, is the subject; \"Choice wailing\" read it as an adjective of κλαυθμόν (ursinia-vff.69 (1))."
-- word: "lam.5.13#3"
-  subject: ""
-  why: "ἐκλεκτοί is the stated subject of ἀνέλαβον; no extra pronoun."
 - word: "lam.5.14#6"
   after: "[ones]"
   why: "ἐκλεκτοί, a substantive adjective, is the subject of κατέπαυσαν (as 5:13)."
-- word: "lam.5.14#10"
-  subject: ""
-  why: "ἐκλεκτοί is the stated subject of κατέπαυσαν; no extra pronoun."
 - word: "lam.5.15#1"
   sense: dissolve
   why: "κατέλυσεν χαρὰ καρδίας ἡμῶν: intransitive, the joy came to nothing; \"lodged\" is false. The intransitive English \"dissolved\" keeps the sense dissolve."
@@ -301,30 +244,16 @@
   before: "[there]"
   sense: exist
   why: "οὐχ ὑπάρχει ὁ παρακαλῶν αὐτήν: existential, \"[there] does not exist the [one] comforting her\" (as 4kgdms.14.26#19, lam.5.3#4); moved, the subject left its object behind, \"the [one] comforting does not belong it\" (ursinia-vff.70 (1))."
-- word: "lam.1.4#29"
-  english: "herself"
-  why: "καὶ αὐτὴ πικραινομένη ἐν ἑαυτῇ: the reflexive takes its clause's stated subject αὐτή, rendered \"she\"; \"she ... in itself\" broke the agreement."
 - word: "lam.1.5#1"
   lemma: "Ἥ"
   tag: "N-PRI"
-  sense: name
   why: "The acrostic heading He, printed Ἥ, not the relative ἥ (\"Which.\")."
-- word: "lam.1.5#13"
-  sense: because
-  why: "ὅτι Κύριος ἐταπείνωσεν: the reason for the enemies' plenty."
 - word: "lam.1.8#16"
   tag: "V-2AAI-3P"
   why: "ἴδον γὰρ τὴν ἀσχημοσύνην αὐτῆς: πάντες οἱ δοξάζοντες αὐτήν saw her shame; no first person in the verse."
 - word: "lam.1.8#26"
   subject: ""
   why: "καί γε αὐτὴ στενάζουσα καὶ ἀπεστράφη: αὐτή is the stated subject of ἀπεστράφη; no second pronoun."
-- word: "lam.1.9#15"
-  subject: ""
-  before: "[there]"
-  why: "οὐκ ἔστιν ὁ παρακαλῶν αὐτήν: existential; moved, the subject left its object behind, \"the [one] comforting is not her\" (false; ursinia-vff.70 (1))."
-- word: "lam.1.9#24"
-  sense: because
-  why: "ὅτι ἐμεγαλύνθη ἐχθρός: the reason for the plea."
 - word: "lam.1.7#30"
   subject: ""
   before: "[there]"
@@ -393,7 +322,7 @@
   why: "Ἐξῆρεν πάντας τοὺς ἰσχυρούς μου ὁ κύριος: ὁ κύριος is the subject, left behind the object by the rules (\"He/she/it set out all my strong the Lord\", a wrong actor); ἐξῆρεν here is \"removed\" (sense remove), not the setting out of a journey (the form row's set-out). τοῦ συντρίψαι ἐκλεκτούς μου: the possessive goes before its substantive adjective, \"[ones]\" supplied as for article + adjective with no noun (as lam.4.14)."
   literal:
     - ["Samch.", [1, name, "Σάμχ"]]
-    - ["The Lord", 7, 8]
+    - ["The lord", 7, 8]
     - ["removed", [2, remove, "ἐξαίρω"]]
     - ["all", 3]
     - ["my", 6]
@@ -409,7 +338,7 @@
     - ["choice [ones];", 18]
     - ["vat", 20]
     - ["[the]"]
-    - ["Lord", 22]
+    - ["lord", 22]
     - ["trod", [21, tread, "πατέω"]]
     - ["to virgin", [23, virgin, "παρθένος"]]
     - ["to daughter", 24]
@@ -418,30 +347,6 @@
     - ["these", 27]
     - ["I", 28]
     - ["weep.", [29, weep, "κλαίω"]]
-- verse: "lam.1.16"
-  why: "ὁ παρακαλῶν με: the participle's object moves with it (rule fault, ursinia-vff.70 (1)); the rules gave \"went far from me me\"."
-  literal:
-    - ["Ain.", [1, name, "Ἄιν"]]
-    - ["My", 4]
-    - ["eye", [2, absorbed], 3]
-    - ["brought down", [5, bring-down, "κατάγω"]]
-    - ["water,", 6]
-    - ["because", [7, because]]
-    - ["the [one] comforting", 11, 12]
-    - ["me", 13]
-    - ["went far", [8, go-far, "μακρύνω"]]
-    - ["from", 9]
-    - ["me,", 10]
-    - ["the [one] turning again", 14, [15, turn-again, "ἐπιστρέφω"]]
-    - ["my", 17]
-    - ["soul;", 16]
-    - ["my", 21]
-    - ["sons", [19, absorbed], 20]
-    - ["came to be", 18]
-    - ["obliterated,", [22, obliterate, "ἀφανίζω"]]
-    - ["because", [23, because]]
-    - ["the enemy", 25, 26]
-    - ["was strong.", [24, be-strong, "κραταιόω"]]
 - verse: "lam.2.15"
   why: "πάντες οἱ παραπορευόμενοι ὁδόν: the participle's object moves with it (rule fault, ursinia-vff.70 (1)); the rules left \"hands way\". πάσης τῆς γῆς lost its genitive \"of\" after εὐφροσύνης (\"gladness all the earth\")."
   literal:
@@ -468,74 +373,28 @@
     - ["of gladness", 25]
     - ["of all", 26]
     - ["the earth.", 27, 28]
-- word: "lam.1.11#22"
-  sense: because
-  why: "ὅτι ἐγενήθη ἠτιμωμένη: the reason for the plea."
-- word: "lam.1.11#23"
-  subject: "she"
-  why: "ἐγενήθη ἠτιμωμένη: the feminine participle gives \"she\" (README pronoun rule 2), not the impersonal \"it\"."
 - word: "lam.1.12#12"
   before: "[there]"
   why: "εἰ ἔστιν ἄλγος: existential; \"if is ache\" does not read."
-- word: "lam.1.14#20"
-  sense: because
-  why: "ὅτι ἔδωκεν Κύριος ... ὀδύνας: the reason for the weakness."
-- word: "lam.1.16#7"
-  sense: because
-  why: "ὅτι ἐμακρύνθη ἀπ’ ἐμοῦ ὁ παρακαλῶν με: the reason for the weeping."
-- word: "lam.1.16#23"
-  sense: because
-  why: "ὅτι ἐκραταιώθη ὁ ἐχθρός: the reason the sons are desolate."
-- word: "lam.1.17#7"
-  subject: ""
-  before: "[there]"
-  why: "οὐκ ἔστιν ὁ παρακαλῶν αὐτήν: existential, as 1:9."
 - word: "lam.1.17#19"
   after: "[are]"
   why: "κύκλῳ αὐτοῦ οἱ θλίβοντες αὐτόν: a verbless clause that does not read without it."
-- word: "lam.1.18#5"
-  sense: because
-  why: "ὅτι στόμα αὐτοῦ παρεπίκρανα: the reason the Lord is righteous (in judging)."
-- word: "lam.1.19#15"
-  tag: "N-NPM"
-  sense: elder
-  why: "οἱ πρεσβύτεροί μου: the elders, an office beside the priests (as judg.11.5#4), not \"my older\"."
-- word: "lam.1.19#21"
-  sense: because
-  why: "ὅτι ἐζήτησαν βρῶσιν: why they failed."
-- word: "lam.1.20#17"
-  sense: because
-  why: "ὅτι παραπικραίνουσα παρεπικράνθην: the reason for the turmoil."
-- word: "lam.1.21#8"
-  subject: ""
-  before: "[there]"
-  why: "οὐκ ἔστιν ὁ παρακαλῶν με: existential, as 1:9; \"the [one] comforting is not me\" was false."
-- word: "lam.1.22#22"
-  sense: because
-  why: "ὅτι πολλοὶ οἱ στεναγμοί μου: the reason for the plea."
 - word: "lam.1.22#23"
   after: "[are]"
   why: "πολλοὶ οἱ στεναγμοί μου: a verbless clause; \"because many my groanings\" does not read."
 - word: "lam.2.2#8"
   tag: "N-GSM"
   why: "πάντα τὰ ὡραῖα Ἰακώβ: the genitive, \"all the beautiful [things] of Jacob\", the object of καθεῖλεν; taken as the subject it said \"Jacob took down\" (false)."
-- word: "lam.2.2#9"
-  subject: "he/she/it"
-  why: "καθεῖλεν after a \"·\": no stated subject (Ἰακώβ is a genitive), so the open pronoun."
 - word: "lam.2.4#29"
   english: "his/its"
   why: "τὸν θυμὸν αὐτοῦ: the fury of the one pouring it out, not of the fire (πῦρ), the nearest noun; the open form."
 - word: "lam.2.5#1"
   lemma: "Ἥ"
   tag: "N-PRI"
-  sense: name
   why: "The acrostic heading He, printed Ἥ, not the relative ἥ (\"Which.\")."
 - word: "lam.2.5#2"
   subject: ""
   why: "Ἐγενήθη Κύριος ὡς ἐχθρός: Κύριος is the subject; \"He came to be [the] Lord\" made it a predicate (false)."
-- word: "lam.2.5#6"
-  subject: "he/she/it"
-  why: "κατεπόντισεν Ἰσραήλ: Israel is the object; with Ἰσραήλ read as the subject it said \"Israel drowned\" (false)."
 - word: "lam.2.5#7"
   tag: "N-ASM"
   why: "κατεπόντισεν Ἰσραήλ: Israel is the object, not the subject (as #6)."
@@ -548,31 +407,6 @@
 - word: "lam.2.8#21"
   tag: "N-NSN"
   why: "καὶ τεῖχος ὁμοθυμαδὸν ἠσθένησεν: τεῖχος is the subject."
-- word: "lam.2.8#23"
-  subject: ""
-  why: "τεῖχος is the stated subject of ἠσθένησεν; no second pronoun."
-- word: "lam.2.9#21"
-  before: "[there]"
-  why: "οὐκ ἔστιν νόμος: existential; \"is not law\" does not read."
-- word: "lam.2.10#7"
-  tag: "N-NPM"
-  sense: elder
-  why: "ἐσιώπησαν πρεσβύτεροι θυγατρὸς Σειών: the elders, subject; the comparative reading said \"older than daughter of Zion\" (false)."
-- word: "lam.2.12#6"
-  after: "[is]"
-  why: "Ποῦ σῖτος καὶ οἶνος;: a verbless question; \"Where grain and wine?\" does not read."
-- word: "lam.2.13#19"
-  sense: because
-  why: "ὅτι ἐμεγαλύνθη ποτήριον συντριβῆς σου: the reason no one can heal; after \"?\" \"That cup\" read as a demonstrative."
-- word: "lam.2.17#5"
-  subject: "he/she/it"
-  why: "ἃ ἐνεθυμήθη: the relative is the object; \"which pondered\" made it the subject."
-- word: "lam.2.17#10"
-  subject: "he/she/it"
-  why: "ἃ ἐνετείλατο: the relative is the object; \"which commanded\" made it the subject."
-- word: "lam.2.17#23"
-  subject: "he/she/it"
-  why: "ὕψωσεν κέρας θλίβοντός σε: the Lord raised the horn of the one afflicting you; read with κέρας as subject it said \"horn ... raised high you\" (false)."
 - word: "lam.2.17#24"
   tag: "N-ASN"
   why: "κέρας is the object of ὕψωσεν (as #23)."
@@ -591,9 +425,6 @@
 - word: "lam.2.19#32"
   sense: exit
   why: "ἐπ’ ἀρχῆς πασῶν ἐξόδων: the outlets of the streets, as at 4:1, not \"exoduses\". Coordinator, for consistency with the Lam 3-5 range."
-- word: "lam.2.20#18"
-  subject: ""
-  why: "φονευθήσονται νήπια θηλάζοντα μαστούς: νήπια is the stated subject; no second pronoun."
 - word: "lam.2.22#10"
   subject: ""
   before: "[there]"

@@ -4,6 +4,12 @@
 #   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
 # Ecclesiastes 10-12
 
+- word: "eccl.3.14#5"
+  sense: make
+  why: "πάντα ὅσα ἐποίησεν ὁ θεός, αὐτὰ ἔσται εἰς τὸν αἰῶνα: the things God made, which endure."
+- word: "eccl.7.29#6"
+  sense: make
+  why: "ἐποίησεν ὁ θεὸς σὺν τὸν ἄνθρωπον εὐθῆ: God made the human upright (double accusative), not a deed."
 - word: "eccl.10.1#7"
   after: "[is]"
   why: "τίμιον ὁ λόγος σοφίας: verbless; \"precious the word of wisdom\" does not read as a sentence."
@@ -37,17 +43,10 @@
   why: "πνεῦμα is the subject of ἀναβῇ; read as accusative the verb got its own pronoun."
 - word: "eccl.10.4#11"
   sense: let-go
-  subject: ""
   why: "τόπον σου μὴ ἀφῇς: a prohibition, \"do not let go your place\" (leave it), not \"forgive\"; with the object before μή the rule gave \"you do not\", a statement for a command."
-- word: "eccl.10.4#12"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.10.4#15"
   tag: "N-APF"
   why: "ἁμαρτίας μεγάλας: accusative plural, the object of καταπαύσει, agreeing with μεγάλας."
-- word: "eccl.10.5#1"
-  before: "[There]"
-  why: "ἔστιν πονηρία: existential; \"Is malice which I saw\" does not read."
 - word: "eccl.10.5#4"
   tag: "V-2AAI-1S"
   why: "The speaker's \"I saw\" (ἴδον), as throughout Ecclesiastes; no third plural subject."
@@ -57,9 +56,6 @@
 - word: "eccl.10.6#6"
   tag: "A-DPN"
   why: "μεγάλοις agrees with neuter ὕψεσι: \"in great heights\", not \"to great\"."
-- word: "eccl.10.6#11"
-  subject: ""
-  why: "πλούσιοι is the stated subject before the verb: \"rich ... will be seated\", no second pronoun."
 - word: "eccl.10.7#1"
   tag: "V-2AAI-1S"
   why: "The speaker's \"I saw\" (ἴδον), as 10:5."
@@ -72,9 +68,6 @@
 - word: "eccl.10.10#15"
   after: "[is]"
   why: "περισσεία τῷ ἀνδρὶ οὐ σοφία: verbless clause."
-- word: "eccl.10.11#6"
-  english: "whispering"
-  why: "ἐν οὐ ψιθυρισμῷ: the dative after ἐν takes no \"to\" (rule fault: the dative helper doubled inside ἐν past οὐ)."
 - word: "eccl.10.12#3"
   after: "[are]"
   why: "λόγοι στόματος σοφοῦ χάρις: verbless clause."
@@ -105,21 +98,12 @@
 - word: "eccl.10.19#18"
   tag: "A-NPN"
   why: "τὰ πάντα is the subject, as #17."
-- word: "eccl.10.20#17"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.10.20#18"
   tag: "N-NSN"
   why: "πετεινὸν τοῦ οὐρανοῦ is the subject of ἀποίσει; read as accusative the verb got its own pronoun."
 - word: "eccl.10.20#26"
   english: "the [one having]"
   why: "ὁ τὰς πτέρυγας: the article stands for \"the [one having] the wings\" (no participle in Swete's text); \"the the wings\" does not read."
-- word: "eccl.11.1#9"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "eccl.11.2#9"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.11.3#13"
   tag: "N-NSN"
   why: "ξύλον is the subject of πέσῃ, not its object."
@@ -129,25 +113,18 @@
 - word: "eccl.11.3#26"
   tag: "N-NSN"
   why: "τὸ ξύλον is the subject of πεσεῖται."
-- word: "eccl.11.5#6"
-  english: "what"
-  why: "τίς ἡ ὁδός: of a thing, \"what\"."
 - word: "eccl.11.5#10"
   after: "[is]"
   why: "τίς ἡ ὁδὸς τοῦ πνεύματος: verbless indirect question."
+- word: "eccl.11.5#24"
+  sense: make
+  why: "τὰ ποιήματα τοῦ θεοῦ ὅσα ποιήσει τὰ σύμπαντα: God making all things, beside the child in the womb."
 - word: "eccl.11.6#3"
   tag: "N-DSN"
   why: "τῷ πρωί: the indeclinable πρωΐ as a dative after ἐν and its article."
 - word: "eccl.11.6#4"
   tag: "V-AAM-2S"
   why: "σπεῖρον: aorist imperative \"sow\", parallel to μὴ ἀφέτω; not the neuter participle."
-- word: "eccl.11.6#16"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "eccl.11.6#31"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: \"upon the same\", together; not the pronoun \"it\"."
 - word: "eccl.11.6#32"
   before: "[are]"
   why: "ἐὰν τὰ δύο ἐπὶ τὸ αὐτὸ ἀγαθά: verbless clause."
@@ -157,39 +134,21 @@
 - word: "eccl.11.7#6"
   before: "[it is]"
   why: "ἀγαθὸν τοῖς ὀφθαλμοῖς τοῦ βλέπειν: verbless clause with the infinitive as subject."
-- word: "eccl.11.8#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.11.8#2"
   sense: also
   why: "ὅτι καὶ ἐάν: adverbial καί, \"also if\"; \"Because and if\" does not read."
 - word: "eccl.11.8#24"
   after: "[is]"
   why: "πᾶν τὸ ἐρχόμενον ματαιότης: verbless clause."
-- word: "eccl.11.10#13"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.11.10#19"
   before: "[are]"
   why: "ἡ νεότης καὶ ἡ ἄνοια ματαιότης: verbless clause."
-- word: "eccl.12.1#11"
-  sense: which
-  why: "ἕως ὅτου \"until which\" (as 1 Kgdms 22:3); the relative rule took τοῦ κτίσαντος as a person antecedent."
-- word: "eccl.12.3#18"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.12.4#3"
   tag: "N-APF"
   why: "θύρας: accusative plural, the object of κλείσουσιν."
 - word: "eccl.12.5#7"
   after: "[are]"
   why: "θάμβοι ἐν τῇ ὁδῷ: verbless clause."
-- word: "eccl.12.5#23"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "eccl.12.6#2"
-  sense: which
-  why: "ἕως ὅτου \"until which\", as 12:1."
 - verse: "eccl.12.9"
   why: "Ἐκκλησιαστής without the article after ἐγένετο opened speech (\"it came to be, Wise preacher\", rule fault: a capital common noun after a verb taken as speech); it is the subject, σοφός the predicate. [is] for the verbless περισσὸν ὅτι."
   literal:
@@ -211,19 +170,6 @@
     - ["orderly", 16]
     - ["of parables.", [17, parable, "παραβολή"]]
     - ["Many", 18]
-- verse: "eccl.12.10"
-  why: "Ἐκκλησιαστής after ἐζήτησεν opened speech (\"he/she/it sought, Preacher to find\"), as 12:9; it is the subject."
-  literal:
-    - ["preacher", [2, preacher, "ἐκκλησιαστής"]]
-    - ["sought", 1]
-    - ["to find", [3, infinitive], 4]
-    - ["words", 5]
-    - ["of will", 6]
-    - ["and", 7]
-    - ["written", 8]
-    - ["of uprightness,", 9]
-    - ["words", 10]
-    - ["of truth.", 11]
 - word: "eccl.12.11#2"
   after: "[are]"
   why: "λόγοι σοφῶν ὡς τὰ βούκεντρα: verbless clause."
@@ -236,21 +182,9 @@
 - word: "eccl.12.12#16"
   after: "[is]"
   why: "μελέτη πολλὴ κόπωσις σαρκός: verbless clause."
-- word: "eccl.12.12#17"
-  english: "much"
-  why: "μελέτη πολλή: singular, \"much\"; verbless clause \"much meditation [is] weariness of flesh\"."
-- word: "eccl.12.13#4"
-  sense: all
-  why: "τὸ πᾶν: \"the whole\", all; not \"every\"."
-- word: "eccl.12.13#14"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.12.13#15"
   after: "[is]"
   why: "τοῦτο πᾶς ὁ ἄνθρωπος: verbless clause."
-- word: "eccl.12.14#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.12.14#12"
   english: "disregarded"
   why: "ἐν παντὶ παρεωραμένῳ: the dative after ἐν takes no \"to\"."
@@ -290,26 +224,6 @@
 - word: "eccl.7.8#7"
   after: "[is]"
   why: "ἀγαθὸν μακρόθυμος ὑπὲρ ὑψηλόν: a second verbless clause, asyndetic."
-- verse: "eccl.7.10"
-  why: "μὴ εἴπῃς is a prohibition, \"Do not say\"; the question mark belongs to the quoted speech, and the μή-question rule made it \"Shall you say\" (with (sense not) it gave the statement \"You do not say\"). Rule fault: a μή + second person subjunctive before speech whose question mark ends the sentence."
-  literal:
-    - ["Do not say,", 1, 2]
-    - ["What", 3]
-    - ["came to be", 4]
-    - ["that", 5]
-    - ["the former", 6, [8, attributive], [9, former, "πρότερος"]]
-    - ["days", 7]
-    - ["were", 10]
-    - ["good", [11, good, "ἀγαθός"]]
-    - ["beyond", 12]
-    - ["these?", 13]
-    - ["That", 14]
-    - ["not", 15]
-    - ["in", 16]
-    - ["wisdom", 17]
-    - ["you questioned", [18, question, "ἐπερωτάω"]]
-    - ["concerning", 19]
-    - ["this.", 20]
 - word: "eccl.7.11#1"
   after: "[is]"
   why: "ἀγαθὴ σοφία μετὰ κληρονομίας: verbless; ἀγαθή is the predicate."
@@ -324,18 +238,8 @@
   before: "[there]"
   why: "ἔστιν δίκαιος ἀπολλύμενος: existential, \"[there] is righteous [one] perishing\"; \"he is righteous\" named someone."
 - word: "eccl.7.15#15"
-  subject: ""
   before: "[there]"
   why: "ἔστιν ἀσεβὴς μένων: existential, as eccl.7.15#8."
-- word: "eccl.7.16#4"
-  english: "much"
-  why: "πολύ adverbial, \"much\"; \"righteous many\" does not read."
-- word: "eccl.7.17#3"
-  english: "much"
-  why: "πολύ adverbial, \"much\", as eccl.7.16#4."
-- word: "eccl.7.17#14"
-  english: "your"
-  why: "ἐν οὐ καιρῷ σου: the dative after ἐν takes no \"to\" (the moved possessive carried it); the οὐ between hid the preposition (\"in not to your season\")."
 - verse: "eccl.7.18"
   why: "τὸ ἀντέχεσθαί σε: σε is the infinitive's accusative subject (ἀντέχομαι takes a genitive object); the rules gave \"to cling you\", an object. Written \"you to cling\" as the rules write an accusative subject of εἶναι."
   literal:
@@ -358,9 +262,6 @@
     - ["all", 22]
     - ["the [things]", 21]
     - ["will go forth.", 20]
-- word: "eccl.7.20#10"
-  sense: do
-  why: "ποιήσει ἀγαθόν: do good."
 - word: "eccl.7.26#20"
   sense: bond
   after: "[is]"
@@ -387,21 +288,9 @@
   lemma: "θέλω"
   tag: "V-FAI-3S"
   why: "ὃ ἐὰν θελήσει: the future of θέλω, \"whatever he will want\"; the New Testament's reading was the noun θέλησις."
-- word: "eccl.8.3#17"
-  sense: do
-  why: "ποιήσει: do what he wants."
-- word: "eccl.8.4#9"
-  sense: do
-  why: "Τί ποιεῖς; \"What do you do?\""
 - word: "eccl.8.6#11"
   after: "[is]"
   why: "γνῶσις τοῦ ἀνθρώπου πολλὴ ἐπ’ αὐτόν: verbless."
-- word: "eccl.8.8#2"
-  before: "[There]"
-  why: "οὐκ ἔστιν ἄνθρωπος ἐξουσιάζων: existential; \"Is not human ...\" read as a question."
-- word: "eccl.8.8#14"
-  before: "[there]"
-  why: "οὐκ ἔστιν ἐξουσία: existential."
 - word: "eccl.8.8#21"
   before: "[there]"
   why: "οὐκ ἔστιν ἀποστολή: existential."
@@ -432,27 +321,9 @@
     - ["this", 24]
     - ["[is]"]
     - ["vanity.", [25, vanity, "ματαιότης"]]
-- word: "eccl.8.11#3"
-  before: "[there]"
-  why: "οὐκ ἔστιν γινομένη ἀντίρρησις: existential; \"That is not contradiction\" made ὅτι a demonstrative."
-- word: "eccl.8.11#8"
-  sense: do
-  why: "τῶν ποιούντων τὸ πονηρόν: doing evil."
-- word: "eccl.8.11#22"
-  sense: do
-  why: "τοῦ ποιῆσαι τὸ πονηρόν: do evil."
-- word: "eccl.8.12#1"
-  english: "Who"
-  why: "ὃς ἥμαρτεν: the one who sinned, a person."
-- word: "eccl.8.12#3"
-  sense: do
-  why: "ἐποίησεν τὸ πονηρόν: did evil."
 - word: "eccl.8.13#13"
   english: "who"
   why: "ὃς οὐκ ἔστιν φοβούμενος: the ungodly person (τῷ ἀσεβεῖ), not the shadow."
-- word: "eccl.8.14#1"
-  before: "[There]"
-  why: "ἔστιν ματαιότης: existential."
 - word: "eccl.8.14#9"
   subject: ""
   before: "[there]"
@@ -584,15 +455,6 @@
 - word: "eccl.9.9#25"
   after: "[is]"
   why: "αὐτὸ μερίς σου: verbless."
-- word: "eccl.9.10#9"
-  sense: do
-  why: "τοῦ ποιῆσαι: what your hand finds to do."
-- word: "eccl.9.10#14"
-  sense: do
-  why: "ποίησον: do it."
-- word: "eccl.9.10#17"
-  before: "[there]"
-  why: "οὐκ ἔστιν ποίημα ...: existential."
 - word: "eccl.9.11#11"
   before: "[is]"
   why: "οὐ τοῖς κούφοις δρόμος: verbless; the clauses after are elliptic."
@@ -648,24 +510,13 @@
   lemma: "ἀνάπαυσις"
   tag: "N-DSF"
   why: "ἐν ἀναπαύσει: the noun \"in rest\" after ἐν, not the future of ἀναπαύω."
-- word: "eccl.9.17#8"
-  english: "of exercising authority"
-  why: "κραυγὴν ἐξουσιαζόντων: the genitive depends on κραυγήν; the verb's (genitive \"over\") gave \"outcry over exercising\"."
 - word: "eccl.9.18#1"
   after: "[is]"
   why: "ἀγαθὴ σοφία ὑπὲρ σκεύη: verbless; ἀγαθή is the predicate."
 # Ecclesiastes 4-6
-- word: "eccl.4.1#20"
-  subject: ""
-  before: "[there]"
-  why: "οὐκ ἔστιν αὐτοῖς παρακαλῶν: existential, \"[there] is not to them [one] comforting\"; \"he is not to them comforting\" named someone."
 - word: "eccl.4.1#22"
   before: "[one]"
   why: "παρακαλῶν is substantival, the subject of the existential ἔστιν."
-- word: "eccl.4.1#31"
-  subject: ""
-  before: "[there]"
-  why: "As eccl.4.1#20."
 - word: "eccl.4.1#33"
   before: "[one]"
   why: "As eccl.4.1#22."
@@ -700,9 +551,6 @@
 - word: "eccl.4.6#1"
   after: "[is]"
   why: "ἀγαθὸν πλήρωμα ... ὑπὲρ πλήρωμα ...: verbless clause."
-- word: "eccl.4.8#1"
-  before: "[There]"
-  why: "ἔστιν εἷς: existential; \"Is one\" does not read."
 - word: "eccl.4.8#5"
   before: "[there]"
   why: "οὐκ ἔστιν δεύτερος: existential."
@@ -718,17 +566,12 @@
 - word: "eccl.4.9#6"
   english: "to whom"
   why: "οἷς takes up δύο, two persons; with no noun the rule gave \"to which\"."
-- word: "eccl.4.10#1"
-  sense: because
-  why: "ὅτι gives the reason for 4:9."
 - word: "eccl.4.10#19"
-  subject: ""
   before: "[there]"
   why: "καὶ μὴ ᾖ δεύτερος: existential, \"and [there] not be second\"; \"and not be second\" read as said of the one who falls."
 - word: "eccl.4.11#3"
   lemma: "ἐάν"
   tag: "COND"
-  sense: if
   why: "καί γε ἂν κοιμηθῶσιν δύο: ἄν here is ἐάν \"if\" (contracted, with the subjunctive), not the particle \"ever\"."
 - word: "eccl.4.11#7"
   after: "[is]"
@@ -739,12 +582,6 @@
 - word: "eccl.4.13#2"
   sense: boy
   why: "παῖς set against the old king (and νεανίσκος in 4:15): a boy, not a servant."
-- word: "eccl.4.14#1"
-  sense: because
-  why: "ὅτι gives the reason for 4:13."
-- word: "eccl.4.14#9"
-  sense: because
-  why: "ὅτι καί γε: the second reason."
 - word: "eccl.4.14#14"
   english: "his/its"
   why: "αὐτοῦ is the king's or the boy's; the rule took the thing nearest (οἴκου), \"its\"."
@@ -764,33 +601,15 @@
 - word: "eccl.4.16#20"
   english: "him/it"
   why: "ἐπ’ αὐτῷ is the youth's; the rule took λαῷ, \"upon it\"."
-- word: "eccl.4.16#21"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.4.16#24"
   after: "[is]"
   why: "καί γε τοῦτο ματαιότης: verbless."
 - word: "eccl.5.1#20"
   after: "[is]"
   why: "ὑπὲρ δόμα τῶν ἀφρόνων θυσία σου: verbless clause."
-- word: "eccl.5.1#23"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "eccl.5.1#28"
-  sense: do
-  why: "ποιεῖν κακόν: to do evil."
-- word: "eccl.5.2#18"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.5.2#20"
   after: "[is]"
   why: "ὅτι ὁ θεὸς ἐν τῷ οὐρανῷ ἄνω: verbless clause."
-- word: "eccl.5.3#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "eccl.5.4#12"
-  before: "[There]"
-  why: "οὐκ ἔστιν θέλημα: existential; \"Is not will\" does not read."
 - verse: "eccl.5.5"
   why: "τὸ μὴ εὔξασθαί σε: σε is the infinitive's subject, and ἢ after ἀγαθόν is \"than\"; the rules gave \"not to vow you, or to vow you\", which makes \"you\" the thing vowed (rule fault: an articular infinitive's accusative subject outside a preposition). [is] for the verbless clause."
   literal:
@@ -805,34 +624,6 @@
     - ["and", 10]
     - ["not", 11]
     - ["to repay.", 12]
-- verse: "eccl.5.6"
-  why: "χειρῶν σῶν: the possessive adjective after an anarthrous noun stayed after it, \"of hands of your\" (rule fault: σός after its noun without the article should go before it, \"of your hands\"); τοῦ ἐξαμαρτῆσαι after δῷς τὸ στόμα σου is purpose, \"to cause to sin\", not \"of causing\"."
-  literal:
-    - ["Do not give", 1, 2]
-    - ["your", 5]
-    - ["mouth", [3, absorbed], 4]
-    - ["to cause to sin", [6, infinitive], [7, cause-to-sin, "ἐξαμαρτάνω"]]
-    - ["your", 10]
-    - ["flesh,", [8, absorbed], 9]
-    - ["and", 11]
-    - ["do not say", 12, 13]
-    - ["before", 14]
-    - ["face", 15]
-    - ["of God", [16, unrendered], 17]
-    - ["that,", 18]
-    - ["He/she/it is", 20]
-    - ["ignorance,", 19]
-    - ["so that", 21]
-    - ["God", [24, unrendered], 25]
-    - ["may not become angry", 22, [23, become-angry, "ὀργίζω"]]
-    - ["upon", 26]
-    - ["your", 28]
-    - ["voice", 27]
-    - ["and", 29]
-    - ["may ravage", [30, ravage, "διαφθείρω"]]
-    - ["the doings", 31, [32, doing, "ποίημα"]]
-    - ["of your", [34, your, "σός"]]
-    - ["hands.", 33]
 - verse: "eccl.5.7"
   why: "σὺ τὸν θεὸν φοβοῦ: φοβοῦ is an imperative; in Greek order \"that you God fear\" read as a statement (a statement for a command). The imperative goes before its object, σύ set off as the one addressed. ὅτι twice gives the reason."
   literal:
@@ -849,9 +640,6 @@
     - ["you,", 11]
     - ["fear", 14]
     - ["God.", [12, unrendered], 13]
-- word: "eccl.5.8#13"
-  subject: ""
-  why: "μὴ θαυμάσῃς: a prohibition, \"do not marvel\"; after the ἐάν clause the rule gave \"you do not marvel\", a statement for a command."
 - word: "eccl.5.10#15"
   after: "[is]"
   why: "καί γε τοῦτο ματαιότης: verbless."
@@ -859,25 +647,15 @@
   lemma: "ἀνδρεία"
   tag: "N-NSF"
   why: "τί ἀνδρεία: the noun (manliness), not the adjective."
-- word: "eccl.5.11#13"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.5.11#18"
   english: "his/its"
   why: "αὐτοῦ is the owner's (τῷ παρ’ αὐτῆς); the rule took the thing nearest."
 - word: "eccl.5.12#1"
   after: "[is]"
   why: "γλυκὺς ὕπνος τοῦ δούλου: verbless clause."
-- word: "eccl.5.12#17"
-  subject: ""
-  before: "[there]"
-  why: "οὐκ ἔστιν ἀφίων αὐτόν: existential, \"[there] is not [one] allowing him\", as eccl.4.1#20."
 - word: "eccl.5.12#18"
   before: "[one]"
   why: "ἀφίων is substantival, the subject of the existential ἔστιν."
-- word: "eccl.5.13#1"
-  before: "[There]"
-  why: "ἔστιν ἀρρωστία: existential."
 - word: "eccl.5.13#4"
   tag: "V-2AAI-1S"
   why: "The preacher speaks of himself: \"which I saw\" (5:18 ἴδον ἐγώ)."
@@ -885,7 +663,6 @@
   subject: "he/she/it"
   why: "καὶ ἐγέννησεν υἱόν: the wealth does not beget; with no pronoun the verb read as continuing ὁ πλοῦτος."
 - word: "eccl.5.14#14"
-  subject: ""
   before: "[there]"
   why: "οὐκ ἔστιν ἐν χειρὶ αὐτοῦ οὐδέν: existential."
 - verse: "eccl.5.15"
@@ -925,9 +702,6 @@
 - word: "eccl.5.18#30"
   english: "his/its"
   why: "ζωῆς αὐτοῦ is the man's; the rule took the thing nearest, \"its life\"."
-- word: "eccl.5.18#36"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.5.18#37"
   after: "[is]"
   why: "ὅτι αὐτὸ μερὶς αὐτοῦ: verbless clause."
@@ -937,24 +711,12 @@
 - word: "eccl.5.19#29"
   english: "his/its"
   why: "μόχθῳ αὐτοῦ is the man's; the rule took the thing nearest."
-- word: "eccl.5.20#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "eccl.5.20#10"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "eccl.6.1#1"
-  before: "[There]"
-  why: "ἔστιν πονηρία: existential, as eccl.10.5#1."
 - word: "eccl.6.1#4"
   tag: "V-2AAI-1S"
   why: "The preacher speaks of himself: \"which I saw\"."
 - word: "eccl.6.2#32"
   english: "him/it"
   why: "ἀπ’ αὐτοῦ is the wealth's; the rule took θεός, \"from him\"."
-- word: "eccl.6.2#33"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.6.2#37"
   english: "him/it"
   why: "φάγεται αὐτόν: the wealth (πλοῦτον) is eaten; the rule took ἀνήρ, \"eat him\"."
@@ -967,15 +729,9 @@
 - word: "eccl.6.3#32"
   after: "[is]"
   why: "Ἀγαθὸν ὑπὲρ αὐτὸν τὸ ἔκτρωμα: verbless clause."
-- word: "eccl.6.4#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.6.7#3"
   after: "[is]"
   why: "πᾶς μόχθος ἀνθρώπου εἰς στόμα αὐτοῦ: verbless clause."
-- word: "eccl.6.8#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.6.8#2"
   after: "[is]"
   why: "περισσεία τῷ σοφῷ ὑπὲρ τὸν ἄφρονα: verbless clause."
@@ -988,47 +744,16 @@
 - word: "eccl.6.10#2"
   sense: anything
   why: "Εἴ τι ἐγένετο: neuter τι, \"anything\"; \"one\" read as a person."
-- word: "eccl.6.11#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "eccl.6.11#2"
-  subject: ""
-  before: "[there]"
-  why: "εἰσὶν λόγοι πολλοί: existential; \"that are many words\" does not read."
 - word: "eccl.6.11#8"
   after: "[is]"
   why: "τί περισσὸν τῷ ἀνθρώπῳ;: verbless question (the τί rule did not supply it with τί as an adjective)."
-- word: "eccl.6.12#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "eccl.6.12#20"
-  sense: because
-  why: "ὅτι gives the reason."
 # Ecclesiastes 1-3
-- verse: "eccl.1.1"
-  why: "Ἐκκλησιαστοῦ, a capital common noun after ῥήματα, opened speech (\"Utterances, Of preacher\"; rule fault, as 12:9-10); it is the genitive of ῥήματα."
-  literal:
-    - ["Utterances", 1]
-    - ["of preacher", [2, preacher, "ἐκκλησιαστής"]]
-    - ["of son", 3]
-    - ["of Dauid", 4]
-    - ["king", 5]
-    - ["of Israel", 6]
-    - ["in", 7]
-    - ["Ierousalem.", [8, name, "Ἰερουσαλήμ"]]
 - word: "eccl.1.2#10"
   before: "[are]"
   why: "τὰ πάντα ματαιότης: verbless clause."
-- word: "eccl.1.3#1"
-  english: "What"
-  why: "τίς περισσεία: of a thing, \"what\" (as 11:5)."
-- word: "eccl.1.3#2"
-  after: "[is]"
-  why: "τίς περισσεία τῷ ἀνθρώπῳ: verbless question."
 - word: "eccl.1.5#14"
   lemma: "ἕλκω"
   tag: "V-PAI-3S"
-  sense: drag
   why: "ἕλκει here is the verb, the sun drags (draws) into its place; not the noun ἕλκος \"sore\" of the Leviticus row."
 - word: "eccl.1.6#1"
   subject: ""
@@ -1039,38 +764,18 @@
 - word: "eccl.1.7#21"
   tag: "V-PAI-3P"
   why: "ἐπιστρέφουσιν is the finite verb of αὐτοί (\"they turn again\"), not a dative participle."
-- word: "eccl.1.8#3"
-  after: "[are]"
-  why: "πάντες οἱ λόγοι ἔγκοποι: verbless clause."
 - word: "eccl.1.9#4"
   after: "[is]"
   why: "αὐτὸ τὸ γενησόμενον: verbless answer."
 - word: "eccl.1.9#11"
   after: "[is]"
   why: "αὐτὸ τὸ ποιηθησόμενον: verbless answer."
-- word: "eccl.1.9#13"
-  english: "about to be made"
-  why: "ποιηθησόμενον is a future passive participle; the rules gave the active \"about to make\" (rule fault: future passive participle loses its voice)."
-- word: "eccl.1.9#14"
-  after: "[there]"
-  why: "οὐκ ἔστιν πᾶν πρόσφατον: existential; \"and is not any fresh\" does not read."
 - word: "eccl.1.10#1"
   english: "Who"
   why: "ὃς λαλήσει καὶ ἐρεῖ: the one who speaks is a person; no antecedent noun, so the rule gave \"which\"."
 - word: "eccl.1.11#4"
   english: "to the"
   why: "τοῖς πρώτοις: dative of the ones remembered, \"to the first\", parallel to τοῖς ἐσχάτοις; not the time helper \"on\"."
-- verse: "eccl.1.12"
-  why: "Ἐκκλησιαστής after Ἐγώ opened speech (\"I, I came to be preacher king\"; rule fault, as 12:9-10); it is in apposition to Ἐγώ, the subject of ἐγενόμην, βασιλεύς the predicate."
-  literal:
-    - ["I", 1]
-    - ["preacher", [2, preacher, "ἐκκλησιαστής"]]
-    - ["came to be", 3]
-    - ["king", 4]
-    - ["upon", 5]
-    - ["Israel", 6]
-    - ["in", 7]
-    - ["Ierousalem;", [8, name, "Ἰερουσαλήμ"]]
 - word: "eccl.1.14#1"
   tag: "V-2AAI-1S"
   why: "The speaker's \"I saw\" (εἶδον), as throughout Ecclesiastes; no third plural subject."
@@ -1083,12 +788,6 @@
 - word: "eccl.1.16#17"
   english: "who"
   why: "πᾶσιν οἳ ἐγένοντο ἔμπροσθέν μου: persons, the ones before me in Jerusalem."
-- word: "eccl.1.16#18"
-  subject: ""
-  why: "The relative οἵ is the subject of ἐγένοντο."
-- word: "eccl.1.18#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.1.18#5"
   before: "[is]"
   why: "ἐν πλήθει σοφίας πλῆθος γνώσεως: verbless clause."
@@ -1098,8 +797,6 @@
 - word: "eccl.2.3#25"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: \"until which\", as judg.3.30#22; the rules give the adverb \"where\"."
 - word: "eccl.2.3#29"
   after: "[is]"
@@ -1122,15 +819,9 @@
 - word: "eccl.2.10#9"
   tag: "V-2AAI-1S"
   why: "The speaker's \"I did not remove\" (ἀφεῖλον), parallel to ἀπεκώλυσα; οἱ ὀφθαλμοί is the subject of the relative clause only."
-- word: "eccl.2.10#21"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.2.11#24"
   before: "[are]"
   why: "τὰ πάντα ματαιότης: verbless clause."
-- word: "eccl.2.11#28"
-  after: "[there]"
-  why: "οὐκ ἔστιν περισσεία: existential; \"and is not excess\" does not read."
 - word: "eccl.2.12#12"
   english: "what"
   why: "τίς ἄνθρωπος: the interrogative with a noun, \"what human\"."
@@ -1147,32 +838,15 @@
 - word: "eccl.2.15#29"
   after: "[is]"
   why: "καί γε τοῦτο ματαιότης: verbless clause."
-- word: "eccl.2.16#1"
-  sense: because
-  after: "[there]"
-  why: "ὅτι gives the reason; οὐκ ἔστιν μνήμη is existential."
-- word: "eccl.2.17#6"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.2.17#7"
   after: "[is]"
   why: "πονηρὸν ἐπ’ ἐμὲ τὸ ποίημα: verbless clause."
-- word: "eccl.2.17#17"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.2.17#18"
   after: "[is]"
   why: "πάντα ματαιότης: verbless clause."
-- word: "eccl.2.18#13"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.2.19#25"
   after: "[is]"
   why: "καί γε τοῦτο ματαιότης: verbless clause."
-- word: "eccl.2.21#1"
-  sense: because
-  after: "[there]"
-  why: "ὅτι gives the reason; ἐστὶν ἄνθρωπος is existential."
 - word: "eccl.2.21#5"
   after: "[is]"
   why: "μόχθος αὐτοῦ ἐν σοφίᾳ: verbless clause."
@@ -1182,12 +856,6 @@
 - word: "eccl.2.21#28"
   after: "[is]"
   why: "καί γε τοῦτο ματαιότης: verbless clause."
-- word: "eccl.2.22#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "eccl.2.23#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.2.23#4"
   after: "[are]"
   why: "πᾶσαι αἱ ἡμέραι αὐτοῦ ἀλγημάτων: verbless clause."
@@ -1200,42 +868,20 @@
 - word: "eccl.2.24#2"
   subject: "[There]"
   why: "Οὐκ ἔστιν ἀγαθὸν ἀνθρώπῳ: existential, ἀγαθόν the subject; \"He/she/it is not good\" made ἀγαθόν a predicate."
-- word: "eccl.2.24#6"
-  subject: "he/she/it"
-  why: "ὃ φάγεται: ὅ is the object, the verb needs its own pronoun."
-- word: "eccl.2.24#9"
-  subject: "he/she/it"
-  why: "ὃ πίεται: as #6."
-- word: "eccl.2.25#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "eccl.2.26#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.2.26#36"
   after: "[is]"
   why: "καί γε τοῦτο ματαιότης: verbless clause."
 - word: "eccl.3.1#3"
   before: "[is]"
   why: "Τοῖς πᾶσιν ὁ χρόνος: verbless clause."
-- word: "eccl.3.9#1"
-  english: "What"
-  why: "τίς περισσεία: of a thing, \"what\", as 1:3."
-- word: "eccl.3.9#2"
-  after: "[is]"
-  why: "τίς περισσεία τοῦ ποιοῦντος: verbless question."
 - word: "eccl.3.10#1"
   tag: "V-2AAI-1S"
   why: "The speaker's \"I saw\" (εἶδον), as 1:14."
-- word: "eccl.3.11#33"
-  english: "end"
-  why: "μέχρι τέλους: the preposition takes the genitive; the helper \"of\" doubled it (\"up to of end\")."
 - word: "eccl.3.12#4"
   subject: "[there]"
   why: "οὐκ ἔστιν ἀγαθὸν ἐν αὐτοῖς: existential, ἀγαθόν the subject, as 2:24."
 - word: "eccl.3.14#8"
   tag: "P-NPN"
-  english: "they"
   why: "αὐτὰ ἔσται: αὐτά takes up πάντα ὅσα as the subject of ἔσται, not an object of ἐποίησεν."
 - word: "eccl.3.14#16"
   subject: "it"
@@ -1243,9 +889,6 @@
 - word: "eccl.3.14#22"
   subject: "it"
   why: "οὐκ ἔστιν ἀφελεῖν: impersonal, as #16."
-- word: "eccl.3.15#10"
-  subject: ""
-  why: "ὅσα is the stated subject of γέγονεν; not the impersonal \"it\"."
 - word: "eccl.3.16#3"
   tag: "V-2AAI-1S"
   why: "The speaker's \"I saw\" (εἶδον), as 1:14."
@@ -1255,9 +898,6 @@
 - word: "eccl.3.16#17"
   after: "[is]"
   why: "ἐκεῖ ὁ εὐσεβής: verbless clause."
-- word: "eccl.3.17#17"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.3.17#18"
   after: "[is]"
   why: "καιρὸς τῷ παντὶ πράγματι: verbless clause."
@@ -1267,9 +907,6 @@
 - word: "eccl.3.19#13"
   after: "[is]"
   why: "συνάντημα ἓν αὐτοῖς: verbless clause."
-- word: "eccl.3.19#38"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.3.19#39"
   after: "[is]"
   why: "πάντα ματαιότης: verbless clause."
@@ -1302,12 +939,27 @@
 - word: "eccl.3.22#5"
   subject: "[there]"
   why: "οὐκ ἔστιν ἀγαθόν: existential, ἀγαθόν the subject, as 2:24."
-- word: "eccl.3.22#16"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "eccl.3.22#17"
   after: "[is]"
   why: "αὐτὸ μερὶς αὐτοῦ: verbless clause."
-- word: "eccl.3.22#20"
-  sense: because
-  why: "ὅτι gives the reason."
+- word: "eccl.3.14#14"
+  english: "him/it"
+  why: "ἐπ’ αὐτῷ: of what God made (πάντα ὅσα ἐποίησεν ὁ θεός, αὐτά), or of God; the nearest agreeing noun is θεός. The open form."
+- word: "eccl.3.14#20"
+  english: "him/it"
+  why: "ἀπ’ αὐτοῦ: as ἐπ’ αὐτῷ before it; the open form."
+- word: "eccl.2.13#7"
+  helper: "to"
+  why: "ἐστὶν περισσεία τῇ σοφίᾳ: the dative of the possessor, \"there is advantage to wisdom\" over folly; not the means \"by\"."
+- word: "eccl.8.14#8"
+  sense: that
+  why: "ἔστιν ματαιότης ... ὅτι εἰσὶ δίκαιοι: what the vanity is, \"that\" (round 12b: the ὅτι rule reads a reason after ἔστιν)."
+- word: "eccl.8.14#11"
+  sense: that
+  why: "εἰσὶ δίκαιοι ὅτι φθάνει: \"that\" says what befalls them, not a reason (round 12b)."
+- word: "eccl.8.14#22"
+  sense: that
+  why: "εἰσὶν ἀσεβεῖς ὅτι φθάνει: as eccl.8.14#11, \"that\" (round 12b)."
+- word: "eccl.9.3#9"
+  sense: that
+  why: "τοῦτο πονηρὸν ... ὅτι συνάντημα ἓν τοῖς πᾶσιν: ὅτι says what the evil is, \"that\" (round 12b)."

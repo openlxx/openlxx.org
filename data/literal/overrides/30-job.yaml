@@ -10,9 +10,6 @@
 - word: "job.16.3#9"
   tag: "I-NSN"
   why: "τί is the subject of παρενοχλήσει: what will annoy you."
-- word: "job.16.3#10"
-  subject: ""
-  why: "τί is its subject; \"what will he/she/it annoy you\" made it the object."
 - word: "job.16.6#10"
   sense: also
   why: "ἐὰν δὲ καί: adverbial \"also\", not a second clause."
@@ -40,24 +37,14 @@
 - word: "job.16.17#11"
   before: "[is]"
   why: "Verbless εὐχὴ δέ μου καθαρά."
-- word: "job.16.19#13"
-  before: "[is]"
-  why: "Verbless ὁ δὲ συνίστωρ μου ἐν ὑψίστοις; the first clause reads after ἰδού."
-- word: "job.17.4#1"
-  sense: because
-  why: "ὅτι gives the reason, taken up by διὰ τοῦτο."
 - word: "job.17.8#2"
   subject: ""
   why: "θαῦμα is its stated subject; no doubled pronoun."
-- word: "job.17.8#10"
-  subject: ""
-  why: "δίκαιος is its stated subject; no doubled pronoun."
 - word: "job.17.12#5"
   after: "[is]"
   why: "Verbless φῶς ἐγγὺς ἀπὸ προσώπου σκότους."
 - word: "job.18.2#2"
   tag: "I-GSN"
-  english: "what"
   why: "μέχρι τίνος: until what [time], neuter, not \"who\"; μέχρι already gives the genitive, so no \"of\"."
 - word: "job.18.2#7"
   sense: also
@@ -81,18 +68,9 @@
 - word: "job.18.12#4"
   subject: ""
   why: "πτῶμα is its stated subject; no doubled pronoun."
-- word: "job.18.19#20"
-  subject: ""
-  why: "ἕτεροι is its stated subject; no doubled pronoun."
 - word: "job.18.21#6"
   after: "[is]"
   why: "Verbless οὗτος δὲ ὁ τόπος ...: the first clause has εἰσιν."
-- word: "job.18.21#10"
-  english: "of the [ones]"
-  why: "τῶν μὴ εἰδότων: the article heads the participle; rendered \"of the not of knowing\" (rule fault ursinia-vff.63, article + negated participle)."
-- word: "job.18.21#12"
-  english: "knowing"
-  why: "See #10: the helper \"of\" belongs to the article."
 - word: "job.19.2#2"
   tag: "I-GSN"
   why: "ἕως τίνος: until what [time], neuter, not \"who\"."
@@ -144,9 +122,6 @@
 - word: "job.19.27#16"
   subject: ""
   why: "πάντα is its stated subject; no doubled pronoun."
-- word: "job.19.28#3"
-  sense: also
-  why: "εἰ δὲ καί: adverbial \"also\"."
 - word: "job.19.28#14"
   english: "him/it"
   why: "ἐν αὐτῷ: the nearest thing (λόγου) was taken; open form."
@@ -198,19 +173,9 @@
     - ["my", 12]
     - ["bedding", [13, absorbed], [14, bedding, "στρωμνή"]]
     - ["has been strewn.", [11, strew, "στρωννύω"]]
-- verse: "job.18.7"
-  why: "θηρεύσαισαν ἐλάχιστοι: the substantive adjective is the subject; \"May they hunt least\" read it as an adverb. Written as the wish rule writes a stated subject."
-  literal:
-    - ["May", [1, hunt, "θηρεύω"]]
-    - ["least [ones]", [2, least, "ἐλάχιστος"]]
-    - ["hunt", {cont: 1}]
-    - ["the [things] belonging", 3, 4]
-    - ["of him/it,", 5]
-    - ["but", 7]
-    - ["may", [6, slip, "σφάλλω"]]
-    - ["his/its", 8]
-    - ["counsel", [9, absorbed], 10]
-    - ["slip.", {cont: 6}]
+- word: "job.18.7#2"
+  after: "[ones]"
+  why: "θηρεύσαισαν ἐλάχιστοι: the substantive adjective is the subject (the rule, round 4); \"[ones]\" supplied, \"least hunt\" reads as an adverb."
 - verse: "job.18.13"
   why: "κατέδεται ... θάνατος: θάνατος is the subject, at the clause end; the rules gave \"he/she/it will devour his/its beautiful death\", making death the thing devoured. The subject moves before its verb; τὰ ὡραῖα takes [things]."
   literal:
@@ -235,18 +200,6 @@
     - ["marvel", 8]
     - ["had", 7]
     - ["first [ones].", 5]
-- verse: "job.19.19"
-  why: "οἱ ἰδόντες με: the articular participle subject moved without its object, \"The [ones] having seen abhorred me me\" (rule fault ursinia-vff.67 (6))."
-  literal:
-    - ["The [ones] having seen", 3, 4]
-    - ["me", 5]
-    - ["abhorred", [1, abhor, "βδελύσσομαι"]]
-    - ["me;", 2]
-    - ["whom", 6]
-    - ["indeed", 7]
-    - ["I had loved,", [8, love, "ἀγαπάω"]]
-    - ["they uprose", [9, uprise, "ἐπανίστημι"]]
-    - ["to me.", 10]
 # Job 23-27
 - word: "job.23.4#10"
   lemma: "ἔλεγχος"
@@ -272,18 +225,9 @@
 - word: "job.23.9#8"
   tag: "A-APN"
   why: "δεξιά: neuter plural object like ἀριστερά, \"right [things]\"; read as a feminine nominative it gave the subject \"she\"."
-- word: "job.23.13#3"
-  sense: also
-  why: "εἰ δὲ καί: adverbial \"also\"."
-- word: "job.24.2#4"
-  subject: ""
-  why: "ἀσεβεῖς is its stated subject; no doubled pronoun."
 - word: "job.24.3#1"
   tag: "N-ASN"
   why: "ὑποζύγιον is the object of ἀπήγαγον; as a nominative it was the one leading away."
-- word: "job.24.3#3"
-  subject: "they"
-  why: "ἀπήγαγον: the 3rd plural has no stated subject once ὑποζύγιον is the object."
 - word: "job.24.3#6"
   tag: "N-GSF"
   why: "βοῦν χήρας: the widow's ox, genitive singular, not \"widows\" as a second object."
@@ -296,9 +240,6 @@
 - word: "job.24.12#20"
   tag: "V-RMI-3S"
   why: "ἐπισκοπὴν οὐ πεποίηται: middle with an object, \"has he not made visitation\", not passive."
-- word: "job.24.14#6"
-  subject: "he"
-  why: "παρέδωκεν: the masculine participle γνούς gives the gender; with no pronoun \"their works handed over them\" made the works the actor."
 - word: "job.24.14#12"
   subject: ""
   why: "καὶ ... ἔσται: joined to παρέδωκεν, same subject; the impersonal \"it\" was wrong."
@@ -329,9 +270,6 @@
 - word: "job.25.2#8"
   english: "him/it"
   why: "παρ’ αὐτοῦ: the rules took the thing φόβος; open form."
-- word: "job.25.3#10"
-  english: "whom"
-  why: "τίνας: accusative, \"whom\" (rule fault ursinia-vff.63)."
 - word: "job.25.5#7"
   after: "[are]"
   why: "ἄστρα δὲ οὐ καθαρά: verbless; \"stars not clean\" is no sentence."
@@ -341,12 +279,8 @@
 - word: "job.25.6#7"
   after: "[is]"
   why: "υἱὸς ἀνθρώπου σκώληξ: verbless."
-- word: "job.26.6#1"
-  after: "[is]"
-  why: "γυμνὸς ὁ ᾅδης: verbless; \"Naked Hades\" is no sentence."
 - word: "job.26.7#8"
   tag: "A-GSN-N"
-  sense: nothing
   why: "ἐπὶ οὐδενός: neuter, \"upon nothing\", parallel to ἐπ’ οὐδέν."
 - word: "job.26.8#5"
   english: "his/its"
@@ -366,7 +300,6 @@
 - word: "job.27.3#10"
   lemma: "θεῖος"
   tag: "A-NSN"
-  sense: divine
   why: "πνεῦμα θεῖον: the adjective \"divine\", not θεῖον \"sulfur\"."
 - word: "job.27.8#2"
   english: "what"
@@ -377,31 +310,12 @@
 - word: "job.27.14#13"
   sense: also
   why: "ἐὰν δὲ καί: adverbial \"also\"."
-- word: "job.27.17#4"
-  subject: ""
-  why: "δίκαιοι is its stated subject; with \"they\" it read as \"these all-righteous\" object."
-- word: "job.27.17#10"
-  subject: ""
-  why: "ἀληθινοί is its stated subject; no doubled pronoun."
 - word: "job.27.21#9"
   english: "him/it"
   why: "λικμήσει αὐτόν: the same one as the first αὐτόν; the rules took καύσων, the clause's own subject; open form."
 - word: "job.27.21#13"
   english: "his/its"
   why: "τόπου αὐτοῦ: the rules took a thing; open form."
-- verse: "job.24.4"
-  why: "ἐκρύβησαν πρᾳεῖς γῆς: πρᾳεῖς is the subject (κρύπτω passive rendered \"hid\"); kept after the verb, \"they hid meek of earth\" made the meek the thing hidden by others. The substantive adjective subject moves before its verb (rule fault: a substantive adjective subject after its verb is not moved)."
-  literal:
-    - ["They turned aside", 1]
-    - ["powerless", [2, powerless, "ἀδύνατος"]]
-    - ["out of", 3]
-    - ["righteous", 5]
-    - ["way,", 4]
-    - ["but", 7]
-    - ["with one accord", 6]
-    - ["meek", 9]
-    - ["of earth", 10]
-    - ["hid.", [8, hide, "κρύπτω"]]
 - verse: "job.25.4"
   why: "πῶς ἔσται δίκαιος βροτός: βροτός is the subject, δίκαιος the predicate; the rules gave \"will he be righteous mortal one\", making the mortal a predicate. The subject goes between the auxiliary and the verb as in a question."
   literal:
@@ -413,7 +327,7 @@
     - ["righteous", 4]
     - ["in front of", 6]
     - ["[the]"]
-    - ["Lord?", 7]
+    - ["lord?", 7]
     - ["Or", 8]
     - ["who", 9]
     - ["would cleanse", [10, unrendered], [11, cleanse-away, "ἀποκαθαρίζω"]]
@@ -453,21 +367,12 @@
 - word: "job.1.1#8"
   english: "to whom"
   why: "ᾧ ὄνομα Ἰώβ: the dative relative of the man (ἄνθρωπος), a person; the nearest noun was the country."
-- word: "job.1.1#9"
-  after: "[was]"
-  why: "ᾧ ὄνομα Ἰώβ is a verbless clause (as gen.24.29)."
-- word: "job.1.1#10"
-  english: "Iob"
-  why: "The name is the predicate, nominative, not a genitive (as gen.24.29)."
 - word: "job.1.4#15"
   sense: also
   why: "ἅμα καί: adverbial καί, \"together also their three sisters\"."
 - word: "job.1.5#53"
   sense: do
   why: "οὕτως ἐποίει Ἰώβ: \"so Job was doing\", of an act, not a making."
-- word: "job.1.8#15"
-  sense: because
-  why: "ὅτι gives the reason for the question: there is none like him."
 - word: "job.1.8#17"
   subject: "[there]"
   why: "οὐκ ἔστιν κατ’ αὐτόν: existential, \"[there] is not [one] according to him\"; \"he/she/it is not according to him\" read as Job unlike himself."
@@ -495,9 +400,6 @@
 - word: "job.1.21#11"
   sense: also
   why: "γυμνὸς καὶ ἀπελεύσομαι: adverbial καί, \"naked also I will go away\"."
-- word: "job.2.3#14"
-  sense: because
-  why: "As 1:8."
 - word: "job.2.3#16"
   subject: "[there]"
   why: "As 1:8: existential οὐκ ἔστιν."
@@ -507,15 +409,9 @@
 - word: "job.2.7#13"
   tag: "A-DSN"
   why: "ἕλκει πονηρῷ: the adjective agrees with neuter ἕλκος (\"with evil sore\"); read as masculine it took its own \"to\"."
-- word: "job.2.9a#11"
-  english: "what"
-  why: "Μέχρι τίνος: \"up to what\", how long; \"up to of who\" made it a person."
 - word: "job.2.9a#73"
   subject: "he/she/it"
   why: "πότε δύσεται: the sun's setting (τὸν ἥλιον, prolepsis); the feminine participle of the woman before gave \"she\"."
-- word: "job.3.10#1"
-  sense: because
-  why: "ὅτι οὐ συνέκλεισεν: the reason for the curse on the night, \"because it did not shut\"."
 - word: "job.3.11#11"
   tag: "V-2AAI-1S"
   why: "Job speaks of himself (ἐτελεύτησα, ἀπωλόμην): \"I went forth\"."
@@ -544,18 +440,9 @@
 - word: "job.1.17#2"
   english: "this [one]"
   why: "As 1:16."
-- word: "job.2.9a#1"
-  english: "time"
-  why: "χρόνου δὲ πολλοῦ προβεβηκότος: a genitive absolute, \"time much having advanced\"; \"of time\" read as a genitive of something (rule fault as 1:16)."
-- word: "job.3.17#3"
-  subject: ""
-  why: "ἐκεῖ ἀσεβεῖς ἐξέκαυσαν: the ungodly are the stated subject; the rules doubled it with \"they\"."
 - word: "job.3.19#5"
   subject: ""
   why: "μικρὸς καὶ μέγας ἐκεῖ ἐστιν: small and great are the subject; the adjective gave a doubled \"he\"."
-- word: "job.3.19#10"
-  sense: master
-  why: "θεράπων δεδοικὼς τὸν κύριον αὐτοῦ: the servant's human master, among the dead."
 - word: "job.3.20#4"
   subject: ""
   why: "δέδοται ... φῶς: light is the subject after its verb; \"he/she/it has been given ... light\" doubled it."
@@ -565,9 +452,6 @@
 - word: "job.3.23#2"
   after: "[is]"
   why: "θάνατος ἀνδρὶ ἀνάπαυμα is a verbless clause: \"Death to man [is] resting place\"."
-- word: "job.3.25#5"
-  subject: ""
-  why: "φόβος ... ἦλθέν μοι: fear, stated before the relative clause, is the subject; the rules doubled it."
 - word: "job.3.25#10"
   subject: ""
   why: "καὶ ὃν ἐδεδοίκειν, συνήντησέν μοι: the relative clause is the subject, \"and which I had been afraid of met with me\"."
@@ -681,21 +565,12 @@
   lemma: "πράσσω"
   tag: "V-FAI-2S"
   why: "τί πράξεις; \"what will you act?\", the future of πράσσω, not the noun πρᾶξις (the 2 Chr row)."
-- word: "job.35.6#7"
-  sense: also
-  why: "εἰ δὲ καί: \"but if also\"; \"if and\" does not read."
-- word: "job.35.6#12"
-  sense: do
-  why: "τί δύνασαι ποιῆσαι: \"do\", parallel to πράξεις."
 - word: "job.35.15#12"
   tag: "N-ASN"
   why: "οὐκ ἔγνω παράπτωμά τι: the object; the nominative made the misstep the knower."
 - word: "job.36.2#6"
   tag: "V-AAS-1S"
   why: "ἵνα διδάξω: the aorist subjunctive after ἵνα."
-- word: "job.36.13#8"
-  sense: because
-  why: "ὅτι ἔδησεν αὐτούς gives the reason."
 - word: "job.36.17#6"
   tag: "N-NSN"
   why: "οὐχ ὑστερήσει ... κρίμα: the decision is the subject; read as object the verse said someone lags behind from the decision."
@@ -761,13 +636,9 @@
   lemma: "τὶς"
   tag: "X-NSF"
   why: "πόση τίς ἐστιν: the enclitic τις with the accent of ἐστιν thrown back, not interrogative \"who\"."
-- word: "job.38.20#9"
-  sense: also
-  why: "εἰ δὲ καί: \"but if also\"."
 - word: "job.38.26#5"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ οὐκ ἀνήρ: the adverb \"where\"."
 - word: "job.38.26#7"
   after: "[is]"
@@ -775,7 +646,6 @@
 - word: "job.38.26#9"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "As 38.26#5."
 - word: "job.38.40#1"
   sense: be-afraid
@@ -809,7 +679,7 @@
     - ["not", [6, infinitive], 7]
     - ["wishing", [8, wish, "βούλομαι"]]
     - ["to know", 9]
-    - ["the Lord,", 11, 12]
+    - ["the lord,", 11, 12]
     - ["and", 13]
     - ["since", 14]
     - ["being admonished", [15, admonish, "νουθετέω"]]
@@ -872,7 +742,7 @@
     - ["Elious's", [5, name, "Ἐλιοῦς"]]
     - ["ceasing", [3, infinitive], 4]
     - ["from the speech", 6, [7, speech, "λέξις"]]
-    - ["the Lord", 9, 10]
+    - ["the lord", 9, 10]
     - ["said", 8]
     - ["to Iob", [11, unrendered], 12]
     - ["through", 13]
@@ -928,28 +798,17 @@
 - word: "job.39.30#7"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ δ’ ἂν ὦσι τεθνεῶτες: where ever the dead are, the adverb."
 - word: "job.40.4#1"
   sense: why
   why: "Τί ἔτι ἐγὼ κρίνομαι: why am I still judged."
-- word: "job.40.4#15"
-  english: "what"
-  why: "τίνα ἀπόκρισιν: the adjectival interrogative with a thing noun, \"what response\" (the gloss lists what); the rules gave \"who\"."
 - word: "job.40.7#3"
   lemma: "ζώννυμι"
   tag: "V-AMM-2S"
   why: "ζῶσαι ὥσπερ ἀνὴρ τὴν ὀσφύν σου: aorist middle imperative of ζώννυμι, gird your loin (as 38:3); the 2 Kingdoms row reads it as ζάω \"living\"."
-- word: "job.40.18#2"
-  after: "[are]"
-  why: "αἱ πλευραὶ αὐτοῦ πλευραὶ χάλκειαι: verbless clause."
-- word: "job.40.18#8"
-  after: "[is]"
-  why: "ἡ ῥάχις αὐτοῦ σίδηρος χυτός: verbless clause."
 - word: "job.41.3#4"
   lemma: "δέησις"
   tag: "N-DSF"
-  sense: supplication
   why: "λαλήσει δέ σοι δεήσει, ἱκετηρίᾳ: the dative of δέησις beside ἱκετηρίᾳ, with supplication, not the verb δεῖ \"it will be needful\"."
 - word: "job.41.6#9"
   lemma: "Φοῖνιξ"
@@ -974,9 +833,6 @@
 - word: "job.41.14#9"
   before: "[is]"
   why: "κύκλῳ ὀδόντων αὐτοῦ φόβος: verbless clause."
-- word: "job.41.15#2"
-  after: "[are]"
-  why: "τὰ ἔγκατα αὐτοῦ ἀσπίδες χάλκειαι: verbless clause."
 - word: "job.41.15#8"
   before: "[is]"
   why: "σύνδεσμος αὐτοῦ ὥσπερ σμιρίτης λίθος: verbless clause."
@@ -1024,9 +880,6 @@
 - word: "job.41.30#12"
   before: "[is]"
   why: "πᾶς δὲ χρυσὸς θαλάσσης ὑπ’ αὐτὸν ὥσπερ πηλός: verbless clause."
-- word: "job.41.33#2"
-  before: "[There]"
-  why: "οὐκ ἔστιν οὐδὲν ... ὅμοιον αὐτῷ: existential statement; \"Is not anything\" reads as a question."
 - word: "job.41.34#4"
   after: "[is]"
   why: "αὐτὸς δὲ βασιλεὺς πάντων: verbless clause."
@@ -1048,13 +901,12 @@
 - word: "job.42.11#51"
   lemma: "χρυσός"
   tag: "N-GSM"
-  sense: gold
   why: "τετράδραχμον χρυσοῦ: of gold, the noun."
 - verse: "job.42.12"
   why: "τὰ ἔσχατα Ἰὼβ ἢ τὰ ἔμπροσθεν: the last [things] of Job than the earlier, Ἰώβ the genitive and ἔμπροσθεν the adverb; the rules made Job the object (\"blessed the most last Job\") and split the numeral μύρια τετρακισχίλια around πρόβατα (\"ten thousand sheep four thousand\"; rule fault: a compound numeral after its noun). The numerals are kept after their nouns as in the rest of the verse."
   literal:
     - ["But", 2]
-    - ["the Lord", 1, 3]
+    - ["the lord", 1, 3]
     - ["blessed", 4]
     - ["the most last [things]", 5, 6]
     - ["of Iob", 7]
@@ -1168,9 +1020,6 @@
 - word: "job.4.11#3"
   sense: owing-to
   why: "παρὰ τὸ μὴ ἔχειν: παρά + articular infinitive gives the cause."
-- word: "job.4.12#6"
-  subject: ""
-  why: "ῥῆμα is the stated subject of ἐγεγόνει; the impersonal \"it\" doubled it."
 - word: "job.4.12#15"
   subject: ""
   why: "οὐθὲν ... κακόν is the subject of ἀπήντησεν, not a he/she/it."
@@ -1192,9 +1041,6 @@
 - word: "job.4.16#5"
   tag: "V-2AAI-1S"
   why: "Eliphaz tells his vision in the first person (ἀνέστην, μου)."
-- word: "job.4.16#8"
-  subject: "[there]"
-  why: "οὐκ ἦν μορφή is existential; \"and was not form\" does not read."
 - word: "job.4.16#18"
   tag: "V-IAI-1S"
   why: "ἤκουον: Eliphaz was hearing (first person narrative of 4:12-16), not \"they\"."
@@ -1205,9 +1051,6 @@
   sense: same
   english: "same"
   why: "ἐκ τοῦ αὐτοῦ πηλοῦ: attributive αὐτός, \"the same clay\", not a possessive."
-- word: "job.4.20#5"
-  english: "evening"
-  why: "μέχρι governs the genitive; its \"up to\" already gives the case, \"up to of evening\" doubled it."
 - word: "job.4.20#8"
   sense: owing-to
   why: "παρὰ τὸ μὴ δύνασθαι: παρά + articular infinitive gives the cause."
@@ -1218,12 +1061,6 @@
   lemma: "τὶς"
   tag: "X-NSM"
   why: "εἴ τίς σοι: the indefinite τις, accented before the enclitic σοι, \"if one\", not the interrogative \"who\"."
-- word: "job.5.5#6"
-  subject: ""
-  why: "δίκαιοι is the subject of ἔδονται; \"righteous they will eat\" doubled it."
-- word: "job.5.9#12"
-  subject: "[there]"
-  why: "ὧν οὐκ ἔστιν ἀριθμός is existential; \"of which is not number\" does not read."
 - word: "job.5.10#1"
   after: "[one]"
   why: "τὸν διδόντα ὑετόν: substantival participle with its object, \"the [one] giving rain\", as in 5:9 and 5:11; \"the giving rain\" reads as an adjective on rain."
@@ -1233,9 +1070,6 @@
 - word: "job.5.16#1"
   subject: "[there]"
   why: "εἴη ... ἐλπίς: hope is the subject; \"may he/she/it be to powerless hope\" made it a predicate."
-- word: "job.5.21#12"
-  english: "coming"
-  why: "ἐρχομένων agrees with κακῶν after ἀπό; the extra \"of\" made it a separate genitive."
 - word: "job.5.25#4"
   after: "[is]"
   why: "ὅτι πολὺ τὸ σπέρμα σου has no verb and does not read without one."
@@ -1248,9 +1082,6 @@
 - word: "job.6.4#8"
   english: "are"
   why: "ἐστιν with the neuter plural subject βέλη: English needs the plural."
-- word: "job.6.6#13"
-  english: "empty"
-  why: "κενοῖς agrees with ῥήμασιν inside ἐν; the doubled \"to\" made it a separate dative."
 - word: "job.6.12#1"
   sense: question
   before: "[Is]"
@@ -1273,18 +1104,12 @@
 - word: "job.7.1#2"
   sense: not
   why: "πότερον οὐχί ... ἐστιν: the negation of the question's verb, not \"no troop\", which asserted the opposite."
-- word: "job.7.2#6"
-  sense: master
-  why: "τὸν κύριον αὐτοῦ: the servant's human master."
 - word: "job.7.4#4"
   after: "[is]"
   why: "Πότε ἡμέρα; a verbless question that does not read without a verb."
 - word: "job.7.4#11"
   after: "[is]"
   why: "Πότε ἑσπέρα; a verbless question that does not read without a verb."
-- word: "job.7.6#7"
-  english: "than talk"
-  why: "λαλιᾶς: genitive of comparison after ἐλαφρότερος; \"more lightweight of talk\" misread (the than-rule covers persons only)."
 - word: "job.7.13#12"
   sense: privately
   english: "privately"
@@ -1298,15 +1123,7 @@
 - word: "job.7.18#4"
   tag: "V-FMI-2S"
   why: "ποιήσῃ: future middle second singular, addressed to God like κρινεῖς, not a third person subjunctive."
-- word: "job.7.19#2"
-  english: "what"
-  why: "ἕως τίνος: until what [time]; \"until who\" misread the neuter."
-- word: "job.6.11#1"
-  english: "what"
-  after: "[is]"
-  why: "τίς ... ἡ ἰσχύς: τίς of a thing is \"what\"; the verbless question does not read without a verb."
 - word: "job.6.11#9"
-  english: "what"
   after: "[is]"
   why: "τίς ... ὁ χρόνος: τίς of a thing is \"what\"; the verbless question does not read without a verb."
 - verse: "job.4.17"
@@ -1319,7 +1136,7 @@
     - ["be", {cont: 5}]
     - ["clean", 4]
     - ["in front of", 7]
-    - ["the Lord?", 8, 9]
+    - ["the lord?", 8, 9]
     - ["Or", 10]
     - ["from", 11]
     - ["his", 14]
@@ -1348,28 +1165,14 @@
     - ["I", 5]
     - ["will beg", [6, beg, "δέομαι"]]
     - ["[the]"]
-    - ["Lord,", 7]
+    - ["lord,", 7]
     - ["but", 9]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["the", 10]
     - ["Master", 12]
     - ["of all", 11]
     - ["I will call upon,", [13, call-upon, "ἐπικαλέω"]]
-- verse: "job.5.17"
-  why: "νουθέτημα δὲ Παντοκράτορος: Swete's capital title after a common noun opened speech (\"admonition, Of Almighty do not spurn\"); an (english ...) override cannot remove the speech comma (rule fault: a capital title such as Παντοκράτωρ after a noun should be its genitive, as after Κυρίου/θεοῦ). μακάριος ... ἄνθρωπος has no verb: \"[is]\". Otherwise as generated."
-  literal:
-    - ["But", 2]
-    - ["happy", 1]
-    - ["[is]"]
-    - ["human", 3]
-    - ["whom", 4]
-    - ["the Lord", 6, 7]
-    - ["reproved;", [5, reprove, "ἐλέγχω"]]
-    - ["but", 9]
-    - ["admonition", [8, admonition, "νουθέτημα"]]
-    - ["of Almighty", 10]
-    - ["do not spurn.", 11, [12, spurn, "ἀπαναίνομαι"]]
 - verse: "job.5.19"
   why: "οὐ μὴ ἅψηταί σου κακόν: κακόν is the subject (bad will not touch you); the rules kept it after the verb as its object and gave \"it will not touch at all you bad\", even with an A-NSN tag (rule fault: a neuter nominative subject after a verb with a genitive object pronoun is not moved, cf. ursinia-vff.66 (5)). Otherwise as generated."
   literal:
@@ -1400,30 +1203,9 @@
     - ["as if", 14]
     - ["odor", 15]
     - ["of lion.", 16]
-- verse: "job.6.9"
-  why: "ἀρξάμενος: middle of ἄρχω, having begun. μή με ἀνελέτω: a third person prohibition with an object pronoun between; the rules gave \"not me let him/her/it slay\", which reads as \"not me\" (rule fault: μή + object pronoun + third person imperative should be \"let ... not slay me\"). Otherwise as generated."
-  literal:
-    - ["Let", [4, wound, "τιτρώσκω"]]
-    - ["the Lord", 2, 3]
-    - ["having begun", [1, begin]]
-    - ["wound", {cont: 4}]
-    - ["me,", 5]
-    - ["but", 8]
-    - ["into", 6]
-    - ["end", 7]
-    - ["let him/her/it not slay", 9, [11, slay, "ἀναιρέω"]]
-    - ["me.", 10]
-- verse: "job.6.14"
-  why: "ἀπείπατό με ἔλεος: ἔλεος (neuter in the Septuagint) is the subject, \"mercy renounced me\"; the rules read the neuter after the object pronoun as a second object (\"He/she/it renounced me mercy\": wrong actor), even with an N-NSN tag (README fourth round: a bare neuter after an object pronoun is a second object). Otherwise as generated."
-  literal:
-    - ["Mercy", 3]
-    - ["renounced", [1, renounce, "ἀπεῖπον"]]
-    - ["me,", 2]
-    - ["but", 5]
-    - ["visitation", [4, visitation, "ἐπισκοπή"]]
-    - ["of [the] Lord", 6]
-    - ["overlooked", [7, overlook, "ὑπεροράω"]]
-    - ["me.", 8]
+- word: "job.6.9#1"
+  sense: begin
+  why: "ἀρξάμενος: sense begin here, as the verse was reviewed when pinned."
 - verse: "job.6.20"
   why: "αἰσχύνην ὀφειλήσουσιν οἱ ἐπὶ πόλεσιν καὶ χρήμασιν πεποιθότες: the articular participle subject is split by its verb (\"the [ones] upon cities will owe and goods having relied\"; rule fault ursinia-vff.67 (6)). Written with the subject whole before the verb."
   literal:
@@ -1517,12 +1299,12 @@
 - word: "job.32.4#6"
   english: "to Iob"
   why: "δοῦναι ἀπόκρισιν Ἰώβ: the indeclinable name is the one answered, the dative, not a genitive of ἀπόκρισις (rule fault: name after a common noun read as its genitive)."
-- word: "job.32.4#7"
-  sense: because
-  why: "ὅτι gives the reason Elihu waited: they were older."
-- word: "job.32.5#6"
-  subject: "[there]"
-  why: "οὐκ ἔστιν ἀπόκρισις: existential; \"that is not response\" does not read."
+- word: "job.32.4#8"
+  tag: "A-NPM-C"
+  why: "πρεσβύτεροι αὐτοῦ εἰσιν ἡμέραις: a predicate comparative with its genitive, \"older than him\", not the office \"elders\" the plural form row gives."
+- word: "job.32.6#18"
+  tag: "A-NPM-C"
+  why: "ὑμεῖς δέ ἐστε πρεσβύτεροι: a predicate of age set against νεώτερος, \"older\", not the office \"elders\" the plural form row gives."
 - word: "job.32.5#16"
   english: "his/its"
   why: "ὀργῇ αὐτοῦ: the nearest noun στόματι is not the referent; open form."
@@ -1530,9 +1312,6 @@
   lemma: "ὅς"
   tag: "R-GSN"
   why: "ἄχρι οὗ: the relative after the preposition, \"as far as which\" (until), not the adverb \"where\"."
-- word: "job.32.16#5"
-  sense: because
-  why: "ὅτι ἔστησαν gives the reason Elihu waited."
 - word: "job.32.18#13"
   sense: stomach
   why: "τὸ πνεῦμα τῆς γαστρός: Elihu's belly, as 32:19 ἡ γαστήρ μου; not womb."
@@ -1547,10 +1326,6 @@
 - word: "job.33.6#6"
   sense: also
   why: "ὡς καὶ ἐγώ: \"as also I\"."
-- word: "job.33.6#10"
-  sense: same
-  english: "same"
-  why: "ἐκ τοῦ αὐτοῦ: \"out of the same\", not the pronoun."
 - word: "job.33.12#10"
   tag: "A-NSM"
   why: "αἰώνιος (two endings) agrees with ὁ ἐπάνω βροτῶν, masculine; the feminine tag gave \"she\"."
@@ -1578,33 +1353,15 @@
 - word: "job.33.30#15"
   english: "him/it"
   why: "αἰνῇ αὐτόν: the nearest masculine noun θανάτου is not the referent; open form."
-- word: "job.33.32#2"
-  subject: "[there]"
-  why: "εἰ ἔστιν λόγος: existential; \"If is word\" does not read."
-- word: "job.34.3#1"
-  sense: because
-  why: "ὅτι gives the reason for the call to hear."
 - word: "job.34.3#2"
   tag: "N-NSN"
   why: "οὖς λόγους δοκιμάζει: the ear is the subject, λόγους the object."
 - word: "job.34.4#9"
   after: "[is]"
   why: "ὅ τι καλόν is a verbless clause."
-- word: "job.34.5#1"
-  sense: because
-  why: "ὅτι εἴρηκεν Ἰώβ gives the reason; \"That Job has said\" reads as a fragment."
 - word: "job.34.6#6"
   after: "[is]"
   why: "βίαιον τὸ βέλος μου ἄνευ ἀδικίας is a verbless clause."
-- word: "job.34.7#1"
-  after: "[is]"
-  why: "τίς ἀνὴρ ὥσπερ Ἰώβ: verbless τίς question (the rule supplies [is] only for τί)."
-- word: "job.34.9#3"
-  subject: ""
-  why: "μὴ γὰρ εἴπῃς: a prohibition, \"For do not say\"; the γάρ kept the rule from seeing it (rule fault)."
-- word: "job.34.9#6"
-  subject: "[there]"
-  why: "Οὐκ ἔσται ἐπισκοπή: existential."
 - word: "job.34.9#10"
   after: "[is]"
   why: "καὶ ἐπισκοπὴ αὐτῷ παρὰ Κυρίου is a verbless clause."
@@ -1629,18 +1386,9 @@
 - word: "job.34.19#1"
   english: "who"
   why: "ὃς οὐκ ἐπαισχυνθῇ: God, a person."
-- word: "job.34.20#4"
-  subject: ""
-  why: "ἀποβήσεται τὸ κεκραγέναι: the articular infinitive is the stated subject; \"he/she/it will turn out to have shouted\" made a person the shouter."
-- word: "job.34.24#10"
-  subject: "[there]"
-  why: "ὧν οὐκ ἔστιν ἀριθμός: existential."
 - word: "job.34.26#4"
   before: "[they are]"
   why: "ὁρατοὶ δὲ ἐναντίον αὐτοῦ is a verbless clause."
-- word: "job.34.27#1"
-  sense: because
-  why: "ὅτι gives the reason they were quenched."
 - word: "job.34.35#8"
   after: "[are]"
   why: "τὰ ῥήματα αὐτοῦ οὐκ ἐν ἐπιστήμῃ is a verbless clause."
@@ -1662,19 +1410,6 @@
     - ["righteous", 14]
     - ["in front of", 15]
     - ["them.", 16]
-- verse: "job.32.8"
-  why: "πνοὴ δὲ Παντοκράτορος ἐστιν ἡ διδάσκουσα: the capital title opened speech (\"breath, Of Almighty\"); an english override does not stop it. Rule fault, as 3 Kgdms 19:10."
-  literal:
-    - ["rather", 1]
-    - ["spirit", 2]
-    - ["is", 3]
-    - ["in", 4]
-    - ["mortal ones,", [5, mortal-one, "βροτός"]]
-    - ["but", 7]
-    - ["breath", [6, breath, "πνοή"]]
-    - ["of Almighty", 8]
-    - ["is", 9]
-    - ["the [one] teaching;", 10, [11, teach, "διδάσκω"]]
 - verse: "job.32.11"
   why: "ἐνωτίζεσθέ μου τὰ ῥήματα ὑμῶν ἀκουόντων: ὑμῶν is the subject of the genitive absolute (\"you hearing\"), not a second possessive (\"my your utterances\"); ἄχρι οὗ is the relative, \"as far as which\" (until), and a lemma override on οὗ has no effect (as 2 Esd 6:12). Rule faults: genitive absolute with the subject before the participle; οὗ after ἄχρι."
   literal:
@@ -1687,17 +1422,6 @@
     - ["which", [8, which, "ὅς"]]
     - ["you examine", [9, examine, "ἐτάζω"]]
     - ["words.", 10]
-- verse: "job.32.21"
-  why: "οὐδὲ βροτὸν οὐ μὴ ἐντραπῶ: the doubled negation strengthens; \"not even mortal one I will not respect\" cancels it in English (as οὐδ’ οὐ μή, the second οὐ unrendered). Rule fault: οὐδέ ... οὐ μή with a word between."
-  literal:
-    - ["for", 2]
-    - ["human", 1]
-    - ["I will not be ashamed at all,", 3, 4, [5, ashamed, "αἰσχύνω"]]
-    - ["rather", 6]
-    - ["surely", 7]
-    - ["not even", 8]
-    - ["mortal one", [9, mortal-one, "βροτός"]]
-    - ["I will respect at all;", [10, unrendered], [11, at-all], [12, respect, "ἐντρέπω"]]
 - verse: "job.33.4"
   why: "πνεῦμα θεῖον τὸ ποιῆσάν με, πνοὴ δὲ Παντοκράτορος ἡ διδάσκουσά με: two verbless clauses; the capital title opened speech (\"breath, Of Almighty\") and the article of the participle was absorbed. Rule fault as 32:8."
   literal:
@@ -1778,9 +1502,6 @@
 - word: "job.8.2#6"
   after: "[is]"
   why: "πνεῦμα πολυρῆμον τοῦ στόματός σου is a verbless clause."
-- word: "job.8.5#1"
-  english: "you,"
-  why: "σὺ δὲ ὄρθριζε: σύ with an imperative; \"But you rise early\" read as a statement (a statement for a command)."
 - word: "job.8.7#3"
   tag: "T-NPN"
   why: "τὰ μὲν πρῶτά σου is the subject of ἔσται, nominative; read as accusative it lost its place."
@@ -1799,9 +1520,6 @@
 - word: "job.8.18#6"
   english: "to him"
   why: "ψεύσεται αὐτόν, \"will lie to him\" (deny him); \"will lie him\" does not read."
-- word: "job.8.19#1"
-  sense: because
-  why: "ὅτι gives the reason (the end of the ungodly is such)."
 - word: "job.8.19#4"
   after: "[is]"
   why: "καταστροφὴ ἀσεβοῦς τοιαύτη is a verbless clause."
@@ -1857,25 +1575,9 @@
 - word: "job.9.11#12"
   sense: thus
   why: "οὐδ’ ὥς, the accented adverb \"not even thus\"; \"as\" made a clause of ἔγνων."
-- word: "job.9.12#10"
-  sense: do
-  why: "Τί ἐποίησας; \"What did you do?\""
 - word: "job.9.16#3"
   tag: "V-AAS-1S"
   why: "ἐάν τε καλέσω: aorist subjunctive after ἐάν, beside ὑπακούσῃ."
-- verse: "job.9.19"
-  why: "κρίματι αὐτοῦ is ἀνθίστημι's dative object (dative \"\"), \"withstand his/its decision\"; the rules gave it the instrumental \"with\" (\"who with his/its decision will withstand\", a wrong case role: the verb's dative field does not reach a dative before it), and (english ...) overrides on the noun and possessive do not remove the helper."
-  literal:
-    - ["On one hand", 2]
-    - ["for", 3]
-    - ["that", 1]
-    - ["he/she/it has strength,", 4]
-    - ["he/she/it holds;", [5, hold, "κρατέω"]]
-    - ["therefore", 7]
-    - ["who", 6]
-    - ["his/its", 9]
-    - ["decision", 8]
-    - ["will withstand?", [10, withstand, "ἀνθίστημι"]]
 - word: "job.9.21#9"
   tag: "V-PPI-3S"
   why: "ἀφαιρεῖταί μου ἡ ζωή: passive, \"my life is removed\"; the middle \"my life removes\" gave a wrong actor."
@@ -1888,9 +1590,6 @@
 - word: "job.9.26#3"
   subject: ""
   why: "ἴχνος ὁδοῦ is the subject of ἔστιν; the pronoun made a second subject."
-- word: "job.9.29#8"
-  tag: "V-2AAI-1S"
-  why: "Job speaks of himself (ἐπειδὴ δέ εἰμι ἀσεβής): \"did I not die\"."
 - word: "job.9.35#6"
   tag: "V-FAI-1S"
   why: "ἀλλὰ λαλήσω: the future, a main verb, not a subjunctive."
@@ -1904,20 +1603,6 @@
     - ["great", 3]
     - ["and", 4]
     - ["potentate,", [5, potentate, "δυνάστης"]]
-- verse: "job.9.34"
-  why: "ὁ δὲ φόβος αὐτοῦ μή με στροβείτω: \"let\" split inside the subject phrase (\"his/its let fear not me unsettle\"); rule fault: a third person imperative whose articular subject has a possessive. \"let\" before the subject as the rules write it elsewhere."
-  literal:
-    - ["let him/her/it rid", [1, rid, "ἀπαλλάσσω"]]
-    - ["from", 2]
-    - ["me", 3]
-    - ["the staff,", 4, 5]
-    - ["but", 7]
-    - ["let", [12, unsettle, "στροβέω"]]
-    - ["his/its", 9]
-    - ["fear", [6, absorbed], 8]
-    - ["not", 10]
-    - ["unsettle", {cont: 12}]
-    - ["me,", 11]
 - word: "job.10.1#13"
   english: "with bitterness"
   why: "λαλήσω πικρίᾳ ψυχῆς μου, the manner of speaking; \"speak to bitterness\" made bitterness the one addressed."
@@ -1930,7 +1615,6 @@
 - word: "job.10.22#5"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ οὐκ ἔστιν φέγγος, the adverb \"where\" after γῆν, not the relative."
 - verse: "job.10.2"
   why: "Μή με ἀσεβεῖν δίδασκε: μή + present imperative is a prohibition, \"Do not teach me\"; with the object and infinitive between, the rules gave \"Not me to act ungodly teach\" (rule fault ursinia-vff.63, μή + words + imperative)."
@@ -1939,7 +1623,7 @@
     - ["I will say", [2, say, "λέγω"]]
     - ["to", [3, to]]
     - ["[the]"]
-    - ["Lord,", 4]
+    - ["lord,", 4]
     - ["Do not teach", 5, 8]
     - ["me", 6]
     - ["to act ungodly;", 7]
@@ -1952,18 +1636,9 @@
 - word: "job.11.6#16"
   after: "[things]"
   why: "ἄξιά, neuter plural, is the subject of ἀπέβη: \"worthy [things] turned out to you\"."
-- word: "job.11.6#18"
-  subject: ""
-  why: "ἄξιά is the subject; the pronoun made a second subject."
 - word: "job.11.8#1"
   after: "[is]"
   why: "ὑψηλὸς ὁ οὐρανός is a verbless clause."
-- word: "job.11.8#6"
-  sense: do
-  why: "τί ποιήσεις; \"what will you do?\""
-- word: "job.11.10#10"
-  sense: do
-  why: "Τί ἐποίησας; \"What did you do?\""
 - word: "job.11.12#9"
   after: "[is]"
   why: "βροτὸς δὲ γεννητὸς γυναικὸς ἴσα ὄνῳ ἐρημίτῃ is a verbless clause."
@@ -2050,9 +1725,6 @@
 - word: "job.29.5#5"
   after: "[were]"
   why: "κύκλῳ δέ μου οἱ παῖδες is verbless; 'but round about my servants' does not read as a clause."
-- word: "job.29.9#3"
-  subject: ""
-  why: "ἁδροί is the expressed subject of ἐπαύσαντο; no pronoun."
 - word: "job.29.11#2"
   tag: "N-NSN"
   why: "οὖς is the subject of ἤκουσεν (the ear heard), not its object."
@@ -2135,11 +1807,7 @@
 - word: "job.31.12#9"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ δ’ ἂν ἐπέλθῃ: the adverb, 'wherever it comes upon', not the relative."
-- word: "job.31.14#14"
-  english: "what"
-  why: "τίνα ἀπόκρισιν: the adjectival interrogative with a thing, 'what response'."
 - word: "job.31.16#9"
   tag: "N-GSF"
   why: "χήρας τὸν ὀφθαλμόν: the widow's eye, genitive singular, not accusative plural."
@@ -2170,21 +1838,6 @@
 - word: "job.31.39#7"
   tag: "V-2AAI-1S"
   why: "ἔφαγον μόνος: Job speaking, 'I ate alone' (as 31:17)."
-- word: "job.31.39#15"
-  sense: master
-  why: "κυρίου τῆς γῆς: the owner of the land, a human being."
-- verse: "job.28.7"
-  why: "οὐκ ἔγνω αὐτὴν πετεινόν: πετεινόν is the subject; the rules read a neuter right after an object pronoun as a second object ('he/she/it did not know it bird', wrong actor), and a (tag N-NSN) did not change it."
-  literal:
-    - ["Path,", [1, path, "τρίβος"]]
-    - ["bird", [5, bird, "πετεινός"]]
-    - ["did not know", 2, 3]
-    - ["it,", 4]
-    - ["and", 6]
-    - ["eye", 10]
-    - ["of vulture", [11, vulture, "γύψ"]]
-    - ["did not glance at", 7, [8, glance-at, "παραβλέπω"]]
-    - ["it;", 9]
 - verse: "job.28.22"
   why: "Ἀκηκόαμεν δὲ αὐτῆς τὸ κλέος: αὐτῆς is the possessive of the accusative object τὸ κλέος; the rule for a verb taking a genitive object made it the object ('heard it the fame')."
   literal:
@@ -2246,25 +1899,12 @@
     - ["my", 10]
     - ["strides", [8, absorbed], [9, stride, "διάβημα"]]
     - ["be counted?", {cont: 11}]
-- verse: "job.31.15"
-  why: "ἐν τῇ αὐτῇ κοιλίᾳ is attributive αὐτός 'the same belly'; the rules gave 'the to her/it to belly' and a (sense same) override did not remove the pronoun helper. καί twice adverbial 'also'."
-  literal:
-    - ["Whether", 1]
-    - ["not", 2]
-    - ["as", 3]
-    - ["also", [4, also]]
-    - ["I", 5]
-    - ["came to be", 6]
-    - ["in", 7]
-    - ["womb,", 8]
-    - ["also", [9, also]]
-    - ["those", 10]
-    - ["have come to be?", 11]
-    - ["But", 13]
-    - ["we have come to be", 12]
-    - ["in", 14]
-    - ["the same", 15, [16, same]]
-    - ["belly.", 17]
+- word: "job.31.15#4"
+  sense: also
+  why: "καὶ: sense also here, as the verse was reviewed when pinned."
+- word: "job.31.15#9"
+  sense: also
+  why: "καὶ: sense also here, as the verse was reviewed when pinned."
 - verse: "job.31.25"
   why: "πολλοῦ πλούτου μου γενομένου: genitive absolute with its predicate πολλοῦ first; the rules gave 'I was gladdened of many my wealth having come to be'. Rendered by the genitive-absolute rule, subject first in the nominative."
   literal:
@@ -2299,7 +1939,7 @@
     - ["I lied", [10, lie, "ψεύδομαι"]]
     - ["in front of", 11]
     - ["[the]"]
-    - ["Lord", 12]
+    - ["lord", 12]
     - ["the most high.", 13, 14]
 - verse: "job.31.31"
   why: "λίαν μου χρηστοῦ ὄντος: genitive absolute with its subject before the participle; the rules gave 'Very of me of kindhearted being'. Rendered by the genitive-absolute rule, subject first in the nominative."
@@ -2322,56 +1962,24 @@
     - ["very", 17]
     - ["kindhearted;", [19, kindhearted, "χρηστός"]]
 # Job 12-15
-- word: "job.12.4#6"
-  subject: ""
-  why: "δίκαιος ... ἀνὴρ καὶ ἄμεμπτος ἐγενήθη: the man is the stated subject before the verb; γίνομαι's impersonal \"it\" doubled it. Rule fault: impersonal it with a nominative subject before the verb."
 - word: "job.12.5#8"
   english: "others"
   why: "ὑπὸ ἄλλων: plural, \"by others\"; the rules gave the singular gloss \"another\"."
-- verse: "job.12.6"
-  why: "μηδεὶς πεποιθέτω: \"let no one rely\". The οὐ of οὐ μὴν δὲ ἀλλά (\"but nevertheless\") is not this verb's negation, yet the doubled-negation rule gives μηδείς sense anyone (\"let anyone rely\", the reverse) even over a (sense no-one) override. Rule fault: the anyone rule should not reach past a new clause (ἀλλά) or override a sense override. οὐχί #22 \"not\", καί #23 \"also\"."
-  literal:
-    - ["both", 2]
-    - ["his/its", 3]
-    - ["houses", 1]
-    - ["to be sacked", [4, sack, "ἐκπορθέω"]]
-    - ["by", [5, by]]
-    - ["lawless.", 6]
-    - ["But", 9]
-    - ["not", 7]
-    - ["surely", 8]
-    - ["rather", 10]
-    - ["let", [12, rely, "πείθω"]]
-    - ["no one", [11, no-one]]
-    - ["rely", {cont: 12}]
-    - ["evil", 13]
-    - ["being", 14]
-    - ["innocent", 15]
-    - ["to be,", 16]
-    - ["as many as", 17]
-    - ["enrage", [18, enrage, "παροργίζω"]]
-    - ["the Lord,", 19, 20]
-    - ["as", 21]
-    - ["not", [22, not]]
-    - ["also", [23, also]]
-    - ["their", 25]
-    - ["scrutiny", [24, scrutiny, "ἔτασις"]]
-    - ["will be.", 26]
+- word: "job.12.6#22"
+  sense: not
+  why: "οὐχὶ: sense not here, as the verse was reviewed when pinned."
+- word: "job.12.6#23"
+  sense: also
+  why: "καὶ: sense also here, as the verse was reviewed when pinned."
 - word: "job.12.10#6"
   before: "[is]"
   why: "Verbless clause: \"in his hand [is] soul of all living\"."
 - word: "job.12.10#11"
   sense: every
   why: "πνεῦμα παντὸς ἀνθρώπου: \"every human\"; εἰ μή is not a negation of πᾶς here, so not \"any\"."
-- word: "job.12.12#2"
-  english: "much"
-  why: "πολλῷ χρόνῳ: πολύς singular, the gloss's form \"much\"."
 - word: "job.12.12#3"
   after: "[is]"
   why: "Verbless clause: \"In much time [is] wisdom\"."
-- word: "job.12.12#7"
-  english: "much"
-  why: "πολλῷ βίῳ: πολύς singular, the gloss's form \"much\"."
 - word: "job.12.12#8"
   after: "[is]"
   why: "Verbless clause: \"in much lifetime [is] expertise\"."
@@ -2411,24 +2019,15 @@
 - word: "job.13.2#4"
   sense: also
   why: "ὅσα καὶ ὑμεῖς ἐπίστασθε: adverbial καί, \"you also\"."
-- word: "job.13.2#11"
-  english: "than you"
-  why: "ἀσυνετώτερός εἰμι ὑμῶν: genitive of comparison, \"than you\"; the verb between kept the rule from giving \"than\"."
 - word: "job.13.7#5"
   tag: "V-PAI-2P"
   why: "πότερον οὐκ ... λαλεῖτε: indicative in a question, parallel to φθέγγεσθε; read as imperative it lost its subject."
 - word: "job.13.9#1"
   before: "[is it]"
   why: "καλὸν γὰρ ἐάν ...;: a verbless question, \"For [is it] good if he/she/it trace you out?\"."
-- word: "job.13.9#10"
-  sense: do
-  why: "τὰ πάντα ποιοῦντες: \"doing all the [things]\"; \"making\" read as if the things made you (ποιέω do left to data, ursinia-vff.62)."
 - word: "job.13.10#3"
   subject: "he/she/it"
   why: "οὐθὲν ἧττον ἐλέγξει ὑμᾶς: οὐθέν is adverbial (\"nothing less\"), not the subject; the rules gave \"it\"."
-- word: "job.13.10#7"
-  sense: also
-  why: "εἰ δὲ καὶ κρυφῇ: adverbial καί, \"if also\"."
 - word: "job.13.11#3"
   lemma: "δεινός"
   tag: "A-NPN"
@@ -2464,26 +2063,9 @@
 - word: "job.13.23#13"
   subject: "they"
   why: "τίνες εἰσίν: \"who they are\"; the interrogative is the predicate, and \"who are\" has no subject."
-- word: "job.13.26#1"
-  sense: because
-  why: "ὅτι gives the reason for the complaint before, \"Because you wrote down\"."
 - word: "job.13.26#10"
   tag: "N-APF"
   why: "νεότητος ἁμαρτίας: accusative plural, the object of περιέθηκας, \"sins of youth\"."
-- verse: "job.13.21"
-  why: "καὶ ὁ φόβος σου μή με καταπλησσέτω: the third person imperative split the possessive from its noun (\"your let fear not me astound\"). Written by the rules for μή + third imperative: \"let not ... astound me\". Rule fault: \"let\" placed between a possessive and its noun."
-  literal:
-    - ["the hand", 1, 2]
-    - ["from", 3]
-    - ["me", 4]
-    - ["keep away,", [5, keep-away, "ἀπέχω"]]
-    - ["and", 6]
-    - ["let", [12, astound, "καταπλήσσω"]]
-    - ["not", 10]
-    - ["your", 9]
-    - ["fear", [7, absorbed], 8]
-    - ["astound", {cont: 12}]
-    - ["me.", 11]
 - word: "job.14.1#5"
   before: "[is]"
   why: "Verbless clause: \"For mortal one born of woman [is] short-lived and full of wrath\"."
@@ -2570,9 +2152,6 @@
 - word: "job.15.2#2"
   after: "[one]"
   why: "σοφός used as a noun, the subject: \"wise [one]\"; with a pronoun it read \"wise response he will give\"."
-- word: "job.15.2#4"
-  subject: ""
-  why: "σοφός is the stated subject (#2)."
 - word: "job.15.2#10"
   sense: stomach
   why: "πόνον γαστρός: the belly filled (Eliphaz's image of windy talk), not the womb."
@@ -2603,9 +2182,6 @@
 - word: "job.15.10#3"
   before: "[there is]"
   why: "Verbless clause: \"And even [there is] old man and even old [one] in us\"."
-- word: "job.15.10#12"
-  english: "than your"
-  why: "βαρύτερος τοῦ πατρός σου: genitive of comparison, \"than your father\"; the rules gave \"of\"."
 - word: "job.15.15#8"
   before: "[is]"
   why: "Verbless clause: \"but heaven [is] not clean\"."
@@ -2615,42 +2191,21 @@
 - word: "job.15.16#8"
   tag: "N-APF"
   why: "πίνων ἀδικίας: accusative plural, the object, \"drinking unrighteousnesses\"."
-- word: "job.15.18#3"
-  subject: ""
-  why: "ἃ σοφοὶ ἐροῦσιν: σοφοί is the stated subject; the pronoun doubled it."
-- word: "job.15.19#2"
-  english: "alone"
-  why: "αὐτοῖς μόνοις: one dative phrase, \"to them alone\"; the helper was doubled."
-- word: "job.15.20#4"
-  after: "[is]"
-  why: "Verbless clause: \"All the lifetime of ungodly [is] in concern\"."
 - word: "job.15.20#10"
   before: "[are]"
   why: "Verbless clause: \"countable years [are] given to potentate\"."
-- word: "job.15.21#5"
-  before: "[is]"
-  why: "Verbless clause: \"but his/its fear [is] in his/its ears\"."
 - word: "job.15.22#6"
   tag: "V-RPI-3S"
   why: "ἐντέταλται ... εἰς χεῖρας σιδήρου: passive sense, he has been given over (commanded) into hands of iron; the deponent tag made him the one commanding."
-- word: "job.15.25#1"
-  sense: because
-  why: "ὅτι gives the reason for the wicked man's fall, \"because\"."
 - word: "job.15.26#5"
   english: "with insolence"
   why: "ὕβρει: dative of manner, \"with insolence\"."
 - word: "job.15.26#9"
   sense: shield
   why: "ἀσπίδος: the shield's thick boss (ἐν πάχει νώτου ἀσπίδος), not the asp."
-- word: "job.15.27#1"
-  sense: because
-  why: "ὅτι gives the reason, \"because he/she/it covered his/its face\"."
 - word: "job.15.28#14"
   english: "others"
   why: "ἄλλοι: plural, \"others will carry off\"."
-- word: "job.15.28#15"
-  subject: ""
-  why: "ἄλλοι is the stated subject (#14)."
 - word: "job.15.29#8"
   tag: "T-NPN"
   why: "τὰ ὑπάρχοντα is the subject of μείνῃ (\"nor will his/its [things] belonging stay\"), not the object."
@@ -2673,9 +2228,6 @@
   tag: "A-NPN"
   after: "[things]"
   why: "κενὰ ἀποβήσεται αὐτῷ: empty [things] are the subject; the pronoun doubled it."
-- word: "job.15.31#7"
-  subject: ""
-  why: "κενά is the stated subject (#5)."
 - word: "job.15.32#3"
   subject: ""
   why: "φθαρήσεται: its subject ἡ τομὴ αὐτοῦ ends the verse before (15:31)."
@@ -2685,9 +2237,6 @@
 - word: "job.15.34#5"
   tag: "N-NSN"
   why: "πῦρ δὲ καύσει: fire is the subject; as object it doubled the pronoun."
-- word: "job.15.34#7"
-  subject: ""
-  why: "πῦρ is the stated subject (#5)."
 - word: "job.15.35#6"
   subject: ""
   why: "ἀποβήσεται ... κενά: the empty [things] are the subject (#9)."
@@ -2744,9 +2293,6 @@
 - word: "job.20.24#10"
   tag: "N-NSN"
   why: "τόξον χάλκειον is the subject of the optative τρώσαι."
-- word: "job.20.24#11"
-  tag: "A-NSN"
-  why: "agrees with τόξον, the subject."
 - word: "job.20.25#6"
   tag: "N-NSN"
   why: "βέλος is the subject of the optative διεξέλθοι."
@@ -2759,18 +2305,12 @@
 - word: "job.20.28#1"
   tag: "V-AAO-3S"
   why: "ἑλκύσαι τὸν οἶκον αὐτοῦ ἀπωλία: optative of wish beside ἐπέλθοι, with ἀπωλία its subject, not the infinitive \"To drag\"."
-- word: "job.21.7#4"
-  subject: ""
-  why: "διὰ τί ἀσεβεῖς ζῶσιν: ἀσεβεῖς is the stated subject; the added \"they\" doubled it."
 - word: "job.21.7#7"
   sense: also
   why: "πεπαλαίωνται δὲ καὶ ἐν πλούτῳ: grown old also in wealth."
 - word: "job.21.8#4"
   before: "[is]"
   why: "ὁ σπόρος αὐτῶν κατὰ ψυχήν: verbless clause."
-- word: "job.21.8#10"
-  before: "[are]"
-  why: "τὰ δὲ τέκνα αὐτῶν ἐν ὀφθαλμοῖς: verbless clause."
 - word: "job.21.9#5"
   after: "[is]"
   why: "φόβος δὲ οὐδαμοῦ: verbless clause."
@@ -2808,9 +2348,6 @@
   tag: "R-NPM"
   english: "who"
   why: "οἳ συνελήμφθησαν: the righteous men of the verse before, persons."
-- word: "job.22.17#5"
-  sense: do
-  why: "τί ποιήσει ἡμῖν: what will he do to us."
 - word: "job.22.18#1"
   english: "who"
   why: "ὃς δὲ ἐνέπλησεν: the Almighty of the verse before, a person."
@@ -2898,23 +2435,6 @@
     - ["mistreat", {cont: 10}]
     - ["his/its", 12]
     - ["house.", [14, absorbed], 15]
-- verse: "job.20.29"
-  why: "αὕτη ἡ μερίς: the demonstrative in predicate position, \"This [is] the portion\" (\"This portion\" left the clause verbless and dropped the article)."
-  literal:
-    - ["This", 1]
-    - ["[is]"]
-    - ["the portion", 2, 3]
-    - ["of ungodly", [5, ungodly, "ἀσεβής"]]
-    - ["human", 4]
-    - ["from", [6, from]]
-    - ["[the]"]
-    - ["Lord,", 7]
-    - ["and", 8]
-    - ["asset", 9]
-    - ["of belonging", 10]
-    - ["to him/it", 11]
-    - ["from", [12, from]]
-    - ["the overseer.", 13, [14, overseer, "ἐπίσκοπος"]]
 - verse: "job.21.4"
   why: "μὴ ἀνθρώπου μου ἡ ἔλεγξις;: a verbless μή question (rule fault, as ursinia-vff.63: \"Not ...\" asserted the opposite); μή unrendered, [Is] supplied."
   literal:
@@ -3010,3 +2530,6 @@
 - word: "job.1.14#11"
   tag: "N-NPN"
   why: "As job.1.14#10: ζεύγη is the nominative subject of ἠροτρία."
+- word: "job.11.18#4"
+  sense: that
+  why: "πεποιθώς τε ἔσῃ ὅτι ἔστιν σοι ἐλπίς: what one is confident of, \"that\" (round 12b)."

@@ -58,8 +58,8 @@
     - ["the fourth", 11, [13, attributive], [14, fourth, "τέταρτος"]]
     - ["chariot", 12]
     - ["many-colored", [16, many-colored, "ποικίλος"]]
-    - ["horses", [15, horse, "ἵππος"]]
-    - ["dapple-gray.", [17, dapple-gray, "ψαρός"]]
+    - ["dapple-gray", [17, dapple-gray, "ψαρός"]]
+    - ["horses.", [15, horse, "ἵππος"]]
 
 - verse: 4
   status: draft
@@ -76,7 +76,7 @@
     - ["What", 12]
     - ["are", 13]
     - ["these,", 14, {cont: 13}]
-    - ["lord?", [15, master]]
+    - ["lord?", 15]
 
 - verse: 5
   status: draft
@@ -96,7 +96,7 @@
     - ["of the heaven,", 16, 17]
     - ["they go out", 18]
     - ["to stand by", 19]
-    - ["to the Lord", 20, 21]
+    - ["to the lord", 20, 21]
     - ["of all", 22]
     - ["the earth.", 23, 24]
 
@@ -173,7 +173,7 @@
   literal:
     - ["And", 1]
     - ["word", 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
     - ["me", 6]
@@ -238,7 +238,7 @@
     - ["to", [3, to]]
     - ["him,", 4]
     - ["These", 5]
-    - ["[the] Lord Almighty", 7, 8]
+    - ["[the] lord Almighty", 7, 8]
     - ["says,", 6]
     - ["Behold", [9, behold]]
     - ["man,", 10]
@@ -253,7 +253,7 @@
     - ["and", 18]
     - ["will build", [19, build, "οἰκοδομέω"]]
     - ["the house", 20, 21]
-    - ["of [the] Lord;", 22]
+    - ["of [the] lord;", 22]
 
 - verse: 13
   status: draft
@@ -306,13 +306,13 @@
     - ["psalm", 22]
     - ["in", 23]
     - ["house", 24]
-    - ["of [the] Lord.", 25]
+    - ["of [the] lord.", 25]
 
 - verse: 15
   status: draft
   literal:
     - ["And", 1]
-    - ["the far off", 2, 3]
+    - ["the [ones] far off", 2, 3]
     - ["from", 4]
     - ["them", 5]
     - ["will come", 6]
@@ -320,11 +320,11 @@
     - ["will build", [8, build, "οἰκοδομέω"]]
     - ["in", 9]
     - ["the house", 10, 11]
-    - ["of [the] Lord,", 12]
+    - ["of [the] lord,", 12]
     - ["and", 13]
     - ["you will know", 14]
     - ["since", 15]
-    - ["[the] Lord Almighty", 16, 17]
+    - ["[the] lord Almighty", 16, 17]
     - ["has sent", 18]
     - ["me", 19]
     - ["to", [20, to]]
@@ -335,4 +335,4 @@
     - ["hearkening", [25, hearken, "εἰσακούω"]]
     - ["you hearken", [26, hearken, "εἰσακούω"]]
     - ["to the voice", 27, 28]
-    - ["of the Lord your God.", 29, 30, 31, 32]
+    - ["of the lord your God.", 29, 30, 31, 32]

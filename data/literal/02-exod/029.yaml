@@ -12,7 +12,7 @@
     - ["are", 3]
     - ["[things]"]
     - ["which", 4]
-    - ["you will make", 5]
+    - ["you will do", [5, do]]
     - ["to them;", 6]
     - ["you will sanctify", [7, sanctify, "ἁγιάζω"]]
     - ["them", 8]
@@ -27,9 +27,9 @@
     - ["oxen", 17]
     - ["one", 18]
     - ["and", 19]
-    - ["rams", [20, ram, "κριός"]]
     - ["two", 21]
-    - ["unblemished,", 22]
+    - ["unblemished", 22]
+    - ["rams,", [20, ram, "κριός"]]
 
 - verse: 2
   status: draft
@@ -41,8 +41,8 @@
     - ["in", 5]
     - ["oil", 6]
     - ["and", 7]
-    - ["wafers", [8, wafer, "λάγανον"]]
     - ["unleavened", 9]
+    - ["wafers", [8, wafer, "λάγανον"]]
     - ["anointed", [10, anoint, "χρίω"]]
     - ["in", 11]
     - ["oil;", 12]
@@ -208,7 +208,7 @@
     - ["of the calf", 24, [25, calf, "μόσχος"]]
     - ["in front of", 26]
     - ["[the]"]
-    - ["Lord", 27]
+    - ["lord", 27]
     - ["beside", 28]
     - ["the doors", 29, 30]
     - ["of the tent", 31, 32]
@@ -222,7 +222,7 @@
     - ["the calf", 3, 4]
     - ["in front of", 5]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["beside", 7]
     - ["the doors", 8, 9]
     - ["of the tent", 10, 11]
@@ -289,7 +289,7 @@
     - ["you will burn up", [12, burn-up, "κατακαίω"]]
     - ["with fire", 13]
     - ["outside", 14]
-    - ["of the encampment;", 15, 16]
+    - ["the encampment;", 15, 16]
     - ["for", 18]
     - ["of sin", 17]
     - ["he/she/it is.", 19]
@@ -357,12 +357,12 @@
     - ["upon", 6]
     - ["the altar,", 7, 8]
     - ["whole burnt offering", [9, whole-burnt-offering, "ὁλοκαύτωμα"]]
-    - ["to [the] Lord", 10]
+    - ["to [the] lord", 10]
     - ["into", 11]
     - ["odor", 12]
     - ["of fragrance;", 13]
     - ["incense", [14, incense, "θυμίαμα"]]
-    - ["to [the] Lord", 15]
+    - ["to [the] lord", 15]
     - ["will be.", 16]
 
 - verse: 19
@@ -416,20 +416,20 @@
     - ["the lobes", 36, [37, lobe, "λοβός"]]
     - ["of the ears", 38, [39, ear, "οὖς"]]
     - ["of his", 42]
-    - ["sons", [40, absorbed], 41]
-    - ["of the right", 43, 44]
+    - ["right", [40, absorbed], [43, attributive], 44]
+    - ["sons", 41]
     - ["and", 45]
     - ["upon", 46]
     - ["the tops", 47, [48, top, "ἄκρον"]]
     - ["of their", 51]
-    - ["hands", [49, absorbed], 50]
-    - ["of the right", 52, 53]
+    - ["right", [49, absorbed], [52, attributive], 53]
+    - ["hands", 50]
     - ["and", 54]
     - ["upon", 55]
     - ["the tops", 56, [57, top, "ἄκρον"]]
     - ["of their", 60]
-    - ["feet", [58, absorbed], 59]
-    - ["of the right.", 61, 62]
+    - ["right", [58, absorbed], [61, attributive], 62]
+    - ["feet.", 59]
 
 - verse: 21
   status: draft
@@ -534,7 +534,7 @@
     - ["set forth", [14, attributive], [15, set-forth, "προτίθημι"]]
     - ["in front of", 16]
     - ["[the]"]
-    - ["Lord;", 17]
+    - ["lord;", 17]
 
 - verse: 24
   status: draft
@@ -557,7 +557,7 @@
     - ["set-apart portion", [19, set-apart-portion, "ἀφόρισμα"]]
     - ["in front of", 20]
     - ["[the]"]
-    - ["Lord.", 21]
+    - ["lord.", 21]
 
 - verse: 25
   status: draft
@@ -578,10 +578,10 @@
     - ["of fragrance", 17]
     - ["in front of", 18]
     - ["[the]"]
-    - ["Lord;", 19]
+    - ["lord;", 19]
     - ["he/she/it is", 21]
     - ["fruit offering", [20, fruit-offering, "κάρπωμα"]]
-    - ["to [the] Lord.", 22]
+    - ["to [the] lord.", 22]
 
 - verse: 26
   status: draft
@@ -602,7 +602,7 @@
     - ["set-apart portion", [16, set-apart-portion, "ἀφόρισμα"]]
     - ["in front of", 17]
     - ["[the]"]
-    - ["Lord,", 18]
+    - ["lord,", 18]
     - ["and", 19]
     - ["he/she/it will be", 20]
     - ["to you", 21]
@@ -665,7 +665,7 @@
     - ["of the sons", 30, 31]
     - ["of Israel,", 32]
     - ["removed portion", [33, removed-portion, "ἀφαίρεμα"]]
-    - ["to [the] Lord.", 34]
+    - ["to [the] lord.", 34]
 
 - verse: 29
   status: draft
@@ -796,7 +796,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you will make", 2]
+    - ["you will do", [2, do]]
     - ["to Aaron", 3]
     - ["and", 4]
     - ["to his", 7]
@@ -826,8 +826,8 @@
     - ["you will cleanse", [12, cleanse, "καθαρίζω"]]
     - ["the altar", 13, 14]
     - ["in", 15]
-    - ["your", [16, infinitive], 18]
-    - ["sanctifying", [17, sanctify, "ἁγιάζω"]]
+    - ["your", 18]
+    - ["sanctifying", [16, infinitive], [17, sanctify, "ἁγιάζω"]]
     - ["upon", 19]
     - ["it,", 20]
     - ["and", 21]
@@ -865,12 +865,12 @@
     - ["are", 3]
     - ["[things]"]
     - ["which", 4]
-    - ["you will make", 5]
+    - ["you will do", [5, do]]
     - ["upon", 6]
     - ["the altar;", 7, 8]
     - ["yearling", [10, yearling, "ἐνιαύσιος"]]
-    - ["lambs", [9, lamb, "ἀμνός"]]
     - ["unblemished", 11]
+    - ["lambs", [9, lamb, "ἀμνός"]]
     - ["two", 12]
     - ["the day", 13, 14]
     - ["upon", 15]
@@ -931,7 +931,7 @@
     - ["odor", 20]
     - ["of fragrance", 21]
     - ["fruit offering", [22, fruit-offering, "κάρπωμα"]]
-    - ["to [the] Lord,", 23]
+    - ["to [the] lord,", 23]
 
 - verse: 42
   status: draft
@@ -947,7 +947,7 @@
     - ["of the witness", 10, 11]
     - ["in front of", 12]
     - ["[the]"]
-    - ["Lord,", 13]
+    - ["lord,", 13]
     - ["in", 14]
     - ["which", 15]
     - ["I will be known", [16, know, "γινώσκω"]]
@@ -1010,8 +1010,8 @@
     - ["that", 3]
     - ["I", 4]
     - ["am", 5]
-    - ["the Lord their God", 6, 7, 8, 9]
-    - ["having brought", [10, attributive], 11]
+    - ["the lord their God", 6, 7, 8, 9]
+    - ["the [one] having brought", 10, 11]
     - ["them", 12]
     - ["out", {cont: 11}]
     - ["out of", 13]

@@ -11,8 +11,8 @@
     - ["of the steps.", 2, 3]
     - ["In", 4]
     - ["[the]"]
-    - ["Lord's", [5, infinitive], 7]
-    - ["turning again", 6]
+    - ["lord's", 7]
+    - ["turning again", [5, infinitive], 6]
     - ["the captivity", 8, 9]
     - ["of Seion", [10, name, "Σειών"]]
     - ["we came to be", 11]
@@ -23,10 +23,10 @@
   status: draft
   literal:
     - ["At that time", 1]
-    - ["was filled", 2]
-    - ["with joy", 3]
     - ["our", 6]
     - ["mouth", [4, absorbed], 5]
+    - ["was filled", 2]
+    - ["with joy", 3]
     - ["and", 7]
     - ["our", 10]
     - ["tongue", [8, absorbed], 9]
@@ -36,9 +36,9 @@
     - ["in", 14]
     - ["the nations,", 15, 16]
     - ["[The]"]
-    - ["Lord", 18]
-    - ["magnified", [19, infinitive], 17]
-    - ["to make", 20]
+    - ["lord", 18]
+    - ["magnified", 17]
+    - ["to do", [19, infinitive], [20, do]]
     - ["with", 21]
     - ["them.", 22]
 
@@ -46,9 +46,9 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 2]
-    - ["magnified", [3, infinitive], 1]
-    - ["to make", 4]
+    - ["lord", 2]
+    - ["magnified", 1]
+    - ["to do", [3, infinitive], [4, do]]
     - ["with", 5]
     - ["us,", 6]
     - ["we came to be", 7]
@@ -58,7 +58,7 @@
   status: draft
   literal:
     - ["Turn again,", [1, turn-again, "ἐπιστρέφω"]]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["our", 5]
     - ["captivity", [3, absorbed], 4]
     - ["as", 6]

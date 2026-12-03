@@ -18,7 +18,7 @@
     - ["Take", [1, take-out, "ἐξαιρέω"]]
     - ["me", 2]
     - ["out,", {cont: 1}]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["out of", 4]
     - ["evil", 6]
     - ["human,", 5]
@@ -38,7 +38,7 @@
     - ["heart,", 5]
     - ["the whole", 7, 6]
     - ["day", 8]
-    - ["they were lining up", [9, line-up, "παρατάσσω"]]
+    - ["were lining up", [9, line-up, "παρατάσσω"]]
     - ["wars;", 10]
 
 - verse: 4
@@ -61,7 +61,7 @@
   literal:
     - ["Guard", 1]
     - ["me,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["out of", 4]
     - ["hand", 5]
     - ["of sinful,", [6, sinful, "ἁμαρτωλός"]]
@@ -101,13 +101,13 @@
   status: draft
   literal:
     - ["I said", 1]
-    - ["to the Lord,", 2, 3]
+    - ["to the lord,", 2, 3]
     - ["You", 7]
     - ["are", 6]
     - ["my", 5]
     - ["God;", 4]
     - ["give ear,", [8, give-ear, "ἐνωτίζομαι"]]
-    - ["Lord,", 9]
+    - ["lord,", 9]
     - ["the voice", 10, 11]
     - ["of my", 14]
     - ["supplication.", [12, absorbed], 13]
@@ -116,7 +116,7 @@
   status: draft
   literal:
     - ["Lord", 1]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["power", 3]
     - ["of my", 6]
     - ["safety,", [4, absorbed], 5]
@@ -131,9 +131,10 @@
 - verse: 9
   status: draft
   literal:
-    - ["Do not hand over", 1, [2, hand-over, "παραδίδωμι"]]
-    - ["me,", 3]
-    - ["Lord,", 4]
+    - ["Do not hand", 1, [2, hand-over, "παραδίδωμι"]]
+    - ["me", 3]
+    - ["over,", {cont: 2}]
+    - ["lord,", 4]
     - ["from", 5]
     - ["my", 8]
     - ["desire", [6, absorbed], 7]
@@ -194,8 +195,8 @@
     - ["I knew", 1]
     - ["that", 2]
     - ["[the]"]
-    - ["Lord", 4]
-    - ["will make", 3]
+    - ["lord", 4]
+    - ["will do", [3, do]]
     - ["the judgment", 5, 6]
     - ["of the poor", 7, [8, poor, "πτωχός"]]
     - ["and", 9]
@@ -206,12 +207,14 @@
   status: draft
   literal:
     - ["Except", 1]
-    - ["righteous [ones]", 2]
+    - ["righteous", 2]
+    - ["[ones]"]
     - ["will acknowledge", [3, acknowledge, "ἐξομολογέω"]]
     - ["your", 6]
     - ["name,", [4, absorbed], 5]
     - ["and", 7]
-    - ["straight [ones]", [9, straight, "εὐθύς"]]
+    - ["straight", [9, straight, "εὐθύς"]]
+    - ["[ones]"]
     - ["will reside", [8, reside, "κατοικέω"]]
     - ["in", 10]
     - ["your", 13]

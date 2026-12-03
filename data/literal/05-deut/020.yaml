@@ -28,12 +28,13 @@
     - ["from", 21]
     - ["them;", 22]
     - ["because", [23, because]]
-    - ["the Lord your God", 24, 25, 26, 27]
+    - ["the lord your God", 24, 25, 26, 27]
     - ["[is]"]
     - ["with", 28]
     - ["you,", 29]
-    - ["the [one] having made go up", 30, [31, make-go-up, "ἀναβιβάζω"]]
+    - ["the [one] having made", 30, [31, make-go-up, "ἀναβιβάζω"]]
     - ["you", 32]
+    - ["go up", {cont: 31}]
     - ["out of", 33]
     - ["land", [34, land]]
     - ["of Aigyptos.", 35]
@@ -86,9 +87,9 @@
   status: draft
   literal:
     - ["because", [1, because]]
-    - ["the Lord your God", 2, 3, 4, 5]
+    - ["the lord your God", 2, 3, 4, 5]
     - ["[is]"]
-    - ["going before", [6, attributive], [7, go-before, "προπορεύομαι"]]
+    - ["the [one] going before", 6, [7, go-before, "προπορεύομαι"]]
     - ["with", 8]
     - ["you,", 9]
     - ["to battle together against", [10, battle-together-against, "συνεκπολεμέω"]]
@@ -303,7 +304,7 @@
   literal:
     - ["until", 1]
     - ["ever", 2]
-    - ["the Lord your God", 6, 7, 8, 9]
+    - ["the lord your God", 6, 7, 8, 9]
     - ["hand over", 3]
     - ["to you", 4]
     - ["her/it", 5]
@@ -344,7 +345,7 @@
     - ["of your", 27]
     - ["enemies", [25, absorbed], 26]
     - ["which", 28]
-    - ["the Lord your God", 29, 30, 31, 32]
+    - ["the lord your God", 29, 30, 31, 32]
     - ["gives", 33]
     - ["to you.", 34]
 
@@ -369,7 +370,7 @@
   status: draft
   literal:
     - ["of which", 1]
-    - ["the Lord your God", 2, 3, 4, 5]
+    - ["the lord your God", 2, 3, 4, 5]
     - ["gives", 6]
     - ["to you", 7]
     - ["to inherit", 8]
@@ -399,7 +400,7 @@
     - ["Iebousaios,", [17, name, "Ἰεβουσαῖος"]]
     - ["which", 18]
     - ["manner", 19]
-    - ["the Lord your God", 22, 23, 24, 25]
+    - ["the lord your God", 22, 23, 24, 25]
     - ["commanded", 20]
     - ["you;", 21]
 
@@ -420,7 +421,7 @@
     - ["and", 15]
     - ["you will sin", [16, sin, "ἁμαρτάνω"]]
     - ["in front of", 17]
-    - ["the Lord your God.", 18, 19, 20, 21]
+    - ["the lord your God.", 18, 19, 20, 21]
 
 - verse: 19
   status: draft
@@ -431,8 +432,8 @@
     - ["around", [4, around]]
     - ["one", 6]
     - ["city", 5]
-    - ["days", 7]
     - ["more", [8, more]]
+    - ["days", 7]
     - ["to make war against", [9, make-war-against, "ἐκπολεμέω"]]
     - ["it", 10]
     - ["into", 11]
@@ -473,9 +474,8 @@
     - ["which", 3]
     - ["you understand", [4, understand, "ἐπίσταμαι"]]
     - ["that", 5]
-    - ["not", 6]
-    - ["of edible fruit", [7, of-edible-fruit, "καρπόβρωτος"]]
-    - ["it is,", 8]
+    - ["it is not", 6, 8]
+    - ["of edible fruit,", [7, of-edible-fruit, "καρπόβρωτος"]]
     - ["this", 9]
     - ["you will exterminate", [10, exterminate, "ὀλεθρεύω"]]
     - ["and", 11]

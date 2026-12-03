@@ -28,6 +28,7 @@
     - ["and", 22]
     - ["pulled down", [23, pull-down, "κατασπάω"]]
     - ["the high", 24, 25]
+    - ["[places]"]
     - ["and", 26]
     - ["the raised altars", 27, [28, raised-altar, "βωμός"]]
     - ["from", 29]
@@ -93,7 +94,7 @@
     - ["in", 42]
     - ["the courts", 43, [44, court, "αὐλή"]]
     - ["of house", 45]
-    - ["of [the] Lord.", 46]
+    - ["of [the] lord.", 46]
 
 - verse: 3
   status: draft
@@ -123,7 +124,7 @@
     - ["written", [29, attributive], 30]
     - ["in", 31]
     - ["the law", 32, 33]
-    - ["of [the] Lord.", 34]
+    - ["of [the] lord.", 34]
 
 - verse: 4
   status: draft
@@ -144,7 +145,7 @@
     - ["in", 19]
     - ["the ministry", 20, 21]
     - ["of house", 22]
-    - ["of [the] Lord.", 23]
+    - ["of [the] lord.", 23]
 
 - verse: 5
   status: draft
@@ -198,7 +199,7 @@
     - ["of goats,", [23, goat, "αἴξ"]]
     - ["and", 24]
     - ["sanctified", [25, sanctify, "ἁγιάζω"]]
-    - ["to the Lord", 26, 27]
+    - ["to the lord", [26, absorbed], 27]
     - ["their", 29]
     - ["God,", 28]
     - ["and", 30]
@@ -236,7 +237,7 @@
     - ["the piles,", 9, [10, pile, "σωρός"]]
     - ["and", 11]
     - ["blessed", [12, bless, "εὐλογέω"]]
-    - ["the Lord", 13, 14]
+    - ["the lord", 13, 14]
     - ["and", 15]
     - ["his", 18]
     - ["people", [16, absorbed], 17]
@@ -274,7 +275,7 @@
     - ["the firstfruit", 17, 18]
     - ["into", 19]
     - ["house", 20]
-    - ["of [the] Lord,", 21]
+    - ["of [the] lord,", 21]
     - ["we ate", 22]
     - ["and", 23]
     - ["we drank", 24]
@@ -282,7 +283,7 @@
     - ["we left;", [26, leave, "καταλείπω"]]
     - ["because", [27, because]]
     - ["[the]"]
-    - ["Lord", 28]
+    - ["lord", 28]
     - ["blessed", [29, bless, "εὐλογέω"]]
     - ["his", 32]
     - ["people,", [30, absorbed], 31]
@@ -302,7 +303,7 @@
     - ["chambers", [5, chamber, "παστοφόριον"]]
     - ["into", 6]
     - ["house", 7]
-    - ["of [the] Lord;", 8]
+    - ["of [the] lord;", 8]
     - ["and", 9]
     - ["they prepared.", 10]
 
@@ -369,7 +370,7 @@
     - ["Azarias", [38, name, "Ἀζαρίας"]]
     - ["governing", [39, attributive], 40]
     - ["house", 41]
-    - ["of [the] Lord", 42]
+    - ["of [the] lord", 42]
     - ["ordered.", 33]
 
 - verse: 14
@@ -377,7 +378,7 @@
   literal:
     - ["And", 1]
     - ["Kore", [2, name, "Κωρή"]]
-    - ["the [son] of Haiman", 3, 4, [5, heman, "Αἱμάν"]]
+    - ["the [one] of Haiman", 3, [4, unrendered], [5, heman, "Αἱμάν"]]
     - ["the Leuites", 6, 7]
     - ["the gatekeeper", 8, [9, gatekeeper, "πυλωρός"]]
     - ["[was]"]
@@ -387,7 +388,7 @@
     - ["the presents", 13, [14, present, "δόμα"]]
     - ["to give", 15]
     - ["the firstfruits", 16, [17, firstfruit, "ἀπαρχή"]]
-    - ["to [the] Lord", 18]
+    - ["to [the] lord", 18]
     - ["and", 19]
     - ["the holy", 20, 21]
     - ["[things]"]
@@ -438,7 +439,7 @@
     - ["the [one] entering", 11, [12, enter, "εἰσπορεύομαι"]]
     - ["into", 13]
     - ["house", 14]
-    - ["of [the] Lord,", 15]
+    - ["of [the] lord,", 15]
     - ["into", 16]
     - ["word", 17]
     - ["of days", 18]
@@ -453,13 +454,15 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["enrollment", [2, absorbed], [3, enrollment, "καταλοχισμός"]]
+    - ["[is]"]
+    - ["the enrollment", 2, [3, enrollment, "καταλοχισμός"]]
     - ["of the priests", 4, 5]
     - ["according to", 6]
     - ["houses", 7]
     - ["of families,", [8, family, "πατριά"]]
     - ["and", 9]
     - ["the Leuitai", 10, [11, name, "Λευίτης"]]
+    - ["[are]"]
     - ["in", 12]
     - ["their", 15]
     - ["shifts", [13, absorbed], [14, shift, "ἐφημερία"]]
@@ -539,7 +542,7 @@
     - ["and", 12]
     - ["the upright", 13, [14, upright, "εὐθής"]]
     - ["in front of", 15]
-    - ["the Lord", 16, 17]
+    - ["the lord", 16, 17]
     - ["his", 19]
     - ["God.", 18]
 
@@ -555,7 +558,7 @@
     - ["in labor", [7, labor, "ἐργασία"]]
     - ["in", 8]
     - ["house", 9]
-    - ["of [the] Lord,", 10]
+    - ["of [the] lord,", 10]
     - ["and", 11]
     - ["in", 12]
     - ["the law", 13, 14]

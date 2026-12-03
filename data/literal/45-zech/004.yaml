@@ -94,7 +94,7 @@
     - ["What", 13]
     - ["are", 14]
     - ["these,", 15, {cont: 14}]
-    - ["lord?", [16, master]]
+    - ["lord?", 16]
 
 - verse: 5
   status: draft
@@ -110,14 +110,14 @@
     - ["to", [11, to]]
     - ["me", 12]
     - ["saying,", 13]
-    - ["You do not know", 14, 15]
+    - ["Do you not know", 14, 15]
     - ["what", 16]
-    - ["are", 17]
-    - ["these?", 18, {cont: 17}]
+    - ["these", 18]
+    - ["are?", 17]
     - ["And", 19]
     - ["I said,", 20]
     - ["No,", 21]
-    - ["lord.", [22, master]]
+    - ["lord.", 22]
 
 - verse: 6
   status: draft
@@ -131,8 +131,8 @@
     - ["saying,", 7]
     - ["This", 8]
     - ["[is]"]
-    - ["word", [9, absorbed], 10]
-    - ["of [the] Lord", 11]
+    - ["the word", 9, 10]
+    - ["of [the] lord", 11]
     - ["to", [12, to]]
     - ["Zorobabel", 13]
     - ["saying,", 14]
@@ -147,7 +147,7 @@
     - ["in", 24]
     - ["my", 26]
     - ["spirit,", 25]
-    - ["[the] Lord Almighty", 28, 29]
+    - ["[the] lord Almighty", 28, 29]
     - ["says.", 27]
 
 - verse: 7
@@ -161,7 +161,7 @@
     - ["before", [8, attributive], 9]
     - ["face", 10]
     - ["of Zorobabel,", 11]
-    - ["of setting straight?", [12, infinitive], [13, set-straight, "κατορθόω"]]
+    - ["to set straight?", [12, infinitive], [13, set-straight, "κατορθόω"]]
     - ["And", 14]
     - ["I will bring forth", [15, bring-forth, "ἐκφέρω"]]
     - ["the stone", 16, 17]
@@ -176,7 +176,7 @@
   literal:
     - ["And", 1]
     - ["word", 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
     - ["me", 6]
@@ -198,7 +198,7 @@
     - ["and", 14]
     - ["you will recognize", [15, recognize, "ἐπιγινώσκω"]]
     - ["that", [16, that]]
-    - ["[the] Lord Almighty", 17, 18]
+    - ["[the] lord Almighty", 17, 18]
     - ["has sent", [19, send-out, "ἐξαποστέλλω"]]
     - ["me", 20]
     - ["out", {cont: 19}]
@@ -287,14 +287,14 @@
     - ["he/she/it said", 2]
     - ["to", [3, to]]
     - ["me,", 4]
-    - ["You do not know", 5, 6]
+    - ["Do you not know", 5, 6]
     - ["what", 7]
-    - ["are", 8]
-    - ["these?", 9, {cont: 8}]
+    - ["these", 9]
+    - ["are?", 8]
     - ["And", 10]
     - ["I said,", 11]
     - ["No,", 12]
-    - ["lord.", [13, master]]
+    - ["lord.", 13]
 
 - verse: 14
   status: draft
@@ -306,6 +306,6 @@
     - ["sons", 6]
     - ["of the fatness", 7, 8]
     - ["have stood by", [9, stand-by, "παρίστημι"]]
-    - ["to [the] Lord", 10]
+    - ["to [the] lord", 10]
     - ["of all", 11]
     - ["the earth.", 12, 13]

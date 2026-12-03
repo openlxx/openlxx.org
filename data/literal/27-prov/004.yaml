@@ -52,7 +52,7 @@
     - ["were teaching", 4]
     - ["me,", 5]
     - ["Let", [6, fix, "ἐρείδω"]]
-    - ["the our", 7, [8, our, "ἡμέτερος"]]
+    - ["our", [7, absorbed], [8, our, "ἡμέτερος"]]
     - ["word", 9]
     - ["fix", {cont: 6}]
     - ["into", 10]
@@ -92,8 +92,9 @@
     - ["Palisade", [1, palisade, "περιχαρακόω"]]
     - ["her/it,", 2]
     - ["and", 3]
-    - ["he/she/it will raise high", 4]
-    - ["you;", 5]
+    - ["he/she/it will raise", 4]
+    - ["you", 5]
+    - ["high;", {cont: 4}]
     - ["honor", [6, honor, "τιμάω"]]
     - ["her/it,", 7]
     - ["so that", 8]
@@ -112,7 +113,7 @@
     - ["but", 9]
     - ["to crown", [8, crown, "στέφανος"]]
     - ["of delight", [10, delight, "τρυφή"]]
-    - ["he/she/it shield", [11, shield, "ὑπερασπίζω"]]
+    - ["he/she/it may shield", [11, shield, "ὑπερασπίζω"]]
     - ["you.", 12]
 
 - verse: 10
@@ -130,8 +131,8 @@
     - ["life", 10]
     - ["will be multiplied,", [8, multiply, "πληθύνω"]]
     - ["so that", 12]
-    - ["to you", 13]
     - ["may come to be", 14]
+    - ["to you", 13]
     - ["many", 15]
     - ["ways", 16]
     - ["of livelihood.", 17]
@@ -387,10 +388,10 @@
     - ["God", [7, unrendered], 8]
     - ["knows,", 6]
     - ["but", 10]
-    - ["perverted", [9, pervert, "διαστρέφω"]]
     - ["the [ones] out of", 12, 13]
     - ["left", 14]
-    - ["are;", 11]
+    - ["are", 11]
+    - ["perverted;", [9, pervert, "διαστρέφω"]]
 
 - verse: "27b"
   status: draft

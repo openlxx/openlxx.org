@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["word", 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
     - ["me", 6]
@@ -40,10 +40,10 @@
     - ["of Israel,", 5]
     - ["hear", 6]
     - ["word", 7]
-    - ["of [the] Lord,", 8]
+    - ["of [the] lord,", 8]
     - ["These", 9]
     - ["[the]"]
-    - ["Lord", 11]
+    - ["lord", 11]
     - ["says", 10]
     - ["to the mountains", 12, 13]
     - ["and", 14]
@@ -60,6 +60,7 @@
     - ["and", 28]
     - ["your", 32]
     - ["high", [30, absorbed], 31]
+    - ["[places]"]
     - ["will be destroyed utterly,", 29]
 
 - verse: 4
@@ -88,7 +89,7 @@
     - ["your", 5]
     - ["bones", [3, absorbed], [4, bone, "ὀστέον"]]
     - ["round about", 6]
-    - ["of your", 9]
+    - ["your", 9]
     - ["altars.", [7, absorbed], [8, altar, "θυσιαστήριον"]]
 
 - verse: 6
@@ -102,6 +103,7 @@
     - ["will be devastated", [8, devastate, "ἐξερημόω"]]
     - ["and", 9]
     - ["the high", 10, 11]
+    - ["[places]"]
     - ["will be obliterated,", [12, obliterate, "ἀφανίζω"]]
     - ["in order that", 13]
     - ["your", 17]
@@ -130,7 +132,7 @@
     - ["I", 10]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord.", 11]
+    - ["lord.", 11]
 
 - verse: 8
   status: draft
@@ -195,7 +197,7 @@
     - ["that", [3, that]]
     - ["I", 4]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["have spoken.", 6]
 
 - verse: 11
@@ -203,7 +205,7 @@
   literal:
     - ["These", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["says,", 2]
     - ["Clap", [4, clap, "κροτέω"]]
     - ["with the hand", 5, 6]
@@ -232,7 +234,7 @@
 - verse: 12
   status: draft
   literal:
-    - ["The near", 1, 2]
+    - ["The [one] near", 1, 2]
     - ["in", 3]
     - ["sword", 4]
     - ["will fall,", 5]
@@ -263,21 +265,21 @@
     - ["I", 4]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["in", 6]
-    - ["your", [7, infinitive], 11]
+    - ["your", 11]
     - ["wounded's", [9, absorbed], [10, wounded, "τραυματίας"]]
-    - ["being", 8]
+    - ["being", [7, infinitive], 8]
     - ["in [the] midst", 12, [13, midst]]
     - ["of your", 16]
     - ["idols", [14, absorbed], 15]
     - ["round about", 17]
-    - ["of your", 20]
+    - ["your", 20]
     - ["altars", [18, absorbed], [19, altar, "θυσιαστήριον"]]
     - ["upon", 21]
     - ["every", [22, every]]
-    - ["heap", [23, heap, "βουνός"]]
     - ["high", 24]
+    - ["heap", [23, heap, "βουνός"]]
     - ["and", 25]
     - ["under", 26]
     - ["shady", [28, shady, "σύσκιος"]]
@@ -320,4 +322,4 @@
     - ["I", 28]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord.", 29]
+    - ["lord.", 29]

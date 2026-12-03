@@ -83,7 +83,7 @@
   status: draft
   literal:
     - ["To you", 1]
-    - ["to alone", 2]
+    - ["alone", 2]
     - ["I sinned,", 3]
     - ["and", 4]
     - ["the evil", 5, 6]
@@ -98,8 +98,8 @@
     - ["and", 17]
     - ["you conquer", 18]
     - ["in", 19]
-    - ["your", [20, infinitive], 22]
-    - ["being judged.", 21]
+    - ["your", 22]
+    - ["being judged.", [20, infinitive], 21]
 
 - verse: 7
   status: draft
@@ -233,7 +233,7 @@
     - ["ungodly", 7]
     - ["upon", 8]
     - ["you", 9]
-    - ["they will turn again.", [10, turn-again, "ἐπιστρέφω"]]
+    - ["will turn again.", [10, turn-again, "ἐπιστρέφω"]]
 
 - verse: 16
   status: draft
@@ -255,7 +255,7 @@
 - verse: 17
   status: draft
   literal:
-    - ["Lord.", 1]
+    - ["lord.", 1]
     - ["My", 4]
     - ["lips", [2, absorbed], 3]
     - ["you will open,", [5, open, "ἀνοίγω"]]
@@ -296,7 +296,7 @@
   status: draft
   literal:
     - ["Cheer,", [1, cheer, "ἀγαθύνω"]]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["in", 3]
     - ["your", 6]
     - ["goodwill", [4, absorbed], 5]

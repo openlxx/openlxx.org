@@ -23,7 +23,7 @@
   literal:
     - ["son,", 1]
     - ["honor", 2]
-    - ["the Lord", 3, 4]
+    - ["the lord", 3, 4]
     - ["and", 5]
     - ["you will have strength,", [6, have-strength, "ἰσχύω"]]
     - ["but", 8]
@@ -80,8 +80,8 @@
   status: draft
   literal:
     - ["so that", 1]
-    - ["you", 2]
     - ["he/she/it may watch", 3]
+    - ["you", 2]
     - ["from", 4]
     - ["foreign", [6, foreign, "ἀλλότριος"]]
     - ["and", 7]
@@ -157,7 +157,7 @@
     - ["having", 7]
     - ["harlotlike,", [8, harlotlike, "πορνικός"]]
     - ["who", [9, which, "ὅς"]]
-    - ["makes", 10]
+    - ["does", [10, do]]
     - ["of young", [11, young, "νέος"]]
     - ["to fly out", [12, fly-out, "ἐξίπταμαι"]]
     - ["hearts.", 13]
@@ -166,8 +166,8 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["set aflutter", [1, set-aflutter, "ἀναπτερόω"]]
     - ["she is", 3]
+    - ["set aflutter", [1, set-aflutter, "ἀναπτερόω"]]
     - ["and", 4]
     - ["dissolute,", [5, dissolute, "ἄσωτος"]]
     - ["but", 8]
@@ -212,8 +212,8 @@
   literal:
     - ["Sacrifice", 1]
     - ["peaceable", 2]
-    - ["to me", 3]
-    - ["is;", 4]
+    - ["is", 4]
+    - ["to me;", 3]
     - ["today", 5]
     - ["I repay", 6]
     - ["my", 9]
@@ -308,16 +308,18 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["he/she/it led astray", [1, lead-astray, "ἀποπλανάω"]]
+    - ["he/she/it led", [1, lead-astray, "ἀποπλανάω"]]
     - ["him", 3]
-    - ["to many", 4]
+    - ["astray", {cont: 1}]
+    - ["to much", 4]
     - ["company,", [5, company, "ὁμιλία"]]
     - ["and", [7, and]]
     - ["to nooses", [6, noose, "βρόχος"]]
     - ["to the [ones] from", 8, 9]
     - ["lips", 10]
-    - ["he/she/it drove aground", [11, drive-aground, "ἐξοκέλλω"]]
-    - ["him;", 12]
+    - ["he/she/it drove", [11, drive-aground, "ἐξοκέλλω"]]
+    - ["him", 12]
+    - ["aground;", {cont: 11}]
 
 - verse: 22
   status: draft

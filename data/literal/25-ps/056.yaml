@@ -43,7 +43,7 @@
     - ["wings", [18, absorbed], 19]
     - ["I will hope", [21, hope, "ἐλπίζω"]]
     - ["until", 22]
-    - ["where", [23, where, "οὗ"]]
+    - ["which", 23]
     - ["the lawlessness", 25, 26]
     - ["pass by.", 24]
 
@@ -55,8 +55,9 @@
     - ["most high", [3, unrendered], [5, attributive], [6, most-high, "ὕψιστος"]]
     - ["God,", 4]
     - ["God", [7, unrendered], 8]
-    - ["having done kindness", [9, attributive], [10, do-kindness, "εὐεργετέω"]]
-    - ["me.", 11]
+    - ["having done", [9, attributive], [10, do-kindness, "εὐεργετέω"]]
+    - ["me", 11]
+    - ["kindness.", {cont: 10}]
     - ["Interlude.", [12, interlude, "διάψαλμα"]]
 
 - verse: 4
@@ -160,7 +161,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["Awake", [1, awake, "ἐξεγείρω"]]
+    - ["Awake,", [1, awake, "ἐξεγείρω"]]
     - ["my", 4]
     - ["glory,", [2, absorbed], 3]
     - ["awake,", [5, awake, "ἐξεγείρω"]]
@@ -177,7 +178,7 @@
     - ["you", 2]
     - ["in", 3]
     - ["peoples,", 4]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["I will sing praise", [6, sing-praise]]
     - ["to you", 7]
     - ["in", 8]

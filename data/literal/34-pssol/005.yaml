@@ -37,8 +37,8 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["my", [2, infinitive], 4]
-    - ["shouting", [3, shout, "κράζω"]]
+    - ["my", 4]
+    - ["shouting", [2, infinitive], [3, shout, "κράζω"]]
     - ["to", [5, to]]
     - ["you", 6]
     - ["do not keep silent", 7, [8, keep-silent, "παρασιωπάω"]]
@@ -64,7 +64,7 @@
     - ["from", 4]
     - ["all", 5]
     - ["which", 6]
-    - ["you made,", 7]
+    - ["you did,", [7, do]]
     - ["if", [8, if]]
     - ["you", 10]
     - ["do not give?", 9, 11]
@@ -93,8 +93,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["our", [2, infinitive], 4]
-    - ["being afflicted", 3]
+    - ["our", 4]
+    - ["being afflicted", [2, infinitive], 3]
     - ["we will call upon", [5, call-upon, "ἐπικαλέω"]]
     - ["into", 6]
     - ["aid,", 7]
@@ -128,8 +128,9 @@
   literal:
     - ["And", 1]
     - ["if", [2, if]]
-    - ["you do not turn again", 3, [4, turn-again, "ἐπιστρέφω"]]
-    - ["us,", 5]
+    - ["you do not turn", 3, [4, turn-again, "ἐπιστρέφω"]]
+    - ["us", 5]
+    - ["again,", {cont: 4}]
     - ["we will not keep away,", 6, [7, keep-away, "ἀπέχω"]]
     - ["rather", 8]
     - ["upon", 9]
@@ -160,8 +161,8 @@
     - ["you", 6]
     - ["nourish,", [7, nourish, "τρέφω"]]
     - ["in", 8]
-    - ["your", [9, infinitive], 11]
-    - ["giving", 10]
+    - ["your", 11]
+    - ["giving", [9, infinitive], 10]
     - ["rain", 12]
     - ["to wildernesses", 13]
     - ["into", 14]
@@ -202,12 +203,12 @@
     - ["and", 13]
     - ["of needy", [14, needy, "πένης"]]
     - ["the hope", 15, 16]
-    - ["who", 17]
+    - ["what", 17]
     - ["is", 18]
     - ["if", 19]
     - ["not", 20]
     - ["you,", 21]
-    - ["Lord?", 22]
+    - ["lord?", 22]
 
 - verse: 14
   status: draft
@@ -238,6 +239,7 @@
   literal:
     - ["The kindliness", 1, 2]
     - ["of human", 3]
+    - ["[is]"]
     - ["in", 4]
     - ["sparing,", [5, sparing, "φειδώ"]]
     - ["and", 6]
@@ -257,7 +259,7 @@
     - ["But", 2]
     - ["your", 4]
     - ["present", [1, absorbed], 3]
-    - ["many", 5]
+    - ["much", 5]
     - ["with", 6]
     - ["kindliness", 7]
     - ["and", 8]
@@ -268,7 +270,7 @@
     - ["is", 12]
     - ["upon", 15]
     - ["you,", 16]
-    - ["he/she/it will not spare", 17, 18]
+    - ["will not spare", 17, 18]
     - ["in", 19]
     - ["present;", [20, present, "δόμα"]]
 
@@ -280,7 +282,7 @@
     - ["the earth", 3, 4]
     - ["your", 7]
     - ["mercy,", [5, absorbed], 6]
-    - ["Lord,", 8]
+    - ["lord,", 8]
     - ["in", 9]
     - ["kindliness.", 10]
 
@@ -315,7 +317,7 @@
     - ["in", 7]
     - ["this", 8]
     - ["the blessing", 9, 10]
-    - ["of [the] Lord,", 11]
+    - ["of [the] lord,", 11]
     - ["into", 12]
     - ["satiety", 13]
     - ["in", 14]
@@ -326,7 +328,7 @@
   literal:
     - ["The [ones] fearing", 2, 3]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["were gladdened", [1, gladden, "εὐφραίνω"]]
     - ["in", 5]
     - ["good,", 6]
@@ -342,8 +344,9 @@
   status: draft
   literal:
     - ["Blessed", 1]
+    - ["[is]"]
     - ["the glory", 2, 3]
-    - ["of [the] Lord,", 4]
+    - ["of [the] lord,", 4]
     - ["because", [5, because]]
     - ["he", 6]
     - ["[is]"]

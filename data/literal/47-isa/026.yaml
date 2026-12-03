@@ -56,7 +56,7 @@
   status: draft
   literal:
     - ["they hoped,", [1, hope, "ἐλπίζω"]]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["until", 3]
     - ["the age,", 4, 5]
     - ["great", [6, unrendered], [8, attributive], 9]
@@ -96,8 +96,8 @@
   literal:
     - ["Way", 1]
     - ["of godly", [2, godly, "εὐσεβής"]]
-    - ["straight", [3, straight]]
-    - ["came to be,", 4]
+    - ["came to be", 4]
+    - ["straight,", [3, straight]]
     - ["the way", 5, 6]
     - ["of the godly", 7, [8, godly, "εὐσεβής"]]
     - ["and", 9]
@@ -108,7 +108,7 @@
   literal:
     - ["For", 2]
     - ["the way", 1, 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["[is]"]
     - ["judgment;", 5]
     - ["we hoped", 6]
@@ -161,14 +161,14 @@
     - ["upon", 11]
     - ["the earth,", 12, 13]
     - ["truth", 14]
-    - ["he/she/it will not make at all;", 15, 16, 17]
+    - ["he/she/it will not do at all;", 15, 16, [17, do]]
     - ["let", 18]
     - ["the ungodly", 19, 20]
     - ["be lifted,", {cont: 18}]
     - ["so that", 21]
     - ["he/she/it may not see", 22, 23]
     - ["the glory", 24, 25]
-    - ["of [the] Lord.", 26]
+    - ["of [the] lord.", 26]
 
 - verse: 11
   status: draft
@@ -212,7 +212,7 @@
   literal:
     - ["Acquire", [1, acquire, "κτάομαι"]]
     - ["us,", 2]
-    - ["Lord;", 3]
+    - ["lord;", 3]
     - ["outside of", 4]
     - ["you", 5]
     - ["another", 6]
@@ -248,7 +248,7 @@
     - ["Add", 1]
     - ["to them", 2]
     - ["bad,", 3]
-    - ["Lord,", 4]
+    - ["lord,", 4]
     - ["add", 5]
     - ["bad", 6]
     - ["to the glorious", 7, 8]
@@ -293,7 +293,7 @@
     - ["Because of", [1, because-of]]
     - ["your", 4]
     - ["fear,", [2, absorbed], 3]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["in", 6]
     - ["womb", 7]
     - ["we took", 8]
@@ -332,8 +332,8 @@
     - ["from", [19, attributive], [20, from]]
     - ["you", 21]
     - ["remedy", [22, remedy, "ἴαμα"]]
-    - ["to them", 23]
-    - ["is,", 24]
+    - ["is", 24]
+    - ["to them,", 23]
     - ["but", 26]
     - ["the earth", 25, 27]
     - ["of the ungodly", 28, 29]
@@ -359,7 +359,7 @@
     - ["until", 17]
     - ["ever", 18]
     - ["the wrath", 20, 21]
-    - ["of [the] Lord", 22]
+    - ["of [the] lord", 22]
     - ["pass by.", 19]
 
 - verse: 21
@@ -368,7 +368,7 @@
     - ["For", 2]
     - ["behold", [1, behold]]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["from", 4]
     - ["the holy", 5, 6]
     - ["brings on", [7, bring-on, "ἐπάγω"]]

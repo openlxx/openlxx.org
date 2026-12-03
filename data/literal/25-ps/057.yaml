@@ -31,7 +31,7 @@
   status: draft
   literal:
     - ["For", 2]
-    - ["and", 1]
+    - ["also", [1, also]]
     - ["in", 3]
     - ["heart", 4]
     - ["of lawlessness", 5]
@@ -98,7 +98,7 @@
     - ["the molars", 11, [12, molar, "μύλη"]]
     - ["of the lions", 13, 14]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["smashed.", [15, smash, "συνθλάω"]]
 
 - verse: 8
@@ -112,7 +112,7 @@
     - ["his/its", 8]
     - ["bow", [6, absorbed], 7]
     - ["until", 9]
-    - ["where", [10, where, "οὗ"]]
+    - ["which", 10]
     - ["they will be weak.", [11, be-weak, "ἀσθενέω"]]
 
 - verse: 9
@@ -132,9 +132,9 @@
   status: draft
   literal:
     - ["Before", 1]
-    - ["your", [2, infinitive], 6]
+    - ["your", 6]
     - ["thorns'", [4, absorbed], 5]
-    - ["comprehending", [3, comprehend, "συνίημι"]]
+    - ["comprehending", [2, infinitive], [3, comprehend, "συνίημι"]]
     - ["the bramble,", 7, [8, bramble, "ῥάμνος"]]
     - ["about", 9]
     - ["living,", 10]

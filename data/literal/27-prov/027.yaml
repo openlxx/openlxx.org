@@ -143,8 +143,8 @@
 - verse: 10
   status: draft
   literal:
-    - ["Friend", 1]
-    - ["your", 2]
+    - ["Your", 2]
+    - ["friend", 1]
     - ["or", 3]
     - ["ancestral", [5, ancestral, "πατρῷος"]]
     - ["friend", 4]
@@ -217,12 +217,12 @@
     - ["bless", [3, bless, "εὐλογέω"]]
     - ["friend", 4]
     - ["the morning", 5, 6]
-    - ["to great", 7]
-    - ["to the voice,", 8, 9]
+    - ["with great", 7]
+    - ["with the voice,", 8, 9]
     - ["of cursing", [10, curse, "καταράομαι"]]
     - ["nothing", [11, nothing]]
     - ["to differ", [12, differ, "διαφέρω"]]
-    - ["he/she/it will seem.", [13, seem, "δοκέω"]]
+    - ["will seem.", [13, seem, "δοκέω"]]
 
 - verse: 15
   status: draft
@@ -273,15 +273,15 @@
     - ["Who", 1]
     - ["plants", 2]
     - ["fig tree", 3]
-    - ["he/she/it will eat", 4]
+    - ["will eat", 4]
     - ["its", 7]
     - ["fruits,", [5, absorbed], 6]
     - ["but", 9]
     - ["who", 8]
     - ["guards", [10, guard, "φυλάσσω"]]
-    - ["the lord", 11, [13, master]]
+    - ["the lord", 11, 13]
     - ["of himself/itself", 12]
-    - ["he/she/it will be honored.", [14, honor, "τιμάω"]]
+    - ["will be honored.", [14, honor, "τιμάω"]]
 
 - verse: 19
   status: draft
@@ -315,7 +315,7 @@
   status: draft
   literal:
     - ["Abomination", 1]
-    - ["to [the] Lord", 2]
+    - ["to [the] lord", 2]
     - ["[is]"]
     - ["[one]"]
     - ["supporting", 3]
@@ -324,7 +324,7 @@
     - ["the undisciplined", 6, [7, undisciplined, "ἀπαίδευτος"]]
     - ["[are]"]
     - ["uncontrolled", 8]
-    - ["to tongue.", 9]
+    - ["with tongue.", 9]
 
 - verse: 21
   status: draft
@@ -351,8 +351,8 @@
     - ["seeks out", [3, seek-out, "ἐκζητέω"]]
     - ["bad,", 4]
     - ["but", 6]
-    - ["heart", 5]
     - ["upright", [7, upright, "εὐθής"]]
+    - ["heart", 5]
     - ["seeks", 8]
     - ["knowledge.", 9]
 
@@ -396,8 +396,7 @@
     - ["might", 6]
     - ["and", 7]
     - ["strength,", 8]
-    - ["not even", 9]
-    - ["he/she/it hands over", 10]
+    - ["nor does he/she/it hand over", [9, nor], 10]
     - ["out of", 11]
     - ["generation", 12]
     - ["into", 13]

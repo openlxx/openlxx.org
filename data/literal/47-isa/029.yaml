@@ -92,13 +92,13 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["it will be", 2]
+    - ["the wealth", 7, 8]
+    - ["of the ungodly", 9, 10]
+    - ["will be", 2]
     - ["as", 3]
     - ["fine dust", [4, fine-dust, "κονιορτός"]]
     - ["from", 5]
-    - ["wall", [6, wall, "τοῖχος"]]
-    - ["the wealth", 7, 8]
-    - ["of the ungodly,", 9, 10]
+    - ["wall,", [6, wall, "τοῖχος"]]
     - ["and", 11]
     - ["as", 12]
     - ["powder", [13, powder, "χνοῦς"]]
@@ -116,7 +116,7 @@
   status: draft
   literal:
     - ["from", [1, from]]
-    - ["[the] Lord Sabaoth;", 2, 3]
+    - ["[the] lord Sabaoth;", 2, 3]
     - ["for", 5]
     - ["visitation", [4, visitation, "ἐπισκοπή"]]
     - ["will be", 6]
@@ -145,8 +145,8 @@
     - ["sleeps", [6, sleep, "ὕπνος"]]
     - ["of night", 7]
     - ["the wealth", 8, 9]
-    - ["of entire", 10]
-    - ["the nations", 11, 12]
+    - ["of the entire", 11, 10]
+    - ["nations", 12]
     - ["as many as", 13]
     - ["campaigned against", [14, campaign-against, "ἐπιστρατεύω"]]
     - ["upon", 15]
@@ -226,7 +226,7 @@
   literal:
     - ["because", [1, because]]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["has watered", 2]
     - ["you", 3]
     - ["to spirit", 5]
@@ -285,7 +285,7 @@
     - ["hands", 7]
     - ["of human", 8]
     - ["not", 9]
-    - ["of understanding", [10, understand, "ἐπίσταμαι"]]
+    - ["understanding", [10, understand, "ἐπίσταμαι"]]
     - ["letters,", 11]
     - ["and", 12]
     - ["he/she/it will say", [13, say, "λέγω"]]
@@ -302,7 +302,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said,", 2]
     - ["This", 8]
     - ["people", [6, absorbed], 7]
@@ -381,7 +381,7 @@
     - ["or", 22]
     - ["which", 23]
     - ["we", 24]
-    - ["make?", 25]
+    - ["do?", [25, do]]
 
 - verse: 16
   status: draft
@@ -398,15 +398,14 @@
     - ["it,", 14]
     - ["Not", 15]
     - ["you", 16]
-    - ["me", 17]
-    - ["formed?", [18, form, "πλάσσω"]]
+    - ["formed", [18, form, "πλάσσω"]]
+    - ["me?", 17]
     - ["Or", 19]
     - ["the doing", 20, 21]
     - ["to the [one] having made,", 22, 23]
-    - ["Not", 24]
-    - ["understandingly", [25, understandingly, "συνετῶς"]]
-    - ["me", 26]
-    - ["you made?", 27]
+    - ["Understandingly", [25, understandingly, "συνετῶς"]]
+    - ["did you not make", 24, 27]
+    - ["me?", 26]
 
 - verse: 17
   status: draft
@@ -451,12 +450,12 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["will be overjoyed", [2, be-overjoyed, "ἀγαλλιάω"]]
     - ["poor", 3]
     - ["[ones]"]
+    - ["will be overjoyed", [2, be-overjoyed, "ἀγαλλιάω"]]
     - ["because of", [4, because-of]]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["in", 6]
     - ["gladness,", [7, gladness, "εὐφροσύνη"]]
     - ["and", 8]
@@ -468,13 +467,13 @@
 - verse: 20
   status: draft
   literal:
-    - ["Failed", [1, fail, "ἐκλείπω"]]
-    - ["lawless", 2]
-    - ["[one],"]
+    - ["Lawless", 2]
+    - ["[one]"]
+    - ["failed,", [1, fail, "ἐκλείπω"]]
     - ["and", 3]
-    - ["perished", [4, perish]]
     - ["arrogant", [5, arrogant, "ὑπερήφανος"]]
-    - ["[one],"]
+    - ["[one]"]
+    - ["perished,", [4, perish]]
     - ["and", 6]
     - ["the [ones] acting lawlessly", 8, [9, act-lawlessly, "ἀνομέω"]]
     - ["upon", 10]
@@ -485,7 +484,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["the [ones] making", 2, 3]
+    - ["the [ones] doing", 2, [3, do]]
     - ["to sin", [4, sin, "ἁμαρτάνω"]]
     - ["humans", 5]
     - ["in", 6]
@@ -497,7 +496,7 @@
     - ["gates", [13, gate, "πύλη"]]
     - ["stumbling block", 14]
     - ["they will put,", [15, put, "τίθημι"]]
-    - ["that", 16]
+    - ["because", [16, because]]
     - ["they slanted", [17, slant, "πλαγιάζω"]]
     - ["in", 18]
     - ["unrighteous", [19, unrighteous, "ἄδικος"]]
@@ -510,7 +509,7 @@
     - ["this", 2]
     - ["these", 3]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["says", 4]
     - ["upon", 6]
     - ["the house", 7, 8]

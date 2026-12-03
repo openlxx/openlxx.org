@@ -34,7 +34,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["who", 2]
+    - ["what", 2]
     - ["[is]"]
     - ["the time", 3, 4]
     - ["of life", 5]
@@ -60,7 +60,7 @@
     - ["God", [5, unrendered], 6]
     - ["our", 8]
     - ["savior,", 7]
-    - ["that", 9]
+    - ["because", [9, because]]
     - ["the might", 10, 11]
     - ["of our", 14]
     - ["God", [12, absorbed], 13]
@@ -85,7 +85,7 @@
   status: draft
   literal:
     - ["You,", 1]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["you preferred", [3, prefer, "αἱρετίζω"]]
     - ["Dauid", [4, unrendered], [5, name, "Δαυίδ"]]
     - ["king", 6]
@@ -99,8 +99,8 @@
     - ["the seed", 14, 15]
     - ["into", 16]
     - ["the age,", 17, 18]
-    - ["of not", [19, infinitive], 20]
-    - ["failing", [21, fail, "ἐκλείπω"]]
+    - ["not", [19, infinitive], 20]
+    - ["to fail", [21, fail, "ἐκλείπω"]]
     - ["facing", 22]
     - ["you", 23]
     - ["kingship", [24, kingship]]
@@ -113,9 +113,9 @@
     - ["in", 2]
     - ["our", 5]
     - ["sins", [3, absorbed], 4]
-    - ["they uprose", [6, uprise, "ἐπανίστημι"]]
-    - ["to us", 7]
-    - ["sinful,", 8]
+    - ["sinful", 8]
+    - ["uprose", [6, uprise, "ἐπανίστημι"]]
+    - ["to us,", 7]
     - ["they laid on", 9]
     - ["us", 10]
     - ["and", 11]
@@ -172,8 +172,8 @@
     - ["in", 1]
     - ["uprising", [2, infinitive], [3, uprise, "ἐπανίστημι"]]
     - ["to them", 4]
-    - ["human", 5]
     - ["foreign", 6]
+    - ["human", 5]
     - ["of our", 8]
     - ["kind.", 7]
 
@@ -211,13 +211,13 @@
   literal:
     - ["faithful", 1]
     - ["[is]"]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["in", 4]
     - ["all", 5]
     - ["his", 8]
     - ["decisions", [6, absorbed], [7, decision, "κρίμα"]]
     - ["which", 9]
-    - ["he/she/it makes", 10]
+    - ["he/she/it does", [10, do]]
     - ["upon", 11]
     - ["the earth.", 12, 13]
 
@@ -268,11 +268,11 @@
     - ["In", 1]
     - ["foreignness", [2, foreignness, "ἀλλοτριότης"]]
     - ["the enemy", 3, 4]
-    - ["made,", 5]
+    - ["did,", [5, do]]
     - ["in", 6]
     - ["arrogance;", 7]
     - ["and", 8]
-    - ["his/its", 11]
+    - ["his", 11]
     - ["heart", [9, absorbed], 10]
     - ["foreign", 12]
     - ["from", 13]
@@ -285,7 +285,7 @@
     - ["And", 1]
     - ["all", 2]
     - ["as many as", 3]
-    - ["he/she/it made", 4]
+    - ["he/she/it did", [4, do]]
     - ["in", 5]
     - ["Ierousalem,", [6, name, "Ἰερουσαλήμ"]]
     - ["just as", 7]
@@ -307,8 +307,9 @@
     - ["in [the] midst", 7, [8, midst]]
     - ["of mixed", [10, mixed, "σύμμικτος"]]
     - ["nations,", 9]
-    - ["the [one] making", 13, 14]
+    - ["[there]"]
     - ["was not", 11, 12]
+    - ["the [one] doing", 13, [14, do]]
     - ["in [the] midst", 15, [16, midst]]
     - ["in", 17]
     - ["them,", 18]
@@ -396,7 +397,7 @@
     - ["he was not", 10, 11]
     - ["in", 12]
     - ["them", 13]
-    - ["making", 14]
+    - ["doing", [14, do]]
     - ["righteousness", 15]
     - ["and", 16]
     - ["decision;", 17]
@@ -414,6 +415,7 @@
   status: draft
   literal:
     - ["The king", 1, 2]
+    - ["[is]"]
     - ["in", 3]
     - ["transgression", [4, transgression, "παρανομία"]]
     - ["and", 5]
@@ -422,6 +424,7 @@
     - ["disobedience,", 9]
     - ["and", 10]
     - ["the people", 11, 12]
+    - ["[is]"]
     - ["in", 13]
     - ["sin.", 14]
 
@@ -429,7 +432,7 @@
   status: draft
   literal:
     - ["See,", 1]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["and", 3]
     - ["set up", [4, set-up, "ἀνίστημι"]]
     - ["to them", 5]
@@ -492,7 +495,7 @@
     - ["iron", 13]
     - ["staff", 12]
     - ["to crush", [14, crush, "συντρίβω"]]
-    - ["every", [15, every]]
+    - ["all", 15]
     - ["their", 17]
     - ["substance;", [16, substance, "ὑπόστασις"]]
 
@@ -539,8 +542,7 @@
     - ["of people", 12]
     - ["sanctified", [13, sanctify, "ἁγιάζω"]]
     - ["by", [14, by]]
-    - ["[the]"]
-    - ["Lord", 15]
+    - ["[the] lord", 15]
     - ["his", 17]
     - ["God.", 16]
 
@@ -618,7 +620,7 @@
     - ["his/its", 10]
     - ["yoke,", [8, absorbed], 9]
     - ["and", 11]
-    - ["the Lord", 12, 13]
+    - ["the lord", 12, 13]
     - ["he/she/it will glorify", 14]
     - ["in", 15]
     - ["marked", [16, marked, "ἐπίσημος"]]
@@ -661,7 +663,7 @@
     - ["and", 1]
     - ["to see", 2]
     - ["the glory", 3, 4]
-    - ["of [the] Lord", 5]
+    - ["of [the] lord", 5]
     - ["which", 6]
     - ["God", [9, unrendered], 10]
     - ["glorified", 7]
@@ -670,8 +672,8 @@
     - ["he", 12]
     - ["[is]"]
     - ["righteous", 14]
-    - ["king", 13]
     - ["taught", [15, taught, "διδακτός"]]
+    - ["king", 13]
     - ["by", [16, by]]
     - ["God", 17]
     - ["upon", 18]
@@ -681,6 +683,7 @@
   status: draft
   literal:
     - ["and", 1]
+    - ["[there]"]
     - ["is not", 2, 3]
     - ["unrighteousness", 4]
     - ["in", 5]
@@ -698,7 +701,7 @@
     - ["[is]"]
     - ["anointed", 18]
     - ["[the]"]
-    - ["Lord.", 19]
+    - ["lord.", 19]
 
 - verse: 37
   status: draft
@@ -731,7 +734,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["himself", [2, intensive]]
     - ["[is]"]
     - ["his", 4]
@@ -766,7 +769,7 @@
   literal:
     - ["he/she/it will bless", [1, bless, "εὐλογέω"]]
     - ["people", 2]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["in", 4]
     - ["wisdom", 5]
     - ["with", 6]
@@ -828,7 +831,7 @@
   literal:
     - ["And", 1]
     - ["blessing", 2]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["with", 4]
     - ["him", 5]
     - ["in", 6]
@@ -843,7 +846,7 @@
     - ["will not be weak", 2, [3, be-weak, "ἀσθενέω"]]
     - ["upon", 7]
     - ["[the]"]
-    - ["Lord;", 8]
+    - ["lord;", 8]
     - ["and", 9]
     - ["who", 10]
     - ["is able", 11]
@@ -864,7 +867,7 @@
   literal:
     - ["tending", [1, tend, "ποιμαίνω"]]
     - ["the flock", 2, 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["in", 5]
     - ["faith", 6]
     - ["and", 7]
@@ -948,7 +951,8 @@
   status: draft
   literal:
     - ["Happy", 1]
-    - ["the [ones] having come to be", [2, attributive], 3]
+    - ["[are]"]
+    - ["the [ones] having come to be", 2, 3]
     - ["in", 4]
     - ["those", 7]
     - ["days,", [5, absorbed], 6]
@@ -958,9 +962,9 @@
     - ["in", 12]
     - ["gathering", 13]
     - ["of tribes;", 14]
-    - ["may", 15]
+    - ["may", [15, do]]
     - ["God", [16, unrendered], 17]
-    - ["make.", {cont: 15}]
+    - ["do.", {cont: 15}]
 
 - verse: 51
   status: draft
@@ -976,10 +980,10 @@
     - ["us", 10]
     - ["from", 11]
     - ["uncleanness", 12]
-    - ["of enemies", 13]
-    - ["of profane.", [14, profane, "βέβηλος"]]
+    - ["of profane", [14, profane, "βέβηλος"]]
+    - ["enemies.", 13]
     - ["[The]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["himself", [16, intensive]]
     - ["[is]"]
     - ["our", 18]

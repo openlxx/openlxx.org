@@ -19,7 +19,7 @@
   literal:
     - ["Be overjoyed", 1]
     - ["to God", [2, unrendered], 3]
-    - ["to our", 6]
+    - ["our", 6]
     - ["helper,", [4, absorbed], [5, helper, "βοηθός"]]
     - ["yell", [7, yell, "ἀλαλάζω"]]
     - ["to God", [8, unrendered], 9]
@@ -54,7 +54,7 @@
 - verse: 5
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["ordinance", [2, ordinance, "πρόσταγμα"]]
     - ["to Israel", [3, unrendered], 4]
     - ["is,", 5]
@@ -72,8 +72,8 @@
     - ["he/she/it put", 5]
     - ["him/it,", 6]
     - ["in", 7]
-    - ["his", [8, infinitive], 10]
-    - ["going forth", 9]
+    - ["his", 10]
+    - ["going forth", [8, infinitive], 9]
     - ["out of", 11]
     - ["land", [12, land]]
     - ["of Aigyptos.", 13]
@@ -144,8 +144,7 @@
     - ["you", 4]
     - ["fresh", [6, fresh, "πρόσφατος"]]
     - ["God,", 5]
-    - ["not even", 7]
-    - ["you will worship", 8]
+    - ["nor will you worship", [7, nor], 8]
     - ["foreign", 10]
     - ["God.", 9]
 
@@ -155,8 +154,8 @@
     - ["For", 2]
     - ["I", 1]
     - ["am", 3]
-    - ["the Lord your God,", 4, 5, 6, 7]
-    - ["having led", [8, attributive], 9]
+    - ["the lord your God,", 4, 5, 6, 7]
+    - ["the [one] having led", 8, 9]
     - ["you", 10]
     - ["up", {cont: 9}]
     - ["out of", 11]
@@ -232,7 +231,7 @@
   status: draft
   literal:
     - ["The enemies", 1, 2]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["lied", [4, lie, "ψεύδομαι"]]
     - ["to him,", 5]
     - ["and", 6]

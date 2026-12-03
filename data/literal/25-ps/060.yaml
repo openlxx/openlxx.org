@@ -33,13 +33,14 @@
     - ["you", 7]
     - ["I shouted,", 8]
     - ["in", 9]
-    - ["my", [10, infinitive], 14]
+    - ["my", 14]
     - ["heart's", [12, absorbed], 13]
-    - ["being listless.", [11, be-listless, "ἀκηδιάω"]]
+    - ["being listless.", [10, infinitive], [11, be-listless, "ἀκηδιάω"]]
     - ["In", 15]
     - ["rock", 16]
-    - ["you raised high", [17, raise-high, "ὑψόω"]]
-    - ["me,", 18]
+    - ["you raised", [17, raise-high, "ὑψόω"]]
+    - ["me", 18]
+    - ["high,", {cont: 17}]
     - ["you guided", [19, guide, "ὁδηγέω"]]
     - ["me,", 20]
 
@@ -123,7 +124,7 @@
   status: draft
   literal:
     - ["So", 1]
-    - ["I will sing praise", [2, sing-praise, "ψάλλω"]]
+    - ["I will sing praise", [2, sing-praise]]
     - ["to your", 5]
     - ["name", [3, absorbed], 4]
     - ["into", 6]

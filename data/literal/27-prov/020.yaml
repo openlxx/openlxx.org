@@ -64,8 +64,8 @@
 - verse: 5
   status: draft
   literal:
-    - ["Water", 1]
-    - ["deep", 2]
+    - ["Deep", 2]
+    - ["water", 1]
     - ["counsel", 3]
     - ["in", 4]
     - ["heart", 5]
@@ -105,7 +105,7 @@
     - ["happy", [6, happy, "μακάριος"]]
     - ["his/its", 9]
     - ["boys", [7, absorbed], [8, boy]]
-    - ["he/she/it will leave.", 10]
+    - ["will leave.", 10]
 
 - verse: 8
   status: draft
@@ -174,10 +174,10 @@
     - ["the enemy;", 4, 5]
     - ["rather", 6]
     - ["wait", [7, wait, "ὑπομένω"]]
-    - ["the Lord,", 8, 9]
+    - ["the lord,", 8, 9]
     - ["so that", 10]
-    - ["to you", 11]
-    - ["he/she/it may help.", [12, help, "βοηθέω"]]
+    - ["he/she/it may help", [12, help, "βοηθέω"]]
+    - ["you.", 11]
 
 - verse: 10
   status: draft
@@ -192,7 +192,7 @@
     - ["unclean", 8]
     - ["in sight of", 9]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["and", 11]
     - ["both;", 12]
 
@@ -223,7 +223,7 @@
     - ["and", 3]
     - ["eye", 4]
     - ["sees;", 5]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["works", 7]
     - ["and", 8]
     - ["both", 9]
@@ -246,7 +246,7 @@
   status: draft
   literal:
     - ["Abomination", 1]
-    - ["to [the] Lord", 2]
+    - ["to [the] lord", 2]
     - ["twofold", [3, twofold, "δισσός"]]
     - ["weight-stone,", [4, weight-stone, "στάθμιον"]]
     - ["and", 5]
@@ -262,14 +262,14 @@
   literal:
     - ["From", [1, from]]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["the strides", 4, [5, stride, "διάβημα"]]
     - ["are straightened", [3, straighten, "εὐθύνω"]]
     - ["to man,", 6]
     - ["but", 8]
     - ["mortal", [7, mortal, "θνητός"]]
     - ["how", 9]
-    - ["would he perceive", [10, unrendered], 11]
+    - ["would perceive", [10, unrendered], 11]
     - ["his", 14]
     - ["ways?", [12, absorbed], 13]
 
@@ -305,7 +305,7 @@
   status: draft
   literal:
     - ["Light", 1]
-    - ["of [the] Lord", 2]
+    - ["of [the] lord", 2]
     - ["breath", [3, breath, "πνοή"]]
     - ["of humans,", 4]
     - ["who", 5]
@@ -336,7 +336,7 @@
     - ["wisdom,", 3]
     - ["but", 5]
     - ["glory", 4]
-    - ["of older", 6]
+    - ["of elders", [6, elder]]
     - ["gray hairs.", [7, gray-hair, "πολιά"]]
 
 - verse: 30

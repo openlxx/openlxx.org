@@ -39,34 +39,6 @@
 - word: "dan.10.6#34"
   english: "his/its"
   why: "φωνὴ λαλιᾶς αὐτοῦ: the man of 10:5 speaking; the nearest noun (χαλκός) gave \"its\"; open form."
-- verse: "dan.10.7"
-  why: "καὶ εἶδον ἐγὼ Δανιήλ: the rules moved ἐγώ but left Δανιήλ after the verb, \"I saw Daniel\" (false: Daniel as the object). Rule fault: a name in apposition to a moved subject pronoun should move with it. Also τὴν ὅρασιν τὴν μεγάλην ταύτην \"this great sight\" (rule 5 with an attributive adjective between)."
-  literal:
-    - ["And", 1]
-    - ["I", 3]
-    - ["Daniel", 4]
-    - ["saw", 2]
-    - ["this", 9]
-    - ["great", [7, attributive], 8]
-    - ["sight,", [5, absorbed], [6, sight, "ὅρασις"]]
-    - ["and", 10]
-    - ["the humans", 11, 12]
-    - ["being", [13, attributive], 14]
-    - ["with", 15]
-    - ["me", 16]
-    - ["did not see", 17, [18, see, "ὁράω"]]
-    - ["this", 21]
-    - ["sight,", [19, absorbed], [20, sight, "ὅρασις"]]
-    - ["and", 22]
-    - ["strong", 24]
-    - ["fear", 23]
-    - ["fell upon", 25]
-    - ["upon", 26]
-    - ["them,", 27]
-    - ["and", 28]
-    - ["they ran away", [29, run-away, "ἀποδιδράσκω"]]
-    - ["in", 30]
-    - ["haste.", 31]
 - word: "dan.10.8#27"
   sense: grow-mighty
   why: "οὐ κατίσχυσα: intransitive, \"I did not grow mighty\"; there is no object to \"make strong\"."
@@ -79,9 +51,6 @@
 - word: "dan.10.11#31"
   english: "his/its"
   why: "ἐν τῷ λαλῆσαι αὐτόν: the speaker; the nearest noun τόπου gave \"its\"; open form."
-- word: "dan.10.12#8"
-  sense: because
-  why: "Μὴ φοβοῦ ... ὅτι: the reason not to fear."
 - word: "dan.10.13#27"
   tag: "V-2AAI-1S"
   why: "κατέλιπον: the speaker of 10:11-14 (ἐναντίον μου, βοηθῆσαί μοι), first singular."
@@ -94,51 +63,24 @@
 - word: "dan.10.14#18"
   after: "[is]"
   why: "ἔτι γὰρ ὥρα εἰς ἡμέρας: verbless; does not read without \"[is]\"."
-- word: "dan.10.16#24"
-  sense: master
-  why: "Κύριε: Daniel addresses the one standing before him (the figure like a man, an angel), not God; courtesy \"lord\" (as 10:17, 19)."
 - word: "dan.10.16#37"
   before: "[there]"
   why: "καὶ οὐκ ἦν ἐπ’ ἐμοὶ ἰσχύς: existential; \"and was not upon me strength\" read as a person."
-- word: "dan.10.17#9"
-  sense: master
-  why: "μετὰ τοῦ κυρίου αὐτοῦ: the servant's lord is the angel addressed in 10:16, not God."
-- word: "dan.10.17#16"
-  before: "[there]"
-  why: "καὶ οὐκ ἔστιν ἐν ἐμοὶ ἰσχύς: existential, as 10:16."
 - word: "dan.10.18#10"
   sense: make-strong
   why: "κατίσχυσέ με: transitive, \"made me strong\"; \"grew mighty me\" does not read."
-- word: "dan.10.19#25"
-  sense: master
-  why: "ὁ κύριός μου: Daniel to the angel, as 10:16-17."
-- word: "dan.10.19#27"
-  sense: because
-  why: "ὅτι ἐνίσχυσέν με: the reason he may speak."
 - word: "dan.10.20#6"
   sense: why
   why: "Γινώσκεις τί ἦλθον: τί with an intransitive verb, \"why\"."
 - word: "dan.10.20#7"
   tag: "V-2AAI-1S"
   why: "ἦλθον πρὸς σέ: the speaker came, first singular."
-- word: "dan.8.2#13"
-  english: "the"
-  why: "Σούσοις τῇ πόλει: the city in apposition to Susa under the one ἐν, \"in Susa the city\", no dative \"to\" (rule fault: an apposition's helper after a preposition)."
 - word: "dan.8.2#15"
   sense: which
   why: "ἥτις of the city Susa, a thing: \"which\", not \"who\"."
-- word: "dan.8.2#19"
-  english: "country"
-  why: "ἐν Ἐλυμαίδι χώρᾳ: χώρᾳ under the same ἐν, \"in Elymais country\", no dative \"to\"."
 - word: "dan.8.3#2"
   tag: "V-2AAI-1S"
   why: "Daniel tells his vision (8:1-2 εἶδον ἐγώ): \"I saw\"."
-- word: "dan.8.3#21"
-  english: "than the"
-  why: "ὑψηλότερον τοῦ ἑτέρου: genitive of comparison, \"higher than the other\"; the rule gives \"than\" only after a pronoun or person."
-- word: "dan.8.3#26"
-  subject: ""
-  why: "τὸ ὑψηλότερον ἀνέβαινε: the higher horn is the subject; no pronoun."
 - word: "dan.8.4#4"
   tag: "V-2AAI-1S"
   why: "Daniel still tells the vision: \"I saw\"."
@@ -160,9 +102,6 @@
 - word: "dan.8.11#24"
   subject: "he/she/it"
   why: "ἔθηκεν αὐτήν: the one who put the sacrifice down acts, not \"place and sacrifice\" of the passive before."
-- word: "dan.8.15#11"
-  tag: "V-IAI-1S"
-  why: "ἐγὼ Δανιὴλ ... ἐζήτουν: first singular, \"I was seeking\"."
 - word: "dan.8.16#13"
   tag: "N-VSM"
   why: "Γαβριήλ, συνέτισον: Gabriel is addressed, not the one who speaks."
@@ -178,12 +117,6 @@
 - word: "dan.8.18#13"
   sense: raise
   why: "ἤγειρέ με ἐπὶ τοῦ τόπου: he raised Daniel up from the ground where he lay face down (Th ἔστησέν με ἐπὶ πόδας), not woke him."
-- word: "dan.8.21#21"
-  after: "[is]"
-  why: "αὐτὸς ὁ βασιλεὺς ὁ πρῶτος: verbless; Th has αὐτός ἐστιν."
-- word: "dan.8.23#10"
-  english: "their"
-  why: "πληρουμένων τῶν ἁμαρτιῶν αὐτῶν: αὐτῶν is the possessive of the genitive absolute's subject, \"their sins being filled\", not \"they\" (rule fault: genitive absolute subject with a possessive)."
 - word: "dan.8.25#4"
   after: "[is]"
   why: "ἐπὶ τοὺς ἁγίους τὸ διανόημα αὐτοῦ: verbless, does not read without it."
@@ -309,9 +242,6 @@
 - word: "dan.6.3#11"
   sense: put-on
   why: "ἐνδεδυμένος πορφύραν: middle with the garment as object, \"having put on purple\", not \"having clothed purple\"."
-- word: "dan.6.3#31"
-  before: "[was]"
-  why: "καὶ πνεῦμα ἅγιον ἐν αὐτῷ: verbless, does not read without it."
 - word: "dan.6.3#32"
   english: "him/it"
   why: "ἐν αὐτῷ: the nearest neuter noun is πνεῦμα, the subject of its own clause; the open form, not \"it\"."
@@ -332,7 +262,6 @@
   why: "εὐχήν: the prayer of εὔξηται, the cognate accusative sharing the verb's sense."
 - word: "dan.6.7#13"
   sense: beseech
-  subject: ""
   why: "ἀξιώσῃ ἀξίωμα: to beg a plea (Phase 1 review note); its subject is the ὃς ἄν before it, no pronoun."
 - word: "dan.6.7#14"
   sense: plea
@@ -340,9 +269,6 @@
 - word: "dan.6.7#18"
   english: "god"
   why: "παρὰ παντὸς θεοῦ: any god at all, lower case as the gloss has it for gods other than the God of Israel."
-- word: "dan.6.7#28"
-  subject: ""
-  why: "πᾶς ἄνθρωπος ὃς ἂν ..., ῥιφήσεται: πᾶς ἄνθρωπος is the subject, stated before the relative clause; no pronoun."
 - word: "dan.6.9#6"
   sense: establish
   why: "ἔστησε: Darius established the decree of 6:7; \"establish\" as for 6:5 and 6:7."
@@ -355,9 +281,6 @@
 - word: "dan.6.10#15"
   english: "his/its"
   why: "ἐν τῷ ὑπερῴῳ αὐτοῦ: the nearest masculine noun is ὁρισμός; the open form, not \"its\"."
-- word: "dan.6.10#27"
-  sense: do
-  why: "καθὼς ἐποίει: \"was doing\", of an act, not \"making\"."
 - word: "dan.6.10#28"
   tag: "ADV"
   sense: formerly
@@ -371,9 +294,6 @@
 - word: "dan.6.14#20"
   english: "him/it"
   why: "κατ’ αὐτοῦ: as 6:10, the open form, not \"it\" from ὁρισμός."
-- word: "dan.6.17#26"
-  english: "himself"
-  why: "ἐσφραγίσατο ὁ βασιλεὺς ἐν τῷ δακτυλίῳ ἑαυτοῦ: the reflexive is the clause's subject, the king (masculine, a person); not \"itself\"."
 - word: "dan.6.17#33"
   english: "his/its"
   why: "τῶν μεγιστάνων αὐτοῦ: the nearest masculine noun is δακτύλιος; the open form, not \"its\"."
@@ -383,12 +303,6 @@
 - word: "dan.6.19#10"
   english: "himself"
   why: "παρέλαβε μεθ’ ἑαυτοῦ: the reflexive is the clause's subject, the king Darius (a person); not \"himself/itself\"."
-- word: "dan.6.20#8"
-  english: "with great"
-  why: "φωνῇ μεγάλῃ: the dative of means, \"with great voice\" (as gen.39.14#29), not \"to great voice\"."
-- word: "dan.6.20#24"
-  subject: ""
-  why: "καὶ ὁ θεός σου, ᾧ λατρεύεις ἐνδελεχῶς, σέσωκέ σε: ὁ θεός is the subject, stated before the relative clause; no pronoun."
 - word: "dan.6.22#36"
   sense: lead-astray
   why: "ἀνθρώπων πλανώντων βασιλεῖς: active and transitive, \"leading astray kings\", not \"wandering\"."
@@ -444,7 +358,7 @@
     - ["prays", 53]
     - ["and", 54]
     - ["begs", [55, beg, "δέομαι"]]
-    - ["[the] Lord", 56]
+    - ["[the] lord", 56]
     - ["his", 59]
     - ["God", [57, absorbed], 58]
     - ["three times", 60]
@@ -573,21 +487,12 @@
 - word: "dan.3.9#5"
   english: "the"
   why: "τῷ βασιλεῖ in apposition to the name: its \"to\" is given once, on the name (#4)."
-- word: "dan.3.9#7"
-  sense: master
-  why: "Κύριε βασιλεῦ: said to Nebuchadnezzar, a human lord."
 - word: "dan.3.10#20"
   tag: "N-GSF"
   why: "κιθάρας among the genitives (as 3:5)."
 - word: "dan.3.10#28"
   subject: ""
   why: "ἵνα πᾶς ἄνθρωπος ... πεσὼν προσκυνήσῃ: πᾶς ἄνθρωπος is the subject, stated before the relative clause; no pronoun."
-- word: "dan.3.11#2"
-  english: "who"
-  why: "ὃς ἂν μὴ ... προσκυνήσῃ: whoever, a person (rule 16a)."
-- word: "dan.3.12#1"
-  before: "[there]"
-  why: "εἰσὶ δέ τινες ἄνδρες: existential; \"But are certain men\" does not read."
 - word: "dan.3.12#3"
   sense: certain
   why: "τινες ἄνδρες: \"certain men\", not \"one\"."
@@ -606,15 +511,9 @@
 - word: "dan.3.16#6"
   subject: ""
   why: "ἀποκριθέντες δὲ Σεδράχ, Μισάχ, Ἀβδεναγώ, εἶπαν: the names are the subject; no pronoun."
-- word: "dan.3.16#9"
-  english: "Nabouchodonosor"
-  why: "τῷ βασιλεῖ Ναβουχοδονοσόρ: in apposition, not \"the king of Nebuchadnezzar\" (as 2chr.36.10#8)."
 - word: "dan.3.18#3"
   tag: "A-NSN"
   why: "φανερόν ... ἔσται: the neuter nominative predicate, not a masculine accusative."
-- word: "dan.3.18#5"
-  subject: "it"
-  why: "φανερόν σοι ἔσται ... ὅτι: impersonal, the neuter predicate φανερόν gives \"it\" (rule 16a: an agreeing adjective gives the gender)."
 - word: "dan.3.18#20"
   sense: set-up
   why: "ἣν ἔστησας: transitive, the image you set up."
@@ -661,18 +560,12 @@
 - word: "dan.3.94#22"
   tag: "N-NSN"
   why: "As #21: nominative, the subject."
-- word: "dan.3.95#7"
-  after: "[is]"
-  why: "Εὐλογητὸς Κύριος: a verbless blessing (as gen.24.27#1)."
 - word: "dan.3.95#45"
   english: "god"
   why: "θεῷ ἑτέρῳ: another god, lower case per the θεός gloss."
 - word: "dan.3.96#14"
   english: "who"
   why: "ὃς ἂν βλασφημήσῃ: whoever, a person (rule 16a)."
-- word: "dan.3.96#33"
-  before: "[there]"
-  why: "οὐκ ἔστιν θεὸς ἕτερος: existential; \"since is not other god\" does not read."
 - word: "dan.3.96#34"
   english: "god"
   why: "θεὸς ἕτερος: another god, lower case per the θεός gloss."
@@ -732,37 +625,6 @@
     - ["the furnace", 14, 15]
     - ["of the fire", 16, 17]
     - ["the [one] burning.", 18, 19]
-- verse: "dan.3.17"
-  why: "εἷς κύριος ἡμῶν: the anarthrous κύριος takes \"[the]\" even after the possessive moved before it, \"our [the] Lord\" (rule fault: no supplied article when a possessive precedes). God is meant; rendered \"our Lord\". The rest as generated."
-  literal:
-    - ["For", 2]
-    - ["God", 3]
-    - ["is", 1]
-    - ["in", 4]
-    - ["heavens", 5]
-    - ["one", 6]
-    - ["our", 8]
-    - ["Lord,", 7]
-    - ["whom", 9]
-    - ["we fear,", 10]
-    - ["who", 11]
-    - ["is", 12]
-    - ["mighty", 13]
-    - ["to take", 14]
-    - ["us", 15]
-    - ["out", {cont: 14}]
-    - ["out of", 16]
-    - ["the furnace", 17, 18]
-    - ["of the fire", 19, 20]
-    - ["of the [one] burning;", 21, 22]
-    - ["and", 23]
-    - ["out of", 24]
-    - ["your", 27]
-    - ["hands,", [25, absorbed], 26]
-    - ["king,", 28]
-    - ["he/she/it will take", [29, take-out, "ἐξαιρέω"]]
-    - ["us", 30]
-    - ["out.", {cont: 29}]
 - verse: "dan.3.91"
   why: "ἐν τῷ ἀκοῦσαι τὸν βασιλέα ὑμνούντων αὐτῶν: the accusative is the infinitive's subject and the genitive participle with αὐτῶν its object, \"in the king's hearing them hymning\"; the rules made the king the one heard (rule fault: ἀκούω takes a genitive object, so the accusative after its articular infinitive should be the subject). The rest as generated with the word overrides of this verse."
   literal:
@@ -833,12 +695,6 @@
     - ["out of [the] midst", 37, [38, midst]]
     - ["of the fire", 39, 40]
     - ["went forth.", 34]
-- word: "dan.2.1#5"
-  tag: "T-DSN"
-  why: "ἐν τῷ ἔτει τῷ δευτέρῳ: the article agrees with ἔτει (neuter), \"in the second year\", not \"in the year to the second\" (as 2esd.3.8#5)."
-- word: "dan.2.4#9"
-  sense: master
-  why: "Κύριε βασιλεῦ: the Chaldeans address the king, a human lord."
 - word: "dan.2.5#36"
   tag: "A-ASN"
   why: "εἰς τὸ βασιλικόν: neuter, agreeing with its article."
@@ -863,7 +719,6 @@
 - word: "dan.2.13#14"
   lemma: "χάριν"
   tag: "PREP"
-  sense: for-sake-of
   why: "χάριν τοῦ συναπολέσθαι: the preposition χάριν, \"for sake of\", not the noun \"grace\"."
 - word: "dan.2.15#10"
   subject: "it"
@@ -909,15 +764,9 @@
   tag: "A-GSN"
   sense: excellent
   why: "χρυσίου χρηστοῦ: the adjective agrees with χρυσίου, \"excellent gold\", not \"of kindhearted\"."
-- word: "dan.2.34#3"
-  sense: which
-  why: "ἕως ὅτου: \"until which\", not the person \"who\" (as 1kgdms.22.3#26)."
 - word: "dan.2.35#20"
   subject: "he/she/it"
   why: "καὶ ἐγένετο ὡσεὶ λεπτότερον: the metals of the clause before, not the impersonal \"it came to be\"."
-- word: "dan.2.35#23"
-  english: "than straw"
-  why: "λεπτότερον ἀχύρου: genitive of comparison, \"finer than straw\"."
 - word: "dan.2.36#1"
   after: "[is]"
   why: "τοῦτο τὸ ὅραμα: predicate position, \"This [is] the vision\"; \"This vision;\" is a fragment."
@@ -945,7 +794,7 @@
     - ["Daniel", 17]
     - ["blessed", [18, bless, "εὐλογέω"]]
     - ["the most high", 19, [21, attributive], [22, most-high, "ὕψιστος"]]
-    - ["Lord,", 20]
+    - ["lord,", 20]
     - ["and", 23]
     - ["having cried forth", [24, cry-forth, "ἐκφωνέω"]]
     - ["he said", 25]
@@ -954,7 +803,7 @@
   literal:
     - ["The name", 2, 3]
     - ["of the great", 4, [6, attributive], 7]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["will be", 1]
     - ["blessed", [8, bless, "εὐλογέω"]]
     - ["into", 9]
@@ -989,9 +838,6 @@
 - word: "dan.2.44#40"
   english: "she/it"
   why: "καὶ αὐτὴ στήσεται: the kingdom; open form as \"her/it\" for a feminine thing (rule 16a)."
-- word: "dan.2.47#27"
-  sense: because
-  why: "ὅτι ἐδυνάσθης: the reason the king gives, \"because you were able\"."
 - word: "dan.2.48#4"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Ναβουχοδονοσόρ: in apposition, not \"the king of Nebuchadnezzar\" (as 2chr.36.10#8)."
@@ -1016,39 +862,18 @@
 - word: "dan.9.4#24"
   sense: keep
   why: "τηρῶν τὴν διαθήκην: keeping the covenant, not watching it."
-- word: "dan.9.8#17"
-  sense: because
-  why: "ὅτι ἡμάρτομέν σοι gives the reason for the shame."
-- word: "dan.9.9#8"
-  sense: because
-  why: "ὅτι ἀπέστημεν ἀπὸ σοῦ gives the reason (\"for we withdrew\")."
-- word: "dan.9.11#2"
-  sense: all
-  why: "πᾶς Ἰσραήλ: all Israel, the people as a whole (as 2chr.5.3#6; rule fault ursinia-vff.62)."
-- word: "dan.9.11#34"
-  sense: because
-  why: "ὅτι ἡμάρτομεν αὐτῷ gives the reason the curse came."
 - word: "dan.9.12#2"
   sense: establish
   why: "ἔστησεν ... τὰ προστάγματα αὐτοῦ: transitive, he established (confirmed) his ordinances; not \"stood\"."
 - word: "dan.9.12#22"
   after: "[things]"
   why: "κακὰ μεγάλα: substantival neuter plural; \"bad great\" does not read."
-- word: "dan.9.13#19"
-  english: "our"
-  why: "Κυρίου θεοῦ ἡμῶν: θεοῦ is in apposition to Κυρίου, \"of [the] Lord our God\"; the rule gave \"of [the] Lord of our God\", as if the Lord were God's (rule fault: anarthrous genitive apposition after Κυρίου)."
-- word: "dan.9.14#13"
-  sense: because
-  why: "ὅτι δίκαιος ...: the reason, \"because\"."
 - word: "dan.9.14#14"
   after: "[is]"
   why: "ὅτι δίκαιος Κύριος ὁ θεὸς ἡμῶν: verbless clause; \"because righteous the Lord our God\" does not read."
 - word: "dan.9.15#17"
   english: "with your"
   why: "τῷ βραχίονί σου τῷ ὑψηλῷ: instrumental dative, \"with your high arm\"; \"to your high arm\" is false."
-- word: "dan.9.17#5"
-  english: "the"
-  why: "ἐπάκουσον, δέσποτα, τῆς προσευχῆς: the genitive is ἐπακούω's object (genitive \"\"); the vocative between hid it from the rule, which gave \"listen to, Master, of the prayer\" (rule fault)."
 - word: "dan.9.17#18"
   tag: "N-NSN"
   why: "ἐπιβλεψάτω τὸ πρόσωπόν σου: the face is the subject of the third person imperative, \"let your face look\"; read as object it gave \"let him/her/it gaze your face\", a false actor."
@@ -1056,18 +881,6 @@
   tag: "A-ASN"
   sense: desolate
   why: "τὸ ὄρος ... τὸ ἔρημον: the neuter adjective agreeing with ὄρος, \"desolate\", not the noun wilderness."
-- word: "dan.9.19#4"
-  sense: do
-  why: "ἐπάκουσον καὶ ποίησον: \"do\" (act), with no object; not \"make\"."
-- word: "dan.9.19#11"
-  sense: because
-  why: "ὅτι τὸ ὄνομά σου ἐπεκλήθη: the reason for the plea."
-- word: "dan.9.20#25"
-  english: "my"
-  why: "Κυρίου θεοῦ μου: θεοῦ in apposition, \"[the] Lord my God\", not \"[the] Lord of my God\" (as 9:13)."
-- word: "dan.9.20#31"
-  tag: "A-GSN"
-  why: "τοῦ ὄρους τοῦ ἁγίου: ἁγίου agrees with ὄρους (neuter), \"the holy mountain of our God\"."
 - word: "dan.9.21#14"
   tag: "V-2AAI-1S"
   why: "ὃν εἶδον: Daniel speaks, \"I saw\" (ἔτι λαλοῦντός μου)."
@@ -1136,7 +949,7 @@
     - ["and", 36]
     - ["your", 39]
     - ["clan,", [37, absorbed], 38]
-    - ["Lord,", 40]
+    - ["lord,", 40]
     - ["[are]"]
     - ["into", 41]
     - ["disgrace", 42]
@@ -1148,9 +961,6 @@
 - word: "dan.4.3#1"
   sense: how
   why: "ὡς μεγάλα καὶ ἰσχυρά: an exclamation, \"How great and strong\", not a comparison."
-- word: "dan.4.3#6"
-  after: "[is]"
-  why: "ἡ βασιλεία αὐτοῦ βασιλεία αἰώνιος: a verbless clause that does not read without the linking verb."
 - word: "dan.4.5#2"
   tag: "V-2AAI-1S"
   why: "εἶδον: the king tells his own dream (4:4 ἤμην), first singular."
@@ -1164,9 +974,6 @@
   subject: ""
   before: "[there]"
   why: "οὐκ ἦν ἄλλο: existential, \"[there] was not another\"; the impersonal \"it\" doubled the subject ἄλλο."
-- word: "dan.4.11#21"
-  after: "[things]"
-  why: "τὰ ὑποκάτω τοῦ οὐρανοῦ: the article with the adverb as a noun, \"the [things] under the heaven\"."
 - word: "dan.4.11#33"
   tag: "V-IAI-3P"
   why: "ᾤκουν: the sun and the moon dwell in the tree, third plural."
@@ -1206,9 +1013,6 @@
 - word: "dan.4.27#12"
   english: "with kindnesses"
   why: "ἐλεημοσύναις λύτρωσαι: the dative of means, \"redeem with kindnesses\"; \"to kindnesses\" misleads."
-- word: "dan.4.30#9"
-  english: "which"
-  why: "ἣν of the city Babylon: \"which\", not \"whom\" (the name counts as a person)."
 - word: "dan.4.31#21"
   english: "To you"
   why: "Σοὶ λέγεται: the dative, \"To you it is said\"."
@@ -1225,9 +1029,6 @@
   sense: rising
   english: "rising"
   why: "ἀνατολῆς: the sun's rising, not the east."
-- word: "dan.4.32#53"
-  subject: ""
-  why: "ἕτερος ἕξει: ἕτερος is the subject; the added \"he\" doubled it."
 - word: "dan.4.33#36"
   tag: "V-IAI-1S"
   why: "ἤσθιον: Nebuchadnezzar tells it in the first person (ἐψώμισάν με), \"I was eating\"."
@@ -1249,9 +1050,6 @@
 - word: "dan.4.37#180"
   english: "one [thing]"
   why: "λαλοῦντές τι: the indefinite neuter, \"speaking one [thing]\" (something)."
-- word: "dan.4.37#188"
-  english: "Nabouchodonosor"
-  why: "ὁ βασιλεὺς Ναβουχοδονοσόρ: the name is in apposition, \"the king Nebuchadnezzar\", not his genitive."
 - word: "dan.4.37#235"
   sense: intensive
   english: "itself"
@@ -1261,7 +1059,6 @@
   why: "τὸ βασίλειον αὐτοῦ βασίλειον εἰς τὸν αἰῶνα: the neuter as a noun, kingship."
 - word: "dan.4.37#317"
   sense: kingship
-  before: "[is]"
   why: "As dan.4.37#315; a verbless clause that does not read without the linking verb."
 - word: "dan.4.37#323"
   english: "his/its"
@@ -1312,12 +1109,6 @@
     - ["to your", 43]
     - ["enemies", [41, absorbed], [42, enemy, "ἐχθρός"]]
     - ["may come over.", [44, come-over, "ἐπέρχομαι"]]
-- word: "dan.9.2#1"
-  tag: "T-DSN"
-  why: "τῷ πρώτῳ ἔτει: neuter, agreeing with ἔτει; read as masculine the helpers split, \"in the first on year\"."
-- word: "dan.9.2#2"
-  tag: "A-DSN"
-  why: "πρώτῳ agrees with ἔτει (neuter), as dan.9.2#1."
 - word: "dan.9.19#20"
   tag: "N-ASF"
   why: "ἐπὶ τὴν πόλιν σου Σιών: Zion is in apposition to πόλιν, \"your city Zion\"; the rule moved it with the subject, \"your name Zion was called upon\", false."
@@ -1339,18 +1130,12 @@
 - word: "dan.11.4#27"
   english: "his/its"
   why: "τὴν κυρείαν αὐτοῦ: as #22."
-- word: "dan.11.4#30"
-  sense: because
-  why: "ὅτι ἀποσταθήσεται ἡ βασιλεία αὐτοῦ: the reason, not what is said."
 - word: "dan.11.4#34"
   english: "his/its"
   why: "ἡ βασιλεία αὐτοῦ: the king's kingdom, as #22."
 - word: "dan.11.5#10"
   sense: overmaster
   why: "κατισχύσει αὐτόν: with a person's accusative, prevails over him; \"make strong him\" says the opposite."
-- word: "dan.11.6#22"
-  sense: because
-  why: "ὅτι ὁ βραχίων αὐτοῦ οὐ στήσει ἰσχύν: the reason he will not prevail."
 - word: "dan.11.7#3"
   tag: "N-NSN"
   why: "ἀναστήσεται φυτὸν ἐκ τῆς ῥίζης αὐτοῦ: the middle is intransitive; the plant is the subject that rises, not an object."
@@ -1399,16 +1184,9 @@
 - word: "dan.11.23#7"
   sense: range
   why: "δήμου συνταγέντος μετ’ αὐτοῦ: a clan ranged (allied) with him, not given orders."
-- word: "dan.11.25#32"
-  sense: because
-  why: "ὅτι διανοηθήσεται ἐπ’ αὐτὸν διάνοια: the reason he will not stand."
 - word: "dan.11.25#35"
   english: "him/it"
   why: "ἐπ’ αὐτόν: the king, not πόλεμον/ὄχλῳ (\"it\"); open form."
-- word: "dan.11.27#8"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: \"upon the same\", together, not the pronoun \"it\"."
 - word: "dan.11.27#21"
   after: "[is]"
   why: "ἔτι γὰρ συντέλεια εἰς καιρόν: verbless; \"for further completion for season\" does not read."
@@ -1424,21 +1202,12 @@
 - word: "dan.11.36#15"
   english: "god"
   why: "ἐπὶ πάντα θεόν: every god, not the God of Israel; lower case as the gloss has it for other gods (deut.32.12#9)."
-- word: "dan.11.37#18"
-  sense: because
-  why: "ὅτι ἐν παντὶ ὑψωθήσεται: the reason."
 - word: "dan.11.38#7"
   english: "god"
   why: "θεὸν ὃν οὐκ ἔγνωσαν οἱ πατέρες αὐτοῦ: a god his fathers did not know; lower case."
-- word: "dan.11.41#9"
-  subject: ""
-  why: "πολλαὶ σκανδαλισθήσονται: πολλαί is the subject; \"many they\" doubles it."
 - word: "dan.11.42#13"
   subject: "[there]"
   why: "οὐκ ἔσται ἐν αὐτῇ διασωζόμενος: existential; the participle is the subject, \"[there] will not be ... [one] being rescued\"; \"he will not be\" read as a statement about the king."
-- word: "dan.11.42#15"
-  english: "it"
-  why: "ἐν αὐτῇ: the country of Egypt (χώρᾳ), a thing."
 - word: "dan.11.42#16"
   before: "[one]"
   why: "διασωζόμενος with no article, the existential subject, as #13."
@@ -1457,9 +1226,6 @@
 - word: "dan.11.45#27"
   before: "[one]"
   why: "βοηθῶν with no article, the existential subject, as #26."
-- word: "dan.1.1#3"
-  english: "Ioakeim"
-  why: "Ἐπὶ βασιλέως Ἰωακείμ: the name in apposition to βασιλέως, \"king Jehoiakim\", not \"king of Jehoiakim\" (rule fault: βασιλεύς + name, as 2chr.9.20)."
 - word: "dan.1.2#16"
   sense: certain
   why: "μέρος τι: the indefinite with a noun, \"part certain\"; \"part one\" read as a numbered part."
@@ -1472,7 +1238,6 @@
 - word: "dan.1.3#5"
   tag: "N-DSM"
   sense: abiesdri
-  english: "to Abiesdri"
   why: "Ἀβιεσδρὶ τῷ ἑαυτοῦ ἀρχιευνούχῳ: the chief eunuch's name, dative in apposition; it was read as the genitive of βασιλεύς (\"the king of Abiezrite\"), a wrong actor. Sense abiesdri: not Judges' Abiezrite."
 - word: "dan.1.8#17"
   english: "which"
@@ -1483,61 +1248,25 @@
 - word: "dan.1.8#21"
   sense: beseech
   why: "ἠξίωσεν τὸν ἀρχιευνοῦχον ἵνα: he asked the chief eunuch, \"besought\", not \"deemed worthy\"."
-- word: "dan.1.10#9"
-  sense: master
-  why: "τὸν κύριόν μου τὸν βασιλέα: the eunuch's human lord, the king."
 - word: "dan.1.10#35"
   tag: "N-APM"
   why: "τοὺς συντρεφομένους ὑμῖν νεανίας: accusative plural with its article, \"young men\", not the nominative singular."
 - word: "dan.1.11#4"
   tag: "N-DSM"
   sense: abiesdri
-  english: "to Abiesdri"
   why: "Εἶπεν Δανιὴλ Ἀβιεσδρὶ τῷ ... ἀρχιευνούχῳ: the dative addressee in apposition to the chief eunuch, not a second subject (\"Daniel said Abiezrite\")."
-- word: "dan.1.15#17"
-  english: "than the"
-  why: "κρείσσων τῶν ἄλλων νεανίσκων: genitive of comparison after the comparative; \"better of the another youths\" (the \"than\" rule does not reach past the article and ἄλλος)."
-- word: "dan.1.3#6"
-  english: "the"
-  why: "τῷ ἑαυτοῦ ἀρχιευνούχῳ in apposition to Ἀβιεσδρί, which already says \"to\": \"to Abiesdri the chief eunuch\", not \"to Abiesdri to the\"."
 - word: "dan.1.11#5"
   english: "the"
   why: "τῷ ἀναδειχθέντι ἀρχιευνούχῳ in apposition to Ἀβιεσδρί: the article was dropped (\"to Abiesdri having been shown openly chief eunuch\")."
-- verse: "dan.1.16"
-  why: "καὶ ἦν Ἀβιεσδρὶ ἀναιρούμενος: periphrastic imperfect with the name between; \"And was Abiesdri taking away\" reads as a question. Ἀβιεσδρί takes the sense abiesdri (the chief eunuch of verse 3, not Judges' Abiezrite). Rule fault: subject between ἦν and its participle."
-  literal:
-    - ["And", 1]
-    - ["Abiesdri", [3, abiesdri, "Ἀβιεσδρί"]]
-    - ["was", 2]
-    - ["taking away", [4, take-away, "ἀναιρέω"]]
-    - ["their", 7]
-    - ["supper", [5, absorbed], 6]
-    - ["and", 8]
-    - ["their", 11]
-    - ["wine,", [9, absorbed], 10]
-    - ["and", 12]
-    - ["was giving in return", [13, give-in-return, "ἀντιδίδωμι"]]
-    - ["to them", 14]
-    - ["from", 15]
-    - ["the legumes.", 16, [17, legume, "ὄσπριον"]]
-- word: "dan.1.17#18"
-  english: "to Daniel"
-  why: "τῷ Δανιήλ fronted before ἔδωκε: the dative recipient; the article was left unrendered and the name lost its \"to\", reading as the object."
-- word: "dan.1.18#19"
-  english: "Nabouchodonosor"
-  why: "τὸν βασιλέα Ναβουχοδονοσόρ: the name in apposition, \"the king Nebuchadnezzar\", not \"the king of Nebuchadnezzar\" (rule fault: βασιλεύς + name)."
+- word: "dan.1.16#3"
+  sense: abiesdri
+  why: "Ἀβιεσδρὶ: sense abiesdri here, as the verse was reviewed when pinned."
 - word: "dan.1.19#8"
   subject: "he/she/it"
   why: "οὐχ εὑρέθη ... ὅμοιος: the subject is ὅμοιος (\"one like\"), not the king of the clause before; with no pronoun the English said the king was not found."
 - word: "dan.1.19#20"
   english: "Azarias"
   why: "Ἀζαρίᾳ joined by καί to τῷ Δανιήλ after ὅμοιος: one dative series, \"like Daniel and Hananiah and Mishael and Azariah\"; the stray \"to\" broke the series."
-- word: "dan.1.21#7"
-  english: "year"
-  why: "ἕως τοῦ πρώτου ἔτους: ἕως governs the genitive; \"until the first of year\" put the helper on the noun after its adjective."
-- word: "dan.12.2#10"
-  subject: ""
-  why: "πολλοὶ τῶν καθευδόντων ... ἀναστήσονται: πολλοί is the stated subject; \"they\" doubled it."
 - word: "dan.12.3#15"
   sense: as-it-were
   why: "ὡσεὶ τὰ ἄστρα: likeness, \"as it were the stars\", not a measure (\"about\")."
@@ -1556,18 +1285,12 @@
 - word: "dan.12.7#43"
   before: "[is]"
   why: "ὅτι εἰς καιρὸν ... ἡ συντέλεια χειρῶν ...: a verbless clause; \"[is] the completion\"."
-- word: "dan.12.9#6"
-  sense: because
-  why: "ὅτι gives the reason Daniel is to go: the ordinances are sealed."
 - word: "dan.12.9#9"
   after: "[are]"
   why: "κατακεκαλυμμένα καὶ ἐσφραγισμένα τὰ προστάγματα: a verbless clause with predicate participles; does not read without [are]."
 - word: "dan.12.11#16"
   tag: "N-APF"
   why: "ἡμέρας χιλίας διακοσίας ἐνενήκοντα: accusative plural of extent with the numerals, \"thousand two hundred ninety days\", not genitive singular \"of day\"."
-- word: "dan.12.12#2"
-  english: "the [one]"
-  why: "μακάριος ὁ ἐμμένων: the article makes the participle the substantive, not an attribute of μακάριος (as ps.40.2#2)."
 - verse: "dan.12.1"
   why: "παρελεύσεται Μιχαὴλ ὁ ἄγγελος ὁ μέγας, ὁ ἑστηκώς ...: Greek order was kept (subject-unsure: a name with a declined apposition), and \"will pass by Michael\" reads as passing Michael by; Michael is the subject. ὁ ἑστηκώς heads its participle (\"the [one] having stood\"). ἐκείνη ἡ ἡμέρα θλίψεως: a verbless clause, \"that [is] the day of affliction\". Rule faults: subject move past a name with a declined apposition; the article of a substantival participle in apposition."
   literal:
@@ -1628,7 +1351,7 @@
     - ["one", 15]
     - ["from this side.", 16]
 - verse: "dan.12.8"
-  why: "παρ’ αὐτὸν τὸν καιρόν: the intensive in predicate position, \"the season itself\"; \"beside him the season\" made a person of it. Κύριε: Daniel to the man clothed in linen of 12:6-7, a courteous \"lord\" (sense master), not God. τίς ἡ λύσις: \"what [is] the untying\"; the τί rule does not cover feminine τίς of a thing, and \"who\" was wrong. τίνος: \"of whom\"."
+  why: "παρ’ αὐτὸν τὸν καιρόν: the intensive in predicate position, \"the season itself\"; \"beside him the season\" made a person of it. Κύριε: Daniel to the man clothed in linen of 12:6-7, a courteous \"lord\", not God. τίς ἡ λύσις: \"what [is] the untying\"; the τί rule does not cover feminine τίς of a thing, and \"who\" was wrong. τίνος: \"of whom\"."
   literal:
     - ["And", 1]
     - ["I", 2]
@@ -1640,7 +1363,7 @@
     - ["itself,", [8, intensive]]
     - ["and", 11]
     - ["I said,", 12]
-    - ["lord,", [13, master]]
+    - ["Lord,", [13, lord]]
     - ["what", 14]
     - ["[is]"]
     - ["the untying", 15, [16, untying, "λύσις"]]
@@ -1718,9 +1441,6 @@
 - word: "dan.7.4#9"
   tag: "V-IAI-1S"
   why: "ἐθεώρουν: Daniel's vision (7:2 μου), first singular."
-- word: "dan.7.4#11"
-  sense: which
-  why: "ἕως ὅτου: \"until which\", not the person \"who\" (as 3 Kgdms 10:7)."
 - word: "dan.7.4#24"
   tag: "A-GPM"
   why: "ἐπὶ ποδῶν ἀνθρωπίνων: agrees with ποδῶν (masculine), \"human feet\"."
@@ -1738,7 +1458,6 @@
   why: "πτερὰ τέσσαρα ἐπέτεινον: the subject."
 - word: "dan.7.6#12"
   tag: "V-IAI-3P"
-  subject: ""
   why: "πτερὰ τέσσαρα ἐπέτεινον: third plural with the wings as its subject, not Daniel and no added \"they\"."
 - word: "dan.7.6#17"
   after: "[were]"
@@ -1749,21 +1468,9 @@
 - word: "dan.7.8#23"
   tag: "A-NPN"
   why: "τρία ... ἐξηράνθησαν: the three horns are the subject."
-- word: "dan.7.8#26"
-  tag: "T-GPN"
-  why: "τῶν κεράτων τῶν πρώτων: agrees with κεράτων (neuter), \"the first horns\"."
-- word: "dan.7.8#27"
-  tag: "A-GPN"
-  why: "τῶν κεράτων τῶν πρώτων: agrees with κεράτων (neuter), \"the first horns\"."
-- word: "dan.7.8#28"
-  subject: ""
-  why: "τρία τῶν κεράτων ... ἐξηράνθησαν: τρία is the subject; no added \"they\"."
 - word: "dan.7.9#1"
   tag: "V-IAI-1S"
   why: "ἐθεώρουν: Daniel's vision, first singular."
-- word: "dan.7.9#9"
-  subject: ""
-  why: "παλαιὸς ἡμερῶν ἐκάθητο: παλαιός is the stated subject; no added \"he\"."
 - word: "dan.7.9#12"
   sense: as-it-were
   why: "ὡσεὶ χιόνα: likeness, not a measure."
@@ -1803,9 +1510,6 @@
 - word: "dan.7.14#35"
   sense: which
   why: "ἥτις after βασιλεία, a thing: \"which\"."
-- word: "dan.7.15#12"
-  tag: "V-IAI-3P"
-  why: "ἐτάρασσόν με οἱ διαλογισμοί μου: the thoughts troubled me; third plural, not \"I was troubling me\"."
 - word: "dan.7.16#1"
   tag: "V-2AAI-1S"
   why: "προσῆλθον: Daniel goes to one of those standing (7:15 ἐγὼ Δανιήλ), first singular."
@@ -1867,7 +1571,6 @@
 - word: "dan.7.24#27"
   lemma: "ταπεινόω"
   tag: "V-FAI-3S"
-  subject: "he/she/it"
   why: "καὶ τρεῖς βασιλεῖς ταπεινώσει: the future verb \"will humble\", not the noun; the open pronoun, since \"and three kings will humble\" made the kings humble (wrong actor)."
 - word: "dan.7.27#13"
   sense: rule
@@ -1984,9 +1687,6 @@
     - ["he/she/it saw", [30, see, "ὁράω"]]
     - ["writing", [32, write, "γράφω"]]
     - ["hand.", 31]
-- word: "dan.5.7#6"
-  english: "with great"
-  why: "φωνῇ μεγάλῃ: the dative of means, \"with great voice\" (as gen.39.14#29), not \"to great voice\"."
 - word: "dan.5.12#5"
   english: "him/it"
   why: "ἐν αὐτῷ: the man of 5:11; the rules took the neuter πνεῦμα (\"in it\"), the spirit in itself. The open form."
@@ -1996,34 +1696,9 @@
 - word: "dan.5.12#19"
   english: "to Nabouchodonosor"
   why: "Ναβουχοδονοσὸρ τῷ πατρί σου: the indeclinable name takes the dative of its apposition, the one shown to (as deut.11.3#14); \"indicated Nebuchadnezzar\" made him the object."
-- verse: "dan.5.17"
-  why: "ἔστη ἡ γράψασα χείρ: the subject is the hand with its participle, \"the hand having written stood\"; the rules split it (\"the having written stood hand\"). καὶ αὕτη ἡ σύγκρισις αὐτῶν: verbless, \"[is]\" supplied. The rest as generated."
-  literal:
-    - ["At that time", 1]
-    - ["Daniel", 2]
-    - ["stood", 3]
-    - ["opposite", 4]
-    - ["the writing", 5, 6]
-    - ["and", 7]
-    - ["read,", [8, read, "ἀναγινώσκω"]]
-    - ["and", 9]
-    - ["so", 10]
-    - ["he/she/it answered", 11]
-    - ["to the king,", 12, 13]
-    - ["This", 14]
-    - ["writing,", [15, absorbed], 16]
-    - ["He/she/it has been numbered,", [17, number, "ἀριθμέω"]]
-    - ["he/she/it was classed,", [18, class, "καταλογίζομαι"]]
-    - ["he/she/it has been uplifted;", [19, uplift, "ἐξαίρω"]]
-    - ["and", 20]
-    - ["the hand", 22, 24]
-    - ["having written", [23, write, "γράφω"]]
-    - ["stood,", 21]
-    - ["and", 25]
-    - ["this", 26]
-    - ["[is]"]
-    - ["their", [27, absorbed], 29]
-    - ["interpretation.", [28, interpretation, "σύγκρισις"]]
+- word: "dan.5.17#26"
+  after: "[is]"
+  why: "καὶ αὕτη ἡ σύγκρισις αὐτῶν: a verbless clause; \"[is]\" supplied (as reviewed when pinned)."
 - word: "dan.5.23#20"
   subject: ""
   why: "τὰ σκεύη ... ἠνέχθη: the neuter plural is the stated subject; the rules added \"he/she/it\"."
@@ -2058,25 +1733,9 @@
 - word: "dan.11.39#9"
   english: "god"
   why: "μετὰ θεοῦ ἀλλοτρίου: a foreign god; lower case (as deut.32.12#9)."
-- verse: "dan.11.5"
-  why: "δυναστεύσει δυναστείᾳ μεγάλῃ ἡ δυναστεία αὐτοῦ: the rules moved the subject noun before its verb but left its possessive at the end, \"dominion will hold sway to great dominion his/its\" (rule fault: a possessive after a moved subject stays behind). The dative of manner is \"with\" (as dan.6.20#8). Otherwise as generated."
-  literal:
-    - ["And", 1]
-    - ["he/she/it will strengthen", [2, strengthen, "ἐνισχύω"]]
-    - ["kingdom", 3]
-    - ["of Aigyptos,", 4]
-    - ["and", 5]
-    - ["one", 6]
-    - ["out of", 7]
-    - ["the potentates", 8, [9, potentate, "δυνάστης"]]
-    - ["will overmaster", [10, overmaster, "κατισχύω"]]
-    - ["him", 11]
-    - ["and", 12]
-    - ["his/its", 18]
-    - ["dominion", [16, absorbed], [17, dominion, "δυναστεία"]]
-    - ["will hold sway", [13, hold-sway, "δυναστεύω"]]
-    - ["with great", 15]
-    - ["dominion.", [14, dominion, "δυναστεία"]]
+- word: "dan.11.5#14"
+  helper: "with"
+  why: "δυναστεύσει δυναστείᾳ μεγάλῃ: the cognate dative of manner, \"will hold sway with great dominion\"."
 - verse: "dan.11.16"
   why: "ἐπιτελεσθήσεται πάντα τὰ ἐν ταῖς χερσὶν αὐτοῦ: the rules moved the subject but split it around the verb, \"all the [things] in his will be accomplished hands\" (rule fault: a subject with an articular prepositional phrase). Otherwise as generated."
   literal:
@@ -2108,9 +1767,6 @@
 - word: "dan.3.26#12"
   after: "[is]"
   why: "καὶ αἰνετὸν καὶ δεδοξασμένον τὸ ὄνομά σου: a verbless clause, \"and laudable and glorified your name\" does not read."
-- word: "dan.3.27#1"
-  sense: because
-  why: "ὅτι gives the reason for the blessing."
 - word: "dan.3.27#12"
   after: "[are]"
   why: "πάντα τὰ ἔργα σου ἀληθινά: a verbless clause."
@@ -2120,24 +1776,12 @@
 - word: "dan.3.27#23"
   after: "[are]"
   why: "πᾶσαι αἱ κρίσεις σου ἀληθιναί: a verbless clause."
-- word: "dan.3.29#1"
-  sense: because
-  why: "ὅτι gives the reason for the judgments of 3:28."
 - word: "dan.3.30#9"
   sense: nor
   why: "οὐδέ joins a further negative clause."
 - word: "dan.3.30#11"
   sense: nor
   why: "οὐδέ joins a further negative clause."
-- word: "dan.3.37#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of 3:34-36."
-- word: "dan.3.38#3"
-  before: "[there]"
-  why: "οὐκ ἔστιν ... ἄρχων: existential; \"and is not in this season ruler\" does not read."
-- word: "dan.3.40#25"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "dan.3.43#6"
   after: "[things]"
   why: "τὰ θαυμάσιά σου: the neuter plural adjective with no noun, \"your marvelous [things]\"."
@@ -2162,30 +1806,15 @@
 - word: "dan.3.52#17"
   after: "[is]"
   why: "καὶ εὐλογημένον τὸ ὄνομα τῆς δόξης σου: a verbless clause."
-- word: "dan.3.60#5"
-  after: "[things]"
-  why: "τὰ ἐπάνω τοῦ οὐρανοῦ: the article with an adverb and no noun, \"the [things] over the heaven\"."
-- word: "dan.3.88#14"
-  sense: because
-  why: "ὅτι gives the reason for the call to bless."
-- word: "dan.3.89#4"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "dan.3.89#5"
   before: "[he is]"
   why: "ὅτι χρηστός: a verbless clause; the masculine χρηστός gives \"he\"."
-- word: "dan.3.89#6"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "dan.3.89#11"
   after: "[is]"
   why: "εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ: a verbless clause."
 - word: "dan.3.89#12"
   english: "his/its"
   why: "αὐτοῦ: the nearest noun is αἰῶνα, not its referent; the open form (rule 16a)."
-- word: "dan.3.90#14"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "dan.3.90#19"
   after: "[is]"
   why: "εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ: a verbless clause."
@@ -2255,7 +1884,7 @@
     - ["his", 10]
     - ["mouth", [8, absorbed], 9]
     - ["was acknowledging", [11, acknowledge, "ἐξομολογέω"]]
-    - ["the Lord", 12, 13]
+    - ["the lord", 12, 13]
     - ["together with", 14]
     - ["his", 17]
     - ["companions", [15, absorbed], [16, companion, "συνέταιρος"]]
@@ -2268,3 +1897,6 @@
     - ["exceedingly.", 28]
     - ["And", 29]
     - ["they said", 30]
+- word: "dan.4.23#6"
+  sense: that
+  why: "ἡ ὅρασις ἣν εἶδες, ὅτι ἄγγελος ... ἀπεστάλη: what the sight was, \"that\"; the καὶ ὅτι after it follows (round 12b)."

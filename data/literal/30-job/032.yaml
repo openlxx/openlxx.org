@@ -28,9 +28,9 @@
   literal:
     - ["But", 2]
     - ["Elious", [3, name, "Ἐλιοῦς"]]
-    - ["became angry", 1]
-    - ["the of Barachiel", 4, [5, unrendered], [6, name, "Βαραχιήλ"]]
+    - ["the [one] of Barachiel", 4, [5, unrendered], [6, name, "Βαραχιήλ"]]
     - ["the Bouzeites", 7, [8, name, "Βουζείτης"]]
+    - ["became angry", 1]
     - ["out of", 9]
     - ["the kindred", 10, 11]
     - ["of Rham,", [12, name, "Ῥάμ"]]
@@ -47,7 +47,7 @@
     - ["righteous", 24]
     - ["in front of", 25]
     - ["[the]"]
-    - ["Lord.", 26]
+    - ["lord.", 26]
 
 - verse: 3
   status: draft
@@ -92,7 +92,8 @@
     - ["Elious", [3, name, "Ἐλιοῦς"]]
     - ["saw", 2]
     - ["that", 4]
-    - ["[there] is not", 5, 6]
+    - ["[there]"]
+    - ["is not", 5, 6]
     - ["response", [7, response, "ἀπόκρισις"]]
     - ["in", 8]
     - ["mouth", 9]
@@ -108,9 +109,9 @@
   literal:
     - ["But", 2]
     - ["Elious", [3, name, "Ἐλιοῦς"]]
-    - ["having responded", [1, respond]]
-    - ["the of Barachiel", 4, [5, unrendered], [6, name, "Βαραχιήλ"]]
+    - ["the [one] of Barachiel", 4, [5, unrendered], [6, name, "Βαραχιήλ"]]
     - ["the Bouzeites", 7, [8, name, "Βουζείτης"]]
+    - ["having responded", [1, respond]]
     - ["said,", 9]
     - ["On one hand", 11]
     - ["younger", 10]
@@ -141,7 +142,7 @@
     - ["but", 12]
     - ["in", 10]
     - ["many", 11]
-    - ["in years", 13]
+    - ["years", 13]
     - ["they do not know", 14, 15]
     - ["wisdom;", 16]
 
@@ -202,7 +203,7 @@
   literal:
     - ["And", 1]
     - ["up to", 2]
-    - ["of you", 3]
+    - ["you", 3]
     - ["I will comprehend;", [4, comprehend, "συνίημι"]]
     - ["and", 5]
     - ["behold", [6, behold]]
@@ -222,7 +223,7 @@
     - ["you may not say,", 2, 3]
     - ["We found", 4]
     - ["wisdom", 5]
-    - ["to [the] Lord", 6]
+    - ["to [the] lord", 6]
     - ["having added;", [7, add, "προστίθημι"]]
 
 - verse: 14

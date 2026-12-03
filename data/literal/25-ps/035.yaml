@@ -10,15 +10,15 @@
     - ["Into", 1]
     - ["the end;", 2, 3]
     - ["to the bondman", 4, [5, bondman, "δοῦλος"]]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["to Dauid.", [7, unrendered], 8]
 
 - verse: 2
   status: draft
   literal:
     - ["The lawbreaking", 2, [3, lawbreaking, "παράνομος"]]
-    - ["affirms", [4, infinitive], 1]
-    - ["to sin", 5]
+    - ["affirms", 1]
+    - ["to sin", [4, infinitive], 5]
     - ["in", 6]
     - ["himself/itself,", 7]
     - ["[there]"]
@@ -32,7 +32,7 @@
 - verse: 3
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["he/she/it acted deceitfully", [2, act-deceitfully, "δολόω"]]
     - ["in sight of", 3]
     - ["him/it", 4]
@@ -85,6 +85,7 @@
     - ["and", 8]
     - ["your", 11]
     - ["truth", [9, absorbed], 10]
+    - ["[is]"]
     - ["until", 12]
     - ["the clouds;", 13, 14]
 
@@ -99,13 +100,13 @@
     - ["your", 9]
     - ["decisions", [7, absorbed], 8]
     - ["about", 10]
-    - ["many", 12]
+    - ["much", 12]
     - ["abyss.", [11, abyss, "ἄβυσσος"]]
     - ["Humans", 13]
     - ["and", 14]
     - ["livestock", 15]
     - ["you will save,", 16]
-    - ["Lord,", 17]
+    - ["lord,", 17]
 
 - verse: 8
   status: draft
@@ -136,13 +137,14 @@
     - ["the torrent", 8, [9, torrent, "χείμαρρος"]]
     - ["of your", 12]
     - ["delight", [10, absorbed], [11, delight, "τρυφή"]]
-    - ["you will give to drink", [13, give-drink, "ποτίζω"]]
-    - ["them.", 14]
+    - ["you will give", [13, give-drink, "ποτίζω"]]
+    - ["them", 14]
+    - ["to drink.", {cont: 13}]
 
 - verse: 10
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["beside", 2]
     - ["you", 3]
     - ["[is]"]

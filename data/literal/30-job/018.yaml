@@ -16,8 +16,7 @@
 - verse: 2
   status: draft
   literal:
-    - ["Up to", 1]
-    - ["what", 2]
+    - ["Up to what", 1, 2]
     - ["will you not cease?", 3, 4]
     - ["Hold on,", [5, hold-on, "ἐπέχω"]]
     - ["so that", 6]
@@ -80,14 +79,15 @@
     - ["home,", [6, home, "δίαιτα"]]
     - ["but", 8]
     - ["the lamp", 7, 9]
-    - ["to him/it", 10]
-    - ["will be quenched.", [11, quench, "σβέννυμι"]]
+    - ["will be quenched", [11, quench, "σβέννυμι"]]
+    - ["to him/it.", 10]
 
 - verse: 7
   status: draft
   literal:
     - ["May", [1, hunt, "θηρεύω"]]
-    - ["least [ones]", [2, least, "ἐλάχιστος"]]
+    - ["least", [2, least, "ἐλάχιστος"]]
+    - ["[ones]"]
     - ["hunt", {cont: 1}]
     - ["the [things] belonging", 3, 4]
     - ["of him/it,", 5]
@@ -162,8 +162,8 @@
   literal:
     - ["but", 2]
     - ["downfall", [1, downfall]]
-    - ["to him/it", 3]
     - ["has been prepared", 4]
+    - ["to him/it", 3]
     - ["monstrous.", [5, monstrous, "ἐξαίσιος"]]
 
 - verse: 13
@@ -272,8 +272,8 @@
     - ["rather", 16]
     - ["in", 17]
     - ["the [ones] of him", 18, 19]
-    - ["will live", 20]
-    - ["others.", 21]
+    - ["others", 21]
+    - ["will live.", 20]
 
 - verse: 20
   status: draft
@@ -300,4 +300,4 @@
     - ["the place", 8, 9]
     - ["of the [ones] not", 10, 11]
     - ["knowing", [12, know, "οἶδα"]]
-    - ["the Lord.", 13, 14]
+    - ["the lord.", 13, 14]

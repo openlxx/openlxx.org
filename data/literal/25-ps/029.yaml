@@ -18,9 +18,10 @@
 - verse: 2
   status: draft
   literal:
-    - ["I will raise high", [1, raise-high, "ὑψόω"]]
-    - ["you,", 2]
-    - ["Lord,", 3]
+    - ["I will raise", [1, raise-high, "ὑψόω"]]
+    - ["you", 2]
+    - ["high,", {cont: 1}]
+    - ["lord,", 3]
     - ["because", [4, because]]
     - ["you held", [5, hold-up, "ὑπολαμβάνω"]]
     - ["me", 6]
@@ -48,7 +49,7 @@
 - verse: 4
   status: draft
   literal:
-    - ["Lord,", 1]
+    - ["lord,", 1]
     - ["you led up", [2, lead-up, "ἀνάγω"]]
     - ["out of", 3]
     - ["Hades", 4]
@@ -65,7 +66,7 @@
   status: draft
   literal:
     - ["Sing praise", [1, sing-praise, "ψάλλω"]]
-    - ["to the Lord,", 2, 3]
+    - ["to the lord,", 2, 3]
     - ["his", 6]
     - ["devout,", [4, absorbed], [5, devout, "ὅσιος"]]
     - ["and", 7]
@@ -132,7 +133,7 @@
   literal:
     - ["To", [1, to]]
     - ["you,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["I will shout,", [4, shout, "κράζω"]]
     - ["and", 5]
     - ["to", [6, to]]
@@ -150,8 +151,8 @@
     - ["my", 6]
     - ["blood,", [4, absorbed], 5]
     - ["in", 7]
-    - ["my", [8, infinitive], 10]
-    - ["going down", 9]
+    - ["my", 10]
+    - ["going down", [8, infinitive], 9]
     - ["into", 11]
     - ["corruption?", 12]
     - ["Will", [13, question], 14]
@@ -159,7 +160,7 @@
     - ["acknowledge", {cont: 14}]
     - ["you,", 15]
     - ["or", 17]
-    - ["he/she/it will declare", 18]
+    - ["will declare", 18]
     - ["your", 21]
     - ["truth?", [19, absorbed], 20]
 
@@ -167,13 +168,13 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["heard", 1]
     - ["and", 3]
     - ["had mercy on", 4]
     - ["me,", 5]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["came to be", 7]
     - ["my", 9]
     - ["helper.", 8]
@@ -191,8 +192,9 @@
     - ["my", 11]
     - ["sackcloth", [9, absorbed], [10, sackcloth, "σάκκος"]]
     - ["and", 12]
-    - ["you girded about", [13, gird-about, "περιζώννυμι"]]
+    - ["you girded", [13, gird-about, "περιζώννυμι"]]
     - ["me", 14]
+    - ["about", {cont: 13}]
     - ["gladness,", [15, gladness, "εὐφροσύνη"]]
 
 - verse: 13

@@ -19,8 +19,8 @@
     - ["wonderful", 12]
     - ["matters,", [13, matter, "πρᾶγμα"]]
     - ["ancient", [15, ancient, "ἀρχαῖος"]]
-    - ["counsel", 14]
-    - ["genuine;", [16, genuine, "ἀληθινός"]]
+    - ["genuine", [16, genuine, "ἀληθινός"]]
+    - ["counsel;", 14]
     - ["may it come to be.", 17]
 
 - verse: 2
@@ -31,8 +31,8 @@
     - ["cities", 3]
     - ["into", 4]
     - ["soil,", [5, soil, "χῶμα"]]
-    - ["cities", 6]
     - ["fortified", [7, fortified, "ὀχυρός"]]
+    - ["cities", 6]
     - ["not", [8, infinitive], 9]
     - ["to fall", 10]
     - ["their", 11]
@@ -97,15 +97,16 @@
     - ["ungodly", 9]
     - ["humans,", 8]
     - ["to whom", 10]
+    - ["you handed", 12]
     - ["us", 11]
-    - ["you handed over.", 12]
+    - ["over.", {cont: 12}]
 
 - verse: 6
   status: draft
   literal:
     - ["And", 1]
-    - ["[the] Lord Sabaoth", 3, 4]
-    - ["will make", 2]
+    - ["[the] lord Sabaoth", 3, 4]
+    - ["will do", [2, do]]
     - ["to all", 5]
     - ["the nations;", 6, 7]
     - ["upon", 8]
@@ -144,7 +145,7 @@
     - ["having had strength,", 4]
     - ["and", 5]
     - ["again", 6]
-    - ["the Lord God", 8, 9, 10]
+    - ["the lord God", 8, 9, 10]
     - ["removed", 7]
     - ["every", [11, every]]
     - ["tear", 12]
@@ -159,7 +160,7 @@
     - ["the earth,", 23, 24]
     - ["for", 26]
     - ["the mouth", 25, 27]
-    - ["of [the] Lord", 28]
+    - ["of [the] lord", 28]
     - ["spoke.", 29]
 
 - verse: 9
@@ -181,7 +182,7 @@
     - ["this", 16]
     - ["[is]"]
     - ["[the]"]
-    - ["Lord,", 17]
+    - ["lord,", 17]
     - ["we waited", [18, wait, "ὑπομένω"]]
     - ["to him", 19]
     - ["and", 20]
@@ -202,7 +203,7 @@
     - ["this", 8]
     - ["mountain,", [6, absorbed], 7]
     - ["and", 9]
-    - ["Moabitis", [11, unrendered], [12, name, "Μωαβῖτις"]]
+    - ["the Moabitis", 11, [12, name, "Μωαβῖτις"]]
     - ["will be trampled", [10, trample, "καταπατέω"]]
     - ["which", 13]
     - ["manner", 14]

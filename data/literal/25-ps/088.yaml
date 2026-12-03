@@ -16,7 +16,7 @@
   literal:
     - ["Your", 3]
     - ["mercies,", [1, absorbed], [2, mercy, "ἔλεος"]]
-    - ["Lord,", 4]
+    - ["lord,", 4]
     - ["into", 5]
     - ["the age", 6, 7]
     - ["I will sing,", [8, sing, "ᾄδω"]]
@@ -34,7 +34,7 @@
 - verse: 3
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["you said,", 2]
     - ["Into", 3]
     - ["the age", 4, 5]
@@ -83,7 +83,7 @@
     - ["will acknowledge", [1, acknowledge, "ἐξομολογέω"]]
     - ["your", 6]
     - ["marvelous,", [4, absorbed], 5]
-    - ["Lord,", 7]
+    - ["lord,", 7]
     - ["and", 8]
     - ["your", 11]
     - ["truth", [9, absorbed], 10]
@@ -94,16 +94,16 @@
 - verse: 7
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["who", 2]
     - ["in", 3]
     - ["clouds", 4]
     - ["will be equalized", [5, equalize, "ἰσόω"]]
-    - ["to the Lord?", 6, 7]
+    - ["to the lord?", 6, 7]
     - ["And", 8]
     - ["who", 9]
     - ["will be made like", 10]
-    - ["the Lord", 11, 12]
+    - ["the lord", 11, 12]
     - ["in", 13]
     - ["sons", 14]
     - ["of God?", 15]
@@ -121,9 +121,8 @@
     - ["fearful", [9, fearful, "φοβερός"]]
     - ["upon", 10]
     - ["all", 11]
-    - ["the [ones]", 12]
-    - ["all around", [13, all-around, "περικύκλῳ"]]
-    - ["of him.", 14]
+    - ["the [ones] all around", 12, [13, all-around, "περικύκλῳ"]]
+    - ["him.", 14]
 
 - verse: 9
   status: draft
@@ -137,12 +136,13 @@
     - ["you?", 8]
     - ["You are", 10]
     - ["mighty,", 9]
-    - ["Lord,", 11]
+    - ["lord,", 11]
     - ["and", 12]
     - ["your", 15]
     - ["truth", [13, absorbed], 14]
+    - ["[is]"]
     - ["round about", 16]
-    - ["of you.", 17]
+    - ["you.", 17]
 
 - verse: 10
   status: draft
@@ -246,10 +246,11 @@
   status: draft
   literal:
     - ["Happy", 1]
+    - ["[is]"]
     - ["the people", 2, 3]
     - ["knowing", [4, attributive], 5]
     - ["yell;", [6, yell, "ἀλαλαγμός"]]
-    - ["Lord,", 7]
+    - ["lord,", 7]
     - ["in", 8]
     - ["the light", 9, 10]
     - ["of your", 13]
@@ -275,7 +276,7 @@
 - verse: 18
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["the boast", 2, 3]
     - ["of their", 6]
     - ["power", [4, absorbed], 5]
@@ -293,7 +294,7 @@
   status: draft
   literal:
     - ["That", 1]
-    - ["of the Lord", 2, 3]
+    - ["of the lord", 2, 3]
     - ["[is]"]
     - ["the assistance,", 4, [5, assistance, "ἀντίλημψις"]]
     - ["and", 6]
@@ -347,8 +348,9 @@
     - ["and", 7]
     - ["my", 10]
     - ["arm", [8, absorbed], 9]
-    - ["will make strong", [11, make-strong, "κατισχύω"]]
-    - ["him;", 12]
+    - ["will make", [11, make-strong, "κατισχύω"]]
+    - ["him", 12]
+    - ["strong;", {cont: 11}]
 
 - verse: 23
   status: draft
@@ -423,7 +425,7 @@
     - ["You", 7]
     - ["are", 6]
     - ["my", 5]
-    - ["Father,", 4]
+    - ["father,", 4]
     - ["my", 9]
     - ["God", 8]
     - ["and", 10]
@@ -693,21 +695,21 @@
   literal:
     - ["Until", 1]
     - ["when,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["you will turn back", [4, turn-back, "ἀποστρέφω"]]
     - ["into", 5]
     - ["end?", 6]
-    - ["Will be kindled", [7, kindle, "ἐκκαίω"]]
+    - ["Your", 12]
+    - ["wrath", [10, absorbed], 11]
+    - ["will be kindled", [7, kindle, "ἐκκαίω"]]
     - ["as", 8]
-    - ["fire", 9]
-    - ["your", 12]
-    - ["wrath?", [10, absorbed], 11]
+    - ["fire?", 9]
 
 - verse: 48
   status: draft
   literal:
     - ["Remember", 1]
-    - ["who", 2]
+    - ["what", 2]
     - ["my", 3]
     - ["substance", [4, absorbed], 5]
     - ["[is];"]
@@ -745,7 +747,7 @@
     - ["your", 5]
     - ["mercies", [3, absorbed], [4, mercy, "ἔλεος"]]
     - ["the ancient,", {cont: 2}, 6, 7]
-    - ["Lord,", 8]
+    - ["lord,", 8]
     - ["which", 9]
     - ["you swore", [10, swear, "ὀμνύω"]]
     - ["to Dauid", [11, unrendered], 12]
@@ -757,7 +759,7 @@
   status: draft
   literal:
     - ["Remember,", 1]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["the disgrace", 3, [4, disgrace, "ὀνειδισμός"]]
     - ["of your", 7]
     - ["bondmen,", [5, absorbed], [6, bondman, "δοῦλος"]]
@@ -776,7 +778,7 @@
     - ["your", 5]
     - ["enemies", [3, absorbed], 4]
     - ["taunted,", [2, taunt, "ὀνειδίζω"]]
-    - ["Lord,", 6]
+    - ["lord,", 6]
     - ["which", 7]
     - ["they taunted", [8, taunt, "ὀνειδίζω"]]
     - ["the barter", 9, 10]
@@ -787,8 +789,9 @@
   status: draft
   literal:
     - ["Blessed", 1]
+    - ["[is]"]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["into", 3]
     - ["the age.", 4, 5]
     - ["May it come to be,", 6]

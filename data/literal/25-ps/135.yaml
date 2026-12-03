@@ -9,7 +9,7 @@
   literal:
     - ["Hallelouia.", 1]
     - ["Acknowledge", 2]
-    - ["the Lord,", 3, 4]
+    - ["the lord,", 3, 4]
     - ["because", [5, because]]
     - ["kindhearted,", 6]
     - ["because", [7, because]]
@@ -34,7 +34,7 @@
   status: draft
   literal:
     - ["Acknowledge", 1]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["of the lords,", 4, 5]
     - ["because", [6, because]]
     - ["into", 7]
@@ -45,7 +45,7 @@
 - verse: 4
   status: draft
   literal:
-    - ["to the [one] making", 1, 2]
+    - ["to the [one] doing", 1, [2, do]]
     - ["marvelous", 3]
     - ["great", 4]
     - ["alone,", 5]
@@ -85,8 +85,8 @@
   status: draft
   literal:
     - ["to the [one] having made", 1, 2]
-    - ["lights", 3]
     - ["great", 4]
+    - ["lights", 3]
     - ["alone,", 5]
     - ["because", [6, because]]
     - ["into", 7]
@@ -336,7 +336,7 @@
   status: draft
   literal:
     - ["Acknowledge", 1]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["of the heaven,", 4, 5]
     - ["because", [6, because]]
     - ["into", 7]

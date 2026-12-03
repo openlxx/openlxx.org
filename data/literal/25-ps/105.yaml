@@ -9,7 +9,7 @@
   literal:
     - ["Hallelouia.", 1]
     - ["Acknowledge", 2]
-    - ["the Lord,", 3, 4]
+    - ["the lord,", 3, 4]
     - ["because", [5, because]]
     - ["kindhearted,", 6]
     - ["because", [7, because]]
@@ -24,7 +24,7 @@
     - ["Who", 1]
     - ["will speak", 2]
     - ["the dominions", 3, [4, dominion, "δυναστεία"]]
-    - ["of the Lord,", 5, 6]
+    - ["of the lord,", 5, 6]
     - ["audible", [7, audible, "ἀκουστός"]]
     - ["he/she/it will make", 8]
     - ["all", 9]
@@ -35,10 +35,11 @@
   status: draft
   literal:
     - ["Happy", 1]
-    - ["the [ones] guarding", [2, attributive], 3]
+    - ["[are]"]
+    - ["the [ones] guarding", 2, 3]
     - ["judgment", 4]
     - ["and", 5]
-    - ["making", 6]
+    - ["doing", [6, do]]
     - ["righteousness", 7]
     - ["in", 8]
     - ["every", [9, every]]
@@ -49,7 +50,7 @@
   literal:
     - ["Remember", 1]
     - ["us,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["in", 4]
     - ["the goodwill", 5, 6]
     - ["of your", 9]
@@ -73,7 +74,7 @@
     - ["the gladness", 12, [13, gladness, "εὐφροσύνη"]]
     - ["of your", 16]
     - ["nation,", [14, absorbed], 15]
-    - ["of praising", [17, infinitive], [18, praise, "ἐπαινέω"]]
+    - ["to praise", [17, infinitive], [18, praise, "ἐπαινέω"]]
     - ["with", 19]
     - ["your", 22]
     - ["inheritance.", [20, absorbed], 21]
@@ -119,7 +120,7 @@
     - ["on account of", 4]
     - ["his/its", 7]
     - ["name,", [5, absorbed], 6]
-    - ["of making known", [8, infinitive], 9]
+    - ["to make known", [8, infinitive], 9]
     - ["his/its", 12]
     - ["dominion;", [10, absorbed], [11, dominion, "δυναστεία"]]
 
@@ -234,7 +235,7 @@
     - ["and", 7]
     - ["Aaron", 8]
     - ["the holy", 9, 10]
-    - ["of [the] Lord;", 11]
+    - ["of [the] lord;", 11]
 
 - verse: 17
   status: draft
@@ -296,7 +297,7 @@
     - ["God", [2, unrendered], 3]
     - ["saving", [4, attributive], [5, save, "σῴζω"]]
     - ["them,", 6]
-    - ["of the [one] having made", 7, [8, make, "ποιέω"]]
+    - ["of the [one] having done", 7, [8, do, "ποιέω"]]
     - ["great", 9]
     - ["in", 10]
     - ["Aigyptos,", 11]
@@ -361,7 +362,7 @@
     - ["tentings,", [4, absorbed], [5, tenting, "σκήνωμα"]]
     - ["they did not hearken", 7, [8, hearken, "εἰσακούω"]]
     - ["to the voice", 9, 10]
-    - ["of [the] Lord.", 11]
+    - ["of [the] lord.", 11]
 
 - verse: 26
   status: draft
@@ -478,7 +479,7 @@
     - ["the nations", 3, 4]
     - ["which", 5]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["said,", 6]
 
 - verse: 35
@@ -523,8 +524,8 @@
   literal:
     - ["and", 1]
     - ["they poured out", 2]
-    - ["blood", 3]
-    - ["innocent,", 4]
+    - ["innocent", 4]
+    - ["blood,", 3]
     - ["blood", 5]
     - ["of their", 7]
     - ["sons", 6]
@@ -558,7 +559,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["became angry", 2]
     - ["with fury", [3, fury, "θυμός"]]
     - ["upon", 5]
@@ -622,8 +623,8 @@
     - ["And", 1]
     - ["he/she/it saw", [2, see, "ὁράω"]]
     - ["in", 3]
-    - ["their", [4, infinitive], 6]
-    - ["being afflicted,", 5]
+    - ["their", 6]
+    - ["being afflicted,", [4, infinitive], 5]
     - ["in", 7]
     - ["his", [8, infinitive], 9]
     - ["hearkening", [10, hearken, "εἰσακούω"]]
@@ -654,23 +655,25 @@
     - ["compassions", [5, compassion, "οἰκτιρμός"]]
     - ["in front of", 6]
     - ["all", 7]
-    - ["having taken captive", [8, take-captive, "αἰχμαλωτίζω"]]
-    - ["them.", 9]
+    - ["having taken", [8, take-captive, "αἰχμαλωτίζω"]]
+    - ["them", 9]
+    - ["captive.", {cont: 8}]
 
 - verse: 47
   status: draft
   literal:
     - ["Save", 1]
     - ["us,", 2]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["our", 6]
     - ["God,", [4, absorbed], 5]
     - ["and", 7]
-    - ["gather together", [8, gather-together, "ἐπισυνάγω"]]
+    - ["gather", [8, gather-together, "ἐπισυνάγω"]]
     - ["us", 9]
+    - ["together", {cont: 8}]
     - ["out of", 10]
     - ["the nations,", 11, 12]
-    - ["of acknowledging", [13, infinitive], [14, acknowledge, "ἐξομολογέω"]]
+    - ["to acknowledge", [13, infinitive], [14, acknowledge, "ἐξομολογέω"]]
     - ["your", 19]
     - ["holy", [15, absorbed], [17, attributive], 18]
     - ["name,", 16]
@@ -683,7 +686,8 @@
   status: draft
   literal:
     - ["Blessed", 1]
-    - ["the Lord God", 2, 3, 4]
+    - ["[is]"]
+    - ["the lord God", 2, 3, 4]
     - ["of Israel", 5]
     - ["from", 6]
     - ["the age", 7, 8]

@@ -68,6 +68,7 @@
     - ["Belseia,", [2, name, "Βελσειά"]]
     - ["Samaia,", [3, shemaiah, "Σαμαιά"]]
     - ["these", 4]
+    - ["[are]"]
     - ["priests;", 5]
 
 - verse: 9
@@ -271,7 +272,7 @@
     - ["and", 29]
     - ["to guard", 30]
     - ["and", 31]
-    - ["to make", 32]
+    - ["to do", [32, do]]
     - ["all", 33]
     - ["our", 36]
     - ["commandments", [34, absorbed], 35]
@@ -333,7 +334,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["we will make", 2]
+    - ["we will do", [2, do]]
     - ["upon", 3]
     - ["us", 4]
     - ["commandments,", 5]

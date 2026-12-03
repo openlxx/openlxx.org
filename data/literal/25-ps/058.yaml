@@ -20,8 +20,9 @@
     - ["guarded", 14]
     - ["his", 17]
     - ["house", [15, absorbed], 16]
-    - ["of putting to death", [18, infinitive], 19]
-    - ["him.", 20]
+    - ["to put", [18, infinitive], 19]
+    - ["him", 20]
+    - ["to death.", {cont: 19}]
 
 - verse: 2
   status: draft
@@ -64,17 +65,17 @@
     - ["they hunted", [3, hunt, "θηρεύω"]]
     - ["my", 6]
     - ["soul,", [4, absorbed], 5]
-    - ["they laid on", 7]
+    - ["powerful", [10, powerful, "κραταιός"]]
+    - ["laid on", 7]
     - ["upon", 8]
-    - ["me", 9]
-    - ["powerful;", [10, powerful, "κραταιός"]]
+    - ["me;", 9]
     - ["nor", 11]
     - ["my", 14]
     - ["lawlessness", [12, absorbed], 13]
     - ["nor", 15]
     - ["my", 18]
     - ["sin,", [16, absorbed], 17]
-    - ["Lord.", 19]
+    - ["lord.", 19]
 
 - verse: 5
   status: draft
@@ -96,7 +97,7 @@
   literal:
     - ["and", 1]
     - ["you,", 2]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["the God", 4, 5]
     - ["of the powers,", 6, 7]
     - ["God", [8, unrendered], 9]
@@ -147,7 +148,7 @@
   literal:
     - ["And", 1]
     - ["you,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["you will ridicule", [4, ridicule, "ἐκγελάω"]]
     - ["them,", 5]
     - ["you will set at naught", [6, set-at-naught, "ἐξουδενόω"]]
@@ -206,7 +207,7 @@
     - ["down,", {cont: 17}]
     - ["my", 21]
     - ["protector", [19, absorbed], [20, protector, "ὑπερασπιστής"]]
-    - ["Lord.", 22]
+    - ["lord.", 22]
 
 - verse: 13
   status: draft
@@ -302,8 +303,8 @@
   literal:
     - ["My", 2]
     - ["helper,", 1]
-    - ["to you", 3]
-    - ["I will sing praise,", [4, sing-praise]]
+    - ["I will sing praise", [4, sing-praise]]
+    - ["to you,", 3]
     - ["my", 7]
     - ["God;", [5, absorbed], 6]
     - ["because", [8, because]]

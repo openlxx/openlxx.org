@@ -21,7 +21,7 @@
     - ["voice", 1]
     - ["to", [3, to]]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["I shouted,", 5]
     - ["and", 6]
     - ["my", 9]
@@ -85,8 +85,8 @@
     - ["ancient", [3, ancient, "ἀρχαῖος"]]
     - ["days,", 2]
     - ["and", 4]
-    - ["years", 5]
     - ["everlasting", 6]
+    - ["years", 5]
 
 - verse: 7
   status: draft
@@ -109,7 +109,7 @@
   literal:
     - ["Will", [1, question], [5, thrust-away, "ἀπωθέω"]]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["thrust away", {cont: 5}]
     - ["into", 2]
     - ["the ages,", 3, 4]
@@ -164,8 +164,8 @@
   literal:
     - ["I remembered", 1]
     - ["the works", 2, 3]
-    - ["of [the] Lord,", 4]
-    - ["that", 5]
+    - ["of [the] lord,", 4]
+    - ["because", [5, because]]
     - ["I will remember", 6]
     - ["from", 7]
     - ["the beginning", 8, 9]
@@ -212,7 +212,7 @@
     - ["are", 2]
     - ["our", 5]
     - ["God", [3, absorbed], 4]
-    - ["making", [6, attributive], 7]
+    - ["doing", [6, attributive], [7, do]]
     - ["marvelous", 8]
     - ["[things],"]
     - ["you made known", 9]

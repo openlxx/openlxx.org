@@ -17,8 +17,8 @@
   status: draft
   literal:
     - ["before", 1]
-    - ["your", [2, infinitive], 4]
-    - ["coming to be", 3]
+    - ["your", 4]
+    - ["coming to be", [2, infinitive], 3]
     - ["as", 5]
     - ["flower", 6]
     - ["going past,", [7, go-past, "παραπορεύομαι"]]
@@ -27,20 +27,20 @@
     - ["upon", 11]
     - ["you", 12]
     - ["wrath", 13]
-    - ["of [the] Lord,", 14]
+    - ["of [the] lord,", 14]
     - ["before", 15]
     - ["coming over", [16, infinitive], [17, come-over, "ἐπέρχομαι"]]
     - ["upon", 18]
     - ["you", 19]
     - ["day", 20]
     - ["of fury", 21]
-    - ["of [the] Lord.", 22]
+    - ["of [the] lord.", 22]
 
 - verse: 3
   status: draft
   literal:
     - ["Seek", [1, seek, "ζητέω"]]
-    - ["the Lord,", 2, 3]
+    - ["the lord,", 2, 3]
     - ["all", 4]
     - ["low", [5, low, "ταπεινός"]]
     - ["of earth;", 6]
@@ -57,15 +57,15 @@
     - ["in", 17]
     - ["day", 18]
     - ["of wrath", 19]
-    - ["of [the] Lord.", 20]
+    - ["of [the] lord.", 20]
 
 - verse: 4
   status: draft
   literal:
     - ["Since", 1]
     - ["Gaza", [2, name, "Γάζα"]]
-    - ["plundered", [3, plunder, "διαρπάζω"]]
-    - ["will be,", 4]
+    - ["will be", 4]
+    - ["plundered,", [3, plunder, "διαρπάζω"]]
     - ["and", 5]
     - ["Askalon", [6, name, "Ἀσκάλων"]]
     - ["into", 7]
@@ -88,7 +88,7 @@
     - ["sojourners", 8]
     - ["of Kretes;", [9, name, "Κρής"]]
     - ["word", 10]
-    - ["of [the] Lord", 11]
+    - ["of [the] lord", 11]
     - ["[is]"]
     - ["upon", 12]
     - ["you", 13]
@@ -136,7 +136,7 @@
     - ["of sons", 22]
     - ["of Ioudas,", 23]
     - ["because", [24, because]]
-    - ["the Lord their God", 27, 28, 29, 30]
+    - ["the lord their God", 27, 28, 29, 30]
     - ["has visited", [25, visit, "ἐπισκέπτομαι"]]
     - ["them,", 26]
     - ["and", 31]
@@ -173,7 +173,7 @@
     - ["I", 4]
     - ["live,", 3]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["of the powers", 7, 8]
     - ["God", [9, unrendered], 10]
     - ["of Israel", 11]
@@ -225,13 +225,13 @@
     - ["and", 9]
     - ["were magnified", [10, magnify, "μεγαλύνω"]]
     - ["upon", 11]
-    - ["the Lord the Almighty.", 12, 13, 14, [15, almighty, "παντοκράτωρ"]]
+    - ["the lord the Almighty.", 12, 13, 14, [15, almighty, "παντοκράτωρ"]]
 
 - verse: 11
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["will be manifested", [1, manifest, "ἐπιφαίνω"]]
     - ["upon", 3]
     - ["them,", 4]
@@ -324,7 +324,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["city", [2, absorbed], 3]
+    - ["[is]"]
+    - ["the city", 2, 3]
     - ["the scorner,", 4, [5, scorner, "φαυλίστρια"]]
     - ["residing", [6, attributive], [7, reside, "κατοικέω"]]
     - ["upon", 8]

@@ -50,7 +50,7 @@
     - ["darkness,", 5]
     - ["and", 6]
     - ["may", 8]
-    - ["the Lord", 10, 11]
+    - ["the lord", 10, 11]
     - ["not look into", 7, {cont: 8}]
     - ["it", 9]
     - ["from above,", 12]
@@ -229,7 +229,7 @@
     - ["with", 2]
     - ["rulers,", 3]
     - ["of whom", 4]
-    - ["many", 5]
+    - ["much", 5]
     - ["[is]"]
     - ["the gold,", 6, 7]
     - ["who", 8]
@@ -264,8 +264,8 @@
     - ["fury", 4]
     - ["of wrath,", 5]
     - ["there", 6]
-    - ["they reposed", [7, repose, "ἀναπαύω"]]
     - ["exhausted", [8, exhausted, "κατάκοπος"]]
+    - ["reposed", [7, repose, "ἀναπαύω"]]
     - ["to the body;", 9, 10]
 
 - verse: 18
@@ -290,7 +290,7 @@
     - ["attendant", 7]
     - ["having been afraid of", [8, be-afraid-of, "δείδω"]]
     - ["his", 11]
-    - ["lord.", [9, absorbed], [10, master]]
+    - ["lord.", [9, absorbed], 10]
 
 - verse: 20
   status: draft
@@ -323,8 +323,8 @@
   status: draft
   literal:
     - ["but", 2]
-    - ["elated", [1, elated, "περιχαρής"]]
     - ["they came to be", 3]
+    - ["elated", [1, elated, "περιχαρής"]]
     - ["if", [4, if]]
     - ["they hit upon.", [5, hit-upon, "κατατυγχάνω"]]
 
@@ -354,7 +354,7 @@
     - ["I", 10]
     - ["shed tears", [8, shed-tears, "δακρύω"]]
     - ["being restrained", [11, restrain, "συνέχω"]]
-    - ["to fear.", 12]
+    - ["with fear.", 12]
 
 - verse: 25
   status: draft

@@ -9,7 +9,7 @@
   literal:
     - ["Hallelouia.", 1]
     - ["Sing", [2, sing, "ᾄδω"]]
-    - ["to the Lord", 3, 4]
+    - ["to the lord", 3, 4]
     - ["new", 6]
     - ["chant,", [5, chant, "ᾆσμα"]]
     - ["his/its", 9]
@@ -56,7 +56,7 @@
   literal:
     - ["Because", [1, because]]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["is pleased", 2]
     - ["in", 4]
     - ["his", 6]
@@ -85,6 +85,7 @@
   literal:
     - ["The exaltations", 1, [2, exaltation, "ὕψωσις"]]
     - ["of God", [3, unrendered], 4]
+    - ["[are]"]
     - ["in", 5]
     - ["their", 7]
     - ["gullet,", [6, gullet, "λάρυγξ"]]
@@ -124,7 +125,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["to make", [1, infinitive], 2]
+    - ["to do", [1, infinitive], [2, do]]
     - ["in", 3]
     - ["them", 4]
     - ["written-in", [6, written-in, "ἔγγραπτος"]]

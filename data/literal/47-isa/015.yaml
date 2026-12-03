@@ -9,14 +9,14 @@
   literal:
     - ["The utterance", 1, 2]
     - ["against", [3, attributive], [4, against]]
-    - ["Moabitis.", [5, unrendered], [6, name, "Μωαβῖτις"]]
+    - ["the Moabitis.", 5, [6, name, "Μωαβῖτις"]]
     - ["Of night", 7]
-    - ["Moabitis", [9, unrendered], [10, name, "Μωαβῖτις"]]
+    - ["the Moabitis", 9, [10, name, "Μωαβῖτις"]]
     - ["will perish,", [8, perish]]
     - ["for", 12]
     - ["of night", 11]
     - ["the wall", 14, 15]
-    - ["of Moabitis", [16, unrendered], [17, name, "Μωαβῖτις"]]
+    - ["of the Moabitis", 16, [17, name, "Μωαβῖτις"]]
     - ["will perish.", [13, perish]]
 
 - verse: 2
@@ -38,7 +38,7 @@
     - ["to weep,", 14]
     - ["upon", 15]
     - ["Nabau", [16, name, "Ναβαύ"]]
-    - ["of Moabitis.", [17, unrendered], [18, name, "Μωαβῖτις"]]
+    - ["of Moabitis.", [17, unrendered], [18, land, "Μωαβῖτις"]]
     - ["Howl,", [19, howl, "ὀλολύζω"]]
     - ["upon", 20]
     - ["every", [21, every]]
@@ -96,7 +96,7 @@
   status: draft
   literal:
     - ["The heart", 1, 2]
-    - ["of Moabitis", [3, unrendered], [4, name, "Μωαβῖτις"]]
+    - ["of the Moabitis", 3, [4, name, "Μωαβῖτις"]]
     - ["cries out", [5, cry-out, "βοάω"]]
     - ["in", 6]
     - ["her", 7]
@@ -126,8 +126,8 @@
   literal:
     - ["the water", 1, 2]
     - ["of Nemereim", [3, unrendered], [4, name, "Νεμηρείμ"]]
-    - ["wilderness", 5]
-    - ["will be,", 6]
+    - ["will be", 6]
+    - ["wilderness,", 5]
     - ["and", 7]
     - ["her", 10]
     - ["grass", [8, absorbed], 9]
@@ -160,7 +160,7 @@
     - ["the cry", 3, [4, cry, "βοή"]]
     - ["joined", [1, join, "συνάπτω"]]
     - ["the border", 5, [6, border, "ὅριον"]]
-    - ["of Moabitis", [7, unrendered], [8, name, "Μωαβῖτις"]]
+    - ["of the Moabitis", 7, [8, name, "Μωαβῖτις"]]
     - ["of Agaleim,", [9, unrendered], [10, name, "Ἀγαλείμ"]]
     - ["and", 11]
     - ["her", 13]

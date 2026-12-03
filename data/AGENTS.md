@@ -90,7 +90,7 @@ notes cite beads from the project's first home, jamesaorson/ursinia
    stays under one lemma (Ἰερειχώ under Ἰεριχώ). `make gsb/lint` checks every
    name gloss against the scheme; a sense rendered by hand is listed, with
    its reason, in `data/name-exceptions.tsv`. θεός "God", κύριος
-   "Lord" and the other lowercase lemmas are translated, not transliterated.
+   "lord" and the other lowercase lemmas are translated, not transliterated.
 9. **Two English layers per verse:**
    - `literal` (hyper-literal), done first:
      - English word order changed only as far as grammar requires.
@@ -173,13 +173,34 @@ notes cite beads from the project's first home, jamesaorson/ursinia
       (form row, gloss field, override, rule), never as hand-edited output.
     - Supplied articles and linking verbs: left out by default. Add a
       bracketed "[a]", "[the]", "[is]" by override only where a verse is
-      unreadable without it.
+      unreadable without it. **Changed (owner, 2026-12-02, #72 Q7: "supply
+      it"):** the generator itself may supply, always in brackets, a linking
+      verb "[am]"/"[is]"/"[are]"/"[was]"/"[were]" in a clause the Greek
+      leaves verbless (ἐγὼ Κύριος "I [am] [the] lord", τίς/ποῦ questions,
+      nominal sentences such as ὁ κύριος δίκαιος "the lord [is]
+      righteous"), "[there]" for an existential εἰμί (οὐκ ἦν βασιλεύς
+      "[there] was not king"), and "[ones]"/"[things]"/"[places]" after an
+      article with an adverb of place (τὰ ὀπίσω "the [things] behind") or
+      τὰ ὑψηλά ("the high [places]"). Conservatively: only where the Greek
+      clause is clearly verbless and the English does not read without the
+      word. Articles are still not supplied by rule (beyond `[the]` before
+      anarthrous κύριος). The rules are in `data/literal/README.md`
+      ("Supplied words"); an override still adds a word the rules miss.
     - A third-person singular verb whose subject the Greek does not state is
       rendered so the ambiguity shows ("he/she/it"), not resolved to "he",
       "she" or "it" from a nearby noun. Gender is given only when a word in
       the Greek gives it (an expressed subject, an agreeing participle,
       adjective or pronoun).
     - The relative pronoun is "who"/"whom" for persons, "which" otherwise.
+    - **κύριος is always "lord"** (owner, 2026-12-02, #130): "just make
+      them ALWAYS 'lord', and context will clarify". Every κύριος, God or a
+      human lord, in any case or number, with or without the article and
+      whatever Swete's capital, has the one lower-case gloss "lord"
+      ("lords"); never "Lord", and no separate sense for a human master.
+      The article follows the Greek (ὁ κύριος "the lord", anarthrous
+      "[the] lord", vocative "lord"); it is capitalized only where any word
+      is, at the start of a sentence or of direct speech. Rules in
+      `data/literal/README.md` "κύριος".
     - The generated text in `data/literal/` is the literal layer for every
       book, Genesis 1-3 included; the hand drafts in `data/translation/` keep
       their notes and readable text.

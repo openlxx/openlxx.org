@@ -114,7 +114,7 @@
     - ["and", 20]
     - ["discipline", 21]
     - ["ungodly", 22]
-    - ["they will scorn.", [23, scorn, "ἐξουθενέω"]]
+    - ["will scorn.", [23, scorn, "ἐξουθενέω"]]
 
 - verse: 8
   status: draft
@@ -150,10 +150,10 @@
   status: draft
   literal:
     - ["Son,", 1]
-    - ["let not", 2]
+    - ["let not", 2, [4, lead-astray, "πλανάω"]]
     - ["ungodly", 6]
     - ["men", 5]
-    - ["lead astray", [4, lead-astray, "πλανάω"]]
+    - ["lead astray", {cont: 4}]
     - ["you,", 3]
     - ["nor", 7]
     - ["wish", [8, wish, "βούλομαι"]]
@@ -203,8 +203,8 @@
     - ["let us overtake,", [6, overtake, "καταλαμβάνω"]]
     - ["but", 8]
     - ["let us fill", [7, fill, "πίμπλημι"]]
-    - ["houses", 9]
     - ["our", [10, our, "ἡμέτερος"]]
+    - ["houses", 9]
     - ["of spoils;", [11, spoil, "σκῦλον"]]
 
 - verse: 14
@@ -326,7 +326,7 @@
     - ["ever", 2]
     - ["time", 3]
     - ["guileless", [4, guileless, "ἄκακος"]]
-    - ["they hold to", [5, hold-to, "ἔχω"]]
+    - ["hold to", [5, hold-to, "ἔχω"]]
     - ["the righteousness,", 6, 7]
     - ["they will not be ashamed;", 8, [9, ashamed, "αἰσχύνω"]]
     - ["but", 11]
@@ -440,9 +440,9 @@
     - ["I", 6]
     - ["will not hearken", 8, [9, hearken, "εἰσακούω"]]
     - ["to you;", 10]
-    - ["they will seek", 11]
-    - ["me", 12]
-    - ["bad,", 13]
+    - ["bad", 13]
+    - ["will seek", 11]
+    - ["me,", 12]
     - ["and", 14]
     - ["will not find.", 15, 16]
 
@@ -454,7 +454,7 @@
     - ["wisdom,", 3]
     - ["but", 5]
     - ["the word", 4, 6]
-    - ["of the Lord", 7, 8]
+    - ["of the lord", 7, 8]
     - ["they did not prefer,", 9, [10, prefer, "προαιρέω"]]
 
 - verse: 30

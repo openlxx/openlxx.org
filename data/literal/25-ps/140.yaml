@@ -20,8 +20,8 @@
     - ["of my", 15]
     - ["supplication", [13, absorbed], 14]
     - ["in", 16]
-    - ["my", [17, infinitive], 19]
-    - ["shouting", [18, shout, "κράζω"]]
+    - ["my", 19]
+    - ["shouting", [17, infinitive], [18, shout, "κράζω"]]
     - ["to", [20, to]]
     - ["you.", 21]
 
@@ -46,7 +46,7 @@
   status: draft
   literal:
     - ["Put,", [1, put, "τίθημι"]]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["custody", 3]
     - ["with my", 6]
     - ["mouth,", [4, absorbed], 5]
@@ -66,7 +66,7 @@
     - ["into", 6]
     - ["words", 7]
     - ["of malice,", 8]
-    - ["of making pretext", [9, infinitive], [10, make-pretext, "προφασίζομαι"]]
+    - ["to make pretext", [9, infinitive], [10, make-pretext, "προφασίζομαι"]]
     - ["pretexts", [11, pretext, "πρόφασις"]]
     - ["in", 12]
     - ["sins,", 13]
@@ -83,7 +83,8 @@
 - verse: 5
   status: draft
   literal:
-    - ["Righteous [one]", 3]
+    - ["Righteous", 3]
+    - ["[one]"]
     - ["will discipline", [1, discipline, "παιδεύω"]]
     - ["me", 2]
     - ["in", 4]
@@ -98,7 +99,7 @@
     - ["make sleek", {cont: 13}]
     - ["my", 16]
     - ["head;", [14, absorbed], 15]
-    - ["that", 17]
+    - ["because", [17, because]]
     - ["further", 18]
     - ["and", 19]
     - ["further", 20]
@@ -143,8 +144,8 @@
     - ["Because", [1, because]]
     - ["to", [2, to]]
     - ["you,", 3]
-    - ["Lord", 4]
-    - ["Lord,", 5]
+    - ["lord", 4]
+    - ["lord,", 5]
     - ["my", 8]
     - ["eyes,", [6, absorbed], 7]
     - ["upon", 9]
@@ -167,22 +168,22 @@
     - ["and", 8]
     - ["from", 9]
     - ["snares", 10]
-    - ["of the [ones] working", 11, [12, work, "ἐργάζομαι"]]
+    - ["working", [11, attributive], [12, work, "ἐργάζομαι"]]
     - ["the lawlessness.", 13, 14]
 
 - verse: 10
   status: draft
   literal:
-    - ["They will fall", 1]
+    - ["Sinful", 5]
+    - ["will fall", 1]
     - ["in", 2]
     - ["his/its", 4]
-    - ["casting net", [3, casting-net, "ἀμφίβληστρον"]]
-    - ["sinful;", 5]
+    - ["casting net;", [3, casting-net, "ἀμφίβληστρον"]]
     - ["according to", 6]
     - ["alone", 7]
     - ["I", 9]
     - ["am", 8]
     - ["until", 10]
-    - ["where", [11, where, "οὗ"]]
+    - ["which", 11]
     - ["ever", 12]
     - ["I pass by.", [13, pass-by, "παρέρχομαι"]]

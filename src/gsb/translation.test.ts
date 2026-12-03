@@ -286,6 +286,44 @@ describe("checkChapter", () => {
     expectProblem("holds none of its glosses", draft(swap(5, ["start", 4])));
   });
 
+  it("finds a multi-word gloss past a negation or a question's subject pronoun (#72 round 9)", () => {
+    // ἀρχή glossed "in beginning": "in not beginning" and "in you beginning" hold it
+    const two = parseGlosses(
+      glossEntries.map((f) =>
+        f.lemma === "ἀρχή"
+          ? glossesFrom(
+              `- {lemma: "ἀρχή", senses: [{sense: beginning, gloss: ["in beginning"], why: "w"}]}`
+            )[0]
+          : f
+      )
+    );
+    const with4 = (text: string) =>
+      draft([...goodLiteral.slice(0, 3), [text, 3, 4], ...goodLiteral.slice(6)]);
+    expect(check(verse(with4("in not [the] beginning")), two).errors).toEqual([]);
+    expect(check(verse(with4("in you [the] beginning")), two).errors).toEqual([]);
+    expect(check(verse(with4("in such [the] beginning")), two).errors.join("\n")).toContain(
+      "holds none of its glosses"
+    );
+  });
+
+  it("finds a gloss whose last preposition was dropped for want of an object (#72 round 12)", () => {
+    const on = parseGlosses(
+      glossEntries.map((f) =>
+        f.lemma === "ἀρχή"
+          ? glossesFrom(
+              `- {lemma: "ἀρχή", senses: [{sense: beginning, gloss: ["have beginning on"], why: "w"}]}`
+            )[0]
+          : f
+      )
+    );
+    const with4 = (text: string) =>
+      draft([...goodLiteral.slice(0, 3), [text, 3, 4], ...goodLiteral.slice(6)]);
+    expect(check(verse(with4("in will not have [the] beginning")), on).errors).toEqual([]);
+    expect(check(verse(with4("in will not have [the] end")), on).errors.join("\n")).toContain(
+      "holds none of its glosses"
+    );
+  });
+
   const splitLiteral: Seg[] = [
     ["This", 1],
     ["[one]"],
@@ -664,6 +702,35 @@ describe("checkNames", () => {
     ).toMatch(/plural "Chananaioss" should be "Chananaioi" or "Chananaios"/);
     expect(checkNames([entry("Χαναναῖος", ["Chananaios", "Canaanites"])], [])[0]).toMatch(
       /gloss "Canaanites" is not a form of "Chananaios"/
+    );
+  });
+
+  it("keeps a name's marks on names and a title's on common nouns", () => {
+    const sense = (lemma: string, gloss: string, marks: object) => ({
+      lemma,
+      senses: [{ sense: "name", gloss: [gloss], why: "", ...marks }],
+    });
+    expect(
+      checkNames(
+        [
+          sense("Ἐσθήρ", "Esther", { female: true }),
+          sense("βασιλεύς", "king", { apposition: "person" }),
+        ],
+        []
+      )
+    ).toEqual([]);
+    expect(checkNames([sense("βασίλισσα", "queen", { female: true })], [])[0]).toMatch(
+      /female marks a name/
+    );
+    expect(checkNames([sense("Σαλωμών", "Salomon", { apposition: "person" })], [])[0]).toMatch(
+      /apposition marks a title/
+    );
+    expect(checkNames([sense("Γάζα", "Gaza", { place: true })], [])).toEqual([]);
+    expect(checkNames([sense("πόλις", "city", { place: true })], [])[0]).toMatch(
+      /place marks a name/
+    );
+    expect(checkNames([sense("Θαμάρ", "Thamar", { place: true, female: true })], [])[0]).toMatch(
+      /place and female contradict/
     );
   });
 

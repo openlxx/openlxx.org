@@ -8,7 +8,8 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["disciplines", [2, absorbed], [3, discipline, "παιδεία"]]
+    - ["[are]"]
+    - ["the disciplines", 2, [3, discipline, "παιδεία"]]
     - ["of Salomon", [4, name, "Σαλωμών"]]
     - ["the indiscriminate,", 5, [6, indiscriminate, "ἀδιάκριτος"]]
     - ["which", 7]
@@ -130,7 +131,7 @@
   literal:
     - ["Retreat", [1, retreat, "ἀναχωρέω"]]
     - ["into", 2]
-    - ["the behind,", 3, 4]
+    - ["the [things] behind,", 3, 4]
     - ["do not despise,", 5, [6, despise, "καταφρονέω"]]
 
 - verse: 10
@@ -362,7 +363,7 @@
   literal:
     - ["for", 2]
     - ["this", 1]
-    - ["making", 3]
+    - ["doing", [3, do]]
     - ["coals", [4, coal]]
     - ["of fire", 5]
     - ["you will pile up", 6]
@@ -370,7 +371,7 @@
     - ["his/its", 10]
     - ["head,", [8, absorbed], 9]
     - ["but", 12]
-    - ["the Lord", 11, 13]
+    - ["the lord", 11, 13]
     - ["will pay back", [14, pay-back, "ἀνταποδίδωμι"]]
     - ["to you", 15]
     - ["good.", 16]
@@ -443,7 +444,7 @@
   status: draft
   literal:
     - ["To eat", 1]
-    - ["many", 3]
+    - ["much", 3]
     - ["honey", 2]
     - ["[is]"]
     - ["not", 4]

@@ -81,8 +81,8 @@
     - ["paternal", [12, absorbed], [14, attributive], [15, paternal, "πατρικός"]]
     - ["house,", 13]
     - ["because", [17, because]]
-    - ["mighty", 18]
-    - ["they were.", 19]
+    - ["they were", 19]
+    - ["mighty.", 18]
 
 - verse: 7
   status: draft
@@ -120,7 +120,7 @@
     - ["and", 11]
     - ["their", 13]
     - ["sons", 12]
-    - ["making", 14]
+    - ["doing", [14, do]]
     - ["mightily", [15, mightily, "δυνατῶς"]]
     - ["in", 16]
     - ["the labor,", 17, [18, labor, "ἐργασία"]]
@@ -153,7 +153,7 @@
     - ["sons", 7]
     - ["guarding", 8]
     - ["the rule,", 9, [10, rule]]
-    - ["that", 11]
+    - ["because", [11, because]]
     - ["he was not", 12, 13]
     - ["firstborn;", 14]
     - ["and", 15]
@@ -194,7 +194,7 @@
     - ["to minister", [15, minister, "λειτουργέω"]]
     - ["in", 16]
     - ["house", 17]
-    - ["of [the] Lord.", 18]
+    - ["of [the] lord.", 18]
 
 - verse: 13
   status: draft
@@ -308,8 +308,8 @@
     - ["to the south", 29, [30, south, "νότος"]]
     - ["four,", 31]
     - ["and", 32]
-    - ["esephin", [33, esephin, "ἐσεφείν"]]
     - ["two", 34]
+    - ["esephin", [33, esephin, "ἐσεφείν"]]
     - ["into", 35]
     - ["taking over,", [36, take-over, "διαδέχομαι"]]
     - ["and", 37]
@@ -326,7 +326,8 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["distributions", [2, absorbed], 3]
+    - ["[are]"]
+    - ["the distributions", 2, 3]
     - ["of the gatekeepers", 4, [5, gatekeeper, "πυλωρός"]]
     - ["to the sons", 6, 7]
     - ["of Kaath", [8, name, "Καάθ"]]
@@ -343,7 +344,7 @@
     - ["upon", 6]
     - ["the treasures", 7, 8]
     - ["of house", 9]
-    - ["of [the] Lord", 10]
+    - ["of [the] lord", 10]
     - ["and", 11]
     - ["upon", 12]
     - ["the treasures", 13, 14]
@@ -380,7 +381,7 @@
     - ["upon", 8]
     - ["the treasures", 9, 10]
     - ["of house", 11]
-    - ["of [the] Lord.", 12]
+    - ["of [the] lord.", 12]
 
 - verse: 23
   status: draft
@@ -408,7 +409,7 @@
     - ["And", 1]
     - ["to his", 4]
     - ["brother", [2, absorbed], 3]
-    - ["to Eliezer", [5, unrendered], 6]
+    - ["Eliezer", [5, unrendered], 6]
     - ["Rhabias", [7, name, "Ῥαβίας"]]
     - ["son", 8]
     - ["and", 9]
@@ -506,7 +507,7 @@
     - ["outside", [8, attributive], 9]
     - ["upon", 10]
     - ["Israel", [11, unrendered], 12]
-    - ["of serving as scribe", [13, infinitive], [14, serve-as-scribe, "γραμματεύω"]]
+    - ["to serve as scribe", [13, infinitive], [14, serve-as-scribe, "γραμματεύω"]]
     - ["and", 15]
     - ["to judge between.", 16]
 
@@ -532,7 +533,7 @@
     - ["into", 23]
     - ["every", [24, every]]
     - ["ministry", [25, ministry, "λειτουργία"]]
-    - ["of [the] Lord", 26]
+    - ["of [the] lord", 26]
     - ["and", 27]
     - ["labor", 28]
     - ["of the king.", 29, 30]
@@ -593,7 +594,7 @@
     - ["into", 28]
     - ["every", [29, every]]
     - ["ordinance", [30, ordinance, "πρόσταγμα"]]
-    - ["of [the] Lord", 31]
+    - ["of [the] lord", 31]
     - ["and", 32]
     - ["word", 33]
     - ["of king.", 34]

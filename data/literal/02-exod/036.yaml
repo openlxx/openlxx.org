@@ -34,7 +34,7 @@
     - ["all", 28]
     - ["as many as", 29]
     - ["[the]"]
-    - ["Lord", 31]
+    - ["lord", 31]
     - ["directed.", 30]
 
 - verse: 2
@@ -84,7 +84,7 @@
     - ["all", 14]
     - ["the works", 15, 16]
     - ["of the holy", 17, 18]
-    - ["to make", 19]
+    - ["to do", [19, do]]
     - ["them;", 20]
     - ["and", 21]
     - ["they", 22]
@@ -102,7 +102,7 @@
     - ["And", 1]
     - ["all", 3]
     - ["the wise", 4, 5]
-    - ["making", [6, attributive], 7]
+    - ["doing", [6, attributive], [7, do]]
     - ["the works", 8, 9]
     - ["of the holy", 10, 11]
     - ["were arriving,", 2]
@@ -129,9 +129,9 @@
     - ["the works", 11, 12]
     - ["as many as", 13]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["directed", 14]
-    - ["to make.", 16]
+    - ["to do.", [16, do]]
 
 - verse: 6
   status: draft
@@ -175,7 +175,7 @@
     - ["And", 13]
     - ["every", [15, every]]
     - ["wise", 16]
-    - ["made", 14]
+    - ["did", [14, do]]
     - ["in", 17]
     - ["the [ones] working", 18, [19, work, "ἐργάζομαι"]]
 
@@ -271,8 +271,8 @@
     - ["and", 18]
     - ["twisted", [20, twist, "κλώθω"]]
     - ["fine linen,", 19]
-    - ["work", 21]
     - ["woven", [22, woven, "ὑφαντός"]]
+    - ["work", 21]
     - ["of the cheroubeim,", 23, [24, cheroubeim, "Χερούβ"]]
 
 - verse: 38

@@ -7,8 +7,8 @@
 - verse: 1
   status: draft
   literal:
-    - ["Open", [1, open, "διανοίγω"]]
-    - ["Libanos", [2, unrendered], [3, name, "Λίβανος"]]
+    - ["Open,", [1, open, "διανοίγω"]]
+    - ["Libanos,", [2, unrendered], [3, name, "Λίβανος"]]
     - ["your", 6]
     - ["doors,", [4, absorbed], 5]
     - ["and", 7]
@@ -43,15 +43,15 @@
   status: draft
   literal:
     - ["Voice", 1]
-    - ["of shepherds", 3]
-    - ["wailing,", [2, wail, "θρηνέω"]]
+    - ["of wailing", [2, wail, "θρηνέω"]]
+    - ["shepherds,", 3]
     - ["because", [4, because]]
     - ["their", 8]
     - ["majesty", [6, absorbed], [7, majesty, "μεγαλωσύνη"]]
     - ["has been miserable;", [5, be-miserable, "ταλαιπωρέω"]]
     - ["voice", 9]
-    - ["of lions", 11]
-    - ["roaring,", [10, roar, "ὠρύομαι"]]
+    - ["of roaring", [10, roar, "ὠρύομαι"]]
+    - ["lions,", 11]
     - ["because", [12, because]]
     - ["the snorting", 14, [15, snorting, "φρύαγμα"]]
     - ["of Iordanes", [16, unrendered], 17]
@@ -61,7 +61,7 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["[the] Lord Almighty", 3, 4]
+    - ["[the] lord Almighty", 3, 4]
     - ["says,", 2]
     - ["Tend", [5, tend, "ποιμαίνω"]]
     - ["the sheep", 6, 7]
@@ -80,8 +80,9 @@
     - ["them", 11]
     - ["were saying,", 12]
     - ["Blessed", 13]
+    - ["[is]"]
     - ["[the]"]
-    - ["Lord,", 14]
+    - ["lord,", 14]
     - ["and", 15]
     - ["we have grown rich;", [16, grow-rich, "πλουτέω"]]
     - ["and", 17]
@@ -103,7 +104,7 @@
     - ["the [ones] residing", 7, 8]
     - ["the earth,", 9, 10]
     - ["[the]"]
-    - ["Lord", 12]
+    - ["lord", 12]
     - ["says;", 11]
     - ["and", 13]
     - ["behold", [14, behold]]
@@ -238,7 +239,7 @@
     - ["since", 16]
     - ["he/she/it is", 19]
     - ["word", 17]
-    - ["of [the] Lord.", 18]
+    - ["of [the] lord.", 18]
 
 - verse: 12
   status: draft
@@ -269,7 +270,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["me,", 5]
@@ -298,7 +299,7 @@
     - ["in", {cont: 27}]
     - ["into", 29]
     - ["the house", 30, 31]
-    - ["of [the] Lord", 32]
+    - ["of [the] lord", 32]
     - ["into", 33]
     - ["the crucible.", 34, [35, crucible, "χωνευτήριον"]]
 
@@ -323,15 +324,15 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["me,", 5]
     - ["Further", 6]
     - ["take", 7]
     - ["to yourself", 8]
-    - ["gears", 9]
     - ["shepherd's", [10, shepherds, "ποιμενικός"]]
+    - ["gears", 9]
     - ["of inexperienced", [12, inexperienced, "ἄπειρος"]]
     - ["shepherd.", [11, shepherd, "ποιμήν"]]
 

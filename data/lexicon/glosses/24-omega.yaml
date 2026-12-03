@@ -40,8 +40,9 @@
 - lemma: "Ὠβήδ"
   senses:
     - sense: name
+      person: true
       gloss: ["Obed"]
-      why: "Greek Ὠβήδ (Ruth 4:17), transliterated by the #182 scheme: Obed."
+      why: "Greek Ὠβήδ (Ruth 4:17), transliterated by the #182 scheme: Obed. One person in the Greek: καὶ Ὠβὴδ ἐγέννησεν τὸν (Ruth 4:22)."
 
 - lemma: "Ὠβήθ"
   senses:
@@ -59,8 +60,9 @@
 - lemma: "Ὤγ"
   senses:
     - sense: name
+      person: true
       gloss: ["Og"]
-      why: "Greek Ὤγ (Numbers 21:33), transliterated by the #182 scheme: Og."
+      why: "Greek Ὤγ (Numbers 21:33), transliterated by the #182 scheme: Og. A person: Ὢγ βασιλεὺς τῆς Βασάν (Numbers 21:33)."
 
 - lemma: "Ὥδ"
   senses:
@@ -240,8 +242,9 @@
 - lemma: "Ὤν"
   senses:
     - sense: name
+      place: true
       gloss: ["On"]
-      why: "Greek Ὤν (Genesis 41:48), transliterated by the #182 scheme: On."
+      why: "Greek Ὤν (Genesis 41:48), transliterated by the #182 scheme: On. A place in the Greek: ἐκ πεδίου Ὤν καὶ κατακόψω (Amos 1:5)."
 
 - lemma: "Ὠνάν"
   senses:
@@ -292,23 +295,27 @@
 - lemma: "Ὤξ"
   senses:
     - sense: name
+      person: true
       gloss: ["Ox"]
-      why: "Greek Ὤξ (Genesis 22:21), transliterated by the #182 scheme: Ox."
+      why: "Greek Ὤξ (Genesis 22:21), transliterated by the #182 scheme: Ox. One person in the Greek: τὸν Ὢξ πρωτότοκον καὶ (Genesis 22:21)."
 
 - lemma: "Ὤρ"
   senses:
     - sense: name
+      person: true
       gloss: ["Or"]
-      why: "Greek Ὤρ (Exodus 17:10), transliterated by the #182 scheme: Or."
+      why: "Greek Ὤρ (Exodus 17:10), transliterated by the #182 scheme: Or. One person in the Greek: καὶ Ὣρ ἐγέννησεν τὸν (1 Chronicles 2:20)."
     - sense: hor
+      place: true
       gloss: ["Or"]
-      why: "Greek Ὤρ (Numbers 20:22), transliterated by the #182 scheme: Or."
+      why: "Greek Ὤρ (Numbers 20:22), transliterated by the #182 scheme: Or. A place in the Greek: συναγωγή εἰς Ὣρ τὸ ὄρος (Numbers 20:22)."
 
 - lemma: "ὥρα"
   senses:
     - sense: hour
+      dative: "in"
       gloss: ["hour", "hours"]
-      why: "An hour, a season, the due time (Genesis 18:10, 14 εἰς ὥρας \"into hours\", at the due season; Matthew 8:13; John 2:4). \"Hour\" in the literal layer so the New Testament's ὥρα keeps one English word; καιρός takes \"season\"."
+      why: "An hour, a season, the due time (Genesis 18:10, 14 εἰς ὥρας \"into hours\", at the due season; Matthew 8:13; John 2:4). \"Hour\" in the literal layer so the New Testament's ὥρα keeps one English word; καιρός takes \"season\". A dative of time is \"in\" (αὐτῇ τῇ ὥρᾳ \"in the hour itself\")."
 
 - lemma: "Ὠραί"
   senses:
@@ -364,8 +371,9 @@
 - lemma: "Ὡρωνάιμ"
   senses:
     - sense: name
+      place: true
       gloss: ["Horonaim"]
-      why: "Greek Ὡρωνάιμ (Jeremiah 48:3), transliterated by the #182 scheme: Horonaim."
+      why: "Greek Ὡρωνάιμ (Jeremiah 48:3), transliterated by the #182 scheme: Horonaim. A place in the Greek: Ζόγορ ἕως Ὡρωνάιμ καὶ ἀγγελίαν (Jeremiah 48:34)."
 
 - lemma: "Ὡρωνείν"
   senses:
@@ -476,8 +484,9 @@
 - lemma: "Ὡσηέ"
   senses:
     - sense: name
+      person: true
       gloss: ["Hosee"]
-      why: "Greek Ὡσηέ (1 Kingdoms 6:14), transliterated by the #182 scheme: Hosee."
+      why: "Greek Ὡσηέ (1 Kingdoms 6:14), transliterated by the #182 scheme: Hosee. One person in the Greek: Ἰούδα ἐβασίλευσεν Ὡσῆε υἱὸς Ἠλὰ (4 Kingdoms 17:1)."
 
 - lemma: "Ὡσιμέν"
   senses:

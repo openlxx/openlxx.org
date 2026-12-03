@@ -15,7 +15,7 @@
     - ["of vengeances", [8, vengeance, "ἐκδίκησις"]]
     - ["[is]"]
     - ["[the]"]
-    - ["Lord,", 9]
+    - ["lord,", 9]
     - ["God", [10, unrendered], 11]
     - ["of vengeances", [12, vengeance, "ἐκδίκησις"]]
     - ["spoke boldly.", 13]
@@ -36,11 +36,12 @@
     - ["Until", 1]
     - ["when", 2]
     - ["sinful,", 3]
-    - ["Lord,", 4]
+    - ["lord,", 4]
     - ["until", 5]
     - ["when", 6]
+    - ["will", [8, boast, "καυχάομαι"]]
     - ["sinful", 7]
-    - ["they will boast?", [8, boast, "καυχάομαι"]]
+    - ["boast?", {cont: 8}]
 
 - verse: 4
   status: draft
@@ -59,7 +60,7 @@
   literal:
     - ["Your", 3]
     - ["people,", [1, absorbed], 2]
-    - ["Lord,", 4]
+    - ["lord,", 4]
     - ["they humbled,", [5, humble, "ταπεινόω"]]
     - ["and", 6]
     - ["your", 9]
@@ -83,7 +84,7 @@
     - ["and", 1]
     - ["they said,", 2]
     - ["[The]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["will not see,", 3, 4]
     - ["not even", 6]
     - ["God", [8, unrendered], 9]
@@ -108,18 +109,18 @@
   literal:
     - ["The [one] having planted", 1, [2, plant, "φυτεύω"]]
     - ["the ear,", 3, 4]
-    - ["he/she/it does not hear?", [5, not], 6]
+    - ["does he/she/it not hear?", [5, not], 6]
     - ["Or", 7]
     - ["the [one] having formed", 8, [9, form, "πλάσσω"]]
     - ["eyes,", 10]
-    - ["he/she/it does not consider?", 11, [12, consider, "κατανοέω"]]
+    - ["does he/she/it not consider?", 11, [12, consider, "κατανοέω"]]
 
 - verse: 10
   status: draft
   literal:
     - ["The [one] disciplining", 1, [2, discipline, "παιδεύω"]]
     - ["nations,", 3]
-    - ["he/she/it will not reprove,", [4, not], 5]
+    - ["will he/she/it not reprove,", [4, not], 5]
     - ["the [one] teaching", 6, 7]
     - ["human", 8]
     - ["knowledge?", 9]
@@ -128,7 +129,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["knows", 2]
     - ["the cogitations", 3, 4]
     - ["of the humans,", 5, 6]
@@ -145,7 +146,7 @@
     - ["ever", 5]
     - ["you", 6]
     - ["discipline,", [7, discipline, "παιδεύω"]]
-    - ["Lord,", 8]
+    - ["lord,", 8]
     - ["and", 9]
     - ["out of", 10]
     - ["your", 13]
@@ -159,10 +160,10 @@
     - ["to soothe", [1, infinitive], [2, soothe, "πρᾳΰνω"]]
     - ["to him/it", 3]
     - ["from", 4]
-    - ["days", 5]
-    - ["of evil,", 6]
+    - ["evil", 6]
+    - ["days,", 5]
     - ["until", 7]
-    - ["where", [8, where, "οὗ"]]
+    - ["which", 8]
     - ["be dug", [9, dig, "ὀρύσσω"]]
     - ["to the sinful", 10, 11]
     - ["trench.", [12, trench, "βόθρος"]]
@@ -170,9 +171,9 @@
 - verse: 14
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["will not thrust away", 2, [3, thrust-away, "ἀπωθέω"]]
     - ["his", 7]
     - ["people,", [5, absorbed], 6]
@@ -221,7 +222,7 @@
     - ["not", 2]
     - ["that", 3]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["helped", 5]
     - ["me,", 6]
     - ["beside", 7]
@@ -241,7 +242,7 @@
     - ["has been shaken,", [3, shake, "σαλεύω"]]
     - ["your", 9]
     - ["mercy,", [7, absorbed], 8]
-    - ["Lord,", 10]
+    - ["lord,", 10]
     - ["helps", 11]
     - ["me.", 12]
 
@@ -283,16 +284,16 @@
     - ["soul", 3]
     - ["of righteous,", 4]
     - ["and", 5]
-    - ["blood", 6]
     - ["innocent", 7]
-    - ["they will sentence.", [8, sentence, "καταδικάζω"]]
+    - ["blood", 6]
+    - ["will sentence.", [8, sentence, "καταδικάζω"]]
 
 - verse: 22
   status: draft
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["came to be", 2]
     - ["to me", 3]
     - ["into", 5]
@@ -316,6 +317,6 @@
     - ["and", 7]
     - ["their", 10]
     - ["malice;", [8, absorbed], 9]
-    - ["the Lord our God", 13, 14, 15, 16]
+    - ["the lord our God", 13, 14, 15, 16]
     - ["will obliterate", [11, obliterate, "ἀφανίζω"]]
     - ["them.", 12]

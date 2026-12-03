@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -41,7 +41,7 @@
   literal:
     - ["And", 1]
     - ["Aaron", 4]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["so;", 3]
     - ["out of", 5]
     - ["the one", 6, 7]
@@ -58,7 +58,8 @@
   literal:
     - ["And", 1]
     - ["this", 2]
-    - ["furnishing", [3, absorbed], [4, furnishing, "κατασκευή"]]
+    - ["[is]"]
+    - ["the furnishing", 3, [4, furnishing, "κατασκευή"]]
     - ["of the lampstand;", 5, 6]
     - ["solid", 7]
     - ["golden,", 8]
@@ -73,11 +74,11 @@
     - ["the shape", 19, 20]
     - ["which", 21]
     - ["[the]"]
-    - ["Lord", 23]
+    - ["lord", 23]
     - ["showed", 22]
     - ["to Moyses,", [24, unrendered], 25]
     - ["so", 26]
-    - ["he/she/it made", 27]
+    - ["made", 27]
     - ["the lampstand.", 28, 29]
 
 - verse: 5
@@ -85,7 +86,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -148,8 +149,8 @@
     - ["in", 12]
     - ["oil,", 13]
     - ["and", 14]
-    - ["calf", 15]
     - ["yearling", [16, yearling, "ἐνιαύσιος"]]
+    - ["calf", 15]
     - ["out of", 17]
     - ["oxen", 18]
     - ["you will take", [19, take, "λαμβάνω"]]
@@ -180,7 +181,7 @@
     - ["the Leuitai", 3, 4]
     - ["in front of", 5]
     - ["[the]"]
-    - ["Lord,", 6]
+    - ["lord,", 6]
     - ["and", 7]
     - ["the sons", 9, 10]
     - ["of Israel", 11]
@@ -200,7 +201,7 @@
     - ["return gift", [6, return-gift, "ἀπόδομα"]]
     - ["in front of", 7]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["from", [9, from]]
     - ["the sons", 10, 11]
     - ["of Israel,", 12]
@@ -209,7 +210,7 @@
     - ["so as", 15]
     - ["to work", 16]
     - ["the works", 17, 18]
-    - ["of [the] Lord.", 19]
+    - ["of [the] lord.", 19]
 
 - verse: 12
   status: draft
@@ -222,7 +223,7 @@
     - ["the heads", 8, 9]
     - ["of the calves,", 10, 11]
     - ["and", 12]
-    - ["he/she/it will make", 13]
+    - ["he/she/it will do", [13, do]]
     - ["the one", 14, 15]
     - ["concerning", 16]
     - ["sin", 17]
@@ -230,7 +231,7 @@
     - ["the one", 19, 20]
     - ["for", [21, for]]
     - ["whole burnt offering", [22, whole-burnt-offering, "ὁλοκαύτωμα"]]
-    - ["to [the] Lord,", 23]
+    - ["to [the] lord,", 23]
     - ["to appease", [24, appease, "ἐξιλάσκομαι"]]
     - ["concerning", 25]
     - ["them.", 26]
@@ -243,7 +244,7 @@
     - ["the Leuitai", 3, 4]
     - ["in front of", 5]
     - ["[the]"]
-    - ["Lord,", 6]
+    - ["lord,", 6]
     - ["in front of", 7]
     - ["Aaron", 8]
     - ["and", 9]
@@ -257,7 +258,7 @@
     - ["return gift", [17, return-gift, "ἀπόδομα"]]
     - ["in front of", 18]
     - ["[the]"]
-    - ["Lord;", 19]
+    - ["lord;", 19]
 
 - verse: 14
   status: draft
@@ -293,7 +294,7 @@
     - ["back", {cont: 18}]
     - ["in front of", 20]
     - ["[the]"]
-    - ["Lord.", 21]
+    - ["lord.", 21]
 
 - verse: 16
   status: draft
@@ -407,11 +408,11 @@
     - ["gathering", 8]
     - ["of sons", 9]
     - ["of Israel", 10]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["to the Leuitai,", 11, [12, name, "Λευίτης"]]
     - ["according as", 13]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["commanded", 14]
     - ["Moyses", [16, unrendered], 17]
     - ["concerning", 18]
@@ -419,7 +420,7 @@
     - ["so", 21]
     - ["the sons", 24, 25]
     - ["of Israel", 26]
-    - ["made", 22]
+    - ["did", [22, do]]
     - ["to them.", 23]
 
 - verse: 21
@@ -439,7 +440,7 @@
     - ["return gift", [13, return-gift, "ἀπόδομα"]]
     - ["in front of", 14]
     - ["[the]"]
-    - ["Lord,", 15]
+    - ["lord,", 15]
     - ["and", 16]
     - ["Aaron", 20]
     - ["appeased", [17, appease, "ἐξιλάσκομαι"]]
@@ -470,13 +471,13 @@
     - ["sons;", [20, absorbed], 21]
     - ["just as", 23]
     - ["[the]"]
-    - ["Lord", 25]
+    - ["lord", 25]
     - ["directed", 24]
     - ["Moyses", [26, unrendered], 27]
     - ["concerning", 28]
     - ["the Leuitai,", 29, [30, name, "Λευίτης"]]
     - ["so", 31]
-    - ["they made", 32]
+    - ["they did", [32, do]]
     - ["to them.", 33]
 
 - verse: 23
@@ -484,7 +485,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -494,9 +495,9 @@
   status: draft
   literal:
     - ["This", 1]
+    - ["is", 2]
     - ["the [thing] concerning", 3, 4]
-    - ["the Leuitai", 5, [6, name, "Λευίτης"]]
-    - ["is;", 2]
+    - ["the Leuitai;", 5, [6, name, "Λευίτης"]]
     - ["from", 7]
     - ["five", 8]
     - ["and", 9]
@@ -537,7 +538,7 @@
     - ["works", 13]
     - ["he/she/it does not work.", 15, 16]
     - ["So", 17]
-    - ["you will make", 18]
+    - ["you will do", [18, do]]
     - ["to the Leuitai", 19, [20, name, "Λευίτης"]]
     - ["in", 21]
     - ["their", 24]

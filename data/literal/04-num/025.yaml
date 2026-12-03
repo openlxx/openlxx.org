@@ -49,7 +49,7 @@
     - ["to Beelphegor;", [4, unrendered], [5, name, "Βεελφεγώρ"]]
     - ["and", 6]
     - ["[the]"]
-    - ["Lord", 9]
+    - ["lord", 9]
     - ["became angry", 7]
     - ["with fury", [8, fury, "θυμός"]]
     - ["to Israel.", [10, unrendered], 11]
@@ -59,7 +59,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 2]
     - ["to Moyses,", [4, unrendered], 5]
     - ["Take", 6]
@@ -69,12 +69,12 @@
     - ["and", 12]
     - ["expose", [13, expose, "παραδειγματίζω"]]
     - ["them", 14]
-    - ["to [the] Lord", 15]
+    - ["to [the] lord", 15]
     - ["facing", 16]
     - ["the sun,", 17, 18]
     - ["and", 19]
     - ["wrath", 21]
-    - ["of [the] Lord", 22]
+    - ["of [the] lord", 22]
     - ["will turn back", [20, turn-back, "ἀποστρέφω"]]
     - ["from", 23]
     - ["Israel.", 24]
@@ -189,7 +189,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -287,7 +287,7 @@
     - ["and", 1]
     - ["name", 2]
     - ["to the woman", 3, 4]
-    - ["to the Madianitis", 5, [6, name, "Μαδιανῖτις"]]
+    - ["the Madianitis", 5, [6, name, "Μαδιανῖτις"]]
     - ["smitten", [7, attributive], [8, smite, "πλήσσω"]]
     - ["[was]"]
     - ["Chasbei,", [9, name, "Χασβεί"]]
@@ -306,7 +306,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -328,7 +328,7 @@
 - verse: 18
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["they", 3]
     - ["are hostile", [2, be-hostile, "ἐχθραίνω"]]
     - ["to you", 4]

@@ -36,7 +36,7 @@
   literal:
     - ["Have mercy on", 1]
     - ["me,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["because", [4, because]]
     - ["I am", 6]
     - ["weak;", 5]
@@ -57,7 +57,7 @@
     - ["exceedingly;", 6]
     - ["and", 7]
     - ["you,", 8]
-    - ["Lord,", 9]
+    - ["lord,", 9]
     - ["until", 10]
     - ["when?", 11]
 
@@ -65,7 +65,7 @@
   status: draft
   literal:
     - ["Turn again,", [1, turn-again, "ἐπιστρέφω"]]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["deliver", 3]
     - ["my", 6]
     - ["soul,", [4, absorbed], 5]
@@ -79,11 +79,12 @@
   status: draft
   literal:
     - ["Because", [1, because]]
-    - ["the [one] keeping in mind", 7, [8, keep-in-mind, "μνημονεύω"]]
-    - ["you", 9]
+    - ["[there]"]
     - ["is not", 2, 3]
     - ["in", 4]
-    - ["the death;", 5, 6]
+    - ["the death", 5, 6]
+    - ["the [one] keeping in mind", 7, [8, keep-in-mind, "μνημονεύω"]]
+    - ["you;", 9]
     - ["but", 11]
     - ["in", 10]
     - ["Hades", [12, unrendered], 13]
@@ -136,7 +137,7 @@
     - ["the lawlessness,", 7, 8]
     - ["because", [9, because]]
     - ["[the]"]
-    - ["Lord", 11]
+    - ["lord", 11]
     - ["hearkened", [10, hearken, "εἰσακούω"]]
     - ["to the voice", 12, 13]
     - ["of my", 16]
@@ -146,12 +147,12 @@
   status: draft
   literal:
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["hearkened", [1, hearken, "εἰσακούω"]]
     - ["to my", 5]
     - ["supplication,", [3, absorbed], 4]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["my", 9]
     - ["prayer", [7, absorbed], 8]
     - ["welcomed.", [10, welcome, "προσδέχομαι"]]

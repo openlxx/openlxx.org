@@ -10,7 +10,7 @@
     - ["And", 1]
     - ["spoke", 2]
     - ["Dauid", 3]
-    - ["to the Lord", 4, 5]
+    - ["to the lord", 4, 5]
     - ["the words", 6, 7]
     - ["of this", 10]
     - ["song", [8, absorbed], [9, song, "ᾠδή"]]
@@ -18,7 +18,7 @@
     - ["which", 12]
     - ["day", 13]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["took", 14]
     - ["him", 15]
     - ["out", {cont: 14}]
@@ -55,8 +55,8 @@
   literal:
     - ["my", 3]
     - ["God", [1, absorbed], 2]
-    - ["guard", [4, guard, "φύλαξ"]]
     - ["will be", 5]
+    - ["guard", [4, guard, "φύλαξ"]]
     - ["of me,", 6]
     - ["having relied", [7, rely]]
     - ["I will be", 8]
@@ -86,7 +86,7 @@
     - ["Laudable", [1, laudable, "αἰνετός"]]
     - ["I will call upon", [2, call-upon, "ἐπικαλέω"]]
     - ["[the]"]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["and", 4]
     - ["out of", 5]
     - ["my", 8]
@@ -96,7 +96,7 @@
 - verse: 5
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["shatterings", [4, shattering, "συντριμμός"]]
     - ["of death", 5]
     - ["encompassed", [2, encompass, "περιέχω"]]
@@ -122,11 +122,11 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["my", [2, infinitive], 4]
-    - ["being afflicted", 3]
+    - ["my", 4]
+    - ["being afflicted", [2, infinitive], 3]
     - ["I will call upon", [5, call-upon, "ἐπικαλέω"]]
     - ["[the]"]
-    - ["Lord,", 6]
+    - ["lord,", 6]
     - ["and", 7]
     - ["to", [8, to]]
     - ["my", 11]
@@ -150,9 +150,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it was troubled", 2]
-    - ["and", 3]
     - ["the earth", 5, 6]
+    - ["was troubled", 2]
+    - ["and", 3]
     - ["quaked,", 4]
     - ["and", 7]
     - ["the foundations", 8, 9]
@@ -160,9 +160,9 @@
     - ["were confounded,", [12, confound, "συνταράσσω"]]
     - ["and", 13]
     - ["were convulsed,", [14, convulse, "σπαράσσω"]]
-    - ["that", 15]
+    - ["because", [15, because]]
     - ["[the]"]
-    - ["Lord", 17]
+    - ["lord", 17]
     - ["was angered", 16]
     - ["to them.", 18]
 
@@ -223,7 +223,7 @@
     - ["of his/its", 5]
     - ["concealment", [4, concealment, "ἀποκρυφή"]]
     - ["round about", 6]
-    - ["of him/it,", 7]
+    - ["him/it,", 7]
     - ["his/its", 10]
     - ["tent", [8, absorbed], 9]
     - ["darkness", 11]
@@ -248,7 +248,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["thundered", [1, thunder, "βροντάω"]]
     - ["out of", 2]
     - ["heaven,", 3]
@@ -285,7 +285,7 @@
     - ["were uncovered,", 6]
     - ["in", 10]
     - ["the rebuking", 11, [12, rebuking, "ἐπιτίμησις"]]
-    - ["of [the] Lord,", 13]
+    - ["of [the] lord,", 13]
     - ["from", 14]
     - ["breath", 15]
     - ["of spirit", 16]
@@ -319,7 +319,7 @@
     - ["out of", 7]
     - ["the [ones] hating", 8, 9]
     - ["me,", 10]
-    - ["that", 11]
+    - ["because", [11, because]]
     - ["they were strong", [12, be-strong, "κραταιόω"]]
     - ["beyond", 13]
     - ["me.", 14]
@@ -335,7 +335,7 @@
     - ["and", 6]
     - ["came to be", 7]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["my", 10]
     - ["prop;", [9, prop, "ἐπιστήριγμα"]]
 
@@ -352,7 +352,7 @@
     - ["took", 7]
     - ["me", 8]
     - ["out,", {cont: 7}]
-    - ["that", 9]
+    - ["because", [9, because]]
     - ["he/she/it was pleased", 10]
     - ["in", 11]
     - ["me;", 12]
@@ -362,7 +362,7 @@
   literal:
     - ["and", 1]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["paid back", [2, pay-back, "ἀνταποδίδωμι"]]
     - ["to me", 3]
     - ["according to", 5]
@@ -378,10 +378,10 @@
 - verse: 22
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["I guarded", 2]
     - ["ways", 3]
-    - ["of [the] Lord,", 4]
+    - ["of [the] lord,", 4]
     - ["and", 5]
     - ["I did not act ungodly", 6, [7, act-ungodly, "ἀσεβέω"]]
     - ["from", 8]
@@ -391,7 +391,7 @@
 - verse: 23
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["all", 2]
     - ["his/its", 5]
     - ["decisions", [3, absorbed], 4]
@@ -423,7 +423,7 @@
   literal:
     - ["and", 1]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["will repay", 2]
     - ["to me", 3]
     - ["according to", 5]
@@ -479,15 +479,15 @@
 - verse: 29
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["you", 2]
     - ["[are]"]
     - ["my", 5]
     - ["lamp,", [3, absorbed], 4]
-    - ["Lord,", 6]
+    - ["lord,", 6]
     - ["and", 7]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["will shine out", [9, shine-out, "ἐκλάμπω"]]
     - ["to me", 10]
     - ["my", 13]
@@ -496,7 +496,7 @@
 - verse: 30
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["in", 2]
     - ["you", 3]
     - ["I will run", [4, run, "τρέχω"]]
@@ -513,10 +513,10 @@
   literal:
     - ["The strong,", 1, 2]
     - ["unblemished", 3]
-    - ["his/its", 6]
+    - ["his", 6]
     - ["way,", [4, absorbed], 5]
     - ["the utterance", 7, 8]
-    - ["of [the] Lord", 9]
+    - ["of [the] lord", 9]
     - ["powerful,", [10, powerful, "κραταιός"]]
     - ["refined;", 11]
     - ["protector", [12, protector, "ὑπερασπιστής"]]
@@ -534,7 +534,7 @@
     - ["strong", 2]
     - ["except", 3]
     - ["[the]"]
-    - ["Lord?", 4]
+    - ["lord?", 4]
     - ["And", 5]
     - ["who", 6]
     - ["creator", [7, creator, "κτίστης"]]
@@ -547,8 +547,9 @@
   status: draft
   literal:
     - ["The strong", 1, 2]
-    - ["making strong", [3, attributive], [4, make-strong, "κραταιόω"]]
+    - ["making", [3, attributive], [4, make-strong, "κραταιόω"]]
     - ["me", 5]
+    - ["strong", {cont: 4}]
     - ["to power,", 6]
     - ["and", 7]
     - ["he/she/it shook off", [8, shake-off, "ἐκτινάσσω"]]
@@ -673,8 +674,9 @@
     - ["the [ones] hating", 8, 9]
     - ["me,", 10]
     - ["and", 11]
-    - ["you put to death", [12, put-to-death, "θανατόω"]]
-    - ["them.", 13]
+    - ["you put", [12, put-to-death, "θανατόω"]]
+    - ["them", 13]
+    - ["to death.", {cont: 12}]
 
 - verse: 42
   status: draft
@@ -686,7 +688,7 @@
     - ["helper;", 5]
     - ["to", [6, to]]
     - ["[the]"]
-    - ["Lord,", 7]
+    - ["lord,", 7]
     - ["and", 8]
     - ["he/she/it did not obey", 9, 10]
     - ["them.", 11]
@@ -703,8 +705,9 @@
     - ["as", 7]
     - ["clay", 8]
     - ["of exits", [9, exit, "ἔξοδος"]]
-    - ["I made fine", [10, make-fine, "λεπτύνω"]]
-    - ["them.", 11]
+    - ["I made", [10, make-fine, "λεπτύνω"]]
+    - ["them", 11]
+    - ["fine.", {cont: 10}]
 
 - verse: 44
   status: draft
@@ -755,7 +758,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["lives", 1]
     - ["and", 3]
     - ["blessed", 4]
@@ -776,8 +779,8 @@
     - ["Strong", 1]
     - ["[is]"]
     - ["[the]"]
-    - ["Lord", 2]
-    - ["giving", [3, attributive], 4]
+    - ["lord", 2]
+    - ["the [one] giving", 3, 4]
     - ["vengeances", [5, vengeance, "ἐκδίκησις"]]
     - ["to me,", 6]
     - ["disciplining", [7, discipline, "παιδεύω"]]
@@ -799,8 +802,9 @@
     - ["out of", 8]
     - ["the [ones] rising up against", 9, [10, rise-up-against, "ἐπεγείρω"]]
     - ["me", 11]
-    - ["you will raise high", [12, raise-high, "ὑψόω"]]
-    - ["me,", 13]
+    - ["you will raise", [12, raise-high, "ὑψόω"]]
+    - ["me", 13]
+    - ["high,", {cont: 12}]
     - ["out of", 14]
     - ["man", 15]
     - ["of wrongdoings", [16, wrongdoing, "ἀδίκημα"]]
@@ -814,7 +818,7 @@
     - ["this", 2]
     - ["I will acknowledge", 3]
     - ["you,", 4]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["in", 6]
     - ["the nations,", 7, 8]
     - ["and", 9]

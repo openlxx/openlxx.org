@@ -31,7 +31,7 @@
     - ["rather", 1, [2, alla-phrase]]
     - ["in", 3]
     - ["the law", 4, 5]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["his", 9]
     - ["will,", [7, absorbed], 8]
     - ["and", 10]
@@ -39,9 +39,9 @@
     - ["his", 14]
     - ["law", [12, absorbed], 13]
     - ["he/she/it will meditate", [15, meditate, "μελετάω"]]
-    - ["of day", 16]
+    - ["by day", 16]
     - ["and", 17]
-    - ["of night.", 18]
+    - ["by night.", 18]
 
 - verse: 3
   status: draft
@@ -69,7 +69,7 @@
     - ["all", 28]
     - ["as many as", 29]
     - ["ever", 30]
-    - ["he/she/it make", 31]
+    - ["he/she/it do", [31, do]]
     - ["will thrive.", [32, thrive, "κατευοδόω"]]
 
 - verse: 4
@@ -110,7 +110,7 @@
   literal:
     - ["because", [1, because]]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["knows", 2]
     - ["way", 4]
     - ["of righteous,", 5]

@@ -27,8 +27,8 @@
     - ["and", 11]
     - ["his", 14]
     - ["hand", [12, absorbed], 13]
-    - ["heavy", [15, heavy, "βαρύς"]]
     - ["has come to be", 16]
+    - ["heavy", [15, heavy, "βαρύς"]]
     - ["upon", 17]
     - ["my", 18]
     - ["groaning.", [19, groaning, "στεναγμός"]]
@@ -68,28 +68,28 @@
     - ["may I know", [1, know, "γινώσκω"]]
     - ["remedies", [3, remedy, "ἴαμα"]]
     - ["which", 4]
-    - ["to me", 5]
-    - ["he/she/it will say,", [6, say, "λέγω"]]
+    - ["he/she/it will say", [6, say, "λέγω"]]
+    - ["to me,", 5]
     - ["but", 8]
     - ["may I sense", [7, sense, "αἰσθάνομαι"]]
     - ["what", 9]
-    - ["to me", 10]
-    - ["he/she/it will report.", 11]
+    - ["he/she/it will report", 11]
+    - ["to me.", 10]
 
 - verse: 6
   status: draft
   literal:
     - ["And", 1]
     - ["in", 2]
-    - ["many", 3]
+    - ["much", 3]
     - ["strength", 4]
     - ["he/she/it will come over", 5]
     - ["to me;", 6]
     - ["thereupon", 7]
     - ["in", 8]
     - ["threat", 9]
-    - ["to me", 10]
-    - ["he/she/it will not use.", 11, [12, use, "χράομαι"]]
+    - ["he/she/it will not use", 11, [12, use, "χράομαι"]]
+    - ["to me.", 10]
 
 - verse: 7
   status: draft
@@ -201,7 +201,7 @@
     - ["he", 14]
     - ["wanted,", 15]
     - ["and", 16]
-    - ["made.", 17]
+    - ["did.", [17, do]]
 
 - verse: 15
   status: draft
@@ -236,7 +236,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["made soft", [3, make-soft, "μαλακύνω"]]
     - ["my", 6]
     - ["heart,", [4, absorbed], 5]

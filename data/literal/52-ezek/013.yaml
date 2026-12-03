@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["word", 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
     - ["me", 6]
@@ -32,14 +32,14 @@
     - ["them,", 14]
     - ["Hear", 15]
     - ["word", 16]
-    - ["of [the] Lord", 17]
+    - ["of [the] lord", 17]
 
 - verse: 3
   status: draft
   literal:
     - ["These", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["says,", 2]
     - ["Woe", 4]
     - ["to the [ones] prophesying", 5, [6, prophesy, "προφητεύω"]]
@@ -79,7 +79,7 @@
     - ["did not stand up,", 13, 14]
     - ["In", 17]
     - ["day", 18]
-    - ["of [the] Lord;", 19]
+    - ["of [the] lord;", 19]
 
 - verse: 6
   status: draft
@@ -90,11 +90,11 @@
     - ["vain,", 4]
     - ["the [ones] saying,", 5, 6]
     - ["[The]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["says,", 7]
     - ["and", 9]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["has not sent", 11, 12]
     - ["them,", 13]
     - ["and", 14]
@@ -105,10 +105,9 @@
 - verse: 7
   status: draft
   literal:
-    - ["Not", 1]
-    - ["false", [3, "false", "ψευδής"]]
+    - ["False", [3, "false", "ψευδής"]]
     - ["sight", [2, sight, "ὅρασις"]]
-    - ["you have seen,", 4]
+    - ["have you not seen,", 1, 4]
     - ["and", 5]
     - ["vain", 7]
     - ["divinations", [6, divination, "μαντεία"]]
@@ -122,7 +121,7 @@
     - ["say,", 3]
     - ["These", 4]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["says,", 5]
     - ["Because", [7, because], [8, anth-phrase]]
     - ["your", 11]
@@ -141,7 +140,7 @@
     - ["upon", 22]
     - ["you,", 23]
     - ["[the]"]
-    - ["Lord", 25]
+    - ["lord", 25]
     - ["says,", 24]
 
 - verse: 9
@@ -168,7 +167,7 @@
     - ["writing", 25]
     - ["of house", 26]
     - ["of Israel", 27]
-    - ["they will not be written,", 28, [29, write, "γράφω"]]
+    - ["they will be written,", [28, unrendered], [29, write, "γράφω"]]
     - ["and", 30]
     - ["into", 31]
     - ["the land", 32, [33, land]]
@@ -180,7 +179,7 @@
     - ["I", 41]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord.", 42]
+    - ["lord.", 42]
 
 - verse: 10
   status: draft
@@ -257,7 +256,7 @@
     - ["this", 2]
     - ["these", 3]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["says,", 4]
     - ["And", 6]
     - ["I will burst", [7, burst, "ῥήγνυμι"]]
@@ -311,7 +310,7 @@
     - ["I", 28]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord.", 29]
+    - ["lord.", 29]
 
 - verse: 15
   status: draft
@@ -353,7 +352,7 @@
     - ["peace", 14]
     - ["is not,", 15, 16]
     - ["[the]"]
-    - ["Lord", 18]
+    - ["lord", 18]
     - ["says.", 17]
 
 - verse: 17
@@ -386,7 +385,7 @@
     - ["you will say,", [2, say, "λέγω"]]
     - ["These", 3]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["says,", 4]
     - ["Woe", 6]
     - ["to the [ones] sewing together", 7, [8, sew-together, "συρράπτω"]]
@@ -403,7 +402,7 @@
     - ["head", 19]
     - ["of every", [20, every]]
     - ["lifespan,", 21]
-    - ["of diverting", [22, infinitive], [23, divert, "διαστρέφω"]]
+    - ["to divert", [22, infinitive], [23, divert, "διαστρέφω"]]
     - ["souls.", 24]
     - ["The souls", 25, 26]
     - ["were diverted", [27, divert, "διαστρέφω"]]
@@ -429,7 +428,7 @@
     - ["on account of", 12]
     - ["fragments", 13]
     - ["of breads,", 14]
-    - ["of killing", [15, infinitive], 16]
+    - ["to kill", [15, infinitive], 16]
     - ["souls", 17]
     - ["which", 18]
     - ["it was not needful", 19, 20]
@@ -441,8 +440,8 @@
     - ["it was not needful", 27, 28]
     - ["to live,", [29, live, "ζάω"]]
     - ["in", 30]
-    - ["your", [31, infinitive], 33]
-    - ["uttering", 32]
+    - ["your", 33]
+    - ["uttering", [31, infinitive], 32]
     - ["to people", 34]
     - ["hearkening", [35, hearken, "εἰσακούω"]]
     - ["vain", 36]
@@ -455,9 +454,9 @@
     - ["this", 2]
     - ["these", 3]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["says,", 4]
     - ["Behold", [7, behold]]
     - ["I", 8]
@@ -517,7 +516,7 @@
     - ["I", 25]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord.", 26]
+    - ["lord.", 26]
 
 - verse: 22
   status: draft
@@ -569,4 +568,4 @@
     - ["I", 24]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord.", 25]
+    - ["lord.", 25]

@@ -28,7 +28,7 @@
     - ["mortal one", [11, mortal-one, "βροτός"]]
     - ["beside", 12]
     - ["[the]"]
-    - ["Lord?", 13]
+    - ["lord?", 13]
 
 - verse: 3
   status: draft
@@ -53,8 +53,8 @@
   status: draft
   literal:
     - ["For", 2]
-    - ["wise", 1]
     - ["he is", 3]
+    - ["wise", 1]
     - ["to mind,", 4]
     - ["both", 6]
     - ["powerful", [5, powerful, "κραταιός"]]
@@ -138,7 +138,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["the [one] making", 1, 2]
+    - ["the [one] doing", 1, [2, do]]
     - ["great", 3]
     - ["and", 4]
     - ["untraceable,", [5, untraceable, "ἀνεξιχνίαστος"]]
@@ -147,6 +147,7 @@
     - ["and", 8]
     - ["monstrous,", [9, monstrous, "ἐξαίσιος"]]
     - ["of which", 10]
+    - ["[there]"]
     - ["is not", 11, 12]
     - ["number.", 13]
 
@@ -225,7 +226,7 @@
     - ["if", [1, if]]
     - ["I call", 3]
     - ["and", 4]
-    - ["he/she/it do not obey,", 5, [6, obey, "ὑπακούω"]]
+    - ["he/she/it does not obey,", 5, [6, obey, "ὑπακούω"]]
     - ["I do not believe", 7, 8]
     - ["that", 9]
     - ["he/she/it has hearkened", [10, hearken, "εἰσακούω"]]
@@ -253,8 +254,9 @@
     - ["me", 4]
     - ["to draw breath,", [5, draw-breath, "ἀναπνέω"]]
     - ["but", 7]
-    - ["he/she/it filled full", 6]
+    - ["he/she/it filled", 6]
     - ["me", 8]
+    - ["full", {cont: 6}]
     - ["of bitterness.", 9]
 
 - verse: 19
@@ -262,7 +264,7 @@
   literal:
     - ["On one hand", 2]
     - ["for", 3]
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["he/she/it has strength,", 4]
     - ["he/she/it holds;", [5, hold, "κρατέω"]]
     - ["therefore", 7]
@@ -315,7 +317,7 @@
 - verse: 23
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["worthless", [2, worthless, "φαῦλος"]]
     - ["[are]"]
     - ["in", 3]
@@ -323,7 +325,7 @@
     - ["death,", 4]
     - ["rather", 6]
     - ["righteous", 7]
-    - ["they are laughed at;", [8, laugh-at, "καταγελάω"]]
+    - ["are laughed at;", [8, laugh-at, "καταγελάω"]]
 
 - verse: 24
   status: draft
@@ -396,8 +398,8 @@
     - ["that", 7]
     - ["not", 8]
     - ["innocent", 9]
-    - ["me", 10]
-    - ["you will permit.", [11, permit, "ἐάω"]]
+    - ["you will permit", [11, permit, "ἐάω"]]
+    - ["me.", 10]
 
 - verse: 29
   status: draft
@@ -428,8 +430,8 @@
     - ["sufficiently", [1, sufficiently, "ἱκανῶς"]]
     - ["in", 2]
     - ["filth", [3, filth, "ῥύπος"]]
-    - ["me", 4]
-    - ["you dipped,", [5, dip, "βάπτω"]]
+    - ["you dipped", [5, dip, "βάπτω"]]
+    - ["me,", 4]
     - ["but", 7]
     - ["the robe", 9, 10]
     - ["abhorred", [6, abhor, "βδελύσσομαι"]]
@@ -473,10 +475,9 @@
     - ["me", 3]
     - ["the staff,", 4, 5]
     - ["but", 7]
-    - ["let", [12, unsettle, "στροβέω"]]
+    - ["let not", 10, [12, unsettle, "στροβέω"]]
     - ["his/its", 9]
     - ["fear", [6, absorbed], 8]
-    - ["not", 10]
     - ["unsettle", {cont: 12}]
     - ["me,", 11]
 

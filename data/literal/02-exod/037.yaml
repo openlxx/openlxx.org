@@ -16,8 +16,9 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["he/she/it gilded over", [2, gild-over, "καταχρυσόω"]]
+    - ["he/she/it gilded", [2, gild-over, "καταχρυσόω"]]
     - ["it", 3]
+    - ["over", {cont: 2}]
     - ["with pure", [5, pure]]
     - ["gold", 4]
     - ["inside", 6]
@@ -143,8 +144,9 @@
     - ["of the table", 7, 8]
     - ["he/she/it made,", 9]
     - ["and", 10]
-    - ["gilded over", [11, gild-over, "καταχρυσόω"]]
+    - ["gilded", [11, gild-over, "καταχρυσόω"]]
     - ["them", 12]
+    - ["over", {cont: 11}]
     - ["with gold.", 13]
 
 - verse: 16
@@ -220,6 +222,7 @@
     - ["them;", 12]
     - ["and", 13]
     - ["the insets", 14, [15, inset, "ἐνθέμιον"]]
+    - ["[are]"]
     - ["out of", 16]
     - ["them,", 17]
     - ["so that", 18]

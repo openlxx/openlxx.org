@@ -12,7 +12,7 @@
     - ["If", [4, if]]
     - ["not", 5]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["build", [7, build, "οἰκοδομέω"]]
     - ["house,", 8]
     - ["into", 9]
@@ -23,7 +23,7 @@
     - ["if", [15, if]]
     - ["not", 16]
     - ["[the]"]
-    - ["Lord", 17]
+    - ["lord", 17]
     - ["guard", 18]
     - ["city,", 19]
     - ["into", 20]
@@ -34,8 +34,7 @@
 - verse: 2
   status: draft
   literal:
-    - ["Into", 1]
-    - ["in vain", 2]
+    - ["In vain", [1, in-vain-phrase], 2]
     - ["he/she/it is", 3]
     - ["to you", 4]
     - ["to rise early,", [5, infinitive], [6, rise-early, "ὀρθρίζω"]]
@@ -56,7 +55,7 @@
   literal:
     - ["Behold", [1, behold]]
     - ["the inheritance", 2, 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["sons,", 5]
     - ["the wage", 6, 7]
     - ["of the fruit", 8, 9]

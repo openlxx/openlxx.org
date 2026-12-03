@@ -235,8 +235,9 @@
 - lemma: "Ζάκχυρ"
   senses:
     - sense: name
+      person: true
       gloss: ["Zakchyr"]
-      why: "Greek Ζάκχυρ (Numbers 13:4), transliterated by the #182 scheme: Zakchyr."
+      why: "Greek Ζάκχυρ (Numbers 13:4), transliterated by the #182 scheme: Zakchyr. One person in the Greek: Σαμουὴλ υἱὸς Ζάκχυρ (Numbers 13:4)."
 
 - lemma: "ζακχώ"
   senses:
@@ -253,8 +254,9 @@
 - lemma: "Ζαμβρεί"
   senses:
     - sense: name
+      person: true
       gloss: ["Zambrei"]
-      why: "Greek Ζαμβρεί (Numbers 25:14), transliterated by the #182 scheme: Zambrei."
+      why: "Greek Ζαμβρεί (Numbers 25:14), transliterated by the #182 scheme: Zambrei. One person in the Greek: Χαρμεὶ υἱοῦ Ζαμβρεὶ υἱοῦ Ζάρα (Joshua 7:1)."
 
 - lemma: "Ζαμμάμ"
   senses:
@@ -279,14 +281,16 @@
 - lemma: "Ζανώ"
   senses:
     - sense: name
+      place: true
       gloss: ["Zano"]
-      why: "Greek Ζανώ (2 Esdras 13:13), transliterated by the #182 scheme: Zano."
+      why: "Greek Ζανώ (2 Esdras 13:13), transliterated by the #182 scheme: Zano. A place in the Greek: οἱ κατοικοῦντες Ζανώ αὐτοὶ ᾠκοδόμησαν (2 Esdras (Ezra-Nehemiah) 13:13)."
 
 - lemma: "Ζάρα"
   senses:
     - sense: name
+      person: true
       gloss: ["Zara"]
-      why: "Greek Ζάρα (Genesis 36:33), transliterated by the #182 scheme: Zara."
+      why: "Greek Ζάρα (Genesis 36:33), transliterated by the #182 scheme: Zara. One person in the Greek: Ἰωβὰδ υἱὸς Ζάρα ἐκ Βοσόρρας (Genesis 36:33)."
 
 - lemma: "Ζαραβιά"
   senses:
@@ -529,8 +533,10 @@
 - lemma: "Ζέλφα"
   senses:
     - sense: name
+      person: true
+      female: true
       gloss: ["Zelpha"]
-      why: "Greek Ζέλφα (Genesis 29:24), transliterated by the #182 scheme: Zelpha."
+      why: "Greek Ζέλφα (Genesis 29:24), transliterated by the #182 scheme: Zelpha. One person in the Greek: καὶ ἔλαβεν Ζέλφαν τὴν παιδίσκην (Genesis 30:9). A woman in the Greek: καὶ ἔλαβεν Ζέλφαν τὴν παιδίσκην (Genesis 30:9)."
 
 - lemma: "ζέμα"
   senses:
@@ -581,15 +587,17 @@
 - lemma: "Ζεχρεί"
   senses:
     - sense: name
+      person: true
       gloss: ["Zechrei"]
-      why: "Greek Ζεχρεί (Exodus 6:21), transliterated by the #182 scheme: Zechrei."
+      why: "Greek Ζεχρεί (Exodus 6:21), transliterated by the #182 scheme: Zechrei. One person in the Greek: Μειχὰ υἱοῦ Ζεχρεὶ υἱοῦ Ἀσάφ (1 Chronicles 9:15)."
 
 - lemma: "Ζεχωρά"
   senses:
     - sense: name
+      female: true
       person: true
       gloss: ["Zechora"]
-      why: "Greek Ζεχωρά (2 Chronicles 36:5), transliterated by the #182 scheme: Zechora."
+      why: "Greek Ζεχωρά (2 Chronicles 36:5), transliterated by the #182 scheme: Zechora. A woman in the Greek: μητρὸς αὐτοῦ Ζεχωρὰ θυγάτηρ Νηρείου (2 Chronicles 36:5)."
 
 - lemma: "ζέω"
   senses:
@@ -700,8 +708,9 @@
 - lemma: "Ζόγορα"
   senses:
     - sense: name
+      place: true
       gloss: ["Zogora"]
-      why: "Greek Ζόγορα (Genesis 13:10), transliterated by the #182 scheme: Zogora."
+      why: "Greek Ζόγορα (Genesis 13:10), transliterated by the #182 scheme: Zogora. A place in the Greek: ἐλθεῖν εἰς Ζόγορα (Genesis 13:10)."
 
 - lemma: "Ζοροβαβέλ"
   senses:
@@ -906,6 +915,7 @@
 - lemma: "Ζωσάρα"
   senses:
     - sense: name
+      female: true
       person: true
       gloss: ["Zosara"]
-      why: "Greek Ζωσάρα (Esther 5:10), transliterated by the #182 scheme: Zosara."
+      why: "Greek Ζωσάρα (Esther 5:10), transliterated by the #182 scheme: Zosara. A woman in the Greek: φίλους καὶ Ζωσάραν τὴν γυναῖκα (Esther 5:10)."

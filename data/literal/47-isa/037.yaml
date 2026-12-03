@@ -22,7 +22,7 @@
     - ["went up", 16]
     - ["into", 17]
     - ["the house", 18, 19]
-    - ["of [the] Lord.", 20]
+    - ["of [the] lord.", 20]
 
 - verse: 2
   status: draft
@@ -65,7 +65,7 @@
     - ["[is]"]
     - ["the today", 15, 16]
     - ["day,", 17]
-    - ["that", 18]
+    - ["because", [18, because]]
     - ["the pang", 20, 21]
     - ["comes", 19]
     - ["to the [one] bearing,", 22, [23, bear, "τίκτω"]]
@@ -78,7 +78,7 @@
   status: draft
   literal:
     - ["May", [1, hearken, "εἰσακούω"]]
-    - ["the Lord your God", 2, 3, 4, 5]
+    - ["the lord your God", 2, 3, 4, 5]
     - ["hearken", {cont: 1}]
     - ["the words", 6, 7]
     - ["of Rhabsakes,", [8, name, "Ῥαβσάκης"]]
@@ -93,14 +93,13 @@
     - ["to taunt", 17]
     - ["words", 18]
     - ["which", 19]
-    - ["the Lord your God", 21, 22, 23, 24]
+    - ["the lord your God", 21, 22, 23, 24]
     - ["heard;", 20]
     - ["and", 25]
     - ["you will beg", [26, beg, "δέομαι"]]
     - ["to", [27, to]]
     - ["your", 29]
-    - ["[the]"]
-    - ["Lord", 28]
+    - ["lord", 28]
     - ["concerning", 30]
     - ["the [ones] left", 31, [32, leave, "καταλείπω"]]
     - ["of these.", 33]
@@ -127,10 +126,10 @@
     - ["you will say", [6, say, "λέγω"]]
     - ["to", [7, to]]
     - ["your", 10]
-    - ["lord,", [8, absorbed], [9, master]]
+    - ["lord,", [8, absorbed], 9]
     - ["These", 11]
     - ["[the]"]
-    - ["Lord", 13]
+    - ["lord", 13]
     - ["says,", 12]
     - ["Do not fear", 14, 15]
     - ["from", 16]
@@ -214,8 +213,7 @@
     - ["to Hezekias", [3, name, "Ἑζεκίας"]]
     - ["king", 4]
     - ["of Ioudaia,", [5, unrendered], 6]
-    - ["Let", 9]
-    - ["not", 7]
+    - ["Let not", 7, 9]
     - ["your", 12]
     - ["God", [10, absorbed], 11]
     - ["deceive", {cont: 9}]
@@ -308,13 +306,13 @@
     - ["went up", 13]
     - ["into", 14]
     - ["house", 15]
-    - ["of [the] Lord", 16]
+    - ["of [the] lord", 16]
     - ["and", 17]
     - ["opened", 18]
     - ["it", 19]
     - ["in front of", 20]
     - ["[the]"]
-    - ["Lord.", 21]
+    - ["lord.", 21]
 
 - verse: 15
   status: draft
@@ -324,13 +322,13 @@
     - ["prayed", [2, pray, "προσεύχομαι"]]
     - ["to", [4, to]]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["saying", 6]
 
 - verse: 16
   status: draft
   literal:
-    - ["[the] Lord Sabaoth", 1, 2]
+    - ["[The] lord Sabaoth", 1, 2]
     - ["God", [3, unrendered], 4]
     - ["of Israel", 5]
     - ["the [one] being seated", 6, 7]
@@ -353,17 +351,17 @@
   status: draft
   literal:
     - ["Incline,", [1, incline, "κλίνω"]]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["your", 5]
     - ["ear,", [3, absorbed], 4]
     - ["hearken,", [6, hearken, "εἰσακούω"]]
-    - ["Lord;", 7]
+    - ["lord;", 7]
     - ["open,", 8]
-    - ["Lord,", 9]
+    - ["lord,", 9]
     - ["your", 12]
     - ["eyes,", [10, absorbed], 11]
     - ["look intently,", [13, look-intently, "εἰσβλέπω"]]
-    - ["Lord,", 14]
+    - ["lord,", 14]
     - ["and", 15]
     - ["see", 16]
     - ["the words", 17, 18]
@@ -399,9 +397,9 @@
     - ["into", 6]
     - ["the fire,", 7, 8]
     - ["for", 10]
+    - ["they were", 12]
     - ["not", 9]
     - ["gods", 11]
-    - ["were", 12]
     - ["rather", 13]
     - ["works", 14]
     - ["of hands", 15]
@@ -419,7 +417,7 @@
   literal:
     - ["But", 2]
     - ["now,", 1]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["our", 6]
     - ["God,", [4, absorbed], 5]
     - ["save", 7]
@@ -452,7 +450,7 @@
     - ["said", 9]
     - ["to him,", 10]
     - ["These", 11]
-    - ["the Lord God", 13, 14, 15]
+    - ["the lord God", 13, 14, 15]
     - ["of Israel", 16]
     - ["says,", 12]
     - ["I heard", 17]
@@ -494,13 +492,13 @@
 - verse: 23
   status: draft
   literal:
-    - ["Who", 1]
+    - ["Whom", 1]
     - ["did you taunt", [2, taunt, "ὀνειδίζω"]]
     - ["and", 3]
     - ["you provoked?", [4, provoke, "παροξύνω"]]
     - ["Or", 5]
     - ["to", [6, to]]
-    - ["who", 7]
+    - ["whom", 7]
     - ["did you raise high", [8, raise-high, "ὑψόω"]]
     - ["your", 11]
     - ["voice?", [9, absorbed], 10]
@@ -518,12 +516,12 @@
 - verse: 24
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["through", 2]
     - ["messengers", [3, messenger]]
     - ["you taunted", [4, taunt, "ὀνειδίζω"]]
     - ["[the]"]
-    - ["Lord;", 5]
+    - ["lord;", 5]
     - ["for", 7]
     - ["you", 6]
     - ["said,", 8]
@@ -677,7 +675,7 @@
     - ["which", 10]
     - ["you have sown,", [11, sow, "σπείρω"]]
     - ["but", 13]
-    - ["to the second", 12, [15, attributive], 16]
+    - ["in the second", 12, [15, attributive], 16]
     - ["year", [14, year, "ἐνιαυτός"]]
     - ["the remnant,", 17, [18, remnant, "κατάλειμμα"]]
     - ["but", 20]
@@ -711,7 +709,7 @@
 - verse: 32
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["out of", 2]
     - ["Ierousalem", [3, name, "Ἰερουσαλήμ"]]
     - ["the [ones] left", 5, [6, leave, "καταλείπω"]]
@@ -722,8 +720,8 @@
     - ["mountain", 11]
     - ["of Seion;", [12, name, "Σειών"]]
     - ["the zeal", 13, 14]
-    - ["of [the] Lord Sabaoth", 15, 16]
-    - ["will make", 17]
+    - ["of [the] lord Sabaoth", 15, 16]
+    - ["will do", [17, do]]
     - ["these.", 18]
 
 - verse: 33
@@ -733,7 +731,7 @@
     - ["this", 2]
     - ["so", 3]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["says", 4]
     - ["upon", 6]
     - ["king", 7]
@@ -772,7 +770,7 @@
     - ["he/she/it will not go in at all.", 14, 15, 16]
     - ["These", 17]
     - ["[the]"]
-    - ["Lord", 19]
+    - ["lord", 19]
     - ["says", 18]
 
 - verse: 35
@@ -797,7 +795,7 @@
   literal:
     - ["And", 1]
     - ["angel", 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["went forth", 2]
     - ["and", 5]
     - ["took away", 6]

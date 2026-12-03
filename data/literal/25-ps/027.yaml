@@ -10,7 +10,7 @@
     - ["Of Dauid.", [1, unrendered], 2]
     - ["To", [3, to]]
     - ["you,", 4]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["I shouted,", 6]
     - ["my", 9]
     - ["God,", [7, absorbed], 8]
@@ -36,8 +36,8 @@
     - ["of my", 6]
     - ["supplication", [4, absorbed], 5]
     - ["in", 7]
-    - ["my", [8, infinitive], 10]
-    - ["begging", [9, beg, "δέομαι"]]
+    - ["my", 10]
+    - ["begging", [8, infinitive], [9, beg, "δέομαι"]]
     - ["to", [11, to]]
     - ["you,", 12]
     - ["in", 13]
@@ -46,9 +46,9 @@
     - ["my", 18]
     - ["hands", 17]
     - ["into", 19]
-    - ["temple", 20]
+    - ["your", 22]
     - ["holy", 21]
-    - ["of you.", 22]
+    - ["temple.", 20]
 
 - verse: 3
   status: draft
@@ -62,8 +62,9 @@
     - ["with", 9]
     - ["working", [10, work, "ἐργάζομαι"]]
     - ["unrighteousness", 11]
-    - ["do not destroy together", 12, [13, destroy-together, "συναπόλλυμι"]]
-    - ["me,", 14]
+    - ["do not destroy", 12, [13, destroy-together, "συναπόλλυμι"]]
+    - ["me", 14]
+    - ["together,", {cont: 13}]
     - ["of the [ones] speaking", 15, 16]
     - ["peace", 17]
     - ["with", 18]
@@ -106,7 +107,7 @@
     - ["they did not comprehend", 2, 3]
     - ["into", 4]
     - ["the works", 5, 6]
-    - ["of [the] Lord", 7]
+    - ["of [the] lord", 7]
     - ["and", 8]
     - ["into", 9]
     - ["the works", 10, 11]
@@ -123,8 +124,9 @@
   status: draft
   literal:
     - ["Blessed", 1]
+    - ["[is]"]
     - ["[the]"]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["because", [3, because]]
     - ["he/she/it hearkened", [4, hearken, "εἰσακούω"]]
     - ["to the voice", 5, 6]
@@ -135,7 +137,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["my", 3]
     - ["helper", 2]
     - ["and", 4]
@@ -163,7 +165,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["bulwark", [2, bulwark, "κραταίωμα"]]
     - ["of his", 5]
     - ["people,", [3, absorbed], 4]

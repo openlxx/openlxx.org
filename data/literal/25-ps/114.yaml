@@ -9,7 +9,7 @@
   literal:
     - ["Hallelouia.", 1]
     - ["I loved", 2]
-    - ["that", 3]
+    - ["because", [3, because]]
     - ["God", [5, unrendered], 6]
     - ["will hearken", [4, hearken, "εἰσακούω"]]
     - ["to the voice", 7, 8]
@@ -51,10 +51,10 @@
   literal:
     - ["And", 1]
     - ["the name", 2, 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["I called upon", [5, call-upon, "ἐπικαλέω"]]
-    - ["O,", 6]
-    - ["Lord,", 7]
+    - ["O", 6]
+    - ["lord,", 7]
     - ["deliver", 8]
     - ["my", 11]
     - ["soul.", [9, absorbed], 10]
@@ -65,17 +65,17 @@
     - ["Merciful", 1]
     - ["and", 2]
     - ["righteous", 3]
-    - ["the Lord,", 4, 5]
+    - ["the lord,", 4, 5]
     - ["and", 6]
-    - ["the Lord our God", 7, 8, 9, 10]
-    - ["has mercy on.", [11, have-mercy, "ἐλεέω"]]
+    - ["the lord our God", 7, 8, 9, 10]
+    - ["has mercy.", [11, have-mercy, "ἐλεέω"]]
 
 - verse: 6
   status: draft
   literal:
     - ["Guarding", 1]
     - ["the infants", 2, [3, infant, "νήπιος"]]
-    - ["the Lord;", 4, 5]
+    - ["the lord;", 4, 5]
     - ["I was humbled,", [6, humble, "ταπεινόω"]]
     - ["and", 7]
     - ["he/she/it saved", 8]
@@ -92,9 +92,10 @@
     - ["rest,", [6, absorbed], 7]
     - ["because", [9, because]]
     - ["[the]"]
-    - ["Lord", 10]
-    - ["did kindness", [11, do-kindness, "εὐεργετέω"]]
-    - ["you;", 12]
+    - ["lord", 10]
+    - ["did", [11, do-kindness, "εὐεργετέω"]]
+    - ["you", 12]
+    - ["kindness;", {cont: 11}]
 
 - verse: 8
   status: draft
@@ -121,7 +122,7 @@
     - ["I will be well-pleasing", [1, be-well-pleasing, "εὐαρεστέω"]]
     - ["in front of", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["in", 4]
     - ["country", 5]
     - ["of living.", 6]

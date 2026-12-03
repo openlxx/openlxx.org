@@ -42,7 +42,7 @@
     - ["And", 1]
     - ["he/she/it said,", 2]
     - ["[The]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["out of", 4]
     - ["Seion", [5, name, "Σειών"]]
     - ["spoke forth,", [6, speak-forth, "φθέγγομαι"]]
@@ -66,7 +66,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said,", 2]
     - ["Upon", 4]
     - ["the three", 5, 6]
@@ -128,7 +128,7 @@
     - ["will be captured", [18, capture, "αἰχμαλωτεύω"]]
     - ["summoned,", [21, summoned, "ἐπίκλητος"]]
     - ["[the]"]
-    - ["Lord", 23]
+    - ["lord", 23]
     - ["says.", 22]
 
 - verse: 6
@@ -136,7 +136,7 @@
   literal:
     - ["These", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["says,", 2]
     - ["Upon", 4]
     - ["the three", 5, 6]
@@ -149,11 +149,11 @@
     - ["them", 15]
     - ["back,", {cont: 14}]
     - ["on account of", 16]
-    - ["their", [17, infinitive], 19]
-    - ["capturing", [18, capture, "αἰχμαλωτεύω"]]
+    - ["their", 19]
+    - ["capturing", [17, infinitive], [18, capture, "αἰχμαλωτεύω"]]
     - ["captivity", 20]
     - ["of Salomon,", [21, unrendered], [22, name, "Σαλωμών"]]
-    - ["of shutting up", [23, infinitive], [24, shut-up, "συγκλείω"]]
+    - ["to shut up", [23, infinitive], [24, shut-up, "συγκλείω"]]
     - ["into", 25]
     - ["Idoumaia;", [26, unrendered], [27, name, "Ἰδουμαία"]]
 
@@ -168,7 +168,7 @@
     - ["of Gaza,", [7, name, "Γάζα"]]
     - ["and", 8]
     - ["he/she/it will devour", 9]
-    - ["her", 11]
+    - ["its", 11]
     - ["foundations.", 10]
 
 - verse: 8
@@ -195,7 +195,7 @@
     - ["of the Phylistieim", 22, [23, name, "ἀλλόφυλος"]]
     - ["will perish,", [19, perish]]
     - ["[the]"]
-    - ["Lord", 25]
+    - ["lord", 25]
     - ["says.", 24]
 
 - verse: 9
@@ -203,7 +203,7 @@
   literal:
     - ["These", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["says,", 2]
     - ["Upon", 4]
     - ["the three", 5, 6]
@@ -213,7 +213,7 @@
     - ["upon", 10]
     - ["the four", 11, 12]
     - ["I will not turn", 13, [14, turn-back, "ἀποστρέφω"]]
-    - ["her", 15]
+    - ["it", 15]
     - ["back,", {cont: 14}]
     - ["because", [16, because], [17, anth-phrase]]
     - ["they shut up", 18]
@@ -237,7 +237,7 @@
     - ["of Tyros,", 7]
     - ["and", 8]
     - ["he/she/it will devour", 9]
-    - ["her", 12]
+    - ["its", 12]
     - ["foundations.", [10, absorbed], 11]
 
 - verse: 11
@@ -245,7 +245,7 @@
   literal:
     - ["These", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["says,", 2]
     - ["Upon", 4]
     - ["the three", 5, 6]
@@ -301,7 +301,7 @@
   literal:
     - ["These", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["says,", 2]
     - ["Upon", 4]
     - ["the three", 5, 6]
@@ -364,8 +364,7 @@
     - ["and", 11]
     - ["their", 14]
     - ["rulers", [12, absorbed], 13]
-    - ["upon", 15]
-    - ["the same,", 16, [17, same]]
+    - ["upon the same,", 15, 16, [17, same]]
     - ["[the]"]
-    - ["Lord", 19]
+    - ["lord", 19]
     - ["says.", 18]

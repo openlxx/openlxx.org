@@ -21,23 +21,23 @@
     - ["you accounted", [3, account, "ἡγέομαι"]]
     - ["in", 4]
     - ["judgment?", 5]
-    - ["You", 6]
-    - ["who", 7]
+    - ["Who", 7]
     - ["are", 8]
+    - ["you", 6]
     - ["that", 9]
     - ["you said,", 10]
     - ["Righteous", 11]
     - ["I am", 12]
     - ["in front of", 13]
     - ["[the]"]
-    - ["Lord?", 14]
+    - ["lord?", 14]
 
 - verse: 4
   status: draft
   literal:
     - ["I", 1]
-    - ["to you", 2]
     - ["will give", 3]
+    - ["to you", 2]
     - ["response", 4]
     - ["and", 5]
     - ["to the three", 6, 7]
@@ -167,14 +167,14 @@
   literal:
     - ["For", 2]
     - ["amiss", [1, amiss, "ἄτοπος"]]
-    - ["the Lord", 5, 6]
+    - ["the lord", 5, 6]
     - ["does not wish", 3, 4]
     - ["to see;", 7]
     - ["for", 9]
     - ["he", 8]
     - ["the Almighty", 10, 11]
-    - ["observer", [12, observer, "ὁρατής"]]
     - ["is", 13]
+    - ["observer", [12, observer, "ὁρατής"]]
 
 - verse: 14
   status: draft
@@ -200,8 +200,9 @@
   literal:
     - ["And", 1]
     - ["now", 2]
-    - ["that", 3]
-    - ["he is not", 4, 5]
+    - ["because", [3, because]]
+    - ["[there]"]
+    - ["is not", 4, 5]
     - ["visiting", [6, visit, "ἐπισκέπτομαι"]]
     - ["his/its", 8]
     - ["wrath,", 7]

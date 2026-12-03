@@ -19,7 +19,7 @@
     - ["every", [13, every]]
     - ["servile", [15, servile, "λατρευτός"]]
     - ["work", 14]
-    - ["you will not make;", 16, 17]
+    - ["you will not do;", 16, [17, do]]
     - ["day", 18]
     - ["of signal", [19, signal, "σημασία"]]
     - ["will be", 20]
@@ -34,7 +34,7 @@
     - ["into", 4]
     - ["odor", 5]
     - ["of fragrance", 6]
-    - ["to [the] Lord,", 7]
+    - ["to [the] lord,", 7]
     - ["one", 9]
     - ["calf", 8]
     - ["out of", 10]
@@ -103,6 +103,7 @@
     - ["libations,", [11, absorbed], [12, libation, "σπονδή"]]
     - ["and", 14]
     - ["the whole burnt offerings", 15, 16]
+    - ["[are]"]
     - ["through", 17]
     - ["all", 18]
     - ["and", 19]
@@ -117,7 +118,7 @@
     - ["into", 31]
     - ["odor", 32]
     - ["of fragrance", 33]
-    - ["of [the] Lord.", 34]
+    - ["of [the] lord.", 34]
 
 - verse: 7
   status: draft
@@ -149,7 +150,7 @@
     - ["odor", 5]
     - ["of fragrance", 6]
     - ["fruit offerings", [7, fruit-offering, "κάρπωμα"]]
-    - ["to [the] Lord,", 8]
+    - ["to [the] lord,", 8]
     - ["one", 10]
     - ["calf", 9]
     - ["out of", 11]
@@ -159,8 +160,8 @@
     - ["yearling", [16, yearling, "ἐνιαύσιος"]]
     - ["lambs", [15, lamb, "ἀμνός"]]
     - ["seven,", 17]
-    - ["unblemished", 18]
     - ["they will be", 19]
+    - ["unblemished", 18]
     - ["to you;", 20]
 
 - verse: 9
@@ -225,7 +226,7 @@
     - ["odor", 35]
     - ["of fragrance,", 36]
     - ["fruit offering", [37, fruit-offering, "κάρπωμα"]]
-    - ["to [the] Lord.", 38]
+    - ["to [the] lord.", 38]
 
 - verse: 12
   status: draft
@@ -233,9 +234,9 @@
     - ["And", 1]
     - ["on the fifteenth", 2, [3, fifteenth, "πεντεκαιδέκατος"]]
     - ["day", 4]
-    - ["of the seventh", 5, [7, attributive], 8]
+    - ["of this", 9]
+    - ["seventh", [5, absorbed], [7, attributive], 8]
     - ["month", [6, month, "μήν"]]
-    - ["this", 9]
     - ["summoned", [10, summoned, "ἐπίκλητος"]]
     - ["holy", 11]
     - ["will be", 12]
@@ -243,12 +244,12 @@
     - ["every", [14, every]]
     - ["servile", [16, servile, "λατρευτός"]]
     - ["work", 15]
-    - ["you will not make;", 17, 18]
+    - ["you will not do;", 17, [18, do]]
     - ["and", 19]
     - ["keep feast", [20, keep-feast, "ἑορτάζω"]]
     - ["it", 21]
     - ["feast", 22]
-    - ["of [the] Lord", 23]
+    - ["of [the] lord", 23]
     - ["seven", 24]
     - ["days.", 25]
 
@@ -262,7 +263,7 @@
     - ["into", 5]
     - ["odor", 6]
     - ["of fragrance", 7]
-    - ["of [the] Lord,", 8]
+    - ["of [the] lord,", 8]
     - ["on the first", 9, [11, attributive], 12]
     - ["day", 10]
     - ["calves", [13, calf, "μόσχος"]]
@@ -276,8 +277,8 @@
     - ["yearling", [22, yearling, "ἐνιαύσιος"]]
     - ["lambs", [21, lamb, "ἀμνός"]]
     - ["fourteen,", [23, fourteen, "δεκατέσσαρες"]]
-    - ["unblemished", 24]
-    - ["they will be;", 25]
+    - ["they will be", 25]
+    - ["unblemished;", 24]
 
 - verse: 14
   status: draft
@@ -562,8 +563,7 @@
     - ["rams,", [7, ram, "κριός"]]
     - ["yearling", [10, yearling, "ἐνιαύσιος"]]
     - ["lambs", [9, lamb, "ἀμνός"]]
-    - ["ten", 11]
-    - ["four", 12]
+    - ["fourteen", [11, teen-phrase], [12, teen]]
     - ["unblemished;", 13]
 
 - verse: 30
@@ -671,7 +671,7 @@
     - ["every", [9, every]]
     - ["servile", [11, servile, "λατρευτός"]]
     - ["work", 10]
-    - ["you will not make", 12, 13]
+    - ["you will not do", 12, [13, do]]
     - ["in", 14]
     - ["it.", 15]
 
@@ -685,7 +685,7 @@
     - ["odor", 5]
     - ["of fragrance,", 6]
     - ["fruit offerings", [7, fruit-offering, "κάρπωμα"]]
-    - ["of [the] Lord;", 8]
+    - ["of [the] lord;", 8]
     - ["one", 10]
     - ["calf,", 9]
     - ["one", 12]
@@ -739,8 +739,8 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["you will make", 2]
-    - ["to [the] Lord", 3]
+    - ["you will do", [2, do]]
+    - ["to [the] lord", 3]
     - ["in", 4]
     - ["your", 7]
     - ["feasts,", [5, absorbed], [6, feast, "ἑορτή"]]
@@ -776,6 +776,6 @@
     - ["all", 8]
     - ["as many as", 9]
     - ["[the]"]
-    - ["Lord", 11]
+    - ["lord", 11]
     - ["commanded", 10]
     - ["Moyses.", [12, unrendered], 13]

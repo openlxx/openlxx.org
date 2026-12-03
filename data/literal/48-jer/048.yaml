@@ -10,12 +10,12 @@
     - ["To Moab.", [1, unrendered], [2, name, "Μωάβ"]]
     - ["So", 3]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["said,", 4]
     - ["Woe", 6]
     - ["upon", 7]
     - ["Nabau,", [8, name, "Ναβαύ"]]
-    - ["that", 9]
+    - ["because", [9, because]]
     - ["he/she/it was wrecked;", [10, be-wrecked, "ὄλλυμι"]]
     - ["Kariathem", [12, name, "Καριαθέμ"]]
     - ["was taken,", [11, take, "λαμβάνω"]]
@@ -27,7 +27,8 @@
 - verse: 2
   status: draft
   literal:
-    - ["Is not", 1, 2]
+    - ["[There]"]
+    - ["is not", 1, 2]
     - ["further", 3]
     - ["healing", [4, healing, "ἰατρεία"]]
     - ["of Moab,", [5, name, "Μωάβ"]]
@@ -53,7 +54,7 @@
 - verse: 3
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["voice", 2]
     - ["of having shouted", [3, shout, "κράζω"]]
     - ["out of", 4]
@@ -75,7 +76,7 @@
 - verse: 5
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["Haloth", [3, name, "Ἁλώθ"]]
     - ["was filled", 2]
     - ["in", 4]
@@ -147,7 +148,7 @@
     - ["will be destroyed utterly,", 15]
     - ["just as", 18]
     - ["[the]"]
-    - ["Lord", 20]
+    - ["lord", 20]
     - ["said.", 19]
 
 - verse: 9
@@ -156,7 +157,7 @@
     - ["Give", 1]
     - ["signs", 2]
     - ["to Moab,", [3, unrendered], [4, name, "Μωάβ"]]
-    - ["that", 5]
+    - ["because", [5, because]]
     - ["to stroke", [6, stroke, "ἁφή"]]
     - ["he/she/it will be touched,", [7, touch, "ἅπτω"]]
     - ["and", 8]
@@ -175,9 +176,9 @@
   literal:
     - ["Cursed", 1]
     - ["[is]"]
-    - ["the [one] making", 2, 3]
+    - ["the [one] doing", 2, [3, do]]
     - ["the works", 4, 5]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["negligently,", [7, negligently, "ἀμελῶς"]]
     - ["uplifting", [8, uplift, "ἐξαίρω"]]
     - ["his", 10]
@@ -229,7 +230,7 @@
     - ["days", 4]
     - ["come,", 6]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["affirms,", 7]
     - ["and", 9]
     - ["I will send", 10]
@@ -317,7 +318,7 @@
     - ["to him", 2]
     - ["all", 3]
     - ["from round about", 4]
-    - ["of him,", 5]
+    - ["him,", 5]
     - ["all", 6]
     - ["give out", [7, give-out, "ἐκδίδωμι"]]
     - ["his", 9]
@@ -344,7 +345,7 @@
     - ["being seated.", [8, be-seated, "κάθημαι"]]
     - ["Daibon", [9, name, "Δαιβών"]]
     - ["is rubbed out,", [10, rub-out, "ἐκτρίβω"]]
-    - ["that", 11]
+    - ["because", [11, because]]
     - ["Moab", [13, name, "Μωάβ"]]
     - ["was wrecked;", [12, be-wrecked, "ὄλλυμι"]]
     - ["he went up", 14]
@@ -373,14 +374,14 @@
     - ["and", 14]
     - ["say,", 15]
     - ["What", 16]
-    - ["did come to be?", 17]
+    - ["came to be?", 17]
 
 - verse: 20
   status: draft
   literal:
     - ["Moab", [2, name, "Μωάβ"]]
     - ["was put to shame,", [1, put-to-shame, "καταισχύνω"]]
-    - ["that", 3]
+    - ["because", [3, because]]
     - ["he/she/it was crushed;", [4, crush, "συντρίβω"]]
     - ["howl", [5, howl, "ὀλολύζω"]]
     - ["and", 6]
@@ -453,7 +454,7 @@
     - ["of Moab", [12, name, "Μωάβ"]]
     - ["the far", 13, 14]
     - ["and", 15]
-    - ["the near.", 16, 17]
+    - ["the [ones] near.", 16, 17]
 
 - verse: 25
   status: draft
@@ -469,12 +470,13 @@
 - verse: 26
   status: draft
   literal:
-    - ["Make drunk", [1, make-drunk, "μεθύσκω"]]
-    - ["him,", 2]
-    - ["that", 3]
+    - ["Make", [1, make-drunk, "μεθύσκω"]]
+    - ["him", 2]
+    - ["drunk,", {cont: 1}]
+    - ["because", [3, because]]
     - ["upon", 4]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["he/she/it was magnified;", [6, magnify, "μεγαλύνω"]]
     - ["and", 7]
     - ["Moab", [9, name, "Μωάβ"]]
@@ -505,7 +507,7 @@
     - ["your", 12]
     - ["thefts", [11, theft, "κλοπή"]]
     - ["he/she/it was found,", 13]
-    - ["that", 14]
+    - ["because", [14, because]]
     - ["you were battling", [15, battle, "πολεμέω"]]
     - ["him.", 16]
 
@@ -646,7 +648,7 @@
     - ["and", 16]
     - ["message", [17, message, "ἀγγελία"]]
     - ["of Salaseia,", [18, name, "Σαλασειά"]]
-    - ["that", 19]
+    - ["because", [19, because]]
     - ["also", [20, also]]
     - ["the water", 21, 22]
     - ["of Nebrein", [23, name, "Νεβρείν"]]
@@ -661,7 +663,7 @@
     - ["I will destroy", 2]
     - ["Moab,", [3, unrendered], [4, name, "Μωάβ"]]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["affirms,", 5]
     - ["going up", 7]
     - ["upon", 8]
@@ -732,10 +734,10 @@
     - ["upon", 8]
     - ["her/its", 10]
     - ["streets,", [9, street, "πλατεῖα"]]
-    - ["that", 11]
+    - ["because", [11, because]]
     - ["I crushed,", [12, crush, "συντρίβω"]]
     - ["[the]"]
-    - ["Lord", 14]
+    - ["lord", 14]
     - ["affirms,", 13]
     - ["as", 15]
     - ["container", [16, container, "ἀγγεῖον"]]
@@ -762,16 +764,16 @@
     - ["and", 13]
     - ["resentment", [14, resentment, "ἐγκότημα"]]
     - ["to all", 15]
-    - ["the round about", 16, 17]
-    - ["of her/it.", 18]
+    - ["the [ones] round about", 16, 17]
+    - ["her/it.", 18]
 
 - verse: 40
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["so", 2]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["said", 3]
 
 - verse: 41
@@ -791,9 +793,9 @@
     - ["will perish", [2, perish]]
     - ["from", 4]
     - ["crowd,", 5]
-    - ["that", 6]
+    - ["because", [6, because]]
     - ["upon", 7]
-    - ["the Lord", 8, 9]
+    - ["the lord", 8, 9]
     - ["he/she/it was magnified.", [10, magnify, "μεγαλύνω"]]
 
 - verse: 43
@@ -826,7 +828,7 @@
     - ["will be seized", [17, seize, "συλλαμβάνω"]]
     - ["in", 18]
     - ["the trap;", 19, [20, trap, "παγίς"]]
-    - ["that", 21]
+    - ["because", [21, because]]
     - ["I will bring on", [22, bring-on, "ἐπάγω"]]
     - ["these", 23]
     - ["upon", 24]

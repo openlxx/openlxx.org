@@ -15,7 +15,7 @@
     - ["the priest,", 8, 9]
     - ["according as", 10]
     - ["[the]"]
-    - ["Lord", 12]
+    - ["lord", 12]
     - ["directed", 11]
     - ["Moyses.", [13, unrendered], 14]
 
@@ -61,7 +61,7 @@
     - ["twisted;", [25, attributive], [26, twist, "κλώθω"]]
     - ["woven", [28, woven, "ὑφαντός"]]
     - ["work", 27]
-    - ["they made", 29]
+    - ["they did", [29, do]]
     - ["it;", 30]
 
 - verse: 4
@@ -85,7 +85,7 @@
   literal:
     - ["Out of", 1]
     - ["him/it", 2]
-    - ["they made,", 3]
+    - ["they did,", [3, do]]
     - ["out of", 4]
     - ["gold", 5]
     - ["and", 6]
@@ -100,7 +100,7 @@
     - ["fine linen,", 14]
     - ["according as", 16]
     - ["[the]"]
-    - ["Lord", 18]
+    - ["lord", 18]
     - ["directed", 17]
     - ["Moyses.", [19, unrendered], 20]
 
@@ -140,7 +140,7 @@
     - ["of Israel,", 13]
     - ["according as", 14]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["directed", 15]
     - ["Moyses.", [17, unrendered], 18]
 
@@ -188,11 +188,11 @@
   literal:
     - ["And", 1]
     - ["stone-set", [6, stone-set, "κατάλιθος"]]
-    - ["weaving", [5, weaving, "ὕφασμα"]]
     - ["was woven together", [2, weave-together, "συνυφαίνω"]]
     - ["in", 3]
     - ["him/it", 4]
-    - ["four-rowed,", [7, four-rowed, "τετράστιχος"]]
+    - ["four-rowed", [7, four-rowed, "τετράστιχος"]]
+    - ["weaving,", [5, weaving, "ὕφασμα"]]
     - ["row", [8, row, "στίχος"]]
     - ["of stones;", 9]
     - ["sardius", 10]
@@ -410,7 +410,7 @@
     - ["the shoulder-piece,", 32, [33, shoulder-piece, "ἐπωμίς"]]
     - ["according as", 34]
     - ["[the]"]
-    - ["Lord", 36]
+    - ["lord", 36]
     - ["directed", 35]
     - ["Moyses.", [37, unrendered], 38]
 
@@ -447,7 +447,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["they made", 2]
+    - ["they did", [2, do]]
     - ["upon", 3]
     - ["the hem", 4, [5, hem, "λῶμα"]]
     - ["of the undergarment", 6, [7, undergarment, "ὑποδύτης"]]
@@ -499,7 +499,7 @@
     - ["ministering,", [12, infinitive], [13, minister, "λειτουργέω"]]
     - ["according as", 14]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["directed", 15]
     - ["Moyses.", [17, unrendered], 18]
 
@@ -530,6 +530,7 @@
     - ["fine linen,", 10]
     - ["and", 11]
     - ["the breeches", 12, [13, breeches, "περισκελής"]]
+    - ["[are]"]
     - ["out of", 14]
     - ["twisted", [16, twist, "κλώθω"]]
     - ["fine linen,", 15]
@@ -554,7 +555,7 @@
     - ["which", 16]
     - ["manner", 17]
     - ["[the]"]
-    - ["Lord", 19]
+    - ["lord", 19]
     - ["directed", 18]
     - ["Moyses.", [20, unrendered], 21]
 
@@ -577,7 +578,7 @@
     - ["figured", [17, figure, "ἐκτυπόω"]]
     - ["of seal,", [18, seal, "σφραγίς"]]
     - ["Holy thing", [19, holy-thing, "ἁγίασμα"]]
-    - ["to [the] Lord;", 20]
+    - ["to [the] lord;", 20]
 
 - verse: 31
   status: draft
@@ -595,7 +596,7 @@
     - ["which", 13]
     - ["manner", 14]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["directed", 15]
     - ["Moyses.", [17, unrendered], 18]
 
@@ -605,14 +606,14 @@
     - ["And", 1]
     - ["the sons", 3, 4]
     - ["of Israel", 5]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["according as", 6]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["directed", 7]
     - ["Moyses,", [9, unrendered], 10]
     - ["so", 11]
-    - ["they made.", 12]
+    - ["they did.", [12, do]]
     - ["But", 14]
     - ["the remaining", 13, 15]
     - ["gold", 16]
@@ -625,7 +626,7 @@
     - ["them", 25]
     - ["in front of", 26]
     - ["[the]"]
-    - ["Lord;", 27]
+    - ["lord;", 27]
 
 - verse: "1b"
   status: draft
@@ -798,7 +799,7 @@
   literal:
     - ["which", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["directed", 2]
     - ["Moses,", [4, name, "Μωσῆς"]]
     - ["so", 5]
@@ -818,16 +819,16 @@
     - ["the works,", 5, 6]
     - ["and", 7]
     - ["they were", 8]
-    - ["having made", 9]
+    - ["having done", [9, do]]
     - ["them", 10]
     - ["which", 11]
     - ["manner", 12]
     - ["[the]"]
-    - ["Lord", 14]
+    - ["lord", 14]
     - ["directed", 13]
     - ["Moyses,", [15, unrendered], 16]
     - ["so", 17]
-    - ["they made", 18]
+    - ["they did", [18, do]]
     - ["them;", 19]
     - ["and", 20]
     - ["Moyses", 23]

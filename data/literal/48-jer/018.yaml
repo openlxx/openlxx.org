@@ -11,7 +11,7 @@
     - ["having come to be", [3, attributive], 4]
     - ["from", [5, from]]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["to", [7, to]]
     - ["Ieremias", 8]
     - ["saying", 9]
@@ -42,7 +42,7 @@
     - ["and", 7]
     - ["behold", [8, behold]]
     - ["he", 9]
-    - ["was making", 10]
+    - ["was doing", [10, do]]
     - ["work", 11]
     - ["upon", 12]
     - ["the stones,", 13, 14]
@@ -70,14 +70,14 @@
     - ["he/she/it pleased", 20]
     - ["in sight of", 21]
     - ["him/it", 22]
-    - ["to make.", 23]
+    - ["to do.", [23, do]]
 
 - verse: 5
   status: draft
   literal:
     - ["And", 1]
     - ["word", 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
     - ["me", 6]
@@ -86,11 +86,10 @@
 - verse: 6
   status: draft
   literal:
-    - ["If", 1]
+    - ["Will I not be able", [1, question], 6, [7, be-able, "δύναμαι"]]
     - ["just as", 2]
     - ["this", 5]
     - ["potter", [3, absorbed], 4]
-    - ["I will not be able", 6, [7, be-able, "δύναμαι"]]
     - ["to make", [8, infinitive], 9]
     - ["you,", 10]
     - ["house", 11]
@@ -137,7 +136,7 @@
     - ["the bad", 14, 15]
     - ["which", 16]
     - ["I reckoned", [17, reckon, "λογίζομαι"]]
-    - ["to make", [18, infinitive], 19]
+    - ["to do", [18, infinitive], [19, do]]
     - ["to them.", 20]
 
 - verse: 9
@@ -150,7 +149,7 @@
     - ["nation", 5]
     - ["and", 6]
     - ["kingdom", 7]
-    - ["of being rebuilt", [8, infinitive], [9, rebuild, "ἀνοικοδομέω"]]
+    - ["to be rebuilt", [8, infinitive], [9, rebuild, "ἀνοικοδομέω"]]
     - ["and", 10]
     - ["to be implanted,", [11, infinitive], [12, implant, "καταφυτεύω"]]
 
@@ -158,7 +157,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["they make", 2]
+    - ["they do", [2, do]]
     - ["the evil", 3, 4]
     - ["in front of", 5]
     - ["me", 6]
@@ -172,7 +171,7 @@
     - ["the good", 16, 17]
     - ["which", 18]
     - ["I spoke", 19]
-    - ["to make", [20, infinitive], 21]
+    - ["to do", [20, infinitive], [21, do]]
     - ["to them.", 22]
 
 - verse: 11
@@ -209,7 +208,7 @@
     - ["way,", 27]
     - ["and", 31]
     - ["more good", [32, good, "καλός"]]
-    - ["you will make", 33]
+    - ["you will do", [33, do]]
     - ["your", 36]
     - ["practices.", [34, absorbed], [35, practice, "ἐπιτήδευμα"]]
 
@@ -219,7 +218,7 @@
     - ["And", 1]
     - ["they said,", 2]
     - ["We will be manly,", [3, be-manly, "ἀνδρίζομαι"]]
-    - ["that", 4]
+    - ["because", [4, because]]
     - ["behind", 5]
     - ["our", 8]
     - ["turnings", [6, absorbed], [7, turning, "ἀποστροφή"]]
@@ -230,7 +229,7 @@
     - ["of his/its", 16]
     - ["evil", [14, absorbed], [17, attributive], 18]
     - ["heart", 15]
-    - ["we will make.", 19]
+    - ["we will do.", [19, do]]
 
 - verse: 13
   status: draft
@@ -239,7 +238,7 @@
     - ["this", 2]
     - ["these", 3]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["says,", 4]
     - ["Ask", 6]
     - ["indeed", 7]
@@ -277,7 +276,7 @@
 - verse: 15
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["my", 5]
     - ["people", 4]
     - ["forgot", 2]
@@ -378,7 +377,7 @@
   literal:
     - ["Hearken", [1, hearken, "εἰσακούω"]]
     - ["to me,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["and", 4]
     - ["hearken", [5, hearken, "εἰσακούω"]]
     - ["to the voice", 6, 7]
@@ -388,12 +387,11 @@
 - verse: 20
   status: draft
   literal:
-    - ["If", 1]
-    - ["he/she/it is paid back", [2, pay-back, "ἀνταποδίδωμι"]]
+    - ["Is he/she/it paid back", [1, question], [2, pay-back, "ἀνταποδίδωμι"]]
     - ["in place of", 3]
     - ["good", 4]
     - ["bad?", 5]
-    - ["That", 6]
+    - ["Because", [6, because]]
     - ["they talked with", [7, talk-with, "συλλαλέω"]]
     - ["utterances", 8]
     - ["against", [9, against]]
@@ -410,7 +408,7 @@
     - ["according to", 22]
     - ["your", 24]
     - ["face", 23]
-    - ["of speaking", [25, infinitive], 26]
+    - ["to speak", [25, infinitive], 26]
     - ["on behalf of", [27, on-behalf-of]]
     - ["them", 28]
     - ["good,", 29]
@@ -472,7 +470,7 @@
     - ["them", 9]
     - ["robbers", 10]
     - ["all at once,", 11]
-    - ["that", 12]
+    - ["because", [12, because]]
     - ["they took in hand", [13, take-in-hand, "ἐγχειρέω"]]
     - ["word", 14]
     - ["into", 15]
@@ -489,7 +487,7 @@
   literal:
     - ["And", 1]
     - ["you,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["you knew", 4]
     - ["their", 8]
     - ["entire", [6, absorbed], 5]
@@ -518,6 +516,6 @@
     - ["season", 34]
     - ["of your", 36]
     - ["fury", 35]
-    - ["make", 37]
+    - ["do", [37, do]]
     - ["in", 38]
     - ["them.", 39]

@@ -9,7 +9,7 @@
   literal:
     - ["Hear", 1]
     - ["the word", 2, 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["which", 5]
     - ["he/she/it spoke", 6]
     - ["upon", 7]
@@ -22,7 +22,7 @@
   literal:
     - ["These", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["says,", 2]
     - ["According to", 4]
     - ["the ways", 5, 6]
@@ -68,8 +68,9 @@
     - ["hammers", [6, hammer, "σφῦρα"]]
     - ["and", 7]
     - ["nails", [8, nail, "ἧλος"]]
-    - ["they made firm", [9, make-firm, "στερεόω"]]
-    - ["them;", 10]
+    - ["they made", [9, make-firm, "στερεόω"]]
+    - ["them", 10]
+    - ["firm;", {cont: 9}]
     - ["they will put", [11, put, "τίθημι"]]
     - ["them", 12]
     - ["and", 13]
@@ -146,8 +147,8 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 1]
-    - ["having made", [2, attributive], 3]
+    - ["lord", 1]
+    - ["the [one] having made", 2, 3]
     - ["the earth", 4, 5]
     - ["in", 6]
     - ["his", 9]
@@ -240,7 +241,7 @@
     - ["his", 14]
     - ["inheritance,", 13]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["[is]"]
     - ["name", 16]
     - ["to him.", 17]
@@ -262,7 +263,7 @@
     - ["Because", [1, because]]
     - ["these", 2]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["says,", 3]
     - ["Behold", [5, behold]]
     - ["I", 6]
@@ -334,7 +335,7 @@
     - ["the shepherds", 2, 3]
     - ["acted senselessly,", [4, act-senselessly, "ἀφρονεύομαι"]]
     - ["and", 5]
-    - ["the Lord", 6, 7]
+    - ["the lord", 6, 7]
     - ["they did not seek;", 8, 9]
     - ["because of", [10, because-of]]
     - ["this", 11]
@@ -357,7 +358,7 @@
     - ["out of", 8]
     - ["earth", 9]
     - ["of north", 10]
-    - ["of appointing", [11, infinitive], [12, appoint, "τάσσω"]]
+    - ["to appoint", [11, infinitive], [12, appoint, "τάσσω"]]
     - ["the cities", 13, 14]
     - ["of Ioudas", 15]
     - ["into", 16]
@@ -370,7 +371,7 @@
   status: draft
   literal:
     - ["I know,", 1]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["that", 3]
     - ["not", [4, not]]
     - ["of the human", 5, 6]
@@ -390,7 +391,7 @@
   literal:
     - ["Discipline", [1, discipline, "παιδεύω"]]
     - ["us,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["except", 4]
     - ["in", 5]
     - ["judgment", 6]
@@ -401,8 +402,8 @@
     - ["so that", 11]
     - ["not", 12]
     - ["few", [13, few, "ὀλίγος"]]
-    - ["us", 14]
-    - ["you may make.", 15]
+    - ["you may make", 15]
+    - ["us.", 14]
 
 - verse: 25
   status: draft

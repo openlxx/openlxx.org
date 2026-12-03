@@ -40,8 +40,8 @@
     - ["son,", 2]
     - ["which", 3]
     - ["I", 4]
-    - ["to you", 5]
-    - ["command,", 6]
+    - ["command", 6]
+    - ["you,", 5]
     - ["and", 7]
     - ["be saved;", [8, save, "σῴζω"]]
     - ["for", 10]
@@ -105,8 +105,8 @@
     - ["ways,", [10, absorbed], 11]
     - ["and", 13]
     - ["come to be", [14, come-to-be, "γίνομαι"]]
-    - ["than that", 15]
-    - ["wiser;", [16, wise, "σοφός"]]
+    - ["wiser", [16, wise, "σοφός"]]
+    - ["than that;", 15]
 
 - verse: 7
   status: draft
@@ -131,7 +131,7 @@
     - ["of summer", [2, summer, "θέρος"]]
     - ["the nourishment,", 3, 4]
     - ["and", [6, and]]
-    - ["many", 5]
+    - ["much", 5]
     - ["in", 7]
     - ["the reaping", 8, [9, reaping, "ἄμητος"]]
     - ["he/she/it makes", 10]
@@ -153,7 +153,7 @@
     - ["the labor", 11, 13]
     - ["as", 14]
     - ["venerable", [15, venerable, "σεμνός"]]
-    - ["he/she/it makes;", 16]
+    - ["he/she/it does;", [16, do]]
 
 - verse: "8b"
   status: draft
@@ -167,8 +167,8 @@
     - ["health", [8, health, "ὑγίεια"]]
     - ["offer,", 9]
     - ["but", 11]
-    - ["longed for", [10, longed-for, "ποθεινός"]]
     - ["she is", 12]
+    - ["longed for", [10, longed-for, "ποθεινός"]]
     - ["to all", 13]
     - ["and", 14]
     - ["illustrious;", [15, illustrious, "ἐπίδοξος"]]
@@ -187,8 +187,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["Until", 1]
-    - ["what,", 2]
+    - ["Until what,", 1, 2]
     - ["lazy,", 3]
     - ["you lie flat?", [4, lie-flat, "κατάκειμαι"]]
     - ["But", 6]
@@ -303,8 +302,8 @@
     - ["comes,", 4]
     - ["breakthrough", [8, breakthrough, "διακοπή"]]
     - ["and", 9]
-    - ["rupture", [10, rupture, "συντριβή"]]
-    - ["incurable;", [11, incurable, "ἀνίατος"]]
+    - ["incurable", [11, incurable, "ἀνίατος"]]
+    - ["rupture;", [10, rupture, "συντριβή"]]
 
 - verse: 16
   status: draft
@@ -326,8 +325,8 @@
   literal:
     - ["eye", 1]
     - ["of insulter,", [2, insulter, "ὑβριστής"]]
-    - ["tongue", 3]
-    - ["unrighteous,", 4]
+    - ["unrighteous", 4]
+    - ["tongue,", 3]
     - ["hands", 5]
     - ["pouring out", [6, pour-out, "ἐκχέω"]]
     - ["blood", 7]

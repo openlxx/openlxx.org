@@ -240,7 +240,8 @@
     - ["Omousei.", [5, name, "Ὀμουσεί"]]
     - ["And", 6]
     - ["these", 7]
-    - ["families", [8, absorbed], 9]
+    - ["[are]"]
+    - ["the families", 8, 9]
     - ["of Leui", [10, unrendered], 11]
     - ["according to", 12]
     - ["their", 14]
@@ -405,7 +406,7 @@
     - ["of singing", [8, sing, "ᾄδω"]]
     - ["in", 9]
     - ["house", 10]
-    - ["of [the] Lord", 11]
+    - ["of [the] lord", 11]
     - ["in", 12]
     - ["the rest", 13, [14, rest, "κατάπαυσις"]]
     - ["of the ark.", 15, 16]
@@ -443,6 +444,7 @@
   literal:
     - ["And", 1]
     - ["these", 2]
+    - ["[are]"]
     - ["the [ones] having stood", 3, 4]
     - ["and", 5]
     - ["their", 8]
@@ -677,6 +679,7 @@
   literal:
     - ["And", 1]
     - ["these", 2]
+    - ["[are]"]
     - ["sons", 3]
     - ["of Aaron;", 4]
     - ["Eleazar", 5]
@@ -730,6 +733,7 @@
   literal:
     - ["And", 1]
     - ["these", 2]
+    - ["[are]"]
     - ["their", [3, absorbed], 5]
     - ["habitations", [4, habitation, "κατοικία"]]
     - ["in", 6]
@@ -758,10 +762,10 @@
     - ["in", 6]
     - ["Ioudaia", [7, unrendered], 8]
     - ["and", 9]
-    - ["her", 12]
+    - ["its", 12]
     - ["outskirts", [10, absorbed], [11, outskirts, "περισπόριον"]]
     - ["round about", 13]
-    - ["of her.", 14]
+    - ["it.", 14]
 
 - verse: 56
   status: draft
@@ -790,7 +794,7 @@
     - ["and", 12]
     - ["Lobna", [13, unrendered], [14, name, "Λοβνά"]]
     - ["and", 15]
-    - ["her", 18]
+    - ["its", 18]
     - ["outskirts,", [16, absorbed], [17, outskirts, "περισπόριον"]]
     - ["and", 19]
     - ["Selna", [20, unrendered], [21, name, "Σελνά"]]
@@ -814,7 +818,7 @@
     - ["and", 8]
     - ["Dabeir", [9, unrendered], [10, name, "Δαβείρ"]]
     - ["and", 11]
-    - ["her", 14]
+    - ["its", 14]
     - ["outskirts,", [12, absorbed], [13, outskirts, "περισπόριον"]]
 
 - verse: 59
@@ -880,8 +884,8 @@
     - ["of tribe", 16]
     - ["of Manasse", 17]
     - ["to lot", [18, lot, "κλῆρος"]]
-    - ["cities", 19]
-    - ["ten.", 20]
+    - ["ten", 20]
+    - ["cities.", 19]
 
 - verse: 62
   status: draft
@@ -906,8 +910,8 @@
     - ["of Manasse", 19]
     - ["in", 20]
     - ["Basan", [21, unrendered], [22, name, "Βασάν"]]
-    - ["cities", 23]
-    - ["thirteen.", [24, thirteen, "τρισκαίδεκα"]]
+    - ["thirteen", [24, thirteen, "τρισκαίδεκα"]]
+    - ["cities.", 23]
 
 - verse: 63
   status: draft
@@ -928,9 +932,8 @@
     - ["tribe", 15]
     - ["of Zaboulon", 16]
     - ["to lot", [17, lot, "κλῆρος"]]
-    - ["cities", 18]
-    - ["ten", 19]
-    - ["two.", 20]
+    - ["twelve", [19, teen-phrase], [20, teen]]
+    - ["cities.", 18]
 
 - verse: 64
   status: draft
@@ -1016,7 +1019,7 @@
     - ["and", 8]
     - ["Baithoron", [9, unrendered], [10, name, "Βαιθωρών"]]
     - ["and", 11]
-    - ["her", 14]
+    - ["its", 14]
     - ["outskirts,", [12, absorbed], [13, outskirts, "περισπόριον"]]
 
 - verse: 69
@@ -1065,7 +1068,7 @@
     - ["out of", 11]
     - ["Basan", [12, unrendered], [13, name, "Βασάν"]]
     - ["and", 14]
-    - ["her", 17]
+    - ["its", 17]
     - ["outskirts,", [15, absorbed], [16, outskirts, "περισπόριον"]]
     - ["and", 18]
     - ["the Aseroth", 19, [20, aseroth, "ἀσηρώθ"]]
@@ -1137,7 +1140,7 @@
     - ["in", 7]
     - ["Galilaia", [8, unrendered], [9, name, "Γαλιλαία"]]
     - ["and", 10]
-    - ["her", 13]
+    - ["its", 13]
     - ["outskirts,", [11, absorbed], [12, outskirts, "περισπόριον"]]
     - ["and", 14]
     - ["Chamoth", [15, unrendered], [16, name, "Χαμώθ"]]
@@ -1161,7 +1164,7 @@
     - ["of Zaboulon", 8]
     - ["Rhemmon", [9, unrendered], [10, name, "Ῥεμμών"]]
     - ["and", 11]
-    - ["her", 14]
+    - ["its", 14]
     - ["outskirts,", [12, absorbed], [13, outskirts, "περισπόριον"]]
     - ["and", 15]
     - ["Thachcheia", [16, unrendered], [17, name, "Θαχχειά"]]
@@ -1228,10 +1231,10 @@
     - ["and", 1]
     - ["Hesebon", [2, unrendered], [3, name, "Ἑσεβών"]]
     - ["and", 4]
-    - ["her", 7]
+    - ["its", 7]
     - ["outskirts,", [5, absorbed], [6, outskirts, "περισπόριον"]]
     - ["and", 8]
-    - ["the Gazer", 9, [10, jazer, "Γάζερ"]]
+    - ["Gazer", [9, unrendered], [10, jazer, "Γάζερ"]]
     - ["and", 11]
     - ["its", 14]
     - ["outskirts.", [12, absorbed], [13, outskirts, "περισπόριον"]]

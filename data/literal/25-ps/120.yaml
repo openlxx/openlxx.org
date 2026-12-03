@@ -28,7 +28,7 @@
     - ["[is]"]
     - ["from", [4, from]]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["having made", [6, attributive], [7, make, "ποιέω"]]
     - ["the heaven", 8, 9]
     - ["and", 10]
@@ -61,18 +61,18 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["will guard", 2]
     - ["you,", 3]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["[is]"]
     - ["your", 6]
     - ["shelter", [5, shelter, "σκέπη"]]
     - ["upon", 7]
-    - ["hand", 8]
+    - ["your", 10]
     - ["right", 9]
-    - ["of you;", 10]
+    - ["hand;", 8]
 
 - verse: 6
   status: draft
@@ -89,7 +89,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["will guard", 2]
     - ["you", 3]
     - ["from", 4]
@@ -103,7 +103,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["will guard", 2]
     - ["your", 5]
     - ["entrance", [3, absorbed], 4]

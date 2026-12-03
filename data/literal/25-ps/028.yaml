@@ -12,15 +12,15 @@
     - ["of closing", [4, closing, "ἐξόδιον"]]
     - ["of tent.", 5]
     - ["Carry", 6]
-    - ["to the Lord,", 7, 8]
+    - ["to the lord,", 7, 8]
     - ["sons", 9]
     - ["of God,", 10]
     - ["carry", 11]
-    - ["to the Lord", 12, 13]
+    - ["to the lord", 12, 13]
     - ["sons", 14]
     - ["of rams;", [15, ram, "κριός"]]
     - ["carry", 16]
-    - ["to the Lord", 17, 18]
+    - ["to the lord", 17, 18]
     - ["glory", 19]
     - ["and", 20]
     - ["honor,", 21]
@@ -29,29 +29,29 @@
   status: draft
   literal:
     - ["carry", 1]
-    - ["to the Lord", 2, 3]
+    - ["to the lord", 2, 3]
     - ["glory", 4]
     - ["to his", 6]
     - ["name;", 5]
     - ["worship", 7]
-    - ["the Lord", 8, 9]
+    - ["the lord", 8, 9]
     - ["in", 10]
-    - ["court", 11]
+    - ["his", 13]
     - ["holy", 12]
-    - ["of him.", 13]
+    - ["court.", 11]
 
 - verse: 3
   status: draft
   literal:
     - ["Voice", 1]
-    - ["of [the] Lord", 2]
+    - ["of [the] lord", 2]
     - ["upon", 3]
     - ["the waters,", 4, 5]
     - ["God", [6, unrendered], 7]
     - ["of the glory", 8, 9]
     - ["thundered,", [10, thunder, "βροντάω"]]
     - ["[the]"]
-    - ["Lord", 11]
+    - ["lord", 11]
     - ["upon", 12]
     - ["many", 14]
     - ["waters.", 13]
@@ -60,11 +60,11 @@
   status: draft
   literal:
     - ["Voice", 1]
-    - ["of [the] Lord", 2]
+    - ["of [the] lord", 2]
     - ["in", 3]
     - ["strength,", 4]
     - ["voice", 5]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["in", 7]
     - ["grandeur.", [8, grandeur, "μεγαλοπρέπεια"]]
 
@@ -72,11 +72,11 @@
   status: draft
   literal:
     - ["Voice", 1]
-    - ["of [the] Lord", 2]
+    - ["of [the] lord", 2]
     - ["crushing", [3, crush, "συντρίβω"]]
     - ["cedars;", [4, cedar, "κέδρος"]]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["will crush", 5]
     - ["the cedars", 7, [8, cedar, "κέδρος"]]
     - ["of Libanos,", [9, unrendered], [10, name, "Λίβανος"]]
@@ -85,8 +85,9 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["he/she/it will make fine", [2, make-fine, "λεπτύνω"]]
+    - ["he/she/it will make", [2, make-fine, "λεπτύνω"]]
     - ["them", 3]
+    - ["fine", {cont: 2}]
     - ["as", 4]
     - ["the calf", 5, 6]
     - ["Libanos;", [7, unrendered], [8, name, "Λίβανος"]]
@@ -100,7 +101,7 @@
   status: draft
   literal:
     - ["Voice", 1]
-    - ["of [the] Lord", 2]
+    - ["of [the] lord", 2]
     - ["breaking through", [3, break-through, "διακόπτω"]]
     - ["flame", 4]
     - ["of fire.", 5]
@@ -109,11 +110,11 @@
   status: draft
   literal:
     - ["Voice", 1]
-    - ["of [the] Lord", 2]
+    - ["of [the] lord", 2]
     - ["rattling", [3, rattle, "συσσείω"]]
     - ["wilderness,", 4]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["will rattle", [5, rattle, "συσσείω"]]
     - ["the wilderness", 7, 8]
     - ["Kades.", [9, name, "Καδής"]]
@@ -122,7 +123,7 @@
   status: draft
   literal:
     - ["Voice", 1]
-    - ["of [the] Lord", 2]
+    - ["of [the] lord", 2]
     - ["framing", [3, frame, "καταρτίζω"]]
     - ["deer,", [4, deer, "ἔλαφος"]]
     - ["and", 5]
@@ -141,12 +142,12 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["the flood", 2, 3]
     - ["will settle;", [4, settle, "κατοικίζω"]]
     - ["and", 5]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["king", 8]
     - ["will sit", [6, sit, "καθίζω"]]
     - ["into", 9]
@@ -156,13 +157,13 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["strength", 2]
     - ["to his", 5]
     - ["people", [3, absorbed], 4]
     - ["will give,", 6]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["will bless", [8, bless, "εὐλογέω"]]
     - ["his", 11]
     - ["people", [9, absorbed], 10]

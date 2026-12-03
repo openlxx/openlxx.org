@@ -12,7 +12,7 @@
     - ["God", 4]
     - ["of gods", [5, god, "θεός"]]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["spoke", 7]
     - ["and", 8]
     - ["called", 9]
@@ -30,7 +30,7 @@
     - ["out of", 1]
     - ["Seion", [2, name, "Σειών"]]
     - ["the seemliness", 3, [4, seemliness, "εὐπρέπεια"]]
-    - ["of his", 7]
+    - ["of his/its", 7]
     - ["beautifulness.", [5, absorbed], [6, beautifulness, "ὡραιότης"]]
 
 - verse: 3
@@ -89,8 +89,8 @@
     - ["righteousness,", [5, absorbed], 6]
     - ["that", 8]
     - ["God", 9]
-    - ["judge", 10]
-    - ["is.", 11]
+    - ["is", 11]
+    - ["judge.", 10]
     - ["Interlude.", [12, interlude, "διάψαλμα"]]
 
 - verse: 7
@@ -147,7 +147,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["my", 2]
     - ["is", 3]
     - ["all", 4]
@@ -263,7 +263,7 @@
     - ["my", 9]
     - ["words", [7, absorbed], 8]
     - ["into", 10]
-    - ["the behind.", 11, 12]
+    - ["the [things] behind.", 11, 12]
 
 - verse: 18
   status: draft

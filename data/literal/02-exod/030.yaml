@@ -26,8 +26,8 @@
     - ["and", 4]
     - ["of cubit", [5, cubit, "πῆχυς"]]
     - ["the width;", 6, [7, width, "εὖρος"]]
-    - ["squared", [8, squared, "τετράγωνος"]]
-    - ["it will be;", 9]
+    - ["it will be", 9]
+    - ["squared;", [8, squared, "τετράγωνος"]]
     - ["and", 10]
     - ["of two", 11]
     - ["cubits", [12, cubit, "πῆχυς"]]
@@ -42,8 +42,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you will gild over", [2, gild-over, "καταχρυσόω"]]
+    - ["you will gild", [2, gild-over, "καταχρυσόω"]]
     - ["them", 3]
+    - ["over", {cont: 2}]
     - ["with pure", [5, pure]]
     - ["gold,", 4]
     - ["its", 8]
@@ -69,8 +70,8 @@
     - ["And", 1]
     - ["two", 2]
     - ["golden", 4]
-    - ["rings", [3, ring, "δακτύλιος"]]
     - ["pure", [5, pure, "καθαρός"]]
+    - ["rings", [3, ring, "δακτύλιος"]]
     - ["you will make", 6]
     - ["under", 7]
     - ["his/its", 11]
@@ -79,7 +80,7 @@
     - ["into", 12]
     - ["the two", 13, 14]
     - ["sides,", [15, side, "κλίτος"]]
-    - ["you will make", 16]
+    - ["you will do", [16, do]]
     - ["in", 17]
     - ["the two", 18, 19]
     - ["sides;", [20, side, "πλευρόν"]]
@@ -103,8 +104,9 @@
     - ["unrotting", [6, unrotting, "ἄσηπτος"]]
     - ["timbers,", [5, timber]]
     - ["and", 7]
-    - ["you will gild over", [8, gild-over, "καταχρυσόω"]]
+    - ["you will gild", [8, gild-over, "καταχρυσόω"]]
     - ["them", 9]
+    - ["over", {cont: 8}]
     - ["with gold.", 10]
 
 - verse: 6
@@ -135,8 +137,8 @@
     - ["upon", 3]
     - ["him/it", 4]
     - ["compounded", [7, compounded, "σύνθετος"]]
-    - ["incense", [6, incense, "θυμίαμα"]]
-    - ["thin;", 8]
+    - ["thin", 8]
+    - ["incense;", [6, incense, "θυμίαμα"]]
     - ["the morning", 9, 10]
     - ["[by]"]
     - ["morning,", 11]
@@ -165,7 +167,7 @@
     - ["all", 14]
     - ["in front of", 15]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["into", 17]
     - ["their", 19]
     - ["generations.", 18]
@@ -211,14 +213,14 @@
     - ["of the holy", 24, 25]
     - ["[things]"]
     - ["it is", 26]
-    - ["to [the] Lord.", 27]
+    - ["to [the] lord.", 27]
 
 - verse: 11
   status: draft
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -241,7 +243,7 @@
     - ["ransoms", [15, ransom, "λύτρον"]]
     - ["of his", 18]
     - ["soul", [16, absorbed], 17]
-    - ["to [the] Lord,", 19]
+    - ["to [the] lord,", 19]
     - ["and", 20]
     - ["[there]"]
     - ["will not be", 21, 22]
@@ -280,7 +282,7 @@
     - ["of the didrachm", 29, [30, didrachm, "δίδραχμον"]]
     - ["[is]"]
     - ["contribution", [31, contribution, "εἰσφορά"]]
-    - ["to [the] Lord.", 32]
+    - ["to [the] lord.", 32]
 
 - verse: 14
   status: draft
@@ -295,7 +297,7 @@
     - ["upward,", [10, upward]]
     - ["they will give", 11]
     - ["the contribution", 12, [13, contribution, "εἰσφορά"]]
-    - ["to [the] Lord.", 14]
+    - ["to [the] lord.", 14]
 
 - verse: 15
   status: draft
@@ -311,7 +313,7 @@
     - ["in", 15]
     - ["giving", [16, infinitive], 17]
     - ["the contribution", 18, [19, contribution, "εἰσφορά"]]
-    - ["to [the] Lord", 20]
+    - ["to [the] lord", 20]
     - ["to appease", [21, appease, "ἐξιλάσκομαι"]]
     - ["concerning", 22]
     - ["your", 25]
@@ -341,7 +343,7 @@
     - ["memorial", 25]
     - ["in front of", 26]
     - ["[the]"]
-    - ["Lord,", 27]
+    - ["lord,", 27]
     - ["and", 28]
     - ["to appease", [29, appease, "ἐξιλάσκομαι"]]
     - ["concerning", 30]
@@ -353,7 +355,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -422,7 +424,7 @@
     - ["and", 20]
     - ["to bring up", 21]
     - ["the whole burnt offerings", 22, 23]
-    - ["to [the] Lord,", 24]
+    - ["to [the] lord,", 24]
 
 - verse: 21
   status: draft
@@ -447,7 +449,7 @@
     - ["lawful", [23, lawful, "νόμιμος"]]
     - ["[thing]"]
     - ["everlasting,", 24]
-    - ["to him/it", 25]
+    - ["to him", 25]
     - ["and", 26]
     - ["to his/its", 29]
     - ["generations", [27, absorbed], 28]
@@ -459,7 +461,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -615,8 +617,8 @@
     - ["Oil", 7]
     - ["salve", [8, salve, "ἄλειμμα"]]
     - ["of anointment", [9, anointment, "χρίσις"]]
-    - ["holy", 10]
     - ["will be", 11]
+    - ["holy", 10]
     - ["this", 12]
     - ["to you", 13]
     - ["into", 14]
@@ -638,8 +640,8 @@
     - ["to you", 13]
     - ["yourselves", 14]
     - ["likewise;", 15]
-    - ["holy", 16]
-    - ["it is,", 17]
+    - ["it is", 17]
+    - ["holy,", 16]
     - ["and", 18]
     - ["holy thing", [19, holy-thing, "ἁγίασμα"]]
     - ["will be", 20]
@@ -650,7 +652,7 @@
   literal:
     - ["Who", 1]
     - ["ever", 2]
-    - ["make", 3]
+    - ["do", [3, do]]
     - ["likewise,", 4]
     - ["and", 5]
     - ["who", 6]
@@ -659,7 +661,7 @@
     - ["from", 9]
     - ["him/it", 10]
     - ["to alien,", [11, alien, "ἀλλογενής"]]
-    - ["he/she/it will be destroyed utterly", 12]
+    - ["will be destroyed utterly", 12]
     - ["out of", 13]
     - ["his/its", 16]
     - ["people.", [14, absorbed], 15]
@@ -669,7 +671,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["Moyses,", 5]
@@ -741,20 +743,20 @@
     - ["holy thing", [10, holy-thing, "ἁγίασμα"]]
     - ["will be", 11]
     - ["to you", 12]
-    - ["to [the] Lord;", 13]
+    - ["to [the] lord;", 13]
 
 - verse: 38
   status: draft
   literal:
     - ["who", 1]
     - ["ever", 2]
-    - ["make", 3]
+    - ["do", [3, do]]
     - ["likewise", 4]
     - ["so as", 5]
     - ["to smell", [6, smell, "ὀσφραίνομαι"]]
     - ["in", 7]
     - ["him/it,", 8]
-    - ["he/she/it will perish", [9, perish]]
+    - ["will perish", [9, perish]]
     - ["out of", 10]
     - ["his/its", 13]
     - ["people.", [11, absorbed], 12]

@@ -141,22 +141,23 @@
     - ["precious", [14, absorbed], 15]
     - ["will be angered,", [17, anger, "θυμόω"]]
     - ["and", 18]
-    - ["he/she/it will not raise high at all", 19, 20, 21]
-    - ["him.", 22]
+    - ["he/she/it will not raise", 19, 20, 21]
+    - ["him", 22]
+    - ["high at all.", {cont: 21}]
 
 - verse: 8
   status: draft
   literal:
     - ["What", 1]
-    - ["you", 2]
-    - ["I arrange,", [3, arrange, "διατίθημι"]]
+    - ["shall I arrange", [3, arrange, "διατίθημι"]]
+    - ["you,", 2]
     - ["Ephraim?", 4]
     - ["I will shield", [5, shield, "ὑπερασπίζω"]]
     - ["you,", 6]
     - ["Israel?", 7]
     - ["What", 8]
-    - ["you", 9]
-    - ["I arrange?", [10, arrange, "διατίθημι"]]
+    - ["shall I arrange", [10, arrange, "διατίθημι"]]
+    - ["you?", 9]
     - ["As", 11]
     - ["Adama", [12, name, "Ἀδαμά"]]
     - ["I will put", [13, put, "τίθημι"]]
@@ -185,9 +186,9 @@
     - ["of Ephraim's", [13, infinitive], [15, unrendered], 16]
     - ["being blotted out;", 14]
     - ["since", 17]
-    - ["God", 18]
     - ["I", 19]
     - ["am", 20]
+    - ["God", 18]
     - ["and", 21]
     - ["not", 22]
     - ["human;", 23]
@@ -204,7 +205,7 @@
   literal:
     - ["Behind", 1]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["I will go;", 3]
     - ["as", 4]
     - ["lion", 5]
@@ -238,7 +239,7 @@
     - ["their", 18]
     - ["houses,", [16, absorbed], 17]
     - ["[the]"]
-    - ["Lord", 20]
+    - ["lord", 20]
     - ["says.", 19]
 
 - verse: 12

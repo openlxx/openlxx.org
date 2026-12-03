@@ -53,7 +53,7 @@
 - verse: 4
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["[there]"]
     - ["is not", 2, 3]
     - ["unrighteous", 5]
@@ -62,7 +62,7 @@
     - ["my", 8]
     - ["tongue;", 7]
     - ["behold,", [9, behold]]
-    - ["Lord,", 10]
+    - ["lord,", 10]
     - ["you", 11]
     - ["knew", 12]
     - ["all", 13]
@@ -155,8 +155,9 @@
     - ["and", 9]
     - ["your", 14]
     - ["right", [12, absorbed], 13]
-    - ["will hold fast", [10, hold-fast, "κατέχω"]]
-    - ["me.", 11]
+    - ["will hold", [10, hold-fast, "κατέχω"]]
+    - ["me", 11]
+    - ["fast.", {cont: 10}]
 
 - verse: 11
   status: draft
@@ -194,7 +195,7 @@
     - ["acquired", [3, acquire, "κτάομαι"]]
     - ["my", 6]
     - ["kidneys,", [4, absorbed], 5]
-    - ["Lord,", 7]
+    - ["lord,", 7]
     - ["you laid hold", [8, lay-hold, "ἀντιλαμβάνω"]]
     - ["of me", 9]
     - ["out of", 10]
@@ -207,7 +208,7 @@
   literal:
     - ["I will acknowledge", 1]
     - ["you,", 2]
-    - ["that", 3]
+    - ["because", [3, because]]
     - ["fearfully", [4, fearfully, "φοβερῶς"]]
     - ["you were made wonderful;", [5, make-wonderful, "θαυμαστόω"]]
     - ["marvelous", 6]
@@ -322,7 +323,7 @@
     - ["Not", [1, not]]
     - ["the [ones] hating", 2, 3]
     - ["you,", 4]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["I hated,", 6]
     - ["and", 7]
     - ["upon", 8]

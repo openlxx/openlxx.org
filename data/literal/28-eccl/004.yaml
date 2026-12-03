@@ -23,9 +23,9 @@
     - ["and", 18]
     - ["[there]"]
     - ["is not", 19, 20]
-    - ["to them", 21]
     - ["[one]"]
-    - ["comforting,", 22]
+    - ["comforting", 22]
+    - ["to them,", 21]
     - ["and", 23]
     - ["from", 24]
     - ["hand", 25]
@@ -35,9 +35,9 @@
     - ["and", 29]
     - ["[there]"]
     - ["is not", 30, 31]
-    - ["to them", 32]
     - ["[one]"]
-    - ["comforting.", 33]
+    - ["comforting", 33]
+    - ["to them.", 32]
 
 - verse: 2
   status: draft
@@ -74,7 +74,7 @@
     - ["all", 14]
     - ["the evil", 15, [17, attributive], 18]
     - ["doing", 16]
-    - ["made", [19, attributive], [20, make, "ποιέω"]]
+    - ["done", [19, attributive], [20, do, "ποιέω"]]
     - ["under", 21]
     - ["the sun.", 22, 23]
 

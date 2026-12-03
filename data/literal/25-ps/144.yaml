@@ -9,8 +9,9 @@
   literal:
     - ["Laudation", [1, laudation, "αἴνεσις"]]
     - ["of Dauid.", [2, unrendered], 3]
-    - ["I will raise high", [4, raise-high, "ὑψόω"]]
-    - ["you,", 5]
+    - ["I will raise", [4, raise-high, "ὑψόω"]]
+    - ["you", 5]
+    - ["high,", {cont: 4}]
     - ["my", 8]
     - ["God", [6, absorbed], 7]
     - ["my", 11]
@@ -43,13 +44,14 @@
   status: draft
   literal:
     - ["Great", 1]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["and", 4]
     - ["laudable", [5, laudable, "αἰνετός"]]
     - ["exceedingly,", 6]
     - ["and", 7]
     - ["of his", 10]
     - ["majesty", [8, absorbed], 9]
+    - ["[there]"]
     - ["is not", 11, 12]
     - ["boundary.", 13]
 
@@ -120,7 +122,7 @@
     - ["Compassionate", 1]
     - ["and", 2]
     - ["merciful", 3]
-    - ["the Lord,", 4, 5]
+    - ["the lord,", 4, 5]
     - ["long-suffering", [6, long-suffering, "μακρόθυμος"]]
     - ["and", 7]
     - ["much-merciful;", [8, much-merciful, "πολυέλεος"]]
@@ -130,11 +132,12 @@
   literal:
     - ["kindhearted", 1]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["to the [ones] waiting,", 3, [4, wait, "ὑπομένω"]]
     - ["and", 5]
     - ["his", 8]
     - ["compassions", [6, absorbed], [7, compassion, "οἰκτιρμός"]]
+    - ["[are]"]
     - ["upon", 9]
     - ["all", 10]
     - ["his", 13]
@@ -145,7 +148,7 @@
   literal:
     - ["Let them acknowledge", [1, acknowledge, "ἐξομολογέω"]]
     - ["you,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["all", 4]
     - ["your", 7]
     - ["works,", [5, absorbed], 6]
@@ -194,6 +197,7 @@
     - ["and", 8]
     - ["your", 11]
     - ["mastership", [9, absorbed], [10, mastership, "δεσποτεία"]]
+    - ["[is]"]
     - ["in", 12]
     - ["every", [13, every]]
     - ["generation", 14]
@@ -205,7 +209,7 @@
   literal:
     - ["Faithful", 1]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["in", 3]
     - ["his", 6]
     - ["words,", [4, absorbed], 5]
@@ -216,7 +220,7 @@
     - ["his", 13]
     - ["works;", [11, absorbed], 12]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["upholds", [14, uphold, "ὑποστηρίζω"]]
     - ["all", 16]
     - ["the [ones] falling down,", 17, [18, fall-down, "καταπίπτω"]]
@@ -259,7 +263,7 @@
   literal:
     - ["Righteous", 1]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["in", 3]
     - ["all", 4]
     - ["his", 7]
@@ -276,7 +280,7 @@
   literal:
     - ["Near", 1]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["to all", 3]
     - ["the [ones] calling upon", 4, 5]
     - ["him,", 6]
@@ -305,7 +309,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["guards", [1, guard, "φυλάσσω"]]
     - ["all", 3]
     - ["the [ones] loving", 4, 5]
@@ -319,7 +323,7 @@
   status: draft
   literal:
     - ["Laudation", [1, laudation, "αἴνεσις"]]
-    - ["of [the] Lord", 2]
+    - ["of [the] lord", 2]
     - ["my", 6]
     - ["mouth", [4, absorbed], 5]
     - ["will speak,", 3]

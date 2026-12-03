@@ -12,7 +12,7 @@
     - ["Elious's", [5, name, "Ἐλιοῦς"]]
     - ["ceasing", [3, infinitive], 4]
     - ["from the speech", 6, [7, speech, "λέξις"]]
-    - ["the Lord", 9, 10]
+    - ["the lord", 9, 10]
     - ["said", 8]
     - ["to Iob", [11, unrendered], 12]
     - ["through", 13]
@@ -35,8 +35,8 @@
     - ["in", 10]
     - ["heart,", 11]
     - ["but", 13]
-    - ["me", 12]
     - ["he/she/it supposes", [14, suppose, "οἴομαι"]]
+    - ["me", 12]
     - ["to hide?", [15, hide, "κρύπτω"]]
 
 - verse: 3
@@ -50,9 +50,9 @@
     - ["but", 8]
     - ["I will ask,", 7]
     - ["but", 10]
-    - ["you", 9]
-    - ["to me", 11]
-    - ["answer.", [12, answer, "ἀποκρίνομαι"]]
+    - ["you,", 9]
+    - ["answer", [12, answer, "ἀποκρίνομαι"]]
+    - ["to me.", 11]
 
 - verse: 4
   status: draft
@@ -60,8 +60,8 @@
     - ["Where", 1]
     - ["were you", 2]
     - ["in", 3]
-    - ["my", [4, infinitive], 6]
-    - ["founding", [5, found, "θεμελιόω"]]
+    - ["my", 6]
+    - ["founding", [4, infinitive], [5, found, "θεμελιόω"]]
     - ["the earth?", 7, 8]
     - ["But", 10]
     - ["report", 9]
@@ -90,7 +90,7 @@
   status: draft
   literal:
     - ["Upon", 1]
-    - ["who", 2]
+    - ["whom", 2]
     - ["have", [6, be-fixed, "πήγνυμι"]]
     - ["her/its", 5]
     - ["clasps", [3, absorbed], [4, clasp, "κρίκος"]]
@@ -115,7 +115,7 @@
     - ["angels", 9]
     - ["lauded", [4, laud, "αἰνέω"]]
     - ["me", 5]
-    - ["to great", 7]
+    - ["with great", 7]
     - ["voice.", 6]
 
 - verse: 8
@@ -143,8 +143,8 @@
     - ["garb,", [5, garb, "ἀμφίασις"]]
     - ["but", 7]
     - ["to mist", [6, mist, "ὁμίχλη"]]
-    - ["it", 8]
-    - ["I swaddled;", [9, swaddle, "σπαργανόω"]]
+    - ["I swaddled", [9, swaddle, "σπαργανόω"]]
+    - ["it;", 8]
 
 - verse: 10
   status: draft
@@ -165,7 +165,7 @@
     - ["I said", 1]
     - ["to her,", 3]
     - ["Up to", 4]
-    - ["of this", 5]
+    - ["this", 5]
     - ["you will come,", [6, come, "ἔρχομαι"]]
     - ["and", 7]
     - ["you will not go beyond,", 8, [9, go-beyond, "ὑπερβαίνω"]]
@@ -214,8 +214,8 @@
     - ["animal,", 7]
     - ["and", 8]
     - ["vocal", [9, vocal, "λαλητός"]]
-    - ["it", 10]
     - ["you put", 11]
+    - ["it", 10]
     - ["upon", 12]
     - ["earth?", 13]
 
@@ -254,7 +254,7 @@
     - ["of death", 6]
     - ["are opened", [1, open, "ἀνοίγω"]]
     - ["to you", 3]
-    - ["to fear,", 4]
+    - ["with fear,", 4]
     - ["but", 8]
     - ["gatekeepers", [7, gatekeeper, "πυλωρός"]]
     - ["of Hades", 9]
@@ -282,7 +282,7 @@
   literal:
     - ["But", 2]
     - ["to what sort of", 1]
-    - ["to earth", 3]
+    - ["earth", 3]
     - ["the light", 5, 6]
     - ["stays overnight,", [4, stay-overnight, "αὐλίζομαι"]]
     - ["but", 8]
@@ -300,9 +300,8 @@
     - ["their", 6]
     - ["borders?", 5]
     - ["But", 8]
-    - ["if", 7]
+    - ["do you understand", [7, question], [10, understand, "ἐπίσταμαι"]]
     - ["also", [9, also]]
-    - ["you understand", [10, understand, "ἐπίσταμαι"]]
     - ["their", 12]
     - ["paths?", 11]
 
@@ -318,7 +317,7 @@
     - ["number", 6]
     - ["of your", 9]
     - ["years", 8]
-    - ["many.", 10]
+    - ["much.", 10]
 
 - verse: 22
   status: draft
@@ -425,7 +424,7 @@
     - ["But", 3]
     - ["out of", 1]
     - ["womb", [2, womb, "γαστήρ"]]
-    - ["of who", 4]
+    - ["of whom", 4]
     - ["does", 5]
     - ["the crystal", 6, [7, crystal, "κρύσταλλος"]]
     - ["go out?", {cont: 5}]
@@ -498,11 +497,11 @@
     - ["But", 2]
     - ["you will call", 1]
     - ["cloudbank", 3]
-    - ["to voice,", 4]
+    - ["with voice,", 4]
     - ["and", 5]
-    - ["to trembling", 6]
+    - ["trembling", 6]
     - ["of water", 7]
-    - ["to raging", [8, raging, "λάβρος"]]
+    - ["raging", [8, raging, "λάβρος"]]
     - ["he/she/it will obey", [9, obey, "ὑπακούω"]]
     - ["you?", 10]
 
@@ -540,7 +539,7 @@
     - ["who", 1]
     - ["the [one] numbering", 3, [4, number, "ἀριθμέω"]]
     - ["cloudbanks", [5, cloudbank, "νέφος"]]
-    - ["to wisdom,", 6]
+    - ["by wisdom,", 6]
     - ["but", 8]
     - ["heaven", 7]
     - ["into", 9]
@@ -601,7 +600,7 @@
     - ["nestlings", [6, nestling, "νοσσός"]]
     - ["to", [9, to]]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["have shouted,", [11, shout, "κράζω"]]
     - ["wandering", 12]
     - ["the grains", 13, 14]

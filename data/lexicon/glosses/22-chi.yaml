@@ -21,8 +21,9 @@
 - lemma: "Χαάχ"
   senses:
     - sense: name
+      place: true
       gloss: ["Chaach"]
-      why: "(LXX, supplied.) Swete's Χαάχ (1 Chronicles 5:26), spelled otherwise than Ἁλάε: a different form of the name, so its own lemma (#197). Greek Χαάχ, transliterated by the #182 scheme: Chaach."
+      why: "(LXX, supplied.) Swete's Χαάχ (1 Chronicles 5:26), spelled otherwise than Ἁλάε: a different form of the name, so its own lemma (#197). Greek Χαάχ, transliterated by the #182 scheme: Chaach. A place in the Greek: αὐτοὺς εἰς Χαὰχ καὶ Χαβὼρ (1 Chronicles 5:26)."
 
 - lemma: "Χαβασείν"
   senses:
@@ -85,8 +86,9 @@
 - lemma: "Χαιλών"
   senses:
     - sense: name
+      person: true
       gloss: ["Chailon"]
-      why: "Greek Χαιλών (Numbers 1:9), transliterated by the #182 scheme: Chailon."
+      why: "Greek Χαιλών (Numbers 1:9), transliterated by the #182 scheme: Chailon. One person in the Greek: Ἐλιὰβ υἱὸς Χαιλών (Numbers 1:9)."
 
 - lemma: "χαίρω"
   senses:
@@ -103,8 +105,9 @@
 - lemma: "Χαλαμάκ"
   senses:
     - sense: name
+      place: true
       gloss: ["Chalamak"]
-      why: "Greek Χαλαμάκ (2 Kingdoms 10:16), transliterated by the #182 scheme: Chalamak."
+      why: "Greek Χαλαμάκ (2 Kingdoms 10:16), transliterated by the #182 scheme: Chalamak. A place in the Greek: τοῦ ποταμοῦ Χαλαμάκ καὶ παρεγένοντο (2 Kingdoms 10:16)."
 
 - lemma: "Χαλαννή"
   senses:
@@ -187,8 +190,9 @@
 - lemma: "Χαλέβ"
   senses:
     - sense: name
+      person: true
       gloss: ["Chaleb"]
-      why: "Greek Χαλέβ (Numbers 13:6), transliterated by the #182 scheme: Chaleb."
+      why: "Greek Χαλέβ (Numbers 13:6), transliterated by the #182 scheme: Chaleb. One person in the Greek: φυλῆς Ἰούδα Χαλὲβ υἱὸς Ἰεφοννή (Numbers 13:6)."
 
 - lemma: "Χαλειά"
   senses:
@@ -283,8 +287,9 @@
 - lemma: "Χάμ"
   senses:
     - sense: name
+      person: true
       gloss: ["Cham"]
-      why: "Greek Χάμ (Genesis 5:32), transliterated by the #182 scheme: Cham."
+      why: "Greek Χάμ (Genesis 5:32), transliterated by the #182 scheme: Cham. One person in the Greek: καὶ εἶδεν Χὰμ ὁ πατὴρ (Genesis 9:22)."
 
 - lemma: "Χαμαάμ"
   senses:
@@ -346,8 +351,9 @@
       gloss: ["Chanaanitis"]
       why: "Greek Χαναανῖτις (Isaiah 19:18), transliterated by the #182 scheme: Chanaanitis."
     - sense: land
+      place: true
       gloss: ["Chanaanitis"]
-      why: "Greek Χαναανῖτις (Zechariah 11:7), transliterated by the #182 scheme: Chanaanitis."
+      why: "Greek Χαναανῖτις (Zechariah 11:7), transliterated by the #182 scheme: Chanaanitis. A place in the Greek: εἰς τὴν Χαναανῖτιν καὶ λήμψομαι (Zechariah 11:7)."
 
 - lemma: "Χαναναῖος"
   senses:
@@ -411,8 +417,9 @@
 - lemma: "Χαραδάθ"
   senses:
     - sense: name
+      place: true
       gloss: ["Charadath"]
-      why: "Greek Χαραδάθ (Numbers 33:24), transliterated by the #182 scheme: Charadath."
+      why: "Greek Χαραδάθ (Numbers 33:24), transliterated by the #182 scheme: Charadath. A place in the Greek: παρενέβαλον εἰς Χαραδάθ (Numbers 33:24)."
 
 - lemma: "χαραδριός"
   senses:
@@ -533,8 +540,9 @@
 - lemma: "Χαρμί"
   senses:
     - sense: name
+      person: true
       gloss: ["Charmi"]
-      why: "Greek Χαρμί (Genesis 46:9), transliterated by the #182 scheme: Charmi."
+      why: "Greek Χαρμί (Genesis 46:9), transliterated by the #182 scheme: Charmi. One person in the Greek: Ἀχὰρ υἱὸς Χαρμεὶ υἱοῦ Ζαμβρεὶ (Joshua 7:1)."
 
 - lemma: "Χαρούβ"
   senses:
@@ -557,8 +565,9 @@
 - lemma: "Χαρράν"
   senses:
     - sense: name
+      place: true
       gloss: ["Charran"]
-      why: "Greek Χαρράν (Genesis 11:31), transliterated by the #182 scheme: Charran."
+      why: "Greek Χαρράν (Genesis 11:31), transliterated by the #182 scheme: Charran. A place in the Greek: ἦλθεν ἕως Χαρράν καὶ κατῴκησεν (Genesis 11:31)."
 
 - lemma: "Χαρρεί"
   senses:
@@ -587,8 +596,10 @@
 - lemma: "Χασβεί"
   senses:
     - sense: name
+      person: true
+      female: true
       gloss: ["Chasbei"]
-      why: "Greek Χασβεί (Numbers 25:15), transliterated by the #182 scheme: Chasbei."
+      why: "Greek Χασβεί (Numbers 25:15), transliterated by the #182 scheme: Chasbei. One person in the Greek: καὶ διὰ Χασβεὶ θυγατέρα ἄρχοντος (Numbers 25:18). A woman in the Greek: καὶ διὰ Χασβεὶ θυγατέρα ἄρχοντος (Numbers 25:18)."
 
 - lemma: "Χασβί"
   senses:
@@ -623,8 +634,9 @@
 - lemma: "Χασλών"
   senses:
     - sense: name
+      person: true
       gloss: ["Chaslon"]
-      why: "Greek Χασλών (Numbers 34:21), transliterated by the #182 scheme: Chaslon."
+      why: "Greek Χασλών (Numbers 34:21), transliterated by the #182 scheme: Chaslon. One person in the Greek: Ἐλδὰδ υἱὸς Χασλών (Numbers 34:21)."
 
 - lemma: "χάσμα"
   senses:
@@ -683,8 +695,9 @@
 - lemma: "Χεβρών"
   senses:
     - sense: name
+      place: true
       gloss: ["Chebron"]
-      why: "Greek Χεβρών (Genesis 13:18), transliterated by the #182 scheme: Chebron."
+      why: "Greek Χεβρών (Genesis 13:18), transliterated by the #182 scheme: Chebron. A place in the Greek: ἦλθον ἕως Χεβρών καὶ ἐκεῖ (Numbers 13:22)."
 
 - lemma: "Χεβρωνεί"
   senses:
@@ -754,8 +767,9 @@
 - lemma: "Χειράμ"
   senses:
     - sense: name
+      person: true
       gloss: ["Cheiram"]
-      why: "Greek Χειράμ (2 Kingdoms 5:11), transliterated by the #182 scheme: Cheiram."
+      why: "Greek Χειράμ (2 Kingdoms 5:11), transliterated by the #182 scheme: Cheiram. One person in the Greek: καὶ ἀπέστειλεν Χειρὰμ βασιλεὺς Τύρου (2 Kingdoms 5:11)."
 
 - lemma: "χειρίζω"
   senses:
@@ -907,8 +921,9 @@
 - lemma: "Χελχά"
   senses:
     - sense: name
+      place: true
       gloss: ["Chelcha"]
-      why: "Greek Χελχά (Joshua 12:7), transliterated by the #182 scheme: Chelcha."
+      why: "Greek Χελχά (Joshua 12:7), transliterated by the #182 scheme: Chelcha. A place in the Greek: τοῦ ὄρους Χελχὰ ἀναβαινόντων εἰς (Joshua 12:7)."
 
 - lemma: "χερέθ"
   senses:
@@ -1034,8 +1049,10 @@
 - lemma: "Χεττούρα"
   senses:
     - sense: name
+      person: true
+      female: true
       gloss: ["Chettoura"]
-      why: "Greek Χεττούρα (Genesis 25:1), transliterated by the #182 scheme: Chettoura."
+      why: "Greek Χεττούρα (Genesis 25:1), transliterated by the #182 scheme: Chettoura. One person in the Greek: Καὶ υἱοὶ Χεττούρας παλλακῆς Ἀβραάμ (1 Chronicles 1:32). A woman in the Greek: Καὶ υἱοὶ Χεττούρας παλλακῆς Ἀβραάμ (1 Chronicles 1:32)."
 
 - lemma: "χέω"
   senses:
@@ -1291,8 +1308,9 @@
 - lemma: "Χοδολλογόμορ"
   senses:
     - sense: name
+      person: true
       gloss: ["Chodollogomor"]
-      why: "Greek Χοδολλογόμορ (Genesis 14:1), transliterated by the #182 scheme: Chodollogomor."
+      why: "Greek Χοδολλογόμορ (Genesis 14:1), transliterated by the #182 scheme: Chodollogomor. One person in the Greek: καὶ ὁ Χοδολλογόμορ βασιλεὺς Αἰλὰμ (Genesis 14:1)."
 
 - lemma: "χοεύς"
   senses:
@@ -1499,8 +1517,9 @@
 - lemma: "Χούς"
   senses:
     - sense: name
+      person: true
       gloss: ["Chous"]
-      why: "Greek Χούς (Genesis 10:6), transliterated by the #182 scheme: Chous."
+      why: "Greek Χούς (Genesis 10:6), transliterated by the #182 scheme: Chous. One person in the Greek: καὶ Χοὺς ἐγέννησεν τὸν (1 Chronicles 1:10)."
 
 - lemma: "Χουσαρσαθάιμ"
   senses:
@@ -1776,8 +1795,9 @@
 - lemma: "Χωβάλ"
   senses:
     - sense: name
+      place: true
       gloss: ["Chobal"]
-      why: "Greek Χωβάλ (Genesis 14:15), transliterated by the #182 scheme: Chobal."
+      why: "Greek Χωβάλ (Genesis 14:15), transliterated by the #182 scheme: Chobal. A place in the Greek: αὐτοὺς ἕως Χωβάλ ἥ ἐστιν (Genesis 14:15)."
 
 - lemma: "χυδαῖος"
   senses:
@@ -1800,8 +1820,9 @@
 - lemma: "Χωβαμασομέλ"
   senses:
     - sense: name
+      place: true
       gloss: ["Chobamasomel"]
-      why: "Greek Χωβαμασομέλ (Joshua 19:27), transliterated by the #182 scheme: Chobamasomel."
+      why: "Greek Χωβαμασομέλ (Joshua 19:27), transliterated by the #182 scheme: Chobamasomel. A place in the Greek: διελεύσεται εἰς Χωβαμασομὲλ (Joshua 19:27)."
 
 - lemma: "Χωζάρ"
   senses:
@@ -1933,8 +1954,9 @@
 - lemma: "Χωρήβ"
   senses:
     - sense: name
+      place: true
       gloss: ["Choreb"]
-      why: "Greek Χωρήβ (Exodus 3:1), transliterated by the #182 scheme: Choreb."
+      why: "Greek Χωρήβ (Exodus 3:1), transliterated by the #182 scheme: Choreb. A place in the Greek: ἕως ὄρους Χωρήβ (3 Kingdoms 19:8)."
 
 - lemma: "χωρίζω"
   senses:

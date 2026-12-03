@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["Word", 1]
-    - ["of [the] Lord", 2]
+    - ["of [the] lord", 2]
     - ["who", 3]
     - ["came to be", 4]
     - ["to", [5, to]]
@@ -39,12 +39,12 @@
   literal:
     - ["Beginning", 1]
     - ["of word", 2]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["in", 4]
     - ["Hosee.", 5]
     - ["And", 6]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["said", 7]
     - ["to", [9, to]]
     - ["Hosee,", 10]
@@ -62,7 +62,7 @@
     - ["will commit fornication", [21, commit-fornication, "ἐκπορνεύω"]]
     - ["from", 24]
     - ["at back", 25]
-    - ["of the Lord.", 26, 27]
+    - ["of the lord.", 26, 27]
 
 - verse: 3
   status: draft
@@ -86,7 +86,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 2]
     - ["to", [4, to]]
     - ["him,", 5]
@@ -163,8 +163,7 @@
     - ["I will save", 6]
     - ["them", 7]
     - ["in", 8]
-    - ["[the]"]
-    - ["Lord", 9]
+    - ["[the] lord", 9]
     - ["their", 11]
     - ["God,", 10]
     - ["and", 12]
@@ -190,7 +189,7 @@
   literal:
     - ["And", 1]
     - ["he/she/it weaned", [2, wean, "ἀπογαλακτίζω"]]
-    - ["the Not", 3, 4]
+    - ["the [one] Not", 3, 4]
     - ["had mercy on,", [5, have-mercy, "ἐλεέω"]]
     - ["and", 6]
     - ["conceived", 7]
@@ -233,8 +232,7 @@
     - ["of the sea,", 11, 12]
     - ["which", [13, which, "ὅς"]]
     - ["will not be measured out", 14, [15, measure-out, "ἐκμετρέω"]]
-    - ["not even", 16]
-    - ["will be counted;", [17, count, "ἐξαριθμέω"]]
+    - ["nor will be counted;", [16, nor], [17, count, "ἐξαριθμέω"]]
     - ["and", 18]
     - ["it will be", 19]
     - ["in", 20]
@@ -263,8 +261,7 @@
     - ["the sons", 7, 8]
     - ["of Israel", 9]
     - ["will be gathered", 2]
-    - ["upon", 10]
-    - ["the same,", 11, [12, same]]
+    - ["upon the same,", 10, 11, [12, same]]
     - ["and", 13]
     - ["will put", [14, put, "τίθημι"]]
     - ["to themselves", 15]

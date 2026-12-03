@@ -40,7 +40,7 @@
     - ["of Chanaan", 9]
     - ["saying,", 10]
     - ["[The]"]
-    - ["Lord", 12]
+    - ["lord", 12]
     - ["commanded", 11]
     - ["in", 13]
     - ["hand", 14]
@@ -66,7 +66,7 @@
     - ["possessing", [9, infinitive], [10, possess, "κατακληρονομέω"]]
     - ["through", 11]
     - ["ordinance", [12, ordinance, "πρόσταγμα"]]
-    - ["of [the] Lord", 13]
+    - ["of [the] lord", 13]
     - ["the cities", 14, 15]
     - ["and", 16]
     - ["their", 19]
@@ -98,8 +98,8 @@
     - ["tribe", 26]
     - ["of Beniamin", 27]
     - ["by lot", [28, by-lot, "κληρωτί"]]
-    - ["cities", 29]
-    - ["thirteen;", [30, thirteen, "τρισκαίδεκα"]]
+    - ["thirteen", [30, thirteen, "τρισκαίδεκα"]]
+    - ["cities;", 29]
 
 - verse: 5
   status: draft
@@ -121,8 +121,8 @@
     - ["of tribe", 20]
     - ["of Manasse", 21]
     - ["by lot", [22, by-lot, "κληρωτί"]]
-    - ["cities", 23]
-    - ["ten;", 24]
+    - ["ten", 24]
+    - ["cities;", 23]
 
 - verse: 6
   status: draft
@@ -148,9 +148,8 @@
     - ["of Manasse", 24]
     - ["in", 25]
     - ["Basan", [26, unrendered], [27, name, "Βασάν"]]
-    - ["cities", 28]
-    - ["ten", 29]
-    - ["three;", 30]
+    - ["thirteen", [29, teen-phrase], [30, teen]]
+    - ["cities;", 28]
 
 - verse: 7
   status: draft
@@ -174,8 +173,8 @@
     - ["tribe", 18]
     - ["of Zaboulon", 19]
     - ["by lot", [20, by-lot, "κληρωτί"]]
-    - ["cities", 21]
-    - ["twelve.", 22]
+    - ["twelve", 22]
+    - ["cities.", 21]
 
 - verse: 8
   status: draft
@@ -192,7 +191,7 @@
     - ["which", 14]
     - ["manner", 15]
     - ["[the]"]
-    - ["Lord", 17]
+    - ["lord", 17]
     - ["commanded", 16]
     - ["Moyses", [18, unrendered], 19]
     - ["by lot.", [20, by-lot, "κληρωτί"]]
@@ -251,8 +250,9 @@
     - ["of Ioudas;", 15]
     - ["but", 17]
     - ["the outskirts", 16, [18, outskirts, "περισπόριον"]]
+    - ["[are]"]
     - ["round about", 19]
-    - ["of it", 20]
+    - ["it", 20]
 
 - verse: 12
   status: draft
@@ -286,7 +286,7 @@
     - ["and", 13]
     - ["the [things] set apart", 14, [15, set-apart, "ἀφορίζω"]]
     - ["with", [16, attributive], 17]
-    - ["her,", 18]
+    - ["it,", 18]
     - ["and", 19]
     - ["Lemna", [20, unrendered], [21, name, "Λεμνά"]]
     - ["and", 22]
@@ -340,8 +340,8 @@
     - ["and", 15]
     - ["the [things] set apart", 16, [17, set-apart, "ἀφορίζω"]]
     - ["to her;", 18]
-    - ["cities", 19]
     - ["nine", 20]
+    - ["cities", 19]
     - ["from", [21, from]]
     - ["these", 25]
     - ["two", [22, absorbed], 23]
@@ -357,12 +357,12 @@
     - ["Gabaon", [6, unrendered], [7, name, "Γαβαών"]]
     - ["and", 8]
     - ["the [things] set apart", 9, [10, set-apart, "ἀφορίζω"]]
-    - ["to her,", 11]
+    - ["to her/it,", 11]
     - ["and", 12]
     - ["Gatheth", [13, name, "Γάθεθ"]]
     - ["and", 14]
     - ["the [things] set apart", 15, [16, set-apart, "ἀφορίζω"]]
-    - ["to her,", 17]
+    - ["to her/it,", 17]
 
 - verse: 18
   status: draft
@@ -388,8 +388,7 @@
     - ["of sons", 4]
     - ["of Aaron", 5]
     - ["the priests", 6, 7]
-    - ["ten", 8]
-    - ["three.", 9]
+    - ["thirteen.", [8, teen-phrase], [9, teen]]
 
 - verse: 20
   status: draft
@@ -495,15 +494,15 @@
     - ["and", 16]
     - ["the [things] set apart", 17, [18, set-apart, "ἀφορίζω"]]
     - ["to her,", 19]
-    - ["cities", 20]
-    - ["two.", 21]
+    - ["two", 21]
+    - ["cities.", 20]
 
 - verse: 26
   status: draft
   literal:
     - ["All", 1]
-    - ["cities", 2]
     - ["ten", 3]
+    - ["cities", 2]
     - ["and", 4]
     - ["the [things] set apart", 5, [6, set-apart, "ἀφορίζω"]]
     - ["to her", 7]
@@ -539,8 +538,8 @@
     - ["and", 30]
     - ["the [things] set apart", 31, [32, set-apart, "ἀφορίζω"]]
     - ["to her,", 33]
-    - ["cities", 34]
-    - ["two.", 35]
+    - ["two", 35]
+    - ["cities.", 34]
 
 - verse: 28
   status: draft
@@ -647,9 +646,8 @@
     - ["according to", 6]
     - ["their", 8]
     - ["clans", [7, clan, "δῆμος"]]
-    - ["cities", 9]
-    - ["ten", 10]
-    - ["three.", 11]
+    - ["thirteen", [10, teen-phrase], [11, teen]]
+    - ["cities.", 9]
 
 - verse: 34
   status: draft
@@ -670,7 +668,7 @@
     - ["and", 20]
     - ["Kades", [21, unrendered], [22, name, "Καδής"]]
     - ["and", 23]
-    - ["her", 26]
+    - ["its", 26]
     - ["outskirts,", [24, absorbed], [25, outskirts, "περισπόριον"]]
 
 - verse: 35
@@ -679,7 +677,7 @@
     - ["and", 1]
     - ["Sella", [2, sella, "Σελλά"]]
     - ["and", 3]
-    - ["her", 6]
+    - ["her/its", 6]
     - ["outskirts,", [4, absorbed], [5, outskirts, "περισπόριον"]]
     - ["three", 8]
     - ["cities.", 7]
@@ -708,7 +706,7 @@
     - ["and", 29]
     - ["Iazer", [30, unrendered], [31, name, "Ἰαζήρ"]]
     - ["and", 32]
-    - ["her", 35]
+    - ["its", 35]
     - ["outskirts,", [33, absorbed], [34, outskirts, "περισπόριον"]]
 
 - verse: 37
@@ -760,7 +758,7 @@
     - ["and", 8]
     - ["Iazer", [9, unrendered], [10, name, "Ἰαζήρ"]]
     - ["and", 11]
-    - ["her", 14]
+    - ["its", 14]
     - ["outskirts;", [12, absorbed], [13, outskirts, "περισπόριον"]]
     - ["all", 16]
     - ["the cities", 15, 17]
@@ -784,8 +782,7 @@
     - ["the borders", 17, 18]
     - ["came to be", 16]
     - ["the cities", 19, 20]
-    - ["ten", 21]
-    - ["two.", 22]
+    - ["twelve.", [21, teen-phrase], [22, teen]]
 
 - verse: 41
   status: draft
@@ -808,13 +805,13 @@
   status: draft
   literal:
     - ["round about", 1]
-    - ["of these", 4]
+    - ["these", 4]
     - ["cities;", [2, absorbed], 3]
     - ["city", 5]
     - ["and", 6]
     - ["the outskirts", 7, [8, outskirts, "περισπόριον"]]
     - ["round about", 9]
-    - ["of the city", 10, 11]
+    - ["the city", 10, 11]
     - ["to all", 12]
     - ["these", 15]
     - ["cities.", [13, absorbed], 14]
@@ -842,7 +839,7 @@
     - ["to Iesous", [7, unrendered], [8, name, "Ἰησοῦς"]]
     - ["according to", 9]
     - ["ordinance", [10, ordinance, "πρόσταγμα"]]
-    - ["of [the] Lord;", 11]
+    - ["of [the] lord;", 11]
     - ["they gave", 12]
     - ["to him", 13]
     - ["the city", 14, 15]
@@ -896,7 +893,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["gave", 2]
     - ["to Israel", [4, unrendered], 5]
     - ["all", 6]
@@ -919,7 +916,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["rested", 2]
     - ["them", 3]
     - ["from round about,", 5]
@@ -939,7 +936,7 @@
     - ["their", 24]
     - ["enemies", [22, absorbed], 23]
     - ["[the]"]
-    - ["Lord", 26]
+    - ["lord", 26]
     - ["handed over", 25]
     - ["into", 27]
     - ["their", 30]
@@ -955,7 +952,7 @@
     - ["utterances", 6]
     - ["which", 9]
     - ["[the]"]
-    - ["Lord", 11]
+    - ["lord", 11]
     - ["spoke", 10]
     - ["to the sons", 12, 13]
     - ["of Israel;", 14]

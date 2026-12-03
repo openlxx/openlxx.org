@@ -44,7 +44,7 @@
     - ["They did not reside", 1, [2, reside, "κατοικέω"]]
     - ["in", 3]
     - ["the land", 4, [5, land]]
-    - ["of the Lord;", 6, 7]
+    - ["of the lord;", 6, 7]
     - ["Ephraim", 9]
     - ["resided", 8]
     - ["Aigyptos,", 10]
@@ -58,7 +58,7 @@
   status: draft
   literal:
     - ["They did not libate", 1, [2, libate, "σπένδω"]]
-    - ["to the Lord", 3, 4]
+    - ["to the lord", 3, 4]
     - ["wine,", 5]
     - ["and", 6]
     - ["did not gratify", 7, [8, gratify, "ἡδύνω"]]
@@ -81,7 +81,7 @@
     - ["will not go in", 29, 30]
     - ["into", 31]
     - ["the house", 32, 33]
-    - ["of [the] Lord.", 34]
+    - ["of [the] lord.", 34]
 
 - verse: 5
   status: draft
@@ -95,7 +95,7 @@
     - ["in", 7]
     - ["day", 8]
     - ["of feast", 9]
-    - ["of the Lord?", 10, 11]
+    - ["of the lord?", 10, 11]
 
 - verse: 6
   status: draft
@@ -247,8 +247,8 @@
     - ["since", 11]
     - ["and", 12]
     - ["woe", 13]
-    - ["to them", 14]
-    - ["is,", 15]
+    - ["is", 15]
+    - ["to them,", 14]
     - ["my", 17]
     - ["flesh", 16]
     - ["out of", 18]
@@ -278,7 +278,7 @@
   literal:
     - ["Give", 1]
     - ["to them,", 2]
-    - ["Lord;", 3]
+    - ["lord;", 3]
     - ["what", 4]
     - ["will you give", 5]
     - ["to them?", 6]
@@ -294,12 +294,13 @@
     - ["All", 1]
     - ["their", 4]
     - ["wickednesses", [2, absorbed], [3, wickedness, "κακία"]]
+    - ["[were]"]
     - ["in", 5]
     - ["Galgal,", [6, name, "Γαλγάλ"]]
     - ["because", [7, because]]
     - ["there", 8]
-    - ["them", 9]
     - ["I hated", 10]
+    - ["them", 9]
     - ["because of", [11, because-of]]
     - ["the wickednesses", 12, 13]
     - ["of their", 16]

@@ -52,7 +52,7 @@
     - ["evil", 21]
     - ["in front of", 22]
     - ["[the]"]
-    - ["Lord,", 23]
+    - ["lord,", 23]
     - ["and", 24]
     - ["he/she/it killed", 25]
     - ["him;", 26]
@@ -367,8 +367,8 @@
   literal:
     - ["And", 1]
     - ["after", [2, after]]
-    - ["Heseron's", [3, infinitive], [5, name, "Ἑσερών"]]
-    - ["dying", 4]
+    - ["Heseron's", [5, name, "Ἑσερών"]]
+    - ["dying", [3, infinitive], 4]
     - ["Chaleb", [7, name, "Χαλέβ"]]
     - ["came", 6]
     - ["into", 8]
@@ -665,7 +665,7 @@
     - ["and", 13]
     - ["sons", 14]
     - ["of Mareisa", [15, person, "Μαρεισά"]]
-    - ["of father", 16]
+    - ["father", 16]
     - ["of Chebron.", [17, name, "Χεβρών"]]
 
 - verse: 43
@@ -868,7 +868,7 @@
     - ["Sokathieim;", [7, name, "Σωκαθιείμ"]]
     - ["these", 8]
     - ["[are]"]
-    - ["Keinaioi", [9, absorbed], [10, name, "Κειναῖος"]]
+    - ["the Keinaioi", 9, [10, name, "Κειναῖος"]]
     - ["having come", [11, attributive], 12]
     - ["out of", 13]
     - ["Mesema", [14, name, "Μεσημά"]]

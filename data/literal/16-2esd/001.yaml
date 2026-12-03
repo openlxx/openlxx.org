@@ -14,7 +14,7 @@
     - ["of Kyros", [6, name, "Κῦρος"]]
     - ["the king", 7, 8]
     - ["of Persai,", [9, name, "Πέρσης"]]
-    - ["of being finished", [10, infinitive], 11]
+    - ["to be finished", [10, infinitive], 11]
     - ["from", 12]
     - ["mouth", 13]
     - ["of Ieremias,", 14]
@@ -68,6 +68,7 @@
   status: draft
   literal:
     - ["Who", 1]
+    - ["[is]"]
     - ["in", 2]
     - ["you", 3]
     - ["from", 4]
@@ -100,7 +101,7 @@
     - ["there,", 12]
     - ["and", 13]
     - ["men", 16]
-    - ["of his/its", 19]
+    - ["of his", 19]
     - ["place", [17, absorbed], 18]
     - ["will take", 14]
     - ["him", 15]
@@ -151,8 +152,7 @@
   literal:
     - ["And", 1]
     - ["all", 2]
-    - ["the [ones]", 3]
-    - ["from round about", 4]
+    - ["the [ones] from round about", 3, 4]
     - ["strengthened", [5, strengthen, "ἐνισχύω"]]
     - ["in", 6]
     - ["their", 8]
@@ -221,9 +221,10 @@
   literal:
     - ["And", 1]
     - ["this", 2]
+    - ["[is]"]
     - ["their", [3, absorbed], 5]
     - ["number;", 4]
-    - ["to [the] Lord", 6]
+    - ["to [the] lord", 6]
     - ["golden", [7, golden, "χρυσοῦς"]]
     - ["thirty", 8]
     - ["and", 9]

@@ -40,7 +40,7 @@
     - ["Iordanes", [6, unrendered], [7, name, "Ἰορδάνης"]]
     - ["was turned", 8]
     - ["into", 9]
-    - ["the behind;", 10, 11]
+    - ["the [things] behind;", 10, 11]
 
 - verse: 4
   status: draft
@@ -67,10 +67,10 @@
     - ["And", 6]
     - ["you,", 7]
     - ["Iordanes,", 8]
-    - ["that", 9]
+    - ["because", [9, because]]
     - ["you retreated", [10, retreat, "ἀναχωρέω"]]
     - ["into", 11]
-    - ["the behind?", 12, 13]
+    - ["the [things] behind?", 12, 13]
 
 - verse: 6
   status: draft
@@ -85,7 +85,7 @@
   literal:
     - ["From", 1]
     - ["face", 2]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["the earth", 5, 6]
     - ["was shaken,", 4]
     - ["from", 7]
@@ -112,7 +112,7 @@
   literal:
     - ["Not", 1]
     - ["to us,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["not", 4]
     - ["to us", 5]
     - ["rather", 6, [7, alla-phrase]]
@@ -156,7 +156,7 @@
     - ["all", 16]
     - ["as many as", 17]
     - ["he/she/it was wishing", [18, wish, "βούλομαι"]]
-    - ["he/she/it made.", 19]
+    - ["he/she/it did.", [19, do]]
 
 - verse: 12
   status: draft
@@ -234,11 +234,11 @@
     - ["hoped", [3, hope, "ἐλπίζω"]]
     - ["upon", 4]
     - ["[the]"]
-    - ["Lord;", 5]
+    - ["lord;", 5]
+    - ["he is", 11]
     - ["their", 7]
     - ["helper", 6]
     - ["and", 8]
-    - ["he is", 11]
     - ["their", 10]
     - ["protector.", [9, protector, "ὑπερασπιστής"]]
 
@@ -250,11 +250,11 @@
     - ["hoped", [3, hope, "ἐλπίζω"]]
     - ["upon", 4]
     - ["[the]"]
-    - ["Lord;", 5]
+    - ["lord;", 5]
+    - ["he is", 11]
     - ["their", 7]
     - ["helper", 6]
     - ["and", 8]
-    - ["he is", 11]
     - ["their", 10]
     - ["protector.", [9, protector, "ὑπερασπιστής"]]
 
@@ -262,14 +262,14 @@
   status: draft
   literal:
     - ["The [ones] fearing", 1, 2]
-    - ["the Lord", 3, 4]
+    - ["the lord", 3, 4]
     - ["hoped", [5, hope, "ἐλπίζω"]]
     - ["upon", 6]
     - ["him;", 7]
+    - ["he is", 13]
     - ["their", 9]
     - ["helper", 8]
     - ["and", 10]
-    - ["he is", 13]
     - ["their", 12]
     - ["protector.", [11, protector, "ὑπερασπιστής"]]
 
@@ -277,7 +277,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["remembered", 2]
     - ["us", 3]
     - ["and", 4]
@@ -295,7 +295,7 @@
   literal:
     - ["he/she/it blessed", 1]
     - ["the [ones] fearing", 2, [3, fear, "φοβέω"]]
-    - ["the Lord,", 4, 5]
+    - ["the lord,", 4, 5]
     - ["the small", 6, 7]
     - ["with", 8]
     - ["the great.", 9, 10]
@@ -305,7 +305,7 @@
   literal:
     - ["May", [1, add, "προστίθημι"]]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["add", {cont: 1}]
     - ["upon", 3]
     - ["you,", 4]
@@ -322,7 +322,7 @@
     - ["you", 2]
     - ["blessed", 1]
     - ["are", 3]
-    - ["to the Lord,", 4, 5]
+    - ["to the lord,", 4, 5]
     - ["to the [one] having made", [6, attributive], 7]
     - ["the heaven", 8, 9]
     - ["and", 10]
@@ -333,7 +333,7 @@
   literal:
     - ["The heaven", 1, 2]
     - ["of the heaven", 3, 4]
-    - ["to the Lord,", 5, 6]
+    - ["to the lord,", 5, 6]
     - ["but", 8]
     - ["the earth", 7, 9]
     - ["he/she/it gave", 10]
@@ -347,7 +347,7 @@
     - ["the dead", 2, 3]
     - ["will laud", [4, laud, "αἰνέω"]]
     - ["you,", 5]
-    - ["Lord,", 6]
+    - ["lord,", 6]
     - ["not even", 7]
     - ["all", 8]
     - ["the [ones] going down", 9, 10]
@@ -361,7 +361,7 @@
     - ["we", 2]
     - ["the [ones] living", 3, 4]
     - ["let us bless", [5, bless, "εὐλογέω"]]
-    - ["the Lord", 6, 7]
+    - ["the lord", 6, 7]
     - ["from", 8]
     - ["the now", 9, 10]
     - ["and", 11]

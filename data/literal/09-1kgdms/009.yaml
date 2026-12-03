@@ -15,6 +15,7 @@
     - ["and", 6]
     - ["name", 7]
     - ["to him", 8]
+    - ["[is]"]
     - ["Kis,", 9]
     - ["son", 10]
     - ["of Abeiel", [11, name, "Ἀβειήλ"]]
@@ -40,6 +41,7 @@
     - ["and", 4]
     - ["name", 5]
     - ["to him", 6]
+    - ["[was]"]
     - ["Saoul,", 7]
     - ["stately,", [8, stately, "εὐμεγέθης"]]
     - ["good", 10]
@@ -293,9 +295,9 @@
     - ["the city", 17, 18]
     - ["where", [19, where, "οὗ"]]
     - ["the human", 22, 23]
+    - ["the [one] of God", 24, [25, unrendered], 26]
     - ["was", 20]
-    - ["there", 21]
-    - ["the [one] of God.", 24, [25, unrendered], 26]
+    - ["there.", 21]
 
 - verse: 11
   status: draft
@@ -314,10 +316,9 @@
     - ["and", 15]
     - ["say", 16]
     - ["to them,", 17]
-    - ["If", 18]
+    - ["Is", [18, question], 19]
     - ["the [one] seeing", 21, 22]
-    - ["is", 19]
-    - ["here?", [20, here, "ἐνταῦθα"]]
+    - ["here?", {cont: 19}, [20, here, "ἐνταῦθα"]]
 
 - verse: 12
   status: draft
@@ -408,7 +409,7 @@
     - ["for", [15, for]]
     - ["their", 17]
     - ["encounter,", 16]
-    - ["of going up", [18, infinitive], [19, go-up, "ἀναβαίνω"]]
+    - ["to go up", [18, infinitive], [19, go-up, "ἀναβαίνω"]]
     - ["into", 20]
     - ["Bama.", [21, name, "Βαμά"]]
 
@@ -417,7 +418,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["uncovered", 3]
     - ["the ear", 4, 5]
     - ["of Samouel", 6]
@@ -480,7 +481,7 @@
     - ["Saoul,", [4, unrendered], 5]
     - ["and", 6]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["answered", 8]
     - ["to him,", 9]
     - ["Behold", [10, behold]]
@@ -771,7 +772,7 @@
     - ["ahead of", 17]
     - ["us,", 18]
     - ["and", 19]
-    - ["you", 20]
+    - ["you,", 20]
     - ["stand", 21]
     - ["as", 22]
     - ["today", 23]

@@ -45,7 +45,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["you", 1]
+    - ["you,", 1]
     - ["bring near", [3, bring-near, "προσάγω"]]
     - ["here,", 4]
     - ["lawless", [6, lawless, "ἄνομος"]]
@@ -63,19 +63,19 @@
     - ["did you indulge?", [3, indulge, "ἐντρυφάω"]]
     - ["And", 4]
     - ["upon", 5]
-    - ["who", 6]
+    - ["whom", 6]
     - ["did you open", [7, open, "ἀνοίγω"]]
     - ["your", 10]
     - ["mouth?", [8, absorbed], 9]
     - ["And", 11]
     - ["upon", 12]
-    - ["who", 13]
+    - ["whom", 13]
     - ["did you slacken", [14, slacken, "χαλάω"]]
     - ["your", 17]
     - ["tongue?", [15, absorbed], 16]
-    - ["Not", 18]
+    - ["Are", 20]
     - ["you", 19]
-    - ["are", 20]
+    - ["not", 18, {cont: 20}]
     - ["children", 21]
     - ["of loss,", 22]
     - ["lawless", [24, lawless, "ἄνομος"]]
@@ -116,7 +116,7 @@
     - ["therefore", 18]
     - ["upon", 16]
     - ["these", 17]
-    - ["I will not become angry?", 19, [20, become-angry, "ὀργίζω"]]
+    - ["will I not become angry?", 19, [20, become-angry, "ὀργίζω"]]
 
 - verse: 7
   status: draft
@@ -146,7 +146,7 @@
     - ["your", 10]
     - ["memorials;", [9, memorial, "μνημόσυνον"]]
     - ["you were supposing", [11, suppose, "οἴομαι"]]
-    - ["that", 12]
+    - ["because", [12, because]]
     - ["if", [13, if]]
     - ["from", 14]
     - ["me", 15]
@@ -171,7 +171,7 @@
     - ["and", 8]
     - ["many", 9]
     - ["you made", 10]
-    - ["the far off", 11, 12]
+    - ["the [ones] far off", 11, 12]
     - ["from", 13]
     - ["you,", 14]
     - ["and", 15]
@@ -195,7 +195,7 @@
     - ["you did not say,", 6, 7]
     - ["I will cease,", [8, cease, "παύω"]]
     - ["strengthening", [9, strengthen, "ἐνισχύω"]]
-    - ["that", 10]
+    - ["because", [10, because]]
     - ["you acted", [11, act, "πράσσω"]]
     - ["these,", 12]
     - ["because of", [13, because-of]]
@@ -207,7 +207,7 @@
 - verse: 11
   status: draft
   literal:
-    - ["Who", 1]
+    - ["Whom", 1]
     - ["having been wary", [2, be-wary, "εὐλαβέομαι"]]
     - ["you feared,", [3, fear, "φοβέω"]]
     - ["and", 4]
@@ -215,8 +215,7 @@
     - ["me", 6]
     - ["and", 7]
     - ["you did not remember,", 8, [9, remember, "μιμνῄσκω"]]
-    - ["not even", 10]
-    - ["you took", 11]
+    - ["nor did you take", [10, nor], 11]
     - ["me", 12]
     - ["into", 13]
     - ["the mind", 14, 15]
@@ -230,8 +229,8 @@
     - ["having seen", 24]
     - ["disregard,", [25, disregard, "παροράω"]]
     - ["and", 26]
-    - ["me", 27]
-    - ["you did not fear.", 28, [29, fear, "φοβέω"]]
+    - ["you did not fear", 28, [29, fear, "φοβέω"]]
+    - ["me.", 27]
 
 - verse: 12
   status: draft
@@ -409,7 +408,7 @@
     - ["near.", 8]
     - ["And", 10]
     - ["[the]"]
-    - ["Lord", 12]
+    - ["lord", 12]
     - ["said,", 11]
     - ["I will heal", 13]
     - ["them;", 14]

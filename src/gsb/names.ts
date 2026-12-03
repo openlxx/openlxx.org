@@ -12,7 +12,7 @@
 // The lemma is transliterated whole, ending and all, as one word with an
 // initial capital. A gentilic's plural is its Greek nominative plural,
 // transliterated (Χαναναῖος Chananaios, Chananaioi). θεός "God", κύριος
-// "Lord" and the other lowercase lemmas are not names here.
+// "lord" and the other lowercase lemmas are not names here.
 
 const ROUGH = "̔";
 const DIAERESIS = "̈";
@@ -167,6 +167,13 @@ export interface NameSense {
   readonly sense: string;
   readonly gloss: readonly string[];
   readonly plural?: string;
+  /** a name's marks (data/literal/README.md): one person, a woman's name, a place, one of a people */
+  readonly person?: true;
+  readonly female?: true;
+  readonly place?: true;
+  readonly gentilic?: true;
+  /** a title's mark: the name after it is in apposition */
+  readonly apposition?: true | "person";
 }
 
 /** A listed exception (data/name-exceptions.tsv): a sense rendered by hand. */
@@ -180,7 +187,7 @@ const isUpper = (s: string): boolean => /^\p{Lu}/u.test(s);
 /**
  * `name-sense?`: whether the scheme governs SENSE of LEMMA: a capitalized
  * lemma whose sense has a capitalized first gloss. Lowercase lemmas (θεός
- * "God", κύριος "Lord", ἀλλόφυλος) are ordinary words, translated.
+ * "God", κύριος "lord", ἀλλόφυλος) are ordinary words, translated.
  */
 export const isNameSense = (lemma: string, sense: NameSense): boolean =>
   isUpper(lemma) && sense.gloss.length > 0 && isUpper(sense.gloss[0]);

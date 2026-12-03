@@ -15,7 +15,10 @@
 // command first moves to the repo root; `literal` itself works under the
 // current directory, so a test can run it on a copy of the data.
 
+import { fork } from "node:child_process";
 import { existsSync, readdirSync } from "node:fs";
+import { createRequire } from "node:module";
+import { availableParallelism, totalmem } from "node:os";
 import { basename, dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { writeIfChanged } from "./core.js";
@@ -27,6 +30,8 @@ import {
   type Chapter,
   chapterArg,
   chapterLess,
+  chooseReadings,
+  droppedSupplied,
   type Env,
   explainVerse,
   formKey,
@@ -35,6 +40,7 @@ import {
   literalChapterKey,
   literalChapterPath,
   literalFormRows,
+  literalOverrides,
   loadLiteralEnv,
   normalizeForCompare,
   renderVerse,
@@ -45,6 +51,14 @@ import {
   writeChapter,
 } from "./literal.js";
 import { isVerse, type LiteralItem, type VerseNumber } from "./data-yaml.js";
+import {
+  applyFindings,
+  chapterGroups,
+  type Finding,
+  findingChapter,
+  findingsTsv,
+  redundancy,
+} from "./literal-redundant.js";
 import {
   checkChapter,
   checkGlossFiles,
@@ -100,12 +114,29 @@ function usage(): string {
     "  check [BOOK CHAPTER ...]     check the data behind the chapters (unknown forms,",
     "                               lemmas/senses missing, article-noun disagreement)",
     "                               and lint the generated text (make gsb/literal/check)",
+    "                               Whole OT: about 85 s in one process (--jobs 1)",
     "  compare BOOK CHAPTER         verse-by-verse against the hand draft in data/translation/",
     "  stats BOOK ...               distinct forms and lemmas still unanalyzed per book",
     "  explain REF                  each word of one verse (gen.1.1): reading, sense, role",
     "  show BOOK CHAPTER [--greek]  the generated chapter as plain text (with the Greek)",
     "  form-senses                  every form row that carries a sense (file, form, lemma, tag,",
     "                               sense), to audit: the sense applies in every book",
+    "  redundant [BOOK ...] [--why REGEX] [--readings] [--apply]",
+    "                               the overrides, fields and pins whose removal leaves the",
+    "                               generated chapter unchanged (TSV: status redundant, needed,",
+    "                               keep for tag/lemma/open-form, masked inside a pin); --why",
+    "                               tries only entries whose why matches; --readings also tries",
+    "                               tag/lemma fields, redundant when every word's reading stays",
+    "                               the same too; --apply deletes the redundant ones from the",
+    "                               files (then run make gsb/literal and again until none is",
+    "                               left). Whole OT: about 10 minutes in one process (--jobs 1)",
+    "",
+    "Option of check and redundant:",
+    "  --jobs N                     split the work by book over N worker processes (default:",
+    "                               one per CPU, at most one per 2 GB of memory and one per",
+    "                               book); the output is the same as with --jobs 1, which",
+    "                               runs in this process. Each worker loads the data itself",
+    "                               (up to about 1 GB each)",
     "",
     "Data: data/literal/forms/NN-<id>.tsv (form analyses), data/literal/overrides/NN-<id>.yaml,",
     "data/literal/phrases.yaml, data/lexicon/glosses/*.yaml. Formats: data/literal/README.md.",
@@ -407,12 +438,33 @@ function stringDowncaseLetters(text: string): string[] {
   return stringDowncase(text).match(/\p{L}+/gu) ?? [];
 }
 
+/** What `check` counted. */
+interface Counts {
+  readonly problems: number;
+  readonly warnings: number;
+}
+
 /** `check`: errors fail; warnings are listed. */
 function check(io: Io, env: Env, tgts: [BookRow, Chapter[]][]): void {
-  let problems = 0;
-  let warnings = 0;
   const heads = verbHeads(env);
   const glosses = parseGlosses(readGlosses());
+  checkSummary(
+    io,
+    tgts.map(([book, chapters]) => checkBook(io, env, heads, glosses, book, chapters))
+  );
+}
+
+/** `check` of one book's CHAPTERS: its lines on io.out, and their counts. */
+function checkBook(
+  io: Io,
+  env: Env,
+  heads: Set<string>,
+  glosses: Glosses,
+  book: BookRow,
+  chapters: Chapter[]
+): Counts {
+  let problems = 0;
+  let warnings = 0;
   const problem = (line: string) => {
     problems++;
     io.out.push("error\t" + line + "\n");
@@ -421,36 +473,44 @@ function check(io: Io, env: Env, tgts: [BookRow, Chapter[]][]): void {
     warnings++;
     io.out.push("warning\t" + line + "\n");
   };
-  for (const [book, chapters] of tgts) {
-    const verses = bookVerses(io, book);
-    for (const c of chapters) {
-      let prev: WordRow[] = [];
-      for (const [ref, words] of generatedVerses(env, verses, bookField(book, "id"), c)) {
-        if (env.pins.get(ref)) {
-          warning(
-            `pinned-verse\t${ref}\t\tcheck it still matches the rules (data/literal/overrides)`
-          );
-        } else {
-          for (const [kind, at, greek, detail] of verseProblems(env, ref, words)) {
-            problem(`${kind}\t${at}\t${greek}\t${detail}`);
-          }
-          for (const [kind, at, greek, detail] of verseWarnings(env, ref, words, prev)) {
-            warning(`${kind}\t${at}\t${greek}\t${detail}`);
-          }
-        }
-        prev = words;
-      }
-      const path = literalChapterPath(book, c);
-      if (existsSync(path)) {
-        for (const e of lintGenerated(glosses, verses, book, c)) problem(`lint\t${e}`);
-        for (const [level, kind, ref, text, detail] of englishProblems(heads, book, c)) {
-          (level === "error" ? problem : warning)(`${kind}\t${ref}\t${quote(text)}\t${detail}`);
-        }
+  const verses = bookVerses(io, book);
+  for (const c of chapters) {
+    let prev: WordRow[] = [];
+    for (const [ref, words] of generatedVerses(env, verses, bookField(book, "id"), c)) {
+      if (env.pins.get(ref)) {
+        warning(
+          `pinned-verse\t${ref}\t\tcheck it still matches the rules (data/literal/overrides)`
+        );
       } else {
-        problem(`not-generated\t${path}\trun ${CMD} generate ${bookField(book, "id")} ${c}`);
+        for (const [kind, at, greek, detail] of verseProblems(env, ref, words)) {
+          problem(`${kind}\t${at}\t${greek}\t${detail}`);
+        }
+        for (const [kind, at, greek, detail] of verseWarnings(env, ref, words, prev)) {
+          warning(`${kind}\t${at}\t${greek}\t${detail}`);
+        }
+        for (const [kind, at, greek, detail] of droppedSupplied(env, ref, words, prev)) {
+          problem(`${kind}\t${at}\t${greek}\t${detail}`);
+        }
       }
+      prev = words;
+    }
+    const path = literalChapterPath(book, c);
+    if (existsSync(path)) {
+      for (const e of lintGenerated(glosses, verses, book, c)) problem(`lint\t${e}`);
+      for (const [level, kind, ref, text, detail] of englishProblems(heads, book, c)) {
+        (level === "error" ? problem : warning)(`${kind}\t${ref}\t${quote(text)}\t${detail}`);
+      }
+    } else {
+      problem(`not-generated\t${path}\trun ${CMD} generate ${bookField(book, "id")} ${c}`);
     }
   }
+  return { problems, warnings };
+}
+
+/** `check`'s last line, and its exit: the books' COUNTS summed. */
+function checkSummary(io: Io, counts: readonly Counts[]): void {
+  const problems = counts.reduce((n, c) => n + c.problems, 0);
+  const warnings = counts.reduce((n, c) => n + c.warnings, 0);
   if (problems > 0) {
     io.err.push(
       `gsb-literal: ${problems} error(s), ${warnings} warning(s); add analyses with \`todo\`, glosses to ${GLOSSES}, or overrides (data/literal/README.md)\n`
@@ -561,7 +621,9 @@ export function literal(args: string[]): LiteralResult {
 }
 
 function main(io: Io, args: string[]): void {
-  const [cmd, ...rest] = args;
+  const [cmd, ...given] = args;
+  // (--jobs only splits the work, in literalJobs: here it runs in one process)
+  const rest = cmd === "check" || cmd === "redundant" ? takeJobs(io, given).rest : given;
   if (args.length === 0 || ["-h", "--help", "help"].includes(cmd)) {
     io.out.push(usage());
     throw new Exit(args.length === 0 ? 2 : 0);
@@ -615,6 +677,21 @@ function main(io: Io, args: string[]): void {
         return;
       }
       break;
+    case "redundant": {
+      const flags = parseRedundantArgs(io, rest);
+      for (const id of flags.books) findBook(io, id);
+      const env = loadEnv(io);
+      const findings = redundancy(
+        env,
+        literalOverrides(),
+        chapterGenerator(io, flags.readings),
+        new Set(flags.books),
+        flags.why,
+        flags.readings
+      );
+      redundantReport(io, findings, flags.apply, rest);
+      return;
+    }
     case "explain": {
       if (rest.length !== 1) die(io, `explain needs one verse reference: ${CMD} explain gen.1.1`);
       const ref = rest[0];
@@ -649,16 +726,314 @@ function main(io: Io, args: string[]): void {
   throw new Exit(2);
 }
 
+/**
+ * `redundant`'s chapter renderer: the generated file text of chapter CH of
+ * book ID with an env (with READINGS, each word's reading too), or false
+ * when that chapter is not generated.
+ */
+function chapterGenerator(
+  io: Io,
+  readings: boolean
+): (e: Env, id: string, ch: string) => string | false {
+  const chapters = new Map(existingChapters().map(([b, cs]) => [bookField(b, "id"), { b, cs }]));
+  const verses = new Map<string, TableVerse[]>();
+  return (e, id, ch) => {
+    const entry = chapters.get(id);
+    const c = entry?.cs.find((x) => String(x) === ch);
+    if (!entry || c === undefined) return false;
+    if (!verses.has(id)) verses.set(id, bookVerses(io, entry.b));
+    const vs = verses.get(id) ?? [];
+    const text = generatedChapter(e, entry.b, c, vs);
+    if (!readings) return text;
+    // each word's chosen lemma and tag too: a tag or lemma override is
+    // redundant only when the parsing it sets is the default anyway
+    const rs = chapterVerses(vs, id, c).map(([ref, ws]) =>
+      chooseReadings(e, ref, ws)
+        .map((r) => (r === false ? "-" : `${r.lemma} ${String(r.tag)}`))
+        .join("|")
+    );
+    return [text, ...rs].join("\n");
+  };
+}
+
+/** `redundant`'s output: the TSV, the summary, and with APPLY the files rewritten. */
+function redundantReport(
+  io: Io,
+  findings: readonly Finding[],
+  apply: boolean,
+  rest: readonly string[]
+): void {
+  io.out.push(findingsTsv(findings));
+  const count = (kind: string, status: string) =>
+    findings.filter((f) => f.kind === kind && f.status === status).length;
+  io.err.push(
+    `gsb-literal: redundant: ${count("word", "redundant")} word override(s), ${count("field", "redundant")} field(s), ${count("pin", "redundant")} pin(s); ${count("word", "masked")} masked in pins, ${count("word", "keep")} kept (tag/lemma/open form)\n`
+  );
+  if (apply) {
+    for (const p of applyFindings(findings)) io.err.push(`rewrote ${p}\n`);
+    io.err.push(
+      `now run make gsb/literal (git diff data/literal/ must show no chapter change) and ${CMD} redundant again\n`
+    );
+  } else if (findings.some((f) => f.status === "redundant")) {
+    io.err.push(`delete them with ${[CMD, "redundant", ...rest, "--apply"].join(" ")}\n`);
+  }
+}
+
+// (each worker loads the whole data set, about 1 GB at its peak; allow two per worker)
+const WORKER_BYTES = 2 * 1024 ** 3;
+
+/** The default `--jobs`: one worker per CPU, but no more than memory allows. */
+const defaultJobs = (): number =>
+  Math.max(1, Math.min(availableParallelism(), Math.floor(totalmem() / WORKER_BYTES)));
+
+/** `--jobs N` out of ARGS: N (default: defaultJobs) and the other arguments. */
+function takeJobs(io: Io, args: readonly string[]): { jobs: number; rest: string[] } {
+  const i = args.indexOf("--jobs");
+  if (i < 0) return { jobs: defaultJobs(), rest: [...args] };
+  const n = Number(args[i + 1]);
+  if (!Number.isInteger(n) || n < 1)
+    die(io, `--jobs needs a positive whole number of worker processes: --jobs 4 (1: no workers)`);
+  return { jobs: n, rest: [...args.slice(0, i), ...args.slice(i + 2)] };
+}
+
+/** `redundant`'s arguments: book ids, --why REGEX, --apply. */
+function parseRedundantArgs(
+  io: Io,
+  args: string[]
+): { books: string[]; why?: RegExp; apply: boolean; readings: boolean } {
+  const books: string[] = [];
+  let why: RegExp | undefined;
+  let apply = false;
+  let readings = false;
+  for (let i = 0; i < args.length; i++) {
+    const a = args[i];
+    if (a === "--apply") apply = true;
+    else if (a === "--readings") readings = true;
+    else if (a === "--why") {
+      const r = args[++i];
+      if (r === undefined)
+        die(io, `--why needs a pattern: ${CMD} redundant gen --why "rule fault"`);
+      try {
+        why = new RegExp(r, "u");
+      } catch {
+        die(io, `--why ${quote(r)} is not a regular expression`);
+      }
+    } else if (a.startsWith("-")) die(io, `unknown option ${quote(a)}; see ${CMD} --help`);
+    else books.push(a);
+  }
+  return { books, why, apply, readings };
+}
+
 function dedupe<T>(xs: T[]): T[] {
   const out: T[] = [];
   for (const x of xs) if (!out.includes(x)) out.push(x);
   return out;
 }
 
+// ---- Workers (--jobs) -------------------------------------------------------------------
+
+/** A book's work, sent to a worker: `check` of its chapters, or `redundant` (ARGS its flags). */
+type Task =
+  | { readonly cmd: "check"; readonly book: string; readonly chapters: Chapter[] }
+  | { readonly cmd: "redundant"; readonly book: string; readonly args: string[] };
+
+/** A worker's answer: what the book's run printed, its exit code, and its counts or findings. */
+interface TaskResult extends LiteralResult {
+  readonly counts?: Counts;
+  readonly findings?: Finding[];
+}
+
+/**
+ * Run TASKS on up to JOBS worker processes (this file, forked; each loads
+ * the data once), a book at a time to whichever is free, the heaviest
+ * (WEIGHT) first; the results in task order.
+ */
+function runWorkers(
+  tasks: readonly Task[],
+  jobs: number,
+  weight: (t: Task) => number
+): Promise<TaskResult[]> {
+  const order = tasks.map((_, i) => i).sort((a, b) => weight(tasks[b]) - weight(tasks[a]));
+  return new Promise((resolve, reject) => {
+    // ponytail: mutable pool bookkeeping, filled as the workers answer
+    const results: TaskResult[] = [];
+    let next = 0;
+    let done = 0;
+    const workers = Array.from({ length: Math.min(jobs, tasks.length) }, () =>
+      fork(fileURLToPath(import.meta.url), [], {
+        // (tsx from here, not from the working directory, which a test may have moved)
+        execArgv: ["--import", pathToFileURL(createRequire(import.meta.url).resolve("tsx")).href],
+        env: { ...process.env, GSB_LITERAL_WORKER: "1" },
+        stdio: ["ignore", "ignore", "inherit", "ipc"],
+      })
+    );
+    const fail = (e: Error) => {
+      for (const w of workers) w.kill();
+      reject(e);
+    };
+    for (const w of workers) {
+      let current = -1;
+      const feed = () => {
+        if (next < tasks.length) {
+          current = order[next++];
+          w.send(tasks[current]);
+        } else w.disconnect();
+      };
+      w.on("message", (r: TaskResult) => {
+        results[current] = r;
+        if (++done === tasks.length) resolve(results);
+        feed();
+      });
+      w.on("error", fail);
+      w.on("exit", (code) => {
+        if (current >= 0 && results[current] === undefined)
+          fail(new Error(`a gsb-literal worker exited (${code}) during ${tasks[current].book}`));
+      });
+      feed();
+    }
+  });
+}
+
+/** A worker: answer each task its parent sends; the data is loaded once, on the first. */
+function worker(): void {
+  // ponytail: per-process cache of what every task reads
+  let loaded:
+    | {
+        env: Env;
+        heads: Set<string>;
+        glosses: Glosses;
+        entries: ReturnType<typeof literalOverrides>;
+      }
+    | undefined;
+  process.on("message", (t: Task) => {
+    const io: Io = { out: [], err: [] };
+    const answer = (code: number, more: Partial<TaskResult> = {}): TaskResult => ({
+      stdout: io.out.join(""),
+      stderr: io.err.join(""),
+      code,
+      ...more,
+    });
+    const run = (): TaskResult => {
+      if (!loaded) {
+        const env = loadEnv(io);
+        loaded = {
+          env,
+          heads: verbHeads(env),
+          glosses: parseGlosses(readGlosses()),
+          entries: literalOverrides(),
+        };
+      }
+      const { env, heads, glosses, entries } = loaded;
+      const book = findBook(io, t.book);
+      if (t.cmd === "check") {
+        return answer(0, { counts: checkBook(io, env, heads, glosses, book, t.chapters) });
+      }
+      const flags = parseRedundantArgs(io, t.args);
+      const findings = redundancy(
+        env,
+        entries,
+        chapterGenerator(io, flags.readings),
+        new Set([t.book]),
+        flags.why,
+        flags.readings
+      );
+      return answer(0, { findings });
+    };
+    try {
+      process.send?.(run());
+    } catch (e) {
+      if (!(e instanceof Exit)) throw e;
+      process.send?.(answer(e.code));
+    }
+  });
+}
+
+/**
+ * The results of TASKS in order, as one run would print them: up to the
+ * first that failed (its output, then its exit), else all of them.
+ */
+function joinResults(io: Io, results: readonly TaskResult[]): void {
+  for (const r of results) {
+    io.out.push(r.stdout);
+    io.err.push(r.stderr);
+    if (r.code !== 0) throw new Exit(r.code);
+  }
+}
+
+/**
+ * `check` or `redundant` over several books split across worker processes
+ * (--jobs, default the CPU count); false, having printed nothing, when the
+ * run is one book or --jobs 1 and the caller runs it in-process.
+ */
+async function parallel(io: Io, cmd: string, given: string[]): Promise<boolean> {
+  if (cmd !== "check" && cmd !== "redundant") return false;
+  const { jobs, rest } = takeJobs(io, given);
+  if (jobs < 2) return false;
+  if (cmd === "check") {
+    const tgts = rest.length === 0 ? existingChapters() : [];
+    if (tgts.length < 2) return false;
+    const results = await runWorkers(
+      tgts.map(([b, cs]): Task => ({ cmd, book: bookField(b, "id"), chapters: cs })),
+      jobs,
+      (t) => (t.cmd === "check" ? t.chapters.length : 0)
+    );
+    joinResults(io, results);
+    checkSummary(
+      io,
+      results.map((r) => r.counts ?? { problems: 0, warnings: 0 })
+    );
+    return true;
+  }
+  const flags = parseRedundantArgs(io, rest);
+  for (const id of flags.books) findBook(io, id);
+  const grouped = chapterGroups(literalOverrides(), new Set(flags.books), flags.why);
+  const groups = [...grouped.keys()];
+  const books = dedupe(groups.map((g) => g.split(".")[0]));
+  if (books.length < 2) return false;
+  const entries = (book: string) =>
+    groups
+      .filter((g) => g.startsWith(book + "."))
+      .reduce((n, g) => n + (grouped.get(g)?.length ?? 0), 0);
+  const results = await runWorkers(
+    books.map((book): Task => ({ cmd, book, args: rest })),
+    jobs,
+    (t) => entries(t.book)
+  );
+  joinResults(io, results);
+  // the findings in the one-process order: by chapter, chapters in entry order
+  const byChapter = new Map<string, Finding[]>();
+  for (const f of results.flatMap((r) => r.findings ?? [])) {
+    byChapter.set(findingChapter(f), [...(byChapter.get(findingChapter(f)) ?? []), f]);
+  }
+  const findings = groups.flatMap((g) => byChapter.get(g) ?? []);
+  redundantReport(io, findings, flags.apply, rest);
+  return true;
+}
+
+/**
+ * `literal`, with `check` and `redundant` split across worker processes
+ * (`--jobs N`); the same output, exit code and file changes as `literal`.
+ */
+export async function literalJobs(args: string[]): Promise<LiteralResult> {
+  const io: Io = { out: [], err: [] };
+  const [cmd, ...given] = args;
+  try {
+    if (!(await parallel(io, cmd, given))) return literal(args);
+    return { stdout: io.out.join(""), stderr: io.err.join(""), code: 0 };
+  } catch (e) {
+    if (!(e instanceof Exit)) throw e;
+    return { stdout: io.out.join(""), stderr: io.err.join(""), code: e.code };
+  }
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  process.chdir(join(dirname(fileURLToPath(import.meta.url)), "..", ".."));
-  const { stdout, stderr, code } = literal(process.argv.slice(2));
-  process.stdout.write(stdout);
-  process.stderr.write(stderr);
-  process.exitCode = code;
+  // (a worker stays in its parent's directory, which a test may have set)
+  if (process.env.GSB_LITERAL_WORKER) worker();
+  else {
+    process.chdir(join(dirname(fileURLToPath(import.meta.url)), "..", ".."));
+    const { stdout, stderr, code } = await literalJobs(process.argv.slice(2));
+    process.stdout.write(stdout);
+    process.stderr.write(stderr);
+    process.exitCode = code;
+  }
 }

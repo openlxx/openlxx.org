@@ -52,8 +52,8 @@
     - ["are filled full", [3, fill-full, "ἐμπίπλημι"]]
     - ["out of", 5]
     - ["every", [6, every]]
-    - ["precious", 8]
     - ["wealth", 7]
+    - ["precious", 8]
     - ["and", 9]
     - ["good.", 10]
 
@@ -97,10 +97,10 @@
     - ["gates", [6, gate, "πύλη"]]
     - ["of wise;", 7]
     - ["wise", 8]
-    - ["they do not turn aside", 9, [10, turn-aside, "ἐκκλίνω"]]
+    - ["do not turn aside", 9, [10, turn-aside, "ἐκκλίνω"]]
     - ["out of", 11]
     - ["mouth", 12]
-    - ["of [the] Lord,", 13]
+    - ["of [the] lord,", 13]
 
 - verse: 8
   status: draft
@@ -109,7 +109,7 @@
     - ["they reckon", [2, reckon, "λογίζομαι"]]
     - ["in", 3]
     - ["councils.", [4, council, "συνέδριον"]]
-    - ["To undisciplined", [5, undisciplined, "ἀπαίδευτος"]]
+    - ["Undisciplined", [5, undisciplined, "ἀπαίδευτος"]]
     - ["death", 7]
     - ["meets with,", [6, meet-with, "συναντάω"]]
 
@@ -117,8 +117,8 @@
   status: draft
   literal:
     - ["but", 2]
-    - ["he dies", 1]
     - ["witless", 3]
+    - ["dies", 1]
     - ["in", 4]
     - ["sins.", 5]
     - ["But", 7]
@@ -164,7 +164,7 @@
     - ["know", 7]
     - ["that", 8]
     - ["[the]"]
-    - ["Lord", 9]
+    - ["lord", 9]
     - ["hearts", 10]
     - ["of all", 11]
     - ["knows;", 12]
@@ -234,8 +234,8 @@
   literal:
     - ["For", 2]
     - ["seven times", [1, seven-times, "ἑπτάκις"]]
-    - ["he will fall", 3]
     - ["righteous", 4]
+    - ["will fall", 3]
     - ["and", 5]
     - ["will stand up,", 6]
     - ["but", 8]
@@ -252,10 +252,10 @@
     - ["enemy", [3, absorbed], 4]
     - ["fall,", 2]
     - ["do not gloat", 6, [7, gloat, "ἐπιχαίρω"]]
-    - ["over him/it,", 8]
+    - ["over him,", 8]
     - ["but", 10]
     - ["in", 9]
-    - ["his/its", 13]
+    - ["his", 13]
     - ["tripping", [11, absorbed], [12, tripping, "ὑποσκέλισμα"]]
     - ["do not be lifted up;", 14, [15, lift-up, "ἐπαίρω"]]
 
@@ -264,7 +264,7 @@
   literal:
     - ["because", [1, because]]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["will see", 2]
     - ["and", 4]
     - ["he/she/it will not please", 5, 6]
@@ -373,7 +373,7 @@
     - ["who", 7]
     - ["ever", 9]
     - ["be handed over,", [10, hand-over, "παραδίδωμι"]]
-    - ["he/she/it will be crushed.", 11]
+    - ["will be crushed.", 11]
 
 - verse: "22d"
   status: draft
@@ -427,8 +427,8 @@
   literal:
     - ["The [one] having said", 1, 2]
     - ["the ungodly,", 3, 4]
-    - ["Righteous", 5]
-    - ["he is,", 6]
+    - ["He is", 6]
+    - ["righteous,", 5]
     - ["cursed", 7]
     - ["to peoples", 8]
     - ["he will be", 9]
@@ -506,11 +506,12 @@
     - ["I will use", [7, use, "χράομαι"]]
     - ["him/it,", 8]
     - ["but", 10]
-    - ["I will make pay", [9, make-pay, "τίνω"]]
+    - ["I will make", [9, make-pay, "τίνω"]]
     - ["him/it", 11]
+    - ["pay", {cont: 9}]
     - ["which", 12]
-    - ["me", 13]
-    - ["he/she/it wronged.", 14]
+    - ["he/she/it wronged", 14]
+    - ["me.", 13]
 
 - verse: 30
   status: draft
@@ -532,14 +533,15 @@
   status: draft
   literal:
     - ["if", [1, if]]
-    - ["you let go", [2, let-go, "ἀφίημι"]]
-    - ["him/it,", 3]
+    - ["you let", [2, let-go, "ἀφίημι"]]
+    - ["him/it", 3]
+    - ["go,", {cont: 2}]
     - ["he/she/it will be made waste", [4, make-waste, "χερσόω"]]
     - ["and", 5]
     - ["will run to weeds", [6, run-to-weeds, "χορτομανέω"]]
     - ["whole,", 7]
     - ["and", 8]
-    - ["it comes to be", 9]
+    - ["he comes to be", 9]
     - ["given up,", [10, give-up, "ἐκλείπω"]]
     - ["but", 12]
     - ["the fences", 11, [13, fence, "φραγμός"]]

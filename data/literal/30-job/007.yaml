@@ -30,7 +30,7 @@
     - ["attendant", 3]
     - ["having been afraid of", [4, be-afraid-of, "δείδω"]]
     - ["his", 7]
-    - ["lord", [5, absorbed], [6, master]]
+    - ["lord", [5, absorbed], 6]
     - ["and", 8]
     - ["having happened upon", [9, happen-upon, "τυγχάνω"]]
     - ["shadow,", [10, shadow, "σκιά"]]
@@ -210,7 +210,7 @@
     - ["sea", 2]
     - ["or", 4]
     - ["dragon,", 5]
-    - ["that", 6]
+    - ["because", [6, because]]
     - ["you consigned", [7, consign, "κατατάσσω"]]
     - ["upon", 8]
     - ["me", 9]
@@ -244,8 +244,8 @@
     - ["and", 4]
     - ["in", 5]
     - ["visions", [6, vision, "ὅραμα"]]
-    - ["me", 7]
-    - ["you astound.", [8, astound, "καταπλήσσω"]]
+    - ["you astound", [8, astound, "καταπλήσσω"]]
+    - ["me.", 7]
 
 - verse: 15
   status: draft
@@ -310,18 +310,16 @@
     - ["and", 8]
     - ["into", 9]
     - ["rest", 10]
-    - ["him", 11]
-    - ["you will judge?", 12]
+    - ["you will judge", 12]
+    - ["him?", 11]
 
 - verse: 19
   status: draft
   literal:
-    - ["Until", 1]
-    - ["what", 2]
+    - ["Until what", 1, 2]
     - ["do you not permit", 3, 4]
     - ["me", 5]
-    - ["not even", 6]
-    - ["you send", [7, send-forth, "προΐημι"]]
+    - ["nor do you send", [6, nor], [7, send-forth, "προΐημι"]]
     - ["me", 8]
     - ["forth,", {cont: 7}]
     - ["until", 9]

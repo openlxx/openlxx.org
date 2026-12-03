@@ -128,7 +128,7 @@
     - ["He/she/it hoped", [1, hope, "ἐλπίζω"]]
     - ["upon", 2]
     - ["[the]"]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["let him/her/it deliver", 4]
     - ["him;", 5]
     - ["let him/her/it save", 6]
@@ -183,8 +183,9 @@
   status: draft
   literal:
     - ["because", [1, because]]
-    - ["the [one] helping", 4, [5, help, "βοηθέω"]]
-    - ["is not.", 2, 3]
+    - ["[there]"]
+    - ["is not", 2, 3]
+    - ["the [one] helping.", 4, [5, help, "βοηθέω"]]
 
 - verse: 13
   status: draft
@@ -306,7 +307,7 @@
   literal:
     - ["But", 2]
     - ["you,", 1]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["do not lengthen", 4, [5, lengthen, "μακρύνω"]]
     - ["my", 8]
     - ["aid,", [6, absorbed], 7]
@@ -363,7 +364,7 @@
   literal:
     - ["The [ones] fearing", 1, 2]
     - ["[the]"]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["laud", [4, laud, "αἰνέω"]]
     - ["him;", 5]
     - ["entire", 6]
@@ -382,8 +383,7 @@
   literal:
     - ["Because", [1, because]]
     - ["he/she/it did not set at naught", 2, [3, set-at-naught, "ἐξουδενόω"]]
-    - ["not even", 4]
-    - ["he/she/it was vexed", 5]
+    - ["nor was he/she/it vexed", [4, nor], 5]
     - ["with the supplication", 6, 7]
     - ["of the poor,", 8, [9, poor, "πτωχός"]]
     - ["not even", 10]
@@ -394,8 +394,8 @@
     - ["me,", 16]
     - ["and", 17]
     - ["in", 18]
-    - ["my", [19, infinitive], 21]
-    - ["shouting", [20, shout, "κράζω"]]
+    - ["my", 21]
+    - ["shouting", [19, infinitive], [20, shout, "κράζω"]]
     - ["to", [22, to]]
     - ["him", 23]
     - ["he/she/it hearkened", [24, hearken, "εἰσακούω"]]
@@ -431,7 +431,7 @@
     - ["him", 10]
     - ["will laud", [6, laud, "αἰνέω"]]
     - ["[the]"]
-    - ["Lord;", 7]
+    - ["lord;", 7]
     - ["their", 14]
     - ["hearts", [12, absorbed], 13]
     - ["will live", 11]
@@ -447,7 +447,7 @@
     - ["will be turned again", [3, turn-again, "ἐπιστρέφω"]]
     - ["to", [4, to]]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["all", 6]
     - ["the boundaries", 7, 8]
     - ["of the earth,", 9, 10]
@@ -462,8 +462,8 @@
 - verse: 29
   status: draft
   literal:
-    - ["that", 1]
-    - ["of the Lord", 2, 3]
+    - ["because", [1, because]]
+    - ["of the lord", 2, 3]
     - ["[is]"]
     - ["the kingdom,", 4, 5]
     - ["and", 6]
@@ -474,11 +474,11 @@
 - verse: 30
   status: draft
   literal:
-    - ["They ate", 1]
-    - ["and", 2]
-    - ["all", 4]
+    - ["All", 4]
     - ["the fat", 5, [6, fat, "πίων"]]
     - ["of the earth", 7, 8]
+    - ["ate", 1]
+    - ["and", 2]
     - ["worshiped,", 3]
     - ["in sight of", 9]
     - ["him/it", 10]
@@ -490,8 +490,8 @@
     - ["and", 18]
     - ["my", 21]
     - ["soul", [19, absorbed], 20]
-    - ["to him", 22]
-    - ["lives.", 23]
+    - ["lives", 23]
+    - ["to him.", 22]
 
 - verse: 31
   status: draft
@@ -504,7 +504,7 @@
     - ["generation", 10]
     - ["coming", [11, attributive], 12]
     - ["will be declared", [7, declare, "ἀναγγέλλω"]]
-    - ["to the Lord,", 8, 9]
+    - ["to the lord,", 8, 9]
 
 - verse: 32
   status: draft
@@ -515,6 +515,6 @@
     - ["righteousness", [3, absorbed], 4]
     - ["to people", 6]
     - ["about to be borne,", [7, attributive], [8, bear, "τίκτω"]]
-    - ["whom", 9]
-    - ["the Lord", 11, 12]
+    - ["which", 9]
+    - ["the lord", 11, 12]
     - ["made.", 10]

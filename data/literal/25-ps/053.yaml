@@ -18,15 +18,15 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["the Zeiphaioi's", [2, infinitive], 4, [5, name, "Ζειφαῖος"]]
-    - ["coming;", 3]
+    - ["the Zeiphaioi's", 4, [5, name, "Ζειφαῖος"]]
+    - ["coming;", [2, infinitive], 3]
     - ["and", 6]
     - ["he/she/it said", 7]
     - ["to Saoul,", [8, unrendered], 9]
-    - ["Not", 10]
-    - ["behold", [11, behold]]
+    - ["Behold", [11, behold]]
+    - ["has", 13]
     - ["Dauid", 12]
-    - ["has hidden", 13]
+    - ["not hidden", 10, {cont: 13}]
     - ["beside", 14]
     - ["us?", 15]
 
@@ -63,12 +63,12 @@
   literal:
     - ["Because", [1, because]]
     - ["foreign", [2, foreign, "ἀλλότριος"]]
-    - ["they uprose", [3, uprise, "ἐπανίστημι"]]
+    - ["uprose", [3, uprise, "ἐπανίστημι"]]
     - ["upon", 4]
     - ["me,", 5]
     - ["and", 6]
     - ["powerful", [7, powerful, "κραταιός"]]
-    - ["they sought", 8]
+    - ["sought", 8]
     - ["my", 11]
     - ["soul;", [9, absorbed], 10]
     - ["they did not set forth", 12, [13, set-forth, "προτίθημι"]]
@@ -86,7 +86,7 @@
     - ["helps", 5]
     - ["me,", 6]
     - ["and", 7]
-    - ["the Lord", 8, 9]
+    - ["the lord", 8, 9]
     - ["[is]"]
     - ["upholder", [10, upholder, "ἀντιλήμπτωρ"]]
     - ["of my", 13]
@@ -102,8 +102,9 @@
     - ["in", 7]
     - ["your", 10]
     - ["truth", [8, absorbed], 9]
-    - ["destroy utterly", [11, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["them.", 12]
+    - ["destroy", [11, destroy-utterly, "ἐξολεθρεύω"]]
+    - ["them", 12]
+    - ["utterly.", {cont: 11}]
 
 - verse: 8
   status: draft
@@ -114,14 +115,14 @@
     - ["I will acknowledge", 4]
     - ["your", 7]
     - ["name,", [5, absorbed], 6]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["[it is]"]
     - ["good;", 9]
 
 - verse: 9
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["out of", 2]
     - ["every", [3, every]]
     - ["affliction", 4]

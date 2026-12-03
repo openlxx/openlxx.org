@@ -13,7 +13,7 @@
     - ["the righteous", 5, 6]
     - ["and", 7]
     - ["seeking", 8]
-    - ["the Lord,", 9, 10]
+    - ["the lord,", 9, 10]
     - ["look on", 11]
     - ["into", 12]
     - ["the solid", 13, [14, solid, "στερεός"]]
@@ -77,7 +77,7 @@
     - ["settings", [22, setting, "δυσμή"]]
     - ["as", 23]
     - ["paradise", 24]
-    - ["of [the] Lord;", 25]
+    - ["of [the] lord;", 25]
     - ["gladness", [26, gladness, "εὐφροσύνη"]]
     - ["and", 27]
     - ["exultation", [28, exultation, "ἀγαλλίαμα"]]
@@ -280,7 +280,7 @@
     - ["For", 4]
     - ["by", [3, by]]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["they will turn back,", [6, turn-back, "ἀποστρέφω"]]
     - ["and", 7]
     - ["will come", 8]
@@ -374,11 +374,10 @@
   literal:
     - ["For", 2]
     - ["in", 1]
-    - ["your", [3, infinitive], 5]
-    - ["being saved", 4]
+    - ["your", 5]
+    - ["being saved", [3, infinitive], 4]
     - ["he/she/it will not stand", 6, [7, stand, "ἵστημι"]]
-    - ["not even", 8]
-    - ["he/she/it will delay;", 9]
+    - ["nor will he/she/it delay;", [8, nor], 9]
 
 - verse: 15
   status: draft
@@ -394,7 +393,7 @@
     - ["resounding", 11]
     - ["its", 14]
     - ["waves,", [12, absorbed], 13]
-    - ["[the] Lord Sabaoth", 15, 16]
+    - ["[the] lord Sabaoth", 15, 16]
     - ["[is]"]
     - ["name", 17]
     - ["to me.", 18]
@@ -440,7 +439,7 @@
     - ["the [one] having drunk", 5, 6]
     - ["out of", 7]
     - ["hand", 8]
-    - ["of [the] Lord", 9]
+    - ["of [the] lord", 9]
     - ["the cup", 10, 11]
     - ["of his", 14]
     - ["fury;", [12, absorbed], 13]
@@ -518,10 +517,10 @@
     - ["beet,", [13, beet, "σευτλίον"]]
     - ["the full", 15, 16]
     - ["of fury", 17]
-    - ["of [the] Lord,", 18]
+    - ["of [the] lord,", 18]
     - ["having fainted", [19, faint]]
     - ["through", 20]
-    - ["the Lord God.", 21, 22, 23]
+    - ["the lord God.", 21, 22, 23]
 
 - verse: 21
   status: draft
@@ -540,7 +539,7 @@
   status: draft
   literal:
     - ["So", 1]
-    - ["the Lord God", 3, 4, 5]
+    - ["the lord God", 3, 4, 5]
     - ["the [one] judging", 6, 7]
     - ["his", 10]
     - ["people", [8, absorbed], 9]

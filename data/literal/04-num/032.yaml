@@ -81,7 +81,7 @@
     - ["the land", 1, [2, land]]
     - ["which", 3]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["has handed over", [4, hand-over, "παραδίδωμι"]]
     - ["in sight of", 6]
     - ["the sons", 7, 8]
@@ -114,8 +114,9 @@
     - ["in", 15]
     - ["possession,", 16]
     - ["and", 17]
-    - ["do not bring across", 18, [19, bring-across, "διαβιβάζω"]]
+    - ["do not bring", 18, [19, bring-across, "διαβιβάζω"]]
     - ["us", 20]
+    - ["across", {cont: 19}]
     - ["Iordanes.", [21, unrendered], 22]
 
 - verse: 6
@@ -154,17 +155,17 @@
     - ["the land", 13, [14, land]]
     - ["which", 15]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["gives", 17]
     - ["to them?", 18]
 
 - verse: 8
   status: draft
   literal:
-    - ["Did", 3]
+    - ["Did", [3, do]]
     - ["your", 6]
     - ["fathers", [4, absorbed], 5]
-    - ["not make", 1, {cont: 3}]
+    - ["not do", 1, {cont: 3}]
     - ["so,", 2]
     - ["when", 7]
     - ["I sent", 8]
@@ -196,7 +197,7 @@
     - ["the land", 20, [21, land]]
     - ["which", 22]
     - ["[the]"]
-    - ["Lord", 24]
+    - ["lord", 24]
     - ["gave", 23]
     - ["to them.", 25]
 
@@ -205,7 +206,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["became angry", 2]
     - ["with fury", [3, fury, "θυμός"]]
     - ["in", 5]
@@ -261,14 +262,14 @@
     - ["he/she/it followed along after", [13, follow-along-after, "συνεπακολουθέω"]]
     - ["behind", 14]
     - ["[the]"]
-    - ["Lord.", 15]
+    - ["lord.", 15]
 
 - verse: 13
   status: draft
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["became angry", 2]
     - ["with fury", [3, fury, "θυμός"]]
     - ["upon", 5]
@@ -284,11 +285,11 @@
     - ["all", 18]
     - ["the generation", 19, 20]
     - ["was utterly consumed,", [17, utterly-consume, "ἐξαναλίσκω"]]
-    - ["the [ones] making", 21, 22]
+    - ["the [ones] doing", 21, [22, do]]
     - ["the evil", 23, 24]
     - ["in front of", 25]
     - ["[the]"]
-    - ["Lord.", 26]
+    - ["lord.", 26]
 
 - verse: 14
   status: draft
@@ -306,14 +307,14 @@
     - ["upon", 12]
     - ["the fury", 13, 14]
     - ["of the wrath", 15, 16]
-    - ["of [the] Lord", 17]
+    - ["of [the] lord", 17]
     - ["upon", 18]
     - ["Israel;", 19]
 
 - verse: 15
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["you will turn back", [2, turn-back, "ἀποστρέφω"]]
     - ["from", 3]
     - ["him/it", 4]
@@ -426,7 +427,7 @@
     - ["to", [3, to]]
     - ["them,", 4]
     - ["If", [6, if]]
-    - ["you make", 7]
+    - ["you do", [7, do]]
     - ["according to", 8]
     - ["this", 11]
     - ["utterance,", [9, absorbed], 10]
@@ -434,7 +435,7 @@
     - ["you fully arm", [13, fully-arm, "ἐξοπλίζω"]]
     - ["in front of", 14]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["for", [16, for]]
     - ["war,", 17]
 
@@ -449,7 +450,7 @@
     - ["Iordanes", [6, unrendered], 7]
     - ["in front of", 8]
     - ["[the]"]
-    - ["Lord", 9]
+    - ["lord", 9]
     - ["until", 10]
     - ["ever", 11]
     - ["his", 15]
@@ -467,7 +468,7 @@
     - ["be mastered", [2, master, "κατακυριεύω"]]
     - ["in front of", 5]
     - ["[the]"]
-    - ["Lord,", 6]
+    - ["lord,", 6]
     - ["and", 7]
     - ["after", [8, after]]
     - ["these", 9]
@@ -477,7 +478,7 @@
     - ["innocent", [13, innocent, "ἀθῷος"]]
     - ["in front of", 14]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["and", 16]
     - ["from", 17]
     - ["Israel,", 18]
@@ -490,19 +491,19 @@
     - ["possession", 26]
     - ["in front of", 27]
     - ["[the]"]
-    - ["Lord.", 28]
+    - ["lord.", 28]
 
 - verse: 23
   status: draft
   literal:
     - ["But", 2]
     - ["if", [1, if]]
-    - ["you do not make", 3, 4]
+    - ["you do not do", 3, [4, do]]
     - ["so,", 5]
     - ["you will sin", [6, sin, "ἁμαρτάνω"]]
     - ["in front of", 7]
     - ["[the]"]
-    - ["Lord,", 8]
+    - ["lord,", 8]
     - ["and", 9]
     - ["you will know", 10]
     - ["your", 13]
@@ -532,7 +533,7 @@
     - ["your", 20]
     - ["mouth,", [18, absorbed], 19]
     - ["this", 21]
-    - ["you will make.", 22]
+    - ["you will do.", [22, do]]
 
 - verse: 25
   status: draft
@@ -549,10 +550,10 @@
     - ["saying,", 12]
     - ["Your", 15]
     - ["servants", [13, absorbed], [14, servant, "παῖς"]]
-    - ["will make", 16]
+    - ["will do", [16, do]]
     - ["according as", 17]
     - ["our", 20]
-    - ["lord", [18, absorbed], [19, master]]
+    - ["lord", [18, absorbed], 19]
     - ["will command.", 21]
 
 - verse: 26
@@ -585,12 +586,12 @@
     - ["drawn up", [9, draw-up, "ἐκτάσσω"]]
     - ["in front of", 10]
     - ["[the]"]
-    - ["Lord", 11]
+    - ["lord", 11]
     - ["for", [12, for]]
     - ["the war,", 13, 14]
     - ["which", 15]
     - ["manner", 16]
-    - ["the lord", 17, [18, master]]
+    - ["the lord", 17, 18]
     - ["says.", 19]
 
 - verse: 28
@@ -636,7 +637,7 @@
     - ["war", 22]
     - ["in front of", 23]
     - ["[the]"]
-    - ["Lord,", 24]
+    - ["lord,", 24]
     - ["and", 25]
     - ["you master", [26, master, "κατακυριεύω"]]
     - ["the earth", 27, 28]
@@ -663,7 +664,7 @@
     - ["the war", 9, 10]
     - ["in front of", 11]
     - ["[the]"]
-    - ["Lord,", 12]
+    - ["lord,", 12]
     - ["bring across", [13, bring-across, "διαβιβάζω"]]
     - ["their", 16]
     - ["baggage", [14, absorbed], [15, baggage, "ἀποσκευή"]]
@@ -698,11 +699,11 @@
     - ["saying", 9]
     - ["answered,", 2]
     - ["As many as", 10]
-    - ["the lord", 11, [12, master]]
+    - ["the lord", 11, 12]
     - ["says", 13]
     - ["to the attendants,", 14, [15, attendant, "θεράπων"]]
     - ["so", 16]
-    - ["we will make;", 17]
+    - ["we will do;", [17, do]]
 
 - verse: 32
   status: draft
@@ -712,7 +713,7 @@
     - ["having taken up arms", [3, take-up-arms, "ἐνοπλίζω"]]
     - ["in front of", 4]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["into", 6]
     - ["land", [7, land]]
     - ["of Chanaan,", 8]
@@ -782,8 +783,9 @@
     - ["and", 4]
     - ["Iazer,", [5, unrendered], [6, name, "Ἰαζήρ"]]
     - ["and", 7]
-    - ["they raised high", [8, raise-high, "ὑψόω"]]
-    - ["them;", 9]
+    - ["they raised", [8, raise-high, "ὑψόω"]]
+    - ["them", 9]
+    - ["high;", {cont: 8}]
 
 - verse: 36
   status: draft

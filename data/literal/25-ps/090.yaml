@@ -41,7 +41,7 @@
 - verse: 3
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["he", 2]
     - ["will deliver", 3]
     - ["out of", 4]
@@ -130,9 +130,9 @@
 - verse: 9
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["you,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["[are]"]
     - ["my", 6]
     - ["hope;", [4, absorbed], 5]
@@ -157,7 +157,7 @@
 - verse: 11
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["to his", 4]
     - ["angels", [2, absorbed], 3]
     - ["he/she/it will command", 5]
@@ -201,7 +201,7 @@
 - verse: 14
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["upon", 2]
     - ["me", 3]
     - ["he/she/it hoped,", [4, hope, "ἐλπίζω"]]
@@ -210,7 +210,7 @@
     - ["him;", 7]
     - ["I will shelter", [8, shelter, "σκεπάζω"]]
     - ["him,", 9]
-    - ["that", 10]
+    - ["because", [10, because]]
     - ["he/she/it knew", 11]
     - ["my", 14]
     - ["name.", [12, absorbed], 13]
@@ -239,8 +239,9 @@
   literal:
     - ["To longness", [1, longness, "μακρότης"]]
     - ["of days", 2]
-    - ["I will fill full", [3, fill-full, "ἐμπίπλημι"]]
-    - ["him,", 4]
+    - ["I will fill", [3, fill-full, "ἐμπίπλημι"]]
+    - ["him", 4]
+    - ["full,", {cont: 3}]
     - ["and", 5]
     - ["I will show", 6]
     - ["to him/it", 7]

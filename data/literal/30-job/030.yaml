@@ -13,7 +13,7 @@
     - ["me;", 4]
     - ["least", [5, least, "ἐλάχιστος"]]
     - ["now", 6]
-    - ["they admonish", [7, admonish, "νουθετέω"]]
+    - ["admonish", [7, admonish, "νουθετέω"]]
     - ["me", 8]
     - ["in", 9]
     - ["part,", 10]
@@ -24,9 +24,8 @@
     - ["whom", 16]
     - ["I did not account", 17, [18, account]]
     - ["worthy", 19]
-    - ["of dogs", [20, dog, "κύων"]]
-    - ["of my", [21, absorbed], 22]
-    - ["[ones]"]
+    - ["of my", [21, attributive], 22]
+    - ["dogs", [20, dog, "κύων"]]
     - ["grazing.", [23, grazing, "νομάς"]]
 
 - verse: 2
@@ -67,8 +66,8 @@
     - ["upon", 4]
     - ["resounding,", [5, resound, "ἠχέω"]]
     - ["who", 6]
-    - ["saltworts", [7, saltwort, "ἅλιμον"]]
     - ["was", 8]
+    - ["saltworts", [7, saltwort, "ἅλιμον"]]
     - ["their", 9]
     - ["grains;", [10, absorbed], 11]
     - ["but", 13]
@@ -261,7 +260,7 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["many", 2]
+    - ["much", 2]
     - ["strength", 3]
     - ["he/she/it took hold", [4, take-hold, "ἐπιλαμβάνω"]]
     - ["of my", 5]
@@ -314,8 +313,8 @@
     - ["unmercifully,", [4, unmercifully, "ἀνελεημόνως"]]
     - ["with powerful", [6, powerful, "κραταιός"]]
     - ["hand", 5]
-    - ["me", 7]
-    - ["you scourged;", [8, scourge, "μαστιγόω"]]
+    - ["you scourged", [8, scourge, "μαστιγόω"]]
+    - ["me;", 7]
 
 - verse: 22
   status: draft
@@ -339,8 +338,9 @@
     - ["I know", 1]
     - ["that", 3]
     - ["death", 4]
+    - ["will rub", [6, rub-out, "ἐκτρίβω"]]
     - ["me", 5]
-    - ["will rub out;", [6, rub-out, "ἐκτρίβω"]]
+    - ["out;", {cont: 6}]
     - ["for", 8]
     - ["house", 7]
     - ["to every", [9, every]]
@@ -362,7 +362,7 @@
     - ["even", 9]
     - ["of other,", 10]
     - ["and", 11]
-    - ["he/she/it will make", 12]
+    - ["he/she/it will do", [12, do]]
     - ["to me", 13]
     - ["this.", 14]
 

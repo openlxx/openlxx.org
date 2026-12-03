@@ -19,7 +19,7 @@
     - ["the chief baker", 14, [15, chief-baker, "ἀρχισιτοποιός"]]
     - ["sinned", 7]
     - ["to their", 18]
-    - ["lord", [16, absorbed], [17, master]]
+    - ["lord", [16, absorbed], 17]
     - ["to king", 19]
     - ["of Aigyptos.", 20]
 
@@ -79,8 +79,8 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["they saw", [2, see, "ὁράω"]]
     - ["both", 3]
+    - ["saw", [2, see, "ὁράω"]]
     - ["dream,", [4, dream, "ἐνύπνιον"]]
     - ["each of two", [5, each-of-two, "ἑκάτερος"]]
     - ["dream", [6, dream, "ἐνύπνιον"]]
@@ -132,7 +132,7 @@
     - ["the custody", 11, 12]
     - ["beside", 13]
     - ["his", 16]
-    - ["lord,", [14, absorbed], [15, master]]
+    - ["lord,", [14, absorbed], 15]
     - ["saying,", 17]
     - ["Why", [18, why]]
     - ["[is it]"]
@@ -247,9 +247,9 @@
     - ["interpretation.", [6, absorbed], [7, interpretation, "σύγκρισις"]]
     - ["The three", 9, 10]
     - ["stems", [11, stem, "πυθμήν"]]
+    - ["are", 14]
     - ["three", 12]
-    - ["days", 13]
-    - ["are;", 14]
+    - ["days;", 13]
 
 - verse: 13
   status: draft
@@ -292,11 +292,11 @@
     - ["through", 4]
     - ["yourself", 5]
     - ["whenever", 6]
+    - ["it come to be", 9]
     - ["well", 7]
-    - ["to you", 8]
-    - ["it come to be,", 9]
+    - ["to you,", 8]
     - ["and", 10]
-    - ["you will make", 11]
+    - ["you will do", [11, do]]
     - ["in", 12]
     - ["me", 13]
     - ["mercy,", 14]

@@ -356,7 +356,6 @@
 - lemma: "παραβαίνω"
   senses:
     - sense: transgress
-      intransitive: true
       gloss: ["transgress", "transgressed", "transgresses", "transgressing"]
       why: "To step aside, go beyond, and so transgress (Exodus 32:8, παρέβησαν ταχὺ ἐκ τῆς ὁδοῦ, the people stepping aside from the commanded way; Matthew 15:2-3; Acts 1:25). \"Transgress\" as in the New Testament; ἐκκλίνω has \"turn aside\"."
 
@@ -1025,7 +1024,7 @@
     - sense: be-present
       intransitive: true
       verb: ["be present", "was present", "been present"]
-      gloss: ["be present", "am present", "is present", "are present", "was present", "were present", "been present", "being present", "am not present", "is not present", "are not present", "was not present", "were not present"]
+      gloss: ["be present", "am present", "is present", "are present", "was present", "were present", "been present", "being present"]
       why: "To be beside, be present, have come (Numbers 22:20 Εἰ καλέσαι σε πάρεισιν οἱ ἄνθρωποι οὗτοι; John 11:28; Acts 10:21). (LXX form supplied.)"
 
 - lemma: "πάρειμι (II)"
@@ -1791,6 +1790,9 @@
     - sense: five
       gloss: ["five"]
       why: "The numeral five (Genesis 5; Matthew 14:17)."
+    - sense: teen
+      gloss: ["fifteen"]
+      why: "After δέκα, the unit of one number written in two words: δέκα πέντε \"fifteen\" (γυναῖκας δέκα τέσσαρας, 2 Chronicles 13:21). Chosen by the phrase (data/literal/phrases.yaml)."
 
 - lemma: "πεντεκαιδέκατος"
   senses:
@@ -2143,8 +2145,9 @@
 - lemma: "περικύκλῳ"
   senses:
     - sense: all-around
+      genitive: ""
       gloss: ["all around"]
-      why: "(LXX, supplied.) All around, round about on every side: the bells ἀνὰ μέσον τούτων περικύκλῳ \"between these all around\" (Exodus 28:33). Kept apart from κύκλῳ \"round about\"."
+      why: "(LXX, supplied.) All around, round about on every side: the bells ἀνὰ μέσον τούτων περικύκλῳ \"between these all around\" (Exodus 28:33). Kept apart from κύκλῳ \"round about\". Its genitive takes no \"of\" (an improper preposition). περικύκλῳ ὑμῶν \"all around you\"."
 
 - lemma: "περιμένω"
   senses:
@@ -2586,8 +2589,9 @@
 - lemma: "Πετεφρῆς"
   senses:
     - sense: name
+      person: true
       gloss: ["Petephres"]
-      why: "Greek Πετεφρῆς (Genesis 37:36), transliterated by the #182 scheme: Petephres."
+      why: "Greek Πετεφρῆς (Genesis 37:36), transliterated by the #182 scheme: Petephres. One person in the Greek: ἐκτήσατο αὐτὸν Πετεφρῆς ὁ εὐνοῦχος (Genesis 39:1)."
     - sense: potiphera
       gloss: ["Petephres"]
       why: "Greek Πετεφρῆς (Genesis 41:45), transliterated by the #182 scheme: Petephres."
@@ -2608,8 +2612,9 @@
 - lemma: "Πετρεφῆς"
   senses:
     - sense: name
+      person: true
       gloss: ["Petrephes"]
-      why: "(LXX, supplied.) Swete's Πετρεφῆ, Πετρεφῇ (Genesis 37:36), spelled otherwise than Πετεφρῆς: a different form of the name, so its own lemma (#197). Greek Πετρεφῆς, transliterated by the #182 scheme: Petrephes."
+      why: "(LXX, supplied.) Swete's Πετρεφῆ, Πετρεφῇ (Genesis 37:36), spelled otherwise than Πετεφρῆς: a different form of the name, so its own lemma (#197). Greek Πετρεφῆς, transliterated by the #182 scheme: Petrephes. One person in the Greek: Ἀσεννὲθ θυγατέρα Πετρεφῆ ἱερέως Ἡλίου (Genesis 41:45)."
 
 - lemma: "πέτρινος"
   senses:
@@ -5149,9 +5154,10 @@
 - lemma: "προφήτης"
   senses:
     - sense: prophet
+      apposition: person
       person: true
       gloss: ["prophet", "prophets"]
-      why: "A prophet, one who speaks for God (Genesis 20:7, of Abraham, the first use in the Bible; Matthew 1:22)."
+      why: "A prophet, one who speaks for God (Genesis 20:7, of Abraham, the first use in the Bible; Matthew 1:22). A name marked person right after it is in apposition (τοῦ προφήτου Ἀδώ, 2 Chronicles 13:22)."
 
 - lemma: "προφῆτις"
   senses:

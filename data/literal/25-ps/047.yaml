@@ -20,7 +20,7 @@
     - ["Great", 1]
     - ["[is]"]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["and", 3]
     - ["laudable", [4, laudable, "αἰνετός"]]
     - ["exceedingly", 5]
@@ -67,8 +67,7 @@
     - ["the kings", 3, 4]
     - ["were gathered,", 5]
     - ["they came", [6, come, "ἔρχομαι"]]
-    - ["upon", 7]
-    - ["the same;", 8, [9, same]]
+    - ["upon the same;", 7, 8, [9, same]]
 
 - verse: 6
   status: draft
@@ -110,7 +109,7 @@
     - ["we saw", 4]
     - ["in", 5]
     - ["city", 6]
-    - ["of [the] Lord", 7]
+    - ["of [the] lord", 7]
     - ["of the powers,", 8, 9]
     - ["in", 10]
     - ["city", 11]
@@ -168,7 +167,7 @@
     - ["on account of", 10]
     - ["your", 13]
     - ["decisions,", [11, absorbed], [12, decision, "κρίμα"]]
-    - ["Lord.", 14]
+    - ["lord.", 14]
 
 - verse: 13
   status: draft
@@ -177,10 +176,10 @@
     - ["Seion", [2, name, "Σειών"]]
     - ["and", 3]
     - ["throw around", [4, throw-around, "περιβάλλω"]]
-    - ["her,", 5]
+    - ["her/it,", 5]
     - ["relate", [6, relate, "διηγέομαι"]]
     - ["in", 7]
-    - ["her", 10]
+    - ["her/its", 10]
     - ["towers;", [8, absorbed], [9, tower, "πύργος"]]
 
 - verse: 14

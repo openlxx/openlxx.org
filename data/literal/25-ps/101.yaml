@@ -14,7 +14,7 @@
     - ["and", 6]
     - ["in front of", 7]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["he/she/it pour out", [9, pour-out, "ἐκχέω"]]
     - ["his", 12]
     - ["supplication.", [10, absorbed], 11]
@@ -23,8 +23,8 @@
   status: draft
   literal:
     - ["Hearken,", [1, hearken, "εἰσακούω"]]
-    - ["Lord,", 2]
-    - ["of my", 5]
+    - ["lord,", 2]
+    - ["to my", 5]
     - ["prayer,", [3, absorbed], 4]
     - ["and", 6]
     - ["let", 12]
@@ -197,7 +197,7 @@
   literal:
     - ["But", 2]
     - ["you,", 1]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["into", 4]
     - ["the age", 5, 6]
     - ["you stay,", 7]
@@ -232,10 +232,10 @@
     - ["your", 5]
     - ["bondmen", [3, absorbed], [4, bondman, "δοῦλος"]]
     - ["were pleased", 2]
-    - ["her", 8]
+    - ["her/its", 8]
     - ["stones,", [6, absorbed], 7]
     - ["and", 9]
-    - ["her", 12]
+    - ["her/its", 12]
     - ["dust", [10, absorbed], 11]
     - ["they will pity;", [13, pity, "οἰκτίρω"]]
 
@@ -247,7 +247,7 @@
     - ["will fear", [2, fear, "φοβέω"]]
     - ["your", 7]
     - ["name,", [5, absorbed], 6]
-    - ["Lord,", 8]
+    - ["lord,", 8]
     - ["and", 9]
     - ["all", 10]
     - ["the kings", 11, 12]
@@ -259,7 +259,7 @@
   literal:
     - ["because", [1, because]]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["will build", [2, build, "οἰκοδομέω"]]
     - ["Seion,", [4, unrendered], [5, name, "Σειών"]]
     - ["and", 6]
@@ -293,7 +293,7 @@
     - ["people", 7]
     - ["being created", [8, attributive], [9, create, "κτίζω"]]
     - ["will laud", [10, laud, "αἰνέω"]]
-    - ["the Lord;", 11, 12]
+    - ["the lord;", 11, 12]
 
 - verse: 20
   status: draft
@@ -305,7 +305,7 @@
     - ["holy", 5]
     - ["height,", 4]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["out of", 8]
     - ["heaven", 9]
     - ["upon", 10]
@@ -329,7 +329,7 @@
     - ["in", 3]
     - ["Seion", [4, name, "Σειών"]]
     - ["the name", 5, 6]
-    - ["of [the] Lord", 7]
+    - ["of [the] lord", 7]
     - ["and", 8]
     - ["his", 11]
     - ["laudation", [9, absorbed], [10, laudation, "αἴνεσις"]]
@@ -340,14 +340,13 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["peoples'", [2, infinitive], [4, people, "λαός"]]
-    - ["being gathered", 3]
-    - ["upon", 5]
-    - ["the same", 6, [7, same]]
+    - ["peoples'", [4, people, "λαός"]]
+    - ["being gathered", [2, infinitive], 3]
+    - ["upon the same", 5, 6, [7, same]]
     - ["and", 8]
     - ["kingdoms", 9]
-    - ["of slaving", [10, infinitive], 11]
-    - ["for the Lord.", 12, 13]
+    - ["to slave", [10, infinitive], 11]
+    - ["for the lord.", 12, 13]
 
 - verse: 24
   status: draft
@@ -387,14 +386,14 @@
     - ["beginnings", 2]
     - ["the earth", 3, 4]
     - ["you,", 5]
-    - ["Lord,", 6]
+    - ["lord,", 6]
     - ["you founded,", 7]
     - ["and", 8]
     - ["works", 9]
     - ["of your", 12]
     - ["hands", [10, absorbed], 11]
-    - ["the heavens", 14, 15]
-    - ["are;", 13]
+    - ["are", 13]
+    - ["the heavens;", 14, 15]
 
 - verse: 27
   status: draft

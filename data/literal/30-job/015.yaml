@@ -56,7 +56,7 @@
     - ["utterances", 8]
     - ["such", 9]
     - ["in front of", 10]
-    - ["the Lord?", 11, 12]
+    - ["the lord?", 11, 12]
 
 - verse: 5
   status: draft
@@ -106,7 +106,7 @@
   literal:
     - ["Or", 1]
     - ["edict", [2, edict, "σύνταγμα"]]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["you have heard?", [4, hear, "ἀκούω"]]
     - ["But", 6]
     - ["into", 5]
@@ -175,12 +175,12 @@
 - verse: 13
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["fury", 2]
     - ["you burst", [3, burst, "ῥήγνυμι"]]
     - ["in front of", 4]
     - ["[the]"]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["but", 7]
     - ["you brought out", [6, bring-out, "ἐξάγω"]]
     - ["out of", 8]
@@ -193,6 +193,7 @@
   literal:
     - ["For", 2]
     - ["who", 1]
+    - ["[is]"]
     - ["mortal one", [4, mortal-one, "βροτός"]]
     - ["being,", 3]
     - ["that", 5]
@@ -266,8 +267,8 @@
     - ["the earth", 4, 5]
     - ["was given,", 3]
     - ["and", 6]
-    - ["did not come over", 7, [8, come-over, "ἐπέρχομαι"]]
     - ["alien", 9]
+    - ["did not come over", 7, [8, come-over, "ἐπέρχομαι"]]
     - ["upon", 10]
     - ["them.", 11]
 
@@ -348,8 +349,9 @@
     - ["necessity", 1]
     - ["and", 3]
     - ["affliction", 4]
+    - ["will hold", [6, hold-fast, "κατέχω"]]
     - ["him", 5]
-    - ["will hold fast", [6, hold-fast, "κατέχω"]]
+    - ["fast", {cont: 6}]
     - ["as if", 7]
     - ["general", 8]
     - ["falling", [10, fall, "πίπτω"]]
@@ -362,10 +364,10 @@
     - ["he/she/it has lifted", 2]
     - ["hands", 3]
     - ["in front of", 4]
-    - ["the Lord,", 5, 6]
+    - ["the lord,", 5, 6]
     - ["but", 8]
     - ["in front of", 7]
-    - ["[the] Lord Almighty", 9, 10]
+    - ["[the] lord Almighty", 9, 10]
     - ["he/she/it stiffened neck,", [11, stiffen-neck, "τραχηλιάω"]]
 
 - verse: 26

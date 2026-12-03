@@ -20,8 +20,16 @@ npm run gsb:literal -- check gen 5           # check one chapter
 npm run gsb:literal -- stats gen exod        # unanalyzed forms and lemmas per book
 npm run gsb:literal -- compare gen 1         # against the old hand literal in data/translation/
 npm run gsb:literal -- form-senses           # every form row that carries a sense, to audit
+npm run gsb:literal -- redundant gen         # overrides and pins that change nothing (--readings, --apply)
 npm run gsb:literal -- --help                # every command
 ```
+
+`check` over every chapter and `redundant` over several books split the work
+by book across worker processes: by default one per CPU, but at most one per
+2 GB of memory; `--jobs N` sets how
+many, and `--jobs 1` runs in one process. The output, exit code and `--apply`
+edits are the same either way. Each worker loads the data itself (up to
+about 1 GB each), so on a small machine use `--jobs 1` or a small N.
 
 Code: `src/gsb/literal-cli.ts` (the command) and `src/gsb/literal*.ts` (the
 rules), tests `src/gsb/literal.test.ts` and `src/gsb/pinned.test.ts`.
@@ -102,7 +110,16 @@ word override's `tag`/`lemma`; else the rows for that form in any
 tables (`data/greek/6*-8*.tsv`, lemma + Robinson tag, most frequent first);
 else the table's lemma with no tag (an *unknown form*). Forms are matched
 lowercase, grave as acute, an enclitic's thrown-back accent dropped
-(σπέρματός = σπέρματος).
+(σπέρματός = σπέρματος); the capital is decided after (#72-#83 round 1). A
+lowercase word, or a capitalized one right after a word with no
+punctuation (a name's capital, not a sentence's or speech's), takes the
+readings whose lemma's case matches it; failing those, a reading's lemma
+in the other case where the concordance has it (the row λιβάνου λίβανος
+"frankincense" gives τοῦ Λιβάνου the name Λίβανος, the row Φοίνικες
+gives φοίνικες the palms φοῖνιξ), then the New Testament's readings in
+that case. A capital name is only ever a noun, never a capital particle
+(Διά, Ἄρα, Ὦ opening speech stay common words). A capital that opens a
+sentence or speech decides nothing.
 
 ### `forms/*.tsv`
 
@@ -155,8 +172,45 @@ One entry per word or pinned verse, under a `# Genesis 1` comment per chapter:
 
 Word keys: `lemma`, `tag`, `sense`, `english: "text"` (replaces the
 word's whole English), `before: "[x]"`, `after: "[x]"` (supplied segments),
-`subject: "..."` (the pronoun of a verb's ending; `""` for none), and a
-required `why`. A pinned `verse:` is copied as written for verses the
+`subject: "..."` (the pronoun of a verb's ending; `""` for none), `helper:
+"..."` (the case helper, below), and a required `why`.
+
+- A `tag:` binds: a case it sets is not reread by the subject rules. A
+  neuter tagged nominative is the subject even right after an object
+  pronoun (καταφάγεταί σε πῦρ, `N-NSN` on πῦρ: "fire will devour you"), a
+  neuter tagged accusative is never read as a nominative, and a tag on οὗ before a verb
+  keeps the relative (`R-GSM`), not the adverb "where".
+- `helper:` replaces the "of"/"to"/"with" (or a field's "on", "by") the
+  rules give a genitive or dative phrase; `helper: ""` removes it. Put it
+  on the word that carries the helper: the `helper` column of `explain`
+  (for a phrase with none, its first word). It moves with the phrase: τῇ
+  γλώσσῃ αὐτοῦ with `helper: "with"` on τῇ is "with its tongue".
+- `subject:` with `english:` on a verb: the subject goes before the
+  English (`english: "may make known"`, `subject: "he/she/it"`), and
+  `subject: "they"` on a singular verb makes its English plural ("they
+  were", not "they was").
+- `before:`/`after:` stay with their word's segment; on a word that merges
+  into another segment (a negation and its verb, a fixed phrase such as
+  "the lord God") they would be lost, and `check` fails with
+  `supplied-dropped`: put them on the segment's first word.
+
+Overrides outlive the faults they work around. `npm run gsb:literal --
+redundant [BOOK ...]` (`make gsb/literal/redundant BOOKS="gen exod"`; whole
+Old Testament about ten minutes in one process, `--jobs 1`) removes each override, each field of a
+multi-field override, and each pin in turn, regenerates its chapter, and
+lists as `redundant` those whose removal changes nothing, tried greedily
+within a chapter so that all of them can go together; `--why REGEX` tries
+only the entries whose `why` matches (one fault's workarounds), and
+`--apply` deletes the redundant ones from the files. It never removes a
+`tag:` or `lemma:` (it sets the parsing the database and study page show)
+or an open-form `english:` ("his/its", "him/it": a review judgment, kept
+against a later rule change); those are `keep`. With `--readings` a
+`tag:` or `lemma:` is tried too, and is redundant only when every word's
+chosen reading stays the same as well: the parsing it sets is the default
+anyway (a rule fix's workarounds, such as the lemma overrides that undid
+a lowercase form row). A word override in a pinned
+verse is `masked`: re-check it when the pin goes. After `--apply`, `make
+gsb/literal` must change no chapter. A pinned `verse:` is copied as written for verses the
 rules cannot render; keep these rare, and write them by the same rules.
 `- {pending: "dan.3.24", through: "dan.3.90", why: "..."}` leaves those
 verses (first to last in the Greek table's order) out of the chapter file
@@ -189,7 +243,7 @@ Consecutive lemmas rendered as one segment (ἀνὰ μέσον, ἐν μέσῳ
 Κύριος ὁ θεός [σου]). A phrase never runs across punctuation (λέγει Κύριος,
 ὁ θεὸς ὁ παντοκράτωρ), and after a rendered Greek article of its case (past
 δέ, γάρ) it drops its own leading "the"/"[the]" (ὁ δὲ κύριος ὁ θεὸς ὁ
-παντοκράτωρ "But the Lord God the Almighty", not "the the Lord").
+παντοκράτωρ "But the lord God the Almighty", not "the the lord").
 
 ### Generator fields in the concordance (all optional; `make gsb/lint` ignores them)
 
@@ -201,14 +255,17 @@ Consecutive lemmas rendered as one segment (ἀνὰ μέσον, ἐν μέσῳ
 | `voice: active` | render passive forms as active (ὁράω appear, κρύπτω hide) |
 | `voice: middle` | render as active only the passive forms that are also middle forms (present, imperfect, perfect, pluperfect: ἐπικαλεῖσθαι "to call upon"); an aorist or future passive stays passive (ἐπικληθήσεται "will be called upon") |
 | `apposition: true` | on a singular title noun: an indeclinable name right after it is in apposition, in its case, not its genitive (ἡγεμὼν Θαιμάν "chief Teman"; a plural title still takes the genitive, οἱ ἡγεμόνες Ἐλιφάς "the chiefs of Eliphaz"). Only where the title never takes a genitive name (not κύριος: ὁ κύριος Ἰωσήφ is "Joseph's lord") |
+| `apposition: person` | on a singular title that also takes a land's or people's name as its genitive (βασιλεύς, βασίλισσα, προφήτης): only a name marked `person: true`, not plural, and of the title's gender (`female: true` for a feminine title) is in apposition (ὁ βασιλεὺς Σαλωμών "the king Salomon", τοῦ βασιλέως Δαυείδ "of the king Dauid", βασίλισσα Ἐσθήρ "queen Esther"); any other name stays the genitive (ὁ βασιλεὺς Ἰσραήλ "the king of Israel"), or the dative a verb of saying wants (εἶπεν ὁ βασιλεὺς Ἐσθήρ "the king said to Esther") |
 | `intransitive: true` | a neuter noun after the active verb may be its subject; an accusative right after its articular infinitive is the infinitive's subject (ἐν τῷ κινῆσαι αὐτούς "in their moving") |
-| `genitive: "over"`, `dative: "on"` | the English a genitive/dative takes: on a verb or adjective, for its object (ἄρχω `over`, ἀκούω `""`); on a noun, for itself (ἡμέρα `on`). A verb's `dative: "to"` also says it takes a recipient: a name right after a nominative in its stretch, with no dative there yet, is that dative (Ὤφθη ὁ θεὸς Ἰακώβ "God appeared to Jacob", ὁράω appear) |
+| `genitive: "over"`, `dative: "on"` | the English a genitive/dative takes: on a verb or adjective, for its object (ἄρχω `over`, ἀκούω `""`); on an adverb used as a preposition, for the phrase right after it (κύκλῳ `""`, ἅμα `with`); on a noun, for itself (ἡμέρα `on`). A verb's `dative: "to"` also says it takes a recipient: a name right after a nominative in its stretch, with no dative there yet, is that dative (Ὤφθη ὁ θεὸς Ἰακώβ "God appeared to Jacob", ὁράω appear) |
 | `with-preposition: ["εἰς", "for"]` | after this preposition the noun takes that sense of it (εἰς σημεῖα "for signs") |
 | `object-case: "A"` | on a preposition sense: use it for an object in this case (μετά + acc. `after`, πρός + acc. `to`, κατά + gen. `against`) |
 | `subject: "it"` | a true impersonal: "it" for a third singular verb with no subject (γίνομαι: "it came to be"); keep the list short and say why in a comment |
-| `person: true` | the noun names a person: a relative pronoun after it is "who"/"whom" |
+| `person: true` | the noun names a person: a relative pronoun after it is "who"/"whom". On a name sense: the name is one person's and never a land's or a people's (Σαλωμών, Δαυείδ; not Ἰσραήλ, Ἰακώβ, Μωάβ, which also name a people): a title with `apposition: person` takes it in apposition. Set from the Greek (Σαλωμὼν ὁ υἱός σου; a land: ἐν Ἡμάθ), with the evidence at the end of the sense's `why`. Older data set it on many name senses without that check, so its absence says nothing; round 6 added it where the Greek shows one person and took it off where it shows only a place (see "Added for the pronoun faults") |
+| `female: true` | on a name sense: a woman's name (βασίλισσα Ἐσθήρ, Θαμὰρ ἡ νύμφη αὐτοῦ): a feminine title takes it in apposition, a masculine one does not, and an indeclinable woman's name is feminine for the pronouns ("her", not "her/it"). Set from the Greek (a feminine kin noun or title in apposition, ἔτεκεν with the name as subject, ὄνομα αὐτῇ), with the evidence at the end of the `why` |
+| `place: true` | on a name sense: a place's name (εἰς Ἰερουσαλήμ, ἕως Γάζης, οἱ κατοικοῦντες Σαμάρειαν), never a person: a pronoun or relative after it treats it as a thing ("its outskirts", "Babylon, which I built"), an indeclinable place agrees with no pronoun, and a person's slot (a bare dative, μετά/περί) passes over it to an agreeing noun before it. Set from the Greek with the evidence at the end of the `why`; a lemma that also names a person or a people in the Greek (Χανάαν, Σηείρ, Ἰσραήλ, Βηρσάβεε) has no mark. Not with `person` or `female` (`make gsb/lint`) |
 | `gentilic: true` | a name sense naming one of a people (Χαναναῖος "Chananaios"): its article is "the", not left unrendered, and it is not read as a genitive of another name; names are rendered from the Greek (#182), so the English ending no longer tells |
-| `anarthrous: "[the]"` | supplied before the noun without its article (κύριος: "[the] Lord") |
+| `anarthrous: "[the]"` | supplied before the noun without its article (κύριος: "[the] lord") |
 | `with-adjective: ["καθαρός", "pure"]` | on a noun sense: that adjective agreeing with the noun (before or after it, past an article) takes that sense (χρυσίον: χρυσίῳ καθαρῷ "with pure gold", not "clean") |
 | `owner: person` | on a noun sense: what it names belongs to a person (δῶρον gift, εὐχή vow, ἁμαρτία sin, ἱμάτιον garment, οἶκος house, χείρ hand, ψυχή soul, kin: γυνή, ἀνήρ, πατήρ, υἱός ...): a third person possessive on it is the person, "his gift", "her vows", even when the nearest noun is a thing (see the pronoun rules). Not on a noun an animal or a thing can have (κεφαλή, αἷμα, σάρξ, μήτηρ: Exod 23:19 "its mother", of a lamb; κύριος: "its owner", of an ox) |
 | `owner: body` | on a noun sense: a body part (πρόσωπον, κεφαλή, ὀφθαλμός, πούς, σῶμα, σάρξ, στόμα, μέτωπον, τράχηλος, ὦμος): with a thing nearest and a person of the pronoun's gender in the verse or the verse before, the possessive stays open, "his/its face" |
@@ -263,24 +320,31 @@ would have sent you out"); with an optative it is potential, "would" (πῶς �
 "ever" (ὡς ἂν εἰσεπορεύοντο "as ever ... were entering"); with a subjunctive
 it stays "ever" (ὃς ἄν).
 
-**κύριος: "Lord" unless marked human** (coordinator's decision,
-2026-11-28, awaiting the owner's confirmation; `ursinia-vff.56`). Swete's
-capital does not separate God from man: it marks the word used *without the
-article* as the divine name (Κύριος εἶπεν), while with the article he prints
-lower case even where it plainly means God (τῷ κυρίῳ, ὁ κύριος: Gen 4:3,
-18:17, Lev 1:2 and throughout Leviticus-Deuteronomy). So the generator
-ignores the case: every κύριος is "Lord", capital or lower case, and the
-article is rendered as the Greek has it (ὁ κύριος "the Lord", anarthrous
-Κύριος "[the] Lord", vocative Κύριε "Lord"). A human lord or master (a
-slave's master, an owner, a husband, a courteous "lord" to a man) is marked
-by data: sense `master` ("lord", no supplied "[the]"), by a `word:` override with
-`sense: master` or a form row, wherever the referent is a human
-being (Gen 18:12, 23-24, 39-47; Exod 21-22, 32:22). `check` warns
-`kyrios-check` for the forms a human is likely in: lower-case κύριος without
-the article, a vocative, a plural, or one followed by a genitive possessor
-(κύριός μου, τοῦ κυρίου αὐτοῦ, ὁ κύριος Ἰωσήφ). Each such word is read:
-confirm God is meant, else add the `master` override. No override is
-needed to mark God.
+**κύριος: always "lord"** (owner, 2026-12-02, #130: "just make them ALWAYS
+'lord', and context will clarify"). Every κύριος, God or a human lord, in
+any case or number, with or without the article and whatever Swete's
+capital, is the one gloss "lord" (plural "lords"); the reader tells God from
+a master by the context, as in the Greek. The article is rendered as the
+Greek has it: ὁ κύριος "the lord", τῷ κυρίῳ "to the lord"; a singular κύριος
+without the article takes a supplied "[the]" (the sense's
+`anarthrous: "[the]"`: Κύριος εἶπεν "[the] lord said", ἐγὼ Κύριος "I [am]
+[the] lord"), but not a vocative (Κύριε "lord"), a plural (κύριοι
+τοξευμάτων "lords of arrows"), one with an enclitic or plural possessive
+after it (κύριόν μου "my lord", also as an infinitive's object: εὐλογῆσαι
+κύριον ἡμῶν "to bless our lord"), nor one whose article stands before a
+genitive pronoun (τὸν ἑαυτοῦ κύριον "the lord of himself"). Κύριος ὁ θεός is
+"the lord God" (the phrases in `phrases.yaml`). "lord" is capitalized only as
+any word is: at the start of a sentence or of direct speech (εἶπεν Κύριε "said,
+Lord"; a verse opening with κύριος after a verb of saying that ends the verse
+before, Deut 3:23-24). Swete capitalizes Κύριε for itself, so a capital
+vocative κύριος opens no speech after an interjection or particle (ὦ Κύριε "O
+lord", Ὦ δὴ Κύριε), a verb not of saying (Ὁ ὢν Κύριε), or a possessive after a
+vocative (κύριέ μου Κύριε "my lord lord"). This replaces the coordinator's
+rule of 2026-11-28 ("Lord" for God, a `master` sense "lord" set by data for a
+human lord, and the `kyrios-check` warning), which the owner did not confirm.
+A predicate or complement κύριος takes "[the]" like any other anarthrous one
+(ἐποίησέν με κύριον "made me [the] lord", εἰ κύριός εἰμι "if I am [the]
+lord").
 
 **μή, decided in Greek order** (`mark-mh`):
 - *A question expecting "no".* μή opening a sentence that ends in a
@@ -303,12 +367,17 @@ needed to mark God.
 - After a subordinator (ἵνα, ἐάν, εἰ, ὅπως, ὅτι, the article of an
   infinitive ...) or οὐ/οὐδέ it stays "not".
 
-**Supplied words** (rule 16a: stiff is fine): the generator supplies only
-`[one]`/`[ones]`/`[thing]`/`[things]` after an article with a participle or
-preposition and no noun ("the [one] encircling"), and `[the]` before
-anarthrous κύριος. No other articles or linking verbs: "In beginning",
-"darkness over the abyss". An override adds `[is]`, `[it was]` or `[a]` only
-where a verse does not read without it.
+**Supplied words** (rule 16a: stiff is fine; changed by the owner on
+2026-12-02, #72 Q7: "supply it"): the generator supplies
+`[one]`/`[ones]`/`[thing]`/`[things]` after an article with a participle,
+preposition or adverb of place and no noun ("the [one] encircling", "the
+[things] behind"), "[places]" after τὰ ὑψηλά, `[the]` before anarthrous
+κύριος, a linking verb `[am]`/`[is]`/`[are]`/`[was]`/`[were]` in a clause
+the Greek leaves verbless, and `[there]` for an existential εἰμί; the rules
+are under "Added for the predicate faults" below. No other articles: "In
+beginning". An override adds `[is]`, `[it was]` or `[a]` where the rules
+miss a verse that does not read without it; a clause with an override's
+linking word gets none by rule.
 
 **Not bracketed, because a Greek ending says them** (as in the hand drafts):
 subject pronouns from verb endings; case helpers for a genitive ("of") or
@@ -415,7 +484,7 @@ auxiliaries ("will", "was", "has", "let", "did").
   a noun phrase with "'s" on its last word:
   μετὰ τὸ γεννῆσαι αὐτὸν τὸν Σήθ "after his begetting Seth", ἐν τῷ κινῆσαι
   αὐτούς "in their moving", μετὰ τὸ διαχωρισθῆναι τὸν Λώτ "after Lot's
-  being separated", ἐν τῷ φείσασθαι Κύριον αὐτοῦ "in [the] Lord's sparing
+  being separated", ἐν τῷ φείσασθαι Κύριον αὐτοῦ "in [the] lord's sparing
   him", ἕως τοῦ ξηρανθῆναι τὸ ὕδωρ "until the water's being dried up", πρὸ
   τοῦ σε εἰσελθεῖν "before your going in". An accusative after the
   infinitive is its subject when the infinitive is intransitive (εἶναι, a
@@ -425,7 +494,7 @@ auxiliaries ("will", "was", "has", "let", "did").
   Ἰσαάκ). The one pronoun of a transitive infinitive, with no other
   accusative, is its subject after a preposition of time (ἐν, ἕως, πρό,
   μετά, ἅμα, μέχρι: ἕως τοῦ ἀποστεῖλαί σε "until your sending", ἐν τῷ τίκτειν
-  αὐτήν "in her bearing") or after a noun that is not a person (αἱ ἡμέραι τοῦ
+  αὐτήν "in her bearing") or after a noun of time or dwelling (αἱ ἡμέραι τοῦ
   τεκεῖν αὐτήν "the days of her bearing"), unless a third person pronoun
   repeats a finite verb of the same lemma earlier in the verse (εὐλόγησεν
   Ἰσαὰκ τὸν Ἰακὼβ ... ἐν τῷ εὐλογεῖν αὐτόν "in blessing him"); `check` warns
@@ -483,7 +552,7 @@ noun, whose genitive it then is (εἶπεν αὐτῇ ὁ ἄγγελος Κυ
 her, Hagar"; Εἶπεν δὲ ὁ θεὸς τῷ Ἀβραάμ Σάρα "said to Abraham, Sarai"); and a
 hanging nominative right after the verb and its addressee that αὐτός takes
 up before a finite verb after a comma and a relative (εἶπέν μοι Κύριος ὁ
-θεός, ᾧ ..., αὐτὸς ἐξαποστελεῖ "he/she/it said to me, The Lord God, ..., he
+θεός, ᾧ ..., αὐτὸς ἐξαποστελεῖ "he/she/it said to me, The lord God, ..., he
 will send out"). Speech nested in a frame of the same sentence that opens
 with μή + a second person subjunctive is a prohibition even before the
 frame's question mark (Οὐκ ἐλάλησα ὑμῖν λέγων Μὴ ἀδικήσητε τὸ παιδάριον;
@@ -540,7 +609,7 @@ punctuation-delimited stretch:
    order still misleads, fix it with an override.
    The same whole-phrase move applies to an adverbial nominative participle
    and its subject, before a negation that goes with the participle: "But
-   the Lord God having seen that ...", "And the dove not having found".
+   the lord God having seen that ...", "And the dove not having found".
 2a. A nominative predicate before εἰμί goes after it: ὅτι προφήτης ἐστίν
    "that he is prophet", Ἀδελφή μού ἐστιν "She is my sister", ἀδελφὴ αὐτοῦ
    εἰμι "I am his sister" (a singular person noun right before the verb,
@@ -551,7 +620,7 @@ punctuation-delimited stretch:
    son come to be great". After εἰμί, a noun with a dative possessor is the
    subject of an existential verb (τῷ δὲ Λαβὰν ἦσαν δύο θυγατέρες "But to
    Laban two daughters were"), and so is the divine name Κύριος (ἦν Κύριος
-   μετὰ Ἰωσήφ "[the] Lord was with Joseph"); with a copula an articular
+   μετὰ Ἰωσήφ "[the] lord was with Joseph"); with a copula an articular
    apposition after a name moves with it (Σηλὼμ ὁ υἱός μου), an anarthrous
    one is the predicate (ἔσται Χανάαν παῖς αὐτοῦ "Canaan will be his
    servant").
@@ -594,13 +663,13 @@ punctuation-delimited stretch:
    woman"); an article after a name in apposition is "the" (Ἐφρὼν ὁ
    Χετταῖος "Ephron the Hittite"); with no noun the adjective gives the
    helper (τῇ πρώτῃ τοῦ μηνός "on the first"); a supplied word goes after
-   the helper ("of [the] Lord", "altar to [the] Lord"); a vocative takes no
-   "[the]" (Κύριε "Lord").
+   the helper ("of [the] lord", "altar to [the] lord"); a vocative takes no
+   "[the]" (Κύριε "lord").
 
 **Added in the third fix round** (2026-11-28; tests in the test file's
 "Third fix round" block):
-- *Names.* After Κύριος ὁ θεός (a phrase) a name is its genitive ("the Lord
-  God of Israel"); Κύριος ὁ θεὸς ἡμῶν/μου/αὐτῶν is "the Lord our/my/their
+- *Names.* After Κύριος ὁ θεός (a phrase) a name is its genitive ("the lord
+  God of Israel"); Κύριος ὁ θεὸς ἡμῶν/μου/αὐτῶν is "the lord our/my/their
   God". One indeclinable name is never the subject of a plural verb
   (ποιήσουσιν τὴν στολὴν ... Ἀαρών). A name joined by καί to a dative or
   genitive phrase takes its case (Ἀαρὼν καὶ τοῖς υἱοῖς αὐτοῦ "to Aaron and
@@ -671,10 +740,11 @@ punctuation-delimited stretch:
   "they"). Existential clauses with a preposition after stay (καὶ πῦρ ἦν ἐπ’
   αὐτῆς). A genitive pronoun past a postpositive is still a possessive
   (μήτηρ γάρ σού ἐστιν "for she is your mother").
-- *Objects and subjects.* A bare neuter noun right after an object pronoun
-  (not a preposition's) is a second object or predicate, not the subject
-  (ἀνήνεγκεν αὐτὰ ἀφαίρεμα "brought them up removed portion"); so is an
-  articular one after a verb with `object: person`. An articular neuter
+- *Objects and subjects.* A neuter right after an object pronoun (not a
+  preposition's) is a second object or predicate, not the subject, after a
+  verb of two accusatives (ἀνήνεγκεν αὐτὰ ἀφαίρεμα "brought them up removed
+  portion") or one with `object: person`; after any other verb it is the
+  subject (round 4: ἀνέλαβέν με πνεῦμα "spirit took me up"). An articular neuter
   object may stand between an active verb and its masculine or feminine
   nominative subject (πλυνεῖ τὰ ἱμάτια αὐτοῦ ὁ ἱερεύς "the priest will
   launder his garments"). Object pronouns right before the verb go after it
@@ -707,11 +777,11 @@ punctuation-delimited stretch:
   genitive, not speech (τῶν φυλῶν Ἰσραὴλ λέγων "of the tribes of Israel
   saying"), except after Κυρίου/θεοῦ (ὁ ἄγγελος Κυρίου Ἁγάρ) and after πᾶς
   (παντὶ Ἰσραήλ). The verse after a pinned verse starts a sentence only if
-  the pin's Greek ends one. A human lord (sense `master`) opening a sentence
-  or speech stays "lord". The lint name check reads a hyphenated name as one
+  the pin's Greek ends one. The lint name check reads a hyphenated name as one
   word ("Baal-peor" is not "Baal").
 - *Other.* A genitive right after a comparative adjective takes "than"
-  (δυνατώτερον ὑμῶν "mightier than you"); phrases ἀνθ’ ὧν "because" and ἐκ
+  (δυνατώτερον ὑμῶν "mightier than you"; round 10 widened it, see "Added
+  for the case-helper and comparative faults"); phrases ἀνθ’ ὧν "because" and ἐκ
   μέσου "out of [the] midst"; διὰ παντός is "through all" everywhere (a lone
   singular genitive πᾶς after διά); γῆ is "land" (sense `land`) when the
   words after it narrow it to one land: a possessive, a demonstrative, a
@@ -738,13 +808,13 @@ pins retired" block):
 - *Articular infinitives with words between.* After a preposition, an
   article that does not agree with the next word governs the infinitive a
   few words on, its subject before the gerund as a possessive and the rest
-  after it: διὰ τὸ τὸν κύριον μετ’ αὐτοῦ εἶναι "because of the Lord's being
+  after it: διὰ τὸ τὸν κύριον μετ’ αὐτοῦ εἶναι "because of the lord's being
   with him", διὰ τὸ σὲ γυναῖκα αὐτοῦ εἶναι "because of your being his
   woman", ἕως τοῦ φανερὰ γενέσθαι τὰ ῥήματα ὑμῶν "until your utterances'
   coming to be apparent". Adverbs between the article and a pronoun subject
   go after the infinitive (ἐν τῷ σκληρῶς αὐτὴν τίκτειν "in her bearing
   severely"); after μή the pronoun of a transitive infinitive with no other
-  object is its object (τοῦ μή με θάψαι "of not burying me"). An accusative
+  object is its object (τοῦ μή με θάψαι "not to bury me"). An accusative
   after γίνομαι is its subject as after εἰμί, unless members joined by καί
   follow (τοῦ γενέσθαι φωνὰς θεοῦ καὶ χάλαζαν stays in order).
 - *Article + genitive demonstrative + noun:* the demonstrative after its
@@ -756,7 +826,7 @@ pins retired" block):
 **Added for the Pentateuch faults** (#72; tests in the test file's "#72"
 block):
 - *οὐ-questions past a demonstrative:* οὐ, a demonstrative, εἰμί: "Is this
-  not the utterance which [the] Lord spoke?" (Οὐ τοῦτό ἐστιν τὸ ῥῆμα ...;),
+  not the utterance which [the] lord spoke?" (Οὐ τοῦτό ἐστιν τὸ ῥῆμα ...;),
   the auxiliary first, a subject moved before the verb left after "not".
 - *Questions past adverbs:* an interrogative, adverbs, then its verb inverts
   with the adverbs after the verb and its object pronouns: Ἵνα τί οὕτως
@@ -772,6 +842,974 @@ block):
   Εὐλογητὸς ἔσῃ "You will be blessed", μετὰ ἐκλεκτοῦ ἐκλεκτὸς ἔσῃ "with choice
   you will be choice".
 
+**Added for the readings and tags faults** (#72-#83 round 1; tests in the
+test file's "Round 1" block):
+- *Capitals:* see "Readings of a word" above.
+- *The thousands sign* ͵ before a numeral (͵α "thousand") has no English.
+- *Degree:* a superlative or comparative gloss already of its degree is
+  not doubled (πλεῖστα "most", not "most most"; "more", not "more more").
+- *πρεσβύτερος:* the plural forms are the office, a noun (form rows with
+  sense `elder`, tags N-...PM): οἱ πρεσβύτεροι Ἰσραήλ "the elders of
+  Israel", with no "than" and no "older Israel". A predicate of age is
+  "older" by override (Gen 18:11 πρεσβύτεροι προβεβηκότες, Job 32:4, 6).
+- *First singular or third plural:* an imperfect or second aorist in -ον
+  (a contract imperfect in -ουν, -ων) that the rows give only as one gets
+  the other as a twin reading; with no cue the listed one stays, as
+  before, and is not marked. New cues: καί past a negation (ἐζήτησα αὐτόν,
+  καὶ οὐχ εὗρον "I did not find"); asyndeton after a first singular verb,
+  with no καί, subordinator or relative between (ἔπλασα αὐτήν, συνήγαγον
+  αὐτήν "I gathered"); a first person object pronoun right after it is
+  third plural (ἐτάρασσόν με "they were troubling me").
+- *A noun or participle spelled like a finite verb* is the verb right
+  after a negation (οὐκ ἐκδικήσει "will not avenge", not "vengeance").
+- *Mood:* a present second plural is indicative and imperative alike
+  (twin readings); after the interrogative τί the indicative (Ἵνα τί
+  λαλεῖτε "Why do you speak"), and ἵνα τί is no subordinator that calls
+  for a subjunctive.
+
+**Added for the names and appositions faults** (#72-#83 round 2; tests in
+the test file's "Round 2" block):
+
+- *A name in any sense:* a capitalized lemma whose sense has a capital
+  gloss is a name whatever the sense is called (Μιχαίας `micaiah`, Σόρ
+  `tyre`): its article is unrendered, "struck Michaias". It counts as a
+  person only in sense `name` or with `person: true` (most other senses
+  are towns: Γάζερ `jazer` "its outskirts"). Gentilics in another sense
+  need `gentilic: true` (Σύρος `syrian`: "Laban the Syros").
+- *Title + name:* see `apposition: person` above. The apposition stays in
+  its title's phrase (ἦν ὁ βασιλεὺς Σαλωμὼν βασιλεύων "the king Salomon was
+  reigning") and shares its helper ("of the king Dauid").
+- *A kin noun's or title's genitive* (υἱός, θυγάτηρ, ἀδελφός, πατήρ, μήτηρ,
+  βασιλεύς, ἄρχων) is its own even when the verb takes a genitive: the
+  subject moves whole, with "of", never the verb's "over" (ἐβασίλευσεν
+  Ἰωαχὰς υἱὸς Εἰού "Ioachas son of Eiou reigned"; Θοοὺ ὁ βασιλεὺς Ἡμάθ
+  ἤκουσεν "Thouou the king of Hemath heard"). Not with a possessive on the
+  noun (ὑπήκουσεν Ἀβραὰμ ὁ πατήρ σου τῆς ἐμῆς φωνῆς), and not for a title
+  standing as "the king" (οὐκ ἤκουσεν ὁ βασιλεὺς τοῦ λαοῦ "the king did not
+  hear the people"). The phrase is one genitive (article, adjectives, a
+  title in apposition: υἱὸς Ἀχὰζ βασιλέως Ἰούδα), not a second one.
+- *An anarthrous υἱός or θυγάτηρ before a name* is in apposition to the
+  name before it, which takes its case and shares its helper (ἐπὶ Ῥαμὼθ υἱοῦ
+  Οὐρεία "upon Rhamoth son of Oureia"); not in a list of names (υἱοῦ Μοολεὶ
+  Μοσεί).
+- *The patronymic:* after a name, the article + τοῦ + a name is "the [one]
+  of" even with a noun after it (Βαλὰκ ὁ τοῦ Σεπφὼρ βασιλεὺς Μωάβ "Balak the
+  [one] of Sepphor king of Moab"; not before a kin noun of its own, τὸν τοῦ
+  Βαραχίου υἱόν), and that article's genitive is always "of" (ἡγούμενος
+  Ἐλιέζερ ὁ τοῦ Ζεχρεί "Eliezer governing the [one] of Zechrei").
+- *A name after ἐγώ or σύ* (nominative) is in apposition: εἶδον ἐγὼ Δανιήλ
+  "I Daniel saw".
+- *A name after a person noun and its possessive* is in apposition and takes
+  no helper of its own (ἐν χειρὶ δούλου σου Μωυσῆ "in hand of your bondman
+  Moyses"); an apposition after a name shares its helper past a reflexive
+  too (Ἀβιεσδρὶ τῷ ἑαυτοῦ ἀρχιευνούχῳ "to Abiesdri the chief eunuch of
+  himself").
+
+**Added for the capitals, speech and phrases faults** (#72-#83 round 3;
+tests in the test file's "Round 3" block):
+
+- *Capital titles:* Ὕψιστος, Παντοκράτωρ, Ἱκανός, Ἐκκλησιαστής
+  (`CAPITAL_TITLES`) keep Swete's capital as a name's and open no speech
+  (σὺ μόνος εἶ Ὕψιστος "you are alone Most high", Κύριε Παντοκράτωρ "lord
+  Almighty", "said, Lord Almighty" at the start of speech), except right
+  after a verb of saying (εἰπεῖν Ἱκανόν "to say,
+  Enough"). A capital genitive noun or adjective right after its noun,
+  adjective or genitive pronoun is that word's genitive (ὕδατος Ἀντιλογίας
+  "water of Contention", θεοῦ μου Ὑψίστου); after a name only an adjective
+  (Σειὼν Ἁγίου Ἰσραήλ), for υἱῶν Ἰσραὴλ Ἑσπέρας opens speech. A kept capital
+  is the word's, not its helper's ("of Most high").
+- *Speech:* κύριος (any case but genitive and vocative) right after a verb
+  of saying and its addressee (a dative or πρός, not after another
+  preposition) opens speech when it cannot be the verb's subject: not a
+  nominative, or the verb is not third singular (ἐρεῖς πρὸς αὐτούς Κύριος ὁ
+  θεός ... "you will say to them, The lord God"; εἶπεν ὁ λαὸς πρὸς Ἰησοῦν
+  Κυρίῳ λατρεύσομεν "said to Iesous, To [the] lord we will serve"); never
+  the preposition's own object (πρὸς Κύριον). After the frame τάδε λέγει /
+  οὕτως εἶπεν and its nominative subject, a declined nominative name opens
+  it (τάδε λέγει Κύριος ὁ θεός Τύρος "says, Tyros"; a caseless name stays
+  the genitive, ὁ θεὸς Ἰσραήλ). A name right after a participle or
+  infinitive is its object or subject, not speech (οἱ κατοικοῦντες
+  Ἰερουσαλήμ, ἐν τῷ ἑστάναι Ἰεροβοάμ). An article whose capital opens speech
+  is not attributive to the word before (λέγει Κύριος Ὁ ἀκούων ἀκουέτω
+  "says, Let the [one] hearing hear").
+- *Names given:* the three words back to ὄνομα or a verb of naming do not
+  count genitives (τὸ ὄνομα τοῦ τόπου ἐκείνου Πικρία "the name of that
+  place Bitterness"); a capital after καί that follows a name given is
+  another (Πειρασμός, καὶ Λοιδόρησις); a finite verb, or a capital with a
+  first or second person verb within three words after it (before καί or a
+  relative), is speech (ἐπικαλέσεταί με Πατήρ μου εἶ σύ "will call upon me,
+  You are my father").
+- *Κύριος (ὁ) θεός with a possessive:* the possessive goes inside the name,
+  "the lord his God", "[the] lord our God" (any person, also αὐτοῦ, which
+  the pronoun rules decide); anarthrous Κύριος θεός is a phrase too
+  ("[the] lord God", after an unrendered article "the lord God"). κύριος
+  with an enclitic possessive takes no "[the]" (ποδῶν κυρίου ἡμῶν "of feet
+  of our lord"). After the name Κύριος (ὁ θεός) a nominative article +
+  participle is "the [one]" in apposition, not attributive (οὕτως λέγει
+  Κύριος ὁ θεὸς ὁ ποιήσας τὸν οὐρανόν "So the lord God says the [one]
+  having made the heaven"). A phrase never runs into speech (εἶπα τῷ κυρίῳ
+  Θεός μου εἶ σύ).
+- *Phrases* added: Κύριος ὁ ὕψιστος, Κύριος θεός, ἐπὶ τὸ αὐτό "upon the
+  same", ἕως ὅτου "until which", ἕως τίνος "until what", μέχρι τίνος "up to what", εἰς μάτην
+  "in vain" (εἰς in sense `in-vain-phrase`, unrendered). ἕως οὗ is "until which" (οὗ after ἕως is
+  the relative, not "where"). καί right before γάρ (not καὶ γὰρ καί) or
+  right after εἰ (εἰ δὲ καί) is adverbial "also": "For also he", "but if
+  also".
+
+**Added for the subject faults** (#72-#83 round 4; tests in the test file's
+"Round 4" block):
+
+- *A substantive adjective is a subject:* an anarthrous nominative
+  adjective with no nominal of its number beside it (`mark-substantives`), in
+  a clause (inside its punctuation stretch) whose finite verbs are third
+  person, agree with it in number and are not εἰμί, γίνομαι, ὑπάρχω,
+  (κατα)φαίνομαι or a passive of naming, and with no other nominative of
+  its number, heads the subject like a noun: it moves before the verb and
+  the verb gets no pronoun (Φεύγει ἀσεβής "Ungodly flees", κατέφαγον
+  ἀλλότριοι "Foreign devoured", ἄκακος πιστεύει "Guileless believes",
+  ἐπισυναχθήσονται πολλοί "many will be gathered together"). Before εἰμί
+  or γίνομαι it stays the predicate (ὅτι στεῖρα ἦν "that she was barren",
+  round 7), and so after a passive of naming (ἀκάθαρτος κεκλήσεται). Not μόνος, πρῶτος,
+  πᾶς, ὅμοιος, ἄτεκνος or a masculine/feminine ordinal (τρίτος ... ἄρξει);
+  after the verb not a state of the subject (ἐκοιμήθη νῆστις "stayed
+  overnight unfed", ἐπορεύθη στυγνός, γυμνός, λευκός ...; a word list), nor
+  one joined by καί to a word of another case (ἐξέκλινεν δεξιὰ καὶ
+  ἀριστερά). A neuter adjective only with a nominative tag set by an
+  override, or with a passive or a verb of coming, falling or being present
+  (οὐ κινηθήσεται κακά "bad will not move", ἥξει ἐφ’ ἡμᾶς κακά), not after
+  a preposition, participle or infinitive (λαλῶν ἄδικα), nor an adverbial
+  neuter (πολύ, ἴσα).
+- *A neuter after the object pronoun is the subject* (ἀνέλαβέν με πνεῦμα
+  "spirit took me up", καλύψει αὐτοὺς θάμβος), except after a verb of two
+  accusatives, where it is the second object or predicate (ἐψώμισέν σε τὸ
+  μάννα "fed you the manna", ἐνέπλησεν αὐτὸν πνεῦμα, ἀνήνεγκεν αὐτὸν
+  ὁλοκαύτωμα; `DOUBLE_ACCUSATIVE` in `literal-render.ts`, a word list) or
+  one whose sense has `object:`.
+- *No doubled pronoun:* γίνομαι gets no impersonal "it" when a nominative
+  or neuter stands before it in its clause, not as a preposition's object
+  (εἰ δέ τι ῥῆμα ἀληθινὸν ἐγεγόνει "if one genuine utterance had come to
+  be", τί γέγονεν "what has come to be"; διὰ τοῦτο ἐγενήθη keeps "it"). A
+  subject's adjective after καί stays in its clause (δίκαιος ἀνὴρ καὶ
+  ἄμεμπτος ἐγενήθη), and so do two participles joined by καί (υἱοὶ Ἐφράιμ
+  ἐντείνοντες καὶ βάλλοντες τόξον ἐστράφησαν). A masculine or feminine
+  nominative participle or adjective right after γίνομαι gives "he"/"she",
+  not "it" (ἐγενήθη ἠτιμωμένη "she came to be disgraced"; not πᾶς ὁ βλέπων,
+  ὅμοιός σοι, nor one with its noun after it).
+- *The gender from a participle* is looked for back past a postpositive and
+  a καί between two oblique words, within the clause and its punctuation
+  stretch (γνοὺς δὲ αὐτῶν τὰ ἔργα παρέδωκεν "having known their works he
+  handed over", μηρυομένη ἔρια καὶ λίνον ἐποίησεν "she made"). A neuter
+  after an active participle (not an accusative one) or an infinitive is
+  its object, not the next verb's subject (καταλείπων τὰ ἱμάτια αὐτοῦ
+  ἔφυγεν "leaving his garments he fled").
+- *Data:* `intransitive: true` on ἀναβαίνω, διαβαίνω, ἐκπορεύομαι and
+  ἀπέρχομαι (ἀνέβη πῦρ "fire went up"; ἐν τῷ ἀναβῆναι τὴν φλόγα "in the
+  flame's going up"); `actor: person` taken off ἔρχομαι, since things come
+  too (καὶ ἐγένετο κιβωτὸς ... καὶ ἦλθεν "and came"; Ruth 3:7, after "his
+  heart was cheered", keeps the open pronoun by override).
+- *A neuter plural subject* made of an article and an adjective or
+  participle with no noun takes the plural verb too (τὰ χειροποίητα αὐτῆς
+  συνετρίβη "her handmade were crushed", τὰ ἐκπορευόμενα ... ἐστιν "are").
+
+**Added for the subject faults, moving the whole phrase** (#72-#83 round
+5; tests in the test file's "Round 5" block):
+
+- *An articular participle subject takes its object along* (one oblique
+  phrase: its genitives, its moved possessive, or a name; not a
+  prepositional phrase after it, which is the verb's) when the verb needs
+  none: a verb not active, or one whose object pronoun stands before the
+  subject (ἐπαισχυνθήτωσαν οἱ ζητοῦντες τὴν ψυχήν μου "may the [ones]
+  seeking my soul be abashed", ἐτάκησαν πάντες οἱ κατοικοῦντες Χανάαν "all
+  the [ones] residing Chanaan melted", διώξονται ὑμᾶς οἱ μισοῦντες ὑμᾶς).
+  After an active verb the object stays the verb's (ἐπιθήσουσιν οἱ
+  ἀκούσαντες τὰς χεῖρας αὐτῶν), and so after πίνω/ἐσθίω and the
+  participle's own verb (ἀροτριάσει ὁ ἀροτριῶν τὴν γῆν).
+- *Past a comparison:* a verbless ὡς/ὡσεί/ὥσπερ phrase right after a
+  finite verb, up to its punctuation, stays in the verb's clause, and the
+  subject after it moves (ἐκκαυθήσεται ὡς πῦρ ὁ ζῆλός σου "your zeal will be
+  kindled as fire"; ἀνεκαύθησαν ὡς κλίβανος αἱ καρδίαι αὐτῶν). The phrase is
+  never the subject itself (γένοιντο ὡς Ναβάλ οἱ ἐχθροί σου "may your enemies
+  ... come to be as Nabal"), gives no he/she to the verb, and past it an
+  active verb's neuter is its object (ἐνκατέλιπεν ὥσπερ λέων κατάλυμα αὐτοῦ).
+  ὡσεί before a numeral is "about" with the subject (ὡσεὶ τρισχίλιοι ἄνδρες).
+- *Past an object:* the subject may stand after a dative object with the
+  subject's possessive moved before it (ἐκολλήθη τῷ ἐδάφει ἡ ψυχή μου "My
+  soul was glued to the floor"), after the genitive object of a verb with a
+  `genitive` field or a passive (εἰσήκουσεν τῶν πενήτων ὁ κύριος "the lord
+  hearkened to the needy", πληρωθήσεται τῆς δόξης αὐτοῦ πᾶσα ἡ γῆ), and
+  after an anarthrous neuter object when an articular nominative of another
+  gender follows (ἐκάλυψεν ὄρη ἡ σκιὰ αὐτῆς "her/its shadow covered
+  mountains").
+- *A shared subject:* verbs joined by καί, of one person, number and mood,
+  share the subject after the last; it moves before the first (ἐπιποθεῖ καὶ
+  ἐκλείπει ἡ ψυχή μου "My soul yearns and fails", ἀπῆρεν καὶ ἐπορεύθη καὶ
+  ἀπέστρεψεν Σενναχηρείμ). Not when the last is negated or εἰμί (καὶ
+  διεσπάρη ... καὶ οὐκ ἦν ὁ ἐκζητῶν), nor an active verb's neuter (its
+  object), nor with a member left after it (πλατεῖα καὶ τεῖχος).
+- *"let" before the whole subject:* before its moved possessive ("Let your
+  eyes", not "Your let eyes") and before all its members joined by καί (οἱ
+  ἄνθρωποι καὶ τὰ κτήνη ... μὴ γευσάσθωσαν "Let not the humans and the
+  livestock ... taste"). A first or second person subject before the verb
+  joined by καί to others counts as stated (καὶ ὑμεῖς καὶ ὁ βασιλεὺς ὑμῶν
+  προστεθήσεσθε: no second "you").
+
+**Added for the subject faults, round 5b** (#72-#83; tests in the test
+file's "Round 5b" lines after "Round 5"):
+
+- *Object pronouns before the verb, refined:* not πᾶς's pronoun (πάντας
+  αὐτοὺς ἡττήσεις "all them you will defeat"), one of a μήτε/οὔτε pair, an
+  intensive αὐτόν by its noun, nor the pronoun of the infinitive after
+  μέλλω, δεῖ, θέλω, βούλομαι, ζητέω (με ἠθέλησαν ἀποκτεῖναι "me they wanted to
+  murder"). A moved dative goes after the verb's accusative pronoun (σοὶ
+  δώσω αὐτήν "I will give it to you"). A neuter pronoun moves too after a
+  nominative noun (πῦρ αὐτὸ ἀναλώσῃ "fire consume it"). An object pronoun
+  goes before the last words of a multi-word verb gloss as before a
+  particle: "strung me together", "hand them over", "put him to death",
+  "make him strong", "destroy them utterly" (not a preposition: "step over
+  it", "watch over her/it"; and not with "at all", "will not put to death at
+  all us").
+- *Genitives around the subject (R5.4):* a genitive after the subject of a
+  verb with a `genitive` field stays the subject's ("of") when an active
+  verb's accusative follows (ἔπλησεν δόξα Κυρίου τὸν οἶκον "glory of [the]
+  lord filled the house"), when it is a name after a verb of filling
+  (ἐπλήσθη ὁ οἶκος τοῦ Βάαλ), after a title noun (ἡγεμών, ἀρχηγός, στρατηγός,
+  as βασιλεύς, ἄρχων), and after a passive of hearing (ἠκούσθη λόγος Κυρίου).
+  A verb's genitive articular infinitive stays after it (ἐμπλησθήσεται ἡ γῆ
+  τοῦ γνῶναι "will be filled full with knowing").
+- *Fronted objects and order (R5.7):* after a passive of naming the
+  articular nominative is the subject and the anarthrous one the name
+  (κληθήσεται Σωτήριον τὰ τείχη σου "your walls will be called Salvation";
+  ὑμεῖς δὲ ἱερεῖς Κυρίου κληθήσεσθε "you will be called priests of [the]
+  lord"). An accusative relative before a deponent that takes an object is
+  its object (ὃ ἐνετείλατο "which he/she/it commanded"). A person noun after
+  a bare neuter object is the subject (ἔστησαν ῥῆμα υἱοὶ Ἰωναδάβ). In a
+  clause opened by a nominative relative, an accusative phrase before the
+  verb goes after it (αἳ τὸ ὄνομά σου οὐκ ἐπεκαλέσαντο "which did not call
+  upon your name"), and the verb takes no pronoun. An accusative
+  demonstrative before a nominative and its verb is the object (ταύτην
+  νεφέλη καλύψει "cloud will cover this"). An articular nominative right
+  after a first person verb goes before it (ἐπακούσομαι ὁ θεὸς Ἰσραήλ).
+- *Address (R5.8):* a nominative or vocative phrase right after a second
+  person imperative is addressed and set off by commas (Εὐλόγει ἡ ψυχή μου
+  τὸν κύριον "Bless, my soul, the lord"; ἐκδίκησον μάχαιρα "avenge, knife");
+  not after εἰμί, γίνομαι, κάθημαι, καθίζω, μένω, a verb of seeing, a
+  prohibition or a passive of naming, nor a neuter unless tagged or before
+  an accusative object. A genitive or dative after a vocative takes the
+  verb's helper (εἰσάκουσον, Κύριε, τῆς φωνῆς μου "Hearken, lord, to my
+  voice").
+- *More of the subject moves (R5.1, R5.2, R5.3, R5.5):* an intransitive
+  verb, or a verb of perceiving followed by its ὅτι or relative clause,
+  leaves the object to its articular participle subject (τεθνήκασιν πάντες
+  οἱ ζητοῦντές σου τὴν ψυχήν "all the [ones] seeking your soul have died").
+  The subject keeps an articular participle before its noun (πάντες οἱ
+  ὑπολελιμμένοι λαοί), an article with a participle after its genitive (οἱ
+  υἱοὶ Ἰσραὴλ οἱ εὑρεθέντες, with one prepositional phrase or an active
+  one's object), an article with a genitive or adjective (ὁ βασιλεὺς ὁ τοῦ
+  βορρᾶ, ἡ ἀρχὴ ἡ πρώτη), πᾶς after its noun (λαοὶ πάντες), and its moved
+  possessive past a prepositional phrase (ἐν ἀγαθοῖς ἡ ψυχὴ ὑμῶν "your
+  soul ... in good"); a title participle (ὁ ἀφηγούμενος) takes no phrase.
+  The subject may stand after an object and a prepositional phrase
+  (ἐκάλεσεν τὴν δίκην ἐν πυρὶ Κύριος), after a second prepositional phrase
+  when a declined nominative follows, and after a complementary infinitive
+  (οὐκ ἠθέλησεν πατάξαι ὁ ἄνθρωπος αὐτόν "the human did not want to strike
+  him"); a first or second person pronoun is no third person verb's subject
+  when one follows. Verbs joined by καί share the subject past a predicate
+  adjective before γίνομαι (ἐσαλεύθη καὶ ἔντρομος ἐγενήθη ἡ γῆ). A last member
+  (or one after καί) with its own verb right after it is that verb's subject
+  (ἐξηράνθη ὁ χόρτος καὶ τὸ ἄνθος ἐξέπεσεν "The grass was dried up and the
+  flower fell out"). A singular neuter accusative alone before a plural verb
+  is not its subject.
+
+**Added for the pronoun faults** (#72-#83 round 6; tests in the test file's
+"Round 6" lines):
+
+- *Places, women, persons (R6.3).* A name sense marked `place: true` is a
+  thing for the pronouns and the relatives: "Gaza and its villages",
+  "Babylon, which I built", "Lebanon ... from his/its face" (a body part
+  with a thing nearest and a person in the verse before stays open). An
+  indeclinable place agrees with no pronoun, so a pronoun passes over it
+  (εἰς Βαιθήλ ... αὐτοῦ looks further back); a person's slot (a bare
+  dative, μετά/περί + genitive, an object of a verb done to persons) also
+  passes over a declined place to an agreeing noun before it (πρὸς
+  Ἀβειγαίαν εἰς Κάρμηλον καὶ ἐλάλησαν αὐτῇ "spoke to her"). A woman's
+  indeclinable name marked `female: true` is feminine ("did not give her",
+  not "her/it"). An articular infinitive's pronoun after a name is not its
+  subject (εἰς Ἰερουσαλὴμ τοῦ ἐξολεθρεῦσαι αὐτήν "of destroying her/it
+  utterly", a purpose). Where the place mark took away an accidental right
+  answer (a place read as a person had been nearest), the pronoun has the
+  open form by override (`english: "his/its"`, `"him/it"`).
+- *How the marks were set (round 6 audit).* By script, from the Greek
+  alone (rule 21): every occurrence of every name sense in the generated
+  analysis, with the words around it, was scored for evidence.
+  - Place: εἰς or ἕως right before it (not in a psalm title), οἱ
+    κατοικοῦντες before it, a place noun (πόλις, γῆ, χώρα, ὄρος, ποταμός,
+    χειμάρρους, ὅριον, πύλη ...) in its case beside it, a declined
+    accusative after a verb of building or besieging.
+  - One person: a singular kin noun or title in apposition after it (Σηλὼμ
+    ὁ υἱός μου, Ἀχειὰ υἱὸς Σαβά), a singular υἱός, μήτηρ, ἀδελφός, γυνή,
+    ἀνήρ before it as its genitive, ὄνομα αὐτῷ/αὐτῇ before it, a verb of
+    begetting, bearing, dying, reigning or marrying beside it, ὁ/τόν
+    before an indeclinable one (that alone sets no mark).
+  - A woman: a feminine kin noun or title in apposition (θυγάτηρ, γυνή,
+    ἀδελφή, μήτηρ, παιδίσκη, παλλακή, νύμφη, πόρνη, προφῆτις), ἔτεκεν
+    with it as subject, ὄνομα αὐτῇ, or a feminine article twice; never
+    with any masculine evidence (a masculine article, title or kin noun).
+  - A sense got `place: true` with place evidence and no person evidence
+    (287 with the hand decisions), `person: true` with person evidence beyond the article and no
+    place evidence (304; not where it follows βασιλεύς as a land: Ἀράμ,
+    Μωχά, Ὅφερ, Ἁσόμ), `female: true` likewise (82). `person: true` was
+    taken off two senses with place evidence only. The 54 senses with both
+    kinds of evidence were decided by hand from the Greek shown: 13 places
+    (Ἰερουσαλήμ, Σαμάρεια, Σειών, Οὐβάλ ...), 6 persons (Ἀβραάμ, Σάρρα
+    ...); the rest name a person and a place or people in the Greek (the
+    tribes, Χανάαν, Σηείρ, Βηρσάβεε) and stay unmarked. Senses with no
+    evidence either way (2,299, most of them names that occur once) keep
+    what they had: an unmarked name still counts as a person, as before,
+    and an older unchecked `person: true` was not removed for lack of
+    evidence. The scripts were `tmp/r6/names.mts` (the occurrences) and
+    `tmp/r6/score.mts`, `tmp/r6/apply-names.mts` (in the round's
+    worktree, not kept).
+- *Antecedents (R6.1, R6.2, R6.4, R6.5, R6.6).* A dative pronoun right
+  after an adjective (δεκτὸν αὐτῷ "acceptable to him") takes the nearest
+  person of the verse or the verse before, not the thing the adjective is
+  said of. The possessive of a victim's blood, fat, skin, meat or head
+  passes over Κύριος after ἔναντι/ἐναντίον/ἐνώπιον and a name after οἱ υἱοί
+  (καὶ προσχεοῦσιν οἱ υἱοὶ Ἀαρὼν ... τὸ αἷμα αὐτοῦ "its blood"). No
+  antecedent: αἰών after a preposition (εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ "his
+  mercy"), a vocative, a nominative set off by a comma after a second
+  person imperative and its pronoun (αἰνεῖτε αὐτόν, ἥλιος καὶ σελήνη·
+  αἰνεῖτε αὐτόν "laud him"), a one-word heading opening the verse (Μήμ.,
+  Δάλεθ.). A masculine adjective or participle with its article and no
+  noun is a person (τῷ ἀνόμῳ ... τῶν ὁδῶν αὐτοῦ "his ways"; with a
+  genitive or dative article only a listed adjective of persons,
+  `PERSON_ADJECTIVES`, since τοῦ, τῷ are also neuter); not after its noun,
+  and a participle is no antecedent of a pronoun in its own phrase (ὁ αἴρων
+  τὰ σκεύη αὐτοῦ stays "his/its").
+- *Intensive and identifying αὐτός (R6.7).* Article + αὐτός is "the same",
+  an adjective (ἐν τῇ αὐτῇ κοιλίᾳ "in the same belly", ὁ δ’ αὐτός "but the
+  same", κατὰ τὸ αὐτό "according to the same"). αὐτός right before article
+  + noun of its case is the intensive, rendered after the noun phrase,
+  where it cannot be a pronoun of its own: a nominative with its verb after
+  the noun (ὃν αὐτὸς ὁ βασιλεὺς ἔπινεν "the king himself"), a dative of
+  time not after a verb (ἐν αὐτῇ τῇ ὥρᾳ ἐκείνῃ "in that hour itself"), a
+  neuter singular accusative not after a preposition (ἐποίει αὐτὸ τὸ ἔργον
+  "was making the work itself"). Not μετὰ τὸ γεννῆσαι αὐτὸν τὸν Ἀρφαξάδ
+  ("after his begetting Arphaxad") or before a name. A nominative αὐτοί
+  after a first or second person verb of its stretch (not εἰμί) is
+  "yourselves" (θέσθε ὑμῖν αὐτοί); Ἐγώ εἰμι αὐτός stays "I am he".
+- *Reflexives (R6.8).* A reflexive takes its clause's subject: a
+  nominative noun, an indeclinable name not after a noun, a nominative
+  participle or αὐτός of its clause, first one in its punctuation stretch
+  (καί γε ἐμὲ κέχρικεν ὁ οἶκος Ἰούδα ἐφ’ ἑαυτόν "upon itself"), else a
+  person (ἀναστὰς δὲ Ἀβραὰμ τὸ πρωί ... παρέλαβεν δὲ μεθ’ ἑαυτοῦ "with
+  himself"; φορεῖον ἐποίησεν ἑαυτῷ ὁ βασιλεύς; καὶ αὐτὴ ... ἐν ἑαυτῇ "in
+  herself").
+- *Relatives (R6.9).* A relative clause ends at a finite verb after its own
+  verb with no conjunction since (and none before its last comma), from
+  that comma, taking along the nominatives before the verb that the
+  relative clause cannot use: its subject pronoun, any nominative after a
+  nominative relative, else one not agreeing with the relative clause's
+  earlier nominative, and a copula's adjective right before it (ὁ θεός σου,
+  ᾧ λατρεύεις ἐνδελεχῶς, σέσωκέ σε "has saved you"; ἡ δόξα ἣν εὐλόγησαν οἱ
+  πατέρες ἡμῶν ἐγενήθη πυρίκαυστος; ὃ ἔδωκεν αὐτῷ ἀπέδωκεν Ἑζεκίας "Hezekias
+  repaid"; ὃ πίνεται ἐν παντὶ ἀγγίῳ ἀκάθαρτον ἔσται). Not after an
+  interrogative (οἷς οὐκ οἶδα πόθεν εἰσίν). The words after it are a clause
+  of their own; its subject stated before the relative is found by
+  mark-subject-before (now also πᾶς, a substantive adjective, a neuter
+  tagged accusative; past a verb of the subject's clause only across
+  punctuation; not for δεῖ, ἔξεστι, πρέπω, συμφέρω), and a copula's
+  predicate adjective no longer gives it "he". A nominative masculine or
+  feminine relative with no antecedent (none agreeing back to the last
+  finite verb), opening its sentence or clause (first, after a stop, after
+  καί or ἀλλά, or after a comma with δέ or γάρ after it), heads the main
+  verb's subject: the verb takes no pronoun and the relative is "who" (ὃς
+  κρύπτει ἀδικήματα ζητεῖ φιλίαν "Who hides wrongdoings seeks friendship";
+  ὃς ἂν ποιήσῃ ..., ἐξολεθρευθήσεται). A masculine or feminine relative
+  with no antecedent right after εἰμί is "who" (εἰσὶν οἵ "They are who";
+  not οὗτοι οἱ λόγοι εἰσίν, οὕς). A relative's own noun after ἄν or a
+  postpositive counts (ᾗ δ’ ἂν ἡμέρᾳ "on which ever day"). The articular
+  participle before a relative makes it "who" only when it has no noun
+  before it (τοὺς λόγους τοὺς ὄντας ... οὕς "which"). A neuter plural
+  relative subject takes a plural verb (τοῖς δαιμονίοις ἃ οὐκ ἔστιν "which
+  are not"). A verb joined by ἤ to the last verb takes its subject like
+  καί (ὃς ἂν εὔξηται εὐχὴν ἢ ἀξιώσῃ "or deem worthy").
+
+**Added for the predicate faults** (#72-#83 round 7; tests in the test
+file's "Round 7" lines). Supplied words by rule follow the owner's ruling
+(2026-12-02, #72 Q7: "supply it"): only where the Greek clause is clearly
+verbless, and always in brackets.
+
+- *Verbless clauses* (`mark-nominal`, then `supply-copula` on the English
+  order). A clause is verbless when no finite verb of its sentence is its
+  own, and it opens its sentence, speech, or a καί, ὅτι, διότι or ἀλλά
+  clause (not a comparison, a condition or a relative but ᾧ ὄνομα); a later
+  verb of the sentence in a clause a relative's closing opened, or past a
+  comma inside a relative clause (ἡ παλλακὴ αὐτοῦ ᾗ ὄνομα Ῥεηρά, ἔτεκεν),
+  may be its own, so the clause does not count; nor a καί sentence going on
+  with an earlier sentence's clause of another verb (καὶ ἐξανέτειλεν ...·
+  καὶ τὸ ξύλον ...). A stretch after a comma that repeats its clause's only
+  verbs, a present or past εἰμί, counts too (ἡ δὲ γῆ ἦν ἀόρατος ..., καὶ
+  σκότος ἐπάνω τῆς ἀβύσσου "and darkness [was] over the abyss"). The
+  linking verb goes between subject and predicate:
+  - a nominative pronoun or demonstrative, then a nominative, a
+    prepositional phrase (not εἰς, κατά) or an adverb of place: ἐγὼ Κύριος
+    "I [am] [the] lord", Αὕτη ἡ σύγκρισις αὐτοῦ "This [is] his
+    interpretation", ἰδοὺ ἐγὼ μετὰ σοῦ "behold I [am] with you"; not αὐτός
+    before a name (αὐτὸς Βαναίας), nor ἐγώ + name + participle (ἐγὼ Δανιὴλ
+    ἀσθενήσας);
+  - a predicate first: an adjective or noun before ἐγώ/σύ/ἡμεῖς/ὑμεῖς
+    (Μακαρία ἐγώ "Happy [am] I", Μάρτυρες ὑμεῖς), a blessing or curse
+    (εὐλογητός, ἐπικατάρατος, μακάριος, εὐλογημένος) before any subject
+    (Εὐλογητὸς Κύριος "Blessed [is] [the] lord", Ἐπικατάρατος ὁ ἀτιμάζων
+    "Cursed [is] the [one] dishonoring": its article is the participle's,
+    not attributive), an adjective before an articular subject of its number
+    (μέγας ὁ θεός);
+  - a subject phrase (articular, a pronoun, κύριος, θεός; with its members
+    joined by καί), then an anarthrous predicate adjective of its number (ὁ
+    κύριος δίκαιος "the lord [is] righteous", ἐγὼ δὲ καὶ ὁ λαός μου ἀσεβεῖς
+    "I and my people [are] ungodly") or a prepositional phrase with no
+    nominative after it (ὁ θεὸς μετὰ σοῦ "God [is] with you"; not ἡ ἐπίσκεψις
+    αὐτῶν ἐκ τῆς φυλῆς ... χιλιάδες, whose number is the predicate). Not a
+    name heading it (the verbless lists of Chronicles: Οὐρεὶ ἐκ Γαβαάθ), nor
+    an anarthrous noun (a title: Λῆμμα λόγου Κυρίου ἐπὶ τὸν Ἰσραήλ) but in a
+    repeated εἰμί's stretch, nor a numeral or ordinal;
+  - a name given after ὄνομα, with no genitive "of" on the name: ᾧ ὄνομα
+    Λαβάν "to whom name [was] Laban", (,) καὶ ὄνομα αὐτῇ Θημάρ "and name to
+    her [was] Themar", ὄνομα τῷ ἀδελφῷ αὐτοῦ Ἰουβάλ, Κύριος ὄνομα αὐτῷ "[the]
+    lord [is] name to him";
+  - a verbless question: τίς, τί, ποῦ, then a nominative, a pronoun, a
+    dative pronoun or a comparison: Τίς ὁ λόγος οὗτος "Who [is] this word?",
+    τίς ὅμοιός σοι "who [is] like you?", Τί ἐμοὶ καὶ σοί "What [is] to me
+    and to you?", ποῦ ὁ θεὸς αὐτῶν "where [is] their God?" (with the third
+    round's Τί τὸ ἐνύπνιον τοῦτο).
+  The first and second persons and a demonstrative subject are present
+  (Οὗτος ὁ νόμος "This [is] the law", with the article the demonstrative
+  had taken back for the predicate); otherwise the third person is "[was]"/
+  "[were]" when the nearest finite indicative, in the sentence first, then
+  the verse, not across a speech opening, is past (καὶ χεὶρ Κυρίου ἐπὶ τὸν
+  Ἠλειού· καὶ συνέσφιγξεν "[was]"), except in a ὅτι clause after a verb of
+  knowing, seeing or saying, which keeps its own time (ἔγνω ὅτι Κύριος μετ’
+  αὐτοῦ "that [the] lord [is] with him"). A clause where an override
+  supplies a linking word gets none by rule.
+- *Existentials* (owner Q7c): οὐκ ἦν βασιλεὺς ἐν Ἰσραήλ "[there] was not
+  king in Israel": a third person εἰμί with nothing nominative before it in
+  its clause (nor ἐκεῖ, "there" already), not in a question, not joined by
+  καί to an earlier verb of its subject, takes "[there]" for its pronoun
+  when negated and followed by its anarthrous noun, an articular participle
+  (οὐκ ἔστιν ὁ σώζων "[there] is not the [one] saving", which stays after
+  it), a present participle with a singular verb (οὐκ ἔστιν αὐτοῖς
+  παρακαλῶν; not οὐκ εἰσὶν ἐπιγινώσκοντες, οὐκ ἦσαν διατεταγμένοι), an
+  adjective before a comparison (οὐκ ἔστιν ἅγιος ὡς Κύριος; not οὐκ ἔσται
+  ἐπίγνωστος) or ὅμοιος, a nominative relative (οὐκ ἔστιν ὃς ...) or ὡς;
+  not negated only as the verse's first verb with its anarthrous noun right
+  after it, not a kin noun (Καὶ ἦν ἄνθρωπος ἐν Μαάν "And [there] was human";
+  ἔστιν ὁδός "[There] is way"; not καὶ ἦν σφυροκόπος after ἔτεκεν, not καὶ
+  ἦσαν υἱοὶ Ἰερεμεήλ ... Ῥάμ). Also Καὶ ἐγένετο ἀνὴρ ἐξ ὄρους Ἐφράιμ "And
+  [there] came to be man", γίνομαι as the verse's first verb with a person
+  noun after it. Not with a pronoun subject after it (οὐκ ἔστιν βασιλεὺς
+  Ἰσραὴλ οὗτος).
+- *Article + adverb* (owner Q7d, Q7e): an article before an adverb of place
+  with no noun of its own after it is "the [ones]"/"the [things]" (τὰ ὀπίσω
+  "the [things] behind", οἱ κύκλῳ αὐτοῦ "the [ones] round about him"; an
+  adverb of a place or part, ὀπίσω, ἔμπροσθεν, ἄνω, ἔξω ..., is "[things]"
+  whatever the article's gender; `ARTICLE_ADVERBS`, a word list); not a
+  time adverb (ἕως τοῦ νῦν "until the now"), nor beside a name (Βαιθωρὼν
+  τὴν κάτω). τὰ ὑψηλά with its article and no noun is "the high [places]"
+  (not πάντα τὰ ὄρη τὰ ὑψηλά).
+- *καὶ ἔσται + a time phrase* (R7.1): a future ἔσται after καί, then ἐν/μετά/
+  πρό/ἐπί + a noun of time or an articular infinitive (ἐν τῇ ἡμέρᾳ ἐκείνῃ, ἐν
+  τῷ συννεφεῖν με), μετὰ ταῦτα, τῇ ἡμέρᾳ + an ordinal, or πᾶς ὅς/ὁ ..., then a
+  verb of its own sentence (not λέγει Κύριος, not a relative's) is "it will
+  be" (Καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ ἀποσταλάξει τὰ ὄρη "And it will be in that
+  day the mountains will trickle down"), as καὶ ἔσται ὅταν. With no verb
+  after (ἐν τῇ ἡμέρᾳ ἐκείνῃ, λέγει Κύριος, φωνὴ κραυγῆς) it stays open.
+- *Predicates around εἰμί/γίνομαι* (R7.2, R7.3):
+  - with the subject before it, an anarthrous predicate right before a
+    third person copula goes after it, with its genitives, its moved
+    possessive and its own adjectives, numerals or members joined by καί
+    (ἰδὲ τοῦτο καινόν ἐστιν "See this is new", Ταῦτα τὰ θηρία ... τέσσαρες
+    βασιλεῖαι "are four kingdoms", ἡ ψυχὴ ... αἷμα αὐτοῦ ἐστιν "is his
+    blood", ἡ τράπεζα Κυρίου ἐξουδενωμένη ἐστίν "the table of [the] lord is
+    polluted"; a negation joins the verb: οἱ Γαβαωνῖται οὐχ υἱοὶ Ἰσραήλ εἰσιν
+    "are not sons of Israel"); not a member after καί (οἱ Αἰθίοπες καὶ
+    Λίβυες ἦσαν), a word of the subject's own phrase, a preposition's object
+    or after an interrogative;
+  - with no subject, a predicate adjective or participle right before the
+    copula goes after it and its pronoun (ὅτι ἅγιοί εἰσιν "that they are
+    holy", ὅτι συντετελεσμένον ἦν "that he/she/it was completed", οὐκ ἐξαίρετοι
+    ἔσονται "they will not be exempt"; μάταιά ἐστιν "they are vain"); not
+    with a subject after it (Ἔρημος ἔσται πᾶσα ἡ γῆ), before a headless
+    relative, or a participle of the verb itself. This changes the order
+    kept before ("barren she was" is now "she was barren");
+  - an anarthrous noun opening its clause before εἰμί, also past εἰ and with
+    its agreeing participle or adjective, is the predicate (εἰ τεῖχός ἐστιν
+    "If he/she/it is wall", ὅτι οἶκος παραπικραίνων ἐστίν "since he/she/it is
+    house exasperating"); so is anarthrous θεός (ὅτι θεός ἐστιν "that he is
+    God") and a plural person noun with a plural verb (ὅτι τέκτονες ἦσαν
+    "that they were artisans");
+  - a nominative after εἰμί is the predicate when a neuter subject stands
+    before it (Ταῦτα τὰ θηρία ... εἰσὶ τέσσαρες βασιλεῖαι);
+  - the subject after the copula takes the predicate participle along too
+    (Ποιμαίνων ἦν ὁ δοῦλός σου "Your bondman was tending");
+  - first and second persons: two predicate members joined by καί move
+    together (ὅτι πτωχὸς καὶ πένης εἰμὶ ἐγώ "that I am poor and needy"), and
+    the pronoun and verb after the predicate nouns go before them when they
+    open the clause (βοηθός μου καὶ ὑπερασπιστής μου σὺ εἶ "you are my helper
+    and my protector"); an enclitic genitive before εἰμί is the predicate
+    noun's possessive (σύ μου εἶ καταφυγή "You are my refuge"); an object
+    pronoun between εἰμί and its participle goes after the participle (οὐκ ἔσῃ
+    αὐτὸν κατεπείγων "you will not be pressing him");
+  - ἰδοὺ δύο γυναῖκες ἐκπορευόμεναι "behold two women going out": a
+    participle after ἰδού's noun stays after it.
+
+**Added for the infinitive faults** (#72-#83 round 8; tests in the test
+file's "Round 8" block):
+- *Anarthrous infinitives* (R8.1): an accusative personal pronoun right after
+  an `intransitive: true` infinitive, or after a second aorist active
+  infinitive of a compound of ἵστημι (ἀποστῆναι, ἀναστῆναι: always
+  intransitive), is its subject and goes before it (καὶ ζῆν αὐτόν "and him to
+  live", ἤγγισαν αἱ ἡμέραι ... ἀποθανεῖν αὐτόν "drew near him to die"); so
+  is the pronoun after δύνασθαι before its own infinitive (ὥστε μὴ δύνασθαί
+  σε ἰαθῆναι "so as not you to be able to be healed"). A verb's particle
+  ("drew near") does not go after such a subject.
+- *πρίν (ἤ) and ἕως + infinitive* (R8.1): πρίν, with ἤ after it (sense
+  `prin-phrase`, unrendered and aligned with "before"), and an ἕως with no
+  article govern their infinitive as πρό τοῦ does: a gerund with its subject
+  as a possessive (πρὶν ἢ γνῶναι αὐτόν "before his knowing", πρὶν ἢ γνῶναι
+  τὸ παιδίον ἀγαθόν "before the little child's knowing good", πρὶν ἐλθεῖν τὸν
+  ἄγγελον "before the angel's coming", ἕως ἐλθεῖν εἰς Ζόγορα "until coming
+  into Zogora").
+- *A second infinitive sharing the article* (R8.3): an infinitive right
+  after καί or ἤ (or καὶ μή), with no verb, infinitive or sentence end since
+  the gerund before it, is a gerund too (ἐν τῷ ἀποστρέψαι με αὐτοὺς ... καὶ
+  συναγαγεῖν με αὐτούς "in my turning them back ... and my gathering them",
+  πρὶν ἢ γνῶναι αὐτὸν ἢ προελέσθαι "or preferring"); when the first gerund
+  has its own subject, a pronoun after the second is its object unless it
+  repeats that subject (καὶ φυλάξαι ἡμᾶς "and guarding us").
+- *The subject of an articular infinitive* (R8.1, R8.3): besides the rules
+  above, after a preposition κύριος or θεός followed by a name (with or
+  without its article) or by an article of another number is the subject,
+  the name or the article's phrase the object (μετὰ τὸ καταπαῦσαι Κύριον τὸν
+  Ἰσραήλ "after [the] lord's resting Israel", ἐν τῷ ἐξαίρειν Κύριον τοὺς
+  ἐχθρούς "in [the] lord's uplifting the enemies"); after a preposition of
+  time or cause κύριος or θεός before a dative (ἐν τῷ διδόναι Κύριον ὑμῖν
+  "in [the] lord's giving to you"), and a person before ὅτι (ἐν τῷ ἰδεῖν τὸν
+  Δαυεὶδ ὅτι "in Dauid's seeing that"), is the subject; a first or second
+  person pronoun before another accusative is the subject after any article
+  (τοῦ φαγεῖν ὑμᾶς τοὺς καρπούς "of your eating the fruits", τὸ καταλιπεῖν σε
+  ἐμέ "your leaving me"), and any pronoun before ὅτι/διότι or speech (τοῦ
+  γνῶναι αὐτοὺς διότι "of their knowing that", ἀντὶ τοῦ λέγειν σε Οἱ ποταμοί
+  "in place of your saying, The rivers"). Not: ὁδός, the way gone (τοῦ
+  πορευθῆναι τὴν ὁδὸν αὐτοῦ "to go his way"); an accusative past a comma; a
+  genitive noun after the object of a verb taking the genitive (only a
+  pronoun is that object: ἀκοῦσαι προσευχὴν δούλου σου "to hear prayer of
+  your bondman"); an indeclinable name after a bare τοῦ (a purpose, not
+  after a preposition or a noun of time: οὐκ ἠθέλησεν Σύρος τοῦ βοηθῆσαι
+  Ἀμμών "to help Ammon"). The one pronoun is the subject after a noun only
+  for a noun of time or dwelling (οἶκον τοῦ κατοικῆσαί με "house of my
+  residing"). The subject phrase stops before an anarthrous participle, the
+  article of another τοῦ + infinitive, and καί + a genitive after an
+  accusative head (ἐν τῷ ἐγγίζειν ἄνδρα τοῦ προσκυνῆσαι αὐτῷ "in man's
+  drawing near to worship him"). A participle subject takes the "'s" too
+  ("the [one] heading's entering"). The subject goes before the infinitive's
+  silent article, which stays aligned with "giving".
+- *Words between the article and its infinitive*: a transitive infinitive's
+  thing (no person, name or pronoun) between them is its object, after it
+  (ἕνεκεν τοῦ τὴν σύγκρισιν γνωρίσαι "on account of making known the
+  interpretation", πρὸ τοῦ τὴν γῆν ποιῆσαι "before making the earth"), and a
+  pronoun after the infinitive is then its subject (ἀντὶ τοῦ ὀνειδισμὸν
+  ἐθνῶν ἐνέγκαι ὑμᾶς "of your carrying"); a bare τοῦ before a prepositional
+  phrase governs the infinitive after it (καὶ τοῦ ἐπὶ τέλος ἀγαγεῖν "and to
+  bring upon end").
+- *τοῦ + infinitive after a noun is a purpose* (R8.4): "to X", not "of
+  X-ing", after any noun but a noun of time (στήσονται ἐναντίον τοῦ λαοῦ τοῦ
+  λειτουργεῖν αὐτοῖς "to minister to them", ἔδωκα τὴν καρδίαν μου τοῦ
+  ἐκζητῆσαι "to seek out", ἐπὶ τὴν θύραν τοῦ πύργου τοῦ ἐμπρῆσαι αὐτόν "to
+  set it ablaze"; καιρὸς τοῦ περιλαβεῖν "season of embracing" keeps "of").
+  A gerund only right after a preposition, not after its object (ἐπὶ
+  Ἰερουσαλὴμ τοῦ βαλεῖν χάρακα "to cast palisade"). Where the noun's own
+  genitive is meant, `helper: "of"` on the article gives "of" and a gerund
+  (τὸ ξύλον τοῦ εἰδέναι "the tree of knowing", λιμὸν τοῦ ἀκοῦσαι).
+- *Genitive absolutes* (R8.5): the subject may stand before its participle,
+  past δέ or μή: a pronoun, a demonstrative or μηδείς unless a governing word
+  stands before it (ἔτι τούτου λαλοῦντος "Further this speaking", Φεύγει
+  ἀσεβὴς μηδενὸς διώκοντος "nothing pursuing"); a noun phrase only at a
+  clause's start, after punctuation, a conjunction (not καί/ἤ after a
+  genitive), a subordinator or a finite verb taking no genitive (σάλπιγγος δὲ
+  σημαινούσης "But trumpet signifying", τοῦ βασιλέως ἐπιτάξαντος); never a
+  time genitive (Ἔτους δευτέρου βασιλεύοντος). With εἰμί/γίνομαι an adjective
+  first is the predicate, after the participle (δυνατοῦ σου ὄντος "you being
+  mighty", πολλοῦ πλούτου μου γενομένου "my wealth having come to be many").
+  After its participle the subject may be the pronoun the rules took as the
+  next noun's possessive (στραφέντος δὲ αὐτοῦ φόβος "But he/it having been
+  turned, fear"), an anarthrous noun (τελευτήσαντος ἀνδρὸς δικαίου), a noun
+  of another gender where the participle's form is both (οὐδὲ ὄντος
+  θυσιαστηρίου), or after a time genitive an indeclinable name (Ἔτους
+  τρίτου βασιλεύοντος Βαλτασάρ "Baltasar reigning"). A possessive in the
+  subject stays a possessive (πληρουμένων τῶν ἁμαρτιῶν αὐτῶν "their sins
+  being filled"). Not a genitive absolute: a participle right after a
+  nominative noun opening its clause (φωνὴ θρηνούντων ποιμένων "Voice of
+  wailing shepherds"). A participle's or adjective's own `genitive:` or
+  `dative:` field is never its own case helper (ἐξουσιαζόντων "of
+  exercising authority", δίδωσιν πλουσίῳ "gives to rich"). Not after εἰμί or
+  γίνομαι with its subject before it, whose genitive is a predicate (τὸ πνεῦμά
+  μου ... ἐγένετο ἐρίθου ἐγγιζούσης "came to be of spinner drawing near";
+  καὶ ἐγένετο τῆς κιβωτοῦ παραγινομένης stays "the ark arriving").
+
+**Added for the negation and question faults** (#72-#83 round 9; tests in
+the test file's "Round 9" block):
+- *A doubled negation.* A οὐ after an earlier negative word of its stretch
+  (οὐδέ, μηδέ, οὔτε, μήτε, οὐδείς, μηδείς, οὐκέτι), with no finite verb,
+  relative or καί between, is unrendered (sense `unrendered`), its verb not
+  negated: οὐδὲ ἰατροὶ οὐ μὴ ἀναστήσουσιν "not even physicians will set up
+  at all", οὐδεὶς οὐ μὴ ἐξέληται "no one will take her out at all", οὐκέτι
+  οὐ μὴ ἐκλίπῃ "will no longer fail at all". Not when οὐδέ joins two phrases
+  under the one negation (τόκον οὐδὲ πλεονασμὸν οὐκ ἔλαβεν "interest not
+  even increment he/she/it did not take"), nor past an οὐδείς an override
+  made "anything". μή after οὐδείς/μηδείς + subjunctive or future is "at
+  all" (οὐδὲν μὴ ποιήσωσιν "nothing they will make at all"). οὐκέτι after a
+  negation in its stretch is "any longer" (ὁ ὑετὸς οὐκ ἔσταξεν οὐκέτι "did
+  not drip any longer"); the anyone rule stops at ἀλλά.
+- *οὐ μή with a verb particle:* the object pronoun goes before the
+  particle and "at all" after it: οὐ μὴ καθελῶ αὐτούς "I will not take them
+  down at all". οὐκέτι μή + a first plural subjunctive is no "let us".
+  οὐκ ἔτι μή in two words: "will not go up at all further".
+- *The lint* finds a multi-word gloss with "not" or a question's subject
+  pronoun inside it ("are not next of kin" holds "are next of kin", "Is
+  he/she/it about" holds "is about"), so no gloss lists negated forms.
+- *The negation joins its verb* past an unrendered ἄν (οὐκ ἂν ἀπέκτεινα "I
+  would not have killed"), an anarthrous object noun (οὐ χρείαν ἔχομεν "we
+  do not have need"), and after ἵνα/ὅπως/ἐάν/ὅταν μή past a nominative
+  participle or an object phrase (ἵνα μὴ πιόντες ἐπιλάθωνται "so that
+  having drunk they may not forget", ἐὰν μὴ τὸ ἐνύπνιον ἀπαγγείλητε "if the
+  dream you do not report"). οὐδέ + an indicative with no subject stated
+  after it is "nor" in the question's order: οὐδὲ ἤλπισαν "nor did they
+  hope" (with no pronoun subject, "nor put").
+- *Prohibitions.* μή + a second person subjunctive is a prohibition past a
+  postpositive (μὴ γὰρ εἴπῃς "For do not say"), an accusative predicate or
+  object (μὴ ἀκύρους ποιήσῃς ἐμοὺς λόγους "do not make invalid my words"),
+  or a phrase (Κύριε, μὴ τῷ θυμῷ σου ἐλέγξῃς με "to your fury do not
+  reprove me"; also μηδέ); and after an ἐάν/ὅταν clause closed by a comma
+  (ἐὰν πέσῃ ὁ ἐχθρός σου, μὴ ἐπιχαρῇς "do not gloat"; a part opening with
+  καί, ἤ or δέ still continues the condition). μὴ πολὺς ἴσθι "Do not be
+  many"; a passive prohibition takes "do" ("do not be terrified"). μή + a
+  first plural subjunctive opening its sentence or after καί is "let us
+  not" (μὴ οὖν καταπαύσωμεν). After a command to heed, "lest" only with no
+  καί between (φύλαξαι δὴ καὶ μὴ πίῃς "and do not drink"). Opening its
+  sentence or after a vocative, μή + an object pronoun + a third person
+  subjunctive is "let not" (υἱέ, μή σε πλανήσωσιν ἄνδρες ἀσεβεῖς "let not
+  ungodly men wander you"); μή + pronoun + third person imperative or
+  optative joins the verb ("let him/her/it not slay me", "May [the] lord
+  not save you"). A μή + subjunctive in a relative clause stays "not". A
+  speech its prohibition opens keeps its own question (μὴ εἴπῃς Τί ἐγένετο
+  ...; "Do not say, What came to be ...?"). A hortatory first plural inside
+  speech is "let us" though a relative opens the clause before the speech.
+- *σύ before its imperative is an address:* "And you, direct" (Καὶ σὺ
+  σύνταξον), not with a present second plural (ὑμεῖς βλέπετε "you see") or
+  after a relative, subordinator, interrogative or negation.
+- *οὐ-questions.* οὐ/οὐχί opening a question (also after ἤ, πότερον, a
+  comma: a vocative, a conditional clause or a fronted topic, or a fronted
+  phrase) asks with its clause's first finite verb past a subject, a
+  participle, a phrase or a vocative: Οὐχὶ ἡ καρδία μου ἐπορεύθη "Did my
+  heart not go", οὐχ ὑμεῖς ἔσθετε "do you not eat", οὐχὶ πορευθεὶς λούσομαι
+  "Having gone will I not bathe", οὐκ ἐν τούτοις μοιχεύουσιν "In these do
+  they not commit adultery"; past a conditional or temporal clause, οὐκ
+  ἐὰν ὀρθῶς προσενέγκῃς, ..., ἥμαρτες; "If rightly you offer, ..., did you
+  not sin?"; past a comma, the verb asks in its own place (Οὐχὶ σύ, κύριέ
+  μου βασιλεῦ, ὤμοσας "You, my lord king, did you not swear"). εἰμί comes
+  up to the negation (Οὐχὶ Κύριος ἐν ἡμῖν ἐστιν; "Is [the] lord not in
+  us?"); ἰδού stays first (οὐκ ἰδοὺ ταῦτα γέγραπται; "behold have these not
+  been written"). A verbless οὐχί question supplies "[is]"/"[are]"/"[am]"
+  ([Is] not good Abana; [Are] not you, God). Not οὐ μή (an emphatic
+  statement), not a quoted statement after a negated verb of saying (ὅτι
+  οὐκ εἶπα Οὐ πλανήσεις), not when the question mark is that of a speech or
+  clause after it (ὅτι Οὐκ ὦπταί σοι ὁ θεός, τί ἐρῶ;), and one question per
+  sentence (Οὐκ εἶπα πρὸς σέ Οὐ προφητεύει οὗτος ...; "This does not
+  prophesy"). μή ... οὐ + verb asks with "not": μὴ ἡ ὁδός μου οὐ κατευθύνει;
+  "does my way not steer?". μήτι asks like μή.
+- *εἰ opening a question* with no other clause (a relative may follow) is
+  no "if" (sense `question`): εἰ κρινεῖς τὴν πόλιν; "will you judge the
+  city?"; not with its verb past a comma (εἰ δὲ μή, ...), a command, an
+  optative, an existential εἰμί (εἰ ἔσται κακία), or another question after
+  it (εἰ οὕτως ..., ἵνα τί μοι τοῦτο;).
+- *Interrogatives.* τίς is "whom" in an oblique case (ἐπὶ τίνα "upon whom",
+  τίνι "to whom") and "what" for a thing: with its noun (τίς ὠφελία "what
+  benefit", τίνα δόξαν "what glory"), asking about an articular noun after
+  it (τίς ἡ λύσις "what [is] the untying"), with εἰμί a noun before it, and
+  τίνα ἐστίν. Τί ἐγένετο "What came to be" (no do-support with γίνομαι),
+  σὺ τίς εἶ "Who are you". ποῖος heads its noun phrase: ἐκ ποίας χώρας "out
+  of what sort of country", ποίᾳ γῇ "to what sort of earth". A deliberative
+  subjunctive after an interrogative is "may" outside a question (οὐκ
+  οἴδαμεν τί λατρεύσωμεν "what we may serve") and "shall" in one past the
+  first (ἢ τί λαλήσωμεν "or what shall we speak"). Τί τὸ ῥῆμα τοῦτο ὑμεῖς
+  ποιεῖτε "What [is] this utterance you make"; a verbless τίς + phrase gets
+  "[is]" (Τίς ἐν τῇ αὐλῇ; "Who [is] in the court?"), after τίς + its noun
+  ("What benefit [is] in my blood").
+
+**Added for the case-helper and comparative faults** (#72-#83 round 10;
+tests in the test file's "Round 10" block):
+- *Comparatives.* A genitive phrase right after a comparative (an adjective
+  or adverb of degree C, an adjective whose `genitive` field is "than", or
+  μᾶλλον), or past εἰμί, οὐ and a subject pronoun, is "than": πικρότερον
+  χολῆς "more bitter than gall", μᾶλλον μαχαίρας "more than knife",
+  ἀσυνετώτερός εἰμι ὑμῶν "more unintelligent I am than you", σοφώτερος εἶ σὺ
+  τοῦ Δανιήλ; a phrase joined to it by καί shares it ("than the sons of
+  Israel and than their glory"). Not a partitive, an articular genitive
+  after an articular comparative (ἡ ἀνωτέρα τῶν πλευρῶν "the higher of the
+  sides", τῷ πρεσβυτέρῳ τῆς οἰκίας "the older of his house"), nor ἐσώτερος
+  "inner", nor πρεσβύτερος "elder". ἤ after a comparative earlier in its
+  sentence (past a comma or a verb, not a relative or another ἤ) is "than":
+  κρεῖσσον οἰκεῖν ἐπὶ γωνίας ὑπαίθρου ἢ ἐν κεκονιαμένοις "Better to dwell
+  upon open-air corner than in whitewashed", ἠγάπησεν Ῥαχὴλ μᾶλλον ἢ Λείαν;
+  not before a verb or a negation (ἥσσων ἐστίν, ἢ οὐκ ἰσχύει;), between two
+  adjectives (ἰσχυρότερός ἐστιν ἢ ἀσθενής "stronger or weak"), or when the
+  comparative has its genitive already (μακρότερα μέτρου γῆς ἢ εὔρους).
+- *Improper prepositions.* An adverb's `genitive`/`dative` field is the
+  helper of the phrase right after it: κύκλῳ, περικύκλῳ, ἔξω, ἔξωθεν, ἔσω,
+  ἔσωθεν, ἐγγύς, ὑπεράνω, κυκλόθεν, ἐξόπισθεν, ἄνωθεν (`genitive: ""`:
+  περικύκλῳ ὑμῶν "all around you", ἔξω τῆς παρεμβολῆς "outside the camp"),
+  ἅμα (`dative: "with"`: "together with them"); ὄπισθεν "at back of",
+  ἐπάνωθεν "on top of" keep "of". μέχρι and ἄχρι govern the genitive like
+  ἕως (μέχρι τοῦ ἐλθεῖν τὸν λόγον αὐτοῦ "up to his word's coming"); ἐγγὺς
+  τοῦ + infinitive is a gerund ("near my taking refuge there"). After ἐν
+  μέσῳ / ἐκ μέσου ("midst", not ἀνὰ μέσον "between") an indeclinable name
+  takes "of" and a pronoun is no possessive of the next noun: ἐν μέσῳ
+  Ἰερουσαλήμ "in [the] midst of Ierousalem", ἐν μέσῳ σου κρίμα "in [the]
+  midst of you decision".
+- *Datives.* Time nouns take "in" (μήν, ἐνιαυτός, καιρός, ὥρα: καιρῷ δεκτῷ
+  "in acceptable season"); a dative ordinal or numeral with no noun before
+  τοῦ μηνός is a date, "on" (πέμπτῃ τοῦ μηνός "on fifth of the month"); the
+  means φωνή, γλῶσσα, ῥομφαία, φόβος take "with", σοφία and φρόνησις "by".
+  A dative phrase with nothing governing it, the only dative of its stretch,
+  right before an active verb whose dative is its object (`dative: ""`),
+  with no dative after that verb and no dative of its own, is the object:
+  τίς κρίματι αὐτοῦ ἀντιστήσεται "who his/its decision will withstand",
+  ταῦτα ἐγώ σοι ἐντέλλομαι "this I command you"; not a cognate (ἀκοῇ
+  ἀκούσητε). A verb across a strong stop, or across a comma when the phrase
+  has its own verb after it or a nominative noun opens the new clause, does
+  not govern (προσκυνήσῃ, αὐτῇ τῇ ὥρᾳ ἐμβαλοῦσιν "in the hour itself";
+  ἐπιλησθήσεται ὁ πτωχός, ἡ ὑπομονὴ τῶν πενήτων "of the needy").
+- *No second helper inside a phrase.* An anarthrous adjective or
+  participle right after its noun, or a noun right after its adjective or
+  numeral, takes none: γλώσσῃ ψευδεῖ "with tongue false", ἔθνει παρανόμῳ,
+  ἐν τρισὶν ἔτεσιν "in three years", τοῦ πρώτου ἔτους, πνεύματι καύσωνος
+  συνκαίοντι, ἀνθράκων πυρὸς καιομένων "of coals of fire burning". Gender may
+  differ only as the forms hide it (masculine/neuter; an adjective's
+  masculine or neuter for a feminine noun, γῇ ἀκαθάρτῳ; a numeral), and a
+  genitive must agree outright (ἐκ χειρὸς ἐχθροῦ keeps "of enemy"). Not
+  πᾶς, ὅλος, τις, ἕκαστος, ἥμισυς or μέσος, nor a name, nor an articular
+  adjective after its own noun (τοῦ μηνὸς τοῦ δευτέρου ἔτους). σοὶ μόνῳ "to
+  you alone" (μόνος, πᾶς, ὅλος after a pronoun). After ἐν, οὐ/μή keeps the
+  preposition's phrase (ἐν οὐ θεῷ ἀληθινῷ "in not genuine God"). ὅλῳ τῷ
+  στόματι "with the whole mouth": "whole" follows the article, which takes
+  the helper. A crasis takes its helper after "and" (κἀκείνοις "and to
+  those").
+- *Appositions and lists.* An articular person noun after a person noun
+  and its possessive is in apposition (τῶν παίδων σου τῶν προφητῶν "your
+  servants the prophets", "of my lord the king"); an indeclinable genitive
+name before article + kin noun + possessive (διὰ Χωνενίου καὶ Σεμεεὶ τοῦ
+ἀδελφοῦ αὐτοῦ "Semeei his brother"); θεός before an articular
+  apposition (ἐπὶ τῷ θεῷ τῷ σωτῆρί μου "upon God my savior"); after ἐν a
+  noun after a declined name (ἐν Σούσοις τῇ πόλει "in Sousa the city", ἐν
+  Ἐλυμαίδι χώρᾳ), or after an indeclinable one before an article or comma
+  (ἐν Ἰερουσαλήμ, πόλει τῇ ἁγίᾳ; ἐν Βαμὰ τῇ ἐν Γαβαών), not a noun of time
+  (ἐν Χωρὴβ τῇ ἡμέρᾳ "on the day"); a place's or people's name with its
+  article after a dative noun (ἐν τῇ γῇ τῇ Γαλιλαίᾳ "in the land
+  Galilaia"). An anarthrous noun after a comma and a noun of its case, with
+  no conjunction, is the next of a list and shares the helper of the
+  previous member's phrase (ἐν ὀργάνοις, νάβλαις, κινύραις "in
+  instruments, lutes, lyres"; περὶ τῶν ἀδελφῶν ὑμῶν, υἱῶν ὑμῶν "your
+  brothers, your sons"), unless it has its own helper or verb. A phrase
+  joined by καί past a genitive shares the verb object's empty helper
+  (συνέταξεν τοῖς ἐργοδιώκταις τοῦ λαοῦ καὶ τοῖς γραμματεῦσιν "the
+  taskmasters of the people and the scribes"), not a preposition's; a
+  phrase after a comma with its own verb after it shares nothing (ἐν τῷ
+  στόματι αὐτῶν, καὶ τῇ γλώσσῃ αὐτῶν ἐψεύσαντο "and with their tongue").
+- *Genitives.* εἰς (τὸν) αἰῶνα and εἰς τέλος govern nothing: ἐμνήσθη εἰς
+  τὸν αἰῶνα διαθήκης αὐτοῦ "he/she/it remembered into the age his
+  covenant". ἡμέρας καὶ νυκτός "by day and by night". A possessive after an
+  articular noun is not an articular infinitive's genitive object (τοῦ
+  ἀκούειν τοὺς λόγους μου "to hear my words"). After a vocative the
+  article before a name is unrendered unless the name is θεός/κύριος
+  (Μνήσθητι, Κύριε, τοῦ Δαυείδ "Remember, lord, Dauid").
+
+**Added for the noun-phrase order faults** (#72-#83 round 11; tests in the
+test file's "Round 11" block):
+- *Adjectives after their noun.* An anarthrous adjective (or a numeral)
+  after its noun goes before it, with the adjectives joined to it by καί and
+  one more without καί before punctuation: ἐν ὄρει ἁγίῳ θεοῦ "in holy
+  mountain of God", ἵπποι πυρροὶ καὶ ψαροὶ καὶ ποικίλοι καὶ λευκοί "red and
+  dapple-gray and many-colored and white horses", θηρίον τέταρτον φοβερόν
+  "fourth fearful beast", εἰς ἄγγος ἓν ὀστράκινον "into one earthen
+  vessel". Agreement counts gender only where the forms show it (ἔθνος μέγα
+  καὶ ἰσχυρόν; an adjective of two endings for a feminine noun, ἐνκρυφίαν
+  κρίθινον; a neuter's nominative for its accusative); a genitive must agree
+  outright (ἀπὸ προσώπου ἐχθροῦ "from face of enemy"), save an ordinal
+  (ἔτους πρώτου "of first year"). It stays after: an adjective with a
+  complement (ὅμοιος αὐτῷ; a genitive only after one that takes it, ἄξιος,
+  πλήρης, γεννητός), one of the noun after it (ἔτει τετάρτῳ μηνί "fourth
+  month"), a divine title after the name (Κύριος Ὕψιστος "[the] lord Most
+  high", a phrase), any after a person's name (Ἰερεμίαν δεύτερον), a verbal
+  adjective (ὄστρακον ἡγητέον), and a set of adjectives one of which cannot
+  move (καρδία ἀνήκοος καὶ ἀπειθής). A possessive after the adjective goes
+  before both: ἐν ὄρει ἁγίῳ μου "in my holy mountain", κατ’ οἴκους
+  πατρικοὺς αὐτῶν "according to their paternal houses".
+- *Numerals.* A numeral after its noun goes before it, a compound whole:
+  κέρατα δέκα "ten horns", γυναῖκας δέκα τέσσαρας "fourteen women" (δέκα +
+  a unit is one number, a phrase: "eleven" to "nineteen"). Not one of
+  another noun after it (υἱὸς εἴκοσι ἐτῶν, ἐν Σοδόμοις πεντήκοντα δικαίους,
+  οἱ τρεῖς πυθμένες τρεῖς ἡμέραι), a date (μηνὶ μιᾷ τοῦ μηνός "on one of the
+  month"), an amount after a noun of measure or direction (εὖρος πεντήκοντα
+  "width fifty"), or a plural numeral after a singular noun.
+- *Genitive plurals.* τῶν, and an adjective's -ων where the lemma has
+  feminine forms (or a participle's -μένων), are one form for every gender:
+  τῶν ὁδῶν ὑμῶν τῶν πονηρῶν "your evil ways"; not τῶν ψυχῶν τῶν πενήτων
+  σου "the souls of your needy" (πένης has no feminine), nor τῶν ᾠδῶν τῶν
+  ᾀδόντων "of the songs of the [ones] singing".
+- *Demonstratives.* A demonstrative after its noun goes before its whole
+  phrase, past the noun's attributive, possessive and genitive: τὸ ὅραμα τὸ
+  μέγα τοῦτο "this great vision", οἱ παῖδές σου οὗτοι "these your servants",
+  τὰ ῥήματα τοῦ ἀλλοφύλου ταῦτα "these utterances of Phylistieim", ὁ
+  ἄνομος ἐκεῖνος "that lawless". Between article + numeral (or πᾶς) and
+  the noun it takes the article's place: οἱ τρεῖς οὗτοι ἄνδρες "these three
+  men", οἱ πάντες οὗτοι ἄνδρες "all these men".
+- *Article + genitive + noun.* The genitive between an article and its
+  noun goes after the noun: τὸ τοῦ βασιλέως πρόσταγμα "the ordinance of the
+  king", τὸν τοῦ Βαραχίου υἱόν "the son of Barachias", τῇ Ἀρταξέρξου
+  βασιλείᾳ "the kingdom of Artaxerxes".
+- *A genitive before its noun after ἐν, εἰς, πρός, σύν* follows it: ἐν
+  σίτου πράσει "in sale of grain", εἰς γῆς βάθος "into deepness of earth",
+  πρὸς ἡλίου δυσμάς.
+- *Postposed ἕνεκεν* goes before its genitive: τούτου ἕνεκεν "on account of
+  this", Τίνος ἕνεκεν "On account of what" (τίνος asks a reason, "what").
+- *A genitive before its comparative* takes "than" and follows it: γενοῦ
+  ἐκείνου σοφώτερος "come to be wiser than that", ἄμμου παραλίας βαρυτέρα
+  ἔσται "she will be heavier than coastal sand" (not a question's τίνος).
+- *εὖ with εἰμί/γίνομαι* is impersonal and the verb goes first: ὅπως εὖ σοι
+  ᾖ "in order that it may be well to you".
+- *πᾶς and πολύς.* Singular πᾶς after its article, before a name or with a
+  possessive is "all": τὴν πᾶσαν αὐτοῦ συναγωγήν "all his gathering", πᾶς
+  Ἰσραήλ "all Israel". Singular πολύς is "much" (ὕδωρ πολύ "much water"),
+  save with a counted noun of persons (λαός, ἔθνος, ὄχλος, ἀνήρ, ἄνθρωπος:
+  "many people").
+- *Two possessives.* ἡ ἀδελφή σου ἡ νεωτέρα σου "your sister your younger":
+  an adjective with its own possessive stays after its noun.
+- *Helpers (round 10's notes).* An article standing for persons before its
+  preposition, after καί, shares the helper of the like article before it,
+  not the empty one of that article's preposition's object: τοῖς ἐν
+  Βαιθσοὺρ καὶ τοῖς ἐν Ῥαμά "to the [ones] in Baithsour and to the [ones] in
+  Rhama". An asyndetic list member opens no new list when δέ follows it (ἐν
+  τῷ μυκτῆρι αὐτοῦ, ψελίῳ δὲ τρυπήσεις "but with bracelet you will bore
+  through": ψέλιον's dative is "with").
+
+**Added for the verb-English faults** (#72-#83 round 12a; tests in the
+test file's "Round 12" block):
+- *ποιέω "do" or "make"* (owner, 2026-12-02: a rule may choose). The
+  object decides (`markPoieo` in `literal-analyze.ts`): "do" when it is a
+  deed, a noun of the `DEED_NOUNS` list (ἔργον, κρίμα, κρίσις, ἔλεος,
+  δικαιοσύνη, ἀνομία, ἐντολή, νόμος, ῥῆμα, λόγος ...), a neuter of a deed
+  adjective standing alone (τὸ πονηρόν, τὸ εὐθές, τὰ ἀγαθά, θαυμάσια), or a
+  neuter pronoun standing alone (τί ἐποίησας "what did you do", τοῦτο
+  ποιήσατε, πάντα ὅσα ἐνετείλατο ... ἐποίησεν); when it has none (οὕτως
+  ἐποίησεν "so he did", ὃν τρόπον ἐποίησας); after εὖ/κακῶς/καλῶς (εὖ σε
+  ποιήσω "I will do you well"). A relative stands for its antecedent (τὰ
+  ἔργα ἃ ἐποίησεν "the works which he did"; τὰ σκεύη τὰ χρυσᾶ ἃ ἐποίησεν
+  "which he made"), αὐτός for the noun of its gender and number before it
+  (τὰ κρίματα ... ποιήσετε αὐτά "you will do them"), a numeral for the noun
+  it counts (ποιήσῃ μίαν ἀπὸ πασῶν τῶν ἐντολῶν "do one", ποιήσει μίαν τῶν
+  τρυγόνων "make one"). "Make" stays for a thing made or a person (ποιήσω σε
+  εἰς ἔθνος), αὐτό with no noun before it, an article before a preposition
+  (ποίησον τὸ περὶ τῆς ἁμαρτίας), τὸ πάσχα, a predicate with ὡς (ὡς οὐδὲν
+  ἐποίησεν), a time alone (ἐποίησαν ἑπτὰ ἡμέρας). A thing beside a deed
+  makes it "make" (ἔργον in apposition: ποιήσεις ... ἔργον ποικιλτοῦ), and
+  so does a masculine or feminine adjective standing alone beside the
+  object, its predicate (μὴ ἀκύρους ποιήσῃς ἐμοὺς λόγους "do not make my
+  words invalid"); a noun after ὡς/ὡσεί is a comparison, no object. A
+  passive asks the same of its subject (οὕτως ποιηθήσεται "so it will be
+  done"). An object is a nominal of its case in its clause, within eight
+  words, not a preposition's, with no verb between, and past καί only a
+  noun with no verb right after it. The rule cannot see what a pronoun or
+  an absolute use stands for when that is a thing made, above all God's
+  making (Gen 2:2-3, Isa 45:7-9, Amos 5:8): those keep `sense: make`
+  overrides, and the "do" overrides it cannot reproduce stay (οὕτως
+  ποιήσεις τὸν μόσχον, Deut 22:3).
+- *Object pronoun with a multi-word gloss.* Any multi-word gloss puts an
+  object pronoun after its first word unless its last word is a preposition
+  (`PREPOSITION_LAST`: "look upon him", "listen to me", "judged between
+  me"): "set it ablaze", "make me live", "give them to drink", "called me
+  happy", "turned him again". Not after a first word that takes no object
+  (`NO_OBJECT_HEADS`: "being wary him", "come to be you priest") or an
+  adverb ("utterly consume them"), nor before a pronoun with a supplied
+  word ("hold sway [over] them"). An active gloss ending in "on", "at",
+  "to", "of", "from" or "with", at a sentence's end or before καί, with
+  nothing in its span but its subject to govern, drops the preposition: κἀγὼ
+  οὐκ ἐλεήσω "and I will not have mercy." (not "have mercy on."), "they
+  marveled", "listen and do"; "pass by", "go through" and a passive's ("will
+  be had mercy on") stay.
+- *Voice.* A future passive participle stays passive: τεχθησόμενοι "about
+  to be borne", ἀλλοιωθησομένων "about to be altered". A sense rendered
+  active (`voice: active`/`middle`) keeps a true passive with ὑπό +
+  genitive after it (οἱ λελυτρωμένοι ὑπὸ Κυρίου "redeemed by the lord"),
+  in a neuter perfect participle, a thing acted on (τὰ κεκρυμμένα "the
+  [things] hidden"), and in the perfect of λυτρόω and ἐπικαλέω (middle senses
+  whose middle is transitive) with no accusative but a neuter in its clause (ἐπικέκληται τὸ ὄνομά μου "my name has been called upon",
+  λελυτρωμένοι "redeemed"); μιμνῄσκω with a thing for subject right after it is passive
+  (τὸ ὄνομα ... οὐ μὴ μνησθῇ "will not be remembered at all").
+- *Mood.* A subjunctive joined by καί or δέ to an ἵνα/ὅπως clause past a
+  comma keeps "may" (ἵνα ... πορεύησθε, καὶ τὰ κρίματά μου φυλάξησθε καὶ
+  ποιήσητε "you may guard and you may do"). ἔοικα's perfect is present like
+  οἶδα's (ὡς ἔοικεν "as it is likely"). ἄν with a future indicative is
+  unrendered (μόνος ἂν ἀντλήσεις κακά "alone you will draw bad"). A negated
+  third singular subjunctive that is no prohibition takes "does" (ὃς ἂν μὴ
+  ἔλθῃ "who ever does not come"). μή ποτε with a present or past
+  indicative is μή's sense `perhaps` (Μή ποτε οὐ βούλεται ἡ γυνή "Perhaps
+  ever the woman does not wish"); with a subjunctive or future it stays
+  "lest ever". In a question with no subject between, ποιέω "do" takes no
+  do-support: "the righteous what did?" (not "what did do?").
+- *A participle's fronted object.* ὁ τὸ πῦρ ἐκκαύσας keeps its object when
+  the phrase moves as a subject: "the [one] having kindled the fire will
+  make good".
+
+**Added for ὅτι "because"** (#72-#83 round 12b, owner 2026-12-02: a rule
+may choose; tests in the test file's "Round 12b" block). `markHoti` in
+`literal-analyze.ts` gives ὅτι the sense `because` unless the Greek shows
+it is a content clause; then it keeps "that". It looks back from ὅτι to
+the nearest verb of its sentence (into the verse before when the verse
+opens with ὅτι), past an attributive participle, a relative clause's verb
+and a parenthetical λέγει Κύριος:
+- *"that"* after a verb of saying, knowing, seeing, hearing, believing,
+  remembering, tasting or swearing (`HOTI_THAT_VERBS`: λέγω, φημί,
+  ἀναγγέλλω, γινώσκω, οἶδα, ὁράω, ἀκούω, μιμνῄσκω, πιστεύω, λογίζομαι,
+  ὀμνύω ...; λαλέω is not one: ἐλάλησεν ..., ὅτι is a reason), and
+  εὑρίσκω with no comma (εὕραμεν ὅτι); after σημεῖον, μαρτύριον, γνώμη,
+  ἱκανόν with no comma, μάρτυς, and γνωστός/φανερός/δῆλος with εἰμί
+  (γνωστὸν ἔστω τῷ βασιλεῖ ὅτι "known let it be to the king that"); in an
+  oath (ζῇ Κύριος ὅτι, Τάδε ποιήσαι μοι ὁ θεὸς καὶ τάδε προσθείη, ὅτι);
+  after a question in its clause (Τί τοῦτο ἐποίησάς μοι, ὅτι οὐκ
+  ἀπήγγειλάς μοι "that you did not report to me"); before speech (εἰπὸν
+  οὖν ὅτι Ἀδελφὴ αὐτοῦ εἰμι, the generator's recitative "that" kept);
+  after τί, πλήν, ἤ, μή (μὴ ὅτι), καὶ ἔσται / καὶ ἐγένετο; before
+  ἀλλ’ ἤ and εἰ μή; beside ἀνθ’ ὧν or διότι, which already say "because";
+  καὶ ὅτι goes on as the ὅτι before it (with none before, "that").
+- *"because"* otherwise: a reason after a main clause (ἐφοβήθην, ὅτι γυμνός
+  εἰμι "I feared, because I am naked"), a sentence or verse opening with
+  ὅτι (ὅτι τάδε λέγει Κύριος), Ὅτι with Swete's capital opening speech
+  (εἶπεν Κύριος τῷ ὄφει Ὅτι ἐποίησας τοῦτο "Because you did this"), ὅτι
+  inside speech that opened after the verb (εἶπεν Ἰδοὺ ἐγώ, ὅτι κέκληκάς
+  με), and a verb of seeing or hearing set off by a comma when it is a
+  command, wish or prohibition with its object (ἴδε, Κύριε, τὴν
+  ταπείνωσίν μου, ὅτι), a denied or commanded ἀκούω (μὴ ἀκούετε Ἑζεκίου,
+  ὅτι), ἀκούω/μιμνῄσκω with a genitive object (μνήσθητι τῶν οἰκτειρμῶν
+  σου, ὅτι), or inside a καθώς/ὡς ἄν/relative clause.
+
+What it cannot see stays as data (`sense: because` overrides): a verb of
+saying or seeing whose ὅτι is a reason all the same (ἀναγγεῖλαι ὑμῖν τὰ
+ῥήματα Κυρίου, ὅτι ἐφοβήθητε; συνῆκα, ὅτι; ὀμόσατέ μοι Κύριον, ὅτι ποιῶ
+ὑμῖν ἔλεος). The reverse, a content clause after a verb or predicate
+that takes none in the list (ἀγαθόν μοι ὅτι ἐταπείνωσάς με "good to me
+that you humbled me", Eccl 8:14 εἰσὶ δίκαιοι ὅτι φθάνει), is a `sense:
+that` override. τί ὅτι "why" stays an override.
+
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
 Swete's capital at the start of direct speech (which also gets a comma).
@@ -784,7 +1822,8 @@ with the next word; a listed chapter not generated; and every `make gsb/lint`
 check on the generated chapters (each Greek word aligned once, glosses
 present, brackets, "the" needs ὁ, demonstratives and names kept).
 
-Also errors: a form row repeating a reading (form, lemma, tag and sense)
+Also errors: an override's `before:`/`after:` missing from its verse
+(`supplied-dropped`, see the word keys); a form row repeating a reading (form, lemma, tag and sense)
 already listed in the same file (in a later book's file it is dropped); a word doubled inside one segment ("came back back"); a lemma
 listed twice in the concordance (the message names both files; `make
 gsb/lint` gives the same one); two overrides of one word or two pins of one
@@ -798,16 +1837,15 @@ person (see the pronoun rules); `subject-unsure` (Greek order kept, read the
 verse); `spelling` (an -ing/-ed form whose consonant doubling the rule
 cannot decide); `person-unsure` (a first singular / third plural form with
 no cue, see the pronoun rules); `inf-subject-by-rule` (an infinitive's one
-pronoun taken as its subject); `kyrios-check` (a κύριος rendered "Lord"
-in a form a human lord is likely in: see "κύριος"); `kai-joined-after-thing`
+pronoun taken as its subject); `kai-joined-after-thing`
 (a pronoun-less καί verb after a thing subject: read it); `pronoun-open` (a
 person's slot rendered "him/it" because a thing is nearest: fine unless the
 verse names who); `form-sense-overridden` (a form row carries a sense and
 this verse overrides another: check the row is right for its other verses;
 `npm run gsb:literal -- form-senses` lists every form row with a sense).
 
-Supplied words, the test (rule 16a "middle"): an override adds `[is]`,
-`[was]`, `[There]` where the verse, or a clause of it, cannot be read as an
-English sentence without it ("Will not be to you other gods" → "[There]
-will not be ..."; "Name to the one Pishon" → "Name to the one [is]
-Pishon"); never an article for smoothness ("In beginning" stays).
+Supplied words, the test (rule 16a "middle"): the rules, or else an
+override, add `[is]`, `[was]`, `[There]` where the verse, or a clause of it,
+cannot be read as an English sentence without it ("Will not be to you other
+gods" → "[There] will not be ..."; "Name to the one Pishon" → "Name to the
+one [is] Pishon"); never an article for smoothness ("In beginning" stays).

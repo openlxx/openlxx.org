@@ -20,14 +20,16 @@
 - lemma: "Θαβασών"
   senses:
     - sense: name
+      place: true
       gloss: ["Thabason"]
-      why: "Greek Θαβασών (2 Kingdoms 24:6), transliterated by the #182 scheme: Thabason."
+      why: "Greek Θαβασών (2 Kingdoms 24:6), transliterated by the #182 scheme: Thabason. A place in the Greek: εἰς τὴν Θαβασὼν ἥ ἐστιν (2 Kingdoms 24:6)."
 
 - lemma: "Θαβώρ"
   senses:
     - sense: name
+      place: true
       gloss: ["Thabor"]
-      why: "Greek Θαβώρ (Joshua 19:34), transliterated by the #182 scheme: Thabor."
+      why: "Greek Θαβώρ (Joshua 19:34), transliterated by the #182 scheme: Thabor. A place in the Greek: τοῦ ὄρους Θαβώρ καὶ δέκα (Judges 4:14)."
 
 - lemma: "Θαγναφαμάσαρ"
   senses:
@@ -64,8 +66,9 @@
 - lemma: "Θαιλάμ"
   senses:
     - sense: name
+      place: true
       gloss: ["Thailam"]
-      why: "Greek Θαιλάμ (2 Kingdoms 3:12), transliterated by the #182 scheme: Thailam."
+      why: "Greek Θαιλάμ (2 Kingdoms 3:12), transliterated by the #182 scheme: Thailam. A place in the Greek: Δαυεὶδ εἰς Θαιλὰμ οὗ ἦν (2 Kingdoms 3:12)."
 
 - lemma: "Θαιμάν"
   senses:
@@ -113,8 +116,9 @@
 - lemma: "Θαλγά"
   senses:
     - sense: name
+      person: true
       gloss: ["Thalga"]
-      why: "Greek Θαλγά (Genesis 14:1), transliterated by the #182 scheme: Thalga."
+      why: "Greek Θαλγά (Genesis 14:1), transliterated by the #182 scheme: Thalga. One person in the Greek: Αἰλὰμ καὶ Θαλγὰ βασιλεὺς ἐθνῶν (Genesis 14:1)."
 
 - lemma: "Θαλγαβανάσαρ"
   senses:
@@ -133,8 +137,9 @@
 - lemma: "Θαλγάλ"
   senses:
     - sense: name
+      person: true
       gloss: ["Thalgal"]
-      why: "(LXX, supplied.) Swete's Θαλγάλ (Genesis 14:9), spelled otherwise than Θαλγά: a different form of the name, so its own lemma (#197). Greek Θαλγάλ, transliterated by the #182 scheme: Thalgal."
+      why: "(LXX, supplied.) Swete's Θαλγάλ (Genesis 14:9), spelled otherwise than Θαλγά: a different form of the name, so its own lemma (#197). Greek Θαλγάλ, transliterated by the #182 scheme: Thalgal. One person in the Greek: Αἰλὰμ καὶ Θαλγὰλ βασιλέα ἐθνῶν (Genesis 14:9)."
 
 - lemma: "Θαλγαλφελλασάρ"
   senses:
@@ -186,8 +191,9 @@
 - lemma: "Θαλπιώθ"
   senses:
     - sense: name
+      place: true
       gloss: ["Thalpioth"]
-      why: "Greek Θαλπιώθ (Song of Songs 4:4), transliterated by the #182 scheme: Thalpioth."
+      why: "Greek Θαλπιώθ (Song of Songs 4:4), transliterated by the #182 scheme: Thalpioth. A place in the Greek: ᾠκοδομημένος εἰς Θαλπιώθ χίλιοι θυρεοὶ (Song of Songs 4:4)."
 
 - lemma: "θάλπω"
   senses:
@@ -217,8 +223,10 @@
 - lemma: "Θαμάρ"
   senses:
     - sense: name
+      person: true
+      female: true
       gloss: ["Thamar"]
-      why: "Greek Θαμάρ (Genesis 14:7), transliterated by the #182 scheme: Thamar."
+      why: "Greek Θαμάρ (Genesis 14:7), transliterated by the #182 scheme: Thamar. One person in the Greek: δὲ Ἰούδας Θαμὰρ τῇ νύμφῃ (Genesis 38:11). A woman in the Greek: δὲ Ἰούδας Θαμὰρ τῇ νύμφῃ (Genesis 38:11)."
 
 - lemma: "Θαμαρά"
   senses:
@@ -250,14 +258,16 @@
       gloss: ["Thamna"]
       why: "Greek Θαμνά (Genesis 36:12), transliterated by the #182 scheme: Thamna."
     - sense: timnah
+      place: true
       gloss: ["Thamna"]
-      why: "Greek Θαμνά (Genesis 38:12), transliterated by the #182 scheme: Thamna."
+      why: "Greek Θαμνά (Genesis 38:12), transliterated by the #182 scheme: Thamna. A place in the Greek: Ὀδολλαμείτης εἰς Θαμνά (Genesis 38:12)."
 
 - lemma: "Θαμνᾶθα"
   senses:
     - sense: name
+      place: true
       gloss: ["Thamnatha"]
-      why: "Greek Θαμνᾶθα (Joshua 19:43), transliterated by the #182 scheme: Thamnatha."
+      why: "Greek Θαμνᾶθα (Joshua 19:43), transliterated by the #182 scheme: Thamnatha. A place in the Greek: Σαμψὼν εἰς Θαμνάθα καὶ εἶδεν (Judges 14:1)."
 
 - lemma: "Θαμναθά"
   senses:
@@ -296,8 +306,9 @@
       gloss: ["Thamnei"]
       why: "Greek Θαμνεί (Judges 15:6), transliterated by the #182 scheme: Thamnei."
     - sense: tibni
+      person: true
       gloss: ["Thamnei"]
-      why: "Greek Θαμνεί (3 Kingdoms 16:21), transliterated by the #182 scheme: Thamnei."
+      why: "Greek Θαμνεί (3 Kingdoms 16:21), transliterated by the #182 scheme: Thamnei. One person in the Greek: γίνεται ὀπίσω Θαμνεὶ υἱοῦ Γωνὰθ (3 Kingdoms 16:21)."
 
 - lemma: "Θαναάχ"
   senses:
@@ -429,8 +440,9 @@
 - lemma: "Θάρα"
   senses:
     - sense: name
+      person: true
       gloss: ["Thara"]
-      why: "Greek Θάρα (Genesis 11:24), transliterated by the #182 scheme: Thara."
+      why: "Greek Θάρα (Genesis 11:24), transliterated by the #182 scheme: Thara. One person in the Greek: Ἁρρὰν ἐνώπιον Θάρα τοῦ πατρὸς (Genesis 11:28)."
 
 - lemma: "Θαρά"
   senses:
@@ -657,8 +669,9 @@
 - lemma: "Θεῖε"
   senses:
     - sense: name
+      person: true
       gloss: ["Theie"]
-      why: "(LXX, supplied.) Swete's Θεῖε (1 Chronicles 6:34), spelled otherwise than Θόκε: a different form of the name, so its own lemma (#197). Greek Θεῖε, transliterated by the #182 scheme: Theie."
+      why: "(LXX, supplied.) Swete's Θεῖε (1 Chronicles 6:34), spelled otherwise than Θόκε: a different form of the name, so its own lemma (#197). Greek Θεῖε, transliterated by the #182 scheme: Theie. One person in the Greek: Ἐλειὴλ υἱοῦ Θεῖε (1 Chronicles 6:34)."
 
 - lemma: "θεῖον"
   senses:
@@ -675,8 +688,9 @@
 - lemma: "Θαρσίς"
   senses:
     - sense: name
+      place: true
       gloss: ["Tharsis"]
-      why: "Greek Θαρσίς (Genesis 10:4), transliterated by the #182 scheme: Tharsis."
+      why: "Greek Θαρσίς (Genesis 10:4), transliterated by the #182 scheme: Tharsis. A place in the Greek: εἰς Θαρσίς (2 Chronicles 20:36, 37; Jonah 1:3)."
 
 - lemma: "θάρσος"
   senses:
@@ -743,8 +757,9 @@
 - lemma: "Θεκῶε"
   senses:
     - sense: name
+      place: true
       gloss: ["Thekoe"]
-      why: "Greek Θεκῶε (2 Kingdoms 14:2), transliterated by the #182 scheme: Thekoe."
+      why: "Greek Θεκῶε (2 Kingdoms 14:2), transliterated by the #182 scheme: Thekoe. A place in the Greek: Ἰωὰβ εἰς Θεκῶε καὶ ἔλαβεν (2 Kingdoms 14:2)."
 
 - lemma: "Θεκωείν"
   senses:
@@ -1006,8 +1021,9 @@
 - lemma: "Θερσά"
   senses:
     - sense: name
+      place: true
       gloss: ["Thersa"]
-      why: "Greek Θερσά (Numbers 26:33), transliterated by the #182 scheme: Thersa."
+      why: "Greek Θερσά (Numbers 26:33), transliterated by the #182 scheme: Thersa. A place in the Greek: ἀνέστρεψεν εἰς Θερσά (3 Kingdoms 15:21)."
 
 - lemma: "θερίζω"
   senses:
@@ -1145,15 +1161,17 @@
 - lemma: "Θημάρ"
   senses:
     - sense: name
+      female: true
       person: true
       gloss: ["Themar"]
-      why: "Greek Θημάρ (2 Kingdoms 13:1), transliterated by the #182 scheme: Themar."
+      why: "Greek Θημάρ (2 Kingdoms 13:1), transliterated by the #182 scheme: Themar. A woman in the Greek: ὄνομα αὐτῇ Θημάρ καὶ ἠγάπησεν (2 Kingdoms 13:1)."
 
 - lemma: "Θηνασά"
   senses:
     - sense: name
+      place: true
       gloss: ["Thenasa"]
-      why: "Greek Θηνασά (Joshua 16:6), transliterated by the #182 scheme: Thenasa."
+      why: "Greek Θηνασά (Joshua 16:6), transliterated by the #182 scheme: Thenasa. A place in the Greek: ἀνατολὰς εἰς Θηνασὰ καὶ Σελλησά (Joshua 16:6)."
 
 - lemma: "θήρ"
   senses:
@@ -1352,8 +1370,9 @@
 - lemma: "Θόκε"
   senses:
     - sense: name
+      person: true
       gloss: ["Thoke"]
-      why: "Greek Θόκε (1 Kingdoms 1:1), transliterated by the #182 scheme: Thoke."
+      why: "Greek Θόκε (1 Kingdoms 1:1), transliterated by the #182 scheme: Thoke. One person in the Greek: Ἠλείου υἱοῦ Θόκε ἐν Νασεὶβ (1 Kingdoms 1:1)."
 
 - lemma: "Θόκκα"
   senses:
@@ -1438,8 +1457,9 @@
 - lemma: "Θουέ"
   senses:
     - sense: name
+      place: true
       gloss: ["Thoue"]
-      why: "Greek Θουέ (2 Esdras 8:21), transliterated by the #182 scheme: Thoue."
+      why: "Greek Θουέ (2 Esdras 8:21), transliterated by the #182 scheme: Thoue. A place in the Greek: τοῦ ποταμοῦ Θουὲ ἐν τῇ (2 Esdras (Ezra-Nehemiah) 8:31)."
 
 - lemma: "Θουλάεμ"
   senses:
@@ -1725,8 +1745,9 @@
 - lemma: "Θωλά"
   senses:
     - sense: name
+      person: true
       gloss: ["Thola"]
-      why: "Greek Θωλά (Genesis 46:13), transliterated by the #182 scheme: Thola."
+      why: "Greek Θωλά (Genesis 46:13), transliterated by the #182 scheme: Thola. One person in the Greek: τὸν Ἰσραὴλ Θωλὰ υἱὸς Φουά (Judges 10:1)."
 
 - lemma: "Θωλαεί"
   senses:

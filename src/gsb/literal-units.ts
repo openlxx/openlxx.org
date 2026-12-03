@@ -15,7 +15,7 @@
 import { isCharAlphabetic, isCharLowerCase, isCharUpperCase } from "./guile.js";
 import { isAllCaps } from "./core.js";
 import { type F, type Tag, tagField } from "./literal-english.js";
-import { type Env, gloss1, type Sense, senseOf } from "./literal-data.js";
+import { type Env, field, gloss1, type Sense, senseOf } from "./literal-data.js";
 
 /**
  * A ref of a unit: (n sense lemma), the Greek word it renders with the sense
@@ -43,9 +43,14 @@ export interface Unit {
   cap?: boolean;
   idx?: number | F;
   helper?: string;
+  /** a word override's tag set the case: no rule rereads it (nominative/accusative) */
+  "case-fixed"?: boolean;
+  /** an anarthrous nominative adjective heading a subject (mark-substantives) */
+  subst?: boolean;
+  /** a word override's helper: replaces the case helper the rules give */
+  "helper-set"?: string | F;
   "lower-cap"?: boolean;
   "person-unsure"?: boolean;
-  "lower-kyrios"?: boolean;
   speech?: boolean;
   english?: string | F;
   before?: string | F;
@@ -55,14 +60,16 @@ export interface Unit {
   phrase?: boolean;
   "phrase-prep"?: boolean;
   "keep-cap"?: boolean;
+  "anarthrous-supplied"?: boolean;
   "plural-article-name"?: boolean;
   "prep-obj"?: boolean;
-  "kyrios-check"?: boolean;
   role?: string | F;
   moved?: boolean;
   "absorbed-by-pre"?: boolean;
   "intensive-person"?: string | F;
   "intensive-subject"?: boolean;
+  /** αὐτὸ τὸ ἔργον: an intensive before its article and noun, rendered after them (round 6) */
+  "intensive-np"?: boolean;
   "has-noun"?: boolean;
   would?: boolean;
   gerund?: boolean;
@@ -79,6 +86,8 @@ export interface Unit {
   "gabs-subj"?: boolean;
   "gabs-start"?: boolean;
   "gabs-in"?: boolean;
+  /** an adjective before a genitive absolute's subject that is its predicate */
+  "gabs-pred"?: boolean;
   "gabs-done"?: boolean;
   "as-nominative"?: boolean;
   vocative?: boolean;
@@ -89,6 +98,8 @@ export interface Unit {
   "ou-q"?: boolean;
   "in-question"?: boolean;
   "subject-before"?: boolean;
+  /** a relative with no antecedent heading the main verb's subject (round 6) */
+  "rel-head"?: boolean;
   "supplied-piece"?: boolean;
   text?: string;
   neg?: boolean;
@@ -97,6 +108,14 @@ export interface Unit {
   nor?: boolean;
   "poss-s"?: boolean;
   "after-inf"?: boolean;
+  /** singular πολύς with a counted noun of persons, "many" (round 11) */
+  "count-noun"?: boolean;
+  /** an adjective with no feminine form among the form rows (round 11) */
+  "no-fem"?: boolean;
+  /** a genitive plural adjective whose form serves every gender (round 11) */
+  "gp-any"?: boolean;
+  /** a genitive before its comparative, "than" (round 11): render puts it after */
+  "cmp-before"?: boolean;
   "subj-done"?: boolean;
   subj?: string | F;
   may?: boolean;
@@ -104,6 +123,22 @@ export interface Unit {
   hortatory?: boolean;
   "agree-number"?: string | F;
   "subj-moved"?: boolean;
+  /** in a verbless clause that may take a supplied linking verb (round 7, owner Q7) */
+  nominal?: boolean;
+  /** an article before an adverb of place: "the [things] behind" (round 7) */
+  "the-thing"?: boolean;
+  /** καὶ ἔσται ἐν τῇ ἡμέρᾳ ἐκείνῃ ... + a clause: the impersonal "it will be" (round 7, R7.1) */
+  "esti-it"?: boolean;
+  /** a finite verb with none before it in its verse (round 7: Καὶ ἦν ἄνθρωπος) */
+  "first-verb"?: boolean;
+  /** a verbless clause opening a verse with no verb with καί: a list going on from the verse before (round 7) */
+  "nominal-list"?: boolean;
+  /** a verbless stretch repeating its clause's εἰμί (round 7: καὶ σκότος ἐπάνω τῆς ἀβύσσου) */
+  "nominal-gap"?: boolean;
+  /** the clause's linking verb is past ("[was]"): the nearest finite verb is (round 7) */
+  "nominal-past"?: boolean;
+  /** a ὡς/ὡσεί/ὥσπερ comparison kept in its verb's clause (round 5) */
+  comparison?: boolean;
   "subject-unsure"?: boolean;
   "let-marker"?: boolean;
   "let-rest"?: boolean;
@@ -113,6 +148,22 @@ export interface Unit {
   verb?: Unit;
   "tail-piece"?: boolean;
   "no-tail"?: boolean;
+  /** a participle moved after its article past its object, which it keeps (R12) */
+  "own-object"?: boolean;
+  /** a subjunctive continuing an ἵνα/ὅπως clause past a comma: "may" (R12.5) */
+  "may-cont"?: boolean;
+  /** a passive form rendered passive whatever its sense's voice: ὑπό + genitive after it, or a middle sense's perfect with no object (R12.4) */
+  "true-passive"?: boolean;
+  /** a gloss ending in a preposition with no object: "have mercy" (R12.5) */
+  "no-prep"?: boolean;
+  "at-all-after"?: boolean;
+  "nor-plain"?: boolean;
+  "let-prohibit"?: boolean;
+  "prohibit-far"?: boolean;
+  "ou-verbless"?: string | false;
+  "neg-q"?: boolean;
+  "tis-what"?: boolean;
+  "merged-away"?: boolean;
 }
 
 /** A unit, or false where Guile has #f (a position past either end). */
@@ -172,7 +223,11 @@ export function agree(a: U, b: U): boolean {
   if (ca === false || ca !== caseOf(b) || numOf(a) !== numOf(b)) return false;
   const ga = genOf(a);
   const gb = genOf(b);
-  return ga === false || gb === false || ga === gb;
+  // τῶν, and an adjective's -ων, are one form for every gender: τῶν ὁδῶν
+  // ὑμῶν τῶν πονηρῶν "your evil ways" (the form rows tag them masculine)
+  const genderless = (y: U): boolean =>
+    ca === "G" && numOf(y) === "P" && (is(y, "T") || T(u(y, "gp-any")));
+  return ga === false || gb === false || ga === gb || genderless(a) || genderless(b);
 }
 
 /** `lemma-in?` */
@@ -228,9 +283,6 @@ export function isLowerCap(text: string, lem: unknown): boolean {
   );
 }
 
-/** `human-lord?`: κύριος in sense master (a human lord), by override or form row. */
-export const isHumanLord = (x: U): boolean => lemmaIn(x, "κύριος") && u(x, "sense") === "master";
-
 /** `unit-sense`: X's concordance sense (its sense, or its lemma's default). */
 export const unitSense = (env: Env, x: U): Sense | F => senseOf(env, lemma(x), u(x, "sense"));
 
@@ -242,6 +294,19 @@ export function setSense(x: Unit, name: string): Unit {
   return uPlus(x, { sense: name, refs: [{ ...r0, sense: name }, ...refs.slice(1)] });
 }
 
+/**
+ * `proper-name-sense?`: a name's sense: a capitalized lemma with a capital
+ * gloss, whatever the sense is called (Σαλωμών in sense shallum, #75).
+ */
+function isProperNameSense(x: U, s: Sense | F): boolean {
+  const l = lemma(x);
+  return (
+    s !== false &&
+    (s.sense === "name" || (typeof l === "string" && isCharUpperCase(Array.from(l)[0] ?? ""))) &&
+    Array.from(gloss1(s)).some(isCharUpperCase)
+  );
+}
+
 /** `name-like?`: a singular noun whose sense is a name (or θεός) with a capital gloss. */
 export function isNameLike(env: Env, x: U): boolean {
   if (!is(x, "N")) return false;
@@ -250,19 +315,66 @@ export function isNameLike(env: Env, x: U): boolean {
   const s = unitSense(env, x);
   return (
     s !== false &&
-    (s.sense === "name" || lemma(x) === "θεός") &&
-    Array.from(gloss1(s)).some(isCharUpperCase)
+    (isProperNameSense(x, s) ||
+      (lemma(x) === "θεός" && Array.from(gloss1(s)).some(isCharUpperCase)))
   );
 }
 
-/** `person-noun?`: a sense with (person), a proper name (capital gloss), or θεός. */
+/**
+ * `person-noun?`: a sense with (person), a name in sense `name` (capital
+ * gloss), or θεός. A name in another sense is a person only with (person):
+ * those senses are mostly towns (Αἰλώμ elath, Γάζερ jazer). Never a sense
+ * marked `place` (Ἰερουσαλήμ, Λίβανος).
+ */
 export function isPersonNoun(env: Env, y: U): boolean {
   const s = unitSense(env, y);
   return (
     s !== false &&
+    s.place !== true &&
     (s.person === true ||
       (s.sense === "name" && Array.from(gloss1(s)).some(isCharUpperCase)) ||
       lemmaIn(y, "θεός"))
+  );
+}
+
+/** `place?`: Y's sense is a place's name (`place: true`: Ἰερουσαλήμ, Κάρμηλος). */
+export function isPlace(env: Env, y: U): boolean {
+  const s = unitSense(env, y);
+  return s !== false && s.place === true;
+}
+
+/**
+ * `noun-gender`: Y's gender, from its tag; a person's name with none (an
+ * indeclinable) is masculine, or feminine when its sense says `female`. A
+ * place's indeclinable name has none: it agrees with no pronoun.
+ */
+export function nounGender(env: Env, y: U): string | F {
+  const g = genOf(y);
+  if (g !== false) return g;
+  if (!isPersonNoun(env, y)) return false;
+  const s = unitSense(env, y);
+  return s !== false && s.female === true ? "F" : "M";
+}
+
+/**
+ * `apposition-title?`: a name X right after the singular title P is in
+ * apposition to it, in its case. A title with (apposition true) takes any
+ * name (ἡγεμὼν Θαιμάν "chief Thaiman"); one with (apposition person) only a
+ * name marked (person), not plural, and of the title's gender, (female) for
+ * a feminine title (ὁ βασιλεὺς Σαλωμών "the king Salomon", ἡ βασίλισσα
+ * Ἐσθήρ; but ὁ βασιλεὺς Ἰσραήλ "the king of Israel", and εἶπεν ὁ βασιλεὺς
+ * Ἐσθήρ "the king said to Esther").
+ */
+export function isAppositionTitle(env: Env, p: U, x: U): boolean {
+  const f = field(unitSense(env, p), "apposition");
+  if (f === false || caseOf(p) === false || numOf(p) !== "S") return false;
+  if (f === true) return true;
+  const s = unitSense(env, x);
+  return (
+    s !== false &&
+    s.person === true &&
+    !isPluralName(env, x) &&
+    (genOf(p) === "F") === (s.female === true)
   );
 }
 
@@ -347,6 +459,8 @@ export const PREP_CASE: [string, string][] = [
   ["πρό", "G"],
   ["πρός", "A"],
   ["ἕως", "G"],
+  ["μέχρι", "G"],
+  ["ἄχρι", "G"],
   ["πλήν", "G"],
   ["ἐπάνω", "G"],
   ["ὑποκάτω", "G"],
@@ -366,7 +480,14 @@ export function prepCase(l: unknown): string | F {
 }
 
 export const POSTPOSITIVE = ["δέ", "γάρ", "οὖν", "μέν", "τέ"];
+/** The blessing and cursing formulas, a verbless clause's predicate: Εὐλογητὸς Κύριος, Ἐπικατάρατος ὁ ... */
+export const BLESSING = ["εὐλογητός", "ἐπικατάρατος", "μακάριος", "εὐλογέω", "καταράομαι"];
 export const SAYING = ["λέγω", "λαλέω", "φημί"];
+/**
+ * Divine titles Swete capitalizes as names (Ὕψιστος, Παντοκράτωρ, Ἱκανός,
+ * Ἐκκλησιαστής): their capital is a name's, not direct speech's.
+ */
+export const CAPITAL_TITLES = ["ὕψιστος", "παντοκράτωρ", "ἱκανός", "ἐκκλησιαστής"];
 export const MH_SUBORDINATORS = [
   "ἵνα",
   "ὅπως",

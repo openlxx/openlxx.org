@@ -93,8 +93,7 @@
     - ["Iobab,", [6, name, "Ἰωβάβ"]]
     - ["two thousand", 7]
     - ["eight hundred", [8, eight-hundred, "ὀκτακόσιοι"]]
-    - ["ten", 9]
-    - ["two;", 10]
+    - ["twelve;", [9, teen-phrase], [10, teen]]
 
 - verse: 7
   status: draft
@@ -202,8 +201,7 @@
     - ["sons", 1]
     - ["of Oura,", [2, name, "Οὐρά"]]
     - ["one hundred", 3]
-    - ["ten", 4]
-    - ["two;", 5]
+    - ["twelve;", [4, teen-phrase], [5, teen]]
 
 - verse: 19
   status: draft
@@ -382,7 +380,7 @@
   literal:
     - ["sons", 1]
     - ["of Emmer,", [2, name, "Ἐμμήρ"]]
-    - ["͵ thousand", [3, thousand, "χίλιοι"]]
+    - ["thousand", [3, thousand, "χίλιοι"]]
     - ["fifty", 4]
     - ["two;", 5]
 
@@ -391,7 +389,7 @@
   literal:
     - ["sons", 1]
     - ["of Phassour,", [2, name, "Φασσούρ"]]
-    - ["͵ thousand", [3, thousand, "χίλιοι"]]
+    - ["thousand", [3, thousand, "χίλιοι"]]
     - ["two hundred", [4, two-hundred, "διακόσιοι"]]
     - ["forty", 5]
     - ["seven;", 6]
@@ -729,12 +727,14 @@
     - ["bondmen", [2, bondman, "δοῦλος"]]
     - ["[and] maidservants,", 4]
     - ["these", 5]
+    - ["[are]"]
     - ["seven thousand", [6, seven-thousand, "ἑπτακισχίλιοι"]]
     - ["three hundred", [7, three-hundred, "τριακόσιοι"]]
     - ["thirty", 8]
     - ["four;", 9]
     - ["and", 10]
     - ["these", 11]
+    - ["[are]"]
     - ["singing", 12]
     - ["and", 13]
     - ["songs", [14, song, "ᾠδή"]]
@@ -775,18 +775,18 @@
     - ["rulers", 3]
     - ["of families", [4, family, "πατριά"]]
     - ["in", 5]
-    - ["their", [6, infinitive], 8]
-    - ["coming", 7]
+    - ["their", 8]
+    - ["coming", [6, infinitive], 7]
     - ["into", 9]
     - ["house", 10]
-    - ["of [the] Lord", 11]
+    - ["of [the] lord", 11]
     - ["the [one] in", 12, 13]
     - ["Ierousalem", [14, name, "Ἰερουσαλήμ"]]
     - ["they volunteered", [15, volunteer, "ἑκουσιάζομαι"]]
     - ["into", 16]
     - ["house", 17]
     - ["of God", [18, unrendered], 19]
-    - ["of standing", [20, infinitive], 21]
+    - ["to stand", [20, infinitive], 21]
     - ["him/it", 22]
     - ["upon", 23]
     - ["his/its", 26]

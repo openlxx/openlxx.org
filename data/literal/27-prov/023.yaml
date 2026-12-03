@@ -154,8 +154,8 @@
   status: draft
   literal:
     - ["Do not transfer", 1, [2, transfer, "μετατίθημι"]]
-    - ["borders", 3]
-    - ["everlasting,", 4]
+    - ["everlasting", 4]
+    - ["borders,", 3]
     - ["but", 6]
     - ["into", 5]
     - ["asset", 7]
@@ -170,9 +170,9 @@
     - ["them", 4]
     - ["[is]"]
     - ["[the]"]
-    - ["Lord;", 5]
-    - ["powerful", [6, powerful, "κραταιός"]]
-    - ["he is,", 7]
+    - ["lord;", 5]
+    - ["he is", 7]
+    - ["powerful,", [6, powerful, "κραταιός"]]
     - ["and", 8]
     - ["will judge", 9]
     - ["their", 12]
@@ -250,8 +250,8 @@
     - ["my", [8, absorbed], 9]
     - ["lips,", 10]
     - ["if", [11, if]]
-    - ["erect", [12, erect, "ὀρθός"]]
-    - ["they be.", 13]
+    - ["they be", 13]
+    - ["erect.", [12, erect, "ὀρθός"]]
 
 - verse: 17
   status: draft
@@ -264,7 +264,7 @@
     - ["rather", 7]
     - ["in", 8]
     - ["fear", 9]
-    - ["of [the] Lord", 10]
+    - ["of [the] lord", 10]
     - ["be", 11]
     - ["the whole", 13, 12]
     - ["day.", 14]
@@ -332,12 +332,12 @@
   literal:
     - ["Hear,", 1]
     - ["son,", 2]
-    - ["of father", 3]
+    - ["father", 3]
     - ["having begotten", [4, attributive], [5, beget, "γεννάω"]]
     - ["you,", 6]
     - ["and", 7]
     - ["do not despise", 8, [9, despise, "καταφρονέω"]]
-    - ["that", 10]
+    - ["because", [10, because]]
     - ["your", 12]
     - ["mother", [13, absorbed], 14]
     - ["has grown old.", [11, grow-old, "γηράσκω"]]
@@ -399,9 +399,9 @@
     - ["foreign", [5, foreign, "ἀλλότριος"]]
     - ["house", 6]
     - ["and", 7]
-    - ["well", 8]
     - ["narrow", [9, narrow, "στενός"]]
-    - ["foreign.", 10]
+    - ["foreign", 10]
+    - ["well.", 8]
 
 - verse: 28
   status: draft
@@ -530,7 +530,7 @@
     - ["as if", 8]
     - ["helmsman", 9]
     - ["in", 10]
-    - ["many", 11]
+    - ["much", 11]
     - ["billow.", 12]
 
 - verse: 35

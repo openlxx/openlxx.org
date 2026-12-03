@@ -31,12 +31,12 @@
     - ["offered", 24]
     - ["in front of", 25]
     - ["[the]"]
-    - ["Lord", 26]
+    - ["lord", 26]
     - ["fire", 27]
     - ["foreign", 28]
     - ["which", 29]
     - ["[the]"]
-    - ["Lord", 32]
+    - ["lord", 32]
     - ["did not order", 30, 31]
     - ["them.", 33]
 
@@ -48,7 +48,7 @@
     - ["went forth", 2]
     - ["from", [4, from]]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["and", 6]
     - ["devoured", 7]
     - ["them,", 8]
@@ -56,7 +56,7 @@
     - ["they died", 10]
     - ["in front of", 11]
     - ["[the]"]
-    - ["Lord.", 12]
+    - ["lord.", 12]
 
 - verse: 3
   status: draft
@@ -70,7 +70,7 @@
     - ["is", 7]
     - ["which", 8]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["saying", 11]
     - ["said,", 9]
     - ["In", 12]
@@ -113,7 +113,7 @@
     - ["face", 27]
     - ["of the holy", 28, 29]
     - ["outside", 30]
-    - ["of the encampment.", 31, 32]
+    - ["the encampment.", 31, 32]
 
 - verse: 5
   status: draft
@@ -126,7 +126,7 @@
     - ["their", 8]
     - ["tunics", [6, absorbed], [7, tunic, "χιτών"]]
     - ["outside", 9]
-    - ["of the encampment,", 10, 11]
+    - ["the encampment,", 10, 11]
     - ["which", 12]
     - ["manner", 13]
     - ["Moyses", 15]
@@ -173,7 +173,7 @@
     - ["they were set on fire", [47, set-on-fire, "ἐμπυρίζω"]]
     - ["by", [48, by]]
     - ["[the]"]
-    - ["Lord.", 49]
+    - ["lord.", 49]
 
 - verse: 7
   status: draft
@@ -191,12 +191,12 @@
     - ["of the anointment", 17, [18, anointment, "χρίσις"]]
     - ["the [thing] from", 19, [20, from]]
     - ["[the]"]
-    - ["Lord", 21]
+    - ["lord", 21]
     - ["[is]"]
     - ["upon", 22]
     - ["you.", 23]
     - ["And", 24]
-    - ["they made", 25]
+    - ["they did", [25, do]]
     - ["according to", 26]
     - ["the utterance", 27, 28]
     - ["of Moses.", [29, name, "Μωσῆς"]]
@@ -206,7 +206,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to Aaron", [4, unrendered], 5]
     - ["saying", 6]
@@ -268,7 +268,7 @@
     - ["the lawful", 7, [8, lawful, "νόμιμος"]]
     - ["which", 9]
     - ["[the]"]
-    - ["Lord", 11]
+    - ["lord", 11]
     - ["spoke", 10]
     - ["to", [12, to]]
     - ["them", 13]
@@ -297,7 +297,7 @@
     - ["having been left", [19, attributive], [20, leave, "καταλείπω"]]
     - ["from", 21]
     - ["the fruit offerings", 22, [23, fruit-offering, "κάρπωμα"]]
-    - ["of [the] Lord,", 24]
+    - ["of [the] lord,", 24]
     - ["and", 25]
     - ["you will eat", [26, eat, "ἐσθίω"]]
     - ["unleavened", 27]
@@ -319,8 +319,8 @@
     - ["for", 9]
     - ["lawful", [7, lawful, "νόμιμος"]]
     - ["everlasting", 8]
-    - ["to you", 10]
     - ["he/she/it is", 11]
+    - ["to you", 10]
     - ["and", 12]
     - ["lawful", [13, lawful, "νόμιμος"]]
     - ["to your", 16]
@@ -328,7 +328,7 @@
     - ["this", 17]
     - ["from", 18]
     - ["the fruit offerings", 19, [20, fruit-offering, "κάρπωμα"]]
-    - ["of [the] Lord;", 21]
+    - ["of [the] lord;", 21]
     - ["for", 23]
     - ["so", 22]
     - ["he/she/it has commanded", 24]
@@ -363,7 +363,7 @@
     - ["lawful", [30, lawful, "νόμιμος"]]
     - ["to your", 33]
     - ["sons", [31, absorbed], 32]
-    - ["he/she/it was given", 34]
+    - ["was given", 34]
     - ["from", 35]
     - ["the sacrifices", 36, 37]
     - ["of the salvation", 38, [39, salvation, "σωτήριον"]]
@@ -386,7 +386,7 @@
     - ["to set apart", [17, set-apart, "ἀφορίζω"]]
     - ["in front of", 18]
     - ["[the]"]
-    - ["Lord;", 19]
+    - ["lord;", 19]
     - ["and", 20]
     - ["he/she/it will be", 21]
     - ["to you", 22]
@@ -403,7 +403,7 @@
     - ["which", 35]
     - ["manner", 36]
     - ["[the]"]
-    - ["Lord", 38]
+    - ["lord", 38]
     - ["directed", 37]
     - ["Moyses.", [39, unrendered], 40]
 
@@ -462,7 +462,7 @@
     - ["them", 30]
     - ["in front of", 31]
     - ["[the]"]
-    - ["Lord.", 32]
+    - ["lord.", 32]
 
 - verse: 18
   status: draft
@@ -484,9 +484,9 @@
     - ["which", 18]
     - ["manner", 19]
     - ["[the]"]
-    - ["Lord", 22]
+    - ["lord", 22]
     - ["directed", 21]
-    - ["to me.", 20]
+    - ["me.", 20]
 
 - verse: 19
   status: draft
@@ -508,7 +508,7 @@
     - ["whole burnt offerings", [16, absorbed], 17]
     - ["in front of", 19]
     - ["[the]"]
-    - ["Lord,", 20]
+    - ["lord,", 20]
     - ["and", 21]
     - ["these", 24]
     - ["have befallen", 22]
@@ -520,7 +520,7 @@
     - ["today,", 31]
     - ["will it be", [32, question], 34]
     - ["pleasing", 33]
-    - ["to [the] Lord?", 35]
+    - ["to [the] lord?", 35]
 
 - verse: 20
   status: draft

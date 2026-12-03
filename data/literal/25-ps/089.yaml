@@ -13,8 +13,8 @@
     - ["of God.", [5, unrendered], 6]
     - ["Lord,", 7]
     - ["refuge", [8, refuge, "καταφυγή"]]
-    - ["to us", 9]
     - ["you came to be", [10, come-to-be, "γίνομαι"]]
+    - ["to us", 9]
     - ["in", 11]
     - ["generation", 12]
     - ["and", 13]
@@ -42,20 +42,20 @@
 - verse: 3
   status: draft
   literal:
-    - ["Shall you turn back", [1, question], [2, turn-back, "ἀποστρέφω"]]
+    - ["Do not turn back", 1, [2, turn-back, "ἀποστρέφω"]]
     - ["human", 3]
     - ["into", 4]
     - ["humiliation,", 5]
     - ["and", 6]
     - ["you said,", 7]
-    - ["Turn again", 8]
+    - ["Turn again,", 8]
     - ["sons", 9]
     - ["of humans?", 10]
 
 - verse: 4
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["thousand", 2]
     - ["years", 3]
     - ["in", 4]
@@ -100,7 +100,7 @@
 - verse: 7
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["we failed", [2, fail, "ἐκλείπω"]]
     - ["in", 3]
     - ["your", 6]
@@ -129,7 +129,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["all", 2]
     - ["our", 5]
     - ["days", [3, absorbed], 4]
@@ -151,6 +151,7 @@
     - ["The days", 1, 2]
     - ["of our", 5]
     - ["years", [3, absorbed], 4]
+    - ["[were]"]
     - ["in", 6]
     - ["years", [7, year, "ἐνιαυτός"]]
     - ["seventy", 8]
@@ -167,7 +168,7 @@
     - ["toil", 20]
     - ["and", 21]
     - ["pain;", 22]
-    - ["that", 23]
+    - ["because", [23, because]]
     - ["meekness", 25]
     - ["came over", [24, come-over, "ἐπέρχομαι"]]
     - ["upon", 26]
@@ -206,7 +207,7 @@
   status: draft
   literal:
     - ["Turn again,", [1, turn-again, "ἐπιστρέφω"]]
-    - ["Lord;", 2]
+    - ["lord;", 2]
     - ["until", 3]
     - ["when?", 4]
     - ["And", 5]
@@ -265,7 +266,7 @@
     - ["And", 1]
     - ["let", 2]
     - ["the brilliance", 3, [4, splendor, "λαμπρότης"]]
-    - ["of [the] Lord", 5]
+    - ["of [the] lord", 5]
     - ["our", 7]
     - ["God", 6]
     - ["be", {cont: 2}]

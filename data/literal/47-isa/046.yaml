@@ -94,8 +94,9 @@
   status: draft
   literal:
     - ["To what", 1]
+    - ["did you make", [3, make-like, "ὁμοιόω"]]
     - ["me", 2]
-    - ["you made like?", [3, make-like, "ὁμοιόω"]]
+    - ["like?", {cont: 3}]
     - ["See,", 4]
     - ["use craft,", [5, use-craft, "τεχνάζω"]]
     - ["the [ones] wandering,", 6, 7]
@@ -148,7 +149,7 @@
     - ["cry out", [23, cry-out, "βοάω"]]
     - ["to", [24, to]]
     - ["it,", 25]
-    - ["he/she/it will not hearken at all,", 26, 27, [28, hearken, "εἰσακούω"]]
+    - ["will not hearken at all,", 26, 27, [28, hearken, "εἰσακούω"]]
     - ["from", 29]
     - ["bad", 30]
     - ["he/she/it will not save at all", 31, 32, [33, save, "σῴζω"]]
@@ -174,7 +175,7 @@
     - ["the former", 3, [4, former, "πρότερος"]]
     - ["from", 5]
     - ["the age,", 6, 7]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["I", 9]
     - ["am", 10]
     - ["God", [11, unrendered], 12]
@@ -191,13 +192,13 @@
     - ["formerly", 2]
     - ["the last", 3, 4]
     - ["before", 5]
-    - ["to come to be,", 6]
+    - ["coming to be,", 6]
     - ["and", 7]
     - ["together", 8]
     - ["he/she/it was completed;", [9, complete, "συντελέω"]]
     - ["and", 10]
     - ["I said,", 11]
-    - ["Every", [12, every]]
+    - ["All", 12]
     - ["my", 13]
     - ["counsel", [14, absorbed], 15]
     - ["will stand,", [16, stand, "ἵστημι"]]
@@ -205,7 +206,7 @@
     - ["all", 18]
     - ["as many as", 19]
     - ["I have planned", [20, plan, "βουλεύω"]]
-    - ["I will make;", 21]
+    - ["I will do;", [21, do]]
 
 - verse: 11
   status: draft
@@ -241,7 +242,7 @@
     - ["me,", 2]
     - ["the [ones] having lost", 3, [4, lose, "ἀπόλλυμι"]]
     - ["the heart,", 5, 6]
-    - ["the far off", 7, 8]
+    - ["the [ones] far off", 7, 8]
     - ["from", 9]
     - ["the righteousness.", 10, 11]
 

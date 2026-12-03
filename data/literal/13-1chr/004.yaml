@@ -500,14 +500,15 @@
   literal:
     - ["To Semeei", [1, unrendered], [2, name, "Σεμεεί"]]
     - ["[were]"]
-    - ["sons", 3]
     - ["sixteen", [4, sixteen, "ἑκκαίδεκα"]]
+    - ["sons", 3]
     - ["and", 5]
     - ["three", 7]
     - ["daughters;", 6]
     - ["and", 8]
     - ["to their", 11]
     - ["brothers", [9, absorbed], 10]
+    - ["[there]"]
     - ["were not", 12, 13]
     - ["many", 15]
     - ["sons;", 14]
@@ -584,8 +585,8 @@
     - ["Thokka", [8, name, "Θόκκα"]]
     - ["and", 9]
     - ["Aisar,", [10, name, "Αἰσάρ"]]
-    - ["cities", 11]
-    - ["five.", 12]
+    - ["five", 12]
+    - ["cities.", 11]
 
 - verse: 33
   status: draft
@@ -595,7 +596,7 @@
     - ["their", 4]
     - ["homesteads", [3, homestead, "ἔπαυλις"]]
     - ["round about", 5]
-    - ["of these", 8]
+    - ["these", 8]
     - ["cities", [6, absorbed], 7]
     - ["until", 9]
     - ["Balat;", [10, name, "Βάλατ"]]

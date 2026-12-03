@@ -88,8 +88,9 @@
   status: draft
   literal:
     - ["The father", 1, 2]
+    - ["swore", [4, swear-in, "ὁρκίζω"]]
     - ["me", 3]
-    - ["swore in", [4, swear-in, "ὁρκίζω"]]
+    - ["in", {cont: 4}]
     - ["saying,", 5]
     - ["In", 6]
     - ["the tomb", 7, 8]
@@ -100,8 +101,8 @@
     - ["land", [13, land]]
     - ["of Chanaan,", 14]
     - ["there", 15]
-    - ["me", 16]
-    - ["you will bury.", [17, bury, "θάπτω"]]
+    - ["you will bury", [17, bury, "θάπτω"]]
+    - ["me.", 16]
     - ["Therefore", 19]
     - ["now", 18]
     - ["having gone up", 20]
@@ -140,7 +141,7 @@
     - ["the servants", 13, [14, servant, "παῖς"]]
     - ["of Pharao", 15]
     - ["and", 16]
-    - ["the older", 17, 18]
+    - ["the elders", 17, [18, elder]]
     - ["of his", 21]
     - ["house", [19, absorbed], 20]
     - ["went up together", [9, go-up-together, "συναναβαίνω"]]
@@ -148,7 +149,7 @@
     - ["him,", 11]
     - ["and", 22]
     - ["all", 23]
-    - ["the older", 24, 25]
+    - ["the elders", 24, [25, elder]]
     - ["of the land", 26, [27, land]]
     - ["of Aigyptos,", 28]
 
@@ -210,7 +211,7 @@
     - ["Iordanes,", [9, unrendered], 10]
     - ["and", 11]
     - ["they bewailed", [12, bewail, "κόπτω"]]
-    - ["him", 13]
+    - ["him/it", 13]
     - ["great", 15]
     - ["and", 16]
     - ["strong", 17]
@@ -261,8 +262,8 @@
     - ["And", 1]
     - ["his", 7]
     - ["sons", [5, absorbed], 6]
-    - ["made", 2]
-    - ["to him", 3]
+    - ["did", [2, do]]
+    - ["to him/it", 3]
     - ["so,", 4]
     - ["and", 8]
     - ["buried", 9]
@@ -357,8 +358,8 @@
     - ["father", [6, absorbed], 7]
     - ["swore in", [9, swear-in, "ὁρκίζω"]]
     - ["before", 10]
-    - ["his", [11, infinitive], 13]
-    - ["expiring", [12, expire, "τελευτάω"]]
+    - ["his", 13]
+    - ["expiring", [11, infinitive], [12, expire, "τελευτάω"]]
     - ["saying", 14]
 
 - verse: 17
@@ -486,9 +487,9 @@
     - ["and", 18]
     - ["Ioseph", 20]
     - ["lived", 19]
-    - ["years", 21]
     - ["one hundred", 22]
-    - ["ten.", 23]
+    - ["ten", 23]
+    - ["years.", 21]
 
 - verse: 23
   status: draft

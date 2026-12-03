@@ -10,9 +10,10 @@
     - ["Song", [1, song, "ᾠδή"]]
     - ["of the steps.", 2, 3]
     - ["Happy", 4]
+    - ["[are]"]
     - ["all", 5]
     - ["the [ones] fearing", 6, 7]
-    - ["the Lord,", 8, 9]
+    - ["the lord,", 8, 9]
     - ["the [ones] going", 10, 11]
     - ["in", 12]
     - ["his", 15]
@@ -29,8 +30,8 @@
     - ["happy", 7]
     - ["and", 9]
     - ["finely", 10]
-    - ["to you", 11]
-    - ["he/she/it will be.", 12]
+    - ["he/she/it will be", 12]
+    - ["to you.", 11]
 
 - verse: 3
   status: draft
@@ -50,7 +51,7 @@
     - ["newly planted", [17, newly-planted, "νεόφυτος"]]
     - ["of olives", 18]
     - ["round about", 19]
-    - ["of your", 22]
+    - ["your", 22]
     - ["table.", [20, absorbed], 21]
 
 - verse: 4
@@ -60,7 +61,7 @@
     - ["so", 2]
     - ["the human", 4, 5]
     - ["fearing", [6, attributive], 7]
-    - ["the Lord", 8, 9]
+    - ["the lord", 8, 9]
     - ["will be blessed.", [3, bless, "εὐλογέω"]]
 
 - verse: 5
@@ -68,7 +69,7 @@
   literal:
     - ["May", [1, bless, "εὐλογέω"]]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["bless", {cont: 1}]
     - ["you", 2]
     - ["out of", 4]

@@ -276,17 +276,9 @@ first place that applies, then regenerate:
    - `inf-subject-by-rule`: the one pronoun after a transitive articular
      infinitive taken as its subject ("in her bearing"); if it is the object,
      pin or override.
-   - `kyrios-check`: every κύριος is "Lord", capital or lower case (Swete's
-     lower case with the article still means God: τῷ κυρίῳ, ὁ κύριος; README
-     "κύριος"). The warning marks the forms a human lord is likely in
-     (lower case without the article, vocative, plural, a possessor after
-     it: κύριός μου, τοῦ κυρίου αὐτοῦ). Read each: if God is meant, leave
-     it; if the referent is a human being (a master, owner, husband, "lord"
-     said to a man), add a word override with `sense: master` and a `why`. Also
-     read every other κύριος in narrative about masters and servants: a
-     human lord with the article and no possessor (ὁ κύριος εἰς τὸν οἶκον,
-     Gen 39:16) is not flagged. Never override κύριος to `english: "Lord"`
-     or `english: "lord"`.
+   - κύριος needs no review and no data: it is always "lord", God or a
+     human lord (owner, 2026-12-02, #130; README "κύριος"). Never override
+     its sense or its English to tell them apart.
 
 Never edit `data/literal/NN-<id>/*.yaml` (generated), the hand files in
 `data/translation/`, or the code in `src/gsb/`.
@@ -310,7 +302,7 @@ Never edit `data/literal/NN-<id>/*.yaml` (generated), the hand files in
 
 **Done by rule now (third fix round): do not add overrides for these.**
 γῆ before a country's name is "land" (γῆ Αἰγύπτου "land of Egypt");
-"the Lord our/my/their God" (Κύριος ὁ θεὸς ἡμῶν) and "the Lord God of
+"the lord our/my/their God" (Κύριος ὁ θεὸς ἡμῶν) and "the lord God of
 Israel"; a verbless τί/τίνος question gets "[is]"/"[are]" (Τί τοῦτο; "What
 [is] this?"), so never add another; the intensive αὐτός beside or with a
 first/second person ("you yourselves", ὑμῖν αὐτοῖς "to you yourselves") and
@@ -363,9 +355,8 @@ Deuteronomy; from a look-ahead at Lev 1 and Deut 6):
   offering" (by rule; a future only with nothing after). A form read as an
   accusative plural after it (θυσίας) may need `tag: "N-GSF"`. An anarthrous
   adjective (ἅγιόν ἐστιν) is not covered.
-- Lower-case τῷ κυρίῳ in the formula ὀσμὴ εὐωδίας τῷ κυρίῳ is "to the Lord"
-  by rule (README "κύριος"); no override. Only a human κύριος needs data
-  (sense `master`).
+- τῷ κυρίῳ in the formula ὀσμὴ εὐωδίας τῷ κυρίῳ is "to the lord" by rule
+  (README "κύριος"), as is every κύριος; no override.
 - The future as command ("you will not ...") is rendered as a future, as the
   Greek has it; οὐ before a form that could be imperative is read as the
   indicative (a form row with both readings is needed, imperative first).

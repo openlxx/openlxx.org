@@ -28,7 +28,7 @@
   literal:
     - ["since", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["turned back", 2]
     - ["the insolence", 4, 5]
     - ["of Iakob", 6]
@@ -161,8 +161,9 @@
     - ["fleeing", [11, flee, "φεύγω"]]
     - ["did not stand,", 12, 13]
     - ["and", 14]
-    - ["the [one] gazing", 17, [18, gaze, "ἐπιβλέπω"]]
-    - ["was not.", 15, 16]
+    - ["[there]"]
+    - ["was not", 15, 16]
+    - ["the [one] gazing.", 17, [18, gaze, "ἐπιβλέπω"]]
 
 - verse: 9
   status: draft
@@ -172,6 +173,7 @@
     - ["they were plundering", [4, plunder, "διαρπάζω"]]
     - ["the gold,", 5, 6]
     - ["and", 7]
+    - ["[there]"]
     - ["was not", 8, 9]
     - ["boundary", 10]
     - ["of her/its", 13]
@@ -179,8 +181,8 @@
     - ["he/she/it has been made heavy", [14, make-heavy, "βαρύνω"]]
     - ["upon", 15]
     - ["all", 16]
-    - ["desirable", [18, attributive], [19, desirable, "ἐπιθυμητός"]]
-    - ["her/its", 20]
+    - ["her/its", [18, attributive], 20]
+    - ["desirable", [19, desirable, "ἐπιθυμητός"]]
     - ["gears.", 17]
 
 - verse: 10
@@ -223,8 +225,8 @@
     - ["Where", 14]
     - ["did", 15]
     - ["lion", 16]
-    - ["go", [17, infinitive], {cont: 15}]
-    - ["to go in", 18]
+    - ["go", {cont: 15}]
+    - ["to go in", [17, infinitive], 18]
     - ["there", 19]
     - ["whelp", [20, whelp, "σκύμνος"]]
     - ["of lion,", 21]
@@ -261,7 +263,7 @@
     - ["I", 2]
     - ["upon", 3]
     - ["you,", 4]
-    - ["[the] Lord Almighty", 6, 7]
+    - ["[the] lord Almighty", 6, 7]
     - ["says,", 5]
     - ["and", 8]
     - ["I will kindle", [9, kindle, "ἐκκαίω"]]
@@ -284,4 +286,4 @@
     - ["your", 35]
     - ["works", [33, absorbed], 34]
     - ["will not be heard at all", 29, 30, 31]
-    - ["no longer.", 32]
+    - ["any longer.", [32, any-longer]]

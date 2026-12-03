@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -19,7 +19,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["law", [2, absorbed], 3]
+    - ["[is]"]
+    - ["the law", 2, 3]
     - ["of the leper,", 4, 5]
     - ["on which", 6]
     - ["ever", 7]
@@ -37,7 +38,7 @@
     - ["the priest", 3, 4]
     - ["will go forth", 2]
     - ["outside", 5]
-    - ["of the encampment,", 6, 7]
+    - ["the encampment,", 6, 7]
     - ["and", 8]
     - ["the priest", 10, 11]
     - ["will see,", 9]
@@ -167,7 +168,7 @@
     - ["and", 28]
     - ["he/she/it will pass time", [29, pass-time, "διατρίβω"]]
     - ["outside", 30]
-    - ["of his", 33]
+    - ["his", 33]
     - ["house", [31, absorbed], 32]
     - ["seven", 34]
     - ["days.", 35]
@@ -215,12 +216,12 @@
     - ["he/she/it will take", 6]
     - ["two", 7]
     - ["yearling", [9, yearling, "ἐνιαύσιος"]]
-    - ["lambs", [8, lamb, "ἀμνός"]]
-    - ["unblemished,", 10]
+    - ["unblemished", 10]
+    - ["lambs,", [8, lamb, "ἀμνός"]]
     - ["and", 11]
     - ["yearling", [13, yearling, "ἐνιαύσιος"]]
-    - ["sheep", 12]
-    - ["unblemished,", [14, unblemished, "ἄμωμος"]]
+    - ["unblemished", [14, unblemished, "ἄμωμος"]]
+    - ["sheep,", 12]
     - ["and", 15]
     - ["three", 16]
     - ["tenths", [17, tenth, "δέκατος"]]
@@ -248,7 +249,7 @@
     - ["these", 12]
     - ["in front of", 13]
     - ["[the]"]
-    - ["Lord,", 14]
+    - ["lord,", 14]
     - ["upon", 15]
     - ["the door", 16, 17]
     - ["of the tent", 18, 19]
@@ -277,7 +278,7 @@
     - ["set-apart portion", [22, set-apart-portion, "ἀφόρισμα"]]
     - ["in front of", 23]
     - ["[the]"]
-    - ["Lord.", 24]
+    - ["lord.", 24]
 
 - verse: 13
   status: draft
@@ -370,7 +371,7 @@
     - ["with the finger", 20, 21]
     - ["in front of", 22]
     - ["[the]"]
-    - ["Lord.", 23]
+    - ["lord.", 23]
 
 - verse: 17
   status: draft
@@ -424,7 +425,7 @@
     - ["him", 22]
     - ["in front of", 25]
     - ["[the]"]
-    - ["Lord.", 26]
+    - ["lord.", 26]
 
 - verse: 19
   status: draft
@@ -464,7 +465,7 @@
     - ["the altar", 11, 12]
     - ["facing", 13]
     - ["[the]"]
-    - ["Lord;", 14]
+    - ["lord;", 14]
     - ["and", 15]
     - ["the priest", 19, 20]
     - ["will appease", [16, appease, "ἐξιλάσκομαι"]]
@@ -482,7 +483,7 @@
     - ["hand", [4, absorbed], 5]
     - ["be poor", [3, be-poor, "πένομαι"]]
     - ["and", 7]
-    - ["do not find,", 8, [9, find, "εὑρίσκω"]]
+    - ["does not find,", 8, [9, find, "εὑρίσκω"]]
     - ["he/she/it will take", 10]
     - ["one", 12]
     - ["lamb", [11, lamb, "ἀμνός"]]
@@ -551,7 +552,7 @@
     - ["of the witness,", 20, 21]
     - ["in front of", 22]
     - ["[the]"]
-    - ["Lord.", 23]
+    - ["lord.", 23]
 
 - verse: 24
   status: draft
@@ -571,7 +572,7 @@
     - ["laid-on portion", [16, laid-on-portion, "ἐπίθεμα"]]
     - ["in front of", 17]
     - ["[the]"]
-    - ["Lord.", 18]
+    - ["lord.", 18]
 
 - verse: 25
   status: draft
@@ -634,7 +635,7 @@
     - ["seven times", 19]
     - ["in front of", 20]
     - ["[the]"]
-    - ["Lord;", 21]
+    - ["lord;", 21]
 
 - verse: 28
   status: draft
@@ -691,7 +692,7 @@
     - ["him", 23]
     - ["in front of", 26]
     - ["[the]"]
-    - ["Lord.", 27]
+    - ["lord.", 27]
 
 - verse: 30
   status: draft
@@ -728,7 +729,7 @@
     - ["the [one] being cleansed", 18, [19, cleanse, "καθαρίζω"]]
     - ["in front of", 20]
     - ["[the]"]
-    - ["Lord.", 21]
+    - ["lord.", 21]
 
 - verse: 32
   status: draft
@@ -754,7 +755,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -851,7 +852,7 @@
     - ["their", 15]
     - ["aspect", [13, absorbed], 14]
     - ["lower", [16, low, "ταπεινός"]]
-    - ["of the walls;", 17, [18, wall, "τοῖχος"]]
+    - ["than the walls;", 17, [18, wall, "τοῖχος"]]
 
 - verse: 38
   status: draft
@@ -906,7 +907,7 @@
     - ["them", 14]
     - ["out", {cont: 13}]
     - ["outside", 15]
-    - ["of the city", 16, 17]
+    - ["the city", 16, 17]
     - ["into", 18]
     - ["unclean", 20]
     - ["place.", 19]
@@ -923,7 +924,7 @@
     - ["will pour out", [8, pour-out, "ἐκχέω"]]
     - ["the dust", 9, 10]
     - ["outside", 11]
-    - ["of the city", 12, 13]
+    - ["the city", 12, 13]
     - ["into", 14]
     - ["unclean", 16]
     - ["place.", 15]
@@ -965,8 +966,8 @@
     - ["the stones", 14, 15]
     - ["and", 16]
     - ["after", [17, after]]
-    - ["the house's", [18, infinitive], 20, 21]
-    - ["being scraped", [19, scrape, "ἀποξύω"]]
+    - ["the house's", 20, 21]
+    - ["being scraped", [18, infinitive], [19, scrape, "ἀποξύω"]]
     - ["and", 22]
     - ["after", [23, after]]
     - ["being plastered,", [24, infinitive], [25, plaster]]
@@ -1009,7 +1010,7 @@
     - ["the dust", 15, 16]
     - ["they will bring forth", 17]
     - ["outside", 18]
-    - ["of the city", 19, 20]
+    - ["the city", 19, 20]
     - ["into", 21]
     - ["unclean", 23]
     - ["place;", 22]
@@ -1024,10 +1025,10 @@
     - ["all", 7]
     - ["the days", 8, 9]
     - ["which", 10]
-    - ["set apart", [11, set-apart, "ἀφορίζω"]]
     - ["she is", 12]
-    - ["unclean", 13]
+    - ["set apart", [11, set-apart, "ἀφορίζω"]]
     - ["he will be", 14]
+    - ["unclean", 13]
     - ["until", 15]
     - ["evening,", 16]
 
@@ -1078,13 +1079,13 @@
     - ["in", 17]
     - ["the house", 18, 19]
     - ["after", [20, after]]
-    - ["the house's", [21, infinitive], 23, 24]
-    - ["being plastered,", [22, plaster]]
+    - ["the house's", 23, 24]
+    - ["being plastered,", [21, infinitive], [22, plaster]]
     - ["and", 25]
     - ["the priest", 27, 28]
     - ["will cleanse", 26]
     - ["the house,", 29, 30]
-    - ["that", 31]
+    - ["because", [31, because]]
     - ["the stroke", 33, [34, stroke, "ἁφή"]]
     - ["was healed.", 32]
 
@@ -1192,7 +1193,7 @@
     - ["the little bird", 3, [4, little-bird, "ὀρνίθιον"]]
     - ["living", [5, attributive], 6]
     - ["outside", 7]
-    - ["of city", 8]
+    - ["city", 8]
     - ["into", 9]
     - ["the plain,", 10, [11, plain, "πεδίον"]]
     - ["and", 12]
@@ -1207,7 +1208,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["law", [2, absorbed], 3]
+    - ["[is]"]
+    - ["the law", 2, 3]
     - ["according to", 4]
     - ["every", [5, every]]
     - ["stroke", [6, stroke, "ἁφή"]]
@@ -1247,5 +1249,6 @@
     - ["day", 9]
     - ["he/she/it will be cleansed;", [10, cleanse, "καθαρίζω"]]
     - ["this", 11]
-    - ["law", [12, absorbed], 13]
+    - ["[is]"]
+    - ["the law", 12, 13]
     - ["of the leprosy.", 14, 15]

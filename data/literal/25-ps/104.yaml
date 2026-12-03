@@ -9,7 +9,7 @@
   literal:
     - ["Hallelouia.", 1]
     - ["Acknowledge", 2]
-    - ["the Lord", 3, 4]
+    - ["the lord", 3, 4]
     - ["and", 5]
     - ["call upon", 6]
     - ["his", 9]
@@ -44,14 +44,14 @@
     - ["let", [8, gladden, "εὐφραίνω"]]
     - ["heart", 9]
     - ["of seeking", 10]
-    - ["the Lord", 11, 12]
+    - ["the lord", 11, 12]
     - ["be gladdened.", {cont: 8}]
 
 - verse: 4
   status: draft
   literal:
     - ["Seek", [1, seek, "ζητέω"]]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["and", 4]
     - ["be strong,", [5, be-strong, "κραταιόω"]]
     - ["seek", [6, seek, "ζητέω"]]
@@ -92,7 +92,7 @@
   literal:
     - ["He", 1]
     - ["[is]"]
-    - ["the Lord our God;", 2, 3, 4, 5]
+    - ["the lord our God;", 2, 3, 4, 5]
     - ["in", 6]
     - ["all", 7]
     - ["the earth", 8, 9]
@@ -156,8 +156,8 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["their", [2, infinitive], 4]
-    - ["being", 3]
+    - ["their", 4]
+    - ["being", [2, infinitive], 3]
     - ["to number", 5]
     - ["brief,", [6, brief, "βραχύς"]]
     - ["very few", [7, very-few, "ὀλιγοστός"]]
@@ -248,11 +248,11 @@
   status: draft
   literal:
     - ["up to", 1]
-    - ["of his", [2, infinitive], 6]
+    - ["his", 6]
     - ["word's", [4, absorbed], 5]
-    - ["coming,", 3]
+    - ["coming,", [2, infinitive], 3]
     - ["the oracle", 7, [8, oracle, "λόγιον"]]
-    - ["of the Lord", 9, 10]
+    - ["of the lord", 9, 10]
     - ["refined", [11, refine, "πυρόω"]]
     - ["him.", 12]
 
@@ -267,15 +267,17 @@
     - ["ruler", 6]
     - ["of peoples,", 7]
     - ["and", 8]
-    - ["let go", [9, let-go]]
-    - ["him;", 10]
+    - ["let", [9, let-go]]
+    - ["him", 10]
+    - ["go;", {cont: 9}]
 
 - verse: 21
   status: draft
   literal:
     - ["he/she/it installed", 1]
     - ["him", 2]
-    - ["lord", [3, master]]
+    - ["[the]"]
+    - ["lord", 3]
     - ["of his", 6]
     - ["house", [4, absorbed], 5]
     - ["and", 7]
@@ -321,8 +323,9 @@
     - ["people", [3, absorbed], 4]
     - ["exceedingly,", 6]
     - ["and", 7]
-    - ["made strong", [8, make-strong, "κραταιόω"]]
+    - ["made", [8, make-strong, "κραταιόω"]]
     - ["him", 9]
+    - ["strong", {cont: 8}]
     - ["beyond", 10]
     - ["his/its", 13]
     - ["enemies.", [11, absorbed], 12]
@@ -334,10 +337,10 @@
     - ["he/she/it turned about", [2, turn-about, "μεταστρέφω"]]
     - ["their", 5]
     - ["heart", [3, absorbed], 4]
-    - ["of hating", [6, infinitive], [7, hate, "μισέω"]]
+    - ["to hate", [6, infinitive], [7, hate, "μισέω"]]
     - ["his/its", 10]
     - ["people,", [8, absorbed], 9]
-    - ["of dealing deceitfully with", [11, infinitive], [12, deal-deceitfully, "δολιόω"]]
+    - ["to deal deceitfully with", [11, infinitive], [12, deal-deceitfully, "δολιόω"]]
     - ["in", 13]
     - ["his/its", 16]
     - ["bondmen.", [14, absorbed], [15, bondman, "δοῦλος"]]
@@ -459,6 +462,7 @@
     - ["grasshopper", [6, grasshopper, "βροῦχος"]]
     - ["came", 3]
     - ["of which", 7]
+    - ["[there]"]
     - ["was not", 8, 9]
     - ["number,", 10]
 
@@ -489,7 +493,7 @@
     - ["their", 8]
     - ["land,", [6, absorbed], [7, land]]
     - ["firstfruit", 9]
-    - ["of every", [10, every]]
+    - ["of all", 10]
     - ["their", 12]
     - ["pain.", 11]
 
@@ -536,7 +540,7 @@
     - ["to them,", 5]
     - ["and", 6]
     - ["fire", 7]
-    - ["of illuminating", [8, infinitive], 9]
+    - ["to illuminate", [8, infinitive], 9]
     - ["to them", 10]
     - ["the night;", 11, 12]
 
@@ -550,8 +554,9 @@
     - ["and", 5]
     - ["bread", 6]
     - ["of heaven", 7]
-    - ["he/she/it filled full", 8]
-    - ["them.", 9]
+    - ["he/she/it filled", 8]
+    - ["them", 9]
+    - ["full.", {cont: 8}]
 
 - verse: 41
   status: draft

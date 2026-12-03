@@ -48,6 +48,7 @@
     - ["firstborn", 2]
     - ["of me,", 3]
     - ["you", 4]
+    - ["[are]"]
     - ["my", 6]
     - ["strength", 5]
     - ["and", 7]
@@ -127,6 +128,7 @@
   status: draft
   literal:
     - ["Cursed", 1]
+    - ["[is]"]
     - ["their", 4]
     - ["fury", [2, absorbed], 3]
     - ["because", [5, because]]
@@ -158,6 +160,7 @@
     - ["laud;", {cont: 3}]
     - ["your", 9]
     - ["hands", [7, absorbed], 8]
+    - ["[are]"]
     - ["upon", 10]
     - ["back", [11, back, "νῶτος"]]
     - ["of your", 14]
@@ -205,8 +208,8 @@
     - ["until", 12]
     - ["ever", 13]
     - ["the [things] lying in store", 15, [16, lie-in-store, "ἀπόκειμαι"]]
-    - ["come", 14]
-    - ["to him,", 17]
+    - ["to him", 17]
+    - ["come,", 14]
     - ["and", 18]
     - ["he", 19]
     - ["[is]"]
@@ -338,14 +341,14 @@
     - ["the horseman", 15, [16, horseman, "ἱππεύς"]]
     - ["will fall", 14]
     - ["into", 17]
-    - ["the behind,", 18, 19]
+    - ["the [things] behind,", 18, 19]
 
 - verse: 18
   status: draft
   literal:
     - ["the safety", 1, 2]
     - ["waiting for", [3, wait-for, "περιμένω"]]
-    - ["of [the] Lord.", 4]
+    - ["of [the] lord.", 4]
 
 - verse: 19
   status: draft
@@ -411,7 +414,7 @@
     - ["deliberating", [3, deliberate, "διαβουλεύομαι"]]
     - ["they were reviling,", [4, revile, "λοιδορέω"]]
     - ["and", 5]
-    - ["lords", [8, master]]
+    - ["lords", 8]
     - ["of arrows", [9, arrow, "τόξευμα"]]
     - ["were pressing hard", [6, press-hard, "ἐνέχω"]]
     - ["upon him;", 7]
@@ -447,10 +450,10 @@
     - ["of your", 5]
     - ["father.", [3, absorbed], 4]
     - ["And", 6]
-    - ["my", [9, unrendered], [11, attributive], 12]
-    - ["God", 10]
+    - ["my", 12]
+    - ["God", [9, absorbed], 10]
     - ["helped", 7]
-    - ["you,", 8]
+    - ["you,", 8, [11, absorbed]]
     - ["and", 13]
     - ["blessed", 14]
     - ["you", 15]

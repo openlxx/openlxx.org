@@ -108,7 +108,7 @@
     - ["to speak", 16]
     - ["to", [17, to]]
     - ["[the]"]
-    - ["Lord", 18]
+    - ["lord", 18]
     - ["deception,", [19, deception, "πλάνησις"]]
     - ["of scattering", [20, infinitive], [21, scatter, "διασπείρω"]]
     - ["hungering", [23, hunger, "πεινάω"]]
@@ -276,10 +276,10 @@
   status: draft
   literal:
     - ["And", 1]
+    - ["decision", 6]
     - ["will repose", [2, repose, "ἀναπαύω"]]
     - ["in", 3]
-    - ["the wilderness", 4, 5]
-    - ["decision,", 6]
+    - ["the wilderness,", 4, 5]
     - ["and", 7]
     - ["righteousness", 8]
     - ["in", 9]
@@ -347,7 +347,7 @@
   literal:
     - ["Happy", 1]
     - ["[are]"]
-    - ["the [ones] sowing", [2, attributive], [3, sow, "σπείρω"]]
+    - ["the [ones] sowing", 2, [3, sow, "σπείρω"]]
     - ["upon", 4]
     - ["every", [5, every]]
     - ["water,", 6]

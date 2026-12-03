@@ -55,7 +55,7 @@
     - ["and", 15]
     - ["from", 16]
     - ["Esthaol", [17, name, "Ἐσθαόλ"]]
-    - ["of surveying", [18, infinitive], [19, survey, "κατασκέπτομαι"]]
+    - ["to survey", [18, infinitive], [19, survey, "κατασκέπτομαι"]]
     - ["the land", 20, [21, land]]
     - ["and", 22]
     - ["to trace", [23, trace-out, "ἐξιχνιάζω"]]
@@ -85,6 +85,7 @@
   status: draft
   literal:
     - ["they", 1]
+    - ["[were]"]
     - ["in", 2]
     - ["house", 3]
     - ["of Michaias.", [4, name, "Μιχαίας"]]
@@ -106,9 +107,9 @@
     - ["here?", 23]
     - ["And", 24]
     - ["what", 25]
-    - ["do", 27]
+    - ["do", [27, do]]
     - ["you", 26]
-    - ["make", {cont: 27}]
+    - ["do", {cont: 27}]
     - ["in", 28]
     - ["this", 31]
     - ["place?", [29, absorbed], 30]
@@ -129,7 +130,7 @@
     - ["and", 6]
     - ["so", 7]
     - ["Michaias", [10, name, "Μιχαίας"]]
-    - ["made", 8]
+    - ["did", [8, do]]
     - ["to me", 9]
     - ["and", 11]
     - ["hired", 12]
@@ -175,7 +176,7 @@
     - ["peace;", 8]
     - ["in sight of", 9]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["[is]"]
     - ["your", 13]
     - ["way", [11, absorbed], 12]
@@ -306,6 +307,7 @@
     - ["hand,", 20]
     - ["place", 22]
     - ["where", 23]
+    - ["[there]"]
     - ["is not", 24, 25]
     - ["there", 26]
     - ["deficiency", 27]
@@ -409,7 +411,7 @@
     - ["know", 34]
     - ["which", 35]
     - ["one", 36]
-    - ["you will make.", 37]
+    - ["you will do.", [37, do]]
 
 - verse: 15
   status: draft
@@ -487,9 +489,9 @@
     - ["to", [26, to]]
     - ["them,", 27]
     - ["What", 30]
-    - ["do", 32]
+    - ["do", [32, do]]
     - ["you", 31]
-    - ["make?", {cont: 32}]
+    - ["do?", {cont: 32}]
 
 - verse: 19
   status: draft
@@ -692,8 +694,8 @@
     - ["Michaias", [11, name, "Μιχαίας"]]
     - ["saw", 10]
     - ["that", 12]
-    - ["mightier", [13, mighty, "δυνατός"]]
     - ["they are", 14]
+    - ["mightier", [13, mighty, "δυνατός"]]
     - ["beyond", 15]
     - ["him,", 16]
     - ["and", 17]
@@ -744,8 +746,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the [one] delivering", 4, 5]
-    - ["was not,", 2, 3]
+    - ["[there]"]
+    - ["was not", 2, 3]
+    - ["the [one] delivering,", 4, 5]
     - ["because", [6, because]]
     - ["far off", 7]
     - ["he/she/it is", 8]

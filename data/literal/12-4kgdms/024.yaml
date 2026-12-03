@@ -53,10 +53,10 @@
     - ["in", 24]
     - ["the land", 25, [26, land]]
     - ["of Ioudas,", 27]
-    - ["of making strong", [28, infinitive], [29, make-strong, "κατισχύω"]]
+    - ["to make strong", [28, infinitive], [29, make-strong, "κατισχύω"]]
     - ["according to", 30]
     - ["the word", 31, 32]
-    - ["of [the] Lord", 33]
+    - ["of [the] lord", 33]
     - ["which", 34]
     - ["he/she/it spoke", 35]
     - ["in", 36]
@@ -71,7 +71,7 @@
     - ["Except", 1]
     - ["upon", 2]
     - ["the fury", 3, 4]
-    - ["of [the] Lord", 5]
+    - ["of [the] lord", 5]
     - ["he/she/it was", 6]
     - ["in", 7]
     - ["Ioudas", [8, unrendered], 9]
@@ -85,15 +85,15 @@
     - ["according to", 18]
     - ["all", 19]
     - ["as many as", 20]
-    - ["he/she/it made.", 21]
+    - ["he/she/it did.", [21, do]]
 
 - verse: 4
   status: draft
   literal:
     - ["And", 1]
     - ["even", 2]
-    - ["blood", 3]
     - ["innocent", 4]
+    - ["blood", 3]
     - ["he/she/it poured out", 5]
     - ["and", 6]
     - ["filled", [7, fill, "πίμπλημι"]]
@@ -102,7 +102,7 @@
     - ["blood;", 10]
     - ["and", 12]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["did not want", 13, 14]
     - ["to be propitiated.", [16, propitiate, "ἱλάσκομαι"]]
 
@@ -116,7 +116,7 @@
     - ["and", 7]
     - ["all", 8]
     - ["as many as", 9]
-    - ["he/she/it made,", 10]
+    - ["he/she/it did,", [10, do]]
     - ["[are]"]
     - ["not", 11]
     - ["behold", [12, behold]]
@@ -185,8 +185,8 @@
     - ["Ioakeim", [6, name, "Ἰωακείμ"]]
     - ["[was]"]
     - ["in", 7]
-    - ["his", [8, infinitive], 10]
-    - ["reigning,", 9]
+    - ["his", 10]
+    - ["reigning,", [8, infinitive], 9]
     - ["and", 11]
     - ["three months", 12]
     - ["he/she/it reigned", 13]
@@ -207,17 +207,17 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in", 5]
     - ["eyes", 6]
-    - ["of [the] Lord", 7]
+    - ["of [the] lord", 7]
     - ["according to", 8]
     - ["all", 9]
     - ["as many as", 10]
     - ["his", 14]
     - ["father", [12, absorbed], 13]
-    - ["made.", 11]
+    - ["did.", [11, do]]
 
 - verse: 10
   status: draft
@@ -284,8 +284,8 @@
     - ["took", 27]
     - ["him", 28]
     - ["in", 31]
-    - ["year", 32]
     - ["eighth", [33, eighth, "ὄγδοος"]]
+    - ["year", 32]
     - ["of his/its", 36]
     - ["kingdom.", [34, absorbed], 35]
 
@@ -298,7 +298,7 @@
     - ["all", 4]
     - ["the treasures", 5, 6]
     - ["of house", 7]
-    - ["of [the] Lord", 8]
+    - ["of [the] lord", 8]
     - ["and", 9]
     - ["the treasures", 10, 11]
     - ["of house", 12]
@@ -315,10 +315,10 @@
     - ["made", 23]
     - ["in", 27]
     - ["the temple", 28, 29]
-    - ["of [the] Lord", 30]
+    - ["of [the] lord", 30]
     - ["according to", 31]
     - ["the utterance", 32, 33]
-    - ["of [the] Lord.", 34]
+    - ["of [the] lord.", 34]
 
 - verse: 14
   status: draft
@@ -429,8 +429,8 @@
     - ["Sedekias", [6, name, "Σεδεκίας"]]
     - ["[was]"]
     - ["in", 7]
-    - ["his/its", [8, infinitive], 10]
-    - ["reigning,", 9]
+    - ["his/its", 10]
+    - ["reigning,", [8, infinitive], 9]
     - ["and", 11]
     - ["eleven", 12]
     - ["years", 13]
@@ -450,24 +450,24 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in sight of", 5]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["according to", 7]
     - ["all", 8]
     - ["as many as", 9]
     - ["Ioakeim", [11, name, "Ἰωακείμ"]]
-    - ["made.", 10]
+    - ["did.", [10, do]]
 
 - verse: 20
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["upon", 2]
     - ["the fury", 3, 4]
-    - ["of [the] Lord", 5]
+    - ["of [the] lord", 5]
     - ["he/she/it was", 6]
     - ["upon", 7]
     - ["Ierousalem", [8, name, "Ἰερουσαλήμ"]]

@@ -10,8 +10,8 @@
     - ["Psalm", [1, psalm, "ψαλμός"]]
     - ["to Dauid,", [2, unrendered], 3]
     - ["in", 4]
-    - ["his", [5, infinitive], 7]
-    - ["being", 6]
+    - ["his", 7]
+    - ["being", [5, infinitive], 6]
     - ["in", 8]
     - ["the wilderness", 9, 10]
     - ["of Idoumaia.", [11, unrendered], 12]
@@ -37,9 +37,9 @@
     - ["wilderness", 21]
     - ["and", 22]
     - ["untrodden", [23, untrodden, "ἄβατος"]]
-    - ["earth", 20]
     - ["and", 24]
-    - ["waterless,", [25, waterless, "ἄνυδρος"]]
+    - ["waterless", [25, waterless, "ἄνυδρος"]]
+    - ["earth,", 20]
 
 - verse: 3
   status: draft
@@ -152,8 +152,7 @@
   literal:
     - ["But", 2]
     - ["they", 1]
-    - ["into", 3]
-    - ["in vain", 4]
+    - ["in vain", [3, in-vain-phrase], 4]
     - ["sought", 5]
     - ["my", 8]
     - ["soul,", [6, absorbed], 7]

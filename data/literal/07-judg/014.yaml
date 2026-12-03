@@ -72,7 +72,7 @@
     - ["my", 23]
     - ["people", [21, absorbed], 22]
     - ["woman,", 24]
-    - ["that", 25]
+    - ["because", [25, because]]
     - ["you", 26]
     - ["go", [27, go, "πορεύομαι"]]
     - ["to take", 28]
@@ -89,7 +89,7 @@
     - ["This", 42]
     - ["take", 43]
     - ["to me,", 44]
-    - ["that", 45]
+    - ["because", [45, because]]
     - ["this", 46]
     - ["[is]"]
     - ["straight", [47, straight]]
@@ -110,7 +110,7 @@
     - ["that", 11]
     - ["from", [12, from]]
     - ["[the]"]
-    - ["Lord", 13]
+    - ["lord", 13]
     - ["he/she/it is,", 14]
     - ["because", [15, because]]
     - ["vengeance", 16]
@@ -161,7 +161,7 @@
   literal:
     - ["And", 1]
     - ["spirit", 5]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["jumped", 2]
     - ["upon", 3]
     - ["him,", 4]
@@ -185,7 +185,7 @@
     - ["to his", 29]
     - ["mother", [27, absorbed], 28]
     - ["which", 30]
-    - ["he/she/it made.", 31]
+    - ["he/she/it did.", [31, do]]
 
 - verse: 7
   status: draft
@@ -281,7 +281,7 @@
     - ["because", [16, because]]
     - ["so", 17]
     - ["the youths", 19, 20]
-    - ["make.", 18]
+    - ["do.", [18, do]]
 
 - verse: 11
   status: draft
@@ -308,8 +308,8 @@
     - ["said", 2]
     - ["to them,", 3]
     - ["Puzzle", [5, puzzle, "πρόβλημα"]]
-    - ["to you", 6]
-    - ["I put forth;", [7, put-forth, "προβάλλω"]]
+    - ["I put forth", [7, put-forth, "προβάλλω"]]
+    - ["to you;", 6]
     - ["if", [8, if]]
     - ["reporting", 9]
     - ["you report", [10, report, "ἀπαγγέλλω"]]
@@ -363,8 +363,9 @@
     - ["he/she/it said", 2]
     - ["to them,", 3]
     - ["What", 4]
+    - ["did", 6]
     - ["eatable", [5, eatable, "βρωτός"]]
-    - ["went forth", 6]
+    - ["go forth", {cont: 6}]
     - ["out of", 7]
     - ["eating", [8, eat, "βιβρώσκω"]]
     - ["and", 9]
@@ -433,7 +434,7 @@
     - ["and", 13]
     - ["you did not love", 14, 15]
     - ["me,", 16]
-    - ["that", 17]
+    - ["because", [17, because]]
     - ["the puzzle", 18, [19, puzzle, "πρόβλημα"]]
     - ["which", 20]
     - ["you put forth", [21, put-forth, "προβάλλω"]]
@@ -453,8 +454,8 @@
     - ["to my", 41]
     - ["mother", [39, absorbed], 40]
     - ["I have not reported,", 42, [43, report, "ἀπαγγέλλω"]]
-    - ["to you", 44]
-    - ["shall I report?", [45, report, "ἀπαγγέλλω"]]
+    - ["shall I report", [45, report, "ἀπαγγέλλω"]]
+    - ["to you?", 44]
 
 - verse: 17
   status: draft
@@ -500,8 +501,8 @@
     - ["the seventh", 9, [11, attributive], 12]
     - ["day", 10]
     - ["before", 13]
-    - ["the sun's", [14, infinitive], 16, 17]
-    - ["rising,", [15, rise, "ἀνατέλλω"]]
+    - ["the sun's", 16, 17]
+    - ["rising,", [14, infinitive], [15, rise, "ἀνατέλλω"]]
     - ["What", 18]
     - ["[is]"]
     - ["sweeter", [19, sweet, "γλυκύς"]]
@@ -520,8 +521,8 @@
     - ["in", 32]
     - ["my", 35]
     - ["heifer,", [33, absorbed], [34, heifer, "δάμαλις"]]
-    - ["you would not have known", 36, [37, unrendered], [38, know, "γινώσκω"]]
-    - ["my", 41]
+    - ["you would not have known", 36, [38, know, "γινώσκω"]]
+    - ["my", [37, unrendered], 41]
     - ["puzzle.", [39, absorbed], [40, puzzle, "πρόβλημα"]]
 
 - verse: 19
@@ -529,7 +530,7 @@
   literal:
     - ["And", 1]
     - ["spirit", 5]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["jumped", 2]
     - ["upon", 3]
     - ["him,", 4]

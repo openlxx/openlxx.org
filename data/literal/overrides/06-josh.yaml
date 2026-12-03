@@ -39,9 +39,6 @@
 - word: "josh.1.8#17"
   tag: "N-GSF"
   why: "ἡμέρας καὶ νυκτός: genitive of time, \"of day and of night\", not an accusative plural."
-- word: "josh.1.9#11"
-  sense: because
-  why: "ὅτι μετὰ σοῦ Κύριος: the reason for the commands."
 - word: "josh.1.9#18"
   before: "[is]"
   why: "ὅτι μετὰ σοῦ Κύριος ὁ θεός σου: verbless; \"because with you the Lord your God\" does not read."
@@ -51,39 +48,9 @@
 - word: "josh.1.11#3"
   sense: midst
   why: "κατὰ μέσον: the midst of the camp, not \"between\" (that sense is ἀνὰ μέσον's)."
-- word: "josh.1.11#15"
-  sense: because
-  why: "ὅτι ἔτι τρεῖς ἡμέραι: the reason to prepare provisions."
-- verse: "josh.1.14"
-  why: "αἱ γυναῖκες ὑμῶν καὶ τὰ παιδία ὑμῶν καὶ τὰ κτήνη ὑμῶν κατοικείτωσαν: the three members joined by καί are together the subject of \"let reside\"; the rules split \"let\" before the last member only (rule fault: members joined by καί before a third person imperative). πρότεροι τῶν ἀδελφῶν ὑμῶν: sense earlier, \"earlier than your brothers\", not \"former of\"."
-  literal:
-    - ["Let", [12, reside, "κατοικέω"]]
-    - ["your", 3]
-    - ["women", [1, absorbed], 2]
-    - ["and", 4]
-    - ["your", 7]
-    - ["little children", [5, absorbed], 6]
-    - ["and", 8]
-    - ["your", 11]
-    - ["livestock", [9, absorbed], 10]
-    - ["reside", {cont: 12}]
-    - ["in", 13]
-    - ["the land", 14, [15, land]]
-    - ["which", 16]
-    - ["he/she/it gave", 17]
-    - ["to you;", 18]
-    - ["but", 20]
-    - ["you", 19]
-    - ["will go across", [21, go-across, "διαβαίνω"]]
-    - ["well-girded", [22, well-girded, "εὔζωνος"]]
-    - ["earlier", [23, earlier, "πρότερος"]]
-    - ["than your", 26]
-    - ["brothers,", [24, absorbed], 25]
-    - ["all", 27]
-    - ["the [one] having strength,", 28, [29, have-strength, "ἰσχύω"]]
-    - ["and", 30]
-    - ["you will ally", [31, ally, "συμμαχέω"]]
-    - ["with them", 32]
+- word: "josh.1.14#23"
+  sense: earlier
+  why: "πρότεροι: sense earlier here, as the verse was reviewed when pinned."
 - word: "josh.1.15#11"
   sense: just-as
   why: "ὥσπερ καὶ ὑμᾶς: the plain comparison, \"just as also you\"."
@@ -98,8 +65,6 @@
   why: "γυναικὸς πόρνης: πόρνης is in apposition to γυναικός, \"of woman harlot\", not \"of woman of harlot\"."
 - word: "josh.2.1#36"
   sense: rahab
-  english: "Rhaab"
-  before: "[was]"
   why: "ᾗ ὄνομα Ῥαάβ: Rahab of Jericho (the Numbers form row gives Rehob), the name given, not a genitive \"of Rahab\"; \"to whom name Rahab\" needs \"[was]\"."
 - word: "josh.2.2#15"
   sense: land
@@ -110,38 +75,12 @@
 - word: "josh.2.3#25"
   sense: land
   why: "κατασκοπεῦσαι τὴν γῆν: the land, not the earth."
-- verse: "josh.2.8"
-  why: "πρὶν ἢ κοιμηθῆναι αὐτούς: πρὶν ἤ is one conjunction, \"before\" (ἤ sense prin-phrase, as Numbers 11:33), and αὐτούς is the infinitive's subject, a gerund as after πρό, \"before their lying down\"; the rules gave \"before or to lie them down\" (rule fault: no πρὶν ἤ phrase; its infinitive is not treated like πρό's)."
-  literal:
-    - ["And", 1]
-    - ["it came to be", 2]
-    - ["as", 3]
-    - ["the [ones] pursuing", 5, 6]
-    - ["went forth", [4, go-forth, "ἐξέρχομαι"]]
-    - ["behind", 7]
-    - ["them,", 8]
-    - ["and", 9]
-    - ["but", 11]
-    - ["they", 10]
-    - ["before", 12, [13, prin-phrase]]
-    - ["their", 15]
-    - ["lying down,", [14, lie-down, "κοιμάομαι"]]
-    - ["but", 17]
-    - ["this", 16]
-    - ["went up", 18]
-    - ["upon", 19]
-    - ["the housetop", 20, 21]
-    - ["to", [22, to]]
-    - ["them", 23]
 - word: "josh.2.9#11"
   sense: land
   why: "δέδωκεν ὑμῖν Κύριος τὴν γῆν: the land of Canaan, not the earth."
 - word: "josh.2.11#10"
   subject: ""
   why: "οὐκ ἔστη ἔτι πνεῦμα: πνεῦμα is the subject; \"he/she/it did not stand further spirit\" made it an object."
-- word: "josh.2.11#19"
-  sense: because
-  why: "ὅτι Κύριος ὁ θεὸς ὑμῶν: the reason for the fear."
 - word: "josh.2.11#24"
   before: "[is the one]"
   after: "[is]"
@@ -186,30 +125,9 @@
 - word: "josh.2.21#8"
   subject: "it"
   why: "Κατὰ τὸ ῥῆμα ὑμῶν ἔστω: impersonal, \"let it be\"; \"let be\" does not read."
-- verse: "josh.2.24"
-  why: "πᾶς ὁ κατοικῶν τὴν γῆν ἐκείνην: the participle's object moves with the subject phrase, \"all the [one] residing that land has cowered down\"; the rules left \"that land\" after the verb, reading as its object (rule fault: an articular participle's complement left behind when the subject moves). τὴν γῆν (first): the land, not the earth."
-  literal:
-    - ["And", 1]
-    - ["they said", 2]
-    - ["to", [3, to]]
-    - ["Iesous", 4]
-    - ["that,", 5]
-    - ["[The]"]
-    - ["Lord", 7]
-    - ["handed over", 6]
-    - ["all", 8]
-    - ["the land", 9, [10, land]]
-    - ["in", 11]
-    - ["our", 13]
-    - ["hand,", 12]
-    - ["and", 14]
-    - ["all", 16]
-    - ["the [one] residing", 17, 18]
-    - ["that", 21]
-    - ["land", [19, absorbed], [20, land]]
-    - ["has cowered down", [15, cower-down, "καταπτήσσω"]]
-    - ["from", 22]
-    - ["us.", 23]
+- word: "josh.2.24#10"
+  sense: land
+  why: "γῆν: sense land here, as the verse was reviewed when pinned."
 - word: "josh.3.4#3"
   subject: "it"
   why: "μακρὰν ἔστω ἀνὰ μέσον: impersonal, \"let it be far off\", as Joshua 2:21."
@@ -219,9 +137,6 @@
 - word: "josh.3.4#21"
   tag: "V-PNI-2P"
   why: "ἣν πορεύεσθε αὐτήν: indicative inside the relative clause, \"which you go\", not an imperative."
-- word: "josh.3.5#9"
-  sense: because
-  why: "ὅτι αὔριον ποιήσει: the reason to purify."
 - word: "josh.3.5#15"
   after: "[things]"
   why: "θαυμαστά: a neuter plural adjective as a noun; \"will make in us wonderful\" does not read."
@@ -249,7 +164,7 @@
     - ["lifting", [10, attributive], [11, lift, "αἴρω"]]
     - ["the ark", 12, 13]
     - ["of the covenant", 14, 15]
-    - ["of [the] Lord", 16]
+    - ["of [the] lord", 16]
     - ["of all", 17]
     - ["the earth", 18, 19]
     - ["rest", [5, rest, "καταπαύω"]]
@@ -286,7 +201,7 @@
     - ["me", 5]
     - ["before", 6]
     - ["face", 7]
-    - ["of [the] Lord", 8]
+    - ["of [the] lord", 8]
     - ["into", 9]
     - ["[the]"]
     - ["midst", [10, midst]]
@@ -323,7 +238,7 @@
     - ["face", 14]
     - ["of ark", 15]
     - ["of covenant", 16]
-    - ["of [the] Lord", 17]
+    - ["of [the] lord", 17]
     - ["of all", 18]
     - ["the earth,", 19, 20]
     - ["as", 21]
@@ -361,7 +276,7 @@
     - ["lifting", [21, attributive], [22, lift, "αἴρω"]]
     - ["the ark", 23, 24]
     - ["of the covenant", 25, 26]
-    - ["of [the] Lord,", 27]
+    - ["of [the] lord,", 27]
     - ["and", 28]
     - ["they are", 29]
     - ["there", 30]
@@ -371,21 +286,14 @@
 - word: "josh.4.10#15"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "ἕως οὗ: the relative, temporal \"until which\"; \"until where\" read as a place."
 - word: "josh.4.23#15"
   lemma: "ὅς"
   tag: "R-GSN"
-  sense: which
-  english: "which"
   why: "μέχρι οὗ: the relative, temporal \"up to which\"; \"up to where\" read as a place."
 - word: "josh.4.13#5"
   subject: ""
   why: "τετρακισμύριοι εὔζωνοι διέβησαν: the numeral and its noun are the subject; no second \"they\"."
-- word: "josh.4.14#11"
-  sense: all
-  why: "τοῦ παντὸς γένους: article + πᾶς, \"all the kind\"; \"every the kind\" does not read."
 - word: "josh.4.14#17"
   sense: just-as
   why: "ὥσπερ Μωυσῆν: the plain comparison, not \"as if\", as Joshua 1:5."
@@ -416,9 +324,6 @@
 - word: "josh.5.12#15"
   subject: ""
   why: "οὐκέτι ὑπῆρχεν ... μάννα: μάννα after the dative is the subject; a pronoun beside it doubles the subject."
-- word: "josh.5.12#25"
-  lemma: "Φοῖνιξ"
-  why: "τῶν Φοινίκων: Swete's capital, the Phoenicians (as τῆς Φοινίκης 5:1), not φοῖνιξ \"palm\"."
 - word: "josh.5.13#30"
   english: "Ours"
   why: "Ἡμέτερος εἶ: the possessive with no noun, predicate, \"Ours\" (a listed gloss)."
@@ -486,7 +391,7 @@
     - ["the sea", 21, 22]
     - ["heard,", 4]
     - ["that", 23]
-    - ["the Lord God", 25, 26, 27]
+    - ["the lord God", 25, 26, 27]
     - ["dried away", [24, dry-away, "ἀποξηραίνω"]]
     - ["Iordanes", [28, unrendered], 29]
     - ["river", 30]
@@ -548,7 +453,7 @@
     - ["the land", 39, [40, land]]
     - ["which", 41]
     - ["[the]"]
-    - ["Lord", 43]
+    - ["lord", 43]
     - ["swore", 42]
     - ["to our", 46]
     - ["fathers", [44, absorbed], 45]
@@ -558,39 +463,6 @@
     - ["milk", 50]
     - ["and", 51]
     - ["honey.", 52]
-- verse: "josh.6.6"
-  why: "Ἰησοῦς ὁ τοῦ Ναυή: the article phrase is an apposition and moves with the subject; the rules left \"went in the [one] of Nun\", which reads as the place entered (rule fault: an articular genitive apposition after a name should move with it)."
-  literal:
-    - ["And", 1]
-    - ["Iesous", 3]
-    - ["the [one] of Naue", 4, [5, unrendered], [6, name, "Ναυή"]]
-    - ["went in", 2]
-    - ["to", [7, to]]
-    - ["the priests", 8, 9]
-- verse: "josh.6.10"
-  why: "μηδὲ ἀκουσάτω μηθεὶς ὑμῶν τὴν φωνήν: ὑμῶν is partitive with μηθείς, \"anyone of you\"; the rules took it as the genitive object of ἀκούω, \"hear you\" (rule fault: the partitive rule after οὐδείς/μηδείς should win over a verb's genitive object)."
-  literal:
-    - ["But", 2]
-    - ["to the people", 1, 3]
-    - ["Iesous", 5]
-    - ["commanded", 4]
-    - ["saying,", 6]
-    - ["Do not cry out,", 7, [8, cry-out, "βοάω"]]
-    - ["nor", 9]
-    - ["let", 10]
-    - ["anyone", [11, anyone, "μηδείς"]]
-    - ["of you", 12]
-    - ["hear", {cont: 10}]
-    - ["the voice,", 13, 14]
-    - ["until", 15]
-    - ["ever", 16]
-    - ["day", 17]
-    - ["he", 18]
-    - ["publish", [19, publish, "διαγγέλλω"]]
-    - ["to cry aloud;", [20, cry-aloud, "ἀναβοάω"]]
-    - ["and", 21]
-    - ["at that time", 22]
-    - ["you will cry aloud.", [23, cry-aloud, "ἀναβοάω"]]
 - verse: "josh.6.21"
   why: "καὶ ἀνεθεμάτισεν αὐτὴν· Ἰησοῦς καί ...: Ἰησοῦς is the subject of ἀνεθεμάτισεν and ὅσα its second object; our transcription has a raised dot after αὐτήν (leaf v1-0462, line 23) that splits them, and the rules then made Joshua a member of the list. Rendered as the grammar reads; the dot is reported for a scan check."
   literal:
@@ -632,7 +504,7 @@
     - ["day", [5, absorbed], 6]
     - ["in front of", 8]
     - ["[the]"]
-    - ["Lord", 9]
+    - ["lord", 9]
     - ["saying,", 10]
     - ["Cursed", 11]
     - ["[is]"]
@@ -674,31 +546,15 @@
 - word: "josh.7.2#9"
   sense: by
   why: "ἥ ἐστιν κατὰ Βαιθήλ: κατά + accusative of place, Gai lies by, near Bethel; not \"according to\"."
-- word: "josh.7.6#22"
-  tag: "N-NPM"
-  sense: elder
-  why: "οἱ πρεσβύτεροι Ἰσραήλ: the elders of Israel, an office, not \"the older\"."
 - word: "josh.7.7#18"
   english: "him/it"
   why: "παραδοῦναι αὐτόν: αὐτόν is τὸν λαόν, the people; the rules gave \"him\", which reads as Joshua's servant; the open form."
 - word: "josh.7.8#5"
   sense: wheel-around
   why: "μετέβαλεν Ἰσραὴλ αὐχένα: Israel turned its back in flight, a turning about, not a transforming."
-- word: "josh.7.12#19"
-  sense: because
-  why: "ὅτι ἐγενήθησαν ἀνάθεμα: the reason they cannot stand."
 - word: "josh.7.14#3"
   after: "[of you]"
   why: "συναχθήσεσθε πάντες τὸ πρωί: πάντες is the subject, \"you all\"; \"you will be gathered all the morning\" reads as \"the whole morning\" (a wrong sense), so \"[of you]\" is supplied."
-- word: "josh.7.15#2"
-  english: "who"
-  why: "ὃς ἂν ἐνδειχθῇ: a person (the man the lot shows, κατακαυθήσεται ... πάντα ὅσα ἐστὶν αὐτῷ), \"who\" by rule 16a; the rules found no person noun."
-- word: "josh.7.15#13"
-  sense: because
-  why: "ὅτι παρέβη τὴν διαθήκην: the reason for the burning."
-- word: "josh.7.20#12"
-  english: "God"
-  why: "Κυρίου θεοῦ Ἰσραήλ: θεοῦ is in apposition to Κυρίου, \"[the] Lord God of Israel\"; the rules gave \"Lord of God\"."
 - word: "josh.7.21#20"
   tag: "V-2AAI-1S"
   why: "ἔλαβον: Achar speaks, ἴδον ... ἐνθυμηθεὶς αὐτῶν ἔλαβον, \"I took\"; the rules gave \"they\"."
@@ -714,19 +570,12 @@
 - word: "josh.7.22#4"
   sense: messenger
   why: "ἀπέστειλεν Ἰησοῦς ἀγγέλους: men Joshua sends, messengers, not angels."
-- word: "josh.7.23#13"
-  tag: "N-APM"
-  sense: elder
-  why: "τοὺς πρεσβυτέρους Ἰσραήλ: the elders of Israel."
 - word: "josh.7.25#6"
   sense: why
   why: "Τί ὠλέθρευσας ἡμᾶς; τί asks the reason, \"Why\"; \"What did you exterminate us\" does not read."
 - word: "josh.7.25#13"
   sense: also
   why: "καθὰ καὶ σήμερον: \"according as also today\"."
-- word: "josh.7.25#19"
-  sense: all
-  why: "πᾶς Ἰσραήλ: the whole people, \"all Israel\", not \"every Israel\"."
 - word: "josh.8.6#21"
   sense: also
   why: "ὃν τρόπον καὶ ἔμπροσθεν: \"also formerly\"."
@@ -734,10 +583,6 @@
   tag: "ADV"
   sense: formerly
   why: "ὃν τρόπον καὶ ἔμπροσθεν: the adverb of time, the first flight (8:5 καθάπερ καὶ πρώην), not \"ahead of\" with no genitive."
-- word: "josh.8.10#14"
-  tag: "N-NPM"
-  sense: elder
-  why: "οἱ πρεσβύτεροι: the elders of Israel."
 - word: "josh.8.14#14"
   tag: "A-GSF"
   sense: straight
@@ -760,13 +605,6 @@
 - word: "josh.8.31#11"
   subject: "it"
   why: "καθὰ γέγραπται: impersonal, \"according as it has been written\"."
-- word: "josh.8.33#2"
-  sense: all
-  why: "πᾶς Ἰσραήλ: \"all Israel\"."
-- word: "josh.8.33#6"
-  tag: "N-NPM"
-  sense: elder
-  why: "οἱ πρεσβύτεροι αὐτῶν: their elders."
 - word: "josh.8.33#43"
   sense: near
   why: "πλησίον ὄρους Γαριζείν: the adverb with the genitive, \"near\", not \"neighbor\"."
@@ -814,7 +652,7 @@
     - ["the anathema;", 27, [28, anathema, "ἀνάθεμα"]]
     - ["and", 29]
     - ["[the]"]
-    - ["Lord", 32]
+    - ["lord", 32]
     - ["was angered", 30]
     - ["with wrath", 31]
     - ["to the sons", 33, 34]
@@ -876,24 +714,6 @@
     - ["your", 24]
     - ["great", [22, absorbed], [25, attributive], 26]
     - ["name?", 23]
-- verse: "josh.7.10"
-  why: "ἵνα τί τοῦτο σὺ πέπτωκας: \"why [is] this [that] you have fallen\", like Τί τοῦτο ἐποίησας \"What [is] this you did\"; the rules inverted the perfect's auxiliary around τοῦτο, \"why have this you fallen\", which does not read (rule fault: ἵνα τί + τοῦτο + a second person verb)."
-  literal:
-    - ["And", 1]
-    - ["[the]"]
-    - ["Lord", 3]
-    - ["said", 2]
-    - ["to", [4, to]]
-    - ["Iesous,", 5]
-    - ["Stand up;", 6]
-    - ["why", [7, why-phrase], [8, why]]
-    - ["[is]"]
-    - ["this", 9]
-    - ["you", 10]
-    - ["have fallen", [11, fall, "πίπτω"]]
-    - ["upon", 12]
-    - ["your", 14]
-    - ["face?", 13]
 - verse: "josh.7.26"
   why: "ἐπωνόμασεν αὐτὸ Ἐμεκαχώρ: the capital name after the verb of naming and its object is the name given, not the subject; the rules made \"Emek-achor named it\" (a wrong actor; rule fault: the name-given rule does not look past an object pronoun)."
   literal:
@@ -905,7 +725,7 @@
     - ["great;", 6]
     - ["and", 7]
     - ["[the]"]
-    - ["Lord", 9]
+    - ["lord", 9]
     - ["ceased", 8]
     - ["from the fury", 10, 11]
     - ["of the wrath.", 12, 13]
@@ -917,36 +737,9 @@
     - ["until", 19]
     - ["this", 22]
     - ["day.", [20, absorbed], 21]
-- verse: "josh.8.5"
-  why: "οἱ κατοικοῦντες Γαί: the participle's object moves with the subject phrase; the rules left \"the [ones] residing go forth Gai\" (rule fault, as josh.7.9). καθάπερ καὶ πρώην: \"even as also previously\"."
-  literal:
-    - ["And", 1]
-    - ["I", 2]
-    - ["and", 3]
-    - ["all", 4]
-    - ["the [ones] with", 5, 6]
-    - ["me", 7]
-    - ["will bring near", [8, bring-near, "προσάγω"]]
-    - ["to", [9, to]]
-    - ["the city,", 10, 11]
-    - ["and", 12]
-    - ["it will be", 13]
-    - ["as", 14]
-    - ["ever", 15]
-    - ["the [ones] residing", 17, 18]
-    - ["Gai", [19, name, "Γαί"]]
-    - ["go forth", [16, go-forth, "ἐξέρχομαι"]]
-    - ["for", [20, for]]
-    - ["meeting", [21, meeting, "συνάντησις"]]
-    - ["to us", 22]
-    - ["even as", 23]
-    - ["also", [24, also]]
-    - ["previously,", [25, previously, "πρώην"]]
-    - ["and", 26]
-    - ["we will flee", [27, flee, "φεύγω"]]
-    - ["from", 28]
-    - ["their", 30]
-    - ["face.", 29]
+- word: "josh.8.5#24"
+  sense: also
+  why: "καὶ: sense also here, as the verse was reviewed when pinned."
 - verse: "josh.8.21"
   why: "ὅτι ἔλαβον τὰ ἔνεδρα τὴν πόλιν: τὰ ἔνεδρα is the subject of ἔλαβον (a neuter plural with a plural verb); the rules gave \"that they took the ambushes the city\", making the ambushes an object (a wrong actor; rule fault: a neuter plural nominative after a plural verb with another accusative after it is the subject). πᾶς Ἰσραήλ \"all Israel\"; μεταβαλόμενοι, the army wheeling around on its pursuers."
   literal:
@@ -1068,35 +861,6 @@
     - ["until", 42]
     - ["this", 45]
     - ["day.", [43, absorbed], 44]
-- verse: "josh.11.1"
-  why: "Ἰαβεὶς βασιλεὺς Ἁσώρ: Ἁσώρ is the genitive of βασιλεύς, \"king of Hazor\", and moves with the subject; the rules made it ἤκουσεν's object, \"Jabesh king heard Hazor\" (a wrong object; rule fault: an indeclinable name right after an anarthrous title noun in a moved subject is its genitive, even with a (tag \"N-GSF\") override it stayed behind the verb). Jabesh: the Greek gives that name, as at 1 Kingdoms 12:9 (Ἰαβείς)."
-  literal:
-    - ["But", 2]
-    - ["as", 1]
-    - ["Iabeis", [4, name, "Ἰαβείς"]]
-    - ["king", 5]
-    - ["of Hasor", [6, name, "Ἁσώρ"]]
-    - ["heard,", 3]
-    - ["he/she/it sent", 7]
-    - ["to", [8, to]]
-    - ["Iobab", [9, name, "Ἰωβάβ"]]
-    - ["king", 10]
-    - ["of Marron", [11, name, "Μαρρών"]]
-    - ["and", 12]
-    - ["to", [13, to]]
-    - ["king", 14]
-    - ["of Symoon", [15, name, "Συμοών"]]
-    - ["and", 16]
-    - ["to", [17, to]]
-    - ["king", 18]
-    - ["of Azeiph,", [19, name, "Ἀζείφ"]]
-- word: "josh.11.5#11"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό: \"upon the same\", together; not the pronoun \"it\"."
-- word: "josh.11.6#11"
-  sense: because
-  why: "ὅτι gives the reason not to fear: \"because tomorrow ... I hand over\"."
 - word: "josh.11.8#6"
   english: "to Israel"
   why: "ὑποχειρίους Ἰσραήλ: Israel is the one they are made subject to, the dative; \"subject Israel\" read as if Israel were handed over."
@@ -1128,34 +892,6 @@
 - word: "josh.11.13#11"
   tag: "N-ASF"
   why: "πλὴν Ἁσὼρ μόνην ἐνέπρησεν Ἰσραήλ: Hazor (μόνην, accusative) is the object and Israel the subject; the rules gave \"Hazor alone set ablaze Israel\" (a wrong actor)."
-- verse: "josh.11.15"
-  why: "οὐ παρέβη οὐδέν: οὐδέν after the verb is its object, \"did not transgress anything\" (Joshua the subject, from the clause before); the rules put it before the verb as the subject, \"anything did not transgress\" (a wrong actor; rule fault: οὐδείς after a negated verb moved before it as a subject even when it follows the verb)."
-  literal:
-    - ["Which", 1]
-    - ["manner", 2]
-    - ["[the]"]
-    - ["Lord", 4]
-    - ["directed", 3]
-    - ["Moyses", [5, unrendered], 6]
-    - ["his", 9]
-    - ["servant,", [7, absorbed], [8, servant, "παῖς"]]
-    - ["and", 10]
-    - ["Moyses", 11]
-    - ["likewise", 12]
-    - ["commanded", 13]
-    - ["Iesous,", [14, unrendered], [15, name, "Ἰησοῦς"]]
-    - ["and", 16]
-    - ["so", 17]
-    - ["Iesous", 19]
-    - ["made;", 18]
-    - ["he/she/it did not transgress", 20, 21]
-    - ["anything", [22, anything]]
-    - ["from", 23]
-    - ["all", 24]
-    - ["which", 25]
-    - ["Moyses", 28]
-    - ["directed", 26]
-    - ["him.", 27]
 - verse: "josh.11.16"
   why: "πᾶσαν τὴν γῆν τὴν ὀρεινήν: the rules moved the attributive ὀρεινήν (glossed as a noun, \"hill country\") before γῆν and left γῆν after the next καὶ πᾶσαν, \"all the hill country and all earth Adeb\" (rule fault: a noun displaced across καί when an attributive adjective with a noun-like gloss moves). Written in Greek order, γῆ \"land\" as in γῆν Γόσομ."
   literal:
@@ -1185,19 +921,9 @@
 - word: "josh.11.17#10"
   subject: ""
   why: "ὃ προσαναβαίνει: the relative is the subject, \"which climbs up\"."
-- word: "josh.11.17#20"
-  lemma: "Λίβανος"
-  tag: "N-GSM"
-  why: "τοῦ Λιβάνου: Lebanon, the name; the lowercase form row λιβάνου (Leviticus, frankincense) matched it."
 - word: "josh.11.17#33"
   sense: slay
   why: "ἔλαβεν καὶ ἀνεῖλεν καὶ ἀπέκτεινεν: the kings were killed, \"slew\", not \"took away\"."
-- word: "josh.11.19#2"
-  before: "[There]"
-  why: "οὐκ ἦν πόλις: existential; \"Was not city\" does not read."
-- word: "josh.11.20#1"
-  sense: because
-  why: "ὅτι gives the reason every city was taken in war: the Lord hardened their heart."
 - word: "josh.11.21#11"
   tag: "N-APM"
   why: "τοὺς Ἐνακείμ: the indeclinable name in the accusative, as its article shows (the Deuteronomy form row has only the nominative)."
@@ -1228,10 +954,6 @@
 - word: "josh.12.7#8"
   sense: slay
   why: "οὓς ἀνεῖλεν Ἰησοῦς: the kings Joshua killed, \"slew\"."
-- word: "josh.12.7#24"
-  lemma: "Λίβανος"
-  tag: "N-DSM"
-  why: "ἐν πεδίῳ Λιβάνῳ: Lebanon, the name; the lowercase form row λιβάνῳ (frankincense) matched it, and its capital opened speech."
 - word: "josh.12.7#35"
   english: "him/it"
   why: "ἔδωκεν αὐτόν: no person is meant (the land); the rules gave \"him\"."
@@ -1256,9 +978,6 @@
 - word: "josh.9.17#14"
   after: "[were]"
   why: "αἱ δὲ πόλεις αὐτῶν Γαβαὼν καὶ ...: a verbless list of the towns; without the verb the clause is a fragment."
-- word: "josh.9.18#8"
-  sense: because
-  why: "ὅτι ὤμοσαν αὐτοῖς: the reason Israel did not fight them."
 - word: "josh.9.20#11"
   sense: against
   why: "οὐκ ἔσται καθ’ ἡμῶν ὀργή: wrath \"against us\"; the oath rule's \"by\" (a verb of swearing later in the stretch) made it \"by us\", a wrong sense."
@@ -1312,9 +1031,6 @@
 - word: "josh.10.24#3"
   tag: "V-2AAI-3P"
   why: "ἐπεὶ ἐξήγαγον αὐτοὺς πρὸς Ἰησοῦν: the men who brought the kings out (10:23 ἐξηγάγοσαν), third plural, not \"I\"."
-- word: "josh.10.25#14"
-  sense: because
-  why: "ὅτι οὕτως ποιήσει Κύριος: the reason to be strong."
 - word: "josh.10.27#3"
   sense: toward
   why: "πρὸς ἡλίου δυσμάς: at the time toward sunset, not \"with\"."
@@ -1348,13 +1064,6 @@
 - word: "josh.10.40#6"
   sense: land
   why: "πᾶσαν τὴν γῆν τῆς ὀρεινῆς: the land of the hill country, a region, not the earth."
-- word: "josh.10.42#14"
-  sense: because
-  why: "ὅτι Κύριος ... συνεπολέμει: the reason Joshua struck them at once."
-- word: "josh.9.2#4"
-  sense: same
-  english: "same"
-  why: "ἐπὶ τὸ αὐτό, \"upon the same\" (together), not the pronoun as subject of the infinitive (the rules gave \"upon its making war\")."
 - verse: "josh.9.1"
   why: "ἤκουσαν οἱ βασιλεῖς τῶν Ἀμορραίων οἱ ...: the genitive belongs to the subject, \"the kings of the Amorites\", followed by a long apposition; the rules took τῶν Ἀμορραίων as the object of ἀκούω (its genitive object), \"the kings heard the Amorites\", a wrong object (rule fault: a genitive after the subject noun is its genitive, not the verb's object). The verb goes after the whole subject phrase."
   literal:
@@ -1442,7 +1151,7 @@
     - ["provisions,", [5, absorbed], [6, provisions, "ἐπισιτισμός"]]
     - ["and", 8]
     - ["[the]"]
-    - ["Lord", 9]
+    - ["lord", 9]
     - ["they did not question.", 10, 11]
 - verse: "josh.9.15"
   why: "διαθήκην τοῦ διασῶσαι αὐτούς: αὐτούς is the object (Israel rescues the Gibeonites); inf-subject-by-rule made it the subject, \"of their rescuing\", and an (english \"them\") override still leaves \"of them rescuing\" (rule fault: no data turns the rule off for one word)."
@@ -1486,45 +1195,6 @@
     - ["which", 17]
     - ["we swore", [18, swear, "ὀμνύω"]]
     - ["to them.", 19]
-- verse: "josh.9.27"
-  why: "οἱ κατοικοῦντες Γαβαών: the participle's object moves with it; the rules left Γαβαών after the verb, \"the [ones] residing came to be Gibeon woodcutters\" (rule fault: a participle's object inside a moved subject is left behind)."
-  literal:
-    - ["And", 1]
-    - ["Iesous", 4]
-    - ["installed", 2]
-    - ["them", 3]
-    - ["in", 5]
-    - ["that", 8]
-    - ["day", [6, absorbed], 7]
-    - ["woodcutters", [9, woodcutter, "ξυλοκόπος"]]
-    - ["and", 10]
-    - ["water carriers", [11, water-carrier, "ὑδροφόρος"]]
-    - ["to all", 12]
-    - ["the gathering", 13, 14]
-    - ["and", 15]
-    - ["to the altar", 16, 17]
-    - ["of God;", [18, unrendered], 19]
-    - ["because of", [20, because-of]]
-    - ["this", 21]
-    - ["the [ones] residing", 23, 24]
-    - ["Gabaon", [25, name, "Γαβαών"]]
-    - ["came to be", 22]
-    - ["woodcutters", [26, woodcutter, "ξυλοκόπος"]]
-    - ["and", 27]
-    - ["water carriers", [28, water-carrier, "ὑδροφόρος"]]
-    - ["of the altar", 29, 30]
-    - ["of God", [31, unrendered], 32]
-    - ["until", 33]
-    - ["the today", 34, 35]
-    - ["days", 36]
-    - ["and", 37]
-    - ["into", 38]
-    - ["the place", 39, 40]
-    - ["which", 41]
-    - ["ever", 42]
-    - ["[the]"]
-    - ["Lord", 44]
-    - ["choose.", [43, choose, "ἐκλέγω"]]
 - verse: "josh.10.1"
   why: "ἤκουσεν Ἀδωνιβέζεκ βασιλεὺς Ἰερουσαλήμ: the name after the title is its genitive, \"king of Jerusalem\" (as 10:3), and moves with the subject; the rules left it after ἀκούω as its object, \"heard Jerusalem\". οἱ κατοικοῦντες Γαβαών: the participle's object moves with it; the rules gave \"the [ones] residing defected Gibeon\" (rule faults: as 9:1 and 9:27)."
   literal:
@@ -1622,7 +1292,7 @@
     - ["of Horonein,", [14, name, "Ὡρωνείν"]]
     - ["and", 15]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["flung", [17, fling, "ἐπιρίπτω"]]
     - ["to them", 18]
     - ["stones", 19]
@@ -1663,7 +1333,7 @@
     - ["human;", 15]
     - ["because", [16, because]]
     - ["[the]"]
-    - ["Lord", 17]
+    - ["lord", 17]
     - ["waged war with", [18, wage-war-with, "συμπολεμέω"]]
     - ["Israel.", [19, unrendered], 20]
 - verse: "josh.10.29"
@@ -1694,7 +1364,7 @@
     - ["days", 4]
     - ["after", [6, after]]
     - ["[the]"]
-    - ["Lord's", 9]
+    - ["lord's", 9]
     - ["resting", [7, infinitive], [8, rest, "καταπαύω"]]
     - ["Israel", [10, unrendered], 11]
     - ["from", 12]
@@ -1729,10 +1399,6 @@
 - word: "josh.23.14#7"
   sense: also
   why: "καθὰ καί: \"according as also all the [ones] upon the earth\"; \"and\" joins nothing here."
-- word: "josh.24.1#12"
-  tag: "A-APM"
-  sense: elder
-  why: "τοὺς πρεσβυτέρους αὐτῶν beside the scribes and magistrates: the elders, the office, not the comparative, so plural \"elders\"."
 - word: "josh.24.3#15"
   english: "him/it"
   why: "ὡδήγησα αὐτόν of Abraham: the rules took the river, \"guided it\"; open form."
@@ -1766,10 +1432,6 @@
 - word: "josh.24.28#12"
   english: "his/its"
   why: "εἰς τὸν τόπον αὐτοῦ: ἕκαστος of the people, not the place: open form, the rules gave \"its\"."
-- word: "josh.24.31#15"
-  tag: "A-GPM"
-  sense: elder
-  why: "τῶν πρεσβυτέρων, ὅσοι ἐφείλκυσαν τὸν χρόνον: the elders who outlived Joshua; the office, not the comparative, so plural \"elders\"."
 - word: "josh.24.33a#30"
   english: "the [one]"
   why: "ἐν Γαβαὰρ τῇ ἑαυτῶν, \"in Gibeah the [one] of themselves\"; the rules gave \"to the of themselves\"."
@@ -1807,7 +1469,7 @@
     - ["the Gergesaios;", 34, [35, name, "Γεργεσαῖος"]]
     - ["and", 36]
     - ["[the]"]
-    - ["Lord", 39]
+    - ["lord", 39]
     - ["handed over", 37]
     - ["them", 38]
     - ["into", 40]
@@ -1816,49 +1478,24 @@
 - word: "josh.13.2#4"
   after: "[is]"
   why: "καὶ αὕτη ἡ γῆ καταλελιμμένη: a verbless clause; \"And this earth left\" does not read."
-- word: "josh.13.5#10"
-  lemma: "Λίβανος"
-  tag: "N-ASM"
-  sense: name
-  why: "τὸν Λίβανον: Lebanon, the name, not λίβανος \"frankincense\"."
-- word: "josh.13.6#8"
-  lemma: "Λίβανος"
-  tag: "N-GSM"
-  sense: name
-  why: "τοῦ Λιβάνου: Lebanon, the name; the lowercase form row (frankincense) matched it."
 - word: "josh.13.6#23"
   english: "her/it"
   why: "διάδος αὐτήν: the land of 13:1-2; the rules took the feminine article of the name Μασερεθμεμφωνμάιμ as a woman and wrote \"her\"; open form."
 - word: "josh.13.12#8"
   english: "who"
   why: "ὅς after βασιλείαν Ὢγ: Og reigned; the indeclinable name gives no gender to agree with, so the rules wrote \"which\" (rule 16a)."
-- word: "josh.13.14#12"
-  after: "[is]"
-  why: "οὗτος αὐτῶν κληρονομία: a verbless clause; \"this their inheritance\" does not read."
 - word: "josh.13.14#20"
   after: "[is]"
   why: "καὶ οὗτος ὁ καταμερισμὸς ὃν ...: a verbless clause; \"And this partition which Moses portioned out ...\" does not read."
 - word: "josh.13.21#32"
   sense: zur
   why: "τὸν Σούρ: Zur the Midianite ruler, as num.31.8; not the wilderness of Shur."
-- word: "josh.13.22#4"
-  after: "[one]"
-  why: "τὸν τοῦ Βεώρ: the article with a genitive and no noun of its own, \"the [one] of Beor\"; the rules wrote \"the of Beor\" (rule fault: the article taken with the noun after the genitive, τὸν μάντιν)."
 - word: "josh.13.31#17"
   english: "to the"
   why: "τοῖς υἱοῖς Μαχείρ: the receivers, after a comma; the rules took the dative inside ἐν Βασανείτιδι and gave no \"to\" (rule fault: a preposition's reach past a comma)."
-- word: "josh.14.4#1"
-  sense: because
-  why: "ὅτι ἦσαν οἱ υἱοὶ Ἰωσὴφ δύο φυλαί: the reason the count comes out without Levi."
-- word: "josh.14.6#15"
-  after: "[one]"
-  why: "Χαλὲβ ὁ τοῦ Ἰεφοννή ὁ Κενεζαῖος: \"the [one] of Jephunneh\"; the rules wrote \"the of Jephunneh\" (rule fault, as josh.13.22#4)."
 - word: "josh.14.7#26"
   english: "his/its"
   why: "κατὰ τὸν νοῦν αὐτοῦ: a person's mind (Caleb's or Moses'); the rules took the nearest thing, λόγον, \"its\"; open form."
-- word: "josh.14.9#15"
-  subject: ""
-  why: "Ἡ γῆ ἐφ’ ἣν ἐπέβης σοὶ ἔσται: ἡ γῆ, stated before the relative clause, is the subject; the rules added \"he/she/it\"."
 - word: "josh.14.9#21"
   english: "to your"
   why: "καὶ τοῖς τέκνοις σου: the dative of the receivers, \"and to your children\"; the rules took it inside ἐν κλήρῳ and gave no \"to\" (rule fault: a preposition's reach past καί)."
@@ -1874,38 +1511,13 @@
 - word: "josh.14.15#14"
   before: "[is]"
   why: "μητρόπολις τῶν Ἐνακεὶμ αὕτη: a verbless clause; \"mother city of the Anakim this\" does not read."
-- verse: "josh.14.1"
-  why: "Ἰησοῦς ὁ τοῦ Ναυή: the apposition belongs to the subject Joshua and moves with him; the rules left it after the verb, \"allotted to them the [one] of Nun\", where it reads as the object (rule fault: an articular genitive apposition not moved with its name)."
-  literal:
-    - ["And", 1]
-    - ["these", 2]
-    - ["the [ones] having possessed", 3, [4, possess, "κατακληρονομέω"]]
-    - ["of sons", 5]
-    - ["of Israel", 6]
-    - ["in", 7]
-    - ["the land", 8, [9, land]]
-    - ["of Chanaan,", 10]
-    - ["to whom", 11]
-    - ["Eleazar", 14]
-    - ["the priest", 15, 16]
-    - ["and", 17]
-    - ["Iesous", 18]
-    - ["the [one] of Naue", 19, [20, unrendered], [21, name, "Ναυή"]]
-    - ["and", 22]
-    - ["the rulers", 23, 24]
-    - ["of families", [25, family, "πατριά"]]
-    - ["of tribes", 26]
-    - ["of the sons", 27, 28]
-    - ["of Israel", 29]
-    - ["allotted", 12]
-    - ["to them.", 13]
 - verse: "josh.14.10"
   why: "ὃν τρόπον εἶπεν τοῦτο τεσσερακοστὸν καὶ πέμπτον ἔτος: τοῦτο goes with ἔτος, \"this fortieth and fifth year\", a verbless clause after εἶπεν; the rules made τοῦτο the subject of εἶπεν, \"this said\", a wrong actor (rule fault: a neuter demonstrative before a numeral phrase read as a subject)."
   literal:
     - ["And", 1]
     - ["now", 2]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["sustained", [3, sustain, "διατρέφω"]]
     - ["me", 4]
     - ["which", 6]
@@ -1920,7 +1532,7 @@
     - ["from", 14]
     - ["which", 15]
     - ["[the]"]
-    - ["Lord", 17]
+    - ["lord", 17]
     - ["spoke", 16]
     - ["this", 20]
     - ["utterance", [18, absorbed], 19]
@@ -1943,9 +1555,6 @@
 - word: "josh.21.9#22"
   sense: surname
   why: "καὶ ἐπεκλήθησαν τοῖς υἱοῖς Ἀαρών: the cities were named, assigned by name, to the sons of Aaron; not \"called upon\" (prayer)."
-- word: "josh.21.10#12"
-  sense: because
-  why: "ὅτι τοῦτο ἐγενήθη ὁ κλῆρος: gives the reason the cities were theirs."
 - word: "josh.21.21#8"
   english: "the [one]"
   why: "τὴν τοῦ φονεύσαντος: the article with a genitive and no noun of its own; the rules gave a bare \"the\" (\"the of the [one] having murdered\") (rule fault: article + articular genitive participle)."
@@ -1965,15 +1574,9 @@
   tag: "N-GSF"
   english: "day"
   why: "ἕως τῆς σήμερον ἡμέρας: genitive singular after ἕως and τῆς, \"until the today day\", not the accusative plural \"days\"; the genitive helper would give \"the today of day\"."
-- word: "josh.22.7#12"
-  english: "to the"
-  why: "καὶ τῷ ἡμίσει ἔδωκεν Ἰησοῦς: the dative \"to the half\", as the first τῷ ἡμίσει of the verse; the rules dropped the dative helper on the second."
 - word: "josh.22.9#35"
   english: "her/it"
   why: "ἣν ἐκληρονόμησαν αὐτήν: the land (γῆν), not a woman; the feminine name Γαλαάδ with τήν gave \"her\". The open form."
-- word: "josh.22.16#7"
-  after: "[is]"
-  why: "Τίς ἡ πλημμελία αὕτη: a verbless question, \"Who [is] this trespass\"."
 - word: "josh.22.16#23"
   english: "yourselves"
   why: "ὑμῖν ἑαυτοῖς: \"to you yourselves\"; the reflexive of a second person participle, not \"themselves\"."
@@ -1981,16 +1584,12 @@
   sense: question
   after: "[Is]"
   why: "μὴ μικρὸν ἡμῖν τὸ ἁμάρτημα Φογώρ; a verbless question expecting no; \"Not small\" asserted the opposite. The μή is unrendered and \"[Is]\" supplied, as the μή-question rule does with a verb."
-- word: "josh.22.17#7"
-  sense: because
-  why: "ὅτι οὐκ ἐκαθαρίσθημεν: the reason the offense is not small."
 - word: "josh.22.17#11"
   english: "him/it"
   why: "ἀπ’ αὐτοῦ: the offense (ἁμάρτημα), not Peor's person; the name Φογώρ nearest gave \"him\". The open form."
 - word: "josh.22.19#18"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ κατασκηνοῖ ἐκεῖ ἡ σκηνὴ Κυρίου: the adverb \"where ... there\", not the relative \"which\"."
 - word: "josh.22.19#29"
   english: "do not"
@@ -2008,9 +1607,6 @@
 - word: "josh.22.23#22"
   english: "him/it"
   why: "ἐπ’ αὐτοῦ: the altar, as #16; the open form."
-- word: "josh.22.24#18"
-  after: "[is]"
-  why: "Τί ὑμῖν Κυρίῳ τῷ θεῷ Ἰσραήλ; a verbless question, \"What [is] to you and to the Lord\"."
 - word: "josh.22.25#9"
   english: "you"
   why: "ἀνὰ μέσον ἡμῶν καὶ ὑμῶν τὸν Ἰορδάνην: ὑμῶν is the second member of \"between us and you\", not a possessive on the Jordan (\"your Jordan\" was false)."
@@ -2033,12 +1629,12 @@
     - ["which", 10]
     - ["Moyses", 14]
     - ["the servant", 15, 16]
-    - ["of [the] Lord", 17]
+    - ["of [the] lord", 17]
     - ["commanded", 11]
     - ["us", 12]
     - ["to make,", 13]
     - ["to love", 18]
-    - ["the Lord our God,", 19, 20, 21, 22]
+    - ["the lord our God,", 19, 20, 21, 22]
     - ["to go", 23]
     - ["to all", 24]
     - ["his", 27]
@@ -2101,14 +1697,14 @@
     - ["to turn back", [5, turn-back, "ἀποστρέφω"]]
     - ["from", 6]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["in", 8]
     - ["the today", 9, 10]
     - ["on days,", 11]
     - ["to withdraw", [12, withdraw, "ἀφίστημι"]]
     - ["from", 13]
     - ["[the]"]
-    - ["Lord", 14]
+    - ["lord", 14]
     - ["so as", 15]
     - ["us", 17]
     - ["to build", 16]
@@ -2122,15 +1718,12 @@
     - ["of the salvation,", 28, [29, salvation, "σωτήριον"]]
     - ["except", 30]
     - ["the altar", 31, 32]
-    - ["of [the] Lord", 33]
+    - ["of [the] lord", 33]
     - ["which", 34]
     - ["is", 35]
     - ["in front of", 36]
     - ["his", 39]
     - ["tent.", [37, absorbed], 38]
-- word: "josh.17.1#9"
-  after: "[was]"
-  why: "ὅτι οὗτος πρωτότοκος τῷ Ἰωσήφ: a verbless clause; \"that this firstborn to Joseph\" does not read."
 - word: "josh.17.5#14"
   english: "which"
   why: "ἐκ τῆς Γαλαὰδ ἥ ἐστιν πέραν τοῦ Ἰορδάνου: the relative of a land, not a person; the rules gave \"who\" after the name."
@@ -2149,9 +1742,6 @@
 - word: "josh.18.1#18"
   sense: land
   why: "ἡ γῆ ἐκρατήθη ὑπ’ αὐτῶν: the land of Canaan, not the earth."
-- word: "josh.18.3#8"
-  english: "what"
-  why: "Ἕως τίνος: \"until what [time]\", not a person (as Exod 10:3)."
 - word: "josh.18.4#12"
   sense: land
   why: "διελθέτωσαν τὴν γῆν: the land to be divided, not the earth."
@@ -2203,9 +1793,6 @@
 - word: "josh.18.14#4"
   tag: "N-NPN"
   why: "διελεύσεται τὰ ὅρια: the subject, as 18:13."
-- word: "josh.18.15#5"
-  after: "[is]"
-  why: "καὶ μέρος τὸ πρὸς λίβα ἀπὸ μέρους Καριαθβάαλ: a verbless clause; it does not read without a verb."
 - word: "josh.18.15#11"
   tag: "N-NPN"
   why: "διελεύσεται ὅρια: the subject, as 18:13."
@@ -2215,33 +1802,18 @@
 - word: "josh.18.17#21"
   english: "of sons"
   why: "λίθον Βαίων υἱῶν Ῥουβήν: the stone of Bohan of the sons of Reuben; the rules gave the genitive no \"of\" after the name, which read as \"Bohan sons\"."
-- word: "josh.18.20#8"
-  after: "[is]"
-  why: "αὕτη ἡ κληρονομία υἱῶν Βενιαμείν: a verbless clause, as josh.13.14."
-- word: "josh.18.28#18"
-  after: "[is]"
-  why: "αὕτη ἡ κληρονομία υἱῶν Βενιαμείν: a verbless clause, as josh.13.14."
 - word: "josh.19.7#7"
   sense: ashan
   why: "Ἀσάν in Simeon's list: the town Ashan, not the man Jashen (2 Kingdoms 23:32)."
-- word: "josh.19.8#11"
-  after: "[is]"
-  why: "αὕτη ἡ κληρονομία φυλῆς υἱῶν Συμεών: a verbless clause, as josh.13.14."
 - word: "josh.19.9#4"
   after: "[was]"
   why: "ἀπὸ τοῦ κλήρου Ἰούδα ἡ κληρονομία ...: a verbless clause; \"From the lot of Judah the inheritance\" does not read."
-- word: "josh.19.9#10"
-  sense: because
-  why: "ὅτι ἐγενήθη ἡ μερὶς ... μείζων: the reason Simeon's lot came out of Judah's."
 - word: "josh.19.9#17"
   english: "than the [one]"
   why: "μείζων τῆς αὐτῶν: a genitive of comparison, the article standing for μερίς; the rules gave \"greater of the of them\"."
 - word: "josh.19.14#3"
   tag: "N-NPN"
   why: "περιελεύσεται ὅρια: the borders are the subject of the intransitive verb (a neuter plural with a singular verb), not its object."
-- word: "josh.19.16#1"
-  after: "[is]"
-  why: "αὕτη ἡ κληρονομία ...: a verbless clause, as josh.13.14."
 - word: "josh.19.22#3"
   tag: "T-NPN"
   why: "συνάψει τὰ ὅρια: the borders are the subject (a neuter plural with a singular verb), not the object."
@@ -2251,36 +1823,18 @@
 - word: "josh.19.22#16"
   english: "his/its"
   why: "αὐτοῦ ἡ διέξοδος τῶν ὁρίων: the outlet of the lot's border; nothing in the Greek gives a person, so the open form."
-- word: "josh.19.23#1"
-  after: "[is]"
-  why: "αὕτη ἡ κληρονομία ...: a verbless clause, as josh.13.14."
 - word: "josh.19.26#15"
   lemma: "Σείων"
-  sense: name
   why: "τῷ Σειών on Aser's border, joined with τῷ Καρμήλῳ and Λαβανάθ in a list of border places (19:24-26): a place by the sea, not the city Σειών of Ierousalem; transliterated Seion, as Σείων (Joshua 13:19), whose lemma is used so the name check knows the English (as josh.19.28)."
 - word: "josh.19.29#24"
   english: "his/its"
   why: "ἡ διέξοδος αὐτοῦ: the outlet of the border; the open form, no person in the Greek."
-- word: "josh.19.31#1"
-  after: "[is]"
-  why: "αὕτη ἡ κληρονομία ...: a verbless clause, as josh.13.14."
 - word: "josh.19.33#23"
   english: "his/its"
   why: "αἱ διέξοδοι αὐτοῦ: the outlets of the border; the open form, no person in the Greek."
 - word: "josh.19.34#10"
   subject: "he/she/it"
   why: "διελεύσεται ἐκεῖθεν Ἱακᾶνα: the border goes through to Iakana; the rules made the name after the verb its subject (rule fault: an indeclinable place name after an intransitive verb of motion is its goal)."
-- word: "josh.19.39#1"
-  after: "[is]"
-  why: "αὕτη ἡ κληρονομία ...: a verbless clause, as josh.13.14."
-- word: "josh.19.47a#11"
-  lemma: "Σαλαμείν"
-  tag: "N-PRI"
-  sense: name
-  why: "ἐν Ἐλὼμ καὶ ἐν Σαλαμείν: a town where the Amorraios stayed, capitalized by Swete (compare Judges 1:35, the same account), not the lowercase σαλαμείν of Joshua 22:29, a kind of sacrifice (ταῖς θυσίαις σαλαμείν), which the form's first row gives."
-- word: "josh.19.48#1"
-  after: "[is]"
-  why: "αὕτη ἡ κληρονομία ...: a verbless clause, as josh.13.14."
 - word: "josh.19.49#5"
   sense: land
   why: "ἐμβατεῦσαι τὴν γῆν: the land of the allotment, not the earth."
@@ -2300,39 +1854,6 @@
 - word: "josh.19.46#7"
   english: "Ioppe"
   why: "πλησίον Ἰόππης: the genitive after \"near\" needs no \"of\"."
-- verse: "josh.19.51"
-  why: "Αὗται αἱ διαιρέσεις ἃς κατεκληρονόμησεν Ἐλεαζὰρ ... καὶ Ἰησοῦς ὁ τοῦ Ναυή καὶ οἱ ἄρχοντες: the whole subject, with the apposition ὁ τοῦ Ναυή and the rulers, belongs before the verb; the rules moved only \"Eleazar the priest and Joshua\", leaving \"allotted the [one] of Nun and the rulers\", a wrong object (rule fault: an apposition with a genitive name inside a moved subject is left behind). A verbless clause, so [are]."
-  literal:
-    - ["These", 1]
-    - ["[are]"]
-    - ["the distributions", 2, 3]
-    - ["which", 4]
-    - ["Eleazar", 6]
-    - ["the priest", 7, 8]
-    - ["and", 9]
-    - ["Iesous", 10]
-    - ["the [one] of Naue", 11, [12, unrendered], [13, name, "Ναυή"]]
-    - ["and", 14]
-    - ["the rulers", 15, 16]
-    - ["of the families", 17, [18, family, "πατριά"]]
-    - ["allotted", 5]
-    - ["in", 19]
-    - ["the tribes", 20, 21]
-    - ["of Israel", 22]
-    - ["according to", 23]
-    - ["lots", 24]
-    - ["in", 25]
-    - ["Selo", [26, name, "Σηλώ"]]
-    - ["in front of", 27]
-    - ["the Lord", 28, 29]
-    - ["beside", 30]
-    - ["the doors", 31, 32]
-    - ["of the tent", 33, 34]
-    - ["of the witness;", 35, 36]
-    - ["and", 37]
-    - ["they went", 38]
-    - ["to step into", [39, step-into, "ἐμβατεύω"]]
-    - ["the land.", 40, [41, land]]
 - word: "josh.20.7#11"
   english: ""
   why: "τῷ ὄρει τῷ Νεφθαλεί: the name in apposition with ὄρει after ἐν (as exod.31.18); its article took the dative \"to\"."
@@ -2408,16 +1929,9 @@
 - word: "josh.15.18#20"
   tag: "N-GSM"
   why: "ἐκ τοῦ ὄνου: the masculine article, the donkey (ὄνος, of either sex), not the feminine."
-- word: "josh.15.19#7"
-  sense: because
-  why: "ὅτι εἰς γῆν Νάγεβ δέδωκάς με: the reason for the plea for a blessing."
-- word: "josh.15.20#1"
-  after: "[is]"
-  why: "Αὕτη ἡ κληρονομία: verbless, \"This [is] the inheritance\"."
 - word: "josh.15.26#2"
   lemma: "Σήν"
   tag: "N-PRI"
-  sense: name
   why: "καὶ Σὴν καὶ Σαλμάα: a town in the list, not the possessive σήν \"your\"."
 - word: "josh.15.46#8"
   sense: near
@@ -2425,9 +1939,6 @@
 - word: "josh.16.8#6"
   tag: "N-NPN"
   why: "πορεύσεται τὰ ὅρια: the borders will go; subject, not object (rule fault as 15:6)."
-- word: "josh.16.8#18"
-  after: "[is]"
-  why: "αὕτη ἡ κληρονομία φυλῆς Ἐφράιμ: verbless, \"this [is] the inheritance\"."
 - word: "josh.16.10#29"
   english: "her/it"
   why: "ἔλαβεν αὐτήν: Gezer, a town; the feminine with no feminine noun before it, open form."

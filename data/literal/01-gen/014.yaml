@@ -202,9 +202,10 @@
     - ["Arioch", [14, name, "Ἀριώχ"]]
     - ["king", 15]
     - ["of Ellasar,", [16, name, "Ἐλλασάρ"]]
-    - ["the four", 17, 18]
     - ["these", 19]
+    - ["four", [17, absorbed], 18]
     - ["kings", 20]
+    - ["[are]"]
     - ["to", [21, to]]
     - ["the five.", 22, 23]
 
@@ -383,8 +384,8 @@
     - ["meeting", [6, meeting, "συνάντησις"]]
     - ["to him/it,", 7]
     - ["after", [8, after]]
-    - ["his", [9, infinitive], 11]
-    - ["returning", 10]
+    - ["his", 11]
+    - ["returning", [9, infinitive], 10]
     - ["from", 12]
     - ["the slaughter", 13, 14]
     - ["of Chodallogomor", [15, unrendered], [16, name, "Χοδαλλογόμορ"]]
@@ -396,9 +397,9 @@
     - ["the valley", 24, [25, valley, "κοιλάς"]]
     - ["Saue;", [26, unrendered], [27, name, "Σαυή"]]
     - ["this", 28]
+    - ["was", 29]
     - ["the plain", 30, [31, plain, "πεδίον"]]
-    - ["of king", 32]
-    - ["was.", 29]
+    - ["of king.", 32]
 
 - verse: 18
   status: draft

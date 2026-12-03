@@ -60,7 +60,7 @@
     - ["will not be opened", 4, [5, open, "ἀνοίγω"]]
     - ["until", 8]
     - ["together", 9]
-    - ["to the sun,", 10, 11]
+    - ["with the sun,", 10, 11]
     - ["and", 12]
     - ["further", 13]
     - ["they", 14]
@@ -102,6 +102,7 @@
     - ["in", 11]
     - ["it,", 12]
     - ["and", 13]
+    - ["[there]"]
     - ["were not", 14, 15]
     - ["built", [17, build, "οἰκοδομέω"]]
     - ["houses.", [16, house, "οἰκία"]]
@@ -226,11 +227,10 @@
     - ["of Phaathmoab", [2, name, "Φααθμωάβ"]]
     - ["to the sons", 3, 4]
     - ["of Iesous", [5, jeshua]]
-    - ["of Iobab,", [6, name, "Ἰωβάβ"]]
+    - ["Iobab,", [6, name, "Ἰωβάβ"]]
     - ["two thousand", 7]
     - ["eight hundred", [8, eight-hundred, "ὀκτακόσιοι"]]
-    - ["ten", 9]
-    - ["eight;", 10]
+    - ["eighteen;", [9, teen-phrase], [10, teen]]
 
 - verse: 12
   status: draft
@@ -489,7 +489,7 @@
   literal:
     - ["sons", 1]
     - ["of Phasedour,", [2, name, "Φασεδούρ"]]
-    - ["͵ one thousand two hundred", [3, one-thousand-two-hundred, "αςʹ"]]
+    - ["one thousand two hundred", [3, one-thousand-two-hundred, "αςʹ"]]
     - ["forty", 4]
     - ["seven;", 5]
 
@@ -499,8 +499,7 @@
     - ["sons", 1]
     - ["of Heram,", [2, name, "Ἡράμ"]]
     - ["thousand", [3, thousand, "χίλιοι"]]
-    - ["ten", 4]
-    - ["seven.", 5]
+    - ["seventeen.", [4, teen-phrase], [5, teen]]
 
 - verse: 43
   status: draft
@@ -823,6 +822,7 @@
     - ["their", 6]
     - ["maidservants,", 5]
     - ["these", 7]
+    - ["[are]"]
     - ["three hundred", [8, three-hundred, "τριακόσιοι"]]
     - ["thirty", 9]
     - ["seven;", 10]
@@ -858,9 +858,9 @@
     - ["into", 13]
     - ["treasure", 14]
     - ["golden", 15]
-    - ["͵ thousand,", [16, thousand, "χίλιοι"]]
-    - ["bowls", 17]
+    - ["thousand,", [16, thousand, "χίλιοι"]]
     - ["fifty", 18]
+    - ["bowls", 17]
     - ["and", 19]
     - ["mechonoth", [20, mechonoth, "μεχωνώθ"]]
     - ["of the priests", 21, 22]

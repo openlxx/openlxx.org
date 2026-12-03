@@ -8,7 +8,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you", 2]
+    - ["you,", 2]
     - ["bring near", [3, bring-near, "προσάγω"]]
     - ["to", [4, to]]
     - ["yourself", 5]
@@ -55,7 +55,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you", 2]
+    - ["you,", 2]
     - ["speak", [3, speak, "λαλέω"]]
     - ["to all", 4]
     - ["the wise", 5, 6]
@@ -82,7 +82,7 @@
     - ["And", 1]
     - ["these", 2]
     - ["[are]"]
-    - ["the robes", [3, absorbed], 4]
+    - ["the robes", 3, 4]
     - ["which", 5]
     - ["they will make;", 6]
     - ["the breastpiece", 7, [8, breastpiece, "περιστήθιον"]]
@@ -247,7 +247,7 @@
     - ["of Israel", 18]
     - ["in front of", 19]
     - ["[the]"]
-    - ["Lord", 20]
+    - ["lord", 20]
     - ["upon", 21]
     - ["his", 25]
     - ["two", [22, absorbed], 23]
@@ -307,7 +307,7 @@
     - ["according to", 8]
     - ["the fashion", 9, [10, fashion, "ῥυθμός"]]
     - ["of the shoulder-piece", 11, [12, shoulder-piece, "ἐπωμίς"]]
-    - ["you will make", 13]
+    - ["you will do", [13, do]]
     - ["it;", 14]
     - ["out of", 15]
     - ["gold", 16]
@@ -327,8 +327,8 @@
 - verse: 16
   status: draft
   literal:
-    - ["squared", [1, squared, "τετράγωνος"]]
-    - ["he/she/it will be,", 2]
+    - ["he/she/it will be", 2]
+    - ["squared,", [1, squared, "τετράγωνος"]]
     - ["double;", 3]
     - ["of span", [4, span, "σπιθαμή"]]
     - ["his/its", 7]
@@ -345,8 +345,8 @@
     - ["in", 3]
     - ["him/it", 4]
     - ["stone-set", [6, stone-set, "κατάλιθος"]]
-    - ["weaving", [5, weaving, "ὕφασμα"]]
-    - ["four-rowed.", [7, four-rowed, "τετράστιχος"]]
+    - ["four-rowed", [7, four-rowed, "τετράστιχος"]]
+    - ["weaving.", [5, weaving, "ὕφασμα"]]
     - ["He/she/it will be", 10]
     - ["row", [8, row, "στίχος"]]
     - ["of stones;", 9]
@@ -414,8 +414,7 @@
     - ["the names", 6, 7]
     - ["of the sons", 8, 9]
     - ["of Israel", 10]
-    - ["ten", 11]
-    - ["two,", 12]
+    - ["twelve,", [11, teen-phrase], [12, teen]]
     - ["according to", 13]
     - ["their", 16]
     - ["names;", [14, absorbed], 15]
@@ -427,8 +426,7 @@
     - ["the name", 21, 22]
     - ["be", {cont: 23}]
     - ["into", 24]
-    - ["ten", 25]
-    - ["two", 26]
+    - ["twelve", [25, teen-phrase], [26, teen]]
     - ["tribes.", 27]
 
 - verse: 22
@@ -519,7 +517,7 @@
     - ["the holy", 22, 23]
     - ["in front of", 24]
     - ["[the]"]
-    - ["Lord;", 25]
+    - ["lord;", 25]
     - ["and", 26]
     - ["Aaron", 28]
     - ["will carry", 27]
@@ -530,7 +528,7 @@
     - ["the breast", 35, [36, breast, "στῆθος"]]
     - ["in front of", 37]
     - ["[the]"]
-    - ["Lord", 38]
+    - ["lord", 38]
     - ["through", 39]
     - ["all.", 40]
 
@@ -556,7 +554,7 @@
     - ["edging", [8, edging, "ᾤα"]]
     - ["having", 9]
     - ["round about", 10]
-    - ["of the opening,", 11, [12, opening, "περιστόμιον"]]
+    - ["the opening,", 11, [12, opening, "περιστόμιον"]]
     - ["work", 13]
     - ["of weaver,", [14, weaver, "ὑφάντης"]]
     - ["the coupling", 15, [16, coupling, "συμβολή"]]
@@ -570,7 +568,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you will make", 2]
+    - ["you will do", [2, do]]
     - ["under", 3]
     - ["the hem", 4, [5, hem, "λῶμα"]]
     - ["of the undergarment", 6, [7, undergarment, "ὑποδύτης"]]
@@ -633,7 +631,7 @@
     - ["the holy", 13, 14]
     - ["in front of", 15]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["and", 17]
     - ["to [him] coming out,", [18, come-out, "ἔξειμι"]]
     - ["so that", 19]
@@ -645,8 +643,8 @@
     - ["And", 1]
     - ["you will make", 2]
     - ["golden", 4]
-    - ["plate", [3, plate, "πέταλον"]]
-    - ["pure,", [5, pure]]
+    - ["pure", [5, pure]]
+    - ["plate,", [3, plate, "πέταλον"]]
     - ["and", 6]
     - ["you will figure", [7, figure, "ἐκτυπόω"]]
     - ["in", 8]
@@ -654,7 +652,7 @@
     - ["figured work", [10, figured-work, "ἐκτύπωμα"]]
     - ["of seal,", [11, seal, "σφραγίς"]]
     - ["holy thing", [12, holy-thing, "ἁγίασμα"]]
-    - ["of [the] Lord.", 13]
+    - ["of [the] lord.", 13]
 
 - verse: 37
   status: draft
@@ -708,7 +706,7 @@
     - ["to them", 34]
     - ["in front of", 35]
     - ["[the]"]
-    - ["Lord.", 36]
+    - ["lord.", 36]
 
 - verse: 39
   status: draft

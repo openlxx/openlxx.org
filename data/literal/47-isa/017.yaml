@@ -32,8 +32,9 @@
     - ["and", 8]
     - ["rest,", 9]
     - ["and", 10]
-    - ["the [one] pursuing", 13, 14]
-    - ["will not be;", 11, 12]
+    - ["[there]"]
+    - ["will not be", 11, 12]
+    - ["the [one] pursuing;", 13, 14]
 
 - verse: 3
   status: draft
@@ -58,17 +59,17 @@
     - ["you", 20]
     - ["are", 22]
     - ["better", [21, better, "βελτίων"]]
-    - ["of the sons", 23, 24]
+    - ["than the sons", 23, 24]
     - ["of Israel", 25]
     - ["and", 26]
-    - ["of their", 29]
+    - ["than their", 29]
     - ["glory.", [27, absorbed], 28]
 
 - verse: 4
   status: draft
   literal:
     - ["These", 1]
-    - ["[the] Lord Sabaoth", 3, 4]
+    - ["[the] lord Sabaoth", 3, 4]
     - ["says,", 2]
     - ["[There] will be", 5]
     - ["in", 6]
@@ -138,7 +139,7 @@
     - ["branches", [21, absorbed], 22]
     - ["be left.", [24, leave, "καταλείπω"]]
     - ["These", 25]
-    - ["the Lord God", 27, 28, 29]
+    - ["the lord God", 27, 28, 29]
     - ["of Israel", 30]
     - ["says.", 26]
 
@@ -147,9 +148,9 @@
   literal:
     - ["On that", 3]
     - ["day", [1, absorbed], 2]
-    - ["having relied", [4, rely]]
     - ["the human", 6, 7]
     - ["will be", 5]
+    - ["having relied", [4, rely]]
     - ["upon", 8]
     - ["the [one] having made", 9, 10]
     - ["him,", 11]
@@ -218,7 +219,7 @@
     - ["your", 7]
     - ["savior,", [5, absorbed], 6]
     - ["and", 8]
-    - ["of [the] Lord", 9]
+    - ["of [the] lord", 9]
     - ["your", 12]
     - ["helper", [10, absorbed], [11, helper, "βοηθός"]]
     - ["you did not remember.", 13, [14, remember, "μιμνῄσκω"]]
@@ -283,13 +284,13 @@
   status: draft
   literal:
     - ["as", 1]
-    - ["many", 3]
+    - ["much", 3]
     - ["water", 2]
-    - ["nations", 4]
-    - ["many,", 5]
+    - ["many", 5]
+    - ["nations,", 4]
     - ["as", 6]
-    - ["of water", 7]
-    - ["many", 8]
+    - ["of much", 8]
+    - ["water", 7]
     - ["with violence", [9, violence, "βία"]]
     - ["of being carried.", [10, carry, "φέρω"]]
     - ["And", 11]
@@ -298,8 +299,8 @@
     - ["off,", {cont: 12}]
     - ["and", 14]
     - ["far", 15]
-    - ["him", 16]
     - ["he/she/it will pursue", [17, pursue, "διώκω"]]
+    - ["him", 16]
     - ["as", 18]
     - ["powder", [19, powder, "χνοῦς"]]
     - ["of straw", [20, straw, "ἄχυρον"]]

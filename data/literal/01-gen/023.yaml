@@ -11,10 +11,10 @@
     - ["the life", 3, 4]
     - ["of Sarra", 5]
     - ["came to be", 1]
-    - ["years", 6]
     - ["one hundred", 7]
     - ["twenty", 8]
-    - ["seven.", 9]
+    - ["seven", 9]
+    - ["years.", 6]
 
 - verse: 2
   status: draft
@@ -62,11 +62,11 @@
 - verse: 4
   status: draft
   literal:
-    - ["Sojourner", 1]
-    - ["and", 2]
-    - ["temporary resident", [3, temporary-resident, "παρεπίδημος"]]
     - ["I", 4]
     - ["am", 5]
+    - ["sojourner", 1]
+    - ["and", 2]
+    - ["temporary resident", [3, temporary-resident, "παρεπίδημος"]]
     - ["with", 6]
     - ["you;", 7]
     - ["therefore", 9]
@@ -97,7 +97,7 @@
 - verse: 6
   status: draft
   literal:
-    - ["lord;", [1, master]]
+    - ["lord;", 1]
     - ["but", 3]
     - ["hear", [2, hear, "ἀκούω"]]
     - ["us.", 4]
@@ -229,7 +229,7 @@
     - ["Beside", 1]
     - ["me", 2]
     - ["come to be,", [3, come-to-be, "γίνομαι"]]
-    - ["lord,", [4, master]]
+    - ["lord,", 4]
     - ["and", 5]
     - ["hear", [6, hear, "ἀκούω"]]
     - ["me.", 7]
@@ -301,7 +301,7 @@
 - verse: 15
   status: draft
   literal:
-    - ["lord,", [1, master]]
+    - ["lord,", 1]
     - ["for", 3]
     - ["I have heard;", 2]
     - ["of four hundred", 4]

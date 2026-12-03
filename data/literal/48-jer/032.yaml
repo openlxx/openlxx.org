@@ -11,7 +11,7 @@
     - ["having come to be", [3, attributive], 4]
     - ["from", [5, from]]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["to", [7, to]]
     - ["Ieremias", 8]
     - ["in", 9]
@@ -57,10 +57,10 @@
     - ["which", 2]
     - ["the king", 5, 6]
     - ["Sedekias", [7, name, "Σεδεκίας"]]
-    - ["saying", 8]
     - ["shut", 3]
     - ["him", 4]
-    - ["in,", {cont: 3}]
+    - ["in", {cont: 3}]
+    - ["saying,", 8]
     - ["Because of", [9, because-of]]
     - ["what", 10]
     - ["you", 11]
@@ -68,7 +68,7 @@
     - ["saying,", 13]
     - ["So", 14]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["said,", 15]
     - ["Behold", [17, behold]]
     - ["I", 18]
@@ -81,7 +81,7 @@
     - ["of Babylon", 26]
     - ["and", 27]
     - ["he/she/it will take", 28]
-    - ["her,", 29]
+    - ["it,", 29]
 
 - verse: 4
   status: draft
@@ -92,7 +92,7 @@
     - ["out of", 6]
     - ["hand", 7]
     - ["of the Chaldaioi,", 8, 9]
-    - ["that", 10]
+    - ["because", [10, because]]
     - ["to handing over", [11, handing-over]]
     - ["he/she/it will be handed over", 12]
     - ["into", 13]
@@ -130,7 +130,7 @@
   literal:
     - ["And", 1]
     - ["word", 2]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["came to be", 4]
     - ["to", [5, to]]
     - ["Ieremias", 6]
@@ -156,7 +156,7 @@
     - ["field", [14, absorbed], 15]
     - ["in", [17, attributive], 18]
     - ["Anathoth,", [19, name, "Ἀναθώθ"]]
-    - ["that", 20]
+    - ["because", [20, because]]
     - ["to you", 21]
     - ["[is]"]
     - ["judgment", 22]
@@ -190,7 +190,7 @@
     - ["of Beniamin", 25]
     - ["the [one] in", 26, 27]
     - ["Anathoth,", [28, name, "Ἀναθώθ"]]
-    - ["that", 29]
+    - ["because", [29, because]]
     - ["to you", 30]
     - ["[is]"]
     - ["decision", 31]
@@ -205,7 +205,7 @@
     - ["that", 39]
     - ["he/she/it is", 42]
     - ["word", 40]
-    - ["of [the] Lord,", 41]
+    - ["of [the] lord,", 41]
 
 - verse: 9
   status: draft
@@ -305,12 +305,12 @@
   status: draft
   literal:
     - ["So", 1]
-    - ["[the] Lord Almighty", 3, 4]
+    - ["[the] lord Almighty", 3, 4]
     - ["said,", 2]
     - ["Take", 5]
-    - ["the scroll", 6, 7]
-    - ["of the property", 8, [9, property, "κτῆσις"]]
     - ["this", 10]
+    - ["scroll", [6, absorbed], 7]
+    - ["of the property", 8, [9, property, "κτῆσις"]]
     - ["and", 11]
     - ["the scroll", 12, 13]
     - ["read", [14, attributive], [15, read, "ἀναγινώσκω"]]
@@ -328,10 +328,10 @@
 - verse: 15
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["so", 2]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["said,", 3]
     - ["Further", 5]
     - ["fields", [7, field, "ἀγρός"]]
@@ -351,10 +351,10 @@
     - ["I prayed", [2, pray, "προσεύχομαι"]]
     - ["to", [3, to]]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["after", [5, after]]
-    - ["my", [6, infinitive], 8]
-    - ["giving", 7]
+    - ["my", 8]
+    - ["giving", [6, infinitive], 7]
     - ["the scroll", 9, 10]
     - ["of the property", 11, [12, property, "κτῆσις"]]
     - ["to", [13, to]]
@@ -366,8 +366,8 @@
 - verse: 17
   status: draft
   literal:
-    - ["The [one] being,", 1, 2]
-    - ["Lord,", 3]
+    - ["The [one] being", 1, 2]
+    - ["lord,", 3]
     - ["you", 4]
     - ["made", 5]
     - ["the heaven", 6, 7]
@@ -390,7 +390,7 @@
 - verse: 18
   status: draft
   literal:
-    - ["making", 1]
+    - ["doing", [1, do]]
     - ["mercy", 2]
     - ["into", 3]
     - ["thousands", [4, thousand, "χιλιάς"]]
@@ -412,7 +412,7 @@
   status: draft
   literal:
     - ["[the]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["of great", 2]
     - ["counsel", 3]
     - ["and", 4]
@@ -424,7 +424,7 @@
     - ["and", 14]
     - ["great-named", [15, great-named, "μεγαλώνυμος"]]
     - ["[the]"]
-    - ["Lord;", 16]
+    - ["lord;", 16]
     - ["your", 19]
     - ["eyes", [17, absorbed], 18]
     - ["[are]"]
@@ -538,8 +538,8 @@
     - ["to befall", [25, befall, "συμβαίνω"]]
     - ["them", 26]
     - ["all", 27]
-    - ["the bad", 28, 29]
-    - ["these.", 30]
+    - ["these", 30]
+    - ["bad.", [28, absorbed], 29]
 
 - verse: 24
   status: draft
@@ -601,7 +601,7 @@
   literal:
     - ["And", 1]
     - ["word", 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
     - ["me", 6]
@@ -612,7 +612,7 @@
   literal:
     - ["I", 1]
     - ["[am]"]
-    - ["the Lord God", 2, 3, 4]
+    - ["the lord God", 2, 3, 4]
     - ["of every", [5, every]]
     - ["flesh,", 6]
     - ["will", [7, question], [10, hide, "κρύπτω"]]
@@ -627,7 +627,7 @@
     - ["Because of", [1, because-of]]
     - ["this", 2]
     - ["so", 3]
-    - ["the Lord God", 5, 6, 7]
+    - ["the lord God", 5, 6, 7]
     - ["of Israel", 8]
     - ["said,", 4]
     - ["Having been given", 9]
@@ -640,7 +640,7 @@
     - ["of Babylon,", 17]
     - ["and", 18]
     - ["he/she/it will take", 19]
-    - ["her,", 20]
+    - ["it,", 20]
 
 - verse: 29
   status: draft
@@ -680,7 +680,7 @@
 - verse: 30
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["the sons", 3, 4]
     - ["of Israel", 5]
     - ["and", 6]
@@ -700,7 +700,7 @@
 - verse: 31
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["upon", 2]
     - ["my", 5]
     - ["wrath", [3, absorbed], 4]
@@ -813,7 +813,7 @@
     - ["ravine", [9, ravine, "φάραγξ"]]
     - ["of son", 10]
     - ["of Hennom", [11, name, "Ἑννόμ"]]
-    - ["of bringing up", [12, infinitive], 13]
+    - ["to bring up", [12, infinitive], 13]
     - ["their", 16]
     - ["sons", [14, absorbed], 15]
     - ["and", 17]
@@ -829,7 +829,7 @@
     - ["upon", 31]
     - ["my", 33]
     - ["heart,", 32]
-    - ["of making", [34, infinitive], 35]
+    - ["to do", [34, infinitive], [35, do]]
     - ["this", 38]
     - ["abomination", [36, absorbed], 37]
     - ["to", [39, to]]
@@ -842,7 +842,7 @@
     - ["And", 1]
     - ["now", 2]
     - ["so", 3]
-    - ["the Lord God", 5, 6, 7]
+    - ["the lord God", 5, 6, 7]
     - ["of Israel", 8]
     - ["said", 4]
     - ["upon", 9]
@@ -888,8 +888,9 @@
     - ["great", 22]
     - ["provocation,", [21, provocation, "παροξυσμός"]]
     - ["and", 23]
-    - ["I will turn again", 24]
+    - ["I will turn", 24]
     - ["them", 25]
+    - ["again", {cont: 24}]
     - ["into", 26]
     - ["this", 29]
     - ["place,", [27, absorbed], 28]
@@ -969,8 +970,9 @@
   literal:
     - ["And", 1]
     - ["I will visit", [2, visit, "ἐπισκέπτομαι"]]
-    - ["to deal well", [3, infinitive], [4, deal-well, "ἀγαθόω"]]
-    - ["them,", 5]
+    - ["to deal", [3, infinitive], [4, deal-well, "ἀγαθόω"]]
+    - ["them", 5]
+    - ["well,", {cont: 4}]
     - ["and", 6]
     - ["I will plant", [7, plant, "φυτεύω"]]
     - ["them", 8]
@@ -991,10 +993,10 @@
 - verse: 42
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["so", 2]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["said,", 3]
     - ["According as", 5]
     - ["I brought on", [6, bring-on, "ἐπάγω"]]
@@ -1002,9 +1004,9 @@
     - ["this", 10]
     - ["people", [8, absorbed], 9]
     - ["all", 11]
-    - ["the great", 12, [14, attributive], 15]
-    - ["bad", 13]
-    - ["these,", 16]
+    - ["these", 16]
+    - ["great", [12, absorbed], [14, attributive], 15]
+    - ["bad,", 13]
     - ["so", 17]
     - ["I", 18]
     - ["will bring on", [19, bring-on, "ἐπάγω"]]
@@ -1029,8 +1031,8 @@
     - ["which", 8]
     - ["you", 9]
     - ["say,", 10]
-    - ["Untrodden", [11, untrodden, "ἄβατος"]]
-    - ["she will be", 12]
+    - ["She will be", 12]
+    - ["untrodden", [11, untrodden, "ἄβατος"]]
     - ["from", 13]
     - ["humans", 14]
     - ["and", 15]
@@ -1062,7 +1064,7 @@
     - ["of Beniamin", 16]
     - ["and", 17]
     - ["round about", 18]
-    - ["of Ierousalem", [19, unrendered], [20, name, "Ἰερουσαλήμ"]]
+    - ["Ierousalem", [19, unrendered], [20, name, "Ἰερουσαλήμ"]]
     - ["and", 21]
     - ["in", 22]
     - ["cities", 23]

@@ -21,9 +21,9 @@
     - ["the words", [11, absorbed], 12]
     - ["which", 13]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["said", 14]
-    - ["to make", 16]
+    - ["to do", [16, do]]
     - ["them.", 17]
 
 - verse: 2
@@ -31,7 +31,7 @@
   literal:
     - ["Six", 1]
     - ["days", 2]
-    - ["you will make", 3]
+    - ["you will do", [3, do]]
     - ["works,", 4]
     - ["but", 6]
     - ["on the seventh", 5, [8, attributive], 9]
@@ -41,13 +41,14 @@
     - ["holy,", 11]
     - ["sabbaths", 12]
     - ["rest", [13, rest, "ἀνάπαυσις"]]
-    - ["to [the] Lord;", 14]
+    - ["to [the] lord;", 14]
+    - ["let", 21]
     - ["all", 15]
     - ["the [one] making", 16, 17]
     - ["work", 18]
     - ["in", 19]
     - ["it", 20]
-    - ["let expire.", 21]
+    - ["expire.", {cont: 21}]
 
 - verse: 3
   status: draft
@@ -61,8 +62,9 @@
     - ["on the day", 8, 9]
     - ["of the sabbaths;", 10, 11]
     - ["I", 12]
+    - ["[am]"]
     - ["[the]"]
-    - ["Lord.", 13]
+    - ["lord.", 13]
 
 - verse: 4
   status: draft
@@ -81,7 +83,7 @@
     - ["the utterance", [11, absorbed], 12]
     - ["which", 13]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["directed", 14]
     - ["saying", 16]
 
@@ -93,13 +95,13 @@
     - ["you", 3]
     - ["yourselves", [4, intensive]]
     - ["removed portion", [5, removed-portion, "ἀφαίρεμα"]]
-    - ["to [the] Lord;", 6]
+    - ["to [the] lord;", 6]
     - ["all", 7]
     - ["the [one] assenting", 8, [9, assent, "καταδέχομαι"]]
     - ["with the heart", 10, 11]
     - ["will carry", 12]
     - ["the firstfruits", 13, [14, firstfruit, "ἀπαρχή"]]
-    - ["to [the] Lord,", 15]
+    - ["to [the] lord,", 15]
     - ["gold", 16]
     - ["silver", 17]
     - ["bronze,", 18]
@@ -151,17 +153,18 @@
   status: draft
   literal:
     - ["And", 1]
+    - ["let", [9, work, "ἐργάζομαι"]]
     - ["every", [2, every]]
     - ["wise", 3]
     - ["in the heart", 4, 5]
     - ["in", 6]
     - ["you", 7]
     - ["having come", 8]
-    - ["let work", [9, work, "ἐργάζομαι"]]
+    - ["work", {cont: 9}]
     - ["all", 10]
     - ["as many as", 11]
     - ["[the]"]
-    - ["Lord", 13]
+    - ["lord", 13]
     - ["directed;", 12]
 
 - verse: 11
@@ -303,7 +306,7 @@
     - ["and", 16]
     - ["they carried", 17]
     - ["removed portion", [18, removed-portion, "ἀφαίρεμα"]]
-    - ["to [the] Lord", 19]
+    - ["to [the] lord", 19]
     - ["into", 20]
     - ["all", 21]
     - ["the works", 22, 23]
@@ -352,7 +355,7 @@
     - ["carried", 29]
     - ["removed portions", [30, removed-portion, "ἀφαίρεμα"]]
     - ["of gold", 31]
-    - ["to [the] Lord.", 32]
+    - ["to [the] lord.", 32]
 
 - verse: 23
   status: draft
@@ -383,7 +386,7 @@
     - ["and", 9]
     - ["bronze,", 10]
     - ["the removed portions", 11, [12, removed-portion, "ἀφαίρεμα"]]
-    - ["to [the] Lord;", 13]
+    - ["to [the] lord;", 13]
     - ["and", 14]
     - ["beside", 15]
     - ["whom", 16]
@@ -430,7 +433,7 @@
     - ["mind", [7, absorbed], 8]
     - ["in", 10]
     - ["wisdom", 11]
-    - ["they spun", [12, spin, "νήθω"]]
+    - ["spun", [12, spin, "νήθω"]]
     - ["the goat's", 13, [15, attributive], [16, goats, "αἴγειος"]]
     - ["hairs.", 14]
 
@@ -475,14 +478,14 @@
     - ["mind", [8, absorbed], 9]
     - ["was carrying", 7]
     - ["having gone in", 11]
-    - ["to make", 12]
+    - ["to do", [12, do]]
     - ["all", 13]
     - ["the works", 14, 15]
     - ["as many as", 16]
     - ["[the]"]
-    - ["Lord", 18]
+    - ["lord", 18]
     - ["directed", 17]
-    - ["to make", 19]
+    - ["to do", [19, do]]
     - ["them", 20]
     - ["through", 21]
     - ["Moyses,", 22]
@@ -490,7 +493,7 @@
     - ["of Israel", 26]
     - ["carried", 23]
     - ["removed portion", [27, removed-portion, "ἀφαίρεμα"]]
-    - ["to [the] Lord.", 28]
+    - ["to [the] lord.", 28]
 
 - verse: 30
   status: draft
@@ -506,8 +509,7 @@
     - ["out of", 11]
     - ["name", 12]
     - ["Beseleel", [13, unrendered], [14, name, "Βεσελεήλ"]]
-    - ["the [one]", 15]
-    - ["of Oureias", [16, unrendered], [17, name, "Οὐρείας"]]
+    - ["the [one] of Oureias", 15, [16, unrendered], [17, name, "Οὐρείας"]]
     - ["the [one of] Or", [18, unrendered], [19, name, "Ὤρ"]]
     - ["out of", 20]
     - ["tribe", 21]
@@ -581,15 +583,16 @@
 - verse: 35
   status: draft
   literal:
-    - ["he/she/it filled full", 1]
+    - ["he/she/it filled", 1]
     - ["them", 2]
+    - ["full", {cont: 1}]
     - ["with wisdom", 3]
     - ["and", 4]
     - ["intelligence", 5]
     - ["of mind,", 6]
     - ["all", 7]
     - ["to comprehend", 8]
-    - ["to make", 9]
+    - ["to do", [9, do]]
     - ["the works", 10, 11]
     - ["of the holy,", 12, 13]
     - ["and", 14]
@@ -601,7 +604,7 @@
     - ["with the scarlet", 20, 21]
     - ["and", 22]
     - ["with the fine linen,", 23, [24, fine-linen, "βύσσος"]]
-    - ["to make", 25]
+    - ["to do", [25, do]]
     - ["every", [26, every]]
     - ["work", 27]
     - ["of architecture", [28, architecture, "ἀρχιτεκτονία"]]

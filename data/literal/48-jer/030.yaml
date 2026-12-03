@@ -13,14 +13,14 @@
     - ["Ieremias", 6]
     - ["from", [7, from]]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["to say", 9]
 
 - verse: 2
   status: draft
   literal:
     - ["So", 1]
-    - ["the Lord God", 3, 4, 5]
+    - ["the lord God", 3, 4, 5]
     - ["of Israel", 6]
     - ["said", 2]
     - ["saying,", 7]
@@ -37,12 +37,12 @@
 - verse: 3
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["behold", [2, behold]]
     - ["days", 3]
     - ["come,", 4]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["affirms,", 5]
     - ["and", 7]
     - ["I will turn back", [8, turn-back, "ἀποστρέφω"]]
@@ -53,7 +53,7 @@
     - ["and", 14]
     - ["Iouda,", [15, name, "Ἰουδά"]]
     - ["[the]"]
-    - ["Lord", 17]
+    - ["lord", 17]
     - ["said,", 16]
     - ["and", 18]
     - ["I will turn", [19, turn-back, "ἀποστρέφω"]]
@@ -74,10 +74,11 @@
   literal:
     - ["And", 1]
     - ["these", 2]
-    - ["words", [3, absorbed], 4]
+    - ["[are]"]
+    - ["the words", 3, 4]
     - ["which", 5]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["spoke", 6]
     - ["upon", 8]
     - ["Israel", 9]
@@ -89,14 +90,15 @@
   literal:
     - ["So", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said,", 2]
     - ["Voice", 4]
     - ["of fear", 5]
     - ["you will hear;", 6]
     - ["fear,", 7]
     - ["and", 8]
-    - ["[there] is not", 9, 10]
+    - ["[there]"]
+    - ["is not", 9, 10]
     - ["peace.", 11]
 
 - verse: 6
@@ -136,7 +138,7 @@
 - verse: 7
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["great", 2]
     - ["[is]"]
     - ["that", 5]
@@ -161,7 +163,7 @@
     - ["that", 8]
     - ["day,", [6, absorbed], 7]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["said,", 9]
     - ["I will crush", [11, crush, "συντρίβω"]]
     - ["the yoke", 12, 13]
@@ -183,7 +185,7 @@
   literal:
     - ["and", 1]
     - ["they work", [2, work, "ἐργάζομαι"]]
-    - ["to the Lord", 3, 4]
+    - ["to the lord", [3, absorbed], 4]
     - ["their", 6]
     - ["God,", 5]
     - ["and", 7]
@@ -198,7 +200,7 @@
   literal:
     - ["So", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said,", 2]
     - ["I set up", [4, set-up, "ἀνίστημι"]]
     - ["crushing,", 5]
@@ -210,7 +212,8 @@
 - verse: 13
   status: draft
   literal:
-    - ["[there] is not", 1, 2]
+    - ["[there]"]
+    - ["is not", 1, 2]
     - ["[one]"]
     - ["judging", 3]
     - ["your", 5]
@@ -219,8 +222,8 @@
     - ["aching", [7, aching, "ἀλγηρός"]]
     - ["you were cured,", [8, cure, "ἰατρεύω"]]
     - ["benefit", [9, benefit, "ὠφέλεια"]]
-    - ["to you", 10]
-    - ["is not.", 11, 12]
+    - ["is not", 11, 12]
+    - ["to you.", 10]
 
 - verse: 14
   status: draft
@@ -231,7 +234,7 @@
     - ["forgot", 5]
     - ["you,", 6]
     - ["they will not question at all;", 7, 8, [9, question, "ἐπερωτάω"]]
-    - ["that", 10]
+    - ["because", [10, because]]
     - ["plague", 11]
     - ["of enemy", 12]
     - ["I hit", [13, hit, "παίω"]]
@@ -239,7 +242,7 @@
     - ["solid", [16, solid, "στερεός"]]
     - ["discipline,", 15]
     - ["upon", 17]
-    - ["every", [18, every]]
+    - ["all", 18]
     - ["your", 20]
     - ["unrighteousness", 19]
     - ["your", 24]
@@ -270,7 +273,7 @@
     - ["your", 24]
     - ["sins", [22, absorbed], 23]
     - ["were multiplied,", [21, multiply, "πληθύνω"]]
-    - ["they made", 25]
+    - ["they did", [25, do]]
     - ["these", 26]
     - ["to you;", 27]
     - ["and", 28]
@@ -300,7 +303,7 @@
     - ["I will cure", [9, cure, "ἰατρεύω"]]
     - ["you,", 10]
     - ["[the]"]
-    - ["Lord", 12]
+    - ["lord", 12]
     - ["affirms;", 11]
     - ["that", 13]
     - ["sown", [14, sow, "σπείρω"]]
@@ -318,7 +321,7 @@
   literal:
     - ["So", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said,", 2]
     - ["Behold", [4, behold]]
     - ["I", 5]
@@ -401,7 +404,7 @@
     - ["they will turn back", 18]
     - ["to", [19, to]]
     - ["me,", 20]
-    - ["that", 21]
+    - ["because", [21, because]]
     - ["who", 22]
     - ["is", 23]
     - ["this", 24]
@@ -413,15 +416,15 @@
     - ["to", [31, to]]
     - ["me,", 32]
     - ["[the]"]
-    - ["Lord", 34]
+    - ["lord", 34]
     - ["affirms?", 33]
 
 - verse: 23
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["wrath", 2]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
     - ["went forth", 4]
     - ["hot-tempered,", [5, hot-tempered, "θυμώδης"]]
     - ["turning", [8, turn, "στρέφω"]]
@@ -436,10 +439,10 @@
   literal:
     - ["Wrath", 4]
     - ["of fury", 5]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["will not turn back at all", 1, 2, [3, turn-back, "ἀποστρέφω"]]
     - ["until", 7]
-    - ["he/she/it make,", 8]
+    - ["he/she/it do,", [8, do]]
     - ["and", 9]
     - ["until", 10]
     - ["he/she/it install", [11, install, "καθίστημι"]]

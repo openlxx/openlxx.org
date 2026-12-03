@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -25,8 +25,8 @@
     - ["let them take", [6, take, "λαμβάνω"]]
     - ["to me", 7]
     - ["olive", [9, olive, "ἐλάινος"]]
-    - ["oil", 8]
     - ["clean", 10]
+    - ["oil", 8]
     - ["beaten", [11, beat, "κόπτω"]]
     - ["into", 12]
     - ["light,", 13]
@@ -39,7 +39,7 @@
   status: draft
   literal:
     - ["outside", 1]
-    - ["of the veil", 2, 3]
+    - ["the veil", 2, 3]
     - ["in", 4]
     - ["the tent", 5, 6]
     - ["of the witness;", 7, 8]
@@ -55,7 +55,7 @@
     - ["morning", 19]
     - ["in sight of", 20]
     - ["[the]"]
-    - ["Lord", 21]
+    - ["lord", 21]
     - ["continually;", [22, continually, "ἐνδελεχῶς"]]
     - ["lawful", [23, lawful, "νόμιμος"]]
     - ["everlasting", 24]
@@ -74,7 +74,7 @@
     - ["the lamps", 7, [8, lamp, "λύχνος"]]
     - ["in front of", 9]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["until", 11]
     - ["the morning.", 12, 13]
 
@@ -113,7 +113,7 @@
     - ["table", 13]
     - ["in front of", 16]
     - ["[the]"]
-    - ["Lord.", 17]
+    - ["lord.", 17]
 
 - verse: 7
   status: draft
@@ -133,7 +133,7 @@
     - ["into", 14]
     - ["remembrance", 15]
     - ["lying forth", [16, lie-forth, "πρόκειμαι"]]
-    - ["to the Lord.", 17, 18]
+    - ["to the lord.", 17, 18]
 
 - verse: 8
   status: draft
@@ -143,7 +143,7 @@
     - ["he/she/it will set forth", [5, set-forth, "προτίθημι"]]
     - ["in front of", 6]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["through", 8]
     - ["all,", 9]
     - ["in sight of", 10]
@@ -175,7 +175,7 @@
     - ["of them", 20]
     - ["from", 21]
     - ["the [things] being made sacrifice", 22, [23, make-sacrifice, "θυσιάζω"]]
-    - ["to the Lord,", 24, 25]
+    - ["to the lord,", 24, 25]
     - ["lawful", [26, lawful, "νόμιμος"]]
     - ["everlasting", 27]
     - ["[thing]."]
@@ -246,14 +246,14 @@
     - ["him", 7]
     - ["through", 8]
     - ["ordinance", [9, ordinance, "πρόσταγμα"]]
-    - ["of [the] Lord.", 10]
+    - ["of [the] lord.", 10]
 
 - verse: 13
   status: draft
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -265,7 +265,7 @@
     - ["Bring out", [1, bring-out, "ἐξάγω"]]
     - ["the [one] having cursed", 2, [3, curse, "καταράομαι"]]
     - ["outside", 4]
-    - ["of the encampment,", 5, 6]
+    - ["the encampment,", 5, 6]
     - ["and", 7]
     - ["all", 9]
     - ["the [ones] having heard", 10, 11]
@@ -298,7 +298,7 @@
     - ["curse", [13, curse, "καταράομαι"]]
     - ["God,", 14]
     - ["sin", 15]
-    - ["he/she/it will take,", 16]
+    - ["will take,", 16]
 
 - verse: 16
   status: draft
@@ -306,7 +306,7 @@
     - ["but", 2]
     - ["calling by name", 1]
     - ["the name", 3, 4]
-    - ["of [the] Lord", 5]
+    - ["of [the] lord", 5]
     - ["by death", 6]
     - ["let him be put to death;", [7, put-to-death, "θανατόω"]]
     - ["with stones", 8]
@@ -323,10 +323,10 @@
     - ["if", [17, if]]
     - ["indigenous,", [19, indigenous, "αὐτόχθων"]]
     - ["in", 20]
-    - ["his", [21, infinitive], 23]
-    - ["calling by name", [22, call-by-name, "ὀνομάζω"]]
+    - ["his", 23]
+    - ["calling by name", [21, infinitive], [22, call-by-name, "ὀνομάζω"]]
     - ["the name", 24, 25]
-    - ["of [the] Lord", 26]
+    - ["of [the] lord", 26]
     - ["let him/her/it expire.", 27]
 
 - verse: 17
@@ -369,7 +369,7 @@
     - ["blemish", [5, blemish, "μῶμος"]]
     - ["to the neighbor,", 6, 7]
     - ["as", 8]
-    - ["he/she/it made", 9]
+    - ["he/she/it did", [9, do]]
     - ["to him,", 10]
     - ["likewise", 11]
     - ["he/she/it will be done in return", [12, do-in-return, "ἀντιποιέω"]]
@@ -420,7 +420,7 @@
     - ["because", [9, because]]
     - ["I", 10]
     - ["am", 11]
-    - ["the Lord your God,", 12, 13, 14, 15]
+    - ["the lord your God,", 12, 13, 14, 15]
 
 - verse: 23
   status: draft
@@ -434,7 +434,7 @@
     - ["they brought out", [8, bring-out, "ἐξάγω"]]
     - ["the [one] having cursed", 9, [10, curse, "καταράομαι"]]
     - ["outside", 11]
-    - ["of the encampment", 12, 13]
+    - ["the encampment", 12, 13]
     - ["and", 14]
     - ["stoned", 15]
     - ["him", 16]
@@ -446,6 +446,6 @@
     - ["made", 23]
     - ["according as", 24]
     - ["[the]"]
-    - ["Lord", 26]
+    - ["lord", 26]
     - ["directed", 25]
     - ["Moyses.", [27, unrendered], 28]

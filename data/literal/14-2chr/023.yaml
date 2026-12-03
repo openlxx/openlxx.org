@@ -91,7 +91,7 @@
     - ["reign,", {cont: 29}]
     - ["just as", 30]
     - ["[the]"]
-    - ["Lord", 32]
+    - ["lord", 32]
     - ["spoke", 31]
     - ["upon", 33]
     - ["the house", 34, 35]
@@ -105,7 +105,7 @@
     - ["[is]"]
     - ["word", [2, absorbed], 3]
     - ["which", 5]
-    - ["you will make;", 6]
+    - ["you will do;", [6, do]]
     - ["let", [11, enter, "εἰσπορεύομαι"]]
     - ["the third", 7, 8]
     - ["out of", 9]
@@ -136,10 +136,11 @@
     - ["and", 15]
     - ["all", 16]
     - ["the people", 17, 18]
+    - ["[is]"]
     - ["in", 19]
     - ["courts", [20, court, "αὐλή"]]
     - ["of house", 21]
-    - ["of [the] Lord.", 22]
+    - ["of [the] lord.", 22]
 
 - verse: 6
   status: draft
@@ -148,7 +149,7 @@
     - ["let him/her/it not go in", 2, 3]
     - ["into", 4]
     - ["house", 5]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["if", [7, if]]
     - ["not", 8]
     - ["the priests", 9, 10]
@@ -160,15 +161,15 @@
     - ["they", 19]
     - ["will go in,", 20]
     - ["because", [21, because]]
-    - ["holy", 22]
-    - ["they are;", 23]
+    - ["they are", 23]
+    - ["holy;", 22]
     - ["and", 24]
     - ["let", [28, guard, "φυλάσσω"]]
     - ["all", 25]
     - ["the people", 26, 27]
     - ["guard", {cont: 28}]
     - ["duties", [29, duty]]
-    - ["to [the] Lord.", 30]
+    - ["to [the] lord.", 30]
 
 - verse: 7
   status: draft
@@ -178,7 +179,7 @@
     - ["will encircle", [2, encircle, "κυκλόω"]]
     - ["the king", 3, 4]
     - ["round about", 7]
-    - ["of man", 8]
+    - ["man", 8]
     - ["gear", 9]
     - ["gear", 10]
     - ["in", 11]
@@ -205,7 +206,7 @@
     - ["and", 5]
     - ["all", 6]
     - ["Iouda", [7, name, "Ἰουδά"]]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["according to", 8]
     - ["all", 9]
     - ["as many as", 10]
@@ -239,7 +240,7 @@
     - ["and", 8]
     - ["the weapons", 9, 10]
     - ["which", 11]
-    - ["was", 12]
+    - ["were", 12]
     - ["of the king", 13, 14]
     - ["Dauid", 15]
     - ["in", 16]
@@ -320,7 +321,7 @@
     - ["the king", 18, 19]
     - ["into", 20]
     - ["house", 21]
-    - ["of [the] Lord.", 22]
+    - ["of [the] lord.", 22]
 
 - verse: 13
   status: draft
@@ -403,7 +404,7 @@
     - ["Let him/her/it not die", 37, [38, die, "ἀποθνῄσκω"]]
     - ["in", 39]
     - ["house", 40]
-    - ["of [the] Lord.", 41]
+    - ["of [the] lord.", 41]
 
 - verse: 15
   status: draft
@@ -420,8 +421,9 @@
     - ["of the house", 12, 13]
     - ["of the king,", 14, 15]
     - ["and", 16]
-    - ["they put to death", [17, put-to-death, "θανατόω"]]
+    - ["they put", [17, put-to-death, "θανατόω"]]
     - ["her/it", 18]
+    - ["to death", {cont: 17}]
     - ["there.", 19]
 
 - verse: 16
@@ -439,7 +441,7 @@
     - ["the king,", 12, 13]
     - ["to be", 14]
     - ["people", 15]
-    - ["to the Lord.", 16, 17]
+    - ["to the lord.", 16, 17]
 
 - verse: 17
   status: draft
@@ -481,7 +483,7 @@
     - ["entrusted", [2, entrust, "ἐγχειρέω"]]
     - ["the works", 6, 7]
     - ["of house", 8]
-    - ["of [the] Lord", 9]
+    - ["of [the] lord", 9]
     - ["through", 10]
     - ["hand", 11]
     - ["of priests", 12]
@@ -498,11 +500,11 @@
     - ["parted", [25, part, "διαστέλλω"]]
     - ["upon", 27]
     - ["the house", 28, 29]
-    - ["of [the] Lord", 30]
+    - ["of [the] lord", 30]
     - ["and", 31]
     - ["to bring up", 32]
     - ["whole burnt offerings", 33]
-    - ["to [the] Lord,", 34]
+    - ["to [the] lord,", 34]
     - ["just as", 35]
     - ["it has been written", 36]
     - ["in", 37]
@@ -526,10 +528,10 @@
     - ["upon", 5]
     - ["the gates", 6, 7]
     - ["of house", 8]
-    - ["of [the] Lord,", 9]
+    - ["of [the] lord,", 9]
     - ["and", 10]
-    - ["he will not go in", 11, 12]
     - ["unclean", 13]
+    - ["will not go in", 11, 12]
     - ["into", 14]
     - ["any", [15, any]]
     - ["matter.", 16]
@@ -554,7 +556,7 @@
     - ["the king", 21, 22]
     - ["into", 23]
     - ["house", 24]
-    - ["of [the] Lord,", 25]
+    - ["of [the] lord,", 25]
     - ["and", 26]
     - ["he/she/it went in", 27]
     - ["through", 28]

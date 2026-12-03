@@ -20,6 +20,10 @@
         "before": { "type": "string" },
         "after": { "type": "string" },
         "subject": { "type": "string" },
+        "helper": {
+          "description": "The case helper of the phrase this word carries it for (\"of\", \"to\", \"with\"); \"\" removes it",
+          "type": "string"
+        },
         "why": { "$ref": "segments.schema.json#/$defs/text" }
       },
       "required": ["word", "why"],

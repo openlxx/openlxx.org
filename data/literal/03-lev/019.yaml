@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -32,7 +32,7 @@
     - ["I", 14]
     - ["[am]"]
     - ["holy", 15]
-    - ["the Lord your God.", 16, 17, 18, 19]
+    - ["the lord your God.", 16, 17, 18, 19]
 
 - verse: 3
   status: draft
@@ -43,14 +43,14 @@
     - ["and", 4]
     - ["his", 6]
     - ["mother", 5]
-    - ["let him/her/it fear,", [7, fear, "φοβέω"]]
+    - ["let him fear,", [7, fear, "φοβέω"]]
     - ["and", 8]
     - ["my", 11]
     - ["sabbaths", [9, absorbed], 10]
     - ["you will guard;", [12, guard, "φυλάσσω"]]
     - ["I", 13]
     - ["[am]"]
-    - ["the Lord your God.", 14, 15, 16, 17]
+    - ["the lord your God.", 14, 15, 16, 17]
 
 - verse: 4
   status: draft
@@ -64,7 +64,7 @@
     - ["to you;", 9]
     - ["I", 10]
     - ["[am]"]
-    - ["the Lord your God.", 11, 12, 13, 14]
+    - ["the lord your God.", 11, 12, 13, 14]
 
 - verse: 5
   status: draft
@@ -74,7 +74,7 @@
     - ["you sacrifice", [3, sacrifice, "θύω"]]
     - ["sacrifice", 4]
     - ["of salvation", [5, salvation, "σωτήριον"]]
-    - ["to the Lord,", 6, 7]
+    - ["to the lord,", 6, 7]
     - ["tenth", 8]
     - ["of you", 9]
     - ["you will sacrifice;", [10, sacrifice, "θύω"]]
@@ -108,8 +108,8 @@
     - ["he/she/it be eaten", [4, eat, "βιβρώσκω"]]
     - ["on the third", 5, [7, attributive], 8]
     - ["day,", 6]
-    - ["unsacrificeable", [9, unsacrificeable, "ἄθυτος"]]
-    - ["it is,", 10]
+    - ["it is", 10]
+    - ["unsacrificeable,", [9, unsacrificeable, "ἄθυτος"]]
     - ["he/she/it will not be received;", 11, [12, receive, "δέχομαι"]]
 
 - verse: 8
@@ -123,7 +123,7 @@
     - ["because", [7, because]]
     - ["the holy", 8, 9]
     - ["[things]"]
-    - ["of [the] Lord", 10]
+    - ["of [the] lord", 10]
     - ["he/she/it profaned;", [11, profane, "βεβηλόω"]]
     - ["and", 12]
     - ["the souls", 14, 15]
@@ -173,7 +173,7 @@
     - ["them;", 20]
     - ["I", 21]
     - ["am", 22]
-    - ["the Lord your God.", 23, 24, 25, 26]
+    - ["the lord your God.", 23, 24, 25, 26]
 
 - verse: 11
   status: draft
@@ -200,7 +200,7 @@
     - ["God;", [14, absorbed], 15]
     - ["I", 17]
     - ["am", 18]
-    - ["the Lord your God.", 19, 20, 21, 22]
+    - ["the lord your God.", 19, 20, 21, 22]
 
 - verse: 13
   status: draft
@@ -231,15 +231,15 @@
     - ["snare;", 10]
     - ["and", 11]
     - ["you will fear", [12, fear, "φοβέω"]]
-    - ["the Lord your God;", 13, 14, 15, 16]
+    - ["the lord your God;", 13, 14, 15, 16]
     - ["I", 17]
     - ["am", 18]
-    - ["the Lord your God.", 19, 20, 21, 22]
+    - ["the lord your God.", 19, 20, 21, 22]
 
 - verse: 15
   status: draft
   literal:
-    - ["You will not make", 1, 2]
+    - ["You will not do", 1, [2, do]]
     - ["unrighteous", [3, unrighteous, "ἄδικος"]]
     - ["in", 4]
     - ["judgment;", 5]
@@ -271,7 +271,7 @@
     - ["neighbor;", [12, absorbed], 13]
     - ["I", 15]
     - ["am", 16]
-    - ["the Lord your God.", 17, 18, 19, 20]
+    - ["the lord your God.", 17, 18, 19, 20]
 
 - verse: 17
   status: draft
@@ -312,7 +312,7 @@
     - ["I", 22]
     - ["am", 23]
     - ["[the]"]
-    - ["Lord.", 24]
+    - ["lord.", 24]
 
 - verse: 19
   status: draft
@@ -377,7 +377,7 @@
     - ["he/she/it will bring near", [2, bring-near, "προσάγω"]]
     - ["of his", 5]
     - ["trespass", [3, absorbed], [4, trespass, "πλημμέλεια"]]
-    - ["to the Lord", 6, 7]
+    - ["to the lord", 6, 7]
     - ["beside", 8]
     - ["the door", 9, 10]
     - ["of the tent", 11, 12]
@@ -398,7 +398,7 @@
     - ["of the trespass", 10, [11, trespass, "πλημμέλεια"]]
     - ["in front of", 12]
     - ["[the]"]
-    - ["Lord", 13]
+    - ["lord", 13]
     - ["concerning", 14]
     - ["the sin", 15, 16]
     - ["which", 17]
@@ -419,7 +419,7 @@
     - ["into", 4]
     - ["the land", 5, [6, land]]
     - ["which", 7]
-    - ["the Lord God", 8, 9, 10]
+    - ["the lord God", 8, 9, 10]
     - ["gives", 11]
     - ["to you,", 12]
     - ["and", 13]
@@ -433,9 +433,9 @@
     - ["uncleanness;", [20, absorbed], 21]
     - ["his/its", 25]
     - ["fruit", [23, absorbed], 24]
+    - ["will be", 28]
     - ["three", 26]
     - ["years", 27]
-    - ["will be", 28]
     - ["to you", 29]
     - ["uncleansed around,", [30, uncleansed-around, "ἀπερικάθαρτος"]]
     - ["he/she/it will not be eaten.", 31, [32, eat, "βιβρώσκω"]]
@@ -452,7 +452,7 @@
     - ["will be", 6]
     - ["holy", 11]
     - ["laudable", [12, laudable, "αἰνετός"]]
-    - ["to the Lord,", 13, 14]
+    - ["to the lord,", 13, 14]
 
 - verse: 25
   status: draft
@@ -470,7 +470,7 @@
     - ["products;", [12, absorbed], [13, product, "γένημα"]]
     - ["I", 15]
     - ["am", 16]
-    - ["the Lord your God.", 17, 18, 19, 20]
+    - ["the lord your God.", 17, 18, 19, 20]
 
 - verse: 26
   status: draft
@@ -480,8 +480,7 @@
     - ["the mountains,", 4, 5]
     - ["and", 6]
     - ["you will not take omens", 7, [8, take-omens, "οἰωνίζομαι"]]
-    - ["not even", 9]
-    - ["you will watch birds.", [10, watch-birds, "ὀρνιθοσκοπέομαι"]]
+    - ["nor will you watch birds.", [9, nor], [10, watch-birds, "ὀρνιθοσκοπέομαι"]]
 
 - verse: 27
   status: draft
@@ -492,8 +491,7 @@
     - ["the long hair", 5, [6, long-hair, "κόμη"]]
     - ["of your", 9]
     - ["head,", [7, absorbed], 8]
-    - ["not even", 10]
-    - ["you will corrupt", [11, corrupt, "φθείρω"]]
+    - ["nor will you corrupt", [10, nor], [11, corrupt, "φθείρω"]]
     - ["the aspect", 12, 13]
     - ["of your", 16]
     - ["beard.", [14, absorbed], [15, beard, "πώγων"]]
@@ -517,7 +515,7 @@
     - ["you;", 17]
     - ["I", 18]
     - ["am", 19]
-    - ["the Lord your God.", 20, 21, 22, 23]
+    - ["the lord your God.", 20, 21, 22, 23]
 
 - verse: 29
   status: draft
@@ -550,7 +548,7 @@
     - ["I", 11]
     - ["am", 12]
     - ["[the]"]
-    - ["Lord.", 13]
+    - ["lord.", 13]
 
 - verse: 31
   status: draft
@@ -565,7 +563,7 @@
     - ["them;", 11]
     - ["I", 12]
     - ["am", 13]
-    - ["the Lord your God.", 14, 15, 16, 17]
+    - ["the lord your God.", 14, 15, 16, 17]
 
 - verse: 32
   status: draft
@@ -584,7 +582,7 @@
     - ["God;", [11, absorbed], 12]
     - ["I", 14]
     - ["am", 15]
-    - ["the Lord your God.", 16, 17, 18, 19]
+    - ["the lord your God.", 16, 17, 18, 19]
 
 - verse: 33
   status: draft
@@ -626,12 +624,12 @@
     - ["Aigyptos;", 23]
     - ["I", 24]
     - ["am", 25]
-    - ["the Lord your God.", 26, 27, 28, 29]
+    - ["the lord your God.", 26, 27, 28, 29]
 
 - verse: 35
   status: draft
   literal:
-    - ["You will not make", 1, 2]
+    - ["You will not do", 1, [2, do]]
     - ["unrighteous", [3, unrighteous, "ἄδικος"]]
     - ["in", 4]
     - ["judgment,", 5]
@@ -659,8 +657,8 @@
     - ["to you;", 10]
     - ["I", 11]
     - ["am", 12]
-    - ["the Lord your God", 13, 14, 15, 16]
-    - ["having brought", [17, attributive], 18]
+    - ["the lord your God", 13, 14, 15, 16]
+    - ["the [one] having brought", 17, 18]
     - ["you", 19]
     - ["out", {cont: 18}]
     - ["out of", 20]
@@ -680,8 +678,8 @@
     - ["my", 11]
     - ["ordinances,", [9, absorbed], [10, ordinance, "πρόσταγμα"]]
     - ["and", 12]
-    - ["you will make", 13]
+    - ["you will do", [13, do]]
     - ["them;", 14]
     - ["I", 15]
     - ["am", 16]
-    - ["the Lord your God.", 17, 18, 19, 20]
+    - ["the lord your God.", 17, 18, 19, 20]

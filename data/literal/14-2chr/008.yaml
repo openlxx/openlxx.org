@@ -17,7 +17,7 @@
     - ["Salomon", [9, name, "Σαλωμών"]]
     - ["built", 8]
     - ["the house", 10, 11]
-    - ["of [the] Lord", 12]
+    - ["of [the] lord", 12]
     - ["and", 13]
     - ["his", 16]
     - ["house,", [14, absorbed], 15]
@@ -49,8 +49,9 @@
     - ["into", 4]
     - ["Baisoba", [5, name, "Βαισωβά"]]
     - ["and", 6]
-    - ["made strong", [7, make-strong, "κατισχύω"]]
-    - ["her/it.", 8]
+    - ["made", [7, make-strong, "κατισχύω"]]
+    - ["her/it", 8]
+    - ["strong.", {cont: 7}]
 
 - verse: 4
   status: draft
@@ -110,7 +111,7 @@
     - ["desired", [27, desire, "ἐπιθυμέω"]]
     - ["according to", 29]
     - ["the desire", 30, 31]
-    - ["of building", [32, infinitive], 33]
+    - ["to build", [32, infinitive], 33]
     - ["in", 34]
     - ["Ierousalem", [35, name, "Ἰερουσαλήμ"]]
     - ["and", 36]
@@ -119,7 +120,7 @@
     - ["and", 40]
     - ["in", 41]
     - ["all", 42]
-    - ["his", 45]
+    - ["his/its", 45]
     - ["kingdom.", [43, absorbed], 44]
 
 - verse: 7
@@ -245,7 +246,7 @@
     - ["he/it is", 31]
     - ["where", [32, where, "οὗ"]]
     - ["ark", 35]
-    - ["of [the] Lord", 36]
+    - ["of [the] lord", 36]
     - ["went in", 33]
     - ["there.", 34]
 
@@ -256,7 +257,7 @@
     - ["Salomon", [3, name, "Σαλωμών"]]
     - ["brought up", 2]
     - ["whole burnt offerings", 4]
-    - ["to the Lord", 5, 6]
+    - ["to the lord", 5, 6]
     - ["upon", 7]
     - ["the altar", 8, 9]
     - ["which", 10]
@@ -316,7 +317,7 @@
     - ["upon", 18]
     - ["their", 21]
     - ["duties", [19, absorbed], [20, duty]]
-    - ["of ministering", [22, infinitive], [23, minister, "λειτουργέω"]]
+    - ["to minister", [22, infinitive], [23, minister, "λειτουργέω"]]
     - ["and", 24]
     - ["to laud", 25]
     - ["opposite", 26]
@@ -372,11 +373,11 @@
     - ["day", 8]
     - ["he/she/it was founded", [9, found, "θεμελιόω"]]
     - ["until", 10]
-    - ["where", [11, where, "οὗ"]]
+    - ["which", 11]
     - ["Salomon", [13, name, "Σαλωμών"]]
     - ["perfected", 12]
     - ["the house", 14, 15]
-    - ["of [the] Lord.", 16]
+    - ["of [the] lord.", 16]
 
 - verse: 17
   status: draft
@@ -389,7 +390,7 @@
     - ["Gaber", [6, name, "Γάβερ"]]
     - ["and", 7]
     - ["into", 8]
-    - ["the seaside", 9, [11, attributive], 12]
+    - ["seaside", [9, unrendered], [11, attributive], 12]
     - ["Ailam", [10, elath, "Αἰλάμ"]]
     - ["in", 13]
     - ["land", [14, land]]

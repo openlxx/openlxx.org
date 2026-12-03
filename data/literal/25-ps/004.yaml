@@ -18,8 +18,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["my", [2, infinitive], 4]
-    - ["calling upon", 3]
+    - ["my", 4]
+    - ["calling upon", [2, infinitive], 3]
     - ["God", [7, unrendered], 8]
     - ["of my", 11]
     - ["righteousness", [9, absorbed], 10]
@@ -59,17 +59,17 @@
     - ["know", 2]
     - ["that", 3]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["made wonderful", [4, make-wonderful, "θαυμαστόω"]]
     - ["his", 8]
     - ["devout;", [6, absorbed], 7]
     - ["[the]"]
-    - ["Lord", 9]
+    - ["lord", 9]
     - ["will hearken", [10, hearken, "εἰσακούω"]]
     - ["to me", 11]
     - ["in", 12]
-    - ["my", [13, infinitive], 15]
-    - ["shouting", [14, shout, "κράζω"]]
+    - ["my", 15]
+    - ["shouting", [13, infinitive], [14, shout, "κράζω"]]
     - ["to", [16, to]]
     - ["him.", 17]
 
@@ -99,13 +99,13 @@
     - ["hope", 5]
     - ["upon", 6]
     - ["[the]"]
-    - ["Lord.", 7]
+    - ["lord.", 7]
 
 - verse: 7
   status: draft
   literal:
     - ["Many", 1]
-    - ["they say,", 2]
+    - ["say,", 2]
     - ["Who", 3]
     - ["will show", 4]
     - ["to us", 5]
@@ -116,7 +116,7 @@
     - ["was stamped", [8, stamp, "σημειόω"]]
     - ["upon", 9]
     - ["us,", 10]
-    - ["Lord;", 16]
+    - ["lord;", 16]
 
 - verse: 8
   status: draft
@@ -141,14 +141,13 @@
   literal:
     - ["In", 1]
     - ["peace", 2]
-    - ["upon", 3]
-    - ["the same", 4, [5, same]]
+    - ["upon the same", 3, 4, [5, same]]
     - ["I will lie down", [6, lie-down, "κοιμάομαι"]]
     - ["and", 7]
     - ["I will sleep;", [8, sleep, "ὑπνόω"]]
     - ["because", [9, because]]
     - ["you,", 10]
-    - ["Lord,", 11]
+    - ["lord,", 11]
     - ["according to", 12]
     - ["alone", 13]
     - ["upon", 14]

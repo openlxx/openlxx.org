@@ -9,7 +9,8 @@
   literal:
     - ["And", 1]
     - ["these", 2]
-    - ["words", [3, absorbed], 4]
+    - ["[are]"]
+    - ["the words", 3, 4]
     - ["of the book", 5, 6]
     - ["which", 7]
     - ["Ieremias", [9, name, "Ἰερεμίας"]]
@@ -83,7 +84,7 @@
   status: draft
   literal:
     - ["So", 1]
-    - ["the Lord God", 3, 4, 5]
+    - ["the lord God", 3, 4, 5]
     - ["of Israel", 6]
     - ["said", 2]
     - ["upon", 7]
@@ -132,7 +133,7 @@
     - ["and", 21]
     - ["multiply", [22, multiply, "πληθύνω"]]
     - ["and", 23]
-    - ["not be made small,", 24, [25, make-small, "σμικρύνω"]]
+    - ["do not be made small,", 24, [25, make-small, "σμικρύνω"]]
 
 - verse: 7
   status: draft
@@ -153,8 +154,8 @@
     - ["them", 15]
     - ["to", [16, to]]
     - ["[the]"]
-    - ["Lord,", 17]
-    - ["that", 18]
+    - ["lord,", 17]
+    - ["because", [18, because]]
     - ["in", 19]
     - ["its", 21]
     - ["peace", 20]
@@ -165,10 +166,10 @@
 - verse: 8
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["so", 2]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["said,", 3]
     - ["Let not", 5, [6, seduce, "ἀναπείθω"]]
     - ["the false prophets", 8, 9]
@@ -194,7 +195,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["unrighteous", [2, unrighteous, "ἄδικος"]]
     - ["[things]"]
     - ["they", 3]
@@ -213,7 +214,7 @@
     - ["That", 1]
     - ["so", 2]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["said,", 3]
     - ["Whenever", 5]
     - ["seventy", 9]
@@ -273,7 +274,7 @@
     - ["and", 4]
     - ["you will find", 5]
     - ["me;", 6]
-    - ["that", 7]
+    - ["because", [7, because]]
     - ["you will seek", 8]
     - ["me", 9]
     - ["in", 10]
@@ -291,10 +292,10 @@
 - verse: 15
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["you said,", 2]
     - ["[The]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["installed", 3]
     - ["to us", 4]
     - ["prophets", 6]
@@ -306,7 +307,7 @@
   literal:
     - ["so", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 2]
     - ["upon", 4]
     - ["Achiab", [5, name, "Ἀχιάβ"]]
@@ -345,12 +346,12 @@
     - ["saying,", 13]
     - ["May", 14]
     - ["[the]"]
-    - ["Lord", 16]
+    - ["lord", 16]
     - ["make", {cont: 14}]
     - ["you", 15]
     - ["as", 17]
     - ["Sedekias", [18, name, "Σεδεκίας"]]
-    - ["he/she/it made", 19]
+    - ["he/she/it did", [19, do]]
     - ["and", 20]
     - ["as", 21]
     - ["Achiab,", [22, name, "Ἀχιάβ"]]
@@ -366,7 +367,7 @@
   literal:
     - ["because of", [1, because-of]]
     - ["which", 2]
-    - ["they made", 3]
+    - ["they did", [3, do]]
     - ["lawlessness", 4]
     - ["in", 5]
     - ["Israel,", 6]
@@ -390,7 +391,7 @@
     - ["[am]"]
     - ["testifier,", 27]
     - ["[the]"]
-    - ["Lord", 29]
+    - ["lord", 29]
     - ["affirms.", 28]
 
 - verse: 24
@@ -420,8 +421,8 @@
 - verse: 26
   status: draft
   literal:
-    - ["[the]"]
-    - ["Lord", 1]
+    - ["[The]"]
+    - ["lord", 1]
     - ["gave", 2]
     - ["you", 3]
     - ["into", 4]
@@ -433,7 +434,7 @@
     - ["overseer", [11, overseer, "ἐπιστάτης"]]
     - ["in", 12]
     - ["the house", 13, 14]
-    - ["of [the] Lord", 15]
+    - ["of [the] lord", 15]
     - ["to every", [16, every]]
     - ["prophesying", [18, prophesy, "προφητεύω"]]
     - ["human", 17]
@@ -467,10 +468,9 @@
 - verse: 28
   status: draft
   literal:
-    - ["Not", 1]
-    - ["because of", [2, because-of]]
+    - ["Because of", [2, because-of]]
     - ["this", 3]
-    - ["he sent", 4]
+    - ["did he not send", 1, 4]
     - ["to", [5, to]]
     - ["you", 6]
     - ["into", 7]
@@ -506,7 +506,7 @@
   literal:
     - ["And", 1]
     - ["word", 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
     - ["came to be", 2]
     - ["to", [5, to]]
     - ["Ieremias", 6]
@@ -521,7 +521,7 @@
     - ["saying,", 5]
     - ["So", 6]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["said", 7]
     - ["upon", 9]
     - ["Samaias", [10, name, "Σαμαίας"]]
@@ -548,7 +548,7 @@
     - ["this", 2]
     - ["so", 3]
     - ["[the]"]
-    - ["Lord", 5]
+    - ["lord", 5]
     - ["said,", 4]
     - ["Behold", [6, behold]]
     - ["I", 7]
@@ -569,6 +569,6 @@
     - ["the good", 26, 27]
     - ["which", 28]
     - ["I", 29]
-    - ["will make", 30]
+    - ["will do", [30, do]]
     - ["to you;", 31]
     - ["they will not see.", 32, 33]

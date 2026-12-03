@@ -134,8 +134,7 @@
     - ["with", 9]
     - ["him", 10]
     - ["two hundred", [11, two-hundred, "διακόσιοι"]]
-    - ["ten", 12]
-    - ["eight", 13]
+    - ["eighteen", [12, teen-phrase], [13, teen]]
     - ["the males;", 14, [15, male, "ἀρσενικός"]]
 
 - verse: 10
@@ -307,7 +306,7 @@
     - ["in", 23]
     - ["silver", 24]
     - ["of place", 25]
-    - ["of carrying", [26, infinitive], 27]
+    - ["to carry", [26, infinitive], 27]
     - ["to us", 28]
     - ["singing", [29, sing, "ᾄδω"]]
     - ["into", 30]
@@ -399,7 +398,7 @@
     - ["upon", 5]
     - ["the river", 6, 7]
     - ["of Thoue", [8, name, "Θουέ"]]
-    - ["of being humbled", [9, infinitive], [10, humble, "ταπεινόω"]]
+    - ["to be humbled", [9, infinitive], [10, humble, "ταπεινόω"]]
     - ["in sight of", 11]
     - ["our", 13]
     - ["God,", 12]
@@ -576,7 +575,7 @@
     - ["You", 5]
     - ["[are]"]
     - ["holy", 6]
-    - ["to the Lord,", 7, 8]
+    - ["to the lord,", 7, 8]
     - ["and", 9]
     - ["the gears", 10, 11]
     - ["holy", 12]
@@ -585,8 +584,7 @@
     - ["and", 16]
     - ["the gold", 17, 18]
     - ["voluntary", [19, voluntary, "ἑκούσιος"]]
-    - ["to the Lord", 20, 21]
-    - ["God", 22]
+    - ["to the lord God", [20, unrendered], 21, 22]
     - ["of our", 24]
     - ["fathers;", 23]
 
@@ -611,7 +609,7 @@
     - ["into", 20]
     - ["tents", 21]
     - ["of house", 22]
-    - ["of [the] Lord.", 23]
+    - ["of [the] lord.", 23]
 
 - verse: 30
   status: draft
@@ -752,10 +750,10 @@
     - ["whole burnings", [9, whole-burning, "ὁλοκαύτωσις"]]
     - ["to God", [10, unrendered], 11]
     - ["of Israel,", 12]
-    - ["calves", [13, calf, "μόσχος"]]
     - ["twelve", 14]
+    - ["calves", [13, calf, "μόσχος"]]
     - ["concerning", 15]
-    - ["every", [16, every]]
+    - ["all", 16]
     - ["Israel,", 17]
     - ["ninety", 19]
     - ["six", 20]

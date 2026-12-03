@@ -9,6 +9,7 @@
   literal:
     - ["And", 1]
     - ["these", 2]
+    - ["[are]"]
     - ["the [ones] having come", 3, 4]
     - ["to", [5, to]]
     - ["Dauid", 6]
@@ -23,6 +24,7 @@
     - ["of Kis.", 15]
     - ["And", 16]
     - ["these", 17]
+    - ["[are]"]
     - ["in", 18]
     - ["the mighty", 19, [20, mighty, "δυνατός"]]
     - ["helping", [21, help, "βοηθέω"]]
@@ -215,6 +217,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["out of", 2]
     - ["the sons", 3, 4]
     - ["of Gad", 5]
@@ -231,6 +234,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["the [ones] having gone across", 2, [3, go-across, "διαβαίνω"]]
     - ["Iordanes", [4, unrendered], 5]
     - ["in", 6]
@@ -238,9 +242,10 @@
     - ["month,", [8, month, "μήν"]]
     - ["and", 11]
     - ["this", 12]
+    - ["[is]"]
     - ["having filled", [13, fill, "πληρόω"]]
     - ["upon", 14]
-    - ["every", [15, every]]
+    - ["all", 15]
     - ["its", 17]
     - ["bank,", [16, bank, "κρηπίς"]]
     - ["and", 18]
@@ -296,8 +301,9 @@
     - ["you;", 22]
     - ["and", 23]
     - ["if", 24]
-    - ["to hand over", [25, infinitive], 26]
+    - ["to hand", [25, infinitive], 26]
     - ["me", 27]
+    - ["over", {cont: 26}]
     - ["to my", 30]
     - ["enemies", [28, absorbed], [29, enemy, "ἐχθρός"]]
     - ["not", 31]
@@ -362,8 +368,8 @@
     - ["to", [5, to]]
     - ["Dauid", 6]
     - ["in", 7]
-    - ["the Phylistieim's", [8, infinitive], 10, [11, name, "ἀλλόφυλος"]]
-    - ["coming", 9]
+    - ["the Phylistieim's", 10, [11, name, "ἀλλόφυλος"]]
+    - ["coming", [8, infinitive], 9]
     - ["upon", 12]
     - ["Saoul", 13]
     - ["for", [14, for]]
@@ -386,15 +392,15 @@
     - ["he/she/it will turn again", 36]
     - ["to", [37, to]]
     - ["his/its", 40]
-    - ["lord", [38, absorbed], [39, master]]
+    - ["lord", [38, absorbed], 39]
     - ["Saoul.", 41]
 
 - verse: 20
   status: draft
   literal:
     - ["In", 1]
-    - ["his", [2, infinitive], 4]
-    - ["going", 3]
+    - ["his", 4]
+    - ["going", [2, infinitive], 3]
     - ["into", 5]
     - ["Soglam", [6, name, "Σωγλάμ"]]
     - ["Edna", [11, name, "Ἐδνά"]]
@@ -414,9 +420,9 @@
     - ["to him", 8]
     - ["from", 9]
     - ["Manasse;", 10]
+    - ["they are", 26]
     - ["leaders", [24, leader, "ἀρχηγός"]]
     - ["of thousands", 25]
-    - ["are", 26]
     - ["of Manasse.", [27, unrendered], 28]
 
 - verse: 21
@@ -472,14 +478,14 @@
     - ["Dauid", 12]
     - ["into", 13]
     - ["Chebron", [14, name, "Χεβρών"]]
-    - ["of turning back", [15, infinitive], [16, turn-back, "ἀποστρέφω"]]
+    - ["to turn back", [15, infinitive], [16, turn-back, "ἀποστρέφω"]]
     - ["the kingdom", 17, 18]
     - ["of Saoul", 19]
     - ["to", [20, to]]
     - ["him", 21]
     - ["according to", 22]
     - ["the word", 23, 24]
-    - ["of [the] Lord.", 25]
+    - ["of [the] lord.", 25]
 
 - verse: 24
   status: draft
@@ -545,9 +551,9 @@
     - ["of his", 10]
     - ["paternal", [7, absorbed], [8, paternal, "πατρικός"]]
     - ["house", 9]
-    - ["rulers", 11]
     - ["twenty", 12]
-    - ["two.", 13]
+    - ["two", 13]
+    - ["rulers.", 11]
 
 - verse: 29
   status: draft
@@ -596,8 +602,7 @@
     - ["the half", 3, 4]
     - ["of tribe", 5]
     - ["of Manasse", 6]
-    - ["ten", 7]
-    - ["eight", 8]
+    - ["eighteen", [7, teen-phrase], [8, teen]]
     - ["thousands,", 9]
     - ["and", 10]
     - ["who", 11]
@@ -621,7 +626,7 @@
     - ["knowing", 11]
     - ["what", 12]
     - ["Israel", 14]
-    - ["may make,", 13]
+    - ["may do,", [13, do]]
     - ["two hundred,", [15, two-hundred, "διακόσιοι"]]
     - ["and", 16]
     - ["all", 17]

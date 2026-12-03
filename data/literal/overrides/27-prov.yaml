@@ -10,7 +10,6 @@
 - word: "prov.21.1#10"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ ἐάν: the adverb \"where ever\", answered by ἐκεῖ."
 - word: "prov.21.2#8"
   tag: "N-APF"
@@ -18,9 +17,6 @@
 - word: "prov.21.3#4"
   after: "[is]"
   why: "Verbless: the two infinitives are the subject of ἀρεστά."
-- word: "prov.21.3#9"
-  sense: than
-  why: "After μᾶλλον: than."
 - word: "prov.21.4#3"
   after: "[is]"
   why: "Verbless: μεγαλόφρων ... θρασυκάρδιος."
@@ -30,9 +26,6 @@
 - word: "prov.21.8#12"
   after: "[are]"
   why: "Verbless: ἁγνὰ καὶ ὀρθὰ τὰ ἔργα αὐτοῦ."
-- word: "prov.21.9#6"
-  sense: than
-  why: "After κρεῖσσον: than."
 - word: "prov.21.12#1"
   tag: "V-PAI-3S"
   why: "Present in a proverb (the 1 Kgdms row is imperfect)."
@@ -54,48 +47,30 @@
 - word: "prov.21.18#3"
   after: "[is]"
   why: "Verbless: περικάθαρμα δικαίου ἄνομος."
-- word: "prov.21.19#6"
-  sense: than
-  why: "After κρεῖσσον: than."
 - word: "prov.21.21#5"
   subject: ""
   why: "ὁδός is the subject; no second pronoun."
 - word: "prov.21.22#4"
   tag: "N-NSM"
   why: "Substantive adjective subject of ἐπέβη; tagged as a noun so the subject rules move it."
-- word: "prov.21.23#1"
-  english: "Who"
-  why: "Headless masculine relative of a person (he who guards his mouth)."
 - word: "prov.21.24#10"
   after: "[is]"
   why: "Verbless: ὃς δὲ μνησικακεῖ παράνομος."
-- word: "prov.21.26#2"
-  subject: ""
-  why: "ἀσεβής is the subject; no second pronoun."
 - word: "prov.21.27#2"
   after: "[are]"
   why: "Verbless: θυσίαι ἀσεβῶν βδέλυγμα Κυρίῳ."
-- word: "prov.21.27#5"
-  sense: also
-  why: "καὶ γάρ: for also."
 - word: "prov.21.29#10"
   tag: "V-PAI-3S"
   why: "Present in a proverb (the 1 Kgdms row is imperfect)."
 - word: "prov.21.29#13"
   english: "his/its"
   why: "Not the face (a thing): the upright man's ways; open form."
-- word: "prov.21.30#2"
-  before: "[There]"
-  why: "Existential οὐκ ἔστιν: \"Is not wisdom\" does not read."
 - word: "prov.21.31#8"
   after: "[is]"
   why: "Verbless: παρὰ δὲ Κυρίου ἡ βοήθεια."
 - word: "prov.22.1#1"
   after: "[is]"
   why: "Verbless comparison."
-- word: "prov.22.1#4"
-  sense: than
-  why: "After αἱρετώτερον: than."
 - word: "prov.22.1#11"
   after: "[is]"
   why: "Verbless: ὑπὲρ ... χρυσίον χάρις ἀγαθή."
@@ -108,9 +83,6 @@
 - word: "prov.22.5#3"
   after: "[are]"
   why: "Verbless: τρίβολοι καὶ παγίδες ἐν ὁδοῖς."
-- word: "prov.22.7#3"
-  subject: ""
-  why: "πλούσιοι is the subject; no second pronoun."
 - word: "prov.22.11#3"
   tag: "A-APF"
   why: "ὁσίας καρδίας accusative plural object: devout hearts."
@@ -132,32 +104,19 @@
 - word: "prov.22.14#12"
   english: "him/it"
   why: "αὐτόν is the trench (βόθρος), not the lawbreaker; open form."
-- word: "prov.22.14a#1"
-  before: "[There]"
-  why: "Existential εἰσίν."
 - word: "prov.22.15#8"
   lemma: "παιδεία"
   tag: "N-NSF"
-  sense: discipline
   why: "Swete prints παιδία, Vaticanus's spelling (ι for ει) of παιδεία: rod and discipline, not little children."
 - word: "prov.22.15#9"
   before: "[are]"
   why: "Verbless: ῥάβδος δὲ καὶ παιδεία μακρὰν ἀπ’ αὐτοῦ."
-- word: "prov.22.16#10"
-  english: "to rich"
-  why: "Substantive πλουσίῳ, the recipient; the adjective's (dative \"in\") is for its own object."
-- word: "prov.23.4#5"
-  english: "to rich"
-  why: "Substantive πλουσίῳ; the adjective's (dative \"in\") is for its own object."
 - word: "prov.23.5#13"
   tag: "N-NPF"
   why: "πτέρυγες nominative plural, the subject of κατεσκεύασται."
 - word: "prov.23.5#17"
   subject: "he/she/it"
   why: "The wings do not return: the subject is the rich man's wealth; open pronoun."
-- word: "prov.23.7#15"
-  subject: ""
-  why: "μηδέ + subjunctive: a prohibition, \"nor bring\"."
 - word: "prov.23.7#16"
   english: "him/it"
   why: "Not τρόπον: the grudging man of 23:6; open form."
@@ -167,9 +126,6 @@
 - word: "prov.23.11#4"
   after: "[is]"
   why: "Verbless: ὁ λυτρούμενος αὐτοὺς Κύριος."
-- word: "prov.23.13#5"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "prov.23.15#9"
   sense: also
   why: "εὐφρανεῖς καὶ τὴν ἐμὴν καρδίαν: also my heart."
@@ -203,15 +159,11 @@
   english: "To whom"
   why: "τίνι of persons."
 - word: "prov.23.29#16"
-  english: "Of whom"
   after: "[are]"
   why: "τίνος of persons; verbless."
 - word: "prov.23.28#7"
   tag: "N-NSM"
   why: "πᾶς παράνομος, the subject, a person."
-- word: "prov.23.31#28"
-  english: "than pestle"
-  why: "Genitive of comparison after γυμνότερος."
 - word: "prov.23.32#7"
   english: "having been smitten"
   why: "Perfect active πεπληγώς used intransitively with ὑπό: stricken; \"having smitten\" makes him the striker."
@@ -317,12 +269,6 @@
 - word: "prov.24.13#4"
   after: "[is]"
   why: "ἀγαθὸν γὰρ κηρίον is verbless; \"for good honeycomb\" does not read."
-- word: "prov.24.17#7"
-  subject: ""
-  why: "μὴ ἐπιχαρῇς is a prohibition after the ἐάν clause has closed at the comma; rule kept \"you do not gloat\", a statement for a command."
-- word: "prov.24.18#1"
-  sense: because
-  why: "ὅτι gives the reason for the prohibition."
 - word: "prov.24.18#6"
   subject: "he/she/it"
   why: "The subject of οὐκ ἀρέσει is the thing seen, not Κύριος; with no pronoun the Lord would be the one not pleasing."
@@ -378,9 +324,6 @@
   tag: "ADV"
   sense: little
   why: "ὀλίγον adverbial, a little (while)."
-- word: "prov.24.34#4"
-  sense: do
-  why: "τοῦτο ποιῇς: do this."
 - word: "prov.25.3#2"
   after: "[is]"
   why: "Verbless predicate clauses: \"High heaven, but deep earth\" do not read as sentences."
@@ -390,9 +333,6 @@
 - word: "prov.25.3#8"
   after: "[is]"
   why: "Verbless predicate clause: \"heart of king [is] unreproved\"."
-- word: "prov.25.7#9"
-  sense: than
-  why: "ἤ after κρεῖσσον: than."
 - word: "prov.25.8#17"
   tag: "N-NSM"
   why: "ὁ σὸς φίλος: φίλος is the noun friend; tagged as adjective it gave \"your [one] ... friend\"."
@@ -420,9 +360,6 @@
 - word: "prov.25.23#7"
   tag: "A-NSN"
   why: "Agrees with πρόσωπον, the subject."
-- word: "prov.25.24#6"
-  sense: than
-  why: "ἤ after κρεῖττον: than."
 - word: "prov.25.27#4"
   before: "[is]"
   why: "Verbless: the infinitive phrase is the subject of οὐ καλόν."
@@ -436,18 +373,12 @@
 - word: "prov.26.3#10"
   tag: "A-DSN"
   why: "παρανόμῳ agrees with ἔθνει: a lawbreaking nation."
-- word: "prov.26.8#1"
-  english: "Who"
-  why: "Headless relative of a person (the one who binds), not \"Which\"."
 - word: "prov.26.11#15"
   english: "of himself/itself"
   why: "ἑαυτοῦ refers to ἄφρων, a person; the nearest thing gave \"itself\". Open form."
 - word: "prov.26.11#20"
   english: "of himself/itself"
   why: "ἑαυτοῦ refers to ἄφρων, a person. Open form."
-- word: "prov.26.11a#1"
-  before: "[There]"
-  why: "Existential ἔστιν: \"Is ignominy bringing on sin\" reads as a question."
 - word: "prov.26.11a#6"
   before: "[there]"
   why: "Existential ἔστιν, as in the first half."
@@ -707,9 +638,6 @@
 - word: "prov.10.7#3"
   before: "[is]"
   why: "μνήμη δικαίων μετ’ ἐγκωμίων: verbless clause."
-- word: "prov.10.9#1"
-  english: "who"
-  why: "ὃς with no antecedent, a person (πεποιθώς): \"who\", not \"which\"."
 - word: "prov.10.9#6"
   english: "the [one]"
   why: "ὁ ... διαστρέφων: the article of a substantival participle; the rules absorbed it (attributive), dropping \"the [one]\"."
@@ -812,9 +740,6 @@
   subject: ""
   before: "[There]"
   why: "εἰσὶν οἵ: existential \"there are who\"; \"They are which\" does not read."
-- word: "prov.11.24#2"
-  english: "who"
-  why: "οἵ, persons (σπείροντες): \"who\"."
 - word: "prov.11.24#8"
   subject: ""
   before: "[There]"
@@ -825,9 +750,6 @@
 - word: "prov.11.24#10"
   english: "who"
   why: "οἵ, persons (συνάγοντες): \"who\"."
-- word: "prov.11.29#1"
-  english: "The [one]"
-  why: "ὁ μὴ συνπεριφερόμενος: the article of a substantival participle; the rules dropped \"[one]\"."
 - word: "prov.11.30#7"
   tag: "V-PPI-3P"
   subject: ""
@@ -878,9 +800,6 @@
   subject: ""
   before: "[There]"
   why: "εἰσὶν οἵ: existential \"there are who\"."
-- word: "prov.12.18#2"
-  english: "who"
-  why: "οἵ, persons (λέγοντες): \"who\"."
 - word: "prov.12.19#1"
   tag: "N-NPN"
   why: "χείλη ἀληθινά is the subject of κατορθοῖ."
@@ -911,9 +830,6 @@
 - word: "prov.13.1#8"
   before: "[is]"
   why: "υἱὸς δὲ ἀνήκοος ἐν ἀπωλείᾳ: verbless clause."
-- word: "prov.13.3#1"
-  english: "who"
-  why: "ὃς with no antecedent, a person: \"who\"."
 - word: "prov.13.3#8"
   english: "of himself/itself"
   why: "ἑαυτοῦ is the subject's; \"of itself\" took ψυχήν."
@@ -923,9 +839,6 @@
 - word: "prov.13.9#1"
   after: "[is]"
   why: "φῶς δικαίοις διὰ παντός: verbless clause."
-- word: "prov.13.13#1"
-  english: "who"
-  why: "ὃς with no antecedent, a person: \"who\"."
 - word: "prov.13.13a#13"
   sense: steer
   why: "κατευθυνθήσεται passive with ἡ ὁδός: \"will be steered\"; the intransitive go-straight gave \"will be gone straight\"."
@@ -947,24 +860,9 @@
 - word: "prov.13.22#10"
   tag: "A-GPM"
   why: "ἀσεβῶν: \"of ungodly\", the genitive of πλοῦτος; with the subject override the participle reading of ἀσεβέω came up (\"acting ungodly\")."
-- word: "prov.13.24#1"
-  english: "who"
-  why: "ὃς with no antecedent, a person: \"who\"."
 - word: "prov.13.25#10"
   before: "[are]"
   why: "ψυχαὶ δὲ ἀσεβῶν ἐνδεεῖς: verbless clause."
-- verse: "prov.11.12"
-  why: "μυκτηρίζει πολίτας ἐνδεὴς φρενῶν: the substantival adjective ἐνδεής is the subject; the rules left it after the object with \"He\", which reads \"citizens destitute of wits\" (wrong case role). Rule fault: an anarthrous substantival adjective subject after its verb is not moved."
-  literal:
-    - ["Destitute", 3]
-    - ["of wits", [4, wit, "φρήν"]]
-    - ["derides", [1, deride, "μυκτηρίζω"]]
-    - ["citizens,", [2, citizen, "πολίτης"]]
-    - ["but", 6]
-    - ["prudent", 7]
-    - ["man", 5]
-    - ["quiet", 8]
-    - ["brings.", 9]
 - verse: "prov.11.25"
   why: "ψυχὴ εὐλογουμένη πᾶσα ἁπλῆ: \"every soul being blessed [is] simple\"; the rules moved ἁπλῆ before the participle (\"Soul every simple being blessed\"), losing the predicate. Both clauses verbless."
   literal:
@@ -1036,19 +934,9 @@
     - ["of himself/itself", 9]
     - ["he/she/it will leave", 11]
     - ["dishonor.", 12]
-- verse: "prov.12.15"
-  why: "εἰσακούει δὲ συμβουλίας σοφός: σοφός is the subject; the rules gave \"he hearkens to advice wise\" (wise read with advice). Rule fault: substantival adjective subject after its verb. Verbless first clause gets [are]."
-  literal:
-    - ["Ways", 1]
-    - ["of witless", 2]
-    - ["[are]"]
-    - ["erect", [3, erect, "ὀρθός"]]
-    - ["in sight of", 4]
-    - ["them,", 5]
-    - ["but", 7]
-    - ["wise", 9]
-    - ["hearkens", [6, hearken, "εἰσακούω"]]
-    - ["to advice.", [8, advice, "συμβουλία"]]
+- word: "prov.12.15#2"
+  after: "[are]"
+  why: "ὁδοὶ ἀφρόνων ὀρθαὶ ἐνώπιον αὐτῶν: verbless, \"Ways of witless [are] erect\"."
 - verse: "prov.12.17"
   why: "ἐπιδεικνυμένην πίστιν ἀπαγγέλλει δίκαιος: δίκαιος is the subject, the middle/passive participle agrees with πίστιν; the rules gave \"Exhibiting faith he reports righteous\" (righteous read as the object). Verbless second clause gets [is]."
   literal:
@@ -1078,19 +966,6 @@
     - ["of the ungodly", 13, 14]
     - ["will lead astray", [15, lead-astray, "πλανάω"]]
     - ["them.", 16]
-- verse: "prov.13.2"
-  why: "φάγεται ἀγαθός: ἀγαθός is the subject; the rules gave \"he will eat good\" (good read as the object). Rule fault: substantival adjective subject after its verb."
-  literal:
-    - ["From", 1]
-    - ["fruits", 2]
-    - ["of righteousness", 3]
-    - ["good", 5]
-    - ["will eat,", 4]
-    - ["but", 7]
-    - ["souls", 6]
-    - ["of lawbreaking", [8, lawbreaking, "παράνομος"]]
-    - ["will be wrecked", [9, be-wrecked, "ὄλλυμι"]]
-    - ["untimely.", [10, untimely, "ἄωρος"]]
 - verse: "prov.13.5"
   why: "λόγον ἄδικον μισεῖ δίκαιος: δίκαιος is the subject; the rules gave \"Word unrighteous he hates righteous\" (righteous read as the object). Rule fault: substantival adjective subject after its verb."
   literal:
@@ -1202,9 +1077,6 @@
 - word: "prov.1.9#10"
   sense: around
   why: "περί with the dative of place, around the neck, not concerning."
-- word: "prov.1.10#2"
-  english: "let not"
-  why: "μή + third person aorist subjunctive in a main clause is a prohibition of the third person, let not; the rules left \"not ungodly men wander you\", a statement."
 - word: "prov.1.10#4"
   sense: lead-astray
   why: "Active with an object, to lead astray."
@@ -1229,16 +1101,12 @@
 - word: "prov.2.2#4"
   tag: "N-NSN"
   why: "τὸ οὖς σου is the subject of ὑπακούσεται."
-- word: "prov.2.6#1"
-  sense: because
-  why: "ὅτι gives the reason for 2:5."
 - word: "prov.2.6#7"
   after: "[are]"
   why: "Verbless clause: from his face [are] knowledge and intelligence."
 - word: "prov.2.10#17"
   lemma: "δοκέω"
   tag: "V-AAS-3S"
-  sense: seem
   why: "δόξῃ after ἐάν with καλὴ εἶναι: the subjunctive of δοκέω, may seem good to be, not the noun glory."
 - word: "prov.2.15#3"
   after: "[are]"
@@ -1249,9 +1117,6 @@
 - word: "prov.2.17#2"
   sense: desert
   why: "Transitive, forsaking the teaching of youth, not falling short."
-- word: "prov.2.21#1"
-  sense: because
-  why: "ὅτι gives the reason (the upright inherit, the lawless are thrust out)."
 - word: "prov.3.2#3"
   sense: lifetime
   why: "μῆκος βίου, length of the span lived, not of means."
@@ -1261,15 +1126,9 @@
 - word: "prov.3.12#1"
   english: "whom"
   why: "ὃν with no antecedent, the son the Lord loves: a person (rule 16a who/whom)."
-- word: "prov.3.13#1"
-  after: "[is]"
-  why: "Verbless clause: Happy [is] human who found wisdom."
 - word: "prov.3.14#1"
   after: "[is]"
   why: "Verbless clause: better [is] her/it to trade than ..."
-- word: "prov.3.14#5"
-  sense: than
-  why: "ἤ after the comparative κρεῖττον."
 - word: "prov.3.15#4"
   english: "than stones"
   why: "Genitive of comparison after τιμιωτέρα; \"of costly stones\" reads as a partitive."
@@ -1306,12 +1165,6 @@
 - word: "prov.3.16#15"
   english: "her/its"
   why: "Wisdom's left hand: the open form, not \"its\"."
-- word: "prov.3.17#2"
-  after: "[are]"
-  why: "Verbless clause: Her/its ways [are] good ways."
-- word: "prov.3.17#9"
-  after: "[are]"
-  why: "Verbless clause: all her/its paths [are] in peace."
 - word: "prov.3.18#7"
   english: "her/it"
   why: "Those clinging to wisdom, not to life (the nearest noun ζωῆς): the open form."
@@ -1324,9 +1177,6 @@
 - word: "prov.3.25#6"
   sense: nor
   why: "οὐδέ continuing the negated verb: nor."
-- word: "prov.3.27#4"
-  sense: do
-  why: "εὖ ποιεῖν, to do well (to someone), not to make the needy."
 - word: "prov.3.30#6"
   sense: lest
   why: "μή τι ... ἐργάσηται after a prohibition: lest he/she/it work something bad; the rules read a negation and the interrogative \"what\"."
@@ -1397,26 +1247,6 @@
     - ["they were deriding", [6, deride, "μυκτηρίζω"]]
     - ["my", 8]
     - ["censures.", [9, censure, "ἔλεγχος"]]
-- verse: "prov.2.2"
-  why: "τὸ οὖς σου is the subject of ὑπακούσεται; with the genitive object σοφίας between, the subject was not moved and the verb got \"he/she/it\", a second actor (rule fault: a subject after a genitive-object verb and its genitive is not moved)."
-  literal:
-    - ["your", 5]
-    - ["ear", [3, absorbed], 4]
-    - ["will obey", [1, obey, "ὑπακούω"]]
-    - ["wisdom,", 2]
-    - ["and", 6]
-    - ["you will throw beside", [7, throw-beside, "παραβάλλω"]]
-    - ["your", 9]
-    - ["heart", 8]
-    - ["into", 10]
-    - ["intelligence,", 11]
-    - ["but", 13]
-    - ["you will throw beside", [12, throw-beside, "παραβάλλω"]]
-    - ["it", 14]
-    - ["upon", 15]
-    - ["admonition", [16, admonition, "νουθέτησις"]]
-    - ["to your", 19]
-    - ["son.", [17, absorbed], 18]
 - verse: "prov.2.16"
   why: "τοῦ μακράν σε ποιῆσαι: an articular infinitive of purpose with an adverb and its object between article and verb (\"of the far off you to make\" does not read; rule fault, cf. ursinia-vff.67 (5)); μή σε καταλάβῃ κακὴ βουλή: a third person prohibition whose subject is after the verb (\"not you she overtake bad counsel\", the verb given a second subject). Written by the rules: purpose τοῦ + infinitive \"to make\" with its object after it; let not + subject + verb + object."
   literal:
@@ -1474,24 +1304,6 @@
     - ["not", 20]
     - ["worthy", 21]
     - ["of her/it.", 22]
-- verse: "prov.3.28"
-  why: "δυνατοῦ σου ὄντος εὖ ποιεῖν: a genitive absolute with its predicate adjective first; the rules gave \"of mighty you being well to make\" (rule fault: the genitive absolute with a predicate before its subject); εὖ ποιεῖν is to do well (ποιέω do). Written by the rules: subject, participle, predicate, no \"of\"."
-  literal:
-    - ["Do not say,", 1, 2]
-    - ["Having gone back", [3, go-back, "ἐπανέρχομαι"]]
-    - ["come again,", [4, come-again, "ἐπανήκω"]]
-    - ["tomorrow", 5]
-    - ["I will give,", 6]
-    - ["you", 8]
-    - ["being", 9]
-    - ["mighty", [7, mighty, "δυνατός"]]
-    - ["well", 10]
-    - ["to do;", [11, do]]
-    - ["for", 13]
-    - ["you do not know", 12, 14]
-    - ["what", 15]
-    - ["the [one] coming on", 17, [18, come-on, "ἔπειμι"]]
-    - ["will bear.", 16]
 - verse: "prov.3.30"
   why: "μή τί σε ἐργάσηται κακόν: lest he/she/it work you anything bad; with the indefinite τι before the object pronoun the rules kept \"lest anything you he/she/it work bad\", which does not read. Written with the verb before its objects."
   literal:
@@ -1555,9 +1367,6 @@
 - word: "prov.30.21#10"
   subject: "he/she/it"
   why: "τὸ τέταρτον is the object of φέρειν; without a pronoun \"the fourth\" read as the subject of δύναται (the earth is)."
-- word: "prov.30.22#6"
-  subject: ""
-  why: "ἄφρων is the subject of πλησθῇ; the pronoun doubled it."
 - word: "prov.30.23#4"
   subject: ""
   why: "οἰκέτις, before ἐάν, is the subject of ἐκβάλῃ; the pronoun named another actor."
@@ -1569,9 +1378,6 @@
 - word: "prov.30.24#3"
   before: "[are]"
   why: "τέσσερα δὲ ἐλάχιστα ἐπὶ τῆς γῆς: verbless; \"But four least upon the earth\" does not read."
-- word: "prov.30.24#11"
-  english: "than the"
-  why: "σοφώτερα τῶν σοφῶν: the genitive of comparison, wiser than the wise; \"of the wise\" reads as partitive (rule: \"than\" only after a person or pronoun)."
 - word: "prov.30.25#8"
   tag: "V-PMI-3P"
   why: "Middle: the ants prepare their food (the form row's note)."
@@ -1590,9 +1396,6 @@
 - word: "prov.30.29#11"
   subject: ""
   why: "The relative ὅ is the subject of διαβαίνει."
-- word: "prov.30.30#4"
-  english: "than livestock"
-  why: "ἰσχυρότερος κτηνῶν: genitive of comparison."
 - word: "prov.30.30#8"
   sense: nor
   why: "οὐδέ joins a second negative clause."
@@ -1615,15 +1418,9 @@
 - word: "prov.31.3#8"
   tag: "S-2SASM"
   why: "τὸν σὸν νοῦν: σόν agrees with νοῦν (masculine); the neuter tag gave \"your [thing] intellect\"."
-- word: "prov.31.4#4"
-  sense: do
-  why: "πάντα ποίει: do all [things]."
 - word: "prov.31.10#7"
   subject: ""
   why: "ἡ τοιαύτη at the end is the subject of ἐστιν; the pronoun doubled it."
-- word: "prov.31.10#9"
-  english: "than costly"
-  why: "λίθων πολυτελῶν: genitive of comparison after τιμιωτέρα."
 - word: "prov.31.14#1"
   subject: "he/she/it"
   why: "ἐγένετο here has the woman as subject (ὡσεὶ ναῦς ἐμπορευομένη, as a ship), not the impersonal \"it\"."
@@ -1655,15 +1452,9 @@
   sense: set-up
   subject: ""
   why: "ἀνέστησεν τὰ τέκνα: transitive, with ἡ ἐλεημοσύνη αὐτῆς at the end of 31:27 as its subject."
-- word: "prov.31.29#6"
-  subject: ""
-  why: "πολλαί is the subject of ἐποίησαν; the pronoun doubled it."
 - word: "prov.31.30#1"
   after: "[are]"
   why: "ψευδεῖς ἀρέσκειαι καὶ μάταιον κάλλος γυναικός: verbless; does not read as a sentence."
-- word: "prov.31.16#3"
-  subject: "she"
-  why: "θεωρήσασα, feminine, gives the gender of ἐπρίατο's subject (rule 16a); the verb came out with no subject at all."
 - verse: "prov.30.9"
   why: "ἵνα μὴ πλησθεὶς ψευδὴς γένωμαι ... ἢ πενηθεὶς κλέψω καὶ ὀμόσω: the rules put the negation on the participle, \"so that not having been filled\", the reverse of the Greek, and read κλέψω, ὀμόσω (still under ἵνα μή) as statements \"I steal\" (rule fault, as Deut 19:6: ἵνα μή + nominative participle + subjunctive, the negation is the verb's). Written with \"may not\" on γένωμαι governing the rest."
   literal:
@@ -1683,18 +1474,6 @@
     - ["swear", [15, swear, "ὀμνύω"]]
     - ["the name", 16, 17]
     - ["of God.", [18, unrendered], 19]
-- verse: "prov.31.5"
-  why: "ἵνα μὴ πιόντες ἐπιλάθωνται: the rules put the negation on the participle, \"so that not having drunk\", the reverse of the Greek (rule fault, as Prov 30:9, Deut 19:6). Written with the negation on the verb."
-  literal:
-    - ["so that", 1]
-    - ["having drunk", [3, drink, "πίνω"]]
-    - ["they may not forget", 2, [4, forget, "ἐπιλανθάνομαι"]]
-    - ["the wisdom,", 5, 6]
-    - ["and", 7]
-    - ["erect", [8, erect, "ὀρθός"]]
-    - ["to judge", 9]
-    - ["they will not be able at all", 10, 11, 12]
-    - ["the weak.", 13, 14]
 - verse: "prov.31.21"
   why: "ὁ ἀνὴρ αὐτῆς, the subject, stands after φροντίζει's genitive object τῶν ἐν οἴκῳ; the rules did not move it and gave \"He/she/it does not worry of the [ones] in house her man\", which reads the man as part of the object (rule fault: a subject after a verb's genitive object is not moved). Written with the subject first."
   literal:
@@ -1761,12 +1540,6 @@
 - word: "prov.14.11#6"
   english: "of [ones] setting straight"
   why: "κατορθούντων, an anarthrous substantival participle (the ones setting straight), not a gerund \"of setting straight\" (rule fault, ursinia-vff.63)."
-- word: "prov.14.12#1"
-  before: "[There]"
-  why: "ἔστιν ὁδός existential at the head of the verse: \"Is way\" reads as a question."
-- word: "prov.14.12#13"
-  subject: ""
-  why: "τὰ τελευταῖα αὐτῆς (neuter plural, singular verb) is the subject of ἔρχεται; the pronoun doubled it."
 - word: "prov.14.19#8"
   tag: "N-APF"
   why: "θύρας δικαίων: accusative plural, the object of θεραπεύσουσιν (attend to doors), not a genitive singular."
@@ -1791,9 +1564,6 @@
 - word: "prov.14.24#3"
   before: "[is]"
   why: "Verbless clause: crown of wise [is] crafty."
-- word: "prov.14.24#8"
-  before: "[is]"
-  why: "Verbless clause: the stopping place of witless [is] bad."
 - word: "prov.14.26#4"
   before: "[is]"
   why: "Verbless clause: in fear of [the] Lord [is] hope of strength."
@@ -1867,12 +1637,6 @@
 - word: "prov.15.13#3"
   tag: "N-NSN"
   why: "πρόσωπον is the subject of θάλλει; read as accusative it gave \"he/she/it flourishes\"."
-- word: "prov.15.16#7"
-  sense: than
-  why: "κρείσσων ... ἤ: \"better ... than\", not \"or\"."
-- word: "prov.15.17#9"
-  sense: than
-  why: "κρείσσων ... ἤ: \"better ... than\", not \"or\"."
 - word: "prov.15.18#7"
   sense: also
   why: "μακρόθυμος δὲ καὶ τὴν μέλλουσαν: adverbial καί before the object, no second verb to join."
@@ -1909,12 +1673,6 @@
 - word: "prov.15.29#2"
   sense: be-distant
   why: "μακρὰν ἀπέχει ἀπὸ ἀσεβῶν: intransitive, is distant far off from, not \"has in full\"."
-- word: "prov.15.32#1"
-  english: "Who"
-  why: "ὅς with no antecedent, masculine, of a person (μισεῖ ἑαυτόν): \"Who\", not \"Which\" (rule 16a)."
-- word: "prov.15.32#4"
-  subject: ""
-  why: "The relative clause ὃς ἀπωθεῖται παιδείαν is the subject of μισεῖ; the pronoun doubled it."
 - word: "prov.15.33#3"
   before: "[is]"
   why: "Verbless clause: fear of God [is] discipline and wisdom."
@@ -1933,9 +1691,6 @@
 - word: "prov.16.5#20"
   before: "[it is]"
   why: "Verbless clause with no subject: [it is] acceptable beside God more than to sacrifice."
-- word: "prov.16.5#25"
-  sense: than
-  why: "μᾶλλον ἤ: \"more than\", not \"or\"."
 - word: "prov.16.5#36"
   sense: the
   english: "the [ones]"
@@ -1952,9 +1707,6 @@
 - word: "prov.16.7#13"
   tag: "N-NPM"
   why: "φίλοι, the noun friends, predicate of γίνονται; read as an adjective agreeing with ἐχθροί it gave singular \"friend\"."
-- word: "prov.16.8#6"
-  sense: than
-  why: "κρείσσων ... ἤ: \"better ... than\", not \"or\"."
 - word: "prov.16.10#2"
   before: "[is]"
   why: "Verbless clause: oracle [is] upon lips of king."
@@ -1964,9 +1716,6 @@
 - word: "prov.16.11#3"
   before: "[is]"
   why: "Verbless clause: tipping of scale [is] righteousness beside [the] Lord."
-- word: "prov.16.11#11"
-  before: "[are]"
-  why: "Verbless clause: his works [are] righteous weight-stones."
 - word: "prov.16.12#3"
   before: "[is]"
   why: "Verbless clause: abomination to king [is] the [one] making bad."
@@ -2001,36 +1750,18 @@
 - word: "prov.16.16#3"
   before: "[are]"
   why: "Verbless clause: nests of wisdom [are] more preferable than gold."
-- word: "prov.16.16#4"
-  english: "than gold"
-  why: "χρυσίου after the comparative αἱρετώτεραι, the genitive of comparison (rule fault: \"than\" is given only for a pronoun or person)."
 - word: "prov.16.16#8"
   before: "[are]"
   why: "Verbless clause: nests of prudence [are] more preferable beyond silver."
 - word: "prov.16.17#9"
   before: "[are]"
   why: "Verbless clause: length of livelihood [are] ways of righteousness."
-- word: "prov.16.17#22"
-  english: "Who"
-  why: "ὅς with no antecedent, masculine, of a person: \"Who\", not \"Which\" (rule 16a)."
-- word: "prov.16.17#25"
-  english: "of himself"
-  why: "ἑαυτοῦ refers back to the masculine ὅς, a person; \"itself\" took ὁδούς as antecedent."
-- word: "prov.16.17#27"
-  subject: ""
-  why: "The relative clause ὃς φυλάσσει ... is the subject of τηρεῖ; the pronoun doubled it."
-- word: "prov.16.17#29"
-  english: "of himself"
-  why: "ἑαυτοῦ refers back to the masculine ὅς, a person; \"itself\" took ὁδούς as antecedent."
 - word: "prov.16.17#34"
   english: "his/its"
   why: "ζωὴν αὐτοῦ: the one loving his life, not the thing ζωή; open form."
 - word: "prov.16.17#37"
   english: "his/its"
   why: "στόματος αὐτοῦ: the person's mouth; open form, not \"its\" from ζωή."
-- word: "prov.16.19#5"
-  sense: than
-  why: "κρείσσων ... ἤ: \"better ... than\", not \"or\"."
 - word: "prov.16.19#6"
   english: "who"
   why: "ὅς with no antecedent, masculine, of a person (one who divides spoils): \"who\", not \"which\"."
@@ -2106,28 +1837,6 @@
     - ["intentions", [8, absorbed], [9, intention, "διανόημα"]]
     - ["good", 12]
     - ["man.", 11]
-- verse: "prov.14.18"
-  why: "μεριοῦνται ἄφρονες κακίαν: the substantive adjective subject ἄφρονες after its verb was not moved and read as attributive to κακίαν (\"They will apportion witless wickedness\"), a wrong case role. Rule fault: an anarthrous substantive adjective in the nominative after its verb is not taken as the subject. Written with the subject first."
-  literal:
-    - ["Witless", 2]
-    - ["will apportion", [1, apportion, "μερίζω"]]
-    - ["wickedness,", 3]
-    - ["but", 5]
-    - ["the crafty", 4, [6, crafty, "πανοῦργος"]]
-    - ["will hold", [7, hold, "κρατέω"]]
-    - ["perception.", [8, perception, "αἴσθησις"]]
-- verse: "prov.14.19"
-  why: "ὀλισθήσουσιν κακοί: the substantive adjective subject after its verb was not moved (\"They will slide bad\"), and ἀσεβεῖς before θεραπεύσουσιν got a doubled \"they\" (same rule fault as 14:18). Written with the subjects before their verbs."
-  literal:
-    - ["Bad", 2]
-    - ["will slide", [1, slide, "ὀλισθαίνω"]]
-    - ["in front of", 3]
-    - ["good,", 4]
-    - ["and", 5]
-    - ["ungodly", 6]
-    - ["will attend to", [7, attend-to, "θεραπεύω"]]
-    - ["doors", 8]
-    - ["of righteous.", 9]
 - verse: "prov.14.22"
   why: "Substantive subjects not taken as subjects: τεκταίνουσιν ἀγαθοί gave \"they hatch good\" (good as object), οὐκ ἐπίστανται ... τέκτονες κακῶν left the artisans after the objects (\"they do not understand mercy and faith artisans of bad\"), wrong actors; πλανώμενοι got a doubled \"they\". Rule fault as 14:18. Written with each subject before its verb; [are] in the verbless last clause."
   literal:
@@ -2220,23 +1929,12 @@
     - ["[are]"]
     - ["apparent", 4]
     - ["beside", 5]
-    - ["the Lord,", 6, 7]
+    - ["the lord,", 6, 7]
     - ["how", 8]
     - ["not", [9, not]]
     - ["also", [10, also]]
     - ["the hearts", 11, 12]
     - ["of the humans?", 13, 14]
-- verse: "prov.15.12"
-  why: "οὐκ ἀγαπήσει ἀπαίδευτος: the substantive adjective subject after its verb was not moved (\"He will not love undisciplined the [ones] ...\"), which reads as if the undisciplined were loved. Rule fault as 14:18. Written with the subject first."
-  literal:
-    - ["Undisciplined", [3, undisciplined, "ἀπαίδευτος"]]
-    - ["will not love", 1, 2]
-    - ["the [ones] reproving", 4, [5, reprove, "ἐλέγχω"]]
-    - ["him,", 6]
-    - ["but", 8]
-    - ["with", 7]
-    - ["wise", 9]
-    - ["he/she/it will not commune.", 10, [11, commune, "ὁμιλέω"]]
 - verse: "prov.15.22"
   why: "ὑπερτίθενται λογισμοὺς οἱ μὴ τιμῶντες συνέδρια: the articular participle subject after verb and object was not moved, the verb got \"They\", and it read \"calculations the not honoring\" (wrong case role); βουλευομένων is a substantival participle, not a gerund. Rule fault: a subject after an object is not moved when it is an articular participle with μή (ursinia-vff.67 (6)). Written with the subject first."
   literal:
@@ -2287,39 +1985,6 @@
     - ["of himself", 16]
     - ["wears", 18]
     - ["the loss.", 19, 20]
-- verse: "prov.16.27"
-  why: "ἐπὶ δὲ τῶν ἑαυτοῦ χειλέων came out \"upon the of himself of lips\" (rule fault, ursinia-vff.68 (4)). Written by rule 7, \"upon the lips of himself\"."
-  literal:
-    - ["Witless", 2]
-    - ["man", 1]
-    - ["digs", [3, dig, "ὀρύσσω"]]
-    - ["to himself", 4]
-    - ["bad,", 5]
-    - ["but", 7]
-    - ["upon", 6]
-    - ["the lips", 8, 10]
-    - ["of himself", 9]
-    - ["he/she/it treasures up", [11, treasure-up, "θησαυρίζω"]]
-    - ["fire.", 12]
-- verse: "prov.16.30"
-  why: "οὗτος κάμινός ἐστιν κακίας: οὗτος (masculine) does not agree with κάμινος (feminine): it is the subject, \"this [one] is furnace of wickedness\"; the rules made it attributive (\"this furnace is of wickedness\"). Written with the predicate after εἰμί (rule 2a)."
-  literal:
-    - ["But", 2]
-    - ["supporting", 1]
-    - ["his", 4]
-    - ["eyes", 3]
-    - ["he reasons", [5, reason, "διαλογίζομαι"]]
-    - ["diverted,", 6]
-    - ["but", 8]
-    - ["he/she/it defines", 7]
-    - ["with his", 11]
-    - ["lips", [9, absorbed], 10]
-    - ["all", 12]
-    - ["the bad,", 13, 14]
-    - ["this [one]", 15]
-    - ["is", 17]
-    - ["furnace", [16, furnace, "κάμινος"]]
-    - ["of wickedness.", 18]
 # Proverbs 4-6
 - word: "prov.4.1#2"
   sense: boy
@@ -2337,9 +2002,6 @@
 - word: "prov.4.13#5"
   sense: let-go
   why: "μὴ ἀφῇς of discipline held fast: do not let go, not forgive."
-- word: "prov.4.15#7"
-  subject: ""
-  why: "μὴ ἐπέλθῃς after the relative clause is a prohibition of the main clause (the rule took it as inside ἐν ᾧ ἄν ...); a statement \"you do not come over\" would be false."
 - word: "prov.4.18#11"
   tag: "V-PAI-3P"
   why: "προπορεύονται καὶ φωτίζουσιν: two finite verbs, not the dative participle."
@@ -2369,21 +2031,9 @@
 - word: "prov.5.3#5"
   tag: "N-NSN"
   why: "μέλι ... ἀποστάζει: honey is the subject that drips, not the object."
-- word: "prov.5.4#4"
-  english: "than gall"
-  why: "Genitive of comparison after πικρότερον; the than-rule takes only persons, pronouns and demonstratives."
-- word: "prov.5.4#10"
-  english: "than two-mouthed"
-  why: "Genitive of comparison after μᾶλλον, \"more than two-mouthed knife\"."
 - word: "prov.5.6#6"
   after: "[are]"
   why: "Verbless clause: \"but slippery its wheel tracks\" does not read."
-- word: "prov.5.7#7"
-  english: "do not"
-  why: "μὴ ἀκύρους ποιήσῃς is a prohibition; with the predicate between μή and the verb the prohibition rule did not fire and the verse read as a statement."
-- word: "prov.5.7#9"
-  subject: ""
-  why: "Prohibition (see #7): no subject pronoun."
 - word: "prov.5.9#4"
   english: "to others"
   why: "ἄλλοις is plural."
@@ -2409,18 +2059,12 @@
 - word: "prov.6.2#4"
   after: "[are]"
   why: "Verbless clause: \"For strong trap to man the own lips\" does not read."
-- word: "prov.6.3#1"
-  sense: do
-  why: "ποίει ἃ ἐγώ σοι ἐντέλλομαι: do what I command."
 - word: "prov.6.3#8"
   tag: "V-PPM-2S"
   why: "σώζου without an object: \"and save\" read as active with no object; passive \"be saved\", as σώζῃ in 6:5."
 - word: "prov.6.3#22"
   sense: also
   why: "παρόξυνε δὲ καὶ τὸν φίλον σου: adverbial καί, \"also your friend\"."
-- word: "prov.6.6#15"
-  english: "than that"
-  why: "Genitive of comparison before σοφώτερος, \"wiser than that [one]\"; the than-rule looks only after the comparative."
 - word: "prov.6.8#1"
   tag: "V-PMI-3S"
   why: "Middle: the ant prepares its food (form row note)."
@@ -2430,9 +2074,6 @@
 - word: "prov.6.8b#9"
   tag: "V-PMI-3P"
   why: "Middle with the subject βασιλεῖς καὶ ἰδιῶται: they bring her labors to themselves for health; the passive made the kings the ones offered."
-- word: "prov.6.9#2"
-  english: "what"
-  why: "ἕως τίνος: until what [time], not \"until who\"."
 - word: "prov.6.10#1"
   sense: little
   why: "ὀλίγον adverb: a little (while)."
@@ -2448,28 +2089,12 @@
 - word: "prov.6.11a#5"
   subject: ""
   why: "The subject ὁ ἀμητός σου follows the ὥσπερ phrase (not moved); without this the verb doubles it."
-- word: "prov.6.13#3"
-  sense: same
-  english: "same"
-  why: "ὁ δ’ αὐτός: \"the same [one]\", not the pronoun; the sense alone still rendered \"he\" (ursinia-vff.66 (10))."
 - word: "prov.6.13#8"
   english: "with foot"
   why: "σημαίνει ποδί: the dative is the means (parallel ὀφθαλμῷ, ἐννεύμασιν), not the object."
 - word: "prov.6.14#11"
   sense: bring-about
   why: "ταραχὰς συνίστησιν: brings about turmoils, not commends."
-- word: "prov.6.16#1"
-  sense: because
-  why: "ὅτι gives the reason for 6:15."
-- word: "prov.6.20#7"
-  sense: not
-  why: "καὶ μὴ ἀπώσῃ after the imperative φύλασσε is a prohibition, \"do not thrust away\", not \"lest\" (rule fault, ursinia-vff.63)."
-- word: "prov.6.20#8"
-  subject: ""
-  why: "Prohibition (see #7): no subject pronoun."
-- word: "prov.6.23#1"
-  sense: because
-  why: "ὅτι gives the reason for 6:20-22."
 - word: "prov.6.23#2"
   after: "[is]"
   why: "Verbless clause: \"lamp commandment of law\" does not read."
@@ -2487,38 +2112,7 @@
   why: "Verbless clause: \"replete of zeal fury of her man\" does not read."
 - word: "prov.6.35#3"
   sense: any
-  english: "for any"
   why: "οὐδενὸς λύτρου: οὐδείς with its noun after a negation, \"for any ransom\" (genitive of price); \"for anyone of ransom\" misreads it."
-- word: "prov.6.35#4"
-  english: "ransom"
-  why: "See #3: the helper goes on οὐδενός."
-- verse: "prov.4.8"
-  why: "ἵνα σε περιλάβῃ: an object pronoun before a verb with no stated subject stayed before it, \"so that you he/she/it may embrace\", which reads as if \"you\" embraced (rule fault: with no subject to move, the pronoun should still go after the verb)."
-  literal:
-    - ["Palisade", [1, palisade, "περιχαρακόω"]]
-    - ["her/it,", 2]
-    - ["and", 3]
-    - ["he/she/it will raise high", 4]
-    - ["you;", 5]
-    - ["honor", [6, honor, "τιμάω"]]
-    - ["her/it,", 7]
-    - ["so that", 8]
-    - ["he/she/it may embrace", [10, embrace, "περιλαμβάνω"]]
-    - ["you;", 9]
-- verse: "prov.4.25"
-  why: "οἱ ὀφθαλμοί σου ὀρθὰ βλεπέτωσαν: \"let\" landed between the moved possessive and its noun (\"Your let eyes erect see\"); written as the let-rule writes the second clause."
-  literal:
-    - ["Let", [5, see, "βλέπω"]]
-    - ["your", 3]
-    - ["eyes", [1, absorbed], 2]
-    - ["erect", [4, erect, "ὀρθός"]]
-    - ["see,", {cont: 5}]
-    - ["but", 7]
-    - ["let", [10, nod, "νεύω"]]
-    - ["your", 9]
-    - ["eyelids", [6, absorbed], [8, eyelid, "βλέφαρον"]]
-    - ["nod", {cont: 10}]
-    - ["righteous.", 11]
 - verse: "prov.5.10"
   why: "ἀλλότριοι, a substantive adjective, is the subject of πλησθῶσιν after it; not moved, the verb got \"they\" and \"foreign\" read as a predicate. The ἵνα clause goes on after δέ, so ἔλθωσιν is still \"may come\"."
   literal:
@@ -2565,19 +2159,6 @@
     - ["being carried along with", [25, carry-along-with, "συμπεριφέρω"]]
     - ["manifold", [26, manifold, "πολλοστός"]]
     - ["you will be.", 27]
-- verse: "prov.5.20"
-  why: "μὴ πολὺς ἴσθι: μή + present imperative with the predicate between; the prohibition rule did not fire (\"Not many be\", a statement). πολύς singular is \"much\"."
-  literal:
-    - ["Do not", 1]
-    - ["be", 3]
-    - ["much", 2]
-    - ["to", [4, to]]
-    - ["foreign,", 5]
-    - ["nor", 6]
-    - ["come together", [7, come-together, "συνέρχομαι"]]
-    - ["to arms", [8, arm, "ἀγκάλη"]]
-    - ["of the not", 9, 10]
-    - ["own;", 11]
 - verse: "prov.5.21"
   why: "ἐνώπιον τῶν τοῦ θεοῦ ὀφθαλμῶν: an articular genitive between article and noun under an improper preposition came out \"in sight of they are of the of God of eyes\", and the subject ὁδοὶ ἀνδρός after the verb was not moved. Written by rules 2 and 7."
   literal:
@@ -2595,18 +2176,6 @@
     - ["his", 15]
     - ["wheel tracks", [13, absorbed], 14]
     - ["he/she/it keeps watch.", [16, keep-watch, "σκοπεύω"]]
-- verse: "prov.5.22"
-  why: "σειραῖς τῶν ἑαυτοῦ ἁμαρτιῶν: article + reflexive genitive + noun under a genitive came out \"of the of himself of sins\"; written by rule 7."
-  literal:
-    - ["Transgressions", [1, transgression, "παρανομία"]]
-    - ["man", 2]
-    - ["waylay,", [3, waylay, "ἀγρεύω"]]
-    - ["but", 5]
-    - ["to locks", [4, lock, "σειρά"]]
-    - ["of the sins", 6, 8]
-    - ["of himself", 7]
-    - ["each", 9]
-    - ["is bound tight.", [10, bind-tight, "σφίγγω"]]
 - verse: "prov.6.7"
   why: "ἐκείνῳ γὰρ γεωργίου μὴ ὑπάρχοντος: a genitive absolute with its dative before it and μή between, which the rule does not see (\"to that of farmland not of belonging\"); and δεσπότης came out \"Master\" (its first gloss, capital) of a human master."
   literal:
@@ -2683,9 +2252,6 @@
 - word: "prov.7.27#2"
   after: "[is]"
   why: "ὁδοὶ ᾅδου ὁ οἶκος αὐτῆς: verbless clause; \"ways of Hades her house\" does not read."
-- word: "prov.8.7#1"
-  sense: because
-  why: "ὅτι gives the reason for 8:6 \"hearken to me\"; \"That\" leaves a fragment."
 - word: "prov.8.7#11"
   tag: "N-NPN"
   why: "χείλη ψευδῆ: the subject of the verbless clause, nominative."
@@ -2750,12 +2316,6 @@
 - word: "prov.9.3#7"
   tag: "A-GSN"
   why: "ὑψηλοῦ κηρύγματος: agrees with neuter κήρυγμα, \"with high preaching\"."
-- word: "prov.9.4#1"
-  english: "Who"
-  why: "Ὅς ἐστιν ἄφρων: the one who is witless, a person (rule 16a \"who/whom\")."
-- word: "prov.9.5#3"
-  tag: "T-GPM"
-  why: "τῶν ἐμῶν ἄρτων: article and possessive agree with masculine ἄρτος."
 - word: "prov.9.5#4"
   tag: "S-1SGPM"
   why: "As #3, \"of my breads\"."
@@ -2772,22 +2332,6 @@
   sense: near
   english: "[ones] near"
   why: "τοῖς πλησίον: the adverb with the article, \"the [ones] near\" (as Exodus 12:4); \"of neighbor\" misreads it."
-- word: "prov.9.12a#1"
-  english: "Who"
-  why: "ὃς ἐρείδεται: the one who leans on falsehoods, a person (rule 16a), taken up by οὗτος."
-- word: "prov.9.12a#10"
-  sense: same
-  english: "same"
-  why: "ὁ δ’ αὐτός: article + αὐτός is \"the same\", not the pronoun \"he\"."
-- word: "prov.9.13#7"
-  subject: ""
-  why: "Γυνὴ ... γίνεται: the woman is the subject; the impersonal \"it\" doubled it."
-- word: "prov.9.16#1"
-  english: "Who"
-  why: "As 9:4: Ὅς ἐστιν ὑμῶν ἀφρονέστατος, a person."
-- word: "prov.9.18#9"
-  subject: ""
-  why: "γηγενεῖς ... ὄλλυνται: γηγενεῖς is the subject; \"they\" doubled it."
 - word: "prov.9.18b#4"
   tag: "A-GSN"
   why: "ὕδατος ἀλλοτρίου: agrees with neuter ὕδωρ, \"from foreign water\"."
@@ -2839,33 +2383,7 @@
     - ["treasures", [8, absorbed], 9]
     - ["I will fill full", [11, fill-full, "ἐμπίπλημι"]]
     - ["with good.", 12]
-- verse: "prov.8.23"
-  why: "πρὸ τοῦ τὴν γῆν ποιῆσαι: the articular infinitive with its object between article and infinitive, \"before making the earth\"; the rules gave \"the the earth to make\" (doubled article, rule fault; as 2 Chronicles 36:13)."
-  literal:
-    - ["before", 1]
-    - ["the age", 2, 3]
-    - ["he/she/it founded", [4, found, "θεμελιόω"]]
-    - ["me", 5]
-    - ["in", 6]
-    - ["beginning,", 7]
-    - ["before", 8]
-    - ["making", [9, infinitive], 12]
-    - ["the earth", 10, 11]
-- verse: "prov.8.24"
-  why: "πρὸ τοῦ τὰς ἀβύσσους ποιῆσαι: as 8:23, \"before making the abysses\"."
-  literal:
-    - ["and", 1]
-    - ["before", 2]
-    - ["making", [3, infinitive], 6]
-    - ["the abysses,", 4, [5, abyss, "ἄβυσσος"]]
-    - ["before", 7]
-    - ["going forward", [8, infinitive], [9, go-forward, "προέρχομαι"]]
-    - ["the springs", 10, 11]
-    - ["of the waters,", 12, 13]
 # Proverbs 17-20
-- word: "prov.17.1#7"
-  sense: than
-  why: "ἤ after κρείσσων: \"better ... than\", not \"or\"."
 - word: "prov.17.4#10"
   tag: "A-DPN"
   why: "χείλεσιν ψευδέσιν: neuter, agreeing with χείλεσιν; the masculine reading left \"lips to false\"."
@@ -2887,14 +2405,7 @@
 - word: "prov.17.8#6"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "οὗ δ’ ἂν ἐπιστρέψῃ: the adverb \"where(ever)\", not the relative \"of which\"."
-- word: "prov.17.9#1"
-  english: "who"
-  why: "Headless ὅς, masculine: the person who hides; \"which\" reads as a thing (rule fault: headless relative)."
-- word: "prov.17.9#6"
-  english: "who"
-  why: "Headless ὅς, the person who hates; not \"which\"."
 - word: "prov.17.11#1"
   tag: "N-APF"
   why: "ἀντιλογίας is the object of ἐγείρει, \"wakes contentions\", not a genitive."
@@ -2952,9 +2463,6 @@
 - word: "prov.17.18#8"
   sense: also
   why: "ὡς καί: \"as also\"."
-- word: "prov.17.19a#1"
-  english: "who"
-  why: "Headless ὅς, the person who makes his house high; not \"which\"."
 - word: "prov.17.27#1"
   english: "who"
   why: "Headless ὅς, the person who spares; not \"which\"."
@@ -2976,9 +2484,6 @@
 - word: "prov.18.8#1"
   after: "[ones]"
   why: "ὀκνηρούς, accusative plural, is the object (\"fear casts down lazy [ones]\"); bare, it read as an adjective of φόβος, \"Lazy fear\"."
-- word: "prov.18.13#1"
-  english: "who"
-  why: "Headless ὅς, the person who answers; not \"which\"."
 - word: "prov.18.13#7"
   english: "to him/it"
   why: "ἀφροσύνη αὐτῷ ἐστιν: dative of the possessor, \"folly is to him\"; the rules dropped the \"to\" before εἰμί (rule fault). Open form as the rules give it."
@@ -2997,12 +2502,6 @@
 - word: "prov.18.18#1"
   tag: "N-APF"
   why: "ἀντιλογίας is the object of παύει, \"stops contentions\", not a genitive."
-- word: "prov.18.22#1"
-  english: "who"
-  why: "Headless ὅς, the person who found; not \"which\"."
-- word: "prov.18.22a#1"
-  english: "who"
-  why: "Headless ὅς, the person who casts out; not \"which\"."
 - word: "prov.19.4#1"
   tag: "N-NSM"
   why: "πλοῦτος is the subject of προστίθησιν, nominative; the neuter accusative reading gave \"he/she/it adds\"."
@@ -3028,30 +2527,10 @@
   lemma: "δειλία"
   tag: "N-NSF"
   why: "δειλία κατέχει: the noun timidity, the subject; not the imperative of δειλιάω."
-- word: "prov.19.16#1"
-  english: "who"
-  why: "Headless ὅς, the person who guards; not \"which\"."
-- word: "prov.19.22#8"
-  sense: than
-  why: "ἤ after κρείσσων: \"than\"."
 - word: "prov.19.23#12"
   lemma: "οὗ"
   tag: "ADV"
-  sense: where
   why: "ἐν τόποις οὗ: the adverb \"where\", not the relative \"of which\"."
-- verse: "prov.19.24"
-  why: "οὐδὲ τῷ στόματι οὐ μὴ προσενέγκῃ: the Greek doubles the negation; rendered, \"not even ... will not offer at all\" cancels into the opposite. The doubled οὐ is unrendered as in οὐδ’ οὐ μή (the rule misses it with a phrase between; a sense override on οὐ left the \"not\")."
-  literal:
-    - ["The [one] hiding in", 1, [2, hide-in, "ἐγκρύπτω"]]
-    - ["into", 3]
-    - ["his", 6]
-    - ["bosom", [4, absorbed], 5]
-    - ["hands", 7]
-    - ["unjustly,", 8]
-    - ["not even", 9]
-    - ["with the mouth", 10, 11]
-    - ["he/she/it will offer at all", [12, unrendered], [13, at-all], 14]
-    - ["them.", 15]
 - word: "prov.19.25#5"
   subject: ""
   why: "ἄφρων is the subject of γίνεται; the impersonal \"it\" made a second subject (rule fault: nominative adjective subject before γίνομαι)."
@@ -3089,21 +2568,16 @@
 - word: "prov.20.6#10"
   before: "[is]"
   why: "ἔργον εὑρεῖν: predicate of the verbless clause, \"[is] work to find\"."
-- word: "prov.20.7#1"
-  english: "who"
-  why: "Headless ὅς, the person who lives unblemished; not \"which\"."
 - word: "prov.20.7#8"
   sense: boy
   why: "τοὺς παῖδας αὐτοῦ: his children, not servants."
 - word: "prov.20.8#12"
   tag: "A-NSN"
-  sense: every
   why: "πᾶν πονηρόν is the subject of ἐναντιοῦται (\"every evil does not stand against\"); read as object it gave \"he/she/it does not go against any evil\"."
 - word: "prov.20.8#13"
   tag: "A-NSN"
   why: "Subject with πᾶν."
 - word: "prov.20.11#14"
-  sense: straight
   after: "[is]"
   why: "εὐθεῖα ἡ ὁδὸς αὐτοῦ: the adjective straight, predicate of a verbless clause; not \"at once\"."
 - word: "prov.20.12#1"
@@ -3191,9 +2665,6 @@
 - word: "prov.27.3#9"
   before: "[is]"
   why: "Verbless: ὀργὴ δὲ ἄφρονος βαρυτέρα."
-- word: "prov.27.3#10"
-  english: "than both"
-  why: "Genitive of comparison after βαρυτέρα: \"heavier than both\"; the \"than\" rule covers only pronouns, demonstratives and persons, and ἀμφοτέρων is pronoun-like."
 - word: "prov.27.4#1"
   after: "[is]"
   why: "Verbless: ἀνελεήμων θυμός, predicate first."
@@ -3206,9 +2677,6 @@
 - word: "prov.27.5#5"
   english: "than friendship"
   why: "Genitive of comparison after κρείσσους: \"than friendship\" (the \"than\" rule does not cover a common noun)."
-- word: "prov.27.6#5"
-  sense: than
-  why: "ἤ after the comparative ἀξιοπιστότερα: \"than\"."
 - word: "prov.27.7#7"
   english: "to soul"
   why: "ψυχῇ ... φαίνεται: the dative of the one to whom things appear; without \"to\" the soul read as the subject."
@@ -3221,27 +2689,12 @@
 - word: "prov.27.10#18"
   after: "[is]"
   why: "Verbless: κρείσσων φίλος ἐγγὺς ἢ ἀδελφός."
-- word: "prov.27.10#21"
-  sense: than
-  why: "ἤ after κρείσσων: \"than\"."
 - word: "prov.27.13#7"
   after: "[is]"
   why: "Verbless: ὑβριστὴς ὅστις ... λυμαίνεται."
-- word: "prov.27.14#1"
-  english: "Who"
-  why: "Headless ὃς ἄν of a person (one who blesses): \"who\", rule 16a; with no antecedent noun the rule gave \"Which\"."
 - word: "prov.27.15#11"
   sense: also
   why: "ὡσαύτως καὶ γυνή: \"likewise also woman\"."
-- word: "prov.27.18#1"
-  english: "Who"
-  why: "Headless ὅς of a person (one who plants): \"who\", rule 16a."
-- word: "prov.27.18#8"
-  english: "who"
-  why: "Headless ὅς of a person (one who guards his lord): \"who\", rule 16a."
-- word: "prov.27.18#13"
-  sense: master
-  why: "τὸν ἑαυτοῦ κύριον: a servant's own master, a human lord."
 - verse: "prov.27.16"
   why: "βορέας σκληρὸς ἄνεμος: verbless, \"north wind [is] hard wind\"; the attributive move put σκληρός before βορέας, \"Hard north wind wind\", which does not read. Otherwise as generated."
   literal:
@@ -3290,9 +2743,6 @@
 - word: "prov.27.22#13"
   english: "his/its"
   why: "αὐτοῦ is the fool (ἄφρονα), not the council; the rules took the nearest noun συνεδρίου. The open form."
-- word: "prov.27.24#1"
-  sense: because
-  why: "ὅτι gives the reason for the care of 27:23."
 - word: "prov.27.24#3"
   before: "[for]"
   why: "οὐ τὸν αἰῶνα: accusative of duration, \"not [for] the age\"; \"not the age\" does not read."
@@ -3343,9 +2793,6 @@
 - word: "prov.28.9#14"
   tag: "V-RMI-3S"
   why: "ἐβδέλυκται with the object τὴν προσευχήν is middle, \"has made loathsome\", not passive."
-- word: "prov.28.10#1"
-  english: "Who"
-  why: "Headless ὅς of a person (one who leads astray): \"who\", rule 16a."
 - word: "prov.28.10#2"
   sense: lead-astray
   why: "πλανᾷ εὐθεῖς: transitive, with an object."
@@ -3386,9 +2833,6 @@
     - ["not", 11]
     - ["in", 12]
     - ["security.", 13]
-- word: "prov.28.17a#16"
-  english: "lawbreaking"
-  why: "ἔθνει παρανόμῳ: the helper belongs on the noun only; \"nation to lawbreaking\" doubled it."
 - verse: "prov.28.18"
   why: "ὁ δὲ σκολιαῖς ὁδοῖς πορευόμενος: the article goes with the participle and the dative is its way; the rules gave \"the crooked ways going\". Written by the rules, the dative of the way as \"in\"."
   literal:
@@ -3400,9 +2844,6 @@
     - ["in crooked", [7, crooked, "σκολιός"]]
     - ["ways", 8]
     - ["will be entangled.", [10, entangle, "ἐμπλέκω"]]
-- word: "prov.28.21#1"
-  english: "Who"
-  why: "Headless ὅς of a person: \"who\", rule 16a."
 - word: "prov.28.21#6"
   before: "[is]"
   why: "Verbless: ὃς ... οὐκ ἀγαθός."
@@ -3422,9 +2863,6 @@
     - ["merciful", 9]
     - ["will hold", 10]
     - ["him.", 11]
-- word: "prov.28.23#8"
-  english: "than the [one]"
-  why: "μᾶλλον τοῦ γλωσσοχαριτοῦντος: genitive of comparison, \"more than the [one] tongue-pleasing\"."
 - verse: "prov.28.24"
   why: "Headless ὅς of a person: \"Who\" (rule 16a). οὗτος κοινωνός ἐστιν: κοινωνός is the predicate (rule 2a), but with οὗτος before it the rules gave \"this partner is of ungodly man\", a false subject."
   literal:
@@ -3448,38 +2886,12 @@
 - word: "prov.28.26#7"
   before: "[is]"
   why: "Verbless: ὁ τοιοῦτος ἄφρων."
-- word: "prov.28.26#8"
-  english: "who"
-  why: "Headless ὅς of a person: \"who\", rule 16a."
-- word: "prov.28.27#1"
-  english: "Who"
-  why: "Headless ὅς of a person: \"who\", rule 16a."
-- word: "prov.28.27#6"
-  english: "who"
-  why: "Headless ὅς of a person: \"who\", rule 16a."
-- verse: "prov.28.28"
-  why: "στένουσι δίκαιοι, πληθυνθήσονται δίκαιοι: the substantive adjective after its verb is the subject; the rules gave \"they groan righteous\", reading it as a complement (rule fault as 28:1). τῇ ἐκείνων ἀπωλείᾳ: \"the loss of those\", not \"the of those to loss\". Written by the rules."
-  literal:
-    - ["In", 1]
-    - ["places", 2]
-    - ["of ungodly", 3]
-    - ["righteous", 5]
-    - ["groan,", [4, groan, "στένω"]]
-    - ["but", 7]
-    - ["in", 6]
-    - ["the loss", 8, 10]
-    - ["of those", 9]
-    - ["righteous", 12]
-    - ["will be multiplied.", [11, multiply, "πληθύνω"]]
 - word: "prov.29.1#1"
   after: "[is]"
   why: "Verbless: κρείσσων ἀνὴρ ἐλέγχων ..."
 - word: "prov.29.1#5"
   english: "than stiff-necked"
   why: "Genitive of comparison after κρείσσων: \"than stiff-necked man\"."
-- word: "prov.29.1#8"
-  after: "[there]"
-  why: "οὐκ ἔστιν ἴασις is existential: \"[there] is not cure\"."
 - verse: "prov.29.5"
   why: "Headless ὅς of a person: \"Who\" (rule 16a). τοῦ ἑαυτοῦ φίλου gave \"of the of itself of friend\" (rule 7 should give \"of the friend of himself\"); the reflexive kept open, \"himself/itself\". Written by the rules."
   literal:
@@ -3497,22 +2909,6 @@
 - word: "prov.29.6#3"
   before: "[is]"
   why: "Verbless: ἁμαρτάνοντι ἀνδρὶ μεγάλη παγίς."
-- verse: "prov.29.7"
-  why: "ἐπίσταται δίκαιος: the substantive adjective is the subject; the rules gave \"He understands righteous\", making it the object (false actor, as 28:1). Otherwise as generated."
-  literal:
-    - ["Righteous", 2]
-    - ["understands", 1]
-    - ["to judge", 3]
-    - ["to impoverished,", [4, impoverished, "πενιχρός"]]
-    - ["but", 6]
-    - ["the ungodly", 5, 7]
-    - ["does not perceive", 8, 9]
-    - ["knowledge,", 10]
-    - ["and", 11]
-    - ["to poor", 12]
-    - ["perceptive", [16, perceptive, "ἐπιγνώμων"]]
-    - ["intellect", 15]
-    - ["does not belong.", 13, 14]
 - word: "prov.29.10#4"
   tag: "V-PAI-3P"
   why: "μισοῦσιν is the main verb of ἄνδρες, \"hate\"; the NT reading is the participle (τοῖς μισοῦσιν), right in every other LXX use."
@@ -3532,18 +2928,12 @@
 - word: "prov.29.12#8"
   english: "him/it"
   why: "ὑπ’ αὐτόν is the king; the rules took λόγον, \"it\". The open form."
-- word: "prov.29.12#9"
-  before: "[are]"
-  why: "Verbless: πάντες οἱ ὑπ’ αὐτὸν παράνομοι."
 - word: "prov.29.15#1"
   sense: blow
   why: "πληγαί that give wisdom: blows of correction, not plagues."
 - word: "prov.29.15#6"
   sense: boy
   why: "παῖς who shames his parents: a child, not a servant."
-- word: "prov.29.18#6"
-  english: "lawbreaking"
-  why: "ἔθνει παρανόμῳ: the helper belongs on the noun only."
 - word: "prov.29.18#12"
   before: "[is]"
   why: "Verbless: ὁ δὲ φυλάσσων τὸν νόμον μακαριστός."
@@ -3566,27 +2956,21 @@
     - ["hope", 9]
     - ["more", 11]
     - ["than him.", 13]
-- word: "prov.29.21#1"
-  english: "Who"
-  why: "Headless ὅς of a person: \"who\", rule 16a."
 - word: "prov.29.21#4"
   sense: boy
   why: "ἐκ παιδός: from boyhood, not \"from servant\"."
 - word: "prov.29.22#9"
   tag: "N-APF"
   why: "ἐξώρυξεν ἁμαρτίας: accusative plural object, \"dug out sins\"."
-- word: "prov.29.24#1"
-  english: "Who"
-  why: "Headless ὅς of a person: \"who\", rule 16a."
 - word: "prov.29.24#2"
   tag: "V-PMI-3S"
   why: "μερίζεται κλέπτῃ is middle, \"apportions with a thief\", not passive."
-- word: "prov.29.26#4"
-  english: "of governing"
-  why: "πρόσωπα ἡγουμένων: the genitive participle is the faces' owner; \"faces governing\" made the faces govern."
 - word: "prov.29.27#2"
   before: "[is]"
   why: "Verbless: βδέλυγμα δίκαιος ἀνὴρ ἀδίκῳ."
 - word: "prov.29.27#9"
   before: "[is]"
   why: "Verbless: βδέλυγμα δὲ ἀνόμῳ κατευθύνουσα ὁδός."
+- word: "prov.5.1#2"
+  helper: ""
+  why: "ἐμῇ σοφίᾳ πρόσεχε: the dative is the object of προσέχω (\"give heed my wisdom\", as the verb's dative \"\"), not the means \"by\"."

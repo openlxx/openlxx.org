@@ -130,8 +130,8 @@
     - ["Because of", [1, because-of]]
     - ["this", 2]
     - ["now", 3]
-    - ["captives", [4, captive, "αἰχμάλωτος"]]
     - ["will be", 5]
+    - ["captives", [4, captive, "αἰχμάλωτος"]]
     - ["from", 6]
     - ["beginning", 7]
     - ["of potentates,", [8, potentate, "δυνάστης"]]
@@ -147,7 +147,7 @@
   literal:
     - ["Because", [1, because]]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["swore", 2]
     - ["by", [4, by]]
     - ["himself", 5]
@@ -181,9 +181,9 @@
     - ["one", 8]
     - ["house,", 7]
     - ["and", 9]
+    - ["the residue", 13, 14]
     - ["will die", [10, die, "ἀποθνῄσκω"]]
     - ["and", 11]
-    - ["the residue", 13, 14]
     - ["will be left behind,", [12, leave-behind, "ὑπολείπω"]]
 
 - verse: 10
@@ -204,9 +204,8 @@
     - ["he/she/it will say", [18, say, "λέγω"]]
     - ["to the [ones] having presided over", 19, [20, preside-over, "προΐστημι"]]
     - ["the house,", 21, 22]
-    - ["If", 23]
+    - ["Does he/she/it belong", [23, question], 25]
     - ["further", 24]
-    - ["he/she/it belongs", 25]
     - ["beside", 26]
     - ["you?", 27]
     - ["And", 28]
@@ -220,7 +219,7 @@
     - ["not", [36, infinitive], 37]
     - ["calling by name", [38, call-by-name, "ὀνομάζω"]]
     - ["the name", 39, 40]
-    - ["of [the] Lord.", 41]
+    - ["of [the] lord.", 41]
 
 - verse: 11
   status: draft
@@ -228,7 +227,7 @@
     - ["Since", 1]
     - ["behold", [2, behold]]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["commands,", [4, command, "ἐντέλλομαι"]]
     - ["and", 5]
     - ["will strike", [6, strike, "πατάσσω"]]
@@ -243,13 +242,12 @@
 - verse: 12
   status: draft
   literal:
-    - ["If", 1]
+    - ["Will", [1, question], [2, pursue, "διώκω"]]
     - ["horses", [5, horse, "ἵππος"]]
-    - ["will pursue", [2, pursue, "διώκω"]]
+    - ["pursue", {cont: 2}]
     - ["in", 3]
     - ["rocks?", 4]
-    - ["If", 6]
-    - ["they will keep silent", [7, keep-silent, "παρασιωπάω"]]
+    - ["Will they keep silent", [6, question], [7, keep-silent, "παρασιωπάω"]]
     - ["in", 8]
     - ["females?", [9, female, "θῆλυς"]]
     - ["Because", [10, because]]
@@ -271,11 +269,10 @@
     - ["no", [4, no]]
     - ["word,", 5]
     - ["the [ones] saying,", 6, 7]
-    - ["Not", 8]
-    - ["in", 9]
+    - ["In", 9]
     - ["our", 12]
     - ["strength", [10, absorbed], 11]
-    - ["we had", 13]
+    - ["did we not have", 8, 13]
     - ["horns?", 14]
 
 - verse: 14
@@ -291,7 +288,7 @@
     - ["of Israel,", 8]
     - ["nation,", 9]
     - ["[the]"]
-    - ["Lord", 11]
+    - ["lord", 11]
     - ["of the powers", 12, 13]
     - ["says,", 10]
     - ["and", 14]

@@ -10,17 +10,17 @@
     - ["Prayer", 1]
     - ["to Dauid.", [2, unrendered], 3]
     - ["Incline,", [4, incline, "κλίνω"]]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["your", 8]
     - ["ear", [6, absorbed], 7]
     - ["and", 9]
     - ["hearken", [10, hearken, "εἰσακούω"]]
     - ["to me,", 11]
-    - ["that", 12]
-    - ["poor", 13]
-    - ["and", 14]
+    - ["because", [12, because]]
     - ["I", 17]
     - ["am", 16]
+    - ["poor", 13]
+    - ["and", 14]
     - ["needy.", [15, needy, "πένης"]]
 
 - verse: 2
@@ -29,7 +29,7 @@
     - ["Guard", 1]
     - ["my", 4]
     - ["soul,", [2, absorbed], 3]
-    - ["that", 5]
+    - ["because", [5, because]]
     - ["I am", 7]
     - ["devout;", 6]
     - ["save", 8]
@@ -46,8 +46,8 @@
   literal:
     - ["Have mercy on", 1]
     - ["me,", 2]
-    - ["Lord,", 3]
-    - ["that", 4]
+    - ["lord,", 3]
+    - ["because", [4, because]]
     - ["to", [5, to]]
     - ["you", 6]
     - ["I will shout", [7, shout, "κράζω"]]
@@ -61,10 +61,10 @@
     - ["the soul", 2, 3]
     - ["of your", 6]
     - ["bondman,", [4, absorbed], [5, bondman, "δοῦλος"]]
-    - ["that", 7]
+    - ["because", [7, because]]
     - ["to", [8, to]]
     - ["you,", 9]
-    - ["Lord,", 10]
+    - ["lord,", 10]
     - ["I lifted", [11, lift, "αἴρω"]]
     - ["my", 14]
     - ["soul.", [12, absorbed], 13]
@@ -72,9 +72,9 @@
 - verse: 5
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["you,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["[are]"]
     - ["kindhearted", 4]
     - ["and", 5]
@@ -89,7 +89,7 @@
   status: draft
   literal:
     - ["Give ear,", [1, give-ear, "ἐνωτίζομαι"]]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["my", 5]
     - ["prayer,", [3, absorbed], 4]
     - ["and", 6]
@@ -108,7 +108,7 @@
     - ["I shouted", 5]
     - ["to", [6, to]]
     - ["you,", 7]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["you hearkened", [9, hearken, "εἰσακούω"]]
     - ["to me.", 10]
 
@@ -121,7 +121,7 @@
     - ["you", 4]
     - ["in", 5]
     - ["gods,", 6]
-    - ["Lord,", 7]
+    - ["lord,", 7]
     - ["and", 8]
     - ["[there]"]
     - ["is not", 9, 10]
@@ -141,7 +141,7 @@
     - ["will worship", 8]
     - ["in sight of", 9]
     - ["you,", 10]
-    - ["Lord,", 11]
+    - ["lord,", 11]
     - ["and", 12]
     - ["will glorify", [13, glorify, "δοξάζω"]]
     - ["your", 16]
@@ -150,12 +150,12 @@
 - verse: 10
   status: draft
   literal:
-    - ["that", 1]
-    - ["great", 2]
+    - ["because", [1, because]]
     - ["you", 4]
     - ["are", 3]
+    - ["great", 2]
     - ["and", 5]
-    - ["making", 6]
+    - ["doing", [6, do]]
     - ["marvelous,", 7]
     - ["you", 8]
     - ["are", 9]
@@ -168,7 +168,7 @@
   literal:
     - ["Guide", [1, guide, "ὁδηγέω"]]
     - ["me,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["to your", 6]
     - ["way,", [4, absorbed], 5]
     - ["and", 7]
@@ -178,8 +178,8 @@
     - ["let", [12, gladden, "εὐφραίνω"]]
     - ["my", 15]
     - ["heart", [13, absorbed], 14]
-    - ["be gladdened", [16, infinitive], {cont: 12}]
-    - ["to fear", 17]
+    - ["be gladdened", {cont: 12}]
+    - ["to fear", [16, infinitive], 17]
     - ["your", 20]
     - ["name.", [18, absorbed], 19]
 
@@ -188,7 +188,7 @@
   literal:
     - ["I will acknowledge", 1]
     - ["you,", 2]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["my", 6]
     - ["God,", [4, absorbed], 5]
     - ["in", 7]
@@ -205,7 +205,7 @@
 - verse: 13
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["your", 4]
     - ["mercy", [2, absorbed], 3]
     - ["[is]"]
@@ -217,15 +217,15 @@
     - ["my", 12]
     - ["soul", [10, absorbed], 11]
     - ["out of", 13]
-    - ["lowest", [15, lowest, "κατώτατος"]]
-    - ["Hades.", 14]
+    - ["Hades", 14]
+    - ["lowest.", [15, lowest, "κατώτατος"]]
 
 - verse: 14
   status: draft
   literal:
     - ["God,", [1, unrendered], 2]
     - ["lawbreaking", [3, lawbreaking, "παράνομος"]]
-    - ["they uprose", [4, uprise, "ἐπανίστημι"]]
+    - ["uprose", [4, uprise, "ἐπανίστημι"]]
     - ["upon", 5]
     - ["me,", 6]
     - ["and", 7]
@@ -245,7 +245,7 @@
   literal:
     - ["And", 1]
     - ["you,", 2]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["the God,", 4, 5]
     - ["[are]"]
     - ["compassionate", 6]
@@ -295,7 +295,7 @@
     - ["let them be ashamed,", [13, ashamed, "αἰσχύνω"]]
     - ["that", 14]
     - ["you,", 15]
-    - ["Lord,", 16]
+    - ["lord,", 16]
     - ["you helped", [17, help, "βοηθέω"]]
     - ["me", 18]
     - ["and", 19]

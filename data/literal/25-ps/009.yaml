@@ -21,7 +21,7 @@
   literal:
     - ["I will acknowledge", 1]
     - ["you,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["in", 4]
     - ["whole", 5]
     - ["my", 7]
@@ -65,7 +65,7 @@
   status: draft
   literal:
     - ["Because", [1, because]]
-    - ["you made", 2]
+    - ["you did", [2, do]]
     - ["my", 5]
     - ["judgment", [3, absorbed], 4]
     - ["and", 6]
@@ -116,7 +116,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["into", 4]
     - ["the age", 5, 6]
     - ["stays;", 7]
@@ -145,7 +145,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["came to be", 2]
     - ["refuge", [4, refuge, "καταφυγή"]]
     - ["to the needy,", 5, [6, needy, "πένης"]]
@@ -171,13 +171,13 @@
     - ["the [ones] seeking", 13, [14, seek-out, "ἐκζητέω"]]
     - ["you", 15]
     - ["out,", {cont: 14}]
-    - ["Lord.", 16]
+    - ["lord.", 16]
 
 - verse: 12
   status: draft
   literal:
     - ["Sing praise", [1, sing-praise, "ψάλλω"]]
-    - ["to the Lord", 2, 3]
+    - ["to the lord", 2, 3]
     - ["residing", [4, attributive], 5]
     - ["in", 6]
     - ["Seion,", [7, name, "Σειών"]]
@@ -204,15 +204,16 @@
   literal:
     - ["Have mercy on", 1]
     - ["me,", 2]
-    - ["Lord;", 3]
+    - ["lord;", 3]
     - ["see", 4]
     - ["my", 7]
     - ["humiliation", [5, absorbed], 6]
     - ["out of", 8]
     - ["my", 11]
     - ["enemies,", [9, absorbed], 10]
-    - ["the [one] raising high", 12, 13]
+    - ["the [one] raising", 12, 13]
     - ["me", 14]
+    - ["high", {cont: 13}]
     - ["out of", 15]
     - ["the gates", 16, [17, gate, "πύλη"]]
     - ["of the death,", 18, 19]
@@ -256,10 +257,10 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["is known", 1]
     - ["decisions", 3]
-    - ["making,", 4]
+    - ["doing,", [4, do]]
     - ["in", 5]
     - ["the works", 6, 7]
     - ["of his", 10]
@@ -301,7 +302,7 @@
   status: draft
   literal:
     - ["Stand up,", 1]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["let not", 3, [4, be-strong, "κραταιόω"]]
     - ["human", 5]
     - ["be strong,", {cont: 4}]
@@ -315,7 +316,7 @@
   status: draft
   literal:
     - ["Install,", [1, install, "καθίστημι"]]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["lawgiver", [3, lawgiver, "νομοθέτης"]]
     - ["upon", 4]
     - ["them,", 5]
@@ -331,7 +332,7 @@
   status: draft
   literal:
     - ["Why,", [1, why-phrase], [2, why]]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["you have withdrawn", [4, withdraw, "ἀφίστημι"]]
     - ["from afar?", 5]
     - ["You overlook", [6, overlook, "ὑπεροράω"]]
@@ -344,8 +345,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["the ungodly's", [2, infinitive], 4, 5]
-    - ["acting haughtily", [3, act-haughtily, "ὑπερηφανεύομαι"]]
+    - ["the ungodly's", 4, 5]
+    - ["acting haughtily", [2, infinitive], [3, act-haughtily, "ὑπερηφανεύομαι"]]
     - ["the poor", 7, 8]
     - ["is set on fire;", [6, set-on-fire, "ἐμπυρίζω"]]
     - ["they are seized", [9, seize, "συλλαμβάνω"]]
@@ -373,7 +374,7 @@
   literal:
     - ["The sinful", 4, 5]
     - ["provoked", [1, provoke, "παροξύνω"]]
-    - ["the Lord,", 2, 3]
+    - ["the lord,", 2, 3]
     - ["according to", 6]
     - ["the multitude", 7, 8]
     - ["of his", 11]
@@ -506,8 +507,8 @@
     - ["he/she/it turned back", 10]
     - ["his", 13]
     - ["face", [11, absorbed], 12]
-    - ["of not", [14, infinitive], 15]
-    - ["seeing", 16]
+    - ["not", [14, infinitive], 15]
+    - ["to see", 16]
     - ["into", 17]
     - ["end.", 18]
 
@@ -515,7 +516,7 @@
   status: draft
   literal:
     - ["Stand up,", 1]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["the God,", 3, 4]
     - ["let", [5, raise-high, "ὑψόω"]]
     - ["your", 8]
@@ -528,7 +529,7 @@
   status: draft
   literal:
     - ["On account of", 1]
-    - ["who", 2]
+    - ["whom", 2]
     - ["did", [3, provoke, "παροξύνω"]]
     - ["the ungodly", 4, 5]
     - ["provoke", {cont: 3}]
@@ -550,8 +551,9 @@
     - ["and", 5]
     - ["fury", 6]
     - ["you will consider,", [7, consider, "κατανοέω"]]
-    - ["to hand over", [8, infinitive], 9]
+    - ["to hand", [8, infinitive], 9]
     - ["them", 10]
+    - ["over", {cont: 9}]
     - ["into", 11]
     - ["your", 13]
     - ["hands.", 12]
@@ -584,7 +586,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["will reign", 1]
     - ["into", 3]
     - ["the age", 4, 5]
@@ -604,7 +606,7 @@
     - ["The desire", 1, 2]
     - ["of the needy", 3, [4, needy, "πένης"]]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["hearkened,", [5, hearken, "εἰσακούω"]]
     - ["the preparation", 7, [8, preparation, "ἑτοιμασία"]]
     - ["of their", 11]

@@ -25,7 +25,7 @@
     - ["man", 2]
     - ["of whom", 3]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["will not reckon at all", 4, 5, 6]
     - ["sin,", 8]
     - ["not even", 9]
@@ -44,8 +44,8 @@
     - ["bones", [4, absorbed], [5, bone, "ὀστέον"]]
     - ["were made old", [3, make-old, "παλαιόω"]]
     - ["from", 7]
-    - ["my", [8, infinitive], 10]
-    - ["shouting", 9]
+    - ["my", 10]
+    - ["shouting", [8, infinitive], 9]
     - ["the whole", 12, 11]
     - ["day.", 13]
 
@@ -53,9 +53,9 @@
   status: draft
   literal:
     - ["Because", [1, because]]
-    - ["of day", 2]
+    - ["by day", 2]
     - ["and", 3]
-    - ["of night", 4]
+    - ["by night", 4]
     - ["your", 10]
     - ["hand", [8, absorbed], 9]
     - ["was made heavy", [5, make-heavy, "βαρύνω"]]
@@ -65,8 +65,8 @@
     - ["into", 12]
     - ["misery", [13, misery, "ταλαιπωρία"]]
     - ["in", 14]
-    - ["thorn's", [15, infinitive], [17, thorn, "ἄκανθα"]]
-    - ["being fixed in.", [16, fix-in, "ἐμπήγνυμι"]]
+    - ["thorn's", [17, thorn, "ἄκανθα"]]
+    - ["being fixed in.", [15, infinitive], [16, fix-in, "ἐμπήγνυμι"]]
     - ["Interlude.", [18, interlude, "διάψαλμα"]]
 
 - verse: 5
@@ -85,7 +85,7 @@
     - ["me", 14]
     - ["my", 17]
     - ["sin", [15, absorbed], 16]
-    - ["to the Lord,", 18, 19]
+    - ["to the lord,", 18, 19]
     - ["and", 20]
     - ["you", 21]
     - ["forgave", 22]
@@ -120,8 +120,8 @@
   status: draft
   literal:
     - ["You", 1]
-    - ["of me", 2]
     - ["are", 3]
+    - ["my", 2]
     - ["refuge", [4, refuge, "καταφυγή"]]
     - ["from", 5]
     - ["affliction", 6]
@@ -188,7 +188,7 @@
     - ["the [one] hoping", 6, [8, hope, "ἐλπίζω"]]
     - ["upon", 9]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["mercy", 11]
     - ["will encircle.", [12, encircle, "κυκλόω"]]
 
@@ -198,7 +198,7 @@
     - ["Be gladdened", 1]
     - ["upon", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["and", 4]
     - ["be overjoyed,", 5]
     - ["righteous;", 6]

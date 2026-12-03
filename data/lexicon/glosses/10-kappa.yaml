@@ -7,8 +7,9 @@
 - lemma: "Καάθ"
   senses:
     - sense: name
+      person: true
       gloss: ["Kaath"]
-      why: "Greek Καάθ (Genesis 46:11), transliterated by the #182 scheme: Kaath."
+      why: "Greek Καάθ (Genesis 46:11), transliterated by the #182 scheme: Kaath. One person in the Greek: Ἰσσαὰρ υἱοῦ Καὰθ υἱοῦ Λευεί (Numbers 16:1)."
 
 - lemma: "Κααθεί"
   senses:
@@ -85,8 +86,9 @@
 - lemma: "Καδής"
   senses:
     - sense: name
+      place: true
       gloss: ["Kades"]
-      why: "Greek Καδής (Genesis 14:7), transliterated by the #182 scheme: Kades."
+      why: "Greek Καδής (Genesis 14:7), transliterated by the #182 scheme: Kades. A place in the Greek: Σηεὶρ ἕως Καδὴς Βαρνή (Deuteronomy 1:2)."
     - sense: keros
       person: true
       gloss: ["Kades"]
@@ -121,8 +123,9 @@
 - lemma: "Καδών"
   senses:
     - sense: name
+      place: true
       gloss: ["Kadon"]
-      why: "Greek Καδών (2 Kingdoms 23:13), transliterated by the #182 scheme: Kadon."
+      why: "Greek Καδών (2 Kingdoms 23:13), transliterated by the #182 scheme: Kadon. A place in the Greek: κατέβησαν εἰς Καδὼν πρὸς Δαυεὶδ (2 Kingdoms 23:13)."
 
 - lemma: "καθά"
   senses:
@@ -459,8 +462,9 @@
 - lemma: "Κάϊν"
   senses:
     - sense: name
+      person: true
       gloss: ["Kain"]
-      why: "Greek Κάϊν (Genesis 4:1), transliterated by the #182 scheme: Kain."
+      why: "Greek Κάϊν (Genesis 4:1), transliterated by the #182 scheme: Kain. One person in the Greek: Καὶ ἔγνω Κάιν τὴν γυναῖκα (Genesis 4:17)."
 
 - lemma: "Καινά"
   senses:
@@ -481,8 +485,9 @@
 - lemma: "Καϊνάμ"
   senses:
     - sense: name
+      person: true
       gloss: ["Kainam"]
-      why: "Greek Καϊνάμ (Genesis 10:24), transliterated by the #182 scheme: Kainam."
+      why: "Greek Καϊνάμ (Genesis 10:24), transliterated by the #182 scheme: Kainam. One person in the Greek: Καινάμ καὶ Καινὰμ ἐγέννησεν τὸν (Genesis 10:24)."
 
 - lemma: "Καινάν"
   senses:
@@ -523,9 +528,10 @@
 - lemma: "καιρός"
   senses:
     - sense: season
+      dative: "in"
       with-preposition: ["εἰς", "for"]
       gloss: ["season", "seasons"]
-      why: "A fixed or fitting time, a season (Genesis 1:14; Acts 14:17, fruitful seasons). \"Season\" everywhere, so that χρόνος can keep \"time\"; \"the season is fulfilled\" (Mark 1:15) is the cost. The owner may prefer \"time\" for καιρός and \"span\" or \"while\" for χρόνος."
+      why: "A fixed or fitting time, a season (Genesis 1:14; Acts 14:17, fruitful seasons). \"Season\" everywhere, so that χρόνος can keep \"time\"; \"the season is fulfilled\" (Mark 1:15) is the cost. The owner may prefer \"time\" for καιρός and \"span\" or \"while\" for χρόνος. A dative of time is \"in\" (καιρῷ δεκτῷ \"in acceptable season\")."
 
 - lemma: "καίω"
   senses:
@@ -831,8 +837,9 @@
 - lemma: "Καμουήλ"
   senses:
     - sense: name
+      person: true
       gloss: ["Kamouel"]
-      why: "Greek Καμουήλ (Genesis 22:21), transliterated by the #182 scheme: Kamouel."
+      why: "Greek Καμουήλ (Genesis 22:21), transliterated by the #182 scheme: Kamouel. One person in the Greek: καὶ τὸν Καμουὴλ πατέρα Σύρων (Genesis 22:21)."
 
 - lemma: "κάμινος"
   senses:
@@ -1039,8 +1046,9 @@
 - lemma: "Καριαθβάαλ"
   senses:
     - sense: name
+      place: true
       gloss: ["Kariathbaal"]
-      why: "Greek Καριαθβάαλ (Joshua 15:60), transliterated by the #182 scheme: Kariathbaal."
+      why: "Greek Καριαθβάαλ (Joshua 15:60), transliterated by the #182 scheme: Kariathbaal. A place in the Greek: διέξοδος εἰς Καριαθβάαλ αὕτη ἐστὶν (Joshua 18:14)."
 
 - lemma: "Καριαθέμ"
   senses:
@@ -1051,8 +1059,9 @@
 - lemma: "Καριαθιαρείμ"
   senses:
     - sense: name
+      place: true
       gloss: ["Kariathiareim"]
-      why: "Greek Καριαθιαρείμ (Joshua 18:14), transliterated by the #182 scheme: Kariathiareim."
+      why: "Greek Καριαθιαρείμ (Joshua 18:14), transliterated by the #182 scheme: Kariathiareim. A place in the Greek: τοὺς κατοικοῦντας Καριαθιαρεὶμ λέγοντες Ἀπεστρόφασιν (1 Kingdoms 6:21)."
 
 - lemma: "Καριαθιαρείν"
   senses:
@@ -1125,8 +1134,9 @@
 - lemma: "Κάρμηλος"
   senses:
     - sense: name
+      place: true
       gloss: ["Karmelos"]
-      why: "Greek Κάρμηλος (Joshua 19:26), transliterated by the #182 scheme: Karmelos."
+      why: "Greek Κάρμηλος (Joshua 19:26), transliterated by the #182 scheme: Karmelos. A place in the Greek: Σαμουὴλ εἰς Κάρμηλον καὶ ἀνέστακεν (1 Kingdoms 15:12)."
 
 - lemma: "Καρνάιν"
   senses:
@@ -1278,8 +1288,9 @@
 - lemma: "Καρχηδών"
   senses:
     - sense: name
+      place: true
       gloss: ["Karchedon"]
-      why: "Greek Καρχηδών (Isaiah 23:1), transliterated by the #182 scheme: Karchedon."
+      why: "Greek Καρχηδών (Isaiah 23:1), transliterated by the #182 scheme: Karchedon. A place in the Greek: ἀπέλθατε εἰς Καρχηδόνα ὀλολύξατε οἱ (Isaiah 23:6)."
 
 - lemma: "Κασία"
   senses:
@@ -1977,8 +1988,9 @@
 - lemma: "Κατάαθ"
   senses:
     - sense: name
+      place: true
       gloss: ["Kataath"]
-      why: "Greek Κατάαθ (Numbers 33:26), transliterated by the #182 scheme: Kataath."
+      why: "Greek Κατάαθ (Numbers 33:26), transliterated by the #182 scheme: Kataath. A place in the Greek: παρενέβαλον εἰς Κατάαθ (Numbers 33:26)."
 
 - lemma: "καταμανθάνω"
   senses:
@@ -2746,9 +2758,10 @@
 - lemma: "καταφεύγω"
   senses:
     - sense: take-refuge
+      intransitive: true
       verb: ["take refuge", "took refuge", "taken refuge"]
       gloss: ["take refuge", "took refuge", "taken refuge", "takes refuge", "taking refuge"]
-      why: "To flee for refuge (Genesis 19:20 τοῦ καταφυγεῖν με ἐκεῖ; Acts 14:6; Hebrews 6:18). \"Take refuge\" keeps it apart from φεύγω \"flee\"."
+      why: "To flee for refuge (Genesis 19:20 τοῦ καταφυγεῖν με ἐκεῖ; Acts 14:6; Hebrews 6:18). \"Take refuge\" keeps it apart from φεύγω \"flee\". Intransitive: it takes εἰς/πρός/ἐκεῖ, never an object (πρὸς σὲ κατέφυγον Psalm 142:9), so an accusative with its infinitive is the one fleeing (τοῦ καταφυγεῖν με ἐκεῖ; τοῦ καταφυγεῖν Ἐφράιμ Isaiah 17:3)."
 
 - lemma: "καταφθείρω"
   senses:
@@ -3347,14 +3360,16 @@
 - lemma: "Κεδρών"
   senses:
     - sense: name
+      place: true
       gloss: ["Kedron"]
-      why: "Greek Κεδρών (Judges 1:30), transliterated by the #182 scheme: Kedron."
+      why: "Greek Κεδρών (Judges 1:30), transliterated by the #182 scheme: Kedron. A place in the Greek: τοὺς κατοικοῦντας Κεδρὼν οὐδὲ τοὺς (Judges 1:30)."
 
 - lemma: "Κεειλά"
   senses:
     - sense: name
+      place: true
       gloss: ["Keeila"]
-      why: "Greek Κεειλά (Joshua 15:44), transliterated by the #182 scheme: Keeila."
+      why: "Greek Κεειλά (Joshua 15:44), transliterated by the #182 scheme: Keeila. A place in the Greek: πορευθῶμεν εἰς Κεειλά εἰς τὰ (1 Kingdoms 23:3)."
 
 - lemma: "Κεειλάμ"
   senses:
@@ -3503,8 +3518,9 @@
 - lemma: "Κενέζ"
   senses:
     - sense: name
+      person: true
       gloss: ["Kenez"]
-      why: "Greek Κενέζ (Genesis 36:11), transliterated by the #182 scheme: Kenez."
+      why: "Greek Κενέζ (Genesis 36:11), transliterated by the #182 scheme: Kenez. One person in the Greek: Ἰεφοννὴ υἱῷ Κενὲζ ἐν κλήρῳ (Joshua 14:13)."
 
 - lemma: "Κένεζ"
   senses:
@@ -3790,6 +3806,7 @@
 - lemma: "Κήτιος"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Ketioi"
       gloss: ["Ketios", "Ketioi"]
@@ -3837,6 +3854,7 @@
 - lemma: "Κιτιαῖος"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Kitiaioi"
       gloss: ["Kitiaios", "Kitiaioi"]
@@ -3883,6 +3901,7 @@
 - lemma: "Κιτιεύς"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Kitieis"
       gloss: ["Kitieus", "Kitieis"]
@@ -3891,6 +3910,7 @@
 - lemma: "Κίτιος"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Kitioi"
       gloss: ["Kitios", "Kitioi"]
@@ -3925,8 +3945,9 @@
 - lemma: "Κίς"
   senses:
     - sense: name
+      person: true
       gloss: ["Kis"]
-      why: "Greek Κίς (1 Kingdoms 9:1), transliterated by the #182 scheme: Kis."
+      why: "Greek Κίς (1 Kingdoms 9:1), transliterated by the #182 scheme: Kis. One person in the Greek: ὄνομα αὐτῷ Κείς υἱὸς Ἀβειὴλ (1 Kingdoms 9:1)."
 
 - lemma: "κλάδος"
   senses:
@@ -4614,8 +4635,9 @@
   senses:
     - sense: abate
       intransitive: true
+      genitive: "from"
       gloss: ["abate", "abated", "abates", "abating"]
-      why: "To grow weary, abate, cease (Genesis 8:1, 7-8, 11, the water abated; Matthew 14:32, the wind abated)."
+      why: "To grow weary, abate, cease (Genesis 8:1, 7-8, 11, the water abated; Matthew 14:32, the wind abated). With a genitive, the thing ceased from: ἐκόπασεν ὁ βασιλεὺς τοῦ θυμοῦ \"the king abated from the fury\" (Esther 2:1)."
 
 - lemma: "κοπανίζω"
   senses:
@@ -4706,8 +4728,9 @@
 - lemma: "Κόρε"
   senses:
     - sense: name
+      person: true
       gloss: ["Kore"]
-      why: "Greek Κόρε (Genesis 36:5), transliterated by the #182 scheme: Kore."
+      why: "Greek Κόρε (Genesis 36:5), transliterated by the #182 scheme: Kore. One person in the Greek: Καὶ ἐλάλησεν Κόρε υἱὸς Ἰσσαὰρ (Numbers 16:1)."
 
 - lemma: "Κόρεε"
   senses:
@@ -5047,6 +5070,7 @@
 - lemma: "Κρής"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Kretes"
       gloss: ["Kres", "Kretes"]
@@ -5365,8 +5389,9 @@
 - lemma: "κυκλόθεν"
   senses:
     - sense: from-round-about
+      genitive: ""
       gloss: ["from round about"]
-      why: "From all sides, round about (κύκλος + -θεν \"from\"): τῶν ἐχθρῶν ὑμῶν τῶν κυκλόθεν (1 Kingdoms 12:11), the enemies on every side; Revelation 4:3, 8. \"From round about\" keeps the -θεν and keeps it apart from κύκλῳ \"round about\" and περικύκλῳ \"all around\"."
+      why: "From all sides, round about (κύκλος + -θεν \"from\"): τῶν ἐχθρῶν ὑμῶν τῶν κυκλόθεν (1 Kingdoms 12:11), the enemies on every side; Revelation 4:3, 8. \"From round about\" keeps the -θεν and keeps it apart from κύκλῳ \"round about\" and περικύκλῳ \"all around\". Its genitive takes no \"of\" (an improper preposition)."
 
 - lemma: "κύκλος"
   senses:
@@ -5387,8 +5412,9 @@
 - lemma: "κύκλῳ"
   senses:
     - sense: round-about
+      genitive: ""
       gloss: ["round about"]
-      why: "The dative of κύκλος as an adverb: in a circle, round about (Genesis 23:17, the trees in its borders round about; Mark 3:34; Revelation 4:6)."
+      why: "The dative of κύκλος as an adverb: in a circle, round about (Genesis 23:17, the trees in its borders round about; Mark 3:34; Revelation 4:6). Its genitive takes no \"of\" (an improper preposition). κύκλῳ τῆς πόλεως \"round about the city\"."
 
 - lemma: "κύκλωμα"
   senses:
@@ -5536,7 +5562,7 @@
     - sense: be-lord
       genitive: "of"
       verb: ["be lord", "was lord", "been lord"]
-      gloss: ["be lord", "being lord", "is lord", "was lord", "been lord", "are lord", "were lord", "is not lord", "was not lord", "are not lord", "were not lord"]
+      gloss: ["be lord", "being lord", "is lord", "was lord", "been lord", "are lord", "were lord"]
       why: "To be lord, have dominion over (Genesis 3:16; Romans 6:9, 14). \"Be lord\" keeps its kinship with κύριος visible; the genitive of what is ruled takes \"of\"."
     - sense: lord-over
       verb: ["lord over", "lorded over", "lorded over"]
@@ -5548,12 +5574,8 @@
     - sense: lord
       person: true
       anarthrous: "[the]"
-      gloss: ["Lord", "lords"]
-      why: "Lord, the divine name. Without the article it stands in the Septuagint for the divine name; Κύριος ὁ θεός is \"the Lord God\" as one segment, with the Greek article (before θεός) carrying the English \"the\" (see the Genesis book notes). The default for every κύριος, capital or lower case (Swete's capital marks only the anarthrous name; data/literal/README.md \"κύριος\")."
-    - sense: master
-      person: true
       gloss: ["lord", "lords"]
-      why: "A human lord or master: a slave's or servant's master (Genesis 24:9; Exodus 21:4-8), a courteous \"lord\" to a man (Genesis 23:6; 44:18), a husband (Genesis 18:12). Marked by data (override or form row) wherever the referent is a human being; lower-case \"lord\" against the divine \"Lord\"."
+      why: "Lord, whether God or a human lord (a slave's master, an owner, a husband, a courteous \"lord\" to a man), in any case or number, with or without the article and whatever Swete's capital: always the lower-case gloss \"lord\", and context makes clear who is meant (owner, 2026-12-02, #130: \"just make them ALWAYS 'lord', and context will clarify\"). This replaces the earlier \"Lord\" for God against a `master` sense \"lord\" for a human. The article follows the Greek: ὁ κύριος \"the lord\", anarthrous κύριος \"[the] lord\", the vocative κύριε \"lord\"; Κύριος ὁ θεός is \"the lord God\" as one segment, with the Greek article (before θεός) carrying the English \"the\" (data/literal/README.md \"κύριος\")."
 
 - lemma: "Κῦρος"
   senses:

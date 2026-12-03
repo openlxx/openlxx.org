@@ -51,8 +51,9 @@
     - ["round about", 7]
     - ["Ierousalem,", [8, name, "Ἰερουσαλήμ"]]
     - ["and", 9]
-    - ["the [one] burying", 12, [13, bury, "θάπτω"]]
-    - ["was not.", 10, 11]
+    - ["[there]"]
+    - ["was not", 10, 11]
+    - ["the [one] burying.", 12, [13, bury, "θάπτω"]]
 
 - verse: 4
   status: draft
@@ -65,23 +66,23 @@
     - ["derision", [7, derision, "μυκτηρισμός"]]
     - ["and", 8]
     - ["gibe", [9, gibe, "χλευασμός"]]
-    - ["to the round about", 10, 11]
-    - ["of us.", 12]
+    - ["to the [ones] round about", 10, 11]
+    - ["us.", 12]
 
 - verse: 5
   status: draft
   literal:
     - ["Until", 1]
     - ["when,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["you will become angry", [4, become-angry, "ὀργίζω"]]
     - ["into", 5]
     - ["end?", 6]
-    - ["Will be kindled", [7, kindle, "ἐκκαίω"]]
+    - ["Your", 12]
+    - ["zeal", [10, absorbed], 11]
+    - ["will be kindled", [7, kindle, "ἐκκαίω"]]
     - ["as", 8]
-    - ["fire", 9]
-    - ["your", 12]
-    - ["zeal?", [10, absorbed], 11]
+    - ["fire?", 9]
 
 - verse: 6
   status: draft
@@ -91,16 +92,16 @@
     - ["wrath", [2, absorbed], 3]
     - ["upon", 5]
     - ["nations", 6]
-    - ["the not", 7, 8]
+    - ["the [things] not", 7, 8]
     - ["having recognized", [9, recognize, "ἐπιγινώσκω"]]
     - ["you,", 10]
     - ["and", 11]
     - ["upon", 12]
     - ["kingdoms", 13]
     - ["which", 14]
+    - ["did not call upon", 18, [19, call-upon, "ἐπικαλέω"]]
     - ["your", 17]
-    - ["name", [15, absorbed], 16]
-    - ["did not call upon;", 18, [19, call-upon, "ἐπικαλέω"]]
+    - ["name;", [15, absorbed], 16]
 
 - verse: 7
   status: draft
@@ -142,7 +143,7 @@
     - ["the glory", 9, 10]
     - ["of your", 13]
     - ["name;", [11, absorbed], 12]
-    - ["Lord,", 14]
+    - ["lord,", 14]
     - ["deliver", 15]
     - ["us,", 16]
     - ["and", 17]
@@ -210,7 +211,7 @@
     - ["which", 13]
     - ["they taunted", [14, taunt, "ὀνειδίζω"]]
     - ["you,", 15]
-    - ["Lord.", 16]
+    - ["lord.", 16]
 
 - verse: 13
   status: draft

@@ -41,8 +41,9 @@
 - lemma: "Ἰαβεί"
   senses:
     - sense: name
+      person: true
       gloss: ["Iabei"]
-      why: "Greek Ἰαβεί (Numbers 13:14), transliterated by the #182 scheme: Iabei."
+      why: "Greek Ἰαβεί (Numbers 13:14), transliterated by the #182 scheme: Iabei. One person in the Greek: Ναβεὶ υἱὸς Ἰαβεί (Numbers 13:14)."
 
 - lemma: "Ἰαβείν"
   senses:
@@ -60,8 +61,9 @@
 - lemma: "Ἰαβόκ"
   senses:
     - sense: name
+      place: true
       gloss: ["Iabok"]
-      why: "Greek Ἰαβόκ (Genesis 32:22), transliterated by the #182 scheme: Iabok."
+      why: "Greek Ἰαβόκ (Genesis 32:22), transliterated by the #182 scheme: Iabok. A place in the Greek: ἕως Ἰαβόκ (Numbers 21:24), a torrent."
 
 - lemma: "Ἰάδ"
   senses:
@@ -115,8 +117,9 @@
 - lemma: "Ἰαείρ"
   senses:
     - sense: name
+      person: true
       gloss: ["Iaeir"]
-      why: "Greek Ἰαείρ (Numbers 32:41), transliterated by the #182 scheme: Iaeir."
+      why: "Greek Ἰαείρ (Numbers 32:41), transliterated by the #182 scheme: Iaeir. One person in the Greek: καὶ Ἰαεὶρ υἱὸς Μανασσὴ (Deuteronomy 3:14)."
 
 - lemma: "Ἰάειρος"
   senses:
@@ -147,15 +150,17 @@
 - lemma: "Ἰαζήρ"
   senses:
     - sense: name
+      place: true
       gloss: ["Iazer"]
-      why: "Greek Ἰαζήρ (Numbers 21:24), transliterated by the #182 scheme: Iazer."
+      why: "Greek Ἰαζήρ (Numbers 21:24), transliterated by the #182 scheme: Iazer. A place in the Greek: αὐτῆς ἕως Ἰαζήρ οὐ μὴ (Isaiah 16:8)."
 
 - lemma: "Ἰαήλ"
   senses:
     - sense: name
+      female: true
       person: true
       gloss: ["Iael"]
-      why: "Greek Ἰαήλ (Judges 4:17), transliterated by the #182 scheme: Iael."
+      why: "Greek Ἰαήλ (Judges 4:17), transliterated by the #182 scheme: Iael. A woman in the Greek: εἰς σκηνὴν Ἰαὴλ γυναικὸς Χάβερ (Judges 4:17)."
     - sense: jehiel
       person: true
       gloss: ["Iael"]
@@ -190,8 +195,9 @@
       gloss: ["Iakeim"]
       why: "Greek Ἰακείμ (Deuteronomy 10:6), transliterated by the #182 scheme: Iakeim."
     - sense: jakim
+      place: true
       gloss: ["Iakeim"]
-      why: "Greek Ἰακείμ (1 Kingdoms 9:4), transliterated by the #182 scheme: Iakeim."
+      why: "Greek Ἰακείμ (1 Kingdoms 9:4), transliterated by the #182 scheme: Iakeim. A place in the Greek: τῆς γῆς Ἰακείμ καὶ οὐχ (1 Kingdoms 9:4)."
 
 - lemma: "Ἰακεφζήφ"
   senses:
@@ -248,8 +254,9 @@
 - lemma: "Ἰαμείν"
   senses:
     - sense: name
+      person: true
       gloss: ["Iamein"]
-      why: "Greek Ἰαμείν (Genesis 36:24), transliterated by the #182 scheme: Iamein."
+      why: "Greek Ἰαμείν (Genesis 36:24), transliterated by the #182 scheme: Iamein. One person in the Greek: Ἀβεννὴρ υἱὸς Ἰαμεὶν υἱοῦ Ἀβειήρ (1 Kingdoms 14:51)."
 
 - lemma: "Ἰαμινεί"
   senses:
@@ -300,8 +307,9 @@
 - lemma: "Ἰανήν"
   senses:
     - sense: name
+      place: true
       gloss: ["Ianen"]
-      why: "Greek Ἰανήν (Numbers 21:20), transliterated by the #182 scheme: Ianen."
+      why: "Greek Ἰανήν (Numbers 21:20), transliterated by the #182 scheme: Ianen. A place in the Greek: Βαμὼθ εἰς Ἰανήν ἥ ἐστιν (Numbers 21:20)."
 
 - lemma: "Ἰανοῦε"
   senses:
@@ -319,8 +327,9 @@
 - lemma: "Ἰανῶκα"
   senses:
     - sense: name
+      place: true
       gloss: ["Ianoka"]
-      why: "Greek Ἰανῶκα (Joshua 16:6), transliterated by the #182 scheme: Ianoka."
+      why: "Greek Ἰανῶκα (Joshua 16:6), transliterated by the #182 scheme: Ianoka. A place in the Greek: ἀνατολῶν εἰς Ἰανῶκα (Joshua 16:6)."
 
 - lemma: "ἰάομαι"
   senses:
@@ -351,8 +360,9 @@
 - lemma: "Ἰάρεδ"
   senses:
     - sense: name
+      person: true
       gloss: ["Iared"]
-      why: "Greek Ἰάρεδ (Genesis 5:15), transliterated by the #182 scheme: Iared."
+      why: "Greek Ἰάρεδ (Genesis 5:15), transliterated by the #182 scheme: Iared. One person in the Greek: ἔτεκεν τὸν Ἰάρεδ πατέρα Γεδὼρ (1 Chronicles 4:18)."
 
 - lemma: "Ἰαρβάλ"
   senses:
@@ -370,8 +380,9 @@
 - lemma: "Ἰαρείμ"
   senses:
     - sense: name
+      place: true
       gloss: ["Iareim"]
-      why: "Greek Ἰαρείμ (Joshua 15:9), transliterated by the #182 scheme: Iareim."
+      why: "Greek Ἰαρείμ (Joshua 15:9), transliterated by the #182 scheme: Iareim. A place in the Greek: ἐκ πόλεως Ἰαρείμ (1 Chronicles 13:5)."
 
 - lemma: "Ἱαρείμ"
   senses:
@@ -416,8 +427,9 @@
 - lemma: "Ἰάσα"
   senses:
     - sense: name
+      place: true
       gloss: ["Iasa"]
-      why: "(LXX, supplied.) Swete's Ἰάσα (Judges 11:20), spelled otherwise than Ἰάσσα: a different form of the name, so its own lemma (#197). Greek Ἰάσα, transliterated by the #182 scheme: Iasa."
+      why: "(LXX, supplied.) Swete's Ἰάσα (Judges 11:20), spelled otherwise than Ἰάσσα: a different form of the name, so its own lemma (#197). Greek Ἰάσα, transliterated by the #182 scheme: Iasa. A place in the Greek: παρενέβαλον εἰς Ἰάσα καὶ παρετάξατο (Judges 11:20)."
 
 - lemma: "Ἰασαραιά"
   senses:
@@ -461,8 +473,9 @@
 - lemma: "Ἰασόδ"
   senses:
     - sense: name
+      place: true
       gloss: ["Iasod"]
-      why: "Greek Ἰασόδ (Zechariah 14:5), transliterated by the #182 scheme: Iasod."
+      why: "Greek Ἰασόδ (Zechariah 14:5), transliterated by the #182 scheme: Iasod. A place in the Greek: ὀρέων ἕως Ἰασόδ καὶ ἐνφραχθήσεται (Zechariah 14:5)."
 
 - lemma: "Ἰάσον"
   senses:
@@ -473,8 +486,9 @@
 - lemma: "Ἰασούβ"
   senses:
     - sense: name
+      person: true
       gloss: ["Iasoub"]
-      why: "(LXX, supplied.) Swete's Ἰασούβ (Numbers 26:24), spelled otherwise than Ἰασούφ: a different form of the name, so its own lemma (#197). Greek Ἰασούβ, transliterated by the #182 scheme: Iasoub."
+      why: "(LXX, supplied.) Swete's Ἰασούβ (Numbers 26:24), spelled otherwise than Ἰασούφ: a different form of the name, so its own lemma (#197). Greek Ἰασούβ, transliterated by the #182 scheme: Iasoub. One person in the Greek: ὁ καταλειφθεὶς Ἰασοὺβ ὁ υἱός (Isaiah 7:3)."
 
 - lemma: "Ἰασουβεί"
   senses:
@@ -512,8 +526,9 @@
 - lemma: "Ἰάσσα"
   senses:
     - sense: name
+      place: true
       gloss: ["Iassa"]
-      why: "Greek Ἰάσσα (Numbers 21:23), transliterated by the #182 scheme: Iassa."
+      why: "Greek Ἰάσσα (Numbers 21:23), transliterated by the #182 scheme: Iassa. A place in the Greek: Ἐλεαλή ἕως Ἰάσσα ἠκούσθη ἡ (Isaiah 15:4)."
 
 - lemma: "Ἰασσείβ"
   senses:
@@ -576,8 +591,9 @@
 - lemma: "Ἰάφεθ"
   senses:
     - sense: name
+      person: true
       gloss: ["Iapheth"]
-      why: "Greek Ἰάφεθ (Genesis 5:32), transliterated by the #182 scheme: Iapheth."
+      why: "Greek Ἰάφεθ (Genesis 5:32), transliterated by the #182 scheme: Iapheth. One person in the Greek: Ἔβερ ἀδελφῷ Ἰάφεθ τοῦ μείζονος (Genesis 10:21)."
 
 - lemma: "Ἰαφθοσλααθί"
   senses:
@@ -634,9 +650,10 @@
 - lemma: "Ἰβααδά"
   senses:
     - sense: name
+      female: true
       person: true
       gloss: ["Ibaada"]
-      why: "Greek Ἰβααδά (1 Chronicles 8:8), transliterated by the #182 scheme: Ibaada."
+      why: "Greek Ἰβααδά (1 Chronicles 8:8), transliterated by the #182 scheme: Ibaada. A woman in the Greek: καὶ τὴν Ἰβααδὰ γυναῖκα αὐτοῦ (1 Chronicles 8:8)."
 
 - lemma: "ἶβις"
   senses:
@@ -779,9 +796,10 @@
 - lemma: "Ἱδουία"
   senses:
     - sense: name
+      female: true
       person: true
       gloss: ["Hidouia"]
-      why: "Greek Ἱδουία (1 Chronicles 4:19), transliterated by the #182 scheme: Hidouia."
+      why: "Greek Ἱδουία (1 Chronicles 4:19), transliterated by the #182 scheme: Hidouia. A woman in the Greek: γυναικὸς τῆς Ἱδουίας ἀδελφῆς Νάχεθ (1 Chronicles 4:19)."
 
 - lemma: "Ἰδουμά"
   senses:
@@ -792,8 +810,9 @@
 - lemma: "Ἰδουμαία"
   senses:
     - sense: name
+      place: true
       gloss: ["Idoumaia"]
-      why: "Greek Ἰδουμαία (Genesis 36:16), transliterated by the #182 scheme: Idoumaia."
+      why: "Greek Ἰδουμαία (Genesis 36:16), transliterated by the #182 scheme: Idoumaia. A place in the Greek: ἐν γῇ Ἰδουμαίᾳ οὗτοι υἱοὶ (Genesis 36:16)."
 
 - lemma: "Ἰδουμαῖος"
   senses:
@@ -889,8 +908,9 @@
 - lemma: "Ἰεβούς"
   senses:
     - sense: name
+      place: true
       gloss: ["Iebous"]
-      why: "Greek Ἰεβούς (Joshua 15:8), transliterated by the #182 scheme: Iebous."
+      why: "Greek Ἰεβούς (Joshua 15:8), transliterated by the #182 scheme: Iebous. A place in the Greek: ἕως Ἰεβούς (Judges 19:11), ἡ Ἰεβούς."
 
 - lemma: "Ἰεδαιά"
   senses:
@@ -902,9 +922,10 @@
 - lemma: "Ἰεδειά"
   senses:
     - sense: name
+      female: true
       person: true
       gloss: ["Iedeia"]
-      why: "Greek Ἰεδειά (4 Kingdoms 22:1), transliterated by the #182 scheme: Iedeia."
+      why: "Greek Ἰεδειά (4 Kingdoms 22:1), transliterated by the #182 scheme: Iedeia. A woman in the Greek: μητρὶ αὐτοῦ Ἰεδειὰ θυγάτηρ Ἐδεινὰ (4 Kingdoms 22:1)."
 
 - lemma: "Ἰεδειού"
   senses:
@@ -937,9 +958,10 @@
 - lemma: "Ἰεζάβελ"
   senses:
     - sense: name
+      female: true
       person: true
       gloss: ["Iezabel"]
-      why: "Greek Ἰεζάβελ (3 Kingdoms 16:31), transliterated by the #182 scheme: Iezabel."
+      why: "Greek Ἰεζάβελ (3 Kingdoms 16:31), transliterated by the #182 scheme: Iezabel. A woman in the Greek: γυναῖκα τὴν Ἰεζάβελ θυγατέρα Ἰεθεβάαλ (3 Kingdoms 16:31)."
 
 - lemma: "Ἰεζεβούθ"
   senses:
@@ -1117,9 +1139,10 @@
 - lemma: "Ἰελλά"
   senses:
     - sense: name
+      female: true
       person: true
       gloss: ["Iella"]
-      why: "Greek Ἰελλά (4 Kingdoms 23:36), transliterated by the #182 scheme: Iella."
+      why: "Greek Ἰελλά (4 Kingdoms 23:36), transliterated by the #182 scheme: Iella. A woman in the Greek: μητρὶ αὐτοῦ Ἰελλὰ θυγάτηρ Ἐδεὶλ (4 Kingdoms 23:36)."
 
 - lemma: "Ἰεμά"
   senses:
@@ -1288,8 +1311,9 @@
 - lemma: "Ἰερεμαήλ"
   senses:
     - sense: name
+      person: true
       gloss: ["Ieremael"]
-      why: "(LXX, supplied.) Swete's Ἰερεμαήλ (1 Chronicles 2:27), spelled otherwise than Ἰερεμεήλ: a different form of the name, so its own lemma (#197). Greek Ἰερεμαήλ, transliterated by the #182 scheme: Ieremael."
+      why: "(LXX, supplied.) Swete's Ἰερεμαήλ (1 Chronicles 2:27), spelled otherwise than Ἰερεμεήλ: a different form of the name, so its own lemma (#197). Greek Ἰερεμαήλ, transliterated by the #182 scheme: Ieremael. One person in the Greek: Ἀρὰμ πρωτοτόκου Ἰερεμαὴλ Μάας καὶ (1 Chronicles 2:27)."
 
 - lemma: "Ἰερεμειά"
   senses:
@@ -1360,8 +1384,9 @@
 - lemma: "Ἰερουσαλήμ"
   senses:
     - sense: name
+      place: true
       gloss: ["Ierousalem"]
-      why: "Greek Ἰερουσαλήμ (Genesis 36:31), transliterated by the #182 scheme: Ierousalem. Swete's Ἱεροσόλυμα is a different form of the name and its own lemma (#182)."
+      why: "Greek Ἰερουσαλήμ (Genesis 36:31), transliterated by the #182 scheme: Ierousalem. Swete's Ἱεροσόλυμα is a different form of the name and its own lemma (#182). A place in the Greek: εἰς Ἰερουσαλήμ, ἕως Ἰερουσαλήμ, οἱ κατοικοῦντες Ἰερουσαλήμ throughout."
 
 - lemma: "Ἰεαροβάαλ"
   senses:
@@ -1391,8 +1416,9 @@
 - lemma: "Ἰεβλαάμ"
   senses:
     - sense: name
+      place: true
       gloss: ["Ieblaam"]
-      why: "Greek Ἰεβλαάμ (Judges 1:27), transliterated by the #182 scheme: Ieblaam."
+      why: "Greek Ἰεβλαάμ (Judges 1:27), transliterated by the #182 scheme: Ieblaam. A place in the Greek: τοὺς κατοικοῦντας Ἰεβλαὰμ οὐδὲ τὰ (Judges 1:27)."
 
 - lemma: "Ἰεβόσθε"
   senses:
@@ -1570,8 +1596,9 @@
 - lemma: "Ἰερεμεήλ"
   senses:
     - sense: name
+      person: true
       gloss: ["Ieremeel"]
-      why: "Greek Ἰερεμεήλ (1 Kingdoms 1:1), transliterated by the #182 scheme: Ieremeel."
+      why: "Greek Ἰερεμεήλ (1 Kingdoms 1:1), transliterated by the #182 scheme: Ieremeel. One person in the Greek: Ἐλκανά υἱὸς Ἰερεμεὴλ υἱοῦ Ἠλείου (1 Kingdoms 1:1)."
 
 - lemma: "Ἰεριμούθ"
   senses:
@@ -1583,8 +1610,9 @@
 - lemma: "Ἰεριχώ"
   senses:
     - sense: name
+      place: true
       gloss: ["Iericho"]
-      why: "Greek Ἰεριχώ (Numbers 22:1), transliterated by the #182 scheme: Iericho. Swete also prints Ἰερειχώ, a spelling of the same form (ει and ι), kept under this lemma."
+      why: "Greek Ἰεριχώ (Numbers 22:1), transliterated by the #182 scheme: Iericho. Swete also prints Ἰερειχώ, a spelling of the same form (ει and ι), kept under this lemma. A place in the Greek: νεανίσκοι εἰς Ἰερειχώ καὶ εἰσήλθοσαν (Joshua 2:1)."
 
 - lemma: "Ἰερμειά"
   senses:
@@ -1603,15 +1631,17 @@
 - lemma: "Ἰεροβοάμ"
   senses:
     - sense: name
+      person: true
       gloss: ["Ieroboam"]
-      why: "Greek Ἰεροβοάμ (1 Kingdoms 12:11), transliterated by the #182 scheme: Ieroboam."
+      why: "Greek Ἰεροβοάμ (1 Kingdoms 12:11), transliterated by the #182 scheme: Ieroboam. A person: Ἰεροβοὰμ υἱοῦ Σολομῶντος (2 Kingdoms 8:7)."
 
 - lemma: "Ἰερουσσά"
   senses:
     - sense: name
+      female: true
       person: true
       gloss: ["Ieroussa"]
-      why: "(LXX, supplied.) Swete's Ἰερουσσά (2 Chronicles 27:1), spelled otherwise than Ἐρούς: a different form of the name, so its own lemma (#197). Greek Ἰερουσσά, transliterated by the #182 scheme: Ieroussa."
+      why: "(LXX, supplied.) Swete's Ἰερουσσά (2 Chronicles 27:1), spelled otherwise than Ἐρούς: a different form of the name, so its own lemma (#197). Greek Ἰερουσσά, transliterated by the #182 scheme: Ieroussa. A woman in the Greek: μητρὸς αὐτοῦ Ἰερουσσὰ θυγάτηρ Σαδώρ (2 Chronicles 27:1)."
 
 - lemma: "ἱερωσύνη"
   senses:
@@ -1701,8 +1731,9 @@
 - lemma: "Ἰεσσαί"
   senses:
     - sense: name
+      person: true
       gloss: ["Iessai"]
-      why: "Greek Ἰεσσαί (Genesis 46:17), transliterated by the #182 scheme: Iessai."
+      why: "Greek Ἰεσσαί (Genesis 46:17), transliterated by the #182 scheme: Iessai. One person in the Greek: οὗτος πατὴρ Ἰεσσαὶ πατρὸς Δαυείδ (Ruth 4:17)."
 
 - lemma: "Ἰεσσαιμού"
   senses:
@@ -1778,8 +1809,9 @@
 - lemma: "Ἰεφθάε"
   senses:
     - sense: name
+      person: true
       gloss: ["Iephthae"]
-      why: "Greek Ἰεφθάε (Judges 11:1), transliterated by the #182 scheme: Iephthae."
+      why: "Greek Ἰεφθάε (Judges 11:1), transliterated by the #182 scheme: Iephthae. One person in the Greek: καὶ ἀπέθανεν Ἰεφθάε ὁ Γαλααδείτης (Judges 12:7)."
 
 - lemma: "Ἰεφθαμαί"
   senses:
@@ -1796,8 +1828,9 @@
 - lemma: "Ἰεφοννή"
   senses:
     - sense: name
+      person: true
       gloss: ["Iephonne"]
-      why: "Greek Ἰεφοννή (Numbers 13:6), transliterated by the #182 scheme: Iephonne."
+      why: "Greek Ἰεφοννή (Numbers 13:6), transliterated by the #182 scheme: Iephonne. One person in the Greek: Χαλὲβ υἱὸς Ἰεφοννή (Numbers 13:6)."
 
 - lemma: "Ἰεφραθά"
   senses:
@@ -1815,8 +1848,9 @@
 - lemma: "Ἰεχονίας"
   senses:
     - sense: name
+      person: true
       gloss: ["Iechonias"]
-      why: "Greek Ἰεχονίας (1 Kingdoms 6:19), transliterated by the #182 scheme: Iechonias."
+      why: "Greek Ἰεχονίας (1 Kingdoms 6:19), transliterated by the #182 scheme: Iechonias. One person in the Greek: υἱοὶ Ἰωακείμ Ἰεχονίας υἱὸς αὐτοῦ (1 Chronicles 3:16)."
 
 - lemma: "Ἰεών"
   senses:
@@ -1861,11 +1895,13 @@
 - lemma: "Ἰησοῦς"
   senses:
     - sense: name
+      person: true
       gloss: ["Iesous"]
-      why: "Greek Ἰησοῦς (Exodus 17:9), transliterated by the #182 scheme: Iesous."
+      why: "Greek Ἰησοῦς (Exodus 17:9), transliterated by the #182 scheme: Iesous. One person in the Greek: δὲ θεράπων Ἰησοῦς υἱὸς Ναυὴ (Exodus 33:11)."
     - sense: jeshua
+      person: true
       gloss: ["Iesous"]
-      why: "Greek Ἰησοῦς (2 Esdras 2:2), transliterated by the #182 scheme: Iesous."
+      why: "Greek Ἰησοῦς (2 Esdras 2:2), transliterated by the #182 scheme: Iesous. One person in the Greek: Σαλαθιὴλ καὶ Ἰησοῦς ὁ υἱὸς (2 Esdras (Ezra-Nehemiah) 5:2)."
 
 - lemma: "Ἴθακ"
   senses:
@@ -1876,8 +1912,9 @@
 - lemma: "Ἰθαμάρ"
   senses:
     - sense: name
+      person: true
       gloss: ["Ithamar"]
-      why: "Greek Ἰθαμάρ (Exodus 6:23), transliterated by the #182 scheme: Ithamar."
+      why: "Greek Ἰθαμάρ (Exodus 6:23), transliterated by the #182 scheme: Ithamar. One person in the Greek: Λευειτῶν διὰ Ἰθαμὰρ τοῦ υἱοῦ (Exodus 38:21)."
 
 - lemma: "Ἰθαράμ"
   senses:
@@ -1926,8 +1963,9 @@
 - lemma: "Ἱκασμών"
   senses:
     - sense: name
+      place: true
       gloss: ["Hikasmon"]
-      why: "Greek Ἱκασμών (Joshua 16:6), transliterated by the #182 scheme: Hikasmon."
+      why: "Greek Ἱκασμών (Joshua 16:6), transliterated by the #182 scheme: Hikasmon. A place in the Greek: θάλασσαν εἰς Ἱκασμὼν ἀπὸ βορρᾶ (Joshua 16:6)."
 
 - lemma: "Ἰκεμίας"
   senses:
@@ -1976,8 +2014,9 @@
 - lemma: "Ἰλαάλ"
   senses:
     - sense: name
+      person: true
       gloss: ["Ilaal"]
-      why: "Greek Ἰλαάλ (Numbers 13:7), transliterated by the #182 scheme: Ilaal."
+      why: "Greek Ἰλαάλ (Numbers 13:7), transliterated by the #182 scheme: Ilaal. One person in the Greek: φυλῆς Ἰσσαχάρ Ἰλαὰλ υἱὸς Ἰωσήφ (Numbers 13:7)."
 
 - lemma: "ἱλαρός"
   senses:
@@ -2200,8 +2239,9 @@
 - lemma: "Ἰοθόρ"
   senses:
     - sense: name
+      person: true
       gloss: ["Iothor"]
-      why: "Greek Ἰοθόρ (Exodus 2:16), transliterated by the #182 scheme: Iothor."
+      why: "Greek Ἰοθόρ (Exodus 2:16), transliterated by the #182 scheme: Iothor. One person in the Greek: Ἤκουσεν δὲ Ἰοθὸρ ὁ ἱερεὺς (Exodus 18:1)."
     - sense: ithra
       person: true
       gloss: ["Iothor"]
@@ -2217,14 +2257,16 @@
 - lemma: "Ἰόππη"
   senses:
     - sense: name
+      place: true
       gloss: ["Ioppe"]
-      why: "Greek Ἰόππη (Joshua 19:46), transliterated by the #182 scheme: Ioppe."
+      why: "Greek Ἰόππη (Joshua 19:46), transliterated by the #182 scheme: Ioppe. A place in the Greek: κατέβη εἰς Ἰόππην καὶ εὗρεν (Jonah 1:3)."
 
 - lemma: "Ἰορδάνης"
   senses:
     - sense: name
+      place: true
       gloss: ["Iordanes"]
-      why: "Greek Ἰορδάνης (Genesis 13:10), transliterated by the #182 scheme: Iordanes."
+      why: "Greek Ἰορδάνης (Genesis 13:10), transliterated by the #182 scheme: Iordanes. A place in the Greek: Ἐξέλιπεν ὁ Ἰορδάνης ποταμὸς ἀπὸ (Joshua 4:7)."
 
 - lemma: "ἰός"
   senses:
@@ -2277,8 +2319,9 @@
 - lemma: "Ἰουδαία"
   senses:
     - sense: name
+      place: true
       gloss: ["Ioudaia"]
-      why: "Greek Ἰουδαία (Joshua 15:1), transliterated by the #182 scheme: Ioudaia."
+      why: "Greek Ἰουδαία (Joshua 15:1), transliterated by the #182 scheme: Ioudaia. A place in the Greek: πάσης γῆς Ἰουδαίας καὶ Βενιαμεὶν (2 Chronicles 31:1)."
 
 - lemma: "ἰουδαΐζω"
   senses:
@@ -2289,6 +2332,7 @@
 - lemma: "Ἰουδαῖος"
   senses:
     - sense: name
+      gentilic: true
       person: true
       plural: "Ioudaioi"
       gloss: ["Ioudaios", "Ioudaioi"]
@@ -2401,8 +2445,9 @@
 - lemma: "Ἰραμεήλ"
   senses:
     - sense: name
+      person: true
       gloss: ["Irameel"]
-      why: "(LXX, supplied.) Swete's Ἰραμεήλ (1 Chronicles 2:9), spelled otherwise than Ἰερεμεήλ: a different form of the name, so its own lemma (#197). Greek Ἰραμεήλ, transliterated by the #182 scheme: Irameel."
+      why: "(LXX, supplied.) Swete's Ἰραμεήλ (1 Chronicles 2:9), spelled otherwise than Ἰερεμεήλ: a different form of the name, so its own lemma (#197). Greek Ἰραμεήλ, transliterated by the #182 scheme: Irameel. One person in the Greek: ἦσαν υἱοὶ Ἰραμεὴλ πρωτοτόκου Ἑσερὼν (1 Chronicles 2:25)."
 
 - lemma: "ἶρις"
   senses:
@@ -2413,8 +2458,9 @@
 - lemma: "Ἰσαάκ"
   senses:
     - sense: name
+      person: true
       gloss: ["Isaak"]
-      why: "Greek Ἰσαάκ (Genesis 17:19), transliterated by the #182 scheme: Isaak."
+      why: "Greek Ἰσαάκ (Genesis 17:19), transliterated by the #182 scheme: Isaak. One person in the Greek: ἐγένετο αὐτῷ Ἰσαὰκ ὁ υἱὸς (Genesis 21:5)."
 
 - lemma: "Ἰσαβά"
   senses:
@@ -2516,8 +2562,9 @@
 - lemma: "Ἰσμαήλ"
   senses:
     - sense: name
+      person: true
       gloss: ["Ismael"]
-      why: "Greek Ἰσμαήλ (Genesis 16:11), transliterated by the #182 scheme: Ismael."
+      why: "Greek Ἰσμαήλ (Genesis 16:11), transliterated by the #182 scheme: Ismael. One person in the Greek: ἔλαβεν Ἀβραὰμ Ἰσμαὴλ τὸν υἱὸν (Genesis 17:23)."
 
 - lemma: "Ἰσμαηλίτης"
   senses:
@@ -2618,8 +2665,9 @@
 - lemma: "Ἰσσαάρ"
   senses:
     - sense: name
+      person: true
       gloss: ["Issaar"]
-      why: "Greek Ἰσσαάρ (Exodus 6:21), transliterated by the #182 scheme: Issaar."
+      why: "Greek Ἰσσαάρ (Exodus 6:21), transliterated by the #182 scheme: Issaar. One person in the Greek: Κόρε υἱὸς Ἰσσαὰρ υἱοῦ Καὰθ (Numbers 16:1)."
 
 - lemma: "Ἰσσαρεί"
   senses:
@@ -2836,14 +2884,16 @@
 - lemma: "Ἰωάβ"
   senses:
     - sense: name
+      person: true
       gloss: ["Ioab"]
-      why: "Greek Ἰωάβ (1 Kingdoms 26:6), transliterated by the #182 scheme: Ioab."
+      why: "Greek Ἰωάβ (1 Kingdoms 26:6), transliterated by the #182 scheme: Ioab. One person in the Greek: Σαρουίας ἀδελφὸν Ἰωὰβ λέγων Τίς (1 Kingdoms 26:6)."
 
 - lemma: "Ἰωαβάβ"
   senses:
     - sense: name
+      person: true
       gloss: ["Ioabab"]
-      why: "(LXX, supplied.) Swete's Ἰωαβάβ (1 Chronicles 1:44), spelled otherwise than Ἰωβάβ: a different form of the name, so its own lemma (#197). Greek Ἰωαβάβ, transliterated by the #182 scheme: Ioabab."
+      why: "(LXX, supplied.) Swete's Ἰωαβάβ (1 Chronicles 1:44), spelled otherwise than Ἰωβάβ: a different form of the name, so its own lemma (#197). Greek Ἰωαβάβ, transliterated by the #182 scheme: Ioabab. One person in the Greek: ἀντ’ αὐτοῦ Ἰωαβὰβ υἱὸς Ζάρα (1 Chronicles 1:44)."
 
 - lemma: "Ἰωάδ"
   senses:
@@ -3027,14 +3077,16 @@
 - lemma: "Ἰωβάβ"
   senses:
     - sense: name
+      person: true
       gloss: ["Iobab"]
-      why: "Greek Ἰωβάβ (Genesis 10:29), transliterated by the #182 scheme: Iobab."
+      why: "Greek Ἰωβάβ (Genesis 10:29), transliterated by the #182 scheme: Iobab. One person in the Greek: ἀπέστειλεν πρὸς Ἰωβὰβ βασιλέα Μαρρὼν (Joshua 11:1)."
 
 - lemma: "Ἰωβάδ"
   senses:
     - sense: name
+      person: true
       gloss: ["Iobad"]
-      why: "(LXX, supplied.) Swete's Ἰωβάδ (Genesis 36:33), spelled otherwise than Ἰωβάβ: a different form of the name, so its own lemma (#197). Greek Ἰωβάδ, transliterated by the #182 scheme: Iobad."
+      why: "(LXX, supplied.) Swete's Ἰωβάδ (Genesis 36:33), spelled otherwise than Ἰωβάβ: a different form of the name, so its own lemma (#197). Greek Ἰωβάδ, transliterated by the #182 scheme: Iobad. One person in the Greek: ἀντ’ αὐτοῦ Ἰωβὰδ υἱὸς Ζάρα (Genesis 36:33)."
 
 - lemma: "Ἰωβαήλ"
   senses:
@@ -3238,9 +3290,10 @@
 - lemma: "Ἰωσάβεε"
   senses:
     - sense: name
+      female: true
       person: true
       gloss: ["Iosabee"]
-      why: "Greek Ἰωσάβεε (4 Kingdoms 11:2), transliterated by the #182 scheme: Iosabee."
+      why: "Greek Ἰωσάβεε (4 Kingdoms 11:2), transliterated by the #182 scheme: Iosabee. A woman in the Greek: καὶ ἔλαβεν Ἰωσάβεε θυγάτηρ τοῦ (4 Kingdoms 11:2)."
 
 - lemma: "Ἰωσαδάκ"
   senses:
@@ -3320,8 +3373,9 @@
 - lemma: "Ἰωσήφ"
   senses:
     - sense: name
+      person: true
       gloss: ["Ioseph"]
-      why: "Greek Ἰωσήφ (Genesis 30:24), transliterated by the #182 scheme: Ioseph."
+      why: "Greek Ἰωσήφ (Genesis 30:24), transliterated by the #182 scheme: Ioseph. One person in the Greek: τὸν ἀδελφὸν Ἰωσὴφ οὐκ ἀπέστειλεν (Genesis 42:4)."
 
 - lemma: "Ἰωσίας"
   senses:
@@ -3359,8 +3413,10 @@
 - lemma: "Ἰωχάβεδ"
   senses:
     - sense: name
+      person: true
+      female: true
       gloss: ["Iochabed"]
-      why: "Greek Ἰωχάβεδ (Exodus 6:20), transliterated by the #182 scheme: Iochabed."
+      why: "Greek Ἰωχάβεδ (Exodus 6:20), transliterated by the #182 scheme: Iochabed. One person in the Greek: Ἀμβρὰν τὴν Ἰωχάβεδ θυγατέρα τοῦ (Exodus 6:20). A woman in the Greek: Ἀμβρὰν τὴν Ἰωχάβεδ θυγατέρα τοῦ (Exodus 6:20)."
 
 - lemma: "Ἰωχαβήλ"
   senses:

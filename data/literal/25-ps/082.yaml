@@ -74,8 +74,7 @@
     - ["they planned", 2]
     - ["in", 3]
     - ["concord", [4, concord, "ὁμόνοια"]]
-    - ["upon", 5]
-    - ["the same,", 6, [7, same]]
+    - ["upon the same,", 5, 6, [7, same]]
     - ["against", [8, against]]
     - ["you", 9]
     - ["covenant", 10]
@@ -126,7 +125,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["Make", 1]
+    - ["Do", [1, do]]
     - ["to them", 2]
     - ["as", 3]
     - ["to Madiam", [4, unrendered], 5]
@@ -233,7 +232,7 @@
     - ["they will seek", 7]
     - ["your", 10]
     - ["name,", [8, absorbed], 9]
-    - ["Lord.", 11]
+    - ["lord.", 11]
 
 - verse: 18
   status: draft
@@ -259,7 +258,7 @@
     - ["to you", 5]
     - ["[is]"]
     - ["[the]"]
-    - ["Lord,", 6]
+    - ["lord,", 6]
     - ["you", 7]
     - ["alone", 8]
     - ["are", 9]

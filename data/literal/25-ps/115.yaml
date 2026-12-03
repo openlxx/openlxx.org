@@ -33,7 +33,7 @@
   literal:
     - ["What", 1]
     - ["will I pay back", 2]
-    - ["to the Lord", 3, 4]
+    - ["to the lord", 3, 4]
     - ["concerning", 5]
     - ["which", 6]
     - ["he/she/it paid back", [7, pay-back, "ἀνταποδίδωμι"]]
@@ -47,7 +47,7 @@
     - ["I will take,", [3, take, "λαμβάνω"]]
     - ["and", 4]
     - ["the name", 5, 6]
-    - ["of [the] Lord", 7]
+    - ["of [the] lord", 7]
     - ["I will call upon.", [8, call-upon, "ἐπικαλέω"]]
 
 - verse: 6
@@ -56,7 +56,7 @@
     - ["Precious", 1]
     - ["in front of", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["the death", 4, 5]
     - ["of his", 8]
     - ["devout.", [6, absorbed], [7, devout, "ὅσιος"]]
@@ -64,12 +64,14 @@
 - verse: 7
   status: draft
   literal:
-    - ["O,", 1]
-    - ["Lord,", 2]
+    - ["O", 1]
+    - ["lord,", 2]
     - ["I", 3]
+    - ["[am]"]
     - ["your", 5]
     - ["bondman,", [4, bondman, "δοῦλος"]]
     - ["I", 6]
+    - ["[am]"]
     - ["your", 8]
     - ["bondman", [7, bondman, "δοῦλος"]]
     - ["and", 9]
@@ -83,8 +85,8 @@
 - verse: 8
   status: draft
   literal:
-    - ["To you", 1]
     - ["I will sacrifice", [2, sacrifice, "θύω"]]
+    - ["to you", 1]
     - ["sacrifice", 3]
     - ["of laudation;", 4]
 
@@ -94,7 +96,7 @@
     - ["my", 3]
     - ["vows", [1, absorbed], [2, vow, "εὐχή"]]
     - ["I will repay", 4]
-    - ["to the Lord", 5, 6]
+    - ["to the lord", 5, 6]
     - ["in front of", 7]
     - ["all", 8]
     - ["his", 11]
@@ -106,7 +108,7 @@
     - ["in", 1]
     - ["courts", [2, court, "αὐλή"]]
     - ["of house", 3]
-    - ["of [the] Lord,", 4]
+    - ["of [the] lord,", 4]
     - ["in [the] midst", 5, [6, midst]]
     - ["of you,", 7]
     - ["Ierousalem.", [8, name, "Ἰερουσαλήμ"]]

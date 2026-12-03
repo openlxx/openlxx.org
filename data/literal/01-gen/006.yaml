@@ -31,8 +31,8 @@
     - ["the daughters", 7, 8]
     - ["of the humans", 9, 10]
     - ["that", 11]
-    - ["good", [12, good, "καλός"]]
-    - ["they are,", 13]
+    - ["they are", 13]
+    - ["good,", [12, good, "καλός"]]
     - ["they took", 14]
     - ["to themselves", 15]
     - ["women", 16]
@@ -45,7 +45,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Lord God", 3, 4, 5]
+    - ["the lord God", 3, 4, 5]
     - ["said,", 2]
     - ["My", 11]
     - ["spirit", [9, absorbed], 10]
@@ -56,8 +56,8 @@
     - ["into", 16]
     - ["the age,", 17, 18]
     - ["because of", [19, because-of]]
-    - ["their", [20, infinitive], 22]
-    - ["being", 21]
+    - ["their", 22]
+    - ["being", [20, infinitive], 21]
     - ["fleshes;", 23]
     - ["but", 25]
     - ["their", 28]
@@ -104,7 +104,7 @@
   status: draft
   literal:
     - ["But", 2]
-    - ["the Lord God", 3, 4, 5]
+    - ["the lord God", 3, 4, 5]
     - ["having seen", 1]
     - ["that", 6]
     - ["the wickednesses", 8, [9, wickedness, "κακία"]]
@@ -164,7 +164,7 @@
     - ["of the heaven;", 24, 25]
     - ["because", [26, because]]
     - ["I was angered", [27, anger, "θυμόω"]]
-    - ["that", 28]
+    - ["because", [28, because]]
     - ["I made", 29]
     - ["them.", 30]
 
@@ -176,13 +176,14 @@
     - ["found", 3]
     - ["grace", 4]
     - ["in front of", 5]
-    - ["the Lord God.", 6, 7, 8]
+    - ["the lord God.", 6, 7, 8]
 
 - verse: 9
   status: draft
   literal:
     - ["But", 2]
     - ["these", 1]
+    - ["[are]"]
     - ["the geneses", 3, [4, genesis, "γένεσις"]]
     - ["of Noe.", 5]
     - ["Noe", 6]
@@ -226,7 +227,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Lord God", 3, 4, 5]
+    - ["the lord God", 3, 4, 5]
     - ["saw", [2, see, "ὁράω"]]
     - ["the earth,", 6, 7]
     - ["and", 8]
@@ -498,11 +499,11 @@
   literal:
     - ["And", 1]
     - ["Noe", 3]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["all", 4]
     - ["as many as", 5]
-    - ["the Lord God", 8, 9, 10]
+    - ["the lord God", 8, 9, 10]
     - ["commanded", 6]
     - ["him,", 7]
     - ["so", 11]
-    - ["he/she/it made.", 12]
+    - ["he/she/it did.", [12, do]]

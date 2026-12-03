@@ -19,11 +19,11 @@
   literal:
     - ["Save", 1]
     - ["me,", 2]
-    - ["Lord;", 3]
-    - ["that", 4]
-    - ["has failed", [5, fail, "ἐκλείπω"]]
-    - ["devout,", 6]
-    - ["that", 7]
+    - ["lord;", 3]
+    - ["because", [4, because]]
+    - ["devout", 6]
+    - ["has failed,", [5, fail, "ἐκλείπω"]]
+    - ["because", [7, because]]
     - ["the truths", 9, [10, truth, "ἀλήθεια"]]
     - ["were made few", [8, make-few, "ὀλιγόω"]]
     - ["from", 11]
@@ -53,7 +53,7 @@
   literal:
     - ["May", [1, destroy-utterly, "ἐξολεθρεύω"]]
     - ["[the]"]
-    - ["Lord", 2]
+    - ["lord", 2]
     - ["destroy utterly", {cont: 1}]
     - ["all", 3]
     - ["the deceitful", 4, [6, attributive], [7, deceitful, "δόλιος"]]
@@ -76,7 +76,7 @@
     - ["is;", 12]
     - ["who", 13]
     - ["our", 14]
-    - ["lord", [15, master]]
+    - ["lord", 15]
     - ["is?", 16]
 
 - verse: 6
@@ -92,7 +92,7 @@
     - ["now", 12]
     - ["I will stand up,", [13, stand-up, "ἀνίστημι"]]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["says;", 14]
     - ["I will put", [16, put, "τίθημι"]]
     - ["in", 17]
@@ -105,10 +105,10 @@
   status: draft
   literal:
     - ["The oracles", 1, 2]
-    - ["of [the] Lord", 3]
+    - ["of [the] lord", 3]
+    - ["chaste", 5]
     - ["[are]"]
-    - ["oracles", 4]
-    - ["chaste,", 5]
+    - ["oracles,", 4]
     - ["refined", 7]
     - ["silver,", 6]
     - ["testing", 8]
@@ -120,7 +120,7 @@
   status: draft
   literal:
     - ["You,", 1]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["you will guard", [3, guard, "φυλάσσω"]]
     - ["us,", 4]
     - ["and", 5]

@@ -15,13 +15,13 @@
     - ["the [ones] going", 6, 7]
     - ["in", 8]
     - ["law", 9]
-    - ["of [the] Lord.", 10]
+    - ["of [the] lord.", 10]
 
 - verse: 2
   status: draft
   literal:
     - ["Happy", 1]
-    - ["the [ones] searching out", [2, attributive], [3, search-out, "ἐξερευνάω"]]
+    - ["the [ones] searching out", 2, [3, search-out, "ἐξερευνάω"]]
     - ["his/its", 6]
     - ["witnesses,", [4, absorbed], [5, witness, "μαρτύριον"]]
     - ["in", 7]
@@ -60,8 +60,8 @@
     - ["may", [2, go-straight, "κατευθύνω"]]
     - ["my", 5]
     - ["ways", [3, absorbed], 4]
-    - ["be gone straight", [6, infinitive], {cont: 2}]
-    - ["to guard", [7, guard, "φυλάσσω"]]
+    - ["be gone straight", {cont: 2}]
+    - ["to guard", [6, infinitive], [7, guard, "φυλάσσω"]]
     - ["your", 10]
     - ["statutes;", [8, absorbed], 9]
 
@@ -83,13 +83,13 @@
   literal:
     - ["I will acknowledge", 1]
     - ["you,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["in", 4]
     - ["uprightness", [5, uprightness, "εὐθύτης"]]
     - ["of heart,", 6]
     - ["in", 7]
-    - ["my", [8, infinitive], 10]
-    - ["learning", [9, learn, "μανθάνω"]]
+    - ["my", 10]
+    - ["learning", [8, infinitive], [9, learn, "μανθάνω"]]
     - ["the decisions", 11, 12]
     - ["of your", 15]
     - ["righteousness.", [13, absorbed], 14]
@@ -113,7 +113,7 @@
     - ["will", [3, set-straight, "κατορθόω"]]
     - ["the younger", 4, 5]
     - ["set straight", {cont: 3}]
-    - ["his/its", 8]
+    - ["his", 8]
     - ["way?", [6, absorbed], 7]
     - ["In", 9]
     - ["guarding", [10, infinitive], 11]
@@ -154,7 +154,7 @@
   literal:
     - ["You are", 2]
     - ["blessed,", 1]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["teach", 4]
     - ["me", 5]
     - ["your", 8]
@@ -252,8 +252,8 @@
   literal:
     - ["My", 4]
     - ["soul", [2, absorbed], 3]
-    - ["yearned", [5, infinitive], [1, yearn, "ἐπιποθέω"]]
-    - ["to desire", 6]
+    - ["yearned", [1, yearn, "ἐπιποθέω"]]
+    - ["to desire", [5, infinitive], 6]
     - ["into", 7]
     - ["your", 10]
     - ["statutes", [8, absorbed], 9]
@@ -267,6 +267,7 @@
     - ["You rebuked", [1, rebuke, "ἐπιτιμάω"]]
     - ["arrogant;", 2]
     - ["cursed", 3]
+    - ["[are]"]
     - ["the [ones] turning aside", 4, [5, turn-aside, "ἐκκλίνω"]]
     - ["from", 6]
     - ["your", 9]
@@ -405,9 +406,10 @@
     - ["I was glued", [1, glue, "κολλάω"]]
     - ["to your", 4]
     - ["witnesses;", [2, absorbed], [3, witness, "μαρτύριον"]]
-    - ["Lord,", 5]
-    - ["do not put to shame", 6, [8, put-to-shame, "καταισχύνω"]]
-    - ["me.", 7]
+    - ["lord,", 5]
+    - ["do not put", 6, [8, put-to-shame, "καταισχύνω"]]
+    - ["me", 7]
+    - ["to shame.", {cont: 8}]
 
 - verse: 32
   status: draft
@@ -426,7 +428,7 @@
   literal:
     - ["Legislate", [1, legislate, "νομοθετέω"]]
     - ["me,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["the way", 4, 5]
     - ["of your", 8]
     - ["statutes,", [6, absorbed], [7, statute, "δικαίωμα"]]
@@ -464,8 +466,8 @@
     - ["of your", 7]
     - ["commandments,", [5, absorbed], 6]
     - ["because", [8, because]]
-    - ["it", 9]
-    - ["I wanted.", 10]
+    - ["I wanted", 10]
+    - ["it.", 9]
 
 - verse: 36
   status: draft
@@ -487,14 +489,15 @@
     - ["Turn back", 1]
     - ["my", 4]
     - ["eyes", [2, absorbed], 3]
-    - ["of not", [5, infinitive], 6]
-    - ["seeing", 7]
+    - ["not", [5, infinitive], 6]
+    - ["to see", 7]
     - ["vanity,", [8, vanity, "ματαιότης"]]
     - ["in", 9]
     - ["your", 12]
     - ["way", [10, absorbed], 11]
-    - ["make live", [13, make-live, "ζάω"]]
-    - ["me.", 14]
+    - ["make", [13, make-live, "ζάω"]]
+    - ["me", 14]
+    - ["live.", {cont: 13}]
 
 - verse: 38
   status: draft
@@ -532,8 +535,9 @@
     - ["in", 6]
     - ["your", 9]
     - ["righteousness", [7, absorbed], 8]
-    - ["make live", [10, make-live, "ζάω"]]
-    - ["me.", 11]
+    - ["make", [10, make-live, "ζάω"]]
+    - ["me", 11]
+    - ["live.", {cont: 10}]
 
 - verse: 41
   status: draft
@@ -545,7 +549,7 @@
     - ["come", {cont: 2}]
     - ["upon", 3]
     - ["me,", 4]
-    - ["Lord,", 8]
+    - ["lord,", 8]
     - ["your", 11]
     - ["salvation", [9, absorbed], [10, salvation, "σωτήριον"]]
     - ["according to", 12]
@@ -673,8 +677,8 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["me", 2]
     - ["comforted", 3]
+    - ["me", 2]
     - ["in", 4]
     - ["my", 7]
     - ["humiliation,", [5, absorbed], 6]
@@ -689,7 +693,7 @@
     - ["I remembered", 1]
     - ["your", 4]
     - ["decisions,", [2, absorbed], [3, decision, "κρίμα"]]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["from", 6]
     - ["age", 7]
     - ["and", 8]
@@ -699,8 +703,9 @@
   status: draft
   literal:
     - ["Dejection", [1, dejection, "ἀθυμία"]]
-    - ["held fast", [2, hold-fast, "κατέχω"]]
+    - ["held", [2, hold-fast, "κατέχω"]]
     - ["me", 3]
+    - ["fast", {cont: 2}]
     - ["from", 4]
     - ["sinful", 5]
     - ["forsaking", [6, attributive], [7, forsake, "ἐγκαταλείπω"]]
@@ -728,7 +733,7 @@
     - ["night", 3]
     - ["your", 6]
     - ["name,", [4, absorbed], 5]
-    - ["Lord,", 7]
+    - ["lord,", 7]
     - ["and", 8]
     - ["I guarded", 9]
     - ["your", 12]
@@ -749,7 +754,7 @@
   literal:
     - ["My", 2]
     - ["portion,", 1]
-    - ["Lord;", 3]
+    - ["lord;", 3]
     - ["I said", 4]
     - ["to guard", [5, guard, "φυλάσσω"]]
     - ["your", 8]
@@ -824,9 +829,9 @@
 - verse: 63
   status: draft
   literal:
-    - ["Partaker", [1, partaker, "μέτοχος"]]
     - ["I", 2]
     - ["am", 3]
+    - ["partaker", [1, partaker, "μέτοχος"]]
     - ["of all", 4]
     - ["the [ones] fearing", 5, [6, fear, "φοβέω"]]
     - ["you", 7]
@@ -840,13 +845,13 @@
   literal:
     - ["Of your", 3]
     - ["mercy,", [1, absorbed], 2]
-    - ["Lord,", 4]
+    - ["lord,", 4]
     - ["full", 5]
     - ["all", 6]
     - ["the earth;", 7, 8]
     - ["your", 11]
     - ["statutes,", [9, absorbed], 10]
-    - ["Lord,", 12]
+    - ["lord,", 12]
     - ["teach", 13]
     - ["me.", 14]
 
@@ -854,11 +859,11 @@
   status: draft
   literal:
     - ["Kindliness", 1]
-    - ["you made", 2]
+    - ["you did", [2, do]]
     - ["with", 3]
     - ["your", 6]
     - ["bondman,", [4, absorbed], [5, bondman, "δοῦλος"]]
-    - ["Lord,", 7]
+    - ["lord,", 7]
     - ["according to", 8]
     - ["your", 11]
     - ["oracle.", [9, absorbed], [10, oracle, "λόγιον"]]
@@ -874,7 +879,7 @@
     - ["teach", 6]
     - ["me,", 7]
     - ["because", [8, because]]
-    - ["to your", 11]
+    - ["your", 11]
     - ["commandments", [9, absorbed], 10]
     - ["I believed.", 12]
 
@@ -899,7 +904,7 @@
     - ["Kindhearted", 1]
     - ["you", 3]
     - ["are,", 2]
-    - ["Lord,", 4]
+    - ["lord,", 4]
     - ["and", 5]
     - ["in", 6]
     - ["your", 9]
@@ -930,11 +935,11 @@
 - verse: 70
   status: draft
   literal:
-    - ["Was curdled", [1, curdle, "τυρόω"]]
+    - ["Their", 6]
+    - ["heart", [4, absorbed], 5]
+    - ["was curdled", [1, curdle, "τυρόω"]]
     - ["as", 2]
-    - ["milk", 3]
-    - ["their", 6]
-    - ["heart,", [4, absorbed], 5]
+    - ["milk,", 3]
     - ["but", 8]
     - ["I", 7]
     - ["your", 11]
@@ -1004,7 +1009,7 @@
   status: draft
   literal:
     - ["I knew,", 1]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["that", 3]
     - ["to righteousness", 4]
     - ["and", 5]
@@ -1044,8 +1049,8 @@
     - ["your", 11]
     - ["law", [9, absorbed], 10]
     - ["meditation", [12, meditation, "μελέτη"]]
-    - ["to me", 13]
-    - ["is.", 14]
+    - ["is", 14]
+    - ["to me.", 13]
 
 - verse: 78
   status: draft
@@ -1141,7 +1146,7 @@
     - ["bondman", [5, absorbed], [6, bondman, "δοῦλος"]]
     - ["are?", 2]
     - ["When", 8]
-    - ["will you make", 9]
+    - ["will you do", [9, do]]
     - ["to me", 10]
     - ["out of", 11]
     - ["the [ones] chasing", 12, [13, chase, "καταδιώκω"]]
@@ -1160,7 +1165,7 @@
     - ["as", 7]
     - ["your", 10]
     - ["law,", [8, absorbed], 9]
-    - ["Lord.", 11]
+    - ["lord.", 11]
 
 - verse: 86
   status: draft
@@ -1208,7 +1213,7 @@
   literal:
     - ["Into", 1]
     - ["the age,", 2, 3]
-    - ["Lord,", 4]
+    - ["lord,", 4]
     - ["your", 7]
     - ["word", [5, absorbed], 6]
     - ["remains throughout", 8]
@@ -1250,9 +1255,9 @@
     - ["that", 3]
     - ["your", 6]
     - ["law", [4, absorbed], 5]
+    - ["is", 9]
     - ["my", 8]
-    - ["meditation", [7, meditation, "μελέτη"]]
-    - ["is,", 9]
+    - ["meditation,", [7, meditation, "μελέτη"]]
     - ["at that time", 10]
     - ["I would have perished", [11, unrendered], [12, perish, "ἀπόλλυμι"]]
     - ["in", 13]
@@ -1270,16 +1275,17 @@
     - ["because", [10, because]]
     - ["in", 11]
     - ["them", 12]
-    - ["you made live", [13, make-live, "ζάω"]]
-    - ["me,", 14]
-    - ["Lord.", 15]
+    - ["you made", [13, make-live, "ζάω"]]
+    - ["me", 14]
+    - ["live,", {cont: 13}]
+    - ["lord.", 15]
 
 - verse: 94
   status: draft
   literal:
     - ["Your", 1]
     - ["I am,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["save", 4]
     - ["me,", 5]
     - ["because", [6, because]]
@@ -1314,7 +1320,7 @@
     - ["I loved", 2]
     - ["your", 5]
     - ["law,", [3, absorbed], 4]
-    - ["Lord;", 6]
+    - ["lord;", 6]
     - ["the whole", 8, 7]
     - ["day", 9]
     - ["my", 11]
@@ -1327,15 +1333,16 @@
     - ["Beyond", 1]
     - ["my", 4]
     - ["enemies", [2, absorbed], 3]
-    - ["you made wise", [5, make-wise, "σοφίζω"]]
+    - ["you made", [5, make-wise, "σοφίζω"]]
     - ["me", 6]
+    - ["wise", {cont: 5}]
     - ["your", 9]
     - ["commandments,", [7, absorbed], 8]
     - ["because", [10, because]]
     - ["into", 11]
     - ["the age", 12, 13]
-    - ["to me", 14]
-    - ["he/she/it is.", 15]
+    - ["he/she/it is", 15]
+    - ["to me.", 14]
 
 - verse: 99
   status: draft
@@ -1356,7 +1363,7 @@
   status: draft
   literal:
     - ["Beyond", 1]
-    - ["older", 2]
+    - ["elders", [2, elder]]
     - ["I comprehended,", [3, comprehend, "συνίημι"]]
     - ["because", [4, because]]
     - ["your", 7]
@@ -1454,9 +1461,10 @@
     - ["I was humbled", [1, humble, "ταπεινόω"]]
     - ["until", 2]
     - ["exceedingly;", 3]
-    - ["Lord,", 4]
-    - ["make live", [5, make-live, "ζάω"]]
+    - ["lord,", 4]
+    - ["make", [5, make-live, "ζάω"]]
     - ["me", 6]
+    - ["live", {cont: 5}]
     - ["according to", 7]
     - ["your", 10]
     - ["oracle.", [8, absorbed], [9, oracle, "λόγιον"]]
@@ -1468,7 +1476,7 @@
     - ["of my", 5]
     - ["mouth", [3, absorbed], 4]
     - ["bless,", [6, bless, "εὐλογέω"]]
-    - ["Lord,", 7]
+    - ["lord,", 7]
     - ["and", 8]
     - ["your", 11]
     - ["decisions", [9, absorbed], 10]
@@ -1522,7 +1530,7 @@
     - ["I inclined", [1, incline, "κλίνω"]]
     - ["my", 4]
     - ["heart", [2, absorbed], 3]
-    - ["of making", [5, infinitive], 6]
+    - ["to make", [5, infinitive], 6]
     - ["your", 9]
     - ["statutes", [7, absorbed], 8]
     - ["into", 10]
@@ -1578,11 +1586,13 @@
     - ["your", 5]
     - ["oracle", [3, absorbed], [4, oracle, "λόγιον"]]
     - ["and", 6]
-    - ["make live", [7, make-live, "ζάω"]]
-    - ["me,", 8]
+    - ["make", [7, make-live, "ζάω"]]
+    - ["me", 8]
+    - ["live,", {cont: 7}]
     - ["and", 9]
-    - ["do not put to shame", 10, [11, put-to-shame, "καταισχύνω"]]
+    - ["do not put", 10, [11, put-to-shame, "καταισχύνω"]]
     - ["me", 12]
+    - ["to shame", {cont: 11}]
     - ["from", 13]
     - ["my", 16]
     - ["expectation.", [14, absorbed], 15]
@@ -1650,12 +1660,13 @@
 - verse: 121
   status: draft
   literal:
-    - ["I made", 1]
+    - ["I did", [1, do]]
     - ["decision", 2]
     - ["and", 3]
     - ["righteousness,", 4]
-    - ["do not hand over", 5, [6, hand-over, "παραδίδωμι"]]
+    - ["do not hand", 5, [6, hand-over, "παραδίδωμι"]]
     - ["me", 7]
+    - ["over", {cont: 6}]
     - ["to the [ones] wronging", 8, 9]
     - ["me.", 10]
 
@@ -1690,7 +1701,7 @@
 - verse: 124
   status: draft
   literal:
-    - ["Make", 1]
+    - ["Do", [1, do]]
     - ["with", 2]
     - ["your", 5]
     - ["bondman", [3, absorbed], [4, bondman, "δοῦλος"]]
@@ -1722,8 +1733,8 @@
   status: draft
   literal:
     - ["Season", 1]
-    - ["to make", [2, infinitive], 3]
-    - ["to the Lord;", 4, 5]
+    - ["to do", [2, infinitive], [3, do]]
+    - ["to the lord;", 4, 5]
     - ["they broke up", [6, break-up, "διασκεδάζω"]]
     - ["your", 9]
     - ["law.", [7, absorbed], 8]
@@ -1752,8 +1763,8 @@
     - ["commandments", [5, absorbed], 6]
     - ["I was being set straight,", [8, set-straight, "κατορθόω"]]
     - ["every", [9, every]]
-    - ["way", 10]
     - ["unrighteous", [11, unrighteous, "ἄδικος"]]
+    - ["way", 10]
     - ["I hated.", 12]
 
 - verse: 129
@@ -1872,7 +1883,7 @@
   literal:
     - ["You are", 2]
     - ["righteous,", 1]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["and", 4]
     - ["upright", [5, upright, "εὐθής"]]
     - ["your", 8]
@@ -1921,9 +1932,9 @@
 - verse: 141
   status: draft
   literal:
-    - ["Younger", 1]
     - ["I", 3]
     - ["am", 2]
+    - ["younger", 1]
     - ["and", 4]
     - ["set at naught;", [5, set-at-naught, "ἐξουδενόω"]]
     - ["your", 8]
@@ -1967,8 +1978,9 @@
     - ["enlighten", [8, enlighten, "συνετίζω"]]
     - ["me", 9]
     - ["and", 10]
-    - ["make live", [11, make-live, "ζάω"]]
-    - ["me.", 12]
+    - ["make", [11, make-live, "ζάω"]]
+    - ["me", 12]
+    - ["live.", {cont: 11}]
 
 - verse: 145
   status: draft
@@ -1979,7 +1991,7 @@
     - ["heart,", 4]
     - ["listen to", [5, listen-to, "ἐπακούω"]]
     - ["me,", 6]
-    - ["Lord,", 7]
+    - ["lord,", 7]
     - ["your", 10]
     - ["statutes", [8, absorbed], 9]
     - ["I will seek out.", [11, seek-out, "ἐκζητέω"]]
@@ -2029,15 +2041,16 @@
     - ["Of my", 3]
     - ["voice", [1, absorbed], 2]
     - ["hear,", [4, hear, "ἀκούω"]]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["according to", 6]
     - ["your", 9]
     - ["oracle,", [7, absorbed], [8, oracle, "λόγιον"]]
     - ["according to", 10]
     - ["your", 13]
     - ["decision", [11, absorbed], 12]
-    - ["make live", [14, make-live, "ζάω"]]
-    - ["me.", 15]
+    - ["make", [14, make-live, "ζάω"]]
+    - ["me", 15]
+    - ["live.", {cont: 14}]
 
 - verse: 150
   status: draft
@@ -2057,7 +2070,7 @@
   literal:
     - ["Near", 1]
     - ["you are,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["and", 4]
     - ["all", 5]
     - ["your", 8]
@@ -2106,8 +2119,9 @@
     - ["because of", [8, because-of]]
     - ["your", 11]
     - ["word", [9, absorbed], 10]
-    - ["make live", [12, make-live, "ζάω"]]
-    - ["me.", 13]
+    - ["make", [12, make-live, "ζάω"]]
+    - ["me", 13]
+    - ["live.", {cont: 12}]
 
 - verse: 155
   status: draft
@@ -2126,19 +2140,22 @@
   literal:
     - ["Your", 3]
     - ["compassions", [1, absorbed], 2]
+    - ["[are]"]
     - ["many,", 4]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["exceedingly;", 6]
     - ["according to", 7]
     - ["your", 10]
     - ["decisions", [8, absorbed], 9]
-    - ["make live", [11, make-live, "ζάω"]]
-    - ["me.", 12]
+    - ["make", [11, make-live, "ζάω"]]
+    - ["me", 12]
+    - ["live.", {cont: 11}]
 
 - verse: 157
   status: draft
   literal:
     - ["Many", 1]
+    - ["[are]"]
     - ["the [ones] pursuing", [2, attributive], [3, pursue-out, "ἐκδιώκω"]]
     - ["me", 4]
     - ["out", {cont: 3}]
@@ -2171,12 +2188,13 @@
     - ["your", 5]
     - ["commandments", [3, absorbed], 4]
     - ["I loved,", 6]
-    - ["Lord;", 7]
+    - ["lord;", 7]
     - ["in", 8]
     - ["your", 11]
     - ["mercy", [9, absorbed], 10]
-    - ["make live", [12, make-live, "ζάω"]]
-    - ["me.", 13]
+    - ["make", [12, make-live, "ζάω"]]
+    - ["me", 13]
+    - ["live.", {cont: 12}]
 
 - verse: 160
   status: draft
@@ -2248,8 +2266,8 @@
 - verse: 165
   status: draft
   literal:
-    - ["Peace", 1]
-    - ["many", 2]
+    - ["Much", 2]
+    - ["peace", 1]
     - ["to the [ones] loving", 3, 4]
     - ["your", 7]
     - ["law,", [5, absorbed], 6]
@@ -2264,7 +2282,7 @@
     - ["I was awaiting", 1]
     - ["your", 4]
     - ["salvation,", [2, absorbed], [3, salvation, "σωτήριον"]]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["and", 6]
     - ["your", 9]
     - ["commandments", [7, absorbed], 8]
@@ -2297,6 +2315,7 @@
     - ["all", 10]
     - ["my", 13]
     - ["ways", [11, absorbed], 12]
+    - ["[were]"]
     - ["in front of", 14]
     - ["you.", 15]
 
@@ -2310,8 +2329,8 @@
     - ["indeed", 2]
     - ["in sight of", 6]
     - ["you,", 7]
-    - ["Lord,", 8]
-    - ["Lord;", 9]
+    - ["lord,", 8]
+    - ["lord;", 9]
     - ["according to", 10]
     - ["your", 13]
     - ["oracle", [11, absorbed], [12, oracle, "λόγιον"]]
@@ -2359,8 +2378,8 @@
     - ["all", 9]
     - ["your", 12]
     - ["commandments", [10, absorbed], 11]
-    - ["righteousness", 13]
-    - ["is.", 14]
+    - ["are", 14]
+    - ["righteousness.", 13]
 
 - verse: 173
   status: draft
@@ -2368,8 +2387,8 @@
     - ["Let", 1]
     - ["your", 4]
     - ["hand", [2, absorbed], 3]
-    - ["come to be", [5, infinitive], {cont: 1}]
-    - ["to save,", 6]
+    - ["come to be", {cont: 1}]
+    - ["to save,", [5, infinitive], 6]
     - ["because", [7, because]]
     - ["your", 10]
     - ["commandments", [8, absorbed], 9]
@@ -2381,13 +2400,13 @@
     - ["I yearned", [1, yearn, "ἐπιποθέω"]]
     - ["your", 4]
     - ["salvation,", [2, absorbed], [3, salvation, "σωτήριον"]]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["and", 6]
     - ["your", 9]
     - ["law", [7, absorbed], 8]
+    - ["is", 12]
     - ["my", 11]
-    - ["meditation", [10, meditation, "μελέτη"]]
-    - ["is.", 12]
+    - ["meditation.", [10, meditation, "μελέτη"]]
 
 - verse: 175
   status: draft

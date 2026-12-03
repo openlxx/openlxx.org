@@ -12,7 +12,7 @@
     - ["his", 6]
     - ["land", [4, absorbed], [5, land]]
     - ["is installed.", 7]
-    - ["The Lord", 8, 9]
+    - ["The lord", 8, 9]
     - ["reigned,", 10]
     - ["the earth", 12, 13]
     - ["will be overjoyed,", [11, be-overjoyed, "ἀγαλλιάω"]]
@@ -28,7 +28,7 @@
     - ["and", 2]
     - ["gloom", [3, gloom, "γνόφος"]]
     - ["round about", 4]
-    - ["of him/it,", 5]
+    - ["him/it,", 5]
     - ["righteousness", 6]
     - ["and", 7]
     - ["decision", 8]
@@ -56,9 +56,9 @@
     - ["lightnings", [2, absorbed], 3]
     - ["shone", [1, shine, "φαίνω"]]
     - ["to the inhabited earth,", 5, 6]
-    - ["he/she/it saw", 7]
-    - ["and", 8]
     - ["the earth", 10, 11]
+    - ["saw", 7]
+    - ["and", 8]
     - ["was shaken.", 9]
 
 - verse: 5
@@ -70,10 +70,10 @@
     - ["wax", [5, wax, "κηρός"]]
     - ["from", 6]
     - ["face", 7]
-    - ["of [the] Lord,", 8]
+    - ["of [the] lord,", 8]
     - ["from", 9]
     - ["face", 10]
-    - ["of [the] Lord", 11]
+    - ["of [the] lord", 11]
     - ["of all", 12]
     - ["the earth.", 13, 14]
 
@@ -112,9 +112,9 @@
 - verse: 8
   status: draft
   literal:
-    - ["He/she/it heard", 1]
-    - ["and", 2]
     - ["Seion", [4, name, "Σειών"]]
+    - ["heard", 1]
+    - ["and", 2]
     - ["was gladdened,", 3]
     - ["and", 5]
     - ["the daughters", 7, 8]
@@ -123,17 +123,15 @@
     - ["on account of", 11]
     - ["your", 14]
     - ["decisions,", [12, absorbed], [13, decision, "κρίμα"]]
-    - ["Lord;", 15]
+    - ["lord;", 15]
 
 - verse: 9
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["you", 2]
     - ["are", 3]
-    - ["most high", [5, attributive], 6]
-    - ["[the]"]
-    - ["Lord", 4]
+    - ["[the] lord the most high", 4, 5, 6]
     - ["upon", 7]
     - ["all", 8]
     - ["the earth,", 9, 10]
@@ -147,11 +145,11 @@
   status: draft
   literal:
     - ["The [ones] loving", 1, [2, love, "ἀγαπάω"]]
-    - ["the Lord,", 3, 4]
+    - ["the lord,", 3, 4]
     - ["hate", [5, hate, "μισέω"]]
     - ["evil;", 6]
     - ["[the]"]
-    - ["Lord", 8]
+    - ["lord", 8]
     - ["guards", [7, guard, "φυλάσσω"]]
     - ["the souls", 9, 10]
     - ["of his", 13]
@@ -179,7 +177,7 @@
     - ["Be gladdened,", 1]
     - ["righteous,", 2]
     - ["upon", 3]
-    - ["the Lord,", 4, 5]
+    - ["the lord,", 4, 5]
     - ["and", 6]
     - ["acknowledge", 7]
     - ["the memory", 8, [9, memory, "μνήμη"]]

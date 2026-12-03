@@ -11,21 +11,21 @@
     - ["before", 3]
     - ["being anointed.", [4, infinitive], [5, anoint, "χρίω"]]
     - ["[The]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["my", 8]
     - ["enlightenment", [7, enlightenment, "φωτισμός"]]
     - ["and", 9]
     - ["my", 11]
     - ["savior,", 10]
-    - ["who", 12]
+    - ["whom", 12]
     - ["will I fear?", 13]
     - ["[The]"]
-    - ["Lord", 14]
+    - ["lord", 14]
     - ["protector", [15, protector, "ὑπερασπιστής"]]
     - ["of my", 18]
     - ["life,", [16, absorbed], 17]
     - ["from", 19]
-    - ["who", 20]
+    - ["whom", 20]
     - ["will I be timid?", [21, be-timid, "δειλιάω"]]
 
 - verse: 2
@@ -77,14 +77,14 @@
     - ["I requested", [2, request, "αἰτέω"]]
     - ["from", [3, from]]
     - ["[the]"]
-    - ["Lord,", 4]
+    - ["lord,", 4]
     - ["this", 5]
     - ["I will seek out;", [6, seek-out, "ἐκζητέω"]]
     - ["of my", [7, infinitive], 9]
     - ["residing", 8]
     - ["in", 10]
     - ["house", 11]
-    - ["of [the] Lord", 12]
+    - ["of [the] lord", 12]
     - ["all", 13]
     - ["the days", 14, 15]
     - ["of my", 18]
@@ -92,7 +92,7 @@
     - ["of my", [19, infinitive], 21]
     - ["viewing", 20]
     - ["the loveliness", 22, [23, loveliness, "τερπνότης"]]
-    - ["of the Lord", 24, 25]
+    - ["of the lord", 24, 25]
     - ["and", 26]
     - ["to visit", 27]
     - ["his", 30]
@@ -118,8 +118,9 @@
     - ["tent,", [14, absorbed], 15]
     - ["in", 17]
     - ["rock", 18]
-    - ["he/she/it raised high", 19]
-    - ["me.", 20]
+    - ["he/she/it raised", 19]
+    - ["me", 20]
+    - ["high.", {cont: 19}]
 
 - verse: 6
   status: draft
@@ -144,14 +145,14 @@
     - ["I will sing", [20, sing, "ᾄδω"]]
     - ["and", 21]
     - ["I will sing praise", [22, sing-praise]]
-    - ["to the Lord.", 23, 24]
+    - ["to the lord.", 23, 24]
 
 - verse: 7
   status: draft
   literal:
     - ["Hearken,", [1, hearken, "εἰσακούω"]]
-    - ["Lord,", 2]
-    - ["of my", 5]
+    - ["lord,", 2]
+    - ["to my", 5]
     - ["voice", [3, absorbed], 4]
     - ["which", 6]
     - ["I shouted;", 7]
@@ -173,7 +174,7 @@
     - ["face;", [7, absorbed], 8]
     - ["your", 12]
     - ["face,", [10, absorbed], 11]
-    - ["Lord,", 13]
+    - ["lord,", 13]
     - ["I will seek.", [14, seek, "ζητέω"]]
 
 - verse: 9
@@ -214,7 +215,7 @@
     - ["forsook", 9]
     - ["me,", 10]
     - ["but", 12]
-    - ["the Lord", 11, 13]
+    - ["the lord", 11, 13]
     - ["took", 14]
     - ["me", 15]
     - ["in.", {cont: 14}]
@@ -224,7 +225,7 @@
   literal:
     - ["Legislate", [1, legislate, "νομοθετέω"]]
     - ["me,", 2]
-    - ["Lord,", 3]
+    - ["lord,", 3]
     - ["to your", 6]
     - ["way,", [4, absorbed], 5]
     - ["and", 7]
@@ -240,8 +241,9 @@
 - verse: 12
   status: draft
   literal:
-    - ["Do not hand over", 1, [2, hand-over, "παραδίδωμι"]]
+    - ["Do not hand", 1, [2, hand-over, "παραδίδωμι"]]
     - ["me", 3]
+    - ["over", {cont: 2}]
     - ["into", 4]
     - ["souls", 5]
     - ["of afflicting", [6, afflict, "θλίβω"]]
@@ -262,7 +264,7 @@
     - ["I will believe", 1]
     - ["to see", [2, infinitive], 3]
     - ["the good", 4, 5]
-    - ["of [the] Lord", 6]
+    - ["of [the] lord", 6]
     - ["in", 7]
     - ["earth", 8]
     - ["of living.", 9]
@@ -271,7 +273,7 @@
   status: draft
   literal:
     - ["Wait", [1, wait, "ὑπομένω"]]
-    - ["the Lord;", 2, 3]
+    - ["the lord;", 2, 3]
     - ["be manly,", [4, be-manly, "ἀνδρίζομαι"]]
     - ["and", 5]
     - ["let", [6, be-strong, "κραταιόω"]]
@@ -280,4 +282,4 @@
     - ["be strong,", {cont: 6}]
     - ["and", 10]
     - ["wait", [11, wait, "ὑπομένω"]]
-    - ["the Lord.", 12, 13]
+    - ["the lord.", 12, 13]

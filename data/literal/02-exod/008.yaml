@@ -9,7 +9,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Moyses,", 5]
@@ -22,14 +22,14 @@
     - ["him,", 12]
     - ["These", 13]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["says,", 14]
     - ["Send out", [16, send-out, "ἐξαποστέλλω"]]
     - ["my", 19]
     - ["people", [17, absorbed], 18]
     - ["so that", 20]
-    - ["to me", 21]
-    - ["they may serve;", [22, serve, "λατρεύω"]]
+    - ["they may serve", [22, serve, "λατρεύω"]]
+    - ["me;", 21]
 
 - verse: 2
   status: draft
@@ -108,7 +108,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Moyses,", 5]
@@ -187,7 +187,7 @@
     - ["me", 11]
     - ["to", [12, to]]
     - ["[the]"]
-    - ["Lord,", 13]
+    - ["lord,", 13]
     - ["and", 14]
     - ["let him/her/it take off", [15, take-off, "περιαιρέω"]]
     - ["the frogs", 16, [17, frog, "βάτραχος"]]
@@ -203,7 +203,7 @@
     - ["out", {cont: 26}]
     - ["and", 28]
     - ["they sacrifice", [29, sacrifice, "θύω"]]
-    - ["to the Lord.", 30, 31]
+    - ["to the lord.", 30, 31]
 
 - verse: 9
   status: draft
@@ -217,7 +217,7 @@
     - ["to", [7, to]]
     - ["me", 8]
     - ["when", 9]
-    - ["I petition", [10, petition, "εὔχομαι"]]
+    - ["I may petition", [10, petition, "εὔχομαι"]]
     - ["concerning", 11]
     - ["you", 12]
     - ["and", 13]
@@ -264,7 +264,7 @@
     - ["another", 15]
     - ["except", 16]
     - ["[the]"]
-    - ["Lord;", 17]
+    - ["lord;", 17]
 
 - verse: 11
   status: draft
@@ -309,7 +309,7 @@
     - ["cried out", 9]
     - ["to", [11, to]]
     - ["[the]"]
-    - ["Lord", 12]
+    - ["lord", 12]
     - ["concerning", 13]
     - ["the determination", 14, [15, determination, "ὁρισμός"]]
     - ["of the frogs,", 16, [17, frog, "βάτραχος"]]
@@ -322,7 +322,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["did", [1, do]]
     - ["even as", 4]
     - ["Moyses", 6]
@@ -368,7 +368,7 @@
     - ["to them,", 14]
     - ["even as", 15]
     - ["[the]"]
-    - ["Lord", 17]
+    - ["lord", 17]
     - ["spoke.", 16]
 
 - verse: 16
@@ -376,7 +376,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Moyses,", 5]
@@ -477,7 +477,7 @@
     - ["to them,", 19]
     - ["even as", 20]
     - ["[the]"]
-    - ["Lord", 22]
+    - ["lord", 22]
     - ["spoke.", 21]
 
 - verse: 20
@@ -485,7 +485,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Moyses,", 5]
@@ -507,14 +507,14 @@
     - ["him,", 23]
     - ["These", 24]
     - ["[the]"]
-    - ["Lord", 26]
+    - ["lord", 26]
     - ["says,", 25]
     - ["Send out", [27, send-out, "ἐξαποστέλλω"]]
     - ["my", 30]
     - ["people", [28, absorbed], 29]
     - ["so that", 31]
-    - ["to me", 32]
     - ["they may serve", [33, serve, "λατρεύω"]]
+    - ["to me", 32]
     - ["in", 34]
     - ["the wilderness;", 35, 36]
 
@@ -587,8 +587,8 @@
     - ["I", 28]
     - ["am", 29]
     - ["[the]"]
-    - ["Lord", 30]
-    - ["the Lord", 31, 32]
+    - ["lord", 30]
+    - ["the lord", 31, 32]
     - ["of all", 33]
     - ["the earth.", 34, 35]
 
@@ -618,7 +618,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["did", [1, do]]
     - ["so,", 4]
     - ["and", 5]
@@ -678,7 +678,7 @@
     - ["the abominations", 11, [13, abomination, "βδέλυγμα"]]
     - ["of the Aigyptioi", 14, 15]
     - ["we will sacrifice", [16, sacrifice, "θύω"]]
-    - ["to the Lord our God;", 17, 18, 19, 20]
+    - ["to the lord our God;", 17, 18, 19, 20]
     - ["for", 22]
     - ["if", [21, if]]
     - ["we sacrifice", [23, sacrifice, "θύω"]]
@@ -703,7 +703,7 @@
     - ["God", [10, absorbed], 11]
     - ["even as", 13]
     - ["[the]"]
-    - ["Lord", 15]
+    - ["lord", 15]
     - ["said", 14]
     - ["to us.", 16]
 
@@ -732,7 +732,7 @@
     - ["me", 23]
     - ["to", [24, to]]
     - ["[the]"]
-    - ["Lord.", 25]
+    - ["lord.", 25]
 
 - verse: 29
   status: draft
@@ -770,7 +770,7 @@
     - ["to send out", [37, send-out, "ἐξαποστέλλω"]]
     - ["the people", 38, 39]
     - ["to sacrifice", [40, sacrifice, "θύω"]]
-    - ["to [the] Lord.", 41]
+    - ["to [the] lord.", 41]
 
 - verse: 30
   status: draft
@@ -790,7 +790,7 @@
   literal:
     - ["but", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["did", [1, do]]
     - ["even as", 4]
     - ["Moyses", 6]

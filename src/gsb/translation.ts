@@ -484,7 +484,8 @@ type NameEntry = [name: string, lemmas: string[]];
  * `name-table`: proper name -> the lemmas that may stand behind it: every
  * capitalized gloss of a sense named `name`, or of any sense of a
  * capitalized lemma (a name's second sense, Θαμνά `timnah` "Timnah", is
- * still a name; ἐγώ "I" is not), plus "God" and "Lord". Sorted by name, each
+ * still a name; ἐγώ "I" is not), plus "God" (κύριος "lord" is a common
+ * word, #130). Sorted by name, each
  * name's lemmas sorted, a lemma listed once per gloss that gives the name.
  */
 function nameTable(glosses: Glosses): NameEntry[] {
@@ -495,7 +496,6 @@ function nameTable(glosses: Glosses): NameEntry[] {
       for (const g of gloss) {
         const isName =
           g === "God" ||
-          g === "Lord" ||
           ((sense === "name" || capitalLemma) && g !== "" && isCharUpperCase(Array.from(g)[0]));
         if (isName) {
           const list = byName.get(g);
@@ -647,7 +647,23 @@ export function checkNames(
   const seen = new Set<string>();
   const problems = entries.flatMap(({ lemma, senses }) =>
     senses.flatMap((s): string[] => {
-      if (!isNameSense(lemma, s)) return [];
+      // a name's marks only on a name, a title's only on a common noun
+      const marks = isNameSense(lemma, s)
+        ? s.apposition !== undefined
+          ? [`lemma ${lemma} sense ${s.sense}: apposition marks a title, not a name; remove it`]
+          : s.place !== undefined && (s.person !== undefined || s.female !== undefined)
+            ? [
+                `lemma ${lemma} sense ${s.sense}: place and ${s.person !== undefined ? "person" : "female"} contradict; a place is no person, so keep the one the Greek shows`,
+              ]
+            : []
+        : (["female", "gentilic", "place"] as const)
+            .filter((k) => s[k] !== undefined)
+            .map(
+              (k) =>
+                `lemma ${lemma} sense ${s.sense}: ${k} marks a name (a capitalized lemma and gloss); remove it`
+            );
+      if (!isNameSense(lemma, s)) return marks;
+      if (marks.length > 0) return marks;
       const key = `${lemma}\t${s.sense}`;
       if (listed.has(key)) {
         seen.add(key);
@@ -864,7 +880,23 @@ export function checkChapter(
         ];
       }
       const textWords = wordsOf(text);
-      if (sense.gloss.includes("") || sense.gloss.some((g) => textWords.includes(wordsOf(g)))) {
+      // (a negation inside a multi-word gloss: "are not next of kin" holds
+      // "are next of kin", "is not amazed" "is amazed")
+      // (and a question's subject: "Is he/she/it about", "are you overjoyed")
+      const noNot = (t: string): string =>
+        t.replace(/ (not|i|you|he|she|it|we|they)(?= )/g, "").replaceAll(" he/she/it ", " ");
+      if (
+        sense.gloss.includes("") ||
+        sense.gloss.some(
+          (g) =>
+            textWords.includes(wordsOf(g)) ||
+            (wordsOf(g).trim().includes(" ") && noNot(textWords).includes(noNot(wordsOf(g)))) ||
+            // (a gloss's last preposition dropped where it has no object,
+            // literal round 12: "will not have mercy" for "have mercy on")
+            (/ \S+ (on|at|to|of|from|with) $/.test(wordsOf(g)) &&
+              noNot(textWords).includes(noNot(wordsOf(g).replace(/ \S+ $/, " "))))
+        )
+      ) {
         return [];
       }
       const contPart =

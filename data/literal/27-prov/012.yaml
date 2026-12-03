@@ -26,7 +26,7 @@
     - ["grace", 4]
     - ["beside", 5]
     - ["[the]"]
-    - ["Lord,", 6]
+    - ["lord,", 6]
     - ["but", 8]
     - ["lawbreaking", [9, lawbreaking, "παράνομος"]]
     - ["man", 7]
@@ -96,7 +96,7 @@
     - ["ever", 2]
     - ["he/she/it be turned,", [3, turn, "στρέφω"]]
     - ["ungodly", 4]
-    - ["he is obliterated,", [5, obliterate, "ἀφανίζω"]]
+    - ["is obliterated,", [5, obliterate, "ἀφανίζω"]]
     - ["but", 7]
     - ["houses", [6, house, "οἶκος"]]
     - ["of righteous", 8]
@@ -112,7 +112,7 @@
     - ["man,", 5]
     - ["but", 7]
     - ["dull-hearted", [6, dull-hearted, "νωθροκάρδιος"]]
-    - ["he is derided.", 8]
+    - ["is derided.", 8]
 
 - verse: 9
   status: draft
@@ -124,7 +124,7 @@
     - ["dishonor", 4]
     - ["slaving", 5]
     - ["for himself,", 6]
-    - ["or", 7]
+    - ["than", [7, than]]
     - ["honor", 8]
     - ["to himself", 9]
     - ["putting around", [10, put-around, "περιτίθημι"]]
@@ -136,7 +136,7 @@
   status: draft
   literal:
     - ["Righteous", 1]
-    - ["he pities", [2, pity, "οἰκτίρω"]]
+    - ["pities", [2, pity, "οἰκτίρω"]]
     - ["souls", 3]
     - ["of his", 5]
     - ["livestock,", 4]
@@ -151,7 +151,7 @@
   literal:
     - ["The [one] working", 1, 2]
     - ["the earth", 3, 5]
-    - ["of himself/itself", 4]
+    - ["of himself", 4]
     - ["will be filled full", [6, fill-full, "ἐμπίπλημι"]]
     - ["with breads,", 7]
     - ["but", 9]
@@ -186,6 +186,7 @@
     - ["but", 5]
     - ["the roots", 4, [6, root, "ῥίζα"]]
     - ["of the godly", 7, [8, godly, "εὐσεβής"]]
+    - ["[are]"]
     - ["in", 9]
     - ["strongholds.", [10, stronghold, "ὀχύρωμα"]]
 
@@ -195,15 +196,15 @@
     - ["Because of", [1, because-of]]
     - ["sin", 2]
     - ["of lips", 3]
-    - ["he falls in", [4, fall-in, "ἐμπίπτω"]]
+    - ["sinful", 7]
+    - ["falls in", [4, fall-in, "ἐμπίπτω"]]
     - ["into", 5]
-    - ["traps", [6, trap, "παγίς"]]
-    - ["sinful,", 7]
+    - ["traps,", [6, trap, "παγίς"]]
     - ["but", 9]
-    - ["he flees out", [8, flee-out, "ἐκφεύγω"]]
+    - ["righteous", 12]
+    - ["flees out", [8, flee-out, "ἐκφεύγω"]]
     - ["out of", 10]
-    - ["them", 11]
-    - ["righteous.", 12]
+    - ["them.", 11]
 
 - verse: "13a"
   status: draft
@@ -254,7 +255,7 @@
   literal:
     - ["Witless", 1]
     - ["same day", [2, same-day, "αὐθημερόν"]]
-    - ["he announces", [3, announce, "ἐξαγγέλλω"]]
+    - ["announces", [3, announce, "ἐξαγγέλλω"]]
     - ["his/its", 5]
     - ["wrath,", 4]
     - ["but", 7]
@@ -334,7 +335,7 @@
   status: draft
   literal:
     - ["Abomination", 1]
-    - ["to [the] Lord", 2]
+    - ["to [the] lord", 2]
     - ["[are]"]
     - ["lips", 3]
     - ["false,", [4, "false", "ψευδής"]]
@@ -368,8 +369,8 @@
     - ["will hold", 3]
     - ["easily,", [4, easily, "εὐχερῶς"]]
     - ["but", 6]
-    - ["deceitful", 5]
     - ["they will be", 7]
+    - ["deceitful", 5]
     - ["in", 8]
     - ["booty.", [9, booty, "προνομή"]]
 
@@ -409,13 +410,13 @@
 - verse: 27
   status: draft
   literal:
-    - ["He will not succeed", 1, [2, succeed, "ἐπιτυγχάνω"]]
-    - ["deceitful", [3, deceitful, "δόλιος"]]
-    - ["of game,", [4, game, "θήρα"]]
+    - ["Deceitful", [3, deceitful, "δόλιος"]]
+    - ["of game", [4, game, "θήρα"]]
+    - ["will not succeed,", 1, [2, succeed, "ἐπιτυγχάνω"]]
     - ["but", 6]
-    - ["asset", 5]
     - ["precious", 7]
     - ["[is]"]
+    - ["asset", 5]
     - ["clean", 9]
     - ["man.", 8]
 

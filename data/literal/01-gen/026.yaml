@@ -35,7 +35,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["appeared", [1, appear]]
     - ["to him", 3]
     - ["and", 5]
@@ -49,8 +49,8 @@
     - ["the land", 14, [15, land]]
     - ["which", 16]
     - ["ever", 17]
-    - ["to you", 18]
-    - ["I say.", 19]
+    - ["I say", 19]
+    - ["to you.", 18]
 
 - verse: 3
   status: draft
@@ -282,8 +282,8 @@
     - ["his", 18]
     - ["woman", [16, absorbed], 17]
     - ["to death", 19]
-    - ["liable", 20]
-    - ["will be.", 21]
+    - ["will be", 21]
+    - ["liable.", 20]
 
 - verse: 12
   status: draft
@@ -303,7 +303,7 @@
     - ["barley;", [15, barley, "κριθή"]]
     - ["but", 17]
     - ["[the]"]
-    - ["Lord", 19]
+    - ["lord", 19]
     - ["blessed", 16]
     - ["him.", 18]
 
@@ -420,10 +420,10 @@
     - ["them", 19]
     - ["up", {cont: 18}]
     - ["after", [22, after]]
-    - ["Abraam", [23, infinitive], 25]
+    - ["Abraam", 25]
     - ["his", 28]
     - ["father's", [26, absorbed], 27]
-    - ["dying;", 24]
+    - ["dying;", [23, infinitive], 24]
     - ["and", 29]
     - ["he/she/it named", [30, name, "ἐπονομάζω"]]
     - ["to them", 31]
@@ -471,7 +471,7 @@
     - ["he/she/it called", 16]
     - ["the name", 17, 18]
     - ["of that", 21]
-    - ["well,", [19, absorbed], 20]
+    - ["well", [19, absorbed], 20]
     - ["Unrighteousness;", 22]
     - ["for", 24]
     - ["they wronged", [23, wrong, "ἀδικέω"]]
@@ -520,7 +520,7 @@
     - ["Since", 19]
     - ["now", 20]
     - ["[the]"]
-    - ["Lord", 22]
+    - ["lord", 22]
     - ["enlarged", [21, enlarge, "πλατύνω"]]
     - ["for us", 23]
     - ["and", 24]
@@ -544,7 +544,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 4]
+    - ["lord", 4]
     - ["appeared", [2, appear]]
     - ["to him/it", 3]
     - ["in", 5]
@@ -585,7 +585,7 @@
     - ["and", 5]
     - ["called upon", [6, call-upon, "ἐπικαλέω"]]
     - ["the name", 7, 8]
-    - ["of [the] Lord,", 9]
+    - ["of [the] lord,", 9]
     - ["and", 10]
     - ["pitched", 11]
     - ["there", 12]
@@ -648,7 +648,7 @@
     - ["we have seen", 4]
     - ["that", 5]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["was", 6]
     - ["with", 8]
     - ["you,", 9]
@@ -678,8 +678,8 @@
     - ["bad,", 5]
     - ["inasmuch as", 6]
     - ["we", 7]
-    - ["you", 8]
-    - ["did not abhor,", 9, [10, abhor, "βδελύσσομαι"]]
+    - ["did not abhor", 9, [10, abhor, "βδελύσσομαι"]]
+    - ["you,", 8]
     - ["and", 11]
     - ["[in]"]
     - ["which", 12]
@@ -700,7 +700,7 @@
     - ["blessed", 25]
     - ["by", [26, by]]
     - ["[the]"]
-    - ["Lord.", 27]
+    - ["lord.", 27]
 
 - verse: 30
   status: draft

@@ -45,8 +45,8 @@
   status: draft
   literal:
     - ["In", 1]
-    - ["year", 2]
     - ["first", 3]
+    - ["year", 2]
     - ["of Kyros", [4, name, "Κῦρος"]]
     - ["king", 5]
     - ["Kyros", [6, name, "Κῦρος"]]
@@ -54,8 +54,8 @@
     - ["put", 8]
     - ["resolution", 9]
     - ["concerning", 10]
-    - ["house", 11]
     - ["sacred", 12]
+    - ["house", 11]
     - ["of God", 13]
     - ["in", [14, attributive], 15]
     - ["Ierousalem", [16, name, "Ἰερουσαλήμ"]]
@@ -68,8 +68,8 @@
     - ["he/she/it put", 24]
     - ["raising", [25, raising, "ἔπαρμα"]]
     - ["height", 26]
-    - ["cubits", [27, cubit, "πῆχυς"]]
-    - ["sixty,", 28]
+    - ["sixty", 28]
+    - ["cubits,", [27, cubit, "πῆχυς"]]
 
 - verse: 4
   status: draft
@@ -128,7 +128,7 @@
     - ["Apharsachaioi", [12, name, "Ἀφαρσαχαῖος"]]
     - ["in", 13]
     - ["across", [14, across, "πέραν"]]
-    - ["of river,", 15]
+    - ["river,", 15]
     - ["far off", 16]
     - ["being", 17]
     - ["from there;", 18]
@@ -235,7 +235,7 @@
     - ["to God", [5, unrendered], 6]
     - ["of the heaven,", 7, 8]
     - ["and", 9]
-    - ["pray", [10, pray, "προσεύχομαι"]]
+    - ["may pray", [10, pray, "προσεύχομαι"]]
     - ["into", 11]
     - ["life", 12]
     - ["of the king", 13, 14]
@@ -327,7 +327,7 @@
     - ["sent,", 14]
     - ["so", 18]
     - ["diligently", 19]
-    - ["they did.", [20, do]]
+    - ["did.", [20, do]]
 
 - verse: 14
   status: draft
@@ -373,8 +373,8 @@
     - ["this", 5]
     - ["house", [3, absorbed], 4]
     - ["until", 6]
-    - ["day", 7]
     - ["third", 8]
+    - ["day", 7]
     - ["of month", [9, month, "μήν"]]
     - ["of Adar,", [10, name, "Ἀδάρ"]]
     - ["which", 11]
@@ -391,7 +391,7 @@
     - ["And", 1]
     - ["the sons", 3, 4]
     - ["of Israel", 5]
-    - ["made,", 2]
+    - ["did,", [2, do]]
     - ["the priests", 6, 7]
     - ["and", 8]
     - ["the Leuitai", 9, [10, name, "Λευίτης"]]
@@ -465,7 +465,7 @@
     - ["of the emigration", 5, [6, emigration, "ἀποικεσία"]]
     - ["made", 2]
     - ["the pascha", 7, 8]
-    - ["to the fourteenth", 9, 10]
+    - ["on the fourteenth", 9, 10]
     - ["of the first", 11, [13, attributive], 14]
     - ["month.", [12, month, "μήν"]]
 
@@ -490,7 +490,7 @@
     - ["and", 21]
     - ["to their", 24]
     - ["brothers", [22, absorbed], 23]
-    - ["to the priests", 25, 26]
+    - ["the priests", 25, 26]
     - ["and", 27]
     - ["to themselves.", 28]
 
@@ -514,9 +514,7 @@
     - ["to", [20, to]]
     - ["them", 21]
     - ["to seek out", [22, infinitive], [23, seek-out, "ἐκζητέω"]]
-    - ["[the]"]
-    - ["Lord", 24]
-    - ["God", 25]
+    - ["[the] lord God", 24, 25]
     - ["of Israel.", 26]
 
 - verse: 22

@@ -9,7 +9,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -62,7 +62,7 @@
     - ["I", 30]
     - ["[am]"]
     - ["[the]"]
-    - ["Lord.", 31]
+    - ["lord.", 31]
 
 - verse: 3
   status: draft
@@ -78,11 +78,10 @@
     - ["they said", 9]
     - ["to him,", 10]
     - ["These", 11]
-    - ["the Lord God", 13, 14, 15]
+    - ["the lord God", 13, 14, 15]
     - ["of the Hebraioi", 16, 17]
     - ["says,", 12]
-    - ["Until", 18]
-    - ["what", 19]
+    - ["Until what", 18, 19]
     - ["do you not wish", 20, 21]
     - ["to respect", [22, respect, "ἐντρέπω"]]
     - ["me?", 23]
@@ -197,8 +196,7 @@
     - ["say", 2]
     - ["to", [6, to]]
     - ["him,", 7]
-    - ["Until", 8]
-    - ["what", 9]
+    - ["Until what", 8, 9]
     - ["will", 10]
     - ["this", 11]
     - ["be", {cont: 10}]
@@ -213,7 +211,7 @@
     - ["or", 22]
     - ["to know", 23]
     - ["you wish", 24]
-    - ["that", 25]
+    - ["because", [25, because]]
     - ["Aigyptos", 27]
     - ["has perished?", [26, perish, "ἀπόλλυμι"]]
 
@@ -252,7 +250,7 @@
     - ["With", 4]
     - ["the youths", 5, [6, youth, "νεανίσκος"]]
     - ["and", 7]
-    - ["older", 8]
+    - ["elders", [8, elder]]
     - ["we will go,", 9]
     - ["with", 10]
     - ["the sons", 11, 12]
@@ -267,7 +265,7 @@
     - ["[it]"]
     - ["is", 20]
     - ["feast", 22]
-    - ["of [the] Lord.", 23]
+    - ["of [the] lord.", 23]
 
 - verse: 10
   status: draft
@@ -279,7 +277,7 @@
     - ["Let him/her/it be", 5]
     - ["so,", 6]
     - ["[the]"]
-    - ["Lord", 7]
+    - ["lord", 7]
     - ["with", 8]
     - ["you;", 9]
     - ["inasmuch as", 10]
@@ -324,7 +322,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Moyses,", 5]
@@ -461,7 +459,7 @@
     - ["saying,", 8]
     - ["I have sinned", [9, sin, "ἁμαρτάνω"]]
     - ["in front of", 10]
-    - ["the Lord your God", 11, 12, 13, 14]
+    - ["the lord your God", 11, 12, 13, 14]
     - ["and", 15]
     - ["into", 16]
     - ["you;", 17]
@@ -478,7 +476,7 @@
     - ["and", 8]
     - ["pray", [9, pray, "προσεύχομαι"]]
     - ["to", [10, to]]
-    - ["the Lord your God,", 11, 12, 13, 14]
+    - ["the lord your God,", 11, 12, 13, 14]
     - ["and", 15]
     - ["let him/her/it take off", [16, take-off, "περιαιρέω"]]
     - ["from", 17]
@@ -504,7 +502,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["transformed", [2, transform, "μεταβάλλω"]]
     - ["wind", 4]
     - ["from", 5]
@@ -533,7 +531,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["hardened", [2, harden, "σκληρύνω"]]
     - ["the heart", 4, 5]
     - ["of Pharao,", 6]
@@ -547,7 +545,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["said", 1]
     - ["to", [4, to]]
     - ["Moyses,", 5]
@@ -628,7 +626,7 @@
     - ["saying,", 7]
     - ["Proceed", [8, proceed, "βαδίζω"]]
     - ["serve", [9, serve, "λατρεύω"]]
-    - ["the Lord your God;", 10, 11, 12, 13]
+    - ["the lord your God;", 10, 11, 12, 13]
     - ["except", 14]
     - ["the sheep", 15, 16]
     - ["and", 17]
@@ -658,7 +656,7 @@
     - ["sacrifices", 11]
     - ["which", 12]
     - ["we will make", 13]
-    - ["to the Lord our God,", 14, 15, 16, 17]
+    - ["to the lord our God,", 14, 15, 16, 17]
 
 - verse: 26
   status: draft
@@ -677,16 +675,16 @@
     - ["them", 13]
     - ["we will take", 15]
     - ["to serve", [16, serve, "λατρεύω"]]
-    - ["the Lord our God;", 17, 18, 19, 20]
+    - ["the lord our God;", 17, 18, 19, 20]
     - ["but", 22]
     - ["we", 21]
     - ["do not know", 23, 24]
     - ["what", 25]
     - ["we may serve", [26, serve, "λατρεύω"]]
-    - ["the Lord our God", 27, 28, 29, 30]
+    - ["the lord our God", 27, 28, 29, 30]
     - ["until", 31]
-    - ["our", [32, infinitive], 34]
-    - ["coming", 33]
+    - ["our", 34]
+    - ["coming", [32, infinitive], 33]
     - ["there.", 35]
 
 - verse: 27
@@ -694,7 +692,7 @@
   literal:
     - ["But", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["hardened", [1, harden, "σκληρύνω"]]
     - ["the heart", 4, 5]
     - ["of Pharao,", 6]

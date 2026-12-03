@@ -120,7 +120,7 @@
   status: draft
   literal:
     - ["Drown,", [1, drown, "καταποντίζω"]]
-    - ["Lord,", 2]
+    - ["lord,", 2]
     - ["and", 3]
     - ["divide asunder", [4, divide-asunder, "καταδιαιρέω"]]
     - ["their", 7]
@@ -136,9 +136,9 @@
 - verse: 11
   status: draft
   literal:
-    - ["Of day", 1]
+    - ["By day", 1]
     - ["and", 2]
-    - ["of night", 3]
+    - ["by night", 3]
     - ["he/she/it will encircle", [4, encircle, "κυκλόω"]]
     - ["it", 5]
     - ["upon", 6]
@@ -182,7 +182,7 @@
     - ["spoke big,", [14, speak-big, "μεγαλορημονέω"]]
     - ["I would have hidden", [15, hide, "κρύπτω"]]
     - ["from", [16, unrendered], 17]
-    - ["him/it.", 18]
+    - ["him.", 18]
 
 - verse: 14
   status: draft
@@ -201,8 +201,7 @@
   status: draft
   literal:
     - ["who", 1]
-    - ["upon", 2]
-    - ["the same", 3, [4, same]]
+    - ["upon the same", 2, 3, [4, same]]
     - ["sweetened", [5, sweeten, "γλυκαίνω"]]
     - ["delicacies,", [6, delicacy, "ἔδεσμα"]]
     - ["in", 7]
@@ -242,7 +241,7 @@
     - ["God", [3, unrendered], 4]
     - ["shouted,", 5]
     - ["and", 6]
-    - ["the Lord", 7, 8]
+    - ["the lord", 7, 8]
     - ["hearkened", [9, hearken, "εἰσακούω"]]
     - ["to me.", 10]
 
@@ -272,7 +271,7 @@
     - ["from", 7]
     - ["the [ones] drawing near", 8, 9]
     - ["to me,", 10]
-    - ["that", 11]
+    - ["because", [11, because]]
     - ["in", 12]
     - ["many", 13]
     - ["they were", 14]
@@ -339,13 +338,13 @@
     - ["Fling", [1, fling, "ἐπιρίπτω"]]
     - ["upon", 2]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["your", 6]
     - ["anxiety,", [4, absorbed], 5]
     - ["and", 7]
     - ["he", 8]
-    - ["you", 9]
-    - ["will sustain;", [10, sustain, "διατρέφω"]]
+    - ["will sustain", [10, sustain, "διατρέφω"]]
+    - ["you;", 9]
     - ["he/she/it will not give", 11, 12]
     - ["into", 13]
     - ["the age", 14, 15]
@@ -376,4 +375,4 @@
     - ["will hope", [22, hope, "ἐλπίζω"]]
     - ["upon", 23]
     - ["you,", 24]
-    - ["Lord.", 25]
+    - ["lord.", 25]

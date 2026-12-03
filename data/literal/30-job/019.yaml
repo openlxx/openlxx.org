@@ -15,8 +15,7 @@
 - verse: 2
   status: draft
   literal:
-    - ["Until", 1]
-    - ["what", 2]
+    - ["Until what", 1, 2]
     - ["wearisome", [3, wearisome, "ἔγκοπος"]]
     - ["you will make", 4]
     - ["my", 6]
@@ -33,7 +32,7 @@
     - ["Know", 1]
     - ["only", [2, only]]
     - ["that", 3]
-    - ["the Lord", 4, 5]
+    - ["the lord", 4, 5]
     - ["made", [6, make, "ποιέω"]]
     - ["me", 7]
     - ["so;", 8]
@@ -81,7 +80,7 @@
   literal:
     - ["But", 2]
     - ["ha", 1]
-    - ["that", 3]
+    - ["because", [3, because]]
     - ["upon", 4]
     - ["me", 5]
     - ["you magnify;", [6, magnify, "μεγαλύνω"]]
@@ -96,7 +95,7 @@
     - ["Therefore", 2]
     - ["know", 1]
     - ["that", 3]
-    - ["the Lord", 4, 5]
+    - ["the lord", 4, 5]
     - ["is", 6]
     - ["the [one] having troubled,", 7, [8, trouble, "ταράσσω"]]
     - ["but", 10]
@@ -319,7 +318,7 @@
     - ["friends;", 6]
     - ["for", 8]
     - ["hand", 7]
-    - ["of [the] Lord", 9]
+    - ["of [the] lord", 9]
     - ["the [one] having touched", 10, [11, touch, "ἅπτω"]]
     - ["me", 12]
     - ["is.", 13]
@@ -329,11 +328,11 @@
   literal:
     - ["Because of", [1, because-of]]
     - ["what", 2]
+    - ["do you pursue", 4]
     - ["me", 3]
-    - ["you pursue", 4]
     - ["as if", 5]
     - ["also", [6, also]]
-    - ["the Lord,", 7, 8]
+    - ["the lord,", 7, 8]
     - ["but", 10]
     - ["from", 9]
     - ["my", 12]
@@ -391,10 +390,10 @@
     - ["For", 9]
     - ["from", [8, from]]
     - ["[the]"]
-    - ["Lord", 10]
+    - ["lord", 10]
     - ["these", 11]
-    - ["to me", 12]
-    - ["was completed,", [13, complete, "συντελέω"]]
+    - ["was completed", [13, complete, "συντελέω"]]
+    - ["to me,", 12]
 
 - verse: 27
   status: draft

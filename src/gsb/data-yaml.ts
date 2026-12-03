@@ -141,9 +141,11 @@ export interface GlossSense {
   readonly readable?: string;
   readonly verb?: readonly string[];
   readonly person?: true;
+  readonly female?: true;
+  readonly place?: true;
   readonly gentilic?: true;
   readonly intransitive?: true;
-  readonly apposition?: true;
+  readonly apposition?: true | "person";
   readonly dative?: string;
   readonly genitive?: string;
   readonly comparative?: string;
@@ -180,6 +182,7 @@ export interface WordOverride {
   readonly before?: string;
   readonly after?: string;
   readonly subject?: string;
+  readonly helper?: string;
   readonly why: string;
 }
 /** A pinned verse (data/literal/overrides/): its literal layer as written. */

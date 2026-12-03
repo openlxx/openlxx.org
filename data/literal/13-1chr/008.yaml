@@ -65,6 +65,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["sons", 2]
     - ["of Aod;", [3, name, "Ἀώδ"]]
     - ["these", 4]
@@ -105,8 +106,8 @@
     - ["the plain", 5, [6, plain, "πεδίον"]]
     - ["of Moab", [7, name, "Μωάβ"]]
     - ["after", [8, after]]
-    - ["his", [9, infinitive], 11]
-    - ["sending", 10]
+    - ["his", 11]
+    - ["sending", [9, infinitive], 10]
     - ["Sosin", [12, name, "Σωσίν"]]
     - ["and", 13]
     - ["Ibaada", [14, unrendered], [15, name, "Ἰβααδά"]]
@@ -140,6 +141,7 @@
     - ["and", 7]
     - ["Imama;", [8, unrendered], [9, name, "Ἰμαμά"]]
     - ["these", 10]
+    - ["[are]"]
     - ["rulers", 11]
     - ["of families.", [12, family, "πατριά"]]
 
@@ -350,6 +352,7 @@
   status: draft
   literal:
     - ["These", 1]
+    - ["[are]"]
     - ["rulers", 2]
     - ["of families,", [3, family, "πατριά"]]
     - ["according to", 4]
@@ -580,6 +583,7 @@
     - ["fifty.", 18]
     - ["All", 19]
     - ["these", 20]
+    - ["[were]"]
     - ["out of", 21]
     - ["sons", 22]
     - ["of Beniamin.", 23]

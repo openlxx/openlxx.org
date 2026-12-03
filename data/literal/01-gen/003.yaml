@@ -16,7 +16,7 @@
     - ["upon", [9, attributive], 10]
     - ["the earth", 11, 12]
     - ["which", 13]
-    - ["the Lord God", 15, 16, 17]
+    - ["the lord God", 15, 16, 17]
     - ["made;", 14]
     - ["and", 18]
     - ["the serpent", 20, 21]
@@ -149,8 +149,8 @@
     - ["and", 7]
     - ["they knew", 8]
     - ["that", 9]
-    - ["naked", 10]
-    - ["they were;", 11]
+    - ["they were", 11]
+    - ["naked;", 10]
     - ["and", 12]
     - ["they sewed", [13, sew, "ῥάπτω"]]
     - ["leaves", 14]
@@ -166,7 +166,7 @@
     - ["And", 1]
     - ["they heard", 2]
     - ["the voice", 3, 4]
-    - ["of the Lord God", 5, 6, 7]
+    - ["of the lord God", 5, 6, 7]
     - ["walking", 8]
     - ["in", 9]
     - ["the paradise", 10, 11]
@@ -180,7 +180,7 @@
     - ["hid", [15, hide, "κρύπτω"]]
     - ["from", 23]
     - ["face", 24]
-    - ["of the Lord God", 25, 26, 27]
+    - ["of the lord God", 25, 26, 27]
     - ["in [the] midst", 28, [29, midst]]
     - ["of the tree", 30, 31]
     - ["of the paradise.", 32, 33]
@@ -189,7 +189,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Lord God", 3, 4, 5]
+    - ["the lord God", 3, 4, 5]
     - ["called", 2]
     - ["Adam", [6, unrendered], 7]
     - ["and", 8]
@@ -258,8 +258,8 @@
     - ["with", 9]
     - ["me,", 10]
     - ["this", 11]
-    - ["to me", 12]
     - ["gave", 13]
+    - ["to me", 12]
     - ["from", 14]
     - ["the tree,", 15, 16]
     - ["and", 17]
@@ -269,7 +269,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Lord God", 3, 4, 5]
+    - ["the lord God", 3, 4, 5]
     - ["said", 2]
     - ["to the woman,", 6, 7]
     - ["What", 8]
@@ -290,7 +290,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Lord God", 3, 4, 5]
+    - ["the lord God", 3, 4, 5]
     - ["said", 2]
     - ["to the serpent,", 6, [7, serpent, "ὄφις"]]
     - ["Because", [8, because]]
@@ -442,8 +442,8 @@
     - ["your", 9]
     - ["bread", [7, absorbed], 8]
     - ["until", 10]
-    - ["your", [11, infinitive], 13]
-    - ["turning back", [12, turn-back, "ἀποστρέφω"]]
+    - ["your", 13]
+    - ["turning back", [11, infinitive], [12, turn-back, "ἀποστρέφω"]]
     - ["into", 14]
     - ["the earth", 15, 16]
     - ["out of", 17]
@@ -477,7 +477,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Lord God", 3, 4, 5]
+    - ["the lord God", 3, 4, 5]
     - ["made", 2]
     - ["to Adam", [6, unrendered], 7]
     - ["and", 8]
@@ -493,7 +493,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Lord God", 3, 4, 5]
+    - ["the lord God", 3, 4, 5]
     - ["said,", 2]
     - ["Behold", [6, behold]]
     - ["Adam", 7]
@@ -527,7 +527,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["the Lord God", 4, 5, 6]
+    - ["the lord God", 4, 5, 6]
     - ["sent", 2]
     - ["him", 3]
     - ["out", {cont: 2}]

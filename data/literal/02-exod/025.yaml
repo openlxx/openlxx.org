@@ -9,7 +9,7 @@
   literal:
     - ["And", 1]
     - ["[the]"]
-    - ["Lord", 3]
+    - ["lord", 3]
     - ["spoke", 2]
     - ["to", [4, to]]
     - ["Moyses", 5]
@@ -115,13 +115,13 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["you will make", 2]
+    - ["you will do", [2, do]]
     - ["to me", 3]
     - ["according to", 4]
     - ["all", 5]
     - ["as many as", 6]
-    - ["to you", 7]
     - ["I show", [8, show, "δείκνυμι"]]
+    - ["to you", 7]
     - ["in", 9]
     - ["the mountain,", 10, 11]
     - ["the model", 12, [13, model, "παράδειγμα"]]
@@ -164,8 +164,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you will gild over", [2, gild-over, "καταχρυσόω"]]
+    - ["you will gild", [2, gild-over, "καταχρυσόω"]]
     - ["it", 3]
+    - ["over", {cont: 2}]
     - ["with pure", [5, pure]]
     - ["gold,", 4]
     - ["outside", 6]
@@ -177,8 +178,8 @@
     - ["you will make", 12]
     - ["to her/it", 13]
     - ["wreathed", [15, wreathed, "στρεπτός"]]
-    - ["moldings", [14, molding, "κυμάτιον"]]
     - ["golden", 16]
+    - ["moldings", [14, molding, "κυμάτιον"]]
     - ["round about.", 17]
 
 - verse: 12
@@ -216,8 +217,9 @@
     - ["unrotting", [5, unrotting, "ἄσηπτος"]]
     - ["timbers,", [4, timber]]
     - ["and", 6]
-    - ["you will gild over", [7, gild-over, "καταχρυσόω"]]
+    - ["you will gild", [7, gild-over, "καταχρυσόω"]]
     - ["them", 8]
+    - ["over", {cont: 7}]
     - ["with gold;", 9]
 
 - verse: 14
@@ -375,7 +377,7 @@
     - ["I will speak", 6]
     - ["to you", 7]
     - ["from above", 8]
-    - ["of the propitiatory", 9, [10, propitiatory, "ἱλαστήριος"]]
+    - ["the propitiatory", 9, [10, propitiatory, "ἱλαστήριος"]]
     - ["between", 11, 12]
     - ["the two", 13, 14]
     - ["cheroubein", 15]
@@ -399,8 +401,8 @@
   literal:
     - ["And", 1]
     - ["you will make", 2]
-    - ["table", 3]
     - ["golden", 4]
+    - ["table", 3]
     - ["of pure", [6, pure, "καθαρός"]]
     - ["gold,", 5]
     - ["of two", 7]
@@ -487,8 +489,9 @@
     - ["unrotting", [7, unrotting, "ἄσηπτος"]]
     - ["timbers,", [6, timber]]
     - ["and", 8]
-    - ["you will gild over", [9, gild-over, "καταχρυσόω"]]
+    - ["you will gild", [9, gild-over, "καταχρυσόω"]]
     - ["them", 10]
+    - ["over", {cont: 9}]
     - ["with pure", [12, pure]]
     - ["gold,", 11]
     - ["and", 13]
@@ -626,6 +629,7 @@
   status: draft
   literal:
     - ["The knob", 1, [2, knob, "σφαιρωτήρ"]]
+    - ["[is]"]
     - ["under", 3]
     - ["the two", 4, 5]
     - ["small reeds", [6, small-reed, "καλαμίσκος"]]
@@ -719,7 +723,7 @@
   status: draft
   literal:
     - ["See", 1]
-    - ["you will make", 2]
+    - ["you will do", [2, do]]
     - ["according to", 3]
     - ["the pattern", 4, 5]
     - ["shown", [6, attributive], [7, show, "δείκνυμι"]]

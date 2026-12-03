@@ -11,7 +11,7 @@
     - ["Be overjoyed,", 3]
     - ["righteous,", 4]
     - ["in", 5]
-    - ["the Lord;", 6, 7]
+    - ["the lord;", 6, 7]
     - ["to the upright", 8, [9, upright, "εὐθής"]]
     - ["laudation", [11, laudation, "αἴνεσις"]]
     - ["befits.", 10]
@@ -20,7 +20,7 @@
   status: draft
   literal:
     - ["Acknowledge", 1]
-    - ["the Lord", 2, 3]
+    - ["the lord", 2, 3]
     - ["in", 4]
     - ["harp,", 5]
     - ["in", 6]
@@ -44,15 +44,16 @@
 - verse: 4
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["upright", [2, upright, "εὐθής"]]
     - ["[is]"]
     - ["the word", 3, 4]
-    - ["of the Lord,", 5, 6]
+    - ["of the lord,", 5, 6]
     - ["and", 7]
     - ["all", 8]
     - ["his", 11]
     - ["works", [9, absorbed], 10]
+    - ["[are]"]
     - ["in", 12]
     - ["faith;", 13]
 
@@ -64,7 +65,7 @@
     - ["and", 3]
     - ["judgment,", 4]
     - ["of the mercy", 5, 6]
-    - ["of [the] Lord", 7]
+    - ["of [the] lord", 7]
     - ["full", 8]
     - ["[is]"]
     - ["the earth.", 9, 10]
@@ -73,7 +74,7 @@
   status: draft
   literal:
     - ["To the word", 1, 2]
-    - ["of the Lord", 3, 4]
+    - ["of the lord", 3, 4]
     - ["the heavens", 5, 6]
     - ["were made firm,", 7]
     - ["and", 8]
@@ -104,20 +105,20 @@
     - ["all", 4]
     - ["the earth", 5, 6]
     - ["fear", {cont: 1}]
-    - ["the Lord,", 2, 3]
+    - ["the lord,", 2, 3]
     - ["but", 9]
     - ["from", 7]
     - ["him", 8]
     - ["let", [10, shake, "σαλεύω"]]
     - ["all", 11]
     - ["the [ones] residing", 12, 13]
-    - ["be shaken", {cont: 10}]
-    - ["the inhabited earth.", 14, 15]
+    - ["the inhabited earth", 14, 15]
+    - ["be shaken.", {cont: 10}]
 
 - verse: 9
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["he", 2]
     - ["said,", 3]
     - ["and", 4]
@@ -131,7 +132,7 @@
   status: draft
   literal:
     - ["[The]"]
-    - ["Lord", 1]
+    - ["lord", 1]
     - ["breaks up", [2, break-up, "διασκεδάζω"]]
     - ["counsels", 3]
     - ["of nations,", 4]
@@ -149,12 +150,12 @@
   literal:
     - ["but", 2]
     - ["the counsel", 1, 3]
-    - ["of the Lord", 4, 5]
+    - ["of the lord", 4, 5]
     - ["into", 6]
     - ["the age", 7, 8]
     - ["stays,", 9]
     - ["calculations", [10, calculation, "λογισμός"]]
-    - ["of his/its", 13]
+    - ["of his", 13]
     - ["heart", [11, absorbed], 12]
     - ["from", 14]
     - ["generations", 15]
@@ -168,7 +169,7 @@
     - ["the nation", 2, 3]
     - ["of which", [4, which, "ὅς"]]
     - ["[the]"]
-    - ["Lord", 6]
+    - ["lord", 6]
     - ["is", 5]
     - ["its", 9]
     - ["God,", [7, absorbed], 8]
@@ -184,7 +185,7 @@
   literal:
     - ["Out of", 1]
     - ["heaven", 2]
-    - ["the Lord", 4, 5]
+    - ["the lord", 4, 5]
     - ["gazed,", 3]
     - ["he/she/it saw", 6]
     - ["all", 7]
@@ -223,7 +224,7 @@
     - ["King", 3]
     - ["is not saved", 1, 2]
     - ["because of", [4, because-of]]
-    - ["many", 5]
+    - ["much", 5]
     - ["power,", 6]
     - ["and", 7]
     - ["giant", [8, giant, "γίγας"]]
@@ -253,7 +254,8 @@
   literal:
     - ["Behold", [1, behold]]
     - ["the eyes", 2, 3]
-    - ["of [the] Lord", 4]
+    - ["of [the] lord", 4]
+    - ["[are]"]
     - ["upon", 5]
     - ["the [ones] fearing", 6, [7, fear, "φοβέω"]]
     - ["him,", 8]
@@ -282,7 +284,7 @@
     - ["Our", 3]
     - ["soul", [1, absorbed], 2]
     - ["waits", 4]
-    - ["to the Lord,", 5, 6]
+    - ["to the lord,", 5, 6]
     - ["that", 7]
     - ["he is", 12]
     - ["our", 11]
@@ -313,7 +315,7 @@
     - ["your", 4]
     - ["mercy", [2, absorbed], 3]
     - ["come to be,", {cont: 1}]
-    - ["Lord,", 5]
+    - ["lord,", 5]
     - ["upon", 6]
     - ["us,", 7]
     - ["even as", 8]
