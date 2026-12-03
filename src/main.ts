@@ -1,4 +1,5 @@
 import express from "express";
+import { loadApi } from "./lib/api.js";
 import { loadConfig } from "./lib/config.js";
 import Dependencies from "./lib/dependencies.js";
 import { registerController } from "./lib/rest/controller.js";
@@ -52,6 +53,8 @@ async function main() {
   }
   app.use("/audio/word", audioHandler());
   app.get("/search/", searchHandler(await loadSearch()));
+  // The public read API (#132): JSON over gsb.sqlite, documented in README.md.
+  app.use("/api/v1", await loadApi());
   // The review council (#89): every /review/ route has the member and a CSRF check.
   app.use("/review", councilAuth(), attentionCount);
   const render = await loadPages();

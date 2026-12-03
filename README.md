@@ -47,6 +47,64 @@ npm run build       # the server and the site, once the database is built
 npm run dev:web     # the site alone, with live reload
 ```
 
+## The API
+
+A read-only JSON API over `build/gsb/gsb.sqlite` (#132, part of #131), served
+by `src/lib/api.ts` at `/api/v1/`. It is anonymous and open to any origin, and
+every answer carries `license` (`CC0-1.0`) and `updated` (the database's
+date). It serves what the site publishes: the readable English only where the
+council has approved it, and none of the council's state. Answers are cached
+for five minutes; errors are `{ "error": "…" }` with a 404, 500 or 503 (no
+database: run `make gsb/db`).
+
+- `GET /api/v1/`: the routes.
+- `GET /api/v1/books`: `{ books: [{ id, slug, english, greek,
+deuterocanonical, comparison, chapters: [{ chapter, verses }] }] }`, the Old
+  Testament in order.
+- `GET /api/v1/books/{book}/{chapter}` and
+  `GET /api/v1/books/{book}/{chapter}/{verse or from-to}`: `{ book: { id,
+slug, english, greek }, chapter, verses }`. `{book}` is the slug
+  (`genesis`) or the id (`gen`); a range runs in printed order between two
+  verse labels (`2-4`, `48a-50`). Each verse:
+
+  ```json
+  {
+    "ref": "gen.1.1",
+    "verse": "1",
+    "swete": null,
+    "english": "genesis.1.1",
+    "greek": "ΕΝ ΑΡΧΗ ἐποίησεν …",
+    "words": [
+      {
+        "id": "gen.1.1#2",
+        "n": 2,
+        "word": "ΑΡΧΗ",
+        "pre": null,
+        "post": null,
+        "lemma": "ἀρχή",
+        "morph": "N-DSF",
+        "sense": "beginning"
+      }
+    ],
+    "literal": {
+      "text": "In beginning God made …",
+      "segments": [{ "text": "In", "words": [1] }]
+    },
+    "readable": null
+  }
+  ```
+
+  `swete` is Swete's own chapter:verse where it differs, `english` the
+  English Bible's number (`psalm.23.1`) or null where English has none, and a
+  literal segment's `words` are the numbers (`n`) of the Greek words it
+  translates.
+
+- `GET /api/v1/lemmas/{lemma}?page={n}`: `{ lemma, senses: [{ sense, gloss,
+readable, why }], uses, forms: [{ form, uses }], verses: { total, page,
+pages, refs } }`, the lemma exactly as the concordance spells it (`ἀρχή`),
+  with its verses' refs 500 to a page. `/search/?kind=lemma` finds a lemma
+  typed without accents.
+
 ## The review council
 
 The readable English is written and agreed by a small invited council
