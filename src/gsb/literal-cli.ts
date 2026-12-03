@@ -18,7 +18,7 @@
 import { fork } from "node:child_process";
 import { existsSync, readdirSync } from "node:fs";
 import { createRequire } from "node:module";
-import { availableParallelism } from "node:os";
+import { availableParallelism, totalmem } from "node:os";
 import { basename, dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { writeIfChanged } from "./core.js";
@@ -133,9 +133,10 @@ function usage(): string {
     "",
     "Option of check and redundant:",
     "  --jobs N                     split the work by book over N worker processes (default:",
-    "                               the CPU count, at most one per book); the output is the",
-    "                               same as with --jobs 1, which runs in this process. Each",
-    "                               worker loads the data itself (a few hundred MB each)",
+    "                               one per CPU, at most one per 2 GB of memory and one per",
+    "                               book); the output is the same as with --jobs 1, which",
+    "                               runs in this process. Each worker loads the data itself",
+    "                               (up to about 1 GB each)",
     "",
     "Data: data/literal/forms/NN-<id>.tsv (form analyses), data/literal/overrides/NN-<id>.yaml,",
     "data/literal/phrases.yaml, data/lexicon/glosses/*.yaml. Formats: data/literal/README.md.",
@@ -778,10 +779,17 @@ function redundantReport(
   }
 }
 
-/** `--jobs N` out of ARGS: N (default: the CPU count) and the other arguments. */
+// (each worker loads the whole data set, about 1 GB at its peak; allow two per worker)
+const WORKER_BYTES = 2 * 1024 ** 3;
+
+/** The default `--jobs`: one worker per CPU, but no more than memory allows. */
+const defaultJobs = (): number =>
+  Math.max(1, Math.min(availableParallelism(), Math.floor(totalmem() / WORKER_BYTES)));
+
+/** `--jobs N` out of ARGS: N (default: defaultJobs) and the other arguments. */
 function takeJobs(io: Io, args: readonly string[]): { jobs: number; rest: string[] } {
   const i = args.indexOf("--jobs");
-  if (i < 0) return { jobs: availableParallelism(), rest: [...args] };
+  if (i < 0) return { jobs: defaultJobs(), rest: [...args] };
   const n = Number(args[i + 1]);
   if (!Number.isInteger(n) || n < 1)
     die(io, `--jobs needs a positive whole number of worker processes: --jobs 4 (1: no workers)`);

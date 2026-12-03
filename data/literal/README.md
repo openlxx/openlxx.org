@@ -25,10 +25,11 @@ npm run gsb:literal -- --help                # every command
 ```
 
 `check` over every chapter and `redundant` over several books split the work
-by book across worker processes, one per CPU by default; `--jobs N` sets how
+by book across worker processes: by default one per CPU, but at most one per
+2 GB of memory; `--jobs N` sets how
 many, and `--jobs 1` runs in one process. The output, exit code and `--apply`
-edits are the same either way. Each worker loads the data itself (a few
-hundred MB each), so on a small machine use `--jobs 1` or a small N.
+edits are the same either way. Each worker loads the data itself (up to
+about 1 GB each), so on a small machine use `--jobs 1` or a small N.
 
 Code: `src/gsb/literal-cli.ts` (the command) and `src/gsb/literal*.ts` (the
 rules), tests `src/gsb/literal.test.ts` and `src/gsb/pinned.test.ts`.
