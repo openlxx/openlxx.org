@@ -454,6 +454,31 @@ export function dropThrowback(s: string): string {
   return (d.slice(0, i) + d.slice(i + 1)).normalize("NFC");
 }
 
+// Greek's proclitics: the words that rightly carry no accent.
+const PROCLITICS = new Set([
+  "ὁ",
+  "ἡ",
+  "οἱ",
+  "αἱ",
+  "ἐν",
+  "εἰς",
+  "ἐς",
+  "ἐκ",
+  "ἐξ",
+  "εἰ",
+  "ὡς",
+  "οὐ",
+  "οὐκ",
+  "οὐχ",
+]);
+
+function stripAccents(s: string): string {
+  return Array.from(s.normalize("NFD"))
+    .filter((c) => !ACCENTS.has(c))
+    .join("")
+    .normalize("NFC");
+}
+
 function stripAcute(s: string): string {
   return s.normalize("NFD").replaceAll("\u0301", "").normalize("NFC");
 }
@@ -486,16 +511,36 @@ export function indexSpelling<K extends SchemeValue>(
  * With CLITICS (use it only when KEY pins down the word, e.g. letters plus
  * Strong's number) spellings that differ by an acute alone count as one, and
  * the least accented wins: the acute on ἔν, μού or εἰμί comes from a
- * following enclitic, not from the word.
+ * following enclitic, not from the word. With ACCENTLESS_MISPRINTS a spelling
+ * with no accent at all is dropped when another spelling is that same word
+ * with an accent, unless it is a proclitic (ὁ, ἐν, οὐ ... have no accent of
+ * their own, and οὐ is not a misprint of οὔ): Swete misprints a handful of words without their accent
+ * (και for καὶ at Lev 7:31, Num 26:1, 4 Kgdms 9:18, Ezek 10:3; το for τὸ at
+ * Josh 18:14, all kept as printed, #165), and those must not make καί or τό
+ * ambiguous.
  */
 export function uniqueSpelling<K extends SchemeValue>(
   table: SpellingTable<K>,
   key: K,
-  { clitics = false }: { clitics?: boolean } = {}
+  {
+    clitics = false,
+    accentlessMisprints = false,
+  }: { clitics?: boolean; accentlessMisprints?: boolean } = {}
 ): string | null {
   const inner = table.get(key);
   if (inner === undefined) return null;
-  const forms = hashToSortedAlist(inner, byCountThenKey);
+  const all = hashToSortedAlist(inner, byCountThenKey);
+  const accented = new Set(
+    all.filter(([f]) => accentCount(f) > 0).map(([f]) => stringDowncase(stripAccents(f)))
+  );
+  const forms = accentlessMisprints
+    ? all.filter(
+        ([f]) =>
+          accentCount(f) > 0 ||
+          PROCLITICS.has(stringDowncase(f)) ||
+          !accented.has(stringDowncase(f))
+      )
+    : all;
   const groupOf = ([f]: [string, number]) => {
     const s = stringDowncase(f);
     return clitics ? stripAcute(s) : s;
@@ -676,7 +721,7 @@ export function decapitalize<K>(
       key,
       items: items.map((w, n) => {
         if (!isAllCaps(w.word)) return w;
-        const found = uniqueSpelling(spellings, foldKey(w.word));
+        const found = uniqueSpelling(spellings, foldKey(w.word), { accentlessMisprints: true });
         report.push({
           key,
           n: n + 1,

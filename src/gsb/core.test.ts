@@ -122,6 +122,17 @@ describe("checks carried over from the Guile tests", () => {
     expect(uniqueSpelling(t, "εν", { clitics: true })).toBe("ἐν");
   });
 
+  it("an accentless misprint does not make the accented word ambiguous (#165)", () => {
+    const t: SpellingTable<string> = new EqualMap();
+    for (const s of ["καὶ", "καί", "και", "ἐν", "ἕν", "ἐν"]) indexSpelling(t, foldKey(s), s);
+    expect(uniqueSpelling(t, "και")).toBe(null);
+    expect(uniqueSpelling(t, "και", { accentlessMisprints: true })).toBe("καί");
+    // ἐν has no accent but is no misprint of ἕν, nor οὐ of οὔ: proclitics stay.
+    expect(uniqueSpelling(t, "εν", { accentlessMisprints: true })).toBe(null);
+    for (const s of ["οὐ", "οὔ"]) indexSpelling(t, foldKey(s), s);
+    expect(uniqueSpelling(t, "ου", { accentlessMisprints: true })).toBe(null);
+  });
+
   it("LXX stage on a typed-in fixture (Swete, Genesis 1:1-2): tokenizing, capital restoration and the lemma join", () => {
     const dir = mkdtempSync(join(tmpdir(), "gsb-core-"));
     const path = join(dir, "01-gen.tsv");
