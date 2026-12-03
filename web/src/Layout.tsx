@@ -31,9 +31,19 @@ export const LINKS = {
 /**
  * Every page's shell: the skip link, the masthead, <main id="main"> and the
  * colophon. On pages the server renders, `viewer` is the signed-in council
- * member or null; prerendered pages leave it out and show neither.
+ * member or null; prerendered pages leave it out and show neither. `current`
+ * is the href of the page's section in the masthead, marked aria-current.
  */
-export function Layout({ children, viewer }: { children: ReactNode; viewer?: Viewer | null }) {
+export function Layout({
+  children,
+  viewer,
+  current,
+}: {
+  children: ReactNode;
+  viewer?: Viewer | null;
+  current?: string;
+}) {
+  const here = (href: string) => (href === current ? "page" : undefined);
   return (
     <>
       <a className="skip" href="#main">
@@ -49,22 +59,34 @@ export function Layout({ children, viewer }: { children: ReactNode; viewer?: Vie
         <nav aria-label="Main">
           <ul>
             <li>
-              <a href={LINKS.read}>Read</a>
+              <a href={LINKS.read} aria-current={here(LINKS.read)}>
+                Read
+              </a>
             </li>
             <li>
-              <a href={LINKS.study}>Study</a>
+              <a href={LINKS.study} aria-current={here(LINKS.study)}>
+                Study
+              </a>
             </li>
             <li>
-              <a href={LINKS.listen}>Hear</a>
+              <a href={LINKS.listen} aria-current={here(LINKS.listen)}>
+                Hear
+              </a>
             </li>
             <li>
-              <a href={LINKS.search}>Search</a>
+              <a href={LINKS.search} aria-current={here(LINKS.search)}>
+                Search
+              </a>
             </li>
             <li>
-              <a href={LINKS.data}>Data</a>
+              <a href={LINKS.data} aria-current={here(LINKS.data)}>
+                Data
+              </a>
             </li>
             <li>
-              <a href={REVIEW}>Review</a>
+              <a href={REVIEW} aria-current={here(REVIEW)}>
+                Review
+              </a>
             </li>
             <li>
               <a href={LINKS.repo}>GitHub</a>
@@ -75,6 +97,7 @@ export function Layout({ children, viewer }: { children: ReactNode; viewer?: Vie
                   className="attention-link"
                   href={ATTENTION}
                   aria-label={`Needs attention${viewer.attention === undefined ? "" : `, ${viewer.attention}`}`}
+                  aria-current={here(ATTENTION)}
                 >
                   Needs attention
                   {viewer.attention ? <span className="count">{viewer.attention}</span> : null}
@@ -83,18 +106,20 @@ export function Layout({ children, viewer }: { children: ReactNode; viewer?: Vie
             ) : null}
             {viewer?.admin ? (
               <li>
-                <a href={MEMBERS}>Members</a>
+                <a href={MEMBERS} aria-current={here(MEMBERS)}>
+                  Members
+                </a>
               </li>
             ) : null}
             {viewer ? (
               <li>
-                <a className="me" href={ACCOUNT}>
+                <a className="button me" href={ACCOUNT} aria-current={here(ACCOUNT)}>
                   {viewer.name}
                 </a>
               </li>
             ) : viewer === null ? (
               <li>
-                <a className="signin" href={SIGN_IN}>
+                <a className="button signin" href={SIGN_IN}>
                   Council members sign in
                 </a>
               </li>
