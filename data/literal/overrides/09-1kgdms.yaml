@@ -2241,6 +2241,21 @@
 - word: "1kgdms.26.2#8"
   tag: "N-ASF"
   why: "εἰς τὴν ἔρημον Ζείφ: ἔρημος the noun; read as the adjective it left Ζείφ as the subject of κατέβη (\"Ziph went down\")."
+- verse: "1kgdms.26.4"
+  why: "ἕτοιμος ἐκ· Κεειλά: Swete prints a raised point after ἐκ at the line's end (checked on the scan, leaf 632, #84), a stray point inside the phrase ἐκ Κεειλά. Kept in the Greek as printed; the rules render every raised point as a semicolon (\"ready out of; Keeila\"), which splits the preposition from its object, so the pin gives the phrase whole, \"out of Keeila\". Data reason (a misprint), not a rule fault."
+  literal:
+    - ["And", 1]
+    - ["Dauid", 3]
+    - ["sent", 2]
+    - ["spies,", 4]
+    - ["and", 5]
+    - ["knew", 6]
+    - ["that", 7]
+    - ["Saoul", 9]
+    - ["comes", 8]
+    - ["ready", 10]
+    - ["out of", 11]
+    - ["Keeila.", [12, name, "Κεειλά"]]
 - word: "1kgdms.26.5#16"
   before: "[was]"
   why: "καὶ ἐκεῖ Ἀβεννὴρ ...: verbless."
