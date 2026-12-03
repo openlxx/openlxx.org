@@ -651,14 +651,12 @@
     - ["and", 29]
     - ["kill", [30, kill, "ἀποκτείνω"]]
     - ["each", 31]
-    - ["his/its", 34]
+    - ["his", 34]
     - ["brother", [32, absorbed], 33]
     - ["and", 35]
     - ["each", 36]
-    - ["the", 37]
-    - ["nearest", [38, near, "ἐγγύς"]]
-    - ["[one]"]
-    - ["of him/it.", 39]
+    - ["the [one] nearest", 37, [38, near, "ἐγγύς"]]
+    - ["him.", 39]
 
 - verse: 28
   status: draft

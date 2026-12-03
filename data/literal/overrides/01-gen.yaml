@@ -59,7 +59,7 @@
   subject: ""
   why: "ὅ is the subject of ἔχει: \"which has\"."
 - verse: "gen.1.31"
-  why: "καὶ ἰδοὺ καλὰ λίαν: English puts \"very\" before the adjective and needs \"[they were]\"; τὰ πάντα \"all the [things]\". ὅσα ἐποίησεν has no stated subject (rule 16a)."
+  why: "καὶ ἰδοὺ καλὰ λίαν: English puts \"very\" before the adjective and needs \"[they were]\"; τὰ πάντα \"all the [things]\". ὅσα ἐποίησεν has no stated subject (rule 16a). Still kept (#71, 2026-12-03): the rules give \"all the as many as he/she/it did, and behold good very\"."
   literal:
     - ["And", [1, and]]
     - ["God", [3, unrendered], 4]
@@ -127,9 +127,9 @@
   helper: "of"
   why: "τὸ ξύλον τοῦ εἰδέναι γνωστὸν καλοῦ καὶ πονηροῦ: the infinitive names what the tree is of, \"the tree of knowing\", not a purpose (\"to know\"), which the rule gives after a noun."
 - verse: "gen.2.12"
-  why: "ἐκεῖ ἐστιν ὁ ἄνθραξ: existential \"there is\", where the generator would move the subject before the verb."
+  why: "ἐκεῖ ἐστιν ὁ ἄνθραξ: existential \"there is\", where the generator would move the subject before the verb. Still kept (#71, 2026-12-03): the rules give \"but the gold of that land good; and there the carbuncle and the leek-green stone are\"."
   literal:
-    - ["But", 2]
+    - ["but", 2]
     - ["the gold", [1, the], 3]
     - ["of that land", [4, absorbed], [5, land], 6]
     - ["[is]"]
@@ -149,7 +149,7 @@
   after: "[is it]"
   why: "τί ὅτι: \"Why that God said\" does not read; \"Why [is it] that\"."
 - verse: "gen.3.6"
-  why: "ὅτι καλὸν τὸ ξύλον: nominal clause with the predicate first; English needs the subject first and \"[was]\". καί here is \"also\". λαβοῦσα gives \"she\"; ἔδωκεν is joined by καί (rule 16a)."
+  why: "ὅτι καλὸν τὸ ξύλον: nominal clause with the predicate first; English needs the subject first and \"[was]\". καί here is \"also\". λαβοῦσα gives \"she\"; ἔδωκεν is joined by καί (rule 16a). Still kept (#71, 2026-12-03): the rules give \"saw that good the tree for eating ... and he/she/it gave and to her man\"."
   literal:
     - ["And", [1, and]]
     - ["the woman", [3, the], 4]
@@ -198,7 +198,7 @@
   after: "[are]"
   why: "ἐπικατάρατος σύ: without the copula \"cursed you\" reads as a verb."
 - verse: "gen.3.15"
-  why: "αὐτός σου τηρήσει κεφαλήν: σου belongs to κεφαλήν across the verb. αὐτοῦ πτέρναν stays \"his/its\" (rule 16a)."
+  why: "αὐτός σου τηρήσει κεφαλήν: σου belongs to κεφαλήν across the verb. αὐτοῦ πτέρναν stays \"his/its\" (rule 16a). Still kept (#71, 2026-12-03): the rules give \"he of you will watch head\"."
   literal:
     - ["And", [1, and]]
     - ["enmity", 2]
@@ -277,7 +277,6 @@
   subject: "he/she/it"
   why: "ὑψώθη: the subject is not stated (the ark just lifted up, or the water); without a pronoun after καί the English would say the water was raised."
 - word: "gen.7.20#4"
-  tag: "ADV"
   sense: upward
   why: "δέκα πέντε πήχεις ἐπάνω: the adverb with a measure, \"upward\"; \"over\" would govern τὸ ὕδωρ in English."
 - word: "gen.7.22#4"
@@ -745,7 +744,7 @@
   after: "[be]"
   why: "εὐλογητὸς ὁ θεός: a nominal clause (a blessing)."
 - verse: "gen.13.10"
-  why: "Until the rule exists: the noun subject of the articular infinitive (πρὸ τοῦ καταστρέψαι τὸν θεὸν Σόδομα) is not recognized, so the generator wrote \"before overturning God Sodom\", God read as the one overturned (a false subject). Written by the rules otherwise, with the subject as a possessive before the gerund as the rule does for pronouns (\"after his begetting Seth\"), and πᾶσα \"all\" (the land), not \"every\"."
+  why: "Until the rule exists: the noun subject of the articular infinitive (πρὸ τοῦ καταστρέψαι τὸν θεὸν Σόδομα) is not recognized, so the generator wrote \"before overturning God Sodom\", God read as the one overturned (a false subject). Written by the rules otherwise, with the subject as a possessive before the gerund as the rule does for pronouns (\"after his begetting Seth\"), and πᾶσα \"all\" (the land), not \"every\". Still kept (#71, 2026-12-03): the rules give \"that every was being watered before overturning God Sodoma\"."
   literal:
     - ["And", 1]
     - ["Lot", 3]
@@ -771,10 +770,10 @@
     - ["of God", [28, unrendered], 29]
     - ["and", 30]
     - ["as", 31]
-    - ["the earth", 32, 33]
+    - ["the land", 32, [33, land]]
     - ["of Aigyptos,", 34]
     - ["until", 35]
-    - ["to come", 36]
+    - ["coming", 36]
     - ["into", 37]
     - ["Zogora.", [38, name, "Ζόγορα"]]
 - word: "gen.14.24#2"
@@ -1186,27 +1185,12 @@
 - word: "gen.8.12#13"
   subject: "he/she/it"
   why: "οὐ προσέθετο: the dove (the object τὴν περιστεράν) did not return, not Noah."
-- verse: "gen.18.7"
-  why: "Swete prints ἔλαβον (confirmed on the scan), a form that is first singular or third plural, but the only actor is Abraham, who runs before it and gives after it: a third singular sense in a first singular / third plural form. Kept as printed in the Greek; the English follows the sense, as the καί-joined verbs of one subject (no pronoun: \"Abraham ran, and took ..., and gave\"), since \"I took\" or \"they took\" would state a false actor. Pinned because the rules (person-1s-3p!) can only choose 1S or 3P."
-  literal:
-    - ["And", 1]
-    - ["into", 2]
-    - ["the oxen", 3, 4]
-    - ["Abraam", 6]
-    - ["ran,", 5]
-    - ["and", 7]
-    - ["took", 8]
-    - ["tender", [10, tender, "ἁπαλός"]]
-    - ["young calf", [9, young-calf, "μοσχάριον"]]
-    - ["and", 11]
-    - ["good,", 12]
-    - ["and", 13]
-    - ["gave", 14]
-    - ["to the servant,", 15, [16, servant, "παῖς"]]
-    - ["and", 17]
-    - ["hurried", [18, hurry, "ταχύνω"]]
-    - ["to make", [19, infinitive], 20]
-    - ["it.", 21]
+- word: "gen.18.7#8"
+  subject: ""
+  why: "Swete prints ἔλαβον (confirmed on the scan), first singular or third plural, but the only actor is Abraam, who runs before it and gives after it: a third singular sense in a first singular / third plural form. Kept as printed; the English follows the sense, as one subject's καί-joined verbs with no pronoun (\"Abraam ran, and took ..., and gave\"), since \"I took\" or \"they took\" would state a false actor (the rules can only choose 1S or 3P)."
+- word: "gen.18.7#14"
+  subject: ""
+  why: "As word 8: Abraam is still the actor of ἔδωκεν, no new subject after ἔλαβον."
 - word: "gen.18.13#6"
   sense: why
   why: "Ὅτι for τί ὅτι, interrogative: \"Why did Sarah laugh ...?\", not a statement."
@@ -1373,11 +1357,11 @@
   english: "his/its"
   why: "αἰτοῦ (for αὐτοῦ) is the younger brother, not λαόν: the open form."
 - verse: "gen.47.6"
-  why: "Two false clauses: ἦλθον ... πρὸς Ἰωσὴφ Ἰακὼβ καὶ οἱ υἱοὶ αὐτοῦ kept Greek order (\"they came to Joseph Jacob and his sons\", Jacob read with Joseph), and καὶ ἤκουσεν Φαραὼ βασιλεὺς Αἰγύπτου left Αἰγύπτου behind ἀκούω as its genitive object (\"Pharaoh king heard Egypt\"): rule fault, a genitive inside a subject phrase is taken as the verb's object. Also \"that [there] are in them\"."
+  why: "Two false clauses: ἦλθον ... πρὸς Ἰωσὴφ Ἰακὼβ καὶ οἱ υἱοὶ αὐτοῦ kept Greek order (\"they came to Joseph Jacob and his sons\", Jacob read with Joseph), and καὶ ἤκουσεν Φαραὼ βασιλεὺς Αἰγύπτου left Αἰγύπτου behind ἀκούω as its genitive object (\"Pharaoh king heard Egypt\"): rule fault, a genitive inside a subject phrase is taken as the verb's object. Also \"that [there] are in them\". Still kept (#71, 2026-12-03): the rules give \"But they came into Aigyptos to Ioseph Iakob and his sons\"."
   literal:
     - ["Let them reside", [1, reside, "κατοικέω"]]
     - ["in", 2]
-    - ["earth", 3]
+    - ["land", [3, land]]
     - ["of Gesem;", [4, name, "Γέσεμ"]]
     - ["but", 6]
     - ["if", 5]
@@ -1424,7 +1408,7 @@
     - ["to", [50, to]]
     - ["you;", 51]
     - ["behold", [52, behold]]
-    - ["the earth", 53, 54]
+    - ["the land", 53, [54, land]]
     - ["of Aigyptos", 55]
     - ["in front of", 56]
     - ["you", 57]
@@ -1439,34 +1423,34 @@
     - ["your", 70]
     - ["brothers.", [68, absorbed], 69]
 - verse: "gen.47.20"
-  why: "καὶ ἐγένετο ἡ γῆ Φαραώ, the land became Pharaoh's: the genitive predicate was moved with the subject (\"the earth of Pharaoh came to be\", as if it came into being). Rule fault: a predicate genitive after γίνομαι."
+  why: "καὶ ἐγένετο ἡ γῆ Φαραώ, the land became Pharaoh's: the genitive predicate was moved with the subject (\"the earth of Pharaoh came to be\", as if it came into being). Rule fault: a predicate genitive after γίνομαι. Still kept (#71, 2026-12-03): the rules give \"and the land of Pharao came to be\"."
   literal:
     - ["And", 1]
     - ["Ioseph", 3]
     - ["acquired", 2]
     - ["all", 4]
-    - ["the earth", 5, 6]
+    - ["the land", 5, [6, land]]
     - ["of the Aigyptioi", 7, 8]
     - ["to Pharao;", [9, unrendered], 10]
     - ["for", 12]
     - ["the Aigyptioi", 13, 14]
     - ["sold", [11, sell]]
     - ["their", 17]
-    - ["earth", [15, absorbed], 16]
+    - ["land", [15, absorbed], [16, land]]
     - ["to Pharao,", [18, unrendered], 19]
     - ["for", 21]
     - ["the famine", 23, 24]
     - ["prevailed", [20, prevail, "ἐπικρατέω"]]
     - ["over them;", 22]
     - ["and", 25]
-    - ["the earth", 27, 28]
+    - ["the land", 27, [28, land]]
     - ["came to be", 26]
     - ["Pharao's,", 29]
 - verse: "gen.47.22"
-  why: "Two wrong actors: οὐκ ἐκτήσατο ταύτην Ἰωσήφ kept the subject behind the object pronoun (\"he/she/it did not acquire this Joseph\"), and ἔδωκεν δόμα τοῖς ἱερεῦσιν Φαραώ read Pharaoh as the priests' genitive (\"gave present to the priests of Pharaoh\"); Pharaoh is the giver, as in the next clause. Rule fault: a subject after an object pronoun, an indeclinable name after a dative noun."
+  why: "Two wrong actors: οὐκ ἐκτήσατο ταύτην Ἰωσήφ kept the subject behind the object pronoun (\"he/she/it did not acquire this Joseph\"), and ἔδωκεν δόμα τοῖς ἱερεῦσιν Φαραώ read Pharaoh as the priests' genitive (\"gave present to the priests of Pharaoh\"); Pharaoh is the giver, as in the next clause. Rule fault: a subject after an object pronoun, an indeclinable name after a dative noun. Still kept (#71, 2026-12-03): the rules give \"he/she/it did not acquire this Ioseph; for in allowance he/she/it gave present to the priests of Pharao\"."
   literal:
     - ["apart from", 1]
-    - ["the earth", 2, 3]
+    - ["the land", 2, [3, land]]
     - ["of the priests", 4, 5]
     - ["only;", [6, only]]
     - ["Ioseph", 10]
@@ -1490,9 +1474,9 @@
     - ["this", 28]
     - ["they did not sell", 29, [30, sell]]
     - ["their", 33]
-    - ["earth.", [31, absorbed], 32]
+    - ["land.", [31, absorbed], [32, land]]
 - verse: "gen.48.6"
-  why: "ἃ δ’ ἂν: Swete prints a second δέ inside the relative, which the rules render as a second \"but\" (\"but but the offspring\"); the pin gives both δέ one \"but\". (Article + genitive demonstrative + noun, the pin's first reason, is a rule now: \"upon the lots of those\", #71.)"
+  why: "ἃ δ’ ἂν: Swete prints a second δέ inside the relative, which the rules render as a second \"but\" (\"but but the offspring\"); the pin gives both δέ one \"but\". (Article + genitive demonstrative + noun, the pin's first reason, is a rule now: \"upon the lots of those\", #71.) Still kept (#71, 2026-12-03): the rules give \"but but the offspring ... they will be upon the name\"."
   literal:
     - ["but", 2, 5]
     - ["the offspring", 1, 3]
@@ -1511,7 +1495,7 @@
     - ["the lots", 19, [21, lot, "κλῆρος"]]
     - ["of those.", 20]
 - verse: "gen.48.7"
-  why: "τοῦ ἐλθεῖν Ἐφράθα is \"of coming [to] Ephrath\": the rules made the indeclinable name the infinitive's subject (\"of Ephrath's coming\"), a wrong actor. Also κατὰ τὸν ἱππόδρομον \"by the racecourse\" (κατά of place), χαβραθά in apposition, not \"of chabratha\", and αὐτήν is Rachel, \"her\", not γῆ \"it\" (rule fault: an intransitive infinitive's indeclinable destination)."
+  why: "τοῦ ἐλθεῖν Ἐφράθα is \"of coming [to] Ephrath\": the rules made the indeclinable name the infinitive's subject (\"of Ephrath's coming\"), a wrong actor. Also κατὰ τὸν ἱππόδρομον \"by the racecourse\" (κατά of place), χαβραθά in apposition, not \"of chabratha\", and αὐτήν is Rachel, \"her\", not γῆ \"it\" (rule fault: an intransitive infinitive's indeclinable destination). Still kept (#71, 2026-12-03): the rules give \"according to the racecourse of chabratha of the earth of Ephratha's coming; and I interred it\"."
   literal:
     - ["But", 2]
     - ["I", 1]
@@ -1525,7 +1509,7 @@
     - ["mother", [11, absorbed], 12]
     - ["died", 9]
     - ["in", 14]
-    - ["earth", 15]
+    - ["land", [15, land]]
     - ["of Chanaan,", 16]
     - ["I", 18]
     - ["drawing near", 17]
@@ -1615,31 +1599,9 @@
 - word: "gen.34.31#7"
   english: "should they use"
   why: "χρήσωνται, a deliberative aorist subjunctive in an indignant question, \"should they use\", not the statement \"they use\" (rule fault: a deliberative subjunctive outside a μή question)."
-- verse: "gen.33.17"
-  why: "Σκηνάς/Σκηναί, the place name \"Tents\" (Succoth), is a capital common noun, so the rules took it for the start of direct speech and added commas (\"into, Tents\"; rule fault: a capital common noun used as a place name after εἰς or ὄνομα)."
-  literal:
-    - ["And", 1]
-    - ["Iakob", 2]
-    - ["departs", [3, depart, "ἀπαίρω"]]
-    - ["into", 4]
-    - ["Tents;", [5, name]]
-    - ["and", 6]
-    - ["he/she/it made", 7]
-    - ["to him", 8]
-    - ["there", 9]
-    - ["houses,", 10]
-    - ["and", 11]
-    - ["to his", 14]
-    - ["livestock", [12, absorbed], [13, livestock, "κτῆνος"]]
-    - ["he/she/it made", 15]
-    - ["tents;", 16]
-    - ["because of", [17, because-of]]
-    - ["this", 18]
-    - ["he/she/it called", 19]
-    - ["the name", 20, 21]
-    - ["of that", 24]
-    - ["place", [22, absorbed], 23]
-    - ["Tents.", [25, name, "σκηνή"]]
+- word: "gen.33.17#10"
+  tag: "N-APF"
+  why: "ἐποίησεν αὐτῷ ἐκεῖ οἰκίας: the object of ἐποίησεν, accusative plural \"houses\" (parallel to σκηνάς in the next clause), not the genitive singular \"of house\"."
 - word: "gen.49.1#14"
   tag: "I-NSN"
   why: "τί ἀπαντήσει ὑμῖν: τί is the subject, \"what will meet you\", not an object of a he/she/it."
@@ -1727,9 +1689,6 @@
 - word: "gen.46.12#21"
   subject: ""
   why: "ἐγένοντο δὲ υἱοὶ Φάρες: the sons are the subject; \"they came to be sons of Perez\" made Er and Onan the sons of Perez."
-- word: "gen.46.17#8"
-  lemma: "Ἰεούλ"
-  why: "Ἰεούλ here is Asher's son (Ishvi), not Esau's son Ἰεούς, whom the form row reads."
 - word: "gen.46.20#15"
   lemma: "Ἡλίου"
   tag: "N-PRI"
@@ -1861,14 +1820,14 @@
   subject: "he/she/it"
   why: "καὶ ἐποίει πότον: Pharaoh, not the day of the clause before; without a pronoun the day was making the party."
 - verse: "gen.39.9"
-  why: "οὐθὲν and οὐδὲν are the subjects of ὑπερέχει and ὑπεξῄρηται (the rules leave a neuter subject after its verb and gave \"it\"); διὰ τὸ σὲ γυναῖκα αὐτοῦ εἶναι is the possessive gerund \"because of your being his woman\", which the rules miss when a predicate stands between subject and infinitive (rule faults). ποιήσω τὸ ῥῆμα: do the thing (ῥῆμα sense thing). οὐχ ... οὐθέν and οὐδὲ ... οὐδέν double the negation for strength; \"nothing does not surpass\" read as the reverse, so one English negation and οὐδείς \"anything\", as 41:44 and 45:1."
+  why: "οὐθὲν and οὐδὲν are the subjects of ὑπερέχει and ὑπεξῄρηται: the rules leave a neuter subject after its verb and give \"he/she/it\". οὐχ ... οὐθέν and οὐδὲ ... οὐδέν double the negation for strength; \"nothing does not surpass\" reads as the reverse, so one English negation and οὐδείς \"anything\", as 41:44 and 45:1. ποιήσω τὸ ῥῆμα: do the thing (ῥῆμα sense thing). The possessive gerund διὰ τὸ σὲ γυναῖκα αὐτοῦ εἶναι is a rule now (#71), and the pin writes it as the rules do. Still kept (#71, 2026-12-03): the rules give \"he/she/it does not surpass in his house anything of me\"."
   literal:
     - ["and", 1]
     - ["not", 2]
     - ["anything", [8, anything]]
     - ["surpasses", [3, surpass, "ὑπερέχω"]]
     - ["in", 4]
-    - ["his/its", 7]
+    - ["his", 7]
     - ["house", [5, absorbed], 6]
     - ["me,", 9]
     - ["not even", 10]
@@ -1881,7 +1840,7 @@
     - ["because of", [17, because-of]]
     - ["your", [18, infinitive], 19]
     - ["being", 22]
-    - ["his/its", 21]
+    - ["his", 21]
     - ["woman;", 20]
     - ["and", 23]
     - ["how", 24]
@@ -1974,7 +1933,7 @@
   subject: "they"
   why: "ἀπεκύλιον: the shepherds roll the stone, not the flocks of the clause before; the open plural pronoun put back."
 - verse: "gen.29.19"
-  why: "δοῦναί με αὐτὴν σοί: με is the subject of the infinitive; \"to give me her to you\" reads as giving her to Laban. Rule fault: an accusative pronoun subject of an anarthrous infinitive. Written \"[for] me to give\"; ἤ is \"than\" after Βέλτιον."
+  why: "δοῦναί με αὐτὴν σοί: με is the subject of the infinitive; \"to give me her to you\" reads as giving her to Laban. Rule fault: an accusative pronoun subject of an anarthrous infinitive. Written \"[for] me to give\"; ἤ is \"than\" after Βέλτιον. Still kept (#71, 2026-12-03): the rules give \"Better to give me to you myself or to give me myself to other man\"."
   literal:
     - ["But", 2]
     - ["Laban", [4, name, "Λαβάν"]]
@@ -1997,7 +1956,7 @@
     - ["with", 17]
     - ["me.", 18]
 - verse: "gen.29.32"
-  why: "εἶδέν μου Κύριος τὴν ταπείνωσιν: μου belongs to ταπείνωσιν across the subject (\"my [the] Lord saw the humiliation\"), as σου in 3:15."
+  why: "εἶδέν μου Κύριος τὴν ταπείνωσιν: μου belongs to ταπείνωσιν across the subject (\"my [the] Lord saw the humiliation\"), as σου in 3:15. Still kept (#71, 2026-12-03): the rules give \"my [the] lord saw the humiliation\"."
   literal:
     - ["And", 1]
     - ["Leia", [3, name, "Λεία"]]
@@ -2221,7 +2180,7 @@
   english: "of him/it"
   why: "τῶν αὐτοῦ, as #9: Pharaoh's."
 - verse: "gen.41.48"
-  why: "βρώματα τῶν πεδίων τῆς πόλεως τῶν κύκλῳ αὐτῆς Ὢν ἔθηκεν ἐν αὐτῇ: with Swete's capital Ὢν read as the city On (see the override of word 32 and the report), the name was taken as the subject of ἔθηκεν (\"On put in it\") and αὐτῆς as its possessive (\"its On\"). αὐτῆς goes with κύκλῳ, \"round about it\"; ἔθηκεν takes the open pronoun; On stands apart as a name in apposition."
+  why: "βρώματα τῶν πεδίων τῆς πόλεως τῶν κύκλῳ αὐτῆς Ὢν ἔθηκεν ἐν αὐτῇ: with Swete's capital Ὢν read as the city On, the name was taken as the subject of ἔθηκεν (\"On put in it\") and αὐτῆς as its possessive (\"its On\"). αὐτῆς goes with κύκλῳ, \"round about it\"; ἔθηκεν takes the open pronoun; On stands apart as a name in apposition. Still kept (#71, 2026-12-03): the rules give \"round about its On put in it (also with Ὤν set as the name by a word override)\"."
   literal:
     - ["and", 1]
     - ["he/she/it gathered", 2]
@@ -2234,7 +2193,7 @@
     - ["the plenty", 12, [13, plenty, "εὐθηνία"]]
     - ["was", 11]
     - ["in", 14]
-    - ["earth", 15]
+    - ["land", [15, land]]
     - ["of Aigyptos,", 16]
     - ["and", 17]
     - ["put", 18]
@@ -2260,7 +2219,7 @@
   tag: "N-NPN"
   why: "Παρῆλθον δὲ τὰ ἑπτὰ ἔτη: the years passed by; read as the object, \"they passed by the seven years\"."
 - verse: "gen.41.4"
-  why: "αἱ ἑπτὰ βόες αἱ αἰσχραὶ καὶ λεπταὶ ταῖς σαρξίν: the subject move took the noun and its first adjective but left καὶ λεπταὶ ταῖς σαρξίν after the verb, \"devoured and thin\", as if thin were said of the act (rule fault: a καί-joined adjective of the subject is not moved with it). The whole subject in Greek order before the verb."
+  why: "αἱ ἑπτὰ βόες αἱ αἰσχραὶ καὶ λεπταὶ ταῖς σαρξίν: the subject move took the noun and its first adjective but left καὶ λεπταὶ ταῖς σαρξίν after the verb, \"devoured and thin\", as if thin were said of the act (rule fault: a καί-joined adjective of the subject is not moved with it). The whole subject in Greek order before the verb. Still kept (#71, 2026-12-03): the rules give \"the seven ugly and thin oxen devoured in the fleshes the seven good oxen\"."
   literal:
     - ["and", 1]
     - ["the seven", 3, 4]
@@ -2280,7 +2239,7 @@
     - ["Pharao", 24]
     - ["woke.", 22]
 - verse: "gen.41.24"
-  why: "As 41:7: οἱ ἑπτὰ στάχυες οἱ λεπτοὶ καὶ ἀνεμόφθοροι, the whole subject before the verb. οὐκ ἦν ὁ ἀπαγγέλλων μοι is existential, \"[there] was not the [one] reporting\"; the subject move gave \"the [one] reporting was not to me\" (rule fault: an articular participle subject of an existential εἰμί is moved)."
+  why: "As 41:7: οἱ ἑπτὰ στάχυες οἱ λεπτοὶ καὶ ἀνεμόφθοροι, the whole subject before the verb. οὐκ ἦν ὁ ἀπαγγέλλων μοι is existential, \"[there] was not the [one] reporting\"; the subject move gave \"the [one] reporting was not to me\" (rule fault: an articular participle subject of an existential εἰμί is moved). Still kept (#71, 2026-12-03): the rules give \"and the [one] reporting was not to me\"."
   literal:
     - ["and", 1]
     - ["the seven", 3, 4]
@@ -2303,7 +2262,7 @@
     - ["the [one] reporting", 25, 26]
     - ["to me.", 27]
 - verse: "gen.41.51"
-  why: "ἐπιλαθέσθαι με ἐποίησεν ὁ θεὸς πάντων τῶν πόνων μου: the genitives are the object of the infinitive, but the subject move carried them with ὁ θεός before the verb, \"God of all my pains ... made\", a title God does not have here (rule fault: a genitive after the subject that a preceding infinitive governs). ὅτι gives the reason for the name."
+  why: "ἐπιλαθέσθαι με ἐποίησεν ὁ θεὸς πάντων τῶν πόνων μου: the genitives are the object of the infinitive, but the subject move carried them with ὁ θεός before the verb, \"God of all my pains ... made\", a title God does not have here (rule fault: a genitive after the subject that a preceding infinitive governs). ὅτι gives the reason for the name. Still kept (#71, 2026-12-03): the rules give \"Because to forget me God of all my pains and of all the [ones] of my father made\"."
   literal:
     - ["But", 2]
     - ["Ioseph", 3]
@@ -2324,34 +2283,16 @@
     - ["all", 21]
     - ["the [ones] of my", 22, 25]
     - ["father;", [23, absorbed], 24]
-- verse: "gen.42.27"
-  why: "λύσας δὲ εἷς ... ἴδεν: εἷς is the subject of the participle and of ἴδεν, but stayed after the participle (\"having untied one his sack\", rule fault: a numeral subject is not moved with its participle); and καὶ ἦν, whose subject is the bundle, was joined to ἴδεν as if the man was over the sack's mouth. The open pronoun there."
-  literal:
-    - ["But", 2]
-    - ["one", 3]
-    - ["having untied", 1]
-    - ["his/its", 6]
-    - ["sack,", [4, absorbed], [5, sack, "μάρσιππος"]]
-    - ["to give", 7]
-    - ["fodders", 8]
-    - ["to his/its", 11]
-    - ["donkeys", [9, absorbed], [10, donkey, "ὄνος"]]
-    - ["where", [12, where, "οὗ"]]
-    - ["they lodged,", [13, lodge, "καταλύω"]]
-    - ["saw", [14, see, "ὁράω"]]
-    - ["the bundle", 15, [16, bundle, "δεσμός"]]
-    - ["of his/its", 19]
-    - ["silver,", [17, absorbed], 18]
-    - ["and", 20]
-    - ["he/she/it was", 21]
-    - ["over", 22]
-    - ["the mouth", 23, 24]
-    - ["of the sack;", 25, [26, sack, "μάρσιππος"]]
+- word: "gen.42.27#14"
+  subject: ""
+  why: "λύσας δὲ εἷς ... ἴδεν: εἷς is the subject of the participle and of ἴδεν; no second pronoun."
+- word: "gen.42.27#21"
+  subject: "he/she/it"
+  why: "καὶ ἦν ἐπάνω τοῦ στόματος: the subject is not the man who saw (the bundle, or the silver, is over the sack's mouth); the open pronoun so the καί-joined verb does not continue \"one\" (rule 16a)."
 - word: "gen.37.2#36"
   tag: "N-GSM"
   why: "κατήνεγκαν δὲ Ἰωσὴφ ψόγον: the verb is plural, so the indeclinable Joseph is not its subject; read with ψόγον (blame of, against Joseph), which keeps the Greek open."
 - word: "gen.37.6#8"
-  lemma: "ὅς"
   tag: "R-GSN"
   why: "τοῦ ἐνυπνίου τούτου οὗ ἐνυπνιάσθην: the relative attracted to the genitive of its antecedent, not the adverb \"where\"."
 - word: "gen.37.7#7"
@@ -2498,7 +2439,7 @@
   tag: "A-NSN"
   why: "τὸ κόκκινον: the subject."
 - verse: "gen.38.7"
-  why: "ἐγένετο δὲ Ἢρ πρωτότοκος Ἰούδα πονηρός: πρωτότοκος is in apposition with Er and πονηρός the predicate; the rules left the apposition after the verb (\"Er came to be firstborn of Judah evil\", as if he became firstborn). A rule fault: an adjective used as a person noun in apposition does not move with the subject."
+  why: "ἐγένετο δὲ Ἢρ πρωτότοκος Ἰούδα πονηρός: πρωτότοκος is in apposition with Er and πονηρός the predicate; the rules left the apposition after the verb (\"Er came to be firstborn of Judah evil\", as if he became firstborn). A rule fault: an adjective used as a person noun in apposition does not move with the subject. Still kept (#71, 2026-12-03): the rules give \"But Er came to be firstborn of Ioudas evil\"."
   literal:
     - ["But", 2]
     - ["Er", 3]
@@ -2514,7 +2455,7 @@
     - ["killed", 10]
     - ["him.", 11]
 - verse: "gen.38.25"
-  why: "Ἐκ τοῦ ἀνθρώπου τίνος ταῦτά ἐστιν ἐγὼ ἐν γαστρὶ ἔχω: the rules moved ἐγώ before ἐστιν (\"these I is in womb I have\"), the subject of ἔχω taken into the relative clause. A rule fault: the subject move crossed into another clause. Also τίνος is \"of whom\"."
+  why: "Ἐκ τοῦ ἀνθρώπου τίνος ταῦτά ἐστιν ἐγὼ ἐν γαστρὶ ἔχω: the rules moved ἐγώ before ἐστιν (\"these I is in womb I have\"), the subject of ἔχω taken into the relative clause. A rule fault: the subject move crossed into another clause. Also τίνος is \"of whom\". Still kept (#71, 2026-12-03): the rules give \"Out of the human of whom these are I in womb have\"."
   literal:
     - ["But", 2]
     - ["she", 1]
@@ -2556,7 +2497,7 @@
   after: "[are]"
   why: "Οἵδε ἡμεῖς οἰκέται is verbless; \"These we house servants\" does not read."
 - verse: "gen.50.17"
-  why: "καὶ ἔκλαυσεν Ἰωσὴφ λαλούντων αὐτῶν πρὸς αὐτόν: the genitive absolute was put between the moved subject and its verb, and its πρὸς αὐτόν after the verb (\"Joseph they speaking wept to him\", as if Joseph wept to him); rule fault in the genitive absolute after a moved subject. Written with the absolute whole after the verb."
+  why: "καὶ ἔκλαυσεν Ἰωσὴφ λαλούντων αὐτῶν πρὸς αὐτόν: the genitive absolute was put between the moved subject and its verb, and its πρὸς αὐτόν after the verb (\"Joseph they speaking wept to him\", as if Joseph wept to him); rule fault in the genitive absolute after a moved subject. Written with the absolute whole after the verb. Still kept (#71, 2026-12-03): the rules give \"And Ioseph they speaking wept to him\"."
   literal:
     - ["So", 1]
     - ["say", 2]
@@ -2587,7 +2528,7 @@
     - ["to", [33, to]]
     - ["him.", 34]
 - verse: "gen.50.26"
-  why: "ἐτελεύτησεν Ἰωσὴφ ἐτῶν ἑκατὸν δέκα: the subject move took the genitive of age ἐτῶν with Joseph and left its numerals after the verb (\"Joseph of years expired one hundred ten\"); rule fault: a genitive noun with its numeral after it is not the name's attribute."
+  why: "ἐτελεύτησεν Ἰωσὴφ ἐτῶν ἑκατὸν δέκα: the subject move took the genitive of age ἐτῶν with Joseph and left its numerals after the verb (\"Joseph of years expired one hundred ten\"); rule fault: a genitive noun with its numeral after it is not the name's attribute. Still kept (#71, 2026-12-03): the rules give \"And Ioseph of years expired one hundred ten\"."
   literal:
     - ["And", 1]
     - ["Ioseph", 3]
@@ -2717,7 +2658,7 @@
   tag: "V-2AAI-1S"
   why: "κριοὺς ... οὐ κατέφαγον: Jacob speaking of himself, \"I did not devour\", not \"they\"."
 - verse: "gen.31.47"
-  why: "ἐκάλεσεν αὐτὸν Λαβάν: Laban is the subject; with the name given after it (a capital) the rules kept the Greek order, \"called him Laban\", which names the heap Laban (subject-unsure). αὐτόν is the heap of 31:46, a thing in another verse: the open form."
+  why: "ἐκάλεσεν αὐτὸν Λαβάν: Laban is the subject; with the name given after it (a capital) the rules kept the Greek order, \"called him Laban\", which names the heap Laban (subject-unsure). αὐτόν is the heap of 31:46, a thing in another verse: the open form. Still kept (#71, 2026-12-03): the rules give \"and called him Laban Heap testifier\"."
   literal:
     - ["and", 1]
     - ["Laban", [4, name, "Λαβάν"]]
@@ -2759,7 +2700,7 @@
   sense: thing
   why: "ποιῆσαι τὸ ῥῆμα τοῦτο: to do this thing, as 44:7."
 - verse: "gen.34.2"
-  why: "Συχὲμ ὁ υἱὸς Ἐμμὼρ ὁ Χορραῖος, ὁ ἄρχων τῆς γῆς: the subject moved without its last apposition, which was left after \"saw her\" and read as describing Dinah (rule fault: an apposition after a comma is left behind by the subject move). The whole subject before the verb; ὁ Χορραῖος after the name in apposition is \"the Horite\" (README rule 11)."
+  why: "Συχὲμ ὁ υἱὸς Ἐμμὼρ ὁ Χορραῖος, ὁ ἄρχων τῆς γῆς: the subject moved without its last apposition, which was left after \"saw her\" and read as describing Dinah (rule fault: an apposition after a comma is left behind by the subject move). The whole subject before the verb; ὁ Χορραῖος after the name in apposition is \"the Horite\" (README rule 11). Still kept (#71, 2026-12-03): the rules give \"saw her, the ruler of the earth; and having taken it\"."
   literal:
     - ["And", 1]
     - ["Sychem", 4]
@@ -2780,13 +2721,13 @@
     - ["humbled", 21]
     - ["her.", 22]
 - verse: "gen.41.8"
-  why: "οὐκ ἦν ὁ ἀπαγγέλλων αὐτό: existential, \"[there] was not the [one] reporting it\"; the subject move gave \"the [one] reporting was not it\" (rule fault, as 41:24). αὐτοῦ (Pharaoh's soul) and αὐτῆς (Egypt) keep the open forms of the word overrides."
+  why: "οὐκ ἦν ὁ ἀπαγγέλλων αὐτό: existential, \"[there] was not the [one] reporting it\"; the subject move gave \"the [one] reporting was not it\" (rule fault, as 41:24). αὐτοῦ ψυχή \"his soul\" and αὐτῆς \"its wise\" as the rules now give them. Still kept (#71, 2026-12-03): the rules give \"and the [one] reporting was not it to Pharao\"."
   literal:
     - ["But", 2]
     - ["morning", 3]
     - ["came to be", 1]
     - ["and", 4]
-    - ["his/its", 8]
+    - ["his", 8]
     - ["soul", [6, absorbed], 7]
     - ["was troubled,", 5]
     - ["and", 9]
@@ -2797,8 +2738,8 @@
     - ["of Aigyptos", 15]
     - ["and", 16]
     - ["all", 17]
-    - ["the wise", 18, 19]
-    - ["of her/its;", 20]
+    - ["its", 20]
+    - ["wise;", [18, absorbed], 19]
     - ["and", 21]
     - ["Pharao", 24]
     - ["related", 22]
@@ -2811,7 +2752,7 @@
     - ["it", 32]
     - ["to Pharao.", [33, unrendered], 34]
 - verse: "gen.41.15"
-  why: "ἀκήκοα περὶ σοῦ λεγόντων, ἀκούσαντά σε ἐνύπνια συγκρῖναι αὐτά: the genitive participle is people heard saying, and what they say is accusative + infinitive, that you, having heard dreams, interpret them. The Greek order gave \"concerning you [ones] saying, having heard you dreams\", making σε the object of the participle (rule fault: accusative subject of an infinitive in reported speech). σε before its participle; \"[that]\" marks the reported speech."
+  why: "ἀκήκοα περὶ σοῦ λεγόντων, ἀκούσαντά σε ἐνύπνια συγκρῖναι αὐτά: the genitive participle is people heard saying, and what they say is accusative + infinitive, that you, having heard dreams, interpret them. The Greek order gave \"concerning you [ones] saying, having heard you dreams\", making σε the object of the participle (rule fault: accusative subject of an infinitive in reported speech). σε before its participle; \"[that]\" marks the reported speech. Still kept (#71, 2026-12-03): the rules give \"concerning you of saying, having heard you dreams to interpret them\"."
   literal:
     - ["But", 2]
     - ["Pharao", 3]
@@ -2835,39 +2776,8 @@
     - ["dreams,", 22]
     - ["interpret", 23]
     - ["them.", 24]
-- verse: "gen.48.4"
-  why: "ἐγώ σε αὐξανῶ: the object pronoun stayed before the verb, \"I you will grow\", which reads as \"you will grow\" (rule fault: an object pronoun between a pronoun subject and its verb). The object after the verb: I will grow (increase) you."
-  literal:
-    - ["and", 1]
-    - ["he/she/it said", 2]
-    - ["to me,", 3]
-    - ["Behold", [4, behold]]
-    - ["I", 5]
-    - ["will grow", [7, grow, "αὐξάνω"]]
-    - ["you", 6]
-    - ["and", 8]
-    - ["I will multiply", 9]
-    - ["and", 10]
-    - ["I will make", 11]
-    - ["you", 12]
-    - ["into", 13]
-    - ["gatherings", 14]
-    - ["of nations,", 15]
-    - ["and", 16]
-    - ["I will give", 17]
-    - ["to you", 18]
-    - ["this", 21]
-    - ["earth", [19, absorbed], 20]
-    - ["and", 22]
-    - ["to your", 25]
-    - ["seed", [23, absorbed], 24]
-    - ["after", [26, after]]
-    - ["you", 27]
-    - ["for", [28, for]]
-    - ["everlasting", 30]
-    - ["possession.", 29]
 - verse: "gen.50.21"
-  why: "ἐλάλησεν αὐτῶν εἰς τὴν καρδίαν: αὐτῶν is the possessor of καρδίαν, \"into their heart\"; read after the verb it became \"spoke of them\" (rule fault: a genitive pronoun before a preposition and its article noun). The possessive before the noun, the article absorbed, as README rule 4."
+  why: "ἐλάλησεν αὐτῶν εἰς τὴν καρδίαν: αὐτῶν is the possessor of καρδίαν, \"into their heart\"; read after the verb it became \"spoke of them\" (rule fault: a genitive pronoun before a preposition and its article noun). The possessive before the noun, the article absorbed, as README rule 4. Still kept (#71, 2026-12-03): the rules give \"spoke of them into the heart\"."
   literal:
     - ["But", 2]
     - ["he/she/it said", 1]
@@ -2888,7 +2798,7 @@
     - ["their", 18]
     - ["heart.", [20, absorbed], 21]
 - verse: "gen.50.23"
-  why: "Ἐφράιμ παιδία: the indeclinable name is the genitive of παιδία after it, \"little children of Ephraim\"; with no case marker the rules made it a second object, \"saw Ephraim little children\" (rule fault: a name genitive before its noun). The genitive after the noun, as the Greek's other genitives."
+  why: "Ἐφράιμ παιδία: the indeclinable name is the genitive of παιδία after it, \"little children of Ephraim\"; with no case marker the rules made it a second object, \"saw Ephraim little children\" (rule fault: a name genitive before its noun). The genitive after the noun, as the Greek's other genitives. Still kept (#71, 2026-12-03): the rules give \"Ioseph saw Ephraim little children (with a N-GSM tag override on Ἐφράιμ: Ioseph of Ephraim saw little children)\"."
   literal:
     - ["And", 1]
     - ["Ioseph", 3]
@@ -2909,7 +2819,7 @@
     - ["of Ioseph.", 18]
 # Second fix round (2026-11-28)
 - verse: "gen.4.15"
-  why: "τοῦ μὴ ἀνελεῖν αὐτὸν πάντα τὸν εὑρίσκοντα αὐτόν: πάντα τὸν εὑρίσκοντα is the infinitive's subject, αὐτόν (Cain) its object; the rules (one pronoun then a noun phrase: the pronoun is the object) left the subject after the gerund, \"of not taking him away all the [one] finding him\", which reads as Cain not taking away everyone. Rule fault: a noun-phrase subject after the object pronoun of a gerund is not moved before it as a possessive. Written with the subject before the gerund: \"of all the [one] finding him not taking him away\"."
+  why: "τοῦ μὴ ἀνελεῖν αὐτὸν πάντα τὸν εὑρίσκοντα αὐτόν: πάντα τὸν εὑρίσκοντα is the infinitive's subject, αὐτόν (Cain) its object; the rules (one pronoun then a noun phrase: the pronoun is the object) left the subject after the gerund, \"of not taking him away all the [one] finding him\", which reads as Cain not taking away everyone. Rule fault: a noun-phrase subject after the object pronoun of a gerund is not moved before it as a possessive. Written with the subject before the gerund: \"of all the [one] finding him not taking him away\". Still kept (#71, 2026-12-03): the rules give \"put sign to Kain not to take him away all the [one] finding him\"."
   literal:
     - ["And", 1]
     - ["the lord God", 4, 5, 6]

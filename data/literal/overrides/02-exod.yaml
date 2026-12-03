@@ -234,21 +234,6 @@
 - word: "exod.7.12#14"
   helper: "of"
   why: "ἡ: helper \"of\", as the verse was reviewed when pinned."
-- verse: "exod.7.14"
-  why: "Βεβάρηται ἡ καρδία Φαραὼ τοῦ μὴ ἐξαποστεῖλαι τὸν λαόν: the subject moved before the verb took the infinitive of result with it and left its object behind (\"of not sending out has been weighed down the people\"). Rule fault: a τοῦ + infinitive phrase after a subject is not part of the subject phrase."
-  literal:
-    - ["But", 2]
-    - ["[the]"]
-    - ["lord", 3]
-    - ["said", 1]
-    - ["to", [4, to]]
-    - ["Moyses,", 5]
-    - ["The heart", 7, 8]
-    - ["of Pharao", 9]
-    - ["has been weighed down,", [6, weigh-down, "βαρέω"]]
-    - ["of not", [10, infinitive], 11]
-    - ["sending out", [12, send-out, "ἐξαποστέλλω"]]
-    - ["the people.", 13, 14]
 - verse: "exod.8.21"
   why: "πλησθήσονται αἱ οἰκίαι τῶν Αἰγυπτίων τῆς κυνομυίης: the subject phrase is \"the houses of the Egyptians\", and πίμπλημι's genitive \"with\" belongs to τῆς κυνομυίης; the rule gave \"filled with the Egyptians of the dog-fly\". Rule fault: the subject's own genitive moves with it before the verb's genitive object is looked for."
   literal:
@@ -349,9 +334,6 @@
   lemma: "καθίημι"
   tag: "V-AAI-3S"
   why: "καθῆκεν τὰς χεῖρας: the aorist of καθίημι \"let down\", opposite ἐπῆρεν; not the imperfect of καθήκω \"be fitting\" (the New Testament's reading)."
-- word: "exod.17.12#4"
-  tag: "N-GSM"
-  why: "αἱ χεῖρες Μωυσῆ: genitive, not the vocative of the form's first row (Exod 5:4). αἱ δὲ χεῖρες Μωυσῆ βαρεῖαι is verbless: \"[were]\"."
 - word: "exod.17.13#13"
   sense: short-sword
   why: "ἐν φόνῳ μαχαίρας: the weapon of battle, not a knife."
@@ -370,39 +352,9 @@
 - word: "exod.18.11#4"
   after: "[is]"
   why: "ὅτι μέγας Κύριος: verbless clause."
-- verse: "exod.18.14"
-  why: "Τί τοῦτο ὃ σὺ ποιεῖς τῷ λαῷ;: the question rule took ποιεῖς, the verb of the relative clause, as the verb of Τί and split it (\"What do this which you do\"); the question is verbless, \"What [is] this which you do\". Rule fault: a relative clause after τί τοῦτο holds its own verb. Also ποιέω \"do\" (twice), and λέγει with no pronoun: its subject is Ἰοθόρ of the participle phrase before it."
-  literal:
-    - ["And", 1]
-    - ["Iothor", [3, name, "Ἰοθόρ"]]
-    - ["having seen", 2]
-    - ["all", 4]
-    - ["as many as", 5]
-    - ["he/she/it does", [6, do]]
-    - ["to the people", 7, 8]
-    - ["says,", 9]
-    - ["What", 10]
-    - ["[is]"]
-    - ["this", 11]
-    - ["which", 12]
-    - ["you", 13]
-    - ["do", [14, do]]
-    - ["to the people?", 15, 16]
-    - ["Because of", [17, because-of]]
-    - ["what", 18]
-    - ["are", [20, be-seated, "κάθημαι"]]
-    - ["you", 19]
-    - ["seated", {cont: 20}]
-    - ["alone,", 21]
-    - ["but", 23]
-    - ["all", 22]
-    - ["the people", 24, 25]
-    - ["has stood by", 26]
-    - ["to you", 27]
-    - ["from", 28]
-    - ["early", [29, early, "πρωίθεν"]]
-    - ["until", 30]
-    - ["afternoon?", [31, afternoon, "δείλη"]]
+- word: "exod.18.14#9"
+  subject: ""
+  why: "καὶ ἰδὼν Ἰοθὸρ ... λέγει: λέγει has no pronoun; its subject is Ἰοθόρ of the participle phrase before it."
 - word: "exod.18.27#8"
   subject: "he/she/it"
   why: "καὶ ἀπῆλθεν: Jethro goes away, not Moses who sent him; the open pronoun so the καί-joined verb does not continue Moses."
@@ -530,50 +482,9 @@
 - word: "exod.16.6#11"
   english: "At evening"
   why: "Ἑσπέρας γνώσεσθε: the genitive of time, \"at evening\"; \"Of evening\" does not read."
-- verse: "exod.16.8"
-  why: "Ἐν τῷ διδόναι Κύριον ὑμῖν ἑσπέρας κρέα: Κύριον is the infinitive's subject, \"in [the] Lord's giving\", as διὰ τὸ εἰσακοῦσαι Κύριον later in the verse; the rules made him the thing given (\"In giving [the] Lord to you\"). Rule fault: the accusative object κρέα three words on is not seen. ἑσπέρας is the genitive of time, \"at evening\"."
-  literal:
-    - ["And", 1]
-    - ["Moyses", 3]
-    - ["said,", 2]
-    - ["In", 4]
-    - ["[the]"]
-    - ["lord's", 7]
-    - ["giving", [5, infinitive], 6]
-    - ["to you", 8]
-    - ["at evening", 9]
-    - ["meats", 10]
-    - ["to eat", 11]
-    - ["and", 12]
-    - ["breads", 13]
-    - ["the morning", 14, 15]
-    - ["into", 16]
-    - ["satiety,", 17]
-    - ["because of", [18, because-of]]
-    - ["[the]"]
-    - ["lord's", [19, infinitive], 21]
-    - ["hearkening", [20, hearken, "εἰσακούω"]]
-    - ["your", 24]
-    - ["murmuring", [22, absorbed], [23, murmuring, "γογγυσμός"]]
-    - ["which", 25]
-    - ["you", 26]
-    - ["grumble", [27, grumble, "διαγογγύζω"]]
-    - ["against", [28, against]]
-    - ["us;", 29]
-    - ["but", 31]
-    - ["we", 30]
-    - ["what", 32]
-    - ["are?", 33]
-    - ["For", 35]
-    - ["not", 34]
-    - ["against", [36, against]]
-    - ["us", 37]
-    - ["your", 41]
-    - ["murmuring", [39, absorbed], 40]
-    - ["is,", 38]
-    - ["rather", 42, [43, alla-phrase]]
-    - ["against", [44, against]]
-    - ["God.", [45, unrendered], 46]
+- word: "exod.16.8#9"
+  helper: "at"
+  why: "ἑσπέρας: the genitive of time, \"at evening\", not \"of evening\"."
 - word: "exod.16.12#12"
   sense: toward
   why: "πρὸς ἑσπέραν: of time, toward evening."
@@ -730,9 +641,6 @@
 - word: "exod.4.25#20"
   tag: "N-NSN"
   why: "Ἔστη τὸ αἷμα: the blood is the subject of the intransitive Ἔστη, not its object."
-- word: "exod.4.8#21"
-  tag: "A-GSN"
-  why: "τοῦ σημείου τοῦ ἐσχάτου: neuter, agreeing with σημείου; the masculine reading kept \"of the sign of the last\"."
 - verse: "exod.4.9"
   why: "Three rule faults: καὶ ἔσται ἐάν, the impersonal \"and it will be, if\", came out \"he/she/it will be\", which reads as a person; τοῖς δυσὶ σημείοις τούτοις came out \"to the two to signs these\" (the demonstrative after article + numeral + noun was not moved and the helper doubled); and the subject τὸ ὕδωρ ὃ ἐὰν λάβῃς ἀπὸ τοῦ ποταμοῦ moved before ἔσται without its relative clause (\"the water will be which ever you take from the river blood\"). Rule fix wanted: ἔσται/ἐγένετο + a subordinator is impersonal; a demonstrative after article + numeral + noun goes first; a subject's relative clause moves with it."
   literal:
@@ -773,35 +681,18 @@
 
 # Exodus 5-6
 - word: "exod.5.2#6"
-  lemma: "ὅς"
   tag: "R-GSM"
   english: "of whom"
   why: "Τίς ἐστιν οὗ εἰσακούσομαι τῆς φωνῆς αὐτοῦ: οὗ the relative, \"of whom\" (resumed by αὐτοῦ), not the adverb \"where\"."
 - word: "exod.5.4#25"
   english: "his/its"
   why: "αὐτοῦ is ἕκαστος, each one; the nearest agreeing noun λαόν is not its referent: the open form."
-- verse: "exod.5.7"
-  why: "Οὐκέτι προστεθήσεται διδόναι: impersonal, the infinitive is the subject, \"it will be added\". αὐτοὶ πορευέσθωσαν καὶ συναγαγέτωσαν ἑαυτοῖς ἄχυρα: \"let them go\" (the rules wrote \"let they go\"), and the straw is the object of the second imperative, which has no subject of its own; the rules split \"let\" around ἄχυρα, making the straw gather (rule fault: the imperative split takes an object for its subject, as at 15:16). εἰς τὴν πλινθουργίαν: purpose, \"for\"."
-  literal:
-    - ["No longer", 1]
-    - ["it will be added", 2]
-    - ["to give", 3]
-    - ["straw", 4]
-    - ["to the people", 5, 6]
-    - ["for", [7, for]]
-    - ["the brickwork", 8, [9, brickwork, "πλινθουργία"]]
-    - ["even as", 10]
-    - ["yesterday", 11]
-    - ["and", 12]
-    - ["third", 13]
-    - ["day;", 14]
-    - ["let", [16, go, "πορεύομαι"]]
-    - ["them", 15]
-    - ["go", {cont: 16}]
-    - ["and", 17]
-    - ["let them gather", [18, gather, "συνάγω"]]
-    - ["to themselves", 19]
-    - ["straws.", [20, straw, "ἄχυρον"]]
+- word: "exod.5.7#2"
+  subject: "it"
+  why: "Οὐκέτι προστεθήσεται διδόναι: impersonal, the infinitive is the subject, \"it will be added\"."
+- word: "exod.5.7#7"
+  sense: for
+  why: "εἰς τὴν πλινθουργίαν: purpose, \"for the brickwork\"."
 - word: "exod.5.11#1"
   english: "yourselves"
   why: "αὐτοὶ πορευόμενοι συλλέγετε: the intensive with a second person verb, \"you yourselves\"; not \"they\"."
@@ -841,9 +732,6 @@
 - word: "exod.6.4#22"
   subject: "they"
   why: "παρῴκησαν after adverbial καί has its own pronoun; joined to nothing."
-- word: "exod.6.9#20"
-  tag: "A-GPN"
-  why: "τῶν ἔργων τῶν σκληρῶν: neuter, agreeing with ἔργων, \"the hard works\"."
 - word: "exod.6.14#9"
   english: "firstborn"
   why: "υἱοὶ Ῥουβὴν πρωτοτόκου Ἰσραήλ: πρωτοτόκου in apposition to Reuben shares his \"of\"; Israel is its genitive (\"of firstborn Israel\" misread)."
@@ -1293,7 +1181,6 @@
   after: "[is]"
   why: "τὸ δὲ ἥμισυ τοῦ διδράχμου εἰσφορὰ Κυρίῳ: verbless clause."
 - word: "exod.30.14#10"
-  tag: "ADV"
   sense: upward
   why: "ἀπὸ εἰκοσαετοῦς καὶ ἐπάνω: the adverb with a measure, \"upward\" (as Genesis 7:20)."
 - word: "exod.30.21#23"
@@ -1640,33 +1527,12 @@
 - word: "exod.2.6#21"
   after: "[is]"
   why: "Ἐβραίων: [is] supplied after it; the verse does not read without it (as reviewed when pinned)."
-- verse: "exod.2.10"
-  why: "ἁδρυνθέντος δὲ τοῦ παιδίου: a genitive absolute, \"the little child having grown up\"; the rules gave \"of having grown up of the little child\" (the δέ between participle and subject, or the article, defeated the rule). ἐγενήθη αὐτῇ εἰς υἱόν: the child came to be her son, not the impersonal \"it came to be\"; εἰς with the predicate is \"for\". Rule fault."
-  literal:
-    - ["But", 2]
-    - ["the little child", 3, 4]
-    - ["having grown up,", [1, grow-up, "ἁδρύνω"]]
-    - ["he/she/it brought", 5]
-    - ["it", 6]
-    - ["in", {cont: 5}]
-    - ["to", [7, to]]
-    - ["the daughter", 8, 9]
-    - ["of Pharao,", 10]
-    - ["and", 11]
-    - ["he/she/it came to be", 12]
-    - ["to her", 13]
-    - ["for", [14, for]]
-    - ["son;", 15]
-    - ["but", 17]
-    - ["she named", [16, name, "ἐπονομάζω"]]
-    - ["his", 20]
-    - ["name", [18, absorbed], 19]
-    - ["Moyses", 21]
-    - ["saying,", 22]
-    - ["Out of", 23]
-    - ["the water", 24, 25]
-    - ["him", 26]
-    - ["I took up.", [27, take-up, "ἀναιρέω"]]
+- word: "exod.2.10#12"
+  subject: "he/she/it"
+  why: "ἐγενήθη αὐτῇ εἰς υἱόν: the child came to be her son, not the impersonal \"it came to be\"; the subject is not stated, so the open pronoun (rule 16a)."
+- word: "exod.2.10#14"
+  sense: for
+  why: "εἰς υἱόν: εἰς with the predicate, \"for son\"."
 - word: "exod.2.16#5"
   subject: ""
   why: "τῷ δὲ ἱερεῖ ... ἦσαν ἑπτὰ θυγατέρες: existential with a dative possessor, θυγατέρες its subject; \"they were seven daughters\" made them a predicate."
@@ -2002,34 +1868,9 @@
     - ["golden", 18]
     - ["and", 19]
     - ["clothing.", 20]
-- verse: "exod.11.5"
-  why: "τελευτήσει πᾶν πρωτότοκον: πᾶν πρωτότοκον is the subject, \"every firstborn will expire\"; the rules moved only \"every\" before the verb, even with πρωτότοκον tagged nominative. ἀπὸ πρωτοτόκου Φαραώ: the name is the genitive of the substantival adjective, \"of Pharaoh\", and ὅς is Pharaoh, \"who\". Rule faults: an adjective used as a noun (πρωτότοκος) is neither moved with πᾶς as a subject nor given a genitive name."
-  literal:
-    - ["and", 1]
-    - ["every", [3, every]]
-    - ["firstborn", 4]
-    - ["will expire", [2, expire, "τελευτάω"]]
-    - ["in", 5]
-    - ["earth", 6]
-    - ["Aigyptos,", 7]
-    - ["from", 8]
-    - ["firstborn", [9, firstborn, "πρωτότοκος"]]
-    - ["of Pharao", 10]
-    - ["who", 11]
-    - ["is seated", 12]
-    - ["upon", 13]
-    - ["the throne", 14, 15]
-    - ["and", 16]
-    - ["until", 17]
-    - ["firstborn", [18, firstborn, "πρωτότοκος"]]
-    - ["of the handmaid", 19, [20, handmaid, "θεράπαινα"]]
-    - ["beside", [21, attributive], 22]
-    - ["the mill,", 23, 24]
-    - ["and", 25]
-    - ["until", 26]
-    - ["firstborn", [27, firstborn, "πρωτότοκος"]]
-    - ["of every", [28, every]]
-    - ["livestock;", [29, livestock, "κτῆνος"]]
+- word: "exod.11.5#10"
+  helper: "of"
+  why: "ἀπὸ πρωτοτόκου Φαραώ: the indeclinable name is the genitive of the substantival adjective, \"firstborn of Pharao\"."
 - word: "exod.11.8#21"
   helper: ""
   why: "οὗ: helper \"\", as the verse was reviewed when pinned."
@@ -2157,21 +1998,6 @@
 - word: "exod.12.24#6"
   after: "[thing]"
   why: "νόμιμον σεαυτῷ: the substantival neuter, as 27:21."
-- verse: "exod.12.26"
-  why: "λέγωσιν πρὸς ὑμᾶς υἱοὶ ὑμῶν: ὑμῶν is the sons' possessive, \"your sons\"; the rules moved \"sons\" and left \"your\" after \"to you\". Τίς ἡ λατρία αὕτη: a verbless question, \"What [is] this service?\" (τίς of a thing)."
-  literal:
-    - ["and", 1]
-    - ["he/she/it will be", 2]
-    - ["if", [3, if]]
-    - ["your", 8]
-    - ["sons", 7]
-    - ["say", 4]
-    - ["to", [5, to]]
-    - ["you,", 6]
-    - ["What", 9]
-    - ["[is]"]
-    - ["this", 12]
-    - ["service?", [10, absorbed], [11, service, "λατρεία"]]
 - verse: "exod.12.27"
   why: "Θυσία τὸ πάσχα τοῦτο Κυρίῳ: a verbless clause with the predicate first, \"This pascha [is] sacrifice to [the] Lord\"; the rules gave \"Sacrifice the pascha this\", which reads as a command to sacrifice. Rule fault: τοῦτο after article + indeclinable noun is not moved before it, and a verbless clause opening with an anarthrous noun is not given its copula."
   literal:
@@ -2385,43 +2211,9 @@
     - ["for wine", 16]
     - ["I", 17]
     - ["hear.", 18]
-- verse: "exod.32.27"
-  why: "Τάδε λέγει Κύριος ὁ θεὸς Ἰσραήλ: \"of Israel\" with θεός, as Exodus 5:1 (\"These the Lord God of Israel says\"); here the rules took Ἰσραήλ as a vocative opening speech, because the outer λέγει αὐτοῖς supplied an addressee (Rule fault: the addressee of an outer verb of saying counts for the inner one). τὸν ἀδελφὸν αὐτοῦ, τὸν ἔγγιστα αὐτοῦ: each man's own, the open \"his/its\", \"him/it\" (the nearest noun gave \"its\"); ἔγγιστα is the superlative, \"nearest\", and the article with it takes \"[one]\"."
-  literal:
-    - ["And", 1]
-    - ["he/she/it says", 2]
-    - ["to them,", 3]
-    - ["These", 4]
-    - ["the lord God", 6, 7, 8]
-    - ["of Israel", 9]
-    - ["says,", 5]
-    - ["Put", 10]
-    - ["each", 11]
-    - ["the sword", 12, 14]
-    - ["of himself", 13]
-    - ["upon", 15]
-    - ["the thigh,", 16, 17]
-    - ["and", 18]
-    - ["go through", [19, go-through, "διέρχομαι"]]
-    - ["and", 20]
-    - ["bend back", [21, bend-back, "ἀνακάμπτω"]]
-    - ["from", 22]
-    - ["gate", 23]
-    - ["upon", 24]
-    - ["gate", 25]
-    - ["through", 26]
-    - ["the encampment,", 27, 28]
-    - ["and", 29]
-    - ["kill", [30, kill, "ἀποκτείνω"]]
-    - ["each", 31]
-    - ["his/its", 34]
-    - ["brother", [32, absorbed], 33]
-    - ["and", 35]
-    - ["each", 36]
-    - ["the", 37]
-    - ["nearest", [38, near, "ἐγγύς"]]
-    - ["[one]"]
-    - ["of him/it.", 39]
+- word: "exod.32.27#38"
+  english: "nearest"
+  why: "τὸν ἔγγιστα αὐτοῦ: ἔγγιστα is the superlative, \"the nearest [one]\"; the adverb's gloss gave \"near\"."
 - verse: "exod.33.3"
   why: "διὰ τὸ λαὸν σκληροτράχηλόν σε εἶναι: the article goes with the infinitive, its subject σε and its predicate λαὸν σκληροτράχηλον between (\"because of your being stiff-necked people\", the possessive gerund); the rules joined τό to λαόν (an article-agreement error) and gave \"the stiff-necked people you to be\". Rule fault: an articular infinitive with a predicate noun and subject between article and infinitive."
   literal:
@@ -2757,12 +2549,6 @@
 - word: "exod.37.4-5#6"
   english: "it"
   why: "αὐτήν: the ark, as 37:2."
-- word: "exod.37.13#10"
-  tag: "T-GSN"
-  why: "τοῦ ἑνός: neuter with τοῦ κλίτους, as 26:28."
-- word: "exod.37.13#17"
-  tag: "T-GSN"
-  why: "τοῦ δευτέρου: neuter with τοῦ κλίτους, as 25:19."
 - word: "exod.37.13#22"
   english: "with the"
   why: "ὥστε αἴρειν τοῖς διωστῆρσιν: the dative is the instrument, \"to lift with the poles\" (as 8:5); \"lift to the poles\" misleads."
@@ -2783,29 +2569,12 @@
 - word: "exod.34.1#36"
   english: "which"
   why: "αἷς συνέτριψας: the relative attracted into the dative of its antecedent; it is the object, \"which you crushed\", not \"on which\"."
-- verse: "exod.34.3"
-  why: "τὰ πρόβατα καὶ αἱ βόες μὴ νεμέσθωσαν: the third person imperative's subject is both members joined by καί; the split put \"let not\" between them (\"and the sheep and let not the oxen graze\"), as at 19:24. Rule fault: the imperative split does not take a subject of members joined by καί as a whole. μηδείς is \"no one\" (sense no-one); πλησίον with the genitive is \"near\" (sense near), with no \"of\"."
-  literal:
-    - ["And", 1]
-    - ["let", [3, go-up, "ἀναβαίνω"]]
-    - ["no one", [2, no-one]]
-    - ["go up", {cont: 3}]
-    - ["with", 4]
-    - ["you", 5]
-    - ["nor", 6]
-    - ["let him/her/it appear", [7, appear, "ὁράω"]]
-    - ["in", 8]
-    - ["all", 9]
-    - ["the mountain;", 10, 11]
-    - ["and", 12]
-    - ["let not", 18, [19, graze, "νέμω"]]
-    - ["the sheep", 13, 14]
-    - ["and", 15]
-    - ["the oxen", 16, [17, ox, "βοῦς"]]
-    - ["graze", {cont: 19}]
-    - ["near", [20, near]]
-    - ["that", 23]
-    - ["mountain.", [21, absorbed], 22]
+- word: "exod.34.3#20"
+  sense: near
+  why: "πλησίον τοῦ ὄρους: πλησίον with the genitive is \"near\" (sense near), not the noun \"neighbor\"."
+- word: "exod.34.3#21"
+  helper: ""
+  why: "πλησίον τοῦ ὄρους ἐκείνου: \"near that mountain\", with no \"of\"."
 - word: "exod.34.4#7"
   sense: also
   why: "καθάπερ καὶ αἱ πρῶται: adverbial \"also\", as 34:1."
