@@ -48,9 +48,12 @@ notes cite beads from the project's first home, jamesaorson/ursinia
 5a. **No Enoch.** Swete prints Greek fragments of 1 Enoch at the end of his
     third volume. The owner does not want them: do not transcribe or list
     them. (Book number 59 is therefore unused.)
-6. **Daniel:** the Old Greek is the authoritative text. Theodotion is shown
-   for comparison only (role `comparison` in `books.tsv`). Same for Susanna,
-   Bel, and the second Tobit text.
+6. **Daniel:** the Old Greek is the text of Daniel, Susanna and Bel, with
+   no comparison text (owner, 2026-12-02, #221: "Screw Theodotion. We don't
+   want that at all."). Theodotion's Daniel, Susanna and Bel are not
+   transcribed, rendered or shown, and their transcription was deleted. The
+   second Tobit text (Sinaiticus) stays, for comparison only (role
+   `comparison` in `books.tsv`).
 7. **Verse numbering:** common numbering: the numbers Swete prints in
    parentheses in the margin where his own differ, converted to the English
    chapter division by `data/sources/swete/versification.tsv` where Hebrew and
@@ -71,7 +74,7 @@ notes cite beads from the project's first home, jamesaorson/ursinia
    Swete's letter (`A:1`) as the LXX number and the Vulgate number he prints
    (11:2) as the English; for D that is 15:4-19, not the KJV's 15:1-16
    (owner, 2026-12-01). **Daniel 3 keeps Swete's numbers**: 3:24-90 (no
-   English), then 3:91-97 (English 3:24-30); same for Theodotion.
+   English), then 3:91-97 (English 3:24-30).
 8. **Proper names: from the Greek** (owner, 2026-12-01; replaces the earlier
    ruling for traditional English forms such as Joshua, Isaiah, Moses, Eve).
    A name is rendered from its Greek form in Swete, not from the form English
@@ -243,7 +246,10 @@ notes cite beads from the project's first home, jamesaorson/ursinia
     - Latin translations (the Vulgate or any other);
     - existing Bible translations;
     - an agent's or anyone's memory of how another translation renders a
-      verse.
+      verse;
+    - the Three (Aquila, Symmachus, Theodotion), Greek versions made from a
+      Hebrew text: never consulted, cited or shown, nor their readings (the
+      α′ σ′ θ′ and οἱ γ′ notes in an apparatus) (owner, 2026-12-02, #221).
 
     The only inputs are Swete's Greek as we transcribed it and our own Greek
     lexicon and grammar data. Harmonizing the GSB with the Hebrew or with
@@ -254,7 +260,8 @@ notes cite beads from the project's first home, jamesaorson/ursinia
     `make gsb/lint` fails on reasoning text (concordance `why`s, translation
     notes, literal override and phrase `why`s) that appeals to the Hebrew,
     MT, Aramaic, the Vulgate, Old Latin (Vetus Latina, Itala), KJV, NETS,
-    Brenton, ESV, NASB, NRSV, "English Bibles" and the like. A why may cite
+    Brenton, ESV, NASB, NRSV, "English Bibles", Aquila, Symmachus,
+    Theodotion, their sigla and the like. A why may cite
     the Latin etymology of an English gloss ("senate", from Latin *senex*),
     because that is not a Latin translation (owner, 2026-12-02, #177); the
     lint does not flag bare "Latin". The appeals already in the data when the rule was

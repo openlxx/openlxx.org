@@ -28,7 +28,6 @@ describe("the plain-text English, /data/gsb.txt", () => {
       /^Esther 1:1a\tOf year second[^\t]*\tEsther 11:2$/
     );
     expect(lines.some((l) => l.startsWith("3 Kingdoms 2:35a\t"))).toBe(true);
-    expect(lines.some((l) => l.startsWith("Daniel Theodotion 1:1\t"))).toBe(true);
     expect(lines.at(-1)).toBe("");
     for (const l of lines.slice(1, -1))
       expect(l).toMatch(/^[^\t()]+ [0-9]+:[0-9a-z,-]+\t[^\t]+\t([^\t()]+ [0-9]+:[0-9a-z,-]+)?$/);
@@ -51,7 +50,7 @@ describe("the plain-text English, /data/gsb.txt", () => {
   });
 
   it("names books without parentheses", () => {
-    expect(plainBook("Daniel (Theodotion)")).toBe("Daniel Theodotion");
+    expect(plainBook("Tobit (Sinaiticus)")).toBe("Tobit Sinaiticus");
     expect(plainBook("2 Esdras (Ezra-Nehemiah)")).toBe("2 Esdras Ezra-Nehemiah");
     expect(plainBook("Song of Songs")).toBe("Song of Songs");
   });

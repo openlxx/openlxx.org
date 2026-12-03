@@ -84,7 +84,7 @@ Set GSB_SWETE_CACHE to put the cache elsewhere.
 Examples:
   ${FETCH} doctor          Check every prerequisite and print fixes
   ${FETCH} 1 39 40 41      Genesis printed pages 7-9
-  ${FETCH} 3 522 523       Daniel 1 (Old Greek p. 498, Theodotion p. 499)
+  ${FETCH} 3 522 524       Daniel 1 (Old Greek pp. 498, 500)
 `;
 }
 

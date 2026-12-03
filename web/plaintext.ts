@@ -31,7 +31,7 @@ export interface PlainRow {
   english: string;
 }
 
-/** A book's name with no parentheses, which a mirror's link anchors cannot hold: "Daniel Theodotion". */
+/** A book's name with no parentheses, which a mirror's link anchors cannot hold: "2 Esdras Ezra-Nehemiah". */
 export const plainBook = (english: string) => english.replace(/ \((.+)\)$/, " $1");
 
 /** The file's text from rows in printed order. */

@@ -271,7 +271,6 @@ const genVerses: TableVerse[] = [
   "50-lam",
   "52-ezek",
   "55-dan",
-  "56-dan-th",
 ].flatMap((b) => readGreekTable(`data/greek/${b}.tsv`));
 const verseMap = new Map<string, WordRow[]>();
 for (const [r, ws] of genVerses) if (!verseMap.has(r)) verseMap.set(r, ws);
@@ -655,7 +654,7 @@ has("1chr.27.16", "Eliezer governing the [one] of Zechrei");
 // its helper.
 has("3kgdms.8.53", "in hand of your bondman Moyses");
 // A gentilic keeps its article; a name after ἐγώ is its apposition.
-has("dan-th.5.31", "Dareios the Medos");
+has("2kgdms.11.24", "your bondman Oureias the Chettaios died");
 has("dan.10.7", "I Daniel saw");
 // Round 3 (#72-#83): capitals, speech and phrases.
 // A capital divine title, and a capital genitive after its noun, is no speech.
@@ -799,7 +798,6 @@ has("jer.35.14", "Sons of Ionadab son of Rhechab stood utterance, which he/she/i
 has("lam.2.17", "which he/she/it pondered");
 lacks("isa.41.22", "which it will befall");
 has("jer.10.25", "which did not call upon your name");
-has("dan-th.2.10", "who will be able to make known the utterance of the king");
 has("ezek.30.18", "cloud will cover this");
 lacks("isa.33.8", "is lifted these");
 // R5.8: a nominative after a second person imperative is addressed, set off
@@ -824,7 +822,7 @@ lacks("ezek.42.13", "the holy of the holy will eat");
 has("amos.7.4", "[the] lord called the justice in fire");
 has("ezek.14.1", "And men of Israel came to me out of the elders");
 has("3kgdms.20.35", "the human did not want to strike him");
-has("dan-th.10.17", "strength will not stand in me");
+has("dan.10.8", "strength was not forsaken in me");
 has("ps.76.19", "the earth was shaken and atremble came to be");
 lacks("3kgdms.3.12", "as you it has");
 // R5.5: a last member with its own verb is that verb's subject.
@@ -835,7 +833,6 @@ has("2chr.10.3", "Ieroboam came and all the assembly came");
 // R5.2: what the subject keeps: an article with a genitive or adjective,
 // πᾶς after its noun, its moved possessive past a prepositional phrase, a
 // genitive after a passive of hearing; a title participle takes no phrase.
-has("dan-th.5.30", "Baltasar the king the [one] of Chaldaioi was slain");
 has("mic.4.8", "the beginning the first will go in");
 has("ps.66.4", "let peoples all acknowledge");
 has("isa.55.2", "your soul will indulge in good");
@@ -996,7 +993,7 @@ has("prov.22.16", "gives to rich");
 has("ezek.39.27", "my turning them back", "and my gathering them");
 has("2chr.16.7", "and your not relying upon");
 has("1kgdms.30.23", "and guarding us");
-has("dan-th.2.30", "on account of making known the interpretation");
+has("amos.1.6", "on account of their capturing captivity");
 has("1chr.29.19", "and to bring upon end the furnishing");
 has("ezek.46.8", "in the [one] heading's entering");
 has("2chr.36.5c", "of his withdrawing");
@@ -1007,7 +1004,7 @@ has("3kgdms.8.29", "your eyes' being opened into");
 has("ezek.29.9", "in place of your saying");
 has("ezek.20.12", "of their knowing");
 has("jer.2.7", "of your eating");
-has("dan-th.10.12", "your heart to comprehend");
+has("eccl.1.13", "I gave my heart to seek out");
 
 // Round 8 regressions, fixed in round 9
 has("deut.13.5", "to lead you astray");

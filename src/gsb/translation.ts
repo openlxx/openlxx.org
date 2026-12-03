@@ -532,7 +532,8 @@ export const readAvoid = (path: string): readonly AvoidEntry[] => readData("read
 //
 // Reasoning text (a concordance why, a translation note or untranslated why,
 // a literal override's or phrase's why) may not appeal to the Hebrew, a
-// Latin translation or another translation. Bare "Latin" is not flagged: an
+// Latin translation or another translation, nor cite the Three (Aquila,
+// Symmachus, Theodotion) or their sigla α′ σ′ θ′ οἱ γ′ (#221). Bare "Latin" is not flagged: an
 // English gloss's Latin etymology ("senate", from senex) is not a Latin
 // translation (owner, 2026-12-02, #177). The hits found when the rule was made are
 // listed in data/greek-only-baseline.tsv (#177 works them off); any
@@ -546,7 +547,7 @@ export interface Reasoning {
 
 // Case-sensitive and whole-word, so "Hebrews" (the book) and "mt" pass.
 const OTHER_SOURCE =
-  /(?<![\p{L}\p{N}])(?:Hebrew|Heb\.|Hebraisms?|Masoretic|MT|Aramaic|Targums?|Peshitta|Vulgate|Old Latin|Vetus Latina|Itala|KJV|AV|NKJV|RSV|NRSV|ESV|NASB|NIV|NETS|NAB|NJB|JPS|Brenton|Douay|English Bibles?)(?![\p{L}\p{N}])/gu;
+  /(?<![\p{L}\p{N}])(?:Hebrew|Heb\.|Hebraisms?|Masoretic|MT|Aramaic|Targums?|Peshitta|Vulgate|Old Latin|Vetus Latina|Itala|KJV|AV|NKJV|RSV|NRSV|ESV|NASB|NIV|NETS|NAB|NJB|JPS|Brenton|Douay|English Bibles?|Aquila|Symmachus|Theodotion|(?:οἱ γ|[ασθ])[′ʹ'])(?![\p{L}\p{N}])/gu;
 
 /** The terms TEXT appeals to, sorted and each once. */
 export const otherSourceTerms = (text: string): string[] =>

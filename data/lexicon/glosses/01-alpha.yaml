@@ -245,7 +245,7 @@
   senses:
     - sense: habira
       gloss: ["habira"]
-      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase in Swete, indeclinable, after the city's name: καὶ ἐγὼ ἤμην ἐν Σουσὰν ἁβειρά (2 Esdras 11:1, Nehemiah 1:1); compare Theodotion's ἐν Σούσοις τῇ βάρει (Daniel 8:2), where the Old Greek has ἐν Σούσοις τῇ πόλει. The Greek here does not translate it, so the English transliterates it (ει as i). Not the name Ἀβειρά (1 Chronicles 7:6)."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase in Swete, indeclinable, after the city's name: καὶ ἐγὼ ἤμην ἐν Σουσὰν ἁβειρά (2 Esdras 11:1, Nehemiah 1:1). The Greek here does not translate it, so the English transliterates it (ει as i). Not the name Ἀβειρά (1 Chronicles 7:6)."
 
 - lemma: "Ἀβεισά"
   senses:
@@ -1093,12 +1093,6 @@
       gloss: ["waylay", "waylaid", "waylays", "waylaying"]
       why: "(LXX form supplied.) To catch as game, lie in wait for (Proverbs 5:22 παρανομίαι ἄνδρα ἀγρεύουσιν; 6:25 μηδὲ ἀγρευθῇς σοῖς ὀφθαλμοῖς; 6:26 γυνὴ δὲ ἀνδρῶν τιμίας ψυχὰς ἀγρεύει; Mark 12:13, to catch Jesus in a word). \"Waylay\" because θηρεύω has \"hunt\", θήρευμα \"catch\", παγιδεύω \"ensnare\" and παγίς \"trap\"."
 
-- lemma: "ἀγριαίνω"
-  senses:
-    - sense: infuriate
-      gloss: ["infuriate", "infuriated", "infuriates", "infuriating"]
-      why: "(LXX, supplied.) To make wild, savage (ἄγριος \"wild\"); passive, to grow savage, be infuriated: καὶ ἀγριανθήσεται βασιλεὺς τοῦ νότου (Daniel 11:11, Theodotion), the king of the south will be infuriated. \"Infuriate\" because παροργίζω has \"enrage\" and ἄγριος \"wild\"."
-
 - lemma: "ἀγριομυρίκη"
   senses:
     - sense: wild-tamarisk
@@ -1252,7 +1246,7 @@
   senses:
     - sense: struggle
       gloss: ["struggle", "struggled", "struggles", "struggling"]
-      why: "To contend as in a contest, strive, fight: περὶ τοῦ Δανιὴλ ἠγωνίσατο τοῦ ἐξελέσθαι αὐτόν (Daniel 6:14, Theodotion), the king striving to deliver Daniel; Luke 13:24; John 18:36; 1 Corinthians 9:25; Colossians 1:29; 4:12; 1 Timothy 6:12 ἀγωνίζου τὸν καλὸν ἀγῶνα. \"Struggle\" is shared with its noun ἀγών on purpose, as the Greek shares the root (\"struggle the good struggle\"), as εὔχομαι and εὐχή share \"vow\"."
+      why: "To contend as in a contest, strive, fight: Luke 13:24; John 18:36; 1 Corinthians 9:25; Colossians 1:29; 4:12; 1 Timothy 6:12 ἀγωνίζου τὸν καλὸν ἀγῶνα. \"Struggle\" is shared with its noun ἀγών on purpose, as the Greek shares the root (\"struggle the good struggle\"), as εὔχομαι and εὐχή share \"vow\"."
 
 - lemma: "Ἀδά"
   senses:
@@ -1461,12 +1455,6 @@
       person: true
       gloss: ["Adeinon"]
       why: "Greek Ἀδεινών (2 Kingdoms 23:8), transliterated by the #182 scheme: Adeinon."
-
-- lemma: "ἄδειπνος"
-  senses:
-    - sense: supperless
-      gloss: ["supperless"]
-      why: "(LXX, supplied.) Without supper, not having dined (ἀ- + δεῖπνον \"supper\", Mark 6:21; 1 Corinthians 11:20): ἐκοιμήθη ἄδειπνος (Daniel 6:18, Theodotion), the king lay down supperless after Daniel was shut in the pit."
 
 - lemma: "Ἀδελμάθ"
   senses:
@@ -4429,12 +4417,6 @@
       gloss: ["Hambakoum"]
       why: "Greek Ἁμβακούμ (Habakkuk 1:1), transliterated by the #182 scheme: Hambakoum."
 
-- lemma: "ἀμβλάκημα"
-  senses:
-    - sense: blunder
-      gloss: ["blunder", "blunders"]
-      why: "(LXX, supplied.) A fault, slip, error (ἀμπλακεῖν \"miss, err\"): πᾶσαν πρόφασιν καὶ παράπτωμα καὶ ἀμβλάκημα οὐχ εὗρον κατ’ αὐτοῦ (Daniel 6:4, Theodotion), the officials found no blunder against Daniel. \"Blunder\" because πλάνη has \"error\" and πλημμέλημα \"fault\"."
-
 - lemma: "ἀμβλύνω"
   senses:
     - sense: dull
@@ -4548,13 +4530,6 @@
     - sense: milking
       gloss: ["milking", "milkings"]
       why: "(LXX, supplied.) A milking, milk drawn (ἀμέλγω): μὴ ἴδοι ἄμελξιν νομάδων (Job 20:17)."
-
-- lemma: "Ἁμελσάδ"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Hamelsad"]
-      why: "Greek Ἁμελσάδ (Daniel 1:11), transliterated by the #182 scheme: Hamelsad."
 
 - lemma: "ἀμελῶς"
   senses:
@@ -6752,10 +6727,6 @@
       verb: ["do in return", "did in return", "done in return"]
       gloss: ["do in return", "did in return", "done in return", "does in return", "doing in return"]
       why: "(LXX, supplied.) To do back, do in return (ἀντί + ποιέω): ὡς ἐποίησεν αὐτῷ, ὡσαύτως ἀντιποιηθήσεται αὐτῷ, as he/she/it did to him, so it will be done in return to him (Leviticus 24:19)."
-    - sense: resist
-      dative: ""
-      gloss: ["resist", "resisted", "resists", "resisting"]
-      why: "(LXX sense, supplied.) The middle with a dative: to set oneself against, contend with: οὐκ ἔστιν ὃς ἀντιποιήσεται τῇ χειρὶ αὐτοῦ (Daniel 4:35, Theodotion), there is none who will resist his hand. \"Do in return\" would not read; \"resist\" because ἀνθίστημι has \"withstand\" and ἀντίκειμαι \"oppose\". Given by the form row ἀντιποιήσεται."
 
 - lemma: "ἀντιπολεμέω"
   senses:
@@ -7350,14 +7321,6 @@
       verb: ["set free", "set free", "set free"]
       gloss: ["set free", "sets free", "setting free"]
       why: "(LXX, supplied.) To set free, free a slave: of the betrothed slave woman, ὅτι οὐκ ἀπηλευθερώθη, \"because she was not set free\" (Leviticus 19:20). Kept apart from ἐλεύθερος \"free\"."
-
-- lemma: "ἀπενεόομαι"
-  senses:
-    - sense: be-dumbstruck
-      intransitive: true
-      verb: ["be dumbstruck", "was dumbstruck", "been dumbstruck"]
-      gloss: ["be dumbstruck", "was dumbstruck", "were dumbstruck", "is dumbstruck", "are dumbstruck", "been dumbstruck", "being dumbstruck"]
-      why: "(LXX, supplied.) To be struck speechless, stand dumbfounded (ἀπό + ἐνεός \"dumb\"), a passive deponent: Δανιήλ ... ἀπενεώθη ὡσεὶ ὥραν μίαν (Daniel 4:19, Theodotion), Daniel dumbstruck for about an hour at the king's dream. \"Be dumbstruck\" keeps ἐνεός \"dumb\"."
 
 - lemma: "ἀπέραντος"
   senses:
@@ -10628,13 +10591,6 @@
       gloss: ["Hasoube"]
       why: "Greek Ἁσουβέ (1 Chronicles 3:20), transliterated by the #182 scheme: Hasoube."
 
-- lemma: "Ἀσουήρος"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Asoueros"]
-      why: "Greek Ἀσουήρος (Daniel 9:1), transliterated by the #182 scheme: Asoueros."
-
 - lemma: "Ἁσούθ"
   senses:
     - sense: name
@@ -10770,7 +10726,7 @@
   senses:
     - sense: knuckle
       gloss: ["knuckle", "knuckles"]
-      why: "(LXX, supplied.) A joint, knucklebone, and of a hand its knuckles, finger joints: ἐθεώρει τοὺς ἀστραγάλους τῆς χειρὸς τῆς γραφούσης (Daniel 5:5, Theodotion; also 5:24), the king watching the knuckles of the writing hand."
+      why: "(LXX, supplied.) A joint, knucklebone, a joint of the limbs: of the flock the worthless shepherd devours, καὶ τὰ κρέα τῶν ἐκλεκτῶν καταφάγεται, καὶ τοὺς ἀστραγάλους αὐτῶν ἐκστρέψει (Zechariah 11:16), he will wrench their joints. \"Knuckle\" in its older sense, the joint of a limb."
 
 - lemma: "ἀστράπτω"
   senses:
@@ -10823,13 +10779,6 @@
     - sense: safe
       gloss: ["safe"]
       why: "Firm, safe, certain (ἀ- + σφάλλω \"trip\"): ὡς ἀσφαλεῖς ἐτίθει πηγὰς (Proverbs 8:28), as he was setting springs safe; Philippians 3:1 ὑμῖν δὲ ἀσφαλές; Hebrews 6:19. \"Safe\" keeps it apart from βέβαιος \"firm\" and ἀσφάλεια \"security\". (LXX form supplied.)"
-
-- lemma: "Ἀσφανέζ"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Asphanez"]
-      why: "Greek Ἀσφανέζ (Daniel 1:3), transliterated by the #182 scheme: Asphanez."
 
 - lemma: "Ἄσχαν"
   senses:

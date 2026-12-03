@@ -45,7 +45,7 @@ the pages glues text across it; npm run gsb:swete -- merge does not.
 
 Examples:
   ${VERSES} data/sources/swete/pages/gen | less
-  ${VERSES} data/sources/swete/pages/dan-th /tmp/dan-th.tsv
+  ${VERSES} data/sources/swete/pages/dan /tmp/dan.tsv
 `;
 }
 

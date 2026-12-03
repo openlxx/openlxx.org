@@ -119,7 +119,7 @@ export async function openVerseLinks(path: string): Promise<VerseLink> {
   const books = new Map((await db.all<BookRow[]>(BOOK_ROWS)).map((b) => [b.id, b]));
   await db.close();
   return (ref) => {
-    // A ref is book.chapter.verse, and a book id has no dot ('3kgdms', 'dan-th').
+    // A ref is book.chapter.verse, and a book id has no dot ('3kgdms', 'tob-s').
     const [id, chapter, verse] = ref.split(".");
     const book = books.get(id!);
     return book && chapter && verse

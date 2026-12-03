@@ -159,8 +159,8 @@ the GSB data fills them or where it is still blank.
 Book order, ids and canon flags. Columns: `nn` (file prefix), `id`, `english`,
 `greek`, `testament` (`OT`/`NT`), `deuterocanonical` (`yes` for books outside
 the 39-book Protestant OT; Greek additions inside Esther and Daniel stay in
-those books), `role` (`main`; `comparison` for Theodotion's Susanna, Daniel and
-Bel and Sinaiticus Tobit, which follow their main text), `source`, `notes`,
+those books), `role` (`main`; `comparison` for Sinaiticus Tobit, which follows its
+main text; Theodotion's Daniel, Susanna and Bel are left out, #221), `source`, `notes`,
 `chapters` (the book's chapter total, filled once verified; the site labels an
 Old Testament book "partially transcribed" while it has fewer chapters than
 this, or always when it is blank).
