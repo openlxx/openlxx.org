@@ -305,7 +305,7 @@ describe("gsb-db on data/", () => {
        LEFT JOIN pronunciations p ON p.spelling = k.spelling
        WHERE w.flags LIKE '%"caps"%' ORDER BY w.ref`
     );
-    expect(rows.length).toBe(21);
+    expect(rows.length).toBe(5); // the openings left after #165 restored ΚΑΙ and ΤΟ
     expect(rows.filter(([, , audio]) => !existsSync(join(repo, "data/audio/word", audio)))).toEqual(
       []
     );

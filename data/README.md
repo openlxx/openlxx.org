@@ -232,7 +232,11 @@ Every difference is listed in `reports/nt-variants.tsv` for footnoting.
 `sources/swete/NN-<id>.tsv` is read verse by verse, tokenized on whitespace,
 and punctuation split off. Capitals are restored only when the
 accent-stripped form has exactly one accented spelling (ignoring case and
-grave/acute) across the transcribed LXX, Nestle 1904 and RP. Lemmas and
+grave/acute) across the transcribed LXX, Nestle 1904 and RP. A spelling
+with no accent at all that is not a proclitic (ὁ, ἐν, οὐ ...) does not count
+against its accented form: the few `και` and `το` Swete misprints without
+an accent (kept as printed, #165) do not stop `ΚΑΙ` and `ΤΟ` being restored.
+Lemmas and
 Strong's numbers come only from a form table built from Nestle 1904 (and TR
 forms through their Strong's numbers): exact accented form first, then
 accent-stripped form when it maps to exactly one lemma (`lemma?`). The rest
