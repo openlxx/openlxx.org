@@ -118,7 +118,7 @@
   literal:
     - ["Let them reside", [1, reside, "κατοικέω"]]
     - ["in", 2]
-    - ["earth", 3]
+    - ["land", [3, land]]
     - ["of Gesem;", [4, name, "Γέσεμ"]]
     - ["but", 6]
     - ["if", 5]
@@ -165,7 +165,7 @@
     - ["to", [50, to]]
     - ["you;", 51]
     - ["behold", [52, behold]]
-    - ["the earth", 53, 54]
+    - ["the land", 53, [54, land]]
     - ["of Aigyptos", 55]
     - ["in front of", 56]
     - ["you", 57]
@@ -541,21 +541,21 @@
     - ["Ioseph", 3]
     - ["acquired", 2]
     - ["all", 4]
-    - ["the earth", 5, 6]
+    - ["the land", 5, [6, land]]
     - ["of the Aigyptioi", 7, 8]
     - ["to Pharao;", [9, unrendered], 10]
     - ["for", 12]
     - ["the Aigyptioi", 13, 14]
     - ["sold", [11, sell]]
     - ["their", 17]
-    - ["earth", [15, absorbed], 16]
+    - ["land", [15, absorbed], [16, land]]
     - ["to Pharao,", [18, unrendered], 19]
     - ["for", 21]
     - ["the famine", 23, 24]
     - ["prevailed", [20, prevail, "ἐπικρατέω"]]
     - ["over them;", 22]
     - ["and", 25]
-    - ["the earth", 27, 28]
+    - ["the land", 27, [28, land]]
     - ["came to be", 26]
     - ["Pharao's,", 29]
 
@@ -579,7 +579,7 @@
   status: draft
   literal:
     - ["apart from", 1]
-    - ["the earth", 2, 3]
+    - ["the land", 2, [3, land]]
     - ["of the priests", 4, 5]
     - ["only;", [6, only]]
     - ["Ioseph", 10]
@@ -603,7 +603,7 @@
     - ["this", 28]
     - ["they did not sell", 29, [30, sell]]
     - ["their", 33]
-    - ["earth.", [31, absorbed], 32]
+    - ["land.", [31, absorbed], [32, land]]
 
 - verse: 23
   status: draft

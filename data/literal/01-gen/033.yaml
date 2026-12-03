@@ -375,7 +375,7 @@
     - ["Iakob", 2]
     - ["departs", [3, depart, "ἀπαίρω"]]
     - ["into", 4]
-    - ["Tents;", [5, name]]
+    - ["Tents;", 5]
     - ["and", 6]
     - ["he/she/it made", 7]
     - ["to him", 8]
@@ -392,7 +392,7 @@
     - ["the name", 20, 21]
     - ["of that", 24]
     - ["place", [22, absorbed], 23]
-    - ["Tents.", [25, name, "σκηνή"]]
+    - ["Tents.", [25, tent, "σκηνή"]]
 
 - verse: 18
   status: draft

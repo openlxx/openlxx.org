@@ -224,8 +224,9 @@
     - ["saying,", 22]
     - ["Out of", 23]
     - ["the water", 24, 25]
+    - ["I took", [27, take-up, "ἀναιρέω"]]
     - ["him", 26]
-    - ["I took up.", [27, take-up, "ἀναιρέω"]]
+    - ["up.", {cont: 27}]
 
 - verse: 11
   status: draft
