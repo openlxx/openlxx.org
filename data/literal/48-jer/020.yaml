@@ -200,7 +200,7 @@
 - verse: 8
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["to bitter", [2, bitter, "πικρός"]]
     - ["my", 4]
     - ["word", 3]
@@ -209,7 +209,7 @@
     - ["and", 7]
     - ["misery", [8, misery, "ταλαιπωρία"]]
     - ["I will call upon,", [9, call-upon, "ἐπικαλέω"]]
-    - ["that", 10]
+    - ["because", [10, because]]
     - ["word", 12]
     - ["of [the] lord", 13]
     - ["came to be", 11]
@@ -255,7 +255,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["I heard", 2]
     - ["blame", [3, blame, "ψόγος"]]
     - ["of many", 4]
@@ -305,7 +305,7 @@
     - ["they were not able;", 14, 15]
     - ["they were ashamed", [16, ashamed, "αἰσχύνω"]]
     - ["exceedingly,", 17]
-    - ["that", 18]
+    - ["because", [18, because]]
     - ["they did not perceive", 19, [20, perceive, "νοέω"]]
     - ["their", 22]
     - ["dishonors,", 21]
@@ -345,7 +345,7 @@
     - ["to the lord,", 2, 3]
     - ["laud", [4, laud, "αἰνέω"]]
     - ["to him,", 5]
-    - ["that", 6]
+    - ["because", [6, because]]
     - ["he/she/it took out", 7]
     - ["soul", 8]
     - ["of needy", [9, needy, "πένης"]]
@@ -416,7 +416,7 @@
 - verse: 17
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["he/she/it did not kill", 2, 3]
     - ["me", 4]
     - ["in", 5]

@@ -42,7 +42,7 @@
 - verse: 2
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["they took", [2, take, "λαμβάνω"]]
     - ["from", 3]
     - ["their", 5]
@@ -407,13 +407,13 @@
     - ["your", 16]
     - ["great", [17, attributive], 18]
     - ["trespass;", [15, trespass, "πλημμέλεια"]]
-    - ["that", 19]
+    - ["because", [19, because]]
     - ["[there]"]
     - ["is not", 20, 21]
     - ["as", 22]
     - ["our", 25]
     - ["God,", [23, absorbed], 24]
-    - ["that", 26]
+    - ["because", [26, because]]
     - ["you lightened", [27, lighten, "κουφίζω"]]
     - ["our", 28]
     - ["lawlessnesses", [29, absorbed], 30]
@@ -425,7 +425,7 @@
 - verse: 14
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["we turned again", [2, turn-again, "ἐπιστρέφω"]]
     - ["to break up", [3, break-up, "διασκεδάζω"]]
     - ["your", 5]
@@ -453,7 +453,7 @@
     - ["righteous", 5]
     - ["[are]"]
     - ["you,", 6]
-    - ["that", 7]
+    - ["because", [7, because]]
     - ["we were left", [8, leave, "καταλείπω"]]
     - ["being rescued", [9, rescue, "διασῴζω"]]
     - ["as", 10]
@@ -464,7 +464,7 @@
     - ["in", 16]
     - ["our", 18]
     - ["trespasses,", [17, trespass, "πλημμέλεια"]]
-    - ["that", 19]
+    - ["because", [19, because]]
     - ["it is not", 20, 21]
     - ["to stand", 22]
     - ["in sight of", 23]

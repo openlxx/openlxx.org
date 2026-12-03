@@ -263,7 +263,7 @@
     - ["of the lion,", 12, 13]
     - ["melting", [14, melt, "τήκω"]]
     - ["she/it will melt;", [15, melt, "τήκω"]]
-    - ["that", 16]
+    - ["because", [16, because]]
     - ["all", 18]
     - ["Israel", 19]
     - ["knows", 17]
@@ -281,7 +281,7 @@
 - verse: 11
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["so", 2]
     - ["I", 4]
     - ["advising", [3, advise, "συμβουλεύω"]]
@@ -611,7 +611,7 @@
     - ["go across", [25, go-across, "διαβαίνω"]]
     - ["quickly", [26, quickly, "ταχύς"]]
     - ["the water,", 27, 28]
-    - ["that", 29]
+    - ["because", [29, because]]
     - ["so", 30]
     - ["Acheitophel", [34, name, "Ἀχειτόφελ"]]
     - ["planned", 31]
@@ -822,7 +822,7 @@
     - ["with", [17, attributive], 18]
     - ["him/it", 19]
     - ["to eat,", 20]
-    - ["that", 21]
+    - ["because", [21, because]]
     - ["he/she/it said,", 22]
     - ["The people", 23, 24]
     - ["[is]"]

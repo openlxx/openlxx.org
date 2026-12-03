@@ -7,27 +7,18 @@
 - word: "1chr.5.1#4"
   tag: "N-GSM"
   why: "υἱοὶ Ῥουβὴν πρωτοτόκου Ἰσραήλ: πρωτοτόκου is Reuben's apposition, \"firstborn of Israel\"; read as an adjective it moved before the name, \"of firstborn Israel\", making Israel the firstborn."
-- word: "1chr.5.1#6"
-  sense: because
-  why: "ὅτι gives the reason the sons are counted from Reuben: \"because this [was] the firstborn\"."
 - word: "1chr.5.1#7"
   after: "[was]"
   why: "ὅτι οὗτος ὁ πρωτότοκος is verbless: \"because this the firstborn\" does not read."
 - word: "1chr.5.3#3"
   tag: "N-GSM"
   why: "As 1chr.5.1#4: \"Reuben firstborn of Israel\", not \"of firstborn Israel\"."
-- word: "1chr.5.2#1"
-  sense: because
-  why: "ὅτι continues the reason of 5:1: \"because Judah [was] mighty\"."
 - word: "1chr.5.2#2"
   after: "[was]"
   why: "ὅτι Ἰούδας δυνατὸς ἰσχύι is verbless."
 - word: "1chr.5.7#16"
   tag: "N-NSM"
   why: "ὁ ἄρχων Ἰωήλ: Joel is the ruler, in apposition; the rule read the genitive after a noun, \"the ruler of Joel\" (as num.3.32#9; rule fault ursinia-vff.66 (1))."
-- word: "1chr.5.9#13"
-  sense: because
-  why: "ὅτι gives the reason they spread east: their many livestock."
 - word: "1chr.5.9#15"
   after: "[were]"
   why: "ὅτι κτήνη αὐτῷ πολλά is verbless: \"because livestock [were] to him many\"."
@@ -40,12 +31,6 @@
 - word: "1chr.5.20#31"
   english: "him/it"
   why: "ἤλπισαν ἐπ’ αὐτόν: the nearest masculine noun is πολέμῳ, which gave \"it\" (the war); αὐτόν follows θεόν; open form."
-- word: "1chr.5.22#1"
-  sense: because
-  why: "ὅτι gives the reason of the great plunder."
-- word: "1chr.5.22#5"
-  sense: because
-  why: "ὅτι παρὰ τοῦ θεοῦ ὁ πόλεμος gives the reason."
 - word: "1chr.5.22#8"
   after: "[was]"
   why: "ὅτι παρὰ τοῦ θεοῦ ὁ πόλεμος is verbless: \"because from God [was] the war\"."
@@ -105,9 +90,6 @@
 - word: "1chr.6.47#4"
   english: "son"
   why: "υἱοῦ Μοολεὶ Μοσεὶ υἱοῦ Μερραρεί: \"Mushi of son of Merari\" made another man; the chain is \"son\"."
-- word: "1chr.6.54#22"
-  sense: because
-  why: "ὅτι αὐτοῖς ἐγένετο ὁ κλῆρος gives the reason: the lot fell to them."
 - word: "1chr.6.70#4"
   tag: "A-GPM"
   why: "ἀπὸ τῶν ἡμίσους: Swete's plural article with ἡμίσους (compare οἱ ἡμίσεις, 5:23); read with the article as plural, \"from the halves\". Possibly a misprint for τοῦ: check the scan."
@@ -117,9 +99,6 @@
 - word: "1chr.7.3#8"
   sense: izrahiah
   why: "As 1chr.7.3#4."
-- word: "1chr.7.4#19"
-  sense: because
-  why: "ὅτι ἐπλήθυναν γυναῖκας gives the reason of their number."
 - word: "1chr.7.7#15"
   tag: "A-GPM"
   why: "οἴκων πατρικῶν: the adjective agrees with masculine οἴκων; read feminine it was left as a separate genitive, \"of houses of paternal\"."
@@ -170,18 +149,12 @@
 - word: "1chr.21.2#5"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Δαυείδ: the name in apposition, not \"the king of David\" (rule fault ursinia-vff.66 (1); as 2kgdms.13.37#19)."
-- word: "1chr.21.6#12"
-  sense: because
-  why: "ὅτι gives the reason Levi and Benjamin were not counted."
 - word: "1chr.21.6#13"
   sense: overmaster
   why: "κατίσχυσεν λόγος τοῦ βασιλέως τὸν Ἰωάβ: with an accusative, the king's word got the better of Joab; \"grew mighty Joab\" has no sense and \"made Joab strong\" says the opposite."
 - word: "1chr.21.7#2"
   after: "[was]"
   why: "καὶ πονηρὸν ἐναντίον τοῦ θεοῦ: a verbless clause; \"And evil in front of God concerning this matter\" does not read."
-- word: "1chr.21.8#22"
-  sense: because
-  why: "ὅτι ἐματαιώθην σφόδρα: the reason of the plea, \"because I was made futile\"."
 - word: "1chr.21.13#6"
   english: "Narrow [things]"
   after: "[are]"
@@ -201,12 +174,6 @@
 - word: "1chr.21.24#5"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Δαυείδ: apposition, not \"the king of David\" (as 1chr.21.2#5)."
-- word: "1chr.21.24#9"
-  sense: because
-  why: "Οὐχί, ὅτι ἀγοράζων ἀγοράζω: the reason for refusing the gift."
-- word: "1chr.21.24#15"
-  sense: because
-  why: "ὅτι οὐ μὴ λάβω: a second reason, parallel to 21.24#9."
 - word: "1chr.21.26#17"
   subject: "he/she/it"
   why: "καὶ ἐπήκουσεν αὐτῷ: after \"cried out to [the] Lord\" a joined verb read as David listening; the Greek leaves the subject unstated."
@@ -216,9 +183,6 @@
 - word: "1chr.21.29#16"
   after: "[were]"
   why: "σκηνὴ Κυρίου ... καὶ θυσιαστήριον ... ἐν Βαμώθ: a verbless clause; the tent and altar [were] at the high place."
-- word: "1chr.21.30#13"
-  sense: because
-  why: "ὅτι οὐ κατέσπευσεν: the reason David could not go."
 - verse: "1chr.21.12"
   why: "τρεῖς μῆνας φεύγειν σε: σε is the infinitive's subject (David flees), not its object; \"to flee you\" said the enemies flee David (a wrong actor), as the pin of 2kgdms.24.13. Rule fault ursinia-vff.63: accusative subject of an intransitive infinitive read as object."
   literal:
@@ -287,9 +251,6 @@
 - word: "1chr.22.3#14"
   tag: "N-APM"
   why: "τοὺς στροφεῖς: accusative with its article, an object of ἡτοίμασεν (check article-disagrees)."
-- word: "1chr.22.4#7"
-  sense: because
-  why: "ὅτι ἐφέροσαν: the reason of the cedar beyond number."
 - verse: "1chr.22.5"
   why: "εἶπεν Δαυείδ Σαλωμὼν ὁ υἱός μου ...: the speech opens at Σαλωμών; the rules took the name into the subject, \"David Solomon my son lad said tender\" (rule fault: speech not opened at a capital name after εἶπεν + name subject, ursinia-vff.63 Speech). Σαλωμὼν ... παιδάριον ἁπαλόν is verbless, \"[is]\" supplied; ἁπαλόν agrees with παιδάριον (nominative). ἑτοιμάσω is the future \"I will prepare\" (one spelling with the aorist subjunctive; no ἵνα/ἐάν). αὐτοῦ at the end is David's death, but the name gives no gender: open \"his/its\"."
   literal:
@@ -333,21 +294,12 @@
 - word: "1chr.22.7#4"
   tag: "N-DSM"
   why: "εἶπεν Δαυεὶδ Σαλωμών: the indeclinable name is the one spoken to, \"to Solomon\", not an object \"said Solomon\"."
-- word: "1chr.22.8#21"
-  sense: because
-  why: "ὅτι αἵματα πολλὰ ἐξέχεας: the reason David may not build."
-- word: "1chr.22.9#17"
-  sense: because
-  why: "ὅτι Σαλωμὼν ὄνομα αὐτῷ: the reason in the name (Solomon, peace)."
 - word: "1chr.22.9#19"
   before: "[is]"
   why: "Σαλωμὼν ὄνομα αὐτῷ is verbless: \"because Solomon [is] name to him\"."
 - word: "1chr.22.12#3"
   subject: ""
   why: "δῴη σοι σοφίαν ... Κύριος: the subject stands at the end; a pronoun would be a second subject (as 2kgdms.24.15#30)."
-- word: "1chr.22.14#29"
-  sense: because
-  why: "ὅτι εἰς πλῆθός ἐστιν: the reason the bronze and iron are not weighed."
 - word: "1chr.22.14#32"
   subject: "he/she/it"
   why: "ὅτι εἰς πλῆθός ἐστιν: \"that into multitude is\" has no subject; the Greek leaves it unstated: open."
@@ -382,18 +334,9 @@
 - word: "1chr.23.17#11"
   before: "[there]"
   why: "οὐκ ἦσαν υἱοὶ ἕτεροι: existential, \"[there] were not other sons\"."
-- word: "1chr.23.25#1"
-  sense: because
-  why: "ὅτι εἶπεν Δαυείδ: the reason the Levites no longer carry the tent (23:26)."
-- word: "1chr.23.27#1"
-  sense: because
-  why: "ὅτι continues the reason."
 - word: "1chr.23.27#6"
   english: "the"
   why: "τοῖς λόγοις Δαυεὶδ τοῖς ἐσχάτοις: the repeated article is attributive, \"the last\", not a dative \"to the last\"."
-- word: "1chr.23.28#1"
-  sense: because
-  why: "ὅτι ἔστησεν αὐτούς: the reason, their new duties under Aaron."
 - word: "1chr.23.32#4"
   sense: duty
   why: "φυλάξουσιν τὰς φυλακάς: duties kept, not custody (as num.3.7#4)."
@@ -427,27 +370,15 @@
 - word: "1chr.12.18#2"
   tag: "N-NSN"
   why: "πνεῦμα ἐνέδυσε τὸν Ἀμασαί: the spirit is the subject that clothed Amasai; read as accusative the verb got \"he/she/it\" and the spirit was left an object."
-- word: "1chr.12.18#27"
-  sense: because
-  why: "ὅτι ἐβοήθησέν σοι ὁ θεός σου gives the reason of the peace."
 - word: "1chr.12.19#11"
   sense: name
   why: "τοὺς ἀλλοφύλους: the Philistines, as the other forms of ἀλλόφυλος in Kingdoms and here (2kgdms.5.19#11)."
-- word: "1chr.12.19#20"
-  sense: because
-  why: "ὅτι ἐν βουλῇ ἐγένετο gives the reason they did not help."
 - word: "1chr.12.19#41"
   tag: "N-ASM"
   why: "τὸν κύριον αὐτοῦ Σαούλ: Saul is in apposition to κύριον, accusative; read as nominative he became the subject, \"Saul will turn to his lord\", a wrong actor (rule fault ursinia-vff.66 (1))."
-- word: "1chr.12.21#9"
-  sense: because
-  why: "ὅτι δυνατοὶ ἰσχύος πάντες gives the reason."
 - word: "1chr.12.21#12"
   after: "[were]"
   why: "ὅτι δυνατοὶ ἰσχύος πάντες is verbless."
-- word: "1chr.12.22#1"
-  sense: because
-  why: "ὅτι ἡμέραν ἐξ ἡμέρας ἤρχοντο: the reason, \"for day by day\"."
 - word: "1chr.12.23#2"
   after: "[are]"
   why: "Καὶ ταῦτα τὰ ὀνόματα: a verbless clause (as gen.25.13#2)."
@@ -460,24 +391,12 @@
 - word: "1chr.12.38#24"
   after: "[was]"
   why: "ὁ κατάλοιπος Ἰσραὴλ ψυχὴ μία: verbless."
-- word: "1chr.12.39#9"
-  sense: because
-  why: "ὅτι ἡτοίμασαν οἱ ἀδελφοὶ αὐτῶν gives the reason they ate there."
-- word: "1chr.12.40#38"
-  sense: because
-  why: "ὅτι εὐφροσύνη ἐν Ἰσραήλ gives the reason of the provisions."
 - word: "1chr.12.40#39"
   after: "[was]"
   why: "ὅτι εὐφροσύνη ἐν Ἰσραήλ is verbless."
 - word: "1chr.13.2#8"
   before: "[it is]"
   why: "Εἰ ἐφ’ ὑμῖν ἀγαθόν: a verbless protasis, \"If upon you good\" does not read."
-- word: "1chr.13.3#10"
-  sense: because
-  why: "ὅτι οὐκ ἐζήτησαν αὐτήν gives the reason to bring the ark."
-- word: "1chr.13.4#9"
-  sense: because
-  why: "ὅτι εὐθὴς ὁ λόγος gives the reason the assembly agreed."
 - word: "1chr.13.4#10"
   after: "[was]"
   why: "ὅτι εὐθὴς ὁ λόγος is verbless."
@@ -530,18 +449,12 @@
   tag: "PREP"
   sense: near
   why: "πλησίον τῶν ἀπίων: the preposition \"near\", not the noun \"neighbor\" (as 2kgdms.5.23#20)."
-- word: "1chr.14.15#20"
-  sense: because
-  why: "ὅτι ἐξῆλθεν ὁ θεός gives the reason to go out."
 - word: "1chr.15.1#4"
   tag: "N-APF"
   why: "ἐποίησεν αὐτῷ οἰκίας: the object, \"houses\", accusative plural, not the genitive singular \"of house\"."
 - word: "1chr.15.2#5"
   subject: "it"
   why: "Οὐκ ἔστιν ἆραι: impersonal, \"it is not [right] to lift\"; \"he/she/it is not to lift\" does not read."
-- word: "1chr.15.2#15"
-  sense: because
-  why: "ὅτι αὐτοὺς ἐξελέξατο Κύριος gives the reason."
 - word: "1chr.15.17#2"
   sense: set-up
   why: "ἔστησαν ... τὸν Αἱμάν: transitive, the Levites set up Heman (as deut.19.14#7)."
@@ -551,9 +464,6 @@
 - word: "1chr.15.19#4"
   sense: heman
   why: "As 1chr.15.17#6."
-- word: "1chr.15.22#9"
-  sense: because
-  why: "ὅτι συνετὸς ἦν gives the reason he led the songs."
 - word: "1chr.15.27#28"
   after: "[was]"
   why: "καὶ ἐπὶ Δαυεὶδ στολὴ βυσσίνη: verbless."
@@ -644,9 +554,6 @@
 - word: "1chr.24.2#21"
   tag: "N-GSM"
   why: "υἱοὶ Ἀαρών: \"sons of Aaron\"; the recipient rule of ἱερατεύω made it \"served as priest to Aaron\"."
-- word: "1chr.24.5#9"
-  sense: because
-  why: "ὅτι gives the reason for the division by lots."
 - word: "1chr.24.7#7"
   english: "to"
   why: "τῷ Ἰαρείμ: the dative \"to\", as every other course in 24:7-18; \"on\" came from the dative field of the nominative ordinal πρῶτος beside it (rule fault)."
@@ -696,15 +603,9 @@
   tag: "V-PMP-APN"
   sense: hold-to
   why: "ἐχόμενα τοῦ βασιλέως: the middle \"holding to\", next to the king (as 25:2 ἐχόμενοι), not \"being had\"; as judg.6.20#24."
-- word: "1chr.26.5#4"
-  sense: because
-  why: "ὅτι εὐλόγησεν αὐτὸν ὁ θεός: the reason for Obed-edom's many sons."
 - word: "1chr.26.6#16"
   english: "his/its"
   why: "τὸν οἶκον τὸν πατρικὸν αὐτοῦ: the father's house of a person, not \"its\" (the nearest noun is the house); the open form."
-- word: "1chr.26.6#17"
-  sense: because
-  why: "ὅτι δυνατοὶ ἦσαν: the reason."
 - word: "1chr.26.10#10"
   sense: rule
   why: "φυλάσσοντες τὴν ἀρχήν: keeping the headship, as the verse goes on, his father made him ἄρχοντα though he was not firstborn; not \"the beginning\"."
@@ -723,9 +624,6 @@
 - word: "1chr.27.18#3"
   tag: "N-NSM"
   why: "Ἐλιὰβ τῶν ἀδελφῶν Δαυείδ: Eliab is the head over Judah, \"Eliab of the brothers of David\", not the genitive \"to Judah of Eliab\"."
-- word: "1chr.27.23#12"
-  sense: because
-  why: "ὅτι Κύριος εἶπεν: the reason David did not number those under twenty."
 - word: "1chr.27.25#7"
   tag: "N-NSM"
   why: "ἐπὶ τῶν θησαυρῶν τοῦ βασιλέως Ἀσμώθ: Azmaveth is the one over the treasures (ὁ τοῦ Ὠδιήλ is nominative), not the king's owner \"of Azmaveth\"."
@@ -1080,9 +978,6 @@
   sense: land
   after: "[was]"
   why: "ἡ γῆ πλατεῖα ἐναντίον αὐτῶν: the land they found, verbless."
-- word: "1chr.4.40#17"
-  sense: because
-  why: "ὅτι gives the reason the land was quiet."
 - word: "1chr.4.40#21"
   after: "[were]"
   why: "ἐκ τῶν υἱῶν Χὰμ τῶν κατοικούντων: a verbless clause."
@@ -1093,9 +988,6 @@
   tag: "ADV"
   sense: formerly
   why: "ἐκεῖ ἔμπροσθεν: the adverb \"formerly\", no genitive follows."
-- word: "1chr.4.41#34"
-  sense: because
-  why: "ὅτι gives the reason they dwelt there."
 - word: "1chr.4.41#35"
   after: "[were]"
   why: "νομαὶ τοῖς κτήνεσιν αὐτῶν ἐκεῖ: a verbless clause."
@@ -1103,9 +995,6 @@
 - word: "1chr.28.1#37"
   english: "to him"
   why: "τοὺς ἐπὶ τῶν ὑπαρχόντων αὐτοῦ: the [things] belonging to him (the king), ὑπάρχω with the genitive of the owner; \"belonging of him\" does not read."
-- word: "1chr.28.3#16"
-  sense: because
-  why: "ὅτι ἄνθρωπος πολεμιστὴς εἶ σύ gives the reason David may not build."
 - word: "1chr.28.4#24"
   subject: "he/she/it"
   why: "ᾑρέτικεν τὸ βασίλειον: τὸ βασίλειον is the object; without a pronoun \"the kingship has preferred\" made it the chooser."
@@ -1119,21 +1008,12 @@
 - word: "1chr.28.4#45"
   sense: all
   why: "ἐπὶ τῷ παντὶ Ἰσραήλ: all Israel, as 1chr.9.1#2."
-- word: "1chr.28.5#7"
-  sense: because
-  why: "ὅτι πολλοὺς υἱοὺς ἔδωκέν μοι Κύριος gives the reason (the choice among many sons)."
-- word: "1chr.28.6#18"
-  sense: because
-  why: "ὅτι ᾑρέτικα ἐν αὐτῷ gives the reason Solomon will build."
 - word: "1chr.28.6#21"
   english: "him/it"
   why: "ᾑρέτικα ἐν αὐτῷ: the nearest masculine noun is οἶκον, which gave \"it\"; the one chosen to be son is open, him/it."
 - word: "1chr.28.8#19"
   sense: land
   why: "κληρονομήσητε τὴν γῆν τὴν ἀγαθήν: the good land to be inherited, as Deuteronomy."
-- word: "1chr.28.9#18"
-  sense: because
-  why: "ὅτι πάσας καρδίας ἐτάζει Κύριος gives the reason to serve with a whole heart."
 - word: "1chr.28.11#18"
   english: "zakcho"
   why: "τῶν ζακχώ: the transliteration stays undeclined; the plural article gave \"zakchos\", which the lint check rejects."
@@ -1165,9 +1045,6 @@
 - word: "1chr.28.19#8"
   tag: "N-DSM"
   why: "ἔδωκεν Δαυεὶδ Σαλωμών: Solomon is the recipient, dative, \"to Solomon\" (as 28:11 Σαλωμὼν τῷ υἱῷ αὐτοῦ)."
-- word: "1chr.28.20#17"
-  sense: because
-  why: "ὅτι Κύριος ὁ θεός μου μετὰ σοῦ gives the reason not to fear."
 - word: "1chr.28.20#22"
   before: "[is]"
   why: "Κύριος ὁ θεός μου μετὰ σοῦ is verbless: \"because the Lord my God [is] with you\"."
@@ -1190,18 +1067,12 @@
 - word: "1chr.29.8#2"
   english: "to whom"
   why: "οἷς εὑρέθη παρ’ αὐτοῖς λίθος: masculine, the people who had stones (παρ’ αὐτοῖς), persons: \"whom\" (rule 16a)."
-- word: "1chr.29.9#8"
-  sense: because
-  why: "ὅτι ἐν καρδίᾳ πλήρει προεθυμήθησαν gives the reason of the joy."
 - word: "1chr.29.10#5"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Δαυείδ: King David in apposition, not \"the king of David\", as 1chr.11.3#16."
 - word: "1chr.29.11#3"
   before: "[are]"
   why: "σύ, Κύριε, ἡ μεγαλωσύνη ...: a verbless clause, \"You, Lord, [are] the majesty\"."
-- word: "1chr.29.11#17"
-  sense: because
-  why: "ὅτι σὺ πάντων ... δεσπόζεις gives the reason."
 - word: "1chr.29.11#28"
   subject: ""
   why: "σὺ ... δεσπόζεις: σύ is the stated subject; the ending's pronoun doubled it, \"you ... you are master\"."
@@ -1211,9 +1082,6 @@
 - word: "1chr.29.12#15"
   sense: rule
   why: "ὁ ἄρχων πάσης ἀρχῆς: ruler of every rule (dominion), not \"beginning\"."
-- word: "1chr.29.15#1"
-  sense: because
-  why: "ὅτι πάροικοί ἐσμεν continues the reason of 29:14."
 - word: "1chr.29.15#14"
   after: "[are]"
   why: "ὡς σκιὰ αἱ ἡμέραι ἡμῶν is verbless."
@@ -1589,9 +1457,6 @@
     - ["the three", 32, 33]
     - ["mighty [ones]", 34]
     - ["made.", 31]
-- word: "1chr.7.21#18"
-  sense: because
-  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 # 1 Chronicles 16-19
 - word: "1chr.16.8#2"
   tag: "V-PMM-2P"
@@ -1611,33 +1476,18 @@
 - word: "1chr.16.17#2"
   english: "him/it"
   why: "ἔστησεν αὐτόν: the word/covenant of 16:15-16 (λόγον, ὅρκον, masculine); \"him\" from a person of the verse before is not the referent. Open form."
-- word: "1chr.16.25#1"
-  sense: because
-  why: "ὅτι in the psalm gives the reason for the praise (16:23 ᾄσατε τῷ κυρίῳ), as in 2 Kingdoms 7; \"That great\" reads as a fragment."
 - word: "1chr.16.25#2"
   after: "[is]"
   why: "ὅτι μέγας Κύριος is verbless: \"because great [is] [the] Lord\"."
-- word: "1chr.16.26#1"
-  sense: because
-  why: "As 1chr.16.25#1."
 - word: "1chr.16.26#6"
   after: "[are]"
   why: "πάντες οἱ θεοὶ τῶν ἐθνῶν εἴδωλα is verbless: \"all the gods of the nations [are] idols\"."
 - word: "1chr.16.27#12"
   english: "his/its"
   why: "ἐν τόπῳ αὐτοῦ: the one praised, as κατὰ πρόσωπον αὐτοῦ before it (\"his/its\"); \"its place\" from a thing nearest is not the referent."
-- word: "1chr.16.33#10"
-  sense: because
-  why: "ὅτι ἦλθεν κρῖναι τὴν γῆν gives the reason the trees rejoice."
-- word: "1chr.16.34#4"
-  sense: because
-  why: "ὅτι ἀγαθόν: the reason for the thanks."
 - word: "1chr.16.34#5"
   before: "[it is]"
   why: "ὅτι ἀγαθόν is verbless; the neuter adjective, \"because [it is] good\" (as gen.1.4 \"[it was]\")."
-- word: "1chr.16.34#6"
-  sense: because
-  why: "ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ: the second reason."
 - word: "1chr.16.34#9"
   after: "[is]"
   why: "εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ is verbless: \"into the age [is] his/its mercy\"."
@@ -1647,9 +1497,6 @@
 - word: "1chr.16.41#4"
   sense: heman
   why: "Αἱμάν beside Jeduthun: Heman the singer, not Hemam of Genesis 36 (as 1chr.6.33#14)."
-- word: "1chr.16.41#17"
-  sense: because
-  why: "Ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ: the refrain, as 1chr.16.34#6."
 - word: "1chr.16.41#20"
   after: "[is]"
   why: "As 1chr.16.34#9."
@@ -1699,15 +1546,9 @@
 - word: "1chr.17.1#26"
   after: "[is]"
   why: "καὶ ἡ κιβωτὸς διαθήκης Κυρίου ὑποκάτω δέρρεων is verbless: \"and the ark ... under skin-cloths\" does not read."
-- word: "1chr.17.2#12"
-  sense: because
-  why: "ὅτι gives the reason for the command (as 2kgdms.7.3#17)."
 - word: "1chr.17.2#13"
   after: "[is]"
   why: "θεὸς μετὰ σοῦ is verbless (as 2kgdms.7.3#18)."
-- word: "1chr.17.5#1"
-  sense: because
-  why: "ὅτι gives the reason why David will not build (as 2kgdms.7.6#1)."
 - word: "1chr.17.5#10"
   tag: "V-2AAI-1S"
   why: "ἀνήγαγον: God speaking, \"I led up\" (person-unsure; the speech began in 17:4; as 2kgdms.7.6#9)."
@@ -1772,15 +1613,9 @@
 - word: "1chr.17.24#12"
   before: "[is]"
   why: "καὶ οἶκος Δαυεὶδ ... ἀνωρθωμένος ἐναντίον σου is verbless: \"house of David ... [is] set upright\"."
-- word: "1chr.17.25#1"
-  sense: because
-  why: "ὅτι gives the reason David dares to pray."
 - word: "1chr.17.27#4"
   tag: "V-AAN"
   why: "ἦρξαι εὐλογῆσαι: the infinitive after \"you began\", not the optative (as 1chr.16.43#15)."
-- word: "1chr.17.27#17"
-  sense: because
-  why: "ὅτι σὺ εὐλόγησας gives the reason."
 - verse: "1chr.18.2"
   why: "καὶ ἦσαν Μωὰβ παῖδες τῷ Δαυείδ: Moab (the people) is the subject of the plural verb; the rules gave \"they were Moab servants\", which reads as servants of Moab (rule fault: one indeclinable name never the subject of a plural verb; compare 2kgdms.10.14)."
   literal:
@@ -1855,9 +1690,6 @@
 - word: "1chr.18.10#19"
   tag: "V-AAN"
   why: "τοῦ εὐλογῆσαι joined to τοῦ ἐρωτῆσαι: the infinitive, not the optative (as 2kgdms.8.10#17)."
-- word: "1chr.18.10#29"
-  sense: because
-  why: "ὅτι ἀνὴρ πολέμιος Θῶα ἦν τῷ Ἁδραάζαρ gives the reason for the embassy."
 - verse: "1chr.18.11"
   why: "καὶ ταῦτα ἡγίασεν Δαυεὶδ τῷ κυρίῳ: ταῦτα is the object and David the subject; the rules kept the Greek order (subject-unsure), \"these sanctified David\", a wrong actor."
   literal:
@@ -1944,9 +1776,6 @@
     - ["the city,", 20, 21]
     - ["to scout", [22, infinitive], 23]
     - ["the land?", 24, [25, land]]
-- word: "1chr.19.5#14"
-  sense: because
-  why: "ὅτι ἦσαν ἠτιμωμένοι σφόδρα: the reason David sent to meet them (as 2kgdms.10.5#13)."
 - word: "1chr.19.12#21"
   tag: "V-FAI-1S"
   why: "καὶ σώσω σε in the apodosis of ἐάν, parallel to ἔσῃ: future \"I will save\", not a subjunctive."
@@ -1989,12 +1818,6 @@
     - ["and", 28]
     - ["they battled", 29]
     - ["him.", 30]
-- word: "1chr.5.20#17"
-  sense: because
-  why: "ὅτι πρὸς τὸν θεὸν ἐβόησαν gives the reason they prevailed."
-- word: "1chr.5.20#28"
-  sense: because
-  why: "ὅτι ἤλπισαν ἐπ’ αὐτόν gives the reason God heard them."
 - verse: "1chr.2.21"
   why: "καὶ αὐτὸς ἑξήκοντα ἦν ἐτῶν, καὶ ἔτεκεν αὐτῷ: the rules kept the numeral before its verb, \"he sixty was of years\" (rule fault: a numeral split from its genitive ἐτῶν by εἰμί should join it after the verb, as ἦν ἐτῶν ἑξήκοντα), and joined ἔτεκεν to αὐτός, so that Hezron bore Serug (false). The bearer is the daughter of Machir: the open pronoun."
   literal:
@@ -2060,9 +1883,6 @@
     - ["all", 35]
     - ["as many as", 36]
     - ["he/she/it requested.", 37]
-- word: "1chr.4.14#13"
-  sense: because
-  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - verse: "1chr.4.39"
   why: "ἕως τοῦ ἐλθεῖν Γέραρα: Gerar is where they went, not who came; the rules made the indeclinable name after the intransitive infinitive its subject, \"until Gerar's coming\" (false; rule fault: a place name after a motion infinitive is its goal, compare ursinia-vff.63 (2))."
   literal:

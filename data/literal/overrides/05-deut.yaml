@@ -38,9 +38,6 @@
 - word: "deut.5.25#3"
   sense: not
   why: "καὶ νῦν μὴ ἀποθάνωμεν: hortatory first plural, \"let us not die\", as Exod 5:5 μὴ οὖν καταπαύσωμεν; the rule read it as \"lest\"."
-- word: "deut.5.25#5"
-  sense: because
-  why: "ὅτι ἐξαναλώσει ἡμᾶς τὸ πῦρ: the reason, \"because\"."
 - word: "deut.5.28#29"
   after: "[are]"
   why: "ὀρθῶς πάντα ὅσα ἐλάλησαν: verbless clause; \"rightly all as many as they spoke\" does not read."
@@ -60,9 +57,6 @@
 - word: "deut.6.11#1"
   tag: "N-APF"
   why: "οἰκίας πλήρεις: accusative plural, \"houses full\", in the list after δοῦναί σοι (6:10), not the genitive singular."
-- word: "deut.6.15#1"
-  sense: because
-  why: "ὅτι θεὸς ζηλωτής: the reason for 6:14."
 - word: "deut.6.15#3"
   after: "[is]"
   why: "θεὸς ζηλωτὴς Κύριος ὁ θεός σου ἐν σοί: verbless clause."
@@ -124,12 +118,6 @@
     - ["in sight of", 19]
     - ["us,", 20]
 # Deuteronomy 3-4
-- word: "deut.3.11#1"
-  sense: because
-  why: "ὅτι gives the reason the land was the Rephaim's: only Og was left of them."
-- word: "deut.3.2#9"
-  sense: because
-  why: "ὅτι gives the reason not to fear."
 - word: "deut.3.2#29"
   sense: just-as
   why: "ὥσπερ ἐποίησας Σηών: the plain comparison, not \"as if\"."
@@ -169,36 +157,21 @@
 - word: "deut.3.20#12"
   sense: also
   why: "ὥσπερ καὶ ὑμᾶς: adverbial καί, \"just as also you\"."
-- word: "deut.3.22#3"
-  sense: because
-  why: "ὅτι gives the reason not to fear."
 - word: "deut.3.27#22"
   sense: because
   why: "ὅτι gives the reason Moses only sees the land."
-- word: "deut.3.28#10"
-  sense: because
-  why: "ὅτι gives the reason to strengthen Joshua."
-- word: "deut.4.6#5"
-  sense: because
-  why: "ὅτι gives the reason to keep the statutes."
 - word: "deut.4.10#39"
   tag: "V-PAI-3P"
   why: "ἃς αὐτοὶ ζῶσιν: indicative in the relative clause, not the subjunctive."
 - word: "deut.4.14#15"
   sense: pronoun
   why: "ποιεῖν αὐτὰ ὑμᾶς: αὐτά is the statutes, the object; the intensive rule joined it to ὑμᾶς as \"you yourselves\"."
-- word: "deut.4.15#7"
-  sense: because
-  why: "ὅτι gives the reason to guard yourselves: you saw no form."
 - word: "deut.4.16#4"
   subject: ""
   why: "μὴ ἀνομήσητε καὶ ποιήσητε: the prohibition covers both verbs; \"and you make\" read as a statement."
 - word: "deut.4.23#16"
   subject: ""
   why: "μὴ ἐπιλάθησθε ... καὶ ποιήσητε: the \"lest\" covers both verbs; \"and you make\" read as a statement."
-- word: "deut.4.24#1"
-  sense: because
-  why: "ὅτι gives the reason for the warning of 4:23."
 - word: "deut.4.25#21"
   after: "[thing]"
   why: "γλυπτὸν ὁμοίωμα παντός: of every [thing]; \"of every\" does not read."
@@ -359,33 +332,21 @@
   english: "which"
   why: "ὅ ἐστιν Ἁερμών: the neuter relative is the mountain; the name Σηών gave \"whom\"."
 # Deuteronomy 13-14
-- word: "deut.13.3#14"
-  sense: because
-  why: "ὅτι gives the reason not to listen: the Lord is testing you."
 - word: "deut.13.3#23"
   tag: "V-PAI-2P"
   why: "εἰ ἀγαπᾶτε: indicative after εἰ \"whether\", not the imperative (which dropped the subject: \"if love\")."
 - word: "deut.13.6#3"
   sense: exhort
   why: "παρακαλέσῃ σε ... λέγων Βαδίσωμεν: urging to serve other gods, not comforting."
-- word: "deut.13.10#8"
-  sense: because
-  why: "ὅτι gives the reason for the stoning."
 - word: "deut.13.12#19"
   english: "[ones] saying"
   why: "λεγόντων, the genitive of the persons heard after ἀκούσῃς; \"of saying\" did not read."
 - word: "deut.14.1#16"
   after: "[one]"
   why: "ἐπὶ νεκρῷ, a dead person; \"upon dead\" does not read."
-- word: "deut.14.2#1"
-  sense: because
-  why: "ὅτι gives the reason for 14:1."
 - word: "deut.14.4#1"
   after: "[are]"
   why: "ταῦτα κτήνη ἃ φάγεσθε is verbless; \"These livestock which you will eat\" does not read as a clause."
-- word: "deut.14.7#24"
-  sense: because
-  why: "ὅτι gives the reason they are unclean."
 - word: "deut.14.7#34"
   english: "are"
   why: "ἀκάθαρτα ταῦτα ὑμῖν ἐστιν: the neuter plural subject ταῦτα takes a plural English verb; the rule gave \"these ... is\" because the predicate stands first."
@@ -413,9 +374,6 @@
 - word: "deut.14.21#16"
   sense: sell
   why: "ἀποδώσῃ τῷ ἀλλοτρίῳ: the middle, to sell to the foreigner."
-- word: "deut.14.21#19"
-  sense: because
-  why: "ὅτι gives the reason, as 14:2."
 - word: "deut.14.25#2"
   sense: sell
   why: "ἀποδώσῃ αὐτὰ ἀργυρίου: the middle, to sell for silver."
@@ -429,12 +387,6 @@
   lemma: "ὅς"
   tag: "R-GSN"
   why: "οὗ ἐάν ἐπιθυμεῖ, the relative attracted to παντός, not the adverb \"where\"."
-- word: "deut.14.27#9"
-  sense: because
-  why: "ὅτι gives the reason the Levite shares."
-- word: "deut.14.29#5"
-  sense: because
-  why: "ὅτι gives the reason the Levite comes, as 14:27."
 # Deuteronomy 1-2
 - word: "deut.1.1#17"
   tag: "PREP"
@@ -477,9 +429,6 @@
 - word: "deut.1.15#2"
   tag: "V-2AAI-1S"
   why: "Moses speaks: ἔλαβον ... καὶ κατέστησα, \"I took ... and I installed\"."
-- word: "deut.1.17#19"
-  sense: because
-  why: "ὅτι gives the reason: the judgment is God's."
 - word: "deut.1.22#6"
   tag: "V-2AAI-2P"
   why: "καὶ εἴπατε in narrative is the aorist indicative \"you said\", not the imperative."
@@ -507,9 +456,6 @@
 - word: "deut.1.33#28"
   tag: "N-GSF"
   why: "ἐν νεφέλῃ ἡμέρας: the genitive \"of day\", paired with πυρὶ νυκτός."
-- word: "deut.1.38#12"
-  sense: because
-  why: "ὅτι gives the reason for strengthening Joshua."
 - word: "deut.1.41#5"
   tag: "V-2AAI-2P"
   why: "καὶ εἴπατε in narrative is the aorist indicative \"you said\", not the imperative."
@@ -519,9 +465,6 @@
 - word: "deut.2.4#24"
   english: "will be wary of"
   why: "εὐλαβηθήσονται ὑμᾶς: the accusative is what they will be wary of; \"be wary you\" does not read."
-- word: "deut.2.5#18"
-  sense: because
-  why: "ὅτι gives the reason: the mountain is given to Esau's sons."
 - word: "deut.2.12#25"
   sense: do
   why: "ὃν τρόπον ἐποίησεν Ἰσραὴλ τὴν γῆν: as Israel did to the land, not made it."
@@ -534,9 +477,6 @@
 - word: "deut.2.19#2"
   sense: come-near
   why: "προσάξετε ἐγγὺς υἱῶν Ἀμμάν: intransitive, \"you will come near\"; elsewhere (Lev, Num) the form is transitive \"bring near\", so the sense is set here, not in the form row."
-- word: "deut.2.19#27"
-  sense: because
-  why: "ὅτι gives the reason: the land is given to Lot's sons."
 - word: "deut.2.20#2"
   tag: "N-GPM"
   why: "γῆ Ῥαφαείν: the genitive, \"land of Rephaim\"."
@@ -676,12 +616,6 @@
     - ["their", 28]
     - ["carrion", [26, absorbed], [27, carrion, "θνησιμαῖος"]]
     - ["you will not touch.", 29, [30, touch, "ἅπτω"]]
-- word: "deut.14.24#14"
-  sense: because
-  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
-- word: "deut.14.24#32"
-  sense: because
-  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - word: "deut.14.24#17"
   after: "[is]"
   why: "σοῦ: [is] supplied after it; the verse does not read without it (as reviewed when pinned)."
@@ -694,15 +628,9 @@
 - word: "deut.7.4#21"
   english: "[with] the"
   why: "τὸ τάχος, the adverbial accusative \"with speed\" (τάχος's why)."
-- word: "deut.7.6#1"
-  sense: because
-  why: "ὅτι gives the reason for the commands of 7:5."
 - word: "deut.7.6#21"
   sense: more-than
   why: "περιούσιον παρὰ πάντα τὰ ἔθνη: special beyond all the nations, the comparison."
-- word: "deut.7.7#2"
-  sense: because
-  why: "οὐχ ὅτι: \"not because you teem\"."
 - word: "deut.7.7#4"
   sense: more-than
   why: "πολυπληθεῖτε παρὰ πάντα τὰ ἔθνη: more numerous than all the nations."
@@ -712,18 +640,12 @@
 - word: "deut.7.14#3"
   sense: more-than
   why: "εὐλογητὸς ... παρὰ πάντα τὰ ἔθνη: blessed beyond all the nations."
-- word: "deut.7.16#28"
-  sense: because
-  why: "ὅτι gives the reason not to serve their gods."
 - word: "deut.7.17#13"
   sense: than
   why: "Πολὺ τὸ ἔθνος τοῦτο ἢ ἐγώ: ἤ after the comparison, \"than I\"."
 - word: "deut.7.17#9"
   after: "[is]"
   why: "Verbless clause: \"Many [is] this nation than I\"."
-- word: "deut.7.21#6"
-  sense: because
-  why: "ὅτι gives the reason not to be afraid."
 - word: "deut.7.21#11"
   before: "[is]"
   why: "Verbless clause: \"the Lord your God [is] in you\"."
@@ -736,15 +658,9 @@
 - word: "deut.7.25#19"
   sense: lest
   why: "μὴ πταίσῃς after the prohibition οὐ λήμψῃ σεαυτῷ: its purpose, \"lest you stumble\"."
-- word: "deut.7.25#23"
-  sense: because
-  why: "ὅτι gives the reason: it is an abomination."
 - word: "deut.7.26#12"
   sense: just-as
   why: "ἔσῃ ἀνάθημα ὥσπερ τοῦτο: a plain comparison, \"just as this\"."
-- word: "deut.7.26#19"
-  sense: because
-  why: "ὅτι gives the reason: it is anathema."
 - word: "deut.8.7#14"
   lemma: "οὗ"
   tag: "ADV"
@@ -892,9 +808,6 @@
 - word: "deut.9.6#5"
   sense: not
   why: "ὅτι οὐχὶ διὰ τὰς δικαιοσύνας σου: \"not because of\", as 9:5."
-- word: "deut.9.6#22"
-  sense: because
-  why: "ὅτι λαὸς σκληροτράχηλος εἶ: the reason, \"because you are stiff-necked people\"."
 - word: "deut.9.7#15"
   tag: "N-GSF"
   why: "ἀφ’ ἧς ἡμέρας: genitive singular after ἀπό and ἧς, \"from which day\", not accusative plural."
@@ -910,9 +823,6 @@
 - word: "deut.9.12#8"
   english: "[with] the"
   why: "τὸ τάχος, the adverbial accusative \"with speed\" (τάχος's why)."
-- word: "deut.9.12#11"
-  sense: because
-  why: "ὅτι ἠνόμησεν ὁ λαός σου: the reason for going down."
 - word: "deut.9.15#18"
   after: "[were]"
   why: "Verbless clause: \"the two tablets [were] upon my two hands\"."
@@ -1113,12 +1023,6 @@
 - word: "deut.12.2#1"
   sense: ruin
   why: "ἀπωλίᾳ ἀπολεῖτε: the noun beside its verb, \"with ruin you will destroy\" (as 7:23, 8:19)."
-- word: "deut.12.12#32"
-  sense: because
-  why: "ὅτι οὐκ ἔστιν αὐτῷ μερίς: the reason the Levite is included."
-- word: "deut.12.23#7"
-  sense: because
-  why: "ὅτι αἷμα αὐτοῦ ψυχή: the reason for the command."
 - word: "deut.12.23#10"
   before: "[is]"
   why: "αἷμα αὐτοῦ ψυχή: verbless clause, \"its blood [is] soul\"."
@@ -1273,9 +1177,6 @@
   after: "[things]"
   why: "ἅγιά: [things] supplied after it; the verse does not read without it (as reviewed when pinned)."
 # Deuteronomy 17-18
-- word: "deut.17.1#19"
-  sense: because
-  why: "ὅτι βδέλυγμα ... ἐστιν: the reason the blemished animal may not be sacrificed."
 - verse: "deut.18.14"
   why: "κληδόνων καὶ μαντειῶν ἀκούσονται: the genitives are the object of ἀκούω, \"soothsayings and divinations they will hear\"; the rules gave \"of soothsayings and of divinations they will hear\", hearing about them (rule fault: a genitive object before its verb takes \"of\", as 18:15)."
   literal:
@@ -1302,9 +1203,6 @@
 - word: "deut.17.14#28"
   sense: also
   why: "καθὰ καὶ τὰ λοιπὰ ἔθνη: \"according as also the remaining nations\" (as 8:20)."
-- word: "deut.17.15#28"
-  sense: because
-  why: "ὅτι οὐκ ἀδελφός σού ἐστιν: the reason the foreigner may not be installed."
 - word: "deut.17.17#6"
   sense: nor
   why: "οὐδὲ μεταστήσεται αὐτοῦ ἡ καρδία: the next prohibition in the list, \"nor\"; \"not even\" would make the heart the least of things."
@@ -1336,9 +1234,6 @@
 - word: "deut.18.2#11"
   after: "[is]"
   why: "Κύριος αὐτὸς κλῆρος αὐτοῦ: the intensive, \"[the] Lord himself [is] his lot\"; verbless (as 10:9)."
-- word: "deut.18.5#1"
-  sense: because
-  why: "ὅτι αὐτὸν ἐξελέξατο Κύριος: the reason the priest receives the dues."
 - word: "deut.18.6#15"
   lemma: "οὗ"
   tag: "ADV"
@@ -1393,9 +1288,6 @@
 - word: "deut.15.3#6"
   subject: ""
   why: "ὅσα ἐὰν ᾖ σοι: the relative ὅσα is the subject of ᾖ; no pronoun."
-- word: "deut.15.6#1"
-  sense: because
-  why: "ὅτι gives the reason: the Lord has blessed you."
 - word: "deut.15.6#24"
   english: "over you"
   why: "σοῦ δὲ οὐκ ἄρξουσιν: σοῦ is the genitive object of ἄρχω \"rule over\" before its verb; the rules gave \"of you\" (rule fault, as 14:8)."
@@ -1405,12 +1297,6 @@
 - word: "deut.15.9#42"
   subject: "[there]"
   why: "καὶ ἔσται ἐν σοὶ ἁμαρτία μεγάλη: ἁμαρτία is the subject of an existential \"will be\"; with no pronoun the verb read as continuing the brother's clamoring."
-- word: "deut.15.16#10"
-  sense: because
-  why: "ὅτι ἠγάπηκέν σε: the reason he will not go out."
-- word: "deut.15.16#17"
-  sense: because
-  why: "ὅτι εὖ αὐτῷ ἐστιν: a second reason."
 - word: "deut.15.17#9"
   english: "his/its"
   why: "τὸ ὠτίον αὐτοῦ: the slave's ear; the nearest noun ὀπήτιον gave \"its\"; the open form."
@@ -1426,12 +1312,6 @@
 - word: "deut.15.21#3"
   subject: "[there]"
   why: "ἐὰν ᾖ ἐν αὐτῷ μῶμος: μῶμος is the subject of an existential \"be\"; \"if be in him/it blemish\" does not read."
-- word: "deut.16.1#14"
-  sense: because
-  why: "ὅτι gives the reason: in that month you went out of Egypt."
-- word: "deut.16.3#14"
-  sense: because
-  why: "ὅτι gives the reason for the bread of mistreatment."
 - word: "deut.16.4#14"
   subject: "he/she/it"
   sense: lodge
@@ -1752,15 +1632,9 @@
 - word: "deut.19.21#7"
   english: "him/it"
   why: "ἐπ’ αὐτῷ: as 19:13."
-- word: "deut.20.1#23"
-  sense: because
-  why: "ὅτι Κύριος ... μετὰ σοῦ: the reason not to fear."
 - word: "deut.20.1#28"
   before: "[is]"
   why: "Κύριος ὁ θεός σου μετὰ σοῦ: verbless clause."
-- word: "deut.20.4#1"
-  sense: because
-  why: "ὅτι Κύριος ... ὁ προπορευόμενος: the reason not to fear."
 - word: "deut.20.4#6"
   before: "[is]"
   why: "Κύριος ὁ θεὸς ὑμῶν ὁ προπορευόμενος: verbless clause, the article marks the predicate."
@@ -1805,9 +1679,6 @@
 - word: "deut.21.4#16"
   subject: ""
   why: "ἥτις is the subject of both verbs; \"he/she/it is sown\" added another."
-- word: "deut.21.5#7"
-  sense: because
-  why: "ὅτι gives the reason the priests come near."
 - word: "deut.21.12#16"
   english: "her/it"
   why: "περιονυχιεῖς αὐτήν: as 21.12#13."
@@ -1886,9 +1757,6 @@
 - word: "deut.21.17#15"
   subject: ""
   why: "ὧν ἂν εὑρεθῇ: the relative is the subject; no pronoun."
-- word: "deut.21.17#17"
-  sense: because
-  why: "ὅτι gives the reason for the double share."
 - word: "deut.21.17#25"
   subject: ""
   why: "τούτῳ καθήκει τὰ πρωτοτοκεῖα: the birthright is the subject; the impersonal \"it\" added another."
@@ -1916,9 +1784,6 @@
 - word: "deut.21.23#10"
   english: "with burial"
   why: "ταφῇ θάψετε: the noun beside its own verb, the dative of manner (as 21.14#11)."
-- word: "deut.21.23#17"
-  sense: because
-  why: "ὅτι gives the reason the body may not stay on the tree."
 - word: "deut.21.23#20"
   after: "[is]"
   why: "κεκαταραμένος ὑπὸ θεοῦ πᾶς κρεμάμενος ἐπὶ ξύλου is verbless (quoted in another form in Galatians 3:13); \"cursed by God every hanging\" does not read."
@@ -1958,9 +1823,6 @@
 - word: "deut.22.17#15"
   after: "[are]"
   why: "καὶ ταῦτα τὰ παρθένια: verbless; \"these maidenhood\" does not read."
-- word: "deut.22.19#12"
-  sense: because
-  why: "ὅτι gives the reason for the fine."
 - word: "deut.22.19#21"
   subject: "she"
   why: "αὐτοῦ ἔσται γυνή: γυνή is the predicate naming a person, so \"she\" (as 21.13#34)."
@@ -1970,9 +1832,6 @@
 - word: "deut.22.29#16"
   english: "of him/it"
   why: "As 22.19#20."
-- word: "deut.22.21#18"
-  sense: because
-  why: "ὅτι gives the reason for the stoning."
 - word: "deut.22.21#29"
   english: "of her/its"
   why: "τοῦ πατρὸς αὐτῆς: the girl's father (as #10); the nearest noun οἶκον gave \"its\". Open form."
@@ -1980,12 +1839,6 @@
   tag: "N-NSF"
   sense: girl
   why: "παῖς παρθένος μεμνηστευμένη: feminine, a girl, not a servant."
-- word: "deut.22.24#17"
-  sense: because
-  why: "ὅτι gives the reason for her death."
-- word: "deut.22.24#26"
-  sense: because
-  why: "ὅτι gives the reason for his death."
 - verse: "deut.22.5"
   why: "Οὐκ ἔσται σκεύη ἀνδρός: existential, \"[There] will not be\". οὐδὲ μὴ ἐνδύσηται ἀνήρ: the rules moved the subject before the negation, \"man nor at all will clothe\"; written as README's οὐδὲ μή, \"nor at all will man clothe\". ὅτι gives the reason; in ὅτι βδέλυγμα ... ἐστιν πᾶς ποιῶν ταῦτα the subject is πᾶς ποιῶν ταῦτα, which the rules split around ἐστιν (\"every making is these\": rule fault, a subject participle's object left after the verb); ποιέω here is doing."
   literal:
@@ -2032,9 +1885,6 @@
     - ["[is]"]
     - ["this", 23]
     - ["matter;", [21, absorbed], 22]
-- word: "deut.22.27#1"
-  sense: because
-  why: "ὅτι gives the reason she is not guilty."
 - word: "deut.22.27#14"
   subject: "[there]"
   why: "οὐκ ἦν ὁ βοηθήσων αὐτῇ: existential, \"[there] was not the [one] about to help her\"; \"the [one] about to help was not her\" misread."
@@ -2119,27 +1969,15 @@
 - word: "deut.23.4#19"
   sense: because
   why: "καὶ ὅτι ἐμισθώσαντο: the second reason, beside παρὰ τό (kept for when the pin is lifted)."
-- word: "deut.23.5#21"
-  sense: because
-  why: "ὅτι ἠγάπησέν σε: the reason the curses were turned."
 - word: "deut.23.6#3"
   after: "[things]"
   why: "εἰρηνικὰ: substantival neuter plural, the object of προσαγορεύσεις; \"address peaceable to them\" does not read."
 - word: "deut.23.6#6"
   after: "[things]"
   why: "συμφέροντα: substantival participle, as word 3."
-- word: "deut.23.7#4"
-  sense: because
-  why: "ὅτι ἀδελφός σού ἐστιν: the reason not to abhor."
-- word: "deut.23.7#11"
-  sense: because
-  why: "ὅτι πάροικος ἐγένου: the reason not to abhor."
 - word: "deut.23.10#2"
   subject: "[there]"
   why: "ἐὰν ᾖ ἐν σοὶ ἄνθρωπος: existential; \"If be in you human\" does not read."
-- word: "deut.23.14#1"
-  sense: because
-  why: "ὅτι gives the reason for the camp's cleanness."
 - word: "deut.23.14#35"
   subject: "he/she/it"
   why: "καὶ ἀποστρέψει ἀπὸ σοῦ: the one who turns away is not ἀσχημοσύνη, the subject of the passive before; with no pronoun the English made the shame turn back. Open pronoun."
@@ -2153,9 +1991,6 @@
 - word: "deut.23.17#22"
   subject: "[there]"
   why: "As word 2."
-- word: "deut.23.18#18"
-  sense: because
-  why: "ὅτι βδέλυγμα ...: the reason for the prohibition."
 - word: "deut.23.18#25"
   sense: also
   why: "καὶ ἀμφότερα: adverbial, \"also both\"; \"is and both\" does not read."
@@ -2186,15 +2021,9 @@
 - word: "deut.24.2#3"
   subject: "she"
   why: "ἀπελθοῦσα γένηται: the feminine participle gives the gender (rule 16a); the rule gave \"it\"."
-- word: "deut.24.4#18"
-  sense: because
-  why: "ὅτι βδέλυγμά ἐστιν: the reason he may not take her back."
 - word: "deut.24.5#29"
   english: "his/its"
   why: "τὴν γυναῖκα αὐτοῦ: the man's woman; open form."
-- word: "deut.24.6#6"
-  sense: because
-  why: "ὅτι ψυχὴν οὗτος ἐνεχυράζει: the reason for the prohibition."
 - word: "deut.24.10#19"
   english: "his/its"
   why: "τὸ ἐνέχυρον αὐτοῦ: the neighbor's pawn, as word 15."
@@ -2210,18 +2039,12 @@
 - word: "deut.24.15#11"
   english: "him/it"
   why: "ἐπ’ αὐτῷ: the hired man or his wage; the nearest noun ἥλιος gave \"it\". Open form."
-- word: "deut.24.15#12"
-  sense: because
-  why: "ὅτι πένης ἐστίν: the reason to pay the same day."
 - word: "deut.24.15#28"
   subject: "[there]"
   why: "καὶ ἔσται ἐν σοὶ ἁμαρτία: existential; with no pronoun after καί the English made the needy man the one who \"will be in you sin\"."
 - word: "deut.24.17#8"
   tag: "N-GSF"
   why: "κρίσιν προσηλύτου καὶ ὀρφανοῦ καὶ χήρας: genitive singular like the two before, not \"widows\"."
-- word: "deut.24.18#1"
-  sense: because
-  why: "ὅτι οἰκέτης ἦσθα: the reason for the command in 24:17."
 # Deuteronomy 33-34
 - word: "deut.27.15#4"
   sense: make
@@ -2278,9 +2101,6 @@
   lemma: "βάτος (I)"
   tag: "N-DSM"
   why: "ἐν τῷ βάτῳ: masculine, as Exodus 3 (ὁ βάτος)."
-- word: "deut.33.19#10"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "deut.33.19#11"
   tag: "N-NSM"
   why: "πλοῦτος θαλάσσης θηλάσει σε: πλοῦτος is the subject (masculine nominative), not the New Testament neuter accusative."
@@ -2454,9 +2274,6 @@
   english: "the"
   after: "[one]"
   why: "As 27:16#2."
-- word: "deut.27.20#9"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "deut.27.21#2"
   english: "the"
   after: "[one]"
@@ -2520,21 +2337,9 @@
 - word: "deut.28.35#1"
   tag: "V-AAO-3S"
   why: "As 28:22#1."
-- word: "deut.28.38#10"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "deut.28.39#13"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "deut.28.40#13"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "deut.28.42#3"
   after: "[things]"
   why: "τὰ ξύλινά σου: the adjective as a noun."
-- word: "deut.28.45#24"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "deut.28.46#2"
   before: "[there]"
   why: "καὶ ἔσται ἐν σοὶ σημεῖα: existential; \"And will be in you signs\" does not read."
@@ -2578,9 +2383,6 @@
 - word: "deut.28.62#10"
   sense: as-it-were
   why: "ὡσεί of likeness, not of number."
-- word: "deut.28.62#17"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "deut.28.63#2"
   subject: "it"
   why: "καὶ ἔσται ὃν τρόπον: impersonal (as 27:2#2)."
@@ -2665,9 +2467,6 @@
 - word: "deut.29.15#5"
   english: "being"
   why: "The participle shares its article's \"to\" (rule fault: doubled dative helper)."
-- word: "deut.29.16#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "deut.29.17#2"
   tag: "V-2AAI-2P"
   why: "καὶ ἴδετε after ὑμεῖς οἴδατε ... παρήλθετε: \"and you saw\" their idols on the way, not the command \"see\"."
@@ -2716,9 +2515,6 @@
 - word: "deut.29.23#28"
   english: "which"
   why: "ἅς: the cities; the names gave \"whom\"."
-- word: "deut.29.25#3"
-  sense: because
-  why: "Ὅτι answers the question \"Because of what\" (29:24)."
 - word: "deut.29.25#14"
   subject: "he/she/it"
   why: "ἃ διέθετο: the relative is the object; with no pronoun the covenant read as the one who arranged."
@@ -2781,18 +2577,9 @@
     - ["Isaak", 25]
     - ["and", 26]
     - ["Iakob.", 27]
-- word: "deut.30.9#34"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "deut.30.11#1"
-  sense: because
-  why: "Ὅτι gives the reason for 30:10."
 - word: "deut.30.11#12"
   subject: ""
   why: "ἡ ἐντολὴ αὕτη is the subject; the predicate adjective gave a second subject \"she\"."
-- word: "deut.30.20#13"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "deut.30.20#14"
   after: "[is]"
   why: "τοῦτο ἡ ζωή σου: verbless; \"because this your life\" does not read."
@@ -3023,9 +2810,6 @@
 - word: "deut.31.18#17"
   tag: "N-APF"
   why: "διὰ πάσας τὰς κακίας: the accusative plural after πάσας τάς, \"all the wickednesses\"."
-- word: "deut.31.18#20"
-  sense: because
-  why: "ὅτι ἀπέστρεψαν: the reason."
 - word: "deut.31.20#6"
   sense: land
   why: "εἰς τὴν γῆν τὴν ἀγαθήν: the promised land."
@@ -3035,18 +2819,12 @@
 - word: "deut.31.25#6"
   tag: "V-PAP-DPM"
   why: "τοῖς Λευείταις τοῖς αἴρουσιν: the dative participle, as 31:9."
-- word: "deut.31.27#1"
-  sense: because
-  why: "ὅτι ἐγὼ ἐπίσταμαι: the reason for the witness of 31:26."
 - word: "deut.31.27#27"
   sense: not
   why: "πῶς οὐχὶ καὶ ἔσχατον τοῦ θανάτου μου: the negation of the question, \"how not also\"; the separate \"no\" (as 4:26) read as an answer."
 - word: "deut.31.27#28"
   sense: also
   why: "οὐχὶ καὶ ἔσχατον: \"also\" after my death, not a second member."
-- word: "deut.31.29#23"
-  sense: because
-  why: "ὅτι ποιήσετε τὰ πονηρά: the reason the evils come."
 - word: "deut.32.2#8"
   subject: ""
   why: "καταβήτω ὡς δρόσος τὰ ῥήματά μου: the subject follows, as #1."
@@ -3056,9 +2834,6 @@
 - word: "deut.32.2#19"
   sense: as-it-were
   why: "ὡσεὶ νιφετός: a comparison, as #14."
-- word: "deut.32.3#1"
-  sense: because
-  why: "ὅτι τὸ ὄνομα Κυρίου ἐκάλεσα: the reason for heaven and earth to hear."
 - word: "deut.32.5#9"
   sense: pervert
   why: "γενεὰ σκολιὰ καὶ διεστραμμένη: a perverted generation (Philippians 2:15), not turned aside from a task."
@@ -3190,15 +2965,9 @@
 - word: "deut.32.17#12"
   subject: ""
   why: "ἥκασιν: its subject is καινοὶ πρόσφατοι before it; the rule added \"they\"."
-- word: "deut.32.20#17"
-  sense: because
-  why: "ὅτι γενεὰ ἐξεστραμμένη ἐστίν: the reason God turns his face away."
 - word: "deut.32.21#6"
   english: "god"
   why: "ἐπ’ οὐ θεῷ, quoted with 32:21b in Romans 10:19: a no-god; after ἐπί the dative takes no \"to\", and the word is not the God of Israel."
-- word: "deut.32.22#1"
-  sense: because
-  why: "ὅτι πῦρ ἐκκέκαυται: the reason."
 - word: "deut.32.22#18"
   sense: set-aflame
   why: "φλέξει θεμέλια ὀρέων: the fire will set the foundations aflame; with the intransitive sense the neuter plural object was made the subject."
@@ -3214,30 +2983,15 @@
 - word: "deut.32.30#7"
   subject: ""
   why: "δύο μετακινήσουσιν μυριάδας: δύο is the subject; the rule added \"they\"."
-- word: "deut.32.36#1"
-  sense: because
-  why: "ὅτι κρινεῖ Κύριος: the reason (Hebrews 10:30 quotes the clause on its own)."
-- word: "deut.32.40#1"
-  sense: because
-  why: "ὅτι ἀρῶ: the reason."
-- word: "deut.32.41#1"
-  sense: because
-  why: "ὅτι παροξυνῶ: the reason, continuing 32:40."
 - word: "deut.32.41#2"
   sense: sharpen
   why: "παροξυνῶ ὡς ἀστραπὴν τὴν μάχαιράν μου: to whet a blade, \"sharpen\"."
 - word: "deut.32.41#9"
   subject: ""
   why: "ἀνθέξεται κρίματος ἡ χείρ μου: the subject ἡ χείρ μου follows the genitive object; the rule added \"he/she/it\"."
-- word: "deut.32.47#1"
-  sense: because
-  why: "ὅτι οὐχὶ λόγος κενός: the reason to heed."
 - word: "deut.32.47#5"
   after: "[is]"
   why: "λόγος κενὸς οὗτος ὑμῖν: a verbless clause."
-- word: "deut.32.47#7"
-  sense: because
-  why: "ὅτι αὕτη ἡ ζωὴ ὑμῶν: the reason."
 - word: "deut.32.47#8"
   after: "[is]"
   why: "αὕτη ἡ ζωὴ ὑμῶν: a verbless clause, \"this [is] your life\"."
@@ -3250,9 +3004,6 @@
 - word: "deut.32.50#32"
   english: "his/its"
   why: "τὸν λαὸν αὐτοῦ: Aaron's people; the rule took τῷ ὄρει. The open form."
-- word: "deut.32.51#1"
-  sense: because
-  why: "ὅτι ἠπειθήσατε: the reason Moses dies outside the land."
 - word: "deut.32.52#4"
   sense: land
   why: "ὄψῃ τὴν γῆν: the promised land."

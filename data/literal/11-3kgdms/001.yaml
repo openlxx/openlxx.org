@@ -559,7 +559,7 @@
 - verse: 25
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["he/she/it went down", 2]
     - ["today", 3]
     - ["and", 4]
@@ -685,7 +685,7 @@
 - verse: 30
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["just as", 2]
     - ["I swore", 3]
     - ["to you", 4]
@@ -708,7 +708,7 @@
     - ["throne", [23, absorbed], 24]
     - ["in place of", [26, in-place-of, "ἀντί"]]
     - ["me,", 27]
-    - ["that", 28]
+    - ["because", [28, because]]
     - ["so", 29]
     - ["I will do", [30, do]]
     - ["on this", 33]
@@ -1010,7 +1010,7 @@
     - ["Adoneias", [14, name, "Ἀδωνείας"]]
     - ["said,", 13]
     - ["Go in,", 15]
-    - ["that", 16]
+    - ["because", [16, because]]
     - ["you", 20]
     - ["are", 19]
     - ["man", 17]

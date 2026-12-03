@@ -90,9 +90,6 @@
 - word: "gen.2.2#27"
   sense: make
   why: "As word 14: his works which he made."
-- word: "gen.2.3#12"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.2.3#25"
   sense: make
   why: "As gen.2.2#14: the works God began to make."
@@ -145,9 +142,6 @@
     - ["the", [14, the]]
     - ["leek-green", [16, attributive], [17, leek-green, "πράσινος"]]
     - ["stone.", 15]
-- word: "gen.2.23#20"
-  sense: because
-  why: "ὅτι gives the reason."
 
 # Genesis 3
 - word: "gen.3.1#24"
@@ -191,9 +185,6 @@
 - word: "gen.3.9#11"
   tag: "N-VSM"
   why: "Ἀδάμ, ποῦ εἶ: Adam addressed, not the subject of εἶπεν."
-- word: "gen.3.10#14"
-  sense: because
-  why: "ὅτι gives the reason: \"because naked I am\"."
 - word: "gen.3.12#18"
   tag: "V-2AAI-1S"
   why: "ἔφαγον: \"I ate\", the speaker."
@@ -203,9 +194,6 @@
 - word: "gen.3.13#20"
   tag: "V-2AAI-1S"
   why: "ἔφαγον: \"I ate\", the speaker."
-- word: "gen.3.14#8"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.3.14#11"
   after: "[are]"
   why: "ἐπικατάρατος σύ: without the copula \"cursed you\" reads as a verb."
@@ -237,23 +225,14 @@
     - ["will watch", [30, watch, "τηρέω"]]
     - ["his/its", 31]
     - ["heel.", 32]
-- word: "gen.3.17#5"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.3.17#27"
   after: "[is]"
   why: "ἐπικατάρατος ἡ γῆ: without the copula \"cursed the earth\" reads as a verb."
-- word: "gen.3.20#9"
-  sense: because
-  why: "ὅτι gives the reason."
 
 # Genesis 4
 - word: "gen.4.4#4"
   sense: also
   why: "καὶ αὐτός: \"he also\"."
-- word: "gen.4.12#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.4.22#4"
   sense: also
   why: "καὶ αὐτή: \"she also\"."
@@ -279,15 +258,6 @@
 - word: "gen.6.3#10"
   tag: "N-NSN"
   why: "τὸ πνεῦμά μου is the subject of καταμείνῃ, nominative, not its object."
-- word: "gen.6.7#26"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "gen.6.12#11"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "gen.6.13#13"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.6.14#6"
   sense: timber
   why: "ξύλων τετραγώνων: building timber for the ark, not trees."
@@ -297,9 +267,6 @@
 - word: "gen.6.20#5"
   english: "the"
   why: "τῶν ὀρνέων τῶν πετεινῶν: the second article stands in apposition in the same case after ἀπό, not as a genitive \"of the birds\"."
-- word: "gen.7.1#18"
-  sense: because
-  why: "ὅτι σὲ ἴδον δίκαιον gives the reason for the command."
 - word: "gen.7.3#7"
   english: "the"
   why: "τῶν καθαρῶν agrees with τῶν πετεινῶν across τοῦ οὐρανοῦ: attributive, not a genitive \"of the\"."
@@ -331,18 +298,12 @@
 - word: "gen.8.5#5"
   subject: ""
   why: "τὸ ὕδωρ (before the participle) is the subject of ἠλαττονοῦτο."
-- word: "gen.8.9#16"
-  sense: because
-  why: "ὅτι ὕδωρ ἦν gives the reason the dove came back."
 - word: "gen.8.10#6"
   tag: "A-APF"
   why: "ἡμέρας ἑπτὰ ἑτέρας: accusative plural agreeing with ἡμέρας, not a genitive singular. \"other\", not the plural gloss \"others\" (for substantive ἕτεροι): the plural-adjective rule does not see the noun past the numeral (rule fault, integration pass 2026-11-29)."
 - word: "gen.8.12#6"
   tag: "A-APF"
   why: "As 8:10."
-- word: "gen.8.21#26"
-  sense: because
-  why: "ὅτι ἔγκειται gives the reason God will not curse the earth again."
 - word: "gen.8.4#18"
   english: "Ararat"
   why: "τὰ ὄρη τὰ Ἀραράτ: the plural article belongs to ὄρη; the indeclinable name is not plural."
@@ -363,9 +324,6 @@
 - word: "gen.11.6#13"
   english: "they began"
   why: "ἤρξαντο: τοῦτο is its object, but the generator takes the neuter as subject and ignores (subject \"they\"); without a pronoun \"this began\" makes τοῦτο the subject."
-- word: "gen.11.9#8"
-  sense: because
-  why: "ὅτι gives the reason for the name."
 - word: "gen.11.10#2"
   after: "[are]"
   why: "αὗται αἱ γενέσεις Σήμ: a title with no verb, as 2:4 and 5:1."
@@ -422,9 +380,6 @@
 - word: "gen.12.10#6"
   sense: land
   why: "λιμὸς ἐπὶ τῆς γῆς: a famine on the land (of Canaan)."
-- word: "gen.12.10#14"
-  sense: because
-  why: "ὅτι gives the reason Abram went down."
 - word: "gen.12.10#20"
   sense: land
   why: "As word 6."
@@ -445,9 +400,6 @@
   why: "εἰς γυναῖκα: \"for woman\", the purpose, not \"into\"."
 
 # Genesis 17
-- word: "gen.17.5#15"
-  sense: because
-  why: "ὅτι gives the reason for the new name."
 - word: "gen.17.12#2"
   tag: "N-NSN"
   why: "παιδίον ... πᾶν ἀρσενικόν is the subject of περιτμηθήσεται, nominative."
@@ -457,9 +409,6 @@
 - word: "gen.17.14#22"
   sense: race
   why: "ἐκ τοῦ γένους αὐτῆς: cut off from his people, not from a kind."
-- word: "gen.17.14#24"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.17.17#17"
   after: "[one]"
   why: "τῷ ἑκατονταετεῖ is substantival; without \"[one]\" it reads as \"the hundred-years-old son\"."
@@ -504,9 +453,6 @@
   why: "αἱ ἁμαρτίαι αὐτῶν μεγάλαι σφόδρα: a nominal clause."
 
 # Genesis 9
-- word: "gen.9.6#10"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.9.10#19"
   before: "[are]"
   why: "ὅσα μεθ᾽ ὑμῶν: a relative clause with no verb."
@@ -539,9 +485,6 @@
 - word: "gen.10.25#10"
   before: "[is]"
   why: "ὄνομα τῷ ἑνὶ Φάλεκ: \"Name to the one [is] Peleg\", as 2:11."
-- word: "gen.10.25#11"
-  sense: because
-  why: "ὅτι gives the reason for the name."
 - word: "gen.10.25#24"
   before: "[is]"
   why: "ὄνομα τῷ ἀδελφῷ αὐτοῦ Ἰεκτάν: a nominal clause."
@@ -649,9 +592,6 @@
 - word: "gen.28.11#20"
   sense: at
   why: "πρὸς κεφαλῆς: \"at\" his head."
-- word: "gen.28.15#22"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.28.17#6"
   after: "[is]"
   why: "Ὡς φοβερὸς ὁ τόπος οὗτος: a nominal exclamation."
@@ -698,15 +638,9 @@
 - word: "gen.16.6#25"
   subject: "he/she/it"
   why: "ἀπέδρα has a new subject (Hagar); without a pronoun \"and ran away\" reads as Sarai."
-- word: "gen.16.11#21"
-  sense: because
-  why: "ὅτι gives the reason for the name."
 - word: "gen.16.12#6"
   after: "[are]"
   why: "αἱ χεῖρες αὐτοῦ ἐπὶ πάντας: a nominal clause (the second shares it)."
-- word: "gen.16.13#17"
-  sense: because
-  why: "ὅτι εἶπεν gives the reason for the name."
 - word: "gen.16.13#21"
   tag: "ADV"
   sense: in-sight
@@ -738,12 +672,6 @@
 - word: "gen.13.5#2"
   tag: "N-DSM"
   why: "Λὼτ τῷ συμπορευομένῳ: the indeclinable name is dative with its article-participle, \"to Lot\" (a dative of possession), not the subject."
-- word: "gen.13.6#9"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "gen.13.8#26"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.13.13#7"
   before: "[were]"
   why: "οἱ ἄνθρωποι ... πονηροὶ καὶ ἁμαρτωλοί: a nominal clause."
@@ -751,15 +679,9 @@
   lemma: "οὗ"
   tag: "ADV"
   why: "οὗ νῦν σὺ εἶ: the adverb \"where\", not the relative attracted to τόπου."
-- word: "gen.13.15#1"
-  sense: because
-  why: "ὅτι gives the reason for the command of 13:14."
 - word: "gen.13.16#19"
   sense: also
   why: "εἰ ... καὶ τὸ σπέρμα σου ἀριθμηθήσεται: καί in the apodosis is \"also\"."
-- word: "gen.13.17#14"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.13.18#11"
   english: "which"
   why: "ἥ refers to the oak (δρῦς), not to the name Μαμβρή."
@@ -864,15 +786,6 @@
 - word: "gen.21.6#12"
   subject: ""
   why: "The relative clause ὃς γὰρ ἐὰν ἀκούσῃ is the subject of συγχαρεῖται."
-- word: "gen.21.7#11"
-  sense: because
-  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
-- word: "gen.21.12#31"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "gen.21.13#13"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.21.14#14"
   tag: "N-DSF"
   why: "Ἁγάρ (indeclinable) is the one given to, dative: Abraham gave to Hagar, not Hagar gave."
@@ -917,9 +830,6 @@
 - word: "gen.21.26#16"
   sense: nor
   why: "οὐδέ joins a further negative clause."
-- word: "gen.21.31#11"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.21.32#22"
   sense: army
   why: "ὁ ἀρχιστράτηγος τῆς δυνάμεως: the army."
@@ -982,15 +892,6 @@
   lemma: "τὶς"
   tag: "X-NSM"
   why: "εἴ τίς σοι ἄλλος: the enclitic indefinite τις after εἰ, \"one\", not the interrogative."
-- word: "gen.19.13#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "gen.19.13#7"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "gen.19.14#24"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.19.17#4"
   tag: "V-2AAI-3P"
   why: "ἐξήγαγον: the angels (plural, as εἶπαν after it), not \"I\"."
@@ -1058,18 +959,12 @@
 - word: "gen.20.7#3"
   sense: give-back
   why: "ἀπόδος τὴν γυναῖκα: give back the woman."
-- word: "gen.20.7#8"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.20.12#13"
   subject: "he/she/it"
   why: "ἐγενήθη has a personal subject (she became my woman), not the impersonal \"it came to be\"."
 - word: "gen.20.14#18"
   sense: give-back
   why: "ἀπέδωκεν αὐτῷ Σάρραν: gave Sarah back."
-- word: "gen.20.18#1"
-  sense: because
-  why: "ὅτι gives the reason."
 
 # Genesis 25
 - word: "gen.25.4#3"
@@ -1105,24 +1000,15 @@
 - word: "gen.25.19#2"
   after: "[are]"
   why: "Καὶ αὗται αἱ γενέσεις: a title with no verb, as 11:10."
-- word: "gen.25.21#10"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.25.21#11"
   tag: "A-NSF"
   why: "ὅτι στεῖρα ἦν: the predicate adjective, feminine, which gives the verb its gender (rule 16a)."
 - word: "gen.25.25#9"
   sense: as-it-were
   why: "ὡσεὶ δορὰ δασύς: likeness, not a measure."
-- word: "gen.25.28#6"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.25.28#10"
   before: "[was]"
   why: "ὅτι ἡ θήρα αὐτοῦ βρῶσις αὐτῷ: a verbless clause."
-- word: "gen.25.30#14"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.25.30#22"
   english: "his/its"
   why: "αὐτοῦ: the nearest noun ἑψέματος is not its referent; the open form."
@@ -1131,9 +1017,6 @@
 - word: "gen.26.1#6"
   sense: land
   why: "λιμὸς ἐπὶ τῆς γῆς: the land (of Canaan), as 12:10."
-- word: "gen.26.7#35"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.26.11#19"
   english: "to death"
   why: "θανάτου ἔνοχος: the genitive of the penalty after ἔνοχος (\"liable to\"), standing before it."
@@ -1146,9 +1029,6 @@
 - word: "gen.26.13#12"
   subject: "he"
   why: "μέγας ἐγίνετο: personal; the nominative masculine adjective gives \"he\" (rule 16a)."
-- word: "gen.26.16#9"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "gen.26.20#11"
   english: "theirs"
   why: "φάσκοντες αὐτῶν εἶναι τὸ ὕδωρ: the predicate genitive of possession, \"[that] the water was theirs\"."
@@ -1677,9 +1557,6 @@
 - word: "gen.33.11#3"
   tag: "N-APF"
   why: "τὰς εὐλογίας: accusative plural, the object of λάβε."
-- word: "gen.33.11#8"
-  sense: because
-  why: "ὅτι gives the reason Jacob presses the gift."
 - word: "gen.33.12#6"
   after: "[way]"
   why: "ἐπ’ εὐθεῖαν: the feminine adjective with ὁδόν understood; \"go upon straight\" does not read."
@@ -1708,9 +1585,6 @@
 - word: "gen.34.10#12"
   tag: "V-PAM-2P"
   why: "κατοικεῖτε: imperative, with ἐμπορεύεσθε and ἐνκτᾶσθε."
-- word: "gen.34.13#18"
-  sense: because
-  why: "ὅτι gives the reason for the deceit: because Shechem had defiled Dinah."
 - word: "gen.34.14#25"
   before: "[it]"
   why: "ἔστιν γὰρ ὄνειδος ἡμῖν: ὄνειδος is the predicate; \"for is reproach to us\" does not read."
@@ -1769,15 +1643,6 @@
 - word: "gen.49.1#14"
   tag: "I-NSN"
   why: "τί ἀπαντήσει ὑμῖν: τί is the subject, \"what will meet you\", not an object of a he/she/it."
-- word: "gen.49.6#19"
-  sense: because
-  why: "ὅτι gives the reason for the wish: because in their fury they killed."
-- word: "gen.49.7#5"
-  sense: because
-  why: "ὅτι gives the reason for the curse."
-- word: "gen.49.7#11"
-  sense: because
-  why: "ὅτι gives the reason for the curse."
 - word: "gen.49.8#1"
   tag: "N-VSM"
   why: "Ἰούδα opens the address: vocative, \"Judah\", not \"of Judah\"."
@@ -1971,9 +1836,6 @@
 - word: "gen.40.14#19"
   tag: "N-DSM"
   why: "μνησθήσῃ περὶ ἐμοῦ Φαραώ: make mention of me to Pharaoh (dative), not remember Pharaoh."
-- word: "gen.40.15#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of 40:14."
 - word: "gen.40.17#14"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Φαραώ: Pharaoh in apposition, not \"the king of Pharaoh\"."
@@ -2074,9 +1936,6 @@
 - word: "gen.44.12#20"
   tag: "N-GSM"
   why: "ἐν τῷ μαρσίππῳ τῷ Βενιαμείν: the article agrees with the sack; the name is genitive, \"of Benjamin\", not \"to Benjamin\"."
-- word: "gen.44.18#21"
-  sense: because
-  why: "ὅτι σὺ εἶ μετὰ Φαραώ: the reason Judah may speak."
 - word: "gen.44.20#25"
   english: "his/its"
   why: "τῷ πατρὶ αὐτοῦ: the open form, not \"its\" from the neuter παιδίον."
@@ -2164,15 +2023,9 @@
     - ["man", [25, absorbed], 26]
     - ["will love", 23]
     - ["me.", 24]
-- word: "gen.30.13#6"
-  sense: because
-  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - word: "gen.30.30#3"
   subject: ""
   why: "μικρὰ γὰρ ἦν ὅσα ἦν: the relative clause ὅσα ἦν is the subject; no pronoun."
-- word: "gen.29.15#6"
-  sense: because
-  why: "Ὅτι γὰρ ἀδελφός μου εἶ: the reason, \"because you are my brother\"."
 - word: "gen.29.16#4"
   subject: "[there]"
   why: "τῷ δὲ Λαβὰν ἦσαν δύο θυγατέρες: the daughters are the subject of an existential \"were\"; \"they were two daughters\" made someone else the daughters."
@@ -2331,9 +2184,6 @@
 - word: "gen.42.19#11"
   english: "yourselves"
   why: "αὐτοὶ δὲ βαδίσατε: the intensive with a second person imperative, \"but yourselves proceed\"; \"they proceed\" made a statement about others."
-- word: "gen.42.21#17"
-  sense: because
-  why: "ὅτι gives the reason for ἐν ἁμαρτίᾳ ἐσμεν."
 - word: "gen.42.25#8"
   english: "with grain"
   why: "ἐμπλῆσαι τὰ ἄγγια αὐτῶν σίτου: the genitive of the filling goes with the verb, not \"containers of grain\"."
@@ -2349,9 +2199,6 @@
 - word: "gen.42.34#24"
   sense: give-back
   why: "τὸν ἀδελφὸν ὑμῶν ἀποδώσω ὑμῖν: give your brother back, not \"repay\"."
-- word: "gen.42.38#11"
-  sense: because
-  why: "ὅτι gives Jacob's reason."
 - word: "gen.41.2#7"
   subject: ""
   before: "[there]"
@@ -2412,9 +2259,6 @@
 - word: "gen.41.53#5"
   tag: "N-NPN"
   why: "Παρῆλθον δὲ τὰ ἑπτὰ ἔτη: the years passed by; read as the object, \"they passed by the seven years\"."
-- word: "gen.41.52#8"
-  sense: because
-  why: "ὅτι gives the reason for the name, as in 41:51."
 - verse: "gen.41.4"
   why: "αἱ ἑπτὰ βόες αἱ αἰσχραὶ καὶ λεπταὶ ταῖς σαρξίν: the subject move took the noun and its first adjective but left καὶ λεπταὶ ταῖς σαρξίν after the verb, \"devoured and thin\", as if thin were said of the act (rule fault: a καί-joined adjective of the subject is not moved with it). The whole subject in Greek order before the verb."
   literal:
@@ -2803,9 +2647,6 @@
 - word: "gen.31.33#35"
   sense: also
   why: "εἰσῆλθεν δὲ καὶ εἰς τὸν οἶκον Ῥαχήλ: adverbial καί, \"went in also into\"."
-- word: "gen.31.35#15"
-  sense: because
-  why: "ὅτι gives the reason she cannot rise."
 - word: "gen.31.35#20"
   after: "[things]"
   why: "τῶν γυναικίων: the neuter adjective with no noun, \"the womanly [things]\"."
@@ -2833,18 +2674,12 @@
 - word: "gen.31.44#29"
   after: "[is]"
   why: "ἴδε ὁ θεὸς μάρτυς: verbless; \"see God testifier\" reads as seeing God."
-- word: "gen.31.49#14"
-  sense: because
-  why: "ὅτι ἀποστησόμεθα: the reason for the watch, \"because we will withdraw\"."
 - word: "gen.31.55#9"
   english: "his/its"
   why: "αὐτοῦ: Laban's sons; the nearest noun πρωί gave \"its\". The open form."
 - word: "gen.32.2#8"
   after: "[is]"
   why: "Παρεμβολὴ θεοῦ αὕτη: verbless."
-- word: "gen.32.11#9"
-  sense: because
-  why: "ὅτι φοβοῦμαι: the reason for the prayer."
 - word: "gen.32.13#14"
   tag: "N-DSM"
   why: "ἐξαπέστειλεν Ἠσαὺ τῷ ἀδελφῷ αὐτοῦ: Esau is dative with his apposition; Jacob sent to Esau, not Esau."
@@ -2872,15 +2707,9 @@
 - word: "gen.32.24#1"
   sense: leave-behind
   why: "ὑπελείφθη μόνος: \"was left behind alone\"."
-- word: "gen.32.28#17"
-  sense: because
-  why: "ὅτι ἐνίσχυσας: the reason for the new name."
 - word: "gen.32.32#13"
   subject: ""
   why: "ὃ ἐνάρκησεν: the relative is the subject."
-- word: "gen.32.32#26"
-  sense: because
-  why: "ὅτι ἥψατο: the reason for the custom."
 - word: "gen.32.32#36"
   subject: "he/she/it"
   why: "καὶ ἐνάρκησεν follows ἥψατο (the man): with no pronoun he would grow numb."
@@ -3115,9 +2944,6 @@
   sense: why
   after: "[is it]"
   why: "τί ὅτι εἶπας: \"Why [is it] that you said\", as 3:1; not \"what that\"."
-- word: "gen.37.3#11"
-  sense: because
-  why: "ὅτι gives the reason Israel loved Joseph: because he was a son of old age to him."
 - word: "gen.36.6#33"
   sense: gain
   why: "ὅσα περιεποιήσατο ἐν γῇ Χανάαν: what he had gained (as 31:18), not \"preserved\"."
@@ -3223,18 +3049,12 @@
 - word: "gen.22.9#32"
   sense: timber
   why: "ἐπάνω τῶν ξύλων: the wood for the offering, as #18."
-- word: "gen.37.27#15"
-  sense: because
-  why: "ὅτι gives the reason: he is our brother (was in the pin)."
 - word: "gen.38.11#6"
   sense: daughter-in-law
   why: "Tamar is Judah's son's wife, his daughter-in-law (was in the pin)."
 - word: "gen.3.19#16"
   sense: earth
   why: "εἰς τὴν γῆν ἐξ ἧς ἐλήμφθης: the ground the man was taken from (2:7), earth, not a land; the relative would make it \"land\" by rule (was in the pin)."
-- word: "gen.3.19#20"
-  sense: because
-  why: "ὅτι γῆ εἶ: the reason he returns to the earth (was in the pin)."
 - word: "gen.9.23#26"
   after: "[was]"
   why: "τὸ πρόσωπον αὐτῶν ὀπισθοφανές has no verb (was in the pin)."

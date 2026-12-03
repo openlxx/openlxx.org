@@ -122,7 +122,7 @@
 - verse: 4
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["who", 2]
     - ["[is]"]
     - ["who", 3]
@@ -133,7 +133,7 @@
     - ["[There]"]
     - ["is", 9]
     - ["hope;", 10]
-    - ["that", 11]
+    - ["because", [11, because]]
     - ["the dog", 12, 13]
     - ["living", [14, attributive], 15]
     - ["he", 16]
@@ -146,7 +146,7 @@
 - verse: 5
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["the [ones] living", 2, 3]
     - ["will know", 4]
     - ["that", 5]
@@ -161,7 +161,7 @@
     - ["is not", 15, 16]
     - ["to them", 17]
     - ["further,", 18]
-    - ["that", 20]
+    - ["because", [20, because]]
     - ["their", 24]
     - ["memory", [22, absorbed], [23, memory, "μνήμη"]]
     - ["was forgotten;", [21, forget, "ἐπιλανθάνομαι"]]
@@ -213,7 +213,7 @@
     - ["heart", 10]
     - ["your", 13]
     - ["wine,", 12]
-    - ["that", 14]
+    - ["because", [14, because]]
     - ["already", 15]
     - ["God", [17, unrendered], 18]
     - ["was pleased", 16]
@@ -263,7 +263,7 @@
     - ["days", 21]
     - ["of your", 23]
     - ["steam;", [22, steam, "ἀτμός"]]
-    - ["that", 24]
+    - ["because", [24, because]]
     - ["it", 25]
     - ["[is]"]
     - ["your", 27]
@@ -295,7 +295,7 @@
     - ["your", 13]
     - ["power", [11, absorbed], 12]
     - ["do,", [14, do]]
-    - ["that", 15]
+    - ["because", [15, because]]
     - ["[there]"]
     - ["is not", 16, 17]
     - ["doing", 18]
@@ -343,7 +343,7 @@
     - ["not", 30]
     - ["to the [ones] knowing", 31, 32]
     - ["grace;", 33]
-    - ["that", 34]
+    - ["because", [34, because]]
     - ["season", 35]
     - ["and", 36]
     - ["chance", [37, chance, "ἀπάντημα"]]

@@ -461,7 +461,7 @@
 - verse: 23
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["word", 2]
     - ["curtailed", 3]
     - ["[the]"]
@@ -487,7 +487,7 @@
     - ["Seion,", [15, name, "Σειών"]]
     - ["from", 16]
     - ["Assyrioi,", [17, name, "Ἀσσύριος"]]
-    - ["that", 18]
+    - ["because", [18, because]]
     - ["in", 19]
     - ["staff", 20]
     - ["he/she/it will strike", [21, strike, "πατάσσω"]]

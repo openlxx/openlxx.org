@@ -98,7 +98,7 @@
 - verse: 6
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["human", 3]
     - ["will take hold", [2, take-hold, "ἐπιλαμβάνω"]]
     - ["of his", 6]
@@ -203,7 +203,7 @@
     - ["having said,", 1]
     - ["Let us tie", [2, tie, "δέω"]]
     - ["the righteous,", 3, 4]
-    - ["that", 5]
+    - ["because", [5, because]]
     - ["troublesome", [6, troublesome, "δύσχρηστος"]]
     - ["he is", 8]
     - ["to us;", 7]

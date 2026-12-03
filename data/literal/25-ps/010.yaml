@@ -27,7 +27,7 @@
 - verse: 2
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["behold", [2, behold]]
     - ["the sinful", 3, 4]
     - ["stretched tight", [5, stretch-tight, "ἐντείνω"]]
@@ -45,7 +45,7 @@
 - verse: 3
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["which", 2]
     - ["you framed", 3]
     - ["they took down;", [4, take-down, "καθαιρέω"]]

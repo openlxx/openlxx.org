@@ -302,7 +302,7 @@
 - verse: 12
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["so", 2]
     - ["I will do,", [3, do]]
     - ["[the]"]
@@ -410,7 +410,7 @@
     - ["I spoke", 26]
     - ["upon", 27]
     - ["it,", 28]
-    - ["that", 29]
+    - ["because", [29, because]]
     - ["they hardened", [30, harden, "σκληρύνω"]]
     - ["their", 33]
     - ["neck", [31, absorbed], 32]

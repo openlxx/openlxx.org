@@ -96,7 +96,7 @@
 - verse: 5
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["shatterings", [4, shattering, "συντριμμός"]]
     - ["of death", 5]
     - ["encompassed", [2, encompass, "περιέχω"]]
@@ -160,7 +160,7 @@
     - ["were confounded,", [12, confound, "συνταράσσω"]]
     - ["and", 13]
     - ["were convulsed,", [14, convulse, "σπαράσσω"]]
-    - ["that", 15]
+    - ["because", [15, because]]
     - ["[the]"]
     - ["lord", 17]
     - ["was angered", 16]
@@ -319,7 +319,7 @@
     - ["out of", 7]
     - ["the [ones] hating", 8, 9]
     - ["me,", 10]
-    - ["that", 11]
+    - ["because", [11, because]]
     - ["they were strong", [12, be-strong, "κραταιόω"]]
     - ["beyond", 13]
     - ["me.", 14]
@@ -352,7 +352,7 @@
     - ["took", 7]
     - ["me", 8]
     - ["out,", {cont: 7}]
-    - ["that", 9]
+    - ["because", [9, because]]
     - ["he/she/it was pleased", 10]
     - ["in", 11]
     - ["me;", 12]
@@ -378,7 +378,7 @@
 - verse: 22
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["I guarded", 2]
     - ["ways", 3]
     - ["of [the] lord,", 4]
@@ -391,7 +391,7 @@
 - verse: 23
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["all", 2]
     - ["his/its", 5]
     - ["decisions", [3, absorbed], 4]
@@ -479,7 +479,7 @@
 - verse: 29
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["you", 2]
     - ["[are]"]
     - ["my", 5]
@@ -496,7 +496,7 @@
 - verse: 30
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["in", 2]
     - ["you", 3]
     - ["I will run", [4, run, "τρέχω"]]

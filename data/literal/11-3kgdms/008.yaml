@@ -332,7 +332,7 @@
     - ["name,", [19, absorbed], 20]
     - ["finely", 22]
     - ["you did", [23, do]]
-    - ["that", 24]
+    - ["because", [24, because]]
     - ["it came to be", 25]
     - ["upon", 26]
     - ["your", 29]
@@ -561,7 +561,7 @@
 - verse: 27
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["if", 2]
     - ["truly", 3]
     - ["God", [5, unrendered], 6]
@@ -838,7 +838,7 @@
     - ["your", 17]
     - ["people", [15, absorbed], 16]
     - ["Israel;", 18]
-    - ["that", 19]
+    - ["because", [19, because]]
     - ["you will make clear", [20, make-clear, "δηλόω"]]
     - ["to them", 21]
     - ["the good", 22, [24, attributive], 25]
@@ -867,7 +867,7 @@
     - ["death", 4]
     - ["if", [5, if]]
     - ["it come to be,", 6]
-    - ["that", 7]
+    - ["because", [7, because]]
     - ["will be", 8]
     - ["conflagration,", [9, conflagration, "ἐμπυρισμός"]]
     - ["grasshopper,", [10, grasshopper, "βροῦχος"]]
@@ -1029,7 +1029,7 @@
     - ["Israel,", 36]
     - ["and", 37]
     - ["may knowledge", 38]
-    - ["that", 39]
+    - ["because", [39, because]]
     - ["your", 42]
     - ["name", [40, absorbed], 41]
     - ["has been called upon", 43]
@@ -1042,7 +1042,7 @@
 - verse: 44
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["your", 5]
     - ["people", [3, absorbed], 4]
     - ["will go forth", 2]
@@ -1096,7 +1096,7 @@
 - verse: 46
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["they will sin", [2, sin, "ἁμαρτάνω"]]
     - ["to you,", 3]
     - ["because", [4, because]]

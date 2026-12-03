@@ -15,15 +15,6 @@
 - word: "3kgdms.3.3#3"
   tag: "N-NSM"
   why: "καὶ ἠγάπησεν Σαλωμὼν τὸν κύριον: Solomon is the subject; the Greek order kept (subject-unsure) read \"loved Solomon the Lord\"."
-- word: "3kgdms.3.2#5"
-  sense: because
-  why: "ὅτι οὐκ ᾠκοδομήθη οἶκος: the reason the people burned incense on the high places."
-- word: "3kgdms.3.4#9"
-  sense: because
-  why: "ὅτι αὐτὴ ὑψηλοτάτη: the reason Solomon went to Gibeon."
-- word: "3kgdms.3.9#23"
-  sense: because
-  why: "ὅτι τίς δυνήσεται κρίνειν: the reason for the request, \"because who will be able\"; \"that who\" does not read."
 - word: "3kgdms.3.13#13"
   subject: "[there]"
   why: "ὡς οὐ γέγονεν ἀνὴρ ὅμοιός σοι: ἀνήρ is the subject of an existential γέγονεν; the predicate rule gave \"he has not come to be man\" (rule fault: γίνομαι + anarthrous person noun with ὅμοιος)."
@@ -132,9 +123,6 @@
 - word: "3kgdms.12.1#4"
   tag: "N-NSM"
   why: "βασιλεὺς Ῥοβοάμ: the name in apposition, \"king Rehoboam\", not \"king of Rehoboam\" (rule fault: a name after βασιλεύς is taken as its genitive)."
-- word: "3kgdms.12.1#7"
-  sense: because
-  why: "ὅτι gives the reason Rehoboam goes to Shechem."
 - word: "3kgdms.12.1#13"
   sense: make-king
   why: "βασιλεῦσαι αὐτόν: transitive, to make him king."
@@ -166,9 +154,6 @@
 - word: "3kgdms.12.13#17"
   subject: "they"
   why: "ἃ συνεβουλεύσαντο αὐτῷ: ἃ is the object, as 12:8."
-- word: "3kgdms.12.15#8"
-  sense: because
-  why: "ὅτι gives the reason the king did not listen."
 - word: "3kgdms.12.16#2"
   tag: "V-2AAI-3P"
   why: "εἶδον πᾶς Ἰσραήλ: third plural, all Israel saw (not \"I saw\")."
@@ -206,9 +191,6 @@
 - word: "3kgdms.12.24#19"
   english: "of himself"
   why: "ἕκαστος ... ἑαυτοῦ: the reflexive takes the masculine ἕκαστος, \"each ... of himself\"; the Greek gender gives it, \"itself\" was wrong."
-- word: "3kgdms.12.24#20"
-  sense: because
-  why: "ὅτι gives the reason: the thing is from the Lord."
 - word: "3kgdms.12.24a#4"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Σαλωμών: the name in apposition, not its genitive."
@@ -364,9 +346,6 @@
 - word: "3kgdms.8.6#13"
   tag: "N-OI"
   why: "εἰς τὸ δαβείρ: the inner room, not the town Debir."
-- word: "3kgdms.8.7#1"
-  sense: because
-  why: "ὅτι gives the reason the ark was under the wings."
 - word: "3kgdms.8.8#3"
   tag: "T-NPN"
   why: "ὑπερεῖχον τὰ ἡγιασμένα: the sanctified [poles] are the subject; read as accusative they became the object."
@@ -380,9 +359,6 @@
   subject: ""
   before: "[There]"
   why: "οὐκ ἦν ἐν τῇ κιβωτῷ πλὴν δύο πλάκες: existential, \"He/she/it was not in the ark except two tablets\" does not read."
-- word: "3kgdms.8.11#12"
-  sense: because
-  why: "ὅτι gives the reason the priests could not stand."
 - word: "3kgdms.8.16#3"
   tag: "N-GSF"
   why: "Ἀφ’ ἧς ἡμέρας: genitive singular after ἀπό with ἧς, not accusative plural."
@@ -405,21 +381,12 @@
 - word: "3kgdms.8.29#36"
   tag: "N-GSF"
   why: "ἡμέρας καὶ νυκτός: genitive of time, as νυκτός."
-- word: "3kgdms.8.33#10"
-  sense: because
-  why: "ὅτι ἁμαρτήσονταί σοι: the reason for the defeat."
-- word: "3kgdms.8.35#10"
-  sense: because
-  why: "ὅτι ἁμαρτήσονταί σοι: the reason the heaven is shut."
 - word: "3kgdms.8.37#9"
   sense: conflagration
   why: "ἐνπυρισμός: a burning (blight), not the place-name sense the Numbers form row gives the capital Ἐνπυρισμός, which the lowercase form matches."
 - word: "3kgdms.8.37#18"
   tag: "N-NSM"
   why: "θλίψῃ αὐτὸν ἐχθρὸς αὐτοῦ: ἐχθρός the noun, the subject, \"his enemy\"; as an adjective it stayed behind (\"he afflict it enemy of it\")."
-- word: "3kgdms.8.39#29"
-  sense: because
-  why: "ὅτι σὺ μονώτατος οἶδας: the reason (\"for you alone know\")."
 - word: "3kgdms.8.41#4"
   english: "who"
   why: "τῷ ἀλλοτρίῳ ὅς: the foreigner, a person; the adjective has no (person) field."
@@ -429,9 +396,6 @@
 - word: "3kgdms.8.43#43"
   english: "has been called upon"
   why: "τὸ ὄνομά σου ἐπικέκληται ἐπὶ τὸν οἶκον: a true passive, the name is called upon the house; ἐπικαλέω's (voice middle) made the perfect active."
-- word: "3kgdms.8.46#4"
-  sense: because
-  why: "ὅτι οὐκ ἔστιν ἄνθρωπος: the reason, \"for there is no human who will not sin\"."
 - word: "3kgdms.8.47#3"
   tag: "N-APF"
   why: "ἐπιστρέψουσιν καρδίας αὐτῶν: accusative plural, the object \"their hearts\", not a genitive."
@@ -445,7 +409,6 @@
   tag: "V-2AAI-3P"
   why: "ἀδικίαις αὐτῶν αἷς ἥμαρτόν σοι: the people sinned, third plural (as ἠθέτησαν after), not \"I\"."
 - word: "3kgdms.8.51#1"
-  sense: because
   after: "[they are]"
   why: "ὅτι λαός σου: the reason to pity them. [they are]: ὅτι λαός σου καὶ κληρονομία σου: a verbless clause; \"because your people and your inheritance\" does not read. The plural is the people of 8:50."
 - word: "3kgdms.8.51#7"
@@ -476,12 +439,6 @@
 - word: "3kgdms.8.64#8"
   sense: middle
   why: "τὸ μέσον τῆς αὐλῆς: the middle of the court, a noun, not \"between\"."
-- word: "3kgdms.8.64#17"
-  sense: because
-  why: "ὅτι ἐποίησεν ἐκεῖ: the reason the court was sanctified."
-- word: "3kgdms.8.64#30"
-  sense: because
-  why: "ὅτι τὸ θυσιαστήριον ... μικρόν: the reason he offered in the court."
 - word: "3kgdms.8.66#19"
   english: "his/its"
   why: "ἕκαστος εἰς τὰ σκηνώματα αὐτοῦ: the people's each; \"its\" came from λαόν, a thing for the rule; the open form."
@@ -616,9 +573,6 @@
 - word: "3kgdms.9.21#11"
   english: "whom"
   why: "οὓς: the children of the peoples, persons; the rules gave \"which\" from the neuter τέκνα."
-- word: "3kgdms.9.22#10"
-  sense: because
-  why: "ὅτι gives the reason Solomon gave them no work."
 - word: "3kgdms.9.28#16"
   tag: "N-DSM"
   why: "τῷ βασιλεῖ Σαλωμών: the name in apposition, \"to the king Solomon\" (rule fault: βασιλεύς + name)."
@@ -660,12 +614,6 @@
 - word: "3kgdms.10.21#9"
   after: "[were]"
   why: "πάντα τὰ σκεύη ... χρυσᾶ: verbless clause; does not read without the verb."
-- word: "3kgdms.10.21#26"
-  sense: because
-  why: "ὅτι gives the reason silver was not reckoned."
-- word: "3kgdms.10.22#1"
-  sense: because
-  why: "ὅτι gives the reason for the gold."
 - word: "3kgdms.10.22#2"
   tag: "N-NSF"
   why: "ναῦς Θαρσεὶς τῷ βασιλεῖ: one ship (μία ... ναῦς follows), the nominative singular."
@@ -718,15 +666,9 @@
 - word: "3kgdms.11.5#4"
   english: "abomination"
   why: "τῇ Ἀστάρτῃ βδελύγματι Σιδωνίων: in apposition to Ashtoreth (\"to Ashtoreth, abomination of Sidonians\"), not an instrument \"with abomination\"."
-- word: "3kgdms.11.9#6"
-  sense: because
-  why: "ὅτι gives the reason the Lord became angry."
 - word: "3kgdms.11.14#4"
   tag: "N-ASM"
   why: "ἤγειρεν Κύριος σατάν: σατάν is the object; read with no case it became Κύριος's genitive, \"[the] Lord of satan\"."
-- word: "3kgdms.11.16#1"
-  sense: because
-  why: "ὅτι gives the reason every male was cut down."
 - word: "3kgdms.11.17#21"
   after: "[was]"
   why: "καὶ Ἁδὲρ παιδάριον μικρόν: verbless clause."
@@ -767,9 +709,6 @@
 - word: "3kgdms.11.29#36"
   after: "[were]"
   why: "καὶ ἀμφότεροι ἐν τῷ πεδίῳ: verbless clause."
-- word: "3kgdms.11.31#9"
-  sense: because
-  why: "ὅτι gives the reason for taking ten pieces."
 - word: "3kgdms.11.33#9"
   english: "abomination"
   why: "τῇ Ἀστάρτῃ βδελύγματι Σιδωνίων: in apposition to Ashtoreth, not an instrument \"with abomination\"."
@@ -1621,9 +1560,6 @@
 - word: "3kgdms.15.3#9"
   english: "which"
   why: "αἷς ἐποίησεν: the relative is attracted to the dative of ἁμαρτίαις (for ἅς), the object of ἐποίησεν; \"to which he made\" does not read."
-- word: "3kgdms.15.4#1"
-  sense: because
-  why: "ὅτι διὰ Δαυείδ: gives the reason the line continued after 15:3, not \"that\"."
 - word: "3kgdms.15.4#11"
   english: "his/its"
   why: "τέκνα αὐτοῦ: the nearest noun is κατάλειμμα, a thing; a person is meant, so the open form."
@@ -1765,9 +1701,6 @@
 - word: "3kgdms.16.28e#7"
   after: "[was]"
   why: "νασεὶβ ὁ βασιλεύς: a verbless clause."
-- word: "3kgdms.16.28f#15"
-  sense: because
-  why: "ὅτι συνετρίβη ἡ ναῦς: the reason he did not go."
 - word: "3kgdms.16.34#14"
   english: "her/it"
   why: "ἐθεμελίωσεν αὐτήν: Jericho, a town; the open form."
@@ -1932,9 +1865,6 @@
 - word: "3kgdms.21.5#13"
   sense: why
   why: "Τί τὸ πνεῦμά σου τεταραγμένον: \"Why\", not \"What\"."
-- word: "3kgdms.21.6#5"
-  sense: because
-  why: "Ὅτι ἐλάλησα: Ahab answers Jezebel's why with the reason."
 - word: "3kgdms.21.4#8"
   subject: "he/she/it"
   why: "τὸ πνεῦμα Ἀχαὰβ τεταραγμένον, καὶ ἐκοιμήθη: the spirit did not lie down; open pronoun."
@@ -2150,9 +2080,6 @@
 - word: "3kgdms.4.16#6"
   lemma: "Μααλά"
   why: "ἐν τῇ Μααλά: a place, the district of one of Salomon's twelve officers (4:7-19), not the daughter of Σαλπαάδ (Μααλά, Numbers 36:11), whose Numbers spelling the form row reads."
-- word: "3kgdms.4.24#1"
-  sense: because
-  why: "ὅτι gives the reason for 4:23's plenty; \"That was ruler\" read as a demonstrative subject."
 - word: "3kgdms.4.24#2"
   subject: "he"
   why: "ἦν ἄρχων: the predicate noun names a person, which gives the gender (rule 2); the rules wrote no pronoun, \"That was ruler\"."
@@ -2171,9 +2098,6 @@
 - word: "3kgdms.5.4#15"
   subject: "[there]"
   why: "οὐκ ἔστιν ἁμάρτημα πονηρόν: existential, as #11."
-- word: "3kgdms.5.6#29"
-  sense: because
-  why: "ὅτι σὺ οἶδας: the reason for the request, \"because you know\"."
 - word: "3kgdms.5.6#34"
   subject: "it"
   why: "οὐκ ἔστιν ἡμῖν ἰδίως ξύλα κόπτειν: the infinitive clause is the subject, ξύλα its object; the rules made ξύλα the subject, \"trees are not to us\" (a wrong subject)."
@@ -2218,9 +2142,6 @@
 - word: "3kgdms.6.6#14"
   sense: middle
   why: "τὸ μέσον ἕξ: the middle storey, not \"between\"."
-- word: "3kgdms.6.6#25"
-  sense: because
-  why: "ὅτι διάστημα ἔδωκεν: the reason the storeys step in, \"because he/she/it gave interval\"."
 - word: "3kgdms.6.6#26"
   tag: "N-ASN"
   why: "ὅτι διάστημα ἔδωκεν: διάστημα is the object; read as the subject it made the interval the giver (a wrong actor)."

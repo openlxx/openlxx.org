@@ -50,7 +50,7 @@
     - ["in", 9]
     - ["evil", 11]
     - ["word;", 10]
-    - ["that", 12]
+    - ["because", [12, because]]
     - ["every", [13, every]]
     - ["which", 14]
     - ["ever", 15]
@@ -88,14 +88,14 @@
 - verse: 6
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["to every", [2, every]]
     - ["matter", 3]
     - ["season", 5]
     - ["and", 6]
     - ["judgment", 7]
     - ["are,", 4]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["knowledge", 9]
     - ["of the human", 10, 11]
     - ["[is]"]
@@ -106,7 +106,7 @@
 - verse: 7
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["he is not", 2, 3]
     - ["knowing", 4]
     - ["what", 5]
@@ -208,7 +208,7 @@
 - verse: 11
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["[there]"]
     - ["is not", 2, 3]
     - ["contradiction", [5, contradiction, "ἀντίρρησις"]]
@@ -241,7 +241,7 @@
     - ["from", 9]
     - ["their", 11]
     - ["longness;", [10, longness, "μακρότης"]]
-    - ["that", 12]
+    - ["because", [12, because]]
     - ["and", 13]
     - ["even", 14]
     - ["I", 16]
@@ -373,7 +373,7 @@
     - ["done", [15, attributive], [16, do, "ποιέω"]]
     - ["upon", 17]
     - ["the earth;", 18, 19]
-    - ["that", 20]
+    - ["because", [20, because]]
     - ["and", 21]
     - ["in", 22]
     - ["day", 23]

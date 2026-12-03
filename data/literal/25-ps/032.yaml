@@ -44,7 +44,7 @@
 - verse: 4
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["upright", [2, upright, "εὐθής"]]
     - ["[is]"]
     - ["the word", 3, 4]
@@ -118,7 +118,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["he", 2]
     - ["said,", 3]
     - ["and", 4]

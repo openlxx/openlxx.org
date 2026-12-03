@@ -65,7 +65,7 @@
     - ["[is]"]
     - ["the today", 15, 16]
     - ["day,", 17]
-    - ["that", 18]
+    - ["because", [18, because]]
     - ["the pang", 20, 21]
     - ["comes", 19]
     - ["to the [one] bearing,", 22, [23, bear, "τίκτω"]]
@@ -516,7 +516,7 @@
 - verse: 24
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["through", 2]
     - ["messengers", [3, messenger]]
     - ["you taunted", [4, taunt, "ὀνειδίζω"]]
@@ -709,7 +709,7 @@
 - verse: 32
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["out of", 2]
     - ["Ierousalem", [3, name, "Ἰερουσαλήμ"]]
     - ["the [ones] left", 5, [6, leave, "καταλείπω"]]

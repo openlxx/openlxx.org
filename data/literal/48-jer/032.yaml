@@ -92,7 +92,7 @@
     - ["out of", 6]
     - ["hand", 7]
     - ["of the Chaldaioi,", 8, 9]
-    - ["that", 10]
+    - ["because", [10, because]]
     - ["to handing over", [11, handing-over]]
     - ["he/she/it will be handed over", 12]
     - ["into", 13]
@@ -156,7 +156,7 @@
     - ["field", [14, absorbed], 15]
     - ["in", [17, attributive], 18]
     - ["Anathoth,", [19, name, "Ἀναθώθ"]]
-    - ["that", 20]
+    - ["because", [20, because]]
     - ["to you", 21]
     - ["[is]"]
     - ["judgment", 22]
@@ -190,7 +190,7 @@
     - ["of Beniamin", 25]
     - ["the [one] in", 26, 27]
     - ["Anathoth,", [28, name, "Ἀναθώθ"]]
-    - ["that", 29]
+    - ["because", [29, because]]
     - ["to you", 30]
     - ["[is]"]
     - ["decision", 31]
@@ -328,7 +328,7 @@
 - verse: 15
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["so", 2]
     - ["[the]"]
     - ["lord", 4]
@@ -680,7 +680,7 @@
 - verse: 30
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["the sons", 3, 4]
     - ["of Israel", 5]
     - ["and", 6]
@@ -700,7 +700,7 @@
 - verse: 31
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["upon", 2]
     - ["my", 5]
     - ["wrath", [3, absorbed], 4]
@@ -993,7 +993,7 @@
 - verse: 42
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["so", 2]
     - ["[the]"]
     - ["lord", 4]

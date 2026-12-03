@@ -12,7 +12,7 @@
     - ["Guard", 4]
     - ["me,", 5]
     - ["lord,", 6]
-    - ["that", 7]
+    - ["because", [7, because]]
     - ["upon", 8]
     - ["you", 9]
     - ["I hoped.", [10, hope, "ἐλπίζω"]]
@@ -123,7 +123,7 @@
     - ["me", 5]
     - ["through", 6]
     - ["all,", 7]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["out of", 9]
     - ["right", 10]
     - ["of me", 11]
@@ -155,7 +155,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["you will not forsake", 2, 3]
     - ["my", 6]
     - ["soul", [4, absorbed], 5]

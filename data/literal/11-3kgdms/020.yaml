@@ -132,7 +132,7 @@
 - verse: 6
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["this", 2]
     - ["hour", [3, absorbed], 4]
     - ["tomorrow", 5]
@@ -182,7 +182,7 @@
     - ["wickedness", 16]
     - ["this", 17]
     - ["seeks,", 18]
-    - ["that", 19]
+    - ["because", [19, because]]
     - ["he/she/it has sent", 20]
     - ["to", [21, to]]
     - ["me", 22]

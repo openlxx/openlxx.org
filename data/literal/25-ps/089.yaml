@@ -55,7 +55,7 @@
 - verse: 4
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["thousand", 2]
     - ["years", 3]
     - ["in", 4]
@@ -100,7 +100,7 @@
 - verse: 7
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["we failed", [2, fail, "ἐκλείπω"]]
     - ["in", 3]
     - ["your", 6]
@@ -129,7 +129,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["all", 2]
     - ["our", 5]
     - ["days", [3, absorbed], 4]
@@ -168,7 +168,7 @@
     - ["toil", 20]
     - ["and", 21]
     - ["pain;", 22]
-    - ["that", 23]
+    - ["because", [23, because]]
     - ["meekness", 25]
     - ["came over", [24, come-over, "ἐπέρχομαι"]]
     - ["upon", 26]

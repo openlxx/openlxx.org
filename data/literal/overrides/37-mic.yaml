@@ -43,29 +43,14 @@
 - word: "mic.1.5#24"
   sense: not
   why: "οὐχὶ Ἰερουσαλήμ: \"not Jerusalem?\", as οὐ Σαμάρεια; not \"no\"."
-- word: "mic.1.9#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "mic.1.10#5"
   tag: "V-PPM-2P"
   why: "μὴ μεγαλύνεσθε: a prohibition, as μὴ ἀνοικοδομεῖτε."
-- word: "mic.1.12#7"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "mic.1.13#14"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "mic.1.16#3"
   tag: "V-AMM-2S"
   why: "ξύρησαι καὶ κεῖραι: both aorist middle imperatives, shave and shear; not the infinitive."
-- word: "mic.1.16#16"
-  sense: because
-  why: "ὅτι gives the reason."
 
 # Micah 2
-- word: "mic.2.3#28"
-  sense: because
-  why: "ὅτι gives the reason."
 - verse: "mic.2.4"
   why: "ἐν μέλει: in a melody (μέλος), not the verb μέλει \"it concerns\". οὐκ ἦν ὁ κωλύσων αὐτόν: there was no one to hinder it; the rules gave \"the [one] about to keep back was not it\" (rule fault, as Amos 5:2)."
   literal:
@@ -119,9 +104,6 @@
     - ["hope,", 19]
     - ["shattering", [20, shattering, "συντριμμός"]]
     - ["of war.", [21, war, "πόλεμος"]]
-- word: "mic.2.10#4"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "mic.2.11#5"
   sense: set-up
   subject: ""
@@ -139,18 +121,12 @@
   why: "πάντα τὰ ὀρθὰ διαστρέφοντες: perverting all that is right."
 
 # Micah 4
-- word: "mic.4.2#32"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "mic.4.3#30"
   subject: ""
   why: "Its subject is ἔθνος after it."
 - word: "mic.4.4#22"
   subject: ""
   why: "Its subject is τὸ στόμα Κυρίου before it."
-- word: "mic.4.5#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "mic.4.6#15"
   english: "whom"
   why: "οὓς ἀπωσάμην: the scattered people, persons; not \"which\"."
@@ -176,17 +152,11 @@
     - ["Babylon", 19]
     - ["to the daughter", 20, 21]
     - ["of Ierousalem.", [22, name, "Ἰερουσαλήμ"]]
-- word: "mic.4.9#17"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "mic.4.10#16"
   lemma: "κατασκηνόω"
   tag: "V-FAI-2S"
   why: "καὶ κατασκηνώσεις ἐν πεδίῳ: the verb, you will dwell, between ἐξελεύσῃ and ἥξεις; not the noun."
 - word: "mic.4.12#14"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "mic.4.13#7"
   sense: because
   why: "ὅτι gives the reason."
 
@@ -212,9 +182,6 @@
   tag: "V-ADM-2S"
   sense: dispute
   why: "Ἀνάστηθι κρίθητι πρὸς τὰ ὄρη: plead before the mountains; a passive form with middle sense, as Κρίθητε (Hosea 2:2)."
-- word: "mic.6.2#13"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "mic.6.2#16"
   after: "[is]"
   why: "ὅτι κρίσις τῷ κυρίῳ: a verbless clause, as Hosea 4:1."
@@ -235,18 +202,12 @@
   why: "Its subject is νόμιμα after it."
 
 # Micah 7
-- word: "mic.7.2#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "mic.7.2#12"
   subject: ""
   why: "Its subject is κατορθῶν before it."
 - word: "mic.7.5#7"
   tag: "V-PAM-2P"
   why: "μὴ ἐλπίζετε: a prohibition, as μὴ καταπιστεύετε."
-- word: "mic.7.8#7"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "mic.7.9#28"
   english: "his/its"
   why: "τὴν δικαιοσύνην αὐτοῦ: the Lord's; the rules took a thing (\"its\"); the open form."
@@ -271,9 +232,6 @@
 - word: "mic.7.18#21"
   english: "his/its"
   why: "ὀργὴν αὐτοῦ: God's wrath; the open form for the rules' \"its\"."
-- word: "mic.7.18#22"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "mic.7.20#18"
   sense: formerly
   why: "κατὰ τὰς ἡμέρας τὰς ἔμπροσθεν: the adverb used as an adjective, the days of before; not the preposition \"ahead of\"."

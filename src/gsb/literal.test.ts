@@ -335,13 +335,13 @@ has("gen.25.11", "God blessed Isaak his son");
 has("gen.26.5", "Abraam your father obeyed");
 has("gen.12.7", "Abram built there altar");
 has("gen.21.20", "but he came to be archer"); // a person predicate gives the gender
-has("gen.20.7", "that he is prophet");
+has("gen.20.7", "because he is prophet");
 has("gen.12.18", "that she is your woman");
 has("gen.20.9", "What [is] this you did to us?");
 has("gen.19.38", "But also the younger bore son");
 has("gen.8.9", "And the dove not having found rest");
 has("gen.12.11", "I know that");
-has("gen.19.13", "That we destroy this place");
+has("gen.19.13", "Because we destroy this place");
 has("gen.22.12", "that you fear God");
 has("gen.4.26", "son came to be"); // a dative possessor: the person is the subject
 lacks("gen.22.1", "Abraam said"); // Ἀβραὰμ Ἀβραάμ is a call
@@ -424,7 +424,7 @@ has("gen.49.23", "and lords of arrows");
 has("1kgdms.25.14", "to bless our lord");
 has("prov.27.18", "who guards the lord of himself/itself");
 lacks("prov.27.18", "[the] lord");
-has("judg.6.22", "Ah Ah, my lord lord, that");
+has("judg.6.22", "Ah Ah, my lord lord, because");
 has("ps.117.25", "O lord, save indeed, O lord, prosper indeed.");
 has("3kgdms.17.20", "said, Alas lord, the testifier");
 has("dan.2.4", "in Syriac, Lord king,");
@@ -592,7 +592,7 @@ has("exod.13.22", "in front of all the people.");
 lacks("deut.12.19", "all the Leuites");
 // A predicate adjective before a first or second person εἰμί.
 has("exod.6.12", "But I am speechless.");
-has("gen.3.10", "that I am naked");
+has("gen.3.10", "because I am naked");
 has("deut.7.14", "You will be blessed");
 // Round 1 (#72-#83): readings and tags.
 // A capital after a word with no punctuation is a name's: the lowercase
@@ -709,7 +709,7 @@ has("prov.14.15", "Guileless believes");
 has("hos.7.9", "Foreign devoured");
 has("zech.9.6", "aliens will reside");
 has("dan.11.34", "many will be gathered together");
-has("gen.25.21", "that barren was");
+has("gen.25.21", "because barren was");
 has("lev.13.45", "unclean he will be called");
 has("dan.6.18", "stayed overnight unfed");
 has("2chr.34.2", "turn aside right");
@@ -755,7 +755,7 @@ has("1kgdms.25.26", "come to be as Nabal");
 lacks("jer.25.38", "lodging place forsook");
 lacks("hos.6.3", "he will come");
 has("ps.118.25", "My soul was glued to the floor");
-has("ps.68.34", "That the lord hearkened to the needy");
+has("ps.68.34", "Because the lord hearkened to the needy");
 has("ps.79.11", "Her/its shadow covered mountains");
 // Two verbs joined by καί share the subject after the second; not a
 // negated or existential second verb.
@@ -945,16 +945,16 @@ has("ezek.16.14", "since he/she/it was completed");
 has("mal.1.7", "Table of [the] lord is polluted");
 has("ezek.2.5", "since he/she/it is house exasperating");
 has("song.8.9", "If he/she/it is wall");
-has("2chr.23.6", "that they are holy");
-has("1chr.4.14", "that they were artisans");
+has("2chr.23.6", "because they are holy");
+has("1chr.4.14", "because they were artisans");
 has("dan.5.11", "The human was knowledgeable");
 has("dan.7.17", "These great beasts are four kingdoms");
 has("eccl.1.10", "See this is new");
 has("eccl.3.18", "that they are livestock");
-has("ps.85.1", "that I am poor and needy");
+has("ps.85.1", "because I am poor and needy");
 has("ps.39.18", "But I am poor and needy", "you are my helper and my protector");
 has("ps.31.7", "You are my refuge");
-has("3kgdms.18.27", "that he is God");
+has("3kgdms.18.27", "because he is God");
 has("zech.5.9", "behold two women going out");
 has("2kgdms.21.2", "the Gabaoneitai are not sons of Israel");
 has("job.5.5", "will not be exempt");
@@ -1239,6 +1239,29 @@ has("gen.24.5", "Perhaps ever the woman does not wish");
 has("gen.3.22", "lest ever");
 // a participle keeps the object fronted between it and its article
 has("exod.22.6", "the [one] having kindled the fire will make good.");
+
+// Round 12b: ὅτι "because" or "that" by rule (owner, 2026-12-02): "that"
+// after a verb of saying, knowing, seeing, hearing or swearing, an oath, a
+// question, γνωστὸν ἔστω, before speech; "because" for a reason after a
+// clause, opening a sentence or verse, or after a command with its object.
+has("gen.3.14", "Because you did this");
+has("ps.106.1", "Acknowledge the lord, because kindhearted, because into the age");
+has("3kgdms.22.37", "Because the king has died");
+has("1kgdms.3.5", "Behold I, because you have called me");
+has("lam.1.9", "See, lord, my humiliation, because enemy");
+has("4kgdms.18.32", "do not hear Hezekias, because he deceives you");
+has("gen.1.4", "God saw the light that good");
+has("lam.1.20", "See, lord, that I am afflicted");
+has("gen.12.13", "say that, I am his sister");
+has("gen.12.18", "What [is] this you did to me, that you did not report to me that she is");
+has("deut.4.3", "did to Beelphegor, that every human");
+has("1kgdms.14.44", "these may he/she/it add, that by death");
+has("jer.49.13", "I swore, [the] lord says, that into");
+has("2esd.4.12", "Known let it be to the king that");
+has("1kgdms.25.30", "And he/she/it will be that [the] lord");
+has("2kgdms.18.19", "to the king that [the] lord judged");
+has("ezek.15.5", "Not that if");
+lacks("2kgdms.12.6", "because because");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

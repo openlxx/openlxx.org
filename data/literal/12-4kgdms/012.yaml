@@ -166,7 +166,7 @@
     - ["from", 29]
     - ["your", 32]
     - ["sales,", [30, absorbed], [31, sale, "πρᾶσις"]]
-    - ["that", 33]
+    - ["because", [33, because]]
     - ["into", 34]
     - ["the bedek", 35, [36, bedek, "βέδεκ"]]
     - ["of the house", 37, 38]
@@ -337,7 +337,7 @@
 - verse: 14
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["to the [ones] doing", 2, [3, do]]
     - ["the works", 4, 5]
     - ["they will give", 6]

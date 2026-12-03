@@ -129,7 +129,7 @@
     - ["and", 5]
     - ["the torrent", 7, [8, torrent, "χείμαρρος"]]
     - ["was dried up,", 6]
-    - ["that", 9]
+    - ["because", [9, because]]
     - ["rain", 12]
     - ["did not come to be", 10, 11]
     - ["upon", 13]
@@ -300,7 +300,7 @@
 - verse: 14
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["these", 2]
     - ["[the]"]
     - ["lord", 4]

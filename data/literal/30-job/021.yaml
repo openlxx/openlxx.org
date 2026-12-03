@@ -295,7 +295,7 @@
 - verse: 21
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["his", 4]
     - ["will", [2, absorbed], 3]
     - ["[is]"]
@@ -422,7 +422,7 @@
 - verse: 30
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["for", [2, for]]
     - ["day", 3]
     - ["of loss", 4]

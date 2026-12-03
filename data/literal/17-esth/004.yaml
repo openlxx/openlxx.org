@@ -316,7 +316,7 @@
   status: draft
   literal:
     - ["as", 1]
-    - ["that", 2]
+    - ["because", [2, because]]
     - ["if", [3, if]]
     - ["you ignore", [4, ignore, "παρακούω"]]
     - ["in", 5]
@@ -452,7 +452,7 @@
 - verse: "17c"
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["you", 2]
     - ["made", 3]
     - ["the heaven", 4, 5]
@@ -511,7 +511,7 @@
 - verse: "17f"
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["I was pleased", [2, be-pleased, "εὐδοκέω"]]
     - ["to kiss", [3, kiss, "φιλέω"]]
     - ["soles", [4, sole, "πέλμα"]]
@@ -560,7 +560,7 @@
     - ["spare", [11, spare, "φείδομαι"]]
     - ["your", 14]
     - ["people,", [12, absorbed], 13]
-    - ["that", 15]
+    - ["because", [15, because]]
     - ["they gaze", [16, gaze, "ἐπιβλέπω"]]
     - ["to us", 17]
     - ["into", 18]
@@ -624,7 +624,7 @@
     - ["out of", 5]
     - ["their", 7]
     - ["strength,", 6]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["their", 10]
     - ["death", 9]
     - ["[was]"]
@@ -713,7 +713,7 @@
 - verse: "17o"
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["my", 3]
     - ["danger", 2]
     - ["[is]"]

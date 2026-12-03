@@ -46,9 +46,6 @@
 - word: "lev.10.7#22"
   before: "[is]"
   why: "τὸ γὰρ ἔλαιον ... ἐφ’ ὑμῖν is verbless: \"for the oil ... [is] upon you\"."
-- word: "lev.10.17#12"
-  sense: because
-  why: "ὅτι γὰρ ἅγια ἁγίων ἐστίν gives the reason: \"For because\"."
 - word: "lev.10.20#5"
   subject: "he/she/it"
   why: "ἤρεσεν αὐτῷ: the thing said pleased Moses; without a pronoun \"Moses heard, and pleased him\" makes Moses the one pleasing."
@@ -205,36 +202,24 @@
     - ["upon", 19]
     - ["the tent", 20, 21]
     - ["of the witness;", 22, 23]
-- word: "lev.11.4#21"
-  sense: because
-  why: "ὅτι gives the reason the camel is unclean."
 - word: "lev.11.4#24"
   tag: "D-NSN"
   why: "τοῦτο is the subject of ἀνάγει, not its object."
 - word: "lev.11.4#30"
   after: "[is]"
   why: "Verbless ἀκάθαρτον τοῦτο ὑμῖν: \"unclean this to you\" does not read."
-- word: "lev.11.5#4"
-  sense: because
-  why: "ὅτι gives the reason, as 11:4."
 - word: "lev.11.5#7"
   tag: "D-NSN"
   why: "τοῦτο is the subject of ἀνάγει, as 11:4."
 - word: "lev.11.5#13"
   after: "[is]"
   why: "Verbless clause, as 11:4."
-- word: "lev.11.6#4"
-  sense: because
-  why: "ὅτι gives the reason, as 11:4."
 - word: "lev.11.6#7"
   tag: "D-NSN"
   why: "τοῦτο is the subject of ἀνάγει, as 11:4."
 - word: "lev.11.6#13"
   after: "[is]"
   why: "Verbless clause, as 11:4."
-- word: "lev.11.7#4"
-  sense: because
-  why: "ὅτι gives the reason, as 11:4."
 - word: "lev.11.7#7"
   tag: "D-NSN"
   why: "τοῦτο is the subject of διχηλεῖ, as 11:4."
@@ -298,21 +283,6 @@
 - word: "lev.11.42#17"
   english: "in feet"
   why: "ποσίν, dative of respect: teems in feet, many-footed; \"teems to feet\" misleads."
-- word: "lev.11.42#30"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "lev.11.44#1"
-  sense: because
-  why: "ὅτι gives the reason for 11:43."
-- word: "lev.11.44#13"
-  sense: because
-  why: "ὅτι gives the reason to be holy."
-- word: "lev.11.45#1"
-  sense: because
-  why: "ὅτι gives the reason, as 11:44."
-- word: "lev.11.45#17"
-  sense: because
-  why: "ὅτι gives the reason, as 11:44."
 - word: "lev.12.2#17"
   tag: "A-NSF"
   why: "ἀκάθαρτος, two endings, agrees with Γυνή: \"she\", not \"he\"."
@@ -1168,9 +1138,6 @@
 - word: "lev.17.13#30"
   english: "with the"
   why: "καλύψει αὐτὸ τῇ γῇ: the dative of means, \"cover it with the earth\"; \"to the earth\" says where, not with what."
-- word: "lev.17.14#19"
-  sense: because
-  why: "ὅτι gives the reason for the prohibition before it."
 - word: "lev.17.14#25"
   english: "his/its"
   why: "αἷμα αὐτοῦ: the flesh's blood, as at #7; not the blood's own; open form."
@@ -1186,9 +1153,6 @@
 - word: "lev.18.8#10"
   subject: "he/she/it"
   why: "ἀσχημοσύνη πατρός σού ἐστιν: ἀσχημοσύνη is the predicate (\"it is your father's shame\"); without a subject \"shame of your father is\" says that the shame exists."
-- word: "lev.18.10#14"
-  sense: because
-  why: "ὅτι gives the reason for the prohibition."
 - word: "lev.18.10#17"
   subject: "he/she/it"
   why: "σὴ ἀσχημοσύνη ἐστίν: the predicate, as 18:8."
@@ -1220,9 +1184,6 @@
     - ["and", 15]
     - ["the earth", 17, 18]
     - ["was defiled;", [16, defile, "μιαίνω"]]
-- word: "lev.18.29#1"
-  sense: because
-  why: "ὅτι gives the reason (\"Because every [one] who ...\")."
 - word: "lev.18.29#3"
   english: "who"
   why: "πᾶς ὃς ἄν: every person who; \"which\" reads as the abominations."
@@ -1233,15 +1194,6 @@
   sense: unrendered
   english: ""
   why: "πρὸ τοῦ ὑμᾶς: the article of an elided phrase, \"before you\" (as Exodus 17:6); \"before the you\" does not read."
-- word: "lev.18.30#25"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "lev.19.2#13"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "lev.19.8#7"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "lev.19.8#9"
   after: "[things]"
   why: "τὰ ἅγια Κυρίου: the substantival neuter plural, \"the holy [things]\"."
@@ -1251,9 +1203,6 @@
 - word: "lev.19.20#18"
   english: "has not been redeemed"
   why: "λελύτρωται, perfect passive: she has not been ransomed. λυτρόω's (voice middle) makes the perfect active, \"has not redeemed\", which reverses who acts. Rule fault: (voice middle) cannot tell a perfect passive by its context."
-- word: "lev.19.20#29"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "lev.19.25#11"
   after: "[are]"
   why: "πρόσθεμα ὑμῖν τὰ γενήματα αὐτοῦ: a verbless clause."
@@ -1277,9 +1226,6 @@
 - word: "lev.19.32#4"
   tag: "V-FMI-2S"
   why: "ἐξαναστήσῃ: future middle second singular, \"you will rise up\", among the second singular commands; the aorist subjunctive third singular gave \"he/she/it raise up\"."
-- word: "lev.19.34#18"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "lev.19.36#7"
   sense: chous
   why: "χοῦς δίκαιος among scales and weights: the liquid measure, not dust."
@@ -1292,15 +1238,9 @@
 - word: "lev.20.2#35"
   english: "him"
   why: "αὐτόν: the man who gave his seed; the nearest noun ἔθνος gave \"it\". The masculine with no person noun named keeps its Greek gender."
-- word: "lev.20.3#18"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "lev.20.3#27"
   after: "[things]"
   why: "τὰ ἅγιά μου: the substantival neuter plural."
-- word: "lev.20.7#4"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "lev.20.7#6"
   after: "[am]"
   why: "ὅτι ἅγιος ἐγὼ Κύριος ὁ θεὸς ὑμῶν: a nominal clause."
@@ -1322,15 +1262,9 @@
 - word: "lev.20.23#5"
   after: "[things]"
   why: "τοῖς νομίμοις: the substantival neuter plural, as 18:3."
-- word: "lev.20.23#12"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "lev.20.24#13"
   english: "it"
   why: "αὐτήν: the land (γῆ), a thing."
-- word: "lev.20.26#5"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "lev.21.1#7"
   tag: "V-2AAM-2S"
   why: "Εἶπον τοῖς ἱερεῦσιν: the aorist imperative, God to Moses, \"Say\", with καὶ ἐρεῖς after it; not \"I said\"."
@@ -1343,18 +1277,12 @@
 - word: "lev.21.10#18"
   tag: "A-GSN"
   why: "χριστοῦ agrees with ἐλαίου: \"of the anointed oil\", as 21:12 τὸ ἔλαιον τὸ χριστόν."
-- word: "lev.21.8#13"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "lev.21.8#15"
   after: "[am]"
   why: "ὅτι ἅγιος ἐγὼ Κύριος: a nominal clause."
 - word: "lev.21.9#6"
   subject: ""
   why: "θυγάτηρ before ἐάν is the subject of βεβηλωθῇ; \"daughter ... if he/she/it be profaned\" read as another person."
-- word: "lev.21.12#15"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "lev.21.13#1"
   after: "[one]"
   why: "οὗτος is the nominative subject, παρθένον the object; \"This virgin\" read them as one phrase."
@@ -1370,9 +1298,6 @@
 - word: "lev.21.21#2"
   english: "to whom"
   why: "ᾧ after πᾶς of a man of Aaron's seed: a person."
-- word: "lev.21.21#22"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "lev.21.21#25"
   english: "him/it"
   after: "[is]"
@@ -1380,21 +1305,12 @@
 - word: "lev.21.21#31"
   subject: "he/she/it"
   why: "τὰ δῶρα τοῦ θεοῦ is the object of προσενεγκεῖν, not the subject of προσελεύσεται; without the pronoun \"the gifts of God will not approach\" made the gifts the actor."
-- word: "lev.21.23#13"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "lev.21.23#24"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "lev.22.5#8"
   subject: ""
   why: "ὃ μιανεῖ αὐτόν: the relative ὃ is the subject."
 - word: "lev.22.6#7"
   subject: ""
   why: "ψυχή ... ἀκάθαρτος ἔσται: the soul is the subject; ἀκάθαρτος is of two endings, so it gives no masculine \"he\"."
-- word: "lev.22.7#13"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "lev.22.7#16"
   english: "him/it"
   why: "ἄρτος ἐστὶν αὐτοῦ: the eater's bread, not the sun's or the holy things'; open form."
@@ -1410,18 +1326,12 @@
 - word: "lev.22.12#6"
   subject: ""
   why: "θυγάτηρ before ἐάν is the subject of γένηται; the impersonal \"it\" made a thing of her."
-- word: "lev.22.16#14"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "lev.22.20#4"
   subject: ""
   why: "ὅσα ἂν ἔχῃ μῶμον: the relative ὅσα is the subject."
 - word: "lev.22.21#10"
   sense: specify
   why: "διαστείλας εὐχήν: setting out a vow distinctly, as διαστέλλω of a vow in Lev 5:4; \"having parted vow\" read as dividing it."
-- word: "lev.22.25#15"
-  sense: because
-  why: "ὅτι gives the reason."
 - verse: "lev.22.30"
   why: "αὐτῇ τῇ ἡμέρᾳ ἐκείνῃ: the intensive αὐτός with article + noun, \"that day itself\"; the rules made it the pronoun \"to her\", a person who is not in the verse (rule fault: intensive αὐτός before article + noun). Also ἀπολείψετε in its sense leave-over, \"you will not leave over from the meats\" (as Exod 12:10), not \"fall short\"."
   literal:
@@ -1749,9 +1659,6 @@
 - word: "lev.24.21#6"
   subject: "he/she/it"
   why: "καὶ ἀποθάνῃ: the one struck dies, not the striker."
-- word: "lev.24.22#9"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "lev.25.5#14"
   sense: holy-thing
   why: "τὴν σταφυλὴν τοῦ ἁγιάσματός σου: the grape of the consecrated [vine], not of a sanctuary."
@@ -1912,9 +1819,6 @@
 - word: "lev.26.44#13"
   tag: "V-2AAI-1S"
   why: "οὐχ ὑπερεῖδον αὐτούς: God speaks, \"I did not overlook them\", beside προσώχθισα and ὑμῖν ... ἐγώ εἰμι; the rule had no cue."
-- word: "lev.26.44#29"
-  sense: because
-  why: "ὅτι gives the reason."
 - verse: "lev.26.6"
   why: "οὐκ ἔσται ὑμᾶς ὁ ἐκφοβῶν: ὑμᾶς is the object of the participle, \"the [one] frightening you away will not be\"; in Greek order it read \"will not be you\", as if the frightener were you. Rule fault: an accusative between εἰμί and its articular participle subject belongs to the participle."
   literal:

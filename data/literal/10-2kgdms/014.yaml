@@ -359,7 +359,7 @@
 - verse: 14
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["by death", 2]
     - ["we will die,", [3, die, "ἀποθνῄσκω"]]
     - ["and", 4]
@@ -395,7 +395,7 @@
     - ["lord", 9]
     - ["this", 13]
     - ["utterance,", [11, absorbed], 12]
-    - ["that", 14]
+    - ["because", [14, because]]
     - ["the people", 17, 18]
     - ["will see", 15]
     - ["me,", 16]
@@ -418,7 +418,7 @@
 - verse: 16
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["the king", 3, 4]
     - ["will hear;", 2]
     - ["let him/her/it deliver", 5]
@@ -452,7 +452,7 @@
     - ["indeed", 6]
     - ["for", [14, for]]
     - ["sacrifices,", 15]
-    - ["that", 16]
+    - ["because", [16, because]]
     - ["just as", 17]
     - ["angel", 18]
     - ["of God", 19]
@@ -539,7 +539,7 @@
     - ["lord", [40, absorbed], 41]
     - ["the king", 43, 44]
     - ["spoke;", 39]
-    - ["that", 45]
+    - ["because", [45, because]]
     - ["your", 48]
     - ["bondman", [46, absorbed], [47, bondman, "δοῦλος"]]
     - ["Ioab", [49, name, "Ἰωάβ"]]
@@ -638,7 +638,7 @@
     - ["my", 31]
     - ["lord", 30]
     - ["king,", 32]
-    - ["that", 33]
+    - ["because", [33, because]]
     - ["my", 37]
     - ["lord", [35, absorbed], 36]
     - ["the king", 38, 39]
@@ -735,7 +735,7 @@
     - ["as", 16]
     - ["ever", 17]
     - ["he/she/it was shearing,", [18, shear, "κείρω"]]
-    - ["that", 19]
+    - ["because", [19, because]]
     - ["he/she/it was weighing heavy", [20, weigh-heavy, "καταβαρύνω"]]
     - ["upon", 21]
     - ["him,", 22]

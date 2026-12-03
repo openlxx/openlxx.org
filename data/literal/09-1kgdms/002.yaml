@@ -34,7 +34,7 @@
 - verse: 2
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["[there]"]
     - ["is not", 2, 3]
     - ["holy", 4]
@@ -69,7 +69,7 @@
     - ["out of", 10]
     - ["your", 13]
     - ["mouth;", [11, absorbed], 12]
-    - ["that", 14]
+    - ["because", [14, because]]
     - ["God", 15]
     - ["of knowledge", 16]
     - ["[is]"]
@@ -102,7 +102,7 @@
     - ["being weak", [5, be-weak, "ἀσθενέω"]]
     - ["they left alone", [6, leave-alone, "παρίημι"]]
     - ["earth.", 7]
-    - ["That", 8]
+    - ["Because", [8, because]]
     - ["barren", 9]
     - ["bore", 10]
     - ["seven,", 11]
@@ -170,7 +170,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["not", 2]
     - ["in", 3]
     - ["strength", 4]
@@ -403,7 +403,7 @@
     - ["And", 23]
     - ["he/she/it said,", 24]
     - ["No,", 25]
-    - ["that", 26]
+    - ["because", [26, because]]
     - ["now", 27]
     - ["you will give;", 28]
     - ["and", 29]
@@ -424,7 +424,7 @@
     - ["of the lads", 7, [8, lad, "παιδάριον"]]
     - ["great", 9]
     - ["exceedingly,", 10]
-    - ["that", 11]
+    - ["because", [11, because]]
     - ["they were rejecting", [12, reject, "ἀθετέω"]]
     - ["the sacrifice", 13, 14]
     - ["of [the] lord.", 15]
@@ -569,7 +569,7 @@
   literal:
     - ["Not,", 1]
     - ["children,", 2]
-    - ["that", 3]
+    - ["because", [3, because]]
     - ["[is]"]
     - ["not", 4]
     - ["good", 5]
@@ -579,7 +579,7 @@
     - ["hear;", 10]
     - ["do not do", 11, [12, do]]
     - ["so,", 13]
-    - ["that", 14]
+    - ["because", [14, because]]
     - ["[are]"]
     - ["not", 15]
     - ["good", [16, good, "ἀγαθός"]]
@@ -621,7 +621,7 @@
     - ["the voice", 25, 26]
     - ["of their", 29]
     - ["father,", [27, absorbed], 28]
-    - ["that", 30]
+    - ["because", [30, because]]
     - ["wishing", 31]
     - ["[the]"]
     - ["lord", 33]

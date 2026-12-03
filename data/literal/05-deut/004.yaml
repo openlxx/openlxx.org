@@ -158,7 +158,7 @@
 - verse: 7
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["what sort of", 2]
     - ["great", 4]
     - ["nation", 3]
@@ -986,7 +986,7 @@
     - ["and", 4]
     - ["you will turn again", [5, turn-again, "ἐπιστρέφω"]]
     - ["to the mind,", 6, 7]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["the lord your God,", 9, 10, 11, 12]
     - ["this", 13]
     - ["[is]"]

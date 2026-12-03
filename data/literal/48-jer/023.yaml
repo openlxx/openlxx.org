@@ -185,7 +185,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["from", 2]
     - ["face", 3]
     - ["of these", 4]
@@ -207,7 +207,7 @@
 - verse: 11
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["priest", 2]
     - ["and", 3]
     - ["prophet", 4]
@@ -323,7 +323,7 @@
     - ["them", 13]
     - ["bitter", 15]
     - ["water,", 14]
-    - ["that", 16]
+    - ["because", [16, because]]
     - ["from", 17]
     - ["the prophets", 18, 19]
     - ["of Ierousalem", [20, name, "Ἰερουσαλήμ"]]
@@ -341,7 +341,7 @@
     - ["Do not hear", 5, 6]
     - ["the words", 7, 8]
     - ["of the prophets,", 9, 10]
-    - ["that", 11]
+    - ["because", [11, because]]
     - ["they make futile", [12, make-futile, "ματαιόω"]]
     - ["to themselves", 13]
     - ["sight,", [14, sight, "ὅρασις"]]
@@ -384,7 +384,7 @@
 - verse: 18
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["who", 2]
     - ["stood", 3]
     - ["in", 4]
@@ -746,7 +746,7 @@
     - ["of [the] lord", 3]
     - ["do not call by name", 4, [5, call-by-name, "ὀνομάζω"]]
     - ["further,", 6]
-    - ["that", 7]
+    - ["because", [7, because]]
     - ["the burden", 8, [9, burden, "λῆμμα"]]
     - ["to the human", 10, 11]
     - ["will be", 12]

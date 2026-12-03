@@ -37,9 +37,6 @@
 - word: "job.16.17#11"
   before: "[is]"
   why: "Verbless εὐχὴ δέ μου καθαρά."
-- word: "job.17.4#1"
-  sense: because
-  why: "ὅτι gives the reason, taken up by διὰ τοῦτο."
 - word: "job.17.8#2"
   subject: ""
   why: "θαῦμα is its stated subject; no doubled pronoun."
@@ -376,9 +373,6 @@
 - word: "job.1.5#53"
   sense: do
   why: "οὕτως ἐποίει Ἰώβ: \"so Job was doing\", of an act, not a making."
-- word: "job.1.8#15"
-  sense: because
-  why: "ὅτι gives the reason for the question: there is none like him."
 - word: "job.1.8#17"
   subject: "[there]"
   why: "οὐκ ἔστιν κατ’ αὐτόν: existential, \"[there] is not [one] according to him\"; \"he/she/it is not according to him\" read as Job unlike himself."
@@ -406,9 +400,6 @@
 - word: "job.1.21#11"
   sense: also
   why: "γυμνὸς καὶ ἀπελεύσομαι: adverbial καί, \"naked also I will go away\"."
-- word: "job.2.3#14"
-  sense: because
-  why: "As 1:8."
 - word: "job.2.3#16"
   subject: "[there]"
   why: "As 1:8: existential οὐκ ἔστιν."
@@ -421,9 +412,6 @@
 - word: "job.2.9a#73"
   subject: "he/she/it"
   why: "πότε δύσεται: the sun's setting (τὸν ἥλιον, prolepsis); the feminine participle of the woman before gave \"she\"."
-- word: "job.3.10#1"
-  sense: because
-  why: "ὅτι οὐ συνέκλεισεν: the reason for the curse on the night, \"because it did not shut\"."
 - word: "job.3.11#11"
   tag: "V-2AAI-1S"
   why: "Job speaks of himself (ἐτελεύτησα, ἀπωλόμην): \"I went forth\"."
@@ -583,9 +571,6 @@
 - word: "job.36.2#6"
   tag: "V-AAS-1S"
   why: "ἵνα διδάξω: the aorist subjunctive after ἵνα."
-- word: "job.36.13#8"
-  sense: because
-  why: "ὅτι ἔδησεν αὐτούς gives the reason."
 - word: "job.36.17#6"
   tag: "N-NSN"
   why: "οὐχ ὑστερήσει ... κρίμα: the decision is the subject; read as object the verse said someone lags behind from the decision."
@@ -1314,9 +1299,6 @@
 - word: "job.32.4#6"
   english: "to Iob"
   why: "δοῦναι ἀπόκρισιν Ἰώβ: the indeclinable name is the one answered, the dative, not a genitive of ἀπόκρισις (rule fault: name after a common noun read as its genitive)."
-- word: "job.32.4#7"
-  sense: because
-  why: "ὅτι gives the reason Elihu waited: they were older."
 - word: "job.32.4#8"
   tag: "A-NPM-C"
   why: "πρεσβύτεροι αὐτοῦ εἰσιν ἡμέραις: a predicate comparative with its genitive, \"older than him\", not the office \"elders\" the plural form row gives."
@@ -1330,9 +1312,6 @@
   lemma: "ὅς"
   tag: "R-GSN"
   why: "ἄχρι οὗ: the relative after the preposition, \"as far as which\" (until), not the adverb \"where\"."
-- word: "job.32.16#5"
-  sense: because
-  why: "ὅτι ἔστησαν gives the reason Elihu waited."
 - word: "job.32.18#13"
   sense: stomach
   why: "τὸ πνεῦμα τῆς γαστρός: Elihu's belly, as 32:19 ἡ γαστήρ μου; not womb."
@@ -1374,18 +1353,12 @@
 - word: "job.33.30#15"
   english: "him/it"
   why: "αἰνῇ αὐτόν: the nearest masculine noun θανάτου is not the referent; open form."
-- word: "job.34.3#1"
-  sense: because
-  why: "ὅτι gives the reason for the call to hear."
 - word: "job.34.3#2"
   tag: "N-NSN"
   why: "οὖς λόγους δοκιμάζει: the ear is the subject, λόγους the object."
 - word: "job.34.4#9"
   after: "[is]"
   why: "ὅ τι καλόν is a verbless clause."
-- word: "job.34.5#1"
-  sense: because
-  why: "ὅτι εἴρηκεν Ἰώβ gives the reason; \"That Job has said\" reads as a fragment."
 - word: "job.34.6#6"
   after: "[is]"
   why: "βίαιον τὸ βέλος μου ἄνευ ἀδικίας is a verbless clause."
@@ -1416,9 +1389,6 @@
 - word: "job.34.26#4"
   before: "[they are]"
   why: "ὁρατοὶ δὲ ἐναντίον αὐτοῦ is a verbless clause."
-- word: "job.34.27#1"
-  sense: because
-  why: "ὅτι gives the reason they were quenched."
 - word: "job.34.35#8"
   after: "[are]"
   why: "τὰ ῥήματα αὐτοῦ οὐκ ἐν ἐπιστήμῃ is a verbless clause."
@@ -1550,9 +1520,6 @@
 - word: "job.8.18#6"
   english: "to him"
   why: "ψεύσεται αὐτόν, \"will lie to him\" (deny him); \"will lie him\" does not read."
-- word: "job.8.19#1"
-  sense: because
-  why: "ὅτι gives the reason (the end of the ungodly is such)."
 - word: "job.8.19#4"
   after: "[is]"
   why: "καταστροφὴ ἀσεβοῦς τοιαύτη is a verbless clause."
@@ -2096,9 +2063,6 @@
 - word: "job.13.23#13"
   subject: "they"
   why: "τίνες εἰσίν: \"who they are\"; the interrogative is the predicate, and \"who are\" has no subject."
-- word: "job.13.26#1"
-  sense: because
-  why: "ὅτι gives the reason for the complaint before, \"Because you wrote down\"."
 - word: "job.13.26#10"
   tag: "N-APF"
   why: "νεότητος ἁμαρτίας: accusative plural, the object of περιέθηκας, \"sins of youth\"."
@@ -2233,18 +2197,12 @@
 - word: "job.15.22#6"
   tag: "V-RPI-3S"
   why: "ἐντέταλται ... εἰς χεῖρας σιδήρου: passive sense, he has been given over (commanded) into hands of iron; the deponent tag made him the one commanding."
-- word: "job.15.25#1"
-  sense: because
-  why: "ὅτι gives the reason for the wicked man's fall, \"because\"."
 - word: "job.15.26#5"
   english: "with insolence"
   why: "ὕβρει: dative of manner, \"with insolence\"."
 - word: "job.15.26#9"
   sense: shield
   why: "ἀσπίδος: the shield's thick boss (ἐν πάχει νώτου ἀσπίδος), not the asp."
-- word: "job.15.27#1"
-  sense: because
-  why: "ὅτι gives the reason, \"because he/she/it covered his/its face\"."
 - word: "job.15.28#14"
   english: "others"
   why: "ἄλλοι: plural, \"others will carry off\"."
@@ -2572,3 +2530,6 @@
 - word: "job.1.14#11"
   tag: "N-NPN"
   why: "As job.1.14#10: ζεύγη is the nominative subject of ἠροτρία."
+- word: "job.11.18#4"
+  sense: that
+  why: "πεποιθώς τε ἔσῃ ὅτι ἔστιν σοι ἐλπίς: what one is confident of, \"that\" (round 12b)."

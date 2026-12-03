@@ -25,43 +25,22 @@
 - word: "pssol.4.19#9"
   subject: ""
   why: "The relative οὗ is the subject of ἐμπλήσει."
-- word: "pssol.4.23#1"
-  sense: because
-  why: "ὅτι gives the reason for the curse of 4:21-22."
-- word: "pssol.4.25#12"
-  sense: because
-  why: "ὅτι gives the reason they provoked God."
-- word: "pssol.4.28#10"
-  sense: because
-  why: "ὅτι gives the reason: God is judge."
 - word: "pssol.4.28#11"
   after: "[is]"
   why: "ὅτι κριτὴς ... Κύριος ὁ θεὸς ἡμῶν: verbless; the clause does not read without it."
 # Psalms of Solomon 5
-- word: "pssol.5.2#1"
-  sense: because
-  why: "ὅτι gives the reason for the praise of 5:1."
 - word: "pssol.5.2#4"
   after: "[is]"
   why: "εὔχρηστος καὶ ἐλεήμων ἡ καταφυγή: verbless; \"handy and merciful the refuge\" does not read."
-- word: "pssol.5.6#1"
-  sense: because
-  why: "ὅτι gives the reason (man's portion is from God)."
 - word: "pssol.5.6#14"
   tag: "V-AAN"
   why: "τοῦ πλεονάσαι: the articular aorist infinitive, not the optative."
 - word: "pssol.5.7#11"
   tag: "V-FMI-2S"
   why: "σὺ οὐκ ἀποστρέψῃ: future middle second singular with σύ and οὐ (\"you will not turn back\"), not a subjunctive; \"you do not turn back\" read as a prohibition."
-- word: "pssol.5.7#15"
-  sense: because
-  why: "ὅτι gives the reason: you are our God."
 - word: "pssol.5.14#3"
   tag: "V-FMI-2S"
   why: "καὶ σὺ ἐπακούσῃ: future middle second singular with σύ (ἐπακούσομαι), not the aorist subjunctive third singular."
-- word: "pssol.5.14#4"
-  sense: because
-  why: "ὅτι gives the reason God will hear."
 - word: "pssol.5.11#15"
   sense: rising
   why: "εἰς ἀνατολὴν χλόης: the springing up of green growth, not the east."
@@ -78,9 +57,6 @@
   tag: "R-GSM"
   english: "whom"
   why: "μακάριος οὗ μνημονεύει ὁ θεός: the relative, genitive as μνημονεύω's object (\"whom God keeps in mind\"), not the adverb \"where\"."
-- word: "pssol.5.22#5"
-  sense: because
-  why: "ὅτι gives the reason for the blessing."
 - verse: "pssol.4.9"
   why: "Works around two rule faults: the nominative plural adjective ὅσιοι after the optative is its subject but was not moved (\"may they justify devout the decision\" read devout as the object), and the accusative ἁμαρτωλούς after the passive ἐξαίρεσθαι is the infinitive's subject (\"in being uplifted sinful\" read the devout as uplifted)."
   literal:
@@ -130,9 +106,6 @@
 - word: "pssol.9.2#10"
   after: "[is]"
   why: "ἐν παντὶ ἔθνει ἡ διασπορὰ τοῦ Ἰσραήλ: verbless; \"in every nation the dispersion of Israel\" does not read."
-- word: "pssol.9.4#1"
-  sense: because
-  why: "ὅτι gives the reason God is justified (9:3)."
 - verse: "pssol.9.5"
   why: "πᾶς ποιῶν ἄδικα is the subject phrase; the rules moved πᾶς ποιῶν before the verb and left its object ἄδικα after it, so \"will not hide ... unrighteous\" read as the verb's object. Rule fault: a subject participle's object should move with it."
   literal:
@@ -155,9 +128,6 @@
 - word: "pssol.9.11#1"
   english: "To whom"
   why: "τίνι asks after persons: the answer is τοῖς ἐπικαλουμένοις \"the [ones] calling upon\"."
-- word: "pssol.9.13#1"
-  sense: because
-  why: "ὅτι gives the reason for the confession of 9:12."
 - word: "pssol.9.13#2"
   after: "[is]"
   why: "αἰσχύνη ἡμῖν: verbless; \"ignominy to us\" does not read."
@@ -185,9 +155,6 @@
 - word: "pssol.9.16#30"
   sense: attack
   why: "ἐπιθῶνται ἡμῖν: the middle with a dative is to set upon, attack (the form row's \"attempt\" is for the middle with an infinitive, Gen 11:6)."
-- word: "pssol.9.17#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of 9:16."
 - word: "pssol.9.18#12"
   before: "[for]"
   why: "τὸν αἰῶνα: accusative of time, not the object of καταπαύσεις; \"you will not rest the age\" read it as the object."
@@ -211,9 +178,6 @@
 - word: "pssol.10.7#8"
   after: "[ones]"
   why: "πτωχούς, the object, stands first; \"poor God will have mercy on\" read it as an adjective on God."
-- word: "pssol.10.8#1"
-  sense: because
-  why: "ὅτι gives the reason for the praise of 10:7."
 - word: "pssol.10.8#4"
   after: "[is]"
   why: "χρηστὸς καὶ ἐλεήμων ὁ θεός: verbless."
@@ -307,24 +271,12 @@
     - ["freely", 17]
     - ["may not attack", 11, [12, attack, "ἐπιτίθημι"]]
     - ["us.", 13]
-- word: "pssol.7.2#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of 7:1."
-- word: "pssol.7.4#10"
-  sense: because
-  why: "ὅτι σὺ ἐλεήμων: the reason."
 - word: "pssol.7.6#6"
   tag: "N-NSN"
   why: "ἔθνος is the subject of ἰσχύσει (\"nation will not have strength\"); read as accusative the rules added \"he/she/it\" and left \"nation\" hanging."
-- word: "pssol.7.6#7"
-  sense: because
-  why: "ὅτι σὺ ὑπερασπιστὴς ἡμῶν: the reason."
 - word: "pssol.7.7#7"
   tag: "V-FDI-2S"
   why: "σὺ ἐπακούσῃ: future middle second singular, parallel to ἐπικαλεσόμεθα (\"you will listen\"), not the aorist subjunctive third singular."
-- word: "pssol.7.8#1"
-  sense: because
-  why: "ὅτι gives the reason for 7:7."
 - word: "pssol.7.8#5"
   sense: race
   why: "τὸ γένος Ἰσραήλ: the people descended from Israel, \"race\", not \"kind\"."
@@ -374,9 +326,6 @@
 - word: "pssol.8.19#12"
   tag: "N-APN"
   why: "ἐστεφάνωσαν τείχη αὐτῆς: τείχη is the object; read as nominative the rules said \"her/its walls crowned\"."
-- word: "pssol.8.22#1"
-  sense: because
-  why: "ὅτι gives the reason the invader took the city (8:21)."
 - word: "pssol.8.23#6"
   after: "[one]"
   why: "πᾶν σοφόν used as a noun; \"every wise in counsel\" does not read."
@@ -386,12 +335,6 @@
 - word: "pssol.8.28#6"
   before: "[were]"
   why: "καὶ οἱ ὅσιοι τοῦ θεοῦ ὡς ἀρνία: verbless, \"the devout of God as lambs\" does not read."
-- word: "pssol.8.32#1"
-  sense: because
-  why: "ὅτι gives the reason for justifying God's name (8:31)."
-- word: "pssol.8.35#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of 8:33-34."
 - word: "pssol.8.35#2"
   after: "[is]"
   why: "πίστις σου μεθ’ ἡμῶν: verbless, \"your faith with us\" does not read."
@@ -414,9 +357,6 @@
 - word: "pssol.8.37#10"
   after: "[is]"
   why: "καὶ ἐπὶ σὲ ἡ ἐλπὶς ἡμῶν: verbless, \"upon you our hope\" does not read."
-- word: "pssol.8.38#6"
-  sense: because
-  why: "ὅτι gives the reason for not keeping away."
 - word: "pssol.8.38#7"
   after: "[are]"
   why: "χρηστὰ τὰ κρίματά σου: verbless, \"kindhearted your decisions\" does not read."
@@ -430,18 +370,9 @@
 - word: "pssol.13.3#4"
   tag: "A-NPN"
   why: "πονηρά agrees with θηρία, neuter plural nominative."
-- word: "pssol.13.6#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "pssol.13.6#3"
   after: "[is]"
   why: "Verbless clause: οὐχ ὁμοία ἡ παιδεία ..., the adjective the predicate."
-- word: "pssol.13.8#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "pssol.13.9#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "pssol.13.9#18"
   after: "[is]"
   why: "Verbless clause: ἡ γὰρ ζωὴ τῶν δικαίων εἰς τὸν αἰῶνα."
@@ -470,9 +401,6 @@
 - word: "pssol.14.3#4"
   before: "[is]"
   why: "Verbless clause: ἡ φυτεία αὐτῶν ἐρριζωμένη, the participle the predicate."
-- word: "pssol.14.3#15"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "pssol.14.4#8"
   tag: "R-NPM"
   english: "who"
@@ -480,9 +408,6 @@
 - word: "pssol.14.4#17"
   after: "[is]"
   why: "Verbless clause: ἐν μικρότητι σαπρίας ἡ ἐπιθυμία αὐτῶν."
-- word: "pssol.14.5#6"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "pssol.14.5#9"
   before: "[are]"
   why: "Verbless clause: ὁδοὶ ἀνθρώπων γνωσταί, the adjective the predicate."
@@ -496,18 +421,12 @@
   tag: "N-NSN"
   why: "σκότος is nominative beside ᾅδης and ἀπώλεια."
 # Psalms of Solomon 15
-- word: "pssol.15.2#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "pssol.15.2#7"
   after: "[are]"
   why: "Verbless clause: ἐλπὶς καὶ καταφυγὴ ... σύ."
 - word: "pssol.15.6#18"
   english: "him/it"
   why: "αὐτοῦ is ὁ ποιῶν ταῦτα; the nearest noun is a thing (πυρός), so the open form, not \"it\"."
-- word: "pssol.15.8#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "pssol.15.8#3"
   tag: "N-NSN"
   why: "τὸ σημεῖον is the subject of the verbless clause."
@@ -550,9 +469,6 @@
 - word: "pssol.16.12#19"
   tag: "V-APP-NSN"
   why: "τὸ δοθέν is the subject of ἀρκέσει."
-- word: "pssol.16.13#1"
-  sense: because
-  why: "ὅτι gives the reason."
 # Psalms of Solomon 4 (more)
 - word: "pssol.4.3#16"
   sense: variety
@@ -603,9 +519,6 @@
   tag: "V-AAN"
   why: "συνχέαι continues the infinitives of 12:3 (ἐμπλῆσαι, ἐκκόψαι) describing his sojourning; the wishes begin after the full stop with μακρύναι ὁ θεός. The form row's first reading is the optative."
 # Psalms of Solomon 1
-- word: "pssol.1.2#9"
-  sense: because
-  why: "ὅτι gives the reason the speaker expects to be heard."
 - word: "pssol.1.7#2"
   after: "[were]"
   why: "αἱ ἁμαρτίαι αὐτῶν ἐν ἀποκρύφοις: verbless; \"Their sins in concealed\" does not read. Past, as ᾔδειν in the same line."
@@ -638,42 +551,6 @@
 - word: "pssol.2.14#13"
   before: "[were]"
   why: "καὶ θυγατέρες Ἰερουσαλὴμ βέβηλοι: verbless; \"daughters of Jerusalem profane\" does not read."
-- word: "pssol.2.16#9"
-  sense: because
-  why: "ὅτι gives the reason God is declared right."
-- word: "pssol.2.7#7"
-  sense: because
-  why: "ὅτι gives the reason (he forsook them)."
-- word: "pssol.2.9#1"
-  sense: because
-  why: "ὅτι gives the reason; \"that evil they made\" read as a content clause."
-- word: "pssol.2.11#1"
-  sense: because
-  why: "ὅτι gives why heaven and earth loathed them."
-- word: "pssol.2.17#1"
-  sense: because
-  why: "ὅτι gives the reason God is declared right (2:16); a sentence opening \"That\" does not read."
-- word: "pssol.2.25#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of 2:24."
-- word: "pssol.2.27#1"
-  sense: because
-  why: "ὅτι gives the reason, continuing 2:25."
-- word: "pssol.2.32#1"
-  sense: because
-  why: "ὅτι gives the reason for the dragon's end; the second ὅτι (ἄνθρωπός ἐστιν) stays \"that\"."
-- word: "pssol.2.35#14"
-  sense: because
-  why: "ὅτι gives the reason the arrogant are put to sleep."
-- word: "pssol.2.36#12"
-  sense: because
-  why: "ὅτι gives the reason to see the Lord's decision."
-- word: "pssol.2.37#10"
-  sense: because
-  why: "ὅτι gives the reason to bless God."
-- word: "pssol.2.40#1"
-  sense: because
-  why: "ὅτι gives the reason, continuing 2:37-39."
 - word: "pssol.2.16#12"
   after: "[is]"
   why: "ἐν τοῖς κρίμασίν σου ἡ δικαιοσύνη σου: verbless."
@@ -714,9 +591,6 @@
 - word: "pssol.3.2#9"
   sense: sing-praise
   why: "ψάλλε, repeating ψάλλετε τῷ θεῷ just before."
-- word: "pssol.3.2#16"
-  sense: because
-  why: "ὅτι gives the reason to sing."
 - word: "pssol.3.2#17"
   after: "[is]"
   why: "ἀγαθὸς ψαλμὸς τῷ θεῷ: verbless, the adjective first as predicate."
@@ -726,9 +600,6 @@
 - word: "pssol.3.12#2"
   tag: "N-APF"
   why: "προσέθηκεν ἁμαρτίας ἐφ’ ἁμαρτίαις: the accusative plural object, \"sins upon sins\"."
-- word: "pssol.3.13#2"
-  sense: because
-  why: "ὅτι gives the reason he does not rise."
 - word: "pssol.3.13#3"
   after: "[is]"
   why: "πονηρὸν τὸ πτῶμα αὐτοῦ: verbless, the adjective first as predicate."
@@ -938,9 +809,6 @@
     - ["[the]"]
     - ["lord.", 9]
 # Psalms of Solomon 17
-- word: "pssol.17.1#17"
-  sense: because
-  why: "ὅτι gives the reason: in God our soul boasts."
 - word: "pssol.17.2#14"
   sense: also
   why: "κατὰ τὸν χρόνον αὐτοῦ καὶ ἡ ἐλπίς: adverbial \"also\" (as his time, so also his hope), not joining two phrases."
@@ -960,9 +828,6 @@
 - word: "pssol.17.20#17"
   sense: because
   why: "ὅτι gives the reason (the drought follows the sin)."
-- word: "pssol.17.21#9"
-  sense: because
-  why: "ὅτι gives the reason: there was none doing righteousness."
 - word: "pssol.17.25#5"
   tag: "V-PAP-GPN"
   why: "ἐθνῶν καταπατούντων: the participle agrees with ἔθνη (\"nations trampling\"), not \"nations of trampling\"."
@@ -986,9 +851,6 @@
 - word: "pssol.17.35#12"
   after: "[is]"
   why: "καὶ αὐτὸς βασιλεὺς δίκαιος: verbless; \"and he righteous king\" does not read."
-- word: "pssol.17.36#12"
-  sense: because
-  why: "ὅτι gives the reason there is no unrighteousness."
 - word: "pssol.17.36#13"
   after: "[are]"
   why: "πάντες ἅγιοι: verbless; \"all holy\" does not read."
@@ -1005,9 +867,6 @@
 - word: "pssol.17.41#13"
   sense: remove
   why: "ἐξᾶραι ἁμαρτωλούς: to take away sinners, not \"uplift\" them."
-- word: "pssol.17.42#11"
-  sense: because
-  why: "ὅτι gives the reason he will not grow weak."
 - word: "pssol.17.45#11"
   sense: allow
   why: "οὐκ ἀφήσει ἀσθενῆσαι: will not let [any] be weak, not \"forgive\"."

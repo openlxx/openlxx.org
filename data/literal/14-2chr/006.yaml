@@ -426,7 +426,7 @@
 - verse: 18
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["if", 2]
     - ["truly", 3]
     - ["God", 5]
@@ -679,7 +679,7 @@
     - ["their", 28]
     - ["sins", [26, absorbed], 27]
     - ["they will turn again", [29, turn-again, "ἐπιστρέφω"]]
-    - ["that", 30]
+    - ["because", [30, because]]
     - ["you will humble", [31, humble, "ταπεινόω"]]
     - ["them;", 32]
 
@@ -701,7 +701,7 @@
     - ["your", 18]
     - ["people", [16, absorbed], 17]
     - ["Israel,", 19]
-    - ["that", 20]
+    - ["because", [20, because]]
     - ["you will make clear", [21, make-clear, "δηλόω"]]
     - ["to them", 22]
     - ["the good", 23, [25, attributive], 26]
@@ -987,7 +987,7 @@
 - verse: 36
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["they will sin", [2, sin, "ἁμαρτάνω"]]
     - ["to you,", 3]
     - ["because", [4, because]]

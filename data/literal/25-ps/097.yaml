@@ -13,7 +13,7 @@
     - ["to the lord", 5, 6]
     - ["new", 8]
     - ["chant,", [7, chant, "ᾆσμα"]]
-    - ["that", 9]
+    - ["because", [9, because]]
     - ["wonderful", 10]
     - ["[the]"]
     - ["lord", 12]
@@ -129,7 +129,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["he/she/it comes", 2]
     - ["to judge", 3]
     - ["the earth;", 4, 5]

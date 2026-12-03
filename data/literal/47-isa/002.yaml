@@ -22,7 +22,7 @@
 - verse: 2
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["it will be", 2]
     - ["in", 3]
     - ["the last", 4, 5]
@@ -141,7 +141,7 @@
     - ["people", [3, absorbed], 4]
     - ["the house", 6, 7]
     - ["of Israel;", [8, unrendered], 9]
-    - ["that", 10]
+    - ["because", [10, because]]
     - ["their", 18]
     - ["country", [16, absorbed], 17]
     - ["of presages", [19, presage, "κληδονισμός"]]

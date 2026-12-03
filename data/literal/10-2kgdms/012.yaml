@@ -184,7 +184,7 @@
     - ["the man", 8, 9]
     - ["having done", [10, attributive], [11, do]]
     - ["this;", 12]
-    - ["that", 13]
+    - ["because", [13, because]]
     - ["these", 14]
     - ["the lord God", 16, 17, 18]
     - ["of Israel", 19]
@@ -241,7 +241,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["you slighted", [2, slight, "φαυλίζω"]]
     - ["the word", 3, 4]
     - ["of [the] lord", 5]
@@ -334,7 +334,7 @@
 - verse: 12
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["you", 2]
     - ["did", [3, do]]
     - ["secretly,", [4, secretly, "κρυφῇ"]]

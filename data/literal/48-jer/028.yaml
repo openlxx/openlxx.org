@@ -74,7 +74,7 @@
     - ["and", 3]
     - ["the exile", 4, [5, exile, "ἀποικία"]]
     - ["of Ioudas,", 6]
-    - ["that", 7]
+    - ["because", [7, because]]
     - ["I will crush", [8, crush, "συντρίβω"]]
     - ["the yoke", 9, 10]
     - ["of king", 11]
@@ -287,7 +287,7 @@
 - verse: 14
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["so", 2]
     - ["[the]"]
     - ["lord", 4]

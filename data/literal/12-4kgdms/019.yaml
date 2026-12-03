@@ -66,7 +66,7 @@
     - ["[is]"]
     - ["this", 16]
     - ["day,", [14, absorbed], 15]
-    - ["that", 17]
+    - ["because", [17, because]]
     - ["sons", 19]
     - ["came", 18]
     - ["until", 20]
@@ -188,7 +188,7 @@
     - ["battling", [9, battle, "πολεμέω"]]
     - ["upon", 10]
     - ["Lomna,", [11, name, "Λομνά"]]
-    - ["that", 12]
+    - ["because", [12, because]]
     - ["he/she/it heard", 13]
     - ["that", 14]
     - ["he/she/it departed", [15, depart, "ἀπαίρω"]]
@@ -382,7 +382,7 @@
 - verse: 17
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["to truth,", 2]
     - ["lord,", 3]
     - ["kings", 5]
@@ -399,7 +399,7 @@
     - ["gods", [3, absorbed], 4]
     - ["into", 6]
     - ["the fire,", 7, 8]
-    - ["that", 9]
+    - ["because", [9, because]]
     - ["they are", 12]
     - ["not", 10]
     - ["gods", 11]
@@ -722,7 +722,7 @@
 - verse: 31
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["out of", 2]
     - ["Ierousalem", [3, name, "Ἰερουσαλήμ"]]
     - ["remnant", [5, remnant, "κατάλειμμα"]]

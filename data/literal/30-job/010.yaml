@@ -49,7 +49,7 @@
     - ["to you", 3]
     - ["if", [4, if]]
     - ["I wrong?", [5, wrong, "ἀδικέω"]]
-    - ["That", 6]
+    - ["Because", [6, because]]
     - ["you renounced", [7, renounce, "ἀπεῖπον"]]
     - ["works", 8]
     - ["of your", 10]
@@ -89,7 +89,7 @@
 - verse: 6
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["you looked into", [2, look-into, "ἀναζητέω"]]
     - ["my", 5]
     - ["lawlessness,", [3, absorbed], 4]

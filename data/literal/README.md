@@ -1770,6 +1770,46 @@ test file's "Round 12" block):
   the phrase moves as a subject: "the [one] having kindled the fire will
   make good".
 
+**Added for ὅτι "because"** (#72-#83 round 12b, owner 2026-12-02: a rule
+may choose; tests in the test file's "Round 12b" block). `markHoti` in
+`literal-analyze.ts` gives ὅτι the sense `because` unless the Greek shows
+it is a content clause; then it keeps "that". It looks back from ὅτι to
+the nearest verb of its sentence (into the verse before when the verse
+opens with ὅτι), past an attributive participle, a relative clause's verb
+and a parenthetical λέγει Κύριος:
+- *"that"* after a verb of saying, knowing, seeing, hearing, believing,
+  remembering, tasting or swearing (`HOTI_THAT_VERBS`: λέγω, φημί,
+  ἀναγγέλλω, γινώσκω, οἶδα, ὁράω, ἀκούω, μιμνῄσκω, πιστεύω, λογίζομαι,
+  ὀμνύω ...; λαλέω is not one: ἐλάλησεν ..., ὅτι is a reason), and
+  εὑρίσκω with no comma (εὕραμεν ὅτι); after σημεῖον, μαρτύριον, γνώμη,
+  ἱκανόν with no comma, μάρτυς, and γνωστός/φανερός/δῆλος with εἰμί
+  (γνωστὸν ἔστω τῷ βασιλεῖ ὅτι "known let it be to the king that"); in an
+  oath (ζῇ Κύριος ὅτι, Τάδε ποιήσαι μοι ὁ θεὸς καὶ τάδε προσθείη, ὅτι);
+  after a question in its clause (Τί τοῦτο ἐποίησάς μοι, ὅτι οὐκ
+  ἀπήγγειλάς μοι "that you did not report to me"); before speech (εἰπὸν
+  οὖν ὅτι Ἀδελφὴ αὐτοῦ εἰμι, the generator's recitative "that" kept);
+  after τί, πλήν, ἤ, μή (μὴ ὅτι), καὶ ἔσται / καὶ ἐγένετο; before
+  ἀλλ’ ἤ and εἰ μή; beside ἀνθ’ ὧν or διότι, which already say "because";
+  καὶ ὅτι goes on as the ὅτι before it (with none before, "that").
+- *"because"* otherwise: a reason after a main clause (ἐφοβήθην, ὅτι γυμνός
+  εἰμι "I feared, because I am naked"), a sentence or verse opening with
+  ὅτι (ὅτι τάδε λέγει Κύριος), Ὅτι with Swete's capital opening speech
+  (εἶπεν Κύριος τῷ ὄφει Ὅτι ἐποίησας τοῦτο "Because you did this"), ὅτι
+  inside speech that opened after the verb (εἶπεν Ἰδοὺ ἐγώ, ὅτι κέκληκάς
+  με), and a verb of seeing or hearing set off by a comma when it is a
+  command, wish or prohibition with its object (ἴδε, Κύριε, τὴν
+  ταπείνωσίν μου, ὅτι), a denied or commanded ἀκούω (μὴ ἀκούετε Ἑζεκίου,
+  ὅτι), ἀκούω/μιμνῄσκω with a genitive object (μνήσθητι τῶν οἰκτειρμῶν
+  σου, ὅτι), or inside a καθώς/ὡς ἄν/relative clause.
+
+What it cannot see stays as data (`sense: because` overrides): a verb of
+saying or seeing whose ὅτι is a reason all the same (ἀναγγεῖλαι ὑμῖν τὰ
+ῥήματα Κυρίου, ὅτι ἐφοβήθητε; συνῆκα, ὅτι; ὀμόσατέ μοι Κύριον, ὅτι ποιῶ
+ὑμῖν ἔλεος). The reverse, a content clause after a verb or predicate
+that takes none in the list (ἀγαθόν μοι ὅτι ἐταπείνωσάς με "good to me
+that you humbled me", Eccl 8:14 εἰσὶ δίκαιοι ὅτι φθάνει), is a `sense:
+that` override. τί ὅτι "why" stays an override.
+
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
 Swete's capital at the start of direct speech (which also gets a comma).

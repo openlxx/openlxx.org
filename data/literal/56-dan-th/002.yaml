@@ -250,7 +250,7 @@
 - verse: 11
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["the word", 2, 3]
     - ["which", 4]
     - ["the king", 5, 6]
@@ -490,7 +490,7 @@
     - ["I acknowledge", 7]
     - ["and", 8]
     - ["I laud,", [9, laud, "αἰνέω"]]
-    - ["that", 10]
+    - ["because", [10, because]]
     - ["wisdom", 11]
     - ["and", 12]
     - ["power", 13]
@@ -986,7 +986,7 @@
 - verse: 43
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["you saw", [2, see, "ὁράω"]]
     - ["the iron", 3, [4, iron, "σίδηρος"]]
     - ["intermingled", [5, intermingle, "ἀναμίγνυμι"]]

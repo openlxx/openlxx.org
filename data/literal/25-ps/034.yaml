@@ -103,7 +103,7 @@
 - verse: 7
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["freely", 2]
     - ["they hid", 3]
     - ["to me", 4]
@@ -327,7 +327,7 @@
 - verse: 20
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["on one hand", 3]
     - ["to me", 2]
     - ["peaceable", [4, peaceable, "εἰρηνικός"]]

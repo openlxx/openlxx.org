@@ -155,7 +155,7 @@
     - ["to", [16, to]]
     - ["[the]"]
     - ["lord,", 17]
-    - ["that", 18]
+    - ["because", [18, because]]
     - ["in", 19]
     - ["its", 21]
     - ["peace", 20]
@@ -166,7 +166,7 @@
 - verse: 8
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["so", 2]
     - ["[the]"]
     - ["lord", 4]
@@ -195,7 +195,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["unrighteous", [2, unrighteous, "ἄδικος"]]
     - ["[things]"]
     - ["they", 3]
@@ -274,7 +274,7 @@
     - ["and", 4]
     - ["you will find", 5]
     - ["me;", 6]
-    - ["that", 7]
+    - ["because", [7, because]]
     - ["you will seek", 8]
     - ["me", 9]
     - ["in", 10]
@@ -292,7 +292,7 @@
 - verse: 15
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["you said,", 2]
     - ["[The]"]
     - ["lord", 5]

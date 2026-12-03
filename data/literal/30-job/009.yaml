@@ -264,7 +264,7 @@
   literal:
     - ["On one hand", 2]
     - ["for", 3]
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["he/she/it has strength,", 4]
     - ["he/she/it holds;", [5, hold, "κρατέω"]]
     - ["therefore", 7]
@@ -317,7 +317,7 @@
 - verse: 23
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["worthless", [2, worthless, "φαῦλος"]]
     - ["[are]"]
     - ["in", 3]

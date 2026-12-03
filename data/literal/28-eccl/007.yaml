@@ -57,7 +57,7 @@
     - ["fury", 2]
     - ["beyond", 3]
     - ["laughter,", [4, laughter, "γέλως"]]
-    - ["that", 5]
+    - ["because", [5, because]]
     - ["in", 6]
     - ["wickedness", 7]
     - ["of face", 8]
@@ -113,7 +113,7 @@
 - verse: 7
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["the slandering", 2, [3, slandering, "συκοφαντία"]]
     - ["carries around", [4, carry-around, "περιφέρω"]]
     - ["wise", [5, wise, "σοφός"]]
@@ -148,7 +148,7 @@
     - ["your", 5]
     - ["spirit", 4]
     - ["to be angered,", [6, infinitive], [7, anger, "θυμόω"]]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["fury", 9]
     - ["in", 10]
     - ["bosom", 11]
@@ -168,7 +168,7 @@
     - ["good", [11, good, "ἀγαθός"]]
     - ["beyond", 12]
     - ["these?", 13]
-    - ["That", 14]
+    - ["Because", [14, because]]
     - ["not", 15]
     - ["in", 16]
     - ["wisdom", 17]
@@ -192,7 +192,7 @@
 - verse: 12
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["in", 2]
     - ["her/its", 4]
     - ["shadow", 3]
@@ -215,7 +215,7 @@
     - ["See", 1]
     - ["the doings", 2, [3, doing, "ποίημα"]]
     - ["of God;", [4, unrendered], 5]
-    - ["that", 6]
+    - ["because", [6, because]]
     - ["who", 7]
     - ["will be able", 8]
     - ["to set in order", [9, set-in-order, "κοσμέω"]]
@@ -350,7 +350,7 @@
 - verse: 20
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["human", 2]
     - ["is not", 3, 4]
     - ["righteous", 5]
@@ -386,7 +386,7 @@
 - verse: 22
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["most often", [2, most-often, "πλειστάκις"]]
     - ["he/she/it will do", [3, do-evil, "πονηρεύομαι"]]
     - ["you", 4]
@@ -397,7 +397,7 @@
     - ["your", 10]
     - ["heart", 9]
     - ["will mistreat,", [8, mistreat, "κακόω"]]
-    - ["that", 11]
+    - ["because", [11, because]]
     - ["as", 12]
     - ["and", 13]
     - ["even", 14]

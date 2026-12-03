@@ -53,7 +53,7 @@
 - verse: 4
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["[there]"]
     - ["is not", 2, 3]
     - ["unrighteous", 5]
@@ -208,7 +208,7 @@
   literal:
     - ["I will acknowledge", 1]
     - ["you,", 2]
-    - ["that", 3]
+    - ["because", [3, because]]
     - ["fearfully", [4, fearfully, "φοβερῶς"]]
     - ["you were made wonderful;", [5, make-wonderful, "θαυμαστόω"]]
     - ["marvelous", 6]

@@ -16,7 +16,7 @@
     - ["and", 9]
     - ["hearken", [10, hearken, "εἰσακούω"]]
     - ["to me,", 11]
-    - ["that", 12]
+    - ["because", [12, because]]
     - ["I", 17]
     - ["am", 16]
     - ["poor", 13]
@@ -29,7 +29,7 @@
     - ["Guard", 1]
     - ["my", 4]
     - ["soul,", [2, absorbed], 3]
-    - ["that", 5]
+    - ["because", [5, because]]
     - ["I am", 7]
     - ["devout;", 6]
     - ["save", 8]
@@ -47,7 +47,7 @@
     - ["Have mercy on", 1]
     - ["me,", 2]
     - ["lord,", 3]
-    - ["that", 4]
+    - ["because", [4, because]]
     - ["to", [5, to]]
     - ["you", 6]
     - ["I will shout", [7, shout, "κράζω"]]
@@ -61,7 +61,7 @@
     - ["the soul", 2, 3]
     - ["of your", 6]
     - ["bondman,", [4, absorbed], [5, bondman, "δοῦλος"]]
-    - ["that", 7]
+    - ["because", [7, because]]
     - ["to", [8, to]]
     - ["you,", 9]
     - ["lord,", 10]
@@ -72,7 +72,7 @@
 - verse: 5
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["you,", 2]
     - ["lord,", 3]
     - ["[are]"]
@@ -108,7 +108,7 @@
     - ["I shouted", 5]
     - ["to", [6, to]]
     - ["you,", 7]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["you hearkened", [9, hearken, "εἰσακούω"]]
     - ["to me.", 10]
 
@@ -150,7 +150,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["you", 4]
     - ["are", 3]
     - ["great", 2]
@@ -205,7 +205,7 @@
 - verse: 13
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["your", 4]
     - ["mercy", [2, absorbed], 3]
     - ["[is]"]

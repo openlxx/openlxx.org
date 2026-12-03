@@ -37,7 +37,7 @@
 - verse: 3
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["behold", [2, behold]]
     - ["days", 3]
     - ["come,", 4]
@@ -138,7 +138,7 @@
 - verse: 7
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["great", 2]
     - ["[is]"]
     - ["that", 5]
@@ -234,7 +234,7 @@
     - ["forgot", 5]
     - ["you,", 6]
     - ["they will not question at all;", 7, 8, [9, question, "ἐπερωτάω"]]
-    - ["that", 10]
+    - ["because", [10, because]]
     - ["plague", 11]
     - ["of enemy", 12]
     - ["I hit", [13, hit, "παίω"]]
@@ -404,7 +404,7 @@
     - ["they will turn back", 18]
     - ["to", [19, to]]
     - ["me,", 20]
-    - ["that", 21]
+    - ["because", [21, because]]
     - ["who", 22]
     - ["is", 23]
     - ["this", 24]
@@ -422,7 +422,7 @@
 - verse: 23
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["wrath", 2]
     - ["of [the] lord", 3]
     - ["went forth", 4]

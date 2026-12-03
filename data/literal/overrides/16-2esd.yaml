@@ -21,24 +21,12 @@
 - word: "2esd.7.6#11"
   english: "which"
   why: "ὃν agrees with νόμῳ (masculine), the law the Lord gave; the nearest person Μωυσῆ gave \"whom\", saying the Lord gave Moses."
-- word: "2esd.7.6#22"
-  sense: because
-  why: "ὅτι χεὶρ θεοῦ αὐτοῦ ἐπ’ αὐτόν gives the reason the king granted it."
 - word: "2esd.7.6#26"
   before: "[was]"
   why: "χεὶρ θεοῦ αὐτοῦ ἐπ’ αὐτόν: a verbless clause."
 - word: "2esd.7.7#27"
   tag: "A-DSN"
   why: "ἐν ἔτει ἑβδόμῳ: ἑβδόμῳ agrees with ἔτει (neuter), \"in seventh year\", not \"in year to seventh\" (as 4kgdms.12.1#3)."
-- word: "2esd.7.9#1"
-  sense: because
-  why: "ὅτι gives the reason (the date and the good hand of God), not a content clause."
-- word: "2esd.7.9#11"
-  sense: because
-  why: "As #1."
-- word: "2esd.7.10#1"
-  sense: because
-  why: "ὅτι Ἔσρας ἔδωκεν ἐν καρδίᾳ αὐτοῦ: the reason for 7:9."
 - word: "2esd.7.11#2"
   after: "[is]"
   why: "Καὶ αὕτη ἡ διασάφησις: a nominal clause (as exod.6.14#17)."
@@ -95,12 +83,6 @@
 - word: "2esd.8.16#8"
   sense: shemaiah
   why: "As 2esd.8.13#15: Shemaiah (Ezra 8:16)."
-- word: "2esd.8.22#1"
-  sense: because
-  why: "ὅτι ᾐσχύνθην gives the reason for the fast of 8:21."
-- word: "2esd.8.22#17"
-  sense: because
-  why: "ὅτι εἴπαμεν: why Ezra was ashamed to ask."
 - word: "2esd.8.22#25"
   before: "[is]"
   why: "Χεὶρ θεοῦ ἡμῶν ἐπὶ πάντας ...: a verbless clause in speech."
@@ -132,9 +114,6 @@
 - word: "2esd.21.19#4"
   english: "Akoub"
   why: "οἱ πυλωροὶ Ἀκούβ, Τελαμείν: the gatekeepers are Akkub and Talmon, names in apposition, not \"gatekeepers of Akkub\" (same rule fault as 21:14)."
-- word: "2esd.21.23#1"
-  sense: because
-  why: "ὅτι gives the reason for the singers' charge."
 - word: "2esd.21.23#4"
   after: "[was]"
   why: "Verbless clause: \"because commandment of the king for them\" does not read."
@@ -169,21 +148,12 @@
 - word: "2esd.22.27#13"
   sense: unrendered
   why: "τοῦ ἐνέγκαι αὐτούς: τοῦ + infinitive of purpose after ἐζήτησαν (\"sought ... to carry them\"), not a gerund \"of carrying\" depending on τόποις (rule fault ursinia-vff.62 (4))."
-- word: "2esd.22.29#4"
-  sense: because
-  why: "ὅτι gives the reason the singers came from the villages."
 - word: "2esd.22.37#9"
   sense: staircase
   why: "ἐπὶ κλίμακας πόλε(ω)ς Δαυείδ: the stairs of the city of David, as 2 Esdras 13:15."
-- word: "2esd.22.43#11"
-  sense: because
-  why: "ὅτι ὁ θεὸς ηὔφρανεν αὐτούς: the reason for their gladness."
 - word: "2esd.22.43#32"
   english: ""
   why: "ἀπὸ μακρόθεν: μακρόθεν's gloss \"from afar\" already says ἀπό; \"from from afar\" doubles it."
-- word: "2esd.22.44#32"
-  sense: because
-  why: "ὅτι εὐφροσύνη ἐν Ἰούδᾳ: the reason for the portions."
 - word: "2esd.22.44#33"
   after: "[was]"
   why: "Verbless clause: \"because gladness in Judah upon the priests\" does not read."
@@ -209,15 +179,9 @@
     - ["Salomon", [20, name, "Σαλωμών"]]
     - ["his", 22]
     - ["son.", 21]
-- word: "2esd.22.46#1"
-  sense: because
-  why: "ὅτι gives the reason (since the days of David)."
 - word: "2esd.22.47#15"
   tag: "N-GSF"
   why: "λόγον ἡμέρας ἐν ἡμέρᾳ αὐτοῦ: \"word of day in its day\", the genitive singular, not accusative plural \"days\"."
-- word: "2esd.23.2#1"
-  sense: because
-  why: "ὅτι gives the reason Ammonites and Moabites are excluded."
 - word: "2esd.23.2#15"
   english: "him/it"
   why: "ἐπ’ αὐτόν: against Israel (the people), not the nearest noun ὕδατι; the open form."
@@ -232,9 +196,6 @@
 - word: "2esd.23.6#3"
   sense: all
   why: "ἐν παντὶ τούτῳ: in all this (as 2kgdms.14.19#10)."
-- word: "2esd.23.6#9"
-  sense: because
-  why: "ὅτι gives the reason Nehemiah was absent."
 - word: "2esd.23.6#19"
   tag: "V-2AAI-1S"
   why: "ἦλθον πρὸς τὸν βασιλέα: Nehemiah speaks (οὐκ ἤμην, ᾐτησάμην): \"I came\", not \"they came\"."
@@ -298,15 +259,9 @@
 - word: "2esd.19.8#35"
   sense: establish
   why: "ἔστησας τοὺς λόγους σου: you established your words, not \"stood\" them."
-- word: "2esd.19.8#39"
-  sense: because
-  why: "ὅτι δίκαιος σύ: the reason, \"because\"."
 - word: "2esd.19.8#41"
   after: "[are]"
   why: "δίκαιος σύ: a verbless clause; \"righteous you\" does not read."
-- word: "2esd.19.10#24"
-  sense: because
-  why: "ὅτι ἔγνως ὅτι ὑπερηφάνησαν: the reason for the signs, \"because you knew that\"."
 - word: "2esd.19.15#7"
   sense: for
   why: "εἰς σιτοδοτείαν αὐτῶν: purpose, \"for their grain ration\"."
@@ -338,12 +293,8 @@
   english: "many"
   why: "ἐν οἰκτειρμοῖς σου πολλοῖς: the adjective agrees with οἰκτειρμοῖς, \"your compassions many\"; the rules gave \"to many\", a dative of persons (rule fault: an anarthrous adjective after noun + possessive not taken as attributive)."
 - word: "2esd.19.31#16"
-  sense: because
   after: "[you are]"
   why: "ὅτι ἰσχυρὸς καὶ ἐλεήμων καὶ οἰκτείρμων: the reason, and a verbless clause whose subject is the God addressed: \"because [you are] strong ...\"."
-- word: "2esd.19.33#10"
-  sense: because
-  why: "ὅτι ἀλήθειαν ἐποίησας: the reason God is righteous."
 - word: "2esd.19.35#17"
   sense: land
   why: "ἐν τῇ γῇ ... ᾗ ἔδωκας: the land given, \"land\" (the relative is past the adjectives)."
@@ -392,9 +343,6 @@
 - word: "2esd.20.36#10"
   subject: "it"
   why: "ὡς γέγραπται: a true impersonal, as 20:34."
-- word: "2esd.20.39#1"
-  sense: because
-  why: "ὅτι εἰς τοὺς θησαυροὺς οἴσουσιν: the reason the tithes go to the house, \"Because\"."
 - word: "2esd.20.39#22"
   after: "[are]"
   why: "καὶ ἐκεῖ σκεύη τὰ ἅγια καὶ οἱ ἱερεῖς ...: a verbless clause, \"and there [are] holy gears and the priests\"."
@@ -522,9 +470,6 @@
 - word: "2esd.14.3#20"
   sense: not
   why: "οὐχὶ ἀναβήσεται: the negation of the question's verb, \"not\"; the default sense \"no\" failed the gloss check."
-- word: "2esd.14.4#5"
-  sense: because
-  why: "ὅτι gives the reason for the prayer."
 - word: "2esd.14.5#14"
   sense: land
   why: "ἐν γῇ αἰχμαλωσίας: the land of their captivity, one land."
@@ -602,9 +547,6 @@
 - word: "2esd.15.18#3"
   tag: "V-PNP-NSN"
   why: "ἦν γινόμενον ... μόσχος: the neuter periphrastic, \"it was coming to be\"; the accusative reading gave \"he\"."
-- word: "2esd.15.18#34"
-  sense: because
-  why: "ὅτι βαρεῖα ἡ δουλία: the reason Nehemiah did not demand the governor's food."
 - word: "2esd.15.18#36"
   before: "[was]"
   why: "ὅτι βαρεῖα ἡ δουλία: verbless, \"that heavy the slavery\" does not read."
@@ -626,21 +568,9 @@
 - word: "2esd.16.7#5"
   sense: set-up
   why: "προφήτας ἔστησας σεαυτῷ: transitive, you set up prophets for yourself; not \"stood\"."
-- word: "2esd.16.8#15"
-  sense: because
-  why: "ὅτι ... σὺ ψεύδῃ αὐτούς: the reason the report is false."
-- word: "2esd.16.9#1"
-  sense: because
-  why: "ὅτι πάντες φοβερίζουσιν ἡμᾶς: Nehemiah explains the letter's purpose; \"That\" opened no clause."
-- word: "2esd.16.10#28"
-  sense: because
-  why: "ὅτι ἔρχονται: the reason to shut the doors."
 - word: "2esd.16.12#2"
   tag: "V-2AAI-1S"
   why: "ἐπέγνων: Nehemiah, \"I recognized\" (person-unsure)."
-- word: "2esd.16.12#10"
-  sense: because
-  why: "ὅτι ἡ προφητεία λόγος κατ’ ἐμοῦ: the reason he knew God had not sent him."
 - word: "2esd.16.12#12"
   after: "[was]"
   why: "ἡ προφητεία λόγος κατ’ ἐμοῦ: verbless, \"the prophecy word against me\" does not read."
@@ -656,15 +586,9 @@
 - word: "2esd.16.16#12"
   tag: "N-NPN"
   why: "As 16.16#10: the subject."
-- word: "2esd.16.18#1"
-  sense: because
-  why: "ὅτι πολλοὶ ... ἔνορκοι ἦσαν αὐτῷ: the reason for the letters."
 - word: "2esd.16.18#6"
   subject: ""
   why: "πολλοὶ ... ἦσαν: πολλοί is the subject; \"they\" doubled it."
-- word: "2esd.16.18#8"
-  sense: because
-  why: "ὅτι γαμβρὸς ἦν: the reason they were sworn to him."
 - word: "2esd.16.18#9"
   sense: son-in-law
   why: "γαμβρὸς ... τοῦ Σεχενιά: Tobiah was Shecaniah's son-in-law (his son married Meshullam's daughter); γαμβρός is any relative by marriage, and the father-in-law sense reversed the relation."
@@ -803,12 +727,8 @@
   sense: jeshua
   why: "Ἰησοῦς καὶ οἱ υἱοὶ αὐτοῦ: Jeshua (Ezra 3:9), the Levite family head."
 - word: "2esd.3.11#9"
-  sense: because
   after: "[it is]"
   why: "Ὅτι ἀγαθόν: the reason for the praise; verbless (as 2chr.5.13#42, 1chr.16.34)."
-- word: "2esd.3.11#11"
-  sense: because
-  why: "ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ: the second reason (as 2chr.5.13#44)."
 - word: "2esd.3.11#14"
   after: "[is]"
   why: "εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ: verbless (as 2chr.5.13#47)."
@@ -833,9 +753,6 @@
   english: ""
   why: "ἀπὸ μακρόθεν: μακρόθεν's gloss \"from afar\" already says ἀπό; \"from from afar\" doubles it (as 2esd.22.43#32)."
 # 2 Esdras 17-18 (Nehemiah 7-8)
-- word: "2esd.17.2#15"
-  sense: because
-  why: "ὅτι αὐτὸς ὡς ἀνὴρ ἀληθής: the reason Nehemiah put Hananiah in charge."
 - word: "2esd.17.2#16"
   after: "[was]"
   why: "ὅτι αὐτὸς ὡς ἀνὴρ ἀληθὴς ...: verbless; \"because he as true man\" does not read."
@@ -880,9 +797,6 @@
 - word: "2esd.17.54#6"
   lemma: "Ἁδασάν (II)"
   why: "υἱοὶ Ἁδασάν: the Nethinim family Harsha (2 Esdras 2:52 Ἁρησά), not the town Hadashah of Joshua 15:37."
-- word: "2esd.17.63#11"
-  sense: because
-  why: "ὅτι ἔλαβεν ... γυναῖκας: the reason the family bears Barzillai's name."
 - word: "2esd.17.67#12"
   after: "[men]"
   why: "ᾄδοντες καὶ ᾄδουσαι: masculine and feminine participles, singers male and female; \"singing and singing\" loses the gender the Greek endings give."
@@ -896,39 +810,18 @@
   tag: "V-PMP-APN"
   sense: hold-to
   why: "ἐχόμενα αὐτοῦ: the middle participle as adverb, \"holding to him\", next to him (as ἐχόμενος elsewhere); the passive \"being had\" did not read."
-- word: "2esd.18.5#10"
-  sense: because
-  why: "ὅτι αὐτὸς ἦν ἐπάνω τοῦ λαοῦ: the reason all saw the scroll opened."
 - word: "2esd.18.7#2"
   sense: jeshua
   why: "The Levite Jeshua (Nehemiah 8:7), with Bani and Sherebiah."
-- word: "2esd.18.9#32"
-  sense: because
-  why: "ὅτι ἔκλαιεν πᾶς ὁ λαός: the reason for \"do not mourn\"."
 - word: "2esd.18.10#15"
   tag: "V-PAP-DPM"
   why: "τοῖς μὴ ἔχουσιν: the dative participle with its article, \"to the [ones] not having\"; the indicative gave \"to the they do not have\", and then the helper doubled, \"to the not to having\" (rule fault ursinia-vff.63 τοῖς οὐκ ἀναβεβηκόσιν): the helper and [ones] are on the article (#13)."
-- word: "2esd.18.10#16"
-  sense: because
-  why: "ὅτι ἁγία ἐστὶν ἡ ἡμέρα: the reason for the feast."
-- word: "2esd.18.10#27"
-  sense: because
-  why: "ὅτι ἐστὶν ἰσχὺς ἡμῶν: the reason not to fall away."
 - word: "2esd.18.10#28"
   subject: "he/she/it"
   why: "ὅτι ἐστὶν ἰσχὺς ἡμῶν: ἰσχύς is the predicate, the subject unstated (he/she/it is our strength); the rules made it the subject, \"our strength is\"."
-- word: "2esd.18.11#9"
-  sense: because
-  why: "ὅτι ἡ ἡμέρα ἁγία: the reason to be silent."
-- word: "2esd.18.12#16"
-  sense: because
-  why: "ὅτι συνῆκαν: the reason for the gladness."
 - word: "2esd.18.15#4"
   english: "with trumpets"
   why: "σημαίνωσιν σάλπιγξιν: the dative of means, signal with trumpets; bare \"signify trumpets\" reads as the object."
-- word: "2esd.18.17#16"
-  sense: because
-  why: "ὅτι οὐκ ἐποίησαν ... οὕτως: the reason given for the gladness of the feast."
 - word: "2esd.18.4#12"
   english: "him/it"
   why: "ἐχόμενα αὐτοῦ: next to Ezra or the platform; the rules took the nearest thing, \"holding to it\"; the open form."
@@ -1024,21 +917,12 @@
 - word: "2esd.9.2#23"
   after: "[was]"
   why: "καὶ χεὶρ τῶν ἀρχόντων ἐν τῇ ἀσυνθεσίᾳ ταύτῃ: a verbless clause; \"and hand of the rulers in this faithlessness\" does not read."
-- word: "2esd.9.6#13"
-  sense: because
-  why: "ὅτι αἱ ἀνομίαι ἡμῶν ἐπληθύνθησαν: the reason for the shame."
 - word: "2esd.9.6#18"
   sense: above
   why: "ὑπὲρ κεφαλῆς ἡμῶν: over our head, of place (as Deuteronomy 28:23); \"on behalf of our head\" was false."
 - word: "2esd.9.8#20"
   english: "his/its"
   why: "ἁγιάσματος αὐτοῦ: the nearest noun is τόπῳ, a thing; the Greek leaves the owner open (God is named earlier): the open form."
-- word: "2esd.9.9#1"
-  sense: because
-  why: "ὅτι δοῦλοί ἐσμεν: the reason (Ezra 9:9), \"Because we are bondmen\"."
-- word: "2esd.9.10#8"
-  sense: because
-  why: "ὅτι ἐνκατελίπομεν ἐντολάς σου: the reason there is nothing to say."
 - word: "2esd.9.12#37"
   sense: land
   why: "τὰ ἀγαθὰ τῆς γῆς: the land of 9:11 they go in to inherit, \"land\"."
@@ -1051,18 +935,12 @@
 - word: "2esd.10.1#14"
   subject: ""
   why: "συνήχθησαν ... ἐκκλησία πολλή: the assembly, a collective, is the stated subject of the plural verb; no pronoun beside it."
-- word: "2esd.10.1#27"
-  sense: because
-  why: "ὅτι ἔκλαυσεν ὁ λαός: the reason, \"because the people wept\"."
 - word: "2esd.10.2#19"
   sense: seat
   why: "ἐκαθίσαμεν γυναῖκας ἀλλοτρίας: transitive, settled foreign women [as wives] (the concordance's seat sense)."
 - word: "2esd.10.2#25"
   sense: land
   why: "ἀπὸ λαῶν τῆς γῆς: the peoples of the land (9:1-2 τῶν γαιῶν \"the lands\")."
-- word: "2esd.10.4#2"
-  sense: because
-  why: "ὅτι ἐπὶ σὲ τὸ ῥῆμα: the reason to rise."
 - word: "2esd.10.4#4"
   after: "[is]"
   why: "ἐπὶ σὲ τὸ ῥῆμα: a verbless clause, \"upon you [is] the utterance\"."
@@ -1070,9 +948,6 @@
   lemma: "κραταιόω"
   tag: "V-PPM-2S"
   why: "κραταιοῦ καὶ ποίησον: the imperative \"be strong\" (κραταιόω), not the genitive of the adjective κραταιός (the 2 Kingdoms row): \"of powerful\" was false."
-- word: "2esd.10.6#26"
-  sense: because
-  why: "ὅτι ἐπένθει: the reason he did not eat or drink."
 - word: "2esd.10.8#16"
   tag: "N-GPM"
   sense: elder
@@ -1099,9 +974,6 @@
 - word: "2esd.10.13#24"
   sense: for
   why: "οὐκ εἰς δύο: as εἰς ἡμέραν μίαν before it, \"for\"."
-- word: "2esd.10.13#26"
-  sense: because
-  why: "ὅτι ἐπληθύναμεν: the reason the work is long."
 - word: "2esd.10.14#11"
   english: "who"
   why: "τοῖς ἐν πόλεσιν ἡμῶν ὃς ἐκάθισεν: the antecedent is persons (the [ones] in our cities); \"which\" made them things."
@@ -1762,12 +1634,6 @@
 - word: "2esd.6.18#2"
   sense: set-up
   why: "ἔστησαν τοὺς ἱερεῖς: transitive, they set up (appointed) the priests, not \"stood\"."
-- word: "2esd.6.20#1"
-  sense: because
-  why: "ὅτι ἐκαθερίσθησαν: gives the reason they could keep the Passover."
-- word: "2esd.4.2#17"
-  sense: because
-  why: "ὅτι ὡς ὑμεῖς ἐκζητοῦμεν: the reason they offer to build."
 - word: "2esd.4.3#20"
   after: "[is it]"
   why: "Οὐχ ἡμῖν καὶ ὑμῖν τοῦ οἰκοδομῆσαι: verbless; \"Not to us and to you to build\" does not read as a sentence."
@@ -1780,9 +1646,6 @@
 - word: "2esd.6.3#13"
   english: "of God"
   why: "οἴκου ἱεροῦ θεοῦ: the genitive lost its \"of\" after the adjective."
-- word: "2esd.6.22#11"
-  sense: because
-  why: "ὅτι εὔφρανεν αὐτούς: the reason for the gladness."
 - verse: "2esd.4.22"
   why: "πεφυλαγμένοι ἦτε: periphrastic perfect (\"you were guarded\"), the participle middle/passive of being on guard; the rules gave \"Having guarded you were release to make\", which does not read (rule fault ursinia-vff.66 (7), periphrastic participle before εἰμί). ἦτε kept as the form row's imperfect; the sense is a warning, for the owner."
   literal:

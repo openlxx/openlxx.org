@@ -115,14 +115,14 @@
     - ["I will acknowledge", 4]
     - ["your", 7]
     - ["name,", [5, absorbed], 6]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["[it is]"]
     - ["good;", 9]
 
 - verse: 9
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["out of", 2]
     - ["every", [3, every]]
     - ["affliction", 4]

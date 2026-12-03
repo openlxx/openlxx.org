@@ -264,7 +264,7 @@
 - verse: 13
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["I", 2]
     - ["[am]"]
     - ["your", 5]
@@ -492,7 +492,7 @@
 - verse: 24
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["from where", 2]
     - ["are", 3]
     - ["you", 4]

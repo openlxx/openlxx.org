@@ -18,21 +18,6 @@
 - word: "ps.118.2#10"
   tag: "V-PAI-3P"
   why: "ἐκζητοῦσιν is the finite verb \"they seek out\", not a dative participle (\"to seeking\")."
-- word: "ps.118.22#7"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.35#8"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.42#7"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.43#12"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.45#5"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.118.46#2"
   tag: "V-IAI-1S"
   why: "ἐλάλουν: the psalmist speaks of himself (καὶ οὐκ ᾐσχυνόμην after it): \"I was speaking\"."
@@ -42,99 +27,39 @@
 - word: "ps.118.48#14"
   tag: "V-IAI-1S"
   why: "ἠδολέσχουν: first singular, like ἦρα before it: \"I was musing\"."
-- word: "ps.118.50#8"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.59#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.118.63#9"
   english: "guarding"
   why: "φυλασσόντων shares the article τῶν of φοβουμένων: \"the [ones] fearing you and guarding\"; the rules gave it its own \"of\" (\"of guarding\", the act, not the persons)."
-- word: "ps.118.66#8"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.74#8"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.118.75#8"
   tag: "N-NPN"
   why: "τὰ κρίματά σου is the subject of ἐταπείνωσαν, not its object: \"your decisions humbled me\"."
-- word: "ps.118.77#8"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.83#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.93#10"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.118.93#13"
   sense: make-live
   why: "ἔζησάς με: transitive, \"you made me live\", as ζῆσόν με throughout the psalm."
-- word: "ps.118.94#6"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.118.97#1"
   sense: how
   why: "Ὡς ἠγάπησα: exclamatory \"how\"."
-- word: "ps.118.98#10"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.118.99#7"
   sense: because
   why: "ὅτι gives the reason."
 - word: "ps.118.100#4"
   sense: because
   why: "ὅτι gives the reason."
-- word: "ps.118.102#7"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.118.103#1"
   sense: how
   why: "ὡς γλυκέα: exclamatory \"how sweet\"."
-- word: "ps.118.104#12"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.111#8"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.118#9"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.118.121#9"
   tag: "V-PAP-DPM"
   why: "τοῖς ἀδικοῦσίν με: the articular participle \"to the [ones] wronging me\", not the finite verb."
-- word: "ps.118.131#8"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.153#8"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.155#6"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.118.157#2"
   english: "the [ones]"
   why: "πολλοὶ οἱ ἐκδιώκοντες: the article heads the participles; the rules took it as attributive to πολλοί and left it unrendered (rule fault, as 118:2)."
-- word: "ps.118.158#5"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.118.158#10"
   subject: "they"
   why: "ἐφυλάξαντο is third plural with τὰ λόγιά σου as its object; the rules made the oracles the subject (\"your oracles did not guard\", false actor)."
 - word: "ps.118.166#1"
   tag: "V-IAI-1S"
   why: "προσεδόκων: first singular, joined to ἠγάπησα: \"I was awaiting\"."
-- word: "ps.118.168#9"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.172#8"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.173#7"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.118.175#6"
   lemma: "αἰνέω"
   tag: "V-FAI-3S"
@@ -145,12 +70,6 @@
 - word: "ps.118.176#2"
   sense: as-it-were
   why: "ὡσεὶ πρόβατον: likeness, not a measure."
-- word: "ps.118.176#9"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.118.78#3"
-  sense: because
-  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - verse: "ps.118.85"
   why: "διηγήσαντό μοι παράνομοι ἀδολεσχίας: παράνομοι is the subject (substantive adjective, ursinia-vff.69 (1)) and ἀδολεσχίας the accusative plural object; the rules gave \"They related to me lawbreaking of musing\"."
   literal:
@@ -191,9 +110,6 @@
     - ["your", 12]
     - ["people", [10, absorbed], 11]
     - ["I hoped.", [13, hope, "ἐλπίζω"]]
-- word: "ps.118.139#8"
-  sense: because
-  why: "ὅτι gives the reason."
 - verse: "ps.118.150"
   why: "προσήγγισαν οἱ καταδιώκοντές με: the subject moved without the participle's object (\"The [ones] chasing approached me\", false object; ursinia-vff.63 (6))."
   literal:
@@ -301,24 +217,9 @@
   after: "[are]"
   why: "Verbless clause: \"The idols of the nations silver and gold\" does not read as a sentence."
 # Psalms 142-150
-- word: "ps.142.2#10"
-  sense: because
-  why: "ὅτι gives the reason the psalmist asks not to be judged."
-- word: "ps.142.8#9"
-  sense: because
-  why: "ὅτι gives the reason: \"because upon you I hoped\"."
-- word: "ps.142.8#20"
-  sense: because
-  why: "ὅτι gives the reason: \"because to you I lifted my soul\"."
-- word: "ps.142.9#8"
-  sense: because
-  why: "ὅτι gives the reason: \"because to you I took refuge\"."
 - word: "ps.142.9#11"
   tag: "V-2AAI-1S"
   why: "κατέφυγον: the psalmist speaks (ἐξελοῦ με ... πρὸς σέ), first singular, not \"they\"."
-- word: "ps.142.10#8"
-  sense: because
-  why: "ὅτι gives the reason: \"because you are my God\"."
 - word: "ps.142.10#14"
   tag: "N-NSN"
   why: "τὸ πνεῦμά σου τὸ ἅγιον is the subject of ὁδηγήσει (\"your holy spirit will guide me\"), not an object with a doubled \"he/she/it\" (rule fault ursinia-vff.69 (2))."
@@ -331,9 +232,6 @@
 - word: "ps.142.11#6"
   sense: make-live
   why: "ζήσεις με, causative with an object, as ζῆσόν με in Psalm 118: \"you will make me live\"."
-- word: "ps.142.12#18"
-  sense: because
-  why: "ὅτι gives the reason: \"because I am your bondman\"."
 - word: "ps.143.8#1"
   tag: "R-GPM"
   english: "of whom"
@@ -380,9 +278,6 @@
   tag: "V-2RAM-2P"
   sense: rely
   why: "μὴ πεποίθατε: a prohibition (perfect imperative, same form), \"do not rely\"; the indicative \"you have not relied\" is a statement for a command."
-- word: "ps.146.1#8"
-  sense: because
-  why: "ὅτι gives the reason for the call to laud; \"that good psalm\" reads as a demonstrative."
 - word: "ps.146.1#9"
   after: "[is]"
   why: "Verbless clause ἀγαθὸν ψαλμός: \"because good psalm\" does not read as a sentence."
@@ -397,9 +292,6 @@
   lemma: "θέλω"
   tag: "V-FAI-3S"
   why: "θελήσει is the future of θέλω (\"he/she/it will want\"), parallel to εὐδοκεῖ, not the noun θέλησις."
-- word: "ps.147.2#1"
-  sense: because
-  why: "ὅτι gives the reason for the call to praise."
 - word: "ps.147.9#9"
   english: "his/its"
   why: "τὰ κρίματα αὐτοῦ: αὐτοῦ is not ἔθνει's (the nearest noun gave \"its\"); open form."
@@ -409,24 +301,15 @@
 - word: "ps.148.4#2"
   english: "him/it"
   why: "αἰνεῖτε αὐτόν: the nearest masculine noun gave \"it\"; open form."
-- word: "ps.148.5#5"
-  sense: because
-  why: "ὅτι gives the reason for the call to laud."
 - word: "ps.148.6#13"
   subject: "he/she/it"
   why: "πρόσταγμα ἔθετο: πρόσταγμα is the object; with no pronoun \"ordinance put\" made it the subject."
 - word: "ps.148.8#8"
   sense: do
   why: "τὰ ποιοῦντα τὸν λόγον αὐτοῦ: doing a word (command) is a deed, \"do\"."
-- word: "ps.148.13#5"
-  sense: because
-  why: "ὅτι gives the reason for the call to laud."
 - word: "ps.149.1#9"
   english: "his/its"
   why: "ἡ αἴνεσις αὐτοῦ: the nearest thing ᾆσμα gave \"its\"; open form."
-- word: "ps.149.4#1"
-  sense: because
-  why: "ὅτι gives the reason for the joy of 149:2-3."
 - word: "ps.149.9#13"
   english: "his/its"
   why: "τοῖς ὁσίοις αὐτοῦ: the nearest thing gave \"its\"; open form."
@@ -760,12 +643,6 @@
 - word: "ps.104.28#4"
   subject: "he/she/it"
   why: "ἐσκότασεν: it grew dark; without a pronoun the καί join made the sender of darkness the one who became dark (wrong actor)."
-- word: "ps.104.38#7"
-  sense: because
-  why: "ὅτι gives the reason Egypt was glad."
-- word: "ps.104.42#1"
-  sense: because
-  why: "ὅτι gives the reason (for he remembered)."
 - word: "ps.104.44#4"
   tag: "N-APF"
   why: "χώρας ἐθνῶν: accusative plural object of ἔδωκεν, \"countries of nations\", not genitive singular."
@@ -782,9 +659,6 @@
   lemma: "ἐπιθυμητός"
   tag: "A-ASF"
   why: "γῆν ἐπιθυμητήν: the adjective, desirable land, agreeing with γῆν; the Num 11:34 row is the noun desirer."
-- word: "ps.105.33#1"
-  sense: because
-  why: "ὅτι gives the reason Moses was mistreated."
 - word: "ps.105.33#7"
   sense: specify
   why: "διέστειλεν ἐν τοῖς χείλεσιν αὐτοῦ: he spoke distinctly (rashly) with his lips; \"parted\" reads as departing."
@@ -832,18 +706,9 @@
 - word: "ps.106.2#3"
   english: "having been redeemed"
   why: "οἱ λελυτρωμένοι ὑπὸ Κυρίου: perfect passive, redeemed by the Lord; λυτρόω (voice middle) rendered it active, reversing the role."
-- word: "ps.106.9#1"
-  sense: because
-  why: "ὅτι gives the reason for the thanks."
-- word: "ps.106.11#1"
-  sense: because
-  why: "ὅτι gives the reason they sat in darkness."
 - word: "ps.106.14#12"
   sense: bond
   why: "τοὺς δεσμοὺς αὐτῶν: the bonds of prisoners, not bundles."
-- word: "ps.106.16#1"
-  sense: because
-  why: "ὅτι gives the reason for the thanks."
 - word: "ps.106.25#4"
   tag: "N-NSN"
   why: "πνεῦμα καταιγίδος is the subject of intransitive ἔστη, not its object."
@@ -974,122 +839,35 @@
 - word: "ps.58.6#18"
   subject: ""
   why: "μὴ οἰκτειρήσῃς: a prohibition has no subject pronoun (README, μή); with ps.58.6#17."
-- word: "ps.56.2#7"
-  sense: because
-  why: "ὅτι gives the reason for the plea for mercy."
-- word: "ps.56.11#1"
-  sense: because
-  why: "ὅτι gives the reason for the praise of 56:10."
-- word: "ps.58.4#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of 58:2-3."
-- word: "ps.58.8#13"
-  sense: because
-  why: "ὅτι τίς ἤκουσεν: the reason they speak freely."
-- word: "ps.58.10#7"
-  sense: because
-  why: "ὅτι gives the reason for guarding the might to God."
-- word: "ps.58.17#14"
-  sense: because
-  why: "ὅτι gives the reason for the singing."
-- word: "ps.58.18#8"
-  sense: because
-  why: "ὅτι gives the reason for the singing."
-- word: "ps.59.4#11"
-  sense: because
-  why: "ὅτι ἐσαλεύθησαν: the reason for the plea to heal."
-- word: "ps.60.4#1"
-  sense: because
-  why: "ὅτι gives the reason God guided him."
-- word: "ps.60.6#1"
-  sense: because
-  why: "ὅτι gives the reason for the trust of 60:5."
-- word: "ps.61.6#7"
-  sense: because
-  why: "ὅτι gives the reason to be subject to God."
-- word: "ps.61.7#1"
-  sense: because
-  why: "ὅτι gives the reason, as καὶ γάρ in 61:3."
-- word: "ps.62.4#1"
-  sense: because
-  why: "ὅτι gives the reason for the praise."
-- word: "ps.62.8#1"
-  sense: because
-  why: "ὅτι gives the reason for the joy."
 - word: "ps.62.12#14"
   sense: because
   why: "ὅτι gives the reason for the king's gladness."
 # Psalms 25-31
-- word: "ps.25.1#6"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.25.3#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.25.10#1"
   tag: "R-GPM"
   english: "of whom"
   why: "ὧν: of the men of blood (25:9), persons, \"of whom\" (rule 16a); the reading was neuter, and the relative opening a verse finds no person antecedent."
-- word: "ps.26.5#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.26.8#14"
   tag: "V-FAI-1S"
   why: "ζητήσω: the future in a main clause, \"I will seek\", not the subjunctive (no particle)."
-- word: "ps.26.10#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.26.11#11"
   tag: "N-DSF"
   why: "τρίβῳ εὐθείᾳ: τρίβος is feminine here (the adjective); the masculine row doubled the helper, \"in path to straight\"."
-- word: "ps.26.12#8"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.26.13#1"
   tag: "V-FAI-1S"
   why: "πιστεύσω: the future in a main clause, not the subjunctive."
 - word: "ps.27.3#20"
   tag: "N-GPM"
   why: "τῶν πλησίον αὐτῶν: the article goes with πλησίον, \"their neighbors\", not \"the [ones] of their neighbor\"."
-- word: "ps.27.5#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.27.6#3"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.28.6#8"
   lemma: "Λίβανος"
   why: "τὸν Λίβανον: Lebanon, as 28:5."
-- word: "ps.29.2#4"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.29.2#5"
   sense: hold-up
   why: "ὑπέλαβές με: you held me up, took me up (Phase 1 note); not \"you thought me\". Ps 49:21 stays think."
-- word: "ps.29.6#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.29.12#10"
   sense: sackcloth
   why: "διέρρηξας τὸν σάκκον μου ... περιέζωσάς με: the mourning sackcloth worn, not a bag."
-- word: "ps.30.5#9"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.30.8#8"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.30.10#4"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.30.11#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.30.14#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.30.18#4"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.30.19#16"
   lemma: "ἐξουδένωσις"
   tag: "N-DSF"
@@ -1100,12 +878,6 @@
 - word: "ps.30.20#9"
   english: "which"
   why: "ἧς is attracted to χρηστότητος; it is the object of ἔκρυψας, \"which you hid\"."
-- word: "ps.30.22#3"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.30.24#8"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.30.24#9"
   tag: "N-APF"
   why: "ἀληθείας ἐκζητεῖ: the accusative plural object of ἐκζητέω, \"truths\", not a genitive."
@@ -1127,12 +899,6 @@
 - word: "ps.31.2#3"
   tag: "R-GSM"
   why: "ἀνὴρ οὗ: of the man, \"of whom\"; the reading was neuter."
-- word: "ps.31.3#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.31.4#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.31.4#2"
   tag: "N-GSF"
   why: "ἡμέρας καὶ νυκτός: genitives of time, \"of day and of night\", not the accusative plural \"days\"."
@@ -1195,9 +961,6 @@
     - ["of refuge", [19, refuge, "καταφυγή"]]
     - ["of saving", [20, infinitive], 21]
     - ["me.", 22]
-- word: "ps.30.4#1"
-  sense: because
-  why: "ὅτι gives the reason."
 # Psalms 32-36
 - word: "ps.32.5#8"
   after: "[is]"
@@ -1545,12 +1308,6 @@
 - word: "ps.138.12#6"
   sense: also
   why: "οὕτως καί, \"so also\"."
-- word: "ps.138.13#1"
-  sense: because
-  why: "ὅτι gives the reason (\"because you acquired my kidneys\"); \"That\" opening the sentence did not read."
-- word: "ps.138.20#1"
-  sense: because
-  why: "ὅτι opening the sentence, the reason: \"Because\", as ps.138.13#1."
 - word: "ps.138.21#1"
   sense: not
   why: "οὐχί opening a question (\"Not ... I hated ...?\", did I not hate); \"No\" read as an answer (ursinia-vff.66 (3))."
@@ -1610,9 +1367,6 @@
 - word: "ps.140.7#1"
   sense: as-it-were
   why: "ὡσεὶ πάχος γῆς: a comparison, not a measure."
-- word: "ps.140.8#1"
-  sense: because
-  why: "ὅτι opening the sentence, the reason: \"Because\", as ps.138.13#1."
 - verse: "ps.141.5"
   why: "οὐκ ἦν ὁ ἐπιγινώσκων με / οὐκ ἔστιν ὁ ἐκζητῶν τὴν ψυχήν μου: existential, \"there was not [one] recognizing me\"; the rules split the participle from its object (\"the [one] recognizing was not me\", \"the [one] seeking out is not my soul\"), which says the opposite. κατενόουν and ἐπέβλεπον stay first singular (the psalmist; person-unsure checked)."
   literal:
@@ -1643,9 +1397,6 @@
 - word: "ps.107.2#7"
   after: "[is]"
   why: "As ps.107.2#1."
-- word: "ps.107.5#1"
-  sense: because
-  why: "ὅτι gives the reason for the praise of verse 4."
 - word: "ps.107.7#10"
   english: "with your"
   why: "τῇ δεξιᾷ σου is instrumental: save with your right [hand], not \"to\" it."
@@ -1674,9 +1425,6 @@
 - word: "ps.107.13#7"
   after: "[is]"
   why: "καὶ ματαία σωτηρία ἀνθρώπου is a statement; without [is] the verse asks for vain safety."
-- word: "ps.108.2#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of verse 1."
 - word: "ps.108.2#2"
   tag: "N-NSN"
   why: "στόμα is the subject of the passive ἠνοίχθη, not an accusative."
@@ -1748,12 +1496,6 @@
 - word: "ps.108.19#6"
   subject: "he/she/it"
   why: "ὃ is the object of περιβάλλεται (\"which he/she/it throws around\"), not its subject."
-- word: "ps.108.21#13"
-  sense: because
-  why: "ὅτι gives the reason: because your mercy is kind."
-- word: "ps.108.22#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of verse 21."
 - word: "ps.108.23#6"
   english: "its"
   why: "αὐτήν takes up σκιά, a thing named just before: \"its turning aside\"."
@@ -1774,9 +1516,6 @@
     - ["about", 9]
     - ["their", 11]
     - ["doublet.", [10, doublet, "διπλοΐς"]]
-- word: "ps.108.31#1"
-  sense: because
-  why: "ὅτι gives the reason for the praise of verse 30."
 - word: "ps.110.1#13"
   english: "gathering"
   why: "συναγωγῇ shares the ἐν of βουλῇ: \"in counsel ... and gathering\", not \"to gathering\"."
@@ -1843,27 +1582,9 @@
 - word: "ps.113.23#6"
   english: "to the [one]"
   why: "τῷ ποιήσαντι in apposition to τῷ κυρίῳ: \"having made\" alone read as said of \"you\"."
-- word: "ps.114.2#1"
-  sense: because
-  why: "ὅτι gives the reason for 114:1."
 - word: "ps.114.3#12"
   tag: "V-2AAI-1S"
   why: "The psalmist speaks of himself (με twice): \"I found\"."
-- word: "ps.114.7#9"
-  sense: because
-  why: "ὅτι gives the reason for the call to the soul."
-- word: "ps.114.8#1"
-  sense: because
-  why: "ὅτι gives the reason, continuing 114:7."
-- word: "ps.116.2#1"
-  sense: because
-  why: "ὅτι gives the reason for the call to laud."
-- word: "ps.117.1#5"
-  sense: because
-  why: "ὅτι gives the reason for the call to acknowledge."
-- word: "ps.117.1#7"
-  sense: because
-  why: "As ps.117.1#5."
 - word: "ps.117.1#13"
   english: "his/its"
   why: "αὐτοῦ: the nearest noun αἰῶνα gave \"its mercy\"; the open form."
@@ -1917,21 +1638,9 @@
 - word: "ps.117.20#1"
   after: "[is]"
   why: "αὕτη ἡ πύλη τοῦ κυρίου, verbless: \"This gate of the Lord\" does not read."
-- word: "ps.117.21#3"
-  sense: because
-  why: "ὅτι gives the reason for the acknowledging."
 - word: "ps.117.26#2"
   english: "the [one]"
   why: "ὁ ἐρχόμενος is substantival; the rules read the article as attributive to εὐλογημένος and dropped it."
-- word: "ps.117.28#17"
-  sense: because
-  why: "As ps.117.21#3."
-- word: "ps.117.29#4"
-  sense: because
-  why: "As ps.117.1#5."
-- word: "ps.117.29#6"
-  sense: because
-  why: "As ps.117.1#5."
 - word: "ps.117.29#12"
   english: "his/its"
   why: "As ps.117.1#13."
@@ -1945,9 +1654,6 @@
 - word: "ps.64.8#7"
   tag: "N-APM"
   why: "ἤχους κυμάτων αὐτῆς: accusative plural of masculine ἦχος, a second object of συνταράσσων \"the sounds of its waves\", not the genitive singular of the neuter."
-- word: "ps.64.10#21"
-  sense: because
-  why: "ὅτι gives the reason: \"because so [is] your preparation\"."
 - word: "ps.64.10#22"
   after: "[is]"
   why: "ὅτι οὕτως ἡ ἑτοιμασία σου: verbless clause that does not read without a verb."
@@ -1963,18 +1669,12 @@
 - word: "ps.65.6#14"
   english: "him/it"
   why: "ἐπ’ αὐτῷ: the nearest nouns are things (river, foot), but the one praised is the person of ὁ μεταστρέφων; open form, not \"it\"."
-- word: "ps.65.10#1"
-  sense: because
-  why: "ὅτι gives the reason for the praise of 65:8-9: \"Because you proved us\"."
 - word: "ps.65.11#3"
   sense: into
   why: "εἰσήγαγες ἡμᾶς εἰς τὴν παγίδα: motion into the trap, not παγίς's \"for\" (εἰς παγίδα \"for trap\", 68:23)."
 - word: "ps.65.18#3"
   tag: "V-IAI-1S"
   why: "ἀδικίαν εἰ ἐθεώρουν ἐν καρδίᾳ: the psalmist of himself (65:13-17 first person singular): \"if I was viewing\"."
-- word: "ps.66.5#5"
-  sense: because
-  why: "ὅτι after the jussives gives the reason: \"because you will judge\"."
 - word: "ps.67.11#4"
   subject: ""
   why: "τὰ ζῶά σου κατοικοῦσιν: the neuter plural before the verb is its subject; the rules doubled it with \"they\" (rule fault, ursinia-vff.69 (2))."
@@ -1996,33 +1696,15 @@
 - word: "ps.67.36#20"
   after: "[is]"
   why: "καὶ εὐλογητὸς ὁ θεός: without a verb \"and blessed God\" reads as a past verb with God as its object."
-- word: "ps.68.2#5"
-  sense: because
-  why: "ὅτι gives the reason: \"Save me, God, because waters went in\"."
-- word: "ps.68.36#1"
-  sense: because
-  why: "ὅτι gives the reason for the praise of 68:35."
 - word: "ps.68.3#9"
   tag: "V-2AAI-1S"
   why: "ἦλθον εἰς τὰ βάθη τῆς θαλάσσης: the psalmist of himself, between ἐνεπάγην and κατεπόντισέν με: \"I came\"."
 - word: "ps.68.5#1"
   subject: ""
   why: "ἐπληθύνθησαν ... οἱ μισοῦντές με: the subject stands after a prepositional phrase; the rules kept it and doubled it with \"They\" (rule fault)."
-- word: "ps.68.8#1"
-  sense: because
-  why: "ὅτι gives the reason: \"Because on account of you I endured disgrace\"."
-- word: "ps.68.10#1"
-  sense: because
-  why: "ὅτι gives the reason (John 2:17 quotes the clause)."
-- word: "ps.68.17#4"
-  sense: because
-  why: "ὅτι gives the reason for the plea."
 - word: "ps.68.17#5"
   after: "[is]"
   why: "ὅτι χρηστὸν τὸ ἔλεός σου: verbless clause, \"because kindhearted [is] your mercy\"."
-- word: "ps.68.18#1"
-  sense: because
-  why: "ὅτι gives the reason: \"because I am afflicted\"."
 - word: "ps.68.19#1"
   english: "give heed to"
   why: "πρόσχες τῇ ψυχῇ μου: προσέχω's (dative \"\") gave \"Give heed my soul\", which reads as an address to the soul; the dative is the one heeded."
@@ -2032,9 +1714,6 @@
 - word: "ps.68.21#18"
   tag: "V-2AAI-1S"
   why: "καὶ οὐχ εὗρον: the psalmist of himself, as ὑπέμεινα before it: \"I did not find\"."
-- word: "ps.68.27#1"
-  sense: because
-  why: "ὅτι gives the reason for the curses of 68:23-26."
 - word: "ps.68.27#2"
   english: "whom"
   why: "ὃν σὺ ἐπάταξας: the relative has no antecedent and names a person (the one struck, the psalmist): \"whom\" (rule 16a)."
@@ -2391,9 +2070,6 @@
     - ["to me,", 6]
     - ["Well done", 7]
     - ["well done.", 8]
-- word: "ps.70.3#12"
-  sense: because
-  why: "ὅτι gives the reason."
 - verse: "ps.70.8"
   why: "πληρωθήτω τὸ στόμα μου αἰνέσεως: the moved subject took the verb's genitive along, \"my mouth of laudation\" (wrong case role; rule fault, ursinia-vff.68 (6))."
   literal:
@@ -2439,9 +2115,6 @@
     - ["were filled", [7, fill, "πληρόω"]]
     - ["of houses", 12]
     - ["of lawlessnesses.", 13]
-- word: "ps.70.5#1"
-  sense: because
-  why: "ὅτι gives the reason for 70:4."
 - word: "ps.70.5#8"
   after: "[is]"
   why: "Verbless clause: \"[the] Lord my hope out of my youth\" does not read."
@@ -2451,12 +2124,6 @@
 - word: "ps.70.7#7"
   after: "[are]"
   why: "Verbless clause: \"and you powerful helper\" does not read."
-- word: "ps.70.10#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of 70:9."
-- word: "ps.70.11#10"
-  sense: because
-  why: "ὅτι gives the reason for the chase."
 - word: "ps.70.15#4"
   subject: ""
   why: "τὸ στόμα μου is the subject of ἐξαγγελεῖ; the rules supplied \"he/she/it\" beside it (rule fault, ursinia-vff.69 (2))."
@@ -2469,9 +2136,6 @@
 - word: "ps.70.19#11"
   after: "[things]"
   why: "ἃ ἐποίησας μεγαλεῖα: μεγαλεῖα is the object (\"magnificent [things] which you did\"); \"which you made magnificent\" made it a predicate."
-- word: "ps.70.20#1"
-  sense: because
-  why: "ὅτι gives the reason for the praise."
 - word: "ps.70.22#18"
   after: "[one]"
   why: "ὁ ἅγιος τοῦ Ἰσραήλ, the adjective as a noun naming God: \"the holy of Israel\" does not read."
@@ -2492,9 +2156,6 @@
 - word: "ps.71.11#10"
   subject: ""
   why: "πάντα τὰ ἔθνη is the subject of δουλεύσουσιν; \"they\" doubled it (rule fault, ursinia-vff.69 (2))."
-- word: "ps.71.12#1"
-  sense: because
-  why: "ὅτι gives the reason for the nations' service."
 - word: "ps.71.14#11"
   after: "[is]"
   why: "Verbless ἔντιμον τὸ ὄνομα αὐτῶν: \"and esteemed their name\" reads as a verb \"esteemed\"."
@@ -2525,9 +2186,6 @@
 - word: "ps.72.1#5"
   after: "[is]"
   why: "Verbless clause: \"As good to Israel God\" does not read."
-- word: "ps.72.3#1"
-  sense: because
-  why: "ὅτι gives the reason for 72:2."
 - word: "ps.72.7#1"
   subject: ""
   why: "ἡ ἀδικία αὐτῶν is the subject of ἐξελεύσεται; \"He/she/it\" doubled it (rule fault, ursinia-vff.69 (2))."
@@ -2543,9 +2201,6 @@
 - word: "ps.72.16#5"
   after: "[is]"
   why: "Verbless clause: \"this toil in front of me\" does not read."
-- word: "ps.72.21#1"
-  sense: because
-  why: "ὅτι gives the reason (72:21-22)."
 - word: "ps.72.22#2"
   after: "[was]"
   why: "καὶ ἐγὼ ἐξουδενωμένος: the perfect passive participle as predicate; \"and I set at naught\" read as an active finite verb (false)."
@@ -2555,9 +2210,6 @@
 - word: "ps.72.26#16"
   after: "[is]"
   why: "Verbless clause: \"and my portion God into the age\" does not read."
-- word: "ps.72.27#1"
-  sense: because
-  why: "ὅτι gives the reason for 72:26."
 - word: "ps.73.2#19"
   english: "him/it"
   why: "ἐν αὐτῷ: in mount Zion; the indeclinable name made it \"him\"; open form."
@@ -2595,18 +2247,9 @@
   english: "his/its"
   why: "τὸ ὄνομα αὐτοῦ: the Lord's name, not the people's (\"its\"); open form."
 # Psalms 37-42
-- word: "ps.37.3#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of 37:2."
-- word: "ps.37.5#1"
-  sense: because
-  why: "ὅτι gives the reason, as 37:3."
 - word: "ps.37.5#9"
   sense: as-it-were
   why: "ὡσεὶ φορτίον βαρύ: likeness, not a measure."
-- word: "ps.37.8#1"
-  sense: because
-  why: "ὅτι gives the reason, as 37:3."
 - word: "ps.37.8#9"
   subject: "[there]"
   why: "καὶ οὐκ ἔστιν ἴασις: existential, as 37:4."
@@ -2622,21 +2265,9 @@
 - word: "ps.37.15#3"
   sense: as-it-were
   why: "ὡσεὶ ἄνθρωπος: likeness."
-- word: "ps.37.16#1"
-  sense: because
-  why: "ὅτι gives the reason, as 37:3."
-- word: "ps.37.17#1"
-  sense: because
-  why: "ὅτι gives the reason, as 37:3."
-- word: "ps.37.18#1"
-  sense: because
-  why: "ὅτι gives the reason, as 37:3."
 - word: "ps.37.18#2"
   after: "[am]"
   why: "ἐγὼ εἰς μάστιγας ἕτοιμος: verbless; \"I into lashes ready\" does not read."
-- word: "ps.37.19#1"
-  sense: because
-  why: "ὅτι gives the reason, as 37:3."
 - word: "ps.37.21#9"
   tag: "V-IAI-1S"
   why: "ἐπεὶ κατεδίωκον δικαιοσύνην: the psalmist pursued righteousness and is repaid evil for good; first singular, not the enemies (person-unsure form)."
@@ -2658,12 +2289,6 @@
 - word: "ps.38.8#7"
   sense: not
   why: "οὐχὶ ὁ κύριος; a question expecting yes: \"not\", not \"No\"."
-- word: "ps.38.10#8"
-  sense: because
-  why: "ὅτι gives the reason for the silence."
-- word: "ps.38.13#15"
-  sense: because
-  why: "ὅτι πάροικος ἐγώ εἰμι: the reason for the plea."
 - word: "ps.39.5#3"
   lemma: "ὅς"
   tag: "R-GSM"
@@ -2680,18 +2305,12 @@
 - word: "ps.40.3#12"
   tag: "V-2AAO-3S"
   why: "μὴ παραδοῖ: optative of wish (\"may he not hand over\") continuing φυλάξαι, μακαρίσαι; not a \"lest\" subjunctive."
-- word: "ps.40.5#10"
-  sense: because
-  why: "ὅτι ἥμαρτόν σοι: the reason for \"heal my soul\"."
 - word: "ps.40.9#9"
   sense: not
   why: "Μὴ ... οὐχὶ προσθήσει; the doubled negative question: \"not add\", not \"add no\"."
 - word: "ps.41.4#6"
   tag: "N-GSF"
   why: "ἡμέρας καὶ νυκτός: genitive of time beside νυκτός, not \"days\"."
-- word: "ps.41.6#16"
-  sense: because
-  why: "ὅτι ἐξομολογήσομαι αὐτῷ: the reason to hope."
 - word: "ps.41.7#18"
   tag: "A-GSN"
   why: "ὄρους μικροῦ: agrees with neuter ὄρους, \"small mountain\", not \"of small\"."
@@ -2701,15 +2320,9 @@
 - word: "ps.41.9#11"
   after: "[is]"
   why: "παρ’ ἐμοὶ προσευχή: verbless; does not read without it."
-- word: "ps.41.12#16"
-  sense: because
-  why: "As 41:6."
 - word: "ps.42.3#9"
   tag: "P-NPN"
   why: "αὐτά με ὡδήγησαν: αὐτά (light and truth) is the subject, not an object \"them\" beside \"they\"."
-- word: "ps.42.5#15"
-  sense: because
-  why: "As 41:6."
 - verse: "ps.37.12"
   why: "οἱ πλησίον μου: the adverb with the article is \"the [ones] near me\"; the possessive move made it \"my nears\". Rule fault: possessive move on an articular adverb."
   literal:
@@ -2829,9 +2442,6 @@
 - word: "ps.1.3#32"
   subject: ""
   why: "πάντα ὅσα ἂν ποιῇ is the subject of κατευοδωθήσεται; the rules added a second subject."
-- word: "ps.1.6#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - verse: "ps.2.2"
   why: "παρέστησαν οἱ βασιλεῖς ... καὶ οἱ ἄρχοντες συνήχθησαν: two clauses; the rules joined both subjects to the first verb (\"the rulers stood by they were gathered\", rule fault: members joined by καί taken past a second finite verb). ἐπὶ τὸ αὐτό \"upon the same\", as judg.6.33#12 (Acts 4:26 quotes the verse with the same Greek)."
   literal:
@@ -2875,45 +2485,24 @@
 - word: "ps.3.5#12"
   english: "his/its"
   why: "αὐτοῦ: \"his/its\", as the verse was reviewed when pinned (the open form where the Greek leaves the referent open)."
-- word: "ps.3.6#6"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.3.8#8"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.3.9#2"
   after: "[is]"
   why: "τοῦ κυρίου ἡ σωτηρία: verbless; \"Of the Lord the safety\" does not read."
 - word: "ps.4.4#2"
   tag: "V-2AAM-2P"
   why: "καὶ γνῶτε: imperative \"know\", in the run of commands to the sons of men (4:5-6), not \"you know\"."
-- word: "ps.4.9#9"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.5.3#14"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.5.5#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.5.5#2"
   sense: not
   why: "οὐχὶ θεὸς θέλων ἀνομίαν σὺ εἶ: οὐχί negates the clause, \"not\", not the answer \"no\"."
 - word: "ps.5.6#3"
   after: "[ones]"
   why: "παράνομοι, a substantive adjective, is the subject of διαμενοῦσιν (the rule, round 4); \"[ones]\" supplied, \"Lawbreaking will not remain\" reads as a noun."
-- word: "ps.5.10#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.5.10#10"
   after: "[is]"
   why: "ἡ καρδία αὐτῶν ματαία: verbless; \"their heart vain\" does not read."
 - word: "ps.5.10#14"
   after: "[is]"
   why: "τάφος ἀνεῳγμένος ὁ λάρυγξ αὐτῶν: verbless; without [is] \"grave opened their gullet\" makes the grave the actor (Romans 3:13 quotes the same Greek)."
-- word: "ps.5.11#18"
-  sense: because
-  why: "ὅτι gives the reason."
 - verse: "ps.5.12"
   why: "κατασκηνώσεις is the verb, future second singular \"you will tabernacle\" (κατασκηνόω, intransitive with ἐν), not the noun \"tentings\"; οἱ ἀγαπῶντες τὸ ὄνομά σου moved without its object (\"the [ones] loving will boast upon you your name\", rule fault: articular participle subject moves without its object)."
   literal:
@@ -2941,9 +2530,6 @@
     - ["will boast", [18, boast, "καυχάομαι"]]
     - ["upon", 19]
     - ["you,", 20]
-- word: "ps.5.13#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - verse: "ps.6.2"
   why: "μὴ τῷ θυμῷ σου ἐλέγξῃς με, μηδὲ ... παιδεύσῃς: prohibitions (μή + aorist subjunctive); with the dative between μή and the verb the rules made statements \"you reprove me\" (rule fault ursinia-vff.69 (7)). τῷ θυμῷ is the instrument, \"with\", as τῇ ὀργῇ beside it."
   literal:
@@ -2958,18 +2544,6 @@
     - ["wrath", [9, absorbed], 10]
     - ["discipline", [12, discipline, "παιδεύω"]]
     - ["me.", 13]
-- word: "ps.6.3#4"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.6.3#9"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.6.6#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.6.9#9"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.7.1#4"
   english: "which"
   why: "ὅν ᾖσεν: the relative is the psalm (ψαλμός), a thing, not David."
@@ -3014,15 +2588,9 @@
 - word: "ps.8.2#6"
   after: "[is]"
   why: "ὡς θαυμαστὸν τὸ ὄνομά σου: verbless exclamation, \"How wonderful [is] your name\"."
-- word: "ps.8.2#14"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.8.3#13"
   sense: dissolve
   why: "τοῦ καταλῦσαι ἐχθρόν: transitive, to bring the enemy to nothing (καταλύω dissolve), not \"lodge\"."
-- word: "ps.8.4#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.8.8#7"
   sense: also
   why: "ἔτι δὲ καὶ τὰ κτήνη: adverbial καί, \"and further also\"."
@@ -3053,9 +2621,6 @@
     - ["from", 13]
     - ["your", 15]
     - ["face.", 14]
-- word: "ps.9.5#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.9.8#13"
   english: "his/its"
   why: "τὸν θρόνον αὐτοῦ: \"its\" took κρίσει; the throne is the Lord's (9:8a). Open form."
@@ -3076,15 +2641,9 @@
     - ["you", 15]
     - ["out,", {cont: 14}]
     - ["lord.", 16]
-- word: "ps.9.13#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.9.17#13"
   tag: "A-NSM"
   why: "ὁ ἁμαρτωλός: masculine with its article; the adjective rule made it agree with ᾠδή across the sentence end (\"she was seized the sinful\")."
-- word: "ps.9.19#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - verse: "ps.9.21"
   why: "ὅτι ἄνθρωποί εἰσιν: the noun is the predicate, \"that they are the humans\"; \"that the humans are\" asserts their existence (rule fault: articular plural predicate before εἰμί)."
   literal:
@@ -3100,9 +2659,6 @@
     - ["they are", 11]
     - ["the humans.", 9, 10]
     - ["Interlude.", [12, interlude, "διάψαλμα"]]
-- word: "ps.9.24#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.9.26#18"
   english: "his/its"
   why: "τῶν ἐχθρῶν αὐτοῦ: \"its\" took a thing; the enemies are the sinner's. Open form."
@@ -3186,46 +2742,13 @@
 - word: "ps.120.7#7"
   tag: "V-AAO-3S"
   why: "φυλάξαι τὴν ψυχήν σου: optative of wish beside the futures, as ps.40.3#2."
-- word: "ps.121.5#1"
-  sense: because
-  why: "ὅτι gives the reason (the tribes go up because the thrones sit there)."
-- word: "ps.122.3#6"
-  sense: because
-  why: "ὅτι gives the reason for the plea for mercy."
-- word: "ps.124.3#1"
-  sense: because
-  why: "ὅτι gives the reason for 124:2."
 - word: "ps.126.4#1"
   sense: as-it-were
   why: "ὡσεὶ βέλη: likeness, not a measure, as ps.37.5#9."
-- word: "ps.129.4#1"
-  sense: because
-  why: "ὅτι gives the reason for the question of 129:3."
-- word: "ps.129.7#1"
-  sense: because
-  why: "ὅτι gives the reason to hope (129:6)."
 - word: "ps.131.5#2"
   lemma: "ὅς"
   tag: "R-GSN"
   why: "ἕως οὗ \"until which\", not the adverb \"where\" (as ps.71.7#11)."
-- word: "ps.131.13#1"
-  sense: because
-  why: "ὅτι gives the reason for the oath of 131:11-12."
-- word: "ps.131.14#10"
-  sense: because
-  why: "ὅτι ᾑρετισάμην αὐτήν: the reason for dwelling there."
-- word: "ps.134.3#4"
-  sense: because
-  why: "ὅτι gives the reason for the praise."
-- word: "ps.134.3#11"
-  sense: because
-  why: "As #4."
-- word: "ps.134.4#1"
-  sense: because
-  why: "ὅτι gives the reason for the praise of 134:3."
-- word: "ps.134.5#1"
-  sense: because
-  why: "ὅτι gives the reason; the second ὅτι (after ἔγνων) is \"that\"."
 - verse: "ps.120.3"
   why: "ὁ φυλάσσων σε: σε is the participle's object; the rules left it after the verb (\"the [one] guarding will doze you\", wrong case role; rule fault ursinia-vff.63 (6)). μηδέ + future: \"nor will doze\"."
   literal:
@@ -3280,9 +2803,6 @@
 - word: "ps.78.6#13"
   tag: "N-APF"
   why: "ἐπὶ βασιλείας αἵ: accusative plural, kingdoms (the relative αἵ is plural), not the genitive singular."
-- word: "ps.78.7#1"
-  sense: because
-  why: "ὅτι gives the reason for the prayer of 78:6."
 - verse: "ps.78.8"
   why: "μὴ μνησθῇς ἡμῶν ἀνομιῶν ἀρχαίων: ἡμῶν is the possessive of ἀνομιῶν, the genitive object; the rule for a genitive pronoun after a verb taking the genitive made \"us\" the object (\"remember us of ancient lawlessnesses\"), and an (english \"our\") override left the helper \"of\" on the adjective."
   literal:
@@ -3338,12 +2858,6 @@
 - word: "ps.80.15#13"
   tag: "V-2AAI-1S"
   why: "ἐπέβαλον τὴν χεῖρά μου: God speaks, \"I cast my hand\", as ἐταπείνωσα before it."
-- word: "ps.81.8#7"
-  sense: because
-  why: "ὅτι gives the reason for the plea to judge."
-- word: "ps.82.3#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of 82:2."
 - verse: "ps.82.5"
   why: "οὐ μὴ μνησθῇ τὸ ὄνομα Ἰσραήλ: a true passive, \"the name of Israel will not be remembered at all\"; the sense's (voice active) made the name remember, and an (english ...) override drops the negation's words (rule fault: (voice active) on a verb whose aorist passive is also a true passive)."
   literal:
@@ -3359,9 +2873,6 @@
     - ["of Israel", 14]
     - ["will not be remembered at all", 9, 10, [11, remember, "μιμνῄσκω"]]
     - ["further;", 15]
-- word: "ps.82.6#1"
-  sense: because
-  why: "ὅτι gives the reason, as 82:3."
 - word: "ps.82.9#3"
   sense: also
   why: "καὶ γὰρ καὶ Ἀσσούρ: the second καί adds, \"also Asshur\"."
@@ -3387,15 +2898,9 @@
 - word: "ps.83.10#4"
   before: "[O]"
   why: "ἴδε ὁ θεός: nominative as vocative with no comma in Swete; \"see God\" made God the object of see."
-- word: "ps.83.11#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.83.11#2"
   after: "[is]"
   why: "κρείσσων ἡμέρα μία ...: verbless, does not read without [is]."
-- word: "ps.83.12#1"
-  sense: because
-  why: "ὅτι gives the reason for 83:11."
 - verse: "ps.82.19"
   why: "Ὕψιστος, Swete's capital for God's title, was taken as the opening of speech (\"you alone are, Most high\"); the predicate is not speech (rule fault, as job.9.9). ὄνομά σοι Κύριος is verbless: \"[is]\" as \"Name to the one [is] Pishon\"."
   literal:
@@ -3421,9 +2926,6 @@
 - word: "ps.98.3#7"
   tag: "A-DSN"
   why: "μεγάλῳ agrees with neuter ὀνόματι: \"your great name\"."
-- word: "ps.98.3#8"
-  sense: because
-  why: "ὅτι gives the reason for the acknowledging."
 - word: "ps.98.5#7"
   tag: "V-PAM-2P"
   why: "προσκυνεῖτε is the imperative, joined by καί to the imperative ὑψοῦτε: \"worship\", not the statement \"you worship\"."
@@ -3471,9 +2973,6 @@
 - word: "ps.99.3#1"
   tag: "V-2AAM-2P"
   why: "γνῶτε among the imperatives of vv1-4: \"Know\", not the statement \"You know\"."
-- word: "ps.99.5#1"
-  sense: because
-  why: "ὅτι gives the reason for the praise."
 - word: "ps.99.5#2"
   after: "[is]"
   why: "Verbless ὅτι χρηστὸς Κύριος, as ps.33.9#5."
@@ -3501,9 +3000,6 @@
 - word: "ps.100.8#4"
   tag: "V-IAI-1S"
   why: "ἀπέκτεννον: the psalmist, as ἐξεδίωκον in v5."
-- word: "ps.101.4#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of vv2-3."
 - word: "ps.101.4#2"
   subject: ""
   why: "ἐξέλιπον ὡσεὶ καπνὸς αἱ ἡμέραι μου: the subject stands after the ὡσεί phrase and was not moved; no pronoun beside the stated subject."
@@ -3516,27 +3012,18 @@
 - word: "ps.101.5#2"
   sense: as-it-were
   why: "ὡσεὶ χόρτος: likeness, not a measure."
-- word: "ps.101.5#9"
-  sense: because
-  why: "ὅτι gives the reason for the withering."
 - word: "ps.101.7#5"
   sense: as-it-were
   why: "ὡσεὶ νυκτικόραξ: likeness, not a measure."
 - word: "ps.101.8#4"
   sense: as-it-were
   why: "ὡσεὶ στρουθίον: likeness, not a measure."
-- word: "ps.101.10#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.101.10#3"
   sense: as-it-were
   why: "ὡσεὶ ἄρτον: likeness, not a measure."
 - word: "ps.101.10#5"
   tag: "V-2AAI-1S"
   why: "ἔφαγον: the psalmist, as ἐκίρνων beside it (\"my draught ... I was blending\")."
-- word: "ps.101.11#10"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.101.12#4"
   sense: as-it-were
   why: "ὡσεὶ σκιά: likeness, not a measure."
@@ -3558,25 +3045,16 @@
     - ["because", [11, because]]
     - ["season", 13]
     - ["comes.", 12]
-- word: "ps.101.15#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.101.16#3"
   tag: "T-NPN"
   why: "τὰ ἔθνη is the subject of φοβηθήσονται (with πάντες οἱ βασιλεῖς), not its object (\"they will fear the nations\")."
 - word: "ps.101.16#4"
   tag: "N-NPN"
   why: "ἔθνη nominative, the subject: see #3."
-- word: "ps.101.17#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.101.19#10"
   lemma: "αἰνέω"
   tag: "V-FAI-3S"
   why: "λαὸς ὁ κτιζόμενος αἰνέσει τὸν κύριον: the future \"will laud\" with its object, not the noun αἴνεσις (\"to laudation the Lord\")."
-- word: "ps.101.20#1"
-  sense: because
-  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - word: "ps.101.23#9"
   tag: "N-APF"
   why: "καὶ βασιλείας: accusative plural, joined to λαούς as the subject of συναχθῆναι (\"peoples and kingdoms\"), not \"of kingdom\"."
@@ -3598,9 +3076,6 @@
 - word: "ps.102.8#4"
   before: "[is]"
   why: "Verbless οἰκτείρμων καὶ ἐλεήμων ὁ κύριος."
-- word: "ps.102.11#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.102.11#10"
   sense: make-strong
   why: "ἐκραταίωσεν ... τὸ ἔλεος αὐτοῦ: active with an object, \"made strong his mercy\"; not intransitive \"was strong\"."
@@ -3610,9 +3085,6 @@
 - word: "ps.102.12#7"
   sense: put-far
   why: "ἐμάκρυνεν ἀφ’ ἡμῶν τὰς ἀνομίας ἡμῶν: transitive, removing the lawlessnesses, \"put far\"; not \"went far\"."
-- word: "ps.102.14#1"
-  sense: because
-  why: "ὅτι gives the reason for the pity of v13."
 - word: "ps.102.15#2"
   sense: as-it-were
   why: "ὡσεὶ χόρτος: likeness, not a measure."
@@ -3622,9 +3094,6 @@
 - word: "ps.102.15#7"
   sense: as-it-were
   why: "ὡσεὶ ἄνθος: likeness, not a measure."
-- word: "ps.102.16#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.102.16#2"
   tag: "N-NSN"
   why: "πνεῦμα is the subject of διῆλθεν, not its object."
@@ -3933,9 +3402,6 @@
 - word: "ps.50.2#12"
   sense: bathsheba
   why: "ἡνίκα εἰσῆλθεν πρὸς Βηρσάβεε: David's going in to Bathsheba (2 Kingdoms 11-12), not the town."
-- word: "ps.50.5#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.50.6#3"
   tag: "V-2AAI-1S"
   why: "ἥμαρτον: the psalmist, \"I sinned\" (καὶ ... ἐποίησα)."
@@ -3956,9 +3422,6 @@
 - word: "ps.50.17#10"
   subject: ""
   why: "τὸ στόμα μου is the stated subject of ἀναγγελεῖ; no second pronoun (rule fault ursinia-vff.69 (2))."
-- word: "ps.50.18#1"
-  sense: because
-  why: "ὅτι gives the reason: \"Because if ...\"."
 - word: "ps.50.19#3"
   after: "[is]"
   why: "θυσία τῷ θεῷ πνεῦμα συντετριμμένον: verbless clause, does not read without \"[is]\"."
@@ -3995,24 +3458,12 @@
   lemma: "οὗ"
   tag: "ADV"
   why: "φόβον οὗ οὐκ ἦν φόβος: the adverb \"where\", not the relative."
-- word: "ps.52.6#8"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.52.6#15"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.53.5#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.53.6#9"
   after: "[is]"
   why: "καὶ ὁ κύριος ἀντιλήμπτωρ τῆς ψυχῆς μου: verbless clause, does not read without \"[is]\"."
 - word: "ps.53.8#8"
   after: "[it is]"
   why: "ὅτι ἀγαθόν: verbless clause, does not read without \"[it is]\"."
-- word: "ps.54.4#8"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.54.4#16"
   tag: "V-IAI-3P"
   why: "ἐνεκότουν: the enemies, \"they were resenting\" (ἐξέκλιναν before)."
@@ -4023,9 +3474,6 @@
 - word: "ps.54.7#7"
   sense: as-it-were
   why: "ὡσεὶ περιστερᾶς: likeness, not a measure."
-- word: "ps.54.10#8"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.54.10#9"
   tag: "V-2AAI-1S"
   why: "εἶδον: the psalmist, \"I saw\" (he prays in the first person, 54:7-8)."
@@ -4041,12 +3489,6 @@
 - word: "ps.54.11#12"
   after: "[are]"
   why: "ἀνομία καὶ πόνος ἐν μέσῳ αὐτῆς: verbless clause, does not read without \"[are]\"."
-- word: "ps.54.13#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.54.16#10"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.54.16#11"
   after: "[are]"
   why: "ὅτι πονηρίαι ἐν ταῖς παροικίαις αὐτῶν: verbless clause, does not read without \"[are]\"."
@@ -4073,15 +3515,9 @@
     - ["him", 18]
     - ["in", 21]
     - ["Geth.", [22, name, "Γέθ"]]
-- word: "ps.55.2#4"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.55.3#11"
   tag: "N-GSF"
   why: "ἀπὸ ὕψους ἡμέρας: \"from height of day\", genitive."
-- word: "ps.55.3#12"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.55.5#4"
   tag: "V-FAI-1S"
   why: "ἐπαινέσω: future, parallel to ἐλπιῶ, φοβηθήσομαι; the subjunctive reading gave a bare present."
@@ -4137,57 +3573,30 @@
 - word: "ps.19.7#21"
   english: "his/its"
   why: "τῆς δεξιᾶς αὐτοῦ: the Lord's right [hand]; open form, not the thing nearest."
-- word: "ps.20.4#1"
-  sense: because
-  why: "ὅτι gives the reason for 20:3."
 - word: "ps.20.6#1"
   after: "[is]"
   why: "Verbless: \"Great his/its glory\" does not read."
-- word: "ps.20.7#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.20.7#9"
   english: "him/it"
   why: "εὐφρανεῖς αὐτόν: the king, not the nearest masculine noun αἰῶνα (\"it\"); open form."
-- word: "ps.20.8#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.20.12#1"
-  sense: because
-  why: "ὅτι gives the reason for 20:11."
-- word: "ps.20.13#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.21.2#15"
   after: "[are]"
   why: "Verbless: μακρὰν ... οἱ λόγοι."
 - word: "ps.21.3#5"
   tag: "N-GSF"
   why: "ἡμέρας genitive of time \"by day\", parallel to νυκτός; not the accusative plural \"days\"."
-- word: "ps.21.9#8"
-  sense: because
-  why: "ὅτι θέλει αὐτόν gives the reason."
-- word: "ps.21.10#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.21.11#18"
   sense: because
   why: "ὅτι gives the reason for μὴ ἀποστῇς."
 - word: "ps.21.11#19"
   after: "[is]"
   why: "Verbless: θλίψις ἐγγύς."
-- word: "ps.21.12#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.21.15#1"
   sense: as-it-were
   why: "ὡσεί without a numeral is a comparison, not \"about\" (approximately)."
 - word: "ps.21.15#14"
   sense: as-it-were
   why: "As #1."
-- word: "ps.21.17#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.21.17#7"
   english: "of [ones] doing evil"
   why: "πονηρευομένων, the persons of the gathering; \"of doing evil\" read as an act."
@@ -4197,9 +3606,6 @@
 - word: "ps.21.21#12"
   tag: "A-ASF"
   why: "τὴν μονογενῆ μου: feminine with τήν (ψυχή understood)."
-- word: "ps.21.25#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.21.26#4"
   after: "[is]"
   why: "Verbless: παρὰ σοῦ ὁ ἔπαινός μου."
@@ -4221,9 +3627,6 @@
 - word: "ps.22.4#3"
   sense: also
   why: "ἐὰν γὰρ καί: \"for if also\" (even if); καί is adverbial."
-- word: "ps.22.4#12"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.23.1#8"
   after: "[is]"
   why: "Verbless: Τοῦ κυρίου ἡ γῆ."
@@ -4242,12 +3645,6 @@
 - word: "ps.23.6#6"
   english: "of [ones] seeking"
   why: "As #4."
-- word: "ps.24.5#10"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.24.6#9"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.24.8#3"
   after: "[is]"
   why: "Verbless: χρηστὸς καὶ εὐθὴς ὁ κύριος."
@@ -4272,18 +3669,6 @@
 - word: "ps.24.14#2"
   after: "[is]"
   why: "Verbless: κραταίωμα Κύριος τῶν φοβουμένων αὐτόν."
-- word: "ps.24.15#9"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.24.16#7"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.24.20#10"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "ps.24.21#6"
-  sense: because
-  why: "ὅτι gives the reason."
 - verse: "ps.21.11"
   why: "ἐκ κοιλίας μητρός μου θεός μου εἶ σύ: the rules put \"you are\" between belly and its genitive (\"out of belly you are of my mother my God\"), reading as \"you are my mother's\"; the genitive stays with its noun (rule fault: the predicate move takes a genitive phrase apart)."
   literal:
@@ -4401,96 +3786,6 @@
     - ["shield", {cont: 7}]
     - ["you.", 8]
 # Coordinator: the refrain ὅτι χρηστός, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ after "Acknowledge" reads alike (as 117:1, 117:29)
-- word: "ps.105.1#5"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.105.1#7"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.106.1#5"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.106.1#7"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.1#5"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.1#7"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.2#6"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.3#6"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.4#6"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.5#7"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.6#8"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.7#6"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.8#7"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.9#10"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.10#8"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.11#7"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.12#8"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.13#8"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.14#8"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.15#11"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.16#8"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.17#5"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.18#5"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.19#6"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.20#7"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.21#7"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.22#5"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.24#8"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.25#6"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
-- word: "ps.135.26#6"
-  sense: because
-  why: "Refrain ὅτι gives the reason for the call to acknowledge the Lord; \"because\" as in Ps 117:1, 29."
 - word: "ps.105.1#13"
   english: "his/its"
   why: "αὐτοῦ is the Lord's mercy; the nearest noun αἰῶνα gave \"its\" (open form, as in Ps 117:1 and 135)."
@@ -4501,15 +3796,6 @@
 - word: "ps.74.2#14"
   after: "[things]"
   why: "τὰ θαυμάσιά σου: the neuter plural adjective as a noun; \"all your marvelous\" does not read (as exod.3.20#11)."
-- word: "ps.74.7#1"
-  sense: because
-  why: "ὅτι gives the reason (exaltation comes from none of the quarters, 74:8 for God is judge); \"that\" read as a content clause."
-- word: "ps.74.8#1"
-  sense: because
-  why: "Causal ὅτι, as in 74:7."
-- word: "ps.74.9#1"
-  sense: because
-  why: "Causal ὅτι, as in 74:7; verse-initial \"That cup\" read as a demonstrative."
 - word: "ps.74.9#2"
   after: "[is]"
   why: "ποτήριον ἐν χειρὶ Κυρίου: a verbless clause; \"because cup in hand of [the] Lord\" does not read."
@@ -4519,9 +3805,6 @@
 - word: "ps.75.2#10"
   after: "[is]"
   why: "μέγα τὸ ὄνομα αὐτοῦ: verbless, as the first half of the verse."
-- word: "ps.75.11#1"
-  sense: because
-  why: "Causal ὅτι; verse-initial \"That reflection\" read as a demonstrative."
 - word: "ps.75.11#7"
   tag: "N-NSN"
   why: "ἐνκατάλιμμα ἐνθυμίου is the subject of ἑορτάσει; read as accusative it got a second subject \"he/she/it\" (rule fault ursinia-vff.69 (2))."
@@ -4580,9 +3863,6 @@
 - word: "ps.77.21#6"
   sense: put-off
   why: "ἀνεβάλετο, middle: put off, deferred (as Ps 88:39 ἀνεβάλου); \"threw on\" does not fit."
-- word: "ps.77.22#1"
-  sense: because
-  why: "Causal ὅτι: the reason for the wrath of 77:21."
 - word: "ps.77.23#6"
   tag: "N-APF"
   why: "θύρας οὐρανοῦ ἠνέῳξεν: accusative plural object, \"doors of heaven\"; not genitive."
@@ -4695,18 +3975,12 @@
   after: "[one]"
   why: "ὡς ὁ ὑπνῶν: the article with the participle and no noun, \"as the [one] sleeping\"."
 # Psalms 43-48
-- word: "ps.43.4#30"
-  sense: because
-  why: "ὅτι εὐδόκησας ἐν αὐτοῖς gives the reason the right hand saved them."
 - word: "ps.43.5#14"
   tag: "N-APF"
   why: "τὰς σωτηρίας: accusative plural with its article, the object of ἐντελλόμενος, \"commanding the safeties of Jacob\"; read as a genitive it gave \"the [ones] of safety\"."
 - word: "ps.43.19#13"
   tag: "N-APM"
   why: "Swete prints τοὺς τρίβους, masculine; the noun agrees with its article (article-disagrees error)."
-- word: "ps.43.20#1"
-  sense: because
-  why: "ὅτι gives the reason (continuing 43:19)."
 - verse: "ps.43.22"
   why: "οὐχὶ ὁ θεὸς ἐκζητήσει ταῦτα; is a question expecting yes; the rules left οὐχί apart from its verb as \"no\" (\"no God will seek out these?\", false), because the subject stands between (rule fault, ursinia-vff.66 (3)). Written by the οὐ-question rule: \"Will God not seek out ...?\"."
   literal:
@@ -4720,12 +3994,6 @@
     - ["knows", 8]
     - ["the secret", 9, [10, secret, "κρύφιος"]]
     - ["of the heart.", 11, 12]
-- word: "ps.43.23#1"
-  sense: because
-  why: "ὅτι ἕνεκα σοῦ: the reason (Romans 8:36 quotes the verse)."
-- word: "ps.43.26#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of 43:24-25."
 - word: "ps.44.2#15"
   after: "[is]"
   why: "ἡ γλῶσσά μου κάλαμος γραμματέως: verbless; \"my tongue reed of scribe\" does not read."
@@ -4744,12 +4012,6 @@
 - word: "ps.44.10#3"
   before: "[are]"
   why: "θυγατέρες βασιλέων ἐν τῇ τιμῇ σου: verbless; does not read as a clause."
-- word: "ps.44.12#1"
-  sense: because
-  why: "ὅτι gives the reason for the call to forget her people."
-- word: "ps.44.12#8"
-  sense: because
-  why: "ὅτι αὐτός ἐστιν ὁ κύριός σου: the reason."
 - word: "ps.44.14#4"
   english: "her"
   why: "αὐτῆς is the daughter named in apposition after it (θυγατρὸς βασιλέως), a person, so \"her\", not \"her/its\"."
@@ -4795,9 +4057,6 @@
     - ["upon", 7]
     - ["all", 8]
     - ["the earth.", 9, 10]
-- word: "ps.46.8#1"
-  sense: because
-  why: "ὅτι gives the reason for the call to sing."
 - word: "ps.46.8#5"
   after: "[is]"
   why: "βασιλεὺς πάσης τῆς γῆς ὁ θεός: verbless; \"king of all the earth God\" does not read."
@@ -4821,9 +4080,6 @@
     - ["his", 13]
     - ["holy", 12]
     - ["mountain,", 11]
-- word: "ps.47.5#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "ps.47.8#3"
   tag: "A-DSN"
   why: "πνεύματι βιαίῳ: the adjective agrees with the neuter noun; read as masculine it got \"to\", \"In spirit to violent\"."
@@ -4846,9 +4102,6 @@
     - ["[is]"]
     - ["full", 18]
     - ["of righteousness.", 17]
-- word: "ps.47.15#1"
-  sense: because
-  why: "ὅτι gives the reason for telling the next generation."
 - word: "ps.48.4#1"
   tag: "T-NSN"
   why: "τὸ στόμα μου is the subject of λαλήσει; read as an object the verb got a doubled \"he/she/it\"."
@@ -4861,12 +4114,6 @@
 - word: "ps.48.14#3"
   after: "[is]"
   why: "αὕτη ἡ ὁδὸς αὐτῶν σκάνδαλον αὐτοῖς: verbless; does not read as a clause."
-- word: "ps.48.18#1"
-  sense: because
-  why: "ὅτι gives the reason not to fear (48:17)."
-- word: "ps.48.19#1"
-  sense: because
-  why: "ὅτι gives the reason."
 # Coordinator: ψάλλω + dative of God, as across the Psalms
 - word: "ps.91.2#7"
   sense: sing-praise
@@ -4874,3 +4121,6 @@
 - word: "ps.67.12#9"
   english: "with much"
   why: "πολλῇ with a singular mass noun: \"much\", the singular of the sense many/much; it carries the phrase's \"with\" (see #8), as an english override drops a helper."
+- word: "ps.118.71#3"
+  sense: that
+  why: "ἀγαθόν μοι ὅτι ἐταπείνωσάς με: what is good, \"that you humbled me\", not a reason (round 12b)."

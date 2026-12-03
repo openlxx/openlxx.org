@@ -88,7 +88,7 @@
     - ["poor,", 5]
     - ["since", 7]
     - ["they were not able,", 8, [9, be-able, "δύναμαι"]]
-    - ["that", 10]
+    - ["because", [10, because]]
     - ["they did not know", 11, 12]
     - ["way", 13]
     - ["of [the] lord", 14]
@@ -105,7 +105,7 @@
     - ["and", 5]
     - ["I will speak", 6]
     - ["to them,", 7]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["they", 9]
     - ["recognized", 10]
     - ["way", 11]
@@ -148,7 +148,7 @@
     - ["from", 26]
     - ["them", 27]
     - ["will be hunted,", [28, hunt, "θηρεύω"]]
-    - ["that", 29]
+    - ["because", [29, because]]
     - ["they multiplied", [30, multiply, "πληθύνω"]]
     - ["their", 32]
     - ["ungodlinesses,", 31]
@@ -231,14 +231,14 @@
     - ["leave behind", [12, leave-behind, "ὑπολείπω"]]
     - ["its", 15]
     - ["underpinnings,", [13, absorbed], [14, underpinning, "ὑποστήριγμα"]]
-    - ["that", 16]
+    - ["because", [16, because]]
     - ["of the lord", 17, 18]
     - ["they are.", 19]
 
 - verse: 11
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["rejecting", 2]
     - ["he rejected", [3, reject, "ἀθετέω"]]
     - ["into", 4]
@@ -570,7 +570,7 @@
 - verse: 26
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["ungodly", 7]
     - ["were found", 2]
     - ["in", 3]

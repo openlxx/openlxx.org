@@ -145,7 +145,7 @@
 - verse: 7
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["Gotholia", [2, name, "Γοθολία"]]
     - ["was", 3]
     - ["the lawless,", 4, 5]
@@ -588,7 +588,7 @@
 - verse: 24
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["in", 2]
     - ["few", 3]
     - ["men", 4]

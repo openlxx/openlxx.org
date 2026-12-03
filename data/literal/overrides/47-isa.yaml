@@ -52,9 +52,6 @@
 - word: "isa.65.4#18"
   after: "[are]"
   why: "μεμολυμμένα πάντα τὰ σκεύη αὐτῶν: verbless; \"stained all their gears\" reads as an active verb with the vessels its object."
-- word: "isa.65.5#9"
-  sense: because
-  why: "ὅτι gives the reason for \"do not draw near\": \"because I am clean\"."
 - word: "isa.65.5#12"
   after: "[is]"
   why: "οὗτος καπνὸς τοῦ θυμοῦ μου: verbless, \"this smoke of my fury\" does not read."
@@ -64,15 +61,6 @@
 - word: "isa.65.8#8"
   tag: "N-NSM"
   why: "ὁ ῥώξ: masculine here, agreeing with ὁ (the form row reads it feminine)."
-- word: "isa.65.8#17"
-  sense: because
-  why: "ὅτι gives the reason for \"Do not mar it\": \"because blessing is in it\"."
-- word: "isa.65.12#10"
-  sense: because
-  why: "ὅτι gives the reason for the judgment: \"because I called you\"."
-- word: "isa.65.18#8"
-  sense: because
-  why: "ὅτι gives the reason for the gladness: \"because behold I make\"."
 - word: "isa.65.21#3"
   tag: "N-APF"
   why: "οἰκοδομήσουσιν οἰκίας: the accusative plural object, \"houses\", not the genitive singular \"of house\"."
@@ -85,9 +73,6 @@
 - word: "isa.65.22#22"
   before: "[are]"
   why: "κατὰ ... τοῦ ξύλου τῆς ζωῆς αἱ ἡμέραι τοῦ λαοῦ μου: verbless, does not read without it."
-- word: "isa.65.23#12"
-  sense: because
-  why: "ὅτι gives the reason they will not toil in vain."
 - word: "isa.66.1#5"
   after: "[is]"
   why: "Ὁ οὐρανός μου θρόνος: verbless, \"My heaven throne\" does not read."
@@ -103,21 +88,12 @@
 - word: "isa.66.3#23"
   before: "[is]"
   why: "ὁ διδοὺς λίβανον ... ὡς βλάσφημος: verbless, as #8."
-- word: "isa.66.4#12"
-  sense: because
-  why: "ὅτι gives the reason for the repayment, as 65:12."
 - word: "isa.66.8#8"
   sense: question
   why: "εἰ opening a direct question (ending in ;), not a condition."
 - word: "isa.66.8#15"
   sense: also
   why: "ἢ καί: \"or also\", the adverbial καί; \"or and\" does not read."
-- word: "isa.66.8#20"
-  sense: because
-  why: "ὅτι gives the reason (Zion has travailed and borne)."
-- word: "isa.66.12#1"
-  sense: because
-  why: "ὅτι τάδε λέγει Κύριος: the reason for the rejoicing of 66:10-11."
 - word: "isa.66.12#24"
   subject: ""
   why: "τὰ παιδία αὐτῶν ... ἀρθήσονται: the children are the stated subject; \"they\" doubled it (rule fault .69 (2))."
@@ -610,9 +586,6 @@
   lemma: "παιδεία"
   tag: "N-NSF"
   why: "ἡ παιδία κυρίου: Swete's spelling of παιδεία (as παιδίας in 50:4), \"the discipline of the Lord\"; not τὰ παιδία \"little children\" (the article ἡ disagreed)."
-- word: "isa.50.8#1"
-  sense: because
-  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - word: "isa.50.8#14"
   after: "[is]"
   why: "τίς: [is] supplied after it; the verse does not read without it (as reviewed when pinned)."
@@ -884,39 +857,6 @@
 - word: "isa.54.16#9"
   sense: coal
   why: "φυσῶν ἄνθρακας: a smith blowing on coals, not carbuncles."
-- word: "isa.51.2#13"
-  sense: because
-  why: "ὅτι gives the reason to look to Abraham."
-- word: "isa.51.4#13"
-  sense: because
-  why: "ὅτι gives the reason to hear."
-- word: "isa.51.6#14"
-  sense: because
-  why: "ὅτι gives the reason to lift the eyes."
-- word: "isa.51.15#1"
-  sense: because
-  why: "ὅτι gives the reason (I am your God)."
-- word: "isa.52.8#1"
-  sense: because
-  why: "ὅτι gives the reason (the watchmen's voice)."
-- word: "isa.52.8#12"
-  sense: because
-  why: "ὅτι gives the reason (eyes to eyes they will see)."
-- word: "isa.53.3#21"
-  sense: because
-  why: "ὅτι ἀπέστραπται τὸ πρόσωπον αὐτοῦ: the reason he was dishonored."
-- word: "isa.53.9#15"
-  sense: because
-  why: "ὅτι ἀνομίαν οὐκ ἐποίησεν: the reason."
-- word: "isa.54.1#12"
-  sense: because
-  why: "ὅτι gives the reason to rejoice."
-- word: "isa.54.4#9"
-  sense: because
-  why: "ὅτι αἰσχύνην αἰώνιον ἐπιλήσῃ: the reason not to fear."
-- word: "isa.54.5#1"
-  sense: because
-  why: "ὅτι gives the reason (the Lord is your maker)."
 # Isaiah 38-41 (pins)
 - verse: "isa.38.12"
   why: "ὥσπερ ὁ σκηνὴν καταλύων πήξας: the article goes with the participle καταλύων, its object σκηνήν between (\"the [one] dissolving tent having pitched\", taking down a tent once pitched); the rules joined ὁ to σκηνήν (article-disagrees) and gave \"the tent lodging\" (rule fault: article split from its participle by the object, ursinia-vff.68 (4))."
@@ -1086,9 +1026,6 @@
 - word: "isa.30.2#12"
   sense: by
   why: "ὑπὸ Φαραώ: the agent of the passive βοηθηθῆναι, \"by\" (the name shows no case), as ὑπὸ Αἰγυπτίων after it."
-- word: "isa.30.4#1"
-  sense: because
-  why: "ὅτι gives the reason for the woe."
 - word: "isa.30.6#21"
   sense: asp
   why: "ἀσπίδες beside ἔκγονα ἀσπίδων: the serpents, not shields (the form row's sense is for Job 40:18)."
@@ -1101,15 +1038,9 @@
 - word: "isa.30.7#10"
   after: "[is]"
   why: "ὅτι ματαία ἡ παράκλησις ὑμῶν αὕτη: verbless; \"that vain your consolation\" does not read."
-- word: "isa.30.9#1"
-  sense: because
-  why: "ὅτι gives the reason (\"for they are a disobedient people\")."
 - word: "isa.30.12#6"
   after: "[one]"
   why: "ὁ ἅγιος τοῦ Ἰσραήλ: the adjective as a noun, the holy [one] of Israel (as 4kgdms.19.22#19)."
-- word: "isa.30.12#9"
-  sense: because
-  why: "Ὅτι ἠπειθήσατε ... διὰ τοῦτο: the reason answered by διὰ τοῦτο in 30:13."
 - word: "isa.30.13#15"
   english: "of which"
   why: "ἧς ... πάρεστιν τὸ πτῶμα: the genitive relative, \"of which the downfall is present\"; plain \"which\" lost its case."
@@ -1168,9 +1099,6 @@
 - word: "isa.31.1#29"
   after: "[one]"
   why: "τὸν ἅγιον τοῦ Ἰσραήλ: the holy [one] of Israel."
-- word: "isa.31.7#1"
-  sense: because
-  why: "ὅτι gives the reason for the call to turn back (31:6)."
 - word: "isa.32.2#16"
   sense: appear
   why: "φανήσεται: the passive of φαίνω, \"will appear\", not \"will be shone\"."
@@ -1223,9 +1151,6 @@
 - word: "isa.33.21#22"
   subject: ""
   why: "πορεύσεται πλοῖον ἐλαῦνον: πλοῖον is the subject; Greek order kept, no doubled pronoun."
-- word: "isa.33.23#5"
-  sense: because
-  why: "ὅτι οὐκ ἐνίσχυσαν: the reason the lines burst."
 - word: "isa.33.23#20"
   lemma: "ὅς"
   tag: "R-GSN"
@@ -1234,12 +1159,6 @@
   subject: ""
   why: "πολλοὶ χωλοὶ ... ποιήσουσιν: the subject is stated; no doubled \"they\"."
 # Isaiah 25-29
-- word: "isa.25.1#10"
-  sense: because
-  why: "ὅτι ἐποίησας θαυμαστά: the reason for the praise; \"hymn your name, that you made\" read as a content clause."
-- word: "isa.25.2#1"
-  sense: because
-  why: "ὅτι continues the reason of 25:1."
 - word: "isa.25.3#13"
   subject: ""
   why: "πόλεις ... εὐλογήσουσίν σε: the subject is stated; no doubled \"they\"."
@@ -1266,9 +1185,6 @@
   lemma: "ταπεινόω"
   tag: "V-FAI-3S"
   why: "τὸ ὕψος ... ταπεινώσει: the future verb \"will humble\" with its object, not the noun."
-- word: "isa.26.3#6"
-  sense: because
-  why: "ὅτι ἐπὶ σοὶ ἐλπίδι ἤλπισαν: the reason (\"because they hoped upon you\")."
 - word: "isa.26.5#1"
   english: "who"
   why: "ὃς ταπεινώσας κατήγαγες: the relative takes up ὁ θεός (26:4), a person; \"which\" because its noun is in the verse before."
@@ -1350,9 +1266,6 @@
 - word: "isa.28.12#3"
   tag: "D-NSN"
   why: "Τοῦτο τὸ ἀνάπαυμα: the demonstrative is the subject of a verbless clause, parallel to τοῦτο τὸ σύντριμμα (nominative), \"This [is] the resting place\"."
-- word: "isa.28.15#1"
-  sense: because
-  why: "ὅτι εἴπατε: the reason for the call to hear (28:14)."
 - word: "isa.28.15#2"
   tag: "V-2AAI-2P"
   why: "ὅτι εἴπατε: indicative \"you said\" after ὅτι, not the imperative \"say\"."
@@ -1395,9 +1308,6 @@
 - word: "isa.29.8#26"
   tag: "V-PAI-3S"
   why: "ἐξαναστὰς ἔτι διψᾷ: indicative \"is thirsty\", not the subjunctive."
-- word: "isa.29.10#1"
-  sense: because
-  why: "ὅτι πεπότικεν ὑμᾶς Κύριος: the reason for the stupor of 29:9."
 - word: "isa.29.11#14"
   tag: "V-RPP-GSN"
   why: "τοῦ βιβλίου τοῦ ἐσφραγισμένου: the participle is attributive to the neuter βιβλίου (\"the sealed scroll\"); the masculine tag made it \"of the [one] sealed\", a person."
@@ -1574,9 +1484,6 @@
 - word: "isa.7.18#12"
   tag: "N-ASN"
   why: "ὃ κυριεύσει μέρος ποταμοῦ: μέρος is the object of κυριεύσει, not its subject."
-- word: "isa.7.24#7"
-  sense: because
-  why: "ὅτι χέρσος ... ἔσται: gives the reason they go in with weapons."
 - word: "isa.7.25#5"
   subject: ""
   why: "πᾶν ὄρος ἀροτριώμενον ἀροτριαθήσεται: the mountain is the stated subject; no pronoun."
@@ -1720,9 +1627,6 @@
 - word: "isa.20.2#7"
   sense: amoz
   why: "Ἠσαίαν υἱὸν Ἀμώς: Isaiah's father Amoz, as 4 Kingdoms 19:2."
-- word: "isa.20.4#1"
-  sense: because
-  why: "ὅτι οὕτως ἄξει: gives the reason for the sign of 20:3."
 - word: "isa.20.6#23"
   lemma: "ὅς"
   tag: "R-NPM"
@@ -1730,9 +1634,6 @@
 - word: "isa.21.2#5"
   subject: ""
   why: "φοβερὸν τὸ ὅραμα καὶ σκληρὸν ἀνηγγέλη μοι: the vision is the stated subject; \"it was declared\" doubled it."
-- word: "isa.21.6#1"
-  sense: because
-  why: "ὅτι οὕτως εἶπεν πρὸς μὲ Κύριος: the reason for the commands of 21:5."
 - word: "isa.21.6#10"
   sense: watchman
   why: "στῆσον σκοπόν, καὶ ὃ ἂν ἴδῃς ἀνάγγειλον: a watchman who sees and reports, not a landmark."
@@ -1748,15 +1649,9 @@
 - word: "isa.21.14#14"
   tag: "V-PAP-DPM"
   why: "τοῖς φεύγουσιν: the dative participle after the article, \"to the [ones] fleeing\", not the indicative."
-- word: "isa.21.17#12"
-  sense: because
-  why: "ὅτι Κύριος ... ἐλάλησεν: the reason, \"because the Lord spoke\"."
 - word: "isa.22.4#4"
   sense: let-go
   why: "Ἄφετέ με, πικρῶς κλαύσομαι: \"let me go / leave me\", not \"forgive me\"."
-- word: "isa.22.5#1"
-  sense: because
-  why: "ὅτι ἡμέρα ταραχῆς: the reason; \"That day\" read as the demonstrative."
 - word: "isa.22.12#16"
   lemma: "ζῶσις"
   tag: "N-ASF"
@@ -1773,18 +1668,9 @@
 - word: "isa.22.25#26"
   english: "him/it"
   why: "ἡ δόξα ἡ ἐπ’ αὐτόν: the man of the verse or the place; the nearest noun τόπῳ made it \"it\": open form."
-- word: "isa.22.25#27"
-  sense: because
-  why: "ὅτι Κύριος ἐλάλησεν: the reason."
-- word: "isa.23.1#7"
-  sense: because
-  why: "Ὀλολύξατε ..., ὅτι ἀπώλετο: the reason for the howling."
 - word: "isa.23.10#9"
   english: "come"
   why: "πλοῖα οὐκέτι ἔρχεται: the neuter plural πλοῖα is the subject; \"ships ... he/she/it comes\" gave another actor."
-- word: "isa.23.14#4"
-  sense: because
-  why: "ὀλολύξατε ..., ὅτι ἀπόλωλε: the reason, as 23:1."
 - word: "isa.23.16#6"
   tag: "V-RPP-NSF"
   why: "πόρνη ἐπιλελησμένη: the forgotten harlot (passive sense, no object), not \"having forgotten\"."
@@ -1820,18 +1706,12 @@
 - word: "isa.24.20#20"
   subject: "he/she/it"
   why: "καὶ πεσεῖται after ἡ ἀνομία: the one falling is the earth (or open), not the lawlessness; the open pronoun keeps it unresolved."
-- word: "isa.24.23#9"
-  sense: because
-  why: "ὅτι βασιλεύσει Κύριος: the reason."
 - word: "isa.21.14#3"
   before: "[one]"
   why: "εἰς συνάντησιν διψῶντι: the dative participle is a person, \"for meeting for [one] being thirsty\"; bare \"for being thirsty\" read as a gerund (.63)."
 - word: "isa.24.16#9"
   english: "to the"
   why: "Ἐλπὶς τῷ εὐσεβεῖ: the dative \"to the godly\"; the helper was lost after the capital that opens speech."
-- word: "isa.24.6#7"
-  sense: because
-  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - verse: "isa.24.7"
   why: "πάντες οἱ εὐφραινόμενοι τὴν ψυχήν: the accusative of respect goes with the participle; moved without it, it read as the object of \"will sigh\" (.70 (1))."
   literal:
@@ -1896,9 +1776,6 @@
 - word: "isa.34.5#18"
   sense: ruin
   why: "τὸν λαὸν τῆς ἀπωλείας: the people of ruin (destruction), not of \"loss\"."
-- word: "isa.34.6#21"
-  sense: because
-  why: "ὅτι θυσία τῷ κυρίῳ ἐν Βοσόρ: the reason for the sword's slaughter."
 - word: "isa.34.6#24"
   after: "[is]"
   why: "θυσία τῷ κυρίῳ ἐν Βοσόρ is verbless: \"because sacrifice to the Lord [is] in Bozrah\"."
@@ -1923,9 +1800,6 @@
 - word: "isa.34.14#15"
   tag: "F-3DPM"
   why: "εὑρόντες αὑτοῖς ἀνάπαυσιν: third person, \"to themselves\"; the Genesis row (F-2DPM, Gen 47:23) gave \"yourselves\"."
-- word: "isa.34.16#13"
-  sense: because
-  why: "ὅτι Κύριος αὐτοῖς ἐνετείλατο: the reason none was missing."
 - word: "isa.34.16#21"
   subject: ""
   why: "τὸ πνεῦμα αὐτοῦ συνήγαγεν αὐτά: the spirit is the subject; \"he/she/it\" added a second one (ursinia-vff.69 (2))."
@@ -1950,9 +1824,6 @@
 - word: "isa.35.6#2"
   subject: ""
   why: "ἁλεῖται ὡς ἔλαφος χωλός: the lame is the subject (substantive adjective, ursinia-vff.69 (1)); \"he/she/it\" added another."
-- word: "isa.35.6#11"
-  sense: because
-  why: "ὅτι ἐρράγη ἐν τῇ ἐρήμῳ ὕδωρ: the reason."
 - word: "isa.35.7#15"
   after: "[is]"
   why: "ἐκεῖ εὐφροσύνη ὀρνέων is verbless: \"there [is] gladness of fowls\"."
@@ -2305,24 +2176,15 @@
 - word: "isa.42.25#9"
   sense: overmaster
   why: "κατίσχυσεν αὐτοὺς πόλεμος: war overpowered them (transitive)."
-- word: "isa.43.1#19"
-  sense: because
-  why: "Μὴ φοβοῦ, ὅτι ...: the reason not to fear."
 - word: "isa.43.1#27"
   english: "mine"
   why: "ἐμὸς εἶ σύ: the possessive adjective as predicate, \"mine\" (gloss form); \"my you are\" does not read."
-- word: "isa.43.3#1"
-  sense: because
-  why: "ὅτι gives the reason for 43:2."
 - word: "isa.43.3#8"
   english: "the holy [one]"
   why: "ὁ ἅγιος Ἰσραήλ: \"the holy [one] of Israel\"; the rule made Ἰσραήλ the noun of ἅγιος (\"holy Israel\": false)."
 - word: "isa.43.3#9"
   english: "of Israel"
   why: "ὁ ἅγιος Ἰσραήλ: Ἰσραήλ is the genitive of the substantive ἅγιος."
-- word: "isa.43.5#3"
-  sense: because
-  why: "μὴ φοβοῦ, ὅτι ...: the reason not to fear."
 - word: "isa.43.7#3"
   english: "have been called upon"
   why: "ὅσοι ἐπικέκληνται τῷ ὀνόματί μου: a true passive, those called by my name; (voice middle) renders the perfect active (\"have called upon\": false)."
@@ -2377,9 +2239,6 @@
 - word: "isa.43.24#18"
   sense: stand-before
   why: "προέστης μου: you stood before me in your sins; \"presided over me\" said Israel ruled God."
-- word: "isa.44.3#1"
-  sense: because
-  why: "ὅτι gives the reason for 44:2 μὴ φοβοῦ."
 - word: "isa.44.3#21"
   tag: "N-APF"
   why: "τὰς εὐλογίας μου: accusative plural with its article; read as genitive singular it gave \"the [ones] of my blessing\"."
@@ -2413,9 +2272,6 @@
 - word: "isa.44.11#16"
   sense: be-abashed
   why: "ἐντραπήτωσαν καὶ αἰσχυνθήτωσαν: let them be put to shame; \"respect\" is the other sense."
-- word: "isa.44.12#1"
-  sense: because
-  why: "ὅτι gives the reason (the idol maker's labor) for 44:11."
 - word: "isa.44.12#5"
   english: "with adze"
   why: "σκεπάρνῳ εἰργάσατο: dative of means; \"to adze\" does not read."
@@ -2431,9 +2287,6 @@
 - word: "isa.44.17#7"
   tag: "A-ASM"
   why: "θεὸν γλυπτόν: the adjective agrees with masculine θεόν."
-- word: "isa.44.17#17"
-  sense: because
-  why: "Ἐξελοῦ με, ὅτι ...: the reason for the plea."
 - word: "isa.44.17#18"
   english: "god"
   why: "θεός μου εἶ σύ: said to the idol, lower case."
@@ -2446,15 +2299,9 @@
 - word: "isa.44.20#20"
   after: "[is]"
   why: "Ψεῦδος ἐν τῇ δεξιᾷ μου: verbless clause."
-- word: "isa.44.23#3"
-  sense: because
-  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - word: "isa.44.23#18"
   sense: hill
   why: "βουνοὶ: sense hill here, as the verse was reviewed when pinned."
-- word: "isa.44.23#26"
-  sense: because
-  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - word: "isa.44.23#10"
   tag: "T-VPN"
   why: "τὰ θεμέλια addressed: the article agrees with the vocative noun."
@@ -3062,9 +2909,6 @@
 - word: "isa.9.2#14"
   english: "shadow"
   why: "ἐν χώρᾳ σκιᾷ θανάτου: σκιᾷ is in apposition under ἐν; its own dative \"to\" doubled the helper (rule fault)."
-- word: "isa.9.5#1"
-  sense: because
-  why: "ὅτι gives the reason, as the ὅτι of 9:6 (ὅτι παιδίον ἐγεννήθη ἡμῖν), not the content of a saying (no verb of saying before it): \"that\" made a fragment."
 - word: "isa.9.7#1"
   after: "[is]"
   why: "μεγάλη ἡ ἀρχὴ αὐτοῦ: a verbless clause; \"Great his rule\" does not read as a sentence."
@@ -3080,9 +2924,6 @@
 - word: "isa.9.14#22"
   english: "the"
   why: "αὕτη ἡ ἀρχή: a predicate, so the article is rendered (see #21)."
-- word: "isa.9.17#21"
-  sense: because
-  why: "ὅτι gives the reason why the Lord will not have mercy."
 - word: "isa.9.17#22"
   after: "[are]"
   why: "ὅτι πάντες ἄνομοι καὶ πονηροί: verbless; \"because all lawless and evil\" does not read."
@@ -3347,9 +3188,6 @@
     - ["out of", 19]
     - ["land", [20, land]]
     - ["of Aigyptos.", 21]
-- word: "isa.11.9#16"
-  sense: because
-  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - verse: "isa.11.10"
   why: "καὶ ἔσται ... ἡ ῥίζα τοῦ Ἰεσσαὶ καὶ ὁ ἀνιστάμενος ἄρχειν ἐθνῶν: ἄρχειν goes with ὁ ἀνιστάμενος, \"the [one] standing up to rule over nations\" (Romans 15:12 quotes these words); the rules moved the subject before ἔσται without its infinitive. ἐλπιοῦσιν has ἔθνη as subject; the added pronoun doubled it."
   literal:
@@ -3420,12 +3258,6 @@
 - word: "isa.12.4#18"
   after: "[things]"
   why: "τὰ ἔνδοξα αὐτοῦ: the substantive neuter plural, \"his glorious [things]\"; with the article absorbed by the possessive the rules supplied nothing."
-- word: "isa.12.5#5"
-  sense: because
-  why: "ὅτι gives the reason for the hymn."
-- word: "isa.12.6#7"
-  sense: because
-  why: "ὅτι gives the reason for the joy."
 - word: "isa.12.6#10"
   after: "[one]"
   why: "ὁ ἅγιος τοῦ Ἰσραήλ: the substantive adjective, \"the holy [one] of Israel\" (Isaiah's title of God)."
@@ -3627,24 +3459,6 @@
 - word: "isa.49.9#20"
   english: "paths"
   why: "ἐν πᾶσιν τρίβοις: the dative helper \"to\" doubled inside the ἐν phrase (\"in all to paths\")."
-- word: "isa.45.5#1"
-  sense: because
-  why: "ὅτι ἐγὼ Κύριος ὁ θεός after \"you did not know me\": the reason."
-- word: "isa.47.1#14"
-  sense: because
-  why: "ὅτι οὐκέτι προστεθήσῃ κληθῆναι ἁπαλή: the reason for the command to sit in the dust."
-- word: "isa.47.14#17"
-  sense: because
-  why: "ὅτι ἔχεις ἄνθρακας πυρός: the reason."
-- word: "isa.48.11#5"
-  sense: because
-  why: "ποιήσω σοι, ὅτι τὸ ἐμὸν ὄνομα βεβηλοῦται: the reason (my name is being profaned)."
-- word: "isa.49.7#35"
-  sense: because
-  why: "προσκυνήσουσιν αὐτῷ ... ὅτι πιστός ἐστιν ὁ ἅγιος Ἰσραήλ: the reason."
-- word: "isa.49.13#11"
-  sense: because
-  why: "εὐφραίνεσθε ... ὅτι ἠλέησεν ὁ θεός: the reason for the call to rejoice."
 - verse: "isa.45.1"
   why: "οὗ ἐκράτησα τῆς δεξιᾶς is the relative, \"of whom I held the right\" (not the adverb \"where\"); ἔθνη is the subject of ἐπακοῦσαι, \"nations to listen to ahead of him\" (the rules made the nations what is listened to); θύρας is accusative plural, \"doors\"; πόλεις is the stated subject, no second \"they\"."
   literal:
@@ -4527,9 +4341,6 @@
 - word: "isa.62.2#3"
   tag: "N-NPN"
   why: "ὄψονται ἔθνη: the nations are the subject, beside βασιλεῖς; \"they will see nations\" made them the object."
-- word: "isa.62.4#23"
-  sense: because
-  why: "ὅτι εὐδόκησεν Κύριος: the reason for the new names."
 - word: "isa.62.5#12"
   subject: "it"
   why: "καὶ ἔσται ὃν τρόπον ..., οὕτως: impersonal \"and it will be\", as καὶ ἔσται ὅταν by rule."
@@ -4551,9 +4362,6 @@
 - word: "isa.63.12#12"
   tag: "N-ASN"
   why: "The object of κατίσχυσεν."
-- word: "isa.63.16#6"
-  sense: because
-  why: "ὅτι Ἀβραὰμ οὐκ ἔγνω ἡμᾶς: the reason."
 - word: "isa.63.17#1"
   sense: why
   why: "τί ἐπλάνησας ἡμᾶς: adverbial τί, \"why\"."

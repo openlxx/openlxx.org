@@ -53,7 +53,7 @@
 - verse: 5
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["you gladdened", [2, gladden, "εὐφραίνω"]]
     - ["me,", 3]
     - ["lord,", 4]
@@ -124,7 +124,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["behold", [2, behold]]
     - ["your", 5]
     - ["enemies", [3, absorbed], 4]

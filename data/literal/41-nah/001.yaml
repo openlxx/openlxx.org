@@ -187,7 +187,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["until", 2]
     - ["his/its", 4]
     - ["foundation", 3]
@@ -274,7 +274,7 @@
     - ["I will put", [22, put, "τίθημι"]]
     - ["your", 24]
     - ["burial.", 23]
-    - ["That", 25]
+    - ["Because", [25, because]]
     - ["quick", [26, quick, "ταχύς"]]
 
 - verse: 15

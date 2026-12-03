@@ -186,7 +186,7 @@
 - verse: 8
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["if", [2, if]]
     - ["you think", [3, think, "ὑπολαμβάνω"]]
     - ["to make strong", [4, make-strong, "κατισχύω"]]
@@ -200,7 +200,7 @@
     - ["to flight", {cont: 8}]
     - ["in front of", 11]
     - ["the enemies,", 12, 13]
-    - ["that", 14]
+    - ["because", [14, because]]
     - ["he/she/it is", 15]
     - ["from", [16, from]]
     - ["[the]"]

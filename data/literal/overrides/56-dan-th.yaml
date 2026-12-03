@@ -58,12 +58,6 @@
 - word: "dan-th.10.11#5"
   tag: "N-VSM"
   why: "Δανιήλ, ἀνὴρ ἐπιθυμιῶν: the one addressed; \"And Daniel said to me\" was false (as OG 10:11)."
-- word: "dan-th.10.11#23"
-  sense: because
-  why: "ὅτι νῦν ἀπεστάλην: the reason (OG has γάρ)."
-- word: "dan-th.10.12#8"
-  sense: because
-  why: "Μὴ φοβοῦ ... ὅτι: the reason not to fear, as OG."
 - word: "dan-th.10.12#18"
   sense: unrendered
   why: "τὴν καρδίαν σου τοῦ συνεῖναι: τοῦ + infinitive of purpose, \"to comprehend\" (word 19), not \"your heart of comprehending\"."
@@ -76,9 +70,6 @@
 - word: "dan-th.10.14#6"
   subject: ""
   why: "ὅσα ἀπαντήσεται: ὅσα is the subject, \"as many as will meet\"; no pronoun."
-- word: "dan-th.10.14#14"
-  sense: because
-  why: "ὅτι ἔτι ἡ ὅρασις: the reason (OG γάρ)."
 - word: "dan-th.10.14#15"
   sense: still
   why: "ἔτι ... εἰς ἡμέρας: temporal, as OG 10:14."
@@ -116,9 +107,6 @@
     - ["was not reserved", 26, [27, reserve, "ὑπολείπω"]]
     - ["in", 28]
     - ["me.", 29]
-- word: "dan-th.10.19#27"
-  sense: because
-  why: "ὅτι ἐνίσχυσάς με: the reason, as OG."
 - word: "dan-th.10.20#3"
   sense: question
   why: "Εἰ οἶδας ...;: εἰ introducing a direct question, not \"If\"."
@@ -303,16 +291,10 @@
 - word: "dan-th.8.26#12"
   subject: ""
   why: "ἡ ὅρασις ... ἀληθῶς ἐστιν: the vision is the subject; no pronoun."
-- word: "dan-th.8.26#18"
-  sense: because
-  why: "σφράγισον τὴν ὅρασιν, ὅτι εἰς ἡμέρας πολλάς: the reason for sealing."
 # Daniel 6
 - word: "dan-th.6.1#6"
   subject: "he/she/it"
   why: "Καὶ ἤρεσεν ἐνώπιον Δαρείου, καὶ κατέστησεν: the one who installed is not the subject of ἤρεσεν; the open pronoun."
-- word: "dan-th.6.3#6"
-  sense: because
-  why: "ὅτι πνεῦμα περισσὸν ἐν αὐτῷ: the reason Daniel was over them."
 - word: "dan-th.6.3#9"
   before: "[was]"
   why: "ὅτι πνεῦμα περισσὸν ἐν αὐτῷ: verbless, does not read without it."
@@ -331,9 +313,6 @@
 - word: "dan-th.6.4#22"
   english: "him/it"
   why: "κατ’ αὐτοῦ: the nearest masculine nouns are the faults sought; the open form, not \"it\"."
-- word: "dan-th.6.4#23"
-  sense: because
-  why: "ὅτι πιστὸς ἦν: the reason nothing was found."
 - word: "dan-th.6.5#7"
   sense: against
   why: "κατὰ Δανιήλ: \"against\", as 6:4."
@@ -368,18 +347,12 @@
 - word: "dan-th.6.20#11"
   tag: "N-VSM"
   why: "ἐβόησεν φωνῇ ἰσχυρᾷ Δανιὴλ ὁ δοῦλος τοῦ θεοῦ: Daniel addressed, the start of the king's speech, not the subject of ἐβόησεν."
-- word: "dan-th.6.22#18"
-  sense: because
-  why: "ὅτι κατέναντι αὐτοῦ εὐθύτης ηὑρέθη μοι: the reason the lions did not harm him."
 - word: "dan-th.6.23#23"
   sense: any
   why: "πᾶσα διαφθορὰ οὐχ εὑρέθη: πᾶς under the negation, \"any\"; \"every corruption was not found\" would say some was."
 - word: "dan-th.6.23#28"
   english: "him/it"
   why: "ἐν αὐτῷ: the nearest masculine noun is λάκκος; the open form, not \"it\"."
-- word: "dan-th.6.23#29"
-  sense: because
-  why: "ὅτι ἐπίστευσεν: the reason no harm was found."
 - word: "dan-th.6.24#38"
   lemma: "ὅς"
   tag: "R-GSN"
@@ -387,9 +360,6 @@
 - word: "dan-th.6.26#9"
   sense: rule
   why: "ἐν πάσῃ ἀρχῇ τῆς βασιλείας μου: every dominion of the kingdom, not \"beginning\"."
-- word: "dan-th.6.26#22"
-  sense: because
-  why: "φοβουμένους ἀπὸ προσώπου τοῦ θεοῦ Δανιήλ, ὅτι αὐτός ἐστιν θεὸς ζῶν: the reason for the fear (OG 6:26 has γάρ)."
 - word: "dan-th.6.26#40"
   sense: lordship
   after: "[is]"
@@ -653,9 +623,6 @@
 - word: "dan-th.3.94#24"
   tag: "N-NSN"
   why: "As #23: nominative, the subject."
-- word: "dan-th.3.95#25"
-  sense: because
-  why: "ὅτι ἐπεποίθεισαν ἐπ’ αὐτῷ: the reason he delivered them, \"because\"."
 - word: "dan-th.3.95#48"
   english: "god"
   why: "παντὶ θεῷ: any god, lower case per the θεός gloss (as dan.6.5)."
@@ -806,9 +773,6 @@
 - word: "dan-th.4.18#16"
   sense: because
   why: "ὅτι πάντες οἱ σοφοί ... οὐ δύνανται: the reason he asks Belteshazzar."
-- word: "dan-th.4.18#34"
-  sense: because
-  why: "ὅτι θεοῦ πνεῦμα ἅγιον ἐν σοί: the reason Daniel is able."
 - word: "dan-th.4.19#3"
   tag: "R-GSM"
   why: "οὗ τὸ ὄνομα: the relative of Daniel, \"whose name\"."
@@ -1041,15 +1005,9 @@
 - word: "dan-th.9.3#18"
   sense: sackcloth
   why: "ἐν νηστείαις καὶ σάκκῳ: the sackcloth of mourning, not a bag (as dan.9.3#17)."
-- word: "dan-th.9.9#10"
-  sense: because
-  why: "ὅτι ἀπέστημεν gives the reason (as dan.9.9#8)."
 - word: "dan-th.9.10#24"
   english: "his/its"
   why: "τῶν δούλων αὐτοῦ: the Lord's servants; the nearest noun χερσίν gave \"its\"; the open form."
-- word: "dan-th.9.11#33"
-  sense: because
-  why: "ὅτι ἡμάρτομεν αὐτῷ gives the reason (as dan.9.11#34)."
 - word: "dan-th.9.12#2"
   sense: establish
   why: "ἔστησεν τοὺς λόγους αὐτοῦ: established (confirmed) his words (as dan.9.12#2)."
@@ -1059,15 +1017,9 @@
 - word: "dan-th.9.13#2"
   subject: "it"
   why: "καθὼς γέγραπται: a true impersonal, \"it has been written\" (as 2chr.23.18#36)."
-- word: "dan-th.9.14#9"
-  sense: because
-  why: "ὅτι δίκαιος ...: the reason (as dan.9.14#13)."
 - word: "dan-th.9.14#10"
   after: "[is]"
   why: "ὅτι δίκαιος Κύριος ὁ θεὸς ἡμῶν: verbless clause (as dan.9.14#14)."
-- word: "dan-th.9.16#23"
-  sense: because
-  why: "ὅτι ἡμάρτομεν: the reason for the plea."
 - word: "dan-th.9.17#8"
   english: "the"
   why: "εἰσάκουσον, κύριε ὁ θεὸς ἡμῶν, τῆς προσευχῆς: the genitive is εἰσακούω's object; the vocative between hid it from the rule (as dan.9.17#5)."
@@ -1075,12 +1027,6 @@
   tag: "A-ASN"
   sense: desolate
   why: "τὸ ἁγίασμά σου τὸ ἔρημον: the neuter adjective, \"desolate\", not the noun wilderness (as dan.9.17#27)."
-- word: "dan-th.9.18#31"
-  sense: because
-  why: "ὅτι οὐκ ἐπὶ ταῖς δικαιοσύναις ἡμῶν: the reason, \"because\"."
-- word: "dan-th.9.19#14"
-  sense: because
-  why: "ὅτι τὸ ὄνομά σου ἐπικέκληται: the reason."
 - word: "dan-th.9.19#18"
   english: "has been called upon"
   why: "ἐπικέκληται: perfect passive (as dan-th.9.18#25)."
@@ -1217,9 +1163,6 @@
 - word: "dan-th.11.4#27"
   english: "his/its"
   why: "τὴν κυρείαν αὐτοῦ: as #22."
-- word: "dan-th.11.4#30"
-  sense: because
-  why: "ὅτι ἐκτιλήσεται ἡ βασιλεία αὐτοῦ: the reason."
 - word: "dan-th.11.4#34"
   english: "his/its"
   why: "ἡ βασιλεία αὐτοῦ: the king's kingdom, as #22."
@@ -1291,18 +1234,12 @@
 - word: "dan-th.11.21#20"
   english: "kingdom"
   why: "βασιλείας, the genitive object of κατισχύω \"overmaster\": no \"of\"."
-- word: "dan-th.11.25#33"
-  sense: because
-  why: "ὅτι λογιοῦνται: the reason they will not stand."
 - word: "dan-th.11.25#36"
   english: "him/it"
   why: "ἐπ’ αὐτόν: a king, not πόλεμον (\"it\"); open form."
 - word: "dan-th.11.26#10"
   tag: "N-APF"
   why: "δυνάμεις κατακλύσει: a feminine plural cannot be the subject of a singular verb; the object, \"he/she/it will inundate powers\"."
-- word: "dan-th.11.27#19"
-  sense: because
-  why: "ὅτι ἔτι πέρας εἰς καιρόν: the reason."
 - word: "dan-th.11.27#21"
   after: "[is]"
   why: "ἔτι πέρας εἰς καιρόν: verbless; does not read without it."
@@ -1315,9 +1252,6 @@
 - word: "dan-th.11.32#13"
   sense: grow-mighty
   why: "κατισχύσουσιν καὶ ποιήσουσιν with no object: will grow mighty (as dan.11.32 κατισχύσουσι)."
-- word: "dan-th.11.35#18"
-  sense: because
-  why: "ὅτι ἔτι εἰς καιρόν: the reason."
 - word: "dan-th.11.35#19"
   before: "[it is]"
   why: "ὅτι ἔτι εἰς καιρόν: verbless, with no subject; \"because further for season\" does not read."
@@ -1330,9 +1264,6 @@
 - word: "dan-th.11.37#16"
   english: "god"
   why: "ἐπὶ πᾶν θεόν: every god; lower case."
-- word: "dan-th.11.37#19"
-  sense: because
-  why: "ὅτι ἐπὶ πάντας μεγαλυνθήσεται: the reason."
 - word: "dan-th.11.38#2"
   english: "god"
   why: "θεὸν μαωζείν: a god of Maozin, not the God of Israel; lower case."
@@ -1398,9 +1329,6 @@
 - word: "dan-th.12.7#35"
   after: "[it is]"
   why: "ὅτι εἰς καιρὸν καιρῶν καὶ ἥμισυ καιροῦ: a verbless clause; \"that for season of seasons\" does not read."
-- word: "dan-th.12.9#5"
-  sense: because
-  why: "ὅτι gives the reason Daniel is to go: the words are stopped up and sealed (as OG 12:9)."
 - word: "dan-th.12.9#8"
   after: "[are]"
   why: "ἐνπεφραγμένοι καὶ ἐσφραγισμένοι οἱ λόγοι: a verbless clause with predicate participles; does not read without [are] (as OG 12:9)."
@@ -1959,9 +1887,6 @@
 - word: "dan-th.2.44#35"
   english: "she/it"
   why: "καὶ αὐτὴ ἀναστήσεται: the kingdom; open form (as dan.2.44#40)."
-- word: "dan-th.2.47#24"
-  sense: because
-  why: "ὅτι ἠδυνήθης: the reason (as dan.2.47#27)."
 - word: "dan-th.2.49#8"
   subject: "he/she/it"
   why: "καὶ κατέστησεν: the king appoints at Daniel's request; with no pronoun Daniel would install."
@@ -2140,9 +2065,6 @@
 - word: "dan-th.3.26#12"
   after: "[is]"
   why: "καὶ δεδοξασμένον τὸ ὄνομά σου: a verbless clause, \"and glorified your name\" does not read."
-- word: "dan-th.3.27#1"
-  sense: because
-  why: "ὅτι gives the reason for the blessing."
 - word: "dan-th.3.27#11"
   after: "[are]"
   why: "πάντα τὰ ἔργα σου ἀληθινά: a verbless clause."
@@ -2152,12 +2074,6 @@
 - word: "dan-th.3.27#22"
   after: "[are]"
   why: "πᾶσαι αἱ κρίσεις σου ἀλήθεια: a verbless clause."
-- word: "dan-th.3.28#21"
-  sense: because
-  why: "ὅτι gives the reason the judgments were true."
-- word: "dan-th.3.29#1"
-  sense: because
-  why: "ὅτι gives the reason for the judgments of 3:28."
 - word: "dan-th.3.30#7"
   sense: nor
   why: "οὐδέ joins a further negative clause."
@@ -2167,12 +2083,6 @@
 - word: "dan-th.3.36#1"
   english: "to whom"
   why: "οἷς: the relative names Abraham, Isaac and Israel of 3:35, persons (rule 16a: \"who\"/\"whom\" for persons); the names are in the verse before, so the rule did not see them."
-- word: "dan-th.3.37#1"
-  sense: because
-  why: "ὅτι gives the reason for the plea of 3:34-36."
-- word: "dan-th.3.40#23"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "dan-th.3.43#6"
   after: "[things]"
   why: "τὰ θαυμάσιά σου: the neuter plural adjective with no noun, \"your marvelous [things]\"."
@@ -2191,30 +2101,18 @@
 - word: "dan-th.3.52#17"
   after: "[is]"
   why: "καὶ εὐλογημένον τὸ ὄνομα τῆς δόξης σου: a verbless clause."
-- word: "dan-th.3.88#14"
-  sense: because
-  why: "ὅτι gives the reason for the call to bless."
 - word: "dan-th.3.88#36"
   english: "of fire"
   why: "ἐκ μέσου πυρός: the genitive after μέσου, as καμίνου before it; the rules left it bare, \"out of [the] midst fire\"."
-- word: "dan-th.3.89#4"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "dan-th.3.89#5"
   before: "[he is]"
   why: "ὅτι χρηστός: a verbless clause; the masculine χρηστός gives \"he\"."
-- word: "dan-th.3.89#6"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "dan-th.3.89#11"
   after: "[is]"
   why: "εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ: a verbless clause."
 - word: "dan-th.3.89#12"
   english: "his/its"
   why: "αὐτοῦ: the nearest noun is αἰῶνα, not its referent; the open form (rule 16a)."
-- word: "dan-th.3.90#14"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "dan-th.3.90#19"
   after: "[is]"
   why: "εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ: a verbless clause."

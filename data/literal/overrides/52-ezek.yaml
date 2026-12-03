@@ -122,9 +122,6 @@
 - word: "ezek.18.2#3"
   tag: "I-NSN"
   why: "τί ὑμῖν ἡ παραβολὴ αὕτη: τί is the predicate of a verbless question, nominative; the τί rule did not supply \"[is]\" past the dative, and \"what to you this parable\" does not read."
-- word: "ezek.18.4#1"
-  sense: because
-  why: "ὅτι after the oath of 18:3 gives its reason."
 - word: "ezek.18.4#14"
   sense: also
   why: "οὕτως καί: \"so also\"."
@@ -153,9 +150,6 @@
   sense: why
   after: "[is it]"
   why: "Τί ὅτι: \"Why [is it] that\", as Genesis 3:1."
-- word: "ezek.18.19#13"
-  sense: because
-  why: "ὅτι answers the question Τί ὅτι: the reason."
 - word: "ezek.18.19#19"
   subject: ""
   why: "ὁ υἱὸς ... πεποίηκεν: the subject stands before the verb; a pronoun doubled it."
@@ -303,12 +297,6 @@
     - ["carrying", 41]
     - ["disgraces", [39, disgrace, "ὀνειδισμός"]]
     - ["of nations.", 40]
-- word: "ezek.36.8#15"
-  sense: because
-  why: "ὅτι ἐλπίζουσιν τοῦ ἐλθεῖν: the reason, \"because they hope to come\"."
-- word: "ezek.36.9#1"
-  sense: because
-  why: "ὅτι ἰδοὺ ἐγὼ ἐφ’ ὑμᾶς: the reason for 36:8."
 - word: "ezek.36.11#20"
   sense: just-as
   why: "ὥσπερ τὰ ἔμπροσθεν ὑμῶν: a comparison with the former days, \"just as\", not \"as if\"."
@@ -386,9 +374,6 @@
 - word: "ezek.37.24#6"
   before: "[will be]"
   why: "ὁ δοῦλός μου Δαυεὶδ ἄρχων: a verbless clause; future as ἔσται after it."
-- word: "ezek.37.24#14"
-  sense: because
-  why: "ὅτι ἐν τοῖς προστάγμασίν μου πορεύσονται: the reason."
 - word: "ezek.37.25#30"
   before: "[will be]"
   why: "Δαυεὶδ ὁ δοῦλός μου ἄρχων εἰς τὸν αἰῶνα: a verbless clause, as 37:24."
@@ -444,9 +429,6 @@
 - word: "ezek.39.1#17"
   sense: gog
   why: "Γώγ in Ezekiel 38-39 is Gog, not Og of Bashan."
-- word: "ezek.39.5#6"
-  sense: because
-  why: "ὅτι ἐγὼ ἐλάλησα: the reason, \"because I spoke\"."
 - word: "ezek.39.6#5"
   sense: gog
   why: "Γώγ in Ezekiel 38-39 is Gog, not Og of Bashan."
@@ -1052,9 +1034,6 @@
 - word: "ezek.10.10#3"
   after: "[was]"
   why: "ἡ ὄψις αὐτῶν ὁμοίωμα ἕν: verbless; \"their aspect one resemblance\" does not read."
-- word: "ezek.10.11#17"
-  sense: because
-  why: "ὅτι gives the reason they did not turn: they went where the head looked."
 - word: "ezek.10.12#15"
   after: "[were]"
   why: "οἱ νῶτοι ... καὶ οἱ τροχοὶ πλήρεις ὀφθαλμῶν: verbless; does not read without [were]."
@@ -1204,12 +1183,6 @@
 - word: "ezek.12.20#16"
   sense: that
   why: "ἐπιγνώσεσθε διότι ἐγὼ Κύριος: what they will know, \"that\"."
-- word: "ezek.12.24#1"
-  sense: because
-  why: "ὅτι gives the reason; οὐκ ἔσται ἔτι πᾶσα ὅρασις ψευδής is existential, \"[there] will not be\"."
-- word: "ezek.12.25#16"
-  sense: because
-  why: "ὅτι ἐν ταῖς ἡμέραις ὑμῶν ... λαλήσω: the reason, \"because\"."
 - word: "ezek.12.27#21"
   sense: long
   why: "εἰς καιροὺς μακρούς: long seasons, not \"farther\"."
@@ -1272,9 +1245,6 @@
 - word: "ezek.27.35#18"
   tag: "N-NSN"
   why: "ἐδάκρυσεν τὸ πρόσωπον αὐτῶν: their face is the subject of shed tears."
-- word: "ezek.28.10#8"
-  sense: because
-  why: "ὅτι ἐγὼ ἐλάλησα, λέγει Κύριος: ὅτι gives the reason, \"because I spoke\"."
 - word: "ezek.28.13#11"
   sense: excellent
   why: "πᾶν λίθον χρηστόν: of a precious stone, excellent, not kindhearted."
@@ -1409,9 +1379,6 @@
 - word: "ezek.24.5#2"
   tag: "A-GPN"
   why: "ἐπιλέκτων κτηνῶν: the adjective agrees with the neuter κτηνῶν, \"picked livestock\", not a separate masculine genitive."
-- word: "ezek.24.7#1"
-  sense: because
-  why: "ὅτι αἵματα αὐτῆς ... ἐστιν: gives the reason; \"That her bloods ... is\" does not read."
 - verse: "ezek.24.8"
   why: "τοῦ μὴ καλύψαι αὐτό: αὐτό, the blood, is the object, \"of not covering it\"; inf-subject-by-rule gave \"its not covering\", and an (english \"it\") override still put it before the gerund as its subject (\"of it not covering\"), a wrong actor (rule fault: the one pronoun of a transitive articular infinitive with no preposition before it). Otherwise as generated."
   literal:
@@ -1473,12 +1440,6 @@
 - word: "ezek.26.4#5"
   sense: tyre
   why: "Σόρ in Ezekiel 26-27 is the sea city, with walls and towers (26:4), at the entrance of the sea (27:3): sense tyre."
-- word: "ezek.26.5#7"
-  sense: because
-  why: "ὅτι ἐγὼ λελάληκα: gives the reason, \"because I have spoken\"."
-- word: "ezek.26.7#1"
-  sense: because
-  why: "ὅτι τάδε λέγει Κύριος: gives the reason; \"That these [the] Lord says\" does not read."
 - word: "ezek.26.7#10"
   sense: tyre
   why: "Σόρ in Ezekiel 26-27 is the sea city, with walls and towers (26:4), at the entrance of the sea (27:3): sense tyre."
@@ -1494,9 +1455,6 @@
 - word: "ezek.26.13#2"
   sense: dissolve
   why: "καταλύσει τὸ πλῆθος τῶν μουσικῶν σου: transitive, bring to nothing, not lodge."
-- word: "ezek.26.14#12"
-  sense: because
-  why: "ὅτι ἐγὼ Κύριος ἐλάλησα: gives the reason, \"because I [the] Lord spoke\"."
 - word: "ezek.26.15#7"
   sense: tyre
   why: "Σόρ in Ezekiel 26-27 is the sea city, with walls and towers (26:4), at the entrance of the sea (27:3): sense tyre."
@@ -1509,9 +1467,6 @@
 - word: "ezek.26.17#10"
   sense: dissolve
   why: "Πῶς κατελύθης: how were you brought to nothing (dissolve), not lodged."
-- word: "ezek.26.19#1"
-  sense: because
-  why: "ὅτι τάδε λέγει κύριος Κύριος: gives the reason; \"That these ... says\" does not read."
 - word: "ezek.26.19#16"
   sense: inhabit
   why: "τὰς μὴ κατοικηθησομένας: the future passive participle of inhabit, cities not about to be inhabited; the rules dropped the passive (\"the not about to inhabit\", the cities inhabiting: rule fault, future passive participle)."
@@ -1545,9 +1500,6 @@
   sense: that
   why: "ἐπιγνώσονται διότι: the content of knowing, \"that\", not a reason."
 # Ezekiel 30-32
-- word: "ezek.30.3#1"
-  sense: because
-  why: "ὅτι ἐγγὺς ἡμέρα: gives the reason for the cry Ὢ ὢ ἡμέρα."
 - word: "ezek.30.3#2"
   after: "[is]"
   why: "ἐγγὺς ἡμέρα: verbless, \"that near day\" does not read."
@@ -1557,9 +1509,6 @@
 - word: "ezek.30.9#12"
   before: "[there]"
   why: "καὶ ἔσται ταραχή: existential, as 30:4."
-- word: "ezek.30.9#20"
-  sense: because
-  why: "ὅτι ἰδοὺ ἥκει: the reason for the turmoil, not a content clause."
 - word: "ezek.30.11#6"
   tag: "N-NPM"
   sense: pest
@@ -1637,9 +1586,6 @@
 - word: "ezek.31.6#28"
   tag: "N-NSN"
   why: "πλῆθος: the subject of κατῴκησεν, nominative."
-- word: "ezek.31.7#14"
-  sense: because
-  why: "ὅτι ἐγενήθησαν αἱ ῥίζαι αὐτοῦ: the reason for its beauty."
 - word: "ezek.31.8#2"
   after: "[were]"
   why: "κυπάρισσοι τοιαῦται ἐν τῷ παραδείσῳ: verbless, does not read without the verb."
@@ -1987,12 +1933,6 @@
 - word: "ezek.9.9#11"
   subject: ""
   why: "Ἀδικία ... μεμεγάλυνται: Ἀδικία is the subject."
-- word: "ezek.9.9#14"
-  sense: because
-  why: "ὅτι ἐπλήσθη ἡ γῆ: the reason."
-- word: "ezek.9.9#27"
-  sense: because
-  why: "ὅτι εἶπαν: the reason (as 8:12 διότι)."
 # Ezekiel 22-23
 - word: "ezek.22.2#5"
   sense: question
@@ -2092,9 +2032,6 @@
     - ["Ierousalem", [30, name, "Ἰερουσαλήμ"]]
     - ["was", 31]
     - ["Ooliba.", [32, name, "Ὀόλιβα"]]
-- word: "ezek.23.8#9"
-  sense: because
-  why: "ὅτι μετ’ αὐτῆς ἐκοιμῶντο: the reason she did not forsake it."
 - word: "ezek.23.10#25"
   english: "her/it"
   why: "ἐν αὐτῇ: Oholah (αὐτήν before), not the sword nearest; the open feminine form."
@@ -2162,9 +2099,6 @@
 - word: "ezek.23.45#5"
   sense: also
   why: "ἄνδρες δίκαιοι αὐτοὶ καὶ ἐκδικήσουσιν: adverbial καί, \"they also will avenge\"."
-- word: "ezek.23.45#13"
-  sense: because
-  why: "ὅτι μοιχαλίδες εἰσίν: the reason."
 - word: "ezek.23.45#6"
   subject: ""
   why: "αὐτοὶ καὶ ἐκδικήσουσιν: αὐτοί is the stated subject; \"they also they will avenge\" doubled it."
@@ -2175,24 +2109,12 @@
   sense: that
   why: "γνώσεσθε διότι ἐγὼ Κύριος: what is known, as ὅτι; \"since\" would make it a reason."
 # Ezekiel 30-32 (second round)
-- word: "ezek.30.13#1"
-  sense: because
-  why: "Ὅτι τάδε λέγει: gives the reason, \"for\"; not a content clause."
 - word: "ezek.30.16#13"
   before: "[there]"
   why: "ἐν Διοσπόλει ἔσται ἔκρημα: existential, as 30:4."
 - word: "ezek.31.16#22"
   english: "him/it"
   why: "παρεκάλουν αὐτόν: the nearest noun is a thing; the open form, as κατεβίβαζον αὐτόν before."
-- word: "ezek.32.11#1"
-  sense: because
-  why: "ὅτι τάδε λέγει: gives the reason, as 30:13."
-- word: "ezek.32.27#35"
-  sense: because
-  why: "ὅτι ἐξεφόβησαν πάντας: the reason."
-- word: "ezek.32.32#1"
-  sense: because
-  why: "ὅτι δέδωκα τὸν φόβον αὐτοῦ: the reason."
 # Ezekiel 20-21
 - word: "ezek.20.3#20"
   tag: "V-PNI-2P"
@@ -2537,9 +2459,6 @@
 - word: "ezek.1.20#20"
   after: "[was]"
   why: "διότι πνεῦμα ζωῆς ἐν τοῖς τροχοῖς: a verbless clause (1:21 has ἦν in the same words)."
-- word: "ezek.1.21#23"
-  sense: because
-  why: "ὅτι gives the reason the wheels went with them, as διότι in 1:20."
 - word: "ezek.1.22#3"
   sense: above
   why: "ὑπὲρ κεφαλῆς: above the head, not \"on behalf of\"."
@@ -2574,9 +2493,6 @@
   tag: "N-GSF"
   english: "day"
   why: "ἕως τῆς σήμερον ἡμέρας: genitive singular after ἕως, \"until the today day\"."
-- word: "ezek.2.7#13"
-  sense: because
-  why: "ὅτι οἶκος παραπικραίνων ἐστίν: the reason, as διότι in 2:5-6."
 - word: "ezek.2.10#12"
   tag: "ADV"
   sense: ahead
@@ -2596,9 +2512,6 @@
 - word: "ezek.3.6#15"
   tag: "V-FDI-2S"
   why: "ὧν οὐκ ἀκούσῃ τοὺς λόγους: future of ἀκούω (ἀκούσομαι), second person, \"you will not hear\"; the prophet is addressed."
-- word: "ezek.3.7#16"
-  sense: because
-  why: "ὅτι πᾶς ὁ οἶκος ... εἰσιν: the reason they will not hearken."
 - word: "ezek.3.13#2"
   tag: "V-2AAI-1S"
   why: "Ezekiel narrates in the first person: \"I saw\"."
@@ -2625,9 +2538,6 @@
   tag: "V-AMS-2S"
   sense: forewarn
   why: "σὺ δὲ ἐὰν διαστείλῃ: aorist middle subjunctive second person, \"if you forewarn\"."
-- word: "ezek.3.21#18"
-  sense: because
-  why: "ὅτι διεστείλω αὐτῷ: the reason he lives."
 - word: "ezek.3.25#11"
   subject: "they"
   why: "δήσουσίν σε: people bind him, not the bonds just named; the plural pronoun."
@@ -2759,12 +2669,6 @@
 - word: "ezek.33.4#9"
   sense: not
   why: "καὶ μὴ φυλάξηται: one more condition in the series begun in 33:2 (ἐφ’ ἣν ἂν ἐπάγω ...), \"not guard\", not a fear \"lest\"."
-- word: "ezek.33.5#1"
-  sense: because
-  why: "ὅτι gives the reason: because he heard and did not take heed."
-- word: "ezek.33.5#17"
-  sense: because
-  why: "οὗτος ὅτι ἐφυλάξατο: because he took heed, he took out his soul."
 - word: "ezek.33.6#12"
   english: "with the"
   why: "μὴ σημάνῃ τῇ σάλπιγγι: the trumpet is what he signals with (33:3 σαλπίσῃ τῇ σάλπιγγι), not the one shown; σημαίνω's (dative \"\") made it the object."
@@ -2792,9 +2696,6 @@
 - word: "ezek.33.14#6"
   english: "to the"
   why: "εἶπαί με τῷ ἀσεβεῖ: the one spoken to; the rule took the helper \"by\" from Θανάτῳ (as 33:8)."
-- word: "ezek.33.16#10"
-  sense: because
-  why: "ὅτι κρίμα καὶ δικαιοσύνην ἐποίησεν: the reason he will live."
 - word: "ezek.33.17#9"
   after: "[is]"
   why: "Οὐκ εὐθεῖα ἡ ὁδὸς τοῦ κυρίου: a verbless clause; \"Not straight the way\" does not read."
@@ -2831,9 +2732,6 @@
 - word: "ezek.33.27#13"
   english: "by knives"
   why: "μαχαίραις: the instrument of falling, not a noun modified by ἠρημωμέναις."
-- word: "ezek.33.31#21"
-  sense: because
-  why: "ὅτι ψεῦδος ἐν τῷ στόματι αὐτῶν: the reason they do not do them."
 - word: "ezek.33.31#22"
   after: "[is]"
   why: "ψεῦδος ἐν τῷ στόματι αὐτῶν: a verbless clause."
@@ -3123,9 +3021,6 @@
 - word: "ezek.44.28#6"
   after: "[am]"
   why: "ἐγὼ κληρονομία αὐτοῖς: a verbless clause."
-- word: "ezek.44.28#18"
-  sense: because
-  why: "ὅτι ἐγὼ κατάσχεσις αὐτῶν: the reason no possession is given them."
 - word: "ezek.44.30#28"
   tag: "N-APF"
   why: "τοῦ θεῖναι εὐλογίας ὑμῶν: the accusative plural object of θεῖναι, \"to put your blessings\", not a genitive."
@@ -3159,9 +3054,6 @@
 - word: "ezek.45.11#24"
   tag: "A-NSN"
   why: "τὸ ἴσον: neuter with its article, \"the equal\", the subject of ἔσται."
-- word: "ezek.45.14#11"
-  sense: because
-  why: "ὅτι αἱ δέκα κοτύλαι εἰσὶν γόμορ: the reason, the ten cotyles making an omer."
 - word: "ezek.45.21#8"
   subject: ""
   before: "[there]"
@@ -3229,24 +3121,12 @@
   lemma: "οὗ"
   tag: "ADV"
   why: "οὗ ... ἐκεῖ: the adverb \"where\", as 46:20, not the relative \"which\"."
-- word: "ezek.47.1#18"
-  sense: because
-  why: "ὅτι τὸ πρόσωπον τοῦ οἴκου ἔβλεπεν: the reason the water ran east."
 - word: "ezek.47.1#19"
   tag: "T-NSN"
   why: "τὸ πρόσωπον is the subject of ἔβλεπεν; read as the object, the verse said \"he/she/it was seeing the face\"."
 - word: "ezek.47.1#20"
   tag: "N-NSN"
   why: "As #19."
-- word: "ezek.47.5#8"
-  sense: because
-  why: "ὅτι ἐξύβριζεν: the reason he could not cross."
-- word: "ezek.47.9#25"
-  sense: because
-  why: "ὅτι ἥκει ἐκεῖ τὸ ὕδωρ τοῦτο: the reason for the fish."
-- word: "ezek.47.12#31"
-  sense: because
-  why: "ὅτι τὰ ὕδατα ... ἐκπορεύεται: the reason the trees bear."
 - word: "ezek.47.12#38"
   tag: "D-NPN"
   why: "ταῦτα takes up τὰ ὕδατα αὐτῶν as the subject of ἐκπορεύεται; read as an object, the verse added \"he/she/it\"."
@@ -3300,9 +3180,6 @@
   tag: "V-PMP-APN"
   sense: hold-to
   why: "τὰ ἐχόμενα τῶν ὁρίων: middle, \"holding to\" (next to), as 48:18, not \"being had\"."
-- word: "ezek.48.14#13"
-  sense: because
-  why: "ὅτι ἅγιόν ἐστιν: the reason it is not sold."
 - word: "ezek.48.21#48"
   tag: "V-PMP-APN"
   sense: hold-to
@@ -3332,12 +3209,6 @@
   tag: "N-GSF"
   why: "ἀφ’ ἧς ἂν ἡμέρας: genitive singular attracted to ἧς, \"from which ever day\", not \"days\"."
 # Ezekiel 42-43
-- word: "ezek.42.5#7"
-  sense: because
-  why: "ὅτι ἐξείχετο τὸ περίστυλον: the reason for the upper walks; \"That ...\" read as a fragment."
-- word: "ezek.42.8#1"
-  sense: because
-  why: "ὅτι τὸ μῆκος ...: the reason, as 42:5."
 - word: "ezek.42.8#19"
   after: "[ones]"
   why: "αἱ ἀντιπρόσωποι ταύταις: a substantival adjective, \"the face to face [ones] to these\"; \"are the face to face to these\" does not read."

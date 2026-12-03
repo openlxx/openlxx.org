@@ -337,7 +337,7 @@
     - ["he/she/it diminish", [16, diminish, "ἐλαττονόω"]]
     - ["his", 19]
     - ["property;", [17, absorbed], [18, property, "κτῆσις"]]
-    - ["that", 20]
+    - ["because", [20, because]]
     - ["number", 21]
     - ["of his", 23]
     - ["products", [22, product, "γένημα"]]
@@ -708,7 +708,7 @@
     - ["will go forth", 9]
     - ["in", 17]
     - ["the remission,", 18, 19]
-    - ["that", 20]
+    - ["because", [20, because]]
     - ["houses", [21, house, "οἰκία"]]
     - ["of the cities", 22, 23]
     - ["of the Leuitai", 24, [25, name, "Λευίτης"]]
@@ -727,7 +727,7 @@
     - ["to their", 7]
     - ["cities", [5, absorbed], 6]
     - ["will not be sold,", 8, [9, sell, "πιπράσκω"]]
-    - ["that", 10]
+    - ["because", [10, because]]
     - ["everlasting", 12]
     - ["possession", [11, possession, "κατάσχεσις"]]
     - ["this", 13]
@@ -1170,7 +1170,7 @@
 - verse: 55
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["to me", 2]
     - ["the sons", 3, 4]
     - ["of Israel", 5]

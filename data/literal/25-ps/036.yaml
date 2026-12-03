@@ -20,7 +20,7 @@
 - verse: 2
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["about", 2]
     - ["grass", 3]
     - ["quickly", 4]
@@ -130,7 +130,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["the [ones] doing evil", 2, [3, do-evil, "πονηρεύομαι"]]
     - ["will be destroyed utterly,", [4, destroy-utterly, "ἐξολεθρεύω"]]
     - ["but", 6]
@@ -189,9 +189,9 @@
     - ["the lord", 1, 3]
     - ["will ridicule", [4, ridicule, "ἐκγελάω"]]
     - ["him,", 5]
-    - ["that", 6]
+    - ["because", [6, because]]
     - ["he/she/it sees beforehand", [7, see-beforehand, "προβλέπω"]]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["his", 12]
     - ["day", [10, absorbed], 11]
     - ["will come.", 9]
@@ -285,7 +285,7 @@
 - verse: 20
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["the sinful", 2, 3]
     - ["will perish,", [4, perish]]
     - ["but", 6]
@@ -317,7 +317,7 @@
 - verse: 22
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["the [ones] blessing", 2, 3]
     - ["him", 4]
     - ["will inherit", [5, inherit, "κληρονομέω"]]
@@ -347,7 +347,7 @@
     - ["whenever", 1]
     - ["he/she/it fall", 2]
     - ["he/she/it will not be dashed down,", 3, [4, dash-down, "καταράσσω"]]
-    - ["that", 5]
+    - ["because", [5, because]]
     - ["[the]"]
     - ["lord", 6]
     - ["braces up", [7, brace-up, "ἀντιστηρίζω"]]
@@ -405,7 +405,7 @@
 - verse: 28
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["[the]"]
     - ["lord", 2]
     - ["loves", 3]
@@ -551,7 +551,7 @@
     - ["and", 3]
     - ["see", 4]
     - ["uprightness,", [5, uprightness, "εὐθύτης"]]
-    - ["that", 6]
+    - ["because", [6, because]]
     - ["remains", [8, remains, "ἐγκατάλειμμα"]]
     - ["is", 7]
     - ["to peaceable", [10, peaceable, "εἰρηνικός"]]
@@ -606,7 +606,7 @@
     - ["and", 13]
     - ["will save", 14]
     - ["them,", 15]
-    - ["that", 16]
+    - ["because", [16, because]]
     - ["they hoped", [17, hope, "ἐλπίζω"]]
     - ["upon", 18]
     - ["him.", 19]

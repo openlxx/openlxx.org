@@ -150,7 +150,7 @@
     - ["you have relied", [1, rely]]
     - ["upon", 3]
     - ["him/it,", 4]
-    - ["that", 5]
+    - ["because", [5, because]]
     - ["much", 6]
     - ["[is]"]
     - ["his/its", 8]
@@ -189,7 +189,7 @@
 - verse: 14
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["he/she/it will let go", [2, let-go]]
     - ["into", 3]
     - ["earth", 4]
@@ -231,7 +231,7 @@
 - verse: 17
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["God", [4, unrendered], 5]
     - ["silenced", [2, silence, "κατασιωπάω"]]
     - ["to her", 3]

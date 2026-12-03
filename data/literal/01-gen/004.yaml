@@ -479,7 +479,7 @@
     - ["give ear", 16]
     - ["my", 17]
     - ["words;", [18, absorbed], 19]
-    - ["that", 20]
+    - ["because", [20, because]]
     - ["man", 21]
     - ["I killed", [22, kill, "ἀποκτείνω"]]
     - ["into", 23]
@@ -494,7 +494,7 @@
 - verse: 24
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["seven times", 2]
     - ["he/she/it has been avenged", [3, avenge, "ἐκδικέω"]]
     - ["out of", 4]

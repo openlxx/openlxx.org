@@ -279,7 +279,7 @@
 - verse: 18
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["out of", 2]
     - ["my", 4]
     - ["youth", 3]
@@ -331,7 +331,7 @@
     - ["to orphan", [3, orphan, "ὀρφανός"]]
     - ["hand,", 4]
     - ["having relied", [5, rely]]
-    - ["that", 6]
+    - ["because", [6, because]]
     - ["much", 7]
     - ["to me", 8]
     - ["aid", [9, aid, "βοήθεια"]]

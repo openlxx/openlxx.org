@@ -35,7 +35,7 @@
 - verse: 3
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["great", 3]
     - ["God", 2]
     - ["[is]"]
@@ -51,13 +51,13 @@
 - verse: 4
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["[the]"]
     - ["lord", 4]
     - ["will not thrust away", 2, [3, thrust-away, "ἀπωθέω"]]
     - ["his", 7]
     - ["people,", [5, absorbed], 6]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["in", 9]
     - ["his", 12]
     - ["hand", [10, absorbed], 11]
@@ -105,7 +105,7 @@
 - verse: 7
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["he", 2]
     - ["is", 3]
     - ["our", 6]

@@ -250,7 +250,7 @@
     - ["us,", 9]
     - ["and", 10]
     - ["we will go up,", [11, go-up, "ἀναβαίνω"]]
-    - ["that", 12]
+    - ["because", [12, because]]
     - ["[the]"]
     - ["lord", 15]
     - ["has handed", [13, hand-over, "παραδίδωμι"]]
@@ -319,7 +319,7 @@
     - ["Go up", [33, go-up, "ἀναβαίνω"]]
     - ["behind", 34]
     - ["me,", 35]
-    - ["that", 36]
+    - ["because", [36, because]]
     - ["[the]"]
     - ["lord", 39]
     - ["handed", 37]
@@ -475,7 +475,7 @@
     - ["to Acheia,", [4, unrendered], [5, name, "Ἀχειά"]]
     - ["Bring near", 6]
     - ["the ephoud;", 7, [8, ephoud, "ἐφούδ"]]
-    - ["that", 9]
+    - ["because", [9, because]]
     - ["he", 10]
     - ["lifted", 11]
     - ["the ephoud", 12, [13, ephoud, "ἐφούδ"]]
@@ -697,7 +697,7 @@
     - ["into", 20]
     - ["his", 23]
     - ["mouth,", [21, absorbed], 22]
-    - ["that", 24]
+    - ["because", [24, because]]
     - ["the people", 26, 27]
     - ["feared", 25]
     - ["the oath", 28, 29]
@@ -794,7 +794,7 @@
   status: draft
   literal:
     - ["Rather", 1]
-    - ["that", 2]
+    - ["because", [2, because]]
     - ["the people", 5, 6]
     - ["ate", 3]
     - ["eating", 4]
@@ -804,7 +804,7 @@
     - ["enemies", [10, absorbed], 11]
     - ["which", 13]
     - ["he/she/it found,", 14]
-    - ["that", 15]
+    - ["because", [15, because]]
     - ["now", 16]
     - ["ever", 17]
     - ["greater", 18]
@@ -1024,7 +1024,7 @@
 - verse: 39
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["[the]"]
     - ["lord", 3]
     - ["lives", 2]

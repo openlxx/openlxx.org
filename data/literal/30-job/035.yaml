@@ -200,7 +200,7 @@
   literal:
     - ["And", 1]
     - ["now", 2]
-    - ["that", 3]
+    - ["because", [3, because]]
     - ["[there]"]
     - ["is not", 4, 5]
     - ["visiting", [6, visit, "ἐπισκέπτομαι"]]

@@ -192,7 +192,7 @@
     - ["I", 19]
     - ["have hated", [20, hate, "μισέω"]]
     - ["him,", 21]
-    - ["that", 22]
+    - ["because", [22, because]]
     - ["he/she/it does not speak", 23, 24]
     - ["concerning", 25]
     - ["me", 26]
@@ -860,7 +860,7 @@
     - ["out", {cont: 31}]
     - ["out of", 33]
     - ["the war,", 34, [35, war, "πόλεμος"]]
-    - ["that", 36]
+    - ["because", [36, because]]
     - ["I have been wounded.", [37, wound, "τιτρώσκω"]]
 
 - verse: 35
@@ -925,7 +925,7 @@
 - verse: 37
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["the king", 3, 4]
     - ["has died.", 2]
     - ["And", 5]

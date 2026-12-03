@@ -51,7 +51,7 @@
 - verse: 3
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["these", 2]
     - ["[the]"]
     - ["lord", 4]
@@ -156,7 +156,7 @@
     - ["as", 11]
     - ["bringing good news", 12]
     - ["good,", 13]
-    - ["that", 14]
+    - ["because", [14, because]]
     - ["audible", [15, audible, "ἀκουστός"]]
     - ["I will make", 16]
     - ["your", 19]

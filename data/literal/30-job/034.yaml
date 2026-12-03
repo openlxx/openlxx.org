@@ -317,7 +317,7 @@
 - verse: 23
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["not", 2]
     - ["upon", 3]
     - ["man", 4]
@@ -430,7 +430,7 @@
 - verse: 31
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["to", [2, to]]
     - ["the strong", 3, 4]
     - ["the [one] saying,", 5, 6]
@@ -458,9 +458,9 @@
     - ["from", 2]
     - ["you", 3]
     - ["her/it,", 5]
-    - ["that", 6]
+    - ["because", [6, because]]
     - ["you thrust away?", [7, thrust-away, "ἀπωθέω"]]
-    - ["That", 8]
+    - ["Because", [8, because]]
     - ["you", 9]
     - ["choose", [10, choose, "ἐκλέγω"]]
     - ["and", 11]

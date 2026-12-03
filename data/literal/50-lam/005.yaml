@@ -200,7 +200,7 @@
     - ["Woe", 7]
     - ["indeed", 8]
     - ["to us,", 9]
-    - ["that", 10]
+    - ["because", [10, because]]
     - ["we sinned.", [11, sin, "ἁμαρτάνω"]]
 
 - verse: 17
@@ -225,7 +225,7 @@
     - ["Upon", 1]
     - ["mountain", 2]
     - ["of Seion,", [3, name, "Σειών"]]
-    - ["that", 4]
+    - ["because", [4, because]]
     - ["he/she/it was obliterated,", [5, obliterate, "ἀφανίζω"]]
     - ["foxes", 6]
     - ["went through", 7]
@@ -283,7 +283,7 @@
 - verse: 22
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["thrusting away", [2, thrust-away, "ἀπωθέω"]]
     - ["you thrust", [3, thrust-away, "ἀπωθέω"]]
     - ["us", 4]

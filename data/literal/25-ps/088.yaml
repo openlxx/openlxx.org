@@ -34,7 +34,7 @@
 - verse: 3
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["you said,", 2]
     - ["Into", 3]
     - ["the age", 4, 5]
@@ -94,7 +94,7 @@
 - verse: 7
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["who", 2]
     - ["in", 3]
     - ["clouds", 4]
@@ -276,7 +276,7 @@
 - verse: 18
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["the boast", 2, 3]
     - ["of their", 6]
     - ["power", [4, absorbed], 5]

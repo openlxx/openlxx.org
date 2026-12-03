@@ -59,7 +59,7 @@
 - verse: 3
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["these", 2]
     - ["[the]"]
     - ["lord", 4]
@@ -143,7 +143,7 @@
     - ["Seion;", [4, name, "Σειών"]]
     - ["hasten,", [5, hasten, "σπεύδω"]]
     - ["do not stand,", 6, 7]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["bad", 9]
     - ["I", 10]
     - ["bring on", [11, bring-on, "ἐπάγω"]]
@@ -309,7 +309,7 @@
     - ["horses;", [13, absorbed], [14, horse, "ἵππος"]]
     - ["woe", 16]
     - ["to us,", 17]
-    - ["that", 18]
+    - ["because", [18, because]]
     - ["we are miserable.", [19, be-miserable, "ταλαιπωρέω"]]
 
 - verse: 14
@@ -382,7 +382,7 @@
     - ["upon", 5]
     - ["her/it", 6]
     - ["round about,", 7]
-    - ["that", 8]
+    - ["because", [8, because]]
     - ["of me", 9]
     - ["you neglected,", [10, neglect, "ἀμελέω"]]
     - ["[the]"]
@@ -404,9 +404,9 @@
     - ["[is]"]
     - ["your", [12, absorbed], 14]
     - ["wickedness,", 13]
-    - ["that", 15]
+    - ["because", [15, because]]
     - ["bitter,", [16, bitter, "πικρός"]]
-    - ["that", 17]
+    - ["because", [17, because]]
     - ["he/she/it touched", 18]
     - ["until", 19]
     - ["your", 22]
@@ -429,7 +429,7 @@
     - ["heart", [16, absorbed], 17]
     - ["is convulsed;", [15, convulse, "σπαράσσω"]]
     - ["I will not be silent,", 19, [20, be-silent, "σιωπάω"]]
-    - ["that", 21]
+    - ["because", [21, because]]
     - ["voice", 22]
     - ["of trumpet", 23]
     - ["my", 27]
@@ -445,7 +445,7 @@
     - ["misery", [2, misery, "ταλαιπωρία"]]
     - ["shattering", [3, shattering, "συντριμμός"]]
     - ["he/she/it calls upon,", 4]
-    - ["that", 5]
+    - ["because", [5, because]]
     - ["all", 7]
     - ["the earth", 8, 9]
     - ["has been miserable,", [6, be-miserable, "ταλαιπωρέω"]]
@@ -662,7 +662,7 @@
 - verse: 31
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["voice", 2]
     - ["as", 3]
     - ["of travailing", [4, travail, "ὠδίνω"]]
@@ -681,7 +681,7 @@
     - ["hands,", [17, absorbed], 18]
     - ["Alas", [20, alas, "οἴμοι"]]
     - ["I,", 21]
-    - ["that", 22]
+    - ["because", [22, because]]
     - ["my", 26]
     - ["soul", [24, absorbed], 25]
     - ["fails", [23, fail, "ἐκλείπω"]]

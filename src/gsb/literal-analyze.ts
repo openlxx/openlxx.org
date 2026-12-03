@@ -6870,6 +6870,214 @@ function markNominal(units: Unit[]): Unit[] {
   });
 }
 
+// ὅτι after these is the content of what is said, known, seen or sworn: "that"
+const HOTI_THAT_VERBS = [
+  "λέγω",
+  "φημί",
+  "ἀναγγέλλω",
+  "ἀπαγγέλλω",
+  "διηγέομαι",
+  "γινώσκω",
+  "ἐπιγινώσκω",
+  "οἶδα",
+  "ἐπίσταμαι",
+  "συνίημι",
+  "νοέω",
+  "κατανοέω",
+  "μανθάνω",
+  "ὁράω",
+  "βλέπω",
+  "θεωρέω",
+  "ἀκούω",
+  "μιμνῄσκω",
+  "ἐπιλανθάνομαι",
+  "πιστεύω",
+  "λογίζομαι",
+  "νομίζω",
+  "ὑπολαμβάνω",
+  "ἐνθυμέομαι",
+  "διαλογίζομαι",
+  "μαρτυρέω",
+  "διαμαρτύρομαι",
+  "ἐπιμαρτύρομαι",
+  "δείκνυμι",
+  "ὑποδείκνυμι",
+  "δηλόω",
+  "γνωρίζω",
+  "εὐαγγελίζω",
+  "γεύομαι",
+  ...SWEARING,
+];
+
+/**
+ * ὅτι "because" or "that" (#72 Q4, owner 2026-12-02): "that" for the
+ * content of a verb of saying, knowing, seeing, hearing, believing,
+ * remembering or swearing (the nearest verb before it in its sentence,
+ * reaching into the verse before when the verse opens with ὅτι), for an
+ * oath (ζῇ Κύριος ὅτι), and before direct speech; "because" otherwise: a
+ * reason after a main clause, or opening a sentence or verse. An
+ * override's sense wins.
+ */
+function markHoti(env: Env, units: Unit[], prevUnits: readonly Unit[]): Unit[] {
+  if (!units.some((x) => lemmaIn(x, "ὅτι")) || !senseOf(env, "ὅτι", "because")) return units;
+  const all = [...prevUnits, ...units];
+  const off = prevUnits.length;
+  const why = (i: number): string => {
+    const x = units[i];
+    const nx = units[i + 1];
+    const pv = units[i - 1];
+    // Ὅτι with Swete's capital opens speech or a sentence: its reason
+    // (εἶπεν Κύριος τῷ ὄφει Ὅτι ἐποίησας τοῦτο)
+    if (isCapital(u(x, "greek") as string)) return "capital";
+    if (T(u(nx, "speech"))) return "speech";
+    // τί ὅτι, πλὴν ὅτι "except that", ἀλλ’ ἢ ὅτι
+    // μὴ ὅτι "much less"
+    if (lemmaIn(pv, "τίς", "πλήν", "ἤ", "μή")) return "after:" + lemma(pv);
+    // ἀνθ’ ὧν ὅτι, ὅτι ἀνθ’ ὧν: the phrase already says "because"
+    const causal = (y: U): boolean => (!!y && u(y, "fixed") === "because") || lemmaIn(y, "διότι");
+    if (causal(pv) || causal(nx)) return "after:because";
+    // Οὐχί, ὅτι ἀλλ’ ἤ ... "rather"; ὅτι εἰ μή "except"
+    if (lemmaIn(nx, "ἀλλά", "ἤ") || (lemmaIn(nx, "εἰ") && lemmaIn(units[i + 2], "μή")))
+      return "after:" + lemma(nx);
+    // καὶ ἔσται ὅτι, καὶ ἐγένετο ὅτι "and it will be / it happened that"
+    if (
+      lemmaIn(pv, "εἰμί", "γίνομαι") &&
+      isFinite(pv) &&
+      tagField(tp(pv), "person") === "3" &&
+      numOf(pv) === "S" &&
+      noPost(pv) &&
+      lemmaIn(units[i - 2], "καί")
+    )
+      return "after:" + lemma(pv);
+    // καὶ ὅτι goes on as the ὅτι before it
+    if (lemmaIn(pv, "καί")) {
+      const k = range(i - 1)
+        .reverse()
+        .find((j) => lemmaIn(units[j], "ὅτι"));
+      if (k === undefined) return "kai:first";
+      const sk = u(units[k], "sense");
+      return "kai:" + (sk === "because" ? "because" : T(sk) ? "that:sense" : why(k));
+    }
+    for (let j = off + i - 1; j >= 0; j--) {
+      const y = all[j];
+      if (isStrongStop(u(y, "post") || "")) break;
+      // (a question before it: Τί σοι ὅτι σὺ οὕτως ἀσθενής)
+      if (lemmaIn(y, "τίς") && j >= off) return "question";
+      // (inside speech that opened after the verb: εἶπεν Ἰδοὺ ἐγώ, ὅτι)
+      if (T(u(y, "speech")) && !is(y, "V")) return "in-speech";
+      // σημεῖον ὅτι "a sign that"; γνωστὸν ἔστω τῷ βασιλεῖ ὅτι "let it be
+      // known to the king that"
+      if (
+        lemmaIn(y, "γνωστός", "φανερός", "δῆλος", "μάρτυς") ||
+        (lemmaIn(y, "ἱκανός") && noPost(all[off + i - 1])) ||
+        (lemmaIn(y, "σημεῖον", "μαρτύριον", "γνώμη") &&
+          caseOf(y) !== "G" &&
+          noPost(all[off + i - 1]))
+      )
+        return "that:" + lemma(y);
+      if (!is(y, "V")) continue;
+      // (not an attributive participle: ὤμοσε τὸν ζῶντα ... θεὸν ὅτι)
+      if (
+        isParticiple(y) &&
+        is(all[j - 1], "T") &&
+        agree(all[j - 1], y) &&
+        !lemmaIn(y, ...HOTI_THAT_VERBS)
+      )
+        continue;
+      // (nor a relative clause's verb: ἑωράκασιν πάντα ὅσα ἐποίησεν
+      // Κύριος ..., ὅτι)
+      if (
+        !lemmaIn(y, ...HOTI_THAT_VERBS) &&
+        (() => {
+          for (let m = j - 1; m >= Math.max(off, j - 4); m--) {
+            if (is(all[m], "R") || lemmaIn(all[m], "ὅσος", "ὅστις")) return true;
+            if (!noPost(all[m])) return false;
+          }
+          return false;
+        })()
+      )
+        continue;
+      // γνωστὸν ἔστω τῷ βασιλεῖ ὅτι "let it be known to the king that"
+      if (
+        lemmaIn(y, "εἰμί", "γίνομαι") &&
+        all.slice(Math.max(off, j - 3), j).some((z) => lemmaIn(z, "γνωστός", "φανερός", "δῆλος"))
+      )
+        return "that:known";
+      // Τάδε ποιήσαι μοι ὁ θεὸς καὶ τάδε προσθείη, ὅτι: an oath
+      if (lemmaIn(y, "προστίθημι", "ποιέω") && mood(y) === "O") return "oath";
+      // εὕραμεν ὅτι "we found that" (not εὕροιμι χάριν ..., ὅτι)
+      if (lemmaIn(y, "εὑρίσκω") && noPost(all[off + i - 1]) && mood(y) !== "O")
+        return "that:" + lemma(y);
+      if (lemmaIn(y, ...HOTI_THAT_VERBS)) {
+        const between = all.slice(j + 1, off + i);
+        // λέγει Κύριος, ὅτι: the verb of saying is a parenthesis
+        // (go on past it: ὅτι κατ’ ἐμαυτοῦ ὤμοσα, λέγει Κύριος, ὅτι)
+        if (
+          lemmaIn(y, "λέγω", "φημί") &&
+          isFinite(y) &&
+          lemmaIn(between[0], "κύριος") &&
+          !noPost(all[j - 1] ?? false) &&
+          !noPost(all[off + i - 1])
+        )
+          continue;
+        // set off by a comma, a command, wish or denial gives its reason:
+        // ἴδε, Κύριε, τὴν ταπείνωσίν μου, ὅτι; οὐκ ἤκουσεν ὁ βασιλεὺς τοῦ
+        // λαοῦ, ὅτι; καθὼς ἂν γνῷς τὴν καρδίαν αὐτοῦ, ὅτι (not Εἰπὸν δὴ
+        // πρὸς Σαλωμών, ὅτι: what is said)
+        if (!noPost(all[off + i - 1])) {
+          const pre = all.slice(Math.max(off, j - 3), j);
+          const listen = lemmaIn(y, "ἀκούω");
+          // (its object: Ἴδε, Κύριε, ὅτι θλίβομαι is what is seen)
+          const object = between.some(
+            (z) => is(z, "N", "P", "R", "A", "D") && ["A", "G"].includes(caseOf(z) as string)
+          );
+          if (
+            ((["M", "O"].includes(mood(y) as string) ||
+              (mood(y) === "S" && lemmaIn(all[j - 1], "μή"))) &&
+              !lemmaIn(y, "λέγω", "φημί", "εὐαγγελίζω", ...SWEARING) &&
+              (object || listen)) ||
+            (listen && lemmaIn(all[j - 1], "οὐ", "μή")) ||
+            pre.some((z) => lemmaIn(z, "καθώς", "ὡς", "ἄν", "ἐάν", "ὅς", "ὅσος"))
+          )
+            return "comma-command:" + lemma(y);
+          // listening to or remembering someone: ἤκουον τῆς φωνῆς, μνήσθητι
+          // τῶν οἰκτειρμῶν σου, ὅτι
+          const obj = is(between[0], "T") ? between[1] : between[0];
+          if (
+            lemmaIn(y, "ἀκούω", "μιμνῄσκω", "ἐπιλανθάνομαι") &&
+            is(obj, "N", "P") &&
+            caseOf(obj) === "G"
+          )
+            return "comma-genitive:" + lemma(y);
+        }
+        return "that:" + lemma(y);
+      }
+      if (lemmaIn(y, "ζάω") && isFinite(y) && tagField(tp(y), "tense") === "P") return "oath";
+      // (a question before it: Τί τοῦτο ἐποίησάς μοι, ὅτι οὐκ ἀπήγγειλάς μοι
+      // "that you did not tell me")
+      for (let m = j - 1; m >= off && !isStrongStop(u(all[m], "post") || ""); m--)
+        if (lemmaIn(all[m], "τίς")) return "question";
+      return "verb:" + lemma(y);
+    }
+    // no verb back to the stop: a question (τίς γάρ μου ἡ ἰσχύς, ὅτι
+    // ὑπομένω;) or a reason
+    for (let m = off + i - 1; m >= off && !isStrongStop(u(all[m], "post") || ""); m--)
+      if (lemmaIn(all[m], "τίς")) return "question";
+    return "stop";
+  };
+  return units.map((x, i) => {
+    if (!lemmaIn(x, "ὅτι") || T(u(x, "sense"))) return x;
+    const r = why(i);
+    if (process.env.HOTI_DEBUG) console.error("HOTI " + String(u(x, "n")) + " " + r);
+    const that = (r: string): boolean =>
+      ["speech", "oath", "question", "kai:first"].includes(r) ||
+      r.startsWith("that:") ||
+      r.startsWith("after:") ||
+      (r.startsWith("kai:") && that(r.slice(4)));
+    return that(r) ? x : setSense(x, "because");
+  });
+}
+
 function verseUnitsByRule(env: Env, ref: string, words: WordRow[]): Unit[] {
   return markNominal(
     markSubjectBefore(
@@ -6926,10 +7134,11 @@ export function analyzeVerse(
   words: WordRow[],
   prevWords: WordRow[] = []
 ): Unit[] {
+  const prev = prevWords.length === 0 ? [] : verseUnits(env, "", prevWords);
   return resolvePronouns(
     env,
-    verseUnits(env, ref, words),
-    prevWords.length === 0 ? [] : resolvePronouns(env, verseUnits(env, "", prevWords), [])
+    markHoti(env, verseUnits(env, ref, words), prev),
+    prev.length === 0 ? [] : resolvePronouns(env, prev, [])
   );
 }
 

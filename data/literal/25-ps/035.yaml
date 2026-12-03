@@ -32,7 +32,7 @@
 - verse: 3
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["he/she/it acted deceitfully", [2, act-deceitfully, "δολόω"]]
     - ["in sight of", 3]
     - ["him/it", 4]
@@ -144,7 +144,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["beside", 2]
     - ["you", 3]
     - ["[is]"]

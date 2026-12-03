@@ -7,93 +7,47 @@
 # unreadable without them; no pronoun chosen from a referent.
 
 # Joel 1
-- word: "joel.1.5#16"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "joel.1.6#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "joel.1.8#7"
   sense: sackcloth
   why: "περιεζωσμένην σάκκον: girded with sackcloth, as ἐν σάκκοις (1:13); not a bag."
 - word: "joel.1.9#1"
   sense: remove
   why: "ἐξῆρται θυσία: sacrifice has been removed, not lifted up."
-- word: "joel.1.10#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "joel.1.10#8"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "joel.1.11#9"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "joel.1.12#19"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "joel.1.13#16"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "joel.1.13#17"
   subject: ""
   why: "Its subject is θυσία καὶ σπονδή after it."
-- word: "joel.1.15#6"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "joel.1.15#7"
   after: "[is]"
   why: "ὅτι ἐγγὺς ἡμέρα Κυρίου: a verbless clause; \"because near day of [the] Lord\" does not read."
 - word: "joel.1.17#1"
   subject: ""
   why: "Its subject is δαμάλεις after it."
-- word: "joel.1.17#11"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "joel.1.18#4"
   subject: ""
   why: "Its subject is βουκόλια βοῶν after it."
-- word: "joel.1.18#7"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "joel.1.19#5"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "joel.1.19#7"
   subject: ""
   why: "Its subject is πῦρ before it."
 - word: "joel.1.20#6"
   subject: ""
   why: "Its subject is τὰ κτήνη τοῦ πεδίου before it."
-- word: "joel.1.20#9"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "joel.1.20#15"
   subject: ""
   why: "Its subject is πῦρ before it."
 
 # Joel 2
 - word: "joel.2.1#21"
-  sense: because
   after: "[it is]"
   why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned. ὅτι: [it is] supplied after it; the verse does not read without it (as reviewed when pinned)."
 - word: "joel.2.2#22"
   subject: ""
   why: "ὅμοιος αὐτῷ οὐ γέγονεν: ὅμοιος is the subject; the rules added \"it\"."
-- word: "joel.2.11#10"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "joel.2.11#17"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "joel.2.11#18"
   after: "[are]"
   why: "ὅτι ἰσχυρὰ ἔργα λόγων αὐτοῦ: a verbless clause."
 - word: "joel.2.11#23"
   after: "[is]"
   why: "διότι μεγάλη ἡμέρα τοῦ κυρίου: a verbless clause."
-- word: "joel.2.13#18"
-  sense: because
-  why: "ὅτι gives the reason."
 - verse: "joel.2.17"
   why: "καὶ μὴ δῷς τὴν κληρονομίαν σου: a prohibition, \"and do not give\"; the sentence ends in the quoted question Ποῦ ἐστιν ὁ θεὸς αὐτῶν; and the rules read μή as a question (\"and shall you give\"), which turns the plea into a question (rule fault: μή + second person subjunctive in speech before a quoted question)."
   literal:
@@ -130,21 +84,9 @@
 - word: "joel.2.20#10"
   english: "him/it"
   why: "ἐξώσω αὐτόν: the one from the north; the rules took a thing (\"it\"); the open form."
-- word: "joel.2.20#42"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "joel.2.21#6"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "joel.2.22#5"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "joel.2.22#6"
   subject: ""
   why: "Its subject is πεδία after it."
-- word: "joel.2.22#10"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "joel.2.22#12"
   subject: ""
   why: "Its subject is ξύλον before it."
@@ -190,9 +132,6 @@
 - word: "joel.2.32#4"
   english: "who"
   why: "πᾶς ὃς ἄν: everyone who, a person; not \"which\"."
-- word: "joel.2.32#11"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "joel.2.32#26"
   english: "whom"
   why: "οὓς Κύριος προσκέκληται: persons, whom the Lord has called."
@@ -201,24 +140,12 @@
 - word: "joel.3.2#27"
   english: "who"
   why: "οἳ διεσπάρησαν: the people Israel, persons; not \"which\"."
-- word: "joel.3.8#24"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "joel.3.11#3"
   tag: "V-PNM-2P"
   why: "συναθροίζεσθε καὶ εἰσπορεύεσθε: a command, \"enter\", beside the imperatives."
-- word: "joel.3.13#3"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "joel.3.13#6"
   tag: "V-PNM-2P"
   why: "εἰσπορεύεσθε, πατεῖτε: commands."
-- word: "joel.3.13#15"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "joel.3.14#8"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "joel.3.14#9"
   after: "[is]"
   why: "ὅτι ἐγγὺς ἡμέρα Κυρίου: a verbless clause, as 1:15."

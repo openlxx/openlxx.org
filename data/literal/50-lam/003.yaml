@@ -321,7 +321,7 @@
     - ["alone", 3]
     - ["and", 4]
     - ["will be silent,", [5, be-silent, "σιωπάω"]]
-    - ["that", 6]
+    - ["because", [6, because]]
     - ["he/she/it lifted", 7]
     - ["upon", 8]
     - ["himself/itself.", 9]
@@ -340,7 +340,7 @@
 - verse: 31
   status: draft
   literal:
-    - ["that", 1]
+    - ["because", [1, because]]
     - ["not", 2]
     - ["into", 3]
     - ["the age", 4, 5]
@@ -352,7 +352,7 @@
   status: draft
   literal:
     - ["Chaph.", [1, name, "Χάφ"]]
-    - ["That", 2]
+    - ["Because", [2, because]]
     - ["the [one] having humbled", 3, [4, humble, "ταπεινόω"]]
     - ["will pity", [5, pity, "οἰκτίρω"]]
     - ["and", 6]

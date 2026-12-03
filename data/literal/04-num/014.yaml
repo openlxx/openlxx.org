@@ -486,7 +486,7 @@
 - verse: 22
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["all", 2]
     - ["the men", 3, 4]
     - ["seeing", [5, attributive], 6]
@@ -906,7 +906,7 @@
     - ["[the]"]
     - ["lord", 21]
     - ["said,", 20]
-    - ["that", 22]
+    - ["because", [22, because]]
     - ["we sinned.", [23, sin, "ἁμαρτάνω"]]
 
 - verse: 41

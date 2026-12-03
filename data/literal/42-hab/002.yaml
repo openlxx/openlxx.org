@@ -72,7 +72,7 @@
     - ["he/she/it lag behind,", [15, lag-behind, "ὑστερέω"]]
     - ["wait", [16, wait, "ὑπομένω"]]
     - ["him/it,", 17]
-    - ["that", 18]
+    - ["because", [18, because]]
     - ["coming", 19]
     - ["he will come", 20]
     - ["and", 21]
@@ -162,7 +162,7 @@
 - verse: 7
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["abruptly", 2]
     - ["they will stand up", 3]
     - ["biting", [4, bite, "δάκνω"]]
@@ -287,7 +287,7 @@
 - verse: 14
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["the earth", 3, 4]
     - ["will be filled full", [2, fill-full, "ἐμπίπλημι"]]
     - ["with knowing", [5, infinitive], 6]

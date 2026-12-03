@@ -175,7 +175,7 @@
     - ["I", 17]
     - ["hated", 18]
     - ["him,", 19]
-    - ["that", 20]
+    - ["because", [20, because]]
     - ["[there]"]
     - ["is not", 21, 22]
     - ["prophesying", 23]
@@ -183,7 +183,7 @@
     - ["me", 25]
     - ["into", 26]
     - ["good,", 27]
-    - ["that", 28]
+    - ["because", [28, because]]
     - ["all", 29]
     - ["his", 32]
     - ["days", [30, absorbed], 31]
@@ -842,7 +842,7 @@
     - ["out", {cont: 29}]
     - ["out of", 31]
     - ["the war,", 32, [33, war, "πόλεμος"]]
-    - ["that", 34]
+    - ["because", [34, because]]
     - ["I ailed.", [35, ail, "πονέω"]]
 
 - verse: 34

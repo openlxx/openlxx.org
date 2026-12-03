@@ -10,48 +10,15 @@
   sense: trapdoor
   why: "καταράκτην beside ἀπόκλεισμα, the place of confinement, not the Leviticus bird (the shared form row says cormorant)."
 # Jeremiah 14-17
-- word: "jer.14.4#7"
-  sense: because
-  why: "ὅτι gives the reason the works failed: no rain."
-- word: "jer.14.5#8"
-  sense: because
-  why: "ὅτι gives the reason, as 14:4."
-- word: "jer.14.6#12"
-  sense: because
-  why: "ὅτι gives the reason, as 14:4."
-- word: "jer.14.7#11"
-  sense: because
-  why: "ὅτι gives the reason for the plea."
 - word: "jer.14.7#12"
   after: "[are]"
   why: "πολλαὶ αἱ ἁμαρτίαι ἡμῶν: verbless, \"many our sins\" does not read."
-- word: "jer.14.7#18"
-  sense: because
-  why: "ὅτι gives the reason: we sinned against you."
 - word: "jer.14.8#12"
   sense: as-it-were
   why: "ὡσεὶ πάροικος: a comparison, not \"about\" (approximately)."
-- word: "jer.14.12#1"
-  sense: because
-  why: "ὅτι gives the reason not to pray (14:11)."
-- word: "jer.14.12#19"
-  sense: because
-  why: "ὅτι gives the reason God will not accept them."
-- word: "jer.14.13#21"
-  sense: because
-  why: "ὅτι in the prophets' words gives the reason: I will give peace."
-- word: "jer.14.14#26"
-  sense: because
-  why: "ὅτι gives the reason God did not send them."
 - word: "jer.14.17#13"
   tag: "N-GSF"
   why: "δάκρυα ἡμέρας καὶ νυκτός: genitive of time beside νυκτός, \"of day\", not the accusative plural \"days\"."
-- word: "jer.14.17#19"
-  sense: because
-  why: "ὅτι gives the reason for the tears."
-- word: "jer.14.18#20"
-  sense: because
-  why: "ὅτι gives the reason (priest and prophet went away)."
 - word: "jer.14.19#27"
   subject: ""
   before: "[there]"
@@ -77,36 +44,21 @@
 - word: "jer.15.12#9"
   before: "[is]"
   why: "καὶ περιβόλαιον χαλκοῦν ἡ ἰσχύς σου: verbless, does not read without it."
-- word: "jer.15.14#14"
-  sense: because
-  why: "ὅτι gives the reason (fire kindled out of my fury)."
 - word: "jer.15.15#18"
   tag: "V-2AAI-1S"
   why: "γνῶθι ὡς ἔλαβον περὶ σοῦ ὀνειδισμόν: Jeremiah speaks of himself (μου, με before), first singular."
-- word: "jer.15.16#21"
-  sense: because
-  why: "ὅτι gives the reason for the joy: your name is called upon me."
 - word: "jer.15.17#13"
   sense: by
   why: "κατὰ μόνας: \"by [myself] alone\", as Gen 32:16."
 - word: "jer.15.17#14"
   before: "[myself]"
   why: "κατὰ μόνας does not read as \"by alone\"; the speaker is first person (ἐκαθήμην)."
-- word: "jer.15.17#16"
-  sense: because
-  why: "ὅτι gives the reason he sat alone."
 - word: "jer.15.18#11"
   before: "[is]"
   why: "ἡ πληγή μου στερεά: verbless, \"My plague solid\" does not read."
-- word: "jer.16.3#1"
-  sense: because
-  why: "ὅτι gives the reason for 16:1-2."
 - word: "jer.16.4#16"
   subject: "they"
   why: "εἰς παράδειγμα ... ἔσονται: the rule gave the verb no pronoun after the fronted phrase (\"into model ... will be\"); they, as the verbs before."
-- word: "jer.16.5#18"
-  sense: because
-  why: "ὅτι gives the reason not to mourn."
 - word: "jer.16.7#12"
   before: "[one]"
   why: "ἐπὶ τεθνηκότι: substantive participle with no article; \"upon having died\" does not read."
@@ -126,9 +78,6 @@
   lemma: "οὗ"
   tag: "ADV"
   why: "πασῶν τῶν χωρῶν οὗ ἐξώσθησαν ἐκεῖ: οὗ the adverb \"where\" with ἐκεῖ, not the relative."
-- word: "jer.16.17#1"
-  sense: because
-  why: "ὅτι gives the reason for 16:16."
 - word: "jer.16.17#5"
   before: "[are]"
   why: "οἱ ὀφθαλμοί μου ἐπὶ πάσας τὰς ὁδοὺς αὐτῶν: verbless, does not read."
@@ -156,12 +105,6 @@
 - word: "jer.17.12#3"
   after: "[is]"
   why: "Θρόνος δόξης ὑψωμένος ἁγίασμα ἡμῶν: verbless, does not read without it."
-- word: "jer.17.13#14"
-  sense: because
-  why: "ὅτι gives the reason for the shame."
-- word: "jer.17.14#10"
-  sense: because
-  why: "ὅτι gives the reason for the plea."
 - word: "jer.17.21#19"
   tag: "V-PNM-2P"
   why: "καὶ μὴ ἐκπορεύεσθε: a command between μὴ αἴρετε and μὴ ἐκφέρετε, not the statement \"you do not go out\"."
@@ -293,54 +236,6 @@
 - word: "jer.50.44#31"
   after: "[is]"
   why: "τίς οὗτος ποιμήν: verbless τίς question."
-- word: "jer.50.3#1"
-  sense: because
-  why: "ὅτι gives the reason for the proclamation of 50:2."
-- word: "jer.50.9#1"
-  sense: because
-  why: "ὅτι gives the reason to flee (50:8)."
-- word: "jer.50.11#1"
-  sense: because
-  why: "ὅτι gives the reason for the mother's shame (50:12)."
-- word: "jer.50.15#17"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.50.20#25"
-  sense: because
-  why: "ὅτι gives the reason the sins are not found."
-- word: "jer.50.24#13"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.50.25#12"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.50.26#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.50.27#12"
-  sense: because
-  why: "ὅτι gives the reason for the woe."
-- word: "jer.50.29#28"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.50.31#9"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.50.33#19"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.50.38#7"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.50.44#10"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.50.44#22"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.50.46#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.50.32#12"
   sense: set-up
   why: "ἀνιστῶν: sense set-up here, as the verse was reviewed when pinned."
@@ -381,15 +276,9 @@
   tag: "V-2RAM-2P"
   sense: rely
   why: "μὴ πεποίθατε: a prohibition (perfect imperative, same form), \"do not rely\", as Ps 145:3; the indicative \"you have not relied\" is a statement for a command."
-- word: "jer.7.4#8"
-  sense: because
-  why: "ὅτι gives the reason for the warning."
 - word: "jer.7.10#22"
   tag: "V-2AAI-2P"
   why: "καὶ εἴπατε after ἤλθετε καὶ ἔστητε: the aorist indicative \"you said\", not the imperative."
-- word: "jer.7.12#1"
-  sense: because
-  why: "ὅτι gives the reason (the proof from Shiloh)."
 - word: "jer.7.12#16"
   tag: "ADV"
   sense: formerly
@@ -405,15 +294,9 @@
   tag: "V-PAM-2S"
   sense: beseech
   why: "μὴ ἀξίου: the present imperative of ἀξιόω (contracted -οε), \"do not beseech\", not the adjective ἄξιος."
-- word: "jer.7.16#24"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.7.19#7"
   sense: not
   why: "οὐχὶ ἑαυτούς: \"not themselves\" in the question, not the answer \"no\"."
-- word: "jer.7.22#1"
-  sense: because
-  why: "ὅτι gives the reason for the command of 7:21."
 - word: "jer.7.22#15"
   tag: "V-2AAI-1S"
   why: "ᾗ ἀνήγαγον αὐτούς: the Lord is speaking (ἐλάλησα, ἐνετειλάμην), \"I led them up\", not \"they\"."
@@ -435,12 +318,6 @@
 - word: "jer.7.28#17"
   subject: ""
   why: "οὐδὲ ἐδέξατο: the same relative clause and subject."
-- word: "jer.7.29#12"
-  sense: because
-  why: "ὅτι gives the reason for the lament."
-- word: "jer.7.30#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.7.30#20"
   english: "has been called upon"
   why: "As 7:10: the perfect passive."
@@ -450,33 +327,18 @@
 - word: "jer.7.34#2"
   sense: dissolve
   why: "καταλύσω ... φωνήν: put an end to the voices, not lodge."
-- word: "jer.7.34#20"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.8.1#8"
   tag: "T-APN"
   why: "Swete prints τὸ ὀστᾶ, a misprint for τὰ ὀστᾶ (the plural article as in the four phrases after it)."
-- word: "jer.8.3#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.8.3#5"
   sense: than
   why: "εἵλοντο τὸν θάνατον ἢ τὴν ζωήν: chose death rather than life; \"or\" would leave the choice open."
-- word: "jer.8.9#7"
-  sense: because
-  why: "ὅτι gives the reason for their shame."
 - word: "jer.8.9#13"
   english: "what"
   why: "σοφία τίς: the interrogative agrees with wisdom, a thing, \"what wisdom\"; the gloss chosen by gender gave \"who\"."
 - word: "jer.8.13#16"
   before: "[there]"
   why: "As #9."
-- word: "jer.8.14#15"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.8.14#25"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.8.14#28"
   english: "him/it"
   why: "ἐναντίον αὐτοῦ: the nearest agreeing noun is ὕδωρ, which made \"it\"; open form (the rule cannot see the referent)."
@@ -496,22 +358,10 @@
 - word: "jer.9.2#7"
   sense: station
   why: "σταθμὸν ἔσχατον ἐν τῇ ἐρήμῳ: a lodging station in the wilderness, not a doorpost."
-- word: "jer.9.2#18"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.9.3#16"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.9.4#12"
   tag: "V-2RAM-2P"
   sense: rely
   why: "μὴ πεποίθατε: a prohibition, as 7:4."
-- word: "jer.9.4#13"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.9.7#13"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.9.10#15"
   sense: owing-to
   why: "παρὰ τὸ μὴ εἶναι: παρά + articular infinitive gives the cause, \"owing to\", not place \"beside\"."
@@ -530,33 +380,15 @@
 - word: "jer.9.12#26"
   sense: owing-to
   why: "As 9:10."
-- word: "jer.9.19#1"
-  sense: because
-  why: "ὅτι gives the reason for the summons of 9:17-18."
-- word: "jer.9.19#11"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.9.19#14"
   sense: land
   why: "ἐνκατελίπομεν τὴν γῆν: the land they left, not the earth."
-- word: "jer.9.21#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.9.24#25"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.9.24#27"
   after: "[is]"
   why: "ἐν τούτοις τὸ θέλημά μου: verbless; does not read without the linking verb."
-- word: "jer.9.26#30"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.9.26#39"
   after: "[are]"
   why: "πᾶς οἶκος Ἰσραὴλ ἀπερίτμητοι: verbless, the adjective plural; does not read without the linking verb."
-- word: "jer.9.10#13"
-  sense: because
-  why: "ὅτι gives the reason for the lament."
 - verse: "jer.7.11"
   why: "μὴ σπήλαιον λῃστῶν ὁ οἶκός μου ...; is a verbless μή question with the subject ὁ οἶκός μου; the rules took the relative clause's ἐπικέκληται as its verb (\"Has he/she/it called upon cave of robbers my house\", false). [Is] supplied for the verbless question; ἐπικέκληται the perfect passive, as 7:10. Rule-18 candidate: Matt 21:13 / Mark 11:17 / Luke 19:46 quote ὁ οἶκός μου ... σπήλαιον λῃστῶν in the same Greek words."
   literal:
@@ -679,24 +511,12 @@
 - word: "jer.1.2#21"
   english: "his/its"
   why: "ἐν τῇ βασιλείᾳ αὐτοῦ: the nearest noun is ἔτους, not the referent (Josiah's reign); the open form."
-- word: "jer.1.6#11"
-  sense: because
-  why: "ὅτι gives the reason: I do not know how to speak, because I am younger."
-- word: "jer.1.7#12"
-  sense: because
-  why: "ὅτι gives the reason for the command."
 - word: "jer.1.7#15"
   english: "whom"
   why: "πάντας οὓς: masculine plural, persons to whom he is sent; the relative is \"whom\" for persons (rule 16a)."
-- word: "jer.1.8#6"
-  sense: because
-  why: "ὅτι gives the reason not to fear."
 - word: "jer.1.10#8"
   tag: "N-APF"
   why: "ἐπὶ ἔθνη καὶ βασιλείας: accusative plural joined to ἔθνη, \"kingdoms\", not the genitive singular."
-- word: "jer.1.17#25"
-  sense: because
-  why: "ὅτι gives the reason not to fear (as 1:8)."
 - word: "jer.1.18#7"
   english: "day"
   why: "ἐν τῇ σήμερον ἡμέρᾳ: the dative helper \"on\" doubles ἐν (as gen.19.37 ἕως τῆς σήμερον ἡμέρας)."
@@ -709,18 +529,12 @@
 - word: "jer.2.11#3"
   tag: "N-NPN"
   why: "εἰ ἀλλάξονται ἔθνη θεοὺς αὐτῶν: the nations are the subject, their gods the object; read as object it made a wrong actor."
-- word: "jer.2.13#1"
-  sense: because
-  why: "ὅτι gives the reason (the people's two evils)."
 - word: "jer.2.13#4"
   tag: "A-APN"
   why: "δύο καὶ πονηρὰ ἐποίησεν: neuter plural object, \"two and evil [things]\", not a feminine nominative."
 - word: "jer.2.14#12"
   subject: "he/she/it"
   why: "διὰ τί εἰς προνομὴν ἐγένετο: personal, Israel's becoming booty; the impersonal \"it\" of γίνομαι does not fit."
-- word: "jer.2.20#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.2.20#10"
   sense: bond
   why: "διέσπασας τοὺς δεσμούς σου: the bonds of the yoke, not bundles."
@@ -728,15 +542,9 @@
   lemma: "πόα"
   tag: "N-ASF"
   why: "πληθύνῃς σεαυτῇ ποίαν: ποία, the Attic form of πόα, herbage (for washing, beside νίτρον), not the interrogative ποῖος."
-- word: "jer.2.25#18"
-  sense: because
-  why: "ὅτι gives the reason for her answer."
 - word: "jer.2.27#10"
   english: "to the"
   why: "τῷ λίθῳ after εἶπαν: the one spoken to, \"to the stone\", not the instrument (λίθος dative \"with\")."
-- word: "jer.2.28#19"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.2.28#28"
   english: "Ioudas"
   why: "Ἰούδα: vocative address, not a genitive of θεοί σου."
@@ -755,15 +563,9 @@
 - word: "jer.2.34#17"
   sense: every
   why: "ἀλλ’ ἐπὶ πάσῃ δρυί: after ἀλλά, outside the negated clause, \"every oak\", not \"any\"."
-- word: "jer.2.36#17"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.2.36#18"
   sense: also
   why: "ὅτι καὶ ἐντεῦθεν ἐξελεύσῃ: adverbial καί, \"also from here\"."
-- word: "jer.2.36#29"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.3.1#8"
   subject: "he/she/it"
   why: "καὶ ἀπέλθῃ ἀπ’ αὐτοῦ: the woman goes away from the man; with no pronoun it read as the man going away from himself."
@@ -776,34 +578,16 @@
 - word: "jer.3.2#17"
   sense: as-it-were
   why: "ὡσεὶ κορώνη ἐρημουμένη: a comparison, not \"about\" with a number."
-- word: "jer.3.12#28"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.3.22#14"
-  sense: because
-  why: "ὅτι gives the reason."
 # Jeremiah 10-13
 - word: "jer.10.1#5"
   english: "which"
   why: "ὃν agrees with λόγον, the word spoken; the rule took the nearer Κυρίου (a person) and gave \"whom\" (as 50:1)."
-- word: "jer.10.2#19"
-  sense: because
-  why: "ὅτι gives the reason not to fear the signs."
-- word: "jer.10.3#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.10.3#6"
   before: "[are]"
   why: "τὰ νόμιμα τῶν ἐθνῶν μάταια: verbless; \"the lawful of the nations vain\" does not read."
 - word: "jer.10.9#5"
   subject: ""
   why: "ἀργύριον προσβλητὸν ... ἥξει: the silver is the stated subject; \"he/she/it\" doubled it (rule fault ursinia-vff.69 (2))."
-- word: "jer.10.5b#3"
-  sense: because
-  why: "ὅτι gives the reason they are carried."
-- word: "jer.10.5b#9"
-  sense: because
-  why: "ὅτι gives the reason not to fear."
 - word: "jer.10.5b#16"
   subject: ""
   why: "ἀγαθὸν οὐκ ἔστιν ἐν αὐτοῖς: ἀγαθόν is the subject; \"good he/she/it is not\" doubled it."
@@ -813,27 +597,15 @@
 - word: "jer.10.13#22"
   english: "his/its"
   why: "ἐκ θησαυρῶν αὐτοῦ: the Lord's treasures (10:12); the rule took the nearer φῶς. Open form."
-- word: "jer.10.14#13"
-  sense: because
-  why: "ὅτι gives the reason for the shame."
-- word: "jer.10.16#7"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.10.16#12"
   after: "[is]"
   why: "ὁ πλάσας τὰ πάντα αὐτὸς κληρονομία αὐτοῦ: verbless; \"he his inheritance\" does not read."
-- word: "jer.10.18#1"
-  sense: because
-  why: "ὅτι gives the reason (the coming affliction)."
 - word: "jer.10.19#5"
   after: "[is]"
   why: "ἀλγηρὰ ἡ πληγή σου: verbless; \"aching your plague\" does not read."
 - word: "jer.10.19#12"
   after: "[is]"
   why: "Ὄντως τοῦτο τὸ τραῦμά σου: verbless; \"Really this your wound\" does not read."
-- word: "jer.10.21#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.10.22#12"
   tag: "V-AAN"
   why: "τοῦ τάξαι τὰς πόλεις: the aorist infinitive of purpose, not the middle imperative (\"of the appoint\")."
@@ -843,9 +615,6 @@
 - word: "jer.10.23#6"
   after: "[is]"
   why: "οὐχὶ τοῦ ἀνθρώπου ἡ ὁδὸς αὐτοῦ: verbless; does not read without the linking verb."
-- word: "jer.10.25#20"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.10.25#25"
   english: "utterly consumed"
   why: "ἐξανήλωσαν: the generator doubled the trailing word of the base \"utterly consume\" (\"utterly consumed consume\"), rule fault as Num 14:35, 17:12, 32:13."
@@ -859,9 +628,6 @@
 - word: "jer.11.12#2"
   subject: ""
   why: "πορεύσονται πόλεις Ἰούδα καὶ οἱ κατοικοῦντες: the stated subject; \"they will go cities\" read the cities as the object (the subject did not move: rule fault ursinia-vff.63 (1))."
-- word: "jer.11.13#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.11.13#10"
   english: "Ioudas"
   why: "Ἰούδα: vocative address, not a genitive of θεοί σου (as 2:28)."
@@ -876,18 +642,12 @@
   tag: "V-PAM-2S"
   sense: beseech
   why: "μὴ ἀξίου: the present imperative of ἀξιόω, \"do not beseech\", not the adjective ἄξιος (as 7:16)."
-- word: "jer.11.14#18"
-  sense: because
-  why: "ὅτι gives the reason not to pray."
 - word: "jer.11.15#19"
   tag: "N-APF"
   why: "τὰς κακίας σου: the accusative plural with its article, \"your wickednesses\", not the genitive singular."
 - word: "jer.11.16#19"
   after: "[is]"
   why: "μεγάλη ἡ θλίψις ἐπὶ σέ: verbless; \"great the affliction upon you\" does not read."
-- word: "jer.11.17#18"
-  sense: because
-  why: "ὅτι gives the reason for the evil spoken."
 - word: "jer.11.19#24"
   english: "his/its"
   why: "τὸν ἄρτον αὐτοῦ: the speaker's (Jeremiah's) bread; the rule took the nearer ξύλον. Open form."
@@ -897,9 +657,6 @@
 - word: "jer.11.20#15"
   sense: because
   why: "ὅτι gives the reason."
-- word: "jer.11.23#6"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.12.1#13"
   sense: why
   after: "[is it]"
@@ -907,9 +664,6 @@
 - word: "jer.12.4#23"
   sense: because
   why: "ὅτι gives the reason."
-- word: "jer.12.6#1"
-  sense: because
-  why: "ὅτι gives the reason for the warning."
 - word: "jer.12.6#28"
   sense: because
   why: "ὅτι gives the reason not to believe them (their fair words are the danger)."
@@ -920,39 +674,18 @@
   sense: question
   after: "[is]"
   why: "μὴ σπήλαιον ὑαίνης ἡ κληρονομία μου ἐμοί;: a verbless μή question expecting no; \"Not cave of hyena my inheritance\" asserted a negation (rule fault ursinia-vff.63)."
-- word: "jer.12.11#12"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.12.12#9"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.12.14#1"
-  sense: because
-  why: "Ὅτι τάδε λέγει Κύριος: the reason, as 10:18."
 - word: "jer.12.17#6"
   sense: remove
   why: "ἐξαρῶ τὸ ἔθνος ἐκεῖνο: remove the nation, beside ἀπωλείᾳ, not \"uplift\"."
 - word: "jer.12.17#10"
   sense: removing
   why: "ἐξάρσει beside ἐξαρῶ remove, not the setting out of a camp."
-- word: "jer.13.11#1"
-  sense: because
-  why: "ὅτι gives the reason (explains the sign)."
 - word: "jer.13.12#17"
   sense: question
   why: "Μὴ γνόντες οὐ γνωσόμεθα ...;: μή opens the question (expecting no to \"not know\"); \"Not having known we will not know\" doubled the negation (rule fault ursinia-vff.63)."
-- word: "jer.13.15#7"
-  sense: because
-  why: "ὅτι gives the reason to hear."
 - word: "jer.13.16#24"
   after: "[is]"
   why: "καὶ ἐκεῖ σκιὰ θανάτου: verbless; \"and there shadow of death\" does not read."
-- word: "jer.13.17#19"
-  sense: because
-  why: "ὅτι gives the reason for weeping."
-- word: "jer.13.18#10"
-  sense: because
-  why: "ὅτι gives the reason to be humbled."
 - word: "jer.13.22#12"
   tag: "D-NPN"
   why: "ἀπήντησέν μοι ταῦτα: ταῦτα is the subject of ἀπήντησεν (neuter plural, singular verb); read as object it gave \"did he/she/it meet me these\"."
@@ -966,9 +699,6 @@
 - word: "jer.13.25#1"
   after: "[is]"
   why: "οὗτος ὁ κλῆρός σου: verbless; \"This your lot\" does not read."
-- word: "jer.13.27#28"
-  sense: because
-  why: "ὅτι gives the reason for the woe."
 # Jeremiah 4-6
 - word: "jer.4.2#16"
   tag: "N-NPN"
@@ -1055,36 +785,21 @@
   sense: sackcloth
   why: "περίζωσαι σάκκον: mourning sackcloth, not bag."
 # Jeremiah 42-44
-- word: "jer.42.2#27"
-  sense: because
-  why: "ὅτι κατελείφθημεν ὀλίγοι: the reason for the prayer; \"pray ... that we were left few\" read as its content."
 - word: "jer.42.6#13"
   english: "whom"
   why: "οὗ ... πρὸς αὐτόν: the antecedent is Κυρίου τοῦ θεοῦ (masculine), not φωνήν; a person, \"whom\" (rule 16a)."
-- word: "jer.42.6#24"
-  sense: because
-  why: "ὅτι ἀκουσόμεθα: the reason it will be better for them."
 - word: "jer.42.8#2"
   subject: "he/she/it"
   why: "ἐκάλεσεν Ἰωανὰν καὶ τοὺς ἡγεμόνας: Johanan is joined to the accusatives, the object; \"Johanan called\" made him the caller (wrong actor)."
-- word: "jer.42.10#21"
-  sense: because
-  why: "ὅτι ἀναπέπαυμαι: the reason for the promise."
 - word: "jer.42.11#7"
   english: "whom"
   why: "οὗ ... ἀπὸ προσώπου αὐτοῦ: the antecedent is βασιλέως, a person (rule 16a), not Βαβυλῶνος."
-- word: "jer.42.11#17"
-  sense: because
-  why: "ὅτι μεθ’ ὑμῶν ἐγώ: the reason not to fear."
 - word: "jer.42.11#20"
   after: "[am]"
   why: "μεθ’ ὑμῶν ἐγώ ἐξαιρεῖσθαι: verbless; \"with you I to take you out\" does not read."
 - word: "jer.42.16#11"
   subject: ""
   why: "ἡ ῥομφαία ... εὑρήσει: the sword, stated before its relative clause, is the subject; a pronoun beside it doubled the subject."
-- word: "jer.42.18#1"
-  sense: because
-  why: "ὅτι οὕτως εἶπεν Κύριος: the reason; \"That so the Lord said\" is a fragment."
 - word: "jer.42.22#12"
   lemma: "οὗ"
   tag: "ADV"
@@ -1092,9 +807,6 @@
 - word: "jer.43.5#19"
   sense: land
   why: "κατοικεῖν ἐν τῇ γῇ: the land of Judah they returned to, not the earth."
-- word: "jer.43.7#5"
-  sense: because
-  why: "ὅτι οὐκ ἤκουσαν: the reason they went into Egypt."
 - word: "jer.43.11#7"
   english: "whom"
   why: "οὓς εἰς θάνατον: a masculine relative with no antecedent, persons; \"which\" after γῆν Αἰγύπτου read as the land."
@@ -1319,18 +1031,12 @@
   subject: ""
   why: "ὅπως μὴ ἀναφθῇ ὡς πῦρ ἡ ὀργή μου: the wrath is the stated subject after a ὡς phrase (ursinia-vff.70 (5)); no doubled pronoun."
 # Jeremiah 51-52
-- word: "jer.51.5#13"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.51.5#21"
   after: "[ones]"
   why: "ἀπὸ τῶν ἁγίων Ἰσραήλ: the adjective has no noun; \"the holy Israel\" made it an adjective of Israel."
 - word: "jer.51.5#22"
   english: "of Israel"
   why: "Ἰσραήλ is the genitive of τῶν ἁγίων, \"the holy [ones] of Israel\"."
-- word: "jer.51.6#18"
-  sense: because
-  why: "ὅτι gives the reason for fleeing."
 - word: "jer.51.7#3"
   after: "[is]"
   why: "ποτήριον χρυσοῦν Βαβυλὼν ἐν χειρὶ Κυρίου: verbless; does not read without the linking verb."
@@ -1340,33 +1046,15 @@
 - word: "jer.51.7#16"
   tag: "N-NPN"
   why: "ἔθνη is the subject of ἐπίοσαν, nominative."
-- word: "jer.51.9#16"
-  sense: because
-  why: "ὅτι gives the reason for leaving her."
 - word: "jer.51.9#23"
   sense: uplift
   why: "ἐξῆρεν ἕως τῶν ἄστρων: the judgment rose up to the stars, not \"set out\" on a journey (the ἐξῆρεν form row's sense)."
-- word: "jer.51.11#13"
-  sense: because
-  why: "ὅτι gives the reason for the commands."
 - word: "jer.51.11#17"
   after: "[is]"
   why: "ἡ ὀργὴ αὐτοῦ: verbless clause; does not read without the linking verb. On ὀργή, not αὐτοῦ: the possessive moves before its noun and carried the \"[is]\" with it (\"his [is] wrath\"). Coordinator, from the Jer 51-52 agent's note."
-- word: "jer.51.11#22"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.51.12#12"
-  sense: because
-  why: "ὅτι gives the reason for the commands."
 - word: "jer.51.12#13"
   sense: take-in-hand
   why: "ἐνεχείρησεν with no object: has set his hand to it, not \"entrusted\"."
-- word: "jer.51.14#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.51.17#13"
-  sense: because
-  why: "ὅτι gives the reason for the shame."
 - word: "jer.51.18#2"
   english: "they are"
   why: "μάταιά ἐστιν, ἔργα μεμωκημένα: neuter plural predicate with the Greek singular verb; English plural (README: neuter plural subject). (english ...) rather than (subject \"they\"), which kept \"is\" (\"Vain they is\")."
@@ -1376,24 +1064,15 @@
 - word: "jer.51.19#3"
   after: "[is]"
   why: "οὐ τοιαύτη μερὶς τῷ Ἰακώβ: verbless; does not read without the linking verb."
-- word: "jer.51.19#6"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.51.19#15"
   after: "[is]"
   why: "Κύριος ὄνομα αὐτῷ: verbless; does not read without the linking verb."
 - word: "jer.51.24#12"
   tag: "N-APF"
   why: "πάσας τὰς κακίας αὐτῶν: accusative plural with its article, \"all their wickednesses\"."
-- word: "jer.51.26#14"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.51.27#9"
   english: "with trumpet"
   why: "σάλπιγγι: dative of means, blow with a trumpet; \"to trumpet\" made it the recipient (ursinia-vff.70 (3))."
-- word: "jer.51.38#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.51.38#5"
   subject: "they"
   why: "ὡς λέοντες ἐξηγέρθησαν: λέοντες is inside the ὡς comparison, not the subject; without the pronoun the lions awoke."
@@ -1403,24 +1082,9 @@
 - word: "jer.51.51#15"
   after: "[things]"
   why: "τὰ ἅγια ἡμῶν: the adjective has no noun; \"our holy\" does not read."
-- word: "jer.51.53#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.51.53#9"
-  sense: because
-  why: "ὅτι, the second reason."
 - word: "jer.51.53#11"
   subject: "he/she/it"
   why: "ὀχυρώσῃ τὰ τείχη: Babylon secures the walls; the walls read as the subject (wrong actor)."
-- word: "jer.51.55#1"
-  sense: because
-  why: "ὅτι gives the reason for the outcry."
-- word: "jer.51.56#1"
-  sense: because
-  why: "ὅτι gives the reason."
-- word: "jer.51.56#14"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.51.57#5"
   english: "with drunkenness"
   why: "μέθῃ: dative of means; \"to drunkenness\" made it the recipient (ursinia-vff.70 (3))."
@@ -1436,9 +1100,6 @@
 - word: "jer.51.60#8"
   subject: ""
   why: "ἃ ἥξει: the relative is the subject; no pronoun."
-- word: "jer.51.62#25"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.51.63#19"
   sense: midst
   why: "εἰς μέσον τοῦ Εὐφράτου: into the midst of the river, not \"between\"."
@@ -2816,25 +2477,13 @@
     - ["utterly consuming", [31, infinitive], [32, utterly-consume, "ἐξαναλίσκω"]]
     - ["them.", 33]
 # Jeremiah 38-41
-- word: "jer.38.3#1"
-  sense: because
-  why: "ὅτι gives the reason for the preceding word, \"Because so [the] Lord said\"."
 - word: "jer.38.3#16"
   sense: seize
   subject: "he/she/it"
   why: "συλλήμψεται αὐτήν: the king of Babylon will seize the city (as συλλημφθήσῃ 38:23 \"be seized\"); the καί-joined verb after the city's passive read as the city taking itself in."
-- word: "jer.38.4#10"
-  sense: because
-  why: "ὅτι gives the reason he should be put away."
-- word: "jer.38.5#10"
-  sense: because
-  why: "ὅτι gives the reason: the king was not able against them."
 - word: "jer.38.6#34"
   subject: "he/she/it"
   why: "καὶ ἦν ἐν τῷ βορβόρῳ: Jeremiah was in the mud; with no pronoun it read as the water or the mud being in the mud."
-- word: "jer.38.9#13"
-  sense: because
-  why: "ὅτι gives the reason (no bread left)."
 - word: "jer.38.13#4"
   english: "with the"
   why: "τοῖς σχοινίοις: dative of means, they dragged him with the ropes; \"to the lines\" made it the direction."
@@ -2859,15 +2508,9 @@
 - word: "jer.38.22#29"
   sense: dissolve
   why: "καταλύσουσιν: sense dissolve here, as the verse was reviewed when pinned."
-- word: "jer.38.23#18"
-  sense: because
-  why: "ὅτι gives the reason he will not be saved."
 - word: "jer.38.25#30"
   sense: slay
   why: "οὐ μὴ ἀνέλωμέν σε: \"we will not slay you\"; take-away split around the pronoun (\"take at all you away\") and failed the gloss check."
-- word: "jer.38.27#26"
-  sense: because
-  why: "ὅτι: ὅτι gives the reason here, as the verse was reviewed when pinned."
 - word: "jer.39.3#6"
   english: "of king"
   why: "οἱ ἡγούμενοι βασιλέως Βαβυλῶνος: the king's leaders, a possessive genitive; ἡγέομαι's empty genitive helper made the king the object (\"governing king\")."
@@ -2880,15 +2523,9 @@
 - word: "jer.39.17#17"
   english: "whom"
   why: "ὧν refers to τῶν ἀνθρώπων, persons."
-- word: "jer.39.18#1"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.39.18#3"
   tag: "V-FAI-1S"
   why: "σώζων σώσω: future indicative, \"I will save\"."
-- word: "jer.39.18#18"
-  sense: because
-  why: "ὅτι ἐπεποίθεις: the reason he is saved."
 - verse: "jer.40.1"
   why: "μετὰ τὸ ἀποστεῖλαι αὐτὸν Ναβουζαρδάν: Nebuzaradan sent Jeremiah away; the rules made the pronoun the gerund's subject (\"after his sending Nebuzaradan\": wrong actor). ἐν τῷ λαβεῖν αὐτόν: Nebuzaradan's taking him in manacles, the pronoun the object (inf-subject-by-rule). Rule fault: a transitive articular infinitive with a pronoun and a name after it takes the pronoun as subject."
   literal:
@@ -2934,9 +2571,6 @@
     - ["upon", 17]
     - ["this", 20]
     - ["place,", [18, absorbed], 19]
-- word: "jer.40.3#4"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.40.4#13"
   before: "[it is]"
   why: "εἰ καλὸν ἐναντίον σου ἐλθεῖν: verbless; \"if good in front of you to come\" does not read."
@@ -2989,18 +2623,12 @@
   tag: "N-DSF"
   english: "with knowledge"
   why: "Εἰ γνώσει γινώσκεις: the cognate dative noun, \"with knowledge you know\", not a future verb; a dative of manner, not \"to knowledge\"."
-- word: "jer.40.16#11"
-  sense: because
-  why: "ὅτι gives the reason."
 - word: "jer.40.16#15"
   sense: regarding
   why: "ψευδῆ σὺ λέγεις ὑπὲρ Ἰσμαήλ: false things about Ishmael, not \"beyond\"."
 - word: "jer.41.7#7"
   sense: midst
   why: "εἰς τὸ μέσον τῆς πόλεως: into the midst of the city."
-- word: "jer.41.8#13"
-  sense: because
-  why: "ὅτι gives the reason to spare them."
 - word: "jer.41.9#10"
   english: "whom"
   why: "πάντας οὓς ἐπάταξεν: persons he struck."
@@ -3059,12 +2687,6 @@
     - ["he/she/it turned back", 36]
     - ["from", 37]
     - ["Gabaon,", [38, name, "Γαβαών"]]
-- word: "jer.41.18#5"
-  sense: because
-  why: "ὅτι ἐφοβήθησαν: the reason they went."
-- word: "jer.41.18#10"
-  sense: because
-  why: "ὅτι ἐπάταξεν Ἰσμαήλ: the reason for their fear."
 # Jeremiah 35-37
 - word: "jer.35.2#14"
   lemma: "αὐλή"
@@ -3076,12 +2698,6 @@
 - word: "jer.35.4#2"
   tag: "V-2AAI-1S"
   why: "εἰσήγαγον: \"I brought them in\", Jeremiah narrating, as ἐξήγαγον in 35:3."
-- word: "jer.35.6#7"
-  sense: because
-  why: "ὅτι gives the reason for the refusal: Jonadab commanded them."
-- word: "jer.35.7#16"
-  sense: because
-  why: "ὅτι gives the reason: because in tents you will dwell."
 - word: "jer.35.9#6"
   tag: "N-APF"
   why: "οἰκοδομεῖν οἰκίας: the object, \"houses\", not a genitive singular."
@@ -3106,9 +2722,6 @@
 - word: "jer.36.4#9"
   subject: "he/she/it"
   why: "καὶ ἔγραψεν: Baruch wrote at Jeremiah's dictation; with no pronoun it read as Jeremiah writing (kai-joined after another person)."
-- word: "jer.36.7#16"
-  sense: because
-  why: "ὅτι gives the reason the people should turn back."
 - word: "jer.36.10#17"
   sense: shaphan
   why: "Γαμαρείου υἱοῦ Σαφάν τοῦ γραμματέως: Shaphan the scribe (as 4 Kgdms 22-25), not the town Zaphon."
@@ -3148,12 +2761,6 @@
 - word: "jer.37.4#7"
   sense: midst
   why: "διῆλθεν διὰ μέσου τῆς πόλεως: \"through midst of the city\"; the default sense gave \"through between\"."
-- word: "jer.37.9#1"
-  sense: because
-  why: "ὅτι gives the reason (\"for\"), introducing the oracle."
-- word: "jer.37.9#17"
-  sense: because
-  why: "ὅτι οὐ μὴ ἀπέλθωσιν: the reason they should not think so."
 - word: "jer.37.10#13"
   sense: certain
   why: "καταλειφθῶσίν τινες: plural, \"certain\" (some); \"one\" gave the wrong number."
@@ -3166,9 +2773,6 @@
 - word: "jer.37.14#15"
   sense: seize
   why: "As 37:13: seized."
-- word: "jer.37.15#19"
-  sense: because
-  why: "ὅτι ταύτην ἐποίησαν εἰς οἰκίαν φυλακῆς: the reason, because they had made it the prison."
 - verse: "jer.35.8"
   why: "πρὸς τὸ μὴ πιεῖν οἶνον πάσας τὰς ἡμέρας ἡμῶν: οἶνον is the infinitive's object; the accusative of time after it made the rule take οἶνον as the gerund's subject, \"to wine's not drinking\" (a false actor). Written as 35:14 renders the same phrase."
   literal:

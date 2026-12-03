@@ -243,7 +243,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["so", 2]
     - ["[the]"]
     - ["lord", 7]
@@ -432,7 +432,7 @@
 - verse: 17
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["so", 2]
     - ["[the]"]
     - ["lord", 7]
@@ -801,7 +801,7 @@
 - verse: 32
   status: draft
   literal:
-    - ["That", 1]
+    - ["Because", [1, because]]
     - ["coming to be", 2]
     - ["the utterance", 4, 5]
     - ["will be", 3]
