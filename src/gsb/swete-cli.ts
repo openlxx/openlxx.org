@@ -28,6 +28,7 @@ import {
   existsSync,
   mkdirSync,
   readdirSync,
+  readFileSync,
   renameSync,
   statSync,
   unlinkSync,
@@ -122,11 +123,14 @@ Coordinator:
 Standing audit (one done leaf in twenty; the gsb-transcribe skill, "Standing audit"):
   audit blind BOOK LEAF         a packet (strips and a README, outside the repo) for
                                 a blind reader
-  audit compare BOOK LEAF DIR   seal the reader's reading.txt and list where it
-                                differs from the page file
+  audit compare BOOK LEAF DIR [SHA256]
+                                seal the reader's reading.txt and list where it
+                                differs from the page file; SHA256 the hash the
+                                reader reported (refused if the file differs)
   audit seed BOOK LEAF [N]      a packet with a copy of the page with N (15) known
                                 errors for a checker; the key is kept apart
-  audit score BOOK LEAF DIR     seal the checker's found.txt and score it: the
+  audit score BOOK LEAF DIR [SHA256]
+                                seal the checker's found.txt and score it: the
                                 detection rate, the seeded errors missed
   audit lint BOOK [LEAF]        decision rows whose basis does not name the change
                                 they record (both OCRs agree, the chosen marks differ)
@@ -961,6 +965,9 @@ to reading.txt in this folder.
 - Where the print is unclear, write your best reading.
 - Read only these images. Do not open any other file or look the text up
   anywhere: this reading must be independent.
+
+When reading.txt is written, run \`shasum -a 256 reading.txt\` in this folder
+and end your reply with the line it prints.
 `;
 
 const SEED_README = `check.txt is a transcription of the page in the images strip-01.png,
@@ -973,6 +980,9 @@ LINE WORD
 LINE is the line number in check.txt (counting from 1) and WORD the word
 exactly as check.txt has it. Ignore the {...} and ¶ marks (verse and paragraph
 marks). Read only these images and check.txt; do not look the text up anywhere.
+
+When found.txt is written, run \`shasum -a 256 found.txt\` in this folder and
+end your reply with the line it prints.
 `;
 
 /** A new packet folder for BOOK LEAF with the leaf's strips: [id, dir]. */
@@ -985,11 +995,20 @@ function newPacket(info: Info, leaf: number, readme: string): [string, string] {
   return [id, dir];
 }
 
-/** Seal FILE in DIR the first time (its SHA-256 in FILE.sha256, both read-only); die if it changed since. */
-function seal(dir: string, file: string): string {
+/**
+ * Seal FILE in DIR the first time (its SHA-256 in FILE.sha256, both
+ * read-only); die if it changed since, or if it is not what the reader
+ * reported (REPORTED, its SHA-256), so nobody changed it in between.
+ */
+function seal(dir: string, file: string, reported: string | undefined): string {
   const path = `${dir}/${file}`;
   if (!existsSync(path)) die(`${path} does not exist yet: the reader writes it first`);
-  const hash = createHash("sha256").update(readText(path)).digest("hex");
+  const hash = createHash("sha256").update(readFileSync(path)).digest("hex");
+  if (reported !== undefined && reported.toLowerCase() !== hash) {
+    die(
+      `${path} has sha256 ${hash}, not the ${reported} the reader reported: it changed after the reader wrote it; the audit is void, start a new packet`
+    );
+  }
   const sealPath = `${path}.sha256`;
   if (existsSync(sealPath)) {
     const was = readText(sealPath).split(/\s/)[0];
@@ -1016,17 +1035,24 @@ function cmdAuditBlind(book: string, leafS: string): void {
   say(`Then: ${SWETE} audit compare ${book} ${leaf} ${dir}`);
 }
 
-function cmdAuditCompare(book: string, leafS: string, dir: string): void {
+/** What to say when the reader's own hash was not given. */
+const unproven = (file: string, cmd: string) =>
+  `NOTE no hash given: nothing shows ${file} is what the reader wrote. Run ${SWETE} audit ${cmd} again with the sha256 line the reader ended its reply with.`;
+
+function cmdAuditCompare(book: string, leafS: string, dir: string, reported?: string): void {
   const info = bookInfo(book);
   const leaf = leafNumber(leafS);
-  const hash = seal(dir, "reading.txt");
+  const hash = seal(dir, "reading.txt", reported);
   const page = loadPage(info, leaf);
   const reading = parsePage(readText(`${dir}/reading.txt`));
   const diffs = compareReadings(page, reading);
   const words = pageTokens(page).length;
   const made = statSync(`${dir}/README.txt`).mtime;
   const read = statSync(`${dir}/reading.txt`).mtime;
-  say(`reading.txt sha256 ${hash} (sealed, read-only)`);
+  say(
+    `reading.txt sha256 ${hash} (sealed, read-only${reported ? "; the hash the reader reported" : ""})`
+  );
+  if (!reported) say(unproven("reading.txt", `compare ${book} ${leaf} ${dir} SHA256`));
   say(
     `packet made ${made.toISOString()}, reading written ${read.toISOString()} (${minutes(made, read)} min later)`
   );
@@ -1062,19 +1088,22 @@ function cmdAuditSeed(book: string, leafS: string, countS: string | undefined): 
   say(`Then: ${SWETE} audit score ${book} ${leaf} ${dir}`);
 }
 
-function cmdAuditScore(book: string, leafS: string, dir: string): void {
+function cmdAuditScore(book: string, leafS: string, dir: string, reported?: string): void {
   bookInfo(book);
   leafNumber(leafS);
   const id = dir.replace(/\/+$/, "").split("/").pop() ?? "";
   if (!existsSync(keyPath(id))) die(`no key ${keyPath(id)}: is ${dir} a packet from audit seed?`);
-  const hash = seal(dir, "found.txt");
+  const hash = seal(dir, "found.txt", reported);
   const key = tsvRows(keyPath(id)).map(([n, s, o]): Seed => [Number(n), s, o]);
   const found = readText(`${dir}/found.txt`)
     .split("\n")
     .map((l) => /^\s*([0-9]+)\s+(\S+)/.exec(l))
     .flatMap((m): [number, string][] => (m ? [[Number(m[1]), m[2].normalize("NFC")]] : []));
   const { hits, missed, other } = scoreSeeds(key, found);
-  say(`found.txt sha256 ${hash} (sealed, read-only)`);
+  say(
+    `found.txt sha256 ${hash} (sealed, read-only${reported ? "; the hash the checker reported" : ""})`
+  );
+  if (!reported) say(unproven("found.txt", `score ${book} ${leafS} ${dir} SHA256`));
   say(
     `detected ${hits.length} of ${key.length} seeded errors (${key.length ? Math.round((100 * hits.length) / key.length) : 0}%)`
   );
@@ -1326,12 +1355,12 @@ function main(args: string[]): void {
   }
   if (cmd === "merge" && n === 0) return cmdMerge();
   if (cmd === "audit" && rest[0] === "blind" && n === 3) return cmdAuditBlind(rest[1], rest[2]);
-  if (cmd === "audit" && rest[0] === "compare" && n === 4)
-    return cmdAuditCompare(rest[1], rest[2], rest[3]);
+  if (cmd === "audit" && rest[0] === "compare" && (n === 4 || n === 5))
+    return cmdAuditCompare(rest[1], rest[2], rest[3], rest[4]);
   if (cmd === "audit" && rest[0] === "seed" && (n === 3 || n === 4))
     return cmdAuditSeed(rest[1], rest[2], rest[3]);
-  if (cmd === "audit" && rest[0] === "score" && n === 4)
-    return cmdAuditScore(rest[1], rest[2], rest[3]);
+  if (cmd === "audit" && rest[0] === "score" && (n === 4 || n === 5))
+    return cmdAuditScore(rest[1], rest[2], rest[3], rest[4]);
   if (cmd === "audit" && rest[0] === "lint" && (n === 2 || n === 3))
     return cmdAuditLint(rest[1], rest[2]);
   err.push(`${PROGRAM}: unknown command or wrong arguments: ${args.join(" ")}\n\n`);
