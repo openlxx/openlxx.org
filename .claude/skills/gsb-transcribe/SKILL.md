@@ -497,40 +497,47 @@ The coordinator audits one done leaf in twenty, picked at random
 the agent that transcribed it. Two independent measures, each by a **fresh
 agent that gets only a packet folder**: no repository path, no page file, no
 decisions log, no other context. The tools put the packet outside the
-repository and seal what the agent writes (SHA-256 recorded, file made
-read-only) the first time it is compared, so it cannot be brought into line
-with the page file afterwards.
+repository. The agent ends its reply with the SHA-256 of what it wrote; give
+that line's hash to `compare` or `score`, which refuse a file that does not
+match it and then seal the file (hash recorded, file made read-only). So
+nobody, the coordinator included, can bring a reading into line with the page
+file between the agent writing it and the comparison, or after.
 
 1. **Blind reading** (accuracy of the page file):
 
    ```sh
    npm run gsb:swete -- audit blind gen 60       # prints the packet folder
    # fresh agent, brief exactly: "Follow <folder>/README.txt."
-   npm run gsb:swete -- audit compare gen 60 <folder>
+   npm run gsb:swete -- audit compare gen 60 <folder> <sha256 the agent reported>
    ```
 
    `compare` prints the hash, the time between packet and reading, and every
    place the reading differs from the page file. Zoom each place: a page error
-   is fixed with `collate`/`decide` as usual; a reader error needs nothing. A
-   reading identical to the page file word for word, or written within a
-   minute, does not show independence: say so and redo with a new packet.
+   is fixed with `collate`/`decide` as usual; a reader error needs nothing.
+   Agreement alone does not show independence (a clean page can be read
+   without a single difference, as Exod leaf 201 was); the agent's tool log
+   does. For a subagent, list the files its tool calls opened (its
+   transcript): only the packet's README, strips and its own output may
+   appear. Any other path voids the audit: say so and redo with a new packet.
+   A subagent reads a page in about a minute, so the time says nothing.
 2. **Seeded errors** (sensitivity of checking):
 
    ```sh
    npm run gsb:swete -- audit seed gen 60 15     # 15 known errors in a copy
    # fresh agent: "Follow <folder>/README.txt."
-   npm run gsb:swete -- audit score gen 60 <folder>
+   npm run gsb:swete -- audit score gen 60 <folder> <sha256 the agent reported>
    ```
 
    The key stays in `~/.cache/gsb-swete/audit/keys/`, never in the packet.
    `score` gives the detection rate and lists the seeded errors missed (the
    kinds of mark checkers miss) and findings that were not seeded (check them:
-   they may be real page errors).
+   they may be real page errors). A checker may name a word without the
+   punctuation next to it; `score` counts that as found.
 3. `npm run gsb:swete -- audit lint gen 60` lists decision rows whose basis does
    not name the change they record; re-zoom and decide each again.
 
 Post per audited leaf in the audit issue: book and leaf, words, the reading's
-hash and differences (page errors found), the seeded detection rate and what
-was missed, and the lint rows. All readers so far are the same model family;
+hash and differences (page errors found), the tool-log check, the seeded
+detection rate and what was missed, and the lint rows. All readers so far are the same model family;
 shared blind spots show up only in a human or different-model pass, which the
 owner decides on.

@@ -10,10 +10,14 @@ import { type Page, type PageToken, pageTokens } from "./swete.js";
 /** A difference between the page file and a reading: [page line, page words, reader words]. */
 export type ReadingDiff = [line: number, page: string, reader: string];
 
+// A reader types the elision mark as ’ or '; the page has the koronis-like ᾽.
+const elision = (toks: readonly PageToken[]): PageToken[] =>
+  toks.map(([t, ...rest]) => [t.replace(/[’'ʼ]/g, "᾽"), ...rest]);
+
 /** `compare-readings`: where READER's words differ from PAGE's, hunk by hunk. */
 export function compareReadings(page: Page, reader: Page): ReadingDiff[] {
   const p = pageTokens(page);
-  const r = pageTokens(reader);
+  const r = elision(pageTokens(reader));
   const line = (toks: readonly PageToken[], is: readonly number[], fallback: number) =>
     is.length ? toks[is[0]][1] : fallback;
   return diffHunks(
@@ -128,7 +132,10 @@ export function scoreSeeds(
   key: readonly Seed[],
   found: readonly (readonly [number, string])[]
 ): { hits: Seed[]; missed: Seed[]; other: [number, string][] } {
-  const isHit = (s: Seed, f: readonly [number, string]) => f[0] === s[0] && f[1] === s[1];
+  // A checker often names the word without the punctuation next to it.
+  const bare = (w: string) => w.replace(/^[^\p{L}\p{M}]+|[^\p{L}\p{M}]+$/gu, "");
+  const isHit = (s: Seed, f: readonly [number, string]) =>
+    f[0] === s[0] && (f[1] === s[1] || bare(f[1]) === bare(s[1]));
   return {
     hits: key.filter((s) => found.some((f) => isHit(s, f))),
     missed: key.filter((s) => !found.some((f) => isHit(s, f))),

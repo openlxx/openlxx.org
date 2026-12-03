@@ -15,6 +15,7 @@ import {
   rmSync,
   writeFileSync,
 } from "node:fs";
+import { createHash } from "node:crypto";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
@@ -175,6 +176,34 @@ describe("gsb-swete status on data/", () => {
     expect(swete(["collate", "gen", "39"]).stderr).toBe(
       `gsb-swete: OCR files for leaf 39 are missing: run npm run gsb:swete:fetch -- 1 39 first\n`
     );
+  });
+});
+
+describe("gsb-swete audit compare", () => {
+  it("seals the reading only if it is what the reader reported", () => {
+    const dir = join(cache, "audit", "test-blind");
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, "README.txt"), "packet\n");
+    const page = readFileSync(`${SWETE}/pages/gen/v1-0039.txt`, "utf8");
+    // the reader misread one breathing on the first line
+    const reading = page
+      .split("\n")
+      .filter((l) => !l.startsWith("#"))
+      .join("\n")
+      .replace("Ἑνώχ.", "Ἐνώχ.");
+    writeFileSync(join(dir, "reading.txt"), reading);
+    const hash = createHash("sha256").update(reading).digest("hex");
+    const wrong = swete(["audit", "compare", "gen", "39", dir, "0".repeat(64)]);
+    expect(wrong.code).toBe(1);
+    expect(wrong.stderr).toContain("not the 0000");
+    const right = swete(["audit", "compare", "gen", "39", dir, hash]);
+    expect([right.code, right.stderr]).toEqual([0, ""]);
+    expect(right.stdout).toContain(
+      `sha256 ${hash} (sealed, read-only; the hash the reader reported)`
+    );
+    expect(right.stdout).toContain("  line 1: page Ἑνώχ. | reader Ἐνώχ.\n");
+    // without the reader's hash, the sealed file still compares, with a note
+    expect(swete(["audit", "compare", "gen", "39", dir]).stdout).toContain("NOTE no hash given");
   });
 });
 

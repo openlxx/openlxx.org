@@ -13,6 +13,9 @@ describe("compareReadings", () => {
       [2, "τὸν οὐρανόν.", "οὐρανόν,"],
     ]);
   });
+  it("takes a typed apostrophe for the elision mark (Job leaf 619)", () => {
+    expect(compareReadings(page("ἐπ᾽ αὐτόν"), page("ἐπ’ αὐτόν"))).toEqual([]);
+  });
 });
 
 describe("seedErrors and scoreSeeds", () => {
@@ -51,6 +54,12 @@ describe("seedErrors and scoreSeeds", () => {
       missed: [[3, "πνεύμα", "πνεῦμα"]],
       other: [[4, "θεός"]],
     });
+  });
+  it("counts a seeded word named without its punctuation (Song leaf 537)", () => {
+    const key: [number, string, string][] = [[8, "κνπρισμός,", "κυπρισμός,"]];
+    expect(scoreSeeds(key, [[8, "κνπρισμός"]])).toMatchObject({ missed: [], other: [] });
+    // the right letters on the wrong line are not a hit
+    expect(scoreSeeds(key, [[9, "κνπρισμός"]]).missed).toEqual(key);
   });
 });
 
