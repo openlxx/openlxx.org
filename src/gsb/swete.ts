@@ -1016,8 +1016,10 @@ function percentile(xs: readonly number[], p: number): number {
  * more words, mostly accented and without the apparatus's lemma brackets,
  * from the first such line to the end of the longest run of them; it then
  * grows to neighbors at the normal line spacing that are at least 40%
- * accented. Left and right edges come from words of three or more Greek
- * letters, a little loose on the left. Always check it by eye.
+ * accented, and to a mostly accented line after a paragraph gap. The left
+ * edge comes from words of three or more Greek letters, a little loose;
+ * the right from the longest such lowercase word's line. Always check it
+ * by eye.
  */
 export function suggestBox(lines: readonly OcrLine[], width: number, height: number): Box | null {
   const accented = (w: Word) => chars(wtext(w).normalize("NFD")).some(combining);
@@ -1053,40 +1055,42 @@ export function suggestBox(lines: readonly OcrLine[], width: number, height: num
     !apparatus(l) &&
     !caps(l) &&
     5 * count(l[2], accented) >= 2 * l[2].length;
-  const near = 0.45 * pitch;
+  // A line two-thirds accented may stand further off, after a paragraph
+  // gap; the apparatus below is mostly unaccented.
+  const isMain = (l: OcrLine) =>
+    l[2].length >= 5 &&
+    isText(l) &&
+    3 * count(l[2], accented) >= 2 * l[2].length &&
+    !lineText(l).includes("]");
+  const near = (gap: number, l: OcrLine) =>
+    gap < 0.45 * pitch ? isText(l) : gap < 1.3 * pitch && isMain(l);
   let top = minOf(core.map((l) => l[0]));
   let bot = maxOf(core.map((l) => l[1]));
   for (;;) {
-    const above = all.find((l) => l[1] < top && top - l[1] < near && isText(l));
-    const below = all.find((l) => l[0] > bot && l[0] - bot < near && isText(l));
+    const above = all.find((l) => l[1] < top && near(top - l[1], l));
+    const below = all.find((l) => l[0] > bot && near(l[0] - bot, l));
     if (!above && !below) break;
     if (above) top = above[0];
     if (below) bot = below[1];
   }
-  const edges: [number, number][] = [];
+  const lefts: number[] = [];
+  const rights: number[] = [];
+  // A right edge is a real word's: lowercase, at least 10 px a letter (not
+  // a chapter numeral in the margin, nor gutter specks read as letters).
+  const isWord = (w: Word) => /\p{Ll}/u.test(wtext(w)) && w[2] - w[0] >= 10 * greekCount(wtext(w));
   for (const l of all) {
     const ws = l[2].filter((w) => greekCount(wtext(w)) >= 3);
     if (ws.length && l[0] >= top && l[1] <= bot) {
-      edges.push([minOf(ws.map((w) => w[0])), maxOf(ws.map((w) => w[2]))]);
+      lefts.push(minOf(ws.map((w) => w[0])));
+      rights.push(...ws.filter(isWord).map((w) => w[2]));
     }
   }
+  // The longest line sets the right edge (poetry has few full lines).
   return [
     Math.max(0, top - 25),
     Math.min(height, bot + 25),
-    Math.max(
-      0,
-      percentile(
-        edges.map((e) => e[0]),
-        0.1
-      ) - 25
-    ),
-    Math.min(
-      width,
-      percentile(
-        edges.map((e) => e[1]),
-        0.9
-      ) + 20
-    ),
+    Math.max(0, percentile(lefts, 0.1) - 25),
+    rights.length ? Math.min(width, maxOf(rights) + 20) : width,
   ];
 }
 
@@ -1570,6 +1574,46 @@ export interface CollateRow {
   nextWord: Word | null;
 }
 
+// Latin letters OCR reads for Greek ones (`Kal` for καὶ), folded back so a
+// word still resembles itself.
+const LATIN_LOOKS: Readonly<Record<string, string>> = {
+  a: "α",
+  b: "β",
+  e: "ε",
+  h: "η",
+  i: "ι",
+  k: "κ",
+  l: "ι",
+  m: "μ",
+  n: "η",
+  o: "ο",
+  p: "ρ",
+  t: "τ",
+  u: "υ",
+  v: "ν",
+  x: "χ",
+  y: "υ",
+  z: "ζ",
+};
+
+/** A token's letters only: base letters, Latin look-alikes as Greek, no digits or punctuation. */
+function letters(s: string): string[] {
+  return chars(baseLetters(s))
+    .map((ch) => LATIN_LOOKS[ch] ?? ch)
+    .filter((ch) => /\p{L}/u.test(ch));
+}
+
+/** How much of the longer of A and B their common letters make up (0 to 1). */
+function likeness(a: readonly string[], b: readonly string[]): number {
+  const n = Math.max(a.length, b.length);
+  return n === 0
+    ? 0
+    : count(
+        lcsOps(a, b, (x, y) => x === y),
+        (op) => op[0] === "="
+      ) / n;
+}
+
 /**
  * `collate`: rows for every token of our reading C-TOKS that either OCR
  * reading (A-TOKS, B-TOKS) gets differently, or that a mandatory check
@@ -1588,18 +1632,36 @@ export function collate(
   const main = (texts: readonly string[], e: Entry) =>
     e[0].length ? e[0].map((j) => texts[j]).join(" ") : null;
   const wordOf = (i: number): Word | null => {
-    // The OCR word the token was read as: same letters if any, else the longest.
-    const c = i >= 0 && i < cToks.length ? baseLetters(cToks[i][0]) : null;
-    const from = (m: Entry[], v: readonly OcrToken[]): Word | null => {
-      if (c === null || !(i >= 0 && i < m.length)) return null;
-      const js = [...m[i][0], ...m[i][1]];
-      if (!js.length) return null;
-      const ws = js.map((j) => v[j]);
-      let best = ws[0];
-      for (const w of ws) if (cpLength(w[0]) > cpLength(best[0])) best = w;
-      return (ws.find((w) => baseLetters(w[0]) === c) ?? best)[1];
+    // The OCR word the token was read as, for its crop: the aligned OCR
+    // token (B, then A) that shares most of its letters. Where the
+    // alignment drifted (an OCR lost or split a word, so the token was
+    // paired with its neighbor's word), look among the words aligned to
+    // the two tokens either side. A word sharing no more than half the
+    // letters is not this word: null, and the crop shows the whole line.
+    if (!(i >= 0 && i < cToks.length)) return null;
+    const c = letters(cToks[i][0]);
+    const near = (k: number) => k !== i && k >= 0 && k < cToks.length;
+    const candidates = (m: Entry[], v: readonly OcrToken[], ks: readonly number[]) =>
+      ks.flatMap((k) =>
+        [...m[k][0], ...m[k][1]]
+          // an exact match to its own token is that token's word, not ours
+          .filter((j) => k === i || v[j][0] !== cToks[k][0])
+          .map((j) => v[j])
+      );
+    const best = (toks: readonly OcrToken[]): Word | null => {
+      let pick: OcrToken | null = null;
+      let score = 0.5;
+      for (const t of toks) {
+        const s = likeness(c, letters(t[0]));
+        if (t[1] && s > score) [pick, score] = [t, s];
+      }
+      return pick?.[1] ?? null;
     };
-    return from(bm, bToks) ?? from(am, aToks);
+    const around = [i - 2, i - 1, i + 1, i + 2].filter(near);
+    return (
+      best([...candidates(bm, bToks, [i]), ...candidates(am, aToks, [i])]) ??
+      best([...candidates(bm, bToks, around), ...candidates(am, aToks, around)])
+    );
   };
   const rows: CollateRow[] = [];
   cToks.forEach(([c, line, atVerse], i) => {

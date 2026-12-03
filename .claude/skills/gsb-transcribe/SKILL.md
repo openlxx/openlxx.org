@@ -94,10 +94,11 @@ facing Old Greek / Theodotion pages are separate leaves) gets a box around
 *this* text only. **Err loose on the left**: a sliver of a margin number or
 siglum inside the box costs a settled-by-class row at most, while a clipped
 first letter costs the OCR the whole word. On the right, keep margin numbers
-out if you can (they sit ~20 px from the text). The suggestion was tuned on the
-Genesis boxes; its known misses are a last line after a paragraph gap and the
-right edge of a page of poetry (Gen 49), so check the bottom and, for poetry,
-the longest line.
+out if you can (they sit ~20 px from the text). The suggestion takes its right
+edge from the longest line, so it reaches the end of a long line of poetry,
+but OCR junk in the margin can push it into the margin numbers (pull it in);
+on about one page in twenty its top or bottom misses a line (a short last
+line, a first line under the head), so check the first and last lines.
 
 ### 3. Strips
 

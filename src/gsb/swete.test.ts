@@ -169,6 +169,19 @@ describe("collation", () => {
     expect(row("Ἀδὰμ")?.word).toEqual([420, 310, 700, 370, "'Αδὰμ"]);
   });
 
+  it("crops the word the token was read as when the alignment drifts", () => {
+    // The OCR lost ἀντὶ, so the LCS pairs each token with the next word.
+    const w = (x: number, t: string): OcrToken => [t, [x, 0, x + 50, 40, t], 0];
+    const ocr = [w(0, "καὶ"), w(100, "θεου"), w(200, "εγω"), w(300, "Kal")];
+    const page = parsePage("καὶ ἀντὶ θεοῦ ἐγώ καὶ\n");
+    const word = (c: string) =>
+      collate(pageTokens(page), ocr, ocr).find((r) => r.c === c)?.word?.[4] ?? null;
+    expect(word("θεοῦ")).toBe("θεου");
+    expect(word("ἐγώ")).toBe("εγω");
+    // nothing on the line resembles it: no word, so the crop is the whole line
+    expect(word("ἀντὶ")).toBe(null);
+  });
+
   const classOf = (c: string, o: string, atVerse: boolean) => {
     const toks: OcrToken[] = [[o, [0, 0, 10, 10, "x"], 0]];
     const r = collate([[c, 1, atVerse]], toks, toks);
@@ -771,6 +784,20 @@ describe("box suggestion", () => {
       ]),
     ]);
     expect(suggestBox(hocrLines(box), 2000, 3000)).toEqual([175, 717, 275, 1840]);
+  });
+  it("reaches the longest line of poetry and a last line after a paragraph gap", () => {
+    const short = ["καὶ", "εἶπεν", "ὁ", "θεὸς", "φῶς"];
+    const box = hocrOfLines([
+      ...[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((k): [number, number, ...string[]] => [
+        200 + 72 * k,
+        300,
+        ...(k === 3 ? full : short),
+      ]),
+      // 86 px below the last line (pitch 72): a new paragraph
+      [200 + 72 * 11 + 60 + 86, 300, ...short],
+      [1300, 300, "και", "ειπεν]", "ο", "θεος]", "γενηθητω", "φως"],
+    ]);
+    expect(suggestBox(hocrLines(box), 2000, 3000)).toEqual([175, 1223, 275, 1840]);
   });
 });
 
