@@ -21,8 +21,9 @@
     - ["of six", 14]
     - ["years,", 15]
     - ["and", 16]
-    - ["they made king", [17, make-king]]
+    - ["they made", [17, make-king]]
     - ["him", 18]
+    - ["king", {cont: 17}]
     - ["in place of", 19]
     - ["his", 22]
     - ["father", [20, absorbed], 21]
@@ -35,8 +36,9 @@
     - ["built", 2]
     - ["Ailath,", [3, unrendered], [4, name, "Αἰλάθ"]]
     - ["he", 5]
-    - ["turned again", 6]
+    - ["turned", 6]
     - ["her/it", 7]
+    - ["again", {cont: 6}]
     - ["to Ioudas", [8, unrendered], 9]
     - ["after", [10, after]]
     - ["the king's", 13, 14]
@@ -74,7 +76,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the upright", 3, [4, upright, "εὐθής"]]
     - ["in sight of", 5]
     - ["[the]"]
@@ -85,7 +87,7 @@
     - ["Amaseias", [11, name, "Ἀμασείας"]]
     - ["his", 14]
     - ["father", [12, absorbed], 13]
-    - ["made.", 10]
+    - ["did.", [10, do]]
 
 - verse: 5
   status: draft

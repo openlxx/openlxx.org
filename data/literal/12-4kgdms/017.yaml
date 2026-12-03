@@ -28,7 +28,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in", 5]
     - ["eyes", 6]
@@ -197,7 +197,7 @@
     - ["the kings", 15, 16]
     - ["of Israel", 17]
     - ["as many as", 18]
-    - ["made,", 19]
+    - ["did,", [19, do]]
 
 - verse: 9
   status: draft
@@ -286,7 +286,7 @@
     - ["lord", 7]
     - ["said", 6]
     - ["to them,", 8]
-    - ["You will not make", 9, 10]
+    - ["You will not do", 9, [10, do]]
     - ["this", 13]
     - ["utterance", [11, absorbed], 12]
     - ["to [the] lord.", 14]
@@ -377,7 +377,7 @@
     - ["he/she/it commanded", 23]
     - ["them", 24]
     - ["not", 25]
-    - ["to make", 26]
+    - ["to do", [26, do]]
     - ["according to", 27]
     - ["these.", 28]
 
@@ -425,7 +425,7 @@
     - ["were taking omens;", [15, take-omens, "οἰωνίζομαι"]]
     - ["and", 16]
     - ["they were sold", [17, sell, "πιπράσκω"]]
-    - ["to make", [18, infinitive], 19]
+    - ["to do", [18, infinitive], [19, do]]
     - ["the evil", 20, 21]
     - ["in", 22]
     - ["eyes", 23]
@@ -472,7 +472,7 @@
     - ["the statutes", 13, 14]
     - ["of Israel", 15]
     - ["which", 16]
-    - ["they made.", 17]
+    - ["they did.", [17, do]]
 
 - verse: 20
   status: draft
@@ -525,8 +525,9 @@
     - ["[the]"]
     - ["lord", 19]
     - ["and", 20]
-    - ["caused to sin", [21, cause-to-sin, "ἐξαμαρτάνω"]]
+    - ["caused", [21, cause-to-sin, "ἐξαμαρτάνω"]]
     - ["them", 22]
+    - ["to sin", {cont: 21}]
     - ["great", 24]
     - ["sin.", 23]
 
@@ -542,7 +543,7 @@
     - ["sin", 8]
     - ["of Ieroboam", [9, name, "Ἰεροβοάμ"]]
     - ["which", 10]
-    - ["he/she/it made;", 11]
+    - ["he/she/it did;", [11, do]]
     - ["they did not withdraw", 12, 13]
     - ["from", 14]
     - ["it", 15]
@@ -829,7 +830,7 @@
     - ["of the high", 37, [38, high, "ὑψηλός"]]
     - ["[places],"]
     - ["and", 39]
-    - ["made", 40]
+    - ["did", [40, do]]
     - ["to themselves", 41]
     - ["in", 42]
     - ["house", 43]
@@ -860,7 +861,7 @@
     - ["this", 4]
     - ["day", [2, absorbed], 3]
     - ["they", 5]
-    - ["were making", 6]
+    - ["were doing", [6, do]]
     - ["according to", 7]
     - ["their", 10]
     - ["decision;", [8, absorbed], 9]
@@ -868,7 +869,7 @@
     - ["fear,", [12, fear, "φοβέω"]]
     - ["and", 13]
     - ["they", 14]
-    - ["make", 15]
+    - ["do", [15, do]]
     - ["according to", 16]
     - ["their", 19]
     - ["statutes", [17, absorbed], 18]
@@ -963,7 +964,7 @@
     - ["which", 13]
     - ["he/she/it wrote", 14]
     - ["to you", 15]
-    - ["to make", 16]
+    - ["to do", [16, do]]
     - ["guard", 17]
     - ["all", 18]
     - ["the days,", 19, 20]
@@ -1015,7 +1016,7 @@
     - ["decision", [5, absorbed], 6]
     - ["which", 8]
     - ["they", 9]
-    - ["make.", 10]
+    - ["do.", [10, do]]
 
 - verse: 41
   status: draft
@@ -1041,8 +1042,8 @@
     - ["according as", 25]
     - ["their", 29]
     - ["fathers", [27, absorbed], 28]
-    - ["made", 26]
-    - ["they make", 30]
+    - ["did", [26, do]]
+    - ["they do", [30, do]]
     - ["until", 31]
     - ["this", 34]
     - ["day.", [32, absorbed], 33]

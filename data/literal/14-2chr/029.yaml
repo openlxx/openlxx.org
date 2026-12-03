@@ -35,7 +35,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the upright", 3, [4, upright, "εὐθής"]]
     - ["in sight of", 5]
     - ["[the]"]
@@ -46,7 +46,7 @@
     - ["Dauid", 11]
     - ["his", 14]
     - ["father", [12, absorbed], 13]
-    - ["made.", 10]
+    - ["did.", [10, do]]
 
 - verse: 3
   status: draft
@@ -115,7 +115,7 @@
     - ["fathers", [3, absorbed], 4]
     - ["withdrew", 2]
     - ["and", 6]
-    - ["made", 7]
+    - ["did", [7, do]]
     - ["the evil", 8, 9]
     - ["in front of", 10]
     - ["[the]"]

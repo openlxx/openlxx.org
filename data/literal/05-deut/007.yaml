@@ -288,7 +288,7 @@
     - ["command", 16]
     - ["you", 17]
     - ["today", 18]
-    - ["to make.", 19]
+    - ["to do.", [19, do]]
 
 - verse: 12
   status: draft
@@ -302,7 +302,7 @@
     - ["and", 8]
     - ["you guard", [9, guard, "φυλάσσω"]]
     - ["and", 10]
-    - ["you make", 11]
+    - ["you do", [11, do]]
     - ["them,", 12]
     - ["and", 13]
     - ["the lord your God", 15, 16, 17, 18]
@@ -475,7 +475,7 @@
     - ["you will remember", [5, remember, "μιμνῄσκω"]]
     - ["as many as", 6]
     - ["the lord your God", 8, 9, 10, 11]
-    - ["made", 7]
+    - ["did", [7, do]]
     - ["to Pharao", [12, unrendered], 13]
     - ["and", 14]
     - ["to all", 15]

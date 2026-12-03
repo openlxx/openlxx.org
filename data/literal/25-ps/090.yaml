@@ -239,8 +239,9 @@
   literal:
     - ["To longness", [1, longness, "μακρότης"]]
     - ["of days", 2]
-    - ["I will fill full", [3, fill-full, "ἐμπίπλημι"]]
-    - ["him,", 4]
+    - ["I will fill", [3, fill-full, "ἐμπίπλημι"]]
+    - ["him", 4]
+    - ["full,", {cont: 3}]
     - ["and", 5]
     - ["I will show", 6]
     - ["to him/it", 7]

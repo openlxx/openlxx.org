@@ -77,8 +77,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it will turn again", 2]
+    - ["he/she/it will turn", 2]
     - ["them", 3]
+    - ["again", {cont: 2}]
     - ["upon", 4]
     - ["[the] lord God", 5, 6]
     - ["of Israel,", 7]
@@ -281,7 +282,7 @@
     - ["every", [2, every]]
     - ["who", 3]
     - ["ever", 4]
-    - ["do not seek out", 5, [6, seek-out, "ἐκζητέω"]]
+    - ["does not seek out", 5, [6, seek-out, "ἐκζητέω"]]
     - ["[the] lord God", 7, 8]
     - ["of Israel,", 9]
     - ["will die", 10]

@@ -125,7 +125,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["Make", 1]
+    - ["Do", [1, do]]
     - ["to them", 2]
     - ["as", 3]
     - ["to Madiam", [4, unrendered], 5]

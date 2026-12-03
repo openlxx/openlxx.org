@@ -238,7 +238,7 @@
   literal:
     - ["Because", [1, because], [2, anth-phrase]]
     - ["he/she/it did not remember", 3, 4]
-    - ["to make", [5, infinitive], 6]
+    - ["to do", [5, infinitive], [6, do]]
     - ["mercy,", 7]
     - ["and", 8]
     - ["chased", 9]
@@ -330,7 +330,7 @@
     - ["you,", 2]
     - ["lord", 3]
     - ["lord,", 4]
-    - ["make", 5]
+    - ["do", [5, do]]
     - ["with", 6]
     - ["me", 7]
     - ["mercy", 8]

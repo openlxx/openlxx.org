@@ -44,8 +44,9 @@
 - verse: 3
   status: draft
   literal:
-    - ["will fill full", [1, fill-full, "ἐμπίπλημι"]]
+    - ["will fill", [1, fill-full, "ἐμπίπλημι"]]
     - ["him", 2]
+    - ["full", {cont: 1}]
     - ["spirit", 3]
     - ["of fear", 4]
     - ["of God.", 5]

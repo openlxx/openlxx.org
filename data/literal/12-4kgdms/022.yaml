@@ -38,7 +38,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the upright", 3, [4, upright, "εὐθής"]]
     - ["in", 5]
     - ["eyes", 6]
@@ -111,7 +111,7 @@
     - ["it", 3]
     - ["upon", 4]
     - ["hand", 5]
-    - ["of making", [6, make, "ποιέω"]]
+    - ["of doing", [6, do, "ποιέω"]]
     - ["the works", 7, 8]
     - ["of the [ones] installed", 9, [10, install, "καθίστημι"]]
     - ["in", 11]
@@ -120,7 +120,7 @@
     - ["And", 14]
     - ["he/she/it gave", 15]
     - ["it", 16]
-    - ["to the [ones] making", 17, 18]
+    - ["to the [ones] doing", 17, [18, do]]
     - ["the works", 19, 20]
     - ["to the [ones] in", 21, 22]
     - ["house", 23]
@@ -151,8 +151,9 @@
   status: draft
   literal:
     - ["Except", 1]
-    - ["they were not calling to account", 2, [3, call-to-account, "ἐκλογίζομαι"]]
+    - ["they were not calling", 2, [3, call-to-account, "ἐκλογίζομαι"]]
     - ["them", 4]
+    - ["to account", {cont: 3}]
     - ["the silver", 5, 6]
     - ["the [thing] being given", 7, 8]
     - ["to them,", 9]
@@ -326,7 +327,7 @@
     - ["did not hear", 38, 39]
     - ["the words", 43, 44]
     - ["of the scroll", 45, 46]
-    - ["to make", [47, infinitive], 48]
+    - ["to do", [47, infinitive], [48, do]]
     - ["according to", 49]
     - ["all", 50]
     - ["the [things] written", 51, 52]

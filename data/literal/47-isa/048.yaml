@@ -64,7 +64,7 @@
     - ["audible", [12, audible, "ἀκουστός"]]
     - ["it came to be;", 13]
     - ["suddenly", 14]
-    - ["I made,", 15]
+    - ["I did,", [15, do]]
     - ["and", 16]
     - ["he/she/it came over.", [17, come-over, "ἐπέρχομαι"]]
 
@@ -223,7 +223,7 @@
   literal:
     - ["on account of", 1]
     - ["me", 2]
-    - ["I will make", 3]
+    - ["I will do", [3, do]]
     - ["to you,", 4]
     - ["because", [5, because]]
     - ["my", [6, absorbed], 7]
@@ -288,7 +288,7 @@
     - ["these?", 9]
     - ["Loving", 10]
     - ["you", 11]
-    - ["I made", 12]
+    - ["I did", [12, do]]
     - ["your", 15]
     - ["will", [13, absorbed], 14]
     - ["upon", 16]

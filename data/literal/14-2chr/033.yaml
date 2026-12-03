@@ -26,7 +26,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in front of", 5]
     - ["[the]"]
@@ -136,7 +136,7 @@
     - ["and", 22]
     - ["enchanters;", [23, enchanter, "ἐπαοιδός"]]
     - ["he/she/it multiplied", [24, multiply, "πληθύνω"]]
-    - ["to make", [25, infinitive], 26]
+    - ["to do", [25, infinitive], [26, do]]
     - ["the evil", 27, 28]
     - ["in front of", 29]
     - ["[the]"]
@@ -200,7 +200,7 @@
     - ["except", 16]
     - ["if", [17, if]]
     - ["they guard", [18, guard, "φυλάσσω"]]
-    - ["to make", [19, infinitive], 20]
+    - ["to do", [19, infinitive], [20, do]]
     - ["all", 21]
     - ["which", 22]
     - ["I commanded", 23]
@@ -226,7 +226,7 @@
     - ["the [ones] residing", 7, 8]
     - ["in", 9]
     - ["Ierousalem,", [10, name, "Ἰερουσαλήμ"]]
-    - ["to make", [11, infinitive], 12]
+    - ["to do", [11, infinitive], [12, do]]
     - ["the evil", 13, 14]
     - ["beyond", 15]
     - ["all", 16]
@@ -254,7 +254,7 @@
     - ["his", 10]
     - ["people,", [8, absorbed], 9]
     - ["and", 11]
-    - ["he/she/it did not listen to.", 12, [13, listen-to, "ἐπακούω"]]
+    - ["he/she/it did not listen.", 12, [13, listen-to, "ἐπακούω"]]
 
 - verse: 11
   status: draft
@@ -319,8 +319,9 @@
     - ["his/its", 12]
     - ["cry,", [10, absorbed], [11, cry, "βοή"]]
     - ["and", 13]
-    - ["turned again", 14]
+    - ["turned", 14]
     - ["him", 15]
+    - ["again", {cont: 14}]
     - ["into", 16]
     - ["Ierousalem", [17, name, "Ἰερουσαλήμ"]]
     - ["upon", 18]
@@ -547,7 +548,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in sight of", 5]
     - ["[the]"]
@@ -556,7 +557,7 @@
     - ["Manasses", [9, name, "Μανασσῆς"]]
     - ["his", 12]
     - ["father", [10, absorbed], 11]
-    - ["made;", 8]
+    - ["did;", [8, do]]
     - ["and", 13]
     - ["to all", 14]
     - ["the idols", 15, [16, idol, "εἴδωλον"]]

@@ -137,8 +137,9 @@
     - ["the torrent", 8, [9, torrent, "χείμαρρος"]]
     - ["of your", 12]
     - ["delight", [10, absorbed], [11, delight, "τρυφή"]]
-    - ["you will give to drink", [13, give-drink, "ποτίζω"]]
-    - ["them.", 14]
+    - ["you will give", [13, give-drink, "ποτίζω"]]
+    - ["them", 14]
+    - ["to drink.", {cont: 13}]
 
 - verse: 10
   status: draft

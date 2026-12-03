@@ -127,7 +127,7 @@
     - ["every", [10, every]]
     - ["servile", [12, servile, "λατρευτός"]]
     - ["work", 11]
-    - ["you will not make;", 13, 14]
+    - ["you will not do;", 13, [14, do]]
 
 - verse: 8
   status: draft
@@ -148,7 +148,7 @@
     - ["every", [16, every]]
     - ["servile", [18, servile, "λατρευτός"]]
     - ["work", 17]
-    - ["you will not make.", 19, 20]
+    - ["you will not do.", 19, [20, do]]
 
 - verse: 9
   status: draft
@@ -214,7 +214,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you will make", 2]
+    - ["you will do", [2, do]]
     - ["in", 3]
     - ["the day", 4, 5]
     - ["in", 6]
@@ -440,7 +440,7 @@
     - ["every", [10, every]]
     - ["servile", [12, servile, "λατρευτός"]]
     - ["work", 11]
-    - ["you will not make", 13, 14]
+    - ["you will not do", 13, [14, do]]
     - ["in", 15]
     - ["it;", 16]
     - ["lawful", [17, lawful, "νόμιμος"]]
@@ -523,7 +523,7 @@
     - ["every", [1, every]]
     - ["servile", [3, servile, "λατρευτός"]]
     - ["work", 2]
-    - ["you will not make,", 4, 5]
+    - ["you will not do,", 4, [5, do]]
     - ["and", 6]
     - ["you will bring near", [7, bring-near, "προσάγω"]]
     - ["whole burnt offering", [8, whole-burnt-offering, "ὁλοκαύτωμα"]]
@@ -627,7 +627,7 @@
   literal:
     - ["Every", [1, every]]
     - ["work", 2]
-    - ["you will not make;", 3, 4]
+    - ["you will not do;", 3, [4, do]]
     - ["lawful", [5, lawful, "νόμιμος"]]
     - ["everlasting", 6]
     - ["[thing]"]
@@ -701,7 +701,7 @@
     - ["every", [8, every]]
     - ["servile", [10, servile, "λατρευτός"]]
     - ["work", 9]
-    - ["you will not make.", 11, 12]
+    - ["you will not do.", 11, [12, do]]
 
 - verse: 36
   status: draft
@@ -727,7 +727,7 @@
     - ["every", [22, every]]
     - ["servile", [24, servile, "λατρευτός"]]
     - ["work", 23]
-    - ["you will not make.", 25, 26]
+    - ["you will not do.", 25, [26, do]]
 
 - verse: 37
   status: draft

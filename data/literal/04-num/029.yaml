@@ -19,7 +19,7 @@
     - ["every", [13, every]]
     - ["servile", [15, servile, "λατρευτός"]]
     - ["work", 14]
-    - ["you will not make;", 16, 17]
+    - ["you will not do;", 16, [17, do]]
     - ["day", 18]
     - ["of signal", [19, signal, "σημασία"]]
     - ["will be", 20]
@@ -244,7 +244,7 @@
     - ["every", [14, every]]
     - ["servile", [16, servile, "λατρευτός"]]
     - ["work", 15]
-    - ["you will not make;", 17, 18]
+    - ["you will not do;", 17, [18, do]]
     - ["and", 19]
     - ["keep feast", [20, keep-feast, "ἑορτάζω"]]
     - ["it", 21]
@@ -671,7 +671,7 @@
     - ["every", [9, every]]
     - ["servile", [11, servile, "λατρευτός"]]
     - ["work", 10]
-    - ["you will not make", 12, 13]
+    - ["you will not do", 12, [13, do]]
     - ["in", 14]
     - ["it.", 15]
 
@@ -739,7 +739,7 @@
   status: draft
   literal:
     - ["These", 1]
-    - ["you will make", 2]
+    - ["you will do", [2, do]]
     - ["to [the] lord", 3]
     - ["in", 4]
     - ["your", 7]

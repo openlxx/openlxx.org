@@ -171,7 +171,7 @@
 - verse: 11
   status: draft
   literal:
-    - ["will you make", [1, question], 4]
+    - ["will you do", [1, question], [4, do]]
     - ["to the dead", 2, 3]
     - ["marvelous?", 5]
     - ["Or", 6]

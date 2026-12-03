@@ -133,7 +133,7 @@
     - ["Aigyptos", [3, unrendered], 4]
     - ["in", 5]
     - ["which", 6]
-    - ["they made", 7]
+    - ["they did", [7, do]]
     - ["to them.", 8]
     - ["And", 9]
     - ["after", [10, after]]
@@ -200,7 +200,7 @@
     - ["as many as", 32]
     - ["[the]"]
     - ["lord", 34]
-    - ["made", 33]
+    - ["did", [33, do]]
     - ["in", 35]
     - ["land", [36, land]]
     - ["Aigyptos;", 37]
@@ -588,7 +588,7 @@
     - ["you", 15]
     - ["because", [16, because], [17, anth-phrase]]
     - ["well", 18]
-    - ["he/she/it made", 19]
+    - ["he/she/it did", [19, do]]
     - ["you.", 20]
 
 - verse: 21
@@ -794,7 +794,7 @@
     - ["the works", 26, 27]
     - ["of [the] lord", 28]
     - ["as many as", 29]
-    - ["he/she/it made", 30]
+    - ["he/she/it did", [30, do]]
     - ["to Israel.", [31, unrendered], 32]
 
 - verse: 29

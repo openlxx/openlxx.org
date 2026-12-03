@@ -705,8 +705,9 @@
     - ["as", 7]
     - ["clay", 8]
     - ["of exits", [9, exit, "ἔξοδος"]]
-    - ["I made fine", [10, make-fine, "λεπτύνω"]]
-    - ["them.", 11]
+    - ["I made", [10, make-fine, "λεπτύνω"]]
+    - ["them", 11]
+    - ["fine.", {cont: 10}]
 
 - verse: 44
   status: draft
@@ -801,8 +802,9 @@
     - ["out of", 8]
     - ["the [ones] rising up against", 9, [10, rise-up-against, "ἐπεγείρω"]]
     - ["me", 11]
-    - ["you will raise high", [12, raise-high, "ὑψόω"]]
-    - ["me,", 13]
+    - ["you will raise", [12, raise-high, "ὑψόω"]]
+    - ["me", 13]
+    - ["high,", {cont: 12}]
     - ["out of", 14]
     - ["man", 15]
     - ["of wrongdoings", [16, wrongdoing, "ἀδίκημα"]]

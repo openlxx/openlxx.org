@@ -218,7 +218,7 @@
   literal:
     - ["And", 1]
     - ["Iesous", 4]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["to them", 3]
     - ["which", 5]
     - ["manner", 6]
@@ -376,7 +376,7 @@
     - ["and", 16]
     - ["so", 17]
     - ["Iesous", 19]
-    - ["made;", 18]
+    - ["did;", [18, do]]
     - ["he/she/it did not transgress", 20, 21]
     - ["anything", [22, anything]]
     - ["from", 23]

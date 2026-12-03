@@ -10,6 +10,9 @@
 - word: "amos.1.1#2"
   sense: amos
   why: "Λόγοι Ἀμώς: the prophet Amos, not King Amon."
+- word: "amos.5.8#2"
+  sense: make
+  why: "ὁ ποιῶν πάντα, beside μετασκευάζων: God as the maker of all; πάντα is the things made, not deeds."
 - word: "amos.7.8#9"
   sense: amos
   why: "The prophet Amos, as 1:1."
@@ -95,9 +98,6 @@
 - word: "amos.3.6#12"
   before: "[there]"
   why: "εἰ ἔσται κακία ἐν πόλει: existential; \"If will be wickedness\" does not read."
-- word: "amos.3.7#4"
-  sense: do
-  why: "οὐ μὴ ποιήσει ... πρᾶγμα: will not do a thing."
 - word: "amos.3.7#16"
   english: "his/its"
   why: "τοὺς δούλους αὐτοῦ: the rules took πρᾶγμα or παιδείαν (\"its\"); the open form (the Lord God is the clause's subject)."
@@ -127,12 +127,6 @@
 - word: "amos.4.11#19"
   sense: thus
   why: "As 4:9."
-- word: "amos.4.12#4"
-  sense: do
-  why: "ποιήσω: sense do here, as the verse was reviewed when pinned."
-- word: "amos.4.12#10"
-  sense: do
-  why: "ποιήσω: sense do here, as the verse was reviewed when pinned."
 - word: "amos.4.13#2"
   lemma: "στερεόω"
   tag: "V-PAP-NSM"
@@ -361,9 +355,6 @@
 - word: "amos.9.10#12"
   subject: ""
   why: "Its subject is τὰ κακά at the end."
-- word: "amos.9.12#13"
-  english: "has been called upon"
-  why: "ἐφ’ οὓς ἐπικέκληται τὸ ὄνομά μου: the name has been called upon them, passive; the sense's middle rule gave \"has called upon\" (the name calling). Acts 15:17 quotes it with the same verb."
 - word: "amos.2.10#17"
   sense: possess
   why: "τοῦ κατακληρονομῆσαι τὴν γῆν τῶν Ἀμορραίων: to take possession of the land, not to allot it."

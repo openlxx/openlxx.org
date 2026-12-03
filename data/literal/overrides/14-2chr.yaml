@@ -86,6 +86,9 @@
     - ["is", 25]
     - ["over", 26]
     - ["the columns.", 27, [28, column, "στῦλος"]]
+- word: "2chr.11.15#17"
+  sense: make
+  why: "τοῖς ματαίοις καὶ τοῖς μόσχοις ἃ ἐποίησεν: the idols and calves he made, things made."
 - word: "2chr.35.2#7"
   sense: duty
   why: "ἔστησεν τοὺς ἱερεῖς ἐπὶ τὰς φυλακὰς αὐτῶν: the priests' charges of service, as Numbers 3:7-8, not custody."
@@ -603,9 +606,6 @@
 - word: "2chr.20.12#9"
   sense: because
   why: "ὅτι οὐκ ἔστιν ἡμῖν ἰσχύς: the reason for the plea, \"because\"."
-- word: "2chr.20.12#30"
-  sense: do
-  why: "οὐκ οἴδαμεν τί ποιήσωμεν: a deliberative subjunctive in an indirect question; \"what let us make\" read as an exhortation (rule fault ursinia-vff.63, deliberative subjunctive)."
 - word: "2chr.20.14#7"
   english: "of the"
   why: "τῷ τοῦ Ζαχαρίου τῶν υἱῶν Ἐλεαήλ: the genitive τῶν υἱῶν lost its helper, \"the sons\" read as a new nominative."
@@ -918,9 +918,6 @@
 - word: "2chr.25.7#22"
   english: "all"
   why: "μετὰ Ἰσραὴλ πάντων τῶν υἱῶν Ἐφράιμ: all the sons of Ephraim is an apposition to Israel under μετά, not its genitive \"Israel of all the sons\"."
-- word: "2chr.25.9#10"
-  sense: do
-  why: "τί ποιήσω: \"what will I do\"."
 - word: "2chr.25.9#30"
   sense: most
   why: "πλεῖστα: the superlative of πολύς, \"most\", not \"most many\" (the superlative rule doubled it to \"most most\")."
@@ -933,9 +930,6 @@
 - word: "2chr.25.16#34"
   sense: because
   why: "ὅτι ἐποίησας τοῦτο gives the reason for the ruin."
-- word: "2chr.25.16#35"
-  sense: do
-  why: "ἐποίησας τοῦτο: \"you did this\"."
 - word: "2chr.25.18#23"
   lemma: "Λίβανος"
   why: "Lebanon, as #15."
@@ -986,9 +980,6 @@
 - word: "2chr.30.5#23"
   tag: "N-NSN"
   why: "ὅτι πλῆθος οὐκ ἐποίησεν: the multitude is the subject (it had not kept it as written); read as the object (\"multitude he/she/it did not make\")."
-- word: "2chr.30.5#25"
-  sense: do
-  why: "οὐκ ἐποίησεν κατὰ τὴν γραφήν: had not done according to the writing."
 - word: "2chr.30.9#1"
   sense: because
   why: "ὅτι gives the reason to turn back."
@@ -1052,9 +1043,6 @@
 - word: "2chr.31.18#14"
   sense: because
   why: "ὅτι ἐν πίστει ἥγνισαν: the reason they were enrolled."
-- word: "2chr.31.21#28"
-  sense: do
-  why: "καὶ ἐποίησεν καὶ εὐοδώθη: he did [it] and was prospered."
 - word: "2chr.32.5#18"
   sense: make-strong
   why: "καὶ κατίσχυσεν τὸ ἀνάλημμα: Hezekiah strengthened the rampart, transitive; the intransitive sense made the rampart the subject (\"the rampart grew mighty\", a wrong actor)."
@@ -1077,9 +1065,6 @@
   sense: more
   after: "[are]"
   why: "πλείονες ἢ μετ’ αὐτοῦ: \"more [are] with us than with him\"; verbless, the comparative sense."
-- word: "2chr.32.13#5"
-  sense: do
-  why: "ὅ τι ἐποίησα ... πᾶσι τοῖς λαοῖς: what I did to all the peoples."
 - word: "2chr.32.15#15"
   tag: "V-PAM-2P"
   why: "καὶ μὴ πιστεύετε αὐτῷ: a prohibition in the chain of commands, \"do not believe him\", not the statement \"you do not believe\"."
@@ -1414,9 +1399,6 @@
 - word: "2chr.7.14#8"
   english: "whom"
   why: "ἐφ’ οὓς: the people, persons (λαός counted by the rule as a thing)."
-- word: "2chr.7.14#12"
-  english: "has been called upon"
-  why: "τὸ ὄνομά μου ἐπικέκληται ἐπ’ αὐτούς: a true passive, as 3 Kgdms 8:43; ἐπικαλέω's (voice middle) made the perfect active."
 - word: "2chr.7.17#27"
   tag: "V-AAS-2S"
   why: "ἐὰν ... φυλάξῃ: the aorist subjunctive under ἐάν, \"you guard\", not the future middle."

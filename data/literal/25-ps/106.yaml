@@ -334,7 +334,7 @@
     - ["the sea", 4, 5]
     - ["in", 6]
     - ["ships,", [7, ship, "πλοῖον"]]
-    - ["making", 8]
+    - ["doing", [8, do]]
     - ["labor", 9]
     - ["in", 10]
     - ["many", 12]
@@ -456,8 +456,9 @@
 - verse: 32
   status: draft
   literal:
-    - ["let them raise high", [1, raise-high, "ὑψόω"]]
+    - ["let them raise", [1, raise-high, "ὑψόω"]]
     - ["him", 2]
+    - ["high", {cont: 1}]
     - ["in", 3]
     - ["assemblies", 4]
     - ["of people,", 5]
@@ -564,8 +565,9 @@
     - ["upon", 3]
     - ["rulers,", 4]
     - ["and", 5]
-    - ["he/she/it led astray", [6, lead-astray]]
+    - ["he/she/it led", [6, lead-astray]]
     - ["them", 7]
+    - ["astray", {cont: 6}]
     - ["in", 8]
     - ["untrodden", [9, untrodden, "ἄβατος"]]
     - ["and", 10]

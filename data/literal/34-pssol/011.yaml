@@ -141,10 +141,10 @@
 - verse: 9
   status: draft
   literal:
-    - ["May", 1]
+    - ["May", [1, do]]
     - ["[the]"]
     - ["lord", 2]
-    - ["make", {cont: 1}]
+    - ["do", {cont: 1}]
     - ["which", 3]
     - ["he/she/it spoke", 4]
     - ["upon", 5]

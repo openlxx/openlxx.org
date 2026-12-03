@@ -101,7 +101,7 @@
     - ["will report", 26]
     - ["to you", 27]
     - ["which", 28]
-    - ["you will make.", 29]
+    - ["you will do.", [29, do]]
 
 - verse: 5
   status: draft
@@ -115,7 +115,7 @@
     - ["as many as", 7]
     - ["ever", 8]
     - ["you say", 9]
-    - ["I will make.", 10]
+    - ["I will do.", [10, do]]
 
 - verse: 6
   status: draft
@@ -125,7 +125,7 @@
     - ["into", 3]
     - ["the threshing floor,", 4, [5, threshing-floor, "ἅλων"]]
     - ["and", 6]
-    - ["made", 7]
+    - ["did", [7, do]]
     - ["according to", 8]
     - ["all", 9]
     - ["as many as", 10]
@@ -244,7 +244,7 @@
     - ["as many as", 7]
     - ["ever", 8]
     - ["you say", 9]
-    - ["I will make", 10]
+    - ["I will do", [10, do]]
     - ["to you;", 11]
     - ["for", 13]
     - ["every", [14, every]]
@@ -290,7 +290,7 @@
     - ["let him/her/it be next of kin;", [12, be-next-of-kin, "ἀγχιστεύω"]]
     - ["but", 14]
     - ["if", [13, if]]
-    - ["he/she/it do not wish", 15, 16]
+    - ["he/she/it does not wish", 15, 16]
     - ["to be next of kin for", [17, be-next-of-kin-for, "ἀγχιστεύω"]]
     - ["you,", 18]
     - ["I", 21]
@@ -379,7 +379,7 @@
     - ["all", 16]
     - ["as many as", 17]
     - ["the man", 20, 21]
-    - ["made", 18]
+    - ["did", [18, do]]
     - ["to her.", 19]
 
 - verse: 17

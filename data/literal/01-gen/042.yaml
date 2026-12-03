@@ -336,7 +336,7 @@
     - ["on the third", 4, [6, attributive], 7]
     - ["day,", 5]
     - ["This", 8]
-    - ["make,", 9]
+    - ["do,", [9, do]]
     - ["and", 10]
     - ["you will live;", 11]
     - ["for", 14]
@@ -385,7 +385,7 @@
     - ["not,", 17]
     - ["you will die.", 18]
     - ["But", 20]
-    - ["they made", 19]
+    - ["they did", [19, do]]
     - ["so.", 21]
 
 - verse: 21
@@ -582,7 +582,7 @@
     - ["[is]"]
     - ["this", 28]
     - ["God", [30, unrendered], 31]
-    - ["made", 29]
+    - ["did", [29, do]]
     - ["to us?", 32]
 
 - verse: 29

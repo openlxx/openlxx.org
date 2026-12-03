@@ -8,8 +8,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it turned again", 2]
+    - ["he/she/it turned", 2]
     - ["me", 3]
+    - ["again", {cont: 2}]
     - ["according to", 4]
     - ["the way", 5, 6]
     - ["of the gate", 7, 8]
@@ -392,7 +393,7 @@
     - ["all", 15]
     - ["as many as", 16]
     - ["ever", 17]
-    - ["they make.", 18]
+    - ["they do.", [18, do]]
 
 - verse: 15
   status: draft

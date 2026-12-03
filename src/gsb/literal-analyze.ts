@@ -1924,24 +1924,34 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
     let k: number | F = stretch.find((k) => k > i && isFinite(at(k))) ?? false;
     if (k === false) k = [...stretch].reverse().find((k) => k < i && isFinite(at(k))) ?? false;
     const y = k !== false ? at(k) : false;
+    // (after a subordinator it is iterative, "ever")
+    const afterSub = (wide = false): boolean => {
+      let m = i - 1;
+      let z = at(m);
+      while (z && lemmaIn(z, ...POSTPOSITIVE)) z = at(--m);
+      return (
+        !!z &&
+        (is(z, "R", ...(wide ? ["K"] : [])) ||
+          lemmaIn(z, ...MH_SUBORDINATORS) ||
+          lemmaIn(z, "οὗ", "ὅπου", "ὅθεν") ||
+          // (with a future, after a relative ὅσος or a comparison too:
+          // ὅσας ἂν σφάξουσιν "as many as ever they will slaughter")
+          (wide && lemmaIn(z, "καθότι", "καθά", "καθώς", "ὡς", "ὅτε")))
+      );
+    };
     if (
       y &&
       (mood(y) === "O" ||
         (mood(y) === "I" &&
           ["A", "I", "L"].includes(tagField(tp(y), "tense") as string) &&
-          // (after a subordinator it is iterative, "ever")
-          !(() => {
-            let m = i - 1;
-            let z = at(m);
-            while (z && lemmaIn(z, ...POSTPOSITIVE)) z = at(--m);
-            return (
-              z &&
-              (is(z, "R") || lemmaIn(z, ...MH_SUBORDINATORS) || lemmaIn(z, "οὗ", "ὅπου", "ὅθεν"))
-            );
-          })()))
+          !afterSub()))
     ) {
       v[i] = setSense(x, "unrendered");
       v[k as number] = uPlus(y, { would: true });
+    } else if (y && mood(y) === "I" && tagField(tp(y), "tense") === "F" && !afterSub(true)) {
+      // μόνος ἂν ἀντλήσεις κακά "alone you will draw bad": with a future
+      // indicative ἄν adds nothing English can say (R12.5)
+      v[i] = setSense(x, "unrendered");
     }
   }
   // Article + αὐτός is "the same" (ἐν τῇ αὐτῇ κοιλίᾳ, ὁ δ’ αὐτός, κατὰ τὸ
@@ -4206,9 +4216,9 @@ export function scanNp(
       // an articular participle heading the phrase takes its object along: οἱ
       // ζητοῦντες τὴν ψυχήν μου, οἱ κατοικοῦντες Χανάαν (round 5, R5.1)
       if (
-        participleObject &&
         p &&
-        !lemmaIn(p, lemma(participleObject) as string) &&
+        ((participleObject && !lemmaIn(p, lemma(participleObject) as string)) ||
+          T(u(p, "own-object"))) &&
         // (also a later member's: οἱ φοβούμενοί σε καὶ οἱ γινώσκοντες τὰ μαρτύριά σου)
         (p === head || coord) &&
         arth &&
@@ -5249,8 +5259,21 @@ function markMh(env: Env, units: Unit[]): Unit[] {
         })();
       let kq: number | F;
       const person = (y: U): string | F => tagField(tp(y), "person");
-      if (lemmaIn(nx, "ποτέ")) lest(i, x);
-      else if (
+      if (lemmaIn(nx, "ποτέ")) {
+        // μή ποτε with a present or past indicative asks whether it is so,
+        // "perhaps" (R12): Μή ποτε οὐ βούλεται ἡ γυνή "perhaps ever the woman
+        // does not wish"; with a subjunctive or future, a fear, "lest ever"
+        const kv = firstFinite(i);
+        const yv = kv === false ? false : at(kv);
+        if (
+          yv &&
+          mood(yv) === "I" &&
+          tagField(tp(yv), "tense") !== "F" &&
+          senseOf(env, "μή", "perhaps")
+        )
+          v[i] = uPlus(setSense(x, "perhaps"), { opener: true });
+        else lest(i, x);
+      } else if (
         // οὐδὲν μὴ ποιήσωσιν "nothing will they make at all": μή after a
         // negative pronoun doubles it, as οὐ μή
         p &&
@@ -5880,6 +5903,366 @@ function markSubstantives(env: Env, units: Unit[]): Unit[] {
   });
 }
 
+// ποιέω's objects that are deeds done, not things made: "do" (#72, owner
+// 2026-12-02). Nouns, and neuter adjectives standing alone (τὸ πονηρόν).
+// ponytail: word lists; extend them when a diff shows a deed made.
+const DEED_NOUNS = [
+  "ἔργον",
+  "ἐργασία",
+  "ποίημα",
+  "ῥῆμα",
+  "λόγος",
+  "πρᾶγμα",
+  "κρίμα",
+  "κρίσις",
+  "δίκη",
+  "ἐκδίκησις",
+  "ἔλεος",
+  "ἐλεημοσύνη",
+  "οἰκτιρμός",
+  "χρηστότης",
+  "ἀγαθωσύνη",
+  "δικαιοσύνη",
+  "ἀλήθεια",
+  "θέλημα",
+  "ἐντολή",
+  "νόμος",
+  "πρόσταγμα",
+  "δικαίωμα",
+  "λατρεία",
+  "ἐπιτήδευμα",
+  "ἀνομία",
+  "ἀνόμημα",
+  "ἀδικία",
+  "ἀδίκημα",
+  "ἁμαρτία",
+  "ἁμάρτημα",
+  "παράπτωμα",
+  "παρανομία",
+  "ἀσέβεια",
+  "πονηρία",
+  "κακία",
+  "ἀφροσύνη",
+  "βδέλυγμα",
+  "ἀκαθαρσία",
+  "πορνεία",
+  "ψεῦδος",
+  "δόλος",
+  "φόνος",
+  "ὕβρις",
+  "ὑπερηφανία",
+];
+const DEED_ADJECTIVES = [
+  "πονηρός",
+  "κακός",
+  "ἀγαθός",
+  "καλός",
+  "εὐθής",
+  "ἀρεστός",
+  "δίκαιος",
+  "ἄδικος",
+  "ἄνομος",
+  "μέγας",
+  "θαυμάσιος",
+  "ἔνδοξος",
+  "πολύς",
+  "ὅσιος",
+  "μάταιος",
+  "ψευδής",
+];
+// a neuter pronoun standing alone is a deed: τί ἐποίησας, τοῦτο ποιήσατε,
+// πάντα ὅσα ἐνετείλατο ... ἐποίησεν (not αὐτό "it", which is often a thing)
+const DEED_PRONOUNS = [
+  "οὗτος",
+  "ὅδε",
+  "ἐκεῖνος",
+  "τοιοῦτος",
+  "τίς",
+  "τις",
+  "ὅς",
+  "ὅσος",
+  "ὅστις",
+  "πᾶς",
+  "ἅπας",
+  "οὐδείς",
+  "οὐθείς",
+  "μηδείς",
+];
+// an accusative of manner or time, not an object: ὃν τρόπον ἐποίησεν
+const NOT_OBJECTS = ["τρόπος", "πρωί", "ὀψέ"];
+const DEED_ADVERBS = ["εὖ", "κακῶς", "καλῶς"];
+
+/**
+ * ποιέω "do" or "make" by its object (#72, owner 2026-12-02): "do" when
+ * the object is a deed (τὸ πονηρόν, τὰ ἔργα, κρίμα, ἔλεος, a neuter
+ * pronoun standing alone: τί, τοῦτο, πάντα ὅσα), or when it has none
+ * (οὕτως ἐποίησεν "so he did"); "make" (the default) for a thing made, a
+ * person (ποιήσω σε εἰς ἔθνος), or αὐτό. A passive asks the same of its
+ * subject. An override's sense wins.
+ */
+function markPoieo(env: Env, units: Unit[]): Unit[] {
+  if (!units.some((x) => lemmaIn(x, "ποιέω"))) return units;
+  const n = units.length;
+  const at = (k: number): U => (k >= 0 && k < n ? units[k] : false);
+  // (an accusative after a preposition is its object: κατὰ πάντα)
+  const governed = (k: number): boolean => {
+    // (back over its article and adjectives, not past another noun: ποιήσεις
+    // ἐπὶ τὸ λόγιον κροσούς; a relative has its own: ἐν ᾧ)
+    let j = k - 1;
+    while (
+      !is(at(k), "R", "K") &&
+      at(j) &&
+      ((is(at(j), "T", "A", "D", "S") && agree(at(j), at(k))) ||
+        // (past a name in apposition: διὰ Ἰωναθὰν τὸν πατέρα)
+        (is(at(j), "N") && caseOf(at(j)) === false))
+    )
+      j--;
+    return is(at(j), "PREP");
+  };
+  // the head a word stands for: a noun, or an adjective or pronoun with no
+  // noun of its case beside it (agreeing within two words)
+  const standsAlone = (k: number): boolean =>
+    ![-2, -1, 1, 2].some((d) => is(at(k + d), "N") && agree(at(k), at(k + d)));
+  // (a genitive or dative masculine form is the neuter's too: ἐν πᾶσιν οἷς)
+  const neuterish = (y: U): boolean =>
+    genOf(y) === "N" || (genOf(y) === "M" && ["G", "D"].includes(caseOf(y) as string));
+  // a relative's antecedent: the nominal before it agreeing in gender and number
+  const antecedent = (k: number): number | F => {
+    for (let j = k - 1; j >= Math.max(0, k - 6); j--) {
+      const y = at(j);
+      if (isFinite(y)) return false;
+      if (
+        is(y, "N", "A", "D", "K") &&
+        numOf(y) === numOf(at(k)) &&
+        ([false, genOf(at(k))].includes(genOf(y)) ||
+          (caseOf(y) === caseOf(at(k)) && neuterish(y) && neuterish(at(k)))) &&
+        !is(y, "T")
+      )
+        // (past an adjective to its noun: τὰ σκεύη τὰ χρυσᾶ ἅ)
+        if (is(y, "N") || standsAlone(j)) return j;
+    }
+    return false;
+  };
+  // αὐτός's noun: the nearest noun before it of its gender and number
+  const noun = (k: number): number | F => {
+    for (let j = k - 1; j >= Math.max(0, k - 20); j--) {
+      const y = at(j);
+      if (
+        is(y, "N") &&
+        numOf(y) === numOf(at(k)) &&
+        genOf(y) !== false &&
+        genOf(y) === genOf(at(k))
+      )
+        return j;
+    }
+    return false;
+  };
+  // what a head is: a neuter pronoun standing for a deed ("pronoun"), a deed
+  // ("deed"), a noun for a thing or person ("thing"), or neither
+  type Kind = "pronoun" | "deed" | "weak" | "predicate" | "thing" | "other" | "none";
+  const kind = (k: number, i: number, depth = 0): Kind => {
+    const y = at(k);
+    // a predicate with ὡς: τὴν γῆν ὡς οὐδὲν ἐποίησεν "made as nothing"; a
+    // noun with it is a comparison, no object: ὡσεὶ ξυρὸν ... ἐποίησας δόλον
+    if (lemmaIn(at(k - 1), "ὡς", "ὡσεί", "ὥσπερ")) return is(y, "A") ? "other" : "none";
+    if (is(y, "N")) return lemmaIn(y, ...DEED_NOUNS) ? "deed" : "thing";
+    // a numeral standing alone counts what follows: ποιήσῃ μίαν ἀπὸ πασῶν
+    // τῶν ἐντολῶν "do one", ποιήσει μίαν τῶν τρυγόνων "make one"
+    if (isNumeral(y)) {
+      const j = range(5, k + 1).find((j) => is(at(j), "N"));
+      return j !== undefined && lemmaIn(at(j), ...DEED_NOUNS) ? "deed" : "other";
+    }
+    // a relative stands for its antecedent (ἃ ἐποίησεν after τὰ ἔργα); a
+    // pronoun αὐτός for the noun of its gender and number before it
+    // (τὰ κρίματα ... ποιήσετε αὐτά)
+    const a =
+      depth > 0 ? false : is(y, "R", "K") ? antecedent(k) : lemmaIn(y, "αὐτός") ? noun(k) : false;
+    if (a !== false) {
+      const ka = kind(a, i, 1);
+      return ka === "pronoun" ? "pronoun" : ka;
+    }
+    // (a masculine or feminine adjective standing alone beside the object
+    // is its predicate: μὴ ἀκύρους ποιήσῃς ἐμοὺς λόγους "make my words
+    // invalid")
+    if (
+      is(y, "A") &&
+      !isNumeral(y) &&
+      depth === 0 &&
+      ["M", "F"].includes(genOf(y) as string) &&
+      !is(at(k - 1), "T") &&
+      range(Math.abs(k - i), Math.min(k, i)).every((j) => noPost(at(j)) && !lemmaIn(at(j), "καί"))
+    )
+      return "predicate";
+    if (!neuterish(y) || lemmaIn(y, "αὐτός")) return "other";
+    // (with no article, beside another object, a predicate: τὰ σύμπαντα ἃ
+    // ἐποίησεν καλά "made good")
+    if (is(y, "A") && lemmaIn(y, ...DEED_ADJECTIVES)) return is(at(k - 1), "T") ? "deed" : "weak";
+    return lemmaIn(y, ...DEED_PRONOUNS) ? "pronoun" : "other";
+  };
+  return units.map((x, i) => {
+    if (!lemmaIn(x, "ποιέω") || T(u(x, "sense")) || !is(x, "V")) return x;
+    const passive = tagField(tp(x), "voice") === "P";
+    const inCl = (k: number): boolean =>
+      k !== i && !!at(k) && u(at(k), "cl") === u(x, "cl") && Math.abs(k - i) <= 8;
+    // its object (a passive's subject): the nominals of its case in its clause
+    const heads0 = range(n)
+      .filter(inCl)
+      .filter((k) => {
+        const y = at(k);
+        const c = caseOf(y);
+        const ok = passive
+          ? c === "N" || (c === "A" && genOf(y) === "N")
+          : c === "A" ||
+            // (a relative attracted to its antecedent's case: πάντων ὧν
+            // ἐποίησεν, ταῖς δαμάλεσιν αἷς ἐποίησεν)
+            ((c === "G" || c === "D") && is(y, "R", "K") && k < i) ||
+            // (a neuter noun after a first or second person, tagged
+            // nominative: ποιήσωμεν τείχη)
+            (c === "N" &&
+              is(y, "N") &&
+              genOf(y) === "N" &&
+              k > i &&
+              ["1", "2"].includes(tagField(tp(x), "person") as string));
+        return (
+          ok &&
+          (is(y, "N", "A", "D", "P", "R", "K", "I", "F") ||
+            // (an article before a preposition heads its phrase: ποίησον τὸ
+            // περὶ τῆς ἁμαρτίας)
+            (is(y, "T") &&
+              (is(at(k + 1), "PREP") ||
+                // (or before a word with no case: τὸ πάσχα)
+                (!!at(k + 1) && caseOf(at(k + 1)) === false && !is(at(k + 1), "V", "ADV"))))) &&
+          !lemmaIn(y, ...NOT_OBJECTS) &&
+          // (nor a relative before its noun: ὃν τρόπον ἐποίησας)
+          !(is(y, "R", "K") && is(at(k + 1), "N") && agree(y, at(k + 1))) &&
+          // (not another verb's: no verb between, ποιήσει τὸ πονηρὸν ...
+          // παρελθεῖν τὴν διαθήκην)
+          // (a passive participle takes none: οἱ εὑρεθέντες τὸ φάσεκ)
+          !range(Math.abs(k - i) - 1, Math.min(k, i) + 1).some(
+            (j) =>
+              is(at(j), "V") &&
+              !(k > i && isParticiple(at(j)) && tagField(tp(at(j)), "voice") === "P")
+          ) &&
+          // (nor past καί after it: ἐποίησεν ... καὶ ἰδοὺ ταῦτα γέγραπται;
+          // a second object joined by καί is like the first)
+          !(
+            k > i &&
+            range(k - i - 1, i + 1).some((j) => lemmaIn(at(j), "καί")) &&
+            // (a noun, unless a verb follows it: κακὸν καὶ ὀνειδισμὸν οὐκ ἔλαβεν)
+            (!is(y, "N") ||
+              caseOf(y) === "N" ||
+              range(4, k + 1).some(
+                (j) => is(at(j), "V") && !range(j - k - 1, k + 1).some((m) => lemmaIn(at(m), "καί"))
+              ))
+          ) &&
+          !governed(k) &&
+          (is(y, "N", "R", "K", "P", "F") || standsAlone(k))
+        );
+      });
+    // (a time is not the object beside another: ἓξ ἡμέρας ποιήσεις τὰ ἔργα
+    // σου; alone it is, ἐποίησαν ἑπτὰ ἡμέρας)
+    const time = (k: number): boolean =>
+      lemmaIn(at(k), ...TIME_NOUNS) &&
+      [at(k - 1), at(k - 2)].some((z) => isNumeral(z) || lemmaIn(z, "πᾶς"));
+    const heads = heads0.every(time) ? heads0 : heads0.filter((k) => !time(k));
+    const kinds0 = heads.map((k) => kind(k, i));
+    const kinds = kinds0.filter((k) => k !== "none");
+    const d =
+      // εὖ ποιήσω σε "I will do well to you"
+      [i - 2, i - 1, i + 1, i + 2].some((k) => inCl(k) && lemmaIn(at(k), ...DEED_ADVERBS)) ||
+      kinds.includes("pronoun") ||
+      (!kinds.includes("thing") &&
+        !kinds.includes("predicate") &&
+        (kinds.includes("deed") ||
+          (kinds.includes("weak") &&
+            !heads.some((k, j) => kinds0[j] === "other" && !is(at(k), "P", "F"))))) ||
+      kinds.length === 0;
+    return d && senseOf(env, "ποιέω", "do") ? setSense(x, "do") : x;
+  });
+}
+
+/**
+ * A subjunctive joined by καί or δέ to an ἵνα/ὅπως clause past a comma
+ * keeps its "may" (R12.5): ἵνα ... πορεύησθε, καὶ τὰ κρίματά μου
+ * φυλάξησθε καὶ ποιήσητε "may go, and may guard and may do". Back to the
+ * ἵνα/ὅπως in its sentence, with no finite indicative or imperative, other
+ * subordinator or speech between, and a καί or δέ after the last verb.
+ */
+function markMayCont(units: Unit[]): Unit[] {
+  return units.map((x, i) => {
+    if (!(is(x, "V") && mood(x) === "S") || T(u(x, "prohibit"))) return x;
+    let joined = false;
+    for (let k = i - 1; k >= 0; k--) {
+      const y = units[k];
+      if (isStrongStop(u(y, "post") as string) || T(u(units[k + 1], "speech"))) return x;
+      if (lemmaIn(y, "ἵνα", "ὅπως")) return joined ? uPlus(x, { "may-cont": true }) : x;
+      if (lemmaIn(y, "καί", "δέ") && !joined && !units.slice(k + 1, i).some((z) => is(z, "V")))
+        joined = true;
+      if (isFinite(y) && mood(y) !== "S") return x;
+      if (lemmaIn(y, ...SUBORDINATORS.filter((s) => !["ἵνα", "ὅπως", "μή"].includes(s)))) return x;
+    }
+    return x;
+  });
+}
+
+/**
+ * A passive form that is a true passive even where its sense is rendered
+ * active or middle (R12.4): one with ὑπό + genitive after it in its clause,
+ * within four words (οἱ λελυτρωμένοι ὑπὸ Κυρίου "redeemed by the lord"),
+ * and a perfect of a middle sense with no accusative in its clause
+ * (ἐπικέκληται τὸ ὄνομά μου "my name has been called upon", λελυτρωμένοι
+ * "redeemed").
+ */
+function markAgents(env: Env, units: Unit[]): Unit[] {
+  return units.map((x, i) => {
+    if (!(is(x, "V") && tagField(tp(x), "voice") === "P")) return x;
+    const agent = range(4, i + 1).some(
+      (k) =>
+        k + 1 < units.length &&
+        lemmaIn(units[k], "ὑπό") &&
+        u(units[k], "cl") === u(x, "cl") &&
+        caseOf(units[k + 1]) === "G" &&
+        // (not past a comma: ἀπέστραπται ὀργήν, ὑπ’ αὐτοῦ ἐκάμφθησαν)
+        range(k - i, i).every((j) => noPost(units[j]))
+    );
+    const perfect = ["R", "L"].includes(tagField(tp(x), "tense") as string);
+    const middleNoObject =
+      perfect &&
+      // ponytail: two verbs whose middle is transitive (an intransitive
+      // middle, ἀναπέπαυται "has reposed", stays); list others when a diff
+      // shows a perfect passive made active
+      lemmaIn(x, "λυτρόω", "ἐπικαλέω") &&
+      field(unitSense(env, x), "voice") === "middle" &&
+      !units.some(
+        (y, k) =>
+          y !== x &&
+          u(y, "cl") === u(x, "cl") &&
+          isNominal(y) &&
+          caseOf(y) === "A" &&
+          // (not a neuter, which may be its subject: τὸ ὄνομά μου)
+          (genOf(y) !== "N" || T(u(y, "case-fixed"))) &&
+          // (not a preposition's: ἐφ’ οὓς ἐπικέκληται)
+          !is(units[k - 1], "PREP")
+      );
+    // μιμνῄσκω, rendered active ("remember"), with a thing for subject is
+    // remembered: τὸ ὄνομα Ἰσραὴλ οὐ μὴ μνησθῇ "will not be remembered"
+    // ponytail: one verb; list others when a diff shows a thing acting
+    // (its subject right after it, past an article: a nominative of its
+    // number, or a neuter)
+    const after = is(units[i + 1], "T") ? units[i + 2] : units[i + 1];
+    const thingSubject =
+      lemmaIn(x, "μιμνῄσκω") &&
+      tagField(tp(x), "person") === "3" &&
+      !!after &&
+      is(after, "N") &&
+      ((caseOf(after) === "N" && numOf(after) === numOf(x)) ||
+        (genOf(after) === "N" && ["N", "A"].includes(caseOf(after) as string))) &&
+      !isPersonNoun(env, after) &&
+      !isNameLike(env, after);
+    return agent || middleNoObject || thingSubject ? uPlus(x, { "true-passive": true }) : x;
+  });
+}
+
 /**
  * A relative X has an antecedent in BEFORE (the units before it, nearest
  * first): a nominal agreeing with it in number and gender back to the last
@@ -6490,26 +6873,34 @@ function markNominal(units: Unit[]): Unit[] {
 function verseUnitsByRule(env: Env, ref: string, words: WordRow[]): Unit[] {
   return markNominal(
     markSubjectBefore(
-      markSubstantives(
+      markPoieo(
         env,
-        markClauses(
-          markMh(
-            env,
-            assignVerseContext(
+        markAgents(
+          env,
+          markMayCont(
+            markSubstantives(
               env,
-              markInfinitiveSubjects(
-                env,
-                markGerunds(
+              markClauses(
+                markMh(
                   env,
-                  markOaths(
+                  assignVerseContext(
                     env,
-                    assignHelpers(
+                    markInfinitiveSubjects(
                       env,
-                      markGenitiveAbsolutes(
+                      markGerunds(
                         env,
-                        markAddress(
+                        markOaths(
                           env,
-                          assignRoles(env, collapsePhrases(env, baseUnits(env, ref, words)))
+                          assignHelpers(
+                            env,
+                            markGenitiveAbsolutes(
+                              env,
+                              markAddress(
+                                env,
+                                assignRoles(env, collapsePhrases(env, baseUnits(env, ref, words)))
+                              )
+                            )
+                          )
                         )
                       )
                     )

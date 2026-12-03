@@ -77,7 +77,7 @@
     - ["which", 9]
     - ["I", 10]
     - ["reckon", 11]
-    - ["to make", 12]
+    - ["to do", [12, do]]
     - ["to them,", 13]
     - ["so that", 14]
     - ["they may turn back", [15, turn-back, "ἀποστρέφω"]]
@@ -198,7 +198,7 @@
   literal:
     - ["And", 1]
     - ["Barouch", [3, name, "Βαρούχ"]]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["according to", 4]
     - ["all", 5]
     - ["which", 6]

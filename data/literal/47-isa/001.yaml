@@ -351,7 +351,7 @@
   literal:
     - ["learn", 1]
     - ["good", 2]
-    - ["to make,", 3]
+    - ["to do,", [3, do]]
     - ["seek out", [4, seek-out, "ἐκζητέω"]]
     - ["judgment,", 5]
     - ["deliver", [6, deliver, "ῥύομαι"]]

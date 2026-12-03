@@ -55,8 +55,9 @@
     - ["most high", [3, unrendered], [5, attributive], [6, most-high, "ὕψιστος"]]
     - ["God,", 4]
     - ["God", [7, unrendered], 8]
-    - ["having done kindness", [9, attributive], [10, do-kindness, "εὐεργετέω"]]
-    - ["me.", 11]
+    - ["having done", [9, attributive], [10, do-kindness, "εὐεργετέω"]]
+    - ["me", 11]
+    - ["kindness.", {cont: 10}]
     - ["Interlude.", [12, interlude, "διάψαλμα"]]
 
 - verse: 4

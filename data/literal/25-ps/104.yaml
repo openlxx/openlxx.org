@@ -267,8 +267,9 @@
     - ["ruler", 6]
     - ["of peoples,", 7]
     - ["and", 8]
-    - ["let go", [9, let-go]]
-    - ["him;", 10]
+    - ["let", [9, let-go]]
+    - ["him", 10]
+    - ["go;", {cont: 9}]
 
 - verse: 21
   status: draft
@@ -553,8 +554,9 @@
     - ["and", 5]
     - ["bread", 6]
     - ["of heaven", 7]
-    - ["he/she/it filled full", 8]
-    - ["them.", 9]
+    - ["he/she/it filled", 8]
+    - ["them", 9]
+    - ["full.", {cont: 8}]
 
 - verse: 41
   status: draft

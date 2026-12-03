@@ -56,6 +56,7 @@ import {
   isParticiple,
   isPersonNoun,
   isSentenceEnd,
+  isStrongStop,
   lemma,
   lemmaIn,
   mood,
@@ -985,7 +986,9 @@ function npInternalMoves(env: Env, span0: Unit[]): Unit[] {
       const s = lsc(
         lsc(span, i, uPlus(x, { role: "the-one" })),
         k,
-        uPlus(cur[k], { moved: true, helper: "" })
+        // (its object goes with it when the phrase moves as a subject: ὁ τὸ
+        // πῦρ ἐκκαύσας "the [one] having kindled the fire will make good")
+        uPlus(cur[k], { moved: true, helper: "", "own-object": true })
       );
       span = move(s, k, i + 1);
       i += 2;
@@ -1678,6 +1681,59 @@ const PARTICLES = [
   "loose",
 ];
 
+/**
+ * Last words of a multi-word gloss that take the object after them, as a
+ * preposition: "look upon him", "have mercy on him", "listen to me". Any
+ * other multi-word gloss puts an object pronoun after its first word (R12.1):
+ * "set it ablaze", "make me live", "give them to drink", "call you happy".
+ */
+const PREPOSITION_LAST = [
+  "between",
+  "upon",
+  "on",
+  "with",
+  "against",
+  "to",
+  "for",
+  "at",
+  "of",
+  "by",
+  "after",
+  "under",
+  "before",
+  "beside",
+  "into",
+  "from",
+  "among",
+  "toward",
+  "within",
+  "over",
+  "through",
+  "around",
+  "in",
+];
+// (nor a gloss whose first word takes no object: "be wary", "become angry",
+// "come to be", "keep feast", or is an adverb: "utterly consume them")
+const NO_OBJECT_HEADS = [
+  "be",
+  "become",
+  "come",
+  "go",
+  "grow",
+  "get",
+  "keep",
+  "fall",
+  "stay",
+  "seem",
+  "escape",
+];
+const takesObjectBefore = (head: string, tail: string): boolean =>
+  PARTICLES.includes(tail) ||
+  (tail !== "" &&
+    !PREPOSITION_LAST.includes(tail.split(" ").slice(-1)[0] as string) &&
+    !NO_OBJECT_HEADS.includes(head) &&
+    !head.endsWith("ly"));
+
 /** Verbs whose last word is a preposition taking the object: "step over it". */
 // ponytail: a word list; extend it when a diff shows "watch her over"
 const PREPOSITION_TAILS = [
@@ -1704,14 +1760,15 @@ const PREPOSITION_TAILS = [
 function placeParticles(env: Env, span0: Unit[]): Unit[] {
   let span = span0;
   let i = 0;
-  while (i < span.length - 1) {
+  // (to the last unit: a verb ending its span drops a stranded preposition)
+  while (i < span.length) {
     const x = span[i];
     // (past an unrendered ἄν: ἐξαπέστειλα ἄν σε "would have sent you out")
     const skip =
       lemmaIn(span[i + 1], "ἄν") && u(span[i + 1], "sense") === "unrendered" && i + 2 < span.length
         ? 1
         : 0;
-    const nx = listRef(span, i + 1 + skip);
+    const nx = i + 1 + skip < span.length ? listRef(span, i + 1 + skip) : false;
     const base =
       is(x, "V") && !T(u(x, "let-rest")) && !T(u(x, "english")) && unitSense(env, x)
         ? verbBase(unitSense(env, x))
@@ -1720,8 +1777,10 @@ function placeParticles(env: Env, span0: Unit[]): Unit[] {
       base !== false && !PREPOSITION_TAILS.includes(`${base[0]} ${base[1]}`) ? base[1] : false;
     if (
       tail !== false &&
-      PARTICLES.includes(tail) &&
+      takesObjectBefore(base === false ? "" : base[0], tail) &&
       is(nx, "P", "F") &&
+      // (not a pronoun with a supplied word of its own: "hold sway [over] them")
+      (PARTICLES.includes(tail) || !T(u(nx, "before"))) &&
       caseOf(nx) === "A" &&
       u(nx, "role") !== "possessive" &&
       // (not an infinitive's subject moved before it: "drew near him to die")
@@ -1749,6 +1808,35 @@ function placeParticles(env: Env, span0: Unit[]): Unit[] {
         ...span.slice(i + 2 + skip),
       ];
       i += 3 + skip;
+    } else if (
+      // ἐλεέω with no object: "I will not have mercy." (not "have mercy
+      // on."): a gloss ending in a preposition drops it at the end of its
+      // clause when nothing in the clause but its subject could be its object
+      tail !== false &&
+      tail !== "" &&
+      !PARTICLES.includes(tail) &&
+      // (only these, which do not stand without an object; "pass by", "go
+      // through" do, and a passive keeps its own: "will be had mercy on")
+      ["on", "at", "to", "of", "from", "with"].includes(tail.split(" ").slice(-1)[0] as string) &&
+      !(
+        tagField(tp(x), "voice") === "P" &&
+        (!isActiveVoice(unitSense(env, x), tagField(tp(x), "tense")) || T(u(x, "true-passive")))
+      ) &&
+      // (at a sentence's end or before καί; not before a comma, past which
+      // the object may come: εἰσάκουσον, δέσποτα, τῆς προσευχῆς)
+      (isStrongStop(u(x, "post") as string) || (noPost(x) && is(span[i + 1], "CONJ"))) &&
+      !span.some(
+        (y) =>
+          y !== x &&
+          u(y, "cl") === u(x, "cl") &&
+          isNominal(y) &&
+          !isParticiple(y) &&
+          caseOf(y) !== "N" &&
+          caseOf(y) !== false
+      )
+    ) {
+      span = lsc(span, i, uPlus(x, { "no-prep": true }));
+      i++;
     } else i++;
   }
   return span;
@@ -2314,7 +2402,9 @@ function findSubjects(env: Env, span0: Unit[]): Unit[] {
     const spanBefore = take(orig, i);
     let x = uPlus(x0, {
       "subj-done": true,
-      may: mood(x0) === "S" && spanBefore.some((y) => lemmaIn(y, "ἵνα", "ὅπως")),
+      may:
+        mood(x0) === "S" &&
+        (spanBefore.some((y) => lemmaIn(y, "ἵνα", "ὅπως")) || T(u(x0, "may-cont"))),
       // an optative of wish in a main clause: "may God give"
       wish:
         mood(x0) === "O" &&
@@ -2541,6 +2631,7 @@ function findSubjects(env: Env, span0: Unit[]): Unit[] {
           may:
             mood(x) === "S" &&
             (spBefore.some((y) => lemmaIn(y, "ἵνα", "ὅπως")) ||
+              T(u(x, "may-cont")) ||
               (!T(u(x, "in-question")) &&
                 spBefore.some((y) => isInterrogative(y) && u(y, "cl") === u(x, "cl")))),
           // (ἢ τί λαλήσωμεν; "or what shall we speak?": a deliberative
@@ -4000,23 +4091,38 @@ function verbEnglish(env: Env, x: Unit): VerbEnglish {
   // (an override's subject "they" on a singular verb: "they were", not "they was")
   const number = an !== false ? an : u(x, "subject") === "they" ? "P" : tn !== false ? tn : "S";
   const be = head === "be";
-  const passive = voice === "P" && !isActiveVoice(sense, tense0) && !be;
+  // (a sense rendered active keeps a true passive: one with ὑπό + genitive,
+  // οἱ λελυτρωμένοι ὑπὸ Κυρίου "redeemed by the lord"; a neuter perfect
+  // participle, a thing acted on, τὰ κεκρυμμένα "the hidden [things]")
+  const truePassive =
+    T(u(x, "true-passive")) ||
+    (m === "P" && (tense0 === "R" || tense0 === "L") && genOf(x) === "N");
+  const passive = voice === "P" && (!isActiveVoice(sense, tense0) || truePassive) && !be;
   const neg = T(u(x, "neg"));
-  const oida = lemmaIn(x, "οἶδα");
+  // (ἔοικα too, a perfect with a present sense: ὡς ἔοικεν "as it is likely")
+  const oida = lemmaIn(x, "οἶδα", "ἔοικα");
   const tense = oida && tense0 === "R" ? "P" : oida && tense0 === "L" ? "A" : tense0;
   const not = neg ? "not" : false;
   const subj = u(x, "subj");
   // no-tail: the particle ("out" of "send out") goes after the object pronoun
   const w = (...parts: unknown[]): string =>
-    nonEmpty([...parts, T(u(x, "no-tail")) ? "" : tail]).join(" ");
+    nonEmpty([
+      ...parts,
+      T(u(x, "no-tail")) ? "" : T(u(x, "no-prep")) ? tail.split(" ").slice(0, -1).join(" ") : tail,
+    ]).join(" ");
   const negAux = (aux: string, ...rest: unknown[]): string => w(aux, not, ...rest);
   const simple = (form: string, doForm: string): string =>
     // one-word finite form; negation and a question take do-support
-    neg || T(u(x, "question")) ? w(doForm, not, head) : w(form);
+    // (ποιέω "do" in a question not inverted: "what did?", not "what did do?")
+    (neg || T(u(x, "question"))) &&
+    !(head === "do" && !neg && !T(u(x, "let-rest")) && !(typeof subj === "string" && subj !== ""))
+      ? w(doForm, not, head)
+      : w(form);
   const participial = (): string => {
     if (tense === "A") return passive ? w(not, "having been", pp) : w(not, "having", pp);
     if (tense === "R") return passive ? w(not, pp) : w(not, "having", pp);
-    if (tense === "F") return w(not, "about to", head);
+    // (a future passive stays passive: ποιηθησόμενον "about to be done")
+    if (tense === "F") return passive ? w(not, "about to be", pp) : w(not, "about to", head);
     return passive ? w(not, "being", pp) : w(not, englishIng(head));
   };
   const infinitival = (): string => {
@@ -4074,7 +4180,13 @@ function verbEnglish(env: Env, x: Unit): VerbEnglish {
     // ἐὰν μὴ ᾖ "if he/she/it not be" (a prohibition stays "do not be")
     if (be && neg && !T(u(x, "prohibit"))) return [false, w("not", head)];
     // (μὴ πτοηθῆτε "do not be terrified": a passive prohibition takes "do")
-    const doNot = neg ? "do not" : false;
+    // (ὃς ἂν μὴ ἔλθῃ "who ever does not come": a third singular that is no
+    // prohibition takes "does", not the command's "do", R12)
+    const doNot = neg
+      ? person === "3" && number === "S" && !T(u(x, "prohibit"))
+        ? "does not"
+        : "do not"
+      : false;
     return [false, passive ? w(T(u(x, "prohibit")) ? doNot : not, "be", pp) : w(doNot, head)];
   }
   if (T(u(x, "would"))) {

@@ -64,8 +64,9 @@
     - ["Because of", [1, because-of]]
     - ["this", 2]
     - ["I said,", 3]
-    - ["Let go", [4, let-go]]
-    - ["me,", 5]
+    - ["Let", [4, let-go]]
+    - ["me", 5]
+    - ["go,", {cont: 4}]
     - ["bitterly", 6]
     - ["I will weep;", [7, weep, "κλαίω"]]
     - ["do not make strong", 8, 9]
@@ -453,8 +454,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["I will set up pillar", [2, set-up-pillar, "στηλόω"]]
+    - ["I will set", [2, set-up-pillar, "στηλόω"]]
     - ["him", 3]
+    - ["up pillar", {cont: 2}]
     - ["ruler", 4]
     - ["in", 5]
     - ["faithful", 7]

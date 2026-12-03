@@ -47,7 +47,7 @@
   status: draft
   literal:
     - ["whenever", 1]
-    - ["you make", 2]
+    - ["you do", [2, do]]
     - ["the glorious;", 3, [4, glorious, "ἔνδοξος"]]
     - ["trembling", 5]
     - ["will take", 6]
@@ -72,7 +72,7 @@
     - ["your", 17]
     - ["works", [15, absorbed], 16]
     - ["which", 18]
-    - ["you will make", 19]
+    - ["you will do", [19, do]]
     - ["to the [ones] waiting", 20, [21, wait, "ὑπομένω"]]
     - ["mercy.", 22]
 
@@ -80,7 +80,7 @@
   status: draft
   literal:
     - ["He/she/it will meet with", [1, meet-with, "συναντάω"]]
-    - ["the [ones] making", 2, 3]
+    - ["the [ones] doing", 2, [3, do]]
     - ["the righteous,", 4, 5]
     - ["and", 6]
     - ["of your", 9]

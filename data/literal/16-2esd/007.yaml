@@ -177,7 +177,7 @@
     - ["to seek", 7]
     - ["the law", 8, 9]
     - ["and", 10]
-    - ["to make", 11]
+    - ["to do", [11, do]]
     - ["and", 12]
     - ["to teach", 13]
     - ["in", 14]
@@ -372,12 +372,12 @@
     - ["of the silver", 12, 13]
     - ["and", 14]
     - ["of the gold", 15, 16]
-    - ["to make?", 17]
+    - ["to do?", [17, do]]
     - ["As", 18]
     - ["pleasing", 19]
     - ["to your", 22]
     - ["God", [20, absorbed], 21]
-    - ["make.", 23]
+    - ["do.", [23, do]]
 
 - verse: 19
   status: draft
@@ -567,7 +567,7 @@
     - ["who", 3]
     - ["ever", 4]
     - ["not be", 5, 6]
-    - ["making", 7]
+    - ["doing", [7, do]]
     - ["law", 8]
     - ["of God", [9, unrendered], 10]
     - ["and", 11]

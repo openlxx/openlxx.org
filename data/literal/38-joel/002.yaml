@@ -518,7 +518,7 @@
     - ["[the]"]
     - ["lord", 8]
     - ["magnified", 7]
-    - ["to make.", [9, infinitive], 10]
+    - ["to do.", [9, infinitive], [10, do]]
 
 - verse: 22
   status: draft
@@ -623,7 +623,7 @@
     - ["the name", 8, 9]
     - ["of the lord your God,", 10, 11, 12, 13]
     - ["which", 14]
-    - ["he/she/it made", 15]
+    - ["he/she/it did", [15, do]]
     - ["with", 16]
     - ["you", 17]
     - ["into", 18]

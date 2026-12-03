@@ -89,7 +89,7 @@
     - ["in", 3]
     - ["every", [4, every]]
     - ["[thing]"]
-    - ["made", [5, make, "ποιέω"]]
+    - ["done", [5, do, "ποιέω"]]
     - ["under", 6]
     - ["the sun", 7, 8]
     - ["that", 9]
@@ -193,7 +193,7 @@
     - ["age", 23]
     - ["in", 24]
     - ["all", 25]
-    - ["the [one] made", 26, [27, make, "ποιέω"]]
+    - ["the [one] done", 26, [27, do, "ποιέω"]]
     - ["under", 28]
     - ["the sun.", 29, 30]
 

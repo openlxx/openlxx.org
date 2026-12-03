@@ -651,7 +651,7 @@
     - ["my", 15]
     - ["ears,", [13, absorbed], 14]
     - ["so", 16]
-    - ["I will make", 17]
+    - ["I will do", [17, do]]
     - ["to you;", 18]
 
 - verse: 29
@@ -794,7 +794,7 @@
     - ["lord", 2]
     - ["spoke,", 3]
     - ["if", 4]
-    - ["I do not make", 5, 7]
+    - ["I do not do", 5, [7, do]]
     - ["so", 6]
     - ["to this", 12]
     - ["evil", [8, absorbed], [10, attributive], 11]

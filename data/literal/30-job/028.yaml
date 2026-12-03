@@ -345,7 +345,7 @@
   status: draft
   literal:
     - ["when", 1]
-    - ["he/she/it made;", 2]
+    - ["he/she/it did;", [2, do]]
     - ["so", 3]
     - ["having seen", 4]
     - ["he numbered,", [5, number, "ἀριθμέω"]]

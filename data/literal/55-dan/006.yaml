@@ -600,8 +600,9 @@
     - ["from", 26]
     - ["the lions,", 27, 28]
     - ["and", 29]
-    - ["they have not made useless", 30, [31, make-useless, "ἀχρειόω"]]
-    - ["you?", 32]
+    - ["they have not made", 30, [31, make-useless, "ἀχρειόω"]]
+    - ["you", 32]
+    - ["useless?", {cont: 31}]
 
 - verse: 21
   status: draft

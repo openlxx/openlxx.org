@@ -303,7 +303,7 @@
     - ["will say,", [26, say, "λέγω"]]
     - ["As", 27]
     - ["what", 28]
-    - ["did you make", 29]
+    - ["did you do", [29, do]]
     - ["so?", 30]
 
 - verse: 11
@@ -535,7 +535,7 @@
     - ["to yourselves", 7]
     - ["counsel", 8]
     - ["what", 9]
-    - ["we may make.", 10]
+    - ["we may do.", [10, do]]
 
 - verse: 21
   status: draft

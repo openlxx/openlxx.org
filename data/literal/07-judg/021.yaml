@@ -143,7 +143,7 @@
   status: draft
   literal:
     - ["what", 1]
-    - ["shall we make", 2]
+    - ["shall we do", [2, do]]
     - ["to them", 3]
     - ["to the surplus", 4, [5, surplus, "περισσός"]]
     - ["to the [ones] having been left behind", 6, [7, leave-behind, "ὑπολείπω"]]
@@ -242,7 +242,7 @@
   literal:
     - ["And", 1]
     - ["this", 2]
-    - ["you will make;", 3]
+    - ["you will do;", [3, do]]
     - ["every", [4, every]]
     - ["male", 5]
     - ["and", 6]
@@ -256,7 +256,7 @@
     - ["the virgins", 13, [15, virgin, "παρθένος"]]
     - ["you will preserve.", [16, preserve, "περιποιέω"]]
     - ["And", 17]
-    - ["they made", 18]
+    - ["they did", [18, do]]
     - ["so;", 19]
 
 - verse: 12
@@ -364,7 +364,7 @@
     - ["of the gathering", 5, 6]
     - ["said,", 2]
     - ["What", 7]
-    - ["shall we make", 8]
+    - ["shall we do", [8, do]]
     - ["to the surplus", 9, [10, surplus, "περισσός"]]
     - ["into", 11]
     - ["women?", 12]
@@ -513,7 +513,7 @@
     - ["we will say", [16, say, "λέγω"]]
     - ["to them,", 17]
     - ["Mercy", 18]
-    - ["make", 19]
+    - ["do", [19, do]]
     - ["to us", 20]
     - ["them,", 21]
     - ["because", [22, because]]
@@ -538,7 +538,7 @@
     - ["And", 1]
     - ["the sons", 4, 5]
     - ["of Beniamin", 6]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["so,", 3]
     - ["and", 7]
     - ["took", 8]
@@ -608,4 +608,4 @@
     - ["the upright", 12, [13, upright, "εὐθής"]]
     - ["in sight of", 14]
     - ["him", 15]
-    - ["was making.", 16]
+    - ["was doing.", [16, do]]

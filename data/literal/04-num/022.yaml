@@ -31,7 +31,7 @@
     - ["all", 6]
     - ["as many as", 7]
     - ["Israel", 9]
-    - ["made", 8]
+    - ["did", [8, do]]
     - ["to the Amorraios,", 10, [11, name, "Ἀμορραῖος"]]
 
 - verse: 3
@@ -391,7 +391,7 @@
     - ["as many as", 6]
     - ["ever", 7]
     - ["you say", 8]
-    - ["I will make", 9]
+    - ["I will do", [9, do]]
     - ["to you;", 10]
     - ["and", 11]
     - ["come here", 12]
@@ -424,7 +424,7 @@
     - ["to transgress", [22, transgress, "παραβαίνω"]]
     - ["the utterance", 23, 24]
     - ["of the lord God,", 25, 26, 27]
-    - ["to make", 28]
+    - ["to do", [28, do]]
     - ["it", 29]
     - ["small", 30]
     - ["or", 31]
@@ -482,7 +482,7 @@
     - ["to", [26, to]]
     - ["you,", 27]
     - ["this", 28]
-    - ["you will make.", 29]
+    - ["you will do.", [29, do]]
 
 - verse: 21
   status: draft
@@ -655,7 +655,7 @@
     - ["says", 10]
     - ["to Balaam,", [11, unrendered], 12]
     - ["What", 13]
-    - ["did I make", 14]
+    - ["did I do", [14, do]]
     - ["to you", 15]
     - ["that", 16]
     - ["you have hit", [17, hit, "παίω"]]
@@ -704,7 +704,7 @@
     - ["until", 18]
     - ["the today", 19, 20]
     - ["day?", 21]
-    - ["Did I make", [22, question], 25]
+    - ["Did I do", [22, question], [25, do]]
     - ["with disdain", [23, disdain, "ὑπερόρασις"]]
     - ["having overlooked", [24, overlook, "ὑπεροράω"]]
     - ["to you", 26]

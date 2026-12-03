@@ -138,7 +138,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["the [one] making", 1, 2]
+    - ["the [one] doing", 1, [2, do]]
     - ["great", 3]
     - ["and", 4]
     - ["untraceable,", [5, untraceable, "ἀνεξιχνίαστος"]]
@@ -262,7 +262,7 @@
     - ["For", 2]
     - ["he", 1]
     - ["to ache", [3, ache, "ἀλγέω"]]
-    - ["makes", 4]
+    - ["does", [4, do]]
     - ["and", 5]
     - ["again", 6]
     - ["he/she/it restores;", [7, restore, "ἀποκαθίστημι"]]

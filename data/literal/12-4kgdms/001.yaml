@@ -545,7 +545,7 @@
     - ["of the words", 4, 5]
     - ["of Ochozeias", [6, name, "Ὀχοζείας"]]
     - ["which", 7]
-    - ["he/she/it made,", 8]
+    - ["he/she/it did,", [8, do]]
     - ["not", 9]
     - ["behold", [10, behold]]
     - ["these", 11]
@@ -582,7 +582,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in sight of", 5]
     - ["[the]"]

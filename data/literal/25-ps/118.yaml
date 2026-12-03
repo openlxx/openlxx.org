@@ -407,8 +407,9 @@
     - ["to your", 4]
     - ["witnesses;", [2, absorbed], [3, witness, "μαρτύριον"]]
     - ["lord,", 5]
-    - ["do not put to shame", 6, [8, put-to-shame, "καταισχύνω"]]
-    - ["me.", 7]
+    - ["do not put", 6, [8, put-to-shame, "καταισχύνω"]]
+    - ["me", 7]
+    - ["to shame.", {cont: 8}]
 
 - verse: 32
   status: draft
@@ -494,8 +495,9 @@
     - ["in", 9]
     - ["your", 12]
     - ["way", [10, absorbed], 11]
-    - ["make live", [13, make-live, "ζάω"]]
-    - ["me.", 14]
+    - ["make", [13, make-live, "ζάω"]]
+    - ["me", 14]
+    - ["live.", {cont: 13}]
 
 - verse: 38
   status: draft
@@ -533,8 +535,9 @@
     - ["in", 6]
     - ["your", 9]
     - ["righteousness", [7, absorbed], 8]
-    - ["make live", [10, make-live, "ζάω"]]
-    - ["me.", 11]
+    - ["make", [10, make-live, "ζάω"]]
+    - ["me", 11]
+    - ["live.", {cont: 10}]
 
 - verse: 41
   status: draft
@@ -856,7 +859,7 @@
   status: draft
   literal:
     - ["Kindliness", 1]
-    - ["you made", 2]
+    - ["you did", [2, do]]
     - ["with", 3]
     - ["your", 6]
     - ["bondman,", [4, absorbed], [5, bondman, "δοῦλος"]]
@@ -1143,7 +1146,7 @@
     - ["bondman", [5, absorbed], [6, bondman, "δοῦλος"]]
     - ["are?", 2]
     - ["When", 8]
-    - ["will you make", 9]
+    - ["will you do", [9, do]]
     - ["to me", 10]
     - ["out of", 11]
     - ["the [ones] chasing", 12, [13, chase, "καταδιώκω"]]
@@ -1272,8 +1275,9 @@
     - ["because", [10, because]]
     - ["in", 11]
     - ["them", 12]
-    - ["you made live", [13, make-live, "ζάω"]]
-    - ["me,", 14]
+    - ["you made", [13, make-live, "ζάω"]]
+    - ["me", 14]
+    - ["live,", {cont: 13}]
     - ["lord.", 15]
 
 - verse: 94
@@ -1329,8 +1333,9 @@
     - ["Beyond", 1]
     - ["my", 4]
     - ["enemies", [2, absorbed], 3]
-    - ["you made wise", [5, make-wise, "σοφίζω"]]
+    - ["you made", [5, make-wise, "σοφίζω"]]
     - ["me", 6]
+    - ["wise", {cont: 5}]
     - ["your", 9]
     - ["commandments,", [7, absorbed], 8]
     - ["because", [10, because]]
@@ -1457,8 +1462,9 @@
     - ["until", 2]
     - ["exceedingly;", 3]
     - ["lord,", 4]
-    - ["make live", [5, make-live, "ζάω"]]
+    - ["make", [5, make-live, "ζάω"]]
     - ["me", 6]
+    - ["live", {cont: 5}]
     - ["according to", 7]
     - ["your", 10]
     - ["oracle.", [8, absorbed], [9, oracle, "λόγιον"]]
@@ -1580,11 +1586,13 @@
     - ["your", 5]
     - ["oracle", [3, absorbed], [4, oracle, "λόγιον"]]
     - ["and", 6]
-    - ["make live", [7, make-live, "ζάω"]]
-    - ["me,", 8]
+    - ["make", [7, make-live, "ζάω"]]
+    - ["me", 8]
+    - ["live,", {cont: 7}]
     - ["and", 9]
-    - ["do not put to shame", 10, [11, put-to-shame, "καταισχύνω"]]
+    - ["do not put", 10, [11, put-to-shame, "καταισχύνω"]]
     - ["me", 12]
+    - ["to shame", {cont: 11}]
     - ["from", 13]
     - ["my", 16]
     - ["expectation.", [14, absorbed], 15]
@@ -1652,7 +1660,7 @@
 - verse: 121
   status: draft
   literal:
-    - ["I made", 1]
+    - ["I did", [1, do]]
     - ["decision", 2]
     - ["and", 3]
     - ["righteousness,", 4]
@@ -1693,7 +1701,7 @@
 - verse: 124
   status: draft
   literal:
-    - ["Make", 1]
+    - ["Do", [1, do]]
     - ["with", 2]
     - ["your", 5]
     - ["bondman", [3, absorbed], [4, bondman, "δοῦλος"]]
@@ -1725,7 +1733,7 @@
   status: draft
   literal:
     - ["Season", 1]
-    - ["to make", [2, infinitive], 3]
+    - ["to do", [2, infinitive], [3, do]]
     - ["to the lord;", 4, 5]
     - ["they broke up", [6, break-up, "διασκεδάζω"]]
     - ["your", 9]
@@ -1970,8 +1978,9 @@
     - ["enlighten", [8, enlighten, "συνετίζω"]]
     - ["me", 9]
     - ["and", 10]
-    - ["make live", [11, make-live, "ζάω"]]
-    - ["me.", 12]
+    - ["make", [11, make-live, "ζάω"]]
+    - ["me", 12]
+    - ["live.", {cont: 11}]
 
 - verse: 145
   status: draft
@@ -2039,8 +2048,9 @@
     - ["according to", 10]
     - ["your", 13]
     - ["decision", [11, absorbed], 12]
-    - ["make live", [14, make-live, "ζάω"]]
-    - ["me.", 15]
+    - ["make", [14, make-live, "ζάω"]]
+    - ["me", 15]
+    - ["live.", {cont: 14}]
 
 - verse: 150
   status: draft
@@ -2109,8 +2119,9 @@
     - ["because of", [8, because-of]]
     - ["your", 11]
     - ["word", [9, absorbed], 10]
-    - ["make live", [12, make-live, "ζάω"]]
-    - ["me.", 13]
+    - ["make", [12, make-live, "ζάω"]]
+    - ["me", 13]
+    - ["live.", {cont: 12}]
 
 - verse: 155
   status: draft
@@ -2136,8 +2147,9 @@
     - ["according to", 7]
     - ["your", 10]
     - ["decisions", [8, absorbed], 9]
-    - ["make live", [11, make-live, "ζάω"]]
-    - ["me.", 12]
+    - ["make", [11, make-live, "ζάω"]]
+    - ["me", 12]
+    - ["live.", {cont: 11}]
 
 - verse: 157
   status: draft
@@ -2180,8 +2192,9 @@
     - ["in", 8]
     - ["your", 11]
     - ["mercy", [9, absorbed], 10]
-    - ["make live", [12, make-live, "ζάω"]]
-    - ["me.", 13]
+    - ["make", [12, make-live, "ζάω"]]
+    - ["me", 13]
+    - ["live.", {cont: 12}]
 
 - verse: 160
   status: draft

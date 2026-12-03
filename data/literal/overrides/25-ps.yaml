@@ -4,18 +4,6 @@
 #   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
 # Titles (coordinator): recurring formulas made to read alike
 
-- word: "ps.44.1#6"
-  english: "about to be altered"
-  why: "Future passive participle ἀλλοιωθησομένων, \"the [ones] about to be altered\"; the rules render it active (rule fault, ursinia-vff.69). Same in every title that has it: Ps 44:1, 59:1, 68:1, 79:1."
-- word: "ps.59.1#5"
-  english: "about to be altered"
-  why: "Future passive participle ἀλλοιωθησομένοις, as in Ps 44:1."
-- word: "ps.68.1#6"
-  english: "about to be altered"
-  why: "Future passive participle ἀλλοιωθησομένων, as in Ps 44:1."
-- word: "ps.79.1#6"
-  english: "about to be altered"
-  why: "Future passive participle ἀλλοιωθησομένων, as in Ps 44:1."
 - word: "ps.61.1#4"
   sense: on-behalf-of
   why: "ὑπὲρ Ἰδιθούν: the indeclinable name was read as an accusative (\"beyond\"); the title formula ὑπέρ + genitive is \"on behalf of\" (Ps 8:1, 52:1)."
@@ -328,9 +316,6 @@
 - word: "ps.142.9#11"
   tag: "V-2AAI-1S"
   why: "κατέφυγον: the psalmist speaks (ἐξελοῦ με ... πρὸς σέ), first singular, not \"they\"."
-- word: "ps.142.10#4"
-  sense: do
-  why: "τοῦ ποιεῖν τὸ θέλημά σου: doing a will is a deed, \"do\"."
 - word: "ps.142.10#8"
   sense: because
   why: "ὅτι gives the reason: \"because you are my God\"."
@@ -415,9 +400,6 @@
 - word: "ps.147.2#1"
   sense: because
   why: "ὅτι gives the reason for the call to praise."
-- word: "ps.147.9#2"
-  sense: do
-  why: "οὐκ ἐποίησεν οὕτως: \"did not do so\", a deed."
 - word: "ps.147.9#9"
   english: "his/its"
   why: "τὰ κρίματα αὐτοῦ: αὐτοῦ is not ἔθνει's (the nearest noun gave \"its\"); open form."
@@ -1132,8 +1114,8 @@
   why: "τοῖς περισσῶς ποιοῦσιν: the article of the participle past its adverb; the rules gave \"to the excessively to making\"."
 - word: "ps.30.24#16"
   tag: "V-PAP-DPM"
-  english: "making"
-  why: "τοῖς περισσῶς ποιοῦσιν: the dative participle with its article, not the indicative \"they make\"; the helper is on the article."
+  english: "doing"
+  why: "τοῖς περισσῶς ποιοῦσιν: the dative participle with its article, not the indicative \"they do\"; the helper is on the article. ποιέω \"do\": its object is ὑπερηφανίαν, a deed."
 - word: "ps.31.1#5"
   tag: "R-GPM"
   english: "of whom"
@@ -2289,7 +2271,6 @@
   why: "ἀφῆκαν τὰ κατάλοιπα τοῖς νηπίοις αὐτῶν: they let go (left) the residue to their infants, not \"forgave\"."
 - word: "ps.16.14#18"
   tag: "V-RPP-GPN"
-  english: "hidden"
   why: "τῶν κεκρυμμένων σου: your hidden [things], a perfect passive; κρύπτω's (voice active) made it \"the [ones] having hidden\" (false voice)."
 - word: "ps.17.3#1"
   after: "[is]"
@@ -3943,9 +3924,6 @@
 - word: "ps.49.19#4"
   subject: ""
   why: "τὸ στόμα σου is the stated subject of ἐπλεόνασεν; no second pronoun (rule fault ursinia-vff.69 (2))."
-- word: "ps.49.21#2"
-  sense: do
-  why: "ταῦτα ἐποίησας: \"these you did\", of deeds."
 - word: "ps.49.22#12"
   sense: not
   why: "καὶ μὴ ᾖ ὁ ῥυόμενος continues the μή ποτε clause: \"and the [one] delivering not be\"; a second \"lest\" reversed the sense (fearing that a deliverer exists)."
@@ -3961,9 +3939,6 @@
 - word: "ps.50.6#3"
   tag: "V-2AAI-1S"
   why: "ἥμαρτον: the psalmist, \"I sinned\" (καὶ ... ἐποίησα)."
-- word: "ps.50.6#9"
-  sense: do
-  why: "τὸ πονηρὸν ... ἐποίησα: \"I did the evil\", of a deed."
 - word: "ps.50.9#3"
   english: "with hyssop"
   why: "ὑσσώπῳ: dative of instrument, \"with hyssop\"; the bare dative helper \"to\" made it the goal."
@@ -4007,21 +3982,12 @@
 - word: "ps.51.10#3"
   sense: as-it-were
   why: "ὡσεὶ ἐλαία: likeness, not a measure."
-- word: "ps.51.11#7"
-  sense: do
-  why: "ὅτι ἐποίησας: \"that you did\", of God's act."
 - word: "ps.51.11#13"
   after: "[it is]"
   why: "ὅτι χρηστόν: verbless clause, does not read without \"[it is]\"."
-- word: "ps.52.2#17"
-  sense: do
-  why: "ποιῶν: sense do here, as the verse was reviewed when pinned."
 - word: "ps.52.3#15"
   subject: "[there]"
   why: "εἰ ἔστιν συνίων: existential, \"if [there] is [one] comprehending\"; the participle's gender gave \"he\", a referent the Greek does not have."
-- word: "ps.52.4#7"
-  sense: do
-  why: "ποιῶν ἀγαθόν: \"doing good\"."
 - word: "ps.52.4#10"
   subject: "[there]"
   why: "οὐκ ἔστιν ἕως ἑνός: existential, \"[there] is not up to one\"."
@@ -4119,18 +4085,12 @@
 - word: "ps.55.5#4"
   tag: "V-FAI-1S"
   why: "ἐπαινέσω: future, parallel to ἐλπιῶ, φοβηθήσομαι; the subjunctive reading gave a bare present."
-- word: "ps.55.5#18"
-  sense: do
-  why: "τί ποιήσει μοι σάρξ: \"what flesh will do to me\"."
 - word: "ps.55.6#12"
   after: "[are]"
   why: "κατ’ ἐμοῦ πάντες οἱ διαλογισμοὶ αὐτῶν: verbless clause, does not read without \"[are]\"."
 - word: "ps.55.9#13"
   sense: also
   why: "ὡς καί: adverbial \"also\", not \"and\"."
-- word: "ps.55.12#8"
-  sense: do
-  why: "τί ποιήσει μοι ἄνθρωπος: \"what human will do to me\"."
 - word: "ps.55.13#5"
   before: "[are]"
   why: "ἐν ἐμοί, ὁ θεός, αἱ εὐχαί: verbless clause, does not read without \"[are]\"."
@@ -4255,9 +4215,6 @@
 - word: "ps.21.29#3"
   after: "[is]"
   why: "Verbless: τοῦ κυρίου ἡ βασιλεία."
-- word: "ps.21.32#8"
-  english: "about to be borne"
-  why: "Future passive participle τεχθησομένῳ, \"about to be borne\" (τίκτω's gloss; \"born\" is γεννάω's); the rules render it active (\"about to bear\"; rule fault, as ps.44.1#6)."
 - word: "ps.22.1#10"
   subject: ""
   why: "οὐδέν is the subject of ὑστερήσει; no second pronoun."
@@ -4605,12 +4562,6 @@
 - word: "ps.77.5#17"
   english: "him/it"
   why: "αὐτόν is νόμον, a thing; the rule gave \"him\". The open form, not the referent."
-- word: "ps.77.6#8"
-  english: "about to be borne"
-  why: "τεχθησόμενοι, future passive participle: the sons to be born; the rules render it active, \"about to bear\" (rule fault, as the titles' ἀλλοιωθησομένων, ps.44.1#6)."
-- word: "ps.77.7#11"
-  english: "may not forget"
-  why: "ἵνα ... καὶ μὴ ἐπιλάθωνται: the subjunctive is still inside the ἵνα clause, purpose; the prohibition rule gave a command \"do not forget\" (rule fault: καί after ἵνα not taken as the same subordinate clause)."
 - word: "ps.77.11#8"
   after: "[things]"
   why: "τῶν θαυμασίων αὐτοῦ: the adjective as a noun, as ps.74.2#14."

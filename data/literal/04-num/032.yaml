@@ -114,8 +114,9 @@
     - ["in", 15]
     - ["possession,", 16]
     - ["and", 17]
-    - ["do not bring across", 18, [19, bring-across, "διαβιβάζω"]]
+    - ["do not bring", 18, [19, bring-across, "διαβιβάζω"]]
     - ["us", 20]
+    - ["across", {cont: 19}]
     - ["Iordanes.", [21, unrendered], 22]
 
 - verse: 6
@@ -161,10 +162,10 @@
 - verse: 8
   status: draft
   literal:
-    - ["Did", 3]
+    - ["Did", [3, do]]
     - ["your", 6]
     - ["fathers", [4, absorbed], 5]
-    - ["not make", 1, {cont: 3}]
+    - ["not do", 1, {cont: 3}]
     - ["so,", 2]
     - ["when", 7]
     - ["I sent", 8]
@@ -284,7 +285,7 @@
     - ["all", 18]
     - ["the generation", 19, 20]
     - ["was utterly consumed,", [17, utterly-consume, "ἐξαναλίσκω"]]
-    - ["the [ones] making", 21, 22]
+    - ["the [ones] doing", 21, [22, do]]
     - ["the evil", 23, 24]
     - ["in front of", 25]
     - ["[the]"]
@@ -426,7 +427,7 @@
     - ["to", [3, to]]
     - ["them,", 4]
     - ["If", [6, if]]
-    - ["you make", 7]
+    - ["you do", [7, do]]
     - ["according to", 8]
     - ["this", 11]
     - ["utterance,", [9, absorbed], 10]
@@ -497,7 +498,7 @@
   literal:
     - ["But", 2]
     - ["if", [1, if]]
-    - ["you do not make", 3, 4]
+    - ["you do not do", 3, [4, do]]
     - ["so,", 5]
     - ["you will sin", [6, sin, "ἁμαρτάνω"]]
     - ["in front of", 7]
@@ -532,7 +533,7 @@
     - ["your", 20]
     - ["mouth,", [18, absorbed], 19]
     - ["this", 21]
-    - ["you will make.", 22]
+    - ["you will do.", [22, do]]
 
 - verse: 25
   status: draft
@@ -549,7 +550,7 @@
     - ["saying,", 12]
     - ["Your", 15]
     - ["servants", [13, absorbed], [14, servant, "παῖς"]]
-    - ["will make", 16]
+    - ["will do", [16, do]]
     - ["according as", 17]
     - ["our", 20]
     - ["lord", [18, absorbed], 19]
@@ -702,7 +703,7 @@
     - ["says", 13]
     - ["to the attendants,", 14, [15, attendant, "θεράπων"]]
     - ["so", 16]
-    - ["we will make;", 17]
+    - ["we will do;", [17, do]]
 
 - verse: 32
   status: draft
@@ -782,8 +783,9 @@
     - ["and", 4]
     - ["Iazer,", [5, unrendered], [6, name, "Ἰαζήρ"]]
     - ["and", 7]
-    - ["they raised high", [8, raise-high, "ὑψόω"]]
-    - ["them;", 9]
+    - ["they raised", [8, raise-high, "ὑψόω"]]
+    - ["them", 9]
+    - ["high;", {cont: 8}]
 
 - verse: 36
   status: draft

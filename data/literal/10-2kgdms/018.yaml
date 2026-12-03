@@ -116,7 +116,7 @@
     - ["in", 10]
     - ["your", 12]
     - ["eyes", 11]
-    - ["I will make;", 13]
+    - ["I will do;", [13, do]]
     - ["and", 14]
     - ["the king", 16, 17]
     - ["stood", 15]
@@ -361,7 +361,7 @@
   status: draft
   literal:
     - ["not", 1]
-    - ["to make", 2]
+    - ["to do", [2, do]]
     - ["in", 3]
     - ["his", 6]
     - ["soul", [4, absorbed], 5]
@@ -499,8 +499,9 @@
     - ["which", 11]
     - ["he/she/it was taken", [12, take, "λαμβάνω"]]
     - ["and", 13]
-    - ["set up pillar", [14, set-up-pillar, "στηλόω"]]
+    - ["set", [14, set-up-pillar, "στηλόω"]]
     - ["it", 15]
+    - ["up pillar", {cont: 14}]
     - ["to take,", 16]
     - ["the pillar", 17, [18, pillar, "στήλη"]]
     - ["in", [19, attributive], 20]

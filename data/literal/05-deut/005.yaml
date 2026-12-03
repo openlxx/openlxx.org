@@ -196,7 +196,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["making", 2]
+    - ["doing", [2, do]]
     - ["mercy", 3]
     - ["into", 4]
     - ["thousands", [5, thousand, "χιλιάς"]]
@@ -745,11 +745,11 @@
     - ["he/she/it may rest", [16, rest, "καταπαύω"]]
     - ["you,", 17]
     - ["and", 18]
-    - ["it be", 21]
+    - ["it may be", 21]
     - ["well", 19]
     - ["to you,", 20]
     - ["and", 22]
-    - ["you prolong days", [23, prolong-days, "μακροημερεύω"]]
+    - ["you may prolong days", [23, prolong-days, "μακροημερεύω"]]
     - ["upon", 24]
     - ["the land", 25, [26, land]]
     - ["which", 27]

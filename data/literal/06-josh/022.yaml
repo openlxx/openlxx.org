@@ -654,7 +654,7 @@
     - ["on account of", 2]
     - ["caution", 3]
     - ["of utterance", 4]
-    - ["we made", 5]
+    - ["we did", [5, do]]
     - ["this", 6]
     - ["saying,", 7]
     - ["So that", 8]
@@ -704,7 +704,7 @@
   literal:
     - ["And", 1]
     - ["we said", [2, say, "λέγω"]]
-    - ["to make", 3]
+    - ["to do", [3, do]]
     - ["so", 4]
     - ["to build", [5, infinitive], 6]
     - ["this", 9]

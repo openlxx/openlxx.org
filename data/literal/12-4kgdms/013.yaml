@@ -34,7 +34,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in", 5]
     - ["eyes", 6]
@@ -192,7 +192,7 @@
     - ["and", 7]
     - ["all", 8]
     - ["as many as", 9]
-    - ["he/she/it made", 10]
+    - ["he/she/it did", [10, do]]
     - ["and", 11]
     - ["his", 14]
     - ["dominions,", [12, absorbed], [13, dominion, "δυναστεία"]]
@@ -254,7 +254,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in", 5]
     - ["eyes", 6]
@@ -283,12 +283,12 @@
     - ["and", 7]
     - ["all", 8]
     - ["as many as", 9]
-    - ["he/she/it made", 10]
+    - ["he/she/it did", [10, do]]
     - ["and", 11]
     - ["his", 14]
     - ["dominions", [12, absorbed], [13, dominion, "δυναστεία"]]
     - ["which", 15]
-    - ["he/she/it made", 16]
+    - ["he/she/it did", [16, do]]
     - ["with", 17]
     - ["Amesseias", [18, name, "Ἀμεσσείας"]]
     - ["king", 19]

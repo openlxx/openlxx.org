@@ -42,7 +42,7 @@
     - ["one", 12]
     - ["beam,", 11]
     - ["and", 13]
-    - ["let us make", 14]
+    - ["let us do", [14, do]]
     - ["to ourselves", 15]
     - ["there", 16]
     - ["to dwell", [17, infinitive], 18]
@@ -101,7 +101,7 @@
     - ["lord;", 18]
     - ["and", 19]
     - ["it", 20]
-    - ["having hidden.", 21]
+    - ["hidden.", 21]
 
 - verse: 6
   status: draft
@@ -330,7 +330,7 @@
     - ["O,", [25, O, "ὦ"]]
     - ["lord;", 26]
     - ["how", 27]
-    - ["shall we make?", 28]
+    - ["shall we do?", [28, do]]
 
 - verse: 16
   status: draft
@@ -731,9 +731,9 @@
     - ["And", 1]
     - ["he/she/it said,", 2]
     - ["These", 3]
-    - ["may", 4]
+    - ["may", [4, do]]
     - ["God", [6, unrendered], 7]
-    - ["make", {cont: 4}]
+    - ["do", {cont: 4}]
     - ["to me", 5]
     - ["and", 8]
     - ["these", 9]

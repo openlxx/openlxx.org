@@ -141,8 +141,9 @@
     - ["precious", [14, absorbed], 15]
     - ["will be angered,", [17, anger, "θυμόω"]]
     - ["and", 18]
-    - ["he/she/it will not raise high at all", 19, 20, 21]
-    - ["him.", 22]
+    - ["he/she/it will not raise", 19, 20, 21]
+    - ["him", 22]
+    - ["high at all.", {cont: 21}]
 
 - verse: 8
   status: draft

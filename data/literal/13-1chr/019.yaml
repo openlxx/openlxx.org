@@ -29,7 +29,7 @@
     - ["And", 1]
     - ["Dauid", 3]
     - ["said,", 2]
-    - ["I will make", 4]
+    - ["I will do", [4, do]]
     - ["mercy", 5]
     - ["with", 6]
     - ["Hanan", [7, name, "Ἁνάν"]]
@@ -38,7 +38,7 @@
     - ["as", 10]
     - ["his", 14]
     - ["father", [12, absorbed], 13]
-    - ["made", 11]
+    - ["did", [11, do]]
     - ["with", 15]
     - ["me", 16]
     - ["mercy;", 17]
@@ -335,7 +335,7 @@
     - ["[the]"]
     - ["lord", 2]
     - ["the good", 3, 4]
-    - ["will make.", 5]
+    - ["will do.", [5, do]]
 
 - verse: 14
   status: draft
@@ -396,8 +396,9 @@
     - ["saw", 2]
     - ["that", 4]
     - ["Israel", 7]
-    - ["put to flight", [5, put-to-flight, "τροπόω"]]
-    - ["him,", 6]
+    - ["put", [5, put-to-flight, "τροπόω"]]
+    - ["him", 6]
+    - ["to flight,", {cont: 5}]
     - ["and", 8]
     - ["they sent", 9]
     - ["messengers;", [10, messenger]]

@@ -47,8 +47,9 @@
     - ["name", 16]
     - ["which", 19]
     - ["the lord", 20, 21]
-    - ["will call by name", [22, call-by-name, "ὀνομάζω"]]
-    - ["it.", 23]
+    - ["will call", [22, call-by-name, "ὀνομάζω"]]
+    - ["it", 23]
+    - ["by name.", {cont: 22}]
 
 - verse: 3
   status: draft
@@ -250,7 +251,7 @@
     - ["behold", [1, behold]]
     - ["[the]"]
     - ["lord", 3]
-    - ["made", 4]
+    - ["did", [4, do]]
     - ["audible", [5, audible, "ἀκουστός"]]
     - ["until", 6]
     - ["last", 7]

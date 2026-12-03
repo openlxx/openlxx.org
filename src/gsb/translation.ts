@@ -890,7 +890,11 @@ export function checkChapter(
         sense.gloss.some(
           (g) =>
             textWords.includes(wordsOf(g)) ||
-            (wordsOf(g).trim().includes(" ") && noNot(textWords).includes(noNot(wordsOf(g))))
+            (wordsOf(g).trim().includes(" ") && noNot(textWords).includes(noNot(wordsOf(g)))) ||
+            // (a gloss's last preposition dropped where it has no object,
+            // literal round 12: "will not have mercy" for "have mercy on")
+            (/ \S+ (on|at|to|of|from|with) $/.test(wordsOf(g)) &&
+              noNot(textWords).includes(noNot(wordsOf(g).replace(/ \S+ $/, " "))))
         )
       ) {
         return [];

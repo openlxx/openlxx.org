@@ -4,6 +4,12 @@
 #   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
 # Ecclesiastes 10-12
 
+- word: "eccl.3.14#5"
+  sense: make
+  why: "πάντα ὅσα ἐποίησεν ὁ θεός, αὐτὰ ἔσται εἰς τὸν αἰῶνα: the things God made, which endure."
+- word: "eccl.7.29#6"
+  sense: make
+  why: "ἐποίησεν ὁ θεὸς σὺν τὸν ἄνθρωπον εὐθῆ: God made the human upright (double accusative), not a deed."
 - word: "eccl.10.1#7"
   after: "[is]"
   why: "τίμιον ὁ λόγος σοφίας: verbless; \"precious the word of wisdom\" does not read as a sentence."
@@ -122,6 +128,9 @@
 - word: "eccl.11.5#10"
   after: "[is]"
   why: "τίς ἡ ὁδὸς τοῦ πνεύματος: verbless indirect question."
+- word: "eccl.11.5#24"
+  sense: make
+  why: "τὰ ποιήματα τοῦ θεοῦ ὅσα ποιήσει τὰ σύμπαντα: God making all things, beside the child in the womb."
 - word: "eccl.11.6#3"
   tag: "N-DSN"
   why: "τῷ πρωί: the indeclinable πρωΐ as a dative after ἐν and its article."
@@ -286,9 +295,6 @@
     - ["all", 22]
     - ["the [things]", 21]
     - ["will go forth.", 20]
-- word: "eccl.7.20#10"
-  sense: do
-  why: "ποιήσει ἀγαθόν: do good."
 - word: "eccl.7.26#20"
   sense: bond
   after: "[is]"
@@ -315,12 +321,6 @@
   lemma: "θέλω"
   tag: "V-FAI-3S"
   why: "ὃ ἐὰν θελήσει: the future of θέλω, \"whatever he will want\"; the New Testament's reading was the noun θέλησις."
-- word: "eccl.8.3#17"
-  sense: do
-  why: "ποιήσει: do what he wants."
-- word: "eccl.8.4#9"
-  sense: do
-  why: "Τί ποιεῖς; \"What do you do?\""
 - word: "eccl.8.6#11"
   after: "[is]"
   why: "γνῶσις τοῦ ἀνθρώπου πολλὴ ἐπ’ αὐτόν: verbless."
@@ -354,15 +354,6 @@
     - ["this", 24]
     - ["[is]"]
     - ["vanity.", [25, vanity, "ματαιότης"]]
-- word: "eccl.8.11#8"
-  sense: do
-  why: "τῶν ποιούντων τὸ πονηρόν: doing evil."
-- word: "eccl.8.11#22"
-  sense: do
-  why: "τοῦ ποιῆσαι τὸ πονηρόν: do evil."
-- word: "eccl.8.12#3"
-  sense: do
-  why: "ἐποίησεν τὸ πονηρόν: did evil."
 - word: "eccl.8.13#13"
   english: "who"
   why: "ὃς οὐκ ἔστιν φοβούμενος: the ungodly person (τῷ ἀσεβεῖ), not the shadow."
@@ -497,12 +488,6 @@
 - word: "eccl.9.9#25"
   after: "[is]"
   why: "αὐτὸ μερίς σου: verbless."
-- word: "eccl.9.10#9"
-  sense: do
-  why: "τοῦ ποιῆσαι: what your hand finds to do."
-- word: "eccl.9.10#14"
-  sense: do
-  why: "ποίησον: do it."
 - word: "eccl.9.11#11"
   before: "[is]"
   why: "οὐ τοῖς κούφοις δρόμος: verbless; the clauses after are elliptic."
@@ -670,9 +655,6 @@
 - word: "eccl.5.1#23"
   sense: because
   why: "ὅτι gives the reason."
-- word: "eccl.5.1#28"
-  sense: do
-  why: "ποιεῖν κακόν: to do evil."
 - word: "eccl.5.2#18"
   sense: because
   why: "ὅτι gives the reason."
@@ -872,9 +854,6 @@
 - word: "eccl.1.9#11"
   after: "[is]"
   why: "αὐτὸ τὸ ποιηθησόμενον: verbless answer."
-- word: "eccl.1.9#13"
-  english: "about to be made"
-  why: "ποιηθησόμενον is a future passive participle; the rules gave the active \"about to make\" (rule fault: future passive participle loses its voice)."
 - word: "eccl.1.10#1"
   english: "Who"
   why: "ὃς λαλήσει καὶ ἐρεῖ: the one who speaks is a person; no antecedent noun, so the rule gave \"which\"."

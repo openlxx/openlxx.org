@@ -400,8 +400,9 @@
     - ["as if", 10]
     - ["calf", [11, calf, "μόσχος"]]
     - ["I was not taught;", 12, 13]
-    - ["turn again", [14, turn-again, "ἐπιστρέφω"]]
+    - ["turn", [14, turn-again, "ἐπιστρέφω"]]
     - ["me", 15]
+    - ["again", {cont: 14}]
     - ["and", 16]
     - ["I will turn again,", 17]
     - ["that", 18]
@@ -834,7 +835,7 @@
     - ["concerning", 27]
     - ["all", 28]
     - ["which", 29]
-    - ["they made.", 30]
+    - ["they did.", [30, do]]
 
 - verse: 35
   status: draft

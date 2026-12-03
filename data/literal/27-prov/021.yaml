@@ -42,7 +42,7 @@
 - verse: 3
   status: draft
   literal:
-    - ["To make", 1]
+    - ["To do", [1, do]]
     - ["righteous", 2]
     - ["and", 3]
     - ["to speak truth", [4, speak-truth, "ἀληθεύω"]]
@@ -200,7 +200,7 @@
   literal:
     - ["Gladness", [1, gladness, "εὐφροσύνη"]]
     - ["of righteous", 2]
-    - ["makes", 3]
+    - ["does", [3, do]]
     - ["decision,", 4]
     - ["but", 6]
     - ["devout", 5]
@@ -344,7 +344,7 @@
     - ["his", 9]
     - ["hands", [7, absorbed], 8]
     - ["do not prefer", 4, [6, prefer, "προαιρέω"]]
-    - ["to make", 10]
+    - ["to do", [10, do]]
     - ["one.", 11]
 
 - verse: 26
@@ -358,7 +358,7 @@
     - ["desires,", 6]
     - ["but", 9]
     - ["the righteous", 8, 10]
-    - ["has mercy on", [11, have-mercy, "ἐλεέω"]]
+    - ["has mercy", [11, have-mercy, "ἐλεέω"]]
     - ["and", 12]
     - ["pities", [13, pity, "οἰκτίρω"]]
     - ["unsparingly.", [14, unsparingly, "ἀφειδῶς"]]

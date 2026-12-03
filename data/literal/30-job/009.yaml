@@ -138,7 +138,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["the [one] making", 1, 2]
+    - ["the [one] doing", 1, [2, do]]
     - ["great", 3]
     - ["and", 4]
     - ["untraceable,", [5, untraceable, "ἀνεξιχνίαστος"]]
@@ -226,7 +226,7 @@
     - ["if", [1, if]]
     - ["I call", 3]
     - ["and", 4]
-    - ["he/she/it do not obey,", 5, [6, obey, "ὑπακούω"]]
+    - ["he/she/it does not obey,", 5, [6, obey, "ὑπακούω"]]
     - ["I do not believe", 7, 8]
     - ["that", 9]
     - ["he/she/it has hearkened", [10, hearken, "εἰσακούω"]]
@@ -254,8 +254,9 @@
     - ["me", 4]
     - ["to draw breath,", [5, draw-breath, "ἀναπνέω"]]
     - ["but", 7]
-    - ["he/she/it filled full", 6]
+    - ["he/she/it filled", 6]
     - ["me", 8]
+    - ["full", {cont: 6}]
     - ["of bitterness.", 9]
 
 - verse: 19

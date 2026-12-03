@@ -42,7 +42,7 @@
     - ["and", 7]
     - ["behold", [8, behold]]
     - ["he", 9]
-    - ["was making", 10]
+    - ["was doing", [10, do]]
     - ["work", 11]
     - ["upon", 12]
     - ["the stones,", 13, 14]
@@ -70,7 +70,7 @@
     - ["he/she/it pleased", 20]
     - ["in sight of", 21]
     - ["him/it", 22]
-    - ["to make.", 23]
+    - ["to do.", [23, do]]
 
 - verse: 5
   status: draft
@@ -136,7 +136,7 @@
     - ["the bad", 14, 15]
     - ["which", 16]
     - ["I reckoned", [17, reckon, "λογίζομαι"]]
-    - ["to make", [18, infinitive], 19]
+    - ["to do", [18, infinitive], [19, do]]
     - ["to them.", 20]
 
 - verse: 9
@@ -157,7 +157,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["they make", 2]
+    - ["they do", [2, do]]
     - ["the evil", 3, 4]
     - ["in front of", 5]
     - ["me", 6]
@@ -171,7 +171,7 @@
     - ["the good", 16, 17]
     - ["which", 18]
     - ["I spoke", 19]
-    - ["to make", [20, infinitive], 21]
+    - ["to do", [20, infinitive], [21, do]]
     - ["to them.", 22]
 
 - verse: 11
@@ -208,7 +208,7 @@
     - ["way,", 27]
     - ["and", 31]
     - ["more good", [32, good, "καλός"]]
-    - ["you will make", 33]
+    - ["you will do", [33, do]]
     - ["your", 36]
     - ["practices.", [34, absorbed], [35, practice, "ἐπιτήδευμα"]]
 
@@ -229,7 +229,7 @@
     - ["of his/its", 16]
     - ["evil", [14, absorbed], [17, attributive], 18]
     - ["heart", 15]
-    - ["we will make.", 19]
+    - ["we will do.", [19, do]]
 
 - verse: 13
   status: draft
@@ -516,6 +516,6 @@
     - ["season", 34]
     - ["of your", 36]
     - ["fury", 35]
-    - ["make", 37]
+    - ["do", [37, do]]
     - ["in", 38]
     - ["them.", 39]

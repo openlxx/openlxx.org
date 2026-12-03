@@ -309,36 +309,24 @@
 - word: "ezek.36.9#1"
   sense: because
   why: "ὅτι ἰδοὺ ἐγὼ ἐφ’ ὑμᾶς: the reason for 36:8."
-- word: "ezek.36.11#18"
-  sense: do
-  why: "εὖ ποιήσω ὑμᾶς: \"do\" well to you, not \"make\" (as Num 10:29)."
 - word: "ezek.36.11#20"
   sense: just-as
   why: "ὥσπερ τὰ ἔμπροσθεν ὑμῶν: a comparison with the former days, \"just as\", not \"as if\"."
 - word: "ezek.36.20#22"
   before: "[are]"
   why: "Λαὸς Κυρίου οὗτοι: a verbless clause."
-- word: "ezek.36.22#13"
-  sense: do
-  why: "Οὐχ ὑμῖν ἐγὼ ποιῶ: \"do\", acting for someone, not \"make\"."
 - word: "ezek.36.23#20"
   tag: "T-NPN"
   why: "γνώσονται τὰ ἔθνη: the nations are the subject of the plural verb; read as accusative they were the thing known."
 - word: "ezek.36.23#21"
   tag: "N-NPN"
   why: "γνώσονται τὰ ἔθνη: the subject."
-- word: "ezek.36.27#22"
-  sense: do
-  why: "τὰ κρίματά μου ... ποιήσητε: doing the decisions, not making them (as Num 15:22)."
 - word: "ezek.36.29#2"
   tag: "V-FAI-1S"
   why: "καὶ σώσω: future among futures, \"I will save\", not a subjunctive."
 - word: "ezek.36.30#3"
   english: "him/it"
   why: "πληθυνῶ αὐτόν: the grain of 36:29; the masculine kept \"him\"; the open form."
-- word: "ezek.36.32#5"
-  sense: do
-  why: "οὐ δι’ ὑμᾶς ἐγὼ ποιῶ: \"do\", as 36:22."
 - word: "ezek.36.33#20"
   after: "[ones]"
   why: "οἰκοδομηθήσονται ἔρημοι: the substantive adjective is the subject of the passive (the rule, round 4); \"[ones]\" supplied, \"desolate will be built\" does not read."
@@ -357,9 +345,6 @@
 - word: "ezek.36.36#7"
   subject: ""
   why: "ὅσα ἂν καταλειφθῶσιν: the relative ὅσα is the subject; no pronoun beside it."
-- word: "ezek.36.36#24"
-  sense: do
-  why: "ἐλάλησα καὶ ποιήσω: \"I spoke and I will do\" (it), not \"make\"."
 - word: "ezek.36.38#21"
   subject: "they"
   why: "καὶ γνώσονται ὅτι ἐγὼ Κύριος: people know; with no pronoun the cities knew."
@@ -394,9 +379,6 @@
     - ["people", [20, absorbed], 21]
     - ["out of", 17]
     - ["the graves.", 18, [19, grave, "τάφος"]]
-- word: "ezek.37.14#24"
-  sense: do
-  why: "λελάληκα καὶ ποιήσω: \"I will do\" (it), as 36:36."
 - word: "ezek.37.21#18"
   lemma: "οὗ"
   tag: "ADV"
@@ -407,9 +389,6 @@
 - word: "ezek.37.24#14"
   sense: because
   why: "ὅτι ἐν τοῖς προστάγμασίν μου πορεύσονται: the reason."
-- word: "ezek.37.24#26"
-  sense: do
-  why: "τὰ κρίματά μου ... ποιήσουσιν αὐτά: doing the decisions, not making them."
 - word: "ezek.37.25#30"
   before: "[will be]"
   why: "Δαυεὶδ ὁ δοῦλός μου ἄρχων εἰς τὸν αἰῶνα: a verbless clause, as 37:24."
@@ -1535,7 +1514,6 @@
   why: "ὅτι τάδε λέγει κύριος Κύριος: gives the reason; \"That these ... says\" does not read."
 - word: "ezek.26.19#16"
   sense: inhabit
-  english: "about to be inhabited"
   why: "τὰς μὴ κατοικηθησομένας: the future passive participle of inhabit, cities not about to be inhabited; the rules dropped the passive (\"the not about to inhabit\", the cities inhabiting: rule fault, future passive participle)."
 - word: "ezek.26.20#23"
   before: "[ones]"
@@ -2225,9 +2203,6 @@
 - word: "ezek.20.6#29"
   sense: more-than
   why: "κηρίον ἐστὶν παρὰ πᾶσαν τὴν γῆν: παρά + accusative comparing, beyond all the earth, not \"beside\"."
-- word: "ezek.20.9#2"
-  sense: do
-  why: "ἐποίησα ὅπως ...: I acted, \"did\", with no object made."
 - word: "ezek.20.9#4"
   tag: "T-NSN"
   why: "τὸ ὄνομά μου is the subject of βεβηλωθῇ; read as accusative it got a second subject \"he/she/it\"."
@@ -2241,18 +2216,9 @@
 - word: "ezek.20.10#2"
   tag: "V-2AAI-1S"
   why: "ἤγαγον αὐτούς: the Lord speaks, \"I brought them\" (20:9-11 first person); \"they brought\" was false."
-- word: "ezek.20.11#14"
-  sense: do
-  why: "ὅσα ποιήσει αὐτὰ ἄνθρωπος: doing ordinances and statutes, not making them."
 - word: "ezek.20.13#23"
   subject: "they"
   why: "τὰ δικαιώματά μου ἀπώσαντο: the fronted object read as the subject (\"my statutes thrust away\"); the pronoun keeps the actor."
-- word: "ezek.20.13#25"
-  sense: do
-  why: "ἃ ποιήσει αὐτὰ ἄνθρωπος: doing statutes, as 20:11."
-- word: "ezek.20.14#2"
-  sense: do
-  why: "As 20:9."
 - word: "ezek.20.14#4"
   tag: "T-NSN"
   why: "As 20:9#4."
@@ -2287,7 +2253,6 @@
   why: "ἐγὼ Κύριος: a verbless clause."
 - word: "ezek.20.19#17"
   tag: "V-PAM-2P"
-  sense: do
   why: "καὶ ποιεῖτε αὐτά: a command joined to πορεύεσθε, φυλάσσεσθε; doing the statutes."
 - word: "ezek.20.20#17"
   sense: that
@@ -2336,9 +2301,6 @@
     - ["wrath", [49, absorbed], 50]
     - ["upon", 52]
     - ["them.", 53]
-- word: "ezek.20.22#2"
-  sense: do
-  why: "As 20:9."
 - word: "ezek.20.22#4"
   tag: "T-NSN"
   why: "As 20:9#4."
@@ -2352,9 +2314,6 @@
 - word: "ezek.20.23#2"
   sense: uplift
   why: "As 20:15#3: the hand lifted in an oath."
-- word: "ezek.20.24#7"
-  sense: do
-  why: "τὰ δικαιώματά μου οὐκ ἐποίησαν: doing statutes."
 - word: "ezek.20.24#12"
   subject: "they"
   why: "As 20:13#23."

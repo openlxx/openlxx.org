@@ -33,7 +33,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the upright", 3, [4, upright, "εὐθής"]]
     - ["in sight of", 5]
     - ["[the]"]
@@ -195,8 +195,9 @@
     - ["and", 7]
     - ["[the]"]
     - ["lord", 10]
-    - ["will put to flight", [8, put-to-flight, "τροπόω"]]
+    - ["will put", [8, put-to-flight, "τροπόω"]]
     - ["you", 9]
+    - ["to flight", {cont: 8}]
     - ["in front of", 11]
     - ["the enemies,", 12, 13]
     - ["that", 14]

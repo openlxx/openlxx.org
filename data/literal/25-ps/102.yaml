@@ -77,7 +77,7 @@
 - verse: 6
   status: draft
   literal:
-    - ["Making", 1]
+    - ["Doing", [1, do]]
     - ["kindnesses", 2]
     - ["[is]"]
     - ["the lord,", 3, 4]
@@ -129,7 +129,7 @@
     - ["according to", 2]
     - ["our", 5]
     - ["sins", [3, absorbed], 4]
-    - ["he/she/it made", 6]
+    - ["he/she/it did", [6, do]]
     - ["to us,", 7]
     - ["not even", 8]
     - ["according to", 9]
@@ -261,7 +261,7 @@
     - ["to having remembered", [7, remember, "μιμνῄσκω"]]
     - ["his", 10]
     - ["commandments", [8, absorbed], 9]
-    - ["to make", [11, infinitive], 12]
+    - ["to do", [11, infinitive], [12, do]]
     - ["them.", 13]
 
 - verse: 19

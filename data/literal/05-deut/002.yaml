@@ -434,8 +434,9 @@
     - ["the former,", 11, 12]
     - ["and", 13]
     - ["the Ammanitai", 14, [15, name, "Ἀμμανίτης"]]
-    - ["call by name", [16, call-by-name, "ὀνομάζω"]]
+    - ["call", [16, call-by-name, "ὀνομάζω"]]
     - ["them", 17]
+    - ["by name", {cont: 16}]
     - ["Zochomein,", [18, name, "Ζοχομείν"]]
 
 - verse: 21

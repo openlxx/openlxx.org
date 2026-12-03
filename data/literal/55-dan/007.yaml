@@ -553,8 +553,9 @@
     - ["to", [8, to]]
     - ["the holy", 9, 10]
     - ["and", 11]
-    - ["putting to flight", [12, put-to-flight, "τροπόω"]]
-    - ["them,", 13]
+    - ["putting", [12, put-to-flight, "τροπόω"]]
+    - ["them", 13]
+    - ["to flight,", {cont: 12}]
 
 - verse: 22
   status: draft
@@ -604,8 +605,9 @@
     - ["will disrupt", [28, disrupt, "ἀναστατόω"]]
     - ["it", 29]
     - ["and", 30]
-    - ["will grind smooth", [31, grind-smooth, "καταλεαίνω"]]
-    - ["it.", 32]
+    - ["will grind", [31, grind-smooth, "καταλεαίνω"]]
+    - ["it", 32]
+    - ["smooth.", {cont: 31}]
 
 - verse: 24
   status: draft

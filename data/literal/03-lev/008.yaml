@@ -57,7 +57,7 @@
   literal:
     - ["And", 1]
     - ["Moyses", 3]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["which", 4]
     - ["manner", 5]
     - ["[the]"]
@@ -88,7 +88,7 @@
     - ["[the]"]
     - ["lord", 14]
     - ["commanded", 13]
-    - ["to make.", 15]
+    - ["to do.", [15, do]]
 
 - verse: 6
   status: draft
@@ -133,8 +133,9 @@
     - ["the making", 26, [27, making, "ποίησις"]]
     - ["of the shoulder-piece", 28, [29, shoulder-piece, "ἐπωμίς"]]
     - ["and", 30]
-    - ["bound tight", [31, bind-tight, "συσφίγγω"]]
+    - ["bound", [31, bind-tight, "συσφίγγω"]]
     - ["him/it", 32]
+    - ["tight", {cont: 31}]
     - ["in", 33]
     - ["it;", 34]
 
@@ -807,7 +808,7 @@
   status: draft
   literal:
     - ["even as", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["in", 3]
     - ["this", 6]
     - ["day", [4, absorbed], 5]
@@ -815,7 +816,7 @@
     - ["[the]"]
     - ["lord", 9]
     - ["commanded", 8]
-    - ["to make", [10, infinitive], 11]
+    - ["to do", [10, infinitive], [11, do]]
     - ["so as", 12]
     - ["to appease", [13, appease, "ἐξιλάσκομαι"]]
     - ["concerning", 14]
@@ -854,7 +855,7 @@
     - ["and", 4]
     - ["his", 7]
     - ["sons", [5, absorbed], 6]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["all", 8]
     - ["the words", 9, 10]
     - ["which", 11]

@@ -267,7 +267,7 @@
   literal:
     - ["And", 1]
     - ["Moses", [3, name, "Μωσῆς"]]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["all", 4]
     - ["as many as", 5]
     - ["[the]"]
@@ -275,7 +275,7 @@
     - ["commanded", 6]
     - ["him,", 7]
     - ["so", 9]
-    - ["he/she/it made.", 10]
+    - ["he/she/it did.", [10, do]]
 
 - verse: 17
   status: draft

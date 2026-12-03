@@ -56,7 +56,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the upright", 3, [4, upright, "εὐθής"]]
     - ["in", 5]
     - ["eyes", 6]
@@ -67,7 +67,7 @@
     - ["Dauid", 12]
     - ["his", 15]
     - ["father", [13, absorbed], 14]
-    - ["made.", 11]
+    - ["did.", [11, do]]
 
 - verse: 4
   status: draft
@@ -155,7 +155,7 @@
     - ["in", 7]
     - ["all", 8]
     - ["which", 9]
-    - ["he/she/it was making", 10]
+    - ["he/she/it was doing", [10, do]]
     - ["he/she/it comprehended;", [11, comprehend, "συνίημι"]]
     - ["and", 12]
     - ["he/she/it rejected", [13, reject, "ἀθετέω"]]
@@ -286,7 +286,7 @@
     - ["and", 23]
     - ["they did not hear", 24, 25]
     - ["and", 26]
-    - ["did not make.", 27, 28]
+    - ["did not do.", 27, [28, do]]
 
 - verse: 13
   status: draft

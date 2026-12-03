@@ -176,7 +176,7 @@
   literal:
     - ["Cursed", 1]
     - ["[is]"]
-    - ["the [one] making", 2, 3]
+    - ["the [one] doing", 2, [3, do]]
     - ["the works", 4, 5]
     - ["of [the] lord", 6]
     - ["negligently,", [7, negligently, "ἀμελῶς"]]
@@ -470,8 +470,9 @@
 - verse: 26
   status: draft
   literal:
-    - ["Make drunk", [1, make-drunk, "μεθύσκω"]]
-    - ["him,", 2]
+    - ["Make", [1, make-drunk, "μεθύσκω"]]
+    - ["him", 2]
+    - ["drunk,", {cont: 1}]
     - ["that", 3]
     - ["upon", 4]
     - ["[the]"]

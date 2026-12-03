@@ -41,7 +41,7 @@
     - ["What", 8]
     - ["[is]"]
     - ["this", 9]
-    - ["you make?", 10]
+    - ["you do?", [10, do]]
 
 - verse: 3
   status: draft
@@ -253,13 +253,13 @@
     - ["which", 8]
     - ["my", 12]
     - ["hands", [10, absorbed], 11]
-    - ["made,", 9]
+    - ["did,", [9, do]]
     - ["and", 13]
     - ["in", 14]
     - ["hardship", 15]
     - ["which", 16]
     - ["I endured hardship", [17, endure-hardship, "μοχθέω"]]
-    - ["to make,", [18, infinitive], 19]
+    - ["to do,", [18, infinitive], [19, do]]
     - ["and", 20]
     - ["behold", [21, behold]]
     - ["all", 23]
@@ -297,7 +297,7 @@
     - ["behind", 16]
     - ["the counsel?", 17, 18]
     - ["The as many as", 19, 20]
-    - ["he/she/it made", 21]
+    - ["he/she/it did", [21, do]]
     - ["it.", 22]
 
 - verse: 13
@@ -423,7 +423,7 @@
     - ["upon", 8]
     - ["me", 9]
     - ["the doing", 10, 11]
-    - ["made", [12, attributive], [13, make, "ποιέω"]]
+    - ["done", [12, attributive], [13, do, "ποιέω"]]
     - ["under", 14]
     - ["the sun,", 15, 16]
     - ["because", [17, because]]
@@ -449,8 +449,9 @@
     - ["under", 10]
     - ["the sun,", 11, 12]
     - ["because", [13, because]]
-    - ["I let go", [14, let-go, "ἀφίημι"]]
+    - ["I let", [14, let-go, "ἀφίημι"]]
     - ["it", 15]
+    - ["go", {cont: 14}]
     - ["to the human", 16, 17]
     - ["coming to be", [18, attributive], [19, come-to-be, "γίνομαι"]]
     - ["after", [20, after]]

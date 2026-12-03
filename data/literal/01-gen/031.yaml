@@ -275,7 +275,7 @@
     - ["as many as", 29]
     - ["to you", 30]
     - ["Laban", [31, name, "Λαβάν"]]
-    - ["makes.", 32]
+    - ["does.", [32, do]]
 
 - verse: 13
   status: draft
@@ -377,7 +377,7 @@
     - ["God", [24, unrendered], 25]
     - ["has said", [23, say, "λέγω"]]
     - ["to you", 26]
-    - ["make.", 27]
+    - ["do.", [27, do]]
 
 - verse: 17
   status: draft
@@ -561,7 +561,7 @@
     - ["said", 1]
     - ["to Iakob,", [4, unrendered], 5]
     - ["What", 6]
-    - ["did you make?", 7]
+    - ["did you do?", [7, do]]
     - ["Why", [8, why-phrase], [9, why]]
     - ["did you", [11, run-away, "ἀποδιδράσκω"]]
     - ["run away", {cont: 11}]

@@ -281,7 +281,7 @@
     - ["upon", 8]
     - ["Tanis,", [9, name, "Τάνις"]]
     - ["and", 10]
-    - ["I will make", 11]
+    - ["I will do", [11, do]]
     - ["vengeance", 12]
     - ["in", 13]
     - ["Diospolis.", [14, name, "Διόσπολις"]]
@@ -375,7 +375,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["I will make", 2]
+    - ["I will do", [2, do]]
     - ["decision", 3]
     - ["in", 4]
     - ["Aigyptos,", 5]

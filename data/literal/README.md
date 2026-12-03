@@ -1695,6 +1695,74 @@ test file's "Round 11" block):
   τῷ μυκτῆρι αὐτοῦ, ψελίῳ δὲ τρυπήσεις "but with bracelet you will bore
   through": ψέλιον's dative is "with").
 
+**Added for the verb-English faults** (#72-#83 round 12a; tests in the
+test file's "Round 12" block):
+- *ποιέω "do" or "make"* (owner, 2026-12-02: a rule may choose). The
+  object decides (`markPoieo` in `literal-analyze.ts`): "do" when it is a
+  deed, a noun of the `DEED_NOUNS` list (ἔργον, κρίμα, κρίσις, ἔλεος,
+  δικαιοσύνη, ἀνομία, ἐντολή, νόμος, ῥῆμα, λόγος ...), a neuter of a deed
+  adjective standing alone (τὸ πονηρόν, τὸ εὐθές, τὰ ἀγαθά, θαυμάσια), or a
+  neuter pronoun standing alone (τί ἐποίησας "what did you do", τοῦτο
+  ποιήσατε, πάντα ὅσα ἐνετείλατο ... ἐποίησεν); when it has none (οὕτως
+  ἐποίησεν "so he did", ὃν τρόπον ἐποίησας); after εὖ/κακῶς/καλῶς (εὖ σε
+  ποιήσω "I will do you well"). A relative stands for its antecedent (τὰ
+  ἔργα ἃ ἐποίησεν "the works which he did"; τὰ σκεύη τὰ χρυσᾶ ἃ ἐποίησεν
+  "which he made"), αὐτός for the noun of its gender and number before it
+  (τὰ κρίματα ... ποιήσετε αὐτά "you will do them"), a numeral for the noun
+  it counts (ποιήσῃ μίαν ἀπὸ πασῶν τῶν ἐντολῶν "do one", ποιήσει μίαν τῶν
+  τρυγόνων "make one"). "Make" stays for a thing made or a person (ποιήσω σε
+  εἰς ἔθνος), αὐτό with no noun before it, an article before a preposition
+  (ποίησον τὸ περὶ τῆς ἁμαρτίας), τὸ πάσχα, a predicate with ὡς (ὡς οὐδὲν
+  ἐποίησεν), a time alone (ἐποίησαν ἑπτὰ ἡμέρας). A thing beside a deed
+  makes it "make" (ἔργον in apposition: ποιήσεις ... ἔργον ποικιλτοῦ), and
+  so does a masculine or feminine adjective standing alone beside the
+  object, its predicate (μὴ ἀκύρους ποιήσῃς ἐμοὺς λόγους "do not make my
+  words invalid"); a noun after ὡς/ὡσεί is a comparison, no object. A
+  passive asks the same of its subject (οὕτως ποιηθήσεται "so it will be
+  done"). An object is a nominal of its case in its clause, within eight
+  words, not a preposition's, with no verb between, and past καί only a
+  noun with no verb right after it. The rule cannot see what a pronoun or
+  an absolute use stands for when that is a thing made, above all God's
+  making (Gen 2:2-3, Isa 45:7-9, Amos 5:8): those keep `sense: make`
+  overrides, and the "do" overrides it cannot reproduce stay (οὕτως
+  ποιήσεις τὸν μόσχον, Deut 22:3).
+- *Object pronoun with a multi-word gloss.* Any multi-word gloss puts an
+  object pronoun after its first word unless its last word is a preposition
+  (`PREPOSITION_LAST`: "look upon him", "listen to me", "judged between
+  me"): "set it ablaze", "make me live", "give them to drink", "called me
+  happy", "turned him again". Not after a first word that takes no object
+  (`NO_OBJECT_HEADS`: "being wary him", "come to be you priest") or an
+  adverb ("utterly consume them"), nor before a pronoun with a supplied
+  word ("hold sway [over] them"). An active gloss ending in "on", "at",
+  "to", "of", "from" or "with", at a sentence's end or before καί, with
+  nothing in its span but its subject to govern, drops the preposition: κἀγὼ
+  οὐκ ἐλεήσω "and I will not have mercy." (not "have mercy on."), "they
+  marveled", "listen and do"; "pass by", "go through" and a passive's ("will
+  be had mercy on") stay.
+- *Voice.* A future passive participle stays passive: τεχθησόμενοι "about
+  to be borne", ἀλλοιωθησομένων "about to be altered". A sense rendered
+  active (`voice: active`/`middle`) keeps a true passive with ὑπό +
+  genitive after it (οἱ λελυτρωμένοι ὑπὸ Κυρίου "redeemed by the lord"),
+  in a neuter perfect participle, a thing acted on (τὰ κεκρυμμένα "the
+  [things] hidden"), and in the perfect of λυτρόω and ἐπικαλέω (middle senses
+  whose middle is transitive) with no accusative but a neuter in its clause (ἐπικέκληται τὸ ὄνομά μου "my name has been called upon",
+  λελυτρωμένοι "redeemed"); μιμνῄσκω with a thing for subject right after it is passive
+  (τὸ ὄνομα ... οὐ μὴ μνησθῇ "will not be remembered at all").
+- *Mood.* A subjunctive joined by καί or δέ to an ἵνα/ὅπως clause past a
+  comma keeps "may" (ἵνα ... πορεύησθε, καὶ τὰ κρίματά μου φυλάξησθε καὶ
+  ποιήσητε "you may guard and you may do"). ἔοικα's perfect is present like
+  οἶδα's (ὡς ἔοικεν "as it is likely"). ἄν with a future indicative is
+  unrendered (μόνος ἂν ἀντλήσεις κακά "alone you will draw bad"). A negated
+  third singular subjunctive that is no prohibition takes "does" (ὃς ἂν μὴ
+  ἔλθῃ "who ever does not come"). μή ποτε with a present or past
+  indicative is μή's sense `perhaps` (Μή ποτε οὐ βούλεται ἡ γυνή "Perhaps
+  ever the woman does not wish"); with a subjunctive or future it stays
+  "lest ever". In a question with no subject between, ποιέω "do" takes no
+  do-support: "the righteous what did?" (not "what did do?").
+- *A participle's fronted object.* ὁ τὸ πῦρ ἐκκαύσας keeps its object when
+  the phrase moves as a subject: "the [one] having kindled the fire will
+  make good".
+
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
 Swete's capital at the start of direct speech (which also gets a comma).

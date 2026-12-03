@@ -14,9 +14,6 @@
 - word: "exod.20.7#25"
   after: "[thing]"
   why: "As word 10."
-- word: "exod.20.9#5"
-  sense: do
-  why: "ποιήσεις πάντα τὰ ἔργα σου: \"do\" works."
 - word: "exod.20.10#12"
   sense: do
   why: "οὐ ποιήσεις ... πᾶν ἔργον: \"do\" work."
@@ -38,15 +35,9 @@
 - word: "exod.19.5#22"
   sense: mine
   why: "ἐμὴ γάρ ἐστιν πᾶσα ἡ γῆ: the possessive as predicate, \"for mine is all the earth\"; \"my is\" does not read."
-- word: "exod.19.8#14"
-  sense: do
-  why: "Πάντα ὅσα εἶπεν ὁ θεὸς ποιήσομεν: \"do\" what was said, as Exodus 20:9."
 - word: "exod.19.9#19"
   english: "me"
   why: "ἀκούσῃ ὁ λαὸς λαλοῦντός μου: the genitive is the object of ἀκούω, \"hear me speaking\", not a genitive absolute (\"I speaking\"); rule fault: the genitive absolute rule does not see the verb across its subject."
-- word: "exod.19.9#24"
-  english: "they may believe"
-  why: "καὶ σοὶ πιστεύσωσιν: the subjunctive still depends on ἵνα; \"they believe\" stated it as fact. Rule fault: a subjunctive joined by καί to one after ἵνα loses the \"may\"."
 - word: "exod.19.12#8"
   english: "to yourselves"
   why: "Προσέχετε ἑαυτοῖς: the reflexive of the second person."
@@ -85,9 +76,6 @@
 - word: "exod.21.9#12"
   sense: do
   why: "ποιήσει αὐτῇ: \"do to her\" according to the statute."
-- word: "exod.21.11#7"
-  sense: do
-  why: "ἐὰν δὲ τὰ τρία ταῦτα μὴ ποιήσῃ αὐτῇ: \"do\" these three things to her."
 - word: "exod.21.12#4"
   lemma: "τὶς"
   tag: "X-NSM"
@@ -169,9 +157,6 @@
 - word: "exod.21.30#13"
   sense: impose
   why: "As word 4."
-- word: "exod.21.31#11"
-  sense: do
-  why: "κατὰ τὸ δικαίωμα τοῦτο ποιήσουσιν αὐτῷ: \"do\" to him by this statute."
 - verse: "exod.21.35"
   why: "κερατίσῃ τίς τινος ταῦρος ταῦρον τοῦ πλησίον: τίς is the indefinite with ταῦρος (accented before the enclitic τινος), not the interrogative \"who\"; the subject phrase \"certain bull of one\" moves before the verb whole (the rules split it, \"certain of one gore bull bull\"). καὶ τελευτήσῃ: the gored bull dies, so the open pronoun."
   literal:
@@ -204,21 +189,9 @@
 - word: "exod.7.1#11"
   tag: "N-DSM"
   why: "δέδωκά σε θεὸν Φαραώ: the indeclinable name is the dative, \"God to Pharaoh\"; the rule read it as the genitive after a noun."
-- word: "exod.7.6#1"
-  sense: do
-  why: "ἐποίησεν ... καθάπερ ἐνετείλατο: acting as commanded, \"did\"."
-- word: "exod.7.6#11"
-  sense: do
-  why: "οὕτως ἐποίησαν: \"so they did\"."
 - word: "exod.7.9#35"
   subject: "he/she/it"
   why: "καὶ ἔσται δράκων: a new subject (the staff), not the \"you\" of the imperatives before it."
-- word: "exod.7.10#13"
-  sense: do
-  why: "ἐποίησαν οὕτως καθάπερ ἐνετείλατο: \"did\"."
-- word: "exod.7.11#11"
-  sense: do
-  why: "ἐποίησαν ... ὡσαύτως: \"did likewise\"."
 - word: "exod.7.13#8"
   subject: "he/she/it"
   why: "κατίσχυσεν ἡ καρδία Φαραώ, καὶ οὐκ εἰσήκουσεν: the joined verb would read as the heart not hearkening; the Greek leaves its subject open."
@@ -231,12 +204,6 @@
 - word: "exod.7.19#62"
   sense: timber
   why: "ἐν τοῖς ξύλοις καὶ ἐν τοῖς λίθοις: wood and stone, the vessels, not standing trees."
-- word: "exod.7.20#2"
-  sense: do
-  why: "ἐποίησαν οὕτως ... καθάπερ ἐνετείλατο: \"did\"."
-- word: "exod.7.22#1"
-  sense: do
-  why: "ἐποίησαν δὲ ὡσαύτως: \"did likewise\"."
 - word: "exod.7.22#19"
   subject: "he/she/it"
   why: "As 7:13: the heart is not the one who did not hearken."
@@ -246,36 +213,21 @@
 - word: "exod.7.23#15"
   sense: nor
   why: "οὐκ ἐπέστησεν ... οὐδὲ ἐπὶ τούτῳ: after the negated verb \"not even\" would make a double negative in English; \"nor\" keeps the one negation."
-- word: "exod.8.7#1"
-  sense: do
-  why: "ἐποίησαν δὲ ὡσαύτως: \"did likewise\"."
 - word: "exod.8.10#4"
   sense: for
   why: "Εἰς αὔριον: the time set, \"for tomorrow\"."
-- word: "exod.8.13#1"
-  sense: do
-  why: "ἐποίησεν ... καθάπερ εἶπεν Μωυσῆς: \"did\"."
 - word: "exod.8.15#13"
   subject: "he/she/it"
   why: "As 7:13: the heart is not the one who did not hearken."
 - word: "exod.8.16#21"
   before: "[there]"
   why: "καὶ ἔσονται σκνῖφες: existential, \"[there] will be gnats\"; the rule kept the anarthrous noun as a predicate."
-- word: "exod.8.18#1"
-  sense: do
-  why: "ἐποίησαν δὲ ὡσαύτως: \"did likewise\"."
 - word: "exod.8.19#18"
   subject: "he/she/it"
   why: "As 7:13: the heart is not the one who did not hearken."
-- word: "exod.8.24#1"
-  sense: do
-  why: "ἐποίησεν δὲ Κύριος οὕτως: \"did so\"."
 - word: "exod.8.30#7"
   sense: petition
   why: "ηὔξατο πρὸς τὸν θεόν: praying, as asked in 8:28-29, not vowing."
-- word: "exod.8.31#1"
-  sense: do
-  why: "ἐποίησεν ... καθάπερ εἶπεν Μωυσῆς: \"did\"."
 - word: "exod.8.32#7"
   sense: also
   why: "καὶ ἐπὶ τοῦ καιροῦ τούτου: \"also at this season\", adverbial."
@@ -371,9 +323,6 @@
 - word: "exod.17.2#21"
   sense: why
   why: "τί πειράζετε Κύριον: \"why\"; Κύριον is the object."
-- word: "exod.17.4#8"
-  sense: do
-  why: "Τί ποιήσω τῷ λαῷ τούτῳ: \"What will I do\"."
 - word: "exod.17.3#6"
   english: "for water"
   why: "ἐδίψησεν ... ὕδατι: the dative of what is thirsted for; διψάω's (dative \"for\") does not reach past ἐκεῖ ὁ λαός."
@@ -387,18 +336,12 @@
   sense: unrendered
   english: ""
   why: "πρὸ τοῦ σέ: the article of an elided infinitive phrase, \"before you\"; \"before the you\" does not read."
-- word: "exod.17.6#27"
-  sense: do
-  why: "ἐποίησεν ... οὕτως: \"did so\"."
 - word: "exod.17.8#6"
   tag: "N-ASM"
   why: "ἐπολέμει Ἰσραήλ: Israel is the object of Amalek's battling (accusative), not the subject; the indeclinable name was read as nominative."
 - word: "exod.17.9#24"
   sense: hill
   why: "ἐπὶ τῆς κορυφῆς τοῦ βουνοῦ: a hill, not a piled heap."
-- word: "exod.17.10#2"
-  sense: do
-  why: "ἐποίησεν ... καθάπερ εἶπεν: \"did\"."
 - word: "exod.17.10#24"
   sense: hill
   why: "As 17:9."
@@ -415,9 +358,6 @@
 - word: "exod.17.16#1"
   sense: because
   why: "ὅτι gives the reason for the altar's name."
-- word: "exod.18.1#12"
-  sense: do
-  why: "ὅσα ἐποίησεν Κύριος: \"did\" to Israel."
 - word: "exod.18.1#14"
   tag: "N-DSM"
   why: "ἐποίησεν Κύριος Ἰσραὴλ τῷ ἑαυτοῦ λαῷ: Israel is the dative in apposition to τῷ λαῷ, not a genitive of Κύριος."
@@ -430,12 +370,6 @@
 - word: "exod.18.4#12"
   after: "[is]"
   why: "Ὁ γὰρ θεὸς τοῦ πατρός μου βοηθός μου: verbless clause."
-- word: "exod.18.8#8"
-  sense: do
-  why: "ὅσα ἐποίησεν Κύριος τῷ Φαραώ: \"did\"."
-- word: "exod.18.9#9"
-  sense: do
-  why: "τοῖς ἀγαθοῖς οἷς ἐποίησεν αὐτοῖς: \"did\"."
 - word: "exod.18.11#4"
   after: "[is]"
   why: "ὅτι μέγας Κύριος: verbless clause."
@@ -475,18 +409,6 @@
 - word: "exod.18.15#6"
   sense: because
   why: "Ὅτι answers Jethro's \"why\": \"Because\"."
-- word: "exod.18.17#11"
-  sense: do
-  why: "Οὐκ ὀρθῶς σὺ ποιεῖς τὸ ῥῆμα τοῦτο: \"do\"."
-- word: "exod.18.20#26"
-  sense: do
-  why: "τὰ ἔργα ἃ ποιήσουσιν: \"do\"."
-- word: "exod.18.23#5"
-  sense: do
-  why: "ἐὰν τὸ ῥῆμα τοῦτο ποιήσῃς: \"do\"."
-- word: "exod.18.24#9"
-  sense: do
-  why: "ἐποίησεν ὅσα αὐτῷ εἶπεν: \"did\"."
 - word: "exod.18.27#8"
   subject: "he/she/it"
   why: "καὶ ἀπῆλθεν: Jethro goes away, not Moses who sent him; the open pronoun so the καί-joined verb does not continue Moses."
@@ -910,9 +832,6 @@
 - word: "exod.5.13#15"
   sense: also
   why: "καθάπερ καὶ ὅτε: \"even as also when\"."
-- word: "exod.5.15#15"
-  sense: do
-  why: "τί οὕτως ποιεῖς: \"do\"."
 - word: "exod.5.19#10"
   after: "[things]"
   why: "ἐν κακοῖς: substantival neuter plural; \"in bad\" does not read."
@@ -922,9 +841,6 @@
 - word: "exod.5.22#10"
   sense: why
   why: "τί ἐκάκωσας: τί adverbial, \"why\"."
-- word: "exod.6.1#9"
-  sense: do
-  why: "ἃ ποιήσω τῷ Φαραώ: what I will do to Pharaoh."
 - word: "exod.6.1#27"
   english: "his/its"
   why: "αὐτοῦ: the nearest agreeing noun βραχίονι is not its referent; the open form."
@@ -1509,12 +1425,6 @@
 - word: "exod.24.4#21"
   sense: for
   why: "δώδεκα λίθους εἰς τὰς δώδεκα φυλάς: the stones stand for the tribes; \"into the tribes\" misleads (as 8:10 Εἰς αὔριον)."
-- word: "exod.24.3#30"
-  sense: do
-  why: "Πάντας τοὺς λόγους ... ποιήσομεν: \"do\" what was spoken, as 19:8."
-- word: "exod.24.7#19"
-  sense: do
-  why: "Πάντα ὅσα ἐλάλησεν Κύριος ποιήσομεν: \"do\", as 24:3."
 - word: "exod.24.10#15"
   after: "[were]"
   why: "καὶ τὰ ὑπὸ τοὺς πόδας αὐτοῦ ὡσεὶ ἔργον: verbless clause; it does not read without \"[were]\"."
@@ -1698,18 +1608,12 @@
   sense: puah
   tag: "N-NSF"
   why: "Φουά: the midwife Puah, not Issachar's son Puvah; the predicate, nominative."
-- word: "exod.1.17#9"
-  sense: do
-  why: "οὐκ ἐποίησαν καθότι συνέταξεν: \"did not do\" as he directed."
 - word: "exod.1.17#19"
   after: "[ones]"
   why: "τὰ ἄρσενα: the adjective as a noun, plural; \"the male\" lost the number. Rule fault: article + adjective with no noun should take [ones] as a participle does."
 - word: "exod.1.18#11"
   after: "[is it]"
   why: "Τί ὅτι ἐποιήσατε: \"What [is it] that you did\"; \"What that you did\" does not read."
-- word: "exod.1.18#13"
-  sense: do
-  why: "ἐποιήσατε τὸ πρᾶγμα τοῦτο: \"did\" this matter."
 - word: "exod.1.18#20"
   after: "[ones]"
   why: "τὰ ἄρσενα: as 1:17."
@@ -1736,9 +1640,6 @@
     - ["them,", 19]
     - ["and", 22]
     - ["they were bearing.", [23, bear, "τίκτω"]]
-- word: "exod.1.20#3"
-  sense: do
-  why: "εὖ ἐποίει: \"was doing well\" to the midwives."
 - word: "exod.1.21#9"
   tag: "N-APF"
   why: "ἐποίησαν ἑαυταῖς οἰκίας: the accusative plural object, \"houses\", not \"of house\"."
@@ -1879,9 +1780,6 @@
 - word: "exod.23.11#24"
   sense: do
   why: "οὕτως ποιήσεις τὸν ἀμπελῶνά σου: \"so you will do [with] your vineyard\", as 22:30."
-- word: "exod.23.12#3"
-  sense: do
-  why: "ποιήσεις τὰ ἔργα σου: \"do\" your works, as 20:9."
 - word: "exod.23.12#12"
   before: "[is]"
   why: "τῇ δὲ ἡμέρᾳ τῇ ἑβδόμῃ ἀνάπαυσις: verbless clause; \"on the seventh day rest\" reads as a command."
@@ -1900,19 +1798,10 @@
 - word: "exod.23.22#27"
   sense: mine
   why: "ἐμὴ γάρ ἐστιν πᾶσα ἡ γῆ: the possessive as predicate, \"mine\"."
-- word: "exod.23.24#11"
-  sense: do
-  why: "οὐ ποιήσεις κατὰ τὰ ἔργα αὐτῶν: \"do\" according to their works."
 - word: "exod.23.26#2"
   subject: ""
   before: "[There]"
   why: "οὐκ ἔσται ἄγονος οὐδὲ στεῖρα: existential, no possessor, its subjects ἄγονος and στεῖρα after it; \"He will not be\" chose a gender the two-ending ἄγονος does not give."
-- word: "exod.23.22#8"
-  sense: do
-  why: "ποιήσῃς πάντα ὅσα ἂν ἐντείλωμαί σοι: \"do\" what is commanded, as 24:3."
-- word: "exod.23.22#56"
-  sense: do
-  why: "As word 8."
 - word: "exod.23.30#13"
   sense: land
   why: "κληρονομήσῃς τὴν γῆν: the land promised."
@@ -2256,15 +2145,10 @@
 - word: "exod.12.16#17"
   sense: any
   why: "πᾶν ἔργον ... οὐ ποιήσετε: the negative with πᾶς is \"not any\", as 20:10."
-- word: "exod.12.16#21"
-  sense: do
-  why: "οὐ ποιήσετε ... ἔργον: \"do\" work, as 20:10."
 - word: "exod.12.16#26"
-  sense: do
   subject: ""
   why: "ὅσα ποιηθήσεται: the relative ὅσα is the subject, \"as many [things] as will be done\"; no pronoun."
 - word: "exod.12.16#31"
-  sense: do
   subject: ""
   why: "τοῦτο μόνον ποιηθήσεται: τοῦτο is the subject; no pronoun."
 - word: "exod.12.17#27"
@@ -2398,16 +2282,10 @@
 - word: "exod.32.16#9"
   after: "[was]"
   why: "ἡ γραφὴ γραφὴ θεοῦ κεκολαμμένη: a verbless clause; \"the writing writing of God\" does not read."
-- word: "exod.32.21#7"
-  sense: do
-  why: "Τί ἐποίησέν σοι ὁ λαὸς οὗτος: a deed, \"what did this people do to you\"."
 - word: "exod.32.24#7"
   tag: "N-NPN"
   english: "gold [things]"
   why: "Εἴ τινι ὑπάρχει χρυσία: χρυσία is the subject, \"if gold [things] belong to anyone\"; the plural of χρυσίον \"gold\" has no English plural, so \"[things]\"."
-- word: "exod.32.28#2"
-  sense: do
-  why: "ἐποίησαν ... καθὰ ἐλάλησεν: they did as Moses spoke."
 - word: "exod.33.4#12"
   english: "mournful [things]"
   why: "ἐν πενθικοῖς: the neuter plural adjective as a noun, mourning garments; \"in mournful\" does not read."
@@ -2417,9 +2295,6 @@
 - word: "exod.33.5#14"
   tag: "V-AAS-1S"
   why: "μὴ πληγὴν ἄλλην ἐπάξω ... καὶ ἐξαναλώσω: the aorist subjunctive after μή, as ἐξαναλώσω beside it."
-- word: "exod.33.5#36"
-  sense: do
-  why: "ἃ ποιήσω σοι: what I will do to you."
 - word: "exod.33.8#23"
   english: "his/its"
   why: "τῆς σκηνῆς αὐτοῦ: each one's tent; the nearest noun, σκηνῆς, gave \"its\": the open form."
@@ -2448,9 +2323,6 @@
 - word: "exod.33.16#39"
   english: "are"
   why: "ὅσα ... ἐστίν: the neuter plural relative takes the plural English verb."
-- word: "exod.33.17#13"
-  sense: do
-  why: "τοῦτόν σοι τὸν λόγον ... ποιήσω: \"I will do this word\"."
 - word: "exod.33.17#22"
   sense: more-than
   why: "As 33:12 word 29."

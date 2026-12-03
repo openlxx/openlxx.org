@@ -390,7 +390,7 @@
 - verse: 18
   status: draft
   literal:
-    - ["making", 1]
+    - ["doing", [1, do]]
     - ["mercy", 2]
     - ["into", 3]
     - ["thousands", [4, thousand, "χιλιάς"]]
@@ -829,7 +829,7 @@
     - ["upon", 31]
     - ["my", 33]
     - ["heart,", 32]
-    - ["to make", [34, infinitive], 35]
+    - ["to do", [34, infinitive], [35, do]]
     - ["this", 38]
     - ["abomination", [36, absorbed], 37]
     - ["to", [39, to]]
@@ -888,8 +888,9 @@
     - ["great", 22]
     - ["provocation,", [21, provocation, "παροξυσμός"]]
     - ["and", 23]
-    - ["I will turn again", 24]
+    - ["I will turn", 24]
     - ["them", 25]
+    - ["again", {cont: 24}]
     - ["into", 26]
     - ["this", 29]
     - ["place,", [27, absorbed], 28]
@@ -969,8 +970,9 @@
   literal:
     - ["And", 1]
     - ["I will visit", [2, visit, "ἐπισκέπτομαι"]]
-    - ["to deal well", [3, infinitive], [4, deal-well, "ἀγαθόω"]]
-    - ["them,", 5]
+    - ["to deal", [3, infinitive], [4, deal-well, "ἀγαθόω"]]
+    - ["them", 5]
+    - ["well,", {cont: 4}]
     - ["and", 6]
     - ["I will plant", [7, plant, "φυτεύω"]]
     - ["them", 8]

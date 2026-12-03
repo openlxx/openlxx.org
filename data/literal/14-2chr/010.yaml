@@ -18,8 +18,9 @@
     - ["all", 10]
     - ["Israel", 11]
     - ["was coming", 9]
-    - ["to make king", [12, make-king]]
-    - ["him.", 13]
+    - ["to make", [12, make-king]]
+    - ["him", 13]
+    - ["king.", {cont: 12}]
 
 - verse: 2
   status: draft

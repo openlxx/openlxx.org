@@ -381,7 +381,7 @@
     - ["or", 22]
     - ["which", 23]
     - ["we", 24]
-    - ["make?", 25]
+    - ["do?", [25, do]]
 
 - verse: 16
   status: draft
@@ -484,7 +484,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["the [ones] making", 2, 3]
+    - ["the [ones] doing", 2, [3, do]]
     - ["to sin", [4, sin, "ἁμαρτάνω"]]
     - ["humans", 5]
     - ["in", 6]

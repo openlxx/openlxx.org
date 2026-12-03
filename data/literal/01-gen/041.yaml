@@ -522,7 +522,7 @@
     - ["is;", 10]
     - ["as many as", 11]
     - ["God", [12, unrendered], 13]
-    - ["makes", 14]
+    - ["does", [14, do]]
     - ["he/she/it showed", 15]
     - ["to Pharao.", [16, unrendered], 17]
 
@@ -581,7 +581,7 @@
     - ["to Pharao;", 6]
     - ["as many as", 7]
     - ["God", [8, unrendered], 9]
-    - ["makes", 10]
+    - ["does", [10, do]]
     - ["he/she/it showed", 11]
     - ["to Pharao.", [12, unrendered], 13]
 
@@ -658,7 +658,7 @@
     - ["and", 18]
     - ["God", [20, unrendered], 21]
     - ["will hurry", [19, hurry, "ταχύνω"]]
-    - ["to make", [22, infinitive], 23]
+    - ["to do", [22, infinitive], [23, do]]
     - ["it.", 24]
 
 - verse: 33
@@ -682,9 +682,9 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["let", 2]
+    - ["let", [2, do]]
     - ["Pharao", 3]
-    - ["make", {cont: 2}]
+    - ["do", {cont: 2}]
     - ["and", 4]
     - ["let him/her/it install", [5, install, "καθίστημι"]]
     - ["local rulers", [6, local-ruler, "τοπάρχης"]]
@@ -965,7 +965,7 @@
   literal:
     - ["And", 1]
     - ["the earth", 3, 4]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["in", 5]
     - ["the seven", 6, 7]
     - ["years", 8]
@@ -1079,8 +1079,9 @@
     - ["Ephraim,", 7]
     - ["Because", [8, because]]
     - ["God", [11, unrendered], 12]
-    - ["raised high", 9]
+    - ["raised", 9]
     - ["me", 10]
+    - ["high", {cont: 9}]
     - ["in", 13]
     - ["land", [14, land]]
     - ["of my", 16]
@@ -1156,7 +1157,7 @@
     - ["ever", 27]
     - ["he/she/it say", 28]
     - ["to you", 29]
-    - ["make.", 30]
+    - ["do.", [30, do]]
 
 - verse: 56
   status: draft

@@ -207,7 +207,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["in", 3]
     - ["the holy", 4, [6, attributive], 7]
     - ["house", 5]
@@ -312,7 +312,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["serseroth", [3, serseroth, "σερσερώθ"]]
     - ["in", 4]
     - ["the dabir", 5, [6, dabir, "δαβείρ"]]

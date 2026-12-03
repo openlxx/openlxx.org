@@ -47,7 +47,7 @@
     - ["the [thing] in", 7, 8]
     - ["your", 10]
     - ["soul", 9]
-    - ["make,", 11]
+    - ["do,", [11, do]]
     - ["because", [12, because]]
     - ["God", 13]
     - ["[is]"]
@@ -329,8 +329,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["I will make faithful", [2, make-faithful, "πιστόω"]]
+    - ["I will make", [2, make-faithful, "πιστόω"]]
     - ["him", 3]
+    - ["faithful", {cont: 2}]
     - ["in", 4]
     - ["my", 6]
     - ["house", 5]
@@ -420,8 +421,9 @@
     - ["sight", [22, sight, "ὅρασις"]]
     - ["of human", 23]
     - ["and", 24]
-    - ["you raised high", [25, raise-high, "ὑψόω"]]
-    - ["me,", 26]
+    - ["you raised", [25, raise-high, "ὑψόω"]]
+    - ["me", 26]
+    - ["high,", {cont: 25}]
     - ["lord", 27]
     - ["the God.", 28, 29]
 

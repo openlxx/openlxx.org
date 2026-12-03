@@ -92,8 +92,9 @@
     - ["Palisade", [1, palisade, "περιχαρακόω"]]
     - ["her/it,", 2]
     - ["and", 3]
-    - ["he/she/it will raise high", 4]
-    - ["you;", 5]
+    - ["he/she/it will raise", 4]
+    - ["you", 5]
+    - ["high;", {cont: 4}]
     - ["honor", [6, honor, "τιμάω"]]
     - ["her/it,", 7]
     - ["so that", 8]
@@ -112,7 +113,7 @@
     - ["but", 9]
     - ["to crown", [8, crown, "στέφανος"]]
     - ["of delight", [10, delight, "τρυφή"]]
-    - ["he/she/it shield", [11, shield, "ὑπερασπίζω"]]
+    - ["he/she/it may shield", [11, shield, "ὑπερασπίζω"]]
     - ["you.", 12]
 
 - verse: 10

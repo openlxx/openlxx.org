@@ -9,8 +9,9 @@
   literal:
     - ["Laudation", [1, laudation, "αἴνεσις"]]
     - ["of Dauid.", [2, unrendered], 3]
-    - ["I will raise high", [4, raise-high, "ὑψόω"]]
-    - ["you,", 5]
+    - ["I will raise", [4, raise-high, "ὑψόω"]]
+    - ["you", 5]
+    - ["high,", {cont: 4}]
     - ["my", 8]
     - ["God", [6, absorbed], 7]
     - ["my", 11]

@@ -52,8 +52,9 @@
     - ["of my", 17]
     - ["father,", [15, absorbed], 16]
     - ["and", 18]
-    - ["I will raise high", [19, raise-high, "ὑψόω"]]
-    - ["him.", 20]
+    - ["I will raise", [19, raise-high, "ὑψόω"]]
+    - ["him", 20]
+    - ["high.", {cont: 19}]
 
 - verse: 3
   status: draft
@@ -525,7 +526,7 @@
     - ["the pleasing", 13, 14]
     - ["in front of", 15]
     - ["him", 16]
-    - ["you make,", 17]
+    - ["you do,", [17, do]]
     - ["and", 18]
     - ["you give ear", [19, give-ear, "ἐνωτίζομαι"]]
     - ["to his", 22]

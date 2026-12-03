@@ -23,8 +23,9 @@
 - verse: 2
   status: draft
   literal:
-    - ["he/she/it took along", 1]
+    - ["he/she/it took", 1]
     - ["me", 2]
+    - ["along", {cont: 1}]
     - ["and", 3]
     - ["led away", 4]
     - ["into", 5]
@@ -151,8 +152,9 @@
     - ["his/its", 4]
     - ["bow", 3]
     - ["and", 5]
-    - ["set up pillar", [6, set-up-pillar, "στηλόω"]]
+    - ["set", [6, set-up-pillar, "στηλόω"]]
     - ["me", 7]
+    - ["up pillar", {cont: 6}]
     - ["as", 8]
     - ["landmark", 9]
     - ["into", 10]
@@ -188,8 +190,9 @@
     - ["He/she/it satiated", [2, satiate, "χορτάζω"]]
     - ["me", 3]
     - ["of bitterness,", 4]
-    - ["he/she/it made drunk", [5, make-drunk, "μεθύσκω"]]
+    - ["he/she/it made", [5, make-drunk, "μεθύσκω"]]
     - ["me", 6]
+    - ["drunk", {cont: 5}]
     - ["of gall,", 7]
 
 - verse: 16

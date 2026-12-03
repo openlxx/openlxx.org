@@ -32,8 +32,9 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["I filled full", [2, fill-full, "ἐμπίπλημι"]]
+    - ["I filled", [2, fill-full, "ἐμπίπλημι"]]
     - ["him", 3]
+    - ["full", {cont: 2}]
     - ["divine", [5, divine, "θεῖος"]]
     - ["[with]"]
     - ["spirit", 4]
@@ -103,7 +104,7 @@
     - ["I have given", 18]
     - ["intelligence;", 19]
     - ["and", 20]
-    - ["they will make", 21]
+    - ["they will do", [21, do]]
     - ["all", 22]
     - ["as many as", 23]
     - ["I directed", [25, direct, "συντάσσω"]]
@@ -183,7 +184,7 @@
     - ["I", 16]
     - ["commanded", 17]
     - ["you", 18]
-    - ["they will make.", 19]
+    - ["they will do.", [19, do]]
 
 - verse: 12
   status: draft
@@ -249,7 +250,7 @@
     - ["will be put to death;", [15, put-to-death, "θανατόω"]]
     - ["every", [16, every]]
     - ["who", 17]
-    - ["will make", 18]
+    - ["will do", [18, do]]
     - ["in", 19]
     - ["it", 20]
     - ["work,", 21]
@@ -277,7 +278,7 @@
     - ["to the lord;", 13, 14]
     - ["every", [15, every]]
     - ["who", 16]
-    - ["will make", 17]
+    - ["will do", [17, do]]
     - ["work", 18]
     - ["on the seventh", 19, [21, attributive], 22]
     - ["day", 20]

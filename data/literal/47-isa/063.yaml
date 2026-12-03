@@ -204,8 +204,9 @@
     - ["them", 25]
     - ["up,", {cont: 24}]
     - ["and", 26]
-    - ["raised high", 27]
+    - ["raised", 27]
     - ["them", 28]
+    - ["high", {cont: 27}]
     - ["all", 29]
     - ["the days", 30, 31]
     - ["of the age;", 32, 33]
@@ -379,8 +380,9 @@
   status: draft
   literal:
     - ["Why", [1, why]]
-    - ["did you lead astray", [2, lead-astray, "πλανάω"]]
-    - ["us,", 3]
+    - ["did you lead", [2, lead-astray, "πλανάω"]]
+    - ["us", 3]
+    - ["astray,", {cont: 2}]
     - ["lord,", 4]
     - ["from", 5]
     - ["your", 8]

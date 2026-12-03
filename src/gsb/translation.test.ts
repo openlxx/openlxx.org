@@ -306,6 +306,24 @@ describe("checkChapter", () => {
     );
   });
 
+  it("finds a gloss whose last preposition was dropped for want of an object (#72 round 12)", () => {
+    const on = parseGlosses(
+      glossEntries.map((f) =>
+        f.lemma === "ἀρχή"
+          ? glossesFrom(
+              `- {lemma: "ἀρχή", senses: [{sense: beginning, gloss: ["have beginning on"], why: "w"}]}`
+            )[0]
+          : f
+      )
+    );
+    const with4 = (text: string) =>
+      draft([...goodLiteral.slice(0, 3), [text, 3, 4], ...goodLiteral.slice(6)]);
+    expect(check(verse(with4("in will not have [the] beginning")), on).errors).toEqual([]);
+    expect(check(verse(with4("in will not have [the] end")), on).errors.join("\n")).toContain(
+      "holds none of its glosses"
+    );
+  });
+
   const splitLiteral: Seg[] = [
     ["This", 1],
     ["[one]"],

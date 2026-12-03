@@ -250,14 +250,14 @@
     - ["Moyses", 3]
     - ["and", 4]
     - ["Aaron", 5]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["according as", 6]
     - ["[the]"]
     - ["lord", 8]
     - ["directed", 7]
     - ["Moyses,", [9, unrendered], 10]
     - ["so", 11]
-    - ["they made.", 12]
+    - ["they did.", [12, do]]
 
 - verse: 12
   status: draft

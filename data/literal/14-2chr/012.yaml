@@ -343,7 +343,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil,", 3, 4]
     - ["because", [5, because]]
     - ["he/she/it did not steer", 6, [7, steer, "κατευθύνω"]]

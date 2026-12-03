@@ -234,7 +234,7 @@
     - ["and", 19]
     - ["her", 23]
     - ["venom", [21, absorbed], 22]
-    - ["fail,", 20]
+    - ["may fail,", 20]
 
 - verse: 12
   status: draft
@@ -277,9 +277,9 @@
     - ["and", 4]
     - ["he/she/it will come", 5]
     - ["and", 6]
-    - ["I will make,", 7]
+    - ["I will do,", [7, do]]
     - ["I will not part", 8, [9, part, "διαστέλλω"]]
-    - ["nor at all will I have mercy on;", [10, nor], [11, at-all], 12]
+    - ["nor at all will I have mercy;", [10, nor], [11, at-all], 12]
     - ["according to", 13]
     - ["your", 16]
     - ["ways", [14, absorbed], 15]
@@ -406,7 +406,7 @@
     - ["are", 11]
     - ["which", 13]
     - ["you", 14]
-    - ["make?", 15]
+    - ["do?", [15, do]]
 
 - verse: 20
   status: draft
@@ -467,10 +467,10 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["you will make", 2]
+    - ["you will do", [2, do]]
     - ["which", 3]
     - ["manner", 4]
-    - ["I have made;", 5]
+    - ["I have done;", [5, do]]
     - ["from", 6]
     - ["their", 8]
     - ["mouth", 7]
@@ -522,8 +522,8 @@
     - ["according to", 7]
     - ["all", 8]
     - ["as many as", 9]
-    - ["you made", 10]
-    - ["you will make", 11]
+    - ["you did", [10, do]]
+    - ["you will do", [11, do]]
     - ["whenever", 12]
     - ["these", 14]
     - ["come;", 13]

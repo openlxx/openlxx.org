@@ -30,8 +30,9 @@
     - ["[the]"]
     - ["lord", 24]
     - ["says,", 23]
-    - ["I made go up", [25, make-go-up, "ἀναβιβάζω"]]
+    - ["I made", [25, make-go-up, "ἀναβιβάζω"]]
     - ["you", 26]
+    - ["go up", {cont: 25}]
     - ["out of", 27]
     - ["Aigyptos,", 28]
     - ["and", 29]
@@ -83,7 +84,7 @@
     - ["voice,", [29, absorbed], 30]
     - ["that", 32]
     - ["these", 33]
-    - ["you made.", 34]
+    - ["you did.", [34, do]]
 
 - verse: 3
   status: draft
@@ -186,7 +187,7 @@
     - ["of [the] lord", 26]
     - ["the great,", 27, 28]
     - ["as many as", 29]
-    - ["he/she/it made", 30]
+    - ["he/she/it did", [30, do]]
     - ["in", 31]
     - ["Israel.", [32, unrendered], 33]
 
@@ -250,7 +251,7 @@
     - ["even", 24]
     - ["the work", 25, 26]
     - ["which", 27]
-    - ["he/she/it made", 28]
+    - ["he/she/it did", [28, do]]
     - ["in", 29]
     - ["Israel.", [30, unrendered], 31]
 
@@ -260,7 +261,7 @@
     - ["And", 1]
     - ["the sons", 3, 4]
     - ["of Israel", 5]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["the evil", 6, 7]
     - ["in sight of", 8]
     - ["[the]"]
@@ -425,7 +426,7 @@
     - ["to hearken", [26, infinitive], [27, hearken, "εἰσακούω"]]
     - ["to the words", 28, 29]
     - ["of [the] lord;", 30]
-    - ["they did not make", 31, 32]
+    - ["they did not do", 31, [32, do]]
     - ["so.", 33]
 
 - verse: 18

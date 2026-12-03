@@ -65,7 +65,7 @@
   status: draft
   literal:
     - ["Because", [1, because]]
-    - ["you made", 2]
+    - ["you did", [2, do]]
     - ["my", 5]
     - ["judgment", [3, absorbed], 4]
     - ["and", 6]
@@ -211,8 +211,9 @@
     - ["out of", 8]
     - ["my", 11]
     - ["enemies,", [9, absorbed], 10]
-    - ["the [one] raising high", 12, 13]
+    - ["the [one] raising", 12, 13]
     - ["me", 14]
+    - ["high", {cont: 13}]
     - ["out of", 15]
     - ["the gates", 16, [17, gate, "πύλη"]]
     - ["of the death,", 18, 19]
@@ -259,7 +260,7 @@
     - ["lord", 2]
     - ["is known", 1]
     - ["decisions", 3]
-    - ["making,", 4]
+    - ["doing,", [4, do]]
     - ["in", 5]
     - ["the works", 6, 7]
     - ["of his", 10]

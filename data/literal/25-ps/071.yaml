@@ -280,8 +280,9 @@
     - ["him/it,", 19]
     - ["all", 25]
     - ["the nations", 26, 27]
-    - ["will call happy", 28]
-    - ["him/it.", 29]
+    - ["will call", 28]
+    - ["him/it", 29]
+    - ["happy.", {cont: 28}]
 
 - verse: 18
   status: draft
@@ -290,7 +291,7 @@
     - ["[is]"]
     - ["the lord God", 2, 3, 4]
     - ["of Israel,", 5]
-    - ["the [one] making", 6, 7]
+    - ["the [one] doing", 6, [7, do]]
     - ["marvelous", 8]
     - ["[things]"]
     - ["alone,", 9]

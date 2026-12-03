@@ -43,8 +43,9 @@
     - ["and", 7]
     - ["fat", [8, fat, "στέαρ"]]
     - ["of wheat", [9, wheat, "πυρός"]]
-    - ["filling full", 10]
-    - ["you;", 11]
+    - ["filling", 10]
+    - ["you", 11]
+    - ["full;", {cont: 10}]
 
 - verse: 4
   status: draft

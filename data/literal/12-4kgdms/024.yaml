@@ -85,7 +85,7 @@
     - ["according to", 18]
     - ["all", 19]
     - ["as many as", 20]
-    - ["he/she/it made.", 21]
+    - ["he/she/it did.", [21, do]]
 
 - verse: 4
   status: draft
@@ -116,7 +116,7 @@
     - ["and", 7]
     - ["all", 8]
     - ["as many as", 9]
-    - ["he/she/it made,", 10]
+    - ["he/she/it did,", [10, do]]
     - ["[are]"]
     - ["not", 11]
     - ["behold", [12, behold]]
@@ -207,7 +207,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in", 5]
     - ["eyes", 6]
@@ -217,7 +217,7 @@
     - ["as many as", 10]
     - ["his", 14]
     - ["father", [12, absorbed], 13]
-    - ["made.", 11]
+    - ["did.", [11, do]]
 
 - verse: 10
   status: draft
@@ -450,7 +450,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in sight of", 5]
     - ["[the]"]
@@ -459,7 +459,7 @@
     - ["all", 8]
     - ["as many as", 9]
     - ["Ioakeim", [11, name, "Ἰωακείμ"]]
-    - ["made.", 10]
+    - ["did.", [10, do]]
 
 - verse: 20
   status: draft

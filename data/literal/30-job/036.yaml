@@ -222,8 +222,9 @@
   literal:
     - ["And", 1]
     - ["abyss", [7, abyss, "ἄβυσσος"]]
-    - ["deceived further", [2, deceive-further, "προσεπιαπατάω"]]
+    - ["deceived", [2, deceive-further, "προσεπιαπατάω"]]
     - ["you", 3]
+    - ["further", {cont: 2}]
     - ["out of", 4]
     - ["mouth", 5]
     - ["of enemy,", 6]

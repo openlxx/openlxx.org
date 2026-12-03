@@ -19,8 +19,9 @@
     - ["they were coming", 10]
     - ["all", 11]
     - ["Israel", 12]
-    - ["to make king", [13, make-king]]
-    - ["him.", 14]
+    - ["to make", [13, make-king]]
+    - ["him", 14]
+    - ["king.", {cont: 13}]
 
 - verse: 3
   status: draft
@@ -477,8 +478,9 @@
     - ["into", 15]
     - ["the gathering,", 16, 17]
     - ["and", 18]
-    - ["they made king", [19, make-king]]
+    - ["they made", [19, make-king]]
     - ["him", 20]
+    - ["king", {cont: 19}]
     - ["upon", 21]
     - ["Israel;", 22]
     - ["and", 23]
@@ -647,7 +649,7 @@
     - ["king", 52]
     - ["of Ammon;", [53, name, "Ἀμμών"]]
     - ["and", 54]
-    - ["he/she/it made", 55]
+    - ["he/she/it did", [55, do]]
     - ["the evil", 56, 57]
     - ["in sight of", 58]
     - ["[the]"]

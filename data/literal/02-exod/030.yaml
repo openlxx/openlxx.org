@@ -80,7 +80,7 @@
     - ["into", 12]
     - ["the two", 13, 14]
     - ["sides,", [15, side, "κλίτος"]]
-    - ["you will make", 16]
+    - ["you will do", [16, do]]
     - ["in", 17]
     - ["the two", 18, 19]
     - ["sides;", [20, side, "πλευρόν"]]
@@ -652,7 +652,7 @@
   literal:
     - ["Who", 1]
     - ["ever", 2]
-    - ["make", 3]
+    - ["do", [3, do]]
     - ["likewise,", 4]
     - ["and", 5]
     - ["who", 6]
@@ -750,7 +750,7 @@
   literal:
     - ["who", 1]
     - ["ever", 2]
-    - ["make", 3]
+    - ["do", [3, do]]
     - ["likewise", 4]
     - ["so as", 5]
     - ["to smell", [6, smell, "ὀσφραίνομαι"]]

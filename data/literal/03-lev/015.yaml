@@ -349,7 +349,7 @@
   literal:
     - ["and", 1]
     - ["the priest", 4, 5]
-    - ["will make", 2]
+    - ["will do", [2, do]]
     - ["them", 3]
     - ["one", 6]
     - ["concerning", 7]
@@ -745,7 +745,7 @@
   literal:
     - ["and", 1]
     - ["the priest", 3, 4]
-    - ["will make", 2]
+    - ["will do", [2, do]]
     - ["the one", 5, 6]
     - ["concerning", 7]
     - ["sin", 8]

@@ -30,8 +30,9 @@
     - ["struck", 25]
     - ["Sekelak", [26, unrendered], [27, name, "Σεκελάκ"]]
     - ["and", 28]
-    - ["set on fire", [29, set-on-fire, "ἐμπυρίζω"]]
+    - ["set", [29, set-on-fire, "ἐμπυρίζω"]]
     - ["her/it", 30]
+    - ["on fire", {cont: 29}]
     - ["in", 31]
     - ["fire;", 32]
 
@@ -266,8 +267,9 @@
     - ["and", 21]
     - ["he/she/it ate,", 22]
     - ["and", 23]
-    - ["they gave to drink", [24, give-drink, "ποτίζω"]]
+    - ["they gave", [24, give-drink, "ποτίζω"]]
     - ["him/it", 25]
+    - ["to drink", {cont: 24}]
     - ["water;", 26]
 
 - verse: 12
@@ -617,7 +619,7 @@
     - ["And", 1]
     - ["Dauid", 3]
     - ["said,", 2]
-    - ["You will not make", 4, 5]
+    - ["You will not do", 4, [5, do]]
     - ["so", 6]
     - ["after", [7, after]]
     - ["the lord's", 10, 11]

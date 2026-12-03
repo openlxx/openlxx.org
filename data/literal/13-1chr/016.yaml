@@ -185,7 +185,7 @@
     - ["which", 11]
     - ["[the]"]
     - ["lord", 13]
-    - ["made.", 12]
+    - ["did.", [12, do]]
 
 - verse: 10
   status: draft
@@ -337,9 +337,10 @@
   literal:
     - ["He/she/it did not allow", 1, [2, allow]]
     - ["man", 3]
-    - ["to hold sway", [4, infinitive], [5, hold-sway, "δυναστεύω"]]
+    - ["to hold", [4, infinitive], [5, hold-sway, "δυναστεύω"]]
     - ["[over]"]
-    - ["them,", 6]
+    - ["them", 6]
+    - ["sway,", {cont: 5}]
     - ["and", 7]
     - ["reproved", [8, reprove, "ἐλέγχω"]]
     - ["concerning", 9]

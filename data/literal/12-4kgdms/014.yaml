@@ -55,7 +55,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the upright", 3, [4, upright, "εὐθής"]]
     - ["in", 5]
     - ["eyes", 6]
@@ -72,8 +72,8 @@
     - ["Ioas", [19, name, "Ἰωάς"]]
     - ["his", 22]
     - ["father", [20, absorbed], 21]
-    - ["made", 18]
-    - ["he/she/it made.", 23]
+    - ["did", [18, do]]
+    - ["he/she/it did.", [23, do]]
 
 - verse: 4
   status: draft
@@ -443,7 +443,7 @@
     - ["and", 7]
     - ["all", 8]
     - ["which", 9]
-    - ["he/she/it made,", 10]
+    - ["he/she/it did,", [10, do]]
     - ["[are]"]
     - ["not", [11, not]]
     - ["these", 12]
@@ -530,8 +530,9 @@
     - ["built", 2]
     - ["Ailom,", [3, unrendered], [4, elath, "Αἰλώμ"]]
     - ["and", 5]
-    - ["turned again", 6]
+    - ["turned", 6]
     - ["it", 7]
+    - ["again", {cont: 6}]
     - ["to Ioudas", [8, unrendered], 9]
     - ["after", [10, after]]
     - ["the king's", 13, 14]
@@ -568,7 +569,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in sight of", 5]
     - ["[the]"]
@@ -669,7 +670,7 @@
     - ["and", 7]
     - ["all", 8]
     - ["as many as", 9]
-    - ["he/she/it made", 10]
+    - ["he/she/it did", [10, do]]
     - ["and", 11]
     - ["his", 14]
     - ["dominions,", [12, absorbed], [13, dominion, "δυναστεία"]]

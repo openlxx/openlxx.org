@@ -352,7 +352,7 @@
     - ["all", 20]
     - ["as many as", 21]
     - ["ever", 22]
-    - ["he/she/it make,", 23]
+    - ["he/she/it do,", [23, do]]
     - ["and", 24]
     - ["we did not hear", 25, 26]
     - ["his", 29]
@@ -509,7 +509,7 @@
   status: draft
   literal:
     - ["Lord,", 1]
-    - ["listen to", [2, listen-to, "ἐπακούω"]]
+    - ["listen", [2, listen-to, "ἐπακούω"]]
     - ["and", 3]
     - ["do,", [4, do]]
     - ["and", 5]

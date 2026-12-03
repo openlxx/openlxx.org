@@ -252,7 +252,7 @@
     - ["decision", 15]
     - ["and", 16]
     - ["righteousness", 17]
-    - ["make;", 18]
+    - ["do;", [18, do]]
     - ["uplift", 19]
     - ["oppression", [20, oppression, "καταδυναστεία"]]
     - ["from", 21]
@@ -490,7 +490,7 @@
   literal:
     - ["And", 1]
     - ["so", 2]
-    - ["you will make", 3]
+    - ["you will do", [3, do]]
     - ["in", 4]
     - ["the seventh", 5, [6, seventh, "ἕβδομος"]]
     - ["month", [7, month, "μήν"]]
@@ -526,7 +526,7 @@
   literal:
     - ["And", 1]
     - ["the [one] heading", 3, [4, head, "ἀφηγέομαι"]]
-    - ["will make", 2]
+    - ["will do", [2, do]]
     - ["in", 5]
     - ["that", 6]
     - ["day", [7, absorbed], 8]

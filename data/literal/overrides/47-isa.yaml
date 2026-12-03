@@ -4,6 +4,27 @@
 #   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
 # Isaiah 64-66
 
+- word: "isa.29.16#23"
+  sense: make
+  why: "τὸ ποίημα τῷ ποιήσαντι, beside ὁ πλάσας: the maker of the thing made."
+- word: "isa.45.7#19"
+  sense: make
+  why: "ὁ ποιῶν πάντα ταῦτα after κατασκευάσας, ποιήσας, κτίζων: God as maker of all these."
+- word: "isa.45.9#23"
+  sense: make
+  why: "The clay to the potter, Τί ποιεῖς: what the potter makes."
+- word: "isa.45.21#9"
+  sense: make
+  why: "τίς ἀκουστὰ ἐποίησεν ταῦτα: who made these audible, a predicate adjective (double accusative)."
+- word: "isa.46.4#15"
+  sense: make
+  why: "ἐγὼ ἐποίησα καὶ ἐγὼ ἀνήσω: I made [you], and I will spare: God as maker."
+- word: "isa.46.11#17"
+  sense: make
+  why: "ἔκτισα καὶ ἐποίησα: created and made."
+- word: "isa.48.5#11"
+  sense: make
+  why: "ἀκουστόν σοι ἐποίησα: I made [it] audible to you, a predicate adjective (double accusative)."
 - word: "isa.64.2#8"
   tag: "N-NSN"
   why: "κατακαύσει πῦρ τοὺς ὑπεναντίους: πῦρ is the subject (the adversaries are the object), \"fire will burn up the adversaries\"; read as an accusative it gave \"will burn up fire the adversaries\"."
@@ -258,9 +279,6 @@
 - word: "isa.41.22#19"
   after: "[are]"
   why: "γνωσόμεθα τί τὰ ἔσχατα: verbless indirect question, \"what [are] the last\"."
-- word: "isa.41.23#13"
-  sense: do
-  why: "εὖ ποιήσατε καὶ κακώσατε: do well, not make."
 - word: "isa.41.24#12"
   tag: "N-ASN"
   why: "βδέλυγμα ἐξελέξαντο ὑμᾶς: a neuter singular cannot be the subject of the plural verb; they chose you, an abomination."
@@ -632,9 +650,6 @@
 - word: "isa.51.10#15"
   tag: "V-PPP-DPM"
   why: "ῥυομένοις καὶ λελυτρωμένοις: those being delivered and redeemed (a way for them to cross); the middle reading \"to delivering\" made them the deliverers."
-- word: "isa.51.11#2"
-  english: "to redeemed"
-  why: "λελυτρωμένοις, perfect passive participle, those redeemed; λυτρόω's (voice middle) rendered it \"having redeemed\", making them the redeemers."
 - word: "isa.51.11#20"
   before: "[is]"
   why: "ἐπὶ κεφαλῆς γὰρ αὐτῶν αἴνεσις: verbless clause."
@@ -817,9 +832,6 @@
 - word: "isa.53.5#15"
   after: "[was]"
   why: "παιδεία ... ἐπ’ αὐτόν: verbless clause between aorists."
-- word: "isa.53.9#18"
-  sense: do
-  why: "ἀνομίαν οὐκ ἐποίησεν: did not do lawlessness."
 - word: "isa.53.9#24"
   english: "his/its"
   why: "τῷ στόματι αὐτοῦ: the rules took the mouth itself as referent (\"its mouth\"); the open form."
@@ -1708,9 +1720,6 @@
 - word: "isa.20.2#7"
   sense: amoz
   why: "Ἠσαίαν υἱὸν Ἀμώς: Isaiah's father Amoz, as 4 Kingdoms 19:2."
-- word: "isa.20.2#28"
-  sense: do
-  why: "ποίησον οὕτως: \"do so\", an act, not \"make\"."
 - word: "isa.20.4#1"
   sense: because
   why: "ὅτι οὕτως ἄξει: gives the reason for the sign of 20:3."
@@ -1995,9 +2004,6 @@
 - word: "isa.37.9#13"
   sense: messenger
   why: "ἀπέστειλεν ἀγγέλους: the king's human messengers (as 4 Kgdms 19:9)."
-- word: "isa.37.11#5"
-  sense: do
-  why: "ἃ ἐποίησαν βασιλεῖς Ἀσσυρίων πᾶσαν τὴν γῆν: what they did to all the land; \"made all the earth\" was false."
 - word: "isa.37.11#8"
   before: "[to]"
   why: "ποιέω with an accusative of the one affected: \"did [to] all the earth\"."
@@ -3065,9 +3071,6 @@
 - word: "isa.9.7#3"
   sense: rule
   why: "ἡ ἀρχή here is the rule, dominion (9:6 ἡ ἀρχὴ ἐπὶ τοῦ ὤμου αὐτοῦ), not a beginning."
-- word: "isa.9.7#40"
-  sense: do
-  why: "ποιήσει ταῦτα: will do these [things], a deed, not a making."
 - word: "isa.9.12#28"
   after: "[is]"
   why: "ἀλλ’ ἔτι ἡ χεὶρ ὑψηλή: verbless; \"rather further the hand high\" does not read. The refrain of 9:12, 17, 21; 10:4."
@@ -3181,9 +3184,6 @@
     - ["the hand", 24, 25]
     - ["[is]"]
     - ["high.", [26, high, "ὑψηλός"]]
-- word: "isa.10.3#3"
-  sense: do
-  why: "τί ποιήσουσιν: what will they do, a deed."
 - word: "isa.10.4#16"
   after: "[is]"
   why: "The refrain ἀλλ’ ἔτι ἡ χεὶρ ὑψηλή, as 9:12."
@@ -3199,9 +3199,6 @@
 - word: "isa.10.10#8"
   sense: rule
   why: "πάσας τὰς ἀρχάς: the dominions (realms) the Assyrian will take, not beginnings."
-- word: "isa.10.13#6"
-  sense: do
-  why: "Ἐν τῇ ἰσχύι ποιήσω: \"I will do\", a deed."
 - word: "isa.10.14#2"
   sense: make-quake
   why: "σείσω πόλεις: the active, transitive, \"I will make quake cities\"."
@@ -3904,12 +3901,10 @@
 - word: "isa.14.8#5"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "τοῦ Λιβάνου: Lebanon, the name; the lowercase form row (frankincense) matched it (as 4 Kgdms 19:23)."
 - word: "isa.14.8#13"
   lemma: "Λίβανος"
   tag: "N-GSM"
-  sense: name
   why: "τοῦ Λιβάνου: Lebanon, as #5."
 - word: "isa.14.10#10"
   sense: also
@@ -4541,9 +4536,6 @@
 - word: "isa.62.11#26"
   english: "his/its"
   why: "τὸ ἔργον αὐτοῦ: the savior's; the nearest noun μισθόν gave \"its\". Open form."
-- word: "isa.62.12#6"
-  english: "redeemed"
-  why: "λελυτρωμένον ὑπὸ Κυρίου: a true perfect passive (ὑπό + agent); λυτρόω's (voice middle) made it \"having redeemed\"."
 - word: "isa.63.1#10"
   lemma: "Βόσορ"
   why: "ἐκ Βοσόρ beside Edom: the Edomite city Bozrah (Βοσόρρα, Genesis 36:33), not the torrent Besor of 1 Kingdoms 30. Since #197 Swete's Βοσόρ is its own lemma, Βόσορ, apart from Βοσόρρα."

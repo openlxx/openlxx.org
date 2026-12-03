@@ -270,7 +270,7 @@
     - ["all", 23]
     - ["the gods", 24, 25]
     - ["of the Aigyptioi", 26, 27]
-    - ["I will make", 28]
+    - ["I will do", [28, do]]
     - ["the vengeance;", 29, 30]
     - ["I", 31]
     - ["[am]"]
@@ -675,14 +675,14 @@
     - ["having gone away", 2]
     - ["the sons", 4, 5]
     - ["of Israel", 6]
-    - ["made", 3]
+    - ["did", [3, do]]
     - ["according as", 7]
     - ["[the]"]
     - ["lord", 9]
     - ["commanded", 8]
     - ["Moses,", [10, unrendered], [11, name, "Μωσῆς"]]
     - ["so", 12]
-    - ["they made.", 13]
+    - ["they did.", [13, do]]
 
 - verse: 29
   status: draft
@@ -838,7 +838,7 @@
     - ["But", 2]
     - ["the sons", 1, 3]
     - ["of Israel", 4]
-    - ["made", 5]
+    - ["did", [5, do]]
     - ["according as", 6]
     - ["Moyses", 9]
     - ["directed", 7]
@@ -1137,7 +1137,7 @@
     - ["And", 1]
     - ["the sons", 3, 4]
     - ["of Israel", 5]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["according as", 6]
     - ["[the]"]
     - ["lord", 8]
@@ -1148,7 +1148,7 @@
     - ["to", [13, to]]
     - ["them,", 14]
     - ["so", 15]
-    - ["they made.", 16]
+    - ["they did.", [16, do]]
 
 - verse: 51
   status: draft

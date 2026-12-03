@@ -337,7 +337,7 @@ has("gen.12.7", "Abram built there altar");
 has("gen.21.20", "but he came to be archer"); // a person predicate gives the gender
 has("gen.20.7", "that he is prophet");
 has("gen.12.18", "that she is your woman");
-has("gen.20.9", "What [is] this you made to us?");
+has("gen.20.9", "What [is] this you did to us?");
 has("gen.19.38", "But also the younger bore son");
 has("gen.8.9", "And the dove not having found rest");
 has("gen.12.11", "I know that");
@@ -365,7 +365,7 @@ has("gen.27.1", "after Isaak's growing old");
 has("gen.8.7", "until the water's being dried up from the earth");
 has("gen.19.19", "of my soul's living");
 has("gen.20.6", "of your not sinning into me");
-has("gen.28.15", "until my making all");
+has("gen.28.15", "until my doing all");
 has("gen.24.33", "until my speaking my utterances");
 has("gen.27.33", "before your going in");
 has("gen.11.2", "in their moving");
@@ -399,7 +399,7 @@ has("gen.38.17", "until your sending");
 has("gen.38.28", "in her bearing");
 has("gen.25.24", "And the days of her bearing were filled");
 has("gen.39.15", "But in his hearing that");
-has("gen.41.32", "God will hurry to make it");
+has("gen.41.32", "God will hurry to do it");
 has("gen.4.15", "to Kain not to take him away all the [one] finding him");
 has("exod.20.20", "on account of testing you");
 // 4. The subject phrase moves whole.
@@ -502,7 +502,7 @@ has("exod.19.4", "You yourselves have seen");
 has("exod.20.23", "to you yourselves silver gods");
 has("exod.5.11", "collect to yourselves");
 has("exod.6.26", "Aaron and Moyses, to whom");
-has("gen.42.28", "What [is] this God made to us?");
+has("gen.42.28", "What [is] this God did to us?");
 has("gen.37.10", "What [is] this dream which you dreamed?");
 has("exod.4.2", "What is this the [thing] in your hand?");
 has("exod.2.14", "Who installed you ruler");
@@ -547,7 +547,7 @@ has("deut.13.8", "nor at all will you shelter");
 has("deut.14.3", "You will not eat any abomination.");
 has("deut.4.26", "you will not spend long days");
 has("lev.27.20", "will no longer redeem at all");
-has("num.32.8", "Did your fathers not make so");
+has("num.32.8", "Did your fathers not do so");
 // a second οὐ-question after an earlier one (crashed)
 has("3kgdms.22.18", "prophesy");
 has("num.32.18", "We will not turn back at all");
@@ -555,7 +555,7 @@ lacks("gen.9.11", "any flesh");
 // 5. Infinitives with an accusative subject.
 has("deut.14.23", "choose his name to be called upon there");
 has("num.35.11", "the murderer to flee there");
-has("deut.4.14", "you to make them");
+has("deut.4.14", "you to do them");
 // 6-7. Speech, comparatives, phrases, land, διὰ παντός, middle senses.
 has("num.30.1", "to the rulers of the tribes of Israel saying, This");
 has("deut.1.28", "mightier than you");
@@ -579,13 +579,13 @@ has("gen.42.16", "until your utterances' coming to be apparent");
 // (γίνομαι's subject of members joined by καί stays after it)
 has("exod.9.28", "from coming to be voices of God and hail and fire");
 // Τί + article + noun + τοῦτο + a second person verb.
-has("gen.44.15", "What [is] this matter you made?");
+has("gen.44.15", "What [is] this matter you did?");
 // Rule faults of #72: README "Added for the Pentateuch faults".
 // οὐ-questions past a demonstrative before εἰμί.
 has("exod.14.12", "Was this not the utterance which we spoke");
 has("exod.16.23", "said to them, Is this not the utterance which");
 // An interrogative, adverbs, then the verb: the adverbs after it.
-has("exod.5.15", "Why do you make so to your house servants?");
+has("exod.5.15", "Why do you do so to your house servants?");
 has("gen.31.26", "Why did you run away secretly");
 // πᾶς after its article and noun: "all the".
 has("exod.13.22", "in front of all the people.");
@@ -777,7 +777,7 @@ has("isa.54.17", "all them you will defeat");
 has("3kgdms.3.26", "Nor to me nor to her let");
 has("gen.25.22", "If so to me he/she/it is about to come to be");
 has("judg.20.5", "me they wanted to murder");
-has("deut.15.15", "I command you to make");
+has("deut.15.15", "I command you to do");
 has("gen.13.15", "I will give it to you");
 has("job.10.11", "you strung me together");
 has("1kgdms.17.47", "will hand you over into");
@@ -873,7 +873,7 @@ has("ezek.3.18", "from his ways of his living");
 has("lam.1.13", "Out of his/its height");
 // R6.7: the intensive and the identifying αὐτός.
 has("dan.5.5", "In that hour itself fingers");
-has("2esd.14.17", "was making the work itself");
+has("2esd.14.17", "was doing the work itself");
 has("job.31.15", "in the same belly");
 has("prov.9.12a", "but the same will pursue");
 has("judg.19.30", "put to you yourselves");
@@ -1010,7 +1010,7 @@ has("jer.2.7", "of your eating");
 has("dan-th.10.12", "your heart to comprehend");
 
 // Round 8 regressions, fixed in round 9
-has("deut.13.5", "to lead astray you");
+has("deut.13.5", "to lead you astray");
 lacks("deut.13.5", "you to wander");
 has("isa.17.3", "of Ephraim's taking refuge");
 has("isa.38.12", "came to be of spinner drawing near");
@@ -1024,7 +1024,7 @@ has("hos.2.10", "no one will take her out at all");
 has("exod.9.33", "did not drip any longer");
 has("hos.2.17", "will not remember at all any longer");
 has("ezek.18.17", "interest not even increment he/she/it did not take");
-has("job.41.26", "nothing they will make at all");
+has("job.41.26", "nothing they will do at all");
 has("job.12.6", "let no one rely");
 has("jer.24.6", "I will not take them down at all");
 has("hos.14.3", "we will no longer say at all");
@@ -1037,7 +1037,7 @@ has("3kgdms.22.18", "Did I not say to you, This does not prophesy");
 has("judg.8.19", "I would not have killed you");
 has("prov.24.17", "do not gloat over him");
 has("eccl.10.4", "do not forgive");
-has("deut.18.22", "and it do not come to be");
+has("deut.18.22", "and it does not come to be");
 has("job.34.9", "For do not say");
 has("prov.5.7", "do not make invalid my words");
 has("prov.5.20", "Do not be much");
@@ -1051,7 +1051,7 @@ has("job.6.9", "let him/her/it not slay me");
 has("4kgdms.6.27", "May [the] lord not save you");
 has("ps.6.2", "to your fury do not reprove me, nor with your wrath discipline me");
 has("ps.82.13", "said, Let us inherit");
-has("esth.8.12x", "according to these do not make");
+has("esth.8.12x", "according to these does not do");
 has("exod.27.20", "And you, direct");
 lacks("2esd.12.17", "You, see");
 has("4kgdms.5.26", "Did my heart not go with you");
@@ -1075,7 +1075,7 @@ has("ezek.22.14", "Will your hands hold");
 has("dan.6.12", "but if not,");
 has("exod.10.26", "we do not know what we may serve");
 has("gen.44.16", "or what shall we speak");
-has("2esd.12.19", "What [is] this utterance you make?");
+has("2esd.12.19", "What [is] this utterance you do?");
 has("isa.22.1", "What came to be to you");
 has("2esd.12.3", "Because of what will it not");
 has("nah.3.19", "upon whom did your wickedness not come over");
@@ -1152,7 +1152,7 @@ has("esth.2.8", "when the ordinance of the king was heard");
 has("esth.9.20", "in the kingdom of Artaxerxes");
 has("ps.46.3", "[the] lord Most high [is] fearful");
 has("isa.65.8", "on account of this I will not destroy");
-has("jer.5.19", "On account of what did the lord our God make");
+has("jer.5.19", "On account of what did the lord our God do");
 has("prov.6.6", "come to be wiser than that");
 has("job.6.3", "she will be heavier than coastal sand");
 has("ezek.27.17", "in sale of grain");
@@ -1191,6 +1191,54 @@ has("1kgdms.17.11", "Saoul and all Israel");
 has("num.16.19", "all his gathering");
 has("deut.9.14", "great and strong and many nation");
 has("isa.17.13", "much water many nations");
+
+// Round 12: verb English. ποιέω "do" or "make" by its object (owner,
+// 2026-12-02): a deed, a neuter pronoun standing alone, no object; a thing
+// made, a person, a relative's or αὐτός's noun.
+has("gen.3.13", "What [is] this you did?");
+has("gen.6.22", "And Noe did all as many as", "so he/she/it did.");
+has("1kgdms.15.19", "you did the evil in sight of");
+has("gen.1.1", "God made the heaven and the earth");
+has("deut.26.16", "you will do them out of your whole heart");
+has("3kgdms.7.40", "all the works which he/she/it did");
+has("4kgdms.24.13", "all the golden gears which Salomon king of Israel made");
+has("lev.14.30", "he/she/it will make one of the turtledoves");
+has("lev.9.7", "make the [thing] concerning your sin");
+has("num.9.4", "to make the pascha");
+has("isa.40.23", "the earth as nothing he/she/it made");
+has("gen.32.9", "well I will do you");
+has("exod.12.16", "every servile work you will not do");
+has("gen.4.10", "What did you do?");
+lacks("ps.10.3", "did do");
+// R12.1: an object pronoun after the first word of a multi-word gloss
+has("job.29.10", "called me happy");
+has("2chr.33.13", "turned him again");
+has("mal.3.12", "will call you happy");
+has("exod.32.12", "to utterly consume them");
+lacks("nah.1.7", "being him wary");
+// a stranded preposition dropped with no object: "have mercy."
+has("ezek.5.11", "I will not have mercy.");
+has("dan.9.17", "listen to, Master,");
+has("prov.17.5", "will be had mercy on");
+// R12.4 voice
+has("ps.44.1", "the [ones] about to be altered");
+has("4kgdms.6.5", "and it hidden.");
+has("ps.106.2", "redeemed by [the] lord");
+has("amos.9.12", "my name has been called upon");
+has("isa.14.4", "has reposed");
+has("ps.82.5", "will not be remembered at all");
+lacks("hos.8.13", "be remembered");
+// R12.5 mood
+has("ezek.36.27", "my decisions you may guard and you may do");
+has("deut.6.18", "and you may go in and you may inherit");
+has("job.6.3", "as it is likely");
+has("prov.9.12", "alone you will draw bad");
+has("lev.17.5", "as many as ever they will slaughter");
+has("2esd.10.8", "ever does not come");
+has("gen.24.5", "Perhaps ever the woman does not wish");
+has("gen.3.22", "lest ever");
+// a participle keeps the object fronted between it and its article
+has("exod.22.6", "the [one] having kindled the fire will make good.");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

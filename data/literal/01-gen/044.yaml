@@ -129,7 +129,7 @@
     - ["evil", 16]
     - ["you have completed", [17, complete, "συντελέω"]]
     - ["which", 18]
-    - ["you have made.", 19]
+    - ["you have done.", [19, do]]
 
 - verse: 6
   status: draft
@@ -513,7 +513,7 @@
     - ["your", 12]
     - ["younger", [10, absorbed], [13, attributive], 14]
     - ["brother", 11]
-    - ["do not go down", 8, 9]
+    - ["does not go down", 8, 9]
     - ["with", 15]
     - ["you,", 16]
     - ["you will not add", 17, [18, add, "προστίθημι"]]

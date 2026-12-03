@@ -357,9 +357,6 @@
 - word: "1chr.22.15#15"
   sense: timber
   why: "τέκτονες ξύλων: workers of timber, not of trees."
-- word: "1chr.22.16#15"
-  sense: do
-  why: "ἀνάστηθι καὶ ποίει: \"stand up and do\", the work; \"make\" has no object."
 - word: "1chr.22.16#17"
   after: "[is]"
   why: "καὶ Κύριος μετὰ σοῦ is verbless."
@@ -1137,9 +1134,6 @@
 - word: "1chr.28.9#18"
   sense: because
   why: "ὅτι πάσας καρδίας ἐτάζει Κύριος gives the reason to serve with a whole heart."
-- word: "1chr.28.10#13"
-  sense: do
-  why: "ἴσχυε καὶ ποίει: \"be strong and do\" (the work), not \"make\" with no object."
 - word: "1chr.28.11#18"
   english: "zakcho"
   why: "τῶν ζακχώ: the transliteration stays undeclined; the plural article gave \"zakchos\", which the lint check rejects."
@@ -1171,9 +1165,6 @@
 - word: "1chr.28.19#8"
   tag: "N-DSM"
   why: "ἔδωκεν Δαυεὶδ Σαλωμών: Solomon is the recipient, dative, \"to Solomon\" (as 28:11 Σαλωμὼν τῷ υἱῷ αὐτοῦ)."
-- word: "1chr.28.20#12"
-  sense: do
-  why: "ἴσχυε καὶ ἀνδρίζου καὶ ποίει: \"do\" (the work), as 1chr.28.10#13."
 - word: "1chr.28.20#17"
   sense: because
   why: "ὅτι Κύριος ὁ θεός μου μετὰ σοῦ gives the reason not to fear."

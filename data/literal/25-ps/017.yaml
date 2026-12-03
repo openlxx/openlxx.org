@@ -559,8 +559,9 @@
   status: draft
   literal:
     - ["God", [1, unrendered], 2]
-    - ["girding about", [3, attributive], [4, gird-about, "περιζώννυμι"]]
+    - ["girding", [3, attributive], [4, gird-about, "περιζώννυμι"]]
     - ["me", 5]
+    - ["about", {cont: 4}]
     - ["power,", 6]
     - ["and", 7]
     - ["he/she/it put", 8]
@@ -616,8 +617,9 @@
     - ["and", 13]
     - ["your", 16]
     - ["discipline", [14, absorbed], [15, discipline, "παιδεία"]]
-    - ["set upright", [17, set-upright, "ἀνορθόω"]]
+    - ["set", [17, set-upright, "ἀνορθόω"]]
     - ["me", 18]
+    - ["upright", {cont: 17}]
     - ["into", 19]
     - ["end,", 20]
     - ["and", 21]
@@ -673,8 +675,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you girded about", [2, gird-about, "περιζώννυμι"]]
+    - ["you girded", [2, gird-about, "περιζώννυμι"]]
     - ["me", 3]
+    - ["about", {cont: 2}]
     - ["power", 4]
     - ["for", [5, for]]
     - ["war,", 6]
@@ -719,8 +722,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["I will make fine", [2, make-fine, "λεπτύνω"]]
+    - ["I will make", [2, make-fine, "λεπτύνω"]]
     - ["them", 3]
+    - ["fine", {cont: 2}]
     - ["as", 4]
     - ["powder", [5, powder, "χνοῦς"]]
     - ["according to", 6]
@@ -820,8 +824,9 @@
     - ["the [ones] uprising", 8, [9, uprise, "ἐπανίστημι"]]
     - ["upon", 10]
     - ["me", 11]
-    - ["you will raise high", [12, raise-high, "ὑψόω"]]
-    - ["me,", 13]
+    - ["you will raise", [12, raise-high, "ὑψόω"]]
+    - ["me", 13]
+    - ["high,", {cont: 12}]
     - ["from", 14]
     - ["unrighteous", [16, unrighteous, "ἄδικος"]]
     - ["man", 15]

@@ -274,7 +274,7 @@
     - ["he/she/it was reported", 8]
     - ["to me", 9]
     - ["as many as", 10]
-    - ["you have made", [11, make, "ποιέω"]]
+    - ["you have done", [11, do, "ποιέω"]]
     - ["with", 12]
     - ["your", 15]
     - ["mother-in-law", [13, absorbed], 14]
@@ -416,8 +416,9 @@
     - ["the sheaves", 16, [17, sheaf, "δράγμα"]]
     - ["let him/her/it collect,", [18, collect, "συλλέγω"]]
     - ["and", 19]
-    - ["do not put to shame", 20, [21, put-to-shame, "καταισχύνω"]]
-    - ["her;", 22]
+    - ["do not put", 20, [21, put-to-shame, "καταισχύνω"]]
+    - ["her", 22]
+    - ["to shame;", {cont: 21}]
 
 - verse: 16
   status: draft

@@ -37,8 +37,9 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["he/she/it led about", [2, lead-about, "περιάγω"]]
+    - ["he/she/it led", [2, lead-about, "περιάγω"]]
     - ["me", 3]
+    - ["about", {cont: 2}]
     - ["upon", 4]
     - ["them", 5]
     - ["from round about", 6]

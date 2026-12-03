@@ -665,7 +665,7 @@
     - ["in", 6]
     - ["you,", 7]
     - ["and", 8]
-    - ["I will make", 9]
+    - ["I will do", [9, do]]
     - ["so that", 10]
     - ["in", 11]
     - ["my", 14]
@@ -674,9 +674,9 @@
     - ["and", 16]
     - ["my", 19]
     - ["decisions", [17, absorbed], 18]
-    - ["you guard", [20, guard, "φυλάσσω"]]
+    - ["you may guard", [20, guard, "φυλάσσω"]]
     - ["and", 21]
-    - ["you do.", [22, do]]
+    - ["you may do.", [22, do]]
 
 - verse: 28
   status: draft

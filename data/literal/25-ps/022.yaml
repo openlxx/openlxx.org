@@ -15,8 +15,9 @@
     - ["me,", 6]
     - ["and", 7]
     - ["nothing", [8, nothing]]
-    - ["will lag behind", [10, lag-behind, "ὑστερέω"]]
-    - ["me.", 9]
+    - ["will lag", [10, lag-behind, "ὑστερέω"]]
+    - ["me", 9]
+    - ["behind.", {cont: 10}]
 
 - verse: 2
   status: draft

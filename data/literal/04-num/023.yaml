@@ -31,7 +31,7 @@
   literal:
     - ["And", 1]
     - ["Balak", 3]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["which", 4]
     - ["manner", 5]
     - ["Balaam", 8]
@@ -261,7 +261,7 @@
     - ["to", [4, to]]
     - ["Balaam,", 5]
     - ["What", 6]
-    - ["have you made", [7, make, "ποιέω"]]
+    - ["have you done", [7, do, "ποιέω"]]
     - ["to me?", 8]
     - ["Into", 9]
     - ["malediction", [10, malediction, "κατάρασις"]]
@@ -588,7 +588,7 @@
     - ["God", [16, unrendered], 17]
     - ["speak,", 15]
     - ["this", 18]
-    - ["I will make?", 19]
+    - ["I will do?", [19, do]]
 
 - verse: 27
   status: draft
@@ -655,7 +655,7 @@
   literal:
     - ["And", 1]
     - ["Balak", 3]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["even as", 4]
     - ["Balaam", 7]
     - ["said", 5]

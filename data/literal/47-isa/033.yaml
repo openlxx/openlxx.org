@@ -8,8 +8,9 @@
   status: draft
   literal:
     - ["Woe", 1]
-    - ["to the [ones] making miserable", 2, [3, make-miserable, "ταλαιπωρέω"]]
-    - ["you,", 4]
+    - ["to the [ones] making", 2, [3, make-miserable, "ταλαιπωρέω"]]
+    - ["you", 4]
+    - ["miserable,", {cont: 3}]
     - ["but", 6]
     - ["you", 5]
     - ["no one", 7]
@@ -236,7 +237,7 @@
     - ["Will hear", 1]
     - ["the [ones] from far away", 2, 3]
     - ["which", 4]
-    - ["I made,", 5]
+    - ["I did,", [5, do]]
     - ["the [ones] drawing near", 7, 8]
     - ["my", 11]
     - ["strength", [9, absorbed], 10]

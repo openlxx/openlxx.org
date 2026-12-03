@@ -938,8 +938,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["I will lead across", [2, lead-across, "διάγω"]]
+    - ["I will lead", [2, lead-across, "διάγω"]]
     - ["you", 3]
+    - ["across", {cont: 2}]
     - ["under", 4]
     - ["my", 7]
     - ["staff,", [5, absorbed], 6]

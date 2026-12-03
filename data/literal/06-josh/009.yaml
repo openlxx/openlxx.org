@@ -67,7 +67,7 @@
     - ["as many as", 7]
     - ["[the]"]
     - ["lord", 9]
-    - ["made", 8]
+    - ["did", [8, do]]
     - ["to Iericho", [10, unrendered], 11]
     - ["and", 12]
     - ["to Gai.", [13, unrendered], [14, name, "Γαί"]]
@@ -76,7 +76,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["they made", 2]
+    - ["they did", [2, do]]
     - ["also", [3, also]]
     - ["even", 4]
     - ["they", 5]
@@ -225,7 +225,7 @@
     - ["name,", [19, absorbed], 20]
     - ["and", 22]
     - ["as many as", 23]
-    - ["he/she/it made", 24]
+    - ["he/she/it did", [24, do]]
     - ["in", 25]
     - ["Aigyptos,", 26]
 
@@ -234,7 +234,7 @@
   literal:
     - ["and", 1]
     - ["as many as", 2]
-    - ["he/she/it made", 3]
+    - ["he/she/it did", [3, do]]
     - ["to the kings", 4, 5]
     - ["of the Amorraioi", 6, [7, name, "Ἀμορραῖος"]]
     - ["who", 8]
@@ -593,7 +593,7 @@
     - ["your", 44]
     - ["face,", 43]
     - ["and", 45]
-    - ["we made", 46]
+    - ["we did", [46, do]]
     - ["this", 49]
     - ["matter.", [47, absorbed], 48]
 
@@ -613,14 +613,14 @@
     - ["as", 11]
     - ["he/she/it seems", 12]
     - ["to you,", 13]
-    - ["make", 14]
+    - ["do", [14, do]]
     - ["to us.", 15]
 
 - verse: 26
   status: draft
   literal:
     - ["And", 1]
-    - ["they made", 2]
+    - ["they did", [2, do]]
     - ["to them", 3]
     - ["so;", 4]
     - ["and", 5]

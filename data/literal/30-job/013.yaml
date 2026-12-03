@@ -107,7 +107,7 @@
   status: draft
   literal:
     - ["Or", 1]
-    - ["you will shrink from?", [2, shrink-from, "ὑποστέλλω"]]
+    - ["you will shrink?", [2, shrink-from, "ὑποστέλλω"]]
     - ["But", 4]
     - ["you", 3]
     - ["yourselves", [5, intensive]]
@@ -266,7 +266,7 @@
     - ["For", 2]
     - ["who", 1]
     - ["is", 3]
-    - ["the [one] about to judge", 4, [5, judge, "κρίνω"]]
+    - ["the [one] about to be judged", 4, [5, judge, "κρίνω"]]
     - ["to me,", 6]
     - ["that", 7]
     - ["now", 8]
@@ -305,8 +305,7 @@
   status: draft
   literal:
     - ["Thereupon", [1, thereupon, "εἶτα"]]
-    - ["ever", 2]
-    - ["you will call,", 3]
+    - ["you will call,", [2, unrendered], 3]
     - ["but", 5]
     - ["I", 4]
     - ["will obey", [7, obey, "ὑπακούω"]]
@@ -354,7 +353,7 @@
     - ["Or", 1]
     - ["as", 2]
     - ["leaf", [3, leaf, "φύλλον"]]
-    - ["moving", [4, move, "κινέω"]]
+    - ["being moved", [4, move, "κινέω"]]
     - ["by", [5, by]]
     - ["wind", 6]
     - ["you will be wary,", [7, be-wary, "εὐλαβέομαι"]]

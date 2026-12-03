@@ -18,8 +18,9 @@
 - verse: 2
   status: draft
   literal:
-    - ["I will raise high", [1, raise-high, "ὑψόω"]]
-    - ["you,", 2]
+    - ["I will raise", [1, raise-high, "ὑψόω"]]
+    - ["you", 2]
+    - ["high,", {cont: 1}]
     - ["lord,", 3]
     - ["because", [4, because]]
     - ["you held", [5, hold-up, "ὑπολαμβάνω"]]
@@ -191,8 +192,9 @@
     - ["my", 11]
     - ["sackcloth", [9, absorbed], [10, sackcloth, "σάκκος"]]
     - ["and", 12]
-    - ["you girded about", [13, gird-about, "περιζώννυμι"]]
+    - ["you girded", [13, gird-about, "περιζώννυμι"]]
     - ["me", 14]
+    - ["about", {cont: 13}]
     - ["gladness,", [15, gladness, "εὐφροσύνη"]]
 
 - verse: 13

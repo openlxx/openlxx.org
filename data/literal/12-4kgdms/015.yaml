@@ -52,7 +52,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the upright", 3, [4, upright, "εὐθής"]]
     - ["in", 5]
     - ["eyes", 6]
@@ -63,7 +63,7 @@
     - ["Amesseias", [12, name, "Ἀμεσσείας"]]
     - ["his", 15]
     - ["father", [13, absorbed], 14]
-    - ["made.", 11]
+    - ["did.", [11, do]]
 
 - verse: 4
   status: draft
@@ -122,7 +122,7 @@
     - ["and", 7]
     - ["all", 8]
     - ["as many as", 9]
-    - ["he/she/it made,", 10]
+    - ["he/she/it did,", [10, do]]
     - ["[are]"]
     - ["not", 11]
     - ["behold", [12, behold]]
@@ -186,7 +186,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in", 5]
     - ["eyes", 6]
@@ -194,7 +194,7 @@
     - ["according as", 8]
     - ["his", 12]
     - ["fathers", [10, absorbed], 11]
-    - ["made;", 9]
+    - ["did;", [9, do]]
     - ["he/she/it did not withdraw", 13, 14]
     - ["from", 15]
     - ["sins", 16]
@@ -392,7 +392,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in", 5]
     - ["eyes", 6]
@@ -473,7 +473,7 @@
     - ["and", 7]
     - ["all", 8]
     - ["as many as", 9]
-    - ["he/she/it made,", 10]
+    - ["he/she/it did,", [10, do]]
     - ["[are]"]
     - ["not", 11]
     - ["behold", [12, behold]]
@@ -527,7 +527,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in", 5]
     - ["eyes", 6]
@@ -594,7 +594,7 @@
     - ["and", 7]
     - ["all", 8]
     - ["as many as", 9]
-    - ["he/she/it made", 10]
+    - ["he/she/it did", [10, do]]
     - ["behold", [11, behold]]
     - ["they are", 12]
     - ["written", 13]
@@ -631,7 +631,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in", 5]
     - ["eyes", 6]
@@ -724,7 +724,7 @@
     - ["and", 7]
     - ["all", 8]
     - ["as many as", 9]
-    - ["he/she/it made,", 10]
+    - ["he/she/it did,", [10, do]]
     - ["behold", [11, behold]]
     - ["is", 12]
     - ["written", 13]
@@ -783,7 +783,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the upright", 3, [4, upright, "εὐθής"]]
     - ["in", 5]
     - ["eyes", 6]
@@ -794,7 +794,7 @@
     - ["Ozias", 12]
     - ["his", 15]
     - ["father", [13, absorbed], 14]
-    - ["made.", 11]
+    - ["did.", [11, do]]
 
 - verse: 35
   status: draft
@@ -828,7 +828,7 @@
     - ["and", 7]
     - ["all", 8]
     - ["as many as", 9]
-    - ["he/she/it made,", 10]
+    - ["he/she/it did,", [10, do]]
     - ["[are]"]
     - ["not", [11, not]]
     - ["these", 12]

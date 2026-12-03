@@ -227,7 +227,7 @@
     - ["the Leuitai", 15, [16, name, "Λευίτης"]]
     - ["and", 17]
     - ["the [ones] singing", 18, 19]
-    - ["making", 20]
+    - ["doing", [20, do]]
     - ["the work.", 21, 22]
 
 - verse: 11
@@ -315,7 +315,7 @@
     - ["mercy", 10]
     - ["be blotted out", {cont: 9}]
     - ["which", 12]
-    - ["I made", 13]
+    - ["I did", [13, do]]
     - ["in", 14]
     - ["house", 15]
     - ["of the lord God.", 16, 17, 18]
@@ -411,10 +411,10 @@
 - verse: 18
   status: draft
   literal:
-    - ["Did", 3]
+    - ["Did", [3, do]]
     - ["your", 6]
     - ["fathers", [4, absorbed], 5]
-    - ["not make", [1, not], {cont: 3}]
+    - ["not do", [1, not], {cont: 3}]
     - ["so,", 2]
     - ["and", 7]
     - ["our", 13]
@@ -661,7 +661,7 @@
     - ["And", 1]
     - ["of you", 2]
     - ["we will not hear", 3, 4]
-    - ["to make", 5]
+    - ["to do", [5, do]]
     - ["any", [6, any]]
     - ["malice", 7]
     - ["this,", 8]

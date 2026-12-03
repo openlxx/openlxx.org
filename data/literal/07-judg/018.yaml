@@ -107,9 +107,9 @@
     - ["here?", 23]
     - ["And", 24]
     - ["what", 25]
-    - ["do", 27]
+    - ["do", [27, do]]
     - ["you", 26]
-    - ["make", {cont: 27}]
+    - ["do", {cont: 27}]
     - ["in", 28]
     - ["this", 31]
     - ["place?", [29, absorbed], 30]
@@ -130,7 +130,7 @@
     - ["and", 6]
     - ["so", 7]
     - ["Michaias", [10, name, "Μιχαίας"]]
-    - ["made", 8]
+    - ["did", [8, do]]
     - ["to me", 9]
     - ["and", 11]
     - ["hired", 12]
@@ -411,7 +411,7 @@
     - ["know", 34]
     - ["which", 35]
     - ["one", 36]
-    - ["you will make.", 37]
+    - ["you will do.", [37, do]]
 
 - verse: 15
   status: draft
@@ -489,9 +489,9 @@
     - ["to", [26, to]]
     - ["them,", 27]
     - ["What", 30]
-    - ["do", 32]
+    - ["do", [32, do]]
     - ["you", 31]
-    - ["make?", {cont: 32}]
+    - ["do?", {cont: 32}]
 
 - verse: 19
   status: draft

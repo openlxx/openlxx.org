@@ -506,8 +506,9 @@
     - ["I will use", [7, use, "χράομαι"]]
     - ["him/it,", 8]
     - ["but", 10]
-    - ["I will make pay", [9, make-pay, "τίνω"]]
+    - ["I will make", [9, make-pay, "τίνω"]]
     - ["him/it", 11]
+    - ["pay", {cont: 9}]
     - ["which", 12]
     - ["he/she/it wronged", 14]
     - ["me.", 13]
@@ -532,8 +533,9 @@
   status: draft
   literal:
     - ["if", [1, if]]
-    - ["you let go", [2, let-go, "ἀφίημι"]]
-    - ["him/it,", 3]
+    - ["you let", [2, let-go, "ἀφίημι"]]
+    - ["him/it", 3]
+    - ["go,", {cont: 2}]
     - ["he/she/it will be made waste", [4, make-waste, "χερσόω"]]
     - ["and", 5]
     - ["will run to weeds", [6, run-to-weeds, "χορτομανέω"]]

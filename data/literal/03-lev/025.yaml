@@ -363,7 +363,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you will make", 2]
+    - ["you will do", [2, do]]
     - ["all", 3]
     - ["my", 6]
     - ["statutes", [4, absorbed], 5]
@@ -374,7 +374,7 @@
     - ["and", 12]
     - ["guard", [13, guard, "φυλάσσω"]]
     - ["and", 14]
-    - ["you will make", 15]
+    - ["you will do", [15, do]]
     - ["them,", 16]
     - ["and", 17]
     - ["you will reside", [18, reside, "κατοικέω"]]

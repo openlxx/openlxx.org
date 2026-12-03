@@ -283,8 +283,9 @@
   status: draft
   literal:
     - ["since", 1]
-    - ["I stretched tight", [2, stretch-tight, "ἐντείνω"]]
-    - ["you,", 3]
+    - ["I stretched", [2, stretch-tight, "ἐντείνω"]]
+    - ["you", 3]
+    - ["tight,", {cont: 2}]
     - ["Ioudas,", 4]
     - ["to myself", 5]
     - ["bow,", 6]
@@ -338,8 +339,9 @@
     - ["will shield", [3, shield, "ὑπερασπίζω"]]
     - ["them;", 4]
     - ["and", 5]
-    - ["they will consume entirely", [6, consume-entirely, "καταναλίσκω"]]
-    - ["them,", 7]
+    - ["they will consume", [6, consume-entirely, "καταναλίσκω"]]
+    - ["them", 7]
+    - ["entirely,", {cont: 6}]
     - ["and", 8]
     - ["will heap", [9, heap-over, "καταχώννυμι"]]
     - ["them", 10]

@@ -429,7 +429,7 @@
     - ["of your", 6]
     - ["youth,", 5]
     - ["which", 7]
-    - ["you were making", [8, make, "ποιέω"]]
+    - ["you were doing", [8, do, "ποιέω"]]
     - ["in", 9]
     - ["Aigyptos", 10]
     - ["in", 11]
@@ -654,7 +654,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["they will make", 2]
+    - ["they will do", [2, do]]
     - ["in", 3]
     - ["you", 4]
     - ["in", 5]
@@ -687,7 +687,7 @@
 - verse: 30
   status: draft
   literal:
-    - ["made", 1]
+    - ["did", [1, do]]
     - ["these", 2]
     - ["to you,", 3]
     - ["in", 4]
@@ -848,7 +848,7 @@
     - ["Until", 1]
     - ["also", [2, also]]
     - ["these", 3]
-    - ["they made", 4]
+    - ["they did", [4, do]]
     - ["to me,", 5]
     - ["my", 8]
     - ["holy", [6, absorbed], 7]
@@ -881,7 +881,7 @@
     - ["And", 21]
     - ["that", 22]
     - ["so", 23]
-    - ["they were making", 24]
+    - ["they were doing", [24, do]]
     - ["in [the] midst", 25, [26, midst]]
     - ["of my", 29]
     - ["house,", [27, absorbed], 28]
@@ -1000,7 +1000,7 @@
     - ["and", 15]
     - ["to", [16, to]]
     - ["Ooliba", [17, name, "Ὀόλιβα"]]
-    - ["to make", [18, infinitive], 19]
+    - ["to do", [18, infinitive], [19, do]]
     - ["lawlessness.", 20]
 
 - verse: 45
@@ -1088,7 +1088,7 @@
     - ["the women", 10, 11]
     - ["will be disciplined", [8, discipline, "παιδεύω"]]
     - ["and", 12]
-    - ["they will not make at all", 13, 14, 15]
+    - ["they will not do at all", 13, 14, [15, do]]
     - ["according to", 16]
     - ["their", 19]
     - ["ungodlinesses.", [17, absorbed], 18]

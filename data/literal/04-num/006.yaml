@@ -221,7 +221,7 @@
   literal:
     - ["and", 1]
     - ["the priest", 3, 4]
-    - ["will make", 2]
+    - ["will do", [2, do]]
     - ["one", 5]
     - ["concerning", 6]
     - ["sin", 7]

@@ -101,8 +101,9 @@
     - ["they were put to shame,", [14, put-to-shame, "καταισχύνω"]]
     - ["because", [15, because]]
     - ["God", [16, unrendered], 17]
-    - ["set at naught", [18, set-at-naught, "ἐξουδενόω"]]
-    - ["them.", 19]
+    - ["set", [18, set-at-naught, "ἐξουδενόω"]]
+    - ["them", 19]
+    - ["at naught.", {cont: 18}]
 
 - verse: 7
   status: draft

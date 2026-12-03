@@ -34,8 +34,9 @@
 - verse: 2
   status: draft
   literal:
-    - ["he/she/it will make healthy", [1, make-healthy, "ὑγιάζω"]]
+    - ["he/she/it will make", [1, make-healthy, "ὑγιάζω"]]
     - ["us", 2]
+    - ["healthy", {cont: 1}]
     - ["after", [3, after]]
     - ["two", 4]
     - ["days;", 5]
@@ -169,7 +170,7 @@
     - ["Sikima,", [11, name, "Σίκιμα"]]
     - ["because", [12, because]]
     - ["lawlessness", 13]
-    - ["they made", 14]
+    - ["they did", [14, do]]
 
 - verse: 10
   status: draft

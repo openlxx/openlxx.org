@@ -72,9 +72,9 @@
     - ["helper,", 3]
     - ["I will not fear;", 4, 5]
     - ["what", 6]
-    - ["will", 7]
+    - ["will", [7, do]]
     - ["human", 9]
-    - ["make", {cont: 7}]
+    - ["do", {cont: 7}]
     - ["to me?", 8]
 
 - verse: 7
@@ -210,8 +210,9 @@
   literal:
     - ["right", 1]
     - ["of [the] lord", 2]
-    - ["raised high", 3]
-    - ["me.", 4]
+    - ["raised", 3]
+    - ["me", 4]
+    - ["high.", {cont: 3}]
 
 - verse: 17
   status: draft
@@ -380,8 +381,9 @@
     - ["my", 9]
     - ["God,", 8]
     - ["and", 12]
-    - ["I will raise high", [13, raise-high, "ὑψόω"]]
-    - ["you;", 14]
+    - ["I will raise", [13, raise-high, "ὑψόω"]]
+    - ["you", 14]
+    - ["high;", {cont: 13}]
     - ["I will acknowledge", 15]
     - ["you,", 16]
     - ["because", [17, because]]

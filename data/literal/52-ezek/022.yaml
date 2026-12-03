@@ -283,7 +283,7 @@
     - ["which", 7]
     - ["you have completed", [8, complete, "συντελέω"]]
     - ["which", 9]
-    - ["you made,", 10]
+    - ["you did,", [10, do]]
     - ["and", 11]
     - ["upon", 12]
     - ["your", 15]
@@ -313,7 +313,7 @@
     - ["lord", 20]
     - ["have spoken", 21]
     - ["and", 22]
-    - ["I will make.", 23]
+    - ["I will do.", [23, do]]
 
 - verse: 15
   status: draft

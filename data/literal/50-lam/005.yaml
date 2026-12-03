@@ -265,8 +265,9 @@
 - verse: 21
   status: draft
   literal:
-    - ["Turn again", [1, turn-again, "ἐπιστρέφω"]]
-    - ["us,", 2]
+    - ["Turn", [1, turn-again, "ἐπιστρέφω"]]
+    - ["us", 2]
+    - ["again,", {cont: 1}]
     - ["lord,", 3]
     - ["to", [4, to]]
     - ["you,", 5]

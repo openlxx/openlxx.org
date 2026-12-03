@@ -62,7 +62,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in sight of", 5]
     - ["[the]"]
@@ -72,7 +72,7 @@
     - ["which", 9]
     - ["his", 13]
     - ["fathers", [11, absorbed], 12]
-    - ["made;", 10]
+    - ["did;", [10, do]]
 
 - verse: "2c"
   status: draft
@@ -213,7 +213,7 @@
     - ["out of", 25]
     - ["Rhama.", 26]
     - ["And", 27]
-    - ["he/she/it made", 28]
+    - ["he/she/it did", [28, do]]
     - ["the evil", 29, 30]
     - ["in front of", 31]
     - ["[the]"]
@@ -223,7 +223,7 @@
     - ["as many as", 35]
     - ["his", 39]
     - ["fathers", [37, absorbed], 38]
-    - ["made.", 36]
+    - ["did.", [36, do]]
 
 - verse: "5a"
   status: draft
@@ -302,7 +302,7 @@
     - ["in", 15]
     - ["all", 16]
     - ["which", 17]
-    - ["he/she/it made,", 18]
+    - ["he/she/it did,", [18, do]]
 
 - verse: "5d"
   status: draft
@@ -379,7 +379,7 @@
     - ["and", 7]
     - ["all", 8]
     - ["which", 9]
-    - ["he/she/it made,", 10]
+    - ["he/she/it did,", [10, do]]
     - ["[are]"]
     - ["not", 11]
     - ["behold", [12, behold]]
@@ -431,7 +431,7 @@
     - ["in", 14]
     - ["Ierousalem,", [15, name, "Ἰερουσαλήμ"]]
     - ["and", 16]
-    - ["made", 17]
+    - ["did", [17, do]]
     - ["the evil", 18, 19]
     - ["in sight of", 20]
     - ["[the]"]
@@ -490,7 +490,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in sight of", 5]
     - ["[the] lord", 6]

@@ -118,8 +118,9 @@
     - ["tent,", [14, absorbed], 15]
     - ["in", 17]
     - ["rock", 18]
-    - ["he/she/it raised high", 19]
-    - ["me.", 20]
+    - ["he/she/it raised", 19]
+    - ["me", 20]
+    - ["high.", {cont: 19}]
 
 - verse: 6
   status: draft

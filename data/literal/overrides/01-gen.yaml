@@ -84,9 +84,18 @@
     - ["day.", 19]
 
 # Genesis 2
+- word: "gen.2.2#14"
+  sense: make
+  why: "ποιέω of God making his works, the things made (the rule takes τὰ ἔργα as deeds): \"made\"."
+- word: "gen.2.2#27"
+  sense: make
+  why: "As word 14: his works which he made."
 - word: "gen.2.3#12"
   sense: because
   why: "ὅτι gives the reason."
+- word: "gen.2.3#25"
+  sense: make
+  why: "As gen.2.2#14: the works God began to make."
 - word: "gen.2.4#1"
   after: "[is]"
   why: "αὕτη ἡ βίβλος γενέσεως: a title with no verb; \"This [is] book of genesis\" is a sentence."
@@ -191,18 +200,12 @@
 - word: "gen.3.13#9"
   after: "[that]"
   why: "As word 8."
-- word: "gen.3.13#10"
-  sense: do
-  why: "ποιέω of an act: \"do\"."
 - word: "gen.3.13#20"
   tag: "V-2AAI-1S"
   why: "ἔφαγον: \"I ate\", the speaker."
 - word: "gen.3.14#8"
   sense: because
   why: "ὅτι gives the reason."
-- word: "gen.3.14#9"
-  sense: do
-  why: "ποιέω of an act: \"do\"."
 - word: "gen.3.14#11"
   after: "[are]"
   why: "ἐπικατάρατος σύ: without the copula \"cursed you\" reads as a verb."
@@ -248,9 +251,6 @@
 - word: "gen.4.4#4"
   sense: also
   why: "καὶ αὐτός: \"he also\"."
-- word: "gen.4.10#6"
-  sense: do
-  why: "Τί ἐποίησας: \"What did you do\"."
 - word: "gen.4.12#1"
   sense: because
   why: "ὅτι gives the reason."
@@ -363,12 +363,6 @@
 - word: "gen.11.6#13"
   english: "they began"
   why: "ἤρξαντο: τοῦτο is its object, but the generator takes the neuter as subject and ignores (subject \"they\"); without a pronoun \"this began\" makes τοῦτο the subject."
-- word: "gen.11.6#14"
-  sense: do
-  why: "τοῦτο ἤρξαντο ποιῆσαι: \"to do\" this, an action, not a thing made."
-- word: "gen.11.6#25"
-  sense: do
-  why: "ὅσα ἂν ἐπιθῶνται ποιῆσαι: \"to do\", as word 14."
 - word: "gen.11.9#8"
   sense: because
   why: "ὅτι gives the reason for the name."
@@ -440,9 +434,6 @@
 - word: "gen.12.16#2"
   english: ""
   why: "τῷ Ἀβρὰμ is the dative object of ἐχρήσαντο, which takes no \"to\" (\"they used Abram well\"); the article is unrendered before the name."
-- word: "gen.12.18#9"
-  sense: do
-  why: "ἐποίησάς μοι: an act done to someone."
 - word: "gen.12.19#7"
   english: "he/she/it is"
   why: "Ἀδελφή μού ἐστιν: ἀδελφή is the predicate, as 12:18."
@@ -486,9 +477,6 @@
 - word: "gen.18.3#6"
   tag: "V-2AAI-1S"
   why: "εὗρον here is first singular, \"I found\"; Abraham speaks."
-- word: "gen.18.5#24"
-  sense: do
-  why: "Οὕτως ποίησον: \"So do\", of an act."
 - word: "gen.18.9#10"
   sense: pronoun
   english: "he"
@@ -504,7 +492,6 @@
   why: "τὰ γυναικεῖα is substantival, \"the womanly [things]\"."
 - word: "gen.18.17#15"
   tag: "V-PAI-1S"
-  sense: do
   why: "ἃ ἐγὼ ποιῶ: present indicative in a relative clause, of deeds: \"which I do\"."
 - word: "gen.18.18#13"
   english: "him/it"
@@ -515,9 +502,6 @@
 - word: "gen.18.20#11"
   after: "[are]"
   why: "αἱ ἁμαρτίαι αὐτῶν μεγάλαι σφόδρα: a nominal clause."
-- word: "gen.18.25#3"
-  sense: do
-  why: "ποιήσεις ὡς τὸ ῥῆμα τοῦτο: \"you will do\", of an act."
 
 # Genesis 9
 - word: "gen.9.6#10"
@@ -987,9 +971,6 @@
 - word: "gen.19.1#25"
   english: "with the"
   why: "προσεκύνησεν τῷ προσώπῳ: the dative is instrumental (bowing with the face), not the object of worship."
-- word: "gen.19.8#26"
-  sense: do
-  why: "μὴ ποιήσητε μηδέν: \"do not do anything\"."
 - word: "gen.19.9#8"
   sense: also
   why: "μὴ καί: \"[do you] also [want] to judge\"; καί is adverbial."
@@ -1013,15 +994,9 @@
 - word: "gen.19.17#4"
   tag: "V-2AAI-3P"
   why: "ἐξήγαγον: the angels (plural, as εἶπαν after it), not \"I\"."
-- word: "gen.19.19#15"
-  sense: do
-  why: "ὃ ποιεῖς ἐπ’ ἐμέ: the mercy \"which you do upon me\"."
 - word: "gen.19.19#35"
   after: "[things]"
   why: "τὰ κακά: the substantival adjective, \"the bad [things]\"."
-- word: "gen.19.22#9"
-  sense: do
-  why: "ποιῆσαι πρᾶγμα: \"to do [a] matter\"."
 - word: "gen.19.25#13"
   sense: all
   why: "πᾶσαν περίοικον: the whole surrounding land, \"all\"; \"every surroundings\" does not read."
@@ -1071,15 +1046,9 @@
 - word: "gen.20.2#29"
   english: "her"
   why: "δι’ αὐτήν: the nearest feminine noun πόλεως is not the referent; the Greek gender gives \"her\"."
-- word: "gen.20.5#22"
-  sense: do
-  why: "ἐποίησα τοῦτο: \"I did this\"."
 - word: "gen.20.6#6"
   sense: during
   why: "καθ’ ὕπνον: κατά with the accusative of time."
-- word: "gen.20.6#14"
-  sense: do
-  why: "ἐποίησας τοῦτο: \"you did this\"."
 - word: "gen.20.6#29"
   sense: allow
   why: "οὐκ ἀφῆκά σε ἅψασθαι: \"I did not allow you to touch\"."
@@ -1092,24 +1061,9 @@
 - word: "gen.20.7#8"
   sense: because
   why: "ὅτι gives the reason."
-- word: "gen.20.9#11"
-  sense: do
-  why: "Τί τοῦτο ἐποίησας: \"what did you do\"."
-- word: "gen.20.9#32"
-  sense: do
-  why: "οὐδείς is the subject of ποιήσει; ἔργον ποιεῖν is \"do work\"."
-- word: "gen.20.9#33"
-  sense: do
-  why: "ἔργον ... πεποίηκάς μοι: \"you have done to me\"."
-- word: "gen.20.10#8"
-  sense: do
-  why: "ἐποίησας τοῦτο: \"you did this\"."
 - word: "gen.20.12#13"
   subject: "he/she/it"
   why: "ἐγενήθη has a personal subject (she became my woman), not the impersonal \"it came to be\"."
-- word: "gen.20.13#20"
-  sense: do
-  why: "Ταύτην τὴν δικαιοσύνην ποίησον: \"do this righteousness\"."
 - word: "gen.20.14#18"
   sense: give-back
   why: "ἀπέδωκεν αὐτῷ Σάρραν: gave Sarah back."
@@ -1207,9 +1161,6 @@
 - word: "gen.26.26#18"
   sense: army
   why: "ὁ ἀρχιστράτηγος τῆς δυνάμεως: the army (as 21:22)."
-- word: "gen.26.29#2"
-  sense: do
-  why: "μὴ ποιήσειν μεθ’ ἡμῶν κακόν: \"not to do bad with us\"."
 - word: "gen.26.29#12"
   before: "[in]"
   why: "ὃν τρόπον: the accusative of manner; \"which manner we were using you\" does not read."
@@ -1951,9 +1902,6 @@
 - word: "gen.39.3#7"
   after: "[was]"
   why: "ὅτι Κύριος μετ’ αὐτοῦ is verbless: \"knew that [the] Lord with him\" does not read."
-- word: "gen.39.3#13"
-  sense: do
-  why: "ὅσα ἂν ποιῇ: whatever he does, not makes."
 - word: "gen.39.10#4"
   tag: "N-DSM"
   why: "ἐλάλει Ἰωσήφ: she was speaking to Joseph (dative); he is the one who did not obey her. As nominative it made Joseph the speaker."
@@ -1973,15 +1921,9 @@
   tag: "X-NSF"
   sense: certain
   why: "τοιαύτη τις ἡμέρα: τις agrees with ἡμέρα (feminine), \"certain\" with a noun."
-- word: "gen.39.19#18"
-  sense: do
-  why: "Οὕτως ἐποίησέν μοι: did to me, not made."
 - word: "gen.39.20#5"
   tag: "N-ASM"
   why: "Ἰωσήφ is the object of ἔλαβεν; as a genitive after κύριος it made \"the lord of Joseph took\"."
-- word: "gen.39.22#21"
-  sense: do
-  why: "ὅσα ποιοῦσιν ἐκεῖ: what they do there."
 - word: "gen.40.3#15"
   lemma: "οὗ"
   tag: "ADV"
@@ -2032,9 +1974,6 @@
 - word: "gen.40.15#1"
   sense: because
   why: "ὅτι gives the reason for the plea of 40:14."
-- word: "gen.40.15#10"
-  sense: do
-  why: "οὐκ ἐποίησα οὐδέν: I did nothing."
 - word: "gen.40.17#14"
   tag: "N-NSM"
   why: "ὁ βασιλεὺς Φαραώ: Pharaoh in apposition, not \"the king of Pharaoh\"."
@@ -2888,9 +2827,6 @@
 - word: "gen.31.43#30"
   subject: ""
   why: "πάντα ὅσα ... ἐμά ἐστιν: πάντα is the subject; \"he/she/it is\" added a second one."
-- word: "gen.31.43#36"
-  sense: do
-  why: "τί ποιήσω ταύταις: \"what will I do to these\"."
 - word: "gen.31.43#44"
   tag: "V-2AAI-3P"
   why: "οἷς ἔτεκον: the daughters bore the children, \"they bore\", not Laban \"I bore\"."
@@ -3142,15 +3078,6 @@
     - ["upon", 16]
     - ["thighs", [17, thigh, "μηρός"]]
     - ["of Ioseph.", 18]
-- word: "gen.34.19#7"
-  sense: do
-  why: "ποιῆσαι τὸ ῥῆμα τοῦτο: \"to do this thing\"; \"make this thing\" reads as making an object."
-- word: "gen.44.7#19"
-  sense: do
-  why: "As 34:19."
-- word: "gen.44.17#7"
-  sense: do
-  why: "As 34:19."
 # Second fix round (2026-11-28)
 - verse: "gen.4.15"
   why: "τοῦ μὴ ἀνελεῖν αὐτὸν πάντα τὸν εὑρίσκοντα αὐτόν: πάντα τὸν εὑρίσκοντα is the infinitive's subject, αὐτόν (Cain) its object; the rules (one pronoun then a noun phrase: the pronoun is the object) left the subject after the gerund, \"of not taking him away all the [one] finding him\", which reads as Cain not taking away everyone. Rule fault: a noun-phrase subject after the object pronoun of a gerund is not moved before it as a possessive. Written with the subject before the gerund: \"of all the [one] finding him not taking him away\"."
@@ -3318,19 +3245,10 @@
   lemma: "οὗ"
   tag: "ADV"
   why: "οὗ the adverb \"where\" (ἐκεῖ resumes it), not the relative (was in the pin)."
-- word: "gen.26.10#7"
-  sense: do
-  why: "Τί τοῦτο ἐποίησας: a deed, \"did\" (was in the pin)."
 - word: "gen.26.10#9"
   sense: almost
   english: "almost"
   why: "μικροῦ, the genitive as an adverb, \"almost\" (was in the pin); the English given so the genitive takes no \"of\"."
-- word: "gen.44.15#9"
-  sense: do
-  why: "Τί τὸ πρᾶγμα τοῦτο ἐποιήσατε: a deed, \"did\" (was in the pin)."
-- word: "gen.39.23#25"
-  sense: do
-  why: "ὅσα αὐτὸς ἐποίει: whatever he was doing (was in the pin)."
 - word: "gen.31.32#22"
   tag: "S-2SGPN"
   why: "τῶν σῶν: your things (the gods, the goods in the tent), neuter, \"your [things]\" (was in the pin)."

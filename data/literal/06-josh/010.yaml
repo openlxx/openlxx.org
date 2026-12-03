@@ -151,8 +151,9 @@
     - ["they sat around", [29, sit-around, "περικαθίζω"]]
     - ["Gabaon", [30, unrendered], [31, name, "Γαβαών"]]
     - ["and", 32]
-    - ["were taking by siege", [33, take-by-siege, "ἐκπολιορκέω"]]
-    - ["it.", 34]
+    - ["were taking", [33, take-by-siege, "ἐκπολιορκέω"]]
+    - ["it", 34]
+    - ["by siege.", {cont: 33}]
 
 - verse: 6
   status: draft
@@ -651,7 +652,7 @@
     - ["so", 15]
     - ["[the]"]
     - ["lord", 17]
-    - ["will make", 16]
+    - ["will do", [16, do]]
     - ["to all", 18]
     - ["your", 21]
     - ["enemies", [19, absorbed], [20, enemy, "ἐχθρός"]]
@@ -746,12 +747,12 @@
     - ["and", 28]
     - ["having eluded;", [29, elude, "διαφεύγω"]]
     - ["and", 30]
-    - ["they made", 31]
+    - ["they did", [31, do]]
     - ["to the king", 32, 33]
     - ["of Makedan", [34, name, "Μακηδάν"]]
     - ["which", 35]
     - ["manner", 36]
-    - ["they made", 37]
+    - ["they did", [37, do]]
     - ["to the king", 38, 39]
     - ["of Iericho.", 40]
 
@@ -811,12 +812,12 @@
     - ["and", 32]
     - ["having eluded;", [33, elude, "διαφεύγω"]]
     - ["and", 34]
-    - ["they made", 35]
+    - ["they did", [35, do]]
     - ["to her/its", 38]
     - ["king", [36, absorbed], 37]
     - ["which", 39]
     - ["manner", 40]
-    - ["they made", 41]
+    - ["they did", [41, do]]
     - ["to the king", 42, 43]
     - ["of Iericho.", 44]
 
@@ -956,7 +957,7 @@
     - ["they murdered,", [26, murder, "φονεύω"]]
     - ["which", 27]
     - ["manner", 28]
-    - ["they made", 29]
+    - ["they did", [29, do]]
     - ["to Lacheis.", [30, unrendered], [31, name, "Λαχείς"]]
 
 - verse: 36
@@ -1061,7 +1062,7 @@
     - ["to its", 39]
     - ["king,", [37, absorbed], 38]
     - ["so", 40]
-    - ["they made", 41]
+    - ["they did", [41, do]]
     - ["to Dabeir", [42, unrendered], [43, name, "Δαβείρ"]]
     - ["and", 44]
     - ["to its", 47]

@@ -59,7 +59,7 @@
     - ["commandments", [7, absorbed], 8]
     - ["you guard", [10, guard, "φυλάσσω"]]
     - ["and", 11]
-    - ["you make", 12]
+    - ["you do", [12, do]]
     - ["them,", 13]
 
 - verse: 4
@@ -277,7 +277,7 @@
     - ["you do not obey", 3, [4, obey, "ὑπακούω"]]
     - ["me,", 5]
     - ["nor", 6]
-    - ["make", 7]
+    - ["do", [7, do]]
     - ["these", 11]
     - ["my", 10]
     - ["ordinances,", [8, absorbed], [9, ordinance, "πρόσταγμα"]]
@@ -297,7 +297,7 @@
     - ["so as", 12]
     - ["you", 13]
     - ["not", 14]
-    - ["to make", 15]
+    - ["to do", [15, do]]
     - ["all", 16]
     - ["my", 19]
     - ["commandments,", [17, absorbed], 18]
@@ -311,7 +311,7 @@
   literal:
     - ["and", 1]
     - ["I", 2]
-    - ["will make", 3]
+    - ["will do", [3, do]]
     - ["so", 4]
     - ["to you,", 5]
     - ["and", 6]

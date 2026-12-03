@@ -48,7 +48,7 @@
     - ["of his", 8]
     - ["father", [6, absorbed], 7]
     - ["which", 9]
-    - ["he/she/it made", 10]
+    - ["he/she/it did", [10, do]]
     - ["in sight of", 11]
     - ["him,", 12]
     - ["and", 13]
@@ -91,7 +91,7 @@
   literal:
     - ["as", 1]
     - ["Dauid", 3]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["the upright", 4, [5, upright, "εὐθής"]]
     - ["in sight of", 6]
     - ["[the]"]
@@ -117,7 +117,7 @@
     - ["and", 7]
     - ["all", 8]
     - ["which", 9]
-    - ["he/she/it made,", 10]
+    - ["he/she/it did,", [10, do]]
     - ["not", 11]
     - ["behold", [12, behold]]
     - ["these", 13]
@@ -209,7 +209,7 @@
   literal:
     - ["And", 1]
     - ["Asa", [3, name, "Ἀσά"]]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["the upright", 4, [5, upright, "εὐθής"]]
     - ["in sight of", 6]
     - ["[the]"]
@@ -234,7 +234,7 @@
     - ["which", 13]
     - ["his", 17]
     - ["fathers", [15, absorbed], 16]
-    - ["made.", 14]
+    - ["did.", [14, do]]
 
 - verse: 13
   status: draft
@@ -578,7 +578,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in sight of", 5]
     - ["[the]"]
@@ -702,7 +702,7 @@
     - ["and", 7]
     - ["all", 8]
     - ["which", 9]
-    - ["he/she/it made,", 10]
+    - ["he/she/it did,", [10, do]]
     - ["behold", [12, behold]]
     - ["are", 15]
     - ["these", 13]
@@ -741,7 +741,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the evil", 3, 4]
     - ["in sight of", 5]
     - ["[the]"]

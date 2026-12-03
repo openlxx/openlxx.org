@@ -33,7 +33,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it made", 2]
+    - ["he/she/it did", [2, do]]
     - ["the upright", 3, [4, upright, "εὐθής"]]
     - ["in sight of", 5]
     - ["[the]"]
@@ -44,7 +44,7 @@
     - ["Ozias", 11]
     - ["his", 14]
     - ["father", [12, absorbed], 13]
-    - ["made,", 10]
+    - ["did,", [10, do]]
     - ["rather", 15]
     - ["he/she/it did not go in", 16, 17]
     - ["into", 18]

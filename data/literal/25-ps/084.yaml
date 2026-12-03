@@ -51,8 +51,9 @@
 - verse: 5
   status: draft
   literal:
-    - ["Turn again", [1, turn-again, "ἐπιστρέφω"]]
-    - ["us,", 2]
+    - ["Turn", [1, turn-again, "ἐπιστρέφω"]]
+    - ["us", 2]
+    - ["again,", {cont: 1}]
     - ["God", [3, unrendered], 4]
     - ["of our", 7]
     - ["salvations,", [5, absorbed], [6, salvation, "σωτήριον"]]

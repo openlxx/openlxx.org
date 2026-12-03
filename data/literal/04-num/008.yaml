@@ -41,7 +41,7 @@
   literal:
     - ["And", 1]
     - ["Aaron", 4]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["so;", 3]
     - ["out of", 5]
     - ["the one", 6, 7]
@@ -223,7 +223,7 @@
     - ["the heads", 8, 9]
     - ["of the calves,", 10, 11]
     - ["and", 12]
-    - ["he/she/it will make", 13]
+    - ["he/she/it will do", [13, do]]
     - ["the one", 14, 15]
     - ["concerning", 16]
     - ["sin", 17]
@@ -408,7 +408,7 @@
     - ["gathering", 8]
     - ["of sons", 9]
     - ["of Israel", 10]
-    - ["made", 2]
+    - ["did", [2, do]]
     - ["to the Leuitai,", 11, [12, name, "Λευίτης"]]
     - ["according as", 13]
     - ["[the]"]
@@ -420,7 +420,7 @@
     - ["so", 21]
     - ["the sons", 24, 25]
     - ["of Israel", 26]
-    - ["made", 22]
+    - ["did", [22, do]]
     - ["to them.", 23]
 
 - verse: 21
@@ -477,7 +477,7 @@
     - ["concerning", 28]
     - ["the Leuitai,", 29, [30, name, "Λευίτης"]]
     - ["so", 31]
-    - ["they made", 32]
+    - ["they did", [32, do]]
     - ["to them.", 33]
 
 - verse: 23
@@ -538,7 +538,7 @@
     - ["works", 13]
     - ["he/she/it does not work.", 15, 16]
     - ["So", 17]
-    - ["you will make", 18]
+    - ["you will do", [18, do]]
     - ["to the Leuitai", 19, [20, name, "Λευίτης"]]
     - ["in", 21]
     - ["their", 24]

@@ -239,7 +239,7 @@
 - verse: 15
   status: draft
   literal:
-    - ["You will not make", 1, 2]
+    - ["You will not do", 1, [2, do]]
     - ["unrighteous", [3, unrighteous, "ἄδικος"]]
     - ["in", 4]
     - ["judgment;", 5]
@@ -629,7 +629,7 @@
 - verse: 35
   status: draft
   literal:
-    - ["You will not make", 1, 2]
+    - ["You will not do", 1, [2, do]]
     - ["unrighteous", [3, unrighteous, "ἄδικος"]]
     - ["in", 4]
     - ["judgment,", 5]
@@ -678,7 +678,7 @@
     - ["my", 11]
     - ["ordinances,", [9, absorbed], [10, ordinance, "πρόσταγμα"]]
     - ["and", 12]
-    - ["you will make", 13]
+    - ["you will do", [13, do]]
     - ["them;", 14]
     - ["I", 15]
     - ["am", 16]

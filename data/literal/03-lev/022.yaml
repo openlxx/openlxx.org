@@ -156,7 +156,7 @@
     - ["from", 12]
     - ["the holy,", 13, 14]
     - ["if", [15, if]]
-    - ["he/she/it do not bathe", 16, [17, bathe, "λούω"]]
+    - ["he/she/it does not bathe", 16, [17, bathe, "λούω"]]
     - ["his", 20]
     - ["body", [18, absorbed], 19]
     - ["with water", 21]
@@ -208,7 +208,7 @@
     - ["them", 10]
     - ["sin,", 11]
     - ["and", 12]
-    - ["die", [13, die, "ἀποθνῄσκω"]]
+    - ["may die", [13, die, "ἀποθνῄσκω"]]
     - ["because of", [14, because-of]]
     - ["it;", 15]
     - ["but", 17]
@@ -559,7 +559,7 @@
     - ["upon", 14]
     - ["your", 17]
     - ["land", [15, absorbed], [16, land]]
-    - ["you will not make.", 18, 19]
+    - ["you will not do.", 18, [19, do]]
 
 - verse: 25
   status: draft
@@ -681,7 +681,7 @@
     - ["my", 5]
     - ["commandments", [3, absorbed], 4]
     - ["and", 6]
-    - ["you will make", 7]
+    - ["you will do", [7, do]]
     - ["them.", 8]
 
 - verse: 32

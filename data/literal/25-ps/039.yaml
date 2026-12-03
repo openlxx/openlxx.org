@@ -99,7 +99,7 @@
   literal:
     - ["Many", 1]
     - ["you", 3]
-    - ["made,", 2]
+    - ["did,", [2, do]]
     - ["lord", 4]
     - ["my", 7]
     - ["God,", [5, absorbed], 6]
@@ -152,7 +152,7 @@
 - verse: 9
   status: draft
   literal:
-    - ["to make", [1, infinitive], 2]
+    - ["to do", [1, infinitive], [2, do]]
     - ["your", 5]
     - ["will", [3, absorbed], 4]
     - ["my", 8]

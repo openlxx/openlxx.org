@@ -148,6 +148,14 @@ export interface Unit {
   verb?: Unit;
   "tail-piece"?: boolean;
   "no-tail"?: boolean;
+  /** a participle moved after its article past its object, which it keeps (R12) */
+  "own-object"?: boolean;
+  /** a subjunctive continuing an ἵνα/ὅπως clause past a comma: "may" (R12.5) */
+  "may-cont"?: boolean;
+  /** a passive form rendered passive whatever its sense's voice: ὑπό + genitive after it, or a middle sense's perfect with no object (R12.4) */
+  "true-passive"?: boolean;
+  /** a gloss ending in a preposition with no object: "have mercy" (R12.5) */
+  "no-prep"?: boolean;
   "at-all-after"?: boolean;
   "nor-plain"?: boolean;
   "let-prohibit"?: boolean;

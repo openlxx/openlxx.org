@@ -544,7 +544,7 @@
     - ["you will see", 7]
     - ["and", 8]
     - ["so", 9]
-    - ["you will make;", 10]
+    - ["you will do;", [10, do]]
     - ["and", 11]
     - ["behold", [12, behold]]
     - ["I", 13]
@@ -556,9 +556,9 @@
     - ["it will be", 20]
     - ["just as", 21]
     - ["ever", 22]
-    - ["I make", 23]
+    - ["I do", [23, do]]
     - ["so", 24]
-    - ["you will make;", 25]
+    - ["you will do;", [25, do]]
 
 - verse: 18
   status: draft

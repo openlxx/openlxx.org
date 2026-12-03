@@ -307,7 +307,7 @@
     - ["according to", 8]
     - ["the fashion", 9, [10, fashion, "ῥυθμός"]]
     - ["of the shoulder-piece", 11, [12, shoulder-piece, "ἐπωμίς"]]
-    - ["you will make", 13]
+    - ["you will do", [13, do]]
     - ["it;", 14]
     - ["out of", 15]
     - ["gold", 16]
@@ -568,7 +568,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you will make", 2]
+    - ["you will do", [2, do]]
     - ["under", 3]
     - ["the hem", 4, [5, hem, "λῶμα"]]
     - ["of the undergarment", 6, [7, undergarment, "ὑποδύτης"]]

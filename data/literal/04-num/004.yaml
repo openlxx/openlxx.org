@@ -52,7 +52,7 @@
     - ["all", 12]
     - ["the [one] entering", 13, 14]
     - ["to minister", [15, minister, "λειτουργέω"]]
-    - ["to make", 16]
+    - ["to do", [16, do]]
     - ["all", 17]
     - ["the works", 18, 19]
     - ["in", 20]
@@ -449,7 +449,7 @@
   status: draft
   literal:
     - ["This", 1]
-    - ["make", 2]
+    - ["do", [2, do]]
     - ["to them,", 3]
     - ["and", 4]
     - ["they will live", 5]
@@ -529,7 +529,7 @@
     - ["all", 11]
     - ["the [one] entering", 12, 13]
     - ["to minister,", [14, minister, "λειτουργέω"]]
-    - ["to make", 15]
+    - ["to do", [15, do]]
     - ["his", 18]
     - ["works", [16, absorbed], 17]
     - ["in", 19]
@@ -594,7 +594,7 @@
     - ["they minister", [22, minister, "λειτουργέω"]]
     - ["in", 23]
     - ["them", 24]
-    - ["they will make.", 25]
+    - ["they will do.", [25, do]]
 
 - verse: 27
   status: draft
@@ -827,7 +827,7 @@
     - ["the [one] entering", 10, 11]
     - ["to minister", [12, minister, "λειτουργέω"]]
     - ["and", 13]
-    - ["to make", 14]
+    - ["to do", [14, do]]
     - ["in", 15]
     - ["the tent", 16, 17]
     - ["of the witness.", 18, 19]
@@ -901,7 +901,7 @@
     - ["the [one] entering", 10, 11]
     - ["to minister", [12, minister, "λειτουργέω"]]
     - ["and", 13]
-    - ["to make", 14]
+    - ["to do", [14, do]]
     - ["the works", 15, 16]
     - ["in", 17]
     - ["the tent", 18, 19]

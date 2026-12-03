@@ -801,7 +801,7 @@
     - ["Asa,", [9, name, "Ἀσά"]]
     - ["and", 10]
     - ["did not turn aside", 11, [12, turn-aside, "ἐκκλίνω"]]
-    - ["to make", [13, infinitive], 14]
+    - ["to do", [13, infinitive], [14, do]]
     - ["the upright", 15, [16, upright, "εὐθής"]]
     - ["in sight of", 17]
     - ["[the]"]
@@ -867,7 +867,7 @@
   status: draft
   literal:
     - ["in", 1]
-    - ["making", [2, infinitive], 3]
+    - ["doing", [2, infinitive], [3, do]]
     - ["and", 4]
     - ["going", 5]
     - ["to", [6, to]]

@@ -368,8 +368,9 @@
     - ["into", 9]
     - ["my", 12]
     - ["thirst", [10, absorbed], [11, thirst, "δίψα"]]
-    - ["they gave to drink", [13, give-drink, "ποτίζω"]]
+    - ["they gave", [13, give-drink, "ποτίζω"]]
     - ["me", 14]
+    - ["to drink", {cont: 13}]
     - ["vinegar.", 15]
 
 - verse: 23

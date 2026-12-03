@@ -251,7 +251,7 @@
     - ["as many as", 5]
     - ["kings", 7]
     - ["of Assyrioi", [8, name, "Ἀσσύριος"]]
-    - ["made", 6]
+    - ["did", [6, do]]
     - ["to all", 9]
     - ["the lands,", 10, [11, land, "γῆ"]]
     - ["to anathematize", [12, infinitive], [13, anathematize, "ἀναθεματίζω"]]
@@ -477,8 +477,9 @@
     - ["spoke", 5]
     - ["upon", 7]
     - ["him/it,", 8]
-    - ["He/she/it set at naught", [9, set-at-naught, "ἐξουδενόω"]]
+    - ["He/she/it set", [9, set-at-naught, "ἐξουδενόω"]]
     - ["you", 10]
+    - ["at naught", {cont: 9}]
     - ["and", 11]
     - ["virgin", 14]
     - ["daughter", 15]
@@ -734,7 +735,7 @@
     - ["the zeal", 11, 12]
     - ["of [the] lord", 13]
     - ["of the powers", 14, 15]
-    - ["will make", 16]
+    - ["will do", [16, do]]
     - ["this.", 17]
 
 - verse: 32

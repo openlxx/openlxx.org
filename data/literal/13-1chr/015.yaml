@@ -351,7 +351,7 @@
     - ["bronze", [10, bronze, "χαλκοῦς"]]
     - ["cymbals", [9, cymbal, "κύμβαλον"]]
     - ["to be heard", [11, infinitive], [12, hear, "ἀκούω"]]
-    - ["to make;", 13]
+    - ["to do;", [13, do]]
 
 - verse: 20
   status: draft
@@ -572,8 +572,9 @@
     - ["and", 25]
     - ["playing,", [26, play, "παίζω"]]
     - ["and", 27]
-    - ["set at naught", [28, set-at-naught, "ἐξουδενόω"]]
+    - ["set", [28, set-at-naught, "ἐξουδενόω"]]
     - ["him", 29]
+    - ["at naught", {cont: 28}]
     - ["in", 30]
     - ["her", 33]
     - ["soul.", [31, absorbed], 32]

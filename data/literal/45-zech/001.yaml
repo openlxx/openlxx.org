@@ -143,7 +143,7 @@
     - ["Just as", 30]
     - ["[the] lord Almighty", 32, 33]
     - ["has lined up", [31, line-up, "παρατάσσω"]]
-    - ["to make", [34, infinitive], 35]
+    - ["to do", [34, infinitive], [35, do]]
     - ["to us", 36]
     - ["according to", 37]
     - ["our", 40]
@@ -153,7 +153,7 @@
     - ["our", 45]
     - ["practices,", [43, absorbed], [44, practice, "ἐπιτήδευμα"]]
     - ["so", 46]
-    - ["he/she/it made", 47]
+    - ["he/she/it did", [47, do]]
     - ["to us.", 48]
 
 - verse: 7
@@ -489,7 +489,7 @@
     - ["do", 5]
     - ["these", 4]
     - ["come", {cont: 5}]
-    - ["to make?", 6]
+    - ["to do?", [6, do]]
     - ["And", 7]
     - ["he/she/it said,", 8]
     - ["These", 9]

@@ -21,7 +21,7 @@
     - ["and", 12]
     - ["said,", 13]
     - ["What", 14]
-    - ["have I made,", 15]
+    - ["have I done,", [15, do]]
     - ["and", 16]
     - ["what", 17]
     - ["[is]"]
@@ -51,7 +51,7 @@
     - ["behold", [10, behold]]
     - ["my", 16]
     - ["father", [14, absorbed], 15]
-    - ["will not make at all", 11, 12, 13]
+    - ["will not do at all", 11, 12, [13, do]]
     - ["small", 18]
     - ["utterance", 17]
     - ["and", 19]
@@ -95,7 +95,7 @@
     - ["this", 23]
     - ["Ionathan,", [24, name, "Ἰωναθάν"]]
     - ["not", 25]
-    - ["he/she/it do not wish;", 26, 27]
+    - ["he/she/it does not wish;", 26, 27]
     - ["rather", 28]
     - ["[the]"]
     - ["lord", 30]
@@ -128,7 +128,7 @@
     - ["desire,", {cont: 7}]
     - ["and", 11]
     - ["what", 12]
-    - ["will I make", 13]
+    - ["will I do", [13, do]]
     - ["to you?", 14]
 
 - verse: 5
@@ -214,7 +214,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["you will make", 2]
+    - ["you will do", [2, do]]
     - ["mercy", 3]
     - ["with", 4]
     - ["your", 7]
@@ -354,9 +354,9 @@
   status: draft
   literal:
     - ["these", 1]
-    - ["may", 2]
+    - ["may", [2, do]]
     - ["God", [3, unrendered], 4]
-    - ["make", {cont: 2}]
+    - ["do", {cont: 2}]
     - ["to Ionathan", [5, unrendered], [6, name, "Ἰωναθάν"]]
     - ["and", 7]
     - ["these", 8]
@@ -399,7 +399,7 @@
     - ["I", 4]
     - ["living,", 5]
     - ["and", 6]
-    - ["you will make", 7]
+    - ["you will do", [7, do]]
     - ["mercy", 8]
     - ["with", 9]
     - ["me;", 10]
@@ -826,7 +826,7 @@
     - ["Why", [6, why-phrase], [7, why]]
     - ["does he/she/it die?", 8]
     - ["What", 9]
-    - ["has he/she/it made?", 10]
+    - ["has he/she/it done?", [10, do]]
 
 - verse: 33
   status: draft
@@ -921,8 +921,9 @@
     - ["was hurling", [20, hurl, "ἀκοντίζω"]]
     - ["with the splinter,", 21, [22, splinter, "σχίζα"]]
     - ["and", 23]
-    - ["led past", [24, lead-past, "παράγω"]]
-    - ["her/it.", 25]
+    - ["led", [24, lead-past, "παράγω"]]
+    - ["her/it", 25]
+    - ["past.", {cont: 24}]
 
 - verse: 37
   status: draft

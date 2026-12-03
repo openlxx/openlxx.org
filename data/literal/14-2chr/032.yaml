@@ -29,8 +29,9 @@
     - ["cities,", 22]
     - ["and", 25]
     - ["said", 26]
-    - ["to overtake first", [27, overtake-first, "προκαταλαμβάνω"]]
-    - ["them.", 28]
+    - ["to overtake", [27, overtake-first, "προκαταλαμβάνω"]]
+    - ["them", 28]
+    - ["first.", {cont: 27}]
 
 - verse: 2
   status: draft

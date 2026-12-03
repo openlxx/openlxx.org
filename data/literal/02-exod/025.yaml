@@ -115,7 +115,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["you will make", 2]
+    - ["you will do", [2, do]]
     - ["to me", 3]
     - ["according to", 4]
     - ["all", 5]
@@ -723,7 +723,7 @@
   status: draft
   literal:
     - ["See", 1]
-    - ["you will make", 2]
+    - ["you will do", [2, do]]
     - ["according to", 3]
     - ["the pattern", 4, 5]
     - ["shown", [6, attributive], [7, show, "δείκνυμι"]]

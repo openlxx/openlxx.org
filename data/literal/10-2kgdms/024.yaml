@@ -252,7 +252,7 @@
     - ["I sinned", 16]
     - ["exceedingly", 17]
     - ["which", 18]
-    - ["I made;", 19]
+    - ["I did;", [19, do]]
     - ["now,", 20]
     - ["lord,", 21]
     - ["pass aside", [22, pass-aside, "παραβιβάζω"]]
@@ -308,7 +308,7 @@
     - ["out of", 20]
     - ["them", 21]
     - ["and", 22]
-    - ["I will make", 23]
+    - ["I will do", [23, do]]
     - ["to you.", 24]
 
 - verse: 13
@@ -505,7 +505,7 @@
     - ["these", 23]
     - ["the sheep", 24, 25]
     - ["what", 26]
-    - ["did make?", 27]
+    - ["did?", [27, do]]
     - ["Let", 28]
     - ["your", 32]
     - ["hand", [30, absorbed], 31]

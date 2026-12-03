@@ -85,8 +85,9 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["he/she/it will make fine", [2, make-fine, "λεπτύνω"]]
+    - ["he/she/it will make", [2, make-fine, "λεπτύνω"]]
     - ["them", 3]
+    - ["fine", {cont: 2}]
     - ["as", 4]
     - ["the calf", 5, 6]
     - ["Libanos;", [7, unrendered], [8, name, "Λίβανος"]]

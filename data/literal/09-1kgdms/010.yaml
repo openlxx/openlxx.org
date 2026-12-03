@@ -109,7 +109,7 @@
     - ["you", 57]
     - ["saying,", 58]
     - ["What", 59]
-    - ["will I make", 60]
+    - ["will I do", [60, do]]
     - ["on behalf of", [61, on-behalf-of]]
     - ["my", 64]
     - ["son?", [62, absorbed], 63]
@@ -250,7 +250,7 @@
     - ["will come", 4]
     - ["upon", 8]
     - ["you,", 9]
-    - ["make", 10]
+    - ["do", [10, do]]
     - ["all", 11]
     - ["as many as", 12]
     - ["ever", 13]
@@ -292,7 +292,7 @@
     - ["I will make known", 26]
     - ["to you", 27]
     - ["which", 28]
-    - ["you will make.", 29]
+    - ["you will do.", [29, do]]
 
 - verse: 9
   status: draft
