@@ -18,6 +18,7 @@ import {
   checkGlosses,
   checkGlossFiles,
   checkGreekOnly,
+  checkLoanwords,
   checkNames,
   chapterFileNumber,
   glossReasoning,
@@ -750,6 +751,46 @@ describe("checkNames", () => {
     expect(checkNames([hebrew], [{ lemma: "Ἑβραῖος", sense: "woman" }])).toEqual([]);
     expect(checkNames([], [{ lemma: "Ἑβραῖος", sense: "woman" }])).toEqual([
       "data/name-exceptions.tsv: Ἑβραῖος woman is not a name sense in the concordance (or is listed twice); delete its line",
+    ]);
+  });
+});
+
+describe("checkLoanwords", () => {
+  const entry = (lemma: string, gloss: string[], plural?: string, sense = gloss[0]) => ({
+    lemma,
+    senses: [{ sense, gloss, why: "", ...(plural ? { plural } : {}) }],
+  });
+  const foreign = new Set(["ἁβειρά", "νάβλα", "εἵν", "πλησίον"]);
+
+  it("passes foreign words transliterated, lowercase, with the Greek plural", () => {
+    expect(
+      checkLoanwords(
+        [
+          entry("ἁβειρά", ["habeira"]),
+          entry("νάβλα", ["nabla", "nablai"], "nablai"),
+          entry("εἵν", ["hein"], "hein"),
+          entry("ἄγγελος", ["angel"]), // not tagged N-OI: a Greek word, not checked
+        ],
+        foreign,
+        []
+      )
+    ).toEqual([]);
+  });
+
+  it("names the expected form", () => {
+    expect(checkLoanwords([entry("ἁβειρά", ["habira"])], foreign, [])[0]).toMatch(
+      /lemma ἁβειρά sense habira: gloss "habira" should be "habeira"/
+    );
+    expect(checkLoanwords([entry("εἵν", ["hein"], "hins")], foreign, [])[0]).toMatch(
+      /plural "hins" should be "hein"/
+    );
+  });
+
+  it("skips listed exceptions and reports stale ones", () => {
+    const near = entry("πλησίον", ["near"]);
+    expect(checkLoanwords([near], foreign, [{ lemma: "πλησίον", sense: "near" }])).toEqual([]);
+    expect(checkLoanwords([], foreign, [{ lemma: "πλησίον", sense: "near" }])).toEqual([
+      "data/loanword-exceptions.tsv: πλησίον near is not a sense of a lowercase N-OI lemma in the concordance (or is listed twice); delete its line",
     ]);
   });
 });

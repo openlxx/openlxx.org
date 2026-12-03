@@ -17,7 +17,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { readLines, splitTab } from "./core.js";
 import { type AvoidEntry, type GlossEntry, isVerse, type TranslationEntry } from "./data-yaml.js";
-import { literalOverrides, literalPhrases } from "./literal-data.js";
+import { literalFormRows, literalOverrides, literalPhrases } from "./literal-data.js";
 import {
   bookField,
   bookFileStem,
@@ -27,6 +27,7 @@ import {
   checkChapter,
   checkGlossFiles,
   checkGreekOnly,
+  checkLoanwords,
   checkNames,
   type Glosses,
   glossFiles,
@@ -52,6 +53,21 @@ const GLOSSES = "data/lexicon/glosses/";
 const AVOID = "data/lexicon/readable-avoid.yaml";
 const GREEK_ONLY_BASELINE = "data/greek-only-baseline.tsv";
 const NAME_EXCEPTIONS = "data/name-exceptions.tsv";
+const LOANWORD_EXCEPTIONS = "data/loanword-exceptions.tsv";
+
+/** The lemmas the literal data tags N-OI, in a form row or a word override that names its lemma. */
+function indeclinableLemmas(): Set<string> {
+  return new Set([
+    ...literalFormRows()
+      .rows.filter((r) => r[3] === "N-OI")
+      .map((r) => r[2].normalize("NFC")),
+    ...literalOverrides().flatMap(([, e]) =>
+      "tag" in e && e.tag === "N-OI" && "lemma" in e && e.lemma !== undefined
+        ? [e.lemma.normalize("NFC")]
+        : []
+    ),
+  ]);
+}
 
 /** What a run printed and its exit code. */
 export interface CheckResult {
@@ -89,6 +105,9 @@ function usage(): string {
     `    translations (data/AGENTS.md rule 21), beyond the hits in ${GREEK_ONLY_BASELINE}`,
     "  - each proper name's gloss is its lemma transliterated by the #182 scheme",
     `    (data/AGENTS.md rule 8), with its possessive and Greek plural, unless ${NAME_EXCEPTIONS} lists it`,
+    "  - a foreign word the Greek keeps in its own letters (a lowercase lemma the",
+    "    literal data tags N-OI) has its lemma transliterated by the same scheme,",
+    `    lowercase, as its gloss (#215), unless ${LOANWORD_EXCEPTIONS} lists it`,
     "Exits 1 and names file, verse and fix for each problem. Run as `make gsb/lint`.",
     "",
     "--uses LEMMA lists every literal-layer use of LEMMA (as in data/greek/ and",
@@ -401,6 +420,13 @@ function main(args: string[], out: string[], err: string[]): void {
     ...greekOnly,
     ...(glossErrors.length === 0
       ? checkNames(glossEntries, readNameExceptions(NAME_EXCEPTIONS)).map((m) => GLOSSES + ": " + m)
+      : []),
+    ...(glossErrors.length === 0
+      ? checkLoanwords(
+          glossEntries,
+          indeclinableLemmas(),
+          readNameExceptions(LOANWORD_EXCEPTIONS)
+        ).map((m) => GLOSSES + ": " + m)
       : []),
   ];
   const chapters = books

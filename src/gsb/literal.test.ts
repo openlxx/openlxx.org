@@ -1121,7 +1121,7 @@ has("1chr.16.39", "in Bama the [one] in Gabaon");
 has("isa.9.12", "with the whole mouth");
 has("2esd.4.20", "over the whole evening");
 has("isa.57.6", "and to those you poured out");
-has("1chr.16.5", "in instruments, lutes, lyres");
+has("1chr.16.5", "in instruments, nablai, kinyrai");
 has("2esd.14.14", "your brothers, your sons, your daughters");
 has("2esd.14.22", "in [the] midst of Ierousalem");
 has("ezek.5.8", "in [the] midst of you");

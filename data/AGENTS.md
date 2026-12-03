@@ -93,7 +93,15 @@ notes cite beads from the project's first home, jamesaorson/ursinia
    stays under one lemma (Ἰερειχώ under Ἰεριχώ). `make gsb/lint` checks every
    name gloss against the scheme; a sense rendered by hand is listed, with
    its reason, in `data/name-exceptions.tsv`. θεός "God", κύριος
-   "lord" and the other lowercase lemmas are translated, not transliterated.
+   "lord" and the other lowercase lemmas are translated, not transliterated,
+   except a **foreign word the Greek keeps in its own letters** (owner,
+   2026-12-02, #177: "retranslate to be closer"): its gloss is the lemma
+   transliterated by the same scheme, lowercase (σίκλος siklos / sikloi,
+   σάββατον sabbaton / sabbata, εἵν hein, ἁβειρά habeira; #209, #215).
+   `make gsb/lint` checks the indeclinable ones (tagged `N-OI`), with
+   exceptions in `data/loanword-exceptions.tsv`. Whether the ruling reaches
+   loanwords English already has (τάλαντον talent, ὕσσωπος hyssop, the
+   gemstones) is the owner's to decide (#215).
 9. **Two English layers per verse:**
    - `literal` (hyper-literal), done first:
      - English word order changed only as far as grammar requires.

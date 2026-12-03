@@ -49,6 +49,11 @@ hand rather than by the transliteration scheme of rule 8 (#182,
 `src/gsb/names.ts`), one `lemma<TAB>sense<TAB>why` per line;
 `make gsb/lint` checks every other name gloss against the scheme.
 
+`loanword-exceptions.tsv`, in the same format, lists the senses of a foreign
+word the Greek keeps in its own letters (a lowercase lemma the literal data
+tags `N-OI`) whose gloss is set by hand; `make gsb/lint` checks every other
+such gloss against the same scheme, lowercase (#177, #215).
+
 Segments, refs and names are defined once, in
 [`segments.schema.json`](schema/segments.schema.json). Each file's first line
 names its schema, so an editor with a YAML language server checks it as you
