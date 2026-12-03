@@ -602,6 +602,17 @@ describe("details", () => {
 });
 
 describe("from the Greek alone (rule 21)", () => {
+  it("flags the Three and their sigla (#221), not the name Aquila's Greek or a prime elsewhere", () => {
+    expect(otherSourceTerms("as Theodotion's Daniel has it")).toEqual(["Theodotion"]);
+    expect(otherSourceTerms("Aquila and Symmachus read otherwise")).toEqual([
+      "Aquila",
+      "Symmachus",
+    ]);
+    expect(otherSourceTerms("α′ σ′ θ′ and οἱ γ′ agree")).toEqual(["α′", "θ′", "οἱ γ′", "σ′"]);
+    expect(otherSourceTerms("θʹ ναῷ")).toEqual(["θʹ"]);
+    expect(otherSourceTerms("Ἀκύλας, Πρίσκιλλα; the Greek θεός")).toEqual([]);
+  });
+
   it("finds appeals to the Hebrew and other translations, whole-word and case-aware", () => {
     expect(otherSourceTerms("as the Hebrew has it; MT, Heb. and the KJV agree")).toEqual([
       "Heb.",

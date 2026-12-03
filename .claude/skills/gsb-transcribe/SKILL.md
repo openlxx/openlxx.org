@@ -422,7 +422,8 @@ common 28:24-25) leave it unmarked.
 - **Hyphenated line breaks**: keep both halves on their lines; check the
   hyphen is printed (not a speck).
 - **Daniel**: Old Greek on even leaves (book `dan`), Theodotion on the facing
-  odd leaves (`dan-th`), chapter by chapter. Never mix them.
+  odd leaves. Transcribe the Old Greek only; Theodotion is never transcribed
+  (data/AGENTS.md rule 6, #221). The same for Susanna and Bel.
 - **Handwritten notes** (ink or pencil: Hebrew, English, Greek glosses,
   underlines, carets, brackets; Esther in volume 2) are not text. Read the
   printed letters under and around them from a zoomed crop (6-8x), and `flag`
@@ -460,7 +461,7 @@ reading at all, and the H1–H3 checks.
 
 ## Pilot leaves
 
-Genesis leaves 33–37 and Daniel leaves 522–525 come from the pilot (stamped
+Genesis leaves 33–37 and Daniel leaves 522 and 524 come from the pilot (stamped
 `swete-pilot-1`); their decision files use the pilot's OCR extraction. Do not
 run `collate` or `done` on them: collate would add rows that no longer match
 and status would then fail them.

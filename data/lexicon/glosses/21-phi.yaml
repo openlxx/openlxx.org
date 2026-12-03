@@ -777,7 +777,7 @@
   senses:
     - sense: phelmouni
       gloss: ["phelmouni"]
-      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase, indeclinable: εἶπεν ὁ ἕτερος ἅγιος τῷ φελμουνὶ τῷ λαλοῦντι (Daniel 8:13 Old Greek; Theodotion spells φελμουνεί), of the one who was speaking. The Greek does not translate it, so the English transliterates it, as with δαβείρ and ἀάρ. For the owner."
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase, indeclinable: εἶπεν ὁ ἕτερος ἅγιος τῷ φελμουνὶ τῷ λαλοῦντι (Daniel 8:13), of the one who was speaking. The Greek does not translate it, so the English transliterates it, as with δαβείρ and ἀάρ. For the owner."
 
 - lemma: "Φελωνεί"
   senses:
@@ -906,10 +906,6 @@
       verb: ["come first", "came first", "come first"]
       gloss: ["come first", "came first", "comes first", "coming first"]
       why: "To come before another, be first, and so arrive (Matthew 12:28; 1 Thessalonians 4:15 οὐ μὴ φθάσωμεν; Philippians 3:16): ἡνίκα δὲ ἔφθασεν ἐκ τῆς τρίβου (2 Kingdoms 20:13). \"Come first\" keeps the verb's own sense and keeps it apart from ἀφικνέομαι \"reach\", καταντάω and ἐξικνέομαι \"attain\"."
-    - sense: reach
-      intransitive: true
-      gloss: ["reach", "reached", "reaches", "reaching"]
-      why: "(LXX sense.) Of something growing or spreading, to extend as far as, reach: καὶ τὸ ὕψος αὐτοῦ ἔφθασεν ἕως τοῦ οὐρανοῦ, the tree's height reached to heaven (Daniel 4:11, 20, 22 Theodotion); of a sentence or event coming upon someone (Daniel 4:24, 28 Theodotion). \"Come first\" would say it arrived before another. \"Reach\" is also ἀφικνέομαι's gloss; no other English fits the extent. Given by override."
 
 - lemma: "φθαρτός"
   senses:
@@ -1295,13 +1291,6 @@
       verb: ["wear", "wore", "worn"]
       gloss: ["wear", "wore", "worn", "wears", "wearing"]
       why: "To bear regularly, wear (clothing): οὐ φορῶ αὐτό, I do not wear it, Esther of the crown (Esther C.27); Matthew 11:8; John 19:5; 1 Corinthians 15:49 (\"bear the image\"); James 2:3."
-
-- lemma: "φορθομμείν"
-  senses:
-    - sense: phorthommin
-      plural: "phorthommin"
-      gloss: ["phorthommin"]
-      why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase, indeclinable: καὶ ἀπὸ τῶν φορθομμείν (Daniel 1:3 Theodotion), where the Old Greek has ἐκ τῶν ἐπιλέκτων \"from the chosen\". The Greek does not translate it, so the English transliterates it (ει as i), as with δαβείρ. For the owner."
 
 - lemma: "φορολογέω"
   senses:

@@ -266,7 +266,7 @@ describe("gsb-db on data/", () => {
           "(SELECT count(*) FROM translation t WHERE NOT EXISTS (SELECT 1 FROM verses v WHERE v.ref = t.ref)), " +
           "(SELECT count(*) FROM books)"
       )
-    ).toEqual([["1", "0", "85"]]);
+    ).toEqual([["1", "0", "82"]]);
   });
 
   // Rows pinned from the real data.
@@ -305,7 +305,7 @@ describe("gsb-db on data/", () => {
        LEFT JOIN pronunciations p ON p.spelling = k.spelling
        WHERE w.flags LIKE '%"caps"%' ORDER BY w.ref`
     );
-    expect(rows.length).toBe(22);
+    expect(rows.length).toBe(21);
     expect(rows.filter(([, , audio]) => !existsSync(join(repo, "data/audio/word", audio)))).toEqual(
       []
     );
@@ -350,7 +350,7 @@ describe("gsb-db on data/", () => {
         `SELECT ref, swete_ref, english_ref FROM verses WHERE ref IN
          ('ps.3.1', 'ps.3.2', 'ps.9.21', 'ps.9.22', 'ps.50.2', 'ps.50.3', 'ps.113.9', 'ps.151.1',
           '2esd.10.1', '2esd.14.1', 'esth.1.1a', 'esth.1.1', 'esth.4.17aa', 'esth.5.1a',
-          'dan.3.24', 'dan.3.91', 'dan-th.3.97', 'jer.25.15', 'gen.1.1') ORDER BY id`
+          'dan.3.24', 'dan.3.91', 'jer.25.15', 'gen.1.1') ORDER BY id`
       )
     ).toEqual([
       ["gen.1.1", "1:1", "genesis.1.1"],
@@ -371,7 +371,6 @@ describe("gsb-db on data/", () => {
       ["jer.25.15", "32:1", "jeremiah.25.15"],
       ["dan.3.24", "3:24", ""],
       ["dan.3.91", "3:91", "daniel.3.24"],
-      ["dan-th.3.97", "3:97", "dan-th.3.30"],
     ]);
     expect(
       await q(db, "SELECT chapters FROM books WHERE id IN ('esth', 'dan') ORDER BY ord")

@@ -251,7 +251,7 @@ export function Home({ stats }: { stats: Stats }) {
                 <th scope="row">Daniel</th>
                 <td>Theodotion only</td>
                 <td>Old Greek and Theodotion in parallel</td>
-                <td>Old Greek as the text, Theodotion for comparison</td>
+                <td>Old Greek only</td>
               </tr>
               <tr>
                 <th scope="row">License</th>

@@ -433,10 +433,13 @@ leaf numbers here; the images and OCR layers stay out of the repo
 - **Editorial marks** in the text, such as Swete's asterisk at Gen 37:1 tied to
   a note, are apparatus and are left out.
 - **Daniel** is printed twice: the Old Greek (Chigi MS 87, `ΔΑΝΙΗΛ ΚΑΤΑ ΤΟΥΣ Ο'`)
-  on the even (left) leaves, book `dan`, and Theodotion (`ΚΑΤΑ ΘΕΟΔΟΤΙΩΝΑ`) on
-  the facing odd leaves, book `dan-th` (leaves v3 522-599; Susanna and Bel
-  follow as separate books). Each is a separate table, and both use the same
-  scheme so they can be compared verse by verse. Prose with `{P}`; the Song of
+  on the even (left) leaves, book `dan` (leaves v3 522-598), and Theodotion
+  (`ΚΑΤΑ ΘΕΟΔΟΤΙΩΝΑ`) on the facing odd leaves. Only the Old Greek is
+  transcribed (data/AGENTS.md rule 6): Theodotion's pages are never
+  transcribed, and the transcription made earlier was deleted (#221). Susanna
+  and Bel follow as separate books, the same way. Swete prints no
+  Aristarchian signs (※ ÷ ↙) in the Old Greek's text; his apparatus reports
+  them, for 87 and the Syro-Hexapla (#221, #222). Prose with `{P}`; the Song of
   the Three (3:52-90) is verse lines, `{S}` on every line (as Jonah's
   prayer). *The Prayer of Azariah and the Song* (Greek only): Swete numbers
   them with his own running 3:24-90, without parentheses, and prints his 91-97
@@ -445,17 +448,15 @@ leaf numbers here; the images and OCR layers stay out of the repo
   parenthesized `(24)`-`(30)` are recorded in a `#` comment), so the table
   runs 3:1-97 (`dan.3.91`); `english.tsv` gives 3:91-97 the English 3:24-30
   and 3:24-90 none. `books.tsv` counts 12 chapters.
-  Theodotion's section A lacks 67-68 (not printed) and prints 59, 58, 60-66,
-  71, 72, 69, 70, 73-76, 78, 77, 79-90 (`{n!}`, printed order kept).
   *Chapters 3-4*: Swete's own 3:98-100 are `(1)`-`(3) (IV)` and his 4:1-34
   are `(4)`-`(37)`: here his parentheses give the English numbers directly
   (Aramaic 3:31-33, 4:1-34), so no conversion. *Chapters 5-6*: his own
   numbers are the English ones and the parentheses the Aramaic: his 5:31 is
   `(VI) (1)`, his 6:1-28 are `(2)`-`(29)` (Old Greek: `1 VI (2)` with the
-  `(2)` also in the text, so the words before it run on with 6:1);
+  `(2)` in the text, so the words before it run on with 6:1);
   `versification.tsv` converts (Aramaic 6:1 = English 5:31, 6:2-29 =
-  6:1-28). *Old Greek*: chapters 4-6 differ from Theodotion and print gaps
-  (blank space where the Old Greek lacks verses): his 4 prints 1-2, then
+  6:1-28). Chapters 4-6 print gaps (blank space where the Old Greek lacks
+  verses): his 4 prints 1-2, then
   7 (10), 9 (12), 8 (11) (transposed, `{9!}`, `{8!}`), his own lettered 14a,
   30a-c, 34a-c with no parenthesized number run on with the common verse
   before (`{14a}{=4:17}`), no 31-32 (`{33!}`); before his 5:1 an unnumbered
@@ -463,10 +464,9 @@ leaf numbers here; the images and OCR layers stay out of the repo
   (`{C5}{T}` lines, one row with 5:1, as the Lamentations preface); his 5
   lacks 14-15, 18-22, 24-25; his 6 lacks 8 and prints `12 a (13 a)`, which
   runs on with 6:13 (a whole verse and its half cannot both be given).
-  Theodotion 5:2 has an in-text `(2)`. The tables then have, per chapter
-  (English count 21, 49, 30, 37, 31, 28, 28, 27, 27, 21, 45, 13): Old Greek
-  21, 49, 30 (+ A 67), 31, 22, 27, 28, 27, 27, 21, 45, 13; Theodotion 21,
-  49, 30 (+ A 65), 37, 31, 28, 28, 27, 27, 21, 45, 13. The pilot's leaves
+  The table then has, per chapter (English count 21, 49, 30, 37, 31, 28, 28,
+  27, 27, 21, 45, 13): 21, 49, 30 (+ A 67), 31, 22, 27, 28, 27, 27, 21, 45,
+  13. The pilot's leaves
   526-527 held only their first two lines; they were redone (2:1-10).
 
 ### Page format
@@ -542,7 +542,8 @@ OCR is a list of places to look again, not a vote.
    chapter), each common verse given
    once per book, every decision settled.
 
-Version `swete-pilot-1` (Genesis leaves 33–37, Daniel 522–525; the pilot's
+Version `swete-pilot-1` (Genesis leaves 33–37, Daniel 522–525, of which the
+Theodotion leaves 523 and 525 were later deleted, #221; the pilot's
 526-527 held only their first two lines and were redone with `swete-2`) did steps 1–4 by
 hand with throwaway scripts; its measured accuracy, cost and hazards are in the
 beads issue `ursinia-vff.6` in jamesaorson/ursinia, the project's first home.

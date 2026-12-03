@@ -48,12 +48,12 @@ CREATE TABLE sources (
 CREATE TABLE books (
   ord              INTEGER PRIMARY KEY,  -- 1, 2, ... in book order
   nn               TEXT NOT NULL,        -- file prefix: '01'
-  id               TEXT NOT NULL UNIQUE, -- 'gen', '3kgdms', 'dan-th'
+  id               TEXT NOT NULL UNIQUE, -- 'gen', '3kgdms', 'tob-s'
   english          TEXT NOT NULL,        -- 'Genesis', '3 Kingdoms (1 Kings)'
   greek            TEXT NOT NULL,        -- 'Γένεσις'
   testament        TEXT NOT NULL,        -- 'OT' or 'NT'
   deuterocanonical INTEGER NOT NULL,     -- 1 for books outside the 39-book Protestant Old Testament
-  role             TEXT NOT NULL,        -- 'main', or 'comparison' (Theodotion's Daniel, Susanna, Bel; Sinaiticus Tobit)
+  role             TEXT NOT NULL,        -- 'main', or 'comparison' (Sinaiticus Tobit)
   source           TEXT,                 -- 'swete', 'nestle1904'
   notes            TEXT,
   chapters         INTEGER,              -- the book's chapter total, once verified

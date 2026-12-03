@@ -67,11 +67,11 @@ describe("gsb-swete merge on data/", () => {
     { timeout: MERGE_TIMEOUT },
     () => {
       const outputs = readdirSync(SWETE).filter(generated).sort();
-      expect(outputs.length).toBe(42);
+      expect(outputs.length).toBe(41);
       for (const f of outputs) rmSync(join(root, SWETE, f));
       const r = inCopy(() => swete(["merge"]));
       expect([r.code, r.stderr]).toEqual([0, ""]);
-      expect(r.stdout.split("\n").filter((l) => l.startsWith("wrote ")).length).toBe(42);
+      expect(r.stdout.split("\n").filter((l) => l.startsWith("wrote ")).length).toBe(41);
       for (const f of outputs) {
         expect(readFileSync(join(root, SWETE, f)).equals(readFileSync(join(SWETE, f))), f).toBe(
           true

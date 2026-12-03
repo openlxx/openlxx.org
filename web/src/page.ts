@@ -18,7 +18,7 @@ export interface Book {
   href: string;
   english: string;
   greek: string;
-  /** A second Greek text shown for comparison only (Theodotion's Daniel, Sinaiticus Tobit). */
+  /** A second Greek text shown for comparison only (Sinaiticus Tobit). */
   comparison: boolean;
   notes: string | null;
   /** In printed order; empty while the book's Greek is not yet transcribed. */
