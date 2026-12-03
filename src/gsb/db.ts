@@ -751,7 +751,7 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
   yield* insert(
     "sources",
     ["name", "readme"],
-    dirFiles("data/sources", /^[a-z0-9]+$/).flatMap((d) => {
+    dirFiles("data/sources", /^[a-z0-9-]+$/).flatMap((d) => {
       const p = `data/sources/${d}/README.md`;
       return existsSync(p) ? [[d, slurp(p)]] : [];
     })
