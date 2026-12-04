@@ -7,7 +7,9 @@ import type { Precedent } from "../../src/council/suggestions";
 const verses = (n: number) => `${n} ${n === 1 ? "verse" : "verses"}`;
 
 /** The earlier renderings of the verse's Greek, the longest phrases first. */
-export function Renderings({ precedents }: { precedents: readonly Precedent[] }) {
+export function Renderings({ precedents: all }: { precedents: readonly Precedent[] }) {
+  // A phrase that stands twice in the verse is listed once.
+  const precedents = all.filter((p, i) => all.findIndex((q) => q.greek === p.greek) === i);
   return (
     <section aria-labelledby="renderings" className="renderings">
       <h2 id="renderings">

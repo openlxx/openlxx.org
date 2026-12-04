@@ -162,13 +162,14 @@ export async function listAlignment(client: Client, args: ListAlignmentArgs): Pr
 
 export const listRenderingsQuery = `-- name: ListRenderings :many
 SELECT g.lemmas::text AS lemmas, g.forms::text AS forms, g.english,
-       count(*)::int AS uses, (array_agg(g.ref ORDER BY g.ref))[1:5]::text[] AS refs
+       count(DISTINCT g.ref)::int AS uses,
+       (array_agg(DISTINCT g.ref ORDER BY g.ref))[1:5]::text[] AS refs
 FROM alignment_groups g
 JOIN versions v ON v.ref = g.ref AND v.number = g.number AND v.aligned
 WHERE g.lemmas = ANY($1::text[]) AND g.ref <> $2
   AND g.number = (SELECT c.number FROM acceptances c WHERE c.ref = g.ref ORDER BY c.id DESC LIMIT 1)
 GROUP BY g.lemmas, g.forms, g.english
-ORDER BY count(*) DESC, g.english`;
+ORDER BY count(DISTINCT g.ref) DESC, g.english`;
 
 export interface ListRenderingsArgs {
     keys: string[];
