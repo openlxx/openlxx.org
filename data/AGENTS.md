@@ -259,6 +259,25 @@ notes cite beads from the project's first home, jamesaorson/ursinia
       Hebrew text: never consulted, cited or shown, nor their readings (the
       α′ σ′ θ′ and οἱ γ′ notes in an apparatus) (owner, 2026-12-02, #221).
 
+    **Swete's apparatus** (owner rulings 2026-12-03, Q1-Q7, #218; in full
+    in `data/sources/swete/README.md`, "The owner's rulings on a Greek
+    manuscript's own words"): dropped are (Q1) a manuscript's subscription,
+    heading or colophon naming the Hebrews, the Hexapla or Origen's copies
+    (with the Hebrew letter names heading the stanzas of Psalm 118 and
+    Lamentations), (Q2) margin remarks about the Hebrew text, (Q3) remarks
+    on what the Three read and (Q5) readings credited to the Three only by a
+    version; kept are (Q4) readings credited to Origen, πιπι and scholia
+    naming neither the Hebrew nor the Three, (Q6) unattributed Q-margin
+    readings, titles and name glosses, and (Q7) "or perhaps" hands. A note
+    in a language other than Greek is dropped too (owner ruling 2026-12-04:
+    ℵ's Arabic note at Zech 14:8).
+    **The Hebrew letter headings are not text** (owner ruling 2026-12-04,
+    rule 21): the letter names Swete prints over the stanzas of
+    Lamentations 1-4 (Ἄλεφ., Βήθ., ...) are `#` comment lines in the page
+    files, recorded as printed, and are words of no verse: not in
+    `data/greek`, the literal layer, the audio, the site or the database.
+    Psalm 118 prints none in its text.
+
     The only inputs are Swete's Greek as we transcribed it and our own Greek
     lexicon and grammar data. Harmonizing the GSB with the Hebrew or with
     other translations is for others to do later, from our published

@@ -382,16 +382,21 @@ leaf numbers here; the images and OCR layers stay out of the repo
   prose preface before 1:1 (`ΚΑΙ ἐγένετο μετὰ τὸ αἰχμαλωτισθῆναι ...
   καὶ εἶπεν`) is text, written as `{T}` title lines after `{C1}`, so it runs
   on into verse 1 (one row, as Ps 14). The spelled Hebrew letter centered
-  on its own line before a verse (`Ἄλεφ.`, `Βήθ.`, ...) is text, a line
-  `{S2}{n}Βήθ.` carrying the number of the first verse after it (Swete's
-  superscript stands on the next line), so the heading begins that verse's
-  row; in chapter 3 one heading stands over a group of verses. Chapter 5 has
-  no headings. The headings are spelled as printed and vary (Λάμεδ / Λάβδ,
-  Σάμχ / Σάμεχ, Βήθ / Βή, Ζάιν / Ζάι, Τιαδή for Tsade; a Τίμελ at 2:3 is a
-  misprint kept as printed). Where a heading falls inside a verse (Ἄιν. at
-  3:45-46, leaf 396: 46 is printed mid-line after it) it is an unnumbered
-  `{S2}` line and runs on with the verse before. In-text `(2)` at 2:2 (leaf
-  389): the heading Βήθ. and the words before it run on with 2:1. Swete
+  on its own line before a verse (`Ἄλεφ.`, `Βήθ.`, ...) is **not text**
+  (owner ruling 2026-12-04, rule 21: nothing Hebrew-derived, as for the
+  apparatus notes on these letters): it is a `#` comment line where it is
+  printed, `# heading: Βήθ. (a Hebrew letter name, not text: owner ruling
+  2026-12-04, rule 21)`, and the verse's markers go on the line below,
+  where Swete's superscript stands (`{S}{2}Κλαίουσα ...`). Each heading
+  has a `flag` row on that line saying so, with how the heading was read.
+  In chapter 3 one heading stands over a group of verses. Chapter 5 has no
+  headings. The comments keep the headings as printed, which vary (Λάμεδ /
+  Λάβδ, Σάμχ / Σάμεχ, Βήθ / Βή, Ζάιν / Ζάι, Τιαδή for Tsade; a Τίμελ at
+  2:3 is a misprint). Where a heading falls inside a verse (Ἄιν. at
+  3:45-46, leaf 396: 46 is printed mid-line after it) the comment stands
+  between that verse's lines. In-text `(2)` at 2:2 (leaf 389): the words
+  before it run on with 2:1. No other book has such headings in the text:
+  Psalm 118 and Proverbs 31 print none (see Psalms above). Swete
   prints no 3:22-24 and no 3:29 (Codex B lacks them; `{25!}`, `{30!}`), so
   chapter 3 has 62 rows against the English 66. Hebrew = English, so there
   are no `versification.tsv` rows; the preface has no English counterpart
@@ -1081,7 +1086,10 @@ stays); (Q3) a remark reporting what the Three read (`εις τους γ′
 scholia (`εν τισιν`, `εν αλλοις`, `τινα των αντιγραφων`) and commentator
 scholia that name neither the Hebrew nor the Three; (Q6) unattributed
 Q-margin readings, titles and name glosses; (Q7) "or perhaps" hands
-(`ℵ¹ ᶠᵒʳᵗ ᶜ·ᵃ`), one row per hand.
+(`ℵ¹ ᶠᵒʳᵗ ᶜ·ᵃ`), one row per hand. A note in a language other than
+Greek is dropped too (owner ruling 2026-12-04: ℵ's `notulam arabicam`
+at Zech 14:8, leaf 116, logged `dropped: ... (rule 21; owner ruling
+2026-12-04: ...)`).
 
 `make check/data` parses every apparatus file and checks it against
 `data/schema/swete-apparatus.schema.json`.
