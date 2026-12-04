@@ -222,16 +222,14 @@ describe("gsb-swete apparatus on data/", () => {
     const r = inCopy(() => swete(["apparatus", "status", "ruth"]));
     expect([r.code, r.stdout.split("\n").at(-2)]).toEqual([0, "7 done, 0 wip, 0 FAIL, 0 missing"]);
   });
-  it("lists the leaves by state and cuts the rest into batches, one book each", () => {
+  it("lists the leaves by state, with no batch left once every leaf is done", () => {
     const r = inCopy(() => swete(["apparatus", "batches", "12"]));
     expect([r.code, r.stderr]).toEqual([0, ""]);
     expect(r.stdout).toMatch(/^ruth +570-576 +7 +0 +0 +0 +0$/m);
-    // (the first book with leaves left, whichever that is now: Genesis is done)
-    expect(r.stdout).toMatch(/^001 {2}[0-9a-z]+ [0-9][0-9,-]*$/m);
-    // Obadiah's 3 leaves are one batch; Daniel's alternate leaves are listed.
-    expect(r.stdout).toMatch(/^[0-9]{3} {2}obad 69-71$/m);
-    expect(r.stdout).toMatch(/^[0-9]{3} {2}dan 526,528,/m);
-    expect(r.stdout).not.toMatch(/ ruth /);
+    // Every leaf is done now (#218), so no batch is left to cut.
+    expect(r.stdout).toMatch(/^obad +69-71 +3 +0 +0 +0 +0$/m);
+    expect(r.stdout).toMatch(/^total +1941 leaves: 1941 done, 0 wip, 0 FAIL, 0 missing/m);
+    expect(r.stdout).not.toMatch(/^[0-9]{3} {2}/m);
     expect(swete(["apparatus", "batches", "0"]).code).toBe(1);
   });
   it("logs a decision for the leaf as a whole (LINE 0) before any verse line", () => {
