@@ -2431,3 +2431,403 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	24:14	69	13	2	{πεντεκαιδέκατος}	24:14	4	πεντεκαιδέκατος,	Bᵃᵇ	agrees		πεντεκαιδ.		ok
 1chr	24:14	69	13	3	Χηζειν	24:14	6	Χηζεὶν	A	substitution		Εμμηρ		ok
 1chr	24:15	69	14	1	Αφεση	24:15	2	Ἁφεσὴ	A	substitution		Ιεζειρ		ok
+1chr	24:15	70	1	1	Φεταια	24:15	6	Φεταιὰ	A	substitution		Αφεσση		ok
+1chr	24:16	70	2	1	Εζεκηλ	24:16	2	Ἐζεκὴλ	A	substitution		Φεθεια		ok
+1chr	24:16	70	2	2	Αχειμ	24:16	6	Ἀχεὶμ	A	substitution		Εζεκηλ		ok
+1chr	24:17	70	3	1	Γαμουλ	24:17	2	Γαμοὺλ	A	substitution		Ιαχειν		ok
+1chr	24:17	70	3	2	Αδαλλαι	24:17	8	Ἀδαλλαὶ	A	substitution		Γαμουηλ		ok
+1chr	24:17	70	3	3	δευτερος	24:17	10	δεύτερος	A	agrees			seq ras 1 lit in	ok
+1chr	24:18	70	4	1	Μαασαι	24:18	2	Μαασαὶ	A	substitution		Δαλαια		ok
+1chr	24:18	70	4	2	εικοστος	24:18	6	εἰκοστός.	A	addition	+	τω Μοοζαλ ο τεταρτος και εικοστος		ok
+1chr	24:20	70	5	1	{Ἀμβρὰμ}	24:20	9	Ἀμβρὰμ	A	substitution		Αμραμ		ok
+1chr	24:20	70	5	2	Ιωβαηλ	24:20	10	Ἰωβαήλ,	A	substitution		Σου|βαηλ·		ok
+1chr	24:20	70	5	3	Ιαδεια	24:20	11	Ἰαδειά·	A	substitution		Ιαδαια· Αραδεια·		ok
+1chr	24:21	70	6	1	αρχων	24:21	4	ἄρχων.	A	addition	+	Ιεσιας		ok
+1chr	24:22	70	7	1	{Ἰσσαρεὶ}	24:22	3	Ἰσσαρεὶ	A	substitution		Ισσααρι		ok
+1chr	24:23	70	8	1	υιοι	24:23	1	υἱοὶ	A	addition	pr	και		ok
+1chr	24:23	70	8	2	Ιηδειμου	24:23	2	Ἰηδειμού·	A	substitution		Ιεδιου·|		ok
+1chr	24:23	70	8	3	Αμαδια	24:23	3	Ἀμαδιὰ	A	substitution		Αμαριας·		ok
+1chr	24:23	70	8	4	Ιαση	24:23	6	Ἰασὴ	A	substitution		Ιαζιηλ		ok
+1chr	24:23	70	8	5	Ιοκομ	24:23	9	Ἰοκὸμ	A	substitution		Ιεκεμια·		ok
+1chr	24:24	70	9	1	Οζειηλ	24:24	1	Ὀζειὴλ	A	substitution		υιοι Οζιηλ		ok
+1chr	24:24	70	9	2	{Μειχά}	24:24	2	Μειχά·	A	substitution		Μιχα	(bis: item 25)	ok
+1chr	24:24	70	9	2	{Μειχά}	24:24	4	Μειχὰ	A	substitution		Μιχα	(bis: item 25)	ok
+1chr	24:25	70	9	2	{Μειχά}	24:25	2	Μειχὰ	A	substitution		Μιχα	(bis: item 25)	ok
+1chr	24:25	70	10	1	{ἀδελφὸς}	24:25	1	ἀδελφὸς	A	substitution		αδελφοις		ok
+1chr	24:25	70	10	2	Ισια 1°	24:25	3	Ἰσιά·	A	substitution		Ασια		ok
+1chr	24:25	70	10	3	υιος	24:25	4	υἱὸς	A	substitution		υιοι		ok
+1chr	24:25	70	10	4	{Ζαχαριά}	24:25	6	Ζαχαριά.	A	substitution		Ζαχαριας		ok
+1chr	24:26	70	11	1	{Μεραρεὶ}	24:26	2	Μεραρεὶ	A	substitution		Μεραρι		ok
+1chr	24:26	70	11	2	{Μοολεὶ}	24:26	3	Μοολεὶ	A	substitution		Μοολι		ok
+1chr	24:26	70	11	3	Ομουσει	24:26	5	Ὀμουσεί.	A	substitution		Μουσι		ok
+1chr	24:26	70	11	4	Οζεια	24:26	7	Ὀζειά·	A	substitution		Οζια· υιοι Βοννι|		ok
+1chr	24:27	70	12	1	του Μεραρει	24:27	1-2	τοῦ Μεραρεὶ	A	substitution		υιοι Μεραρι		ok
+1chr	24:27	70	12	2	{Ὀζειά}	24:27	4	Ὀζειά,	A	substitution		Οζια		ok
+1chr	24:27	70	12	3	{Ἰσοὰμ}	24:27	7	Ἰσοὰμ	A	substitution		Ισσοαμ		ok
+1chr	24:27	70	12	4	Αβαι	24:27	11	Ἀβαί.	A	substitution		Ωβδι		ok
+1chr	24:28	70	13	1	{Μοολεὶ}	24:28	2	Μοολεὶ	A	substitution		Μοολι		ok
+1chr	24:28	70	13	2	και Ιθαμαρ ... υιοι	24:28	4-13	καὶ Ἰθαμάρ· καὶ ἀπέθανεν Ἐλεαζὰρ καὶ οὐκ ἦσαν αὐτῷ υἱοί.	A	omission	om	και Ιθαμαρ ... υιοι		ok
+1chr	24:30	70	14	1	Μοουσει	24:30	4	Μοουσεὶ	A	substitution		Μουσι		ok
+1chr	24:30	70	14	2	Μοολλει	24:30	5	Μοολλεὶ	A	substitution		Μοολι		ok
+1chr	24:30	70	14	3	Ηλα	24:30	7	Ἠλὰ	A	substitution		Εδερ		ok
+1chr	24:30	70	14	4	Αρειμωθ	24:30	9	Ἀρειμώθ.	A	substitution		Ιεριμωθ		ok
+1chr	24:30	70	14	5	{Λευειτῶν}	24:30	13	Λευειτῶν	A	substitution		Λευιτων	(item 31)	ok
+1chr	24:31	70	14	5	{Λευειτῶν}	24:31	27	Λευειτῶν	A	substitution		Λευιτων	(item 31)	ok
+1chr	24:31	70	15	1	{Ἀχειμέλεχ}	24:31	18	Ἀχειμέλεχ	A	substitution		Αχιμελεχ		ok
+1chr	24:31	70	15	2	αρχων των	24:31	20-21	ἄρχων τῶν	A	substitution		αρχοντων		ok
+1chr	24:31	70	15	3	πατριαρχαι	24:31	28	πατριάρχαι	A	substitution		πατριαι		ok
+1chr	24:31	70	15	4	Αρααβ	24:31	29	Ἁραάβ,	A	substitution		Αρως		ok
+1chr	25:1	70	16	1	{Ἰδειθὼν}	25:1	20	Ἰδειθὼν	A	substitution		Ιδιθουμ		ok
+1chr	25:2	70	17	1	Σακχους	25:2	3	Σακχούς,	A	substitution		Ζακχουρ		ok
+1chr	25:2	70	17	2	Ιωσηφ	25:2	4	Ἰωσὴφ	A	addition	pr	και		ok
+1chr	25:2	70	17	3	{Ναθαλίας}	25:2	6	Ναθαλίας	A	substitution		Ναθανιας		ok
+1chr	25:2	70	17	4	Εραηλ	25:2	8	Ἐραήλ·	A	substitution		Ιε|σιηλ		ok
+1chr	25:2	70	17	5	{ἐχόμενοι}	25:2	11	ἐχόμενοι	A	substitution		εχομενα		ok
+1chr	25:2-3	70	18	1					Aᵃ	substitution		ως τω Ιδι|θουμ υιοι	in mg et sup ras	no-lemma
+1chr	25:2-3	70	18	1					A*	omission	om	υιοι Ιδιθουμ		no-lemma
+1chr	25:3	70	19	1	{Ἰδειθών 1°, 2°}	25:3	2	Ἰδειθών,	A	substitution		Ιδιθουμ	(bis)	ok
+1chr	25:3	70	19	1	{Ἰδειθών 1°, 2°}	25:3	4	Ἰδειθών·	A	substitution		Ιδιθουμ	(bis)	ok
+1chr	25:3	70	19	2	Τουνα	25:3	5	Τουνὰ	A	substitution		Γοδολιας·		ok
+1chr	25:3	70	19	3	και Σουρει	25:3	6-7	καὶ Σουρεὶ	A	substitution		Σουρι·		ok
+1chr	25:3	70	19	4	Σαια	25:3	9	Σαιὰ	A	substitution		Ιεεια		ok
+1chr	25:3	70	19	5	{Σεμεεὶ}	25:3	11	Σεμεεὶ	A	substitution		Σεμει		ok
+1chr	25:3	70	19	6	{Ἁσαβιὰ}	25:3	13	Ἁσαβιὰ	A	substitution		Ασαβιας		ok
+1chr	25:3	71	1	1	{Ἰδειθὼν 3°}	25:3	21	Ἰδειθὼν	A	substitution		Ιδιθουν	(3°)	ok
+1chr	25:3	71	1	2	{ἀνακρουόμενος}	25:3	24	ἀνακρουόμενος	A	substitution		ανακρουομενοι		ok
+1chr	25:4	71	2	1	Αιμανει	25:4	2	Αἱμανεί,	A	substitution		Αιμαν		ok
+1chr	25:4	71	2	2	Βουκειας	25:4	5	Βουκείας	A	substitution		Βοκκιας		ok
+1chr	25:4	71	2	3	{Μανθανίας}	25:4	7	Μανθανίας	A	substitution		Ματ|θανιας		ok
+1chr	25:4	71	2	4	Αζαραηλ	25:4	9	Ἀζαραὴλ	A	substitution		Οζιηλ		ok
+1chr	25:4	71	2	5	και Αμσου	25:4	12-13	καὶ Ἀμσοὺ	A	omission	om	και Αμσου		ok
+1chr	25:4	71	2	6	{Ἰερεμὼθ}	25:4	15	Ἰερεμὼθ	A	substitution		Ιε|ριμουθ		ok
+1chr	25:4	71	2	7	Ηλιαθαθ	25:4	19	Ἠλιαθὰθ	A	substitution		Ανανι· και Ελι|αθα		ok
+1chr	25:4	71	2	8	{Γοδολλαθεὶ}	25:4	21	Γοδολλαθεὶ	A	substitution		Γεδολλαθι		ok
+1chr	25:4	71	2	9	Ρωμει	25:4	23	Ῥωμεί·	A	substitution		Ρωμεμθι·		ok
+1chr	25:4	71	2	10	υιοι Ωδ	25:4	24-25	υἱοὶ Ὢδ	A	substitution		Εζερ·		ok
+1chr	25:4	71	2	11	Ιειβασακα	25:4	27	Ἰειβασάκα	A	substitution		Σεβα· καιταν·	(sic)	ok
+1chr	25:4	71	2	12	Μανθει	25:4	29	Μανθεὶ	A	substitution		Μεαλωθι		ok
+1chr	25:4	71	2	13	Ωθηρει	25:4	31	Ὡθηρεὶ	A	substitution		Ιω|εθιρι·		ok
+1chr	25:4	71	2	14	Μελζωθ	25:4	33	Μελζώθ.	A	substitution		Μααζιωθ		ok
+1chr	25:5	71	3	1	θεος	25:5	17	θεὸς	A	addition	pr	ο		ok
+1chr	25:5	71	3	2	{τέσσαρες}	25:5	22	τέσσαρες	Bᵇ	substitution		τεσσαρας		ok
+1chr	25:5	71	3	3	{θυγατέρας τρεῖς}	25:5	24-25	θυγατέρας τρεῖς.	A	substitution		θυγατερες τρις		ok
+1chr	25:6	71	4	1	οικω θεου	25:6	9-10	οἴκῳ θεοῦ	A	substitution		οικω κ̅υ̅·		ok
+1chr	25:6	71	4	2	{Ἰδειθὼν}	25:6	25	Ἰδειθὼν	A	substitution		Ιδιθουν		ok
+1chr	25:6	71	4	3	{Αἱμανεί}	25:6	27	Αἱμανεί.	A	substitution		Αιμαν		ok
+1chr	25:7	71	5	1	τους αδελφους	25:7	7-8	τοὺς ἀδελφοὺς	A	substitution		των αδελφων		ok
+1chr	25:7	71	5	2	και 2°	25:7	17	καὶ	A	omission	om	και	2°	ok
+1chr	25:9	71	6	1	ο κληρος	25:9	3-4	ὁ κλῆρος	A	substitution		ολοκληρος		ok
+1chr	25:9	71	6	2	τω Ιωσηφ	25:9	14-15	τῷ Ἰωσήφ,	A	substitution		του Ι.		ok
+1chr	25:9	71	6	3	Γαλουια	25:9	16	Γαλουιὰ	A	substitution		Γοδολιας		ok
+1chr	25:9	71	6	4	{Ἠνειά}	25:9	19	Ἡνειά,	A	substitution		Ηνια		ok
+1chr	25:9	71	6	5	δεκα δυο	25:9	25-26	δέκα δύο·	A	substitution		δωδεκα	(item infra [10—31] 20ⁱᵉˢ ter)	ok
+1chr	25:10	71	7	1	{Ζαχχούθ}	25:10	3	Ζαχχούθ,	A	substitution		Ζακχουρ		ok
+1chr	25:10	71	7	2	υιος	25:10	4	υἱὸς	A	substitution		υιοι		ok
+1chr	25:11	71	8	1	{Ἰεσδρεί}	25:11	3	Ἰεσδρεί,	A	substitution		Ιεσδρι		ok
+1chr	25:12	71	9	1	{Ναθάν}	25:12	3	Ναθάν,	A	substitution		Ναθανιας		ok
+1chr	25:13	71	10	1	Βουκειας	25:13	3	Βουκείας,	A	substitution		Κοκκιας		ok
+1chr	25:14	71	11	1	Ισεριηλ	25:14	3	Ἰσεριήλ,	A	substitution		Ισρεηλα·		ok
+1chr	25:15	71	12	1	Ιωσεια	25:15	3	Ἰωσειά,	A	substitution		Ισιας·|		ok
+1chr	25:16	71	13	1	{Μανθανίας}	25:16	3	Μανθανίας,	A	substitution		Ματθανιας		ok
+1chr	25:17	71	14	1	Εμεει	25:17	3	Ἐμεεί,	A	substitution		Σεμει		ok
+1chr	25:18	71	15	1	Αζαρια	25:18	3	Ἀζαριά,	A	substitution		Εζριηλ		ok
+1chr	25:19	71	16	1	Αρια	25:19	3	Ἁριά,	A	substitution		Ασαβια		ok
+1chr	25:21	71	17	1	Ματταθιας	25:21	3	Ματταθίας,	A	substitution		Ματθιας		ok
+1chr	25:22	71	18	1	Ερειμωθ	25:22	3	Ἐρειμώθ,	A	substitution		Ιεριμωθ·		ok
+1chr	25:23	71	19	1					A¹	substitution		δεκατος Αναν	sup ras (pr ras 1 lit)	no-lemma
+1chr	25:24	72	1	1	Βακατα	25:24	3	Βακατά,	A	substitution		Ιεσβακαταν·		ok
+1chr	25:25	72	2	1	{Ἁνανίας}	25:25	3	Ἁνανίας,	A	substitution		Ανανι		ok
+1chr	25:26	72	3	1	Μεθαθει	25:26	3	Μεθαθεί,	A	substitution		Μελληθι		ok
+1chr	25:27	72	4	1	Αιμαθα	25:27	3	Αἰμαθά,	A	substitution		Ελιαθ		ok
+1chr	25:28	72	5	1	πρωτος	25:28	3	πρῶτος	A	addition	pr	και		ok
+1chr	25:28	72	5	2	Ηθει	25:28	4	Ἡθεί,	A	substitution		Ιεθιρι·		ok
+1chr	25:29	72	6	1	Γοδομαθει	25:29	4	Γοδομαθεί,	A	substitution		Γεδδελθι		ok
+1chr	25:30	72	7	1	Μεαζωθ	25:30	5	Μεαζώθ,	A	substitution		Μααζιωθ·		ok
+1chr	25:31	72	8	1	Ρομελχει (superscr ωθ Bᵃᵇ)	25:31	5	Ῥομελχεί,	A	substitution		Ρωμεθ’ μιεζερ		ok
+1chr	25:31	72	8	1	Ρομελχει (superscr ωθ Bᵃᵇ)	25:31	5	Ῥομελχεί,	Bᵃᵇ	remark		ωθ	superscr	ok
+1chr	25:31	72	8	2	αδελφοι	25:31	9	ἀδελφοὶ	A	addition	pr	οι		ok
+1chr	26:1	72	9	1	εις	26:1	1	Εἰς	A	substitution		και		ok
+1chr	26:1	72	9	2	{διαιρέσεις}	26:1	2	διαιρέσεις	A	substitution		διαιρεσις		ok
+1chr	26:1	72	9	3	πυλων	26:1	4	πυλῶν	B	substitution		φυλων		ok
+1chr	26:1	72	9	4	υιοι	26:1	5	υἱοὶ	A	substitution		υιοις		ok
+1chr	26:1	72	9	5	Κορεειμ	26:1	6	Κορεείμ·	A	substitution		Κορε		ok
+1chr	26:1	72	9	6	Μοσολαηλ	26:1	7	Μοσολαὴλ	A	substitution		Μοσολλαμ		ok
+1chr	26:1	72	9	7	Κωρη	26:1	9	Κωρή·	A	substitution		Κωρηε		ok
+1chr	26:1	72	9	8	Αβια Σαφαρ	26:1	13-14	Ἀβιά, Σαφάρ.	A	substitution		Ασαφ		ok
+1chr	26:2	72	10	1	την Μοσαληα	26:2	2-3	τὴν Μοσαληὰ	A	substitution		τω| Μασελλαμια		ok
+1chr	26:2	72	10	2	υιου	26:2	4	υἱοῦ	A	substitution		υιοι·		ok
+1chr	26:2	72	10	3	Ζαχαριου	26:2	5	Ζαχαρίου	A	substitution		Ζαχαριας		ok
+1chr	26:2	72	10	4	Ιδερηλ	26:2	8	Ἰδερήλ,	A	substitution		Ιαδιηλ		ok
+1chr	26:2	72	10	5	Ζαχαριας	26:2	9	Ζαχαρίας,	A	substitution		Ζαβα|διας ο τριτος· Ναθανα· ο τεταρτος·		ok
+1chr	26:2-3	72	11	1	Ιενουηλ Ιωλαμ	26:2	10-26:3#1	Ἰενουήλ, Ἰωλάμ,	A	substitution		Ιενουηλωλαμ· ο πεμπτος·		ok
+1chr	26:3	72	12	1	Ιωνας	26:3	2	Ἰωνᾶς,	A	substitution		Ιωνᾱ· ο εκτος		ok
+1chr	26:3	72	12	2	Ελιωναις	26:3	3	Ἐλιωναὶς	A	substitution		Ελιωηναι·		ok
+1chr	26:4	72	13	1	{Σαμαίας}	26:4	5	Σαμαίας	A	substitution		Σαμειας		ok
+1chr	26:4	72	13	2	Ιωζαβαθ	26:4	8	Ἰωζαβάθ,	A	substitution		Ιωζαβαδ· ο δευτερος·|		ok
+1chr	26:4	72	13	3	Ιωαθ	26:4	9	Ἰωάθ,	A	substitution		Ιωαα· ο τριτος·		ok
+1chr	26:4	72	13	4	Σωχαρ	26:4	10	Σωχάρ,	A	substitution		Σαχιαρ· ο τεταρτος·|		ok
+1chr	26:4	72	13	5	Ναας Ιειηλ	26:4	11-12	Ναάς, Ἰειήλ,	A	substitution		Ναθαναηλ· ο πεμπτος·		ok
+1chr	26:5	72	14	1	Αμειηλ	26:5	1	Ἀμειήλ,	A	substitution		Αμιηλ· ο εκ|τος·		ok
+1chr	26:5	72	14	2	Ισσαχαρ	26:5	2	Ἰσσαχάρ,	A	addition	+	ο εβδομος		ok
+1chr	26:5	72	14	3	Ιαφθοσλααθι	26:5	3	Ἰαφθοσλααθί·	A	substitution		Φολλαθι·| ο ογδοος·		ok
+1chr	26:6	72	15	1	{Σαμαίᾳ}	26:6	3	Σαμαίᾳ	A	substitution		Σαμεια		ok
+1chr	26:6	72	15	2	{τοῦ πρωτοτόκου}	26:6	8-9	τοῦ πρωτοτόκου	A	substitution		τω πρωτοτοκω		ok
+1chr	26:7	72	16	1	Σαμαι	26:7	2	Σαμαί·	A	substitution		Σεμεια		ok
+1chr	26:7	72	16	2	Γοονει	26:7	3	Γοονεὶ	A	substitution		Γοθνι		ok
+1chr	26:7	72	16	3	Ωβηδ	26:7	7	Ὠβὴδ	A	substitution		Ιωβηδ		ok
+1chr	26:7	72	16	4	Εληζαβαθ	26:7	9	Ἐληζαβὰθ	A	substitution		Ελζαβαδ		ok
+1chr	26:7	72	16	5	{Ἀχιοὺδ}	26:7	11	Ἀχιούδ,	A	substitution		Αχιου		ok
+1chr	26:7	72	16	6	δυνατοι	26:7	13	δυνατοί,	A	addition	+	ισχυι		ok
+1chr	26:7	72	16	7	Εννου	26:7	14	Ἐννοὺ	A	substitution		Ελιου		ok
+1chr	26:7	72	16	8	Σαβχεια	26:7	16	Σαβχειὰ	A	substitution		Σαμαχιας		ok
+1chr	26:7	72	16	9	Ισβακωμ	26:7	18	Ἰσβακώμ.	A	substitution		Ιε|βακωβ		ok
+1chr	26:8	72	17	1	{Ἀβδοδόμ 1°}	26:8	5	Ἀβδοδόμ,	A	substitution		Αβδεδομ	(1°)	ok
+1chr	26:9	72	18	1	Μοσομαμειδ	26:9	3	Μοσομαμεὶδ	A	substitution		Μεσολλεμια		ok
+1chr	26:9	72	18	2					A	substitution		οκτω και		no-lemma
+1chr	26:10	72	19	1	Ιοσσα	26:10	3	Ἱοσσὰ	A	substitution		Ωσα		ok
+1chr	26:10	72	19	2	των υιων	26:10	4-5	τῶν υἱῶν	A	addition	pr	απο		ok
+1chr	26:10	72	19	3	{Μερραρεὶ}	26:10	6	Μερραρεὶ	A	substitution		Μεραρι		ok
+1chr	26:10	72	19	4	ην	26:10	13	ἦν	A	addition	+	αυτω		ok
+1chr	26:11	72	20	1	Ταβλαι	26:11	1	Ταβλαὶ	A	substitution		Χελχειας ο δευτερος· Ταβε|λιας		ok
+1chr	26:11	73	1	1	Ζαχαριας	26:11	4	Ζαχαρίας·	A	addition	+	ο τεταρτος		ok
+1chr	26:11	73	1	2	ουτοι	26:11	6	οὗτοι	B*	substitution		ου||ιοι		ok
+1chr	26:11	73	1	2	ουτοι	26:11	6	οὗτοι	Bᵃ	substitution		υ||ιοι		ok
+1chr	26:11	73	1	2	ουτοι	26:11	6	οὗτοι	Bᵇ	substitution		|υιοι		ok
+1chr	26:11	73	1	3	Ιοσσα	26:11	11	Ἱοσσὰ	A	substitution		Ωσα		ok
+1chr	26:11	73	1	4	τρισκαιδεκα	26:11	12	τρισκαίδεκα.	A	substitution		δεκατρις		ok
+1chr	26:12	73	2	1	{αἱ διαιρέσεις}	26:12	2-3	αἱ διαιρέσεις	A	substitution		η διαιρεσις		ok
+1chr	26:12	73	2	2	{ἄρχουσι}	26:12	7	ἄρχουσι	A	substitution		αρχουσιν		ok
+1chr	26:14	73	3	1	προς	26:14	6	πρὸς	A	substitution		κατα		ok
+1chr	26:14	73	3	2	Σαλαμεια (Σαλαμια Bᵇ)	26:14	9	Σαλαμειὰ	B*	agrees				ok
+1chr	26:14	73	3	2	Σαλαμεια (Σαλαμια Bᵇ)	26:14	9	Σαλαμειὰ	A	substitution		Σελεμια		ok
+1chr	26:14	73	3	2	Σαλαμεια (Σαλαμια Bᵇ)	26:14	9	Σαλαμειὰ	Bᵇ	substitution		Σαλαμια		ok
+1chr	26:14	73	3	3	{υἱοὶ}	26:14	12	υἱοὶ	A	substitution		υιω		ok
+1chr	26:14	73	3	4	Σωαζ	26:14	13	Σωάζ·	A	substitution		Ιωιας		ok
+1chr	26:14	73	3	5	{Μελχειὰ}	26:14	15	Μελχειὰ	A	substitution		Μελχια		ok
+1chr	26:15	73	4	1	εσεφειν	26:15	6	ἐσεφείν·	A	substitution		ασαφειν		ok
+1chr	26:16	73	5	1	εις δευτερον	26:16	1-2	εἰς δεύτερον	A	substitution		τω Σεφι|ειμ		ok
+1chr	26:16	73	5	2	Ιοσσα	26:16	4	Ἱοσσὰ	A	substitution		Ωσα		ok
+1chr	26:16	73	5	3	{δυσμαῖς}	26:16	6	δυσμαῖς	A	substitution		δυσμας		ok
+1chr	26:16	73	5	4	παστοφοριου	26:16	10	παστοφορίου	A	addition	pr	του		ok
+1chr	26:16	73	5	5	φυλακη κατεναντι	26:16	13-14	φυλακὴ κατέναντι	A	omission	om	φυλακη κατεναντι		ok
+1chr	26:17	73	6	1	προς	26:17	1	πρὸς	A	substitution		κατ		ok
+1chr	26:17	73	6	2	την ημεραν εξ				A	transposition		εξ· την ημεραν		unmatched
+1chr	26:17	73	6	3	νοτον ... τεσσαρες	26:17	10-13	νότον τῆς ἡμέρας τέσσαρες,	A	omission	om	νοτον ... τεσσαρες		ok
+1chr	26:17	73	6	4	εσεφειν	26:17	17	ἐσεφεὶν	A	substitution		ασαφειν		ok
+1chr	26:17	73	6	5	δυο	26:17	18	δύο	A	addition	+	δυο		ok
+1chr	26:18	73	7	1	Ιοσσα	26:18	5	Ἱοσσὰ	A	substitution		Ιας		ok
+1chr	26:18	73	7	2	δυσμαις 2°	26:18	39	δυσμαῖς	A	substitution		δυσμας		ok
+1chr	26:19	73	8	1	{διαιρέσεις}	26:19	3	διαιρέσεις	A	substitution		διαιρεσις		ok
+1chr	26:19	73	8	2	Κααθ	26:19	8	Καὰθ	A	substitution		Κορε		ok
+1chr	26:19	73	8	3	τοις Μερραρει	26:19	10-11	τοῖς Μερραρεί.	A	substitution		τοις υιοις Μεραρι		ok
+1chr	26:20	73	9	1	{Λευεῖται}	26:20	3	Λευεῖται	A	substitution		Λευιται		ok
+1chr	26:21	73	10	1	Χαδαν	26:21	2	Χαδὰν	A	substitution		Λεδαν		ok
+1chr	26:21	73	10	2	ουτοι	26:21	3	οὗτοι,	A	substitution		υιοι		ok
+1chr	26:21	73	10	3	Γηρσωνει				A	substitution		τω Γηρσωνι		ambiguous
+1chr	26:21	73	10	4	Λαδαν 1°	26:21	6	Λαδὰν	A	substitution		Λεδαν		ok
+1chr	26:21	73	10	5	και Ιαιεηλ ... Ιειηλ 1°	26:21	7-12	καὶ Ἰαιεὴλ τοῦ Ἰού· υἱοὶ Ἰειὴλ	A	omission	om	και Ιαιεηλ ... Ιειηλ	1°	ok
+1chr	26:21	73	10	6	Λαδαν 2°	26:21	16	Λαδάν·	A	substitution		Λααδᾱ·		ok
+1chr	26:22	73	11	1	υιοι	26:22	1	υἱοὶ	A	addition	pr	και		ok
+1chr	26:22	73	11	2	Ιειηλ	26:22	2	Ἰειὴλ	A	substitution		Ιεηλ		ok
+1chr	26:22	73	11	3	{Ζεθὸμ}	26:22	3	Ζεθὸμ	A	substitution		Ζοθομ		ok
+1chr	26:22	73	11	4	οι αδελφοι	26:22	6-7	οἱ ἀδελφοί,	A	substitution		ο αδελφος αυτου		ok
+1chr	26:23	73	12	1	Αμβραμ	26:23	2	Ἀμβρὰμ	A	substitution		Αμραμι		ok
+1chr	26:23	73	12	2	Ισσααρ	26:23	4	Ἰσσάαρ	A	substitution		Ισσααρι		ok
+1chr	26:23	73	12	3	{Ὀζειήλ}	26:23	7	Ὀζειήλ.	A	substitution		Οζιηλ		ok
+1chr	26:24	73	13	1	Ιωηλ	26:24	2	Ἰωὴλ	A	substitution		Σουβαηλ		ok
+1chr	26:24	73	13	2	{Μωσῆ}	26:24	7	Μωσῆ	A	substitution		Μωυση		ok
+1chr	26:24	73	13	3	επι	26:24	8	ἐπὶ	A	addition	pr	ηγουμενος		ok
+1chr	26:25	73	14	1	{Ῥαβίας}	26:25	7	Ῥαβίας	A	substitution		Ρααβιας		ok
+1chr	26:25	73	14	2	υιος	26:25	8	υἱὸς	A	addition	+	αυτου		ok
+1chr	26:25	73	14	3	{Ζεχρεὶ}	26:25	14	Ζεχρεὶ	A	substitution		Ζεχρι		ok
+1chr	26:26	73	15	1	ους	26:26	13	οὓς	A	substitution		ου		ok
+1chr	26:27	74	1	1	πολεων	26:27	4	πόλεων	B	agrees				ok
+1chr	26:27	74	1	1	πολεων	26:27	4	πόλεων	A?	agrees				ok
+1chr	26:27	74	1	1	πολεων	26:27	4	πόλεων	A*	substitution		των πο|λεμων		ok
+1chr	26:27	74	1	2	{λαφύρων}	26:27	8	λαφύρων,	B	substitution		δαφυρων		ok
+1chr	26:28	74	2	1	του θεου	26:28	6-7	τοῦ θεοῦ	A	omission	om	του θεου		ok
+1chr	26:28	74	2	2	{Σαρουιά}	26:28	22	Σαρουιά,	A	substitution		Σαρουιας		ok
+1chr	26:28	74	2	3	{ἡγίασεν}	26:28	25	ἡγίασεν	A	substitution		ηγιασαν		ok
+1chr	26:29	74	3	1	Ισσαρει	26:29	2	Ἰσσαρεὶ	A	substitution		Ικααρι		ok
+1chr	26:29	74	3	2	Χωνενεια	26:29	3	Χωνενειὰ	A	substitution		Χωχενιας		ok
+1chr	26:29	74	3	3	υιοι	26:29	5	υἱοὶ	A	addition	+	αυτου		ok
+1chr	26:30	74	4	1	{Χεβρωνεὶ}	26:30	2	Χεβρωνεὶ	A	substitution		Χεβρωνι		ok
+1chr	26:30	74	4	2	οι δυνατοι	26:30	8-9	οἱ δυνατοί,	A	substitution		υιοι δ.		ok
+1chr	26:30	74	4	3	Κυριου	26:30	26	Κυρίου	A	substitution		τω κ̅ω̅		ok
+1chr	26:31	74	5	1	του Χεβρωνει	26:31	1-2	τοῦ Χεβρωνεὶ	A	substitution		τω Χεβρωνι		ok
+1chr	26:31	74	5	2	Τουδειας	26:31	3	Τουδείας	A	substitution		Ιωριας		ok
+1chr	26:31	74	5	3	{τεσσερακοστῷ}	26:31	15	τεσσερακοστῷ	Bᵃᵇ	substitution		τεσσαρακοστω		ok
+1chr	26:31	74	5	4	Ριαζηρ	26:31	28	Ῥιαζὴρ	A	substitution		Ιαζηρ		ok
+1chr	26:31	74	5	5	{Γαλααδείτιδος}	26:31	30	Γαλααδείτιδος.	A	substitution		Γαλααδιτιδος		ok
+1chr	26:32	74	6	1	οι δυν. δισχιλιοι	26:32	6-8	οἱ δυνατοί, δισχίλιοι	A	substitution		δυνατοι χιλιοι		ok
+1chr	26:32	74	6	2	οι αρχ.	26:32	10-11	οἱ ἄρχοντες	A	omission	om	οι		ok
+1chr	26:32	74	6	3	{Ῥουβηνεὶ}	26:32	21	Ῥουβηνεὶ	A	substitution		Ρουβηνι		ok
+1chr	26:32	74	6	4	{Γαδδεὶ}	26:32	23	Γαδδεὶ	A	substitution		Γαδδι		ok
+1chr	26:32	74	6	5	{ἡμίσους}	26:32	25	ἡμίσους	B	substitution		ημισεις		ok
+1chr	26:32	74	6	5	{ἡμίσους}	26:32	25	ἡμίσους	A	substitution		ημισεις		ok
+1chr	26:32	74	6	6	παν προσταγμα Κυριου	26:32	29-31	πᾶν πρόσταγμα Κυρίου	A	substitution		παντα λογον του θ̅υ̅		ok
+1chr	27:1	74	7	1	οι υιοι	27:1	2-3	οἱ υἱοὶ	A	omission	om	οι		ok
+1chr	27:1	74	7	2	παν λογον (2°)	27:1	28-29	πᾶν λόγον	A	substitution		εις παντα λογον		ok
+1chr	27:1	74	7	3	και 6°	27:1	46	καὶ	A	omission	om	και	6°	ok
+1chr	27:2	74	8	1	Σοβαλ	27:2	11	Σοβὰλ	A	substitution		Ισβοαμ		ok
+1chr	27:4	74	9	1	{Δωδειὰ}	27:4	9	Δωδειὰ	Bᵇ	substitution		Δωλεια		ok
+1chr	27:4	74	9	1	{Δωδειὰ}	27:4	9	Δωδειὰ	A	substitution		Δωδια		ok
+1chr	27:4	74	9	2	Εκχωχ	27:4	11	Ἐκχώχ,	A	substitution		Αωθι		ok
+1chr	27:6	74	10	1					Aᵃ	substitution		τα και επι	(1°)	no-lemma
+1chr	27:6	74	10	1					Aᵃ	substitution		...υιος αυτου	sup ras	no-lemma
+1chr	27:6	74	10	2	αυτου 1°	27:6	14	αὐτοῦ	Aᵃ	substitution		αυτων		ok
+1chr	27:6	75	1	1	Λαιβαζαθ	27:6	15	Λαιβαζὰθ	A	substitution		Αμιραζαθ		ok
+1chr	27:7	75	2	1	Αβδειας	27:7	13	Ἀβδείας	A	substitution		Ζαβδιας		ok
+1chr	27:8	75	3	1	Σαλαωθ	27:8	9	Σαλαὼθ	A	substitution		Σαμαωθ		ok
+1chr	27:8	75	3	2	Εσραε	27:8	11	Ἐσρᾶε,	A	substitution		Ιεζραελ		ok
+1chr	27:9	75	4	1	τω μηνι	27:9	3-4	τῷ μηνὶ	A	omission	om	τω		ok
+1chr	27:9	75	4	2	Οδουιας	27:9	7	Ὀδουίας	A	substitution		Ειρα		ok
+1chr	27:9	75	4	3	ο του	27:9	8-9	ὁ τοῦ	A	substitution		υιος		ok
+1chr	27:9	75	4	4	{Θεκωνείτης}	27:9	12	Θεκωνείτης,	A	substitution		Θεκωιτης		ok
+1chr	27:9	75	4	5	τεσσαρες κ. εικοσι	27:9	18-20	τέσσαρες καὶ εἴκοσι	A	transposition		εικοσι κ. τεσσαρες		ok
+1chr	27:10	75	5	1	Χεσλης	27:10	7	Χέσλης	A	substitution		Χελλης		ok
+1chr	27:11	75	6	1	{ὄγδοος}	27:11	2	ὄγδοος	A	substitution		ογδος		ok
+1chr	27:11	75	6	2	ο Ισαθει τω Ζαρια	27:11	8-11	ὁ Ἱσαθεὶ τῷ Ζαριά,	A	omission	om	ο Ισαθει τω Ζαρια		ok
+1chr	27:12	75	7	1	εξ	27:12	8	ἐξ	A	addition	pr	ο		ok
+1chr	27:13	75	8	1	Μεηρα	27:13	7	Μεηρὰ	A	substitution		Μοοραι		ok
+1chr	27:13	75	8	2	{Ζαρεί}	27:13	12	Ζαρεί,	A	substitution		Ζαραι		ok
+1chr	27:15	75	9	1	{Χολδειὰ}	27:15	8	Χολδειὰ	A	substitution		Χολδαι		ok
+1chr	27:15	75	9	2	{Νετωφατεὶ}	27:15	11	Νετωφατεὶ	A	substitution		Νετωφατι		ok
+1chr	27:16	75	10	1	των Ρ.	27:16	6-7	τῶν Ῥουβὴν	A	substitution		τω Ρ.		ok
+1chr	27:16	75	10	2	{Ζεχρεί}	27:16	12	Ζεχρεί·	A	substitution		Ζεχρι		ok
+1chr	27:16	75	10	3	{Μαχά}	27:16	18	Μαχά·	A	substitution		Μαα|χα		ok
+1chr	27:17	75	11	1	{Λευεὶ}	27:17	2	Λευεὶ	A	substitution		Λευι		ok
+1chr	27:17	75	11	2	Σαμουηλ	27:17	6	Σαμουήλ·	A	substitution		Καμουηλ		ok
+1chr	27:18	75	12	1	Αμβρει	27:18	9	Ἀμβρεὶ	A	substitution		Αμαρι		ok
+1chr	27:18	75	12	2	Μεισαηλ	27:18	12	Μεισαήλ·	A	substitution		Μιχαηλ		ok
+1chr	27:19	75	13	1	τω Ζ.	27:19	1-2	τῷ Ζαβουλὼν	A?	remark		τ	ras	ok
+1chr	27:19	75	13	2	{Ἀβδειού}	27:19	6	Ἀβδειού·	A	substitution		Αβδιου		ok
+1chr	27:19	75	13	3	{Νεφθαλεὶ}	27:19	8	Νεφθαλεὶ	A	substitution		Νεφθαλι		ok
+1chr	27:19	75	13	4	Ερειμωθ	27:19	9	Ἐρειμὼθ	A	substitution		Ιεριμουθ		ok
+1chr	27:19	75	13	5	Εσρειηλ	27:19	12	Ἐσρειήλ·	A	substitution		Οζιηλ		ok
+1chr	27:20	75	14	1	{Ὀζειού}	27:20	6	Ὀζειού·	A	substitution		Οζιου		ok
+1chr	27:20	75	14	2	{τῷ ἡμίσει}	27:20	7-8	τῷ ἡμίσει	A	substitution		τω ημισυ		ok
+1chr	27:20	75	14	3	Φαλαδαια	27:20	14	Φαλαδαιά·	A	substitution		Φαλδιι		ok
+1chr	27:21	75	15	1	τω ημισει	27:21	1-2	τῷ ἡμίσει	B	substitution		τη ημισει		ok
+1chr	27:21	75	15	2	των εν τη Γ.	27:21	5-8	τῶν ἐν τῇ Γαλαὰδ	A	substitution		τω εν Γ.		ok
+1chr	27:21	75	15	3	{Ζαβδειού}	27:21	12	Ζαβδειού·	A	substitution		Ζαβδιου		ok
+1chr	27:21	75	15	4	Ασειηρ	27:21	16	Ἀσειὴρ	A	substitution		Ασιηλ		ok
+1chr	27:22	75	16	1	Αζαραηλ	27:22	3	Ἀζαραὴλ	A	substitution		Εζριηλ		ok
+1chr	27:24	76	1	1	του Σαρουια	27:24	4-5	τοῦ Σαρουιὰ	A	substitution		της Σ.		ok
+1chr	27:24	76	1	2	Ισραηλ	27:24	20	Ἰσραήλ,	A	addition	pr	τον		ok
+1chr	27:25	76	2	1	{Ἀσμὼθ}	27:25	7	Ἀσμὼθ	A	substitution		Αζμωθ		ok
+1chr	27:25	76	2	2	{Ὀζειού}	27:25	33	Ὀζειού.	A	substitution		Οζιου		ok
+1chr	27:26	76	3	1	Εσδρει	27:26	9	Ἐσδρεὶ	A	substitution		Εζραι		ok
+1chr	27:26	76	3	2	Χοβουδ	27:26	12	Χοβούδ.	A	substitution		Χελουβ		ok
+1chr	27:27	76	4	1	{Σεμεεὶ}	27:27	5	Σεμεεὶ	A	substitution		Σεμει		ok
+1chr	27:27	76	4	2	εκ Ραηλ	27:27	7-8	ἐκ Ῥαήλ,	A	substitution		Ραμαθαιος		ok
+1chr	27:27	76	4	3	Ζαχρει	27:27	19	Ζαχρεὶ	A	substitution		Ζαβδι		ok
+1chr	27:27	76	4	4	{Σεφνεί}	27:27	22	Σεφνεί.	A	substitution		Σεφνι		ok
+1chr	27:28	76	5	1	{πεδινῇ}	27:28	12	πεδινῇ	B*	substitution		πεδεινη		ok
+1chr	27:28	76	5	1	{πεδινῇ}	27:28	12	πεδινῇ	Bᵃᵇ	agrees		πεδινη		ok
+1chr	27:28	76	5	1	{πεδινῇ}	27:28	12	πεδινῇ	A	agrees		πεδινη		ok
+1chr	27:28	76	5	2	Βαλανας	27:28	13	Βαλανᾶς	A	substitution		Βαλλανα		ok
+1chr	27:28	76	5	3	Γεδωρειτης	27:28	15	Γεδωρείτης·	A	substitution		Γεδωρ		ok
+1chr	27:29	76	6	1	Ασειδων	27:29	10	Ἀσειδὼν	A	substitution		Σαρων		ok
+1chr	27:29	76	6	2	Ασαρταις	27:29	11	Ἀσαρταὶς	A	substitution		Σατραι		ok
+1chr	27:29	76	6	3	{Σαρωνείτης}	27:29	13	Σαρωνείτης,	A	substitution		Σαρωνιτης		ok
+1chr	27:29	76	6	4	Σωφαν	27:29	22	Σωφὰν	A	substitution		Σωφατ		ok
+1chr	27:30	76	7	1	Αβιας	27:30	5	Ἀβίας	A	substitution		Ουβιας		ok
+1chr	27:30	76	7	2	{Ἰσμαηλείτης}	27:30	7	Ἰσμαηλείτης.	A	substitution		Ισμαηλιτης		ok
+1chr	27:30	76	7	3	{Μεραθών}	27:30	15	Μεραθών.	A	substitution		Μαραθων		ok
+1chr	27:31	76	8	1	Ιαζειζ	27:31	5	Ἰαζεὶζ	A	substitution		Ιωσζιζ		ok
+1chr	27:31	76	8	2	Γαρειτης	27:31	7	Γαρείτης.	A	substitution		Αγαριτης		ok
+1chr	27:32	76	9	1	συνετος	27:32	8	συνετός·	A	addition	+	και γραμματευς αυτος·		ok
+1chr	27:32	76	9	2	Ιεηλ	27:32	10	Ἰεὴλ	A	substitution		Ιεριηλ		ok
+1chr	27:32	76	9	3	Αχαμει	27:32	13	Ἁχαμεὶ	A	substitution		Αχαμανι		ok
+1chr	27:33	76	10	1	Αχειτοφελ	27:33	1	Ἀχειτόφελ	A	substitution		και Αχιτοφελ		ok
+1chr	27:33	76	10	2	{Χουσεὶ}	27:33	6	Χουσεὶ	A	substitution		Χουσι		ok
+1chr	27:33	76	10	3	ο πρ.	27:33	7-8	ὁ πρῶτος	A	omission	om	ο		ok
+1chr	27:34	76	11	1	μετα τουτον	27:34	2-3	μετὰ τοῦτον	A	substitution		μετ αυτον		ok
+1chr	27:34	76	11	2	{Ἀχειτόφελ}	27:34	4	Ἀχειτόφελ	A	substitution		Αχιτοφελ		ok
+1chr	27:34	76	11	3	{Ἰωδᾶε}	27:34	6	Ἰωδᾶε	A	substitution		Ιωαδαε		ok
+1chr	28:1	76	12	1	τους αρχ. 2°	28:1	12-13	τοὺς ἄρχοντας	A	addition	pr	παντας		ok
+1chr	28:1	76	12	2	εν Ιερ.	28:1	44-45	ἐν Ἰερουσαλήμ.	A	addition	pr	της στριας	(sic)	ok
+1chr	28:2	76	13	1	Δαυειδ	28:2	3	Δαυεὶδ	A	addition	+	ο βασιλευς		ok
+1chr	28:3	77	1	1	αιμα	28:3	22	αἷμα	A	substitution		αι|ματα		ok
+1chr	28:4	77	2	1	πατρος 1°	28:4	12	πατρός	A	addition	pr	του		ok
+1chr	28:4	77	2	2	μου 2°	28:4	35	μου·	A	addition	+	και εν τοις υιοις του π̅ρ̅ς̅ μου·		ok
+1chr	28:5	77	3	1	{πάντων τῶν υἱῶν}	28:5	3-5	πάντων τῶν υἱῶν	A	substitution		παν|των υιων		ok
+1chr	28:5	77	3	2	εδωκεν	28:5	10	ἔδωκέν	A	substitution		δεδωκεν		ok
+1chr	28:5	77	3	3	τον Ισραηλ	28:5	26-27	τὸν Ἰσραήλ.	A	omission	om	τον		ok
+1chr	28:6	77	4	1	κληρονομησει	28:6	10	κληρονομήσει	A	substitution		οικοδομησει		ok
+1chr	28:7	77	5	1	{ἰσχύσῃ}	28:7	9	ἰσχύσῃ	A	substitution		ισχυσει		ok
+1chr	28:8	77	6	1	Κυριου 1°	28:8	7	Κυρίου	A	addition	+	και ην ωσιν θ̅υ̅ ημων φυλασ|σεσθαι	(sic)	ok
+1chr	28:8	77	6	2	τας εντ.	28:8	10-11	τὰς ἐντολὰς	A	addition	pr	πασας		ok
+1chr	28:8	77	6	3	του θεου	28:8	13-14	τοῦ θεοῦ	A	omission	om	του		ok
+1chr	28:8	77	6	4	αγαθην	28:8	21	ἀγαθὴν	A	addition	+	και κατα|κληρονομησεται		ok
+1chr	28:8	77	6	5	ημων 2°	28:8	24	ἡμῶν	A	substitution		υμων		ok
+1chr	28:8	77	6	5	ημων 2°	28:8	24	ἡμῶν	A	addition	+	μεθ υμας		ok
+1chr	28:9	77	7	1	Σαλωμων	28:9	3	Σαλωμών,	A	addition	+	υιε μου		ok
+1chr	28:9	77	7	2	δουλευε	28:9	11	δούλευε	A	addition	+	αυτω		ok
+1chr	28:9	77	7	3	εταζει	28:9	21	ἐτάζει	A	substitution		εξεταζει		ok
+1chr	28:9	77	7	4	{γιγνώσκει}	28:9	26	γιγνώσκει·	A	substitution		γινωσκει		ok
+1chr	28:9	77	7	5	καταλειψης	28:9	34	καταλείψῃς	A	substitution		καταλιψεις		ok
+1chr	28:10	77	8	1	ιδε τοινυν	28:10	1-2	ἴδε, τοίνυν·	A	substitution		ειδε νυν		ok
+1chr	28:10	77	8	2	Κυριος	28:10	3	Κύριος	A	addition	pr	οτι		ok
+1chr	28:11	77	9	1					Aᵃ?	substitution		κων αυτου και ζακ|χω	(sic) in mg et sup ras	no-lemma
+1chr	28:11	77	9	1					A*	omission	om	αυτ. κ. ζ.		no-lemma
+1chr	28:12	77	10	1	Κυριου 2°	28:12	23	Κυρίου	A	addition	pr	οικου		ok
+1chr	28:13	77	11	1	{Λευεῖτων}	28:13	10	Λευεῖτων	A	substitution		Λευιτων	(item 21)	ok
+1chr	28:21	77	11	1	{Λευεῖτων}	28:21	9	Λευείτων	A	substitution		Λευιτων	(item 21)	ok
+1chr	28:13	78	1	1	σκευων	28:13	22	σκευῶν.	A	addition	+	της λατρειας οικου κ̅υ̅		ok
+1chr	28:17	78	2	1	{σπονδείων}	28:17	5	σπονδείων	A	substitution		σπονδιων		ok
+1chr	28:17	78	2	2	σταθμον	28:17	12	σταθμὸν	Bᵃᵇ	addition	pr	τον		ok
+1chr	28:17	78	2	2	σταθμον	28:17	12	σταθμὸν	A	addition	pr	τον		ok
+1chr	28:17	78	2	3	αργυρων	28:17	17	ἀργυρῶν,	A	addition	+	κεφφουρε		ok
+1chr	28:20	78	3	1	και 4°	28:20	27	καὶ	A	substitution		ουδ		ok
+1chr	28:20	78	3	2	ενκαταλιπη (εγκ. Bᵃᵇ)	28:20	31	ἐνκαταλίπῃ	A	substitution		εγκαταλειπη		ok
+1chr	28:20	78	3	2	ενκαταλιπη (εγκ. Bᵃᵇ)	28:20	31	ἐνκαταλίπῃ	Bᵃᵇ	substitution		εγκ.		ok
+1chr	28:20	78	3	3	εως του	28:20	32-33	ἕως τοῦ	A	substitution		εως ου		ok
+1chr	28:20	78	3	4	το παραδ. 1°	28:20	41-42	τὸ παράδειγμα	A	addition	pr	και ειδον		ok
+1chr	28:20	78	3	5	σακχω	28:20	50	σακχὼ	A	substitution		ζακχω		ok
+1chr	28:21	78	4	1	Κυριου	28:21	14	Κυρίου,	A	substitution		του θ̅υ̅		ok
+1chr	28:21	78	4	2	{πραγματείᾳ}	28:21	20	πραγματείᾳ,	A	substitution		πραγματια		ok
+1chr	29:1	78	5	1	ανθρωπω	29:1	28	ἀνθρώπῳ	A	addition	+	η οικοδομη·		ok
+1chr	29:2	78	6	1	{πολύ}	29:2	30	πολύ.	A	substitution		πολυν		ok
+1chr	29:3	78	7	1	τον οικον	29:3	31-32	τὸν οἶκον	A	omission	om	τον		ok
+1chr	29:4	78	8	1	δοκιμου	29:4	11	δοκίμου,	Bᵃᵇ	substitution		δοκιμιου	(cum parva ras ante μ)	ok
+1chr	29:4	78	8	2	{ἐξαλιφῆναι}	29:4	12	ἐξαλιφῆναι	A	substitution		εξαλει|φθηναι		ok
+1chr	29:6	79	1	1	{προεθύμησαν}	29:6	2	προεθύμησαν	A	substitution		προεθυμωθησαν		ok
+1chr	29:6	79	1	2	πατριων	29:6	4	πατριῶν	A	addition	pr	των		ok
+1chr	29:6	79	1	3	οικοδομοι	29:6	24	οἰκοδόμοι	A	substitution		οικονομοι		ok
+1chr	29:7	79	2	1	οικου	29:7	6	οἴκου	A	addition	pr	του		ok
+1chr	29:8	79	3	1	Βεσιηλ	29:8	15	Βεσιὴλ	B?	remark		σ	in ras aliq	ok
+1chr	29:8	79	3	1	Βεσιηλ	29:8	15	Βεσιὴλ	A	substitution		Ιειηλ		ok
+1chr	29:8	79	3	2	{Γηρσομνεί}	29:8	17	Γηρσομνεί.	A	substitution		Γηρσωνι		ok
+1chr	29:9	79	4	1	{εὐφράνθη}	29:9	2	εὐφράνθη	A	substitution		ηυφρανθη	(bis)	ok
+1chr	29:9	79	4	1	{εὐφράνθη}	29:9	19	εὐφράνθη	A	substitution		ηυφρανθη	(bis)	ok
+1chr	29:11	79	5	1	συ 1°	29:11	1	σύ,	A	substitution		σοι		ok
+1chr	29:12	79	6	1	{δυναστεία}	29:12	22	δυναστεία,	A	substitution		δυναστια		ok
+1chr	29:12	79	6	2	σου 3°	29:12	26	σου,	A	addition	+	ελαιος		ok
+1chr	29:14	79	7	1	των σων	29:14	21-22	τῶν σῶν	A	addition	pr	εκ		ok
+1chr	29:15	79	8	1	κατοικουντες	29:15	7	κατοικοῦντες	A	substitution		παροικουντες		ok
+1chr	29:15	79	8	2	γης	29:15	19	γῆς,	A	addition	pr	της		ok
+1chr	29:16	79	9	1	παν	29:16	6	πᾶν	A	omission	om	παν		ok
+1chr	29:17	79	10	1	παντα ταυτα	29:17	17-18	πάντα ταῦτα,	A	transposition		ταυτα παντα		ok
+1chr	29:18	79	11	1	και 3°	29:18	22	καὶ	A	omission	om	και	3°	ok
+1chr	29:20	80	1	1	Κυριον τον θεον				A	substitution		το̄| κ̅ν̅ θ̅ν̅		ambiguous
+1chr	29:20	80	1	2	Κυριω	29:20	28	Κυρίῳ	A	addition	pr	τω		ok
+1chr	29:22	80	2	1	εβασιλευσαν	29:22	14	ἐβασίλευσαν	A	addition	+	εκ δευτερου		ok
+1chr	29:22	80	2	2	{Σαδὼκ}	29:22	27	Σαδὼκ	A	substitution		Σαδωχ		ok
+1chr	29:23	80	3	1	{εὐδοκήθη}	29:23	11	εὐδοκήθη,	A	substitution		ηυδοκηθη		ok
+1chr	29:23	80	3	2	επηκουσαν	29:23	13	ἐπήκουσαν	A	substitution		υπηκουσεν		ok
+1chr	29:24	80	4	1	οι υιοι Δ. του βασιλεως	29:24	7-11	οἱ υἱοὶ Δαυεὶδ τοῦ βασιλέως	A	substitution		παντες υιοι του βασ. Δᾱδ		ok
+1chr	29:25	80	5	1	{ἔδωκαν}	29:25	11	ἔδωκαν	A	substitution		εδωκεν		ok
+1chr	29:27	80	6	1	{τεσσεράκοντα}	29:27	2	τεσσεράκοντα,	Bᵃ?ᵇ	substitution		τεσσαρακ.		ok
+1chr	29:27	80	6	2	εν 2°	29:27	7	ἐν	A	addition	pr	και		ok
+1chr	29:28	80	7	1	{πλήρης}	29:28	6	πλήρης	A	substitution		πλη|ρεις		ok
+1chr	29:28	80	7	2	δοξη	29:28	10	δόξῃ·	A*	substitution		δοξης		ok
+1chr	29:28	80	7	2	δοξη	29:28	10	δόξῃ·	A?	agrees			ς ras	ok
+1chr	29:28	80	7	3	{Σαλωμὼν}	29:28	13	Σαλωμὼν	A*	substitution		Σαλωμω		ok
+1chr	29:28	80	7	3	{Σαλωμὼν}	29:28	13	Σαλωμὼν	A¹	agrees		Σαλωμων		ok
+1chr	29:30	80	8	1	οι	29:30	10	οἳ	A	addition	pr	και οι καιροι εγενοντο		ok
+1chr	29:30	80	8	2	κατενισχυσεν ... εις υψος	29:30	24-43	κατενίσχυσεν Σαλωμὼν υἱὸς Δαυεὶδ ἐπὶ τῆς βασιλείας αὐτοῦ· καὶ Κύριος ὁ θεὸς αὐτοῦ μετ᾽ αὐτοῦ καὶ ηὔξησεν αὐτὸν εἰς ὕψος.	Bᶜ	omission	om	κατενισχυσεν ... εις υψος		ok
+1chr	29:30	80	8	2	κατενισχυσεν ... εις υψος	29:30	24-43	κατενίσχυσεν Σαλωμὼν υἱὸς Δαυεὶδ ἐπὶ τῆς βασιλείας αὐτοῦ· καὶ Κύριος ὁ θεὸς αὐτοῦ μετ᾽ αὐτοῦ καὶ ηὔξησεν αὐτὸν εἰς ὕψος.	A	omission	om	κατενισχυσεν ... εις υψος		ok
+1chr	subscr	80	9	1					B	substitution		παραλειπομενων| α		title
+1chr	subscr	80	9	1					A	substitution		παραλειπομενων| των βασιλειων Ιουδα α		title

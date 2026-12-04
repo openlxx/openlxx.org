@@ -1,0 +1,604 @@
+book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks	status
+amos	inscr	40	1	1					B	substitution		Αμως β		title
+amos	inscr	40	1	1					A	substitution		Αμως β		title
+amos	inscr	40	1	1					Q	substitution		Αμως β		title
+amos	1:1	40	2	1	εν 2°	1:1	7	ἐν	A	substitution		εκ		ok
+amos	1:1	40	2	1	εν 2°	1:1	7	ἐν	Q	substitution		εκ		ok
+amos	1:1	40	2	2	{Ὀζείου}	1:1	15	Ὀζείου	Bᵇ	substitution		Οζιου		ok
+amos	1:1	40	2	2	{Ὀζείου}	1:1	15	Ὀζείου	A	substitution		Οζιου		ok
+amos	1:2	40	3	1	ποιμενων	1:2	18	ποιμένων,	Q	substitution		ποιμνιων		ok
+amos	1:2	40	3	1	ποιμενων	1:2	18	ποιμένων,	Qᵃ	substitution		-μενιων		ok
+amos	1:3	40	4	1	{πρίοσιν}	1:3	19	πρίοσιν	Qᵛⁱᵈ	substitution		πριοσι		ok
+amos	1:3	40	4	2	τας	1:3	21	τὰς	Q*	omission	om	τας		ok
+amos	1:3	40	4	2	τας	1:3	21	τὰς	Qᵐᵍ	agrees			hab	ok
+amos	1:3	40	4	3	εν 2°	1:3	26	ἐν	A	omission	om	εν	2°	ok
+amos	1:4	40	5	1	εις	1:4	4	εἰς	Γ	substitution		επι		ok
+amos	1:4	40	5	2	θεμελια	1:4	10	θεμέλια	Qᵃ	addition	pr	τα		ok
+amos	1:5	40	6	1	αιχμαλωτευθησεται	1:5	18	αἰχμαλωτευθήσεται	A	substitution		αιχμαλωτισθησεται		ok
+amos	1:5	40	6	1	αιχμαλωτευθησεται	1:5	18	αἰχμαλωτευθήσεται	Qᵃ	substitution		αιχμαλωτισθησεται		ok
+amos	1:5	40	6	1	αιχμαλωτευθησεται	1:5	18	αἰχμαλωτευθήσεται	Γ	substitution		αιχμαλωτισθησονται		ok
+amos	1:6	40	7	1	αυτους 1°	1:6	15	αὐτούς,	Qᵃ	substitution		αυτην		ok
+amos	1:6	40	7	2	συγκλεισαι	1:6	24	συγκλεῖσαι	A	substitution		συνκλισαι		ok
+amos	1:9	41	1	1	{τέσσαρσιν}	1:9	12	τέσσαρσιν	A*	substitution		τερσαρσιν		ok
+amos	1:9	41	1	1	{τέσσαρσιν}	1:9	12	τέσσαρσιν	A¹	agrees		τεσσ.		ok
+amos	1:9	41	1	2	αυτην	1:9	15	αὐτήν,	Qᵃ	substitution		αυτον		ok
+amos	1:9	41	1	3	αιχμαλωσιαν	1:9	19	αἰχμαλωσίαν	Γ	addition	pr	τη̄|		ok
+amos	1:9	41	1	4	Ιδουμαιαν	1:9	24	Ἰδουμαίαν,	B*	substitution		Ιουδαιαν		ok
+amos	1:9	41	1	4	Ιδουμαιαν	1:9	24	Ἰδουμαίαν,	A	substitution		Ιουδαιαν		ok
+amos	1:9	41	1	4	Ιδουμαιαν	1:9	24	Ἰδουμαίαν,	Bᵃᵇ	agrees		Ιδ.		ok
+amos	1:10	41	2	1	τα θεμελια	1:10	10-11	τὰ θεμέλια	A	omission	om	τα		ok
+amos	1:11	41	3	1	Ιδουμαιας	1:11	9	Ἰδουμαίας	A*	substitution		Ιουδαιας		ok
+amos	1:11	41	3	1	Ιδουμαιας	1:11	9	Ἰδουμαίας	A¹	agrees		Ιδ.		ok
+amos	1:11	41	3	2	{τέσσαρσιν}	1:11	13	τέσσαρσιν	A	substitution		τερσαρσιν		ok
+amos	1:11	41	3	3	{ἕνεκα}	1:11	17	ἕνεκα	A	substitution		ενεκεν		ok
+amos	1:11	41	3	4	τον αδελφον	1:11	23-24	τὸν ἀδελφὸν	A	addition	pr	εκαστος		ok
+amos	1:11	41	3	5	μητερα	1:11	28	μητέρα	A	substitution		μητραν		ok
+amos	1:11	41	3	5	μητερα	1:11	28	μητέρα	Q	substitution		μητραν		ok
+amos	1:11	41	3	6	{νῖκος}	1:11	43	νῖκος·	Bᵃᵇ	substitution		νεικος		ok
+amos	1:13	41	4	1	αυτον	1:13	16	αὐτόν,	A	substitution		αυτους		ok
+amos	1:13	41	4	2	Γαλααδειτων	1:13	25	Γαλααδειτῶν,	A	substitution		Γαλααδιτων		ok
+amos	1:13	41	4	2	Γαλααδειτων	1:13	25	Γαλααδειτῶν,	Q*	substitution		Γαλααδιτι|των		ok
+amos	1:13	41	4	2	Γαλααδειτων	1:13	25	Γαλααδειτῶν,	Qᵃ ᵛⁱᵈ	substitution		-διτι|λων		ok
+amos	1:13	41	4	3	οπως ενπλατυνωσιν	1:13	26-27	ὅπως ἐνπλατύνωσιν	Qᵐᵍ	substitution		οι ο′ ωστε εμπλατυναι		ok
+amos	1:13	41	4	3	οπως ενπλατυνωσιν	1:13	26-27	ὅπως ἐνπλατύνωσιν	Bᵇ⁽ᵛⁱᵈ⁾	substitution		εμπλατυνωσι		ok
+amos	1:13	41	4	3	οπως ενπλατυνωσιν	1:13	26-27	ὅπως ἐνπλατύνωσιν	Qᵃ	substitution		-σιν		ok
+amos	1:13	41	4	3	οπως ενπλατυνωσιν	1:13	26-27	ὅπως ἐνπλατύνωσιν	A	substitution		εμπλατυνουσιν		ok
+amos	1:13	41	4	4	εαυτων	1:13	30	ἑαυτῶν·	A	substitution		αυτων		ok
+amos	1:14	41	5	1	αναψω	1:14	2	ἀνάψω	Qᵐᵍ	substitution		οι ο′ εξαψω		ok
+amos	1:14	41	5	2	θεμελια	1:14	10	θεμέλια	Q	addition	pr	τα		ok
+amos	1:14	41	5	3	{ἡμέραις}	1:14	20	ἡμέραις	A	substitution		ημερα		ok
+amos	1:14	41	5	3	{ἡμέραις}	1:14	20	ἡμέραις	Qᵃ	substitution		ημερα		ok
+amos	1:14	41	5	4	{συντελείας}	1:14	21	συντελείας	B*	substitution		συντελει		ok
+amos	1:14	41	5	4	{συντελείας}	1:14	21	συντελείας	Bᵃᵇ	agrees		-τελειας		ok
+amos	1:15	41	6	1	αυτων 1°	1:15	10	αὐτῶν	Qᵃ	substitution		αυτου		ok
+amos	2:1	41	7	1	{ἀσεβείαις}	2:1	7	ἀσεβείαις	B*	substitution		ασεβειας		ok
+amos	2:1	41	7	1	{ἀσεβείαις}	2:1	7	ἀσεβείαις	Bᵃᵇ	agrees		-βειαις		ok
+amos	2:1	41	7	2	{τέσσαρσιν}	2:1	12	τέσσαρσιν	A*	substitution		τερσαρσιν		ok
+amos	2:1	41	7	2	{τέσσαρσιν}	2:1	12	τέσσαρσιν	Aᵃ?	agrees		τεσσ.		ok
+amos	2:2	41	8	1	επι	2:2	4	ἐπὶ	Qᵃ	substitution		εις		ok
+amos	2:2	41	8	2	τα θεμελια	2:2	8-9	τὰ θεμέλια	A	omission	om	τα		ok
+amos	2:2	41	8	2	τα θεμελια	2:2	8-9	τὰ θεμέλια	Q	omission	om	τα		ok
+amos	2:2	41	8	3	των πολ. αυτης	2:2	10-12	τῶν πόλεων αὐτῆς,	Qᵐᵍ	substitution		της Καριωθ		ok
+amos	2:2	41	8	4	αυτης	2:2	12	αὐτῆς,	B	agrees				ok
+amos	2:2	41	8	4	αυτης	2:2	12	αὐτῆς,	A*	agrees				ok
+amos	2:2	41	8	4	αυτης	2:2	12	αὐτῆς,	Qᵃ	agrees				ok
+amos	2:2	41	8	4	αυτης	2:2	12	αὐτῆς,	Aᵇ	substitution		αυτων		ok
+amos	2:2	41	8	4	αυτης	2:2	12	αὐτῆς,	Q*	substitution		αυτων		ok
+amos	2:2	41	8	5	{ἀδυναμίᾳ}	2:2	16	ἀδυναμίᾳ	B*	substitution		αδυναμεια		ok
+amos	2:2	41	8	5	{ἀδυναμίᾳ}	2:2	16	ἀδυναμίᾳ	A	substitution		αδυναμεια		ok
+amos	2:2	41	8	5	{ἀδυναμίᾳ}	2:2	16	ἀδυναμίᾳ	Bᵇ	agrees		-μια		ok
+amos	2:2	41	8	6	{φωνῆς}	2:2	22	φωνῆς	A*	substitution		φωνη		ok
+amos	2:2	41	8	6	{φωνῆς}	2:2	22	φωνῆς	A¹	agrees		-νης		ok
+amos	2:3	41	9	1	παντας	2:3	7	πάντας	A	addition	+	τους αρχοντας		ok
+amos	2:3	41	9	1	παντας	2:3	7	πάντας	Q*	addition	+	τους αρχοντας		ok
+amos	2:3	41	9	1	παντας	2:3	7	πάντας	Qᵃ	omission	om	τους		ok
+amos	2:3	41	9	2	αυτου	2:3	11	αὐτοῦ,	A	substitution		αυτης		ok
+amos	2:3	41	9	2	αυτου	2:3	11	αὐτοῦ,	Q*	substitution		αυτης		ok
+amos	2:3	41	9	2	αυτου	2:3	11	αὐτοῦ,	Qᵃ	agrees		-του		ok
+amos	2:4	41	10	1	αυτον	2:4	16	αὐτόν,	A	substitution		αυτους		ok
+amos	2:4	41	10	1	αυτον	2:4	16	αὐτόν,	Q*	substitution		αυτους		ok
+amos	2:4	41	10	1	αυτον	2:4	16	αὐτόν,	Qᵃ	agrees		-τον		ok
+amos	2:4	41	10	2	{ἕνεκα}	2:4	17	ἕνεκα	A	substitution		ενεκεν		ok
+amos	2:4	42	1	1	του κυριου	2:4	23-24	τοῦ κυρίου,	A	omission	om	του		ok
+amos	2:4	42	1	2	ματαια	2:4	35	μάταια	A*	substitution		αιματα		ok
+amos	2:4	42	1	2	ματαια	2:4	35	μάταια	Aᵃ?	agrees		ματ.		ok
+amos	2:7	42	2	1	βεβηλωσιν	2:7	28	βεβηλῶσιν	Aᵃ	substitution		βεβηλωσωσιν	(σωσιν το ονομα του sup ras)	ok
+amos	2:7	42	2	1	βεβηλωσιν	2:7	28	βεβηλῶσιν	Q	substitution		βεβηλωσωσι		ok
+amos	2:9	42	3	1	εξηρα	2:9	3	ἐξῆρα	A	substitution		εξεγειρα		ok
+amos	2:9	42	3	2	εκ	2:9	6	ἐκ	Q*	substitution		προ		ok
+amos	2:9	42	3	2	εκ	2:9	6	ἐκ	Qᵃ	agrees		εκ		ok
+amos	2:9	42	3	3	ου	2:9	9	οὗ	B	substitution		ουν		ok
+amos	2:9	42	3	4	επανωθεν	2:9	27	ἐπάνωθεν	A	substitution		απανωθεν		ok
+amos	2:10	42	4	1	μ′	2:10	14	μʹ	A	substitution		τεσσερακοντα		ok
+amos	2:10	42	4	1	μ′	2:10	14	μʹ	Q	substitution		τεσσερακοντα		ok
+amos	2:11	42	5	1	ελαβον	2:11	2	ἔλαβον	Qᵃ	substitution		ανελαβον		ok
+amos	2:13	42	6	1	κυλιω	2:13	5	κυλίω	A	substitution		κωλυω		ok
+amos	2:14-15	42	7	1	{κραταιὸς ... ἱππεὺς}	2:14	8-2:15#18	κραταιὸς οὐ μὴ κρατήσῃ τῆς ἰσχύος αὐτοῦ, καὶ ὁ μαχητὴς οὐ μὴ σώσει τὴν ψυχὴν αὐτοῦ, καὶ ὁ τοξότης οὐ μὴ ὑποστῇ, καὶ ὁ ὀξὺς τοῖς ποσὶν αὐτοῦ οὐ μὴ διασωθῇ, οὐδὲ ὁ ἱππεὺς	Aᵃ	substitution		ταιος ου μη κρατηση ... ιππευς	sup ras	ok
+amos	2:14	42	8	1	{κρατήσῃ}	2:14	11	κρατήσῃ	Q	substitution		κρατησει		ok
+amos	2:14	42	8	2	ου μη σωσει την ψυχην αυτου	2:14	18-23	οὐ μὴ σώσει τὴν ψυχὴν αὐτοῦ,	Aᵃ	omission	om	ου μη σωσει την ψυχην αυτου		ok
+amos	2:14	42	8	3	σωσει	2:14	20	σώσει	Qᵃ	substitution		σωση		ok
+amos	2:15	42	9	1	διασωθη	2:15	15	διασωθῇ,	B*	substitution		σ	pro δ incep	ok
+amos	2:15	42	9	2	ουδε	2:15	16	οὐδὲ	Qᵐᵍ	substitution		και		ok
+amos	2:15	42	9	3	{ἱππεὺς}	2:15	18	ἱππεὺς	Q*ᵛⁱᵈ	substitution		ιππεις		ok
+amos	2:15	42	9	4	{σώσει}	2:15	21	σώσει	A	substitution		σωση		ok
+amos	2:15	42	9	4	{σώσει}	2:15	21	σώσει	Qᵃ	substitution		σωση		ok
+amos	2:16	42	10	1	ο κραταιος ου μη	2:16	2-5	ὁ κραταιὸς οὐ μὴ	A	omission	om	ο κραταιος ου μη		ok
+amos	2:16	42	10	1	ο κραταιος ου μη	2:16	2-5	ὁ κραταιὸς οὐ μὴ	Q	omission	om	ο κραταιος ου μη		ok
+amos	2:16	42	10	1	ο κραταιος ου μη	2:16	2-5	ὁ κραταιὸς οὐ μὴ	Bᵃᵇ	omission	om	ου μη		ok
+amos	2:16	42	10	2	ευρησει την καρδιαν	2:16	6-8	εὑρήσει τὴν καρδίαν	Qᵐᵍ	substitution		ηυρεθη καρδια		ok
+amos	2:16	42	10	3	{δυναστείαις}	2:16	11	δυναστείαις,	A	substitution		δυναστιαις		ok
+amos	3:2	43	1	1	πασων	3:2	5	πασῶν	Q*	substitution		πασης		ok
+amos	3:2	43	1	1	πασων	3:2	5	πασῶν	Qᵃ	agrees		-σων		ok
+amos	3:2	43	1	2	φυλων	3:2	6	φυλῶν	A	addition	pr	των		ok
+amos	3:2	43	1	2	φυλων	3:2	6	φυλῶν	Q	addition	pr	των		ok
+amos	3:2	43	1	3	γης	3:2	7	γῆς·	A	addition	pr	της		ok
+amos	3:2	43	1	3	γης	3:2	7	γῆς·	Q	addition	pr	της		ok
+amos	3:2	43	1	4	υμων	3:2	16	ὑμῶν.	A* ᵛⁱᵈ	substitution		αυτων		ok
+amos	3:2	43	1	4	υμων	3:2	16	ὑμῶν.	Aᵃ	agrees		υμ.		ok
+amos	3:5	43	2	1	την γην	3:5	5-6	τὴν γῆν	A	substitution		της γης		ok
+amos	3:5	43	2	2	{σχασθήσεται}	3:5	10	σχασθήσεται	A*	substitution		χασθησεται		ok
+amos	3:5	43	2	2	{σχασθήσεται}	3:5	10	σχασθήσεται	A¹	agrees		σχασθ.		ok
+amos	3:6	43	3	1	μη	3:6	9	μὴ	A	omission	om	μη		ok
+amos	3:6	43	3	1	μη	3:6	9	μὴ	Q	omission	om	μη		ok
+amos	3:7	43	4	1	{ποιήσει}	3:7	4	ποιήσει	A	substitution		ποιηση		ok
+amos	3:7	43	4	2	παιδειαν	3:7	12	παιδείαν	A	addition	+	αυτου		ok
+amos	3:7	43	4	2	παιδειαν	3:7	12	παιδείαν	Q	addition	+	αυτου		ok
+amos	3:9	43	5	1	απαγγειλατε	3:9	1	Ἀπαγγείλατε	Qᵃ	substitution		αναγγ.		ok
+amos	3:9	43	5	2	τας χωρας	3:9	7-8	τὰς χώρας	Qᵃ	substitution		ταις χωραις		ok
+amos	3:9	43	5	2	τας χωρας	3:9	7-8	τὰς χώρας	Q*ᵛⁱᵈ	agrees		τας χωρας		ok
+amos	3:9	43	5	3	της Αιγ.	3:9	9-10	τῆς Αἰγύπτου,	A	omission	om	της		ok
+amos	3:9	43	5	3	της Αιγ.	3:9	9-10	τῆς Αἰγύπτου,	Qᵃ	substitution		εν γη Αιγυπτω		ok
+amos	3:9	43	5	4	Σαμαρειας	3:9	17	Σαμαρείας,	Bᵃᵇ	agrees		Σαμα	sup ras	ok
+amos	3:9	43	5	5	{ἴδετε}	3:9	19	ἴδετε	Q	agrees		ιδετε		ok
+amos	3:9	43	5	6	καταδυναστειαν	3:9	26	καταδυναστείαν	A	addition	pr	την		ok
+amos	3:9	43	5	6	καταδυναστειαν	3:9	26	καταδυναστείαν	Q	addition	pr	την		ok
+amos	3:10	43	6	1	εσται	3:10	5	ἔσται	Qᵐᵍ	substitution		εστιν		ok
+amos	3:10	43	6	2	εναντιον αυτης	3:10	6-7	ἐναντίον αὐτῆς,	A	substitution		εν αυτη		ok
+amos	3:10	43	6	2	εναντιον αυτης	3:10	6-7	ἐναντίον αὐτῆς,	Q*	substitution		ενωπιον αυτης		ok
+amos	3:10	43	6	2	εναντιον αυτης	3:10	6	ἐναντίον	Qᵃ ᵛⁱᵈ ᵉᵗ ᵐᵍ	agrees		εναντ.		ok
+amos	3:11	43	7	1	ο θεος	3:11	6-7	ὁ θεός	Aᵇ	omission	om	ο		ok
+amos	3:12	43	8	1	{ἐκσπάσῃ}	3:12	7	ἐκσπάσῃ	B*	substitution		εκπαση		ok
+amos	3:12	43	8	1	{ἐκσπάσῃ}	3:12	7	ἐκσπάσῃ	Bᵃᵇ	agrees		εκσπ.		ok
+amos	3:12	43	8	2	η	3:12	16	ἢ	B*	substitution		ο		ok
+amos	3:12	43	8	2	η	3:12	16	ἢ	Bᵃᵇ	agrees		η		ok
+amos	3:12	43	8	3	{ἐκσπασθήσονται}	3:12	20	ἐκσπασθήσονται	B	substitution		εκσπαθησονται		ok
+amos	3:12	43	8	4	εν 1°	3:12	26	ἐν	Q*	omission	om	εν	1°	ok
+amos	3:12	43	8	4	εν 1°	3:12	26	ἐν	Qᵃ	agrees			hab	ok
+amos	3:12	43	8	5	{Σαμαρείᾳ}	3:12	27	Σαμαρείᾳ	Q*	substitution		Σαμαρειαν		ok
+amos	3:12	43	8	6	της φυλης	3:12	29-30	τῆς φυλῆς	A	omission	om	της		ok
+amos	3:12	43	8	6	της φυλης	3:12	29-30	τῆς φυλῆς	Q	omission	om	της		ok
+amos	3:12	43	8	7	ιερεις	3:12	34	ἱερεῖς.	Qᵐᵍ	substitution		κλινη		ok
+amos	3:13	43	9	1	επιμαρτυρασθε	3:13	3	ἐπιμαρτύρασθε	Q* ᵛⁱᵈ	substitution		επι μαρτυρια	incep	ok
+amos	3:14	43	10	1	{ἐκδικῶ}	3:14	6	ἐκδικῶ	A	substitution		εκδικησω		ok
+amos	3:14	43	10	1	{ἐκδικῶ}	3:14	6	ἐκδικῶ	Q	substitution		εκδικησω		ok
+amos	3:14	43	10	2	{ἀσεβείας}	3:14	7	ἀσεβείας	A	substitution		ασεβειαν		ok
+amos	3:14	43	10	2	{ἀσεβείας}	3:14	7	ἀσεβείας	Q*ᵛⁱᵈ	substitution		ασεβειαν		ok
+amos	3:14	43	10	3	{Βαιθήλ}	3:14	17	Βαιθήλ,	Q	substitution		Βεθηλ		ok
+amos	3:14	43	10	4	{κατασκαφήσεται}	3:14	19	κατασκαφήσεται	Q*	substitution		κατασκαφθησεται		ok
+amos	3:15	43	11	1	{συνχεῶ}	3:15	1	συνχεῶ	Bᵃᵇ	substitution		συγχεω		ok
+amos	3:15	43	11	1	{συνχεῶ}	3:15	1	συνχεῶ	A	substitution		συγχεω		ok
+amos	3:15	43	11	1	{συνχεῶ}	3:15	1	συνχεῶ	Qᵃ	substitution		συγχεω		ok
+amos	3:15	43	11	1	{συνχεῶ}	3:15	1	συνχεῶ	Qᵐᵍ	substitution		και συντριψω		ok
+amos	3:15	44	1	1	ελεφαντινοι	3:15	16	ἐλεφάντινοι,	Qᵃ	addition	pr	οι		ok
+amos	3:15	44	1	2	{ἕτεροι οἶκοι}	3:15	19-20	ἕτεροι οἶκοι	A	transposition		οικοι ετεροι		ok
+amos	3:15	44	1	2	{ἕτεροι οἶκοι}	3:15	19-20	ἕτεροι οἶκοι	Q	transposition		οικοι ετεροι		ok
+amos	3:15	44	1	3	Κυριος	3:15	23	Κύριος.	B	omission	om	Κυριος		ok
+amos	4:1	44	2	1	{δαμάλεις}	4:1	5	δαμάλεις	A	substitution		δαμαλις		ok
+amos	4:1	44	2	2	πτωχους	4:1	16	πτωχοὺς	A	substitution		πενητας		ok
+amos	4:1	44	2	2	πτωχους	4:1	16	πτωχοὺς	Q	substitution		πενητας		ok
+amos	4:1	44	2	3	πενητας	4:1	19	πένητας,	A	substitution		πτωχους		ok
+amos	4:1	44	2	3	πενητας	4:1	19	πένητας,	Q	substitution		πτωχους		ok
+amos	4:2	44	3	1	διοτι	4:2	7	διότι	A	substitution		οτι		ok
+amos	4:2	44	3	2	{λήμψονται}	4:2	14	λήμψονται	Q	substitution		ληψονται		ok
+amos	4:2	44	3	3	{ὑποκαιομένους}	4:2	24	ὑποκαιομένους	B*	substitution		υποκεομενους		ok
+amos	4:2	44	3	3	{ὑποκαιομένους}	4:2	24	ὑποκαιομένους	Bᵃᵇ	agrees		υποκαιομ.		ok
+amos	4:2	44	3	4	υποκ. εμβαλουσιν	4:2	24-25	ὑποκαιομένους ἐμβαλοῦσιν	A	omission	om	υποκ. εμβαλουσιν		ok
+amos	4:2	44	3	4	υποκ. εμβαλουσιν	4:2	24-25	ὑποκαιομένους ἐμβαλοῦσιν	Q*	omission	om	υποκ. εμβαλουσιν		ok
+amos	4:2	44	3	4	υποκ. εμβαλουσιν	4:2	24-25	ὑποκαιομένους ἐμβαλοῦσιν	Qᵐᵍ	agrees			hab	ok
+amos	4:3	44	4	1	{ἀποριφήσεσθε}	4:3	7	ἀποριφήσεσθε	Bᵃ ⁽ᵛⁱᵈ⁾ ᵇ	substitution		απορριφησεσθε		ok
+amos	4:3	44	4	1	{ἀποριφήσεσθε}	4:3	7	ἀποριφήσεσθε	Qᵃ	substitution		απορριφησεσθε		ok
+amos	4:3	44	4	2	{Ῥομμάν}	4:3	12	Ῥομμάν,	A	substitution		Ρεμμαν		ok
+amos	4:3	44	4	2	{Ῥομμάν}	4:3	12	Ῥομμάν,	Q*	substitution		Ρεμμαν		ok
+amos	4:3	44	4	2	{Ῥομμάν}	4:3	12	Ῥομμάν,	Qᵐᵍ	substitution		Ερμωνα		ok
+amos	4:3	44	4	3	Κυριος	4:3	14	Κύριος.	A	addition	+	ο θ̅ς̅		ok
+amos	4:3	44	4	3	Κυριος	4:3	14	Κύριος.	Q	addition	+	ο θ̅ς̅		ok
+amos	4:4	44	5	1	{Εἰσήλθατε}	4:4	1	Εἰσήλθατε	Q* ᵛⁱᵈ	substitution		εισηλθετε		ok
+amos	4:4	44	5	2	ησεβησατε	4:4	5	ἠσεβήσατε,	A	substitution		ηνομησατε		ok
+amos	4:4	44	5	2	ησεβησατε	4:4	5	ἠσεβήσατε,	Q	substitution		ηνομησατε		ok
+amos	4:5	44	6	1	{ἀναγγείλατε}	4:5	8	ἀναγγείλατε	Q*	substitution		απαγγειλατε		ok
+amos	4:5	44	6	1	{ἀναγγείλατε}	4:5	8	ἀναγγείλατε	Qᵃ	agrees		αναγγ.		ok
+amos	4:5	44	6	2	οτι	4:5	9	ὅτι	Q	substitution		διοτι		ok
+amos	4:6	44	7	1	πασι (-σιν Q*) τοις τοποις	4:6	16-18	πᾶσι τοῖς τόποις	A	substitution		πασαις ταις πολεσιν		ok
+amos	4:6	44	7	1	πασι (-σιν Q*) τοις τοποις	4:6	16	πᾶσι	Q*	substitution		-σιν		ok
+amos	4:7	44	8	1	{τριῶν}	4:7	9	τριῶν	A*	substitution		τιων		ok
+amos	4:7	44	8	1	{τριῶν}	4:7	9	τριῶν	A¹	agrees		τριων		ok
+amos	4:7	44	8	2	τρυγητου	4:7	12	τρυγητοῦ,	Qᵐᵍ	substitution		θερισμου		ok
+amos	4:7	44	8	3	{ἐπὶ 1°}	4:7	15	ἐπὶ	B? ᵛⁱᵈ	agrees		επι	1° sup ras	ok
+amos	4:7	44	8	4	βρεξω 3°	4:7	32	βρέξω	A	addition	+	επ αυτην		ok
+amos	4:7	44	8	4	βρεξω 3°	4:7	32	βρέξω	Q	addition	+	επ αυτην		ok
+amos	4:8	44	9	1	δυο	4:8	3	δύο	A	addition	+	πολεις		ok
+amos	4:8	44	9	2	πολεις	4:8	6	πόλεις	B*	substitution		πολις		ok
+amos	4:8	44	9	2	πολεις	4:8	6	πόλεις	Bᵃᵇ ⁽ᵛⁱᵈ⁾	agrees		-λεις		ok
+amos	4:8	44	9	3	πολεις εις πολιν	4:8	6-8	πόλεις εἰς πόλιν	B? ᵛⁱᵈ	agrees		ς πο	sup ras	ok
+amos	4:8	44	9	3	πολεις εις πολιν	4:8	6-8	πόλεις εἰς πόλιν	Aᵃ·	agrees		πολεις εις	sup ras	ok
+amos	4:8	44	9	4	ουκ επεστραφητε	4:8	18-19	οὐκ ἐπεστράφητε	A	substitution		ουδ ως επεστρεψατε		ok
+amos	4:8	44	9	4	ουκ επεστραφητε	4:8	18-19	οὐκ ἐπεστράφητε	Q*	substitution		ουδ ως επεστρεψατε		ok
+amos	4:8	44	9	4	ουκ επεστραφητε	4:8	18-19	οὐκ ἐπεστράφητε	Qᵐᵍ	agrees		ουκ επεστραφ.		ok
+amos	4:9	44	10	1	υμας	4:9	2	ὑμᾶς	B?	agrees		υ	sup ras	ok
+amos	4:10	44	11	1	υμων 2°	4:10	25	ὑμῶν	A	substitution		μου		ok
+amos	4:10	44	11	1	υμων 2°	4:10	25	ὑμῶν	Q*	substitution		μου		ok
+amos	4:10	44	11	1	υμων 2°	4:10	25	ὑμῶν	Q¹ᵐᵍ	agrees		υμ.		ok
+amos	4:11	45	1	1	εξεσπασμενος	4:11	14	ἐξεσπασμένος	B?	agrees		ε	2° sup ras (ubi α prius ut vid)	ok
+amos	4:11	45	1	1	εξεσπασμενος	4:11	14	ἐξεσπασμένος	Q*	substitution		εξεσταλ|σμενον		ok
+amos	4:11	45	1	1	εξεσπασμενος	4:11	14	ἐξεσπασμένος	Qᵃ	agrees		-νος		ok
+amos	4:11	45	1	1	εξεσπασμενος	4:11	14	ἐξεσπασμένος	Qᵐᵍ	substitution		εξαπεσταλμενος		ok
+amos	4:12	45	2	1	{ὅτι οὕτως ποιήσω}	4:12	8-10	ὅτι οὕτως ποιήσω	Aᵃ	agrees		τι ουτως ποι	sup ras et in mg	ok
+amos	4:12	45	2	1	{ὅτι οὕτως ποιήσω}	4:12	8	ὅτι	A*ᵛⁱᵈ	omission	om	οτι		ok
+amos	4:13	45	3	1	διοτι	4:13	1	διότι	Bᵃᵇ ᵐᵍ	addition	+	ιδου εγω		ok
+amos	4:13	45	3	1	διοτι	4:13	1	διότι	A	addition	+	ιδου εγω		ok
+amos	4:13	45	3	1	διοτι	4:13	1	διότι	Q	addition	+	ιδου εγω		ok
+amos	4:13	45	3	2	απαγγελλων	4:13	8	ἀπαγγέλλων	Q*	substitution		αναγγελλων		ok
+amos	4:13	45	3	2	απαγγελλων	4:13	8	ἀπαγγέλλων	Qᵃ	agrees		απαγγ.		ok
+amos	4:13	45	3	3	ο ποιων	4:13	14-15	ὁ ποιῶν	A	omission	om	ο		ok
+amos	4:13	45	3	3	ο ποιων	4:13	14-15	ὁ ποιῶν	Q	omission	om	ο		ok
+amos	4:13	45	3	4	επιβαινων	4:13	19	ἐπιβαίνων	A	addition	pr	και		ok
+amos	4:13	45	3	4	επιβαινων	4:13	19	ἐπιβαίνων	Q	addition	pr	και		ok
+amos	4:13	45	3	5	υψη	4:13	22	ὕψη	Q*	substitution		υψηλα		ok
+amos	4:13	45	3	5	υψη	4:13	22	ὕψη	Qᵃ	agrees		υψη		ok
+amos	5:1	45	4	1	{Κυρίου τοῦτον}	5:1	4-5	Κυρίου τοῦτον	Aᵇ	agrees		κ̅υ̅ τουτο̄|	sup ras	ok
+amos	5:1	45	4	1	{Κυρίου τοῦτον}	5:1	4	Κυρίου	A*ᵛⁱᵈ	omission	om	κ̅υ̅		ok
+amos	5:1	45	4	2	Ισραηλ	5:1	13	Ἰσραὴλ	A	addition	pr	του		ok
+amos	5:1	45	4	2	Ισραηλ	5:1	13	Ἰσραὴλ	Q	addition	pr	του		ok
+amos	5:2	45	5	1	προσθησει	5:2	4	προσθήσει	A	substitution		προσθη		ok
+amos	5:2	45	5	1	προσθησει	5:2	4	προσθήσει	Q	substitution		προσθη		ok
+amos	5:2	45	5	1	προσθησει	5:2	4	προσθήσει	Qᵃ ᵛⁱᵈ	agrees		οσθ	sed sup ras	ok
+amos	5:2	45	5	2	αυτου	5:2	14	αὐτοῦ,	A	omission	om			ok
+amos	5:2	45	5	2	αυτου	5:2	14	αὐτοῦ,	Q	substitution		αυτης		ok
+amos	5:2	45	5	3	αναστησων	5:2	18	ἀναστήσων	Qᵐᵍ	substitution		οι ο′ ανιστων		ok
+amos	5:3	45	6	1	δια τουτο	5:3	1-2	διὰ τοῦτο	A	substitution		διοτι		ok
+amos	5:3	45	6	1	δια τουτο	5:3	1-2	διὰ τοῦτο	Q	substitution		διοτι		ok
+amos	5:3	45	6	2	Κυριος				Qᵃ	substitution		ο θ̅ς̅		ambiguous
+amos	5:3	45	6	3	εξ ης				B*	omission	om	εξ ης		ambiguous
+amos	5:3	45	6	3	εξ ης				Bᵃ?	agrees			hab	ambiguous
+amos	5:3	45	6	4	εξεπορευοντο bis	5:3	11	ἐξεπορεύοντο	A	substitution		επορευοντο		ok
+amos	5:3	45	6	4	εξεπορευοντο bis	5:3	18	ἐξεπορεύοντο	A	substitution		επορευοντο		ok
+amos	5:3	45	6	5	ρ′ bis	5:3	14	ρʹ,	A	substitution		εκατον		ok
+amos	5:3	45	6	5	ρ′ bis	5:3	19	ρʹ,	A	substitution		εκατον		ok
+amos	5:3	45	6	5	ρ′ bis	5:3	14	ρʹ,	Q	substitution		εκατον		ok
+amos	5:3	45	6	5	ρ′ bis	5:3	19	ρʹ,	Q	substitution		εκατον		ok
+amos	5:4	45	7	1	Ισραηλ	5:4	8	Ἰσραήλ	B*	substitution		Ισαηλ		ok
+amos	5:4	45	7	1	Ισραηλ	5:4	8	Ἰσραήλ	Bᵃᵇ	agrees		Ισρ.		ok
+amos	5:5	45	8	1	Βαιθηλ 1°	5:5	4	Βαιθὴλ	Q*	substitution		Βεθηλ		ok
+amos	5:5	45	8	1	Βαιθηλ 1°	5:5	4	Βαιθὴλ	Qᵃ	agrees		Βαιθ.		ok
+amos	5:5	45	8	2	διαβαινετε	5:5	17	διαβαίνετε,	A	substitution		αναβαινετε		ok
+amos	5:5	45	8	2	διαβαινετε	5:5	17	διαβαίνετε,	Qᵃ	substitution		αναβαινετε		ok
+amos	5:5	45	8	2	διαβαινετε	5:5	17	διαβαίνετε,	Q*	substitution		-ται		ok
+amos	5:5	45	8	3	Βαιθηλ 2°	5:5	23	Βαιθὴλ	Q* ᵛⁱᵈ	substitution		Βαθηλ		ok
+amos	5:5	45	8	3	Βαιθηλ 2°	5:5	23	Βαιθὴλ	Qᵃ	agrees		Βαιθ.		ok
+amos	5:6	45	9	1	ζητε	5:6	5	ζῆτε,	Bᵃᵇ	substitution		ζησατε		ok
+amos	5:6	45	9	1	ζητε	5:6	5	ζῆτε,	Q*	substitution		ζησατε		ok
+amos	5:6	45	9	1	ζητε	5:6	5	ζῆτε,	A	substitution		ζησετε		ok
+amos	5:6	45	9	1	ζητε	5:6	5	ζῆτε,	Qᵃ	substitution		ζησετε		ok
+amos	5:6	45	9	2	{ἀναλάμψῃ}	5:6	8	ἀναλάμψῃ	B	substitution		αναλημψη		ok
+amos	5:6	45	9	3	καταφαγη	5:6	15	καταφάγῃ	A	substitution		καταφαγεται		ok
+amos	5:6	45	9	3	καταφαγη	5:6	15	καταφάγῃ	Q	substitution		καταφαγεται		ok
+amos	5:7	45	10	1	ο ποιων	5:7	1-2	ὁ ποιῶν	A	addition	pr	κ̅ς̅ ο θ̅ς̅		ok
+amos	5:7	45	10	1	ο ποιων	5:7	1-2	ὁ ποιῶν	Q	addition	pr	κ̅ς̅		ok
+amos	5:8	45	11	1	ο ποιων	5:8	1-2	ὁ ποιῶν	A	omission	om	ο		ok
+amos	5:8	45	11	1	ο ποιων	5:8	1-2	ὁ ποιῶν	Q*	omission	om	ο		ok
+amos	5:8	45	11	1	ο ποιων	5:8	1-2	ὁ ποιῶν	Qᵃ	agrees			hab	ok
+amos	5:8	45	11	2	σκιαν	5:8	11	σκιάν,	Qᵐᵍ	addition	+	θανατου		ok
+amos	5:8	45	11	3	{συσκοτάζων}	5:8	16	συσκοτάζων·	Qᵐᵍ	substitution		συσκοταζη		ok
+amos	5:8	45	11	4	{πρόσωπον}	5:8	27	πρόσωπον	A	substitution		προσωπου		ok
+amos	5:8	45	11	4	{πρόσωπον}	5:8	27	πρόσωπον	Q*	substitution		προσωπου		ok
+amos	5:8	45	11	4	{πρόσωπον}	5:8	27	πρόσωπον	Qᵃ	agrees		-πον		ok
+amos	5:8	45	11	5	Κυριος	5:8	30	Κύριος	A	addition	+	ο θ̅ς̅ ο παντοκρατωρ		ok
+amos	5:8	45	11	5	Κυριος	5:8	30	Κύριος	Q	addition	+	ο θ̅ς̅ ο παντοκρατωρ		ok
+amos	5:9	45	12	1	ο διαιρων	5:9	1-2	ὁ διαιρῶν	A	omission	om	ο		ok
+amos	5:9	45	12	1	ο διαιρων	5:9	1-2	ὁ διαιρῶν	Q	substitution		ο διοριζων		ok
+amos	5:9	45	12	2	επ	5:9	4	ἐπ᾽	A	substitution		επι		ok
+amos	5:11	46	1	1	πτωχους	5:11	6	πτωχούς,	A	substitution		εις κεφαλας πτωχων		ok
+amos	5:11	46	1	1	πτωχους	5:11	6	πτωχούς,	Q*	substitution		εις κεφαλας πτωχων		ok
+amos	5:11	46	1	1	πτωχους	5:11	6	πτωχούς,	Qᵐᵍ	agrees		πτωχους		ok
+amos	5:11	46	1	2	ξεστους	5:11	14	ξεστοὺς	A	substitution		ξυστους		ok
+amos	5:11	46	1	2	ξεστους	5:11	14	ξεστοὺς	Q*	substitution		ξυστους		ok
+amos	5:11	46	1	2	ξεστους	5:11	14	ξεστοὺς	Qᵃ	agrees		ξεστ.		ok
+amos	5:11	46	1	3	ωκοδομησατε	5:11	15	ᾠκοδομήσατε	B	agrees				ok
+amos	5:11	46	1	3	ωκοδομησατε	5:11	15	ᾠκοδομήσατε	Qᵃ	agrees				ok
+amos	5:11	46	1	3	ωκοδομησατε	5:11	15	ᾠκοδομήσατε	A	substitution		οικοδομησετε		ok
+amos	5:11	46	1	3	ωκοδομησατε	5:11	15	ᾠκοδομήσατε	Q*	substitution		οικοδομηθησεται		ok
+amos	5:11	46	1	4	κατοικησητε	5:11	19	κατοικήσητε	Q*	substitution		κατοικησεται		ok
+amos	5:11	46	1	4	κατοικησητε	5:11	19	κατοικήσητε	Qᵃ	substitution		-κησετε		ok
+amos	5:11	46	1	5	αμπελωνας	5:11	22	ἀμπελῶνας	A	addition	pr	και		ok
+amos	5:11	46	1	5	αμπελωνας	5:11	22	ἀμπελῶνας	Q	addition	pr	και		ok
+amos	5:11	46	1	6	εφυτευσατε	5:11	24	ἐφυτεύσατε	A	substitution		φυτευσετε		ok
+amos	5:11	46	1	6	εφυτευσατε	5:11	24	ἐφυτεύσατε	Q*	substitution		φυτευσετε	(-ται)	ok
+amos	5:11	46	1	6	εφυτευσατε	5:11	24	ἐφυτεύσατε	Qᵃ	substitution		φυτευσατε		ok
+amos	5:11	46	1	7	τον οινον	5:11	29-30	τὸν οἶνον	Q*	omission	om	τον		ok
+amos	5:11	46	1	7	τον οινον	5:11	29-30	τὸν οἶνον	Qᵃ	agrees			hab	ok
+amos	5:11	46	1	8	εξ	5:11	31	ἐξ	A	omission	om	εξ		ok
+amos	5:12	46	2	1	καταπατουσαι	5:12	11	καταπατοῦσαι	B	agrees				ok
+amos	5:12	46	2	1	καταπατουσαι	5:12	11	καταπατοῦσαι	A	substitution		καταπατουντες		ok
+amos	5:12	46	2	1	καταπατουσαι	5:12	11	καταπατοῦσαι	Q*	substitution		καταπατουντες		ok
+amos	5:12	46	2	1	καταπατουσαι	5:12	11	καταπατοῦσαι	Qᵐᵍ	substitution		οι ο′ -τουσαι		ok
+amos	5:12	46	2	2	ανταλλαγματα	5:12	14	ἀνταλλάγματα	A	substitution		αλλαγμ.		ok
+amos	5:12	46	2	2	ανταλλαγματα	5:12	14	ἀνταλλάγματα	Q	substitution		αλλαγμ.		ok
+amos	5:12	46	2	3	{πένητας}	5:12	16	πένητας	Q*	substitution		πενητα		ok
+amos	5:12	46	2	3	{πένητας}	5:12	16	πένητας	Qᵃ	agrees		-τας		ok
+amos	5:12	46	2	4	εκκλινοντες	5:12	19	ἐκκλίνοντες.	Aᵃ?	agrees		τες	sup ras	ok
+amos	5:13	46	3	1	{ἐκείνῳ}	5:13	8	ἐκείνῳ	Qᵐᵍ	substitution		εκεινη		ok
+amos	5:13	46	3	2	{σιωπήσεται}	5:13	9	σιωπήσεται,	B*	substitution		σιωπησητε		ok
+amos	5:13	46	3	2	{σιωπήσεται}	5:13	9	σιωπήσεται,	Bᵃᵇ	agrees		σιωπησεται		ok
+amos	5:13	46	3	2	{σιωπήσεται}	5:13	9	σιωπήσεται,	Aᵇ	agrees		σιωπησεται		ok
+amos	5:13	46	3	2	{σιωπήσεται}	5:13	9	σιωπήσεται,	Q	agrees			[σεται sup ras 7 forte litt]	ok
+amos	5:13	46	3	2	{σιωπήσεται}	5:13	9	σιωπήσεται,	A*ᵛⁱᵈ	substitution		σιωπηθησεται		ok
+amos	5:13	46	3	3	{πονηρῶν}	5:13	12	πονηρῶν	A	substitution		πονηρος		ok
+amos	5:13	46	3	3	{πονηρῶν}	5:13	12	πονηρῶν	Q	substitution		πονηρος		ok
+amos	5:14	46	4	1	πονηρον	5:14	6	πονηρόν,	A	addition	pr	το		ok
+amos	5:14	46	4	1	πονηρον	5:14	6	πονηρόν,	Q	addition	pr	το		ok
+amos	5:15	46	5	1	τα πονηρα	5:15	2-3	τὰ πονηρὰ	A	substitution		το πονηρον		ok
+amos	5:15	46	5	2	τα καλα	5:15	6-7	τὰ καλά,	A	substitution		το καλον		ok
+amos	5:15	46	5	3	{ἐλεήσῃ}	5:15	14	ἐλεήσῃ	A	substitution		ελεησει		ok
+amos	5:16	46	6	1	ταις πλατειαις (-τιαις A)	5:16	12-13	ταῖς πλατείαις	A	omission	om	ταις		ok
+amos	5:16	46	6	1	ταις πλατειαις (-τιαις A)	5:16	12-13	ταῖς πλατείαις	Q	omission	om	ταις		ok
+amos	5:16	46	6	1	ταις πλατειαις (-τιαις A)	5:16	13	πλατείαις	A	substitution		-τιαις		ok
+amos	5:16	46	6	2	κοπετος	5:16	14	κοπετός,	A?	remark			ras 1 lit post τ	ok
+amos	5:16	46	6	3	ταις οδοις	5:16	18-19	ταῖς ὁδοῖς	A	omission	om	ταις		ok
+amos	5:16	46	6	3	ταις οδοις	5:16	18-19	ταῖς ὁδοῖς	Q	omission	om	ταις		ok
+amos	5:16	46	6	4	ειδοτας	5:16	31	εἰδότας	A	substitution		ιδοντας		ok
+amos	5:17	46	7	1	ελευσομαι	5:17	7	ἐλεύσομαι	A	substitution		επελευσομαι		ok
+amos	5:17	46	7	1	ελευσομαι	5:17	7	ἐλεύσομαι	Q	substitution		διελευσομαι		ok
+amos	5:18	46	8	1	{οὐαὶ οἱ ἐπιθυμοῦντες}	5:18	1-3	οὐαὶ οἱ ἐπιθυμοῦντες	Aᵃ	agrees		ουαι| οι επιθυμ	in mg et sup ras	ok
+amos	5:19	46	9	1	εαν	5:19	3	ἐὰν	A	substitution		οταν		ok
+amos	5:19	46	9	2	φυγη	5:19	4	φύγῃ	A	substitution		εκφυγη		ok
+amos	5:19	46	9	3	εμπεση αυτω η αρκος και εισπηδηση (εισπηδησει A)	5:19	11-16	ἐμπέσῃ αὐτῷ ἡ ἄρκος, καὶ εἰσπηδήσῃ	A* ᵛⁱᵈ	substitution		εμπεσει		ok
+amos	5:19	46	9	3	εμπεση αυτω η αρκος και εισπηδηση (εισπηδησει A)	5:19	11-16	ἐμπέσῃ αὐτῷ ἡ ἄρκος, καὶ εἰσπηδήσῃ	Aᵃ?	agrees		εμπεση αυτω η αρκος ϗ εισ|πηδη	in mg et sup ras	ok
+amos	5:19	46	9	3	εμπεση αυτω η αρκος και εισπηδηση (εισπηδησει A)	5:19	16	εἰσπηδήσῃ	A	substitution		εισπηδησει		ok
+amos	5:19	46	9	4	απερεισηται	5:19	22	ἀπερείσηται	A	substitution		απεριση		ok
+amos	5:19	46	9	4	απερεισηται	5:19	22	ἀπερείσηται	Q*	substitution		απερισηται		ok
+amos	5:19	46	9	4	απερεισηται	5:19	22	ἀπερείσηται	Qᵃ	agrees		απερεισ.		ok
+amos	5:19	46	9	5	επι	5:19	26	ἐπὶ	A	substitution		προς		ok
+amos	5:19	46	9	5	επι	5:19	26	ἐπὶ	Q	substitution		εις		ok
+amos	5:20	46	10	1	φεγγος	5:20	14	φέγγος	A* ᵛⁱᵈ	substitution		φθεγγος		ok
+amos	5:20	46	10	2	αυτη	5:20	15	αὕτη;	Q	substitution		αυτης		ok
+amos	5:21	46	11	1	θυσιας	5:21	9	θυσίας	Q	omission	om	θυσιας		ok
+amos	5:22	46	12	1	εαν	5:22	2	ἐὰν	A	addition	pr	και		ok
+amos	5:22	46	12	1	εαν	5:22	2	ἐὰν	Q	addition	pr	και		ok
+amos	5:22	46	12	2	ολοκαυτωματα	5:22	5	ὁλοκαυτώματα	A	addition	pr	τα		ok
+amos	5:22	46	12	3	ου προσδεξομαι ... υμων	5:22	9-14	οὐ προσδέξομαι, καὶ σωτηρίους ἐπιφανείας ὑμῶν	Q*	omission	om	ου προσδεξομαι ... υμων		ok
+amos	5:22	46	12	3	ου προσδεξομαι ... υμων	5:22	9-14	οὐ προσδέξομαι, καὶ σωτηρίους ἐπιφανείας ὑμῶν	Qᵐᵍ	agrees			hab	ok
+amos	5:22	46	12	4	προσδεξομαι	5:22	10	προσδέξομαι,	A	addition	+	αυτα		ok
+amos	5:22	46	12	4	προσδεξομαι	5:22	10	προσδέξομαι,	Qᵐᵍ	addition	+	αυτα		ok
+amos	5:22	46	12	5	{σωτηρίους}	5:22	12	σωτηρίους	A	substitution		σωτηριου		ok
+amos	5:25	47	1	1	{προσηνέγκατέ}	5:25	5	προσηνέγκατέ	Qᵃ	substitution		προσηνεγκετε		ok
+amos	5:25	47	1	2	μ′ ετη οικος Ισραηλ	5:25	10-13	μʹ ἔτη, οἶκος Ἰσραήλ;	A	substitution		οικος Ι̅σ̅λ̅ τεσσερακοντα ετη λεγει κ̅ς̅		ok
+amos	5:25	47	1	2	μ′ ετη οικος Ισραηλ	5:25	10-13	μʹ ἔτη, οἶκος Ἰσραήλ;	Q	substitution		τεσσερακοντα ετη οικ. Ι̅σ̅λ̅ λεγει κ̅ς̅		ok
+amos	5:26	47	2	1	{Ῥαιφάν}	5:26	13	Ῥαιφάν,	Q	substitution		Ρεφαν		ok
+amos	5:26	47	2	2	αυτων	5:26	16	αὐτῶν	A	omission	om	αυτων		ok
+amos	5:26	47	2	2	αυτων	5:26	16	αὐτῶν	Q*	omission	om	αυτων		ok
+amos	5:26	47	2	2	αυτων	5:26	16	αὐτῶν	Qᵐᵍ	agrees			hab	ok
+amos	6:1	47	3	1	{ἐξουθενοῦσιν}	6:1	3	ἐξουθενοῦσιν	Qᵃ	substitution		εξουθενουσι		ok
+amos	6:1	47	3	2	{Σειὼν}	6:1	4	Σειὼν	Bᵇ	substitution		Σιων		ok
+amos	6:1	47	3	2	{Σειὼν}	6:1	4	Σειὼν	A	substitution		Σιων		ok
+amos	6:1	47	3	2	{Σειὼν}	6:1	4	Σειὼν	Qᵃ	substitution		Σιων		ok
+amos	6:1	47	3	3	αυτοι	6:1	17	αὐτοί.	Qᵃ	substitution		εαυτοις		ok
+amos	6:2	47	4	1	{ἴδετε}	6:2	4	ἴδετε,	Q	substitution		ειδετε		ok
+amos	6:2	47	4	2	και διελθατε εκειθεν	6:2	5-7	καὶ διέλθατε ἐκεῖθεν	Q	omission	om	και διελθατε εκειθεν		ok
+amos	6:2	47	4	3	Εμαθ	6:2	9	Ἑμὰθ	A	substitution		Αιμαθ		ok
+amos	6:2	47	4	3	Εμαθ	6:2	9	Ἑμὰθ	Q	substitution		Μαθ		ok
+amos	6:2	47	4	4	Ραββα	6:2	10	Ῥαββά,	Q	addition	+	και διελθατε εκειθεν	(-θετε Qᵃ)	ok
+amos	6:2	47	4	5	εκειθεν 2°	6:2	13	ἐκεῖθεν	Q	omission	om	εκειθεν	2°	ok
+amos	6:2	47	4	6	{βασιλειῶν}	6:2	22	βασιλειῶν	A	substitution		βασιλεων		ok
+amos	6:2	47	4	7	πλεονα	6:2	25	πλέονα	A	substitution		πλιονα		ok
+amos	6:3	47	5	1	ερχομενοι	6:3	2	ἐρχόμενοι	B	agrees				ok
+amos	6:3	47	5	1	ερχομενοι	6:3	2	ἐρχόμενοι	Qᵃ	agrees				ok
+amos	6:3	47	5	1	ερχομενοι	6:3	2	ἐρχόμενοι	A	substitution		ευχομενοι		ok
+amos	6:3	47	5	1	ερχομενοι	6:3	2	ἐρχόμενοι	Q*	substitution		ευχομενοι		ok
+amos	6:4	47	6	1	και 2°	6:4	12	καὶ	Q*	substitution		αι		ok
+amos	6:4	47	6	1	και 2°	6:4	12	καὶ	Qᵃ	agrees		και		ok
+amos	6:4	47	6	2	μεσου	6:4	20	μέσου	A	omission	om	μεσου		ok
+amos	6:5	47	7	1	εστηκοτα	6:5	9	ἑστηκότα	A	substitution		εστωτα		ok
+amos	6:5	47	7	1	εστηκοτα	6:5	9	ἑστηκότα	Q	substitution		εστωτα		ok
+amos	6:7	47	8	1	απ	6:7	6	ἀπ᾽	Q*	substitution		εξ		ok
+amos	6:7	47	8	1	απ	6:7	6	ἀπ᾽	Qᵐᵍ	substitution		επ		ok
+amos	6:7	47	8	2	χρεμετισμος	6:7	11	χρεμετισμὸς	Bᵃᵇ	agrees		χ	sup ras	ok
+amos	6:7	47	8	3	εξ	6:7	13	ἐξ	Q	omission	om	εξ		ok
+amos	6:8	47	9	1	διοτι	6:8	6	διότι	A	substitution		οτι		ok
+amos	6:8	47	9	2	αυτου	6:8	16	αὐτοῦ	A	substitution		αυτων		ok
+amos	6:8	47	9	3	συν πασιν	6:8	21-22	σὺν πᾶσιν	B	substitution		συμπασιν	(?συμ π.)	ok
+amos	6:9	47	10	1	δεκα	6:9	5	δέκα	A	addition	+	ανδρες		ok
+amos	6:9	47	10	1	δεκα	6:9	5	δέκα	Q	addition	+	ανδρες		ok
+amos	6:9	47	10	2	και 2°	6:9	9	καὶ	A	omission	om	και	2°	ok
+amos	6:10	47	11	1	οικειοι	6:10	4	οἰκεῖοι	Q*	substitution		οικοι		ok
+amos	6:10	47	11	1	οικειοι	6:10	4	οἰκεῖοι	Qᵃ	agrees		-κειοι		ok
+amos	6:10	47	11	2	οι 2°	6:10	5	οἱ	A	omission	om	οι	2°	ok
+amos	6:10	47	11	2	οι 2°	6:10	5	οἱ	Q	omission	om	οι	2°	ok
+amos	6:10	47	11	3	παραβιωνται	6:10	8	παραβιῶνται	A	substitution		οι παραβιωται		ok
+amos	6:10	47	11	4	{προεστηκόσι}	6:10	20	προεστηκόσι	A	substitution		προεστηκοσιν		ok
+amos	6:10	47	11	4	{προεστηκόσι}	6:10	20	προεστηκόσι	Q*	substitution		προεστηκοσιν		ok
+amos	6:10	47	11	5	μη	6:10	37	μὴ	Q*	omission	om	μη		ok
+amos	6:10	47	11	5	μη	6:10	37	μὴ	Qᵃ	agrees			hab	ok
+amos	6:11	48	1	1	{ῥάγμασιν}	6:11	17	ῥάγμασιν.	A	substitution		ρηγμασιν		ok
+amos	6:11	48	1	1	{ῥάγμασιν}	6:11	17	ῥάγμασιν.	Qᵃ	substitution		ρηγμασιν		ok
+amos	6:12	48	2	1	οτι	6:12	10	ὅτι	A	addition	+	υμεις		ok
+amos	6:12	48	2	1	οτι	6:12	10	ὅτι	Q	addition	+	υμεις		ok
+amos	6:14	48	3	1	ιδου εγω	6:14	2-3	ἰδοὺ ἐγὼ	B*	omission	om	ιδου εγω		ok
+amos	6:14	48	3	2	Ισραηλ	6:14	8	Ἰσραήλ,	A	addition	pr	του		ok
+amos	6:14	48	3	2	Ισραηλ	6:14	8	Ἰσραήλ,	Q	addition	pr	του		ok
+amos	6:14	48	3	3	λεγει Κυριος των δυν.	6:14	10-13	λέγει Κύριος τῶν δυνάμεων,	A	omission	om	λεγει Κυριος των δυν.		ok
+amos	6:14	48	3	3	λεγει Κυριος των δυν.	6:14	10-13	λέγει Κύριος τῶν δυνάμεων,	Q	omission	om	λεγει Κυριος των δυν.		ok
+amos	6:14	48	3	4	εισελθειν	6:14	19	εἰσελθεῖν	A	omission	om	εισελθειν		ok
+amos	6:14	48	3	5	ως	6:14	23	ὡς	A	substitution		εως		ok
+amos	6:14	48	3	5	ως	6:14	23	ὡς	Q	substitution		εως		ok
+amos	7:1	48	4	1	Κυριος ο θεος	7:1	4-6	Κύριος ὁ θεός,	A	omission	om	ο θεος		ok
+amos	7:1	48	4	1	Κυριος ο θεος	7:1	4-6	Κύριος ὁ θεός,	Q	omission	om	ο θεος		ok
+amos	7:1	48	4	1	Κυριος ο θεος	7:1	4-6	Κύριος ὁ θεός,	Qᵃ	addition	pr	κ̅ς̅		ok
+amos	7:2	48	5	1	{συντελέσῃ}	7:2	4	συντελέσῃ	B*	substitution		συντεληση		ok
+amos	7:2	48	5	1	{συντελέσῃ}	7:2	4	συντελέσῃ	Bᵃ?ᵇ	agrees		-λεση		ok
+amos	7:4	48	6	1	Κυριος 1°	7:4	4	Κύριος,	A	addition	+	ο θ̅ς̅		ok
+amos	7:4	48	6	1	Κυριος 1°	7:4	4	Κύριος,	Qᵃ	addition	pr	κ̅ς̅		ok
+amos	7:4	48	6	2	Κυριος 2°	7:4	12	Κύριος,	Qᵐᵍ	addition	+	ο θ̅ς̅		ok
+amos	7:4	48	6	3	{κατέφαγε}	7:4	14	κατέφαγε	A	substitution		κατεφαγεν		ok
+amos	7:4	48	6	3	{κατέφαγε}	7:4	14	κατέφαγε	Q	substitution		κατεφαγεν		ok
+amos	7:4	48	6	4	Κυριου	7:4	23	Κυρίου.	A	omission	om	Κυριου		ok
+amos	7:4	48	6	4	Κυριου	7:4	23	Κυρίου.	Q	omission	om	Κυριου		ok
+amos	7:5	48	7	1	Κυριε	7:5	3	Κύριε,	A	addition	+	κ̅ε̅		ok
+amos	7:5	48	7	1	Κυριε	7:5	3	Κύριε,	Q	addition	+	κ̅ε̅		ok
+amos	7:6	48	8	1	Κυριος	7:6	11	Κύριος.	Q	addition	+	κ̅ς̅		ok
+amos	7:7	48	9	1	ιδου	7:7	6	ἰδοὺ	A	addition	+	ανηρ		ok
+amos	7:7	48	9	1	ιδου	7:7	6	ἰδοὺ	Q¹ᵐᵍ	addition	+	ανηρ		ok
+amos	7:8	48	10	1	ειπα	7:8	11	εἶπα	Qᵃ	substitution		ειπον		ok
+amos	7:8	48	10	2	εν μεσω	7:8	22-23	ἐν μέσῳ	A	substitution		εις μεσον		ok
+amos	7:8	48	10	2	εν μεσω	7:8	22-23	ἐν μέσῳ	Q*	substitution		εις μεσον		ok
+amos	7:8	48	10	2	εν μεσω	7:8	22-23	ἐν μέσῳ	Qᵃ	agrees		εν μεσω		ok
+amos	7:8	48	10	3	λαου	7:8	24	λαοῦ	Q	addition	pr	του		ok
+amos	7:8	48	10	4	προσθω	7:8	29	προσθῶ	A	substitution		προσθησω		ok
+amos	7:8	48	10	4	προσθω	7:8	29	προσθῶ	Q*	substitution		προσθησω		ok
+amos	7:8	48	10	4	προσθω	7:8	29	προσθῶ	Qᵃ	agrees		-θω		ok
+amos	7:9	48	11	1	ερημωθησονται	7:9	11	ἐρημωθήσονται,	A	substitution		εξερημωθησονται		ok
+amos	7:10	48	12	1	δυνηται	7:10	23	δύνηται	A	substitution		γενηται		ok
+amos	7:10	48	12	2	παντας	7:10	27	πάντας	A	substitution		απαντας		ok
+amos	7:10	48	12	2	παντας	7:10	27	πάντας	Q*	substitution		απαντας		ok
+amos	7:12	49	1	1	συ	7:12	10	σὺ	A	omission	om	συ		ok
+amos	7:12	49	1	1	συ	7:12	10	σὺ	Q	omission	om	συ		ok
+amos	7:13	49	2	1	δε	7:13	2	δὲ	A	omission	om	δε		ok
+amos	7:13	49	2	2	{Βαιθὴλ}	7:13	3	Βαιθὴλ	Q	substitution		Βεθηλ		ok
+amos	7:13	49	2	3	ουκετι	7:13	4	οὐκέτι	A	addition	+	μη		ok
+amos	7:13	49	2	3	ουκετι	7:13	4	οὐκέτι	Q*	addition	+	μη		ok
+amos	7:13	49	2	3	ουκετι	7:13	4	οὐκέτι	Qᵃ	omission	om	μη		ok
+amos	7:13	49	2	4	{προσθήσεις}	7:13	5	προσθήσεις	A	substitution		προσθης		ok
+amos	7:13	49	2	4	{προσθήσεις}	7:13	5	προσθήσεις	Q* ᵛⁱᵈ	substitution		προσθης		ok
+amos	7:13	49	2	4	{προσθήσεις}	7:13	5	προσθήσεις	Q¹⁽ᵐᵍ⁾	agrees		προσθησεις		ok
+amos	7:14	49	3	1	και 3°	7:14	19	καὶ	A	omission	om	και	3°	ok
+amos	7:14	49	3	1	και 3°	7:14	19	καὶ	Q	omission	om	και	3°	ok
+amos	7:15	49	4	1	{προβάτων}	7:15	7	προβάτων,	B	substitution		προφητων		ok
+amos	7:15	49	4	1	{προβάτων}	7:15	7	προβάτων,	A	agrees		προβατων		ok
+amos	7:15	49	4	1	{προβάτων}	7:15	7	προβάτων,	Q	agrees		προβατων		ok
+amos	7:15	49	4	2	Ισραηλ	7:15	19	Ἰσραήλ.	A	addition	pr	τον		ok
+amos	7:16-17	49	5	1	{ὀχλαγωγήσεις ... τάδε}	7:16	16-7:17#3	ὀχλαγωγήσεις ἐπὶ τὸν οἶκον Ἰακώβ· διὰ τοῦτο τάδε	B¹?	substitution		γησεις επι τον οικ. Ι. δια τουτο τα	sup ras ut vid	ok
+amos	7:16-17	49	5	1	{ὀχλαγωγήσεις ... τάδε}	7:16	16-7:17#3	ὀχλαγωγήσεις ἐπὶ τὸν οἶκον Ἰακώβ· διὰ τοῦτο τάδε	Bᵃ?	substitution		γησεις επι τον οικ. Ι. δια τουτο τα	sup ras ut vid	ok
+amos	7:16-17	49	5	2	{ὀχλαγωγήσεις}	7:16	16	ὀχλαγωγήσεις	A	substitution		οχλαγωγησης		ok
+amos	7:16-17	49	5	2	{ὀχλαγωγήσεις}	7:16	16	ὀχλαγωγήσεις	Q	substitution		οχλαγωγησης		ok
+amos	7:17	49	6	1	εν τη πολει ... η γη σου	7:17	9-27	ἐν τῇ πόλει πορνεύσει, καὶ οἱ υἱοί σου καὶ αἱ θυγατέρες σου ἐν ῥομφαίᾳ πεσοῦνται, καὶ ἡ γῆ σου	Q*	omission	om	εν τη πολει ... η γη σου		ok
+amos	7:17	49	6	1	εν τη πολει ... η γη σου	7:17	9-27	ἐν τῇ πόλει πορνεύσει, καὶ οἱ υἱοί σου καὶ αἱ θυγατέρες σου ἐν ῥομφαίᾳ πεσοῦνται, καὶ ἡ γῆ σου	Qᵐᵍ	agrees			hab	ok
+amos	7:17	49	6	2	συ	7:17	32	σὺ	Q*	omission	om	συ		ok
+amos	7:17	49	6	2	συ	7:17	32	σὺ	Qᵃ	agrees			hab	ok
+amos	7:17	49	6	3	κυριος Κυριος	8:1	4-5	κύριος Κύριος,	A	substitution		κ̅ς̅		ok
+amos	7:17	49	6	3	κυριος Κυριος	8:1	4-5	κύριος Κύριος,	Q	substitution		κ̅ς̅		ok
+amos	8:1	49	7	1	βλεπεις	8:1	14	βλέπεις,	A	substitution		ορας		ok
+amos	8:2	49	8	1	ου προσθησω ετι	8:2	14-16	οὐ προσθήσω ἔτι	A	substitution		ουκετι μη προσθω		ok
+amos	8:2	49	8	1	ου προσθησω ετι	8:2	14-16	οὐ προσθήσω ἔτι	Q*	substitution		ουκετι μη προσθω		ok
+amos	8:2	49	8	1	ου προσθησω ετι	8:2	14-16	οὐ προσθήσω ἔτι	Qᵃ	omission	om	μη		ok
+amos	8:3	49	9	1	τα φατνωματα (φατμ. B*)	8:3	3-4	τὰ φατνώματα	Q	omission	om	τα		ok
+amos	8:3	49	9	1	τα φατνωματα (φατμ. B*)	8:3	4	φατνώματα	B*	substitution		φατμ.		ok
+amos	8:3	49	9	2	εκεινη τη ημερα	8:3	8-10	ἐκείνῃ τῇ ἡμέρᾳ,	A	transposition		τη ημ. εκεινη		ok
+amos	8:3	49	9	2	εκεινη τη ημερα	8:3	8-10	ἐκείνῃ τῇ ἡμέρᾳ,	Q	transposition		τη ημ. εκεινη		ok
+amos	8:3	49	9	3	κυριος Κυριος	8:3	12-13	κύριος Κύριος·	Q*	substitution		κ̅ς̅		ok
+amos	8:3	49	9	3	κυριος Κυριος	8:3	12-13	κύριος Κύριος·	Qᵃ	agrees		κς κ̅ς̅		ok
+amos	8:3	49	9	4	{ἐπιρρίψω}	8:3	20	ἐπιρρίψω	A	substitution		επιριψω		ok
+amos	8:3	49	9	4	{ἐπιρρίψω}	8:3	20	ἐπιρρίψω	Q*	substitution		επιριψω		ok
+amos	8:4	49	10	1	και	8:4	10	καὶ	A	omission	om	και		ok
+amos	8:4	49	10	2	καταδυναστευοντες	8:4	11	καταδυναστεύοντες	Bᵃᵇ	agrees		ντ	sup ras	ok
+amos	8:5	49	11	1	λεγοντες	8:5	1	λέγοντες	A	addition	pr	οι		ok
+amos	8:5	49	11	1	λεγοντες	8:5	1	λέγοντες	Q	addition	pr	οι		ok
+amos	8:5	49	11	2	{ἐμπολήσομεν}	8:5	7	ἐμπολήσομεν,	A	substitution		ενπολησομεν		ok
+amos	8:5	49	11	2	{ἐμπολήσομεν}	8:5	7	ἐμπολήσομεν,	Q*	substitution		εμπλησομεν		ok
+amos	8:5	49	11	2	{ἐμπολήσομεν}	8:5	7	ἐμπολήσομεν,	Qᵃ	agrees		εμπολ.		ok
+amos	8:5	49	11	3	{θησαυρὸν}	8:5	13	θησαυρὸν	A	substitution		θησαυρους		ok
+amos	8:5	49	11	3	{θησαυρὸν}	8:5	13	θησαυρὸν	Q*	substitution		θησαυρους		ok
+amos	8:5	49	11	3	{θησαυρὸν}	8:5	13	θησαυρὸν	Qᵐᵍ	agrees		-ρον		ok
+amos	8:5	49	11	4	του μεγαλυναι	8:5	19-20	τοῦ μεγαλῦναι	B?	remark		με	in ras aliq	ok
+amos	8:5	49	11	4	του μεγαλυναι	8:5	19-20	τοῦ μεγαλῦναι	A	omission	om	του		ok
+amos	8:5	49	11	5	σταθμιον	8:5	21	στάθμιον	A	substitution		σταθμια		ok
+amos	8:5	49	11	5	σταθμιον	8:5	21	στάθμιον	Q* ᵛⁱᵈ	substitution		σταθμεια		ok
+amos	8:5	49	11	5	σταθμιον	8:5	21	στάθμιον	Qᵃ	agrees		-θμιον		ok
+amos	8:6	49	12	1	και 1°	8:6	5	καὶ	A	omission	om	και	1°	ok
+amos	8:6	49	12	1	και 1°	8:6	5	καὶ	Q	omission	om	και	1°	ok
+amos	8:6	49	12	2	ταπεινον	8:6	8	ταπεινὸν	Qᵐᵍ	substitution		πενητα		ok
+amos	8:6	49	12	3	αντι	8:6	9	ἀντὶ	Qᵃ	substitution		ανθ		ok
+amos	8:6	49	12	4	παντος γεν.	8:6	13-14	παντὸς γενήματος	Qᵐᵍ	substitution		πασης πρασεως		ok
+amos	8:7	49	13	1	κατα της υπερηφανιας	8:7	3-5	κατὰ τῆς ὑπερηφανίας	A	substitution		κατ υπερηφανειας		ok
+amos	8:7	49	13	1	κατα της υπερηφανιας	8:7	3-5	κατὰ τῆς ὑπερηφανίας	Q	substitution		κατ υπερηφανειας		ok
+amos	8:7	49	13	1	κατα της υπερηφανιας	8:7	3-5	κατὰ τῆς ὑπερηφανίας	Q	substitution		καθ		ok
+amos	8:7	49	13	2	επιλησθησεται	8:7	8	ἐπιλησθήσεται	A	substitution		επιλησεται		ok
+amos	8:9	50	1	1	Κυριος				A	substitution		ο θ̅ς̅		ambiguous
+amos	8:9	50	1	1	Κυριος				Q	substitution		ο θ̅ς̅		ambiguous
+amos	8:10	50	2	1	αυτον	8:10	28	αὐτὸν	Qᵃ	substitution		αυτην		ok
+amos	8:11	50	3	1	Κυριος	8:11	5	Κύριος,	Qᵃ	addition	+	κ̅ς̅		ok
+amos	8:11	50	3	2	{ἄρτων}	8:11	14	ἄρτων	A	substitution		αρτου		ok
+amos	8:11	50	3	2	{ἄρτων}	8:11	14	ἄρτων	Q*	substitution		αρτου		ok
+amos	8:11	50	3	2	{ἄρτων}	8:11	14	ἄρτων	Qᵃ	agrees		-των		ok
+amos	8:11	50	3	3	διψαν	8:11	16	δίψαν	Qᵐᵍ	substitution		οι ο′ διψος		ok
+amos	8:11	50	3	4	αλλα	8:11	18	ἀλλὰ	Qᵃ	substitution		αλλ η		ok
+amos	8:12	50	4	1	σαλευθησονται	8:12	2	σαλευθήσονται	A	substitution		σαλευθησεται		ok
+amos	8:12	50	4	1	σαλευθησονται	8:12	2	σαλευθήσονται	Q*	substitution		συναχθησονται		ok
+amos	8:12	50	4	1	σαλευθησονται	8:12	2	σαλευθήσονται	Qᵐᵍ	agrees		σαλευθ.		ok
+amos	8:12	50	4	2	της θαλασσης	8:12	4-5	τῆς θαλάσσης,	A	substitution		εως θαλ.		ok
+amos	8:12	50	4	2	της θαλασσης	8:12	4-5	τῆς θαλάσσης,	Q*	substitution		εως θαλ.		ok
+amos	8:12	50	4	2	της θαλασσης	8:12	4-5	τῆς θαλάσσης,	Qᵐᵍ	substitution		απο θαλ.		ok
+amos	8:12	50	4	3	Κυριου	8:12	15	Κυρίου	A	addition	pr	του		ok
+amos	8:14	50	5	1	ο θεος (1°)	8:14	11-12	ὁ θεός	A	addition	pr	κ̅ς̅		ok
+amos	9:1	50	6	1	ιλαστηριον	9:1	13	ἱλαστήριον	A	substitution		θυσιαστηριον		ok
+amos	9:1	50	6	1	ιλαστηριον	9:1	13	ἱλαστήριον	Q*	substitution		θυσιαστηριον		ok
+amos	9:1	50	6	1	ιλαστηριον	9:1	13	ἱλαστήριον	Qᵐᵍ	agrees		ιλαστ.		ok
+amos	9:1	50	6	2	σεισθησεται	9:1	15	σεισθήσεται	B	agrees				ok
+amos	9:1	50	6	2	σεισθησεται	9:1	15	σεισθήσεται	A	agrees				ok
+amos	9:1	50	6	2	σεισθησεται	9:1	15	σεισθήσεται	Qᵐᵍ	agrees				ok
+amos	9:1	50	6	2	σεισθησεται	9:1	15	σεισθήσεται	Q*	substitution		σισθησονται		ok
+amos	9:1	50	6	2	σεισθησεται	9:1	15	σεισθήσεται	Qᵃ	agrees		σεισθ.		ok
+amos	9:1	50	6	3	διαφυγη	9:1	32	διαφύγῃ	A	substitution		διαφευξη		ok
+amos	9:1	50	6	4	και ου	9:1	36-37	καὶ οὐ	A	substitution		ουδε		ok
+amos	9:1	50	6	4	και ου	9:1	36-37	καὶ οὐ	Q	omission	om	και		ok
+amos	9:1	50	6	4	και ου	9:1	36-37	καὶ οὐ	Qᵃ	agrees		ϗ	superscr	ok
+amos	9:2	50	7	1	κατακρυβωσιν	9:2	2	κατακρυβῶσιν	A	substitution		κατορυγωσιν		ok
+amos	9:2	50	7	1	κατακρυβωσιν	9:2	2	κατακρυβῶσιν	Q	substitution		κατορυγωσιν		ok
+amos	9:3	50	8	1	εγκατακρυβωσιν	9:3	2	ἐγκατακρυβῶσιν	A	substitution		εγκρυβωσιν		ok
+amos	9:3	50	8	1	εγκατακρυβωσιν	9:3	2	ἐγκατακρυβῶσιν	Q*	substitution		ενκρυβ.		ok
+amos	9:3	50	8	1	εγκατακρυβωσιν	9:3	2	ἐγκατακρυβῶσιν	Qᵃ	substitution		εγκρυβ.		ok
+amos	9:3	50	8	2	{ἐξερευνήσω}	9:3	9	ἐξερευνήσω	Q*	substitution		εξεραυνησω		ok
+amos	9:3	50	8	2	{ἐξερευνήσω}	9:3	9	ἐξερευνήσω	Qᵃ	agrees		εξερευν.		ok
+amos	9:3	50	8	3	{λήμψομαι}	9:3	11	λήμψομαι	Q	substitution		ληψομαι		ok
+amos	9:3	50	8	4	καταδυσωσιν ... εκει εντελουμαι	9:3	15-25	καταδύσωσιν ἐξ ὀφθαλμῶν μου εἰς τὰ βάθη τῆς θαλάσσης, ἐκεῖ ἐντελοῦμαι	B? ᵛⁱᵈ	remark			ras aliq	ok
+amos	9:4	50	9	1	τους οφθαλμους	9:4	20-21	τοὺς ὀφθαλμούς	A	substitution		το προσωπον		ok
+amos	9:6	51	1	1	αναβασιν	9:6	6	ἀνάβασιν	Qᵐᵍ	addition	pr	την		ok
+amos	9:6	51	1	2	{ἐπαγγελίαν}	9:6	10	ἐπαγγελίαν	A	substitution		επαγγελειαν		ok
+amos	9:6	51	1	2	{ἐπαγγελίαν}	9:6	10	ἐπαγγελίαν	Q*	substitution		επαγγελειαν		ok
+amos	9:6	51	1	3	της θαλασσης	9:6	20-21	τῆς θαλάσσης	A	omission	om	της		ok
+amos	9:6	51	1	4	{πρόσωπον}	9:6	26	πρόσωπον	A	substitution		προσωπου		ok
+amos	9:6	51	1	4	{πρόσωπον}	9:6	26	πρόσωπον	Q	substitution		προσωπου		ok
+amos	9:6	51	1	5	Κυριος	9:6	29	Κύριος	A	addition	+	ο θ̅ς̅		ok
+amos	9:6	51	1	5	Κυριος	9:6	29	Κύριος	Q	addition	+	ο θ̅ς̅		ok
+amos	9:6	51	1	6	Παντοκρατωρ	9:6	30	Παντοκράτωρ	A	addition	pr	ο		ok
+amos	9:6	51	1	6	Παντοκρατωρ	9:6	30	Παντοκράτωρ	Q	addition	pr	ο		ok
+amos	9:7	51	2	1	εμου	9:7	7	ἐμοῦ,	A	substitution		εμοι		ok
+amos	9:7	51	2	1	εμου	9:7	7	ἐμοῦ,	Q	substitution		εμοι		ok
+amos	9:8	51	3	1	Ιακωβ	9:8	27	Ἰακώβ,	A	substitution		Ι̅η̅λ̅		ok
+amos	9:9	51	4	1	εγω	9:9	2	ἐγὼ	A	addition	pr	ιδου		ok
+amos	9:9	51	4	1	εγω	9:9	2	ἐγὼ	Q	addition	pr	ιδου		ok
+amos	9:9	51	4	2	λικμησω	9:9	5	λικμήσω	B	agrees				ok
+amos	9:9	51	4	2	λικμησω	9:9	5	λικμήσω	Qᵃ	agrees				ok
+amos	9:9	51	4	2	λικμησω	9:9	5	λικμήσω	A*	substitution		λιμιω		ok
+amos	9:9	51	4	2	λικμησω	9:9	5	λικμήσω	A¹	substitution		λιγμιω		ok
+amos	9:9	51	4	2	λικμησω	9:9	5	λικμήσω	Q*ᵛⁱᵈ	substitution		λικμιω		ok
+amos	9:9	51	4	3	{πᾶσι}	9:9	7	πᾶσι	A	substitution		πασιν		ok
+amos	9:9	51	4	3	{πᾶσι}	9:9	7	πᾶσι	Q	substitution		πασιν		ok
+amos	9:9	51	4	4	Ισραηλ	9:9	12	Ἰσραὴλ	A	addition	pr	του		ok
+amos	9:9	51	4	5	λικμαται	9:9	15	λικμᾶται	A	substitution		λιγμαται		ok
+amos	9:9	51	4	6	λικμω	9:9	18	λικμῷ,	Q	agrees				ok
+amos	9:9	51	4	6	λικμω	9:9	18	λικμῷ,	B	substitution		λικνω		ok
+amos	9:9	51	4	6	λικμω	9:9	18	λικμῷ,	A	substitution		λιγμω		ok
+amos	9:10	51	5	1	{τελευτήσουσι}	9:10	3	τελευτήσουσι	A	substitution		τελευτησουσιν		ok
+amos	9:10	51	5	1	{τελευτήσουσι}	9:10	3	τελευτήσουσι	Q	substitution		τελευτησουσιν		ok
+amos	9:10	51	5	2	ουδε	9:10	13	οὐδὲ	A	substitution		ουδ ου		ok
+amos	9:10	51	5	2	ουδε	9:10	13	οὐδὲ	Q	substitution		ουδ ου		ok
+amos	9:10	51	5	3	γενηται	9:10	15	γένηται	Qᵐᵍ	substitution		ελθη		ok
+amos	9:11	51	6	1	πεπτωκυιαν	9:11	10	πεπτωκυῖαν,	Q* ᵛⁱᵈ	substitution		καταπεπτ.		ok
+amos	9:11	51	6	2	αυτης 1°	9:11	15	αὐτῆς,	Qᵐᵍ	substitution		αυτων		ok
+amos	9:11	51	6	3	κατεσκαμμενα	9:11	18	κατεσκαμμένα	Aᵇ	substitution		κατεστραμμενα		ok
+amos	9:11	51	6	3	κατεσκαμμενα	9:11	18	κατεσκαμμένα	Q*	substitution		κατεστραμμενα		ok
+amos	9:11	51	6	3	κατεσκαμμενα	9:11	18	κατεσκαμμένα	Qᵃ	agrees		κατεσκ.		ok
+amos	9:12	51	7	1	οπως	9:12	1	ὅπως	A	addition	+	αν		ok
+amos	9:12	51	7	2	{ἐκζητήσωσιν}	9:12	2	ἐκζητήσωσιν	Qᵃ	substitution		εκζητησουσιν		ok
+amos	9:12	51	7	3	ανθρωπων	9:12	6	ἀνθρώπων,	A	addition	+	τον κ̅ν̅		ok
+amos	9:12	51	7	4	Κυριος	9:12	20	Κύριος	A	addition	+	ο θ̅ς̅		ok
+amos	9:13	51	8	1	{καταλήμψεται}	9:13	7	καταλήμψεται	Q	substitution		καταληψεται		ok
+amos	9:13	51	8	2	αμητος	9:13	9	ἀμητὸς	A	substitution		αλοητος		ok
+amos	9:13	51	8	2	αμητος	9:13	9	ἀμητὸς	Qᵃ	substitution		αλοητος		ok
+amos	9:14	51	9	1	λαου	9:14	5	λαοῦ	A	addition	pr	του		ok
+amos	9:14	51	9	2	καταφυτευσουσιν	9:14	16	καταφυτεύσουσιν	Qᵃ	substitution		φυτευσ.		ok
+amos	9:14	51	9	3	{ἀμπελῶνα}	9:14	17	ἀμπελῶνα	Bᵃᵇ	substitution		αμπελωνας		ok
+amos	9:14	51	9	3	{ἀμπελῶνα}	9:14	17	ἀμπελῶνα	A	substitution		αμπελωνας		ok
+amos	9:14	51	9	3	{ἀμπελῶνα}	9:14	17	ἀμπελῶνα	Q	substitution		αμπελωνας		ok
+amos	9:14	52	1	1	φυτευσουσιν	9:14	24	φυτεύσουσιν	A	substitution		καταφυτευσουσιν		ok
+amos	9:14	52	1	1	φυτευσουσιν	9:14	24	φυτεύσουσιν	Qᵃ	substitution		φυτευσουσι		ok
+amos	9:14	52	1	1	φυτευσουσιν	9:14	24	φυτεύσουσιν	Qᵐᵍ	substitution		ποιησουσι		ok
+amos	9:14	52	1	2	τους καρπους	9:14	28-29	τοὺς καρποὺς	A	substitution		τον καρπον		ok
+amos	9:14	52	1	2	τους καρπους	9:14	28-29	τοὺς καρποὺς	Q	substitution		τον καρπον		ok
+amos	9:15	52	2	1	αυτους	9:15	3	αὐτοὺς	A	substitution		αυτου		ok
+amos	9:15	52	2	2	εκσπασθωσιν	9:15	11	ἐκσπασθῶσιν	A	substitution		εκπασθ.		ok
+amos	9:15	52	2	3	γης 2°	9:15	15	γῆς	A	addition	+	αυτων		ok
+amos	9:15	52	2	3	γης 2°	9:15	15	γῆς	Q	addition	+	αυτων		ok
+amos	subscr	52	3	1					B	substitution		Αμως β		title
+amos	subscr	52	3	1					A	substitution		Αμως β		title
+amos	subscr	52	3	1					Q	substitution		Αμως β		title
+amos	subscr	52	3	1					Qᵃ	addition	+	εντελλομενος παρ Εβραιοις γ′		title
