@@ -1,0 +1,13 @@
+book	scan	leaf	line	text	basis
+dan	oldtestgreek00unknuoft	522	1	inscr προφητεια Δ. κατα την εκδοσιν των ο′ Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	522	2	1:1 Syr	dropped: Syro-Hexapla, witness to the pr tit note beside 87 (rule 21)
+dan	oldtestgreek00unknuoft	522	3	1:2 om εις γην Σενααρ Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	522	3	1:2 (deest ※ ins ↙ post αυτου et post σκευη) Syr (om εις 4°)	dropped: Syro-Hexapla, its signs and its omission (rule 21)
+dan	oldtestgreek00unknuoft	522	0	1:3 αρχιευνουχω] διδασκαλω ευνουχων Syrᵐᵍ	dropped: Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	522	0	1:4 οικω] α′σ′ ναω Syrᵐᵍ	dropped: Aquila and Symmachus, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	522	0	1:4 γραμματα] α′ βιβλιον Syrᵐᵍ	dropped: Aquila, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	522	0	1:5 ΕΚΘΕCΙΝ Syrᵐᵍ	dropped: Syro-Hexapla margin, a Greek word in its margin (rule 21)
+dan	oldtestgreek00unknuoft	522	0	1:5 του βασιλεως] pr παρα (? απο) Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	522	2	tit	ambiguous: format: 'pr tit' (87 prefixes these words as a title) has no op for a title; tit is kept as a mark and the lemma {Ἐπὶ} supplied for the verse's first word
+dan	oldtestgreek00unknuoft	522	3	※	image (3x): asterisk ※ before the span in 87 (issue #222); lemma supplied as the asterisked words, so the row is 'agrees' with the mark
+dan	oldtestgreek00unknuoft	522	1	ο′	image: ο′ is the Seventy (Swete's title, κατα τους ο′), not one of the Three; kept

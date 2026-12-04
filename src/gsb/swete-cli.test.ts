@@ -220,6 +220,17 @@ describe("gsb-swete apparatus on data/", () => {
     const r = inCopy(() => swete(["apparatus", "status", "ruth"]));
     expect([r.code, r.stdout.split("\n").at(-2)]).toEqual([0, "7 done, 0 wip, 0 FAIL, 0 missing"]);
   });
+  it("lists the leaves by state and cuts the rest into batches, one book each", () => {
+    const r = inCopy(() => swete(["apparatus", "batches", "12"]));
+    expect([r.code, r.stderr]).toEqual([0, ""]);
+    expect(r.stdout).toMatch(/^ruth +570-576 +7 +0 +0 +0 +0$/m);
+    expect(r.stdout).toMatch(/^001 {2}gen 33-[0-9]+$/m);
+    // Obadiah's 3 leaves are one batch; Daniel's alternate leaves are listed.
+    expect(r.stdout).toMatch(/^[0-9]{3} {2}obad 69-71$/m);
+    expect(r.stdout).toMatch(/^[0-9]{3} {2}dan 526,528,/m);
+    expect(r.stdout).not.toMatch(/ ruth /);
+    expect(swete(["apparatus", "batches", "0"]).code).toBe(1);
+  });
   it("answers bad arguments with its usage", () => {
     const r = swete(["apparatus", "nope"]);
     expect([r.code, r.stderr.split("\n")[0]]).toEqual([

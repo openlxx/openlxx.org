@@ -213,6 +213,13 @@ gsb/swete/apparatus/rows: ## Rebuild a book's apparatus rows (NN-<id>.tsv) and r
 	fi
 	$(JS_EXEC) run --silent gsb:swete -- apparatus rows $(or $(BOOK),ruth)
 
+.PHONY: gsb/swete/apparatus/batches
+gsb/swete/apparatus/batches: ## List every book's apparatus leaves by state and the batches left to hand out (SIZE=12)
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:swete -- apparatus batches $(or $(SIZE),12)
+
 # Concurrent agents take the lock first: /bin/mkdir ~/.cache/gsb-swete/merge.lock
 # (never plain mkdir, which may be aliased to mkdir -p); remove it after.
 .PHONY: gsb/swete/merge

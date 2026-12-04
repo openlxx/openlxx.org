@@ -500,7 +500,7 @@ has its box. Format, rules and method: `data/sources/swete/README.md`, "The
 apparatus"; read it first. Per leaf:
 
 ```sh
-npm run gsb:swete -- apparatus ocr ruth 571     # band, strips, OCR (printed)
+npm run gsb:swete -- apparatus ocr ruth 571     # band, strips, cleaned OCR (printed)
 # read box preview and every apparatus-strip-NN.png; write the notes from the
 # OCR, corrected word by word against the image (zoom X0 Y0 X1 Y1 4 where unsure)
 npm run gsb:swete -- apparatus flag ruth 571 3 'εκλαυσᾱ|' 'image (4x): ...'
@@ -509,14 +509,133 @@ npm run gsb:swete -- apparatus rows ruth        # every lemma must match; fix or
 make gsb/swete/apparatus/status BOOK=ruth
 ```
 
-Hazards from the Ruth pilot: Tesseract reads the siglum `A` as Greek `Α` or
-`ἃ`, puts accents on the unaccented Greek, reads `om` as `οἵη`, `pr` as `ΡΥ`
-and `+` as `Ἔ`; the margin siglum (`A` at the start or end of the first
-apparatus line) is not a note; a thin stroke against a word (`πληρης|`) is
-not a separator; `(item 2)`, `(bis)`, `1°` and `2°` decide where the note
-applies; a lemma in `{...}` is ours, supplied only where one word of the
-verse is plainly meant. Drop and flag (`'dropped: ...'`) any version or the
-Three (rule 21). About 1.5 minutes and 4-6 image reads per leaf.
+The coordinator hands the leaves out in batches: `make
+gsb/swete/apparatus/batches` (`SIZE=12`) lists every book's leaves by state
+and the batches left, one line per batch agent; each agent follows "Batch
+agent" below.
+
+## Batch agent (apparatus)
+
+You are given one book and 10-15 of its leaves, e.g. `gen 81-92` or `dan
+546,548,550`. You write only those leaves' apparatus files and decision
+logs, nothing else. Other agents are doing other batches at the same time.
+Work in the repository root; use `gmake` if `make` is GNU make 3.81.
+
+**Read first** (in full): `data/AGENTS.md` rules 1, 2, 7 and 21, and
+`data/sources/swete/README.md`, "The apparatus" (the file format). Then, once:
+
+```sh
+make gsb/swete/doctor                               # every line ok
+npm run gsb:swete:fetch -- VOL LEAF LEAF ...        # VOL from leaves.tsv: gen-4kgdms 1, 1chr-job 2, hos-pssol 3
+```
+
+**Per leaf, in order** (start a clock; note the minutes each leaf takes):
+
+1. `npm run gsb:swete -- apparatus ocr BOOK LEAF`. It creates the file, sets
+   the band, cuts `apparatus-strip-NN.png` and prints the **cleaned** OCR
+   (accents stripped, Greek Α read as the siglum A, `om`/`pr`/`+`/`|`/`1°`
+   fixed, the margin siglum dropped). Read `apparatus-box.png`: the red box
+   must hold every apparatus line of this book and no main text and no
+   page number; otherwise rerun with `... apparatus ocr BOOK LEAF Y0 Y1 X0
+   X1` (page pixels; the preview is 1000 px wide).
+2. Read **every strip** and write the notes below the header, starting from
+   the cleaned OCR and correcting every word, siglum and mark against the
+   image. The OCR is a starting point only: it misreads sigla and correctors
+   (`Bᵃᵇ`, `ℵᶜ·ᵃ`, `Aᵐᵍ`), italic sigla (`𝐷`), `ℵ` and `R`, and versions
+   (`Syr` comes out as noise). Zoom where unsure:
+   `npm run gsb:swete -- zoom BOOK LEAF X0 Y0 X1 Y1 4` (page pixels: `apparatus
+   ocr` prints each strip's place on the page). If the box header line is
+   already set, `apparatus ocr BOOK LEAF` keeps it; give the four numbers to
+   change it.
+   - One line per verse entry: Swete's **own** `chapter:verse` (his bold
+     number; the chapter from his Roman numeral, `XXXII 1` is `32:1`), even
+     where the main text prints a different number in parentheses (rule 7:
+     the tools map his numbers to the common ones). `inscr`/`subscr` for
+     title notes; a note on several verses at once is `3:91-92`.
+   - The margin siglum beside the first line (the manuscripts collated, e.g.
+     `A`, `DE`, `Γ`) is not a note: leave it out. The OCR drops it when it
+     can and says so; check.
+   - Greek unaccented, as printed. Sigla as printed: Latin capitals (codex A
+     is Latin `A`, never Greek `Α`), `ℵ`, `Γ Δ Θ Λ Π`, numbers (`87`),
+     Swete's italic capitals as `𝐷 𝐸` (U+1D437, U+1D438: Grabe's readings in
+     Genesis, beside roman `D`); correctors and marks as modifier letters
+     (`B*`, `Bᵃᵇ`, `B¹ᵇ`, `ℵᶜ·ᵃ`, `ℵᶜ·ᵃ,ᶜ·ᵇ`, `Aᵐᵍ`, `Dˢⁱˡ`, `Qᵛⁱᵈ`,
+     `87ᵛⁱᵈ`). Witnesses printed in parentheses after others stay so:
+     `𝐷ˢⁱˡ (Dᵛⁱᵈ)`.
+   - Origen's signs (Daniel's 87, Isaiah's Q margin and others) are kept,
+     each as its own token where printed: `※`, `÷`, `↙`, `∸`. Where a sign
+     marks a span of our text, supply that span as the lemma, so the row is
+     `agrees` with the sign as its mark: `{εἰς οἶκον ... σκεύη} ※ εις οικον
+     ... σκευη 87`. `ο′` (the Seventy, `κατα τους ο′`) is not one of the
+     Three: keep it. A span that runs on past the leaf goes on the leaf where
+     the note is printed, its lemma written with a gap (`{καὶ ἐδόξασεν
+     αὐτοὺς ... βασιλείᾳ αὐτοῦ}`).
+   - A note printed without `]` whose words are our text with a mark
+     (`η 2° sup ras Aᵃ`) gets a supplied lemma too: `{ᾗ 2°} η 2° sup ras
+     Aᵃ`. Sigla printed after a parenthesized reading belong to the reading
+     before it (`πολις ℵ* (-λεις ℵᶜ·ᵇ) Q*`: Q* reads πολις), and the tools
+     read it so. A note Swete prints in brackets (`[51 om A𝐷E]`): write it
+     without them (`31:51 om A𝐷E`) and flag `'ambiguous: format: printed
+     in brackets'`; the parser refuses the brackets.
+   - Where Swete prints a reading with no lemma (`Νοομμειν A`), supply the
+     lemma in braces from our verse text, `{Νωεμείν} Νοομμειν A`, only where
+     one word or span of the verse is plainly meant (owner, 2026-12-03);
+     check the verse in `data/sources/swete/pages/BOOK/`. Otherwise leave
+     the note without one.
+3. **Rule 21: Greek manuscripts only.** Leave out of the file every
+   citation of a version (`Syr`, `Syr-hex`, `Lat`, `Arm`, `Aeth`, `Boh`,
+   `Sah`, ...) and of the Three (`α′`, `σ′`, `θ′`, `οἱ γ′`, `οἱ λ′`, `οἱ π′`,
+   `Aq`, `Sym`, `Th`), with the words they read. Keep what a Greek
+   manuscript reads in the same note (`προς 87 Syr` is `προς 87`); drop a
+   note that is wholly such a citation. Log every drop with its printed
+   text: `npm run gsb:swete -- apparatus flag BOOK LEAF LINE 'σ′ ο ταραξας'
+   'dropped: Symmachus (rule 21)'` (LINE is the file's line of that verse, or
+   0 when none of its notes is left; put the verse in the TEXT: `'4:15 σ′
+   ...'`). A judgment beside a drop (a reading you kept next to a dropped
+   one) goes in that drop's basis. A Greek manuscript's margin (`Qᵐᵍ`) is
+   Greek: keep its readings unless they are attributed to the Three. `apparatus done` refuses a
+   capitalized Latin abbreviation or a primed Greek letter left in a note.
+4. **Uncertain or unusual readings** (flag last, after steps 5 and 6 have
+   settled the lines: LINE counts the file's verse lines; to change a
+   logged row, edit the `.decisions.tsv` by hand and run `done` again):
+   write your best reading and log it:
+   `... apparatus flag BOOK LEAF LINE 'TEXT' 'ambiguous: faint; ε or ο'`,
+   or `'image (4x): ...'` for a reading you settled on a zoom (TEXT must
+   appear on that line). Something the format cannot say (a bracketed note
+   `[51 om A𝐷E]`, a Latin remark it splits wrongly): write it as close to
+   the print as the parser accepts, flag it `'ambiguous: format: ...'` and
+   say so in your report. Never guess silently and never consult another
+   text of the Septuagint, a Hebrew or Latin text, or a translation.
+5. `npm run gsb:swete -- apparatus done BOOK LEAF` until it stamps the leaf.
+6. `npm run gsb:swete -- apparatus rows BOOK`. Every `unmatched` or
+   `ambiguous` note of your leaves: re-read the lemma against the image (a
+   misread lemma, a missing `1°`/`2°`, a supplied lemma in the wrong form).
+   Leave it reported only when the print itself gives no single span, and
+   list it in your report. (`rows` rewrites the generated `NN-<id>.tsv`;
+   other agents may too: that is fine, the coordinator rebuilds it.)
+
+**Before you report** (you do not commit; the coordinator does):
+
+```sh
+make gsb/swete/apparatus/status BOOK=BOOK   # your leaves done, none FAIL; the OCR rate
+make check/data                              # every apparatus file parses and fits its schema
+```
+
+**Report**: per leaf, the minutes it took, its notes, and the OCR rate
+`apparatus status` prints for the leaf (raw and after cleanup; what rule 21
+dropped counts as read, from the `dropped:` rows); every drop under rule 21;
+every `ambiguous` flag; every lemma left unmatched; any OCR misreading the
+cleanup should learn (a token and what it stood for, seen more than once);
+anything the format could not say.
+
+Hazards: a thin stroke against a word (`πληρης|`) is printed, not a
+separator; `(item 2)`, `(bis)`, `1°` and `2°` decide where a note applies;
+the OCR reads the verse number 5 as `δ` and 6 as `θ`, `ℵ` as `δ`, `Σ` or
+`O`, bold verse numbers glued to the next word (`138` for 13), Swete's
+italic `𝐷` as `7)` and `𝐷ˢⁱˡ` as `7)5}`, `F` as `E`/`K`/`Ι'`, `Γ` as `Τ'`,
+`Qᵐᵍ` as `Ου`/`OE`, `R` as `Ρ`, `Syr` as noise (`ϑγυ7η`, mapped to `Syr`
+where recognized); and it splits or joins notes wrongly at line ends. About 2-5 minutes and 5-10 image reads per
+leaf (the test leaves, #218).
 
 ## Standing audit (one done leaf in twenty)
 

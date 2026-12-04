@@ -1,0 +1,33 @@
+book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks	status
+ps	9:4	240	1	1	προσωπου	9:4	14	προσώπου	R	addition	pr	του		ok
+ps	9:6	240	2	1	αυτων	9:6	9	αὐτῶν	ℵᶜ·ᵃ	substitution		αυτου		ok
+ps	9:6	240	2	1	αυτων	9:6	9	αὐτῶν	A	substitution		σου		ok
+ps	9:7	240	3	1	{ἐξέλιπον}	9:7	3	ἐξέλιπον	A	substitution		εξελειπον		ok
+ps	9:7	240	3	2	{καθεῖλες}	9:7	10	καθεῖλες·	ℵᶜ·ᵃ	substitution		καθειλας		ok
+ps	9:7	240	3	2	{καθεῖλες}	9:7	10	καθεῖλες·	R	substitution		καθειλας		ok
+ps	9:7	240	3	3	{ἠχοῦς}	9:7	16	ἠχοῦς·	Bᵇᵛⁱᵈ	substitution		ηχου		ok
+ps	9:9	240	4	1	δικαιοσυνη	9:9	7	δικαιοσύνῃ,	R	substitution		ευθυτητι		ok
+ps	9:9	240	4	2	ευθυτητι	9:9	11	εὐθύτητι.	R*	substitution		δικαιοσυνη		ok
+ps	9:9	240	4	2	ευθυτητι	9:9	11	εὐθύτητι.	Rᵃ	agrees		ευθ.		ok
+ps	9:10	240	5	1	{θλίψει}	9:10	11	θλίψει.	ℵ	substitution		θλιψεσι		ok
+ps	9:10	240	5	1	{θλίψει}	9:10	11	θλίψει.	R	substitution		θλιψεσιν		ok
+ps	9:11	240	6	1	σε 1°	9:11	4	σὲ	A	substitution		σοι		ok
+ps	9:11	240	6	2	οι γιν.	9:11	5-6	οἱ γινώσκοντες	A	addition	pr	παντες		ok
+ps	9:11	240	6	3	{ἐνκατέλιπες}	9:11	12	ἐνκατέλιπες	Bᵇ	substitution		εγκατελιπες	(εγκαταιλ.)	ok
+ps	9:11	240	6	3	{ἐνκατέλιπες}	9:11	12	ἐνκατέλιπες	ℵ*	substitution		εγκατελιπες	(εγκαταιλ.)	ok
+ps	9:11	240	6	3	{ἐνκατέλιπες}	9:11	12	ἐνκατέλιπες	A	substitution		εγκατελιπες	(εγκαταιλ.)	ok
+ps	9:11	240	6	3	{ἐνκατέλιπες}	9:11	12	ἐνκατέλιπες	ℵᶜ·ᵃ	substitution		εγκατελιπας		ok
+ps	9:11	240	6	3	{ἐνκατέλιπες}	9:11	12	ἐνκατέλιπες	R	substitution		ενκαταλειπεις		ok
+ps	9:13	240	7	1	εκζητων	9:13	2	ἐκζητῶν	ℵᶜ·ᵃ	addition	pr	ο	(ras ℵᶜ·ᵇ?)	ok
+ps	9:13	240	7	2	δεησεως	9:13	10	δεήσεως	ℵ	substitution		κραυγης		ok
+ps	9:13	240	7	2	δεησεως	9:13	10	δεήσεως	R	substitution		κραυγης		ok
+ps	9:13	240	7	2	δεησεως	9:13	10	δεήσεως	A	substitution		φωνης		ok
+ps	9:14	240	8	1	{ἴδε}	9:14	4	ἴδε	A	substitution		ειδε		ok
+ps	9:15	240	9	1	αγαλλιασομαι	9:15	14	ἀγαλλιάσομαι	ℵᶜ·ᵃ	substitution		θα	superscr (ras ℵᶜ·ᵇ?)	ok
+ps	9:15	240	9	1	αγαλλιασομαι	9:15	14	ἀγαλλιάσομαι	Rᵃ	substitution		αγαλλιασομεθα		ok
+ps	9:15	240	9	2	επι	9:15	15	ἐπὶ	A	substitution		εν		ok
+ps	9:15	240	9	3	τω σωτηριω	9:15	16-17	τῷ σωτηρίῳ	R	substitution		το σωτηριον		ok
+ps	9:16	240	10	1	εποιησαν	9:16	6	ἐποίησαν,	Aᵃ	agrees		α	sup ras	ok
+ps	9:16	240	10	2	παγιδι ταυτη	9:16	8-9	παγίδι ταύτῃ	R*	substitution		τη παγ.		ok
+ps	9:16	240	10	2	παγιδι ταυτη	9:16	8-9	παγίδι ταύτῃ	Rᵃ	substitution		τη π. ταυτη		ok
+ps	9:16	240	10	3	{ᾗ 2°}	9:16	10	ᾗ	Aᵃ	agrees		η	2° sup ras	ok
