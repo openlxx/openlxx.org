@@ -889,6 +889,74 @@ More (wave 6, tooling round 7):
   the file NFC (`ι̅` precomposed) and runs the schema check `check/data`
   runs.
 
+More (wave 7, tooling round 8):
+
+- **witnesses**: two hands printed apart in one superscript are two
+  witnesses, each its own row: spaced (`ℵ¹ ᶜ·ᵃ`, `Aᵃ? ᵇ?`, `B¹ ? ᵃ?` as
+  B¹? and Bᵃ?), with `et` (`ℵᶜ·ᵃ ᵉᵗ ᶜ·ᶜ`, `B* ᵉᵗ ᵇ ᵛⁱᵈ`) or a comma, with
+  or without a space (`ℵᶜ·ᵃ,ᶜ·ᵇ`, `ℵᶜ·ᵃ, ᶜ·ᵇ ᵐᵍ ⁱⁿᶠ`, `ℵᶜ·ᵃ ⁽ᵛⁱᵈ⁾,ᶜ·ᵇA`);
+  set close they still agree and are one (`Bᵃᵇ`, `B¹ᵇ`, `ℵᶜ,ᵃ`);
+- a reading with no witness, in a note with its own lemma that another note
+  follows (3 Kgdms 11:5 `Μωαβ (...)] + εν τω ορει ... (λ sup ras Aᵃ) |
+  ...`), is `unattributed`, as a whole note was in round 7; it never takes
+  the next note's sigla;
+- **one witness's remark**: Latin that a witness lacks, resumes or cannot be
+  read there (`hiat`, `deest`, `desunt`, `periit`, `perier`, `hactenus`,
+  `inc`, `non liq(uet)`, `superest`, `legi`, `perobscura`, `extersa`,
+  `absciss.`, `evan`) is that witness's alone, never the sigla's before
+  it (`γενομενας ℵ*A hiat C`, `ενπιπλαται A de C non liq`, `αυτου 3°
+  ℵᶜ·ᵃR cett desunt in U usque XX 14`), kind `remark`; `in X` before such
+  Latin names its witness (`in C superest tantum σσευσεν ...`); with no
+  lemma it is on the whole verse (status `verse`, `34:1-2 omnia perier in
+  U ab ...`). A Roman numeral or number after `usque`, `ad`, `cf.`, `post`
+  or `ante` (`usque ad XVI 21`, `usque 19`, `post 18 dist B`), or a
+  chapter after a gap (`ουκ...LXVIII 3`), is a place, never a siglum;
+  `Cod Sin-Petr` and `Cod Frid-Aug` (the parts of ℵ) are names, not
+  versions;
+- `sed`, `postea` or `mox` after a witness, with no witness after, starts
+  that witness's remark (`Σαρ. B¹ ᵃ ᵛⁱᵈ sed σ superscr post α`, `σοι ℵᶜ·ᵃ
+  postea restit σου`, `ει 2° postea revoc`); `dein`, `mox` and `et` join
+  two statements of the next witness (`ζ superscr dein om εθ. και (1°)
+  Bᵃᵛⁱᵈ`, `pr ... ειπεν: mox in txt pr ... ℵ`, `(unc incl et pr ο νυμφιος
+  ℵ¹)`), and the copy written twice taken out again (`bis scr` ... `om εθ.
+  και (1°)`) agrees; `hab pr X W` and `(hab W om ... )` are W's;
+  `(ita et R)` inside a reading gives R the words so far; an `item` list
+  ending a group is every reading's in it (`(ουχ B* ουκ Bᵃᵇ: item 14)`);
+- **a letter, not the word**: a letter left out that is no word of the
+  lemma (`(om ω ℵ¹)`, `(om ο 1° C*)`), one written for another
+  (`(Σ A¹)`, `ο 2° A¹`, `ε vel σ`), put in (`post τους ins υ A*`), or
+  letters erased by count (`pr ras 1 lit A`, `seq ras 6 fere litt`, `ante
+  ου ras 1 lit`) are kind `remark`, and so are `latet`, `coep`, `unc
+  incl`, `dist`, `penitus`, Q's `(οι ο′ Qᵐᵍ)` with no reading; but a
+  letter of ours over an erasure (`η 1° sup ras`) still agrees, and a
+  letter for a letter with `pro` (`Δ pro Λ B*`) is still the witness's
+  spelling, a substitution;
+- `οι ο′` (the Seventy, in Q's margin) is a mark of the reading after it,
+  not its words; it is not one of the Three and is never refused;
+- **comparing**: a reading Swete prints with accents or breathings (only
+  where they are the point) is compared with them (`{οὐ} οὗ Bᵇ` is a
+  substitution); a bar over a word's last letter is a final ν (`Καδω̄`
+  Καδων); `͵` after letters is an abbreviation (`εστ͵`), and so is `·`
+  ending a lemma word (`πεντ·]`); an ending is placed at the longest start
+  of it in our word (`(-σσεις ℵᶜ·ᵃ)` on φυλάσσεις), keeping its point
+  (`(-στραφ. ℵᶜ·ᵃ)`); a whole gapped span had again (`(hab ϗ διερρηξαν οι γ
+  ...)`) is read against the span;
+- our words with a stroke inside one (`προσ|αγαγετε B* προσα|γαγετε Bᵇ`,
+  the manuscript's division) agree with the mark `division`;
+- the Psalms' stichometry printed after the last note with no stroke (`σε]
+  σοι A — Stich 44 BA 42 ℵ 41 R`) is a note of its own, its counts never
+  sigla, also `subscr Stich 735 B ...`, `14 A* (17 Aᵃ)`, `(de R non liq)`;
+- a number Swete prints twice (2 Kgdms 23:31, Job 2:9: `{31!!}`, `{9!!}`
+  in the page files) is read against the printing on the note's leaf; two
+  begun on one leaf are `ambiguous`;
+- misprints: a `]` for `)` that ends a note (`(hab sup ras et in mg Aᵃ]`),
+  a `)` with none open (dropped), a gap before `om` with no `]`, a nested
+  group (`(καταρξε (-ξαι ℵᶜ·ᵇ) αυτων ...)`, the inner hand's ending its
+  own row);
+- `apparatus done` refuses a siglum the leaf does not collate, as
+  `check/data` and `status` do, and `apparatus ocr` never sets a band
+  past the page's edge.
+
 **A note printed across two leaves** (josh 19:2-6, 19:18-21, 19:35-38;
 none in waves 1-3) is written whole on the leaf where it begins, on its
 verse line there, and left out of the next leaf's file. The next leaf logs

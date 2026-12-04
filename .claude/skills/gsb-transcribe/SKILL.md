@@ -665,7 +665,19 @@ an estimate.
      `[συναγαγειν ?]`; `.α—|ηλ (1°) .α.|λιηλ (2°) F`; `Fᵐᵍ [Μανθαναειν F¹
      ᵐᵍ]`; `om ετι 1° E] om ...`; `εβδ.τουτου sup ras`; `ου π̅ρ̅ς̅ sup
      ras`; `pr vv 21—22 F`, `23:24,25 transp ...` and a verse our text
-     lacks (status `verse`). None of these needs a flag any more. Still
+     lacks (status `verse`). Since wave 7 (tooling round 8) also: two
+     hands apart in one superscript (`ℵ¹ ᶜ·ᵃ`, `B¹ ? ᵃ?`, `ℵᶜ·ᵃ ᵉᵗ ᶜ·ᶜ`,
+     `ℵᶜ·ᵃ, ᶜ·ᵇ ᵐᵍ ⁱⁿᶠ`); an addition with no siglum before another note
+     (`unattributed`); `hiat C`, `de C non liq`, `periit in C`, `in C
+     superest ...`, `cett desunt in U usque XX 14`, `evan in C` (C's remark
+     alone); Roman numerals and verses after `usque`/`ad`/`cf.`/`post`;
+     `Cod Sin-Petr`; `sed`, `postea`, `mox`, `dein` remarks and
+     statements; letter corrections (`(om ω ℵ¹)`, `(Σ A¹)`, `pr ras 1 lit
+     A`); `οι ο′ Qᵐᵍ`; accents printed on a reading (`οὗ Bᵇ`); `Καδω̄`;
+     `εστ͵`, `πεντ·]`; `— Stich` after the last note; `]` misprinted for
+     `)` at a note's end; a stray `)`; a nested group. `apparatus done`
+     now refuses a siglum outside `# collated`, as `check/data` does.
+     None of these needs a flag any more. Still
      flag, as before: a lemma printed with no `1°`/`2°` whose word stands
      twice in the verse (`Κυριω] pr τω` where the verse has τῷ κυρίῳ too)
      stays `ambiguous` in `rows`; the tools never pick the place (the owner
