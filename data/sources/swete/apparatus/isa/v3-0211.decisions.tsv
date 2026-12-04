@@ -16,12 +16,12 @@ isa	oldtestgreek00unknuoft	211	8	{δικαιωθήσονται}	supplied: printe
 isa	oldtestgreek00unknuoft	211	8	{ἐνδοξασθήσεται}	supplied: printed without ], ενδοξασθησονται AQ
 isa	oldtestgreek00unknuoft	211	9	46:1 σ′ Νεβους θ′ α′ Ναβω Qᵐᵍ	dropped: Symmachus, Theodotion and Aquila (rule 21), after Ναβω] Δαγων ℵAQ (kept)
 isa	oldtestgreek00unknuoft	211	9	ℵᶜ·ᵇ ᵉᵗ ᵖᵒˢᵗᵉᵃ	image: superscript c.b et postea, as printed
-isa	oldtestgreek00unknuoft	211	10	[φορ]τιον κοπιωντι εκλε[λυμενω]] adnot ου κ′ π′ εβρ′ Bᵃ (non inst Bᵇ)	ambiguous: format: the lemma opens with Swete's bracket [φορ] (letters outside the span B marks) and the parser refuses it as a note printed in brackets; kept as printed, leaf left unstamped (blocked). ambiguous: rule 21: Bᵃ's own margin note ου κ′ π′ εβρ′ mentions the Hebrews; a Greek manuscript's words, kept for the owner
-isa	oldtestgreek00unknuoft	211	11	{φορτίον}	supplied: printed without ], φοντιον ℵ* (φορτ. ℵᶜ·ᵃ, ᶜ·ᵇ)
-isa	oldtestgreek00unknuoft	211	12	{ἐκλελυμένῳ καὶ πεινῶντι}	supplied: printed without ]; AQ read πεινωντι κ. εκλ. (the two words in the other order)
-isa	oldtestgreek00unknuoft	211	12	δυνω̄|ται A	image: bar over ω and a stroke, as printed
-isa	oldtestgreek00unknuoft	211	13	ℵᶜ⁽ᵛⁱᵈ⁾	image: superscript c(vid), as printed
-isa	oldtestgreek00unknuoft	211	14	{γήρως}	supplied: printed without ], γηρους ℵ* (-ρως ℵᶜ·ᵇ) A
-isa	oldtestgreek00unknuoft	211	14	{ἐγώ εἰμι 2°, ὑμῶν}	supplied: printed without ], εγω ειμι (2°), υμων sub ÷ Q: the two places Q obelizes
-isa	oldtestgreek00unknuoft	211	14	{ἀναλήμψομαι}	supplied: printed without ], αναληψομαι Q
-isa	oldtestgreek00unknuoft	211	14	46:4 σωσω υμας] οι γ′ ομοιως Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note, the last on the leaf
+isa	oldtestgreek00unknuoft	211	0	46:1-2 [φορ]τιον κοπιωντι εκλε[λυμενω]] adnot ου κ′ π′ εβρ′ Bᵃ (non inst Bᵇ)	dropped: B's margin remark that the words are not in the Hebrew (ου κ′ π′ εβρ′, ουκ κειται παρ Εβραιοις), a remark about the Hebrew text (rule 21; owner ruling 2026-12-03, Q2)
+isa	oldtestgreek00unknuoft	211	10	{φορτίον}	supplied: printed without ], φοντιον ℵ* (φορτ. ℵᶜ·ᵃ, ᶜ·ᵇ)
+isa	oldtestgreek00unknuoft	211	11	{ἐκλελυμένῳ καὶ πεινῶντι}	supplied: printed without ]; AQ read πεινωντι κ. εκλ. (the two words in the other order)
+isa	oldtestgreek00unknuoft	211	11	δυνω̄|ται A	image: bar over ω and a stroke, as printed
+isa	oldtestgreek00unknuoft	211	12	ℵᶜ⁽ᵛⁱᵈ⁾	image: superscript c(vid), as printed
+isa	oldtestgreek00unknuoft	211	13	{γήρως}	supplied: printed without ], γηρους ℵ* (-ρως ℵᶜ·ᵇ) A
+isa	oldtestgreek00unknuoft	211	13	{ἐγώ εἰμι 2°, ὑμῶν}	supplied: printed without ], εγω ειμι (2°), υμων sub ÷ Q: the two places Q obelizes
+isa	oldtestgreek00unknuoft	211	13	{ἀναλήμψομαι}	supplied: printed without ], αναληψομαι Q
+isa	oldtestgreek00unknuoft	211	13	46:4 σωσω υμας] οι γ′ ομοιως Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note, the last on the leaf

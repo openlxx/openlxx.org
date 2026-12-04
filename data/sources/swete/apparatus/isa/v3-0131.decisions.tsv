@@ -6,7 +6,7 @@ isa	oldtestgreek00unknuoft	131	4	3:25 μαχ. πεσειται] α′ εν μα�
 isa	oldtestgreek00unknuoft	131	8	4:4 + ※ οι γ′ Ι̅λ̅η̅μ̅ Qᵐᵍ	dropped: οἱ γ′ (rule 21), from the αιμα note; kept + Ι̅λ̅μ̅ ℵ* (improb ℵᶜ·ᵇ)
 isa	oldtestgreek00unknuoft	131	9	4:5 ως καπνου και φωτος] α′θ′σ′ ϗ καπνον ϗ φεγγος Qᵐᵍ	dropped: Aquila, Theodotion, Symmachus (rule 21); the whole note
 isa	oldtestgreek00unknuoft	131	11	5:1 τω αμπελωνι μου] σ′ εις τον αμπελωνα αυτου θ′ τω αμπελωνι αυτου Qᵐᵍ	dropped: Symmachus and Theodotion (rule 21); the whole note
-isa	oldtestgreek00unknuoft	131	3	(adnot οι γ′ στιχοι οι υποκειμενοι ουκ εκειντο εν τω πεντασελιδω ουδε Ωρ. εξηγουμενος τουτω̄ εμνησθη Qᵐᵍ)	ambiguous: rule 21: a Qᵐᵍ scholion on the Hexapla (the three lines below were not in the five-column text, nor did Origen comment on them); γ′ is the numeral three, not the Three, so kept; the parser refuses οι γ′ as the Three: leaf left unstamped
+isa	oldtestgreek00unknuoft	131	3	(adnot οι γ′ στιχοι οι υποκειμενοι ουκ εκειντο εν τω πεντασελιδω ουδε Ωρ. εξηγουμενος τουτω̄ εμνησθη Qᵐᵍ)	dropped: Q's margin remark about Origen's Hexapla (its columns), a manuscript's own remark naming the Hexapla (εν τω πεντασελιδω); the readings before it stay (rule 21; owner ruling 2026-12-03, Q1)
 isa	oldtestgreek00unknuoft	131	2	{συγκαθυφασμένα}	ambiguous: our page file reads συνκαθυφασμένα but the main text prints συγκαθυφασμένα (image 3x); lemma written as printed, so rows leave it unmatched until the page file is checked
 isa	oldtestgreek00unknuoft	131	2	Q*ᵛⁱᵈ	image (4x): strokes inside συγ|κ. and συ|γκ. are line divisions in Q, as printed
 isa	oldtestgreek00unknuoft	131	3	ευωδε.. Γ + και A*ᵛⁱᵈ (ras A¹)	image: as printed: Γ reads ευωδε.., and A*vid adds και (erased by A¹)

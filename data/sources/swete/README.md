@@ -1062,6 +1062,27 @@ numeral α′ σ′ θ′ that ends another reading is taken for the Three: flag
 `'ambiguous: format: ...'`; the labels `Ακ.`, `Συ.`,
 `Θε.`), and `apparatus ocr` lists the ones its OCR finds. Ruth has none.
 
+**The owner's rulings on a Greek manuscript's own words (2026-12-03).**
+Dropped, logged `dropped: ... (rule 21; owner ruling 2026-12-03, QN)`:
+(Q1) a manuscript's own subscription, heading or colophon that names the
+Hebrews, the Hexapla or Origen's copies: Qᵃ's `παρ Εβραιοις` subscriptions
+in the Minor Prophets (only that witness's part; the rest of the
+subscription stays), the Hebrew letter names that head the stanzas of Psalm
+118 and Lamentations (with Q's scholia on their meanings), the colophons
+`προς τα εξαπλα Ωριγενους` (2 Esdras, Esther), Q's margin remarks on
+the Hexapla's columns (`εξασελιδον`, `πεντασελιδον`), R's `ανεπιγραφος παρ
+Εβραιοις`, and A's Job 42:17e addition "from the Syriac book"; (Q2) a
+margin remark about the Hebrew text (B's `ου κ′ π′ εβρ′`, Q's `ου κειτ͵ παρ
+Εβρ.`, `το εβραικον`, `ο εβραιος`, `παρα τω εβραιω`; an obelus beside it
+stays); (Q3) a remark reporting what the Three read (`εις τους γ′
+εγεγραπτο`); (Q5) a reading credited to the Three only by a version (Dan
+9:26). Kept, logged `image: kept, owner ruling 2026-12-03 (QN): ...`:
+(Q4) readings credited to Origen (`Ωρ.`), Q's `πιπι`, "other copies"
+scholia (`εν τισιν`, `εν αλλοις`, `τινα των αντιγραφων`) and commentator
+scholia that name neither the Hebrew nor the Three; (Q6) unattributed
+Q-margin readings, titles and name glosses; (Q7) "or perhaps" hands
+(`ℵ¹ ᶠᵒʳᵗ ᶜ·ᵃ`), one row per hand.
+
 `make check/data` parses every apparatus file and checks it against
 `data/schema/swete-apparatus.schema.json`.
 
