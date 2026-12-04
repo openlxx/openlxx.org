@@ -721,7 +721,7 @@ function readings(
     } else if (/^\([0-9]+°\)$/.test(t) && c !== null && !ended && c.words.length > 0) {
       // `.α—|ηλ (1°) .α.|λιηλ (2°) F`: the words before it are read at that place
       c.marks.push(t);
-    } else if (/^\([0-9]+°\)$/.test(t) && c !== null && ended) {
+    } else if (/^\([0-9]+°\)$/.test(t) && c !== null && ended && !c.marks.includes("item")) {
       // `πηχεων B?A (bis) F (2°)`: the witness before it reads at that place only
       const w = c.witnesses.pop() as string;
       out.push({ op: c.op, words: [...c.words], witnesses: [w], marks: [...c.marks, t] });
@@ -1006,21 +1006,23 @@ function pieces(text: string, sg: Sigla): string[] {
     .replace(/(?<=\s)\. \. \.(?=\s|$)/gu, "...")
     // (round 8) a stroke set close after a siglum, then a space: a separator
     // (Job 33:26 `ευξετε A| και δεκτα αυτω εσται] ...`; not `A|ραβωθ`)
-    .replace(/(?<=[A-Z𝐴-𝑍ℵ¹²³*?\p{Lm}])\|(?=\s)/gu, " |")
+    .replace(/(?<=[A-Z𝐴-𝑍ℵΓΔΘΛΠ¹²³*?\p{Lm}])\|(?=\s)/gu, " |")
     // the Psalms' stichometry printed after the last note (`σε] σοι A — Stich
     // 44 BA 42 ℵ 41 R`, round 8): a note of its own, its numbers counts
     .replace(/(?<=\S) (?=— ?Stich )/gu, " | ")
     // two witnesses joined by `+` (gen 32:24 `𝐷+𝐷ˢⁱˡ`, 36:23 `𝐷 (+ 𝐷ˢⁱˡ)`):
     // each its own
-    .replace(/(?<=[A-Z𝐴-𝑍ℵ¹²³*?\p{Lm}])\+(?=[A-Z𝐴-𝑍ℵ])/gu, " ")
+    .replace(/(?<=[A-Z𝐴-𝑍ℵΓΔΘΛΠ¹²³*?\p{Lm}])\+(?=[A-Z𝐴-𝑍ℵ])/gu, " ")
     .replace(/\(\+ ([^()\s]+)\)/gu, (m, x: string) => (sg.is(x) ? `(${x})` : m))
     // a colon set close after a siglum (4 Kgdms 1:11 `προσεθηκεν A: item 13`,
     // 2 Chr `A: sup ras`) is its own token, not part of the siglum
-    .replace(/(?<=[A-Z𝐴-𝑍ℵ¹²³*?\p{Lm}]):(?=\s|$)/gu, " :")
+    .replace(/(?<=[A-Z𝐴-𝑍ℵΓΔΘΛΠ¹²³*?\p{Lm}]):(?=\s|$)/gu, " :")
     // (but not a stroke inside a word after its capital, 4:10-11 `Εσδ εν
     // A|ραβωθ`: one capital, then a word, and no lemma after it)
-    .replace(/(?<=[A-Z𝐴-𝑍ℵ¹²³*?\p{Lm}])\|(?=[\p{Script=Greek}{])/gu, (m, k: number, all: string) =>
-      /(?:^|\s)[AΑ]$/u.test(all.slice(0, k)) && !/^[^|]*[\]}]/u.test(all.slice(k + 1)) ? m : " | "
+    .replace(
+      /(?<=[A-Z𝐴-𝑍ℵΓΔΘΛΠ¹²³*?\p{Lm}])\|(?=[\p{Script=Greek}{])/gu,
+      (m, k: number, all: string) =>
+        /(?:^|\s)[AΑ]$/u.test(all.slice(0, k)) && !/^[^|]*[\]}]/u.test(all.slice(k + 1)) ? m : " | "
     )
     .replace(/(?<=\S) \|(?=[\p{Script=Greek}{][^|]*[\]}])/gu, " | ");
   // a new `word]` after a reading and its siglum starts a note, stroke or

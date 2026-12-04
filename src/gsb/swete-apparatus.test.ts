@@ -1942,4 +1942,16 @@ describe("what wave 7 found (#218, tooling round 8)", () => {
       clean("3:15 βασιλευσει ℵᶜ·ᵃ ⁽ᵛⁱᵈ⁾,ᶜ·ᵇA] βασιλευει ℵ*").lines[0].notes[0].lemmaWitnesses
     ).toEqual(["ℵᶜ·ᵃ ⁽ᵛⁱᵈ⁾", "ℵᶜ·ᵇ", "A"]);
   });
+
+  it("reads a Greek-capital siglum set close to a colon or stroke, a place after item (Zech 8:2, 8:10)", () => {
+    const f = clean(
+      "8:2 {Παντοκράτωρ} παντοκρατων ℵ*: item 6 (1°) | {Σειὼν} Σιων BᵇℵAQᵃΓ: item 3 | {ὑπάρξει} υπαρχει AQΓ| και] om A"
+    );
+    expect(f.lines[0].notes.map((n) => n.readings[0].witnesses)).toEqual([
+      ["ℵ*"],
+      ["Bᵇ", "ℵ", "A", "Qᵃ", "Γ"],
+      ["A", "Q", "Γ"],
+      ["A"],
+    ]);
+  });
 });
