@@ -245,6 +245,20 @@ describe("gsb-swete apparatus on data/", () => {
       1
     );
   });
+  it("logs a supplied lemma, and a note's end printed on the next leaf (continued:)", () => {
+    const head = (n: number) =>
+      `# theoldtestamenti00unknuoft leaf 00${n} (printed page ${n - 32})\n# box 1 2 3 4\n`;
+    const file = (n: number) => `${SWETE}/apparatus/gen/v1-00${n}.txt`;
+    writeFileSync(join(root, file(44)), head(44) + "10:1 αβ] γδ A | εζ...κλ] ηθ ικ A\n");
+    writeFileSync(join(root, file(45)), head(45) + "10:2 μν] ξο A\n");
+    const flag = (...a: string[]) => inCopy(() => swete(["apparatus", "flag", "gen", ...a]));
+    expect(flag("44", "1", "γδ A", "supplied: the lemma ours").code).toBe(0);
+    expect(flag("45", "0", "ηθ ικ A", "continued: the 10:1 note begun on leaf 44").code).toBe(0);
+    // the text must be the end of the note as leaf 44 has it, on LINE 0
+    expect(flag("45", "0", "ηθ ικ B", "continued: x").stderr).toContain("leaf 44's file has no");
+    expect(flag("45", "1", "ηθ ικ A", "continued: x").code).toBe(1);
+    expect(flag("45", "1", "ξο A", "guess: x").code).toBe(1);
+  });
   it("answers bad arguments with its usage", () => {
     const r = swete(["apparatus", "nope"]);
     expect([r.code, r.stderr.split("\n")[0]]).toEqual([

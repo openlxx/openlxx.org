@@ -520,6 +520,9 @@ You are given one book and 10-15 of its leaves, e.g. `gen 81-92` or `dan
 546,548,550`. You write only those leaves' apparatus files and decision
 logs, nothing else. Other agents are doing other batches at the same time.
 Work in the repository root; use `gmake` if `make` is GNU make 3.81. The
+owner's shell aliases `cp` and `mkdir` to interactive forms (`cp -i`
+waits on a prompt you cannot answer): copy with `command cp -f` and make
+folders with `/bin/mkdir -p`. The
 coordinator gives you **your own scratch folder** (one per agent, e.g.
 `<scratchpad>/apparatus-num-283`): every file of yours that is not data
 (the clock, notes, drafts) goes there, never in a folder another agent
@@ -626,15 +629,41 @@ an estimate.
      `remark`); a point only (`αυτου· εκει AF`, kind `punctuation`); `καᶿα`;
      Swete's `[` misprinted for `]`; `om οτι 1° DE : 2°, 𝐷E`; `[τη ημε]ρα`;
      a spaced line-end stroke inside a reading (`ους | κατεκληρ.`); a
-     supplied lemma with `2°` after a gap (`{... ἀρκέσει αὐτοῖς 2°}`). None
-     of these needs a flag any more. Refs: one note on verses apart is
+     supplied lemma with `2°` after a gap (`{... ἀρκέσει αὐτοῖς 2°}`). Since
+     wave 4 (tooling round 5) also: `adscr α′ Bᵃ ᵐᵍ` (a number written
+     beside, not the Three); `corr Bᵃᵇ`; `(hab ... et sine αυτω AF)`; `(om
+     εφ B*)` inside a lemma; `(hab ... σου AF)` with a word added; letters
+     over an erasure that end our first word (`οδωκεν κ̅ς̅ την sup ras`);
+     `[φαγω εως του]` inside a reading; `cod ℵ supersunt ...` (kind
+     `remark`); Swete's doubled `]` and a stroke misprinted for `]` before
+     Latin (`Ναυη | inter ...`), written as printed; `(deest interpunct in
+     B)` and a point after a whole word (`αρχων. ει και AF`); a supplied
+     lemma of two words apart with its comma (`{μνησθῆτε, ποιήσητε}`);
+     `(π..F)`; a stroke inside a reading after a supplied lemma; a raised
+     `⁽ᵐᵍ⁾` that closes an outer `(hab ...`; `item 14`, `(ita 9, 17)`,
+     `(item 5, 6, 7, 8)`; `Αλουα.. Θεκουμ]`; a lemma with two gaps. None
+     of these needs a flag any more.
+   - **A note printed across two leaves**: write it whole on the leaf
+     where it begins (on its verse line there) and leave it out of the
+     next leaf's file. On the next leaf, log what that leaf prints of it,
+     verbatim as you wrote it on the first leaf (no `...` for words that
+     are there), with LINE 0: `apparatus flag josh 491 0 'λαμ per ras
+     Bᵇ)...Βαθαρωθ] Σαβεε· ... Βαι|θαλβαθ A' 'continued: the head of this
+     leaf ends the 19:2-6 note begun on leaf 490'`. The OCR measure counts
+     that text with the leaf that prints it. If the two leaves are in
+     different batches, the agent with the first leaf writes the note and
+     the agent with the next logs the `continued:` row once the first is
+     written (say so in your report if it is not yet). Refs: one note on verses apart is
      `2:22,24`; a range across chapters `1:29-2:3`; a numeral sign `′`
      matches the page files' `ʹ`.
    - Where Swete prints a reading with no lemma (`Νοομμειν A`), supply the
      lemma in braces from our verse text, `{Νωεμείν} Νοομμειν A`, only where
      one word or span of the verse is plainly meant (owner, 2026-12-03);
      check the verse in `data/sources/swete/pages/BOOK/`. Otherwise leave
-     the note without one.
+     the note without one. Where the choice of span is not obvious, log it
+     with the basis `'supplied: ...'` (why that span):
+     `apparatus flag BOOK LEAF LINE '{μνησθῆτε, ποιήσητε}' 'supplied: F
+     spells the two words apart'`.
 3. **Rule 21: Greek manuscripts only.** Leave out of the file every
    citation of a version (`Syr`, `Syr-hex`, `Lat`, `Arm`, `Aeth`, `Boh`,
    `Sah`, ...) and of the Three (`α′`, `σ′`, `θ′`, `οἱ γ′`, `οἱ λ′`, `οἱ π′`,
@@ -652,9 +681,10 @@ an estimate.
    Greek: keep its readings unless they are attributed to the Three. `apparatus done` refuses a
    capitalized Latin abbreviation or a siglum of the Three left in a note
    (α′ σ′ θ′ alone, before or after a reading; γ′ λ′ π′ after οἱ). A
-   numeral inside a reading (`hab ιʹ χρυσω̄`) is a word and passes; a
-   numeral α′ σ′ θ′ that ends a reading is refused: flag it `'ambiguous:
-   format: ...'`.
+   numeral inside a reading (`hab ιʹ χρυσω̄`) is a word and passes, and so
+   does any after `adscr` (`adscr α′ Bᵃ ᵐᵍ`, the commandments' numbers);
+   a numeral α′ σ′ θ′ that ends another reading is refused: flag it
+   `'ambiguous: format: ...'`.
 4. **Uncertain or unusual readings** (flag last, after steps 5 and 6 have
    settled the lines: LINE counts the file's verse lines; to change a
    logged row, edit the `.decisions.tsv` by hand and run `done` again):

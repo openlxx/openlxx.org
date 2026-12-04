@@ -158,8 +158,11 @@ Apparatus (the notes at the foot of each leaf; ${ROOT}/README.md, "The apparatus
                                 band below the main text, cut reading strips and OCR
                                 it (Tesseract grc); prints the OCR to start from
   apparatus flag BOOK LEAF LINE TEXT BASIS
-                                log a decision: BASIS 'image: ...', 'ambiguous: ...'
-                                or 'dropped: ...' (a version or the Three, rule 21);
+                                log a decision: BASIS 'image: ...', 'ambiguous: ...',
+                                'supplied: ...' (a lemma we supply), 'dropped: ...'
+                                (a version or the Three, rule 21), or 'continued:
+                                ...' (LINE 0: TEXT is the end of a note printed at
+                                this leaf's head, written whole on the leaf before);
                                 LINE 0 for the leaf as a whole (a band change)
   apparatus done BOOK LEAF      check the file parses and stamp it done
   apparatus status BOOK         done / wip / missing / FAIL per leaf, notes, and how
@@ -1538,13 +1541,31 @@ function cmdApparatusFlag(
   const leaf = leafNumber(leafS);
   const file = loadApparatus(info, leaf);
   const line = stringToNumber(lineS) ?? die("LINE must be a number");
-  if (!/^(image( \([0-9]+x\))?|ambiguous|dropped):/.test(basis) || /[\t\n]/.test(basis + text))
+  if (
+    !/^(image( \([0-9]+x\))?|ambiguous|dropped|supplied|continued):/.test(basis) ||
+    /[\t\n]/.test(basis + text)
+  )
     die(
-      "BASIS starts 'image:', 'ambiguous:' or 'dropped:' (a version or the Three, rule 21), with no tabs"
+      "BASIS starts 'image:', 'ambiguous:', 'supplied:' (a lemma we supply), 'dropped:' (a version or the Three, rule 21) or 'continued:' (the end of a note begun on the leaf before), with no tabs"
     );
+  // A note printed across two leaves is written whole on the leaf where it
+  // begins; the next leaf logs what it prints of it (LINE 0), verbatim as
+  // written there, so the OCR measure counts it with that leaf.
+  if (basis.startsWith("continued:")) {
+    const before = leaf - info.step;
+    const prev = existsSync(apparatusPath(info, before))
+      ? readText(apparatusPath(info, before))
+      : "";
+    if (line !== 0)
+      die("a continued note is logged with LINE 0 (no verse line of this leaf has it)");
+    if (!noteText(prev).includes(text.normalize("NFC")))
+      die(
+        `leaf ${before}'s file has no ${text}: give the end of its last note exactly as written there (the part printed at the head of leaf ${leaf})`
+      );
+  }
   // LINE 0: the leaf as a whole (a band change, before any verse line is
   // written), or a dropped citation whose verse has no note left.
-  const dropped = basis.startsWith("dropped:");
+  const dropped = basis.startsWith("dropped:") || basis.startsWith("continued:");
   const e =
     line === 0
       ? null
@@ -1633,11 +1654,38 @@ function ocrOpts(info: Info, leaf: number): Parameters<typeof normalizeOcr>[1] {
 }
 
 /** The text of LEAF's `dropped:` decisions, one per line under a dummy ref (for the OCR measure). */
-function droppedText(info: Info, leaf: number): string {
+function droppedText(info: Info, leaf: number, kind = "dropped:"): string {
   return tsvRows(apparatusDecisionsPath(info, leaf))
-    .filter((r) => (r[5] ?? "").startsWith("dropped:"))
+    .filter((r) => (r[5] ?? "").startsWith(kind))
     .map((r) => `x ${r[4].replace(/^[0-9A-Z]+:[0-9]+\S* /, "")}`)
     .join("\n");
+}
+
+/** An apparatus file's notes, without its header lines. */
+const noteText = (file: string) =>
+  file
+    .normalize("NFC")
+    .split("\n")
+    .filter((l) => !l.startsWith("#"))
+    .join("\n");
+
+/**
+ * What the OCR of LEAF read, as the file has it: its notes, what rule 21
+ * dropped, and the head of a note begun on the leaf before (`continued:`,
+ * written there), less the end of its own last note printed on the next
+ * leaf (logged `continued:` there).
+ */
+function readAsFile(info: Info, leaf: number): string {
+  const own = readText(apparatusPath(info, leaf));
+  const tails = tsvRows(apparatusDecisionsPath(info, leaf + info.step))
+    .filter((r) => (r[5] ?? "").startsWith("continued:"))
+    .map((r) => r[4].normalize("NFC"));
+  const less = tails.reduce((t, tail) => {
+    const k = t.lastIndexOf(tail);
+    return k < 0 ? t : t.slice(0, k) + t.slice(k + tail.length);
+  }, own.normalize("NFC"));
+  // (the head of the leaf first, where it is printed)
+  return [droppedText(info, leaf, "continued:"), less, droppedText(info, leaf)].join("\n");
 }
 
 function cmdApparatusStatus(book: string): void {
@@ -1662,8 +1710,9 @@ function cmdApparatusStatus(book: string): void {
     let quality = "";
     if (file?.done && existsSync(ocr)) {
       const raw = readText(ocr);
-      // What rule 21 dropped was read too: count it with the file.
-      const b = comparable(readText(path) + "\n" + droppedText(info, leaf), true);
+      // What rule 21 dropped was read too: count it with the file (and a
+      // note across two leaves with the leaf that prints each part).
+      const b = comparable(readAsFile(info, leaf), true);
       const d = editDistance(comparable(raw, false), b);
       const c = editDistance(comparable(normalizeOcr(raw, ocrOpts(info, leaf)).text, false), b);
       chars += b.length;
