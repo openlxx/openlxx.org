@@ -3,6 +3,7 @@ import {
   alignmentProblem,
   carryOver,
   coverage,
+  formKey,
   leftToAlign,
   literalAlignment,
   storedGroups,
@@ -141,5 +142,6 @@ describe("the draft alignment", () => {
       { greek: [], readable: [2], lemmas: null, forms: null, english: "the" },
     ]);
     expect(storedGroups(words, "X", [{ greek: [3], readable: [1] }])[0]!.lemmas).toBe("=ξυζ");
+    expect(formKey({ word: "Θεὸς" })).toBe(formKey({ word: "θεός" }));
   });
 });

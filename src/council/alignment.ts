@@ -150,9 +150,13 @@ export interface GreekWord {
   readonly lemma?: string;
 }
 
-/** A word's form as matched: lower case, NFC. */
+/** A word's form as matched: lower case, NFC, a grave accent as the acute it stands for (θεὸς, θεός). */
 export const formKey = (w: Pick<GreekWord, "word">): string =>
-  w.word.normalize("NFC").toLowerCase();
+  w.word
+    .normalize("NFD")
+    .replace(/\u0300/g, "\u0301")
+    .normalize("NFC")
+    .toLowerCase();
 
 /** A word's lemma as matched; a word with no lemma is matched by its form. */
 export const lemmaKey = (w: GreekWord): string => w.lemma?.normalize("NFC") ?? `=${formKey(w)}`;
