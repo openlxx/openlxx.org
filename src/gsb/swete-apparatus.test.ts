@@ -59,7 +59,8 @@ describe("parseApparatus", () => {
   });
 
   it("refuses a version or the Three (rule 21), a reading with no witness, a bad line", () => {
-    const f = parse("1:1 εν] ενι Syr | εν] ενι α′ | εν] ενι\nnot a ref\n");
+    // (a line of one note: since round 10 the last of several, all Greek, is unattributed)
+    const f = parse("1:1 εν] ενι Syr | εν] ενι α′\nnot a ref\n1:2 εν] ενι\n");
     expect(f.problems.join("\n")).toMatch(/Syr is not a Greek manuscript/);
     expect(f.problems.join("\n")).toMatch(/α′ is not a Greek manuscript/);
     expect(f.problems.join("\n")).toMatch(/a reading with no witness: ενι/);
@@ -2131,5 +2132,177 @@ describe("a count after the word it counts (#218, tooling round 9)", () => {
     expect(parse("1:1 x] α′ ψαλμοι ρν′ A\n").problems.join()).toMatch(
       /α′ is not a Greek manuscript/
     );
+  });
+});
+
+describe("the last few leaves (#218, tooling round 10)", () => {
+  const rows = (verse: string, line: string) =>
+    apparatusRows(
+      "x",
+      [[1, parse(line + "\n")]],
+      new Map([[line.split(" ")[0].split(/[-,]/)[0], verse]])
+    ).rows.map((r) => `${r[7]} ${r[9]} ${r[10]} ${r[11]} ${r[12]} ${r[13]} ${r[14]}`.trim());
+  const clean = (line: string) => {
+    const f = parse(line + "\n");
+    expect(f.problems).toEqual([]);
+    return f;
+  };
+
+  it("reads `tit om ...` with no lemma as what a witness omits of the title (Jer 21:1)", () => {
+    expect(clean("21:1 tit om παρα Κυριου Q").lines[0].notes[0]).toEqual({
+      lemma: [],
+      ours: false,
+      lemmaWitnesses: [],
+      readings: [{ op: "om", words: ["παρα", "Κυριου"], witnesses: ["Q"], marks: ["tit"] }],
+    });
+  });
+
+  it("gives an ending set close to `*` and raised Latin the `*` siglum before it (Isa 40:28)", () => {
+    expect(rows("πεινάσει", "40:28 πεινασει] πιναση ℵ*ᵗˣᵗ (-σι* ᶜᵒᵐᵐ -σει ℵᶜ·ᵇ)")).toEqual([
+      "1 ℵ*ᵗˣᵗ substitution  πιναση  ok",
+      "1 ℵ* ᶜᵒᵐᵐ substitution  -σι  ok",
+      "1 ℵᶜ·ᵇ agrees  -σει  ok",
+    ]);
+    // with no such siglum before, no manuscript is supplied
+    expect(
+      parse("1:1 x] (-σι* ᶜᵒᵐᵐ -σει ℵᶜ·ᵇ)\n").lines[0].notes[0].readings.flatMap((r) => r.witnesses)
+    ).toEqual(["ℵᶜ·ᵇ"]);
+  });
+
+  it("reads `(de Q* φ tantum superest)` as Q*'s remark (Isa 51:7)", () => {
+    expect(rows("φαυλισμῷ", "51:7 {φαυλισμῷ} φαυλισμω Qᵃ (de Q* φ tantum superest)")).toEqual([
+      "1 Qᵃ agrees  φαυλισμω  ok",
+      "1 Q* remark  φ de tantum superest ok",
+    ]);
+  });
+
+  it("reads `: ς rurs ras` after a hand as that hand's remark (Isa 51:22, 52:4)", () => {
+    expect(rows("οὕτως", "51:22 {οὕτως} ουτω ℵ* (-τως ℵᶜ·ᵃ: ς rurs ras)")).toEqual([
+      "1 ℵ* substitution  ουτω  ok",
+      "1 ℵᶜ·ᵃ agrees  -τως : ς rurs ras ok",
+    ]);
+  });
+
+  it("gives a bare reading to the one witness of a letter-correction after it (Jer 8:17)", () => {
+    expect(rows("ἐπᾷσαι,", "8:17 επασαι] επιλησαι A* επιλαλησαι (λα superscr A¹)")).toEqual([
+      "1 A* substitution  επιλησαι  ok",
+      "1 A¹ substitution  επιλαλησαι (λα superscr) ok",
+    ]);
+    // not when a witness follows to own it
+    expect(rows("ἐπᾷσαι,", "8:17 επασαι] επιλαλησαι (λα superscr A¹) Q")).toEqual([
+      "1 Q substitution  επιλαλησαι  ok",
+      "1 A¹ remark  λα superscr ok",
+    ]);
+  });
+
+  it("reads `om X (hab W)` with no omitting witness as unattributed, W agreeing (Jer 16:10)", () => {
+    expect(rows("Κύριος", "16:10 om Κυριος (hab ℵᶜ·ᵃ⁽?⁾ ⁽ᵐᵍ⁾)")).toEqual([
+      "1  omission om Κυριος  unattributed",
+      "1 ℵᶜ·ᵃ⁽?⁾ ⁽ᵐᵍ⁾ agrees   hab ok",
+    ]);
+    // an omission with no witness and none restoring it is still refused
+    expect(parse("16:10 om Κυριος\n").problems.join()).toMatch(/no witness/);
+  });
+
+  it("reads `εν Ακ.` before a siglum as a witness's spelling, `Ακ.` heading a reading as Aquila (Jer 30:4)", () => {
+    expect(
+      clean("30:4 εν τοις π. Ενακειμ (εν Ακ. Bᵇ)] om Εν. ℵ*").lines[0].notes[0].readings.at(-1)
+    ).toMatchObject({ words: ["εν", "Ακ."], witnesses: ["Bᵇ"] });
+    expect(parse("1:1 x] Ακ. αυτου F\n").problems.join()).toMatch(/Ακ\. is not a Greek manuscript/);
+  });
+
+  it("reads Daniel's sign and `(om 87)` as 87 lacking the sign (Dan 3:15, 3:42)", () => {
+    expect(rows("τῇ χρυσῇ", "3:15 {τῇ χρυσῇ} ÷ (om 87) τη χρυση 87ᵛⁱᵈ")).toEqual([
+      "1-2 87ᵛⁱᵈ agrees  τη χρυση (om ÷) ok",
+    ]);
+    expect(rows("ἔλεος", "3:42 {ἔλεος} ※ (om 87) ελεος 87")).toEqual([
+      "1 87 agrees  ελεος (om ※) ok",
+    ]);
+  });
+
+  it("reads 87's sign placed partway into a reading as a mark, one row (Dan 2:5, 2:18)", () => {
+    expect(
+      rows(
+        "Ὁ λόγος ἀπ᾽ ἐμοῦ ἀπέστη·",
+        "2:5 {ὁ λόγος ἀπ᾽ ἐμοῦ ἀπέστη} ※ ο λογος απ εμου (※ 87) απεστη 87"
+      )
+    ).toEqual(["1-5 87 agrees  ο λογος απ εμου απεστη ※ (※ 87) ok"]);
+    expect(
+      rows(
+        "καὶ τιμωρίαν ζητῆσαι",
+        "2:18 {καὶ τιμωρίαν ζητῆσαι} ÷ και τιμωριαν (superscr ÷ 87) ζητησαι 87"
+      )
+    ).toEqual(["1-3 87 agrees  και τιμωριαν ζητησαι ÷ (superscr ÷ 87) ok"]);
+  });
+
+  it("reads a Greek capital written over an erasure as a letter, not a siglum (Jer 41:16)", () => {
+    expect(rows("Γαβαών,", "48:16 Γαβαων] Γ sup ras B? (prius Ψ)")).toEqual([
+      "1 B? agrees  Γ sup ras (prius Ψ) ok",
+    ]);
+    expect(clean("1:1 x] Γ rescr A").lines[0].notes[0].readings[0].witnesses).toEqual(["A"]);
+  });
+
+  it("reads a point set close before the stroke after a siglum as two notes (Jer 51:8)", () => {
+    expect(
+      clean("51:8 om εν A.| om πασιν Q").lines[0].notes.map((n) => n.readings[0].witnesses)
+    ).toEqual([["A"], ["Q"]]);
+  });
+
+  it("reads `N bis,` inside an item list as verses, never sigla (Ezek 46:5)", () => {
+    const f = parse("# collated AQ\n46:5 μαναα] μαννα A: item 7, 11, 14 bis, 15, 20\n");
+    expect(f.problems).toEqual([]);
+    expect(f.lines[0].notes[0].readings.flatMap((r) => r.witnesses)).toEqual(["A"]);
+  });
+
+  it("reads the Psalms of Solomon's primed numerals as numbers and a colon after lower-case sigla (Ps Sol)", () => {
+    const pssol = (line: string) => parseApparatus(HEAD + line + "\n", { lowerSigla: true });
+    expect(pssol("inscr α′ om r").problems).toEqual([]);
+    const f = pssol("8:1 η′ clrᶜᵒʳʳ] ζ′ hpv θ′ r*\n8:3 {εἶπα} ειπον chlmpv: item 7");
+    expect(f.problems).toEqual([]);
+    expect(f.lines[0].notes[0].readings.map((r) => [r.words, r.witnesses])).toEqual([
+      [["ζ′"], ["h", "p", "v"]],
+      [["θ′"], ["r*"]],
+    ]);
+    expect(f.lines[1].notes[0].readings[0].witnesses).toEqual(["c", "h", "l", "m", "p", "v"]);
+    // elsewhere the Three are still refused
+    expect(parse("1:1 x] α′ om B\n").problems.join()).toMatch(/α′ is not a Greek manuscript/);
+  });
+
+  it("reads the last note of several with no siglum as unattributed, never borrowing (Ezek 22:26, 33:24)", () => {
+    expect(
+      rows("ἐβεβηλούμην", "22:26 x] y A | εβεβηλουμην] τα σαββατα μου εβεβηλουν").slice(-1)
+    ).toEqual(["1  substitution  τα σαββατα μου εβεβηλουν  unattributed"]);
+    const f = clean("33:24 τας ηρημωμενας (τας ηρημωμεν sup ras Aᵃ)] | om εσμεν Qᵃ");
+    expect(f.lines[0].notes.map((n) => n.readings.flatMap((r) => r.witnesses))).toEqual([
+      ["Aᵃ"],
+      ["Qᵃ"],
+    ]);
+  });
+
+  it("gives `bis` in an item list to its number only (Ezek 44:10)", () => {
+    const f = parse("44:10 {λήμψονται} ληψονται BᵇQᵃ: item 13, 22 bis\n");
+    const verses = new Map([
+      ["44:10", "καὶ λήμψονται"],
+      ["44:13", "λήμψονται"],
+      ["44:22", "λήμψονται λήμψονται"],
+    ]);
+    expect(
+      apparatusRows("x", [[1, f]], verses).rows.map((r) => `${r[1]} ${r[7]} ${r[9]} ${r[14]}`)
+    ).toEqual([
+      "44:10 2 Bᵇ ok",
+      "44:10 2 Qᵃ ok",
+      "44:13 1 Bᵇ ok",
+      "44:13 1 Qᵃ ok",
+      "44:22 1 Bᵇ ok",
+      "44:22 2 Bᵇ ok",
+      "44:22 1 Qᵃ ok",
+      "44:22 2 Qᵃ ok",
+    ]);
+  });
+
+  it("reads `in notis` after the edition's siglum as its remark (Dan 3:47)", () => {
+    expect(rows("διεχεῖτο", "3:47 {διεχεῖτο} δεηχειτο 87ᵉᵈ διηχ. in notis")).toEqual([
+      "1 87ᵉᵈ substitution  δεηχειτο διηχ. in notis ok",
+    ]);
   });
 });
