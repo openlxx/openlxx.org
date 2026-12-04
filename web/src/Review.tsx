@@ -806,6 +806,7 @@ function Write({
       <form method="post" action={`${here}#versions`} className="account-form version-form">
         <input type="hidden" name="_csrf" value={csrf} />
         <input type="hidden" name="base" value={view.draft?.base ?? newest?.number ?? 0} />
+        <input type="hidden" name="from" value={shown?.number ?? 0} />
         <div className="field">
           <label htmlFor="text">Readable English</label>
           <p className="hint" id="text-hint">

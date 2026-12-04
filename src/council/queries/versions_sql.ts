@@ -6,8 +6,8 @@ interface Client {
 
 export const insertVersionQuery = `-- name: InsertVersion :one
 
-INSERT INTO versions (ref, number, text, author)
-SELECT $1, coalesce(max(number), 0) + 1, $2, $3
+INSERT INTO versions (ref, number, text, author, aligned)
+SELECT $1, coalesce(max(number), 0) + 1, $2, $3, $4
 FROM versions WHERE ref = $1
 ON CONFLICT (ref, number) DO NOTHING
 RETURNING number`;
@@ -16,6 +16,7 @@ export interface InsertVersionArgs {
     ref: string;
     text: string;
     author: number;
+    aligned: boolean;
 }
 
 export interface InsertVersionRow {
@@ -25,7 +26,7 @@ export interface InsertVersionRow {
 export async function insertVersion(client: Client, args: InsertVersionArgs): Promise<InsertVersionRow | null> {
     const result = await client.query({
         text: insertVersionQuery,
-        values: [args.ref, args.text, args.author],
+        values: [args.ref, args.text, args.author, args.aligned],
         rowMode: "array"
     });
     if (result.rows.length !== 1) {
@@ -66,7 +67,7 @@ export async function newestVersion(client: Client, args: NewestVersionArgs): Pr
 }
 
 export const listVersionsQuery = `-- name: ListVersions :many
-SELECT v.ref, v.number, v.text, u.display_name AS author, v.created_at
+SELECT v.ref, v.number, v.text, u.display_name AS author, v.created_at, v.aligned
 FROM versions v
 JOIN users u ON u.id = v.author
 WHERE v.ref = ANY($1::text[])
@@ -82,6 +83,7 @@ export interface ListVersionsRow {
     text: string;
     author: string;
     createdAt: Date;
+    aligned: boolean;
 }
 
 export async function listVersions(client: Client, args: ListVersionsArgs): Promise<ListVersionsRow[]> {
@@ -96,7 +98,62 @@ export async function listVersions(client: Client, args: ListVersionsArgs): Prom
             number: row[1],
             text: row[2],
             author: row[3],
-            createdAt: row[4]
+            createdAt: row[4],
+            aligned: row[5]
+        };
+    });
+}
+
+export const insertAlignmentQuery = `-- name: InsertAlignment :exec
+INSERT INTO alignment_groups (ref, number, ord, greek, readable, lemmas, forms, english)
+SELECT $1, $2, g.ord - 1,
+       ARRAY(SELECT jsonb_array_elements_text(g.value->'greek')::int),
+       ARRAY(SELECT jsonb_array_elements_text(g.value->'readable')::int),
+       g.value->>'lemmas', g.value->>'forms', g.value->>'english'
+FROM jsonb_array_elements($3::jsonb) WITH ORDINALITY AS g (value, ord)`;
+
+export interface InsertAlignmentArgs {
+    ref: string;
+    number: number;
+    groups: any;
+}
+
+export async function insertAlignment(client: Client, args: InsertAlignmentArgs): Promise<void> {
+    await client.query({
+        text: insertAlignmentQuery,
+        values: [args.ref, args.number, args.groups],
+        rowMode: "array"
+    });
+}
+
+export const listAlignmentQuery = `-- name: ListAlignment :many
+SELECT ref, number, greek, readable FROM alignment_groups
+WHERE ref = ANY($1::text[])
+ORDER BY ref, number, ord`;
+
+export interface ListAlignmentArgs {
+    refs: string[];
+}
+
+export interface ListAlignmentRow {
+    ref: string;
+    number: number;
+    greek: number[];
+    readable: number[];
+}
+
+export async function listAlignment(client: Client, args: ListAlignmentArgs): Promise<ListAlignmentRow[]> {
+    const result = await client.query({
+        text: listAlignmentQuery,
+        values: [args.refs],
+        rowMode: "array"
+    });
+    return result.rows.map(row => {
+        return {
+            ref: row[0],
+            number: row[1],
+            greek: row[2],
+            readable: row[3]
         };
     });
 }

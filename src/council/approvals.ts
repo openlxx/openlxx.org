@@ -38,7 +38,7 @@ function forget<T>(ref: string | null, result: T): T {
  * Runs FN in one transaction. On a pool, on a client of its own; on a client
  * (tests, already in a transaction), on that client.
  */
-async function inTransaction<T>(db: Db, fn: (tx: Db) => Promise<T>): Promise<T> {
+export async function inTransaction<T>(db: Db, fn: (tx: Db) => Promise<T>): Promise<T> {
   if (!(db instanceof pg.Pool)) return fn(db);
   const client = await db.connect();
   try {

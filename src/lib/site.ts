@@ -16,7 +16,7 @@ import {
 import { countActiveMembers, countProgress } from "../council/queries/review_sql.js";
 import { listComments, listThreads } from "../council/queries/threads_sql.js";
 import { listVersions } from "../council/queries/versions_sql.js";
-import { cleanVersion, saveVersion, versionProblem } from "../council/versions.js";
+import { cleanVersion, draftAlignment, saveVersion, versionProblem } from "../council/versions.js";
 import type Dependencies from "./dependencies.js";
 import type Request from "./rest/request.js";
 
@@ -254,7 +254,7 @@ export interface ReviewItem {
   /** Its id on the chapter's page ("genesis-1-1"). */
   anchor?: string;
   ref?: string;
-  words?: { n: number; word: string }[];
+  words?: { n: number; word: string; lemma?: string }[];
   segments?: { text: string; ns: number[] }[];
 }
 
@@ -517,19 +517,24 @@ export const reviewHandler = (pages: ReviewPages): express.RequestHandler =>
  * the member back to the verse to see it. A refused save shows the form again.
  */
 export const saveVersionHandler = (pages: ReviewPages): express.RequestHandler =>
-  reviewRoute(pages, async (req, res, show, ref) => {
+  reviewRoute(pages, async (req, res, show, ref, item) => {
     const body = (req.body ?? {}) as Record<string, unknown>;
     const text = cleanVersion(typeof body.text === "string" ? body.text : "");
     const base = Math.max(0, Math.trunc(Number(body.base)) || 0);
+    // The version the text was written from: its alignment carries over (#199).
+    const from = Math.max(0, Math.trunc(Number(body.from)) || 0);
     const error = versionProblem(text);
     if (error || !ref) {
       await show({ draft: { text, base, error: error ?? "This verse can't be edited." } }, 400);
       return;
     }
-    const { number, saved } = await saveVersion((req as Request<Dependencies>).deps.council, {
+    const db = (req as Request<Dependencies>).deps.council;
+    const verse = { ref, words: item?.words ?? [], segments: item?.segments ?? [] };
+    const { number, saved } = await saveVersion(db, {
       ref,
       text,
       author: res.locals.member!.id,
+      alignment: await draftAlignment(db, verse, text, from),
     });
     const query = saved ? `saved=${number}&base=${base}` : `unchanged=${number}`;
     res.redirect(303, `${req.originalUrl.split("?")[0]}?${query}#versions`);
