@@ -1,0 +1,10 @@
+book	scan	leaf	line	text	basis
+gen	theoldtestamenti00unknuoft	128	3	{τέσσερα} τεσσαρ. Bᵃᵇ (item 28)	ambiguous: format: supplied τέσσερα (47:24); Swete's (item 28) means Bᵃᵇ's same spelling τεσσαρ- in τεσσεράκοντα at 47:28, which the supplied lemma cannot match there (row unmatched)
+gen	theoldtestamenti00unknuoft	128	7	(om ετη 2° Bᵃᵇ)	ambiguous: format: ετη 2° is the second ετη of B*'s reading (Bᵃᵇ deletes the added one, giving our text); the parser gives Bᵃᵇ an omission of our ἔτη
+gen	theoldtestamenti00unknuoft	128	10	𝐷 + 𝐷ˢⁱˡ	ambiguous: format: image (4x) 𝐷 + 𝐷ˢⁱˡ, as (+ 𝐷ˢⁱˡ) on leaf 124; the parser gives 𝐷ˢⁱˡ an addition with no words
+gen	theoldtestamenti00unknuoft	128	6	Bᵃᵇ ᵐᵍAF	image (4x): ᵐᵍ spaced after Bᵃᵇ, AF close
+gen	theoldtestamenti00unknuoft	128	9	(ανηγ.... D)	image (2x): roman D in the parentheses; the other D on the leaf italic
+gen	theoldtestamenti00unknuoft	128	5	{τῷ Φαραὼ ἀποπεμπτοῦν}	supplied: the witnesses give the same words in another order (F and 𝐷 with fewer)
+gen	theoldtestamenti00unknuoft	128	8	{μή με θάψαι}	supplied: the witnesses give the same words in another order (F and 𝐷 with fewer)
+gen	theoldtestamenti00unknuoft	128	10	{Ὤφθη μοι ὁ θεός μου}	supplied: the witnesses give the same words in another order (F and 𝐷 with fewer)
+gen	theoldtestamenti00unknuoft	128	10	{ἐν Λοῦζα ἐν γῇ Χανάαν}	supplied: the witnesses give the same words in another order (F and 𝐷 with fewer)

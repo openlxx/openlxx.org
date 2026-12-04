@@ -1,0 +1,534 @@
+book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks	status
+eccl	1:2	500	1	1	ματαιοτης 2°	1:2	6	ματαιότης	ℵ	substitution		μανταιοτης		ok
+eccl	1:3	500	2	1	{περισσεία}	1:3	2	περισσεία	A	substitution		περισσια		ok
+eccl	1:3	500	2	1	{περισσεία}	1:3	2	περισσεία	C	substitution		περισσια		ok
+eccl	1:3	500	2	2	ω	1:3	9	ᾧ	ℵ	addition	pr	εν		ok
+eccl	1:5	500	3	1	και 1°	1:5	1	καὶ	C	omission	om	και	1°	ok
+eccl	1:5	500	3	2	{αὐτὸς ἀνατέλλων}	1:5	15-16	αὐτὸς ἀνατέλλων	ℵ	transposition		ανατελλων αυτος		ok
+eccl	1:5	500	3	2	{αὐτὸς ἀνατέλλων}	1:5	15-16	αὐτὸς ἀνατέλλων	A	transposition		ανατελλων αυτος		ok
+eccl	1:5	500	3	2	{αὐτὸς ἀνατέλλων}	1:5	15-16	αὐτὸς ἀνατέλλων	C	transposition		ανατελλων αυτος		ok
+eccl	1:6	500	4	1	{βορρᾶν}	1:6	7	βορρᾶν·	A	substitution		βορρα		ok
+eccl	1:7	500	5	1	{ἐμπιμπλαμένη}	1:7	13	ἐμπιμπλαμένη·	Bᵇ	substitution		εμπιπλαμενη		ok
+eccl	1:7	500	5	1	{ἐμπιμπλαμένη}	1:7	13	ἐμπιμπλαμένη·	ℵ	substitution		εμπιπλαμενη		ok
+eccl	1:7	500	5	1	{ἐμπιμπλαμένη}	1:7	13	ἐμπιμπλαμένη·	A	substitution		εμπιπλαμενη		ok
+eccl	1:7	500	5	1	{ἐμπιμπλαμένη}	1:7	13	ἐμπιμπλαμένη·	C	substitution		ενπιπλ.		ok
+eccl	1:7	500	5	2	τοπον	1:7	15	τόπον	C	addition	pr	τον		ok
+eccl	1:7	500	5	3	οι χειμ. 2°	1:7	16-17	οἱ χείμαρροι	ℵ	addition	pr	ου		ok
+eccl	1:7	500	5	3	οι χειμ. 2°	1:7	16-17	οἱ χείμαρροι	A	addition	pr	ου		ok
+eccl	1:7	500	5	3	οι χειμ. 2°	1:7	16-17	οἱ χείμαρροι	C	addition	pr	ου		ok
+eccl	1:7	500	5	4	του πορευθηναι	1:7	22-23	τοῦ πορευθῆναι.	ℵ	omission	om	του		ok
+eccl	1:8	500	6	1	{ἔγκοποι}	1:8	4	ἔγκοποι·	ℵ	substitution		ενκοποι		ok
+eccl	1:8	500	6	2	ου πλησθησεται	1:8	11-12	οὐ πλησθήσεται	ℵ	substitution		ουκ εμπλησθησεται		ok
+eccl	1:8	500	6	2	ου πλησθησεται	1:8	11-12	οὐ πλησθήσεται	A	substitution		ουκ εμπλησθησεται		ok
+eccl	1:8	500	6	2	ου πλησθησεται	1:8	11-12	οὐ πλησθήσεται	C	substitution		ουκ εμπλησθησεται		ok
+eccl	1:8	500	6	3	ου πληρωθησεται	1:8	17-18	οὐ πληρωθήσεται	ℵ	substitution		ουκ εμπλησθησεται		ok
+eccl	1:8	500	6	3	ου πληρωθησεται	1:8	17-18	οὐ πληρωθήσεται	C?	agrees		πληρω	rescr	ok
+eccl	1:8	500	6	4	{ἀκροάσεως}	1:8	21	ἀκροάσεως.	C	substitution		αποκροασεως		ok
+eccl	1:9	501	1	1	γεγονος	1:9	3	γεγονός;	A	substitution		γενος		ok
+eccl	1:9	501	1	2	πεποιημενον	1:9	10	πεποιημένον;	ℵ*	substitution		ποιησομενον		ok
+eccl	1:9	501	1	2	πεποιημενον	1:9	10	πεποιημένον;	ℵᶜ·ᵃ	agrees		πεποιημ.		ok
+eccl	1:10	501	2	1	ηδη	1:10	9	ἤδη	ℵᶜ·ᵃ	addition	pr	αυτο		ok
+eccl	1:10	501	2	2	εν	1:10	11	ἐν	A	omission	om	εν		ok
+eccl	1:10	501	2	3	{ἔμπροσθεν}	1:10	17	ἔμπροσθεν	C	substitution		ενπροσθεν		ok
+eccl	1:11	501	3	1	εσται	1:11	12	ἔσται	A	substitution		εστιν		ok
+eccl	1:11	501	3	1	εσται	1:11	12	ἔσται	C	substitution		εστιν		ok
+eccl	1:11	501	3	2	αυτων	1:11	13	αὐτῶν	C	substitution		αυτοις		ok
+eccl	1:11	501	3	3	γενησομενων	1:11	17	γενησομένων	A	substitution		γενηθησομενων		ok
+eccl	1:12	501	4	1	επι	1:12	5	ἐπὶ	C	omission	om	επι		ok
+eccl	1:13	501	5	1	περι	1:13	14	περὶ	ℵ*	substitution		υπερ		ok
+eccl	1:13	501	5	1	περι	1:13	14	περὶ	ℵᶜ·ᵃ	agrees		περι		ok
+eccl	1:13	501	5	2	{γινομένων}	1:13	17	γινομένων	ℵ	substitution		γενομενων		ok
+eccl	1:13	501	5	2	{γινομένων}	1:13	17	γινομένων	A	substitution		γενομενων		ok
+eccl	1:13	501	5	2	{γινομένων}	1:13	17	γινομένων	C	substitution		γενομενων		ok
+eccl	1:13	501	5	3	ουρανον	1:13	20	οὐρανόν,	ℵᶜ·ᵃ	substitution		ηλιον		ok
+eccl	1:13	501	5	4	{ὅτι ... τοῦ}	1:13	21-31	ὅτι περισπασμὸν πονηρὸν ἔδωκεν ὁ θεὸς τοῖς υἱοῖς τῶν ἀνθρώπων τοῦ	Cᵃ	agrees		οτι ... του	rescr	ok
+eccl	1:13	501	5	5	πονηρον	1:13	23	πονηρὸν	B	agrees			seq ras in	ok
+eccl	1:13	501	5	6	των ανθρωπων	1:13	29-30	τῶν ἀνθρώπων	A	substitution		του αν̅ο̅υ̅		ok
+eccl	1:13	501	5	6	των ανθρωπων	1:13	29-30	τῶν ἀνθρώπων	C	substitution		του αν̅ο̅υ̅	(του...υ)	ok
+eccl	1:13	501	5	7	περισπασθαι	1:13	32	περισπᾶσθαι	ℵ	substitution		περισπασθηναι		ok
+eccl	1:14	501	6	1	{εἶδον}	1:14	1	εἶδον	A	substitution		ιδον		ok
+eccl	1:14	501	6	2	συν παντα	1:14	2-3	σὺν πάντα	A	substitution		συμπαντα		ok
+eccl	1:14	501	6	2	συν παντα	1:14	2-3	σὺν πάντα	C	substitution		συμπαντα		ok
+eccl	1:14	501	6	3	τα ποιηματα τα πεποιημενα	1:14	4-7	τὰ ποιήματα τὰ πεποιημένα	ℵ*	substitution		τα ποιημενα		ok
+eccl	1:14	501	6	3	τα ποιηματα τα πεποιημενα	1:14	4-7	τὰ ποιήματα τὰ πεποιημένα	ℵ¹	substitution		τα πεπ.		ok
+eccl	1:14	501	6	3	τα ποιηματα τα πεποιημενα	1:14	4-7	τὰ ποιήματα τὰ πεποιημένα	ℵᶜ·ᵃ	agrees		τα ποιημ. τα πεπ.		ok
+eccl	1:14	501	6	4	{προαίρεσις}	1:14	17	προαίρεσις	A	substitution		προαιρεσεις		ok
+eccl	1:15	501	7	1	επικοσμηθηναι	1:15	4	ἐπικοσμηθῆναι,	ℵᶜ·ᵃ	substitution		του επικοσμ.		ok
+eccl	1:15	501	7	1	επικοσμηθηναι	1:15	4	ἐπικοσμηθῆναι,	A	substitution		του κοσμηθηναι		ok
+eccl	1:15	501	7	2	αριθμηθηναι	1:15	9	ἀριθμηθῆναι.	A	addition	pr	του		ok
+eccl	1:16	501	8	1	τω λεγειν	1:16	7-8	τῷ λέγειν	ℵ	substitution		του λεγειν		ok
+eccl	1:16	501	8	2	{Ἐγὼ ἰδοὺ}	1:16	9-10	Ἐγὼ ἰδοὺ	ℵ	transposition		ιδου εγω		ok
+eccl	1:16	501	8	3	{προσέθηκα}	1:16	13	προσέθηκα	ℵ	substitution		προεθηκα		ok
+eccl	1:16	501	8	4	οι	1:16	17	οἳ	ℵ	substitution		οις		ok
+eccl	1:17	501	9	1	καρδια	1:16	24	καρδία	ℵ*	substitution		καρδιαν		ok
+eccl	1:17	501	9	1	καρδια	1:16	24	καρδία	ℵᶜ·ᵃ	substitution		-δια		ok
+eccl	1:17	501	9	2	{εἶδεν}	1:16	26	εἶδεν	A	substitution		ιδεν		ok
+eccl	1:17	502	1	1	γνωναι	1:17	6	γνῶναι	ℵ	substitution		επιγνωναι		ok
+eccl	1:17	502	1	2	εγω	1:17	14	ἐγώ.	A	omission	om	εγω		ok
+eccl	1:17	502	1	3	τουτ	1:17	18	τοῦτ᾽	ℵ	substitution		τουτο		ok
+eccl	1:17	502	1	3	τουτ	1:17	18	τοῦτ᾽	A	substitution		τουτο		ok
+eccl	1:18	502	2	1	προστιθεις	1:18	9	προστιθεὶς	ℵ	substitution		προσθεις		ok
+eccl	1:18	502	2	1	προστιθεις	1:18	9	προστιθεὶς	A	substitution		προτηθεις		ok
+eccl	1:18	502	2	2	γνωσιν	1:18	10	γνῶσιν	A	substitution		γνωσει		ok
+eccl	2:2	502	3	1	περιφοραν	2:2	4	περιφοράν,	Bᵃ ᵐᵍ	remark		κινησιν	adnot	ok
+eccl	2:3	502	4	1	ωδηγησεν	2:3	16	ὡδήγησεν	ℵᶜ·ᵃ	addition	+	με		ok
+eccl	2:3	502	4	2	κρατησαι	2:3	21	κρατῆσαι	ℵᶜ·ᵃ	substitution		κρατιν		ok
+eccl	2:3	502	4	3	επ	2:3	22	ἐπ᾽	ℵ	substitution		επι		ok
+eccl	2:3	502	4	4	των ανθρωπων	2:3	32-33	τῶν ἀνθρώπων	A	substitution		του αν̅ο̅υ̅		ok
+eccl	2:3	502	4	5	αριθμον	2:3	39	ἀριθμὸν	ℵᶜ·ᵃ	substitution		εν αριθμω		ok
+eccl	2:6	502	5	1	βλαστωντα	2:6	10	βλαστῶντα·	ℵ	addition	+	ξυλα		ok
+eccl	2:6	502	5	1	βλαστωντα	2:6	10	βλαστῶντα·	A	addition	+	ξυλα		ok
+eccl	2:7	502	6	1	{κτῆσις}	2:7	11	κτῆσις	A	substitution		κτησεις		ok
+eccl	2:7	502	6	2	πολλη	2:7	15	πολλὴ	ℵ*	omission	om	πολλη		ok
+eccl	2:7	502	6	2	πολλη	2:7	15	πολλὴ	ℵᶜ·ᵃ	agrees			hab	ok
+eccl	2:7	502	6	3	υπερ	2:7	18	ὑπὲρ	ℵ*	addition	pr	εις		ok
+eccl	2:7	502	6	3	υπερ	2:7	18	ὑπὲρ	ℵ¹ ᶜ·ᵃ	agrees			om	ok
+eccl	2:8	502	7	1	γε 2°	2:8	7	γε	ℵ	omission	om	γε	2°	ok
+eccl	2:8	503	1	1	εντρυφηματα (εν τρυφη μετα B*ᵛⁱᵈ)	2:8	20	ἐντρυφήματα	Bᵃ?ᵇ	agrees				ok
+eccl	2:8	503	1	1	εντρυφηματα (εν τρυφη μετα B*ᵛⁱᵈ)	2:8	20	ἐντρυφήματα	ℵᶜ·ᵃ	agrees				ok
+eccl	2:8	503	1	1	εντρυφηματα (εν τρυφη μετα B*ᵛⁱᵈ)	2:8	20	ἐντρυφήματα	A	agrees				ok
+eccl	2:8	503	1	1	εντρυφηματα (εν τρυφη μετα B*ᵛⁱᵈ)	2:8	20	ἐντρυφήματα	ℵ	addition	pr	και		ok
+eccl	2:8	503	1	1	εντρυφηματα (εν τρυφη μετα B*ᵛⁱᵈ)	2:8	20	ἐντρυφήματα	A	addition	pr	και		ok
+eccl	2:8	503	1	1	εντρυφηματα (εν τρυφη μετα B*ᵛⁱᵈ)	2:8	20	ἐντρυφήματα	B*ᵛⁱᵈ	substitution		εν τρυφη μετα		ok
+eccl	2:8	503	1	2	ανθρωπων	2:8	22	ἀνθρώπων,	ℵ	substitution		του αν̅ο̅υ̅		ok
+eccl	2:8	503	1	2	ανθρωπων	2:8	22	ἀνθρώπων,	A	substitution		του αν̅ο̅υ̅		ok
+eccl	2:8	503	1	3	οινοχοον	2:8	23	οἰνοχόον	ℵᶜ·ᵃ	substitution		οινοχοους		ok
+eccl	2:8	503	1	3	οινοχοον	2:8	23	οἰνοχόον	A	substitution		οινοχοους		ok
+eccl	2:9	503	2	1	απο	2:9	9	ἀπὸ	ℵ	omission	om	απο		ok
+eccl	2:9	503	2	1	απο	2:9	9	ἀπὸ	A	omission	om	απο		ok
+eccl	2:9	503	2	2	{ἔμπροσθεν}	2:9	10	ἔμπροσθέν	A	substitution		ενπροσθεν		ok
+eccl	2:10	503	3	1	ουκ αφειλον	2:10	8-9	οὐκ ἀφεῖλον	A	substitution		ουχ υφειλον		ok
+eccl	2:10	503	3	2	μου 3°	2:10	20	μου,	ℵ	omission	om	μου	3°	ok
+eccl	2:10	503	3	2	μου 3°	2:10	20	μου,	A	omission	om	μου	3°	ok
+eccl	2:11	503	4	1	ποιημασιν	2:11	6	ποιήμασίν	ℵᶜ·ᵃ	addition	pr	τοις		ok
+eccl	2:11	503	4	1	ποιημασιν	2:11	6	ποιήμασίν	A	addition	pr	τοις		ok
+eccl	2:11	503	4	2	μοχθω	2:11	15	μόχθῳ	A	addition	+	μου		ok
+eccl	2:11	503	4	3	ματαιοτης	2:11	24	ματαιότης	ℵ	addition	pr	παντα		ok
+eccl	2:11	503	4	4	προαιρεσις (-σεις A)	2:11	26	προαίρεσις	ℵ	substitution		περισσεια		ok
+eccl	2:11	503	4	4	προαιρεσις (-σεις A)	2:11	26	προαίρεσις	A	substitution		-σεις		ok
+eccl	2:11	503	4	5	{περισσεία}	2:11	31	περισσεία	A	substitution		περισσια		ok
+eccl	2:12	503	5	1	παραφοραν	2:12	8	παραφορὰν	ℵ	substitution		περιφοραν		ok
+eccl	2:12	503	5	1	παραφοραν	2:12	8	παραφορὰν	A	substitution		περιφοραν		ok
+eccl	2:12	503	5	2	ος	2:12	14	ὃς	A	omission	om	ος		ok
+eccl	2:12	503	5	3	{ἐπελεύσεται}	2:12	15	ἐπελεύσεται	ℵᶜ·ᵃ	substitution		απελευσεται		ok
+eccl	2:12	503	5	4	τα οσα	2:12	19-20	τὰ ὅσα	ℵᶜ·ᵃ⁽ᵛⁱᵈ⁾	substitution		συν οσα		ok
+eccl	2:12	503	5	5	{ἐποίησεν}	2:12	21	ἐποίησεν	A	substitution		εποιησαν		ok
+eccl	2:12	503	5	6	{αὐτήν}	2:12	22	αὐτήν.	ℵ	substitution		αυτη		ok
+eccl	2:13	503	6	1	{εἶδον}	2:13	2	εἶδον	A	substitution		ιδον		ok
+eccl	2:13	503	6	2	εστιν περισσεια	2:13	5-6	ἐστὶν περισσεία	ℵ	substitution		περισσια εστιν		ok
+eccl	2:15	503	7	1	ως	2:15	7	Ὡς	ℵ*	substitution		εως		ok
+eccl	2:15	503	7	1	ως	2:15	7	Ὡς	ℵ?	remark		ε	ras postea inst	ok
+eccl	2:15	504	1	1	μοι	2:15	15	μοι·	ℵᶜ·ᵃ	omission	om	μοι		ok
+eccl	2:15	504	1	2	εσοφισαμην	2:15	19	ἐσοφισάμην;	ℵᶜ·ᵃ	addition	+	εγω		ok
+eccl	2:15	504	1	3	εγω 2°	2:15	20	ἐγὼ	ℵᶜ·ᵃ	addition	+	τοτε		ok
+eccl	2:15	504	1	3	εγω 2°	2:15	20	ἐγὼ	A	addition	+	τοτε		ok
+eccl	2:15	504	1	4	οτι και γε ... λαλει	2:15	26-36	ὅτι καί γε τοῦτο ματαιότης, διότι ὁ ἄφρων ἐκ περισσεύματος λαλεῖ.	ℵ	substitution		διοτι αφρων εκ περισσ. λαλει οτι και γε τουτο ματαιοτης		ok
+eccl	2:15	504	1	4	οτι και γε ... λαλει	2:15	26-36	ὅτι καί γε τοῦτο ματαιότης, διότι ὁ ἄφρων ἐκ περισσεύματος λαλεῖ.	A	substitution		διοτι αφρων εκ περισσ. λαλει οτι και γε τουτο ματαιοτης		ok
+eccl	2:15	504	1	4	οτι και γε ... λαλει	2:15	26-36	ὅτι καί γε τοῦτο ματαιότης, διότι ὁ ἄφρων ἐκ περισσεύματος λαλεῖ.	ℵ*	substitution		ματης		ok
+eccl	2:15	504	1	4	οτι και γε ... λαλει	2:15	26-36	ὅτι καί γε τοῦτο ματαιότης, διότι ὁ ἄφρων ἐκ περισσεύματος λαλεῖ.	ℵᶜ·ᵃ	substitution		ματαιοτης		ok
+eccl	2:16	504	2	1	μνημη	2:16	4	μνήμη	ℵ*	addition	pr	η		ok
+eccl	2:16	504	2	1	μνημη	2:16	4	μνήμη	ℵᶜ·ᵃ	omission	om	η		ok
+eccl	2:16	504	2	2	τον αιωνα	2:16	11-12	τὸν αἰῶνα,	Bᵃᵇ	omission	om	τον		ok
+eccl	2:16	504	2	2	τον αιωνα	2:16	11-12	τὸν αἰῶνα,	ℵ	omission	om	τον		ok
+eccl	2:16	504	2	2	τον αιωνα	2:16	11-12	τὸν αἰῶνα,	A	omission	om	τον		ok
+eccl	2:16	504	2	3	αι ημεραι ερχομεναι	2:16	15-17	αἱ ἡμέραι ἐρχόμεναι	ℵᶜ·ᵃ	substitution		ταις ημεραις ταις επερχομεναις		ok
+eccl	2:16	504	2	3	αι ημεραι ερχομεναι	2:16	15-17	αἱ ἡμέραι ἐρχόμεναι	A	substitution		ταις ημεραις ταις επερχομεναις		ok
+eccl	2:16	504	2	4	ο σοφος	2:16	24-25	ὁ σοφὸς	ℵ	omission	om	ο		ok
+eccl	2:17	504	3	1	παντα	2:17	18	πάντα	ℵ	addition	pr	τα		ok
+eccl	2:17	504	3	1	παντα	2:17	18	πάντα	A	addition	pr	τα		ok
+eccl	2:17	504	3	2	{προαίρεσις}	2:17	21	προαίρεσις	A	substitution		προαιρεσεις		ok
+eccl	2:18	504	4	1	συμπαντα	2:18	4	σύμπαντα	ℵ	substitution		συν παντα		ok
+eccl	2:18	504	4	1	συμπαντα	2:18	4	σύμπαντα	A	substitution		συν παντα		ok
+eccl	2:18	504	4	2	μοχθον	2:18	5	μόχθον	ℵ	addition	pr	τον		ok
+eccl	2:18	504	4	3	κοπιω	2:18	9	κοπιῶ	ℵ	substitution		μοχθω		ok
+eccl	2:18	504	4	3	κοπιω	2:18	9	κοπιῶ	A	substitution		μοχθω		ok
+eccl	2:18	504	4	4	γινομενω	2:18	19	γινομένῳ	A	substitution		γενησομενω		ok
+eccl	2:18	504	4	4	γινομενω	2:18	19	γινομένῳ	C	substitution		γενησομενω		ok
+eccl	2:18	504	4	5	εμε	2:18	21	ἐμέ.	C	substitution		εμου		ok
+eccl	2:19	504	5	1	ει 1°	2:19	4	εἰ	ℵ	substitution		η		ok
+eccl	2:19	504	5	1	ει 1°	2:19	4	εἰ	A	substitution		η		ok
+eccl	2:19	504	5	2	{ἐξουσιάζεται}	2:19	11	ἐξουσιάζεται	C	substitution		εξουσιασεται		ok
+eccl	2:19	504	5	3	και 3°	2:19	18	καὶ	Bᵃᵇ	addition	+	ω		ok
+eccl	2:19	504	5	3	και 3°	2:19	18	καὶ	ℵᶜ·ᵃ	addition	+	ω		ok
+eccl	2:19	504	5	3	και 3°	2:19	18	καὶ	A	addition	+	ω		ok
+eccl	2:19	504	5	3	και 3°	2:19	18	καὶ	C	addition	+	ω		ok
+eccl	2:20	504	6	1	{τὴν καρδίαν}	2:20	6-7	τὴν καρδίαν	ℵ	substitution		τη καρδια		ok
+eccl	2:20	504	6	1	{τὴν καρδίαν}	2:20	6-7	τὴν καρδίαν	A	substitution		τη καρδια		ok
+eccl	2:20	504	6	2	εν	2:20	9	ἐν	A	substitution		επι		ok
+eccl	2:20	504	6	2	εν	2:20	9	ἐν	C	substitution		επι		ok
+eccl	2:20	504	6	3	μοχθω	2:20	11	μόχθῳ	A	addition	pr	τω		ok
+eccl	2:20	504	6	4	μου 2°	2:20	12	μου	A	omission	om	μου	2°	ok
+eccl	2:20	504	6	4	μου 2°	2:20	12	μου	C	omission	om	μου	2°	ok
+eccl	2:21	504	7	1	{ἀνδρείᾳ}	2:21	14	ἀνδρείᾳ·	ℵ	substitution		ανδρια		ok
+eccl	2:21	504	7	1	{ἀνδρείᾳ}	2:21	14	ἀνδρείᾳ·	C	substitution		ανδρια		ok
+eccl	2:21	504	7	2	ω	2:21	17	ᾧ	ℵᶜ·ᵃ	substitution		ος		ok
+eccl	2:21	504	7	2	ω	2:21	17	ᾧ	A	omission	om			ok
+eccl	2:21	504	7	3	{ἐμόχθησεν}	2:21	19	ἐμόχθησεν	C	substitution		εμοχθησα		ok
+eccl	2:21	504	7	4	αυτω 2°	2:21	23	αὐτῷ	A	substitution		αυτον		ok
+eccl	2:21	504	7	4	αυτω 2°	2:21	23	αὐτῷ	C	substitution		αυτον		ok
+eccl	2:22	504	8	1	εν 1°	2:22	3	ἐν	ℵ	omission	om	εν	1°	ok
+eccl	2:22	504	8	1	εν 1°	2:22	3	ἐν	A	omission	om	εν	1°	ok
+eccl	2:22	504	8	1	εν 1°	2:22	3	ἐν	C	omission	om	εν	1°	ok
+eccl	2:22	504	8	2	προαιρεσει	2:22	12	προαιρέσει	ℵ*	addition	pr	τη		ok
+eccl	2:22	504	8	2	προαιρεσει	2:22	12	προαιρέσει	ℵᶜ·ᵃ	agrees			om	ok
+eccl	2:22	505	1	1	ω	2:22	15	ᾧ	ℵ*	omission	om	ω		ok
+eccl	2:22	505	1	1	ω	2:22	15	ᾧ	ℵᶜ·ᵃ	agrees			hab	ok
+eccl	2:24	505	2	1	ανθρωπω	2:24	4	ἀνθρώπῳ,	ℵ	addition	pr	εν		ok
+eccl	2:24	505	2	1	ανθρωπω	2:24	4	ἀνθρώπῳ,	C	addition	pr	τω		ok
+eccl	2:24	505	2	2	ο 1° (ος A*)	2:24	5	ὃ	ℵᶜ·ᵃ	addition	pr	πλην		ok
+eccl	2:24	505	2	2	ο 1° (ος A*)	2:24	5	ὃ	C	addition	pr	ει μη		ok
+eccl	2:24	505	2	2	ο 1° (ος A*)	2:24	5	ὃ	A*	substitution		ος		ok
+eccl	2:24	505	2	3	ο 2°	2:24	8	ὃ	A	omission	om	ο	2°	ok
+eccl	2:24	505	2	4	{εἶδον}	2:24	23	εἶδον	A	substitution		ιδον		ok
+eccl	2:24	505	2	5	εγω	2:24	24	ἐγὼ	C	omission	om	εγω		ok
+eccl	2:26	505	3	1	αυτου	2:26	8	αὐτοῦ	C	substitution		του θ̅υ̅		ok
+eccl	2:26	505	3	2	{ἔδωκεν 2°}	2:26	18	ἔδωκεν	C	substitution		εδωκε	(2°)	ok
+eccl	2:26	505	3	3	του συναγαγειν	2:26	23-24	τοῦ συναγαγεῖν·	ℵ	omission	om	του		ok
+eccl	3:1	505	4	1	ο χρονος	3:1	3-4	ὁ χρόνος,	ℵ*	omission	om	ο		ok
+eccl	3:1	505	4	1	ο χρονος	3:1	3-4	ὁ χρόνος,	ℵᶜ·ᵃ	agrees			hab	ok
+eccl	3:1	505	4	2	και	3:1	5	καὶ	C	omission	om	και		ok
+eccl	3:1	505	4	3	παντι πραγματι τω	3:1	7-9	παντὶ πράγματι τῷ	Bᵃᵇ	transposition		τω παντι πραγματι		ok
+eccl	3:1	505	4	3	παντι πραγματι τω	3:1	7-9	παντὶ πράγματι τῷ	ℵ	transposition		τω παντι πραγματι		ok
+eccl	3:1	505	4	3	παντι πραγματι τω	3:1	7-9	παντὶ πράγματι τῷ	A	transposition		τω παντι πραγματι		ok
+eccl	3:1	505	4	3	παντι πραγματι τω	3:1	7-9	παντὶ πράγματι τῷ	C	transposition		τω παντι πραγματι		ok
+eccl	3:1	505	4	4	ουρανον	3:1	12	οὐρανόν.	ℵᶜ·ᵃ	substitution		ηλιον		ok
+eccl	3:2	505	5	1	καιρος 1°	3:2	1	καιρὸς	ℵ*	addition	pr	και		ok
+eccl	3:2	505	5	1	καιρος 1°	3:2	1	καιρὸς	ℵᶜ·ᵃ	agrees			om	ok
+eccl	3:2	505	5	2	{ἐκτῖλαι}	3:2	14	ἐκτῖλαι	B	substitution		εκτειλαι		ok
+eccl	3:2	505	5	2	{ἐκτῖλαι}	3:2	14	ἐκτῖλαι	A	substitution		εκτειλαι		ok
+eccl	3:2	505	5	2	{ἐκτῖλαι}	3:2	14	ἐκτῖλαι	C	substitution		εκτειλαι		ok
+eccl	3:2	505	5	3	πεφυτευμενον	3:2	15	πεφυτευμένον,	ℵᶜ·ᵃ	addition	pr	το		ok
+eccl	3:2	505	5	3	πεφυτευμενον	3:2	15	πεφυτευμένον,	C	addition	pr	το		ok
+eccl	3:3	505	6	1	οικοδομειν	3:3	14	οἰκοδομεῖν,	ℵ	substitution		οικοδομησαι		ok
+eccl	3:3	505	6	1	οικοδομειν	3:3	14	οἰκοδομεῖν,	A	substitution		οικοδομησαι		ok
+eccl	3:3	505	6	1	οικοδομειν	3:3	14	οἰκοδομεῖν,	C	substitution		οικοδομησαι		ok
+eccl	3:4	505	7	1	γελασαι	3:4	7	γελάσαι,	ℵ*	substitution		γε λαλησαι		ok
+eccl	3:4	505	7	1	γελασαι	3:4	7	γελάσαι,	ℵ¹ ⁽ᵛⁱᵈ⁾ ᶜ·ᵃ ᶠᵒʳᵗ	agrees		γελασαι		ok
+eccl	3:5	505	8	1	περιλημψεως	3:5	18	περιλήμψεως,	A	substitution		περιλημματος		ok
+eccl	3:5	505	8	1	περιλημψεως	3:5	18	περιλήμψεως,	C	substitution		περιλημματος		ok
+eccl	3:8	506	1	1	πολεμου	3:8	9	πολέμου	ℵ*	addition	pr	του		ok
+eccl	3:8	506	1	1	πολεμου	3:8	9	πολέμου	ℵᶜ·ᵃ	agrees			om	ok
+eccl	3:9	506	2	1	{περισσεία}	3:9	2	περισσεία	C	substitution		περισσια		ok
+eccl	3:10	506	3	1	{εἶδον}	3:10	1	εἶδον	A	substitution		ιδον		ok
+eccl	3:10	506	3	1	{εἶδον}	3:10	1	εἶδον	C	substitution		ιδον		ok
+eccl	3:10	506	3	2	παντα	3:10	3	πάντα	ℵ	omission	om	παντα		ok
+eccl	3:10	506	3	2	παντα	3:10	3	πάντα	A	omission	om	παντα		ok
+eccl	3:10	506	3	2	παντα	3:10	3	πάντα	C	omission	om	παντα		ok
+eccl	3:10	506	3	3	περισπασμον	3:10	5	περισπασμὸν	A	substitution		πειρασμον		ok
+eccl	3:10	506	3	4	{ἔδωκεν ὁ θεὸς τοῖς υἱοῖς}	3:10	7-11	ἔδωκεν ὁ θεὸς τοῖς υἱοῖς	ℵ*	remark		δωκεν ο θ̅ς̅ τοις υιοις	bis scr	ok
+eccl	3:10	506	3	4	{ἔδωκεν ὁ θεὸς τοῖς υἱοῖς}	3:10	7-11	ἔδωκεν ὁ θεὸς τοῖς υἱοῖς	ℵ¹ ᶜ·ᵃ	agrees			1° unc incl	ok
+eccl	3:10	506	3	5	των ανθρωπων	3:10	12-13	τῶν ἀνθρώπων	ℵ	substitution		του ανθρωπου		ok
+eccl	3:10	506	3	5	των ανθρωπων	3:10	12-13	τῶν ἀνθρώπων	A	substitution		του ανθρωπου		ok
+eccl	3:10	506	3	5	των ανθρωπων	3:10	12-13	τῶν ἀνθρώπων	C	substitution		του ανθρωπου		ok
+eccl	3:10	506	3	6	του περισπασθαι	3:10	14-15	τοῦ περισπᾶσθαι	B	agrees				ok
+eccl	3:10	506	3	6	του περισπασθαι	3:10	14-15	τοῦ περισπᾶσθαι	ℵᶜ·ᵃ	agrees				ok
+eccl	3:10	506	3	6	του περισπασθαι	3:10	14-15	τοῦ περισπᾶσθαι	A	agrees				ok
+eccl	3:10	506	3	6	του περισπασθαι	3:10	14-15	τοῦ περισπᾶσθαι	C	agrees				ok
+eccl	3:10	506	3	6	του περισπασθαι	3:10	14-15	τοῦ περισπᾶσθαι	ℵ*	substitution		περισπασθηναι		ok
+eccl	3:11	506	4	1	τα συμπαντα	3:11	1-2	τὰ σύμπαντα	ℵᶜ	omission	om	τα		ok
+eccl	3:11	506	4	1	τα συμπαντα	3:11	1-2	τὰ σύμπαντα	A	omission	om	τα		ok
+eccl	3:11	506	4	1	τα συμπαντα	3:11	1-2	τὰ σύμπαντα	C	substitution		συν παντα		ok
+eccl	3:11	506	4	2	α	3:11	3	ἃ	ℵ*	omission	om	α		ok
+eccl	3:11	506	4	2	α	3:11	3	ἃ	ℵᶜ·ᵃ	agrees			hab	ok
+eccl	3:11	506	4	3	εν καιρω	3:11	6-7	ἐν καιρῷ	ℵ*	substitution		ενωπιον		ok
+eccl	3:11	506	4	3	εν καιρω	3:11	6-7	ἐν καιρῷ	ℵᶜ·ᵃ	substitution		εν ϗρω		ok
+eccl	3:11	506	4	4	αυτου	3:11	8	αὐτοῦ·	ℵᶜ·ᵃ	substitution		αυτων		ok
+eccl	3:11	506	4	5	συμπαντα 2°	3:11	11	σύμπαντα	ℵ	substitution		συν		ok
+eccl	3:11	506	4	5	συμπαντα 2°	3:11	11	σύμπαντα	A	substitution		συν		ok
+eccl	3:11	506	4	5	συμπαντα 2°	3:11	11	σύμπαντα	C	substitution		συν παντα		ok
+eccl	3:11	506	4	6	αυτων	3:11	17	αὐτῶν,	A	substitution		αυτου		ok
+eccl	3:12	506	5	1	{ἀγαθὸν ἐν αὐτοῖς}	3:12	5-7	ἀγαθὸν ἐν αὐτοῖς,	ℵ	transposition		εν αυτοις αγαθον		ok
+eccl	3:12	506	5	2	ποιειν	3:12	14	ποιεῖν	ℵ*	substitution		πιειν		ok
+eccl	3:12	506	5	2	ποιειν	3:12	14	ποιεῖν	ℵ¹ ᶠᵒʳᵗ	agrees		ποιειν		ok
+eccl	3:13	506	6	1	ο ανθρωπος	3:13	4-5	ὁ ἄνθρωπος	ℵ	omission	om	ο		ok
+eccl	3:13	506	6	1	ο ανθρωπος	3:13	4-5	ὁ ἄνθρωπος	A	omission	om	ο		ok
+eccl	3:13	506	6	1	ο ανθρωπος	3:13	4-5	ὁ ἄνθρωπος	C	omission	om	ο		ok
+eccl	3:13	506	6	2	ος	3:13	6	ὃς	ℵ*	omission	om	ος		ok
+eccl	3:13	506	6	2	ος	3:13	6	ὃς	ℵᶜ·ᵃ	agrees			hab	ok
+eccl	3:13	506	6	3	δομα	3:13	17	δόμα	A	addition	pr	τουτο		ok
+eccl	3:13	506	6	4	θεου	3:13	18	θεοῦ	C	substitution		του κ̅υ̅		ok
+eccl	3:14	506	7	1	εγνων	3:14	1	ἔγνων	C	addition	pr	και		ok
+eccl	3:14	506	7	2	αυτω	3:14	14	αὐτῷ	ℵ	substitution		αυτων		ok
+eccl	3:14	506	7	2	αυτω	3:14	14	αὐτῷ	A	substitution		αυτων		ok
+eccl	3:14	506	7	2	αυτω	3:14	14	αὐτῷ	C	substitution		αυτων		ok
+eccl	3:14	506	7	3	{ἔστιν 1°}	3:14	16	ἔστιν	C	substitution		εστι	(1°)	ok
+eccl	3:14	506	7	4	αυτου 1°	3:14	20	αὐτοῦ	ℵ	substitution		αυτων		ok
+eccl	3:14	506	7	4	αυτου 1°	3:14	20	αὐτοῦ	A	substitution		αυτων		ok
+eccl	3:14	506	7	4	αυτου 1°	3:14	20	αὐτοῦ	C	substitution		αυτων		ok
+eccl	3:15	506	8	1	γενομενον	3:15	2	γενόμενον	A	substitution		γεννωμενον		ok
+eccl	3:15	506	8	2	γινεσθαι	3:15	8	γίνεσθαι	ℵᶜ·ᵃ	substitution		γενεσθαι		ok
+eccl	3:15	506	8	3	γεγονεν	3:15	10	γέγονεν,	A	substitution		εγονεν		ok
+eccl	3:16	506	9	1	{εἶδον}	3:16	3	εἶδον	A	substitution		ιδον		ok
+eccl	3:16	506	9	1	{εἶδον}	3:16	3	εἶδον	C	substitution		ιδον		ok
+eccl	3:16	506	9	2	{τοῦ δικαίου}	3:16	15-16	τοῦ δικαίου,	A	substitution		των δικαιων		ok
+eccl	4:1	508	1	1	γινομενας (γειν.)	4:1	10	γινομένας	B	agrees				ok
+eccl	4:1	508	1	1	γινομενας (γειν.)	4:1	10	γινομένας	ℵᶜ·ᵃ	agrees				ok
+eccl	4:1	508	1	1	γινομενας (γειν.)	4:1	10	γινομένας	ℵ*	remark		γενομενας	hiat	ok
+eccl	4:1	508	1	1	γινομενας (γειν.)	4:1	10	γινομένας	A	remark		γενομενας	hiat	ok
+eccl	4:1	508	1	1	γινομενας (γειν.)	4:1	10	γινομένας	C	remark		γενομενας	hiat	ok
+eccl	4:1	508	1	2	ιδου	4:1	14	ἰδοὺ	ℵ	addition	pr	και		ok
+eccl	4:1	508	1	2	ιδου	4:1	14	ἰδοὺ	A	addition	pr	και		ok
+eccl	4:1	508	1	2	ιδου	4:1	14	ἰδοὺ	Cᵛⁱᵈ	addition	pr	και		ok
+eccl	4:1	508	1	3	{καὶ ἀπὸ ... ἰσχύς}	4:1	23-28	καὶ ἀπὸ χειρὸς συκοφαντούντων αὐτοὺς ἰσχύς,	B¹ ᶠᵒʳᵗ ᵃ?	substitution		και απο ... ισχυν	(sic) sup ras	ok
+eccl	4:1	508	1	4	και απο ... παρακαλων (2°)	4:1	23-33	καὶ ἀπὸ χειρὸς συκοφαντούντων αὐτοὺς ἰσχύς, καὶ οὐκ ἔστιν αὐτοῖς παρακαλῶν.	C	omission	om	και απο ... παρακαλων	(2°)	ok
+eccl	4:1	508	1	5	ισχυς	4:1	28	ἰσχύς,	B¹ ᶠᵒʳᵗ ᵃ	substitution		ισχυν		ok
+eccl	4:1	508	1	5	ισχυς	4:1	28	ἰσχύς,	ℵ*	substitution		ισχυν		ok
+eccl	4:1	508	1	5	ισχυς	4:1	28	ἰσχύς,	ℵᶜ·ᵃ	substitution		ισχυ ουκ εστιν		ok
+eccl	4:1	508	1	6	και 5°	4:1	29	καὶ	ℵ	omission	om	και	5°	ok
+eccl	4:1	508	1	7	παρακαλων 2°	4:1	33	παρακαλῶν.	ℵ	addition	pr	ο		ok
+eccl	4:1	508	1	7	παρακαλων 2°	4:1	33	παρακαλῶν.	A	addition	pr	ο		ok
+eccl	4:2	508	2	1	συμπαντας	4:2	4	σύμπαντας	B	agrees				ok
+eccl	4:2	508	2	1	συμπαντας	4:2	4	σύμπαντας	Cᵛⁱᵈ	agrees				ok
+eccl	4:2	508	2	1	συμπαντας	4:2	4	σύμπαντας	ℵ	substitution		συν		ok
+eccl	4:2	508	2	1	συμπαντας	4:2	4	σύμπαντας	A	substitution		συν		ok
+eccl	4:3	508	3	1	και αγαθος ... ηλιον	4:3	1-23	καὶ ἀγαθὸς ὑπὲρ τοὺς δύο τούτους ὅστις οὔπω ἐγένετο, ὃς οὐκ εἶδεν σὺν πᾶν τὸ ποίημα τὸ πονηρὸν τὸ πεποιημένον ὑπὸ τὸν ἥλιον.	ℵ*	omission	om	και αγαθος ... ηλιον		ok
+eccl	4:3	508	3	1	και αγαθος ... ηλιον	4:3	1-23	καὶ ἀγαθὸς ὑπὲρ τοὺς δύο τούτους ὅστις οὔπω ἐγένετο, ὃς οὐκ εἶδεν σὺν πᾶν τὸ ποίημα τὸ πονηρὸν τὸ πεποιημένον ὑπὸ τὸν ἥλιον.	ℵᶜ·ᵃ	addition		και αγ. υπερ τους δ. τ. οστις ουπω εγενετο. ος ουκ ιδεν συν το ποιημα το πεποιημενον υπο τ. ηλιον	hab	ok
+eccl	4:3	508	3	2	συν παν	4:3	13-14	σὺν πᾶν	B	agrees				ok
+eccl	4:3	508	3	2	συν παν	4:3	13-14	σὺν πᾶν	Cᵛⁱᵈ	agrees				ok
+eccl	4:3	508	3	2	συν παν	4:3	13-14	σὺν πᾶν	A	omission	om	παν		ok
+eccl	4:4	508	4	1	{ἴδον}	4:4	2	ἴδον	ℵ	substitution		ειδον		ok
+eccl	4:4	508	4	2	συμπαντα	4:4	4	σύμπαντα	ℵ	remark		συν παντα	(?συνπ.) hiat	ok
+eccl	4:4	508	4	2	συμπαντα	4:4	4	σύμπαντα	C	remark		συν παντα	(?συνπ.) hiat	ok
+eccl	4:4	508	4	3	συμπασαν	4:4	8	σύμπασαν	ℵ	remark		συν πασαν	(?συνπ.) hiat	ok
+eccl	4:4	508	4	3	συμπασαν	4:4	8	σύμπασαν	A	remark		συν πασαν	(?συνπ.) hiat	ok
+eccl	4:4	508	4	3	συμπασαν	4:4	8	σύμπασαν	C	remark		συν πασαν	(?συνπ.) hiat	ok
+eccl	4:4	508	4	4	{ἀνδρείαν}	4:4	9	ἀνδρείαν	ℵ	remark		ανδριαν	hiat	ok
+eccl	4:4	508	4	4	{ἀνδρείαν}	4:4	9	ἀνδρείαν	A	remark		ανδριαν	hiat	ok
+eccl	4:4	508	4	4	{ἀνδρείαν}	4:4	9	ἀνδρείαν	C	remark		ανδριαν	hiat	ok
+eccl	4:4	508	4	5	το ζηλος	4:4	13-14	τὸ ζῆλος	Bᵃᵇ	substitution		αυτο ζ.		ok
+eccl	4:4	508	4	5	το ζηλος	4:4	13-14	τὸ ζῆλος	A	substitution		αυτο ζ.		ok
+eccl	4:4	508	4	6	ανδρι	4:4	15	ἀνδρὶ	ℵ	remark		ανδρος	hiat	ok
+eccl	4:4	508	4	6	ανδρι	4:4	15	ἀνδρὶ	A	remark		ανδρος	hiat	ok
+eccl	4:4	508	4	6	ανδρι	4:4	15	ἀνδρὶ	C	remark		ανδρος	hiat	ok
+eccl	4:4	508	4	7	εταιρου	4:4	18	ἑταίρου	ℵ	substitution		ετερου		ok
+eccl	4:4	508	4	7	εταιρου	4:4	18	ἑταίρου	A	substitution		ετερου		ok
+eccl	4:5	508	5	1	ο αφρων	4:5	1-2	ὁ ἄφρων	ℵ	omission	om	ο		ok
+eccl	4:5	508	5	1	ο αφρων	4:5	1-2	ὁ ἄφρων	A	omission	om	ο		ok
+eccl	4:5	508	5	2	περιελαβεν	4:5	3	περιέλαβεν	C	substitution		περιεβαλεν		ok
+eccl	4:6	508	6	1	πληρωμα 2°	4:6	6	πλήρωμα	ℵ	substitution		πληρωματα		ok
+eccl	4:6	508	6	1	πληρωμα 2°	4:6	6	πλήρωμα	A	substitution		πληρωματα		ok
+eccl	4:6	508	6	1	πληρωμα 2°	4:6	6	πλήρωμα	C	substitution		πληρωματα		ok
+eccl	4:7	508	7	1	{ἐγὼ}	4:7	3	ἐγὼ	ℵ*	substitution		γω		ok
+eccl	4:7	508	7	1	{ἐγὼ}	4:7	3	ἐγὼ	ℵ¹?	agrees		εγω		ok
+eccl	4:7	508	7	2	{ἴδον}	4:7	5	ἴδον	ℵ	substitution		ειδον		ok
+eccl	4:7	508	7	2	{ἴδον}	4:7	5	ἴδον	Cᵛⁱᵈ	substitution		ειδον		ok
+eccl	4:8	508	8	1	υιος και γε	4:8	9-11	υἱὸς καί γε	ℵ*	omission	om	υιος και γε		ok
+eccl	4:8	508	8	1	υιος και γε	4:8	9-11	υἱὸς καί γε	ℵᶜ·ᵃ	agrees			hab	ok
+eccl	4:8	508	8	2	οφθαλμος	4:8	26	ὀφθαλμὸς	ℵ	addition	pr	ο		ok
+eccl	4:8	508	8	3	αυτου 2°	4:8	27	αὐτοῦ	ℵ*	omission	om	αυτου	2°	ok
+eccl	4:8	508	8	3	αυτου 2°	4:8	27	αὐτοῦ	ℵᶜ·ᵃ	agrees			hab	ok
+eccl	4:8	508	8	4	{ἐμπίπλαται}	4:8	29	ἐμπίπλαται	A	substitution		ενπιπλαται	de non liq	ok
+eccl	4:8	508	8	4	{ἐμπίπλαται}	4:8	29	ἐμπίπλαται	C	substitution		ενπιπλαται	de non liq	ok
+eccl	4:8	509	1	1	περισπασμος	4:8	47	περισπασμὸς	A	substitution		πιρασμος		ok
+eccl	4:9	509	2	1	δυο	4:9	2	δύο	ℵ	addition	pr	οι		ok
+eccl	4:9	509	2	1	δυο	4:9	2	δύο	A	addition	pr	οι		ok
+eccl	4:9	509	2	1	δυο	4:9	2	δύο	C	addition	pr	οι		ok
+eccl	4:10	509	3	1	εγερει	4:10	6	ἐγερεῖ	A	remark		εγειρει	hiat	ok
+eccl	4:10	509	3	1	εγερει	4:10	6	ἐγερεῖ	C	remark		εγειρει	hiat	ok
+eccl	4:10	509	3	2	εγειραι (εγειρειν B* ᶠᵒʳᵗ)	4:10	21	ἐγεῖραι	ℵ	addition	pr	του		ok
+eccl	4:10	509	3	2	εγειραι (εγειρειν B* ᶠᵒʳᵗ)	4:10	21	ἐγεῖραι	A	addition	pr	του		ok
+eccl	4:10	509	3	2	εγειραι (εγειρειν B* ᶠᵒʳᵗ)	4:10	21	ἐγεῖραι	C	addition	pr	του		ok
+eccl	4:10	509	3	2	εγειραι (εγειρειν B* ᶠᵒʳᵗ)	4:10	21	ἐγεῖραι	B* ᶠᵒʳᵗ	substitution		εγειρειν		ok
+eccl	4:11	509	4	1	αν	4:11	3	ἂν	A	substitution		εαν		ok
+eccl	4:11	509	4	1	αν	4:11	3	ἂν	C	substitution		εαν		ok
+eccl	4:11	509	4	2	δυο	4:11	5	δύο,	ℵ	addition	pr	οι		ok
+eccl	4:11	509	4	2	δυο	4:11	5	δύο,	A	addition	pr	οι		ok
+eccl	4:11	509	4	3	θερμη	4:11	7	θέρμη	C	substitution		θερμανη		ok
+eccl	4:12	509	5	1	εαν	4:12	2	ἐὰν	ℵ*	omission	om	εαν		ok
+eccl	4:12	509	5	1	εαν	4:12	2	ἐὰν	ℵᶜ·ᵃ	agrees			hab	ok
+eccl	4:12	509	5	2	οι δυο	4:12	6-7	οἱ δύο	ℵ*	addition	pr	και		ok
+eccl	4:12	509	5	2	οι δυο	4:12	6-7	οἱ δύο	ℵᶜ·ᵃ	agrees			om	ok
+eccl	4:12	509	5	3	ταχυ	4:12	17	ταχὺ	ℵ	substitution		ταχεως		ok
+eccl	4:12	509	5	3	ταχυ	4:12	17	ταχὺ	A	substitution		ταχεως		ok
+eccl	4:12	509	5	3	ταχυ	4:12	17	ταχὺ	C	substitution		ταχεως		ok
+eccl	4:14	509	6	1	δεσμιων	4:14	5	δεσμίων	ℵ	substitution		δεσμων		ok
+eccl	4:14	509	6	1	δεσμιων	4:14	5	δεσμίων	A	substitution		δεσμων		ok
+eccl	4:14	509	6	2	του βασιλευσαι	4:14	7-8	τοῦ βασιλεῦσαι,	ℵ	omission	om	του		ok
+eccl	4:14	509	6	2	του βασιλευσαι	4:14	7-8	τοῦ βασιλεῦσαι,	A	omission	om	του		ok
+eccl	4:15	509	7	1	{ἴδον}	4:15	1	ἴδον	ℵ	substitution		ειδον		ok
+eccl	4:15	509	7	1	{ἴδον}	4:15	1	ἴδον	C	substitution		ειδον		ok
+eccl	4:15	509	7	2	στησεται	4:15	16	στήσεται	ℵ	substitution		αναστησεται		ok
+eccl	4:15	509	7	2	στησεται	4:15	16	στήσεται	A	substitution		αναστησεται		ok
+eccl	4:15	509	7	2	στησεται	4:15	16	στήσεται	C	substitution		αναστησεται		ok
+eccl	4:16	509	8	1	οι εγενοντο	4:16	9-10	οἳ ἐγένοντο	ℵ	substitution		οτι εγενετο		ok
+eccl	4:16	509	8	1	οι εγενοντο	4:16	9-10	οἳ ἐγένοντο	A	substitution		οσοι εγενοντο		ok
+eccl	4:16	509	8	2	επ	4:16	19	ἐπ᾽	ℵ	substitution		εν		ok
+eccl	4:16	509	8	2	επ	4:16	19	ἐπ᾽	A	substitution		εν		ok
+eccl	4:17	509	9	1	τον ποδα	5:1	2-3	τὸν πόδα	ℵ*	omission	om	τον		ok
+eccl	4:17	509	9	1	τον ποδα	5:1	2-3	τὸν πόδα	ℵᶜ·ᵃ	agrees			hab	ok
+eccl	4:17	509	9	2	εν ω εαν πορευη	5:1	5-8	ἐν ᾧ ἐὰν πορεύῃ	ℵ*	substitution		εν ω αν πορευη		ok
+eccl	4:17	509	9	2	εν ω εαν πορευη	5:1	5-8	ἐν ᾧ ἐὰν πορεύῃ	A	substitution		εν ω αν πορευη		ok
+eccl	4:17	509	9	2	εν ω εαν πορευη	5:1	5-8	ἐν ᾧ ἐὰν πορεύῃ	ℵᶜ·ᵃ	substitution		εν τω πορευεσθαι		ok
+eccl	4:17	509	9	3	οικον	5:1	10	οἶκον	A	addition	pr	τον	hiat	ok
+eccl	4:17	509	9	3	οικον	5:1	10	οἶκον	C	addition	pr	τον	hiat	ok
+eccl	4:17	509	9	4	του θεου	5:1	11-12	τοῦ θεοῦ,	ℵ	omission	om	του	hiat	ok
+eccl	4:17	509	9	4	του θεου	5:1	11-12	τοῦ θεοῦ,	C	omission	om	του	hiat	ok
+eccl	4:17	509	9	5	εγγυς	5:1	14	ἐγγὺς	ℵᶜ·ᵃ	substitution		εγγισον		ok
+eccl	4:17	510	1	1	δομα των αφρονων	5:1	18-20	δόμα τῶν ἀφρόνων	ℵᶜ·ᵃ	substitution		το δουναι αφροσυνης		ok
+eccl	4:17	510	1	2	θυσια σου	5:1	21-22	θυσία σου,	ℵ	substitution		θυσιας		ok
+eccl	4:17	510	1	3	ποιειν	5:1	28	ποιεῖν	ℵ	substitution		ποιησαι		ok
+eccl	4:17	510	1	3	ποιειν	5:1	28	ποιεῖν	A	substitution		ποιησαι		ok
+eccl	4:17	510	1	3	ποιειν	5:1	28	ποιεῖν	C	substitution		ποιησαι		ok
+eccl	4:17	510	1	4	κακον	5:1	29	κακόν.	ℵ	substitution		το καλον		ok
+eccl	5:1	510	2	1	σπευδε	5:2	2	σπεῦδε	ℵ	substitution		σπευσης		ok
+eccl	5:1	510	2	2	{ταχυνάτω}	5:2	10	ταχυνάτω	ℵ	remark		ταχυνετω	hiat	ok
+eccl	5:1	510	2	2	{ταχυνάτω}	5:2	10	ταχυνάτω	A	remark		ταχυνετω	hiat	ok
+eccl	5:1	510	2	2	{ταχυνάτω}	5:2	10	ταχυνάτω	C	remark		ταχυνετω	hiat	ok
+eccl	5:1	510	2	3	εξενεγκαι	5:2	12	ἐξενέγκαι	B?	agrees		ν	ras aliq in superius	ok
+eccl	5:1	510	2	4	ο θεος	5:2	19-20	ὁ θεὸς	ℵ	omission	om	ο		ok
+eccl	5:1	510	2	5	ανω	5:2	24	ἄνω,	ℵ	omission	om	ανω		ok
+eccl	5:1	510	2	5	ανω	5:2	24	ἄνω,	A	omission	om	ανω		ok
+eccl	5:1	510	2	6	γης	5:2	29	γῆς·	ℵ*	addition	+	κατω		ok
+eccl	5:1	510	2	6	γης	5:2	29	γῆς·	ℵᶜ·ᵃ	omission	om	κατω		ok
+eccl	5:1	510	2	7	δια τουτο	5:2	30-31	διὰ τοῦτο	B	agrees				ok
+eccl	5:1	510	2	7	δια τουτο	5:2	30-31	διὰ τοῦτο	ℵᶜ·ᵃ	agrees				ok
+eccl	5:1	510	2	7	δια τουτο	5:2	30-31	διὰ τοῦτο	ℵ*	substitution		επι τουτω		ok
+eccl	5:1	510	2	7	δια τουτο	5:2	30-31	διὰ τοῦτο	A	substitution		επι τουτω		ok
+eccl	5:1	510	2	7	δια τουτο	5:2	30-31	διὰ τοῦτο	C	substitution		επι τουτω		ok
+eccl	5:2	510	3	1	ενυπνιον	5:3	3	ἐνύπνιον	ℵ*	omission	om	ενυπνιον		ok
+eccl	5:2	510	3	1	ενυπνιον	5:3	3	ἐνύπνιον	ℵᶜ·ᵃ	agrees			hab	ok
+eccl	5:3	510	4	1	καθως	5:4	1	καθὼς	ℵ	addition	+	αν		ok
+eccl	5:3	510	4	1	καθως	5:4	1	καθὼς	A	addition	+	αν		ok
+eccl	5:3	510	4	1	καθως	5:4	1	καθὼς	C	addition	+	αν		ok
+eccl	5:3	510	4	2	του αποδουναι	5:4	8-9	τοῦ ἀποδοῦναι	C	omission	om	του		ok
+eccl	5:3	510	4	3	ουκ	5:4	11	οὐκ	ℵ	addition	pr	οτι		ok
+eccl	5:3	510	4	3	ουκ	5:4	11	οὐκ	A	addition	pr	οτι		ok
+eccl	5:3	510	4	3	ουκ	5:4	11	οὐκ	C	addition	pr	οτι		ok
+eccl	5:3	510	4	4	εαν	5:4	19	ἐὰν	A	substitution		αν		ok
+eccl	5:3	510	4	4	εαν	5:4	19	ἐὰν	Cᵛⁱᵈ	substitution		αν		ok
+eccl	5:4	510	5	1	μη 2°	5:5	11	μὴ	ℵ*	omission	om	μη	2°	ok
+eccl	5:4	510	5	1	μη 2°	5:5	11	μὴ	ℵ¹	agrees			superscr	ok
+eccl	5:5	510	6	1	στομα	5:6	4	στόμα	A*	substitution		αιμα		ok
+eccl	5:5	510	6	1	στομα	5:6	4	στόμα	A?	agrees		στομα		ok
+eccl	5:5	510	6	2	εξαμαρτησαι	5:6	7	ἐξαμαρτῆσαι	ℵ*	substitution		εξαμαρτανειν		ok
+eccl	5:5	510	6	2	εξαμαρτησαι	5:6	7	ἐξαμαρτῆσαι	ℵᶜ·ᵃ	substitution		εξαμαρτειν		ok
+eccl	5:5	510	6	2	εξαμαρτησαι	5:6	7	ἐξαμαρτῆσαι	A	substitution		εξαμαρτειν		ok
+eccl	5:5	510	6	2	εξαμαρτησαι	5:6	7	ἐξαμαρτῆσαι	C	substitution		εξαμαρτειν		ok
+eccl	5:5	510	6	3	προ προσωπου	5:6	14-15	πρὸ προσώπου	ℵ	substitution		το προσωπον		ok
+eccl	5:5	510	6	4	τα ποιηματα	5:6	31-32	τὰ ποιήματα	ℵᶜ·ᵃ	omission	om	τα		ok
+eccl	5:5	510	6	5	σων	5:6	34	σῶν.	ℵ	substitution		σου		ok
+eccl	5:5	510	6	5	σων	5:6	34	σῶν.	A	substitution		σου		ok
+eccl	5:5	510	6	5	σων	5:6	34	σῶν.	C	substitution		σου		ok
+eccl	5:6	510	7	1	συ	5:7	11	σὺ	A	substitution		συν		ok
+eccl	5:6	510	7	1	συ	5:7	11	σὺ	C	substitution		συν		ok
+eccl	5:7	510	8	1	{κρίματος}	5:8	6	κρίματος	ℵ*	substitution		κριμαπτος		ok
+eccl	5:7	510	8	1	{κρίματος}	5:8	6	κρίματος	ℵ¹ ᶜ·ᵃ	substitution		π	improb	ok
+eccl	5:7	510	8	2	{δικαιοσύνης}	5:8	8	δικαιοσύνης	ℵ	substitution		δικαιοσυνην		ok
+eccl	5:7	510	8	3	ιδης	5:8	9	ἴδῃς	A	substitution		ειδης		ok
+eccl	5:7	510	8	4	υψηλος	5:8	17	ὑψηλὸς	ℵ	addition	pr	οτι		ok
+eccl	5:7	510	8	4	υψηλος	5:8	17	ὑψηλὸς	A	addition	pr	οτι		ok
+eccl	5:7	510	8	4	υψηλος	5:8	17	ὑψηλὸς	C	addition	pr	οτι		ok
+eccl	5:7	510	8	5	φυλαξαι	5:8	20	φυλάξαι,	ℵᶜ·ᵃ	substitution		φυλαξει		ok
+eccl	5:7	510	8	5	φυλαξαι	5:8	20	φυλάξαι,	A	substitution		φυλασσει		ok
+eccl	5:7	510	8	5	φυλαξαι	5:8	20	φυλάξαι,	C	substitution		φυλασσει		ok
+eccl	5:7	510	8	6	αυτους	5:8	24	αὐτούς·	ℵ	substitution		αυτης		ok
+eccl	5:7	510	8	6	αυτους	5:8	24	αὐτούς·	A	substitution		αυτης		ok
+eccl	5:7	510	8	6	αυτους	5:8	24	αὐτούς·	C	substitution		αυτης		ok
+eccl	5:8	510	9	1	και περισσεια	5:9	1-2	καὶ περισσεία	B	agrees		κα, ισ	fort sup ras in	ok
+eccl	5:8	510	9	2	{περισσεία}	5:9	2	περισσεία	ℵ	substitution		περισσια		ok
+eccl	5:8	510	9	2	{περισσεία}	5:9	2	περισσεία	A	substitution		περισσια		ok
+eccl	5:8	510	9	2	{περισσεία}	5:9	2	περισσεία	C	substitution		περισσια		ok
+eccl	5:8	510	9	3	{ἐστι}	5:9	6	ἐστι	ℵ	substitution		εστιν		ok
+eccl	5:8	510	9	3	{ἐστι}	5:9	6	ἐστι	A	substitution		εστιν		ok
+eccl	5:8	510	9	3	{ἐστι}	5:9	6	ἐστι	C	substitution		εστιν		ok
+eccl	5:8	510	9	4	βασιλευς	5:9	7	βασιλεὺς	C	addition	pr	και		ok
+eccl	5:8	510	9	5	του αγρου	5:9	8-9	τοῦ ἀγροῦ	ℵ*	omission	om	του		ok
+eccl	5:8	510	9	5	του αγρου	5:9	8-9	τοῦ ἀγροῦ	ℵᶜ·ᵃ	agrees			hab	ok
+eccl	5:9	511	1	1	αυτων	5:10	11	αὐτῶν	ℵᶜ·ᵃ	substitution		αυτου		ok
+eccl	5:9	511	1	1	αυτων	5:10	11	αὐτῶν	A	substitution		αυτου		ok
+eccl	5:9	511	1	1	αυτων	5:10	11	αὐτῶν	C	substitution		αυτου		ok
+eccl	5:9	511	1	2	{γένημα}	5:10	12	γένημα;	ℵ	substitution		γενηματα		ok
+eccl	5:10	511	2	1	{ἐν πλήθει ἀγαθωσύνης}	5:11	1-3	ἐν πλήθει ἀγαθωσύνης	B	agrees		εν πλ. αγαθ.	c praec coniung	ok
+eccl	5:10	511	2	2	εσθοντες	5:11	5	ἔσθοντες	ℵ	addition	pr	οι		ok
+eccl	5:10	511	2	2	εσθοντες	5:11	5	ἔσθοντες	A	addition	pr	οι		ok
+eccl	5:10	511	2	2	εσθοντες	5:11	5	ἔσθοντες	C	addition	pr	οι		ok
+eccl	5:10	511	2	3	τι	5:11	8	τί	ℵᶜ·ᵃ	substitution		τις		ok
+eccl	5:10	511	2	4	ανδρεια	5:11	9	ἀνδρεία	ℵ*	substitution		ανδρι		ok
+eccl	5:10	511	2	4	ανδρεια	5:11	9	ἀνδρεία	ℵᶜ·ᵃ	substitution		ανδρια		ok
+eccl	5:10	511	2	4	ανδρεια	5:11	9	ἀνδρεία	A	substitution		ανδρια		ok
+eccl	5:10	511	2	4	ανδρεια	5:11	9	ἀνδρεία	C	substitution		ανδρια		ok
+eccl	5:10	511	2	5	αρχη	5:11	14	ἀρχὴ	ℵᶜ·ᵃ	substitution		αλλ η		ok
+eccl	5:10	511	2	6	{ὀφθαλμὸν}	5:11	17	ὀφθαλμὸν	Bᵃᵇ	substitution		οφθαλμοις		ok
+eccl	5:10	511	2	6	{ὀφθαλμὸν}	5:11	17	ὀφθαλμὸν	ℵ	substitution		οφθαλμοις		ok
+eccl	5:10	511	2	6	{ὀφθαλμὸν}	5:11	17	ὀφθαλμὸν	A	substitution		οφθαλμοις		ok
+eccl	5:10	511	2	6	{ὀφθαλμὸν}	5:11	17	ὀφθαλμὸν	C	substitution		οφθαλμοις		ok
+eccl	5:12	511	3	1	{ἀρρωστία}	5:13	2	ἀρρωστία	B*	substitution		αρρωστεια		ok
+eccl	5:12	511	3	1	{ἀρρωστία}	5:13	2	ἀρρωστία	Bᵇ	agrees		αρρωστια		ok
+eccl	5:12	511	3	2	{ἴδον}	5:13	4	ἴδον	ℵ	substitution		ειδον		ok
+eccl	5:12	511	3	3	αυτω	5:13	15	αὐτῷ,	ℵ	substitution		αυτου		ok
+eccl	5:12	511	3	3	αυτω	5:13	15	αὐτῷ,	A	substitution		αυτου		ok
+eccl	5:12	511	3	3	αυτω	5:13	15	αὐτῷ,	C	substitution		αυτου		ok
+eccl	5:13	511	4	1	περισπασμω	5:14	7	περισπασμῷ	ℵ	substitution		πιρασμω		ok
+eccl	5:13	511	4	1	περισπασμω	5:14	7	περισπασμῷ	A	addition	+	αυτου		ok
+eccl	5:13	511	4	2	πονηρω	5:14	8	πονηρῷ,	A	omission	om	πονηρω		ok
+eccl	5:14	511	5	1	πορευθηναι	5:15	10	πορευθῆναι	ℵ	addition	+	εκει		ok
+eccl	5:14	511	5	2	ου	5:15	15	οὐ	A	omission	om	ου		ok
+eccl	5:14	511	5	2	ου	5:15	15	οὐ	C	omission	om	ου		ok
+eccl	5:14	511	5	3	χειρι αυτου	5:15	23-24	χειρὶ αὐτοῦ.	B?ᵛⁱᵈ	agrees		ρι α, ου	sup ras	ok
+eccl	5:15	511	6	1	{ἀρρωστία}	5:16	5	ἀρρωστία·	B*	substitution		αρρωστεια		ok
+eccl	5:15	511	6	1	{ἀρρωστία}	5:16	5	ἀρρωστία·	Bᵇ	agrees		αρρωστια		ok
+eccl	5:15	511	6	2	η περ.	5:16	13-14	ἡ περισσεία	ℵ	addition	pr	τις		ok
+eccl	5:15	511	6	2	η περ.	5:16	13-14	ἡ περισσεία	A	addition	pr	τις		ok
+eccl	5:15	511	6	2	η περ.	5:16	13-14	ἡ περισσεία	C	addition	pr	τις		ok
+eccl	5:16	511	7	1	πασαι	5:17	3	πᾶσαι	ℵ*	omission	om	πασαι		ok
+eccl	5:16	511	7	1	πασαι	5:17	3	πᾶσαι	ℵᶜ·ᵃ	agrees			hab	ok
+eccl	5:16	511	7	2	{ἀρρωστίᾳ}	5:17	16	ἀρρωστίᾳ	B*	substitution		αρρωστεια		ok
+eccl	5:16	511	7	2	{ἀρρωστίᾳ}	5:17	16	ἀρρωστίᾳ	Bᵇ	agrees		αρρωστια		ok
+eccl	5:17	511	8	1	ιδον εγω	5:18	2-3	ἴδον ἐγὼ	ℵ*	substitution		εγω ο ειδον		ok
+eccl	5:17	511	8	1	ιδον εγω	5:18	2-3	ἴδον ἐγὼ	ℵᶜ·ᵃ	substitution		ειδον εγω		ok
+eccl	5:17	511	8	1	ιδον εγω	5:18	2-3	ἴδον ἐγὼ	A	substitution		ο ιδον εγω		ok
+eccl	5:17	511	8	1	ιδον εγω	5:18	2-3	ἴδον ἐγὼ	C	substitution		ο ειδον εγω		ok
+eccl	5:17	511	8	2	ο 1°	5:18	5	ὅ	A	omission	om	ο	1°	ok
+eccl	5:17	511	8	3	{ἐστιν}	5:18	6	ἐστιν	C	substitution		εστι		ok
+eccl	5:17	511	8	4	εαν	5:18	22	ἐὰν	ℵ	substitution		αν		ok
+eccl	5:17	511	8	5	μοχθη	5:18	23	μοχθῇ	ℵ	substitution		μοχθηση		ok
+eccl	5:17	511	8	5	μοχθη	5:18	23	μοχθῇ	A	substitution		μοχθηση		ok
+eccl	5:17	511	8	5	μοχθη	5:18	23	μοχθῇ	C	substitution		μοχθηση		ok
+eccl	5:17	512	1	1	ων	5:18	31	ὧν	ℵ*	substitution		ην		ok
+eccl	5:17	512	1	1	ων	5:18	31	ὧν	ℵᶜ·ᵃ	agrees		ων		ok
+eccl	5:18	512	2	1	υπαρχοντα	5:19	12	ὑπάρχοντα,	B?	agrees		χον	sup ras	ok
+eccl	5:18	512	2	2	αυτων	5:19	15	αὐτῶν,	ℵ	substitution		αυτον		ok
+eccl	5:18	512	2	2	αυτων	5:19	15	αὐτῶν,	A	substitution		αυτον		ok
+eccl	5:18	512	2	2	αυτων	5:19	15	αὐτῶν,	C	substitution		αυτω		ok
+eccl	5:18	512	2	3	φαγειν	5:19	16	φαγεῖν	ℵ	addition	pr	του		ok
+eccl	5:18	512	2	3	φαγειν	5:19	16	φαγεῖν	A	addition	pr	του		ok
+eccl	5:18	512	2	3	φαγειν	5:19	16	φαγεῖν	C	addition	pr	του		ok
+eccl	5:19	512	3	1	ουκ αλλα	5:20	2-3	οὐκ ἄλλα	Bᵃᵇ	substitution		ου πολλα		ok
+eccl	5:19	512	3	1	ουκ αλλα	5:20	2-3	οὐκ ἄλλα	ℵ	substitution		ου πολλας		ok
+eccl	5:19	512	3	1	ουκ αλλα	5:20	2-3	οὐκ ἄλλα	A	substitution		ου πολλας		ok
+eccl	5:19	512	3	1	ουκ αλλα	5:20	2-3	οὐκ ἄλλα	C	substitution		ου πολλας		ok
+eccl	6:1	512	4	1	{ἴδον}	6:1	4	ἴδον	Bᵃᵇ	substitution		ειδον		ok
+eccl	6:1	512	4	1	{ἴδον}	6:1	4	ἴδον	ℵ	substitution		ειδον		ok
+eccl	6:1	512	4	1	{ἴδον}	6:1	4	ἴδον	C	substitution		ειδον		ok
+eccl	6:1	512	4	2	υπο 2°	6:1	11	ὑπὸ	ℵᶜ·ᵃ	substitution		επι		ok
+eccl	6:1	512	4	2	υπο 2°	6:1	11	ὑπὸ	A	substitution		επι		ok
+eccl	6:1	512	4	2	υπο 2°	6:1	11	ὑπὸ	C	substitution		επι		ok
+eccl	6:2	512	5	1	παντων ων	6:2	20-21	πάντων ὧν	A	substitution		παντος ου		ok
+eccl	6:2	512	5	1	παντων ων	6:2	20-21	πάντων ὧν	C	substitution		παντος ου		ok
+eccl	6:2	512	5	2	επιθυμησει	6:2	22	ἐπιθυμήσει·	A	substitution		επιθυμει		ok
+eccl	6:2	512	5	3	του φαγειν	6:2	29-30	τοῦ φαγεῖν	A	omission	om	του		ok
+eccl	6:2	512	5	4	φαγεται	6:2	36	φάγεται	ℵ*	substitution		καταφαγεται		ok
+eccl	6:2	512	5	4	φαγεται	6:2	36	φάγεται	ℵᶜ·ᵃ	agrees		φαγ.		ok
+eccl	6:2	512	5	5	αυτον	6:2	37	αὐτόν.	A	substitution		αυτα		ok
+eccl	6:2	512	5	6	τουτο	6:2	38	τοῦτο	ℵ	addition	pr	οτι και γε		ok
+eccl	6:2	512	5	6	τουτο	6:2	38	τοῦτο	A	addition	pr	και γε		ok
+eccl	6:2	512	5	6	τουτο	6:2	38	τοῦτο	C	addition	pr	και γε		ok
+eccl	6:2	512	5	7	{ἀρρωστία}	6:2	41	ἀρρωστία	B*	substitution		αρρωστεια		ok
+eccl	6:2	512	5	7	{ἀρρωστία}	6:2	41	ἀρρωστία	Bᵇ	agrees		αρρωστια		ok
+eccl	6:3	512	6	1	ημεραι	6:3	14	ἡμέραι	A	addition	pr	αι		ok
+eccl	6:3	512	6	1	ημεραι	6:3	14	ἡμέραι	C	addition	pr	αι		ok
+eccl	6:3	512	6	2	ετων	6:3	15	ἐτῶν	C	addition	pr	των		ok
+eccl	6:3	512	6	3	ψυχη	6:3	18	ψυχὴ	ℵ	addition	pr	η		ok
+eccl	6:3	512	6	3	ψυχη	6:3	18	ψυχὴ	A	addition	pr	η		ok
+eccl	6:3	512	6	3	ψυχη	6:3	18	ψυχὴ	C	addition	pr	η		ok
+eccl	6:3	512	6	4	ου πλησθησεται	6:3	20-21	οὐ πλησθήσεται	ℵ	substitution		ουκ εμπλησθησεται		ok
+eccl	6:3	512	6	4	ου πλησθησεται	6:3	20-21	οὐ πλησθήσεται	A	substitution		ουκ εμπλησθησεται		ok
+eccl	6:3	512	6	4	ου πλησθησεται	6:3	20-21	οὐ πλησθήσεται	C	substitution		ουκ εμπλησθησεται		ok
+eccl	6:3	512	6	5	απο της αγαθωσυνης	6:3	22-24	ἀπὸ τῆς ἀγαθωσύνης,	ℵ	omission	om	της		ok
+eccl	6:3	512	6	5	απο της αγαθωσυνης	6:3	22-24	ἀπὸ τῆς ἀγαθωσύνης,	A	omission	om	της		ok
+eccl	6:3	512	6	5	απο της αγαθωσυνης	6:3	22-24	ἀπὸ τῆς ἀγαθωσύνης,	C	omission	om	απο της		ok
+eccl	6:3	512	6	6	ταφη	6:3	27	ταφὴ	ℵ	substitution		|αφη		ok
+eccl	6:5	512	7	1	{ἀναπαύσεις}	6:5	9	ἀναπαύσεις	C	substitution		αναπαυσις	(inc stich)	ok
+eccl	6:5	512	7	2	τουτω	6:5	10	τούτῳ	ℵ*	substitution		τουτο		ok
+eccl	6:5	512	7	2	τουτω	6:5	10	τούτῳ	ℵᶜ·ᵃ	substitution		-τω		ok
+eccl	6:6	512	8	1	{εἶδεν}	6:6	10	εἶδεν,	C	substitution		ειδε		ok
