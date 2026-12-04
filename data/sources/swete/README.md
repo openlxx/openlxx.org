@@ -832,7 +832,7 @@ More (wave 6, tooling round 7):
   never joined to the next; Swete leaves its witness unstated (judg 7:4
   `συν σοι] μετα σου (bis) | πας] παν B παντα A`), and its rows have no
   witness and the status `unattributed` (the last note of a line with no
-  siglum is still refused); an `om`/`pr`/`+` note after it gives it its
+  siglum is still refused, but see round 10); an `om`/`pr`/`+` note after it gives it its
   sigla (1 Kgdms 11:2 `ταυτη]+τη διαθηκη | om διαθηκην A`: A adds and
   omits);
 - the multiplicatives `bis ter quater quinquies sexies septies`, `(bis
@@ -962,6 +962,51 @@ More (wave 7, tooling round 8):
 - `apparatus done` refuses a siglum the leaf does not collate, as
   `check/data` and `status` do, and `apparatus ocr` never sets a band
   past the page's edge.
+
+More (wave 8, tooling round 10):
+
+- `tit om X W`, with no lemma, is what W omits of the title (Jer 21:1
+  `tit om παρα Κυριου Q`), as `tit pr` is what it adds (`no-lemma`);
+- an ending set close to `*` and raised Latin with no manuscript (Isa
+  40:28 `πιναση ℵ*ᵗˣᵗ (-σι* ᶜᵒᵐᵐ -σει ℵᶜ·ᵇ)`) is the reading of the `*`
+  siglum printed before it in the note (`-σι ℵ* ᶜᵒᵐᵐ`); with none before,
+  no manuscript is supplied;
+- `de X` before the letters a witness keeps (Isa 51:7 `(de Q* φ tantum
+  superest)`) is X's remark, as `in X` is;
+- `rurs` and `in notis` after a witness, with no witness after, are that
+  witness's remark (Isa 51:22 `(-τως ℵᶜ·ᵃ: ς rurs ras)`, Dan 3:47
+  `δεηχειτο 87ᵉᵈ διηχ. in notis`); `87ᵉᵈ`, like `Bᵉᵈⁱᵗ`, is a witness;
+- a reading with no witness, then a group whose only content is letters
+  written by one witness (`superscr`, `sup ras`, `rescr`, `ins`) and
+  nothing after (Jer 8:17 `επιλαλησαι (λα superscr A¹)`), is that
+  witness's reading, the group a mark;
+- `om X (hab W)` with no omitting witness, at the line's end too (Jer
+  16:10 `om Κυριος (hab ℵᶜ·ᵃ⁽?⁾ ⁽ᵐᵍ⁾)`): the omission is `unattributed`
+  (the omitting hand is never supplied) and W agrees;
+- the last note of a line with a lemma and Greek words alone, no siglum
+  printed, after another note on the line (Ezek 22:26 `... |
+  εβεβηλουμην] τα σαββατα μου εβεβηλουν`) is `unattributed` too; a line
+  of one such note is still refused; and a bare lemma, nothing after its
+  `]`, never borrows the next note's sigla (Ezek 33:24 `τας ηρημωμενας
+  (τας ηρημωμεν sup ras Aᵃ)] | om εσμεν Qᵃ`);
+- `Ακ.` after a Greek word and before a siglum is that witness's spelling
+  (Jer 30:4 `Ενακειμ (εν Ακ. Bᵇ)`); heading a reading it is still
+  Aquila's label and refused;
+- a Greek capital written over an erasure or above, `Γ sup ras B?` (Jer
+  41:16), `Γ rescr A`, is a letter, not the siglum Γ;
+- a point set close before the stroke after a siglum (Jer 51:8 `om εν A.|
+  om πασιν Q`) ends the note; `N bis,` in an `item` list is a verse
+  (Ezek 46:5 `item 7, 11, 14 bis, 15, 20`), and that `bis` is its
+  number's alone, never the note's own verse (Ezek 44:10 `ληψονται BᵇQᵃ:
+  item 13, 22 bis`);
+- the Psalms of Solomon: its text's manuscript is r; the Three never made
+  it, so a primed letter there is a numeral, the psalm's number (`α′ om
+  r`, `η′ clrᶜᵒʳʳ] ζ′ hpv θ′ r*`); a colon set close after lower-case
+  sigla is its own token (`ειπον chlmpv: item 7`);
+- Daniel's signs: `÷ (om 87) τη χρυση 87ᵛⁱᵈ` is 87 lacking the sign, not
+  the words (one row, mark `(om ÷)`); a sign 87 places partway into the
+  reading, `(※ 87)` or `(superscr ÷ 87)`, is a mark on 87's one row (its
+  place among the words is not kept).
 
 **A note printed across two leaves** (josh 19:2-6, 19:18-21, 19:35-38;
 none in waves 1-3) is written whole on the leaf where it begins, on its
