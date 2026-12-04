@@ -490,6 +490,35 @@ describe("review pages", () => {
     );
   });
 
+  it("offers a suggested version with its pieces' sources, and a way to start from it (#202)", async () => {
+    const gen = (await chapter("genesis", "1"))!;
+    const suggestion = {
+      text: "And God said",
+      groups: [{ greek: [1], readable: [1] }],
+      pieces: [
+        {
+          text: "And God",
+          ns: [1, 3],
+          source: { ref: "gen.1.6", title: "Genesis 1:6", href: "/review/genesis/1/6/" },
+        },
+        { text: "said", ns: [2], source: null },
+      ],
+    };
+    const council = { members: 1, versions: {}, approvals: {}, accepted: {}, view: {} };
+    const reader = page({ chapter: gen, verse: "3", council: { ...council, suggestion } });
+    expect(reader).toContain('<h2 id="suggested">A suggested version</h2>');
+    expect(reader).toContain('<q>And God</q> · <a href="/review/genesis/1/6/">Genesis 1:6</a>');
+    expect(reader).toContain("<q>said</q> · literal");
+    expect(reader).not.toContain("Start a version from this");
+    const member = page({
+      chapter: gen,
+      verse: "3",
+      council: { ...council, suggestion, csrf: "t", you: { name: "Anna", admin: false } },
+    });
+    expect(member).toContain("Start a version from this");
+    expect(member).toContain('name="prefill" value=""');
+  });
+
   it("shows threads on each layer, marks their words and keeps moved ones quoted", async () => {
     const gen = (await chapter("genesis", "1"))!;
     const one = gen.items.find((i) => i.kind === "verse" && i.verse === "1")!;

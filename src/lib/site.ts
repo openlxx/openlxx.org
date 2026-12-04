@@ -16,8 +16,9 @@ import {
 import { countActiveMembers, countProgress } from "../council/queries/review_sql.js";
 import { listComments, listThreads } from "../council/queries/threads_sql.js";
 import { listAlignment, listRenderings, listVersions } from "../council/queries/versions_sql.js";
-import { phrases, precedents } from "../council/suggestions.js";
-import { alignmentProblem, type Group } from "../council/alignment.js";
+import { phrases, precedents, suggestVerse } from "../council/suggestions.js";
+import { type Aligned, alignmentProblem, carryOver, type Group } from "../council/alignment.js";
+import { readableWords } from "../council/anchors.js";
 import {
   cleanVersion,
   draftAlignment,
@@ -454,6 +455,7 @@ export function reviewRoute(
                   ...(verse !== undefined && { view, roster: roster.map((r) => r.displayName) }),
                   ...(nextLink && { next: nextLink }),
                   ...(found && { precedents: found }),
+                  ...(found && { suggestion: suggestVerse(found, one?.segments ?? []) }),
                 },
               },
             },
@@ -564,11 +566,15 @@ export const saveVersionHandler = (pages: ReviewPages): express.RequestHandler =
     }
     const db = (req as Request<Dependencies>).deps.council;
     const verse = { ref, words: item?.words ?? [], segments: item?.segments ?? [] };
+    // Started from a suggested verse (#202): its alignment carries over instead.
+    const prefill = parsePrefill(body.prefill, verse);
     const { number, saved } = await saveVersion(db, {
       ref,
       text,
       author: res.locals.member!.id,
-      alignment: await draftAlignment(db, verse, text, from),
+      alignment: prefill
+        ? versionAlignment(verse, text, carryOver(prefill, text))
+        : await draftAlignment(db, verse, text, from),
     });
     const query = saved ? `saved=${number}&base=${base}` : `unchanged=${number}`;
     res.redirect(303, `${req.originalUrl.split("?")[0]}?${query}#versions`);
@@ -678,6 +684,31 @@ export const acceptHandler = (pages: ReviewPages): express.RequestHandler =>
     }
     res.redirect(303, `${versePage(req)}#approvals`);
   });
+
+/**
+ * The suggested verse a new version was started from (#202), as the Write
+ * form sends it: its text and groups, or null when there is none or they
+ * don't fit VERSE.
+ */
+export function parsePrefill(
+  value: unknown,
+  verse: { words: readonly { n: number }[] }
+): Aligned | null {
+  try {
+    const parsed = JSON.parse(typeof value === "string" ? value : "") as {
+      text?: unknown;
+      groups?: unknown;
+    } | null;
+    const groups = parseGroups(JSON.stringify(parsed?.groups));
+    if (typeof parsed?.text !== "string" || !groups) return null;
+    const ns = verse.words.map((w) => w.n);
+    return alignmentProblem(ns, readableWords(parsed.text).length, groups)
+      ? null
+      : { text: parsed.text, groups };
+  } catch {
+    return null;
+  }
+}
 
 /** The groups a form sent as JSON (#200), or null when they are not groups. */
 export function parseGroups(value: unknown): Group[] | null {

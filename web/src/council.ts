@@ -66,6 +66,7 @@ export function enhanceCouncil(): void {
   });
   postInPlace(review, say);
   alignEditor(review, say);
+  startFromSuggestion(review, say);
   selectRanges(review, say);
 }
 
@@ -521,5 +522,23 @@ function alignEditor(review: HTMLElement, say: (text: string) => void): void {
       unpair: "Unpaired.",
     }[action];
     say(`${done} ${left} Save the alignment to keep it.`);
+  });
+}
+
+/**
+ * "Start a version from this" (Suggest.tsx, #202): fills the new-version
+ * editor with the suggested verse and its alignment, which the server
+ * carries over to what the member saves.
+ */
+function startFromSuggestion(review: HTMLElement, say: (text: string) => void): void {
+  review.addEventListener("click", (e) => {
+    const button = (e.target as Element).closest<HTMLButtonElement>("button[data-suggest]");
+    const text = review.querySelector<HTMLTextAreaElement>("form.version-form textarea#text");
+    const prefill = review.querySelector<HTMLInputElement>("form.version-form input[name=prefill]");
+    if (!button || !text || !prefill) return;
+    prefill.value = button.dataset.suggest!;
+    text.value = (JSON.parse(prefill.value) as { text: string }).text;
+    text.focus();
+    say("The suggested verse is in the editor. Put it into English order, then save it.");
   });
 }

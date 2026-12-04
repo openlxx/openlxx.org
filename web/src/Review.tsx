@@ -27,7 +27,7 @@ import { diffWords } from "../../src/council/diff";
 import { ChapterHeading, Crumbs, names, VerseNumber } from "./Reading";
 import { GreekWords } from "./Study";
 import { Alignment, alignReason } from "./Align";
-import { Renderings } from "./Suggest";
+import { Renderings, SuggestedVerse } from "./Suggest";
 
 const signIn = (next: string) => `${SIGN_IN}?${new URLSearchParams({ next })}`;
 
@@ -224,6 +224,9 @@ function VersePage({
           here={here}
         />
         <div className="work">
+          {council.suggestion && (
+            <SuggestedVerse suggestion={council.suggestion} edit={!!council.csrf} />
+          )}
           {council.precedents && <Renderings precedents={council.precedents} />}
           {council.csrf && (
             <Write verse={verse} versions={versions} council={council} here={here} />
@@ -866,6 +869,8 @@ function Write({
         <input type="hidden" name="_csrf" value={csrf} />
         <input type="hidden" name="base" value={view.draft?.base ?? newest?.number ?? 0} />
         <input type="hidden" name="from" value={shown?.number ?? 0} />
+        {/* Filled when the member starts from the suggested verse (#202, council.ts). */}
+        <input type="hidden" name="prefill" value="" />
         <div className="field">
           <label htmlFor="text">Readable English</label>
           <p className="hint" id="text-hint">
