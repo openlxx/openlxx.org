@@ -1970,4 +1970,17 @@ describe("what wave 7 found (#218, tooling round 8)", () => {
       clean(`1:10 αυτου] ${reading}`).lines[0].notes[0].readings.map((r) => r.witnesses)
     ).toEqual(want);
   });
+
+  it("reads a raised point set close before a siglum, and Zechariah's corrector narratives", () => {
+    expect(kinds("εἰ", "8:19 ει] ει·ℵ*")).toEqual(["1 ℵ* punctuation ok"]);
+    expect(
+      kinds("ψυχή", "11:8 ψυχη] χειρ ℵ* (χειρ. ℵᶜ·ᵇ sed vult etiam ψυχαι)").map(
+        (r) => r.split(" ")[1]
+      )
+    ).toEqual(["ℵ*", "ℵᶜ·ᵇ"]);
+    expect(
+      clean("13:3 συμποδιουσιν] -δισουσιν ℵ* (-δισουσιν ℵᶜ·ᵇ: postea rursus -διουσιν)").lines[0]
+        .notes[0].readings[1].marks
+    ).toEqual([": postea rursus -διουσιν"]);
+  });
 });
