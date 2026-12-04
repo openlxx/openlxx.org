@@ -1,4 +1,53 @@
 book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks	status
+pssol	inscr	789	1	1					l	substitution		ψαλμοι Σολομωντος		title
+pssol	inscr	789	1	1					h	substitution		-μωνος		title
+pssol	inscr	789	1	1					i	omission	om			title
+pssol	inscr	789	1	1					r	omission	om			title
+pssol	inscr	789	1	2	α′				r	omission	om	α′		title
+pssol	inscr	789	1	3					i	substitution		ψαλμος τω Σαλομων: πρωτος		title
+pssol	1:1	789	2	1	τον θεον	1:1	11-12	τὸν θεὸν	r	omission	om	τον		ok
+pssol	1:3	789	3	1	πολλην	1:3	13	πολλὴν	l	agrees				ok
+pssol	1:3	789	3	1	πολλην	1:3	13	πολλὴν	r	agrees				ok
+pssol	1:3	789	3	1	πολλην	1:3	13	πολλὴν	h	substitution		πολυν		ok
+pssol	1:3	789	3	1	πολλην	1:3	13	πολλὴν	i	substitution		πολυν		ok
+pssol	1:3	789	3	1	πολλην	1:3	13	πολλὴν	m	substitution		πολυν		ok
+pssol	1:3	789	3	1	πολλην	1:3	13	πολλὴν	p	substitution		πολυν		ok
+pssol	1:3	789	3	1	πολλην	1:3	13	πολλὴν	v	substitution		πολυν		ok
+pssol	1:4	789	4	1	διεδοθη	1:4	4	διεδόθη	i	agrees				ok
+pssol	1:4	789	4	1	διεδοθη	1:4	4	διεδόθη	l	agrees				ok
+pssol	1:4	789	4	1	διεδοθη	1:4	4	διεδόθη	r	agrees				ok
+pssol	1:4	789	4	1	διεδοθη	1:4	4	διεδόθη	h	substitution		διελθοι		ok
+pssol	1:4	789	4	1	διεδοθη	1:4	4	διεδόθη	m	substitution		διελθοι		ok
+pssol	1:4	789	4	1	διεδοθη	1:4	4	διεδόθη	p	substitution		διελθοι		ok
+pssol	1:4	789	4	1	διεδοθη	1:4	4	διεδόθη	v	substitution		διελθοι		ok
+pssol	1:4	789	4	2	γην	1:4	8	γῆν,	r*	addition	+	και η δοξα αυτων εως εσχατου την γην		ok
+pssol	1:4	789	4	2	γην	1:4	8	γῆν,	r¹	remark			improb	ok
+pssol	1:4	789	4	3	αυτων 2°	1:4	12	αὐτῶν	l	substitution		αυτου		ok
+pssol	1:5	789	5	1	{εἶπαν}	1:5	5	εἶπαν	l	substitution		ειπον		ok
+pssol	1:5	789	5	2	{πέσωσιν}	1:5	8	πέσωσιν·	i	substitution		πεσωσι		ok
+pssol	1:5	789	5	2	{πέσωσιν}	1:5	8	πέσωσιν·	m	substitution		πεσωσι		ok
+pssol	1:5	789	5	2	{πέσωσιν}	1:5	8	πέσωσιν·	p	substitution		πεσωσι		ok
+pssol	1:5	789	5	2	{πέσωσιν}	1:5	8	πέσωσιν·	l	substitution		πεσωσι μεν		ok
+pssol	1:7	789	6	1	και εγω	1:7	6-7	καὶ ἐγὼ	i	agrees				ok
+pssol	1:7	789	6	1	και εγω	1:7	6-7	καὶ ἐγὼ	r	agrees				ok
+pssol	1:7	789	6	1	και εγω	1:7	6-7	καὶ ἐγὼ	h	substitution		καγω		ok
+pssol	1:7	789	6	1	και εγω	1:7	6-7	καὶ ἐγὼ	l	substitution		καγω		ok
+pssol	1:7	789	6	1	και εγω	1:7	6-7	καὶ ἐγὼ	m	substitution		καγω		ok
+pssol	1:7	789	6	1	και εγω	1:7	6-7	καὶ ἐγὼ	p	substitution		καγω		ok
+pssol	1:7	789	6	1	και εγω	1:7	6-7	καὶ ἐγὼ	v	substitution		καγω		ok
+pssol	2:1	789	7	1	{Σαλωμὼν}	2:1	3	Σαλωμὼν	h	substitution		Σαλομων		ok
+pssol	2:1	789	7	1	{Σαλωμὼν}	2:1	3	Σαλωμὼν	i	substitution		Σαλομων		ok
+pssol	2:1	789	7	1	{Σαλωμὼν}	2:1	3	Σαλωμὼν	l	substitution		Σαλομων		ok
+pssol	2:1	789	7	1	{Σαλωμὼν}	2:1	3	Σαλωμὼν	p	substitution		Σαλομων		ok
+pssol	2:1	789	7	1	{Σαλωμὼν}	2:1	3	Σαλωμὼν	v	substitution		Σαλομων		ok
+pssol	2:1	789	7	1	{Σαλωμὼν}	2:1	3	Σαλωμὼν	m	remark			deest tit in	ok
+pssol	2:1	789	7	2	κατεβαλλε	2:1	13	κατέβαλλε	i	agrees				ok
+pssol	2:1	789	7	2	κατεβαλλε	2:1	13	κατέβαλλε	r	agrees				ok
+pssol	2:1	789	7	2	κατεβαλλε	2:1	13	κατέβαλλε	h	substitution		κατεβαλε		ok
+pssol	2:1	789	7	2	κατεβαλλε	2:1	13	κατέβαλλε	l	substitution		κατεβαλε		ok
+pssol	2:1	789	7	2	κατεβαλλε	2:1	13	κατέβαλλε	m	substitution		κατεβαλε		ok
+pssol	2:1	789	7	2	κατεβαλλε	2:1	13	κατέβαλλε	p	substitution		κατεβαλε		ok
+pssol	2:1	789	7	2	κατεβαλλε	2:1	13	κατέβαλλε	v	substitution		κατεβαλε		ok
 pssol	2:2	790	1	1	{κατεπατοῦσαν}	2:2	8	κατεπατοῦσαν	h	substitution		κατεπατουν		ok
 pssol	2:2	790	1	1	{κατεπατοῦσαν}	2:2	8	κατεπατοῦσαν	i	substitution		κατεπατουν		ok
 pssol	2:2	790	1	1	{κατεπατοῦσαν}	2:2	8	κατεπατοῦσαν	l	substitution		κατεπατουν		ok
@@ -934,6 +983,92 @@ pssol	7:1	797	7	3	{ἐμίσησαν}	7:1	15	ἐμίσησαν	l	substitution		�
 pssol	7:1	797	7	3	{ἐμίσησαν}	7:1	15	ἐμίσησαν	m	substitution		μισησαντες		ok
 pssol	7:1	797	7	3	{ἐμίσησαν}	7:1	15	ἐμίσησαν	p	substitution		μισησαντες		ok
 pssol	7:1	797	7	3	{ἐμίσησαν}	7:1	15	ἐμίσησαν	v	substitution		μισησαντες		ok
+pssol	7:7	798	1	1	συ	7:7	6	σὺ	c	omission	om	συ		ok
+pssol	7:7	798	1	1	συ	7:7	6	σὺ	l	omission	om	συ		ok
+pssol	7:7	798	1	2	{ἐπακούσῃ}	7:7	7	ἐπακούσῃ	c	substitution		επακουσεις		ok
+pssol	7:7	798	1	2	{ἐπακούσῃ}	7:7	7	ἐπακούσῃ	l	substitution		επακουσεις		ok
+pssol	7:8	798	2	1	{ἀπώσει}	7:8	12	ἀπώσει·	c	substitution		απωση		ok
+pssol	7:8	798	2	1	{ἀπώσει}	7:8	12	ἀπώσει·	h	substitution		απωση		ok
+pssol	7:8	798	2	1	{ἀπώσει}	7:8	12	ἀπώσει·	l	substitution		απωση		ok
+pssol	7:8	798	2	1	{ἀπώσει}	7:8	12	ἀπώσει·	m	substitution		απωση		ok
+pssol	7:8	798	2	1	{ἀπώσει}	7:8	12	ἀπώσει·	p	substitution		απωση		ok
+pssol	7:8	798	2	1	{ἀπώσει}	7:8	12	ἀπώσει·	v	substitution		απωση		ok
+pssol	7:8	798	2	2	παιδιας (-δειας hmpv)	7:8	22	παιδίας	r	agrees				ok
+pssol	7:8	798	2	2	παιδιας (-δειας hmpv)	7:8	22	παιδίας	l	substitution		παιδεια		ok
+pssol	7:8	798	2	2	παιδιας (-δειας hmpv)	7:8	22	παιδίας	c	remark			de non liq	ok
+pssol	7:8	798	2	2	παιδιας (-δειας hmpv)	7:8	22	παιδίας	h	substitution		-δειας		ok
+pssol	7:8	798	2	2	παιδιας (-δειας hmpv)	7:8	22	παιδίας	m	substitution		-δειας		ok
+pssol	7:8	798	2	2	παιδιας (-δειας hmpv)	7:8	22	παιδίας	p	substitution		-δειας		ok
+pssol	7:8	798	2	2	παιδιας (-δειας hmpv)	7:8	22	παιδίας	v	substitution		-δειας		ok
+pssol	7:9	798	3	1	η	7:9	15	ᾗ	r	substitution		ω		ok
+pssol	8:1	798	4	1	η′				c	agrees				unmatched
+pssol	8:1	798	4	1	η′				l	agrees				unmatched
+pssol	8:1	798	4	1	η′				rᶜᵒʳʳ	agrees				unmatched
+pssol	8:1	798	4	1	η′				h	substitution		ζ′		unmatched
+pssol	8:1	798	4	1	η′				p	substitution		ζ′		unmatched
+pssol	8:1	798	4	1	η′				v	substitution		ζ′		unmatched
+pssol	8:1	798	4	1	η′				r*	substitution		θ′		unmatched
+pssol	8:1	798	4	2	{Σαλωμών}	8:1	2	Σαλωμών·	c	substitution		Σαλομων		ok
+pssol	8:1	798	4	2	{Σαλωμών}	8:1	2	Σαλωμών·	h	substitution		Σαλομων		ok
+pssol	8:1	798	4	2	{Σαλωμών}	8:1	2	Σαλωμών·	l	substitution		Σαλομων		ok
+pssol	8:1	798	4	2	{Σαλωμών}	8:1	2	Σαλωμών·	p	substitution		Σαλομων		ok
+pssol	8:1	798	4	2	{Σαλωμών}	8:1	2	Σαλωμών·	v	substitution		Σαλομων		ok
+pssol	8:1	798	4	2	{Σαλωμών}	8:1	2	Σαλωμών·	r	substitution		Σολομων		ok
+pssol	8:1	798	4	2	{Σαλωμών}	8:1	2	Σαλωμών·	m	remark			deest tit in	ok
+pssol	8:1	798	4	3	{ἤκουσεν}	8:1	9	ἤκουσεν	c	substitution		ηκουσε		ok
+pssol	8:1	798	4	3	{ἤκουσεν}	8:1	9	ἤκουσεν	h	substitution		ηκουσε		ok
+pssol	8:1	798	4	3	{ἤκουσεν}	8:1	9	ἤκουσεν	l	substitution		ηκουσε		ok
+pssol	8:1	798	4	3	{ἤκουσεν}	8:1	9	ἤκουσεν	m	substitution		ηκουσε		ok
+pssol	8:1	798	4	3	{ἤκουσεν}	8:1	9	ἤκουσεν	p	substitution		ηκουσε		ok
+pssol	8:1	798	4	3	{ἤκουσεν}	8:1	9	ἤκουσεν	v	substitution		ηκουσε		ok
+pssol	8:1	798	4	4	το ους μου	8:1	10-12	τὸ οὖς μου,	cᵐᵍ	substitution		η ψυχη μου		ok
+pssol	8:1	798	4	4	το ους μου	8:1	10-12	τὸ οὖς μου,	lᵐᵍ	substitution		η ψυχη μου		ok
+pssol	8:3	798	5	1	{εἶπα}	8:3	2	εἶπα	c	substitution		ειπον	: item 7	ok
+pssol	8:3	798	5	1	{εἶπα}	8:3	2	εἶπα	h	substitution		ειπον	: item 7	ok
+pssol	8:3	798	5	1	{εἶπα}	8:3	2	εἶπα	l	substitution		ειπον	: item 7	ok
+pssol	8:3	798	5	1	{εἶπα}	8:3	2	εἶπα	m	substitution		ειπον	: item 7	ok
+pssol	8:3	798	5	1	{εἶπα}	8:3	2	εἶπα	p	substitution		ειπον	: item 7	ok
+pssol	8:3	798	5	1	{εἶπα}	8:3	2	εἶπα	v	substitution		ειπον	: item 7	ok
+pssol	8:7	798	5	1	{εἶπα}	8:7	1	εἶπα	c	substitution		ειπον	: item 7	ok
+pssol	8:7	798	5	1	{εἶπα}	8:7	1	εἶπα	h	substitution		ειπον	: item 7	ok
+pssol	8:7	798	5	1	{εἶπα}	8:7	1	εἶπα	l	substitution		ειπον	: item 7	ok
+pssol	8:7	798	5	1	{εἶπα}	8:7	1	εἶπα	m	substitution		ειπον	: item 7	ok
+pssol	8:7	798	5	1	{εἶπα}	8:7	1	εἶπα	p	substitution		ειπον	: item 7	ok
+pssol	8:7	798	5	1	{εἶπα}	8:7	1	εἶπα	v	substitution		ειπον	: item 7	ok
+pssol	8:3	798	5	2	{αὐτὸν}	8:3	9	αὐτὸν	c	substitution		αυτην		ok
+pssol	8:3	798	5	2	{αὐτὸν}	8:3	9	αὐτὸν	l	substitution		αυτην		ok
+pssol	8:4	798	6	1	εις	8:4	3	εἰς	c	agrees				ok
+pssol	8:4	798	6	1	εις	8:4	3	εἰς	l	agrees				ok
+pssol	8:4	798	6	1	εις	8:4	3	εἰς	r	agrees				ok
+pssol	8:4	798	6	1	εις	8:4	3	εἰς	h	substitution		εν		ok
+pssol	8:4	798	6	1	εις	8:4	3	εἰς	m	substitution		εν		ok
+pssol	8:4	798	6	1	εις	8:4	3	εἰς	p	substitution		εν		ok
+pssol	8:4	798	6	1	εις	8:4	3	εἰς	v	substitution		εν		ok
+pssol	8:7	798	7	1	οδους	8:7	3	ὁδοὺς	r	substitution		δους		ok
+pssol	8:8	798	8	1	{ἀνεκάλυψεν}	8:8	1	ἀνεκάλυψεν	r	substitution		ανακαλυψεν		ok
+pssol	8:8	798	8	2	{ἔγνω}	8:8	10	ἔγνω	c	substitution		εγνωσαν		ok
+pssol	8:8	798	8	2	{ἔγνω}	8:8	10	ἔγνω	l	substitution		εγνωσαν		ok
+pssol	8:9	798	9	1	{καταγαίοις}	8:9	2	καταγαίοις	l	substitution		καταγαιης		ok
+pssol	8:9	798	9	2	{κρυφίοις}	8:9	3	κρυφίοις	c	substitution		κρυφοις		ok
+pssol	8:9	798	9	2	{κρυφίοις}	8:9	3	κρυφίοις	l	substitution		κρυφοις		ok
+pssol	8:11	798	10	1	την γυναικα	8:11	3-4	τὴν γυναῖκα	c	omission	om	την		ok
+pssol	8:11	798	10	1	την γυναικα	8:11	3-4	τὴν γυναῖκα	h	omission	om	την		ok
+pssol	8:11	798	10	1	την γυναικα	8:11	3-4	τὴν γυναῖκα	l	omission	om	την		ok
+pssol	8:11	798	10	1	την γυναικα	8:11	3-4	τὴν γυναῖκα	m	omission	om	την		ok
+pssol	8:11	798	10	1	την γυναικα	8:11	3-4	τὴν γυναῖκα	p	omission	om	την		ok
+pssol	8:11	798	10	1	την γυναικα	8:11	3-4	τὴν γυναῖκα	v	omission	om	την		ok
+pssol	8:12	798	11	1	{διηρπάζοσαν}	8:12	5	διηρπάζοσαν,	c	substitution		διηρπαζον		ok
+pssol	8:12	798	11	1	{διηρπάζοσαν}	8:12	5	διηρπάζοσαν,	h	substitution		διηρπαζον		ok
+pssol	8:12	798	11	1	{διηρπάζοσαν}	8:12	5	διηρπάζοσαν,	l	substitution		διηρπαζον		ok
+pssol	8:12	798	11	1	{διηρπάζοσαν}	8:12	5	διηρπάζοσαν,	m	substitution		διηρπαζον		ok
+pssol	8:12	798	11	1	{διηρπάζοσαν}	8:12	5	διηρπάζοσαν,	p	substitution		διηρπαζον		ok
+pssol	8:12	798	11	1	{διηρπάζοσαν}	8:12	5	διηρπάζοσαν,	v	substitution		διηρπαζον		ok
+pssol	8:12	798	11	2	ως μη	8:12	6-7	ὡς μὴ	c	substitution		ουκ		ok
+pssol	8:12	798	11	2	ως μη	8:12	6-7	ὡς μὴ	h	substitution		ουκ		ok
+pssol	8:12	798	11	2	ως μη	8:12	6-7	ὡς μὴ	l	substitution		ουκ		ok
+pssol	8:12	798	11	2	ως μη	8:12	6-7	ὡς μὴ	m	substitution		ουκ		ok
+pssol	8:12	798	11	2	ως μη	8:12	6-7	ὡς μὴ	p	substitution		ουκ		ok
+pssol	8:12	798	11	2	ως μη	8:12	6-7	ὡς μὴ	v	substitution		ουκ		ok
 pssol	8:13	799	1	1	{ἐπατοῦσαν}	8:13	1	ἐπατοῦσαν	c	substitution		επατουν		ok
 pssol	8:13	799	1	1	{ἐπατοῦσαν}	8:13	1	ἐπατοῦσαν	h	substitution		επατουν		ok
 pssol	8:13	799	1	1	{ἐπατοῦσαν}	8:13	1	ἐπατοῦσαν	l	substitution		επατουν		ok
@@ -1185,3 +1320,992 @@ pssol	9:7	800	12	1	εργοις	9:7	16	ἔργοις	l	addition	pr	εν		ok
 pssol	9:7	800	12	1	εργοις	9:7	16	ἔργοις	m	addition	pr	εν		ok
 pssol	9:7	800	12	1	εργοις	9:7	16	ἔργοις	p	addition	pr	εν		ok
 pssol	9:7	800	12	1	εργοις	9:7	16	ἔργοις	v	addition	pr	εν		ok
+pssol	9:9	801	1	1	{αὐτῷ}	9:9	6	αὐτῷ	c	substitution		εαυτω		ok
+pssol	9:9	801	1	1	{αὐτῷ}	9:9	6	αὐτῷ	h	substitution		εαυτω		ok
+pssol	9:9	801	1	1	{αὐτῷ}	9:9	6	αὐτῷ	i	substitution		εαυτω		ok
+pssol	9:9	801	1	1	{αὐτῷ}	9:9	6	αὐτῷ	l	substitution		εαυτω		ok
+pssol	9:9	801	1	1	{αὐτῷ}	9:9	6	αὐτῷ	m	substitution		εαυτω		ok
+pssol	9:9	801	1	1	{αὐτῷ}	9:9	6	αὐτῷ	p	substitution		εαυτω		ok
+pssol	9:9	801	1	1	{αὐτῷ}	9:9	6	αὐτῷ	v	substitution		εαυτω		ok
+pssol	9:9	801	1	2	{ἀδικίαν}	9:9	12	ἀδικίαν	h	substitution		αδικα		ok
+pssol	9:9	801	1	2	{ἀδικίαν}	9:9	12	ἀδικίαν	m	substitution		αδικα		ok
+pssol	9:9	801	1	2	{ἀδικίαν}	9:9	12	ἀδικίαν	p	substitution		αδικα		ok
+pssol	9:9	801	1	2	{ἀδικίαν}	9:9	12	ἀδικίαν	v	substitution		αδικα		ok
+pssol	9:11	801	2	1	{χρηστεύσῃ}	9:11	2	χρηστεύσῃ,	c	substitution		χρηστευσει		ok
+pssol	9:11	801	2	1	{χρηστεύσῃ}	9:11	2	χρηστεύσῃ,	l	substitution		χρηστευσει		ok
+pssol	9:11	801	2	1	{χρηστεύσῃ}	9:11	2	χρηστεύσῃ,	i	substitution		χρησιμευσει		ok
+pssol	9:12	801	3	1	{ἐξαγορίαις}	9:12	8	ἐξαγορίαις.	c	substitution		εξηγοριαις		ok
+pssol	9:12	801	3	1	{ἐξαγορίαις}	9:12	8	ἐξαγορίαις.	h	substitution		εξηγοριαις		ok
+pssol	9:12	801	3	1	{ἐξαγορίαις}	9:12	8	ἐξαγορίαις.	l	substitution		εξηγοριαις		ok
+pssol	9:12	801	3	1	{ἐξαγορίαις}	9:12	8	ἐξαγορίαις.	m	substitution		εξηγοριαις		ok
+pssol	9:12	801	3	1	{ἐξαγορίαις}	9:12	8	ἐξαγορίαις.	p	substitution		εξηγοριαις		ok
+pssol	9:12	801	3	1	{ἐξαγορίαις}	9:12	8	ἐξαγορίαις.	v	substitution		εξηγοριαις		ok
+pssol	9:13	801	4	1	{ἁπάντων}	9:13	9	ἁπάντων·	i	substitution		παντων		ok
+pssol	9:14	801	5	1	{ἀφήσει}	9:14	3	ἀφήσει	r	substitution		αφεσει		ok
+pssol	9:14	801	5	2	{ἡμαρτηκόσι}	9:14	8	ἡμαρτηκόσι;	l	substitution		ημαρτηκοσιν		ok
+pssol	9:15	801	6	1	{ἡμάρτοσαν}	9:15	8	ἡμάρτοσαν,	c	substitution		ημαρτον		ok
+pssol	9:15	801	6	1	{ἡμάρτοσαν}	9:15	8	ἡμάρτοσαν,	h	substitution		ημαρτον		ok
+pssol	9:15	801	6	1	{ἡμάρτοσαν}	9:15	8	ἡμάρτοσαν,	i	substitution		ημαρτον		ok
+pssol	9:15	801	6	1	{ἡμάρτοσαν}	9:15	8	ἡμάρτοσαν,	l	substitution		ημαρτον		ok
+pssol	9:15	801	6	1	{ἡμάρτοσαν}	9:15	8	ἡμάρτοσαν,	m	substitution		ημαρτον		ok
+pssol	9:15	801	6	1	{ἡμάρτοσαν}	9:15	8	ἡμάρτοσαν,	p	substitution		ημαρτον		ok
+pssol	9:15	801	6	1	{ἡμάρτοσαν}	9:15	8	ἡμάρτοσαν,	v	substitution		ημαρτον		ok
+pssol	9:16	801	7	1	σου 1°	9:16	9	σου	c	omission	om	σου	1°	ok
+pssol	9:16	801	7	1	σου 1°	9:16	9	σου	h	omission	om	σου	1°	ok
+pssol	9:16	801	7	1	σου 1°	9:16	9	σου	i	omission	om	σου	1°	ok
+pssol	9:16	801	7	1	σου 1°	9:16	9	σου	l	omission	om	σου	1°	ok
+pssol	9:16	801	7	1	σου 1°	9:16	9	σου	m	omission	om	σου	1°	ok
+pssol	9:16	801	7	1	σου 1°	9:16	9	σου	p	omission	om	σου	1°	ok
+pssol	9:16	801	7	1	σου 1°	9:16	9	σου	v	omission	om	σου	1°	ok
+pssol	9:16	801	7	2	{οἰκτείρησον}	9:16	14	οἰκτείρησον,	c	substitution		οικτειρον		ok
+pssol	9:16	801	7	2	{οἰκτείρησον}	9:16	14	οἰκτείρησον,	h	substitution		οικτειρον		ok
+pssol	9:16	801	7	2	{οἰκτείρησον}	9:16	14	οἰκτείρησον,	i	substitution		οικτειρον		ok
+pssol	9:16	801	7	2	{οἰκτείρησον}	9:16	14	οἰκτείρησον,	l	substitution		οικτειρον		ok
+pssol	9:16	801	7	2	{οἰκτείρησον}	9:16	14	οἰκτείρησον,	m	substitution		οικτειρον		ok
+pssol	9:16	801	7	2	{οἰκτείρησον}	9:16	14	οἰκτείρησον,	p	substitution		οικτειρον		ok
+pssol	9:16	801	7	2	{οἰκτείρησον}	9:16	14	οἰκτείρησον,	v	substitution		οικτειρον		ok
+pssol	9:16	801	7	3	{ἔλεός}	9:16	24	ἔλεός	c	substitution		ελεον		ok
+pssol	9:16	801	7	3	{ἔλεός}	9:16	24	ἔλεός	h	substitution		ελεον		ok
+pssol	9:16	801	7	3	{ἔλεός}	9:16	24	ἔλεός	i	substitution		ελεον		ok
+pssol	9:16	801	7	3	{ἔλεός}	9:16	24	ἔλεός	l	substitution		ελεον		ok
+pssol	9:16	801	7	3	{ἔλεός}	9:16	24	ἔλεός	m	substitution		ελεον		ok
+pssol	9:16	801	7	3	{ἔλεός}	9:16	24	ἔλεός	p	substitution		ελεον		ok
+pssol	9:16	801	7	3	{ἔλεός}	9:16	24	ἔλεός	v	substitution		ελεον		ok
+pssol	9:18	801	8	1	{καταπαύσεις}	9:18	11	καταπαύσεις	c	substitution		καταπαυσει		ok
+pssol	9:18	801	8	1	{καταπαύσεις}	9:18	11	καταπαύσεις	i	substitution		καταπαυσει		ok
+pssol	9:18	801	8	1	{καταπαύσεις}	9:18	11	καταπαύσεις	l	substitution		καταπαυσει		ok
+pssol	9:18	801	8	1	{καταπαύσεις}	9:18	11	καταπαύσεις	h	substitution		καταπαυση		ok
+pssol	9:18	801	8	1	{καταπαύσεις}	9:18	11	καταπαύσεις	m	substitution		καταπαυση		ok
+pssol	9:18	801	8	1	{καταπαύσεις}	9:18	11	καταπαύσεις	p	substitution		καταπαυση		ok
+pssol	9:18	801	8	1	{καταπαύσεις}	9:18	11	καταπαύσεις	v	substitution		καταπαυση		ok
+pssol	9:18	801	8	2	τον αιωνα	9:18	12-13	τὸν αἰῶνα.	c	addition	pr	εις		ok
+pssol	9:18	801	8	2	τον αιωνα	9:18	12-13	τὸν αἰῶνα.	h	addition	pr	εις		ok
+pssol	9:18	801	8	2	τον αιωνα	9:18	12-13	τὸν αἰῶνα.	i	addition	pr	εις		ok
+pssol	9:18	801	8	2	τον αιωνα	9:18	12-13	τὸν αἰῶνα.	l	addition	pr	εις		ok
+pssol	9:18	801	8	2	τον αιωνα	9:18	12-13	τὸν αἰῶνα.	m	addition	pr	εις		ok
+pssol	9:18	801	8	2	τον αιωνα	9:18	12-13	τὸν αἰῶνα.	p	addition	pr	εις		ok
+pssol	9:18	801	8	2	τον αιωνα	9:18	12-13	τὸν αἰῶνα.	v	addition	pr	εις		ok
+pssol	9:20	801	9	1	ελεημοσυνη	9:20	3	ἐλεημοσύνη	h	addition	pr	η		ok
+pssol	9:20	801	9	1	ελεημοσυνη	9:20	3	ἐλεημοσύνη	i	addition	pr	η		ok
+pssol	9:20	801	9	1	ελεημοσυνη	9:20	3	ἐλεημοσύνη	l	addition	pr	η		ok
+pssol	9:20	801	9	1	ελεημοσυνη	9:20	3	ἐλεημοσύνη	m	addition	pr	η		ok
+pssol	9:20	801	9	1	ελεημοσυνη	9:20	3	ἐλεημοσύνη	p	addition	pr	η		ok
+pssol	9:20	801	9	1	ελεημοσυνη	9:20	3	ἐλεημοσύνη	v	addition	pr	η		ok
+pssol	9:20	801	9	2	{ἐπ᾽}	9:20	5	ἐπ᾽	c	substitution		επι		ok
+pssol	9:20	801	9	2	{ἐπ᾽}	9:20	5	ἐπ᾽	h	substitution		επι		ok
+pssol	9:20	801	9	2	{ἐπ᾽}	9:20	5	ἐπ᾽	i	substitution		επι		ok
+pssol	9:20	801	9	2	{ἐπ᾽}	9:20	5	ἐπ᾽	l	substitution		επι		ok
+pssol	9:20	801	9	2	{ἐπ᾽}	9:20	5	ἐπ᾽	m	substitution		επι		ok
+pssol	9:20	801	9	2	{ἐπ᾽}	9:20	5	ἐπ᾽	p	substitution		επι		ok
+pssol	9:20	801	9	2	{ἐπ᾽}	9:20	5	ἐπ᾽	v	substitution		επι		ok
+pssol	10:1	801	10	1	εν υμνοις	10:1	1-2	Ἐν ὕμνοις	c	substitution		υμνος		ok
+pssol	10:1	801	10	1	εν υμνοις	10:1	1-2	Ἐν ὕμνοις	h	substitution		υμνος		ok
+pssol	10:1	801	10	1	εν υμνοις	10:1	1-2	Ἐν ὕμνοις	i	substitution		υμνος		ok
+pssol	10:1	801	10	1	εν υμνοις	10:1	1-2	Ἐν ὕμνοις	l	substitution		υμνος		ok
+pssol	10:1	801	10	1	εν υμνοις	10:1	1-2	Ἐν ὕμνοις	p	substitution		υμνος		ok
+pssol	10:1	801	10	1	εν υμνοις	10:1	1-2	Ἐν ὕμνοις	v	substitution		υμνος		ok
+pssol	10:1	801	10	2	{τῷ Σαλωμών}	10:1	3-4	τῷ Σαλωμών.	i	substitution		τω Σαλομων chilpv+ψαλμος ι′		ok
+pssol	10:1	801	10	2	{τῷ Σαλωμών}	10:1	3-4	τῷ Σαλωμών.	m	remark			deest tit in	ok
+pssol	10:1	801	10	3	καθαρισθηναι	10:1	20	καθαρισθῆναι	c	addition	pr	και		ok
+pssol	10:1	801	10	3	καθαρισθηναι	10:1	20	καθαρισθῆναι	h	addition	pr	και		ok
+pssol	10:1	801	10	3	καθαρισθηναι	10:1	20	καθαρισθῆναι	l	addition	pr	και		ok
+pssol	10:1	801	10	3	καθαρισθηναι	10:1	20	καθαρισθῆναι	m	addition	pr	και		ok
+pssol	10:1	801	10	3	καθαρισθηναι	10:1	20	καθαρισθῆναι	p	addition	pr	και		ok
+pssol	10:1	801	10	3	καθαρισθηναι	10:1	20	καθαρισθῆναι	v	addition	pr	και		ok
+pssol	10:2	801	11	1	και	10:2	6	καὶ	c	omission	om	και		ok
+pssol	10:2	801	11	1	και	10:2	6	καὶ	h	omission	om	και		ok
+pssol	10:2	801	11	1	και	10:2	6	καὶ	i	omission	om	και		ok
+pssol	10:2	801	11	1	και	10:2	6	καὶ	l	omission	om	και		ok
+pssol	10:2	801	11	1	και	10:2	6	καὶ	m	omission	om	και		ok
+pssol	10:2	801	11	1	και	10:2	6	καὶ	p	omission	om	και		ok
+pssol	10:2	801	11	1	και	10:2	6	καὶ	v	omission	om	και		ok
+pssol	10:2	801	11	2	γαρ	10:2	9	γὰρ	c	omission	om	γαρ		ok
+pssol	10:2	801	11	2	γαρ	10:2	9	γὰρ	l	omission	om	γαρ		ok
+pssol	10:2	801	11	3	{ὑπομένουσιν}	10:2	13	ὑπομένουσιν	c	substitution		υπομενουσι		ok
+pssol	10:2	801	11	3	{ὑπομένουσιν}	10:2	13	ὑπομένουσιν	h	substitution		υπομενουσι		ok
+pssol	10:2	801	11	3	{ὑπομένουσιν}	10:2	13	ὑπομένουσιν	i	substitution		υπομενουσι		ok
+pssol	10:2	801	11	3	{ὑπομένουσιν}	10:2	13	ὑπομένουσιν	l	substitution		υπομενουσι		ok
+pssol	10:2	801	11	3	{ὑπομένουσιν}	10:2	13	ὑπομένουσιν	m	substitution		υπομενουσι		ok
+pssol	10:2	801	11	3	{ὑπομένουσιν}	10:2	13	ὑπομένουσιν	p	substitution		υπομενουσι		ok
+pssol	10:2	801	11	3	{ὑπομένουσιν}	10:2	13	ὑπομένουσιν	v	substitution		υπομενουσι		ok
+pssol	10:3	801	12	1	διαπρεψει	10:3	7	διαπρέψει	c	substitution		διαστρεψει		ok
+pssol	10:3	801	12	1	διαπρεψει	10:3	7	διαπρέψει	h	substitution		διαστρεψει		ok
+pssol	10:3	801	12	1	διαπρεψει	10:3	7	διαπρέψει	i	substitution		διαστρεψει		ok
+pssol	10:3	801	12	1	διαπρεψει	10:3	7	διαπρέψει	l	substitution		διαστρεψει		ok
+pssol	10:3	801	12	1	διαπρεψει	10:3	7	διαπρέψει	m	substitution		διαστρεψει		ok
+pssol	10:3	801	12	1	διαπρεψει	10:3	7	διαπρέψει	p	substitution		διαστρεψει		ok
+pssol	10:3	801	12	1	διαπρεψει	10:3	7	διαπρέψει	v	substitution		διαστρεψει		ok
+pssol	10:4	801	13	1	{μνήσεται}	10:4	12	μνήσεται	c	substitution		μνησθεται		ok
+pssol	10:4	801	13	1	{μνήσεται}	10:4	12	μνήσεται	h	substitution		μνησθεται		ok
+pssol	10:4	801	13	1	{μνήσεται}	10:4	12	μνήσεται	i	substitution		μνησθεται		ok
+pssol	10:4	801	13	1	{μνήσεται}	10:4	12	μνήσεται	l	substitution		μνησθεται		ok
+pssol	10:4	801	13	1	{μνήσεται}	10:4	12	μνήσεται	m	substitution		μνησθεται		ok
+pssol	10:4	801	13	1	{μνήσεται}	10:4	12	μνήσεται	p	substitution		μνησθεται		ok
+pssol	10:4	801	13	1	{μνήσεται}	10:4	12	μνήσεται	v	substitution		μνησθεται		ok
+pssol	10:5	802	1	1	γαρ	10:5	2	γὰρ	c	agrees				ok
+pssol	10:5	802	1	1	γαρ	10:5	2	γὰρ	i	agrees				ok
+pssol	10:5	802	1	1	γαρ	10:5	2	γὰρ	l	agrees				ok
+pssol	10:5	802	1	1	γαρ	10:5	2	γὰρ	r	agrees				ok
+pssol	10:5	802	1	1	γαρ	10:5	2	γὰρ	h	omission	om			ok
+pssol	10:5	802	1	1	γαρ	10:5	2	γὰρ	m	omission	om			ok
+pssol	10:5	802	1	1	γαρ	10:5	2	γὰρ	p	omission	om			ok
+pssol	10:5	802	1	1	γαρ	10:5	2	γὰρ	v	omission	om			ok
+pssol	10:6	802	2	1	Κυριος	10:6	4	Κύριος	c	substitution		ο κυριος		ok
+pssol	10:6	802	2	1	Κυριος	10:6	4	Κύριος	h	substitution		ο κυριος		ok
+pssol	10:6	802	2	1	Κυριος	10:6	4	Κύριος	i	substitution		ο κυριος		ok
+pssol	10:6	802	2	1	Κυριος	10:6	4	Κύριος	l	substitution		ο κυριος		ok
+pssol	10:6	802	2	1	Κυριος	10:6	4	Κύριος	m	substitution		ο κυριος		ok
+pssol	10:6	802	2	1	Κυριος	10:6	4	Κύριος	p	substitution		ο κυριος		ok
+pssol	10:6	802	2	1	Κυριος	10:6	4	Κύριος	v	substitution		ο κυριος		ok
+pssol	10:6	802	2	2	κριμασιν	10:6	6	κρίμασιν	i	addition	pr	εν		ok
+pssol	10:6	802	2	3	{τῷ ὀνόματι}	10:6	14-15	τῷ ὀνόματι	h	substitution		το ονομα		ok
+pssol	10:6	802	2	3	{τῷ ὀνόματι}	10:6	14-15	τῷ ὀνόματι	m	substitution		το ονομα		ok
+pssol	10:6	802	2	3	{τῷ ὀνόματι}	10:6	14-15	τῷ ὀνόματι	p	substitution		το ονομα		ok
+pssol	10:6	802	2	3	{τῷ ὀνόματι}	10:6	14-15	τῷ ὀνόματι	v	substitution		το ονομα		ok
+pssol	10:6	802	2	4	Κυριου	10:6	16	Κυρίου	i	addition	+	εις τον αιωνα		ok
+pssol	10:8	802	3	1	{δοξάσουσιν}	10:8	13	δοξάσουσιν	c	substitution		δοξασουσι		ok
+pssol	10:8	802	3	1	{δοξάσουσιν}	10:8	13	δοξάσουσιν	h	substitution		δοξασουσι		ok
+pssol	10:8	802	3	1	{δοξάσουσιν}	10:8	13	δοξάσουσιν	l	substitution		δοξασουσι		ok
+pssol	10:8	802	3	1	{δοξάσουσιν}	10:8	13	δοξάσουσιν	m	substitution		δοξασουσι		ok
+pssol	10:8	802	3	1	{δοξάσουσιν}	10:8	13	δοξάσουσιν	p	substitution		δοξασουσι		ok
+pssol	10:8	802	3	1	{δοξάσουσιν}	10:8	13	δοξάσουσιν	v	substitution		δοξασουσι		ok
+pssol	10:8	802	3	1	{δοξάσουσιν}	10:8	13	δοξάσουσιν	i	substitution		δοξασωσι		ok
+pssol	10:9	802	4	1	{ἐπὶ}	10:9	5	ἐπὶ	c	substitution		επ		ok
+pssol	10:9	802	4	1	{ἐπὶ}	10:9	5	ἐπὶ	h	substitution		επ		ok
+pssol	10:9	802	4	1	{ἐπὶ}	10:9	5	ἐπὶ	i	substitution		επ		ok
+pssol	10:9	802	4	1	{ἐπὶ}	10:9	5	ἐπὶ	l	substitution		επ		ok
+pssol	10:9	802	4	1	{ἐπὶ}	10:9	5	ἐπὶ	m	substitution		επ		ok
+pssol	10:9	802	4	1	{ἐπὶ}	10:9	5	ἐπὶ	p	substitution		επ		ok
+pssol	10:9	802	4	1	{ἐπὶ}	10:9	5	ἐπὶ	v	substitution		επ		ok
+pssol	10:9	802	4	2	σωφροσυνην	10:9	9	σωφροσύνην	h	agrees				ok
+pssol	10:9	802	4	2	σωφροσυνην	10:9	9	σωφροσύνην	m	agrees				ok
+pssol	10:9	802	4	2	σωφροσυνην	10:9	9	σωφροσύνην	p	agrees				ok
+pssol	10:9	802	4	2	σωφροσυνην	10:9	9	σωφροσύνην	r	agrees				ok
+pssol	10:9	802	4	2	σωφροσυνην	10:9	9	σωφροσύνην	v	agrees				ok
+pssol	10:9	802	4	2	σωφροσυνην	10:9	9	σωφροσύνην	c	substitution		ευφροσυνην		ok
+pssol	10:9	802	4	2	σωφροσυνην	10:9	9	σωφροσύνην	i	substitution		ευφροσυνην		ok
+pssol	10:9	802	4	2	σωφροσυνην	10:9	9	σωφροσύνην	l	substitution		ευφροσυνην		ok
+pssol	11:1	802	5	1	Σαλωμων	11:1	2	Σαλωμών·	l	agrees				ok
+pssol	11:1	802	5	1	Σαλωμων	11:1	2	Σαλωμών·	h	substitution		Σαλομων		ok
+pssol	11:1	802	5	1	Σαλωμων	11:1	2	Σαλωμών·	i	substitution		Σαλομων		ok
+pssol	11:1	802	5	1	Σαλωμων	11:1	2	Σαλωμών·	p	substitution		Σαλομων		ok
+pssol	11:1	802	5	1	Σαλωμων	11:1	2	Σαλωμών·	v	substitution		Σαλομων		ok
+pssol	11:1	802	5	1	Σαλωμων	11:1	2	Σαλωμών·	r	substitution		Σολομων		ok
+pssol	11:1	802	5	1	Σαλωμων	11:1	2	Σαλωμών·	m	remark			deest tit in	ok
+pssol	11:2	802	6	1	{ἠλέησεν}	11:2	7	ἠλέησεν	i	substitution		ελεησεν		ok
+pssol	11:2	802	6	2	Ισραηλ	11:2	10	Ἰσραὴλ	h	addition	pr	εν		ok
+pssol	11:2	802	6	2	Ισραηλ	11:2	10	Ἰσραὴλ	m	addition	pr	εν		ok
+pssol	11:2	802	6	2	Ισραηλ	11:2	10	Ἰσραὴλ	p	addition	pr	εν		ok
+pssol	11:2	802	6	2	Ισραηλ	11:2	10	Ἰσραὴλ	v	addition	pr	εν		ok
+pssol	11:2	802	6	3	{αὐτῶν}	11:2	14	αὐτῶν.	i	substitution		αυτου		ok
+pssol	11:3	802	7	1	τα	11:3	7	τὰ	i	omission	om	τα		ok
+pssol	11:3	802	7	2	εις	11:3	15	εἰς	i	omission	om	εις		ok
+pssol	11:3	802	7	3	απο 2°	11:3	17	ἀπὸ	c	substitution		υπο		ok
+pssol	11:3	802	7	3	απο 2°	11:3	17	ἀπὸ	h	substitution		υπο		ok
+pssol	11:3	802	7	3	απο 2°	11:3	17	ἀπὸ	i	substitution		υπο		ok
+pssol	11:3	802	7	3	απο 2°	11:3	17	ἀπὸ	l	substitution		υπο		ok
+pssol	11:3	802	7	3	απο 2°	11:3	17	ἀπὸ	m	substitution		υπο		ok
+pssol	11:3	802	7	3	απο 2°	11:3	17	ἀπὸ	p	substitution		υπο		ok
+pssol	11:3	802	7	3	απο 2°	11:3	17	ἀπὸ	v	substitution		υπο		ok
+pssol	11:5	802	8	1	ορη	11:5	1	ὄρη	i	substitution		ὄροι		ok
+pssol	11:6	802	9	1	{ἐφύγοσαν}	11:6	3	ἐφύγοσαν	c	substitution		εφυγον		ok
+pssol	11:6	802	9	1	{ἐφύγοσαν}	11:6	3	ἐφύγοσαν	h	substitution		εφυγον		ok
+pssol	11:6	802	9	1	{ἐφύγοσαν}	11:6	3	ἐφύγοσαν	i	substitution		εφυγον		ok
+pssol	11:6	802	9	1	{ἐφύγοσαν}	11:6	3	ἐφύγοσαν	l	substitution		εφυγον		ok
+pssol	11:6	802	9	1	{ἐφύγοσαν}	11:6	3	ἐφύγοσαν	m	substitution		εφυγον		ok
+pssol	11:6	802	9	1	{ἐφύγοσαν}	11:6	3	ἐφύγοσαν	p	substitution		εφυγον		ok
+pssol	11:6	802	9	1	{ἐφύγοσαν}	11:6	3	ἐφύγοσαν	v	substitution		εφυγον		ok
+pssol	11:6	802	9	2	δρυμοι	11:6	8	δρυμοὶ	c	substitution		βουνοι		ok
+pssol	11:6	802	9	3	εσκιασαν	11:6	9	ἐσκίασαν	m	substitution		εσκιρτησαν		ok
+pssol	11:6	802	9	3	εσκιασαν	11:6	9	ἐσκίασαν	p	substitution		εσκιρτησαν		ok
+pssol	11:7	802	10	1	θεου	11:7	14	θεοῦ	i	omission	om	θεου		ok
+pssol	11:8	802	11	1	{ἀγαθὰ Ἰσραὴλ εἰς τὸν αἰῶνα καὶ ἔτι}	11:8	18-24	ἀγαθὰ Ἰσραὴλ εἰς τὸν αἰῶνα καὶ ἔτι.	cᶜᵒʳʳ	transposition		αγαθα εις τον αιωνα και ετι Ισραηλ		ok
+pssol	11:8	802	11	1	{ἀγαθὰ Ἰσραὴλ εἰς τὸν αἰῶνα καὶ ἔτι}	11:8	18-24	ἀγαθὰ Ἰσραὴλ εἰς τὸν αἰῶνα καὶ ἔτι.	l	transposition		αγαθα εις τον αιωνα και ετι Ισραηλ		ok
+pssol	11:8	802	11	1	{ἀγαθὰ Ἰσραὴλ εἰς τὸν αἰῶνα καὶ ἔτι}	11:8	18-24	ἀγαθὰ Ἰσραὴλ εἰς τὸν αἰῶνα καὶ ἔτι.	c*	substitution		οιη	pro Ι̅η̅λ̅	ok
+pssol	11:9	802	12	1	Ιερουσαλημ	11:9	8	Ἰερουσαλήμ·	h	addition	pr	εν		ok
+pssol	11:9	802	12	1	Ιερουσαλημ	11:9	8	Ἰερουσαλήμ·	l	addition	pr	εν		ok
+pssol	11:9	802	12	1	Ιερουσαλημ	11:9	8	Ἰερουσαλήμ·	m	addition	pr	εν		ok
+pssol	11:9	802	12	1	Ιερουσαλημ	11:9	8	Ἰερουσαλήμ·	p	addition	pr	εν		ok
+pssol	11:9	802	12	1	Ιερουσαλημ	11:9	8	Ἰερουσαλήμ·	v	addition	pr	εν		ok
+pssol	11:9	802	12	2	το	11:9	19	τὸ	c	omission	om	το		ok
+pssol	11:9	802	12	2	το	11:9	19	τὸ	l	omission	om	το		ok
+pssol	12:1	803	1	1	{Σαλωμών}	12:1	2	Σαλωμών·	c	substitution		Σαλομων		ok
+pssol	12:1	803	1	1	{Σαλωμών}	12:1	2	Σαλωμών·	h	substitution		Σαλομων		ok
+pssol	12:1	803	1	1	{Σαλωμών}	12:1	2	Σαλωμών·	i	substitution		Σαλομων		ok
+pssol	12:1	803	1	1	{Σαλωμών}	12:1	2	Σαλωμών·	p	substitution		Σαλομων		ok
+pssol	12:1	803	1	1	{Σαλωμών}	12:1	2	Σαλωμών·	v	substitution		Σαλομων		ok
+pssol	12:1	803	1	1	{Σαλωμών}	12:1	2	Σαλωμών·	m	remark			deest tit in	ok
+pssol	12:1	803	1	2	{δόλια}	12:1	25	δόλια·	l	substitution		δολερα		ok
+pssol	12:1	803	1	2	{δόλια}	12:1	25	δόλια·	c*	substitution		πονηρα		ok
+pssol	12:2	803	2	1	ποικιλια στροφης	12:2	2-3	ποικιλίᾳ στροφῆς	i	agrees				ok
+pssol	12:2	803	2	1	ποικιλια στροφης	12:2	2-3	ποικιλίᾳ στροφῆς	r	agrees				ok
+pssol	12:2	803	2	1	ποικιλια στροφης	12:2	2-3	ποικιλίᾳ στροφῆς	c	substitution		ποικ. τροφης		ok
+pssol	12:2	803	2	1	ποικιλια στροφης	12:2	2-3	ποικιλίᾳ στροφῆς	l	substitution		ποικ. τροφης		ok
+pssol	12:2	803	2	1	ποικιλια στροφης	12:2	2-3	ποικιλίᾳ στροφῆς	h	substitution		ποιησει διαστροφης		ok
+pssol	12:2	803	2	1	ποικιλια στροφης	12:2	2-3	ποικιλίᾳ στροφῆς	m	substitution		ποιησει διαστροφης		ok
+pssol	12:2	803	2	1	ποικιλια στροφης	12:2	2-3	ποικιλίᾳ στροφῆς	p	substitution		ποιησει διαστροφης		ok
+pssol	12:2	803	2	1	ποικιλια στροφης	12:2	2-3	ποικιλίᾳ στροφῆς	v	substitution		ποιησει διαστροφης		ok
+pssol	12:2	803	2	2	λαω	12:2	12	λαῷ	c	agrees				ok
+pssol	12:2	803	2	2	λαω	12:2	12	λαῷ	i	agrees				ok
+pssol	12:2	803	2	2	λαω	12:2	12	λαῷ	l	agrees				ok
+pssol	12:2	803	2	2	λαω	12:2	12	λαῷ	r	agrees				ok
+pssol	12:2	803	2	2	λαω	12:2	12	λαῷ	h	substitution		αλω		ok
+pssol	12:2	803	2	2	λαω	12:2	12	λαῷ	m	substitution		αλω		ok
+pssol	12:2	803	2	2	λαω	12:2	12	λαῷ	v	substitution		αλω		ok
+pssol	12:2	803	2	2	λαω	12:2	12	λαῷ	p	substitution		αλλω		ok
+pssol	12:2	803	2	3	καλλονην	12:2	15	καλλονὴν	c	agrees				ok
+pssol	12:2	803	2	3	καλλονην	12:2	15	καλλονὴν	i	agrees				ok
+pssol	12:2	803	2	3	καλλονην	12:2	15	καλλονὴν	l	agrees				ok
+pssol	12:2	803	2	3	καλλονην	12:2	15	καλλονὴν	r	agrees				ok
+pssol	12:2	803	2	3	καλλονην	12:2	15	καλλονὴν	h	substitution		καλαμην		ok
+pssol	12:2	803	2	3	καλλονην	12:2	15	καλλονὴν	m	substitution		καλαμην		ok
+pssol	12:2	803	2	3	καλλονην	12:2	15	καλλονὴν	p	substitution		καλαμην		ok
+pssol	12:2	803	2	3	καλλονην	12:2	15	καλλονὴν	v	substitution		καλαμην		ok
+pssol	12:3	803	3	1	{ψεύδει}	12:3	8	ψεύδει,	i	substitution		ψευδη		ok
+pssol	12:3	803	3	2	{παρανόμους}	12:3	13	παρανόμους,	h	substitution		παρανομου		ok
+pssol	12:3	803	3	2	{παρανόμους}	12:3	13	παρανόμους,	i	substitution		παρανομου		ok
+pssol	12:3	803	3	2	{παρανόμους}	12:3	13	παρανόμους,	m	substitution		παρανομου		ok
+pssol	12:3	803	3	2	{παρανόμους}	12:3	13	παρανόμους,	p	substitution		παρανομου		ok
+pssol	12:3	803	3	2	{παρανόμους}	12:3	13	παρανόμους,	v	substitution		παρανομου		ok
+pssol	12:4	803	4	1	{συνχέαι}	12:4	1	συνχέαι	c	substitution		συγχεαι		ok
+pssol	12:4	803	4	1	{συνχέαι}	12:4	1	συνχέαι	h	substitution		συγχεαι		ok
+pssol	12:4	803	4	1	{συνχέαι}	12:4	1	συνχέαι	i	substitution		συγχεαι		ok
+pssol	12:4	803	4	1	{συνχέαι}	12:4	1	συνχέαι	l	substitution		συγχεαι		ok
+pssol	12:4	803	4	1	{συνχέαι}	12:4	1	συνχέαι	m	substitution		συγχεαι		ok
+pssol	12:4	803	4	1	{συνχέαι}	12:4	1	συνχέαι	p	substitution		συγχεαι		ok
+pssol	12:4	803	4	1	{συνχέαι}	12:4	1	συνχέαι	v	substitution		συγχεαι		ok
+pssol	12:4	803	4	2	{οἴκους παρανόμους}	12:4	2-3	οἴκους παρανόμους	h	transposition		παρανομους οικους		ok
+pssol	12:4	803	4	2	{οἴκους παρανόμους}	12:4	2-3	οἴκους παρανόμους	l	transposition		παρανομους οικους		ok
+pssol	12:4	803	4	2	{οἴκους παρανόμους}	12:4	2-3	οἴκους παρανόμους	m	transposition		παρανομους οικους		ok
+pssol	12:4	803	4	2	{οἴκους παρανόμους}	12:4	2-3	οἴκους παρανόμους	p	transposition		παρανομους οικους		ok
+pssol	12:4	803	4	2	{οἴκους παρανόμους}	12:4	2-3	οἴκους παρανόμους	v	transposition		παρανομους οικους		ok
+pssol	12:4	803	4	3					c	substitution		χειλεσι		no-lemma
+pssol	12:4	803	4	3					h	substitution		χειλεσι		no-lemma
+pssol	12:4	803	4	3					i	substitution		χειλεσι		no-lemma
+pssol	12:4	803	4	3					l	substitution		χειλεσι		no-lemma
+pssol	12:4	803	4	3					m	substitution		χειλεσι		no-lemma
+pssol	12:4	803	4	3					p	substitution		χειλεσι		no-lemma
+pssol	12:4	803	4	3					v	substitution		χειλεσι		no-lemma
+pssol	12:4	803	4	4	{ψιθυροῖς}	12:4	7	ψιθυροῖς.	i	substitution		ψιθυρων		ok
+pssol	12:4	803	4	5	{ἀκάκων}	12:4	12	ἀκάκων	m	substitution		κακων		ok
+pssol	12:4	803	4	5	{ἀκάκων}	12:4	12	ἀκάκων	p	substitution		κακων		ok
+pssol	12:4	803	4	6	{σκορπισθείησαν}	12:4	18	σκορπισθείησαν	c	substitution		σκορπισθειη		ok
+pssol	12:4	803	4	6	{σκορπισθείησαν}	12:4	18	σκορπισθείησαν	h	substitution		σκορπισθειη		ok
+pssol	12:4	803	4	6	{σκορπισθείησαν}	12:4	18	σκορπισθείησαν	i	substitution		σκορπισθειη		ok
+pssol	12:4	803	4	6	{σκορπισθείησαν}	12:4	18	σκορπισθείησαν	l	substitution		σκορπισθειη		ok
+pssol	12:4	803	4	6	{σκορπισθείησαν}	12:4	18	σκορπισθείησαν	m	substitution		σκορπισθειη		ok
+pssol	12:4	803	4	6	{σκορπισθείησαν}	12:4	18	σκορπισθείησαν	p	substitution		σκορπισθειη		ok
+pssol	12:4	803	4	6	{σκορπισθείησαν}	12:4	18	σκορπισθείησαν	v	substitution		σκορπισθειη		ok
+pssol	12:6	803	5	1	φυλαξαι	12:6	1	φυλάξαι	r	addition	pr	συγχεαι οικους και		ok
+pssol	12:6	803	5	2	Κύριος ... κατευθυναι	12:6	2-8	Κύριος ψυχὴν ἡσύχιον μισοῦσαν ἀδίκους, καὶ κατευθύναι	r	omission	om	Κύριος ... κατευθυναι		ok
+pssol	12:6	803	5	3	{ἄνδρα ποιοῦντα}	12:6	10-11	ἄνδρα ποιοῦντα	r	substitution		ανδρος ποιουντος		ok
+pssol	12:7	803	6	1	{παῖδα}	12:7	7	παῖδα	i	substitution		παιδων		ok
+pssol	12:8	803	7	1	οσιοι	12:8	10	ὅσιοι	c	addition	pr	οι		ok
+pssol	12:8	803	7	1	οσιοι	12:8	10	ὅσιοι	i	addition	pr	οι		ok
+pssol	12:8	803	7	2	{κληρονομήσαισαν}	12:8	12	κληρονομήσαισαν	c	substitution		κληρονομησαιεν		ok
+pssol	12:8	803	7	2	{κληρονομήσαισαν}	12:8	12	κληρονομήσαισαν	h	substitution		κληρονομησαιεν		ok
+pssol	12:8	803	7	2	{κληρονομήσαισαν}	12:8	12	κληρονομήσαισαν	i	substitution		κληρονομησαιεν		ok
+pssol	12:8	803	7	2	{κληρονομήσαισαν}	12:8	12	κληρονομήσαισαν	l	substitution		κληρονομησαιεν		ok
+pssol	12:8	803	7	2	{κληρονομήσαισαν}	12:8	12	κληρονομήσαισαν	m	substitution		κληρονομησαιεν		ok
+pssol	12:8	803	7	2	{κληρονομήσαισαν}	12:8	12	κληρονομήσαισαν	p	substitution		κληρονομησαιεν		ok
+pssol	12:8	803	7	2	{κληρονομήσαισαν}	12:8	12	κληρονομήσαισαν	v	substitution		κληρονομησαιεν		ok
+pssol	12:8	803	7	3	επαγγελιας	12:8	13	ἐπαγγελίας.	c	addition	+	Κυριου		ok
+pssol	12:8	803	7	3	επαγγελιας	12:8	13	ἐπαγγελίας.	h	addition	+	Κυριου		ok
+pssol	12:8	803	7	3	επαγγελιας	12:8	13	ἐπαγγελίας.	i	addition	+	Κυριου		ok
+pssol	12:8	803	7	3	επαγγελιας	12:8	13	ἐπαγγελίας.	l	addition	+	Κυριου		ok
+pssol	12:8	803	7	3	επαγγελιας	12:8	13	ἐπαγγελίας.	m	addition	+	Κυριου		ok
+pssol	12:8	803	7	3	επαγγελιας	12:8	13	ἐπαγγελίας.	p	addition	+	Κυριου		ok
+pssol	12:8	803	7	3	επαγγελιας	12:8	13	ἐπαγγελίας.	v	addition	+	Κυριου		ok
+pssol	13:1	803	8	1	ιγ′				i	substitution		τρεις και δεκατος		unmatched
+pssol	13:1	803	8	2	{Σαλωμὼν}	13:1	2	Σαλωμὼν	c	substitution		Σαλομων		ok
+pssol	13:1	803	8	2	{Σαλωμὼν}	13:1	2	Σαλωμὼν	h	substitution		Σαλομων		ok
+pssol	13:1	803	8	2	{Σαλωμὼν}	13:1	2	Σαλωμὼν	i	substitution		Σαλομων		ok
+pssol	13:1	803	8	2	{Σαλωμὼν}	13:1	2	Σαλωμὼν	p	substitution		Σαλομων		ok
+pssol	13:1	803	8	2	{Σαλωμὼν}	13:1	2	Σαλωμὼν	v	substitution		Σαλομων		ok
+pssol	13:1	803	8	3	ψαλμος	13:1	3	ψαλμός·	c	omission	om	ψαλμος		ok
+pssol	13:1	803	8	3	ψαλμος	13:1	3	ψαλμός·	l	omission	om	ψαλμος		ok
+pssol	13:1	803	8	3	ψαλμος	13:1	3	ψαλμός·	m	remark			deest tit in	ok
+pssol	13:1	803	8	4	{ἐσκέπασέν}	13:1	9	ἐσκέπασέν	c	substitution		εσκεπασε		ok
+pssol	13:1	803	8	4	{ἐσκέπασέν}	13:1	9	ἐσκέπασέν	h	substitution		εσκεπασε		ok
+pssol	13:1	803	8	4	{ἐσκέπασέν}	13:1	9	ἐσκέπασέν	i	substitution		εσκεπασε		ok
+pssol	13:1	803	8	4	{ἐσκέπασέν}	13:1	9	ἐσκέπασέν	l	substitution		εσκεπασε		ok
+pssol	13:1	803	8	4	{ἐσκέπασέν}	13:1	9	ἐσκέπασέν	m	substitution		εσκεπασε		ok
+pssol	13:1	803	8	4	{ἐσκέπασέν}	13:1	9	ἐσκέπασέν	p	substitution		εσκεπασε		ok
+pssol	13:1	803	8	4	{ἐσκέπασέν}	13:1	9	ἐσκέπασέν	v	substitution		εσκεπασε		ok
+pssol	13:2	803	9	1	βραχιων	13:2	2	βραχίων	r	agrees		ω	sup ras	ok
+pssol	13:3	803	10	1	{ἐπεδράμοσαν}	13:3	2	ἐπεδράμοσαν	h	substitution		επεδραμον		ok
+pssol	13:3	803	10	1	{ἐπεδράμοσαν}	13:3	2	ἐπεδράμοσαν	i	substitution		επεδραμον		ok
+pssol	13:3	803	10	1	{ἐπεδράμοσαν}	13:3	2	ἐπεδράμοσαν	l	substitution		επεδραμον		ok
+pssol	13:3	803	10	1	{ἐπεδράμοσαν}	13:3	2	ἐπεδράμοσαν	m	substitution		επεδραμον		ok
+pssol	13:3	803	10	1	{ἐπεδράμοσαν}	13:3	2	ἐπεδράμοσαν	p	substitution		επεδραμον		ok
+pssol	13:3	803	10	1	{ἐπεδράμοσαν}	13:3	2	ἐπεδράμοσαν	v	substitution		επεδραμον		ok
+pssol	13:3	803	10	2	{ἐτίλλοσαν}	13:3	9	ἐτίλλοσαν	h	substitution		ετιλλον		ok
+pssol	13:3	803	10	2	{ἐτίλλοσαν}	13:3	9	ἐτίλλοσαν	i	substitution		ετιλλον		ok
+pssol	13:3	803	10	2	{ἐτίλλοσαν}	13:3	9	ἐτίλλοσαν	l	substitution		ετιλλον		ok
+pssol	13:3	803	10	2	{ἐτίλλοσαν}	13:3	9	ἐτίλλοσαν	m	substitution		ετιλλον		ok
+pssol	13:3	803	10	2	{ἐτίλλοσαν}	13:3	9	ἐτίλλοσαν	p	substitution		ετιλλον		ok
+pssol	13:3	803	10	2	{ἐτίλλοσαν}	13:3	9	ἐτίλλοσαν	v	substitution		ετιλλον		ok
+pssol	13:3	803	10	3	μυλαις	13:3	15	μύλαις	h	addition	+	αυτων		ok
+pssol	13:3	803	10	3	μυλαις	13:3	15	μύλαις	l	addition	+	αυτων		ok
+pssol	13:3	803	10	3	μυλαις	13:3	15	μύλαις	m	addition	+	αυτων		ok
+pssol	13:3	803	10	3	μυλαις	13:3	15	μύλαις	p	addition	+	αυτων		ok
+pssol	13:3	803	10	3	μυλαις	13:3	15	μύλαις	v	addition	+	αυτων		ok
+pssol	13:3	803	10	4	οστα	13:3	17	ὀστᾶ	i	addition	pr	τα		ok
+pssol	13:3	803	10	5	{Κύριος}	13:3	25	Κύριος.	c	substitution		ο κυριος		ok
+pssol	13:3	803	10	5	{Κύριος}	13:3	25	Κύριος.	i	substitution		ο κυριος		ok
+pssol	13:4	804	1	1	παραπτωματα	13:4	5	παραπτώματα	c	addition	pr	τα		ok
+pssol	13:4	804	1	1	παραπτωματα	13:4	5	παραπτώματα	h	addition	pr	τα		ok
+pssol	13:4	804	1	1	παραπτωματα	13:4	5	παραπτώματα	i	addition	pr	τα		ok
+pssol	13:4	804	1	1	παραπτωματα	13:4	5	παραπτώματα	l	addition	pr	τα		ok
+pssol	13:4	804	1	1	παραπτωματα	13:4	5	παραπτώματα	m	addition	pr	τα		ok
+pssol	13:4	804	1	1	παραπτωματα	13:4	5	παραπτώματα	p	addition	pr	τα		ok
+pssol	13:4	804	1	1	παραπτωματα	13:4	5	παραπτώματα	v	addition	pr	τα		ok
+pssol	13:5	804	2	1	η	13:5	3	ἡ	c	omission	om	η		ok
+pssol	13:5	804	2	1	η	13:5	3	ἡ	h	omission	om	η		ok
+pssol	13:5	804	2	1	η	13:5	3	ἡ	i	omission	om	η		ok
+pssol	13:5	804	2	1	η	13:5	3	ἡ	l	omission	om	η		ok
+pssol	13:5	804	2	1	η	13:5	3	ἡ	m	omission	om	η		ok
+pssol	13:5	804	2	1	η	13:5	3	ἡ	p	omission	om	η		ok
+pssol	13:5	804	2	1	η	13:5	3	ἡ	v	omission	om	η		ok
+pssol	13:5	804	2	2	δικαιου	13:5	10	δικαίου	c	addition	pr	του		ok
+pssol	13:5	804	2	2	δικαιου	13:5	10	δικαίου	l	addition	pr	του		ok
+pssol	13:5	804	2	3	{οὐδὲν ἐκ πάντων τούτων}	13:5	11-14	οὐδὲν ἐκ πάντων τούτων.	h	transposition		εκ παντων τουτων ουδεν		ok
+pssol	13:5	804	2	3	{οὐδὲν ἐκ πάντων τούτων}	13:5	11-14	οὐδὲν ἐκ πάντων τούτων.	i	transposition		εκ παντων τουτων ουδεν		ok
+pssol	13:5	804	2	3	{οὐδὲν ἐκ πάντων τούτων}	13:5	11-14	οὐδὲν ἐκ πάντων τούτων.	l	transposition		εκ παντων τουτων ουδεν		ok
+pssol	13:5	804	2	3	{οὐδὲν ἐκ πάντων τούτων}	13:5	11-14	οὐδὲν ἐκ πάντων τούτων.	m	transposition		εκ παντων τουτων ουδεν		ok
+pssol	13:5	804	2	3	{οὐδὲν ἐκ πάντων τούτων}	13:5	11-14	οὐδὲν ἐκ πάντων τούτων.	p	transposition		εκ παντων τουτων ουδεν		ok
+pssol	13:5	804	2	3	{οὐδὲν ἐκ πάντων τούτων}	13:5	11-14	οὐδὲν ἐκ πάντων τούτων.	v	transposition		εκ παντων τουτων ουδεν		ok
+pssol	13:5-6	804	3	1	ουδεν ... αμαρτωλου	13:5	11-13:6#14	οὐδὲν ἐκ πάντων τούτων. ὅτι οὐχ ὁμοία ἡ παιδεία τῶν δικαίων ἐν ἀγνοίᾳ, καὶ ἡ καταστροφὴ τοῦ ἁμαρτωλοῦ·	c	omission	om	ουδεν ... αμαρτωλου		ok
+pssol	13:5-6	804	3	1	ουδεν ... αμαρτωλου	13:5	11-13:6#14	οὐδὲν ἐκ πάντων τούτων. ὅτι οὐχ ὁμοία ἡ παιδεία τῶν δικαίων ἐν ἀγνοίᾳ, καὶ ἡ καταστροφὴ τοῦ ἁμαρτωλοῦ·	l	omission	om	ουδεν ... αμαρτωλου		ok
+pssol	13:6	804	4	1	{τοῦ ἁμαρτωλοῦ}	13:6	13-14	τοῦ ἁμαρτωλοῦ·	h	substitution		των αμαρτωλων		ok
+pssol	13:6	804	4	1	{τοῦ ἁμαρτωλοῦ}	13:6	13-14	τοῦ ἁμαρτωλοῦ·	i	substitution		των αμαρτωλων		ok
+pssol	13:6	804	4	1	{τοῦ ἁμαρτωλοῦ}	13:6	13-14	τοῦ ἁμαρτωλοῦ·	m	substitution		των αμαρτωλων		ok
+pssol	13:6	804	4	1	{τοῦ ἁμαρτωλοῦ}	13:6	13-14	τοῦ ἁμαρτωλοῦ·	p	substitution		των αμαρτωλων		ok
+pssol	13:6	804	4	1	{τοῦ ἁμαρτωλοῦ}	13:6	13-14	τοῦ ἁμαρτωλοῦ·	v	substitution		των αμαρτωλων		ok
+pssol	13:11	804	5	1	φοβουμενους	13:11	11	φοβουμένους	c	addition	+	αυτον		ok
+pssol	13:11	804	5	1	φοβουμενους	13:11	11	φοβουμένους	h	addition	+	αυτον		ok
+pssol	13:11	804	5	1	φοβουμενους	13:11	11	φοβουμένους	i	addition	+	αυτον		ok
+pssol	13:11	804	5	1	φοβουμενους	13:11	11	φοβουμένους	l	addition	+	αυτον		ok
+pssol	13:11	804	5	1	φοβουμενους	13:11	11	φοβουμένους	m	addition	+	αυτον		ok
+pssol	13:11	804	5	1	φοβουμενους	13:11	11	φοβουμένους	p	addition	+	αυτον		ok
+pssol	13:11	804	5	1	φοβουμενους	13:11	11	φοβουμένους	v	addition	+	αυτον		ok
+pssol	14:1	804	6	1	{Ὕμνος}	14:1	1	Ὕμνος	i	substitution		ψαλμος ιδ′		ok
+pssol	14:1	804	6	2	Σαλωμων	14:1	3	Σαλωμών.	l	agrees				ok
+pssol	14:1	804	6	2	Σαλωμων	14:1	3	Σαλωμών.	r	agrees				ok
+pssol	14:1	804	6	2	Σαλωμων	14:1	3	Σαλωμών.	c	substitution		Σαλομων		ok
+pssol	14:1	804	6	2	Σαλωμων	14:1	3	Σαλωμών.	h	substitution		Σαλομων		ok
+pssol	14:1	804	6	2	Σαλωμων	14:1	3	Σαλωμών.	i	substitution		Σαλομων		ok
+pssol	14:1	804	6	2	Σαλωμων	14:1	3	Σαλωμών.	p	substitution		Σαλομων		ok
+pssol	14:1	804	6	2	Σαλωμων	14:1	3	Σαλωμών.	v	substitution		Σαλομων		ok
+pssol	14:1	804	6	2	Σαλωμων	14:1	3	Σαλωμών.	m	remark			deest tit in	ok
+pssol	14:1	804	6	3	{ὑπομένουσιν}	14:1	12	ὑπομένουσιν	c	substitution		υπομενουσι		ok
+pssol	14:1	804	6	3	{ὑπομένουσιν}	14:1	12	ὑπομένουσιν	h	substitution		υπομενουσι		ok
+pssol	14:1	804	6	3	{ὑπομένουσιν}	14:1	12	ὑπομένουσιν	i	substitution		υπομενουσι		ok
+pssol	14:1	804	6	3	{ὑπομένουσιν}	14:1	12	ὑπομένουσιν	l	substitution		υπομενουσι		ok
+pssol	14:1	804	6	3	{ὑπομένουσιν}	14:1	12	ὑπομένουσιν	m	substitution		υπομενουσι		ok
+pssol	14:1	804	6	3	{ὑπομένουσιν}	14:1	12	ὑπομένουσιν	p	substitution		υπομενουσι		ok
+pssol	14:1	804	6	3	{ὑπομένουσιν}	14:1	12	ὑπομένουσιν	v	substitution		υπομενουσι		ok
+pssol	14:1	804	6	4	πορευομενοις	14:1	16	πορευομένοις	i	addition	+	εν ακακια και		ok
+pssol	14:1	804	6	5	ω	14:1	23	ᾧ	c	agrees				ok
+pssol	14:1	804	6	5	ω	14:1	23	ᾧ	l	agrees				ok
+pssol	14:1	804	6	5	ω	14:1	23	ᾧ	r	omission	om			ok
+pssol	14:1	804	6	5	ω	14:1	23	ᾧ	h	substitution		ως		ok
+pssol	14:1	804	6	5	ω	14:1	23	ᾧ	m	substitution		ως		ok
+pssol	14:1	804	6	5	ω	14:1	23	ᾧ	p	substitution		ως		ok
+pssol	14:1	804	6	5	ω	14:1	23	ᾧ	v	substitution		ως		ok
+pssol	14:1	804	6	5	ω	14:1	23	ᾧ	i	substitution		ον		ok
+pssol	14:2	804	7	1	του κυριου	14:2	11-12	τοῦ κυρίου,	c	omission	om	του		ok
+pssol	14:2	804	7	1	του κυριου	14:2	11-12	τοῦ κυρίου,	h	omission	om	του		ok
+pssol	14:2	804	7	1	του κυριου	14:2	11-12	τοῦ κυρίου,	i	omission	om	του		ok
+pssol	14:2	804	7	1	του κυριου	14:2	11-12	τοῦ κυρίου,	l	omission	om	του		ok
+pssol	14:2	804	7	1	του κυριου	14:2	11-12	τοῦ κυρίου,	m	omission	om	του		ok
+pssol	14:2	804	7	1	του κυριου	14:2	11-12	τοῦ κυρίου,	p	omission	om	του		ok
+pssol	14:2	804	7	1	του κυριου	14:2	11-12	τοῦ κυρίου,	v	omission	om	του		ok
+pssol	14:3	804	8	1	κληρονομια	14:3	19	κληρονομία	c	agrees				ok
+pssol	14:3	804	8	1	κληρονομια	14:3	19	κληρονομία	l	agrees				ok
+pssol	14:3	804	8	1	κληρονομια	14:3	19	κληρονομία	r	agrees				ok
+pssol	14:3	804	8	1	κληρονομια	14:3	19	κληρονομία	h	addition	pr	η		ok
+pssol	14:3	804	8	1	κληρονομια	14:3	19	κληρονομία	i	addition	pr	η		ok
+pssol	14:3	804	8	1	κληρονομια	14:3	19	κληρονομία	m	addition	pr	η		ok
+pssol	14:3	804	8	1	κληρονομια	14:3	19	κληρονομία	p	addition	pr	η		ok
+pssol	14:3	804	8	1	κληρονομια	14:3	19	κληρονομία	v	addition	pr	η		ok
+pssol	14:3	804	8	2	Ισραηλ	14:3	23	Ἰσραήλ.	c	agrees				ok
+pssol	14:3	804	8	2	Ισραηλ	14:3	23	Ἰσραήλ.	i	agrees				ok
+pssol	14:3	804	8	2	Ισραηλ	14:3	23	Ἰσραήλ.	l	agrees				ok
+pssol	14:3	804	8	2	Ισραηλ	14:3	23	Ἰσραήλ.	r	agrees				ok
+pssol	14:3	804	8	2	Ισραηλ	14:3	23	Ἰσραήλ.	h	addition	pr	ο		ok
+pssol	14:3	804	8	2	Ισραηλ	14:3	23	Ἰσραήλ.	m	addition	pr	ο		ok
+pssol	14:3	804	8	2	Ισραηλ	14:3	23	Ἰσραήλ.	p	addition	pr	ο		ok
+pssol	14:3	804	8	2	Ισραηλ	14:3	23	Ἰσραήλ.	v	addition	pr	ο		ok
+pssol	14:4	804	9	1	η επιθυμια	14:4	18-19	ἡ ἐπιθυμία	c	agrees				ok
+pssol	14:4	804	9	1	η επιθυμια	14:4	18-19	ἡ ἐπιθυμία	i	agrees				ok
+pssol	14:4	804	9	1	η επιθυμια	14:4	18-19	ἡ ἐπιθυμία	l	agrees				ok
+pssol	14:4	804	9	1	η επιθυμια	14:4	18-19	ἡ ἐπιθυμία	r	agrees				ok
+pssol	14:4	804	9	1	η επιθυμια	14:4	18-19	ἡ ἐπιθυμία	h	substitution		εν επιθ.		ok
+pssol	14:4	804	9	1	η επιθυμια	14:4	18-19	ἡ ἐπιθυμία	m	substitution		εν επιθ.		ok
+pssol	14:4	804	9	1	η επιθυμια	14:4	18-19	ἡ ἐπιθυμία	p	substitution		εν επιθ.		ok
+pssol	14:4	804	9	1	η επιθυμια	14:4	18-19	ἡ ἐπιθυμία	v	substitution		εν επιθ.		ok
+pssol	14:5	805	1	1	του θεου	14:5	4-5	τοῦ θεοῦ.	c	substitution		αυτου		ok
+pssol	14:5	805	1	1	του θεου	14:5	4-5	τοῦ θεοῦ.	l	omission	om			ok
+pssol	14:5	805	1	2	ταμεια (ταμιεια ch(i)lmpv)	14:5	15	ταμεῖα	c	addition	pr	τα		ok
+pssol	14:5	805	1	2	ταμεια (ταμιεια ch(i)lmpv)	14:5	15	ταμεῖα	i	addition	pr	τα		ok
+pssol	14:5	805	1	2	ταμεια (ταμιεια ch(i)lmpv)	14:5	15	ταμεῖα	l	addition	pr	τα		ok
+pssol	14:5	805	1	2	ταμεια (ταμιεια ch(i)lmpv)	14:5	15	ταμεῖα	c	substitution		ταμιεια		ok
+pssol	14:5	805	1	2	ταμεια (ταμιεια ch(i)lmpv)	14:5	15	ταμεῖα	h	substitution		ταμιεια		ok
+pssol	14:5	805	1	2	ταμεια (ταμιεια ch(i)lmpv)	14:5	15	ταμεῖα	i	substitution		ταμιεια		ok
+pssol	14:5	805	1	2	ταμεια (ταμιεια ch(i)lmpv)	14:5	15	ταμεῖα	l	substitution		ταμιεια		ok
+pssol	14:5	805	1	2	ταμεια (ταμιεια ch(i)lmpv)	14:5	15	ταμεῖα	m	substitution		ταμιεια		ok
+pssol	14:5	805	1	2	ταμεια (ταμιεια ch(i)lmpv)	14:5	15	ταμεῖα	p	substitution		ταμιεια		ok
+pssol	14:5	805	1	2	ταμεια (ταμιεια ch(i)lmpv)	14:5	15	ταμεῖα	v	substitution		ταμιεια		ok
+pssol	14:6	805	2	1	{ἐλέους}	14:6	16	ἐλέους	c	substitution		ελεου		ok
+pssol	14:6	805	2	1	{ἐλέους}	14:6	16	ἐλέους	h	substitution		ελεου		ok
+pssol	14:6	805	2	1	{ἐλέους}	14:6	16	ἐλέους	i	substitution		ελεου		ok
+pssol	14:6	805	2	1	{ἐλέους}	14:6	16	ἐλέους	l	substitution		ελεου		ok
+pssol	14:6	805	2	1	{ἐλέους}	14:6	16	ἐλέους	m	substitution		ελεου		ok
+pssol	14:6	805	2	1	{ἐλέους}	14:6	16	ἐλέους	p	substitution		ελεου		ok
+pssol	14:6	805	2	1	{ἐλέους}	14:6	16	ἐλέους	v	substitution		ελεου		ok
+pssol	14:6	805	2	2	{κληρονομήσουσιν}	14:6	22	κληρονομήσουσιν	c	substitution		κληρονομησουσι		ok
+pssol	14:6	805	2	2	{κληρονομήσουσιν}	14:6	22	κληρονομήσουσιν	h	substitution		κληρονομησουσι		ok
+pssol	14:6	805	2	2	{κληρονομήσουσιν}	14:6	22	κληρονομήσουσιν	m	substitution		κληρονομησουσι		ok
+pssol	14:6	805	2	2	{κληρονομήσουσιν}	14:6	22	κληρονομήσουσιν	p	substitution		κληρονομησουσι		ok
+pssol	14:6	805	2	2	{κληρονομήσουσιν}	14:6	22	κληρονομήσουσιν	v	substitution		κληρονομησουσι		ok
+pssol	15:1	805	3	1	τω				c	omission	om	τω		ambiguous
+pssol	15:1	805	3	1	τω				l	omission	om	τω		ambiguous
+pssol	15:1	805	3	2	{Σαλωμὼν}	15:1	3	Σαλωμὼν	c	substitution		Σαλομων		ok
+pssol	15:1	805	3	2	{Σαλωμὼν}	15:1	3	Σαλωμὼν	h	substitution		Σαλομων		ok
+pssol	15:1	805	3	2	{Σαλωμὼν}	15:1	3	Σαλωμὼν	i	substitution		Σαλομων		ok
+pssol	15:1	805	3	2	{Σαλωμὼν}	15:1	3	Σαλωμὼν	p	substitution		Σαλομων		ok
+pssol	15:1	805	3	2	{Σαλωμὼν}	15:1	3	Σαλωμὼν	v	substitution		Σαλομων		ok
+pssol	15:1	805	3	3	{μετὰ ᾠδῆς}	15:1	4-5	μετὰ ᾠδῆς.	h	substitution		μετ ωδης		ok
+pssol	15:1	805	3	3	{μετὰ ᾠδῆς}	15:1	4-5	μετὰ ᾠδῆς.	i	substitution		μετ ωδης		ok
+pssol	15:1	805	3	3	{μετὰ ᾠδῆς}	15:1	4-5	μετὰ ᾠδῆς.	p	substitution		μετ ωδης		ok
+pssol	15:1	805	3	3	{μετὰ ᾠδῆς}	15:1	4-5	μετὰ ᾠδῆς.	v	substitution		μετ ωδης		ok
+pssol	15:1	805	3	3	{μετὰ ᾠδῆς}	15:1	4-5	μετὰ ᾠδῆς.	c	omission	om			ok
+pssol	15:1	805	3	3	{μετὰ ᾠδῆς}	15:1	4-5	μετὰ ᾠδῆς.	l	omission	om			ok
+pssol	15:1	805	3	3	{μετὰ ᾠδῆς}	15:1	4-5	μετὰ ᾠδῆς.	m	remark			deest tit in	ok
+pssol	15:1	805	3	4	βοηθειαν	15:1	15	βοήθειαν	i	addition	pr	την		ok
+pssol	15:1	805	3	5	ηλπισα	15:1	16	ἤλπισα	r	substitution		εσωθην		ok
+pssol	15:2	805	4	1	συ	15:2	7	σύ,	i	addition	+	ει		ok
+pssol	15:3	805	5	1	{τίς}	15:3	1	τίς	i	substitution		τι		ok
+pssol	15:3	805	5	2	σοι	15:3	9	σοι	i	omission	om	σοι		ok
+pssol	15:5	805	6	1	καινον	15:5	2	καινὸν	i	agrees				ok
+pssol	15:5	805	6	1	καινον	15:5	2	καινὸν	l	agrees				ok
+pssol	15:5	805	6	1	καινον	15:5	2	καινὸν	r	agrees				ok
+pssol	15:5	805	6	1	καινον	15:5	2	καινὸν	h	substitution		και αινον		ok
+pssol	15:5	805	6	1	καινον	15:5	2	καινὸν	m	substitution		και αινον		ok
+pssol	15:5	805	6	1	καινον	15:5	2	καινὸν	p	substitution		και αινον		ok
+pssol	15:5	805	6	1	καινον	15:5	2	καινὸν	v	substitution		και αινον		ok
+pssol	15:5	805	6	2	μετα	15:5	3	μετὰ	c	agrees				ok
+pssol	15:5	805	6	2	μετα	15:5	3	μετὰ	h	agrees				ok
+pssol	15:5	805	6	2	μετα	15:5	3	μετὰ	i	agrees				ok
+pssol	15:5	805	6	2	μετα	15:5	3	μετὰ	l	agrees				ok
+pssol	15:5	805	6	2	μετα	15:5	3	μετὰ	m	agrees				ok
+pssol	15:5	805	6	2	μετα	15:5	3	μετὰ	p	agrees				ok
+pssol	15:5	805	6	2	μετα	15:5	3	μετὰ	v	agrees				ok
+pssol	15:5	805	6	3	{ἀπαρχὴν}	15:5	14	ἀπαρχὴν	c	substitution		απαρχη		ok
+pssol	15:5	805	6	3	{ἀπαρχὴν}	15:5	14	ἀπαρχὴν	l	substitution		απαρχη		ok
+pssol	15:5	805	6	3	{ἀπαρχὴν}	15:5	14	ἀπαρχὴν	i	substitution		απαρχης		ok
+pssol	15:6	805	7	1	οργη	15:6	14	ὀργὴ	c	omission	om	οργη		ok
+pssol	15:7	805	8	1	{ἐφ᾽}	15:7	3	ἐφ᾽	c	substitution		επι		ok
+pssol	15:7	805	8	1	{ἐφ᾽}	15:7	3	ἐφ᾽	h	substitution		επι		ok
+pssol	15:7	805	8	1	{ἐφ᾽}	15:7	3	ἐφ᾽	i	substitution		επι		ok
+pssol	15:7	805	8	1	{ἐφ᾽}	15:7	3	ἐφ᾽	l	substitution		επι		ok
+pssol	15:7	805	8	1	{ἐφ᾽}	15:7	3	ἐφ᾽	m	substitution		επι		ok
+pssol	15:7	805	8	1	{ἐφ᾽}	15:7	3	ἐφ᾽	p	substitution		επι		ok
+pssol	15:7	805	8	1	{ἐφ᾽}	15:7	3	ἐφ᾽	v	substitution		επι		ok
+pssol	15:7	805	8	2	{ὀλεθρεῦσαι}	15:7	8	ὀλεθρεῦσαι	c	substitution		ολοθρευσαι		ok
+pssol	15:7	805	8	2	{ὀλεθρεῦσαι}	15:7	8	ὀλεθρεῦσαι	h	substitution		ολοθρευσαι		ok
+pssol	15:7	805	8	2	{ὀλεθρεῦσαι}	15:7	8	ὀλεθρεῦσαι	i	substitution		ολοθρευσαι		ok
+pssol	15:7	805	8	2	{ὀλεθρεῦσαι}	15:7	8	ὀλεθρεῦσαι	l	substitution		ολοθρευσαι		ok
+pssol	15:7	805	8	2	{ὀλεθρεῦσαι}	15:7	8	ὀλεθρεῦσαι	m	substitution		ολοθρευσαι		ok
+pssol	15:7	805	8	2	{ὀλεθρεῦσαι}	15:7	8	ὀλεθρεῦσαι	p	substitution		ολοθρευσαι		ok
+pssol	15:7	805	8	2	{ὀλεθρεῦσαι}	15:7	8	ὀλεθρεῦσαι	v	substitution		ολοθρευσαι		ok
+pssol	15:8	805	9	1	{ἀπὸ δικαίων μακράν}	15:8	15-17	ἀπὸ δικαίων μακράν.	c	transposition		μακραν απο δικαιων		ok
+pssol	15:8	805	9	1	{ἀπὸ δικαίων μακράν}	15:8	15-17	ἀπὸ δικαίων μακράν.	h	transposition		μακραν απο δικαιων		ok
+pssol	15:8	805	9	1	{ἀπὸ δικαίων μακράν}	15:8	15-17	ἀπὸ δικαίων μακράν.	i	transposition		μακραν απο δικαιων		ok
+pssol	15:8	805	9	1	{ἀπὸ δικαίων μακράν}	15:8	15-17	ἀπὸ δικαίων μακράν.	l	transposition		μακραν απο δικαιων		ok
+pssol	15:8	805	9	1	{ἀπὸ δικαίων μακράν}	15:8	15-17	ἀπὸ δικαίων μακράν.	m	transposition		μακραν απο δικαιων		ok
+pssol	15:8	805	9	1	{ἀπὸ δικαίων μακράν}	15:8	15-17	ἀπὸ δικαίων μακράν.	p	transposition		μακραν απο δικαιων		ok
+pssol	15:8	805	9	1	{ἀπὸ δικαίων μακράν}	15:8	15-17	ἀπὸ δικαίων μακράν.	v	transposition		μακραν απο δικαιων		ok
+pssol	15:9	805	10	1	{διωκόμενοι}	15:9	4	διωκόμενοι	c	substitution		διωκομενου		ok
+pssol	15:9	805	10	1	{διωκόμενοι}	15:9	4	διωκόμενοι	h	substitution		διωκομενου		ok
+pssol	15:9	805	10	1	{διωκόμενοι}	15:9	4	διωκόμενοι	m	substitution		διωκομενου		ok
+pssol	15:9	805	10	1	{διωκόμενοι}	15:9	4	διωκόμενοι	p	substitution		διωκομενου		ok
+pssol	15:9	805	10	1	{διωκόμενοι}	15:9	4	διωκόμενοι	r	substitution		διωκομενου		ok
+pssol	15:9	805	10	1	{διωκόμενοι}	15:9	4	διωκόμενοι	v	substitution		διωκομενου		ok
+pssol	15:9	805	10	2	πολεμου (coniec Gebhardt)	15:9	5	πολέμου	i	substitution		απο λιμου		ok
+pssol	15:9	805	10	2	πολεμου (coniec Gebhardt)	15:9	5	πολέμου	r	substitution		απο λιμου		ok
+pssol	15:9	805	10	2	πολεμου (coniec Gebhardt)	15:9	5	πολέμου	c	substitution		λιμου		ok
+pssol	15:9	805	10	2	πολεμου (coniec Gebhardt)	15:9	5	πολέμου	h	substitution		λιμου		ok
+pssol	15:9	805	10	2	πολεμου (coniec Gebhardt)	15:9	5	πολέμου	l	substitution		λιμου		ok
+pssol	15:9	805	10	2	πολεμου (coniec Gebhardt)	15:9	5	πολέμου	m	substitution		λιμου		ok
+pssol	15:9	805	10	2	πολεμου (coniec Gebhardt)	15:9	5	πολέμου	p	substitution		λιμου		ok
+pssol	15:9	805	10	2	πολεμου (coniec Gebhardt)	15:9	5	πολέμου	v	substitution		λιμου		ok
+pssol	15:9	805	10	3	{καταδιώξονται}	15:9	8	καταδιώξονται	c	substitution		καταδιωξεται		ok
+pssol	15:9	805	10	3	{καταδιώξονται}	15:9	8	καταδιώξονται	h	substitution		καταδιωξεται		ok
+pssol	15:9	805	10	3	{καταδιώξονται}	15:9	8	καταδιώξονται	i	substitution		καταδιωξεται		ok
+pssol	15:9	805	10	3	{καταδιώξονται}	15:9	8	καταδιώξονται	l	substitution		καταδιωξεται		ok
+pssol	15:9	805	10	3	{καταδιώξονται}	15:9	8	καταδιώξονται	m	substitution		καταδιωξεται		ok
+pssol	15:9	805	10	3	{καταδιώξονται}	15:9	8	καταδιώξονται	p	substitution		καταδιωξεται		ok
+pssol	15:9	805	10	3	{καταδιώξονται}	15:9	8	καταδιώξονται	v	substitution		καταδιωξεται		ok
+pssol	15:9	805	10	4	{καταλήψονται}	15:9	12	καταλήψονται·	c	substitution		καταληψεται		ok
+pssol	15:9	805	10	4	{καταλήψονται}	15:9	12	καταλήψονται·	h	substitution		καταληψεται		ok
+pssol	15:9	805	10	4	{καταλήψονται}	15:9	12	καταλήψονται·	i	substitution		καταληψεται		ok
+pssol	15:9	805	10	4	{καταλήψονται}	15:9	12	καταλήψονται·	l	substitution		καταληψεται		ok
+pssol	15:9	805	10	4	{καταλήψονται}	15:9	12	καταλήψονται·	m	substitution		καταληψεται		ok
+pssol	15:9	805	10	4	{καταλήψονται}	15:9	12	καταλήψονται·	p	substitution		καταληψεται		ok
+pssol	15:9	805	10	4	{καταλήψονται}	15:9	12	καταλήψονται·	v	substitution		καταληψεται		ok
+pssol	15:9	805	10	5	Κυριου	15:9	21	Κυρίου,	h	agrees				ok
+pssol	15:9	805	10	5	Κυριου	15:9	21	Κυρίου,	i	agrees				ok
+pssol	15:9	805	10	5	Κυριου	15:9	21	Κυρίου,	m	agrees				ok
+pssol	15:9	805	10	5	Κυριου	15:9	21	Κυρίου,	p	agrees				ok
+pssol	15:9	805	10	5	Κυριου	15:9	21	Κυρίου,	r	agrees				ok
+pssol	15:9	805	10	5	Κυριου	15:9	21	Κυρίου,	v	agrees				ok
+pssol	15:9	805	10	5	Κυριου	15:9	21	Κυρίου,	c	substitution		του θεου		ok
+pssol	15:9	805	10	5	Κυριου	15:9	21	Κυρίου,	l	substitution		του θεου		ok
+pssol	15:9	805	10	6	{καταλημφθήσονται}	15:9	26	καταλημφθήσονται.	h	substitution		καταληφθησονται		ok
+pssol	15:9	805	10	6	{καταλημφθήσονται}	15:9	26	καταλημφθήσονται.	i	substitution		καταληφθησονται		ok
+pssol	15:9	805	10	6	{καταλημφθήσονται}	15:9	26	καταλημφθήσονται.	l	substitution		καταληφθησονται		ok
+pssol	15:9	805	10	6	{καταλημφθήσονται}	15:9	26	καταλημφθήσονται.	rᶜᵒʳʳ	substitution		καταληφθησονται		ok
+pssol	15:9	805	10	6	{καταλημφθήσονται}	15:9	26	καταλημφθήσονται.	c	substitution		καταληφθησηται		ok
+pssol	15:11	805	11	1	ανομιαι	15:11	10	ἀνομίαι	c	addition	pr	αι		ok
+pssol	15:11	805	11	1	ανομιαι	15:11	10	ἀνομίαι	h	addition	pr	αι		ok
+pssol	15:11	805	11	1	ανομιαι	15:11	10	ἀνομίαι	i	addition	pr	αι		ok
+pssol	15:11	805	11	1	ανομιαι	15:11	10	ἀνομίαι	l	addition	pr	αι		ok
+pssol	15:11	805	11	1	ανομιαι	15:11	10	ἀνομίαι	m	addition	pr	αι		ok
+pssol	15:11	805	11	1	ανομιαι	15:11	10	ἀνομίαι	p	addition	pr	αι		ok
+pssol	15:11	805	11	1	ανομιαι	15:11	10	ἀνομίαι	v	addition	pr	αι		ok
+pssol	15:11	805	11	2	{κάτω}	15:11	16	κάτω.	i	substitution		κατωτατου		ok
+pssol	15:12	805	12	1	{οὐχ εὑρεθήσεται}	15:12	4-5	οὐχ εὑρεθήσεται	r	agrees		ουχ ευρεθησετ	sup ras	ok
+pssol	15:13	806	1	1	αι	15:13	1	αἱ	i	substitution		και		ok
+pssol	15:13	806	1	2	αμαρτιαι	15:13	3	ἁμαρτίαι	c	substitution		ανομιαι		ok
+pssol	15:13	806	1	2	αμαρτιαι	15:13	3	ἁμαρτίαι	h	substitution		ανομιαι		ok
+pssol	15:13	806	1	2	αμαρτιαι	15:13	3	ἁμαρτίαι	i	substitution		ανομιαι		ok
+pssol	15:13	806	1	2	αμαρτιαι	15:13	3	ἁμαρτίαι	l	substitution		ανομιαι		ok
+pssol	15:13	806	1	2	αμαρτιαι	15:13	3	ἁμαρτίαι	m	substitution		ανομιαι		ok
+pssol	15:13	806	1	2	αμαρτιαι	15:13	3	ἁμαρτίαι	p	substitution		ανομιαι		ok
+pssol	15:13	806	1	2	αμαρτιαι	15:13	3	ἁμαρτίαι	v	substitution		ανομιαι		ok
+pssol	15:13	806	1	3	{ἐξερημώσουσιν}	15:13	4	ἐξερημώσουσιν	r	substitution		εξερημωσωσιν		ok
+pssol	15:13	806	1	4	αμαρτωλοι	15:13	9	ἁμαρτωλοὶ	h	addition	pr	οι		ok
+pssol	15:13	806	1	4	αμαρτωλοι	15:13	9	ἁμαρτωλοὶ	l	addition	pr	οι		ok
+pssol	15:13	806	1	4	αμαρτωλοι	15:13	9	ἁμαρτωλοὶ	m	addition	pr	οι		ok
+pssol	15:13	806	1	4	αμαρτωλοι	15:13	9	ἁμαρτωλοὶ	p	addition	pr	οι		ok
+pssol	15:13	806	1	4	αμαρτωλοι	15:13	9	ἁμαρτωλοὶ	v	addition	pr	οι		ok
+pssol	15:14	806	2	1	αυτου	15:14	9	αὐτοῦ.	h	addition	+	αποδουναι αμαρτωλοις εις τον αιωνα χρονον		ok
+pssol	15:14	806	2	1	αυτου	15:14	9	αὐτοῦ.	m	addition	+	αποδουναι αμαρτωλοις εις τον αιωνα χρονον		ok
+pssol	15:14	806	2	1	αυτου	15:14	9	αὐτοῦ.	p	addition	+	αποδουναι αμαρτωλοις εις τον αιωνα χρονον		ok
+pssol	15:14	806	2	1	αυτου	15:14	9	αὐτοῦ.	v	addition	+	αποδουναι αμαρτωλοις εις τον αιωνα χρονον		ok
+pssol	15:15	806	3	1	και αμαρτωλοι ... χρονον	15:15	17-23	καὶ ἁμαρτωλοὶ ἀπολοῦνται εἰς τὸν αἰῶνα χρόνον.	h	omission	om	και αμαρτωλοι ... χρονον		ok
+pssol	15:15	806	3	1	και αμαρτωλοι ... χρονον	15:15	17-23	καὶ ἁμαρτωλοὶ ἀπολοῦνται εἰς τὸν αἰῶνα χρόνον.	m	omission	om	και αμαρτωλοι ... χρονον		ok
+pssol	15:15	806	3	1	και αμαρτωλοι ... χρονον	15:15	17-23	καὶ ἁμαρτωλοὶ ἀπολοῦνται εἰς τὸν αἰῶνα χρόνον.	p	omission	om	και αμαρτωλοι ... χρονον		ok
+pssol	15:15	806	3	1	και αμαρτωλοι ... χρονον	15:15	17-23	καὶ ἁμαρτωλοὶ ἀπολοῦνται εἰς τὸν αἰῶνα χρόνον.	v	omission	om	και αμαρτωλοι ... χρονον		ok
+pssol	15:15	806	3	2	{ἁμαρτωλοὶ ἀπολοῦνται}	15:15	18-19	ἁμαρτωλοὶ ἀπολοῦνται	i	transposition		απολουνται αμαρτωλοι		ok
+pssol	15:15	806	3	2	{ἁμαρτωλοὶ ἀπολοῦνται}	15:15	18-19	ἁμαρτωλοὶ ἀπολοῦνται	c	substitution		απολ. οι αμ.		ok
+pssol	15:15	806	3	2	{ἁμαρτωλοὶ ἀπολοῦνται}	15:15	18-19	ἁμαρτωλοὶ ἀπολοῦνται	l	substitution		απολ. οι αμ.		ok
+pssol	16:1	806	4	1	υμνος	16:1	1	Ὕμνος	c	agrees				ok
+pssol	16:1	806	4	1	υμνος	16:1	1	Ὕμνος	i	agrees				ok
+pssol	16:1	806	4	1	υμνος	16:1	1	Ὕμνος	l	agrees				ok
+pssol	16:1	806	4	1	υμνος	16:1	1	Ὕμνος	r	agrees				ok
+pssol	16:1	806	4	1	υμνος	16:1	1	Ὕμνος	h	substitution		ψαλμος		ok
+pssol	16:1	806	4	1	υμνος	16:1	1	Ὕμνος	p	substitution		ψαλμος		ok
+pssol	16:1	806	4	1	υμνος	16:1	1	Ὕμνος	v	substitution		ψαλμος		ok
+pssol	16:1	806	4	2	{Σαλωμών}	16:1	3	Σαλωμών·	c	substitution		Σαλομων		ok
+pssol	16:1	806	4	2	{Σαλωμών}	16:1	3	Σαλωμών·	h	substitution		Σαλομων		ok
+pssol	16:1	806	4	2	{Σαλωμών}	16:1	3	Σαλωμών·	i	substitution		Σαλομων		ok
+pssol	16:1	806	4	2	{Σαλωμών}	16:1	3	Σαλωμών·	p	substitution		Σαλομων		ok
+pssol	16:1	806	4	2	{Σαλωμών}	16:1	3	Σαλωμών·	v	substitution		Σαλομων		ok
+pssol	16:1	806	4	3	οσιοις	16:1	6	ὁσίοις.	h	omission	om	οσιοις		ok
+pssol	16:1	806	4	3	οσιοις	16:1	6	ὁσίοις.	p	omission	om	οσιοις		ok
+pssol	16:1	806	4	3	οσιοις	16:1	6	ὁσίοις.	v	omission	om	οσιοις		ok
+pssol	16:1	806	4	3	οσιοις	16:1	6	ὁσίοις.	m	remark			deest tit in	ok
+pssol	16:1	806	4	4	{ὠλίσθησα}	16:1	16	ὠλίσθησα	l	substitution		ωλισθησαν		ok
+pssol	16:1	806	4	4	{ὠλίσθησα}	16:1	16	ὠλίσθησα	i	substitution		υπνωσα		ok
+pssol	16:1	806	4	5	εν				c	omission	om	εν		ambiguous
+pssol	16:1	806	4	5	εν				l	omission	om	εν		ambiguous
+pssol	16:1	806	4	6	{καταφορᾷ}	16:1	18	καταφορᾷ	c	substitution		καταφθορα		ok
+pssol	16:1	806	4	6	{καταφορᾷ}	16:1	18	καταφορᾷ	h	substitution		καταφθορα		ok
+pssol	16:1	806	4	6	{καταφορᾷ}	16:1	18	καταφορᾷ	i	substitution		καταφθορα		ok
+pssol	16:1	806	4	6	{καταφορᾷ}	16:1	18	καταφορᾷ	m	substitution		καταφθορα		ok
+pssol	16:1	806	4	6	{καταφορᾷ}	16:1	18	καταφορᾷ	v	substitution		καταφθορα		ok
+pssol	16:2	806	5	1	τω μακραν	16:2	1-2	τῷ μακρὰν	i	substitution		το μ. γενεσθαι		ok
+pssol	16:3	806	6	1	Κυριος	16:3	13	κύριος	i	substitution		θεος		ok
+pssol	16:3	806	6	2	μου 2°	16:3	15	μου	i	addition	+	εις σωτηριαν		ok
+pssol	16:4-5	806	7	1	ενυξεν ... εις σωτηριαν	16:4	1-16:5#9	ἔνυξέν με ὡς κέντρον ἵππου ἐπὶ τὴν γρηγόρησιν αὐτοῦ, ὁ σωτὴρ καὶ ἀντιλήπτωρ μου ἐν παντὶ καιρῷ ἔσωσέν με. ἐξομολογήσομαί σοι, ὁ θεός, ὅτι ἀντελάβου μου εἰς σωτηρίαν,	i	omission	om	ενυξεν ... εις σωτηριαν		ok
+pssol	16:4	806	8	1	{ἔνυξέν}	16:4	1	ἔνυξέν	c	substitution		ενυξε		ok
+pssol	16:4	806	8	1	{ἔνυξέν}	16:4	1	ἔνυξέν	h	substitution		ενυξε		ok
+pssol	16:4	806	8	1	{ἔνυξέν}	16:4	1	ἔνυξέν	i	substitution		ενυξε		ok
+pssol	16:4	806	8	1	{ἔνυξέν}	16:4	1	ἔνυξέν	m	substitution		ενυξε		ok
+pssol	16:4	806	8	1	{ἔνυξέν}	16:4	1	ἔνυξέν	p	substitution		ενυξε		ok
+pssol	16:4	806	8	1	{ἔνυξέν}	16:4	1	ἔνυξέν	v	substitution		ενυξε		ok
+pssol	16:4	806	8	2	{ἔσωσέν}	16:4	18	ἔσωσέν	c	substitution		εσωσε		ok
+pssol	16:4	806	8	2	{ἔσωσέν}	16:4	18	ἔσωσέν	h	substitution		εσωσε		ok
+pssol	16:4	806	8	2	{ἔσωσέν}	16:4	18	ἔσωσέν	i	substitution		εσωσε		ok
+pssol	16:4	806	8	2	{ἔσωσέν}	16:4	18	ἔσωσέν	m	substitution		εσωσε		ok
+pssol	16:4	806	8	2	{ἔσωσέν}	16:4	18	ἔσωσέν	p	substitution		εσωσε		ok
+pssol	16:4	806	8	2	{ἔσωσέν}	16:4	18	ἔσωσέν	v	substitution		εσωσε		ok
+pssol	16:5	806	9	1	{ἀντελάβου}	16:5	6	ἀντελάβου	r	substitution		αντελαβετο		ok
+pssol	16:6	806	10	1	περι	16:6	13	περὶ	c	omission	om	περι		ok
+pssol	16:6	806	10	1	περι	16:6	13	περὶ	h	omission	om	περι		ok
+pssol	16:6	806	10	1	περι	16:6	13	περὶ	i	omission	om	περι		ok
+pssol	16:6	806	10	1	περι	16:6	13	περὶ	l	omission	om	περι		ok
+pssol	16:6	806	10	1	περι	16:6	13	περὶ	m	omission	om	περι		ok
+pssol	16:6	806	10	1	περι	16:6	13	περὶ	p	omission	om	περι		ok
+pssol	16:6	806	10	1	περι	16:6	13	περὶ	v	omission	om	περι		ok
+pssol	16:6	806	10	2	καρδιας	16:6	16	καρδίας	c	addition	+	μου		ok
+pssol	16:6	806	10	2	καρδιας	16:6	16	καρδίας	h	addition	+	μου		ok
+pssol	16:6	806	10	2	καρδιας	16:6	16	καρδίας	i	addition	+	μου		ok
+pssol	16:6	806	10	2	καρδιας	16:6	16	καρδίας	l	addition	+	μου		ok
+pssol	16:6	806	10	2	καρδιας	16:6	16	καρδίας	m	addition	+	μου		ok
+pssol	16:6	806	10	2	καρδιας	16:6	16	καρδίας	p	addition	+	μου		ok
+pssol	16:6	806	10	2	καρδιας	16:6	16	καρδίας	v	addition	+	μου		ok
+pssol	16:7-8	806	11	1	απο αμαρτιας ... και 1°	16:7	5-8	ἀπὸ ἁμαρτίας πονηρᾶς καὶ	i	omission	om	απο αμαρτιας ... και	1°	ok
+pssol	16:10	806	12	1	αλογον	16:10	15	ἄλογον	i	agrees		ν	sup ras	ok
+pssol	16:11	806	13	1	γογγυσμον ... εμου	16:11	1-8	γογγυσμὸν καὶ ὀλιγοψυχίαν ἐν θλίψει μάκρυνον ἀπ᾽ ἐμοῦ,	l	omission	om	γογγυσμον ... εμου		ok
+pssol	16:12	807	1	1	{στήρισον}	16:12	5	στήρισον	h	substitution		στηριξον		ok
+pssol	16:12	807	1	1	{στήρισον}	16:12	5	στήρισον	l	substitution		στηριξον		ok
+pssol	16:12	807	1	1	{στήρισον}	16:12	5	στήρισον	m	substitution		στηριξον		ok
+pssol	16:12	807	1	1	{στήρισον}	16:12	5	στήρισον	p	substitution		στηριξον		ok
+pssol	16:12	807	1	1	{στήρισον}	16:12	5	στήρισον	v	substitution		στηριξον		ok
+pssol	16:12	807	1	2	εν τω ενισχυσαι σε την ψ. μου	16:12	9-15	ἐν τῷ ἐνισχῦσαί σε τὴν ψυχήν μου	l	omission	om	εν τω ενισχυσαι σε την ψ. μου		ok
+pssol	16:13	807	2	1	{παιδείαν ἐν πενίᾳ}	16:13	8-10	παιδείαν ἐν πενίᾳ,	h*	transposition		εν πενια παιδειαν		ok
+pssol	16:13	807	2	1	{παιδείαν ἐν πενίᾳ}	16:13	8-10	παιδείαν ἐν πενίᾳ,	m	transposition		εν πενια παιδειαν		ok
+pssol	16:13	807	2	1	{παιδείαν ἐν πενίᾳ}	16:13	8-10	παιδείαν ἐν πενίᾳ,	p	transposition		εν πενια παιδειαν		ok
+pssol	16:13	807	2	1	{παιδείαν ἐν πενίᾳ}	16:13	8-10	παιδείαν ἐν πενίᾳ,	v*	transposition		εν πενια παιδειαν		ok
+pssol	16:14	807	3	1	αυτου 1°	16:14	8	αὐτοῦ;	i	agrees				ok
+pssol	16:14	807	3	1	αυτου 1°	16:14	8	αὐτοῦ;	r	agrees				ok
+pssol	16:14	807	3	1	αυτου 1°	16:14	8	αὐτοῦ;	h	substitution		αυτης		ok
+pssol	16:14	807	3	1	αυτου 1°	16:14	8	αὐτοῦ;	l	substitution		αυτης		ok
+pssol	16:14	807	3	1	αυτου 1°	16:14	8	αὐτοῦ;	m	substitution		αυτης		ok
+pssol	16:14	807	3	1	αυτου 1°	16:14	8	αὐτοῦ;	p	substitution		αυτης		ok
+pssol	16:14	807	3	1	αυτου 1°	16:14	8	αὐτοῦ;	v	substitution		αυτης		ok
+pssol	17:1	807	4	1	{Σαλωμὼν}	17:1	3	Σαλωμὼν	h	substitution		Σαλομων		ok
+pssol	17:1	807	4	1	{Σαλωμὼν}	17:1	3	Σαλωμὼν	i	substitution		Σαλομων		ok
+pssol	17:1	807	4	1	{Σαλωμὼν}	17:1	3	Σαλωμὼν	p	substitution		Σαλομων		ok
+pssol	17:1	807	4	1	{Σαλωμὼν}	17:1	3	Σαλωμὼν	v	substitution		Σαλομων		ok
+pssol	17:1	807	4	2	{μετὰ}	17:1	4	μετὰ	h	substitution		μετ		ok
+pssol	17:1	807	4	2	{μετὰ}	17:1	4	μετὰ	i	substitution		μετ		ok
+pssol	17:1	807	4	2	{μετὰ}	17:1	4	μετὰ	l	substitution		μετ		ok
+pssol	17:1	807	4	2	{μετὰ}	17:1	4	μετὰ	p	substitution		μετ		ok
+pssol	17:1	807	4	2	{μετὰ}	17:1	4	μετὰ	v	substitution		μετ		ok
+pssol	17:1	807	4	2	{μετὰ}	17:1	4	μετὰ	m	remark			deest tit in	ok
+pssol	17:1	807	4	3	συ	17:1	9	σὺ	h	addition	+	αυτος		ok
+pssol	17:1	807	4	3	συ	17:1	9	σὺ	i	addition	+	αυτος		ok
+pssol	17:1	807	4	3	συ	17:1	9	σὺ	l	addition	+	αυτος		ok
+pssol	17:1	807	4	3	συ	17:1	9	σὺ	m	addition	+	αυτος		ok
+pssol	17:1	807	4	3	συ	17:1	9	σὺ	p	addition	+	αυτος		ok
+pssol	17:1	807	4	3	συ	17:1	9	σὺ	v	addition	+	αυτος		ok
+pssol	17:1	807	4	4	βασιλευς	17:1	10	βασιλεὺς	i	addition	+	εις τον αιωνα ο θεος		ok
+pssol	17:1	807	4	5	ημων 1°	17:1	11	ἡμῶν	i	addition	+	και		ok
+pssol	17:1	807	4	6	ημων 2°	17:1	22	ἡμῶν,	h	omission	om	ημων	2°	ok
+pssol	17:1	807	4	6	ημων 2°	17:1	22	ἡμῶν,	i	omission	om	ημων	2°	ok
+pssol	17:1	807	4	6	ημων 2°	17:1	22	ἡμῶν,	l	omission	om	ημων	2°	ok
+pssol	17:1	807	4	6	ημων 2°	17:1	22	ἡμῶν,	m	omission	om	ημων	2°	ok
+pssol	17:1	807	4	6	ημων 2°	17:1	22	ἡμῶν,	p	omission	om	ημων	2°	ok
+pssol	17:1	807	4	6	ημων 2°	17:1	22	ἡμῶν,	v	omission	om	ημων	2°	ok
+pssol	17:3	807	5	1	{ἐλπιοῦμεν}	17:3	3	ἐλπιοῦμεν	i	substitution		ελπιζομεν		ok
+pssol	17:3	807	5	2	{τὸν θεὸν σωτῆρα}	17:3	5-7	τὸν θεὸν σωτῆρα	l	substitution		τον θεον τον σ.		ok
+pssol	17:3	807	5	2	{τὸν θεὸν σωτῆρα}	17:3	5-7	τὸν θεὸν σωτῆρα	h	transposition		θεον τον σ.		ok
+pssol	17:3	807	5	2	{τὸν θεὸν σωτῆρα}	17:3	5-7	τὸν θεὸν σωτῆρα	i	transposition		θεον τον σ.		ok
+pssol	17:3	807	5	2	{τὸν θεὸν σωτῆρα}	17:3	5-7	τὸν θεὸν σωτῆρα	m	transposition		θεον τον σ.		ok
+pssol	17:3	807	5	2	{τὸν θεὸν σωτῆρα}	17:3	5-7	τὸν θεὸν σωτῆρα	p	transposition		θεον τον σ.		ok
+pssol	17:3	807	5	2	{τὸν θεὸν σωτῆρα}	17:3	5-7	τὸν θεὸν σωτῆρα	v	transposition		θεον τον σ.		ok
+pssol	17:3	807	5	3	{ἐλέους}	17:3	19	ἐλέους,	h	substitution		ελεου		ok
+pssol	17:3	807	5	3	{ἐλέους}	17:3	19	ἐλέους,	i	substitution		ελεου		ok
+pssol	17:3	807	5	3	{ἐλέους}	17:3	19	ἐλέους,	l	substitution		ελεου		ok
+pssol	17:3	807	5	3	{ἐλέους}	17:3	19	ἐλέους,	m	substitution		ελεου		ok
+pssol	17:3	807	5	3	{ἐλέους}	17:3	19	ἐλέους,	p	substitution		ελεου		ok
+pssol	17:3	807	5	3	{ἐλέους}	17:3	19	ἐλέους,	v	substitution		ελεου		ok
+pssol	17:4	807	6	1	εθνη	17:4	12	ἔθνη.	h	addition	+	εν κρισει		ok
+pssol	17:4	807	6	1	εθνη	17:4	12	ἔθνη.	i	addition	+	εν κρισει		ok
+pssol	17:4	807	6	1	εθνη	17:4	12	ἔθνη.	l	addition	+	εν κρισει		ok
+pssol	17:4	807	6	1	εθνη	17:4	12	ἔθνη.	m	addition	+	εν κρισει		ok
+pssol	17:4	807	6	1	εθνη	17:4	12	ἔθνη.	p	addition	+	εν κρισει		ok
+pssol	17:4	807	6	1	εθνη	17:4	12	ἔθνη.	v	addition	+	εν κρισει		ok
+pssol	17:5	807	7	1	επι	17:5	7	ἐπὶ	l	substitution		εν		ok
+pssol	17:5	807	7	2	σπερματος	17:5	15	σπέρματος	h	addition	+	αυτου		ok
+pssol	17:5	807	7	2	σπερματος	17:5	15	σπέρματος	i	addition	+	αυτου		ok
+pssol	17:5	807	7	2	σπερματος	17:5	15	σπέρματος	l	addition	+	αυτου		ok
+pssol	17:5	807	7	2	σπερματος	17:5	15	σπέρματος	m	addition	+	αυτου		ok
+pssol	17:5	807	7	2	σπερματος	17:5	15	σπέρματος	p	addition	+	αυτου		ok
+pssol	17:5	807	7	2	σπερματος	17:5	15	σπέρματος	v	addition	+	αυτου		ok
+pssol	17:5	807	7	3	{ἐκλείπειν}	17:5	21	ἐκλείπειν	i	substitution		εκλιπειν		ok
+pssol	17:5	807	7	3	{ἐκλείπειν}	17:5	21	ἐκλείπειν	l	substitution		εκλιπειν		ok
+pssol	17:5	807	7	4	σου	17:5	23	σου	l	substitution		το		ok
+pssol	17:6	807	8	1	ημιν 1°	17:6	7	ἡμῖν	i	substitution		ημων		ok
+pssol	17:6	807	8	2	{ἐπέθεντο}	17:6	9	ἐπέθεντο	i	substitution		υπεθεντο		ok
+pssol	17:6	807	8	3	{ἐξώσαντο}	17:6	12	ἐξώσαντο	h	substitution		εξωσαν		ok
+pssol	17:6	807	8	3	{ἐξώσαντο}	17:6	12	ἐξώσαντο	i	substitution		εξωσαν		ok
+pssol	17:6	807	8	3	{ἐξώσαντο}	17:6	12	ἐξώσαντο	l	substitution		εξωσαν		ok
+pssol	17:6	807	8	3	{ἐξώσαντο}	17:6	12	ἐξώσαντο	m	substitution		εξωσαν		ok
+pssol	17:6	807	8	3	{ἐξώσαντο}	17:6	12	ἐξώσαντο	p	substitution		εξωσαν		ok
+pssol	17:6	807	8	3	{ἐξώσαντο}	17:6	12	ἐξώσαντο	v	substitution		εξωσαν		ok
+pssol	17:6	807	8	4	ουκ	17:6	15	οὐκ	l	omission	om	ουκ		ok
+pssol	17:6	807	8	5	μετα	17:6	17	μετὰ	i	addition	pr	και		ok
+pssol	17:6	807	8	6	{ἀφείλαντο}	17:6	19	ἀφείλαντο,	h	substitution		αφειλοντο		ok
+pssol	17:6	807	8	6	{ἀφείλαντο}	17:6	19	ἀφείλαντο,	i	substitution		αφειλοντο		ok
+pssol	17:6	807	8	6	{ἀφείλαντο}	17:6	19	ἀφείλαντο,	l	substitution		αφειλοντο		ok
+pssol	17:6	807	8	6	{ἀφείλαντο}	17:6	19	ἀφείλαντο,	m	substitution		αφειλοντο		ok
+pssol	17:6	807	8	6	{ἀφείλαντο}	17:6	19	ἀφείλαντο,	p	substitution		αφειλοντο		ok
+pssol	17:6	807	8	6	{ἀφείλαντο}	17:6	19	ἀφείλαντο,	v	substitution		αφειλοντο		ok
+pssol	17:8	807	9	1	{ἠρήμωσαν}	17:8	1	ἠρήμωσαν	i	substitution		ερημωσαν		ok
+pssol	17:8	807	9	2	{ἀλλάγματος}	17:8	7	ἀλλάγματος.	h	substitution		αλαλαγματος		ok
+pssol	17:8	807	9	2	{ἀλλάγματος}	17:8	7	ἀλλάγματος.	m	substitution		αλαλαγματος		ok
+pssol	17:8	807	9	2	{ἀλλάγματος}	17:8	7	ἀλλάγματος.	p	substitution		αλαλαγματος		ok
+pssol	17:8	807	9	2	{ἀλλάγματος}	17:8	7	ἀλλάγματος.	v	substitution		αλαλαγματος		ok
+pssol	17:8	807	9	3	σπερμα	17:8	16	σπέρμα	h	addition	pr	το		ok
+pssol	17:8	807	9	3	σπερμα	17:8	16	σπέρμα	i	addition	pr	το		ok
+pssol	17:8	807	9	3	σπερμα	17:8	16	σπέρμα	l	addition	pr	το		ok
+pssol	17:8	807	9	3	σπερμα	17:8	16	σπέρμα	m	addition	pr	το		ok
+pssol	17:8	807	9	3	σπερμα	17:8	16	σπέρμα	p	addition	pr	το		ok
+pssol	17:8	807	9	3	σπερμα	17:8	16	σπέρμα	v	addition	pr	το		ok
+pssol	17:10	807	10	1	{εὑρεθῆναι}	17:10	9	εὑρεθῆναι	h	substitution		ευρεθειη		ok
+pssol	17:10	807	10	1	{εὑρεθῆναι}	17:10	9	εὑρεθῆναι	m	substitution		ευρεθειη		ok
+pssol	17:10	807	10	1	{εὑρεθῆναι}	17:10	9	εὑρεθῆναι	p	substitution		ευρεθειη		ok
+pssol	17:10	807	10	1	{εὑρεθῆναι}	17:10	9	εὑρεθῆναι	v	substitution		ευρεθειη		ok
+pssol	17:11	808	1	1	ουκ 1°	17:11	1	οὐκ	h	addition	pr	κατα τα εργα αυτων		ok
+pssol	17:11	808	1	1	ουκ 1°	17:11	1	οὐκ	i	addition	pr	κατα τα εργα αυτων		ok
+pssol	17:11	808	1	1	ουκ 1°	17:11	1	οὐκ	l	addition	pr	κατα τα εργα αυτων		ok
+pssol	17:11	808	1	1	ουκ 1°	17:11	1	οὐκ	m	addition	pr	κατα τα εργα αυτων		ok
+pssol	17:11	808	1	1	ουκ 1°	17:11	1	οὐκ	p	addition	pr	κατα τα εργα αυτων		ok
+pssol	17:11	808	1	1	ουκ 1°	17:11	1	οὐκ	v	addition	pr	κατα τα εργα αυτων		ok
+pssol	17:11	808	1	1	ουκ 1°	17:11	1	οὐκ	h	omission	om	ουκ		ok
+pssol	17:11	808	1	1	ουκ 1°	17:11	1	οὐκ	m	omission	om	ουκ		ok
+pssol	17:11	808	1	1	ουκ 1°	17:11	1	οὐκ	p	omission	om	ουκ		ok
+pssol	17:11	808	1	1	ουκ 1°	17:11	1	οὐκ	v	omission	om	ουκ		ok
+pssol	17:11	808	1	2	{ἐξερεύνησεν}	17:11	6	ἐξερεύνησεν	h	substitution		εξηρευνησε		ok
+pssol	17:11	808	1	2	{ἐξερεύνησεν}	17:11	6	ἐξερεύνησεν	i	substitution		εξηρευνησε		ok
+pssol	17:11	808	1	2	{ἐξερεύνησεν}	17:11	6	ἐξερεύνησεν	m	substitution		εξηρευνησε		ok
+pssol	17:11	808	1	2	{ἐξερεύνησεν}	17:11	6	ἐξερεύνησεν	p	substitution		εξηρευνησε		ok
+pssol	17:11	808	1	2	{ἐξερεύνησεν}	17:11	6	ἐξερεύνησεν	v	substitution		εξηρευνησε		ok
+pssol	17:11	808	1	3	αυτων ενα	17:11	13-14	αὐτῶν ἕνα·	i	agrees				ok
+pssol	17:11	808	1	3	αυτων ενα	17:11	13-14	αὐτῶν ἕνα·	l	agrees				ok
+pssol	17:11	808	1	3	αυτων ενα	17:11	13-14	αὐτῶν ἕνα·	r	agrees				ok
+pssol	17:11	808	1	3	αυτων ενα	17:11	13-14	αὐτῶν ἕνα·	h	substitution		αυτους		ok
+pssol	17:11	808	1	3	αυτων ενα	17:11	13-14	αὐτῶν ἕνα·	m	substitution		αυτους		ok
+pssol	17:11	808	1	3	αυτων ενα	17:11	13-14	αὐτῶν ἕνα·	p	substitution		αυτους		ok
+pssol	17:11	808	1	3	αυτων ενα	17:11	13-14	αὐτῶν ἕνα·	v	substitution		αυτους		ok
+pssol	17:12	808	2	1	κυριος	17:12	3	κύριος	i	substitution		θεος		ok
+pssol	17:12	808	2	2	{ποιεῖ}	17:12	10	ποιεῖ	i	substitution		εποιησεν		ok
+pssol	17:13	808	3	1	{ἠρήμωσεν}	17:13	1	ἠρήμωσεν	i	substitution		ερημωσεν		ok
+pssol	17:13	808	3	2	ανομος	17:13	3	ἄνομος	i	agrees				ok
+pssol	17:13	808	3	2	ανομος	17:13	3	ἄνομος	l	agrees				ok
+pssol	17:13	808	3	2	ανομος	17:13	3	ἄνομος	r	agrees				ok
+pssol	17:13	808	3	2	ανομος	17:13	3	ἄνομος	h	substitution		ανεμος		ok
+pssol	17:13	808	3	2	ανομος	17:13	3	ἄνομος	m	substitution		ανεμος		ok
+pssol	17:13	808	3	2	ανομος	17:13	3	ἄνομος	p	substitution		ανεμος		ok
+pssol	17:13	808	3	2	ανομος	17:13	3	ἄνομος	v	substitution		ανεμος		ok
+pssol	17:13	808	3	3	επι	17:13	4	ἐπὶ	h	omission	om	επι		ok
+pssol	17:13	808	3	3	επι	17:13	4	ἐπὶ	i	omission	om	επι		ok
+pssol	17:13	808	3	3	επι	17:13	4	ἐπὶ	l	omission	om	επι		ok
+pssol	17:13	808	3	3	επι	17:13	4	ἐπὶ	m	omission	om	επι		ok
+pssol	17:13	808	3	3	επι	17:13	4	ἐπὶ	p	omission	om	επι		ok
+pssol	17:13	808	3	3	επι	17:13	4	ἐπὶ	v	omission	om	επι		ok
+pssol	17:13	808	3	4	τεκνα	17:13	16	τέκνα	i	addition	pr	τα		ok
+pssol	17:14	808	4	1					i	substitution		αυτων		no-lemma
+pssol	17:15	808	5	1	{ἐποίησεν}	17:15	5	ἐποίησεν,	i	substitution		εποιησε		ok
+pssol	17:15	808	5	2	εν υπερηφανια	17:15	6-7	ἐν ὑπερηφανίᾳ·	i	agrees				ok
+pssol	17:15	808	5	2	εν υπερηφανια	17:15	6-7	ἐν ὑπερηφανίᾳ·	r	agrees				ok
+pssol	17:15	808	5	2	εν υπερηφανια	17:15	6-7	ἐν ὑπερηφανίᾳ·	h	substitution		υπερηφανιαν		ok
+pssol	17:15	808	5	2	εν υπερηφανια	17:15	6-7	ἐν ὑπερηφανίᾳ·	l	substitution		υπερηφανιαν		ok
+pssol	17:15	808	5	2	εν υπερηφανια	17:15	6-7	ἐν ὑπερηφανίᾳ·	m	substitution		υπερηφανιαν		ok
+pssol	17:15	808	5	2	εν υπερηφανια	17:15	6-7	ἐν ὑπερηφανίᾳ·	p	substitution		υπερηφανιαν		ok
+pssol	17:15	808	5	2	εν υπερηφανια	17:15	6-7	ἐν ὑπερηφανίᾳ·	v	substitution		υπερηφανιαν		ok
+pssol	17:15	808	5	3	του θεου	17:15	14-15	τοῦ θεοῦ	i	omission	om	του		ok
+pssol	17:16	808	6	1	{τοὺς θεοὺς}	17:16	14-15	τοὺς θεοὺς	h	substitution		τοις θεοις		ok
+pssol	17:16	808	6	1	{τοὺς θεοὺς}	17:16	14-15	τοὺς θεοὺς	i	substitution		τοις θεοις		ok
+pssol	17:16	808	6	1	{τοὺς θεοὺς}	17:16	14-15	τοὺς θεοὺς	l	substitution		τοις θεοις		ok
+pssol	17:16	808	6	1	{τοὺς θεοὺς}	17:16	14-15	τοὺς θεοὺς	m	substitution		τοις θεοις		ok
+pssol	17:16	808	6	1	{τοὺς θεοὺς}	17:16	14-15	τοὺς θεοὺς	p	substitution		τοις θεοις		ok
+pssol	17:16	808	6	1	{τοὺς θεοὺς}	17:16	14-15	τοὺς θεοὺς	v	substitution		τοις θεοις		ok
+pssol	17:17	808	7	1	{ἐπεκρατοῦσαν}	17:17	2	ἐπεκρατοῦσαν	h	substitution		επεκρατουν		ok
+pssol	17:17	808	7	1	{ἐπεκρατοῦσαν}	17:17	2	ἐπεκρατοῦσαν	l	substitution		επεκρατουν		ok
+pssol	17:17	808	7	1	{ἐπεκρατοῦσαν}	17:17	2	ἐπεκρατοῦσαν	m	substitution		επεκρατουν		ok
+pssol	17:17	808	7	1	{ἐπεκρατοῦσαν}	17:17	2	ἐπεκρατοῦσαν	p	substitution		επεκρατουν		ok
+pssol	17:17	808	7	1	{ἐπεκρατοῦσαν}	17:17	2	ἐπεκρατοῦσαν	v	substitution		επεκρατουν		ok
+pssol	17:17	808	7	1	{ἐπεκρατοῦσαν}	17:17	2	ἐπεκρατοῦσαν	i	substitution		απεκρατουν		ok
+pssol	17:17	808	7	2	υιοι	17:17	4	υἱοὶ	h	addition	pr	οι		ok
+pssol	17:17	808	7	2	υιοι	17:17	4	υἱοὶ	i	addition	pr	οι		ok
+pssol	17:17	808	7	2	υιοι	17:17	4	υἱοὶ	l	addition	pr	οι		ok
+pssol	17:17	808	7	2	υιοι	17:17	4	υἱοὶ	m	addition	pr	οι		ok
+pssol	17:17	808	7	2	υιοι	17:17	4	υἱοὶ	p	addition	pr	οι		ok
+pssol	17:17	808	7	2	υιοι	17:17	4	υἱοὶ	v	addition	pr	οι		ok
+pssol	17:17	808	7	3	εν μεσω εν αυτοις εν	17:17	15-19	ἐν μέσῳ ἐν αὐτοῖς, ἐν	h	substitution		εν αυτοις εν μεσω		ok
+pssol	17:17	808	7	3	εν μεσω εν αυτοις εν	17:17	15-19	ἐν μέσῳ ἐν αὐτοῖς, ἐν	i	substitution		εν αυτοις εν μεσω		ok
+pssol	17:17	808	7	3	εν μεσω εν αυτοις εν	17:17	15-19	ἐν μέσῳ ἐν αὐτοῖς, ἐν	l	substitution		εν αυτοις εν μεσω		ok
+pssol	17:17	808	7	3	εν μεσω εν αυτοις εν	17:17	15-19	ἐν μέσῳ ἐν αὐτοῖς, ἐν	m	substitution		εν αυτοις εν μεσω		ok
+pssol	17:17	808	7	3	εν μεσω εν αυτοις εν	17:17	15-19	ἐν μέσῳ ἐν αὐτοῖς, ἐν	p	substitution		εν αυτοις εν μεσω		ok
+pssol	17:17	808	7	3	εν μεσω εν αυτοις εν	17:17	15-19	ἐν μέσῳ ἐν αὐτοῖς, ἐν	v	substitution		εν αυτοις εν μεσω		ok
+pssol	17:18	808	8	1	{ἐφύγοσαν}	17:18	1	ἐφύγοσαν	h	substitution		εφυγον		ok
+pssol	17:18	808	8	1	{ἐφύγοσαν}	17:18	1	ἐφύγοσαν	i	substitution		εφυγον		ok
+pssol	17:18	808	8	1	{ἐφύγοσαν}	17:18	1	ἐφύγοσαν	l	substitution		εφυγον		ok
+pssol	17:18	808	8	1	{ἐφύγοσαν}	17:18	1	ἐφύγοσαν	m	substitution		εφυγον		ok
+pssol	17:18	808	8	1	{ἐφύγοσαν}	17:18	1	ἐφύγοσαν	p	substitution		εφυγον		ok
+pssol	17:18	808	8	1	{ἐφύγοσαν}	17:18	1	ἐφύγοσαν	v	substitution		εφυγον		ok
+pssol	17:18	808	8	2	{ἀπ᾽ αὐτῶν}	17:18	2-3	ἀπ᾽ αὐτῶν	l	substitution		απο τουτων		ok
+pssol	17:18	808	8	3	οσιων	17:18	7	ὁσίων·	l	omission	om	οσιων		ok
+pssol	17:18	808	8	4	{ἐξεπετάσθησαν}	17:18	10	ἐξεπετάσθησαν	l	substitution		εξεπετασαν		ok
+pssol	17:20	808	9	1	εφυγοσαν ... οσιων	17:20	1-7	ἐφύγοσαν ἀπ᾽ αὐτῶν οἱ ἀγαπῶντες συναγωγὰς ὁσίων·	h	omission	om	εφυγοσαν ... οσιων		ok
+pssol	17:20	808	9	1	εφυγοσαν ... οσιων	17:20	1-7	ἐφύγοσαν ἀπ᾽ αὐτῶν οἱ ἀγαπῶντες συναγωγὰς ὁσίων·	i	omission	om	εφυγοσαν ... οσιων		ok
+pssol	17:20	808	9	1	εφυγοσαν ... οσιων	17:20	1-7	ἐφύγοσαν ἀπ᾽ αὐτῶν οἱ ἀγαπῶντες συναγωγὰς ὁσίων·	l	omission	om	εφυγοσαν ... οσιων		ok
+pssol	17:20	808	9	1	εφυγοσαν ... οσιων	17:20	1-7	ἐφύγοσαν ἀπ᾽ αὐτῶν οἱ ἀγαπῶντες συναγωγὰς ὁσίων·	m	omission	om	εφυγοσαν ... οσιων		ok
+pssol	17:20	808	9	1	εφυγοσαν ... οσιων	17:20	1-7	ἐφύγοσαν ἀπ᾽ αὐτῶν οἱ ἀγαπῶντες συναγωγὰς ὁσίων·	p	omission	om	εφυγοσαν ... οσιων		ok
+pssol	17:20	808	9	1	εφυγοσαν ... οσιων	17:20	1-7	ἐφύγοσαν ἀπ᾽ αὐτῶν οἱ ἀγαπῶντες συναγωγὰς ὁσίων·	v	omission	om	εφυγοσαν ... οσιων		ok
+pssol	17:20	808	9	2	σκορπισμος	17:20	13	σκορπισμὸς	h	addition	pr	ο		ok
+pssol	17:20	808	9	2	σκορπισμος	17:20	13	σκορπισμὸς	i	addition	pr	ο		ok
+pssol	17:20	808	9	2	σκορπισμος	17:20	13	σκορπισμὸς	l	addition	pr	ο		ok
+pssol	17:20	808	9	2	σκορπισμος	17:20	13	σκορπισμὸς	m	addition	pr	ο		ok
+pssol	17:20	808	9	2	σκορπισμος	17:20	13	σκορπισμὸς	p	addition	pr	ο		ok
+pssol	17:20	808	9	2	σκορπισμος	17:20	13	σκορπισμὸς	v	addition	pr	ο		ok
+pssol	17:20	808	9	3	{ἀνέσχεν}	17:20	18	ἀνέσχεν	i	substitution		ενεσχεν		ok
+pssol	17:20	808	9	4	{τὴν γῆν 2°}	17:20	25-26	τὴν γῆν·	i	substitution		της γης		ok
+pssol	17:21	808	10	1	{αὐτῶν}	17:21	20	αὐτῶν	i	substitution		αυτου		ok
+pssol	17:22-23	808	11	1					i	transposition		ο βασιλευς ... υιον Δαυιδ ... παιδα σου	post εις τον καιρον pos	no-lemma
+pssol	17:23	808	12	1	υιον	17:23	9	υἱὸν	r	substitution		ὑῶ		ok
+pssol	17:23	808	12	2	{ἴδες}	17:23	15	ἴδες	i	substitution		ειδες		ok
+pssol	17:23	808	12	2	{ἴδες}	17:23	15	ἴδες	l	substitution		ειδες		ok
+pssol	17:23	808	12	2	{ἴδες}	17:23	15	ἴδες	h	substitution		οιδες		ok
+pssol	17:23	808	12	2	{ἴδες}	17:23	15	ἴδες	v	substitution		οιδες		ok
+pssol	17:23	808	12	2	{ἴδες}	17:23	15	ἴδες	m	substitution		οιδας		ok
+pssol	17:23	808	12	2	{ἴδες}	17:23	15	ἴδες	p	substitution		οιδας		ok
+pssol	17:23	808	12	3	επι	17:23	21	ἐπὶ	l	omission	om	επι		ok
+pssol	17:26	809	1	1	{ἐξῶσαι}	17:26	1	ἐξῶσαι	i	substitution		εξωσον		ok
+pssol	17:26	809	1	1	{ἐξῶσαι}	17:26	1	ἐξῶσαι	l	substitution		εξωσον		ok
+pssol	17:26	809	1	2	αμαρτωλου	17:26	7	ἁμαρτωλοῦ	l	agrees				ok
+pssol	17:26	809	1	2	αμαρτωλου	17:26	7	ἁμαρτωλοῦ	r	agrees				ok
+pssol	17:26	809	1	2	αμαρτωλου	17:26	7	ἁμαρτωλοῦ	i	substitution		αμαρτωλων		ok
+pssol	17:26	809	1	2	αμαρτωλου	17:26	7	ἁμαρτωλοῦ	h	substitution		αμαρτωλους		ok
+pssol	17:26	809	1	2	αμαρτωλου	17:26	7	ἁμαρτωλοῦ	m	substitution		αμαρτωλους		ok
+pssol	17:26	809	1	2	αμαρτωλου	17:26	7	ἁμαρτωλοῦ	p	substitution		αμαρτωλους		ok
+pssol	17:26	809	1	2	αμαρτωλου	17:26	7	ἁμαρτωλοῦ	v	substitution		αμαρτωλους		ok
+pssol	17:26	809	1	3	ως	17:26	8	ὡς	i	substitution		εν		ok
+pssol	17:26	809	1	4	{συντρίψαι}	17:26	14	συντρίψαι	i	substitution		συντριψον		ok
+pssol	17:27	809	2	1	εν απειλη ... προσωπου αυτου	17:27	8-15	ἐν ἀπειλῇ αὐτοῦ φυγεῖν ἔθνη ἀπὸ προσώπου αὐτοῦ,	m	omission	om	εν απειλη ... προσωπου αυτου		ok
+pssol	17:27	809	2	1	εν απειλη ... προσωπου αυτου	17:27	8-15	ἐν ἀπειλῇ αὐτοῦ φυγεῖν ἔθνη ἀπὸ προσώπου αὐτοῦ,	p	omission	om	εν απειλη ... προσωπου αυτου		ok
+pssol	17:28	809	3	1	{συνάξει}	17:28	2	συνάξει	i	substitution		συναξαι		ok
+pssol	17:29	809	4	1	ετι	17:29	9	ἔτι,	i	agrees				ok
+pssol	17:29	809	4	1	ετι	17:29	9	ἔτι,	l	agrees				ok
+pssol	17:29	809	4	1	ετι	17:29	9	ἔτι,	r	agrees				ok
+pssol	17:29	809	4	1	ετι	17:29	9	ἔτι,	h	omission	om			ok
+pssol	17:29	809	4	1	ετι	17:29	9	ἔτι,	m	omission	om			ok
+pssol	17:29	809	4	1	ετι	17:29	9	ἔτι,	p	omission	om			ok
+pssol	17:29	809	4	1	ετι	17:29	9	ἔτι,	v	omission	om			ok
+pssol	17:30	809	5	1	{εἰσιν αὐτῶν}	17:30	8-9	εἰσιν αὐτῶν,	h	substitution		αυτων εισι	(ν)	ok
+pssol	17:30	809	5	1	{εἰσιν αὐτῶν}	17:30	8-9	εἰσιν αὐτῶν,	i	substitution		αυτων εισι	(ν)	ok
+pssol	17:30	809	5	1	{εἰσιν αὐτῶν}	17:30	8-9	εἰσιν αὐτῶν,	l	substitution		αυτων εισι	(ν)	ok
+pssol	17:30	809	5	1	{εἰσιν αὐτῶν}	17:30	8-9	εἰσιν αὐτῶν,	m	substitution		αυτων εισι	(ν)	ok
+pssol	17:30	809	5	1	{εἰσιν αὐτῶν}	17:30	8-9	εἰσιν αὐτῶν,	p	substitution		αυτων εισι	(ν)	ok
+pssol	17:30	809	5	1	{εἰσιν αὐτῶν}	17:30	8-9	εἰσιν αὐτῶν,	v	substitution		αυτων εισι	(ν)	ok
+pssol	17:30	809	5	2	της γης	17:30	18-19	τῆς γῆς.	i	omission	om	της		ok
+pssol	17:31	809	6	1	αυτοις	17:31	7	αὐτοῖς	l	addition	pr	εν		ok
+pssol	17:31	809	6	2	διαψαλμα	17:31	17	διάψαλμα.	m	omission	om	διαψαλμα		ok
+pssol	17:32	809	7	1	τον ζυγον	17:32	8-9	τὸν ζυγὸν	h	omission	om	τον		ok
+pssol	17:32	809	7	1	τον ζυγον	17:32	8-9	τὸν ζυγὸν	i	omission	om	τον		ok
+pssol	17:32	809	7	1	τον ζυγον	17:32	8-9	τὸν ζυγὸν	l	omission	om	τον		ok
+pssol	17:32	809	7	1	τον ζυγον	17:32	8-9	τὸν ζυγὸν	m	omission	om	τον		ok
+pssol	17:32	809	7	1	τον ζυγον	17:32	8-9	τὸν ζυγὸν	p	omission	om	τον		ok
+pssol	17:32	809	7	1	τον ζυγον	17:32	8-9	τὸν ζυγὸν	v	omission	om	τον		ok
+pssol	17:33	809	8	1	{καθαριεῖ}	17:33	2	καθαριεῖ	h	substitution		καθαρισει		ok
+pssol	17:33	809	8	1	{καθαριεῖ}	17:33	2	καθαριεῖ	i	substitution		καθαρισει		ok
+pssol	17:33	809	8	1	{καθαριεῖ}	17:33	2	καθαριεῖ	m	substitution		καθαρισει		ok
+pssol	17:33	809	8	1	{καθαριεῖ}	17:33	2	καθαριεῖ	p	substitution		καθαρισει		ok
+pssol	17:33	809	8	1	{καθαριεῖ}	17:33	2	καθαριεῖ	v	substitution		καθαρισει		ok
+pssol	17:34	809	9	1	{ἔρχεσθαι}	17:34	1	ἔρχεσθαι	i	substitution		ερχεσθε		ok
+pssol	17:34	809	9	1	{ἔρχεσθαι}	17:34	1	ἔρχεσθαι	l	substitution		ερχεσθε		ok
+pssol	17:35	809	10	1	δικαιος	17:35	14	δίκαιος	p	addition	+	και		ok
+pssol	17:36	809	11	1	οτι παντες ... χριστος κυριος	17:36	12-19	ὅτι πάντες ἅγιοι, καὶ βασιλεὺς αὐτῶν χριστὸς κύριος.	i	omission	om	οτι παντες ... χριστος κυριος		ok
+pssol	17:37	809	12	1	{ἐπὶ ἵππον}	17:37	4-5	ἐπὶ ἵππον	i	substitution		εφ ιππον		ok
+pssol	17:37	809	12	2	ουδε 2°	17:37	14	οὐδὲ	h	substitution		και		ok
+pssol	17:37	809	12	2	ουδε 2°	17:37	14	οὐδὲ	i	substitution		και		ok
+pssol	17:37	809	12	2	ουδε 2°	17:37	14	οὐδὲ	l	substitution		και		ok
+pssol	17:38	809	13	1	του	17:38	6	τοῦ	r	substitution		αυτου		ok
+pssol	17:39	810	1	1	καταξει	17:39	1	κατάξει	i	agrees				ok
+pssol	17:39	810	1	1	καταξει	17:39	1	κατάξει	r	agrees				ok
+pssol	17:39	810	1	1	καταξει	17:39	1	κατάξει	h	substitution		παταξει		ok
+pssol	17:39	810	1	1	καταξει	17:39	1	κατάξει	l	substitution		παταξει		ok
+pssol	17:39	810	1	1	καταξει	17:39	1	κατάξει	m	substitution		παταξει		ok
+pssol	17:39	810	1	1	καταξει	17:39	1	κατάξει	p	substitution		παταξει		ok
+pssol	17:39	810	1	1	καταξει	17:39	1	κατάξει	v	substitution		παταξει		ok
+pssol	17:39	810	1	2	αιωνα	17:39	10	αἰῶνα·	i	addition	pr	τον		ok
+pssol	17:41	810	2	1	{λαοὺς μεγάλους}	17:41	8-9	λαοὺς μεγάλους,	h	substitution		λαου μεγαλου		ok
+pssol	17:41	810	2	1	{λαοὺς μεγάλους}	17:41	8-9	λαοὺς μεγάλους,	i	substitution		λαου μεγαλου		ok
+pssol	17:41	810	2	1	{λαοὺς μεγάλους}	17:41	8-9	λαοὺς μεγάλους,	l	substitution		λαου μεγαλου		ok
+pssol	17:41	810	2	1	{λαοὺς μεγάλους}	17:41	8-9	λαοὺς μεγάλους,	m	substitution		λαου μεγαλου		ok
+pssol	17:41	810	2	1	{λαοὺς μεγάλους}	17:41	8-9	λαοὺς μεγάλους,	p	substitution		λαου μεγαλου		ok
+pssol	17:41	810	2	1	{λαοὺς μεγάλους}	17:41	8-9	λαοὺς μεγάλους,	v	substitution		λαου μεγαλου		ok
+pssol	17:42	810	3	1	{κατηργάσατο}	17:42	14	κατηργάσατο	h	substitution		κατειργασατο		ok
+pssol	17:42	810	3	1	{κατηργάσατο}	17:42	14	κατηργάσατο	i	substitution		κατειργασατο		ok
+pssol	17:42	810	3	1	{κατηργάσατο}	17:42	14	κατηργάσατο	l	substitution		κατειργασατο		ok
+pssol	17:42	810	3	1	{κατηργάσατο}	17:42	14	κατηργάσατο	m	substitution		κατειργασατο		ok
+pssol	17:42	810	3	1	{κατηργάσατο}	17:42	14	κατηργάσατο	p	substitution		κατειργασατο		ok
+pssol	17:42	810	3	1	{κατηργάσατο}	17:42	14	κατηργάσατο	v	substitution		κατειργασατο		ok
+pssol	17:42	810	3	2	δυνατον	17:42	16	δυνατὸν	l	substitution		δυναμιν		ok
+pssol	17:42	810	3	2	δυνατον	17:42	16	δυνατὸν	i	omission	om			ok
+pssol	17:42	810	3	3	{μετὰ}	17:42	25	μετὰ	h	substitution		μετ		ok
+pssol	17:42	810	3	3	{μετὰ}	17:42	25	μετὰ	m	substitution		μετ		ok
+pssol	17:42	810	3	3	{μετὰ}	17:42	25	μετὰ	p	substitution		μετ		ok
+pssol	17:42	810	3	3	{μετὰ}	17:42	25	μετὰ	v	substitution		μετ		ok
+pssol	17:42	810	3	4	{δικαιοσύνης}	17:42	28	δικαιοσύνης.	r	substitution		δικαιοσυνην		ok
+pssol	17:45	810	4	1	{ἀφήσει}	17:45	11	ἀφήσει	i	substitution		αφησαι		ok
+pssol	17:45	810	4	2	αυτων	17:45	18	αὐτῶν.	l	substitution		αυτω		ok
+pssol	17:46	810	5	1	ισοτητι	17:46	2	ἰσότητι	i	agrees				ok
+pssol	17:46	810	5	1	ισοτητι	17:46	2	ἰσότητι	lᵐᵍ	agrees				ok
+pssol	17:46	810	5	1	ισοτητι	17:46	2	ἰσότητι	r	agrees				ok
+pssol	17:46	810	5	1	ισοτητι	17:46	2	ἰσότητι	h	substitution		οσιοτητι		ok
+pssol	17:46	810	5	1	ισοτητι	17:46	2	ἰσότητι	lᵗˣᵗ	substitution		οσιοτητι		ok
+pssol	17:46	810	5	1	ισοτητι	17:46	2	ἰσότητι	m	substitution		οσιοτητι		ok
+pssol	17:46	810	5	1	ισοτητι	17:46	2	ἰσότητι	p	substitution		οσιοτητι		ok
+pssol	17:46	810	5	1	ισοτητι	17:46	2	ἰσότητι	v	substitution		οσιοτητι		ok
+pssol	17:46	810	5	2	{ἄξει}	17:46	5	ἄξει,	p	substitution		αυξει		ok
+pssol	17:47	810	6	1	Ισραηλ 1°	17:47	6	Ἰσραήλ,	i	substitution		Ιερουσαλημ		ok
+pssol	17:48	810	7	1	{τὸ πρῶτον τίμιον}	17:48	7-9	τὸ πρῶτον τίμιον,	h	transposition		τιμιον το πρ.		ok
+pssol	17:48	810	7	1	{τὸ πρῶτον τίμιον}	17:48	7-9	τὸ πρῶτον τίμιον,	i	transposition		τιμιον το πρ.		ok
+pssol	17:48	810	7	1	{τὸ πρῶτον τίμιον}	17:48	7-9	τὸ πρῶτον τίμιον,	l	transposition		τιμιον το πρ.		ok
+pssol	17:48	810	7	1	{τὸ πρῶτον τίμιον}	17:48	7-9	τὸ πρῶτον τίμιον,	m	transposition		τιμιον το πρ.		ok
+pssol	17:48	810	7	1	{τὸ πρῶτον τίμιον}	17:48	7-9	τὸ πρῶτον τίμιον,	p	transposition		τιμιον το πρ.		ok
+pssol	17:48	810	7	1	{τὸ πρῶτον τίμιον}	17:48	7-9	τὸ πρῶτον τίμιον,	v	transposition		τιμιον το πρ.		ok
+pssol	17:48	810	7	2	{λαοῦ}	17:48	13	λαοῦ	h	substitution		λαους		ok
+pssol	17:48	810	7	2	{λαοῦ}	17:48	13	λαοῦ	i	substitution		λαους		ok
+pssol	17:48	810	7	2	{λαοῦ}	17:48	13	λαοῦ	l	substitution		λαους		ok
+pssol	17:48	810	7	2	{λαοῦ}	17:48	13	λαοῦ	m	substitution		λαους		ok
+pssol	17:48	810	7	2	{λαοῦ}	17:48	13	λαοῦ	p	substitution		λαους		ok
+pssol	17:48	810	7	2	{λαοῦ}	17:48	13	λαοῦ	v	substitution		λαους		ok
+pssol	17:48	810	7	3	ηγιασμενου	17:48	15	ἡγιασμένου·	i	agrees				ok
+pssol	17:48	810	7	3	ηγιασμενου	17:48	15	ἡγιασμένου·	r	agrees				ok
+pssol	17:48	810	7	3	ηγιασμενου	17:48	15	ἡγιασμένου·	h	substitution		ηγιασμενων		ok
+pssol	17:48	810	7	3	ηγιασμενου	17:48	15	ἡγιασμένου·	m	substitution		ηγιασμενων		ok
+pssol	17:48	810	7	3	ηγιασμενου	17:48	15	ἡγιασμένου·	p	substitution		ηγιασμενων		ok
+pssol	17:48	810	7	3	ηγιασμενου	17:48	15	ἡγιασμένου·	v	substitution		ηγιασμενων		ok
+pssol	17:48	810	7	3	ηγιασμενου	17:48	15	ἡγιασμένου·	l	substitution		ηγιασμενους		ok
+pssol	17:49	810	8	1	{αὐτοῦ}	17:49	3	αὐτοῦ	r	substitution		αυτων		ok
+pssol	17:49	810	8	2	ως	17:49	4	ὡς	i	omission	om	ως		ok
+pssol	17:50	810	9	1	{γενόμενοι}	17:50	3	γενόμενοι	h	substitution		γινομενοι		ok
+pssol	17:50	810	9	1	{γενόμενοι}	17:50	3	γενόμενοι	i	substitution		γινομενοι		ok
+pssol	17:50	810	9	1	{γενόμενοι}	17:50	3	γενόμενοι	l	substitution		γινομενοι		ok
+pssol	17:50	810	9	1	{γενόμενοι}	17:50	3	γενόμενοι	m	substitution		γινομενοι		ok
+pssol	17:50	810	9	1	{γενόμενοι}	17:50	3	γενόμενοι	p	substitution		γινομενοι		ok
+pssol	17:50	810	9	1	{γενόμενοι}	17:50	3	γενόμενοι	v	substitution		γινομενοι		ok
+pssol	17:50	810	9	2	Ισραηλ	17:50	11	Ἰσραὴλ	i	substitution		Ιερουσαλημ		ok
+pssol	17:50	810	9	3	ποιησαι (ποιῆσαι)	17:50	15	ποιήσαι	i	agrees				ok
+pssol	17:50	810	9	3	ποιησαι (ποιῆσαι)	17:50	15	ποιήσαι	l	agrees				ok
+pssol	17:50	810	9	3	ποιησαι (ποιῆσαι)	17:50	15	ποιήσαι	r	agrees				ok
+pssol	17:50	810	9	3	ποιησαι (ποιῆσαι)	17:50	15	ποιήσαι	h	substitution		ἃ ποιήσει		ok
+pssol	17:51	810	10	1	{ῥύσεται}	17:51	9	ῥύσεται	l	substitution		ρυσαι		ok
+pssol	18:1	810	11	1	{Σαλωμών}	18:1	3	Σαλωμών·	h	substitution		Σαλομων		ok
+pssol	18:1	810	11	1	{Σαλωμών}	18:1	3	Σαλωμών·	i	substitution		Σαλομων		ok
+pssol	18:1	810	11	1	{Σαλωμών}	18:1	3	Σαλωμών·	p	substitution		Σαλομων		ok
+pssol	18:1	810	11	1	{Σαλωμών}	18:1	3	Σαλωμών·	v	substitution		Σαλομων		ok
+pssol	18:1	810	11	2	ετι	18:1	4	ἔτι	i	agrees				ok
+pssol	18:1	810	11	2	ετι	18:1	4	ἔτι	r	agrees				ok
+pssol	18:1	810	11	2	ετι	18:1	4	ἔτι	h	substitution		επι		ok
+pssol	18:1	810	11	2	ετι	18:1	4	ἔτι	l	substitution		επι		ok
+pssol	18:1	810	11	2	ετι	18:1	4	ἔτι	p	substitution		επι		ok
+pssol	18:1	810	11	2	ετι	18:1	4	ἔτι	v	substitution		επι		ok
+pssol	18:1	810	11	2	ετι	18:1	4	ἔτι	m	remark			deest tit in	ok
+pssol	18:2	810	12	1	η	18:2	1	ἡ	i	omission	om	η		ok
+pssol	18:2	810	12	2	επι 1°	18:2	4	ἐπὶ	h	substitution		μετα		ok
+pssol	18:2	810	12	2	επι 1°	18:2	4	ἐπὶ	i	substitution		μετα		ok
+pssol	18:2	810	12	2	επι 1°	18:2	4	ἐπὶ	l	substitution		μετα		ok
+pssol	18:2	810	12	2	επι 1°	18:2	4	ἐπὶ	m	substitution		μετα		ok
+pssol	18:2	810	12	2	επι 1°	18:2	4	ἐπὶ	p	substitution		μετα		ok
+pssol	18:2	810	12	2	επι 1°	18:2	4	ἐπὶ	v	substitution		μετα		ok
+pssol	18:2	810	12	3	{ἐπιβλέποντες}	18:2	12	ἐπιβλέποντες	l	substitution		επιβλεπουσιν		ok

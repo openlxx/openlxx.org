@@ -1,0 +1,27 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	221	0	ℵAQΓ	image: the margin siglum ℵAQΓ printed at the right of the first line (Γ again from 51:13); collated set by hand, the OCR read none
+isa	oldtestgreek00unknuoft	221	4	51:10 η ερημουσα] pr θ′ ※ η λατομησασα πλατος διαλυσασα δρακοντα ου συ ει Qᵐᵍ	dropped: Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	221	6	51:12 α′ τις συ σ′ τις ει	dropped: Aquila and Symmachus (rule 21), from the τις ουσα note; kept τινα ℵAQ and οι ο′ τις ουσα Qᵐᵍ
+isa	oldtestgreek00unknuoft	221	6	51:12 θ′ ομοιως τοις ο′	dropped: Theodotion (rule 21), ending the τις ουσα note before Qᵐᵍ
+isa	oldtestgreek00unknuoft	221	0	51:14 χρονιει]+ θ′ ※ ϗ ου θανατωσεις (sic) διαφθορᾱ| ϗ ου μη υστερηση ο αρτος αυτου Qᵐᵍ	dropped: Theodotion (rule 21); the whole note, the only note of 51:14
+isa	oldtestgreek00unknuoft	221	8	51:16 και ερει Σ. λαος μου ει συ] α′ ϗ του ειπειν τη Σιων λ. μ. συ σ′ ϗ εις το ειπεῑ| τη Σ. λ. μ. ει Qᵐᵍ	dropped: Aquila and Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	221	1	μη] και ℵ* (μη ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: μη printed with no 1°/2° where 51:7 has μὴ twice (μὴ φοβεῖσθε, μὴ ἡττᾶσθε); the tools do not pick it
+isa	oldtestgreek00unknuoft	221	1	(de Q* φ tantum superest)	ambiguous: format: of Q* only φ survives; the parser takes φ for a reading with no witness and refuses the note: kept as printed, leaf left unstamped
+isa	oldtestgreek00unknuoft	221	1	{φαυλισμῷ}	supplied: printed without ], φαυλισμω Qᵃ
+isa	oldtestgreek00unknuoft	221	2	ℵⁱᵃᵐ ᶜ·ᵃ	ambiguous: format: one hand, ℵᶜ·ᵃ already (iam); the rows split it into ℵⁱᵃᵐ and ℵᶜ·ᵃ
+isa	oldtestgreek00unknuoft	221	2	{αἰῶνα}	supplied: printed without ], αιωναν ℵ*
+isa	oldtestgreek00unknuoft	221	2	{γενεὰς}	supplied: printed without ], γενεαν ℵ*
+isa	oldtestgreek00unknuoft	221	3	pr ÷ Q?	image (4x): the obelus with a raised ? after Q
+isa	oldtestgreek00unknuoft	221	3	{ἐν} ε|ν Q* ε̄| Qᵃ	supplied: printed without ], Q’s line division of ἐν
+isa	oldtestgreek00unknuoft	221	4	{θάλασσαν}	supplied: printed without ], θαλασσα A?
+isa	oldtestgreek00unknuoft	221	5	{λελυτρωμένοις}	supplied: printed without ], ελυτρωμενους ℵ*
+isa	oldtestgreek00unknuoft	221	5	{Σειὼν}	supplied: printed without ], Σιων Bᵇ ... AQ
+isa	oldtestgreek00unknuoft	221	5	{καταλήμψεται}	supplied: printed without ], καταληψεται Qᵃ
+isa	oldtestgreek00unknuoft	221	5	[απε]δρα οδυνη και λυπη και] obel pr Bᵃ (non inst Bᵇ)	ambiguous: format: letters bracketed inside a lemma ([απε]δρα), a Bᵃ obelus note; the parser refuses it: kept as printed, leaf left unstamped
+isa	oldtestgreek00unknuoft	221	6	οι ο′ τις ουσα Qᵐᵍ	ambiguous: rule 21: Q’s margin gives the reading of the Seventy (οἱ ο′) among the Three; kept
+isa	oldtestgreek00unknuoft	221	7	{θεμελιώσαντα τὴν γῆν}	supplied: printed without ], την γην θεμελιωσαντα Q, our θεμελιώσαντα τὴν γῆν in the other order
+isa	oldtestgreek00unknuoft	221	7	{τὸ πρόσωπον}	supplied: printed without ], του προσωπου ℵ
+isa	oldtestgreek00unknuoft	221	7	του θλιβ.] αυτου θλιβ. ℵ*	ambiguous: του θλιβ. printed with no 1°/2° where 51:13 has τοῦ θλίβοντός twice; the tools do not pick it
+isa	oldtestgreek00unknuoft	221	7	(? αρε σαι)	image (4x): a question mark before αρε σαι, as printed
+isa	oldtestgreek00unknuoft	221	8	{Σειών}	supplied: printed without ], Σιων Bᵇ ... ℵAQΓ
+isa	oldtestgreek00unknuoft	221	9	ℵ? (postea restit)	image (4x): a raised ? after ℵ

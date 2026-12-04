@@ -1,0 +1,19 @@
+book	scan	leaf	line	text	basis
+dan	oldtestgreek00unknuoft	542	0	3:44 τοις δουλοις] pr εν Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	542	1	3:46 om και ου διελιπον...καιοντες την καμινον Syrᵗˣᵗ (hab Syrᵐᵍ (c εμβαλοντες))	dropped: Syro-Hexapla text and margin (rule 21)
+dan	oldtestgreek00unknuoft	542	1	3:46 ενεβαλοσαν 1°] ενεβαλλον Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	542	1	3:46 εμβαλοντες (2°) Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	542	2	3:47 (διεχ. Syr)	dropped: Syro-Hexapla, inside the 87ᵉᵈ note (rule 21)
+dan	oldtestgreek00unknuoft	542	0	3:50 ΔΙΑCΥΡΙΖΟΝ Syrᵐᵍ	dropped: Syro-Hexapla margin, a Greek word in its margin (rule 21)
+dan	oldtestgreek00unknuoft	542	3	3:51 αναλ. δε] θ′ τοτε Syrᵐᵍ	dropped: Theodotion, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	542	3	3:51 Syr	dropped: Syro-Hexapla, witness beside 87 (rule 21)
+dan	oldtestgreek00unknuoft	542	0	3:52 αινετος κ. υψουμενος Syrᵛⁱᵈ	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	542	0	3:54 θ′ ※ δοξης Syr	dropped: Theodotion in the Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	542	0	3:54 και υμνητος] θ′ κ. υπερυμνητος Syrᵐᵍ	dropped: Theodotion, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	542	0	3:55 ευλογητος ει] θ′ ευλογημενος ει Syrᵐᵍ	dropped: Theodotion, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	542	0	3:55 ο βλεπων] θ′ ο επιβλεπων Syrᵐᵍ	dropped: Theodotion, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	542	0	3:55 δεδοξασμενος] θ′ υπερυψουμενος Syrᵐᵍ	dropped: Theodotion, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	542	4	3:56 Syr	dropped: Syro-Hexapla, witness after 87 (deest ↙) (rule 21)
+dan	oldtestgreek00unknuoft	542	2	διηχ. in notis	ambiguous: format: 87ᵉᵈ (the printed edition of 87) reads δεηχειτο in its text and διηχ. in its notes; the parser refuses διηχ. in notis (a reading with no witness), so the leaf is left unstamped with the print kept
+dan	oldtestgreek00unknuoft	542	1	{στιππύον}	supplied: Swete prints στιπυον 87 with no lemma; στιππύον of 3:46 is plainly meant
+dan	oldtestgreek00unknuoft	542	2	{διεχεῖτο}	supplied: Swete prints δεηχειτο 87ᵉᵈ with no lemma; διεχεῖτο of 3:47 is plainly meant

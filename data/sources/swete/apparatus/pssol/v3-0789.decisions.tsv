@@ -1,0 +1,10 @@
+book	scan	leaf	line	text	basis
+pssol	oldtestgreek00unknuoft	789	0	rhilmpv	image: margin siglum hilmpv beside the first apparatus line (right, odd page); # collated set to rhilmpv: r is the manuscript Swete prints beside the text's first line (the text margin's r) and the notes cite r and its hands (r*, r¹) as the text's own, as Ps 105:27-137:6 adds ℵ to ART; no tooling mapping for r exists
+pssol	oldtestgreek00unknuoft	789	0	band	image: band 2092 2447 163 1604: suggested band kept, page number 765 below it out; the margin siglum hilmpv right of the first line is outside it
+pssol	oldtestgreek00unknuoft	789	1	α′ om r	ambiguous: format: α′ is Swete's psalm numeral Αʹ above Psalm 1 (not one of the Three, rule 21 does not apply); r omits the numeral; the parser refuses α′ as the Three, so the leaf is left unstamped
+pssol	oldtestgreek00unknuoft	789	1	ψαλμοι Σολομωντος l (-μωνος h) om ir	ambiguous: format: the note is on Swete's heading ΨΑΛΜΟΙ ΣΟΛΟΜΩΝΤΟΣ (not text): l has the heading, h spells -μωνος, i and r lack it; the rows give l and h substitutions of the title
+pssol	oldtestgreek00unknuoft	789	1	ψαλμος τω Σαλομων: πρωτος i	image: colon after Σαλομων as printed; i's own heading
+pssol	oldtestgreek00unknuoft	789	5	{εἶπαν}	supplied: printed with no ]; the one εἶπαν of 1:5
+pssol	oldtestgreek00unknuoft	789	5	{πέσωσιν}	supplied: printed with no ]; πεσωσι imp, πεσωσι μεν l: the one πέσωσιν of 1:5
+pssol	oldtestgreek00unknuoft	789	7	{Σαλωμὼν}	supplied: printed with no ] after the numeral II; the title's Σαλωμών (the title runs into 2:1)
+pssol	oldtestgreek00unknuoft	789	7	deest tit in m	ambiguous: format: m lacks the whole title of Psalm 2; the rows put m's remark on Σαλωμών only
