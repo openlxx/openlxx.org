@@ -260,6 +260,24 @@ file are listed as "not yet transcribed" in `reports/lxx-coverage.tsv`.
 - `reports/nt-unaccented.tsv` — restored words left unaccented, to accent by hand.
 - `reports/lxx-coverage.tsv`, `reports/lxx-unmatched-forms.tsv` (top 200),
   `reports/lxx-capitals.tsv`.
+- `reports/swete-b-alone.tsv` (#217) — every note of Swete's apparatus where
+  B, the manuscript he prints, stands alone or nearly alone against the
+  other manuscripts he cites, outside the deuterocanon (written by `make gsb`
+  from `sources/swete/apparatus/NN-<id>.tsv`):
+  `ref, words, matched` (our verse, word span and words), `leaf, line, note`
+  (where Swete prints it), `b` (`alone`: two or more manuscripts differ and
+  none stands with B; `nearly alone`: one stands with B against three or
+  more), `with` (that one), `against` (each differing reading in Swete's
+  notation with its first-hand witnesses: `y A | om F`), `spelling` (`yes`
+  where every differing reading is only our words spelled otherwise: ει/ι,
+  ν/γ before a velar, final ν), `collated` and `basis` (the manuscripts taken
+  as extant on the leaf: its `# collated` margin siglum, `margin`, or where
+  that line is not written yet every manuscript cited on the leaf, `cited`,
+  which can overstate how alone B is). A manuscript Swete collates and does
+  not cite reads our text; correctors do not count. Left out: Daniel (his
+  text is 87), Genesis to 46:28 and Psalms 105:27-137:6 (his text is not B
+  there), and notes where B's first hand differs from our text. Evidence
+  only: the text we print does not change.
 
 ## `lexicon/strongs.tsv`
 

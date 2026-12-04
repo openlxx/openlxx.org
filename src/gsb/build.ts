@@ -86,6 +86,7 @@ import {
   writeString,
 } from "./guile.js";
 import { bookField, bookFileStem, type BookRow, readBooks } from "./translation.js";
+import { B_ALONE, bAloneReport } from "./witnesses.js";
 
 const PROGRAM = "gsb-build";
 
@@ -1064,6 +1065,8 @@ function main(args: string[], io: Io): void {
       ])
     )
   );
+  // Where B stands alone in Swete's apparatus (#217, ./witnesses.ts).
+  output(B_ALONE, bAloneReport());
   writeOutputs(outputs, options.check, io);
 }
 

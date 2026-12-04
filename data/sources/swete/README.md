@@ -559,8 +559,10 @@ Swete's critical apparatus, the small notes at the foot of each leaf, is
 transcribed beside the page files (#218, part of #217) for the whole Old
 Testament (owner, 2026-12-03). Pilot: Ruth, leaves 570-576 (`make
 gsb/swete/apparatus/status BOOK=ruth`); test leaves Gen 92, Exod 214, Ps 240,
-Isa 150 and Dan 522. It is not yet loaded into `gsb.sqlite` or shown on the
-site (#217). `make gsb/swete/apparatus/batches` lists every book's leaves by
+Isa 150 and Dan 522. Its rows are loaded into `gsb.sqlite` as
+`witness_readings` (source `swete`; outside the deuterocanon, #217), and
+`make gsb` writes `data/reports/swete-b-alone.tsv`,
+where B stands alone or nearly alone (`data/README.md`, "Reports"). `make gsb/swete/apparatus/batches` lists every book's leaves by
 state and the batches left for batch agents (the gsb-transcribe skill).
 
 | File | What |

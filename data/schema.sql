@@ -418,6 +418,37 @@ CREATE TABLE nt_variants (
   tr         TEXT
 );
 
+-- What the other Greek manuscripts read (#217), one row per witness of each
+-- note of an edition's apparatus. Sources are kept apart, never merged: so
+-- far only 'swete', Swete's own apparatus (data/sources/swete/apparatus/,
+-- format in its README, "The apparatus"), for the Old Testament outside the
+-- deuterocanon. Greek manuscripts only (rule 21): versions and the Three
+-- are dropped in the transcription. A note's rows share source, book, leaf,
+-- line and note; the text we print does not change.
+CREATE TABLE witness_readings (
+  source     TEXT NOT NULL,     -- 'swete'
+  book       TEXT NOT NULL,
+  ref        TEXT,              -- the verse of the lemma's first word (verses.ref); NULL where unmatched
+  first      INTEGER,           -- the lemma's first and last word (words.n)
+  last_ref   TEXT,              -- the last word's verse, where the lemma runs into another
+  last       INTEGER,
+  source_ref TEXT NOT NULL,     -- the verse as the source numbers it: '1:11', '3:91-92', 'inscr'
+  leaf       INTEGER NOT NULL,  -- the source's leaf (Swete: transcription_pages.leaf) and
+  line       INTEGER NOT NULL,  -- verse entry line on it, and the note's place in that line
+  note       INTEGER NOT NULL,
+  lemma      TEXT,              -- as printed ({...}: supplied by us where the source prints none)
+  witness    TEXT,              -- the siglum as printed, with its hand: 'A', 'B*', 'ℵᶜ·ᵃ', 'Aᵐᵍ'
+  manuscript TEXT,              -- its manuscript: 'A', 'B', 'ℵ', 'D' (𝐷, Grabe's readings, too)
+  kind       TEXT NOT NULL,     -- 'substitution', 'omission', 'addition', 'transposition',
+                                -- 'agrees' (reads our text), 'punctuation', 'remark'
+  op         TEXT,              -- 'om', 'pr' (adds before), '+' (adds after)
+  reading    TEXT,              -- the witness's words, as printed (unaccented)
+  marks      TEXT,              -- the source's remarks on it: 'sup ras', '(item 2)', '※'
+  status     TEXT NOT NULL      -- 'ok' (lemma matched), or why not: 'unmatched', 'ambiguous',
+                                -- 'no-lemma', 'title', 'verse', 'no-verse', 'unattributed'
+);
+CREATE INDEX witness_readings_ref ON witness_readings(ref);
+
 -- Build reports.
 CREATE TABLE lxx_coverage (        -- lemma and Strong's coverage per LXX book
   book TEXT PRIMARY KEY, status TEXT, tokens INTEGER, with_lemma INTEGER, lemma_pct REAL,

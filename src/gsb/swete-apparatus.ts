@@ -1699,7 +1699,7 @@ const textMs = (book: string, at: number): readonly string[] =>
   book === "ps" && at >= 105027 && at <= 137006 ? ["ℵ"] : ["B", ...(TEXT_MS[book] ?? [])];
 
 /** A witness's manuscript: `Bᵃᵇ` B, `ℵᶜ·ᵃ` ℵ, `𝐷ˢⁱˡ` D, `87ᵛⁱᵈ` 87. */
-const manuscript = (w: string) => {
+export const manuscript = (w: string) => {
   if (w === CODD) return w;
   const m = /^(?:[0-9]{2,3}|.)/u.exec(w)?.[0] ?? "";
   const cp = m.codePointAt(0) ?? 0;
