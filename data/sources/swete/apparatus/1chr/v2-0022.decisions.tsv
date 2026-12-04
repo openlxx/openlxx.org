@@ -1,0 +1,3 @@
+book	scan	leaf	line	text	basis
+1chr	oldtestamenting02swet	22	17	{Ἰωαβὰβ} Ιωβαβ A (item 45)	ambiguous: format: printed without a lemma, "Ιωβαβ A (item 45)": A spells the name so in 44 and 45; our 44 has Ἰωαβάβ (supplied) and our 45 already Ἰωβάβ, so the repeated row at 45 is left unmatched
+1chr	oldtestamenting02swet	22	12	(δ 2° sup ras Aᵇ)	ambiguous: format: a remark inside A's reading (the second δ of αδελφη δε written over an erasure by Aᵇ); the parser gives Aᵇ a substitution δ on the whole lemma
