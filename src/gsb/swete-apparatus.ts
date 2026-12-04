@@ -246,7 +246,10 @@ function tokens(s: string): string[] {
     }
     // `αυγ..Bᵃ`, `ε...F`: letters lost, then the siglum set close
     // (and a single point, deut 22:26 `+ αυτου.AF`: a point, then the sigla)
-    const lost = /^(\p{L}[^.\s]*\.+)((?:[A-Z𝐴-𝑍ℵ]|[0-9]{2,3}).*)$/u.exec(t);
+    // (or a raised point, Zech 8:19 `ει·ℵ*`, round 8)
+    const lost =
+      /^(\p{L}[^.\s]*\.+)((?:[A-Z𝐴-𝑍ℵ]|[0-9]{2,3}).*)$/u.exec(t) ??
+      /^(\p{Script=Greek}[^.·\s]*·)((?:[A-Z𝐴-𝑍ℵ]|[0-9]{2,3}).*)$/u.exec(t);
     if (lost && siglaRx(false).test(lost[2])) out.push(lost[1], lost[2]);
     else if (/^[("“‘[]/u.test(t) || /^(?:\p{L}[^.…]*(?:\.{3,}|…)|(?:\.+|…)[^.…]+\.?)$/u.test(t))
       out.push(t);
