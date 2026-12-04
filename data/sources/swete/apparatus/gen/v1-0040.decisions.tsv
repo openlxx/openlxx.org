@@ -1,0 +1,6 @@
+book	scan	leaf	line	text	basis
+gen	theoldtestamenti00unknuoft	40	4	(+ ετη 𝐷) 𝐷E	ambiguous: format: kept as printed (𝐷 adds a second ετη); its rows give 𝐷 both readings
+gen	theoldtestamenti00unknuoft	40	2	A¹?ᵐᵍ	image (4x): superscript 1?mg; ? written on the line
+gen	theoldtestamenti00unknuoft	40	11	δυο και εξηκ. και εκατον ετη D	ambiguous: format: printed δυο [και εξηκ.] και εκατον ετη D (letters in brackets lost in D); brackets dropped, as a supplied lemma may not have ] after it
+gen	theoldtestamenti00unknuoft	40	14	(..ηρεστησεν δε Ε.) AD]	ambiguous: format: printed ευηρεστησεν δε Ενωχ τω θεω AD (..ηρεστησεν δε E.)] (D shows only the part in parentheses); the remark moved before the sigla, as the parser takes lemma witnesses only at the end; the abbreviation E. (Ενωχ) written as Greek Ε. so it is not read as codex E
+gen	theoldtestamenti00unknuoft	40	17	{ὀγδοήκοντα} ογδο sup ras Aᵃ?	ambiguous: format: lemma {ὀγδοήκοντα} supplied for ογδο sup ras Aᵃ? (εξ.. A*ᵛⁱᵈ)

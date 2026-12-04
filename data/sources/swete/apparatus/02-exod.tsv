@@ -1,4 +1,534 @@
 book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks	status
+exod	inscr	136	1	1					A	substitution		εξοδος Αιγυπτου		title
+exod	1:1	136	2	1	{πανοικὶ}	1:1	17	πανοικὶ	A	substitution		πανοικια		ok
+exod	1:2	136	3	1	{Λευεί}	1:2	3	Λευεί,	A	substitution		Λευι		ok
+exod	1:2	136	3	2	{Ἰούδας}	1:2	4	Ἰούδας,	A	substitution		Ιουδα		ok
+exod	1:4-5	136	4	1	{Δὰν καὶ Νεφθαλεί ... Ἰωσὴφ δὲ ἦν}	1:4	1-1:5#3	Δὰν καὶ Νεφθαλεί, Γὰδ καὶ Ἀσήρ. Ἰωσὴφ δὲ ἦν	A¹	substitution		Δαν και Νεφθαλι...Ιωσηφ δε ην	sup ras	ok
+exod	1:4-5	136	4	1	{Δὰν καὶ Νεφθαλεί ... Ἰωσὴφ δὲ ἦν}	1:4	1-1:5#3	Δὰν καὶ Νεφθαλεί, Γὰδ καὶ Ἀσήρ. Ἰωσὴφ δὲ ἦν	A*ᵛⁱᵈ	omission	om	Δαν και Νεφθ.		ok
+exod	1:4	136	5	1	Δαν	1:4	1	Δὰν	B¹?ᵃ?ᵇ	substitution		Δ, ν	sup ras	ok
+exod	1:4	136	5	2	Νεφθ.	1:4	3	Νεφθαλεί,	B¹?ᵃ?ᵇ	substitution		Ν, φθ	sup ras	ok
+exod	1:7	136	6	1	{υἱοὶ ... καὶ χυδαῖοι}	1:7	3-9	υἱοὶ Ἰσραὴλ ηὐξήθησαν καὶ ἐπληθύνθησαν καὶ χυδαῖοι	Aᵃ	substitution		υιοι...επληθ. και χυ	in mg et sup ras	ok
+exod	1:7	136	6	2	{κατίσχυον}	1:7	12	κατίσχυον	A	substitution		κατισχυσαν		ok
+exod	1:9	136	7	1	αυτου	1:9	5	αὐτοῦ	A	omission	om	αυτου		ok
+exod	1:9	136	7	2	γενος	1:9	8	γένος	A	substitution		εθνος		ok
+exod	1:10	136	8	1	ουν	1:10	2	οὖν	A	omission	om	ουν		ok
+exod	1:10	136	8	2	πληθυνθη	1:10	7	πληθυνθῇ,	B¹?ᵃ?ᵇ	agrees		πληθῡ	sup ras	ok
+exod	1:10	136	8	3	αν	1:10	10	ἂν	A	substitution		εαν		ok
+exod	1:10	136	8	4	{γῆς}	1:10	26	γῆς.	F	agrees		...γης		ok
+exod	1:11	136	9	1	{ἐπέστησεν}	1:11	2	ἐπέστησεν	F	substitution		επεστησαν		ok
+exod	1:11	136	9	2	{κακώσωσιν}	1:11	8	κακώσωσιν	A	substitution		κακωσουσιν		ok
+exod	1:11	136	9	2	{κακώσωσιν}	1:11	8	κακώσωσιν	F	substitution		κακωσουσιν		ok
+exod	1:11	136	9	3	Πειθω	1:11	21	Πειθὼ	A	substitution		Πιθωμ		ok
+exod	1:11	136	9	3	Πειθω	1:11	21	Πειθὼ	F*	substitution		Πιθωθ		ok
+exod	1:11	136	9	3	Πειθω	1:11	21	Πειθὼ	F¹ᵐᵍ	substitution		Φιθωθ		ok
+exod	1:11	136	9	4	{Ῥαμεσσὴ}	1:11	23	Ῥαμεσσὴ	F	substitution		Ραμεση		ok
+exod	1:12	136	10	1	σφοδρα 2°	1:12	11	σφόδρα·	A*	omission	om	σφοδρα	2° (hab Aᵃ)	ok
+exod	1:12	136	10	2	σφοδρα σφοδρα	1:12	10-11	σφόδρα σφόδρα·	F	omission	om	σφοδρα σφοδρα		ok
+exod	1:14	137	1	1	{πλινθίᾳ}	1:14	15	πλινθίᾳ	Bᵃ?ᵇ?	substitution		πλινθεια		ok
+exod	1:14	137	1	1	{πλινθίᾳ}	1:14	15	πλινθίᾳ	A	substitution		πλινθεια		ok
+exod	1:14	137	1	1	{πλινθίᾳ}	1:14	15	πλινθίᾳ	F	substitution		πλινθεια		ok
+exod	1:15	137	2	1	των Αιγυπτιων	1:15	5-6	τῶν Αἰγυπτίων	F	substitution		Αιγυπτου		ok
+exod	1:15	137	2	2	η	1:15	14	ᾗ	F	omission	om	η		ok
+exod	1:16	137	3	1	{ὦσιν}	1:16	8	ὦσιν	Bᵇ	substitution		ωσι		ok
+exod	1:16	137	3	1	{ὦσιν}	1:16	8	ὦσιν	A	substitution		ωσι		ok
+exod	1:16	137	3	1	{ὦσιν}	1:16	8	ὦσιν	F	substitution		ωσι		ok
+exod	1:17	137	4	1	{Αἰγύπτου}	1:17	15	Αἰγύπτου,	A*	substitution		Αιγυπτουν		ok
+exod	1:19	137	5	1	ετικτον	1:19	23	ἔτικτον.	A*	substitution		εκτον		ok
+exod	1:19	137	5	1	ετικτον	1:19	23	ἔτικτον.	A¹	substitution		τι	superscr	ok
+exod	1:21	137	6	1	επειδη	1:21	1	ἐπειδὴ	Bᵃ?ᵇ?	substitution		επει δε		ok
+exod	1:21	137	6	2	{ἑαυταῖς}	1:21	8	ἑαυταῖς	A	substitution		εαυτοις		ok
+exod	2:1	137	7	1	{Λευεὶ}	2:1	7	Λευεὶ	A	substitution		Λευι	(bis)	ok
+exod	2:1	137	7	1	{Λευεὶ}	2:1	12	Λευεί.	A	substitution		Λευι	(bis)	ok
+exod	2:1	137	7	1	{Λευεὶ}	2:1	7	Λευεὶ	F	substitution		Λευι	(bis)	ok
+exod	2:1	137	7	1	{Λευεὶ}	2:1	12	Λευεί.	F	substitution		Λευι	(bis)	ok
+exod	2:1	137	7	2	ελαβεν	2:1	9	ἔλαβεν	F	addition	+	γυναικα		ok
+exod	2:1	137	7	3	των θυγ. Λ.	2:1	10-12	τῶν θυγατέρων Λευεί.	A	addition	+	και εσχεν αυτην		ok
+exod	2:1	137	7	3	των θυγ. Λ.	2:1	10-12	τῶν θυγατέρων Λευεί.	F	addition	+	και εσχεν αυτην		ok
+exod	2:3	137	8	1	επει δε	2:3	1-2	ἐπεὶ δὲ	B*	substitution		επειδη	(?)	ok
+exod	2:3	137	8	1	επει δε	2:3	1-2	ἐπεὶ δὲ	A	substitution		επειδη δε		ok
+exod	2:3	137	8	2	{ἠδύναντο}	2:3	4	ἠδύναντο	A	substitution		εδυναντο		ok
+exod	2:3	137	8	2	{ἠδύναντο}	2:3	4	ἠδύναντο	F	substitution		εδυναντο		ok
+exod	2:3	137	8	3	{αὐτὸ ἔτι κρύπτειν}	2:3	5-7	αὐτὸ ἔτι κρύπτειν,	A	transposition		ετι κρ. αυτο		ok
+exod	2:3	137	8	3	{αὐτὸ ἔτι κρύπτειν}	2:3	5-7	αὐτὸ ἔτι κρύπτειν,	F	transposition		ετι κρ. αυτο		ok
+exod	2:3	137	8	4	{ἔλαβεν}	2:3	8	ἔλαβεν	F	agrees		ελαβεν		ok
+exod	2:3	137	8	5	αυτω η μ. αυτου	2:3	9-12	αὐτῷ ἡ μήτηρ αὐτοῦ	A	substitution		η μ. αυτω		ok
+exod	2:3	137	8	5	αυτω η μ. αυτου	2:3	9-12	αὐτῷ ἡ μήτηρ αὐτοῦ	F	substitution		αυτω η μ.		ok
+exod	2:3	137	8	6	{θῖβιν}	2:3	13	θῖβιν	B*ᵛⁱᵈ	substitution		θειβην		ok
+exod	2:3	137	8	6	{θῖβιν}	2:3	13	θῖβιν	Bᵃ?ᵇ	substitution		θηβην		ok
+exod	2:3	137	8	6	{θῖβιν}	2:3	13	θῖβιν	A	agrees		θιβιν		ok
+exod	2:3	137	8	6	{θῖβιν}	2:3	13	θῖβιν	F	substitution		θειβ...		ok
+exod	2:3	137	8	7	{ἀσφαλτοπίσσῃ}	2:3	17	ἀσφαλτοπίσσῃ	Bᵃ?ᵇ	substitution		ασφαλτω πισση		ok
+exod	2:4	137	9	1	τι	2:4	8	τί	A	omission	om	τι		ok
+exod	2:5	137	10	1	παρα	2:5	15	παρὰ	A	substitution		επι		ok
+exod	2:5	137	10	2	{θῖβιν}	2:5	21	θῖβιν	B*	substitution		θιβειν		ok
+exod	2:5	137	10	2	{θῖβιν}	2:5	21	θῖβιν	Bᵃ?ᵇ	substitution		θηβην		ok
+exod	2:5	137	10	2	{θῖβιν}	2:5	21	θῖβιν	A	agrees		θιβιν		ok
+exod	2:5	137	10	2	{θῖβιν}	2:5	21	θῖβιν	F	substitution		θειβην		ok
+exod	2:6	137	11	1	{θίβει}	2:6	8	θίβει·	B*	substitution		θειβι		ok
+exod	2:6	137	11	1	{θίβει}	2:6	8	θίβει·	Bᵃ	agrees		θιβει		ok
+exod	2:6	137	11	1	{θίβει}	2:6	8	θίβει·	Bᵇᵛⁱᵈ	substitution		θηβηι		ok
+exod	2:6	137	11	1	{θίβει}	2:6	8	θίβει·	A	agrees		θιβει		ok
+exod	2:6	137	11	1	{θίβει}	2:6	8	θίβει·	F	substitution		θειβει		ok
+exod	2:7	137	12	1	θηλασει	2:7	18	θηλάσει	A	substitution		θηλαθη		ok
+exod	2:8	138	1	1	η δε ειπεν	2:8	1-3	ἡ δὲ εἶπεν	A	addition	+	αυτη		ok
+exod	2:8	138	1	1	η δε ειπεν	2:8	1-3	ἡ δὲ εἶπεν	F	substitution		ειπεν δε αυτη		ok
+exod	2:10	138	2	1	Μωυσην	2:10	21	Μωυσῆν	A	substitution		Μωυση		ok
+exod	2:10	138	2	1	Μωυσην	2:10	21	Μωυσῆν	F	substitution		Μωυση		ok
+exod	2:10	138	2	2	αυτον ανειλομην (ανιλ. B* ανειλ. Bᵃ?ᵇ)	2:10	26-27	αὐτὸν ἀνειλόμην.	A	transposition		ανειλομην αυτον		ok
+exod	2:10	138	2	2	αυτον ανειλομην (ανιλ. B* ανειλ. Bᵃ?ᵇ)	2:10	26-27	αὐτὸν ἀνειλόμην.	F	substitution		ανειλαμην αυτον		ok
+exod	2:10	138	2	2	αυτον ανειλομην (ανιλ. B* ανειλ. Bᵃ?ᵇ)	2:10	27	ἀνειλόμην.	B*	substitution		ανιλ.		ok
+exod	2:10	138	2	2	αυτον ανειλομην (ανιλ. B* ανειλ. Bᵃ?ᵇ)	2:10	27	ἀνειλόμην.	Bᵃ?ᵇ	agrees		ανειλ.		ok
+exod	2:11	138	3	1	των εαυτου αδ.	2:11	31-33	τῶν ἑαυτοῦ ἀδελφῶν	A	substitution		των αδ. αυτου		ok
+exod	2:11	138	3	1	των εαυτου αδ.	2:11	31-33	τῶν ἑαυτοῦ ἀδελφῶν	F	substitution		των αδ. αυτου		ok
+exod	2:13	138	4	1	{Ἐβραίους διαπληκτιζομένους}	2:13	10-11	Ἐβραίους διαπληκτιζομένους,	Aᵃ	agrees		Εβραιους διαπληκτιζο	sup ras circ 11 litt	ok
+exod	2:13	138	4	1	{Ἐβραίους διαπληκτιζομένους}	2:13	10-11	Ἐβραίους διαπληκτιζομένους,	A*ᵛⁱᵈ	omission	om	Εβραιους		ok
+exod	2:13	138	4	2	συ	2:13	18	σὺ	A	omission	om	συ		ok
+exod	2:13	138	4	2	συ	2:13	18	σὺ	F	omission	om	συ		ok
+exod	2:14	138	5	1	και 1°	2:14	8	καὶ	F	substitution		η		ok
+exod	2:14	138	5	2	μη	2:14	12	μὴ	A	substitution		η		ok
+exod	2:14	138	5	2	μη	2:14	12	μὴ	F	substitution		η		ok
+exod	2:14	138	5	3	εχθες (χθες Bᵃᵇ) τον Αιγ.	2:14	20-22	ἐχθὲς τὸν Αἰγύπτιον;	A	substitution		τον Αιγ. χθες		ok
+exod	2:14	138	5	3	εχθες (χθες Bᵃᵇ) τον Αιγ.	2:14	20-22	ἐχθὲς τὸν Αἰγύπτιον;	F	transposition		τον Αιγ. εχθες		ok
+exod	2:14	138	5	3	εχθες (χθες Bᵃᵇ) τον Αιγ.	2:14	20	ἐχθὲς	Bᵃᵇ	substitution		χθες		ok
+exod	2:15	138	6	1	ωκησεν	2:15	18	ᾤκησεν	A	substitution		κατωκησεν		ok
+exod	2:15	138	6	1	ωκησεν	2:15	18	ᾤκησεν	F	substitution		κατωκησεν		ok
+exod	2:16	138	7	1	του π. αυτων Ιοθορ 1°	2:16	11-14	τοῦ πατρὸς αὐτῶν Ἰοθόρ·	A	transposition		Ιοθορ του π. αυτων		ok
+exod	2:16	138	7	1	του π. αυτων Ιοθορ 1°	2:16	11-14	τοῦ πατρὸς αὐτῶν Ἰοθόρ·	F	transposition		Ιοθορ του π. αυτων		ok
+exod	2:16	138	7	2	δεξαμενας	2:16	21	δεξαμενάς,	F¹ᵐᵍ	substitution		ποτιστρας		ok
+exod	2:16	138	7	3	του π. αυτων Ιοθορ 2°	2:16	25-28	τοῦ πατρὸς αὐτῶν Ἰοθόρ.	A*	omission	om	Ιοθορ	(hab Aᶜ)	ok
+exod	2:16	138	7	3	του π. αυτων Ιοθορ 2°	2:16	25-28	τοῦ πατρὸς αὐτῶν Ἰοθόρ.	F	omission	om	Ιοθορ	(hab Aᶜ)	ok
+exod	2:17	138	8	1	{ἐξέβαλλον}	2:17	5	ἐξέβαλλον	A	substitution		εξεβαλον		ok
+exod	2:17	138	8	1	{ἐξέβαλλον}	2:17	5	ἐξέβαλλον	F	substitution		εξεβαλον		ok
+exod	2:17	138	8	2	και ηντλησεν αυταις	2:17	12-14	καὶ ἤντλησεν αὐταῖς	A	omission	om	και ηντλησεν αυταις		ok
+exod	2:17	138	8	2	και ηντλησεν αυταις	2:17	12-14	καὶ ἤντλησεν αὐταῖς	F	omission	om	και ηντλησεν αυταις		ok
+exod	2:18	138	9	1	Ραγουηλ	2:18	4	Ῥαγουὴλ	A	substitution		Ιοθορ		ok
+exod	2:18	138	9	2	δια τι	2:18	12-13	Διὰ τί	A	substitution		τι οτι		ok
+exod	2:18	138	9	2	δια τι	2:18	12-13	Διὰ τί	F	substitution		τι οτι		ok
+exod	2:19	138	10	1	αι δε	2:19	1-2	αἱ δὲ	B	addition	pr		ras (respond in mg ras)	ok
+exod	2:19	138	10	2	{εἶπαν}	2:19	3	εἶπαν	A	substitution		ειπον		ok
+exod	2:19	138	10	2	{εἶπαν}	2:19	3	εἶπαν	F	substitution		ειπον		ok
+exod	2:19	138	10	3	ανθρωπος	2:19	4	Ἄνθρωπος	F	addition	+	ανθρωπος		ok
+exod	2:19	138	10	4	ημων	2:19	18	ἡμῶν.	A	omission	om	ημων		ok
+exod	2:19	138	10	4	ημων	2:19	18	ἡμῶν.	F	omission	om	ημων		ok
+exod	2:20	138	11	1	και 1°	2:20	7	Καὶ	A	omission	om	και	1°	ok
+exod	2:20	138	11	1	και 1°	2:20	7	Καὶ	F	omission	om	και	1°	ok
+exod	2:20	139	1	1	ινα τι	2:20	11-12	ἵνα τί	Bᵃᵇ	addition	+	ουτως		ok
+exod	2:20	139	1	1	ινα τι	2:20	11-12	ἵνα τί	A	addition	+	ουτως		ok
+exod	2:20	139	1	1	ινα τι	2:20	11-12	ἵνα τί	F	addition	+	ουτως		ok
+exod	2:21	139	2	1	{ἐξέδοτο}	2:21	8	ἐξέδοτο	A	substitution		εξεδετο		ok
+exod	2:21	139	2	2	{Μωυσῇ}	2:21	13	Μωυσῇ	A	substitution		Μωυσει		ok
+exod	2:22	139	3	1	Μωυσης	2:22	11	Μωυσῆς	A	omission	om	Μωυσης		ok
+exod	2:22	139	3	1	Μωυσης	2:22	11	Μωυσῆς	F	omission	om	Μωυσης		ok
+exod	2:22	139	3	2	οτι	2:22	17	Ὅτι	A	omission	om	οτι		ok
+exod	2:22	139	3	3	αλλοτρια	2:22	22	ἀλλοτρίᾳ.	F	addition	+	το δε ονομα του δευτερου εκαλεσεν Ελιεζερ ο γαρ θεος του πατρος μου βοηθος μου· και ερρυσατο με εκ χειρος Φαραω·		ok
+exod	2:23	139	4	1	{κατεστέναξαν}	2:23	13	κατεστέναξαν	F	substitution		κατεστεναζον		ok
+exod	2:24	139	5	1	{Ἰσαὰκ}	2:24	19	Ἰσαὰκ	B	substitution		Ισακ		ok
+exod	2:25	139	6	1	επιδεν	2:25	2	ἔπιδεν	Bᵃᵇ	substitution		επειδεν		ok
+exod	2:25	139	6	1	επιδεν	2:25	2	ἔπιδεν	A	substitution		εισιδεν		ok
+exod	2:25	139	6	1	επιδεν	2:25	2	ἔπιδεν	F	substitution		εισειδεν		ok
+exod	3:1	139	7	1	ηγαγεν	3:1	15	ἤγαγεν	A	substitution		ηγεν		ok
+exod	3:1	139	7	1	ηγαγεν	3:1	15	ἤγαγεν	F	substitution		ηγεν		ok
+exod	3:2	139	8	1	αυτω	3:2	3	αὐτῷ	F	omission	om	αυτω		ok
+exod	3:2	139	8	2	εν πυρι φλογος	3:2	6-8	ἐν πυρὶ φλογὸς	A	substitution		εν φλογι πυρος		ok
+exod	3:2	139	8	2	εν πυρι φλογος	3:2	6-8	ἐν πυρὶ φλογὸς	F	substitution		εν φλογι πυρος		ok
+exod	3:2	139	8	2	εν πυρι φλογος	3:2	6-8	ἐν πυρὶ φλογὸς	F	substitution		φλογει		ok
+exod	3:3	139	9	1	οτι	3:3	11	ὅτι	A	addition	pr	τι		ok
+exod	3:3	139	9	1	οτι	3:3	11	ὅτι	F	addition	pr	τι		ok
+exod	3:4	139	10	1	{ἴδεν}	3:4	3	ἴδεν	F	substitution		ειδεν		ok
+exod	3:4	139	10	2	αυτον	3:4	9	αὐτὸν	F*	omission	om	αυτον	(hab F¹ᵐᵍ)	ok
+exod	3:5	139	11	1	ο δε ειπεν	3:5	1-3	ὁ δὲ εἶπεν	A	substitution		και ειπεν		ok
+exod	3:5	139	11	1	ο δε ειπεν	3:5	1-3	ὁ δὲ εἶπεν	F	substitution		και ειπεν		ok
+exod	3:5	139	11	2	συ	3:5	19	σὺ	A	omission	om	συ		ok
+exod	3:6	139	12	1	και ειπεν	3:6	1-2	καὶ εἶπεν	A	addition	+	αυτω		ok
+exod	3:6	139	12	1	και ειπεν	3:6	1-2	καὶ εἶπεν	F	addition	+	αυτω		ok
+exod	3:6	139	12	2	θεος 2°	3:6	10	θεὸς	A	addition	pr	ο		ok
+exod	3:7	139	13	1	{ἴδον}	3:7	7	ἴδον	F	substitution		ειδον		ok
+exod	3:8	139	14	1	εξελεσθαι	3:8	3	ἐξελέσθαι	F	addition	pr	του		ok
+exod	3:8	139	14	2	και εισαγαγειν αυτους	3:8	15-17	καὶ εἰσαγαγεῖν αὐτοὺς	A	omission	om	και εισαγαγειν αυτους		ok
+exod	3:8	139	14	2	και εισαγαγειν αυτους	3:8	15-17	καὶ εἰσαγαγεῖν αὐτοὺς	F	omission	om	και εισαγαγειν αυτους		ok
+exod	3:8	140	1	1	και Γεργ. και Ευ.	3:8	40-43	καὶ Γεργεσαίων καὶ Εὑαίων	A	transposition		και Ευ. και Γεργ.		ok
+exod	3:8	140	1	1	και Γεργ. και Ευ.	3:8	40-43	καὶ Γεργεσαίων καὶ Εὑαίων	F	transposition		και Ευ. και Γεργ.		ok
+exod	3:9	140	2	1	με	3:9	10	μέ,	Fᵛⁱᵈ	omission	om	με		ok
+exod	3:9	140	2	2	καγω	3:9	11	κἀγὼ	A	substitution		και εγω		ok
+exod	3:9	140	2	2	καγω	3:9	11	κἀγὼ	F	substitution		και εγω		ok
+exod	3:11	140	3	1	{ἐγὼ ὅτι πορεύσομαι}	3:11	9-11	ἐγὼ ὅτι πορεύσομαι	Aᵃ	agrees		εγω οτι πορευ	sup ras 8 litt	ok
+exod	3:11	140	3	2	εγω	3:11	9	ἐγὼ	A*ᵛⁱᵈ	omission	om	εγω		ok
+exod	3:11	140	3	2	εγω	3:11	9	ἐγὼ	F*	omission	om	εγω		ok
+exod	3:12	140	4	1	ο θεος Μωυσει λεγων	3:12	3-6	ὁ θεὸς Μωυσεῖ λέγων	A	omission	om	ο θεος Μωυσει λεγων		ok
+exod	3:12	140	4	1	ο θεος Μωυσει λεγων	3:12	3-6	ὁ θεὸς Μωυσεῖ λέγων	F	omission	om	ο θεος Μωυσει λεγων		ok
+exod	3:12	140	4	2	εξαποστελω	3:12	19	ἐξαποστελῶ·	A	substitution		αποστελλω		ok
+exod	3:12	140	4	2	εξαποστελω	3:12	19	ἐξαποστελῶ·	F	substitution		αποστελλω		ok
+exod	3:12	140	4	3	{ἐξαγαγεῖν σε}	3:12	22-23	ἐξαγαγεῖν σε	A	transposition		σε εξαγαγειν		ok
+exod	3:12	140	4	3	{ἐξαγαγεῖν σε}	3:12	22-23	ἐξαγαγεῖν σε	F	transposition		σε εξαγαγειν		ok
+exod	3:12	140	4	4	μου	3:12	26	μου	A*	omission	om	μου	(hab Aᶜ?ᵐᵍ)	ok
+exod	3:13	140	5	1	{ἐξελεύσομαι}	3:13	9	ἐξελεύσομαι	A	substitution		ελευσομαι		ok
+exod	3:13	140	5	1	{ἐξελεύσομαι}	3:13	9	ἐξελεύσομαι	F	substitution		ελευσομαι		ok
+exod	3:13	140	5	2	{ἡμῶν}	3:13	22	ἡμῶν	A	substitution		υμων		ok
+exod	3:13	140	5	2	{ἡμῶν}	3:13	22	ἡμῶν	F	substitution		υμων		ok
+exod	3:13	140	5	3	{ἐρωτήσουσιν}	3:13	27	ἐρωτήσουσίν	F	substitution		ερωτησωσιν		ok
+exod	3:14	140	6	1	λεγων	3:14	7	λέγων	A	omission	om	λεγων		ok
+exod	3:14	140	6	1	λεγων	3:14	7	λέγων	F	omission	om	λεγων		ok
+exod	3:15	140	7	1	{ὁ θεὸς πάλιν}	3:15	3-5	ὁ θεὸς πάλιν	F	transposition		παλιν ο θεος		ok
+exod	3:15	140	7	2	γενεων	3:15	38	γενεῶν	A	omission	om	γενεων		ok
+exod	3:16	140	8	1	ουν	3:16	2	οὖν	A	omission	om	ουν		ok
+exod	3:16	140	8	1	ουν	3:16	2	οὖν	F	omission	om	ουν		ok
+exod	3:16	140	8	2	{συνάγαγε ... υἱῶν}	3:16	3-7	συνάγαγε τὴν γερουσίαν τῶν υἱῶν	Aᵃ	agrees		συ|ναγαγε...υιων	in mg et sup ras	ok
+exod	3:17	140	9	1	ειπεν	3:17	2	εἶπεν	A	substitution		ειπα		ok
+exod	3:17	140	9	1	ειπεν	3:17	2	εἶπεν	F	substitution		ειπον		ok
+exod	3:17	140	9	2	Αμ. και Φερ. και Γεργ. και Ευ.	3:17	18-24	Ἀμορραίων καὶ Φερεζαίων καὶ Γεργεσαίων καὶ Εὑαίων	F	transposition		Ευ. και Αμ. και Φερ. και Γεργ.		ok
+exod	3:18	140	10	1	Ισραηλ	3:18	12	Ἰσραὴλ	F	addition	pr	των υιων		ok
+exod	3:18	140	10	2	Φαραω	3:18	14	Φαραὼ	F	omission	om	Φαραω		ok
+exod	3:18	140	10	3	ο θεος	3:18	21-22	Ὁ θεὸς	F	addition	pr	Κυριος		ok
+exod	3:18	140	10	4	πορευσωμεθα	3:18	27	πορευσώμεθα	B*	agrees				ok
+exod	3:18	140	10	4	πορευσωμεθα	3:18	27	πορευσώμεθα	A	agrees				ok
+exod	3:18	140	10	4	πορευσωμεθα	3:18	27	πορευσώμεθα	Bᵃᵇ	substitution		πορευσομεθα		ok
+exod	3:18	140	10	4	πορευσωμεθα	3:18	27	πορευσώμεθα	F	substitution		πορευσομεθα		ok
+exod	3:18	140	10	5	τω θεω	3:18	37-38	τῷ θεῷ	F	addition	pr	κυριω		ok
+exod	3:19	140	11	1	{προήσεται}	3:19	6	προήσεται	F	substitution		προσησεται		ok
+exod	3:20	141	1	1	την χειρα	3:20	3-4	τὴν χεῖρα	F	addition	+	μου		ok
+exod	3:20	141	1	2	{πᾶσι}	3:20	9	πᾶσι	A	substitution		πασιν		ok
+exod	3:21	141	2	1	τουτω	3:21	6	τούτῳ	F	substitution		μου		ok
+exod	3:21	141	2	2	εναντιον	3:21	7	ἐναντίον	F	substitution		ενωπιον		ok
+exod	3:21	141	2	3	κενοι	3:21	15	κενοί·	A	substitution		καινοι		ok
+exod	3:22	141	3	1	αιτησει	3:22	1	αἰτήσει	F	addition	pr	αλλα		ok
+exod	3:22	141	3	2	{ἀργυρᾶ}	3:22	9	ἀργυρᾶ	F	substitution		αργυρι		ok
+exod	3:22	141	3	3	{θυγατέρας ὑμῶν}	3:22	23-24	θυγατέρας ὑμῶν·	A	agrees		θυγα|τερας υμων	in mg et sup ras	ok
+exod	3:22	141	3	3	{θυγατέρας ὑμῶν}	3:22	23-24	θυγατέρας ὑμῶν·	A*ᵛⁱᵈ	omission	om	υμων		ok
+exod	3:22	141	3	4	σκυλευσατε	3:22	26	σκυλεύσατε	A	substitution		συσκευασεται		ok
+exod	3:22	141	3	4	σκυλευσατε	3:22	26	σκυλεύσατε	F	substitution		συσκευασατε		ok
+exod	4:1	141	4	1	εαν	4:1	6	Ἐὰν	A	addition	+	ουν		ok
+exod	4:1	141	4	1	εαν	4:1	6	Ἐὰν	F	addition	+	ουν		ok
+exod	4:1	141	4	2	ο θεος	4:1	21-22	ὁ θεός,	A	addition	pr	κ̅ς̅		ok
+exod	4:2	141	5	1	κυριος	4:2	4	Κύριος	F	substitution		ο θεος		ok
+exod	4:2	141	5	2	εστιν το	4:2	7-8	ἐστιν τὸ	F	omission	om	εστιν το		ok
+exod	4:4	141	6	1	εκτεινως ουν				F	substitution		και εκτεινας		unmatched
+exod	4:5	141	7	1	σοι 1°	4:5	3	σοι	Bᵃᵇ	omission	om	σοι	1°	ok
+exod	4:5	141	7	2	ο θεος	4:5	7-8	ὁ θεὸς	A	addition	pr	κ̅ς̅		ok
+exod	4:5	141	7	2	ο θεος	4:5	7-8	ὁ θεὸς	F	addition	pr	κ̅ς̅		ok
+exod	4:6	141	8	1	εισενεγκον	4:6	6	Εἰσένεγκον	A	substitution		εισενεγκαι		ok
+exod	4:6	141	8	1	εισενεγκον	4:6	6	Εἰσένεγκον	F	substitution		εισενεγκε		ok
+exod	4:6	141	8	2	εισηνεγκεν	4:6	15	εἰσήνεγκεν	Bᵃ?ᵇ	substitution		εισενεγκεν		ok
+exod	4:6	141	8	3	την χ. αυτου 2°	4:6	25-27	τὴν χεῖρα αὐτοῦ	F	substitution		αυτην		ok
+exod	4:6	141	8	4	η χ. αυτου	4:6	34-36	ἡ χεὶρ αὐτοῦ	A	substitution		η χ. Μωυσεως		ok
+exod	4:7	141	9	1	{καὶ εἶπεν πάλιν}	4:7	1-3	καὶ εἶπεν πάλιν	Bᵇ	agrees		και ειπεν· παλιν		ok
+exod	4:7	141	9	1	{καὶ εἶπεν πάλιν}	4:7	1-3	καὶ εἶπεν πάλιν	F	agrees		και ειπεν· παλιν		ok
+exod	4:7	141	9	2	εισενεγκον	4:7	4	Εἰσένεγκον	A	substitution		εισενεγκαι		ok
+exod	4:7	141	9	2	εισενεγκον	4:7	4	Εἰσένεγκον	F	substitution		εισενεγκε		ok
+exod	4:7	141	9	3	την χειρα 2°	4:7	14-15	τὴν χεῖρα	A	addition	+	αυτου		ok
+exod	4:7	141	9	4	αυτην	4:7	22	αὐτὴν	F	substitution		την χειρα		ok
+exod	4:7	141	9	5	εκ του κολπου	4:7	23-25	ἐκ τοῦ κόλπου	F	substitution		εις τον κολπον		ok
+exod	4:7	141	9	6	απεκατεστη	4:7	29	ἀπεκατέστη	B*	agrees				ok
+exod	4:7	141	9	6	απεκατεστη	4:7	29	ἀπεκατέστη	A	agrees				ok
+exod	4:7	141	9	6	απεκατεστη	4:7	29	ἀπεκατέστη	Bᵃ?ᵇ	substitution		αποκατεστη		ok
+exod	4:7	141	9	6	απεκατεστη	4:7	29	ἀπεκατέστη	F	substitution		απ.κατεστη		ok
+exod	4:7	141	9	7	αυτης	4:7	35	αὐτῆς·	A	substitution		αυτου		ok
+exod	4:7	141	9	7	αυτης	4:7	35	αὐτῆς·	F	substitution		αυτου		ok
+exod	4:8	141	10	1	εισακουσωσιν	4:8	7	εἰσακούσωσιν	F	substitution		ακουσωσιν		ok
+exod	4:8	141	10	2	πιστευουσιν				A	substitution		πιστευσωσιν		unmatched
+exod	4:8	141	10	3	εσχατου	4:8	21	ἐσχάτου.	F	substitution		δευτερου		ok
+exod	4:10	142	1	1	Κυριον	4:10	5	Κύριον	A	substitution		τον θεον		ok
+exod	4:10	142	1	2	ουχ ικανος	4:10	8-9	οὐχ ἱκανός	F	substitution		ουκ ευλογος		ok
+exod	4:10	142	1	3	προ 1°	4:10	11	πρὸ	F	substitution		προς		ok
+exod	4:10	142	1	4	{ἐχθὲς}	4:10	13	ἐχθὲς	Bᵇ	substitution		χθες		ok
+exod	4:10	142	1	5	ουδε 1°	4:10	14	οὐδὲ	A	substitution		και		ok
+exod	4:10	142	1	6	{ἤρξω}	4:10	22	ἤρξω	F	substitution		ηρξαι		ok
+exod	4:10	142	1	7	ισχνοφ.	4:10	27	ἰσχνόφωνος	F*	substitution		ιχνοφ.		ok
+exod	4:10	142	1	7	ισχνοφ.	4:10	27	ἰσχνόφωνος	F¹	substitution		σ	ins	ok
+exod	4:10	142	1	8	βραδυγλ.	4:10	29	βραδύγλωσσος	Aᵃ	agrees		βραδ	sup ras 3 litt	ok
+exod	4:11	142	2	1	προς Μωυσην	4:11	4-5	πρὸς Μωυσῆν	A	substitution		τω Μωυσει		ok
+exod	4:11	142	2	2	ο θεος	4:11	21-22	ὁ θεός;	A	addition	pr	κ̅ς̅		ok
+exod	4:11	142	2	2	ο θεος	4:11	21-22	ὁ θεός;	F	addition	pr	κ̅ς̅		ok
+exod	4:12	142	3	1	{συμβιβάσω}	4:12	11	συμβιβάσω	F	substitution		συμβιβω		ok
+exod	4:12	142	3	2	ο	4:12	13	ὃ	A	substitution		α		ok
+exod	4:12	142	3	2	ο	4:12	13	ὃ	F	substitution		α		ok
+exod	4:13	142	4	1	Μωυσης	4:13	3	Μωυσῆς	F	omission	om	Μωυσης		ok
+exod	4:13	142	4	2	{προχείρισαι}	4:13	6	προχείρισαι	A	substitution		προχειρησαι		ok
+exod	4:13	142	4	2	{προχείρισαι}	4:13	6	προχείρισαι	F	substitution		προχειρησαι		ok
+exod	4:13	142	4	3	δυναμενον αλλον	4:13	7-8	δυνάμενον ἄλλον	B	agrees				ok
+exod	4:13	142	4	3	δυναμενον αλλον	4:13	7-8	δυνάμενον ἄλλον	A*	agrees				ok
+exod	4:13	142	4	3	δυναμενον αλλον	4:13	7-8	δυνάμενον ἄλλον	Aᵃ?	transposition		αλλον δυν.		ok
+exod	4:13	142	4	3	δυναμενον αλλον	4:13	7-8	δυνάμενον ἄλλον	F	transposition		αλλον δυν.		ok
+exod	4:14	142	5	1	ουκ	4:14	8	Οὐκ	Bᵃ?ᵇ	agrees				ok
+exod	4:14	142	5	1	ουκ	4:14	8	Οὐκ	A	agrees				ok
+exod	4:14	142	5	1	ουκ	4:14	8	Οὐκ	F	agrees				ok
+exod	4:14	142	5	1	ουκ	4:14	8	Οὐκ	B*	substitution		ουχ		ok
+exod	4:14	142	5	2	{Λευείτης}	4:14	15	Λευείτης;	A	substitution		Λευιτης		ok
+exod	4:14	142	5	2	{Λευείτης}	4:14	15	Λευείτης;	F	substitution		Λευιτης		ok
+exod	4:14	142	5	3	{ἰδών}	4:14	30	ἰδών	F	substitution		ειδων		ok
+exod	4:15	142	6	1	{καὶ ἐγὼ ... στόμα αὐτοῦ}	4:15	14-23	καὶ ἐγὼ ἀνοίξω τὸ στόμα σου καὶ τὸ στόμα αὐτοῦ,	B¹?ᵐᵍⁱⁿᶠ	agrees		και εγω...στομα αυτου		ok
+exod	4:16	142	7	1	αυτος σοι λαλησει	4:16	2-4	αὐτός σοι λαλήσει	B*	agrees				ok
+exod	4:16	142	7	1	αυτος σοι λαλησει	4:16	2-4	αὐτός σοι λαλήσει	B?	substitution		αυτος σοι προσλαλησει		ok
+exod	4:16	142	7	1	αυτος σοι λαλησει	4:16	2-4	αὐτός σοι λαλήσει	A	substitution		αυτος σοι προσλαλησει		ok
+exod	4:16	142	7	1	αυτος σοι λαλησει	4:16	2-4	αὐτός σοι λαλήσει	F	transposition		λαλησει αυτος σοι		ok
+exod	4:16	142	7	2	προς τον λαον	4:16	5-7	πρὸς τὸν λαόν,	F	addition	pr	τα		ok
+exod	4:16	142	7	3	εση	4:16	16	ἔσῃ	B*ᵛⁱᵈᶜ	agrees				ok
+exod	4:16	142	7	3	εση	4:16	16	ἔσῃ	A	agrees				ok
+exod	4:16	142	7	3	εση	4:16	16	ἔσῃ	F	agrees				ok
+exod	4:16	142	7	3	εση	4:16	16	ἔσῃ	Bᵃᵇ	substitution		εσει		ok
+exod	4:16	142	7	4	προς τον θεον	4:16	18-20	πρὸς τὸν θεόν.	F	substitution		προς τος τον θ.		ok
+exod	4:17	142	8	1	την στραφ. εις οφιν	4:17	5-8	τὴν στραφεῖσαν εἰς ὄφιν	F*	omission	om	την στραφ. εις οφιν	(hab Fᵃ?ᵐᵍ)	ok
+exod	4:18	142	9	1	{ἀπέστρεψεν}	4:18	5	ἀπέστρεψεν	A	substitution		επεστρεψεν		ok
+exod	4:18	142	9	2	λεγει	4:18	12	λέγει	F	substitution		ειπεν αυτω		ok
+exod	4:18	142	9	3	τους 2°	4:18	20	τοὺς	F	substitution		του		ok
+exod	4:18	142	9	4	ει	4:18	25	εἰ	Bᵃ?ᵇ	agrees				ok
+exod	4:18	142	9	4	ει	4:18	25	εἰ	A	agrees				ok
+exod	4:18	142	9	4	ει	4:18	25	εἰ	F	agrees				ok
+exod	4:18	142	9	4	ει	4:18	25	εἰ	B*	substitution		η		ok
+exod	4:18	142	9	5	Μωυση	4:18	31	Μωυσῇ	F	addition	pr	τω		ok
+exod	4:19	142	10	1	{σου τὴν ψυχήν}	4:19	17-19	σου τὴν ψυχήν.	F	transposition		την ψυχην σου		ok
+exod	4:20	142	11	1	{ἐπέστρεψεν}	4:20	15	ἐπέστρεψεν	F	substitution		απεστρεψεν		ok
+exod	4:20	142	11	2	τη χειρι	4:20	28-29	τῇ χειρὶ	A	omission	om	τη		ok
+exod	4:21	143	1	1	την καρδιαν αυτου	4:21	29-31	τὴν καρδίαν αὐτοῦ,	B	agrees				ok
+exod	4:21	143	1	1	την καρδιαν αυτου	4:21	29-31	τὴν καρδίαν αὐτοῦ,	F¹ᵐᵍ	agrees				ok
+exod	4:21	143	1	1	την καρδιαν αυτου	4:21	29-31	τὴν καρδίαν αὐτοῦ,	A	transposition		αυτου την καρδ.		ok
+exod	4:21	143	1	1	την καρδιαν αυτου	4:21	29-31	τὴν καρδίαν αὐτοῦ,	F*	substitution		την καρδ. Φαραω		ok
+exod	4:21	143	1	2	εξαποστειλη	4:21	35	ἐξαποστείλῃ	Aᵃ	agrees		η	sup ras	ok
+exod	4:21	143	1	3	{τὸν λαόν}	4:21	36-37	τὸν λαόν.	Bᵃᵇ	agrees		τον λαον	sup ras	ok
+exod	4:23	143	2	1	ει μεν ουν μη β. (βουλη A)	4:23	11-15	εἰ μὲν οὖν μὴ βούλει	F	substitution		συ δε ουκ εβουλου		ok
+exod	4:23	143	2	1	ει μεν ουν μη β. (βουλη A)	4:23	15	βούλει	A	substitution		βουλη		ok
+exod	4:23	143	2	2	αυτους	4:23	17	αὐτούς,	F	substitution		αυτον		ok
+exod	4:23	143	2	3	αποκτεννω	4:23	21	ἀποκτέννω	A	substitution		αποκτενω		ok
+exod	4:23	143	2	3	αποκτεννω	4:23	21	ἀποκτέννω	F	substitution		αποκτενω		ok
+exod	4:24	143	3	1	Κυριου	4:24	12	Κυρίου,	F	omission	om	Κυριου		ok
+exod	4:24	143	3	2	{αὐτὸν ἀποκτεῖναι}	4:24	15-16	αὐτὸν ἀποκτεῖναι.	F	substitution		αποκτειναυτον		ok
+exod	4:25	143	4	1	ποδας	4:25	15	πόδας	F	addition	+	αυτου		ok
+exod	4:25	143	4	2	του παιδιου μου	4:25	23-25	τοῦ παιδίου μου.	A	addition	+	και απηλθεν απ αυτου διοτι ειπεν εστη το αιμα της περιτομης του παιδιου		ok
+exod	4:25	143	4	2	του παιδιου μου	4:25	23-25	τοῦ παιδίου μου.	F	addition	+	και απηλθεν απ αυτου διοτι ειπεν εστη το αιμα της περιτομης του παιδιου		ok
+exod	4:25	143	4	2	του παιδιου μου	4:25	23-25	τοῦ παιδίου μου.	F	addition	+	μου		ok
+exod	4:27	143	5	1	{Μωσεῖ}	4:27	9	Μωσεῖ	A	substitution		Μωυσει		ok
+exod	4:27	143	5	1	{Μωσεῖ}	4:27	9	Μωσεῖ	F	substitution		Μωυση		ok
+exod	4:27	143	5	2	κατεφιλησαν αλληλους	4:27	24-25	κατεφίλησαν ἀλλήλους.	F	substitution		κατεφιλησεν αυτον		ok
+exod	4:28	143	6	1	τω Ααρων	4:28	4-5	τῷ Ἀαρὼν	A	omission	om	τω		ok
+exod	4:28	143	6	1	τω Ααρων	4:28	4-5	τῷ Ἀαρὼν	F	omission	om	τω		ok
+exod	4:28	143	6	2	ρηματα	4:28	15	ῥήματα	A	substitution		σημεια		ok
+exod	4:28	143	6	2	ρηματα	4:28	15	ῥήματα	F	substitution		σημεια		ok
+exod	4:29	143	7	1	την γερουσιαν	4:29	8-9	τὴν γερουσίαν	F	addition	pr	πασαν		ok
+exod	4:30	143	8	1	ο θεος	4:30	10-11	ὁ θεὸς	B	agrees				ok
+exod	4:30	143	8	1	ο θεος	4:30	10-11	ὁ θεὸς	A	agrees				ok
+exod	4:30	143	8	1	ο θεος	4:30	10-11	ὁ θεὸς	F¹ᵐᵍ	agrees				ok
+exod	4:30	143	8	1	ο θεος	4:30	10-11	ὁ θεὸς	F*	substitution		Κυριος		ok
+exod	4:31	143	9	1	ο θεος	4:31	9-10	ὁ θεὸς	F	substitution		κυριος		ok
+exod	4:31	143	9	2	{εἶδεν}	4:31	16	εἶδεν	A	substitution		ιδεν		ok
+exod	4:31	143	9	3	κυψας δε	4:31	20-21	κύψας δὲ	F	substitution		και κυψας		ok
+exod	5:1	143	10	1	αυτω	5:1	12	αὐτῷ	F	substitution		προς Φαραω		ok
+exod	5:1	143	10	2	{μοι ἑορτάσωσιν}	5:1	24-25	μοι ἑορτάσωσιν	A	transposition		εορτασωσιν μοι		ok
+exod	5:1	143	10	2	{μοι ἑορτάσωσιν}	5:1	24-25	μοι ἑορτάσωσιν	F	transposition		εορτασωσιν μοι		ok
+exod	5:2	143	11	1	τις εστιν	5:2	4-5	Τίς ἐστιν	A	addition	+	θ̅ς̅		ok
+exod	5:3	143	12	1	{προσκέκληται}	5:3	8	προσκέκληται	F	substitution		επροσκεκληται		ok
+exod	5:3	143	12	2	ημας	5:3	9	ἡμᾶς·	F	substitution		ημι[ν]		ok
+exod	5:3	143	12	3	τω θεω	5:3	20-21	τῷ θεῷ	F	addition	pr	κυριω		ok
+exod	5:3	143	12	4	{συναντήσῃ}	5:3	25	συναντήσῃ	A	substitution		συναντησει		ok
+exod	5:3	143	12	4	{συναντήσῃ}	5:3	25	συναντήσῃ	F	substitution		συναντησει		ok
+exod	5:3	143	12	5	φονος	5:3	29	φόνος.	Aᵃ	agrees		ν	sup ras	ok
+exod	5:3	143	12	5	φονος	5:3	29	φόνος.	A*ᵛⁱᵈ	substitution		φοβος		ok
+exod	5:4	143	13	1	μου	5:4	15	μου	F	omission	om	μου		ok
+exod	5:5	144	1	1	{πολυπληθεῖ}	5:5	6	πολυπληθεῖ	Bᵃᵛⁱᵈ	substitution		πολυ· πλ.		ok
+exod	5:5	144	1	2	ο λαος	5:5	7-8	ὁ λαός·	A	addition	+	της γης		ok
+exod	5:5	144	1	2	ο λαος	5:5	7-8	ὁ λαός·	F	addition	+	της γης		ok
+exod	5:7	144	2	1	προστεθησεται	5:7	2	προστεθήσεται	B	agrees				ok
+exod	5:7	144	2	1	προστεθησεται	5:7	2	προστεθήσεται	F	agrees				ok
+exod	5:7	144	2	1	προστεθησεται	5:7	2	προστεθήσεται	A	substitution		προστεθησεσθαι		ok
+exod	5:7	144	2	2	την πλινθουργιαν (πλινθουργειαν F)	5:7	8-9	τὴν πλινθουργίαν	A*	omission	om	την	(superscr A¹)	ok
+exod	5:7	144	2	2	την πλινθουργιαν (πλινθουργειαν F)	5:7	9	πλινθουργίαν	F	substitution		πλινθουργειαν		ok
+exod	5:7	144	2	3	{ἐχθὲς}	5:7	11	ἐχθὲς	Bᵇ	substitution		χθες		ok
+exod	5:7	144	2	4	τριτην ημεραν	5:7	13-14	τρίτην ἡμέραν·	A	addition	+	και το της σημερον		ok
+exod	5:8	144	3	1	πλινθιας	5:8	5	πλινθίας	B	substitution		πλινθειας		ok
+exod	5:8	144	3	1	πλινθιας	5:8	5	πλινθίας	A	substitution		πλινθουργιας		ok
+exod	5:8	144	3	1	πλινθιας	5:8	5	πλινθίας	F	substitution		πλινθουργειας		ok
+exod	5:8	144	3	2	ποιουσιν	5:8	8	ποιοῦσιν	F	substitution		ποιουσι ποιησουσιν		ok
+exod	5:8	144	3	3	{ἐπιβαλεῖς}	5:8	12	ἐπιβαλεῖς	F	substitution		επιβαλειτε		ok
+exod	5:8	144	3	4	{ἀφελεῖς}	5:8	15	ἀφελεῖς	F	substitution		αφελειτε		ok
+exod	5:8	144	3	5	εγερθωμεν	5:8	23	Ἐγερθῶμεν	A	substitution		πορευθωμεν		ok
+exod	5:8	144	3	5	εγερθωμεν	5:8	23	Ἐγερθῶμεν	F	substitution		πορευθωμεν		ok
+exod	5:9	144	4	1	μεριμνατωσαν (bis)	5:9	8	μεριμνάτωσαν	A	substitution		μεριμνασθωσαν		ok
+exod	5:9	144	4	1	μεριμνατωσαν (bis)	5:9	12	μεριμνάτωσαν	A	substitution		μεριμνασθωσαν		ok
+exod	5:9	144	4	2	κενοις	5:9	15	κενοῖς.	A	substitution		καινοις		ok
+exod	5:10	144	5	1	εργοδιωκται	5:10	5	ἐργοδιῶκται	F	addition	+	του λαου		ok
+exod	5:11	144	6	1	αυτοι	5:11	1	αὐτοὶ	Bᵃᵇ	addition	+	υμεις		ok
+exod	5:11	144	6	1	αυτοι	5:11	1	αὐτοὶ	A	addition	+	υμεις		ok
+exod	5:11	144	6	1	αυτοι	5:11	1	αὐτοὶ	F¹ᵐᵍ	addition	+	υμεις		ok
+exod	5:11	144	6	1	αυτοι	5:11	1	αὐτοὶ	F*	substitution		αυτοι ϋ|μενοι		ok
+exod	5:11	144	6	2	ευρητε	5:11	8	εὕρητε,	Fᵃ	addition	+	και την συνταξιν της πλινθιας αποδωσετε		ok
+exod	5:11	144	6	3	{ἀφαιρεῖται}	5:11	11	ἀφαιρεῖται	B	substitution		αφαιρειτε		ok
+exod	5:11	144	6	3	{ἀφαιρεῖται}	5:11	11	ἀφαιρεῖται	A	substitution		αφαιρειτε		ok
+exod	5:12	144	7	1	γη	5:12	7	γῇ	A	omission	om	γη		ok
+exod	5:12	144	7	1	γη	5:12	7	γῇ	F	omission	om	γη		ok
+exod	5:13	144	8	1	τα εργα	5:13	8-9	τὰ ἔργα	F	addition	+	υμων		ok
+exod	5:13	144	8	2	καθ ημεραν	5:13	12-13	καθ᾽ ἡμέραν	F	substitution		την ημ.		ok
+exod	5:13	144	8	3	{ἐδίδοτο}	5:13	19	ἐδίδοτο	A	substitution		εδιδετο		ok
+exod	5:14	144	9	1	του γενους	5:14	5-6	τοῦ γένους	F	omission	om	του γενους		ok
+exod	5:14	144	9	2	επ αυτους υπο των επ.	5:14	12-16	ἐπ᾽ αὐτοὺς ὑπὸ τῶν ἐπιστατῶν	F*	substitution		υπ. αυτων επ.		ok
+exod	5:14	144	9	2	επ αυτους υπο των επ.	5:14	12-16	ἐπ᾽ αὐτοὺς ὑπὸ τῶν ἐπιστατῶν	F¹ᵐᵍ	substitution		υπ αυτους υπο των επ.		ok
+exod	5:14	144	9	3	{λέγοντες}	5:14	19	λέγοντες	F	substitution		λεγοντων		ok
+exod	5:14	144	9	4	της πλινθιας	5:14	27-28	τῆς πλινθίας	B*	agrees				ok
+exod	5:14	144	9	4	της πλινθιας	5:14	27-28	τῆς πλινθίας	A	agrees				ok
+exod	5:14	144	9	4	της πλινθιας	5:14	27-28	τῆς πλινθίας	Bᵃᵇ	substitution		της πλινθειας		ok
+exod	5:14	144	9	4	της πλινθιας	5:14	27-28	τῆς πλινθίας	F	omission	om			ok
+exod	5:14	144	9	5	{ἐχθὲς}	5:14	30	ἐχθὲς	Bᵃ	substitution		χθες		ok
+exod	5:16	144	10	1	την πλινθον ημιν λεγουσιν	5:16	8-11	τὴν πλίνθον ἡμῖν λέγουσιν	F	substitution		την συνταξιν λεγ. ημιν		ok
+exod	5:17	144	11	1	θυσωμεν	5:17	11	θύσωμεν	A	addition	pr	και		ok
+exod	5:17	144	11	1	θυσωμεν	5:17	11	θύσωμεν	F	addition	pr	και		ok
+exod	5:18	144	12	1	πορευθεντες	5:18	3	πορευθέντες	A	substitution		απελθοντες		ok
+exod	5:18	144	12	1	πορευθεντες	5:18	3	πορευθέντες	F	substitution		απελθοντες		ok
+exod	5:18	145	1	1	πλινθιας	5:18	15	πλινθίας	Bᵃ	substitution		πλινθειας		ok
+exod	5:18	145	1	1	πλινθιας	5:18	15	πλινθίας	A	substitution		πλινθειας		ok
+exod	5:18	145	1	1	πλινθιας	5:18	15	πλινθίας	F	substitution		πλινθουργιας		ok
+exod	5:19	145	2	1	της πλινθιας	5:19	14-15	τῆς πλινθίας	B*	agrees				ok
+exod	5:19	145	2	1	της πλινθιας	5:19	14-15	τῆς πλινθίας	A	agrees				ok
+exod	5:19	145	2	1	της πλινθιας	5:19	14-15	τῆς πλινθίας	Bᵃᵇ	substitution		της πλινθειας		ok
+exod	5:19	145	2	1	της πλινθιας	5:19	14-15	τῆς πλινθίας	F*	substitution		απο της πλιθειας		ok
+exod	5:19	145	2	1	της πλινθιας	5:19	14-15	τῆς πλινθίας	F¹	substitution		πλινθειας		ok
+exod	5:19	145	2	2	τη ημερα	5:19	18-19	τῇ ἡμέρᾳ.	F¹ᵐᵍ	substitution		της ημερας		ok
+exod	5:21	145	3	1	ειπαν	5:21	2	εἶπαν	A	substitution		ειπεν		ok
+exod	5:21	145	3	2	ιδοι	5:21	4	Ἴδοι	F	substitution		επειδοι		ok
+exod	5:21	145	3	3	δουναι	5:21	22	δοῦναι	B¹?ᵃ?	agrees		ου	sup ras	ok
+exod	5:21	145	3	3	δουναι	5:21	22	δοῦναι	B*?	substitution		δωναι		ok
+exod	5:22	145	4	1	δεομαι	5:22	8	Δέομαι,	A	omission	om	δεομαι		ok
+exod	5:22	145	4	1	δεομαι	5:22	8	Δέομαι,	F	omission	om	δεομαι		ok
+exod	5:22	145	4	2	τι 1°	5:22	10	τί	A	addition	pr	δια		ok
+exod	5:22	145	4	2	τι 1°	5:22	10	τί	F	addition	pr	δια		ok
+exod	5:22	145	4	3	{ἀπέσταλκάς}	5:22	18	ἀπέσταλκάς	A	substitution		απεσταλκες		ok
+exod	5:23	145	5	1	{πεπόρευμαι}	5:23	4	πεπόρευμαι	F	substitution		εισπεπορευμαι		ok
+exod	5:23	145	5	2	λαλησαι	5:23	7	λαλῆσαι	A	addition	+	αυτω		ok
+exod	5:23	145	5	3	{ἐρρύσω}	5:23	18	ἐρρύσω	A	substitution		ερυσω		ok
+exod	5:23	145	5	3	{ἐρρύσω}	5:23	18	ἐρρύσω	F	substitution		ερυσω		ok
+exod	5:23	145	5	4	σου	5:23	21	σου.	F*	substitution		τουτον		ok
+exod	5:23	145	5	4	σου	5:23	21	σου.	F¹?ᵐᵍ	agrees		σου		ok
+exod	6:1	145	6	1	{ὄψει}	6:1	7	ὄψει	A	substitution		οψη		ok
+exod	6:1	145	6	1	{ὄψει}	6:1	7	ὄψει	F	substitution		οψη		ok
+exod	6:5	145	7	1	καταδουλουνται	6:5	12	καταδουλοῦνται	A	substitution		καταδουλωσιν		ok
+exod	6:6	145	8	1	λεγων	6:6	6	λέγων	F	omission	om	λεγων		ok
+exod	6:6	145	8	2	{δυναστείας}	6:6	14	δυναστείας	F	substitution		καταδυναστειας		ok
+exod	6:6	145	8	3	δουλιας (δουλειας Bᵃ?ᵇF)	6:6	22	δουλίας,	F	addition	+	αυτων		ok
+exod	6:6	145	8	3	δουλιας (δουλειας Bᵃ?ᵇF)	6:6	22	δουλίας,	Bᵃ?ᵇ	substitution		δουλειας		ok
+exod	6:6	145	8	3	δουλιας (δουλειας Bᵃ?ᵇF)	6:6	22	δουλίας,	F	substitution		δουλειας		ok
+exod	6:7	145	9	1	{ἐμαυτῷ ὑμᾶς}	6:7	3-4	ἐμαυτῷ ὑμᾶς	A	transposition		υμας εμαυτω		ok
+exod	6:7	145	9	1	{ἐμαυτῷ ὑμᾶς}	6:7	3-4	ἐμαυτῷ ὑμᾶς	F	transposition		υμας εμαυτω		ok
+exod	6:7	145	9	2	λαον εμοι	6:7	5-6	λαὸν ἐμοί,	F	omission	om	λαον εμοι		ok
+exod	6:7	145	9	3	υμων 1°	6:7	9	ὑμῶν	F	substitution		υμιν		ok
+exod	6:7	145	9	4	γνωσεσθε B¹A (γνωσεσθαι F)				B*	substitution		γνωσονθε		unmatched
+exod	6:7	145	9	4	γνωσεσθε B¹A (γνωσεσθαι F)				F	substitution		γνωσεσθαι		unmatched
+exod	6:7	145	9	5	ο εξαγ. υμας	6:7	19-21	ὁ ἐξαγαγὼν ὑμᾶς	F	addition	+	εκ της Αιγυπτου και		ok
+exod	6:7	145	9	6	{καταδυναστείας}	6:7	24	καταδυναστείας	F	substitution		δυναστειας		ok
+exod	6:8	145	10	1	εξαξω	6:8	2	ἐξάξω	Bᵃᵇ	substitution		εισαξω		ok
+exod	6:8	145	10	1	εξαξω	6:8	2	ἐξάξω	A	substitution		εισαξω		ok
+exod	6:8	145	10	1	εξαξω	6:8	2	ἐξάξω	F	substitution		εισαξω		ok
+exod	6:8	145	10	2	{ὑμῖν αὐτὴν}	6:8	23-24	ὑμῖν αὐτὴν	A	transposition		αυτην υμιν		ok
+exod	6:10	146	1	1	Μωυσην	6:10	5	Μωυσῆν	Aᵃ	agrees		ν	sup ras	ok
+exod	6:11	146	2	1	Φαραω βασιλει	6:11	3-4	Φαραὼ βασιλεῖ	F	substitution		προς Φ. βασιλεα		ok
+exod	6:11	146	2	2	εκ της γης αυτου	6:11	11-14	ἐκ τῆς γῆς αὐτοῦ.	F	substitution		εκ γης Αιγυπτου		ok
+exod	6:12	146	3	1	{ἔναντι}	6:12	4	ἔναντι	A	substitution		εναντιον		ok
+exod	6:12	146	3	1	{ἔναντι}	6:12	4	ἔναντι	F	substitution		εναντιον		ok
+exod	6:13	146	4	1	εξαποστειλαι	6:13	16	ἐξαποστεῖλαι	A	substitution		εξαγαγειν		ok
+exod	6:13	146	4	1	εξαποστειλαι	6:13	16	ἐξαποστεῖλαι	F	substitution		εξαγαγειν		ok
+exod	6:14	146	5	1	Ασρων	6:14	14	Ἁσρὼν	Aᵃ	agrees		σρ	sup ras	ok
+exod	6:14	146	5	2	{Χαρμεί}	6:14	16	Χαρμεί·	A	substitution		Χαρμι		ok
+exod	6:15	146	6	1	{Ἰεμιὴλ}	6:15	4	Ἰεμιὴλ	A	substitution		Ιεμουηλ		ok
+exod	6:15	146	6	1	{Ἰεμιὴλ}	6:15	4	Ἰεμιὴλ	F	substitution		Ιεμουηλ		ok
+exod	6:15	146	6	2	Ιωαδ	6:15	8	Ἰώαδ	A	substitution		Ιαωαδι		ok
+exod	6:15	146	6	2	Ιωαδ	6:15	8	Ἰώαδ	F	substitution		Αωδ		ok
+exod	6:15	146	6	3	{Ἰαχεὶν}	6:15	10	Ἰαχεὶν	A	substitution		Ιαχει		ok
+exod	6:16	146	7	1	{Λευεὶ}	6:16	7	Λευεὶ	A	substitution		Λευι	(bis)	ok
+exod	6:16	146	7	1	{Λευεὶ}	6:16	21	Λευεὶ	A	substitution		Λευι	(bis)	ok
+exod	6:16	146	7	1	{Λευεὶ}	6:16	7	Λευεὶ	F	substitution		Λευι	(bis)	ok
+exod	6:16	146	7	1	{Λευεὶ}	6:16	21	Λευεὶ	F	substitution		Λευι	(bis)	ok
+exod	6:16	146	7	2	Γεδσων	6:16	11	Γεδσὼν	A	substitution		Γηρσων		ok
+exod	6:16	146	7	2	Γεδσων	6:16	11	Γεδσὼν	F	substitution		Γηρσων		ok
+exod	6:16	146	7	2	Γεδσων	6:16	11	Γεδσὼν	Aᵃ	substitution		ρσ	sup ras	ok
+exod	6:16	146	7	3	και 2°	6:16	12	καὶ	A	omission	om	και	2°	ok
+exod	6:16	146	7	3	και 2°	6:16	12	καὶ	F	omission	om	και	2°	ok
+exod	6:17	146	8	1	υιοι	6:17	3	υἱοὶ	F	addition	pr	οι		ok
+exod	6:17	146	8	2	{Λοβενὶ}	6:17	5	Λοβενὶ	F	substitution		Λοβενει		ok
+exod	6:17	146	8	3	{Σεμεεί}	6:17	7	Σεμεεί,	A	substitution		Σεμει		ok
+exod	6:17	146	8	3	{Σεμεεί}	6:17	7	Σεμεεί,	F	substitution		Σεμει		ok
+exod	6:17	146	8	3	{Σεμεεί}	6:17	7	Σεμεεί,	Aᵃ	agrees		Σ	sup ras	ok
+exod	6:17	146	8	4	{πατριᾶς}	6:17	9	πατριᾶς	F	substitution		πατριων		ok
+exod	6:18	146	9	1	{Ἀμβρὰμ}	6:18	4	Ἀμβρὰμ	F	substitution		Αμραμ		ok
+exod	6:18	146	9	2	Ισσαχαρ	6:18	6	Ἰσσαχάρ,	A*	substitution		Ισααρ		ok
+exod	6:18	146	9	2	Ισσαχαρ	6:18	6	Ἰσσαχάρ,	A¹	substitution		Ισσααρ		ok
+exod	6:18	146	9	2	Ισσαχαρ	6:18	6	Ἰσσαχάρ,	F	substitution		Ιεσσααρ		ok
+exod	6:18	146	9	3	{Ὀζειήλ}	6:18	9	Ὀζειήλ·	F	substitution		Οζιηλ		ok
+exod	6:19	146	10	1	υιοι	6:19	2	υἱοὶ	A	addition	pr	οι		ok
+exod	6:19	146	10	2	{Μεραρεί}	6:19	3	Μεραρεί·	A	substitution		Μεραρι		ok
+exod	6:19	146	10	3	{Λευεὶ}	6:19	10	Λευεὶ	A	substitution		Λευι		ok
+exod	6:19	146	10	3	{Λευεὶ}	6:19	10	Λευεὶ	F	substitution		Λευι		ok
+exod	6:19	146	10	4	{συγγενίαν}	6:19	12	συγγενίαν	A	substitution		συγγενειας		ok
+exod	6:19	146	10	4	{συγγενίαν}	6:19	12	συγγενίαν	F	substitution		συγγενειας		ok
+exod	6:20	146	11	1	Αμβραν 1°	6:20	3	Ἀμβρὰν	A	substitution		Αμβραμ		ok
+exod	6:20	146	11	1	Αμβραν 1°	6:20	3	Ἀμβρὰν	F	substitution		Αμραμ		ok
+exod	6:20	146	11	2	εαυτω	6:20	12	ἑαυτῷ	F	substitution		αυτω		ok
+exod	6:20	146	11	3	Αμβραν 2°	6:20	33	Ἀμβρὰν	A	substitution		Αμβραμ		ok
+exod	6:20	146	11	3	Αμβραν 2°	6:20	33	Ἀμβρὰν	F	substitution		Αμραμ		ok
+exod	6:20	146	11	4	δυο	6:20	36	δύο	A	substitution		εξ		ok
+exod	6:20	146	11	4	δυο	6:20	36	δύο	F	substitution		επτα		ok
+exod	6:21	146	12	1	Ισσααρ	6:21	3	Ἰσσαάρ·	Bᵛⁱᵈ	agrees				ok
+exod	6:21	146	12	1	Ισσααρ	6:21	3	Ἰσσαάρ·	A	agrees				ok
+exod	6:21	146	12	1	Ισσααρ	6:21	3	Ἰσσαάρ·	F	substitution		Σααρ		ok
+exod	6:21	146	12	2	{Νάφεκ}	6:21	6	Νάφεκ	F	substitution		Ναφεγ		ok
+exod	6:21	146	12	3	{Ζεχρεί}	6:21	8	Ζεχρεί.	F	substitution		Ζεχρι		ok
+exod	6:22	146	13	1	υιοι	6:22	2	υἱοὶ	A	addition	pr	οι		ok
+exod	6:22	146	13	2	{Ὀζειήλ}	6:22	3	Ὀζειήλ·	A	substitution		Οζιηλ		ok
+exod	6:22	146	13	2	{Ὀζειήλ}	6:22	3	Ὀζειήλ·	F	substitution		Οζιηλ		ok
+exod	6:22	146	13	3	Ελισαφαν	6:22	4	Ἐλισαφὰν	F	addition	pr	Μισαηλ. και		ok
+exod	6:22	146	13	4	Σεγρει	6:22	6	Σεγρεί.	A	substitution		Σεθρει		ok
+exod	6:22	146	13	4	Σεγρει	6:22	6	Σεγρεί.	F	substitution		Σετρι		ok
+exod	6:23	146	14	1	{Ἐλεισάβεθ}	6:23	5	Ἐλεισάβεθ	A¹	substitution		Ελισαβετ		ok
+exod	6:23	146	14	1	{Ἐλεισάβεθ}	6:23	5	Ἐλεισάβεθ	F	substitution		Ελισαβετ		ok
+exod	6:23	146	14	1	{Ἐλεισάβεθ}	6:23	5	Ἐλεισάβεθ	A*	substitution		Ελισαβε		ok
+exod	6:23	146	14	2	{Ἀμειναδὰβ}	6:23	7	Ἀμειναδὰβ	A	substitution		Αμιναδαμ		ok
+exod	6:23	146	14	2	{Ἀμειναδὰβ}	6:23	7	Ἀμειναδὰβ	F	substitution		Αμιναδαβ		ok
+exod	6:23	146	14	3	Ναασσων	6:23	9	Ναασσὼν	Aᵃ	agrees		ασσω	sup ras	ok
+exod	6:23	146	14	4	τον τε Ναδαβ	6:23	15-17	τόν τε Ναδὰβ	Bᵃᵇ	agrees				ok
+exod	6:23	146	14	4	τον τε Ναδαβ	6:23	15-17	τόν τε Ναδὰβ	A	agrees				ok
+exod	6:23	146	14	4	τον τε Ναδαβ	6:23	15-17	τόν τε Ναδὰβ	B*	substitution		τον τε Αδαβ		ok
+exod	6:23	146	14	4	τον τε Ναδαβ	6:23	15-17	τόν τε Ναδὰβ	F	substitution		τον Ναδαβ		ok
+exod	6:23	146	14	5	τον Αβιουδ	6:23	19-20	τὸν Ἀβιοὺδ	A	substitution		Αβισουρ		ok
+exod	6:23	146	14	5	τον Αβιουδ	6:23	19-20	τὸν Ἀβιοὺδ	F	substitution		Αβιουδ		ok
+exod	6:23	146	14	6	τον Ελεαζαρ	6:23	22-23	τὸν Ἐλεαζὰρ	A	omission	om	τον		ok
+exod	6:23	146	14	6	τον Ελεαζαρ	6:23	22-23	τὸν Ἐλεαζὰρ	F	omission	om	τον		ok
+exod	6:24	147	1	1	{Ἀσεὶρ}	6:24	4	Ἀσεὶρ	A	substitution		Ασηρ		ok
+exod	6:24	147	1	2	{Ἀβιασάρ}	6:24	8	Ἀβιασάρ·	F	substitution		Αβιασαφ		ok
+exod	6:25	147	2	1	{πατριᾶς}	6:25	20	πατριᾶς	F	substitution		πατριων		ok
+exod	6:25	147	2	2	{Λευειτῶν}	6:25	21	Λευειτῶν	A	substitution		Λευιτων		ok
+exod	6:25	147	2	2	{Λευειτῶν}	6:25	21	Λευειτῶν	F	substitution		Λευιτων		ok
+exod	6:26	147	3	1	Ααρων	6:26	2	Ἀαρὼν	A	substitution		ο Αρων		ok
+exod	6:26	147	3	2	{αὐτοῖς ὁ θεὸς}	6:26	7-9	αὐτοῖς ὁ θεὸς	A	transposition		ο θεος αυτοις		ok
+exod	6:26	147	3	3	εκ γης Αιγ.	6:26	14-16	ἐκ γῆς Αἰγύπτου	A	substitution		εξ Αιγ.		ok
+exod	6:27	147	4	1	προς Φ. βασιλεα	6:27	5-7	πρὸς Φαραὼ βασιλέα	F	substitution		Φ. βασιλει		ok
+exod	6:27	147	4	2	και εξηγαγον	6:27	9-10	καὶ ἐξήγαγον	F	substitution		ωστε εξαγαγειν		ok
+exod	6:27	147	4	3	εκ γης Αιγ.	6:27	14-16	ἐκ γῆς Αἰγύπτου,	A	substitution		εξ Αιγ.		ok
+exod	6:27	147	4	3	εκ γης Αιγ.	6:27	14-16	ἐκ γῆς Αἰγύπτου,	F	substitution		εξ Αιγ.		ok
+exod	6:27	147	4	4	Ααρων και Μωυσης	6:27	18-20	Ἀαρὼν καὶ Μωυσῆς.	F	transposition		Μ. και Ααρων		ok
+exod	6:28	147	5	1	η	6:28	1	ᾟ	A	substitution		εν		ok
+exod	6:28	147	5	2	Μωυση	6:28	5	Μωυσῇ	F	substitution		προς Μωυσην		ok
+exod	6:29	147	6	1	και 2°	6:29	14	καὶ	B*	agrees				ok
+exod	6:29	147	6	1	και 2°	6:29	14	καὶ	Bᵃᵇ	substitution		οσα		ok
+exod	6:29	147	6	1	και 2°	6:29	14	καὶ	A	substitution		οσα		ok
+exod	6:29	147	6	1	και 2°	6:29	14	καὶ	F	substitution		οσα		ok
+exod	6:30	147	7	1	{ἐναντίον}	6:30	4	ἐναντίον	F	substitution		εναντι		ok
+exod	6:30	147	7	2	{ἰσχνόφωνός}	6:30	8	ἰσχνόφωνός	F	substitution		ιχνοφ.		ok
+exod	7:1	147	8	1	λεγων	7:1	6	λέγων	F	omission	om	λεγων		ok
+exod	7:1	147	8	2	{Ἀαρὼν}	7:1	13	Ἀαρὼν	F*	substitution		Αρων		ok
+exod	7:1	147	8	2	{Ἀαρὼν}	7:1	13	Ἀαρὼν	F¹	agrees		Ααρων		ok
+exod	7:2	147	9	1	αυτω	7:2	4	αὐτῷ	F	omission	om	αυτω		ok
+exod	7:2	147	9	2	{σοι ἐντέλλομαι}	7:2	7-8	σοι ἐντέλλομαι,	F	transposition		εντελλομαι σοι		ok
+exod	7:3	147	10	1	τα σημ. μου	7:3	9-11	τὰ σημεῖά μου	A	omission	om	μου	(superscr F¹)	ok
+exod	7:3	147	10	1	τα σημ. μου	7:3	9-11	τὰ σημεῖά μου	F*	omission	om	μου	(superscr F¹)	ok
+exod	7:3	147	10	2	τα τερατα	7:3	13-14	τὰ τέρατα	A	substitution		τερατα μου		ok
+exod	7:5	147	11	1	ειμι	7:5	8	εἰμι	F	omission	om	ειμι		ok
+exod	7:5	147	11	2	την χειρα	7:5	11-12	τὴν χεῖρα	A¹	addition	+	μου		ok
+exod	7:5	147	11	2	την χειρα	7:5	11-12	τὴν χεῖρα	F	addition	+	μου		ok
+exod	7:5	147	11	3	αυτων	7:5	22	αὐτῶν.	A	substitution		αυτης		ok
+exod	7:6	147	12	1	{αὐτοῖς Κύριος}	7:6	8-9	αὐτοῖς Κύριος,	F	transposition		Κυριος αυτοις		ok
+exod	7:7	147	13	1	ο αδ. αυτου	7:7	8-10	ὁ ἀδελφὸς αὐτοῦ	F	omission	om	ο αδ. αυτου		ok
+exod	7:7	147	13	2	ετων 2°	7:7	11	ἐτῶν	F	addition	pr	ην		ok
+exod	7:7	147	13	3	{ἐτῶν ὀγδοήκοντα τριῶν}	7:7	11-13	ἐτῶν ὀγδοήκοντα τριῶν,	A	transposition		ογδ. τρ. ετων		ok
+exod	7:7	147	13	4	{ἐλάλησεν}	7:7	15	ἐλάλησεν	A	substitution		ελαλησαν		ok
+exod	7:8	147	14	1	{Ἀαρὼν}	7:8	7	Ἀαρὼν	A*	substitution		Αρων		ok
+exod	7:8	147	14	1	{Ἀαρὼν}	7:8	7	Ἀαρὼν	A¹	agrees		Ααρων		ok
+exod	7:9	147	15	1	ριψον	7:9	23	ῥίψον	A	addition	+	αυτην		ok
+exod	7:9	147	15	1	ριψον	7:9	23	ῥίψον	F	addition	+	αυτην		ok
+exod	7:9	147	15	2	επι την γην	7:9	24-26	ἐπὶ τὴν γῆν	F	omission	om	επι την γην		ok
 exod	37:19	214	1	1	{Μωσῇ}	38:21	11	Μωσῇ,	A	substitution		Μωυση		ok
 exod	37:19	214	1	1	{Μωσῇ}	38:21	11	Μωσῇ,	F	substitution		Μωυση		ok
 exod	37:19	214	1	2	{Λευειτῶν}	38:21	16	Λευειτῶν	Bᵇ	substitution		Λευιτων		ok

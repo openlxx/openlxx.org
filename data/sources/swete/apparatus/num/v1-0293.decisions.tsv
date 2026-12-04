@@ -1,0 +1,3 @@
+book	scan	leaf	line	text	basis
+num	theoldtestamenti00unknuoft	293	2	αγγια (α.|για) B*F]	ambiguous: format: printed 'αγγια B*F(α.|για)] αγια A' (F's line-divided α.|για in parentheses after the sigla); the parser takes lemma witnesses only at the end of the lemma, so the parenthesis is written before B*F
+num	theoldtestamenti00unknuoft	293	9	B*ᵛⁱᵈᵇ?	ambiguous: format: printed B* with superscript '(vid) b?' (B* apparently, and Bᵇ doubtfully, read ολεθρ.); written as one siglum token, so rows give one witness

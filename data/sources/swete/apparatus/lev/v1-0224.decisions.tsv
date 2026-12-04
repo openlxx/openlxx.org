@@ -1,0 +1,3 @@
+book	scan	leaf	line	text	basis
+lev	theoldtestamenti00unknuoft	224	9	(περι της αμ. F¹ᵐᵍ)	ambiguous: format: printed F¹ with (mg) in parentheses as superscript; the parser takes no superscript parentheses, written F¹ᵐᵍ
+lev	theoldtestamenti00unknuoft	224	7	αφαιρειτε Bᵃ (αφερ. B*)	ambiguous: format: a lemma witness (Bᵃ) printed before a parenthesized reading inside the lemma; the parser keeps Bᵃ in the lemma, so rows leave the note unmatched; written as printed

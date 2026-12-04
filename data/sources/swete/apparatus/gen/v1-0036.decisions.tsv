@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+gen	theoldtestamenti00unknuoft	36	6	φρονιμωτερος D	ambiguous: format: printed φρονιμωτε[ρος] D (letters in brackets lost in D); brackets dropped, as the parser reads ] as a lemma end; lemma {φρονιμώτατος} supplied
+gen	theoldtestamenti00unknuoft	36	7	παντος (sup ras Aᵃ)]	ambiguous: format: printed παντος sup ras Aᵃ] (the lemma written over an erasure by Aᵃ); the remark put in parentheses so the lemma matches; it gives no row for Aᵃ
+gen	theoldtestamenti00unknuoft	36	7	{παντὸς} του ξυλου D	ambiguous: format: printed του ξυ[λου] D, a second reading of παντος (no τοῦ ξύλου in 3:2); brackets dropped; lemma {παντὸς} supplied
+gen	theoldtestamenti00unknuoft	36	9	φαγητε D (..τε) E	ambiguous: format: kept as printed; the tools read E as a witness of the parenthesized ..τε

@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+num	theoldtestamenti00unknuoft	290	13	{λίβα} λιβα sup ras Aᵃ	ambiguous: format: printed '29 λιβα BAᵃ (sup ras)] νοτον A*ᵛⁱᵈ F* (λιβα Fᵐᵍ)'; a parenthesized remark inside the lemma is not parsed, so the remark is written as a second note on the same word
+num	theoldtestamenti00unknuoft	290	4	{Λοβενεὶ ... Καὰθ κατὰ δήμους αὐτῶν}	ambiguous: format: printed 'om Λοβενει...κατα δημ. αυτων B*' with an unspaced gap, which does not match; the span is supplied as a lemma
+num	theoldtestamenti00unknuoft	290	5	(Σεμε.)	ambiguous: format: parenthesized spelling with no siglum after AFᵛⁱᵈ, apparently F's; kept as printed
+num	theoldtestamenti00unknuoft	290	12	Ισσααρ’ εις	image (3x): Swete prints the manuscripts' apostrophe after the name (Αμβρααμ’εις’, Οζιηλ’εις’), written ’ (U+2019); F's Ισσααρ’ εις printed with a space

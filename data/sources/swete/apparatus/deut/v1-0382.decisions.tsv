@@ -1,0 +1,4 @@
+book	scan	leaf	line	text	basis
+deut	theoldtestamenti00unknuoft	382	4	pr ϗ ανομησητε Bᵃᵇᵐᵍ	ambiguous: format: printed Bᵃᵇ⁽ᵐᵍ⁾ with mg in superscript parentheses (parser refuses ⁽ ⁾, written Bᵃᵇᵐᵍ); ϗ is the printed καί compendium, kept
+deut	theoldtestamenti00unknuoft	382	7	ν superscr Bᵃ	ambiguous: format: printed [ν superscr] in brackets inside a parenthesis; the parser refuses brackets, written without them
+deut	theoldtestamenti00unknuoft	382	7	Ιορδανην (Bᵃᵐᵍ)]	ambiguous: format: printed Ιορδανην (Bᵃ ᵐᵍ)] with the siglum in parentheses inside the lemma (Bᵃ supplies Ιορδάνην in the margin); rows keep it in the lemma text and give Bᵃ no row

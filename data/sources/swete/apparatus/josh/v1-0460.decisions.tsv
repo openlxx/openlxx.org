@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+josh	theoldtestamenti00unknuoft	460	5	ταυτης· και παρενεβαλον	ambiguous: format: printed "ταυτης· (10) και παρενεβαλον", Swete marking where his verse 10 begins inside the F addition; the parser reads (10) as a siglum, so it is left out of the file
+josh	theoldtestamenti00unknuoft	460	1	(Μαβδαριτιδι)	ambiguous: format: a parenthesized spelling printed with no siglum after BᵃᵇA; kept as printed, the rows carry it as a mark
+josh	theoldtestamenti00unknuoft	460	10	νυνι Bᵇ (νυνει B*)]	ambiguous: format: lemma witness Bᵇ followed by a parenthesized reading inside the lemma; the parser does not take it, so the note is reported unmatched; kept as printed
+josh	theoldtestamenti00unknuoft	460	9	F¹ᵛⁱᵈᵐᵍᵍ	ambiguous: format: printed F with superscript "1 vid (mgg)"; written F¹ᵛⁱᵈᵐᵍᵍ

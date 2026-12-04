@@ -1,0 +1,4 @@
+book	scan	leaf	line	text	basis
+josh	theoldtestamenti00unknuoft	453	8	Ιησοι Bᵃᵇ (in mg et sup ras) F*]	ambiguous: format: printed with a Latin remark in parentheses after the lemma witness Bᵃᵇ; the parser reads the parenthesized remark as a reading inside the lemma, so the lemma is reported unmatched and Bᵃᵇ gets no row; kept as printed
+josh	theoldtestamenti00unknuoft	453	9	"adest litura sed fortuita vid" in B	ambiguous: format: a quoted Latin remark (Swete quoting a collator) on Κύριος; the parser takes the remark as marks and B as agreeing with the lemma
+josh	theoldtestamenti00unknuoft	453	8	ᾱ	image: α with a bar (the αν compendium) over an erasure, B with superscript ?
