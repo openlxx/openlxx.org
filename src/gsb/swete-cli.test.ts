@@ -271,6 +271,20 @@ describe("gsb-swete apparatus on data/", () => {
     expect(readFileSync(join(root, file), "utf8")).toBe(was + "1:22 εν] ενι\n");
     writeFileSync(join(root, file), was);
   });
+  it("sets the margin siglum by hand and warns of a siglum the leaf does not collate (apparatus collated)", () => {
+    const file = `${SWETE}/apparatus/ruth/v1-0571.txt`;
+    const was = readFileSync(join(root, file), "utf8");
+    writeFileSync(join(root, file), was + "1:22 εν] ενι ℵ\n");
+    const set = (s: string) => inCopy(() => swete(["apparatus", "collated", "ruth", "571", s]));
+    expect(set("Syr").code).toBe(1);
+    const r = set("A");
+    expect(r.code).toBe(0);
+    expect(r.stdout).toContain("ℵ is not collated on this leaf (# collated A)");
+    expect(readFileSync(join(root, file), "utf8")).toMatch(/^# box [^\n]*\n# collated A\n/m);
+    const st = inCopy(() => swete(["apparatus", "status", "ruth"]));
+    expect([st.code, st.stdout.includes("FAIL")]).toEqual([1, true]);
+    writeFileSync(join(root, file), was);
+  });
   it("answers bad arguments with its usage", () => {
     const r = swete(["apparatus", "nope"]);
     expect([r.code, r.stderr.split("\n")[0]]).toEqual([

@@ -29,10 +29,15 @@
         }
       ]
     },
+    "collated": {
+      "description": "The margin siglum beside the first apparatus line, as printed (`# collated ℵAQΓ`): the manuscripts the leaf collates besides the text's own; - for none; null where the line is not written.",
+      "type": ["string", "null"],
+      "pattern": "^(?:-|\\S+)$"
+    },
     "lines": { "type": "array", "items": { "$ref": "#/$defs/entry" } },
     "problems": { "description": "Parse problems: must be empty.", "type": "array", "maxItems": 0 }
   },
-  "required": ["scan", "leaf", "printedPage", "box", "done", "lines", "problems"],
+  "required": ["scan", "leaf", "printedPage", "box", "done", "collated", "lines", "problems"],
   "additionalProperties": false,
   "$defs": {
     "word": { "type": "string", "minLength": 1, "pattern": "^\\S+$" },
@@ -62,7 +67,11 @@
         "lemma": { "type": "array", "items": { "type": "string" } },
         "ours": { "description": "The lemma is ours ({...}); Swete prints the reading alone.", "type": "boolean" },
         "lemmaWitnesses": { "type": "array", "items": { "$ref": "#/$defs/siglum" } },
-        "readings": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/reading" } }
+        "readings": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/reading" } },
+        "unattributed": {
+          "description": "Swete prints no witness for this note (another follows it on the line): its rows have none.",
+          "const": true
+        }
       },
       "required": ["lemma", "ours", "lemmaWitnesses", "readings"],
       "additionalProperties": false
@@ -72,7 +81,11 @@
       "properties": {
         "op": { "enum": ["", "om", "pr", "+"] },
         "words": { "type": "array", "items": { "$ref": "#/$defs/word" } },
-        "witnesses": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/siglum" } },
+        "witnesses": {
+          "description": "Empty only in a note Swete prints no witness for (unattributed); the parser refuses any other.",
+          "type": "array",
+          "items": { "$ref": "#/$defs/siglum" }
+        },
         "marks": { "type": "array", "items": { "type": "string" } },
         "at": {
           "description": "A reading printed inside the lemma, (πειν B*): the index of the printed lemma word it stands for.",

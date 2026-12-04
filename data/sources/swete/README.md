@@ -569,13 +569,28 @@ state and the batches left for batch agents (the gsb-transcribe skill).
 ```text
 # theoldtestamenti00unknuoft leaf 0571 (printed page 539)
 # box 2591 3047 159 2013
+# collated A
 # done 2026-12-03 swete-apparatus-1
 1:11 {Νωεμείν} Νοομμειν A | θυγ. μου] + πορευθηται A | {ἄνδρας} ανδρες A
 1:15 {Νωεμεὶν} Νοεμμειν A | συννυμφος] pr η A | επιστραφητι B*A] επιστραφηθι B¹ᵇ
 ```
 
 The header is as in the page files (`box` is the apparatus band, `Y0 Y1 X0
-X1`). Then **one line per verse entry**: Swete's own `chapter:verse` (his
+X1`), with `collated` (tooling round 7): the margin siglum beside the
+first apparatus line, as printed (`A`, `AF`, `DE`, `ℵAQΓ`; `-` for none,
+Daniel's `Syr`), the manuscripts the leaf's notes collate besides the
+text's own. `apparatus ocr` writes it from Tesseract's English OCR of the
+margin (a suggestion: ℵ is read S, R or N) or says it could not;
+`apparatus collated BOOK LEAF SIGLA` sets it by hand. A witness whose
+manuscript is not in it, B, or the text's own where B is lacking (A in
+Genesis, 87 in Daniel) is reported: `apparatus done` warns, `apparatus
+status` and `make check/data` fail. A leaf without the line (every leaf
+before round 7) is checked for ℵ only, where Sinaiticus does not survive
+(`ALEPH` in `src/gsb/swete-apparatus.ts`: Gen 23:19-24:46, Num
+5:26-7:20, 1 Chr 9:27-19:17, 2 Esdras from 9:9, Lam to 2:20, and the
+books it keeps whole). The OCR cleanup reads `δ`/`Δ` as ℵ only on a leaf
+that collates it (the line, or that coverage), and otherwise as A (or a
+bold verse 5 before a word). Then **one line per verse entry**: Swete's own `chapter:verse` (his
 Roman numeral is printed only where the chapter changes, his verse number in
 bold; we write both on every line), a space, and the notes **as printed**,
 separated by ` | ` (a stroke inside parentheses does not separate). A note
@@ -797,6 +812,82 @@ More (wave 5, tooling round 6):
   21—22 F`) or put in another order (`23:24,25 transp ut vid Aᵃ`,
   `transposition`). A note with a lemma on a verse our text lacks stays
   `no-verse`.
+
+More (wave 6, tooling round 7):
+
+- strokes: a stroke misprinted for `]` before `om`, `pr` or `+` (judg 4:13
+  `τον μετ αυτου | om τον A`, as before a Latin remark); a stroke set close
+  on one side (`F |Ιαχειρανει]`, `Ζαραι F|{Σαουλεί}`), but not inside a word
+  after its capital (`εν A|ραβωθ`); no stroke at all before a new `word]`
+  after a reading's siglum (2 Kgdms 18:18 `στηλην 2°] στηλωσιν A οτι] pr
+  ως A`); a colon set close after a siglum (`προσεθηκεν A: item 13`, `A:
+  sup ras`);
+- a piece with no siglum before ` | `: a note with its **own** lemma is
+  never joined to the next; Swete leaves its witness unstated (judg 7:4
+  `συν σοι] μετα σου (bis) | πας] παν B παντα A`), and its rows have no
+  witness and the status `unattributed` (the last note of a line with no
+  siglum is still refused); an `om`/`pr`/`+` note after it gives it its
+  sigla (1 Kgdms 11:2 `ταυτη]+τη διαθηκη | om διαθηκην A`: A adds and
+  omits);
+- the multiplicatives `bis ter quater quinquies sexies septies`, `(bis
+  ?)`; `item` lists with `N bis` or a bracketed remark (`(item 9 [pro
+  Αδωνειου], 11, 13 bis)`, `(bis: item 38)` two here and one at 38, `(ter :
+  item 29)`), `(item ... et infra)` (the verses before `et`), `(item infra
+  ubique)` (none); at an `item` verse a lemma whose ending changes there is
+  matched by its stem (`{Θεσβείτην}`, Θεσβείτης at 4 Kgdms 1:3); places
+  after readings (`Αμαριαν (1°) Αμαριας (2°) A`) count as places;
+- a note under Swete's plain number whose lemma is in its lettered verses
+  (1 Kgdms 2:10 for 10a-10b) is matched there;
+- `vel forte`, `pro`, `inter ... et`: the Greek after them names letters
+  or a reading Swete offers, a mark (`Ιοδ vel forte Ιολ B?`, `Δ pro Λ B*`
+  (Δ is a letter, not a siglum), `pro χ 2° ω B* (χ B¹)`: B¹ restores χ and
+  agrees; `inter με et τρων ins ...`);
+- kind `remark`: Latin remarks (`retractavit`, `adpinx`, `perier`,
+  `abscissa`, `mutila`, `sign veluti apicem`, `“vid aliq passum esse”`,
+  `seq ras 2 linearum`, `improb`, `aliq`), a manuscript that breaks off
+  inside a word (`την Γα| B`, `Γαλααδει||... B`), letters erased with none
+  written there (`ras των A?`, `υ ras A?`), unless taking them out of the
+  reading before gives our text (`σου A* (ο ras A¹?ᵃ?)`, `(σ ras Aᵃ?)`:
+  agrees), a letter written over an erasure in the witness's own word
+  (`Μωδαδ A (δ 2° sup ras Aᵃ)`), `deest`/`hiat` (the witness lacks the
+  text, `Ιεμενι A hiat R`, `deest in ℵ`; but `deest interpunct` agrees),
+  and the Psalms' stichometry (`— Stich 15 BℵA 7 Rᵃ`: each count, a
+  reading, for the manuscripts after it; `Stich` is no version);
+- whole verses: `hunc ord sequitur A: 8, 9, 7, 10` and `anteponit` are a
+  `transposition` (the numbers verses, never sigla), `6:2-5 om A` and `om
+  B* (hab ...)` with no words an omission, all with the status `verse`;
+- `sup ras` decides nothing on its own: whole words of ours in another
+  order are a transposition (`οκτω ετη sup ras`);
+- in a lemma: a siglum before what that witness shows (`καθαρισασθε A𝐷 (D
+  ...ισασθε)]`), `sed om 𝐷`, `(𝐷 sine τας)` (𝐷 omits τας), and a spelling
+  with no siglum after the lemma's sigla, which is the last one's
+  (`αποστρεψεις BℵU (αποστεψις)]`: U);
+- a spelling with letters lost among sigla is the witness **before** it
+  (gen 34:16 `οικησομεν D (...κησομ[εν]) E`, D's; round 3 gave it to the
+  sigla after, which is still the rule for a whole spelling); a
+  corrector's spelling of an added word is an addition (`pr ετι E* (ετη
+  E¹?ᵃ?)`), and an ending in parentheses (`(-ρευη F)`, `(-λεις ℵᶜ·ᵇ)`)
+  rides on its reading, or as a reading of its own is the lemma word to
+  the last place of its first letter, then the ending (πολις, `-λεις`:
+  πολεις);
+- `𝐷+𝐷ˢⁱˡ` and `𝐷 (+ 𝐷ˢⁱˡ)` are two witnesses; `επι των sup ras et pr
+  και επιθησει Aᵃ` is two statements of Aᵃ; `υιος 2° υιοι A` is `υιος 2°]
+  υιοι A`;
+- a primed letter is a numeral, not one of the Three, where the lemma or
+  the reading has a number word (`διακοσιους] ϗ καλ. ευωδ. σ′ Aᵃ ᵐᵍ`);
+- matching: Swete's `2ᶜ` for 2°; `Ϗ` for και; a raised `ᶥ` (and `ᵏ`, the
+  Latin raised letters with no Greek one) against Greek letters is that
+  letter; an unbarred word two letters short at least is a nomen sacrum,
+  so `ουρανιον` is not our οὐρανόν (a substitution); a reading inside a
+  gapped lemma on its last word is on that word;
+- the OCR cleanup: `⟨D/𝐷⟩` where Genesis's roman D or italic 𝐷 is read
+  (the parser refuses it until written as the image shows); `N`/`IN`
+  before a verse number are the chapters V and IV; the right margin's
+  siglum read with a stroke (`A |`) is dropped; vol. I's E/F mapping
+  follows the `# collated` line where it is written (Genesis 93-101 collate
+  DE after 31:15); `apparatus done` writes
+  the file NFC (`ι̅` precomposed) and runs the schema check `check/data`
+  runs.
 
 **A note printed across two leaves** (josh 19:2-6, 19:18-21, 19:35-38;
 none in waves 1-3) is written whole on the leaf where it begins, on its

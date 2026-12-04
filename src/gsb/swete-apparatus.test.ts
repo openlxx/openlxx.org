@@ -3,14 +3,17 @@
 
 import { describe, expect, it } from "vitest";
 import {
+  alephIn,
   apparatusBand,
   apparatusRows,
   comparable,
   editDistance,
+  marginSiglum,
   matchLemma,
   normalizeOcr,
   ownToCommon,
   parseApparatus,
+  uncollated,
 } from "./swete-apparatus.js";
 import type { OcrLine } from "./swete.js";
 
@@ -424,13 +427,13 @@ describe("normalizeOcr in vol. I", () => {
     const raw =
       "1 οδον] οδον Ε' | κ] ΡΥ τω ΒΑΡΑΕ [ ΑΚ |\n2 και] Ἐ δε Ει | ο] ο ΑΕ Ἐ | om ο Β8 (510)";
     expect(normalizeOcr(raw, { ef: "F" }).text).toBe(
-      "1 οδον] οδον F | κ] pr τω BᵃᵇAF | AF |\n2 και] + δε F | ο] ο AF F | om ο Bᵃ (sic)"
+      "1 οδον] οδον F | κ] pr τω BᵃᵇAF |\n2 και] + δε F | ο] ο AF F | om ο Bᵃ (sic)"
     );
     expect(normalizeOcr("4 ο] ο ΑΕ | τ] τ Ει", { ef: "E" }).text).toBe("4 ο] ο AE | τ] τ E");
   });
   it("fixes verse numbers out of order, δ for 5, nomina sacra and Genesis's 𝐷", () => {
     expect(normalizeOcr("30 και] om A 832 ο] Κς A δ του] του 7)", { italicD: true }).text).toBe(
-      "30 και] om A 32 ο] κ̅ς̅ A 5 του] του 𝐷"
+      "30 και] om A 32 ο] κ̅ς̅ A 5 του] του ⟨D/𝐷⟩"
     );
   });
 });
@@ -1196,7 +1199,7 @@ describe("normalizeOcr and apparatusBand, wave 5's misreadings", () => {
   it("maps Genesis's italic 𝐷, E before a stroke or verse, om, pr and a glued +", () => {
     const g = { ef: "E" as const, italicD: true };
     expect(clean("30 εχρησαμεθα 7)51}}] 31 om αυτου Και | ταχυ EΞ ο δε] om A", g)).toBe(
-      "30 εχρησαμεθα 𝐷ˢⁱˡ 31 om αυτου E | ταχυ E | ο δε] om A"
+      "30 εχρησαμεθα ⟨D/𝐷⟩ˢⁱˡ 31 om αυτου E | ταχυ E | ο δε] om A"
     );
     const f = { ef: "F" as const };
     expect(clean("2 τον κυριον] ΟΠ] τον A | οι εν F | γη] ργ λεγων F", f)).toBe(
@@ -1243,5 +1246,314 @@ describe("normalizeOcr and apparatusBand, wave 5's misreadings", () => {
     expect(band(line(3121, [306, 428, "ΘΕΡΊΤ."], [1042, 1109, "τιόι"]))?.[1]).toBe(2912);
     expect(band(line(3100, [982, 1053, "28]"], [1680, 1787, "3.2"]))?.[1]).toBe(2912);
     expect(band(line(2590, [144, 214, "1"]))?.[0]).toBe(2588);
+  });
+});
+
+describe("what wave 6 found (#218, tooling round 7)", () => {
+  const rows = (verses: Record<string, string>, line: string, book = "x") =>
+    apparatusRows(book, [[1, parse(line + "\n")]], new Map(Object.entries(verses))).rows;
+  /** Each row as `matched-words witness kind status`. */
+  const kinds = (verses: Record<string, string> | string, line: string) =>
+    rows(
+      typeof verses === "string" ? { [line.split(" ")[0].split(/[-,]/)[0]]: verses } : verses,
+      line
+    ).map((r) => `${r[7]} ${r[9]} ${r[10]} ${r[14]}`);
+  const clean = (line: string) => {
+    const f = parse(line + "\n");
+    expect(f.problems).toEqual([]);
+    return f;
+  };
+
+  it("reads a stroke misprinted for ] before om, and a colon set close after a siglum (judg 4:13, 4 Kgdms 1:11)", () => {
+    expect(kinds("καὶ τὸν λαὸν τὸν μετ᾽ αὐτοῦ", "4:13 τον μετ αυτου | om τον A")).toEqual([
+      "4-6 A omission ok",
+    ]);
+    expect(
+      kinds(
+        { "1:11": "καὶ προσέθετο ὁ βασιλεὺς", "1:13": "καὶ προσέθετο ἔτι" },
+        "1:11 προσεθετο] προσεθηκεν A: item 13 | ...] B"
+      ).slice(0, 2)
+    ).toEqual(["2 A substitution ok", "2 A substitution ok"]);
+    expect(
+      clean("1:11 προσεθετο] προσεθηκεν A: sup ras").lines[0].notes[0].readings[0].marks
+    ).toEqual([":", "sup", "ras"]);
+  });
+  it("gives a note with its own lemma and no siglum no witness, and one siglum to an om note before (judg 7:4, 1 Kgdms 11:2)", () => {
+    expect(
+      kinds(
+        "πορεύσεται σὺν σοί αὐτὸς πορεύσεται σὺν σοί καὶ πᾶς",
+        "7:4 συν σοι] μετα σου (bis) | πας] παν B παντα A"
+      )
+    ).toEqual([
+      "2-3  substitution unattributed",
+      "6-7  substitution unattributed",
+      "9 B substitution ok",
+      "9 A substitution ok",
+    ]);
+    expect(kinds("ἐν ταύτῃ διαθήκην", "11:2 ταυτη]+τη διαθηκη | om διαθηκην A")).toEqual([
+      "2 A addition ok",
+      "3 A omission ok",
+    ]);
+    // a missing stroke before a new lemma (2 Kgdms 18:18)
+    expect(kinds("στήλην στήλην ὅτι", "18:18 στηλην 2°] στηλωσιν A οτι] pr ως A")).toEqual([
+      "2 A substitution ok",
+      "3 A addition ok",
+    ]);
+  });
+  it("splits a stroke set close on one side, not one inside a word after its capital (num 26:13, 26:42; 3 Kgdms 4:10-11)", () => {
+    expect(clean("26:13 {Ζαραεί} Ζαραι F|{Σαουλεί} Σαουλι F").lines[0].notes).toHaveLength(2);
+    expect(clean("26:42 Ιαχειραν] Αχιανει F |Ιαχειρανει] Αχιραϊ A").lines[0].notes).toHaveLength(2);
+    expect(
+      clean("4:10-11 Εσωθ] Εσδ εν A|ραβωθ αυτου A").lines[0].notes[0].readings[0].words
+    ).toEqual(["Εσδ", "εν", "A|ραβωθ", "αυτου"]);
+  });
+  it("counts the Latin multiplicatives and items with brackets or bis in them", () => {
+    const v = "ο ο και και και δε δε δε δε δε δε δε";
+    expect(kinds(v, "1:5 δε] om A (septies)")).toHaveLength(7);
+    expect(kinds({ "1:5": v, "1:38": "ο x" }, "1:5 ο] οι A (bis: item 38)")).toHaveLength(3);
+    expect(kinds({ "1:5": v, "1:7": "και και και" }, "1:5 και] om A (ter : item 7)")).toEqual([
+      "3 A omission ok",
+      "4 A omission ok",
+      "5 A omission ok",
+      " A omission ambiguous",
+    ]);
+    expect(
+      rows(
+        { "1:5": "Αδωνειας", "1:9": "Αδωνειου", "1:11": "Αδωνειας", "1:13": "Αδωνειας Αδωνειας" },
+        "1:5 Αδωνειας] Αδωνιας A (item 9 [pro Αδωνειου], 11, 13 bis)"
+      ).map((r) => `${r[1]} ${r[7]}`)
+    ).toEqual(["1:5 1", "1:9 1", "1:11 1", "1:13 1", "1:13 2"]);
+    expect(clean("1:5 αυτος] αυτου A (item infra ubique)").lines[0].notes).toHaveLength(1);
+    expect(kinds("ἐπ᾽ αὐτὴν x ἐπ᾽ αὐτὴν", "35:14 επ αυτην] επ αυτης 𝐷 (bis ?)")).toHaveLength(2);
+  });
+  it("matches an item's lemma whose ending changes at the other verse, and a lemma in lettered verses (4 Kgdms 1:8, 1 Kgdms 2:10)", () => {
+    expect(
+      rows(
+        { "1:8": "Ἠλειοὺ τὸν Θεσβείτην", "1:3": "Ἠλειοὺ τὸν Θεσβείτης" },
+        "1:8 {Θεσβείτην} Θεσβειτην A (item 3)"
+      ).map((r) => `${r[1]} ${r[8]} ${r[14]}`)
+    ).toEqual(["1:8 Θεσβείτην ok", "1:3 Θεσβείτης ok"]);
+    expect(
+      rows(
+        { "2:10": "κύριος ἀσθενῆ", "2:10a": "ποιήσει τὸν ἰσχυρόν", "2:10b": "καὶ δώσει ἰσχὺν" },
+        "2:10 ισχυν] ισχυι A"
+      ).map((r) => `${r[8]} ${r[14]}`)
+    ).toEqual(["ἰσχὺν ok"]);
+  });
+  it("reads vel forte, a letter for a letter, an insertion inside a word (3 Kgdms; 2 Chr 4:10, 4:17, 7:6)", () => {
+    expect(kinds("Ιαλ", "3:7 Ιαλ (vel forte Ιαα) B*] Ιοδ vel forte Ιολ B? Ιολ A")).toEqual([
+      "1 B* agrees ok",
+      "1 B? substitution ok",
+      "1 A substitution ok",
+    ]);
+    expect(kinds("Σεχχωθ", "4:17 Σεχχωθ] pro χ 2° ω B* ᵛⁱᵈ (χ B¹) Σοκχωθ A")).toEqual([
+      "1 B* ᵛⁱᵈ substitution ok",
+      "1 B¹ agrees ok",
+      "1 A substitution ok",
+    ]);
+    expect(kinds("οἱ Λευεῖται", "7:6 Λευειται] Δ pro Λ B* ᵛⁱᵈ Λευιται A")).toEqual([
+      "2 B* ᵛⁱᵈ substitution ok",
+      "2 A substitution ok",
+    ]);
+    expect(
+      clean("4:10 μετρων] inter με et τρων ins τρων κ′ χειλιαδας A").lines[0].notes[0].readings[0]
+    ).toMatchObject({
+      words: ["τρων", "κ′", "χειλιαδας"],
+      marks: ["inter", "με", "et", "τρων", "ins"],
+    });
+  });
+  it("reads a manuscript breaking off, Latin remarks and erasures as remarks (2 Kgdms, 2 Chr, 4 Kgdms)", () => {
+    expect(kinds("τὴν Γαλααδεῖτιν", "2:9 {τὴν Γαλααδεῖτιν} την Γα| B")).toEqual([
+      "1-2 B remark ok",
+    ]);
+    expect(kinds("2:11 x", "2:11-14 retractavit Aᵇ")).toEqual([" Aᵇ remark no-lemma"]);
+    const v = "καὶ το αὐτῆς ἀνδρῶν Μωηλ ἐκ Μεσημα";
+    for (const n of [
+      "5:6 και 1°] sign veluti apicem in α inferius prae se fert Bᵃ?",
+      "2:2 ανδρων] seq ras 2 linearum in A",
+      "10:11 το] ο 1° “vid aliq passum esse” in B",
+      "10:24 το] nonnulla perier in A",
+      "11:14 το] πορευθωμων A* (ω 2° improb A?)",
+      "2:55 εκ Μεσημα] in εσ corr aliq B? εξ Αιμαθ A",
+    ])
+      expect(kinds(v, n).some((k) => / remark ok$/u.test(k))).toBe(true);
+    expect(kinds("αὐτῆς", "3:3 αυτης] ras των A?ᵛⁱᵈ")).toEqual(["1 A?ᵛⁱᵈ remark ok"]);
+    expect(kinds("Μωηλ", "2:29 Μωηλ] Μωδαδ A (δ 2° sup ras Aᵃ)").sort()).toEqual([
+      "1 A substitution ok",
+      "1 Aᵃ remark ok",
+    ]);
+  });
+  it("takes letters erased that give our text back as agreeing, and an ending as a word (gen 31:44, 33:14; Prov)", () => {
+    expect(kinds("σύ", "31:44 συ] σου A* (ο ras A¹?ᵃ?)")).toEqual([
+      "1 A* substitution ok",
+      "1 A¹? agrees ok",
+      "1 Aᵃ? agrees ok",
+    ]);
+    expect(kinds("προελθάτω", "33:14 προελθατω] προσελθατω A* (σ ras Aᵃ?)")).toEqual([
+      "1 A* substitution ok",
+      "1 Aᵃ? agrees ok",
+    ]);
+    expect(kinds("πόλις", "1:1 πολις ℵ* (-λεις ℵᶜ·ᵇ) Q*] πολεις A")).toContain(
+      "1 ℵᶜ·ᵇ substitution ok"
+    );
+    expect(kinds("ὄνομα", "1:1 {ὄνομα} ονοματος A (-μα B)")).toEqual([
+      "1 A substitution ok",
+      "1 B agrees ok",
+    ]);
+  });
+  it("reads verse orders and whole verses left out, and the Psalms' stichometry (3 Kgdms 7:7-10, 4:20-30, 6:2-5; Ps)", () => {
+    expect(kinds("7:7 α", "7:7-10 hunc ord sequitur A: 8, 9, 7, 10")).toEqual([
+      " A transposition verse",
+    ]);
+    expect(kinds("4:20 α", "4:20-30 hunc ord sequitur A: 22—24, 20—21, 25—30")).toEqual([
+      " A transposition verse",
+    ]);
+    expect(kinds("7:38 α", "7:38-50 anteponit A")).toEqual([" A transposition verse"]);
+    expect(kinds("6:2 α", "6:2-5 om A")).toEqual([" A omission verse"]);
+    expect(kinds("10:5 α", "10:5 om B* (hab Bᵃᵇ ᵐᵍ ⁱⁿᶠ)")).toEqual([
+      " B* omission verse",
+      " Bᵃᵇ ᵐᵍ ⁱⁿᶠ agrees verse",
+    ]);
+    expect(kinds("3:9 α", "3:9 — Stich 15 BℵA 7 Rᵃ")).toEqual([
+      " B remark verse",
+      " ℵ remark verse",
+      " A remark verse",
+      " Rᵃ remark verse",
+    ]);
+  });
+  it("reads deest and hiat as the witness lacking the text, and a spelling with no siglum in the lemma (Ps)", () => {
+    expect(kinds("Ιεμενι", "4:2 Ιεμενι] Ιαμεινι B Ιεμενι A hiat R")).toEqual([
+      "1 B substitution ok",
+      "1 A agrees ok",
+      "1 R remark ok",
+    ]);
+    expect(kinds("ψαλμός", "1:1 ψαλμος] deest in ℵ")).toEqual(["1 ℵ remark ok"]);
+    expect(kinds("ἀποστρέψεις", "4:3 αποστρεψεις BℵU (αποστεψις)] αποστρεψης A")).toEqual([
+      "1 B agrees ok",
+      "1 ℵ agrees ok",
+      "1 A substitution ok",
+      "1 U substitution ok",
+    ]);
+  });
+  it("reads a witness's remark inside the lemma (gen 35:2, 34:16, 37:5, 40:11, 41:11)", () => {
+    expect(kinds("καθαρίσασθε", "35:2 καθαρισασθε A𝐷 (D ...ισασθε)] καθαρισεσθε E")).toEqual([
+      "1 A agrees ok",
+      "1 𝐷 agrees ok",
+      "1 E substitution ok",
+      "1 D agrees ok",
+    ]);
+    expect(
+      rows({ "34:16": "οἰκήσωμεν" }, "34:16 {οἰκήσωμεν} οικησομεν D (...κησομ[εν]) E").map(
+        (r) => `${r[9]} ${r[13]}`
+      )
+    ).toEqual(["D (...κησομ[εν])", "E "]);
+    clean("37:5 αυτο AD (sed om 𝐷)] αυτω E* (ο superscr Eᵇ ?)");
+    expect(kinds("αὐτό", "37:5 αυτο AD (sed om 𝐷)] αυτω E* (ο superscr Eᵇ ?)")).toContain(
+      "1 𝐷 omission ok"
+    );
+    expect(kinds("τὰς χεῖρας", "40:11 τας χειρας AD (𝐷 sine τας)] την χειρα E")).toContain(
+      "1 𝐷 omission ok"
+    );
+    expect(
+      kinds("ἐνύπνιον", "41:11 ενυπνιον 1°] pr εκαστος 𝐷 (ε[κ]ασ[τος] D) + αμφοτεροι E")
+    ).toEqual(["1 𝐷 addition ok", "1 D addition ok", "1 E addition ok"]);
+  });
+  it("reads two witnesses joined by +, a corrector's spelling of an addition, one row for a part spelling (gen 32:24, 36:23, 31:38, 33:15)", () => {
+    expect(
+      kinds(
+        "μετ᾽ αὐτοῦ ἄνθρωπος",
+        "32:24 μετ αυτου ανθρωπος] αγγελος μετ αυτου 𝐷+𝐷ˢⁱˡ α̅ν̅ο̅ς̅ μετ αυτου E"
+      )
+    ).toEqual(["1-3 𝐷 substitution ok", "1-3 𝐷ˢⁱˡ substitution ok", "1-3 E transposition ok"]);
+    expect(kinds("Σώφ", "36:23 Σωφ] και Σωφαν 𝐷 (+ 𝐷ˢⁱˡ) Σωρ E")).toEqual([
+      "1 𝐷 substitution ok",
+      "1 𝐷ˢⁱˡ substitution ok",
+      "1 E substitution ok",
+    ]);
+    expect(kinds("εἴκοσι", "31:38 εικοσι] pr ετι E* (ετη E¹?ᵃ?)")).toEqual([
+      "1 E* addition ok",
+      "1 E¹? addition ok",
+      "1 Eᵃ? addition ok",
+    ]);
+    expect(
+      kinds("αὐτὸς σὺ πορεύῃ", "33:15 αυτος συ πορευη] συ αυτος συμπορευση (-ρευη F) μεθ ημων AF")
+    ).toEqual(["1-3 A substitution ok", "1-3 F substitution ok"]);
+  });
+  it("reads two statements of one witness joined by et, a numeral for a number word, 2ᶜ for 2°, Ϗ (exod 30:10, 30:23, 34:21)", () => {
+    expect(
+      clean(
+        "30:10 επι των κερ.] επι των sup ras et pr και επιθησει Aᵃ"
+      ).lines[0].notes[0].readings.map((r) => r.witnesses)
+    ).toEqual([["Aᵃ"], ["Aᵃ"]]);
+    expect(
+      kinds(
+        "καὶ καλάμου εὐώδους διακοσίους",
+        "30:23 και καλ. ευωδ. διακοσιους] ϗ καλ. ευωδ. σ′ Aᵃ ᵐᵍ"
+      )
+    ).toEqual(["1-4 Aᵃ ᵐᵍ substitution ok"]);
+    // the Three are still refused where nothing makes them a number
+    expect(parse("1:1 εν] ενι α′ | εν] εν A\n").problems.join("\n")).toMatch(/α′ is not a Greek/);
+    expect(kinds("κατάπαυσις κατάπαυσις", "34:21 καταπαυσις 2ᶜ] καταπαυσεις A")).toEqual([
+      "2 A substitution ok",
+    ]);
+    expect(kinds("τὸν οὐρανόν", "1:1 {οὐρανόν} ουρανιον A")).toEqual(["2 A substitution ok"]);
+  });
+  it("reads 1 Chronicles' places after readings, a word with its place before its reading, a raised ι", () => {
+    expect(kinds("υἱὸς καὶ υἱὸς", "3:22 υιος 2° υιοι A")).toEqual(["3 A substitution ok"]);
+    expect(kinds("Αμαρεια x Αμαρεια", "6:7 Αμαρεια] Αμαριαν (1°) Αμαριας (2°) A")).toEqual([
+      "1 A substitution ok",
+      "3 A substitution ok",
+    ]);
+    expect(kinds("Ἀσαὴλ ἐκκλῖναι", "2:20 {Ἀσαὴλ ἐκκλῖναι} Ασαηλ εκκλᶥναι A")).toEqual([
+      "1-2 A agrees ok",
+    ]);
+  });
+});
+
+describe("the leaf's collated manuscripts (#218, tooling round 7)", () => {
+  it("reads the # collated line and flags a siglum the leaf does not collate", () => {
+    const f = parseApparatus(`${HEAD}# collated A\n7:6 Λευειται] Λευιται ℵ | ουτος] αυτος A\n`);
+    expect(f.problems).toEqual([]);
+    expect(f.collated).toBe("A");
+    expect(uncollated("2chr", f).join("\n")).toMatch(/line 1 \(7:6\): ℵ is not collated/);
+    // B and the text's own manuscript always; correctors of a collated one
+    const g = parseApparatus(`${HEAD}# collated DE\n3:1 οφις] ο οφις 𝐷ˢⁱˡ E* Eᵇ A B\n`);
+    expect(uncollated("gen", g)).toEqual([]);
+    expect(parseApparatus(`${HEAD}# collated Syr\n`).problems.join("")).toMatch(/# collated Syr/);
+    expect(parseApparatus(`${HEAD}# collated -\n`).problems).toEqual([]);
+  });
+  it("without the line, flags ℵ only where Sinaiticus does not survive", () => {
+    const f = parse("4:3 Ουριον] Ουρειον ℵ\n");
+    expect(uncollated("2chr", f)).toHaveLength(1);
+    expect(uncollated("1chr", parse("12:3 Ουριον] Ουρειον ℵ\n"))).toEqual([]);
+    expect(uncollated("1chr", parse("4:3 Ουριον] Ουρειον ℵ\n"))).toHaveLength(1);
+    expect(uncollated("ps", f)).toEqual([]);
+    expect([
+      alephIn("2esd", 9009, 9010),
+      alephIn("2esd", 8001, 9008),
+      alephIn("esth", 1, 2),
+    ]).toEqual([true, false, true]);
+  });
+  it("reads the margin siglum from Tesseract's English OCR", () => {
+    expect(
+      ["AF", "| AF", "RAF", "SAQ", "DE", "Ak", "Syr", "", "q", "RAR"].map((s) => marginSiglum(s))
+    ).toEqual(["AF", "AF", "ℵAF", "ℵAQ", "DE", "AF", null, null, null, "ℵAR"]);
+  });
+  it("maps δ and Δ to ℵ only where the leaf collates it; a δ before a word is a verse 5", () => {
+    expect(normalizeOcr("4 Ουριον] Ουρειον δ | 5 και] om Α", { aleph: true }).text).toBe(
+      "4 Ουριον] Ουρειον ℵ | 5 και] om A"
+    );
+    expect(normalizeOcr("4 Ουριον] Ουρειον Δ 1 εν] om Α", { aleph: false }).text).toBe(
+      "4 Ουριον] Ουρειον A 1 εν] om A"
+    );
+    expect(normalizeOcr("4 Ουριον] Ουρειον Α δ Σαμα] Σαμαρ Α", { aleph: true }).text).toBe(
+      "4 Ουριον] Ουρειον A 5 Σαμα] Σαμαρ A"
+    );
+    expect(normalizeOcr("δ1 και] om Α", { aleph: true }).text).toBe("51 και] om A");
+    expect(normalizeOcr("Ν 1 και] om Α", { aleph: false }).text).toBe("V 1 και] om A");
+  });
+  it("leaves roman D or italic 𝐷 for the transcriber, which the parser refuses", () => {
+    expect(normalizeOcr("3 του] του 7)", { italicD: true }).text).toBe("3 του] του ⟨D/𝐷⟩");
+    expect(parse("3:3 του] του ⟨D/𝐷⟩\n").problems.join("")).toMatch(/read roman D or italic 𝐷/);
   });
 });
