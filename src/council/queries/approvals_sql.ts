@@ -23,7 +23,7 @@ export async function lockApprovals(client: Client): Promise<void> {
 export const approveQuery = `-- name: Approve :one
 INSERT INTO approvals (ref, number, user_id)
 SELECT v.ref, v.number, $1 FROM versions v
-WHERE v.ref = $2 AND v.number = $3
+WHERE v.ref = $2 AND v.number = $3 AND v.aligned
 ON CONFLICT (ref, user_id) DO UPDATE SET number = excluded.number, created_at = now()
 RETURNING number`;
 
@@ -75,6 +75,7 @@ WITH members AS (
   SELECT a.ref, a.number, count(*) AS approvals
   FROM approvals a
   JOIN users u ON u.id = a.user_id
+  JOIN versions v ON v.ref = a.ref AND v.number = a.number AND v.aligned
   WHERE u.active AND ($1::text IS NULL OR a.ref = $1::text)
   GROUP BY a.ref, a.number
 )
@@ -116,7 +117,7 @@ export const forceAcceptanceQuery = `-- name: ForceAcceptance :one
 INSERT INTO acceptances (ref, number, forced_by, reason)
 SELECT v.ref, v.number, $1, $2
 FROM versions v
-WHERE v.ref = $3 AND v.number = $4
+WHERE v.ref = $3 AND v.number = $4 AND v.aligned
   AND (SELECT c.number FROM acceptances c WHERE c.ref = v.ref ORDER BY c.id DESC LIMIT 1)
     IS DISTINCT FROM v.number
 RETURNING number`;

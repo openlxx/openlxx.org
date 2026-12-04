@@ -8,7 +8,7 @@ import pg from "pg";
 import { describe, expect, it } from "vitest";
 import { forceAccept } from "../council/approvals.js";
 import { createUser } from "../council/queries/users_sql.js";
-import { skipWithoutCouncilDb, withRollback } from "../council/testing.js";
+import { ALIGNED, skipWithoutCouncilDb, withRollback } from "../council/testing.js";
 import { saveVersion } from "../council/versions.js";
 import { fromExpressApp } from "./rest/application.js";
 import { readHandler, siteHandler } from "./site.js";
@@ -104,8 +104,18 @@ describe("readHandler", () => {
           passwordHash: "x",
           role: "admin",
         }))!.id;
-        await saveVersion(db, { ref: REF, text: "First accepted.", author: admin });
-        await saveVersion(db, { ref: REF, text: "Second accepted.", author: admin });
+        await saveVersion(db, {
+          ref: REF,
+          text: "First accepted.",
+          author: admin,
+          alignment: ALIGNED,
+        });
+        await saveVersion(db, {
+          ref: REF,
+          text: "Second accepted.",
+          author: admin,
+          alignment: ALIGNED,
+        });
         await serve(db, dir, async (base) => {
           const url = `${base}/read/${slug}/1/`;
           const before = await fetch(url);
@@ -138,8 +148,8 @@ describe("readHandler", () => {
           passwordHash: "x",
           role: "admin",
         }))!.id;
-        await saveVersion(db, { ref: REF, text: "Exported.", author: admin });
-        await saveVersion(db, { ref: REF, text: "Changed.", author: admin });
+        await saveVersion(db, { ref: REF, text: "Exported.", author: admin, alignment: ALIGNED });
+        await saveVersion(db, { ref: REF, text: "Changed.", author: admin, alignment: ALIGNED });
         await forceAccept(db, { ref: REF, number: 1, admin, reason: "Test." });
         await serve(db, dir, async (base) => {
           const url = `${base}/read/${slug}/1/`;
@@ -162,7 +172,7 @@ describe("readHandler", () => {
           passwordHash: "x",
           role: "admin",
         }))!.id;
-        await saveVersion(db, { ref: REF, text: "Accepted.", author: admin });
+        await saveVersion(db, { ref: REF, text: "Accepted.", author: admin, alignment: ALIGNED });
         await serve(db, dir, async (base) => {
           const url = `${base}/study/${slug}/1/`;
           expect(await (await fetch(url)).text()).toBe(file);

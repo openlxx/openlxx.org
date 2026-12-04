@@ -152,12 +152,14 @@ describe("review pages", () => {
           text: "In the beginning God made",
           author: "Anna",
           at: "2026-11-30T14:05:00Z",
+          aligned: true,
         },
         {
           number: 2,
           text: "In the beginning God created <b>",
           author: "Basil",
           at: "2026-11-30T15:00:00Z",
+          aligned: true,
         },
       ],
     };
@@ -215,8 +217,8 @@ describe("review pages", () => {
       members: 3,
       versions: {
         [ref]: [
-          { number: 1, text: "one", author: "Anna", at },
-          { number: 2, text: "two", author: "Basil", at },
+          { number: 1, text: "one", author: "Anna", at, aligned: true },
+          { number: 2, text: "two", author: "Basil", at, aligned: true },
         ],
       },
       approvals: {
@@ -358,6 +360,99 @@ describe("review pages", () => {
     expect(out).toContain("to comment, write and approve.");
   });
 
+  it("shows a version's alignment, its editor, and approval waiting on it (#200)", async () => {
+    const gen = (await chapter("genesis", "1"))!;
+    const ref = "gen.1.1";
+    const at = "2026-11-30T14:05:00Z";
+    const verse = gen.items.find((i) => i.kind === "verse" && i.ref === ref)!;
+    const greek = verse.kind === "verse" ? verse.words.map((w) => w.n) : [];
+    const council = (v2: {
+      aligned: boolean;
+      groups?: { greek: number[]; readable: number[] }[];
+    }) => ({
+      members: 2,
+      versions: {
+        [ref]: [
+          { number: 1, text: "In the beginning", author: "Anna", at, aligned: false },
+          { number: 2, text: "In the beginning", author: "Basil", at, ...v2 },
+        ],
+      },
+      approvals: {},
+      accepted: {},
+      roster: ["Anna", "Basil"],
+      csrf: "t",
+      you: { name: "Anna", admin: true },
+      view: {},
+    });
+    // v2 aligns only ἐν ἀρχῇ to "In beginning": the rest is left.
+    const partial = page({
+      chapter: gen,
+      verse: "1",
+      council: council({
+        aligned: false,
+        groups: [{ greek: greek.slice(0, 2), readable: [1, 3] }],
+      }),
+    });
+    expect(partial).toContain('<h2 id="align">Alignment <span class="count">v2</span></h2>');
+    expect(partial).toContain(`${greek.length - 2} Greek and 1 English word are left.`);
+    expect(partial).toContain(
+      `Align every word before approving: ${greek.length - 2} Greek and 1 English word are left.`
+    );
+    expect(partial).toMatch(
+      /<button type="button" class="button" aria-disabled="true" aria-describedby="status-blocked">Approve v2<\/button>/
+    );
+    expect(partial).not.toContain('action="/review/genesis/1/1/approve');
+    expect(partial).toContain('action="/review/genesis/1/1/align#align"');
+    expect(partial).toContain(
+      `<span lang="grc">${
+        verse.kind === "verse" &&
+        verse.words
+          .slice(0, 2)
+          .map((w) => w.word)
+          .join(" ")
+      }</span>`
+    );
+    expect(partial).toContain("Save alignment as v3");
+    expect(partial).toContain('<span class="visually-hidden">, not aligned</span>');
+    expect(partial).toContain("Align v1 to approve it");
+    // No aligned version: the admin can't force one.
+    expect(partial).toContain("once its alignment is complete");
+    expect(partial).not.toContain("Accept without full approval</button>");
+
+    const whole = page({
+      chapter: gen,
+      verse: "1",
+      council: council({ aligned: true, groups: [{ greek, readable: [1, 2, 3] }] }),
+    });
+    expect(whole).toContain("Every word is aligned.");
+    expect(whole).toContain('action="/review/genesis/1/1/approve#approvals"');
+    expect(whole).not.toContain('aria-disabled="true"');
+    expect(whole).toContain('name="number" required="" disabled="" value="1"');
+    expect(whole).toContain("v1 (not aligned)");
+
+    // Signed out: the groups, no editor.
+    const reader = page({
+      chapter: gen,
+      verse: "1",
+      council: {
+        ...council({ aligned: true, groups: [{ greek, readable: [1, 2, 3] }] }),
+        csrf: undefined,
+        you: undefined,
+      },
+    });
+    expect(reader).toContain('<ol class="align-groups">');
+    expect(reader).not.toContain("align-form");
+
+    // The chapter: the next step is aligning.
+    const chapterPage = page({
+      chapter: gen,
+      council: council({ aligned: false }),
+    });
+    expect(chapterPage).toContain(
+      '<a class="button primary" href="/review/genesis/1/1/#align">Align v2<span class="visually-hidden"> of verse 1</span></a>'
+    );
+  });
+
   it("shows threads on each layer, marks their words and keeps moved ones quoted", async () => {
     const gen = (await chapter("genesis", "1"))!;
     const one = gen.items.find((i) => i.kind === "verse" && i.verse === "1")!;
@@ -367,8 +462,8 @@ describe("review pages", () => {
     const at = "2026-11-30T14:05:00Z";
     const versions = {
       [one.ref]: [
-        { number: 1, text: "In the beginning God made", author: "Anna", at },
-        { number: 2, text: "In the beginning God created", author: "Basil", at },
+        { number: 1, text: "In the beginning God made", author: "Anna", at, aligned: true },
+        { number: 2, text: "In the beginning God created", author: "Basil", at, aligned: true },
       ],
     };
     const thread = (id: number, rest: Partial<Thread> & Pick<Thread, "layer">): Thread => ({

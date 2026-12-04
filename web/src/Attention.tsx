@@ -1,4 +1,4 @@
-// Needs attention (#121): what waits on the signed-in member, in three
+// Needs attention (#121): what waits on the signed-in member, in four
 // groups, each item a link to its verse. Rendered by the server
 // (src/council/attention.ts); the header links here with the count.
 import type { ReactNode } from "react";
@@ -63,12 +63,21 @@ export function AttentionPage({ attention: { members, items } }: { attention: At
             <b>Nothing needs you right now.</b>
           </p>
           <p className="hint">
-            New replies in your threads, new versions of verses you approved and versions waiting
-            for your approval will show here.
+            New replies in your threads, new versions of verses you approved, versions waiting for
+            your approval and versions waiting for an alignment will show here.
           </p>
         </div>
       ) : (
         <>
+          <Group
+            id="align"
+            title="Waiting for an alignment"
+            items={of("align")}
+            line={(a) => ({
+              what: `align v${a.number}`,
+              note: `Every word needs aligning before v${a.number} can be approved · v${a.number} by ${a.who}`,
+            })}
+          />
           <Group
             id="threads"
             title="New replies in your threads"

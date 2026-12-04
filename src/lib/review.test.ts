@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 import { councilUnavailableHandler } from "../council/db.js";
 import { countActiveMembers } from "../council/queries/review_sql.js";
 import { createUser } from "../council/queries/users_sql.js";
-import { skipWithoutCouncilDb, withRollback } from "../council/testing.js";
+import { ALIGNED, skipWithoutCouncilDb, withRollback } from "../council/testing.js";
 import { fromExpressApp } from "./rest/application.js";
 import { requireAdmin, requireMember } from "../council/auth.js";
 import { approve, forceAccept } from "../council/approvals.js";
@@ -16,6 +16,7 @@ import { listVersions } from "../council/queries/versions_sql.js";
 import { saveVersion } from "../council/versions.js";
 import {
   acceptHandler,
+  alignHandler,
   approveHandler,
   nextNeed,
   progressHandler,
@@ -48,7 +49,20 @@ const pages: ReviewPages = {
     slug === "genesis" && label === "31"
       ? {
           items: [
-            { verse: "1", ref: REF, anchor: "genesis-31-1" },
+            {
+              verse: "1",
+              ref: REF,
+              anchor: "genesis-31-1",
+              // "In the beginning", as the literal has it, is aligned when saved (#199).
+              words: [
+                { n: 1, word: "ἐν", lemma: "ἐν" },
+                { n: 2, word: "ἀρχῇ", lemma: "ἀρχή" },
+              ],
+              segments: [
+                { text: "In the", ns: [1] },
+                { text: "beginning", ns: [2] },
+              ],
+            },
             { verse: "48a", ref: `${REF}a`, anchor: "genesis-31-48a" },
           ],
         }
@@ -91,6 +105,7 @@ async function serve(
   app.post("/review/:book/:chapter/:verse/approve", requireMember, approveHandler(pages));
   app.post("/review/:book/:chapter/:verse/withdraw", requireMember, withdrawHandler(pages));
   app.post("/review/:book/:chapter/:verse/accept", ...requireAdmin, acceptHandler(pages));
+  app.post("/review/:book/:chapter/:verse/align", requireMember, alignHandler(pages));
   app.use(councilUnavailableHandler("production"));
   const server = await new Promise<ReturnType<typeof app.listen>>((resolve) => {
     const s = app.listen(0, "127.0.0.1", () => resolve(s));
@@ -239,6 +254,65 @@ describe("reviewHandler", () => {
     })
   );
 
+  it.skipIf(skipWithoutCouncilDb)(
+    "refuses to approve a version not aligned, and aligns it as a new version (#200)",
+    () =>
+      withRollback(async (db) => {
+        const member = (await createUser(db, {
+          displayName: `align-${randomUUID()}`,
+          passwordHash: "x",
+          role: "member",
+        }))!.id;
+        const post = (base: string, action: string, form: Record<string, string>) =>
+          fetch(`${base}/review/genesis/31/1/${action}`, {
+            method: "POST",
+            redirect: "manual",
+            body: new URLSearchParams(form),
+          });
+        await serve(
+          db,
+          async (base) => {
+            // "In" kept, "the start" changed: the draft leaves ἀρχῇ and two words.
+            await post(base, "", { text: "In the start" });
+            const [v1] = await listVersions(db, { refs: [REF] });
+            expect(v1?.aligned).toBe(false);
+            const refused = await post(base, "approve", { number: "1" });
+            expect(refused.status).toBe(400);
+            expect(await refused.text()).toContain("Align every word of v1 before approving it");
+            const bad = await post(base, "align", { number: "1", groups: "[[1]]" });
+            expect(bad.status).toBe(400);
+            expect(await bad.text()).toContain("could not be read");
+            const twice = await post(base, "align", {
+              number: "1",
+              groups: JSON.stringify([
+                { greek: [1], readable: [1] },
+                { greek: [1], readable: [2] },
+              ]),
+            });
+            expect(await twice.text()).toContain("only one group");
+            const groups = JSON.stringify([
+              { greek: [1, 2], readable: [1, 3] },
+              { greek: [], readable: [2] },
+            ]);
+            const aligned = await post(base, "align", { number: "1", base: "1", groups });
+            expect(aligned.status).toBe(303);
+            expect(aligned.headers.get("location")).toBe(
+              "/review/genesis/31/1/?saved=2&base=1#align"
+            );
+            const again = await post(base, "align", { number: "1", base: "2", groups });
+            expect(again.headers.get("location")).toBe("/review/genesis/31/1/?unchanged=2#align");
+            const versions = await listVersions(db, { refs: [REF] });
+            expect(versions.map((v) => [v.number, v.text, v.aligned])).toEqual([
+              [1, "In the start", false],
+              [2, "In the start", true],
+            ]);
+            expect((await post(base, "approve", { number: "2" })).status).toBe(303);
+          },
+          member
+        );
+      })
+  );
+
   it("falls through to the 404 for an unknown chapter or verse, without the database", async () => {
     const down = new pg.Pool({ connectionString: "postgres://x:x@127.0.0.1:1/x" });
     await serve(down, async (base) => {
@@ -274,7 +348,8 @@ describe("progressHandler", () => {
         const admin = await join("admin");
         const member = await join("member");
         const ref = (chapter: string, verse: string) => `${BOOK}.${chapter}.${verse}`;
-        const save = (r: string, text: string) => saveVersion(db, { ref: r, text, author: member });
+        const save = (r: string, text: string) =>
+          saveVersion(db, { ref: r, text, author: member, alignment: ALIGNED });
         // 1:1 accepted by the council, 1:2 by an admin, 1:3 back in review
         // with a newer version, 1:4 untouched; A:1 in review with one approval.
         await save(ref("1", "1"), "one");

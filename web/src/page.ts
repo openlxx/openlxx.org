@@ -2,6 +2,7 @@
 // Page per URL, renders it on the server, and embeds it as window.__PAGE__ so
 // the browser hydrates the same tree. A new kind of page adds a variant here
 // and a case in Page.tsx.
+import type { Group } from "../../src/council/alignment";
 import type { Layer } from "../../src/council/anchors";
 import type { Stats } from "./stats";
 
@@ -329,6 +330,7 @@ export type AttentionItem = { verse: string; href: string; at: string } & (
   | { kind: "thread"; layer: Layer; quote: string; who: string }
   | { kind: "superseded"; number: number; approved: number; who: string }
   | { kind: "waiting"; number: number; approvals: number }
+  | { kind: "align"; number: number; who: string }
 );
 
 /** The needs attention page: everything at once, grouped by kind on the page. */
@@ -457,6 +459,10 @@ export interface Version {
   author: string;
   /** When it was saved, ISO 8601. */
   at: string;
+  /** Whether its alignment to the Greek covers every word both ways (#200): only then can it be approved. */
+  aligned: boolean;
+  /** Its alignment's groups (src/council/alignment.ts), on a verse's own page; none before #199. */
+  groups?: Group[];
 }
 
 export interface VersionView {
@@ -484,6 +490,8 @@ export interface VersionView {
     body: string;
     error: string;
   };
+  /** An alignment of vNUMBER that was refused, shown again with the groups sent (#200). */
+  aligning?: { number: number; groups: Group[]; error: string };
   /** An approval or acceptance that was refused, with the reason that was typed. */
   refused?: { error: string; number?: number; reason?: string };
 }

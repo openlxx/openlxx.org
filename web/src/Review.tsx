@@ -26,6 +26,7 @@ import { LAYERS, locate, units, type Layer, type Unit } from "../../src/council/
 import { diffWords } from "../../src/council/diff";
 import { ChapterHeading, Crumbs, names, VerseNumber } from "./Reading";
 import { GreekWords } from "./Study";
+import { Alignment, alignReason } from "./Align";
 
 const signIn = (next: string) => `${SIGN_IN}?${new URLSearchParams({ next })}`;
 
@@ -169,6 +170,7 @@ function VersePage({
   const versions = council.versions[verse.ref] ?? [];
   const threads = council.threads?.[verse.ref] ?? [];
   const [prev, next] = [verses[at - 1], verses[at + 1]];
+  const shown = shownVersion(versions, council, true);
   return (
     <>
       <p className="subline">
@@ -223,6 +225,15 @@ function VersePage({
         <div className="work">
           {council.csrf && (
             <Write verse={verse} versions={versions} council={council} here={here} />
+          )}
+          {shown && (
+            <Alignment
+              verse={verse}
+              version={shown}
+              versions={versions}
+              council={council}
+              here={here}
+            />
           )}
           <Versions verse={verse} versions={versions} council={council} here={here} />
           <Approvals versions={versions} council={council} ref_={verse.ref} here={here} />
@@ -584,6 +595,22 @@ function Status({
       )}
       {csrf &&
         needs &&
+        !newest!.aligned &&
+        (onChapter ? (
+          <a className="button primary" href={`${here}#align`}>
+            Align v{newest!.number}
+            {which}
+          </a>
+        ) : (
+          shownVersion(council.versions[verse.ref] ?? [], council, true) === newest && (
+            <Blocked id="status-blocked" reason={alignReason(verse, newest!)!}>
+              Approve v{newest!.number}
+            </Blocked>
+          )
+        ))}
+      {csrf &&
+        needs &&
+        newest!.aligned &&
         (onChapter ||
           shownVersion(council.versions[verse.ref] ?? [], council, true) === newest) && (
           <VerseAction
@@ -610,6 +637,23 @@ function Status({
         </span>
       )}
     </div>
+  );
+}
+
+/**
+ * An approve control that waits on the version's alignment (#200): it stays
+ * in the tab order, says why it does nothing, and links to the alignment.
+ */
+function Blocked({ id, reason, children }: { id: string; reason: string; children: ReactNode }) {
+  return (
+    <span className="blocked">
+      <button type="button" className="button" aria-disabled="true" aria-describedby={id}>
+        {children}
+      </button>{" "}
+      <span className="hint" id={id}>
+        {reason} <a href="#align">Go to the alignment</a>
+      </span>
+    </span>
   );
 }
 
@@ -705,7 +749,10 @@ function Approvals({
               )}
             </p>
           )}
-          <p className="hint">A version is accepted when every active member approves it.</p>
+          <p className="hint">
+            A version is accepted when every active member approves it. Only a version whose
+            alignment is complete can be approved.
+          </p>
           <ul className="roster">
             {(council.roster ?? []).map((name) => {
               const theirs = approvals.find((a) => a.member === name)?.number;
@@ -730,7 +777,12 @@ function Approvals({
               </VerseAction>
             </div>
           )}
-          {csrf && you?.admin && (
+          {csrf && you?.admin && !versions.some((v) => v.aligned) && (
+            <p className="hint">
+              An admin can accept a version without full approval once its alignment is complete.
+            </p>
+          )}
+          {csrf && you?.admin && versions.some((v) => v.aligned) && (
             <form method="post" action={`${here}accept#approvals`} className="account-form force">
               <input type="hidden" name="_csrf" value={csrf} />
               <fieldset className="panel">
@@ -748,9 +800,14 @@ function Approvals({
                         name="number"
                         value={v.number}
                         required
-                        defaultChecked={v.number === (refused?.number ?? newest.number)}
+                        disabled={!v.aligned}
+                        defaultChecked={
+                          v.number ===
+                          (refused?.number ?? versions.filter((x) => x.aligned).at(-1)?.number)
+                        }
                       />{" "}
                       v{v.number}
+                      {!v.aligned && " (not aligned)"}
                     </label>
                   ))}
                 </fieldset>
@@ -811,8 +868,8 @@ function Write({
           <label htmlFor="text">Readable English</label>
           <p className="hint" id="text-hint">
             {shown
-              ? `Starts from v${shown.number}. Saving adds v${next}. Earlier versions stay as they are.`
-              : "Starts from the literal. Saving adds v1."}
+              ? `Starts from v${shown.number}. Saving adds v${next}, its alignment carried over from v${shown.number} for the words you keep. Earlier versions stay as they are.`
+              : "Starts from the literal. Saving adds v1, aligned to the Greek where it keeps the literal's words."}
           </p>
           <textarea
             id="text"
@@ -913,17 +970,25 @@ function Versions({
                       </time>{" "}
                       · {names.length ? `approved by ${names.join(", ")}` : "no approvals"}
                       {accepted?.number === v.number && " · accepted"}
+                      {!v.aligned && " · not aligned"}
                       {v === shown && " · shown above"}
                     </p>
                     <div className="acts">
                       {v !== shown && (
                         <a href={`${here}?v=${v.number}#${verse.anchor}`}>Show v{v.number} above</a>
                       )}
-                      {csrf && mine !== v.number && !(needs && v === newest && v === shown) && (
-                        <VerseAction csrf={csrf} here={here} action="approve" number={v.number}>
-                          Approve v{v.number}
-                        </VerseAction>
-                      )}
+                      {csrf &&
+                        mine !== v.number &&
+                        !(needs && v === newest && v === shown) &&
+                        (v.aligned ? (
+                          <VerseAction csrf={csrf} here={here} action="approve" number={v.number}>
+                            Approve v{v.number}
+                          </VerseAction>
+                        ) : (
+                          <a href={`${here}${v === newest ? "" : `?v=${v.number}`}#align`}>
+                            Align v{v.number} to approve it
+                          </a>
+                        ))}
                       {v.number > 1 && (
                         <a href={`${here}?from=${v.number - 1}&to=${v.number}#compare`}>
                           Compare v{v.number} with v{v.number - 1}

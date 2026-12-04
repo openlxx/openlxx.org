@@ -72,7 +72,7 @@ export const saveVersion = (
     const groups = args.alignment?.groups ?? [];
     for (let attempt = 0; attempt < 10; attempt++) {
       const newest = await newestVersion(tx, { ref: args.ref });
-      if (newest?.text === args.text) {
+      if (newest?.text === args.text && newest.aligned === (args.alignment?.aligned ?? false)) {
         const rows = await listAlignment(tx, { refs: [args.ref] });
         if (
           sameGroups(

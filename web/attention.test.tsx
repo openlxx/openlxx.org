@@ -24,7 +24,7 @@ describe("needs attention", () => {
     );
   });
 
-  it("lists the three groups, each item a link to its verse", () => {
+  it("lists the four groups, each item a link to its verse", () => {
     const html = renderToString(
       <App
         page={page([
@@ -54,6 +54,14 @@ describe("needs attention", () => {
             number: 1,
             approvals: 4,
           },
+          {
+            kind: "align",
+            verse: "Genesis 1:4",
+            href: "/review/genesis/1/4/#align",
+            at: "2026-11-27T12:00:00Z",
+            number: 2,
+            who: "Clement",
+          },
         ])}
         viewer={{ name: "Basil", admin: false, attention: 3 }}
       />
@@ -65,6 +73,10 @@ describe("needs attention", () => {
     expect(html).toContain("you approved v3");
     expect(html).toContain("v4 by Dorothea");
     expect(html).toContain("4 of 5 approved · you are the last one");
+    expect(text).toContain(
+      '<h2 id="align">Waiting for an alignment <span class="count">1</span></h2>'
+    );
+    expect(text).toContain('href="/review/genesis/1/4/#align">Genesis 1:4 · align v2</a>');
     expect(html).not.toContain("Nothing needs you");
   });
 

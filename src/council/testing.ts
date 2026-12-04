@@ -90,3 +90,9 @@ export function browser(base: string) {
     (await res.json()) as { page: { account: Record<string, unknown> }; viewer: unknown };
   return { jar, request, submit, page };
 }
+
+/**
+ * For saveVersion in tests that approve or accept: a version counts as
+ * aligned (#200) without real groups, where its alignment is not what is tested.
+ */
+export const ALIGNED = { groups: [], aligned: true } as const;

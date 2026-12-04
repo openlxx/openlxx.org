@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   alignmentProblem,
+  applyAlign,
   carryOver,
   coverage,
   formKey,
@@ -143,5 +144,37 @@ describe("the draft alignment", () => {
     ]);
     expect(storedGroups(words, "X", [{ greek: [3], readable: [1] }])[0]!.lemmas).toBe("=ξυζ");
     expect(formKey({ word: "Θεὸς" })).toBe(formKey({ word: "θεός" }));
+  });
+});
+
+describe("the alignment editor", () => {
+  const all = { greek: [1, 2, 3], readable: [1, 2, 3, 4] };
+  const start = [{ greek: [1, 2], readable: [1, 2] }];
+  it("pairs the selected words, moving them out of their groups", () => {
+    expect(applyAlign(start, "pair", { greek: [2, 3], readable: [3] }, all)).toEqual([
+      { greek: [1], readable: [1, 2] },
+      { greek: [2, 3], readable: [3] },
+    ]);
+    // A group left with no English is dropped, its Greek unassigned.
+    expect(applyAlign(start, "pair", { greek: [3], readable: [1, 2] }, all)).toEqual([
+      { greek: [3], readable: [1, 2] },
+    ]);
+  });
+
+  it("marks supplied English, pairs the whole verse and unpairs", () => {
+    expect(applyAlign(start, "supplied", { greek: [], readable: [4] }, all)).toEqual([
+      ...start,
+      { greek: [], readable: [4] },
+    ]);
+    expect(applyAlign(start, "whole", { greek: [], readable: [] }, all)).toEqual([all]);
+    expect(applyAlign(start, "unpair", { greek: [], readable: [] }, all, 0)).toEqual([]);
+  });
+
+  it("says what to select when a pair can't be made", () => {
+    expect(applyAlign(start, "pair", { greek: [3], readable: [] }, all)).toMatch(/English words/);
+    expect(applyAlign(start, "pair", { greek: [], readable: [3] }, all)).toMatch(/Greek words too/);
+    expect(applyAlign(start, "supplied", { greek: [3], readable: [3] }, all)).toMatch(
+      /no Greek behind it/
+    );
   });
 });
