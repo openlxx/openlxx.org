@@ -9,7 +9,7 @@ import { describe, expect, it } from "vitest";
 import { forceAccept } from "../council/approvals.js";
 import { createUser } from "../council/queries/users_sql.js";
 import { ALIGNED, skipWithoutCouncilDb, withRollback } from "../council/testing.js";
-import { saveVersion } from "../council/versions.js";
+import { saveVersion, versionAlignment } from "../council/versions.js";
 import { fromExpressApp } from "./rest/application.js";
 import { readHandler, siteHandler } from "./site.js";
 
@@ -183,6 +183,52 @@ describe("readHandler", () => {
             ref: REF,
             readable: "Accepted.",
             draft: false,
+          });
+        });
+      })
+  );
+
+  it.skipIf(skipWithoutCouncilDb)(
+    "aligns an accepted verse on /study/ by the council's alignment (#203)",
+    () =>
+      withRollback(async (db) => {
+        const slug = `t${randomUUID()}`;
+        const dir = studySite(slug);
+        const admin = (await createUser(db, {
+          displayName: `study-${randomUUID()}`,
+          passwordHash: "x",
+          role: "admin",
+        }))!.id;
+        const verse = {
+          ref: REF,
+          words: [
+            { n: 1, word: "ἐν" },
+            { n: 2, word: "ἀρχῇ" },
+          ],
+          segments: [],
+        };
+        const text = "In the beginning";
+        await saveVersion(db, {
+          ref: REF,
+          text,
+          author: admin,
+          alignment: versionAlignment(verse, text, [
+            { greek: [1, 2], readable: [1, 3] },
+            { greek: [], readable: [2] },
+          ]),
+        });
+        await forceAccept(db, { ref: REF, number: 1, admin, reason: "Test." });
+        await serve(db, dir, async (base) => {
+          expect(await readable(await fetch(`${base}/study/${slug}/1/`))).toEqual({
+            kind: "verse",
+            ref: REF,
+            readable: text,
+            draft: false,
+            readableSegments: [
+              { text: "In", ns: [1, 2] },
+              { text: "the", ns: [] },
+              { text: "beginning", ns: [1, 2] },
+            ],
           });
         });
       })

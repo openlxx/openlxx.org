@@ -17,7 +17,13 @@ import { countActiveMembers, countProgress } from "../council/queries/review_sql
 import { listComments, listThreads } from "../council/queries/threads_sql.js";
 import { listAlignment, listRenderings, listVersions } from "../council/queries/versions_sql.js";
 import { phrases, precedents, suggestVerse } from "../council/suggestions.js";
-import { type Aligned, alignmentProblem, carryOver, type Group } from "../council/alignment.js";
+import {
+  type Aligned,
+  alignedSegments,
+  alignmentProblem,
+  carryOver,
+  type Group,
+} from "../council/alignment.js";
 import { readableWords } from "../council/anchors.js";
 import {
   cleanVersion,
@@ -137,6 +143,25 @@ function lookUp(
     const rows = await listAccepted(council, { refs: [...refs] });
     if (!rows.length) return null;
     const versions = await listVersions(council, { refs: rows.map((r) => r.ref) });
+    const groups = await listAlignment(council, { refs: rows.map((r) => r.ref) });
+    // The council's alignment of each aligned accepted version (#203): /study/ highlights it.
+    const aligned = new Map(
+      rows.flatMap((a) => {
+        const v = versions.find((x) => x.ref === a.ref && x.number === a.number);
+        const own = groups.filter((g) => g.ref === a.ref && g.number === a.number);
+        return v?.aligned && own.length
+          ? [
+              [
+                a.ref,
+                alignedSegments({ text: v.text, groups: own }).map((s) => ({
+                  text: s.text,
+                  ns: s.ns,
+                })),
+              ] as const,
+            ]
+          : [];
+      })
+    );
     const text = new Map(
       rows.map((a) => [a.ref, versions.find((v) => v.ref === a.ref && v.number === a.number)!.text])
     );
@@ -148,10 +173,16 @@ function lookUp(
       ...page,
       chapter: {
         ...page.chapter,
-        // The accepted text is not aligned to the Greek words (#156) until exported.
+        // Aligned to the Greek words by the council's alignment (#203); one
+        // accepted before alignments is not, until exported.
         items: page.chapter.items.map((i) =>
           i.ref && text.has(i.ref)
-            ? { ...i, readable: text.get(i.ref), draft: false, readableSegments: undefined }
+            ? {
+                ...i,
+                readable: text.get(i.ref),
+                draft: false,
+                readableSegments: aligned.get(i.ref),
+              }
             : i
         ),
       },

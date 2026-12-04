@@ -9,9 +9,11 @@
 // with COUNCIL, so the next export of the book replaces them. The owner prunes
 // the threads not worth keeping in the export's pull request.
 //
-// The text is aligned to the Greek words where the council kept the literal
-// layer's words (#156, alignReadable); the rest is left unaligned. The literal
-// layer is not written: data/literal/ generates it.
+// The text is aligned to the Greek words by the council's own alignment of
+// the accepted version (#203, readableSegments). A version accepted before
+// alignments (#198) has none: it is aligned where the council kept the
+// literal layer's words (#156, alignReadable), the rest left unaligned. The
+// literal layer is not written: data/literal/ generates it.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import {
@@ -41,7 +43,9 @@ import {
   translationDir,
 } from "../gsb/translation.js";
 import type { Db } from "./auth.js";
+import { type Aligned, alignedSegments } from "./alignment.js";
 import { diffWords } from "./diff.js";
+import { listAlignment } from "./queries/versions_sql.js";
 import {
   listAcceptedText,
   type ListAcceptedTextRow,
@@ -137,6 +141,17 @@ export function alignReadable(
     ? items.map((it): Segment => [it.english, ...it.refs])
     : text;
 }
+
+/**
+ * The council's alignment of TEXT (#203) as the readable layer's segments: a
+ * group's first run owns its Greek words, a later run continues them
+ * ({cont: N}), supplied English has no refs.
+ */
+export const readableSegments = (aligned: Aligned): Segment[] =>
+  alignedSegments(aligned).map((s): Segment => [
+    s.text,
+    ...s.ns.map((n): Ref => (s.cont ? { cont: n } : n)),
+  ]);
 
 const isCouncil = (n: VerseNote): boolean =>
   (typeof n === "string" ? n : n.note).startsWith(COUNCIL);
@@ -240,6 +255,14 @@ export async function exportBook(db: Db, id: string): Promise<ExportResult> {
   if (ungenerated.length) return { kind: "ungenerated", chapters: ungenerated.map(String) };
 
   const notes = councilNotes(accepted, await listResolvedComments(db, { refs }));
+  const groups = await listAlignment(db, { refs });
+  // The council's alignment of each aligned accepted version (#203).
+  const council = new Map(
+    accepted.flatMap((a) => {
+      const own = groups.filter((g) => g.ref === a.ref && g.number === a.number);
+      return a.aligned && own.length ? [[a.ref, { text: a.text, groups: own }] as const] : [];
+    })
+  );
   const dir = translationDir(book);
   mkdirSync(dir, { recursive: true });
   const files = chapters.map((chapter) => {
@@ -251,7 +274,12 @@ export async function exportBook(db: Db, id: string): Promise<ExportResult> {
       .map((r) => {
         const verse = place(r)[1];
         const segs = literalSegments(literal.find((v) => v.verse === verse)?.literal ?? []);
-        return { verse, readable: alignReadable(segs, text.get(r)!), notes: notes.get(r) ?? [] };
+        const own = council.get(r);
+        return {
+          verse,
+          readable: own ? readableSegments(own) : alignReadable(segs, text.get(r)!),
+          notes: notes.get(r) ?? [],
+        };
       });
     const entries = exportChapter(exists ? readTranslation(path) : [], verses);
     const doc = yamlDocument(entries);

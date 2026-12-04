@@ -192,8 +192,11 @@ The readable English is written and agreed by a small invited council
   chapters again, and `chapter.json`, `/search/` and the download show its
   text. A version accepted later in an exported book shows on `/read/` and
   `/study/` at once, as before; `npm run council:export -- status` lists the
-  book as needing another export. The exported text is plain, not aligned to
-  the Greek words yet (#156). Email (#127) comes later.
+  book as needing another export. The exported text is aligned to the Greek
+  words by the council's own alignment (#203), and `/study/` highlights an
+  accepted verse's readable words by it at once; a verse accepted before
+  alignments keeps the #156 carry-over from the literal until the council
+  aligns it. Email (#127) comes later.
 
 The review pages require JavaScript (#171). With it
 (`web/src/council.ts`, #124), selecting words in a layer offers to start a
