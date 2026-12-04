@@ -1,0 +1,3 @@
+book	scan	leaf	line	text	basis
+exod	theoldtestamenti00unknuoft	191	2	αυτον AF|εναντιον	ambiguous: format: the stroke between the two notes is printed close on both sides (zoom 1x clear); kept as printed, and the parser reads one note: εναντιον] εναντι AF is a second note
+exod	theoldtestamenti00unknuoft	191	12	A et (om διαγλυψεις) F	ambiguous: format: the remark (om διαγλυψεις) is F's (F has the addition without διαγλυψεις), but the parser puts it on A's row as a mark
