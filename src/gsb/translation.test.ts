@@ -287,6 +287,19 @@ describe("checkChapter", () => {
     expectProblem("holds none of its glosses", draft(swap(5, ["start", 4])));
   });
 
+  it("matches a gloss with supplied letters as the segment writes it (μάν man[na], #215)", () => {
+    const bracketed = parseGlosses(
+      glossEntries.map((f) =>
+        f.lemma === "ἀρχή"
+          ? glossesFrom(
+              `- {lemma: "ἀρχή", senses: [{sense: beginning, gloss: ["begin[ning]"], why: "w"}]}`
+            )[0]
+          : f
+      )
+    );
+    expect(check(verse(draft(swap(5, ["begin[ning]", 4]))), bracketed).errors).toEqual([]);
+  });
+
   it("finds a multi-word gloss past a negation or a question's subject pronoun (#72 round 9)", () => {
     // ἀρχή glossed "in beginning": "in not beginning" and "in you beginning" hold it
     const two = parseGlosses(
@@ -790,7 +803,35 @@ describe("checkLoanwords", () => {
     const near = entry("πλησίον", ["near"]);
     expect(checkLoanwords([near], foreign, [{ lemma: "πλησίον", sense: "near" }])).toEqual([]);
     expect(checkLoanwords([], foreign, [{ lemma: "πλησίον", sense: "near" }])).toEqual([
-      "data/loanword-exceptions.tsv: πλησίον near is not a sense of a lowercase N-OI lemma in the concordance (or is listed twice); delete its line",
+      "data/loanword-exceptions.tsv: πλησίον near is not a sense of a lowercase N-OI lemma or a transliterated sense in the concordance (or is listed twice); delete its line",
     ]);
+  });
+
+  it("checks a declined loanword's sense marked transliterated", () => {
+    const marked = (lemma: string, gloss: string[], plural?: string) => ({
+      lemma,
+      senses: [
+        {
+          sense: gloss[0],
+          gloss,
+          why: "",
+          transliterated: true as const,
+          ...(plural ? { plural } : {}),
+        },
+      ],
+    });
+    expect(
+      checkLoanwords(
+        [
+          marked("τάλαντον", ["talanton", "talanta"], "talanta"),
+          marked("σμάραγδος", ["smaragdos"], "smaragdoi"),
+        ],
+        foreign,
+        []
+      )
+    ).toEqual([]);
+    expect(checkLoanwords([marked("τάλαντον", ["talent"])], foreign, [])[0]).toMatch(
+      /gloss "talent" should be "talanton"/
+    );
   });
 });

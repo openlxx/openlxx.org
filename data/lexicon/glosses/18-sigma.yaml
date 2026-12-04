@@ -259,11 +259,11 @@
 
 - lemma: "σαββατίζω"
   senses:
-    - sense: keep-sabbath
+    - sense: sabbatize
       intransitive: true
-      verb: ["keep sabbath", "kept sabbath", "kept sabbath"]
-      gloss: ["keep sabbath", "kept sabbath", "keeps sabbath", "keeping sabbath"]
-      why: "(LXX, supplied.) To keep sabbath, rest on the sabbath (Exodus 16:30, the people kept sabbath on the seventh day). From σάββατον."
+      verb: ["sabbatize", "sabbatized", "sabbatized"]
+      gloss: ["sabbatize", "sabbatized", "sabbatizes", "sabbatizing"]
+      why: "(LXX, supplied.) To keep the sabbaton, rest on it (Exodus 16:30, the people rested on the seventh day). Formed in Greek from σάββατον \"sabbaton\" with the verb ending -ίζω, so it is rendered from the Greek like it: the stem transliterated by the #182 scheme, sabbat-, with -ίζω as English -ize: sabbatize. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "Σάβεε"
   senses:
@@ -281,6 +281,7 @@
 - lemma: "σάββατον"
   senses:
     - sense: sabbaton
+      transliterated: true
       plural: "sabbata"
       gloss: ["sabbaton", "sabbata"]
       why: "The seventh day of rest, a foreign word the Greek takes into its own letters and declines as a neuter noun (τὸ σάββατον, τὰ σάββατα); the plural often means one such day (Exodus 20:8, 10 τὴν ἡμέραν τῶν σαββάτων). The Greek declines it as its own word, so the English keeps the whole Greek word, transliterated by the #182 scheme: sabbaton, plural sabbata, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
@@ -1206,9 +1207,11 @@
 
 - lemma: "σάπφειρος"
   senses:
-    - sense: sapphire
-      gloss: ["sapphire", "sapphires"]
-      why: "Sapphire, the blue stone (Revelation 21:19; Exodus 24:10 ἔργον πλίνθου σαπφείρου, \"work of brick of sapphire\" under God's feet; 28:18). Traditional English, kept from the Greek name."
+    - sense: sappheiros
+      transliterated: true
+      plural: "sappheiroi"
+      gloss: ["sappheiros", "sappheiroi"]
+      why: "The blue stone (Revelation 21:19; Exodus 24:10 ἔργον πλίνθου σαπφείρου, \"work of brick of sappheiros\" under God's feet; 28:18). The stones keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: sappheiros, plural sappheiroi, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "Σαραά"
   senses:
@@ -1330,9 +1333,11 @@
 
 - lemma: "σάρδιον"
   senses:
-    - sense: sardius
-      gloss: ["sardius"]
-      why: "Sardius, carnelian, a red stone (Revelation 4:3; 21:20): λίθους σαρδίου, \"stones of sardius\" for the shoulder-piece (Exodus 25:7; 35:9). Traditional English sardius."
+    - sense: sardion
+      transliterated: true
+      plural: "sardia"
+      gloss: ["sardion", "sardia"]
+      why: "A red stone (Revelation 4:3; 21:20): λίθους σαρδίου, \"stones of sardion\" for the shoulder-piece (Exodus 25:7; 35:9). The stones keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: sardion, plural sardia, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "Σάρα"
   senses:
@@ -1479,6 +1484,7 @@
 - lemma: "σάτον"
   senses:
     - sense: saton
+      transliterated: true
       plural: "sata"
       gloss: ["saton", "sata"]
       why: "A dry measure, declined as a Greek neuter noun: εἴκοσι σάτα ... δέκα σάτα (Haggai 2:16); Matthew 13:33 and Luke 13:21 ἀλεύρου σάτα τρία. The Greek uses its own declined word, so the English keeps that word, transliterated by the #182 scheme: saton, plural sata, the Greek plural. Kept apart from μέτρον \"measure\". Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"). (LXX form supplied.)"
@@ -2427,6 +2433,7 @@
 - lemma: "σεραφείμ"
   senses:
     - sense: serapheim
+      transliterated: true
       plural: "serapheim"
       gloss: ["serapheim"]
       why: "(LXX, supplied.) Not a Greek word: a foreign plural kept in Greek letters, not declined: καὶ σεραφεὶμ εἱστήκεισαν κύκλῳ αὐτοῦ (Isaiah 6:2), with a plural verb, each with six wings. The Greek does not translate it, so the English keeps it, transliterated by the #182 scheme, lowercase as Swete prints it: serapheim, the same in the plural, as χερουβείμ is cheroubeim. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\")."
@@ -2884,6 +2891,7 @@
 - lemma: "σίκερα"
   senses:
     - sense: sikera
+      transliterated: true
       plural: "sikera"
       gloss: ["sikera"]
       why: "An intoxicating drink other than wine, a foreign word the Greek keeps in its own letters, indeclinable: Οἶνον καὶ σίκερα οὐ πίεσθε \"Wine and sikera you will not drink\" (Leviticus 10:9); Luke 1:15 οἶνον καὶ σίκερα οὐ μὴ πίῃ. The Greek does not translate it, so the English keeps the Greek word, transliterated by the #182 scheme: sikera. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
@@ -2913,6 +2921,7 @@
 - lemma: "σίκλος"
   senses:
     - sense: siklos
+      transliterated: true
       plural: "sikloi"
       gloss: ["siklos", "sikloi"]
       why: "(LXX, supplied.) A weight, declined as a Greek noun (Exodus 30:23-24 πεντακοσίους σίκλους, the spices of the anointing oil; 38:24-26; Numbers passim). The Greek declines it as its own word, so the English keeps the whole Greek word, transliterated by the #182 scheme: siklos, plural sikloi, the Greek plural. Kept apart from δίδραχμον \"didrachm\", the coin the Greek names at Genesis 23 and Exodus 30:13. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\")."
@@ -3452,13 +3461,15 @@
   senses:
     - sense: emerald
       gloss: ["emerald"]
-      why: "(LXX, supplied.) Emerald-like, of emerald, with λίθος: ἐπὶ λιθοστρώτου σμαραγδίτου λίθου (Esther 1:6). It shares \"emerald\" with σμάραγδος, the gem it is named from; the alignment shows which word is behind it."
+      why: "(LXX, supplied.) Emerald-like, of emerald, with λίθος: ἐπὶ λιθοστρώτου σμαραγδίτου λίθου (Esther 1:6). Named from the gem σμάραγδος, now \"smaragdos\" (#215); this adjective keeps \"emerald\" until the owner decides whether the ruling reaches it."
 
 - lemma: "σμάραγδος"
   senses:
-    - sense: emerald
-      gloss: ["emerald", "emeralds"]
-      why: "Emerald (Revelation 21:19): the two shoulder stones, λίθους σμαράγδου \"stones of emerald\" (Exodus 28:9), and the third stone of the oracle's first row (28:17). The literal layer gives the stone the Greek names. The stones of the oracle keep the names the Greek gives them, in their English forms."
+    - sense: smaragdos
+      transliterated: true
+      plural: "smaragdoi"
+      gloss: ["smaragdos", "smaragdoi"]
+      why: "A green stone (Revelation 21:19): the two shoulder stones, λίθους σμαράγδου \"stones of smaragdos\" (Exodus 28:9), and the third stone of the oracle's first row (28:17). The stones of the oracle keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: smaragdos, plural smaragdoi, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "σμῆγμα"
   senses:
@@ -3487,9 +3498,10 @@
 
 - lemma: "σμύρνα"
   senses:
-    - sense: myrrh
-      gloss: ["myrrh"]
-      why: "(LXX, supplied.) Myrrh, the gum resin (Exodus 30:23 τὸ ἄνθος σμύρνης ἐκλεκτῆς, the first spice of the anointing oil; Matthew 2:11; John 19:39). Kept apart from στακτή \"myrrh oil\". Tabernacle term."
+    - sense: smyrna
+      transliterated: true
+      gloss: ["smyrna"]
+      why: "(LXX, supplied.) A gum resin (Exodus 30:23 τὸ ἄνθος σμύρνης ἐκλεκτῆς, the first spice of the anointing oil; Matthew 2:11; John 19:39). The Greek declines it as its own word, so the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: smyrna. Kept apart from στακτή \"myrrh oil\". Tabernacle term. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "σμύρνινος"
   senses:
@@ -4253,7 +4265,7 @@
   senses:
     - sense: myrrh-oil
       gloss: ["myrrh oil"]
-      why: "(LXX, supplied.) Oil of myrrh, the gum that drips (στάζω) from the tree (Genesis 37:25; 43:11, among the gifts for Joseph). Kept apart from σμύρνα \"myrrh\" (Matthew 2:11)."
+      why: "(LXX, supplied.) Oil of myrrh, the gum that drips (στάζω) from the tree (Genesis 37:25; 43:11, among the gifts for Joseph). Kept apart from σμύρνα \"smyrna\" (Matthew 2:11)."
 
 - lemma: "σταλάζω"
   senses:

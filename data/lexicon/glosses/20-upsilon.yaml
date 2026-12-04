@@ -1117,9 +1117,10 @@
 
 - lemma: "ὕσσωπος"
   senses:
-    - sense: hyssop
-      gloss: ["hyssop"]
-      why: "Hyssop, a small bushy plant used for sprinkling (Exodus 12:22 δέσμην ὑσσώπου, dipped in the Passover blood; John 19:29; Hebrews 9:19). Traditional English hyssop."
+    - sense: hyssopos
+      transliterated: true
+      gloss: ["hyssopos"]
+      why: "A small bushy plant used for sprinkling (Exodus 12:22 δέσμην ὑσσώπου, dipped in the pascha's blood; John 19:29; Hebrews 9:19). The Greek declines it as its own word, so the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: hyssopos. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "ὑστερέω"
   senses:

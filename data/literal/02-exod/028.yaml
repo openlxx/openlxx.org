@@ -188,7 +188,7 @@
     - ["the two", 3, 4]
     - ["stones,", 5]
     - ["stones", 6]
-    - ["of emerald,", [7, emerald, "σμάραγδος"]]
+    - ["of smaragdos,", [7, smaragdos, "σμάραγδος"]]
     - ["and", 8]
     - ["you will carve", [9, carve, "γλύφω"]]
     - ["in", 10]
@@ -350,10 +350,10 @@
     - ["He/she/it will be", 10]
     - ["row", [8, row, "στίχος"]]
     - ["of stones;", 9]
-    - ["sardius,", 11]
-    - ["topaz", 12]
+    - ["sardion,", 11]
+    - ["topazion", 12]
     - ["and", 13]
-    - ["emerald", 14]
+    - ["smaragdos", 14]
     - ["the one", 15, [17, attributive], 18]
     - ["row;", [16, row, "στίχος"]]
 
@@ -366,9 +366,9 @@
     - ["[is]"]
     - ["carbuncle", [6, carbuncle, "ἄνθραξ"]]
     - ["and", 7]
-    - ["sapphire", [8, sapphire, "σάπφειρος"]]
+    - ["sappheiros", [8, sappheiros, "σάπφειρος"]]
     - ["and", 9]
-    - ["jasper;", 10]
+    - ["iaspis;", 10]
 
 - verse: 19
   status: draft
@@ -377,9 +377,9 @@
     - ["the third", 2, [4, attributive], 5]
     - ["row", [3, row, "στίχος"]]
     - ["[is]"]
-    - ["ligure,", [6, ligure, "λιγύριον"]]
-    - ["agate,", [7, agate, "ἀχάτης"]]
-    - ["amethyst;", 8]
+    - ["ligyrion,", [6, ligyrion, "λιγύριον"]]
+    - ["achates,", [7, achates, "ἀχάτης"]]
+    - ["amethystos;", 8]
 
 - verse: 20
   status: draft
@@ -388,11 +388,11 @@
     - ["the row", 2, [3, row, "στίχος"]]
     - ["the fourth", 4, 5]
     - ["[is]"]
-    - ["chrysolite", 6]
+    - ["chrysolithos", 6]
     - ["and", 7]
-    - ["beryl", [8, beryl, "βηρύλλιον"]]
+    - ["beryllion", [8, beryllion, "βηρύλλιον"]]
     - ["and", 9]
-    - ["onyx;", [10, onyx, "ὀνύχιον"]]
+    - ["onychion;", [10, onychion, "ὀνύχιον"]]
     - ["covered around", [11, cover-around, "περικαλύπτω"]]
     - ["with gold,", 12]
     - ["bound together", [13, bind-together, "συνδέω"]]

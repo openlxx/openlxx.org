@@ -711,14 +711,15 @@ export function checkNames(
 // is the lemma transliterated by the #182 scheme, lowercase (ἁβειρά habeira,
 // εἵν hein), and its plural, if any, the Greek plural or the same word,
 // unless data/loanword-exceptions.tsv lists the sense (same format as the
-// name exceptions). ponytail: declined loanwords (σάββατον sabbaton, σίκλος
-// siklos) carry no N-OI tag and are not checked; a `transliterated: true`
-// mark on their senses would bring them in.
+// name exceptions). A declined loanword (σάββατον sabbaton, σίκλος siklos)
+// carries no N-OI tag: its sense is marked `transliterated: true` in the
+// concordance instead, and checked the same way.
 
 /**
  * `check-loanwords`: problems with the glosses of ENTRIES whose lemma is in
- * FOREIGN (lowercase, tagged N-OI): each sense's first gloss must be the
- * lemma transliterated, lowercase, unless EXCEPTIONS lists it; every
+ * FOREIGN (lowercase, tagged N-OI), and of each sense marked transliterated:
+ * each such sense's first gloss must be the lemma transliterated, lowercase,
+ * unless EXCEPTIONS lists it; every
  * exception must still name such a sense.
  */
 export function checkLoanwords(
@@ -730,9 +731,10 @@ export function checkLoanwords(
   const listed = new Set(exceptions.map((x) => `${x.lemma}\t${x.sense}`));
   const seen = new Set<string>();
   const problems = entries
-    .filter(({ lemma }) => foreign.has(lemma) && !/^\p{Lu}/u.test(lemma))
+    .filter(({ lemma }) => !/^\p{Lu}/u.test(lemma))
     .flatMap(({ lemma, senses }) =>
       senses.flatMap((s): string[] => {
+        if (!foreign.has(lemma) && s.transliterated !== true) return [];
         const key = `${lemma}\t${s.sense}`;
         if (listed.has(key)) {
           seen.add(key);
@@ -741,7 +743,7 @@ export function checkLoanwords(
         const t = transliterate(lemma).toLowerCase();
         const plurals = namePlurals(lemma).map((p) => p.toLowerCase());
         const where = `lemma ${lemma} sense ${s.sense}`;
-        const fix = `; a foreign word the Greek keeps in its own letters (tagged N-OI) is rendered from the Greek by the #182 scheme (src/gsb/names.ts), lowercase, or list it in ${exceptionsPath} with a why`;
+        const fix = `; a foreign word the Greek keeps in its own letters (tagged N-OI, or marked transliterated: true) is rendered from the Greek by the #182 scheme (src/gsb/names.ts), lowercase, or list it in ${exceptionsPath} with a why`;
         const first =
           s.gloss[0] === t
             ? []
@@ -759,7 +761,7 @@ export function checkLoanwords(
     .filter((x) => !seen.has(`${x.lemma}\t${x.sense}`))
     .map(
       (x) =>
-        `${exceptionsPath}: ${x.lemma} ${x.sense} is not a sense of a lowercase N-OI lemma in the concordance (or is listed twice); delete its line`
+        `${exceptionsPath}: ${x.lemma} ${x.sense} is not a sense of a lowercase N-OI lemma or a transliterated sense in the concordance (or is listed twice); delete its line`
     );
   return [...problems, ...stale];
 }
@@ -948,7 +950,8 @@ export function checkChapter(
         t.replace(/ (not|i|you|he|she|it|we|they)(?= )/g, "").replaceAll(" he/she/it ", " ");
       if (
         sense.gloss.includes("") ||
-        sense.gloss.some(
+        // (a gloss's own supplied letters, as in the segment: μάν "man[na]", #215)
+        sense.gloss.map(stripSupplied).some(
           (g) =>
             textWords.includes(wordsOf(g)) ||
             (wordsOf(g).trim().includes(" ") && noNot(textWords).includes(noNot(wordsOf(g)))) ||

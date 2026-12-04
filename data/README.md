@@ -55,8 +55,10 @@ hand rather than by the transliteration scheme of rule 8 (#182,
 
 `loanword-exceptions.tsv`, in the same format, lists the senses of a foreign
 word the Greek keeps in its own letters (a lowercase lemma the literal data
-tags `N-OI`) whose gloss is set by hand; `make gsb/lint` checks every other
-such gloss against the same scheme, lowercase (#177, #215).
+tags `N-OI`, or a declined one whose concordance sense is marked
+`transliterated: true`, such as σάββατον sabbaton) whose gloss is set by
+hand; `make gsb/lint` checks every other such gloss against the same scheme,
+lowercase (#177, #215).
 
 Segments, refs and names are defined once, in
 [`segments.schema.json`](schema/segments.schema.json). Each file's first line

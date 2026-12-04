@@ -1508,8 +1508,9 @@
 - lemma: "ᾅδης"
   senses:
     - sense: name
-      gloss: ["Hades"]
-      why: "(LXX, supplied.) Hades, the place of the dead (Genesis 44:29, 31, εἰς ᾅδου, \"into Hades\", the elliptical genitive \"into [the house] of Hades\"; Matthew 11:23; Acts 2:27, quoting Psalm 16). The Greek name is kept, as in the New Testament."
+      transliterated: true
+      gloss: ["hades"]
+      why: "(LXX, supplied.) The place of the dead (Genesis 44:29, 31, εἰς ᾅδου, \"into hades\", the elliptical genitive \"into [the house] of hades\"; Matthew 11:23; Acts 2:27, quoting Psalm 16). Swete prints it lowercase, a common noun, so the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: hades. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "Ἁδί"
   senses:
@@ -4440,9 +4441,11 @@
 
 - lemma: "ἀμέθυστος"
   senses:
-    - sense: amethyst
-      gloss: ["amethyst", "amethysts"]
-      why: "Amethyst, the purple stone (Revelation 21:20); the third stone of the oracle's third row (Exodus 28:19; 36:19). The stones of the oracle keep the names the Greek gives them, in their English forms."
+    - sense: amethystos
+      transliterated: true
+      plural: "amethystoi"
+      gloss: ["amethystos", "amethystoi"]
+      why: "The purple stone (Revelation 21:20); the third stone of the oracle's third row (Exodus 28:19; 36:19). The stones of the oracle keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: amethystos, plural amethystoi, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "Ἀμειναδάβ"
   senses:
@@ -11927,13 +11930,16 @@
 
 - lemma: "ἀχάτης"
   senses:
-    - sense: agate
-      gloss: ["agate", "agates"]
-      why: "(LXX, supplied.) Agate, the second stone of the oracle's third row (Exodus 28:19; 36:19). The stones of the oracle keep the names the Greek gives them, in their English forms."
+    - sense: achates
+      transliterated: true
+      plural: "achatai"
+      gloss: ["achates", "achatai"]
+      why: "(LXX, supplied.) The second stone of the oracle's third row (Exodus 28:19; 36:19). The stones of the oracle keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: achates, plural achatai, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "ἄχει"
   senses:
     - sense: achei
+      transliterated: true
       plural: "achei"
       gloss: ["achei"]
       why: "(LXX, supplied.) A foreign word for the reed grass where the cows were feeding (Genesis 41:2, 3, 18, 19, ἐν τῷ ἄχει), kept by the Greek in its own letters, indeclinable; Swete spells it ἄχει, others ἄχι. The Greek does not translate it, so the English keeps the Greek word, transliterated by the #182 scheme: achei; kept apart from χόρτος \"grass\". Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."

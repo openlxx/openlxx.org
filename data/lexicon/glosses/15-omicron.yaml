@@ -1300,7 +1300,7 @@
       why: "A nail, the horny tip of a toe: of a beast's hoof, ὀνυχίζει ὄνυχας ὁπλῆς \"forks nails of hoof\" (Leviticus 11:7). \"Nail\" for the plain word; χηλή has \"claw\"."
     - sense: onyx
       gloss: ["onyx"]
-      why: "The precious stone onyx, named from the nail's color: ἐν ὄνυχι τιμίῳ καὶ σαπφείρῳ (Job 28:16), among the things wisdom cannot be bought with. Not the incense spice onycha (Exodus 30:34) nor a nail. It shares \"onyx\" with ὀνύχιον, the diminutive used for the same stone in Exodus (28:20; 36:20): one stone, two Greek words; for the owner."
+      why: "The precious stone onyx, named from the nail's color: ἐν ὄνυχι τιμίῳ καὶ σαπφείρῳ (Job 28:16), among the things wisdom cannot be bought with. Not the incense spice onycha (Exodus 30:34) nor a nail. ὀνύχιον, the diminutive used for the same stone in Exodus (28:20; 36:20), is \"onychion\" (#215): one stone, two Greek words. \"Onyx\" is also ὄνυξ transliterated by the #182 scheme, so this sense already follows the Greek."
 
 - lemma: "ὀνυχίζω"
   senses:
@@ -1315,9 +1315,11 @@
 
 - lemma: "ὀνύχιον"
   senses:
-    - sense: onyx
-      gloss: ["onyx", "onyxes"]
-      why: "(LXX, supplied.) Onyx, the third stone of the oracle's fourth row (Exodus 28:20; 36:20), the diminutive of ὄνυξ \"nail\" (whose Exodus 30:34 sense is \"onycha\"). The stones of the oracle keep the names the Greek gives them, in their English forms; the two shoulder stones are σμάραγδος \"emerald\" in the Greek (28:9)."
+    - sense: onychion
+      transliterated: true
+      plural: "onychia"
+      gloss: ["onychion", "onychia"]
+      why: "(LXX, supplied.) The third stone of the oracle's fourth row (Exodus 28:20; 36:20), the diminutive of ὄνυξ \"nail\" (whose Exodus 30:34 sense is \"onycha\", and whose Job 28:16 sense is the stone \"onyx\"). The stones of the oracle keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: onychion, plural onychia, the Greek plural; the two shoulder stones are σμάραγδος \"smaragdos\" in the Greek (28:9). Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "ὀξέως"
   senses:

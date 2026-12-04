@@ -98,10 +98,15 @@ notes cite beads from the project's first home, jamesaorson/ursinia
    2026-12-02, #177: "retranslate to be closer"): its gloss is the lemma
    transliterated by the same scheme, lowercase (σίκλος siklos / sikloi,
    σάββατον sabbaton / sabbata, εἵν hein, ἁβειρά habeira; #209, #215).
-   `make gsb/lint` checks the indeclinable ones (tagged `N-OI`), with
-   exceptions in `data/loanword-exceptions.tsv`. Whether the ruling reaches
-   loanwords English already has (τάλαντον talent, ὕσσωπος hyssop, the
-   gemstones) is the owner's to decide (#215).
+   The ruling reaches loanwords English already has, and words formed
+   from them (owner, 2026-12-03, #215): τάλαντον talanton, μνᾶ mna,
+   ὕσσωπος hyssopos, σμύρνα smyrna, ᾅδης hades, the oracle's stones
+   (σμάραγδος smaragdos, σάπφειρος sappheiros ...), προσάββατον
+   prosabbaton; μάν is `man[na]` (owner: "do man[na]"), the rest of the
+   longer μάννα supplied so it does not read as "man". `make gsb/lint`
+   checks the indeclinable ones (tagged `N-OI`) and every sense marked
+   `transliterated: true` (the declined ones), with exceptions in
+   `data/loanword-exceptions.tsv`.
 9. **Two English layers per verse:**
    - `literal` (hyper-literal), done first:
      - English word order changed only as far as grammar requires.

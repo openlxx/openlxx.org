@@ -34,7 +34,7 @@
   senses:
     - sense: pazion
       gloss: ["pazion"]
-      why: "(LXX, supplied.) Not a Greek word but a foreign word in Greek letters with a Greek neuter ending, set beside gold: ὑπὲρ τὸ χρυσίον καὶ τὸ πάζιον (Psalm 118:127, Swete's text), so something precious like gold. The Greek does not translate it, so the English transliterates it, as with μαασαναί. For the owner: \"topaz\" (τοπάζιον, the other Greek spelling) would also be defensible."
+      why: "(LXX, supplied.) Not a Greek word but a foreign word in Greek letters with a Greek neuter ending, set beside gold: ὑπὲρ τὸ χρυσίον καὶ τὸ πάζιον (Psalm 118:127, Swete's text), so something precious like gold. The Greek does not translate it, so the English transliterates it, as with μαασαναί. For the owner: \"topazion\" (τοπάζιον, the other Greek spelling) would also be defensible."
 
 - lemma: "Παθαιά"
   senses:
@@ -1323,6 +1323,7 @@
 - lemma: "πάσχα"
   senses:
     - sense: pascha
+      transliterated: true
       gloss: ["pascha"]
       why: "Not declined, a foreign word with no Greek stem: both the feast and the lamb sacrificed at it (Exodus 12:11 πάσχα ἐστὶν Κυρίῳ; 12:21 θύσετε τὸ πάσχα; Luke 22:7; 1 Corinthians 5:7). The Greek keeps the word in its own letters, so the English keeps it, transliterated by the #182 scheme, lowercase as Swete prints it: pascha. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\")."
 
@@ -4445,9 +4446,11 @@
 
 - lemma: "προσάββατον"
   senses:
-    - sense: pre-sabbath
-      gloss: ["pre-sabbath", "pre-sabbaths"]
-      why: "The day before the sabbath (πρό + σάββατον): εἰς τὴν ἡμέραν τοῦ προσαββάτου (Psalm 92:1, title); Mark 15:42 ὅ ἐστιν προσάββατον. \"Pre-sabbath\" renders both parts and keeps the link with σάββατον. (LXX form supplied.)"
+    - sense: prosabbaton
+      transliterated: true
+      plural: "prosabbata"
+      gloss: ["prosabbaton", "prosabbata"]
+      why: "The day before the sabbaton (πρό + σάββατον): εἰς τὴν ἡμέραν τοῦ προσαββάτου (Psalm 92:1, title); Mark 15:42 ὅ ἐστιν προσάββατον. Formed in Greek from σάββατον \"sabbaton\", so it is rendered like it: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: prosabbaton, plural prosabbata, the Greek plural, which keeps the link with σάββατον. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215). (LXX form supplied.)"
 
 - lemma: "προσάγω"
   senses:
