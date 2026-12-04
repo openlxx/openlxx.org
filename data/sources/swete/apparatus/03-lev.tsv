@@ -1900,7 +1900,7 @@ lev	23:13	269	5	1	δεκατα	23:13	6	δέκατα	F	substitution		δεκατα
 lev	23:13	269	5	2	αναπεποιημενης	23:13	8	ἀναπεποιημένης	F	substitution		αναπεποιημενας		ok
 lev	23:13	269	5	3	τω κυριω	23:13	12-13	τῷ κυρίῳ,	F	omission	om	τω		ok
 lev	23:13	269	5	4	οσμη	23:13	14	ὀσμὴ	F	substitution		εις οσμην		ok
-lev	23:13	269	5	5	Κυριω				A	addition	pr	τω		ambiguous
+lev	23:13	269	5	5	Κυριω	23:13	16	Κυρίῳ·	A	addition	pr	τω		ok
 lev	23:13	269	5	6	σπονδη	23:13	18	σπονδὴ	Bᵃᵇ	substitution		σπονδην		ok
 lev	23:13	269	5	6	σπονδη	23:13	18	σπονδὴ	F	substitution		σπονδην		ok
 lev	23:13	269	5	7	αυτου 2°	23:13	19	αὐτοῦ	A	substitution		αυτω		ok
@@ -1951,10 +1951,10 @@ lev	23:36	271	1	3	αγια κλητη	23:36	12-13	ἁγία κλητὴ	A	transp
 lev	23:36	271	1	3	αγια κλητη	23:36	12-13	ἁγία κλητὴ	F	transposition		κλητη αγια		ok
 lev	23:36	271	1	4	ολοκαυτωματα 2°	23:36	18	ὁλοκαυτώματα	A	substitution		ολοκαυτωμα		ok
 lev	23:36	271	1	4	ολοκαυτωματα 2°	23:36	18	ὁλοκαυτώματα	F	substitution		ολοκαυτωμα		ok
-lev	23:36	271	1	5	Κυριω				A	addition	pr	τω		ambiguous
-lev	23:36	271	1	5	Κυριω				F	addition	pr	τω		ambiguous
-lev	23:37	271	2	1	Κυριω				A	addition	pr	τω		ambiguous
-lev	23:37	271	2	1	Κυριω				F	substitution		κυριου		ambiguous
+lev	23:36	271	1	5	Κυριω	23:36	19	Κυρίῳ·	A	addition	pr	τω		ok
+lev	23:36	271	1	5	Κυριω	23:36	19	Κυρίῳ·	F	addition	pr	τω		ok
+lev	23:37	271	2	1	Κυριω	23:37	4	Κυρίῳ	A	addition	pr	τω		ok
+lev	23:37	271	2	1	Κυριω	23:37	4	Κυρίῳ	F	substitution		κυριου		ok
 lev	23:37	271	2	2	καλεσετε	23:37	6	καλέσετε	F	addition	+	αυτας		ok
 lev	23:38	271	3	1	πασων	23:38	12	πασῶν	B	substitution		παντων		ok
 lev	23:38	271	3	1	πασων	23:38	12	πασῶν	A	substitution		παντων		ok

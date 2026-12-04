@@ -238,7 +238,7 @@ amos	5:2	45	5	2	αυτου	5:2	14	αὐτοῦ,	Q	substitution		αυτης		ok
 amos	5:2	45	5	3	αναστησων	5:2	18	ἀναστήσων	Qᵐᵍ	substitution		ανιστων	οι ο′	ok
 amos	5:3	45	6	1	δια τουτο	5:3	1-2	διὰ τοῦτο	A	substitution		διοτι		ok
 amos	5:3	45	6	1	δια τουτο	5:3	1-2	διὰ τοῦτο	Q	substitution		διοτι		ok
-amos	5:3	45	6	2	Κυριος				Qᵃ	substitution		ο θ̅ς̅		ambiguous
+amos	5:3	45	6	2	Κυριος	5:3	6	Κύριος	Qᵃ	substitution		ο θ̅ς̅		ok
 amos	5:3	45	6	3	εξ ης				B*	omission	om	εξ ης		ambiguous
 amos	5:3	45	6	3	εξ ης				Bᵃ?	agrees			hab	ambiguous
 amos	5:3	45	6	4	εξεπορευοντο bis	5:3	11	ἐξεπορεύοντο	A	substitution		επορευοντο		ok
@@ -502,8 +502,8 @@ amos	8:7	49	13	1	κατα της υπερηφανιας	8:7	3-5	κατὰ τῆ�
 amos	8:7	49	13	1	κατα της υπερηφανιας	8:7	3-5	κατὰ τῆς ὑπερηφανίας	Q	substitution		κατ υπερηφανειας		ok
 amos	8:7	49	13	1	κατα της υπερηφανιας	8:7	3-5	κατὰ τῆς ὑπερηφανίας	Q	substitution		καθ		ok
 amos	8:7	49	13	2	επιλησθησεται	8:7	8	ἐπιλησθήσεται	A	substitution		επιλησεται		ok
-amos	8:9	50	1	1	Κυριος				A	substitution		ο θ̅ς̅		ambiguous
-amos	8:9	50	1	1	Κυριος				Q	substitution		ο θ̅ς̅		ambiguous
+amos	8:9	50	1	1	Κυριος	8:9	9	Κύριος,	A	substitution		ο θ̅ς̅		ok
+amos	8:9	50	1	1	Κυριος	8:9	9	Κύριος,	Q	substitution		ο θ̅ς̅		ok
 amos	8:10	50	2	1	αυτον	8:10	28	αὐτὸν	Qᵃ	substitution		αυτην		ok
 amos	8:11	50	3	1	Κυριος	8:11	5	Κύριος,	Qᵃ	addition	+	κ̅ς̅		ok
 amos	8:11	50	3	2	{ἄρτων}	8:11	14	ἄρτων	A	substitution		αρτου		ok
