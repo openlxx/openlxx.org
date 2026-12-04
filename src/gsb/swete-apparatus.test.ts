@@ -1984,3 +1984,152 @@ describe("what wave 7 found (#218, tooling round 8)", () => {
     ).toEqual([": postea rursus -διουσιν"]);
   });
 });
+
+describe("what wave 8 found (#218, tooling round 9)", () => {
+  const rows = (verse: string, line: string, book = "x") =>
+    apparatusRows(
+      book,
+      [[1, parse(line + "\n")]],
+      new Map([[line.split(" ")[0].split(/[-,]/)[0], verse]])
+    ).rows.map((r) => `${r[7]} ${r[9]} ${r[10]} ${r[13]} ${r[14]}`);
+  const clean = (line: string) => {
+    const f = parse(line + "\n");
+    expect(f.problems).toEqual([]);
+    return f;
+  };
+  /** The witnesses of a line's notes, in order. */
+  const witnesses = (line: string) =>
+    clean(line).lines[0].notes.flatMap((n) => n.readings.flatMap((r) => r.witnesses));
+
+  it("reads restored letters in brackets inside a lemma (Isa 8:9, 29:11), and still refuses a bracketed note", () => {
+    const verse =
+      "γνῶτε ἔθνη καὶ ἡττᾶσθε, ἐπακούσατε ἕως ἐπ᾽ ἐσχάτου τῆς γῆς, ἰσχυκότες ἡττᾶσθε· ἐὰν γὰρ πάλιν ἰσχύσητε, πάλιν ἡττηθήσεσθε.";
+    expect(rows(verse, "8:9 [επακου]σατε...παλιν 1°] pr obelos Bᵃ (non inst Bᵇ)")).toEqual([
+      "5-15 Bᵃ addition obelos ok",
+      "5-15 Bᵇ remark non inst ok",
+    ]);
+    expect(
+      rows(
+        "τοῦ ἐσφραγισμένου, ὃ ἂν δῶσιν αὐτὸ ἀνθρώπῳ ἐπισταμένῳ γράμματα",
+        "29:11 [εσφραγισ]μενου...επισταμε[νω]] pr obelos Bᵃ"
+      )
+    ).toEqual(["2-8 Bᵃ addition obelos ok"]);
+    expect(parse("1:1 [om A]\n").problems.join()).toMatch(/a bracketed note/);
+  });
+
+  it("reads `tit pr ...` with no lemma as a title's prefix (Isa 23:1)", () => {
+    const r = clean("23:1 tit pr ορασις ιδ′ Qᵐᵍ").lines[0].notes[0].readings;
+    expect(r).toEqual([{ op: "pr", words: ["ορασις", "ιδ′"], witnesses: ["Qᵐᵍ"], marks: ["tit"] }]);
+  });
+
+  it("reads our word printed again with no ] before a parenthesis as the lemma (Isa 11:2, 33:19, Ps 111:4)", () => {
+    expect(rows("εὐσεβείας·", "11:2 {εὐσεβείας} ευσεβειας (-βιας ℵ)")).toEqual([
+      "1 ℵ substitution  ok",
+    ]);
+    expect(
+      rows("ἐξανέτειλεν ἐν", "111:4 {ἐξανέτειλεν} εξανετειλεν (seq ras 4 litt [τοις ut vid] in A)")
+    ).toEqual(["1 A remark seq ras 4 litt [τοις ut vid] in ok"]);
+    // (a word that is not the lemma is still a reading with no witness)
+    expect(parse("11:2 {εὐσεβείας} ασεβειας (-βιας ℵ)\n").problems.join()).toMatch(/no witness/);
+  });
+
+  it("reads `οι γ′ στιχοι` as a numeral, not the Three (Isa 3:24), but keeps `οι γ′` a citation", () => {
+    clean("3:24 {σάκκον} σακκοι ℵ* (adnot οι γ′ στιχοι οι υποκειμενοι ουκ εκειντο Qᵐᵍ)");
+    expect(parse("3:24 x] οι γ′ σακκον Qᵐᵍ\n").problems.join()).toMatch(
+      /γ′ is not a Greek manuscript/
+    );
+  });
+
+  it("splits hands at a comma and space, never inside a raised parenthesis (Isa 28:8, 40:18, 41:7, 15:9)", () => {
+    expect(witnesses("28:8 om αυτη γαρ η βουλη ℵ* (hab ℵ¹, ᵃ ⁽ᵛᵉˡ ᵃ·ᵇ⁾, ᶜ·ᵇ)")).toEqual([
+      "ℵ*",
+      "ℵ¹",
+      "ℵᵃ ⁽ᵛᵉˡ ᵃ·ᵇ⁾",
+      "ℵᶜ·ᵇ",
+    ]);
+    expect(witnesses("40:18 ωμοιωσατε 2°] ομοιωσατε ℵᶜ·ᵃ, ᵉᵗ ᶜ·ᵇ ⁽ᵛⁱᵈ⁾")).toEqual([
+      "ℵᶜ·ᵃ",
+      "ℵᶜ·ᵇ ⁽ᵛⁱᵈ⁾",
+    ]);
+    expect(witnesses("41:7 {Ἴσχυσεν} ισχυσν ℵ* (-σεν ℵᵃ·ᶜ, ᶜ)")).toEqual(["ℵ*", "ℵᵃ·ᶜ", "ℵᶜ"]);
+    expect(witnesses("6:8 x] αποστις ℵ* αποστειλω ϗ ℵᶜ·ᵃ ⁽ᵛⁱᵈ⁾, ᶜ·ᵇ")).toEqual([
+      "ℵ*",
+      "ℵᶜ·ᵃ ⁽ᵛⁱᵈ⁾",
+      "ℵᶜ·ᵇ",
+    ]);
+    expect(witnesses("15:9 Αραβας] pr Αριη′ ℵ* (improb ℵ¹ᶠᵒʳᵗ, ᶜ·ᵃ, ᶜ·ᵇ)")).toEqual([
+      "ℵ*",
+      "ℵ¹ᶠᵒʳᵗ",
+      "ℵᶜ·ᵃ",
+      "ℵᶜ·ᵇ",
+    ]);
+  });
+
+  it("keeps raised Latin words in the siglum of the hand they qualify, never a hand (Isa, Jer)", () => {
+    const one = (w: string) => witnesses(`1:1 {φόβον} βον ℵ* (φοβον ${w})`).slice(1);
+    for (const w of [
+      "ℵⁱᵃᵐ ᵃⁿᵗᵉ ᶜ·ᵃ",
+      "ℵⁱᵃᵐ ¹ ⁽ᵛⁱᵈ⁾",
+      "ℵⁱᵃᵐ ¹",
+      "ℵᵃⁿᵗᵉ ᶜ·ᵃ",
+      "ℵˢᵃˡᵗ ᶜ·ᵃ",
+      "ℵᶜ·ᵃ ᵉᵗ ᵃⁿᵗᵉᵃ",
+      "ℵ* ᶜᵒᵐᵐ",
+      "ℵᶜ·ᵇ ᶜᵒᵐᵐ",
+      "ℵᵛⁱˣ ᵃⁿᵗᵉ ᶜ",
+    ])
+      expect(one(w)).toEqual([w]);
+    // two hands still two
+    expect(one("ℵᶜ·ᵃ ᵉᵗ ᶜ·ᶜ")).toEqual(["ℵᶜ·ᵃ", "ℵᶜ·ᶜ"]);
+    expect(one("ℵ¹ ᶜ·ᵃ")).toEqual(["ℵ¹", "ℵᶜ·ᵃ"]);
+  });
+
+  it("reads sigla with `+` set close after them (Isa 32:14, 37:37)", () => {
+    expect(witnesses("32:14 {ἐπαύλεις} επαυλις ℵ* QΓ+ποιμνιων Γ")).toEqual(["ℵ*", "Q", "Γ", "Γ"]);
+    const r = clean("37:37 {ἀποστραφεὶς} αποστραφεις απηλθεν ℵAQ+ ※ και απεστρεψε̄ Qᵐᵍ").lines[0]
+      .notes[0].readings;
+    expect(r.map((x) => [x.op, x.witnesses.join("")])).toEqual([
+      ["", "ℵAQ"],
+      ["+", "Qᵐᵍ"],
+    ]);
+  });
+
+  it("reads `(? R)` as a doubtful remark on R, never agreement (Ps 118:103)", () => {
+    expect(rows("γλυκέα", "118:103 {γλυκέα} γλυκια A(? R)")).toEqual([
+      "1 A substitution  ok",
+      "1 R remark ? ok",
+    ]);
+  });
+
+  it("takes ℵ as the text's manuscript where B is lacking, Ps 105:27 to 137:6", () => {
+    const f = parse("# collated AR\n120:1 x] y ℵ A | z] w B\n");
+    expect(uncollated("ps", f).join("\n")).toMatch(/B is lacking at ps 120:1/);
+    expect(uncollated("ps", f).join("\n")).not.toMatch(/ℵ is not collated/);
+    expect(uncollated("ps", parse("# collated AR\n104:1 x] y ℵ\n"))).toHaveLength(1);
+  });
+});
+
+describe("Swete's `[ ` for the stroke (#218, tooling round 9)", () => {
+  it("reads `[` and a space as a stroke between notes (Isa 58:3, 57:13)", () => {
+    const f = parse(
+      "58:3 {εἶδες} ιδες ℵ [ ουκ εγνως] ου προσεσχες A\n57:13 x] y B* [ ανεμος λημψεται ℵAQ\n"
+    );
+    expect(f.problems).toEqual([]);
+    expect(f.lines[0].notes.map((n) => n.lemma)).toEqual([["εἶδες"], ["ουκ", "εγνως"]]);
+    expect(f.lines[1].notes[1].readings[0]).toMatchObject({
+      op: "",
+      words: ["ανεμος", "λημψεται"],
+    });
+  });
+});
+
+describe("a count after the word it counts (#218, tooling round 9)", () => {
+  it("reads `ιδιογραφος α′` beside another numeral as a numeral (Ps subscr), α′ heading a reading as Aquila", () => {
+    const f = parse("subscr ψαλμοι ρν′ και ιδιογραφος α′ A\n");
+    expect(f.problems).toEqual([]);
+    expect(f.lines[0].notes[0].readings[0].witnesses).toEqual(["A"]);
+    expect(parse("1:1 x] α′ ψαλμοι ρν′ A\n").problems.join()).toMatch(
+      /α′ is not a Greek manuscript/
+    );
+  });
+});
