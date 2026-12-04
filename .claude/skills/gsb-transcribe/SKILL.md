@@ -627,7 +627,10 @@ an estimate.
    `Sah`, ...) and of the Three (`α′`, `σ′`, `θ′`, `οἱ γ′`, `οἱ λ′`, `οἱ π′`,
    `Aq`, `Sym`, `Th`), with the words they read. Keep what a Greek
    manuscript reads in the same note (`προς 87 Syr` is `προς 87`); drop a
-   note that is wholly such a citation. Log every drop with its printed
+   note that is wholly such a citation. Drop too every remark that cites
+   the Hebrew (`Hebr`, `Heb.`), even one that describes Greek manuscripts
+   (owner, 2026-12-03, #218: `9:1-8 ordinem Hebr seq AF` at Josh 9:1-8 is
+   dropped). Log every drop with its printed
    text: `npm run gsb:swete -- apparatus flag BOOK LEAF LINE 'σ′ ο ταραξας'
    'dropped: Symmachus (rule 21)'` (LINE is the file's line of that verse, or
    0 when none of its notes is left; put the verse in the TEXT: `'4:15 σ′
