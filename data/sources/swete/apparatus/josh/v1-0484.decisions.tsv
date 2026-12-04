@@ -1,0 +1,4 @@
+book	scan	leaf	line	text	basis
+josh	theoldtestamenti00unknuoft	484	8	Εδραι|	ambiguous: format: image (4x) thin short strokes (line ends of A) inside the reading, some spaced (Αμαμ· |, Βηρσαβεθ· | A); written against the preceding word so the parser does not split the note; strokes inside words (πο|λις, Α|σεργαδδα) as printed
+josh	theoldtestamenti00unknuoft	484	9	Βαλα ..Ερωμωθ]	ambiguous: format: printed with a gap of two points (..), which the parser does not read as a gap; left unmatched; same stroke handling as line 8; Αυειμ read on a zoom (4x)
+josh	theoldtestamenti00unknuoft	484	11	Ζανω| [ο A?ᵐᵍ]	ambiguous: format: image (4x) a spaced stroke after Ζανω and before A¹)· | και, written against the preceding token as on line 8; superscr Ν· with a point after N as printed
