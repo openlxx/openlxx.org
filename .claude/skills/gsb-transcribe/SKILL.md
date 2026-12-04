@@ -596,13 +596,25 @@ an estimate.
      lemma (`Μοολει Bᵃᵇ (Μοολι AF)]`, `λιβα BAᵃ (sup ras)]`, `Ιορδανην (Bᵃ
      ᵐᵍ)]`); superscripts as printed, with their parentheses and spaces
      (`Bᵃ⁽ᵛⁱᵈ⁾ᵇ`, `F¹⁽ᵐᵍ⁾`, `Bᵃᵇ ᵐᵍ`, `B*⁽ᵛⁱᵈ⁾ ᵇ?`; the first hand and a
-     corrector, or two doubtful correctors `A¹?ᵃ?`, are two witnesses);
+     corrector, or two doubtful correctors `A¹?ᵃ?`, are two witnesses).
+     **Spacing in a superscript: keep what is printed.** Swete sets
+     `Bᵃ ᵛⁱᵈ`, `F¹ ᵐᵍ`, `Bᵃᵇ ᵐᵍ ⁱⁿᶠ` with a space in some places and
+     `Bᵃᵛⁱᵈ`, `F¹ᵐᵍ` close in others, and the next siglum spaced or close
+     (`ᵐᵍ ⁱⁿᶠAF`); zoom 4x and write it as printed, never flattened or
+     spaced to match another note: the parser reads both. It also reads
      Swete's brackets inside a note (`ευλ[ογησεν] D`, `[sic]`, `ανοισει[.]`);
      a gap `...` with or without spaces, in a lemma or after `om`; `2°`
      after any word of a lemma (`υδατος 2°...εποιησεν]`); `(bis)`, `(ter)`
      and a witness's own place (`πηχεων B?A (bis) F (2°)`); a verse number
      inside a reading (`+ (26) και ...`); ` | ` inside parentheses; a quoted
-     remark (`"adest litura ..." in B`). Refs: one note on verses apart is
+     remark (`"adest litura ..." in B`); a word with its place before `om`
+     and no `]` (`εως 3° om E`); remarks with their own sigla (`(om B*A)`,
+     `(hab Aᵃ)`, `(adscr ... 𝐷ᵃ)`, `(hab F .αι)`); `post`/`usque` naming a
+     word (`συ post ενποιη A`, `hiat F ... usque Ισραηλ 2°`); `ουτε 1°, 2°,
+     3°]`; `(item 42, 45)`, `(bis: item 11 bis)`; `πληθῡ|θεντων (2°) B*]`;
+     `Ισαακ, Ιακωβ]`; `κακ... αυτους 1°]`; `......`; `[Χ]οδολλα[γομορ]`;
+     `adnot σχολ. ...` (kind `remark`); `ℵᶜᵉʳᵗᵉ *`; the same verse on two
+     entry lines. Refs: one note on verses apart is
      `2:22,24`; a range across chapters `1:29-2:3`; a numeral sign `′`
      matches the page files' `ʹ`.
    - Where Swete prints a reading with no lemma (`Νοομμειν A`), supply the
@@ -622,7 +634,11 @@ an estimate.
    ...'`). A judgment beside a drop (a reading you kept next to a dropped
    one) goes in that drop's basis. A Greek manuscript's margin (`Qᵐᵍ`) is
    Greek: keep its readings unless they are attributed to the Three. `apparatus done` refuses a
-   capitalized Latin abbreviation or a primed Greek letter left in a note.
+   capitalized Latin abbreviation or a siglum of the Three left in a note
+   (α′ σ′ θ′ alone, before or after a reading; γ′ λ′ π′ after οἱ). A
+   numeral inside a reading (`hab ιʹ χρυσω̄`) is a word and passes; a
+   numeral α′ σ′ θ′ that ends a reading is refused: flag it `'ambiguous:
+   format: ...'`.
 4. **Uncertain or unusual readings** (flag last, after steps 5 and 6 have
    settled the lines: LINE counts the file's verse lines; to change a
    logged row, edit the `.decisions.tsv` by hand and run `done` again):
@@ -657,7 +673,7 @@ anything the format could not say.
 
 Hazards: a thin stroke against a word (`πληρης|`) is printed, not a
 separator; `(item 2)`, `(bis)`, `1°` and `2°` decide where a note applies;
-the OCR reads `ℵ` as `δ`, `Σ` or `O`, bold verse numbers glued to the
+the OCR reads `ℵ` as `δ`, `Σ` or `O` (in vol. I's Num 5:26-7:20 as `δ`, `Ν`, `Δ`, `Ξ`, `δε`: mapped where it can be, check each), bold verse numbers glued to the
 next word or misread (`138` for 13, `80` for 30: the cleanup fixes most,
 check each), `𝐷ˢⁱˡ` as `7)5}`, `F` as `E`/`K`/`Ι'` (mapped where the leaf
 collates F and not E, so check any left), `Γ` as `Τ'`,

@@ -1599,6 +1599,23 @@ function ocrOpts(info: Info, leaf: number): Parameters<typeof normalizeOcr>[1] {
     return c;
   };
   const [from, to] = [chapters(leaf - info.step) || 1, chapters(leaf)];
+  // ℵ's fragments in vol. I (Swete's list, leaf 32): Gen 23:19-24:46 and
+  // Num 5:26-7:20; the leaf collates ℵ where its verses meet one of them.
+  const verses = existsSync(pagePath(info, leaf))
+    ? [...readText(pagePath(info, leaf)).matchAll(/\{(C?)([0-9]+)\}/g)]
+    : [];
+  const refs = verses.reduce<[number, number][]>(
+    (rs, m) =>
+      m[1] === "C" ? [...rs, [Number(m[2]), 1]] : [...rs, [rs.at(-1)?.[0] ?? from, Number(m[2])]],
+    [[from, 1]]
+  );
+  const at = (c: number, v: number) => c * 1000 + v;
+  // (from the first verse that begins on the leaf)
+  const [lo, hi] = [at(...(refs[1] ?? refs[0])), at(...(refs.at(-1) as [number, number]))];
+  const fragments = { gen: [at(23, 19), at(24, 46)], num: [at(5, 26), at(7, 20)] }[
+    info.book as "gen" | "num"
+  ] as [number, number] | undefined;
+  const alephI = fragments !== undefined && lo <= fragments[1] && hi >= fragments[0];
   const ef =
     info.book === "gen"
       ? to < 31
@@ -1607,7 +1624,7 @@ function ocrOpts(info: Info, leaf: number): Parameters<typeof normalizeOcr>[1] {
       : ["exod", "lev", "num", "deut"].includes(info.book) || (info.book === "josh" && from <= 12)
         ? "F"
         : null;
-  return { ef, italicD: info.book === "gen" };
+  return { ef, italicD: info.book === "gen", alephI };
 }
 
 /** The text of LEAF's `dropped:` decisions, one per line under a dummy ref (for the OCR measure). */
