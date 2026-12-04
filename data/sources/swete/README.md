@@ -578,7 +578,9 @@ The header is as in the page files (`box` is the apparatus band, `Y0 Y1 X0
 X1`). Then **one line per verse entry**: Swete's own `chapter:verse` (his
 Roman numeral is printed only where the chapter changes, his verse number in
 bold; we write both on every line), a space, and the notes **as printed**,
-separated by ` | `. `inscr` and `subscr` are the title notes (`Subscr Ρουθ B
+separated by ` | ` (a stroke inside parentheses does not separate). A note
+on several verses is a range (`3:91-92`, across chapters `1:29-2:3`, as
+Swete's `29—II 3`), or verses apart, `2:22,24` (Swete's `22, 24`). `inscr` and `subscr` are the title notes (`Subscr Ρουθ B
 τελος της Ρουθ A` is `subscr Ρουθ B τελος της Ρουθ A`). A note wrapped over
 printed lines is one line; a word hyphenated at a line end is joined
 (`Νοομ-μειν` is `Νοομμειν`).
@@ -586,7 +588,9 @@ printed lines is one line; a word hyphenated at a line end is joined
 As printed: the Greek unaccented, as Swete sets it; his sigla with their
 correctors and marks in Unicode modifier letters (`B*`, `Bᵃᵇ`, `B¹ᵇ`, `Aᵐᵍ`,
 `ℵᶜ·ᵃ`, `ℵᶜ·ᵃ,ᶜ·ᵇ`, `Dˢⁱˡ`, `B?ᵛⁱᵈ`: a superscript `?` is written on the
-line); his italic capitals as the mathematical italic letters (`𝐷`, `𝐸`:
+line), with the superscript parentheses and spaces he prints (`Bᵃ⁽ᵛⁱᵈ⁾ᵇ`,
+`F¹⁽ᵐᵍ⁾`, `Bᵃᵇ ᵐᵍ`); his brackets for letters a manuscript has lost
+(`ευλ[ογησεν] D`, `[sic]`, `ανοισει[.]`); his italic capitals as the mathematical italic letters (`𝐷`, `𝐸`:
 in Genesis, Grabe's readings of the lost parts of the Cotton fragments,
 beside the roman `D` of the fragments themselves); his Latin
 (`om`, `pr`, `+`, `sup ras`, `in mg`, `seq ras 1 lit`, `(sic)`, `(superscr)`,
@@ -620,10 +624,14 @@ main text of both books' page files and says the leaf is shared.
 
 A note is one of:
 
-- `lemma] readings`: the words of our text before `]`, perhaps with
-  witnesses that read them (`επιστραφητι B*A]`), an occurrence (`αυτου 2°]`),
-  an abbreviation (`θυγ. μου]`) or a remark (`ενκατελιπεν (εγκ. Bᵇ)]`);
-- `om words sigla`: the words omitted are the lemma (`om και γε A`);
+- `lemma] readings`: the words of our text before `]` (the first `]` that
+  closes no `[`), perhaps with witnesses that read them, wherever printed
+  (`επιστραφητι B*A]`, `Μοολει Bᵃᵇ (Μοολι AF)]`, `Ιορδανην (Bᵃ ᵐᵍ)]`), an
+  occurrence after any word (`αυτου 2°]`, `υδατος 2°...εποιησεν]`), a gap
+  (`τω σω...την κραταιαν]`), an abbreviation (`θυγ. μου]`) or a remark
+  (`ενκατελιπεν (εγκ. Bᵇ)]`, `λιβα BAᵃ (sup ras)]`);
+- `om words sigla`: the words omitted are the lemma, with an occurrence or
+  a gap as printed (`om και γε A`, `om εν λυπαις...ζωης σου E`);
 - `{lemma} readings`: Swete prints the reading alone (`Νοομμειν A`); the
   lemma in braces is **ours**, the word of our verse text the reading stands
   for, written as in our text, never printed by Swete. Supply it only where
@@ -632,7 +640,11 @@ A note is one of:
 
 Readings are words followed by their witnesses: `pr X` adds X before the
 lemma, `+ X` after it, `om` omits it, plain words replace it. A
-parenthesized group with sigla, `(τις BᵃᵇA)`, gives more readings.
+parenthesized group with sigla, `(τις BᵃᵇA)`, gives more readings. A
+superscript naming two hands is two witnesses: the first hand and a
+corrector (`B*ᵇ`, `B*ᵛⁱᵈᶜ`, `B*⁽ᵛⁱᵈ⁾ ᵇ?`) or two doubtful correctors
+(`A¹?ᵃ?`); correctors that agree are one (`Bᵃᵇ`, `Bᵃ?ᵇ`). A verse number
+inside a reading (`+ (26) και ...`) is a mark, not the siglum 26.
 
 **Rule 21.** Only Greek manuscripts. A note's citation of a version (Latin,
 Syriac, Coptic, Armenian, Ethiopic and the like) or of Aquila, Symmachus or
@@ -671,13 +683,18 @@ substitution). A parenthesized reading inside the lemma (`πιειν (πειν B
 και φαγειν]`) stands for the lemma words before it, as many as it has
 (`at` in the parse is the last). Sigla printed after a parenthesized
 reading belong to the reading before it (`πολις ℵ* (-λεις ℵᶜ·ᵇ) Q*`). A
-note in brackets is refused: Swete's `[51 om A𝐷E]` is written `31:51 om
-A𝐷E` and flagged.
+whole note in brackets is refused: Swete's `[51 om A𝐷E]` is written `31:51
+om A𝐷E` and flagged.
 `(item N)` repeats the note's rows at verse N; `(bis)`, after the lemma or
-in it, gives a row for each of the two places.
+in it, gives a row for each of the two places, `(ter)` for three; a
+witness followed by its place (`πηχεων B?A (bis) F (2°)`) gets that place
+only.
 
 Lemmas are matched without accents, breathings or punctuation; `θυγ.`
-matches by prefix, a barred `κ̅ς̅` as a nomen sacrum. A lemma that matches
+matches by prefix, a barred `κ̅ς̅` as a nomen sacrum, a numeral `ιβ′` as
+the page files' `ιβʹ`. An occurrence at the end of a lemma counts the
+lemma (`την χ. αυτου 2°`), or its last word where the lemma stands fewer
+times (`γην Βασαν 2°`); inside it, the word before it. A lemma that matches
 no span (`unmatched`), or more than one with no `1°`/`2°` (`ambiguous`), is
 reported by `apparatus rows` and never guessed. Ruth: 155 notes, 178 rows,
 every lemma matched.
@@ -686,8 +703,9 @@ every lemma matched.
 
 1. `npm run gsb:swete -- apparatus ocr BOOK LEAF` (after the leaf's page
    file has its box): suggests the band below the main text (the lines
-   below every book's main text on the leaf, less the page number, as wide
-   as the notes' lines after the first, so the margin siglum stays out),
+   below every book's main text on the leaf, less the page number, the
+   signature line (`SEPT.`, `N 2`) and the margin siglum, as wide as the
+   notes' lines after the first),
    writes `apparatus-box.png`, reading strips `apparatus-strip-NN.png` and
    the Tesseract `grc` OCR of the band at 2x (`apparatus.ocr.txt`) in the
    leaf's work directory, and prints the OCR **cleaned** (`normalizeOcr` in
@@ -695,8 +713,12 @@ every lemma matched.
    look-alike capitals in a siglum made Latin (`Α` → `A`, `ΒΑ` → `BA`),
    `οἵη`/`οπι` → `om`, `ΡΥ`/`ΡΓ` → `pr`, `Ἔ` → `+`, `[`/`||` → `|`, `29]` →
    `2°]`, `(ἴετα 2)` → `(item 2)`, `50 γὰ5` → `sup ras`, `ΒΑΡ` → `Bᵃᵇ`, `ἃ` →
-   `A`, in vols. II-III `δ` → `ℵ`, hyphenated words joined, and the margin
-   siglum dropped (said so). Check the preview; set the band with `...
+   `A`, `Κς` → `κ̅ς̅`, `(510)` → `(sic)`, verse numbers out of order (`832`,
+   `80`) and in vol. I `δ`/`θ` → 5/6, in vols. II-III `δ` → `ℵ`; in vol. I
+   where the leaf collates F and not E (Exodus to Joshua 12:12) `Ε'`, `Ει`,
+   `ΕΠ`, `K` → `F` and `AE`, `AK`, `ΔΕ` → `AF`, where it collates E and not
+   F (Genesis before 31:15) `Ε'`, `Ει` → `E`, and in Genesis `7)`, `ἢ` →
+   `𝐷`; hyphenated words joined, and the margin siglum dropped (said so). Check the preview; set the band with `...
    apparatus ocr BOOK LEAF Y0 Y1 X0 X1` if it misses a line.
 2. Read every strip and write the notes, starting from the OCR, checking each
    word, siglum and mark against the image; zoom (`zoom BOOK LEAF X0 Y0 X1 Y1
@@ -714,8 +736,9 @@ and our refs and supplied lemmas left out; the text of the leaf's
 raw OCR and from the cleaned OCR the `ocr` command prints. `apparatus done`
 warns when the OCR shows a version or the Three and nothing is logged
 dropped. Ruth: 598 of 2283 characters (26.2%)
-raw, 158 (6.9%) cleaned (the cleanup was fitted on Ruth; the test leaves
-measure it out of sample: see #218).
+raw, 141 (6.2%) cleaned (the cleanup was fitted on Ruth, then on wave 1's
+68 leaves of Genesis to Joshua: 31.9% raw, 20.9% cleaned before, 14.5%
+after; the test leaves measure it out of sample: see #218).
 
 ## License
 

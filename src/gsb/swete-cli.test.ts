@@ -224,12 +224,26 @@ describe("gsb-swete apparatus on data/", () => {
     const r = inCopy(() => swete(["apparatus", "batches", "12"]));
     expect([r.code, r.stderr]).toEqual([0, ""]);
     expect(r.stdout).toMatch(/^ruth +570-576 +7 +0 +0 +0 +0$/m);
-    expect(r.stdout).toMatch(/^001 {2}gen 33-[0-9]+$/m);
+    expect(r.stdout).toMatch(/^001 {2}gen [0-9]+-[0-9]+$/m);
     // Obadiah's 3 leaves are one batch; Daniel's alternate leaves are listed.
     expect(r.stdout).toMatch(/^[0-9]{3} {2}obad 69-71$/m);
     expect(r.stdout).toMatch(/^[0-9]{3} {2}dan 526,528,/m);
     expect(r.stdout).not.toMatch(/ ruth /);
     expect(swete(["apparatus", "batches", "0"]).code).toBe(1);
+  });
+  it("logs a decision for the leaf as a whole (LINE 0) before any verse line", () => {
+    const file = `${SWETE}/apparatus/gen/v1-0044.txt`;
+    writeFileSync(join(root, file), "# theoldtestamenti00unknuoft leaf 0044 (printed page 12)\n");
+    const r = inCopy(() =>
+      swete(["apparatus", "flag", "gen", "44", "0", "band", "image: band set by hand"])
+    );
+    expect([r.code, r.stderr]).toEqual([0, ""]);
+    expect(readFileSync(join(root, file.replace(".txt", ".decisions.tsv")), "utf8")).toMatch(
+      /\t44\t0\tband\timage: band set by hand\n$/
+    );
+    expect(inCopy(() => swete(["apparatus", "flag", "gen", "44", "3", "x", "image: y"])).code).toBe(
+      1
+    );
   });
   it("answers bad arguments with its usage", () => {
     const r = swete(["apparatus", "nope"]);

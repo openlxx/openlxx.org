@@ -277,3 +277,180 @@ describe("apparatusBand", () => {
     expect(apparatusBand(lines.slice(0, 1), [[200, 2550, 268, 1940]])).toBeNull();
   });
 });
+
+describe("what wave 1 found (#218)", () => {
+  const note = (line: string) => {
+    const f = parse(line + "\n");
+    expect(f.problems).toEqual([]);
+    return f.lines[0].notes;
+  };
+  it("takes witnesses printed before a parenthesized reading or remark in the lemma", () => {
+    const [n] = note("3:33 Μοολει Bᵃᵇ (Μοολι AF)] Μολει B*");
+    expect([n.lemma, n.lemmaWitnesses]).toEqual([["Μοολει", "(Μοολι AF)"], ["Bᵃᵇ"]]);
+    expect(n.readings.map((r) => [r.words, r.witnesses, r.at])).toEqual([
+      [["Μολει"], ["B*"], undefined],
+      [["Μοολι"], ["A", "F"], 0],
+    ]);
+    const [l] = note("3:29 λιβα BAᵃ (sup ras)] νοτον A*ᵛⁱᵈ");
+    expect([l.lemma, l.lemmaWitnesses]).toEqual([
+      ["λιβα", "(sup ras)"],
+      ["B", "Aᵃ"],
+    ]);
+    const [j] = note("1:16 Ιησοι Bᵃᵇ (in mg et sup ras) F*] Ιησου A");
+    expect(j.lemmaWitnesses).toEqual(["Bᵃᵇ", "F*"]);
+    const [p] = note("4:9 αγγια B*F(α.|για)] αγια A");
+    expect([p.lemma, p.lemmaWitnesses]).toEqual([
+      ["αγγια", "(α.|για)"],
+      ["B*", "F"],
+    ]);
+  });
+  it("reads superscripts with parentheses and spaces, and two hands as two witnesses", () => {
+    const ws = (line: string) => note(line).flatMap((n) => n.readings.flatMap((r) => r.witnesses));
+    expect(ws("1:1 {X} x Bᵃ⁽ᵛⁱᵈ⁾ᵇAF | {X} x F¹⁽ᵐᵍ⁾ | {X} x Bᵃᵇ ᵐᵍ A")).toEqual([
+      "Bᵃ⁽ᵛⁱᵈ⁾ᵇ",
+      "A",
+      "F",
+      "F¹⁽ᵐᵍ⁾",
+      "Bᵃᵇ ᵐᵍ",
+      "A",
+    ]);
+    expect(ws("1:1 {X} x A¹?ᵃ? | {X} x B*⁽ᵛⁱᵈ⁾ ᵇ? | {X} x B*ᵛⁱᵈᶜ | {X} x Bᵃ?ᵇ B¹ᵇ")).toEqual([
+      "A¹?",
+      "Aᵃ?",
+      "B*⁽ᵛⁱᵈ⁾",
+      "Bᵇ?",
+      "B*ᵛⁱᵈ",
+      "Bᶜ",
+      "Bᵃ?ᵇ",
+      "B¹ᵇ",
+    ]);
+  });
+  it("takes a siglum in parentheses inside the lemma as a lemma witness", () => {
+    expect(note("4:26 Ιορδανην (Bᵃ ᵐᵍ)] + τουτον F")[0].lemmaWitnesses).toEqual(["Bᵃ ᵐᵍ"]);
+  });
+  it("keeps Swete's brackets inside a note", () => {
+    const [a, b, c] = note(
+      "1:28 {ηὐλόγησεν} ευλ[ογησεν] D | ανοισει[.] F] om A | x] Ζαρε [sic] Aᵃ?"
+    );
+    expect(a.readings[0].words).toEqual(["ευλ[ογησεν]"]);
+    expect([b.lemma, b.lemmaWitnesses]).toEqual([["ανοισει[.]"], ["F"]]);
+    expect(c.readings[0].marks).toEqual(["[sic]"]);
+    expect(parse("1:1 [om A]\n").problems.join()).toMatch(/a bracketed note/);
+  });
+  it("splits a printed gap from its words, and keeps it in an om lemma", () => {
+    expect(note("3:24 τω σω...την κραταιαν] om F")[0].lemma).toEqual([
+      "τω",
+      "σω",
+      "...",
+      "την",
+      "κραταιαν",
+    ]);
+    expect(note("3:17 om εν λυπαις...ζωης σου E")[0].lemma).toEqual([
+      "εν",
+      "λυπαις",
+      "...",
+      "ζωης",
+      "σου",
+    ]);
+    expect(note("2:3 {θῖβιν} θειβ...F")[0].readings[0]).toMatchObject({
+      words: ["θειβ", "..."],
+      witnesses: ["F"],
+    });
+  });
+  it("reads a verse number inside a reading, a stroke in parentheses and a quoted remark", () => {
+    const [v] = note("4:25 μου] + (26) και απηλθεν F");
+    expect(v.readings[0]).toMatchObject({ words: ["και", "απηλθεν"], marks: ["(26)"] });
+    expect(note("6:28 αυτω] om B*ᵛⁱᵈ (ν αυτω | συν Bᵃᵇᵐᵍᵍ) A")).toHaveLength(1);
+    expect(note('1:17 Κυριος] "adest litura sed fortuita vid" in B')[0].readings[0].marks).toEqual([
+      '"adest litura sed fortuita vid"',
+      "in",
+    ]);
+  });
+  it("takes refs of verses apart and of a range across chapters", () => {
+    expect(parse("2:22,24 {X} x A\n1:29-2:3 quae uncis incl sunt perier in A\n").problems).toEqual(
+      []
+    );
+  });
+});
+
+describe("matching what wave 1 found", () => {
+  const v = words("καὶ εἶπεν γῆν Βασὰν καὶ τὴν Βασὰν ιβʹ ὕδατος καὶ ὕδατος ἐποίησεν");
+  it("takes an occurrence after any word, of the lemma or of its last word", () => {
+    expect(matchLemma(["την", "Βασαν", "1°"], v)).toEqual({ spans: [[6, 7]] });
+    expect(matchLemma(["γην", "Βασαν", "2°"], v)).toEqual({ fail: "unmatched", candidates: 1 });
+    expect(matchLemma(["γην", "Βασαν", "1°"], v)).toEqual({ spans: [[3, 4]] });
+    expect(matchLemma(["την", "Βασαν", "2°"], v)).toEqual({ spans: [[6, 7]] });
+    expect(matchLemma(["υδατος", "2°", "...", "εποιησεν"], v)).toEqual({ spans: [[11, 12]] });
+  });
+  it("matches a numeral printed with ′ against the page files' ʹ", () => {
+    expect(matchLemma(["ιβ′"], v)).toEqual({ spans: [[8, 8]] });
+  });
+});
+
+describe("rows for what wave 1 found", () => {
+  const verses = new Map([
+    ["2:13", "οἱ ἐπεσκεμμένοι"],
+    ["2:14", "καὶ"],
+    ["2:15", "οἱ ἐπεσκεμμένοι"],
+    ["2:16", "πάντες οἱ ἐπεσκεμμένοι"],
+    ["3:11", "πηχῶν τὸ μῆκος καὶ τεσσάρων πηχῶν τὸ εὖρος"],
+  ]);
+  const rows = (line: string) =>
+    apparatusRows("num", [[287, parse(line)]], verses).rows.map((r) => [r[1], r[6], r[7], r[9]]);
+  it("gives (ter) three places and a witness's own place one", () => {
+    expect(rows("2:13-16 επεσκεμμενοι (ter)] ηριθμημενοι A\n")).toEqual([
+      ["2:13-16", "2:13-16", "2", "A"],
+      ["2:13-16", "2:13-16", "5", "A"],
+      ["2:13-16", "2:13-16", "8", "A"],
+    ]);
+    expect(rows("3:11 {πηχῶν} πηχεων B?A (bis) F (2°)\n").map((r) => `${r[2]} ${r[3]}`)).toEqual([
+      "1 B?",
+      "6 B?",
+      "1 A",
+      "6 A",
+      "6 F",
+    ]);
+  });
+  it("gives each of the verses a note names apart its own rows", () => {
+    expect(rows("2:13,15 επεσκεμμενοι] ηριθμημενοι A\n")).toEqual([
+      ["2:13", "2:13", "2", "A"],
+      ["2:15", "2:15", "2", "A"],
+    ]);
+  });
+});
+
+describe("normalizeOcr in vol. I", () => {
+  it("maps E and F's misreadings to the siglum the leaf collates", () => {
+    const raw =
+      "1 οδον] οδον Ε' | κ] ΡΥ τω ΒΑΡΑΕ [ ΑΚ |\n2 και] Ἐ δε Ει | ο] ο ΑΕ Ἐ | om ο Β8 (510)";
+    expect(normalizeOcr(raw, { ef: "F" }).text).toBe(
+      "1 οδον] οδον F | κ] pr τω BᵃᵇAF | AF |\n2 και] + δε F | ο] ο AF F | om ο Bᵃ (sic)"
+    );
+    expect(normalizeOcr("4 ο] ο ΑΕ | τ] τ Ει", { ef: "E" }).text).toBe("4 ο] ο AE | τ] τ E");
+  });
+  it("fixes verse numbers out of order, δ for 5, nomina sacra and Genesis's 𝐷", () => {
+    expect(normalizeOcr("30 και] om A 832 ο] Κς A δ του] του 7)", { italicD: true }).text).toBe(
+      "30 και] om A 32 ο] κ̅ς̅ A 5 του] του 𝐷"
+    );
+  });
+});
+
+describe("apparatusBand, footers and margins", () => {
+  const line = (y: number, ...ws: [number, number, string][]): OcrLine => [
+    y,
+    y + 50,
+    ws.map(([x0, x1, t]) => [x0, y, x1, y + 50, t]),
+  ];
+  it("leaves out the signature line, the page number and the margin siglum, and keeps a first line overlapping the text", () => {
+    const lines = [
+      line(500, [300, 900, "main text"]),
+      line(2540, [380, 1900, "12 οι της διαθηκης"]),
+      line(2560, [1958, 2022, "ΑΕ"]),
+      line(2600, [296, 1970, "notes"]),
+      line(2655, [298, 2010, "notes"]),
+      line(3060, [232, 1746, "ΒΕΡΊΤ."], [1000, 1080, "193"], [1700, 1746, "Ν"]),
+      line(3120, [1100, 1180, "540"]),
+    ];
+    expect(apparatusBand(lines, [[200, 2550, 268, 1940]])).toEqual([2528, 2717, 281, 2025]);
+  });
+});

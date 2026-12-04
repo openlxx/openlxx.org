@@ -37,18 +37,18 @@
   "$defs": {
     "word": { "type": "string", "minLength": 1, "pattern": "^\\S+$" },
     "siglum": {
-      "description": "A Greek manuscript as printed, with correctors and marks: a Latin capital (italic 𝐷 𝐸 as the mathematical italic letters), ℵ, Γ Δ Θ Λ Π, a number of two or three digits (87), or in the Psalms of Solomon a lower-case letter (A, B*, Bᵃᵇ, B?ᵛⁱᵈ, ℵᶜ·ᵃ, Dˢⁱˡ, 87).",
+      "description": "A Greek manuscript as printed, with correctors and marks: a Latin capital (italic 𝐷 𝐸 as the mathematical italic letters), ℵ, Γ Δ Θ Λ Π, a number of two or three digits (87), or in the Psalms of Solomon a lower-case letter (A, B*, Bᵃᵇ, B?ᵛⁱᵈ, ℵᶜ·ᵃ, Dˢⁱˡ, 87), with superscript parentheses and spaces as printed (Bᵃ⁽ᵛⁱᵈ⁾ᵇ, Bᵃᵇ ᵐᵍ).",
       "type": "string",
-      "pattern": "^(?:[A-Z𝐴-𝑍]|ℵ|[ΓΔΘΛΠ]|[0-9]{2,3}|[chilmprv])(?:[*?·¹²³⁰-⁹]|\\p{Lm}|,(?=\\p{Lm}))*$"
+      "pattern": "^(?:[A-Z𝐴-𝑍]|ℵ|[ΓΔΘΛΠ]|[0-9]{2,3}|[chilmprv])(?:[*?·¹²³⁰-⁹⁽⁾]|\\p{Lm}|,(?=\\p{Lm})| (?=[\\p{Lm}⁽¹²³]))*$"
     },
     "entry": {
       "type": "object",
       "properties": {
         "line": { "type": "integer", "minimum": 1 },
         "ref": {
-          "description": "Swete's own chapter:verse (his Roman numeral and bold number), a range, or inscr/subscr.",
+          "description": "Swete's own chapter:verse (his Roman numeral and bold number), a range (3:91-92, 1:29-2:3), verses apart (2:22,24), or inscr/subscr.",
           "type": "string",
-          "pattern": "^(?:[0-9A-Z]+:[0-9]+[a-z]*(?:-[0-9]+[a-z]*)?|inscr|subscr)$"
+          "pattern": "^(?:[0-9A-Z]+:[0-9]+[a-z]*(?:-(?:[0-9A-Z]+:)?[0-9]+[a-z]*)?(?:,[0-9]+[a-z]*(?:-[0-9]+[a-z]*)?)*|inscr|subscr)$"
         },
         "text": { "type": "string", "minLength": 1 },
         "notes": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/note" } }

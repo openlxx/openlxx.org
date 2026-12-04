@@ -159,7 +159,8 @@ Apparatus (the notes at the foot of each leaf; ${ROOT}/README.md, "The apparatus
                                 it (Tesseract grc); prints the OCR to start from
   apparatus flag BOOK LEAF LINE TEXT BASIS
                                 log a decision: BASIS 'image: ...', 'ambiguous: ...'
-                                or 'dropped: ...' (a version or the Three, rule 21)
+                                or 'dropped: ...' (a version or the Three, rule 21);
+                                LINE 0 for the leaf as a whole (a band change)
   apparatus done BOOK LEAF      check the file parses and stamp it done
   apparatus status BOOK         done / wip / missing / FAIL per leaf, notes, and how
                                 much of the OCR was corrected; exit 1 on FAIL
@@ -1499,7 +1500,7 @@ function cmdApparatusOcr(book: string, leafS: string, coords: string[]): void {
     die(`tesseract failed on the apparatus of leaf ${leaf}: run make gsb/swete/doctor`);
   writeFileSync(apparatusOcrPath(info, leaf), tess.stdout);
   say(`box ${y0} ${y1} ${x0} ${x1} in ${path}; preview ${dir}/apparatus-box.png`);
-  const clean = normalizeOcr(tess.stdout, { aleph: info.volume !== "1" });
+  const clean = normalizeOcr(tess.stdout, ocrOpts(info, leaf));
   say(
     `OCR (Tesseract grc, ${apparatusOcrPath(info, leaf)}), cleaned: accents stripped, Α -> A, om/pr/+/|/1° fixed (check every word against the strips):`
   );
@@ -1534,14 +1535,15 @@ function cmdApparatusFlag(
     die(
       "BASIS starts 'image:', 'ambiguous:' or 'dropped:' (a version or the Three, rule 21), with no tabs"
     );
-  // A dropped citation may leave its verse no note: LINE 0.
+  // LINE 0: the leaf as a whole (a band change, before any verse line is
+  // written), or a dropped citation whose verse has no note left.
   const dropped = basis.startsWith("dropped:");
   const e =
-    file.lines.find((l) => l.line === line) ??
-    (dropped && line === 0
+    line === 0
       ? null
-      : die(
-          `${apparatusPath(info, leaf)} has no line ${line}${dropped ? " (LINE 0 for a dropped citation whose verse has no note left)" : ""}`
+      : (file.lines.find((l) => l.line === line) ??
+        die(
+          `${apparatusPath(info, leaf)} has no line ${line}: give the verse line's number (comment lines not counted), or LINE 0 for the leaf as a whole (a band change, or a dropped citation whose verse has no note left)`
         ));
   if (e && !dropped && !e.text.includes(text.normalize("NFC")))
     die(`line ${line} has no ${text}: ${e.ref} ${e.text}`);
@@ -1568,7 +1570,7 @@ function cmdApparatusDone(book: string, leafS: string): void {
   // Rule 21: the OCR showed a version or the Three, and nothing is logged dropped.
   const ocr = apparatusOcrPath(info, leaf);
   const hints = existsSync(ocr)
-    ? normalizeOcr(readText(ocr), { aleph: info.volume !== "1" })
+    ? normalizeOcr(readText(ocr), ocrOpts(info, leaf))
         .text.split(/\s+/)
         .filter((t) => NOT_GREEK_WITNESS.test(t))
     : [];
@@ -1578,6 +1580,34 @@ function cmdApparatusDone(book: string, leafS: string): void {
     );
   writeFile(path, setHeaderLine(readText(path), "done", `# done ${today()} ${APPARATUS_METHOD}`));
   say(`${path} stamped done. Next: ${SWETE} apparatus status ${book}`);
+}
+
+/**
+ * How `normalizeOcr` reads LEAF: ℵ in vols. II-III; in vol. I, which of
+ * E and F the leaf collates (Swete's lists, vol. I leaf 32): E in Genesis
+ * before 31:15, F (Ambrosianus) from there to Joshua 12:12; where both or
+ * neither, null (their misreadings are left).
+ */
+function ocrOpts(info: Info, leaf: number): Parameters<typeof normalizeOcr>[1] {
+  if (info.volume !== "1") return { aleph: true };
+  // The chapters on the leaf: the last {Cn} before it, and the last on it.
+  const chapters = (upTo: number) => {
+    let c = 0;
+    for (let l = info.first as number; l <= upTo; l += info.step)
+      if (existsSync(pagePath(info, l)))
+        for (const m of readText(pagePath(info, l)).matchAll(/\{C([0-9]+)\}/g)) c = Number(m[1]);
+    return c;
+  };
+  const [from, to] = [chapters(leaf - info.step) || 1, chapters(leaf)];
+  const ef =
+    info.book === "gen"
+      ? to < 31
+        ? "E"
+        : null
+      : ["exod", "lev", "num", "deut"].includes(info.book) || (info.book === "josh" && from <= 12)
+        ? "F"
+        : null;
+  return { ef, italicD: info.book === "gen" };
 }
 
 /** The text of LEAF's `dropped:` decisions, one per line under a dummy ref (for the OCR measure). */
@@ -1613,10 +1643,7 @@ function cmdApparatusStatus(book: string): void {
       // What rule 21 dropped was read too: count it with the file.
       const b = comparable(readText(path) + "\n" + droppedText(info, leaf), true);
       const d = editDistance(comparable(raw, false), b);
-      const c = editDistance(
-        comparable(normalizeOcr(raw, { aleph: info.volume !== "1" }).text, false),
-        b
-      );
+      const c = editDistance(comparable(normalizeOcr(raw, ocrOpts(info, leaf)).text, false), b);
       chars += b.length;
       edits += d;
       cleanEdits += c;

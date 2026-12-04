@@ -30,8 +30,9 @@ josh	1:7	452	8	5	εις 1°	1:7	20	εἰς	A	omission	om	εις	1°	ok
 josh	1:7	452	8	5	εις 1°	1:7	20	εἰς	F	omission	om	εις	1°	ok
 josh	1:7	452	8	6	ουδε	1:7	22	οὐδὲ	A	substitution		η		ok
 josh	1:7	452	8	6	ουδε	1:7	22	οὐδὲ	F	substitution		η		ok
-josh	1:7	452	8	7	ινα συνης	1:7	25-26	ἵνα συνῇς	F	substitution		ιν...|νης		ok
-josh	1:8	452	9	1	αυτη	1:8	16	αὐτῇ	B*ᵇ	agrees				ok
+josh	1:7	452	8	7	ινα συνης	1:7	25-26	ἵνα συνῇς	F	substitution		ιν ... |νης		ok
+josh	1:8	452	9	1	αυτη	1:8	16	αὐτῇ	B*	agrees				ok
+josh	1:8	452	9	1	αυτη	1:8	16	αὐτῇ	Bᵇ	agrees				ok
 josh	1:8	452	9	1	αυτη	1:8	16	αὐτῇ	Bᵃᵇ?	substitution		αυτω		ok
 josh	1:8	452	9	1	αυτη	1:8	16	αὐτῇ	A	substitution		αυτω		ok
 josh	1:8	452	9	1	αυτη	1:8	16	αὐτῇ	F	substitution		αυτω		ok
@@ -42,7 +43,7 @@ josh	1:8	452	9	4	τοτε 1°	1:8	26	τότε	F	addition	pr	οτι		ok
 josh	1:8	452	9	5	ευοδωσει	1:8	29	εὐοδώσει	A	substitution		ευοδωσεις		ok
 josh	1:8	452	9	5	ευοδωσει	1:8	29	εὐοδώσει	F	substitution		ευοδωσεις		ok
 josh	1:9	453	1	1	εντεταλμαι	1:9	2	ἐντέταλμαί	A	substitution		εντελλομαι		ok
-josh	1:9	453	1	2	ισχυε	1:9	4	ἴσχυε	F	substitution		ισ...		ok
+josh	1:9	453	1	2	ισχυε	1:9	4	ἴσχυε	F	substitution		ισ ...		ok
 josh	1:9	453	1	3	μη δειλιασης (διλ. A)	1:9	7-8	μὴ δειλιάσῃς	F	substitution		..διλιασεις		ok
 josh	1:9	453	1	3	μη δειλιασης (διλ. A)	1:9	8	δειλιάσῃς	A	substitution		διλ.		ok
 josh	1:9	453	1	4	φοβηθης	1:9	10	φοβηθῇς,	F	substitution		πτοηθης		ok
@@ -82,9 +83,10 @@ josh	1:15	453	7	7	εις το περαν	1:15	38-40	εἰς τὸ πέραν	A	s
 josh	1:15	453	7	7	εις το περαν	1:15	38-40	εἰς τὸ πέραν	F	substitution		εν τω π.		ok
 josh	1:15	453	7	8	επ	1:15	43	ἐπ᾽	A	substitution		απ		ok
 josh	1:15	453	7	8	επ	1:15	43	ἐπ᾽	F	substitution		απο		ok
-josh	1:16	453	8	1	Ιησοι Bᵃᵇ (in mg et sup ras)				F*	agrees				unmatched
-josh	1:16	453	8	1	Ιησοι Bᵃᵇ (in mg et sup ras)				A	substitution		Ιησου		unmatched
-josh	1:16	453	8	1	Ιησοι Bᵃᵇ (in mg et sup ras)				F¹	substitution		Ιησου		unmatched
+josh	1:16	453	8	1	Ιησοι (in mg et sup ras)	1:16	4	Ἰησοῖ	Bᵃᵇ	agrees				ok
+josh	1:16	453	8	1	Ιησοι (in mg et sup ras)	1:16	4	Ἰησοῖ	F*	agrees				ok
+josh	1:16	453	8	1	Ιησοι (in mg et sup ras)	1:16	4	Ἰησοῖ	A	substitution		Ιησου		ok
+josh	1:16	453	8	1	Ιησοι (in mg et sup ras)	1:16	4	Ἰησοῖ	F¹	substitution		Ιησου		ok
 josh	1:16	453	8	2	αν	1:16	8	ἂν	B?	agrees		ᾱ	sup ras	ok
 josh	1:16	453	8	3	ημας	1:16	19	ἡμᾶς	F	substitution		ημιν		ok
 josh	1:17	453	9	1	Κυριος	1:17	10	Κύριος	B	agrees			"adest litura sed fortuita vid" in	ok
@@ -140,7 +142,7 @@ josh	2:9	454	8	2	υμιν Κυριος	2:9	8-9	ὑμῖν Κύριος	A	transpo
 josh	2:9	454	8	2	υμιν Κυριος	2:9	8-9	ὑμῖν Κύριος	F	substitution		κυριος ο θεος υμων υμιν		ok
 josh	2:9	454	8	3	γαρ	2:9	13	γὰρ	F	omission	om	γαρ		ok
 josh	2:9	454	8	4	εφ	2:9	17	ἐφ᾽	A	substitution		προς		ok
-josh	2:9	454	8	5	{ἐφ᾽ ἡμᾶς}	2:9	17-18	ἐφ᾽ ἡμᾶς.	F	substitution		εφ η|...		ok
+josh	2:9	454	8	5	{ἐφ᾽ ἡμᾶς}	2:9	17-18	ἐφ᾽ ἡμᾶς.	F	substitution		εφ η| ...		ok
 josh	2:9	454	8	6	ημας	2:9	18	ἡμᾶς.	Aᵃ?	agrees		η	sup ras	ok
 josh	2:9	454	8	6	ημας	2:9	18	ἡμᾶς.	A*ᵛⁱᵈ	substitution		υμας		ok
 josh	2:10	454	9	1	την ερυθραν θαλ.	2:10	8-10	τὴν ἐρυθρὰν θάλασσαν	A	substitution		την θαλ. την ερ.		ok
@@ -156,7 +158,7 @@ josh	2:13	455	1	3	και παντα τον οικον μου	2:13	15-19	καὶ 
 josh	2:14	455	2	1	{παραδοῖ}	2:14	18	παραδοῖ	A	substitution		παραδω		ok
 josh	2:14	455	2	2	{ποιήσετε}	2:14	23	ποιήσετε	A	substitution		ποιησατε		ok
 josh	2:14	455	2	3	εις εμε	2:14	24-25	εἰς ἐμὲ	A	substitution		μετ εμου		ok
-josh	2:15	455	3	1	θυριδος	2:15	6	θυρίδος·	F	addition	+	...|αυτης εν τω τιχει και αυτη εν τω τιχει εκαθητο		ok
+josh	2:15	455	3	1	θυριδος	2:15	6	θυρίδος·	F	addition	+	... |αυτης εν τω τιχει και αυτη εν τω τιχει εκαθητο		ok
 josh	2:16	455	4	1	{ὀρεινὴν}	2:16	6	ὀρεινὴν	A	substitution		ορινην	(item 22)	ok
 josh	2:16	455	4	1	{ὀρεινὴν}	2:16	6	ὀρεινὴν	F	substitution		ορινην	(item 22)	ok
 josh	2:22	455	4	1	{ὀρεινὴν}	2:22	7	ὀρεινήν,	A	substitution		ορινην	(item 22)	ok
@@ -303,8 +305,10 @@ josh	4:3	457	8	6	και 3°	4:3	17	καὶ	A	omission	om	και	3°	ok
 josh	4:3	457	8	6	και 3°	4:3	17	καὶ	F	omission	om	και	3°	ok
 josh	4:3	457	8	7	θετε	4:3	19	θέτε	A	substitution		θησεται		ok
 josh	4:3	457	8	8	αυτους	4:3	20	αὐτοὺς	F	omission	om	αυτους		ok
-josh	4:3	457	8	9	στρατοπεδια B*F (στρατοπαιδια A)				Bᵃᵇ	substitution		στρατοπεδεια		unmatched
-josh	4:3	457	8	9	στρατοπεδια B*F (στρατοπαιδια A)				A	substitution		στρατοπαιδια		unmatched
+josh	4:3	457	8	9	στρατοπεδια (στρατοπαιδια A)	4:3	23	στρατοπεδίᾳ	B*	agrees				ok
+josh	4:3	457	8	9	στρατοπεδια (στρατοπαιδια A)	4:3	23	στρατοπεδίᾳ	F	agrees				ok
+josh	4:3	457	8	9	στρατοπεδια (στρατοπαιδια A)	4:3	23	στρατοπεδίᾳ	Bᵃᵇ	substitution		στρατοπεδεια		ok
+josh	4:3	457	8	9	στρατοπεδια (στρατοπαιδια A)	4:3	23	στρατοπεδίᾳ	A	substitution		στρατοπαιδια		ok
 josh	4:3	457	8	10	{παρεμβάλητε}	4:3	27	παρεμβάλητε	A	substitution		παρεμβαληται		ok
 josh	4:4	457	9	1	των ενδοξων	4:4	6-7	τῶν ἐνδόξων	F	addition	pr	εκ		ok
 josh	4:5	457	10	1	αυτοις	4:5	2	αὐτοῖς	A	addition	+	Ιησους		ok
@@ -313,7 +317,7 @@ josh	4:5	457	10	2	{εἰς}	4:5	9	εἰς	Aᵃ?	agrees		εις	sup ras	ok
 josh	4:5	457	10	3	{ἐκεῖθεν ἕκαστος λίθον ἀράτω}	4:5	15-18	ἐκεῖθεν ἕκαστος λίθον ἀράτω	A	substitution		αρατω εκειθεν εκαστους λιθον ενα		ok
 josh	4:5	458	1	1	δωδεκα	4:5	27	δώδεκα	A	omission	om	δωδεκα		ok
 josh	4:6	458	2	1	υπαρχωσιν	4:6	2	ὑπάρχωσιν	A?	substitution		ω, σ	inter ras 1 lit	ok
-josh	4:6-7	458	3	1	{Τί εἰσιν ... διέβαινεν αὐτόν}	4:6	19-4:7#23	Τί εἰσιν οἱ λίθοι οὗτοι ἡμῖν; καὶ σὺ δηλώσεις τῷ υἱῷ σου λέγων ὅτι Ἐξέλιπεν ὁ Ἰορδάνης ποταμὸς ἀπὸ προσώπου κιβωτοῦ διαθήκης Κυρίου πάσης τῆς γῆς, ὡς διέβαινεν αὐτόν.	Aᵃ?	agrees		τι εισιν ...διεβαινεν αυτον	sup ras	ok
+josh	4:6-7	458	3	1	{Τί εἰσιν ... διέβαινεν αὐτόν}	4:6	19-4:7#23	Τί εἰσιν οἱ λίθοι οὗτοι ἡμῖν; καὶ σὺ δηλώσεις τῷ υἱῷ σου λέγων ὅτι Ἐξέλιπεν ὁ Ἰορδάνης ποταμὸς ἀπὸ προσώπου κιβωτοῦ διαθήκης Κυρίου πάσης τῆς γῆς, ὡς διέβαινεν αὐτόν.	Aᵃ?	agrees		τι εισιν ... διεβαινεν αυτον	sup ras	ok
 josh	4:7	458	4	1	{Ἐξέλιπεν}	4:7	9	Ἐξέλιπεν	A	substitution		εξελειπεν		ok
 josh	4:7	458	4	2	{οἱ λίθοι οὗτοι ὑμῖν}	4:7	26-29	οἱ λίθοι οὗτοι ὑμῖν	A	transposition		υμιν οι λιθοι ουτοι		ok
 josh	4:8	458	5	1	εαυτοις	4:8	36	ἑαυτοῖς	A	substitution		αυτοις		ok
@@ -323,7 +327,7 @@ josh	4:9	458	6	2	{Ἰορδάνῃ}	4:9	11	Ἰορδάνῃ	A	substitution		Ιο
 josh	4:10	458	7	1	{ἱστήκεισαν}	4:10	1	ἱστήκεισαν	Bᵃᵇ	substitution		ειστηκεισαν		ok
 josh	4:10	458	7	1	{ἱστήκεισαν}	4:10	1	ἱστήκεισαν	A	substitution		ειστηκεισαν		ok
 josh	4:10	458	7	2	ου	4:10	15	οὗ	A	omission	om	ου		ok
-josh	4:10	458	7	3	{συνετέλεσεν}	4:10	16	συνετέλεσεν	F	substitution		...νετελεσεν		ok
+josh	4:10	458	7	3	{συνετέλεσεν}	4:10	16	συνετέλεσεν	F	substitution		... νετελεσεν		ok
 josh	4:10	458	7	4	α	4:10	19	ἃ	A	substitution		οσα		ok
 josh	4:10	458	7	5	Κυριος	4:10	21	Κύριος	A	addition	+	τω Ιησοι		ok
 josh	4:10	458	7	5	Κυριος	4:10	21	Κύριος	F	addition	+	τω Ιησοι		ok
@@ -368,7 +372,8 @@ josh	4:22	459	5	2	οτι	4:22	5	ὅτι	F	addition	pr	λεγοντες		ok
 josh	4:22	459	5	3	Ισραηλ	4:22	9	Ἰσραὴλ	A*	omission	om	Ισραηλ		ok
 josh	4:22	459	5	3	Ισραηλ	4:22	9	Ἰσραὴλ	Aᵃ?ᵐᵍ	agrees		Ι̅η̅λ̅	hab	ok
 josh	4:22	459	5	4	τουτον	4:22	12	τοῦτον,	A	omission	om	τουτον		ok
-josh	4:23	459	6	1	{Κυρίου τοῦ}	4:23	2-3	Κυρίου τοῦ	B¹?ᵃ?	agrees		κ̅υ̅ του	sup ras	ok
+josh	4:23	459	6	1	{Κυρίου τοῦ}	4:23	2-3	Κυρίου τοῦ	B¹?	agrees		κ̅υ̅ του	sup ras	ok
+josh	4:23	459	6	1	{Κυρίου τοῦ}	4:23	2-3	Κυρίου τοῦ	Bᵃ?	agrees		κ̅υ̅ του	sup ras	ok
 josh	4:23	459	6	2	ημων 1°	4:23	5	ἡμῶν	F	omission	om	ημων	1°	ok
 josh	4:23	459	6	3	των εμπρ.	4:23	11-12	τῶν ἔμπροσθεν	A	substitution		του εμπρ.		ok
 josh	4:23	459	6	3	των εμπρ.	4:23	11-12	τῶν ἔμπροσθεν	F	substitution		του εμπρ.		ok
@@ -435,9 +440,10 @@ josh	5:13	460	9	1	οφθαλμοις	5:13	11	ὀφθαλμοῖς	F	addition	+	�
 josh	5:13	460	9	2	{ἴδεν}	5:13	12	ἴδεν	F	substitution		ειδεν		ok
 josh	5:13	460	9	3	εστηκοτα	5:13	14	ἑστηκότα	F*ᵛⁱᵈ	omission	om	εστηκοτα	(hab F¹ᵛⁱᵈᵐᵍᵍ)	ok
 josh	5:13	460	9	4	ρομφαια	5:13	19	ῥομφαία	F	addition	+	αυτου		ok
-josh	5:14	460	10	1	νυνι Bᵇ (νυνει B*)				A	substitution		νυν		unmatched
-josh	5:14	460	10	1	νυνι Bᵇ (νυνει B*)				F	substitution		νυν		unmatched
-josh	5:14	460	10	1	νυνι Bᵇ (νυνει B*)				B*	substitution		νυνει		unmatched
+josh	5:14	460	10	1	νυνι (νυνει B*)	5:14	9	νυνὶ	Bᵇ	agrees				ok
+josh	5:14	460	10	1	νυνι (νυνει B*)	5:14	9	νυνὶ	A	substitution		νυν		ok
+josh	5:14	460	10	1	νυνι (νυνει B*)	5:14	9	νυνὶ	F	substitution		νυν		ok
+josh	5:14	460	10	1	νυνι (νυνει B*)	5:14	9	νυνὶ	B*	substitution		νυνει		ok
 josh	5:14	460	10	2	προσωπον	5:14	15	πρόσωπον	F	addition	+	αυτου		ok
 josh	5:14	460	10	3	και ειπεν αυτω	5:14	19-21	καὶ εἶπεν αὐτῷ	F	addition	pr	και προσεκυνησεν		ok
 josh	5:15	460	11	1	λεγει	5:15	2	λέγει	A	substitution		ειπεν		ok
@@ -468,7 +474,7 @@ josh	6:4	461	4	2	ανακραγετω	6:4	8	ἀνακραγέτω	F	substitution
 josh	6:4	461	4	3	αμα	6:4	12	ἅμα·	A	omission	om	αμα		ok
 josh	6:4	461	4	3	αμα	6:4	12	ἅμα·	F	omission	om	αμα		ok
 josh	6:5	461	5	1	{ἀνακραγόντων}	6:5	2	ἀνακραγόντων	A	substitution		ανακραγεντων		ok
-josh	6:5	461	5	1	{ἀνακραγόντων}	6:5	2	ἀνακραγόντων	F	substitution		ανακραγε...	(lacera quae seq)	ok
+josh	6:5	461	5	1	{ἀνακραγόντων}	6:5	2	ἀνακραγόντων	F	substitution		ανακραγε ...	(lacera quae seq)	ok
 josh	6:5	461	5	2	πολεως	6:5	9	πόλεως,	Fᵛⁱᵈ	addition	+	υπο[κα]τω αυτων		ok
 josh	6:5	461	5	3	{κατὰ πρόσωπον εἰς τὴν πόλιν}	6:5	17-21	κατὰ πρόσωπον εἰς τὴν πόλιν.	A	transposition		εις την πολιν κατα προσ.		ok
 josh	6:6	461	6	1	ο του	6:6	4-5	ὁ τοῦ	A	substitution		υιος		ok
@@ -479,7 +485,7 @@ josh	6:7	461	7	2	{ἐναντίον}	6:7	18	ἐναντίον	A	substitution		ε
 josh	6:7	461	7	2	{ἐναντίον}	6:7	18	ἐναντίον	F	substitution		εναντι		ok
 josh	6:8	461	8	1	και επτα	6:8	1-2	καὶ ἑπτὰ	F	addition	pr	και εγενετο ως ειπεν Ιησους προς τον λαον		ok
 josh	6:8	461	8	2	εχοντες	6:8	4	ἔχοντες	B?	agrees		ε	2° sup ras	ok
-josh	6:8	461	8	2	εχοντες	6:8	4	ἔχοντες	F	substitution		εχον|...	(lacera quae seq)	ok
+josh	6:8	461	8	2	εχοντες	6:8	4	ἔχοντες	F	substitution		εχον| ...	(lacera quae seq)	ok
 josh	6:8	461	8	3	{παρελθέτωσαν}	6:8	8	παρελθέτωσαν	A	substitution		παρελθατωσαν	(παρελ|.ατωσαν)	ok
 josh	6:8	461	8	3	{παρελθέτωσαν}	6:8	8	παρελθέτωσαν	F	substitution		παρελθατωσαν	(παρελ|.ατωσαν)	ok
 josh	6:8	461	8	4	{ἐναντίον}	6:8	10	ἐναντίον	F	substitution		εναντι		ok
@@ -513,7 +519,8 @@ josh	6:13	462	2	4	Κυριου 1°	6:13	13	Κυρίου.	A	addition	pr	του		o
 josh	6:13	462	2	4	Κυριου 1°	6:13	13	Κυρίου.	F	addition	pr	κιβωτου		ok
 josh	6:13	462	2	5	{ὄπισθε}	6:13	24	ὄπισθε	F	substitution		οπισθεν		ok
 josh	6:13-14	462	3	1	μετα ταυτα ... εις την παρεμβ.	6:13	15-6:14#6	μετὰ ταῦτα εἰσεπορεύοντο οἱ μάχιμοι, καὶ ὁ λοιπὸς ὄχλος ὄπισθε τῆς κιβωτοῦ τῆς διαθήκης Κυρίου· καὶ οἱ ἱερεῖς ἐσάλπισαν ταῖς σάλπιγξι καὶ ὁ λοιπὸς ὄχλος ἅπας περιεκύκλωσε τὴν πόλιν ἐγγύθεν, καὶ ἀπῆλθεν πάλιν εἰς τὴν παρεμβολήν.	A	substitution		οι ιερεις εσαλπισαν ταις σαλπιγξιν και ο λοιπος οχλος απας· και απηλθον παλιν εις την παρεμβολην· και μετα ταυτα εισεπορευοντο οι μαχιμοι και ο λοιπος οχλος οπισθεν της κιβωτου της διαθηκης κ̅υ̅		ok
-josh	6:13	462	4	1	οπισθε της κιβ. της	6:13	24-27	ὄπισθε τῆς κιβωτοῦ τῆς	B¹?ᵃᵇ	substitution		πισθεν της κιβ. τ	sup ras	ok
+josh	6:13	462	4	1	οπισθε της κιβ. της	6:13	24-27	ὄπισθε τῆς κιβωτοῦ τῆς	B¹?	substitution		πισθεν της κιβ. τ	sup ras	ok
+josh	6:13	462	4	1	οπισθε της κιβ. της	6:13	24-27	ὄπισθε τῆς κιβωτοῦ τῆς	Bᵃᵇ	substitution		πισθεν της κιβ. τ	sup ras	ok
 josh	6:13	462	4	1	οπισθε της κιβ. της	6:13	24-27	ὄπισθε τῆς κιβωτοῦ τῆς	F*	omission	om	της κιβωτου		ok
 josh	6:13	462	4	1	οπισθε της κιβ. της	6:13	24-27	ὄπισθε τῆς κιβωτοῦ τῆς	F¹ᵐᵍ	substitution		κιβωτου	hab	ok
 josh	6:13	462	4	2	{σάλπιγξι}	6:13	35	σάλπιγξι	A	substitution		σαλπιγξιν		ok
