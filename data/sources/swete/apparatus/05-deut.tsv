@@ -6,9 +6,10 @@ deut	inscr	371	1	1					F¹?	substitution		δευτερονομιον		title
 deut	1:1	371	2	1	ουτοι	1:1	1	ΟΥΤΟΙ	A	addition	pr	και		ok
 deut	1:2	371	3	1	εν	1:2	3	ἐν	A	substitution		εκ		ok
 deut	1:2	371	3	1	εν	1:2	3	ἐν	F	substitution		εκ		ok
-deut	1:2	371	3	2	οδος	1:2	5	ὁδὸς	F¹ᵛⁱᵈ	substitution		οδον		ok
+deut	1:2	371	3	2	οδος	1:2	5	ὁδὸς	F¹ ᵛⁱᵈ	substitution		οδον		ok
 deut	1:3	371	4	1	{τεσσερακοστῷ}	1:3	5	τεσσερακοστῷ	Bᵇ	substitution		τεσσαρακοστω		ok
-deut	1:3	371	4	2	{Κύριος αὐτῷ}	1:3	24-25	Κύριος αὐτῷ	Bᵃ	transposition		αυτω κ̅ς̅		ok
+deut	1:3	371	4	2	υιους	1:3	18	υἱοὺς	F	addition	pr	τους		ok
+deut	1:3	371	4	3	{Κύριος αὐτῷ}	1:3	24-25	Κύριος αὐτῷ	Bᵃ	transposition		αυτω κ̅ς̅		ok
 deut	1:4	371	5	1	παταξαι	1:4	3	πατάξαι	F	addition	+	αυτον		ok
 deut	1:4	371	5	2	Σηων	1:4	4	Σηὼν	A	addition	pr	τον		ok
 deut	1:4	371	5	2	Σηων	1:4	4	Σηὼν	F	addition	pr	τον		ok
@@ -17,7 +18,7 @@ deut	1:4	371	5	3	Αμορραιων (Αμαρρ. F)	1:4	6	Ἀμορραίων	F	
 deut	1:4	371	5	3	Αμορραιων (Αμαρρ. F)	1:4	6	Ἀμορραίων	F	substitution		Αμαρρ.		ok
 deut	1:4	371	5	4	Ωγ	1:4	12	Ὢγ	A	addition	pr	τον		ok
 deut	1:7	371	6	1	ορος 1°	1:7	8	ὄρος	F	addition	pr	το		ok
-deut	1:7	371	6	2	Χαναναιων	1:7	26	Χαναναίων	B?ᵛⁱᵈ	agrees		ναι	sup ras	ok
+deut	1:7	371	6	2	Χαναναιων	1:7	26	Χαναναίων	B? ᵛⁱᵈ	agrees		ναι	sup ras	ok
 deut	1:7	371	6	3	Ευφρατου	1:7	34	Εὐφράτου.	Bᵃᵇ	addition	pr	ποταμου		ok
 deut	1:7	371	6	3	Ευφρατου	1:7	34	Εὐφράτου.	F	addition	pr	ποταμου		ok
 deut	1:8	371	7	1	{παραδέδωκεν}	1:8	2	παραδέδωκεν	A	substitution		παραδεδωκα		ok
@@ -33,13 +34,13 @@ deut	1:8	371	7	4	Ιακωβ	1:8	21	Ἰακώβ,	F	addition	pr	τω		ok
 deut	1:10	371	8	1	υμων	1:10	4	ὑμῶν	A	substitution		ημων		ok
 deut	1:10	371	8	2	{ἐστε}	1:10	9	ἐστε	A	substitution		εσται		ok
 deut	1:10	371	8	3	ωσει	1:10	11	ὡσεὶ	F*	substitution		ως		ok
-deut	1:10	371	8	3	ωσει	1:10	11	ὡσεὶ	F¹	substitution		ει	superscr	ok
+deut	1:10	371	8	3	ωσει	1:10	11	ὡσεὶ	F¹	agrees		ει	superscr	ok
 deut	1:11	372	1	1	ως εστε	1:11	9-10	ὡς ἐστὲ	A	substitution		ως εσται		ok
 deut	1:11	372	1	1	ως εστε	1:11	9-10	ὡς ἐστὲ	F	substitution		ωστε		ok
-deut	1:11	372	1	1	ως εστε	1:11	9-10	ὡς ἐστὲ	F¹	substitution		εσ	superscr	ok
+deut	1:11	372	1	1	ως εστε	1:11	9-10	ὡς ἐστὲ	F¹	agrees		εσ	superscr	ok
 deut	1:12	372	2	1	{μόνος φέρειν}	1:12	3-4	μόνος φέρειν	A	transposition		φερειν μονος		ok
 deut	1:13	372	3	1	εαυτοις	1:13	2	ἑαυτοῖς	F*	substitution		αυτοις		ok
-deut	1:13	372	3	1	εαυτοις	1:13	2	ἑαυτοῖς	F¹	substitution		ε	superscr	ok
+deut	1:13	372	3	1	εαυτοις	1:13	2	ἑαυτοῖς	F¹	agrees		ε	superscr	ok
 deut	1:13	372	3	2	καταστησω	1:13	14	καταστήσω	A	addition	+	αυτους		ok
 deut	1:13	372	3	2	καταστησω	1:13	14	καταστήσω	F	addition	+	αυτους		ok
 deut	1:13	372	3	3	εφ υμων ηγουμενους	1:13	15-17	ἐφ᾽ ὑμῶν ἡγουμένους	Aᵃ	substitution		εφ υμας ηγο	sup ras	ok
@@ -63,7 +64,8 @@ deut	1:17	372	7	3	υμων 2°	1:17	40	ὑμῶν.	F	substitution		αυτο		ok
 deut	1:18	372	8	1	παντας τους	1:18	8-9	πάντας τοὺς	A	transposition		τους παντας		ok
 deut	1:18	372	8	1	παντας τους	1:18	8-9	πάντας τοὺς	F	transposition		τους παντας		ok
 deut	1:19	372	9	1	Χωρηβ	1:19	4	Χωρὴβ	A	substitution		Σοχωθ		ok
-deut	1:19	372	9	2	{ὁ θεὸς}	1:19	24-25	ὁ θεὸς	F¹ ᵛⁱᵈ ⁽ᵐᵍ⁾	agrees		ο θεος	(om F*)	ok
+deut	1:19	372	9	2	{ὁ θεὸς}	1:19	24-25	ὁ θεὸς	F¹ ᵛⁱᵈ ⁽ᵐᵍ⁾	agrees		ο θεος		ok
+deut	1:19	372	9	2	{ὁ θεὸς}	1:19	24-25	ὁ θεὸς	F*	omission	om			ok
 deut	1:20	372	10	1	του ορους	1:20	7-8	τοῦ ὄρους	A	omission	om	του		ok
 deut	1:20	372	10	1	του ορους	1:20	7-8	τοῦ ὄρους	F	omission	om	του		ok
 deut	1:20	372	10	2	υμιν	1:20	18	ὑμῖν·	A	substitution		ημιν		ok
@@ -79,9 +81,10 @@ deut	1:21	372	11	5	{δειλιάσητε}	1:21	28	δειλιάσητε.	Bᵃᵇ	
 deut	1:21	372	11	5	{δειλιάσητε}	1:21	28	δειλιάσητε.	B*	substitution		διλ.		ok
 deut	1:21	372	11	5	{δειλιάσητε}	1:21	28	δειλιάσητε.	F	substitution		δηλ.		ok
 deut	1:21	372	11	5	{δειλιάσητε}	1:21	28	δειλιάσητε.	A	substitution		διλιασηται		ok
-deut	1:22	372	12	1	μοι	1:22	3	μοι	F*	omission	om	μοι	(superscr F¹)	ok
+deut	1:22	372	12	1	μοι	1:22	3	μοι	F*	omission	om	μοι		ok
+deut	1:22	372	12	1	μοι	1:22	3	μοι	F¹	agrees			superscr	ok
 deut	1:22	372	12	2	{Ἀποστείλωμεν}	1:22	7	Ἀποστείλωμεν	F*	substitution		αποστειλατε		ok
-deut	1:22	372	12	2	{Ἀποστείλωμεν}	1:22	7	Ἀποστείλωμεν	F¹ᵐᵍ	agrees		αποστειλωμεν		ok
+deut	1:22	372	12	2	{Ἀποστείλωμεν}	1:22	7	Ἀποστείλωμεν	F¹ ᵐᵍ	agrees		αποστειλωμεν		ok
 deut	1:22	372	12	3	απαγγειλατωσαν	1:22	17	ἀπαγγειλάτωσαν	Bᵃᵇ	substitution		αναγγειλ.		ok
 deut	1:22	372	12	3	απαγγειλατωσαν	1:22	17	ἀπαγγειλάτωσαν	A	substitution		αναγγειλ.		ok
 deut	1:22	372	12	3	απαγγειλατωσαν	1:22	17	ἀπαγγειλάτωσαν	F	substitution		αναγγειλ.		ok
@@ -103,7 +106,8 @@ deut	1:26	373	3	3	ημων	1:26	12	ἡμῶν·	F	substitution		υμων		ok
 deut	1:27	373	4	1	{διεγογγύζετε}	1:27	2	διεγογγύζετε	A	substitution		διεγογγυσατε		ok
 deut	1:27	373	4	1	{διεγογγύζετε}	1:27	2	διεγογγύζετε	F	substitution		διεγογγυσατε		ok
 deut	1:27	373	4	2	εις χειρας Αμ. εξολεθρ. ημας	1:27	21-25	εἰς χεῖρας Ἀμορραίων, ἐξολεθρεῦσαι ἡμᾶς·	A	substitution		εις τας χ. των Αμ. εξολεθρ. ημας		ok
-deut	1:27	373	4	2	εις χειρας Αμ. εξολεθρ. ημας	1:27	21-25	εἰς χεῖρας Ἀμορραίων, ἐξολεθρεῦσαι ἡμᾶς·	F¹ᵐᵍⁱⁿᶠ	substitution		εις τας χ. των Αμ. αποκτειναι ημας	(om F*)	ok
+deut	1:27	373	4	2	εις χειρας Αμ. εξολεθρ. ημας	1:27	21-25	εἰς χεῖρας Ἀμορραίων, ἐξολεθρεῦσαι ἡμᾶς·	F¹ᵐᵍ ⁱⁿᶠ	substitution		εις τας χ. των Αμ. αποκτειναι ημας		ok
+deut	1:27	373	4	2	εις χειρας Αμ. εξολεθρ. ημας	1:27	21-25	εἰς χεῖρας Ἀμορραίων, ἐξολεθρεῦσαι ἡμᾶς·	F*	omission	om			ok
 deut	1:28	373	5	1	οι αδελφοι	1:28	4-5	οἱ ἀδελφοὶ	A	substitution		οι δε αδ.		ok
 deut	1:28	373	5	1	οι αδελφοι	1:28	4-5	οἱ ἀδελφοὶ	F	substitution		οι δε αδ.		ok
 deut	1:28	373	5	2	{ὑμῶν τὴν καρδίαν}	1:28	8-10	ὑμῶν τὴν καρδίαν	A	transposition		την καρδιαν υμων		ok
@@ -151,7 +155,7 @@ deut	1:38	374	1	3	Ισραηλ	1:38	17	Ἰσραήλ.	A	addition	+	και τα �
 deut	1:38	374	1	3	Ισραηλ	1:38	17	Ἰσραήλ.	F	addition	+	και τα παιδια υμων α ειπατε εν διαρπαγη εσεσθαι		ok
 deut	1:38	374	1	3	Ισραηλ	1:38	17	Ἰσραήλ.	A	substitution		εσεσθε		ok
 deut	1:39	374	2	1	{ἢ}	1:39	10	ἢ	Bᵃᵇ	agrees		η	sup ras 2 litt	ok
-deut	1:39	374	2	2	τουτοις	1:39	16	τούτοις	B?ᵛⁱᵈ	substitution		το, οις	sup ras	ok
+deut	1:39	374	2	2	τουτοις	1:39	16	τούτοις	B? ᵛⁱᵈ	agrees		το, οις	sup ras	ok
 deut	1:41	374	3	1	μοι και ειπατε	1:41	3-5	μοι καὶ εἴπατε	A	transposition		και ειπατε μοι		ok
 deut	1:41	374	3	1	μοι και ειπατε	1:41	3-5	μοι καὶ εἴπατε	F	transposition		και ειπατε μοι		ok
 deut	1:41	374	3	2	{ἔναντι}	1:41	7	ἔναντι	A	substitution		εναντιον		ok
@@ -161,15 +165,21 @@ deut	1:41	374	3	4	{ἀνεβαίνετε}	1:41	34	ἀνεβαίνετε	A	substi
 deut	1:42	374	4	1	ειπον	1:42	6	Εἰπὸν	F	agrees		ειπ..		ok
 deut	1:42	374	4	2	{ἀναβήσεσθε}	1:42	9	ἀναβήσεσθε	A	substitution		αναβησεσθαι		ok
 deut	1:42	374	4	3	{πολεμήσετε}	1:42	12	πολεμήσετε,	F	substitution		πολεμησητε		ok
-deut	1:43	374	5	1	{καὶ 3°}	1:43	8	καὶ	Bᵃᵇᵛⁱᵈ	agrees		και	3° sup ras	ok
+deut	1:43	374	5	1	{καὶ 3°}	1:43	8	καὶ	Bᵃᵇ ᵛⁱᵈ	agrees		και	3° sup ras	ok
 deut	1:44	374	6	1	{κατεδίωξαν}	1:44	15	κατεδίωξαν	A	substitution		κατεδιωξεν		ok
-deut	1:44	374	6	2	και 3°	1:44	22	καὶ	B*	omission	om	και	3° (hab BᵃᵇAF)	ok
+deut	1:44	374	6	2	και 3°	1:44	22	καὶ	B*	omission	om	και	3°	ok
+deut	1:44	374	6	2	και 3°	1:44	22	καὶ	Bᵃᵇ	agrees			hab	ok
+deut	1:44	374	6	2	και 3°	1:44	22	καὶ	A	agrees			hab	ok
+deut	1:44	374	6	2	και 3°	1:44	22	καὶ	F	agrees			hab	ok
 deut	1:45	374	7	1	του θεου ημων	1:45	6-8	τοῦ θεοῦ ἡμῶν,	A	omission	om	του θεου ημων		ok
 deut	1:45	374	7	1	του θεου ημων	1:45	6-8	τοῦ θεοῦ ἡμῶν,	F	omission	om	του θεου ημων		ok
 deut	1:46	374	8	1	εκει	1:46	11	ἐκεῖ.	Bᵃᵇ	omission	om	εκει		ok
 deut	1:46	374	8	1	εκει	1:46	11	ἐκεῖ.	A	omission	om	εκει		ok
 deut	1:46	374	8	1	εκει	1:46	11	ἐκεῖ.	F	omission	om	εκει		ok
-deut	2:1	374	9	1	ερημον	2:1	6	ἔρημον,	B*	omission	om	ερημον	(hab BᵃᵇAF)	ok
+deut	2:1	374	9	1	ερημον	2:1	6	ἔρημον,	B*	omission	om	ερημον		ok
+deut	2:1	374	9	1	ερημον	2:1	6	ἔρημον,	Bᵃᵇ	agrees			hab	ok
+deut	2:1	374	9	1	ερημον	2:1	6	ἔρημον,	A	agrees			hab	ok
+deut	2:1	374	9	1	ερημον	2:1	6	ἔρημον,	F	agrees			hab	ok
 deut	2:1	374	9	2	το Σηειρ	2:1	20-21	τὸ Σηεὶρ	A	omission	om	το		ok
 deut	2:1	374	9	2	το Σηειρ	2:1	20-21	τὸ Σηεὶρ	F	omission	om	το		ok
 deut	2:3	374	10	1	επι	2:3	9	ἐπὶ	A	substitution		προς		ok
@@ -177,14 +187,12 @@ deut	2:4	374	11	1	υμας 2°	2:4	25	ὑμᾶς	A	omission	om	υμας	2°	ok
 deut	2:4	374	11	1	υμας 2°	2:4	25	ὑμᾶς	F	omission	om	υμας	2°	ok
 deut	2:5	374	12	1	δω	2:5	9	δῶ	A	substitution		δωσω		ok
 deut	2:5	374	12	2	{ὅτι}	2:5	18	ὅτι	Bᵃ	agrees		οτι	sup ras	ok
-deut	2:5	374	12	3	{υἱοῖς Ἠσαὺ δέδωκα}	2:5	21-23	υἱοῖς Ἠσαὺ δέδωκα	Bᵃᵛⁱᵈ	substitution		δεδωκα τοις υιοις Ησαυ		ok
-deut	2:5	374	12	3	{υἱοῖς Ἠσαὺ δέδωκα}	2:5	21-23	υἱοῖς Ἠσαὺ δέδωκα	A	substitution		δεδωκα τοις υιοις Ησαυ		ok
-deut	2:5	374	12	3	{υἱοῖς Ἠσαὺ δέδωκα}	2:5	21-23	υἱοῖς Ἠσαὺ δέδωκα	F	substitution		δεδωκα τοις υιοις Ησαυ		ok
+deut	2:5	374	12	3	{υἱοῖς Ἠσαὺ δέδωκα}	2:5	21-23	υἱοῖς Ἠσαὺ δέδωκα	Bᵃ	substitution		δεδωκα τοις υιοις Ησαυ	ᵛⁱᵈAF	ok
 deut	2:6	374	13	1	{βρώματα ἀργυρίου}	2:6	1-2	βρώματα ἀργυρίου	A	transposition		αργυριου βρωματα		ok
 deut	2:6	374	13	1	{βρώματα ἀργυρίου}	2:6	1-2	βρώματα ἀργυρίου	F	transposition		αργυριου βρωματα		ok
 deut	2:6	375	1	1	παρ αυτων 1°	2:6	4-5	παρ᾽ αὐτῶν	A	substitution		απ αυτων		ok
 deut	2:7	375	2	1	ημων	2:7	6	ἡμῶν	A	substitution		υμων		ok
-deut	2:7	375	2	2	διαγνωθι	2:7	15	διάγνωθι	Bᵃ?	substitution		α θ	sup ras ut vid post vero ras 1 certe lit	ok
+deut	2:7	375	2	2	διαγνωθι	2:7	15	διάγνωθι	Bᵃ?	agrees		α	sup ras ut vid post θ vero ras 1 certe lit	ok
 deut	2:7	375	2	3	εκεινην	2:7	25	ἐκείνην·	A	substitution		ταυτην		ok
 deut	2:7	375	2	3	εκεινην	2:7	25	ἐκείνην·	F*	substitution		ταυτην		ok
 deut	2:7	375	2	3	εκεινην	2:7	25	ἐκείνην·	F¹ᵐᵍ	agrees		εκ.		ok
@@ -203,7 +211,7 @@ deut	2:9	375	4	1	{Μωαβείταις}	2:9	9	Μωαβείταις,	A	substituti
 deut	2:9	375	4	2	{ἀπὸ τῆς γῆς αὐτῶν ὑμῖν}	2:9	20-24	ἀπὸ τῆς γῆς αὐτῶν ὑμῖν	A	transposition		υμιν απο της γ. αυτων		ok
 deut	2:9	375	4	2	{ἀπὸ τῆς γῆς αὐτῶν ὑμῖν}	2:9	20-24	ἀπὸ τῆς γῆς αὐτῶν ὑμῖν	F	transposition		υμιν απο της γ. αυτων		ok
 deut	2:9	375	4	3	Σηειρ	2:9	33	Σηεὶρ	B	agrees				ok
-deut	2:9	375	4	3	Σηειρ	2:9	33	Σηεὶρ	A*ᵛⁱᵈ	agrees				ok
+deut	2:9	375	4	3	Σηειρ	2:9	33	Σηεὶρ	A* ᵛⁱᵈ	agrees				ok
 deut	2:9	375	4	3	Σηειρ	2:9	33	Σηεὶρ	Aᵃ?	substitution		Αροηρ	(sup ras)	ok
 deut	2:9	375	4	3	Σηειρ	2:9	33	Σηεὶρ	F	substitution		Αροηρ	(sup ras)	ok
 deut	2:10	375	5	1	{Ὀμμεὶν}	2:10	2	Ὀμμεὶν	A	substitution		Οομμειν		ok
@@ -229,15 +237,15 @@ deut	2:12	375	7	6	δεδωκεν	2:12	33	δέδωκεν	A	substitution		εδωκ
 deut	2:12	375	7	6	δεδωκεν	2:12	33	δέδωκεν	F	substitution		εδωκεν		ok
 deut	2:13	375	8	1	και απαρατε	2:13	4-5	καὶ ἀπάρατε	A	omission	om	και απαρατε		ok
 deut	2:13	375	8	2	Ζαρετ 1°	2:13	11	Ζάρετ.	F	substitution		Ζαρε.’		ok
-deut	2:13	375	8	3	και παρηλθομεν την φαρ. Ζαρετ	2:13	12-16	καὶ παρήλθομεν τὴν φάραγγα Ζάρετ,	A*ᵛⁱᵈ	omission	om	και παρηλθομεν την φαρ. Ζαρετ		ok
+deut	2:13	375	8	3	και παρηλθομεν την φαρ. Ζαρετ	2:13	12-16	καὶ παρήλθομεν τὴν φάραγγα Ζάρετ,	A* ᵛⁱᵈ	omission	om	και παρηλθομεν την φαρ. Ζαρετ		ok
 deut	2:13	375	8	3	και παρηλθομεν την φαρ. Ζαρετ	2:13	12-16	καὶ παρήλθομεν τὴν φάραγγα Ζάρετ,	F	omission	om	και παρηλθομεν την φαρ. Ζαρετ		ok
-deut	2:13	375	8	3	και παρηλθομεν την φαρ. Ζαρετ	2:13	12-16	καὶ παρήλθομεν τὴν φάραγγα Ζάρετ,	Aᵃ?	substitution		φαραγγα| Ζαρετ ... Ζαρε	hab in mg et sup ras [sic]	ok
+deut	2:13	375	8	3	και παρηλθομεν την φαρ. Ζαρετ	2:13	12-16	καὶ παρήλθομεν τὴν φάραγγα Ζάρετ,	Aᵃ?	agrees		φαραγγα| Ζαρετ ... Ζαρε	hab in mg et sup ras [sic]	ok
 deut	2:14	375	9	1	{Ζάρετ}	2:14	14	Ζάρετ	F	substitution		Ζαρεθ		ok
 deut	2:14	375	9	2	γενεα	2:14	23	γενεὰ	A	addition	pr	η		ok
 deut	2:14	375	9	3	πολεμιστων	2:14	25	πολεμιστῶν	F	addition	pr	των		ok
-deut	2:14	375	9	4	αποθνησκοντες	2:14	26	ἀποθνήσκοντες	A*ᵛⁱᵈ	omission	om	αποθνησκοντες		ok
+deut	2:14	375	9	4	αποθνησκοντες	2:14	26	ἀποθνήσκοντες	A* ᵛⁱᵈ	omission	om	αποθνησκοντες		ok
 deut	2:14	375	9	4	αποθνησκοντες	2:14	26	ἀποθνήσκοντες	F	omission	om	αποθνησκοντες		ok
-deut	2:14	375	9	4	αποθνησκοντες	2:14	26	ἀποθνήσκοντες	Aᵃ?	substitution		αποθν. εκ της παρεμβ.	hab sup ras et in mg	ok
+deut	2:14	375	9	4	αποθνησκοντες	2:14	26	ἀποθνήσκοντες	Aᵃ?	agrees		αποθν. εκ της παρεμβ.	hab sup ras et in mg	ok
 deut	2:14	375	9	5	αυτοις ο θεος	2:14	32-34	αὐτοῖς ὁ θεός·	Bᵃᵇ	substitution		αυτοις κ̅ς̅ ο θ.		ok
 deut	2:14	375	9	5	αυτοις ο θεος	2:14	32-34	αὐτοῖς ὁ θεός·	A	substitution		κ̅ς̅ αυτοις		ok
 deut	2:14	375	9	5	αυτοις ο θεος	2:14	32-34	αὐτοῖς ὁ θεός·	F	substitution		κ̅ς̅ αυτοις		ok
@@ -260,13 +268,15 @@ deut	2:18	376	3	2	την (τη sup ras Bᵃ) Σηειρ	2:18	7-8	τὴν Σηε�
 deut	2:18	376	3	2	την (τη sup ras Bᵃ) Σηειρ	2:18	7-8	τὴν Σηείρ,	F	substitution		την Αροηρ		ok
 deut	2:18	376	3	2	την (τη sup ras Bᵃ) Σηειρ	2:18	7	τὴν	Bᵃ	agrees		τη	sup ras	ok
 deut	2:19	376	4	1	υιων 1°	2:19	4	υἱῶν	F*	substitution		υμων		ok
-deut	2:19	376	4	2	και 2°	2:19	9	καὶ	Bᵃ	omission	om	και	2° (hab B*ᵇ)	ok
+deut	2:19	376	4	2	και 2°	2:19	9	καὶ	Bᵃ	omission	om	και	2°	ok
+deut	2:19	376	4	2	και 2°	2:19	9	καὶ	B*	agrees			hab	ok
+deut	2:19	376	4	2	και 2°	2:19	9	καὶ	Bᵇ	agrees			hab	ok
 deut	2:19	376	4	3	μη 2°	2:19	10	μὴ	Bᵃᵇ	substitution		μηδε		ok
 deut	2:20	376	5	1	Ραφαειν 1°	2:20	2	Ῥαφαεὶν	A	substitution		Ραφαειμ		ok
 deut	2:20	376	5	1	Ραφαειν 1°	2:20	2	Ῥαφαεὶν	F	substitution		Ραφαραειν		ok
 deut	2:20	376	5	2	κατωκουν οι Ραφαειν	2:20	8-10	κατῴκουν οἱ Ῥαφαεὶν	B?	transposition		οι Ραφαειν κατωκουν		ok
 deut	2:20	376	5	2	κατωκουν οι Ραφαειν	2:20	8-10	κατῴκουν οἱ Ῥαφαεὶν	F	transposition		οι Ραφαειν κατωκουν		ok
-deut	2:20	376	5	2	κατωκουν οι Ραφαειν	2:20	8-10	κατῴκουν οἱ Ῥαφαεὶν	B	substitution		αε	sup ras	ok
+deut	2:20	376	5	2	κατωκουν οι Ραφαειν	2:20	8-10	κατῴκουν οἱ Ῥαφαεὶν	B	agrees		αε	sup ras	ok
 deut	2:20	376	5	2	κατωκουν οι Ραφαειν	2:20	8-10	κατῴκουν οἱ Ῥαφαεὶν	A	substitution		οι Ραφαειμ κατ.		ok
 deut	2:20	376	5	3	και 2°	2:20	13	καὶ	Bᵃᵇ	omission	om	και	2°	ok
 deut	2:20	376	5	4	{Ἀμμανεῖται}	2:20	15	Ἀμμανεῖται	Bᵇ	substitution		Αμμανιται		ok
@@ -286,14 +296,17 @@ deut	2:21	376	6	3	προ	2:21	15	πρὸ	F	substitution		απο		ok
 deut	2:21	376	6	4	εως της ημερας ταυτης	2:21	24-27	ἕως τῆς ἡμέρας ταύτης·	F	omission	om	εως της ημερας ταυτης		ok
 deut	2:22	376	7	1	{ἐποίησαν}	2:22	2	ἐποίησαν	A	substitution		εποιησεν		ok
 deut	2:22	376	7	1	{ἐποίησαν}	2:22	2	ἐποίησαν	F	substitution		εποιησεν		ok
-deut	2:22	376	7	2	κατεκληρονομησαν και	2:22	19-20	κατεκληρονόμησαν καὶ	B*	omission	om	κατεκληρονομησαν και	(hab Bᵃᵇᵐᵍˢᵘᵖ)	ok
+deut	2:22	376	7	2	κατεκληρονομησαν και	2:22	19-20	κατεκληρονόμησαν καὶ	B*	omission	om	κατεκληρονομησαν και		ok
+deut	2:22	376	7	2	κατεκληρονομησαν και	2:22	19-20	κατεκληρονόμησαν καὶ	Bᵃᵇ ᵐᵍ ˢᵘᵖ	agrees			hab	ok
 deut	2:22	376	7	3	κατεκληρον.	2:22	19	κατεκληρονόμησαν	F	addition	+	αυτους		ok
-deut	2:22	376	7	4	εως της ημ. ταυτης	2:22	24-27	ἕως τῆς ἡμέρας ταύτης·	A*	omission	om	εως της ημ. ταυτης	(hab Aᵃ)	ok
+deut	2:22	376	7	4	εως της ημ. ταυτης	2:22	24-27	ἕως τῆς ἡμέρας ταύτης·	A*	omission	om	εως της ημ. ταυτης		ok
+deut	2:22	376	7	4	εως της ημ. ταυτης	2:22	24-27	ἕως τῆς ἡμέρας ταύτης·	Aᵃ	agrees			hab	ok
 deut	2:23	376	8	1	Ασηδωθ	2:23	7	Ἁσηδὼθ	A	substitution		Ασηρωθ		ok
 deut	2:23	376	8	1	Ασηδωθ	2:23	7	Ἁσηδὼθ	F	substitution		Ασηρωθ		ok
 deut	2:23	376	8	2	{Καππαδοκίας}	2:23	16	Καππαδοκίας	F	substitution		Καπαδοκιας		ok
 deut	2:24	376	9	1	ουν	2:24	2	οὖν	A	omission	om	ουν		ok
-deut	2:24	376	9	2	και παρελθατε	2:24	6-7	καὶ παρέλθατε	B*	omission	om	και παρελθατε	(hab sup ras et in mg Bᵃ)	ok
+deut	2:24	376	9	2	και παρελθατε	2:24	6-7	καὶ παρέλθατε	B*	omission	om	και παρελθατε		ok
+deut	2:24	376	9	2	και παρελθατε	2:24	6-7	καὶ παρέλθατε	Bᵃ	agrees			hab sup ras et in mg	ok
 deut	2:24	376	9	3	χειρας	2:24	15	χεῖράς	Bᵃᵇ	addition	pr	τας		ok
 deut	2:24	376	9	3	χειρας	2:24	15	χεῖράς	A	addition	pr	τας		ok
 deut	2:24	376	9	3	χειρας	2:24	15	χεῖράς	F	addition	pr	τας		ok
@@ -322,21 +335,21 @@ deut	2:30	377	2	2	{ἡμῶν}	2:30	16	ἡμῶν	A	substitution		υμων		ok
 deut	2:30	377	2	3	ως	2:30	31	ὡς	Bᵃᵇ	omission	om	ως		ok
 deut	2:31	377	3	1	προ προσωπου σου	2:31	9-11	πρὸ προσώπου σου	A	substitution		σοι		ok
 deut	2:31	377	3	2	{Ἑσεβὼν}	2:31	15	Ἑσεβὼν	Bᵃᵇ	agrees		Εσεβων	sup ras	ok
-deut	2:31	377	3	3	κληρονομησαι	2:31	23	κληρονομῆσαι	Bᵃᵇ⁽ᵛⁱᵈ⁾	substitution		λ, ρονομησαι	sup ras	ok
-deut	2:31-32	377	4	1	{τὴν γῆν αὐτοῦ. καὶ ἐξῆλθεν Σηὼν βασιλεὺς Ἑσεβὼν}	2:31	24-2:32#5	τὴν γῆν αὐτοῦ. καὶ ἐξῆλθεν Σηὼν βασιλεὺς Ἑσεβὼν	Bᵃᵇ	substitution		την γην ... Εσεβων	2° sup ras	ok
+deut	2:31	377	3	3	κληρονομησαι	2:31	23	κληρονομῆσαι	Bᵃᵇ⁽ᵛⁱᵈ⁾	agrees		λ, ρονομησαι	sup ras	ok
+deut	2:31-32	377	4	1	{τὴν γῆν αὐτοῦ. καὶ ἐξῆλθεν Σηὼν βασιλεὺς Ἑσεβὼν}	2:31	24-2:32#5	τὴν γῆν αὐτοῦ. καὶ ἐξῆλθεν Σηὼν βασιλεὺς Ἑσεβὼν	Bᵃᵇ	agrees		την γην ... Εσεβων	2° sup ras	ok
 deut	2:32	377	5	1	{ἡμῖν}	2:32	8	ἡμῖν,	B?	agrees		η	sup ras	ok
 deut	2:32	377	5	2	Ιασσα	2:32	17	Ἰάσσα.	A	addition	pr	εις		ok
 deut	2:32	377	5	2	Ιασσα	2:32	17	Ἰάσσα.	F	addition	pr	εις		ok
-deut	2:33	377	6	1	αυτον Κυριος	2:33	3-4	αὐτὸν Κύριος	B?ᵛⁱᵈ	substitution		τον κ	sup ras	ok
+deut	2:33	377	6	1	αυτον Κυριος	2:33	3-4	αὐτὸν Κύριος	B? ᵛⁱᵈ	agrees		τον κ	sup ras	ok
 deut	2:33	377	6	2	επαταξεν	2:33	12	ἐπάταξεν	Bᵃᵇ	substitution		επαταξαμεν		ok
 deut	2:33	377	6	2	επαταξεν	2:33	12	ἐπάταξεν	F	substitution		επαταξαμεν		ok
 deut	2:33	377	6	3	αυτου 2°	2:33	22	αὐτοῦ·	Bᵃ⁽ᵐᵍ⁾ᵛⁱᵈ	substitution		του		ok
-deut	2:34	377	7	1	πασαν πολιν	2:34	13-14	πᾶσαν πόλιν	B?	substitution		ν ιν	1°, sup ras item inter verba ras aliquid	ok
-deut	2:34	377	7	1	πασαν πολιν	2:34	13-14	πᾶσαν πόλιν	B*ᵛⁱᵈ	substitution		πασας τας πολεις		ok
+deut	2:34	377	7	1	πασαν πολιν	2:34	13-14	πᾶσαν πόλιν	B?	agrees		ν ιν	1°, sup ras item inter verba ras aliquid	ok
+deut	2:34	377	7	1	πασαν πολιν	2:34	13-14	πᾶσαν πόλιν	B* ᵛⁱᵈ	substitution		πασας τας πολεις		ok
 deut	2:34	377	7	2	{κατελίπομεν}	2:34	25	κατελίπομεν	A	substitution		κατελειπομεν		ok
 deut	2:34	377	7	2	{κατελίπομεν}	2:34	25	κατελίπομεν	F	substitution		κατελειπομεν		ok
 deut	2:34	377	7	3	{ζωγρείαν}	2:34	26	ζωγρείαν.	B*	substitution		ζωγρεαν		ok
-deut	2:34	377	7	3	{ζωγρείαν}	2:34	26	ζωγρείαν.	B?	substitution		ι	superscr	ok
+deut	2:34	377	7	3	{ζωγρείαν}	2:34	26	ζωγρείαν.	B?	agrees		ι	superscr	ok
 deut	2:34	377	7	3	{ζωγρείαν}	2:34	26	ζωγρείαν.	A	substitution		ζωγριαν		ok
 deut	2:34	377	7	3	{ζωγρείαν}	2:34	26	ζωγρείαν.	F	substitution		ζωγριαν		ok
 deut	2:35	377	8	1	{ἐπρονομεύσαμεν}	2:35	4	ἐπρονομεύσαμεν	A	substitution		προενομευσαμεν		ok
@@ -358,7 +371,7 @@ deut	2:37	377	10	3	{προσήλθομεν}	2:37	6	προσήλθομεν,	A	sub
 deut	2:37	377	10	4	χειμαρρου	2:37	10	χειμάρρου	B	agrees				ok
 deut	2:37	377	10	4	χειμαρρου	2:37	10	χειμάρρου	F¹	agrees				ok
 deut	2:37	377	10	4	χειμαρρου	2:37	10	χειμάρρου	A	substitution		χειμαρρω		ok
-deut	2:37	377	10	4	χειμαρρου	2:37	10	χειμάρρου	F*ᵛⁱᵈ	substitution		χειμαρρων		ok
+deut	2:37	377	10	4	χειμαρρου	2:37	10	χειμάρρου	F* ᵛⁱᵈ	substitution		χειμαρρων		ok
 deut	2:37	377	10	5	{ὀρεινῇ}	2:37	18	ὀρεινῇ,	A	substitution		ορινη		ok
 deut	2:37	377	10	5	{ὀρεινῇ}	2:37	18	ὀρεινῇ,	F	substitution		ορινη		ok
 deut	2:37	377	10	6	Κυριος ο θ. ημων ημιν	2:37	21-25	Κύριος ὁ θεὸς ἡμῶν ἡμῖν.	B?	transposition		ημιν κ̅ς̅ ο θ̅ς̅ ημων		ok
@@ -395,7 +408,7 @@ deut	3:6	378	4	3	γυναικας	3:6	16	γυναῖκας	F	addition	+	αυτω
 deut	3:6	378	4	4	παιδια	3:6	19	παιδία	F	substitution		τεκνα		ok
 deut	3:8	378	5	1	και εως	3:8	24-25	καὶ ἕως	A	substitution		εως		ok
 deut	3:8	378	5	1	και εως	3:8	24-25	καὶ ἕως	F	substitution		εως ορους		ok
-deut	3:9	378	6	1	επονομαζουσιν	3:9	3	ἐπονομάζουσιν	Bᵃᵇᶜᵛⁱᵈ	substitution		επωνομασαν	(sup ras)	ok
+deut	3:9	378	6	1	επονομαζουσιν	3:9	3	ἐπονομάζουσιν	Bᵃᵇᶜ ᵛⁱᵈ	substitution		επωνομασαν	(sup ras)	ok
 deut	3:9	378	6	2	{Ἁερμὼν}	3:9	5	Ἁερμὼν	B*	substitution		Αρμων		ok
 deut	3:9	378	6	2	{Ἁερμὼν}	3:9	5	Ἁερμὼν	Bᵃ	agrees		Αερμ.		ok
 deut	3:9	378	6	3	επων.	3:9	10	ἐπωνόμασεν	Bᵃᵇ	agrees				ok
@@ -408,11 +421,12 @@ deut	3:10	378	7	2	{Ἐδράειμ}	3:10	13	Ἐδράειμ,	A	substitution		Ε�
 deut	3:10	378	7	2	{Ἐδράειμ}	3:10	13	Ἐδράειμ,	F	substitution		Εδραειν		ok
 deut	3:10	378	7	3	{βασίλειαι}	3:10	15	βασίλειαι	A	substitution		βασιλειας		ok
 deut	3:10	378	7	3	{βασίλειαι}	3:10	15	βασίλειαι	F	substitution		βασιλειας		ok
-deut	3:10	378	7	4	του Ωγ	3:10	16-17	τοῦ Ὢγ	F*	omission	om	του	(hab F¹ᵐᵍ)	ok
+deut	3:10	378	7	4	του Ωγ	3:10	16-17	τοῦ Ὢγ	F*	omission	om	του		ok
+deut	3:10	378	7	4	του Ωγ	3:10	16-17	τοῦ Ὢγ	F¹ᵐᵍ	agrees			hab	ok
 deut	3:11	378	8	1	υπο	3:11	7	ὑπὸ	B?	substitution		απο		ok
 deut	3:11	378	8	1	υπο	3:11	7	ὑπὸ	A	substitution		απο		ok
 deut	3:11	378	8	1	υπο	3:11	7	ὑπὸ	F	substitution		απο		ok
-deut	3:11	378	8	2	εν τη ακρα	3:11	18-20	ἐν τῇ ἄκρᾳ	B?	substitution		εν τη	sup ras	ok
+deut	3:11	378	8	2	εν τη ακρα	3:11	18-20	ἐν τῇ ἄκρᾳ	B?	agrees		εν τη	sup ras	ok
 deut	3:11	378	8	3	{Ἀμμών}	3:11	23	Ἀμμών·	Bᵃ?ᵇ	substitution		Αμμαν		ok
 deut	3:11	378	8	3	{Ἀμμών}	3:11	23	Ἀμμών·	A	substitution		Αμμαν		ok
 deut	3:11	378	8	3	{Ἀμμών}	3:11	23	Ἀμμών·	F	substitution		Αμμαν		ok
@@ -433,7 +447,8 @@ deut	3:12	378	9	2	επι του χειλους	3:12	14-16	ἐπὶ τοῦ χε�
 deut	3:12	378	9	3	ορους	3:12	22	ὄρους	Bᵃᵇ	addition	pr	του		ok
 deut	3:12	378	9	3	ορους	3:12	22	ὄρους	A	addition	pr	του		ok
 deut	3:12	378	9	3	ορους	3:12	22	ὄρους	F	addition	pr	του		ok
-deut	3:13	378	10	1	βασιλειαν	3:13	10	βασιλείαν	F*ᵛⁱᵈ	omission	om	βασιλειαν	(hab F¹ᵐᵍ)	ok
+deut	3:13	378	10	1	βασιλειαν	3:13	10	βασιλείαν	F* ᵛⁱᵈ	omission	om	βασιλειαν		ok
+deut	3:13	378	10	1	βασιλειαν	3:13	10	βασιλείαν	F¹ᵐᵍ	agrees			hab	ok
 deut	3:13	378	10	2	Γωγ	3:13	11	Γώγ,	Bᵃᵇ	substitution		Ωγ		ok
 deut	3:13	378	10	2	Γωγ	3:13	11	Γώγ,	A	substitution		Ωγ		ok
 deut	3:13	378	10	2	Γωγ	3:13	11	Γώγ,	F	substitution		Ωγ		ok
@@ -492,22 +507,22 @@ deut	3:21	379	7	1	{Ἰησοῖ}	3:21	3	Ἰησοῖ	F	substitution		Ιησου	
 deut	3:21	379	7	2	ημων 1°	3:21	20	ἡμῶν	A	substitution		υμων		ok
 deut	3:21	379	7	3	{πάσας τὰς βασιλείας}	3:21	31-33	πάσας τὰς βασιλείας	F	substitution		πασαις ταις βασιλειαις		ok
 deut	3:21	379	7	4	{διαβαίνεις}	3:21	37	διαβαίνεις	A	substitution		διαβεννις		ok
-deut	3:22	379	8	1	φοβηθηση	3:22	2	φοβηθήσῃ,	B*ᵛⁱᵈ	agrees				ok
+deut	3:22	379	8	1	φοβηθηση	3:22	2	φοβηθήσῃ,	B* ᵛⁱᵈ	agrees				ok
 deut	3:22	379	8	1	φοβηθηση	3:22	2	φοβηθήσῃ,	Bᵃᵇ	substitution		φοβηθησεσθε	(φοβηθησεσθαι)	ok
 deut	3:22	379	8	1	φοβηθηση	3:22	2	φοβηθήσῃ,	A	substitution		φοβηθησεσθε	(φοβηθησεσθαι)	ok
 deut	3:22	379	8	1	φοβηθηση	3:22	2	φοβηθήσῃ,	F	substitution		φοβηθησεσθε	(φοβηθησεσθαι)	ok
 deut	3:22	379	8	1	φοβηθηση	3:22	2	φοβηθήσῃ,	A	addition	+	απ αυτων		ok
 deut	3:22	379	8	1	φοβηθηση	3:22	2	φοβηθήσῃ,	F	addition	+	απ αυτων		ok
-deut	3:22	379	8	2	θεος	3:22	6	θεὸς	F	agrees			hiat	ok
+deut	3:22	379	8	2	θεος	3:22	6	θεὸς	F	remark			hiat	ok
 deut	3:22	379	8	3	πολεμει	3:22	9	πολεμεῖ	Bᵃᵇ	substitution		πολεμησει	(..λεμησει)	ok
 deut	3:22	379	8	3	πολεμει	3:22	9	πολεμεῖ	A	substitution		πολεμησει	(..λεμησει)	ok
 deut	3:22	379	8	3	πολεμει	3:22	9	πολεμεῖ	F	substitution		πολεμησει	(..λεμησει)	ok
 deut	3:23	379	9	1	{ἐδεήθην}	3:23	2	ἐδεήθην	A*	substitution		εδεθην		ok
-deut	3:23	379	9	1	{ἐδεήθην}	3:23	2	ἐδεήθην	A¹	substitution		η	superscr	ok
+deut	3:23	379	9	1	{ἐδεήθην}	3:23	2	ἐδεήθην	A¹	agrees		η	superscr	ok
 deut	3:23	379	9	2	εναντιον	3:23	3	ἐναντίον	Bᵃ?ᵇ	omission	om	εναντιον		ok
 deut	3:23	379	9	2	εναντιον	3:23	3	ἐναντίον	A	omission	om	εναντιον		ok
 deut	3:23	379	9	2	εναντιον	3:23	3	ἐναντίον	F	omission	om	εναντιον		ok
-deut	3:24	379	10	1	ο θεος	3:24	2-3	ὁ θεός,	B*ᵛⁱᵈ	agrees				ok
+deut	3:24	379	10	1	ο θεος	3:24	2-3	ὁ θεός,	B* ᵛⁱᵈ	agrees				ok
 deut	3:24	379	10	1	ο θεος	3:24	2-3	ὁ θεός,	Bᵃ	substitution		κ̅ε̅		ok
 deut	3:24	379	10	1	ο θεος	3:24	2-3	ὁ θεός,	A	substitution		κ̅ε̅		ok
 deut	3:24	379	10	1	ο θεος	3:24	2-3	ὁ θεός,	F	substitution		κ̅ε̅		ok
@@ -537,7 +552,7 @@ deut	3:28	380	3	1	{Ἰησοῖ}	3:28	3	Ἰησοῖ	F	substitution		Ιησου	
 deut	3:28	380	3	2	{καὶ κατίσχυσον αὐτὸν καὶ παρακάλεσον αὐτόν}	3:28	4-9	καὶ κατίσχυσον αὐτὸν καὶ παρακάλεσον αὐτόν,	B?	transposition		και παρακαλ. αυτον και κατισχ. αυτον		ok
 deut	3:28	380	3	3	κατισχυσον	3:28	5	κατίσχυσον	A	substitution		ενισχυσον		ok
 deut	3:28	380	3	4	και αυτος	3:28	18-19	καὶ αὐτὸς	Bᵃᵇ	substitution		και ουτος		ok
-deut	3:28	380	3	4	και αυτος	3:28	18-19	καὶ αὐτὸς	F*ᵛⁱᵈ	substitution		ουτος		ok
+deut	3:28	380	3	4	και αυτος	3:28	18-19	καὶ αὐτὸς	F* ᵛⁱᵈ	substitution		ουτος		ok
 deut	3:28	380	3	4	και αυτος	3:28	18-19	καὶ αὐτὸς	F¹ᵐᵍ	agrees		και αυτος		ok
 deut	3:28	380	3	5	την γην	3:28	22-23	τὴν γῆν	Bᵃᵇ	addition	pr	πασαν		ok
 deut	4:1	380	4	1	κριματων	4:1	9	κριμάτων,	A	substitution		ρηματων		ok
@@ -547,7 +562,7 @@ deut	4:2	380	5	1	προσθησεσθε	4:2	2	προσθήσεσθε	Bᵃ	substi
 deut	4:2	380	5	1	προσθησεσθε	4:2	2	προσθήσεσθε	A	substitution		προσθησετε		ok
 deut	4:2	380	5	2	υμιν 1°	4:2	9	ὑμῖν,	Bᵃᵇ⁽ᵐᵍᵍ⁾	addition	+	σημερον		ok
 deut	4:2	380	5	3	τας εντολας	4:2	16-17	τὰς ἐντολὰς	B?	addition	pr	πασας		ok
-deut	4:2	380	5	4	υμων	4:2	21	ὑμῶν,	B*ᵛⁱᵈ	agrees				ok
+deut	4:2	380	5	4	υμων	4:2	21	ὑμῶν,	B* ᵛⁱᵈ	agrees				ok
 deut	4:2	380	5	4	υμων	4:2	21	ὑμῶν,	A	agrees				ok
 deut	4:2	380	5	4	υμων	4:2	21	ὑμῶν,	F	agrees				ok
 deut	4:2	380	5	4	υμων	4:2	21	ὑμῶν,	B?	substitution		ημων		ok
@@ -587,11 +602,11 @@ deut	4:8	381	1	2	υμιν	4:8	20	ὑμῖν	F	substitution		ενωπιον υμ�
 deut	4:9	381	2	1	φυλαξον	4:9	4	φύλαξον	A	substitution		φυλαξαι		ok
 deut	4:9	381	2	1	φυλαξον	4:9	4	φύλαξον	F	substitution		φυλαξαι		ok
 deut	4:9	381	2	1	φυλαξον	4:9	4	φύλαξον	Bᵃᵇ	substitution		φυλαξαι		ok
-deut	4:9	381	2	2	της καρδιας	4:9	23-24	τῆς καρδίας	Bᵃᵇ	substitution		ης, ας	sup ras	ok
+deut	4:9	381	2	2	της καρδιας	4:9	23-24	τῆς καρδίας	Bᵃᵇ	agrees		ης, ας	sup ras	ok
 deut	4:9	381	2	3	{συμβιβάσεις}	4:9	33	συμβιβάσεις	A*	substitution		συμβιβα|εις		ok
-deut	4:9	381	2	3	{συμβιβάσεις}	4:9	33	συμβιβάσεις	A¹	substitution		σ	superscr	ok
+deut	4:9	381	2	3	{συμβιβάσεις}	4:9	33	συμβιβάσεις	A¹	agrees		σ	superscr	ok
 deut	4:9	381	2	4	τους υιους 2°	4:9	38-39	τοὺς υἱοὺς	F	substitution		τους υιους των υιους	(sic)	ok
-deut	4:10	381	3	1	εναντιον	4:10	4	ἐναντίον	B*ᵛⁱᵈ	agrees				ok
+deut	4:10	381	3	1	εναντιον	4:10	4	ἐναντίον	B* ᵛⁱᵈ	agrees				ok
 deut	4:10	381	3	1	εναντιον	4:10	4	ἐναντίον	Bᵃᵇ	substitution		ενωπιον	(ωπ sup ras 3 litt)	ok
 deut	4:10	381	3	1	εναντιον	4:10	4	ἐναντίον	A	substitution		ενωπιον	(ωπ sup ras 3 litt)	ok
 deut	4:10	381	3	1	εναντιον	4:10	4	ἐναντίον	F	substitution		ενωπιον	(ωπ sup ras 3 litt)	ok
@@ -603,13 +618,9 @@ deut	4:10	381	3	4	{διδάξουσιν}	4:10	47	διδάξουσιν.	F	substit
 deut	4:11	381	4	1	{προσήλθετε}	4:11	2	προσήλθετε	F	substitution		προσηλθατε		ok
 deut	4:11	381	4	2	φωνη	4:11	19	φωνὴ	A	omission	om	φωνη		ok
 deut	4:11	381	4	2	φωνη	4:11	19	φωνὴ	F	omission	om	φωνη		ok
-deut	4:11	381	4	3	μεγαλη	4:11	20	μεγάλη.	B*ᵛⁱᵈ	omission	om	μεγαλη		ok
-deut	4:11	381	4	3	μεγαλη	4:11	20	μεγάλη.	A	omission	om	μεγαλη		ok
-deut	4:11	381	4	3	μεγαλη	4:11	20	μεγάλη.	F	omission	om	μεγαλη		ok
+deut	4:11	381	4	3	μεγαλη	4:11	20	μεγάλη.	B*	omission	om	μεγαλη	ᵛⁱᵈAF	ok
 deut	4:12	381	5	1	Κυριος	4:12	3	Κύριος	Bᵃ	addition	+	ο θ̅ς̅	(superscr)	ok
-deut	4:12	381	5	2	προς υμας	4:12	4-5	πρὸς ὑμᾶς	Bᵃᵇᵐᵍ	addition	+	εν τω ορει		ok
-deut	4:12	381	5	2	προς υμας	4:12	4-5	πρὸς ὑμᾶς	A	addition	+	εν τω ορει		ok
-deut	4:12	381	5	2	προς υμας	4:12	4-5	πρὸς ὑμᾶς	F	addition	+	εν τω ορει		ok
+deut	4:12	381	5	2	προς υμας	4:12	4-5	πρὸς ὑμᾶς	Bᵃᵇ	addition	+	εν τω ορει	ᵐᵍAF	ok
 deut	4:12	381	5	3	ην	4:12	12	ἣν	A	omission	om	ην		ok
 deut	4:12	381	5	3	ην	4:12	12	ἣν	F	omission	om	ην		ok
 deut	4:14	381	6	1	μοι	4:14	2	μοὶ	A	substitution		εμοι		ok
@@ -639,13 +650,13 @@ deut	4:20	382	1	2	ευκληρον	4:20	22	εὔκληρον	Bᵃ	substitution		
 deut	4:20	382	1	2	ευκληρον	4:20	22	εὔκληρον	Bᵇ	substitution		εγκλ.		ok
 deut	4:20	382	1	2	ευκληρον	4:20	22	εὔκληρον	A	substitution		εγκλ.		ok
 deut	4:20	382	1	2	ευκληρον	4:20	22	εὔκληρον	F	substitution		εγκλ.		ok
-deut	4:21	382	2	1	Κυριος 1°	4:21	2	Κύριος	Bᵃᵐᵍ	addition	+	ο θ̅ς̅		ok
+deut	4:21	382	2	1	Κυριος 1°	4:21	2	Κύριος	Bᵃ ᵐᵍ	addition	+	ο θ̅ς̅		ok
 deut	4:21	382	2	2	υμων	4:21	9	ὑμῶν,	A	substitution		ημων		ok
 deut	4:21	382	2	3	σου	4:21	29	σου	A	omission	om	σου		ok
 deut	4:21	382	2	3	σου	4:21	29	σου	F	omission	om	σου		ok
-deut	4:22	382	3	1	Ιορδανην	4:22	12	Ἰορδάνην·	Bᵃᵐᵍ	addition	+	τουτον		ok
-deut	4:22	382	3	1	Ιορδανην	4:22	12	Ἰορδάνην·	F	addition	+	τουτον		ok
-deut	4:22	382	3	2	ταυτην	4:22	22	ταύτην.	F*ᵛⁱᵈ	omission	om	ταυτην	(hab F¹ᵐᵍ)	ok
+deut	4:22	382	3	1	Ιορδανην	4:22	12	Ἰορδάνην·	Bᵃ	addition	+	τουτον	ᵐᵍF	ok
+deut	4:22	382	3	2	ταυτην	4:22	22	ταύτην.	F* ᵛⁱᵈ	omission	om	ταυτην		ok
+deut	4:22	382	3	2	ταυτην	4:22	22	ταύτην.	F¹ᵐᵍ	agrees			hab	ok
 deut	4:23	382	4	1	υμιν 1°	4:23	2	ὑμῖν,	Bᵃ	substitution		υμεις		ok
 deut	4:23	382	4	1	υμιν 1°	4:23	2	ὑμῖν,	A	substitution		υμεις		ok
 deut	4:23	382	4	2	και ποιησητε (ποιησετε A)	4:23	15-16	καὶ ποιήσητε	Bᵃᵇ⁽ᵐᵍ⁾	addition	pr	ϗ ανομησητε		ok
@@ -661,8 +672,8 @@ deut	4:25	382	6	1	τα πονηρα	4:25	24-25	τὰ πονηρὰ	A	substitutio
 deut	4:25	382	6	1	τα πονηρα	4:25	24-25	τὰ πονηρὰ	F	substitution		το πονηρον		ok
 deut	4:25	382	6	2	{ἐναντίον}	4:25	26	ἐναντίον	A	substitution		εναντι		ok
 deut	4:25	382	6	2	{ἐναντίον}	4:25	26	ἐναντίον	F	substitution		εναντι		ok
-deut	4:26	382	7	1	διαβαινετε	4:26	19	διαβαίνετε	B*ᵛⁱᵈ	omission	om	διαβαινετε		ok
-deut	4:26	382	7	1	διαβαινετε	4:26	19	διαβαίνετε	Bᵃ	substitution		διαβαινετε τον	hab sup ras [ν superscr]	ok
+deut	4:26	382	7	1	διαβαινετε	4:26	19	διαβαίνετε	B* ᵛⁱᵈ	omission	om	διαβαινετε		ok
+deut	4:26	382	7	1	διαβαινετε	4:26	19	διαβαίνετε	Bᵃ	agrees		διαβαινετε τον	hab sup ras [ν superscr]	ok
 deut	4:26	382	7	1	διαβαινετε	4:26	19	διαβαίνετε	A	substitution		διαβεννετε		ok
 deut	4:26	382	7	2	Ιορδανην	4:26	21	Ἰορδάνην	Bᵃ ᵐᵍ	agrees				ok
 deut	4:26	382	7	2	Ιορδανην	4:26	21	Ἰορδάνην	F	addition	+	τουτον		ok
@@ -672,7 +683,7 @@ deut	4:26	382	7	4	κληρονομησαι	4:26	23	κληρονομῆσαι·	F
 deut	4:27	382	8	1	{ὀλίγοι}	4:27	11	ὀλίγοι	A	substitution		ολιγω		ok
 deut	4:27	382	8	2	τοις εθνεσιν 2°	4:27	14-15	τοῖς ἔθνεσιν	Bᵃ	addition	pr	πασι		ok
 deut	4:27	382	8	2	τοις εθνεσιν 2°	4:27	14-15	τοῖς ἔθνεσιν	A	addition	pr	πασιν		ok
-deut	4:28	382	9	1	ουτε 1°	4:28	15	οὔτε	B*ᵛⁱᵈ	agrees				ok
+deut	4:28	382	9	1	ουτε 1°	4:28	15	οὔτε	B* ᵛⁱᵈ	agrees				ok
 deut	4:28	382	9	1	ουτε 1°	4:28	15	οὔτε	Bᵃᵇ	substitution		ουδε	(δε sup ras)	ok
 deut	4:28	382	9	1	ουτε 1°	4:28	15	οὔτε	A	substitution		ουδε	(δε sup ras)	ok
 deut	4:28	382	9	1	ουτε 1°	4:28	15	οὔτε	F	substitution		ουδε	(δε sup ras)	ok
@@ -690,8 +701,654 @@ deut	4:30	382	11	2	προς	4:30	18	πρὸς	A	substitution		επι		ok
 deut	4:30	382	11	2	προς	4:30	18	πρὸς	F	substitution		επι		ok
 deut	4:31	382	12	1	θεος 1°	4:31	2	θεὸς	F	substitution		κυριος ο θεος σου		ok
 deut	4:31	382	12	1	θεος 1°	4:31	2	θεὸς	F¹	omission	om	σου		ok
-deut	4:31	382	12	2	ο θεος	4:31	5-6	ὁ θεός	F*	omission	om	ο θεος	(hab superscr F¹)	ok
+deut	4:31	382	12	2	ο θεος	4:31	5-6	ὁ θεός	F*	omission	om	ο θεος		ok
+deut	4:31	382	12	2	ο θεος	4:31	5-6	ὁ θεός	F¹	agrees			hab superscr	ok
 deut	4:31	382	12	3	{ἐνκαταλείψει}	4:31	9	ἐνκαταλείψει	A	substitution		εγκαταλιψει		ok
 deut	4:31	382	12	3	{ἐνκαταλείψει}	4:31	9	ἐνκαταλείψει	F	substitution		εγκαταλειψη		ok
 deut	4:31	382	12	4	{ἐκτρίψει}	4:31	13	ἐκτρίψει	A	substitution		εκτριψη		ok
 deut	4:31	382	12	4	{ἐκτρίψει}	4:31	13	ἐκτρίψει	F	substitution		εκτριψη		ok
+deut	4:31	383	1	1	αυτοις	4:31	24	αὐτοῖς.	Bᵃ	addition	+	κ̅ς̅		ok
+deut	4:32	383	2	1	ανθρωπον	4:32	15	ἄνθρωπον	A	addition	pr	τον		ok
+deut	4:32	383	2	2	εως ακρου του ουρ.	4:32	25-28	ἕως ἄκρου τοῦ οὐρανοῦ,	F*	omission	om	εως ακρου του ουρ.		ok
+deut	4:32	383	2	2	εως ακρου του ουρ.	4:32	25-28	ἕως ἄκρου τοῦ οὐρανοῦ,	F¹ᵐᵍ	agrees			hab	ok
+deut	4:32	383	2	3	ακρου	4:32	26	ἄκρου	Bᵃᵇ	addition	pr	του		ok
+deut	4:32	383	2	4	ει ηκουσται τοιουτο	4:32	37-39	εἰ ἤκουσται τοιοῦτο·	A	omission	om	ει ηκουσται τοιουτο		ok
+deut	4:34	383	3	1	και εν οραμασιν μεγαλοις	4:34	31-34	καὶ ἐν ὁράμασιν μεγάλοις,	B*	omission	om	και εν οραμασιν μεγαλοις		ok
+deut	4:34	383	3	1	και εν οραμασιν μεγαλοις	4:34	31-34	καὶ ἐν ὁράμασιν μεγάλοις,	Bᵃ ᵐᵍ ⁱⁿᶠ	agrees			hab [partim sup ras ut vid]	ok
+deut	4:34	383	3	2	εποιησεν	4:34	38	ἐποίησεν	F	addition	+	υμιν		ok
+deut	4:34	383	3	3	ο θεος 2°	4:34	39-40	ὁ θεὸς	Bᵃ	addition	pr	κ̅ς̅		ok
+deut	4:34	383	3	3	ο θεος 2°	4:34	39-40	ὁ θεὸς	A	addition	pr	κ̅ς̅		ok
+deut	4:34	383	3	3	ο θεος 2°	4:34	39-40	ὁ θεὸς	F	addition	pr	κ̅ς̅		ok
+deut	4:35	383	4	1	ειδησαι	4:35	3	εἰδῆσαί	A	substitution		ειδεναι		ok
+deut	4:35	383	4	1	ειδησαι	4:35	3	εἰδῆσαί	F	substitution		ειδεναι		ok
+deut	4:35	383	4	2	ουτος	4:35	10	οὗτος	A	substitution		αυτος		ok
+deut	4:35	383	4	2	ουτος	4:35	10	οὗτος	F	substitution		αυτος		ok
+deut	4:35	383	4	3	ετι	4:35	16	ἔτι	A	substitution		αλλος		ok
+deut	4:36	383	5	1	ακουστη εγενετο η φωνη	4:36	4-7	ἀκουστὴ ἐγένετο ἡ φωνὴ	A	substitution		ακουστην σοι εποιησεν την φωνην		ok
+deut	4:36	383	5	1	ακουστη εγενετο η φωνη	4:36	4-7	ἀκουστὴ ἐγένετο ἡ φωνὴ	F	substitution		ακουστην σοι εποιησεν την φωνην		ok
+deut	4:38	383	6	1	και 1°	4:38	1	καὶ	Bᵃᵇ	omission	om	και	1°	ok
+deut	4:38	383	6	1	και 1°	4:38	1	καὶ	A	omission	om	και	1°	ok
+deut	4:38	383	6	1	και 1°	4:38	1	καὶ	F	omission	om	και	1°	ok
+deut	4:38	383	6	2	αυτων	4:38	17	αὐτῶν	F	substitution		ταυτην		ok
+deut	4:38	383	6	3	εχεις	4:38	20	ἔχεις	F	substitution		εχθεις	(sic)	ok
+deut	4:40	383	7	1	φυλαξασθε	4:40	2	φυλάξασθε	A	substitution		φυλαξη		ok
+deut	4:40	383	7	1	φυλαξασθε	4:40	2	φυλάξασθε	F	substitution		φυλαξη		ok
+deut	4:40	383	7	2	{δικαιώματα αὐτοῦ}	4:40	4-5	δικαιώματα αὐτοῦ,	F	substitution		δικαιωματαυ|του		ok
+deut	4:40	383	7	3	οσας	4:40	10	ὅσας	Bᵃᵇ	substitution		ας		ok
+deut	4:40	383	7	4	μακροημεροι	4:40	26	μακροήμεροι	A	substitution		μακροχρονιοι		ok
+deut	4:42	383	8	1	{φεύγειν}	4:42	1	φεύγειν	Bᵇ	substitution		φυγειν		ok
+deut	4:42	383	8	1	{φεύγειν}	4:42	1	φεύγειν	F	substitution		φυγειν		ok
+deut	4:42	383	8	2	φονευτην	4:42	4	φονευτὴν	Bᵃᵇ ᵐᵍ ⁱⁿᶠ	addition	+	ος αν φυγη εκει ϗ ζησεται		ok
+deut	4:42	383	8	3	προ 1°	4:42	17	πρὸ	F	substitution		προς		ok
+deut	4:42	383	8	4	εχθες	4:42	19	ἐχθὲς	Bᵇ	substitution		χθες		ok
+deut	4:42	383	8	5	ουδε προ της τριτης	4:42	20-23	οὐδὲ πρὸ τῆς τρίτης·	Bᵃᵇ	substitution		και τριτης		ok
+deut	4:42	383	8	5	ουδε προ της τριτης	4:42	20-23	οὐδὲ πρὸ τῆς τρίτης·	A	substitution		και τριτης		ok
+deut	4:42	383	8	5	ουδε προ της τριτης	4:42	20-23	οὐδὲ πρὸ τῆς τρίτης·	F	substitution		και τριτης		ok
+deut	4:43	383	9	1	τη ερημω	4:43	4-5	τῇ ἐρήμῳ	F	substitution		τω πεδιω		ok
+deut	4:43	383	9	2	{πεδινῇ}	4:43	10	πεδινῇ	B*	substitution		πεδεινη		ok
+deut	4:43	383	9	2	{πεδινῇ}	4:43	10	πεδινῇ	Bᵃ	substitution		πεδεινη		ok
+deut	4:43	383	9	2	{πεδινῇ}	4:43	10	πεδινῇ	Bᶜ	agrees		πεδινη		ok
+deut	4:43	383	9	2	{πεδινῇ}	4:43	10	πεδινῇ	A	substitution		παιδινη		ok
+deut	4:43	384	1	1	{Ῥαμὼθ}	4:43	15	Ῥαμὼθ	A	substitution		Ραμμωθ		ok
+deut	4:43	384	1	2	{Γαδδεί}	4:43	19	Γαδδεί,	A	substitution		Γαδδι		ok
+deut	4:43	384	1	2	{Γαδδεί}	4:43	19	Γαδδεί,	F	substitution		Γαδδι		ok
+deut	4:43	384	1	3	{Μανασσή}	4:43	26	Μανασσή.	A	substitution		Μαννασση		ok
+deut	4:44	384	2	1	{ἐνώπιον υἱῶν}	4:44	7-8	ἐνώπιον υἱῶν	Bᵃᵇ	agrees		ενωπιον υιων	sup ras et in mg	ok
+deut	4:44	384	2	1	{ἐνώπιον υἱῶν}	4:44	7-8	ἐνώπιον υἱῶν	F	substitution		εν. των υιων		ok
+deut	4:45	384	3	1	και τα κριματα	4:45	7-9	καὶ τὰ κρίματα	B*	omission	om	και τα κριματα		ok
+deut	4:45	384	3	1	και τα κριματα	4:45	7-9	καὶ τὰ κρίματα	Bᵃ⁽ᵐᵍ⁾	agrees			hab	ok
+deut	4:45	384	3	2	οσα	4:45	10	ὅσα	F	substitution		ο...		ok
+deut	4:45	384	3	3	ελαλησεν	4:45	11	ἐλάλησεν	F	substitution		ενετειλατο		ok
+deut	4:45	384	3	4	Ισραηλ	4:45	15	Ἰσραήλ,	A	addition	+	εν τη ερημω		ok
+deut	4:45	384	3	4	Ισραηλ	4:45	15	Ἰσραήλ,	F	addition	+	εν τη ερημω		ok
+deut	4:46	384	4	1	ους	4:46	21	οὓς	Bᵃᵇ	substitution		ον		ok
+deut	4:46	384	4	1	ους	4:46	21	οὓς	A	substitution		ον		ok
+deut	4:46	384	4	1	ους	4:46	21	οὓς	F	substitution		ον		ok
+deut	4:46	384	4	2	{Μωσῆς}	4:46	23	Μωσῆς	A	substitution		Μωυσης		ok
+deut	4:46	384	4	2	{Μωσῆς}	4:46	23	Μωσῆς	F	substitution		Μωυσης		ok
+deut	4:47	384	5	1	Γωγ	4:47	9	Γὼγ	Bᵃᵇ	substitution		Ωγ		ok
+deut	4:47	384	5	1	Γωγ	4:47	9	Γὼγ	A	substitution		Ωγ		ok
+deut	4:47	384	5	1	Γωγ	4:47	9	Γὼγ	F	substitution		Ωγ		ok
+deut	4:47	384	5	2	της Β.	4:47	11-12	τῆς Βασάν,	Bᵃ?	agrees		ης	sup ras	ok
+deut	4:47	384	5	3	κατ	4:47	22	κατ᾽	A	substitution		κατα		ok
+deut	4:47	384	5	3	κατ	4:47	22	κατ᾽	F	substitution		κατα		ok
+deut	4:48	384	6	1	{ἐπὶ 1°}	4:48	5	ἐπὶ	Bᵃ	agrees		επι	1° sup ras	ok
+deut	4:48	384	6	2	το χειλος	4:48	6-7	τὸ χεῖλος	Bᵃ	substitution		του χειλους		ok
+deut	4:48	384	6	2	το χειλος	4:48	6-7	τὸ χεῖλος	A	substitution		του χειλους		ok
+deut	4:48	384	6	2	το χειλος	4:48	6-7	τὸ χεῖλος	F	substitution		του χειλους		ok
+deut	4:49	384	7	1	περαν	4:49	4	πέραν	A	addition	pr	ο εστιν		ok
+deut	4:49	384	7	2	κατ	4:49	7	κατ᾽	A	substitution		κατα		ok
+deut	4:49	384	7	2	κατ	4:49	7	κατ᾽	F	substitution		κατα		ok
+deut	4:49	384	7	3	απο	4:49	10	ἀπὸ	Bᵇ	substitution		υπο		ok
+deut	4:49	384	7	3	απο	4:49	10	ἀπὸ	F	substitution		υπο		ok
+deut	5:1	384	8	1	{ἐν τῇ ἡμέρᾳ ταύτῃ}	5:1	24-27	ἐν τῇ ἡμέρᾳ ταύτῃ,	Bᵃ	agrees		ν τη ημερα| ταυτη	in mg et sup ras	ok
+deut	5:3	384	9	1	Κυριος	5:3	6	Κύριος	A	omission	om	Κυριος		ok
+deut	5:4	384	10	1	εν τω ορει	5:4	8-10	ἐν τῷ ὄρει	A	omission	om	εν τω ορει		ok
+deut	5:5	384	11	1	καγω	5:5	1	κἀγὼ	Bᵃᵇ	substitution		και εγω		ok
+deut	5:5	384	11	2	{εἰστήκειν}	5:5	2	εἱστήκειν	Bᵃᵇ	substitution		ιστηκειν		ok
+deut	5:5	384	11	2	{εἰστήκειν}	5:5	2	εἱστήκειν	A	substitution		ιστηκειν		ok
+deut	5:5	384	11	2	{εἰστήκειν}	5:5	2	εἱστήκειν	F	substitution		ιστηκειν		ok
+deut	5:5	384	11	3	υμων	5:5	7	ὑμῶν	F	addition	pr	ανα μεσον		ok
+deut	5:5	384	11	4	τα ρηματα	5:5	14-15	τὰ ῥήματα	A	substitution		ενωπιον		ok
+deut	5:6	384	12	1	εγω	5:6	1	Ἐγώ	Bᵃᵇ	addition	+	ειμι		ok
+deut	5:6	384	12	1	εγω	5:6	1	Ἐγώ	A	addition	+	ειμι		ok
+deut	5:6	384	12	1	εγω	5:6	1	Ἐγώ	F	addition	+	ειμι		ok
+deut	5:6	384	12	2	ο εξαγαγων	5:6	6-7	ὁ ἐξαγαγών	A	substitution		οστις εξηγαγον		ok
+deut	5:6	384	12	2	ο εξαγαγων	5:6	6-7	ὁ ἐξαγαγών	F	substitution		οστις εξηγαγον		ok
+deut	5:7	384	13	1	προ προσωπου μου	5:7	6-8	πρὸ προσώπου μου.	A	substitution		πλην εμου		ok
+deut	5:7	384	13	1	προ προσωπου μου	5:7	6-8	πρὸ προσώπου μου.	F	substitution		πλην εμου		ok
+deut	5:8	384	14	1	ειδωλον	5:8	4	εἴδωλον	A	substitution		γλυπτον		ok
+deut	5:8	384	14	1	ειδωλον	5:8	4	εἴδωλον	F	substitution		γλυπτον		ok
+deut	5:8	384	14	2	{τοῖς ὕδασιν}	5:8	22-23	τοῖς ὕδασιν	A	substitution		τω υδατι		ok
+deut	5:9	384	15	1	{προσκυνήσεις}	5:9	2	προσκυνήσεις	F	substitution		προσκυνησης		ok
+deut	5:9	384	15	2	ουδε μη	5:9	4-5	οὐδὲ μὴ	A	substitution		και ου		ok
+deut	5:9	384	15	3	{λατρεύσῃς}	5:9	6	λατρεύσῃς	A	substitution		λατρευσεις		ok
+deut	5:9	384	15	4	εγω γαρ	5:9	8-9	ἐγὼ γάρ	Bᵃᵇ	substitution		οτι εγω		ok
+deut	5:9	384	15	4	εγω γαρ	5:9	8-9	ἐγὼ γάρ	A	substitution		οτι εγω		ok
+deut	5:9	384	15	4	εγω γαρ	5:9	8-9	ἐγὼ γάρ	F	substitution		οτι εγω		ok
+deut	5:9	385	1	1	με	5:9	29	με,	Bᵃᵇ	omission	om	με		ok
+deut	5:11	385	2	1	Κυριος	5:11	15	Κύριος	Bᵃᵇ ᵐᵍ	addition	+	ο θ̅ς̅ σου		ok
+deut	5:14	385	3	1	Κυριω τω θεω	5:14	7-9	Κυρίῳ τῷ θεῷ	Bᵃ	substitution		ω τω θ̅ω̅	sup ras	ok
+deut	5:14	385	3	1	Κυριω τω θεω	5:14	7-9	Κυρίῳ τῷ θεῷ	F	substitution		κυριω του θεου	(sic)	ok
+deut	5:14	385	3	2	οι υιοι	5:14	19-20	οἱ υἱοί	Bᵃᵇ	substitution		ο υιος		ok
+deut	5:14	385	3	2	οι υιοι	5:14	19-20	οἱ υἱοί	A	substitution		ο υιος		ok
+deut	5:14	385	3	2	οι υιοι	5:14	19-20	οἱ υἱοί	F	substitution		ο υιος		ok
+deut	5:14	385	3	3	σου 8°	5:14	43	σου,	Bᵃᵇ	omission	om	σου	8°	ok
+deut	5:14	385	3	4	ο προσηλυτος	5:14	44-45	ὁ προσήλυτος	Bᵃᵇ	addition	pr	και		ok
+deut	5:14	385	3	4	ο προσηλυτος	5:14	44-45	ὁ προσήλυτος	A	addition	pr	και		ok
+deut	5:14	385	3	4	ο προσηλυτος	5:14	44-45	ὁ προσήλυτος	F	addition	pr	και		ok
+deut	5:14	385	3	5	εν γαρ εξ ημεραις ... τα εν αυτοις	5:14	50-69	ἐν γὰρ ἓξ ἡμέραις ἐποίησεν Κύριος τόν τε οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς·	Bᵃᵇ	omission	om	εν γαρ εξ ημεραις ... τα εν αυτοις	(uncis inclus)	ok
+deut	5:14	385	3	5	εν γαρ εξ ημεραις ... τα εν αυτοις	5:14	50-69	ἐν γὰρ ἓξ ἡμέραις ἐποίησεν Κύριος τόν τε οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς·	A	omission	om	εν γαρ εξ ημεραις ... τα εν αυτοις	(uncis inclus)	ok
+deut	5:14	385	3	5	εν γαρ εξ ημεραις ... τα εν αυτοις	5:14	50-69	ἐν γὰρ ἓξ ἡμέραις ἐποίησεν Κύριος τόν τε οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς·	F	omission	om	εν γαρ εξ ημεραις ... τα εν αυτοις	(uncis inclus)	ok
+deut	5:14	385	3	6	η παιδισκη σου 2°	5:14	76-78	ἡ παιδίσκη σου	Bᵃᵇ	addition	+	ϗ το υποζυγιον σου		ok
+deut	5:15	385	4	1	σοι	5:15	27	σοι	A	substitution		σε		ok
+deut	5:15	385	4	2	φυλασσεσθαι	5:15	33	φυλάσσεσθαι	A	substitution		φυλαξεσθαι		ok
+deut	5:15	385	4	2	φυλασσεσθαι	5:15	33	φυλάσσεσθαι	Bᵃᵇ	addition	+	σε		ok
+deut	5:15	385	4	2	φυλασσεσθαι	5:15	33	φυλάσσεσθαι	A	addition	+	σε		ok
+deut	5:15	385	4	2	φυλασσεσθαι	5:15	33	φυλάσσεσθαι	F	addition	+	σε		ok
+deut	5:16	385	5	1	ενετειλατο	5:16	11	ἐνετείλατο	Bᵃᵇ	addition	+	σοι		ok
+deut	5:16	385	5	1	ενετειλατο	5:16	11	ἐνετείλατο	A	addition	+	σοι		ok
+deut	5:16	385	5	1	ενετειλατο	5:16	11	ἐνετείλατο	F	addition	+	σοι		ok
+deut	5:16	385	5	2	μακροχρονιοι ητε	5:16	22-23	μακροχρόνιοι ἦτε	Bᵃᵇ	agrees		οι ητε	sup ras	ok
+deut	5:16	385	5	2	μακροχρονιοι ητε	5:16	22-23	μακροχρόνιοι ἦτε	A	substitution		μακροχρονιος γενη		ok
+deut	5:16	385	5	2	μακροχρονιοι ητε	5:16	22-23	μακροχρόνιοι ἦτε	F	substitution		μακροχρονιος εση		ok
+deut	5:17-18	385	6	1	{Οὐ μοιχεύσεις. Οὐ φονεύσεις}	5:18	1-5:17#2	Οὐ μοιχεύσεις. Οὐ φονεύσεις.	A	transposition		ου φον. ου μοιχ.		ok
+deut	5:17-18	385	6	1	{Οὐ μοιχεύσεις. Οὐ φονεύσεις}	5:18	1-5:17#2	Οὐ μοιχεύσεις. Οὐ φονεύσεις.	F	transposition		ου φον. ου μοιχ.		ok
+deut	5:21	385	7	1	ουτε 1°, 2°, 3°	5:21	15	οὔτε	A	substitution		ουδε		ok
+deut	5:21	385	7	1	ουτε 1°, 2°, 3°	5:21	19	οὔτε	A	substitution		ουδε		ok
+deut	5:21	385	7	1	ουτε 1°, 2°, 3°	5:21	23	οὔτε	A	substitution		ουδε		ok
+deut	5:21	385	7	1	ουτε 1°, 2°, 3°	5:21	15	οὔτε	F	substitution		ουδε		ok
+deut	5:21	385	7	1	ουτε 1°, 2°, 3°	5:21	19	οὔτε	F	substitution		ουδε		ok
+deut	5:21	385	7	1	ουτε 1°, 2°, 3°	5:21	23	οὔτε	F	substitution		ουδε		ok
+deut	5:21	385	7	2	ουτε 4°, 5°	5:21	27	οὔτε	A	substitution		ουδε		ok
+deut	5:21	385	7	2	ουτε 4°, 5°	5:21	31	οὔτε	A	substitution		ουδε		ok
+deut	5:21	385	7	3	οσα	5:21	40	ὅσα	Bᵃ	addition	pr	παντα	(in mg et sup ras)	ok
+deut	5:21	385	7	3	οσα	5:21	40	ὅσα	A	addition	pr	παντα	(in mg et sup ras)	ok
+deut	5:21	385	7	3	οσα	5:21	40	ὅσα	F	addition	pr	παντα	(in mg et sup ras)	ok
+deut	5:21	385	7	4	τω πλησιον	5:21	41-42	τῷ πλησίον	B*ᵛⁱᵈ	agrees				ok
+deut	5:21	385	7	4	τω πλησιον	5:21	41-42	τῷ πλησίον	A	agrees				ok
+deut	5:21	385	7	4	τω πλησιον	5:21	41-42	τῷ πλησίον	F	agrees				ok
+deut	5:21	385	7	4	τω πλησιον	5:21	41-42	τῷ πλησίον	B?	substitution		του πλ.		ok
+deut	5:22	385	8	1	υμων	5:22	9	ὑμῶν	F	omission	om	υμων		ok
+deut	5:22	385	8	2	πλακας	5:22	30	πλάκας,	Bᵃᵇᵐᵍ	addition	+	λιθινας		ok
+deut	5:22	385	8	2	πλακας	5:22	30	πλάκας,	A	addition	+	λιθινας		ok
+deut	5:22	385	8	2	πλακας	5:22	30	πλάκας,	F	addition	+	λιθινας		ok
+deut	5:22	386	1	1	μοι	5:22	33	μοι.	A	substitution		εμοι		ok
+deut	5:22	386	1	1	μοι	5:22	33	μοι.	F	substitution		εμοι		ok
+deut	5:22	386	1	1	μοι	5:22	33	μοι.	Bᵃᵇ	addition	+	κ̅ς̅	(superscr)	ok
+deut	5:23	386	2	1	{τὴν φωνὴν}	5:23	5-6	τὴν φωνὴν	F	substitution		της φωνης		ok
+deut	5:23	386	2	2	{προσήλθετε}	5:23	17	προσήλθετε	F	substitution		προσηλθατε		ok
+deut	5:24	386	3	1	εδειξεν	5:24	4	ἔδειξεν	A	addition	+	ημιν		ok
+deut	5:24	386	3	1	εδειξεν	5:24	4	ἔδειξεν	F	addition	+	ημιν		ok
+deut	5:24	386	3	2	ημων	5:24	8	ἡμῶν	Bᵃᵇ	addition	+	ημιν		ok
+deut	5:24	386	3	3	{ἴδομεν}	5:24	25	ἴδομεν	A	substitution		ειδομεν		ok
+deut	5:24	386	3	3	{ἴδομεν}	5:24	25	ἴδομεν	F	substitution		ειδαμεν		ok
+deut	5:24	386	3	4	θεος 2°	5:24	28	θεὸς	Bᵃᵇ	addition	pr	ο		ok
+deut	5:24	386	3	4	θεος 2°	5:24	28	θεὸς	A	addition	pr	ο		ok
+deut	5:24	386	3	4	θεος 2°	5:24	28	θεὸς	F	addition	pr	ο		ok
+deut	5:25	386	4	1	{προσθώμεθα}	5:25	14	προσθώμεθα	A	substitution		προσθωμεν		ok
+deut	5:25	386	4	1	{προσθώμεθα}	5:25	14	προσθώμεθα	F	substitution		προσθωμεν		ok
+deut	5:25	386	4	2	{ἡμεῖς ἀκοῦσαι}	5:25	15-16	ἡμεῖς ἀκοῦσαι	A	transposition		ακουσαι ημεις		ok
+deut	5:25	386	4	2	{ἡμεῖς ἀκοῦσαι}	5:25	15-16	ἡμεῖς ἀκοῦσαι	F	transposition		ακουσαι ημεις		ok
+deut	5:25	386	4	3	{τὴν φωνὴν}	5:25	17-18	τὴν φωνὴν	F	substitution		της φωνης		ok
+deut	5:26	386	5	1	ητις	5:26	4	ἥτις	F	substitution		η τις	(sic)	ok
+deut	5:27	386	6	1	οσα 1°	5:27	5	ὅσα	Bᵃᵇ ᵐᵍ	addition	pr	παντα		ok
+deut	5:27	386	6	2	ημων 1°	5:27	11	ἡμῶν,	A	addition	+	προς σε		ok
+deut	5:27	386	6	2	ημων 1°	5:27	11	ἡμῶν,	F	addition	+	προς σε		ok
+deut	5:27	386	6	3	και συ λαλησεις ... ο θεος ημων (2°)	5:27	12-24	καὶ σὺ λαλήσεις πρὸς ἡμᾶς πάντα ὅσα ἂν λαλήσῃ Κύριος ὁ θεὸς ἡμῶν	B*	omission	om	και συ λαλησεις ... ο θεος ημων	(2°)	ok
+deut	5:27	386	6	3	και συ λαλησεις ... ο θεος ημων (2°)	5:27	12-24	καὶ σὺ λαλήσεις πρὸς ἡμᾶς πάντα ὅσα ἂν λαλήσῃ Κύριος ὁ θεὸς ἡμῶν	Bᵃᵇ ᵐᵍ ⁱⁿᶠ	agrees			hab	ok
+deut	5:27	386	6	3	και συ λαλησεις ... ο θεος ημων (2°)	5:27	12-24	καὶ σὺ λαλήσεις πρὸς ἡμᾶς πάντα ὅσα ἂν λαλήσῃ Κύριος ὁ θεὸς ἡμῶν	A	agrees			hab	ok
+deut	5:27	386	6	3	και συ λαλησεις ... ο θεος ημων (2°)	5:27	12-24	καὶ σὺ λαλήσεις πρὸς ἡμᾶς πάντα ὅσα ἂν λαλήσῃ Κύριος ὁ θεὸς ἡμῶν	F	agrees			hab	ok
+deut	5:27	386	6	4	αν	5:27	19	ἂν	A	substitution		εαν		ok
+deut	5:27	386	6	4	αν	5:27	19	ἂν	F	substitution		εαν		ok
+deut	5:28	386	7	1	{ἐλάλησαν 1°}	5:28	26	ἐλάλησαν	F	substitution		ελαλησεν	1°	ok
+deut	5:29	386	8	1	{οὕτως εἶναι}	5:29	3-4	οὕτως εἶναι	B?ᵛⁱᵈ	transposition		ειναι ουτως		ok
+deut	5:29	386	8	1	{οὕτως εἶναι}	5:29	3-4	οὕτως εἶναι	A	transposition		ειναι ουτως		ok
+deut	5:29	386	8	2	φυλασσεσθαι	5:29	14	φυλάσσεσθαι	A	substitution		φυλασσειν		ok
+deut	5:29	386	8	2	φυλασσεσθαι	5:29	14	φυλάσσεσθαι	F	substitution		φυλασσειν		ok
+deut	5:31	386	9	1	ποιειτωσαν	5:31	23	ποιείτωσαν	Bᵃᵇ	addition	+	ουτω		ok
+deut	5:32	386	10	1	εκκλινειτε	5:32	13	ἐκκλινεῖτε	A	substitution		εκκλινεις		ok
+deut	5:32	386	10	1	εκκλινειτε	5:32	13	ἐκκλινεῖτε	F	substitution		εκκλινεις		ok
+deut	5:32	386	10	2	εις 1°	5:32	14	εἰς	A	omission	om	εις	1°	ok
+deut	5:33	386	11	1	{σοι Κύριος ὁ θεός σου}	5:33	7-11	σοι Κύριος ὁ θεός σου	A	transposition		κ̅ς̅ ο θ̅ς̅ σου σοι		ok
+deut	5:33	386	11	2	εν αυτη	5:33	13-14	ἐν αὐτῇ·	A	omission	om	εν αυτη		ok
+deut	5:33	386	11	2	εν αυτη	5:33	13-14	ἐν αὐτῇ·	F	omission	om	εν αυτη		ok
+deut	5:33	386	11	3	{μακροημερεύσητε}	5:33	23	μακροημερεύσητε	B*	substitution		μακροημερευ|εσηστε		ok
+deut	5:33	386	11	3	{μακροημερεύσητε}	5:33	23	μακροημερεύσητε	Bᵃᵇ	substitution		μακροημερευητε		ok
+deut	5:33	386	11	4	ης	5:33	27	ἧς	A	substitution		ην		ok
+deut	5:33	386	11	4	ης	5:33	27	ἧς	F	substitution		ην		ok
+deut	5:33	386	11	5	{κληρονομήσετε}	5:33	28	κληρονομήσετε.	F	substitution		κληρονομησητε		ok
+deut	6:1	386	12	1	ο θεος	6:1	13-14	ὁ θεὸς	Bᵃᵇ	addition	pr	κ̅ς̅	(superscr)	ok
+deut	6:1	386	12	1	ο θεος	6:1	13-14	ὁ θεὸς	A	addition	pr	κ̅ς̅	(superscr)	ok
+deut	6:1	386	12	1	ο θεος	6:1	13-14	ὁ θεὸς	F	addition	pr	κ̅ς̅	(superscr)	ok
+deut	6:1	386	12	2	{ὑμεῖς εἰσπορεύεσθε}	6:1	25-26	ὑμεῖς εἰσπορεύεσθε	A	substitution		εισπορευεσθαι υμεις		ok
+deut	6:1	386	12	2	{ὑμεῖς εἰσπορεύεσθε}	6:1	25-26	ὑμεῖς εἰσπορεύεσθε	F	substitution		υμεις εισπορευεσθαι		ok
+deut	6:1	386	12	3	αυτην	6:1	29	αὐτήν,	Bᵃ?	omission	om	αυτην		ok
+deut	6:1	386	12	3	αυτην	6:1	29	αὐτήν,	A	omission	om	αυτην		ok
+deut	6:1	386	12	3	αυτην	6:1	29	αὐτήν,	F	omission	om	αυτην		ok
+deut	6:2	387	1	1	{ὑμῶν}	6:2	6	ὑμῶν·	A	substitution		ημων		ok
+deut	6:2	387	1	1	{ὑμῶν}	6:2	6	ὑμῶν·	F*	substitution		ημων		ok
+deut	6:2	387	1	1	{ὑμῶν}	6:2	6	ὑμῶν·	F¹ᵐᵍ	agrees		υμ.		ok
+deut	6:2	387	1	2	οσας	6:2	16	ὅσας	Bᵃ?ᵇ	substitution		ας		ok
+deut	6:2	387	1	2	οσας	6:2	16	ὅσας	A	substitution		ας		ok
+deut	6:2	387	1	2	οσας	6:2	16	ὅσας	F	substitution		ας		ok
+deut	6:2	387	1	3	τας 2°	6:2	33	τὰς	A	omission	om	τας	2°	ok
+deut	6:2	387	1	4	ινα 2°	6:2	38	ἵνα	B?	agrees		ιν	saltem sup ras	ok
+deut	6:3	387	2	1	φυλαξαι	6:3	5	φύλαξαι	B?	agrees		αι	sup ras (seq spat 1 ut vid lit)	ok
+deut	6:3	387	2	2	οπως	6:3	7	ὅπως	B*ᵛⁱᵈ	agrees				ok
+deut	6:3	387	2	2	οπως	6:3	7	ὅπως	A	agrees				ok
+deut	6:3	387	2	2	οπως	6:3	7	ὅπως	F	agrees				ok
+deut	6:3	387	2	2	οπως	6:3	7	ὅπως	Bᵃ	substitution		ινα	(sup ras 4 vel 5 litt)	ok
+deut	6:3	387	2	3	σοι η	6:3	9-10	σοι ᾖ,	A	transposition		η σοι		ok
+deut	6:3	387	2	3	σοι η	6:3	9-10	σοι ᾖ,	F	transposition		η σοι		ok
+deut	6:4	387	3	1	και τα κρ.	6:4	5-7	καὶ τὰ κρίματα	F	substitution		κατα κρ.		ok
+deut	6:4	387	3	2	Κυριος 1° (κ̅ς̅ seq ras 3 vel 4 litt)	6:4	10	Κύριος	Bᵃ	agrees				ok
+deut	6:4	387	3	2	Κυριος 1° (κ̅ς̅ seq ras 3 vel 4 litt)	6:4	10	Κύριος	A	agrees				ok
+deut	6:4	387	3	2	Κυριος 1° (κ̅ς̅ seq ras 3 vel 4 litt)	6:4	10	Κύριος	B*ᵛⁱᵈ	substitution		Μωυσης		ok
+deut	6:4	387	3	2	Κυριος 1° (κ̅ς̅ seq ras 3 vel 4 litt)	6:4	10	Κύριος	F	substitution		Μωυσης		ok
+deut	6:4	387	3	3	Ισραηλ 1°	6:4	13	Ἰσραήλ,	Bᵃᵇ ᵐᵍ	addition	+	εν τη ερημω		ok
+deut	6:4	387	3	3	Ισραηλ 1°	6:4	13	Ἰσραήλ,	A	addition	+	εν τη ερημω		ok
+deut	6:5	387	4	1	{διανοίας σου}	6:5	10-11	διανοίας σου	Bᵃ	agrees		διανοιας σου	sup ras	ok
+deut	6:5	387	4	2	διανοιας	6:5	10	διανοίας	A	substitution		καρδιας		ok
+deut	6:5	387	4	2	διανοιας	6:5	10	διανοίας	F	substitution		καρδιας		ok
+deut	6:7	387	5	1	προβιβασεις	6:7	2	προβιβάσεις	Bᵃᵇ	addition	+	αυτα	(superscr)	ok
+deut	6:7	387	5	1	προβιβασεις	6:7	2	προβιβάσεις	A	addition	+	αυτα	(superscr)	ok
+deut	6:7	387	5	1	προβιβασεις	6:7	2	προβιβάσεις	F	addition	+	αυτα	(superscr)	ok
+deut	6:7	387	5	2	διανισταμενος	6:7	20	διανιστάμενος·	A	substitution		ανιστ.		ok
+deut	6:8	387	6	1	εσται ασαλευτον	6:8	11-12	ἔσται ἀσάλευτον	F	substitution		ασαλευτα		ok
+deut	6:9	387	7	1	γραψετε	6:9	2	γράψετε	A	substitution		γραψεις		ok
+deut	6:10	387	8	1	Κυριος 2°	6:10	15	Κύριος	A	omission	om	Κυριος	2°	ok
+deut	6:10	387	8	1	Κυριος 2°	6:10	15	Κύριος	F	omission	om	Κυριος	2°	ok
+deut	6:10	387	8	2	Ισαακ, Ιακωβ	6:10	22-24	Ἰσαὰκ καὶ Ἰακώβ,	Bᵃᵇ	substitution		τω Ισ., τω Ιακ.		ok
+deut	6:10	387	8	2	Ισαακ, Ιακωβ	6:10	22-24	Ἰσαὰκ καὶ Ἰακώβ,	F	substitution		τω Ισ., τω Ιακ.		ok
+deut	6:11	387	9	1	ελατομησας	6:11	12	ἐλατόμησας,	Bᵃᵇ	substitution		εξελατ.		ok
+deut	6:11	387	9	1	ελατομησας	6:11	12	ἐλατόμησας,	A	substitution		εξελατ.		ok
+deut	6:11	387	9	1	ελατομησας	6:11	12	ἐλατόμησας,	F	substitution		εξελατ.		ok
+deut	6:12	387	10	1	επιλαθη	6:12	4	ἐπιλάθῃ	A	addition	pr	πλατυνθη η καρδια σου και		ok
+deut	6:12	387	10	1	επιλαθη	6:12	4	ἐπιλάθῃ	F	addition	pr	πλατυνθη η καρδια σου και		ok
+deut	6:13	387	11	1	φοβηθηση	6:13	5	φοβηθήσῃ	A	substitution		προσκυνησεις		ok
+deut	6:13	387	11	2	αυτω	6:13	7	αὐτῷ	A	addition	+	μονω		ok
+deut	6:13	387	11	3	{λατρεύσεις}	6:13	8	λατρεύσεις,	A	substitution		λατρευσης		ok
+deut	6:13	387	11	4	τω ονοματι	6:13	14-15	τῷ ὀνόματι	Bᵃᵇ	addition	pr	επι		ok
+deut	6:13	387	11	4	τω ονοματι	6:13	14-15	τῷ ὀνόματι	A	addition	pr	επι		ok
+deut	6:13	387	11	4	τω ονοματι	6:13	14-15	τῷ ὀνόματι	F	addition	pr	επι		ok
+deut	6:14	387	12	1	ου πορευεσθε	6:14	1-2	οὐ πορεύεσθε	A	substitution		ου μη πορευσεσθε		ok
+deut	6:14	387	12	1	ου πορευεσθε	6:14	1-2	οὐ πορεύεσθε	F	substitution		ου μη πορευ.σθε		ok
+deut	6:14	387	12	2	των εθνων	6:14	7-8	τῶν ἐθνῶν	Bᵃᵇ	addition	pr	των θεων		ok
+deut	6:14	387	12	2	των εθνων	6:14	7-8	τῶν ἐθνῶν	A	addition	pr	των θεων		ok
+deut	6:14	387	12	2	των εθνων	6:14	7-8	τῶν ἐθνῶν	F	addition	pr	των θεων		ok
+deut	6:15	387	13	1	θυμωθη	6:15	12	θυμωθῇ	Bᵃ?ᵇ	substitution		θυμω		ok
+deut	6:15	388	1	1	σοι 2°	6:15	17	σοι·	F	addition	pr	εν		ok
+deut	6:15	388	1	2	εξολεθρευσει	6:15	18	ἐξολεθρεύσει	B*ᵛⁱᵈ	agrees				ok
+deut	6:15	388	1	2	εξολεθρευσει	6:15	18	ἐξολεθρεύσει	B?	substitution		εξολεθρευση	(ση sup ras seq ras 1 lit)	ok
+deut	6:15	388	1	2	εξολεθρευσει	6:15	18	ἐξολεθρεύσει	A	substitution		εξολεθρευση	(ση sup ras seq ras 1 lit)	ok
+deut	6:15	388	1	2	εξολεθρευσει	6:15	18	ἐξολεθρεύσει	F	substitution		εξολεθρευση	(ση sup ras seq ras 1 lit)	ok
+deut	6:15	388	1	2	εξολεθρευσει	6:15	18	ἐξολεθρεύσει	A	addition	pr	και		ok
+deut	6:15	388	1	2	εξολεθρευσει	6:15	18	ἐξολεθρεύσει	F	addition	pr	και		ok
+deut	6:15	388	1	3	{γῆς}	6:15	23	γῆς.	F	agrees		γης	bis scr	ok
+deut	6:16	388	2	1	εξεπειρασατε	6:16	9	ἐξεπειράσατε	Bᵃ	agrees		τε	sup ras 4 litt	ok
+deut	6:16	388	2	1	εξεπειρασατε	6:16	9	ἐξεπειράσατε	B*ᵛⁱᵈ	substitution		εξεπειρασασθαι		ok
+deut	6:16	388	2	1	εξεπειρασατε	6:16	9	ἐξεπειράσατε	A	substitution		εξεπειρασασθαι		ok
+deut	6:16	388	2	1	εξεπειρασατε	6:16	9	ἐξεπειράσατε	F	substitution		εξεπειρασασθε		ok
+deut	6:17	388	3	1	τα μαρτυρια	6:17	9-10	τὰ μαρτύρια	A	substitution		και τα μ. αυτου		ok
+deut	6:17	388	3	1	τα μαρτυρια	6:17	9-10	τὰ μαρτύρια	F	substitution		και τα μ. αυτου		ok
+deut	6:17	388	3	2	δικαιωματα	6:17	13	δικαιώματα	F	addition	+	αυτου		ok
+deut	6:18	388	4	1	{τὸ ἀρεστὸν καὶ τὸ καλὸν}	6:18	3-7	τὸ ἀρεστὸν καὶ τὸ καλὸν	A	transposition		το καλον και το αρεστον		ok
+deut	6:18	388	4	1	{τὸ ἀρεστὸν καὶ τὸ καλὸν}	6:18	3-7	τὸ ἀρεστὸν καὶ τὸ καλὸν	F	transposition		το καλον και το αρεστον		ok
+deut	6:18	388	4	2	υμων 1°	6:18	12	ὑμῶν,	Bᵃ	substitution		σου	(sup ras)	ok
+deut	6:18	388	4	2	υμων 1°	6:18	12	ὑμῶν,	A	substitution		σου	(sup ras)	ok
+deut	6:18	388	4	2	υμων 1°	6:18	12	ὑμῶν,	F	substitution		σου	(sup ras)	ok
+deut	6:18	388	4	3	{κληρονομήσῃς}	6:18	20	κληρονομήσῃς	A	substitution		κληρονομησεις		ok
+deut	6:18	388	4	4	τοις πατρασιν	6:18	28-29	τοῖς πατράσιν	A	addition	pr	δουναι		ok
+deut	6:18	388	4	5	υμων 2°	6:18	30	ὑμῶν·	Bᵃ	substitution		σου		ok
+deut	6:18	388	4	5	υμων 2°	6:18	30	ὑμῶν·	F	substitution		σου		ok
+deut	6:19	388	5	1	Κυριος	6:19	11	Κύριος.	A	omission	om	Κυριος		ok
+deut	6:19	388	5	1	Κυριος	6:19	11	Κύριος.	F	omission	om	Κυριος		ok
+deut	6:20	388	6	1	τι	6:20	11	Τί	A	substitution		τινα		ok
+deut	6:20	388	6	1	τι	6:20	11	Τί	F	substitution		τινα		ok
+deut	6:22	388	7	1	εν τω οικω αυτου	6:22	15-18	ἐν τῷ οἴκῳ αὐτοῦ	F	addition	+	και εν τη δυναμει αυτου		ok
+deut	6:23	388	8	1	ημας εξηγαγεν	6:23	2-3	ἡμᾶς ἐξήγαγεν	A	transposition		εξηγαγεν ημας		ok
+deut	6:23	388	8	1	ημας εξηγαγεν	6:23	2-3	ἡμᾶς ἐξήγαγεν	A	addition	+	κ̅ς̅ ο θ̅ς̅ ημων		ok
+deut	6:23	388	8	1	ημας εξηγαγεν	6:23	2-3	ἡμᾶς ἐξήγαγεν	F	addition	+	κ̅ς̅ ο θ̅ς̅ ημων		ok
+deut	6:23	388	8	2	εκειθεν	6:23	4	ἐκεῖθεν	Bᵃᵇ ᵐᵍ	addition	+	ινα εισαγαγη ημας		ok
+deut	6:23	388	8	2	εκειθεν	6:23	4	ἐκεῖθεν	A	addition	+	ινα εισαγαγη ημας		ok
+deut	6:23	388	8	2	εκειθεν	6:23	4	ἐκεῖθεν	F	addition	+	ινα εισαγαγη ημας		ok
+deut	6:23	388	8	3	{ἣν}	6:23	10	ἣν	B*	agrees		ην	bis scr ras 2°	ok
+deut	6:23	388	8	3	{ἣν}	6:23	10	ἣν	B?	agrees		ην	bis scr ras 2°	ok
+deut	6:23	388	8	4	ωμοσεν	6:23	11	ὤμοσεν	A	addition	+	κ̅ς̅ ο θ̅ς̅ ημων		ok
+deut	6:23	388	8	4	ωμοσεν	6:23	11	ὤμοσεν	F	addition	+	κ̅ς̅ ο θ̅ς̅ ημων		ok
+deut	6:23	388	8	5	δουναι τοις πατρ. ημων	6:23	12-15	δοῦναι τοῖς πατράσιν ἡμῶν·	A	substitution		τοις πατρ. ημων δουναι ημιν		ok
+deut	6:23	388	8	5	δουναι τοις πατρ. ημων	6:23	12-15	δοῦναι τοῖς πατράσιν ἡμῶν·	F	substitution		τοις πατρ. ημων δουναι ημιν		ok
+deut	6:24	388	9	1	παντα τα δικ. ταυτα	6:24	6-9	πάντα τὰ δικαιώματα ταῦτα,	A	substitution		πασας τας εντολας και τα κριματα		ok
+deut	6:24	388	9	1	παντα τα δικ. ταυτα	6:24	6-9	πάντα τὰ δικαιώματα ταῦτα,	F	substitution		πασας τας εντολας και τα κριματα		ok
+deut	6:24	388	9	2	φοβεισθαι	6:24	10	φοβεῖσθαι	Bᵃᵇ	agrees		αι	sup ras	ok
+deut	6:24	388	9	2	φοβεισθαι	6:24	10	φοβεῖσθαι	B*ᵛⁱᵈ	substitution		φοβεισθε		ok
+deut	6:24	388	9	2	φοβεισθαι	6:24	10	φοβεῖσθαι	A	substitution		φοβεισθε		ok
+deut	6:24	388	9	3	ευ η ημιν	6:24	16-18	εὖ ᾖ ἡμῖν	A	substitution		πολυημεροι ωμεν		ok
+deut	6:25	388	10	1	ταυτας	6:25	11	ταύτας	F	substitution		του νομου τουτου		ok
+deut	6:25	388	10	2	{ἐναντίον}	6:25	12	ἐναντίον	Bᵃ?ᵇ	substitution		εναντι		ok
+deut	6:25	388	10	2	{ἐναντίον}	6:25	12	ἐναντίον	A	substitution		εναντι		ok
+deut	6:25	388	10	2	{ἐναντίον}	6:25	12	ἐναντίον	F	substitution		εναντι		ok
+deut	6:25	388	10	3	καθα	6:25	17	καθὰ	Bᵃᵇ	substitution		καθοτι		ok
+deut	6:25	388	10	4	Κυριος	6:25	20	Κύριος.	A	omission	om	Κυριος		ok
+deut	6:25	388	10	4	Κυριος	6:25	20	Κύριος.	F	omission	om	Κυριος		ok
+deut	7:1	388	11	1	εαν δε εισαγ. σε Κ. ο θεος	7:1	1-7	Ἐὰν δὲ εἰσαγάγῃ σε Κύριος ὁ θεός	A	substitution		και εσται εν τω εισαγαγειν σε κ̅ν̅ τον θ̅ν̅		ok
+deut	7:1	388	11	1	εαν δε εισαγ. σε Κ. ο θεος	7:1	1-7	Ἐὰν δὲ εἰσαγάγῃ σε Κύριος ὁ θεός	F	substitution		και εσται εν τω εισαγαγειν σε κ̅ν̅ τον θ̅ν̅		ok
+deut	7:1	388	11	2	{εἰς ἣν ... κληρονομῆσαι}	7:1	12-16	εἰς ἣν εἰσπορεύῃ ἐκεῖ κληρονομῆσαι,	Bᵃᵇ	agrees		εις ην ... κληρονομησαι	sup ras	ok
+deut	7:1	388	11	2	{εἰς ἣν ... κληρονομῆσαι}	7:1	12-16	εἰς ἣν εἰσπορεύῃ ἐκεῖ κληρονομῆσαι,	A	addition	+	αυτην		ok
+deut	7:1	388	11	2	{εἰς ἣν ... κληρονομῆσαι}	7:1	12-16	εἰς ἣν εἰσπορεύῃ ἐκεῖ κληρονομῆσαι,	F	addition	+	αυτην		ok
+deut	7:1	388	11	3	{ἐξαρεῖ}	7:1	18	ἐξαρεῖ	A	substitution		εξαρη		ok
+deut	7:1	388	11	3	{ἐξαρεῖ}	7:1	18	ἐξαρεῖ	F	substitution		εξαρη		ok
+deut	7:1	388	11	4	μεγαλα	7:1	20	μεγάλα	Bᵃᵛⁱᵈ	addition	+	και πολλα και ισχυρα		ok
+deut	7:1	388	11	4	μεγαλα	7:1	20	μεγάλα	A	addition	+	και πολλα		ok
+deut	7:1	388	11	4	μεγαλα	7:1	20	μεγάλα	F	addition	+	και πολλα		ok
+deut	7:1	388	11	5	Αμ. και Γεργ.	7:1	27-29	Ἀμορραῖον καὶ Γεργεσαῖον	B?	transposition		Γεργ. και Αμ.		ok
+deut	7:1	388	11	5	Αμ. και Γεργ.	7:1	27-29	Ἀμορραῖον καὶ Γεργεσαῖον	A	substitution		τον Γεργ. και τον Αμ.		ok
+deut	7:1	388	11	5	Αμ. και Γεργ.	7:1	27-29	Ἀμορραῖον καὶ Γεργεσαῖον	F	substitution		τον Γεργ. και τον Αμ.		ok
+deut	7:1	388	11	6	{Χαναναῖον καὶ Φερεζαῖον καὶ Εὐαῖον}	7:1	31-35	Χαναναῖον καὶ Φερεζαῖον καὶ Εὑαῖον	F	substitution		τον Χαν. και τον Φερ. και τον Ευ.		ok
+deut	7:1	388	11	7	Ιεβουσαιον	7:1	37	Ἰεβουσαῖον,	A	addition	pr	τον		ok
+deut	7:1	388	11	7	Ιεβουσαιον	7:1	37	Ἰεβουσαῖον,	F	addition	pr	τον		ok
+deut	7:1	388	11	8	πολλα	7:1	40	πολλὰ	B*ᵛⁱᵈ	substitution		μεγαλα		ok
+deut	7:1	388	11	8	πολλα	7:1	40	πολλὰ	Bᵃ	agrees		πολ	sup ras seq ras 1 lit	ok
+deut	7:1	388	11	8	πολλα	7:1	40	πολλὰ	A	addition	pr	μεγαλα και		ok
+deut	7:1	388	11	8	πολλα	7:1	40	πολλὰ	F	addition	pr	μεγαλα και		ok
+deut	7:2	389	1	1	ελεησητε	7:2	25	ἐλεήσητε	Bᵃᵇ	substitution		ελεησης		ok
+deut	7:2	389	1	1	ελεησητε	7:2	25	ἐλεήσητε	A	substitution		ελεησης		ok
+deut	7:2	389	1	1	ελεησητε	7:2	25	ἐλεήσητε	F	substitution		ελεησης		ok
+deut	7:5	389	2	1	αυτοις	7:5	4	αὐτοῖς·	F	substitution		αυτους		ok
+deut	7:5	389	2	2	{συντρίψετε καὶ}	7:5	13-14	συντρίψετε, καὶ	Bᵃᵇ	substitution		συντρειψετε ϗ	sup ras	ok
+deut	7:5	389	2	2	{συντρίψετε καὶ}	7:5	13	συντρίψετε,	Bᵇ	agrees		συντριψ.		ok
+deut	7:5	389	2	3	εκκοψετε	7:5	18	ἐκκόψετε,	Bᵃᵇ	agrees		εκ κο,	(seq ras 2 litt) , sup ras	ok
+deut	7:5	389	2	4	των θεων	7:5	22-23	τῶν θεῶν	Bᵃ?ᵇ	omission	om	των θεων		ok
+deut	7:5	389	2	5	{κατακαύσετε}	7:5	25	κατακαύσετε	A	substitution		κατακαυσεται		ok
+deut	7:6	389	3	1	σε 2°	7:6	17	σε	Bᵃ?ᵇ	omission	om	σε	2°	ok
+deut	7:6	389	3	1	σε 2°	7:6	17	σε	A	omission	om	σε	2°	ok
+deut	7:6	389	3	1	σε 2°	7:6	17	σε	F	omission	om	σε	2°	ok
+deut	7:6	389	3	2	της γης	7:6	28-29	τῆς γῆς.	Bᵃᵇ	addition	pr	πασης	(superscr)	ok
+deut	7:7	389	4	1	{ἐστε}	7:7	16	ἐστε	B*	substitution		εσται		ok
+deut	7:7	389	4	1	{ἐστε}	7:7	16	ἐστε	Bᵃ	agrees		εστε		ok
+deut	7:8	389	5	1	το αγαπαν	7:8	3-4	τὸ ἀγαπᾷν	Aᵃ	agrees		το αγα	sup ras	ok
+deut	7:8	389	5	1	το αγαπαν	7:8	3-4	τὸ ἀγαπᾷν	A*	substitution		παραπανταπαν	[sic]	ok
+deut	7:8	389	5	2	και 1°	7:8	7	καὶ	A	omission	om	και	1°	ok
+deut	7:8	389	5	3	Κυριος υμας	7:8	17-18	Κύριος ὑμᾶς	A	addition	+	εκειθεν		ok
+deut	7:8	389	5	3	Κυριος υμας	7:8	17-18	Κύριος ὑμᾶς	F	addition	+	εκειθεν		ok
+deut	7:8	389	5	4	κραταια	7:8	21	κραταιᾷ,	Bᵃᵇ⁽ᵐᵍ⁾	addition	+	ϗ εν βραχιονι υψηλω		ok
+deut	7:8	389	5	4	κραταια	7:8	21	κραταιᾷ,	A	addition	+	ϗ εν βραχιονι υψηλω		ok
+deut	7:8	389	5	4	κραταια	7:8	21	κραταιᾷ,	F	addition	+	ϗ εν βραχιονι υψηλω		ok
+deut	7:8	389	5	4	κραταια	7:8	21	κραταιᾷ,	Bᵃ	substitution		βραχειονι		ok
+deut	7:8	389	5	5	ελυτρωσατο	7:8	23	ἐλυτρώσατό	Bᵃᵇ	addition	+	σε κ̅ς̅		ok
+deut	7:8	389	5	5	ελυτρωσατο	7:8	23	ἐλυτρώσατό	A	addition	+	σε		ok
+deut	7:8	389	5	5	ελυτρωσατο	7:8	23	ἐλυτρώσατό	F	addition	+	σε		ok
+deut	7:9	389	6	1	γνωσεσθε	7:9	2	γνώσεσθε	Bᵃᵇ	substitution		γνωση		ok
+deut	7:9	389	6	1	γνωσεσθε	7:9	2	γνώσεσθε	A	substitution		γνωση		ok
+deut	7:9	389	6	1	γνωσεσθε	7:9	2	γνώσεσθε	F	substitution		γνωση		ok
+deut	7:9	389	6	2	σημερον	7:9	3	σήμερον	Bᵃᵇ	omission	om	σημερον		ok
+deut	7:9	389	6	2	σημερον	7:9	3	σήμερον	A	omission	om	σημερον		ok
+deut	7:9	389	6	2	σημερον	7:9	3	σήμερον	F	omission	om	σημερον		ok
+deut	7:9	389	6	3	θεος 2°	7:9	10	θεός,	F	addition	pr	ο		ok
+deut	7:9	389	6	4	θεος 3°	7:9	11	θεὸς	Bᵃᵇ	addition	pr	ο		ok
+deut	7:9	389	6	4	θεος 3°	7:9	11	θεὸς	A	addition	pr	ο		ok
+deut	7:9	389	6	4	θεος 3°	7:9	11	θεὸς	F	addition	pr	ο		ok
+deut	7:9	389	6	5	πιστος	7:9	12	πιστός,	A	addition	pr	ο		ok
+deut	7:9	389	6	5	πιστος	7:9	12	πιστός,	F	addition	pr	ο		ok
+deut	7:9	389	6	6	διαθηκην και ελεος	7:9	15-17	διαθήκην καὶ ἔλεος	Bᵃᵇ	substitution		την δ. και το ελ.		ok
+deut	7:9	389	6	6	διαθηκην και ελεος	7:9	15-17	διαθήκην καὶ ἔλεος	A	substitution		την δ. και το ελ.		ok
+deut	7:9	389	6	6	διαθηκην και ελεος	7:9	15-17	διαθήκην καὶ ἔλεος	F	substitution		την δ. και το ελ.		ok
+deut	7:9	389	6	6	διαθηκην και ελεος	7:9	15-17	διαθήκην καὶ ἔλεος	Bᵃᵇ	addition	+	αυτου		ok
+deut	7:9	389	6	6	διαθηκην και ελεος	7:9	15-17	διαθήκην καὶ ἔλεος	F	addition	+	αυτου		ok
+deut	7:10-11	389	7	1	{ἀποδώσει αὐτοῖς καὶ}	7:10	16-7:11#1	ἀποδώσει αὐτοῖς. καὶ	Bᵃ	agrees		αποδωσει αυτοις και	sup ras	ok
+deut	7:11	389	8	1	αυτου 1°	7:11	5	αὐτοῦ	Bᵃ?ᵇ	omission	om	αυτου	1°	ok
+deut	7:11	389	8	1	αυτου 1°	7:11	5	αὐτοῦ	A	omission	om	αυτου	1°	ok
+deut	7:11	389	8	1	αυτου 1°	7:11	5	αὐτοῦ	F	omission	om	αυτου	1°	ok
+deut	7:11	389	8	2	αυτου 2°	7:11	9	αὐτοῦ	Bᵃᵇ	omission	om	αυτου	2°	ok
+deut	7:11	389	8	2	αυτου 2°	7:11	9	αὐτοῦ	A	omission	om	αυτου	2°	ok
+deut	7:11	389	8	2	αυτου 2°	7:11	9	αὐτοῦ	F	omission	om	αυτου	2°	ok
+deut	7:11	389	8	3	αυτου 3°	7:11	13	αὐτοῦ	Bᵃ	substitution		ταυτα		ok
+deut	7:11	389	8	3	αυτου 3°	7:11	13	αὐτοῦ	A	substitution		ταυτα		ok
+deut	7:11	389	8	3	αυτου 3°	7:11	13	αὐτοῦ	F¹ᵐᵍ	substitution		ταυτα		ok
+deut	7:11	389	8	3	αυτου 3°	7:11	13	αὐτοῦ	F*	omission	om	αυτου		ok
+deut	7:12	389	9	1	εαν	7:12	3	ἐὰν	Bᵃᵇ	substitution		ηνικα αν		ok
+deut	7:12	389	9	1	εαν	7:12	3	ἐὰν	A	substitution		ηνικα αν		ok
+deut	7:12	389	9	1	εαν	7:12	3	ἐὰν	F	substitution		ηνικα αν		ok
+deut	7:12	389	9	2	τα δικ.	7:12	5-6	τὰ δικαιώματα	A	addition	pr	παντα		ok
+deut	7:12	389	9	2	τα δικ.	7:12	5-6	τὰ δικαιώματα	F	addition	pr	παντα		ok
+deut	7:12	389	9	3	αυτα	7:12	12	αὐτά,	Bᵃ?ᵇ	omission	om	αυτα		ok
+deut	7:12	389	9	4	διαφυλαξει	7:12	14	διαφυλάξει	F	substitution		φυλαξει		ok
+deut	7:12	389	9	5	σου	7:12	18	σού	F	omission	om	σου		ok
+deut	7:12	389	9	6	ο 2°	7:12	25	ὃ	A	substitution		καθα		ok
+deut	7:12	389	9	6	ο 2°	7:12	25	ὃ	F	substitution		καθα		ok
+deut	7:13	389	10	1	Κυριος				Bᵃ?ᵇ	omission	om	Κυριος		ambiguous
+deut	7:13	389	10	1	Κυριος				A	omission	om	Κυριος		ambiguous
+deut	7:13	389	10	1	Κυριος				F	omission	om	Κυριος		ambiguous
+deut	7:13	390	1	1	{ἔκγονα}	7:13	14	ἔκγονα	F¹	agrees		εκγονα		ok
+deut	7:13	390	1	1	{ἔκγονα}	7:13	14	ἔκγονα	F*ᵛⁱᵈ	substitution		εγγ.		ok
+deut	7:13	390	1	2	και 5°	7:13	18	καὶ	A	omission	om	και	5°	ok
+deut	7:13	390	1	3	ως	7:13	49	ὡς	A	substitution		ης		ok
+deut	7:13	390	1	3	ως	7:13	49	ὡς	F	substitution		ης		ok
+deut	7:15	390	2	1	Κυριος	7:15	3	Κύριος	Bᵃ	addition	+	ο θ̅ς̅	(in mg et sup ras)	ok
+deut	7:15	390	2	1	Κυριος	7:15	3	Κύριος	A	addition	+	ο θεος σου		ok
+deut	7:15	390	2	1	Κυριος	7:15	3	Κύριος	F	addition	+	ο θεος σου		ok
+deut	7:15	390	2	2	ας	7:15	14	ἃς	B	agrees				ok
+deut	7:15	390	2	2	ας	7:15	14	ἃς	A¹	agrees				ok
+deut	7:15	390	2	2	ας	7:15	14	ἃς	A*	substitution		α		ok
+deut	7:15	390	2	2	ας	7:15	14	ἃς	F	substitution		α		ok
+deut	7:15	390	2	3	παντας	7:15	27	πάντας	F	omission	om	παντας		ok
+deut	7:16	390	3	1	και 2°	7:16	22	καὶ	Bᵃ?ᵇ	omission	om	και	2°	ok
+deut	7:16	390	3	2	ου 2°	7:16	23	οὐ	A	addition	+	μη		ok
+deut	7:16	390	3	2	ου 2°	7:16	23	οὐ	F	addition	+	μη		ok
+deut	7:16	390	3	3	{ἐστίν}	7:16	31	ἐστίν	A*	substitution		εστι		ok
+deut	7:16	390	3	3	{ἐστίν}	7:16	31	ἐστίν	A¹	agrees		ν	superscr	ok
+deut	7:17	390	4	1	σου	7:17	7	σου	Bᵃ?ᵇ	omission	om	σου		ok
+deut	7:18	390	5	1	ου φοβ. αυτους	7:18	1-3	οὐ φοβηθήσῃ αὐτούς·	B*	omission	om	ου φοβ. αυτους		ok
+deut	7:18	390	5	1	ου φοβ. αυτους	7:18	1-3	οὐ φοβηθήσῃ αὐτούς·	Bᵃᵇ	agrees			hab superscr	ok
+deut	7:19	390	6	1	ιδοσαν	7:19	6	ἴδοσαν	B*ᵛⁱᵈ	agrees				ok
+deut	7:19	390	6	1	ιδοσαν	7:19	6	ἴδοσαν	Bᵃᵇ	substitution		εωρακασιν	partim sup ras partim in mg	ok
+deut	7:19	390	6	1	ιδοσαν	7:19	6	ἴδοσαν	A	substitution		ιδον		ok
+deut	7:19	390	6	1	ιδοσαν	7:19	6	ἴδοσαν	F	substitution		ειδον		ok
+deut	7:19	390	6	2	τερατα	7:19	14	τέρατα,	Bᵃ	addition	+	τα μεγαλα εκεινα		ok
+deut	7:19	390	6	2	τερατα	7:19	14	τέρατα,	A	addition	+	τα μεγαλα εκεινα		ok
+deut	7:19	390	6	2	τερατα	7:19	14	τέρατα,	F	addition	+	τα μεγαλα εκεινα		ok
+deut	7:19	390	6	3	ημων	7:19	36	ἡμῶν	Bᵇ	substitution		υμων		ok
+deut	7:19	390	6	4	{πᾶσιν}	7:19	37	πᾶσιν	F	substitution		πασι		ok
+deut	7:20-21	390	7	1	και τας σφηκιας ... απο προσωπου αυτων	7:20	1-7:21#5	καὶ τὰς σφηκίας ἀποστελεῖ Κύριος ὁ θεός σου εἰς αὐτούς, ἕως ἂν ἐκτριβῶσιν οἱ καταλελιμμένοι καὶ οἱ κεκρυμμένοι ἀπὸ σοῦ· οὐ τρωθήσῃ ἀπὸ προσώπου αὐτῶν,	B*	omission	om	και τας σφηκιας ... απο προσωπου αυτων		ok
+deut	7:20-21	390	7	1	και τας σφηκιας ... απο προσωπου αυτων	7:20	1-7:21#5	καὶ τὰς σφηκίας ἀποστελεῖ Κύριος ὁ θεός σου εἰς αὐτούς, ἕως ἂν ἐκτριβῶσιν οἱ καταλελιμμένοι καὶ οἱ κεκρυμμένοι ἀπὸ σοῦ· οὐ τρωθήσῃ ἀπὸ προσώπου αὐτῶν,	Bᵃᵇ ᵐᵍ ⁱⁿᶠ	agrees			hab	ok
+deut	7:20-21	390	7	1	και τας σφηκιας ... απο προσωπου αυτων	7:20	1-7:21#5	καὶ τὰς σφηκίας ἀποστελεῖ Κύριος ὁ θεός σου εἰς αὐτούς, ἕως ἂν ἐκτριβῶσιν οἱ καταλελιμμένοι καὶ οἱ κεκρυμμένοι ἀπὸ σοῦ· οὐ τρωθήσῃ ἀπὸ προσώπου αὐτῶν,	A	agrees			hab	ok
+deut	7:20-21	390	7	1	και τας σφηκιας ... απο προσωπου αυτων	7:20	1-7:21#5	καὶ τὰς σφηκίας ἀποστελεῖ Κύριος ὁ θεός σου εἰς αὐτούς, ἕως ἂν ἐκτριβῶσιν οἱ καταλελιμμένοι καὶ οἱ κεκρυμμένοι ἀπὸ σοῦ· οὐ τρωθήσῃ ἀπὸ προσώπου αὐτῶν,	F	agrees			hab	ok
+deut	7:23	390	8	1	απολεις	7:23	13	ἀπολεῖς	A	substitution		απολεσει		ok
+deut	7:23	390	8	2	εξολεθρευση (-σει A)	7:23	19	ἐξολεθρεύσῃ	Bᵃᵇ	substitution		εξολοθρευσητε		ok
+deut	7:23	390	8	2	εξολεθρευση (-σει A)	7:23	19	ἐξολεθρεύσῃ	A	substitution		-σει		ok
+deut	7:24	390	9	1	εκεινων	7:24	18	ἐκείνων·	B*ᵛⁱᵈ	substitution		εκεινου		ok
+deut	7:24	390	9	1	εκεινων	7:24	18	ἐκείνων·	A	substitution		εκεινου		ok
+deut	7:24	390	9	1	εκεινων	7:24	18	ἐκείνων·	F	substitution		εκεινου		ok
+deut	7:24	390	9	1	εκεινων	7:24	18	ἐκείνων·	B?	agrees		ων	sup ras	ok
+deut	7:24	390	9	2	{ἐξολεθρεύσῃ}	7:24	27	ἐξολεθρεύσῃ	Bᵃᵇ	substitution		εξολοθρευσης		ok
+deut	7:24	390	9	2	{ἐξολεθρεύσῃ}	7:24	27	ἐξολεθρεύσῃ	A	substitution		εξολοθρευσης		ok
+deut	7:24	390	9	2	{ἐξολεθρεύσῃ}	7:24	27	ἐξολεθρεύσῃ	F	substitution		εξολοθρευσης		ok
+deut	7:25	391	1	1	{καύσετε}	7:25	6	καύσετε	A	substitution		κατακαυσετε	(-ται)	ok
+deut	7:25	391	1	1	{καύσετε}	7:25	6	καύσετε	F	substitution		κατακαυσετε	(-ται)	ok
+deut	7:25	391	1	2	εν	7:25	7	ἐν	Bᵃ?ᵇ	omission	om	εν		ok
+deut	7:25	391	1	2	εν	7:25	7	ἐν	A	omission	om	εν		ok
+deut	7:25	391	1	2	εν	7:25	7	ἐν	F	omission	om	εν		ok
+deut	7:25	391	1	3	ουκ	7:25	9	οὐκ	A	addition	pr	και		ok
+deut	7:25	391	1	4	και	7:25	12	καὶ	B*ᵛⁱᵈ	agrees				ok
+deut	7:25	391	1	4	και	7:25	12	καὶ	Bᵃ	substitution		ου	sup ras	ok
+deut	7:25	391	1	4	και	7:25	12	καὶ	Bᵇ	substitution		ουδε	(δε superscr)	ok
+deut	7:25	391	1	4	και	7:25	12	καὶ	A	substitution		ουδε	(δε superscr)	ok
+deut	7:25	391	1	4	και	7:25	12	καὶ	F	substitution		ουδε	(δε superscr)	ok
+deut	7:25	391	1	5	ου λημψη	7:25	16-17	οὐ λήμψῃ	Bᵃᵇ	addition	pr	ϗ	(superscr)	ok
+deut	7:25	391	1	5	ου λημψη	7:25	16-17	οὐ λήμψῃ	A	substitution		λαβειν		ok
+deut	7:25	391	1	5	ου λημψη	7:25	16-17	οὐ λήμψῃ	F	substitution		λαβειν		ok
+deut	7:26	391	2	1	εση αναθημα	7:26	10-11	ἔσῃ ἀνάθημα	A	substitution		αναθεμα εση		ok
+deut	7:26	391	2	1	εση αναθημα	7:26	10-11	ἔσῃ ἀνάθημα	F	substitution		αναθεμα εση		ok
+deut	7:26	391	2	2	{βδέλυγμα}	7:26	4	βδέλυγμα	F	substitution		βδελυγματα		ok
+deut	7:26	391	2	3	αναθημα 2°	7:26	20	ἀνάθημά	A	substitution		αναθεμα		ok
+deut	7:26	391	2	3	αναθημα 2°	7:26	20	ἀνάθημά	F	substitution		αναθεμα		ok
+deut	8:1	391	3	1	εντολας	8:1	3	ἐντολὰς	Bᵃᵐᵍ	addition	+	ταυτας		ok
+deut	8:1	391	3	1	εντολας	8:1	3	ἐντολὰς	F	addition	+	ταυτας		ok
+deut	8:1	391	3	2	{ὑμῖν}	8:1	7	ὑμῖν	Bᵃᵇ	agrees		υμιν	sup ras 3 litt	ok
+deut	8:1	391	3	3	εισελθοντες	8:1	16	εἰσελθόντες	Bᵃᵇ	agrees		οντες	sup ras	ok
+deut	8:1	391	3	3	εισελθοντες	8:1	16	εἰσελθόντες	B*ᵛⁱᵈ	substitution		εισελθητε και		ok
+deut	8:1	391	3	3	εισελθοντες	8:1	16	εἰσελθόντες	A	substitution		εισελθητε και		ok
+deut	8:1	391	3	3	εισελθοντες	8:1	16	εἰσελθόντες	F	omission	om			ok
+deut	8:1	391	3	4	την γην	8:1	18-19	τὴν γῆν	A	addition	+	την αγαθην		ok
+deut	8:1	391	3	4	την γην	8:1	18-19	τὴν γῆν	F	addition	+	την αγαθην		ok
+deut	8:1	391	3	5	Κυριος ο θεος υμων ωμοσεν	8:1	21-25	Κύριος ὁ θεὸς ὑμῶν ὤμοσεν	B?	transposition		ωμοσεν κ̅ς̅ ο θ̅ς̅ υμων	(ω sup ras)	ok
+deut	8:1	391	3	5	Κυριος ο θεος υμων ωμοσεν	8:1	21-25	Κύριος ὁ θεὸς ὑμῶν ὤμοσεν	A	substitution		ωμοσεν κ̅ς̅		ok
+deut	8:1	391	3	5	Κυριος ο θεος υμων ωμοσεν	8:1	21-25	Κύριος ὁ θεὸς ὑμῶν ὤμοσεν	F	substitution		ωμοσεν κ̅ς̅		ok
+deut	8:2	391	4	1	ως	8:2	16	ὡς	Bᵃᵇ	substitution		οπως		ok
+deut	8:2	391	4	1	ως	8:2	16	ὡς	A	substitution		οπως		ok
+deut	8:2	391	4	1	ως	8:2	16	ὡς	F	substitution		οπως		ok
+deut	8:2	391	4	2	αν	8:2	17	ἂν	F	omission	om	αν		ok
+deut	8:2	391	4	3	εκπειραση	8:2	21	ἐκπειράσῃ	A	substitution		πειραση		ok
+deut	8:2	391	4	3	εκπειραση	8:2	21	ἐκπειράσῃ	F	substitution		πειραση		ok
+deut	8:2	391	4	4	τας εντολας αυτου	8:2	32-34	τὰς ἐντολὰς αὐτοῦ	F	substitution		τα εν τη καρδια σου		ok
+deut	8:3	391	5	1	{ἐλιμαγχόνησεν}	8:3	5	ἐλιμαγχόνησέν	B*	substitution		ελιμανχονησεν		ok
+deut	8:3	391	5	1	{ἐλιμαγχόνησεν}	8:3	5	ἐλιμαγχόνησέν	Bᵇ	agrees		ελιμαγχ.		ok
+deut	8:3	391	5	1	{ἐλιμαγχόνησεν}	8:3	5	ἐλιμαγχόνησέν	A	agrees		ελιμαγχ.		ok
+deut	8:3	391	5	1	{ἐλιμαγχόνησεν}	8:3	5	ἐλιμαγχόνησέν	F	substitution		ελιμαχθονησεν		ok
+deut	8:3	391	5	2	μαννα	8:3	11	μάννα	Bᵃᵇᵐᵍ	addition	+	εν τη ερημω		ok
+deut	8:3	391	5	3	ειδησαν	8:3	14	εἴδησαν	A	substitution		ηδεισαν		ok
+deut	8:3	391	5	3	ειδησαν	8:3	14	εἴδησαν	F	substitution		ηδεισαν		ok
+deut	8:3	391	5	4	τω εκπορ.	8:3	33-34	τῷ ἐκπορευομένῳ	A	omission	om	τω		ok
+deut	8:3	391	5	4	τω εκπορ.	8:3	33-34	τῷ ἐκπορευομένῳ	F	omission	om	τω		ok
+deut	8:4	391	6	1	ουκ επαλαιωθη απο σου τα υποδηματα σου	8:4	4-10	οὐκ ἐπαλαιώθη ἀπὸ σοῦ, τὰ ὑποδήματά σου	A	omission	om	ουκ επαλαιωθη απο σου τα υποδηματα σου		ok
+deut	8:4	391	6	1	ουκ επαλαιωθη απο σου τα υποδηματα σου	8:4	4-10	οὐκ ἐπαλαιώθη ἀπὸ σοῦ, τὰ ὑποδήματά σου	F	omission	om	ουκ επαλαιωθη απο σου τα υποδηματα σου		ok
+deut	8:4	391	6	2	{τεσσεράκοντα}	8:4	21	τεσσεράκοντα	Bᵇ	substitution		τεσσαρακοντα		ok
+deut	8:5	391	7	1	παιδευσαι ανθρ.	8:5	10-11	παιδεύσαι ἄνθρωπος	A	substitution		ανθρ. παιδευση		ok
+deut	8:5	391	7	1	παιδευσαι ανθρ.	8:5	10-11	παιδεύσαι ἄνθρωπος	F	substitution		ανθρ. παιδευση		ok
+deut	8:6	391	8	1	ταις οδοις	8:6	10-11	ταῖς ὁδοῖς	Bᵃᵇ	addition	pr	εν		ok
+deut	8:6	391	8	1	ταις οδοις	8:6	10-11	ταῖς ὁδοῖς	A	addition	pr	εν		ok
+deut	8:6	391	8	1	ταις οδοις	8:6	10-11	ταῖς ὁδοῖς	F	addition	pr	εν		ok
+deut	8:6	391	8	2	{φοβεῖσθαι}	8:6	14	φοβεῖσθαι	A	substitution		φοβεισθε		ok
+deut	8:7	391	9	1	{εἰσάγει}	8:7	7	εἰσάγει	A	substitution		εισαξει		ok
+deut	8:7	391	9	2	γην αγαθην	8:7	10-11	γῆν ἀγαθὴν	A	substitution		την γην την αγ.		ok
+deut	8:7	391	9	3	πηγαι	8:7	17	πηγαὶ	Bᵃᵇ	addition	pr	και	(superscr)	ok
+deut	8:7	391	9	3	πηγαι	8:7	17	πηγαὶ	A	addition	pr	και	(superscr)	ok
+deut	8:7	391	9	3	πηγαι	8:7	17	πηγαὶ	F	addition	pr	και	(superscr)	ok
+deut	8:7	391	9	4	{διὰ τῶν πεδίων}	8:7	20-22	διὰ τῶν πεδίων	Bᵃᵇ	agrees		δια των πε	sup ras et in mg	ok
+deut	8:7	391	9	5	{διὰ τῶν πεδίων καὶ διὰ τῶν ὀρέων}	8:7	20-26	διὰ τῶν πεδίων καὶ διὰ τῶν ὀρέων·	A	transposition		δια των ορεων και δ. των πεδιων		ok
+deut	8:7	391	9	5	{διὰ τῶν πεδίων καὶ διὰ τῶν ὀρέων}	8:7	20-26	διὰ τῶν πεδίων καὶ διὰ τῶν ὀρέων·	F	transposition		δια των ορεων και δ. των πεδιων		ok
+deut	8:7	391	9	5	{διὰ τῶν πεδίων καὶ διὰ τῶν ὀρέων}	8:7	20-26	διὰ τῶν πεδίων καὶ διὰ τῶν ὀρέων·	A	substitution		παιδ.		ok
+deut	8:8	391	10	1	συκαι	8:8	6	συκαῖ,	F	addition	pr	και		ok
+deut	8:8	391	10	2	ροαι	8:8	7	ῥόαι,	Bᵃᵇ	addition	pr	ϗ	(superscr)	ok
+deut	8:9	391	11	1	{ἐπ᾽ αὐτῆς οὐδέν}	8:9	14-16	ἐπ᾽ αὐτῆς οὐδέν·	B?	transposition		ουδεν επ αυτης		ok
+deut	8:9	391	11	1	{ἐπ᾽ αὐτῆς οὐδέν}	8:9	14-16	ἐπ᾽ αὐτῆς οὐδέν·	A	transposition		ουδεν επ αυτης		ok
+deut	8:9	391	11	1	{ἐπ᾽ αὐτῆς οὐδέν}	8:9	14-16	ἐπ᾽ αὐτῆς οὐδέν·	F	transposition		ουδεν επ αυτης		ok
+deut	8:9	391	11	2	λιθοι	8:9	20	λίθοι	A	addition	+	αυτης		ok
+deut	8:9	391	11	2	λιθοι	8:9	20	λίθοι	F	addition	+	αυτης		ok
+deut	8:10	392	1	1	εδωκεν σοι	8:10	17-18	ἔδωκέν σοι.	Bᵃ	addition	+	κ̅ς̅ ο θ̅ς̅ σου		ok
+deut	8:11	392	2	1	μη 2°	8:11	10	μὴ	A	omission	om	μη	2°	ok
+deut	8:11	392	2	2	{τὰς ἐντολὰς αὐτοῦ}	8:11	12-14	τὰς ἐντολὰς αὐτοῦ	A	transposition		αυτου τας εντ.		ok
+deut	8:11	392	2	2	{τὰς ἐντολὰς αὐτοῦ}	8:11	12-14	τὰς ἐντολὰς αὐτοῦ	F	transposition		αυτου τας εντ.		ok
+deut	8:12	392	3	1	{ἐμπλησθεὶς}	8:12	4	ἐμπλησθείς,	A	substitution		εμπλησθης		ok
+deut	8:12	392	3	1	{ἐμπλησθεὶς}	8:12	4	ἐμπλησθείς,	F	substitution		εμπληθεις		ok
+deut	8:12	392	3	2	{οἰκοδομήσας}	8:12	8	οἰκοδομήσας	A	substitution		ωκοδομησας		ok
+deut	8:13	392	4	1	πληθυνθεντων 1°	8:13	5	πληθυνθέντων	Bᵃ?ᵇ	omission	om	πληθυνθεντων	1°	ok
+deut	8:13	392	4	1	πληθυνθεντων 1°	8:13	5	πληθυνθέντων	A	omission	om	πληθυνθεντων	1°	ok
+deut	8:13	392	4	1	πληθυνθεντων 1°	8:13	5	πληθυνθέντων	F	omission	om	πληθυνθεντων	1°	ok
+deut	8:13	392	4	2	σου 2°	8:13	9	σου	F	omission	om	σου	2°	ok
+deut	8:13	392	4	3	πληθῡ|θεντων (2°)	8:13	10	πληθυνθέντων,	B*	agrees				ok
+deut	8:13	392	4	3	πληθῡ|θεντων (2°)	8:13	10	πληθυνθέντων,	B?	agrees		πληθυθ.		ok
+deut	8:13	392	4	3	πληθῡ|θεντων (2°)	8:13	10	πληθυνθέντων,	Bᵃᵇ	addition	+	σοι	(superscr)	ok
+deut	8:13	392	4	3	πληθῡ|θεντων (2°)	8:13	10	πληθυνθέντων,	A	addition	+	σοι	(superscr)	ok
+deut	8:13	392	4	3	πληθῡ|θεντων (2°)	8:13	10	πληθυνθέντων,	F	addition	+	σοι	(superscr)	ok
+deut	8:13	392	4	4	πληθυνθεντος	8:13	14	πληθυνθέντος	F	substitution		πληθυνθεντων		ok
+deut	8:13	392	4	5	εσται σοι	8:13	19-20	ἔσται σοι	Bᵃᵇ	transposition		σοι εσται		ok
+deut	8:13	392	4	5	εσται σοι	8:13	19-20	ἔσται σοι	A	transposition		σοι εσται		ok
+deut	8:13	392	4	5	εσται σοι	8:13	19-20	ἔσται σοι	F	substitution		σοι εστιν		ok
+deut	8:13	392	4	6	σοι 3°	8:13	22	σοι,	Bᵃᵇ	omission	om	σοι	3°	ok
+deut	8:14	392	5	1	τη καρδια	8:14	2-3	τῇ καρδίᾳ	A	addition	+	σου		ok
+deut	8:14	392	5	1	τη καρδια	8:14	2-3	τῇ καρδίᾳ	F	addition	+	σου		ok
+deut	8:14	392	5	2	εκ γης Αιγ.	8:14	13-15	ἐκ γῆς Αἰγύπτου,	B*	omission	om	εκ γης Αιγ.		ok
+deut	8:14	392	5	2	εκ γης Αιγ.	8:14	13-15	ἐκ γῆς Αἰγύπτου,	Bᵃᵇ	agrees			hab	ok
+deut	8:15	392	6	1	εξαγαγοντος	8:15	25	ἐξαγαγόντος	A*	substitution		εγαγοντος		ok
+deut	8:15	392	6	1	εξαγαγοντος	8:15	25	ἐξαγαγόντος	A¹	agrees		εξαγαγ.		ok
+deut	8:16	392	7	1	ερημω	8:16	8	ἐρήμῳ,	Bᵃᵇ⁽ᵐᵍ⁾	addition	+	ο ουκ ειδης συ		ok
+deut	8:16	392	7	2	ο	8:16	9	ὃ	B*ᵛⁱᵈ	agrees				ok
+deut	8:16	392	7	2	ο	8:16	9	ὃ	Bᵃ	substitution		ϗ	sup ras	ok
+deut	8:16	392	7	3	ηδεισαν	8:16	11	ᾔδεισαν	Bᵃ	agrees		η, ει,	sup ras	ok
+deut	8:16	392	7	3	ηδεισαν	8:16	11	ᾔδεισαν	B*ᵛⁱᵈ	substitution		ειδησαν		ok
+deut	8:16	392	7	4	εκπειραση	8:16	19	ἐκπειράσῃ	A	addition	pr	ινα		ok
+deut	8:16	392	7	4	εκπειραση	8:16	19	ἐκπειράσῃ	F	addition	pr	ινα		ok
+deut	8:16	392	7	5	και ευ σε ποιηση	8:16	21-24	καὶ εὖ σε ποιήσῃ	A	substitution		ευ σε ποιησαι		ok
+deut	8:16	392	7	5	και ευ σε ποιηση	8:16	21-24	καὶ εὖ σε ποιήσῃ	F	substitution		ευ σε ποιησαι		ok
+deut	8:16	392	7	6	εσχατων	8:16	26	ἐσχάτων	A	substitution		εσχατω		ok
+deut	8:16	392	7	7	των ημερων	8:16	27-28	τῶν ἡμερῶν	Bᵃ?ᵇ	omission	om	των		ok
+deut	8:16	392	7	7	των ημερων	8:16	27-28	τῶν ἡμερῶν	A	omission	om	των ημερων		ok
+deut	8:16	392	7	7	των ημερων	8:16	27-28	τῶν ἡμερῶν	F	omission	om	των ημερων		ok
+deut	8:17	392	8	1	μη	8:17	1	μὴ	A	addition	pr	και		ok
+deut	8:17	392	8	1	μη	8:17	1	μὴ	F	addition	pr	και		ok
+deut	8:17	392	8	2	{ἡ ἰσχύς}	8:17	7-8	Ἡ ἰσχύς	F	agrees		η ισχυς	bis scr	ok
+deut	8:18	392	9	1	διδωσι την ισχυν	8:18	10-12	δίδωσι τὴν ἰσχὺν	Bᵃ	substitution		διδωσιν ισχυν		ok
+deut	8:18	392	9	1	διδωσι την ισχυν	8:18	10-12	δίδωσι τὴν ἰσχὺν	A	substitution		διδωσιν ισχυν		ok
+deut	8:18	392	9	1	διδωσι την ισχυν	8:18	10-12	δίδωσι τὴν ἰσχὺν	F	substitution		διδωσιν ισχυν		ok
+deut	8:18	392	9	2	και 2°	8:18	16	καὶ	A	omission	om	και	2°	ok
+deut	8:18	392	9	3	διαθηκην	8:18	20	διαθήκην	Bᵃᵇᵐᵍ	addition	+	αυτου		ok
+deut	8:18	392	9	3	διαθηκην	8:18	20	διαθήκην	A	addition	+	αυτου		ok
+deut	8:18	392	9	3	διαθηκην	8:18	20	διαθήκην	F	addition	+	αυτου		ok
+deut	8:18	392	9	4	Κυριος	8:18	23	Κύριος	A	omission	om	Κυριος		ok
+deut	8:18	392	9	4	Κυριος	8:18	23	Κύριος	F	omission	om	Κυριος		ok
+deut	8:18	392	9	5	{πατράσιν}	8:18	25	πατράσιν	F*	agrees		παρασιν		ok
+deut	8:18	392	9	5	{πατράσιν}	8:18	25	πατράσιν	F¹	agrees		τ	superscr	ok
+deut	8:19	392	10	1	λατρευσης αυτοις	8:19	16-17	λατρεύσῃς αὐτοῖς,	Bᵃᵇ⁽ᵐᵍᵍ⁾	addition	+	και προσκυνησης αυτοις	(bis scr αυτοις 1°)	ok
+deut	8:19	392	10	1	λατρευσης αυτοις	8:19	16-17	λατρεύσῃς αὐτοῖς,	A	addition	+	και προσκυνησης αυτοις	(bis scr αυτοις 1°)	ok
+deut	8:19	392	10	1	λατρευσης αυτοις	8:19	16-17	λατρεύσῃς αὐτοῖς,	F	addition	+	και προσκυνησης αυτοις	(bis scr αυτοις 1°)	ok
+deut	8:19	392	10	2	σημερον	8:19	20	σήμερον	Bᵃᵇ ᵐᵍ ˢᵘᵖ	addition	+	τον τε ουρανον και την γην		ok
+deut	8:19	392	10	2	σημερον	8:19	20	σήμερον	A	addition	+	τον τε ουρανον και την γην		ok
+deut	8:19	392	10	2	σημερον	8:19	20	σήμερον	F	addition	+	τον τε ουρανον και την γην		ok
+deut	8:20	392	11	1	Κυριος	8:20	7	Κύριος	Bᵃᵇ	addition	+	ο θ̅ς̅	(superscr)	ok
+deut	9:1	392	12	1	τουτον	9:1	8	τοῦτον	Bᵃ?ᵇ	omission	om	τουτον		ok
+deut	9:1	392	12	1	τουτον	9:1	8	τοῦτον	A	omission	om	τουτον		ok
+deut	9:1	392	12	1	τουτον	9:1	8	τοῦτον	F	omission	om	τουτον		ok
+deut	9:1	392	12	2	κληρονομησαι	9:1	10	κληρονομῆσαι	A	addition	pr	και		ok
+deut	9:2	392	13	1	{εὐμήκη}	9:2	6	εὐμήκη,	A	substitution		ευμηκεις		ok
+deut	9:2	392	13	2	οισθας	9:2	11	οἶσθας	A	substitution		ησθα		ok
+deut	9:2	392	13	2	οισθας	9:2	11	οἶσθας	F	substitution		οισθα		ok
+deut	9:2	392	13	3	συ 2°	9:2	13	σὺ	A	omission	om	συ	2°	ok
+deut	9:3	393	1	1	{προπορεύεται}	9:3	10	προπορεύεται	Bᵃᵇ	substitution		προπορευσεται		ok
+deut	9:3	393	1	1	{προπορεύεται}	9:3	10	προπορεύεται	A	substitution		προπορευσεται		ok
+deut	9:3	393	1	2	{καταναλίσκον}	9:3	15	καταναλίσκον	B	substitution		καταναλισκων		ok
+deut	9:3	393	1	2	{καταναλίσκον}	9:3	15	καταναλίσκον	A	substitution		καταναλισκων		ok
+deut	9:3	393	1	3	απο	9:3	24	ἀπὸ	Bᵃᵇ	substitution		προ		ok
+deut	9:3	393	1	3	απο	9:3	24	ἀπὸ	A	substitution		προ		ok
+deut	9:3	393	1	3	απο	9:3	24	ἀπὸ	F	substitution		προ		ok
+deut	9:3	393	1	4	προσ. σου 2°	9:3	25-26	προσώπου σου,	A	addition	+	και εξολεθρευσει αυτους		ok
+deut	9:3	393	1	4	προσ. σου 2°	9:3	25-26	προσώπου σου,	F	addition	+	και εξολεθρευσει αυτους		ok
+deut	9:3	393	1	5	{ἀπολεῖς}	9:3	28	ἀπολεῖς	A	substitution		απολει		ok
+deut	9:3	393	1	5	{ἀπολεῖς}	9:3	28	ἀπολεῖς	F	substitution		απολει		ok
+deut	9:3	393	1	6	αυτους 3°	9:3	29	αὐτοὺς	A	addition	+	εν ταχει		ok
+deut	9:3	393	1	6	αυτους 3°	9:3	29	αὐτοὺς	F	addition	+	εν ταχει		ok
+deut	9:4	393	2	1	{ἐξαναλῶσαι}	9:4	9	ἐξαναλῶσαι	B*	substitution		εξανηλωσαι		ok
+deut	9:4	393	2	1	{ἐξαναλῶσαι}	9:4	9	ἐξαναλῶσαι	Bᵃᵇ	agrees		εξαναλ.		ok
+deut	9:4	393	2	2	τα εθνη	9:4	14-15	τὰ ἔθνη	Bᵃᵇ	omission	om	τα		ok
+deut	9:4	393	2	3	απο	9:4	17	ἀπὸ	Bᵃᵇ	substitution		προ		ok
+deut	9:4	393	2	3	απο	9:4	17	ἀπὸ	A	substitution		προ		ok
+deut	9:4	393	2	3	απο	9:4	17	ἀπὸ	F	substitution		προ		ok
+deut	9:4	393	2	4	προσωπου	9:4	18	προσώπου,	A	addition	+	σου		ok
+deut	9:4	393	2	4	προσωπου	9:4	18	προσώπου,	F	addition	+	σου		ok
+deut	9:4	393	2	5	{τὴν δικαιοσύνην}	9:4	21-22	τὴν δικαιοσύνην	A	substitution		τας δικαιοσυνας		ok
+deut	9:4	393	2	5	{τὴν δικαιοσύνην}	9:4	21-22	τὴν δικαιοσύνην	F	substitution		τας δικαιοσυνας		ok
+deut	9:4	393	2	6	ταυτην	9:4	32	ταύτην.	A	addition	+	αλλα δια την ασεβειαν των εθνων τουτων κ̅ς̅ εξολεθρευσει αυτους προ προσωπου σου		ok
+deut	9:4	393	2	6	ταυτην	9:4	32	ταύτην.	F	addition	+	αλλα δια την ασεβειαν των εθνων τουτων κ̅ς̅ εξολεθρευσει αυτους προ προσωπου σου		ok
+deut	9:5	393	3	1	ουδε	9:5	6	οὐδὲ	A	substitution		και		ok
+deut	9:5	393	3	2	ασεβ.	9:5	22	ἀσέβειαν	A	substitution		ανομιαν		ok
+deut	9:5	393	3	2	ασεβ.	9:5	22	ἀσέβειαν	F	substitution		ανομιαν		ok
+deut	9:5	393	3	3	αυτου	9:5	37	αὐτοῦ	A	omission	om	αυτου		ok
+deut	9:5	393	3	3	αυτου	9:5	37	αὐτοῦ	F	omission	om	αυτου		ok
+deut	9:5	393	3	4	ωμοσεν	9:5	39	ὤμοσεν	A	addition	+	κ̅ς̅		ok
+deut	9:5	393	3	4	ωμοσεν	9:5	39	ὤμοσεν	F	addition	+	κ̅ς̅		ok
+deut	9:5	393	3	5	τω Αβρ. και τω Ισ. και τω Ιακ.	9:5	43-50	τῷ Ἀβραὰμ καὶ τῷ Ἰσαὰκ καὶ τῷ Ἰακώβ.	A	substitution		Αβρ. και Ισ. και Ιακ.		ok
+deut	9:5	393	3	5	τω Αβρ. και τω Ισ. και τω Ιακ.	9:5	43-50	τῷ Ἀβραὰμ καὶ τῷ Ἰσαὰκ καὶ τῷ Ἰακώβ.	F	substitution		Αβρ. και Ισ. και Ιακ.		ok
+deut	9:6	393	4	1	σημερον	9:6	3	σήμερον	A	omission	om	σημερον		ok
+deut	9:6	393	4	2	ουχι	9:6	5	οὐχὶ	A	substitution		ου		ok
+deut	9:6	393	4	2	ουχι	9:6	5	οὐχὶ	F	substitution		ου		ok
+deut	9:6	393	4	3	σου 2°	9:6	13	σου	A	omission	om	σου	2°	ok
+deut	9:6	393	4	4	ταυτην	9:6	20	ταύτην	F	omission	om	ταυτην		ok
+deut	9:7	393	5	1	{ἐξήλθετε}	9:7	16	ἐξήλθετε	F	substitution		εξηλθατε		ok
+deut	9:7	393	5	2	εξ Αιγ.	9:7	17-18	ἐξ Αἰγύπτου	F	substitution		εκ γης Αιγ.		ok
+deut	9:7	393	5	3	και	9:7	19	καὶ	A	substitution		εως		ok
+deut	9:7	393	5	3	και	9:7	19	καὶ	F	substitution		εως		ok
+deut	9:8	393	6	1	εθυμωθη	9:8	7	ἐθυμώθη	A	addition	+	κ̅ς̅		ok
+deut	9:8	393	6	1	εθυμωθη	9:8	7	ἐθυμώθη	F	addition	+	κ̅ς̅		ok
+deut	9:9	393	7	1	{κατεγινόμην}	9:9	19	κατεγινόμην	B*	substitution		κατεγεινομην		ok
+deut	9:9	393	7	1	{κατεγινόμην}	9:9	19	κατεγινόμην	A	substitution		κατεγεινομην		ok
+deut	9:9	393	7	1	{κατεγινόμην}	9:9	19	κατεγινόμην	Bᵇ	agrees		κατεγιν.		ok
+deut	9:9	393	7	1	{κατεγινόμην}	9:9	19	κατεγινόμην	F	agrees		κατεγιν.		ok
+deut	9:9	393	7	2	{τεσσεράκοντα}	9:9	23	τεσσεράκοντα	Bᵃᵇ	substitution		τεσσαρακοντα	(bis: item 11 bis)	ok
+deut	9:9	393	7	2	{τεσσεράκοντα}	9:9	26	τεσσεράκοντα	Bᵃᵇ	substitution		τεσσαρακοντα	(bis: item 11 bis)	ok
+deut	9:11	393	7	2	{τεσσεράκοντα}	9:11	4	τεσσεράκοντα	Bᵃᵇ	substitution		τεσσαρακοντα	(bis: item 11 bis)	ok
+deut	9:11	393	7	2	{τεσσεράκοντα}	9:11	7	τεσσεράκοντα	Bᵃᵇ	substitution		τεσσαρακοντα	(bis: item 11 bis)	ok
+deut	9:10	393	8	1	Κυριος εμοι	9:10	3-4	Κύριος ἐμοὶ	A	substitution		μοι κ̅ς̅		ok
+deut	9:10	393	8	1	Κυριος εμοι	9:10	3-4	Κύριος ἐμοὶ	F	substitution		μοι κ̅ς̅		ok
+deut	9:10	393	8	2	γεγραμμενας	9:10	10	γεγραμμένας	A	addition	pr	τας		ok
+deut	9:10	393	8	3	εγεγραπτο	9:10	19	ἐγέγραπτο	A	substitution		επεγραπτο		ok
+deut	9:10	393	8	4	εν τω ορει	9:10	28-30	ἐν τῷ ὄρει	Aᵃ⁽ᵐᵍ⁾	addition	+	εκ μεσου του πυρος		ok
+deut	9:10	393	8	4	εν τω ορει	9:10	28-30	ἐν τῷ ὄρει	F	addition	+	εκ μεσου του πυρος		ok
+deut	9:10	393	8	5	{ἡμέρᾳ ἐκκλησίας}	9:10	31-32	ἡμέρᾳ ἐκκλησίας·	Aᵃ⁽ᵐᵍ⁾	agrees		ημερα εκκλησιας		ok
+deut	9:11	393	9	1	τεσσερακοντα 2°	9:11	7	τεσσεράκοντα	A	addition	pr	δια		ok
+deut	9:11	393	9	1	τεσσερακοντα 2°	9:11	7	τεσσεράκοντα	F	addition	pr	δια		ok
+deut	9:11	393	9	2	Κυριος εμοι	9:11	10-11	Κύριος ἐμοὶ	A	substitution		μοι κ̅ς̅		ok
+deut	9:11	393	9	2	Κυριος εμοι	9:11	10-11	Κύριος ἐμοὶ	F	substitution		μοι κ̅ς̅		ok
+deut	9:11	393	9	3	διαθηκης	9:11	18	διαθήκης.	A	addition	pr	της		ok
+deut	9:12	393	10	1	καταβηθι	9:12	7	κατάβηθι	A	addition	pr	και		ok
+deut	9:12	393	10	1	καταβηθι	9:12	7	κατάβηθι	F	addition	pr	και		ok
