@@ -51,6 +51,7 @@ import {
   NOT_GREEK_WITNESS,
   normalizeOcr,
   ownToCommon,
+  ownVerses,
   parseApparatus,
   ROWS_HEADER,
   type Status,
@@ -1675,7 +1676,8 @@ function cmdApparatusDone(book: string, leafS: string): void {
   const file = loadApparatus(info, leaf);
   // (round 7) what check/data runs: the parse, then the schema (1 Chr 12:40,
   // a `]` misprinted for `)`, parsed to a reading with no words or witness)
-  const schema = file.problems.length ? [] : apparatusProblems([apparatusPath(info, leaf)], false);
+  // (round 8: and the collated check, so done refuses what check/data does, ps 319)
+  const schema = file.problems.length ? [] : apparatusProblems([apparatusPath(info, leaf)]);
   for (const p of file.problems) say(`fail: ${p}`);
   for (const p of schema) say(`fail: ${p}`);
   if (file.lines.length === 0) say("fail: no notes yet: write them below the header");
@@ -1695,7 +1697,6 @@ function cmdApparatusDone(book: string, leafS: string): void {
     say(
       `warning: no # collated line: read the margin siglum beside the first apparatus line and set it, ${SWETE} apparatus collated ${book} ${leaf} SIGLA`
     );
-  for (const p of uncollated(book, file)) say(`warning: ${p}`);
   writeFile(path, setHeaderLine(readText(path), "done", `# done ${today()} ${APPARATUS_METHOD}`));
   say(`${path} stamped done. Next: ${SWETE} apparatus status ${book}`);
 }
@@ -1847,6 +1848,7 @@ function cmdApparatusStatus(book: string): void {
 function sweteVerses(info: Info): {
   verses: Map<string, string>;
   common: Map<string, readonly CommonWord[]> | null;
+  starts: Map<string, number[]>;
 } {
   const pages = presentPages(info);
   const own = pages.map(([leaf, page]): LeafPage => [
@@ -1858,9 +1860,10 @@ function sweteVerses(info: Info): {
   ]);
   const pairs = (rows: readonly VerseRow[]) =>
     rows.map(([c, v, t]): [string, string] => [`${c}:${v}`, t]);
-  const ownRows = pairs(bookVerses(own)[0]);
+  // (a number Swete prints twice keyed apart, its second printing c:v#2)
+  const { rows: ownRows, starts } = ownVerses(own);
   const commonRows = pairs(englishNumbering(bookVerses(pages)[0], versification(info.book)));
-  return { verses: new Map(ownRows), common: ownToCommon(ownRows, commonRows) };
+  return { verses: new Map(ownRows), common: ownToCommon(ownRows, commonRows), starts };
 }
 
 function cmdApparatusRows(book: string): void {
@@ -1873,12 +1876,12 @@ function cmdApparatusRows(book: string): void {
     .sort((a, b) => a - b)
     .map((leaf): [number, ApparatusFile] => [leaf, loadApparatus(info, leaf)])
     .filter(([, f]) => f.done !== null);
-  const { verses, common } = sweteVerses(info);
+  const { verses, common, starts } = sweteVerses(info);
   if (common === null)
     say(
       `warning: ${book}'s words do not line up between Swete's own numbers and the common ones; the common column repeats his own`
     );
-  const { rows, status } = apparatusRows(book, leaves, verses, common);
+  const { rows, status } = apparatusRows(book, leaves, verses, common, starts);
   const file = `${ROOT}/apparatus/${nnOf(book)}-${book}.tsv`;
   if (writeFile(file, ROWS_HEADER + "\n" + rows.map((r) => r.join("\t") + "\n").join("")))
     say(`wrote ${file}`);
@@ -1909,8 +1912,8 @@ function cmdApparatusCheck(book: string, leafS: string): void {
   const info = bookInfo(book);
   const leaf = leafNumber(leafS);
   const file = loadApparatus(info, leaf);
-  const { verses, common } = sweteVerses(info);
-  const { rows, status } = apparatusRows(book, [[leaf, file]], verses, common);
+  const { verses, common, starts } = sweteVerses(info);
+  const { rows, status } = apparatusRows(book, [[leaf, file]], verses, common, starts);
   say(ROWS_HEADER);
   for (const r of rows) say(r.join("\t"));
   const schema = file.problems.length ? [] : apparatusProblems([apparatusPath(info, leaf)]);

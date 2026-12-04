@@ -6,7 +6,7 @@
 // is in data/sources/swete/README.md ("The apparatus"). Pure functions: the
 // commands are `npm run gsb:swete -- apparatus ...` (./swete-cli.ts).
 
-import { type Box, baseLetters, type OcrLine } from "./swete.js";
+import { type Box, baseLetters, bookVerses, type LeafPage, type OcrLine } from "./swete.js";
 
 /** One reading of a note: an operator, the words printed, the witnesses that read them, and marks. */
 export interface Reading {
@@ -21,6 +21,13 @@ export interface Reading {
    * the index of the printed lemma word it stands for.
    */
   readonly at?: number;
+  /**
+   * A reading with no witness in a note with its own lemma that another
+   * note follows (3 Kgdms 11:5 `Μωαβ (...)] + εν τω ορει ... (λ sup ras Aᵃ)
+   * | ...`): Swete leaves its witness unstated; one row, no witness, the
+   * status `unattributed` (round 8).
+   */
+  readonly unattributed?: true;
 }
 
 /** One note: the lemma as printed (or supplied by us, `{...}`), the witnesses printed with it, its readings. */
@@ -80,7 +87,9 @@ const LOWER = String.raw`(?:[A-Z𝐴-𝑍]|ℵ|[ΓΔΘΛΠ]|[0-9]{2,3}|[chilmprv
 // A comma joins two correctors of one manuscript: ℵᶜ·ᵃ,ᶜ·ᵇ (Isa leaf 150).
 // Superscript parentheses are printed (Bᵃ⁽ᵛⁱᵈ⁾ᵇ, F¹⁽ᵐᵍ⁾), and a space inside
 // one superscript (`Bᵃᵇ ᵐᵍ`, Swete's "ab mg").
-const MOD = String.raw`(?:[*?·¹²³⁰-⁹⁽⁾]|\p{Lm}|,(?=\p{Lm})| (?=[\p{Lm}⁽¹²³])|(?<=\p{Lm}) (?=\*))*`;
+// (round 8: a comma and a space, `ℵᶜ·ᵃ, ᶜ·ᵇ ᵐᵍ ⁱⁿᶠ` (esth 800), and a doubt
+// spaced between two hands, `B¹ ? ᵃ?`)
+const MOD = String.raw`(?:[*?·¹²³⁰-⁹⁽⁾]|\p{Lm}|, ?(?=\p{Lm})| (?=[\p{Lm}⁽¹²³])| (?=\? \p{Lm})|(?<=\p{Lm}) (?=\*))*`;
 const siglumRx = (lower: boolean) => new RegExp(`${lower ? LOWER : UPPER}${MOD}`, "gu");
 const siglaRx = (lower: boolean) => new RegExp(`^(?:${lower ? LOWER : UPPER}${MOD})+$`, "u");
 
@@ -169,6 +178,13 @@ const siglaOf = (lower: boolean): Sigla => {
 function hands(s: string): string[] {
   const m = /^((?:[0-9]{2,3}|\P{M}))(.*)$/su.exec(s) as RegExpExecArray;
   const [, base, mods] = m;
+  // (round 8) two hands printed apart in one superscript, each a witness:
+  // spaced (`ℵ¹ ᶜ·ᵃ`, `B¹ ? ᵃ?`, `Aᵃ? ᵇ?`), with `et` (`ℵᶜ·ᵃ ᵉᵗ ᶜ·ᶜ`, `B* ᵉᵗ
+  // ᵇ ᵛⁱᵈ`) or a comma (`ℵᶜ·ᵃ,ᶜ·ᵇ`, `ℵᶜ·ᵃ, ᶜ·ᵇ ᵐᵍ ⁱⁿᶠ`); set close they
+  // agree and stay one (`Bᵃᵇ`, `B¹ᵇ`)
+  // (a comma only before a whole corrector, `ᶜ·ᵇ`: esth 1:12 `ℵᶜ,ᵃ ᵐᵍ` is one)
+  const apart = mods.split(/, ?(?=ᶜ·|[¹²³])| ᵉᵗ (?=[ᵃᵇᶜ¹²³])| (?=[ᵃᵇᶜ¹²³])/u);
+  if (apart.length > 1) return apart.flatMap((x) => hands(base + x.replace(/ \?$/u, "?")));
   const two =
     /^(\*(?:\?|⁽[^⁾]*⁾|ᵛⁱᵈ| )*)([ᵃᵇᶜ¹²³].*)$/u.exec(mods) ?? /^([¹²³]\?)([ᵃᵇᶜ].*)$/u.exec(mods);
   return two ? [base + two[1].trimEnd(), ...hands(base + two[2])] : [s];
@@ -189,10 +205,23 @@ function tokens(s: string): string[] {
   // (a quoted remark, straight or curly, is one token, `"εις saltem ει"`;
   // a bracket of several words is a remark unless letters follow it:
   // `[τη ημε]ρα` is words)
-  const rx = /"[^"]*"|“[^”]*”|‘[^’]*’|\([^)]*\)|\[[^\]\s]* [^\]]*\](?![^\s|])|[^\s(]+/gu;
+  // (a group may hold one more, Joel 2:17 `(καταρξε (-ξαι ℵᶜ·ᵇ) αυτων ℵᶜ·ᵃ, ᶜ·ᵇ)`, round 8)
+  const rx =
+    /"[^"]*"|“[^”]*”|‘[^’]*’|\((?:[^()]|\([^()]*\))*\)|\[[^\]\s]* [^\]]*\](?![^\s|])|[^\s(]+/gu;
   // a doubtful restoration in brackets set close to the letters before it
   // (num 21:16 `συναγαγ—|[συναγαγειν ?]`) is a remark of its own
-  for (const tok of s.replace(/(?<=\S)(\[[^\]\s]* \?\])/gu, " $1").match(rx) ?? []) {
+  const all = s.replace(/(?<=\S)(\[[^\]\s]* \?\])/gu, " $1").match(rx) ?? [];
+  for (const [k, tok] of all.entries()) {
+    // a doubt spaced between two hands, `B¹ ? ᵃ?` (round 8): one siglum
+    if (
+      tok === "?" &&
+      out.length > 0 &&
+      /[\p{Lm}¹²³*]$/u.test(out[out.length - 1]) &&
+      /^\p{Lm}/u.test(all[k + 1] ?? "")
+    ) {
+      out.push(`${out.pop() as string} ?`);
+      continue;
+    }
     // A bracket of Greek words with no Latin is letters a manuscript has
     // lost, words (gen 24:33 `ο]υ μη [φαγω εως του] λα..`); a remark has
     // Latin (`[ν superscr]`, `[sic]`).
@@ -204,7 +233,8 @@ function tokens(s: string): string[] {
     // `Bᵃᵇ ᵐᵍAF`, `Bᵃᵇ ⁽ᵛⁱᵈ⁾AF`, `Bᵃ ᵐᵍ ⁱⁿᶠA` (the raised letters join the
     // siglum before, the rest are sigla of their own).
     const close =
-      /^([\p{Lm}⁽⁾¹²³?·*]*[\p{Lm}⁽¹²³][\p{Lm}⁽⁾¹²³?·*]*)((?:[A-Z𝐴-𝑍ℵΓΔΘΛΠ]|[0-9]{2,3}).*)$/u.exec(
+      // (a comma inside, Zeph 3:15 `ℵᶜ·ᵃ ⁽ᵛⁱᵈ⁾,ᶜ·ᵇA`: A is its own)
+      /^([\p{Lm}⁽⁾¹²³?·*,]*[\p{Lm}⁽¹²³][\p{Lm}⁽⁾¹²³?·*,]*)((?:[A-Z𝐴-𝑍ℵΓΔΘΛΠ]|[0-9]{2,3}).*)$/u.exec(
         tok
       );
     if (close && out.length > 0) out.push(`${out.pop() as string} ${close[1]}`);
@@ -286,7 +316,23 @@ const witnessAt = (toks: readonly string[], i: number, sg: Sigla) =>
   !(
     /^[0-9]+$/.test(toks[i]) &&
     (/^(?:lit|vel|circ)/.test(toks[i + 1] ?? "") || toks[i - 1] === "vel" || verseAt(toks, i))
-  );
+  ) &&
+  !placeAt(toks, i);
+
+/**
+ * Whether TOKS[I] is a place, never a siglum (round 8): a chapter's Roman
+ * numeral or a verse after `usque` or `ad` (`usque XX 14`, `usque ad XVI
+ * 21`, `usque 19`), a verse after `cf.` (`(cf. 21 : om A)`), `post` or
+ * `ante` (Joel 2:18 `post 18 dist B`, a division after the verse).
+ */
+const placeAt = (toks: readonly string[], i: number): boolean =>
+  (/^(?:[0-9]+|[IVXLC]+)$/u.test(toks[i]) &&
+    /^(?:usque|ad|cf\.?|post|ante)$/u.test(toks[i - 1] ?? "")) ||
+  // (a gap to another chapter, Ps 65:20 `ος ουκ...LXVIII 3 υποστασις`)
+  (/^[IVXLC]{2,}$/u.test(toks[i]) &&
+    /(?:\.{2,}|…|—)$/u.test(toks[i - 1] ?? "") &&
+    /^[0-9]+$/u.test(toks[i + 1] ?? "")) ||
+  (/^[0-9]+$/u.test(toks[i]) && i > 0 && /^[IVXLC]+$/u.test(toks[i - 1]) && placeAt(toks, i - 1));
 
 /**
  * Whether TOKS[I], a number, is a verse after `item` or `ita` (`item 14`,
@@ -299,11 +345,27 @@ function verseAt(toks: readonly string[], i: number): boolean {
   return /^(?:\(?(?:item|ita)|:)$/.test(toks[j] ?? "");
 }
 
+/** The parts of codex ℵ Swete names (`Cod Sin-Petr`, `Cod Frid-Aug`): not versions. */
+const CODEX_PART = /^(?:Sin-Petr|Frid-Aug)$/u;
+/** Latin of a witness lacking the text, resuming it, or not legible there (`hiat C`, `de C non liq`). */
+const LACUNA =
+  /^(?:hiat|deest|desunt|periit|perier|hactenus|inc|liq|superest|supersunt|legi|perobscura|extersa|absciss[ae]?|desiderantur|evan|liquet)$/u;
+
 /** Latin words after which Swete names a place in our text: `συ post ενποιη A`, `usque Ισραηλ 2°`. */
 // (round 7: `forte`, an alternative reading Swete offers, `Ιοδ vel forte Ιολ
 // B?`; `pro`, letters written for others, `Δ pro Λ B*`, `pro χ 2° ω B*`;
 // `inter`, a place inside a word, `inter με et τρων ins ...`)
-const NAMING: ReadonlySet<string> = new Set(["post", "ante", "usque", "forte", "pro", "inter"]);
+// (round 8: `ab`, where a lacuna begins, Ps 34:1-2 `omnia perier in U ab
+// αδ[ικουντας] usque ...`)
+const NAMING: ReadonlySet<string> = new Set([
+  "post",
+  "ante",
+  "usque",
+  "forte",
+  "pro",
+  "inter",
+  "ab",
+]);
 
 /**
  * The note parts of NOTE's tokens after `]` (or the whole note without one):
@@ -320,7 +382,19 @@ function readings(
   sg: Sigla,
   lemma: readonly string[] = []
 ): Reading[] {
-  let toks = given;
+  // (round 8) `in X` before a remark of X's that names no other witness
+  // (`in C superest tantum σσευσεν ...`, `quae seq in A vix possunt legi usque
+  // 19`): X is the witness of the remark, read as printed after it
+  const k0 = given.findIndex(
+    (t, i) =>
+      t === "in" &&
+      witnessAt(given, i + 1, sg) &&
+      // (or the letters it keeps first, Job 31:23 `(in C σω tantum superest)`)
+      (/^[a-z]/u.test(given[i + 2] ?? "") ||
+        (i + 2 < given.length && given.slice(i + 2).some((x) => LACUNA.test(x)))) &&
+      !given.some((_, j) => j > i + 1 && witnessAt(given, j, sg))
+  );
+  let toks = k0 < 0 ? given : [...given.slice(0, k0 + 1), ...given.slice(k0 + 2), given[k0 + 1]];
   type Open = {
     op: Reading["op"];
     words: string[];
@@ -439,7 +513,44 @@ function readings(
       j++;
     return j < toks.length && witnessAt(toks, j, sg);
   };
+  /**
+   * Whether TOKS[I] starts a remark that a witness lacks or resumes the
+   * text, or cannot be read, with that witness after it (round 8: `hiat
+   * C`, `de C non liq`, `cett desunt in U usque XX 14`, `quae seq
+   * perobscura sunt in usque 19 inc A`): the remark is that witness's alone.
+   */
+  const lacunaRun = (i: number) => {
+    if (
+      !/^[a-z]+\.?$/u.test(toks[i]) ||
+      /^(?:et|sed|hab|corr|sine|bis|ter|item|ita|om|pr)$/u.test(toks[i])
+    )
+      return false;
+    let j = i;
+    while (
+      j < toks.length &&
+      !witnessAt(toks, j, sg) &&
+      toks[j] !== "|" &&
+      !citesWitness(toks[j], sg)
+    )
+      j++;
+    if (j >= toks.length || !witnessAt(toks, j, sg)) return false;
+    let k = j + 1;
+    while (k < toks.length && /^[a-z]+\.?$/u.test(toks[k])) k++;
+    return toks.slice(i, k).some((t) => LACUNA.test(t));
+  };
+  // `... (sed in ι parva ras latet inferius)` after a witness, with no
+  // witness after: one remark of that witness (round 8: `Σαρ. B¹ ᵃ ᵛⁱᵈ sed
+  // σ superscr post α`, 1 Chr 22:8 `εποι B¹ sed in ι ...`)
+  let tail: { to: Open; marks: string[] } | null = null;
+  // an ending in a group inside a reading, of a hand that also reads the
+  // rest (Joel 2:17 `(καταρξε (-ξαι ℵᶜ·ᵇ) αυτων ℵᶜ·ᵃ, ᶜ·ᵇ)`): that hand
+  // reads the word with the ending, round 8
+  const endings: { to: Open; at: number; r: Reading }[] = [];
   toks.forEach((printed, i) => {
+    if (tail !== null) {
+      tail.marks.push(printed);
+      return;
+    }
     const c = cur as Open | null;
     const ended = c !== null && c.witnesses.length > 0;
     // A bracket with a witness among a reading's sigla is a group like a
@@ -450,7 +561,25 @@ function readings(
     const t = bracket ? `(${printed.slice(1, -1)})` : printed;
     const wasNaming = naming;
     naming = false;
-    if (/^\([0-9]+\)$/.test(t) && GREEK.test(toks[i + 1] ?? "")) {
+    if (
+      // (and `postea`, `mox`: what a hand did later, Job 13:24 `(σοι ℵᶜ·ᵃ
+      // postea restit σου)`, or words before it, 20:23 `ει 2° postea revoc`)
+      (/^(?:sed|postea|mox)$/u.test(t) ||
+        toks.slice(i + 1).some((x) => /^(?:postea|mox)$/u.test(x))) &&
+      ended &&
+      i + 1 < toks.length &&
+      !toks.some((_, j) => j > i && witnessAt(toks, j, sg))
+    ) {
+      tail = { to: c, marks: [t] };
+    } else if (t === "οι" && /^ο[′'ʹ]$/u.test(toks[i + 1] ?? "")) {
+      // (round 8) Q's margin naming the Seventy, `οι ο′ ου σ. Qᵐᵍ` (Hos
+      // 4:14): an attribution, a mark of the reading, never its words
+      (c === null || ended ? fresh("") : c).marks.push(`${t} ${toks[i + 1]}`);
+      naming = true;
+      namedBy = "οι";
+    } else if (wasNaming && namedBy === "οι" && /^ο[′'ʹ]$/u.test(t)) {
+      // (its ο′, taken with οι)
+    } else if (/^\([0-9]+\)$/.test(t) && GREEK.test(toks[i + 1] ?? "")) {
       // `+ (26) και απηλθεν ...`: a verse number printed inside a reading
       (c ?? fresh("")).marks.push(t);
     } else if (/^\(.+\)$/u.test(t) && sg.is(t.slice(1, -1))) {
@@ -477,7 +606,26 @@ function readings(
       const part = c !== null && !ended && c.op === "" && c.words.length > 0;
       // `pr σεμιδαλις Bᵃ?F (om B*ᵛⁱᵈA)`: they lack the addition, so read our text
       const added = c !== null && (c.op === "pr" || c.op === "+");
-      const inner = readings(tokens(t.slice(1, -1)), where, problems, sg, lemma);
+      const inner = itemsForAll(readings(tokens(t.slice(1, -1)), where, problems, sg, lemma));
+      // `και παρακαλουντας (ita et R) και ... ℵᶜ·ᵃ` (Ps 68:21): R reads the
+      // words so far too
+      if (
+        c !== null &&
+        !ended &&
+        c.words.length > 0 &&
+        inner.length === 1 &&
+        inner[0].words.length === 0 &&
+        inner[0].marks[0] === "ita"
+      ) {
+        out.push({
+          op: c.op,
+          words: [...c.words],
+          witnesses: [...inner[0].witnesses],
+          marks: [...inner[0].marks],
+        });
+        cur = c;
+        return;
+      }
       // `του πατρος (π..F) σου AF` (num 18:1): what a witness shows of the
       // reading's word before it, a mark on the reading
       const last = c?.words.at(-1);
@@ -494,6 +642,9 @@ function readings(
         )
       ) {
         (c as Open).marks.push(t);
+        for (const r of inner)
+          if (/^-/u.test(r.words[0]))
+            endings.push({ to: c as Open, at: (c as Open).words.length - 1, r });
         return;
       }
       out.push(
@@ -554,6 +705,8 @@ function readings(
             r.op === "" &&
             (r.words.length === 1 || r.words.some((w) => /\.\.|…/u.test(w))) &&
             !r.marks.includes("hab") &&
+            // (but not a mark on the added word, Nah 2:2 `pr το Q* (improb το Qᵃ)`)
+            !r.marks.some((m) => REMARK.test(m)) &&
             !r.words.some((w) => lemma.some((l) => sameWord(w, l)));
           return {
             op: lacks ? "" : shows ? (c as Open).op : r.op,
@@ -575,9 +728,33 @@ function readings(
     } else if (t === "om" || t === "pr" || t === "+") {
       // `επι των sup ras et pr και επιθησει Aᵃ` (exod 30:10): two
       // statements of one witness joined by `et`; the first waits for it
-      if (c !== null && !ended && c.marks.at(-1) === "et" && c.words.length > 0)
+      // (round 8: or `dein`, `mox`, Latin after it: 4 Kgdms 15:35 `ζ superscr
+      // dein om εθ. και (1°) Bᵃᵛⁱᵈ`, Song 3:4 `pr ... ειπεν: mox in txt pr
+      // ευρουσα αυτον ℵ`)
+      const join =
+        c === null ? -1 : c.marks.map((m) => /^(?:et|dein|mox)$/u.test(m)).lastIndexOf(true);
+      if (
+        c !== null &&
+        !ended &&
+        // (or a remark of the same witness: Song 5:2 `(unc incl et pr ο νυμφιος ℵ¹)`)
+        (c.words.length > 0 || join > 0) &&
+        join >= 0 &&
+        c.marks.slice(join + 1).every((m) => /^[a-z]+\.?$/u.test(m))
+      )
         pending = [...pending, c];
-      fresh(t);
+      // `(hab pr αι ℵᶜ·ᵃ [superscr] A)` (2 Esd 16:17): what they have is an addition
+      if (
+        c !== null &&
+        c.op === "" &&
+        c.words.length === 0 &&
+        c.witnesses.length === 0 &&
+        c.marks.length > 0 &&
+        // (or a remark that names a place, 2 Chr 28:18 `(cf. 21 : om A)`)
+        // (or `cett om`, the rest left out: Job 16:19 `cett om ℵ* usque XVII 12`)
+        (c.marks.every((m) => m === "hab" || m === "cett") || (c.marks[0] === "cf." && join < 0))
+      )
+        c.op = t;
+      else fresh(t);
     } else if (t.startsWith("+") && GREEK.test(t)) {
       // `+και` printed without a space
       fresh("+").words.push(t.slice(1));
@@ -587,12 +764,16 @@ function readings(
       if (!(i + 1 < toks.length && witnessAt(toks, i + 1, sg))) pending = [];
     } else if (
       NOT_GREEK_WITNESS.test(t) &&
-      (/^[A-Z]/.test(t) || THREE_LABEL.test(t) || threeAt(toks, i, lemma))
+      (/^[A-Z]/.test(t) || THREE_LABEL.test(t) || threeAt(toks, i, lemma)) &&
+      // (round 8) the two parts of codex ℵ named in a remark, `hactenus Cod
+      // Sin-Petr`, `inc Cod Frid-Aug` (1 Chr 11:22): not a version
+      !(t === "Cod" && CODEX_PART.test(toks[i + 1] ?? "")) &&
+      !(CODEX_PART.test(t) && toks[i - 1] === "Cod")
     ) {
       problems.push(
         `${where}: ${t} is not a Greek manuscript: drop the citation (rule 21) and record it with apparatus flag ... 'dropped: ...'`
       );
-    } else if (wasNaming && (GREEK.test(t) || OCC.test(t))) {
+    } else if (wasNaming && namedBy !== "οι" && (GREEK.test(t) || OCC.test(t))) {
       // `post καρδιαν A`, `hiat F ... usque Ισραηλ 2°`: a place named, a mark
       // (after `pro`, one: `pro χ 2° ω B*`, ω is B*'s)
       naming = namedBy !== "pro";
@@ -644,7 +825,7 @@ function readings(
       // reading's witnesses, before words with a witness of their own, is
       // that witness's remark
       // (`Ιεμενι A hiat R`: R lacks the text, a reading of its own)
-      const lacks = ended && (t === "hiat" || t === "deest");
+      const lacks = ended && lacunaRun(i);
       const own =
         lacks ||
         (ended &&
@@ -654,11 +835,63 @@ function readings(
       (own ? fresh("") : (c ?? fresh(""))).marks.push(t);
     }
   });
+  for (const { to, at, r } of endings) {
+    const own = r.witnesses.filter((w) => to.witnesses.includes(w));
+    if (own.length === 0 || own.length === to.witnesses.length) continue;
+    to.witnesses = to.witnesses.filter((w) => !own.includes(w));
+    out.splice(out.indexOf(to) + 1, 0, {
+      ...to,
+      words: to.words.map((w, k) => (k === at ? ending(r.words[0], w) : w)),
+      witnesses: own,
+    });
+  }
+  // (a second statement of a witness that has the text, with none of its
+  // own: Obad 1:4 `(hab Qᵃ om ανα ut vid)`, a mark of what Qᵃ has)
+  for (const [k, r] of [...out.entries()].reverse())
+    if (
+      k > 0 &&
+      r.witnesses.length === 0 &&
+      out[k - 1].witnesses.length > 0 &&
+      out[k - 1].marks.includes("hab") &&
+      out[k - 1].words.length === 0
+    ) {
+      out[k - 1].marks.push([r.op, ...r.words, ...r.marks].filter((x) => x !== "").join(" "));
+      out.splice(k, 1);
+    }
+  const done = tail as { to: Open; marks: string[] } | null;
+  if (done !== null) done.to.marks.push(done.marks.join(" "));
   for (const r of out) {
     if (r.witnesses.length === 0 && !r.marks.some((m) => /^\([0-9]+°\)$/.test(m)))
       problems.push(`${where}: a reading with no witness: ${r.words.join(" ")}`);
   }
-  return out;
+  // (round 8) the copy written twice taken out again (4 Kgdms 15:35
+  // `εθυσιαζεν και bis scr B* ...: ... dein om εθ. και (1°) Bᵃᵛⁱᵈ`): the
+  // corrector leaves our text
+  const twice = out.find((r) => r.marks.some((m, i) => m === "bis" && r.marks[i + 1] === "scr"));
+  return out.map((r) =>
+    twice !== undefined &&
+    r.op === "om" &&
+    r.marks.some((m) => /^\([12]°\)$/u.test(m)) &&
+    r.words.length > 0 &&
+    r.words.every((w, k) => twice.words[k] !== undefined && sameWord(w, twice.words[k]))
+      ? { ...r, op: "" as const, words: [], marks: ["om", ...r.words, ...r.marks] }
+      : r
+  );
+}
+
+/**
+ * An `item` list ending a parenthesized group is of every reading in it
+ * (3 Kgdms 16:5 `ουκ (ουχ B* ουκ Bᵃᵇ: item 14, 20, 27) ιδου]`: B* reads ουχ
+ * at 14, 20 and 27 too), round 8.
+ */
+function itemsForAll(rs: Reading[]): Reading[] {
+  const last = rs.at(-1);
+  const k = last?.marks.indexOf("item") ?? -1;
+  if (last === undefined || k < 0) return rs;
+  const list = last.marks.slice(k);
+  return rs.map((r) =>
+    r === last || r.marks.includes("item") ? r : { ...r, marks: [...r.marks, ...list] }
+  );
 }
 
 /**
@@ -694,9 +927,12 @@ const citesWitness = (t: string, sg: Sigla) => {
 function omFirst(toks: readonly string[], sg: Sigla): readonly string[] {
   const j = toks.indexOf("om");
   const before = toks.slice(0, j);
+  // (and a gap, round 8: 1 Chr 11:18 `και διερρηξαν...πυλη om ℵ*`)
   return j > 0 &&
     GREEK.test(toks[0]) &&
-    before.every((t) => (GREEK.test(t) && !/^[([]/u.test(t) && !sg.is(t)) || OCC.test(t))
+    before.every(
+      (t) => (GREEK.test(t) && !/^[([]/u.test(t) && !sg.is(t)) || OCC.test(t) || isGap(t)
+    )
     ? ["om", ...before, ...toks.slice(j + 1)]
     : toks;
 }
@@ -733,7 +969,13 @@ function addFirst(s: string, sg: Sigla): string | null {
     !s.startsWith("{") &&
     lemmaEnd(s) < 0 &&
     GREEK.test(toks[0]) &&
-    before.every((t) => (GREEK.test(t) && !/^[([]/u.test(t) && !sg.is(t)) || OCC.test(t))
+    // (and a spelling with its witness, Hab 1:6 `Χαλδαιους (-δεους ℵ) + ... AQ`)
+    before.every(
+      (t, k) =>
+        (GREEK.test(t) && !/^[([]/u.test(t) && !sg.is(t)) ||
+        OCC.test(t) ||
+        (k > 0 && citesWitness(t, sg))
+    )
     ? `${before.join(" ")}] ${toks.slice(j).join(" ")}`
     : null;
 }
@@ -760,6 +1002,14 @@ function pieces(text: string, sg: Sigla): string[] {
   // 27:21 `αυτον AF|εναντιον]`) separates them, and a stroke set close on
   // one side only (num 338 `F |Ιαχειρανει]`, `Ζαραι F|{Σαουλεί}`)
   const spaced = text
+    // (round 8) a gap printed with spaces, Job 32:12 `ανταποκρινομενος . . . υμων`
+    .replace(/(?<=\s)\. \. \.(?=\s|$)/gu, "...")
+    // (round 8) a stroke set close after a siglum, then a space: a separator
+    // (Job 33:26 `ευξετε A| και δεκτα αυτω εσται] ...`; not `A|ραβωθ`)
+    .replace(/(?<=[A-Z𝐴-𝑍ℵ¹²³*?\p{Lm}])\|(?=\s)/gu, " |")
+    // the Psalms' stichometry printed after the last note (`σε] σοι A — Stich
+    // 44 BA 42 ℵ 41 R`, round 8): a note of its own, its numbers counts
+    .replace(/(?<=\S) (?=— ?Stich )/gu, " | ")
     // two witnesses joined by `+` (gen 32:24 `𝐷+𝐷ˢⁱˡ`, 36:23 `𝐷 (+ 𝐷ˢⁱˡ)`):
     // each its own
     .replace(/(?<=[A-Z𝐴-𝑍ℵ¹²³*?\p{Lm}])\+(?=[A-Z𝐴-𝑍ℵ])/gu, " ")
@@ -822,6 +1072,35 @@ const depth = (s: string) =>
   Array.from(s).reduce((d, c) => (c === "(" ? d + 1 : c === ")" ? Math.max(0, d - 1) : d), 0);
 
 /**
+ * Swete's `]` misprinted for `)` (round 8): a `]` inside a `(` still open
+ * after `closeRaised`, with no `[` to close (1 Chr 12:40 `om των ημιονων
+ * και επι A* (hab sup ras et in mg Aᵃ]`), read as `)`.
+ */
+function bracketParen(given: string): string {
+  let paren = 0;
+  let square = 0;
+  return Array.from(given, (c, i) => {
+    if (c === "(") paren++;
+    else if (c === ")") {
+      // (and a `)` with none open is dropped: Job 20:19 `... superscr ε vel σ
+      // C?)`, 1 Chr `hab ℵᶜ·ᵃ ᵐᵍ)`)
+      if (paren === 0) return "";
+      paren--;
+    } else if (c === "[") square++;
+    else if (c === "]") {
+      if (square > 0) square--;
+      // (only where the note ends there: 1 Chr 7:7 `Ουρει (Ουρι A,] pr και
+      // ...` is a lemma whose `)` is misprinted a comma)
+      else if (paren > 0 && /^\s*(?:\||$)/u.test(given.slice(i + 1))) {
+        paren--;
+        return ")";
+      }
+    }
+    return c;
+  }).join("");
+}
+
+/**
  * Swete's raised `⁽ᵐᵍ⁾` that also closes an outer parenthesis (deut 18:22
  * `om εκεινος 2° A* (hab A¹?ᵃ?⁽ᵐᵍ⁾ F | ...`, one closing mark printed): a
  * `(` nothing closes ends at the first raised `⁾` after it that ends a word.
@@ -857,7 +1136,7 @@ function strokeLemma(s: string, sg: Sigla): string {
 
 /** Parse one entry line's notes (the text after its ref). */
 function parseNotes(text: string, where: string, problems: string[], sg: Sigla): Note[] {
-  const ps = pieces(closeRaised(text), sg);
+  const ps = pieces(bracketParen(closeRaised(text)), sg);
   return ps.flatMap((raw, i): Note[] => {
     const local: string[] = [];
     const notes = parseNote(raw, `${where} note ${i + 1}`, local, sg);
@@ -871,10 +1150,40 @@ function parseNotes(text: string, where: string, problems: string[], sg: Sigla):
         n.readings.length > 0 &&
         n.readings.every((r) => r.witnesses.length === 0)
     );
-    problems.push(
-      ...local.filter((p) => !(silent.some(Boolean) && p.includes("a reading with no witness")))
+    // (round 8) some readings of such a note with no witness, the rest with
+    // their own: those readings alone are unattributed
+    const lone = (n: Note, r: Reading) =>
+      i < ps.length - 1 &&
+      n.lemma.length > 0 &&
+      !n.ours &&
+      r.witnesses.length === 0 &&
+      !r.marks.some((m) => /^\([0-9]+°\)$/.test(m));
+    const quiet = new Set(
+      notes.flatMap((n) =>
+        n.readings
+          .filter((r) => lone(n, r))
+          .map((r) => `a reading with no witness: ${r.words.join(" ")}`)
+      )
     );
-    return notes.map((n, k) => (silent[k] ? { ...n, unattributed: true } : n));
+    problems.push(
+      ...local.filter(
+        (p) =>
+          !(silent.some(Boolean) && p.includes("a reading with no witness")) &&
+          ![...quiet].some((q) => p.endsWith(q))
+      )
+    );
+    return notes.map((n, k) =>
+      silent[k]
+        ? { ...n, unattributed: true }
+        : n.readings.some((r) => lone(n, r))
+          ? {
+              ...n,
+              readings: n.readings.map((r) =>
+                lone(n, r) ? { ...r, unattributed: true as const } : r
+              ),
+            }
+          : n
+    );
   });
 }
 
@@ -890,7 +1199,26 @@ function parseNote(raw: string, at: string, problems: string[], sg: Sigla): Note
       const rs = tokens(stich[1]).reduce<Reading[]>((acc, t) => {
         if (/^[0-9]+$/.test(t))
           return [...acc, { op: "", words: [t], witnesses: [], marks: ["Stich"] }];
+        // (a corrector's count in parentheses, Ps 13:7 `14 A* (17 Aᵃ)`, round 8)
+        const own = /^\(([0-9]+) (\S+)\)$/u.exec(t);
+        if (own && sg.is(own[2]))
+          return [
+            ...acc,
+            { op: "", words: [own[1]], witnesses: sg.split(own[2]), marks: ["Stich"] },
+          ];
         const last = acc.at(-1);
+        // (a remark on the counts, rides on the last; with a witness of its
+        // own, Ps 66:5 `(de R non liquet)`, that witness's remark)
+        if (last !== undefined && /^\(.*\)$/u.test(t))
+          return citesWitness(t, sg)
+            ? [
+                ...acc,
+                ...readings(tokens(t.slice(1, -1)), at, problems, sg).map((r) => ({
+                  ...r,
+                  marks: ["Stich", ...r.marks],
+                })),
+              ]
+            : [...acc.slice(0, -1), { ...last, marks: [...last.marks, t] }];
         if (last === undefined || !sg.is(t)) {
           problems.push(`${at}: read Stich as \`Stich N SIGLA N SIGLA\`: ${t}`);
           return acc;
@@ -932,7 +1260,7 @@ function parseNote(raw: string, at: string, problems: string[], sg: Sigla): Note
       // the lemma word before it (its index among the printed words).
       const inner = lemma.flatMap((t, j) =>
         citesWitness(t, sg)
-          ? readings([t], at, problems, sg).map((r) =>
+          ? itemsForAll(readings([t], at, problems, sg)).map((r) =>
               // a remark with no words (`τω θεω σου (in mg et sup ras Aᵃ)]`)
               // is on the whole lemma before it; an omission of words of the
               // lemma (`παν εφ ο 1° B¹?ᵇ (om εφ B*)]`) is on them
@@ -1219,9 +1547,15 @@ const RAISED: Readonly<Record<string, string>> = {
   ᵉ: "ε",
   ᵃ: "α",
 };
+/** A bar over a word's last letter is a final ν (`Καδω̄` Καδων, `πολλη̄`), round 8. */
+const finalNu = (w: string) =>
+  w
+    .normalize("NFD")
+    .replace(/\u0304(?=[^\p{L}\p{M}]*$)/u, "ν")
+    .normalize("NFC");
 const bare = (w: string) =>
   baseLetters(
-    w
+    finalNu(w)
       .replace(/[ᵝᵞᵟᵠᵡᶿ]/gu, (c) => c.normalize("NFKC"))
       // (ᶥ is NFKC Latin ɩ: Greek ι here)
       .replace(/ᶥ/gu, "ι")
@@ -1231,7 +1565,22 @@ const bare = (w: string) =>
     .replace(/^[ϗϏ]$/u, "και");
 
 /** A or B written with an abbreviation mark: an overline (κ̅ς̅) or a macron (Δᾱδ). */
-const barred = (w: string) => /[̄̅]/u.test(w.normalize("NFD"));
+const barred = (w: string) => /[̄̅]/u.test(finalNu(w).normalize("NFD"));
+
+/**
+ * Whether Swete prints W with an accent or breathing (round 8): he does so
+ * only where it is the point of the note (`{οὐ} οὗ Bᵇ`, `inst tant ἀ Bᵇ`).
+ */
+const accented = (w: string) => /[\u0300\u0301\u0313\u0314\u0342\u0345]/u.test(w.normalize("NFD"));
+/** W compared with its accents and breathings (a grave as an acute), no punctuation or case. */
+const accents = (w: string) =>
+  finalNu(w)
+    .normalize("NFD")
+    .toLowerCase()
+    .replace(/\u0300/gu, "\u0301")
+    .replace(/ς/gu, "σ")
+    .replace(/[^\p{L}\u0301\u0308\u0313\u0314\u0342\u0345]/gu, "")
+    .normalize("NFC");
 
 /** The letters of A in order in B, with the same first and last letter. */
 function contracts(a: string, b: string): boolean {
@@ -1261,7 +1610,8 @@ const sacrum = (a: string, b: string) =>
   (barred(a) || bare(a).length <= bare(b).length - 2);
 
 /** Whether lemma word L (as printed) can stand for verse word W: where a note applies. */
-function wordMatches(l: string, w: string): boolean {
+function wordMatches(given: string, w: string): boolean {
+  const l = abbr(given, true);
   const b = bare(w);
   // θυγ. = θυγατέρες; κακ... (its end lost or left out) = κακώσουσιν
   if (l.endsWith(".")) return b.startsWith(bare(l)) && bare(l) !== "";
@@ -1275,18 +1625,29 @@ function wordMatches(l: string, w: string): boolean {
  * letters, or L's nomen sacrum. Another abbreviation is a different form
  * (Δᾱδ for Δαυειδ is a substitution, not agreement).
  */
-const sameWord = (r: string, l: string) =>
-  bare(r) === bare(l) ||
-  sacrum(r, l) ||
-  sacrum(l, r) ||
-  // `(ευθ. Rᵃ)`: an abbreviation with its point; letters with the start
-  // lost (`.αι` for και, `...πορ.`)
-  (bare(r) !== "" &&
-    (r.startsWith(".")
-      ? r.endsWith(".")
-        ? bare(l).includes(bare(r))
-        : bare(l).endsWith(bare(r))
-      : r.endsWith(".") && bare(l).startsWith(bare(r))));
+const sameWord = (given: string, l: string) =>
+  ((r) =>
+    bare(r) === bare(l) ||
+    sacrum(r, l) ||
+    sacrum(l, r) ||
+    // `(ευθ. Rᵃ)`: an abbreviation with its point; letters with the start
+    // lost (`.αι` for και, `...πορ.`)
+    (bare(r) !== "" &&
+      (r.startsWith(".")
+        ? r.endsWith(".")
+          ? bare(l).includes(bare(r))
+          : bare(l).endsWith(bare(r))
+        : r.endsWith(".") && bare(l).startsWith(bare(r)))))(abbr(given));
+
+/**
+ * The hooked stroke after a word's last letters (`εστ͵`, U+0375) and a
+ * raised point ending a lemma word (POINT: `πεντ·]`; in a reading it is a
+ * point): an abbreviation, as `.`
+ * (round 8).
+ */
+function abbr(w: string, point = false): string {
+  return w.replace(point ? /(?<=\p{L})(?:\u0375|·)$/u : /(?<=\p{L})\u0375$/u, ".");
+}
 
 /**
  * Where LEMMA (printed tokens, perhaps with an occurrence `2°` after a word,
@@ -1472,20 +1833,25 @@ export type Kind =
 // letters wrong), `ord sequitur`, `anteponit` (verses in another order:
 // those are `transposition`))
 const REMARK =
-  /^(?:adnot|hiat|adscr\.?|ind|deesse|desiderantur|evan|uncis|supersunt|inst|retractavit|adpinx(?:it)?\.?|perier|abscissa|mutila|apicem|passum|linearum|improb|aliq|Stich|deest)$/u;
+  /^(?:adnot|hiat|adscr\.?|ind|deesse|desiderantur|evan|uncis|supersunt|inst|retractavit|adpinx(?:it)?\.?|perier|abscissa|mutila|apicem|passum|linearum|improb|aliq|Stich|deest|latet|coep|unc|dist|penitus)$/u;
 /** Latin words that say the witness has our text: over an erasure, written over, above the line. */
 const WRITTEN = /\b(?:ras|rescr|superscr)\b/u;
 
 /**
  * A reading of a word's ending (`(-λεις ℵᶜ·ᵇ)`, `(-σησθαι ℵ¹AC)`) as the
- * whole word: the lemma word to the last place its first letter stands,
- * then the ending (πολις, -λεις: πολεις). Other words as they are.
+ * whole word: the lemma word to the last place the longest start of the
+ * ending stands, then the ending (πολις, -λεις: πολεις; φυλασσεις, -σσεις).
+ * Other words as they are.
  */
 function ending(w: string, l: string | undefined): string {
   if (!/^-\p{L}/u.test(w) || l === undefined) return w;
   const [e, b] = [bare(w), bare(l)];
-  const k = b.lastIndexOf(e[0]);
-  return k < 0 ? w : b.slice(0, k) + e;
+  // (round 8) at the last place of the longest start of the ending, not its
+  // first letter only: Job 10:14 `(-σσεις ℵᶜ·ᵃ)` on φυλάσσεις
+  const n = Array.from(e, (_, i) => e.length - i).find((m) => b.includes(e.slice(0, m))) ?? 1;
+  const k = b.lastIndexOf(e.slice(0, n));
+  // (an ending abbreviated with its point stays an abbreviation, Job 15:22 `(-στραφ. ℵᶜ·ᵃ)`)
+  return k < 0 ? w : b.slice(0, k) + e + (w.endsWith(".") ? "." : "");
 }
 
 function kindOf(lemma: readonly string[], given: Reading): Kind {
@@ -1513,6 +1879,36 @@ function kindOf(lemma: readonly string[], given: Reading): Kind {
     !read.marks.some((m) => WRITTEN.test(m)) &&
     (read.words.some((w) => /[·;]/u.test(w)) ||
       r.words.some((w, i) => fullStop(w, lemma[i] ?? "")));
+  // (round 8) corrections of a letter, not readings of the word: a letter
+  // left out (`(om ω ℵ¹)`, `(om ο 1° C*)`) that is no word of the lemma, a
+  // letter written for another (`(Σ A¹)`, `ο 2° A¹`), letters put in (`post
+  // τους ins υ A*`), letters erased by count (`pr ras 1 lit A`, `(seq ras 6
+  // fere litt in ℵ)`, `ante ου ras 1 lit A`)
+  const letter = (w: string) => bare(w).length === 1 && !lemma.some((l) => sameWord(w, l));
+  // (but a letter written for another, `pro χ 2° ω B*`, `Δ pro Λ B*`, is the
+  // witness's own spelling of the word: a substitution, as round 7 has it)
+  const pro = r.marks.includes("pro");
+  const placed = r.marks.some((m) => OCC.test(m));
+  if (
+    (r.op === "om" && r.words.length > 0 && r.words.every(letter)) ||
+    (r.op === "" &&
+      r.words.length === 1 &&
+      letter(r.words[0]) &&
+      !pro &&
+      // (a letter of ours over an erasure or above the line, `η 1° sup ras`,
+      // `Η superscr`, gives our text: below)
+      !r.marks.some((m) => WRITTEN.test(m)) &&
+      (placed || /^\p{Lu}$/u.test(r.words[0]) || r.marks.includes("ins"))) ||
+    // (Job 20:19 `superscr ε vel σ C?`: one letter or another)
+    (r.op === "" && r.words.length > 0 && r.words.every(letter) && r.marks.includes("vel")) ||
+    (r.marks.includes("ins") && r.words.length > 0 && r.words.every((w) => bare(w).length <= 2)) ||
+    (r.marks.some((m) => /^ras$/u.test(m)) &&
+      r.marks.some((m) => /^litt?\.?$/u.test(m)) &&
+      !r.marks.includes("sup")) ||
+    // (Q's margin naming the Seventy with no reading of its own, Hos 6:5 `(οι ο′ Qᵐᵍ)`)
+    (r.words.length === 0 && r.marks.some((m) => /^οι ο[′'ʹ]$/u.test(m)))
+  )
+    return "remark";
   if (r.op === "om") return "omission";
   if (r.op === "pr" || r.op === "+") return "addition";
   // `γης bis scr F`, `(... bis scr A*)`: written twice (dittography)
@@ -1520,7 +1916,11 @@ function kindOf(lemma: readonly string[], given: Reading): Kind {
   // (but `deest interpunct in B`, num 16:13-14: B lacks the point, our text)
   if (
     twice ||
-    r.marks.some((m) => REMARK.test(m) && !(m === "deest" && r.marks.includes("interpunct"))) ||
+    r.marks.some(
+      (m) =>
+        (REMARK.test(m) || (LACUNA.test(m) && (m !== "inc" || r.words.length === 0))) &&
+        !(m === "deest" && r.marks.includes("interpunct"))
+    ) ||
     // (a quoted remark, `“vid aliq passum esse”`)
     r.marks.some((m) => /^["“]/u.test(m) && m.split(/[\s"“”]+/u).some((w) => REMARK.test(w)))
   )
@@ -1783,6 +2183,40 @@ export function ownToCommon(
   return k === stream.length ? out : null;
 }
 
+/**
+ * Swete's own verses from OWN, his page files with the `{=c:v}` markers
+ * taken out: `c:v` -> text, in printed order. A number he prints twice (2
+ * Kgdms 23:31 after 29 and again after 39; Job 2:9 before 9a and after 9d,
+ * `{31!!}`, `{9!!}` in the page files) is keyed apart, the second `c:v#2`,
+ * and STARTS gives the leaf each printing begins on, so a note is read
+ * against the one printed on its leaf (round 8).
+ */
+export function ownVerses(own: readonly LeafPage[]): {
+  rows: [string, string][];
+  starts: Map<string, number[]>;
+} {
+  const pairs = (ps: readonly LeafPage[]) =>
+    bookVerses(ps)[0].map(([c, v, t]): [string, string] => [`${c}:${v}`, t]);
+  const seen = new Map<string, number>();
+  const rows = pairs(own).map(([r, t]): [string, string] => {
+    const n = (seen.get(r) ?? 0) + 1;
+    seen.set(r, n);
+    return [n > 1 ? `${r}#${n}` : r, t];
+  });
+  const twice = [...seen].filter(([, n]) => n > 1).map(([r]) => r);
+  const starts = new Map<string, number[]>();
+  // (ponytail: the leaves read again from the first for each, only in a book with a number printed twice)
+  for (const [i, [leaf]] of twice.length > 0 ? own.entries() : []) {
+    const upTo = pairs(own.slice(0, i + 1)).map(([r]) => r);
+    for (const r of twice) {
+      const had = starts.get(r) ?? [];
+      const n = upTo.filter((x) => x === r).length;
+      starts.set(r, [...had, ...Array.from({ length: Math.max(0, n - had.length) }, () => leaf)]);
+    }
+  }
+  return { rows, starts };
+}
+
 /** A span's common place: its verse and `n`, `n-m`, or `n-c:v#m` across two verses. */
 function commonPlace(
   ref: string,
@@ -1808,20 +2242,33 @@ export function apparatusRows(
   book: string,
   leaves: readonly [number, ApparatusFile][],
   verses: ReadonlyMap<string, string>,
-  common: ReadonlyMap<string, readonly CommonWord[]> | null = null
+  common: ReadonlyMap<string, readonly CommonWord[]> | null = null,
+  starts: ReadonlyMap<string, readonly number[]> = new Map()
 ): { rows: string[][]; status: Status[] } {
   const rows: string[][] = [];
   const status: Status[] = [];
   const keys = [...verses.keys()];
-  /** The verses of REF, a verse or a range (`3:91-92`, `1:29-2:3`). */
-  const refs = (ref: string) => {
-    if (!ref.includes("-")) return [ref];
-    const [from, to] = ref.split("-");
-    const c = from.split(":")[0];
-    const last = to.includes(":") ? to : `${c}:${to}`;
+  /**
+   * The printing of REF read on LEAF, where Swete prints its number twice
+   * (`ownVerses`): the last begun by that leaf; null where two begin there.
+   */
+  const printing = (ref: string, leaf: number): string | null => {
+    const s = starts.get(ref);
+    if (s === undefined) return ref;
+    const k = s.filter((l) => l <= leaf).length - 1;
+    if (k > 0 && s[k - 1] === s[k]) return null;
+    return k <= 0 ? ref : `${ref}#${k + 1}`;
+  };
+  /** The verses of REF, a verse or a range (`3:91-92`, `1:29-2:3`), read on LEAF. */
+  const refs = (ref: string, leaf = Infinity) => {
+    if (!ref.includes("-")) return [printing(ref, leaf) ?? ref];
+    const [first, to] = ref.split("-");
+    const c = first.split(":")[0];
+    const from = printing(first, leaf) ?? first;
+    const last = printing(to.includes(":") ? to : `${c}:${to}`, leaf) ?? `${c}:${to}`;
     const [i, j] = [keys.indexOf(from), keys.indexOf(last)];
     if (i >= 0 && j >= i) return keys.slice(i, j + 1);
-    const [a, b] = [Number(from.split(":")[1]), Number(last.split(":")[1])];
+    const [a, b] = [parseInt(from.split(":")[1]), parseInt(last.split(":")[1])];
     return Array.from({ length: Math.max(0, b - a + 1) }, (_, k) => `${c}:${a + k}`);
   };
   /** The verses a note names together (`2:22,24`), each a place of its own. */
@@ -1843,13 +2290,19 @@ export function apparatusRows(
           // (the verses to look in, where not REF: its lettered verses)
           within: string = ref
         ): void => {
-          const words = within.includes("-")
-            ? refs(within)
-                .map((x) => verses.get(x) ?? "")
-                .join(" ")
-            : verses.get(within);
+          const one = within.includes("-") ? within : printing(within, leaf);
+          const words =
+            one === null
+              ? undefined
+              : within.includes("-")
+                ? refs(within, leaf)
+                    .map((x) => verses.get(x) ?? "")
+                    .join(" ")
+                : verses.get(one);
           const ws = words === undefined ? [] : words.split(" ").filter((w) => w !== "");
-          const places = common ? refs(within).flatMap((x) => common.get(x) ?? []) : undefined;
+          const places = common
+            ? refs(within, leaf).flatMap((x) => common.get(x) ?? [])
+            : undefined;
           // Swete's number over lettered verses (1 Kgdms 2:10 for 10a-10b,
           // round 7): where the lemma is not in the verse itself, in them too
           const lettered =
@@ -1890,7 +2343,8 @@ export function apparatusRows(
           const only = r?.marks.find((m) => /^\([0-9]+°\)$/.test(m));
           const row = (printed: Status, span: [number, number] | null, as: Kind = kind) => {
             // (a note whose witness Swete leaves unstated: one row, no witness)
-            const st = note.unattributed && printed === "ok" ? "unattributed" : printed;
+            const st =
+              (note.unattributed || r?.unattributed) && printed === "ok" ? "unattributed" : printed;
             const [cref, cwords] = span === null ? ["", ""] : commonPlace(ref, span, places);
             const matched = span === null ? [] : ws.slice(span[0] - 1, span[1]);
             // (a reading of our own words where the lemma abbreviates them,
@@ -1900,27 +2354,54 @@ export function apparatusRows(
               r !== null &&
               r.words.length === matched.length &&
               r.words.every((w, j) => bare(w) !== "" && bare(w) === bare(matched[j]));
-            const k = ours
-              ? "agrees"
-              : as === "addition" &&
-                  span !== null &&
-                  r !== null &&
-                  ourNeighbors(r, matched, ws, span)
+            // (round 8) a reading printed with accents or breathings is
+            // compared with them: `{οὐ} οὗ Bᵇ` is not our οὐ
+            const marked =
+              r !== null &&
+              (as === "agrees" || as === "substitution") &&
+              r.words.some(accented) &&
+              r.words.length === matched.length;
+            // (round 8) the whole of a gapped span had again (1 Chr 11:18 `και
+            // διερρηξαν...πυλη om ℵ* (hab ϗ διερρηξαν οι γ ... πυλη ℵᵃ ᵐᵍ ˢᵘᵖ)`):
+            // read against the span, not the lemma's printed words
+            const whole =
+              as === "addition" &&
+              r !== null &&
+              r.op === "" &&
+              note.lemma.some(isGap) &&
+              span !== null;
+            const k = whole
+              ? r.words.length === matched.length &&
+                r.words.every((w, j) => sameWord(w, matched[j]))
                 ? "agrees"
-                : as === "punctuation" &&
-                    span !== null &&
-                    samePoints(
-                      // (where our word has a comma or a point, `ἁμαρτίας,`, the
-                      // witness's point is not counted against it)
-                      (r?.words ?? []).map((w, j) =>
-                        fullStop(w, matched[j] ?? "")
-                          ? w.slice(0, -1) + (/[,.·]$/u.test(matched[j]) ? "" : "·")
-                          : w
-                      ),
-                      matched
-                    )
+                : "substitution"
+              : marked
+                ? r.words.every((w, j) =>
+                    accented(w) ? accents(w) === accents(matched[j]) : sameWord(w, matched[j])
+                  )
                   ? "agrees"
-                  : as;
+                  : "substitution"
+                : ours
+                  ? "agrees"
+                  : as === "addition" &&
+                      span !== null &&
+                      r !== null &&
+                      ourNeighbors(r, matched, ws, span)
+                    ? "agrees"
+                    : as === "punctuation" &&
+                        span !== null &&
+                        samePoints(
+                          // (where our word has a comma or a point, `ἁμαρτίας,`, the
+                          // witness's point is not counted against it)
+                          (r?.words ?? []).map((w, j) =>
+                            fullStop(w, matched[j] ?? "")
+                              ? w.slice(0, -1) + (/[,.·]$/u.test(matched[j]) ? "" : "·")
+                              : w
+                          ),
+                          matched
+                        )
+                      ? "agrees"
+                      : as;
             rows.push([
               book,
               ref,
@@ -1935,12 +2416,22 @@ export function apparatusRows(
               k,
               r?.op ?? "",
               r?.words.join(" ") ?? "",
-              r?.marks.join(" ") ?? "",
+              // (round 8) our words with a stroke inside one, the
+              // manuscript's line or word division (`προσ|αγαγετε B*
+              // προσα|γαγετε Bᵇ`): agrees, the division a mark
+              [
+                ...(r?.marks ?? []),
+                ...(k === "agrees" && r?.words.some((w) => /\p{L}\|\p{L}/u.test(w))
+                  ? ["division"]
+                  : []),
+              ].join(" "),
               st,
             ]);
             status.push(st);
           };
           if (ref === "inscr" || ref === "subscr") return row("title", null);
+          // (two printings of the number begun on this leaf: not settled)
+          if (one === null) return row("ambiguous", null);
           if ((words === undefined || ws.length === 0) && wider !== null)
             return emit(ref, witness, kind, r, item, wider);
           if (words === undefined || ws.length === 0)
@@ -1963,7 +2454,10 @@ export function apparatusRows(
           if (note.lemma.length === 0)
             return row(
               (r !== null &&
-                r.marks.some((m) => /^(?:vv?|transp|ord|anteponit|postponit|Stich)$/u.test(m))) ||
+                r.marks.some(
+                  (m) =>
+                    /^(?:vv?|transp|ord|anteponit|postponit|Stich|dist)$/u.test(m) || LACUNA.test(m)
+                )) ||
                 wholeOm
                 ? "verse"
                 : "no-lemma",
@@ -2019,7 +2513,8 @@ export function apparatusRows(
             ...itemRefs(e.ref, r),
           ];
           for (const [ref, item] of all) {
-            for (const w of note.unattributed ? [""] : r.witnesses) emit(ref, w, kind, r, item);
+            for (const w of note.unattributed || r.unattributed ? [""] : r.witnesses)
+              emit(ref, w, kind, r, item);
           }
         }
       });
@@ -2678,12 +3173,13 @@ export function apparatusBand(lines: readonly OcrLine[], mains: readonly Box[]):
     .flatMap(([, , ws]) => ws)
     .filter(([, , , , t]) => !/^[,.'’‘᾿΄`]{1,2}$/u.test(t));
   return [
-    Math.min(...band.map(([y0]) => y0)) - 12,
+    // (never past the page's edge: X0 -15 on job 582, -6 on esth 776, round 8)
+    Math.max(0, Math.min(...band.map(([y0]) => y0)) - 12),
     Math.min(Math.max(...band.map(([, y1]) => y1)) + 12, foot - 4),
     // ponytail: the measure from the OCR's word boxes; a junk word in the
     // margin widens it (set the band by hand), and one line of notes falls
     // back on the main box.
-    rest.length ? Math.min(...rest.map(([x0]) => x0)) - 15 : main[2] - 25,
+    Math.max(0, rest.length ? Math.min(...rest.map(([x0]) => x0)) - 15 : main[2] - 25),
     rest.length ? Math.max(...rest.map(([, , x1]) => x1)) + 15 : main[3] + 70,
   ];
 }

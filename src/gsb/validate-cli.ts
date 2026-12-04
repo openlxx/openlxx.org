@@ -35,7 +35,7 @@ function allFiles(dir: string): string[] {
  * sigla the leaf does not collate (COLLATION, as check/data), then the
  * schema's. `apparatus done` and `apparatus check` run it too.
  */
-export function apparatusProblems(paths: readonly string[], collation = true): string[] {
+export function apparatusProblems(paths: readonly string[]): string[] {
   if (paths.length === 0) return [];
   const ajv = new Ajv2020({
     allErrors: true,
@@ -51,7 +51,7 @@ export function apparatusProblems(paths: readonly string[], collation = true): s
     const file = parseApparatus(readFileSync(p, "utf8"), { lowerSigla: lowerSigla(book) });
     if (file.problems.length) return file.problems.map((m) => `${p}: ${m}`);
     // (round 7) a siglum the leaf does not collate: an OCR Δ or δ written ℵ
-    const off = collation ? uncollated(book, file) : [];
+    const off = uncollated(book, file);
     if (off.length) return off.map((m) => `${p}: ${m}`);
     return check(file)
       ? []

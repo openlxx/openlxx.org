@@ -51,6 +51,8 @@ beforeAll(() => {
   mkdirSync(join(root, "data/sources"), { recursive: true });
   cpSync(SWETE, join(root, SWETE), { recursive: true });
   cpSync("data/books.tsv", join(root, "data/books.tsv"));
+  // (apparatus done runs the schema check, round 8)
+  cpSync("data/schema", join(root, "data/schema"), { recursive: true });
   savedCache = process.env.GSB_SWETE_CACHE;
   process.env.GSB_SWETE_CACHE = cache;
 });
@@ -224,7 +226,8 @@ describe("gsb-swete apparatus on data/", () => {
     const r = inCopy(() => swete(["apparatus", "batches", "12"]));
     expect([r.code, r.stderr]).toEqual([0, ""]);
     expect(r.stdout).toMatch(/^ruth +570-576 +7 +0 +0 +0 +0$/m);
-    expect(r.stdout).toMatch(/^001 {2}gen [0-9][0-9,-]*$/m);
+    // (the first book with leaves left, whichever that is now: Genesis is done)
+    expect(r.stdout).toMatch(/^001 {2}[0-9a-z]+ [0-9][0-9,-]*$/m);
     // Obadiah's 3 leaves are one batch; Daniel's alternate leaves are listed.
     expect(r.stdout).toMatch(/^[0-9]{3} {2}obad 69-71$/m);
     expect(r.stdout).toMatch(/^[0-9]{3} {2}dan 526,528,/m);
@@ -283,6 +286,10 @@ describe("gsb-swete apparatus on data/", () => {
     expect(readFileSync(join(root, file), "utf8")).toMatch(/^# box [^\n]*\n# collated A\n/m);
     const st = inCopy(() => swete(["apparatus", "status", "ruth"]));
     expect([st.code, st.stdout.includes("FAIL")]).toEqual([1, true]);
+    // (round 8) done refuses it too, as check/data does
+    const done = inCopy(() => swete(["apparatus", "done", "ruth", "571"]));
+    expect(done.code).toBe(1);
+    expect(done.stdout).toContain("ℵ is not collated on this leaf");
     writeFileSync(join(root, file), was);
   });
   it("answers bad arguments with its usage", () => {
