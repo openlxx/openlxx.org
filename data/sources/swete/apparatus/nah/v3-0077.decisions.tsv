@@ -1,0 +1,22 @@
+book	scan	leaf	line	text	basis
+nah	oldtestgreek00unknuoft	77	0	band	image: band 1935 2480 136 1576: suggested band kept; the margin siglum ℵAQ at the right of the first line, outside it (OCR read ℵAQ, checked)
+nah	oldtestgreek00unknuoft	77	1	Ναουμ ζ	image (4x): the numeral is ζ (Nahum the seventh), as printed; Swete prints Inscr capitalized
+nah	oldtestgreek00unknuoft	77	4	αθοων ℵᶜ·ᵃ, ᶜ·ᵇAQᵃ	ambiguous: format: image (4x): ℵ with two correctors printed c.a, c.b (comma, space); the parser takes ℵᶜ·ᵃ, ᶜ·ᵇ as a mark and gives ℵᶜ·ᵃ and ℵᶜ·ᵇ no rows
+nah	oldtestgreek00unknuoft	77	4	{ἀθῳώσει} αθοωσει B*ℵAQ* (αθωωσ. BᵇQᵃ)	supplied: printed without ]; image (4x): αθοωσει B*ℵAQ*, αθωωσ. BᵇQᵃ (our ἀθῳώσει)
+nah	oldtestgreek00unknuoft	77	4	{συντελείᾳ}	supplied: printed without ], συντελια ℵ* (-λεια ℵᶜ·ᵇ)
+nah	oldtestgreek00unknuoft	77	4	(-λεια ℵᶜ·ᵇ)	ambiguous: format: part-reading: -λεια restores our συντελείᾳ (ℵᶜ·ᵇ agrees)
+nah	oldtestgreek00unknuoft	77	4	{συνσεισμῷ}	supplied: printed without ], συσσεισμω BᵃᵇℵQᵃ
+nah	oldtestgreek00unknuoft	77	5	{ὀλιγώθη}	supplied: printed without ], ωλιγωθη Bᵇℵ* (ολιγ. ℵᶜ·ᵃ, ᶜ·ᵇ) A
+nah	oldtestgreek00unknuoft	77	5	(ολιγ. ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: ℵᶜ·ᵃ and ℵᶜ·ᵇ restore ολιγ. (our ὀλιγώθη); the rows take the group as a mark on ℵ* and give the correctors no rows
+nah	oldtestgreek00unknuoft	77	5	{ἐξέλιπεν}	supplied: printed without ], εξελειπεν AQ
+nah	oldtestgreek00unknuoft	77	6	om και οι βουνοι εσαλευθησαν και α ℵ*	ambiguous: format: ℵ* omits from και οι βουνοι to the first letter of ἀνεστάλη (και α); the lemma ends in a letter, so the rows leave it unmatched
+nah	oldtestgreek00unknuoft	77	6	(hab ℵ¹?ᵃ? partim rescr partim inst ℵᶜ·ᶜ)	ambiguous: format: two hands in one superscript (ℵ¹?ᵃ?), read as two witnesses; the words added, partly rewritten and partly retraced by ℵᶜ·ᶜ: the rows give remarks
+nah	oldtestgreek00unknuoft	77	6	(ανεσταλ. revoc ℵᶜ·ᶜ)	image: ℵᶜ·ᶜ recalled ανεσταλ., as printed; rows agree with revoc a mark
+nah	oldtestgreek00unknuoft	77	6	{σύμπασα}	supplied: printed without ], συνπασα ℵA
+nah	oldtestgreek00unknuoft	77	7	Q* ᵛⁱᵈ (hab Qᵃ ⁽ᵐᵍ⁾)	image (4x): * vid spaced after Q; (mg) spaced after a, as printed
+nah	oldtestgreek00unknuoft	77	8	{πορείας}	supplied: printed without ], ποριας ℵ
+nah	oldtestgreek00unknuoft	77	8	{συντέλειαν}	supplied: printed without ], συντελιαν ℵ* (-λειαν ℵᶜ·ᵇ): item 9; the first συντέλειαν (1:8); item 9 repeats it at 1:9
+nah	oldtestgreek00unknuoft	77	8	(-λειαν ℵᶜ·ᵇ)	ambiguous: format: part-reading: -λειαν restores our συντέλειαν (ℵᶜ·ᵇ agrees); the item 9 row repeats only ℵ*
+nah	oldtestgreek00unknuoft	77	11	αυτου] αυτης ℵᶜ·ᵃ, ᶜ·ᵇ αυτων A	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ (comma, space, as printed) read αυτης; the parser takes the correctors as a mark and gives A both readings (αυτης αυτων); A reads αυτων only
+nah	oldtestgreek00unknuoft	77	11	{ὡς σμῖλαξ}	supplied: printed without ], ωσμιλας ℵ* (ως σμιλαξ ℵᶜ·ᵇ) ωσμιλαξ A: the two words written as one
+nah	oldtestgreek00unknuoft	77	11	{χερσωθήσεται}	supplied: printed without ], χερσωθησονται A (the χερσωθήσεται of 1:10)

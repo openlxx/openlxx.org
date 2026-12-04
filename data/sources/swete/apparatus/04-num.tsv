@@ -17,7 +17,7 @@ num	1:2	283	2	4	ονοματος	1:2	14	ὀνόματος,	F	substitution		ον�
 num	1:2	283	2	4	ονοματος	1:2	14	ὀνόματος,	A	addition	+	αυτων		ok
 num	1:2	283	2	4	ονοματος	1:2	14	ὀνόματος,	F	addition	+	αυτων		ok
 num	1:3	283	3	1	{ἐκπορευόμενος}	1:3	9	ἐκπορευόμενος	A*	substitution		εκπορευομενους		ok
-num	1:3	283	3	1	{ἐκπορευόμενος}	1:3	9	ἐκπορευόμενος	A?	substitution		υ	impr 2°	ok
+num	1:3	283	3	1	{ἐκπορευόμενος}	1:3	9	ἐκπορευόμενος	A?	remark		υ	impr 2°	ok
 num	1:3	283	3	2	{ἐπισκέψασθε 1°}	1:3	13	ἐπισκέψασθε	Bᵃᵇ	agrees		επισκεψασθε	1°	ok
 num	1:3	283	3	2	{ἐπισκέψασθε 1°}	1:3	13	ἐπισκέψασθε	A	agrees		επισκεψασθε	1°	ok
 num	1:3	283	3	2	{ἐπισκέψασθε 1°}	1:3	13	ἐπισκέψασθε	B*ᵛⁱᵈ	substitution		-σθαι		ok
@@ -743,7 +743,7 @@ num	5:21	297	7	3	σου 3°	5:21	42	σου	F	omission	om	σου	3°	ok
 num	5:25	298	1	1	{τῆς ζηλοτυπίας, καὶ ἐπιθήσει τὴν θυσίαν}	5:25	11-16	τῆς ζηλοτυπίας, καὶ ἐπιθήσει τὴν θυσίαν	F	remark		της ζηλοτυπιας και επιθησει την θυσιαν	bis scr	ok
 num	5:25	298	1	2	προς	5:25	22	πρὸς	A	substitution		επι		ok
 num	5:25	298	1	2	προς	5:25	22	πρὸς	F	substitution		επι		ok
-num	5:26	298	2	1					ℵ	remark			in fragmm cod quae sequuntur perier plurima	no-lemma
+num	5:26	298	2	1					ℵ	remark			in fragmm cod quae sequuntur perier plurima	verse
 num	5:27	298	3	1	εσται 1°	5:27	2	ἔσται	ℵ	omission	om	εσται	vid 1°	ok
 num	5:27	298	3	2	εαν	5:27	3	ἐὰν	A	addition	+	μεν		ok
 num	5:27	298	3	2	εαν	5:27	3	ἐὰν	F	addition	+	μεν		ok
@@ -1622,7 +1622,7 @@ num	14:29	318	4	1	πεσειται	14:29	5	πεσεῖται	B*ᵛⁱᵈ	substit
 num	14:29	318	4	1	πεσειται	14:29	5	πεσεῖται	A	substitution		πεσειτε		ok
 num	14:29	318	4	2	οι κατηριθμ.	14:29	15-16	οἱ κατηριθμημένοι	B? ᵛⁱᵈ	agrees		οι	sup ras	ok
 num	14:30	318	5	1	αυτης	14:30	16	αὐτῆς,	F	substitution		αυτην		ok
-num	14:30	318	5	2	Ναυη	14:30	26	Ναυή.	A?	agrees			inter υ et η ras 1 lit	ok
+num	14:30	318	5	2	Ναυη	14:30	26	Ναυή.	A?	remark			inter υ et η ras 1 lit	ok
 num	14:31	318	6	1	εν διαρπαγη	14:31	6-7	ἐν διαρπαγῇ	A	substitution		εις διαρπαγην		ok
 num	14:31	318	6	1	εν διαρπαγη	14:31	6-7	ἐν διαρπαγῇ	F	substitution		εις διαρπαγην		ok
 num	14:31	318	6	2	εσεσθαι	14:31	8	ἔσεσθαι,	B?	agrees		αι	sup ras	ok
@@ -2551,8 +2551,8 @@ num	24:4	341	5	3	οστις	24:4	5	ὅστις	F*	omission	om	οστις		ok
 num	24:4	341	5	3	οστις	24:4	5	ὅστις	F¹?	agrees			hab	ok
 num	24:4	341	5	3	οστις	24:4	5	ὅστις	Fᵃ?ᵐᵍ	agrees			hab	ok
 num	24:4	341	5	4	{εἶδεν ἐν ὕπνῳ}	24:4	8-10	εἶδεν, ἐν ὕπνῳ,	F	punctuation		ειδεν· εν υπνω		ok
-num	24:4	341	5	5	αποκεκαλ. (απεκαλ. A)	24:4	11	ἀποκεκαλυμμένοι	B¹?	addition	pr		ras 2 forte litt	ok
-num	24:4	341	5	5	αποκεκαλ. (απεκαλ. A)	24:4	11	ἀποκεκαλυμμένοι	Bᵃ?	addition	pr		ras 2 forte litt	ok
+num	24:4	341	5	5	αποκεκαλ. (απεκαλ. A)	24:4	11	ἀποκεκαλυμμένοι	B¹?	remark	pr		ras 2 forte litt	ok
+num	24:4	341	5	5	αποκεκαλ. (απεκαλ. A)	24:4	11	ἀποκεκαλυμμένοι	Bᵃ?	remark	pr		ras 2 forte litt	ok
 num	24:4	341	5	5	αποκεκαλ. (απεκαλ. A)	24:4	11	ἀποκεκαλυμμένοι	A	substitution		απεκαλ.		ok
 num	24:5	341	6	1	σου οι οικοι	24:5	3-5	σου οἱ οἶκοι,	A	substitution		οικοι σου		ok
 num	24:5	341	6	1	σου οι οικοι	24:5	3-5	σου οἱ οἶκοι,	F	transposition		οι οικοι σου		ok
@@ -2789,7 +2789,7 @@ num	26:20	345	13	4	Σαμαρανει	26:24	9	Σαμαρανεί.	A	substitution
 num	26:20	345	13	4	Σαμαρανει	26:24	9	Σαμαρανεί.	F	substitution		Σαμβραμι		ok
 num	26:21	345	14	1	τριακοσιοι	26:25	12	τριακόσιοι.	A	substitution		τετρακοσιοι		ok
 num	26:21	345	14	1	τριακοσιοι	26:25	12	τριακόσιοι.	F	substitution		τετρακοσιοι		ok
-num	26:22	345	15	1	Σαρεδει	26:26	10	Σαρεδεί·	B?ᵛⁱᵈ	agrees			ante ει ras 1 lit	ok
+num	26:22	345	15	1	Σαρεδει	26:26	10	Σαρεδεί·	B?ᵛⁱᵈ	remark			ante ει ras 1 lit	ok
 num	26:22	345	15	1	Σαρεδει	26:26	10	Σαρεδεί·	F	substitution		Σαρεδι		ok
 num	26:22	345	15	2	Αλλων	26:26	12	Ἀλλών,	F	substitution		Α.λων		ok
 num	26:22	345	15	3	{Ἀλλωνεί}	26:26	15	Ἀλλωνεί·	A	substitution		Αλλωνι		ok
@@ -3750,7 +3750,7 @@ num	33:23	363	11	1	{Μακελλὰθ}	33:23	4	Μακελλὰθ	A	substitution	
 num	33:23	363	11	1	{Μακελλὰθ}	33:23	4	Μακελλὰθ	F	substitution		Μακελαθ		ok
 num	33:23	363	11	2	εις	33:23	7	εἰς	A	substitution		εν		ok
 num	33:23	363	11	2	εις	33:23	7	εἰς	F	substitution		εν		ok
-num	33:23	363	11	3	Σαφαρ	33:23	8	Σάφαρ·	B	addition	pr		ras 1 lit	ok
+num	33:23	363	11	3	Σαφαρ	33:23	8	Σάφαρ·	B	remark	pr		ras 1 lit	ok
 num	33:23	363	11	3	Σαφαρ	33:23	8	Σάφαρ·	A	substitution		Αρσαφαρ		ok
 num	33:23	363	11	3	Σαφαρ	33:23	8	Σάφαρ·	F	substitution		Αρσαφαθ		ok
 num	33:24	363	12	1	Σαφαρ	33:24	4	Σάφαρ	A	substitution		Σαρσαφαρ		ok
@@ -3805,7 +3805,8 @@ num	33:36	363	26	1	{Σείν}	33:36	11	Σείν·	F	substitution		Σιν	(bis)	o
 num	33:36	363	26	1	{Σείν}	33:36	17	Σεὶν	F	substitution		Σιν	(bis)	ok
 num	33:38	363	27	1	ο ιερευς	33:38	4-5	ὁ ἱερεὺς	A	addition	+	πλησιον του ορους		ok
 num	33:38	364	1	1	απεθανεν εκει	33:38	10-11	ἀπέθανεν ἐκεῖ	F	substitution		απεθανεκει	(sic)	ok
-num	33:38	364	1	2	{τεσσερακοστῷ}	33:38	14	τεσσερακοστῷ	Bᵇ? ᶜ?	substitution		τεσσαρακοστω		ok
+num	33:38	364	1	2	{τεσσερακοστῷ}	33:38	14	τεσσερακοστῷ	Bᵇ?	substitution		τεσσαρακοστω		ok
+num	33:38	364	1	2	{τεσσερακοστῷ}	33:38	14	τεσσερακοστῷ	Bᶜ?	substitution		τεσσαρακοστω		ok
 num	33:40	364	2	1	{Χανανείς}	33:40	4	Χανανείς,	Bᵃᵇ	substitution		Χανανις		ok
 num	33:40	364	2	1	{Χανανείς}	33:40	4	Χανανείς,	A	substitution		Χανανις		ok
 num	33:40	364	2	1	{Χανανείς}	33:40	4	Χανανείς,	F	substitution		Χανανις		ok
@@ -4024,7 +4025,8 @@ num	35:15	367	10	1	{τῷ παροίκῳ}	35:15	7-8	τῷ παροίκῳ	Bᵃ�
 num	35:15	367	10	1	{τῷ παροίκῳ}	35:15	7-8	τῷ παροίκῳ	A	substitution		και τω π.		ok
 num	35:15	367	10	1	{τῷ παροίκῳ}	35:15	7-8	τῷ παροίκῳ	F	substitution		και τω π.		ok
 num	35:15	367	10	2	{φυγεῖν}	35:15	18	φυγεῖν	A	substitution		φευγειν		ok
-num	35:15	367	10	3	παντι παταξαντι	35:15	20-21	παντὶ πατάξαντι	F	substitution		παντα τον φονευοντα	(πατα. (sic) F¹ᵐᵍ)	ok
+num	35:15	367	10	3	παντι παταξαντι	35:15	20-21	παντὶ πατάξαντι	F	substitution		παντα τον φονευοντα		ok
+num	35:15	367	10	3	παντι παταξαντι	35:15	20-21	παντὶ πατάξαντι	F¹ᵐᵍ	substitution		πατα.	(sic)	ok
 num	35:17	367	11	1	δε	35:17	2	δὲ	F	substitution		τε		ok
 num	35:18	367	12	1	εν αυτω	35:18	11-12	ἐν αὐτῷ	A*	omission	om	εν αυτω		ok
 num	35:18	367	12	1	εν αυτω	35:18	11-12	ἐν αὐτῷ	F	omission	om	εν αυτω		ok

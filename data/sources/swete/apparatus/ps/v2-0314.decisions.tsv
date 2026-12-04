@@ -1,0 +1,3 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	314	4	— Stich 30 Bℵ 28 R	ambiguous: format: the stichometry is printed after the psalm's last note with no stroke (as on every Psalms leaf); the parser attaches the counts to the note before as sigla, and the leaf fails the # collated check on them (known tooling bug)
+ps	oldtestamenting02swet	314	2	{τῆς χρηστότητός} της χρη... T	ambiguous: format: T breaks off inside χρηστότητος (margin ¶ T at 64:12, the ¶ in the text after χρηστότητός); the rows give T a substitution, where it is a lacuna; supplied: the one τῆς χρηστότητός of the verse

@@ -25,7 +25,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	1:8	643	8	1	μοι	1:8	3	μοι	A	omission	om	μοι		ok
 2kgdms	1:8	643	8	2	ειπα	1:8	8	εἶπα	A	addition	+	προς αυτον		ok
 2kgdms	1:9	643	9	1	{θανάτωσόν}	1:9	10	θανάτωσόν	A	substitution		θανατωσεις		ok
-2kgdms	1:10	643	10	1	εθανατωσα	1:10	6	ἐθανάτωσα	A	agrees			seq ras 1 lit (ι ut vid) in	ok
+2kgdms	1:10	643	10	1	εθανατωσα	1:10	6	ἐθανάτωσα	A	remark			seq ras 1 lit (ι ut vid) in	ok
 2kgdms	1:10	643	10	2	ηδειν (ειδην B* ηδ. Bᵃ) οτι	1:10	9-10	ᾔδειν ὅτι	A	substitution		ημ|δεινονη	(sic)	ok
 2kgdms	1:10	643	10	2	ηδειν (ειδην B* ηδ. Bᵃ) οτι	1:10	9	ᾔδειν	B*	substitution		ειδην		ok
 2kgdms	1:10	643	10	2	ηδειν (ειδην B* ηδ. Bᵃ) οτι	1:10	9	ᾔδειν	Bᵃ	agrees		ηδ.		ok
@@ -76,12 +76,12 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	2:3	645	6	2	εκαστος	2:3	7	ἕκαστος	A	addition	pr	ους ανηγαγεν Δᾱδ		ok
 2kgdms	2:3	645	6	3	{κατῴκουν}	2:3	13	κατῴκουν	A	substitution		κατοικουν		ok
 2kgdms	2:4	645	7	1	{τὸν Δαυεὶδ ἐκεῖ τοῦ βασιλεύειν ἐπὶ τὸν οἶκον Ἰούδα}	2:4	8-16	τὸν Δαυεὶδ ἐκεῖ τοῦ βασιλεύειν ἐπὶ τὸν οἶκον Ἰούδα.	A	substitution		εκει τον Δᾱδ| επι τον οικον Ιουδα του βασι|λευειν επ αυτους		ok
-2kgdms	2:4	645	7	2	λεγοντες	2:4	21	λέγοντες	A	agrees			seq ras 3 litt in	ok
+2kgdms	2:4	645	7	2	λεγοντες	2:4	21	λέγοντες	A	remark			seq ras 3 litt in	ok
 2kgdms	2:4	645	7	3	{Ἰαβεὶς τῆς Γαλααδείτιδος}	2:4	25-27	Ἰαβεὶς τῆς Γαλααδείτιδος	A	substitution		Ειαβεις της Γαλααδιτ.	(item 5)	ok
 2kgdms	2:5	645	7	3	{Ἰαβεὶς τῆς Γαλααδείτιδος}	2:5	8-10	Ἰαβεὶς τῆς Γαλααδείτιδος,	A	substitution		Ειαβεις της Γαλααδιτ.	(item 5)	ok
-2kgdms	2:4	645	7	4	εθαψαν	2:4	28	ἔθαψαν	A	addition	pr		ras 2 litt	ok
-2kgdms	2:5	646	1	1	{Γαλααδείτιδος}	2:5	10	Γαλααδείτιδος,	B	remark		Γαλααδει||...	quae seq (5—7) abscissa sunt in	ok
-2kgdms	2:5	646	1	1	{Γαλααδείτιδος}	2:5	10	Γαλααδείτιδος,	B	remark		Γαλααδει||...	quae seq (5—7) abscissa sunt in	ok
+2kgdms	2:4	645	7	4	εθαψαν	2:4	28	ἔθαψαν	A	remark	pr		ras 2 litt	ok
+2kgdms	2:5	646	1	1	{Γαλααδείτιδος}	2:5	10	Γαλααδείτιδος,	B	remark		Γαλααδει||...		ok
+2kgdms	2:5	646	1	1	{Γαλααδείτιδος}	2:5	10	Γαλααδείτιδος,	B	remark			quae seq (5—7) abscissa sunt in	ok
 2kgdms	2:7	646	2	1	χειρες ...οτι	2:7	5-12	χεῖρες ὑμῶν καὶ γίνεσθε εἰς υἱοὺς δυνατούς, ὅτι	B	substitution		χε ... | νεσ ... | τους οτι ... |		ok
 2kgdms	2:7	646	2	2	εφ εαυτον εις βασιλεα	2:7	25-28	ἐφ᾽ ἑαυτὸν εἰς βασιλέα.	A	substitution		εις βασ. εφ εαυτους		ok
 2kgdms	2:8	646	3	1	{Ἰεβόσθε}	2:8	10	Ἰεβόσθε	A	substitution		Ιεβοσθαι		ok
@@ -135,9 +135,9 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	2:23	647	6	4	{ὑφίστατο}	2:23	58	ὑφίστατο.	B	substitution		υφειστατο		ok
 2kgdms	2:24	647	7	1	Αβεσσα	2:24	5	Ἀβεσσὰ	A	substitution		Αβισαι		ok
 2kgdms	2:24	647	7	2	{Ἀμμάν}	2:24	18	Ἀμμάν,	A	substitution		Αμμα		ok
-2kgdms	2:25	647	8	1	{συνάντησιν}	2:25	11	συνάντησιν	B*	agrees		συν|αντησιν		ok
-2kgdms	2:25	647	8	1	{συνάντησιν}	2:25	11	συνάντησιν	Bᵃ	agrees		συν|αντησιν		ok
-2kgdms	2:25	647	8	1	{συνάντησιν}	2:25	11	συνάντησιν	Bᵇ	agrees		συ|ναντησιν		ok
+2kgdms	2:25	647	8	1	{συνάντησιν}	2:25	11	συνάντησιν	B*	agrees		συν|αντησιν	division	ok
+2kgdms	2:25	647	8	1	{συνάντησιν}	2:25	11	συνάντησιν	Bᵃ	agrees		συν|αντησιν	division	ok
+2kgdms	2:25	647	8	1	{συνάντησιν}	2:25	11	συνάντησιν	Bᵇ	agrees		συ|ναντησιν	division	ok
 2kgdms	2:26	647	9	1	η ρομφ.	2:26	11-12	ἡ ῥομφαία;	A	omission	om	η		ok
 2kgdms	2:26	647	9	2	{οἶδας}	2:26	15	οἶδας	A	substitution		οιδες		ok
 2kgdms	2:26	647	9	3	αναστρεφειν	2:26	30	ἀναστρέφειν	A	substitution		επιστρ.		ok
@@ -267,7 +267,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	4:7	651	12	3	{νύκτα}	4:7	40	νύκτα.	A	substitution		νυκταν		ok
 2kgdms	4:8	652	1	1	{εἶπαν}	4:8	11	εἶπαν	A	substitution		ειπον		ok
 2kgdms	4:8	652	1	2	η κεφ.	4:8	16-17	ἡ κεφαλὴ	A	omission	om	η		ok
-2kgdms	4:8	652	1	3	εχθρου 1°	4:8	22	ἐχθροῦ	A	agrees			seq ras 1 lit in	ok
+2kgdms	4:8	652	1	3	εχθρου 1°	4:8	22	ἐχθροῦ	A	remark			seq ras 1 lit in	ok
 2kgdms	4:8	652	1	3	εχθρου 1°	4:8	22	ἐχθροῦ	A* ᵛⁱᵈ	substitution		-ρους		ok
 2kgdms	4:8	652	1	4	εζητει	4:8	25	ἐζήτει	A¹	agrees		ε	2° sup ras	ok
 2kgdms	4:8	652	1	5	κυριω	4:8	33	κυρίῳ	A	addition	+	μου		ok
@@ -390,8 +390,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	6:11	655	5	2	Αβεδδαρα 1°	6:11	9	Ἀβεδδαρὰ	A	substitution		Αβεδδαδομ		ok
 2kgdms	6:11	655	5	3	ολον ... παντα τα	6:11	17-23	ὅλον τὸν οἶκον Ἀβεδδαρὰ καὶ πάντα τὰ	A	substitution		τον Α. και ολον τον οικον		ok
 2kgdms	6:12	655	6	1	{Ηὐλόγησεν}	6:12	7	Ηὐλόγησεν	A	substitution		ευλογησεν		ok
-2kgdms	6:14	655	7	1	{ἡρμοσμένοις}	6:14	6	ἡρμοσμένοις	B*	agrees		ηρμοσ|μενοις		ok
-2kgdms	6:14	655	7	1	{ἡρμοσμένοις}	6:14	6	ἡρμοσμένοις	Bᵃᵇ	agrees		ηρμο|σμενοις		ok
+2kgdms	6:14	655	7	1	{ἡρμοσμένοις}	6:14	6	ἡρμοσμένοις	B*	agrees		ηρμοσ|μενοις	division	ok
+2kgdms	6:14	655	7	1	{ἡρμοσμένοις}	6:14	6	ἡρμοσμένοις	Bᵃᵇ	agrees		ηρμο|σμενοις	division	ok
 2kgdms	6:15	655	8	1	{ἀνήγαγον}	6:15	8	ἀνήγαγον	A	substitution		ανηγαγεν		ok
 2kgdms	6:16	655	9	1	κιβωτου	6:16	4	κιβωτοῦ	A	addition	+	κ̅υ̅		ok
 2kgdms	6:16	655	9	2	{ὀρχούμενον καὶ ἀνακρουόμενον}	6:16	23-25	ὀρχούμενον καὶ ἀνακρουόμενον	A	transposition		ανακρ. και ορχ.		ok
@@ -404,7 +404,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	6:19	655	11	1	εως 1°	6:19	14	ἕως	A¹	agrees		ε̄ως		ok
 2kgdms	6:19	655	11	2	εκαστω	6:19	20	ἑκάστῳ	A	omission	om	εκαστω		ok
 2kgdms	6:19	655	11	3	{ἐσχαρίτην καὶ λάγανον ἀπὸ τηγάνου}	6:19	24-28	ἐσχαρίτην καὶ λάγανον ἀπὸ τηγάνου·	A	substitution		λαγ. απο τηγ. και εσχαριτης		ok
-2kgdms	6:19	655	11	4	εκαστος	6:19	34	ἕκαστος	B	remark		εκαστο̄|		ok
+2kgdms	6:19	655	11	4	εκαστος	6:19	34	ἕκαστος	B	substitution		εκαστο̄|		ok
 2kgdms	6:21	656	1	1	ορχ. ευλογητος Κυριος	6:21	8-10	ὀρχήσομαι· εὐλογητὸς Κύριος	A	omission	om	ορχ. ευλογητος Κυριος		ok
 2kgdms	6:21	656	1	2	καταστησαι	6:21	24	καταστῆσαί	A	addition	pr	του		ok
 2kgdms	6:21	656	1	3	ενωπιον Κυριου 2°	6:21	39-40	ἐνώπιον Κυρίου,	A	omission	om	ενωπιον Κυριου	2°	ok
@@ -1051,7 +1051,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	18:14	682	3	3	σου	18:14	11	σου.	A	omission	om	σου		ok
 2kgdms	18:14	682	3	4	{ἐνέπηξαν}	18:14	22	ἐνέπηξαν	A	substitution		ενεπηξεν		ok
 2kgdms	18:14	682	3	5	εν τη καρδια 1°	18:14	24-26	ἐν τῇ καρδίᾳ	A	substitution		εις την καρδιαν		ok
-2kgdms	18:14	682	3	6	ετι	18:14	28	ἔτι	B*	remark		ε̄|		ok
+2kgdms	18:14	682	3	6	ετι	18:14	28	ἔτι	B*	substitution		ε̄|		ok
 2kgdms	18:14	682	3	6	ετι	18:14	28	ἔτι	B¹	agrees		ετι|		ok
 2kgdms	18:15	682	4	1	{ἐπάταξαν}	18:15	10	ἐπάταξαν	A	substitution		επαταξεν		ok
 2kgdms	18:15	682	4	2	{Ἀβεσσαλὼμ}	18:15	12	Ἀβεσσαλὼμ	A	substitution		Αβεσλωμ		ok
@@ -1075,13 +1075,14 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	18:22	682	11	1	εστω	18:22	12	ἔστω	A	substitution		εσται		ok
 2kgdms	18:22	682	11	2	γε	18:22	16	γε	A	omission	om	γε		ok
 2kgdms	18:22	682	11	3	τρεχεις	18:22	27	τρέχεις,	A	addition	pr	συ		ok
-2kgdms	18:22	682	11	4	{εὐαγγελία}	18:22	34	εὐαγγελία	Bᵇ	agrees		εὐαγγέλια	(item 25)	ok
-2kgdms	18:25	682	11	4	{εὐαγγελία}	18:25	16	εὐαγγελία	Bᵇ	agrees		εὐαγγέλια	(item 25)	ok
+2kgdms	18:22	682	11	4	{εὐαγγελία}	18:22	34	εὐαγγελία	Bᵇ	substitution		εὐαγγέλια	(item 25)	ok
+2kgdms	18:25	682	11	4	{εὐαγγελία}	18:25	16	εὐαγγελία	Bᵇ	substitution		εὐαγγέλια	(item 25)	ok
 2kgdms	18:22	682	11	5	εις	18:22	35	εἰς	A	substitution		προς		ok
 2kgdms	18:23	682	12	1	{Κεχὰρ}	18:23	18	Κεχὰρ	A	substitution		Καιχαρ		ok
 2kgdms	18:25	683	1	1	επορευετο	18:25	22	ἐπορεύετο	A	substitution		εγενετο		ok
 2kgdms	18:27	683	2	1	και ειπεν 1°	18:27	1-2	καὶ εἶπεν	A	substitution		ειπεν δε		ok
-2kgdms	18:27	683	2	2	ανηρ	18:27	20	Ἀνὴρ	B¹? ᵃ?	agrees				ok
+2kgdms	18:27	683	2	2	ανηρ	18:27	20	Ἀνὴρ	B¹?	agrees				ok
+2kgdms	18:27	683	2	2	ανηρ	18:27	20	Ἀνὴρ	Bᵃ?	agrees				ok
 2kgdms	18:27	683	2	2	ανηρ	18:27	20	Ἀνὴρ	A	agrees				ok
 2kgdms	18:27	683	2	2	ανηρ	18:27	20	Ἀνὴρ	B* ᶠᵒʳᵗ	substitution		ανδρ		ok
 2kgdms	18:28	683	3	1	{Εἰρήνη· καὶ}	18:28	9-10	Εἰρήνη· καὶ	Bᵃ?ᵇ	agrees		ειρηνη· και	sup ras	ok
@@ -1163,8 +1164,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	19:24	686	1	1	{ἀπαντὴν}	19:24	8	ἀπαντὴν	A	substitution		απαντησιν		ok
 2kgdms	19:24	686	1	2	απεπλυνεν	19:24	29	ἀπέπλυνεν	A	substitution		επλυνεν		ok
 2kgdms	19:24	686	1	3	αυτος	19:24	41	αὐτὸς	A	omission	om	αυτος		ok
-2kgdms	19:25	686	2	1	{εἰσῆλθεν}	19:25	4	εἰσῆλθεν	B*	agrees		εισ|ηλθεν		ok
-2kgdms	19:25	686	2	1	{εἰσῆλθεν}	19:25	4	εἰσῆλθεν	Bᵇ	agrees		εισηλ|θεν		ok
+2kgdms	19:25	686	2	1	{εἰσῆλθεν}	19:25	4	εἰσῆλθεν	B*	agrees		εισ|ηλθεν	division	ok
+2kgdms	19:25	686	2	1	{εἰσῆλθεν}	19:25	4	εἰσῆλθεν	Bᵇ	agrees		εισηλ|θεν	division	ok
 2kgdms	19:26	686	3	1	μου	19:26	7	μου	A	omission	om	μου		ok
 2kgdms	19:27	686	4	1	ο δουλος	19:27	3-4	ὁ δοῦλός	B*	agrees				ok
 2kgdms	19:27	686	4	1	ο δουλος	19:27	3-4	ὁ δοῦλός	A	agrees				ok
@@ -1174,7 +1175,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	19:28	686	5	2	μου 1°	19:28	9	μου	A	substitution		σου		ok
 2kgdms	19:30	686	6	1	γε	19:30	8	γε	A	omission	om	γε		ok
 2kgdms	19:31	686	7	1	{Γαλααδείτης}	19:31	4	Γαλααδείτης	A	substitution		Γαλααδιτης		ok
-2kgdms	19:32	686	8	1	{ἀνὴρ πρεσβύτερος}	19:32	3-4	ἀνὴρ πρεσβύτερος	B¹	agrees		ανηρ πρεσβυτερ	sup ras ? ᵃ?	ok
+2kgdms	19:32	686	8	1	{ἀνὴρ πρεσβύτερος}	19:32	3-4	ἀνὴρ πρεσβύτερος	B¹?	agrees		ανηρ πρεσβυτερ	sup ras	ok
+2kgdms	19:32	686	8	1	{ἀνὴρ πρεσβύτερος}	19:32	3-4	ἀνὴρ πρεσβύτερος	Bᵃ?	agrees		ανηρ πρεσβυτερ	sup ras	ok
 2kgdms	19:33	686	9	1	προς	19:33	5	πρὸς	A	omission	om	προς		ok
 2kgdms	19:33	686	9	2	το γηρας	19:33	13-14	τὸ γῆράς	A	substitution		τον οικον		ok
 2kgdms	19:33	686	9	3	μετ εμου				A	omission	om	μετ εμου		ambiguous
@@ -1379,7 +1381,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	23:3	695	5	3	χριστου (χ̅υ̅ B)	23:3	17	χριστοῦ;	A	substitution		κ̅υ̅		ok
 2kgdms	23:3	695	5	3	χριστου (χ̅υ̅ B)	23:3	17	χριστοῦ;	B	agrees		χ̅υ̅		ok
 2kgdms	23:4	695	6	1	ηλιος	23:4	7	ἥλιος,	A	addition	pr	ο		ok
-2kgdms	23:4	695	6	2	{οὐ}	23:4	10	οὐ	Bᵇ	agrees		οὗ		ok
+2kgdms	23:4	695	6	2	{οὐ}	23:4	10	οὐ	Bᵇ	substitution		οὗ		ok
 2kgdms	23:4	695	6	3	Κυριος	23:4	11	Κύριος	A	omission	om	Κυριος		ok
 2kgdms	23:5	695	7	1	{ἔθετό μοι, ἑτοίμην}	23:5	12-14	ἔθετό μοι, ἑτοίμην	A	transposition		ετοιμην εθετο μοι		ok
 2kgdms	23:5	695	7	2	{πεφυλαγμένην}	23:5	18	πεφυλαγμένην,	A	substitution		πεφυλαγμενον		ok
@@ -1410,7 +1412,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	23:11	696	7	4	{μερὶς}	23:11	18	μερὶς	A	substitution		μερι		ok
 2kgdms	23:11	696	7	5	{πλήρης}	23:11	21	πλήρης	A	substitution		πληρεις		ok
 2kgdms	23:13	696	8	1	Καδων (Καδω̄ B* Κασω̄ [σ superscr] Bᵃᵇ)	23:13	10	Καδὼν	A	substitution		Κασωαρ		ok
-2kgdms	23:13	696	8	1	Καδων (Καδω̄ B* Κασω̄ [σ superscr] Bᵃᵇ)	23:13	10	Καδὼν	B*	substitution		Καδω̄		ok
+2kgdms	23:13	696	8	1	Καδων (Καδω̄ B* Κασω̄ [σ superscr] Bᵃᵇ)	23:13	10	Καδὼν	B*	agrees		Καδω̄		ok
 2kgdms	23:13	696	8	1	Καδων (Καδω̄ B* Κασω̄ [σ superscr] Bᵃᵇ)	23:13	10	Καδὼν	Bᵃᵇ	substitution		Κασω̄	[σ superscr]	ok
 2kgdms	23:13	696	8	2	και 4°	23:13	21	καὶ	A	omission	om	και	4°	ok
 2kgdms	23:13	696	8	3	{Ῥαφαείμ}	23:13	26	Ῥαφαείμ.	A	substitution		Ραφαειν		ok
@@ -1461,10 +1463,10 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	23:29	697	12	1	Εσθαει ... Βενιαμειν	23:29	1-7	Ἐσθαεὶ υἱὸς Ῥειβὰ ἐκ Γαβαὲθ υἱὸς Βενιαμεὶν	A	substitution		Αλαφ υιος Βαανααι		ok
 2kgdms	23:30	697	13	1					B	omission	om			verse
 2kgdms	23:30	697	13	1					A	agrees		Αθθαι εκ Νααλεας	hab	verse
-2kgdms	23:31	697	14	1	{Ἀσβὼθ}				B*	agrees		Ασβω|θ		unmatched
-2kgdms	23:31	697	14	1	{Ἀσβὼθ}				Bᵇ	substitution		Ασμωθ|		unmatched
-2kgdms	23:31	697	14	1	{Ἀσβὼθ}				A	substitution		Αειελβων ο Αρωβωθειας· Μωθ		unmatched
-2kgdms	23:31	697	14	2	Βαρδιαμειτης				A	substitution		Βαρωμειτης		unmatched
+2kgdms	23:31	697	14	1	{Ἀσβὼθ}	23:31a	1	Ἀσβὼθ	B*	agrees		Ασβω|θ	division	ok
+2kgdms	23:31	697	14	1	{Ἀσβὼθ}	23:31a	1	Ἀσβὼθ	Bᵇ	substitution		Ασμωθ|		ok
+2kgdms	23:31	697	14	1	{Ἀσβὼθ}	23:31a	1	Ἀσβὼθ	A	substitution		Αειελβων ο Αρωβωθειας· Μωθ		ok
+2kgdms	23:31	697	14	2	Βαρδιαμειτης	23:31a	3	Βαρδιαμείτης·	A	substitution		Βαρωμειτης		ok
 2kgdms	23:32	697	15	1	Εμασου	23:32	1	Ἐμασοὺ	A	substitution		Ελιαβ		ok
 2kgdms	23:33	697	16	1	{Σαμνὰν}	23:33	1	Σαμνὰν	B*	agrees		Σαμναν		ok
 2kgdms	23:33	697	16	1	{Σαμνὰν}	23:33	1	Σαμνὰν	Bᵇ	agrees		Σαμναν		ok
@@ -1493,7 +1495,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	23:38	698	4	3	Εθθεναιος	23:38	6	Ἐθθεναῖος·	A	substitution		Τεθριτης		ok
 2kgdms	23:39	698	5	1	{Οὐρείας}	23:39	1	Οὐρείας	Bᵇ	substitution		Ουριας		ok
 2kgdms	23:39	698	5	1	{Οὐρείας}	23:39	1	Οὐρείας	A	substitution		Ουριας		ok
-2kgdms	23:30-31	698	6	1	Αδαοι ... Αραβωθαιου	23:30	1-23:31b#1	Ἁδαοὶ ἀπὸ χειμάρρων, Γαδαβιὴλ υἱὸς τοῦ Ἀραβωθαίου.	A	omission	om	Αδαοι ... Αραβωθαιου		ok
+2kgdms	23:30-31	698	6	1	Αδαοι ... Αραβωθαιου	23:30	1-23:31b#4	Ἁδαοὶ ἀπὸ χειμάρρων, Γαδαβιὴλ υἱὸς τοῦ Ἀραβωθαίου.	A	omission	om	Αδαοι ... Αραβωθαιου		ok
 2kgdms	23:30-31	698	6	2	Αδαοι	23:30	1	Ἁδαοὶ	Bᵃᵇ	substitution		Αδροι		ok
 2kgdms	24:1	698	7	1	οργην κ̅ς̅ (κ̅ς̅ οργην Bᵇ ᵛⁱᵈ)	24:1	3-4	ὀργὴν Κύριος	B*	agrees				ok
 2kgdms	24:1	698	7	1	οργην κ̅ς̅ (κ̅ς̅ οργην Bᵇ ᵛⁱᵈ)	24:1	3-4	ὀργὴν Κύριος	Bᵃ ᵐᵍ	substitution		οργη κ̅υ̅		ok

@@ -1,0 +1,12 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	304	12	— Stich 26 B 25 ℵ 27 RT	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	304	1	{ἀπὸ ὕψους ἡμέρας ὅτι πολλοὶ οἱ πολεμοῦντές με}	supplied: printed with no ]; ℵᶜ·ᵃT put ἀπὸ ὕψους ἡμέρας after ὅτι πολλοὶ οἱ πολεμοῦντές με (55:3), so the lemma is the whole span
+ps	oldtestamenting02swet	304	1	(distinx ante απο T)	ambiguous: format: T punctuates before απο in its transposed order; the rows give T a second row, agrees, with the remark as its mark
+ps	oldtestamenting02swet	304	5	{ὑπέμεινα} υπεμειναν ℵᶜ·ᵃRT	supplied: printed with no ]; the one ὑπέμεινα of 55:7
+ps	oldtestamenting02swet	304	5	{τῇ ψυχῇ} την ψυχην ℵᶜ·ᵃRT	supplied: printed with no ]; the one τῇ ψυχῇ of 55:7
+ps	oldtestamenting02swet	304	6	{μηθενὸς} μηδενος R	supplied: printed with no ]; the one μηθενός of 55:8
+ps	oldtestamenting02swet	304	6	{μηθενὸς σώσεις} μηθενοσωσης T	supplied: T writes μηθενος σωσης as one word
+ps	oldtestamenting02swet	304	6	{κατάξεις} καταξης T	supplied: printed with no ]; the one κατάξεις of 55:8
+ps	oldtestamenting02swet	304	12	{ἐρύσω} ερρυσω BᵇℵR*	supplied: printed with no ]; the one ἐρύσω of 55:14
+ps	oldtestamenting02swet	304	12	Bᵇ ⁽ᵛⁱᵈ⁾ ᵐᵍ ⁱⁿᶠℵᶜ·ᵃ	image: (strip, 2x) b, then (vid), mg and inf raised and spaced
+ps	oldtestamenting02swet	304	4	κακον Bℵ* ᶜ·ᵇRT]	image: (strip, 2x) * then c.b raised and spaced; the rows read ℵ* and ℵᶜ·ᵇ (also at 55:14)

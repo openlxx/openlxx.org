@@ -3,7 +3,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	1:1-45	21	2	1					Aᵇ ᵛⁱᵈ	remark			pl retractavit spiritus accentus passim adpinx	no-lemma
 1chr	1:1	21	3	1	Σηθ	1:1	2	Σήθ,	A	substitution		Σης		ok
 1chr	1:3	21	4	1	{Μαθθουσάλα}	1:3	2	Μαθθουσάλα,	A	substitution		Μαθουσαλα		ok
-1chr	1:4	21	5	1	Ιαφεθ	1:4	6	Ἰάφεθ.	B*ᵛⁱᵈ	omission	om	Ι		ok
+1chr	1:4	21	5	1	Ιαφεθ	1:4	6	Ἰάφεθ.	B*ᵛⁱᵈ	remark	om	Ι		ok
 1chr	1:4	21	5	1	Ιαφεθ	1:4	6	Ἰάφεθ.	Bᵃ	agrees			hab	ok
 1chr	1:5	21	6	1	{Μαγώγ}	1:5	4	Μαγώγ,	A	substitution		Μαγωα		ok
 1chr	1:5	21	6	2	{Μαδάιμ}	1:5	5	Μαδάιμ,	A	substitution		Μαδαϊ		ok
@@ -95,8 +95,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	1:45	22	17	1	{Ἰωαβὰβ}				A	substitution		Ιωβαβ	(item 45)	unmatched
 1chr	1:46	23	1	1	{Γεθθάιμ}	1:46	23	Γεθθάιμ.	A	substitution		Γεθθαμ		ok
 1chr	1:47-49	23	2	1	αντ αυτου	1:47	6-7	ἀντ᾽ αὐτοῦ	A	addition	+	Σαμαα εκ Μασεκκας·| απεθανεν δε Σαμαα· και εβασιλευσε̄| αντ αυτου Σαουλ· εκ Ροωβωθ· της| παρα ποταμον· και απεθανεν Σαουλ·| και εβασιλευσεν αντ αυτου	(48) (49)	ok
-1chr	1:49	23	3	1	{Βαλαεννὼρ}	1:49	1	Βαλαεννὼρ	A	remark		Βαλαεννω̄·|	(item 50)	ok
-1chr	1:50	23	3	1	{Βαλαεννὼρ}	1:50	3	Βαλαεννὼρ	A	remark		Βαλαεννω̄·|	(item 50)	ok
+1chr	1:49	23	3	1	{Βαλαεννὼρ}	1:49	1	Βαλαεννὼρ	A	substitution		Βαλαεννω̄·|	(item 50)	ok
+1chr	1:50	23	3	1	{Βαλαεννὼρ}	1:50	3	Βαλαεννὼρ	A	substitution		Βαλαεννω̄·|	(item 50)	ok
 1chr	1:49	23	3	2	{Ἀχοβώρ}	1:49	3	Ἀχοβώρ.	B	substitution		Αχωβωρ		ok
 1chr	1:50	23	4	1	υιος Βαραδ	1:50	11-12	υἱὸς Βαράδ,	A	omission	om	υιος Βαραδ		ok
 1chr	1:50	23	4	2	Φογωρ	1:50	18	Φόγωρ.	A	addition	+	και ονομα τη γυναικι αυτου| Μεταβεηλ· θυγατηρ· Ματραδ·|		ok
@@ -322,9 +322,11 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	3:11	26	16	1	{Ὀζειὰ}	3:11	4	Ὀζειὰ	A	substitution		Οζιας		ok
 1chr	3:12	26	17	1	{Ἀζαριὰ}	3:12	4	Ἀζαριὰ	A	substitution		Αζαριας		ok
 1chr	3:12	26	17	2	{Ἰωαθὰν}	3:12	7	Ἰωαθὰν	A	substitution		Ιωναθαν		ok
-1chr	3:13	26	18	1	{Ἀχὰς ... αὐτοῦ 3°}	3:13	1-9	Ἀχὰς υἱὸς αὐτοῦ, Ἑζεκίας υἱὸς αὐτοῦ, Μανασσῆς υἱὸς αὐτοῦ,	A¹? ᵛᵉˡ ᶠᵒʳᵗᵉ ᵃ?	agrees		Αχας ... αυτου	(3°) sup ras	ok
+1chr	3:13	26	18	1	{Ἀχὰς ... αὐτοῦ 3°}	3:13	1-9	Ἀχὰς υἱὸς αὐτοῦ, Ἑζεκίας υἱὸς αὐτοῦ, Μανασσῆς υἱὸς αὐτοῦ,	A¹? ᵛᵉˡ ᶠᵒʳᵗᵉ	agrees		Αχας ... αυτου	(3°) sup ras	ok
+1chr	3:13	26	18	1	{Ἀχὰς ... αὐτοῦ 3°}	3:13	1-9	Ἀχὰς υἱὸς αὐτοῦ, Ἑζεκίας υἱὸς αὐτοῦ, Μανασσῆς υἱὸς αὐτοῦ,	Aᵃ?	agrees		Αχας ... αυτου	(3°) sup ras	ok
 1chr	3:14	26	19	1	Αμνων	3:14	1	Ἀμνὼν	Bᵃᵇ	substitution		Αμως		ok
-1chr	3:14	26	19	1	Αμνων	3:14	1	Ἀμνὼν	A¹? ᵛᵉˡ ᶠᵒʳᵗᵉ ᵃ?	substitution		Αμως		ok
+1chr	3:14	26	19	1	Αμνων	3:14	1	Ἀμνὼν	A¹? ᵛᵉˡ ᶠᵒʳᵗᵉ	substitution		Αμως		ok
+1chr	3:14	26	19	1	Αμνων	3:14	1	Ἀμνὼν	Aᵃ?	substitution		Αμως		ok
 1chr	3:14	26	19	2	{Ἰωσειὰ}	3:14	4	Ἰωσειὰ	A	substitution		Ιωσιας		ok
 1chr	3:15	26	20	1	{Ἰωσειά}	3:15	3	Ἰωσειά·	A	substitution		Ιωσια		ok
 1chr	3:15	26	20	2	{Σεδεκιά}	3:15	11	Σεδεκιά,	A	substitution		Σεδεκιας		ok
@@ -404,7 +406,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	4:8	27	16	4	γεννησεις	4:8	10	γεννήσεις	B*	agrees				ok
 1chr	4:8	27	16	4	γεννησεις	4:8	10	γεννήσεις	Bᵇ	agrees				ok
 1chr	4:8	27	16	4	γεννησεις	4:8	10	γεννήσεις	A	agrees				ok
-1chr	4:8	27	16	4	γεννησεις	4:8	10	γεννήσεις	Bᵃᵇ ᵉᵗ ᶜ ⁽ᵛⁱᵈ⁾	substitution		γεννησις		ok
+1chr	4:8	27	16	4	γεννησεις	4:8	10	γεννήσεις	Bᵃᵇ	substitution		γεννησις		ok
+1chr	4:8	27	16	4	γεννησεις	4:8	10	γεννήσεις	Bᶜ ⁽ᵛⁱᵈ⁾	substitution		γεννησις		ok
 1chr	4:9	28	1	1	Ιγαβης 2°	4:9	16	Ἰγαβὴς	A	substitution		Ιαγβης		ok
 1chr	4:10	28	2	1	Ιγαβης	4:10	3	Ἰγαβὴς	A	substitution		Γαβης		ok
 1chr	4:10	28	2	2	{ποιήσῃς}	4:10	25	ποιήσῃς	A	substitution		ποιησεις		ok
@@ -626,7 +629,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	6:5	32	4	3	{Ὀζεί}	6:5	9	Ὀζεί,	A	substitution		Οζι	(item 6)	ok
 1chr	6:6	32	4	3	{Ὀζεί}	6:6	1	Ὀζεὶ	A	substitution		Οζι	(item 6)	ok
 1chr	6:6	32	5	1	{ἐγέννησε}	6:6	2	ἐγέννησε	A	substitution		εγεννησεν		ok
-1chr	6:6	32	5	2	Ζαραια 1°	6:6	4	Ζαραιά,	A	agrees		Ζαραιᾱ|		ok
+1chr	6:6	32	5	2	Ζαραια 1°	6:6	4	Ζαραιά,	A	substitution		Ζαραιᾱ|		ok
 1chr	6:6	32	5	3	Ζαραια 2°	6:6	5	Ζαραιὰ	A	substitution		Ζαριας		ok
 1chr	6:6	32	5	4	Μαρειηλ	6:6	8	Μαρειήλ,	A	substitution		Μαραιωθ	(item 7)	ok
 1chr	6:7	32	5	4	Μαρειηλ	6:7	2	Μαρειὴλ	A	substitution		Μαραιωθ	(item 7)	ok
@@ -833,7 +836,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	7:7	36	10	3	{Ὀζειὴλ}	7:7	8	Ὀζειὴλ	A	substitution		Οζιηλ		ok
 1chr	7:7	36	10	4	Αρειμωθ	7:7	10	Ἀρειμώθ,	A	substitution		Ιε|ριμουθ		ok
 1chr	7:7	36	10	5	Ουρει Ουρι A,					addition	pr	και	Bᵇ⁽ᵛⁱᵈ⁾A)	unmatched
-1chr	7:7	36	10	6	{εἴκοσι}	7:7	22	εἴκοσι	A	agrees		εικοσῑ|		ok
+1chr	7:7	36	10	6	{εἴκοσι}	7:7	22	εἴκοσι	A	substitution		εικοσῑ|		ok
 1chr	7:8	36	11	1	Αβαχει	7:8	3	Ἀβαχεί·	A	substitution		Βοχορ		ok
 1chr	7:8	36	11	2	Αμαριας	7:8	4	Ἀμαρίας	A	substitution		Ζαμαριας		ok
 1chr	7:8	36	11	3	Ελειθαιναν	7:8	10	Ἐλειθαινὰν	A	substitution		Ελιω|ηναι		ok
@@ -1133,7 +1136,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	9:12	41	9	6	Ιεδειου	9:12	14	Ἰεδειοὺ	A	substitution		Ιεζριου		ok
 1chr	9:12	41	9	7	Μασελμωθ	9:12	18	Μασελμὼθ	A	substitution		Μοσολλαμωθ		ok
 1chr	9:12	41	9	8	Εμηρ	9:12	20	Ἐμήρ,	A	substitution		Εμμηρ̄		ok
-1chr	9:12	41	9	8	Εμηρ	9:12	20	Ἐμήρ,	A¹ ᵛᵉˡ ᵃ?	agrees			lineol superscr	ok
+1chr	9:12	41	9	8	Εμηρ	9:12	20	Ἐμήρ,	A¹ ᵛᵉˡ	agrees			lineol superscr	ok
+1chr	9:12	41	9	8	Εμηρ	9:12	20	Ἐμήρ,	Aᵃ?	agrees			lineol superscr	ok
 1chr	9:13	41	10	1	αδελφοι	9:13	2	ἀδελφοὶ	A	addition	pr	οι		ok
 1chr	9:13	41	10	2	εξηκοντα	9:13	9	ἑξήκοντα,	A	substitution		ενενηκοντα		ok
 1chr	9:14	41	11	1	{Λευειτῶν}	9:14	4	Λευειτῶν	A	substitution		Λευιτων		ok
@@ -1181,7 +1185,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	9:29	42	10	1	σκευη 2°	9:29	11	σκεύη	A	addition	pr	τα		ok
 1chr	9:29	42	10	2	του ελαιου	9:29	20-21	τοῦ ἐλαίου,	ℵ*	omission	om	του ελαιου		ok
 1chr	9:29	42	10	2	του ελαιου	9:29	20-21	τοῦ ἐλαίου,	ℵᵃ⁽ᵐᵍ⁾	agrees			hab	ok
-1chr	9:31	42	11	1	{Ματταθίας}	9:31	2	Ματταθίας	B*	agrees		Ματταθι|ας		ok
+1chr	9:31	42	11	1	{Ματταθίας}	9:31	2	Ματταθίας	B*	agrees		Ματταθι|ας	division	ok
 1chr	9:31	42	11	1	{Ματταθίας}	9:31	2	Ματταθίας	Bᵇ ᵛⁱᵈ	substitution		Ματτθι|ας		ok
 1chr	9:31	42	11	2	{Λευειτῶν}	9:31	5	Λευειτῶν,	A	substitution		Λευιτων		ok
 1chr	9:31	42	11	3	{Κορείτῃ}	9:31	12	Κορείτῃ,	B	substitution		Κορειτης		ok
@@ -1338,6 +1342,125 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	11:3	44	10	1	εις 1°	11:3	9	εἰς	A	substitution		εν		ok
 1chr	11:3	44	10	2	{ἐναντίον}	11:3	20	ἐναντίον	A	substitution		εναντι		ok
 1chr	11:3	44	10	3	εις βασ.	11:3	26-27	εἰς βασιλέα	Aᵃ?	agrees		εις βα	sup ras	ok
+1chr	11:4	45	1	1	αυτου	11:4	7	αὐτοῦ	ℵ*	omission	om			ok
+1chr	11:4	45	1	1	αυτου	11:4	7	αὐτοῦ	ℵᵃ ᵐᵍ	agrees			hab	ok
+1chr	11:4	45	1	1	αυτου	11:4	7	αὐτοῦ	A	substitution		Ι̅σ̅λ̅		ok
+1chr	11:4	45	1	2	εις	11:4	8	εἰς	ℵ	omission	om			ok
+1chr	11:4	45	1	2	εις	11:4	8	εἰς	A	substitution		επι		ok
+1chr	11:4	45	1	3	Ιεβους 2°	11:4	19	Ἰεβοὺς	A	substitution		γην		ok
+1chr	11:5	45	2	1	ειπαν	11:5	1	εἶπαν	A	addition	+	δε οι| κατοικουντες Ιεβους		ok
+1chr	11:5	45	2	2	{Σειών}	11:5	11	Σειών,	ℵ	substitution		Σιων		ok
+1chr	11:5	45	2	2	{Σειών}	11:5	11	Σειών,	A	substitution		Σιων		ok
+1chr	11:6	45	3	1	Ιεβουσαιον	11:6	6	Ἰεβουσαῖον	ℵ*	addition	pr	τον		ok
+1chr	11:6	45	3	1	Ιεβουσαιον	11:6	6	Ἰεβουσαῖον	ℵᵃ	agrees			om	ok
+1chr	11:6	45	3	2	{Ἰεβουσαῖον}	11:6	6	Ἰεβουσαῖον	A¹	agrees		εβ	sup ras 3 litt	ok
+1chr	11:6	45	3	3	{ἔσται}	11:6	10	ἔσται	ℵ	substitution		εστε		ok
+1chr	11:6	45	3	4	{εἰς στρατηγόν}	11:6	14-15	εἰς στρατηγόν·	A	substitution		ειστρατηγον		ok
+1chr	11:6	45	3	5	{αὐτῇ}	11:6	19	αὐτῇ	B*	agrees		αυτη		ok
+1chr	11:6	45	3	5	{αὐτῇ}	11:6	19	αὐτῇ	Bᵃ	substitution		αυτην		ok
+1chr	11:6	45	3	6	{Σαρουιά}	11:6	24	Σαρουιά,	A	substitution		Σαρουιας		ok
+1chr	11:8	45	4	1	{ᾠκοδόμησεν}	11:8	2	ᾠκοδόμησεν	ℵ	substitution		οικοδομησεν		ok
+1chr	11:9	45	5	1	πορευομενος	11:9	4	πορευόμενος,	ℵ*	addition	+	μετ αυτου		ok
+1chr	11:9	45	5	1	πορευομενος	11:9	4	πορευόμενος,	ℵᵃ	agrees			om	ok
+1chr	11:9	45	5	1	πορευομενος	11:9	4	πορευόμενος,	A	addition	+	και μεγαλυνομενος		ok
+1chr	11:10	45	6	1	τη βασ.	11:10	16-17	τῇ βασιλείᾳ	ℵ	omission	om	τη		ok
+1chr	11:10	45	6	2	επι	11:10	29	ἐπὶ	ℵ	substitution		εν		ok
+1chr	11:11	45	7	1	του Δ.	11:11	7-8	τοῦ Δαυείδ·	A¹	agrees		του	sup ras	ok
+1chr	11:11	45	7	2	{Ἰεσεβαδὰ}	11:11	9	Ἰεσεβαδὰ	ℵ	substitution		Ιεσσαιβαδα		ok
+1chr	11:11	45	7	2	{Ἰεσεβαδὰ}	11:11	9	Ἰεσεβαδὰ	A	substitution		Ισβααμ		ok
+1chr	11:11	45	7	3	{Ἁχαμανεὶ}	11:11	11	Ἁχαμανεὶ	ℵ	substitution		Αχαμαννι		ok
+1chr	11:11	45	7	3	{Ἁχαμανεὶ}	11:11	11	Ἁχαμανεὶ	A	substitution		Αχαμανι		ok
+1chr	11:11	45	7	4	πρωτος	11:11	12	πρῶτος	A	substitution		πρωτοτοκος		ok
+1chr	11:11	45	7	5	{ἐσπάσατο}	11:11	16	ἐσπάσατο	A*	substitution		εσπατο		ok
+1chr	11:11	45	7	5	{ἐσπάσατο}	11:11	16	ἐσπάσατο	A¹	agrees		εσπασατο		ok
+1chr	11:11	45	7	6	{τριακοσίους}	11:11	22	τριακοσίους	ℵ*	substitution		τριακοσιας		ok
+1chr	11:11	45	7	6	{τριακοσίους}	11:11	22	τριακοσίους	ℵᵃ	agrees		τριακοσιους		ok
+1chr	11:12	45	8	1	{Δωδαὶ}	11:12	6	Δωδαὶ	ℵ	substitution		Δωδε		ok
+1chr	11:12	45	8	2	Αρχωνει	11:12	8	Ἀρχωνεί,	ℵ	substitution		Αχωνει		ok
+1chr	11:12	45	8	2	Αρχωνει	11:12	8	Ἀρχωνεί,	A	substitution		Αχωχι		ok
+1chr	11:12	45	8	3	{τρισὶν}	11:12	13	τρισὶν	A	substitution		τρισι		ok
+1chr	11:12	45	8	4	{δυνατοῖς}	11:12	14	δυνατοῖς.	A	substitution		δυνατος		ok
+1chr	11:13	45	9	1	{Φασοδομή}	11:13	6	Φασοδομή,	A	substitution		Φασοδομῑ|		ok
+1chr	11:13	45	9	2	{ἐκεῖ εἰς πόλεμον}	11:13	11-13	ἐκεῖ εἰς πόλεμον,	ℵ	transposition		εις πολεμον εκει		ok
+1chr	11:13	45	9	3	{πλήρης}	11:13	19	πλήρης	A	substitution		πληρεις		ok
+1chr	11:15	45	10	1	τρεις	11:15	3	τρεῖς	A	addition	pr	οι		ok
+1chr	11:15	45	10	2	παρεμβ.	11:15	18	παρεμβολὴ	A	addition	pr	η		ok
+1chr	11:15	45	10	3	εν τη κ.	11:15	21-23	ἐν τῇ κοιλάδι	A	addition	pr	παρεμβεβληκει		ok
+1chr	11:16	45	11	1	συστεμα	11:16	9	σύστεμα	A	substitution		υποστεμα		ok
+1chr	11:16	45	11	2	Βαιθλεεμ	11:16	14	Βαιθλέεμ.	ℵ	substitution		τη Βηθλεεμ		ok
+1chr	11:16	45	11	2	Βαιθλεεμ	11:16	14	Βαιθλέεμ.	A	substitution		τη Βηθλεεμ		ok
+1chr	11:17	45	12	1	{Βηθλέεμ}	11:17	13	Βηθλέεμ	ℵ	substitution		Βαιθλεεμ		ok
+1chr	11:18	45	13	1	{καὶ διέρρηξαν ... πύλῃ}	11:18	1-22	καὶ διέρρηξαν οἱ τρεῖς τὴν παρεμβολὴν τῶν ἀλλοφύλων καὶ ὑδρεύσαντο ὕδωρ ἐκ τοῦ λάκκου τοῦ ἐν Βαιθλέεμ, ὃς ἦν ἐν τῇ πύλῃ,	ℵ*	omission	om	και διερρηξαν ... πυλη		ok
+1chr	11:18	45	13	1	{καὶ διέρρηξαν ... πύλῃ}	11:18	1-22	καὶ διέρρηξαν οἱ τρεῖς τὴν παρεμβολὴν τῶν ἀλλοφύλων καὶ ὑδρεύσαντο ὕδωρ ἐκ τοῦ λάκκου τοῦ ἐν Βαιθλέεμ, ὃς ἦν ἐν τῇ πύλῃ,	ℵᵃ ᵐᵍ ˢᵘᵖ	substitution		ϗ διερρηξαν οι γ την παρεμβολην| των αλλοφυλων ϗ υδρευσαντο υδωρ| εκ του λακκου του εν Βεθλεεμ ος ην| εν τη πυλη	hab	ok
+1chr	11:18	46	1	1	{Βαιθλέεμ}	11:18	17	Βαιθλέεμ,	ℵ	substitution		Βεθλεεμ		ok
+1chr	11:18	46	1	1	{Βαιθλέεμ}	11:18	17	Βαιθλέεμ,	A	substitution		Βηθλεεμ		ok
+1chr	11:18	46	1	2	ελαβον	11:18	24	ἔλαβον	Bᵃᵐᵍ	addition	+	και ηλθον		ok
+1chr	11:18	46	1	2	ελαβον	11:18	24	ἔλαβον	ℵ	addition	+	και ηλθον		ok
+1chr	11:18	46	1	2	ελαβον	11:18	24	ἔλαβον	A	addition	+	και ηλθον		ok
+1chr	11:18	46	1	3	ηθελεν	11:18	29	ἤθελεν	A	substitution		ηθελησεν		ok
+1chr	11:19	46	2	1	τουτων	11:19	15	τούτων	ℵ*	substitution		τουτο		ok
+1chr	11:19	46	2	1	τουτων	11:19	15	τούτων	ℵ?	agrees		τουτων		ok
+1chr	11:19	46	2	2	ψυχαις 2°	11:19	22	ψυχαῖς	Aᵇ	agrees		α	sup ras	ok
+1chr	11:19	46	2	3	ηνεγκαν	11:19	24	ἤνεγκαν·	A	addition	+	αυτον		ok
+1chr	11:19	46	2	4	{ἐβούλετο}	11:19	27	ἐβούλετο	ℵ*	substitution		ηβουλοντο		ok
+1chr	11:19	46	2	4	{ἐβούλετο}	11:19	27	ἐβούλετο	ℵ¹	agrees		εβουλετο		ok
+1chr	11:19	46	2	5	πιειν	11:19	28	πιεῖν	ℵ	substitution		πιν		ok
+1chr	11:19	46	2	6	αυτο	11:19	29	αὐτό.	A	substitution		αυτον		ok
+1chr	11:20	46	3	1	{Ἀβεισὰ}	11:20	2	Ἀβεισὰ	A	substitution		Αβεσσα		ok
+1chr	11:20	46	3	2	αδελφος|	11:20	3	ἀδελφὸς	A	addition	pr	ο		ok
+1chr	11:20	46	3	3	τριων	11:20	9	τριῶν,	A	substitution		πατριων		ok
+1chr	11:20	46	3	4	{ἐσπάσατο}	11:20	11	ἐσπάσατο	A*ᵛⁱᵈ	substitution		εσπατο		ok
+1chr	11:20	46	3	4	{ἐσπάσατο}	11:20	11	ἐσπάσατο	A¹	agrees		εσπασατο	[ασ sup ras]	ok
+1chr	11:20	46	3	5	{τριακοσίους}	11:20	16	τριακοσίους	ℵ*	substitution		τριακοσιας		ok
+1chr	11:20	46	3	5	{τριακοσίους}	11:20	16	τριακοσίους	ℵᵃ	agrees		τριακοσιους		ok
+1chr	11:20	46	3	5	{τριακοσίους}	11:20	16	τριακοσίους	A	substitution		εξακοσιους		ok
+1chr	11:20	46	3	6	και 2°	11:20	21	καὶ	A	omission	om	και	2°	ok
+1chr	11:20	46	3	7	τοις τρ.	11:20	26-27	τοῖς τρισίν,	A	substitution		ταις τρ.		ok
+1chr	11:21	46	4	1	αυτοις	11:21	10	αὐτοῖς	A	substitution		αυτος		ok
+1chr	11:22	46	5	1	Βαναια	11:22	2	Βαναιὰ	ℵ	substitution		Βανια		ok
+1chr	11:22	46	5	1	Βαναια	11:22	2	Βαναιὰ	Bᵇ	substitution		Καναια		ok
+1chr	11:22	46	5	1	Βαναια	11:22	2	Βαναιὰ	A	substitution		Βαναιας		ok
+1chr	11:22	46	5	2	υπερ	11:22	11	ὑπὲρ		remark			hactenus Cod Sin-Petr	unattributed
+1chr	11:22	46	5	3	Καβασαηλ	11:22	12	Καβασαήλ·	ℵᵛⁱᵈ	substitution		Βασαηλ	(certe sic inc Cod Frid-Aug)	ok
+1chr	11:22	46	5	4	ουτος 1°	11:22	13	οὗτος	Bᵉᵈⁱᵗ	substitution		ουτες		ok
+1chr	11:23	46	6	1	ουτος	11:23	2	οὗτος	ℵ	omission	om	ουτος		ok
+1chr	11:23	46	6	2	ανδρα 2°	11:23	8	ἄνδρα	ℵ	omission	om	ανδρα	2°	ok
+1chr	11:23	46	6	3	{ὁρατὸν}	11:23	9	ὁρατὸν	ℵ*	substitution		αορατον		ok
+1chr	11:23	46	6	3	{ὁρατὸν}	11:23	9	ὁρατὸν	ℵ¹	agrees		ορ.		ok
+1chr	11:23	46	6	4	χειρι	11:23	13	χειρὶ	A	addition	pr	τη		ok
+1chr	11:23	46	6	5	ως	11:23	17	ὡς	ℵ	substitution		ωσει		ok
+1chr	11:23	46	6	6	υφαινοντων	11:23	19	ὑφαινόντων·	ℵ	addition	pr	των		ok
+1chr	11:23	46	6	7	{Βαναίας}	11:23	24	Βαναίας	ℵ	substitution		Βανεας	(item 24)	ok
+1chr	11:24	46	6	7	{Βαναίας}	11:24	3	Βαναίας	ℵ	substitution		Βανεας	(item 24)	ok
+1chr	11:23	46	6	8	{ἀφείλατο}	11:23	28	ἀφείλατο	ℵ	substitution		αφειλετο		ok
+1chr	11:24	46	7	1	Ιωαδ	11:24	5	Ἰωάδ,	ℵ	substitution		Ιωδαε		ok
+1chr	11:24	46	7	1	Ιωαδ	11:24	5	Ἰωάδ,	A	substitution		Ιωδαε		ok
+1chr	11:24	46	7	2	τουτω	11:24	7	τούτῳ	ℵ	substitution		τουτο		ok
+1chr	11:24	46	7	3	{τρισὶν}	11:24	11	τρισὶν	A	substitution		τρισι		ok
+1chr	11:25	46	8	1	ενδοξος	11:25	4	ἔνδοξος	A	addition	pr	ην		ok
+1chr	11:25	46	8	1	ενδοξος	11:25	4	ἔνδοξος	Aᵃ?	addition	pr	η	sup ras	ok
+1chr	11:26	46	9	1	δυνατοι	11:26	2	δυνατοὶ	A	addition	pr	οι		ok
+1chr	11:26	46	9	2	Ιωαβ	11:26	7	Ἰωάβ,	ℵ	substitution		Ιωα		ok
+1chr	11:26	46	9	2	Ιωαβ	11:26	7	Ἰωάβ,	A	substitution		Ιωα		ok
+1chr	11:26	46	9	3	{Δωδῶε}	11:26	10	Δωδῶε	A	substitution		Δωδωαι		ok
+1chr	11:26	46	9	4	Βαιθλαεμ	11:26	11	Βαιθλάεμ,	ℵ	substitution		Καθλαεμ		ok
+1chr	11:26	46	9	4	Βαιθλαεμ	11:26	11	Βαιθλάεμ,	A	addition	pr	εκ		ok
+1chr	11:27	46	10	1					A	substitution		Σαμαωθ ... Φελωνει | Σαμωθ· Θαδι Χελλης·| ο Φαλλωνι		no-lemma
+1chr	11:27	46	10	1					ℵ	substitution		Φελλ.		no-lemma
+1chr	11:28	46	11	1	Εκτης ο Θεκω	11:28	3-5	Ἐκτὴς ὁ Θεκώ,	A	substitution		Εκκης ο Θε|κωι·		ok
+1chr	11:28	46	11	2	{Ἀναθωθεί}	11:28	8	Ἀναθωθεί,	A	substitution		Αναθωθι		ok
+1chr	11:29	46	12	1	Σοβοχαι ο Αθει	11:29	1-3	Σοβοχαὶ ὁ Ἁθεί,	ℵ	substitution		Σοβοχε ο Ιαθει		ok
+1chr	11:29	46	12	1	Σοβοχαι ο Αθει	11:29	1-3	Σοβοχαὶ ὁ Ἁθεί,	A	substitution		και Σοβ’·|βο|χαι ο Ασωθι·		ok
+1chr	11:29	46	12	2	{Ἠλεὶ}	11:29	4	Ἠλεὶ	Aᵃ	substitution		Ηλι	(sup ras)	ok
+1chr	11:29	46	12	3	ο Αχωνει	11:29	5-6	ὁ Ἀχωνεί,	ℵ*	substitution		θ Αναχωνει		ok
+1chr	11:29	46	12	3	ο Αχωνει	11:29	5-6	ὁ Ἀχωνεί,	ℵ¹	agrees		ο Αχωνει		ok
+1chr	11:29	46	12	3	ο Αχωνει	11:29	5-6	ὁ Ἀχωνεί,	Aᵃ	substitution		ο Αχωρ	(sup ras seq ras)	ok
+1chr	11:30	46	13	1	Νεερε ... Νετωφατει (Ετωφ. B*)	11:30	1-8	Νεερὲ ὁ Νεθωφατεί, Χθάοδ υἱὸς Νοοζὰ ὁ Νετωφατεί,	ℵ	substitution		Νεερε ο Νοτωφωτει Χοαοδ ... Νετωφαθει		ok
+1chr	11:30	46	13	1	Νεερε ... Νετωφατει (Ετωφ. B*)	11:30	1-8	Νεερὲ ὁ Νεθωφατεί, Χθάοδ υἱὸς Νοοζὰ ὁ Νετωφατεί,	A	substitution		Μοορα ο Νετω|φαθι Ελαδ· υιος Βαανα ο Νετωφαθι·	·	ok
+1chr	11:30	46	13	1	Νεερε ... Νετωφατει (Ετωφ. B*)	11:30	1-8	Νεερὲ ὁ Νεθωφατεί, Χθάοδ υἱὸς Νοοζὰ ὁ Νετωφατεί,	A?	substitution		Μ. ο Νετω	sup ras pl litt	ok
+1chr	11:30	46	13	1	Νεερε ... Νετωφατει (Ετωφ. B*)	11:30	8	Νετωφατεί,	B*	substitution		Ετωφ.		ok
+1chr	11:31	46	14	1	Αιρει	11:31	1	Αἰρεὶ	ℵ	substitution		Αιθει		ok
+1chr	11:31	46	14	1	Αιρει	11:31	1	Αἰρεὶ	A	substitution		Ηθου		ok
 1chr	11:31	47	1	1	Ρεβιε	11:31	3	Ῥεβιὲ	ℵ	substitution		Ραβειαι		ok
 1chr	11:31	47	1	1	Ρεβιε	11:31	3	Ῥεβιὲ	A	substitution		Ρηβαι		ok
 1chr	11:31	47	1	2	{Φαραθωνεί}	11:31	9	Φαραθωνεί,	ℵ*	substitution		Φαραθωθει		ok
@@ -1591,6 +1714,53 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	12:28	49	9	1	{ἰσχύι}	12:28	5	ἰσχύι,	ℵ	substitution		ισχυει		ok
 1chr	12:28	49	9	2	δυο	12:28	13	δύο.	A	addition	pr	και		ok
 1chr	12:29	49	10	1	των υιων	12:29	2-3	τῶν υἱῶν	A	addition	pr	εκ		ok
+1chr	12:29	50	1	1	φυλακην	12:29	17	φυλακὴν	A	substitution		φυλην		ok
+1chr	12:30	50	2	1	και 1°	12:30	1	καὶ	ℵ	omission	om	και	1°	ok
+1chr	12:30	50	2	2	κατ οικους	12:30	13-14	κατ᾽ οἴκους	ℵ	substitution		κατοικουντες		ok
+1chr	12:30	50	2	3	αυτων	12:30	16	αὐτῶν.	B*	addition	+	ι		ok
+1chr	12:30	50	2	3	αυτων	12:30	16	αὐτῶν.	Bᵃ?	remark			improb	ok
+1chr	12:31	50	3	1	{φυλῆς}	12:31	5	φυλῆς	ℵ	substitution		φυλους		ok
+1chr	12:31	50	3	2	χιλιαδες	12:31	9	χιλιάδες,	ℵ	addition	+	χιλιοι		ok
+1chr	12:31	50	3	3	και 2°	12:31	10	καὶ	A	omission	om	και	2°	ok
+1chr	12:32	50	4	1	{Ἰσσαχὰρ}	12:32	5	Ἰσσαχὰρ	A	substitution		Εισσαχαρ		ok
+1chr	12:32	50	4	2	τι	12:32	12	τί	A	substitution		οτι		ok
+1chr	12:32	50	4	3	{ποιήσαι}	12:32	13	ποιήσαι	ℵ	substitution		ποιησει		ok
+1chr	12:32	50	4	4	Ισραηλ	12:32	14	Ἰσραήλ,	A	addition	+	εις τας αρχας| αυτων		ok
+1chr	12:32	50	4	5	αυτων 1°	12:32	19	αὐτῶν	ℵ	omission	om	αυτων	1°	ok
+1chr	12:33	50	5	1	και	12:33	1	καὶ	ℵ	substitution		οι		ok
+1chr	12:33	50	5	2	χεροκενως	12:33	18	χεροκένως.	A	agrees				ok
+1chr	12:33	50	5	2	χεροκενως	12:33	18	χεροκένως.	B*	substitution		χορεκαινως		ok
+1chr	12:33	50	5	2	χεροκενως	12:33	18	χεροκένως.	Bᵃᵇ	substitution		χεροκαινως		ok
+1chr	12:33	50	5	2	χεροκενως	12:33	18	χεροκένως.	ℵ	substitution		χαιροκαινως		ok
+1chr	12:34	50	6	1	{Νεφθαλεὶ}	12:34	3	Νεφθαλεὶ	A	substitution		Νεφθαλειμ		ok
+1chr	12:35	50	7	1	{Δανειτῶν}	12:35	4	Δανειτῶν	ℵ	substitution		Δανιτων		ok
+1chr	12:35	50	7	1	{Δανειτῶν}	12:35	4	Δανειτῶν	A	substitution		Δανιτων		ok
+1chr	12:35	50	7	2	οκτω	12:35	9	ὀκτὼ	A	addition	pr	και		ok
+1chr	12:36	50	8	1	{τεσσεράκοντα}	12:36	9	τεσσεράκοντα	Bᵇ	substitution		τεσσαρακ.		ok
+1chr	12:36	50	8	2	{χιλιάδες}	12:36	10	χιλιάδες.	A	substitution		χιλιαδας		ok
+1chr	12:37	50	9	1	{Γαδδεὶ}	12:37	9	Γαδδεὶ	ℵ	substitution		Γαδδειν		ok
+1chr	12:37	50	9	1	{Γαδδεὶ}	12:37	9	Γαδδεὶ	A	substitution		Γαδδι		ok
+1chr	12:37	50	9	2	{φυλῆς}	12:37	14	φυλῆς	ℵ*	substitution		φυλους		ok
+1chr	12:37	50	9	2	{φυλῆς}	12:37	14	φυλῆς	ℵᶜ·ᵃ	agrees		φυλης		ok
+1chr	12:37	50	9	3	{σκεύεσιν πολεμικοῖς ἑκατὸν}	12:37	18-20	σκεύεσιν πολεμικοῖς ἑκατὸν	Aᵃ	agrees		σκευεσιν πολεμικοις εκατον	sup ras	ok
+1chr	12:38	50	10	1	{ὁ κατάλοιπος}	12:38	22-23	ὁ κατάλοιπος	ℵ*	substitution		οι καταλοιποι		ok
+1chr	12:38	50	10	1	{ὁ κατάλοιπος}	12:38	22-23	ὁ κατάλοιπος	ℵᶜ·ᵃ	substitution		οι καταλοιπος		ok
+1chr	12:38	50	10	2	του βασιλευσαι τον Δᾱδ (2°)	12:38	27-30	τοῦ βασιλεῦσαι τὸν Δαυείδ.	A	omission	om	του βασιλευσαι τον Δᾱδ	(2°)	ok
+1chr	12:39	50	11	1	και πινοντες	12:39	7-8	καὶ πίνοντες,	ℵ	omission	om	και πινοντες		ok
+1chr	12:39	50	11	2	ητοιμασαν	12:39	10	ἡτοίμασαν	Aᵃ?ᵐᵍ	addition	+	αυτοις		ok
+1chr	12:40	50	12	1	{ὁμοροῦντες}	12:40	3	ὁμοροῦντες	ℵ	substitution		ομοροουντες		ok
+1chr	12:40	50	12	1	{ὁμοροῦντες}	12:40	3	ὁμοροῦντες	A	substitution		ομυρουντες		ok
+1chr	12:40	50	12	2	{Νεφθαλεὶ}	12:40	10	Νεφθαλεὶ	ℵ	substitution		Νεφθαλειμ		ok
+1chr	12:40	50	12	3	των ημιονων και επι	12:40	20-23	τῶν ἡμιόνων καὶ ἐπὶ	A*	omission	om	των ημιονων και επι		ok
+1chr	12:40	50	12	3	των ημιονων και επι	12:40	20-23	τῶν ἡμιόνων καὶ ἐπὶ	Aᵃ	agrees			hab sup ras et in mg	ok
+1chr	13:2	50	13	1	παση 1°	13:2	4	πάσῃ	A	addition	pr	τη		ok
+1chr	13:2	50	13	2	ημων	13:2	15	ἡμῶν	A	substitution		υμων		ok
+1chr	13:2	50	13	3	{εὐωδώθη}	13:2	16	εὐωδώθη,	ℵ	substitution		ευοδωθη		ok
+1chr	13:2	50	13	3	{εὐωδώθη}	13:2	16	εὐωδώθη,	A	substitution		ευοδωθη		ok
+1chr	13:2	50	13	4	υμων	13:2	21	ὑμῶν	ℵ	substitution		ημων		ok
+1chr	13:2	50	13	4	υμων	13:2	21	ὑμῶν	A	substitution		ημων		ok
+1chr	13:2	50	13	5	{ὑπολελειμμένους}	13:2	23	ὑπολελειμμένους	ℵ	substitution		υπολελιμμ.		ok
+1chr	13:2	50	13	5	{ὑπολελειμμένους}	13:2	23	ὑπολελειμμένους	A	substitution		υπολελιμμ.		ok
 1chr	13:2	51	1	1	{Λευεῖται}	13:2	34	Λευεῖται	ℵ	substitution		Λευιται		ok
 1chr	13:2	51	1	1	{Λευεῖται}	13:2	34	Λευεῖται	A	substitution		Λευιται		ok
 1chr	13:2	51	1	2	{πόλεσιν}	13:2	36	πόλεσιν	A	substitution		πολεσι		ok
@@ -1613,11 +1783,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	13:9	51	7	3	και 3°	13:9	16	καὶ	A	agrees			superscr	ok
 1chr	13:10	51	8	1	εθυμωθη	13:10	2	ἐθυμώθη	ℵ	addition	+	οργη		ok
 1chr	13:10	51	8	2	Κυριος	13:10	3	Κύριος	A	addition	+	οργη		ok
-1chr	13:11	51	9	1					X	remark			pl retractavit usque ad	no-lemma
-1chr	13:11	51	9	1					V	remark			pl retractavit usque ad	no-lemma
-1chr	13:11	51	9	1					I	remark			pl retractavit usque ad	no-lemma
-1chr	13:11	51	9	1					21	remark			pl retractavit usque ad	no-lemma
-1chr	13:11	51	9	1					Aᵇ	remark			pl retractavit usque ad	no-lemma
+1chr	13:11	51	9	1					Aᵇ	remark			pl retractavit usque ad XVI 21	no-lemma
 1chr	13:12	51	10	1	{τὴν κιβωτὸν τοῦ θεοῦ πρὸς ἐμαυτόν}	13:12	13-18	τὴν κιβωτὸν τοῦ θεοῦ πρὸς ἐμαυτόν;	A	transposition		προς εμαυτον την κιβωτον του θ̅υ̅		ok
 1chr	13:13	51	11	1	την κιβωτον	13:13	5-6	τὴν κιβωτὸν	ℵ	omission	om	την κιβωτον		ok
 1chr	13:13	51	11	2	προς εαυτον	13:13	7-8	πρὸς ἑαυτὸν	ℵ	addition	pr	το		ok
@@ -1667,7 +1833,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	14:11	52	9	1	Φααλφαθισειμ	14:11	4	Φααλφαθισείμ,	A	substitution		Βααλ’φαρασειν		ok
 1chr	14:11	52	9	2	διεκοψεν	14:11	13	Διέκοψεν	ℵ	substitution		διακοψον		ok
 1chr	14:11	52	9	2	διεκοψεν	14:11	13	Διέκοψεν	A	addition	+	θ̅ς̅		ok
-1chr	14:11	52	9	3	διακοπη	14:11	31	Διακοπὴ	ℵ	agrees		διακοπη̄		ok
+1chr	14:11	52	9	3	διακοπη	14:11	31	Διακοπὴ	ℵ	substitution		διακοπη̄		ok
 1chr	14:11	52	9	4	Φαρισιν	14:11	32	Φαρισίν.	ℵ	substitution		Φαριειν		ok
 1chr	14:11	52	9	4	Φαρισιν	14:11	32	Φαρισίν.	A	substitution		Φαρασειν		ok
 1chr	14:12	52	10	1	{ἐνκατέλιπον}	14:12	2	ἐνκατέλιπον	Bᵇ	substitution		εγκατελιπον		ok
@@ -1729,7 +1895,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	15:6	53	9	1	{Μερραρεί}	15:6	3	Μερραρεί,	ℵ	substitution		Μεραρει		ok
 1chr	15:6	53	9	1	{Μερραρεί}	15:6	3	Μερραρεί,	Aᵃ	substitution		Μεραρι		ok
 1chr	15:6	53	9	2	{Ἀσαὶ}	15:6	4	Ἀσαὶ	Aᵃ	substitution		Ασαιας		ok
-1chr	15:6	53	9	3	πεντ·				A	addition	pr	και		unmatched
+1chr	15:6	53	9	3	πεντ·	15:6	12	πεντήκοντα·	A	addition	pr	και		ok
 1chr	15:7	53	10	1	{Γηρσάμ}	15:7	3	Γηρσάμ,	Aᵃ	substitution		Γηρσων		ok
 1chr	15:7	53	10	2	πεντηκοντα	15:7	12	πεντήκοντα·	A	substitution		και τριακοντα		ok
 1chr	15:8	53	11	1	{Ἐλεισαφάτ}	15:8	3	Ἐλεισαφάτ,	A	substitution		Ελισαφαν		ok
@@ -1768,7 +1934,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	15:26	53	15	1	{Λευειτῶν}	15:26	9	Λευείτας	A	substitution		Λευιτ.	(item 14, 15, 17, 22, 26)	ok
 1chr	15:12	53	15	2	{ἀνοίσετε}	15:12	16	ἀνοίσετε	A	substitution		ανοισεται		ok
 1chr	15:12	53	15	3	{ἡτοίμασα}	15:12	23	ἡτοίμασα	ℵ	substitution		ητοιμασας		ok
-1chr	15:12	53	15	4	αυτη	15:12	24	αὐτῇ.	A	agrees		αυτη̄|		ok
+1chr	15:12	53	15	4	αυτη	15:12	24	αὐτῇ.	A	substitution		αυτη̄|		ok
 1chr	15:13	53	16	1	υμας	15:13	6	ὑμᾶς	Aᵃ?	agrees		ας	sup ras	ok
 1chr	15:13	53	16	2	ημων	15:13	11	ἡμῶν	ℵ	substitution		υμων		ok
 1chr	15:14	53	17	1	{ἱερεῖς}	15:14	4	ἱερεῖς	ℵ*	substitution		αρχιερεις		ok
@@ -1865,7 +2031,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	15:28	55	1	2	{σωφὲρ}	15:28	14	σωφὲρ	ℵ	substitution		σωφειρ		ok
 1chr	15:28	55	1	3	κινυραις	15:28	25	κινύραις.	Aᵇ	substitution		κιννυρα	superscr	ok
 1chr	15:29	55	2	1	διαθηκης	15:29	4	διαθήκης	A	addition	pr	της		ok
-1chr	15:29	55	2	2	ηλθεν	15:29	7	ἦλθεν	Aᵇ? ᶜ? ᵛⁱᵈ	substitution		καθεν		ok
+1chr	15:29	55	2	2	ηλθεν	15:29	7	ἦλθεν	Aᵇ?	substitution		καθεν		ok
+1chr	15:29	55	2	2	ηλθεν	15:29	7	ἦλθεν	Aᶜ? ᵛⁱᵈ	substitution		καθεν		ok
 1chr	15:29	55	2	3	{Μελχὸλ}	15:29	12	Μελχὸλ	ℵ	substitution		Μελχορλ		ok
 1chr	15:29	55	2	4	θυγατηρ	15:29	13	θυγάτηρ	A	addition	pr	η		ok
 1chr	15:29	55	2	5	{εἶδεν}	15:29	20	εἶδεν	A	substitution		ιδεν		ok
@@ -2002,7 +2169,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	17:6	58	9	2	{ᾠκοδομήκατέ}	17:6	24	ᾠκοδομήκατέ	ℵ	substitution		οικοδομηκατε		ok
 1chr	17:7	58	10	1	ηγουμενον	17:7	24	ἡγούμενον	ℵ	addition	+	μου		ok
 1chr	17:7	58	10	2	μου 2°	17:7	28	μου	ℵ* ᵛⁱᵈ	omission	om	μου	2°	ok
-1chr	17:7	58	10	2	μου 2°	17:7	28	μου	ℵᶜ·ᵃ	agrees			hab ᵐᵍ)	ok
+1chr	17:7	58	10	2	μου 2°	17:7	28	μου	ℵᶜ·ᵃ ᵐᵍ	agrees			hab	ok
 1chr	17:8	58	11	1	{ἐξωλέθρευσα}	17:8	10	ἐξωλέθρευσα	Bᵇ	substitution		εξωλοθρ.		ok
 1chr	17:9	58	12	1	προσθησει	17:9	21	προσθήσει	B	agrees				ok
 1chr	17:9	58	12	1	προσθησει	17:9	21	προσθήσει	ℵᶜ·ᵃ	agrees				ok
@@ -2108,7 +2275,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	18:11	60	10	1	ταυτα	18:11	2	ταῦτα	ℵ*	omission	om	ταυτα		ok
 1chr	18:11	60	10	1	ταυτα	18:11	2	ταῦτα	ℵᶜ·ᵃ?⁽ᵐᵍ⁾	agrees			hab	ok
 1chr	18:11	60	10	2	{χρυσίου}	18:11	12	χρυσίου	A	substitution		χρυσειον		ok
-1chr	18:11	60	10	3	{ἐθνῶν}	18:11	18	ἐθνῶν,	ℵ*	agrees		εθν|ων		ok
+1chr	18:11	60	10	3	{ἐθνῶν}	18:11	18	ἐθνῶν,	ℵ*	agrees		εθν|ων	division	ok
 1chr	18:11	60	10	3	{ἐθνῶν}	18:11	18	ἐθνῶν,	ℵ?	substitution		εθνω̄| ω̇ν̇		ok
 1chr	18:12	60	11	1	{Ἀβεσσὰ}	18:12	2	Ἀβεσσὰ	A	substitution		Αβισα		ok
 1chr	18:12	60	11	2	{Σαρουίας}	18:12	4	Σαρουίας	ℵ	substitution		Σαρουια		ok
@@ -2224,7 +2391,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	20:1	63	1	4	{Ῥάββαν, Ῥαββὰ}				A	substitution		Ραββαθ	(bis)	unmatched
 1chr	20:1	63	1	5	επαταξεν	20:1	38	ἐπάταξεν	A	addition	+	Ιωαβ		ok
 1chr	20:2	63	2	1	{Μολχὸλ}	20:2	6	Μολχὸλ	A	substitution		Μολχομ		ok
-1chr	20:3	63	3	1	αυτη	20:3	6	αὐτῇ	A	agrees			seq ras 1 lit in	ok
+1chr	20:3	63	3	1	αυτη	20:3	6	αὐτῇ	A	remark			seq ras 1 lit in	ok
 1chr	20:3	63	3	2	εξηγαγεν	20:3	7	ἐξήγαγεν	A	substitution		εξηνεγκεν		ok
 1chr	20:3	63	3	3	τοις παισιν	20:3	19-20	τοῖς παισὶν	A	substitution		πασιν ταις πολεσιν	(sic)	ok
 1chr	20:3	63	3	4	υιοις	20:3	21	υἱοῖς	A	substitution		υιων		ok
@@ -2243,7 +2410,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	20:8	63	7	4	Δ. και εν χειρι	20:8	14-17	Δαυεὶδ καὶ ἐν χειρὶ	Aᵃ	agrees			hab	ok
 1chr	21:2	63	8	1	ο βασιλευς	21:2	3-4	ὁ βασιλεὺς	A	omission	om	ο βασιλευς		ok
 1chr	21:2	63	8	2	δη	21:2	15	δὴ	Bᵃ⁽ᵛⁱᵈ⁾ᵇ	omission	om	δη	vid	ok
-1chr	21:2	63	8	3	αριθμησατε	21:2	16	ἀριθμήσατε	B*	omission	om	α	1°	ok
+1chr	21:2	63	8	3	αριθμησατε	21:2	16	ἀριθμήσατε	B*	remark	om	α	1°	ok
 1chr	21:2	63	8	3	αριθμησατε	21:2	16	ἀριθμήσατε	B? ᵐᵍ ˢⁱⁿⁱˢᵗʳ	agrees			hab	ok
 1chr	21:3	63	9	1	κυριου	21:3	16	κυρίου	A	substitution		κυριοι		ok
 1chr	21:3	63	9	2	ινα τι	21:3	26-27	ἵνα τί	A	agrees				ok
@@ -2304,6 +2471,27 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	21:28	65	10	4	{ἐθυσίασεν}	21:28	20	ἐθυσίασεν	A*	substitution		εθυασεν		ok
 1chr	21:28	65	10	4	{ἐθυσίασεν}	21:28	20	ἐθυσίασεν	Aᵃ?	agrees		σι	superscr	ok
 1chr	21:29	65	11	1	Βαμωθ εν Γαβαων	21:29	19-21	Βαμὼθ ἐν Γαβαών.	A	substitution		Βαμα τη εν Γαβαωνι		ok
+1chr	21:30	66	1	1	του ζητ.	21:30	9-10	τοῦ ζητῆσαι	A	omission	om	του		ok
+1chr	21:30	66	1	2	ου	21:30	14	οὐ	A	omission	om	ου		ok
+1chr	21:30	66	1	3	{ἀγγέλου}	21:30	20	ἀγγέλου	A?	substitution		αγγελος		ok
+1chr	22:1	66	2	1	Κυριου	22:1	8	Κυρίου	A	omission	om	Κυριου		ok
+1chr	22:4	66	3	1	{ἐφέροσαν}	22:4	8	ἐφέροσαν	A	substitution		εφορασαν		ok
+1chr	22:4	66	3	2	{Σειδώνιοι}	22:4	10	Σειδώνιοι	B*	agrees		Σειδωνιοι		ok
+1chr	22:4	66	3	2	{Σειδώνιοι}	22:4	10	Σειδώνιοι	Bᶜ	agrees		Σειδωνιοι		ok
+1chr	22:4	66	3	2	{Σειδώνιοι}	22:4	10	Σειδώνιοι	Bᵇ	substitution		Σιδ.		ok
+1chr	22:6	66	4	1	κυριω θεω	22:6	15-16	κυρίῳ θεῷ	A	substitution		ονοματι κ̅υ̅ θῡ		ok
+1chr	22:8	66	5	1	μοι	22:8	3	μοι	A	substitution		επ εμε		ok
+1chr	22:8	66	5	2	εποιησας	22:8	14	ἐποίησας·	B* ᵛⁱᵈ	substitution		επολ	pro εποι	ok
+1chr	22:8	66	5	2	εποιησας	22:8	14	ἐποίησας·	B¹	agrees			εποι sed in ι parva ras latet inferius	ok
+1chr	22:8	66	5	3	{τὴν γῆν}	22:8	26-27	τὴν γῆν	A	substitution		της γης		ok
+1chr	22:8	66	5	4	μου 2°	22:8	29	μου.	A	substitution		εμου		ok
+1chr	22:9	66	6	1	εχθρων	22:9	15	ἐχθρῶν	Aᵃ	addition	+	αυτου	sup ras	ok
+1chr	22:9	66	6	1	εχθρων	22:9	15	ἐχθρῶν	A*	agrees			om	ok
+1chr	22:9	66	6	2	{κυκλόθεν}	22:9	16	κυκλόθεν,	Aᵃ	agrees		κυκλοθεν	sup ras et in mg	ok
+1chr	22:10	66	7	1	αυτω	22:10	14	αὐτῷ	A	addition	+	εσομαι		ok
+1chr	22:11	66	8	1	υιε	22:11	3	υἱέ,	A	addition	+	μου		ok
+1chr	22:12	66	9	1	{κατισχύσαι σε}	22:12	10-11	κατισχύσαι σε	A	substitution		κατισχυσε σαι		ok
+1chr	22:13	66	10	1	ευοδωσει	22:13	2	εὐοδώσει	A	substitution		ευοδωθησει		ok
 1chr	22:14	67	1	1	{πτωχείαν}	22:14	6	πτωχείαν	A	substitution		πτωχιαν		ok
 1chr	22:14	67	1	2	σταθμος	22:14	28	σταθμός,	A¹	agrees		σ	sup ras	ok
 1chr	22:16	67	2	1	εν 1°	22:16	1	ἐν	A¹	agrees		ε	sup ras	ok
@@ -2436,7 +2624,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	24:16	70	2	2	Αχειμ	24:16	6	Ἀχεὶμ	A	substitution		Εζεκηλ		ok
 1chr	24:17	70	3	1	Γαμουλ	24:17	2	Γαμοὺλ	A	substitution		Ιαχειν		ok
 1chr	24:17	70	3	2	Αδαλλαι	24:17	8	Ἀδαλλαὶ	A	substitution		Γαμουηλ		ok
-1chr	24:17	70	3	3	δευτερος	24:17	10	δεύτερος	A	agrees			seq ras 1 lit in	ok
+1chr	24:17	70	3	3	δευτερος	24:17	10	δεύτερος	A	remark			seq ras 1 lit in	ok
 1chr	24:18	70	4	1	Μαασαι	24:18	2	Μαασαὶ	A	substitution		Δαλαια		ok
 1chr	24:18	70	4	2	εικοστος	24:18	6	εἰκοστός.	A	addition	+	τω Μοοζαλ ο τεταρτος και εικοστος		ok
 1chr	24:20	70	5	1	{Ἀμβρὰμ}	24:20	9	Ἀμβρὰμ	A	substitution		Αμραμ		ok
@@ -2811,7 +2999,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	29:16	79	9	1	παν	29:16	6	πᾶν	A	omission	om	παν		ok
 1chr	29:17	79	10	1	παντα ταυτα	29:17	17-18	πάντα ταῦτα,	A	transposition		ταυτα παντα		ok
 1chr	29:18	79	11	1	και 3°	29:18	22	καὶ	A	omission	om	και	3°	ok
-1chr	29:20	80	1	1	Κυριον τον θεον				A	substitution		το̄| κ̅ν̅ θ̅ν̅		ambiguous
+1chr	29:20	80	1	1	Κυριον τον θεον				A	transposition		το̄| κ̅ν̅ θ̅ν̅		ambiguous
 1chr	29:20	80	1	2	Κυριω	29:20	28	Κυρίῳ	A	addition	pr	τω		ok
 1chr	29:22	80	2	1	εβασιλευσαν	29:22	14	ἐβασίλευσαν	A	addition	+	εκ δευτερου		ok
 1chr	29:22	80	2	2	{Σαδὼκ}	29:22	27	Σαδὼκ	A	substitution		Σαδωχ		ok

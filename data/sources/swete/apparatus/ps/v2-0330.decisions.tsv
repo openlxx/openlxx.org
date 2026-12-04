@@ -1,0 +1,13 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	330	10	— Stich 45 BT 44 ℵ 49 R	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	330	10	om μη επιλαθη της φωνης η υπερηφανια R*	ambiguous: printed so, with no gap, though our 73:23 has των ικετων σου ... between φωνης and η υπερηφανια; the lemma is left unmatched
+ps	oldtestamenting02swet	330	10	{ἐπιλάθῃ} επιλαθη Bᵃᵇ (επιλαθε B*)	supplied: printed with no ]; the second ἐπιλάθῃ of the psalm is the one in 73:23 (the first note of the verse omits it in R*)
+ps	oldtestamenting02swet	330	7	{ἐσκοτωμένοι} εσκοτισμενοι BᵃᵇℵRT	supplied: printed with no ]; the one ἐσκοτωμένοι of 73:20
+ps	oldtestamenting02swet	330	12	{ἐξομολογησόμεθά} εξομοληγησωμεθα T bis	supplied: printed with no ]; ἐξομολογησόμεθα stands twice in 74:2 and Swete says bis; the rows give T both
+ps	oldtestamenting02swet	330	12	{ἐπικαλεσόμεθα} επικασομεθα B*	supplied: printed with no ]; the one ἐπικαλεσόμεθα of 74:2
+ps	oldtestamenting02swet	330	12	{διηγήσομαι} διηγησωμαι T	supplied: printed with no ]; the one διηγήσομαι of 74:2
+ps	oldtestamenting02swet	330	11	τω Α. ψ. R	image: (strip, 2x) R abbreviates Ασαφ and ψαλμος; the Α written Greek, as it is a Greek letter of the reading, not the siglum A
+ps	oldtestamenting02swet	330	1	δρακοντος· του μεγαλου R	image (4x): a raised point after δρακοντος, printed
+ps	oldtestamenting02swet	330	1	Bᵃᵇ ᵐᵍ ⁱⁿᶠ pr	image (4x): ab, mg and inf raised and spaced
+ps	oldtestamenting02swet	330	5	ℵR¹T	image: (strip, 2x) R with a raised 1
+ps	oldtestamenting02swet	330	12	ℵ* ᶜ·ᵇ	image: (strip, 2x) * then c.b raised and spaced; the rows read ℵ* and ℵᶜ·ᵇ

@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	309	6	— Stich 26 Bℵ 27 R	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser attaches the counts to the note before as sigla, and the leaf fails the # collated check on them (known tooling bug)
+ps	oldtestamenting02swet	309	7	(..μος T: quae praecess perier)	ambiguous: format: a lacuna remark (T shows only ..μος, what came before is lost); the rows give T the addition twice, once with ..μος and the remark as marks
+ps	oldtestamenting02swet	309	4	(ipse fort del)	image: (strip, 2x) ipse fort del, ℵᶜ·ᵃ perhaps deleted the η himself; the rows keep it as a mark on ℵᶜ·ᵃ
+ps	oldtestamenting02swet	309	0	T	image: margin ¶ T at 59:8 and 59:13 and § T at 59:10 and 60:1 (T breaks off and resumes); the margin prints ℵRT

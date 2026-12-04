@@ -1,0 +1,8 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	293	4	— Stich 23 BAT 22 ℵ 20 R	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	293	10	— Stich 16 BAT 17 ℵ 15 R	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	293	10	{ἐβασίλευσεν} εβας. inc stich in R	supplied: printed with no ]; R begins a stichos at ἐβασίλευσεν (46:9), the one in the verse
+ps	oldtestamenting02swet	293	7	{τοὺς πόδας} τας ποδας A	supplied: printed with no ]; the one τοὺς πόδας of 46:4
+ps	oldtestamenting02swet	293	9	{ἀλαλαγμῷ} αναλαγμω A	supplied: printed with no ]; the one ἀλαλαγμῷ of 46:6
+ps	oldtestamenting02swet	293	4	Aᵃ?⁽ᵐᵍ⁾	image (3x): a ? then (mg) raised, close
+ps	oldtestamenting02swet	293	2	σῡ|θλασει T	image: (strip, 2x) a bar over υ for ν and a thin stroke inside the word, printed

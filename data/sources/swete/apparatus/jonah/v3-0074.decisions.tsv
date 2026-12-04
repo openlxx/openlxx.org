@@ -1,0 +1,23 @@
+book	scan	leaf	line	text	basis
+jonah	oldtestgreek00unknuoft	74	0	band	image: band 1943 2491 195 1654: suggested band kept; the margin siglum ℵAQ at the left of the first line, outside it (OCR read ℵAI; set by hand)
+jonah	oldtestgreek00unknuoft	74	1	{κραυγῆς}	supplied: printed without ], κραυης ℵ* (-γης ℵᶜ·ᵃ)
+jonah	oldtestgreek00unknuoft	74	1	(-γης ℵᶜ·ᵃ)	ambiguous: format: part-reading: -γης restores our κραυγῆς (ℵᶜ·ᵃ agrees)
+jonah	oldtestgreek00unknuoft	74	2	{ἀπέρριψάς}	supplied: printed without ], απεριψας ℵQ*
+jonah	oldtestgreek00unknuoft	74	2	Q¹ᵐᵍ	image: raised 1 mg set close, as printed
+jonah	oldtestgreek00unknuoft	74	3	(επιβλεψε ℵ¹ -ψαι ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: part-reading: -ψαι restores our ἐπιβλέψαι (ℵᶜ·ᵃ and ℵᶜ·ᵇ); the rows read ℵ¹ only and give the correctors no rows
+jonah	oldtestgreek00unknuoft	74	3	τον ναον Bᵃᵇℵ ναον AQ] τον λαον B*ᵇ	ambiguous: format: a lemma of two readings without parentheses: Bᵃᵇℵ read τον ναον (our τὸν ναὸν 1°), AQ ναον without τον, and B*ᵇ (two hands, B* and Bᵇ, as printed) τον λαον; the parser takes τον ναον ναον as the lemma and leaves the note unmatched
+jonah	oldtestgreek00unknuoft	74	4	Qᵃ ⁽ᵐᵍ⁾ ᵛⁱᵈ	image: raised a, (mg) and vid spaced, as printed
+jonah	oldtestgreek00unknuoft	74	4	{εἰς σχισμὰς}	supplied: printed without ], εισχισμας ℵ* (εις σχ. ℵᶜ·ᵇ): ℵ* joins the two words
+jonah	oldtestgreek00unknuoft	74	5	ℵᶜ·ᶜ ⁽ᵛⁱᵈ⁾	image: raised c.c then (vid) spaced, as printed (twice in 7)
+jonah	oldtestgreek00unknuoft	74	6	{ἐκλιπεῖν}	supplied: printed without ], εκλειπειν AQ
+jonah	oldtestgreek00unknuoft	74	7	{ἔλεος}	supplied: printed without ], ελεον ℵᶜ·ᵃ (mox ελεος revoc) Q. ambiguous: format: ℵᶜ·ᵃ wrote ελεον, then ελεος was soon restored; the rows give ℵᶜ·ᵃ the substitution with the remark a mark
+jonah	oldtestgreek00unknuoft	74	7	{ἐγκατέλιπον}	supplied: printed without ], εγκατελειπον AQ* (-λιπον Qᵃ)
+jonah	oldtestgreek00unknuoft	74	8	{αἰνέσεως}	supplied: printed without ], αινεσως B* (-σεως Bᵃᵇ). ambiguous: format: -σεως restores our αἰνέσεως; the rows give Bᵃᵇ a substitution
+jonah	oldtestgreek00unknuoft	74	8	ε pro κ incep B*	ambiguous: format: letter remark: B* began ε for κ (και); the rows give B* a substitution
+jonah	oldtestgreek00unknuoft	74	8	ℵᶜ·ᵃ ⁿᵒⁿ ᶜ·ᵇAQ	ambiguous: format: image: raised c.a non c.b, as printed (ℵᶜ·ᵃ, not ℵᶜ·ᵇ); the rows keep non c.b in the siglum, so ℵᶜ·ᵇ has no row
+jonah	oldtestgreek00unknuoft	74	8	(om ω ℵ¹ ᶜ·ᵃ)	ambiguous: format: letter correction: ℵ* prefixed a stray ω, removed by ℵ¹ ᶜ·ᵃ; ℵᶜ·ᵇ prefixed τω (per incuriam)
+jonah	oldtestgreek00unknuoft	74	9	(postea ras)	ambiguous: format: ℵᶜ·ᵇ's addition was later erased; the rows give ℵᶜ·ᵇ the addition with the remark a mark (so too 3:2 for ℵᶜ·ᵃ)
+jonah	oldtestgreek00unknuoft	74	10	{Νινευὴ}	supplied: printed without ], Νινευην ℵ
+jonah	oldtestgreek00unknuoft	74	11	{καθὰ}	supplied: printed without ], καθως AQ* (καθα Qᵃ)
+jonah	oldtestgreek00unknuoft	74	11	{πορείας}	supplied: printed without ], ποριας ℵA
+jonah	oldtestgreek00unknuoft	74	3	-ψαι ℵᶜ·ᵃ, ᶜ·ᵇ	ambiguous: format: image: comma then a space before ᶜ·ᵇ, as printed; the parser refuses -ψαι (a reading with no witness: it does not read ℵᶜ·ᵃ, ᶜ·ᵇ as sigla): leaf left unstamped, blocked

@@ -1,0 +1,11 @@
+book	scan	leaf	line	text	basis
+zech	oldtestgreek00unknuoft	107	7	υπαρχει AQΓ| και τω εκπορευομενω] και τω εκ sup ras ℵ¹	ambiguous: format: the stroke is set close after Γ at the line end, as printed; the parser does not split the notes at Γ| and refuses the supplied lemma with the printed lemma after it ("a supplied {lemma} with a printed lemma]"); kept as printed, leaf left unstamped. image (4x): a stray point between και and τω in και τω εκ, not written
+zech	oldtestgreek00unknuoft	107	11	της Ιερ. ℵ¹, ᶜ·ᵃ ⁽ᵛⁱᵈ⁾	ambiguous: format: two hands in one superscript "1, c.a (vid)" set with a space after the comma (ℵ¹ and ℵᶜ·ᵃ read της Ιερ.); the parser reads no witness ("a reading with no witness"); kept as printed, leaf left unstamped
+zech	oldtestgreek00unknuoft	107	6	{Παντοκράτορος} παντοπρατορος (sic) ℵ | {ᾠκοδόμηται}	ambiguous: image (4x): the separator is printed as a broken stroke that looks like [ ; written as the stroke |
+zech	oldtestgreek00unknuoft	107	6	{ἐν ταῖς ἡμέραις ταύταις τοὺς λόγους τούτους}	supplied: printed without ], τους λογους τουτους εν ταις ημεραις ταυταις ℵᶜ (ord priorem postea revoc): our ἐν ταῖς ἡμέραις ταύταις τοὺς λόγους τούτους in the other order, later restored
+zech	oldtestgreek00unknuoft	107	2	(-της ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: two hands in one superscript (ℵᶜ·ᵃ and ℵᶜ·ᵇ restore our text); the rows keep the group as a mark on ℵ* and give the correctors no rows
+zech	oldtestgreek00unknuoft	107	3	(-τησει ℵ¹? ᶜ·ᵃ)	ambiguous: format: two hands in one superscript (ℵ¹? and ℵᶜ·ᵃ restore our text); the rows give one witness
+zech	oldtestgreek00unknuoft	107	3	{ἀδυνατήσει 1°}	supplied: printed without ], αδυνατωσει (1°) ℵ*: the first ἀδυνατήσει of 8:6
+zech	oldtestgreek00unknuoft	107	1	(δ superscr ℵ¹)	ambiguous: format: letter correction: ℵ¹ wrote δ above ℵ*'s ραβον; the rows keep the group as a mark
+zech	oldtestgreek00unknuoft	107	7	incep ονο ℵ* (improb ο 2° ℵ¹ postea ras)	ambiguous: format: letter correction: ℵ* began ονο, ℵ¹ rejected the second ο, later erased; the rows give a substitution ονο and a remark
+zech	oldtestgreek00unknuoft	107	8	(η ℵᶜ·ᵇ)	ambiguous: format: letter correction: ℵᶜ·ᵇ deletes the μ of ℵ*'s μη (so reads our η); the rows give a substitution η for η αμπ.

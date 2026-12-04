@@ -1,0 +1,10 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	340	7	— Stich 30 Bℵ 34 R 33 T	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	340	1	ℵ*(hab εκχ. τ. ο. σου επι εθνη τα μη ειδοτα σε ℵ¹ ⁽ᵛⁱᵈ⁾)	ambiguous: format: a (hab ...) restoration by ℵ¹ with ειδοτα for επεγνωκοτα; the rows give ℵ¹ ⁽ᵛⁱᵈ⁾ an addition of the whole restored line rather than the restoration with one word different; image (4x): ( set close after ℵ*, (vid) raised after ℵ¹ and spaced
+ps	oldtestamenting02swet	340	2	{οἰκτειρμοί} οικτιρμοι BᵇT	supplied: printed with no ]; the one οἰκτειρμοί of 78:8
+ps	oldtestamenting02swet	340	5	{εἰσελθάτω} εισελθετω Bᵃᵇ	supplied: printed with no ]; the one εἰσελθάτω of 78:11
+ps	oldtestamenting02swet	340	5	{μεγαλωσύνην} μεγαλοσυνην T	supplied: printed with no ]; the one μεγαλωσύνην of 78:11
+ps	oldtestamenting02swet	340	6	{ἑπταπλάσια} επταπλασιονα ℵRT	supplied: printed with no ]; the one ἑπταπλάσια of 78:12
+ps	oldtestamenting02swet	340	9	{πρόβατα} προβατον RT	supplied: printed with no ]; the one πρόβατα of 79:2
+ps	oldtestamenting02swet	340	9	{χερουβεὶμ} χερουβιν BᵇRᵛⁱᵈT	supplied: printed with no ]; the one χερουβείμ of 79:2; image (4x): vid raised and close between R and T
+ps	oldtestamenting02swet	340	9	{ἐμφάνηθι} εμφανητι ℵ ενφανηθι RT	supplied: printed with no ]; the one ἐμφάνηθι of 79:2

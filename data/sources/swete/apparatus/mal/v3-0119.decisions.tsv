@@ -1,0 +1,20 @@
+book	scan	leaf	line	text	basis
+mal	oldtestgreek00unknuoft	119	0	band	image: band 1829 2467 170 1636: suggested band kept; the margin siglum ℵAQΓ at the right of the first line, outside it (OCR read ℵAOT; set by hand: Γ begins at 1:11, Swete's § in the text)
+mal	oldtestgreek00unknuoft	119	2	(-μαι ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ (comma, space, as printed) restore -μαι (our λήμψομαι); the rows take the group as a mark on ℵ* and give the correctors no rows
+mal	oldtestgreek00unknuoft	119	2	{ἐξιλάσκεσθε}	supplied: printed without ], εξειλακεσθε B* (εξειλασκ. Bᵃ εξιλασκ. Bᵇ)
+mal	oldtestgreek00unknuoft	119	2	αυτου]+ ινα	image (4x): ]+ set close, as printed
+mal	oldtestgreek00unknuoft	119	3	{συνκλεισθήσονται} συγκλ. Bᵃ ᶠᵒʳᵗ ᵇAQ	ambiguous: format: image (4x): superscript a fort b (Bᵃ, perhaps Bᵇ), two hands in one superscript, read as one witness; supplied: printed without ]
+mal	oldtestgreek00unknuoft	119	3	(αναψ. ℵ¹ ᵉᵗ ᵖᵒˢᵗᵉᵃ)	image (4x): raised 1 et postea, as printed; supplied {ἀνάψεται}: printed without ], αναιψεται ℵ*
+mal	oldtestgreek00unknuoft	119	4	{δυσμῶν} δυσ|μων B* δυ|σμων Bᵃᵇ	supplied: printed without ]; image (4x): the strokes mark where B* and Bᵃᵇ divide the word at the line end; rows agree
+mal	oldtestgreek00unknuoft	119	4	{ἔθνεσιν} εθνεσι bis Qᵃ	supplied: printed without ], εθνεσι bis Qᵃ: both ἔθνεσιν of 1:11
+mal	oldtestgreek00unknuoft	119	4	(-αγεται Qᵃ)	ambiguous: format: part-reading: -αγεται restores our προσάγεται (Qᵃ agrees); the rows give Qᵃ the substitution -αγεται
+mal	oldtestgreek00unknuoft	119	5	{ἐξουδένωνται} εξουδενωται ℵᶜ·ᵃ (postea -νωνται)	ambiguous: format: supplied: printed without ]; ℵᶜ·ᵃ wrote εξουδενωται, later -νωνται (our ἐξουδένωνται); rides on ℵᶜ·ᵃ as a mark
+mal	oldtestgreek00unknuoft	119	6	{κακοπαθίας}	supplied: printed without ], κακοπαθειας BᵃᵇAQᵃ ᵛⁱᵈ
+mal	oldtestgreek00unknuoft	119	6	{ἐξεφύσησα}	supplied: printed without ], εξεφυσησατε ℵ
+mal	oldtestgreek00unknuoft	119	6	{εἰσεφέρετε}	supplied: printed without ], εισφερετε A* (εισεφ. A¹)
+mal	oldtestgreek00unknuoft	119	6	προσφερετε ℵᶜ·ᵃ ᶜ·ᵇ εαν θυσητε Γ	ambiguous: format: image (4x): c.a c.b printed with no comma here, as printed; read as one witness ℵᶜ·ᵃ ᶜ·ᵇ
+mal	oldtestgreek00unknuoft	119	7	{βασιλεὺς μέγας}	supplied: printed without ], μεγας βασιλευς A: our βασιλεὺς μέγας in the other order
+mal	oldtestgreek00unknuoft	119	9	θεσθε ℵᶜ·ᵃ, ᶜ·ᵇ	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ (comma, space, as printed) read θεσθε; the parser takes the correctors as a mark and the note comes out with no witness
+mal	oldtestgreek00unknuoft	119	9	(-στελω ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ restore -στελω (our ἐξαποστελῶ); the rows take the group as a mark on ℵ* and give the correctors no rows; supplied {ἐξαποστελῶ}: printed without ]
+mal	oldtestgreek00unknuoft	119	9	obelos adpinx et in mg ου κ′ παρ εβρ. B?ᵐᵍ	ambiguous: rule 21: B?'s own margin note ου κ′ παρ εβρ. (ουκ κειται παρ Εβραιοις) mentions the Hebrews; a Greek manuscript's words, kept as printed for the owner; image (4x): superscript ? mg
+mal	oldtestgreek00unknuoft	119	9	(postea repos εις την καρδιαν)	image: ℵᶜ·ᵇ wrote εν ταις καρδιαις, later εις την καρδιαν put back; rides on ℵᶜ·ᵇ as a mark

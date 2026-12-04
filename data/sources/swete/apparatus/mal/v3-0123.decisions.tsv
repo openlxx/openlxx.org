@@ -1,0 +1,18 @@
+book	scan	leaf	line	text	basis
+mal	oldtestgreek00unknuoft	123	0	band	image: band 1844 2471 65 1575: suggested band kept; the margin siglum ℵAQΓ at the right of the first line, outside it (OCR read ℵAOT; set by hand)
+mal	oldtestgreek00unknuoft	123	1	{Μάταιος} μετεος ℵ* (ματεος ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: supplied: printed without ]; ℵᶜ·ᵃ, ᶜ·ᵇ (comma, space) read ματεος; the rows take the group as a mark on ℵ* and give the correctors no rows
+mal	oldtestgreek00unknuoft	123	1	πλειον ℵᶜ·ᵃ, ᶜ·ᵇQ	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ (comma, space, as printed) read πλειον with Q; the parser takes the correctors as a mark on Q and gives them no rows
+mal	oldtestgreek00unknuoft	123	2	om παντες ℵᶜ·ᵇ ᵛⁱᵈAQΓ	image (4x): superscript c.b vid, A set close, as printed
+mal	oldtestgreek00unknuoft	123	2	{ποιοῦντες} bis scr ποιουντες B	supplied: printed without ]; B writes ποιουντες twice; rows: remark
+mal	oldtestgreek00unknuoft	123	3	(improb ℵ¹, ᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: improb deletion mark: ℵ¹, ℵᶜ·ᵃ and ℵᶜ·ᵇ (comma, space, as printed) mark τοι for deletion (so agree with our text); the rows give the group as a mark on ℵ* and the correctors no rows
+mal	oldtestgreek00unknuoft	123	3	om κ̅ν̅ ℵ*ᵛⁱᵈ (hab ℵ¹)	image (4x): bar over κν; superscript *vid set close, as printed
+mal	oldtestgreek00unknuoft	123	3	{εἰσήκουσεν}	supplied: printed without ], εισηκουσε Qᵃ
+mal	oldtestgreek00unknuoft	123	3	{ἔγραψεν}	supplied: printed without ], εγραψε Qᵃ
+mal	oldtestgreek00unknuoft	123	4	(ω superscr A¹)	ambiguous: format: letter correction: A¹ wrote ω above (ερετιω); rows agree
+mal	oldtestgreek00unknuoft	123	5	τω μη B*ᵇ (του μη Bᵃ)	image (4x): superscript *b, two hands (B* and Bᵇ), read as two witnesses
+mal	oldtestgreek00unknuoft	123	6	(διοτι ιδου in mg et sup ras Aᵃ?)	image (4x): superscript a? after A, as printed
+mal	oldtestgreek00unknuoft	123	6	{καιομένη}	supplied: printed without ], καομενη Q*
+mal	oldtestgreek00unknuoft	123	6	{ὑπολειφθῇ} υπολιφθη B*ℵΓ (-λειφθ- BᵃᵇAQ)	ambiguous: format: supplied: printed without ]; the part-reading -λειφθ- (hyphen both sides, as printed) is our spelling; the rows give BᵃᵇAQ the substitution -λειφθ-
+mal	oldtestgreek00unknuoft	123	7	λευσεσθε και σκιρ| sup ras Aᵃ (σκιρ|σατε A)	ambiguous: format: sup ras part-reading: Aᵃ wrote ...λευσεσθε και σκιρ| over an erasure (the line divided after σκιρ); A reads σκιρ|σατε; the stroke as printed
+mal	oldtestgreek00unknuoft	123	8	{καταπατήσετε}	supplied: printed without ], καταπατησατε A
+mal	oldtestgreek00unknuoft	123	9	vers 6 ante 4 poni vult ut vid ℵᶜ·ᵇ	ambiguous: format: ℵᶜ·ᵇ, it seems, wants verse 6 put before verse 4 (Swete's 4:4-6); a transposition of verses, but the rows give it as agrees with the remark a mark

@@ -1,0 +1,187 @@
+book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks	status
+obad	inscr	69	1	1					B*	substitution		Οβδειου ε		title
+obad	inscr	69	1	1					Bᶜ	substitution		Οβδιου ε		title
+obad	inscr	69	1	1					ℵ	substitution		Αβδιου ε		title
+obad	inscr	69	1	1					Q	substitution		Αβδιου ε		title
+obad	inscr	69	1	1					A	substitution		Αβδειου ε		title
+obad	1:1	69	2	1	{Ὀβδειού}	1:1	2	Ὀβδειού.	Bᵇ	substitution		Οβδιου		ok
+obad	1:1	69	2	1	{Ὀβδειού}	1:1	2	Ὀβδειού.	ℵ	substitution		Αβδιου		ok
+obad	1:1	69	2	1	{Ὀβδειού}	1:1	2	Ὀβδειού.	A	substitution		Αβδιου		ok
+obad	1:1	69	2	1	{Ὀβδειού}	1:1	2	Ὀβδειού.	Q	substitution		Αβδιου		ok
+obad	1:1	69	2	2	{ἐξαναστῶμεν}	1:1	22	ἐξαναστῶμεν	ℵ*	substitution		εξαναστησωμαιν		ok
+obad	1:3	69	3	1	υπερηφανια	1:3	1	ὑπερηφανία	ℵᶜ·ᵃ	addition	pr	η		ok
+obad	1:3	69	3	1	υπερηφανια	1:3	1	ὑπερηφανία	ℵᶜ·ᵇ	remark	om	η		ok
+obad	1:3	69	3	2	{κατασκηνοῦντα}	1:3	7	κατασκηνοῦντα	ℵ*	substitution		κατασκηνουντος	(nisi potius -ντες)	ok
+obad	1:3	69	3	2	{κατασκηνοῦντα}	1:3	7	κατασκηνοῦντα	ℵᶜ·ᵃ	agrees		-ντα		ok
+obad	1:3	69	3	2	{κατασκηνοῦντα}	1:3	7	κατασκηνοῦντα	ℵᶜ·ᵇ	substitution		-ντας		ok
+obad	1:3	69	3	3	των πετρων	1:3	11-12	τῶν πετρῶν·	B?	remark		ω	in 1° fort ras aliq	ok
+obad	1:3	69	3	4	καρδια	1:3	18	καρδίᾳ	A	addition	pr	τη		ok
+obad	1:4	69	4	1	{μετεωρισθῇς}	1:4	2	μετεωρισθῇς	Q*	substitution		μετεωρισθη		ok
+obad	1:4	69	4	1	{μετεωρισθῇς}	1:4	2	μετεωρισθῇς	Qᵃ	agrees		-θης		ok
+obad	1:4	69	4	2	εαν 2°	1:4	6	ἐὰν	ℵ	omission	om	εαν	2°	ok
+obad	1:4	69	4	2	εαν 2°	1:4	6	ἐὰν	A	omission	om	εαν	2°	ok
+obad	1:4	69	4	2	εαν 2°	1:4	6	ἐὰν	Q*	omission	om	εαν	2°	ok
+obad	1:4	69	4	2	εαν 2°	1:4	6	ἐὰν	Qᵃ	agrees			hab om ανα ut vid	ok
+obad	1:4	69	4	3	{ἄστρων}	1:4	10	ἄστρων	ℵ*	substitution		αστερων		ok
+obad	1:4	69	4	3	{ἄστρων}	1:4	10	ἄστρων	ℵᶜ·ᵇ	agrees		αστρων		ok
+obad	1:5	69	5	1	η	1:5	6	ἢ	ℵ*	substitution		ε	incep	ok
+obad	1:5	69	5	1	η	1:5	6	ἢ	A	substitution		ει		ok
+obad	1:5	69	5	2	{ἀπερρίφης}	1:5	11	ἀπερρίφης;	ℵ	substitution		απεριφης		ok
+obad	1:5	69	5	3	εαυτοις	1:5	17	ἑαυτοῖς;	ℵ?	agrees		αυτοις	(ε improb postea ras)	ok
+obad	1:5	69	5	4	υπελιποντο	1:5	26	ὑπελίποντο	ℵ*	substitution		υπολιποντο		ok
+obad	1:5	69	5	4	υπελιποντο	1:5	26	ὑπελίποντο	ℵᶜ·ᵃ	agrees		υπελ.		ok
+obad	1:5	69	5	4	υπελιποντο	1:5	26	ὑπελίποντο	ℵᶜ·ᵇ	agrees		υπελ.		ok
+obad	1:5	69	5	4	υπελιποντο	1:5	26	ὑπελίποντο	A	substitution		υπελειποντο		ok
+obad	1:5	69	5	4	υπελιποντο	1:5	26	ὑπελίποντο	Qᵃ	substitution		υπελειποντο		ok
+obad	1:5	69	5	4	υπελιποντο	1:5	26	ὑπελίποντο	Q*	substitution		υπελειπον		ok
+obad	1:5	69	5	5	επιφυλλιδας	1:5	27	ἐπιφυλλίδας;	ℵ*	substitution		υποφυλλιδας		ok
+obad	1:5	69	5	5	επιφυλλιδας	1:5	27	ἐπιφυλλίδας;	ℵᶜ·ᵇ	substitution		υποφυλλιδας		ok
+obad	1:5	69	5	5	επιφυλλιδας	1:5	27	ἐπιφυλλίδας;	ℵᶜ·ᵃ	substitution		υποφυλλιδα		ok
+obad	1:5	69	5	5	επιφυλλιδας	1:5	27	ἐπιφυλλίδας;	A	substitution		υποφυλλιδα		ok
+obad	1:6	69	6	1	{ἐξηρευνήθη}	1:6	2	ἐξηρευνήθη	A	substitution		εξηραυνηθη		ok
+obad	1:6	69	6	2	κατελημφθη	1:6	5	κατελήμφθη	ℵ	substitution		κατελιφθη		ok
+obad	1:6	69	6	2	κατελημφθη	1:6	5	κατελήμφθη	Q	substitution		κατεληφθη		ok
+obad	1:6	69	6	3	{κεκρυμμένα}	1:6	8	κεκρυμμένα.	ℵ	substitution		κεκρυμενα		ok
+obad	1:7	69	7	1	οριων	1:7	3	ὁρίων	A	addition	+	σου		ok
+obad	1:7	69	7	1	οριων	1:7	3	ὁρίων	Q*	addition	+	σου		ok
+obad	1:7	69	7	2	εστιν	1:7	25	ἔστιν	A	addition	+	σοι		ok
+obad	1:7	69	7	3	αυτοις	1:7	27	αὐτοῖς.	A	addition	pr	εν		ok
+obad	1:7	69	7	3	αυτοις	1:7	27	αὐτοῖς.	Q	addition	pr	εν		ok
+obad	1:7	69	7	3	αυτοις	1:7	27	αὐτοῖς.	Qᵃ	substitution		αυτω		ok
+obad	1:8	69	8	1	λεγει	1:8	5	λέγει	Qᵐᵍ	substitution		φησιν		ok
+obad	1:8	69	8	2	απολω	1:8	7	ἀπολῶ	Qᵐᵍ	substitution		απολεσω	οι ο′	ok
+obad	1:9	69	9	1	πτοηθησονται	1:9	2	πτοηθήσονται	Qᵐᵍ	substitution		ηττηθησονται	οι ο′	ok
+obad	1:9	69	9	2	σου	1:9	5	σου	A*	substitution		σοι		ok
+obad	1:9	69	9	2	σου	1:9	5	σου	A¹	agrees		σου		ok
+obad	1:9	69	9	3	Θαιμαν	1:9	8	Θαιμάν,	ℵ	substitution		Θεμαν		ok
+obad	1:9	69	9	3	Θαιμαν	1:9	8	Θαιμάν,	Q	substitution		Θεμαν		ok
+obad	1:9	70	1	1	εξαρθη	1:9	10	ἐξαρθῇ	Qᵐᵍ	substitution		αρθη	οι ο′	ok
+obad	1:10	70	2	1	την ασεβειαν (-βιαν ℵ)	1:10	5-6	τὴν ἀσέβειαν	Q	addition	pr	δια		ok
+obad	1:10	70	2	1	την ασεβειαν (-βιαν ℵ)	1:10	6	ἀσέβειαν	ℵ	substitution		-βιαν		ok
+obad	1:10	70	2	2	αδελφου	1:10	7	ἀδελφοῦ	ℵᶜ·ᵃ	substitution		την εις τον αδελφον	(mox αδελφου revoc)	ok
+obad	1:10	70	2	2	αδελφου	1:10	7	ἀδελφοῦ	A	substitution		την εις τον αδελφον		ok
+obad	1:10	70	2	2	αδελφου	1:10	7	ἀδελφοῦ	Q*	substitution		την εις τον αδελφον		ok
+obad	1:10	70	2	2	αδελφου	1:10	7	ἀδελφοῦ	Qᵐᵍ	agrees		αδελφου		ok
+obad	1:10	70	2	3	καλυψει	1:10	10	καλύψει	ℵᶜ·ᵃ	addition	pr	και	(mox improb)	ok
+obad	1:10	70	2	3	καλυψει	1:10	10	καλύψει	A	addition	pr	και		ok
+obad	1:10	70	2	3	καλυψει	1:10	10	καλύψει	Q*	addition	pr	και		ok
+obad	1:10	70	2	4	{αἰῶνα}	1:10	17	αἰῶνα.	ℵ*	substitution		αιωναν		ok
+obad	1:11	70	3	1	{ἀντέστης}	1:11	4	ἀντέστης	Q*	substitution		αντεστη		ok
+obad	1:11	70	3	2	ημεραις	1:11	8	ἡμέραις	A	substitution		ημερα		ok
+obad	1:11	70	3	2	ημεραις	1:11	8	ἡμέραις	Q	substitution		ημερα		ok
+obad	1:11	70	3	3	αυτου 1°	1:11	12	αὐτοῦ,	ℵ*	substitution		αυτων		ok
+obad	1:11	70	3	3	αυτου 1°	1:11	12	αὐτοῦ,	ℵᶜ·ᵃ	agrees		-του		ok
+obad	1:11	70	3	3	αυτου 1°	1:11	12	αὐτοῦ,	ℵᶜ·ᵇ	agrees		-του		ok
+obad	1:11	70	3	4	πυλας	1:11	17	πύλας	A	addition	pr	τας		ok
+obad	1:11	70	3	5	εβαλον	1:11	22	ἔβαλον	ℵ*	substitution		επβαλλον		ok
+obad	1:11	70	3	5	εβαλον	1:11	22	ἔβαλον	ℵ¹ ᵛⁱᵈ	remark		π	improb	ok
+obad	1:11	70	3	5	εβαλον	1:11	22	ἔβαλον	ℵᶜ	remark		λ	1° improb	ok
+obad	1:11	70	3	6	συ ης	1:11	25-26	σὺ ἦς	Qᵐᵍ	substitution		υμεις εστε		ok
+obad	1:12	70	4	1	επιδης (εφ. Qᵐᵍ ᵛⁱᵈ)	1:12	3	ἐπίδῃς	A	substitution		επιδοις		ok
+obad	1:12	70	4	1	επιδης (εφ. Qᵐᵍ ᵛⁱᵈ)	1:12	3	ἐπίδῃς	Qᵐᵍ ᵛⁱᵈ	substitution		εφ.		ok
+obad	1:12	70	4	2	{ἀπωλίας}	1:12	19	ἀπωλίας	Bᵃᵇ	substitution		απωλειας		ok
+obad	1:12	70	4	2	{ἀπωλίας}	1:12	19	ἀπωλίας	A	substitution		απωλειας		ok
+obad	1:12	70	4	2	{ἀπωλίας}	1:12	19	ἀπωλίας	Q	substitution		απωλειας		ok
+obad	1:12	70	4	3	μεγαλορημονης	1:12	23	μεγαλορημονῇς	ℵ¹	substitution		μεγαλορημονησης		ok
+obad	1:12	70	4	3	μεγαλορημονης	1:12	23	μεγαλορημονῇς	A	substitution		μεγαλορημονησης		ok
+obad	1:12	70	4	3	μεγαλορημονης	1:12	23	μεγαλορημονῇς	Q*	substitution		μεγαλορημονησης		ok
+obad	1:12	70	4	3	μεγαλορημονης	1:12	23	μεγαλορημονῇς	ℵ* ᵛⁱᵈ	substitution		μεγαρηονησης		ok
+obad	1:12	70	4	3	μεγαλορημονης	1:12	23	μεγαλορημονῇς	Qᵃ	substitution		μεγαλορρ.		ok
+obad	1:13	70	5	1	λαων	1:13	5	λαῶν	ℵᶜ·ᵇ	substitution		λαου μου		ok
+obad	1:13	70	5	1	λαων	1:13	5	λαῶν	A	substitution		λαου σου		ok
+obad	1:13	70	5	1	λαων	1:13	5	λαῶν	Q*	substitution		λαου		ok
+obad	1:13	70	5	1	λαων	1:13	5	λαῶν	Qᵃ	agrees		λαων		ok
+obad	1:13	70	5	2	πονων	1:13	8	πόνων	ℵ*	substitution		πονηρων		ok
+obad	1:13	70	5	2	πονων	1:13	8	πόνων	ℵ?	remark			ηρ ras et iam antea improb	ok
+obad	1:13	70	5	2	πονων	1:13	8	πόνων	A	substitution		πονου		ok
+obad	1:13	70	5	2	πονων	1:13	8	πόνων	Q	substitution		πονου		ok
+obad	1:13	70	5	3	αυτων 1°, 2°, 3°, 4°	1:13	9	αὐτῶν,	ℵᶜ·ᵇ	substitution		αυτου		ok
+obad	1:13	70	5	3	αυτων 1°, 2°, 3°, 4°	1:13	16	αὐτῶν	ℵᶜ·ᵇ	substitution		αυτου		ok
+obad	1:13	70	5	3	αυτων 1°, 2°, 3°, 4°	1:13	20	αὐτῶν,	ℵᶜ·ᵇ	substitution		αυτου		ok
+obad	1:13	70	5	3	αυτων 1°, 2°, 3°, 4°	1:13	26	αὐτῶν	ℵᶜ·ᵇ	substitution		αυτου		ok
+obad	1:13	70	5	4	μηδε 2°	1:13	10	μηδὲ	Q*	substitution		μητε		ok
+obad	1:13	70	5	4	μηδε 2°	1:13	10	μηδὲ	Qᵃ ᵛⁱᵈ	substitution		μη		ok
+obad	1:13	70	5	5	μηδε συνεπιθη ... αυτων (5°)	1:13	21-30	μηδὲ συνεπιθῇ ἐπὶ τὴν δύναμιν αὐτῶν ἐν ἡμέρᾳ ἀπωλίας αὐτῶν·	Bᵃᵇ	omission	om	μηδε συνεπιθη ... αυτων	(5°)	ok
+obad	1:13	70	5	5	μηδε συνεπιθη ... αυτων (5°)	1:13	21-30	μηδὲ συνεπιθῇ ἐπὶ τὴν δύναμιν αὐτῶν ἐν ἡμέρᾳ ἀπωλίας αὐτῶν·	ℵ*	omission	om	μηδε συνεπιθη ... αυτων	(5°)	ok
+obad	1:13	70	5	5	μηδε συνεπιθη ... αυτων (5°)	1:13	21-30	μηδὲ συνεπιθῇ ἐπὶ τὴν δύναμιν αὐτῶν ἐν ἡμέρᾳ ἀπωλίας αὐτῶν·	ℵᶜ·ᵃ	substitution		μηδε συν. επι την δ. αυτ. εν ημ. απολιας αυτων ε	hab	ok
+obad	1:13	70	5	5	μηδε συνεπιθη ... αυτων (5°)	1:13	21-30	μηδὲ συνεπιθῇ ἐπὶ τὴν δύναμιν αὐτῶν ἐν ἡμέρᾳ ἀπωλίας αὐτῶν·	ℵᶜ·ᵇ	substitution		μηδε συν. επι την δ. αυτ. εν ημ. απολιας αυτων ε	hab	ok
+obad	1:13	70	5	6	{ἀπωλίας}	1:13	29	ἀπωλίας	A	substitution		απωλειας		ok
+obad	1:13	70	5	6	{ἀπωλίας}	1:13	29	ἀπωλίας	Q	substitution		απωλειας		ok
+obad	1:14	70	6	1	επιστης	1:14	2	ἐπιστῇς	A	substitution		στης		ok
+obad	1:14	70	6	1	επιστης	1:14	2	ἐπιστῇς	Q	substitution		συνεπιστης		ok
+obad	1:14	70	6	2	αυτου 1°	1:14	6	αὐτοῦ	ℵᶜ·ᵃ	substitution		αυτων	(postea rurs -του)	ok
+obad	1:14	70	6	2	αυτου 1°	1:14	6	αὐτοῦ	A	substitution		αυτων		ok
+obad	1:14	70	6	2	αυτου 1°	1:14	6	αὐτοῦ	Q*	substitution		αυτων		ok
+obad	1:14	70	6	3	εξολεθρευσαι	1:14	7	ἐξολεθρεῦσαι	A	addition	pr	του		ok
+obad	1:14	70	6	3	εξολεθρευσαι	1:14	7	ἐξολεθρεῦσαι	Q*	addition	pr	του		ok
+obad	1:14	70	6	4	αυτου 2°	1:14	10	αὐτοῦ,	ℵᶜ·ᵃ	substitution		εξ αυτων	(mox αυτου revoc)	ok
+obad	1:14	70	6	4	αυτου 2°	1:14	10	αὐτοῦ,	A	substitution		αυτων		ok
+obad	1:14	70	6	4	αυτου 2°	1:14	10	αὐτοῦ,	Q	substitution		αυτων		ok
+obad	1:14	70	6	5	{συγκλείσῃς}	1:14	12	συγκλείσῃς	ℵ	substitution		συνκλισης		ok
+obad	1:14	70	6	5	{συγκλείσῃς}	1:14	12	συγκλείσῃς	Q* ᵛⁱᵈ	substitution		συνκ.	etiam	ok
+obad	1:14	70	6	6	{φεύγοντας}	1:14	14	φεύγοντας	Q	substitution		φυγοντας		ok
+obad	1:14	70	6	7	αυτου 3°	1:14	15	αὐτοῦ	ℵᶜ·ᵃ	substitution		αυτων	(mox αυτου revoc)	ok
+obad	1:14	70	6	7	αυτου 3°	1:14	15	αὐτοῦ	A	substitution		εξ αυτων		ok
+obad	1:14	70	6	7	αυτου 3°	1:14	15	αὐτοῦ	Q	substitution		εξ αυτων		ok
+obad	1:15	70	7	1	ημερα	1:15	3	ἡμέρα	ℵ	addition	pr	η		ok
+obad	1:15	70	7	1	ημερα	1:15	3	ἡμέρα	A	addition	pr	η		ok
+obad	1:15	70	7	2	Κυριου	1:15	4	Κυρίου	A	addition	pr	του		ok
+obad	1:15	70	7	3	εσται	1:15	13	ἔσται	A	substitution		εστω		ok
+obad	1:15	70	7	4	{ἀνταπόδομά, ἀνταποδοθήσεται}	1:15	16-18	ἀνταπόδομά σου ἀνταποδοθήσεται	A	substitution		ανταποδωμα, ανταποδωθ.		ok
+obad	1:16	70	8	1	διοτι	1:16	1	διότι	A	substitution		δια τουτο		ok
+obad	1:16	70	8	2	πιονται	1:16	11	πίονται	ℵᶜ·ᵃ	addition	+	παντα τα εθνη οινον πιονται		ok
+obad	1:16	70	8	2	πιονται	1:16	11	πίονται	A	addition	+	παντα τα εθνη οινον πιονται		ok
+obad	1:16	70	8	2	πιονται	1:16	11	πίονται	Q	addition	+	πιονται παντα τα εθνη οινον		ok
+obad	1:17	70	9	1	{Σειὼν}	1:17	5	Σειὼν	Bᵇ	substitution		Σιων		ok
+obad	1:17	70	9	1	{Σειὼν}	1:17	5	Σειὼν	A	substitution		Σιων		ok
+obad	1:17	70	9	1	{Σειὼν}	1:17	5	Σειὼν	Q	substitution		Σιων		ok
+obad	1:17	70	9	2	σωτηρια	1:17	7	σωτηρία,	ℵᶜ·ᵇ	addition	pr	η		ok
+obad	1:17	70	9	2	σωτηρια	1:17	7	σωτηρία,	A	addition	pr	η		ok
+obad	1:18	70	10	1	ο δε οικος 1°	1:18	7-9	ὁ δὲ οἶκος	Qᵐᵍ	substitution		και ο οικ.		ok
+obad	1:18	70	10	2	εις 1°	1:18	16	εἰς	ℵ	omission	om	εις	1°	ok
+obad	1:18	70	10	3	{ἐκκαυθήσονται}	1:18	19	ἐκκαυθήσονται	A	substitution		εκκαυθησεται		ok
+obad	1:18	70	10	3	{ἐκκαυθήσονται}	1:18	19	ἐκκαυθήσονται	Q	substitution		εκκαυθησεται		ok
+obad	1:18	70	10	4	και 3°	1:18	22	καὶ	ℵ*	omission	om	και	3°	ok
+obad	1:18	70	10	4	και 3°	1:18	22	καὶ	ℵᶜ·ᵃ	agrees		ϗ	hab	ok
+obad	1:18	70	10	5	{καταφάγονται}	1:18	23	καταφάγονται	Q	substitution		καταφαγεται		ok
+obad	1:18	70	10	6	{πυροφόρος}	1:18	28	πυροφόρος	ℵ?	substitution		πυρφορος		ok
+obad	1:18	70	10	6	{πυροφόρος}	1:18	28	πυροφόρος	A	substitution		πυρφορος		ok
+obad	1:18	70	10	7	τω οικω	1:18	29-30	τῷ οἴκῳ	A	addition	pr	εν		ok
+obad	1:18	70	10	7	τω οικω	1:18	29-30	τῷ οἴκῳ	Q	addition	pr	εν		ok
+obad	1:18	70	10	8	Ησαυ 2°	1:18	31	Ἠσαύ,	ℵ¹	agrees		υ	rescr	ok
+obad	1:18	70	10	9	διοτι	1:18	32	διότι	ℵᶜ·ᵇ	substitution		οτι		ok
+obad	1:18	70	10	9	διοτι	1:18	32	διότι	Qᵃ	substitution		οτι		ok
+obad	1:19	71	1	1	{ἐν Νάγεβ}	1:19	4-5	ἐν Νάγεβ	ℵ*	substitution		εναγεβ		ok
+obad	1:19	71	1	1	{ἐν Νάγεβ}	1:19	4-5	ἐν Νάγεβ	ℵᶜ·ᵃ	agrees		εν Ν.		ok
+obad	1:19	71	1	1	{ἐν Νάγεβ}	1:19	4-5	ἐν Νάγεβ	ℵᶜ·ᵇ	agrees		εν Ν.		ok
+obad	1:19	71	1	2	{Σεφηλὰ}	1:19	14	Σεφηλὰ	Qᵐᵍ	substitution		Σαφηλα		ok
+obad	1:19	71	1	3	{Σαμαρείας}	1:19	25	Σαμαρείας	ℵ	substitution		Σαμαριας		ok
+obad	1:19	71	1	4	{Γαλααδεῖτιν}	1:19	30	Γαλααδεῖτιν.	A	substitution		Γαλααδιτιν		ok
+obad	1:19	71	1	4	{Γαλααδεῖτιν}	1:19	30	Γαλααδεῖτιν.	Qᵃ	substitution		Γαλααδιτιν		ok
+obad	1:20	71	2	1	{μετοικεσίας, μετοικεσία}	1:20	3-17	μετοικεσίας ἡ ἀρχὴ αὕτη· τοῖς υἱοῖς Ἰσραήλ, γῆ τῶν Χαναναίων ἕως Σαρέπτων, καὶ ἡ μετοικεσία	Qᵃ	substitution		μετοικησιας, -κησια		ok
+obad	1:20	71	2	2	{Χαναναίων}	1:20	12	Χαναναίων	ℵ	substitution		Χανανεων		ok
+obad	1:20	71	2	3	εως 1°	1:20	13	ἕως	Q*	addition	pr	και		ok
+obad	1:20	71	2	4	{Σαρέπτων}	1:20	14	Σαρέπτων,	Qᵃ	substitution		Σαρεφθων		ok
+obad	1:20	71	2	5	Εφραθα	1:20	20	Ἐφράθα·	Q*ⁿⁱˢⁱ ᶠᵒʳᵗ ᶥ	substitution		Σφραθα		ok
+obad	1:20	71	2	5	Εφραθα	1:20	20	Ἐφράθα·	Qᵃ	substitution		Σαφαραδ		ok
+obad	1:20	71	2	6	κληρονομησουσιν	1:20	21	κληρονομήσουσιν	ℵᶜ·ᵃ	addition	pr	και		ok
+obad	1:20	71	2	6	κληρονομησουσιν	1:20	21	κληρονομήσουσιν	A	addition	pr	και		ok
+obad	1:20	71	2	6	κληρονομησουσιν	1:20	21	κληρονομήσουσιν	Q	addition	pr	και		ok
+obad	1:20	71	2	6	κληρονομησουσιν	1:20	21	κληρονομήσουσιν	ℵᶜ·ᵇ	remark		ϗ	improb	ok
+obad	1:20	71	2	7	{πόλεις}	1:20	23	πόλεις	ℵ*	substitution		πολις		ok
+obad	1:20	71	2	7	{πόλεις}	1:20	23	πόλεις	ℵᶜ·ᵇ	agrees		-λεις		ok
+obad	1:21	71	3	1	ανασωζομενοι	1:21	3	ἀνασωζόμενοι	A	substitution		ανδρες σεσωσμενοι		ok
+obad	1:21	71	3	1	ανασωζομενοι	1:21	3	ἀνασωζόμενοι	Q*	substitution		ανδρες εσωομενοι	(sic)	ok
+obad	1:21	71	3	1	ανασωζομενοι	1:21	3	ἀνασωζόμενοι	Qᵃ	agrees		ανασωζ.		ok
+obad	1:21	71	3	2	{Σειὼν}	1:21	6	Σειὼν	Bᵇ	substitution		Σιων		ok
+obad	1:21	71	3	2	{Σειὼν}	1:21	6	Σειὼν	ℵ	substitution		Σιων		ok
+obad	1:21	71	3	2	{Σειὼν}	1:21	6	Σειὼν	A	substitution		Σιων		ok
+obad	1:21	71	3	2	{Σειὼν}	1:21	6	Σειὼν	Q	substitution		Σιων		ok
+obad	1:21	71	3	3	{βασιλεία}	1:21	17	βασιλεία.	ℵ*	substitution		βασιλια		ok
+obad	1:21	71	3	3	{βασιλεία}	1:21	17	βασιλεία.	ℵᶜ·ᵇ	agrees		-λεια		ok
+obad	subscr	71	4	1					B*	substitution		Οβδειου ε		title
+obad	subscr	71	4	1					Bᵇᶜ	substitution		Οβδιου		title
+obad	subscr	71	4	1					ℵ	substitution		Αβδειου ε		title
+obad	subscr	71	4	1					A	substitution		Αβδιου ε		title
+obad	subscr	71	4	1					Q	substitution		Αβδαιου ε		title
+obad	subscr	71	4	1					Qᵃ	addition	+	δουλευων κ̅ω̅ παρ Εβραιοις δ′		title

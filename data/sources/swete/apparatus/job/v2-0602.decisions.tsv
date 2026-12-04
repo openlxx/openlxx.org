@@ -1,0 +1,11 @@
+book	scan	leaf	line	text	basis
+job	oldtestamenting02swet	602	4	ευξετε A| και δεκτα αυτω εσται]	ambiguous: format: a stroke set close after A at the line end (image), then the next note και δεκτα αυτω εσται] on the next line; the parser does not split there: the rows give ℵ the reading ευξετε ... A| and give A no row, and lose the και δεκτα αυτω εσται note (ℵ εισακουσεται αυτου, ℵᶜ·ᵃ δεκτα αυτω εσται); kept as printed
+job	oldtestamenting02swet	602	1	(postea revoc ανοιαν)	ambiguous: format: postea: ℵᶜ·ᵃ wrote ανομιαν, later recalled to ανοιαν (our text); the rows keep it as a remark on ℵᶜ·ᵃ and give the restorer no row
+job	oldtestamenting02swet	602	2	(postea ras)	ambiguous: format: postea: ℵᶜ·ᵃ's added αυτον was later erased; the rows keep it as a remark
+job	oldtestamenting02swet	602	4	(postea restit -νος)	ambiguous: format: postea restit: ℵᶜ·ᵃ's ευξαμενου was later restored to -νος; the rows give the restorer no row
+job	oldtestamenting02swet	602	4	(postea restit ιλ.)	ambiguous: format: postea restit: ℵᶜ·ᵃ's καθαρω was later restored to ιλ(αρω); the rows give the restorer no row
+job	oldtestamenting02swet	602	6	(postea revoc η ζ.)	ambiguous: format: postea: ℵᶜ·ᵃ's η ψυχη was later recalled to η ζ(ωη); the rows give the restorer no row
+job	oldtestamenting02swet	602	6	(om δ ℵ¹)	ambiguous: format: letter correction: ℵ¹ removed the stray δ of ℵ*'s η δ ζωη (agrees); the rows give an omission of δ
+job	oldtestamenting02swet	602	6	(hab ℵ¹ ⁽ᵛⁱᵈ⁾ ᶜ·ᶜ)	ambiguous: format: two hands in one superscript (ℵ¹ (vid) and ℵᶜ·ᶜ, printed spaced 1 (vid) c.c); the rows give one witness
+job	oldtestamenting02swet	602	8	(postea restit ζ.)	ambiguous: format: postea restit: ℵᶜ·ᵃ's ψυχη was later restored to ζ(ωη); the rows give the restorer no row
+job	oldtestamenting02swet	602	9	πᾱ|τα	image: a bar over α (παντα abbreviated) and thin strokes for A's line divisions throughout the addition; written as printed, as are ισχυρος·| and ζωντω̄|

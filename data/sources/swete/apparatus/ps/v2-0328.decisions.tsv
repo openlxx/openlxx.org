@@ -1,0 +1,9 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	328	13	— Stich 55 BℵRᵛⁱᵈ 56 T	ambiguous: format: the stichometry is printed after 72:28's last note with no stroke, so the parser reads it as part of that note: the counts 55 56 become witnesses (not collated); kept as printed
+ps	oldtestamenting02swet	328	3	om εισελθω . . συνω R	ambiguous: format: image (4x): a gap of two points set spaced (εισελθω . . συνω, 72:17 εἰσέλθω ... συνῶ); the parser does not read spaced points as a gap and leaves it unmatched; kept as printed
+ps	oldtestamenting02swet	328	3	(εις τα εσχ. αυτ. bis scr R*) T	ambiguous: format: R* wrote εἰς τὰ ἔσχατα αὐτῶν twice; T after the group adds αυτων; the rows give R* a remark, which is right, and T the addition
+ps	oldtestamenting02swet	328	5	{ἐξάπινα} distinx post εξαπινα ℵᶜ·ᵃT	ambiguous: format: supplied: printed with no ]; ℵᶜ·ᵃ and T put a stop after ἐξάπινα (72:19); the rows give a transposition with the remark as a mark, not a punctuation note
+ps	oldtestamenting02swet	328	1	ησυνθετηκας ℵᶜ·ᵃR* ᵛⁱᵈ (ras penitus Rᵃ)	ambiguous: format: Rᵃ erased (the σ) completely, restoring our ησυνθετηκα; rows: Rᵃ agrees with the remark as a mark; image: (strip, 2x) vid raised after R*, spaced
+ps	oldtestamenting02swet	328	2	{τοῦτο κόπος ἐναντίον μου} τουτο...μου bis scr R	supplied: printed with no ]; R wrote τοῦτο κόπος ἐναντίον μου (72:16) twice
+ps	oldtestamenting02swet	328	13	τω θεω| τω θεω R*	image: (strip, 2x) a thin stroke printed against θεω, kept
+ps	oldtestamenting02swet	328	1	{τῇ γενεᾷ} της γενεα R*	supplied: printed with no ]; the τῇ γενεᾷ of 72:15

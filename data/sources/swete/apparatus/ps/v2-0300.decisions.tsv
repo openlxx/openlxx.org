@@ -1,0 +1,13 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	300	11	— Stich 19 B 20 ℵ 17 R 21 T	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	300	4	ηκονημενον Bᵇ ᵛⁱᵈℵᶜ·ᵃRT ηκονωμενον R	ambiguous: R is cited twice, for ηκονημενον and for ηκονωμενον (image, 4x: plainly R both times, no corrector); kept as printed, the rows give R both
+ps	oldtestamenting02swet	300	2	{εἰπεῖν} ειπεν R*	supplied: printed with no ]; the one εἰπεῖν of 51:2
+ps	oldtestamenting02swet	300	2	{Ἀβιμέλεχ} Αβειμελεχ ℵ	supplied: printed with no ]; the one Ἀβιμέλεχ of 51:2
+ps	oldtestamenting02swet	300	3	{ἐνκαυχᾷ} εγκαυχα Bᵃᵇ	supplied: printed with no ]; the one ἐνκαυχᾷ of 51:3
+ps	oldtestamenting02swet	300	5	{ἀγαθωσύνην} αγαθοσυνην T	supplied: printed with no ]; the one ἀγαθωσύνην of 51:5
+ps	oldtestamenting02swet	300	7	{ὁ θεὸς καθελεῖ σε} καθελει σε ο θεος R	supplied: printed with no ]; the one ὁ θεὸς καθελεῖ σε (R puts ὁ θεός after) of 51:7
+ps	oldtestamenting02swet	300	7	{καθελεῖ} καθελοι Bᶜ ᵛⁱᵈ	supplied: printed with no ]; the one καθελεῖ of 51:7
+ps	oldtestamenting02swet	300	7	{ἐκτίλαι} εκτειλαι Bℵ	supplied: printed with no ]; the one ἐκτίλαι of 51:7
+ps	oldtestamenting02swet	300	7	{μεταναστεύσαι} μεταναστευσει R*	supplied: printed with no ]; the one μεταναστεύσαι of 51:7
+ps	oldtestamenting02swet	300	9	{ἐπήλπισεν} εφηλπισεν T	supplied: printed with no ]; the one ἐπήλπισεν of 51:9
+ps	oldtestamenting02swet	300	12	διεφθειραν Bℵ* ᶜ·ᵇ]	image: (strip, 2x) * then c.b raised and spaced; the rows read ℵ* and ℵᶜ·ᵇ

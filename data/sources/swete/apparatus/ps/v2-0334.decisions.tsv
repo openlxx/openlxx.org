@@ -1,0 +1,11 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	334	2	— Stich 40 Bℵ 42 R 44 T	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	334	1	Bᵃᵇ ᵐᵍ ⁱⁿᶠℵRT	image: (strip, 2x) ab, mg and inf raised and spaced, inf set close to ℵ
+ps	oldtestamenting02swet	334	2	{ὕδασι} υδασιν R	supplied: printed with no ]; the one ὕδασι of 76:20
+ps	oldtestamenting02swet	334	2	{γνωσθήσονται} γνωσθησεται ℵ	supplied: printed with no ]; the one γνωσθήσονται of 76:20
+ps	oldtestamenting02swet	334	3	{παραβολαῖς} παραβολη ℵ*	supplied: printed with no ]; the one παραβολαῖς of 77:2
+ps	oldtestamenting02swet	334	3	{φθέγξομαι} φθεγξωμαι T	supplied: printed with no ]; the one φθέγξομαι of 77:2
+ps	oldtestamenting02swet	334	4	{δυναστίας} δυναστειας Bᵃᵇℵ	supplied: printed with no ]; the one δυναστίας of 77:4
+ps	oldtestamenting02swet	334	4	{ἐποίησεν} εποιησαν ℵ*	supplied: printed with no ]; the one ἐποίησεν of 77:4
+ps	oldtestamenting02swet	334	7	{ἐκζητήσουσιν} εκζητησωσιν T	supplied: printed with no ]; the one ἐκζητήσουσιν of 77:7
+ps	oldtestamenting02swet	334	7	θν (sic) ℵ	image (4x): θν with no bar, then (sic); the rows read it as an unbarred nomen sacrum (agrees)

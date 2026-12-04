@@ -127,7 +127,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	2:36	184	14	2	{Ἰησοῖ}	2:36	8	Ἰησοῖ,	A	substitution		Ιησου		ok
 2esd	2:37	184	15	1	͵α	2:37	3	͵α	A	substitution		χιλιοι		ok
 2esd	2:38	184	16	1	{Φασσούρ, ͵α}	2:38	2-3	Φασσούρ, ͵α	B*	substitution		Φασσουρα|		ok
-2esd	2:38	184	16	1	{Φασσούρ, ͵α}	2:38	2-3	Φασσούρ, ͵α	B?	agrees		Φασσουρ| ͵ᾱ		ok
+2esd	2:38	184	16	1	{Φασσούρ, ͵α}	2:38	2-3	Φασσούρ, ͵α	B?	substitution		Φασσουρ| ͵ᾱ		ok
 2esd	2:38	184	16	1	{Φασσούρ, ͵α}	2:38	2-3	Φασσούρ, ͵α	A	substitution		Φασουρ᾽·| χιλιοι		ok
 2esd	2:38	184	16	2	επτα	2:38	6	ἑπτά·	A	addition	+	υιοι Ηρεμ᾽· χιλιοι επτα·	(39)	ok
 2esd	2:40	184	17	1	{Λευεῖται}	2:40	3	Λευεῖται·	A	substitution		Λευιται	(item 70)	ok
@@ -556,7 +556,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	8:4	194	12	3	{Ζαρειά}	8:4	6	Ζαρειά,	A	substitution		Ζαραια		ok
 2esd	8:4	194	12	4	αρσενικα	8:4	12	ἀρσενικά·	A	addition	+	και απο υιων| Ζαθοης Σεχονιας· υιος Αζιηλ᾽·| και μετ αυτου τριακοσιοι τα αρ|σενικα·	(5)	ok
 2esd	8:6	195	1	1	{Ἀδείν}	8:6	4	Ἀδείν,	A	substitution		Αδιν		ok
-2esd	8:6	195	1	2	{Ὠβὴθ}	8:6	5	Ὠβὴθ	A	remark		Ωβη̄·|		ok
+2esd	8:6	195	1	2	{Ὠβὴθ}	8:6	5	Ὠβὴθ	A	substitution		Ωβη̄·|		ok
 2esd	8:7	195	2	1	{Ἠλά}	8:7	4	Ἠλά,	A	substitution		Ηλαμ		ok
 2esd	8:7	195	2	2	Ιοσεια	8:7	5	Ἰοσειὰ	A	substitution		Ησαια		ok
 2esd	8:7	195	2	3	Αθελει	8:7	7	Ἀθελεί,	A	substitution		Αθλια		ok
@@ -579,8 +579,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	8:14	195	9	2	Ουθι	8:14	5	Οὐθί,	A	substitution		Ουθαι και Ζαβουδ᾽		ok
 2esd	8:14	195	9	3	ογδοηκοντα	8:14	9	ὀγδοήκοντα	A	substitution		εβδομηκοντα		ok
 2esd	8:15	195	10	1	{Εὐείμ}	8:15	11	Εὐείμ,	A	substitution		Ευει		ok
-2esd	8:15	195	10	2	τω λαω	8:15	20-21	τῷ λαῷ	A	agrees			quae seq in vix possunt legi usque	ok
-2esd	8:15	195	10	2	τω λαω	8:15	20-21	τῷ λαῷ	19	agrees			quae seq in vix possunt legi usque	ok
+2esd	8:15	195	10	2	τω λαω	8:15	20-21	τῷ λαῷ	A	remark			quae seq in vix possunt legi usque 19	ok
 2esd	8:16	195	11	1	{Σαμαιὰ}	8:16	8	Σαμαιὰ	A	substitution		Σεμεια		ok
 2esd	8:16	195	11	2	Αλωναμ	8:16	11	Ἀλωνὰμ	Bᵇ	remark		αμ	non inst (quasi Αλων)	ok
 2esd	8:16	195	11	3	Αρεβ	8:16	14	Ἀρὲβ	A	substitution		Ιαριβ		ok
@@ -613,7 +612,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	8:33	195	15	3	{Λευειτῶν}	8:33	44	Λευεῖται·	A	substitution		Λευιτ.	(item 29, 30, 33)	ok
 2esd	8:20	196	1	1	και 3°	8:20	17	καὶ	A	omission	om	και	3°	ok
 2esd	8:21	196	2	1	Θουε	8:21	8	Θουὲ	A	substitution		Αουε		ok
-2esd	8:22	196	3	1	ησχυνθην	8:22	2	ᾐσχύνθην	A	agrees			seq ras 1 lit in	ok
+2esd	8:22	196	3	1	ησχυνθην	8:22	2	ᾐσχύνθην	A	remark			seq ras 1 lit in	ok
 2esd	8:22	196	3	2	{εἴπαμεν}	8:22	18	εἴπαμεν	Aᵛⁱᵈ	substitution		ειπομεν		ok
 2esd	8:22	196	3	3	θεου	8:22	23	θεοῦ	A	addition	pr	του		ok
 2esd	8:22	196	3	4	{ἐνκαταλείποντας}	8:22	40	ἐνκαταλείποντας	Bᵃᵇ	substitution		εγκαταλειποντας		ok
@@ -686,7 +685,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	9:9	198	2	4	αυτους	9:9	29	αὐτοὺς	ℵ?	agrees			om	ok
 2esd	9:9	198	2	5	οικον	9:9	31	οἶκον	ℵ*	substitution		κον θ̅ν̅ ημων	(sic)	ok
 2esd	9:9	198	2	5	οικον	9:9	31	οἶκον	ℵ¹	agrees		οικον		ok
-2esd	9:9	198	2	5	οικον	9:9	31	οἶκον	ℵ¹ ᶜ·ᵃ	omission	om	θ̅ν̅ ημ.		ok
+2esd	9:9	198	2	5	οικον	9:9	31	οἶκον	ℵ¹	omission	om	θ̅ν̅ ημ.		ok
+2esd	9:9	198	2	5	οικον	9:9	31	οἶκον	ℵᶜ·ᵃ	omission	om	θ̅ν̅ ημ.		ok
 2esd	9:9	198	2	6	ημιν 2°	9:9	43	ἡμῖν	ℵ*	omission	om			ok
 2esd	9:9	198	2	6	ημιν 2°	9:9	43	ἡμῖν	ℵᵃ ⁽ᵐᵍ⁾	agrees			hab	ok
 2esd	9:10	198	3	1	τι	9:10	1	τί	ℵᶜ·ᵃ	addition	pr	ϗ νυν		ok
@@ -1391,7 +1391,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	13:19	207	2	3	της γωνιας	13:19	18-19	τῆς γωνίας.	A	omission	om	της		ok
 2esd	13:20	207	3	1	μετ	13:20	1	μετ᾽	A	addition	pr	και		ok
 2esd	13:20	207	3	2	{αὐτὸν}	13:20	2	αὐτὸν	ℵ*	substitution		αυτου|		ok
-2esd	13:20	207	3	2	{αὐτὸν}	13:20	2	αὐτὸν	ℵ? ᵛⁱᵈ	remark		αυτο̄|		ok
+2esd	13:20	207	3	2	{αὐτὸν}	13:20	2	αὐτὸν	ℵ? ᵛⁱᵈ	agrees		αυτο̄|		ok
 2esd	13:20	207	3	3	{Ζαβοὺ}	13:20	6	Ζαβοὺ	ℵ	substitution		Ζαβρου		ok
 2esd	13:20	207	3	4	Βηθελισουβ	13:20	14	Βηθελισοὺβ	ℵ	substitution		Βηθαιλισουβ		ok
 2esd	13:20	207	3	4	Βηθελισουβ	13:20	14	Βηθελισοὺβ	A	substitution		Βηθελει·| Ασσουβ		ok
@@ -1502,7 +1502,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	14:12	208	11	3	παντων	14:12	16	πάντων	ℵ*	omission	om	παντων		ok
 2esd	14:12	208	11	3	παντων	14:12	16	πάντων	ℵᶜ·ᵃ ᵐᵍ	agrees			hab	ok
 2esd	14:12	208	11	4	τοπων	14:12	18	τόπων	ℵᶜ·ᵃ⁽ᵐᵍ⁾	addition	+	επιστρε|ψετε		ok
-2esd	14:12	208	11	4	τοπων	14:12	18	τόπων	ℵ	agrees			seq ras 6 fere litt in	ok
+2esd	14:12	208	11	4	τοπων	14:12	18	τόπων	ℵ	remark			seq ras 6 fere litt in	ok
 2esd	14:12	208	11	4	τοπων	14:12	18	τόπων	A	substitution		παντων	(sic)	ok
 2esd	14:12	208	11	5	εφ ημας	14:12	19-20	ἐφ᾽ ἡμᾶς·	ℵ* ᵛⁱᵈ	substitution		εφ ημερας		ok
 2esd	14:12	208	11	5	εφ ημας	14:12	19-20	ἐφ᾽ ἡμᾶς·	ℵᶜ·ᵇ	substitution		εις ημας		ok
@@ -1750,6 +1750,80 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	16:15	212	13	2	Εδουδ	16:15	9	Ἐδοὺδ	ℵ	substitution		Ελουλ		ok
 2esd	16:15	212	13	2	Εδουδ	16:15	9	Ἐδοὺδ	A ᵛⁱᵈ	substitution		Ελουλ		ok
 2esd	16:15	212	13	2	Εδουδ	16:15	9	Ἐδοὺδ	ℵ	addition	+	μηνος		ok
+2esd	16:15	213	1	1	και 3°	16:15	12	καὶ	A	omission	om	και	3°	ok
+2esd	16:16	213	2	1	οι εχθροι	16:16	5-6	οἱ ἐχθροὶ	ℵ	addition	pr	παντες		ok
+2esd	16:16	213	2	1	οι εχθροι	16:16	5-6	οἱ ἐχθροὶ	A	addition	pr	παντες		ok
+2esd	16:16	213	2	2	ημων 1°	16:16	7	ἡμῶν,	ℵ*	substitution		υμων		ok
+2esd	16:16	213	2	2	ημων 1°	16:16	7	ἡμῶν,	ℵᶜ·ᵃ	agrees		ημ.		ok
+2esd	16:16	213	2	3	επεπεσεν	16:16	17	ἐπέπεσεν	A	substitution		επεσεν		ok
+2esd	16:16	213	2	4	φοβος	16:16	18	φόβος	ℵ	addition	+	μεγας		ok
+2esd	16:16	213	2	5	{τὸ ἔργον τοῦτο}	16:16	32-34	τὸ ἔργον τοῦτο.	ℵ	transposition		τουτο το εργον		ok
+2esd	16:17	213	3	1	αι	16:17	15	αἱ	B	omission	om	αι		ok
+2esd	16:17	213	3	1	αι	16:17	15	αἱ	ℵ*	omission	om	αι		ok
+2esd	16:17	213	3	1	αι	16:17	15	αἱ	ℵᶜ·ᵃ	agrees	pr	αι	hab [superscr]	ok
+2esd	16:17	213	3	1	αι	16:17	15	αἱ	A	agrees	pr	αι	hab [superscr]	ok
+2esd	16:18	213	4	1					B*	substitution		ορκοι		no-lemma
+2esd	16:18	213	4	1					B¹?	substitution		ενορκοι		no-lemma
+2esd	16:18	213	4	1					Bᵃ?ᵇ	substitution		ενορκοι		no-lemma
+2esd	16:18	213	4	1					ℵ	substitution		ενορκοι		no-lemma
+2esd	16:18	213	4	1					A	substitution		ενορκοι		no-lemma
+2esd	16:18	213	4	2	ην	16:18	10	ἦν	B*	substitution		η		ok
+2esd	16:18	213	4	2	ην	16:18	10	ἦν	Bᵃ?ᵇ	remark		ν	ins	ok
+2esd	16:18	213	4	3	Ιωναν	16:18	16	Ἰωνὰν	ℵ*	substitution		Ιωαναν		ok
+2esd	16:18	213	4	3	Ιωναν	16:18	16	Ἰωνὰν	ℵᶜ·ᵃ	substitution		Ιωναθαν		ok
+2esd	16:18	213	4	3	Ιωναν	16:18	16	Ἰωνὰν	A	substitution		Ιωναθαν		ok
+2esd	16:18	213	4	4	{Μεσουλὰμ}	16:18	22	Μεσουλὰμ	ℵ*ᵛⁱᵈ	substitution		Μεσουλαβμ		ok
+2esd	16:18	213	4	4	{Μεσουλὰμ}	16:18	22	Μεσουλὰμ	ℵᶜ·ᵃ	agrees			β ras	ok
+2esd	16:19	213	5	1	επιστολας	16:19	16	ἐπιστολὰς	ℵ*	addition	pr	α		ok
+2esd	16:19	213	5	1	επιστολας	16:19	16	ἐπιστολὰς	ℵ?	agrees			ras	ok
+2esd	16:19	213	5	2	{ἐπέστειλεν}	16:19	17	ἐπέστειλεν	ℵ	substitution		απεστειλεν		ok
+2esd	16:19	213	5	2	{ἐπέστειλεν}	16:19	17	ἐπέστειλεν	A	substitution		απεστειλεν		ok
+2esd	17:1	213	6	1	εγενετο	17:1	2	ἐγένετο	A¹	agrees		ν	sup ras	ok
+2esd	17:1	213	6	2	{Λευεῖται}	17:1	20	Λευεῖται.	ℵ	substitution		Λευιται		ok
+2esd	17:1	213	6	2	{Λευεῖται}	17:1	20	Λευεῖται.	A	substitution		Λευιται		ok
+2esd	17:2	213	7	1	ως	17:2	17	ὡς	A	substitution		ην		ok
+2esd	17:2	213	7	2	{φοβούμενος}	17:2	21	φοβούμενος	ℵ	substitution		φοβουμενοι		ok
+2esd	17:3	213	8	1	ειπα	17:3	2	εἶπα	A	substitution		ειπον		ok
+2esd	17:3	213	8	2	{ἀνοιγήσονται}	17:3	5	ἀνοιγήσονται	B*	substitution		ανυγησονται		ok
+2esd	17:3	213	8	2	{ἀνοιγήσονται}	17:3	5	ἀνοιγήσονται	Bᵃᵇ	agrees		ανοιγ.		ok
+2esd	17:3	213	8	3	ετι	17:3	13	ἔτι	B	agrees				ok
+2esd	17:3	213	8	3	ετι	17:3	13	ἔτι	ℵᶜ·ᵃ?	agrees				ok
+2esd	17:3	213	8	3	ετι	17:3	13	ἔτι	ℵ*ᵛⁱᵈ	substitution		οτι		ok
+2esd	17:3	213	8	3	ετι	17:3	13	ἔτι	ℵᶜ·ᵇ?	substitution		οτι		ok
+2esd	17:3	213	8	3	ετι	17:3	13	ἔτι	A	substitution		οτι		ok
+2esd	17:3	213	8	4	εγρηγορουντων	17:3	15	ἐγρηγορούντων	ℵ	substitution		γρηγ.		ok
+2esd	17:3	213	8	4	εγρηγορουντων	17:3	15	ἐγρηγορούντων	A	substitution		γρηγ.		ok
+2esd	17:3	213	8	4	εγρηγορουντων	17:3	15	ἐγρηγορούντων	ℵ	addition	pr	ετι		ok
+2esd	17:3	213	8	4	εγρηγορουντων	17:3	15	ἐγρηγορούντων	A	addition	pr	ετι		ok
+2esd	17:3	213	8	5	κλεισθωσαν	17:3	16	κλείσθωσαν	ℵ	substitution		κλι|εσθωσαν		ok
+2esd	17:3	213	8	5	κλεισθωσαν	17:3	16	κλείσθωσαν	A	substitution		κλειαισθωσᾱ|		ok
+2esd	17:3	213	8	6	{σφηνούσθωσαν}	17:3	20	σφηνούσθωσαν·	ℵ*	substitution		σφηνοισθω		ok
+2esd	17:3	213	8	6	{σφηνούσθωσαν}	17:3	20	σφηνούσθωσαν·	ℵᵃ	addition	+	|σᾱ		ok
+2esd	17:3	213	8	7	{στῆσον}	17:3	22	στῆσον	ℵ?	substitution		στησω		ok
+2esd	17:3	213	8	8	αυτου 1°	17:3	30	αὐτοῦ,	ℵ	substitution		εαυτου		ok
+2esd	17:3	213	8	8	αυτου 1°	17:3	30	αὐτοῦ,	A	substitution		εαυτου		ok
+2esd	17:3	213	8	9	αυτου 2°	17:3	35	αὐτοῦ.	A	substitution		εαυτου		ok
+2esd	17:5	213	9	1	ανεβησαν	17:5	27	ἀνέβησαν	A¹	agrees		α	sup ras	ok
+2esd	17:6	213	10	1	υιοι	17:6	3	υἱοὶ	A	addition	pr	οι		ok
+2esd	17:6	213	10	2	αιχμαλωσιας	17:6	9	αἰχμαλωσίας	ℵ	addition	pr	της		ok
+2esd	17:6	213	10	2	αιχμαλωσιας	17:6	9	αἰχμαλωσίας	A	addition	pr	της		ok
+2esd	17:6	213	10	3	{ἐπέστρεψεν}	17:6	18	ἐπέστρεψεν	A	substitution		επεστρεψαν		ok
+2esd	17:6	213	10	4	εις 2°	17:6	22	εἰς	ℵ*	omission	om	εις	2°	ok
+2esd	17:6	213	10	4	εις 2°	17:6	22	εἰς	ℵᶜ·ᵃ	agrees			superscr	ok
+2esd	17:6	213	10	5	ανηρ εις την	17:6	24-26	ἀνὴρ εἰς τὴν	ℵ*ᵛⁱᵈ	omission	om	ανηρ εις την		ok
+2esd	17:6	213	10	5	ανηρ εις την	17:6	24-26	ἀνὴρ εἰς τὴν	ℵᶜ·ᵃ⁽ᵐᵍ⁾	agrees			hab	ok
+2esd	17:6	213	10	6	αυτου	17:6	28	αὐτοῦ	A	substitution		εαυτου		ok
+2esd	17:7	213	11	1	μετα	17:7	1	μετὰ	ℵᶜ·ᵃ ᵐᵍ	addition	pr	οι ελθοντες		ok
+2esd	17:7	213	11	2	{Ἀζαριά}	17:7	7	Ἀζαριά,	A	substitution		Αζαρεα		ok
+2esd	17:7	213	11	3	Νααμια	17:7	8	Νααμιά,	Bᵃᵇ	substitution		Ναεμια		ok
+2esd	17:7	213	11	3	Νααμια	17:7	8	Νααμιά,	ℵ	substitution		Δαεμια		ok
+2esd	17:7	213	11	3	Νααμια	17:7	8	Νααμιά,	A	substitution		Ρεελμα		ok
+2esd	17:7	213	11	4	Ναεμανει	17:7	9	Ναεμάνει,	ℵ	substitution		Νααμμανει		ok
+2esd	17:7	213	11	4	Ναεμανει	17:7	9	Ναεμάνει,	A	substitution		Ναεμανι		ok
+2esd	17:7	213	11	5	Μαλδοχεος	17:7	10	Μαλδόχεος,	ℵ	substitution		Βαρδοχαιου		ok
+2esd	17:7	213	11	5	Μαλδοχεος	17:7	10	Μαλδόχεος,	A	substitution		Μαρδοχεου		ok
+2esd	17:7	213	11	6	Βαλσαν	17:7	11	Βαλσάν,	ℵ	substitution		Βασφαν		ok
+2esd	17:7	213	11	6	Βαλσαν	17:7	11	Βαλσάν,	A	substitution		Βαασαν		ok
 2esd	17:7	214	1	1	Μασφεραν	17:7	12	Μασφέραν,	ℵ	substitution		Μασφαραδ		ok
 2esd	17:7	214	1	1	Μασφεραν	17:7	12	Μασφέραν,	A	substitution		Μαασφαραθ		ok
 2esd	17:7	214	1	2	{Ἐσρά}	17:7	13	Ἐσρά,	ℵ	substitution		Εσδρα		ok
@@ -2033,7 +2107,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	18:1	216	11	4	{Ἔσρᾳ}	18:1	20	Ἔσρᾳ	A	substitution		Εζρ.	ubique	ok
 2esd	18:1	216	11	5	ενετειλατο	18:1	29	ἐνετείλατο	ℵᵃ	addition	+	κ̅ς̅		ok
 2esd	18:1	216	11	5	ενετειλατο	18:1	29	ἐνετείλατο	A	addition	+	κ̅ς̅		ok
-2esd	18:1	216	11	6	Ισραηλ 2°	18:1	31	Ἰσραήλ.	ℵ*ᵛⁱᵈ	substitution		Ισ	coep	ok
+2esd	18:1	216	11	6	Ισραηλ 2°	18:1	31	Ἰσραήλ.	ℵ*ᵛⁱᵈ	remark		Ισ	coep	ok
 2esd	18:1	216	11	6	Ισραηλ 2°	18:1	31	Ἰσραήλ.	ℵ¹	agrees		Ι̅η̅λ̅		ok
 2esd	18:2	216	12	1	{ἤνεγκεν}	18:2	2	ἤνεγκεν	B*	substitution		ηνεγκαν		ok
 2esd	18:2	216	12	1	{ἤνεγκεν}	18:2	2	ἤνεγκεν	B¹⁽ᵛⁱᵈ⁾	agrees		ηνεγκεν		ok
@@ -2055,7 +2129,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	18:4	217	3	2	γραμματευς	18:4	5	γραμματεὺς	ℵ*	substitution		ιερευς		ok
 2esd	18:4	217	3	3	εστησεν	18:4	10	ἔστησεν	ℵᶜ·ᵃ	substitution		εστησαν		ok
 2esd	18:4	217	3	4	{Ματταθίας}	18:4	13	Ματταθίας	ℵ*	substitution		Ματ|θαθιας		ok
-2esd	18:4	217	3	4	{Ματταθίας}	18:4	13	Ματταθίας	ℵᵃ?ᶜ·ᵃ?⁽ᵛⁱᵈ⁾	agrees		Ματ|ταθιας		ok
+2esd	18:4	217	3	4	{Ματταθίας}	18:4	13	Ματταθίας	ℵᵃ?ᶜ·ᵃ?⁽ᵛⁱᵈ⁾	agrees		Ματ|ταθιας	division	ok
 2esd	18:4	217	3	5	{Ἀνανιὰ}	18:4	17	Ἀνανιὰ	ℵ	substitution		Ανανιας		ok
 2esd	18:4	217	3	5	{Ἀνανιὰ}	18:4	17	Ἀνανιὰ	A	substitution		Ανανιας		ok
 2esd	18:4	217	3	6	{Οὐρειὰ}	18:4	19	Οὐρειὰ	ℵ*	substitution		Ουριας		ok
@@ -2284,7 +2358,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	19:19	220	5	7	την οδον (οδον sup ras B¹?ᵃ?)	19:19	38	ὁδὸν	B¹?	agrees		οδον	sup ras	ok
 2esd	19:19	220	5	7	την οδον (οδον sup ras B¹?ᵃ?)	19:19	38	ὁδὸν	Bᵃ?	agrees		οδον	sup ras	ok
 2esd	19:20	220	6	1	εδωκας 1°	19:20	7	ἔδωκας	ℵ*ᵛⁱᵈ	substitution		εδωκα		ok
-2esd	19:20	220	6	1	εδωκας 1°	19:20	7	ἔδωκας	ℵ?	substitution		ς	ins	ok
+2esd	19:20	220	6	1	εδωκας 1°	19:20	7	ἔδωκας	ℵ?	remark		ς	ins	ok
 2esd	19:20	220	6	2	{συνετίσαι αὐτούς}	19:20	8-9	συνετίσαι αὐτούς,	ℵ*	substitution		αυτους αυτους συνετισαι		ok
 2esd	19:20	220	6	2	{συνετίσαι αὐτούς}	19:20	8-9	συνετίσαι αὐτούς,	ℵ?	remark		αυτ.	1° improb	ok
 2esd	19:21	220	7	1	{τεσσεράκοντα}	19:21	2	τεσσεράκοντα	Bᵇ	substitution		τεσσαρακοντα		ok
@@ -2390,7 +2464,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	19:38	222	5	1	{πᾶσι}	19:38	3	πᾶσι	ℵ	agrees		πασι		ok
 2esd	19:38	222	5	1	{πᾶσι}	19:38	3	πᾶσι	A	agrees		πασι		ok
 2esd	19:38	222	5	2	om ημεις (hab ℵᵃ⁽ᵐᵍ⁾) διατιθεμεθα	19:38	5-6	ἡμεῖς διατιθέμεθα	ℵ*	agrees				ok
-2esd	19:38	222	5	2	om ημεις (hab ℵᵃ⁽ᵐᵍ⁾) διατιθεμεθα	19:38	5-6	ἡμεῖς διατιθέμεθα	B*ᵛⁱᵈ	agrees			pro θ al lit coep	ok
+2esd	19:38	222	5	2	om ημεις (hab ℵᵃ⁽ᵐᵍ⁾) διατιθεμεθα	19:38	5-6	ἡμεῖς διατιθέμεθα	B*ᵛⁱᵈ	remark			pro θ al lit coep	ok
 2esd	19:38	222	5	2	om ημεις (hab ℵᵃ⁽ᵐᵍ⁾) διατιθεμεθα	19:38	5-6	ἡμεῖς διατιθέμεθα	ℵᵃ⁽ᵐᵍ⁾	agrees			hab	ok
 2esd	19:38	222	5	3	αρχοντες	19:38	12	ἄρχοντες	ℵ*	addition	pr	παντες		ok
 2esd	19:38	222	5	3	αρχοντες	19:38	12	ἄρχοντες	A	addition	pr	παντες		ok
@@ -2547,7 +2621,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	20:36	224	4	5	βοων	20:36	17	βοῶν	A	addition	pr	των		ok
 2esd	20:36	224	4	6	ποιμνιων	20:36	20	ποιμνίων	A	substitution		ποιμνημιων		ok
 2esd	20:36	224	4	7	οικω	20:36	32	οἴκῳ	ℵ* ᵛⁱᵈ	substitution		οικῡω		ok
-2esd	20:36	224	4	7	οικω	20:36	32	οἴκῳ	ℵ?	agrees			ῡ ras	ok
+2esd	20:36	224	4	7	οικω	20:36	32	οἴκῳ	ℵ?	remark		ῡ	ras	ok
 2esd	20:37	224	5	1	οινου	20:37	11	οἴνου	ℵ	addition	pr	και		ok
 2esd	20:37	224	5	2	{ἱερεῦσι}	20:37	16	ἱερεῦσι,	Bᵃ	substitution		ιερευσιν		ok
 2esd	20:37	224	5	2	{ἱερεῦσι}	20:37	16	ἱερεῦσι,	ℵ	substitution		ιερευσιν		ok
@@ -2686,7 +2760,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	21:13	225	11	3	Εσδριηλ	21:13	9	Ἐσδριήλ,	A	substitution		Εζριηλ		ok
 2esd	21:13	225	11	3	Εσδριηλ	21:13	9	Ἐσδριήλ,	ℵᶜ·ᵃ ᵐᵍ ⁱⁿᶠ	addition	+	υιου Αζαχιου· υιου Μασαλαμιθ· υιου Εμμηρ·		ok
 2esd	21:14	225	12	1	{παρατάξεως}	21:14	5	παρατάξεως	B*	substitution		παρα||ξεως		ok
-2esd	21:14	225	12	1	{παρατάξεως}	21:14	5	παρατάξεως	Bᵇ?	substitution		τα	ins	ok
+2esd	21:14	225	12	1	{παρατάξεως}	21:14	5	παρατάξεως	Bᵇ?	remark		τα	ins	ok
 2esd	21:14	225	12	2	επισκοπος	21:14	10	ἐπίσκοπος	ℵᶜ·ᵃ ⁽ᵐᵍ⁾	addition	+	επ αυτω̄|		ok
 2esd	21:14	225	12	2	επισκοπος	21:14	10	ἐπίσκοπος	A	addition	+	επ αυτω̄|		ok
 2esd	21:14	225	12	3	Βαδιηλ	21:14	11	Βαδιήλ.	ℵ*	substitution		Βαζιηλ		ok
@@ -2796,7 +2870,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	22:11	227	5	1	{Ἰωδὰ}	22:11	2	Ἰωδὰ	ℵ*	agrees		Ιωδα		ok
 2esd	22:11	227	5	1	{Ἰωδὰ}	22:11	2	Ἰωδὰ	ℵᶜ·ᵃ	substitution		Ιωδαε		ok
 2esd	22:11	227	5	1	{Ἰωδὰ}	22:11	2	Ἰωδὰ	A	substitution		Ιωαδα		ok
-2esd	22:11	227	5	2	Ιωναθαν 1°	22:11	5	Ἰωναθάν,	ℵ*	remark		Ιωναθᾱ|		ok
+2esd	22:11	227	5	2	Ιωναθαν 1°	22:11	5	Ἰωναθάν,	ℵ*	agrees		Ιωναθᾱ|		ok
 2esd	22:11	227	5	2	Ιωναθαν 1°	22:11	5	Ἰωναθάν,	ℵᶜ·ᵃ	substitution		Ιωαναθᾱ|		ok
 2esd	22:11	227	5	3	{Ἰωναθὰν}	22:11	7	Ἰωναθὰν	ℵ	substitution		Ιωαναθαν	(2°)	ok
 2esd	22:12	227	6	1	οι ιερεις και οι αρχ.	22:12	7-11	οἱ ἱερεῖς καὶ οἱ ἄρχοντες	ℵ*	substitution		και οι αρχ. και οι ιερεις		ok

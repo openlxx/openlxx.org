@@ -1,0 +1,17 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	299	11	— Stich 39 BℵR 40 Tᵛⁱᵈ	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	299	1	{ἐκίσσησέν} εκισησεν R	supplied: printed with no ]; the one ἐκίσσησέν of 50:7
+ps	oldtestamenting02swet	299	2	{ὑσσώπῳ} υσωπω R	supplied: printed with no ]; the one ὑσσώπῳ of 50:9
+ps	oldtestamenting02swet	299	3	{ὀστᾶ} οστεα ℵᶜ·ᵃT	supplied: printed with no ]; the one ὀστᾶ of 50:10
+ps	oldtestamenting02swet	299	4	{ἐνκαίνισον} εγκαινισον Bᵃᵇℵ	supplied: printed with no ]; the one ἐνκαίνισον of 50:12
+ps	oldtestamenting02swet	299	4	{ἐγκάτοις} ενκατοις RT	supplied: printed with no ]; the one ἐγκάτοις of 50:12
+ps	oldtestamenting02swet	299	5	{ἀπορρίψῃς} αποριψης RT	supplied: printed with no ]; the one ἀπορρίψῃς of 50:13
+ps	oldtestamenting02swet	299	5	{τὸ ἅγιόν σου} σου το αγιον ℵᶜ·ᵃ	supplied: printed with no ]; the one τὸ ἅγιόν σου (the three words, σου put first; ℵ* and ℵᶜ·ᵇ have our order) of 50:13
+ps	oldtestamenting02swet	299	6	{στήρισόν} στηριξον RT	supplied: printed with no ]; the one στήρισόν of 50:14
+ps	oldtestamenting02swet	299	7	{κύριε} κυριε cum seqq coniung RT	supplied: printed with no ]; the one κύριε (RT join it to what follows) of 50:17
+ps	oldtestamenting02swet	299	8	{εὐδοκήσεις} ευδοκησης T	supplied: printed with no ]; the one εὐδοκήσεις of 50:18
+ps	oldtestamenting02swet	299	9	{ἐξουθενώσει} εξουδενωσει ℵRT	supplied: printed with no ]; the one ἐξουθενώσει of 50:19
+ps	oldtestamenting02swet	299	10	{Σιών} Σειων T	supplied: printed with no ]; the one Σιών of 50:20
+ps	oldtestamenting02swet	299	11	{εὐδοκήσεις} ευδοκησης T	supplied: printed with no ]; the one εὐδοκήσεις of 50:21
+ps	oldtestamenting02swet	299	11	{ἀνοίσουσιν} ανοισωσιν T	supplied: printed with no ]; the one ἀνοίσουσιν of 50:21
+ps	oldtestamenting02swet	299	2	ras aliq in ν et ante θ B?	image: (strip, 2x) a raised ? after B

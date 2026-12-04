@@ -1,0 +1,9 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	324	8	— Stich 53 B 51 ℵ 52 R	ambiguous: format: the stichometry is printed after 70:22's last note with no stroke, so the parser reads it as part of that note: the counts 53 51 52 become witnesses (not collated); kept as printed
+ps	oldtestamenting02swet	324	7	επλεονασας ℵR (inc stich)	ambiguous: format: ℵ and R read επλεονασας and begin a stichos there (inc stich); the rows give the remark to R only, as a mark
+ps	oldtestamenting02swet	324	1	(-τειας)	image: (strip, 2x) printed with no siglum, so it is ℵ's spelling (the siglum before)
+ps	oldtestamenting02swet	324	3	ο θ̅ς̅ μου α εδιδ. με ℵᶜ·ᵃ	image: (strip, 2x) α printed alone between μου and εδιδ.
+ps	oldtestamenting02swet	324	4	{πρεσβείου} πρεσβιου B*	supplied: printed with no ]; the one πρεσβείου of 70:18
+ps	oldtestamenting02swet	324	4	{δυναστίαν} δυναστειαν Bᵃᵇ	supplied: printed with no ]; the δυναστίαν of 70:18 (τὴν δυναστίαν σου)
+ps	oldtestamenting02swet	324	8	{ψαλῶ σοι, ὁ θεός} ο θ̅ς̅ ψαλω σοι ℵ	supplied: printed with no ]; ℵ puts ὁ θεός before ψαλῶ σοι (70:22)
+ps	oldtestamenting02swet	324	8	{ἅγιος τοῦ Ἰσραήλ} αγιος Ισραηλ R*	supplied: printed with no ]; R* lacks τοῦ in ὁ ἅγιος τοῦ Ἰσραήλ (70:22)

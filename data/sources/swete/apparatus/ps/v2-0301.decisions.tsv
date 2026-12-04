@@ -1,0 +1,11 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	301	4	— Stich 15 Bℵ 17 R 16 T	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	301	5	τω 3°] του R	ambiguous: lemma: Swete counts τω across the whole title (τῷ Δαυείδ in 53:1, then ἐν τῷ ἐλθεῖν and τῷ Σαούλ in 53:2), so his 3° is the second τῷ of our 53:2 (εἶπεν τῷ Σαούλ, image: printed 3°); the rows count within 53:2 only and leave it unmatched
+ps	oldtestamenting02swet	301	1	{ἠχρεώθησαν} ηχρειωθησαν BᵃᵇT	supplied: printed with no ]; the one ἠχρεώθησαν of 52:4
+ps	oldtestamenting02swet	301	4	{Σιὼν} Σειων T	supplied: printed with no ]; the one Σιών of 52:7
+ps	oldtestamenting02swet	301	5	{Ζειφαίους} Ζιφεους T	supplied: printed with no ]; the one Ζειφαίους of 53:2
+ps	oldtestamenting02swet	301	5	{εἶπεν} ειπειν BᵃᵇℵRT	supplied: printed with no ]; the one εἶπεν of 53:2
+ps	oldtestamenting02swet	301	7	{τῆς προσευχῆς} την προσευχην R*	supplied: printed with no ]; the one τῆς προσευχῆς of 53:4
+ps	oldtestamenting02swet	301	9	{ἐξολόθρευσον} εξολεθρευσον ℵR*T	supplied: printed with no ]; the one ἐξολόθρευσον of 53:7
+ps	oldtestamenting02swet	301	3	| ου] ω RT	image: (strip, 2x) the stroke before ου is a broken stroke (like J), not a bracket; also before Κυριον] at 52:7
+ps	oldtestamenting02swet	301	2	εσθοντες Bℵ* ᶜ·ᵇ]	image: (strip, 2x) * then c.b raised and spaced; the rows read ℵ* and ℵᶜ·ᵇ (also at 52:6)

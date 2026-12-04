@@ -1,0 +1,6 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	274	7	— Stich 43 B 42 ℵA 41 R	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before (rows give the counts as witnesses, status ok), and the leaf fails the # collated check on them
+ps	oldtestamenting02swet	274	9	omnia perier in U ab αδ[ικουντας] usque ||[εκχεον ρομφ]αιαν	ambiguous: format: a gap in U (all lost from αδ[ικουντας] in 34:1 to [εκχεον ρομφ]αιαν in 34:3, Swete's "1—2", the ¶ and § of the text), a remark; the parser refuses it (a reading with no witness: αδ[ικουντας]); U must give no reading here; leaf unstamped
+ps	oldtestamenting02swet	274	5	κ̅ς̅ φυλασσε...| ει Uᵛⁱᵈ	image: (strip, 2x) a stroke set close after the gap, then ει; the rows keep it as one reading of U
+ps	oldtestamenting02swet	274	2	Bᵇ ⁽ᵛⁱᵈ⁾ ℵAR	image: (strip, 2x) (vid) raised after a space, ℵ after a space
+ps	oldtestamenting02swet	274	1	B?AR	image: (strip, 2x) ? raised after B

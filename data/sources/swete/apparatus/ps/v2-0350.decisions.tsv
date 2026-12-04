@@ -1,0 +1,9 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	350	10	— Stich 38 BART 37 ℵ	ambiguous: format: the stichometry is printed after the psalm's last note with no stroke (as on every Psalms leaf); the parser attaches the counts to the note before as sigla, and the leaf fails the # collated check on them (known tooling bug)
+ps	oldtestamenting02swet	350	6	ψυχην ℵ¹ (rescr πωθεις την ψ. μο)	ambiguous: format: ℵ¹ rewrote πωθεις την ψ. μο(υ); the rows give ℵ¹ a substitution with the remark as a mark
+ps	oldtestamenting02swet	350	6	{τὸ πρόσωπόν σου ἀπ᾽ ἐμοῦ}	supplied: printed with no ]; R puts απ εμου first
+ps	oldtestamenting02swet	350	5	{Κύριε, πρὸς σὲ}	supplied: printed with no ]; ℵART put Κυριε after προς σε
+ps	oldtestamenting02swet	350	7	{καὶ ἐν κόποις}	supplied: printed with no ]; ℵ* puts και after εν κοποις, ℵᶜ·ᵃ restores
+ps	oldtestamenting02swet	350	1	{ὅλην τὴν ἡμέραν} ολην την ημ. c seqq coniung ℵRT	ambiguous: format: a punctuation remark (ℵRT join ολην την ημ. to what follows); the rows give agrees with the remark as a mark; supplied: printed with no ]
+ps	oldtestamenting02swet	350	7	ϗ εξεπορηθη̄ Aᵃ⁽ᵐᵍ⁾	image: (strip, 2x) a bar over the last η; (mg) raised after Aᵃ
+ps	oldtestamenting02swet	350	0	ℵART	image: margin siglum ℵART

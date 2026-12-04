@@ -1,0 +1,17 @@
+book	scan	leaf	line	text	basis
+jonah	oldtestgreek00unknuoft	72	0	band	image: band 1937 2483 175 1609: suggested band kept; the margin siglum ℵAQ at the left of the first line, outside it (OCR read AQ; set by hand)
+jonah	oldtestgreek00unknuoft	72	1	Ιωνας ϛ	image: the numeral after Ιωνας is the stigma ϛ (6), printed without a numeral sign
+jonah	oldtestgreek00unknuoft	72	2	{Ἀμαθεὶ}	supplied: printed without ], Αμαθι AQ
+jonah	oldtestgreek00unknuoft	72	3	{κραυγὴ}	supplied: printed without ], κραυη ℵ* (-γη ℵᶜ·ᵃ)
+jonah	oldtestgreek00unknuoft	72	3	(-γη ℵᶜ·ᵃ)	ambiguous: format: part-reading: -γη restores our κραυγὴ (ℵᶜ·ᵃ agrees)
+jonah	oldtestgreek00unknuoft	72	4	υγ rescr ℵ¹	ambiguous: format: letter correction: υγ of φυγειν rewritten by ℵ¹ (rows: agrees)
+jonah	oldtestgreek00unknuoft	72	4	{Θαρσεὶς 3°}	supplied: printed without ], Θαρσις (3°) ℵᶜ·ᵃ: ℵᶜ·ᵃ, restoring the clause ℵ* omits, spells the third Θαρσεὶς Θαρσις
+jonah	oldtestgreek00unknuoft	72	5	εις ℵᶜ·ᵃ, ᶜ·ᵇAQ	ambiguous: format: image: comma then a space before ᶜ·ᵇ, AQ set close, as printed; the parser takes ℵᶜ·ᵃ, ᶜ·ᵇ into the reading and gives ℵᶜ·ᵃ and ℵᶜ·ᵇ no rows (A and Q are read)
+jonah	oldtestgreek00unknuoft	72	5	(postea συντρ.)	ambiguous: format: ℵᶜ·ᵇ later restored συντρ. (our συντριβῆναι); the rows give ℵᶜ·ᵇ only του διαλυθηναι, with the remark a mark
+jonah	oldtestgreek00unknuoft	72	6	(-των Qᵃ)	image: printed so (-των, the same ending as αυτων AQ*); the rows give Qᵃ a part substitution
+jonah	oldtestgreek00unknuoft	72	6	{ἔρεγχεν}	supplied: printed without ], ερεγκε Qᵃ
+jonah	oldtestgreek00unknuoft	72	7	1:6 πρωρευς] οι γ′ κυβερνητης Qᵐᵍ	dropped: the Three (οι γ′) in Q margin (rule 21); the whole note
+jonah	oldtestgreek00unknuoft	72	7	(-γχεις ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: part-reading: -γχεις restores our ῥέγχεις (ℵᶜ·ᵃ and ℵᶜ·ᵇ agree); the rows take the group as a mark on ℵ* and give the correctors no rows
+jonah	oldtestgreek00unknuoft	72	7	{διασώσῃ}	supplied: printed without ], διασωσει Q* ᵛⁱᵈ
+jonah	oldtestgreek00unknuoft	72	8	(-γνωμεν ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: part-reading: -γνωμεν restores our ἐπιγνῶμεν (ℵᶜ·ᵃ and ℵᶜ·ᵇ agree); the rows take the group as a mark on ℵ* and give the correctors no rows
+jonah	oldtestgreek00unknuoft	72	8	η ε rescr ℵ¹	ambiguous: format: letter correction: η of αυτη and ε of εστιν rewritten by ℵ¹ (rows: agrees)

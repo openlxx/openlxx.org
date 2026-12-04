@@ -1,0 +1,9 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	347	5	— Stich 27 BℵT 28 AR	ambiguous: format: the stichometry is printed after the psalm's last note with no stroke (as on every Psalms leaf); the parser attaches the counts to the note before as sigla, and the leaf fails the # collated check on them (known tooling bug)
+ps	oldtestamenting02swet	347	7	{φύλαξον τὴν ψυχήν μου, ὅτι ὅσιός}	supplied: printed with no ]; ℵ¹ wrote φυλαξον ... οτι ο(σιος) over an erasure; the span runs to the ο of ὅσιός
+ps	oldtestamenting02swet	347	7	ο rescr A¹	ambiguous: format: a letter correction (A¹ rewrote the ο of οσιος); the rows give A¹ agrees
+ps	oldtestamenting02swet	347	8	μ sup ras Aᵃ	ambiguous: format: a letter correction (Aᵃ wrote μ over an erasure in κεκραξομαι); the rows give Aᵃ agrees
+ps	oldtestamenting02swet	347	9	{ἦρα τὴν ψυχήν μου}	supplied: printed with no ]; the words Aᵃ wrote over an erasure
+ps	oldtestamenting02swet	347	1	{πρὸς αὐτὸν καρδίαν}	supplied: printed with no ]; ℵᶜ·ᵃT read καρδιαν επ αυτον for πρὸς αὐτὸν καρδίαν
+ps	oldtestamenting02swet	347	1	{λαλήσει} λαληση T (bis)	image (4x): λαληση, no iota subscript; (bis) the two λαλήσει of 84:9
+ps	oldtestamenting02swet	347	0	ℵART	image: margin siglum ℵART (the OCR read none)

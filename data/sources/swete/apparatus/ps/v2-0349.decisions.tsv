@@ -1,0 +1,7 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	349	4	— Stich 10 Bℵ 11 AR 13 T	ambiguous: format: the stichometry is printed after the psalm's last note with no stroke (as on every Psalms leaf); the parser attaches the counts to the note before as sigla, and the leaf fails the # collated check on them (known tooling bug)
+ps	oldtestamenting02swet	349	11	{ὁ θυμός} ο θυμους Bᵉᵈⁱᵗ	ambiguous: format: Bᵉᵈⁱᵗ is the printed (Roman) edition of B, not a hand of the manuscript; the rows give it as a witness; supplied: printed with no ], the one ὁ θυμός of 87:8
+ps	oldtestamenting02swet	349	7	προσ|ευχη B* προσευ|χη Bᵇ	image: (strip, 2x) strokes inside the words, B's line division as printed; the rows give both agrees
+ps	oldtestamenting02swet	349	7	Bᶜ ⁽ᵛⁱᵈ⁾ℵT	image: (strip, 2x) c raised, a space, (vid) raised, ℵ close after
+ps	oldtestamenting02swet	349	11	{ἐπ᾽ ἐμὲ ἐπήγαγες}	supplied: printed with no ]; the ἐπ᾽ ἐμὲ before ἐπήγαγες (ἐπ᾽ ἐμὲ stands twice in 87:8)
+ps	oldtestamenting02swet	349	0	ℵART	image: margin siglum ℵART (the OCR read none)

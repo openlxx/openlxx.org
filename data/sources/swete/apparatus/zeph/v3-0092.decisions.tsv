@@ -1,0 +1,9 @@
+book	scan	leaf	line	text	basis
+zeph	oldtestgreek00unknuoft	92	7	θυγατερ] θυγατηρ ℵ* (-τερ ℵᶜ·ᵇ) ter: item Q (1° et 2°)	ambiguous: format: θυγατερ stands three times in 3:14 and the lemma has no place: ℵ* reads θυγατηρ at all three (ter), Q at the first and second; the parser does not read ter: item ... (1° et 2°), so the rows are ambiguous (left reported)
+zeph	oldtestgreek00unknuoft	92	8	βασιλευσει ℵᶜ·ᵃ ⁽ᵛⁱᵈ⁾,ᶜ·ᵇA	ambiguous: format: image (4x): superscript c.a (vid), c.b set close to A, as printed: three witnesses ℵᶜ·ᵃ⁽ᵛⁱᵈ⁾, ℵᶜ·ᵇ and A; the rows give ℵᶜ·ᵃ only, swallowing ᶜ·ᵇ and A into a mark (A loses its row)
+zeph	oldtestgreek00unknuoft	92	8	(-ται σε ℵᶜ·ᵃ)	ambiguous: format: ℵᶜ·ᵃ restores λελυτρωται σε (our text); the rows give a substitution instead of agrees
+zeph	oldtestgreek00unknuoft	92	2	(-σσαν ℵᶜ·ᵃ)	ambiguous: format: ℵᶜ·ᵃ restores γλωσσαν (our text); the rows give a substitution -σσαν instead of agrees
+zeph	oldtestgreek00unknuoft	92	2	(ω rescr ℵ¹)	ambiguous: format: letter correction: ℵ¹ rewrote the ω of μεταστρψω; the rows agree
+zeph	oldtestgreek00unknuoft	92	3	ℵ¹ ᵉᵗ ᵖᵒˢᵗᵉᵃ	ambiguous: format: image (4x): superscript "1 et postea" (ℵ¹ and a later hand): two hands in one superscript; the rows give one witness
+zeph	oldtestgreek00unknuoft	92	11	ον. επ αυτην ℵᶜ (postea επ αυτ. ον.) AQ	ambiguous: format: ℵᶜ (and AQ) read ον. επ αυτην, the ℵ corrector afterwards restoring our order επ αυτ. ον.; printed with no lemma, the span ἐπ᾽ αὐτὴν ὀνειδισμόν supplied (ὀνειδισμόν runs over to leaf 93)
+zeph	oldtestgreek00unknuoft	92	2	{πάντας} παν|... Γ	supplied: Γ breaks off at παν| (the ¶ in our text at πάντας); kind remark

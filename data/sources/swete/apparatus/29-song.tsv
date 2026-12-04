@@ -28,7 +28,7 @@ song	1:5	526	6	3	{δέρρις}	1:5	11	δέρρις	ℵ	substitution		δερρε
 song	1:5	526	6	4	{Σαλωμών}	1:5	12	Σαλωμών.	ℵ	substitution		Σολομων		ok
 song	1:6	526	7	1	{παρέβλεψέν}	1:6	9	παρέβλεψέν	C	substitution		παρεβλεψε		ok
 song	1:6	526	7	2	με 2°	1:6	10	με	ℵ	substitution		μοι		ok
-song	1:6	526	7	3	{ἐφύλαξα}	1:6	27	ἐφύλαξα.	A	agrees		εφυλαξᾱ|		ok
+song	1:6	526	7	3	{ἐφύλαξα}	1:6	27	ἐφύλαξα.	A	substitution		εφυλαξᾱ|		ok
 song	1:7	527	1	1	απαγγειλον	1:7	1	ἂπάγγειλόν	ℵ	addition	pr	προς τον νυμφιον χ̅ν̅		ok
 song	1:7	527	1	2	{ποιμαίνεις}	1:7	9	ποιμαίνεις,	A	substitution		ποιμανεις		ok
 song	1:7	527	1	3	{ἀγέλας}	1:7	20	ἀγέλας	ℵ	substitution		αγελαις		ok
@@ -61,7 +61,7 @@ song	1:14	527	8	1	{Ἐνγαδδεί}	1:14	3	Ἐνγαδδεί.	C	substitution		
 song	1:15	527	9	1	ιδου 1°	1:15	1	Ἰδοὺ	ℵ	addition	pr	ο νυμφιος προς την νυμφην		ok
 song	1:15	527	9	2	ει bis	1:15	2	εἶ	C	substitution		η		ok
 song	1:15	527	9	2	ει bis	1:15	8	εἶ	C	substitution		η		ok
-song	1:15	527	9	3	{ὀφθαλμοί σου περιστεραί}	1:15	10-12	ὀφθαλμοί σου περιστεραί.	Bᵃ	agrees		οφθαλμοι σου πε|ριστεραι	sup ras	ok
+song	1:15	527	9	3	{ὀφθαλμοί σου περιστεραί}	1:15	10-12	ὀφθαλμοί σου περιστεραί.	Bᵃ	agrees		οφθαλμοι σου πε|ριστεραι	sup ras division	ok
 song	1:15	527	9	3	{ὀφθαλμοί σου περιστεραί}	1:15	10-12	ὀφθαλμοί σου περιστεραί.	A	substitution		οφθαλμος σου π.		ok
 song	1:16	527	10	1	ιδου	1:16	1	Ἰδοὺ	ℵ	addition	pr	η νυμφη· προς τον νυμφιο̄|		ok
 song	1:16	527	10	1	ιδου	1:16	1	Ἰδοὺ	A	addition	pr	η νυμφη		ok
@@ -123,7 +123,7 @@ song	2:17	529	7	3	αδελφιδε	2:17	13	ἀδελφιδέ,	C	addition	+	μο�
 song	2:17	529	7	4	{ἐλάφων}	2:17	18	ἐλάφων	ℵ*	substitution		ολαφων		ok
 song	2:17	529	7	4	{ἐλάφων}	2:17	18	ἐλάφων	ℵ¹	agrees		ελ.		ok
 song	2:17	529	7	5	ορη	2:17	20	ὄρη	C	addition	pr	τα		ok
-song	3:1-9	529	8	1					C	remark			plurima evan in	no-lemma
+song	3:1-9	529	8	1					C	remark			plurima evan in	verse
 song	3:2	529	9	1	δη	3:2	2	δὴ	Cᵛⁱᵈ	omission	om	δη	(nisi potius και)	ok
 song	3:2	529	9	1	δη	3:2	2	δὴ	A	omission	om	και	1°	ok
 song	3:2	529	9	2	{πλατείαις}	3:2	14	πλατείαις,	B*ᵛⁱᵈ	substitution		πλατιαις		ok
@@ -133,6 +133,42 @@ song	3:2	529	9	2	{πλατείαις}	3:2	14	πλατείαις,	B?	agrees		-τ�
 song	3:2	529	9	2	{πλατείαις}	3:2	14	πλατείαις,	C	agrees		-τειαις		ok
 song	3:3	529	10	1	ευροσαν	3:3	1	εὕροσάν	A	addition	pr	εκαλεσα αυτον και ουχ υπηκουσεν μου		ok
 song	3:3	529	10	1	ευροσαν	3:3	1	εὕροσάν	C	addition	pr	εκαλεσα αυτον και ουχ υπηκουσεν μου		ok
+song	3:3	530	1	1	μη ον ηγαπ.	3:3	10-12	Μὴ ὃν ἠγάπησεν	ℵ	addition	pr	η νυμφη τοις φυλαξιν ειπεν		ok
+song	3:3	530	1	2	{εἴδετε}	3:3	16	εἴδετε;	Bᵇ	substitution		ιδετε		ok
+song	3:3	530	1	2	{εἴδετε}	3:3	16	εἴδετε;	A	substitution		ιδετε		ok
+song	3:3	530	1	2	{εἴδετε}	3:3	16	εἴδετε;	C	substitution		ιδετε		ok
+song	3:4	530	2	1	εκρατησα	3:4	15	ἐκράτησα	ℵ	addition	pr	ευρουσα τον νυμφιον ειπεν:	mox in txt	ok
+song	3:4	530	2	1	εκρατησα	3:4	15	ἐκράτησα	ℵ	addition	pr	ευρουσα αυτον		ok
+song	3:4	530	2	2	αφηκα	3:4	19	ἀφῆκα	A	substitution		αφησω		ok
+song	3:4	530	2	3	μητρος	3:4	27	μητρός	C	addition	pr	της		ok
+song	3:4	530	2	4	ταμειον (-μιον B*ᵇℵ)	3:4	31	ταμεῖον	Bᵃ	agrees				ok
+song	3:4	530	2	4	ταμειον (-μιον B*ᵇℵ)	3:4	31	ταμεῖον	C	agrees				ok
+song	3:4	530	2	4	ταμειον (-μιον B*ᵇℵ)	3:4	31	ταμεῖον	A	substitution		ταμιειον		ok
+song	3:4	530	2	4	ταμειον (-μιον B*ᵇℵ)	3:4	31	ταμεῖον	B*	substitution		-μιον		ok
+song	3:4	530	2	4	ταμειον (-μιον B*ᵇℵ)	3:4	31	ταμεῖον	Bᵇ	substitution		-μιον		ok
+song	3:4	530	2	4	ταμειον (-μιον B*ᵇℵ)	3:4	31	ταμεῖον	ℵ	substitution		-μιον		ok
+song	3:5	530	3	1	ωρκισα	3:5	1	Ὥρκισα	ℵ	addition	pr	τας νεανιδας ορκιζει η νυμφη| τουτο δευτερον		ok
+song	3:6	530	4	1	τις αυτη	3:6	1-2	Τίς αὕτη	ℵ	addition	pr	ο νυμφιος προς την νυμφην		ok
+song	3:6	530	4	1	τις αυτη	3:6	1-2	Τίς αὕτη	A	addition	pr	ο νυμφιος		ok
+song	3:6	530	4	2	{ὡς στελέχη}	3:6	8-9	ὡς στελέχη	A	substitution		ωστελεχη		ok
+song	3:6	530	4	3	{σμύρναν}	3:6	12	σμύρναν	ℵ	substitution		ζμυρναν		ok
+song	3:6	530	4	4	{μυρεψοῦ}	3:6	18	μυρεψοῦ;	ℵ*	substitution		μυρεψικου		ok
+song	3:6	530	4	4	{μυρεψοῦ}	3:6	18	μυρεψοῦ;	ℵᶜ·ᵃ	agrees		-ψου		ok
+song	3:7	530	5	1	{Σαλωμών}	3:7	5	Σαλωμών,	ℵ	substitution		Σολομων		ok
+song	3:8	530	6	1	ρομφαια	3:8	7	ῥομφαία	ℵ	substitution		ρομφαιαν		ok
+song	3:8	530	6	1	ρομφαια	3:8	7	ῥομφαία	Cᵛⁱᵈ	substitution		ρομφαιαν		ok
+song	3:8	530	6	2	μηρον	3:8	10	μηρὸν	C	addition	pr	τον		ok
+song	3:9	530	7	1	{φορεῖον}	3:9	1	φορεῖον	ℵ	substitution		φοριον		ok
+song	3:9	530	7	1	{φορεῖον}	3:9	1	φορεῖον	A	substitution		φοριον		ok
+song	3:9	530	7	1	{φορεῖον}	3:9	1	φορεῖον	C	remark			hiat	ok
+song	3:9	530	7	2	Σαλωμων	3:9	6	Σαλωμὼν	ℵ	substitution		Σολομων	:	ok
+song	3:9	530	7	2	Σαλωμων	3:9	6	Σαλωμὼν	C	remark			cett perier in	ok
+song	3:9	530	7	3	{ξύλων}	3:9	8	ξύλων	ℵ	substitution		ξυλου		ok
+song	3:10	530	8	1	{χρύσεον}	3:10	8	χρύσεον·	ℵ	substitution		χρυσιον		ok
+song	3:10	530	8	2	{ἐπίβασις}	3:10	9	ἐπίβασις	A	substitution		επιβασεις		ok
+song	3:11	530	9	1	ιδετε	3:11	3	ἴδετε	A	addition	+	θυγατερες Σιω̄|		ok
+song	3:11	530	9	2	Σαλωμων	3:11	7	Σαλωμών,	ℵ	substitution		Σολομων		ok
+song	3:11	530	9	2	Σαλωμων	3:11	7	Σαλωμών,	ℵᶜ·ᵃ	addition	+	θυγατερες Σιων		ok
 song	4:1	531	1	1	πλησιον	4:1	4	πλησίον	ℵ	addition	pr	η		ok
 song	4:1	531	1	1	πλησιον	4:1	4	πλησίον	A	addition	pr	η		ok
 song	4:1	531	1	2	αι	4:1	22	αἳ	ℵ*	substitution		οι		ok
@@ -204,6 +240,41 @@ song	5:1	532	7	5	σμυρναν	5:1	8	σμύρναν	ℵ	substitution		σταφ�
 song	5:1	532	7	6	φαγετε	5:1	25	φάγετε,	ℵ	addition	pr	τοις πλησιον ο νυμφιος		ok
 song	5:1	532	7	7	πλησιοι	5:1	26	πλησίοι,	ℵᶜ·ᵃ	substitution		οι πλησιον μου		ok
 song	5:1	532	7	7	πλησιοι	5:1	26	πλησίοι,	A	substitution		οι πλησιον		ok
+song	5:2	533	1	1	φωνη	5:2	8	φωνὴ	ℵ	addition	pr	η νυμφη εσθετε τον νυμφιον| κρουοντα επι την θυραν		ok
+song	5:2	533	1	2	ανοιξον	5:2	15	Ἄνοιξόν	ℵ*	addition	pr	η νυμφη ταδε		ok
+song	5:2	533	1	2	ανοιξον	5:2	15	Ἄνοιξόν	ℵ¹	remark			unc incl et	ok
+song	5:2	533	1	2	ανοιξον	5:2	15	Ἄνοιξόν	ℵ¹	addition	pr	ο νυμφιος		ok
+song	5:2	533	1	3	οι βοστρυχοι (βοστριχοι ℵ)	5:2	33-34	οἱ βόστρυχοί	ℵ*	omission	om	οι		ok
+song	5:2	533	1	3	οι βοστρυχοι (βοστριχοι ℵ)	5:2	33-34	οἱ βόστρυχοί	ℵᶜ·ᵃ	agrees		οι	hab	ok
+song	5:2	533	1	3	οι βοστρυχοι (βοστριχοι ℵ)	5:2	34	βόστρυχοί	ℵ	substitution		βοστριχοι		ok
+song	5:2	533	1	4	{ψεκάδων}	5:2	36	ψεκάδων	ℵ	substitution		ψεχαδων		ok
+song	5:3	533	2	1	εξεδυσαμην	5:3	1	ἐξεδυσάμην	ℵ	addition	pr	η νυμφη ταδε		ok
+song	5:3	533	2	1	εξεδυσαμην	5:3	1	ἐξεδυσάμην	A	addition	pr	η νυμφη		ok
+song	5:5	533	3	1	{ἐγὼ ἀνοῖξαι}	5:5	2-3	ἐγὼ ἀνοῖξαι	ℵ	transposition		ανοιξαι εγω		ok
+song	5:5	533	3	2	χειρες	5:5	7	χεῖρές	A?ᵐᵍ	addition	pr	αι		ok
+song	5:5	533	3	3	{ἐπὶ χεῖρας τοῦ κλείθρου}	5:5	15-18	ἐπὶ χεῖρας τοῦ κλείθρου.	B	agrees		επι χ. τ. κλ.	c seqq coniung	ok
+song	5:5	533	3	3	{ἐπὶ χεῖρας τοῦ κλείθρου}	5:5	15-18	ἐπὶ χεῖρας τοῦ κλείθρου.	ℵ	agrees		επι χ. τ. κλ.	c seqq coniung	ok
+song	5:6	533	4	1	παρηλθεν	5:6	8	παρῆλθεν·	ℵ?	substitution		ε θ	ex corr	ok
+song	5:6	533	4	2	ψυχη	5:6	9	ψυχή	A	addition	pr	η		ok
+song	5:6	533	4	3	εξηλθεν	5:6	11	ἐξῆλθεν	ℵ	substitution		απηλθεν		ok
+song	5:6	533	4	4	ουχ υπηκουσεν	5:6	24-25	οὐχ ὑπήκουσέν	A	substitution		ουκ επηκουσεν		ok
+song	5:7	533	5	1	{ἐτραυμάτισάν}	5:7	12	ἐτραυμάτισάν	A	substitution		ετραυματιασαν		ok
+song	5:7	533	5	2	μου	5:7	17	μου	ℵ	omission	om	μου		ok
+song	5:8	533	6	1	αδελφιδον	5:8	17	ἀδελφιδόν	ℵ*	substitution		αδελφον		ok
+song	5:8	533	6	1	αδελφιδον	5:8	17	ἀδελφιδόν	ℵᶜ·ᵃ	agrees		-φιδον		ok
+song	5:8	533	6	2	τι απαγγειλητε	5:8	19-20	τί ἀπαγγείλητε	ℵ	substitution		απαγγειλατε		ok
+song	5:8	533	6	3	τετρωμενη αγαπης	5:8	23-24	τετρωμένη ἀγάπης	ℵ*	substitution		αγαπης τετρωμενης		ok
+song	5:8	533	6	3	τετρωμενη αγαπης	5:8	23-24	τετρωμένη ἀγάπης	ℵᶜ·ᵃ	substitution		-νη		ok
+song	5:8	533	6	4	εγω	5:8	25	ἐγώ.	Bᵃ ᵉᵗ ⁽ˢᵘᵖ ʳᵃˢ⁾	substitution		ειμι		ok
+song	5:8	533	6	4	εγω	5:8	25	ἐγώ.	Bᵇ	substitution		ειμι		ok
+song	5:8	533	6	4	εγω	5:8	25	ἐγώ.	ℵ	addition	pr	ειμι		ok
+song	5:8	533	6	4	εγω	5:8	25	ἐγώ.	A	addition	pr	ειμι		ok
+song	5:9	533	7	1	τι 1°	5:9	1	Τί	ℵ	addition	pr	αι θυγατερες Ιη̅λ̅μ̅’ και οι φυ|λακες π̇υ̇ν̇ των τιχεων| πυνθανονται της νυμφης		ok
+song	5:9	533	7	2	σου 1°	5:9	3	σου	ℵ*	substitution		μου		ok
+song	5:9	533	7	2	σου 1°	5:9	3	σου	ℵᶜ·ᵃ	agrees		σου		ok
+song	5:9	533	7	3	αδελφιδου 1°	5:9	5	ἀδελφιδοῦ,	ℵ*	addition	+	μου		ok
+song	5:9	533	7	3	αδελφιδου 1°	5:9	5	ἀδελφιδοῦ,	ℵᶜ·ᵃ	omission	om	μου		ok
+song	5:10	533	8	1	αδελφιδος	5:10	1	Ἀδελφιδός	ℵ	addition	pr	η νυμφη σημαινι τον α|δελφιδον οποιος εστιν		ok
 song	5:10	534	1	1	απο	5:10	7	ἀπὸ	ℵ*	substitution		εκ		ok
 song	5:10	534	1	1	απο	5:10	7	ἀπὸ	ℵᶜ·ᵃ	agrees		απο		ok
 song	5:11	534	2	1	και φαζ	5:11	4-5	καὶ φάζ,	Bᵇ	substitution		καιφὰζ		ok
@@ -302,7 +373,8 @@ song	7:13	537	3	2	οσμην	7:13	4	ὀσμήν,	ℵ	addition	+	αυτων		ok
 song	7:13	537	3	3	ημων	7:13	8	ἡμῶν	A	substitution		υμων		ok
 song	8:1	537	4	1	{ἀδελφιδόν}	8:1	4	ἀδελφιδόν	A	substitution		αδελφιδε		ok
 song	8:1	537	4	2	{ἐξουδενώσουσίν}	8:1	18	ἐξουδενώσουσίν	A	substitution		εξουδενησουσιν		ok
-song	8:1	537	4	3	μοι	8:1	19	μοι.	ℵᵃ ⁽ᵛⁱᵈ⁾ ᶜ·ᵃ	substitution		με		ok
+song	8:1	537	4	3	μοι	8:1	19	μοι.	ℵᵃ ⁽ᵛⁱᵈ⁾	substitution		με		ok
+song	8:1	537	4	3	μοι	8:1	19	μοι.	ℵᶜ·ᵃ	substitution		με		ok
 song	8:1	537	4	3	μοι	8:1	19	μοι.	A	substitution		με		ok
 song	8:2	537	5	1	εις 2°	8:2	10	εἰς	ℵᵃ ᵐᵍ	addition	pr	εισαξω σε		ok
 song	8:2	537	5	2	ταμειον (-μιον ℵ)	8:2	11	ταμεῖον	A	substitution		ταμιειον		ok
