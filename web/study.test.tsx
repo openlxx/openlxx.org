@@ -5,7 +5,7 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { readReading } from "./reading.js";
 import { App } from "./src/App.js";
 import type { StudyChapter, StudyVerse } from "./src/page.js";
-import { typeset } from "./src/Study.js";
+import { typeset, WordDetails } from "./src/Study.js";
 import { describeTag, readStudy } from "./study.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
@@ -103,6 +103,53 @@ describe("the study edition from the database", () => {
     expect(html).toContain('<span class="seg">the earth.</span> <!-- -->Amen.</p>');
     // A plain-string readable verse prints as before.
     expect(html).toContain(`<p class="en rd">${v2.readable}</p>`);
+  });
+
+  it("marks the words other manuscripts read otherwise, from Swete's apparatus (#217)", async () => {
+    const { chapters } = await readReading(DB);
+    const [ruth1] = await readStudy(
+      DB,
+      chapters.filter((c) => c.title === "Ruth 1")
+    );
+    const v1 = ruth1.items[0] as StudyVerse;
+    // Ruth 1:1 Βαιθλέεμ (word 18): A reads Βηθλεεμ
+    expect(v1.variants).toContainEqual({ from: 18, to: 18, readings: [["Βηθλεεμ", "A"]] });
+    // εν τω κρινειν (words 3-5): A adds εν ταις ημεραις before it
+    expect(v1.variants).toContainEqual({
+      from: 3,
+      to: 5,
+      readings: [["pr εν ταις ημεραις", "A"]],
+    });
+    const html = renderToString(<App page={{ kind: "study", chapter: ruth1 }} />);
+    expect(html).toContain('<span class="w v"><span class="g">Βαιθλέεμ</span>');
+    expect(html).toContain("A dotted underline marks a word where other manuscripts read");
+    // The details list the readings in words.
+    const details = renderToString(
+      <WordDetails
+        id="d"
+        word={v1.words[17]}
+        lemma={undefined}
+        parse={undefined}
+        variants={[
+          {
+            from: 3,
+            to: 5,
+            readings: [
+              ["pr εν ταις ημεραις", "A"],
+              ["=", "B"],
+            ],
+            words: ["ἐν", "τῷ", "κρίνειν"],
+          },
+        ]}
+        onClose={() => {}}
+      />
+    );
+    expect(details).toContain("Other manuscripts (Swete&#x27;s notes)");
+    expect(details).toContain('On <span lang="grc">ἐν τῷ κρίνειν</span>:');
+    expect(details).toContain(
+      '<b>A</b>: <span lang="grc">εν ταις ημεραις</span> <!-- -->added before'
+    );
+    expect(details).toContain("<b>B</b>: <!-- -->as printed");
   });
 
   it("typesets the concordance's reasoning", () => {
