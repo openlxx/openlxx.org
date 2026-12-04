@@ -10,7 +10,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { Ajv2020 } from "ajv/dist/2020.js";
 import { dataFiles, kindOf, yamlProblems } from "./data-yaml.js";
-import { parseApparatus } from "./swete-apparatus.js";
+import { lowerSigla, parseApparatus } from "./swete-apparatus.js";
 
 const USAGE = `Usage: npm run gsb:validate [-- -h|--help]
 
@@ -43,7 +43,8 @@ function apparatusProblems(paths: readonly string[]): string[] {
     JSON.parse(readFileSync("data/schema/swete-apparatus.schema.json", "utf8")) as object
   );
   return paths.flatMap((p) => {
-    const file = parseApparatus(readFileSync(p, "utf8"));
+    const book = /apparatus\/([^/]+)\//.exec(p)?.[1] ?? "";
+    const file = parseApparatus(readFileSync(p, "utf8"), { lowerSigla: lowerSigla(book) });
     if (file.problems.length) return file.problems.map((m) => `${p}: ${m}`);
     return check(file)
       ? []

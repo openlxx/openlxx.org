@@ -1,0 +1,58 @@
+book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks	status
+isa	14:9	150	1	1	{πάντας}	14:9	22	πάντας	ℵ	substitution		παντες		ok
+isa	14:9	150	1	1	{πάντας}	14:9	22	πάντας	Q	substitution		παντες		ok
+isa	14:9	150	1	2	{βασιλεῖς}	14:9	23	βασιλεῖς	ℵ*	substitution		βασιλις		ok
+isa	14:9	150	1	2	{βασιλεῖς}	14:9	23	βασιλεῖς	ℵᶜ·ᵇ	substitution		-λεις		ok
+isa	14:11	150	2	1	κατεβη	14:11	1	κατέβη	ℵ	addition	+	δε		ok
+isa	14:11	150	2	1	κατεβη	14:11	1	κατέβη	A	addition	+	δε		ok
+isa	14:11	150	2	2					Q	substitution		σου ευφροσυνη		no-lemma
+isa	14:12	150	3	1	εις	14:12	12	εἰς	Γ	substitution		επι		ok
+isa	14:12	150	3	2	ο αποστελλων	14:12	15-16	ὁ ἀποστέλλων	ℵ	omission	om	ο		ok
+isa	14:12	150	3	3	προς	14:12	17	πρὸς	ℵ*	substitution		εις		ok
+isa	14:12	150	3	3	προς	14:12	17	πρὸς	ℵᶜ·ᵃ,ᶜ·ᵇ	agrees		προς		ok
+isa	14:12	150	3	4	{ἔθνη}	14:12	20	ἔθνη.	ℵ*	substitution		εθη		ok
+isa	14:12	150	3	4	{ἔθνη}	14:12	20	ἔθνη.	ℵᵛⁱˣ¹	agrees		εθν.		ok
+isa	14:13	150	4	1	τη διανοια	14:13	4-5	τῇ διανοίᾳ	ℵ	substitution		τη καρδια		ok
+isa	14:13	150	4	1	τη διανοια	14:13	4-5	τῇ διανοίᾳ	ℵ	addition	pr	εν		ok
+isa	14:13	150	4	1	τη διανοια	14:13	4-5	τῇ διανοίᾳ	A	addition	pr	εν		ok
+isa	14:13	150	4	1	τη διανοια	14:13	4-5	τῇ διανοίᾳ	Q	addition	pr	εν		ok
+isa	14:13	150	4	2	{ἀστέρων}	14:13	13	ἀστέρων	ℵ	substitution		αστρων		ok
+isa	14:13	150	4	2	{ἀστέρων}	14:13	13	ἀστέρων	A	substitution		αστρων		ok
+isa	14:13	150	4	2	{ἀστέρων}	14:13	13	ἀστέρων	Q	substitution		αστρων		ok
+isa	14:13	150	4	2	{ἀστέρων}	14:13	13	ἀστέρων	Γ	substitution		αστρων		ok
+isa	14:13	150	4	3	μου	14:13	19	μου,	Aᵃ	substitution		μ	rescr	ok
+isa	14:13	150	4	4	τα προς βορραν	14:13	29-31	τὰ πρὸς βορρᾶν,	ℵ*	omission	om	τα	(hab ℵᶜ)	ok
+isa	14:14	150	5	1	νεφων	14:14	4	νεφῶν,	ℵ	substitution		νεφελων		ok
+isa	14:14	150	5	1	νεφων	14:14	4	νεφῶν,	A	substitution		νεφελων		ok
+isa	14:14	150	5	1	νεφων	14:14	4	νεφῶν,	Q	substitution		νεφελων		ok
+isa	14:14	150	5	1	νεφων	14:14	4	νεφῶν,	Γ	substitution		νεφελων		ok
+isa	14:15	150	6	1	αδην	14:15	4	ᾅδην	ℵ	substitution		αδου		ok
+isa	14:15	150	6	1	αδην	14:15	4	ᾅδην	A	substitution		αδου		ok
+isa	14:16	150	7	1	θαυμασονται	14:16	4	θαυμάσονται	ℵ	substitution		θαυμασουσιν		ok
+isa	14:16	150	7	1	θαυμασονται	14:16	4	θαυμάσονται	A	substitution		θαυμασουσιν		ok
+isa	14:16	150	7	1	θαυμασονται	14:16	4	θαυμάσονται	Q	substitution		θαυμασουσιν		ok
+isa	14:16	150	7	1	θαυμασονται	14:16	4	θαυμάσονται	Γ	substitution		θαυμασουσιν		ok
+isa	14:17	150	8	1	και τας π. αυτ. καθειλεν	14:17	7-11	καὶ τὰς πόλεις αὐτοῦ καθεῖλεν,	A	omission	om	και τας π. αυτ. καθειλεν		ok
+isa	14:17	150	8	2	{πόλεις}	14:17	9	πόλεις	ℵ*	substitution		πολις		ok
+isa	14:17	150	8	2	{πόλεις}	14:17	9	πόλεις	Q*	substitution		πολις		ok
+isa	14:17	150	8	2	{πόλεις}	14:17	9	πόλεις	ℵᶜ·ᵇ	substitution		-λεις		ok
+isa	14:17	150	8	3	αυτου	14:17	10	αὐτοῦ	ℵ	omission	om	αυτου		ok
+isa	14:17	150	8	3	αυτου	14:17	10	αὐτοῦ	Q	omission	om	αυτου		ok
+isa	14:17	150	8	4	εν επαγωγη	14:17	13-14	ἐν ἐπαγωγῇ	Qᵐᵍ	substitution		εν απ.		ok
+isa	14:18	150	9	1	ανθρωπος	14:18	9	ἄνθρωπος	A	substitution		εκαστος		ok
+isa	14:19	150	10	1	ορεσιν	14:19	6	ὄρεσιν,	Γ	substitution		εθνεσιν		ok
+isa	14:19	150	10	2	αδου	14:19	17	ᾅδου.	Γ	substitution		αδην		ok
+isa	14:19	150	10	3	τροπον	14:19	19	τρόπον	ℵᶜ·ᵃ	addition	+	γαρ	(postea ras)	ok
+isa	14:19	150	10	4	{ἱμάτιον ἐν αἵματι}	14:19	20-22	ἱμάτιον ἐν αἵματι	A	transposition		εν αιματι ιματιον		ok
+isa	14:20	150	11	1	ου μη μεινης εις τ. αιωνα χρ.	14:20	16-22	οὐ μὴ μείνῃς εἰς τὸν αἰῶνα χρόνον,	Q*	omission	om	ου μη μεινης εις τ. αιωνα χρ.	(hab Qᵐᵍ)	ok
+isa	14:20	150	11	2	{αἰῶνα}	14:20	21	αἰῶνα	ℵ*	substitution		αιωναν		ok
+isa	14:20	150	11	3					A	substitution		σπ. πον.	c seqq coniung	no-lemma
+isa	14:21	150	12	1	{τὰ τέκνα σου σφαγῆναι}	14:21	2-5	τὰ τέκνα σου σφαγῆναι	A	transposition		σφαγηναι τα τεκνα σου		ok
+isa	14:21	150	12	2	αυτων	14:21	10	αὐτῶν,	ℵ	substitution		σου		ok
+isa	14:21	150	12	2	αυτων	14:21	10	αὐτῶν,	A	substitution		σου		ok
+isa	14:21	150	12	2	αυτων	14:21	10	αὐτῶν,	Q*	substitution		σου		ok
+isa	14:21	150	12	2	αυτων	14:21	10	αὐτῶν,	Γ	substitution		σου		ok
+isa	14:21	150	12	2	αυτων	14:21	10	αὐτῶν,	Qᵐᵍ	agrees		αυτ.		ok
+isa	14:21	150	12	3	{κληρονομήσωσιν}	14:21	17	κληρονομήσωσιν	ℵ	substitution		κληρονομησουσιν		ok
+isa	14:21	150	12	3	{κληρονομήσωσιν}	14:21	17	κληρονομήσωσιν	Γ	substitution		κληρονομησουσιν		ok
+isa	14:22	150	13	1	επαναστησομαι	14:22	2	ἐπαναστήσομαι	ℵ¹	agrees		α	2° sup ras	ok
