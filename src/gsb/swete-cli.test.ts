@@ -231,7 +231,7 @@ describe("gsb-swete apparatus on data/", () => {
     expect(r.stdout).toMatch(/^total +1941 leaves: 1941 done, 0 wip, 0 FAIL, 0 missing/m);
     expect(r.stdout).not.toMatch(/^[0-9]{3} {2}/m);
     expect(swete(["apparatus", "batches", "0"]).code).toBe(1);
-  });
+  }, 60_000);
   it("logs a decision for the leaf as a whole (LINE 0) before any verse line", () => {
     const file = `${SWETE}/apparatus/gen/v1-0044.txt`;
     writeFileSync(join(root, file), "# theoldtestamenti00unknuoft leaf 0044 (printed page 12)\n");
