@@ -1,0 +1,18 @@
+book	scan	leaf	line	text	basis
+dan	oldtestgreek00unknuoft	532	0	2:35 ωσει λεπτοτερον αχυρου...ο ανεμος] α′ ως αχνη απο αλωνος θερινης και ηρεν αυτα το πνευμα Syrᵐᵍ	dropped: Aquila, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	532	0	2:35 και επαταξε] και επληρωσε Syrᵐᵍ	dropped: Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	532	1	2:38 Syr	dropped: Syro-Hexapla, witness beside 87; the leading ÷ before και is the sign as printed for the span (rule 21)
+dan	oldtestgreek00unknuoft	532	1	2:38 κυριευειν παντων] α′ και εκυριευσε παντων Syrᵐᵍ	dropped: Aquila, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	532	2	2:40 Syr	dropped: Syro-Hexapla, witness beside 87 at ※ ως ο σιδηρος (1°) (rule 21)
+dan	oldtestgreek00unknuoft	532	2	2:40 ※ και ο σιδηρος Syr	dropped: Syro-Hexapla, its own placing of ※ (rule 21)
+dan	oldtestgreek00unknuoft	532	3	2:41 Syr	dropped: Syro-Hexapla, witness after 87 (deest ↙) at ※ και τους δακτυλους (rule 21)
+dan	oldtestgreek00unknuoft	532	3	2:41 εν αυτη] pr απο της ριζης της σιδηρας εσται Syr α′ σ′ και εκ του φυτου του σιδηρου Syrᵐᵍ	dropped: Syro-Hexapla, and Aquila and Symmachus in its margin (rule 21)
+dan	oldtestgreek00unknuoft	532	0	2:42 om δε 2° Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	532	0	2:43 om και 2° Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	532	0	2:43 εις γενεσιν] εν σπερματι Syrᵐᵍ	dropped: Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	532	0	2:44 τους αιωνας] τον αιωνα Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	532	0	2:45 συνηλοησε] CΥΝΗΛΟΛΗCΕΝ (sic) + ωσει αλοησις η εν αλωνι Syrᵐᵍ	dropped: Syro-Hexapla margin, Greek words in its margin (rule 21)
+dan	oldtestgreek00unknuoft	532	1	(÷ 87)	ambiguous: format: Swete prints ÷ before και των and (÷ 87) after των, so 87 seems to place its obelus before ιχθυων; the parser gives 87 two agrees rows with ÷ over the whole span; the sign position is not expressed
+dan	oldtestgreek00unknuoft	532	2	{καὶ ὡς 2° ὁ σίδηρος}	supplied: Swete prints και ※ ως ο σιδηρος (2°): the second ὡς ὁ σίδηρος with the και before it; plain {καὶ ὡς ὁ σίδηρος} came out unmatched in check, so ὡς is marked 2° (the second ὡς of the verse)
+dan	oldtestgreek00unknuoft	532	2	(deest ↙)	image (2x): the metobelus (printed like ⋎ with a tick) written ↙; 87 lacks it, so the asterisk has no printed end; the row marks it (deest ↙)
+dan	oldtestgreek00unknuoft	532	3	{κεραμικοῦ}	supplied: Swete prints κεραμεικου 87 with no lemma; the one word κεραμικοῦ of 2:41 is plainly meant

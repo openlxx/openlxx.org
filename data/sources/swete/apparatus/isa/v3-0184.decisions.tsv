@@ -1,0 +1,23 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	184	6	33:15 λαλων] οι γ′ λαλει Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note
+isa	oldtestgreek00unknuoft	184	6	33:15 ομοιως οι γ′ : αιματων Qᵐᵍ	dropped: οἱ γ′ (rule 21), from the αιματος note; +αδικου Q¹ ᵐᵍ ᵈᵉˣᵗʳ kept
+isa	oldtestgreek00unknuoft	184	9	33:18 α′θ′ μεμεγαλυμμενους σ′ εκτεθραμμενους Qᵐᵍ	dropped: Aquila, Theodotion, Symmachus (rule 21), from the τρεφομενους note; συστρεφ. ℵAQΓ kept
+isa	oldtestgreek00unknuoft	184	10	33:19 ουδε ηδει βαθυφωνον] σ′ ουκ οψη λαον βαρυν ε̄| χειλεσιν Qᵐᵍ	dropped: Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	184	2	(-σθαι: revoc αισθ. ℵᶜ·ᵇ)	ambiguous: format: revoc: ℵᶜ·ᵇ wrote -σθαι, then recalled αισθ. (our text); the rows give ℵᶜ·ᵇ a substitution with the remark as marks
+isa	oldtestgreek00unknuoft	184	2	Q* ᶠᵒʳᵗ	image (3x): superscript fort spaced after Q*, as printed (also A* ᶠᵒʳᵗ at 33:20)
+isa	oldtestgreek00unknuoft	184	3	ℵᵃ·ᵇ, ᶜ·ᵃ	ambiguous: format: image (3x): superscript "a.b, c.a" as printed (perhaps a misprint for c.b, c.a); two hands in one superscript; the rows give ℵᵃ·ᵇ and ℵᶜ·ᵃ
+isa	oldtestgreek00unknuoft	184	3	ϗ κ| ℵ*	image: ℵ* breaks off at κ| (a stroke against it), as printed; kind remark
+isa	oldtestgreek00unknuoft	184	4	εποιησᾱ ℵ* ᶜ·ᵇ	ambiguous: format: two hands in one superscript (ℵ* and ℵᶜ·ᵇ, spaced); the rows give both
+isa	oldtestgreek00unknuoft	184	5	(-ψεται ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ written exactly as printed
+isa	oldtestgreek00unknuoft	184	6	(improb ℵᶜ·ᵇ)	ambiguous: format: improb: ℵᶜ·ᵇ disapproved the added και; the rows give a remark
+isa	oldtestgreek00unknuoft	184	6	Q¹ ᵐᵍ ᵈᵉˣᵗʳ	image: superscript "1 mg dextr" (the right margin), as printed
+isa	oldtestgreek00unknuoft	184	6	{ἴδῃ ἀδικίαν} ιδικιαν B* (ιδη αδικ. Bᵃᵇ)	supplied: B* writes ιδικιαν for both words (ιδη αδικ. restored by Bᵃᵇ)
+isa	oldtestgreek00unknuoft	184	10	λαος (λος ℵ* α superscr ℵ¹)	ambiguous: format: printed with no ]; ℵ* wrote λος and ℵ¹ added α above (letter correction); the rows are no-lemma
+isa	oldtestgreek00unknuoft	184	10	συνεβουλευσᾱ| A	image: a stroke against A's word, as printed
+isa	oldtestgreek00unknuoft	184	11	(improb Bᵃᵇ)	ambiguous: format: improb: Bᵃᵇ disapproved B*'s added πολις; the rows give a remark
+isa	oldtestgreek00unknuoft	184	11	Ιη̅λ̅ Γ* (Ιλ̅η̅μ̅ Γ¹)	image (3x): bar over ηλ and λημ, as printed
+isa	oldtestgreek00unknuoft	184	11	σεισ rescr A¹	ambiguous: format: letter correction: A¹ rewrote σεισ of σεισθωσιν; the rows agree
+isa	oldtestgreek00unknuoft	184	11	η rescr A¹	ambiguous: format: letter correction: A¹ rewrote the η of κινηθωσιν; the rows agree
+isa	oldtestgreek00unknuoft	184	12	διωρυγες ℵAQ* (-χες Qᵃ) Γ	ambiguous: format: Γ printed after the parenthesized Qᵃ reading reads διωρυγες with ℵAQ*; the rows give it so (check)
+isa	oldtestgreek00unknuoft	184	3	εριμμ. ℵᶜ·ᵃ, ᶜ·ᵇ	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ written exactly as printed (two hands; the rows give both)
+isa	oldtestgreek00unknuoft	184	10	{λαὸς} λαος (λος ℵ* α superscr ℵ¹)	ambiguous: format: λαος printed as a lemma with no ] and no witness of its own (a remark in parenthesis only); the parser fails 'a reading with no witness'; {λαὸς} supplied (the one λαός of 33:19); kept as printed, the leaf is left unstamped

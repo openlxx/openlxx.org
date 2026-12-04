@@ -1,0 +1,17 @@
+book	scan	leaf	line	text	basis
+dan	oldtestgreek00unknuoft	526	0	1:21 Κυρος (sic) Syrᵐᵍ	dropped: Syro-Hexapla margin, a Greek word in its margin (rule 21)
+dan	oldtestgreek00unknuoft	526	1	2:1 Syr	dropped: Syro-Hexapla, witness to the pr tit note beside 87 (rule 21)
+dan	oldtestgreek00unknuoft	526	1	2:1 (ΑΠΟΡΗCΑΝΤΑC Syrᵐᵍ)	dropped: Syro-Hexapla margin, a Greek word in its margin, printed in uncials inside the 87 note (rule 21)
+dan	oldtestgreek00unknuoft	526	1	2:1 και ταραχθηναι...απ αυτου] σ′ και διηπορει το πνευμα αυτου και υπνος απεστη απ αυτου α′...επ αυτον Syr	dropped: Symmachus and Aquila, Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	526	0	2:3 εκινηθη...ενυπνιον] σ′ διαπορω εν τη ψυχη μου του γνωναι το εν. Syrᵐᵍ	dropped: Symmachus, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	526	2	2:5 Syr	dropped: Syro-Hexapla, witness beside 87; the leading ※ before ο λογος is the sign as Syr places it (rule 21)
+dan	oldtestgreek00unknuoft	526	0	2:6 μοι 2°] + ουν Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	526	0	2:7 ΕΚ ΔΕΥΤΕΡΟΥ Syrᵐᵍ	dropped: Syro-Hexapla margin, a Greek word in its margin (rule 21)
+dan	oldtestgreek00unknuoft	526	3	2:8 Syr	dropped: Syro-Hexapla, witness beside 87; the leading ÷ before καθαπερ is the sign as Syr places it (rule 21)
+dan	oldtestgreek00unknuoft	526	4	2:9 Syr	dropped: Syro-Hexapla, witness beside 87 in both obelus notes (rule 21)
+dan	oldtestgreek00unknuoft	526	4	2:9 γνωσομαι] pr τοτε Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	526	1	tit	ambiguous: format: pr tit (87 prefixes these words as a title) has no op for a title; tit kept as a mark and the lemma {Καὶ 1°} supplied for the verse first word, as at leaf 522
+dan	oldtestgreek00unknuoft	526	2	(※ 87)	ambiguous: format: Swete prints the span with ※ at ο λογος (Syr, dropped) and (※ 87) after απ εμου, so 87 seems to place its asterisk before απεστη; the parser gives 87 two agrees rows with ※, one for the whole span; the sign position in 87 is not expressed
+dan	oldtestgreek00unknuoft	526	3	(÷ 87)	ambiguous: format: as at 2:5, Swete prints ÷ at καθαπερ (Syr, dropped) and (÷ 87) after ουν, so 87 seems to place its obelus before προστεταχα; the parser gives 87 two agrees rows with ÷ over the whole span
+dan	oldtestgreek00unknuoft	526	2	※	image (2x): asterisk ※ before the span (issue #222); lemma supplied as the asterisked words so the row is agrees with the mark
+dan	oldtestgreek00unknuoft	526	4	÷	image (2x): obelus ÷ before both spans in 87 (issue #222); lemmas supplied as the obelized words

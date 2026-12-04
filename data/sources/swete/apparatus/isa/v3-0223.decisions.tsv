@@ -1,0 +1,32 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	223	0	ℵAQΓ	image: the margin siglum ℵAQΓ printed at the right of the first line; collated set by hand, the OCR read none
+isa	oldtestgreek00unknuoft	223	4	52:6 pr οι γ′ ※ δια τουτο Qᵐᵍ	dropped: οἱ γ′ (rule 21), from the εν note; kept εν] om Γ
+isa	oldtestgreek00unknuoft	223	5	52:7 ως ωρα...σωτηριαν] α′ τι ωραιωθησᾱ| (σ′ τι ευτρεπιζεις θ′ ως ευτρεπεις) επι τα ορη ποδες ευαγγελιζομενου ακουτιζοντος ειρηνην ευαγγελιζομενου αγαθον ακουτιζοντος σωτηριᾱ| Qᵐᵍ	dropped: Aquila, Symmachus, Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	223	6	52:8 των φυλασσοντων] α′ σκοπευτων σου θ′σ′ των σκοπων σου Qᵐᵍ	dropped: Aquila, Theodotion, Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	223	8	52:10 θ′σ′ απεκαλυψε̄| Qᵐᵍ	dropped: Theodotion and Symmachus (rule 21), all the readings of the αποκαλυψει note; kept its lemma with Γ’s spelling
+isa	oldtestgreek00unknuoft	223	11	52:12 σ′ απελευσεσθαι α′θ′ ομοιως τοις ο′ Qᵐᵍ	dropped: Symmachus, Aquila, Theodotion (rule 21), from the πορευσεσθε note; kept πορευεσθε Qᵃ
+isa	oldtestgreek00unknuoft	223	0	52:13 σφοδρα] pr οι γ′ ※ ϗ μετεωρισθησεται Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note (52:13 keeps its other note, line 12)
+isa	oldtestgreek00unknuoft	223	1	{τί ὧδέ ἐστε}	supplied: printed without ], τι ωδε..εστε Γ
+isa	oldtestgreek00unknuoft	223	1	{ἐστε}	supplied: printed without ], εσται A
+isa	oldtestgreek00unknuoft	223	1	{ἐλήμφθη}	supplied: printed without ], ελημφη ℵ εληφθη Q
+isa	oldtestgreek00unknuoft	223	1	α̅ν̅ο̅υ̅ς̅	image (4x): a bar over ανους (ἀνθρώπους)
+isa	oldtestgreek00unknuoft	223	2	βλασφημειται...τουτο γνω[σεται]] pr obelos Bᵃ (non inst Bᵇ)	ambiguous: format: letters bracketed inside a lemma (γνω[σεται]), a Bᵃ obelus note on 5-6 (printed 5—6); the parser reads it here: Bᵃ an empty addition marked obelos
+isa	oldtestgreek00unknuoft	223	3	{ἐν τοῖς ἔθνεσιν} εν τοις εθν. sub ÷ Q	supplied: printed without ], εν τοις εθν. sub ÷ Q
+isa	oldtestgreek00unknuoft	223	4	{αὐτὸς ὁ λαλῶν}	supplied: printed without ], αυτος ο λαλων c seqq coniung ℵ
+isa	oldtestgreek00unknuoft	223	4	c seqq coniung	ambiguous: format: punctuation remark (ℵ joins αὐτὸς ὁ λαλῶν to what follows)
+isa	oldtestgreek00unknuoft	223	5	Qᵇ ᵐᵍ	image (4x): b and mg raised after Q, set apart
+isa	oldtestgreek00unknuoft	223	6	om οτι Γᵛⁱᵈ	ambiguous: οτι printed with no 1°/2° where 52:8 has ὅτι twice; the tools do not pick it
+isa	oldtestgreek00unknuoft	223	6	{πρὸς}	supplied: printed without ], προς bis scr ℵ* (the only πρὸς of 52:8)
+isa	oldtestgreek00unknuoft	223	6	{ἐλεήσῃ}	supplied: printed without ], ελεησει ℵ ... A
+isa	oldtestgreek00unknuoft	223	7	{εὐφροσύνην}	supplied: printed without ], ευφροσυνη ℵ
+isa	oldtestgreek00unknuoft	223	7	(nisi αυτην [κ̅ς̅])	ambiguous: format: Γ lacks Κύριος unless κ̅ς̅ stood (lost) after αὐτήν; the rows keep it as a mark on Γ’s omission
+isa	oldtestgreek00unknuoft	223	7	{ἐρύσατο}	supplied: printed without ], ερρυσατο BᵃᵇAQᵇ⁽ᵛⁱᵈ⁾Γ
+isa	oldtestgreek00unknuoft	223	8	αποκαλυψει (-λειψ. Γ)]	ambiguous: format: the lemma alone is left once rule 21 drops every reading after ]; Γ’s spelling gives its row
+isa	oldtestgreek00unknuoft	223	8	{τὸν ἅγιον αὐτοῦ}	supplied: printed without ], αυτου τον αγιον AQ, our τὸν ἅγιον αὐτοῦ in the other order
+isa	oldtestgreek00unknuoft	223	9	{ἐξέλθατε}	supplied: printed without ], εξελθετε bis Qᵃ ᵛⁱᵈ (both ἐξέλθατε of 52:11)
+isa	oldtestgreek00unknuoft	223	9	απτεσθε ℵ (-θαι) A (-θαι) Q	ambiguous: format: A and Q each spell -θαι; the rows give A one (-θαι) and Q both
+isa	oldtestgreek00unknuoft	223	9	[του οι]κου Γᵛⁱᵈ	image (4x): letters lost in Γ, bracketed by Swete
+isa	oldtestgreek00unknuoft	223	12	{συνήσει}	supplied: printed without ], B’s line divisions of συνήσει
+isa	oldtestgreek00unknuoft	223	13	{οὕτω}	supplied: printed without ], ουτως ℵAQ
+isa	oldtestgreek00unknuoft	223	13	{συνέξουσιν}	supplied: printed without ], συναξουσιν A
+isa	oldtestgreek00unknuoft	223	10	mutila in Γ	image: printed 12—LIII 4 mutila in Γ (52:12-53:4), a remark on the verses Γ lacks; the rows give no lemma

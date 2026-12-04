@@ -1,0 +1,30 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	195	0	band	image: band 1424 2543 153 1635: suggested band kept; the margin siglum ℵAQΓ at the right of the first line, outside it (OCR read AQF; set by hand)
+isa	oldtestgreek00unknuoft	195	2	38:9 οι γ′ Ιουδα Qᵐᵍ	dropped: οἱ γ′ (rule 21), from the Ιουδαιας note; Ιουδα ℵ* της Ιουδαιας ℵᶜ·ᵃ (postea rurs Ιουδα) AQΓ kept
+isa	oldtestgreek00unknuoft	195	4	38:11 (hab α′ ※ ζωντων Qᵐᵍ)	dropped: Aquila (rule 21), from the om ζωντων...επι γης (2°) note; ℵAQ* kept
+isa	oldtestgreek00unknuoft	195	4	38:11 ανθρωπον]+ θ′ ※ ετι μετα κατοικουντω̄ Qᵐᵍ	dropped: Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	195	6	38:12 εξελειπεν α′ κατεπαυσατο θ′ εξελειπεν Qᵐᵍ ˢⁱⁿⁱˢᵗʳ	dropped: Aquila and Theodotion (rule 21), from the (hab ...) group of the om εξελιπεν note: Swete prints (hab εξελειπον Qᵐᵍ ᵈᵉˣᵗʳ εξελειπεν α′ κατεπαυσατο θ′ εξελειπεν Qᵐᵍ ˢⁱⁿⁱˢᵗʳ); the first εξελειπεν, before α′, is kept as the left margin's own word
+isa	oldtestgreek00unknuoft	195	6	38:12 α′ γενεα μ. θ′ η γενεα μ. Qᵐᵍ	dropped: Aquila and Theodotion (rule 21), from the εκ της συγγενιας μου note; c antecedd coniung ℵAQ and om εκ Γ kept
+isa	oldtestgreek00unknuoft	195	0	38:16 Κυριε] pr θ′ ※ αυτω ϗ αυτος εποιησεν καθοδηγησιν παντας ενιαυτους μου επι πικρια̅ ψυχης μου Qᵐᵍ	dropped: Theodotion (rule 21); the whole note, the only note on 38:16
+isa	oldtestgreek00unknuoft	195	9	38:17 pr θ′ ※ ιδου εις ειρηνη̄ πικρια μοι Qᵐᵍ	dropped: Theodotion (rule 21), from the ειλου note; ℵᶜ·ᵃ's addition kept
+isa	oldtestgreek00unknuoft	195	0	38:18 ου γαρ...σε (2°)] των αλλων εκδοσεων· ουδε γαρ ο αδης αινεσει σε ουδε ο θανατος ευλογησει σε Qᵐᵍ	dropped: rule 21: Q's margin gives the reading of "the other editions" (των αλλων εκδοσεων, the versions beside the Seventy), the whole note, the only one on 38:18
+isa	oldtestgreek00unknuoft	195	1	ι (sic) ℵ*	image: ℵ* has ι (the numeral) for τους δεκα 1°, Swete's (sic)
+isa	oldtestgreek00unknuoft	195	1	{ἡ σκιά}	supplied: printed without ], Q obelizes ἡ σκιά; the sign written ÷ as at isa 126-130
+isa	oldtestgreek00unknuoft	195	2	(postea rurs Ιουδα)	image: ℵᶜ·ᵃ wrote της Ιουδαιας, later Ιουδα again; rides on ℵᶜ·ᵃ as a mark
+isa	oldtestgreek00unknuoft	195	3	Qᵐᵍ (sub ※) Γ	image: Q's margin adds πορευσομαι under ※
+isa	oldtestgreek00unknuoft	195	4	ιδω] ειδω Q (1°, 3°) Γ (1°)	ambiguous: format: ἴδω stands three times in 38:11 and Swete gives each witness its places, Q at 1° and 3°, Γ at 1°; the rows report it ambiguous and give one row no witness
+isa	oldtestgreek00unknuoft	195	5	[ανθρω]πον...εξηλθεν] pr obelos Bᵃ (non inst Bᵇ)	ambiguous: format: the lemma begins with Swete's bracket ([ανθρω]πον, the obelos from ἄνθρωπον of 11 to ἐξῆλθεν of 12); the parser takes it for a whole note in brackets and refuses it; kept as printed, leaf left unstamped, blocked
+isa	oldtestgreek00unknuoft	195	6	(hab εξελειπον Qᵐᵍ ᵈᵉˣᵗʳ εξελειπεν Qᵐᵍ ˢⁱⁿⁱˢᵗʳ)	ambiguous: format: image: Q's right margin has εξελειπον, the left εξελειπεν (superscript mg dextr, mg sinistr); the rows give both words to both margins
+isa	oldtestgreek00unknuoft	195	6	c antecedd coniung ℵAQ	ambiguous: format: punctuation remark: ℵAQ join εκ της συγγενιας μου to what goes before; the rows give agrees with the remark as a mark
+isa	oldtestgreek00unknuoft	195	6	{σκηνὴν καταλύων}	supplied: printed without ], καταλυων σκηνην ℵAQΓ: our words in the other order
+isa	oldtestgreek00unknuoft	195	6	{ὡς ἱστὸς τὸ πνεῦμά μου παρ᾽ ἐμοὶ ἐγένετο}	supplied: printed without ], το π̅ν̅α̅ μου παρ εμοι εγ. ως ιστος ℵAQΓ: our words with ὡς ἱστὸς put last
+isa	oldtestgreek00unknuoft	195	6	{ἐρίθου}	supplied: printed without ], ερειθου B* (εριθ. Bᵇ) εριζου A
+isa	oldtestgreek00unknuoft	195	7	et (sine ουτως) Γᵛⁱᵈ	ambiguous: format: Γ (vid) adds παντα τα οστα μου without ουτως; the rows give Γᵛⁱᵈ the Qmg addition with (sine ουτως) as a mark
+isa	oldtestgreek00unknuoft	195	7	Bᵃᵇ ᵐᵍ pr	image: superscript ab mg, spaced, as printed
+isa	oldtestgreek00unknuoft	195	8	(ω εξ sup ras Bᵃᵇ)	ambiguous: format: letter correction: Bᵃᵇ wrote ω εξ over an erasure (our μελετω, from μελετησω); the rows give Bᵃᵇ a substitution
+isa	oldtestgreek00unknuoft	195	8	om μου ℵᵖᵒˢᵗ ᶜ·ᵇ	ambiguous: format: image (3x): superscript post c.b (a hand later than c.b), one witness; the rows split it into ℵᵖᵒˢᵗ and ℵᶜ·ᵇ; μου printed with no 1° (μου 2° follows), the rows report it ambiguous
+isa	oldtestgreek00unknuoft	195	8	{ἐξείλατο}	supplied: printed without ], εξειλετο Qᵃ; {ἀφείλατο}: αφειλετο Qᵃ
+isa	oldtestgreek00unknuoft	195	8	Q¹ ᵛⁱᵈ ᵐᵍ	image: superscript 1 vid mg spaced, as printed
+isa	oldtestgreek00unknuoft	195	8	ψυχ sup ras Q?	image: Q with superscript ?; ψυχ over an erasure
+isa	oldtestgreek00unknuoft	195	9	{ἀπέριψας}	supplied: printed without ], απερριψας B?Qᵃ
+isa	oldtestgreek00unknuoft	195	9	ℵAᵃ?QΓ	image (3x): A with superscript a?, as printed

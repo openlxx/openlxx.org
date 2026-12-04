@@ -1,0 +1,28 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	230	0	band	image: band: set by hand to end above the page number (1542 2500); the suggested band took in the page number 206
+isa	oldtestgreek00unknuoft	230	0	ℵAQ	image: the margin siglum ℵAQ printed at the left of the first line (even page); collated set by hand, the OCR read AQ
+isa	oldtestgreek00unknuoft	230	1	57:12 οι γ′ ομοιως Qᵐᵍ	dropped: οἱ γ′ (rule 21), from the σου 1° note; kept μου ℵᶜ·ᵃ, ᶜ·ᵇAQ* (σου Qᵃ)
+isa	oldtestgreek00unknuoft	230	1	57:12 οι γ′ ουκ ωφελησουσιν σε	dropped: οἱ γ′ (rule 21), from the ωφελησει note, printed between οι ο′ ουκ ωφελησει σε and Qᵐᵍ; kept the readings of ℵᶜ·ᵇAQ and Qᵐᵍ's οι ο′ (the Seventy)
+isa	oldtestgreek00unknuoft	230	1	οι ο′ ουκ ωφελησει σε Qᵐᵍ	ambiguous: format: Qᵐᵍ notes that the Seventy (οἱ ο′) read οὐκ ὠφελήσει σε, our text; the rows give Qᵐᵍ a substitution with οι ο′ as a mark
+isa	oldtestgreek00unknuoft	230	3	57:15 ταδε] pr οι γ′ ※ οτι Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note
+isa	oldtestgreek00unknuoft	230	6	57:18 αληθινην] + θ′ ※ ϗ τοις παθεινοις αυτου Qᵐᵍ	dropped: Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	230	0	57:19 ειρηνην 1°] pr α′σ′ ※ κτιζων καρπο̄ Qᵐᵍ	dropped: Aquila and Symmachus (rule 21); the whole note, the only note of 57:19
+isa	oldtestgreek00unknuoft	230	7	57:20 δυνησονται] + θ′ ※ ϗ αποβαλλεται το υδωρ αυτης καταπατημα ϗ πηλος Qᵐᵍ	dropped: Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	230	9	58:1 α′ ως κερατινη θ′σ′ ως κερατινης Qᵐᵍ	dropped: Aquila, Theodotion, Symmachus (rule 21), from the ως σαλπιγγι note; kept ως σαλπιγγος ℵ ως σαλπιγγα AQ
+isa	oldtestgreek00unknuoft	230	2	{ἀναβοήσῃς}	supplied: printed without ], αναβοησεις ℵ
+isa	oldtestgreek00unknuoft	230	2	{ἐξελέσθωσάν}	supplied: printed without ], εξελεσθωσθωσαν B* (-εσθωσαν Bᵃᵇ)
+isa	oldtestgreek00unknuoft	230	2	[ ανεμος λημψεται ℵAQ (ληψ.)	ambiguous: format: image (4x): Swete prints [ where the stroke between notes belongs (ανεμος λημψεται ℵAQ is the order of our λήμψεται ἄνεμος, a note of its own); kept as printed; the parser joins it to the note before and refuses the leaf, which stays unstamped
+isa	oldtestgreek00unknuoft	230	3	ℵⁱᵃᵐ ᶜ·ᵃ ⁽ᵛⁱᵈ⁾AQ	ambiguous: format: superscript iam c.a (vid): ℵᶜ·ᵃ already, as it seems; the rows split it into ℵⁱᵃᵐ and ℵᶜ·ᵃ ⁽ᵛⁱᵈ⁾
+isa	oldtestgreek00unknuoft	230	3	[κα]τοικων...ονομα αυ[τω]] pr obelos Bᵃ (non inst Bᵇ)	ambiguous: format: Swete brackets letters at both ends of the lemma; the parser refuses it as a whole note in brackets: kept as printed, leaf left unstamped
+isa	oldtestgreek00unknuoft	230	3	εν αγιοις sub ÷ Q	ambiguous: printed without ]: Q obelizes ἐν ἁγίοις, which stands twice in 15; which is meant is not plain, so no lemma supplied
+isa	oldtestgreek00unknuoft	230	3	Υψιστος (υψ. sup ras Bᵃᵇ)] ο υψ. εις τον αιωναν (sic) ο ℵ*	ambiguous: lemma printed with no 1°/2° where ὕψιστος stands twice in 15 (the capital points to the second, Ὕψιστος ἐν ἁγίοις); the rows say ambiguous
+isa	oldtestgreek00unknuoft	230	3	(improb εις . . ο ℵᶜ·ᵇ postea revoc)	ambiguous: format: ℵᶜ·ᵇ marked εις ... ο for deletion and later recalled it; a remark row
+isa	oldtestgreek00unknuoft	230	3	{τοῖς τὴν καρδίαν συντετριμμένοις}	supplied: printed without ], τοις συντετρ. την καρδιαν ℵAQ, our τοῖς τὴν καρδίαν συντετριμμένοις in another order
+isa	oldtestgreek00unknuoft	230	4	{ὑμῖν, πᾶσαν} υμιν, πασαν sub ÷ Q	supplied: printed without ], υμιν, πασαν sub ÷ Q (Q obelizes ὑμῖν and πᾶσαν, two words apart)
+isa	oldtestgreek00unknuoft	230	5	[αμαρτι]αν...επαταξα αυτον] pr obelos Bᵃ (non inst Bᵇ)	ambiguous: format: Swete brackets the first letters of the lemma; the parser refuses it as a whole note in brackets: kept as printed, leaf left unstamped
+isa	oldtestgreek00unknuoft	230	5	{τὸ πρόσωπόν μου ἀπ᾽ αὐτοῦ}	supplied: printed without ], το προσ. μου απ αυτ. sub ÷ Qᵛⁱᵈ
+isa	oldtestgreek00unknuoft	230	6	{ἑόρακα}	supplied: printed without ], εωρακα BᵇℵAQ
+isa	oldtestgreek00unknuoft	230	6	{καὶ παρεκάλεσα αὐτόν} improb και παρεκαλεσα αυτον ℵᶜ·ᵇ (postea revoc)	ambiguous: format: supplied: printed without ]; ℵᶜ·ᵇ marked the words for deletion and later recalled it
+isa	oldtestgreek00unknuoft	230	7	{ἀναπαύσασθαι}	supplied: printed without ], αναπαυσον|σθε (sic) ℵ*
+isa	oldtestgreek00unknuoft	230	7	improb ον ℵ¹	ambiguous: format: ℵ¹ marked ον for deletion; a remark row
+isa	oldtestgreek00unknuoft	230	8	{εἶπεν ὁ θεός, τοῖς ἀσεβέσιν}	supplied: printed without ], τοις ασεβεσιν ειπεν κ̅ς̅ ο θ̅ς̅ ℵAQ, our εἶπεν ὁ θεός, τοῖς ἀσεβέσιν in another order with κ̅ς̅

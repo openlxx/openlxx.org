@@ -1,0 +1,24 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	172	0	band	image: band extended to Y1 2530 (from 2476) to take in the last apparatus line, Q*Γ
+isa	oldtestgreek00unknuoft	172	3	28:3 ομοιως α′θ′ Qᵐᵍ	dropped: Aquila and Theodotion (rule 21), from the καταπατηθησεται note; pr και ℵQΓ kept
+isa	oldtestgreek00unknuoft	172	6	28:6 καταλειφθ...κρισεως] οι γ′ ϗ εις π̅ν̅α̅ κρισεως Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note
+isa	oldtestgreek00unknuoft	172	1	※ δυναμις δοξης αυτου Qᵐᵍ	image: Q margin reading with ※, attributed to none of the Three; kept
+isa	oldtestgreek00unknuoft	172	1	εστῑ	image: εστι with a bar over the final ι (for -ιν), written ῑ
+isa	oldtestgreek00unknuoft	172	3	υβρεως] υπερηφανιας Qᵐᵍ	image: Q margin reading printed with no attribution to the Three; kept
+isa	oldtestgreek00unknuoft	172	2	(improb ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: improb, ℵᶜ·ᵃ, ᶜ·ᵇ as printed; rows rechecked after tooling round 8: each corrector a remark row
+isa	oldtestgreek00unknuoft	172	2	(improb ℵᶜ·ᵇ)	ambiguous: format: improb (ℵᶜ·ᵇ disapproved the και); a remark row
+isa	oldtestgreek00unknuoft	172	2	ℵᶜ·ᵃ ᵐᵍ ˢᵘᵖ	image: superscript "c.a mg sup" spaced, as printed
+isa	oldtestgreek00unknuoft	172	4	(improb 1° ℵ?)	ambiguous: format: improb (ℵ? disapproved the first του); the rows give a remark
+isa	oldtestgreek00unknuoft	172	4	(improb 2° ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: improb 2° (the correctors disapproved the second λαβειν), ℵᶜ·ᵃ, ᶜ·ᵇ as printed; rows rechecked after tooling round 8: each corrector a remark row
+isa	oldtestgreek00unknuoft	172	4	{λαβεῖν}	supplied: the word ℵ* wrote twice; Swete prints bis scr λαβειν with no lemma
+isa	oldtestgreek00unknuoft	172	4	ℵᶜ ⁽ᵇ ᵛⁱᵈ⁾	image: superscript "c (b vid)", as printed
+isa	oldtestgreek00unknuoft	172	5	{ἔσται Κύριος σαβαὼθ}	supplied: the words A wrote twice; Swete prints bis scr ... A with no lemma
+isa	oldtestgreek00unknuoft	172	5	μου λαω εν Αιγυπτω και Bᵇ	image: printed so, Bᵇ
+isa	oldtestgreek00unknuoft	172	7	(οι rescr ℵ¹)	ambiguous: format: letter correction: ℵ¹ rewrote οι; the rows give ℵ¹ agrees with οι as its reading
+isa	oldtestgreek00unknuoft	172	7	φ incep ℵ*	ambiguous: format: letter correction: ℵ* began φ; the rows give a substitution with incep as a mark
+isa	oldtestgreek00unknuoft	172	8	(hab ℵ¹, ᵃ ⁽ᵛᵉˡ ᵃ·ᵇ⁾, ᶜ·ᵇ)	ambiguous: format: image: three hands in one superscript ("1, a (vel a.b), c.b"); since tooling round 8 the parser splits it into the witnesses "ℵ¹," and "ℵᵃ ⁽ᵛᵉˡ", which the schema refuses, so the leaf is left unstamped (kept as printed)
+isa	oldtestgreek00unknuoft	172	9	(λ 1° ras ℵ?)	ambiguous: format: letter correction: ℵ? erased the first λ
+isa	oldtestgreek00unknuoft	172	9	ℵᵖᵒˢᵗ ᶜ·ᵃ ⁽ᵛⁱᵈ⁾	ambiguous: format: image (3x): superscript "post c.a (vid)" (a hand later than c.a), as printed; one witness in the rows
+isa	oldtestgreek00unknuoft	172	10	δ sup ras Bᵃ ⁽ᵛⁱᵈ⁾ ᵇ	ambiguous: format: letter correction sup ras; two hands in one superscript (a (vid) b); the rows give one witness
+isa	oldtestgreek00unknuoft	172	10	om ελπιδα επ B* ᵛⁱᵈ	image: B* seems to omit ελπιδα επ (hab Bᵃᵇ); our page file prints ἐλπίδα ἐπ᾽ with Swete
+isa	oldtestgreek00unknuoft	172	11	Q*Γ	image (5x): Γ with its serif, no asterisk

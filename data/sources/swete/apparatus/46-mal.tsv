@@ -3,8 +3,7 @@ mal	inscr	118	1	1					B	substitution		Μαλαχιας ιβ		title
 mal	inscr	118	1	1					ℵ	substitution		Μαλαχιας ιβ		title
 mal	inscr	118	1	1					A	substitution		Μαλαχιας ιβ		title
 mal	inscr	118	1	1					Q	substitution		Μαλαχιας ιβ		title
-mal	1:1-2	118	2	1	εν χειρι ... υμας	1:1	7-1:2#2	ἐν χειρὶ ἀγγέλου αὐτοῦ· θέσθε δὴ ἐπὶ τὰς καρδίας ὑμῶν. Ἠγάπησα ὑμᾶς,	Bᵃ ⁽ⁿᵒⁿ	remark		ου κ′ π′ εβρ′	obelos adpinx et in mg	ok
-mal	1:1-2	118	2	1	εν χειρι ... υμας	1:1	7-1:2#2	ἐν χειρὶ ἀγγέλου αὐτοῦ· θέσθε δὴ ἐπὶ τὰς καρδίας ὑμῶν. Ἠγάπησα ὑμᾶς,	Bᵇ⁾	remark		ου κ′ π′ εβρ′	obelos adpinx et in mg	ok
+mal	1:1-2	118	2	1	εν χειρι ... υμας	1:1	7-1:2#2	ἐν χειρὶ ἀγγέλου αὐτοῦ· θέσθε δὴ ἐπὶ τὰς καρδίας ὑμῶν. Ἠγάπησα ὑμᾶς,	Bᵃ ⁽ⁿᵒⁿ ᵇ⁾	remark		ου κ′ π′ εβρ′	obelos adpinx et in mg	ok
 mal	1:2	118	3	1	ημας	1:2	10	ἡμᾶς;	ℵ*	substitution		υμας		ok
 mal	1:2	118	3	1	ημας	1:2	10	ἡμᾶς;	ℵᶜ·ᵃ	agrees		ημ.		ok
 mal	1:2	118	3	1	ημας	1:2	10	ἡμᾶς;	ℵᶜ·ᵇ	agrees		ημ.		ok
@@ -263,8 +262,7 @@ mal	3:3	121	8	1	καθιειται	3:3	1	καθιεῖται	Γ	addition	pr	κα
 mal	3:3	121	8	2	καθαριζων	3:3	4	καθαρίζων	ℵ*	substitution		καθαριειτε		ok
 mal	3:3	121	8	2	καθαριζων	3:3	4	καθαρίζων	ℵᶜ·ᵃ	agrees		-ριζων		ok
 mal	3:3	121	8	2	καθαριζων	3:3	4	καθαρίζων	ℵᶜ·ᵇ	agrees		-ριζων		ok
-mal	3:3	121	8	3	και ως το χρυσιον	3:3	8-11	καὶ ὡς τὸ χρυσίον,	Bᵃ ⁽ⁿᵒⁿ	remark			obel adpinx	ok
-mal	3:3	121	8	3	και ως το χρυσιον	3:3	8-11	καὶ ὡς τὸ χρυσίον,	Bᵇ⁾ ᵐᵍ	remark			obel adpinx	ok
+mal	3:3	121	8	3	και ως το χρυσιον	3:3	8-11	καὶ ὡς τὸ χρυσίον,	Bᵃ ⁽ⁿᵒⁿ ᵇ⁾ ᵐᵍ	remark			obel adpinx	ok
 mal	3:3	121	8	4	ως 2°	3:3	9	ὡς	ℵ	omission	om	ως	2°	ok
 mal	3:3	121	8	4	ως 2°	3:3	9	ὡς	Q*	omission	om	ως	2°	ok
 mal	3:3	121	8	5	καθαρισει	3:3	13	καθαρίσει	ℵ*	substitution		καθαριει		ok
@@ -391,7 +389,10 @@ mal	3:15	123	2	3	και 3°	3:15	11	καὶ	A	omission	om	και	3°	ok
 mal	3:15	123	2	3	και 3°	3:15	11	καὶ	Q	omission	om	και	3°	ok
 mal	3:15	123	2	3	και 3°	3:15	11	καὶ	Γ	omission	om	και	3°	ok
 mal	3:16	123	3	1	κατελαλησαν	3:16	2	κατελάλησαν	A	substitution		ελαλησαν		ok
-mal	3:16	123	3	2	φοβουμενοι	3:16	4	φοβούμενοι	ℵ*	addition	+	τοι	(improb ℵ¹, ᶜ·ᵃ, ᶜ·ᵇ)	ok
+mal	3:16	123	3	2	φοβουμενοι	3:16	4	φοβούμενοι	ℵ*	addition	+	τοι		ok
+mal	3:16	123	3	2	φοβουμενοι	3:16	4	φοβούμενοι	ℵ¹	remark			improb	ok
+mal	3:16	123	3	2	φοβουμενοι	3:16	4	φοβούμενοι	ℵᶜ·ᵃ	remark			improb	ok
+mal	3:16	123	3	2	φοβουμενοι	3:16	4	φοβούμενοι	ℵᶜ·ᵇ	remark			improb	ok
 mal	3:16	123	3	3	τον κυριον 1°	3:16	5-6	τὸν κύριον,	Q	omission	om	τον		ok
 mal	3:16	123	3	3	τον κυριον 1°	3:16	5-6	τὸν κύριον,	Γ	omission	om	τον		ok
 mal	3:16	123	3	3	τον κυριον 1°	3:16	5-6	τὸν κύριον,	ℵ*ᵛⁱᵈ	omission	om	κ̅ν̅		ok

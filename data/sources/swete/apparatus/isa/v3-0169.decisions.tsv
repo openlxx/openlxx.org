@@ -1,0 +1,29 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	169	1	26:1 ασονται...ισχυρα] α′ ασθησεται το ασμα τουτο εν γη Ιουδα πολιν κρατους αυτου Qᵐᵍ	dropped: Aquila (rule 21); the whole note
+isa	oldtestgreek00unknuoft	169	1	Ιουδα ℵAQΓᵛⁱᵈ (Ιουδ..)	image: Γ (vid) shows Ιουδ.., as printed
+isa	oldtestgreek00unknuoft	169	1	(ημι| sic)	image: A's ημι| (sic), as printed
+isa	oldtestgreek00unknuoft	169	1	+ ημων ℵᶜ·ᵇ et sub ÷ Q	image: ℵᶜ·ᵇ adds ημων; Q obelizes, as printed
+isa	oldtestgreek00unknuoft	169	4	[φυλασ]σων...ο μεγας] pr ※ Bᵃ (non inst Bᵇ)	ambiguous: format: Swete brackets only the letters φυλασ of the lemma (φυλάσσων 26:3 to ὁ μέγας 26:4, which Bᵃ marks with the asterisk, Bᵇ not retracing it); the parser takes the opening [ for a whole note printed in brackets and refuses it, so the leaf does not stamp (kept as printed)
+isa	oldtestgreek00unknuoft	169	5	26:3 ειρηνην] α′θ′ ※ ειρηνην Qᵐᵍ	dropped: Aquila and Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	169	5	26:3 (hab θ′ ※ ελπιδι Qᵐᵍ)	dropped: Theodotion (rule 21), from the om ελπιδι note; printed ℵAQ (hab θ′ ※ ελπιδι Qᵐᵍ) Γ, kept ℵAQ Γ
+isa	oldtestgreek00unknuoft	169	6	ηλπισα A? (-σαν A*ᵛⁱᵈ)	image (4x): A with a raised ?, as printed
+isa	oldtestgreek00unknuoft	169	7	{τοὺς ἐνοικοῦντας} του ενοικ. Γ* (τους ενοικ. Γ¹)	supplied: Γ* reads του for τοὺς ἐνοικοῦντας, Γ¹ restores
+isa	oldtestgreek00unknuoft	169	8	ταπεινων]+βηματα Qᵐᵍ	ambiguous: rule 21: printed ταπεινων]+βηματα θ′ πενητων Qᵐᵍ: θ′ πενητων dropped (Theodotion); βηματα, printed before θ′ with no siglum of the Three, kept as Qmg's
+isa	oldtestgreek00unknuoft	169	9	{ἡ ὁδὸς τῶν εὐσεβῶν καὶ παρεσκευασμένη} και παρεσκευασμενη (παρασκ. ℵ*Γ) η οδος των ευσεβων (ασ. ℵ*) ℵ¹⁽ᵛⁱᵈ⁾AQΓ	ambiguous: format: supplied: the reading puts καὶ παρεσκευασμένη first; ℵ*Γ spell παρασκ., ℵ* ασ. for εὐσεβῶν: the rows give those spellings as substitutions of the whole span
+isa	oldtestgreek00unknuoft	169	10	Κυριου] πιπι ουτ, ϕ Qᵐᵍ	ambiguous: rule 21: Qmg writes the divine name in Greek letters (πιπι) with ουτ(ως) and an abbreviation sign (printed like ϕ, written ϕ); a Greek manuscript's own margin, naming none of the Three, so kept
+isa	oldtestgreek00unknuoft	169	10	{τῷ ὀνόματί} το ονοματι Γ	supplied: Γ's article
+isa	oldtestgreek00unknuoft	169	10	om σου A?	image (4x): A with a raised ?, as printed
+isa	oldtestgreek00unknuoft	169	11	pr ευχ[η] B?	image (4x): B with a raised ?, as printed
+isa	oldtestgreek00unknuoft	169	11	εκ νυκτος] pr ευχ[η] B? pr ωδη A pr προσευχη Qᵐᵍ	image: three titles prefixed (B?, A, Qmg), as printed
+isa	oldtestgreek00unknuoft	169	12	ℵᶜ ᵉᵗ ᵖᵒˢᵗᵉᵃAQ	ambiguous: format: image (4x): superscript "c et postea" set close to AQ: two hands in one superscript
+isa	oldtestgreek00unknuoft	169	12	26:10 ου μη μαθη] θ′σ′ ουκ εμαθε̄ α′ ου μη μαθη: ου μην εμαθε̄ Qᵐᵍ	dropped: Theodotion, Symmachus, Aquila (rule 21); the whole note
+isa	oldtestgreek00unknuoft	169	12	μο incep ℵ* (μη ℵ¹)	ambiguous: format: letter correction: ℵ* began μο, ℵ¹ μη
+isa	oldtestgreek00unknuoft	169	12	{ἀρθήτω ὁ ἀσεβής} αρθ. ο ασ. sub ÷ Q	supplied: Q obelizes ἀρθήτω ὁ ἀσεβής
+isa	oldtestgreek00unknuoft	169	13	26:11 σ′θ′ αισχῡ|θητωσαν̄ α′ αισχῡ|θειησᾱ Qᵐᵍ	dropped: Symmachus, Theodotion, Aquila (rule 21), from the αισχυνθησονται note; kept αισχυνθητωσαν (εσχ.) ℵ* (...) Γ
+isa	oldtestgreek00unknuoft	169	13	λαος A* (improb ς A?)	ambiguous: format: improb: A? marks the ς for deletion
+isa	oldtestgreek00unknuoft	169	14	{ὁ θεὸς ἡμῶν} ο θεος ημων sub ÷ Q	supplied: Q obelizes ὁ θεὸς ἡμῶν
+isa	oldtestgreek00unknuoft	169	14	26:12 ειρηνην δος] θ′ θησεις ειρηνην Qᵐᵍ	dropped: Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	169	14	γαρ]+ ※ τα εργα ημω̄ Qᵐᵍ	image: Qmg's addition under the asterisk names none of the Three: kept
+isa	oldtestgreek00unknuoft	169	15	BᵃᵇᵐᵍℵAQΓ	image (4x): superscript ab mg set close to ℵAQΓ, as printed
+isa	oldtestgreek00unknuoft	169	16	26:14 οι δε...αναστησουσιν] α′ αποθνησκοντες ου μη ζησωσιν ραφαι| θ′ ου μη αναστωσι| (sic : fort leg ου μη αναστ. θ′) οι νεκροι ου μη ζωοποιησωσι| οι λοιποι ομοιως τοις ο′ Qᵐᵍ	dropped: Aquila, Theodotion and the others (οἱ λοιποί, rule 21); the whole note
+isa	oldtestgreek00unknuoft	169	16	ιατροι] pr οι Q	image: the leaf's last note; leaf 170 begins with a new note (26:14 αναστησουσιν]), so it does not run on

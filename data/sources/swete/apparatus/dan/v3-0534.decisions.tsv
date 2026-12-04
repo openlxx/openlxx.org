@@ -1,0 +1,23 @@
+book	scan	leaf	line	text	basis
+dan	oldtestgreek00unknuoft	534	0	2:46 om επι προσωπον Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	534	0	2:46 θυσιας...αυτω] σ′ και δωρα και θρησκειας (α′ και δωρα ευωδιας) συντελεσαι αυτω Syrᵐᵍ	dropped: Symmachus and Aquila, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	534	1	2:47 κυριος] βασιλευς Syrᵐᵍ	dropped: Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	534	1	2:47 μυστηρια] ΘΡΗCΚΙΑC Syrᵐᵍ	dropped: Syro-Hexapla margin, a Greek word in its margin (rule 21)
+dan	oldtestgreek00unknuoft	534	2	2:48 Syr	dropped: Syro-Hexapla, witness beside 87 (rule 21)
+dan	oldtestgreek00unknuoft	534	2	2:48 αρχοντα...Βαβυλωνιας (2°)] σ′ υπαρχον των στρατηγων των επι των σοφων Βαβυλωνος Syrᵐᵍ	dropped: Symmachus, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	534	3	3:1 Syr	dropped: Syro-Hexapla, witness beside 87 in both obelus notes (rule 21)
+dan	oldtestgreek00unknuoft	534	3	3:1 περιβολου] ΠΕΡΙΒΟΛΟΝ (sic) Syrᵐᵍ	dropped: Syro-Hexapla margin, a Greek word in its margin (rule 21)
+dan	oldtestgreek00unknuoft	534	4	3:2 (-λευων Syr)	dropped: Syro-Hexapla, its ending inside the ÷ βασιλεων note (rule 21)
+dan	oldtestgreek00unknuoft	534	4	3:2 Syr	dropped: Syro-Hexapla, witness beside 87 in both obelus notes (rule 21)
+dan	oldtestgreek00unknuoft	534	4	3:2 τοπαρχας...την οικουμενην] σ′ και τους αρχοντας τους επι της γνωσεως τους γαβδαρηνους τους θαβδαρηνους τους θαβθαιους και παντας τους εξουσιαζοντας των πολεων Syrᵐᵍ	dropped: Symmachus, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	534	5	3:3 (om τ. ελθ. Syr)	dropped: Syro-Hexapla, its omission inside the ※ note (rule 21)
+dan	oldtestgreek00unknuoft	534	5	3:3 Syr	dropped: Syro-Hexapla, witness beside 87 at ※ τοτε συνηχθησαν and ※ ης εστησε Ναβ. (rule 21)
+dan	oldtestgreek00unknuoft	534	5	3:3 ÷ οι προγεγρ. (seq ↙) και εστησαν Syr	dropped: Syro-Hexapla, its own order and placing of the signs (rule 21)
+dan	oldtestgreek00unknuoft	534	1	επ αληθει|	ambiguous: format: Swete prints επ αληθει| 87 with no lemma (87 seems to break the word at a line end, or to read αληθει); kept as printed with the supplied lemma {Ἐπ᾽ ἀληθείας}; the row reads remark
+dan	oldtestgreek00unknuoft	534	3	(superscr ÷ 87)	ambiguous: format: Swete prints ÷ διοικων, (÷ 87) after πολεις and (superscr ÷ 87) after κατοικ., so 87 seems to set its obelus in two places other than Syr; the parser gives 87 three rows over the whole span, the first a substitution because of the abbreviation κατοικ. and the gap; the sign positions are not expressed
+dan	oldtestgreek00unknuoft	534	4	(÷ 87)	ambiguous: format: Swete prints ÷ βασιλεων and (÷ 87) after οικ., so 87 seems to place its obelus before ολης; two agrees rows over the whole span; the position is not expressed
+dan	oldtestgreek00unknuoft	534	4	φυ÷λας	image (2x): 87 has the obelus set inside φυ÷λας, as printed
+dan	oldtestgreek00unknuoft	534	4	87¹⁽ᵛⁱᵈ⁾	image (2x): superscript 1 (vid) on 87, as printed
+dan	oldtestgreek00unknuoft	534	5	προγεγρ.	ambiguous: format: Swete abbreviates; 87 here reads προγεγρ. where our text (Swete text, from 87) prints προσγεγραμμένοι, so the row is a substitution; may be a real difference or Swete abbreviating; owner to check
+dan	oldtestgreek00unknuoft	534	5	τοτε συνηχθησαν...του ελθειν...ο βασιλευς	ambiguous: format: an asterisked span with two gaps, so the row says substitution though 87 reads our text under ※
+dan	oldtestgreek00unknuoft	534	5	{ἧς 2° ἔστησε Ναβουχοδονοσόρ}	supplied: Swete prints ης εστησε Ναβ. (2°): the second ἧς ἔστησε Ναβουχοδονοσόρ of 3:3
