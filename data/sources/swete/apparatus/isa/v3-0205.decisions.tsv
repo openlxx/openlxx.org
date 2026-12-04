@@ -1,0 +1,25 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	205	0	band	image: band 1577 2514 39 1535: suggested band kept (page number 181 outside); margin siglum ℵAQΓ at the right of the first line (OCR read ℵAQE; set by hand)
+isa	oldtestgreek00unknuoft	205	2	43:12 pr οι γ′ ※ εγω	dropped: οἱ γ′ (rule 21), printed ανηγγειλα] απηγγειλα pr οι γ′ ※ εγω Qᵐᵍ
+isa	oldtestgreek00unknuoft	205	2	ανηγγειλα] απηγγειλα Qᵐᵍ	ambiguous: rule 21: Swete prints απηγγειλα pr οι γ′ ※ εγω Qᵐᵍ; απηγγειλα is Q's margin with no attribution to the Three, so it is kept with Qᵐᵍ, the siglum that closes the whole note; the owner may rule whether the margin reading belongs to οἱ γ′ too
+isa	oldtestgreek00unknuoft	205	4	{φεύγοντας πάντας}	supplied: printed without ]; ℵAQΓ put πάντας before φεύγοντας
+isa	oldtestgreek00unknuoft	205	4	{Χαλδαῖοι}	supplied: printed without ], Χαλδεοι ℵ
+isa	oldtestgreek00unknuoft	205	4	εν ναυσιν Qᵐᵍ	image: Q's margin with no attribution to the Three; kept
+isa	oldtestgreek00unknuoft	205	5	43:16 ουτως] pr οι γ′ ※ οτι Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note 
+isa	oldtestgreek00unknuoft	205	5	{ἐν θαλάσσῃ ὁδὸν}	supplied: printed without ]; ℵAQΓ put ὁδὸν first
+isa	oldtestgreek00unknuoft	205	6	{ἐσβεσμένον}	supplied: printed without ], εσβεσμενων ℵ¹
+isa	oldtestgreek00unknuoft	205	7	{τὰ πρῶτα, καὶ τὰ ἀρχαῖα}	supplied: printed without ]; Γ put the two phrases in the other order
+isa	oldtestgreek00unknuoft	205	8	43:19 ιδου] pr οι γ′ ※ οτι Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note
+isa	oldtestgreek00unknuoft	205	9	43:20 θ′ θεννῑ Qᵐᵍ	dropped: Theodotion (rule 21), the reading of σειρηνες (σιρ. Q* σειρ. Qᵃ)]; the lemma is kept for Q*'s and Qᵃ's spellings
+isa	oldtestgreek00unknuoft	205	9	σειρηνες (σιρ. Q* σειρ. Qᵃ)]	ambiguous: format: the lemma alone is left after the rule-21 drop; nothing after ]
+isa	oldtestgreek00unknuoft	205	9	43:20 θυγ. στρουθων] α′ στρουθοκαμηλοι Qᵐᵍ	dropped: Aquila (rule 21); the whole note
+isa	oldtestgreek00unknuoft	205	11	43:22 ου νυν εκαλεσα σε] α′θ′ ϗ ουκ εμε εκαλεσας Qᵐᵍ	dropped: Aquila and Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	205	12	43:23 ουκ]+ οι γ′ ※ ηνεγκας Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note
+isa	oldtestgreek00unknuoft	205	12	43:23 : θ′σ′ ου κατεδουλωσαμην σε α′ ομοιως τοις ο′	dropped: Theodotion, Symmachus, Aquila (rule 21), from the με note: printed + ουκ εδουλωσα σε εν θυσιαις: θ′σ′ ... α′ ομοιως τοις ο′ Qᵐᵍ
+isa	oldtestgreek00unknuoft	205	13	43:24 εν ταις αμ. σου] ita α′σ′θ′ Qᵐᵍ	dropped: Aquila, Symmachus, Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	205	13	43:24 σ′α′ εκοπωσας με θ′ εγκοπον εποιησας με Qᵐᵍ	dropped: Symmachus, Aquila, Theodotion (rule 21), after om προεστης μου ℵAQΓ (kept)
+isa	oldtestgreek00unknuoft	205	12	+ ουκ εδουλωσα σε εν θυσιαις Qᵐᵍ	ambiguous: rule 21: the margin's own reading (Swete then says α′ is like the ο′, i.e. like this one); kept with Qᵐᵍ, the siglum closing the note, after the drop
+isa	oldtestgreek00unknuoft	205	12	{ἔνκοπον}	supplied: printed without ], εγκοπον BᵃᵇℵAQΓ
+isa	oldtestgreek00unknuoft	205	13	{ἐκτήσω}	supplied: printed without ], εκτησε Γ?ᵛⁱᵈ (superscript ?vid)
+isa	oldtestgreek00unknuoft	205	13	{ἐπεθύμησα}	supplied: printed without ], επιθυμησα Γ
+isa	oldtestgreek00unknuoft	205	13	(?Γ)	ambiguous: format: Γ doubtful, printed (?Γ) twice; rows take it as a mark, Γ gets no row

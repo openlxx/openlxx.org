@@ -1,0 +1,21 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	140	0	ℵAQΓ	image: the margin siglum ℵAQΓ printed at the left of the first line; collated set by hand, the OCR read ℵAOT
+isa	oldtestgreek00unknuoft	140	1	8:21 κακως ερειτε τον αρχοντα και τα πατρια] α′θ′ καταρα εστ͵ εν τω βασιλει αυτου ϗ εν τοις θεοις αυτου Qᵐᵍ	dropped: Aquila and Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	140	1	8:21 τα πατρια] σ′ πατραρχα ειδωλα Qᵐᵍ	dropped: Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	140	3	9:1 + α′θ′ οδ. της θαλ. Qᵐᵍ	dropped: Aquila and Theodotion (rule 21), from the Νεφθαλιμ note
+isa	oldtestgreek00unknuoft	140	5	9:3 πλειστον] θ′ πληθος Qᵐᵍ	dropped: Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	140	5	9:3 κατηγαγες] οι λοιποι ουκ εμεγαλυνας Qᵐᵍ	dropped: οἱ λοιποί (οἱ λ′, the rest of the Three, written out; rule 21); the whole note
+isa	oldtestgreek00unknuoft	140	8	9:6 οτι...υγειαν αυτω] α′ οτι παιδιον εγεννηθη ημῑ υ̅ς̅ εδοθη ημῑ ϗ εγενετο το μετρον επ ωμου αυτου ϗ εκαλεσεν ονομα αυτου θαυμαστος συμβουλος ισχυρος δυνατος π̅η̅ρ̅ ετι αρχων ειρηνης σ′ νεανιας γαρ εγεννηθη ημιν υιος εδοθη ημιν ϗ εσται η παιδεια επι του ωμου αυτου ϗ κληθησεται ονομα αυτου παραδοξασμος βουλευτικος ισχ. δυν. π̅η̅ρ̅ αιωνος αρχων ειρηνης θ′...θαυμαστως βουλευων ισχ. δυν. π̅η̅ρ̅ αρχ. ειρηνης Qᵐᵍ	dropped: Aquila, Symmachus, Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	140	1	{εἰς τὸν οὐρανὸν} εις τ. ουρ. sub ÷ Q	supplied: printed without ], εις τ. ουρ. sub ÷ Q
+isa	oldtestgreek00unknuoft	140	2	{κάτω} κατω sub ÷ Q	supplied: printed without ], κατω sub ÷ Q
+isa	oldtestgreek00unknuoft	140	2	(στενη sub ÷ Q)	ambiguous: format: Q obelizes στενη within its reading; the rows give Q a second row, a substitution στενη
+isa	oldtestgreek00unknuoft	140	3	(adnot τινες ουκ εχουσιν οδο̄ θαλ. Qᵐᵍ)	ambiguous: rule 21: a Qᵐᵍ scholion (some copies lack ὁδὸν θαλάσσης) naming none of the Three, kept; οδο̄ with a bar over the final ο
+isa	oldtestgreek00unknuoft	140	3	(adnot εν αλλοις ουκ εστι τα μερη της Ιουδ. Qᵐᵍ)	ambiguous: rule 21: a Qᵐᵍ scholion (other copies lack τὰ μέρη τῆς Ἰουδαίας) naming none of the Three, kept
+isa	oldtestgreek00unknuoft	140	3	{Νεφθαλείμ}	supplied: printed without ], Νεφθαλιμ ℵ Νεφθαλι Q
+isa	oldtestgreek00unknuoft	140	3	{Γαλειλαία}	supplied: printed without ], Γαλιλαια Bᵇℵ (-λεα) AQΓ
+isa	oldtestgreek00unknuoft	140	3	(hab πιε pro ποιει Γ?ᵐᵍ)	image (4x): Γ with a raised ? and mg, written Γ?ᵐᵍ
+isa	oldtestgreek00unknuoft	140	8	Qᵃ ⁿⁱˢⁱ ᵖᵒᵗ ¹	image (4x): superscript a nisi pot 1 (Qᵃ, unless rather Q¹), spaced as printed; one witness in the rows
+isa	oldtestgreek00unknuoft	140	8	(ημ. ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser keeps the group as a mark on ℵ*; the correctors get no rows
+isa	oldtestgreek00unknuoft	140	8	{Μεγάλης}	supplied: printed without ], μεγαλη ℵ*
+isa	oldtestgreek00unknuoft	140	8	ℵ¹ ᵉᵗ ᵖᵒˢᵗᵉᵃ	ambiguous: format: superscript 1 et postea: ℵ¹ and a later hand; read as one witness
+isa	oldtestgreek00unknuoft	140	8	αιωνος ℵᶜ·ᵃ + θαυμ. συμβ. ισχ. εξουσ. αρχων ειρ. π̅η̅ρ̅ τ. μ. αιωνος A	image: the note runs on to leaf 141 (from ισχυρος); written whole here

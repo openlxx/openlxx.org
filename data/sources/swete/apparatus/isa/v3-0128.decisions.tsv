@@ -1,0 +1,21 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	128	0	ℵAQΓ	image: band: the margin siglum ℵAQΓ printed at the left of the first line (even page); collated set by hand, the OCR read ℵAOT
+isa	oldtestgreek00unknuoft	128	2	2:3 εθνη πολλα] α′θ′σ′ λαοι πολλοι Qᵐᵍ	dropped: Aquila, Theodotion, Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	128	2	2:3 εις το ορος] α′σ′θ′ ομοι[ως] Qᵐᵍ	dropped: Aquila, Symmachus, Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	128	3	2:4 θ′ ου μη Qᵐᵍ	dropped: Theodotion (rule 21), from the ου 1° note; kept + μη ℵ* (improb ℵᶜ·ᵇ)
+isa	oldtestgreek00unknuoft	128	3	2:4 θ′ αρη Qᵐᵍ	dropped: Theodotion (rule 21), from the λημψεται note; kept the rest
+isa	oldtestgreek00unknuoft	128	3	2:4 και 6°] σ′ ουδε Qᵐᵍ	dropped: Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	128	8	2:9 (α′θ′σ′ -τους Qᵐᵍ)	dropped: Aquila, Theodotion, Symmachus (rule 21), a remark in the αυτους note; kept the rest
+isa	oldtestgreek00unknuoft	128	10	2:12 ταπεινωθησονται] α′σ′ -θησεται θ′ ομοιως τοις ο′ Qᵐᵍ	dropped: Aquila, Symmachus, Theodotion (rule 21); the whole note (it names the Seventy only to compare)
+isa	oldtestgreek00unknuoft	128	12	2:14 οι γ′ ※ υψ. Qᵐᵍ	dropped: οἱ γ′ (rule 21), from the ορος note; kept + υψηλον ℵ
+isa	oldtestgreek00unknuoft	128	2	πορευσωμεθα ℵ | {Σειὼν} Σιων ℵAQΓ | {Ἰερουσαλήμ}	image (3x): the two strokes after ℵ and after ℵAQΓ are printed with a foot, like ], but stand where the separator stands; written |
+isa	oldtestgreek00unknuoft	128	2	Ιι̅λ̅ημ ℵ*	image (4x): printed Ιιλημ (capital I then ι), the bar over ιλ; Ι̅λ̅μ̅ barred whole
+isa	oldtestgreek00unknuoft	128	2	Ι̅λ̅μ̅ ℵᶜ·ᵇ ⁽ᵛⁱᵈ⁾	image (4x): ℵ c.b (vid), spaced
+isa	oldtestgreek00unknuoft	128	3	(ληψ. B* ᵛⁱᵈ [λημψ. Bᵐᵍ] Q)	ambiguous: format: a bracket inside the parenthesized group (Bmg λημψ.); rows read it so
+isa	oldtestgreek00unknuoft	128	3	+ μη ℵ* (improb ℵᶜ·ᵇ)	ambiguous: format: improb: ℵᶜ·ᵇ marks the addition for deletion; rows read it as a remark
+isa	oldtestgreek00unknuoft	128	3	(improb ℵᶜ·ᵇ) AQ	ambiguous: format: improb: ℵᶜ·ᵇ marks ετι for deletion; rows read it as a remark
+isa	oldtestgreek00unknuoft	128	6	pr ο ℵ* (improb ℵᶜ·ᵇ)	ambiguous: format: improb: ℵᶜ·ᵇ marks ο for deletion; rows read it as a remark
+isa	oldtestgreek00unknuoft	128	7	om α εποιησαν B οις επ. ℵᶜ·ᵇAQΓ	image: printed so: B omits ἃ ἐποίησαν (our text has it), and ℵᶜ·ᵇAQΓ read οις επ.
+isa	oldtestgreek00unknuoft	128	9	{καὶ νῦν} και νυν sub ÷ Q	supplied: printed without ], Q obelizes καὶ νῦν (2:10)
+isa	oldtestgreek00unknuoft	128	9	pr obelos Bᵃ (non inst Bᵇ) sub ÷ Q	ambiguous: format: Q obelizes the span (sub ÷), not an addition; rows give Q the pr row with sub ÷ as a mark
+isa	oldtestgreek00unknuoft	128	10	in ο ras aliq B?	image (4x): B with a raised ?, written on the line
