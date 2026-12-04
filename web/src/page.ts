@@ -4,6 +4,7 @@
 // and a case in Page.tsx.
 import type { Group } from "../../src/council/alignment";
 import type { Layer } from "../../src/council/anchors";
+import type { Precedent } from "../../src/council/suggestions";
 import type { Stats } from "./stats";
 
 /** A chapter as a link: its address and its name ("Genesis 1"). */
@@ -432,6 +433,8 @@ export interface Council {
   you?: { name: string; admin: boolean };
   /** On a verse's page, the next verse that needs the signed-in member (Needs attention, #121). */
   next?: { title: string; href: string };
+  /** On a verse's page, how the council rendered its Greek in accepted verses (#201). */
+  precedents?: Precedent[];
 }
 
 /** An active member's approval (#119). */

@@ -27,6 +27,7 @@ import { diffWords } from "../../src/council/diff";
 import { ChapterHeading, Crumbs, names, VerseNumber } from "./Reading";
 import { GreekWords } from "./Study";
 import { Alignment, alignReason } from "./Align";
+import { Renderings } from "./Suggest";
 
 const signIn = (next: string) => `${SIGN_IN}?${new URLSearchParams({ next })}`;
 
@@ -223,6 +224,7 @@ function VersePage({
           here={here}
         />
         <div className="work">
+          {council.precedents && <Renderings precedents={council.precedents} />}
           {council.csrf && (
             <Write verse={verse} versions={versions} council={council} here={here} />
           )}
