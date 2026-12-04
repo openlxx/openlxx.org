@@ -2,7 +2,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 isa	14:9	150	1	1	{πάντας}	14:9	22	πάντας	ℵ	substitution		παντες		ok
 isa	14:9	150	1	1	{πάντας}	14:9	22	πάντας	Q	substitution		παντες		ok
 isa	14:9	150	1	2	{βασιλεῖς}	14:9	23	βασιλεῖς	ℵ*	substitution		βασιλις		ok
-isa	14:9	150	1	2	{βασιλεῖς}	14:9	23	βασιλεῖς	ℵᶜ·ᵇ	substitution		-λεις		ok
+isa	14:9	150	1	2	{βασιλεῖς}	14:9	23	βασιλεῖς	ℵᶜ·ᵇ	agrees		-λεις		ok
 isa	14:11	150	2	1	κατεβη	14:11	1	κατέβη	ℵ	addition	+	δε		ok
 isa	14:11	150	2	1	κατεβη	14:11	1	κατέβη	A	addition	+	δε		ok
 isa	14:11	150	2	2					Q	substitution		σου ευφροσυνη		no-lemma
@@ -36,7 +36,7 @@ isa	14:16	150	7	1	θαυμασονται	14:16	4	θαυμάσονται	Γ	subst
 isa	14:17	150	8	1	και τας π. αυτ. καθειλεν	14:17	7-11	καὶ τὰς πόλεις αὐτοῦ καθεῖλεν,	A	omission	om	και τας π. αυτ. καθειλεν		ok
 isa	14:17	150	8	2	{πόλεις}	14:17	9	πόλεις	ℵ*	substitution		πολις		ok
 isa	14:17	150	8	2	{πόλεις}	14:17	9	πόλεις	Q*	substitution		πολις		ok
-isa	14:17	150	8	2	{πόλεις}	14:17	9	πόλεις	ℵᶜ·ᵇ	substitution		-λεις		ok
+isa	14:17	150	8	2	{πόλεις}	14:17	9	πόλεις	ℵᶜ·ᵇ	agrees		-λεις		ok
 isa	14:17	150	8	3	αυτου	14:17	10	αὐτοῦ	ℵ	omission	om	αυτου		ok
 isa	14:17	150	8	3	αυτου	14:17	10	αὐτοῦ	Q	omission	om	αυτου		ok
 isa	14:17	150	8	4	εν επαγωγη	14:17	13-14	ἐν ἐπαγωγῇ	Qᵐᵍ	substitution		εν απ.		ok

@@ -1,0 +1,4 @@
+book	scan	leaf	line	text	basis
+judg	theoldtestamenti00unknuoft	516	8	τον μετ αυτου | om τον A	ambiguous: format: image (3x): Swete prints a stroke where the ] belongs (the bracket broken or misprinted) before om; kept as printed, the parser refuses it
+judg	theoldtestamenti00unknuoft	516	1	εκ] απο A (bis)	ambiguous: ἐκ stands three times in 4:6 (ἐκ Κάδης on leaf 515, then ἐκ τῶν υἱῶν twice); (bis) is likely the last two, but the print does not say
+judg	theoldtestamenti00unknuoft	516	5	εκ Καδης] εις (A? [εκ A* ᵛⁱᵈ]) Κειδες A	ambiguous: format: εις is the reading of A? with A* ᵛⁱᵈ reading εκ (the bracket inside the parentheses); the parser gives A? an agrees row

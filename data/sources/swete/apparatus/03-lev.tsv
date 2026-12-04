@@ -456,7 +456,7 @@ lev	8:4	233	1	2	{τὴν συναγωγὴν}	8:4	11-12	τὴν συναγωγ�
 lev	8:5	233	2	1	{Μωσῆς}	8:5	3	Μωσῆς	A	substitution		Μωυσης		ok
 lev	8:5	233	2	1	{Μωσῆς}	8:5	3	Μωσῆς	F	substitution		Μωυσης		ok
 lev	8:5	233	2	2	τουτο εστιν 2°	8:5	10-11	τοῦτό ἐστιν	F	omission	om	τουτο εστιν	2°	ok
-lev	8:6-7	233	3	1					A	agrees			plurima abscissa in	no-lemma
+lev	8:6-7	233	3	1					A	remark			plurima abscissa in	no-lemma
 lev	8:7	233	4	1	αυτους (bis)	8:7	3	αὐτοὺς	B*	agrees				ok
 lev	8:7	233	4	1	αυτους (bis)	8:7	8	αὐτοὺς	B*	agrees				ok
 lev	8:7	233	4	1	αυτους (bis)	8:7	3	αὐτοὺς	A	agrees				ok
@@ -495,7 +495,7 @@ lev	8:15	233	11	4	{ἐκαθάρισεν}	8:15	21	ἐκαθάρισεν	A	substi
 lev	8:15	233	11	4	{ἐκαθάρισεν}	8:15	21	ἐκαθάρισεν	F	substitution		εκαθερισεν		ok
 lev	8:15	233	11	5	{τὸ αἷμα ἐξέχεεν}	8:15	25-27	τὸ αἷμα ἐξέχεεν	A	transposition		εξεχεεν το αιμα		ok
 lev	8:15	233	11	6	επ	8:15	38	ἐπ᾽	A	substitution		περι		ok
-lev	8:16	233	12	1					A	agrees			plurima abscissa in	no-lemma
+lev	8:16	233	12	1					A	remark			plurima abscissa in	no-lemma
 lev	8:16	233	12	2	παν το στεαρ	8:16	4-6	πᾶν τὸ στέαρ	A	omission	om	το	(?)	ok
 lev	8:16	233	12	2	παν το στεαρ	8:16	4-6	πᾶν τὸ στέαρ	F	omission	om	το		ok
 lev	8:16	234	1	1	λοβον απο	8:16	12-13	λοβὸν ἀπὸ	Bᵃᵇ	substitution		τον λ. τον απο		ok
@@ -654,7 +654,7 @@ lev	10:12	238	3	1	το θυσιαστηριον	10:12	29-30	τὸ θυσιαστ
 lev	10:13	238	4	1	{φάγεσθε}	10:13	2	φάγεσθε	B*	substitution		αγεσθε		ok
 lev	10:13	238	4	1	{φάγεσθε}	10:13	2	φάγεσθε	Bᵃᵇ	agrees		φ	superscr	ok
 lev	10:13	238	4	2	αιωνιον	10:13	8	αἰώνιον	A	omission	om	αιωνιον		ok
-lev	10:14	238	5	1	{ἀφαιρέματος φάγεσθε}	10:14	10-11	ἀφαιρέματος φάγεσθε	F	substitution		...τος· φαγεσθε		ok
+lev	10:14	238	5	1	{ἀφαιρέματος φάγεσθε}	10:14	10-11	ἀφαιρέματος φάγεσθε	F	punctuation		...τος· φαγεσθε		ok
 lev	10:14	238	5	2	του σωτηριου	10:14	38-39	τοῦ σωτηρίου	F	substitution		των σωτηριων		ok
 lev	10:14	238	5	3	των υιων Ι̅η̅λ̅	10:14	40-42	τῶν υἱῶν Ἰσραήλ.	A*	omission	om	των υιων Ι̅η̅λ̅		ok
 lev	10:14	238	5	3	των υιων Ι̅η̅λ̅	10:14	40-42	τῶν υἱῶν Ἰσραήλ.	Aᵃ	agrees			hab sup ras	ok
@@ -1186,7 +1186,7 @@ lev	15:10	252	2	1	απτομενος	15:10	4	ἁπτόμενος	F	addition	+	α
 lev	15:10	252	2	2	οσα εαν	15:10	5-6	ὅσα ἐὰν	A	substitution		οσ εαν		ok
 lev	15:10	252	2	2	οσα εαν	15:10	5-6	ὅσα ἐὰν	F	substitution		οσα αν		ok
 lev	15:10	252	2	3	ακαθαρτος 1°	15:10	10	ἀκάθαρτος	F*	substitution		ακαθαρτον		ok
-lev	15:10	252	2	3	ακαθαρτος 1°	15:10	10	ἀκάθαρτος	F¹ ᵛⁱᵈ	substitution		-τος		ok
+lev	15:10	252	2	3	ακαθαρτος 1°	15:10	10	ἀκάθαρτος	F¹ ᵛⁱᵈ	agrees		-τος		ok
 lev	15:11	252	3	1	εαν	15:11	3	ἐὰν	F	substitution		αν		ok
 lev	15:11	252	3	2	τας χειρας	15:11	8-9	τὰς χεῖρας	F	addition	+	αυτου		ok
 lev	15:11	252	3	3	νενιπται	15:11	11	νένιπται,	F	substitution		νιπτεται		ok
@@ -2163,6 +2163,9 @@ lev	25:32	275	5	1	αι	25:32	2	αἱ	F	omission	om	αι		ok
 lev	25:32	275	5	2	{Λευειτῶν}	25:32	5	Λευειτῶν,	Bᵇ	substitution		Λευιτων	(item 33 et infra)	ok
 lev	25:32	275	5	2	{Λευειτῶν}	25:32	5	Λευειτῶν,	A	substitution		Λευιτων	(item 33 et infra)	ok
 lev	25:32	275	5	2	{Λευειτῶν}	25:32	5	Λευειτῶν,	F¹⁽ᵐᵍ⁾	substitution		Λευιτων	(item 33 et infra)	ok
+lev	25:33	275	5	2	{Λευειτῶν}				Bᵇ	substitution		Λευιτων	(item 33 et infra)	ambiguous
+lev	25:33	275	5	2	{Λευειτῶν}				A	substitution		Λευιτων	(item 33 et infra)	ambiguous
+lev	25:33	275	5	2	{Λευειτῶν}				F¹⁽ᵐᵍ⁾	substitution		Λευιτων	(item 33 et infra)	ambiguous
 lev	25:32	275	5	2	{Λευειτῶν}	25:32	5	Λευειτῶν,	F*	omission	om			ok
 lev	25:32	275	5	3	{αὐτῶν κατασχέσεως}	25:32	9-10	αὐτῶν κατασχέσεως,	F	transposition		κατασχεσεως αυτων		ok
 lev	25:32	275	5	4	{Λευείταις}	25:32	16	Λευείταις·	Bᵇ	substitution		Λευιταις		ok
@@ -2369,8 +2372,8 @@ lev	27:9	280	10	1	δω	27:9	15	δῷ	B	substitution		δη		ok
 lev	27:9	280	10	1	δω	27:9	15	δῷ	A	substitution		δη		ok
 lev	27:10	280	11	1	πονηρον καλω	27:10	7-8	πονηρὸν καλῷ·	F	substitution		πονηρω καλον		ok
 lev	27:10	280	11	2	{ἀλλάξῃ}	27:10	12	ἀλλάξῃ	F*	substitution		αλλαξης		ok
-lev	27:10	280	11	2	{ἀλλάξῃ}	27:10	12	ἀλλάξῃ	F¹?	substitution		-ξη		ok
-lev	27:10	280	11	2	{ἀλλάξῃ}	27:10	12	ἀλλάξῃ	Fᵇ?	substitution		-ξη		ok
+lev	27:10	280	11	2	{ἀλλάξῃ}	27:10	12	ἀλλάξῃ	F¹?	agrees		-ξη		ok
+lev	27:10	280	11	2	{ἀλλάξῃ}	27:10	12	ἀλλάξῃ	Fᵇ?	agrees		-ξη		ok
 lev	27:10	280	11	3	αγια	27:10	21	ἅγια.	A	substitution		αγιον		ok
 lev	27:10	280	11	3	αγια	27:10	21	ἅγια.	F	substitution		αγιον		ok
 lev	27:11	280	12	1	{προσφέρεται}	27:11	9	προσφέρεται	A	substitution		προσφερετε		ok
