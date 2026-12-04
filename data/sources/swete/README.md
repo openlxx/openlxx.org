@@ -1008,6 +1008,35 @@ More (wave 8, tooling round 10):
   reading, `(※ 87)` or `(superscr ÷ 87)`, is a mark on 87's one row (its
   place among the words is not kept).
 
+More (wave 9, tooling round 11):
+
+- `codd`, all the manuscripts, is a witness (Ps Sol 18:4 `{υἱοὺς} υιον
+  codd`), and passes the collated check as the text's manuscript does;
+- a word with a stroke after it, then a siglum, is a reading when its
+  final ν is barred (Ezek 44:15 `εφυλαξᾱ| Q`) or its words stand in an
+  order of their own (41:7 `κατα το προσθεμα των πλευρω| Q`); a
+  manuscript breaks off inside a word (a remark, round 7) only after the
+  lemma's own first words (`την Γα| B`);
+- `+` set close after lower-case sigla is its own token (Ps Sol 10:1 `τω
+  Σαλομων chilpv+ψαλμος ι′ i`), as round 9 did after capitals;
+- `(?Γ)` set close is read as the spaced `(? Γ)`: a doubtful remark row of
+  Γ (Ezek 39:7 `om εν 2° A (?Γ)`), no longer a mark on the reading before;
+- where a lemma's match is ambiguous with case ignored, its case decides
+  if that leaves the places: Swete's capital says which word he means in
+  `λέγει κύριος Κύριος` (`Κυριος]`, `κυριος]`). A capital in the lemma
+  matches only a capital; a lower-case lemma word anything but a
+  capitalized nomen sacrum (Κύριος, Θεός), since our text capitalizes a
+  sentence or a speech (Judg 18:6 `εἶπεν Πορεύεσθε` stays ambiguous); a
+  word that begins a sentence matches either;
+- `deest tit in m` and `(deest tit in m)`, a witness lacking the whole
+  title (Ps Sol 2:1, 4:1, ... 18:1), is a `title` row with no lemma, never
+  pinned to the note's word;
+- `rurs extinx` before a witness is that hand's remark (Jer 30:4
+  `superscr σου ℵᶜ·ᵃ rurs extinx ℵᶜ·ᵇ`: ℵᶜ·ᵃ writes σου above, ℵᶜ·ᵇ
+  strikes it out again), and Origen's sign after a reading's witnesses,
+  before words with a witness of their own, starts their reading (`※
+  διερευσε ... Qᵐᵍ`: the ※ is Qᵐᵍ's).
+
 **A note printed across two leaves** (josh 19:2-6, 19:18-21, 19:35-38;
 none in waves 1-3) is written whole on the leaf where it begins, on its
 verse line there, and left out of the next leaf's file. The next leaf logs

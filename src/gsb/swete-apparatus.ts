@@ -179,10 +179,14 @@ const siglaOf = (lower: boolean): Sigla => {
   const all = siglaRx(lower);
   return {
     lower,
-    is: (t) => all.test(t) && !NOT_GREEK_WITNESS.test(t),
-    split: (t) => (t.match(one) ?? []).flatMap(hands),
+    // (round 11) `codd`, all the manuscripts, is a witness too (Ps Sol 18:4
+    // `{υἱοὺς} υιον codd`)
+    is: (t) => t === CODD || (all.test(t) && !NOT_GREEK_WITNESS.test(t)),
+    split: (t) => (t === CODD ? [t] : (t.match(one) ?? []).flatMap(hands)),
   };
 };
+/** `codd`: all the manuscripts Swete collates, a witness (round 11). */
+const CODD = "codd";
 
 /** Swete's raised Latin words in a siglum (iam, ante, antea, salt, vix, comm, ...). */
 const RAISED_LATIN = "(?:ⁱᵃᵐ|ᵃⁿᵗᵉᵃ?|ˢᵃˡᵗ|ᵛⁱˣ|ᶜᵒᵐᵐ|ᵗˣᵗ|ᵖᵒˢᵗᵉᵃ|ⁿⁱˢⁱ|ᵉᵗ)(?!\\p{Lm})";
@@ -601,7 +605,9 @@ function readings(
     if (j >= toks.length || !witnessAt(toks, j, sg)) return false;
     let k = j + 1;
     while (k < toks.length && /^[a-z]+\.?$/u.test(toks[k])) k++;
-    return toks.slice(i, k).some((t) => LACUNA.test(t));
+    // (round 11: or a hand that undoes another's again, Jer 30:4 `superscr
+    // σου ℵᶜ·ᵃ rurs extinx ℵᶜ·ᵇ`)
+    return toks.slice(i, k).some((t) => LACUNA.test(t) || t === "extinx");
   };
   // `... (sed in ι parva ras latet inferius)` after a witness, with no
   // witness after: one remark of that witness (round 8: `Σαρ. B¹ ᵃ ᵛⁱᵈ sed
@@ -937,8 +943,13 @@ function readings(
       // that witness's remark
       // (`Ιεμενι A hiat R`: R lacks the text, a reading of its own)
       const lacks = ended && lacunaRun(i);
+      // (round 11) Origen's sign after a reading's witnesses, before words
+      // with a witness of their own, starts their reading (Jer 30:4 `...
+      // ℵᶜ·ᵇ ※ διερευσε ... Qᵐᵍ`)
+      const signed = ended && SIGN.test(t) && GREEK.test(toks[i + 1] ?? "") && ownWitness(i + 1);
       const own =
         lacks ||
+        signed ||
         (ended &&
           /^[a-z]+\.?$/u.test(t) &&
           !["et", "sed", "hab", "corr", "sine", "bis", "ter", "item", "ita"].includes(t) &&
@@ -1130,6 +1141,12 @@ function pieces(text: string, sg: Sigla): string[] {
     .replace(/(?<=[A-Z𝐴-𝑍ℵΓΔΘΛΠ¹²³*?\p{Lm}]):(?=\s|$)/gu, " :")
     // (and lower-case sigla, Ps Sol 8:3 `ειπον chlmpv: item 7`, round 10)
     .replace(/(?<=\s[chilmprv]+):(?=\s|$)/gu, (m) => (sg.lower ? " :" : m))
+    // (round 11) and `+` set close after them, Ps Sol 10:1 `τω Σαλομων
+    // chilpv+ψαλμος ι′ i`, as round 9 did after capitals
+    .replace(/(?<=\s[chilmprv]+)\+(?=\p{Script=Greek})/gu, (m) => (sg.lower ? " +" : m))
+    // (round 11) a doubt set close in parentheses, Ezek 39:7 `(?Γ)`, as the
+    // spaced `(? R)`
+    .replace(/\(\?([^()\s]+)\)/gu, (m, x: string) => (sg.is(x) ? `(? ${x})` : m))
     // (but not a stroke inside a word after its capital, 4:10-11 `Εσδ εν
     // A|ραβωθ`: one capital, then a word, and no lemma after it)
     .replace(
@@ -1683,6 +1700,7 @@ const textMs = (book: string, at: number): readonly string[] =>
 
 /** A witness's manuscript: `Bᵃᵇ` B, `ℵᶜ·ᵃ` ℵ, `𝐷ˢⁱˡ` D, `87ᵛⁱᵈ` 87. */
 const manuscript = (w: string) => {
+  if (w === CODD) return w;
   const m = /^(?:[0-9]{2,3}|.)/u.exec(w)?.[0] ?? "";
   const cp = m.codePointAt(0) ?? 0;
   return cp >= 0x1d434 && cp <= 0x1d44d ? String.fromCharCode(65 + cp - 0x1d434) : m;
@@ -1713,6 +1731,7 @@ export function uncollated(book: string, file: ApparatusFile): string[] {
     const at = refAt(e.ref);
     const text = textMs(book, at);
     const ok = (ms: string) =>
+      ms === CODD ||
       text.includes(ms) ||
       (margin !== null
         ? margin.includes(ms)
@@ -1892,7 +1911,9 @@ export function matchLemma(
   words: readonly string[],
   times = 1
 ): { spans: [number, number][] } | { fail: "unmatched" | "ambiguous"; candidates: number } {
-  const first = matchSpans(lemma, words, times);
+  const first = caseDecides(matchSpans(lemma, words, times), () =>
+    matchSpans(lemma, words, times, false, true)
+  );
   // (a gap ending in one word and its place, where the nearest end is not
   // that place: exod 29:9-10 `{αἰῶνα ... μαρτυρίου 2°}`, every end counted)
   const m =
@@ -1913,11 +1934,39 @@ export function matchLemma(
   return matchSpans([...lemma.slice(0, k + 1), "...", ...lemma.slice(k + 1)], words, times);
 }
 
+/**
+ * (round 11) Where a case-blind match is ambiguous, the match with case
+ * (CASED) if that finds the places: Swete marks with the lemma's capital
+ * which word he means (Ezek `λέγει κύριος Κύριος`: `Κυριος]`, `κυριος]`).
+ */
+function caseDecides(
+  m: ReturnType<typeof matchSpans>,
+  cased: () => ReturnType<typeof matchSpans>
+): ReturnType<typeof matchSpans> {
+  if (!("fail" in m) || m.fail !== "ambiguous") return m;
+  const c = cased();
+  return "fail" in c ? m : c;
+}
+
+/**
+ * Whether lemma word L can be WORDS[J] by its case: a capital in the lemma
+ * only a capital; a lower-case lemma word anything but a capitalized nomen
+ * sacrum (`Κύριος`, `Θεός`), since Swete prints his lemmas in lower case and
+ * our text capitalizes a sentence or a speech (`εἶπεν Πορεύεσθε`). A word
+ * that begins a sentence (the verse's first, or after a point) is either.
+ */
+const sameCase = (l: string, words: readonly string[], j: number) => {
+  const upper = (w: string) => /^[^\p{L}]*\p{Lu}/u.test(w);
+  if (j === 0 || /[.;·]$/u.test(words[j - 1])) return true;
+  return upper(l) ? upper(words[j]) : !upper(words[j]) || !SACRA.test(bare(words[j]));
+};
+
 function matchSpans(
   lemma: readonly string[],
   words: readonly string[],
   times: number,
-  allEnds = false
+  allEnds = false,
+  cased = false
 ): { spans: [number, number][] } | { fail: "unmatched" | "ambiguous"; candidates: number } {
   // (a Latin remark in the lemma, `παντος sup ras Aᵃ]`, is skipped too)
   // Dots against a word are a gap here: `...ην αυτης` (a gap, then ην),
@@ -1942,7 +1991,8 @@ function matchSpans(
     else toks.push(t);
   }
   const gap = toks.findIndex((t) => isGap(t));
-  if (occs.length === 0 && toks.filter(isGap).length > 1) return gapsSpans(toks, words, times);
+  if (occs.length === 0 && toks.filter(isGap).length > 1)
+    return gapsSpans(toks, words, times, cased);
   const head = gap < 0 ? toks : toks.slice(0, gap);
   const tail = gap < 0 ? [] : toks.slice(gap + 1);
   const lasts = occs.every(([k]) => k === toks.length - 1) ? occs.map(([, n]) => n) : [];
@@ -1954,7 +2004,7 @@ function matchSpans(
   const at = (part: readonly string[], i: number) =>
     part.length > 0 &&
     i + part.length <= words.length &&
-    part.every((l, k) => wordMatches(l, words[i + k]));
+    part.every((l, k) => wordMatches(l, words[i + k]) && (!cased || sameCase(l, words, i + k)));
   const spans: [number, number][] = [];
   for (let i = 0; i < words.length; i++) {
     if (!at(head, i)) continue;
@@ -1977,7 +2027,10 @@ function matchSpans(
     const pos = ([a, b]: [number, number], k: number) =>
       gap < 0 || k < gap ? a + k : b - (toks.length - 1 - k);
     const nth = (k: number, p: number) =>
-      words.slice(0, p).filter((w) => wordMatches(toks[k], w)).length;
+      words
+        .slice(0, p)
+        .filter((w, j) => wordMatches(toks[k], w) && (!cased || sameCase(toks[k], words, j)))
+        .length;
     // Or of the words before it, from the start of its part of the lemma.
     const phrase = (k: number, p: number) => {
       const s = gap < 0 || k < gap ? 0 : gap + 1;
@@ -2006,7 +2059,8 @@ function matchSpans(
 function gapsSpans(
   toks: readonly string[],
   words: readonly string[],
-  times: number
+  times: number,
+  cased: boolean
 ): { spans: [number, number][] } | { fail: "unmatched" | "ambiguous"; candidates: number } {
   const parts = toks
     .join(" ")
@@ -2015,7 +2069,7 @@ function gapsSpans(
   const at = (part: readonly string[], i: number) =>
     part.length > 0 &&
     i + part.length <= words.length &&
-    part.every((l, k) => wordMatches(l, words[i + k]));
+    part.every((l, k) => wordMatches(l, words[i + k]) && (!cased || sameCase(l, words, i + k)));
   const spans: [number, number][] = [];
   for (let i = 0; i < words.length; i++) {
     if (!at(parts[0], i)) continue;
@@ -2058,7 +2112,7 @@ export type Kind =
 // letters wrong), `ord sequitur`, `anteponit` (verses in another order:
 // those are `transposition`))
 const REMARK =
-  /^(?:adnot|hiat|adscr\.?|ind|deesse|desiderantur|evan|uncis|supersunt|inst|retractavit|adpinx(?:it)?\.?|perier|abscissa|mutila|apicem|passum|linearum|improb|aliq|Stich|deest|latet|coep|unc|dist|penitus)$/u;
+  /^(?:adnot|hiat|adscr\.?|ind|deesse|desiderantur|evan|uncis|supersunt|inst|retractavit|adpinx(?:it)?\.?|perier|abscissa|mutila|apicem|passum|linearum|improb|aliq|Stich|deest|latet|coep|unc|dist|penitus|extinx)$/u;
 /** Latin words that say the witness has our text: over an erasure, written over, above the line. */
 const WRITTEN = /\b(?:ras|rescr|superscr)\b/u;
 
@@ -2166,8 +2220,15 @@ function kindOf(lemma: readonly string[], given: Reading): Kind {
   // (round 7) a manuscript that breaks off inside a word (2 Kgdms `την Γα|
   // B`, `Γαλααδει||... B`): its last word a stroke after the start of ours
   const end = read.words.at(-1) ?? "";
+  // (round 11: but a word with its final ν barred is whole, Ezek 44:15
+  // `εφυλαξᾱ| Q`, and words in an order of their own are a reading, 41:7
+  // `κατα το προσθεμα των πλευρω| Q`: it breaks off only after the lemma's
+  // own first words)
+  const before = read.words.slice(0, -1).filter((w) => w !== "|" && !isGap(w));
   if (
     /\|(?:\||\.{2,}|…)*$/u.test(end) &&
+    !/[̄̅]/u.test(end.normalize("NFD")) &&
+    before.every((w, k) => lemma[k] !== undefined && sameWord(w, lemma[k])) &&
     !read.marks.some((m) => WRITTEN.test(m)) &&
     bare(end).length > 0 &&
     lemma.some((l) => bare(l).length > bare(end).length && bare(l).startsWith(bare(end)))
@@ -2575,6 +2636,13 @@ export function apparatusRows(
             Math.max(1, ...placed, ...Object.entries(TIMES).map(([m, n]) => (has(m) ? n : 0)));
           // `F (2°)`: this witness reads at one of the places only.
           const only = r?.marks.find((m) => /^\([0-9]+°\)$/.test(m));
+          // (round 11) a witness that lacks the whole title, Ps Sol 2:1
+          // `(deest tit in m)`: a remark on the title, never on the lemma's word
+          const titled =
+            r !== null &&
+            r.words.length === 0 &&
+            r.marks.includes("tit") &&
+            r.marks.some((m) => /^(?:deest|desunt|om)$/u.test(m));
           const row = (printed: Status, span: [number, number] | null, as: Kind = kind) => {
             // (a note whose witness Swete leaves unstated: one row, no witness)
             const st =
@@ -2642,7 +2710,8 @@ export function apparatusRows(
               String(leaf),
               String(e.line),
               String(i + 1),
-              note.ours ? "{" + note.lemma.join(" ") + "}" : note.lemma.join(" "),
+              // (a remark on the whole title has no lemma of its own, round 11)
+              titled ? "" : note.ours ? "{" + note.lemma.join(" ") + "}" : note.lemma.join(" "),
               cref,
               cwords,
               span === null ? "" : ws.slice(span[0] - 1, span[1]).join(" "),
@@ -2663,7 +2732,7 @@ export function apparatusRows(
             ]);
             status.push(st);
           };
-          if (ref === "inscr" || ref === "subscr") return row("title", null);
+          if (ref === "inscr" || ref === "subscr" || titled) return row("title", null);
           // (two printings of the number begun on this leaf: not settled)
           if (one === null) return row("ambiguous", null);
           if ((words === undefined || ws.length === 0) && wider !== null)
