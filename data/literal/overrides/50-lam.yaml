@@ -4,23 +4,16 @@
 #   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
 # Lamentations 3-5
 
-- word: "lam.3.12#1"
-  lemma: "Ἥ"
-  tag: "N-PRI"
-  why: "Ἥ: the acrostic letter heading He, not the relative \"Which\" (as the He headings of 1:5, 2:5)."
-- word: "lam.3.12#4"
-  english: "his/its"
-  why: "τόξον αὐτοῦ: no antecedent in the verse; the rules took the letter heading Ἥ (a name, counted masculine) as the owner, \"his bow\". The open form, as before the heading was fixed."
 - word: "lam.3.13#6"
   tag: "N-GSF"
   why: "ἰοὺς φαρέτρας αὐτοῦ: \"missiles of his quiver\", the genitive singular; the accusative plural reading gave \"missiles his/its quivers\"."
-- word: "lam.3.25#2"
+- word: "lam.3.25#1"
   after: "[is]"
   why: "Ἀγαθὸς Κύριος τοῖς ὑπομένουσιν αὐτόν: a verbless clause that does not read without it."
-- word: "lam.3.27#2"
+- word: "lam.3.27#1"
   after: "[it is]"
   why: "Ἀγαθὸν ἀνδρὶ ὅταν ...: a verbless clause, \"Good to man whenever\" does not read."
-- word: "lam.3.27#9"
+- word: "lam.3.27#8"
   english: "his/its"
   why: "ἐν νεότητι αὐτοῦ: the youth of the man (ἀνδρί), not of the yoke, the nearest noun; the open form, not a referent."
 - verse: "lam.3.38"
@@ -37,16 +30,15 @@
 - verse: "lam.3.39"
   why: "Τί γογγύσῃ ἄνθρωπος ζῶν, ἀνὴρ περὶ τῆς ἁμαρτίας αὐτοῦ: ζῶν goes with ἄνθρωπος and ἀνήρ is a second subject in apposition; the rules split the participle from its noun (\"human man murmur living\")."
   literal:
-    - ["Mem.", [1, name, "Μήμ"]]
-    - ["What", 2]
-    - ["shall", [3, murmur, "γογγύζω"]]
-    - ["living", 5]
-    - ["human", 4]
-    - ["murmur,", {cont: 3}]
-    - ["man", 6]
-    - ["concerning", 7]
-    - ["his", 10]
-    - ["sin?", [8, absorbed], 9]
+    - ["What", 1]
+    - ["shall", [2, murmur, "γογγύζω"]]
+    - ["living", 4]
+    - ["human", 3]
+    - ["murmur,", {cont: 2}]
+    - ["man", 5]
+    - ["concerning", 6]
+    - ["his", 9]
+    - ["sin?", [7, absorbed], 8]
 - word: "lam.3.41#2"
   tag: "N-APF"
   why: "ἀναλάβωμεν καρδίας ἡμῶν: the accusative plural object, \"our hearts\", not \"of our heart\"."
@@ -57,11 +49,10 @@
     - ["to squint shut", [1, squint-shut, "καμμύω"]]
     - ["and", 3]
     - ["to be thrust away.", [4, thrust-away, "ἀπωθέω"]]
-    - ["Ain.", [5, name, "Ἄιν"]]
-    - ["You put", 6]
-    - ["us", 7]
-    - ["in [the] midst", 8, [9, midst]]
-    - ["of the peoples,", 10, 11]
+    - ["You put", 5]
+    - ["us", 6]
+    - ["in [the] midst", 7, [8, midst]]
+    - ["of the peoples,", 9, 10]
 - word: "lam.3.48#1"
   tag: "N-APF"
   why: "ἀφέσεις ὑδάτων κατάξει ὁ ὀφθαλμός μου: ἀφέσεις is the object; read as nominative it made \"remissions\" the subject and \"my eye\" the object (wrong actor)."
@@ -72,16 +63,15 @@
 - verse: "lam.3.52"
   why: "πάντες οἱ ἐχθροί μου is the subject of ἐθήρευσαν; past με and the ὡς phrase the rules left it behind (\"they hunted me as sparrow all my enemies\", reading as the object: rule fault, ursinia-vff.70 (5))."
   literal:
-    - ["Tiade.", [1, name, "Τιαδή"]]
-    - ["Hunting", [2, hunt, "θηρεύω"]]
-    - ["all", 7]
-    - ["my", 10]
-    - ["enemies", [8, absorbed], 9]
-    - ["hunted", [3, hunt, "θηρεύω"]]
-    - ["me", 4]
-    - ["as", 5]
-    - ["sparrow", [6, sparrow, "στρουθίον"]]
-    - ["freely,", 11]
+    - ["Hunting", [1, hunt, "θηρεύω"]]
+    - ["all", 6]
+    - ["my", 9]
+    - ["enemies", [7, absorbed], 8]
+    - ["hunted", [2, hunt, "θηρεύω"]]
+    - ["me", 3]
+    - ["as", 4]
+    - ["sparrow", [5, sparrow, "στρουθίον"]]
+    - ["freely,", 10]
 - verse: "lam.3.57"
   why: "ἐν ᾗ σε ἡμέρᾳ ἐπεκαλεσάμην: σε is the object of ἐπεκαλεσάμην, placed inside the relative phrase; the rules left it before \"day\" (\"in which you on day I called upon you said\"). ἡμέρᾳ after ἐν takes no \"on\"."
   literal:
@@ -97,52 +87,47 @@
     - ["you said", 11]
     - ["to me,", 12]
     - ["Do not fear.", 13, 14]
-- word: "lam.4.1#16"
+- word: "lam.4.1#15"
   sense: exit
   why: "ἐπ’ ἀρχῆς πασῶν ἐξόδων: the outlets of the streets, as ἐν ταῖς ἐξόδοις (4:5, 4:8, 4:14), not \"exoduses\"."
-- word: "lam.4.5#1"
-  lemma: "Ἥ"
-  tag: "N-PRI"
-  why: "Ἤ (Swete's accent): the acrostic letter heading He, not ἤ \"or\" (as the He headings of 1:5, 2:5)."
-- word: "lam.4.5#15"
+- word: "lam.4.5#14"
   tag: "N-APF"
   why: "περιεβάλοντο κοπρίας: the accusative plural object, \"threw around dunghills\", not the genitive."
-- word: "lam.4.9#7"
+- word: "lam.4.9#6"
   sense: than
   why: "Καλοὶ ἦσαν οἱ τραυματίαι ῥομφαίας ἢ οἱ τραυματίαι λιμοῦ: better off were the sword's slain than the famine's; ἤ after the positive καλοί is \"than\" (ursinia-vff.69 (5)); \"or\" loses the comparison."
-- word: "lam.4.11#16"
+- word: "lam.4.11#15"
   subject: "he/she/it"
   why: "καὶ κατέφαγεν τὰ θεμέλια αὐτῆς: the fire devours, not the Lord of the clause before; the Greek states no subject, so the open pronoun."
 - verse: "lam.4.14"
   why: "ἐγρήγοροι αὐτῆς, a substantive adjective, is the subject of ἐσαλεύθησαν; the rules gave \"They were shaken wakeful of her/it\" (ursinia-vff.69 (1)). \"[ones]\" supplied as for an article with a participle and no noun."
   literal:
-    - ["Noun.", [1, name, "Νούν"]]
-    - ["Her/its", 4]
-    - ["wakeful [ones]", [3, wakeful, "ἐγρήγορος"]]
-    - ["were shaken", [2, shake, "σαλεύω"]]
-    - ["in", 5]
-    - ["the exits,", 6, [7, exit, "ἔξοδος"]]
-    - ["they were stained", 8]
-    - ["in", 9]
-    - ["blood", 10]
-    - ["in", 11]
-    - ["their", 15]
-    - ["not being able,", [12, infinitive], 13, 14]
-    - ["they touched", 16]
-    - ["their", 18]
-    - ["apparel.", [17, apparel, "ἔνδυμα"]]
-- word: "lam.4.16#13"
+    - ["Her/its", 3]
+    - ["wakeful [ones]", [2, wakeful, "ἐγρήγορος"]]
+    - ["were shaken", [1, shake, "σαλεύω"]]
+    - ["in", 4]
+    - ["the exits,", 5, [6, exit, "ἔξοδος"]]
+    - ["they were stained", 7]
+    - ["in", 8]
+    - ["blood", 9]
+    - ["in", 10]
+    - ["their", 14]
+    - ["not being able,", [11, infinitive], 12, 13]
+    - ["they touched", 15]
+    - ["their", 17]
+    - ["apparel.", [16, apparel, "ἔνδυμα"]]
+- word: "lam.4.16#12"
   tag: "V-2AAI-3P"
   why: "ἔλαβον: third plural, parallel to ἠλέησαν; no first person in the verse."
-- word: "lam.4.20#12"
+- word: "lam.4.20#11"
   lemma: "ὅς"
   tag: "R-GSM"
   english: "of whom"
   why: "οὗ εἴπαμεν Ἐν τῇ σκιᾷ αὐτοῦ: the relative, of the anointed (resumed by αὐτοῦ), not the adverb \"where\" (as exod.5.2#6)."
-- word: "lam.4.21#15"
+- word: "lam.4.21#14"
   subject: ""
   why: "διελεύσεται τὸ ποτήριον Κυρίου: the cup is the stated subject; the rules gave \"he/she/it will go through the cup\", making it the object (ursinia-vff.69 (2))."
-- word: "lam.4.22#13"
+- word: "lam.4.22#12"
   tag: "N-APF"
   why: "ἐπεσκέψατο ἀνομίας σου: the accusative plural object, \"your lawlessnesses\", not \"of your lawlessness\"."
 - word: "lam.5.1#4"
@@ -187,18 +172,11 @@
   sense: formerly
   why: "καθὼς ἔμπροσθεν: the adverb, \"just as formerly\", not the preposition \"ahead of\"."
 # Lamentations 1-2
-# Acrostic letter headings (Lam 1-4; follow this in every chapter): each letter
-# name (Ἄλεφ, Βήθ, ...) is its own lemma, sense name, glossed with the
-# traditional English letter name, and renders as its own sentence with
-# Swete's period ("Aleph."). No [is] or other supplied word is added to it.
-# Swete's He (Ἥ 1:5, 2:5, 3:12; Ἤ 4:5) matches the article/relative and ἤ:
-# override each with (lemma "Ἥ") (tag "N-PRI") (sense name). A heading must
-# never become the subject or object of a neighboring verb: where the rules
-# join it to one (1:1 καὶ εἶπεν Ἄλεφ), fix it so it stands apart (stiff is
-# fine). Headings in mid-verse (2:1 Βήθ) stay where Swete prints them
-# (numbering: ursinia-vff.54).
+# The Hebrew letter headings Swete prints over the stanzas (Ἄλεφ, Βήθ, ...)
+# are not text (owner ruling 2026-12-04, rule 21): they are comments in the
+# page files, so no verse has them and nothing here renders them.
 - verse: "lam.1.1"
-  why: "The Greek preface, then the first heading. (1) καὶ εἶπεν Ἄλεφ.: Ἄλεφ is the acrostic heading, not the subject or object of εἶπεν; the rules gave \"and Aleph said\" (false); written \"and said, Aleph.\" as speech opens after a verb of saying. (2) Ἰερουσαλὴμ ἐρημωθῆναι shares the article τό of the first infinitive: \"Jerusalem's being laid waste\" (rule fault: article not carried across καί, ursinia-vff.67 (5)). (3) ἐκάθισεν Ἰερεμίας κλαίων: the subject moved with its participle, \"Jeremiah sat weeping\" (the rules left \"sat weeping Jeremiah\"). (4) Πῶς ἐκάθισεν μόνη ἡ πόλις ...;: the subject moves into the question like any subject after an interrogative and its verb (\"How did she sit alone the city\" doubled the subject). (5) ἐγενήθη twice: the feminine nominatives χήρα/πεπληθυμμένη and ἄρχουσα give \"she\" (README pronoun rule 2), not the impersonal \"it\"."
+  why: "The Greek preface, then the verse. (1) καὶ εἶπεν Πῶς ...: speech opens after a verb of saying, \"and said, How ...\". (2) Ἰερουσαλὴμ ἐρημωθῆναι shares the article τό of the first infinitive: \"Jerusalem's being laid waste\" (rule fault: article not carried across καί, ursinia-vff.67 (5)). (3) ἐκάθισεν Ἰερεμίας κλαίων: the subject moved with its participle, \"Jeremiah sat weeping\" (the rules left \"sat weeping Jeremiah\"). (4) Πῶς ἐκάθισεν μόνη ἡ πόλις ...;: the subject moves into the question like any subject after an interrogative and its verb (\"How did she sit alone the city\" doubled the subject). (5) ἐγενήθη twice: the feminine nominatives χήρα/πεπληθυμμένη and ἄρχουσα give \"she\" (README pronoun rule 2), not the impersonal \"it\"."
   literal:
     - ["And", 1]
     - ["it came to be", 2]
@@ -219,231 +197,217 @@
     - ["Ierousalem", [20, name, "Ἰερουσαλήμ"]]
     - ["and", 21]
     - ["said,", 22]
-    - ["Aleph.", [23, name, "Ἄλεφ"]]
-    - ["How", 24]
-    - ["did", 25]
-    - ["the city", 27, 28]
-    - ["multiplied", [29, attributive], [30, multiply, "πληθύνω"]]
-    - ["of peoples", 31]
-    - ["sit", {cont: 25}]
-    - ["alone?", [26, alone, "μόνος"]]
-    - ["She came to be", 32]
-    - ["as", 33]
-    - ["widow", 34]
-    - ["multiplied", [35, multiply, "πληθύνω"]]
-    - ["in", 36]
-    - ["nations,", 37]
-    - ["ruling", [38, rule, "ἄρχω"]]
-    - ["in", 39]
-    - ["countries", 40]
-    - ["she came to be", 41]
-    - ["into", 42]
-    - ["tribute.", 43]
-- word: "lam.1.2#16"
+    - ["How", 23]
+    - ["did", 24]
+    - ["the city", 26, 27]
+    - ["multiplied", [28, attributive], [29, multiply, "πληθύνω"]]
+    - ["of peoples", 30]
+    - ["sit", {cont: 24}]
+    - ["alone?", [25, alone, "μόνος"]]
+    - ["She came to be", 31]
+    - ["as", 32]
+    - ["widow", 33]
+    - ["multiplied", [34, multiply, "πληθύνω"]]
+    - ["in", 35]
+    - ["nations,", 36]
+    - ["ruling", [37, rule, "ἄρχω"]]
+    - ["in", 38]
+    - ["countries", 39]
+    - ["she came to be", 40]
+    - ["into", 41]
+    - ["tribute.", 42]
+- word: "lam.1.2#15"
   subject: ""
   before: "[there]"
   sense: exist
   why: "οὐχ ὑπάρχει ὁ παρακαλῶν αὐτήν: existential, \"[there] does not exist the [one] comforting her\" (as 4kgdms.14.26#19, lam.5.3#4); moved, the subject left its object behind, \"the [one] comforting does not belong it\" (ursinia-vff.70 (1))."
-- word: "lam.1.5#1"
-  lemma: "Ἥ"
-  tag: "N-PRI"
-  why: "The acrostic heading He, printed Ἥ, not the relative ἥ (\"Which.\")."
-- word: "lam.1.8#16"
+- word: "lam.1.8#15"
   tag: "V-2AAI-3P"
   why: "ἴδον γὰρ τὴν ἀσχημοσύνην αὐτῆς: πάντες οἱ δοξάζοντες αὐτήν saw her shame; no first person in the verse."
-- word: "lam.1.8#26"
+- word: "lam.1.8#25"
   subject: ""
   why: "καί γε αὐτὴ στενάζουσα καὶ ἀπεστράφη: αὐτή is the stated subject of ἀπεστράφη; no second pronoun."
-- word: "lam.1.7#30"
+- word: "lam.1.7#29"
   subject: ""
   before: "[there]"
   why: "καὶ οὐκ ἦν ὁ βοηθῶν αὐτῇ: existential (as 1:9); moved, the subject left its object behind, \"the [one] helping was not her\" (false)."
-- word: "lam.1.9#25"
+- word: "lam.1.9#24"
   subject: ""
   why: "ἐμεγαλύνθη ἐχθρός: ἐχθρός is the subject; \"he was magnified enemy\" made it a predicate."
 - verse: "lam.1.10"
   why: "ἃ ἐνετείλω μὴ εἰσελθεῖν αὐτά: αὐτά (the nations) is the subject of the infinitive and goes before it; the rules put it inside the verb's particle, \"not to go them in\", as if an object."
   literal:
-    - ["Ioth.", [1, name, "Ἰώθ"]]
-    - ["His", 3]
-    - ["hand", 2]
-    - ["he spread out", [4, spread-out, "ἐκπετάννυμι"]]
-    - ["afflicting", [5, afflict, "θλίβω"]]
-    - ["upon", 6]
-    - ["all", 7]
-    - ["her/its", 10]
-    - ["desired things,", [8, absorbed], [9, desired-thing, "ἐπιθύμημα"]]
-    - ["for", 12]
-    - ["he/she/it saw", 11]
-    - ["nations", 13]
-    - ["having gone in", 14]
-    - ["into", 15]
-    - ["her/its", 18]
-    - ["sanctuary,", [16, absorbed], [17, sanctuary, "ἁγίασμα"]]
-    - ["which", 19]
-    - ["you commanded", [20, command, "ἐντέλλομαι"]]
-    - ["them", 23]
-    - ["not", 21]
-    - ["to go in", 22]
-    - ["into", 24]
-    - ["your", 26]
-    - ["assembly.", 25]
+    - ["His", 2]
+    - ["hand", 1]
+    - ["he spread out", [3, spread-out, "ἐκπετάννυμι"]]
+    - ["afflicting", [4, afflict, "θλίβω"]]
+    - ["upon", 5]
+    - ["all", 6]
+    - ["her/its", 9]
+    - ["desired things,", [7, absorbed], [8, desired-thing, "ἐπιθύμημα"]]
+    - ["for", 11]
+    - ["he/she/it saw", 10]
+    - ["nations", 12]
+    - ["having gone in", 13]
+    - ["into", 14]
+    - ["her/its", 17]
+    - ["sanctuary,", [15, absorbed], [16, sanctuary, "ἁγίασμα"]]
+    - ["which", 18]
+    - ["you commanded", [19, command, "ἐντέλλομαι"]]
+    - ["them", 22]
+    - ["not", 20]
+    - ["to go in", 21]
+    - ["into", 23]
+    - ["your", 25]
+    - ["assembly.", 24]
 - verse: "lam.1.13"
   why: "ὅλην τὴν ἡμέραν ὀδυνωμένην: the participle agrees with με (\"me ... being anguished\"), not with ἡμέραν; the attributive move made \"the whole being anguished day\". Greek order kept."
   literal:
-    - ["Mem.", [1, name, "Μήμ"]]
-    - ["Out of", 2]
-    - ["his", 4]
-    - ["height", 3]
-    - ["he/she/it sent", 5]
-    - ["fire,", 6]
-    - ["in", 7]
-    - ["my", 10]
-    - ["bones", [8, absorbed], [9, bone, "ὀστέον"]]
-    - ["he/she/it brought", [11, bring-down, "κατάγω"]]
-    - ["it", 12]
-    - ["down;", {cont: 11}]
-    - ["he/she/it spread wide", [13, spread-wide, "διαπετάννυμι"]]
-    - ["net", 14]
-    - ["to my", 17]
-    - ["feet,", [15, absorbed], 16]
-    - ["he/she/it turned", 18]
-    - ["me", 19]
-    - ["back", {cont: 18}]
-    - ["into", 20]
-    - ["the behind,", 21, 22]
-    - ["he/she/it gave", 23]
-    - ["me", 24]
-    - ["obliterated,", [25, obliterate, "ἀφανίζω"]]
-    - ["the whole", 27, 26]
-    - ["day", 28]
-    - ["being anguished.", [29, anguish, "ὀδυνάω"]]
+    - ["Out of", 1]
+    - ["his", 3]
+    - ["height", 2]
+    - ["he/she/it sent", 4]
+    - ["fire,", 5]
+    - ["in", 6]
+    - ["my", 9]
+    - ["bones", [7, absorbed], [8, bone, "ὀστέον"]]
+    - ["he/she/it brought", [10, bring-down, "κατάγω"]]
+    - ["it", 11]
+    - ["down;", {cont: 10}]
+    - ["he/she/it spread wide", [12, spread-wide, "διαπετάννυμι"]]
+    - ["net", 13]
+    - ["to my", 16]
+    - ["feet,", [14, absorbed], 15]
+    - ["he/she/it turned", 17]
+    - ["me", 18]
+    - ["back", {cont: 17}]
+    - ["into", 19]
+    - ["the behind,", 20, 21]
+    - ["he/she/it gave", 22]
+    - ["me", 23]
+    - ["obliterated,", [24, obliterate, "ἀφανίζω"]]
+    - ["the whole", 26, 25]
+    - ["day", 27]
+    - ["being anguished.", [28, anguish, "ὀδυνάω"]]
 - verse: "lam.1.15"
   why: "Ἐξῆρεν πάντας τοὺς ἰσχυρούς μου ὁ κύριος: ὁ κύριος is the subject, left behind the object by the rules (\"He/she/it set out all my strong the Lord\", a wrong actor); ἐξῆρεν here is \"removed\" (sense remove), not the setting out of a journey (the form row's set-out). τοῦ συντρίψαι ἐκλεκτούς μου: the possessive goes before its substantive adjective, \"[ones]\" supplied as for article + adjective with no noun (as lam.4.14)."
   literal:
-    - ["Samch.", [1, name, "Σάμχ"]]
-    - ["The lord", 7, 8]
-    - ["removed", [2, remove, "ἐξαίρω"]]
-    - ["all", 3]
-    - ["my", 6]
-    - ["strong [ones]", [4, absorbed], [5, strong, "ἰσχυρός"]]
-    - ["out of [the] midst", 9, [10, midst]]
-    - ["of me,", 11]
-    - ["he/she/it called", 12]
-    - ["upon", 13]
-    - ["me", 14]
-    - ["season", 15]
-    - ["of crushing", [16, infinitive], [17, crush, "συντρίβω"]]
-    - ["my", 19]
-    - ["choice [ones];", 18]
-    - ["vat", 20]
+    - ["The lord", 6, 7]
+    - ["removed", [1, remove, "ἐξαίρω"]]
+    - ["all", 2]
+    - ["my", 5]
+    - ["strong [ones]", [3, absorbed], [4, strong, "ἰσχυρός"]]
+    - ["out of [the] midst", 8, [9, midst]]
+    - ["of me,", 10]
+    - ["he/she/it called", 11]
+    - ["upon", 12]
+    - ["me", 13]
+    - ["season", 14]
+    - ["of crushing", [15, infinitive], [16, crush, "συντρίβω"]]
+    - ["my", 18]
+    - ["choice [ones];", 17]
+    - ["vat", 19]
     - ["[the]"]
-    - ["lord", 22]
-    - ["trod", [21, tread, "πατέω"]]
-    - ["to virgin", [23, virgin, "παρθένος"]]
-    - ["to daughter", 24]
-    - ["of Ioudas,", 25]
-    - ["upon", 26]
-    - ["these", 27]
-    - ["I", 28]
-    - ["weep.", [29, weep, "κλαίω"]]
+    - ["lord", 21]
+    - ["trod", [20, tread, "πατέω"]]
+    - ["to virgin", [22, virgin, "παρθένος"]]
+    - ["to daughter", 23]
+    - ["of Ioudas,", 24]
+    - ["upon", 25]
+    - ["these", 26]
+    - ["I", 27]
+    - ["weep.", [28, weep, "κλαίω"]]
 - verse: "lam.2.15"
   why: "πάντες οἱ παραπορευόμενοι ὁδόν: the participle's object moves with it (rule fault, ursinia-vff.70 (1)); the rules left \"hands way\". πάσης τῆς γῆς lost its genitive \"of\" after εὐφροσύνης (\"gladness all the earth\")."
   literal:
-    - ["Samch.", [1, name, "Σάμχ"]]
-    - ["All", 6]
-    - ["the [ones] going past", 7, 8]
-    - ["way", 9]
-    - ["clapped", [2, clap, "κροτέω"]]
-    - ["upon", 3]
-    - ["you", 4]
-    - ["hands,", 5]
-    - ["they hissed", [10, hiss, "συρίζω"]]
-    - ["and", 11]
-    - ["moved", [12, move, "κινέω"]]
-    - ["their", 15]
-    - ["head", [13, absorbed], 14]
-    - ["upon", 16]
-    - ["the daughter", 17, 18]
-    - ["of Ierousalem;", [19, name, "Ἰερουσαλήμ"]]
-    - ["this", 20]
-    - ["city,", [21, absorbed], 22]
-    - ["they will say,", [23, say, "λέγω"]]
-    - ["crown", 24]
-    - ["of gladness", 25]
-    - ["of all", 26]
-    - ["the earth.", 27, 28]
-- word: "lam.1.12#12"
+    - ["All", 5]
+    - ["the [ones] going past", 6, 7]
+    - ["way", 8]
+    - ["clapped", [1, clap, "κροτέω"]]
+    - ["upon", 2]
+    - ["you", 3]
+    - ["hands,", 4]
+    - ["they hissed", [9, hiss, "συρίζω"]]
+    - ["and", 10]
+    - ["moved", [11, move, "κινέω"]]
+    - ["their", 14]
+    - ["head", [12, absorbed], 13]
+    - ["upon", 15]
+    - ["the daughter", 16, 17]
+    - ["of Ierousalem;", [18, name, "Ἰερουσαλήμ"]]
+    - ["this", 19]
+    - ["city,", [20, absorbed], 21]
+    - ["they will say,", [22, say, "λέγω"]]
+    - ["crown", 23]
+    - ["of gladness", 24]
+    - ["of all", 25]
+    - ["the earth.", 26, 27]
+- word: "lam.1.12#11"
   before: "[there]"
   why: "εἰ ἔστιν ἄλγος: existential; \"if is ache\" does not read."
-- word: "lam.1.17#19"
+- word: "lam.1.17#18"
   after: "[are]"
   why: "κύκλῳ αὐτοῦ οἱ θλίβοντες αὐτόν: a verbless clause that does not read without it."
-- word: "lam.1.22#23"
+- word: "lam.1.22#22"
   after: "[are]"
   why: "πολλοὶ οἱ στεναγμοί μου: a verbless clause; \"because many my groanings\" does not read."
 - word: "lam.2.2#8"
   tag: "N-GSM"
   why: "πάντα τὰ ὡραῖα Ἰακώβ: the genitive, \"all the beautiful [things] of Jacob\", the object of καθεῖλεν; taken as the subject it said \"Jacob took down\" (false)."
-- word: "lam.2.4#29"
+- word: "lam.2.4#28"
   english: "his/its"
   why: "τὸν θυμὸν αὐτοῦ: the fury of the one pouring it out, not of the fire (πῦρ), the nearest noun; the open form."
 - word: "lam.2.5#1"
-  lemma: "Ἥ"
-  tag: "N-PRI"
-  why: "The acrostic heading He, printed Ἥ, not the relative ἥ (\"Which.\")."
-- word: "lam.2.5#2"
   subject: ""
   why: "Ἐγενήθη Κύριος ὡς ἐχθρός: Κύριος is the subject; \"He came to be [the] Lord\" made it a predicate (false)."
-- word: "lam.2.5#7"
+- word: "lam.2.5#6"
   tag: "N-ASM"
-  why: "κατεπόντισεν Ἰσραήλ: Israel is the object, not the subject (as #6)."
-- word: "lam.2.6#25"
+  why: "κατεπόντισεν Ἰσραήλ: Israel is the object, not the subject (as #5)."
+- word: "lam.2.6#24"
   english: "his/its"
   why: "ὀργῆς αὐτοῦ: the wrath of the one provoking, not of the sabbaton (σάββατον), the nearest noun; the open form."
-- word: "lam.2.8#19"
+- word: "lam.2.8#18"
   tag: "N-NSN"
   why: "καὶ ἐπένθησεν τὸ προτείχισμα: the outwork mourned, the subject; read as the object it made the Lord mourn the outwork (false)."
-- word: "lam.2.8#21"
+- word: "lam.2.8#20"
   tag: "N-NSN"
   why: "καὶ τεῖχος ὁμοθυμαδὸν ἠσθένησεν: τεῖχος is the subject."
-- word: "lam.2.17#24"
+- word: "lam.2.17#23"
   tag: "N-ASN"
-  why: "κέρας is the object of ὕψωσεν (as #23)."
-- word: "lam.2.18#13"
+  why: "κέρας is the object of ὕψωσεν (as #22)."
+- word: "lam.2.18#12"
   tag: "N-GSF"
   why: "ἡμέρας καὶ νυκτός: the genitive of time, \"of day and of night\", beside νυκτός; not the accusative plural \"days\"."
-- word: "lam.2.18#21"
+- word: "lam.2.18#20"
   subject: ""
   why: "μὴ σιωπήσαιτο ... ὁ ὀφθαλμός σου: the eye is the stated subject; no second pronoun."
-- word: "lam.2.19#8"
+- word: "lam.2.19#7"
   sense: watch
   why: "εἰς ἀρχὰς φυλακῆς σου: the watches of the night (ἐν νυκτί), not custody."
-- word: "lam.2.19#26"
+- word: "lam.2.19#25"
   english: "the [ones]"
   why: "νηπίων τῶν ἐκλυομένων: the article goes with the infants, persons; \"the [things]\" followed the neuter gender."
-- word: "lam.2.19#32"
+- word: "lam.2.19#31"
   sense: exit
   why: "ἐπ’ ἀρχῆς πασῶν ἐξόδων: the outlets of the streets, as at 4:1, not \"exoduses\". Coordinator, for consistency with the Lam 3-5 range."
-- word: "lam.2.22#10"
+- word: "lam.2.22#9"
   subject: ""
   before: "[there]"
   why: "οὐκ ἐγένοντο ... ἀνασωζόμενος καὶ καταλελειμμένος: existential, \"[there] did not come to be ... escaping and left\"; \"they did not come to be\" named someone."
 - verse: "lam.4.7"
   why: "Ναζειραῖοι: Swete's capital opened speech once the lemma was made lower case (ναζειραῖος, so that the gloss of ναζείρ in Judges 13 is not read as a name; integration pass 2026-11-29): \"They were made pure, Her/its nazeiraioi\". Pinned as generated before."
   literal:
-    - ["Zain.", [1, name, "Ζάιν"]]
-    - ["Her/its", 4]
-    - ["nazeiraioi", [3, nazeiraios, "ναζειραῖος"]]
-    - ["were made pure", [2, make-pure, "καθαριόω"]]
-    - ["beyond", 5]
-    - ["snow,", [6, snow, "χιών"]]
-    - ["they shone", [7, shine, "λάμπω"]]
-    - ["beyond", 8]
-    - ["milk,", 9]
-    - ["they were refined", [10, refine, "πυρόω"]]
-    - ["beyond", 11]
-    - ["stones,", 12]
-    - ["of sapphire", [13, sapphire, "σάπφειρος"]]
-    - ["their", 16]
-    - ["detachment.", [14, absorbed], [15, detachment, "ἀπόσπασμα"]]
+    - ["Her/its", 3]
+    - ["nazeiraioi", [2, nazeiraios, "ναζειραῖος"]]
+    - ["were made pure", [1, make-pure, "καθαριόω"]]
+    - ["beyond", 4]
+    - ["snow,", [5, snow, "χιών"]]
+    - ["they shone", [6, shine, "λάμπω"]]
+    - ["beyond", 7]
+    - ["milk,", 8]
+    - ["they were refined", [9, refine, "πυρόω"]]
+    - ["beyond", 10]
+    - ["stones,", 11]
+    - ["of sapphire", [12, sapphire, "σάπφειρος"]]
+    - ["their", 15]
+    - ["detachment.", [13, absorbed], [14, detachment, "ἀπόσπασμα"]]

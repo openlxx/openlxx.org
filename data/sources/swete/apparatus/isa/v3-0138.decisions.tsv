@@ -1,0 +1,34 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	138	0	ℵAQΓ	image: the margin siglum ℵAQΓ printed at the left of the first line; collated set by hand, the OCR read none
+isa	oldtestgreek00unknuoft	138	2	8:1 τ. καιν. μεγ.] α′ κεφαλιδα μεγαλην σ′ τευχος μεγα Qᵐᵍ	dropped: Aquila and Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	138	3	8:2 + ※ οι γ′ τον ιερεα Qᵐᵍ	dropped: οἱ γ′ (rule 21), from the Ουριαν note; kept Ουριαν BᵇℵAQΓ
+isa	oldtestgreek00unknuoft	138	7	8:6 οι γ′ ομοιως Σιλωα Qᵐᵍ	dropped: οἱ γ′ (rule 21), from the Σιλωαμ note; kept Σιλωαμ AQΓ
+isa	oldtestgreek00unknuoft	138	7	8:6 οι γ′ Ρασιν Qᵐᵍ	dropped: οἱ γ′ (rule 21), from the Ρασσων note
+isa	oldtestgreek00unknuoft	138	7	8:6 (※ θ′ superscr)	dropped: Theodotion (rule 21): the remark after pr that Q marks του with ※ and θ′ written above; kept Ρομελιου] pr του QΓ
+isa	oldtestgreek00unknuoft	138	9	8:8 οι γ′ ομοιως Qᵐᵍ	dropped: οἱ γ′ (rule 21), from the το πλατος note; kept τα πλατη A
+isa	oldtestgreek00unknuoft	138	9	adnot η εβραικη λεξις αντι του μεθ ημ. ο θ̅ς̅ Εμμανουηλ περιεχει ϗ αυθις εν τω τελει...οτι μεθ ημ. ο θ̅ς̅ Εμμανουηλ ειρηται Qᵐᵍ	dropped: Q's margin remark about the Hebrew text (η εβραικη λεξις); ℵᶜ·ᵃ's reading stays (rule 21; owner ruling 2026-12-03, Q2)
+isa	oldtestgreek00unknuoft	138	10	[επακου]σατε...παλιν 1°] pr obelos Bᵃ (non inst Bᵇ)	ambiguous: format: Swete brackets the first letters of the lemma word ([επακου]σατε); the parser reads the note as a whole note in brackets and refuses it: kept as printed, leaf left unstamped
+isa	oldtestgreek00unknuoft	138	1	{ἐπέλθῃ} επελθη ℵᵛⁱᵈ	ambiguous: printed without ], επελθη ℵᵛⁱᵈ, the same as our ἐπέλθῃ (B presumably differs); supplied lemma, the rows say agrees
+isa	oldtestgreek00unknuoft	138	2	{σεαυτῷ}	supplied: printed without ], σαυτω ℵ* σεαυτω ℵᶜ·ᵃ
+isa	oldtestgreek00unknuoft	138	2	{καινοῦ} καινου sub ÷ Q	supplied: printed without ], καινου sub ÷ Q (Q obelizes καινοῦ)
+isa	oldtestgreek00unknuoft	138	2	ℵᶜ,ᵇ	image (4x): printed c,b with a comma (for c.b), as written
+isa	oldtestgreek00unknuoft	138	3	{ἀνθρώπους} ανθρ. sub ÷ Q	supplied: printed without ], ανθρ. sub ÷ Q
+isa	oldtestgreek00unknuoft	138	3	{Οὐρείαν}	supplied: printed without ], Ουριαν BᵇℵAQΓ
+isa	oldtestgreek00unknuoft	138	4	{προσῆλθον}	supplied: printed without ], προσηλθεν ℵAQ
+isa	oldtestgreek00unknuoft	138	4	(de Γ non liq)	ambiguous: format: a remark that Γ is not clear here; the rows give Γ agrees
+isa	oldtestgreek00unknuoft	138	4	{γαστρὶ}	supplied: printed without ], γατρι ℵ*
+isa	oldtestgreek00unknuoft	138	4	(γαστρι ℵ¹, ᶜ·ᵇ)	ambiguous: format: two correctors printed with a comma (ℵ¹, ᶜ·ᵇ); the parser keeps the group as a mark on ℵ*; the correctors get no rows
+isa	oldtestgreek00unknuoft	138	4	{σκύλευσον} rescr σκυλευσο̄ A¹	supplied: printed without ], rescr σκυλευσο̄ A¹ (A¹ rewrote σκύλευσον); bar over the final ο, written with a combining macron
+isa	oldtestgreek00unknuoft	138	5	{λήμψεται}	supplied: printed without ], ληψεται Q
+isa	oldtestgreek00unknuoft	138	5	ας scr ut vid Bᵃ	ambiguous: format: letter correction: Bᵃ wrote ας (the ending of Σαμαρείας), as it seems; the rows give Bᵃ a substitution ας
+isa	oldtestgreek00unknuoft	138	7	{Σειλωὰμ}	supplied: printed without ], Σιλωαμ AQΓ
+isa	oldtestgreek00unknuoft	138	7	{βασιλέα ἐφ᾽ ὑμῶν} βασ. εφ υμ. sub ÷ Q	image (4x): the sign after sub is faint (two dots, the bar barely seen); read ÷ as in the other sub ÷ Q notes; supplied lemma (printed without ])
+isa	oldtestgreek00unknuoft	138	8	{Κύριος ἀνάγει}	supplied: printed without ], αναγει κ̅ς̅ ℵAQΓ, our Κύριος ἀνάγει in the other order
+isa	oldtestgreek00unknuoft	138	8	{βασιλέα}	supplied: printed without ], βασιλεαν ℵ
+isa	oldtestgreek00unknuoft	138	8	Ασσ sup ras 4 fort litt A¹	ambiguous: format: sup ras part-reading: Ασσ of Ἀσσυρίων over an erasure of perhaps 4 letters
+isa	oldtestgreek00unknuoft	138	9	{Ἰουδαίας}	supplied: printed without ], Ιουδεας ℵ
+isa	oldtestgreek00unknuoft	138	9	{συντελέσασθαι}	supplied: printed without ], συντελεσαι A
+isa	oldtestgreek00unknuoft	138	10	{ἐπακούσατε}	supplied: printed without ], επακουσετε AQ
+isa	oldtestgreek00unknuoft	138	10	{ἰσχυκότες ἡττᾶσθε} ισχυκ. ηττασθε sub ÷ Q	supplied: printed without ], ισχυκ. ηττασθε sub ÷ Q (ἡττᾶσθε 2°, after ἰσχυκότες)
+isa	oldtestgreek00unknuoft	138	10	(hab ισχυσηται π. ℵᵃ, ᶜ·ᵇ)	ambiguous: format: two correctors printed with a comma (ℵᵃ, ᶜ·ᵇ); the parser keeps the group as a mark on ℵ*; the correctors get no rows
+isa	oldtestgreek00unknuoft	138	11	(ην ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser keeps the group as a mark on ℵ*; the correctors get no rows

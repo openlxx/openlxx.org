@@ -1,0 +1,12 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	358	12	— Stich 27 BA 24 ℵ 30 RT	ambiguous: format: the stichometry is printed after 91:16's last note with no stroke, so the parser reads it as part of that note: the counts become witnesses (not collated); kept as printed; leaf blocked until the tooling reads it
+ps	oldtestamenting02swet	358	12	post αναγγειλαι distinx ℵᶜ·ᵃ	ambiguous: format: distinx: ℵᶜ·ᵃ puts a stop after ἀναγγεῖλαι (91:16); the rows give ℵᶜ·ᵃ a transposition with no lemma
+ps	oldtestamenting02swet	358	7	υψωθησεται] ωθ sup ras Aᵃ	ambiguous: format: letter correction: Aᵃ wrote ωθ over an erasure in ὑψωθήσεται; the rows give Aᵃ agrees with the remark as a mark
+ps	oldtestamenting02swet	358	7	ελαιω BᵃᵇℵA(?R)T] ελεω B*(?R)	ambiguous: format: (?R) twice: whether R reads ελαιω or ελεω is doubtful; the rows give R no row, only the mark (?R) on the lemma and on B*'s reading
+ps	oldtestamenting02swet	358	8	(και ε, ι sup ras Aᵃ?)	ambiguous: format: letter correction: Aᵃ? wrote και ε and ι over an erasure in A's και εφιδεν; the rows give Aᵃ? agrees with the remark as a mark
+ps	oldtestamenting02swet	358	8	om εν τοις A* (hab Aᵃ?)	ambiguous: lemma: Swete prints om εν τοις with no 1°/2° (image), and 91:12 has ἐν τοῖς twice; left ambiguous
+ps	oldtestamenting02swet	358	10	πεφυτευμενοι (υ 1° sup ras Aᵃ)]	ambiguous: format: letter correction: Aᵃ wrote the first υ over an erasure; the rows give Aᵃ agrees with the remark as a mark
+ps	oldtestamenting02swet	358	10	τ sup ras Aᵃ?	ambiguous: format: letter correction: Aᵃ? wrote τ (of τοῦ) over an erasure; the rows give Aᵃ? agrees with the remark as a mark
+ps	oldtestamenting02swet	358	2	Aᵃ?⁽ᵐᵍ ˢⁱⁿⁱˢᵗʳ⁾	image: (strip, 2x) a? (mg sinistr) raised after A: corrector a, doubtful, in the left margin
+ps	oldtestamenting02swet	358	6	Aᵃ ⁽ᵐᵍ⁾RT	image (4x): a raised after A, then (mg) raised after a thin space, R close
+ps	oldtestamenting02swet	358	3	pr η (? ει) R* ᵛⁱᵈ	image: (strip, 2x) R* reads η, perhaps ει; * then vid raised after R, spaced

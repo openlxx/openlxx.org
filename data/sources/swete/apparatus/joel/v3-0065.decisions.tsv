@@ -1,0 +1,11 @@
+book	scan	leaf	line	text	basis
+joel	oldtestgreek00unknuoft	65	2	(-θατω ℵᶜ·ᵃ postea -θετω)	ambiguous: format: ℵᶜ·ᵃ wrote -θατω (our text), later altered back to -θετω, a hand not named; the parser refuses -θετω as a reading with no witness
+joel	oldtestgreek00unknuoft	65	2	(de Q* non liq)	ambiguous: format: "about Q* it is not clear" (a remark): the rows give Q* agrees, which Swete does not say
+joel	oldtestgreek00unknuoft	65	3	(καταρξε (-ξαι ℵᶜ·ᵇ) αυτων ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: a nested parenthesis and two hands in one superscript (ℵᶜ·ᵃ and ℵᶜ·ᵇ: καταρξε αυτων, ℵᶜ·ᵇ correcting to -ξαι); the parser refuses αυτων as a reading with no witness
+joel	oldtestgreek00unknuoft	65	4	post 18 dist B	ambiguous: format: B divides after verse 18 (a remark, no lemma); the rows take 18 as a siglum
+joel	oldtestgreek00unknuoft	65	6	{καὶ τὰ ὀπίσω ... ἔργα αὐτοῦ}	supplied: printed without ], και τα οπισω...εργα αυτου in mgg et sup ras Aᵃ: the span of 2:20 from καὶ τὰ ὀπίσω to the verse end ἔργα αὐτοῦ
+joel	oldtestgreek00unknuoft	65	7	{συκῆ καὶ ἄμπελος}	supplied: printed without ], αμπελος και συκη AQ: our συκῆ καὶ ἄμπελος in the other order
+joel	oldtestgreek00unknuoft	65	8	κ̅ω̅ θω Q* κ̅ω̅ τω θω̅ Qᵐᵍ ᵛⁱᵈ	image (3x): κω barred whole both times, θω unbarred after Q*, θω̅ with a bar over ω only after Qᵐᵍ, as printed
+joel	oldtestgreek00unknuoft	65	9	{ἅλωνες σίτου}	supplied: printed without ], αλωνεσιτου ℵ*: our ἅλωνες σίτου written as one word
+joel	oldtestgreek00unknuoft	65	10	(improb και ℵᶜ·ᵃ)	ambiguous: format: ℵᶜ·ᵃ marked και as wrong (improb), so reads our text; the rows give ℵᶜ·ᵃ the addition
+joel	oldtestgreek00unknuoft	65	10	η ακρις...η καμπη] adnot Αιγυπτιοι Βαβυλωνιοι Ασσυριοι Ελληνες Ρωμαιοι Qᵐᵍ	image: a Greek scholion in Q margin naming nations beside the four locusts; no version or the Three cited, kept (kind remark)

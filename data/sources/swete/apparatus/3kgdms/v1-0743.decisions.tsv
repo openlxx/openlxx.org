@@ -1,0 +1,4 @@
+book	scan	leaf	line	text	basis
+3kgdms	theoldtestamenti00unknuoft	743	6	τους ιερεις] post τους ins υ A*	ambiguous: format: A* inserts the letter υ after τους (an insertion); the parser reads post ... as a transposition with reading υ
+3kgdms	theoldtestamenti00unknuoft	743	9	om ο 1° A	ambiguous: Swete counts ο unaccented: the first ο of 13:5 is ὃ (matched), the article ὁ is the second; kept as the parser reads it
+3kgdms	theoldtestamenti00unknuoft	743	5	{ἐξ Ἰούδα παρεγένετο}	supplied: A puts παρεγενετο before εξ Ιουδα

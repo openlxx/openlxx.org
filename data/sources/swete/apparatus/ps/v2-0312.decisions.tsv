@@ -1,0 +1,3 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	312	2	— Stich 23 B 24 ℵRᵛⁱᵈ 25 T	ambiguous: format: the stichometry is printed after the psalm's last note with no stroke (as on every Psalms leaf); the parser attaches the counts to the note before as sigla, and the leaf fails the # collated check on them (known tooling bug)
+ps	oldtestamenting02swet	312	3	+ (3) εσκεπασας	image: (strip, 2x) Bᵃᵇ ᵐᵍ ⁱⁿᶠℵRT add our missing verse 3 after μου 2° (the page file has no verse 3: B lacks it); the witnesses inside the addition stay on it as marks

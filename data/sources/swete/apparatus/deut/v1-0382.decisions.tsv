@@ -1,0 +1,12 @@
+book	scan	leaf	line	text	basis
+deut	theoldtestamenti00unknuoft	382	4	pr ϗ ανομησητε Bᵃᵇᵐᵍ	ambiguous: format: printed Bᵃᵇ⁽ᵐᵍ⁾ with mg in superscript parentheses (parser refuses ⁽ ⁾, written Bᵃᵇᵐᵍ); ϗ is the printed καί compendium, kept
+deut	theoldtestamenti00unknuoft	382	7	ν superscr Bᵃ	ambiguous: format: printed [ν superscr] in brackets inside a parenthesis; the parser refuses brackets, written without them
+deut	theoldtestamenti00unknuoft	382	7	Ιορδανην (Bᵃᵐᵍ)]	ambiguous: format: printed Ιορδανην (Bᵃ ᵐᵍ)] with the siglum in parentheses inside the lemma (Bᵃ supplies Ιορδάνην in the margin); rows keep it in the lemma text and give Bᵃ no row
+deut	theoldtestamenti00unknuoft	382	4	Bᵃᵇ⁽ᵐᵍ⁾	image: print restored (#218 tooling round): written Bᵃᵇ⁽ᵐᵍ⁾ as printed
+deut	theoldtestamenti00unknuoft	382	7	[ν superscr] Bᵃ	image: print restored (#218 tooling round): the brackets kept; the parser reads brackets inside a note
+deut	theoldtestamenti00unknuoft	382	7	Ιορδανην (Bᵃ ᵐᵍ)]	image: print restored (#218 tooling round): written (Bᵃ ᵐᵍ) as printed; the parser now gives Bᵃ a row as a lemma witness
+deut	theoldtestamenti00unknuoft	382	2	Bᵃ ᵐᵍ	image (6x): superscripts restored as printed: "a mg" set with a space; wave 1 had Bᵃᵐᵍ
+deut	theoldtestamenti00unknuoft	382	3	Bᵃ ᵐᵍF	image (6x): superscripts restored as printed: "a mg" set with a space; wave 1 had BᵃᵐᵍF
+deut	theoldtestamenti00unknuoft	382	3	F* ᵛⁱᵈ	image (6x): superscripts restored as printed: "* vid" set with a space; wave 1 had F*ᵛⁱᵈ
+deut	theoldtestamenti00unknuoft	382	7	B* ᵛⁱᵈ	image (6x): superscripts restored as printed: "* vid" set with a space; wave 1 had B*ᵛⁱᵈ
+deut	theoldtestamenti00unknuoft	382	9	B* ᵛⁱᵈ	image (6x): superscripts restored as printed: "* vid" set with a space; wave 1 had B*ᵛⁱᵈ

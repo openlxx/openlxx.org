@@ -1,0 +1,6 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	345	6	— Stich 34 Bℵ 36 A 35 RT	ambiguous: format: the stichometry is printed after the psalm's last note with no stroke (as on every Psalms leaf); the parser attaches the counts to the note before as sigla, and the leaf fails the # collated check on them (known tooling bug)
+ps	oldtestamenting02swet	345	5	και ταραχθητ, εις τον αιω sup ras ℵ¹	ambiguous: format: ℵ¹ wrote the words over an erasure, abbreviated (ταραχθητ, αιω) as Swete prints them; the rows give a substitution where it is our text written over an erasure
+ps	oldtestamenting02swet	345	1	πυρος ℵ* (αν. ℵᶜ·ᵃ)	image: (strip, 2x) a speck like a point before the parenthesis, not written
+ps	oldtestamenting02swet	345	8	θ̅υ̅ ℵ* (κ̅υ̅ ℵᶜ·ᵃ)	image: (strip, 2x) the bars run over both letters; the stroke before θεον ζωντα is printed like [
+ps	oldtestamenting02swet	345	0	ℵART	image: margin siglum ℵART

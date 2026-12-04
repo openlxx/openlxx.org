@@ -1,0 +1,9 @@
+book	scan	leaf	line	text	basis
+dan	oldtestgreek00unknuoft	568	0	6:22 om και 3° Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	568	0	6:25 χωραις κ. γλωσσαις Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	568	4	6:28 προς το γενος] adnot (ut vid) προς τους πατερας Syrᵐᵍ	dropped: Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	568	4	6:28 Syr	dropped: Syro-Hexapla, witness beside 87 at ÷ και Δανιηλ...Δαρειου (rule 21)
+dan	oldtestgreek00unknuoft	568	1	{ἀπὸ}	supplied: Swete prints απο|πο 87 with no lemma; the one ἀπὸ of 6:20 is plainly meant (87 repeats πο across a line end)
+dan	oldtestgreek00unknuoft	568	2	{τὰ ὀστᾶ}	supplied: Swete prints τα| τα οστα 87 with no lemma; τὰ ὀστᾶ of 6:24 is plainly meant (87 repeats τα across a line end)
+dan	oldtestgreek00unknuoft	568	3	{προσκυνοῦντες}	supplied: Swete prints προσκυνῦν|τες 87ᵉᵈ (printed edition of 87, accent printed) with no lemma; προσκυνοῦντες of 6:26 is plainly meant
+dan	oldtestgreek00unknuoft	568	4	÷ και Δανιηλ (÷ 87)...Δαρειου 87	ambiguous: format: the obelus is printed at the span start (Syr's) and (÷ 87) after Δανιηλ, where 87 places its own; the parser gives two agrees rows for 87 over the whole span; the place of 87's sign is not expressed

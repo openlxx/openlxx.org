@@ -1178,8 +1178,7 @@ file's "Round 5b" lines after "Round 5"):
   antecedent: αἰών after a preposition (εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ "his
   mercy"), a vocative, a nominative set off by a comma after a second
   person imperative and its pronoun (αἰνεῖτε αὐτόν, ἥλιος καὶ σελήνη·
-  αἰνεῖτε αὐτόν "laud him"), a one-word heading opening the verse (Μήμ.,
-  Δάλεθ.). A masculine adjective or participle with its article and no
+  αἰνεῖτε αὐτόν "laud him"), a one-word heading opening the verse. A masculine adjective or participle with its article and no
   noun is a person (τῷ ἀνόμῳ ... τῶν ὁδῶν αὐτοῦ "his ways"; with a
   genitive or dative article only a listed adjective of persons,
   `PERSON_ADJECTIVES`, since τοῦ, τῷ are also neuter); not after its noun,

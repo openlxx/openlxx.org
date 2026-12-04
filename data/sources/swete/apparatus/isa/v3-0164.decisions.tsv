@@ -1,0 +1,23 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	164	1	ρς (in π̅ρ̅ς̅) sup ras ℵ¹	ambiguous: format: sup ras part-reading: ℵ¹ wrote ρς (in π̅ρ̅ς̅) over an erasure
+isa	oldtestgreek00unknuoft	164	1	π̅ρ̅ς̅ Aᵛⁱᵈ	image: πρς barred, as printed
+isa	oldtestgreek00unknuoft	164	2	{καὶ ἔσται ... πατρὸς αὐτοῦ} και εσται...πατρος αυτου bis scr ℵ* (unc et punct improb 2° ℵᶜ·ᵃ, ᶜ·ᵇ)	supplied: ℵ* writes καὶ ἔσται ... πατρὸς αὐτοῦ twice; the correctors bracket and point the second for deletion
+isa	oldtestgreek00unknuoft	164	2	ℵᶜ·ᵃ, ᶜ·ᵇ	ambiguous: format: written exactly as printed (c.a, c.b with a space); improb inside the remark
+isa	oldtestgreek00unknuoft	164	2	22:24 μεγαλου]+θ′ ※ παντος (sic) σκευος το μικρον απο σκευους των αγανωθ Qᵐᵍ	dropped: Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	164	3	Κυριος] pr κ̅ς̅ Qᵐᵍ	ambiguous: printed with no 1°/2°; κύριος stands twice in 22:25 (λέγει Κύριος σαβαώθ, ὅτι Κύριος ἐλάλησεν); Swete's order points to the first, but the tools do not pick; left reported
+isa	oldtestgreek00unknuoft	164	3	pr εν ℵAQΓ c antecedd coniung BℵA	image: ℵAQΓ prefix εν; BℵA join τῇ ἡμέρᾳ ἐκείνῃ to what precedes (c antecedd coniung); the rows give BℵA the addition too, which the print does not say
+isa	oldtestgreek00unknuoft	164	3	{καὶ ἀφαιρεθήσεται καὶ πεσεῖται} και πεσειται και αφαιρεθησεται ℵ (αφερ.) AQΓ	supplied: a transposition of the two verbs; the spelling (αφερ.) with no siglum stands before AQΓ
+isa	oldtestgreek00unknuoft	164	3	22:25 (θ′ ※ ϗ εξολεθρ. Qᵐᵍ)	dropped: Theodotion (rule 21), from the om και εξολεθρευθησεται note; printed ℵAQ (θ′ ※ ϗ εξολεθρ. Qᵐᵍ) και πεσειται..., kept ℵAQ και πεσειται και αφ. και πεσ. Γ (Γ's own reading)
+isa	oldtestgreek00unknuoft	164	4	tit pr ορασις ιδ′ Qᵐᵍ	ambiguous: format: XXIII tit (the chapter title, in our 23:1) pr ορασις ιδ′ Qmg: ιδ′ is a numeral (section fourteen), not one of the Three; the parser takes tit before pr for a reading with no witness and refuses it, so the leaf does not stamp (kept as printed)
+isa	oldtestgreek00unknuoft	164	4	23:1 α′ αρμα θ′σ′ λημμα Qᵐᵍ	dropped: Aquila, Theodotion, Symmachus (rule 21), from the ρημα note; kept οραμα ℵAQᵐᵍ (hiat Γ)
+isa	oldtestgreek00unknuoft	164	5	ℵᵈ·ᵃ, ᶜ·ᵇ	ambiguous: format: image (4x): superscript "d.a, c.b" after Bᵃᵇ: two hands in one superscript; the rows give both
+isa	oldtestgreek00unknuoft	164	5	23:1 οι γ′ Θαρσεις Qᵐᵍ	dropped: οἱ γ′ (rule 21), after the Καρχηδονος note
+isa	oldtestgreek00unknuoft	164	5	Κιτιαιων] Κητιαιων A Κιτιεων B	ambiguous: B is cited for Κιτιεων where our text (and the page image) prints Κιτιαίων: Swete's text departs from B here; not a page-file error
+isa	oldtestgreek00unknuoft	164	5	de Γ non liq	image: "de Γ non liq" (Γ is not clear), as printed
+isa	oldtestgreek00unknuoft	164	7	ℵⁱᵃᵐ ᵃⁿᵗᵉ ᶜ·ᵃ	ambiguous: format: superscript "iam ante c.a" (a hand before ℵᶜ·ᵃ): Latin inside the siglum's superscript
+isa	oldtestgreek00unknuoft	164	7	μετα B*ᵛⁱᵈ + βολοι Bᵃᵇ ⁽ᵐᵍ⁾	ambiguous: format: letter correction: B* (vid) wrote μετα, Bab added βολοι in the margin; the rows give a substitution and an addition
+isa	oldtestgreek00unknuoft	164	8	+η δε θαλασσα Q* (improb Q¹ ᶠᵒʳᵗ)	ambiguous: format: improb: Q¹ fort marked Q*'s addition for deletion
+isa	oldtestgreek00unknuoft	164	8	Σιδων BᵃAQΓ	image: B with superscript a, as printed
+isa	oldtestgreek00unknuoft	164	11	{ἦν ὑμῶν} υμων ην A	supplied: A reverses ἦν ὑμῶν
+isa	oldtestgreek00unknuoft	164	11	23:7 αυτην]+θ′ ※ απαξουσιν αυτην οι ποδες αυτης πορρωθεν εις παροικιαν Qᵐᵍ	dropped: Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	164	12	αρχοντες] pr οι ℵ + ※ Χανααν Qᵐᵍ	image: Qmg's addition under the asterisk names none of the Three: kept

@@ -1,0 +1,15 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	332	9	— Stich 24 B 22 ℵ 20 R 23 T	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	332	1	{φωτίζεις} φωτισεις R	supplied: printed with no ]; the one φωτίζεις of 75:5
+ps	oldtestamenting02swet	332	7	{ἐνκατάλιμμα} ενκαταλειμμα Bᵃᵇ (εγκαταλειμμα B¹?)	supplied: printed with no ]; the one ἐνκατάλιμμα of 75:11
+ps	oldtestamenting02swet	332	7	{ἑορτάσει} εορταση T	supplied: printed with no ]; the one ἑορτάσει of 75:11
+ps	oldtestamenting02swet	332	8	{Κυρίῳ τῷ θεῷ} τω κ̅ω̅ θ̅ω̅ ℵ* (κ̅ω̅ τω θ̅ω̅ ℵᶜ·ᵃ)	supplied: printed with no ]; ℵ* puts τω before κω, so the lemma is the span Κυρίῳ τῷ θεῷ of 75:12
+ps	oldtestamenting02swet	332	8	{οἴσουσιν} οισωσιν T	supplied: printed with no ]; the one οἴσουσιν of 75:12
+ps	oldtestamenting02swet	332	9	{βασιλεῦσι} βασιλευσιν T	supplied: printed with no ]; the one βασιλεῦσι of 75:13
+ps	oldtestamenting02swet	332	10	{Ἰδιθούμ} Ιδιθουν ℵ	supplied: printed with no ]; the one Ἰδιθούμ of the title (76:1)
+ps	oldtestamenting02swet	332	10	{τῷ Ἀσὰφ ψαλμός} ψαλμος τω Ασαφ T	supplied: printed with no ]; T puts ψαλμος first, so the lemma is the span τῷ Ἀσὰφ ψαλμός of the title
+ps	oldtestamenting02swet	332	13	{εὐφράνθην} ηυφρανθην T	supplied: printed with no ]; the one εὐφράνθην of 76:4
+ps	oldtestamenting02swet	332	13	{ὠλιγοψύχησεν} ολιγοψυχησεν T	supplied: printed with no ]; the one ὠλιγοψύχησεν of 76:4
+ps	oldtestamenting02swet	332	11	om και η Bᵇ (inst prius) ℵT	ambiguous: format: (inst prius) is a Latin remark on Bᵇ (it retraced the words first); the rows give Bᵇ the omission with the remark as a mark
+ps	oldtestamenting02swet	332	4	R + τοτε	image (4x): + spaced on both sides
+ps	oldtestamenting02swet	332	6	Bᵃᵇ ᵐᵍ ℵᶜ·ᵃRT	image: (strip, 2x) ab and mg raised and spaced

@@ -1,0 +1,10 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	331	8	— Stich 20 BℵR 24 T	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	331	6	πληρης ℵᶜ·ᵃ (mox ipse restit -ρες) R	ambiguous: format: ℵᶜ·ᵃ wrote πληρης and then restored -ρες itself (as with ipse rursus del); the rows give ℵᶜ·ᵃ a substitution with the remark as a mark, not its final agreement
+ps	oldtestamenting02swet	331	1	{εὐθύτητας} ευθυτητα R	supplied: printed with no ]; the one εὐθύτητας of 74:3
+ps	oldtestamenting02swet	331	2	{ἐστερέωσα} στερεωσα R	supplied: printed with no ]; the one ἐστερέωσα of 74:4
+ps	oldtestamenting02swet	331	3	{παρανομοῦσιν} παρανομουσι ℵ	supplied: printed with no ]; the one παρανομοῦσιν of 74:5
+ps	oldtestamenting02swet	331	6	{ἔκλινεν} εκκλινεν R	supplied: printed with no ]; the one ἔκλινεν of 74:9
+ps	oldtestamenting02swet	331	9	{τῷ Ἀσάφ} του Ασαφ R	supplied: printed with no ]; the one τῷ Ἀσάφ of the title (75:1)
+ps	oldtestamenting02swet	331	11	{Σιών} Σειων T	supplied: printed with no ]; the one Σιών of 75:3
+ps	oldtestamenting02swet	331	4	pr ϗ ℵᶜ·ᵃT	image: (strip, 2x) the και compendium ϗ, printed

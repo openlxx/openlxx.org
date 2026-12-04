@@ -1,0 +1,10 @@
+book	scan	leaf	line	text	basis
+zeph	oldtestgreek00unknuoft	90	8	(διοτι ℵᶜ·ᵃ postea οτι)	ambiguous: format: ℵᶜ·ᵃ restored διοτι, then (postea) οτι again; the parser refuses the Greek after postea as a reading with no witness, so the leaf does not stamp (kept as printed)
+zeph	oldtestgreek00unknuoft	90	10	(-σετε ℵᶜ·ᵃ -σεται ℵᶜ·ᵇ postea εσται revoc)	ambiguous: format: ℵᶜ·ᵃ -σετε, ℵᶜ·ᵇ -σεται (our text), afterwards εσται recalled; the parser refuses the Greek after postea as a reading with no witness, so the leaf does not stamp (kept as printed)
+zeph	oldtestgreek00unknuoft	90	6	ℵ* ᶜ·ᵃ ⁽ᵛⁱᵈ⁾	image (4x): superscript c.a (vid) spaced after ℵ*, as printed: two hands (ℵ* and ℵᶜ·ᵃ), the rows give both
+zeph	oldtestgreek00unknuoft	90	10	ℵ¹ ᶜ·ᵃ,ᶜ·ᵇ	ambiguous: format: image (4x): two hands in one superscript (1 c.a, c.b); the rows give ℵ¹ with ᶜ·ᵃ,ᶜ·ᵇ as a mark
+zeph	oldtestgreek00unknuoft	90	6	(improb ℵ¹ postea ras)	image: ℵ¹ marked the added υ for deletion, later erased; kind remark
+zeph	oldtestgreek00unknuoft	90	1	(rursus συνδεθ.)	image: printed so; ℵᶜ·ᵃ wrote συνδεηθητε, then again συνδεθ.
+zeph	oldtestgreek00unknuoft	90	8	Bᵃ?ᵇQᵃ	image (4x): superscript a?b, as printed
+zeph	oldtestgreek00unknuoft	90	10	επιφανης εσται ℵ* (-στε) A	image: the spelling (-στε) with no siglum stands before A: A reads επιφανης εστε (rows give A the reading with (-στε) as a mark)
+zeph	oldtestgreek00unknuoft	90	8	(incep υια ℵ* υιοι ℵ¹)	image: ℵ* began υια, ℵ¹ υιοι, as printed

@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+gen	theoldtestamenti00unknuoft	49	9	επαυσαντο......της	ambiguous: format: image (4x): the gap is printed with six dots; kept as printed, the parser reads it as two gaps and leaves the lemma unmatched (written with three it matches 11:8-9)
+gen	theoldtestamenti00unknuoft	49	13	και εζησεν Καιναν 1°...και απεθανεν	ambiguous: format: 1° after Καιναν names the first of the two και εζησεν Καιναν of 11:13 (the span runs on to leaf 50); the rows count Καιναν alone (three times in the verse) and leave it unmatched; as printed
+gen	theoldtestamenti00unknuoft	49	13	ετη εκατον τριακοντα 𝐷	ambiguous: no lemma: D cannot read τριακοσια (its reading in the note before) and ετη εκατον τριακοντα at one place; probably ἑκατὸν τριάκοντα ἔτη (Kainan, leaf 50), but the print does not say, so no lemma
+gen	theoldtestamenti00unknuoft	49	12	Eᵇ ᵐᵍ	image (4x): printed with a space, Eᵇ ᵐᵍ

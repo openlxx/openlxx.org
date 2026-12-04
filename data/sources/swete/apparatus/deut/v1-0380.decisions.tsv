@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+deut	theoldtestamenti00unknuoft	380	5	Bᵃᵇᵐᵍᵍ	ambiguous: format: printed Bᵃᵇ⁽ᵐᵍᵍ⁾ with mgg in superscript parentheses; the parser refuses ⁽ ⁾, written Bᵃᵇᵐᵍᵍ
+deut	theoldtestamenti00unknuoft	380	5	Bᵃᵇ⁽ᵐᵍᵍ⁾	image: print restored (#218 tooling round): written Bᵃᵇ⁽ᵐᵍᵍ⁾ as printed
+deut	theoldtestamenti00unknuoft	380	3	F* ᵛⁱᵈ	image (6x): superscripts restored as printed: "* vid" set with a space; wave 1 had F*ᵛⁱᵈ
+deut	theoldtestamenti00unknuoft	380	5	B* ᵛⁱᵈ AF]	image (6x): superscripts restored as printed: "* vid" set with a space and a full space before AF; wave 1 had B*ᵛⁱᵈAF

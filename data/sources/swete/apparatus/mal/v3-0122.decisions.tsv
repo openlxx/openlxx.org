@@ -1,0 +1,23 @@
+book	scan	leaf	line	text	basis
+mal	oldtestgreek00unknuoft	122	0	band	image: band 1736 2497 223 1669: suggested band kept; the margin siglum ℵAQΓ at the left of the first line, outside it (OCR read ℵAOL; set by hand)
+mal	oldtestgreek00unknuoft	122	1	{θυσίαν}	supplied: printed without ], θυσιας ℵQ: the θυσίαν of 3:3 (ἐν δικαιοσύνῃ), the verse's only θυσίαν
+mal	oldtestgreek00unknuoft	122	2	τ sup ras Aᵃ	ambiguous: format: letter correction: τ of ετη over an erasure by Aᵃ; rows agree
+mal	oldtestgreek00unknuoft	122	3	3:5 οι γ′ προσηλυτου Qᵐᵍ	dropped: the Three (οι γ′) in Q margin (rule 21); προσηλυτους (superscr ς) Qᵃ of the same note kept
+mal	oldtestgreek00unknuoft	122	3	{ἔσομαι μάρτυς}	supplied: printed without ], εσομαι μαρτυς in mg et sup ras A¹ (om μαρτυς A* ᵛⁱᵈ)
+mal	oldtestgreek00unknuoft	122	3	χηρας ℵᶜ·ᵃ, ᶜ·ᵇ τας χηραν Q*	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ (comma, space, as printed) read χηρας; the parser takes the correctors as a mark and gives Q* both readings (χηρας τας χηραν); Q* reads τας χηραν only
+mal	oldtestgreek00unknuoft	122	3	χη| ℵ* ᵛⁱᵈ	image (4x): ℵ* (vid) breaks off at χη| ; * vid spaced; rows: remark
+mal	oldtestgreek00unknuoft	122	3	(superscr ς)	image (4x): the letter is the Greek final sigma of Swete's Greek font (s-shaped), written above by Qᵃ
+mal	oldtestgreek00unknuoft	122	5	{ἀπέχεσθε} απεεσθε B*	supplied: printed without ]; image (4x): απεεσθε B*, as printed; Swete's 7 begins at Καὶ ὑμεῖς (common 3:6)
+mal	oldtestgreek00unknuoft	122	5	(-ψωμεν ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ (comma, space) restore -ψωμεν; the rows take the group as a mark on ℵ* and give the correctors no rows
+mal	oldtestgreek00unknuoft	122	6	(απαρχαι ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ (comma, space) restore απαρχαι; the rows take the group as a mark on ℵ* and give the correctors no rows
+mal	oldtestgreek00unknuoft	122	6	{εἰσιν}	supplied: printed without ], εισι Qᵃ
+mal	oldtestgreek00unknuoft	122	7	(-ται ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ (comma, space) restore -ται (our ἀποβλέπετε); the rows give the correctors no rows; supplied {ἀποβλέπετε}: printed without ]
+mal	oldtestgreek00unknuoft	122	7	(ετ. ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ (comma, space) restore ετ.; the rows take the group as a mark on ℵ* and give the correctors no rows
+mal	oldtestgreek00unknuoft	122	7	{συνετελέσθη}	supplied: printed without ], συντελεσθη Q* (συνετελ. Qᵃ)
+mal	oldtestgreek00unknuoft	122	8	{τοὺς θησαυρούς} τον θησαυρον ℵᶜ·ᵃ (postea τους θησαυρους)	supplied: printed without ]; ℵᶜ·ᵃ wrote τον θησαυρον, later τους θησαυρους (our text) again; rides on ℵᶜ·ᵃ as a mark
+mal	oldtestgreek00unknuoft	122	8	{ἔσται ἡ διαρπαγὴ αὐτοῦ ἐν τῷ οἴκῳ αὐτοῦ}	supplied: printed without ], εν τω οικω αυτ. εσται η διαρπαγη αυτου AQΓ: our two phrases in the other order
+mal	oldtestgreek00unknuoft	122	8	om εσται ℵ? (postea restit)	image: superscript ? after ℵ, as printed
+mal	oldtestgreek00unknuoft	122	8	τοις οικοις υμων ℵᶜ·ᵃ, ᶜ·ᵇ	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ (comma, space, as printed) read τοις οικοις υμων; the parser takes the correctors as a mark and the note comes out with no witness
+mal	oldtestgreek00unknuoft	122	9	{ἀσθενήσει}	supplied: printed without ], ασθενηση ℵQ
+mal	oldtestgreek00unknuoft	122	9	{ὑμῶν ἡ ἄμπελος}	supplied: printed without ], η αμπελος υμων AΓ: our ὑμῶν ἡ ἄμπελος in the other order
+mal	oldtestgreek00unknuoft	122	10	(hab Aᵃ ⁽ᵐᵍ⁾)	image (4x): superscript a (mg), spaced, as printed

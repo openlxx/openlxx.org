@@ -1,0 +1,31 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	137	0	band	image: band: set by hand to end above the signature line (1612 2495); the suggested band took in SEPT. III., the page number 113 and the signature H
+isa	oldtestgreek00unknuoft	137	0	ℵAQΓ	image: the margin siglum ℵAQΓ printed at the right of the first line (odd page); collated set by hand, the OCR read ℵAQF
+isa	oldtestgreek00unknuoft	137	2	7:14 οι γ′ καλεσεις ομοιως	dropped: οἱ γ′ (rule 21), from the καλεσεις note, printed between -σεις and Qᵐᵍ; kept -σεις Qᵐᵍ (Qᵐᵍ reads -σεις, and says the Three read so too)
+isa	oldtestgreek00unknuoft	137	4	7:16 πριν η γνωναι...το αγαθον] α′ του γνωναι αυτον απορριψαι εν κακω ϗ εκλεξασθαι εν αγαθω σ′ εις το γνωναι αυτον αποδοκιμασαι το κακον ϗ επιλεξασθαι το αγαθον Qᵐᵍ	dropped: Aquila and Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	137	4	7:16 φοβη] α′ σιγχανεις (sic) θ′ βδελυσση Qᵐᵍ	dropped: Aquila and Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	137	6	7:18 συριει] α′σ′ συρισει Qᵐᵍ	dropped: Aquila and Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	137	7	7:19 α′θ′ ομοιως [ελ.] σ′ ηξουσιν Qᵐᵍ	dropped: Aquila, Theodotion, Symmachus (rule 21), from the ελευσονται note; kept εξελευσ. ℵ*Γ
+isa	oldtestgreek00unknuoft	137	8	7:20 α′ ομοιως [τοις ο′?] θ′ μεμισθωμενω σ′ τους μεμισθωμενους Qᵐᵍ	dropped: Aquila, Theodotion, Symmachus (rule 21), from the μεμισθωμενω note; kept the readings of ℵAQΓ before it
+isa	oldtestgreek00unknuoft	137	8	7:20 σ′ pr τους εν τω Qᵐᵍ	dropped: Symmachus (rule 21), from the περαν note; kept the Qᵐᵍ remark εν αλλοις ουκ εχει το ο εστῑ, which names none of the Three
+isa	oldtestgreek00unknuoft	137	0	7:22 βουτυρον] pr π′ ※ φαγεται Qᵐᵍ	dropped: π′ (all the Three, rule 21); the whole note, the only note of 7:22
+isa	oldtestgreek00unknuoft	137	9	7:23 πας] pr π′ ※ εσται Qᵐᵍ	dropped: π′ (all the Three, rule 21); the whole note
+isa	oldtestgreek00unknuoft	137	10	7:24 μετα...τοξ.] α′ εν βελεσι ϗ εν τοξω Qᵐᵍ	dropped: Aquila (rule 21); the whole note
+isa	oldtestgreek00unknuoft	137	8	εν αλλοις ουκ εχει το ο εστῑ Qᵐᵍ	image: kept, owner ruling 2026-12-03 (Q4): a Qᵐᵍ scholion (other copies lack ὅ ἐστι) naming none of the Three, kept; format: the rows read it as a substitution by Qᵐᵍ
+isa	oldtestgreek00unknuoft	137	8	εστῑ	image (4x): bar over the final ι, written ῑ
+isa	oldtestgreek00unknuoft	137	3	εκλεξεται ℵᶜ·ᵃ, ᶜ·ᵇAQΓ	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser takes them into the reading, and only A, Q and Γ get rows
+isa	oldtestgreek00unknuoft	137	4	(hab ℵᶜ·ᵃ ⁽ᵛⁱᵈ⁾, ᶜ·ᵇ)	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ (vid), ᶜ·ᵇ); the rows give ℵᶜ·ᵃ alone, the rest as a mark
+isa	oldtestgreek00unknuoft	137	4	(improb ℵᶜ·ᵇ)	ambiguous: format: improb: ℵᶜ·ᵇ marks ℵᶜ·ᵃ's του for deletion
+isa	oldtestgreek00unknuoft	137	6	{μυίαις}	supplied: printed without ], μυιας Γ
+isa	oldtestgreek00unknuoft	137	6	{κυριεύσει}	supplied: printed without ], κυριευει ℵAQΓ
+isa	oldtestgreek00unknuoft	137	6	{μέρος}	supplied: printed without ], μερους ℵᶜAQ
+isa	oldtestgreek00unknuoft	137	6	{μελίσσῃ}	supplied: printed without ], μελιση ℵ
+isa	oldtestgreek00unknuoft	137	7	{φάραγξι}	supplied: printed without ], φαραγξιν ℵAΓ
+isa	oldtestgreek00unknuoft	137	9	{ἄκανθαν}	supplied: printed without ], ακανθας ℵ* (-θαν ℵᶜ)
+isa	oldtestgreek00unknuoft	137	10	{χέρσος}	supplied: printed without ], χερος A* (-ρσος Aᵃ?): χέρσος of 24 (the only one in the verse)
+isa	oldtestgreek00unknuoft	137	10	{ἄκανθα}	supplied: printed without ], ακανθε ℵ*
+isa	oldtestgreek00unknuoft	137	10	(-θα ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser keeps the group as a mark on ℵ*; the correctors get no rows
+isa	oldtestgreek00unknuoft	137	2	{διὰ ... σημεῖον} δια...σημειον sup ras pl litt Aᵃ	ambiguous: format: sup ras: printed without ], the span διὰ ... σημεῖον written over an erasure of several letters by Aᵃ; supplied lemma
+isa	oldtestgreek00unknuoft	137	2	{δώσει Κύριος αὐτὸς}	supplied: printed without ], κ̅ς̅ αυτος δωσει Γ, our δώσει Κύριος αὐτὸς in another order
+isa	oldtestgreek00unknuoft	137	2	{γαστρὶ}	supplied: printed without ], γατρι ℵ
+isa	oldtestgreek00unknuoft	137	2	Bᵇ ᵛⁱᵈ	image (4x): superscript b and vid set apart, written with a space

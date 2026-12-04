@@ -1,0 +1,4 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	310	3	— Stich 16 B 17 ℵT 16 R	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser attaches the counts to the note before as sigla, and the leaf fails the # collated check on them (known tooling bug)
+ps	oldtestamenting02swet	310	3	Bℵ*ᶜ·ᵇR]	image: (strip, 2x) * then c.b raised after ℵ; the rows give ℵ* and ℵᶜ·ᵇ each agrees
+ps	oldtestamenting02swet	310	11	(hab ελπισαται επ αυτον π. σ. λαων ℵᶜ·ᵃ)	ambiguous: format: a (hab ...) restoration with ℵᶜ·ᵃ's own spellings (ελπισαται, λαων) and abbreviations (π. σ.); the rows give ℵᶜ·ᵃ an addition, where it restores our verse with a variant spelling

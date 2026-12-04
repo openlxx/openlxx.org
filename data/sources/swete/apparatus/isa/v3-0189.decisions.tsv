@@ -1,0 +1,20 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	189	1	36:10 οι γ′ ※ κ̅ς̅ ειπε ...αυτην Qᵐᵍ	dropped: οἱ γ′ (rule 21), from the om Κυριος ειπεν note; A, Q and ℵᶜ·ᵇ kept
+isa	oldtestgreek00unknuoft	189	2	36:11 λαλησον]+α′θ′σ′ ※ δη Qᵐᵍ	dropped: Aquila, Theodotion, Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	189	3	36:12 κοπρον] α′σ′θ′ ※ την [κ.] αυτων Qᵐᵍ	dropped: Aquila, Symmachus, Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	189	3	36:12 +α′σ′θ′ ※ αυτω̄ Qᵐᵍ	dropped: Aquila, Symmachus, Theodotion (rule 21): the reading of the ουρον note; its lemma, which holds ℵ's readings (-ραν ℵ* -ρον ℵᶜ), kept with nothing after the ]
+isa	oldtestgreek00unknuoft	189	1	(-σε ℵ* ᵗˣᵗ -σι ℵ* ᶜᵒᵐᵐ)	ambiguous: format: ℵ*'s text (txt) reads -σε, its commentary text (comm) -σι; superscripts as printed; the rows keep the parenthesis as a mark on ℵᶜ·ᵇ and give ℵ* no rows
+isa	oldtestgreek00unknuoft	189	1	A (in fin col) Q totum loc asteriscis adfec ℵᶜ·ᵇ	ambiguous: format: A omits (at the end of a column), Q omits, and ℵᶜ·ᵇ marked the whole place with asterisks (a remark, not an omission); the rows give ℵᶜ·ᵇ an omission
+isa	oldtestgreek00unknuoft	189	2	[ο ℵ¹, τ. Χ. ℵ¹?ᵃ·ᵇ?]	ambiguous: format: image: ℵᵐᵍ adds ο του Χελκιου, of which ο is ℵ¹'s and τ. Χ. ℵ¹? or ℵᵃ·ᵇ?'s (superscript "1? a.b?"); the rows give ℵ¹ no row and split ℵ¹? and ℵᵃ·ᵇ?
+isa	oldtestgreek00unknuoft	189	2	(improb ℵᶜ·ᵇ)	ambiguous: format: improb, twice in 36:11 (ℵᶜ·ᵇ disapproved the additions); rows a remark each
+isa	oldtestgreek00unknuoft	189	2	Q¹ᵐᵍ	image: superscript 1 mg set close, as printed
+isa	oldtestgreek00unknuoft	189	2	τ. ανδρων A sub ÷ Q	image: Q marks τ. ανθρωπων with the obelus (sub ÷); the rows give Q τ. ανδρων as well, wrongly (Q has our text under the obelus)
+isa	oldtestgreek00unknuoft	189	2	pr [των] εστηκοτων (εστ. sub ÷) Qᵐᵍ	image: Q's margin (none of the Three named), kept
+isa	oldtestgreek00unknuoft	189	3	ℵᶜ·ᵇ ⁽ᵛⁱᵈ⁾ (idem fort postea ras uncos)	image: superscript c.b (vid) spaced; the same corrector perhaps later erased the brackets; kept as printed
+isa	oldtestgreek00unknuoft	189	3	incep τιχη ℵ* (improb η ℵ¹ ᵛⁱᵈ)	ambiguous: format: letter correction and improb: ℵ* began τιχη, ℵ¹ (vid) disapproved the η; the rows give a substitution and a remark
+isa	oldtestgreek00unknuoft	189	3	ℵ* ᵛⁱᵈ	image: vid spaced after ℵ*, as printed
+isa	oldtestgreek00unknuoft	189	4	ακουσατε]+ ※ δη Qᵐᵍ	image: Q's margin adds ※ δη with none of the Three named; kept (at 36:4 and 36:8 the same words are given to α′σ′θ′ and dropped)
+isa	oldtestgreek00unknuoft	189	4	του βασ.] bis scr B* (non inst 2° Bᵇ) τους β. ℵ* +Ασσυριων ℵ* (om ℵᶜ)	ambiguous: format: B* wrote του βασ. twice (Bᵇ did not retrace the second); ℵ* reads τους β. and adds Ασσυριων (ℵᶜ omits it); του βασ. stands twice in 36:13 and no place is printed (rows put it on the first)
+isa	oldtestgreek00unknuoft	189	5	{τάδε λέγει ὁ βασιλεὺς} ταδε λεγει ο βασιλευς unc incl ℵᶜ·ᵇ om ο βασ. Γ	ambiguous: format: printed with no lemma and no stroke between ℵᶜ·ᵇ's remark (brackets round the words) and Γ's omission; span supplied; rows checked
+isa	oldtestgreek00unknuoft	189	5	(λ. οι sub ÷)	image: Q puts λ(ογοις) οι under the obelus, as printed; kept as a mark
+isa	oldtestgreek00unknuoft	189	9	μη] η Oᵛⁱᵈ	ambiguous: μη printed with no 1°/2°; μὴ stands twice in 36:18 (left reported)

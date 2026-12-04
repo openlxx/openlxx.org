@@ -1,0 +1,6 @@
+book	scan	leaf	line	text	basis
+num	theoldtestamenti00unknuoft	284	4	φʹ]	ambiguous: format: printed φ′ (the numeral 500); written φʹ (U+02B9) as in our page file, since a primed Greek letter is refused as one of the Three
+num	theoldtestamenti00unknuoft	284	4	Aᵃ?	ambiguous: format: printed A with superscript a? (corrector a, doubtful); written Aᵃ? as one siglum
+num	theoldtestamenti00unknuoft	284	5	{συγγενίας} συγγενειας BAF	ambiguous: format: printed once as '22, 24 συγγενειας BAF' (one note on verses 22 and 24, not a range); written as one line for each verse
+num	theoldtestamenti00unknuoft	284	4	φ′]	image: print restored (#218 tooling round): the numeral sign written ′ as printed; the matcher takes it as the page file's ʹ
+num	theoldtestamenti00unknuoft	284	5	1:22,24 {συγγενίας} συγγενειας BAF	image: print restored (#218 tooling round): one note on verses 22 and 24, as printed (22, 24); refs now take verses apart, each with its own rows

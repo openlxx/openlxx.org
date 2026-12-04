@@ -45,15 +45,20 @@ import {
   type CommonWord,
   comparable,
   editDistance,
+  alephIn,
   lowerSigla,
+  marginSiglum,
   NOT_GREEK_WITNESS,
   normalizeOcr,
   ownToCommon,
+  ownVerses,
   parseApparatus,
   ROWS_HEADER,
   type Status,
+  uncollated,
 } from "./swete-apparatus.js";
 import { basisGaps, compareReadings, scoreSeeds, type Seed, seedErrors } from "./swete-audit.js";
+import { apparatusProblems } from "./validate-cli.js";
 import {
   type Box,
   bookProblems,
@@ -158,8 +163,19 @@ Apparatus (the notes at the foot of each leaf; ${ROOT}/README.md, "The apparatus
                                 band below the main text, cut reading strips and OCR
                                 it (Tesseract grc); prints the OCR to start from
   apparatus flag BOOK LEAF LINE TEXT BASIS
-                                log a decision: BASIS 'image: ...', 'ambiguous: ...'
-                                or 'dropped: ...' (a version or the Three, rule 21)
+                                log a decision: BASIS 'image: ...', 'ambiguous: ...',
+                                'supplied: ...' (a lemma we supply), 'dropped: ...'
+                                (a version or the Three, rule 21), or 'continued:
+                                ...' (LINE 0: TEXT is the end of a note printed at
+                                this leaf's head, written whole on the leaf before);
+                                LINE 0 for the leaf as a whole (a band change)
+  apparatus collated BOOK LEAF SIGLA
+                                set the leaf's # collated line by hand: the margin
+                                siglum as printed (ℵAQΓ, DE, AF; - for none), plus
+                                the text's manuscript where it is not B
+  apparatus check BOOK LEAF     read-only: parse every note of the leaf (done or not),
+                                say why any note fails, and print the leaf's rows;
+                                writes nothing (test a leaf that will not stamp)
   apparatus done BOOK LEAF      check the file parses and stamp it done
   apparatus status BOOK         done / wip / missing / FAIL per leaf, notes, and how
                                 much of the OCR was corrected; exit 1 on FAIL
@@ -1499,13 +1515,27 @@ function cmdApparatusOcr(book: string, leafS: string, coords: string[]): void {
     die(`tesseract failed on the apparatus of leaf ${leaf}: run make gsb/swete/doctor`);
   writeFileSync(apparatusOcrPath(info, leaf), tess.stdout);
   say(`box ${y0} ${y1} ${x0} ${x1} in ${path}; preview ${dir}/apparatus-box.png`);
-  const clean = normalizeOcr(tess.stdout, { aleph: info.volume !== "1" });
+  const had = loadApparatus(info, leaf).collated;
+  if (had === null) {
+    const m = readMargin(img, box);
+    if (m === null)
+      say(
+        `the OCR reads no margin siglum beside the first apparatus line: read it on the preview and set it, ${SWETE} apparatus collated ${book} ${leaf} SIGLA (as printed, ℵAQΓ, AF; - for none)`
+      );
+    else {
+      writeFile(path, setHeaderLine(readText(path), "collated", `# collated ${m}`));
+      say(
+        `# collated ${m}: the margin siglum as the OCR reads it; check it on the preview (ℵ is read S, R or N) and correct it with ${SWETE} apparatus collated ${book} ${leaf} SIGLA`
+      );
+    }
+  } else say(`# collated ${had} (to change it: ${SWETE} apparatus collated ${book} ${leaf} SIGLA)`);
+  const clean = normalizeOcr(tess.stdout, ocrOpts(info, leaf));
   say(
     `OCR (Tesseract grc, ${apparatusOcrPath(info, leaf)}), cleaned: accents stripped, Α -> A, om/pr/+/|/1° fixed (check every word against the strips):`
   );
   say(clean.text);
   for (const d of clean.dropped) say(`dropped ${d}: check the first line against the image`);
-  const versions = clean.text.split(/\s+/).filter((t) => NOT_GREEK_WITNESS.test(t));
+  const versions = threeHints(clean.text);
   if (versions.length)
     say(
       `rule 21: ${versions.join(" ")} may be a version or the Three: leave each such citation out of the file and record it with ${SWETE} apparatus flag ${book} ${leaf} LINE TEXT 'dropped: ...'`
@@ -1519,6 +1549,65 @@ function cmdApparatusOcr(book: string, leafS: string, coords: string[]): void {
   );
 }
 
+/**
+ * The margin siglum beside the band's first line, read by Tesseract's
+ * English model (Latin capitals) left of the band, then right of it; null
+ * where it reads none or English is not installed.
+ */
+function readMargin(img: string, [y0, , x0, x1]: Box): string | null {
+  const read = (crop: string) => {
+    const png = spawnSync(
+      "ffmpeg",
+      [
+        "-loglevel",
+        "error",
+        "-i",
+        img,
+        "-vf",
+        `${crop},scale=iw*2:-1`,
+        "-f",
+        "image2pipe",
+        "-vcodec",
+        "png",
+        "-",
+      ],
+      { maxBuffer: 1 << 26 }
+    );
+    if (png.status !== 0) return null;
+    const t = spawnSync("tesseract", ["stdin", "-", "--psm", "7", "-l", "eng"], {
+      input: png.stdout,
+      encoding: "utf8",
+    });
+    return t.status === 0 ? marginSiglum(t.stdout) : null;
+  };
+  const top = Math.max(0, y0 - 15);
+  return (
+    (x0 > 10 ? read(`crop=${x0 - 3}:90:0:${top}`) : null) ??
+    read(`crop=iw-${x1 + 3}:90:${x1 + 3}:${top}`)
+  );
+}
+
+function cmdApparatusCollated(book: string, leafS: string, sigla: string): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const path = apparatusPath(info, leaf);
+  loadApparatus(info, leaf);
+  const text = setHeaderLine(readText(path), "collated", `# collated ${sigla.normalize("NFC")}`);
+  const file = parseApparatus(text, { lowerSigla: lowerSigla(book) });
+  const bad = file.problems.filter((p) => p.startsWith("# collated"));
+  if (bad.length) die(bad.join("\n"));
+  writeFile(path, text);
+  say(`# collated ${sigla} in ${path}`);
+  for (const p of uncollated(book, file)) say(`warning: ${p}`);
+}
+
+/** The words of cleaned OCR that may cite a version or the Three (rule 21), `(Ακ.` too. */
+const threeHints = (text: string) =>
+  text
+    .split(/\s+/)
+    .map((t) => t.replace(/^[([]+|[)\]]+$/gu, ""))
+    .filter((t) => NOT_GREEK_WITNESS.test(t));
+
 function cmdApparatusFlag(
   book: string,
   leafS: string,
@@ -1530,18 +1619,37 @@ function cmdApparatusFlag(
   const leaf = leafNumber(leafS);
   const file = loadApparatus(info, leaf);
   const line = stringToNumber(lineS) ?? die("LINE must be a number");
-  if (!/^(image( \([0-9]+x\))?|ambiguous|dropped):/.test(basis) || /[\t\n]/.test(basis + text))
+  if (
+    !/^(image( \([0-9]+x\))?|ambiguous|dropped|supplied|continued):/.test(basis) ||
+    /[\t\n]/.test(basis + text)
+  )
     die(
-      "BASIS starts 'image:', 'ambiguous:' or 'dropped:' (a version or the Three, rule 21), with no tabs"
+      "BASIS starts 'image:', 'ambiguous:', 'supplied:' (a lemma we supply), 'dropped:' (a version or the Three, rule 21) or 'continued:' (the end of a note begun on the leaf before), with no tabs"
     );
-  // A dropped citation may leave its verse no note: LINE 0.
-  const dropped = basis.startsWith("dropped:");
+  // A note printed across two leaves is written whole on the leaf where it
+  // begins; the next leaf logs what it prints of it (LINE 0), verbatim as
+  // written there, so the OCR measure counts it with that leaf.
+  if (basis.startsWith("continued:")) {
+    const before = leaf - info.step;
+    const prev = existsSync(apparatusPath(info, before))
+      ? readText(apparatusPath(info, before))
+      : "";
+    if (line !== 0)
+      die("a continued note is logged with LINE 0 (no verse line of this leaf has it)");
+    if (!noteText(prev).includes(text.normalize("NFC")))
+      die(
+        `leaf ${before}'s file has no ${text}: give the end of its last note exactly as written there (the part printed at the head of leaf ${leaf})`
+      );
+  }
+  // LINE 0: the leaf as a whole (a band change, before any verse line is
+  // written), or a dropped citation whose verse has no note left.
+  const dropped = basis.startsWith("dropped:") || basis.startsWith("continued:");
   const e =
-    file.lines.find((l) => l.line === line) ??
-    (dropped && line === 0
+    line === 0
       ? null
-      : die(
-          `${apparatusPath(info, leaf)} has no line ${line}${dropped ? " (LINE 0 for a dropped citation whose verse has no note left)" : ""}`
+      : (file.lines.find((l) => l.line === line) ??
+        die(
+          `${apparatusPath(info, leaf)} has no line ${line}: give the verse line's number (comment lines not counted), or LINE 0 for the leaf as a whole (a band change, or a dropped citation whose verse has no note left)`
         ));
   if (e && !dropped && !e.text.includes(text.normalize("NFC")))
     die(`line ${line} has no ${text}: ${e.ref} ${e.text}`);
@@ -1559,33 +1667,126 @@ function cmdApparatusFlag(
 function cmdApparatusDone(book: string, leafS: string): void {
   const info = bookInfo(book);
   const leaf = leafNumber(leafS);
+  // (round 7) precomposed, as the format wants (ι̅ ῡ and the like)
+  const raw = existsSync(apparatusPath(info, leaf)) ? readText(apparatusPath(info, leaf)) : "";
+  if (raw !== raw.normalize("NFC")) {
+    writeFile(apparatusPath(info, leaf), raw.normalize("NFC"));
+    say(`wrote ${apparatusPath(info, leaf)} NFC (combining marks precomposed)`);
+  }
   const file = loadApparatus(info, leaf);
+  // (round 7) what check/data runs: the parse, then the schema (1 Chr 12:40,
+  // a `]` misprinted for `)`, parsed to a reading with no words or witness)
+  // (round 8: and the collated check, so done refuses what check/data does, ps 319)
+  const schema = file.problems.length ? [] : apparatusProblems([apparatusPath(info, leaf)]);
   for (const p of file.problems) say(`fail: ${p}`);
+  for (const p of schema) say(`fail: ${p}`);
   if (file.lines.length === 0) say("fail: no notes yet: write them below the header");
-  if (file.problems.length || file.lines.length === 0)
+  if (file.problems.length || schema.length || file.lines.length === 0)
     die(`leaf ${leaf} is not done: fix the lines above and rerun`);
   const path = apparatusPath(info, leaf);
   // Rule 21: the OCR showed a version or the Three, and nothing is logged dropped.
   const ocr = apparatusOcrPath(info, leaf);
   const hints = existsSync(ocr)
-    ? normalizeOcr(readText(ocr), { aleph: info.volume !== "1" })
-        .text.split(/\s+/)
-        .filter((t) => NOT_GREEK_WITNESS.test(t))
+    ? threeHints(normalizeOcr(readText(ocr), ocrOpts(info, leaf)).text)
     : [];
   if (hints.length && droppedText(info, leaf) === "")
     say(
       `warning: the OCR shows ${hints.join(" ")} but no citation is logged 'dropped:': if any is a version or the Three, log it (rule 21); if all are misreadings, nothing to do`
     );
+  if (file.collated === null)
+    say(
+      `warning: no # collated line: read the margin siglum beside the first apparatus line and set it, ${SWETE} apparatus collated ${book} ${leaf} SIGLA`
+    );
   writeFile(path, setHeaderLine(readText(path), "done", `# done ${today()} ${APPARATUS_METHOD}`));
   say(`${path} stamped done. Next: ${SWETE} apparatus status ${book}`);
 }
 
+/**
+ * How `normalizeOcr` reads LEAF: whether it collates ℵ (the leaf's
+ * `# collated` line, or where none is written Sinaiticus's coverage,
+ * `alephIn`: vols. II-III read it δ; vol. I's fragments Ν, Δ, Ξ, δα);
+ * in vol. I, which of E and F the leaf collates (the `# collated` line;
+ * without one, Swete's lists, vol. I leaf 32: E in Genesis before 31:15,
+ * F from there to Joshua 12:12); where both or neither, null (their
+ * misreadings are left).
+ */
+function ocrOpts(info: Info, leaf: number): Parameters<typeof normalizeOcr>[1] {
+  // The chapters on the leaf: the last {Cn} before it, and the last on it.
+  const chapters = (upTo: number) => {
+    let c = 0;
+    for (let l = info.first as number; l <= upTo; l += info.step)
+      if (existsSync(pagePath(info, l)))
+        for (const m of readText(pagePath(info, l)).matchAll(/\{C([0-9]+)\}/g)) c = Number(m[1]);
+    return c;
+  };
+  const [from, to] = [chapters(leaf - info.step) || 1, chapters(leaf)];
+  const verses = existsSync(pagePath(info, leaf))
+    ? [...readText(pagePath(info, leaf)).matchAll(/\{(C?)([0-9]+)\}/g)]
+    : [];
+  const refs = verses.reduce<[number, number][]>(
+    (rs, m) =>
+      m[1] === "C" ? [...rs, [Number(m[2]), 1]] : [...rs, [rs.at(-1)?.[0] ?? from, Number(m[2])]],
+    [[from, 1]]
+  );
+  const at = (c: number, v: number) => c * 1000 + v;
+  // (from the first verse that begins on the leaf)
+  const [lo, hi] = [at(...(refs[1] ?? refs[0])), at(...(refs.at(-1) as [number, number]))];
+  const collated = existsSync(apparatusPath(info, leaf))
+    ? parseApparatus(readText(apparatusPath(info, leaf))).collated
+    : null;
+  const aleph = collated !== null ? collated.includes("ℵ") : alephIn(info.book, lo, hi);
+  if (info.volume !== "1") return { aleph };
+  const ef =
+    collated !== null
+      ? collated.includes("E") !== collated.includes("F")
+        ? collated.includes("E")
+          ? "E"
+          : "F"
+        : null
+      : info.book === "gen"
+        ? // (E is collated to 31:15: a leaf whose first verse is before it, wave 5)
+          to < 31 || lo < at(31, 15)
+          ? "E"
+          : null
+        : ["exod", "lev", "num", "deut"].includes(info.book) || (info.book === "josh" && from <= 12)
+          ? "F"
+          : null;
+  return { ef, italicD: info.book === "gen", alephI: aleph };
+}
+
 /** The text of LEAF's `dropped:` decisions, one per line under a dummy ref (for the OCR measure). */
-function droppedText(info: Info, leaf: number): string {
+function droppedText(info: Info, leaf: number, kind = "dropped:"): string {
   return tsvRows(apparatusDecisionsPath(info, leaf))
-    .filter((r) => (r[5] ?? "").startsWith("dropped:"))
+    .filter((r) => (r[5] ?? "").startsWith(kind))
     .map((r) => `x ${r[4].replace(/^[0-9A-Z]+:[0-9]+\S* /, "")}`)
     .join("\n");
+}
+
+/** An apparatus file's notes, without its header lines. */
+const noteText = (file: string) =>
+  file
+    .normalize("NFC")
+    .split("\n")
+    .filter((l) => !l.startsWith("#"))
+    .join("\n");
+
+/**
+ * What the OCR of LEAF read, as the file has it: its notes, what rule 21
+ * dropped, and the head of a note begun on the leaf before (`continued:`,
+ * written there), less the end of its own last note printed on the next
+ * leaf (logged `continued:` there).
+ */
+function readAsFile(info: Info, leaf: number): string {
+  const own = readText(apparatusPath(info, leaf));
+  const tails = tsvRows(apparatusDecisionsPath(info, leaf + info.step))
+    .filter((r) => (r[5] ?? "").startsWith("continued:"))
+    .map((r) => r[4].normalize("NFC"));
+  const less = tails.reduce((t, tail) => {
+    const k = t.lastIndexOf(tail);
+    return k < 0 ? t : t.slice(0, k) + t.slice(k + tail.length);
+  }, own.normalize("NFC"));
+  // (the head of the leaf first, where it is printed)
+  return [droppedText(info, leaf, "continued:"), less, droppedText(info, leaf)].join("\n");
 }
 
 function cmdApparatusStatus(book: string): void {
@@ -1602,21 +1803,26 @@ function cmdApparatusStatus(book: string): void {
     const file = existsSync(path)
       ? parseApparatus(readText(path), { lowerSigla: lowerSigla(info.book) })
       : null;
+    const off = file === null ? [] : uncollated(book, file);
     const state =
-      file === null ? "missing" : file.problems.length ? "FAIL" : file.done ? "done" : "wip";
+      file === null
+        ? "missing"
+        : file.problems.length || off.length
+          ? "FAIL"
+          : file.done
+            ? "done"
+            : "wip";
     counts.set(state, (counts.get(state) ?? 0) + 1);
     if (state === "FAIL") fails++;
     const ocr = apparatusOcrPath(info, leaf);
     let quality = "";
     if (file?.done && existsSync(ocr)) {
       const raw = readText(ocr);
-      // What rule 21 dropped was read too: count it with the file.
-      const b = comparable(readText(path) + "\n" + droppedText(info, leaf), true);
+      // What rule 21 dropped was read too: count it with the file (and a
+      // note across two leaves with the leaf that prints each part).
+      const b = comparable(readAsFile(info, leaf), true);
       const d = editDistance(comparable(raw, false), b);
-      const c = editDistance(
-        comparable(normalizeOcr(raw, { aleph: info.volume !== "1" }).text, false),
-        b
-      );
+      const c = editDistance(comparable(normalizeOcr(raw, ocrOpts(info, leaf)).text, false), b);
       chars += b.length;
       edits += d;
       cleanEdits += c;
@@ -1624,7 +1830,7 @@ function cmdApparatusStatus(book: string): void {
     }
     const notes = file ? file.lines.reduce((n, l) => n + l.notes.length, 0) : 0;
     say(`${leafName(info, leaf)}  ${padRight(state, 7)}${file ? ` ${notes} notes` : ""}${quality}`);
-    for (const p of file?.problems ?? []) say(`    fail: ${p}`);
+    for (const p of [...(file?.problems ?? []), ...off]) say(`    fail: ${p}`);
   }
   say(["done", "wip", "FAIL", "missing"].map((s) => `${counts.get(s) ?? 0} ${s}`).join(", "));
   if (chars)
@@ -1642,6 +1848,7 @@ function cmdApparatusStatus(book: string): void {
 function sweteVerses(info: Info): {
   verses: Map<string, string>;
   common: Map<string, readonly CommonWord[]> | null;
+  starts: Map<string, number[]>;
 } {
   const pages = presentPages(info);
   const own = pages.map(([leaf, page]): LeafPage => [
@@ -1653,9 +1860,10 @@ function sweteVerses(info: Info): {
   ]);
   const pairs = (rows: readonly VerseRow[]) =>
     rows.map(([c, v, t]): [string, string] => [`${c}:${v}`, t]);
-  const ownRows = pairs(bookVerses(own)[0]);
+  // (a number Swete prints twice keyed apart, its second printing c:v#2)
+  const { rows: ownRows, starts } = ownVerses(own);
   const commonRows = pairs(englishNumbering(bookVerses(pages)[0], versification(info.book)));
-  return { verses: new Map(ownRows), common: ownToCommon(ownRows, commonRows) };
+  return { verses: new Map(ownRows), common: ownToCommon(ownRows, commonRows), starts };
 }
 
 function cmdApparatusRows(book: string): void {
@@ -1668,12 +1876,12 @@ function cmdApparatusRows(book: string): void {
     .sort((a, b) => a - b)
     .map((leaf): [number, ApparatusFile] => [leaf, loadApparatus(info, leaf)])
     .filter(([, f]) => f.done !== null);
-  const { verses, common } = sweteVerses(info);
+  const { verses, common, starts } = sweteVerses(info);
   if (common === null)
     say(
       `warning: ${book}'s words do not line up between Swete's own numbers and the common ones; the common column repeats his own`
     );
-  const { rows, status } = apparatusRows(book, leaves, verses, common);
+  const { rows, status } = apparatusRows(book, leaves, verses, common, starts);
   const file = `${ROOT}/apparatus/${nnOf(book)}-${book}.tsv`;
   if (writeFile(file, ROWS_HEADER + "\n" + rows.map((r) => r.join("\t") + "\n").join("")))
     say(`wrote ${file}`);
@@ -1682,15 +1890,39 @@ function cmdApparatusRows(book: string): void {
   const seen = new Set<string>();
   for (const [i, r] of rows.entries()) {
     const key = `${r[2]}:${r[3]}:${r[4]}:${r[1]}`;
-    if (status[i] === "ok" || status[i] === "title" || seen.has(key)) continue;
+    if (status[i] === "ok" || status[i] === "title" || status[i] === "verse" || seen.has(key))
+      continue;
     seen.add(key);
     say(`${status[i]}  ${r[1]} leaf ${r[2]} line ${r[3]} note ${r[4]}: ${r[5] || "(no lemma)"}`);
   }
   const by = (s: Status) => status.filter((x) => x === s).length;
-  const lemmaRows = rows.length - by("no-lemma") - by("title");
+  const lemmaRows = rows.length - by("no-lemma") - by("title") - by("verse");
   say(
-    `${leaves.length} done leaves, ${notes} notes, ${rows.length} rows; lemma matched in ${by("ok")} of ${lemmaRows} rows with a lemma (${lemmaRows ? ((100 * by("ok")) / lemmaRows).toFixed(1) : "0"}%): ${by("unmatched")} unmatched, ${by("ambiguous")} ambiguous, ${by("no-verse")} no such verse; ${by("no-lemma")} rows with no lemma, ${by("title")} title rows`
+    `${leaves.length} done leaves, ${notes} notes, ${rows.length} rows; lemma matched in ${by("ok")} of ${lemmaRows} rows with a lemma (${lemmaRows ? ((100 * by("ok")) / lemmaRows).toFixed(1) : "0"}%): ${by("unmatched")} unmatched, ${by("ambiguous")} ambiguous, ${by("no-verse")} no such verse, ${by("unattributed")} with no witness printed; ${by("no-lemma")} rows with no lemma, ${by("verse")} on whole verses, ${by("title")} title rows`
   );
+}
+
+/**
+ * A dry run of one leaf, stamped or not: every note the parser reads gives
+ * its rows, a note it cannot read is reported with the reason (and gives
+ * the rows it can, if any). Writes nothing: batch agents test a leaf that
+ * will not stamp with this, never by editing the print.
+ */
+function cmdApparatusCheck(book: string, leafS: string): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const file = loadApparatus(info, leaf);
+  const { verses, common, starts } = sweteVerses(info);
+  const { rows, status } = apparatusRows(book, [[leaf, file]], verses, common, starts);
+  say(ROWS_HEADER);
+  for (const r of rows) say(r.join("\t"));
+  const schema = file.problems.length ? [] : apparatusProblems([apparatusPath(info, leaf)]);
+  for (const p of [...file.problems, ...schema]) say(`fail: ${p}`);
+  const off = status.filter((s) => s === "unmatched" || s === "ambiguous" || s === "no-verse");
+  say(
+    `${leafName(info, leaf)}: ${file.lines.length} lines, ${rows.length} rows, ${off.length} not matched, ${file.problems.length + schema.length} problems (nothing written)${file.problems.length + schema.length ? `: fix the print reading or flag it 'ambiguous: format: ...'` : file.done ? "" : `; next: ${SWETE} apparatus done ${book} ${leaf}`}`
+  );
+  throw new Exit(file.problems.length + schema.length > 0 ? 1 : 0);
 }
 
 /**
@@ -1764,6 +1996,8 @@ function cmdApparatus(args: string[]): void {
   const n = r.length;
   if (sub === "ocr" && n >= 2) return cmdApparatusOcr(r[0], r[1], r.slice(2));
   if (sub === "flag" && n === 5) return cmdApparatusFlag(r[0], r[1], r[2], r[3], r[4]);
+  if (sub === "check" && n === 2) return cmdApparatusCheck(r[0], r[1]);
+  if (sub === "collated" && n === 3) return cmdApparatusCollated(r[0], r[1], r[2]);
   if (sub === "done" && n === 2) return cmdApparatusDone(r[0], r[1]);
   if (sub === "status" && n === 1) return cmdApparatusStatus(r[0]);
   if (sub === "rows" && n === 1) return cmdApparatusRows(r[0]);

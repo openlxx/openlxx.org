@@ -1,0 +1,20 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	296	9	— Stich 40 B 38 ℵ 42 A 41 R 43 T	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	296	1	{παρασυνεβλήθη} παρεσυνεβληθη ℵᶜ·ᵃAT	supplied: printed with no ]; the one παρασυνεβλήθη of 48:13
+ps	oldtestamenting02swet	296	1	{κτήνεσιν} κτηνεσι ℵT	supplied: printed with no ]; the one κτήνεσιν of 48:13
+ps	oldtestamenting02swet	296	2	{σκάνδαλον αὐτοῖς} σκανδαλον αυτοις sup ras et in mg Aᵃ?	supplied: printed with no ]; the one σκάνδαλον αὐτοῖς of 48:14
+ps	oldtestamenting02swet	296	3	{ἔθεντο} εθετο ℵ	supplied: printed with no ]; the one ἔθεντο of 48:15
+ps	oldtestamenting02swet	296	3	{ποιμαίνει} ποιμανει Bᵃᵇ ℵART	supplied: printed with no ]; the one ποιμαίνει of 48:15
+ps	oldtestamenting02swet	296	3	{κατακυριεύσουσιν} κατακυριευσωσιν A	supplied: printed with no ]; the one κατακυριεύσουσιν of 48:15
+ps	oldtestamenting02swet	296	3	{βοήθεια} βοηθια T	supplied: printed with no ]; the one βοήθεια of 48:15
+ps	oldtestamenting02swet	296	3	{παλαιωθήσεται} επαλαιωθη ℵ*	supplied: printed with no ]; the one παλαιωθήσεται of 48:15
+ps	oldtestamenting02swet	296	3	{ἐκ τῆς δόξης} εκ της δοξης inc stich in A	supplied: printed with no ]; the one ἐκ τῆς δόξης (A begins a stichos there) of 48:15
+ps	oldtestamenting02swet	296	4	{λυτρώσεται} λυτρωσηται T	supplied: printed with no ]; the one λυτρώσεται of 48:16
+ps	oldtestamenting02swet	296	4	{λαμβάνῃ} λαμβανει RᵛⁱᵈT	supplied: printed with no ]; the one λαμβάνῃ of 48:16
+ps	oldtestamenting02swet	296	5	{πλουτήσῃ} πλουτησει A	supplied: printed with no ]; the one πλουτήσῃ of 48:17
+ps	oldtestamenting02swet	296	6	{λήμψεται} ληψεται T	supplied: printed with no ]; the one λήμψεται of 48:18
+ps	oldtestamenting02swet	296	6	{συνκαταβήσεται} συγκαταβ. Bᵃᵇ	supplied: printed with no ]; the one συνκαταβήσεται of 48:18
+ps	oldtestamenting02swet	296	7	{ἐξομολογήσεταί} εξομολογηθησεται ℵ*	supplied: printed with no ]; the one ἐξομολογήσεταί of 48:19
+ps	oldtestamenting02swet	296	9	{παρασυνεβλήθη} παρεσυνεβληθη AT	supplied: printed with no ]; the one παρασυνεβλήθη of 48:21
+ps	oldtestamenting02swet	296	9	{κτήνεσιν} κτηνεσι RT	supplied: printed with no ]; the one κτήνεσιν of 48:21
+ps	oldtestamenting02swet	296	10	Ασαφ] Δ̅α̅δ̅ AR	image: (strip, 2x) a bar over Δαδ

@@ -1,0 +1,11 @@
+book	scan	leaf	line	text	basis
+deut	theoldtestamenti00unknuoft	375	2	τεσσαρ. Bᵇ	image (4x): a small mark (breve or dot) printed over the first σ of τεσσαρ.; not representable, written τεσσαρ.
+deut	theoldtestamenti00unknuoft	375	3	παρηλθομεν] ανεβημεν F	ambiguous: lemma printed without 1°/2° and παρήλθομεν stands twice in 2:8; placed after επιστρεψαντες, so likely 2°, left as printed
+deut	theoldtestamenti00unknuoft	375	8	Ζαρε sic Aᵃ?	ambiguous: format: printed [sic] in brackets; the parser refuses brackets, written sic
+deut	theoldtestamenti00unknuoft	375	10	εξαναλωσαι Bᵃᵇ (εξανηλ. B*)	ambiguous: format: lemma printed with witnesses and a parenthesized reading before ]; the parser does not split it, so the lemma is unmatched
+deut	theoldtestamenti00unknuoft	375	5	F*?¹?	image (4x): F*?¹? as at Deut inscr, Swete unsure of F* or F¹
+deut	theoldtestamenti00unknuoft	375	8	Ζαρε [sic] Aᵃ?	image: print restored (#218 tooling round): [sic] in its brackets as printed
+deut	theoldtestamenti00unknuoft	375	10	εξαναλωσαι Bᵃᵇ (εξανηλ. B*)	image: the tools now read lemma witnesses before a parenthesized reading; the lemma matches (#218 tooling round)
+deut	theoldtestamenti00unknuoft	375	4	A* ᵛⁱᵈ	image (4x): superscripts restored as printed: "* vid" set with a space; wave 1 had A*ᵛⁱᵈ
+deut	theoldtestamenti00unknuoft	375	8	A* ᵛⁱᵈ	image (4x): superscripts restored as printed: "* vid" set with a space; wave 1 had A*ᵛⁱᵈ
+deut	theoldtestamenti00unknuoft	375	9	A* ᵛⁱᵈ	image (4x): superscripts restored as printed: "* vid" set with a space; wave 1 had A*ᵛⁱᵈ

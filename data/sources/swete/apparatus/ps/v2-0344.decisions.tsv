@@ -1,0 +1,7 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	344	1	— Stich 16 Bℵ 15 AR 17 T	ambiguous: format: the stichometry is printed after the psalm's last note with no stroke (as on every Psalms leaf); the parser attaches the counts to the note before as sigla, and the leaf fails the # collated check on them (known tooling bug)
+ps	oldtestamenting02swet	344	1	(-σης A* [εις sup ras Aᵃ?] T)	ambiguous: format: a letter correction inside the lemma (A* -σης, εις over an erasure by Aᵃ?, T -σης); the rows read it so
+ps	oldtestamenting02swet	344	1	A?⁽ᵐᵍ⁾	image: (strip, 2x) ?(mg) raised after A
+ps	oldtestamenting02swet	344	7	ℵᶜ·ᵃ(? R)	ambiguous: format: (? R) after each reading says R doubtfully reads Γαιβαλ or Γεβαλ (Swete cannot tell); the rows give R two agrees rows with the mark ?
+ps	oldtestamenting02swet	344	9	Κισσω̄|	image: (strip, 2x) a bar over ω and a thin stroke against it
+ps	oldtestamenting02swet	344	0	ℵART	image: margin siglum ℵART

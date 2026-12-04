@@ -1,0 +1,3 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	277	7	— Stich 26 BℵAR	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before (rows give the counts as witnesses, status ok), and the leaf fails the # collated check on them
+ps	oldtestamenting02swet	277	4	ℵ*R* ᶠᵒʳᵗ	image: (strip, 2x) fort raised after R* and a space

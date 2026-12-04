@@ -1,0 +1,7 @@
+book	scan	leaf	line	text	basis
+gen	theoldtestamenti00unknuoft	100	8	{γυναῖκας ἑαυτῷ}	supplied: 𝐷 transposes the two words, E abbreviates
+gen	theoldtestamenti00unknuoft	100	8	Χετγαιου	image (4x): Χετγαιου as printed
+gen	theoldtestamenti00unknuoft	100	10	Βασεμ’	image: an apostrophe after Βασεμ as printed
+gen	theoldtestamenti00unknuoft	100	14	A𝐷+𝐷ˢⁱˡ	ambiguous: format: Swete's 𝐷+𝐷ˢⁱˡ (as at 32:24, leaf 94) printed close; the parser keeps it in the lemma and gives A, 𝐷, 𝐷ˢⁱˡ no rows
+gen	theoldtestamenti00unknuoft	100	16	υιος] pr ο E	ambiguous: υιος stands twice in the verse (υιος Αδα, υιος Βασεμμαθ) and Swete prints no 1° or 2°
+gen	theoldtestamenti00unknuoft	100	17	𝐷+𝐷ˢⁱˡ	ambiguous: format: Swete's 𝐷+𝐷ˢⁱˡ printed close; the parser takes it as a mark, joins Ελιφας οι υιοι to E's reading and gives 𝐷 and 𝐷ˢⁱˡ no rows

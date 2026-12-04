@@ -51,6 +51,8 @@ beforeAll(() => {
   mkdirSync(join(root, "data/sources"), { recursive: true });
   cpSync(SWETE, join(root, SWETE), { recursive: true });
   cpSync("data/books.tsv", join(root, "data/books.tsv"));
+  // (apparatus done runs the schema check, round 8)
+  cpSync("data/schema", join(root, "data/schema"), { recursive: true });
   savedCache = process.env.GSB_SWETE_CACHE;
   process.env.GSB_SWETE_CACHE = cache;
 });
@@ -220,16 +222,73 @@ describe("gsb-swete apparatus on data/", () => {
     const r = inCopy(() => swete(["apparatus", "status", "ruth"]));
     expect([r.code, r.stdout.split("\n").at(-2)]).toEqual([0, "7 done, 0 wip, 0 FAIL, 0 missing"]);
   });
-  it("lists the leaves by state and cuts the rest into batches, one book each", () => {
+  it("lists the leaves by state, with no batch left once every leaf is done", () => {
     const r = inCopy(() => swete(["apparatus", "batches", "12"]));
     expect([r.code, r.stderr]).toEqual([0, ""]);
     expect(r.stdout).toMatch(/^ruth +570-576 +7 +0 +0 +0 +0$/m);
-    expect(r.stdout).toMatch(/^001 {2}gen 33-[0-9]+$/m);
-    // Obadiah's 3 leaves are one batch; Daniel's alternate leaves are listed.
-    expect(r.stdout).toMatch(/^[0-9]{3} {2}obad 69-71$/m);
-    expect(r.stdout).toMatch(/^[0-9]{3} {2}dan 526,528,/m);
-    expect(r.stdout).not.toMatch(/ ruth /);
+    // Every leaf is done now (#218), so no batch is left to cut.
+    expect(r.stdout).toMatch(/^obad +69-71 +3 +0 +0 +0 +0$/m);
+    expect(r.stdout).toMatch(/^total +1941 leaves: 1941 done, 0 wip, 0 FAIL, 0 missing/m);
+    expect(r.stdout).not.toMatch(/^[0-9]{3} {2}/m);
     expect(swete(["apparatus", "batches", "0"]).code).toBe(1);
+  }, 60_000);
+  it("logs a decision for the leaf as a whole (LINE 0) before any verse line", () => {
+    const file = `${SWETE}/apparatus/gen/v1-0044.txt`;
+    writeFileSync(join(root, file), "# theoldtestamenti00unknuoft leaf 0044 (printed page 12)\n");
+    const r = inCopy(() =>
+      swete(["apparatus", "flag", "gen", "44", "0", "band", "image: band set by hand"])
+    );
+    expect([r.code, r.stderr]).toEqual([0, ""]);
+    expect(readFileSync(join(root, file.replace(".txt", ".decisions.tsv")), "utf8")).toMatch(
+      /\t44\t0\tband\timage: band set by hand\n$/
+    );
+    expect(inCopy(() => swete(["apparatus", "flag", "gen", "44", "3", "x", "image: y"])).code).toBe(
+      1
+    );
+  });
+  it("logs a supplied lemma, and a note's end printed on the next leaf (continued:)", () => {
+    const head = (n: number) =>
+      `# theoldtestamenti00unknuoft leaf 00${n} (printed page ${n - 32})\n# box 1 2 3 4\n`;
+    const file = (n: number) => `${SWETE}/apparatus/gen/v1-00${n}.txt`;
+    writeFileSync(join(root, file(44)), head(44) + "10:1 αβ] γδ A | εζ...κλ] ηθ ικ A\n");
+    writeFileSync(join(root, file(45)), head(45) + "10:2 μν] ξο A\n");
+    const flag = (...a: string[]) => inCopy(() => swete(["apparatus", "flag", "gen", ...a]));
+    expect(flag("44", "1", "γδ A", "supplied: the lemma ours").code).toBe(0);
+    expect(flag("45", "0", "ηθ ικ A", "continued: the 10:1 note begun on leaf 44").code).toBe(0);
+    // the text must be the end of the note as leaf 44 has it, on LINE 0
+    expect(flag("45", "0", "ηθ ικ B", "continued: x").stderr).toContain("leaf 44's file has no");
+    expect(flag("45", "1", "ηθ ικ A", "continued: x").code).toBe(1);
+    expect(flag("45", "1", "ξο A", "guess: x").code).toBe(1);
+  });
+  it("checks a leaf that will not stamp, writing nothing (apparatus check)", () => {
+    const file = `${SWETE}/apparatus/ruth/v1-0571.txt`;
+    const was = readFileSync(join(root, file), "utf8");
+    writeFileSync(join(root, file), was + "1:22 εν] ενι\n");
+    const r = inCopy(() => swete(["apparatus", "check", "ruth", "571"]));
+    expect(r.code).toBe(1);
+    expect(r.stdout).toMatch(/^ruth\t1:11\t571\t/m);
+    expect(r.stdout).toContain("a reading with no witness: ενι");
+    expect(r.stdout).toMatch(/\(nothing written\)/);
+    expect(readFileSync(join(root, file), "utf8")).toBe(was + "1:22 εν] ενι\n");
+    writeFileSync(join(root, file), was);
+  });
+  it("sets the margin siglum by hand and warns of a siglum the leaf does not collate (apparatus collated)", () => {
+    const file = `${SWETE}/apparatus/ruth/v1-0571.txt`;
+    const was = readFileSync(join(root, file), "utf8");
+    writeFileSync(join(root, file), was + "1:22 εν] ενι ℵ\n");
+    const set = (s: string) => inCopy(() => swete(["apparatus", "collated", "ruth", "571", s]));
+    expect(set("Syr").code).toBe(1);
+    const r = set("A");
+    expect(r.code).toBe(0);
+    expect(r.stdout).toContain("ℵ is not collated on this leaf (# collated A)");
+    expect(readFileSync(join(root, file), "utf8")).toMatch(/^# box [^\n]*\n# collated A\n/m);
+    const st = inCopy(() => swete(["apparatus", "status", "ruth"]));
+    expect([st.code, st.stdout.includes("FAIL")]).toEqual([1, true]);
+    // (round 8) done refuses it too, as check/data does
+    const done = inCopy(() => swete(["apparatus", "done", "ruth", "571"]));
+    expect(done.code).toBe(1);
+    expect(done.stdout).toContain("ℵ is not collated on this leaf");
+    writeFileSync(join(root, file), was);
   });
   it("answers bad arguments with its usage", () => {
     const r = swete(["apparatus", "nope"]);

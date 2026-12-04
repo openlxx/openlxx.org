@@ -1,0 +1,25 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	136	0	ℵAQΓ	image: the margin siglum ℵAQΓ printed at the left of the first line; collated set by hand, the OCR read ℵAQT
+isa	oldtestgreek00unknuoft	136	1	7:1 Αραμ] σ′α′ Συριας Qᵐᵍ	dropped: Symmachus and Aquila (rule 21); the whole note
+isa	oldtestgreek00unknuoft	136	2	7:2 α′ ως Qᵐᵍ	dropped: Aquila (rule 21), from the ον τροπον note; kept pr οταν A
+isa	oldtestgreek00unknuoft	136	2	7:2 α′ σαλευεται ξυλα δρυμου εκ προσωπου ανεμου Qᵐᵍ	dropped: Aquila (rule 21), from the εν δρυμω...σαλευθη note; kept pr οταν Q
+isa	oldtestgreek00unknuoft	136	2	7:2 σαλευθη] adnot αντι του εθορυβηθη κατα δε τον Συμμαχον εκλονηθη Γ?ᵐᵍ	dropped: a Γ?ᵐᵍ scholion giving Symmachus' reading (rule 21); the whole note
+isa	oldtestgreek00unknuoft	136	3	7:3 γναφεως] οι γ′ ομοιως Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note
+isa	oldtestgreek00unknuoft	136	5	7:5 θ′ ※ Εφραιμ ϗ ο υιος του Ρομελιου Qᵐᵍ	dropped: Theodotion (rule 21), from the πονηραν note; kept + λεγονταις ℵ* (-τες ℵᶜ·ᵇ) + περι σου λεγοντες AQΓ
+isa	oldtestgreek00unknuoft	136	6	7:6 α′ αποσχισωμεν αυτην Qᵐᵍ	dropped: Aquila (rule 21), from the αποστρεψωμεν note
+isa	oldtestgreek00unknuoft	136	8	7:8 Αραμ] α′σ′ Συριας θ′ Αρ. Qᵐᵍ	dropped: Aquila, Symmachus, Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	136	9	7:9 Σομορων 1°] α′σ′ Σαμαρεια Qᵐᵍ	dropped: Aquila and Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	136	0	7:13 μη μικρον ...αγωνα (2°)] α′ μητι ολιγο̄ απομοχθουν ανδρας οτι μοχθουται ϗ γε τον θ̅ν̅ μου σ′ μη ουκ αυταρκες υμιν κοπουν αν̅ο̅υ̅ς̅ οτι κοπουτε ετι ϗ τον θ̅ν̅ μου Qᵐᵍ	dropped: Aquila and Symmachus (rule 21); the whole note, the only note of 7:13 on this leaf
+isa	oldtestgreek00unknuoft	136	1	{Ῥομελιὰ}	supplied: printed without ], Ρομελιου ℵᶜ·ᵇAQΓ for our Ῥομελιὰ (7:1)
+isa	oldtestgreek00unknuoft	136	3	{εἶπεν} ειπεν ℵAQΓ	ambiguous: printed without ], ειπεν ℵAQΓ, the same as our εἶπεν (B presumably differs); supplied lemma, the rows say agrees
+isa	oldtestgreek00unknuoft	136	4	{τῶν δαλῶν}	supplied: printed without ], των δαλων bis scr B* (non inst 2° Bᵃ)
+isa	oldtestgreek00unknuoft	136	6	(de ℵ non liq)	ambiguous: format: a remark that ℵ is not clear here; the rows give ℵ agrees
+isa	oldtestgreek00unknuoft	136	6	{συνλαλήσαντες}	supplied: printed without ], συλλαλησαντες for our συνλαλήσαντες
+isa	oldtestgreek00unknuoft	136	6	{ἀποστρέψομεν}	supplied: printed without ], αποστρεψωμεν for our ἀποστρέψομεν
+isa	oldtestgreek00unknuoft	136	7	{ἡ βουλὴ αὕτη}	supplied: printed without ], αυτη η βουλη ℵ, our ἡ βουλὴ αὕτη in the other order
+isa	oldtestgreek00unknuoft	136	8	(και η κ. Δ. Ρ. sub ※ Q?)	ambiguous: format: Q? marks καὶ ἡ κεφαλὴ Δαμασκοῦ Ῥασείμ with the asterisk; the rows give Q? a substitution of Ῥασείμ
+isa	oldtestgreek00unknuoft	136	8	{ἡ βασιλεία} η βασ. sub ÷ Q?	supplied: printed without ], η βασ. sub ÷ Q? (Q? obelizes ἡ βασιλεία)
+isa	oldtestgreek00unknuoft	136	8	{Δαμασκοῦ}	supplied: printed without ], Διαμασκου Q* for Δαμασκοῦ (8b; the only genitive)
+isa	oldtestgreek00unknuoft	136	8	{Ῥασείμ}	supplied: printed without ], Ρασειν AQ for our Ῥασείμ (8)
+isa	oldtestgreek00unknuoft	136	9	(Εφρεμ ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser keeps the group as a mark on ℵ*; the correctors get no rows
+isa	oldtestgreek00unknuoft	136	10	{Ἀχὰζ}	supplied: printed without ], Αχααζ A

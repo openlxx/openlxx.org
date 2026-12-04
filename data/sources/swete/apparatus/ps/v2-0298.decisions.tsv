@@ -1,0 +1,11 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	298	7	— Stich 48 BR 46 ℵ 49 T	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	298	3	hiat A usque LXXIX 10	ambiguous: format: A breaks off here and is lacking up to Ps 79:10 (Swete's Roman chapter LXXIX); the parser reads the letters of LXXIX and the verse 10 as sigla (L X X I X 10, not collated), so the leaf fails check; kept as printed
+ps	oldtestamenting02swet	298	1	{παιδίαν} παιδειαν Bᵃᵇ	supplied: printed with no ]; the one παιδίαν of 49:17
+ps	oldtestamenting02swet	298	1	{τοὺς λόγους} τας λογους A	supplied: printed with no ]; the one τοὺς λόγους of 49:17
+ps	oldtestamenting02swet	298	2	{μοιχῶν} μοιχου T	supplied: printed with no ]; the one μοιχῶν of 49:18
+ps	oldtestamenting02swet	298	4	{κατελάλεις} καταλαλεις R¹	supplied: printed with no ]; the one κατελάλεις of 49:20
+ps	oldtestamenting02swet	298	7	{δοξάσει} δοξαση T	supplied: printed with no ]; the one δοξάσει of 49:23
+ps	oldtestamenting02swet	298	8	{Ναθὰν} Ναθαμ R*	supplied: printed with no ]; the one Ναθάν of 50:2
+ps	oldtestamenting02swet	298	9	{οἰκτιρμῶν} οικτειρμων ℵ	supplied: printed with no ]; the one οἰκτιρμῶν of 50:3
+ps	oldtestamenting02swet	298	7	Bℵ* ᶜ·ᵇ R]	image: (strip, 2x) * then c.b raised and spaced, as on leaf 297; the rows read ℵ* and ℵᶜ·ᵇ

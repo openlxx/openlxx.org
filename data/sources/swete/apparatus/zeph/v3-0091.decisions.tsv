@@ -1,0 +1,13 @@
+book	scan	leaf	line	text	basis
+zeph	oldtestgreek00unknuoft	91	8	(διαφθ. ℵᶜ·ᵇ postea καταφθ.)	ambiguous: format: ℵᶜ·ᵇ restored διαφθ. (our text), afterwards καταφθ. again; the parser refuses the Greek after postea as a reading with no witness, so the leaf does not stamp (kept as printed)
+zeph	oldtestgreek00unknuoft	91	4	(-ποιθ. ℵᶜ·ᵇ)	ambiguous: format: ℵᶜ·ᵇ restores επεποιθει (our text); the rows give a substitution -ποιθ. instead of agrees
+zeph	oldtestgreek00unknuoft	91	5	ℵᶜ·ᵃ ⁽ᵛⁱᵈ⁾,ᶜ·ᵇ	ambiguous: format: image (4x): two hands in one superscript (c.a (vid), c.b); the rows give ℵᶜ·ᵃ only, with ⁽ᵛⁱᵈ⁾,ᶜ·ᵇ as a mark
+zeph	oldtestgreek00unknuoft	91	7	ℵ¹ ⁽ᵛⁱᵈ⁾ ᶜ·ᵃ,ᶜ·ᵇ	ambiguous: format: image (4x): three hands in one superscript (1 (vid) c.a, c.b); the rows give ℵ¹ ⁽ᵛⁱᵈ⁾ only
+zeph	oldtestgreek00unknuoft	91	9	ℵ¹ ᶜ·ᵃ,ᶜ·ᵇ	ambiguous: format: image (4x): two hands in one superscript (1 c.a, c.b); the rows give one witness
+zeph	oldtestgreek00unknuoft	91	5	ℵ¹?ᶜ·ᵇ	image (4x): superscript 1?c.b, as printed (rows give ℵ¹? and ℵᶜ·ᵇ)
+zeph	oldtestgreek00unknuoft	91	5	λεοντες] incep λο ℵ*	ambiguous: format: letter correction: ℵ* began λο for λε; the rows give a substitution λο with incep as a mark
+zeph	oldtestgreek00unknuoft	91	3	(superscr π Qᵃ ᵛⁱᵈ)	ambiguous: format: letter correction: Qᵃ wrote π above εν (making επ); the rows agree
+zeph	oldtestgreek00unknuoft	91	1	αφανσμω̄ ℵ	image (4x): printed so, with a bar over the final ω
+zeph	oldtestgreek00unknuoft	91	2	(χαμαιλ. ℵᶜ·ᵃ χαμελ. ℵᶜ·ᵇ⁽ᵛⁱᵈ⁾)	image (4x): ℵᶜ·ᵇ⁽ᵛⁱᵈ⁾ set close, as printed
+zeph	oldtestgreek00unknuoft	91	4	ℵ? (postea απολ.)	image (4x): ℵ? (siglum with a raised ?) wrote λελυτρ., afterwards απολ.; kept as printed
+zeph	oldtestgreek00unknuoft	91	9	επιφυλις Γ*	image: the note ends the leaf with Γ*; leaf 92 begins with 3:8, so it does not run on

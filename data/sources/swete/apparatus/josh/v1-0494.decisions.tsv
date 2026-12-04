@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+josh	theoldtestamenti00unknuoft	494	9	{Βενιαμεὶν} Βαινιαμιν A (ita 9, 17)	ambiguous: format: "(ita 9, 17)" (A spells so at verses 9 and 17 too) is read by the parser as a remark "ita 9," plus the siglum 17, giving a false row for 17; kept as printed
+josh	theoldtestamenti00unknuoft	494	9	{κληρωτεὶ} κληρωτι A (item 5, 6, 7, 8)	ambiguous: format: our 21:6 has no κληρωτεί, so the item row at 21:6 is unmatched; kept as printed
+josh	theoldtestamenti00unknuoft	494	2	A (om B)	ambiguous: format: 20:4-6, a passage A has and B (our text) omits, printed with no lemma; no verse of ours to supply one from (rows: no-verse); verse numbers (5) (6) inside the reading and the line-end strokes as printed; τω̄| read on a zoom (4x)
+josh	theoldtestamenti00unknuoft	494	8	(item infra pluries)	ambiguous: format: a remark (A spells so often below) kept as printed; it rides on the rows as a mark

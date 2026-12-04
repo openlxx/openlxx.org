@@ -1,0 +1,8 @@
+book	scan	leaf	line	text	basis
+exod	theoldtestamenti00unknuoft	137	8	ελαβεν F	ambiguous: format: printed ε[λ]αβεν F (λ bracketed: lost or supplied in F); the parser takes ] as the end of a lemma, so written without the brackets
+exod	theoldtestamenti00unknuoft	137	8	θειβ... F	ambiguous: format: printed θειβ...F with no space; a space added so F parses as the witness
+exod	theoldtestamenti00unknuoft	137	1	Bᵃ?ᵇ?AF	image: superscript a?b? after B, then AF; each ? written on the line
+exod	theoldtestamenti00unknuoft	137	8	B* (?)	image: printed B* (?) on the line; kept as a mark
+exod	theoldtestamenti00unknuoft	137	8	{αὐτὸ ἔτι κρύπτειν}	image: no lemma printed; ετι κρ. αυτο plainly stands for αὐτὸ ἔτι κρύπτειν
+exod	theoldtestamenti00unknuoft	137	8	ε[λ]αβεν F	image: print restored (#218 tooling round): ε[λ]αβεν with its brackets as printed
+exod	theoldtestamenti00unknuoft	137	8	θειβ...F	image: print restored (#218 tooling round): θειβ...F unspaced as printed; the parser splits the gap off

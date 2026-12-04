@@ -1,0 +1,16 @@
+book	scan	leaf	line	text	basis
+dan	oldtestgreek00unknuoft	570	2	7:5 εν μ. οδ. αυτης Syr	dropped: Syro-Hexapla, its reading after 87's in the ※ note (rule 21)
+dan	oldtestgreek00unknuoft	570	3	7:6 + και γλωσσα εδοθη αυτω Syr	dropped: Syro-Hexapla, the addition after τω θηριω (in ω bis ras aliq 87ᵃ)]; the lemma with 87ᵃ's remark is kept (rule 21)
+dan	oldtestgreek00unknuoft	570	5	7:8 ΚΑΙ ΒΟΥΛΑΙ Syrᵐᵍ	dropped: Syro-Hexapla margin, Greek words in its margin (rule 21)
+dan	oldtestgreek00unknuoft	570	5	7:8 πολλαι] μεγαλαι Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	570	5	7:8 εξηρανθησαν δι αυτου (ΔΙ ΑΥΤΟΥ Syrᵐᵍ)] εξερριζωθη απο προσωπου αυτου Syrᵐᵍ	dropped: Syro-Hexapla text and margin (rule 21)
+dan	oldtestgreek00unknuoft	570	5	7:8 Syr	dropped: Syro-Hexapla, witness beside 87 at ÷ και εποιει πολεμον...αγιους (rule 21)
+dan	oldtestgreek00unknuoft	570	0	7:9 τροχοι] αρμα Syrᵐᵍ ᵛⁱᵈ	dropped: Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	570	7	7:9-10 Syr	dropped: Syro-Hexapla, witness after 87 (deest ↙) (rule 21)
+dan	oldtestgreek00unknuoft	570	0	7:10 ΚΡΙΤΗΡΙΟΝ Syrᵐᵍ	dropped: Syro-Hexapla margin, a Greek word in its margin (rule 21)
+dan	oldtestgreek00unknuoft	570	0	7:11 ※ θεωρων ημην Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	570	3	τω θηριω (in ω bis ras aliq 87ᵃ)]	ambiguous: format: a lemma with 87ᵃ's remark inside it and no reading left after the Syr addition is dropped; the parser takes the remark into the lemma and leaves τῷ θηρίῳ of 7:6 unmatched
+dan	oldtestgreek00unknuoft	570	5	και ιδου]	ambiguous: lemma printed without 1°/2°; καὶ ἰδοὺ stands twice in Swete's 7:8 (καὶ ἰδοὺ ἄλλο ἓν κέρας, καὶ ἰδοὺ ὀφθαλμοὶ); left ambiguous
+dan	oldtestgreek00unknuoft	570	5	÷ και εποιει πολεμον προς τους (÷ 87) αγιους 87	ambiguous: format: the obelus is printed at the span start (Syr's) and (÷ 87) before αγιους, where 87 places its own; two agrees rows for 87 over the whole span; the place of 87's sign is not expressed
+dan	oldtestgreek00unknuoft	570	7	※ τροχοι αυτου πυρ καιομενον (※ 87)...ελκων 87	ambiguous: format: the asterisk is printed at the span start (Syr's) and (※ 87) after καιομενον, where 87 places its own; two agrees rows for 87 over the whole span; the place of 87's sign is not expressed
+dan	oldtestgreek00unknuoft	570	1	adnot η βασιλεια των Βαβυλωνιων 87ᵐᵍ ⁱⁿᶠ	image (2x): a scholion in 87's lower margin, Greek, kept; Swete names no word it stands against, so no lemma supplied (no-lemma); likewise the adnot notes at 7:5, 7:6, 7:7 without ]

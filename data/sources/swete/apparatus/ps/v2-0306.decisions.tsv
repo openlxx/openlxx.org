@@ -1,0 +1,4 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	306	9	— Stich 22 BℵRT	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser attaches the counts to the note before as sigla, and the leaf fails the # collated check on them (known tooling bug)
+ps	oldtestamenting02swet	306	1	{μὴ διαφθείρῃς· τῷ Δαυεὶδ}	supplied: printed with no ]; ℵ has the point after Δαυειδ, not after διαφθειρης
+ps	oldtestamenting02swet	306	2	Bᵃ?ᵇℵ	image: (strip, 2x) a?b raised after B

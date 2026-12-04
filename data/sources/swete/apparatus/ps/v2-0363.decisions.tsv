@@ -1,0 +1,6 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	363	1	— Stich 29 BℵAT 27 R	ambiguous: format: the stichometry is printed after 95:13's last note with no stroke, so the parser reads it as part of that note: the counts become witnesses (not collated); kept as printed; leaf blocked until the tooling reads it
+ps	oldtestamenting02swet	363	2	η γη] om η R	ambiguous: lemma: Swete prints η γη] with no 1°/2° (image), and 96:1 (title and verse) has ἡ γῆ twice; the second (ἀγαλλιάσεται ἡ γῆ) is likely; left ambiguous
+ps	oldtestamenting02swet	363	2	{ἐβασίλευσεν, ἀγαλλιάσεται} σιλευσεν αγαλλια sup ras ℵ¹	ambiguous: format: letter correction: ℵ¹ wrote σιλευσεν αγαλλια (the end of ἐβασίλευσεν and the start of ἀγαλλιάσεται) over an erasure; supplied: printed with no ], the two words those letters belong to; the rows give ℵ¹ agrees
+ps	oldtestamenting02swet	363	6	ιδοσαν ℵ*Aᵃ?[? R] ιδον ℵᶜ·ᵃA*T	ambiguous: format: image (5x): a? raised after A, then [? R] in brackets: R perhaps reads ιδοσαν; the parser takes the bracket as letters lost and joins the two readings, giving ℵᶜ·ᵃ A* T the whole and ℵ* Aᵃ? no row; kept as printed
+ps	oldtestamenting02swet	363	8	ηγαλλιασονται (sic) R	image: (strip, 2x) printed so, with (sic)

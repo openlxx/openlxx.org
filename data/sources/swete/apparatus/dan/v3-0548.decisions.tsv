@@ -1,0 +1,23 @@
+book	scan	leaf	line	text	basis
+dan	oldtestgreek00unknuoft	548	0	band	image: band bottom moved from 2491 to 2518: the suggested band cut the last apparatus line (3:97, εποιησε Σ. Μ. Α....Syrᵐᵍ)
+dan	oldtestgreek00unknuoft	548	1	3:91 Syr	dropped: Syro-Hexapla, witness beside 87 at ÷ και εγενετο (rule 21)
+dan	oldtestgreek00unknuoft	548	1	3:91 τοις φιλοις] θ′ τω οδηγω (sic) Syrᵐᵍ	dropped: Theodotion, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	548	2	3:91-92 Syr	dropped: Syro-Hexapla, witness beside 87 at ※ ουχι ανδρας (rule 21)
+dan	oldtestgreek00unknuoft	548	0	3:92 περιπατουντας] pr και Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	548	0	3:92 αγγελου] υιου Syrᵐᵍ	dropped: Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	548	0	3:93 εξ ονοματος] εξ ονοματων αυτων Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	548	0	3:93 του θεου] bis scr Syr* (improb 2°)	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	548	0	3:93 ουτως] τοτε Syrᵛⁱᵈ	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	548	0	3:94 και τα σαραβαρα αυτων ουκ] σ′θ′ ουδε τα υποδηματα (? τας αναξυριδας) αυτων Syrᵐᵍ	dropped: Symmachus and Theodotion, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	548	3	3:95 Κυριος] + ο θεος Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	548	3	3:95 Αβδεναγω] pr και Syr : item 96	dropped: Syro-Hexapla, here and at 3:96 (rule 21)
+dan	oldtestgreek00unknuoft	548	3	3:95 τους ελπισαντας...ηθετησαν] σ′ οτι πεποιθοτες επ αυτον το ρημα το βασιλικον ηθετ. Syrᵐᵍ	dropped: Symmachus, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	548	3	3:95 τα σωματα] το σωμα Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	548	3	3:95 Syr	dropped: Syro-Hexapla, witness after 87 (εμ|πυ÷ρισμ.) at ÷ εις εμπυρισμον (rule 21)
+dan	oldtestgreek00unknuoft	548	0	3:97 ουτως ουν...κατεστησεν αυτ. αρχοντας] σ′ ουτως εκ τουτου ο β. εν προαγωγη εποιησε Σ. Μ. Α....Syrᵐᵍ	dropped: Symmachus, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	548	1	(εγε|÷|νετο 87)	image (3x): 87 sets its obelus inside εγε|÷|νετο between two thin strokes, as printed
+dan	oldtestgreek00unknuoft	548	1	(÷ 87)	ambiguous: format: Swete prints ÷ και εγενετο, then (εγε|÷|νετο 87), (÷ 87) after βασιλεα and (÷ 87) after αυτων: 87 seems to set its obelus at three places inside the span; the parser gives 87 four rows (three agrees over the whole span, one on ἐγένετο); the positions are not expressed
+dan	oldtestgreek00unknuoft	548	2	(pr ⁒ 87)	ambiguous: sign: Swete prints a slanted obelus, two points either side of a slash (•/•, image 3x), for 87; written ⁒ (U+2052) as the nearest character; owner to check
+dan	oldtestgreek00unknuoft	548	2	※ (pr ⁒ 87)	ambiguous: format: (pr ⁒ 87) seems to say 87 sets ⁒ before the span where Syr has ※; the parser gives 87 an agrees row with ※ and an addition of ⁒: the ※ row says wrongly what 87 has
+dan	oldtestgreek00unknuoft	548	4	|×|	image (3x): 87 marks the verse break between ουτως and ουτως with × set between two thin strokes, as printed; the row is agrees with |×| as its mark
+dan	oldtestgreek00unknuoft	548	4	{οὕτως. οὕτως}	supplied: Swete prints ουτως |×| ουτως 87 at 96—97: the οὕτως ending 3:96 and the οὕτως beginning 3:97

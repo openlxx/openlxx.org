@@ -1,0 +1,7 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	339	6	— Stich 162 B 159 ℵRT	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	339	7	ο 2° rescr ℵ¹ (κληρονωμιαν ℵ* ᶠᵒʳᵗ)	ambiguous: format: a letter correction (ℵ¹ rewrote the second ο, ℵ* probably wrote ω); the rows give ℵ¹ agrees with ο as its reading and the raised fort as part of the siglum ℵ* ᶠᵒʳᵗ
+ps	oldtestamenting02swet	339	4	Σιων ℵR (? Σειων)	ambiguous: format: (? Σειων) is Swete doubting whether R reads Σειων; the rows give R Σιων with the remark as a mark
+ps	oldtestamenting02swet	339	1	{κλαυσθήσονται} κλαυθησονται Bᵇ ᵛⁱᵈR	supplied: printed with no ]; the one κλαυσθήσονται of 77:64; b and vid raised and spaced, vid close to R
+ps	oldtestamenting02swet	339	2	{ἐξηγέρθη} εξηγερθην R	supplied: printed with no ]; the one ἐξηγέρθη of 77:65
+ps	oldtestamenting02swet	339	5	{μονοκερώτων} μονοκερωτος T	supplied: printed with no ]; the one μονοκερώτων of 77:69

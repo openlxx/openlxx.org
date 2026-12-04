@@ -1,0 +1,31 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	142	0	ℵAQΓ	image: the margin siglum ℵAQΓ printed at the left of the first line; collated set by hand, the OCR read ℵAQT
+isa	oldtestgreek00unknuoft	142	1	9:17 αυτων 2°, 3°] οι γ′ αυτου Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note
+isa	oldtestgreek00unknuoft	142	5	9:21 θυμος] + ※ οι γ′ αυτου Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note
+isa	oldtestgreek00unknuoft	142	7	10:2 [οι γ′ superscr]	dropped: οἱ γ′ (rule 21), the bracketed words inside Q?'s remark (pr ※ και [οι γ′ superscr] Q?): οἱ γ′ written above; kept (pr ※ και Q?)
+isa	oldtestgreek00unknuoft	142	7	10:2 (οι γ′ κρισῑ Qᵐᵍ)	dropped: οἱ γ′ (rule 21), from the κριμα note; kept κριματα ℵQ
+isa	oldtestgreek00unknuoft	142	9	10:4 του μη...απαγωγην] θ′ του μη καμψαι υπο δεσμο̄ Qᵐᵍ	dropped: Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	142	9	10:4 θ′ ο θυμος αυτου	dropped: Theodotion (rule 21), from the η οργη note; kept (οι ο′ η οργη) Qᵐᵍ, the Seventy
+isa	oldtestgreek00unknuoft	142	9	(οι ο′ η οργη) Qᵐᵍ	ambiguous: format: Qᵐᵍ notes that the Seventy (οἱ ο′) read ἡ ὀργή; the parser takes οι ο′ into Qᵐᵍ's reading
+isa	oldtestgreek00unknuoft	142	1	ουκ| B* ου|κ Bᵇ ⁽ᵛⁱᵈ⁾	ambiguous: no lemma printed: where B divides οὐκ at a line end; the verse has οὐκ three times and which is meant is not plain, so no lemma supplied
+isa	oldtestgreek00unknuoft	142	1	(κυριος [πιπι] Qᵐᵍ)	image: kept, owner ruling 2026-12-03 (Q4): Qᵐᵍ gives κυριος with [πιπι] (the divine name in Greek letters); a Greek manuscript's own words, kept; format: the rows read it as Qᵐᵍ's substitution
+isa	oldtestgreek00unknuoft	142	1	{πᾶσιν}	supplied: printed without ], πασι ℵAQΓ (ἐπὶ πᾶσιν τούτοις, the only πᾶσιν)
+isa	oldtestgreek00unknuoft	142	2	{συνκαταφάγεται}	supplied: printed without ], συγκαταφαγεται BᵃᵇAQᵃ
+isa	oldtestgreek00unknuoft	142	3	{συγκέκαυται}	supplied: printed without ], συνκεκαυτ. ℵQ*ᶠᵒʳᵗΓ
+isa	oldtestgreek00unknuoft	142	3	ℵQ*ᶠᵒʳᵗΓ	image (4x): fort raised close after Q*, and Γ set close after it, as written
+isa	oldtestgreek00unknuoft	142	4	{ἐμπλησθῇ}	supplied: printed without ], ενπλησθη ℵ*
+isa	oldtestgreek00unknuoft	142	5	{Μανασσὴ}	supplied: printed without ], Μαννασση (bis) A Μανασσης 1° Q: both Μανασσή of the verse; the rows give both
+isa	oldtestgreek00unknuoft	142	5	{Ἐφράιμ}	supplied: printed without ], Εφρεμ ℵ (bis): both Ἐφράιμ of the verse
+isa	oldtestgreek00unknuoft	142	5	{πολιορκήσουσιν}	supplied: printed without ], πολιορκησουσι B?
+isa	oldtestgreek00unknuoft	142	5	{τούτοις πᾶσιν}	supplied: printed without ], πασιν τουτοις ℵ πασι τουτοις Q
+isa	oldtestgreek00unknuoft	142	5	{ἀπεστράφη} απεστρα ut vid B* (φη in mg Bᵃᵇ)	ambiguous: format: letter correction: B* wrote απεστρα, Bᵃᵇ added φη in the margin; supplied lemma
+isa	oldtestgreek00unknuoft	142	6	{γράφουσιν 1°}	supplied: printed without ], γραφουσι (1°) B?
+isa	oldtestgreek00unknuoft	142	6	ο sup ras ℵ¹	ambiguous: format: sup ras part-reading: ο of οὐαί over an erasure
+isa	oldtestgreek00unknuoft	142	8	{ποιήσουσιν}	supplied: printed without ], ποιησουσι B?
+isa	oldtestgreek00unknuoft	142	8	{πόρρωθεν}	supplied: printed without ], πορωθεν ℵ*
+isa	oldtestgreek00unknuoft	142	8	{καὶ πρὸς τίνα καταφεύξεσθε} bis scr (in fin pag) και προς τινα καταφευξε ℵ* (om 1° ℵ?)	ambiguous: format: ℵ* wrote και προς τινα καταφευξε twice (at the foot of its page) and ℵ? removes the first; supplied lemma
+isa	oldtestgreek00unknuoft	142	8	βο, θ 1° sup ras ℵ¹	ambiguous: format: sup ras part-reading: βο and θ 1° of βοηθηθῆναι over an erasure
+isa	oldtestgreek00unknuoft	142	9	{ἀπαγωγήν}	supplied: printed without ], επαγωγην ℵA
+isa	oldtestgreek00unknuoft	142	9	{πᾶσι τούτοις}	supplied: printed without ], τουτοις πασιν AQ
+isa	oldtestgreek00unknuoft	142	9	ℵA et (pr ※) Qᵐᵍ	image: as printed; Qᵐᵍ has the addition under ※
+isa	oldtestgreek00unknuoft	142	10	οις sup ras ℵ¹	ambiguous: format: sup ras part-reading: οις of Ἀσσυρίοις over an erasure

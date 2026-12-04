@@ -1,0 +1,327 @@
+book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks	status
+nah	inscr	77	1	1					B	substitution		Ναουμ ζ		title
+nah	inscr	77	1	1					ℵ	substitution		Ναουμ ζ		title
+nah	inscr	77	1	1					A	substitution		Ναουμ ζ		title
+nah	inscr	77	1	1					Q	substitution		Ναουμ ζ		title
+nah	1:1	77	2	1	{Ἐλκεσαίου}	1:1	7	Ἐλκεσαίου.	ℵ*	substitution		Ελκαισεου		ok
+nah	1:1	77	2	1	{Ἐλκεσαίου}	1:1	7	Ἐλκεσαίου.	ℵᶜ·ᵇ	substitution		Ελκεσεου		ok
+nah	1:2	77	3	1	Κυριος 1°	1:2	5	Κύριος	Bᵃᵇ	addition	+	εκδικων		ok
+nah	1:2	77	3	2	εκδικων 2°	1:2	8	ἐκδικῶν	ℵᶜ·ᵃ	addition	pr	και		ok
+nah	1:2	77	3	3	Κυριος 2°	1:2	9	Κύριος	Q	omission	om	Κυριος	2°	ok
+nah	1:3	77	4	1	αθωον	1:3	9	ἀθῷον	ℵᶜ·ᵃ	substitution		αθοων		ok
+nah	1:3	77	4	1	αθωον	1:3	9	ἀθῷον	ℵᶜ·ᵇ	substitution		αθοων		ok
+nah	1:3	77	4	1	αθωον	1:3	9	ἀθῷον	A	substitution		αθοων		ok
+nah	1:3	77	4	1	αθωον	1:3	9	ἀθῷον	Qᵃ	substitution		αθοων		ok
+nah	1:3	77	4	1	αθωον	1:3	9	ἀθῷον	Q*	substitution		αθοον		ok
+nah	1:3	77	4	2	{ἀθῳώσει}	1:3	11	ἀθῳώσει	B*	substitution		αθοωσει		ok
+nah	1:3	77	4	2	{ἀθῳώσει}	1:3	11	ἀθῳώσει	ℵ	substitution		αθοωσει		ok
+nah	1:3	77	4	2	{ἀθῳώσει}	1:3	11	ἀθῳώσει	A	substitution		αθοωσει		ok
+nah	1:3	77	4	2	{ἀθῳώσει}	1:3	11	ἀθῳώσει	Q*	substitution		αθοωσει		ok
+nah	1:3	77	4	2	{ἀθῳώσει}	1:3	11	ἀθῳώσει	Bᵇ	agrees		αθωωσ.		ok
+nah	1:3	77	4	2	{ἀθῳώσει}	1:3	11	ἀθῳώσει	Qᵃ	agrees		αθωωσ.		ok
+nah	1:3	77	4	3	{συντελείᾳ}	1:3	14	συντελείᾳ	ℵ*	substitution		συντελια		ok
+nah	1:3	77	4	3	{συντελείᾳ}	1:3	14	συντελείᾳ	ℵᶜ·ᵇ	agrees		-λεια		ok
+nah	1:3	77	4	4	{συνσεισμῷ}	1:3	17	συνσεισμῷ	Bᵃᵇ	substitution		συσσεισμω		ok
+nah	1:3	77	4	4	{συνσεισμῷ}	1:3	17	συνσεισμῷ	ℵ	substitution		συσσεισμω		ok
+nah	1:3	77	4	4	{συνσεισμῷ}	1:3	17	συνσεισμῷ	Qᵃ	substitution		συσσεισμω		ok
+nah	1:4	77	5	1	{ὀλιγώθη}	1:4	11	ὀλιγώθη	Bᵇ	substitution		ωλιγωθη		ok
+nah	1:4	77	5	1	{ὀλιγώθη}	1:4	11	ὀλιγώθη	ℵ*	substitution		ωλιγωθη		ok
+nah	1:4	77	5	1	{ὀλιγώθη}	1:4	11	ὀλιγώθη	A	substitution		ωλιγωθη		ok
+nah	1:4	77	5	1	{ὀλιγώθη}	1:4	11	ὀλιγώθη	ℵᶜ·ᵃ	agrees		ολιγ.		ok
+nah	1:4	77	5	1	{ὀλιγώθη}	1:4	11	ὀλιγώθη	ℵᶜ·ᵇ	agrees		ολιγ.		ok
+nah	1:4	77	5	2	τα εξανθουντα	1:4	18-19	τὰ ἐξανθοῦντα	ℵᶜ·ᵇ	addition	pr	παντα		ok
+nah	1:4	77	5	3	{ἐξέλιπεν}	1:4	22	ἐξέλιπεν·	A	substitution		εξελειπεν		ok
+nah	1:4	77	5	3	{ἐξέλιπεν}	1:4	22	ἐξέλιπεν·	Q	substitution		εξελειπεν		ok
+nah	1:5	77	6	1	απ	1:5	4	ἀπ᾽	Q*	substitution		υπ		ok
+nah	1:5	77	6	2	και οι βουνοι εσαλευθησαν και α				ℵ*	omission	om	και οι βουνοι εσαλευθησαν και α		unmatched
+nah	1:5	77	6	2	και οι βουνοι εσαλευθησαν και α				ℵ¹?	remark			hab partim rescr partim inst	unmatched
+nah	1:5	77	6	2	και οι βουνοι εσαλευθησαν και α				ℵᵃ?	remark			hab partim rescr partim inst	unmatched
+nah	1:5	77	6	2	και οι βουνοι εσαλευθησαν και α				ℵᶜ·ᶜ	remark			hab partim rescr partim inst	unmatched
+nah	1:5	77	6	3	ανεσταλη	1:5	11	ἀνεστάλη	ℵᶜ·ᵇ	substitution		ανεστη		ok
+nah	1:5	77	6	3	ανεσταλη	1:5	11	ἀνεστάλη	ℵᶜ·ᶜ	agrees		ανεσταλ.	revoc	ok
+nah	1:5	77	6	4	{σύμπασα}	1:5	18	σύμπασα,	ℵ	substitution		συνπασα		ok
+nah	1:5	77	6	4	{σύμπασα}	1:5	18	σύμπασα,	A	substitution		συνπασα		ok
+nah	1:6	77	7	1	οργης	1:6	3	ὀργῆς	Q* ᵛⁱᵈ	omission	om	οργης		ok
+nah	1:6	77	7	1	οργης	1:6	3	ὀργῆς	Qᵃ ⁽ᵐᵍ⁾	agrees			hab	ok
+nah	1:8	77	8	1	{πορείας}	1:8	4	πορείας	ℵ	substitution		ποριας		ok
+nah	1:8	77	8	2	{συντέλειαν}	1:8	5	συντέλειαν	ℵ*	substitution		συντελιαν	: item 9	ok
+nah	1:9	77	8	2	{συντέλειαν}	1:9	6	συντέλειαν	ℵ*	substitution		συντελιαν	: item 9	ok
+nah	1:8	77	8	2	{συντέλειαν}	1:8	5	συντέλειαν	ℵᶜ·ᵇ	agrees		-λειαν		ok
+nah	1:9	77	9	1	τι	1:9	1	τί	Q*	omission	om	τι		ok
+nah	1:9	77	9	1	τι	1:9	1	τί	Qᵃ	agrees			superscr	ok
+nah	1:9	77	9	2	ποιησεται	1:9	8	ποιήσεται,	ℵᶜ·ᵇ	substitution		ποιησει		ok
+nah	1:9-10	77	10	1	ουκ εκδικησει ... χερσωθησεται	1:9	9-1:10#5	οὐκ ἐκδικήσει δὶς ἐπὶ τὸ αὐτὸ ἐν θλίψει· ὅτι ἕως θεμελίου αὐτοῦ χερσωθήσεται,	ℵ*	omission	om	ουκ εκδικησει ... χερσωθησεται		ok
+nah	1:9-10	77	10	1	ουκ εκδικησει ... χερσωθησεται	1:9	9-1:10#5	οὐκ ἐκδικήσει δὶς ἐπὶ τὸ αὐτὸ ἐν θλίψει· ὅτι ἕως θεμελίου αὐτοῦ χερσωθήσεται,	ℵᶜ·ᵃ	agrees			hab	ok
+nah	1:9-10	77	10	1	ουκ εκδικησει ... χερσωθησεται	1:9	9-1:10#5	οὐκ ἐκδικήσει δὶς ἐπὶ τὸ αὐτὸ ἐν θλίψει· ὅτι ἕως θεμελίου αὐτοῦ χερσωθήσεται,	ℵᶜ·ᵇ	agrees			hab	ok
+nah	1:10	77	11	1	αυτου	1:10	4	αὐτοῦ	ℵᶜ·ᵃ	substitution		αυτης		ok
+nah	1:10	77	11	1	αυτου	1:10	4	αὐτοῦ	ℵᶜ·ᵇ	substitution		αυτης		ok
+nah	1:10	77	11	1	αυτου	1:10	4	αὐτοῦ	A	substitution		αυτων		ok
+nah	1:10	77	11	2	{χερσωθήσεται}	1:10	5	χερσωθήσεται,	A	substitution		χερσωθησονται		ok
+nah	1:10	77	11	3	{ὡς σμῖλαξ}	1:10	7-8	ὡς σμῖλαξ	ℵ*	substitution		ωσμιλας		ok
+nah	1:10	77	11	3	{ὡς σμῖλαξ}	1:10	7-8	ὡς σμῖλαξ	ℵᶜ·ᵇ	agrees		ως σμιλαξ		ok
+nah	1:10	77	11	3	{ὡς σμῖλαξ}	1:10	7-8	ὡς σμῖλαξ	A	substitution		ωσμιλαξ		ok
+nah	1:11	77	12	1	εκ σου	1:11	1-2	ἐκ σοῦ	ℵ	substitution		εξ ου		ok
+nah	1:11	78	1	1	του κυριου	1:11	6-7	τοῦ κυρίου,	Q	omission	om	του		ok
+nah	1:11	78	1	2	βουλευομενος	1:11	9	βουλευόμενος	A	substitution		λογιζομενος		ok
+nah	1:11	78	1	2	βουλευομενος	1:11	9	βουλευόμενος	Qᵃ	substitution		λογιζομενος		ok
+nah	1:11	78	1	3	εναντια	1:11	10	ἐναντία.	A*	addition	pr	ποιησεται		ok
+nah	1:11	78	1	3	εναντια	1:11	10	ἐναντία.	A?	addition	pr	τα	ras	ok
+nah	1:13	78	2	1	δεσμους	1:13	11	δεσμοὺς	ℵᶜ·ᵃ	addition	+	σου		ok
+nah	1:13	78	2	1	δεσμους	1:13	11	δεσμοὺς	A	addition	+	σου		ok
+nah	1:13	78	2	2	{διαρήξω}	1:13	12	διαρήξω·	Bᵇ	substitution		διαρρηξω		ok
+nah	1:13	78	2	2	{διαρήξω}	1:13	12	διαρήξω·	ℵᶜ·ᵇ	substitution		διαρρηξω		ok
+nah	1:13	78	2	2	{διαρήξω}	1:13	12	διαρήξω·	A	substitution		διαρρηξω		ok
+nah	1:13	78	2	2	{διαρήξω}	1:13	12	διαρήξω·	Q	substitution		διαρρηξω		ok
+nah	1:14	78	3	1	υπερ	1:14	3	ὑπὲρ	ℵ	substitution		περι		ok
+nah	1:14	78	3	2	εκ του ονοματος	1:14	8-10	ἐκ τοῦ ὀνόματός	ℵᶜ·ᵇ	substitution		εξ ονομ.		ok
+nah	1:14	78	3	3	εξ οικου	1:14	13-14	ἐξ οἴκου	A	addition	pr	τα		ok
+nah	1:14	78	3	4	τα γλυπτα	1:14	18-19	τὰ γλυπτά,	ℵᶜ·ᵇ	remark		τα	improb	ok
+nah	1:14	78	3	4	τα γλυπτα	1:14	18-19	τὰ γλυπτά,	A	addition	+	σου		ok
+nah	1:15	78	4	1	{σου ἀπόδος τὰς εὐχάς}	1:15	15-18	σου, ἀπόδος τὰς εὐχάς	ℵ¹	agrees		σου αποδος τας ευ	sup ras	ok
+nah	1:15	78	4	2	προσθησωσιν	1:15	23	προσθήσωσιν	ℵ	substitution		προσθωσιν		ok
+nah	1:15	78	4	2	προσθησωσιν	1:15	23	προσθήσωσιν	A	substitution		προσθωσιν		ok
+nah	1:15	78	4	2	προσθησωσιν	1:15	23	προσθήσωσιν	Q	substitution		προσθωσιν		ok
+nah	1:15	78	4	3	δια σου	1:15	27-28	διὰ σοῦ	A	omission	om	δια σου		ok
+nah	1:15	78	4	3	δια σου	1:15	27-28	διὰ σοῦ	Q	omission	om	δια σου		ok
+nah	2:1	78	5	1	εξηρται	1:15	32	ἐξῆρται·	ℵ*	substitution		εξητε		ok
+nah	2:1	78	5	1	εξηρται	1:15	32	ἐξῆρται·	ℵᶜ·ᵃ	substitution		εξηρτε		ok
+nah	2:1	78	5	1	εξηρται	1:15	32	ἐξῆρται·	ℵᶜ·ᵇ	agrees		-ρται		ok
+nah	2:1	78	5	1	εξηρται	1:15	32	ἐξῆρται·	ℵᶜ·ᵇ ᵐᵍ	substitution		ανηλωται	etiam	ok
+nah	2:2	78	6	1	{ἐμφυσῶν}	2:1	2	ἐμφυσῶν	ℵ	substitution		ενφυσων		ok
+nah	2:2	78	6	2	προσωπον	2:1	4	πρόσωπόν	Q*	addition	pr	το		ok
+nah	2:2	78	6	2	προσωπον	2:1	4	πρόσωπόν	Qᵃ	remark		το	improb	ok
+nah	2:2	78	6	3	εξαιρουμενος	2:1	6	ἐξαιρούμενος	A	addition	+	σε		ok
+nah	2:2	78	6	4	τη ισχυι	2:1	14-15	τῇ ἰσχύι	ℵ*	substitution		της ισχ.	(nisi forte τη εισχ.)	ok
+nah	2:2	78	6	4	τη ισχυι	2:1	14-15	τῇ ἰσχύι	A	addition	+	σου		ok
+nah	2:3	78	7	1	{ὕβριν 1°}	2:2	5	ὕβριν	ℵ*	substitution		υβιν	1°	ok
+nah	2:3	78	7	1	{ὕβριν 1°}	2:2	5	ὕβριν	ℵᶜ·ᵃ	agrees		υβρ.		ok
+nah	2:4	78	8	1	{δυναστείας}	2:3	2	δυναστείας	ℵ	substitution		δυναστιας		ok
+nah	2:4	78	8	2	εξ ανθρωπων	2:3	4-5	ἐξ ἀνθρώπων,	Q*	omission	om	εξ ανθρωπων		ok
+nah	2:4	78	8	2	εξ ανθρωπων	2:3	4-5	ἐξ ἀνθρώπων,	Qᵐᵍ	agrees			hab	ok
+nah	2:4	78	8	3	αυτων 2°	2:3	15	αὐτῶν	Qᵃ	substitution		αυτου		ok
+nah	2:4	78	8	4	αυτου	2:3	19	αὐτοῦ,	ℵᶜ·ᵇ	substitution		αυτων	(postea rurs -του)	ok
+nah	2:5	78	9	1	{καὶ 1°}	2:4	4	καὶ	ℵ¹	remark		και	improb 1° (mox revoc)	ok
+nah	2:5	78	9	2	συγχυθησονται	2:4	5	συγχυθήσονται	ℵ*	substitution		συσχυθ.		ok
+nah	2:5	78	9	2	συγχυθησονται	2:4	5	συγχυθήσονται	ℵᶜ·ᵃ	substitution		συνχυθ.		ok
+nah	2:5	78	9	2	συγχυθησονται	2:4	5	συγχυθήσονται	ℵᶜ·ᵇ	substitution		συνχυθ.		ok
+nah	2:5	78	9	2	συγχυθησονται	2:4	5	συγχυθήσονται	A*	substitution		συγχυνθ.		ok
+nah	2:5	78	9	3	{συνπλακήσονται}	2:4	9	συνπλακήσονται	Bᵇ	substitution		συμπλακησονται		ok
+nah	2:5	78	9	3	{συνπλακήσονται}	2:4	9	συνπλακήσονται	ℵ	substitution		συμπλακησονται		ok
+nah	2:5	78	9	3	{συνπλακήσονται}	2:4	9	συνπλακήσονται	A	substitution		συμπλακησονται		ok
+nah	2:5	78	9	3	{συνπλακήσονται}	2:4	9	συνπλακήσονται	Q*	substitution		συμπλακησονται		ok
+nah	2:5	78	9	3	{συνπλακήσονται}	2:4	9	συνπλακήσονται	Qᵃ	substitution		συμπλεκ.		ok
+nah	2:5	78	9	4	{πλατείαις}	2:4	12	πλατείαις·	ℵ	substitution		πλατιαις		ok
+nah	2:5	78	9	4	{πλατείαις}	2:4	12	πλατείαις·	A	substitution		πλατιαις		ok
+nah	2:6	78	10	1	τη πορια (-ρεια BᵃᵇQᵃ)	2:5	12-13	τῇ πορίᾳ	A	substitution		ταις πορειαις		ok
+nah	2:6	78	10	1	τη πορια (-ρεια BᵃᵇQᵃ)	2:5	13	πορίᾳ	Bᵃᵇ	substitution		-ρεια		ok
+nah	2:6	78	10	1	τη πορια (-ρεια BᵃᵇQᵃ)	2:5	13	πορίᾳ	Qᵃ	substitution		-ρεια		ok
+nah	2:6	78	10	2	αυτης	2:5	20	αὐτῆς	A	omission	om	αυτης		ok
+nah	2:6	78	10	2	αυτης	2:5	20	αὐτῆς	Q	omission	om	αυτης		ok
+nah	2:6	78	10	3	{ἑτοιμάσουσιν}	2:5	22	ἑτοιμάσουσιν	Qᵃ	substitution		ετοιμασουσι		ok
+nah	2:7	78	11	1	πολεων	2:6	3	πόλεων	B?	remark			signa v l adscr (ras aliq in mg)	ok
+nah	2:7	78	11	1	πολεων	2:6	3	πόλεων	ℵ*	substitution		ποταμων		ok
+nah	2:7	78	11	1	πολεων	2:6	3	πόλεων	ℵᶜ·ᵃ	agrees		πολεων		ok
+nah	2:7	78	11	1	πολεων	2:6	3	πόλεων	ℵᶜ·ᵇ	agrees		πολεων		ok
+nah	2:7	78	11	2	{βασίλεια}	2:6	7	βασίλεια	ℵ*	substitution		βασιλεα		ok
+nah	2:7	78	11	2	{βασίλεια}	2:6	7	βασίλεια	ℵᶜ·ᵃ	agrees		-λεια		ok
+nah	2:7	78	11	3	{διέπεσεν}	2:6	8	διέπεσεν,	A	substitution		διεπεσαν		ok
+nah	2:7	78	11	3	{διέπεσεν}	2:6	8	διέπεσεν,	Q	substitution		διεπεσαν		ok
+nah	2:8	78	12	1	{ἀνέβαινεν}	2:7	7	ἀνέβαινεν	ℵ	substitution		ανεβεννεν		ok
+nah	2:8	78	12	1	{ἀνέβαινεν}	2:7	7	ἀνέβαινεν	A	substitution		αναιβεννε̄|		ok
+nah	2:8	78	12	2	καρδιαις	2:7	17	καρδίαις	A	addition	pr	ταις		ok
+nah	2:9	79	1	1	ως	2:8	3	ὡς	A	substitution		ην		ok
+nah	2:9	79	1	2	τα	2:8	6	τὰ	A	substitution		τειχη		ok
+nah	2:9	79	1	3	φευγοντες	2:8	11	φεύγοντες	ℵ*	substitution		φθυο̄|τες		ok
+nah	2:9	79	1	3	φευγοντες	2:8	11	φεύγοντες	ℵᶜ·ᵃ	agrees		φευγ.		ok
+nah	2:9	79	1	3	φευγοντες	2:8	11	φεύγοντες	ℵᶜ·ᵇ ⁽ᵛⁱᵈ⁾	agrees		φευγ.		ok
+nah	2:9	79	1	4	επιβλεπων	2:8	18	ἐπιβλέπων.	A	substitution		βλεπων		ok
+nah	2:10	79	2	1	διηρπασαν	2:9	1	διήρπασαν	ℵ	substitution		διηρπαζον		ok
+nah	2:10	79	2	1	διηρπασαν	2:9	1	διήρπασαν	A	substitution		διηρπαζον		ok
+nah	2:10	79	2	1	διηρπασαν	2:9	1	διήρπασαν	Q	substitution		διηρπαζον		ok
+nah	2:10	79	2	2	{διήρπαζον τὸ}	2:9	4-5	διήρπαζον τὸ	Bᵃᵇ	agrees		διηρπαζον το	sup ras	ok
+nah	2:10	79	2	3	επι	2:9	15	ἐπὶ	ℵ	substitution		υπερ		ok
+nah	2:10	79	2	3	επι	2:9	15	ἐπὶ	A	substitution		υπερ		ok
+nah	2:10	79	2	3	επι	2:9	15	ἐπὶ	Q	substitution		υπερ		ok
+nah	2:10	79	2	4	σκευη	2:9	17	σκεύη	A	addition	pr	τα		ok
+nah	2:10	79	2	4	σκευη	2:9	17	σκεύη	Q	addition	pr	τα		ok
+nah	2:10	79	2	5	{ἐπιθυμητὰ}	2:9	19	ἐπιθυμητὰ	Q*	substitution		επιθυμηματα		ok
+nah	2:10	79	2	5	{ἐπιθυμητὰ}	2:9	19	ἐπιθυμητὰ	Qᵃ	agrees		-θυμητα		ok
+nah	2:11	79	3	1	{ἐκτιναγμὸς}	2:10	1	ἐκτιναγμὸς	Q*	substitution		εντιναγμος		ok
+nah	2:11	79	3	2	{ἐκβρασμὸς}	2:10	5	ἐκβρασμὸς	B*?	substitution		εκβραγμος		ok
+nah	2:11	79	3	2	{ἐκβρασμὸς}	2:10	5	ἐκβρασμὸς	A	substitution		εκβραγμος		ok
+nah	2:11	79	3	3	και 3°	2:10	6	καὶ	Q	omission	om	και	3°	ok
+nah	2:11	79	3	4	{θραυσμός}	2:10	8	θραυσμός,	ℵ*	substitution		θραυμος		ok
+nah	2:11	79	3	4	{θραυσμός}	2:10	8	θραυσμός,	ℵᶜ·ᵃ	agrees		θραυσμ.		ok
+nah	2:11	79	3	5	{χύτρας}	2:10	23	χύτρας.	ℵ*	substitution		χυθρας		ok
+nah	2:11	79	3	5	{χύτρας}	2:10	23	χύτρας.	ℵᶜ·ᵃ	agrees		χυτρ.		ok
+nah	2:11	79	3	5	{χύτρας}	2:10	23	χύτρας.	ℵᶜ·ᵇ	agrees		χυτρ.		ok
+nah	2:12	79	4	1	η νομη	2:11	8-9	ἡ νομὴ	ℵ*	omission	om	η		ok
+nah	2:12	79	4	1	η νομη	2:11	8-9	ἡ νομὴ	ℵᶜ·ᵃ	agrees			hab	ok
+nah	2:12	79	4	2	τοις σκυμνοις (-μνοι ℵ* -μνοις ℵᶜ·ᵃ)	2:11	12-13	τοῖς σκύμνοις;	A	addition	pr	εν		ok
+nah	2:12	79	4	2	τοις σκυμνοις (-μνοι ℵ* -μνοις ℵᶜ·ᵃ)	2:11	13	σκύμνοις;	ℵ*	substitution		-μνοι		ok
+nah	2:12	79	4	2	τοις σκυμνοις (-μνοι ℵ* -μνοις ℵᶜ·ᵃ)	2:11	13	σκύμνοις;	ℵᶜ·ᵃ	agrees		-μνοις		ok
+nah	2:12	79	4	3	που 2°	2:11	14	ποῦ	A	substitution		ου		ok
+nah	2:12	79	4	4	σκυμνον	2:11	20	σκύμνον	ℵᶜ·ᵃ	substitution		σκυμνος		ok
+nah	2:12	79	4	4	σκυμνον	2:11	20	σκύμνον	A	substitution		σκυμνος		ok
+nah	2:12	79	4	4	σκυμνον	2:11	20	σκύμνον	Q	substitution		σκυμνος		ok
+nah	2:12	79	4	5	λεοντος	2:11	21	λέοντος,	ℵ*	substitution		λο	incep	ok
+nah	2:12	79	4	5	λεοντος	2:11	21	λέοντος,	ℵᶜ·ᵃ⁽ᵛⁱᵈ⁾	agrees		λεοντ.		ok
+nah	2:12	79	4	6	{ἐκφοβῶν}	2:11	26	ἐκφοβῶν;	ℵ*	substitution		εκφορων		ok
+nah	2:12	79	4	6	{ἐκφοβῶν}	2:11	26	ἐκφοβῶν;	ℵᶜ·ᵃ	agrees		εκφοβ.		ok
+nah	2:13	79	5	1	{ἥρπασεν}	2:12	2	ἥρπασεν	Qᵃ	substitution		ηρπασε		ok
+nah	2:13	79	5	2	{ἀπέπνιξεν}	2:12	9	ἀπέπνιξεν	Qᵃ	substitution		απεπνιξε		ok
+nah	2:13	79	5	2	{ἀπέπνιξεν}	2:12	9	ἀπέπνιξεν	Q	addition	+	τα ικανα		ok
+nah	2:13	79	5	3	επλησεν	2:12	14	ἔπλησεν	Q*	substitution		ενεπλησεν		ok
+nah	2:13	79	5	3	επλησεν	2:12	14	ἔπλησεν	Qᵃ	substitution		-σε		ok
+nah	2:13	79	5	4	{θήρας}	2:12	15	θήρας	ℵ*	substitution		θηραν		ok
+nah	2:13	79	5	4	{θήρας}	2:12	15	θήρας	ℵᶜ·ᵃ	agrees		θηρας		ok
+nah	2:13	79	5	4	{θήρας}	2:12	15	θήρας	ℵᶜ·ᵇ	agrees		θηρας		ok
+nah	2:14	79	6	1	εγω	2:13	2	ἐγὼ	ℵᶜ·ᵃ	addition	+	ειμι	(rurs ras)	ok
+nah	2:14	79	6	2	σε	2:13	4	σέ,	ℵ*	substitution		αι		ok
+nah	2:14	79	6	2	σε	2:13	4	σέ,	ℵᶜ·ᵃ	agrees		σε		ok
+nah	2:14	79	6	2	σε	2:13	4	σέ,	ℵᶜ·ᵇ	agrees		σε		ok
+nah	2:14	79	6	3	παντοκρατωρ	2:13	7	Παντοκράτωρ,	A	addition	pr	ο		ok
+nah	2:14	79	6	3	παντοκρατωρ	2:13	7	Παντοκράτωρ,	Q	addition	pr	ο		ok
+nah	2:14	79	6	4	και 3°	2:13	20	καὶ	Q*	omission	om	και	3°	ok
+nah	2:14	79	6	5	της γης	2:13	23-24	τῆς γῆς	Q*	omission	om	της		ok
+nah	2:14	79	6	5	της γης	2:13	23-24	τῆς γῆς	Qᵐᵍ	agrees			hab	ok
+nah	2:14	79	6	6	ου μη ακ. ουκετι	2:13	29-32	οὐ μὴ ἀκουσθῇ οὐκέτι	ℵ?	substitution		ου μη ακ. ετι		ok
+nah	2:14	79	6	6	ου μη ακ. ουκετι	2:13	29-32	οὐ μὴ ἀκουσθῇ οὐκέτι	A	transposition		ουκετι ου μη ακ.		ok
+nah	2:14	79	6	7	τα εργα	2:13	33-34	τὰ ἔργα	Q*	omission	om	τα		ok
+nah	2:14	79	6	7	τα εργα	2:13	33-34	τὰ ἔργα	Qᵃ	agrees			superscr	ok
+nah	3:1	79	7	1	{ἀδικίας πλήρης}	3:1	6-7	ἀδικίας πλήρης,	A	transposition		πληρης αδικιας		ok
+nah	3:1	79	7	1	{ἀδικίας πλήρης}	3:1	6-7	ἀδικίας πλήρης,	Q	transposition		πληρης αδικιας		ok
+nah	3:2	79	8	1	{ἵππου}	3:2	8	ἵππου	ℵ*	substitution		ιππων		ok
+nah	3:2	79	8	1	{ἵππου}	3:2	8	ἵππου	ℵᶜ·ᵃ	agrees		-που		ok
+nah	3:2	79	8	1	{ἵππου}	3:2	8	ἵππου	ℵᶜ·ᵇ	agrees		-που		ok
+nah	3:2	79	8	2	αναβρασσοντος	3:2	12	ἀναβράσσοντος,	Q*	omission	om	αναβρασσοντος		ok
+nah	3:2	79	8	2	αναβρασσοντος	3:2	12	ἀναβράσσοντος,	Qᵃ ⁽ᵐᵍ⁾	agrees			hab	ok
+nah	3:3	79	9	1	{καὶ 1°}	3:3	1	καὶ	ℵᶜ·ᵇ	remark		και	improb 1°	ok
+nah	3:3	79	9	2	τραυματιων	3:3	12	τραυματιῶν	ℵ*	substitution		κ	incep	ok
+nah	3:3	79	9	2	τραυματιων	3:3	12	τραυματιῶν	ℵ¹?	agrees		τρ.		ok
+nah	3:3	79	9	2	τραυματιων	3:3	12	τραυματιῶν	ℵᶜ·ᵃ	agrees		τρ.		ok
+nah	3:3	79	9	3	{πορνείας}	3:3	31	πορνείας.	ℵ	substitution		πορνιας		ok
+nah	3:4	79	10	1	{ἐπιχαρής}	3:4	4	ἐπιχαρής,	Bᵃᵇ	substitution		επιχαρις		ok
+nah	3:4	79	10	1	{ἐπιχαρής}	3:4	4	ἐπιχαρής,	Q	substitution		επιχαρις		ok
+nah	3:4	79	10	2	εθνη	3:4	9	ἔθνη	ℵ*	substitution		θνη		ok
+nah	3:4	79	10	2	εθνη	3:4	9	ἔθνη	ℵ¹?	agrees		εθν.		ok
+nah	3:4	79	10	2	εθνη	3:4	9	ἔθνη	ℵᶜ·ᵃ	agrees		εθν.		ok
+nah	3:4	79	10	3	{πορνείᾳ}	3:4	12	πορνείᾳ	ℵ	substitution		πορνια		ok
+nah	3:4	79	10	4	λαους	3:4	15	λαοὺς	ℵᶜ·ᵃ	substitution		φυλας		ok
+nah	3:4	79	10	4	λαους	3:4	15	λαοὺς	ℵᶜ·ᵇ	substitution		φυλας		ok
+nah	3:4	79	10	4	λαους	3:4	15	λαοὺς	A	substitution		φυλας		ok
+nah	3:4	79	10	4	λαους	3:4	15	λαοὺς	Q	substitution		φυλας		ok
+nah	3:5	79	11	1	ο παντοκρατωρ	3:5	9-10	ὁ παντοκράτωρ,	ℵ?	remark		ο	improb (mox revoc)	ok
+nah	3:5	79	11	2	το προσωπον	3:5	17-18	τὸ πρόσωπόν	A	omission	om	το		ok
+nah	3:5	79	11	2	το προσωπον	3:5	17-18	τὸ πρόσωπόν	Q	omission	om	το		ok
+nah	3:5	79	11	3	{ἔθνεσιν}	3:5	22	ἔθνεσιν	Qᵃ	substitution		εθνεσι		ok
+nah	3:5	79	11	4	αισχυνην	3:5	24	αἰσχύνην	A	substitution		ασχημοσυνην		ok
+nah	3:5	80	1	1	ατιμιαν	3:5	29	ἀτιμίαν	ℵ¹	agrees		ιμιαν	rescr	ok
+nah	3:6	80	2	1	{ἐπιρίψω}	3:6	2	ἐπιρίψω	Bᵃ ⁽ᶠᵒʳᵗ⁾	substitution		επιρριψω		ok
+nah	3:6	80	2	1	{ἐπιρίψω}	3:6	2	ἐπιρίψω	Bᵇ	substitution		επιρριψω		ok
+nah	3:6	80	2	1	{ἐπιρίψω}	3:6	2	ἐπιρίψω	Qᵃ	substitution		επιρριψω		ok
+nah	3:6	80	2	2	ακαθαρσιας	3:6	8	ἀκαθαρσίας	ℵ*	substitution		αμαρτιας		ok
+nah	3:6	80	2	2	ακαθαρσιας	3:6	8	ἀκαθαρσίας	ℵᶜ·ᵇ	agrees		ακαθ.	postea rurs αμ.	ok
+nah	3:6	80	2	3	{παράδειγμα}	3:6	14	παράδειγμα·	ℵ*	substitution		παραδισγμα		ok
+nah	3:6	80	2	3	{παράδειγμα}	3:6	14	παράδειγμα·	ℵᶜ·ᵇ	agrees		-δειγμα		ok
+nah	3:6	80	2	3	{παράδειγμα}	3:6	14	παράδειγμα·	ℵⁱᵃᵐ ᵃⁿᵗᵉᵃ	agrees		-δειγμα		ok
+nah	3:6	80	2	3	{παράδειγμα}	3:6	14	παράδειγμα·	A	substitution		παραδιγμα		ok
+nah	3:7	80	3	1	αυτην	3:7	16	αὐτήν;	A	substitution		απο σου		ok
+nah	3:7	80	3	1	αυτην	3:7	16	αὐτήν;	Qᵐᵍ	addition	pr	επ		ok
+nah	3:7	80	3	2	{παράκλησιν}	3:7	19	παράκλησιν	A	substitution		παρακλησις		ok
+nah	3:8	80	4	1	ετοιμασαι μεριδα (1°)	3:8	1-2	ἑτοίμασαι μερίδα,	ℵᶜ·ᵇ	omission	om	ετοιμασαι μεριδα	(1°)	ok
+nah	3:8	80	4	1	ετοιμασαι μεριδα (1°)	3:8	1-2	ἑτοίμασαι μερίδα,	ℵᶜ·ᵇ	omission	om	ετοιμασαι	2°	ok
+nah	3:8	80	4	2	μεριδα 2°	3:8	6	μερίδα,	ℵᶜ·ᵃ	substitution		μερις		ok
+nah	3:8	80	4	2	μεριδα 2°	3:8	6	μερίδα,	ℵᶜ·ᵇ	substitution		μερις		ok
+nah	3:8	80	4	3	{Ἀμμών}	3:8	7	Ἀμμών,	ℵ*	substitution		Αρμων		ok
+nah	3:8	80	4	3	{Ἀμμών}	3:8	7	Ἀμμών,	ℵᶜ·ᵃ	agrees		Αμμων		ok
+nah	3:8	80	4	3	{Ἀμμών}	3:8	7	Ἀμμών,	ℵᶜ·ᵇ	agrees		Αμμων		ok
+nah	3:8	80	4	4	ης	3:8	15	ἧς	ℵ*	substitution		ως		ok
+nah	3:8	80	4	4	ης	3:8	15	ἧς	ℵᶜ·ᵃ	agrees		ης		ok
+nah	3:8	80	4	5	αρχη	3:8	17	ἀρχὴ	A	addition	+	αυτης		ok
+nah	3:9	80	5	1	και 1°	3:9	1	καὶ	ℵᶜ·ᵇ	omission	om	και	1°	ok
+nah	3:9	80	5	2	{Αἰθιοπία}	3:9	2	Αἰθιοπία	ℵ*	substitution		Εθιοπια		ok
+nah	3:9	80	5	2	{Αἰθιοπία}	3:9	2	Αἰθιοπία	ℵᶜ·ᵃ	agrees		Αιθ.		ok
+nah	3:9	80	5	2	{Αἰθιοπία}	3:9	2	Αἰθιοπία	ℵᶜ·ᵇ	agrees		Αιθ.		ok
+nah	3:9	80	5	3	ισχυς	3:9	3	ἰσχὺς	ℵᶜ·ᵃ?	addition	pr	η		ok
+nah	3:9	80	5	3	ισχυς	3:9	3	ἰσχὺς	ℵᶜ·ᵇ?	addition	pr	η	(postea ras)	ok
+nah	3:9	80	5	3	ισχυς	3:9	3	ἰσχὺς	A	addition	pr	η		ok
+nah	3:9	80	5	3	ισχυς	3:9	3	ἰσχὺς	Q	addition	pr	η		ok
+nah	3:9	80	5	4	εστιν	3:9	9	ἔστιν	A	substitution		εσται		ok
+nah	3:9	80	5	4	εστιν	3:9	9	ἔστιν	Qᵃ	substitution		εστι		ok
+nah	3:9	80	5	5	φυγης	3:9	12	φυγῆς,	ℵᶜ·ᵃ	addition	+	σου		ok
+nah	3:9	80	5	5	φυγης	3:9	12	φυγῆς,	A	addition	+	σου		ok
+nah	3:9	80	5	5	φυγης	3:9	12	φυγῆς,	Q	addition	+	σου		ok
+nah	3:9	80	5	6	εγενοντο	3:9	15	ἐγένοντο	Qᵛⁱᵈ	substitution		εγενεντο		ok
+nah	3:10	80	6	1	{μετοικεσίαν}	3:10	4	μετοικεσίαν	B*	substitution		μετοικησιαν		ok
+nah	3:10	80	6	1	{μετοικεσίαν}	3:10	4	μετοικεσίαν	Bᵇ⁽ᵛⁱᵈ⁾	agrees		-κεσιαν		ok
+nah	3:10	80	6	2	{πορεύσεται}	3:10	5	πορεύσεται	Q	substitution		πορευεται		ok
+nah	3:10	80	6	3	και 2°	3:10	7	καὶ	ℵ*	addition	+	πανηγυρια		ok
+nah	3:10	80	6	3	και 2°	3:10	7	καὶ	ℵᶜ·ᵃ	remark			improb	ok
+nah	3:10	80	6	3	και 2°	3:10	7	καὶ	ℵᶜ·ᵇ	remark			improb	ok
+nah	3:10	80	6	4	{ἀρχὰς}	3:10	13	ἀρχὰς	ℵᶜ·ᵇ	substitution		αρχης		ok
+nah	3:10	80	6	5	οδων	3:10	16	ὁδῶν	ℵ*	substitution		ορεων		ok
+nah	3:10	80	6	5	οδων	3:10	16	ὁδῶν	ℵᶜ·ᵇ	agrees		οδ.		ok
+nah	3:10	80	6	6	{βαλοῦσιν}	3:10	24	βαλοῦσιν	Qᵃ	substitution		βαλουσι		ok
+nah	3:10	80	6	7	μεγιστανες	3:10	29	μεγιστᾶνες	ℵᶜ·ᵃ	addition	+	αυτης		ok
+nah	3:11	80	7	1	και 1°	3:11	1	καὶ	A	addition	+	γε		ok
+nah	3:11	80	7	1	και 1°	3:11	1	καὶ	Q	addition	+	γε		ok
+nah	3:11	80	7	2	υπερεωραμενη (υπερεορ. Qᵃ)	3:11	6	ὑπερεωραμένη,	ℵᶜ·ᵇ	substitution		παρεωραμενη		ok
+nah	3:11	80	7	2	υπερεωραμενη (υπερεορ. Qᵃ)	3:11	6	ὑπερεωραμένη,	Qᵃ	substitution		υπερεορ.		ok
+nah	3:11	80	7	3	εξ	3:11	12	ἐξ	ℵ*	omission	om	εξ		ok
+nah	3:11	80	7	3	εξ	3:11	12	ἐξ	ℵᶜ·ᵇ	agrees		εξ	hab	ok
+nah	3:12	80	8	1	σκοπους	3:12	6	σκοποὺς	Bᵃᵇ	substitution		καρπους		ok
+nah	3:12	80	8	2	πεσουνται	3:12	10	πεσοῦνται	A	addition	pr	και		ok
+nah	3:12	80	8	2	πεσουνται	3:12	10	πεσοῦνται	Q	addition	pr	και		ok
+nah	3:12	80	8	3	{εἰς στόμα}	3:12	11-12	εἰς στόμα	ℵ*	substitution		ειστομα		ok
+nah	3:12	80	8	3	{εἰς στόμα}	3:12	11-12	εἰς στόμα	A	substitution		ειστομα		ok
+nah	3:12	80	8	3	{εἰς στόμα}	3:12	11-12	εἰς στόμα	ℵᶜ·ᵃ	agrees		εις στ.		ok
+nah	3:12	80	8	4	{ἔσθοντος}	3:12	13	ἔσθοντος.	ℵᶜ·ᵃ⁽ᵛⁱᵈ⁾	substitution		εσθιοντος	(postea εσθοντ. revoc)	ok
+nah	3:13	80	9	1	καταφαγεται	3:13	18	καταφάγεται	ℵ*	addition	pr	α		ok
+nah	3:13	80	9	1	καταφαγεται	3:13	18	καταφάγεται	ℵ?	agrees			ras	ok
+nah	3:13	80	9	1	καταφαγεται	3:13	18	καταφάγεται	A	addition	pr	και		ok
+nah	3:14	80	10	1	επισπασαι σεαυτη	3:14	3-4	ἐπίσπασαι σεαυτῇ,	ℵ*	omission	om	επισπασαι σεαυτη		ok
+nah	3:14	80	10	1	επισπασαι σεαυτη	3:14	3-4	ἐπίσπασαι σεαυτῇ,	ℵᶜ·ᵃ	agrees			hab	ok
+nah	3:14	80	10	2	και 1°	3:14	5	καὶ	ℵᶜ·ᵃ	omission	om	και	1°	ok
+nah	3:14	80	10	2	και 1°	3:14	5	καὶ	ℵᶜ·ᵇ	omission	om	και	1°	ok
+nah	3:14	80	10	2	και 1°	3:14	5	καὶ	A	omission	om	και	1°	ok
+nah	3:14	80	10	2	και 1°	3:14	5	καὶ	Q	omission	om	και	1°	ok
+nah	3:14	80	10	3	πηλον	3:14	12	πηλὸν	ℵ*	substitution		πολεμον		ok
+nah	3:14	80	10	3	πηλον	3:14	12	πηλὸν	ℵ¹⁽ᵛⁱᵈ⁾	agrees		πηλ.		ok
+nah	3:14	80	10	4	συμπατηθητι (συνπ. Q*)	3:14	14	συμπατήθητι	A	substitution		συνπατει		ok
+nah	3:14	80	10	4	συμπατηθητι (συνπ. Q*)	3:14	14	συμπατήθητι	Q*	substitution		συνπ.		ok
+nah	3:15	80	11	1	καταφαγεται 2°	3:15	8	καταφάγεταί	ℵᶜ·ᵃ	addition	pr	και		ok
+nah	3:15	80	11	1	καταφαγεται 2°	3:15	8	καταφάγεταί	A	addition	pr	και		ok
+nah	3:15	80	11	2	{βαρυνθήσει}	3:15	13	βαρυνθήσει	ℵ	substitution		βαρυνθηση		ok
+nah	3:15	80	11	2	{βαρυνθήσει}	3:15	13	βαρυνθήσει	A	substitution		βαρυνθηση		ok
+nah	3:15	80	11	2	{βαρυνθήσει}	3:15	13	βαρυνθήσει	Q	substitution		βαρυνθηση		ok
+nah	3:15	80	11	3	{βροῦχος}	3:15	15	βροῦχος.	ℵ*	substitution		βουχος		ok
+nah	3:15	80	11	3	{βροῦχος}	3:15	15	βροῦχος.	ℵᶜ·ᵃ	agrees		βρ.		ok
+nah	3:16	80	12	1	επληθυνας ... βρουχος	3:16	1-10	ἐπλήθυνας τὰς ἐμπορίας σου ὑπὲρ τὰ ἄστρα τοῦ οὐρανοῦ· βροῦχος	ℵ*	omission	om	επληθυνας ... βρουχος		ok
+nah	3:16	80	12	1	επληθυνας ... βρουχος	3:16	1-10	ἐπλήθυνας τὰς ἐμπορίας σου ὑπὲρ τὰ ἄστρα τοῦ οὐρανοῦ· βροῦχος	ℵᶜ·ᵃ	agrees			hab	ok
+nah	3:16	80	12	2	υπερ	3:16	5	ὑπὲρ	ℵᶜ·ᵃ	substitution		ως		ok
+nah	3:16	80	12	2	υπερ	3:16	5	ὑπὲρ	ℵᶜ·ᵇ	substitution		ωσπερ		ok
+nah	3:16	80	12	3	{ὥρμησεν}	3:16	11	ὥρμησεν	Qᵃ	agrees		ωρμησεν		ok
+nah	3:17	80	13	1	{ἀττέλεβος}	3:17	3	ἀττέλεβος	A	substitution		αττελαβος		ok
+nah	3:17	80	13	1	{ἀττέλεβος}	3:17	3	ἀττέλεβος	Q*	substitution		αττελαβος		ok
+nah	3:17	80	13	1	{ἀττέλεβος}	3:17	3	ἀττέλεβος	Qᵃ	agrees		-λεβος		ok
+nah	3:17	80	13	2	{ἡμέρᾳ}	3:17	13	ἡμέρᾳ	A	substitution		ημεραις		ok
+nah	3:17	80	13	2	{ἡμέρᾳ}	3:17	13	ἡμέρᾳ	Q	substitution		ημεραις		ok
+nah	3:17	80	13	3	{πάγους}	3:17	14	πάγους·	A	substitution		παγου		ok
+nah	3:17	80	13	4	{ἔγνω}	3:17	22	ἔγνω	ℵ*	substitution		γνω		ok
+nah	3:17	80	13	4	{ἔγνω}	3:17	22	ἔγνω	ℵ¹ᶜ	agrees		εγν.		ok
+nah	3:17	81	1	1	ουαι	3:17	26	οὐαὶ	A	addition	+	ουαι		ok
+nah	3:18	81	2	1	{Ἀσσύριος}	3:18	6	Ἀσσύριος,	Q	substitution		Ασσυριων		ok
+nah	3:18	81	2	2	{ἐκοίμισεν}	3:18	7	ἐκοίμισεν	Qᵃ	substitution		εκοιμισε		ok
+nah	3:18	81	2	3	δυναστας	3:18	9	δυνάστας	Q	substitution		δυνατους		ok
+nah	3:18	81	2	4	{ἀπῆρεν}	3:18	11	ἀπῆρεν	Qᵛⁱᵈ	substitution		απηραν		ok
+nah	3:19	81	3	1	{ἀκούοντες}	3:19	13	ἀκούοντες	ℵᶜ·ᵇ	substitution		ακουσαντες		ok
+nah	3:19	81	3	1	{ἀκούοντες}	3:19	13	ἀκούοντες	A	substitution		ακουσαντες		ok
+nah	3:19	81	3	1	{ἀκούοντες}	3:19	13	ἀκούοντες	Q	substitution		ακουσαντες		ok
+nah	3:19	81	3	2	{κροτήσουσιν}	3:19	17	κροτήσουσιν	Qᵃ	substitution		κροτησουσι		ok
+nah	3:19	81	3	3	{χεῖρας}	3:19	18	χεῖρας	A	substitution		χειρα		ok
+nah	3:19	81	3	4	{τίνα}	3:19	23	τίνα	ℵ*	substitution		τιναν		ok
+nah	subscr	81	4	1					B	substitution		Ναουμ ζ		title
+nah	subscr	81	4	1					ℵ	substitution		Ναουμ ζ		title
+nah	subscr	81	4	1					A	substitution		Ναουμ ζ		title
+nah	subscr	81	4	1					Q	substitution		Ναουμ ζ		title

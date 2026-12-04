@@ -1,0 +1,9 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	322	4	— Stich 76 B 75 ℵ (de R non liq)	ambiguous: format: the stichometry is printed after 68:37's last note with no stroke, so the parser reads it as part of that note: the counts 76 75 become witnesses (not collated) and (de R non liq) gives R agrees; kept as printed
+ps	oldtestamenting02swet	322	10	— Stich 9 B 10 ℵR	ambiguous: format: the stichometry is printed after 69:6's last note with no stroke, so the parser reads it as part of that note: the counts 9 10 become witnesses (not collated); kept as printed
+ps	oldtestamenting02swet	322	2	ερποντα εν αυταις Bℵᶜ·ᵃR]	ambiguous: lemma: image (3x): Swete's lemma prints αυταις where his text (and our page file) has αὐτοῖς; kept as printed; left unmatched
+ps	oldtestamenting02swet	322	1	(-σεν ℵᶜ·ᵃ) R	image (4x): the print is damaged: the opening parenthesis is a broken mark and both ℵ are partly lost; read (-σεν ℵᶜ·ᵃ)
+ps	oldtestamenting02swet	322	6	Bᵃ?ᵇ? ᵐᵍ ⁱⁿᶠℵᶜ·ᵃR	image: (strip, 2x) a? b? mg inf raised after B, spaced; ℵ close
+ps	oldtestamenting02swet	322	7	{μου τὴν ψυχήν} την ψυχην μου ℵᶜ·ᵃR	supplied: printed with no ]; ℵᶜ·ᵃR put μου after τὴν ψυχήν (69:3)
+ps	oldtestamenting02swet	322	9	{καὶ εὐφρανθήτωσαν} και ευφρανθητωσαν sup ras Rᵇ	supplied: printed with no ]; Rᵇ wrote καὶ εὐφρανθήτωσαν (69:5) over an erasure
+ps	oldtestamenting02swet	322	10	{εἶ σύ} συ ει R	supplied: printed with no ]; R puts σύ before εἶ (69:6)

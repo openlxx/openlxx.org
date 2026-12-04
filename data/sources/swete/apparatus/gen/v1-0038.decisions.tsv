@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+gen	theoldtestamenti00unknuoft	38	4	ταις θυσιαις (θυσι...) AD]	ambiguous: format: printed ταις θυσιαις AD (θυσι...)] (D shows only θυσι...); the remark moved before the sigla, as the parser takes lemma witnesses only at the end of the lemma
+gen	theoldtestamenti00unknuoft	38	3	θω E	image (4x): θω with no bar
+gen	theoldtestamenti00unknuoft	38	4	ταις θυσιαις AD (θυσι...)]	image: print restored (#218 tooling round): printed order restored: AD before the parenthesized remark
+gen	theoldtestamenti00unknuoft	38	10	Aᶜ ᵐᵍE	image (4x): superscripts restored as printed: "c mg" set with a space; wave 1 had AᶜᵐᵍE

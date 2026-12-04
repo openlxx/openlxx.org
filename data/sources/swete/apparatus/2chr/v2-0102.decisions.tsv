@@ -1,0 +1,4 @@
+book	scan	leaf	line	text	basis
+2chr	oldtestamenting02swet	102	1	(item 10)	ambiguous: format: item 10 repeats A's Λευιτ. at 13:10, where our text has Λευεῖται, not the supplied Λευείτας, so the 13:10 row is unmatched
+2chr	oldtestamenting02swet	102	11	την̣ B. Aᵃ?	image (4x): a dot printed under the ν of την (a doubtful letter); the parser takes B. as a mark rather than part of Aᵃ?'s reading την̣ Β.
+2chr	oldtestamenting02swet	102	6	{αὐτοῖς ὁ πόλεμος}	supplied: A prints ο πολεμος αυτοις, the words of αὐτοῖς ὁ πόλεμος in another order

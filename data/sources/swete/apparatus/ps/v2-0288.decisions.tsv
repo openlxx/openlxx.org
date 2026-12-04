@@ -1,0 +1,7 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	288	2	— Stich 25 Bℵ 30 AR	ambiguous: format: the stichometry is printed after 41:12's last note with no stroke, so the parser reads it as part of that note: the counts 25 30 become witnesses (not collated); kept as printed
+ps	oldtestamenting02swet	288	6	— Stich 14 BA 13 ℵR	ambiguous: format: the stichometry is printed after 42:5's last note with no stroke, so the parser reads it as part of that note: the counts 14 13 become witnesses (not collated); kept as printed
+ps	oldtestamenting02swet	288	3	+ ανεπιγραφος παρ Εβραιοις R	dropped: the manuscript's own title remark naming the Hebrews (ανεπιγραφος παρ Εβραιοις); ℵ's and A's readings stay (rule 21; owner ruling 2026-12-03, Q1)
+ps	oldtestamenting02swet	288	5	{ὁ θεός μου, ἐν κιθάρᾳ} εν κιθαρα ο θ̅ς̅ μου ℵ*A	supplied: printed with no ]; ℵ*A put εν κιθαρα before ο θ̅ς̅ μου (42:4)
+ps	oldtestamenting02swet	288	1	{καθ᾽ ἑκάστην} καθεκαθεκαστην A	supplied: A writes καθ εκαστην with καθε doubled, one word
+ps	oldtestamenting02swet	288	1	με Rᵃ ᵛⁱᵈ	image: (strip, 2x) vid raised after a space

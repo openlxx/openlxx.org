@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+josh	theoldtestamenti00unknuoft	481	2	Μα|νασση	image: thin strokes inside A reading (Μα|νασση, αυ|των) printed against the letters, kept
+josh	theoldtestamenti00unknuoft	481	3	ους | κατεκληρ.	ambiguous: format: image (4x) thin short strokes inside A reading (line ends of the rewritten text) stand with a space on both sides of ους | κατεκληρ., περᾱ | του, Ιεριχω | απο; written against the preceding word so the parser does not split the note; εν τω|περαν close as printed; restored to the print: the parser now reads it (#218 tooling round 4)
+josh	theoldtestamenti00unknuoft	481	3	{ἐν τῷ πέραν τοῦ Ἰορδάνου}	image: printed without lemma (a mark note, letters Ιο over an erasure in Bᵃᵇ); supplied the span, once in 32
+josh	theoldtestamenti00unknuoft	481	7	αυτων] αυτοις A	ambiguous: format: printed without 1° or 2°; αὐτῶν stands twice in 4; left reported ambiguous

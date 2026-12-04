@@ -7,18 +7,17 @@
 - verse: 1
   status: draft
   literal:
-    - ["Aleph.", [1, name, "Ἄλεφ"]]
-    - ["I", 2]
+    - ["I", 1]
     - ["[am]"]
-    - ["man", 3]
-    - ["seeing", [4, attributive], 5]
-    - ["poverty,", 6]
-    - ["in", 7]
-    - ["staff", 8]
-    - ["of his", 10]
-    - ["fury", 9]
-    - ["upon", 11]
-    - ["me", 12]
+    - ["man", 2]
+    - ["seeing", [3, attributive], 4]
+    - ["poverty,", 5]
+    - ["in", 6]
+    - ["staff", 7]
+    - ["of his", 9]
+    - ["fury", 8]
+    - ["upon", 10]
+    - ["me", 11]
 
 - verse: 2
   status: draft
@@ -62,16 +61,15 @@
 - verse: 5
   status: draft
   literal:
-    - ["Be.", [1, name, "Βή"]]
-    - ["He/she/it rebuilt", [2, rebuild, "ἀνοικοδομέω"]]
-    - ["against", [3, against]]
-    - ["me,", 4]
-    - ["and", 5]
-    - ["encircled", [6, encircle, "κυκλόω"]]
-    - ["my", 8]
-    - ["head", 7]
-    - ["and", 9]
-    - ["endured hardship,", [10, endure-hardship, "μοχθέω"]]
+    - ["He/she/it rebuilt", [1, rebuild, "ἀνοικοδομέω"]]
+    - ["against", [2, against]]
+    - ["me,", 3]
+    - ["and", 4]
+    - ["encircled", [5, encircle, "κυκλόω"]]
+    - ["my", 7]
+    - ["head", 6]
+    - ["and", 8]
+    - ["endured hardship,", [9, endure-hardship, "μοχθέω"]]
 
 - verse: 6
   status: draft
@@ -99,27 +97,25 @@
 - verse: 8
   status: draft
   literal:
-    - ["Gimel.", [1, name, "Γίμελ"]]
-    - ["And", 2]
-    - ["even", 3]
-    - ["I will shout", [4, shout, "κράζω"]]
-    - ["and", 5]
-    - ["I will cry out,", [6, cry-out, "βοάω"]]
-    - ["he/she/it blocked up", [7, block-up, "ἀποφράσσω"]]
-    - ["my", 9]
-    - ["prayer.", 8]
+    - ["And", 1]
+    - ["even", 2]
+    - ["I will shout", [3, shout, "κράζω"]]
+    - ["and", 4]
+    - ["I will cry out,", [5, cry-out, "βοάω"]]
+    - ["he/she/it blocked up", [6, block-up, "ἀποφράσσω"]]
+    - ["my", 8]
+    - ["prayer.", 7]
 
 - verse: 9
   status: draft
   literal:
-    - ["Daleth.", [1, name, "Δάλεθ"]]
-    - ["He/she/it rebuilt", [2, rebuild, "ἀνοικοδομέω"]]
-    - ["my", 4]
-    - ["ways,", 3]
-    - ["he/she/it stopped up", [5, stop-up, "ἐμφράσσω"]]
-    - ["my", 7]
-    - ["paths,", 6]
-    - ["he/she/it troubled", 8]
+    - ["He/she/it rebuilt", [1, rebuild, "ἀνοικοδομέω"]]
+    - ["my", 3]
+    - ["ways,", 2]
+    - ["he/she/it stopped up", [4, stop-up, "ἐμφράσσω"]]
+    - ["my", 6]
+    - ["paths,", 5]
+    - ["he/she/it troubled", 7]
 
 - verse: 10
   status: draft
@@ -147,18 +143,17 @@
 - verse: 12
   status: draft
   literal:
-    - ["He.", [1, name, "Ἥ"]]
-    - ["He/she/it stretched tight", [2, stretch-tight, "ἐντείνω"]]
-    - ["his/its", 4]
-    - ["bow", 3]
-    - ["and", 5]
-    - ["set", [6, set-up-pillar, "στηλόω"]]
-    - ["me", 7]
-    - ["up pillar", {cont: 6}]
-    - ["as", 8]
-    - ["landmark", 9]
-    - ["into", 10]
-    - ["shaft,", [11, shaft, "βέλος"]]
+    - ["He/she/it stretched tight", [1, stretch-tight, "ἐντείνω"]]
+    - ["his/its", 3]
+    - ["bow", 2]
+    - ["and", 4]
+    - ["set", [5, set-up-pillar, "στηλόω"]]
+    - ["me", 6]
+    - ["up pillar", {cont: 5}]
+    - ["as", 7]
+    - ["landmark", 8]
+    - ["into", 9]
+    - ["shaft,", [10, shaft, "βέλος"]]
 
 - verse: 13
   status: draft
@@ -186,14 +181,13 @@
 - verse: 15
   status: draft
   literal:
-    - ["Ouau.", [1, name, "Οὐαύ"]]
-    - ["He/she/it satiated", [2, satiate, "χορτάζω"]]
-    - ["me", 3]
-    - ["of bitterness,", 4]
-    - ["he/she/it made", [5, make-drunk, "μεθύσκω"]]
-    - ["me", 6]
-    - ["drunk", {cont: 5}]
-    - ["of gall,", 7]
+    - ["He/she/it satiated", [1, satiate, "χορτάζω"]]
+    - ["me", 2]
+    - ["of bitterness,", 3]
+    - ["he/she/it made", [4, make-drunk, "μεθύσκω"]]
+    - ["me", 5]
+    - ["drunk", {cont: 4}]
+    - ["of gall,", 6]
 
 - verse: 16
   status: draft
@@ -236,14 +230,13 @@
 - verse: 19
   status: draft
   literal:
-    - ["Zai.", [1, name, "Ζάι"]]
-    - ["I remembered", 2]
-    - ["from", 3]
-    - ["my", 5]
-    - ["poverty", [4, poverty, "πτωχεία"]]
-    - ["and", 6]
-    - ["out of", 7]
-    - ["pursuit,", 8]
+    - ["I remembered", 1]
+    - ["from", 2]
+    - ["my", 4]
+    - ["poverty", [3, poverty, "πτωχεία"]]
+    - ["and", 5]
+    - ["out of", 6]
+    - ["pursuit,", 7]
 
 - verse: 20
   status: draft
@@ -275,18 +268,17 @@
 - verse: 25
   status: draft
   literal:
-    - ["Eth.", [1, name, "Ἤθ"]]
-    - ["Good", 2]
+    - ["Good", 1]
     - ["[is]"]
     - ["[the]"]
-    - ["lord", 3]
-    - ["to the [ones] waiting", 4, [5, wait, "ὑπομένω"]]
-    - ["him,", 6]
-    - ["to soul", 7]
-    - ["which", [8, which, "ὅς"]]
-    - ["will seek", [9, seek, "ζητέω"]]
-    - ["him", 10]
-    - ["good;", 11]
+    - ["lord", 2]
+    - ["to the [ones] waiting", 3, [4, wait, "ὑπομένω"]]
+    - ["him,", 5]
+    - ["to soul", 6]
+    - ["which", [7, which, "ὅς"]]
+    - ["will seek", [8, seek, "ζητέω"]]
+    - ["him", 9]
+    - ["good;", 10]
 
 - verse: 26
   status: draft
@@ -302,16 +294,15 @@
 - verse: 27
   status: draft
   literal:
-    - ["Teth.", [1, name, "Τήθ"]]
-    - ["Good", 2]
+    - ["Good", 1]
     - ["[it is]"]
-    - ["to man", 3]
-    - ["whenever", 4]
-    - ["he/she/it lift", 5]
-    - ["yoke", 6]
-    - ["in", 7]
-    - ["his/its", 9]
-    - ["youth,", [8, youth, "νεότης"]]
+    - ["to man", 2]
+    - ["whenever", 3]
+    - ["he/she/it lift", 4]
+    - ["yoke", 5]
+    - ["in", 6]
+    - ["his/its", 8]
+    - ["youth,", [7, youth, "νεότης"]]
 
 - verse: 28
   status: draft
@@ -329,13 +320,12 @@
 - verse: 30
   status: draft
   literal:
-    - ["Iod.", [1, name, "Ἰώδ"]]
-    - ["He/she/it will give", 2]
-    - ["to the [one] hitting", 3, [4, hit, "παίω"]]
-    - ["him", 5]
-    - ["jawbone,", 6]
-    - ["he/she/it will be satiated", [7, satiate, "χορτάζω"]]
-    - ["of disgraces,", [8, disgrace, "ὀνειδισμός"]]
+    - ["He/she/it will give", 1]
+    - ["to the [one] hitting", 2, [3, hit, "παίω"]]
+    - ["him", 4]
+    - ["jawbone,", 5]
+    - ["he/she/it will be satiated", [6, satiate, "χορτάζω"]]
+    - ["of disgraces,", [7, disgrace, "ὀνειδισμός"]]
 
 - verse: 31
   status: draft
@@ -351,15 +341,14 @@
 - verse: 32
   status: draft
   literal:
-    - ["Chaph.", [1, name, "Χάφ"]]
-    - ["Because", [2, because]]
-    - ["the [one] having humbled", 3, [4, humble, "ταπεινόω"]]
-    - ["will pity", [5, pity, "οἰκτίρω"]]
-    - ["and", 6]
-    - ["according to", 7]
-    - ["the multitude", 8, 9]
-    - ["of his", 12]
-    - ["mercy;", [10, absorbed], 11]
+    - ["Because", [1, because]]
+    - ["the [one] having humbled", 2, [3, humble, "ταπεινόω"]]
+    - ["will pity", [4, pity, "οἰκτίρω"]]
+    - ["and", 5]
+    - ["according to", 6]
+    - ["the multitude", 7, 8]
+    - ["of his", 11]
+    - ["mercy;", [9, absorbed], 10]
 
 - verse: 33
   status: draft
@@ -376,14 +365,13 @@
 - verse: 34
   status: draft
   literal:
-    - ["Labd.", [1, name, "Λάβδ"]]
-    - ["To humble", [2, infinitive], [3, humble, "ταπεινόω"]]
-    - ["under", 4]
-    - ["his", 7]
-    - ["feet", [5, absorbed], 6]
-    - ["all", 8]
-    - ["fettered ones", 9]
-    - ["of earth,", 10]
+    - ["To humble", [1, infinitive], [2, humble, "ταπεινόω"]]
+    - ["under", 3]
+    - ["his", 6]
+    - ["feet", [4, absorbed], 5]
+    - ["all", 7]
+    - ["fettered ones", 8]
+    - ["of earth,", 9]
 
 - verse: 35
   status: draft
@@ -434,31 +422,29 @@
 - verse: 39
   status: draft
   literal:
-    - ["Mem.", [1, name, "Μήμ"]]
-    - ["What", 2]
-    - ["shall", [3, murmur, "γογγύζω"]]
-    - ["living", 5]
-    - ["human", 4]
-    - ["murmur,", {cont: 3}]
-    - ["man", 6]
-    - ["concerning", 7]
-    - ["his", 10]
-    - ["sin?", [8, absorbed], 9]
+    - ["What", 1]
+    - ["shall", [2, murmur, "γογγύζω"]]
+    - ["living", 4]
+    - ["human", 3]
+    - ["murmur,", {cont: 2}]
+    - ["man", 5]
+    - ["concerning", 6]
+    - ["his", 9]
+    - ["sin?", [7, absorbed], 8]
 
 - verse: 40
   status: draft
   literal:
-    - ["Noun.", [1, name, "Νούν"]]
-    - ["Our", 5]
-    - ["way", [3, absorbed], 4]
-    - ["was searched out", [2, search-out, "ἐξερευνάω"]]
-    - ["and", 6]
-    - ["was examined,", [7, examine, "ἐτάζω"]]
-    - ["and", 8]
-    - ["let us turn again", [9, turn-again, "ἐπιστρέφω"]]
-    - ["until", 10]
+    - ["Our", 4]
+    - ["way", [2, absorbed], 3]
+    - ["was searched out", [1, search-out, "ἐξερευνάω"]]
+    - ["and", 5]
+    - ["was examined,", [6, examine, "ἐτάζω"]]
+    - ["and", 7]
+    - ["let us turn again", [8, turn-again, "ἐπιστρέφω"]]
+    - ["until", 9]
     - ["[the]"]
-    - ["lord;", 11]
+    - ["lord;", 10]
 
 - verse: 41
   status: draft
@@ -484,16 +470,15 @@
 - verse: 43
   status: draft
   literal:
-    - ["Samch.", [1, name, "Σάμχ"]]
-    - ["You enveloped", [2, envelop, "ἐπισκεπάζω"]]
-    - ["in", 3]
-    - ["fury", [4, fury, "θυμός"]]
-    - ["and", 5]
-    - ["you chased", [6, chase-away, "ἀποδιώκω"]]
-    - ["us", 7]
-    - ["away,", {cont: 6}]
-    - ["you killed,", [8, kill, "ἀποκτείνω"]]
-    - ["you did not spare.", 9, [10, spare, "φείδομαι"]]
+    - ["You enveloped", [1, envelop, "ἐπισκεπάζω"]]
+    - ["in", 2]
+    - ["fury", [3, fury, "θυμός"]]
+    - ["and", 4]
+    - ["you chased", [5, chase-away, "ἀποδιώκω"]]
+    - ["us", 6]
+    - ["away,", {cont: 5}]
+    - ["you killed,", [7, kill, "ἀποκτείνω"]]
+    - ["you did not spare.", 8, [9, spare, "φείδομαι"]]
 
 - verse: 44
   status: draft
@@ -511,11 +496,10 @@
     - ["to squint shut", [1, squint-shut, "καμμύω"]]
     - ["and", 3]
     - ["to be thrust away.", [4, thrust-away, "ἀπωθέω"]]
-    - ["Ain.", [5, name, "Ἄιν"]]
-    - ["You put", 6]
-    - ["us", 7]
-    - ["in [the] midst", 8, [9, midst]]
-    - ["of the peoples,", 10, 11]
+    - ["You put", 5]
+    - ["us", 6]
+    - ["in [the] midst", 7, [8, midst]]
+    - ["of the peoples,", 9, 10]
 
 - verse: 46
   status: draft
@@ -558,15 +542,14 @@
 - verse: 49
   status: draft
   literal:
-    - ["Phe.", [1, name, "Φή"]]
-    - ["My", 4]
-    - ["eye", [2, absorbed], 3]
-    - ["was swallowed,", 5]
-    - ["and", 6]
-    - ["I will not stay silent", 7, [8, stay-silent, "σιγάω"]]
-    - ["of sobering's", [9, infinitive], [12, sobering, "ἔκνηψις"]]
-    - ["not", 10]
-    - ["being,", 11]
+    - ["My", 3]
+    - ["eye", [1, absorbed], 2]
+    - ["was swallowed,", 4]
+    - ["and", 5]
+    - ["I will not stay silent", 6, [7, stay-silent, "σιγάω"]]
+    - ["of sobering's", [8, infinitive], [11, sobering, "ἔκνηψις"]]
+    - ["not", 9]
+    - ["being,", 10]
 
 - verse: 50
   status: draft
@@ -598,16 +581,15 @@
 - verse: 52
   status: draft
   literal:
-    - ["Tiade.", [1, name, "Τιαδή"]]
-    - ["Hunting", [2, hunt, "θηρεύω"]]
-    - ["all", 7]
-    - ["my", 10]
-    - ["enemies", [8, absorbed], 9]
-    - ["hunted", [3, hunt, "θηρεύω"]]
-    - ["me", 4]
-    - ["as", 5]
-    - ["sparrow", [6, sparrow, "στρουθίον"]]
-    - ["freely,", 11]
+    - ["Hunting", [1, hunt, "θηρεύω"]]
+    - ["all", 6]
+    - ["my", 9]
+    - ["enemies", [7, absorbed], 8]
+    - ["hunted", [2, hunt, "θηρεύω"]]
+    - ["me", 3]
+    - ["as", 4]
+    - ["sparrow", [5, sparrow, "στρουθίον"]]
+    - ["freely,", 10]
 
 - verse: 53
   status: draft
@@ -637,14 +619,13 @@
 - verse: 55
   status: draft
   literal:
-    - ["Koph.", [1, name, "Κώφ"]]
-    - ["I called upon", [2, call-upon, "ἐπικαλέω"]]
-    - ["your", 5]
-    - ["name,", [3, absorbed], 4]
-    - ["lord,", 6]
-    - ["out of", 7]
-    - ["lowest", [9, lowest, "κατώτατος"]]
-    - ["pit,", [8, pit, "λάκκος"]]
+    - ["I called upon", [1, call-upon, "ἐπικαλέω"]]
+    - ["your", 4]
+    - ["name,", [2, absorbed], 3]
+    - ["lord,", 5]
+    - ["out of", 6]
+    - ["lowest", [8, lowest, "κατώτατος"]]
+    - ["pit,", [7, pit, "λάκκος"]]
 
 - verse: 56
   status: draft
@@ -678,15 +659,14 @@
 - verse: 58
   status: draft
   literal:
-    - ["Rhechs.", [1, name, "Ῥήχς"]]
-    - ["You judged,", [2, judge, "δικάζω"]]
-    - ["lord,", 3]
-    - ["the causes", 4, [5, cause, "δίκη"]]
-    - ["of my", 8]
-    - ["soul,", [6, absorbed], 7]
-    - ["you redeemed", [9, redeem, "λυτρόω"]]
-    - ["my", 12]
-    - ["life.", [10, absorbed], 11]
+    - ["You judged,", [1, judge, "δικάζω"]]
+    - ["lord,", 2]
+    - ["the causes", 3, [4, cause, "δίκη"]]
+    - ["of my", 7]
+    - ["soul,", [5, absorbed], 6]
+    - ["you redeemed", [8, redeem, "λυτρόω"]]
+    - ["my", 11]
+    - ["life.", [9, absorbed], 10]
 
 - verse: 59
   status: draft
@@ -716,15 +696,14 @@
 - verse: 61
   status: draft
   literal:
-    - ["Chsen.", [1, name, "Χσέν"]]
-    - ["You heard", 2]
-    - ["their", 5]
-    - ["disgrace,", [3, absorbed], 4]
-    - ["all", 6]
-    - ["their", 9]
-    - ["cogitations", [7, absorbed], 8]
-    - ["against", [10, against]]
-    - ["me,", 11]
+    - ["You heard", 1]
+    - ["their", 4]
+    - ["disgrace,", [2, absorbed], 3]
+    - ["all", 5]
+    - ["their", 8]
+    - ["cogitations", [6, absorbed], 7]
+    - ["against", [9, against]]
+    - ["me,", 10]
 
 - verse: 62
   status: draft
@@ -768,12 +747,11 @@
 - verse: 65
   status: draft
   literal:
-    - ["Thau.", [1, name, "Θαύ"]]
-    - ["You will repay", 2]
-    - ["to them", 3]
-    - ["protection,", [4, protection, "ὑπερασπισμός"]]
-    - ["of heart", 5]
-    - ["hardship.", 6]
+    - ["You will repay", 1]
+    - ["to them", 2]
+    - ["protection,", [3, protection, "ὑπερασπισμός"]]
+    - ["of heart", 4]
+    - ["hardship.", 5]
 
 - verse: 66
   status: draft

@@ -10,7 +10,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { Ajv2020 } from "ajv/dist/2020.js";
 import { dataFiles, kindOf, yamlProblems } from "./data-yaml.js";
-import { lowerSigla, parseApparatus } from "./swete-apparatus.js";
+import { lowerSigla, parseApparatus, uncollated } from "./swete-apparatus.js";
 
 const USAGE = `Usage: npm run gsb:validate [-- -h|--help]
 
@@ -30,8 +30,12 @@ function allFiles(dir: string): string[] {
   );
 }
 
-/** Problems with each Swete apparatus leaf: its parse problems, then the schema's. */
-function apparatusProblems(paths: readonly string[]): string[] {
+/**
+ * Problems with each Swete apparatus leaf: its parse problems, then its
+ * sigla the leaf does not collate (COLLATION, as check/data), then the
+ * schema's. `apparatus done` and `apparatus check` run it too.
+ */
+export function apparatusProblems(paths: readonly string[]): string[] {
   if (paths.length === 0) return [];
   const ajv = new Ajv2020({
     allErrors: true,
@@ -46,6 +50,9 @@ function apparatusProblems(paths: readonly string[]): string[] {
     const book = /apparatus\/([^/]+)\//.exec(p)?.[1] ?? "";
     const file = parseApparatus(readFileSync(p, "utf8"), { lowerSigla: lowerSigla(book) });
     if (file.problems.length) return file.problems.map((m) => `${p}: ${m}`);
+    // (round 7) a siglum the leaf does not collate: an OCR Δ or δ written ℵ
+    const off = uncollated(book, file);
+    if (off.length) return off.map((m) => `${p}: ${m}`);
     return check(file)
       ? []
       : (check.errors ?? []).map(

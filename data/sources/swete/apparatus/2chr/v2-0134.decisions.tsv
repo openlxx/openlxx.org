@@ -1,0 +1,3 @@
+book	scan	leaf	line	text	basis
+2chr	oldtestamenting02swet	134	2	σωρους]+· σωρους·| A	ambiguous: format: A adds a point after σωρούς and the word again (σωρους· σωρους·); the parser gives a punctuation row with +· as a mark, not an addition
+2chr	oldtestamenting02swet	134	1	{εἰς πλῆθος ἤνεγκαν}	supplied: A puts ηνεγκαν before εις πληθος; Swete prints (6) before ἤνεγκαν, so the span runs into common 31:6

@@ -1,0 +1,11 @@
+book	scan	leaf	line	text	basis
+dan	oldtestgreek00unknuoft	596	0	11:40 CΥΝΚΕΡΑΤΙCΘΗCΕΤΑΙ Syrᵐᵍ	dropped: Syro-Hexapla margin, a Greek word in its margin (rule 21)
+dan	oldtestgreek00unknuoft	596	1	11:41-42 (χειρων Syr)	dropped: Syro-Hexapla, its reading inside the ※ note (rule 21)
+dan	oldtestgreek00unknuoft	596	1	11:41-42 et ut vid Syr	dropped: Syro-Hexapla, from the remark (sic 87 et ut vid Syr), leaving (sic 87) (rule 21)
+dan	oldtestgreek00unknuoft	596	1	11:41-42 Syr	dropped: Syro-Hexapla, witness after 87 at the end of the ※ note; the leading ※ before και πολλαι is the sign as Syr places it, kept as printed as on earlier leaves (rule 21)
+dan	oldtestgreek00unknuoft	596	1	(※ 87)	ambiguous: format: Swete prints ※ at και πολλαι (Syr) and (※ 87) after πολλαι and after αυτου, so 87 sets its asterisk in two places within the span; the parser gives duplicate agrees rows and a substitution over the whole span; the sign positions are not expressed
+dan	oldtestgreek00unknuoft	596	1	(sic 87)	ambiguous: format: (sic 87) marks 87 reading γαις for ταις in εν ταις γαιαις; the parser reads it as a separate agrees row with the mark sic
+dan	oldtestgreek00unknuoft	596	1	{καὶ πολλαὶ ... χειρὸς αὐτοῦ ... ἐν ταῖς γαίαις}	supplied: the asterisked span Swete prints across 11:41-42, from και πολλαι to εν γαις γαιαις (our ἐν ταῖς γαίαις)
+dan	oldtestgreek00unknuoft	596	3	παρελευσε|	image (1x): 87 reads παρελευσε| with the stroke, as printed (a line end in 87); row reads remark
+dan	oldtestgreek00unknuoft	596	4	συνιε|εντες	image (1x): 87 reads συνιε|εντες with the stroke and the doubled ε, as printed
+dan	oldtestgreek00unknuoft	596	2	{Μωὰβ}	supplied: Swete prints Μωαμ 87 with no lemma; Μωὰβ of 11:41 is plainly meant

@@ -1,0 +1,3 @@
+book	scan	leaf	line	text	basis
+gen	theoldtestamenti00unknuoft	103	6	δραχματα, δραχμα A𝐷E	ambiguous: no lemma supplied: the two pairs of spellings stand for δράγματα and δράγμα, each twice in the verse; no single span plainly meant
+gen	theoldtestamenti00unknuoft	103	4	αυτο AD (sed om 𝐷)]	ambiguous: format: a sed remark with its own siglum inside the lemma (AD have αυτο, but 𝐷 omits it); parser reads (sed om 𝐷) as a lemma word and gives two readings with no witness, so the leaf will not stamp

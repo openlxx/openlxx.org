@@ -1,0 +1,22 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	200	0	band	image: band 1487 2438 108 1624: suggested band kept; the margin siglum ℵAQΓ at the left of the first line, outside it (the OCR read none; set by hand)
+isa	oldtestgreek00unknuoft	200	6	41:13 ο θεος] pr οι γ′ ※ κ̅ς̅ Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note
+isa	oldtestgreek00unknuoft	200	6	41:13 φοβου]+ οι γ′ ※ εγω εβοηθησα σοι μη φοβου σκωληξ Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note
+isa	oldtestgreek00unknuoft	200	7	41:14 Ισραηλ 2°] pr οι γ′ ※ αγιος Qᵐᵍ	dropped: οἱ γ′ (rule 21); the whole note
+isa	oldtestgreek00unknuoft	200	9	41:16 θ′σ′ ομοιως τοις ο′ λικμησεις αυτους ϗ ανεμος ληψεται αυτους α′ λ. αυτους ϗ ανεμος αρει αυτους Qᵐᵍ	dropped: Theodotion, Symmachus, Aquila (rule 21), the readings of the λικμησεις...αυτους (1°) note; the lemma and its ℵ readings inside it kept, with no reading after the bracket
+isa	oldtestgreek00unknuoft	200	9	41:16 καταιγις] α′ λαιλαψ Qᵐᵍ	dropped: Aquila (rule 21); the whole note
+isa	oldtestgreek00unknuoft	200	9	41:16 ευφρανθηση...Ισραηλ] θ′σ′ αγαλλιαση εν κ̅ω̅ (οι γ′ ※ εν π̅ι̅τ̅ι̅) ϗ εν τω αγιω Ι̅η̅λ̅ Qᵐᵍ	dropped: Theodotion, Symmachus, οἱ γ′ (rule 21); the whole note
+isa	oldtestgreek00unknuoft	200	10	41:17 α′θ′ καυχηση σ′ επαινεσθηση Qᵐᵍ	dropped: Aquila, Theodotion, Symmachus (rule 21), the readings of the και αγαλλιασονται note; the lemma and ℵ's spelling inside it (αγαλιασ. ℵ) kept, with no reading after the bracket
+isa	oldtestgreek00unknuoft	200	10	41:17 οι πτωχοι...ουκ εσται] θ′ οι πτ. ϗ οι ενδ. ζητουντες υδωρ και ουκ εστι̅ α′σ′ οι πενητες ϗ οι πτωχοι ζητουσιν υδωρ ϗ ουκ εστιν Qᵐᵍ	dropped: Theodotion, Aquila, Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	200	1	[κα]λον εστιν...θησ.] pr obelos B* (non inst Bᵇ)	ambiguous: format: the lemma begins with Swete's bracket ([κα]λον, the obelus from καλόν to θήσουσιν in 41:7); the parser takes it for a whole note in brackets and refuses it; kept as printed, leaf left unstamped, blocked
+isa	oldtestgreek00unknuoft	200	1	{θήσουσιν αὐτὰ}	supplied: printed without ], Q obelizes θήσουσιν αὐτὰ; the sign written ÷ as at isa 126-130
+isa	oldtestgreek00unknuoft	200	2	ενκατελιπον ℵQ* ᵛⁱᵈ	image: superscript * vid spaced, as printed; supplied {ἐγκατέλιπόν}: printed without ]
+isa	oldtestgreek00unknuoft	200	3	om ειμι 2° ℵ ει| μη Γ	ambiguous: format: ει| μη Γ (with Γ's line-end stroke) follows ℵ's omission of εἰμι 2° in one note, as printed; it may rather be Γ's reading of εἰμι· μή (1°); the rows give Γ a substitution for εἰμι 2°
+isa	oldtestgreek00unknuoft	200	3	pr και εν| σοι δοξασθησομαι| και εγω ειπα κενως| εκοπιασα εις ματαια| μη πλανω εγω γαρ| ειμι [ο] θεος σου Γ	image: Γ's addition before ο ενισχυσας with its line ends (strokes) and Swete's [ο], as printed
+isa	oldtestgreek00unknuoft	200	4	{αἰσχυνθήσονται}	supplied: printed without ], εσχυνθησομαι ℵ* (αισχυνθησονται ℵᶜ·ᵇ -σονται fort iam ℵᶜ·ᵃ)
+isa	oldtestgreek00unknuoft	200	5	{ζητήσεις}	supplied: printed without ], ζητησης Q* (-σεις Qᵃ)
+isa	oldtestgreek00unknuoft	200	7	pr ι ℵ* (ει ℵᶜ·ᵃ) postea ras	ambiguous: format: letter correction: ℵ* prefixed ι to Ισραηλ, ℵᶜ·ᵃ made it ει, later erased; the rows give ℵ* the addition with the rest as a mark, no row for ℵᶜ·ᵃ
+isa	oldtestgreek00unknuoft	200	8	(πριστηροιδις [η sup ras] ℵ* -δεις ℵᶜ·ᵇ)	ambiguous: format: letter correction in brackets ([η sup ras]) inside ℵ*'s reading; rides on ℵ* as a mark
+isa	oldtestgreek00unknuoft	200	9	{λήμψεται}	supplied: printed without ], ληψεται Q
+isa	oldtestgreek00unknuoft	200	10	(ε improb ℵ¹ ᶠᵒʳᵗ ᵉᵗ ᵖᵒˢᵗᵉᵃ)	ambiguous: format: letter remark: ℵ¹ (perhaps) and later a hand disapproved ε; superscript "1 fort et postea", spaced as printed; the rows give a remark
+isa	oldtestgreek00unknuoft	200	10	{ἐγκαταλείψω}	supplied: printed without ], ενκαταλιψω ℵ

@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	276	10	— Stich 59 BR 60 ℵ 64 A	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before (rows give the counts as witnesses, status ok), and the leaf fails the # collated check on them
+ps	oldtestamenting02swet	276	11	τω Δ.] + ψαλμος A	ambiguous: lemma: τω Δ. is plainly τῷ Δαυείδ (the title's last words), but the matcher also takes Δ. as the start of δούλῳ (τῷ δούλῳ), so rows leave it ambiguous; kept as printed
+ps	oldtestamenting02swet	276	3	ιδον ℵ (?R) ειδον A (?R)	ambiguous: format: (?R) marks R as doubtful for each reading; the rows give R no row, only the mark (?R) on ℵ and A
+ps	oldtestamenting02swet	276	4	A?⁽ᵐᵍ⁾	image: (strip, 2x) ? and (mg) raised close after A

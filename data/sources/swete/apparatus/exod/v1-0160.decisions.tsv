@@ -1,0 +1,6 @@
+book	scan	leaf	line	text	basis
+exod	theoldtestamenti00unknuoft	160	1	{ἱματίοις αὐτῶν ... υἱοὶ Ἰσραὴλ}	ambiguous: format: printed "34—35 ιματι|οις ... Ι̅η̅λ̅ in mg et sup ras Aᵇ?" with no lemma; lemma supplied for the words Aᵇ? wrote in the margin and over an erasure (end of 34 to Ἰσραὴλ in 35)
+exod	theoldtestamenti00unknuoft	160	7	pr και F | om πεντε	image: the separator after F is printed as a broken stroke (ı); read as |
+exod	theoldtestamenti00unknuoft	160	8	Κυριω	ambiguous: format: printed with no 1°/2°; the verse has τῷ κυρίῳ and Κυρίῳ; pr τω F fits only the second, but the print gives no place, so left reported
+exod	theoldtestamenti00unknuoft	160	14	ποιησαι	ambiguous: format: printed with no 1°/2°; ποιῆσαι stands twice in 12:48 (the second on the next leaf); the note sits first in the verse, but the print gives no place, so left reported
+exod	theoldtestamenti00unknuoft	160	4	“εις saltem ει”	ambiguous: format: Swete prints curly quotes; kept so. With straight quotes the parser takes the quoted Greek as one word with spaces and check/data fails the schema (words must have no space); curly, it reads εις ... ει as Greek words and saltem as a mark (B¹? agrees, sup ras)

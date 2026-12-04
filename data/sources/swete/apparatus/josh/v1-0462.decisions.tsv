@@ -1,0 +1,8 @@
+book	scan	leaf	line	text	basis
+josh	theoldtestamenti00unknuoft	462	3	μετα ταυτα ... εις την παρεμβ.]	ambiguous: format: printed "μετα ταυτα...εις την παρεμβ.]" (no spaces round the dots); written with a spaced gap so the lemma matches the span
+josh	theoldtestamenti00unknuoft	462	12	υ|ποζυου sic F	ambiguous: format: printed "(υ|ποζυου [sic] F)"; the parser refuses the brackets and a nested (sic), so written without them
+josh	theoldtestamenti00unknuoft	462	8	οσα] pr παντα AF	ambiguous: printed without 1° or 2°; ὅσα stands twice in 6:17 (πάντα ὅσα, καὶ ὅσα); left reported ambiguous
+josh	theoldtestamenti00unknuoft	462	4	οπισθε της κιβ. της]	ambiguous: format: Swete prints a second entry for verse 13 after the 13-14 note; kept as its own 6:13 line in printed order
+josh	theoldtestamenti00unknuoft	462	3	μετα ταυτα...εις την παρεμβ.]	image: print restored (#218 tooling round): the gap unspaced as printed; the parser splits it off and the lemma matches
+josh	theoldtestamenti00unknuoft	462	12	(υ|ποζυου [sic] F)	image: print restored (#218 tooling round): [sic] in its brackets as printed
+josh	theoldtestamenti00unknuoft	462	4	F¹⁽ᵐᵍ⁾	image (4x): superscript restored as printed: "1(mg)" with raised parentheses; wave 1 had F¹ᵐᵍ

@@ -1,0 +1,9 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	271	1	— Stich 25 Bℵ 26 A 24 R	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before (rows give the counts as witnesses, status ok), and the leaf fails the # collated check on them
+ps	oldtestamenting02swet	271	2	τω Δ.] + ψαλμος ανεπιγραφος παρ Εβραιοις Rᵃ	dropped: the manuscript's own title remark naming the Hebrews (ανεπιγραφος παρ Εβραιοις) (rule 21; owner ruling 2026-12-03, Q1)
+ps	oldtestamenting02swet	271	2	pro ε 2° al lit coep B*	ambiguous: format: a letter correction (B* began another letter for the second ε); the rows give B* agrees with the remark as marks
+ps	oldtestamenting02swet	271	5	{πᾶσα ἡ δύναμις}	supplied: U splits πασαι| [αι δυ]ναμεις, the span πᾶσα ἡ δύναμις
+ps	oldtestamenting02swet	271	6	(ως ℵ*ᶜ·ᵇ)	ambiguous: format: two hands in one superscript (ℵ* and ℵᶜ·ᵇ); the rows give each agrees, which looks right
+ps	oldtestamenting02swet	271	6	(αβυσσους ℵ*ᶜ·ᵇA?)	ambiguous: format: two hands in one superscript (ℵ* and ℵᶜ·ᵇ); the rows give each agrees, which looks right; A? with ? raised
+ps	oldtestamenting02swet	271	2	των κ̅ν̅ U	image: (strip, 2x) των, with the bar over κν
+ps	oldtestamenting02swet	271	7	σαλευθητω η|...πασα και U	image: (strip, 2x) as printed, a stroke after η and a gap

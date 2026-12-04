@@ -1,0 +1,384 @@
+book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks	status
+hab	inscr	82	1	1					B	substitution		Αμβακουμ η		title
+hab	inscr	82	1	1					ℵ	substitution		Αμβακουμ η		title
+hab	inscr	82	1	1					A	substitution		Αμβακουμ η		title
+hab	inscr	82	1	1					Q	substitution		Αμβακουμ η		title
+hab	1:1	82	2	1	{προφήτης}	1:1	7	προφήτης.	A	substitution		προφης		ok
+hab	1:2	82	3	1	κραξομαι	1:2	4	κράξομαι,	Bᵃ ⁽ᶠᵒʳᵗ⁾	substitution		κεκρ.		ok
+hab	1:2	82	3	1	κραξομαι	1:2	4	κράξομαι,	Bᵇ	substitution		κεκρ.		ok
+hab	1:2	82	3	1	κραξομαι	1:2	4	κράξομαι,	ℵ*	substitution		κεκρ.		ok
+hab	1:2	82	3	1	κραξομαι	1:2	4	κράξομαι,	A	substitution		κεκρ.		ok
+hab	1:2	82	3	1	κραξομαι	1:2	4	κράξομαι,	Q	substitution		κεκρ.		ok
+hab	1:2	82	3	1	κραξομαι	1:2	4	κράξομαι,	ℵ?	agrees		κραξ.	postea κεκρ. revoc	ok
+hab	1:3	82	4	1	{ἔδειξάς μοι}	1:3	3-4	ἔδειξάς μοι	A	transposition		μοι εδειξας		ok
+hab	1:3	82	4	2	ταλαιπωριαν	1:3	9	ταλαιπωρίαν	A	addition	pr	επι		ok
+hab	1:4	82	5	1	διεξαγεται	1:4	7	διεξάγεται	Aᵇ	agrees		εξαγε	sup ras	ok
+hab	1:4	82	5	2	ασεβης	1:4	12	ἀσεβὴς	A	addition	pr	ο		ok
+hab	1:4	82	5	2	ασεβης	1:4	12	ἀσεβὴς	Q	addition	pr	ο		ok
+hab	1:5	82	6	1	{θαυμάσατε}	1:5	7	θαυμάσατε	Q*	substitution		θαυμασετε		ok
+hab	1:5	82	6	1	{θαυμάσατε}	1:5	7	θαυμάσατε	Qᵃ	agrees		-σατε		ok
+hab	1:5	82	6	2	εργον εγω	1:5	12-13	ἔργον ἐγὼ	Q*	omission	om	εργον εγω		ok
+hab	1:5	82	6	2	εργον εγω	1:5	12-13	ἔργον ἐγὼ	Qᵐᵍ	agrees			hab	ok
+hab	1:5	82	6	3	υμων	1:5	18	ὑμῶν	ℵ*	substitution		ημων		ok
+hab	1:5	82	6	3	υμων	1:5	18	ὑμῶν	ℵᶜ·ᵇ	agrees		υμ.		ok
+hab	1:5	82	6	4	{ἐκδιηγῆται}	1:5	25	ἐκδιηγῆται.	ℵ*	substitution		εκδιηγησηται		ok
+hab	1:5	82	6	4	{ἐκδιηγῆται}	1:5	25	ἐκδιηγῆται.	ℵᶜ·ᵃ	agrees		εκδιηγηται		ok
+hab	1:5	82	6	4	{ἐκδιηγῆται}	1:5	25	ἐκδιηγῆται.	ℵᶜ·ᵇ	agrees		εκδιηγηται		ok
+hab	1:5	82	6	4	{ἐκδιηγῆται}	1:5	25	ἐκδιηγῆται.	Q*	substitution		εκδιηγησεται		ok
+hab	1:5	82	6	4	{ἐκδιηγῆται}	1:5	25	ἐκδιηγῆται.	Qᵃ	substitution		-σηται		ok
+hab	1:5	82	6	4	{ἐκδιηγῆται}	1:5	25	ἐκδιηγῆται.	ℵᶜ·ᵃ ⁽ⁿᵒⁿ ᶜ·ᵇ⁾	addition	+	υμιν		ok
+hab	1:5	82	6	4	{ἐκδιηγῆται}	1:5	25	ἐκδιηγῆται.	A	addition	+	υμιν		ok
+hab	1:5	82	6	4	{ἐκδιηγῆται}	1:5	25	ἐκδιηγῆται.	Qᵐᵍ	addition	+	υμιν		ok
+hab	1:6	82	7	1	διοτι	1:6	1	διότι	A	substitution		οτι		ok
+hab	1:6	82	7	2	εξεγειρω	1:6	4	ἐξεγείρω	ℵᶜ·ᵃ	addition	+	εφ υμας	(postea ras)	ok
+hab	1:6	82	7	2	εξεγειρω	1:6	4	ἐξεγείρω	A	addition	+	εφ υμας		ok
+hab	1:6	82	7	3	Χαλδαιους (-δεους ℵ)	1:6	6	Χαλδαίους,	A	addition	+	τους μαχητας		ok
+hab	1:6	82	7	3	Χαλδαιους (-δεους ℵ)	1:6	6	Χαλδαίους,	Q	addition	+	τους μαχητας		ok
+hab	1:6	82	7	3	Χαλδαιους (-δεους ℵ)	1:6	6	Χαλδαίους,	ℵ	substitution		-δεους		ok
+hab	1:6	82	7	4	πικρον	1:6	10	πικρὸν	A	substitution		ταχινον		ok
+hab	1:6	82	7	4	πικρον	1:6	10	πικρὸν	Qᵃ	substitution		ταχινον		ok
+hab	1:6	82	7	4	πικρον	1:6	10	πικρὸν	Q*	substitution		ταχειν.		ok
+hab	1:6	82	7	5	ταχινον	1:6	13	ταχινόν,	ℵ*	substitution		ταπινον		ok
+hab	1:6	82	7	5	ταχινον	1:6	13	ταχινόν,	ℵᶜ	agrees		ταχ.		ok
+hab	1:6	82	7	5	ταχινον	1:6	13	ταχινόν,	A	substitution		πικρον		ok
+hab	1:6	82	7	5	ταχινον	1:6	13	ταχινόν,	Q	substitution		πικρον		ok
+hab	1:6	82	7	6	τα πλατη	1:6	17-18	τὰ πλάτη	A	substitution		το πλατος		ok
+hab	1:7	82	8	1	αυτου 4°	1:7	16	αὐτοῦ	ℵ*	substitution		ουτου		ok
+hab	1:7	82	8	1	αυτου 4°	1:7	16	αὐτοῦ	ℵᶜ·ᵃ	agrees		αυτ.		ok
+hab	1:7	82	8	1	αυτου 4°	1:7	16	αὐτοῦ	ℵᶜ·ᵇ	agrees		αυτ.		ok
+hab	1:8	82	9	1	{παρδάλεις}	1:8	4	παρδάλεις	B	substitution		παρδαλις		ok
+hab	1:8	82	9	1	{παρδάλεις}	1:8	4	παρδάλεις	ℵ*	substitution		παρδαλις		ok
+hab	1:8	82	9	1	{παρδάλεις}	1:8	4	παρδάλεις	A	substitution		παρδαλις		ok
+hab	1:8	82	9	1	{παρδάλεις}	1:8	4	παρδάλεις	ℵᶜ·ᵇ	agrees		-λεις		ok
+hab	1:8	82	9	2	{λύκους}	1:8	12	λύκους	ℵ*	substitution		λοικους		ok
+hab	1:8	82	9	2	{λύκους}	1:8	12	λύκους	ℵᶜ·ᵃ	agrees		λυκ.		ok
+hab	1:8	82	9	2	{λύκους}	1:8	12	λύκους	ℵᶜ·ᵇ	agrees		λυκ.		ok
+hab	1:8	82	9	3	{Ἀραβίας}	1:8	14	Ἀραβίας·	A	substitution		Αραβειας		ok
+hab	1:8	82	9	4	{ἱππεῖς}	1:8	18	ἱππεῖς	ℵ*	substitution		ιππις		ok
+hab	1:8	82	9	4	{ἱππεῖς}	1:8	18	ἱππεῖς	ℵᶜ·ᵇ	agrees		-πεις		ok
+hab	1:8	82	9	5	{ὁρμήσουσιν}	1:8	21	ὁρμήσουσιν	Qᵃ	substitution		ορμησουσι		ok
+hab	1:8	82	9	6	προθυμος	1:8	27	πρόθυμος	ℵ*	substitution		προιμος		ok
+hab	1:8	82	9	6	προθυμος	1:8	27	πρόθυμος	ℵ¹	agrees		προθ.		ok
+hab	1:9	82	10	1	{συντέλεια}	1:9	1	συντέλεια	ℵ*	substitution		συντελια		ok
+hab	1:9	82	10	1	{συντέλεια}	1:9	1	συντέλεια	ℵᶜ·ᵇ	substitution		-λειαν		ok
+hab	1:9	82	10	2	εις	1:9	2	εἰς	ℵᶜ·ᵇ ⁽ᵛⁱᵈ⁾	substitution		επι	(postea εις)	ok
+hab	1:9	82	10	2	εις	1:9	2	εἰς	A	substitution		επ		ok
+hab	1:9	82	10	2	εις	1:9	2	εἰς	Q	substitution		επ		ok
+hab	1:9	82	10	3	{συνάξει}	1:9	11	συνάξει	ℵ*	substitution		συ|ναξι		ok
+hab	1:9	82	10	3	{συνάξει}	1:9	11	συνάξει	ℵᶜ·ᵃ	substitution		σῡ|αξι		ok
+hab	1:10	83	1	1	τυραννοι	1:10	7	τύραννοι	Q*	omission	om	τυραννοι		ok
+hab	1:10	83	1	1	τυραννοι	1:10	7	τύραννοι	Qᵐᵍ	agrees			hab	ok
+hab	1:10	83	1	2	{βαλεῖ}	1:10	17	βαλεῖ	ℵ*	substitution		βαλλι		ok
+hab	1:10	83	1	2	{βαλεῖ}	1:10	17	βαλεῖ	ℵᶜ·ᵇ	agrees		βαλει		ok
+hab	1:11	83	2	1	{μεταβαλεῖ}	1:11	2	μεταβαλεῖ	ℵ*	substitution		μεταβαλλι		ok
+hab	1:11	83	2	1	{μεταβαλεῖ}	1:11	2	μεταβαλεῖ	ℵᶜ·ᵇ	agrees		μεταβαλει		ok
+hab	1:12	83	3	1	αρχης	1:12	4	ἀρχῆς,	Q	addition	+	μου		ok
+hab	1:12	83	3	2	θεος	1:12	7	θεός,	A	addition	+	μου		ok
+hab	1:12	83	3	3	αυτο	1:12	19	αὐτό·	A	substitution		αυτον		ok
+hab	1:12	83	3	3	αυτο	1:12	19	αὐτό·	Q	substitution		αυτον		ok
+hab	1:12	83	3	4	{παιδείαν}	1:12	25	παιδείαν	ℵ	substitution		παιδιαν		ok
+hab	1:13	83	4	1	οφθαλμος	1:13	2	ὀφθαλμὸς	ℵᶜ·ᵃ	addition	+	σου		ok
+hab	1:13	83	4	1	οφθαλμος	1:13	2	ὀφθαλμὸς	A	addition	+	μου		ok
+hab	1:13	83	4	1	οφθαλμος	1:13	2	ὀφθαλμὸς	A	addition	pr	ο		ok
+hab	1:13	83	4	2	οδυνης	1:13	11	ὀδύνης·	ℵᶜ·ᵇ	substitution		ου δυνηση		ok
+hab	1:13	83	4	2	οδυνης	1:13	11	ὀδύνης·	A	substitution		ου δυνηση		ok
+hab	1:13	83	4	2	οδυνης	1:13	11	ὀδύνης·	Q*	substitution		ου δυνηση		ok
+hab	1:13	83	4	2	οδυνης	1:13	11	ὀδύνης·	Qᵐᵍ	agrees		οδ.		ok
+hab	1:13	83	4	3	ινα	1:13	12	ἵνα	A	substitution		εις		ok
+hab	1:13	83	4	4	{ἐπιβλέπεις}	1:13	14	ἐπιβλέπεις	Qᵃ	substitution		επιβλεπης		ok
+hab	1:13	83	4	5	καταπινειν (καπιν. B*)	1:13	20	καταπίνειν	ℵᶜ·ᵇ	substitution		καταπιειν	(rursus -πινιν)	ok
+hab	1:13	83	4	5	καταπινειν (καπιν. B*)	1:13	20	καταπίνειν	Q*	substitution		καταπιειν		ok
+hab	1:13	83	4	5	καταπινειν (καπιν. B*)	1:13	20	καταπίνειν	Qᵐᵍ	agrees		-πινειν		ok
+hab	1:13	83	4	5	καταπινειν (καπιν. B*)	1:13	20	καταπίνειν	B*	substitution		καπιν.		ok
+hab	1:14	83	5	1	{ποιήσεις}	1:14	2	ποιήσεις	ℵ	substitution		ποιησης		ok
+hab	1:14	83	5	2	{ἰχθύας}	1:14	7	ἰχθύας	ℵ*	substitution		ηχθυς		ok
+hab	1:14	83	5	2	{ἰχθύας}	1:14	7	ἰχθύας	ℵᶜ·ᵃ	agrees		ιχθυας		ok
+hab	1:14	83	5	3	τα 2°	1:14	14	τὰ	ℵ*	omission	om	τα	2°	ok
+hab	1:14	83	5	3	τα 2°	1:14	14	τὰ	ℵᶜ·ᵇ ⁽ᵛⁱᵈ⁾	omission	om	τα	2°	ok
+hab	1:14	83	5	3	τα 2°	1:14	14	τὰ	ℵᶜ·ᵃ	agrees			hab	ok
+hab	1:15	83	6	1	{συντέλειαν}	1:15	1	συντέλειαν	ℵ*	substitution		συντελιαν		ok
+hab	1:15	83	6	1	{συντέλειαν}	1:15	1	συντέλειαν	ℵᶜ·ᵇ	agrees		-λειαν		ok
+hab	1:16	83	7	1	η καρδια αυτου	1:16	6-8	ἡ καρδία αὐτοῦ·	ℵ¹	omission	om	η καρδια αυτου	(postea restit)	ok
+hab	1:16	83	7	2	θυσει	1:16	11	θύσει	Q	substitution		θυμιασει		ok
+hab	1:16	83	7	3	τη σαγηνη	1:16	12-13	τῇ σαγήνῃ	A	substitution		τω αμφιβληστρω		ok
+hab	1:16	83	7	3	τη σαγηνη	1:16	12-13	τῇ σαγήνῃ	Q	substitution		τω αμφιβληστρω		ok
+hab	1:16	83	7	4	τω αμφιβλ.	1:16	17-18	τῷ ἀμφιβλήστρῳ	A	substitution		τη σαγηνη		ok
+hab	1:16	83	7	4	τω αμφιβλ.	1:16	17-18	τῷ ἀμφιβλήστρῳ	Q	substitution		τη σαγηνη		ok
+hab	1:16	83	7	5	και τα βρωματα αυτου	1:16	26-29	καὶ τὰ βρώματα αὐτοῦ	Q*	omission	om	και τα βρωματα αυτου		ok
+hab	1:16	83	7	5	και τα βρωματα αυτου	1:16	26-29	καὶ τὰ βρώματα αὐτοῦ	Qᵐᵍ	agrees			hab	ok
+hab	1:17	83	8	1	{ἀμφιβαλεῖ}	1:17	3	ἀμφιβαλεῖ	ℵ*	substitution		αμφιβαλλει		ok
+hab	1:17	83	8	1	{ἀμφιβαλεῖ}	1:17	3	ἀμφιβαλεῖ	ℵᶜ·ᵇ?	agrees		αμφιβαλει		ok
+hab	1:17	83	8	1	{ἀμφιβαλεῖ}	1:17	3	ἀμφιβαλεῖ	Qᵃ,ᵛⁱᵈ	substitution		ε[πιβαλει]		ok
+hab	1:17	83	8	2	{ἀποκτέννειν}	1:17	10	ἀποκτέννειν	ℵ*	substitution		αποκτεινειν		ok
+hab	1:17	83	8	2	{ἀποκτέννειν}	1:17	10	ἀποκτέννειν	ℵᶜ·ᵇ	substitution		αποκτεινειν		ok
+hab	1:17	83	8	2	{ἀποκτέννειν}	1:17	10	ἀποκτέννειν	A	substitution		αποκτεινειν		ok
+hab	1:17	83	8	2	{ἀποκτέννειν}	1:17	10	ἀποκτέννειν	ℵᶜ·ᵃ ⁽ᵛⁱᵈ⁾	substitution		αποκτενει		ok
+hab	2:1	83	9	1	και επιβησομαι	2:1	6-7	καὶ ἐπιβήσομαι	Q*	omission	om	και επιβησομαι		ok
+hab	2:1	83	9	1	και επιβησομαι	2:1	6-7	καὶ ἐπιβήσομαι	Qᵐᵍ	agrees			hab	ok
+hab	2:1	83	9	2	ελεγχον μου	2:1	23-24	ἔλεγχόν μου.	ℵ*	substitution		ελεγμου		ok
+hab	2:1	83	9	2	ελεγχον μου	2:1	23-24	ἔλεγχόν μου.	ℵᶜ·ᵃ	substitution		-γχον μου		ok
+hab	2:2	83	10	1	προς με Κυριος	2:2	3-5	πρὸς μὲ Κύριος	A	transposition		κ̅ς̅ προς με		ok
+hab	2:2	83	10	1	προς με Κυριος	2:2	3-5	πρὸς μὲ Κύριος	Q	transposition		κ̅ς̅ προς με		ok
+hab	2:2	83	10	2	και 3°	2:2	10	καὶ	ℵᶜ·ᵃ	omission	om	και	3° (postea revoc)	ok
+hab	2:2	83	10	3	εις	2:2	12	εἰς	A	substitution		επι		ok
+hab	2:2	83	10	3	εις	2:2	12	εἰς	Q	substitution		επι		ok
+hab	2:2	83	10	4	{διώκῃ}	2:2	15	διώκῃ	ℵ*	substitution		ιωκη		ok
+hab	2:2	83	10	4	{διώκῃ}	2:2	15	διώκῃ	ℵᶜ·ᵃ	agrees		διωκη		ok
+hab	2:3	83	11	1	διοτι	2:3	1	διότι	A	substitution		οτι		ok
+hab	2:3	83	11	2	{ὅρασις}	2:3	3	ὅρασις	A	substitution		ορασεις		ok
+hab	2:3	83	11	2	{ὅρασις}	2:3	3	ὅρασις	Q*	substitution		ορασεις		ok
+hab	2:3	83	11	3	ανατελει	2:3	7	ἀνατελεῖ	ℵᶜ·ᵃ ⁽ᵛⁱᵈ⁾ ᵐᵍ ⁱⁿᶠ	substitution		απαγγελει	(postea ras)	ok
+hab	2:3	83	11	4	εις 2°	2:3	8	εἰς	A	substitution		ες		ok
+hab	2:3	83	11	5	κενον	2:3	13	κενόν·	A	substitution		καινον		ok
+hab	2:3	83	11	6	{ὑστερήσῃ}	2:3	15	ὑστερήσῃ,	ℵ	substitution		υστερησει		ok
+hab	2:3	83	11	6	{ὑστερήσῃ}	2:3	15	ὑστερήσῃ,	A	substitution		υστερησει		ok
+hab	2:4	83	12	1	ευδοκει	2:4	4	εὐδοκεῖ	ℵ*	substitution		ευδοκις		ok
+hab	2:4	83	12	1	ευδοκει	2:4	4	εὐδοκεῖ	ℵ?	remark		σ	improb et ras	ok
+hab	2:4	83	12	2	δικαιος	2:4	12	δίκαιος	A	addition	+	μου		ok
+hab	2:5	83	13	1	καταφρονητης	2:5	4	καταφρονητής·	Bᵃᵇ	addition	pr	και		ok
+hab	2:5	83	13	1	καταφρονητης	2:5	4	καταφρονητής·	ℵ	addition	pr	και		ok
+hab	2:5	83	13	1	καταφρονητης	2:5	4	καταφρονητής·	A	addition	pr	και		ok
+hab	2:5	83	13	1	καταφρονητης	2:5	4	καταφρονητής·	Q	addition	pr	ο		ok
+hab	2:5	83	13	1	καταφρονητης	2:5	4	καταφρονητής·	Bᵃᵇ ᵐᵍ	addition	+	ανηρ αλαζων		ok
+hab	2:5	83	13	1	καταφρονητης	2:5	4	καταφρονητής·	ℵ	addition	+	ανηρ αλαζων		ok
+hab	2:5	83	13	1	καταφρονητης	2:5	4	καταφρονητής·	A	addition	+	ανηρ αλαζων		ok
+hab	2:5	83	13	1	καταφρονητης	2:5	4	καταφρονητής·	Q	addition	+	ανηρ αλαζων		ok
+hab	2:5	83	13	2	ουδεν	2:5	5	οὐδὲν	ℵᶜ·ᵇ	substitution		ουθεν		ok
+hab	2:5	83	13	2	ουδεν	2:5	5	οὐδὲν	A	substitution		ουθεν		ok
+hab	2:5	83	13	2	ουδεν	2:5	5	οὐδὲν	Q	substitution		ουθεν		ok
+hab	2:5	83	13	3	αδης	2:5	11	ᾅδης	ℵ	addition	pr	ο		ok
+hab	2:5	83	13	3	αδης	2:5	11	ᾅδης	A	addition	pr	ο		ok
+hab	2:5	84	1	1	{οὗτος}	2:5	16	οὗτος	ℵ*	substitution		ουτως		ok
+hab	2:5	84	1	1	{οὗτος}	2:5	16	οὗτος	ℵᶜ·ᵃ	agrees		ουτος		ok
+hab	2:5	84	1	1	{οὗτος}	2:5	16	οὗτος	ℵᶜ·ᵇ	agrees		ουτος		ok
+hab	2:5	84	1	2	{ἐμπιπλάμενος}	2:5	20	ἐμπιπλάμενος,	ℵ	substitution		ενπιπλαμενος		ok
+hab	2:5	84	1	2	{ἐμπιπλάμενος}	2:5	20	ἐμπιπλάμενος,	Qᵃ	substitution		εμπιμπλ.		ok
+hab	2:5	84	1	2	{ἐμπιπλάμενος}	2:5	20	ἐμπιπλάμενος,	Q*	agrees		εμπιπλ.		ok
+hab	2:5	84	1	3	επ	2:5	23	ἐπ᾽	A	substitution		προς		ok
+hab	2:5	84	1	3	επ	2:5	23	ἐπ᾽	Q	substitution		προς		ok
+hab	2:6	84	2	1	{ταῦτα πάντα}	2:6	2-3	ταῦτα πάντα	ℵ	transposition		παντα ταυτα		ok
+hab	2:6	84	2	2	{λήμψονται}	2:6	7	λήμψονται	ℵ*	substitution		λημψεται		ok
+hab	2:6	84	2	2	{λήμψονται}	2:6	7	λήμψονται	ℵᶜ·ᵇ	agrees		-ψονται		ok
+hab	2:6	84	2	2	{λήμψονται}	2:6	7	λήμψονται	Qᵃ	substitution		ληψονται		ok
+hab	2:6	84	2	3	{διήγησιν}	2:6	11	διήγησιν	Q*	substitution		διηγημασιν		ok
+hab	2:6	84	2	3	{διήγησιν}	2:6	11	διήγησιν	Qᵃ	agrees		διηγησιν		ok
+hab	2:6	84	2	4	εαυτω	2:6	18	ἑαυτῷ	A	substitution		αυτω		ok
+hab	2:6	84	2	4	εαυτω	2:6	18	ἑαυτῷ	Q	substitution		αυτω		ok
+hab	2:7	84	3	1	{δάκνοντες}	2:7	4	δάκνοντες	A	substitution		δαγνοντες		ok
+hab	2:8	84	4	1	διοτι	2:8	1	διότι	ℵᶜ·ᵃ	addition	+	συ	(postea ras)	ok
+hab	2:8	84	4	1	διοτι	2:8	1	διότι	A	addition	+	συ		ok
+hab	2:8	84	4	1	διοτι	2:8	1	διότι	Q	addition	+	συ		ok
+hab	2:8	84	4	2	σκυλευσουσιν	2:8	5	σκυλεύσουσιν	ℵ*	substitution		σκυλευσῑ		ok
+hab	2:8	84	4	2	σκυλευσουσιν	2:8	5	σκυλεύσουσιν	ℵᶜ·ᵃ	agrees		-σουσιν		ok
+hab	2:8	84	4	2	σκυλευσουσιν	2:8	5	σκυλεύσουσιν	ℵ	addition	+	σε		ok
+hab	2:8	84	4	2	σκυλευσουσιν	2:8	5	σκυλεύσουσιν	A	addition	+	σε		ok
+hab	2:8	84	4	2	σκυλευσουσιν	2:8	5	σκυλεύσουσιν	Q	addition	+	σε		ok
+hab	2:8	84	4	3	{ὑπολελιμμένοι}	2:8	8	ὑπολελιμμένοι	Bᵃᵇ	substitution		υπολελειμμενοι		ok
+hab	2:8	84	4	3	{ὑπολελιμμένοι}	2:8	8	ὑπολελιμμένοι	Qᵃ	substitution		υπολελειμμενοι		ok
+hab	2:8	84	4	4	ασεβειας (-βιας ℵ)	2:8	14	ἀσεβείας	A	substitution		ασεβειαν		ok
+hab	2:8	84	4	4	ασεβειας (-βιας ℵ)	2:8	14	ἀσεβείας	ℵ	substitution		-βιας		ok
+hab	2:9	84	5	1	υψος	2:9	12	ὕψος	ℵ*	substitution		οικο̄		ok
+hab	2:9	84	5	1	υψος	2:9	12	ὕψος	ℵᶜ·ᵃ	agrees		υψος		ok
+hab	2:9	84	5	1	υψος	2:9	12	ὕψος	ℵᶜ·ᵇ	agrees		υψος		ok
+hab	2:9	84	5	2	{ἐκσπασθῆναι}	2:9	16	ἐκσπασθῆναι	B	substitution		εκσπαθ.		ok
+hab	2:9	84	5	2	{ἐκσπασθῆναι}	2:9	16	ἐκσπασθῆναι	ℵ*	substitution		εκπασθ.		ok
+hab	2:9	84	5	2	{ἐκσπασθῆναι}	2:9	16	ἐκσπασθῆναι	A	substitution		εκπασθ.		ok
+hab	2:9	84	5	2	{ἐκσπασθῆναι}	2:9	16	ἐκσπασθῆναι	ℵᶜ·ᵇ	agrees		εκσπ.		ok
+hab	2:10	84	6	1	σου 2°	2:10	13	σου·	ℵ* ᵛⁱᵈ	substitution		νου		ok
+hab	2:10	84	6	1	σου 2°	2:10	13	σου·	ℵ¹	agrees		σ	sup ras	ok
+hab	2:11	84	7	1	{ἐκ ξύλου}	2:11	8-9	ἐκ ξύλου	Bᵃᵇ	agrees		κ ξυλου	sup ras	ok
+hab	2:11	84	7	1	{ἐκ ξύλου}	2:11	8-9	ἐκ ξύλου	ℵ¹	remark		υ	1° improb (οι rescr)	ok
+hab	2:12	84	8	1	ο οικοδομων	2:12	2-3	ὁ οἰκοδομῶν	ℵ*	substitution		οποικ.		ok
+hab	2:12	84	8	1	ο οικοδομων	2:12	2-3	ὁ οἰκοδομῶν	ℵ¹ ᶠᵒʳᵗ	remark		π	improb	ok
+hab	2:13	84	9	1	{ἐξέλιπον}	2:13	8	ἐξέλιπον	A	substitution		εξελειπον		ok
+hab	2:13	84	9	1	{ἐξέλιπον}	2:13	8	ἐξέλιπον	Q	substitution		εξελειπον		ok
+hab	2:13	84	9	1	{ἐξέλιπον}	2:13	8	ἐξέλιπον	Qᵃ	agrees		εξελιπ.		ok
+hab	2:13	84	9	2	{ὠλιγοψύχησαν}	2:13	16	ὠλιγοψύχησαν.	ℵ	substitution		ολιγοψυχησαν		ok
+hab	2:14	84	10	1	οτι	2:14	1	ὅτι	A	substitution		και		ok
+hab	2:14	84	10	2	εμπλησθησεται	2:14	2	ἐμπλησθήσεται	ℵ*	substitution		ενπλησετε		ok
+hab	2:14	84	10	2	εμπλησθησεται	2:14	2	ἐμπλησθήσεται	ℵᶜ·ᵃ	substitution		πλησθησετε		ok
+hab	2:14	84	10	2	εμπλησθησεται	2:14	2	ἐμπλησθήσεται	ℵᶜ·ᶜ	agrees		-ται		ok
+hab	2:14	84	10	2	εμπλησθησεται	2:14	2	ἐμπλησθήσεται	A	substitution		ενεπλησθη		ok
+hab	2:14	84	10	2	εμπλησθησεται	2:14	2	ἐμπλησθήσεται	Q	substitution		ενεπλησθη		ok
+hab	2:14	84	10	3	γη	2:14	4	γῆ	A	addition	pr	συμπασα		ok
+hab	2:14	84	10	3	γη	2:14	4	γῆ	Q	addition	pr	συμπασα		ok
+hab	2:14	84	10	4	υδωρ	2:14	11	ὕδωρ	A	addition	+	πολυ		ok
+hab	2:14	84	10	4	υδωρ	2:14	11	ὕδωρ	Q	addition	+	πολυ		ok
+hab	2:15	84	11	1	αυτων	2:15	16	αὐτῶν.	Q	substitution		αυτου		ok
+hab	2:16	84	12	1	{ἀτιμίας}	2:16	2	ἀτιμίας	ℵ*	substitution		ατιμια		ok
+hab	2:16	84	12	1	{ἀτιμίας}	2:16	2	ἀτιμίας	ℵ¹ ⁽ᵛⁱᵈ⁾	agrees		-μιας		ok
+hab	2:16	84	12	1	{ἀτιμίας}	2:16	2	ἀτιμίας	ℵᶜ·ᵃ	agrees		-μιας		ok
+hab	2:16	84	12	2	καρδια σαλευθητι	2:16	8-9	καρδίᾳ σαλεύθητι	ℵᶜ·ᵇ ⁽ᵛⁱᵈ⁾	substitution		και διασαλ.	(postea καρδ. σαλ. revoc)	ok
+hab	2:16	84	12	2	καρδια σαλευθητι	2:16	8-9	καρδίᾳ σαλεύθητι	A	omission	om			ok
+hab	2:16	84	12	3	{ἐκύκλωσεν}	2:16	12	ἐκύκλωσεν	ℵ*	substitution		εκυκλωσαν		ok
+hab	2:16	84	12	3	{ἐκύκλωσεν}	2:16	12	ἐκύκλωσεν	ℵᶜ·ᵃ	agrees		-σεν		ok
+hab	2:16	84	12	3	{ἐκύκλωσεν}	2:16	12	ἐκύκλωσεν	ℵᶜ·ᵇ	agrees		-σεν		ok
+hab	2:16-17	84	13	1	συνηχθη ... διοτι	2:16	19-2:17#1	συνήχθη ἀτιμία ἐπὶ τὴν δόξαν σου. διότι	ℵ*	omission	om	συνηχθη ... διοτι		ok
+hab	2:16-17	84	13	1	συνηχθη ... διοτι	2:16	19-2:17#1	συνήχθη ἀτιμία ἐπὶ τὴν δόξαν σου. διότι	ℵᶜ·ᵃ	agrees			hab	ok
+hab	2:17	84	14	1	ασεβεια	2:17	2	ἀσέβεια	ℵ*	substitution		ασεβιαν		ok
+hab	2:17	84	14	1	ασεβεια	2:17	2	ἀσέβεια	ℵ?	substitution		-βια		ok
+hab	2:17	84	14	2	δια	2:17	12	διὰ	ℵᶜ·ᵃ	substitution		δι		ok
+hab	2:17	84	14	2	δια	2:17	12	διὰ	ℵᶜ·ᵇ	substitution		δι		ok
+hab	2:17	84	14	3	ασεβειας (-βιας ℵ)	2:17	16	ἀσεβείας	A	substitution		ασεβειαν		ok
+hab	2:17	84	14	3	ασεβειας (-βιας ℵ)	2:17	16	ἀσεβείας	ℵ	substitution		-βιας		ok
+hab	2:17	84	14	4	και 3°	2:17	18	καὶ	Q*	omission	om	και	3°	ok
+hab	2:17	84	14	4	και 3°	2:17	18	καὶ	Qᵃ	agrees			hab	ok
+hab	2:17	84	14	5	αυτην	2:17	24	αὐτήν.	A	substitution		αυτων		ok
+hab	2:18	84	15	1	{ἔπλασεν}	2:18	7	ἔπλασεν	ℵᶜ·ᵇ	substitution		επλασαν		ok
+hab	2:18	84	15	1	{ἔπλασεν}	2:18	7	ἔπλασεν	Q	substitution		επλασαν		ok
+hab	2:18	84	15	2	αυτο 2°	2:18	8	αὐτὸ	ℵᶜ·ᵇ	substitution		το	(postea αυτο)	ok
+hab	2:19	85	1	1	{ὁ λέγων}	2:19	2-3	ὁ λέγων	ℵ*	substitution		οι λεγοντες		ok
+hab	2:19	85	1	1	{ὁ λέγων}	2:19	2-3	ὁ λέγων	ℵᶜ·ᵇ	agrees		ο λεγων		ok
+hab	2:19	85	1	2	τω ξυλω	2:19	4-5	τῷ ξύλῳ	Q* ᵛⁱᵈ	omission	om	τω		ok
+hab	2:19	85	1	2	τω ξυλω	2:19	4-5	τῷ ξύλῳ	Qᵃ	agrees			hab	ok
+hab	2:19	85	1	3	και 1°	2:19	8	καὶ	ℵᶜ·ᵇ	omission	om	και	1°	ok
+hab	2:19	85	1	4	φαντασια	2:19	15	φαντασία,	Q*	substitution		φαντασμα		ok
+hab	2:19	85	1	4	φαντασια	2:19	15	φαντασία,	Qᵐᵍ	agrees		-σια		ok
+hab	2:19	85	1	5	παν	2:19	24	πᾶν	Q*	omission	om	παν		ok
+hab	2:19	85	1	5	παν	2:19	24	πᾶν	Qᵐᵍ	agrees			hab	ok
+hab	2:20	85	2	1	προσωπου	2:20	10	προσώπου	ℵ	addition	+	αυτου		ok
+hab	2:20	85	2	1	προσωπου	2:20	10	προσώπου	A	addition	+	αυτου		ok
+hab	2:20	85	2	1	προσωπου	2:20	10	προσώπου	Q	addition	+	αυτου		ok
+hab	3:1	85	3	1	μετα	3:1	5	μετὰ	A	substitution		μετ		ok
+hab	3:2	85	4	1	κατενοησα	3:2	8	κατενόησα	ℵ	addition	pr	κ̅ε̅		ok
+hab	3:3	85	5	1	εκ	3:3	3	ἐκ	ℵᶜ·ᵃ	substitution		απο		ok
+hab	3:3	85	5	1	εκ	3:3	3	ἐκ	ℵᶜ·ᵇ	substitution		απο		ok
+hab	3:3	85	5	2	{Θαιμὰν}	3:3	4	Θαιμὰν	ℵ	substitution		Θεμαν		ok
+hab	3:3	85	5	3	Φαραν	3:3	11	Φαρὰν	ℵᶜ·ᵃ	omission	om	Φαραν		ok
+hab	3:3	85	5	3	Φαραν	3:3	11	Φαρὰν	ℵᶜ·ᵇ	omission	om	Φαραν		ok
+hab	3:3	85	5	4	{δασέος}	3:3	13	δασέος.	ℵ	substitution		δασεως		ok
+hab	3:3	85	5	4	{δασέος}	3:3	13	δασέος.	A	substitution		δασεως		ok
+hab	3:3	85	5	4	{δασέος}	3:3	13	δασέος.	Q*	substitution		δασεως		ok
+hab	3:3	85	5	4	{δασέος}	3:3	13	δασέος.	Qᵃ	agrees		-σεος		ok
+hab	3:3	85	5	5	{διάψαλμα}	3:3	14	διάψαλμα.	Bᵇ	remark		διαψαλμα	non inst : item infra	ok
+hab	3:5	85	6	1	{ἐξελεύσεται}	3:5	7	ἐξελεύσεται	Qᵃ	substitution		εξελευσονται		ok
+hab	3:5	85	6	2	εις πεδια	3:5	8-9	εἰς πεδία	ℵᶜ·ᵃ	substitution		εις πεδιαν		ok
+hab	3:5	85	6	2	εις πεδια	3:5	8-9	εἰς πεδία	A	substitution		εν πεδιλοις		ok
+hab	3:5	85	6	2	εις πεδια	3:5	8-9	εἰς πεδία	Q	substitution		εν πεδιλοις	(εν πεδειλ.)	ok
+hab	3:5	85	6	3	κατα ποδας	3:5	10-11	κατὰ πόδας	A	substitution		οι ποδες		ok
+hab	3:5	85	6	3	κατα ποδας	3:5	10-11	κατὰ πόδας	Q	substitution		οι ποδες		ok
+hab	3:6	85	7	1	η γη	3:6	4-5	ἡ γῆ·	ℵ*	omission	om	η		ok
+hab	3:6	85	7	1	η γη	3:6	4-5	ἡ γῆ·	ℵ¹ ⁽ᵛⁱᵈ⁾	agrees			hab	ok
+hab	3:6	85	7	1	η γη	3:6	4-5	ἡ γῆ·	ℵᶜ·ᵃ	agrees			hab	ok
+hab	3:6	85	7	2	διετακη	3:6	8	διετάκη	ℵ*	substitution		ετακη		ok
+hab	3:6	85	7	2	διετακη	3:6	8	διετάκη	ℵᶜ·ᵇ	agrees		διετ.		ok
+hab	3:6	85	7	3	διεθρυβη	3:6	10	διεθρύβη	Aᵃ?	addition	pr	και		ok
+hab	3:6	85	7	3	διεθρυβη	3:6	10	διεθρύβη	Q	addition	pr	και		ok
+hab	3:6	85	7	4	{βίᾳ}	3:6	13	βίᾳ,	ℵ*	substitution		βιαν		ok
+hab	3:6	85	7	5	{πορείας}	3:6	17	πορείας	ℵᶜ·ᵃ	substitution		ποριας		ok
+hab	3:6	85	7	5	{πορείας}	3:6	17	πορείας	Q*	substitution		ποριας		ok
+hab	3:6	85	7	5	{πορείας}	3:6	17	πορείας	Qᵃ	agrees		-ρειας		ok
+hab	3:6	85	7	6	{αἰώνιοι}	3:6	16	αἰώνιοι	A	substitution		αιωνιους		ok
+hab	3:7	85	8	1	αντι	3:7	1	ἀντὶ	ℵᶜ·ᵃ ⁽ᵛⁱᵈ⁾	addition	+	δε	(postea ras)	ok
+hab	3:7	85	8	2	ειδον	3:7	3	εἶδον	Q	substitution		ιδο̄		ok
+hab	3:7	85	8	3	{Αἰθιόπων}	3:7	5	Αἰθιόπων·	ℵ*	substitution		Εθιοπων		ok
+hab	3:7	85	8	3	{Αἰθιόπων}	3:7	5	Αἰθιόπων·	ℵᶜ·ᵃ	agrees		Αιθ.		ok
+hab	3:7	85	8	3	{Αἰθιόπων}	3:7	5	Αἰθιόπων·	ℵᶜ·ᵇ	agrees		Αιθ.		ok
+hab	3:7	85	8	4	αι σκηναι	3:7	8-9	αἱ σκηναὶ	ℵ	omission	om	αι		ok
+hab	3:7	85	8	5	{Μαδιάμ}	3:7	11	Μαδιάμ.	ℵ*	substitution		Μαδιαν		ok
+hab	3:7	85	8	5	{Μαδιάμ}	3:7	11	Μαδιάμ.	ℵᶜ·ᵃ	agrees		-αμ		ok
+hab	3:8	85	9	1	{ὠργίσθης}	3:8	4	ὠργίσθης,	A	substitution		οργισθης		ok
+hab	3:8	85	9	1	{ὠργίσθης}	3:8	4	ὠργίσθης,	Q	substitution		οργισθης		ok
+hab	3:8	86	1	1	η εν θαλ. το ορμ. σου	3:8	12-17	ἢ ἐν θαλάσσῃ τὸ ὅρμημά σου;	ℵ*	omission	om	η εν θαλ. το ορμ. σου		ok
+hab	3:8	86	1	1	η εν θαλ. το ορμ. σου	3:8	12-17	ἢ ἐν θαλάσσῃ τὸ ὅρμημά σου;	ℵᶜ·ᵃ	agrees			hab	ok
+hab	3:8	86	1	2	επι	3:8	20	ἐπὶ	ℵ	substitution		επ		ok
+hab	3:8	86	1	3	{ἵππους σου}	3:8	22-23	ἵππους σου,	ℵ	substitution		ιππουσου		ok
+hab	3:8	86	1	4	η ιππασια	3:8	25-26	ἡ ἱππασία	ℵ*	substitution		ιππασιας		ok
+hab	3:8	86	1	4	η ιππασια	3:8	25-26	ἡ ἱππασία	ℵᶜ·ᵃ	addition	pr	η		ok
+hab	3:9	86	2	1	ενετεινας	3:9	2	ἐνέτεινας	ℵᶜ·ᵃ	substitution		εντενεις		ok
+hab	3:9	86	2	1	ενετεινας	3:9	2	ἐνέτεινας	ℵᶜ·ᵇ	substitution		εντενεις		ok
+hab	3:9	86	2	1	ενετεινας	3:9	2	ἐνέτεινας	A	substitution		εντενεις		ok
+hab	3:9	86	2	1	ενετεινας	3:9	2	ἐνέτεινας	Q	substitution		εντενεις		ok
+hab	3:9	86	2	2	τοξον	3:9	3	τόξον	ℵᶜ·ᵃ	addition	pr	το		ok
+hab	3:9	86	2	2	τοξον	3:9	3	τόξον	A	addition	pr	το		ok
+hab	3:9	86	2	2	τοξον	3:9	3	τόξον	Q	addition	pr	το		ok
+hab	3:9	86	2	3	σκηπτρα	3:9	6	σκῆπτρα,	ℵ*	substitution		σκηπτα		ok
+hab	3:9	86	2	3	σκηπτρα	3:9	6	σκῆπτρα,	ℵᶜ·ᵇ	agrees		-τρα		ok
+hab	3:9	86	2	3	σκηπτρα	3:9	6	σκῆπτρα,	A	addition	pr	τα		ok
+hab	3:9	86	2	3	σκηπτρα	3:9	6	σκῆπτρα,	Q	addition	pr	τα		ok
+hab	3:9	86	2	4	λεγει	3:9	7	λέγει	Q	substitution		ειπεν		ok
+hab	3:9	86	2	5	{ποταμῶν}	3:9	10	ποταμῶν	ℵᶜ·ᵃ	substitution		ποταμω	(postea -μων)	ok
+hab	3:10	86	3	1	{ὠδινήσουσιν}	3:10	4	ὠδινήσουσιν	Qᵃ	substitution		ωδινησουσι		ok
+hab	3:10	86	3	2	πορειας (-ριας ℵ)	3:10	8	πορείας·	A	addition	+	αυτου		ok
+hab	3:10	86	3	2	πορειας (-ριας ℵ)	3:10	8	πορείας·	Q	addition	+	αυτου		ok
+hab	3:10	86	3	2	πορειας (-ριας ℵ)	3:10	8	πορείας·	ℵ	substitution		-ριας		ok
+hab	3:11	86	4	1	τη ταξει	3:11	8-9	τῇ τάξει	ℵ*	omission	om	τη		ok
+hab	3:11	86	4	1	τη ταξει	3:11	8-9	τῇ τάξει	ℵᶜ·ᵃ	agrees			hab	ok
+hab	3:11	86	4	1	τη ταξει	3:11	8-9	τῇ τάξει	ℵᶜ·ᵇ	agrees			hab	ok
+hab	3:11	86	4	2	εις 1°	3:11	11	εἰς	ℵ*	substitution		ες		ok
+hab	3:11	86	4	2	εις 1°	3:11	11	εἰς	ℵᶜ·ᵃ	agrees		εις		ok
+hab	3:11	86	4	2	εις 1°	3:11	11	εἰς	ℵᶜ·ᵇ	agrees		εις		ok
+hab	3:11	86	4	3	{ὅπλων}	3:11	19	ὅπλων	ℵ*	substitution		οπλον		ok
+hab	3:11	86	4	3	{ὅπλων}	3:11	19	ὅπλων	ℵᶜ·ᵃ	agrees		οπλων		ok
+hab	3:11	86	4	3	{ὅπλων}	3:11	19	ὅπλων	ℵᶜ·ᵇ	agrees		οπλων		ok
+hab	3:12	86	5	1	απειλη	3:12	2	ἀπειλῇ	A	addition	+	σου		ok
+hab	3:12	86	5	1	απειλη	3:12	2	ἀπειλῇ	Qᵐᵍ	addition	+	σου		ok
+hab	3:12	86	5	2	{ὀλιγώσεις}	3:12	3	ὀλιγώσεις	ℵ*	substitution		ολιγωεις		ok
+hab	3:12	86	5	2	{ὀλιγώσεις}	3:12	3	ὀλιγώσεις	ℵᶜ·ᵃ	agrees		-σεις		ok
+hab	3:12	86	5	2	{ὀλιγώσεις}	3:12	3	ὀλιγώσεις	A	substitution		ωλιγωσεις		ok
+hab	3:12	86	5	3	θυμω	3:12	7	θυμῷ	A	addition	+	σου		ok
+hab	3:12	86	5	3	θυμω	3:12	7	θυμῷ	Qᵐᵍ	addition	+	σου		ok
+hab	3:12	86	5	4	{κατάξεις}	3:12	8	κατάξεις	Q*	substitution		καταρξεις		ok
+hab	3:12	86	5	4	{κατάξεις}	3:12	8	κατάξεις	Qᵐᵍ	agrees		καταξ.		ok
+hab	3:13	86	6	1	τον χριστον	3:13	8-9	τὸν χριστόν	ℵᶜ·ᶜ ⁽ᵛⁱᵈ⁾	substitution		τους χριστους		ok
+hab	3:13	86	6	1	τον χριστον	3:13	8-9	τὸν χριστόν	A	substitution		τους χριστους		ok
+hab	3:13	86	6	1	τον χριστον	3:13	8-9	τὸν χριστόν	Q	substitution		τους χριστους		ok
+hab	3:13	86	6	2	βαλεις	3:13	11	βαλεῖς	ℵᶜ·ᵃ	substitution		εβαλας		ok
+hab	3:13	86	6	2	βαλεις	3:13	11	βαλεῖς	ℵᶜ·ᵇ	substitution		εβαλας		ok
+hab	3:13	86	6	2	βαλεις	3:13	11	βαλεῖς	A	substitution		εβαλας		ok
+hab	3:13	86	6	2	βαλεις	3:13	11	βαλεῖς	Q	substitution		εβαλες		ok
+hab	3:13	86	6	3	δεσμους	3:13	17	δεσμοὺς	Q	addition	+	σου		ok
+hab	3:13	86	6	4	διαψαλμα	3:13	20	διάψαλμα.	Q	omission	om			ok
+hab	3:13	86	6	4	διαψαλμα	3:13	20	διάψαλμα.	ℵᶜ·ᵃ	addition	pr	εις τελος		ok
+hab	3:14	86	7	1	διεκοψας	3:14	1	διέκοψας	ℵ*	substitution		διεκοπας		ok
+hab	3:14	86	7	1	διεκοψας	3:14	1	διέκοψας	ℵᶜ·ᵃ	agrees		-ψας		ok
+hab	3:14	86	7	1	διεκοψας	3:14	1	διέκοψας	Q*	substitution		διεκοψεν		ok
+hab	3:14	86	7	1	διεκοψας	3:14	1	διέκοψας	Qᵃ	agrees		-ψας		ok
+hab	3:14	86	7	2	{ἔσθων}	3:14	13	ἔσθων	ℵᶜ·ᵃ	substitution		εσθιων	(postea εσθων)	ok
+hab	3:15	86	8	1	επιβιβας	3:15	2	ἐπιβιβᾷς	ℵᶜ·ᵃ	substitution		επεβιβασας		ok
+hab	3:15	86	8	1	επιβιβας	3:15	2	ἐπιβιβᾷς	A	substitution		επεβιβασας		ok
+hab	3:15	86	8	1	επιβιβας	3:15	2	ἐπιβιβᾷς	Q	substitution		επεβιβασας		ok
+hab	3:15	86	8	2	υδωρ πολυ	3:15	9-10	ὕδωρ πολύ.	ℵᶜ·ᵇ	substitution		υδατα πολλα		ok
+hab	3:16	86	9	1	κοιλια	3:16	5	κοιλία	ℵᶜ·ᵃ	substitution		καρδια		ok
+hab	3:16	86	9	1	κοιλια	3:16	5	κοιλία	ℵᶜ·ᵇ	substitution		καρδια		ok
+hab	3:16	86	9	2	απο	3:16	7	ἀπὸ	ℵᶜ·ᵃ	addition	pr	ϗ		ok
+hab	3:16	86	9	2	απο	3:16	7	ἀπὸ	ℵᶜ·ᵇ	addition	pr	ϗ		ok
+hab	3:16	86	9	3	εις 1°	3:16	15	εἰς	B?	agrees		ις	sup ras	ok
+hab	3:16	86	9	4	και 3°	3:16	19	καὶ	ℵᶜ·ᵃ	omission	om	και	3°	ok
+hab	3:16	86	9	4	και 3°	3:16	19	καὶ	ℵᶜ·ᵇ	omission	om	και	3°	ok
+hab	3:16	86	9	5	τρομος	3:16	14	τρόμος	ℵᶜ·ᵃ	addition	+	με		ok
+hab	3:16	86	9	5	τρομος	3:16	14	τρόμος	ℵᶜ·ᶜ	addition	+	με		ok
+hab	3:16	86	9	5	τρομος	3:16	14	τρόμος	ℵᶜ·ᵇ	agrees			ras	ok
+hab	3:16	86	9	6	εξις	3:16	24	ἕξις	ℵᶜ·ᵇ	substitution		ισχυς		ok
+hab	3:16	87	1	1	εις 2°	3:16	32	εἰς	ℵ*	substitution		ει		ok
+hab	3:16	87	1	1	εις 2°	3:16	32	εἰς	ℵ¹	agrees		εις		ok
+hab	3:16	87	1	1	εις 2°	3:16	32	εἰς	ℵᶜ·ᵃ	agrees		εις		ok
+hab	3:17	87	2	1	ταις αμπ.	3:17	10-11	ταῖς ἀμπέλοις·	ℵ*	substitution		τοις αμπ.		ok
+hab	3:17	87	2	1	ταις αμπ.	3:17	10-11	ταῖς ἀμπέλοις·	ℵᶜ·ᵇ	punctuation		ταις αμπ.		ok
+hab	3:17	87	2	2	εξελιπεν	3:17	21	ἐξέλιπεν	ℵᶜ·ᵃ	substitution		εξελιπον		ok
+hab	3:17	87	2	2	εξελιπεν	3:17	21	ἐξέλιπεν	ℵᶜ·ᵇ	agrees		-πεν		ok
+hab	3:17	87	2	2	εξελιπεν	3:17	21	ἐξέλιπεν	A	substitution		εξελειπον		ok
+hab	3:17	87	2	2	εξελιπεν	3:17	21	ἐξέλιπεν	Q* ᵛⁱᵈ	substitution		εξελειπον		ok
+hab	3:17	87	2	2	εξελιπεν	3:17	21	ἐξέλιπεν	Qᵃ	agrees		-λιπ.		ok
+hab	3:17	87	2	3	και 3°	3:17	25	καὶ	ℵ?	omission	om	και	3° (postea revoc)	ok
+hab	3:17	87	2	4	βοες επι φατναις	3:17	28-30	βόες ἐπὶ φάτναις.	Q	substitution		επι φατνης βοες		ok
+hab	3:17	87	2	5	φατναις	3:17	30	φάτναις.	A	addition	+	εξιλασεως αυτων		ok
+hab	3:17	87	2	5	φατναις	3:17	30	φάτναις.	Q*	addition	+	εξ ιασεως αυτων		ok
+hab	3:17	87	2	5	φατναις	3:17	30	φάτναις.	Qᵃ	substitution		εξ ιλ. αυτ.		ok
+hab	3:18	87	3	1	εν	3:18	3	ἐν	A	substitution		επι		ok
+hab	3:18	87	3	1	εν	3:18	3	ἐν	Q	substitution		επι		ok
+hab	3:18	87	3	2	{ἀγαλλιάσομαι}	3:18	6	ἀγαλλιάσομαι,	ℵ*	substitution		αγαλιασομαι		ok
+hab	3:18	87	3	2	{ἀγαλλιάσομαι}	3:18	6	ἀγαλλιάσομαι,	ℵᶜ·ᵇ	agrees		αγαλλ.		ok
+hab	3:19	87	4	1	θεος	3:19	3	θεὸς	ℵᶜ·ᵃ	addition	+	μου	(postea ras)	ok
+hab	3:19	87	4	2	{συντέλειαν}	3:19	12	συντέλειαν·	ℵ*	substitution		συντελιαν		ok
+hab	3:19	87	4	2	{συντέλειαν}	3:19	12	συντέλειαν·	ℵᶜ·ᵇ	agrees		-λειαν		ok
+hab	3:19	87	4	3	επι	3:19	13	ἐπὶ	ℵᶜ·ᵃ	addition	pr	ϗ	(postea ras)	ok
+hab	3:19	87	4	4	νικησαι	3:19	19	νικῆσαι	ℵᶜ·ᵃ	addition	+	με		ok
+hab	3:19	87	4	4	νικησαι	3:19	19	νικῆσαι	A	addition	+	με		ok
+hab	3:19	87	4	4	νικησαι	3:19	19	νικῆσαι	ℵᶜ·ᵇ	remark			improb	ok
+hab	3:19	87	4	5	ωδη	3:19	22	ᾠδῇ	ℵ*	substitution		οδω		ok
+hab	3:19	87	4	5	ωδη	3:19	22	ᾠδῇ	ℵᶜ·ᵇ	agrees		ωδ.		ok
+hab	subscr	87	5	1					B	substitution		Αμβακουμ η		title
+hab	subscr	87	5	1					ℵ	substitution		Αμβακουμ η		title
+hab	subscr	87	5	1					A	substitution		Αμβακουμ η		title
+hab	subscr	87	5	1					Q	substitution		Αμβακουμ η		title

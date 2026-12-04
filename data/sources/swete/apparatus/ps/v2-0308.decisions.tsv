@@ -1,0 +1,6 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	308	5	— Stich 39 Bℵ 40 R	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser attaches the counts to the note before as sigla, and the leaf fails the # collated check on them (known tooling bug)
+ps	oldtestamenting02swet	308	2	(ras ϗ ℵᶜ·ᵇ)	ambiguous: format: ℵᶜ·ᵇ erased ℵᶜ·ᵃ's added και (ϗ, the compendium), so reads our text; the rows give ℵᶜ·ᵇ the addition pr ϗ with ras as a mark, which is wrong
+ps	oldtestamenting02swet	308	4	(ras ν 1°, 3° ℵᶜ·ᵇ)	ambiguous: format: a letter correction (ℵᶜ·ᵇ erased the first and third ν of την δυναμειν); the rows give ℵᶜ·ᵇ agrees, which looks right
+ps	oldtestamenting02swet	308	2	{τοῦ Ἰακὼβ δεσπόζει}	supplied: printed with no ]; ℵR put δεσποζει before του Ιακωβ
+ps	oldtestamenting02swet	308	0	T	image: margin ¶ T at 58:14 (T breaks off) and § T at 59:6 (T resumes); T cited in 58:13-14 and 59:6, so the leaf collates ℵRT as the margin prints

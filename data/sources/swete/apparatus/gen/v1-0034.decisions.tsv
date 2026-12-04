@@ -1,0 +1,14 @@
+book	scan	leaf	line	text	basis
+gen	theoldtestamenti00unknuoft	34	1	και αρχειν ... νυκτος 1°]	ambiguous: format: printed αρχειν...νυκτος unspaced; gap spaced so the lemma matches
+gen	theoldtestamenti00unknuoft	34	2	quae uncis incl sunt perier in A	ambiguous: format: a Latin remark with no lemma (the bracketed letters of 1:20-25 lost in A); kept as a no-lemma note
+gen	theoldtestamenti00unknuoft	34	3	κὰι πᾶ	ambiguous: format: printed with accents (Aᵈ, the accentuator); kept as printed. A*(vid) printed on the line, written A*ᵛⁱᵈ
+gen	theoldtestamenti00unknuoft	34	5	om και τα κτηνη κατα γ. E	ambiguous: format: printed om και τα κτηνη κατα γ.] E, a stray ]; written without it
+gen	theoldtestamenti00unknuoft	34	6	rescr vid Dᵃ	ambiguous: format: a remark on 1:26-28 with no lemma
+gen	theoldtestamenti00unknuoft	34	8	ευλογησεν D	ambiguous: format: printed ευλ[ογησεν] D (letters in brackets lost in D); the parser reads ] as the lemma end, so written without brackets
+gen	theoldtestamenti00unknuoft	34	8	κτηνων και πα A¹ᵐᵍ	ambiguous: format: printed κτηνων [και] πα A¹ᵐᵍ; brackets dropped for the parser; lemma {κτηνῶν καὶ πάσης} supplied
+gen	theoldtestamenti00unknuoft	34	8	πληθυ[νετε ?]	ambiguous: format: printed with bracketed letters and a query; kept as printed
+gen	theoldtestamenti00unknuoft	34	1	και αρχειν...νυκτος 1°]	image: print restored (#218 tooling round): the gap unspaced as printed; the parser splits it off and the lemma matches
+gen	theoldtestamenti00unknuoft	34	8	ευλ[ογησεν] D	image: print restored (#218 tooling round): ευλ[ογησεν] with its brackets as printed
+gen	theoldtestamenti00unknuoft	34	8	κτηνων [και] πα A¹ᵐᵍ	image: print restored (#218 tooling round): [και] with its brackets as printed
+gen	theoldtestamenti00unknuoft	34	8	A¹ ᵐᵍ	image (4x): superscripts restored as printed: "1 mg" set with a space; wave 1 had A¹ᵐᵍ
+gen	theoldtestamenti00unknuoft	34	3	A*(vid)E	image (3x): restored as printed: "(vid)" in parentheses on the line, not raised; wave 1 had A*ᵛⁱᵈE

@@ -1,0 +1,6 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	343	5	— Stich 34 BℵA 35 RT	ambiguous: format: the stichometry is printed after the psalm's last note with no stroke (as on every Psalms leaf); the parser attaches the counts to the note before as sigla, and the leaf fails the # collated check on them (known tooling bug)
+ps	oldtestamenting02swet	343	4	{Ἰσραήλ} Ισραηλ (Ισραλ ℵ* η superscr ℵ¹) c seqq coniung	ambiguous: format: printed with no ]; a remark that Bᵃ(vid)ART join Ισραηλ to what follows (punctuation), with a letter correction (η written above by ℵ¹); the rows give agrees with the remark as a mark
+ps	oldtestamenting02swet	343	9	(ante ι ras τ T¹ ᵛⁱᵈ)	ambiguous: format: a letter erasure (τ erased before ι by T¹); the rows give T¹ ᵛⁱᵈ a remark
+ps	oldtestamenting02swet	343	9	B* ᶠᵒʳᵗℵ*]	image: (strip, 2x) fort raised after B* with a space, ℵ* close after
+ps	oldtestamenting02swet	343	0	ℵART	image: margin siglum ℵART (OCR read NART)

@@ -1,0 +1,3 @@
+book	scan	leaf	line	text	basis
+2chr	oldtestamenting02swet	87	1	εξεκκλ. A: item 3 | πρεσβυτερους] + Ι̅σ̅λ̅ A	ambiguous: format: A spells εξεκκλ. (our εξεκλησιασεν) here and in 3; the parser does not split at the stroke after A: item 3 and joins it to the next note, so πρεσβυτερους is left unmatched and no lemma could be supplied
+2chr	oldtestamenting02swet	87	5	sign veluti apicem in α inferius prae se fert Bᵃ?	ambiguous: format: a Latin remark on a mark in B's α of και; the rows give it a substitution α, not a remark

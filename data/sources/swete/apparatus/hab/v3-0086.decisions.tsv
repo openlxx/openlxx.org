@@ -1,0 +1,13 @@
+book	scan	leaf	line	text	basis
+hab	oldtestgreek00unknuoft	86	0	ℵAQ	image: the margin siglum ℵAQ printed at the left of the first line; collated set by hand, the OCR read HAQ
+hab	oldtestgreek00unknuoft	86	1	{ἵππους σου}	supplied: printed without ], ιππουσου ℵ (written as one word) for our ἵππους σου
+hab	oldtestgreek00unknuoft	86	2	εντενεις ℵᶜ·ᵃ, ᶜ·ᵇAQ	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser takes them into the reading, and only A and Q get rows
+hab	oldtestgreek00unknuoft	86	4	(hab ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser keeps the group as a mark on ℵ*; the correctors get no rows
+hab	oldtestgreek00unknuoft	86	4	(εις ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser keeps the group as a mark on ℵ*; the correctors get no rows
+hab	oldtestgreek00unknuoft	86	4	(οπλων ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser keeps the group as a mark on ℵ*; the correctors get no rows
+hab	oldtestgreek00unknuoft	86	6	εβαλας ℵᶜ·ᵃ, ᶜ·ᵇA	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser takes them into the reading, and only A gets a row
+hab	oldtestgreek00unknuoft	86	9	καρδια ℵᶜ·ᵃ, ᶜ·ᵇ	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser gives the row no witness (unattributed)
+hab	oldtestgreek00unknuoft	86	9	pr ϗ ℵᶜ·ᵃ, ᶜ·ᵇ	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser gives the row no witness (unattributed)
+hab	oldtestgreek00unknuoft	86	9	om και 3° ℵᶜ·ᵃ, ᶜ·ᵇ	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser gives the row no witness (unattributed)
+hab	oldtestgreek00unknuoft	86	9	+ με ℵᶜ·ᵃ, ᶜ·ᶜ (ras ℵᶜ·ᵇ)	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser gives the row no witness (unattributed)
+hab	oldtestgreek00unknuoft	86	9	ις sup ras B?	ambiguous: format: letter correction: ις of εἰς over an erasure in B (hand doubtful)

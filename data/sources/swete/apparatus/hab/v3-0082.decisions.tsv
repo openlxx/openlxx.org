@@ -1,0 +1,13 @@
+book	scan	leaf	line	text	basis
+hab	oldtestgreek00unknuoft	82	3	(κραξ. ℵ? postea κεκρ. revoc)	ambiguous: format: ℵ? wrote κραξ. (our text), later recalled κεκρ.; the parser reads κεκρ. after postea as a reading with no witness and refuses the note: leaf left unstamped
+hab	oldtestgreek00unknuoft	82	3	Bᵃ ⁽ᶠᵒʳᵗ⁾ ᵇ	ambiguous: format: two hands in one superscript (Bᵃ, probably also b), read as one witness
+hab	oldtestgreek00unknuoft	82	2	{προφήτης}	supplied: printed without ], προφης A, the abbreviated title word of 1:1
+hab	oldtestgreek00unknuoft	82	4	{ἔδειξάς μοι}	supplied: printed without ], μοι εδειξας A, our ἔδειξάς μοι in the other order
+hab	oldtestgreek00unknuoft	82	5	εξαγε sup ras Aᵇ	ambiguous: format: sup ras part-reading: εξαγε of διεξάγεται over an erasure
+hab	oldtestgreek00unknuoft	82	6	(εκδιηγηται ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: the two correctors restore our text, but the parser keeps the group as a mark on ℵ* and gives them no rows
+hab	oldtestgreek00unknuoft	82	6	ℵᶜ·ᵃ ⁽ⁿᵒⁿ ᶜ·ᵇ⁾	ambiguous: format: two hands in one superscript (ℵᶜ·ᵃ adds υμιν, not ℵᶜ·ᵇ), read as one witness
+hab	oldtestgreek00unknuoft	82	6	{ἐκδιηγῆται}	supplied: printed without ], εκδιηγησηται ℵ* for our ἐκδιηγῆται
+hab	oldtestgreek00unknuoft	82	7	Χαλδαιους (-δεους ℵ) + τους μαχητας AQ	ambiguous: format: printed without ], Χαλδαιους with ℵ's spelling, then + τους μαχητας AQ; the parser refuses Χαλδαιους as a reading with no witness: leaf left unstamped
+hab	oldtestgreek00unknuoft	82	8	(αυτ. ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: the two correctors restore our text, but the parser keeps the group as a mark on ℵ*
+hab	oldtestgreek00unknuoft	82	9	(λυκ. ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: the two correctors restore our text, but the parser keeps the group as a mark on ℵ*
+hab	oldtestgreek00unknuoft	82	1	Αμβακουμ η BℵAQ	image (4x): η printed with no keraia, as written

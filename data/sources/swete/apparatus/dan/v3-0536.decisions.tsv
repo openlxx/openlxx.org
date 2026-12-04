@@ -1,0 +1,17 @@
+book	scan	leaf	line	text	basis
+dan	oldtestgreek00unknuoft	536	0	3:5 CΑΜΒΥΚΗC Syrᵐᵍ	dropped: Syro-Hexapla margin, a Greek word in its margin (rule 21)
+dan	oldtestgreek00unknuoft	536	1	3:6 Syr	dropped: Syro-Hexapla, witness after 87 (deest ↙) (rule 21)
+dan	oldtestgreek00unknuoft	536	2	3:7 (om τε Syr)	dropped: Syro-Hexapla, its omission inside the ※ note (rule 21)
+dan	oldtestgreek00unknuoft	536	2	3:7 Syr	dropped: Syro-Hexapla, witness beside 87 in both asterisk notes (rule 21)
+dan	oldtestgreek00unknuoft	536	3	3:9 Syr	dropped: Syro-Hexapla, witness after 87 (deest ↙) (rule 21)
+dan	oldtestgreek00unknuoft	536	4	3:10 Syr	dropped: Syro-Hexapla, witness beside 87 (rule 21)
+dan	oldtestgreek00unknuoft	536	0	3:11 εις την καμινον] α′ εις μεσον της καμινου Syrᵐᵍ	dropped: Aquila, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	536	0	3:12 επι της χωρας] α′ επι το εργον τ. χ. σ′ επι την διοικησιν τ. πολεως Syrᵐᵍ	dropped: Aquila and Symmachus, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	536	0	3:12 ουκ εφοβηθησαν σου την εντολην] α′ ουκ εθεντο επι σε βασιλευ γνωμην Syrᵐᵍ	dropped: Aquila, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	536	0	3:14 και τη εικονι] σ′ ουδε τω ανδριαντι Syrᵐᵍ	dropped: Symmachus, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	536	5	3:15 Syr	dropped: Syro-Hexapla, witness beside 87 at ※ συριγγος and beside 87ᵛⁱᵈ at ÷ τη χρυση (rule 21)
+dan	oldtestgreek00unknuoft	536	5	3:15 om γε Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	536	2	(※ 87)	ambiguous: format: Swete prints ※ συριγγος and (※ 87) after σαμβυκης, so 87 seems to place its asterisk before τε και ψαλτηριου; two agrees rows over the whole span; the position is not expressed
+dan	oldtestgreek00unknuoft	536	4	(※ 87)	ambiguous: format: Swete prints ※ συριγγος and (※ 87) after σαμβυκης, so 87 seems to place its asterisk before κιθαρας; two agrees rows over the whole span; the position is not expressed
+dan	oldtestgreek00unknuoft	536	5	÷ (om 87) τη χρυση 87ᵛⁱᵈ	ambiguous: format: (om 87) means 87 lacks the obelus (Syr has it), not the words; 87 seems to read τη χρυση; the parser gives 87 an omission of τῇ χρυσῇ and 87ᵛⁱᵈ an agrees row with ÷: both rows say wrongly what 87 has
+dan	oldtestgreek00unknuoft	536	1	(deest ↙)	image (2x): metobelus written ↙ (3:6, 3:7, 3:9), lacking in 87

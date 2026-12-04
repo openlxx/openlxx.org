@@ -1,0 +1,12 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	303	8	— Stich 40 B 42 ℵ 45 R 53 T	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before, and the leaf fails the # collated check on them; kept as printed, leaf left unstamped
+ps	oldtestamenting02swet	303	1	{ἐλθέτω} ελθατω ℵR¹T + δη T	supplied: printed with no ]; the one ἐλθέτω (T also adds δη) of 54:16
+ps	oldtestamenting02swet	303	1	{καταβήτωσαν} καταβηωσαν R	supplied: printed with no ]; the one καταβήτωσαν of 54:16
+ps	oldtestamenting02swet	303	1	{πονηρίαι} πονηρια R	supplied: printed with no ]; the one πονηρίαι of 54:16
+ps	oldtestamenting02swet	303	6	{ἤγγισεν ἡ καρδία} ηγγισαν αι καρδιαι T	supplied: printed with no ]; the one ἤγγισεν ἡ καρδία of 54:22
+ps	oldtestamenting02swet	303	7	{ἐπίριψον} επιρριψον BᵃᵇR	supplied: printed with no ]; the one ἐπίριψον of 54:23
+ps	oldtestamenting02swet	303	7	{διαθρέψει} διαθρεψη T	supplied: printed with no ]; the one διαθρέψει of 54:23
+ps	oldtestamenting02swet	303	8	{κατάξεις} καταξης T	supplied: printed with no ]; the one κατάξεις of 54:24
+ps	oldtestamenting02swet	303	8	{ἡμισεύσωσιν} ημισευσιν R	supplied: printed with no ]; the one ἡμισεύσωσιν of 54:24
+ps	oldtestamenting02swet	303	6	αυτου 2°, 3° Bℵ* ᶜ·ᵇ R*]	image: (strip, 2x) * then c.b raised and spaced; the rows read ℵ* and ℵᶜ·ᵇ (also at 54:24)
+ps	oldtestamenting02swet	303	1	καταβηωσαν R	image: (strip, 2x) printed καταβηωσαν, without τ

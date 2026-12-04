@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+gen	theoldtestamenti00unknuoft	94	1	{εὑρεῖν ὑμᾶς}	supplied: E transposes the two words
+gen	theoldtestamenti00unknuoft	94	6	𝐷+𝐷ˢⁱˡ	ambiguous: format: image (4x) prints italic D, +, italic D sil, close; the parser takes 𝐷+𝐷ˢⁱˡ as a mark and gives αγγελος μετ αυτου no witness rows (𝐷 and 𝐷ˢⁱˡ read it), and joins it to E's reading
+gen	theoldtestamenti00unknuoft	94	6	α̅ν̅ο̅ς̅	image: barred ανος
+gen	theoldtestamenti00unknuoft	94	9	{τὸ ὄνομά σου ἔσται}	supplied: D and E put εσται first; the span with εσται is the second το ονομα σου

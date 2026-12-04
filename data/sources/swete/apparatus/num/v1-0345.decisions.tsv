@@ -1,0 +1,2 @@
+book	scan	leaf	line	text	basis
+num	theoldtestamenti00unknuoft	345	7	Ζαραι F|{Σαουλεί} Σαουλι F	ambiguous: format: Swete sets the stroke close (Ζαραι F|Σαουλι F) before a second note with no lemma; the parser does not split at a close stroke before a supplied lemma and gives F on Ζαραεί the reading "Ζαραι F|{Σαουλεί} Σαουλι" (should be: F Ζαραι on Ζαραεί; F Σαουλι on Σαουλεί)

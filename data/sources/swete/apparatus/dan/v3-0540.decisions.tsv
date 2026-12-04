@@ -1,0 +1,17 @@
+book	scan	leaf	line	text	basis
+dan	oldtestgreek00unknuoft	540	0	3:27 αληθιναι] αληθεια Syrᵗˣᵗ (-θιναι Syrᵐᵍ)	dropped: Syro-Hexapla text and margin (rule 21)
+dan	oldtestgreek00unknuoft	540	0	3:33 τοις δουλοις σου κ. τοις σεβομενοις σε Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	540	3	3:35 om δια 2° Syrᵗˣᵗ (hab Syrᵐᵍ)	dropped: Syro-Hexapla text and margin (rule 21)
+dan	oldtestgreek00unknuoft	540	3	3:35 αγιον] λαον Syrᵗˣᵗ (αγιον Syrᵐᵍ)	dropped: Syro-Hexapla text and margin (rule 21)
+dan	oldtestgreek00unknuoft	540	4	3:36 θ′ ※ πολυ ↙ πλ. Syr	dropped: Theodotion in the Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	540	4	3:36 θ′ ※ τω πληθει Syr	dropped: Theodotion in the Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	540	5	3:39 θ′ ταπεινωσεως Syrᵐᵍ	dropped: Theodotion, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	540	6	3:40 και εξιλασαι] θ′ και εκτελεσαι Syrᵐᵍ	dropped: Theodotion, Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	540	6	3:40 Syr	dropped: Syro-Hexapla, witness beside 87 (rule 21)
+dan	oldtestgreek00unknuoft	540	0	3:41 θ′ ※ ημων Syr	dropped: Theodotion in the Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	540	7	3:42 et (sub θ′) Syr	dropped: Syro-Hexapla, and its note that the asterisk is under Theodotion (rule 21)
+dan	oldtestgreek00unknuoft	540	1	{καὶ 2°}	supplied: the note names the word itself (post και 2°); lemma supplied so the remark lands on the second καὶ of 3:31
+dan	oldtestgreek00unknuoft	540	4	πολὺ πλ.	image (2x): accent printed on πολὺ, kept; Swete abbreviates πληθυναι as πλ., so the row is a substitution of the whole word (87 writes πολυ πληθυναι apart)
+dan	oldtestgreek00unknuoft	540	6	⨪	ambiguous: sign: 87 sign in the parenthesis is a bar with dots in a column below it (image 5x), not the ÷ printed before the span; written ⨪ (minus with dot below, the hypolemniscus) as the nearest character; owner to check
+dan	oldtestgreek00unknuoft	540	7	※ (om 87) ελεος 87	ambiguous: format: (om 87) means 87 lacks the asterisk (Syr has it, under θ′), not the word; 87 reads ελεος; the parser gives 87 an agrees row with ※ and an omission of ἔλεος: both rows say wrongly what 87 has
+dan	oldtestgreek00unknuoft	540	3	(corr υπο)	image (2x): 87* απο, corrected to υπο (by a later hand, unnamed); the parser keeps (corr υπο) as a mark of 87*

@@ -1,0 +1,6 @@
+book	scan	leaf	line	text	basis
+gen	theoldtestamenti00unknuoft	130	8	BAD (..τωντ[ων] ..)]	ambiguous: format: image (4x) roman D, the parenthesis what the Cotton fragment shows (..των τ[ων]..); the parser takes it into the lemma and gives D agrees
+gen	theoldtestamenti00unknuoft	130	2	(αυ[του] D)	image (2x): roman D in the parentheses; every other D on the leaf italic save 49:1 BAD
+gen	theoldtestamenti00unknuoft	130	11	ἐξ αἱρ.	image (4x): Swete prints the breathings here (ἐξ αἱρ., εξαίρ.) to tell the readings apart; kept as printed
+gen	theoldtestamenti00unknuoft	130	10	{οὗ} ante ου ras 1 lit A	ambiguous: format: an erasure of one letter before ου; the parser gives A agrees, not a remark
+gen	theoldtestamenti00unknuoft	130	1	{τὸ ὄνομά μου ἐν αὐτοῖς}	supplied: A𝐷ˢⁱˡ give the same words in another order

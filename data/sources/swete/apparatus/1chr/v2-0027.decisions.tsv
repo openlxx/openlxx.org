@@ -1,0 +1,7 @@
+book	scan	leaf	line	text	basis
+1chr	oldtestamenting02swet	27	4	Ασοβαεσδ’· A	ambiguous: printed with no lemma; it may answer Ἀροβάσοκ or Ἁσαδιὰ καὶ Ἀροβάσοκ of 3:20, not plainly one span, so left without a lemma
+1chr	oldtestamenting02swet	27	6	υιος 2° υιοι A	ambiguous: format: printed with no ] between the lemma υιος 2° and A's reading υιοι; kept as printed, the parser reads no lemma
+1chr	oldtestamenting02swet	27	8	Ελειθαναν]	image (4x): the lemma is printed Ελειθαναν (our 3:24 Ἐλειθενάν); kept as printed and left unmatched
+1chr	oldtestamenting02swet	27	10	{τὸν Ἴεθ ... Ἀχειμεὶ}	supplied: printed with no ]: A's words over an erasure for 4:2 from τὸν Ἴεθ to τὸν Ἀχειμεὶ
+1chr	oldtestamenting02swet	27	5	{Ὀρνὰ υἱὸς αὐτοῦ Ἀβδειὰ}	supplied: printed with no ]: A's words over an erasure for these words of 3:21
+1chr	oldtestamenting02swet	27	16	Bᵃᵇ ᵉᵗ ᶜ ⁽ᵛⁱᵈ⁾	image: B with superscript "ab et c (vid)", written as one witness

@@ -1,0 +1,23 @@
+book	scan	leaf	line	text	basis
+nah	oldtestgreek00unknuoft	80	0	band	image: band 1677 2482 96 1628: suggested band kept; the margin siglum ℵAQ at the left of the first line, inside it, dropped by the OCR (it read AO; set by hand)
+nah	oldtestgreek00unknuoft	80	1	ιμιαν rescr ℵ¹	ambiguous: format: letter correction: ℵ¹ rewrote ιμιαν (of ατιμιαν); the rows agree with ιμιαν as reading
+nah	oldtestgreek00unknuoft	80	2	Bᵃ ⁽ᶠᵒʳᵗ⁾ ᵇ Qᵃ	ambiguous: format: image (4x): superscript a (fort) b, spaced, as printed: two doubtful hands in one superscript (Bᵃ, perhaps Bᵇ), read as one witness
+nah	oldtestgreek00unknuoft	80	2	(ακαθ. ℵᶜ·ᵇ postea rurs αμ.)	ambiguous: format: ℵᶜ·ᵇ restored ακαθ., later αμ. (αμαρτιας) again; the parser refuses αμ. after postea rurs as a reading with no witness (2:4 on leaf 78, postea rurs -του, passes): kept as printed, leaf left unstamped, blocked
+nah	oldtestgreek00unknuoft	80	2	(-δειγμα ℵᶜ·ᵇ ᵉᵗ ⁱᵃᵐ ᵃⁿᵗᵉᵃ)	ambiguous: format: image: raised c.b et iam antea (ℵᶜ·ᵇ, and already before it another hand), as printed; read as one witness
+nah	oldtestgreek00unknuoft	80	2	{παράδειγμα}	supplied: printed without ], παραδισγμα ℵ* ... παραδιγμα A
+nah	oldtestgreek00unknuoft	80	3	αυτην] απο σου A pr επ Qᵐᵍ	image: printed so (A απο σου for αυτην; Qᵐᵍ prefixes επ)
+nah	oldtestgreek00unknuoft	80	4	om ετοιμασαι μεριδα (1°) ℵᶜ·ᵇ om ετοιμασαι 2° ℵᶜ·ᵇ	image: printed as one note with ℵᶜ·ᵇ twice and no stroke between, as printed; rows give the two omissions
+nah	oldtestgreek00unknuoft	80	4	μεριδα 2°] μερις ℵᶜ·ᵃ, ᶜ·ᵇ	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ (comma, space, as printed) read μερις; the parser takes the correctors as a mark and the note comes out unattributed
+nah	oldtestgreek00unknuoft	80	4	(Αμμων ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ restore Αμμων; the rows take the group as a mark on ℵ* and give the correctors no rows
+nah	oldtestgreek00unknuoft	80	5	pr η ℵᶜ·ᵃ? ᶜ·ᵇ? (postea ras) AQ	ambiguous: format: image (4x): two doubtful hands in one superscript (c.a? c.b?, spaced), read as one witness
+nah	oldtestgreek00unknuoft	80	5	(Αιθ. ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ restore Αιθ.; the rows give the correctors no rows
+nah	oldtestgreek00unknuoft	80	6	(improb ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ mark πανηγυρια for deletion; the rows take the group as a mark on ℵ* and give the correctors no rows
+nah	oldtestgreek00unknuoft	80	6	{ἀρχὰς}	supplied: printed without ], αρχης ℵᶜ·ᵇ
+nah	oldtestgreek00unknuoft	80	6	(-κεσιαν Bᵇ⁽ᵛⁱᵈ⁾)	ambiguous: format: part-reading: -κεσιαν restores our μετοικεσίαν (Bᵇ agrees)
+nah	oldtestgreek00unknuoft	80	8	{εἰς στόμα} ειστομα ℵ* (εις στ. ℵᶜ·ᵃ) A	supplied: printed without ], the two words written as one
+nah	oldtestgreek00unknuoft	80	8	(postea εσθοντ. revoc)	ambiguous: format: ℵᶜ·ᵃ wrote εσθιοντος, later εσθοντ. (our ἔσθοντος) recalled; rides on ℵᶜ·ᵃ as a mark
+nah	oldtestgreek00unknuoft	80	9	pr α ℵ* (ras ℵ?)	ambiguous: format: ℵ* began α before καταφαγεται, erased by ℵ? (superscript ?); the rows give ℵ? agrees
+nah	oldtestgreek00unknuoft	80	10	om και 1° ℵᶜ·ᵃ, ᶜ·ᵇAQ	ambiguous: format: ℵᶜ·ᵃ, ᶜ·ᵇ (comma, space, as printed) omit και 1° too; the parser takes the correctors as a mark and gives them no rows
+nah	oldtestgreek00unknuoft	80	10	(πηλ. ℵ¹⁽ᵛⁱᵈ⁾)	image: ℵ¹ (vid) restores πηλ., as printed
+nah	oldtestgreek00unknuoft	80	13	(εγν. ℵ¹ᶜ)	image (4x): superscript 1c set close, as printed
+nah	oldtestgreek00unknuoft	80	13	{πάγους}	supplied: printed without ], παγου A

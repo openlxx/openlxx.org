@@ -1,0 +1,10 @@
+book	scan	leaf	line	text	basis
+josh	theoldtestamenti00unknuoft	460	5	ταυτης· και παρενεβαλον	ambiguous: format: printed "ταυτης· (10) και παρενεβαλον", Swete marking where his verse 10 begins inside the F addition; the parser reads (10) as a siglum, so it is left out of the file
+josh	theoldtestamenti00unknuoft	460	1	(Μαβδαριτιδι)	ambiguous: format: a parenthesized spelling printed with no siglum after BᵃᵇA; kept as printed, the rows carry it as a mark
+josh	theoldtestamenti00unknuoft	460	10	νυνι Bᵇ (νυνει B*)]	ambiguous: format: lemma witness Bᵇ followed by a parenthesized reading inside the lemma; the parser does not take it, so the note is reported unmatched; kept as printed
+josh	theoldtestamenti00unknuoft	460	9	F¹ᵛⁱᵈᵐᵍᵍ	ambiguous: format: printed F with superscript "1 vid (mgg)"; written F¹ᵛⁱᵈᵐᵍᵍ
+josh	theoldtestamenti00unknuoft	460	5	ταυτης· (10) και παρενεβαλον	image: print restored (#218 tooling round): the verse number (10) kept as printed; the parser reads it as a mark, not a siglum
+josh	theoldtestamenti00unknuoft	460	9	F¹ ᵛⁱᵈ ⁽ᵐᵍᵍ⁾	image: print restored (#218 tooling round): written F¹ ᵛⁱᵈ ⁽ᵐᵍᵍ⁾ as printed, one witness
+josh	theoldtestamenti00unknuoft	460	10	νυνι Bᵇ (νυνει B*)	image: the tools now read lemma witnesses before a parenthesized reading; the lemma matches (#218 tooling round)
+josh	theoldtestamenti00unknuoft	460	7	Fᵃ ᵐᵍ	image (4x): superscripts restored as printed: "a mg" set with a space; wave 1 had Fᵃᵐᵍ
+josh	theoldtestamenti00unknuoft	460	9	F* ᵛⁱᵈ	image (4x): superscripts restored as printed: "* vid" set with a space; wave 1 had F*ᵛⁱᵈ

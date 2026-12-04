@@ -1,0 +1,8 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	266	8	— Stich 24 BℵT 23 AR	ambiguous: format: Swete's stichometry (the stichoi each manuscript counts for the psalm), printed after a dash at the psalm's end; not a version, but apparatus check refuses Stich as a capitalized Latin abbreviation (and would read the counts as sigla of the note before); kept as printed, leaf left unstamped until the tooling reads it
+ps	oldtestamenting02swet	266	9	του Δ ] τω Δ. ℵA Δ. RU	ambiguous: format: image (4x): printed του Δ ] with a space and no point after Δ (Δαυείδ abbreviated); the parser reads Δ as the siglum Δ and leaves the lemma του ambiguous
+ps	oldtestamenting02swet	266	7	(καθιειται Bᵃᵇℵᶜ·ᵃA [-τε] RT)	ambiguous: format: [-τε] is A's spelling (καθιειτε) inside the group reading καθιειται, but the rows give R and T a substitution [-τε]; image (4x): the a of ℵᶜ·ᵃ is broken type
+ps	oldtestamenting02swet	266	5	συνσισει B*ℵ (? R) T συνσεισ. Bᵃ (? R) U	ambiguous: format: (? R) marks R as doubtful for each reading; the rows give R agrees with a mark ? (twice)
+ps	oldtestamenting02swet	266	5	{τὴν ἔρημον} τηρημον Rᵛⁱᵈ	supplied: R writes την ερημον as one word, τηρημον
+ps	oldtestamenting02swet	266	6	Bᵇ ᶠᵒʳᵗ	image: (strip, 2x) fort raised after b and a space
+ps	oldtestamenting02swet	266	13	αυ|τω θ. U	image: (strip, 2x) a thin stroke inside αυτω, printed

@@ -1,0 +1,7 @@
+book	scan	leaf	line	text	basis
+lev	theoldtestamenti00unknuoft	230	2	(ν αυτω |συν Bᵃᵇᵐᵍᵍ)	ambiguous: format: printed "(ν αυτω | συν Bᵃᵇᵐᵍᵍ)" with a spaced stroke inside the parentheses; written |συν so the parser does not split the note there
+lev	theoldtestamenti00unknuoft	230	5	σφαξουσιν F* (σφαζ. F¹ ᵐᵍ)	ambiguous: printed with no lemma; 6:32 has σφάζουσιν twice and nothing shows which, so no lemma supplied (rows: no-lemma)
+lev	theoldtestamenti00unknuoft	230	2	(ν αυτω | συν Bᵃᵇ ᵐᵍᵍ)	image: print restored (#218 tooling round): the spaced stroke inside the parentheses as printed; it no longer splits the note
+lev	theoldtestamenti00unknuoft	230	2	Bᵃᵇ ᵐᵍᵍ	image (2x): superscripts restored as printed: "ab mgg" set with a space; wave 1 had Bᵃᵇᵐᵍᵍ
+lev	theoldtestamenti00unknuoft	230	5	F¹ ᵐᵍ	image (2x): superscripts restored as printed: "1 mg" set with a space; wave 1 had F¹ᵐᵍ
+lev	theoldtestamenti00unknuoft	230	6	Bᵃᵇ ᵛⁱᵈ	image (2x): superscripts restored as printed: "ab vid" set with a space; wave 1 had Bᵃᵇᵛⁱᵈ

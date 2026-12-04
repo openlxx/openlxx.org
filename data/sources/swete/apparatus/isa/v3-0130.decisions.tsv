@@ -1,0 +1,19 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	130	0	ℵAQZΓ	image: band: the margin siglum ℵAQZΓ printed at the left of the first line (even page); collated set by hand, the OCR read none
+isa	oldtestgreek00unknuoft	130	1	3:9 ανηγγειλαν] α′θ′ ομοιως τοις ο′ σ′ απηγγ. Qᵐᵍ	dropped: Aquila, Theodotion, Symmachus (rule 21); the whole note (it names the Seventy only to compare)
+isa	oldtestgreek00unknuoft	130	7	3:15 + σ′ λεγει κ̅ς̅ των δυναμεω̄ Qᵐᵍ	dropped: Symmachus (rule 21), from the καταισχυνετε note; kept the unattributed ※ reading of Qᵐᵍ before it
+isa	oldtestgreek00unknuoft	130	9	3:17 (θ′ αποκ.)	dropped: Theodotion (rule 21), a remark in the ανακαλυψει note; kept the rest
+isa	oldtestgreek00unknuoft	130	10	3:18 α′ τελαμωνας Qᵐᵍ	dropped: Aquila (rule 21), from the κοσυμβους note; kept + αυτων ℵ
+isa	oldtestgreek00unknuoft	130	10	3:18 μηνισκους] σ′ μανιακας Qᵐᵍ	dropped: Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	130	0	3:19 το καθεμα] θ′ τα καθεματα α′ κροκυφαντους σ′ χαλαστα Qᵐᵍ	dropped: Theodotion, Aquila, Symmachus (rule 21); the whole note, none of the verse left
+isa	oldtestgreek00unknuoft	130	11	3:20 χλιδωνας] σ′ βραχιαρια τα εγκομβωματα Qᵐᵍ	dropped: Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	130	2	[βε]βουλευνται...ημιν εστιν] pr obelos Bᵃ (non inst Bᵇ)	ambiguous: format: the lemma begins with Swete's bracketed [βε]; the parser takes the note for a bracketed note and refuses it: leaf left unstamped
+isa	oldtestgreek00unknuoft	130	3	pr obelos Z⁽?⁾	image (4x): Z with a raised (?)
+isa	oldtestgreek00unknuoft	130	4	συμβησεται αυτω| κατα τα εργα των χει| (cet evan) Z	image (4x): strokes printed against αυτω and χει (Z's line ends); cet evan: the rest has faded
+isa	oldtestgreek00unknuoft	130	4	{συμβήσεται}	supplied: printed without ], συνβησεται B*fort for our συμβήσεται
+isa	oldtestgreek00unknuoft	130	5	ℵ*ᶜ·ᵇ	ambiguous: format: two hands in one superscript (ℵ* and ℵᶜ·ᵇ), read as two witnesses
+isa	oldtestgreek00unknuoft	130	7	[πιπι πιπι]	ambiguous: format: Swete brackets πιπι πιπι (the Hebrew name in Greek letters, beside κ̅ς̅ κ̅ς̅ in Qᵐᵍ); rows take the bracket as lost letters and run it into the reading
+isa	oldtestgreek00unknuoft	130	8	Σειων B*ᶜℵ]	ambiguous: format: two hands in one superscript (B* and Bᶜ), read as two witnesses
+isa	oldtestgreek00unknuoft	130	8	: item 17	image: a colon before item 17, as printed; rows repeat the note at 17
+isa	oldtestgreek00unknuoft	130	10	(sub ÷ Q)	image (4x): the sign is a bar over a colon, written ÷ as at isa 136; Q obelizes, rows give Q agrees
+isa	oldtestgreek00unknuoft	130	11	improb ℵᶜ·ᵇ	ambiguous: format: improb: ℵᶜ·ᵇ marks αυτων for deletion; rows read it as a remark

@@ -1,0 +1,10 @@
+book	scan	leaf	line	text	basis
+dan	oldtestgreek00unknuoft	578	1	8:22 και τα συντριβεντα...οπισω αυτου] και οτι συνετριβη και εστη οπ. αυτ. Syrᵐᵍ	dropped: Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	578	3	8:26 pr και Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	578	0	9:1 του Ξ.] υιον Ξ. Syrᵐᵍ	dropped: Syro-Hexapla margin (rule 21)
+dan	oldtestgreek00unknuoft	578	5	9:2 εγερθηναι Syrᵛⁱᵈ	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	578	6	9:4 εξωμολογησαμην] pr και Syr	dropped: Syro-Hexapla (rule 21)
+dan	oldtestgreek00unknuoft	578	3	÷ το οραμα 87 (deest ↙)	ambiguous: no lemma printed; τὸ ὅραμα stands twice in Swete's 8:26 (τὸ ὅραμα τὸ ἑσπέρας, πεφραγμένον τὸ ὅραμα), so none supplied (no-lemma)
+dan	oldtestgreek00unknuoft	578	4	{τῷ ὁράματι}	supplied: Swete prints το οραματι 87 with no lemma; ἐπὶ τῷ ὁράματι of 8:27 (once) is plainly meant; likewise {ἀναστὰς} and {πάλιν} (each once in 8:27)
+dan	oldtestgreek00unknuoft	578	5	{τὸν προφήτην}	supplied: Swete prints τον| τον προφ. 87 with no lemma; τὸν προφήτην of 9:2 is plainly meant; likewise {τὸν ἀριθμὸν} for των αριθμων 87
+dan	oldtestgreek00unknuoft	578	6	ras aliq sup ο et υ 87ᵃ	ambiguous: format: an erasure over the letters ο and υ of προσηυξαμην; the parser reads ο υ as a reading with ras aliq sup et as marks (kind remark)

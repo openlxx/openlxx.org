@@ -1,0 +1,6 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	342	2	— Stich 39 BT 38 ℵR	ambiguous: format: the stichometry is printed after the psalm's last note with no stroke (as on every Psalms leaf); the parser attaches the counts to the note before as sigla, and the leaf fails the # collated check on them (known tooling bug)
+ps	oldtestamenting02swet	342	4	(statim restit ημ.)	ambiguous: format: ℵᶜ·ᵃ wrote υμων and at once restored ημ(ων); the rows give ℵᶜ·ᵃ a substitution with the remark as a mark
+ps	oldtestamenting02swet	342	3	Δᾱδ	image: (strip, 2x) a bar over α
+ps	oldtestamenting02swet	342	8	Ι̅η̅λ̅	image: (strip, 2x) the bar runs over the whole word; the om before λαλησω is underlined in the print (a printing mark)
+ps	oldtestamenting02swet	342	0	ℵART	image: margin siglum ℵART

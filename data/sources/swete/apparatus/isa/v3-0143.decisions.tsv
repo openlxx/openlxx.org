@@ -1,0 +1,30 @@
+book	scan	leaf	line	text	basis
+isa	oldtestgreek00unknuoft	143	0	ℵAQΓ	image: the margin siglum ℵAQΓ printed at the right of the first line (odd page); collated set by hand, the OCR read ℵAQT
+isa	oldtestgreek00unknuoft	143	1	10:6 α′θ′	dropped: Aquila and Theodotion (rule 21), the attribution inside Qᵃ ᵛⁱᵈ's remark (pr ※ α′θ′ Qᵃ ᵛⁱᵈ); kept (pr ※ Qᵃ ᵛⁱᵈ)
+isa	oldtestgreek00unknuoft	143	2	10:7 ουκ ολιγα] α′ ουκ ολιγως θ′σ′ ομοιως τοις ο′ Qᵐᵍ	dropped: Aquila, Theodotion, Symmachus (rule 21); the whole note
+isa	oldtestgreek00unknuoft	143	4	10:10 ον τροπον...λημψομαι] θ′ καθαπερ ευρεν η χειρ μου εις τας βασιλειας του ειδωλου Qᵐᵍ	dropped: Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	143	8	10:14 + ※ π′ μου Qᵐᵍ	dropped: π′ (rule 21), from the χειρι note; kept + μου A
+isa	oldtestgreek00unknuoft	143	8	10:14 μοι] + ※ θ′ ϗ ανοιγω̄ στομα ϗ στρουθιζων Qᵐᵍ	dropped: Theodotion (rule 21); the whole note
+isa	oldtestgreek00unknuoft	143	1	Qᵃ ᵛⁱᵈ	image (4x): superscript a and vid set apart, written with a space
+isa	oldtestgreek00unknuoft	143	1	τας, ς 2° sup ras ℵ¹	ambiguous: format: letter correction: ℵ¹ wrote τας and ς 2° (of πόλεις) over an erasure
+isa	oldtestgreek00unknuoft	143	1	{πόλεις}	supplied: printed without ], πολις ℵ*Q*
+isa	oldtestgreek00unknuoft	143	2	(-γεισται ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser keeps the group as a mark on ℵ*; the correctors get no rows
+isa	oldtestgreek00unknuoft	143	2	{ἔθνη ἐξολοθρεῦσαι}	supplied: printed without ], εξολεθρ. εθνη AQ, our ἔθνη ἐξολοθρεῦσαι in the other order
+isa	oldtestgreek00unknuoft	143	3	{ᾠκοδομήθη} ωκο|μηθη (sic) ℵ	supplied: printed without ], ωκο|μηθη (sic) ℵ (ℵ divides at a line end and lacks δο); the stroke as printed
+isa	oldtestgreek00unknuoft	143	3	{Ἀραβίαν}	supplied: printed without ], Αραβειαν A
+isa	oldtestgreek00unknuoft	143	3	{Σαμάρειαν}	supplied: printed without ], Σαμαριαν ℵQ*
+isa	oldtestgreek00unknuoft	143	4	{λήμψομαι}	supplied: printed without ], ληψομαι BᵇQ
+isa	oldtestgreek00unknuoft	143	4	{Σαμαρείᾳ}	supplied: printed without ], Σαμαρια ℵQ* (-ρεια Qᵃ): item 11, the rows repeat it at 10:11
+isa	oldtestgreek00unknuoft	143	5	και 2°] + εν ℵ εν Q	ambiguous: as printed: ℵ adds εν after καὶ 2°, Q reads εν for it; the rows give Q a substitution
+isa	oldtestgreek00unknuoft	143	6	{πάντα}	supplied: printed without ], παν ℵ*
+isa	oldtestgreek00unknuoft	143	6	{Σειὼν}	supplied: printed without ], Σιων BᵇℵAQ
+isa	oldtestgreek00unknuoft	143	6	(-του ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: two correctors printed with a comma (ℵᶜ·ᵃ, ᶜ·ᵇ); the parser keeps the group as a mark on ℵ*; the correctors get no rows
+isa	oldtestgreek00unknuoft	143	7	{εἶπεν}	supplied: printed without ], ειπε B?
+isa	oldtestgreek00unknuoft	143	8	{πόλεις}	supplied: printed without ], πολις Q*
+isa	oldtestgreek00unknuoft	143	8	{καταλήμψομαι} καταληψ. Q	image (4x): the print is damaged (κ ιταληψ.); read καταληψ.; supplied lemma
+isa	oldtestgreek00unknuoft	143	8	{νοσσιάν}	supplied: printed without ], νοσσειαν Qᵃ
+isa	oldtestgreek00unknuoft	143	8	{καταλελιμμένα}	supplied: printed without ], καταλελειμμ. BᵃᵇQᵃ
+isa	oldtestgreek00unknuoft	143	8	{ἀρῶ}	supplied: printed without ], αρων ℵ*
+isa	oldtestgreek00unknuoft	143	10	{καιόμενον}	supplied: printed without ], κεομενον B*ℵ*
+isa	oldtestgreek00unknuoft	143	11	{καιομένῳ}	supplied: printed without ], κεομενω B*
+isa	oldtestgreek00unknuoft	143	11	{χόρτον}	supplied: printed without ], χορτος ℵ

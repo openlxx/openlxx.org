@@ -1,0 +1,11 @@
+book	scan	leaf	line	text	basis
+zech	oldtestgreek00unknuoft	102	1	εισιν ℵᶜ·ᵃ, ᶜ·ᵇAQ*	ambiguous: format: two hands in one superscript (ℵᶜ·ᵃ and ℵᶜ·ᵇ read εισιν with AQ*); the rows give A and Q* only, with ℵᶜ·ᵃ, ᶜ·ᵇ as a mark
+zech	oldtestgreek00unknuoft	102	1	(ει 1° sup ras ℵ¹)	ambiguous: format: sup ras part-reading (the first ει of ℵ*'s ει|σει over an erasure by ℵ¹); the rows agree
+zech	oldtestgreek00unknuoft	102	12	(κασσιτερινον ℵᶜ·ᵃ, ᶜ·ᵇ)	ambiguous: format: two hands in one superscript (ℵᶜ·ᵃ and ℵᶜ·ᵇ restore our text); the rows keep the group as a mark on ℵ* and give the correctors no rows
+zech	oldtestgreek00unknuoft	102	12	ει sup ras Γᵃ?	ambiguous: format: sup ras part-reading (ει of εισιν over an erasure by Γᵃ?); the rows agree
+zech	oldtestgreek00unknuoft	102	9	ν sup ras B?	ambiguous: format: sup ras part-reading (the ν of εν over an erasure by B?); the rows agree
+zech	oldtestgreek00unknuoft	102	3	(-σατε Qᵃ ˢᵃˡᵗᵉᵐ)	image: superscript saltem spaced after Qᵃ, as printed
+zech	oldtestgreek00unknuoft	102	9	(Ζοροβ. ℵᶜ·ᵇ ᵛᵉˡ ᵉᵗⁱᵃᵐ ᵃⁿᵗᵉᵃ)	ambiguous: format: superscript "c.b vel etiam antea" (ℵᶜ·ᵇ or an earlier hand); the rows give one witness with the remark in it
+zech	oldtestgreek00unknuoft	102	8	(hab ℵᶜ·ᵃ ᵐᵍ ⁱⁿᶠ rescr ℵᶜ·ᵇ ᵐᵍ ˢⁱⁿⁱˢᵗʳ)	image: ℵᶜ·ᵃ wrote the words in the lower margin and ℵᶜ·ᵇ rewrote them in the left margin; superscripts as printed
+zech	oldtestgreek00unknuoft	102	12	ℵQΓᵃ? (sup ras)	image: superscript a? after Γ, as printed
+zech	oldtestgreek00unknuoft	102	12	χαρησονται ℵᶜ·ᵇAQᵐᵍΓ| {κασσιτέρινον}	ambiguous: format: image (4x): the stroke is set close after Γ at the line end, as printed; the parser does not split the notes at Γ| (it does after Latin capitals), so the rows give ℵ* the whole run "χαρησονται ... κασσιδεριον" at χαροῦνται and lose the χαρησονται rows of ℵᶜ·ᵇ, A, Qᵐᵍ, Γ and the κασσιτέρινον note

@@ -1,0 +1,6 @@
+book	scan	leaf	line	text	basis
+ps	oldtestamenting02swet	280	13	— Stich 88 B 86 ℵA 85 R	ambiguous: format: the stichometry is printed after the last note with no stroke (as on every Psalms leaf); the parser reads Stich only as a piece of its own, so here the counts become sigla of the note before (rows give the counts as witnesses, status ok), and the leaf fails the # collated check on them
+ps	oldtestamenting02swet	280	13	(hab ϗ βοηθησι αυτοις κ̅ς̅ και ρυσεται αυτους ℵᶜ·ᵃ)	ambiguous: format: ℵᶜ·ᵃ restores the omitted words, spelling βοηθησι; the rows call it an addition, though it adds nothing to our text
+ps	oldtestamenting02swet	280	8	| {τοῦ Λιβάνου} της Λ. R* ᶠᵒʳᵗ	image (4x): the stroke before της is a separator with a broken foot (it looks like [); the note is printed with no lemma, supplied as τοῦ Λιβάνου
+ps	oldtestamenting02swet	280	11	(εξολεθρ. ℵART) bis	image: (strip, 2x) bis printed after the parenthesis, for both ἐξολεθρευθήσονται of 36:38; rows give each witness both places
+ps	oldtestamenting02swet	280	7	(εξολοθρ. B?)	image: (strip, 2x) ? raised after B

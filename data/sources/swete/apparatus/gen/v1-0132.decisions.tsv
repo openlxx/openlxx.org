@@ -1,0 +1,3 @@
+book	scan	leaf	line	text	basis
+gen	theoldtestamenti00unknuoft	132	2	εγενηθη τω Δαν A hiat F	ambiguous: format: A reads εγενηθη τω Δαν and F has a gap (hiat F); the parser gives A a remark hiat as well as F
+gen	theoldtestamenti00unknuoft	132	7	([χειρ]ος D)	image (2x): roman D in the parentheses; every other D on the leaf italic (21 B𝐷, B𝐷F at 4x)

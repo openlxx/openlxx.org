@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+deut	theoldtestamenti00unknuoft	372	9	F¹ᵛⁱᵈᵐᵍ	ambiguous: format: printed F¹ ᵛⁱᵈ ⁽ᵐᵍ⁾ with (mg) in superscript parentheses; the parser refuses ⁽ ⁾, written F¹ᵛⁱᵈᵐᵍ
+deut	theoldtestamenti00unknuoft	372	4	F¹?ᵃ	image (4x): F¹?ᵃ, superscript 1 ? a
+deut	theoldtestamenti00unknuoft	372	9	F¹ ᵛⁱᵈ ⁽ᵐᵍ⁾	image: print restored (#218 tooling round): written F¹ ᵛⁱᵈ ⁽ᵐᵍ⁾ as printed (one witness, the superscript spaced)
+deut	theoldtestamenti00unknuoft	372	12	F¹ ᵐᵍ	image (4x): superscripts restored as printed: "1 mg" set with a space; wave 1 had F¹ᵐᵍ
