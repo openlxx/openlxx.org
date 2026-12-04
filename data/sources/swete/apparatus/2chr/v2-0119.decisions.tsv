@@ -1,0 +1,4 @@
+book	scan	leaf	line	text	basis
+2chr	oldtestamenting02swet	119	3	{ταῖς Βααλείμ} τοις B. A	ambiguous: format: B. is Βααλειμ abbreviated (Greek Β, A reads τοις Β.), not the siglum B; the parser keeps it as a mark, so the row reading is only τοις
+2chr	oldtestamenting02swet	119	1	Ιωας Bᵃ ᵐᵍᵇ	image (4x): a space between ᵃ and ᵐᵍ, ᵇ close after ᵐᵍ
+2chr	oldtestamenting02swet	119	7	α sup ras B?	image: siglum B with a raised ?, written on the line

@@ -1,0 +1,337 @@
+book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks	status
+prov	1:1	436	1	1	{Σαλωμῶντος}	1:1	2	Σαλωμῶντος	A	substitution		Σολομωντος		ok
+prov	1:2	436	2	1	{παιδείαν}	1:2	4	παιδείαν	A	substitution		παιδιαν		ok
+prov	1:5	436	3	1	τωνδε	1:5	1	τῶνδε	A	substitution		των τε		ok
+prov	1:5	436	3	1	τωνδε	1:5	1	τῶνδε	C	substitution		των τε		ok
+prov	1:5	436	3	2	γαρ	1:5	2	γὰρ	ℵ*	omission	om	γαρ		ok
+prov	1:5	436	3	2	γαρ	1:5	2	γὰρ	ℵᶜ·ᵃ	agrees			hab	ok
+prov	1:5	436	3	3	εσται	1:5	6	ἔσται,	C	substitution		εστιν		ok
+prov	1:6	436	4	1	{σκοτεινὸν}	1:6	5	σκοτεινὸν	ℵ	substitution		σκοτινον		ok
+prov	1:6	436	4	1	{σκοτεινὸν}	1:6	5	σκοτεινὸν	A	substitution		σκοτινον		ok
+prov	1:6	436	4	1	{σκοτεινὸν}	1:6	5	σκοτεινὸν	C	substitution		σκοτινον		ok
+prov	1:7	436	5	1	θεου	1:7	4	θεοῦ,	A	substitution		κ̅υ̅		ok
+prov	1:7	436	5	1	θεου	1:7	4	θεοῦ,	C	substitution		κ̅υ̅		ok
+prov	1:7	436	5	2	{εὐσέβεια}	1:7	12	εὐσέβεια	ℵ	substitution		ευσεβια		ok
+prov	1:7	436	5	3	αρχη 2°	1:7	16	ἀρχὴ	A	substitution		αρετη		ok
+prov	1:7	436	5	4	{παιδείαν}	1:7	21	παιδείαν	C	substitution		παιδιαν		ok
+prov	1:7	436	5	5	{ἀσεβεῖς}	1:7	22	ἀσεβεῖς	C?	agrees		ασεβεις	rescr	ok
+prov	1:7	436	5	6	εξουθενησουσιν	1:7	23	ἐξουθενήσουσιν.	ℵ	substitution		εξουθενουσιν		ok
+prov	1:7	436	5	6	εξουθενησουσιν	1:7	23	ἐξουθενήσουσιν.	C?	substitution		εξουδενησουσιν	sup ras	ok
+prov	1:8	436	6	1	παιδειαν	1:8	3	παιδείαν	ℵ	substitution		νομους		ok
+prov	1:8	436	6	1	παιδειαν	1:8	3	παιδείαν	A	substitution		νομους		ok
+prov	1:8	436	6	1	παιδειαν	1:8	3	παιδείαν	C	substitution		νομους		ok
+prov	1:9	436	7	1	{στέφανον}	1:9	1	στέφανον	ℵ*	substitution		στεφανος		ok
+prov	1:9	436	7	1	{στέφανον}	1:9	1	στέφανον	ℵᶜ·ᵃ	substitution		-νον		ok
+prov	1:9	436	7	2	δεξη	1:9	4	δέξῃ	A	substitution		εξη		ok
+prov	1:10	437	1	1	{πλανήσωσιν}	1:10	4	πλανήσωσιν	C	substitution		πλανησουσιν		ok
+prov	1:11	437	2	1	{παρακαλέσωσί}	1:11	2	παρακαλέσωσί	ℵ	substitution		παρακαλεσωσιν		ok
+prov	1:11	437	2	1	{παρακαλέσωσί}	1:11	2	παρακαλέσωσί	A	substitution		παρακαλεσωσιν		ok
+prov	1:11	437	2	1	{παρακαλέσωσί}	1:11	2	παρακαλέσωσί	C	substitution		παρακαλεσωσιν		ok
+prov	1:12	437	3	1	{μνήμην}	1:12	11	μνήμην	A*	substitution		μνημης		ok
+prov	1:12	437	3	1	{μνήμην}	1:12	11	μνήμην	Aᵃ?	substitution		-μην		ok
+prov	1:13	437	4	1	{κτῆσιν}	1:13	2	κτῆσιν	A	substitution		κτισιν		ok
+prov	1:13	437	4	2	{πολυτελῆ}	1:13	5	πολυτελῆ	ℵ*	substitution		πολυτελην		ok
+prov	1:13	437	4	2	{πολυτελῆ}	1:13	5	πολυτελῆ	ℵᶜ·ᵃ	substitution		-λη		ok
+prov	1:13	437	4	3	{ἡμετέρους}	1:13	10	ἡμετέρους	ℵ	substitution		ημετερων		ok
+prov	1:14	437	5	1	εν 2°	1:14	15	ἓν	ℵ*	omission	om	εν	2°	ok
+prov	1:14	437	5	1	εν 2°	1:14	15	ἓν	ℵ¹	agrees			superscr	ok
+prov	1:14	437	5	2	{γενηθήτω}	1:14	16	γενηθήτω	ℵ*	substitution		γενηθηθητω		ok
+prov	1:14	437	5	2	{γενηθήτω}	1:14	16	γενηθήτω	ℵ?	agrees		θη	ras 2°	ok
+prov	1:15	437	6	1	μη	1:15	1	μὴ	ℵᶜ·ᵃ	addition	pr	υιε		ok
+prov	1:15	437	6	2	εν οδω	1:15	3-4	ἐν ὁδῷ	A	substitution		οδους		ok
+prov	1:15	437	6	3	ποδα σου	1:15	10-11	πόδα σου	A	substitution		σον ποδα		ok
+prov	1:15	437	6	3	ποδα σου	1:15	10-11	πόδα σου	C* ᵛⁱᵈ	omission	om	ο	1°	ok
+prov	1:15	437	6	3	ποδα σου	1:15	10-11	πόδα σου	C?	agrees			superscr	ok
+prov	1:15	437	6	4	αυτων 2°	1:15	15	αὐτῶν·	ℵᶜ·ᵃ	addition	+	οι γαρ ποδες αυτων εις κακιαν τρεχουσιν και ταχινοι του εγχεαι αιμα	(16) (+ εισιν ℵᶜ·ᵃ)	ok
+prov	1:15	437	6	4	αυτων 2°	1:15	15	αὐτῶν·	A	addition	+	οι γαρ ποδες αυτων εις κακιαν τρεχουσιν και ταχινοι του εγχεαι αιμα	(16) (+ εισιν ℵᶜ·ᵃ)	ok
+prov	1:20	437	7	1	σοφια	1:20	1	Σοφία	C	addition	+	δε		ok
+prov	1:20	437	7	2	πλατειαις	1:20	7	πλατείαις	Cᵃ	substitution		λατιαι	sup ras 7 vel 8 litt	ok
+prov	1:21	437	8	1	πολεως	1:21	14	πόλεως	Aᵃ	agrees		πολ	sup ras	ok
+prov	1:21	437	8	2	{θαρροῦσα}	1:21	15	θαρροῦσα	C	substitution		θαρουσα		ok
+prov	1:22	437	9	1	υβρεως	1:22	14	ὕβρεως	Aᵃ	agrees		ως	sup ras	ok
+prov	1:22	437	9	2	{ἀσεβεῖς}	1:22	17	ἀσεβεῖς	A	agrees		ασεβεις	c praec coniung	ok
+prov	1:23	437	10	1	υπευθυνοι εγενοντο	1:23	2-3	ὑπεύθυνοι ἐγένοντο	B	agrees				ok
+prov	1:23	437	10	1	υπευθυνοι εγενοντο	1:23	2-3	ὑπεύθυνοι ἐγένοντο	ℵᶜ·ᵃ	agrees				ok
+prov	1:23	437	10	1	υπευθυνοι εγενοντο	1:23	2-3	ὑπεύθυνοι ἐγένοντο	A	agrees				ok
+prov	1:23	437	10	1	υπευθυνοι εγενοντο	1:23	2-3	ὑπεύθυνοι ἐγένοντο	C	agrees				ok
+prov	1:23	437	10	1	υπευθυνοι εγενοντο	1:23	2-3	ὑπεύθυνοι ἐγένοντο	ℵ*	substitution		υπευθυνοντο		ok
+prov	1:24	438	1	1	επειδη	1:24	1	ἐπειδὴ	C	agrees			seq ras 3 vel 4 litt in	ok
+prov	1:24	438	1	2	υπηκουσατε	1:24	5	ὑπηκούσατε,	ℵ	substitution		υπηκουετε		ok
+prov	1:24	438	1	2	υπηκουσατε	1:24	5	ὑπηκούσατε,	A	substitution		υπηκουετε		ok
+prov	1:25	438	2	1	ηπειθησατε	1:25	10	ἠπειθήσατε·	ℵ*	substitution		και ου προσειχετε		ok
+prov	1:25	438	2	1	ηπειθησατε	1:25	10	ἠπειθήσατε·	ℵᶜ·ᵃ	substitution		ου προσειχετε		ok
+prov	1:25	438	2	1	ηπειθησατε	1:25	10	ἠπειθήσατε·	A	substitution		ου προσειχετε		ok
+prov	1:25	438	2	1	ηπειθησατε	1:25	10	ἠπειθήσατε·	C	substitution		ου προσειχετε	(-τ,)	ok
+prov	1:26	438	3	1	αν	1:26	10	ἂν	ℵ	substitution		εαν		ok
+prov	1:27	438	4	1	και 2°	1:27	14	καὶ	A	substitution		η		ok
+prov	1:27	438	4	1	και 2°	1:27	14	καὶ	C	substitution		η		ok
+prov	1:27	438	4	2	η οταν ερχηται υμιν ολεθρος	1:27	21-25	ἢ ὅταν ἔρχηται ὑμῖν ὄλεθρος.	C	omission	om	η οταν ερχηται υμιν ολεθρος		ok
+prov	1:28	438	5	1	{ἐπικαλέσησθέ}	1:28	4	ἐπικαλέσησθέ	ℵ*	substitution		επικαλεσασθαι		ok
+prov	1:28	438	5	1	{ἐπικαλέσησθέ}	1:28	4	ἐπικαλέσησθέ	ℵ¹	substitution		-σησθαι		ok
+prov	1:28	438	5	1	{ἐπικαλέσησθέ}	1:28	4	ἐπικαλέσησθέ	A	substitution		-σησθαι		ok
+prov	1:28	438	5	1	{ἐπικαλέσησθέ}	1:28	4	ἐπικαλέσησθέ	C	substitution		-σησθαι		ok
+prov	1:29	438	6	1	σοφιαν	1:29	3	σοφίαν,	A	substitution		παιδιαν		ok
+prov	1:29	438	6	2	λογον	1:29	6	λόγον	ℵᶜ·ᵃ	substitution		φοβον		ok
+prov	1:29	438	6	2	λογον	1:29	6	λόγον	C	substitution		φοβον		ok
+prov	1:29	438	6	3	του κυριου	1:29	7-8	τοῦ κυρίου	ℵᶜ·ᵃ	omission	om	του		ok
+prov	1:29	438	6	3	του κυριου	1:29	7-8	τοῦ κυρίου	A	omission	om	του		ok
+prov	1:29	438	6	3	του κυριου	1:29	7-8	τοῦ κυρίου	C	omission	om	του		ok
+prov	1:30	438	7	1	{ἐμοὺς}	1:30	8	ἐμοὺς	C*	substitution		εμου		ok
+prov	1:30	438	7	1	{ἐμοὺς}	1:30	8	ἐμοὺς	C?	agrees		εμους		ok
+prov	1:33	438	8	1	επ	1:33	6	ἐπ᾽	ℵ	substitution		εν		ok
+prov	1:33	438	8	1	επ	1:33	6	ἐπ᾽	A	substitution		εν		ok
+prov	1:33	438	8	2	ησυχασει	1:33	9	ἡσυχάσει	Aᵃ	agrees		η	sup ras	ok
+prov	2:1	438	9	1	εαν	2:1	2	ἐὰν	C	substitution		αν		ok
+prov	2:2	438	10	1	αυτην	2:2	14	αὐτὴν	C	substitution		αυτον		ok
+prov	2:2	438	10	2	νουθετησιν	2:2	16	νουθέτησιν	C	substitution		νουθεσιαν		ok
+prov	2:3	438	11	1	{καὶ τῇ συνέσει δῷς φωνήν σου}	2:3	6-11	καὶ τῇ συνέσει δῷς φωνήν σου,	Cᵃ⁽ᵐᵍ⁾	agrees		και τη συνεσει δως φ. σου		ok
+prov	2:3	438	11	2	σου	2:3	11	σου,	Bᵃᵇ ᵐᵍ ⁱⁿᶠ	addition	+	την δε αισθησιν ζητησης μεγαλη τη φωνη	sup ras	ok
+prov	2:3	438	11	2	σου	2:3	11	σου,	A	addition	+	την δε αισθησιν ζητησης μεγαλη τη φωνη	sup ras	ok
+prov	2:3	438	11	2	σου	2:3	11	σου,	Cᵃ	addition	+	την δε αισθησιν ζητησης μεγαλη τη φωνη	sup ras	ok
+prov	2:3	438	11	2	σου	2:3	11	σου,	C*	agrees			om ut vid	ok
+prov	2:4	438	12	1	{ἐξεραυνήσῃς}	2:4	10	ἐξεραυνήσῃς	Bᵃᵇ	substitution		εξερευνησης		ok
+prov	2:4	438	12	1	{ἐξεραυνήσῃς}	2:4	10	ἐξεραυνήσῃς	ℵᶜ·ᵃ	substitution		εξερευνησης		ok
+prov	2:4	438	12	1	{ἐξεραυνήσῃς}	2:4	10	ἐξεραυνήσῃς	A	substitution		εξεραυνησεις		ok
+prov	2:4	438	12	1	{ἐξεραυνήσῃς}	2:4	10	ἐξεραυνήσῃς	C	substitution		εξερευνησεις		ok
+prov	2:6	439	1	1	{σύνεσις}	2:6	11	σύνεσις·	A	substitution		συνεσεις		ok
+prov	2:7	439	2	1	{κατορθοῦσι}	2:7	4	κατορθοῦσι	ℵ	substitution		κατορθουσιν		ok
+prov	2:7	439	2	1	{κατορθοῦσι}	2:7	4	κατορθοῦσι	A	substitution		κατορθουσιν		ok
+prov	2:7	439	2	1	{κατορθοῦσι}	2:7	4	κατορθοῦσι	C	substitution		κατορθωσιν		ok
+prov	2:7	439	2	2	υπερασπιει	2:7	6	ὑπερασπιεῖ	ℵᶜ·ᵃ	addition	+	δε		ok
+prov	2:7	439	2	3	{πορείαν}	2:7	8	πορείαν	ℵ	substitution		ποριαν		ok
+prov	2:7	439	2	3	{πορείαν}	2:7	8	πορείαν	A	substitution		ποριαν		ok
+prov	2:7	439	2	3	{πορείαν}	2:7	8	πορείαν	C	substitution		ποριαν		ok
+prov	2:8	439	3	1	οδους	2:8	3	ὁδοὺς	A	substitution		οδον		ok
+prov	2:8	439	3	1	οδους	2:8	3	ὁδοὺς	C	substitution		οδον		ok
+prov	2:9	439	4	1	{ἄξονας}	2:9	9	ἄξονας	A	substitution		αυξονας	(item 18)	ok
+prov	2:18	439	4	1	{ἄξονας}	2:18	17	ἄξονας	A	substitution		αυξονας	(item 18)	ok
+prov	2:10	439	5	1	η σοφια	2:10	4-5	ἡ σοφία	ℵ*	substitution		σοφια		ok
+prov	2:10	439	5	1	η σοφια	2:10	4-5	ἡ σοφία	ℵᶜ·ᵃ	agrees		η σ.		ok
+prov	2:10	439	5	2	ειναι	2:10	16	εἶναι	A* ᶠᵒʳᵗ	substitution		ειη		ok
+prov	2:12	439	6	1	σε	2:12	3	σε	A	omission	om	σε		ok
+prov	2:13	439	7	1	{ἐγκαταλείποντες}	2:13	3	ἐγκαταλείποντες	ℵ	substitution		εγκαταλιποντες		ok
+prov	2:15	439	8	1	{τροχιαὶ}	2:15	8	τροχιαὶ	B*	substitution		τροχειαι		ok
+prov	2:15	439	8	1	{τροχιαὶ}	2:15	8	τροχιαὶ	Bᵇ	agrees		τροχιαι		ok
+prov	2:15	439	8	1	{τροχιαὶ}	2:15	8	τροχιαὶ	ℵ	agrees		τροχιαι		ok
+prov	2:15	439	8	1	{τροχιαὶ}	2:15	8	τροχιαὶ	A	agrees		τροχιαι		ok
+prov	2:17	439	9	1	{ἀπολείπουσα}	2:17	2	ἀπολείπουσα	ℵ	substitution		απολιπουσα		ok
+prov	2:19	439	10	1	{πορευόμενοι}	2:19	3	πορευόμενοι	ℵ	substitution		πορευοιμενοι		ok
+prov	2:19	439	10	2	{καταλαμβάνονται}	2:19	15	καταλαμβάνονται	A	substitution		καταλαμβανωνται		ok
+prov	2:21	440	1	1	οτι	2:21	1	ὅτι	ℵ*	addition	pr	χρηστοι εσονται οικητορες γης και οσιοι υπολιφθησονται εν αυτη		ok
+prov	2:21	440	1	1	οτι	2:21	1	ὅτι	ℵᶜ·ᵃ	addition	+	χρ. εσ. οικ. γης ακακοι δε υπολιφθησονται εν αυτη	(υπολειφθ. A)	ok
+prov	2:21	440	1	1	οτι	2:21	1	ὅτι	A	addition	+	χρ. εσ. οικ. γης ακακοι δε υπολιφθησονται εν αυτη	(υπολειφθ. A)	ok
+prov	2:21	440	1	2	{κατασκηνώσουσι}	2:21	3	κατασκηνώσουσι	ℵ	substitution		κατασκηνωσουσιν		ok
+prov	2:21	440	1	3	και οσιοι ... εν αυτη	2:21	5-9	καὶ ὅσιοι ὑπολειφθήσονται ἐν αὐτῇ·	ℵ*	omission	om	και οσιοι ... εν αυτη		ok
+prov	2:21	440	1	3	και οσιοι ... εν αυτη	2:21	5-9	καὶ ὅσιοι ὑπολειφθήσονται ἐν αὐτῇ·	ℵᶜ·ᵃ	addition		ϗ οσιοι υπολιφθ. εν αυτη	hab	ok
+prov	2:22	440	2	1	οδοι	2:22	1	ὁδοὶ	A	addition	+	δε		ok
+prov	3:3	440	3	1	{πίστεις}	3:3	3	πίστεις	ℵ	substitution		πιστις		ok
+prov	3:3	440	3	1	{πίστεις}	3:3	3	πίστεις	A	substitution		πιστις		ok
+prov	3:3	440	3	2	{ἐκλιπέτωσάν}	3:3	5	ἐκλιπέτωσάν	Bᵃᵇ	substitution		εκλειπετωσαν		ok
+prov	3:3	440	3	2	{ἐκλιπέτωσάν}	3:3	5	ἐκλιπέτωσάν	A	substitution		εκλειπετωσαν		ok
+prov	3:3	440	3	3	σε	3:3	6	σε,	ℵ*	substitution		τε		ok
+prov	3:3	440	3	3	σε	3:3	6	σε,	ℵ¹	agrees		σε		ok
+prov	3:3	440	3	4	χαριν	3:3	15	χάριν·	A	addition	+	γραψον δε αυτας επι το πλατος της καρδιας σου		ok
+prov	3:5	440	4	1	τη καρδια	3:5	5-6	τῇ καρδίᾳ	ℵᶜ·ᵃ	omission	om	τη		ok
+prov	3:5	440	4	1	τη καρδια	3:5	5-6	τῇ καρδίᾳ	A	omission	om	τη		ok
+prov	3:6	440	5	1	πασαις	3:6	1	πάσαις	A	addition	pr	εν		ok
+prov	3:6	440	5	2	σου 2°	3:6	10	σου.	ℵᶜ·ᵃ	addition	+	ο δε πους σου μη προσκοπτη		ok
+prov	3:7	440	6	1	{ἔκκλινε}	3:7	11	ἔκκλινε	A	substitution		εκκλιναι		ok
+prov	3:8	440	7	1	{ἐπιμέλεια}	3:8	8	ἐπιμέλεια	ℵ	substitution		επιμελια		ok
+prov	3:10	440	8	1	{πίμπληται}	3:10	2	πίμπληται	ℵ*	substitution		πιμπλωνται		ok
+prov	3:10	440	8	1	{πίμπληται}	3:10	2	πίμπληται	ℵᶜ·ᵃ	agrees		πιμπληται		ok
+prov	3:10	440	8	2	ταμεια (-μια B*ℵ)	3:10	4	ταμεῖά	Bᵃᵇ	agrees				ok
+prov	3:10	440	8	2	ταμεια (-μια B*ℵ)	3:10	4	ταμεῖά	A	substitution		ταμιεια		ok
+prov	3:10	440	8	2	ταμεια (-μια B*ℵ)	3:10	4	ταμεῖά	B*	substitution		-μια		ok
+prov	3:10	440	8	2	ταμεια (-μια B*ℵ)	3:10	4	ταμεῖά	ℵ	substitution		-μια		ok
+prov	3:10	440	8	3	{σίτῳ}	3:10	7	σίτῳ,	ℵᶜ·ᵃ	substitution		σιτου		ok
+prov	3:10	440	8	3	{σίτῳ}	3:10	7	σίτῳ,	A	substitution		σιτου		ok
+prov	3:10	440	8	4	εκβλυζωσιν	3:10	13	ἐκβλύζωσιν.	ℵ*	substitution		εκβυζ.		ok
+prov	3:10	440	8	4	εκβλυζωσιν	3:10	13	ἐκβλύζωσιν.	ℵ¹	agrees		εκβλυζ.		ok
+prov	3:11	440	9	1	{παιδείας}	3:11	4	παιδείας	B*	substitution		παιδιας		ok
+prov	3:11	440	9	1	{παιδείας}	3:11	4	παιδείας	ℵ	substitution		παιδιας		ok
+prov	3:11	440	9	1	{παιδείας}	3:11	4	παιδείας	Bᵃᵇ	substitution		-δειας		ok
+prov	3:11	440	9	1	{παιδείας}	3:11	4	παιδείας	A	substitution		-δειας		ok
+prov	3:12	440	10	1	ελεγχει	3:12	5	ἐλέγχει,	ℵ	substitution		παιδευει		ok
+prov	3:12	440	10	1	ελεγχει	3:12	5	ἐλέγχει,	A	substitution		παιδευει		ok
+prov	3:13	440	11	1	{εἶδεν}	3:13	9	εἶδεν	A	substitution		ιδεν		ok
+prov	3:15	441	1	1	{ἀντιτάξεται}	3:15	7	ἀντιτάξεται	ℵᶜ·ᵃ	substitution		αντιτασσεται		ok
+prov	3:15	441	1	1	{ἀντιτάξεται}	3:15	7	ἀντιτάξεται	A	substitution		αντιτασσεται		ok
+prov	3:15	441	1	2	εστιν 2°	3:15	12	ἐστιν	A	substitution		εστι		ok
+prov	3:17	441	2	1	{οἱ τρίβοι}	3:17	8-9	οἱ τρίβοι	Bᵃ?ᶜ?	substitution		αι τριβοι		ok
+prov	3:17	441	2	2	εν	3:17	11	ἐν	ℵ	omission	om	εν		ok
+prov	3:18	441	3	1	επι Κυριον	3:18	14-15	ἐπὶ Κύριον.	Bᵃᵇ	addition	+	ασφαλη		ok
+prov	3:18	441	3	1	επι Κυριον	3:18	14-15	ἐπὶ Κύριον.	ℵᶜ·ᵃ	addition	+	ασφαλης		ok
+prov	3:18	441	3	1	επι Κυριον	3:18	14-15	ἐπὶ Κύριον.	A	addition	+	ασφαλης		ok
+prov	3:19	441	4	1	φρονησει	3:19	11	φρονήσει·	ℵᶜ·ᵃ	addition	pr	εν		ok
+prov	3:19	441	4	1	φρονησει	3:19	11	φρονήσει·	A	addition	pr	εν		ok
+prov	3:20	441	5	1	αισθησει	3:20	2	αἰσθήσει	ℵᶜ·ᵃ	addition	+	αυτου		ok
+prov	3:20	441	5	2	{νέφη}	3:20	5	νέφη	A*	substitution		εφη		ok
+prov	3:20	441	5	2	{νέφη}	3:20	5	νέφη	A?	agrees		νεφη		ok
+prov	3:20	441	5	3	δροσους	3:20	8	δρόσους.	ℵᶜ·ᵃ	substitution		δροσω		ok
+prov	3:22a	441	6	1	{σαρξί}	3:22a	5	σαρξί	ℵᶜ·ᵃ	substitution		σαρξιν		ok
+prov	3:22a	441	6	1	{σαρξί}	3:22a	5	σαρξί	A	substitution		σαρξιν		ok
+prov	3:22a	441	6	2	{ἐπιμέλεια}	3:22a	8	ἐπιμέλεια	ℵ	substitution		επιμελια		ok
+prov	3:22a	441	6	3	σοις (οις ℵ* σοις ℵ¹) οστεοις	3:22a	10-11	σοῖς ὀστέοις·	ℵᶜ·ᵃ	substitution		οστ. σου		ok
+prov	3:22a	441	6	3	σοις (οις ℵ* σοις ℵ¹) οστεοις	3:22a	10-11	σοῖς ὀστέοις·	A	substitution		οστ. σου		ok
+prov	3:22a	441	6	3	σοις (οις ℵ* σοις ℵ¹) οστεοις	3:22a	10	σοῖς	ℵ*	substitution		οις		ok
+prov	3:22a	441	6	3	σοις (οις ℵ* σοις ℵ¹) οστεοις	3:22a	10	σοῖς	ℵ¹	agrees		σοις		ok
+prov	3:24	441	7	1	γαρ	3:24	2	γὰρ	A	omission	om	γαρ		ok
+prov	3:25	441	8	1	ου	3:25	2	οὐ	A	addition	+	μη		ok
+prov	3:27	441	9	1	βοηθειν	3:27	12	βοηθεῖν.	A	substitution		ευ ποιει	(sic)	ok
+prov	3:28	442	1	1	επανηκε	3:28	4	ἐπάνηκε,	ℵ*	substitution		επανη|και		ok
+prov	3:28	442	1	1	επανηκε	3:28	4	ἐπάνηκε,	ℵᶜ·ᵃ	substitution		επανηκε| και		ok
+prov	3:28	442	1	1	επανηκε	3:28	4	ἐπάνηκε,	A	substitution		επανηκε| και		ok
+prov	3:29	442	2	1	τεκτηνη	3:29	2	τεκτήνῃ	ℵᶜ·ᵃ	substitution		τεκτενε		ok
+prov	3:29	442	2	1	τεκτηνη	3:29	2	τεκτήνῃ	A	substitution		τεκτενε		ok
+prov	3:30	442	3	1	σε	3:30	8	σε	ℵ*	omission	om	σε		ok
+prov	3:30	442	3	1	σε	3:30	8	σε	ℵᶜ·ᵃ	substitution		εις σε		ok
+prov	3:30	442	3	1	σε	3:30	8	σε	A	substitution		εις σε		ok
+prov	3:31	442	4	1	{ζηλώσῃς}	3:31	7	ζηλώσῃς	A	substitution		ζηλωση		ok
+prov	3:32	442	5	1	γαρ	3:32	2	γὰρ	ℵ	omission	om	γαρ		ok
+prov	4:1	442	6	1	{παιδείαν}	4:1	3	παιδείαν	A	substitution		παιδιαν		ok
+prov	4:2	442	7	1	{ἐγκαταλίπητε}	4:2	10	ἐγκαταλίπητε.	A	substitution		εγκαταλειπητ,		ok
+prov	4:4	442	8	1	καρδιαν	4:4	12	καρδίαν·	ℵ	substitution		διανοιαν		ok
+prov	4:4	442	8	2	εντολας	4:4	14	ἐντολάς,	ℵᶜ·ᵃ	addition	+	μου		ok
+prov	4:5	442	9	1	επιλαθη	4:5	2	ἐπιλάθῃ·	ℵᶜ·ᵃ	addition	+	κτησαι σοφιαν και συνεσιν		ok
+prov	4:5	442	9	2	στοματος	4:5	7	στόματος	A	addition	+	κτησαι σοφιαν κτησαι συνεσιν μη επιλαθη| μηδε εκκλεινης απο ρηματων στοματος μου|		ok
+prov	4:6	442	10	1	μηδε	4:6	1	μηδὲ	A	substitution		μη		ok
+prov	4:6	442	10	2	{ἐγκαταλίπῃς}	4:6	2	ἐγκαταλίπῃς	ℵ	substitution		ενκαταλιπης		ok
+prov	4:6	442	10	2	{ἐγκαταλίπῃς}	4:6	2	ἐγκαταλίπῃς	A	substitution		εγκαταλειπης		ok
+prov	4:9	443	1	1	στεφανω	4:9	8	στεφάνῳ	ℵ*	substitution		τρεφανω		ok
+prov	4:9	443	1	1	στεφανω	4:9	8	στεφάνῳ	ℵᶜ·ᵃ	agrees		στ.		ok
+prov	4:10	443	2	1	πληθυνθησεται	4:10	8	πληθυνθήσεται	ℵᶜ·ᵃ	addition	+	σοι		ok
+prov	4:10	443	2	1	πληθυνθησεται	4:10	8	πληθυνθήσεται	A	addition	+	σοι		ok
+prov	4:11	443	3	1	{τροχιαῖς}	4:11	9	τροχιαῖς	B*	substitution		τροχειαις		ok
+prov	4:11	443	3	1	{τροχιαῖς}	4:11	9	τροχιαῖς	Bᵇ	substitution		-χιαις		ok
+prov	4:11	443	3	1	{τροχιαῖς}	4:11	9	τροχιαῖς	ℵ	substitution		-χιαις		ok
+prov	4:11	443	3	1	{τροχιαῖς}	4:11	9	τροχιαῖς	A	substitution		-χιαις		ok
+prov	4:12	443	4	1	{συνκλεισθήσεταί}	4:12	5	συνκλεισθήσεταί	Bᵃᵇ	substitution		συγκλεισθησεται		ok
+prov	4:12	443	4	1	{συνκλεισθήσεταί}	4:12	5	συνκλεισθήσεταί	A	substitution		συγκλεισθησεται		ok
+prov	4:13	443	5	1	{παιδείας}	4:13	3	παιδείας,	ℵ	substitution		παιδιας		ok
+prov	4:13	443	5	1	{παιδείας}	4:13	3	παιδείας,	A	substitution		παιδιας		ok
+prov	4:13	443	5	2	αλλα	4:13	6	ἀλλὰ	A	omission	om	αλλα		ok
+prov	4:15	443	6	1	τοπω	4:15	4	τόπῳ	ℵ*	omission	om	τοπω		ok
+prov	4:15	443	6	1	τοπω	4:15	4	τόπῳ	ℵᶜ·ᵃ	agrees			hab	ok
+prov	4:16	443	7	1	αυτων	4:16	11	αὐτῶν,	ℵᶜ·ᵃ	addition	pr	απ		ok
+prov	4:16	443	7	1	αυτων	4:16	11	αὐτῶν,	A	addition	pr	απ		ok
+prov	4:16	443	7	2	και	4:16	12	καὶ	A	omission	om	και		ok
+prov	4:18	443	8	1	{κατορθώσῃ}	4:18	13	κατορθώσῃ	A	substitution		κατορθωσει		ok
+prov	4:19	443	9	1	{σκοτειναί}	4:19	6	σκοτειναί,	ℵ	substitution		σκοτιναι		ok
+prov	4:19	443	9	1	{σκοτειναί}	4:19	6	σκοτειναί,	A	substitution		σκοτιναι		ok
+prov	4:19	443	9	2	{οἴδασιν}	4:19	8	οἴδασιν	ℵ	substitution		οιδασι		ok
+prov	4:20	443	10	1	{παράβαλε}	4:20	9	παράβαλε	A	substitution		παραβαλλε		ok
+prov	4:21	443	11	1	{ἐκλίπωσίν}	4:21	3	ἐκλίπωσίν	Bᵃᵇ	substitution		εκλειπωσιν		ok
+prov	4:21	443	11	1	{ἐκλίπωσίν}	4:21	3	ἐκλίπωσίν	A	substitution		εκλειπωσιν		ok
+prov	4:21	443	11	1	{ἐκλίπωσίν}	4:21	3	ἐκλίπωσίν	ℵ*	substitution		λιπωσιν		ok
+prov	4:21	443	11	1	{ἐκλίπωσίν}	4:21	3	ἐκλίπωσίν	ℵᶜ·ᵃ	agrees		εκλιπ.		ok
+prov	4:21	443	11	2	καρδια	4:21	11	καρδίᾳ·	ℵᶜ·ᵃ	addition	pr	ση		ok
+prov	4:21	443	11	2	καρδια	4:21	11	καρδίᾳ·	A	addition	pr	ση		ok
+prov	4:22	443	12	1	αυτην	4:22	6	αὐτήν,	ℵ	substitution		αυτας		ok
+prov	4:22	443	12	1	αυτην	4:22	6	αὐτήν,	A	substitution		αυτας		ok
+prov	4:22	443	12	2	σαρκι	4:22	9	σαρκὶ	ℵᶜ·ᵃ	addition	+	αυτου		ok
+prov	4:22	443	12	2	σαρκι	4:22	9	σαρκὶ	A	addition	+	αυτου		ok
+prov	4:24	444	1	1	{ἀπὸ σοῦ μακρὰν}	4:24	8-10	ἀπὸ σοῦ μακρὰν	ℵ	transposition		μακραν απο σου		ok
+prov	4:24	444	1	2	{ἄπωσαι}	4:24	11	ἄπωσαι.	A	substitution		απωσον		ok
+prov	4:26	444	2	1	{τροχιὰς}	4:26	2	τροχιὰς	B*	substitution		τροχειας	item 27 b	ok
+prov	4:27	444	2	1	{τροχιὰς}				B*	substitution		τροχειας	item 27 b	unmatched
+prov	4:26	444	2	1	{τροχιὰς}	4:26	2	τροχιὰς	Bᵇ	substitution		-χιας		ok
+prov	4:26	444	2	1	{τροχιὰς}	4:26	2	τροχιὰς	ℵ	substitution		-χιας		ok
+prov	4:26	444	2	1	{τροχιὰς}	4:26	2	τροχιὰς	A	substitution		-χιας		ok
+prov	4:27a	444	3	1	αι εξ	4:27a	12-13	αἱ ἐξ	ℵ	omission	om	αι		ok
+prov	4:27b	444	4	1	{πορείας}	4:27b	10	πορείας	ℵ	substitution		ποριας		ok
+prov	4:27b	444	4	1	{πορείας}	4:27b	10	πορείας	A	substitution		ποριας		ok
+prov	4:27b	444	4	2	{προάξει}	4:27b	14	προάξει.	A	substitution		προαξαι		ok
+prov	5:1	444	5	1	{παράβαλλε}	5:1	8	παράβαλλε	ℵ	substitution		παραβαλε		ok
+prov	5:2	444	6	1	{αἴσθησις}	5:2	5	αἴσθησις	ℵᶜ·ᵃ	substitution		αισθησιν		ok
+prov	5:2	444	6	1	{αἴσθησις}	5:2	5	αἴσθησις	A	substitution		αισθησιν		ok
+prov	5:2	444	6	1	{αἴσθησις}	5:2	5	αἴσθησις	ℵ*⁽ᵛⁱᵈ⁾	agrees		αισθησις		ok
+prov	5:2	444	6	1	{αἴσθησις}	5:2	5	αἴσθησις	ℵᶜ·ᵇ	agrees		αισθησις		ok
+prov	5:2	444	6	2	{ἐντέλλεταί}	5:2	9	ἐντέλλεταί	ℵᶜ·ᵃ	substitution		εντελλομαι		ok
+prov	5:2	444	6	2	{ἐντέλλεταί}	5:2	9	ἐντέλλεταί	A	substitution		εντελλομαι		ok
+prov	5:2	444	6	2	{ἐντέλλεταί}	5:2	9	ἐντέλλεταί	ℵ*⁽ᵛⁱᵈ⁾	agrees		εντελλεται		ok
+prov	5:4	444	7	1	μεντοι	5:4	2	μέντοι	A	substitution		δε		ok
+prov	5:5	444	8	1	{κατάγουσιν}	5:5	6	κατάγουσιν	A	substitution		καταγουσι		ok
+prov	5:6	444	9	1	{τροχιαὶ}	5:6	9	τροχιαὶ	B*	substitution		τροχειαι		ok
+prov	5:6	444	9	1	{τροχιαὶ}	5:6	9	τροχιαὶ	Bᵇ	substitution		-χιαι		ok
+prov	5:6	444	9	1	{τροχιαὶ}	5:6	9	τροχιαὶ	ℵ	substitution		-χιαι		ok
+prov	5:6	444	9	1	{τροχιαὶ}	5:6	9	τροχιαὶ	A	substitution		-χιαι		ok
+prov	5:6	444	9	2	{εὔγνωστοι}	5:6	13	εὔγνωστοι.	A	substitution		εγνωστοι		ok
+prov	5:7	444	10	1	ακυρους	5:7	8	ἀκύρους	ℵ*	substitution		μακρυνης		ok
+prov	5:7	444	10	1	ακυρους	5:7	8	ἀκύρους	ℵᶜ·ᵃ ᵉᵗ ᶜ·ᶜ	agrees		ακ.		ok
+prov	5:7	444	10	2	{ποιήσῃς}	5:7	9	ποιήσῃς	ℵ¹?	substitution		ποιησαι		ok
+prov	5:7	444	10	2	{ποιήσῃς}	5:7	9	ποιήσῃς	ℵᵃ?	substitution		ποιησαι		ok
+prov	5:7	444	10	2	{ποιήσῃς}	5:7	9	ποιήσῃς	ℵ*	substitution		-σης		ok
+prov	5:8	444	11	1	μη	5:8	7	μὴ	ℵᶜ·ᵃ	addition	pr	ϗ		ok
+prov	5:8	444	11	2	προς θυραις	5:8	9-10	πρὸς θύραις	A	substitution		προθυραις		ok
+prov	5:9	444	12	1	{ἀνελεήμοσιν}	5:9	10	ἀνελεήμοσιν·	ℵ	substitution		ανελαιημοσι		ok
+prov	5:10	445	1	1	μη	5:10	2	μὴ	A	omission	om	μη		ok
+prov	5:10	445	1	2	ελθωσιν	5:10	14	ἔλθωσιν·	A	substitution		εισελθωσιν		ok
+prov	5:11	445	2	1	μεταμεληθηση (μεταμελεηθ. ℵ* μεταμεληθ. ℵ¹)	5:11	2	μεταμεληθήσῃ	A	addition	pr	μη		ok
+prov	5:11	445	2	1	μεταμεληθηση (μεταμελεηθ. ℵ* μεταμεληθ. ℵ¹)	5:11	2	μεταμεληθήσῃ	ℵ*	substitution		μεταμελεηθ.		ok
+prov	5:11	445	2	1	μεταμεληθηση (μεταμελεηθ. ℵ* μεταμεληθ. ℵ¹)	5:11	2	μεταμεληθήσῃ	ℵ¹	agrees		μεταμεληθ.		ok
+prov	5:11	445	2	2	εσχατων	5:11	4	ἐσχάτων,	ℵᶜ·ᵃ	addition	+	σου		ok
+prov	5:12	445	3	1	{παιδείαν}	5:12	5	παιδείαν,	ℵ	substitution		παιδιαν		ok
+prov	5:12	445	3	1	{παιδείαν}	5:12	5	παιδείαν,	A	substitution		παιδιαν		ok
+prov	5:13	445	4	1	{παρέβαλλον}	5:13	10	παρέβαλλον	ℵ	substitution		παρεβαλον		ok
+prov	5:14	445	5	1	κακω	5:14	6	κακῷ	ℵ*	substitution		καιρω		ok
+prov	5:14	445	5	1	κακω	5:14	6	κακῷ	ℵ¹	agrees		κακω		ok
+prov	5:14	445	5	1	κακω	5:14	6	κακῷ	A	addition	+	μου		ok
+prov	5:15	445	6	1	αγγειων	5:15	5	ἀγγείων	ℵ*	substitution		αγιων		ok
+prov	5:15	445	6	1	αγγειων	5:15	5	ἀγγείων	ℵᶜ·ᵃ	substitution		αγγιων		ok
+prov	5:15	445	6	1	αγγειων	5:15	5	ἀγγείων	A	substitution		αγγιων		ok
+prov	5:16	445	7	1	μη	5:16	1	μὴ	ℵ?	omission	om	μη		ok
+prov	5:16	445	7	1	μη	5:16	1	μὴ	A	omission	om	μη		ok
+prov	5:16	445	7	2	υδατα 1°	5:16	4	ὕδατα	A	addition	pr	τα		ok
+prov	5:17	445	8	1	{μόνα}	5:17	3	μόνα	ℵ	substitution		μονω		ok
+prov	5:17	445	8	1	{μόνα}	5:17	3	μόνα	A	substitution		μονω		ok
+prov	5:19	445	9	1	ιδια	5:19	11	ἰδία	ℵ*	substitution		ηδια		ok
+prov	5:19	445	9	1	ιδια	5:19	11	ἰδία	ℵᶜ·ᵃ	agrees		ιδ.		ok
+prov	5:19	445	9	1	ιδια	5:19	11	ἰδία	ℵᶜ·ᶜ ᵐᵍ	addition	pr	φιλια	vid	ok
+prov	5:19	445	9	1	ιδια	5:19	11	ἰδία	ℵᶜ·ᵃ ᶠᵒʳᵗ	substitution		φιλη		ok
+prov	5:19	445	9	2	τη ταυτης	5:19	22-23	τῇ ταύτης	A	substitution		ταυτη τη		ok
+prov	5:19	445	9	3	{συνπεριφερόμενος}	5:19	25	συνπεριφερόμενος	Bᵇ	substitution		συμπεριφερομενος		ok
+prov	5:20	445	10	1	ισθι	5:20	3	ἴσθι	A	substitution		ησθι		ok
+prov	5:20	445	10	2	προς	5:20	4	πρὸς	ℵ*	addition	pr	μη		ok
+prov	5:20	445	10	2	προς	5:20	4	πρὸς	ℵ?	omission	om	μη		ok
+prov	5:20	445	10	3	συνερχου	5:20	7	συνέρχου	ℵ	substitution		συνεχου		ok
+prov	5:20	445	10	3	συνερχου	5:20	7	συνέρχου	A	substitution		συνεχου		ok
+prov	5:20	445	10	4	της μη ιδιας	5:20	9-11	τῆς μὴ ἰδίας·	A	substitution		ταις μη ιδιαις		ok
+prov	5:21	445	11	1	πασας τας	5:21	12-13	πάσας τὰς	A	substitution		σας		ok
+prov	5:21	445	11	2	{τροχιὰς}	5:21	14	τροχιὰς	B*	substitution		τροχειας		ok
+prov	5:21	445	11	2	{τροχιὰς}	5:21	14	τροχιὰς	A	substitution		τροχειας		ok
+prov	5:21	445	11	2	{τροχιὰς}	5:21	14	τροχιὰς	Bᵇ	substitution		-χιας		ok
+prov	5:21	445	11	2	{τροχιὰς}	5:21	14	τροχιὰς	ℵ	substitution		-χιας		ok
+prov	5:21	445	11	3	αυτου	5:21	15	αὐτοῦ	A	substitution		αυτους		ok
+prov	5:22	445	12	1	{τῶν ἑαυτοῦ ἁμαρτιῶν ἕκαστος}	5:22	6-9	τῶν ἑαυτοῦ ἁμαρτιῶν ἕκαστος	ℵ	transposition		εκαστος των εαυτου αμ.		ok
+prov	5:23	445	13	1	ουτος	5:23	1	οὗτος	A*	substitution		ος		ok
+prov	5:23	445	13	1	ουτος	5:23	1	οὗτος	Aᵃ	agrees		ουτος		ok
+prov	5:23	445	13	2	δι	5:23	14	δι᾽	ℵ	substitution		δια		ok
+prov	5:23	445	13	2	δι	5:23	14	δι᾽	A	substitution		δια		ok
+prov	6:1	446	1	1	{ἐγγυήσῃ}	6:1	3	ἐγγυήσῃ	A	substitution		εγγυη		ok
+prov	6:1	446	1	2	{χεῖρα}	6:1	8	χεῖρα	A	substitution		χειρας		ok
+prov	6:2	446	2	1	{ἀνδρὶ τὰ ἴδια χείλη}	6:2	4-7	ἀνδρὶ τὰ ἴδια χείλη,	A	transposition		τα ιδια χειλη ανδρι		ok
+prov	6:3	446	3	1	εκλυομενος	6:3	19	ἐκλυόμενος,	B* ᶠᵒʳᵗ	substitution		ειλυομ.		ok
+prov	6:3	446	3	2	φιλον σου	6:3	24-25	φίλον σου	ℵ	substitution		σον φιλον		ok
+prov	6:3	446	3	3	ενεγυησω	6:3	27	ἐνεγυήσω.	B*	agrees				ok
+prov	6:3	446	3	3	ενεγυησω	6:3	27	ἐνεγυήσω.	ℵ	agrees				ok
+prov	6:3	446	3	3	ενεγυησω	6:3	27	ἐνεγυήσω.	A	agrees				ok
+prov	6:3	446	3	3	ενεγυησω	6:3	27	ἐνεγυήσω.	Bᵃᵇ ᵛⁱᵈ	substitution		ενηγυησω		ok
+prov	6:6	446	4	1	ισθι	6:6	1	Ἴσθι	B*	agrees				ok
+prov	6:6	446	4	1	ισθι	6:6	1	Ἴσθι	ℵ	agrees				ok
+prov	6:6	446	4	1	ισθι	6:6	1	Ἴσθι	A¹	agrees				ok
+prov	6:6	446	4	1	ισθι	6:6	1	Ἴσθι	Bᵃᵇ	substitution		ιθι		ok
+prov	6:6	446	4	1	ισθι	6:6	1	Ἴσθι	A*	substitution		ιθι		ok
+prov	6:7	446	5	1	{ἐκείνῳ}	6:7	1	ἐκείνῳ	ℵᶜ·ᵃ	substitution		εκεινου		ok
+prov	6:7	446	5	1	{ἐκείνῳ}	6:7	1	ἐκείνῳ	A	substitution		εκεινου		ok
+prov	6:7	446	5	2	{γὰρ γεωργίου}	6:7	2-3	γὰρ γεωργίου	ℵ*	transposition		γεωργιου γαρ		ok
+prov	6:7	446	5	2	{γὰρ γεωργίου}	6:7	2-3	γὰρ γεωργίου	ℵᶜ·ᵃ	agrees		γαρ γεωργ.		ok
+prov	6:8a	446	6	1	ως εργατις	6:8a	8-9	ὡς ἐργάτις	A	substitution		ωργατις		ok
+prov	6:8b	446	7	1	υγειαν (-γιαν B*A)	6:8b	8	ὑγείαν	ℵ	agrees				ok
+prov	6:8b	446	7	1	υγειαν (-γιαν B*A)	6:8b	8	ὑγείαν	Bᵃᵇ	substitution		υγιειαν		ok
+prov	6:8b	446	7	1	υγειαν (-γιαν B*A)	6:8b	8	ὑγείαν	B*	substitution		-γιαν		ok
+prov	6:8b	446	7	1	υγειαν (-γιαν B*A)	6:8b	8	ὑγείαν	A	substitution		-γιαν		ok
+prov	6:8b	446	7	2	προσφερονται	6:8b	9	προσφέρονται,	A	substitution		φερονται		ok
+prov	6:9	446	8	1	υπνου	6:9	8	ὕπνου	ℵ*	addition	pr	ο		ok
+prov	6:9	446	8	1	υπνου	6:9	8	ὕπνου	ℵ¹	agrees			om	ok
+prov	6:11	446	9	1	{ἐνπαραγίνεταί}	6:11	2	ἐνπαραγίνεταί	Bᵇ	substitution		εμπαραγιν.		ok
+prov	6:11	446	9	2	σοι	6:11	3	σοι	ℵ	omission	om	σοι		ok

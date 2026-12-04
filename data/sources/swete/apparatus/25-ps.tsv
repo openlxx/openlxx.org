@@ -1,4 +1,82 @@
 book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks	status
+ps	5:2	236	1	1	{τῆς κραυγῆς}	5:2	7-8	τῆς κραυγῆς	A	substitution		τη κραυγη		ok
+ps	5:3	236	2	1	{τῆς φωνῆς}	5:3	2-3	τῆς φωνῆς	A	substitution		τη φωνη		ok
+ps	5:3	236	2	1	{τῆς φωνῆς}	5:3	2-3	τῆς φωνῆς	R	substitution		τη φωνη		ok
+ps	5:4	236	3	1	εποψομαι	5:4	12	ἐπόψομαι.	ℵᶜ·ᵃ	substitution		εποψη		ok
+ps	5:4	236	3	1	εποψομαι	5:4	12	ἐπόψομαι.	A	substitution		εποψη με		ok
+ps	5:4	236	3	1	εποψομαι	5:4	12	ἐπόψομαι.	Rᵃ	substitution		εποψη με		ok
+ps	5:5	236	4	1	ουδε	5:5	8	οὐδὲ	ℵᶜ·ᵃ	substitution		ου		ok
+ps	5:5	236	4	1	ουδε	5:5	8	οὐδὲ	R	substitution		ου		ok
+ps	5:6	236	5	1	ου	5:6	1	οὐ	ℵᶜ·ᵃ	substitution		ουδε		ok
+ps	5:6	236	5	1	ου	5:6	1	οὐ	A	substitution		ουδε		ok
+ps	5:6	236	5	1	ου	5:6	1	οὐ	R	substitution		ουδε		ok
+ps	5:6	236	5	2	κ̅ε̅	5:6	9	Κύριε,	B?	omission	om	κ̅ε̅		ok
+ps	5:6	236	5	2	κ̅ε̅	5:6	9	Κύριε,	ℵ	omission	om	κ̅ε̅		ok
+ps	5:8	236	6	1	ελεου	5:8	7	ἐλέου	ℵ	substitution		ελαιους		ok
+ps	5:8	236	6	1	ελεου	5:8	7	ἐλέου	R	substitution		ελεους		ok
+ps	5:9	236	7	1	σου 1°	5:9	7	σου	B	agrees				ok
+ps	5:9	236	7	1	σου 1°	5:9	7	σου	ℵᶜ·ᵃ	agrees				ok
+ps	5:9	236	7	1	σου 1°	5:9	7	σου	A	agrees				ok
+ps	5:9	236	7	1	σου 1°	5:9	7	σου	R	agrees				ok
+ps	5:9	236	7	1	σου 1°	5:9	7	σου	ℵ*	substitution		μου		ok
+ps	5:9	236	7	2	μου 2°	5:9	17	μου.	B	agrees				ok
+ps	5:9	236	7	2	μου 2°	5:9	17	μου.	ℵᶜ·ᵃ	agrees				ok
+ps	5:9	236	7	2	μου 2°	5:9	17	μου.	A	agrees				ok
+ps	5:9	236	7	2	μου 2°	5:9	17	μου.	R	agrees				ok
+ps	5:9	236	7	2	μου 2°	5:9	17	μου.	ℵ*	substitution		σου		ok
+ps	5:10	236	8	1	τω στοματι	5:10	5-6	τῷ στόματι	ℵ*	omission	om	τω		ok
+ps	5:10	236	8	1	τω στοματι	5:10	5-6	τῷ στόματι	ℵᶜ·ᵃ	agrees			hab	ok
+ps	5:10	236	8	2	{λάρυγξ}	5:10	16	λάρυγξ	A	substitution		λαρυξ		ok
+ps	5:11	236	9	1	{διαβουλιῶν}	5:11	8	διαβουλιῶν	Rᵃ	substitution		διαβολιων		ok
+ps	5:12	236	10	1	επι 1°	5:12	3	ἐπὶ	ℵᶜ·ᵃ	omission	om	επι	1°	ok
+ps	5:12	236	10	1	επι 1°	5:12	3	ἐπὶ	R	omission	om	επι	1°	ok
+ps	5:12	236	10	2	σοι 1°	5:12	4	σοὶ	ℵ	substitution		σε		ok
+ps	5:12	236	10	2	σοι 1°	5:12	4	σοὶ	R	omission	om			ok
+ps	5:12	236	10	3	αιωνα	5:12	11	αἰῶνα	R	addition	pr	τον		ok
+ps	5:12	236	10	4	επι 3°	5:12	19	ἐπὶ	ℵ	substitution		εν		ok
+ps	5:12	236	10	4	επι 3°	5:12	19	ἐπὶ	A	substitution		εν		ok
+ps	5:12	236	10	4	επι 3°	5:12	19	ἐπὶ	R	substitution		εν		ok
+ps	5:12	236	10	5	παντες 2°	5:12	21	πάντες	ℵ	omission	om	παντες	2°	ok
+ps	7:3	238	1	1	{μὴ ὄντος}	7:3	9-10	μὴ ὄντος	B*	substitution		μηντος		ok
+ps	7:3	238	1	1	{μὴ ὄντος}	7:3	9-10	μὴ ὄντος	Bᵃᵇ	agrees		ο	superscr	ok
+ps	7:5	238	2	1	{ἀνταπέδωκα}	7:5	2	ἀνταπέδωκα	A	substitution		ανταπεδωκας		ok
+ps	7:5	238	2	2	{ἀνταποδιδοῦσίν}	7:5	4	ἀνταποδιδοῦσίν	A	substitution		ανταποδιδοσιν		ok
+ps	7:5	238	2	3	κακα	7:5	6	κακά,	R	substitution		πονηρα		ok
+ps	7:5	238	2	4	αποπεσοιμι	7:5	7	ἀποπέσοιμι	Bᵃᵇ	agrees				ok
+ps	7:5	238	2	4	αποπεσοιμι	7:5	7	ἀποπέσοιμι	ℵᶜ·ᵃ	agrees				ok
+ps	7:5	238	2	4	αποπεσοιμι	7:5	7	ἀποπέσοιμι	R	agrees				ok
+ps	7:5	238	2	4	αποπεσοιμι	7:5	7	ἀποπέσοιμι	B* ᵛⁱᵈ	substitution		αποπεσοιν		ok
+ps	7:5	238	2	4	αποπεσοιμι	7:5	7	ἀποπέσοιμι	ℵ*	substitution		αποπεσοιν		ok
+ps	7:5	238	2	4	αποπεσοιμι	7:5	7	ἀποπέσοιμι	A	substitution		αποπεσοιν		ok
+ps	7:5	238	2	5	κενος	7:5	13	κενός·	A	substitution		καινος		ok
+ps	7:6	238	3	1	καταλαβοι	7:6	9	καταλάβοι,	R	addition	+	αυτον		ok
+ps	7:6	238	3	2	{καταπατήσαι, κατασκηνώσαι}	7:6	11-23	καταπατήσαι εἰς γῆν τὴν ζωήν μου, καὶ τὴν δόξαν μου εἰς χοῦν κατασκηνώσαι.	ℵᶜ·ᵃ	substitution		καταπατησε, κατασκηνωσε	(postea ipse forte del)	ok
+ps	7:6	238	3	2	{καταπατήσαι, κατασκηνώσαι}	7:6	11-23	καταπατήσαι εἰς γῆν τὴν ζωήν μου, καὶ τὴν δόξαν μου εἰς χοῦν κατασκηνώσαι.	Rᵛⁱᵈ	substitution		καταπατησει, κατασκηνωσει		ok
+ps	7:7	238	4	1	{τοῖς πέρασι}	7:7	8-9	τοῖς πέρασι	A	substitution		τοις περασιν		ok
+ps	7:7	238	4	1	{τοῖς πέρασι}	7:7	8-9	τοῖς πέρασι	R	substitution		τοις περασιν		ok
+ps	7:7	238	4	1	{τοῖς πέρασι}	7:7	8-9	τοῖς πέρασι	Aᵇ	substitution		οις ε	retract	ok
+ps	7:7	238	4	2	εχθρων μου	7:7	11-12	ἐχθρῶν μου·	Aᵇ	substitution		ν ου	retract	ok
+ps	7:7	238	4	2	εχθρων μου	7:7	11-12	ἐχθρῶν μου·	R	substitution		εχθρ. σου		ok
+ps	7:7	238	4	3	εξεγερθητι	7:7	13	ἐξεγέρθητι,	ℵᶜ·ᵃ	addition	pr	και		ok
+ps	7:7	238	4	3	εξεγερθητι	7:7	13	ἐξεγέρθητι,	A	addition	pr	και		ok
+ps	7:7	238	4	4	Κυριε				ℵ*	omission	om	Κυριε		ambiguous
+ps	7:7	238	4	4	Κυριε				ℵ¹	agrees		κ̅ε̅	hab	ambiguous
+ps	7:9	238	5	1	με	7:9	5	με,	A	substitution		μοι		ok
+ps	7:9	238	5	2	εμοι	7:9	17	ἐμοί.	R	substitution		εμε		ok
+ps	7:11	238	6	1	{δικαία}	7:11	1	δικαία	R	substitution		δικαιος		ok
+ps	7:11	238	6	2	του θεου	7:11	6-7	τοῦ θεοῦ	R	substitution		κυριου		ok
+ps	7:12	238	7	1	μη	7:12	9	μὴ	ℵᶜ·ᵃ	addition	pr	ϗ		ok
+ps	7:12	238	7	1	μη	7:12	9	μὴ	ℵᶜ·ᵇ?	agrees			ras	ok
+ps	7:13	238	8	1	εαν	7:13	1	ἐὰν	B?	agrees		ν	ras aliq in	ok
+ps	7:13	238	8	2	{στιλβώσει}	7:13	7	στιλβώσει·	A	substitution		στιλβωσιν		ok
+ps	7:14	238	9	1	{θανάτου}	7:14	6	θανάτου,	R	substitution		θανειν		ok
+ps	7:15	238	10	1	ανομιαν	7:15	3	ἀνομίαν,	ℵ	substitution		αδικιαν		ok
+ps	7:15	238	10	1	ανομιαν	7:15	3	ἀνομίαν,	A	substitution		αδικιαν		ok
+ps	7:15	238	10	1	ανομιαν	7:15	3	ἀνομίαν,	R	substitution		αδικιαν		ok
+ps	7:15	238	10	2	συνελαβεν	7:15	4	συνέλαβεν	Bᵃᵇ	agrees		συν	sup ras	ok
+ps	7:15	238	10	3	αδικιαν	7:15	8	ἀδικίαν·	ℵ	substitution		ανομιαν		ok
+ps	7:15	238	10	3	αδικιαν	7:15	8	ἀδικίαν·	A	substitution		ανομιαν		ok
+ps	7:15	238	10	3	αδικιαν	7:15	8	ἀδικίαν·	R	substitution		ανομιαν		ok
 ps	9:4	240	1	1	προσωπου	9:4	14	προσώπου	R	addition	pr	του		ok
 ps	9:6	240	2	1	αυτων	9:6	9	αὐτῶν	ℵᶜ·ᵃ	substitution		αυτου		ok
 ps	9:6	240	2	1	αυτων	9:6	9	αὐτῶν	A	substitution		σου		ok
@@ -33,3 +111,29 @@ ps	9:16	240	10	1	εποιησαν	9:16	6	ἐποίησαν,	Aᵃ	agrees		α	sup 
 ps	9:16	240	10	2	παγιδι ταυτη	9:16	8-9	παγίδι ταύτῃ	R*	substitution		τη παγ.		ok
 ps	9:16	240	10	2	παγιδι ταυτη	9:16	8-9	παγίδι ταύτῃ	Rᵃ	substitution		τη π. ταυτη		ok
 ps	9:16	240	10	3	{ᾗ 2°}	9:16	10	ᾗ	Aᵃ	agrees		η	2° sup ras	ok
+ps	9:17	241	1	1	αμαρτωλος	9:17	13	ἁμαρτωλός.	Aᵃ	agrees		αμαρτω	sup ras 8 circ litt	ok
+ps	9:17	241	1	2	{ᾠδὴ διαψάλματος}	9:17	14-15	ᾠδὴ διαψάλματος.	Bᵇ	remark		ωδη διαψ.	non inst	ok
+ps	9:18	241	2	1	{ἀποστραφήτωσαν}	9:18	1	ἀποστραφήτωσαν	R*	substitution		επιστραφητωσαν		ok
+ps	9:18	241	2	1	{ἀποστραφήτωσαν}	9:18	1	ἀποστραφήτωσαν	Rᵃ	agrees		αποστρ.		ok
+ps	9:19	241	3	1	επιλησθησεται	9:19	5	ἐπιλησθήσεται	Aᵃ	substitution		επιλισθησεται	(επιλισ sup ras)	ok
+ps	9:19	241	3	2	τον αιωνα	9:19	15-16	τὸν αἰῶνα.	ℵᶜ·ᵃ	substitution		τελος		ok
+ps	9:19	241	3	2	τον αιωνα	9:19	15-16	τὸν αἰῶνα.	A	substitution		τελος		ok
+ps	9:20	241	4	1	{ἀνάστηθι}	9:20	1	ἀνάστηθι,	R	substitution		αναστη		ok
+ps	9:21	241	5	1	γνωτωσαν	9:21	6	γνώτωσαν	R	addition	pr	του		ok
+ps	9:21	241	5	2	οι ανθρ.	9:21	9-10	οἱ ἄνθρωποί	ℵ	omission	om	οι		ok
+ps	9:21	241	5	2	οι ανθρ.	9:21	9-10	οἱ ἄνθρωποί	A	omission	om	οι		ok
+ps	9:21	241	5	2	οι ανθρ.	9:21	9-10	οἱ ἄνθρωποί	R	omission	om	οι		ok
+ps	9:22	241	6	1	{θλίψει}	9:22	10	θλίψει;	ℵ	substitution		θλιψεσιν		ok
+ps	9:22	241	6	1	{θλίψει}	9:22	10	θλίψει;	R	substitution		θλιψεσιν		ok
+ps	9:23	241	7	1	{ἀσεβῆ}	9:23	5	ἀσεβῆ	A	substitution		ασεβην		ok
+ps	9:23	241	7	2	{ἐνπυρίζεται}	9:23	6	ἐνπυρίζεται	Bᵃᵇ	substitution		εμπυριζεται		ok
+ps	9:23	241	7	2	{ἐνπυρίζεται}	9:23	6	ἐνπυρίζεται	R*	substitution		ενπυρισ.		ok
+ps	9:23	241	7	3	{συνλαμβάνονται}	9:23	9	συνλαμβάνονται	Bᵇ	substitution		συλλαμβ.		ok
+ps	9:23	241	7	3	{συνλαμβάνονται}	9:23	9	συνλαμβάνονται	ℵ	substitution		συλλαμβ.		ok
+ps	9:23	241	7	3	{συνλαμβάνονται}	9:23	9	συνλαμβάνονται	A	substitution		συλλαμβ.		ok
+ps	9:23	241	7	4	διαλογιζονται	9:23	13	διαλογίζονται.	Aᵃ	agrees		α	1° sup ras	ok
+ps	9:24	241	8	1	εν	9:24	5	ἐν	ℵ*	substitution		επι		ok
+ps	9:24	241	8	1	εν	9:24	5	ἐν	ℵᶜ·ᵃ	agrees		εν		ok
+ps	9:26	241	9	1	σου	9:26	11	σου	R	substitution		αυτου		ok
+ps	9:29	241	10	1	{ἐνκάθηται}	9:29	1	ἐνκάθηται	Bᵃᵇ	substitution		εγκαθηται		ok
+ps	9:30	241	11	1	εν αποκρυφω ... ενεδρευει 2°	9:30	2-10	ἐν ἀποκρύφῳ, ὡς λέων ἐν τῇ μάνδρᾳ αὐτοῦ· ἐνεδρεύει	A	omission	om	εν αποκρυφω ... ενεδρευει	2°	ok

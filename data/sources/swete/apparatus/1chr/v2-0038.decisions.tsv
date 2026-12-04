@@ -1,0 +1,3 @@
+book	scan	leaf	line	text	basis
+1chr	oldtestamenting02swet	38	1	Θαεν...αυτου]	ambiguous: format: the note is on 25-27, so the lemma surely ends at αὐτοῦ of 27 (υἱοὶ αὐτοῦ), but the parser takes the nearest αὐτοῦ (25) and matches Θάεν υἱὸς αὐτοῦ only; kept as printed
+1chr	oldtestamenting02swet	38	1	(Γαλ sup ras A*)	ambiguous: format: letters over an erasure by A*, inside the A reading; rows give A* a substitution Γαλ

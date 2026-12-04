@@ -897,3 +897,324 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2kgdms	16:2	676	8	1	{πιεῖν}	16:2	34	πιεῖν	B*	substitution		πειν		ok
 2kgdms	16:2	676	8	2	{ἐκλελυμένοις}	16:2	36	ἐκλελυμένοις	Bᵛⁱᵈ	substitution		ειλελυμενοις		ok
 2kgdms	16:3	676	9	1	οικος	16:3	27	οἶκος	A	addition	pr	ο		ok
+2kgdms	16:5	677	1	1	Βουρειμ	16:5	7	Βουρείμ·	B?ᵗˣᵗ ᵉᵗ ᵐᵍ	agrees			signa v l prae se fert	ok
+2kgdms	16:5	677	1	1	Βουρειμ	16:5	7	Βουρείμ·	A	substitution		Βαουρειμ		ok
+2kgdms	16:6	677	2	1	εν	16:6	3	ἐν	A	omission	om	εν		ok
+2kgdms	16:6	677	2	2	ην	16:6	18	ἦν	A	omission	om	ην		ok
+2kgdms	16:7	677	3	1	εξελθε 2°	16:7	10	ἔξελθε,	A	omission	om	εξελθε	2°	ok
+2kgdms	16:8	677	4	1	{ἐπὶ σὲ Κύριος}	16:8	2-4	ἐπὶ σὲ Κύριος	A	transposition		κ̅ς̅ επι σε		ok
+2kgdms	16:10	677	5	1	και 2°	16:10	7	καὶ	A	omission	om	και	2°	ok
+2kgdms	16:11	677	6	1	{Ἀβεισὰ}	16:11	5	Ἀβεισὰ	A	substitution		Αβισαι		ok
+2kgdms	16:11	677	6	2	Ιεμεινει	16:11	32	Ἰεμεινεί·	A	substitution		Ειεμενει		ok
+2kgdms	16:11	677	6	3	αυτον	16:11	34	αὐτὸν	A	substitution		αυτων		ok
+2kgdms	16:11	677	6	4	καταρασθαι	16:11	35	καταρᾶσθαι,	Bᵃ	substitution		καταρασαι		ok
+2kgdms	16:11	677	6	4	καταρασθαι	16:11	35	καταρᾶσθαι,	A	substitution		καταρασθω		ok
+2kgdms	16:12	677	7	1	επιστρεψει	16:12	10	ἐπιστρέψει	A	addition	+	κ̅ς̅		ok
+2kgdms	16:12	677	7	2	αυτου	16:12	16	αὐτοῦ	A	substitution		ταυτης		ok
+2kgdms	16:12	677	7	3	τη ημερα	16:12	17-18	τῇ ἡμέρᾳ	A	addition	pr	εν		ok
+2kgdms	16:13	677	8	1	εκ περας	16:13	14-15	ἐκ πέρας	A	substitution		εις πλευρας		ok
+2kgdms	16:13	677	8	2	χοι πασσων	16:13	32-33	χοὶ πάσσων.	A	substitution		χοει πασων		ok
+2kgdms	16:14	677	9	1	λαος αυτου εκλελυμενοι	16:14	8-10	λαὸς αὐτοῦ ἐκλελυμένοι,	A	substitution		ο εκλελυμενος		ok
+2kgdms	16:14	677	9	2	{ἀνέψυξαν}	16:14	12	ἀνέψυξαν	A	substitution		ανεψυχαν		ok
+2kgdms	16:15	677	10	1	ανηρ	16:15	5	ἀνὴρ	A	substitution		ο λαος		ok
+2kgdms	16:16	677	11	1	ηλθεν	16:16	4	ἦλθεν	A	substitution		εισηλθεν		ok
+2kgdms	16:16	677	11	2	{Χουσεὶ}	16:16	5	Χουσεὶ	A	substitution		Χουσι	(bis: item 17, 18)	ok
+2kgdms	16:16	677	11	2	{Χουσεὶ}	16:16	14	Χουσεὶ	A	substitution		Χουσι	(bis: item 17, 18)	ok
+2kgdms	16:17	677	11	2	{Χουσεὶ}				A	substitution		Χουσι	(bis: item 17, 18)	unmatched
+2kgdms	16:18	677	11	2	{Χουσεὶ}				A	substitution		Χουσι	(bis: item 17, 18)	unmatched
+2kgdms	16:18	678	1	1	αυτω	16:18	20	αὐτῷ	A	substitution		ουτως		ok
+2kgdms	16:19	678	2	1	ενωπιον 2°	16:19	14	ἐνώπιον	A	addition	pr	και		ok
+2kgdms	16:20	678	3	1	{Ἀχειτόφελ}	16:20	5	Ἀχειτόφελ	Bᵃᵇ	substitution		Αχιτοφελ		ok
+2kgdms	16:20	678	3	1	{Ἀχειτόφελ}	16:20	5	Ἀχειτόφελ	A	substitution		Αχιτοφελ		ok
+2kgdms	16:21	678	4	1	{κατέλειπεν}	16:21	14	κατέλειπεν	Bᵇ	substitution		κατελιπεν		ok
+2kgdms	16:21	678	4	2	{ἀκούσεται}	16:21	19	ἀκούσεται	A	substitution		ακουσονται		ok
+2kgdms	16:21	678	4	3	κατησχυνας	16:21	23	κατῄσχυνας	A	substitution		ησχυνας		ok
+2kgdms	16:22	678	5	1	{τὴν σκηνὴν τῷ Ἀβεσσαλὼμ}	16:22	3-6	τὴν σκηνὴν τῷ Ἀβεσσαλὼμ	A	transposition		τω Αβεσσ. την σκηνην		ok
+2kgdms	16:22	678	5	2	προς τας παλλακας	16:22	13-15	πρὸς τὰς παλλακὰς	A	omission	om	προς τας παλλακας		ok
+2kgdms	16:23	678	6	1	{ἐπερωτήσῃ}	16:23	14	ἐπερωτήσῃ	A	substitution		επηρωτηση		ok
+2kgdms	16:23	678	6	2					A	substitution		Αχιτοφελ		no-lemma
+2kgdms	17:1	678	7	1	{Ἀχειτόφελ}	17:1	3	Ἀχειτόφελ	A	substitution		Αχιτ.	(item 6, 7)	ok
+2kgdms	17:6	678	7	1	{Ἀχειτόφελ}	17:6	18	Ἀχειτόφελ·	A	substitution		Αχιτ.	(item 6, 7)	ok
+2kgdms	17:7	678	7	1	{Ἀχειτόφελ}	17:7	13	Ἀχειτόφελ	A	substitution		Αχιτ.	(item 6, 7)	ok
+2kgdms	17:2	678	8	1	και 4°	17:2	11	καὶ	A	omission	om	και	4°	ok
+2kgdms	17:2	678	8	2	{φεύξεται}	17:2	15	φεύξεται	A	substitution		εκφευξεται		ok
+2kgdms	17:3	678	9	1	εν	17:3	28	ἐν	A	omission	om	εν		ok
+2kgdms	17:5	678	10	1	ακουσωμεν	17:5	13	ἀκούσωμεν	A	substitution		ακουσομαιν		ok
+2kgdms	17:6	678	11	1	ο	17:6	16	ὃ	A	omission	om	ο		ok
+2kgdms	17:7	678	12	1	{Χουσεὶ}	17:7	3	Χουσεὶ	A	substitution		Χουσι	(item 8, 15)	ok
+2kgdms	17:8	678	12	1	{Χουσεὶ}	17:8	3	Χουσεί	A	substitution		Χουσι	(item 8, 15)	ok
+2kgdms	17:15	678	12	1	{Χουσεὶ}	17:15	3	Χουσεὶ	A	substitution		Χουσι	(item 8, 15)	ok
+2kgdms	17:7	678	12	2	εβουλευσατο	17:7	12	ἐβουλεύσατο	A¹	agrees		ατο	sup ras	ok
+2kgdms	17:8	678	13	1	και ως υς τραχ. εν τω πεδ. και ο	17:8	27-35	καὶ ὡς ὗς τραχεῖα ἐν τῷ πεδίῳ· καὶ ὁ	A	omission	om	και ως υς τραχ. εν τω πεδ. και ο		ok
+2kgdms	17:9	679	1	1	ακουων	17:9	25	ἀκούων,	A	addition	pr	ο		ok
+2kgdms	17:10	679	2	1	υιοι	17:10	26	υἱοὶ	A	addition	pr	οι		ok
+2kgdms	17:11	679	3	1	συμβουλευων	17:11	3	συμβουλεύων	A	omission	om	συμβουλευων		ok
+2kgdms	17:11	679	3	2	συνεβουλευσα	17:11	5	συνεβούλευσα·	A	substitution		συνεβουλευσατο		ok
+2kgdms	17:12	679	4	1	προς	17:12	3	πρὸς	A	substitution		επ		ok
+2kgdms	17:12	679	4	2	και 4°	17:12	30	καὶ	A	addition	pr	και εν πασιν		ok
+2kgdms	17:13	679	5	1	Ισραηλ	17:13	10	Ἰσραὴλ	A	addition	pr	ανηρ		ok
+2kgdms	17:14	679	6	1	{Ἀχειτόφελ}	17:14	17	Ἀχειτόφελ	A	substitution		Αχιτοφελ	(bis)	ok
+2kgdms	17:14	679	6	1	{Ἀχειτόφελ}	17:14	26	Ἀχειτόφελ,	A	substitution		Αχιτοφελ	(bis)	ok
+2kgdms	17:14	679	6	2	την αγαθην	17:14	18-19	τὴν ἀγαθήν·	A	omission	om	την αγαθην		ok
+2kgdms	17:14	679	6	3	Αχειτοφελ 2°	17:14	26	Ἀχειτόφελ,	A	addition	+	την αγαθην	(αγα sup ras A¹)	ok
+2kgdms	17:15	679	7	1	ο του Αραχει	17:15	4-6	ὁ τοῦ Ἀραχεὶ	A	omission	om	ο του Αραχει		ok
+2kgdms	17:15	679	7	2	{Ἀχειτόφελ}	17:15	17	Ἀχειτόφελ	A	substitution		Αχιτοφελ		ok
+2kgdms	17:15	679	7	2	{Ἀχειτόφελ}	17:15	17	Ἀχειτόφελ	A¹	agrees		χ	sup ras	ok
+2kgdms	17:16	679	8	1	αναγγειλατε	17:16	6	ἀναγγείλατε	A	substitution		απαγγ.		ok
+2kgdms	17:16	679	8	2	καταπειση	17:16	24	καταπείσῃ	A	substitution		καταπιη		ok
+2kgdms	17:16	679	8	3	παντα	17:16	28	πάντα	A	omission	om	παντα		ok
+2kgdms	17:17	679	9	1	{Ἀχειμὰς}	17:17	4	Ἀχειμὰς	A	substitution		Αχιμαας	(item 20)	ok
+2kgdms	17:20	679	9	1	{Ἀχειμὰς}	17:20	15	Ἀχειμὰς	A	substitution		Αχιμαας	(item 20)	ok
+2kgdms	17:17	679	9	2	{εἱστήκεισαν}	17:17	5	εἱστήκεισαν	A	substitution		ιστηκεισαν		ok
+2kgdms	17:17	679	9	3	{ἀναγγέλλουσιν}	17:17	21	ἀναγγέλλουσιν	A	substitution		αναγγελουσιν		ok
+2kgdms	17:17	679	9	4	εδυναντο	17:17	27	ἐδύναντο	A	substitution		ενεδυσαντο		ok
+2kgdms	17:18	679	10	1	{ἀπήγγειλαν}	17:18	6	ἀπήγγειλαν	A	substitution		απηγγειλεν		ok
+2kgdms	17:18	679	10	2	{εἰσῆλθαν}	17:18	15	εἰσῆλθαν	A	substitution		εισηλθον		ok
+2kgdms	17:18	679	10	3	Βαορειμ	17:18	20	Βαορείμ,	B?ᵗˣᵗ ᵉᵗ ᵐᵍ	agrees			signa v l prae se fert	ok
+2kgdms	17:18	679	10	3	Βαορειμ	17:18	20	Βαορείμ,	A	substitution		Βαουρειμ		ok
+2kgdms	17:19	680	1	1	εψυξεν	17:19	14	ἔψυξεν	A	substitution		εκυψεν		ok
+2kgdms	17:19	680	1	2	αραφωθ	17:19	17	ἀραφώθ,	A	substitution		αραβωθωθ		ok
+2kgdms	17:19	680	1	3	{ἐγνώσθη}	17:19	20	ἐγνώσθη	B	substitution		εγνωθη		ok
+2kgdms	17:20	680	2	1	{Παρῆλθαν}	17:20	23	Παρῆλθαν	A	substitution		παρηλθον		ok
+2kgdms	17:20	680	2	2	ευραν	17:20	31	εὗραν,	Aᵃ?	agrees		α	sup ras	ok
+2kgdms	17:20	680	2	3	{ἀνέστρεψαν}	17:20	33	ἀνέστρεψαν	A	substitution		ανεστρεψεν		ok
+2kgdms	17:21	680	3	1	αναστητε	17:21	23	Ἀνάστητε	A* ᵛⁱᵈ	substitution		αναστατε		ok
+2kgdms	17:21	680	3	1	αναστητε	17:21	23	Ἀνάστητε	Aᵃ?	agrees		η	sup ras	ok
+2kgdms	17:22	680	4	1	ο μετ αυτου	17:22	8-10	ὁ μετ᾽ αὐτοῦ	A	omission	om	ο		ok
+2kgdms	17:22	680	4	2	διηλθεν	17:22	26	διῆλθεν	B?ᵗˣᵗ ᵉᵗ ᵐᵍ	agrees			signa v l prae se fert	ok
+2kgdms	17:23	680	5	1	αυτου 5°	17:23	31	αὐτοῦ,	A	substitution		εαυτου		ok
+2kgdms	17:23	680	5	2	ταφω	17:23	40	τάφῳ	A	substitution		οικω		ok
+2kgdms	17:24	680	6	1	{Μανάειμ}	17:24	5	Μανάειμ,	A	substitution		Μαναειν		ok
+2kgdms	17:24	680	6	2	διεβη	17:24	8	διέβη	A	substitution		διηλθεν		ok
+2kgdms	17:24	680	6	3	ανηρ	17:24	14	ἀνὴρ	A	omission	om	ανηρ		ok
+2kgdms	17:25	680	7	1	{Ἀμεσσεὶ}	17:25	3	Ἀμεσσεὶ	A	substitution		Αμεσσαει	(bis)	ok
+2kgdms	17:25	680	7	1	{Ἀμεσσεὶ}	17:25	12	Ἀμεσσεὶ	A	substitution		Αμεσσαει	(bis)	ok
+2kgdms	17:25	680	7	2	αντι	17:25	6	ἀντὶ	A	substitution		τω		ok
+2kgdms	17:25	680	7	3	Ισραηλειτης	17:25	20	Ἰσραηλείτης,	A	substitution		Ισμαηλειτης		ok
+2kgdms	17:27	680	8	1	{Ῥαβὰθ}	17:27	12	Ῥαβὰθ	A	substitution		Ραββαθ		ok
+2kgdms	17:27	680	8	2	υιων	17:27	13	υἱῶν	A	substitution		υιος		ok
+2kgdms	17:27	680	8	3	{Μαχεὶρ}	17:27	16	Μαχεὶρ	A	substitution		Μαχιρ		ok
+2kgdms	17:27	680	8	4	{Ἀμειὴλ}	17:27	18	Ἀμειὴλ	A	substitution		Αμιηρ		ok
+2kgdms	17:27	680	8	5	{Βερζελλεὶ}	17:27	22	Βερζελλεὶ	A	substitution		Βερζελλι		ok
+2kgdms	17:27	680	8	6	{Ῥωγελλεὶμ}	17:27	26	Ῥωγελλεὶμ	A	substitution		Ρωγελειμ		ok
+2kgdms	17:28	680	9	1	και σκευη κεραμου	17:28	9-11	καὶ σκεύη κεράμου,	A	omission	om	και σκευη κεραμου		ok
+2kgdms	17:29	680	10	1	προσηνεγκαν τω	17:29	11-12	προσήνεγκαν τῷ	Aᵃ?	agrees		ν τω	sup ras	ok
+2kgdms	17:29	680	10	2	{ἐκλελυμένος καὶ διψῶν}	17:29	27-29	ἐκλελυμένος καὶ διψῶν	A	substitution		διψω και εκλελυγμενος	(sic) (sic)	ok
+2kgdms	18:1	680	11	1	{χιλιάρχους καὶ ἑκατοντάρχους}	18:1	13-15	χιλιάρχους καὶ ἑκατοντάρχους.	A	transposition		εκατονταρχους και χιλιαρχους		ok
+2kgdms	18:2	681	1	1	το τριτον 1°	18:2	6-7	τὸ τρίτον	A	substitution		τον τρ.		ok
+2kgdms	18:2	681	1	2	{Ἀβεισὰ}	18:2	16	Ἀβεισὰ	A	substitution		Αβισαει		ok
+2kgdms	18:3	681	2	1	ειπαν	18:3	2	εἶπαν	A? ᵛⁱᵈ	agrees		ει	sup ras	ok
+2kgdms	18:3	681	2	2	του βοηθειν	18:3	41-42	τοῦ βοηθεῖν.	A	omission	om	του βοηθειν		ok
+2kgdms	18:5	681	3	1	{Ἀβεισὰ}	18:5	9	Ἀβεισὰ	A	substitution		Αβισαι		ok
+2kgdms	18:5	681	3	2	και πας ο λαος ... υπερ Αβεσσαλωμ	18:5	20-32	καὶ πᾶς ὁ λαὸς ἤκουσεν ἐντελλομένου τοῦ βασιλέως πᾶσιν τοῖς ἄρχουσιν ὑπὲρ Ἀβεσσαλώμ.	A	omission	om	και πας ο λαος ... υπερ Αβεσσαλωμ		ok
+2kgdms	18:6	681	4	1	εξ εναντιας	18:6	9-10	ἐξ ἐναντίας	A	substitution		εναντιον		ok
+2kgdms	18:6	681	4	2	{Ἐφράιμ}	18:6	19	Ἐφράιμ.	A¹	agrees		Εφραιμ	sup ras	ok
+2kgdms	18:7	681	5	1	ο λαος	18:7	4-5	ὁ λαὸς	A	addition	pr	πας		ok
+2kgdms	18:8	681	6	1	εν τω λαω	18:8	24-26	ἐν τῷ λαῷ	A	omission	om	εν τω λαω		ok
+2kgdms	18:9	681	7	1	του ημιονου	18:9	12-13	τοῦ ἡμιόνου	Bᵃᵇ ᵐᵍ	substitution		της ημ.		ok
+2kgdms	18:9	681	7	2	ο ημιονος bis	18:9	17-18	ὁ ἡμίονος	Bᵃᵇ	agrees		η ημ.	(η 1° superscr)	ok
+2kgdms	18:9	681	7	2	ο ημιονος bis	18:9	46-47	ὁ ἡμίονος	Bᵃᵇ	agrees		η ημ.	(η 1° superscr)	ok
+2kgdms	18:9	681	7	3	το δασος	18:9	20-21	τὸ δάσος	A	substitution		δρασος		ok
+2kgdms	18:9	681	7	4	εκρεμασθη 1°	18:9	27	ἐκρεμάσθη	A	substitution		εκρεμασεν		ok
+2kgdms	18:9	681	7	5	υποκατω	18:9	48	ὑποκάτω	A	addition	pr	ο		ok
+2kgdms	18:10	681	8	1	{εἶδεν}	18:10	2	εἶδεν	A	substitution		ιδεν		ok
+2kgdms	18:10	681	8	2	και ειπεν	18:10	8-9	καὶ εἶπεν	B?ᵗˣᵗ ᵉᵗ ᵐᵍ	agrees			signa v l prae se fert	ok
+2kgdms	18:10	681	8	3	εν	18:10	15	ἐν	A	substitution		επι		ok
+2kgdms	18:11	681	9	1	αναγγελλοντι	18:11	7	ἀναγγέλλοντι	A	substitution		αγγελλοντι αυτω		ok
+2kgdms	18:11	681	9	2	{ἑόρακας}	18:11	10	ἑόρακας·	Bᵃᵇ	substitution		εωρακας		ok
+2kgdms	18:12	681	10	1	μου 1°	18:12	14	μου	A	addition	+	ου		ok
+2kgdms	18:12	681	10	2	σικλους	18:12	16	σίκλους	A¹	agrees		ς	sup ras	ok
+2kgdms	18:12	681	10	3	χειρα	18:12	21	χεῖρά	A	addition	pr	την		ok
+2kgdms	18:25	683	1	1	επορευετο	18:25	22	ἐπορεύετο	A	substitution		εγενετο		ok
+2kgdms	18:27	683	2	1	και ειπεν 1°	18:27	1-2	καὶ εἶπεν	A	substitution		ειπεν δε		ok
+2kgdms	18:27	683	2	2	ανηρ	18:27	20	Ἀνὴρ	B¹? ᵃ?	agrees				ok
+2kgdms	18:27	683	2	2	ανηρ	18:27	20	Ἀνὴρ	A	agrees				ok
+2kgdms	18:27	683	2	2	ανηρ	18:27	20	Ἀνὴρ	B* ᶠᵒʳᵗ	substitution		ανδρ		ok
+2kgdms	18:28	683	3	1	{Εἰρήνη· καὶ}	18:28	9-10	Εἰρήνη· καὶ	Bᵃ?ᵇ	agrees		ειρηνη· και	sup ras	ok
+2kgdms	18:28	683	3	2	μισουντας (μεισ. B*)	18:28	32	μισοῦντας	Bᵇ	agrees				ok
+2kgdms	18:28	683	3	2	μισουντας (μεισ. B*)	18:28	32	μισοῦντας	A	substitution		ανταραντας		ok
+2kgdms	18:28	683	3	2	μισουντας (μεισ. B*)	18:28	32	μισοῦντας	B*	substitution		μεισ.		ok
+2kgdms	18:29	683	4	1	τω Αβεσσ.	18:29	8-9	τῷ Ἀβεσσαλώμ;	A	omission	om	τω		ok
+2kgdms	18:29	683	4	2	{τοῦ ἀποστεῖλαι}	18:29	18-19	τοῦ ἀποστεῖλαι	B*	substitution		τουτοστειλαι		ok
+2kgdms	18:29	683	4	2	{τοῦ ἀποστεῖλαι}	18:29	18-19	τοῦ ἀποστεῖλαι	Bᵃᵇ	agrees		του αποστ.		ok
+2kgdms	18:30	683	5	1	ωδε	18:30	7	ὧδε·	A	omission	om	ωδε		ok
+2kgdms	18:31	683	6	1	ειπεν	18:31	7	εἶπεν	A	addition	+	ο Χουσει		ok
+2kgdms	18:31	683	6	2	ευαγγελισθητω	18:31	10	Εὐαγγελισθήτω	A	addition	+	δη		ok
+2kgdms	18:31	683	6	3	επεγειρομενων	18:31	25	ἐπεγειρομένων	A	substitution		εγειρ.		ok
+2kgdms	18:32	683	7	1	ει	18:32	8	Εἰ	A	omission	om	ει		ok
+2kgdms	18:32	683	7	2	ο Χουσει	18:32	16-17	ὁ Χουσεί	A	omission	om	ο		ok
+2kgdms	18:33	683	8	1	υιε μου 2°	18:33	23-24	υἱέ μου	A	omission	om	υιε μου	2°	ok
+2kgdms	18:33	683	8	2	εγω αντι σου	18:33	33-35	ἐγὼ ἀντὶ σοῦ,	A	omission	om	εγω αντι σου		ok
+2kgdms	19:1	683	9	1	{ἀνηγγέλη}	19:1	2	ἀνηγγέλη	B*	substitution		αναγγελη		ok
+2kgdms	19:1	683	9	1	{ἀνηγγέλη}	19:1	2	ἀνηγγέλη	Bᵃᵇ	agrees		ανηγγ.	[η superscr]	ok
+2kgdms	19:3	684	1	1	οι αισχυνομενοι	19:3	18-19	οἱ αἰσχυνόμενοι	A	substitution		ο αισχυνομενος		ok
+2kgdms	19:3	684	1	2	αυτους φευγειν	19:3	22-23	αὐτοὺς φεύγειν	A	substitution		φυγειν αυτους		ok
+2kgdms	19:3	684	1	3	τω πολεμω	19:3	25-26	τῷ πολέμῳ.	A	omission	om	τω		ok
+2kgdms	19:4	684	2	1	εκρυψεν	19:4	4	ἔκρυψεν	A	substitution		επεκρυψεν		ok
+2kgdms	19:4	684	2	2	φωνη	19:4	12	φωνῇ	A	addition	pr	εν		ok
+2kgdms	19:4	684	2	3	Αβεσσ. 2°	19:4	18	Ἀβεσσαλὼμ	A	omission	om	Αβεσσ.	2°	ok
+2kgdms	19:4	684	2	4	υιε μου (2°)	19:4	19-20	υἱέ μου.	A	addition	+	υιε μου		ok
+2kgdms	19:5	684	3	1	εξαιρουμενων	19:5	21	ἐξαιρουμένων	A	substitution		εξαιρουντων		ok
+2kgdms	19:5	684	3	2	την ψυχην 2°	19:5	35-36	τὴν ψυχὴν	A	omission	om	την		ok
+2kgdms	19:5	684	3	3	των παλλακων	19:5	41-42	τῶν παλλακῶν	A	addition	pr	ψυχην		ok
+2kgdms	19:6	684	4	1	{τοὺς μισοῦντάς}	19:6	3-4	τοὺς μισοῦντάς	B*	substitution		του μεισ.		ok
+2kgdms	19:6	684	4	1	{τοὺς μισοῦντάς}	19:6	3-4	τοὺς μισοῦντάς	Bᵃ	substitution		τους μεισ.		ok
+2kgdms	19:6	684	4	1	{τοὺς μισοῦντάς}	19:6	3-4	τοὺς μισοῦντάς	Bᵇ	agrees		τους μισ.		ok
+2kgdms	19:6	684	4	2	{ἔγνωκα}	19:6	23	ἔγνωκα	A	substitution		εγνωκαν		ok
+2kgdms	19:6	684	4	3	{σήμερον νεκροί}	19:6	31-32	σήμερον νεκροί,	A	transposition		νεκροι σημ.		ok
+2kgdms	19:6	684	4	4	{εὐθὲς}	19:6	36	εὐθὲς	A	substitution		ευθης		ok
+2kgdms	19:7	684	5	1	{ἀνὴρ μετὰ σοῦ}	19:7	24-26	ἀνὴρ μετὰ σοῦ	A	transposition		μετα σου ανηρ		ok
+2kgdms	19:9	684	6	1	ερυσατο	19:9	15	ἐρύσατο	A	substitution		ερρυσ.		ok
+2kgdms	19:9	684	6	2	εξειλατο	19:9	26	ἐξείλατο	A	substitution		ερρυσατο		ok
+2kgdms	19:9	684	6	3	και 5°	19:9	42	καὶ	A	omission	om	και	5°	ok
+2kgdms	19:10	684	7	1	ον	19:10	1	ὃν	A	addition	pr	και Αβεσσαλωμ		ok
+2kgdms	19:11	684	8	1	απεστειλεν	19:11	5	ἀπέστειλεν	A	omission	om	απεστειλεν		ok
+2kgdms	19:11	684	8	2	προς 2°	19:11	9	πρὸς	A	omission	om	προς	2°	ok
+2kgdms	19:11	684	8	3	παντος	19:11	35	παντὸς	A	substitution		παντι		ok
+2kgdms	19:13	685	1	1	{Ἀμεσσαεὶ}	19:13	3	Ἀμεσσαεὶ	A	substitution		Αμισσαι		ok
+2kgdms	19:13	685	1	2	{ἐρεῖτε}	19:13	4	ἐρεῖτε	A	substitution		ερειται		ok
+2kgdms	19:13	685	1	3	πασας	19:13	29	πάσας	A	substitution		πασαις		ok
+2kgdms	19:14	685	2	1	{Ἐπιστράφητι}	19:14	17	Ἐπιστράφητι	Bᵃ?ᵇ?	substitution		επιστραφηθι		ok
+2kgdms	19:14	685	2	1	{Ἐπιστράφητι}	19:14	17	Ἐπιστράφητι	A	substitution		επιστραφηθι	(επιστραφηθει)	ok
+2kgdms	19:14	685	2	2	{δοῦλοί σου}	19:14	22-23	δοῦλοί σου.	A	substitution		δουλοις σου		ok
+2kgdms	19:15	685	3	1	ηλθαν	19:15	13	ἦλθαν	A	substitution		ηλθον		ok
+2kgdms	19:15	685	3	2	{ἀπαντὴν}	19:15	19	ἀπαντὴν	A	substitution		απαντησιν		ok
+2kgdms	19:15	685	3	3	τον βασιλεα	19:15	23-24	τὸν βασιλέα	A	omission	om	τον βασιλεα		ok
+2kgdms	19:16	685	4	1	{ἀπαντὴν}	19:16	17	ἀπαντὴν	A	substitution		απαντησιν		ok
+2kgdms	19:16	685	4	2	Δαυειδ	19:16	20	Δαυείδ,	A	omission	om	Δαυειδ		ok
+2kgdms	19:17	685	5	1	οι ανδρες	19:17	3-4	οἱ ἄνδρες	A	omission	om	οι		ok
+2kgdms	19:17	685	5	2	Βενιαμειν	19:17	7	Βενιαμείν,	Bᵃ ᵐᵍ	addition	pr	εκ του		ok
+2kgdms	19:17	685	5	2	Βενιαμειν	19:17	7	Βενιαμείν,	A	addition	pr	εκ του		ok
+2kgdms	19:17	685	5	3	{Σειβὰ}	19:17	9	Σειβὰ	A	substitution		Σιβα	(item 29)	ok
+2kgdms	19:29	685	5	3	{Σειβὰ}	19:29	16	Σειβὰ	A	substitution		Σιβα	(item 29)	ok
+2kgdms	19:17	685	5	4	και εικοσι δ. αυτου μετ αυτου	19:17	22-27	καὶ εἴκοσι δοῦλοι αὐτοῦ μετ᾽ αὐτοῦ·	A	omission	om	και εικοσι δ. αυτου μετ αυτου		ok
+2kgdms	19:18	685	6	1	λειτουργιαν	19:18	4	λειτουργίαν	A	addition	+	του βασιλεως		ok
+2kgdms	19:18	685	6	2	τον βασιλεα	19:18	7-8	τὸν βασιλέα·	A	substitution		αυτον		ok
+2kgdms	19:18	685	6	3	η διαβασις	19:18	11-12	ἡ διάβασις	A	omission	om	η		ok
+2kgdms	19:18	685	6	4	εξεγειραι	19:18	13	ἐξεγεῖραι	A	addition	pr	του		ok
+2kgdms	19:18	685	6	5	αυτου ενωπιον	19:18	33-34	αὐτοῦ ἐνώπιον	A	omission	om	αυτου ενωπιον		ok
+2kgdms	19:19	685	7	1	η ο κ. μου εξεπορευετο	19:19	23-27	ᾗ ὁ κύριός μου ἐξεπορεύετο	A	substitution		η εξεπορ. ο κ. μου ο βασιλευς		ok
+2kgdms	19:19	685	7	2	{καρδίαν}	19:19	36	καρδίαν	A	substitution		καρκαρδιαν		ok
+2kgdms	19:20	685	8	1	καταβηναι	19:20	19	καταβῆναι	A	addition	+	με		ok
+2kgdms	19:21	685	9	1	Αβεισα	19:21	3	Ἀβεισὰ	A	substitution		ο Αβισαι		ok
+2kgdms	19:21	685	9	2	και ειπεν	19:21	6-7	καὶ εἶπεν	A	substitution		λεγων		ok
+2kgdms	19:22	685	10	1	μοι	19:22	12	μοι	A	omission	om	μοι		ok
+2kgdms	19:22	685	10	2	σημερον 3°	19:22	27	σήμερον	A	addition	+	εμοι		ok
+2kgdms	19:22	685	10	3	{βασιλεύω ἐγὼ}	19:22	28-29	βασιλεύω ἐγὼ	A	transposition		εγω βασιλευω		ok
+2kgdms	19:24	685	11	1	{Μεμφιβόσθε}	19:24	2	Μεμφιβόσθε	A	substitution		Μεμφιβοσθαι	(item 25, 26, 30)	ok
+2kgdms	19:25	685	11	1	{Μεμφιβόσθε}	19:25	22	Μεμφιβόσθε;	A	substitution		Μεμφιβοσθαι	(item 25, 26, 30)	ok
+2kgdms	19:26	685	11	1	{Μεμφιβόσθε}	19:26	5	Μεμφιβόσθε	A	substitution		Μεμφιβοσθαι	(item 25, 26, 30)	ok
+2kgdms	19:30	685	11	1	{Μεμφιβόσθε}	19:30	3	Μεμφιβόσθε	A	substitution		Μεμφιβοσθαι	(item 25, 26, 30)	ok
+2kgdms	19:24	685	11	2	υιου	19:24	4	υἱοῦ	A	omission	om	υιου		ok
+2kgdms	19:24	686	1	1	{ἀπαντὴν}	19:24	8	ἀπαντὴν	A	substitution		απαντησιν		ok
+2kgdms	19:24	686	1	2	απεπλυνεν	19:24	29	ἀπέπλυνεν	A	substitution		επλυνεν		ok
+2kgdms	19:24	686	1	3	αυτος	19:24	41	αὐτὸς	A	omission	om	αυτος		ok
+2kgdms	19:25	686	2	1	{εἰσῆλθεν}	19:25	4	εἰσῆλθεν	B*	agrees		εισ|ηλθεν		ok
+2kgdms	19:25	686	2	1	{εἰσῆλθεν}	19:25	4	εἰσῆλθεν	Bᵇ	agrees		εισηλ|θεν		ok
+2kgdms	19:26	686	3	1	μου	19:26	7	μου	A	omission	om	μου		ok
+2kgdms	19:27	686	4	1	ο δουλος	19:27	3-4	ὁ δοῦλός	B*	agrees				ok
+2kgdms	19:27	686	4	1	ο δουλος	19:27	3-4	ὁ δοῦλός	A	agrees				ok
+2kgdms	19:27	686	4	1	ο δουλος	19:27	3-4	ὁ δοῦλός	Bᵃ	substitution		τω δουλω		ok
+2kgdms	19:27	686	4	2	προς 2°	19:27	10	πρὸς	A	omission	om	προς	2°	ok
+2kgdms	19:28	686	5	1	πας ο οικος	19:28	4-6	πᾶς ὁ οἶκος	A	substitution		παροικος		ok
+2kgdms	19:28	686	5	2	μου 1°	19:28	9	μου	A	substitution		σου		ok
+2kgdms	19:30	686	6	1	γε	19:30	8	γε	A	omission	om	γε		ok
+2kgdms	19:31	686	7	1	{Γαλααδείτης}	19:31	4	Γαλααδείτης	A	substitution		Γαλααδιτης		ok
+2kgdms	19:32	686	8	1	{ἀνὴρ πρεσβύτερος}	19:32	3-4	ἀνὴρ πρεσβύτερος	B¹	agrees		ανηρ πρεσβυτερ	sup ras ? ᵃ?	ok
+2kgdms	19:33	686	9	1	προς	19:33	5	πρὸς	A	omission	om	προς		ok
+2kgdms	19:33	686	9	2	το γηρας	19:33	13-14	τὸ γῆράς	A	substitution		τον οικον		ok
+2kgdms	19:33	686	9	3	μετ εμου				A	omission	om	μετ εμου		ambiguous
+2kgdms	19:34	686	10	1	ημερων	19:34	9	ἡμερῶν	A	substitution		ετων		ok
+2kgdms	19:34	686	10	2	εις	19:34	17	εἰς	A	substitution		εν		ok
+2kgdms	19:35	686	11	1	ει μην	19:35	7-8	εἰ μὴν	A	substitution		μη		ok
+2kgdms	19:35	686	11	2	εις πονηρον	19:35	15-16	εἰς πονηρόν;	A	omission	om	εις πονηρον		ok
+2kgdms	19:35	686	11	3	ει 2°	19:35	17	εἰ	A	substitution		η		ok
+2kgdms	19:35	686	11	4	ετι 1°	19:35	22	ἔτι	A	substitution		οτι		ok
+2kgdms	19:35	686	11	5	η 2°	19:35	27	ἢ	A	substitution		και		ok
+2kgdms	19:35	686	11	6	και 2°	19:35	32	καὶ	A	substitution		η		ok
+2kgdms	19:35	686	11	7	{ἔτι ὁ δοῦλός σου}	19:35	37-40	ἔτι ὁ δοῦλός σου	A	transposition		ο δ. σου ετι		ok
+2kgdms	19:37	687	1	1	Χαμααμ	19:37	27	Χαμαὰμ	A	substitution		Χανααν	(item 38, 40)	ok
+2kgdms	19:38	687	1	1	Χαμααμ	19:38	8	Χαμαάμ,	A	substitution		Χανααν	(item 38, 40)	ok
+2kgdms	19:40	687	1	1	Χαμααμ	19:40	8	Χαμαὰμ	A	substitution		Χανααν	(item 38, 40)	ok
+2kgdms	19:38	687	2	1	{Χαμαάμ}	19:38	8	Χαμαάμ,	B*	substitution		Χααμ		ok
+2kgdms	19:38	687	2	1	{Χαμαάμ}	19:38	8	Χαμαάμ,	Bᵃᵇ	agrees		Χαμααμ	[μα superscr]	ok
+2kgdms	19:38	687	2	2	εκλεξη	19:38	20	ἐκλέξῃ	A	substitution		εκδεξηται		ok
+2kgdms	19:40	687	3	1	ο βασιλευς	19:40	3-4	ὁ βασιλεὺς	A	substitution		πας ο λαος		ok
+2kgdms	19:41	687	4	1	{εἶπον}	19:41	11	εἶπον	A	substitution		ειπαν		ok
+2kgdms	19:42	687	5	1	ο βασιλευς	19:42	15-16	ὁ βασιλεύς;	A	addition	+	μου		ok
+2kgdms	19:42	687	5	2	ουτως	19:42	20	οὕτως	A	substitution		τουτο		ok
+2kgdms	19:42	687	5	3	βρωσει	19:42	27	βρώσει	A	substitution		βρωσιν		ok
+2kgdms	19:42	687	5	4	{ἐφάγαμεν}	19:42	28	ἐφάγαμεν	A	substitution		εφαγομεν		ok
+2kgdms	19:42	687	5	5	εδωκεν	19:42	34	ἔδωκεν	A	substitution		δεδωκεν		ok
+2kgdms	19:43	687	6	1	Ιουδα 2°	19:43	44	Ἰούδα,	A	omission	om	Ιουδα	2°	ok
+2kgdms	20:1	687	7	1	{ἐκεῖ ἐπικαλούμενος}	20:1	2-3	ἐκεῖ ἐπικαλούμενος	A	transposition		επικαλ. εκει		ok
+2kgdms	20:1	687	7	2	Σαβεε	20:1	9	Σάβεε,	A	substitution		Αβεε		ok
+2kgdms	20:1	687	7	3	{Ἰεμενεί}	20:1	14	Ἰεμενεί·	A	substitution		Ειεμενει		ok
+2kgdms	20:1	687	7	4	τη κερατινη	20:1	17-18	τῇ κερατίνῃ	A	addition	pr	εν		ok
+2kgdms	20:1	687	7	5	{ἡμῖν μερὶς}	20:1	23-24	ἡμῖν μερὶς	A	transposition		μερις ημιν		ok
+2kgdms	20:2	687	8	1	Ισραηλ	20:2	4	Ἰσραὴλ	A	addition	pr	ανηρ		ok
+2kgdms	20:2	687	8	2	Ιερουσαλημ	20:2	24	Ἰερουσαλήμ.	A?	substitution		Ιη̅λ̅μ̅		ok
+2kgdms	20:2	687	8	2	Ιερουσαλημ	20:2	24	Ἰερουσαλήμ.	A* ᵛⁱᵈ	substitution		Ιη̅λ̅		ok
+2kgdms	20:3	687	9	1	{παλλακὰς}	20:3	18	παλλακὰς	A	substitution		παλλακιδας		ok
+2kgdms	20:6	688	1	1	{Ἀβεισά}	20:6	5	Ἀβεισά	A	substitution		Αβισαει		ok
+2kgdms	20:6	688	1	2	συ	20:6	16	σὺ	A	omission	om	συ		ok
+2kgdms	20:6	688	1	3	μετα σεαυτου	20:6	18-19	μετὰ σεαυτοῦ	A	omission	om	μετα σεαυτου		ok
+2kgdms	20:6	688	1	4	εαυτω ευρη	20:6	31-32	ἑαυτῷ εὕρῃ	A	substitution		ευρη αυτω		ok
+2kgdms	20:7	688	2	1	αυτου	20:7	4	αὐτοῦ	Bᵃ	addition	+	Αβεσ|σα	(in mg et sup ras)	ok
+2kgdms	20:7	688	2	2	Χελεθθει	20:7	12	Χελεθθεὶ	Bᵃᵇ ᵛⁱᵈ	substitution		Χερεθθει	(ρ superscr)	ok
+2kgdms	20:7	688	2	2	Χελεθθει	20:7	12	Χελεθθεὶ	A	substitution		Χορεθθει		ok
+2kgdms	20:7	688	2	3	εξηλθαν	20:7	21	ἐξῆλθαν	A	substitution		ε|ξαν		ok
+2kgdms	20:7	688	2	4	Σαβεε	20:7	26	Σάβεε	A	substitution		Αβεε		ok
+2kgdms	20:8	688	3	1	αυτοι	20:8	2	αὐτοὶ	A	substitution		αυτω		ok
+2kgdms	20:8	688	3	2	τω εν Γαβ.	20:8	8-10	τῷ ἐν Γαβαών,	A	substitution		των εν Γαβ.		ok
+2kgdms	20:8	688	3	3	και αυτη εξηλθεν	20:8	40-42	καὶ αὐτὴ ἐξῆλθεν	A	omission	om	και αυτη εξηλθεν		ok
+2kgdms	20:9	688	4	1	ει	20:9	6	Εἰ	A	omission	om	ει		ok
+2kgdms	20:9	688	4	2	αδελφε	20:9	8	ἀδελφέ;	A	addition	+	μου Αμεσσαει		ok
+2kgdms	20:9	688	4	3	Ιωαβ 2°	20:9	15	Ἰωὰβ	A	omission	om	Ιωαβ	2°	ok
+2kgdms	20:10	688	5	1	{ἐφυλάξατο}	20:10	4	ἐφυλάξατο	A*	substitution		εφυλατο		ok
+2kgdms	20:10	688	5	1	{ἐφυλάξατο}	20:10	4	ἐφυλάξατο	A¹	agrees		ξα	superscr	ok
+2kgdms	20:10	688	5	2	εις 1°	20:10	18	εἰς	A	substitution		επι		ok
+2kgdms	20:10	688	5	3	{ψόαν}	20:10	20	ψόαν,	A	substitution		ψοιαν		ok
+2kgdms	20:10	688	5	4	{Ἀβεισὰ}	20:10	38	Ἀβεισὰ	A	substitution		Αβισαει		ok
+2kgdms	20:10	688	5	5	{ἐδίωξεν}	20:10	42	ἐδίωξεν	A	substitution		εδιωξαν		ok
+2kgdms	20:11	688	6	1	Ιωαβ 1°	20:11	8	Ἰωὰβ	A	omission	om	Ιωαβ	1°	ok
+2kgdms	20:12	688	7	1	Αμεσσαει 1°	20:12	2	Ἀμεσσαεὶ	B	substitution		Αβεσσαει		ok
+2kgdms	20:12	688	7	1	Αμεσσαει 1°	20:12	2	Ἀμεσσαεὶ	A	substitution		Αμεσαι		ok
+2kgdms	20:12	688	7	2	ειδεν 1°	20:12	12	εἶδεν	A	substitution		ιδεν		ok
+2kgdms	20:12	688	7	3	ανηρ	20:12	13	ἀνὴρ	A	addition	pr	ο		ok
+2kgdms	20:12	688	7	4	ειστηκει	20:12	15	εἱστήκει	B*	agrees				ok
+2kgdms	20:12	688	7	4	ειστηκει	20:12	15	εἱστήκει	Bᵇ	agrees				ok
+2kgdms	20:12	688	7	4	ειστηκει	20:12	15	εἱστήκει	Bᵃ	substitution		ιστ.		ok
+2kgdms	20:12	688	7	4	ειστηκει	20:12	15	εἱστήκει	A	substitution		ιστ.		ok
+2kgdms	20:12	688	7	5	{ἐπέρριψεν}	20:12	29	ἐπέρριψεν	A	substitution		επερριψαν		ok
+2kgdms	20:14	688	8	1	{Βαιθμαχά}	20:14	11	Βαιθμαχά,	A	substitution		Βηθμαχα		ok
+2kgdms	20:14	688	8	2	{ἦλθεν}	20:14	19	ἦλθεν	A	substitution		ηλθον		ok
+2kgdms	20:15	689	1	1	την Βαιθμ.	20:15	9-10	τὴν Βαιθμαχά,	A	substitution		εν Βηθμ.		ok
+2kgdms	20:15	689	1	2	{πρόσχωμα}	20:15	13	πρόσχωμα	A	substitution		προχωμα		ok
+2kgdms	20:15	689	1	3	ο μετα	20:15	26-27	ὁ μετὰ	A	omission	om	ο		ok
+2kgdms	20:16	689	2	1	ακουσατε 2°	20:16	11	ἀκούσατε,	A	omission	om	ακουσατε	2°	ok
+2kgdms	20:16	689	2	2	Ιωαβ	20:16	15	Ἰωάβ	A	addition	pr	τον		ok
+2kgdms	20:16	689	2	3	εως	20:16	17	ἕως	A	omission	om	εως		ok
+2kgdms	20:17	689	3	1	προσηγγισεν	20:17	2	προσήγγισεν	A	substitution		ηγγισεν		ok
+2kgdms	20:18	689	4	1	{ἠρωτήθη}	20:18	10	ἠρωτήθη	A	substitution		ηρωτηθην		ok
+2kgdms	20:18	689	4	2	{ἐξέλιπον}	20:18	18	ἐξέλιπον	A	substitution		εξελειπον	(bis)	ok
+2kgdms	20:18	689	4	2	{ἐξέλιπον}	20:18	33	ἐξέλιπον.	A	substitution		εξελειπον	(bis)	ok
+2kgdms	20:18	689	4	3	ερωντες	20:18	25	ἐρῶντες	A	substitution		ερωτωντες		ok
+2kgdms	20:18	689	4	4	ενα	20:18	27	ἕνα	A	omission	om	ενα		ok
+2kgdms	20:19	689	5	1	ινα τι	20:19	16-17	ἵνα τί	A	addition	pr	και		ok
+2kgdms	20:20	689	6	1	μοι 1°	20:20	7	μοι	A	omission	om	μοι	1°	ok
+2kgdms	20:20	689	6	2	φθερω	20:20	14	φθερῶ·	A	substitution		διαφθειρω		ok
+2kgdms	20:21	689	7	1	{ἀπάνωθεν}	20:21	30	ἀπάνωθεν	B*	substitution		απανοθεν		ok
+2kgdms	20:21	689	7	1	{ἀπάνωθεν}	20:21	30	ἀπάνωθεν	Bᵃ?ᵇ	agrees		απανωθεν		ok
+2kgdms	20:21	689	7	2	η κεφ.	20:21	40-41	ἡ κεφαλὴ	A	omission	om	η		ok
+2kgdms	20:21	689	7	3	προς σε	20:21	44-45	πρὸς σὲ	A	omission	om	προς σε		ok
+2kgdms	20:22	689	8	1	εβαλεν	20:22	29	ἔβαλεν	A	substitution		ελαβεν		ok
+2kgdms	20:22	689	8	2	κερατινη	20:22	35	κερατίνῃ,	A	addition	pr	τη		ok
+2kgdms	20:23	689	9	1	Αχειλουθ	20:23	11	Ἀχειλοὺθ	A	substitution		Ιωδαε		ok
+2kgdms	20:23	689	9	2	{Χελεθθεὶ}	20:23	14	Χελεθθεὶ	A	substitution		Χερεθθει		ok
+2kgdms	20:23	689	9	3	επι του (2°)	20:23	16-17	ἐπὶ τοῦ	A	substitution		ο		ok
+2kgdms	20:24	689	10	1	{Ἀδωνειρὰμ}	20:24	2	Ἀδωνειρὰμ	A	substitution		Αδωνιραμ		ok
+2kgdms	20:24	689	10	2	{Ἰωσαφὰθ}	20:24	7	Ἰωσαφὰθ	A	substitution		Ιωσαφατ		ok
+2kgdms	20:24	689	10	3	{Ἀχειλοὺθ}	20:24	9	Ἀχειλοὺθ	A	substitution		Αχιλουθ		ok
+2kgdms	20:25	689	11	1	Ιησους	20:25	2	Ἰησοῦς	A	agrees		Ισους		ok
+2kgdms	20:26	689	12	1	Ιαρειν	20:26	5	Ἰαρεὶν	A	substitution		Ιαειρει		ok

@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+2chr	oldtestamenting02swet	116	9	{Ἰωσαβεὲ} Ιωσαβεθ A (bis) + (1°) θυγατηρ| του βασιλεως A	ambiguous: format: A adds θυγατηρ| του βασιλεως after the first Ἰωσαβεὲ only (A line end after θυγατηρ); the parser splits the addition at the stroke and repeats του βασιλεως for (bis)
+2chr	oldtestamenting02swet	116	9	και Ιωδαε (δαε sup ras) B*	ambiguous: format: B* reads και Ιωδαε, omitting γυνη, with δαε over an erasure; the parser gives B* agrees because of the remark
+2chr	oldtestamenting02swet	116	2	εξολοθρευσαι B?	image: siglum B with a raised ?, written on the line
+2chr	oldtestamenting02swet	116	9	Bᵇ ᵛⁱᵈA	image (4x): a thin space between ᵇ and ᵛⁱᵈ, A close after

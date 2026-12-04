@@ -1,0 +1,4 @@
+book	scan	leaf	line	text	basis
+1kgdms	theoldtestamenti00unknuoft	618	1	{ἐνώπιον Ἰωναθὰν καὶ εἶπεν}	supplied: A puts και ειπεν before ενωπιον Ιων., so the lemma is the four words
+1kgdms	theoldtestamenti00unknuoft	618	8	{εἰσήγαγες εἰς διαθήκην Κυρίου}	supplied: A puts εισηγαγες after εις διαθηκην κυ, so the lemma is the four words
+1kgdms	theoldtestamenti00unknuoft	618	2	om ρημα 2° A*ᵛⁱᵈ	ambiguous: format: ρημα 2° is the second ρημα of A’s own reading (ρημα μεγα η ρημα μικρον: A* apparently lacked it), not our text’s ῥῆμα; the parser gives A*ᵛⁱᵈ an omission of our ῥῆμα, and an agrees row to A¹ (ρημα μι sup ras)

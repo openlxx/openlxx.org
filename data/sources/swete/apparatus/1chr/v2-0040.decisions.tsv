@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+1chr	oldtestamenting02swet	40	11	Μαισα] sup M vestigia appar ras et litur in B	ambiguous: format: Swete numbers it 36? 37? (Μαισα ends 36 and opens 37), written 8:36,37; M is the letter over which traces of an erasure show, but the parser reads it as a siglum M
+1chr	oldtestamenting02swet	40	14	(ι Γ sup ras B?)	ambiguous: format: ι Γ are the letters (end of και, start of Γαγ) B? wrote over an erasure; the parser reads Γ as a siglum and gives B? a substitution ι
+1chr	oldtestamenting02swet	40	10	{ἐγέννησεν Ζαμβρεὶ}	supplied: A reads Ζ. εγεννησεν, the two words of our ἐγέννησεν Ζαμβρεὶ in the other order
+1chr	oldtestamenting02swet	40	3	Bᵃ?ᵇ?	image: two doubtful correctors, as printed
