@@ -2306,3 +2306,96 @@ describe("the last few leaves (#218, tooling round 10)", () => {
     ]);
   });
 });
+
+describe("tooling round 11 (#218)", () => {
+  const rows = (verse: string, line: string, book = "x") =>
+    apparatusRows(
+      book,
+      [[1, parseApparatus(HEAD + line + "\n", { lowerSigla: book === "pssol" })]],
+      new Map([[line.split(" ")[0].split(/[-,]/)[0], verse]])
+    ).rows.map((r) =>
+      `${r[5]} | ${r[7]} ${r[9]} ${r[10]} ${r[11]} ${r[12]} ${r[13]} ${r[14]}`.trim()
+    );
+  const pssol = (line: string) => parseApparatus(HEAD + line + "\n", { lowerSigla: true });
+
+  it("reads `codd`, all the manuscripts, as a witness the leaf collates (Ps Sol 18:4)", () => {
+    const f = pssol("# collated chilmpv\n18:4 {υἱοὺς} υιον codd");
+    expect(f.problems).toEqual([]);
+    expect(f.lines[0].notes[0].readings[0].witnesses).toEqual(["codd"]);
+    expect(uncollated("pssol", f)).toEqual([]);
+  });
+
+  it("reads a word with a stroke after it, then a siglum, as a reading (Ezek 44:15, 41:7)", () => {
+    expect(rows("ἐφύλαξαντο", "44:15 εφυλαξαντο] εφυλαξᾱ| Q")).toEqual([
+      "εφυλαξαντο | 1 Q substitution  εφυλαξᾱ|  ok",
+    ]);
+    expect(
+      rows(
+        "τῶν πλευρῶν κατὰ τὸ πρόσθεμα",
+        "41:7 των πλευρων...προσθεμα] κατα το προσθεμα των πλευρω| Q"
+      )
+    ).toEqual(["των πλευρων ... προσθεμα | 1-5 Q substitution  κατα το προσθεμα των πλευρω|  ok"]);
+    // a manuscript breaking off inside the lemma's word is still a remark
+    expect(rows("τὴν Γαβαὼν", "2:13 την Γαβαων] την Γα| B")).toEqual([
+      "την Γαβαων | 1-2 B remark  την Γα|  ok",
+    ]);
+  });
+
+  it("reads `+` set close after lower-case sigla (Ps Sol 10:1)", () => {
+    const f = pssol("10:1 {τῷ Σαλωμών} τω Σαλομων chilpv+ψαλμος ι′ i");
+    expect(f.problems).toEqual([]);
+    expect(f.lines[0].notes[0].readings.map((r) => [r.op, r.words, r.witnesses])).toEqual([
+      ["", ["τω", "Σαλομων"], ["c", "h", "i", "l", "p", "v"]],
+      ["+", ["ψαλμος", "ι′"], ["i"]],
+    ]);
+  });
+
+  it("reads `(?Γ)` set close as a doubtful row of Γ (Ezek 39:7)", () => {
+    expect(rows("ἐν", "39:7 om εν A (?Γ)")).toEqual([
+      "εν | 1 A omission om εν  ok",
+      "εν | 1 Γ remark   ? ok",
+    ]);
+  });
+
+  it("lets the lemma's capital decide between κύριος and Κύριος (Ezek 23:46, 14:6)", () => {
+    const verse = "τάδε λέγει κύριος Κύριος";
+    expect(rows(verse, "23:46 κυριος] αδωναι A")).toEqual([
+      "κυριος | 3 A substitution  αδωναι  ok",
+    ]);
+    expect(rows(verse, "14:6 Κυριος] + ο θ̅ς̅ A")).toEqual(["Κυριος | 4 A addition + ο θ̅ς̅  ok"]);
+    // a capital that starts a speech says nothing (Judg 18:6)
+    expect(rows("εἶπεν Πορεύεσθε ἐν ᾗ πορεύεσθε", "18:6 πορευεσθε] + και A")).toEqual([
+      "πορευεσθε |  A addition + και  ambiguous",
+    ]);
+  });
+
+  it("reads `(deest tit in m)` as a remark on the whole title (Ps Sol 2:1, 5:1)", () => {
+    expect(
+      rows("Ψαλμὸς τῷ Σαλωμών", "2:1 {Σαλωμὼν} Σαλομων hilpv deest tit in m", "pssol")
+    ).toEqual([
+      "{Σαλωμὼν} | 3 h substitution  Σαλομων  ok",
+      "{Σαλωμὼν} | 3 i substitution  Σαλομων  ok",
+      "{Σαλωμὼν} | 3 l substitution  Σαλομων  ok",
+      "{Σαλωμὼν} | 3 p substitution  Σαλομων  ok",
+      "{Σαλωμὼν} | 3 v substitution  Σαλομων  ok",
+      "|  m remark   deest tit in title",
+    ]);
+    expect(
+      rows("Ψαλμὸς τῷ Σαλωμών", "5:1 {Σαλωμών} Σαλομων hpv (deest tit in m)", "pssol").at(-1)
+    ).toBe("|  m remark   deest tit in title");
+  });
+
+  it("splits a hand that superscribes from one that extinguishes again, and gives ※ to the next reading (Jer 30:4)", () => {
+    expect(
+      rows(
+        "ἐν τοῖς πεδίοις Ἐνακείμ",
+        "30:4 εν τοις π. Ενακειμ] om Εν. ℵ* superscr σου ℵᶜ·ᵃ rurs extinx ℵᶜ·ᵇ ※ διερευσε τα παιδια σου Qᵐᵍ"
+      ).map((r) => r.split(" | ")[1])
+    ).toEqual([
+      "1-4 ℵ* omission om Εν.  ok",
+      "1-4 ℵᶜ·ᵃ substitution  σου superscr ok",
+      "1-4 ℵᶜ·ᵇ remark   rurs extinx ok",
+      "1-4 Qᵐᵍ substitution  διερευσε τα παιδια σου ※ ok",
+    ]);
+  });
+});
