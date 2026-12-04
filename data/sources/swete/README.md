@@ -612,8 +612,12 @@ next siglum spaced or close (`Bᵃᵇ ᵐᵍ ⁱⁿᶠAF`, `Bᵃᵇ ᵐᵍ ⁱ�
 to keep what is printed, zooming (4x) to see it; never flatten a spaced
 superscript or space a close one. The parser reads both as the same
 witness, and a run either way keeps every witness (`BᵃᵇᵐᵍⁱⁿᶠAF¹ ᵐᵍ` is
-Bᵃᵇᵐᵍⁱⁿᶠ, A, F¹ ᵐᵍ). A `*` after a raised word is part of it too
-(`ℵᶜᵉʳᵗᵉ *`).
+Bᵃᵇᵐᵍⁱⁿᶠ, A, F¹ ᵐᵍ). A superscript printed after a space ends where a
+siglum's capital begins: `Bᵃᵇ ᵐᵍAF`, `Bᵃᵇ ⁽ᵛⁱᵈ⁾AF` and `Bᵃ ᵐᵍ ⁱⁿᶠA` are
+Bᵃᵇ ᵐᵍ (Bᵃᵇ ⁽ᵛⁱᵈ⁾, Bᵃ ᵐᵍ ⁱⁿᶠ), then A and F (before tooling round 4 the
+raised letters swallowed the sigla after them, and those manuscripts had
+no rows: 22 rows on 13 leaves, restored by regenerating the rows). A `*`
+after a raised word is part of it too (`ℵᶜᵉʳᵗᵉ *`).
 
 **Sigla.** Swete's lists (vol. I leaf 32, vol. II leaf 20, vol. III leaf
 24) and the leaves give: ℵ A B C D (𝐷) E (𝐸) F G ... O Q R T U V Z, Γ Δ Π,
@@ -680,9 +684,54 @@ More that the parser reads (wave 2, #218):
 - a primed letter is the Three only as their siglum (below); a numeral
   inside a reading (`hab ιʹ χρυσω̄`) is a word.
 
+More (wave 3, tooling round 4):
+
+- a word with its place printed before `pr` or `+`, with no `]` (`ταυτα pr
+  και Aᵇ`): read as `ταυτα] pr και Aᵇ`;
+- `bis` in a lemma without parentheses (`Λεβνα bis]`, `ουτος bis]`) is
+  `(bis)`; two points are a gap (`Βαλα ..Ερωμωθ]`), and a siglum set close
+  after dots for letters lost is its own (`αυγ..Bᵃ`, `ε...F`: write them as
+  printed);
+- a quoted remark, straight or curly quotes, is one remark, Greek in it or
+  not (`"εις saltem ει"`, `“εις saltem ει”`);
+- **a parenthesized remark or spelling with no sigla, among a reading's
+  sigla**: a remark with Latin in it belongs to the siglum before it only
+  (`αυτας Bᵃᵇ (sup ras) AF`, `+ παραχρημα Bᵃᵇ (superscr) AF`, `μαχαιρας B*
+  (η sup ras) AF`, `BᵇAᵃ (sup ras) F`: Aᵃ); a Greek spelling belongs to the
+  sigla after it (`βασιλειων B?A (βασιλιω̄) F`: F reads βασιλιω̄; `ατειχιστοις
+  Bᵃᵇ et (ατιχ.) AF`, `D (..τε) E`: a part of a word, or one with lost
+  letters, rides on their row as a mark), or, where none follows, to the
+  siglum before it (`αερος B* Fᵛⁱᵈ (.ερος)`). This does not change round
+  3's rule for a parenthesized reading **with** its own sigla: sigla after
+  it belong to the reading before it (`πολις ℵ* (-λεις ℵᶜ·ᵇ) Q*`). Swete's
+  usage on waves 1-3 bears both out: a spelling with no siglum stands
+  before the manuscript that spells so, a Latin remark after the hand it
+  describes;
+- inside an addition (before its sigla), a parenthesized group with sigla is
+  about the addition's words before it and stays on it as a mark (`+ ...
+  τη Λεβμνα (Λεμνα F) και ... AF`, `+ και τας θυσιας υμων (om F* hab F¹
+  ᵐᵍ) και ... F`): its witnesses are hands of the addition's own and get no
+  rows of their own;
+- `hab` after a witness starts a reading of its own: in `(om περι αυτων A*
+  hab Aᵃᵐᵍ)` Aᵃᵐᵍ has the words (agrees);
+- a remark with no Greek inside the lemma is on the whole lemma before it
+  (`τω θεω σου (in mg et sup ras Aᵃ)]`);
+- a raised letter inside a word is its letter (`καᶿα` is καθα);
+- Swete's `[` misprinted for `]`, a `[` after a word that nothing closes,
+  ends the lemma (`εισεσπασαντο [επεσπασαντο E`; write it as printed);
+- a note on two places with their own sigla, `om οτι 1° DE : 2°, 𝐷E`, is
+  two notes (DE on οτι 1°, 𝐷E on οτι 2°);
+- brackets of lost letters across words (`[τη ημε]ρα τη [ο]γδ. D`) are
+  words, not a remark;
+- a thin line-end stroke printed spaced inside a reading (`ους | κατεκληρ.`)
+  is told from the separator by what it cuts: a piece before ` | ` with no
+  siglum is not a note, so it is joined to the next. Write the stroke as
+  printed, spaced or close.
+
 **Rule 21.** Only Greek manuscripts. A note's citation of a version (Latin,
 Syriac, Coptic, Armenian, Ethiopic and the like) or of Aquila, Symmachus or
-Theodotion (α′ σ′ θ′, οἱ γ′ λ′ π′) is left out of the file and recorded with
+Theodotion (α′ σ′ θ′, οἱ γ′ λ′ π′, and in F's margin the labels `Ακ.`,
+`Συ.`, `Θε.`) is left out of the file and recorded with
 `apparatus flag BOOK LEAF LINE TEXT 'dropped: ...'` (LINE 0 when none of
 the verse's notes is left). A Greek manuscript's reading in the same note
 stays (`προς 87 Syr` is `προς 87`). `make check/data` fails on a capitalized
@@ -690,7 +739,8 @@ Latin abbreviation (`Syr`, `Syrᵛⁱᵈ`, `Aq`) or a siglum of the Three in a
 note (α′ σ′ θ′ alone, before a reading, `σ′ ο ταραξας`, or after one, `ενι
 α′`; γ′ λ′ π′ after οἱ; a numeral inside a reading, `hab ιʹ χρυσω̄`, `+ α′
 ετη`, is a word, but a numeral α′ σ′ θ′ that ends a reading is taken for
-the Three: flag it `'ambiguous: format: ...'`), and `apparatus ocr` lists the ones its OCR finds. Ruth has none.
+the Three: flag it `'ambiguous: format: ...'`; the labels `Ακ.`, `Συ.`,
+`Θε.`), and `apparatus ocr` lists the ones its OCR finds. Ruth has none.
 
 `make check/data` parses every apparatus file and checks it against
 `data/schema/swete-apparatus.schema.json`.
@@ -711,7 +761,10 @@ the tables, rule 7, and `english.tsv` maps them on from there). His Gen
 31:48 is common 31:51 and his 31:55 common 32:1; his Exod 35-40 follow the
 `{=c:v}` markers of the page files. `matched` gives
 those words; `kind` is `substitution`, `omission`, `addition`,
-`transposition` (the same words in another order) or `agrees` (the witness
+`transposition` (the same words in another order), `punctuation` (the same
+words with a point, `·` or `;`, our text does not print there:
+`εντραπησεται·επτα`, `αυτου· εκει AF`; where our text has the same point
+it is `agrees`), or `agrees` (the witness
 reads our text: lemma witnesses, `θυγατηρ BA`, a nomen sacrum barred or not
 (`κ̅ς̅`, `κς` for κύριος, `π̅ρ̅ς̅` for πατρός), `ϗ` for καί, the letters
 written over an erasure, rewritten or written above the line where each is
@@ -720,7 +773,10 @@ et ς sup ras Aᵃ`, `rescr τηριου και εγραψεν Ιησους`, `(
 witness that has the text (`hab`), and letters with their start lost that
 end our word (`(hab F .αι)` for και)), or `remark`, a note that says
 something else of the witness: a marginal scholion (`adnot σχολ. ...
-Bᵃ?ᵐᵍ`), a gap in it (`hiat F`), a note written beside (`adscr ...`).
+Bᵃ?ᵐᵍ`), a gap in it (`hiat F`, `nonnulla desiderantur`), a note written
+beside (`adscr ...`), words written twice (`γης bis scr F`), a mark that
+something is lacking (`aliq deesse ind 𝐷ᵃ?`), brackets (`uncis incl`) or
+fading (`paene evan`).
 Another abbreviation is a variant, not agreement (`Δᾱδ` for Δαυειδ is a
 substitution). A parenthesized reading inside the lemma (`πιειν (πειν B*)
 και φαγειν]`) stands for the lemma words before it, as many as it has
@@ -739,7 +795,11 @@ Lemmas are matched without accents, breathings or punctuation; `θυγ.`
 matches by prefix, a barred `κ̅ς̅` as a nomen sacrum, a numeral `ιβ′` as
 the page files' `ιβʹ`. An occurrence at the end of a lemma counts the
 lemma (`την χ. αυτου 2°`), or its last word where the lemma stands fewer
-times (`γην Βασαν 2°`); several at the end are as many places (`ουτε 1°,
+times (`γην Βασαν 2°`); after a gap whose end is two or more words, of
+that phrase, every end being a place (`εξ Αιγυπτου...αρκεσει αυτοις 2°`
+across 11:20-22: the second αρκεσει αυτοις), after a gap ending in one
+word, of that word (`και καταλυσατε ... υμων 2°`); several at the end are
+as many places (`ουτε 1°,
 2°, 3°`); inside it, the word before it, or where that finds none, the
 words before it (`και εζησεν Καιναν 1°...`); `(2°)` after a manuscript's
 spelling is the place too (`πληθῡ|θεντων (2°) B*]`). Two words joined by a
@@ -755,7 +815,8 @@ every lemma matched.
    below every book's main text on the leaf and above the page number and
    signature line (`SEPT.`, `N 2`, `5ΕΡΊ. 253 Ζ`; specks beside them stay
    out too), less the margin siglum, as wide as the notes' lines after the
-   first),
+   first; a short last line of notes at the notes' left edge stays in,
+   whatever its OCR, `ηΕ` or `2107 του}`),
    writes `apparatus-box.png`, reading strips `apparatus-strip-NN.png` and
    the Tesseract `grc` OCR of the band at 2x (`apparatus.ocr.txt`) in the
    leaf's work directory, and prints the OCR **cleaned** (`normalizeOcr` in
@@ -769,7 +830,11 @@ every lemma matched.
    word after it, `Ν`, `Δ`, `Ξ`, `δα` → `ℵ`, `δας.8)` → `ℵᶜ·ᵃ)`; `(Π4}0`,
    `(Πα`, `(η40` → `(hab`; `πιρ`, `πιβ` → `ᵐᵍ`; `Ξρευβου`, `Βαρειβου` →
    `superscr`; `Χ'` → `※`; `[510]` → `[sic]`; `Ισλ` → `Ι̅σ̅λ̅`; `ογη`,
-   `ομη` → `om`; in vol. I
+   `ομη` → `om`; (wave 3) `οἵ`, `οὶ`, `οὔ`, `ΟἹ` → `om`, `Ἐκαι` → `+ και`,
+   `ΒΡ` → `Bᵇ` (with `Α` before `Ρ`, `Bᵃᵇ`), `Αι` → `A*`, `ΒΙΑ` → `B*A`,
+   `Αϑ` → `Aᵃ`, `Ο]5`/`ΟΙ5`/`Ο15` → `bis`, `κε` → `κ̅ε̅`, `25` → `2°` before
+   a siglum, a second `]` in a note (`AF]`) → `AF |`, and in Genesis `1)`,
+   `O` → `D`; in vol. I
    where the leaf collates F and not E (Exodus to Joshua 12:12) `Ε'`, `Ει`,
    `ΕΠ`, `K` → `F` and `AE`, `AK`, `ΔΕ` → `AF` (`ΒΑΡΑΤ`, `ΒΕΡΑΕ` →
    `BᵃᵇAF`), where it collates E and not
@@ -796,10 +861,14 @@ dropped. Ruth: 598 of 2283 characters (26.2%)
 raw, 141 (6.2%) cleaned (the cleanup was fitted on Ruth, then on wave 1's
 68 leaves of Genesis to Joshua: 31.9% raw, 20.9% cleaned before, 14.5%
 after; then on wave 2's 64 leaves: 15.4% cleaned before, 14.3% after, on
-the 60 that were done before; the test leaves measure it out of sample:
-see #218). The band suggested is the band kept (within 30 pixels) on 132
-of wave 1 and 2's 135 leaves; on the other three the band set by hand is
-off, not the suggestion.
+the 60 that were done before; then on wave 3's 68 leaves: 28.9% raw,
+11.9% cleaned before, 11.2% after, on the 67 done before; the test leaves
+measure it out of sample: see #218). The band suggested is the band kept
+(within 30 pixels on every edge) on 176 of waves 1-3's 205 leaves (173
+before round 4, which keeps a short last line in: lev 245, gen 65, josh
+482 had lost theirs); of the other 29, 25 are wave 1's bands set by hand
+wide enough to take in the margin siglum, and on the last four (gen 36 and
+92, lev 227, josh 465) the band set by hand is off, not the suggestion.
 
 ## License
 

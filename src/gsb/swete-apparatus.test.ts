@@ -353,7 +353,7 @@ describe("what wave 1 found (#218)", () => {
       "σου",
     ]);
     expect(note("2:3 {θῖβιν} θειβ...F")[0].readings[0]).toMatchObject({
-      words: ["θειβ", "..."],
+      words: ["θειβ..."],
       witnesses: ["F"],
     });
   });
@@ -649,5 +649,213 @@ describe("normalizeOcr, wave 2's misreadings", () => {
       "5 οσαβ] ας ℵ | εαν] αν ℵ (om ℵᶜ·ᵃ)"
     );
     expect(normalizeOcr(raw, { ef: "F" }).text).not.toMatch(/ℵ/u);
+  });
+});
+
+describe("what wave 3 found (#218)", () => {
+  const note = (line: string) => {
+    const f = parse(line + "\n");
+    expect(f.problems).toEqual([]);
+    return f.lines[0].notes;
+  };
+  const kinds = (verse: string, line: string) =>
+    apparatusRows(
+      "gen",
+      [[56, parse(line + "\n")]],
+      new Map([[line.split(" ")[0], verse]])
+    ).rows.map((r) => `${r[7]} ${r[9]} ${r[10]}`);
+  it("ends a spaced superscript where a siglum begins (deut 402, num 312, josh 473, 478)", () => {
+    const wits = (s: string) =>
+      note(`1:1 εν] ${s}`).flatMap((n) => n.readings.flatMap((r) => r.witnesses));
+    expect(wits("+ και Bᵃᵇ ᵐᵍAF")).toEqual(["Bᵃᵇ ᵐᵍ", "A", "F"]);
+    expect(wits("+ και Bᵃ ᵐᵍAF")).toEqual(["Bᵃ ᵐᵍ", "A", "F"]);
+    expect(wits("γνωση Bᵃᵇ ⁽ᵛⁱᵈ⁾AF")).toEqual(["Bᵃᵇ ⁽ᵛⁱᵈ⁾", "A", "F"]);
+    expect(wits("+ και Bᵃ ᵐᵍ ⁱⁿᶠA")).toEqual(["Bᵃ ᵐᵍ ⁱⁿᶠ", "A"]);
+    expect(wits("om B* (hab Bᵃᵇ ⁽ᵐᵍ⁾AF)")).toEqual(["B*", "Bᵃᵇ ⁽ᵐᵍ⁾", "A", "F"]);
+    expect(wits("om B* (hab Bᵃᵇ ᵐᵍAF)")).toEqual(["B*", "Bᵃᵇ ᵐᵍ", "A", "F"]);
+  });
+  it("reads a word then pr or + with no ] (lev 11:31)", () => {
+    expect(kinds("ταῦτα ἀκάθαρτα", "11:31 ταυτα pr και Aᵇ")).toEqual(["1 Aᵇ addition"]);
+    expect(kinds("ταῦτα ἀκάθαρτα", "11:31 {ταῦτα} pr και Aᵇ")).toEqual(["1 Aᵇ addition"]);
+  });
+  it("reads bis in a lemma, a two-point gap and a siglum set close to dots (josh 474, 484; lev 244)", () => {
+    expect(kinds("Λεβνα καὶ Λεβνα", "10:29 Λεβνα bis] Λεβμνα A")).toEqual([
+      "1 A substitution",
+      "3 A substitution",
+    ]);
+    expect(matchLemma(["Βαλα", "..Ερωμωθ"], words("Βαλα καὶ Ερωμωθ καὶ"))).toEqual({
+      spans: [[1, 3]],
+    });
+    expect(note("13:26 {ἐν} εν B* (εν τω αυγ..Bᵃ)")[0].readings[1]).toMatchObject({
+      words: ["εν", "τω", "αυγ.."],
+      witnesses: ["Bᵃ"],
+    });
+    expect(note("13:55 εστιν] ε...F")[0].readings[0]).toMatchObject({
+      words: ["ε..."],
+      witnesses: ["F"],
+    });
+  });
+  it("keeps a quoted remark whole, straight or curly (exod 12:37)", () => {
+    for (const q of ['"εις saltem ει"', "“εις saltem ει”"])
+      expect(note(`12:37 εις 1°] ${q} sup ras B¹?`)[0].readings[0]).toEqual({
+        op: "",
+        words: [],
+        witnesses: ["B¹?"],
+        marks: [q, "sup", "ras"],
+      });
+  });
+  it("gives a remark after a siglum to it, and a spelling before sigla to them (num 313, 315; josh 476)", () => {
+    const by = (line: string) =>
+      note(line)[0].readings.map(
+        (r) => `${r.witnesses.join(",")}:${r.words.join(" ")}:${r.marks.join(" ")}`
+      );
+    expect(by("10:2 σεαυτω 2°] αυτας Bᵃᵇ (sup ras) AF")).toEqual([
+      "Bᵃᵇ:αυτας:(sup ras)",
+      "A,F:αυτας:",
+    ]);
+    expect(by("12:4 Κυριος] + παραχρημα Bᵃᵇ (superscr) AF")).toEqual([
+      "Bᵃᵇ:παραχρημα:(superscr)",
+      "A,F:παραχρημα:",
+    ]);
+    expect(by("17:13 {μαχαίρας} μαχαιρας B* (η sup ras) AF")).toEqual([
+      "B*:μαχαιρας:(η sup ras)",
+      "A,F:μαχαιρας:",
+    ]);
+    expect(by("13:21 εαρος BᵃᵇA] αερος B* Fᵛⁱᵈ (.ερος)")).toEqual([
+      "B*:αερος:",
+      "Fᵛⁱᵈ:αερος:(.ερος)",
+    ]);
+    expect(by("13:20 ατειχισταις] ατειχιστοις Bᵃᵇ et (ατιχ.) AF")).toEqual([
+      "Bᵃᵇ:ατειχιστοις:",
+      "A,F:ατειχιστοις:(ατιχ.)",
+    ]);
+    expect(by("11:12 βασιλεων B*] βασιλειων B?A (βασιλιω̄) F")).toEqual([
+      "B?,A:βασιλειων:",
+      "F:βασιλιω̄:",
+    ]);
+    // a parenthesized reading with its own sigla is unchanged: Q* reads πολις
+    expect(by("14:17 {πόλεις} πολις ℵ* (-λεις ℵᶜ·ᵇ) Q*")).toEqual(["ℵ*,Q*:πολις:", "ℵᶜ·ᵇ:-λεις:"]);
+  });
+  it("keeps a group with sigla inside an addition on the addition (josh 474, deut 400)", () => {
+    expect(
+      kinds(
+        "τῷ βασιλεῖ αὐτῆς",
+        "10:39 τω βασ. αυτης] + καθαπερ εποιησαν τη Λεβμνα (Λεμνα F) και τω βασιλει αυτης AF"
+      )
+    ).toEqual(["1-3 A addition", "1-3 F addition"]);
+    const [n] = note(
+      "12:6 και τας ομολ. υμων] + και τας θυσιας υμων (om F* hab F¹ ᵐᵍ) και τας απαρχας υμων F"
+    );
+    expect(n.readings).toHaveLength(1);
+    expect(n.readings[0].marks).toEqual(["(om F* hab F¹ ᵐᵍ)"]);
+  });
+  it("gives a hab witness the words, and a remark in the lemma the whole lemma (exod 14:25, deut 14:20)", () => {
+    const v = "περὶ αὐτῶν τοὺς Αἰγυπτίους";
+    expect(
+      kinds(v, "14:25 περι αυτων τους Αιγ.] τους Αιγ. περι αυτων A (om περι αυτων A* hab Aᵃᵐᵍ)")
+    ).toEqual(["1-4 A transposition", "1-4 A* omission", "1-4 Aᵃᵐᵍ agrees"]);
+    expect(kinds("τῷ θεῷ σου", "14:20 τω θεω σου (in mg et sup ras Aᵃ)] + και A")).toEqual([
+      "1-3 A addition",
+      "1-3 Aᵃ agrees",
+    ]);
+  });
+  it("reads bis scr, aliq deesse ind and a printed point as their own kinds", () => {
+    expect(kinds("γῆς", "6:15 {γῆς} γης bis scr F")).toEqual(["1 F remark"]);
+    expect(kinds("ὅτι δέ", "18:29 om δε D (aliq deesse ind 𝐷ᵃ?) E")).toEqual([
+      "2 D omission",
+      "2 E omission",
+      "2 𝐷ᵃ? remark",
+    ]);
+    expect(kinds("ἐντραπήσεται ἑπτὰ", "12:14 {ἐντραπήσεται ἑπτὰ} εντραπησεται·επτα AF")).toEqual([
+      "1-2 A punctuation",
+      "1-2 F punctuation",
+    ]);
+    // our text has the same point: no difference
+    expect(kinds("αὐτοῦ· ἐκεῖ", "14:22 {αὐτοῦ ἐκεῖ} αυτου· εκει AF")).toEqual([
+      "1-2 A agrees",
+      "1-2 F agrees",
+    ]);
+  });
+  it("reads a raised letter in a lemma, a misprinted [, split places and bracketed letters (gen 61-64)", () => {
+    expect(kinds("καθὰ ἐλάλησεν", "19:8 καᶿα] καθο D")).toEqual(["1 D substitution"]);
+    expect(kinds("εἰσεσπάσαντο", "19:10 εισεσπασαντο [επεσπασαντο E")).toEqual([
+      "1 E substitution",
+    ]);
+    expect(kinds("ὅτι ἀδελφή ὅτι", "20:2 om οτι 1° DE : 2°, 𝐷E")).toEqual([
+      "1 D omission",
+      "1 E omission",
+      "3 𝐷 omission",
+      "3 E omission",
+    ]);
+    expect(note("21:4 {τῇ ἡμέρᾳ} [τη ημε]ρα τη [ο]γδ. D")[0].readings[0].words).toEqual([
+      "[τη",
+      "ημε]ρα",
+      "τη",
+      "[ο]γδ.",
+    ]);
+  });
+  it("counts an occurrence after a gap's phrase across a range (num 11:20-22)", () => {
+    const v = words("ἐξ Αἰγύπτου καὶ ἀρκέσει αὐτοῖς ἢ συναχθήσεται αὐτοῖς καὶ ἀρκέσει αὐτοῖς");
+    expect(matchLemma(["εξ", "Αιγυπτου...", "αρκεσει", "αυτοις", "2°"], v)).toEqual({
+      spans: [[1, 11]],
+    });
+    // after one word it counts the word (gen 19:2)
+    const w = words("παιδὸς ὑμῶν καὶ καταλύσατε πόδας ὑμῶν ὁδὸν ὑμῶν");
+    expect(matchLemma(["και", "καταλυσατε", "...", "υμων", "2°"], w)).toEqual({ spans: [[3, 6]] });
+  });
+  it("joins a reading cut by a spaced line-end stroke, but not two notes (josh 481)", () => {
+    const ns = note(
+      "13:31 κατα δ. αυτων] κατα δ. αυτων ουτοι ους | κατεκληρ. Μ. sup ras Aᵃ? | εν] om A"
+    );
+    expect(ns).toHaveLength(2);
+    expect(ns[0].readings[0].words).toEqual([
+      "κατα",
+      "δ.",
+      "αυτων",
+      "ουτοι",
+      "ους",
+      "|",
+      "κατεκληρ.",
+      "Μ.",
+    ]);
+  });
+  it("refuses the Three's labels in F's margin (exod 165)", () => {
+    for (const t of ["Ακ.", "Συ.", "Θε."])
+      expect(parse(`15:1 εν] ${t} ενι A\n`).problems.join("\n")).toMatch(/not a Greek manuscript/);
+  });
+});
+
+describe("apparatusBand, wave 3's last lines", () => {
+  const line = (y: number, ...ws: [number, number, string][]): OcrLine => [
+    y,
+    y + 50,
+    ws.map(([x0, x1, t]) => [x0, y, x1, y + 50, t]),
+  ];
+  const full = (y: number, last = "notes"): OcrLine =>
+    line(
+      y,
+      [125, 300, "a"],
+      [400, 600, "b"],
+      [700, 900, "c"],
+      [1000, 1500, "d"],
+      [1600, 1890, last]
+    );
+  const band = (...rest: OcrLine[]) =>
+    apparatusBand(
+      [line(500, [300, 900, "main"]), full(2600), full(2850), ...rest],
+      [[205, 2591, 161, 1915]]
+    );
+  it("keeps a short last line at the notes' left edge (lev 245, gen 65, josh 482)", () => {
+    // lev 245: one short word at the left edge, then the page number
+    expect(band(line(2960, [126, 217, "ηΕ"]), line(3028, [968, 1043, "213"]))?.[1]).toBe(3022);
+    // gen 65: a figure and a word at the left edge, then the signature
+    expect(
+      band(
+        line(2960, [164, 290, "2107"], [310, 441, "του}"]),
+        line(3095, [270, 389, "5ΕΡΤ."], [1013, 1059, "33"])
+      )?.[1]
+    ).toBe(3022);
+    // josh 482: a line of notes ending in BᵃᵇAF read as ΒΕΡΙΑ
+    expect(band(full(2960, "ΒΕΡΙΑ"), line(3129, [1142, 1221, "450"]))?.[1]).toBe(3022);
   });
 });

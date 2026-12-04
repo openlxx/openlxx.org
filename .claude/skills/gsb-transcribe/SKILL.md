@@ -614,7 +614,20 @@ an estimate.
      3°]`; `(item 42, 45)`, `(bis: item 11 bis)`; `πληθῡ|θεντων (2°) B*]`;
      `Ισαακ, Ιακωβ]`; `κακ... αυτους 1°]`; `......`; `[Χ]οδολλα[γομορ]`;
      `adnot σχολ. ...` (kind `remark`); `ℵᶜᵉʳᵗᵉ *`; the same verse on two
-     entry lines. Refs: one note on verses apart is
+     entry lines. Since wave 3 (tooling round 4) also, written as printed
+     with no space added or closed up: a superscript set close to the next
+     siglum (`Bᵃᵇ ᵐᵍAF`, `Bᵃᵇ ⁽ᵛⁱᵈ⁾AF`); a siglum close after dots
+     (`αυγ..Bᵃ`, `ε...F`); a word then `pr`/`+` with no `]` (`ταυτα pr και
+     Aᵇ`); `bis` in a lemma (`Λεβνα bis]`); a two-point gap (`Βαλα
+     ..Ερωμωθ]`); a quoted remark in straight or curly quotes; a
+     parenthesized remark among sigla (`Bᵃᵇ (sup ras) AF`: Bᵃᵇ's; `B?A
+     (βασιλιω̄) F`: F's); `(Λεμνα F)` or `(om F* hab F¹ ᵐᵍ)` inside an
+     addition; `(om ... A* hab Aᵃᵐᵍ)`; `bis scr`, `aliq deesse ind` (kind
+     `remark`); a point only (`αυτου· εκει AF`, kind `punctuation`); `καᶿα`;
+     Swete's `[` misprinted for `]`; `om οτι 1° DE : 2°, 𝐷E`; `[τη ημε]ρα`;
+     a spaced line-end stroke inside a reading (`ους | κατεκληρ.`); a
+     supplied lemma with `2°` after a gap (`{... ἀρκέσει αὐτοῖς 2°}`). None
+     of these needs a flag any more. Refs: one note on verses apart is
      `2:22,24`; a range across chapters `1:29-2:3`; a numeral sign `′`
      matches the page files' `ʹ`.
    - Where Swete prints a reading with no lemma (`Νοομμειν A`), supply the

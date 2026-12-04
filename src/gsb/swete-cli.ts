@@ -1506,7 +1506,7 @@ function cmdApparatusOcr(book: string, leafS: string, coords: string[]): void {
   );
   say(clean.text);
   for (const d of clean.dropped) say(`dropped ${d}: check the first line against the image`);
-  const versions = clean.text.split(/\s+/).filter((t) => NOT_GREEK_WITNESS.test(t));
+  const versions = threeHints(clean.text);
   if (versions.length)
     say(
       `rule 21: ${versions.join(" ")} may be a version or the Three: leave each such citation out of the file and record it with ${SWETE} apparatus flag ${book} ${leaf} LINE TEXT 'dropped: ...'`
@@ -1519,6 +1519,13 @@ function cmdApparatusOcr(book: string, leafS: string, coords: string[]): void {
     `Check the preview (every apparatus line of this book, no page number), read the strips, and write the notes below the header: one line per verse, 1:11 NOTE | NOTE ... (data/sources/swete/README.md, "The apparatus"). To change the band: ${SWETE} apparatus ocr ${book} ${leaf} Y0 Y1 X0 X1`
   );
 }
+
+/** The words of cleaned OCR that may cite a version or the Three (rule 21), `(Ακ.` too. */
+const threeHints = (text: string) =>
+  text
+    .split(/\s+/)
+    .map((t) => t.replace(/^[([]+|[)\]]+$/gu, ""))
+    .filter((t) => NOT_GREEK_WITNESS.test(t));
 
 function cmdApparatusFlag(
   book: string,
@@ -1570,9 +1577,7 @@ function cmdApparatusDone(book: string, leafS: string): void {
   // Rule 21: the OCR showed a version or the Three, and nothing is logged dropped.
   const ocr = apparatusOcrPath(info, leaf);
   const hints = existsSync(ocr)
-    ? normalizeOcr(readText(ocr), ocrOpts(info, leaf))
-        .text.split(/\s+/)
-        .filter((t) => NOT_GREEK_WITNESS.test(t))
+    ? threeHints(normalizeOcr(readText(ocr), ocrOpts(info, leaf)).text)
     : [];
   if (hints.length && droppedText(info, leaf) === "")
     say(
