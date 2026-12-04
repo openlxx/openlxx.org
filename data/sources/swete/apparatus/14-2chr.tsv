@@ -242,3 +242,438 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2chr	7:5	91	8	1	χιλιαδες	7:5	10	χιλιάδες·	A	substitution		χιλιαδας		ok
 2chr	7:5	91	8	1	χιλιαδες	7:5	10	χιλιάδες·	A	addition	+	και βοσκηματων| εκατον και εικοσι χιλιαδας·		ok
 2chr	7:6	91	9	1	αυτων 1°	7:6	7	αὐτῶν	A	substitution		εαυτων		ok
+2chr	7:6	92	1	1	Λευειται	7:6	11	Λευεῖται	Δ	agrees			pro	ok
+2chr	7:6	92	1	1	Λευειται	7:6	11	Λευεῖται	Λ	agrees			pro	ok
+2chr	7:6	92	1	1	Λευειται	7:6	11	Λευεῖται	B* ᵛⁱᵈ	agrees			pro	ok
+2chr	7:6	92	1	1	Λευειται	7:6	11	Λευεῖται	A	substitution		Λευιται		ok
+2chr	7:7	92	2	1	εξεποιει	7:7	31	ἐξεποίει	A	substitution		εποιει		ok
+2chr	7:9	92	3	1	{ἐνκαινισμὸν}	7:9	10	ἐνκαινισμὸν	Bᵃᵇ	substitution		εγκαινισμον		ok
+2chr	7:9	92	3	1	{ἐνκαινισμὸν}	7:9	10	ἐνκαινισμὸν	A	substitution		εγκαινισμον		ok
+2chr	7:9	92	3	2	{ἐποίησεν ἑπτὰ ἡμέρας}	7:9	13-15	ἐποίησεν ἑπτὰ ἡμέρας	A	transposition		επτα| ημερας εποιησεν		ok
+2chr	7:10	92	4	1	εικοστη	7:10	6	εἰκοστῇ	A	substitution		εικαδι		ok
+2chr	7:11	92	5	1	εποιησεν	7:11	15	ἐποίησεν	B?ᵗˣᵗ ᵉᵗ ᵐᵍ	agrees			signa v l prae se fert	ok
+2chr	7:11	92	5	1	εποιησεν	7:11	15	ἐποίησεν	A	substitution		ηθελησεν		ok
+2chr	7:11	92	5	2	{εὐοδώθη}	7:11	29	εὐοδώθη.	Bᵃᵇ	substitution		ευωδωθη		ok
+2chr	7:12	92	6	1	θυσιας	7:12	25	θυσίας.	A	substitution		του θυσιασαι		ok
+2chr	7:13	92	7	1	{συσχῶ}	7:13	2	συσχῶ	A	substitution		συνσχω		ok
+2chr	7:14	92	8	1	{ζητήσωσιν}	7:14	18	ζητήσωσιν	A	substitution		ζητησουσιν		ok
+2chr	7:15	92	9	1	της προσευχης	7:15	12-13	τῆς προσευχῆς	A	substitution		τη προσευχη		ok
+2chr	7:16	92	10	1	εως	7:16	14	ἕως	A	substitution		επ		ok
+2chr	7:17	92	11	1	και τα προσταγματα μου	7:17	19-22	καὶ τὰ προστάγματά μου	A	omission	om	και τα προσταγματα μου		ok
+2chr	7:17	93	1	1	{φυλάξῃ}	7:17	27	φυλάξῃ,	A	substitution		φυλαξης		ok
+2chr	7:18	93	2	1	Ισραηλ	7:18	21	Ἰσραήλ.	A*	substitution		Ι̅λ̅η̅μ̅		ok
+2chr	7:18	93	2	1	Ισραηλ	7:18	21	Ἰσραήλ.	Aᵃ	agrees		Ι̅η̅λ̅	sup ras	ok
+2chr	7:19	93	3	1	{ἐνκαταλίπητε}	7:19	6	ἐνκαταλίπητε	Bᵇ	substitution		εγκαταλιπητε		ok
+2chr	7:19	93	3	1	{ἐνκαταλίπητε}	7:19	6	ἐνκαταλίπητε	A	substitution		εγκαταλειπητε		ok
+2chr	7:20	93	4	1	{ἡγίασα}	7:20	15	ἡγίασα	A	substitution		ηγιακα		ok
+2chr	7:20	93	4	2	εκ	7:20	20	ἐκ	A	substitution		απο		ok
+2chr	7:21	93	5	1	αυτον	7:21	10	αὐτὸν	A	addition	pr	προς		ok
+2chr	7:22	93	6	1	{ἐνκατέλιπον}	7:22	4	ἐνκατέλιπον	Bᵇ	substitution		εγκατελιπον		ok
+2chr	7:22	93	6	1	{ἐνκατέλιπον}	7:22	4	ἐνκατέλιπον	A	substitution		εγκατελειπο̅|		ok
+2chr	7:22	93	6	2	θεον	7:22	6	θεὸν	A	addition	pr	τον		ok
+2chr	7:22	93	6	3	δια τουτο	7:22	26-27	διὰ τοῦτο	A	substitution		δια| το		ok
+2chr	8:1	93	7	1	{οἰκοδόμησεν}	8:1	8	οἰκοδόμησεν	A	substitution		ωκοδομησεν		ok
+2chr	8:1	93	7	2	αυτου	8:1	16	αὐτοῦ,	A	substitution		εαυτου		ok
+2chr	8:2	93	8	1	{Χειρὰμ}	8:2	6	Χειρὰμ	B	substitution		Χε|ραμ		ok
+2chr	8:2	93	8	2	Σαλωμων ωκοδομησεν αυτας	8:2	8-10	Σαλωμών, ᾠκοδόμησεν αὐτὰς	A	omission	om	Σαλωμων ωκοδομησεν αυτας		ok
+2chr	8:3	93	9	1	Βαισωβα	8:3	5	Βαισωβὰ	A	substitution		Αιμαθ’· Σωβα		ok
+2chr	8:4	93	10	1	Θοεδομορ	8:4	4	Θοεδομὸρ	B*	substitution		Θοε|δομησεν την Θοεδομορ	(cum signo perversae lect)	ok
+2chr	8:4	93	10	1	Θοεδομορ	8:4	4	Θοεδομὸρ	Bᵇ	substitution		Θοεδμορ		ok
+2chr	8:4	93	10	1	Θοεδομορ	8:4	4	Θοεδομὸρ	A	substitution		Θεδμορ		ok
+2chr	8:4	93	10	2	ωκοδομησεν 2°	8:4	14	ᾠκοδόμησεν	A	addition	pr	ας		ok
+2chr	8:5	93	11	1	Βαιθωρωμ 1°	8:5	4	Βαιθωρὼμ	B?	agrees		μ	sup ras	ok
+2chr	8:5	93	11	1	Βαιθωρωμ 1°	8:5	4	Βαιθωρὼμ	A	substitution		Βαιθωρων		ok
+2chr	8:5	93	11	2	ανω	8:5	6	ἄνω	A	agrees			seq ras 1 lit (ν ut vid) in	ok
+2chr	8:5	93	11	3	Βαιθωρωμ 2°	8:5	9	Βαιθωρὼμ	A	substitution		Βαιθωρων		ok
+2chr	8:6	93	12	1	{Βαλαά}	8:6	3	Βαλαά,	A	substitution		Βαλαας		ok
+2chr	8:6	93	12	2	πολεις 1° ... πασας τας (2°)	8:6	7-16	πόλεις τὰς ὀχυρὰς αἳ ἦσαν τῷ Σαλωμών, καὶ πάσας τὰς	A*	omission	om	πολεις ... πασας τας	1° (2°)	ok
+2chr	8:6	93	12	2	πολεις 1° ... πασας τας (2°)	8:6	7-16	πόλεις τὰς ὀχυρὰς αἳ ἦσαν τῷ Σαλωμών, καὶ πάσας τὰς	Aᵃ ᵐᵍ	agrees			hab	ok
+2chr	8:6	93	12	3	τας πολεις (3°)	8:6	21-22	τὰς πόλεις	A	addition	pr	πασας		ok
+2chr	8:8	94	1	1	{ἐξωλέθρευσαν}	8:8	14	ἐξωλέθρευσαν	Bᵇ	substitution		εξωλοθρ.		ok
+2chr	8:9	94	2	1	ιδου	8:9	15	ἰδοὺ	A	substitution		αυ|τοι		ok
+2chr	8:9	94	2	2	οι δυνατοι	8:9	21-22	οἱ δυνατοὶ	A	omission	om	οι		ok
+2chr	8:10	94	3	1	προστατων	8:10	5	προστατῶν	A	substitution		προσταγματω̄|		ok
+2chr	8:10	94	3	2	βασιλεως	8:10	6	βασιλέως	A	substitution		τω βασιλει		ok
+2chr	8:11	94	4	1	η γυνη	8:11	20-21	ἡ γυνή	A	omission	om	η		ok
+2chr	8:11	94	4	2	αγιος	8:11	30	ἅγιός	B	substitution		αγρος		ok
+2chr	8:12	94	5	1	θυσιαστηριον	8:12	9	θυσιαστήριον	A	addition	+	κ̅υ̅		ok
+2chr	8:13	94	6	1	τρεις	8:13	25	τρεῖς	A	substitution		τρις·|		ok
+2chr	8:13	94	6	2	εν 6°	8:13	34	ἐν	A	addition	pr	και		ok
+2chr	8:13	94	6	3	εν 7°	8:13	39	ἐν	A	addition	pr	και		ok
+2chr	8:14	94	7	1	{Λευεῖται}	8:14	17	Λευεῖται	A	substitution		Λευιται		ok
+2chr	8:14	94	7	2	επι	8:14	18	ἐπὶ	A	substitution		κατα		ok
+2chr	8:14	94	7	3	{λειτουργεῖν καὶ αἰνεῖν}	8:14	23-25	λειτουργεῖν καὶ αἰνεῖν	A	transposition		αινειν και λειτουργειν		ok
+2chr	8:14	94	7	4	εντολαι	8:14	49	ἐντολαὶ	A	substitution		εντολη		ok
+2chr	8:15	94	8	1	{Λευειτῶν}	8:15	12	Λευειτῶν	A	substitution		Λευιτων		ok
+2chr	8:16	94	9	1	ητοιμασθη	8:16	2	ἡτοιμάσθη	A	substitution		ητοιμασεν		ok
+2chr	8:16	94	9	2	εθεμελιωθη	8:16	9	ἐθεμελιώθη	A	substitution		ετελιωθη	(sic)	ok
+2chr	8:17	94	10	1	γη Ιδ.	8:17	14-15	γῇ Ἰδουμαίᾳ.	A	substitution		τη Ιδ.		ok
+2chr	8:18	94	11	1	ωχετο	8:18	14	ᾤχετο	A	substitution		ωχοντο		ok
+2chr	8:18	94	11	2	{Σωφείρα}	8:18	20	Σωφείρα,	A	substitution		Σωφηρα		ok
+2chr	8:18	94	11	3	{ἔλαβεν}	8:18	22	ἔλαβεν	A	substitution		ελαβον		ok
+2chr	8:18	94	11	4	τα τετρακ.	8:18	24-25	τὰ τετρακόσια	A	omission	om	τα		ok
+2chr	9:2	95	1	1	λογος 2°	9:2	15	λόγος	A	omission	om	λογος	2°	ok
+2chr	9:3	95	2	1	{εἶδεν}	9:3	2	εἶδεν	A	substitution		ιδεν		ok
+2chr	9:3	95	2	2	{οἰκοδόμησεν}	9:3	12	οἰκοδόμησεν,	A	substitution		ωκοδομησεν		ok
+2chr	9:4	95	3	1	αυτων 1°	9:4	16	αὐτῶν	Aᵃ	substitution		αυτου	(ου sup ras seq ras 1 forte lit)	ok
+2chr	9:4	95	3	1	αυτων 1°	9:4	16	αὐτῶν	A*ᵛⁱᵈ	agrees		αυτων		ok
+2chr	9:4	95	3	2	{οἰνοχόων}	9:4	18	οἰνοχόων	A	substitution		οινοχοους		ok
+2chr	9:4	95	3	3	{ἀνέφερεν}	9:4	27	ἀνέφερεν	A	substitution		ανεφερον		ok
+2chr	9:5	95	4	1					Bᶜ	agrees			litt rescr passim nihil tamen ut vid mutavit	no-lemma
+2chr	9:6	95	5	1	προσεθηκας	9:6	25	προσέθηκας	A	addition	pr	και		ok
+2chr	9:8	95	6	1	{θρόνον}	9:8	14	θρόνον	A	substitution		θρονου		ok
+2chr	9:8	95	6	2	κυριω θεω	9:8	19-20	κυρίῳ θεῷ	A	substitution		λαω		ok
+2chr	9:8	95	6	3	αιωνα	9:8	35	αἰῶνα,	A	addition	pr	τον		ok
+2chr	9:8	95	6	4	κριμα	9:8	45	κρίμα	A	substitution		κρισιν		ok
+2chr	9:12	95	7	1	αυτης 2°	9:12	27	αὐτῆς.	A	substitution		εαυτης		ok
+2chr	9:14	95	8	1	των εμπορ.	9:14	7-8	τῶν ἐμπορευομένων	A	omission	om	των		ok
+2chr	9:14	95	8	2	εφερον 1°	9:14	9	ἔφερον,	A	addition	pr	ων		ok
+2chr	9:16	96	1	1	χρυσας	9:16	5	χρυσᾶς,	A	addition	+	τριακοσιων χρυσων ανεφερετο| επι την ασπιδα εκαστην·		ok
+2chr	9:16	96	1	2	δρυμου	9:16	13	δρυμοῦ	A	addition	pr	του		ok
+2chr	9:18	96	2	1	{ἀγκῶνες}	9:18	9	ἀγκῶνες	B*	substitution		ανκωνες		ok
+2chr	9:18	96	2	1	{ἀγκῶνες}	9:18	9	ἀγκῶνες	Bᵇ	agrees		αγκ.		ok
+2chr	9:18	96	2	1	{ἀγκῶνες}	9:18	9	ἀγκῶνες	A	agrees		αγκ.		ok
+2chr	9:19	96	3	1	τη βασιλεια	9:19	18-19	τῇ βασιλείᾳ.	A	omission	om	τη		ok
+2chr	9:20	96	4	1	{κατειλημμένα}	9:20	18	κατειλημμένα·	A	substitution		κατειλημενα		ok
+2chr	9:20	96	4	2	ουκ	9:20	19	οὐκ	A	addition	pr	και		ok
+2chr	9:21	96	5	1	βασιλει 1°	9:21	4	βασιλεῖ	A	addition	+	Σαλωμων		ok
+2chr	9:21	96	5	2	απαξ	9:21	12	ἅπαξ	Aᵃ	agrees		ξ	sup ras	ok
+2chr	9:21	96	5	3	πλοια	9:21	17	πλοῖα	A	substitution		πλοιον		ok
+2chr	9:21	96	5	4	γεμοντα	9:21	22	γέμοντα	A	substitution		γεμον		ok
+2chr	9:23	96	6	1	της 1°	9:23	5	τῆς	A	substitution		τ	periit in	ok
+2chr	9:23	96	6	2	της 2°	9:23	12	τῆς	Aᵃ	agrees		ς	sup ras	ok
+2chr	9:24	96	7	1	{ἔφερον}	9:24	3	ἔφερον	Aᵛⁱᵈ	substitution		εφερεν		ok
+2chr	9:24	96	7	2	ιππους	9:24	18	ἵππους	A	addition	pr	και		ok
+2chr	9:24	96	7	3	ενιαυτον 2°	9:24	24	ἐνιαυτόν.	A	omission	om	ενιαυτον	2°	ok
+2chr	9:25	96	8	1	χιλιαδες 1°	9:25	6	χιλιάδες	A	substitution		μυριαδες		ok
+2chr	9:25	96	8	2	ιπποι	9:25	8	ἵπποι	A	substitution		ιππων		ok
+2chr	9:26	96	9	1	γης	9:26	12	γῆς	A	addition	pr	της		ok
+2chr	9:26	96	9	2	οριων	9:26	16	ὁρίων	A	substitution		οριου		ok
+2chr	9:27	96	10	1	κεδρους	9:27	16	κέδρους	Aᵃ?	agrees		ου	sup ras	ok
+2chr	9:28	96	11	1	{τῶν Σαλωμὼν}	9:28	8-9	τῶν Σαλωμὼν	B?	substitution		τω Σαλ.		ok
+2chr	9:28	96	11	1	{τῶν Σαλωμὼν}	9:28	8-9	τῶν Σαλωμὼν	A	substitution		τω Σαλ.		ok
+2chr	9:29	97	1	1	{Ἀχειὰ}	9:29	23	Ἀχειὰ	A	substitution		Αχια		ok
+2chr	9:29	97	1	2	{Σηλωνείτου}	9:29	25	Σηλωνείτου	A	substitution		Σηλωνιτου		ok
+2chr	9:30	97	2	1	{τεσσεράκοντα}	9:30	9	τεσσεράκοντα	B?	substitution		τεσσαρακ.		ok
+2chr	10:2	97	3	1	ηκουσεν	10:2	4	ἤκουσεν	Aᵃ	agrees		η	sup ras	ok
+2chr	10:2	97	3	2	υιος	10:2	6	υἱὸς	Aᵃ	agrees		ς	sup ras	ok
+2chr	10:2	97	3	3	απο	10:2	14	ἀπὸ	Aᵃ	agrees		απ	sup ras	ok
+2chr	10:2-3	97	4	1	{Ἰεροβοὰμ ἐν Αἰγύπτῳ ... ἐκάλεσεν αὐτόν}	10:2	21-10:3#5	Ἰεροβοὰμ ἐν Αἰγύπτῳ, καὶ ἀπέστρεψεν Ἰεροβοὰμ ἐξ Αἰγύπτου. καὶ ἀπέστειλεν καὶ ἐκάλεσεν αὐτόν·	Aᵃ?	substitution		βοαμ| εν Αιγυπτω και απεστρεψεν Ιεροβοαμ εξ| Αιγυπτου· και απεστειλαν και εκαλεσαν αυτο̅·|	(sic) (sic) sup ras	ok
+2chr	10:2-3	97	4	1	{Ἰεροβοὰμ ἐν Αἰγύπτῳ ... ἐκάλεσεν αὐτόν}	10:2	21-10:3#5	Ἰεροβοὰμ ἐν Αἰγύπτῳ, καὶ ἀπέστρεψεν Ἰεροβοὰμ ἐξ Αἰγύπτου. καὶ ἀπέστειλεν καὶ ἐκάλεσεν αὐτόν·	A*ᵛⁱᵈ	omission	om	και απεστρεψεν ... Αιγυπτου		ok
+2chr	10:3	97	5	1	ηλθον	10:3	13	ἦλθον	A	substitution		Ι̅σ̅λ̅		ok
+2chr	10:3	97	5	2	Ροβοαμ	10:3	15	Ῥοβοὰμ	A	addition	pr	βασιλεα		ok
+2chr	10:4	97	6	1	{δουλείας}	10:4	13	δουλείας	A	substitution		δουλιας		ok
+2chr	10:5	97	7	1	{Πορεύεσθε}	10:5	4	Πορεύεσθε	A	substitution		πορευεσθαι		ok
+2chr	10:5	97	7	2	{ἔρχεσθε}	10:5	9	ἔρχεσθε	A	substitution		ερχεσθαι		ok
+2chr	10:8	97	8	1	{κατέλιπεν}	10:8	2	κατέλιπεν	A	substitution		κατελειπεν		ok
+2chr	10:9	97	9	1	{λόγον τῷ λαῷ τούτῳ}	10:9	9-12	λόγον τῷ λαῷ τούτῳ,	A	transposition		τω λαω| τουτω λογον		ok
+2chr	10:11	97	10	1	ημων	10:11	16	ἡμῶν·	A	substitution		υμων		ok
+2chr	10:11	97	10	2	{μάστιξιν}	10:11	23	μάστιξιν,	B*	substitution		μαστιγξιν	(μαστιξιν BᵇA: item 14)	ok
+2chr	10:13	98	1	1	{ἐνκατέλιπεν}	10:13	7	ἐνκατέλιπεν	Bᵇ	substitution		εγκατελιπεν		ok
+2chr	10:13	98	1	1	{ἐνκατέλιπεν}	10:13	7	ἐνκατέλιπεν	A	substitution		εγκατελειπεν		ok
+2chr	10:14	98	2	1	ημων	10:14	17	ἡμῶν,	Bᵃᵇ	substitution		υμων		ok
+2chr	10:14	98	2	1	ημων	10:14	17	ἡμῶν,	A	substitution		υμων		ok
+2chr	10:14	98	2	2	και εγω (1°)	10:14	18-19	καὶ ἐγὼ	A	substitution		καγω		ok
+2chr	10:14	98	2	3	και 3°	10:14	30	καὶ	A	omission	om	και	3°	ok
+2chr	10:15	98	3	1	Αχεια	10:15	24	Ἀχειὰ	A*	substitution		Χια		ok
+2chr	10:15	98	3	1	Αχεια	10:15	24	Ἀχειὰ	A¹	substitution		Αχια		ok
+2chr	10:15	98	3	2	{Σηλωνείτου}	10:15	26	Σηλωνείτου	A	substitution		Σηλωνιτου		ok
+2chr	10:16	98	4	1	ημων	10:16	19	ἡμῶν	A	substitution		ημιν		ok
+2chr	10:16	98	4	2	εις				A	addition	pr	αποτρεχε		ambiguous
+2chr	10:16	98	4	3	βλεπε	10:16	34	βλέπε	B?	agrees		λ	in ras aliq	ok
+2chr	10:16	98	4	4	και 4°	10:16	39	καὶ	B?	agrees		κ	sup ras	ok
+2chr	10:17	98	5	1	και 2°, 3°	10:17	4	καὶ	A	omission	om	και	2°, 3°	ok
+2chr	10:17	98	5	1	και 2°, 3°	10:17	10	καὶ	A	omission	om	και	2°, 3°	ok
+2chr	10:17	98	5	2	εβασιλευσεν επ αυτων	10:17	11-13	ἐβασίλευσεν ἐπ᾽ αὐτῶν	A	substitution		εβασιλευσαν| εφ εαυτων		ok
+2chr	10:17	98	5	3	Ιεροβοαμ	10:17	14	Ἰεροβοάμ.	A	substitution		τον Ροβοαμ		ok
+2chr	10:18	98	6	1	επ αυτους	10:18	3-4	ἐπ᾽ αὐτοὺς	A	omission	om	επ αυτους		ok
+2chr	10:18	98	6	2	Ροβοαμ	10:18	5	Ῥοβοὰμ	A	addition	pr	ο βασιλευς		ok
+2chr	10:18	98	6	3	Αδωνειραμ	10:18	7	Ἁδωνειρὰμ	A	substitution		Αδωραμ		ok
+2chr	10:18	98	6	4	ελιθοβολ.	10:18	13	ἐλιθοβόλησαν	A	addition	+	αυτον		ok
+2chr	10:18	98	6	5	Ιεροβοαμ	10:18	24	Ἰεροβοὰμ	A	substitution		Ροβοαμ		ok
+2chr	10:18	98	6	6	εις (1°? 2°?)				B?	agrees		ς	in med ras aliq	ambiguous
+2chr	11:1	98	7	1	{χιλιάδες}	11:1	14	χιλιάδες	A	substitution		χιλιαδας		ok
+2chr	11:1	98	7	2	τω Ροβοαμ	11:1	26-27	τῷ Ῥοβοάμ.	A	substitution		εαυτω		ok
+2chr	11:3	98	8	1	παντα	11:3	8	πάντα	A	addition	pr	προς		ok
+2chr	11:3	98	8	2	{Ἰούδαν}	11:3	9	Ἰούδαν	A	substitution		Ιουδα		ok
+2chr	11:4	98	9	1	αναβησεσθε	11:4	5	ἀναβήσεσθε	A	substitution		αναβησεται		ok
+2chr	11:4	98	9	2	και ου	11:4	6-7	καὶ οὐ	A	substitution		ουδε		ok
+2chr	11:4	98	9	3	{πολεμήσετε}	11:4	8	πολεμήσετε	A	substitution		πολεμησεται		ok
+2chr	11:4	98	9	4	{ἀποστρέφετε}	11:4	13	ἀποστρέφετε	A	substitution		αποστραφητε		ok
+2chr	11:4	98	9	5	επηκουσαν	11:4	27	ἐπήκουσαν	A	substitution		υπηκουσαν		ok
+2chr	11:5	99	1	1	εις	11:5	4	εἰς	A	substitution		επι		ok
+2chr	11:6	99	2	1	Βαιθσεεμ	11:6	4	Βαιθσέεμ	B*	agrees				ok
+2chr	11:6	99	2	1	Βαιθσεεμ	11:6	4	Βαιθσέεμ	A	agrees				ok
+2chr	11:6	99	2	1	Βαιθσεεμ	11:6	4	Βαιθσέεμ	Bᵃᵇ	substitution		Βαιθλεεμ		ok
+2chr	11:6	99	2	2	Απαν	11:6	6	Ἀπὰν	Bᵃᵇ	substitution		Αιταν		ok
+2chr	11:6	99	2	2	Απαν	11:6	6	Ἀπὰν	A	substitution		τον Αιτανι		ok
+2chr	11:6	99	2	3	Θεκωε	11:6	8	Θεκῶε,	A	addition	pr	την		ok
+2chr	11:7	99	3	1	Βαιθσουρα	11:7	2	Βαιθσουρὰ	A	addition	pr	την		ok
+2chr	11:7	99	3	2	{Ὀδολάμ}	11:7	8	Ὀδολάμ,	A	substitution		Οδολλαμ		ok
+2chr	11:8	99	4	1	{Μαρεισὰν}	11:8	6	Μαρεισὰν	A	substitution		Μαρισαν		ok
+2chr	11:8	99	4	2	{Ζείβ}	11:8	9	Ζείβ,	A	substitution		Ζειφ		ok
+2chr	11:9	99	5	1	{Ἀδωραὶ}	11:9	3	Ἀδωραὶ	A	substitution		Αδωραιμ		ok
+2chr	11:10	99	6	1	Αλδων	11:10	6	Ἀλδὼν	A	substitution		Αιαλων		ok
+2chr	11:11	99	7	1	τειχηρεις	11:11	4	τειχήρεις,	A	substitution		τειχεσιν		ok
+2chr	11:11	99	7	2	εν	11:11	7	ἐν	A	omission	om	εν		ok
+2chr	11:11	99	7	3	βρωματων	11:11	12	βρωμάτων,	A	substitution		ων	litt perier in	ok
+2chr	11:11-12	99	8	1	{οἶνον κατὰ πόλιν}	11:11	15-11:12#2	οἶνον, κατὰ πόλιν	B	punctuation		οινον κατα πολιν·		ok
+2chr	11:12	99	9	1	κατα πολιν και	11:12	1-3	κατὰ πόλιν καὶ	A	omission	om	κατα πολιν και		ok
+2chr	11:12	99	9	2	θυρεους	11:12	6	θυρεοὺς	A	substitution		θυ	litt perier in	ok
+2chr	11:13	99	10	1	{οἱ Λευεῖται καὶ οἱ ἱερεῖς}	11:13	2-6	οἱ Λευεῖται καὶ οἱ ἱερεῖς	A	substitution		οι ιερεις και οι Λευιται		ok
+2chr	11:14	99	11	1	{ἐνκατέλιπον}	11:14	2	ἐνκατέλιπον	Bᵇ	substitution		εγκατελιπον		ok
+2chr	11:14	99	11	1	{ἐνκατέλιπον}	11:14	2	ἐνκατέλιπον	A	substitution		εγκατελειπον		ok
+2chr	11:14	99	11	2	{Λευεῖται}	11:14	4	Λευεῖται	A	substitution		Λευειτε	(sic)	ok
+2chr	11:14	99	11	3	{Ἰουδὰ}	11:14	13	Ἰουδὰ	A	substitution		Ιουδαν		ok
+2chr	11:14	99	11	4	{ἐξέβαλλεν}	11:14	17	ἐξέβαλλεν	Bᵇ	substitution		εξεβαλεν		ok
+2chr	11:14	99	11	4	{ἐξέβαλλεν}	11:14	17	ἐξέβαλλεν	A	substitution		εξεβαλεν		ok
+2chr	11:14	99	11	5	μη	11:14	24	μὴ	A	addition	pr	του		ok
+2chr	11:14	99	11	6	Κυριω	11:14	26	Κυρίῳ.	A	addition	pr	τω		ok
+2chr	11:16	99	12	1	αυτων 1°	11:16	10	αὐτῶν	A	substitution		εαυτων		ok
+2chr	11:16	99	12	2	Κυριον	11:16	13	Κύριον	A	addition	pr	τον		ok
+2chr	11:16	99	12	3	θεω	11:16	22	θεῷ	A	addition	pr	τω		ok
+2chr	11:17	99	13	1	τον του Σ.	11:17	9-11	τὸν τοῦ Σαλωμὼν	A	substitution		ο του Σ.		ok
+2chr	11:17	99	13	2	εν	11:17	17	ἐν	A	omission	om	εν		ok
+2chr	11:18	99	14	1	{Μολλὰθ}	11:18	7	Μολλὰθ	A	substitution		Μολαθ		ok
+2chr	11:18	99	14	2	Ιεριμουθ	11:18	9	Ἰεριμοὺθ	A	substitution		Ερμουθ		ok
+2chr	11:18	99	14	3	Βαιαν	11:18	12	Βαίαν	Bᵃᵇ ᵛⁱᵈ	substitution		Αβαιαν		ok
+2chr	11:18	99	14	3	Βαιαν	11:18	12	Βαίαν	A	substitution		και Αβιαιαλ		ok
+2chr	11:18	99	14	4	Ελιαν	11:18	14	Ἐλιὰν	A	substitution		Ελιαβ		ok
+2chr	11:19	99	15	1	{ἔτεκεν}	11:19	2	ἔτεκεν	A	substitution		ετεκον		ok
+2chr	11:19	99	15	2	τον Ιαουθ	11:19	5-6	τὸν Ἰαοὺθ	A	omission	om	τον Ιαουθ		ok
+2chr	11:19	99	15	3	Ροολλαμ	11:19	12	Ῥοολλάμ.	A	substitution		Ζαλαμ		ok
+2chr	11:20	99	16	1	{Ἰεθθεὶ}	11:20	17	Ἰεθθεὶ	A	substitution		Ιεθθι		ok
+2chr	11:20	99	16	2	{Ζειζὰ}	11:20	20	Ζειζὰ	A	substitution		Ζιζα		ok
+2chr	11:20	99	16	3	Εμμωθ	11:20	23	Ἐμμώθ.	A	substitution		Σαλημωθ		ok
+2chr	11:21	99	17	1	{Μαάχαν}	11:21	5	Μαάχαν	A	substitution		Μααχα		ok
+2chr	11:21	99	17	2	τριακοντα	11:21	24	τριάκοντα·	A	substitution		εξηκοντα		ok
+2chr	11:22	100	1	1	Αβια	11:22	5	Ἀβιὰ	A	addition	pr	Ροβοαμ’·| τον		ok
+2chr	12:1	100	2	1	{βασιλεία}	12:1	6	βασιλεία	A	substitution		βασιλια		ok
+2chr	12:1	100	2	2	{ἐνκατέλιπεν}	12:1	11	ἐνκατέλιπεν	Bᵇ	substitution		εγκατελιπε		ok
+2chr	12:1	100	2	2	{ἐνκατέλιπεν}	12:1	11	ἐνκατέλιπεν	A	substitution		εγκατελειπεν		ok
+2chr	12:2	100	3	1	Ιερουσαλημ	12:2	15	Ἰερουσαλήμ,	A	substitution		Ι̅σ̅λ̅		ok
+2chr	12:3	100	4	1	{Τρωγλοδύται}	12:3	23	Τρωγλοδύται	B	substitution		Τρωγοδυται		ok
+2chr	12:4	100	5	1	Ιουδα	12:4	10	Ἰούδᾳ·	B?	agrees		ο	in med ras aliq	ok
+2chr	12:4	100	5	2	{ἦλθεν}	12:4	12	ἦλθεν	A	substitution		ηλθον		ok
+2chr	12:5	100	6	1	{Σαμμαίας}	12:5	2	Σαμμαίας	A	substitution		Σαμαιας		ok
+2chr	12:5	100	6	2	{ἐνκατελίπετέ}	12:5	27	ἐνκατελίπετέ	Bᵇ	substitution		εγκατελιπετε		ok
+2chr	12:5	100	6	2	{ἐνκατελίπετέ}	12:5	27	ἐνκατελίπετέ	A	substitution		εγκατελειπατε		ok
+2chr	12:5	100	6	3	{ἐνκαταλείψω}	12:5	30	ἐνκαταλείψω	Bᵇ	substitution		εγκαταλειψω		ok
+2chr	12:5	100	6	3	{ἐνκαταλείψω}	12:5	30	ἐνκαταλείψω	A	substitution		εγκαταλειψω		ok
+2chr	12:6	100	7	1	Ισραηλ	12:6	5	Ἰσραὴλ	A	substitution		Ιουδα		ok
+2chr	12:7	100	8	1	{Σαμμαίαν}	12:7	13	Σαμμαίαν	A	substitution		Σαμαιαν		ok
+2chr	12:7	100	8	2	εν 2°	12:7	33	ἐν	A	substitution		επι		ok
+2chr	12:8	100	9	1	{δουλείαν}	12:8	8	δουλείαν	A	substitution		δουλιαν	(bis)	ok
+2chr	12:8	100	9	1	{δουλείαν}	12:8	12	δουλείαν	A	substitution		δουλιαν	(bis)	ok
+2chr	12:12	100	10	1	οργη	12:12	9	ὀργὴ	A	addition	pr	η		ok
+2chr	12:12	101	1	1	Ιουδα	12:12	20	Ἰούδᾳ	A	addition	pr	τω		ok
+2chr	12:12	101	1	2	αγαθοι	12:12	23	ἀγαθοί.	A	addition	+	και| αρεστοι εν πασιν		ok
+2chr	12:13	101	2	1	{τεσσεράκοντα}	12:13	9	τεσσεράκοντα	Bᵇ	substitution		τεσσαρακ.		ok
+2chr	12:13	101	2	2	υιων	12:13	40	υἱῶν	A	omission	om	υιων		ok
+2chr	12:13	101	2	3	{Ἀμμανεῖτις}	12:13	49	Ἀμμανεῖτις.	A	substitution		Αμμανιτις		ok
+2chr	12:14	101	3	1	αυτου	12:14	10	αὐτοῦ	A	substitution		εαυτου		ok
+2chr	12:14	101	3	2	τον κυριον	12:14	12-13	τὸν κύριον.	A	omission	om	τον		ok
+2chr	12:15	101	4	1	{Σαμμαία}	12:15	15	Σαμμαία	A	substitution		Σαμαια		ok
+2chr	12:15	101	4	2	{Ἀδὼ}	12:15	19	Ἀδὼ	A	substitution		Αδδω		ok
+2chr	12:15	101	4	3	πραξεις	12:15	23	πράξεις	A	addition	pr	αι		ok
+2chr	12:15	101	4	4	τον Ιεροβοαμ	12:15	28-29	τὸν Ἰεροβοὰμ	A	substitution		προς Ι.		ok
+2chr	12:16	101	5	1	αυτου 1°	12:16	9	αὐτοῦ,	A	substitution		εαυτου		ok
+2chr	12:16	101	5	2	και εταφη (2°)	12:16	10-11	καὶ ἐτάφη	A	omission	om	και εταφη	(2°)	ok
+2chr	13:1	101	6	1	Ισραηλ	13:1	11	Ἰσραήλ.	A	substitution		Ιουδαν		ok
+2chr	13:2	101	7	1	{ἔτη τρία}	13:2	1-2	ἔτη τρία	A	transposition		τρια ετη		ok
+2chr	13:3	101	8	1	Αβια	13:3	3	Ἀβιὰ	A	addition	+	τον πολεμον		ok
+2chr	13:3	101	8	2	δυνατοι πολεμισται	13:3	21-22	δυνατοὶ πολεμισταὶ	A	substitution		δυνατων πολεμιστων		ok
+2chr	13:5	101	9	1	{ὑμῖν}	13:5	2	ὑμῖν	A*	substitution		υμι		ok
+2chr	13:5	101	9	1	{ὑμῖν}	13:5	2	ὑμῖν	Aᵃ?	agrees		υμιν		ok
+2chr	13:5	101	9	2	εδωκεν	13:5	9	ἔδωκεν	A	substitution		δεδωκεν		ok
+2chr	13:5	101	9	3	{διαθήκῃ}	13:5	23	διαθήκῃ	A	substitution		διαθηκην		ok
+2chr	13:6	101	10	1	του Δαυειδ	13:6	10-11	τοῦ Δαυεὶδ	A	substitution		τω Δ̅α̅δ̅		ok
+2chr	13:6	101	10	2	ανεστη 2°	13:6	13	ἀνέστη	A	substitution		απεστη		ok
+2chr	13:6	101	10	3	αυτου	13:6	17	αὐτοῦ.	A	substitution		εαυτου		ok
+2chr	13:7	101	11	1	ανεστη	13:7	10	ἀνέστη	A	substitution		αντεστη		ok
+2chr	13:7	101	11	2	τον του Σ.	13:7	13-15	τὸν τοῦ Σαλωμών,	A	substitution		υιον Σ.		ok
+2chr	13:8	101	12	1	χρυσοι	13:8	22	χρυσοῖ	Aᵃ	substitution		πολλοι	(πολλ sup ras)	ok
+2chr	13:9	101	13	1	{ἐξεβάλετε}	13:9	3	ἐξεβάλετε	A	substitution		εξεβαλετο		ok
+2chr	13:9	102	1	1	{Λευείτας}	13:9	12	Λευείτας,	A	substitution		Λευιτ.	(item 10)	ok
+2chr	13:10	102	1	1	{Λευείτας}				A	substitution		Λευιτ.	(item 10)	unmatched
+2chr	13:9	102	1	2	{τῆς γῆς}	13:9	20-21	τῆς γῆς	A	punctuation		της γης·|		ok
+2chr	13:9	102	1	3	πασης	13:9	22	πάσης;	A	substitution		πας		ok
+2chr	13:9	102	1	4	εκ μοσχων	13:9	28-29	ἐκ μόσχων	A	substitution		εξ μοσχοις		ok
+2chr	13:10	102	2	1	{ἐνκατελίπομεν}	13:10	8	ἐνκατελίπομεν,	Bᵇ	substitution		εγκατελιπομεν		ok
+2chr	13:10	102	2	1	{ἐνκατελίπομεν}	13:10	8	ἐνκατελίπομεν,	A	substitution		ενκαταιλειπομεν	(sic)	ok
+2chr	13:10	102	2	2	οι υιοι	13:10	16-17	οἱ υἱοὶ	A	omission	om	οι		ok
+2chr	13:10	102	2	3	εν	13:10	22	ἐν	A	addition	pr	και		ok
+2chr	13:10	102	2	4	αυτων	13:10	25	αὐτῶν·	A	substitution		εαυτων		ok
+2chr	13:11	102	3	1	{ὁλοκαύτωμα}	13:11	4	ὁλοκαύτωμα	A	substitution		ολοκαυτωματα		ok
+2chr	13:11	102	3	2	{προθέσεις}	13:11	12	προθέσεις	A	substitution		προθεσις		ok
+2chr	13:11	102	3	3	και 4°	13:11	19	καὶ	Aᵃ	agrees		κ	sup ras	ok
+2chr	13:11	102	3	4	{ἐνκατελίπετε}	13:11	44	ἐνκατελίπετε	Bᵇ	substitution		εγκατελιπετε		ok
+2chr	13:11	102	3	4	{ἐνκατελίπετε}	13:11	44	ἐνκατελίπετε	A	substitution		εγκατελειπατε		ok
+2chr	13:12	102	4	1	αι σαλπ.	13:12	13-14	αἱ σάλπιγγες	A	omission	om	αι		ok
+2chr	13:12	102	4	2	ημας	13:12	20	ἡμᾶς·	A	substitution		υμας		ok
+2chr	13:12	102	4	3	οι υιοι	13:12	21-22	οἱ υἱοὶ	A	addition	pr	και		ok
+2chr	13:12	102	4	4	{πολεμήσετε}	13:12	25	πολεμήσετε	A	substitution		πολεμησεται		ok
+2chr	13:12	102	4	5	{εὐοδώσεται}	13:12	34	εὐοδώσεται	A	substitution		ευοδω|θησεται		ok
+2chr	13:13	102	5	1	αυτων	13:13	7	αὐτῶν	A	substitution		αυτω		ok
+2chr	13:14	102	6	1	{αὐτοῖς ὁ πόλεμος}	13:14	6-8	αὐτοῖς ὁ πόλεμος	A	transposition		ο πολεμος αυτοις		ok
+2chr	13:14	102	6	2	εκ των εμπροσθεν και	13:14	9-12	ἐκ τῶν ἔμπροσθεν καὶ	A	omission	om	εκ των εμπροσθεν και		ok
+2chr	13:15	102	7	1	ανδρας (α 2° superscr)	13:15	10	ἄνδρας	Bᵃᵇ	agrees				ok
+2chr	13:15	102	7	1	ανδρας (α 2° superscr)	13:15	10	ἄνδρας	A	agrees				ok
+2chr	13:15	102	7	1	ανδρας (α 2° superscr)	13:15	10	ἄνδρας	B*	substitution		ανδρες	cum signo perversae lect	ok
+2chr	13:16	102	8	1	τας χειρας	13:16	14-15	τὰς χεῖρας	A	omission	om	τας		ok
+2chr	13:17	102	9	1	{ἔπεσον}	13:17	13	ἔπεσον	A	substitution		επεσαν		ok
+2chr	13:17	102	9	2	χιλιαδες ανδρες	13:17	18-19	χιλιάδες ἄνδρες	Aᵃ?	agrees		χιλι, ς	2° sup ras	ok
+2chr	13:18	102	10	1	αυτων	13:18	22	αὐτῶν.	A	substitution		εαυτων		ok
+2chr	13:19	102	11	1	{πόλεις}	13:19	10	πόλεις,	B?ᵛⁱᵈ	substitution		πολις		ok
+2chr	13:19	102	11	2	{τὴν Βαιθὴλ}	13:19	11-12	τὴν Βαιθὴλ	A*	substitution		τη Βαιθηλ		ok
+2chr	13:19	102	11	2	{τὴν Βαιθὴλ}	13:19	11-12	τὴν Βαιθὴλ	Aᵃ?	substitution		την̣	B.	ok
+2chr	13:19	102	11	3	Κανα	13:19	19	Κανὰ	A	substitution		Ανα		ok
+2chr	13:19	102	11	4	κωμας 3°	13:19	29	κώμας	A	substitution		θυ|γατερας		ok
+2chr	13:20	102	12	1	ετι	13:20	6	ἔτι	Aᵛⁱᵈ	substitution		επι		ok
+2chr	13:21	103	1	1	{τέσσαρας}	13:21	9	τέσσαρας,	A	substitution		τεσσαρες		ok
+2chr	13:22	103	2	1	{Ἀδώ}	13:22	19	Ἀδώ.	A	substitution		Αδδω		ok
+2chr	14:2	103	3	1	θεου	14:2	10	θεοῦ	A	addition	pr	του		ok
+2chr	14:2	103	3	2	αυτου	14:2	11	αὐτοῦ.	A	substitution		εαυτου		ok
+2chr	14:4	103	4	1	τον κυριον θεον	14:4	6-8	τὸν κύριον θεὸν	A	transposition		κ̅ν̅ τον θ̅ν̅		ok
+2chr	14:4	103	4	2	αυτων	14:4	11	αὐτῶν	A	substitution		εαυτων		ok
+2chr	14:7	103	5	1	ενωπιον	14:7	18	ἐνώπιον	A	substitution		εν ω		ok
+2chr	14:7	103	5	2	{κυριεύσομεν}	14:7	21	κυριεύσομεν·	A	substitution		κυριευομεν		ok
+2chr	14:7	103	5	3	{εὐόδωσεν}	14:7	35	εὐόδωσεν	Bᵃᵇ	substitution		ευωδωσεν		ok
+2chr	14:8	103	6	1	και 5°	14:8	24	καὶ	A	omission	om	και	5°	ok
+2chr	14:8	103	6	2	παντες	14:8	27	πάντες	A	substitution		πεντες		ok
+2chr	14:9	103	7	1	ο Αιθιοψ	14:9	6-7	ὁ Αἰθίοψ	A	omission	om	ο		ok
+2chr	14:9	103	7	2	χιλιασιν	14:9	11	χιλιάσιν	B*	substitution		χειλιαισιν		ok
+2chr	14:9	103	7	2	χιλιασιν	14:9	11	χιλιάσιν	Bᵇ	substitution		χιλιασι		ok
+2chr	14:9	103	7	2	χιλιασιν	14:9	11	χιλιάσιν	A	substitution		χιλιαις χιλιασιν		ok
+2chr	14:9	103	7	3	{καὶ ἦλθεν}	14:9	15-16	καὶ ἦλθεν	A	substitution		και ηλθε̄| και ηλθεν		ok
+2chr	14:9	103	7	4	Μαρισηλ	14:9	18	Μαρισήλ.	A	substitution		Μαρησα		ok
+2chr	14:10	103	8	1	Μαρεισης	14:10	15	Μαρείσης.	A	substitution		Μαρησα		ok
+2chr	14:11	103	9	1	ουκ αδυνατει	14:11	11-12	οὐκ ἀδυνατεῖ	A	substitution		ου δυνατει		ok
+2chr	14:11	103	9	2	πεποιθαμεν	14:11	30	πεποίθαμεν,	Aᵇ	agrees		αμ	sup ras	ok
+2chr	14:11	103	9	3	{ἤλθαμεν}	14:11	36	ἤλθαμεν	A	substitution		ηλθομεν		ok
+2chr	14:12	104	1	1	Αιθιοπας	14:12	5	Αἰθίοπας	B?	agrees		Αι	in ras aliq	ok
+2chr	14:12	104	1	2	Αιθιοπες	14:12	10	Αἰθίοπες,	A	addition	pr	οι		ok
+2chr	14:13	104	2	1	{περιποίησιν}	14:13	18	περιποίησιν,	A	substitution		περιποιησειν		ok
+2chr	14:13	104	2	2	ενωπιον	14:13	21	ἐνώπιον	A	substitution		εναντιον		ok
+2chr	15:1	104	3	1	Ωδηδ	15:1	4	Ὠδήδ,	A	substitution		Αδαδ		ok
+2chr	15:2	104	4	1	αυτων	15:2	5	αὐτῶν	A	substitution		Ασα		ok
+2chr	15:2	104	4	2	εν 1°	15:2	6	ἐν	A	substitution		και		ok
+2chr	15:2	104	4	3	ειπεν	15:2	12	εἶπεν	A	addition	+	ακουσατε μου Ασα και πας Ιουδας και| Βενιαμειν·		ok
+2chr	15:2	104	4	4	ημας	15:2	19	ἡμᾶς	A	substitution		υμας		ok
+2chr	15:2	104	4	5	καταλιπητε	15:2	30	καταλίπητε	A	substitution		εγκαταλειπητε		ok
+2chr	15:2	104	4	6	{ἐνκαταλείψει}	15:2	32	ἐνκαταλείψει	Bᵃᵇ	substitution		εγκαταλειψει		ok
+2chr	15:2	104	4	6	{ἐνκαταλείψει}	15:2	32	ἐνκαταλείψει	A	substitution		εγκαταλειψει	(-ψι)	ok
+2chr	15:3	104	5	1	και 2°	15:3	10	καὶ	A	addition	pr	και ουχ ιε|ρεως υποδεικνυοντος·		ok
+2chr	15:5	104	6	1	και τω εκπορευομενω	15:5	11-13	καὶ τῷ ἐκπορευομένῳ,	A	omission	om	και τω εκπορευομενω		ok
+2chr	15:5	104	6	2	χωρας	15:5	21	χώρας.	A	addition	pr	τας		ok
+2chr	15:6	104	7	1	πολις	15:6	7	πόλις	A	substitution		πολεις		ok
+2chr	15:8	104	8	1	{προφητείαν}	15:8	10	προφητείαν	A	substitution		προφητιαν		ok
+2chr	15:8	104	8	2	Αδαδ	15:8	11	Ἀδὰδ	A	substitution		Αζαριου		ok
+2chr	15:9	104	9	1	{τὸν Ἰούδαν ... ἐν τῷ ἰδεῖν}	15:9	3-31	τὸν Ἰούδαν καὶ Βενιαμεὶν καὶ τοὺς προσηλύτους τοὺς παροικοῦντας μετ᾽ αὐτοῦ ἀπὸ Ἐφράιμ καὶ ἀπὸ Μανασσὴ καὶ ἀπὸ Συμεών, ὅτι προσετέθησαν πρὸς αὐτὸν πολλοὶ τοῦ Ἰσραὴλ ἐν τῷ ἰδεῖν	A?	agrees		τον Ιουδαν ... εν τω ιδειν	rescr	ok
+2chr	15:11	104	10	1	{ἔθυσεν}	15:11	2	ἔθυσεν	A	substitution		εθυσαν		ok
+2chr	15:11	104	10	2	ων	15:11	9	ὧν	A	addition	pr	απο των σκυλων		ok
+2chr	15:11	104	10	3	{ἤνεγκεν}	15:11	10	ἤνεγκεν,	A	substitution		ηνεγκαν		ok
+2chr	15:11	105	1	1	επτακοσιους	15:11	12	ἑπτακοσίους	A	substitution		επτα·| κριους		ok
+2chr	15:11	105	1	2	επτακισχιλια	15:11	15	ἑπτακισχίλια.	A	substitution		επτα χιλιαδας·|		ok
+2chr	15:13	105	2	1	ος	15:13	3	ὃς	A	substitution		ο		ok
+2chr	15:13	105	2	2	απο 2°	15:13	15	ἀπὸ	A	addition	pr	και		ok
+2chr	15:14	105	3	1	{ὤμοσαν}	15:14	2	ὤμοσαν	A	substitution		ωμοσεν		ok
+2chr	15:14	105	3	2	Κυριω	15:14	4	Κυρίῳ	A	addition	pr	τω		ok
+2chr	15:14	105	3	3	σαλπιγξιν	15:14	10	σάλπιγξιν.	A	addition	+	και εν κερατιναις		ok
+2chr	15:15	105	4	1	ψυχης	15:15	12	ψυχῆς	A	addition	+	αυτων		ok
+2chr	15:15	105	4	2	και 2°	15:15	14	καὶ	A	substitution		κα|		ok
+2chr	15:15	105	4	3	{κυκλόθεν}	15:15	27	κυκλόθεν.	B*	substitution		κυκλωθεν		ok
+2chr	15:15	105	4	3	{κυκλόθεν}	15:15	27	κυκλόθεν.	Bᵃᵇ	agrees		κυκλοθεν		ok
+2chr	15:16	105	5	1	μη	15:16	9	μὴ	A	omission	om	μη		ok
+2chr	15:17	105	6	1	απεστησαν	15:17	5	ἀπέστησαν,	A	substitution		εξηρα|		ok
+2chr	15:17	105	6	2	Ισραηλ	15:17	10	Ἰσραήλ·	A	addition	pr	Ιουδα και		ok
+2chr	16:1	105	7	1	μη δουναι	16:1	22-23	μὴ δοῦναι	A	substitution		μηδου· και		ok
+2chr	16:3	105	8	1	σου 1°	16:3	7	σοῦ,	A	addition	pr	ανα μεσον		ok
+2chr	16:4	105	9	1	προς	16:4	10	πρὸς	A	omission	om	προς		ok
+2chr	16:4	105	9	2	Ιω	16:4	23	Ἰὼ	A	substitution		Αιων		ok
+2chr	16:4	105	9	3	Δανω	16:4	26	Δανὼ	A	substitution		Δαν		ok
+2chr	16:4	105	9	4	{Ἀβελμὰν}	16:4	29	Ἀβελμὰν	A	substitution		Αβελμαιν		ok
+2chr	16:4	105	9	5	{Νεφθαλεί}	16:4	34	Νεφθαλεί.	A	substitution		Νεφθαλι		ok
+2chr	16:5	105	10	1	{ἀπέλιπεν}	16:5	7	ἀπέλιπεν	A	substitution		απελειπεν		ok
+2chr	16:5	105	10	2	αυτου	16:5	17	αὐτοῦ.	A	substitution		εαυτου		ok
+2chr	16:6	105	11	1	ελαβεν 1°	16:6	5	ἔλαβεν	A	substitution		ηγαγεν		ok
+2chr	16:7	106	1	1	Αναμει	16:7	7	Ἁναμεὶ	A	substitution		Ανανι		ok
+2chr	16:7	106	1	2	{Ἀσὰ βασιλέα Ἰούδα}	16:7	11-13	Ἀσὰ βασιλέα Ἰούδα	A	transposition		βασ. Ιουδα Ασα		ok
+2chr	16:7	106	1	3	σε 2°	16:7	27	σε	A	omission	om	σε	2°	ok
+2chr	16:7	106	1	4	τουτο	16:7	33	τοῦτο	A	substitution		ου	perier litt in	ok
+2chr	16:8	106	2	1	σε	16:8	21	σε	A	omission	om	σε		ok
+2chr	16:9	106	3	1	επι του	16:9	15-16	ἐπὶ τοῦ	A	omission	om	επι του		ok
+2chr	16:9	106	3	2	ηγν.	16:9	19	ἠγνόηκας	A	addition	pr	και νυν		ok
+2chr	16:10	106	4	1	επι τουτω	16:10	11-12	ἐπὶ τούτῳ·	Bᵃᵇ ᵐᵍ	addition	pr	οτι ωργισθη		ok
+2chr	16:10	106	4	1	επι τουτω	16:10	11-12	ἐπὶ τούτῳ·	A	addition	pr	οτι ωργισθη		ok
+2chr	16:12	106	5	1	αυτου	16:12	12	αὐτοῦ	A	substitution		εαυτου	(bis)	ok
+2chr	16:12	106	5	1	αυτου	16:12	22	αὐτοῦ	A	substitution		εαυτου	(bis)	ok
+2chr	16:12	106	5	2	εζητησεν	16:12	24	ἐζήτησεν	A	substitution		εξεζητησεν		ok
+2chr	16:12	106	5	3	Κυριον	16:12	25	Κύριον	B	substitution		κ̅ς̅		ok
+2chr	16:13	106	6	1	αυτου 1°	16:13	7	αὐτοῦ,	A	substitution		εαυτου		ok
+2chr	16:13	106	6	2	εν τω τριακοστω	16:13	10-12	ἐν τῷ τριακοστῷ	Bᵃᵇ	substitution		τω ενατω ϗ τριακοστω	(in mg et superscr)	ok
+2chr	16:13	106	6	2	εν τω τριακοστω	16:13	10-12	ἐν τῷ τριακοστῷ	A	substitution		εν τω τεσσαρακοστω και ενι		ok
+2chr	16:14	106	7	1	επλησαν	16:14	20	ἔπλησαν	A	substitution		επληρωσαν		ok
+2chr	16:14	106	7	2	σφοδρα	16:14	31	σφόδρα.	A	addition	pr	εως		ok
+2chr	17:3	106	8	1	αυτου	17:3	12	αὐτοῦ	A	substitution		εαυτου	(item 4)	ok
+2chr	17:4	106	8	1	αυτου				A	substitution		εαυτου	(item 4)	ambiguous
+2chr	17:6	106	9	1	και 2°	17:6	8	καὶ	A	addition	+	ετι		ok
+2chr	17:7	107	1	1	{βασιλείας}	17:7	7	βασιλείας	A	substitution		βασιλιας		ok
+2chr	17:7	107	1	2	αυτου 2°	17:7	12	αὐτοῦ	A	substitution		εαυτου		ok
+2chr	17:7	107	1	3	Αβιαν	17:7	19	Ἀβίαν	A	substitution		Αβδιαν		ok
+2chr	17:7	107	1	4	Ζαχαριαν	17:7	21	Ζαχαρίαν	A	addition	pr	τον		ok
+2chr	17:7	107	1	5	Ναθαναηλ	17:7	23	Ναθαναὴλ	A	addition	pr	τον		ok
+2chr	17:7	107	1	6	{Μειχαίαν}	17:7	25	Μειχαίαν,	A	substitution		Μιχαιαν		ok
+2chr	17:8	107	2	1	{Λευεῖται}	17:8	5	Λευεῖται	A	substitution		Λευιται	(bis)	ok
+2chr	17:8	107	2	1	{Λευεῖται}	17:8	21	Λευεῖται·	A	substitution		Λευιται	(bis)	ok
+2chr	17:8	107	2	2	{Σαμούας}	17:8	6	Σαμούας	A	substitution		Σαμουιας		ok
+2chr	17:8	107	2	3	Μανθανιας	17:8	8	Μανθανίας	A	substitution		Ναθανιας		ok
+2chr	17:8	107	2	4	{Ζαβδείας}	17:8	10	Ζαβδείας	A	substitution		Ζαβδιας		ok
+2chr	17:8	107	2	5	{Ἰασειὴλ}	17:8	12	Ἰασειὴλ	A	substitution		Ιασιηλ		ok
+2chr	17:8	107	2	6	{Σαμειραμὼθ}	17:8	14	Σαμειραμὼθ	A	substitution		Σεμιραμωθ		ok
+2chr	17:8	107	2	7	{Τωβαδωβειά}	17:8	20	Τωβαδωβειά,	A	substitution		Τωβαδωνια	(seq ras 1 lit forte ν)	ok
+2chr	17:8	107	2	8	οι μετ	17:8	22-23	οἱ μετ᾽	A	addition	pr	και		ok
+2chr	17:8	107	2	9	{Ἐλεισαμὰ}	17:8	25	Ἐλεισαμὰ	A	substitution		Ελισαμα		ok
+2chr	17:8	107	2	10	{Ἰωρὰν}	17:8	27	Ἰωρὰν	A	substitution		Ιωραμ		ok
+2chr	17:9	107	3	1	{βύβλος}	17:9	8	βύβλος	A	substitution		βιβλος		ok
+2chr	17:10	107	4	1	κυκλω	17:10	11	κύκλῳ	A	addition	pr	ταις		ok
+2chr	17:11	107	5	1	επτακοσ.	17:11	21	ἑπτακοσίους.	A	addition	+	τραγους επτακισχιλιους| επτακοσιους		ok
+2chr	17:13	107	6	1	εγενετο	17:13	4	ἐγένετο	A	addition	+	αυτω		ok
+2chr	17:13	107	6	2	{πολεμισταὶ δυνατοὶ}	17:13	10-11	πολεμισταὶ δυνατοὶ	A	transposition		δυνατοι πολεμισται		ok
+2chr	17:16	107	7	1	{Μασαίας}	17:16	4	Μασαίας	A	agrees		Μασαιας		ok
+2chr	17:16	107	7	2	του Ζαρει	17:16	5-6	τοῦ Ζαρεὶ	A	substitution		ο του Ζαχρι		ok
+2chr	17:17	107	8	1	και 2°	17:17	7	καὶ	A	omission	om	και	2°	ok
+2chr	17:17	107	8	2	{Ἐλειδά}	17:17	8	Ἐλειδά,	A	substitution		Ελιαδα		ok
+2chr	17:18	107	9	1	εκατον	17:18	8	ἑκατὸν	A	omission	om	εκατον		ok
+2chr	17:19	107	10	1	οι λειτ.	17:19	2-3	οἱ λειτουργοῦντες	A	omission	om	οι		ok
+2chr	17:19	107	10	2	{ἔδωκεν}	17:19	8	ἔδωκεν	A	substitution		δεδωκεν		ok
+2chr	18:2	107	11	1	{Σαμάρειαν}	18:2	9	Σαμάρειαν,	A	substitution		Σαμαριαν		ok
+2chr	18:2	107	11	2	{Ῥαμὼθ}	18:2	32	Ῥαμὼθ	A	substitution		Ραμμωθ	(item 3)	ok
+2chr	18:3	107	11	2	{Ῥαμὼθ}	18:3	14	Ῥαμὼθ	A	substitution		Ραμμωθ	(item 3)	ok
+2chr	18:2	107	11	3	{Γαλααδείτιδος}	18:2	34	Γαλααδείτιδος.	A	substitution		Γαλααδιτιδος	(item 3)	ok
+2chr	18:3	107	11	3	{Γαλααδείτιδος}	18:3	16	Γαλααδείτιδος;	A	substitution		Γαλααδιτιδος	(item 3)	ok
+2chr	18:3	108	1	1	μου	18:3	28	μου,	A	substitution		σου		ok
+2chr	18:3	108	1	2	σου 1°	18:3	32	σου	A	substitution		μου		ok
+2chr	18:5	108	2	1	{Ῥαμὼθ}	18:5	16	Ῥαμὼθ	A	substitution		Ραμμωθ		ok
+2chr	18:6	108	3	1	επιζητησομεν	18:6	12	ἐπιζητήσομεν	Aᵇ	agrees		μεν	sup ras	ok
+2chr	18:7	108	4	1	{Μειχαίας}	18:7	36	Μειχαίας	A	substitution		Μιχ.	(item infra ubique)	ok
+2chr	18:7	108	4	2	Ιεμαας	18:7	38	Ἰεμαάς.	A	substitution		Ιεμλα		ok
+2chr	18:8	108	5	1	βασιλευς	18:8	4	βασιλεὺς	A	addition	+	Ι̅σ̅λ̅		ok
+2chr	18:8	108	5	2	{Μειχαίαν}	18:8	10	Μειχαίαν	Bᵇ	substitution		Μιχ.	(item 13, 14, 23, 27)	ok
+2chr	18:13	108	5	2	{Μειχαίαν}				Bᵇ	substitution		Μιχ.	(item 13, 14, 23, 27)	unmatched
+2chr	18:14	108	5	2	{Μειχαίαν}				Bᵇ	substitution		Μιχ.	(item 13, 14, 23, 27)	unmatched
+2chr	18:23	108	5	2	{Μειχαίαν}	18:23	9	Μειχαίαν	Bᵇ	substitution		Μιχ.	(item 13, 14, 23, 27)	ok
+2chr	18:27	108	5	2	{Μειχαίαν}				Bᵇ	substitution		Μιχ.	(item 13, 14, 23, 27)	unmatched
+2chr	18:8	108	5	3	Ιεμαα	18:8	12	Ἰεμαά.	A	substitution		Ιεμλα		ok
+2chr	18:9	108	6	1	{Σαμαρείας}	18:9	22	Σαμαρείας,	A	substitution		Σαμαριας		ok
+2chr	18:10	108	7	1	{Χανάαν}	18:10	6	Χανάαν	A	substitution		Χαναανα		ok
+2chr	18:10	108	7	2	αν	18:10	20	ἂν	A	omission	om	αν		ok
+2chr	18:11	108	8	1	{Ῥαμὼθ}	18:11	10	Ῥαμὼθ	A	substitution		Ραμμωθ		ok
+2chr	18:12	108	9	1	αγαθα 1°	18:12	20	ἀγαθὰ	A¹	agrees		α	3° sup ras	ok
+2chr	18:14	108	10	1	ει πορευθω	18:14	12-13	εἰ πορευθῶ	A	substitution		εισπορευθω		ok
+2chr	18:14	108	10	2	{Ῥαμὼθ}	18:14	15	Ῥαμὼθ	A	substitution		Ραμμωθ		ok
+2chr	18:15	108	11	1	{ὁρκίζω}	18:15	7	ὁρκίζω	A	substitution		ορκισω		ok
+2chr	18:15	108	11	2	{λαλήσῃς}	18:15	11	λαλήσῃς	A	substitution		λαλησεις		ok
+2chr	18:15	108	11	3	{μὲ}	18:15	13	μὲ	A	substitution		εμε		ok
+2chr	18:15	108	11	4	την αληθ.	18:15	15-16	τὴν ἀλήθειαν	A	omission	om	την		ok
+2chr	18:16	108	12	1	{τὸν Ἰσραὴλ διεσπαρμένους}	18:16	4-6	τὸν Ἰσραὴλ διεσπαρμένους	A	transposition		διεσπαρμ. τον Ι̅σ̅λ̅		ok
