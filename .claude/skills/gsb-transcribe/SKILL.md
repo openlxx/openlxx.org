@@ -136,12 +136,19 @@ Read the sheets. For each row decide what the print shows:
 
 ```sh
 # you were right:
-npm run gsb:swete -- decide gen 39 4@97tpd 'image (3x): rough breathing'
-npm run gsb:swete -- decide gen 39 7,9@97tpd \
+npm run gsb:swete -- decide gen 39 4=Ἁβραάμ@97tpd 'image (3x): rough breathing'
+npm run gsb:swete -- decide gen 39 7=εἶπεν,9=λέγων@97tpd \
   'image (3x): acute before capitalized quotation'
 # chosen = what the print has:
-npm run gsb:swete -- decide gen 39 12@97tpd 'image (3x): Γ, not Τ' 'Γενηθήτω'
+npm run gsb:swete -- decide gen 39 12=Τενηθήτω@97tpd 'image (3x): Γ, not Τ' 'Γενηθήτω'
 ```
+
+ROWS names each row **and its word**, `ROW=WORD`: WORD is the `c=` that
+collate printed for the row (or its `chosen=`, for a settled row), exactly,
+punctuation included (`3=κυρίῳ,`). `decide` refuses a row that no longer holds
+that word ("row 3 (line 7) holds καὶ, not ἐποίησεν: the rows changed since you
+read them"): run `collate` again and settle the rows by the numbers, words and
+revision it prints now. A bare row number (`3@97tpd`) is refused too.
 
 The basis names what the image shows for **every** change the row records: where
 both OCRs read `Ἀραβίᾳ:` and you choose `Ἀραβίᾳ·`, "smooth breathing" is not
@@ -157,8 +164,9 @@ collate again.
 `@97tpd` is the **rows revision** the last `collate` printed ("Rows revision
 97tpd"). Every collate after a page edit can renumber the rows; `decide`
 refuses a revision that is no longer current ("rows were renumbered by the
-last collate: list them again ..."), so old row numbers can never settle the
-wrong rows. Settling rows and `flag` do not change the revision.
+last collate: list them again ..."), and the word in `ROW=WORD` catches an old
+row number reused with a fresh revision (1 Kingdoms leaf 600, #110), so old
+row numbers can never settle the wrong rows. Settling rows and `flag` do not change the revision.
 
 When the chosen reading differs from your page file, **edit the page file** to
 match (collate and done refuse a mismatch). If a crop is unclear, zoom further:
@@ -203,7 +211,7 @@ npm run gsb:swete -- flag gen 39 22 'Ἀσσυρίων,' \
 WORD must be on that line as in the page file (punctuation included; `¶` `§`
 and `{...}` markers may be given or left out); `flag` refuses otherwise and
 prints the line's words. To correct a flag row's note later, settle that row
-again with `decide BOOK LEAF N@REV 'new note' WORD` (N its row number in the
+again with `decide BOOK LEAF N=WORD@REV 'new note' WORD` (N its row number in the
 decisions file); do not hand-edit the decisions file.
 
 Never invent text for a hole in the scan; if words are unreadable, stop and
