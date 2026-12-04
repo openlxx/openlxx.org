@@ -23,7 +23,7 @@ describe("suggestions from accepted verses", () => {
       start: 0,
       end: 3,
       key: "καί λέγω ὁ θεός",
-      forms: "καὶ εἶπεν ὁ θεός",
+      forms: "καί εἶπεν ὁ θεός",
     });
     expect(all.at(-1)!.key).toBe("θεός");
   });
