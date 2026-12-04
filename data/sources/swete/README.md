@@ -583,7 +583,8 @@ text's own. `apparatus ocr` writes it from Tesseract's English OCR of the
 margin (a suggestion: ℵ is read S, R or N) or says it could not;
 `apparatus collated BOOK LEAF SIGLA` sets it by hand. A witness whose
 manuscript is not in it, B, or the text's own where B is lacking (A in
-Genesis, 87 in Daniel) is reported: `apparatus done` warns, `apparatus
+Genesis, 87 in Daniel; ℵ alone in Ps 105:27-137:6, where B cited is
+reported too) is reported: `apparatus done` warns, `apparatus
 status` and `make check/data` fail. A leaf without the line (every leaf
 before round 7) is checked for ℵ only, where Sinaiticus does not survive
 (`ALEPH` in `src/gsb/swete-apparatus.ts`: Gen 23:19-24:46, Num
@@ -672,7 +673,12 @@ lemma, `+ X` after it, `om` omits it, plain words replace it. A
 parenthesized group with sigla, `(τις BᵃᵇA)`, gives more readings. A
 superscript naming two hands is two witnesses: the first hand and a
 corrector (`B*ᵇ`, `B*ᵛⁱᵈᶜ`, `B*⁽ᵛⁱᵈ⁾ ᵇ?`) or two doubtful correctors
-(`A¹?ᵃ?`); correctors that agree are one (`Bᵃᵇ`, `Bᵃ?ᵇ`). A verse number
+(`A¹?ᵃ?`); correctors that agree are one (`Bᵃᵇ`, `Bᵃ?ᵇ`). Raised Latin
+words (`ⁱᵃᵐ`, `ᵃⁿᵗᵉ`, `ᵃⁿᵗᵉᵃ`, `ˢᵃˡᵗ`, `ᵛⁱˣ`, `ᶜᵒᵐᵐ`, `ⁿⁱˢⁱ`, ...) and a
+raised parenthesis (`⁽ᵛᵉˡ ᵃ·ᵇ⁾`) are never a hand: they stay in the siglum
+of the hand they qualify, one witness (`ℵⁱᵃᵐ ᵃⁿᵗᵉ ᶜ·ᵃ`, "already before
+c.a"; `ℵ* ᶜᵒᵐᵐ`; `ℵᵃ ⁽ᵛᵉˡ ᵃ·ᵇ⁾`). `(? R)` with no reading is a remark on R,
+doubtful, never agreement. A verse number
 inside a reading (`+ (26) και ...`) is a mark, not the siglum 26.
 
 More that the parser reads (wave 2, #218):

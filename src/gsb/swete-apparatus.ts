@@ -126,9 +126,18 @@ function threeAt(toks: readonly string[], i: number, lemma: readonly string[] = 
   // a margin, the commandments', after `adscr`
   if (toks.slice(0, i).some((x) => ADSCR.test(x))) return false;
   const prev = baseLetters(toks[i - 1] ?? "");
-  if (/^[γλπ]/u.test(t)) return prev === "οι";
+  // (but `οι γ′ στιχοι`, "the three lines", is a numeral: Isa 3:24, round 9)
+  if (/^[γλπ]/u.test(t)) return prev === "οι" && !/^στιχ/u.test(baseLetters(toks[i + 1] ?? ""));
   const three = (s: string) => /^[ασθ][′'ʹ]$/u.test(s);
   const before = ["+", "pr", "om", "hab"].includes(prev) || (GREEK.test(prev) && !three(prev));
+  // (a count after the word it counts, beside another numeral: Ps subscr
+  // `ψαλμοι ρν′ και ιδιογραφος α′ A`, round 9)
+  if (
+    GREEK.test(prev) &&
+    !three(prev) &&
+    toks.some((x, j) => j !== i && NUMERAL.test(x) && !/^[ασθγλπ][′'ʹ]$/u.test(x))
+  )
+    return false;
   const next = toks[i + 1] ?? "";
   const after = GREEK.test(next) && !three(next) && !next.startsWith("(");
   return !(before && after);
@@ -169,6 +178,9 @@ const siglaOf = (lower: boolean): Sigla => {
   };
 };
 
+/** Swete's raised Latin words in a siglum (iam, ante, antea, salt, vix, comm, ...). */
+const RAISED_LATIN = "(?:ⁱᵃᵐ|ᵃⁿᵗᵉᵃ?|ˢᵃˡᵗ|ᵛⁱˣ|ᶜᵒᵐᵐ|ᵗˣᵗ|ᵖᵒˢᵗᵉᵃ|ⁿⁱˢⁱ|ᵉᵗ)(?!\\p{Lm})";
+
 /**
  * One siglum's superscript naming two hands, as two witnesses: the first
  * hand and a corrector (`B*ᵛⁱᵈᶜ` B*ᵛⁱᵈ and Bᶜ, `B*⁽ᵛⁱᵈ⁾ ᵇ?`, `B*?ᵃᵇ`), or
@@ -183,10 +195,22 @@ function hands(s: string): string[] {
   // ᵇ ᵛⁱᵈ`) or a comma (`ℵᶜ·ᵃ,ᶜ·ᵇ`, `ℵᶜ·ᵃ, ᶜ·ᵇ ᵐᵍ ⁱⁿᶠ`); set close they
   // agree and stay one (`Bᵃᵇ`, `B¹ᵇ`)
   // (a comma only before a whole corrector, `ᶜ·ᵇ`: esth 1:12 `ℵᶜ,ᵃ ᵐᵍ` is one)
-  const apart = mods.split(/, ?(?=ᶜ·|[¹²³])| ᵉᵗ (?=[ᵃᵇᶜ¹²³])| (?=[ᵃᵇᶜ¹²³])/u);
+  // (never inside a raised parenthesis, and a comma and a space before any
+  // hand: Isa 28:8 `ℵ¹, ᵃ ⁽ᵛᵉˡ ᵃ·ᵇ⁾, ᶜ·ᵇ` is ℵ¹, ℵᵃ ⁽ᵛᵉˡ ᵃ·ᵇ⁾ and ℵᶜ·ᵇ)
+  // (round 9) Raised Latin words are never a hand: a mark on the hand they
+  // qualify, kept in its siglum (`ℵⁱᵃᵐ ᵃⁿᵗᵉ ᶜ·ᵃ`, "already before c.a",
+  // one witness; `ℵᶜ·ᵃ ᵉᵗ ᵃⁿᵗᵉᵃ`, `ℵ* ᶜᵒᵐᵐ`, `ℵˢᵃˡᵗ ᶜ·ᵃ` one each)
+  const hand = String.raw`(?=[ᵃᵇᶜ¹²³])(?!${RAISED_LATIN})`;
+  const apart = mods.split(
+    new RegExp(
+      String.raw`(?:, ?(?=ᶜ·|[¹²³])|, ${hand}|,? ᵉᵗ (?:${hand}|(?=ⁱᵃᵐ))|(?<!${RAISED_LATIN}) ${hand})(?![^⁽]*⁾)`,
+      "u"
+    )
+  );
   if (apart.length > 1) return apart.flatMap((x) => hands(base + x.replace(/ \?$/u, "?")));
   const two =
-    /^(\*(?:\?|⁽[^⁾]*⁾|ᵛⁱᵈ| )*)([ᵃᵇᶜ¹²³].*)$/u.exec(mods) ?? /^([¹²³]\?)([ᵃᵇᶜ].*)$/u.exec(mods);
+    new RegExp(String.raw`^(\*(?:\?|⁽[^⁾]*⁾|ᵛⁱᵈ| )*)(${hand}.*)$`, "u").exec(mods) ??
+    /^([¹²³]\?)([ᵃᵇᶜ].*)$/u.exec(mods);
   return two ? [base + two[1].trimEnd(), ...hands(base + two[2])] : [s];
 }
 
@@ -239,7 +263,8 @@ function tokens(s: string): string[] {
       );
     if (close && out.length > 0) out.push(`${out.pop() as string} ${close[1]}`);
     const t = close && out.length > 0 ? close[2] : tok;
-    const raised = /^[\p{Lm}⁽⁾¹²³?·*]+$/u.test(t) && /[\p{Lm}⁽¹²³]/u.test(t);
+    // (and a comma after, `ᵃ·ᵇ⁾,`, `ℵ¹ᶠᵒʳᵗ, ᶜ·ᵃ, ᶜ·ᵇ`, round 9)
+    const raised = /^[\p{Lm}⁽⁾¹²³?·*]+,?$/u.test(t) && /[\p{Lm}⁽¹²³]/u.test(t);
     if (out.length > 0 && (raised || (t === "*" && /\p{Lm}$/u.test(out[out.length - 1])))) {
       out.push(`${out.pop() as string} ${t}`);
       continue;
@@ -250,8 +275,16 @@ function tokens(s: string): string[] {
     const lost =
       /^(\p{L}[^.\s]*\.+)((?:[A-Z𝐴-𝑍ℵ]|[0-9]{2,3}).*)$/u.exec(t) ??
       /^(\p{Script=Greek}[^.·\s]*·)((?:[A-Z𝐴-𝑍ℵ]|[0-9]{2,3}).*)$/u.exec(t);
+    // (sigla, then `+` set close, Isa 32:14 `QΓ+ποιμνιων`, `ℵᶜ·ᵇ+ παντα`, round 9)
+    const plus = /^([^+]+)(\+(?:\p{Script=Greek}.*)?)$/u.exec(t);
     if (lost && siglaRx(false).test(lost[2])) out.push(lost[1], lost[2]);
-    else if (/^[("“‘[]/u.test(t) || /^(?:\p{L}[^.…]*(?:\.{3,}|…)|(?:\.+|…)[^.…]+\.?)$/u.test(t))
+    else if (plus && siglaRx(false).test(plus[1])) out.push(plus[1], plus[2]);
+    // (restored letters starting a gap, `[επακου]σατε...παλιν`, split too,
+    // Isa 8:9, round 9)
+    else if (
+      /^[("“‘]|^\[(?![^\]\s]*\]\p{L})/u.test(t) ||
+      /^(?:\p{L}[^.…]*(?:\.{3,}|…)|(?:\.+|…)[^.…]+\.?)$/u.test(t)
+    )
       out.push(t);
     else out.push(...t.split(/(\.{3,}|…)/u).filter((x) => x !== ""));
   }
@@ -1141,7 +1174,11 @@ function strokeLemma(s: string, sg: Sigla): string {
 
 /** Parse one entry line's notes (the text after its ref). */
 function parseNotes(text: string, where: string, problems: string[], sg: Sigla): Note[] {
-  const ps = pieces(bracketParen(closeRaised(text)), sg);
+  // Swete's `[` and a space misprinted for the stroke (Isa 58:3 `ιδες ℵ [
+  // ουκ εγνως] ου προσεσχες A`; never `[επακου]σατε`, which opens a word),
+  // round 9
+  const stroked = text.replace(/(^|\s)\[ (?=\S)/gu, (_, a: string) => (a === "" ? "" : " | "));
+  const ps = pieces(bracketParen(closeRaised(stroked)), sg);
   return ps.flatMap((raw, i): Note[] => {
     const local: string[] = [];
     const notes = parseNote(raw, `${where} note ${i + 1}`, local, sg);
@@ -1235,19 +1272,46 @@ function parseNote(raw: string, at: string, problems: string[], sg: Sigla): Note
           problems.push(`${at}: a Stich count with no siglum: ${r.words[0]}`);
       return [{ lemma: [], ours: false, lemmaWitnesses: [], readings: rs }];
     }
-    if (s.startsWith("["))
+    // (only a note wholly in brackets: `[επακου]σατε...παλιν 1°] pr obelos
+    // Bᵃ` is Swete's restored letters in a lemma, Isa 8:9, round 9)
+    if (s.startsWith("[") && [-1, s.length - 2].includes(lemmaEnd(s.slice(1))))
       problems.push(
         `${at}: a bracketed note (${s}): write it without the brackets and flag it 'ambiguous: format: ...'`
       );
     const ours = /^\{([^}]+)\}\s*(.*)$/.exec(s);
     if (ours) {
       if (lemmaEnd(ours[2]) >= 0) problems.push(`${at}: a supplied {lemma} with a printed lemma]`);
+      // (Swete's lemma printed with no `]`, then a spelling in parentheses,
+      // Isa 11:2 `{εὐσεβείας} ευσεβειας (-βιας ℵ)`: the words are the lemma,
+      // round 9)
+      const lw = tokens(ours[1]);
+      const rt = tokens(ours[2]);
+      const restated =
+        rt.length > lw.length &&
+        lw.every((w, j) => bare(w) === bare(rt[j])) &&
+        rt.slice(lw.length).every((t) => /^\(.*\)$/u.test(t) && citesWitness(t, sg));
       return [
         {
           lemma: tokens(ours[1]),
           ours: true,
           lemmaWitnesses: [],
-          readings: readings(omFirst(tokens(ours[2]), sg), at, problems, sg, tokens(ours[1])),
+          readings: readings(
+            omFirst(
+              restated
+                ? tokens(
+                    rt
+                      .slice(lw.length)
+                      .map((t) => t.slice(1, -1))
+                      .join(" ")
+                  )
+                : rt,
+              sg
+            ),
+            at,
+            problems,
+            sg,
+            lw
+          ),
         },
       ];
     }
@@ -1329,6 +1393,19 @@ function parseNote(raw: string, at: string, problems: string[], sg: Sigla): Note
             })),
             ...inner,
           ],
+        },
+      ];
+    }
+    // (a title's prefix with no lemma, Isa 23:1 `tit pr ορασις ιδ′ Qᵐᵍ`: the
+    // reading, marked `tit`, round 9)
+    if (/^tit pr /u.test(s)) {
+      const [r, ...rest] = parseNote(s.slice(4), at, problems, sg)[0].readings;
+      return [
+        {
+          lemma: [],
+          ours: false,
+          lemmaWitnesses: [],
+          readings: [{ ...r, marks: ["tit", ...r.marks] }, ...rest],
         },
       ];
     }
@@ -1465,6 +1542,13 @@ export function alephIn(book: string, from: number, to: number): boolean {
 /** The manuscript of Swete's text where it is not B (Genesis to 46:28: A; Daniel's Seventy: 87). */
 const TEXT_MS: Readonly<Record<string, readonly string[]>> = { gen: ["A"], dan: ["87"] };
 
+/**
+ * The manuscripts of Swete's text at AT (c * 1000 + v): B and `TEXT_MS`;
+ * where B is lacking, Ps 105:27 to 137:6, ℵ alone (round 9).
+ */
+const textMs = (book: string, at: number): readonly string[] =>
+  book === "ps" && at >= 105027 && at <= 137006 ? ["ℵ"] : ["B", ...(TEXT_MS[book] ?? [])];
+
 /** A witness's manuscript: `Bᵃᵇ` B, `ℵᶜ·ᵃ` ℵ, `𝐷ˢⁱˡ` D, `87ᵛⁱᵈ` 87. */
 const manuscript = (w: string) => {
   const m = /^(?:[0-9]{2,3}|.)/u.exec(w)?.[0] ?? "";
@@ -1487,18 +1571,20 @@ const refAt = (ref: string) => {
  */
 export function uncollated(book: string, file: ApparatusFile): string[] {
   const sg = siglaOf(lowerSigla(book));
-  const set =
+  const margin =
     file.collated === null
       ? null
-      : new Set([
-          "B",
-          ...(TEXT_MS[book] ?? []),
-          ...(file.collated === "-" ? [] : sg.split(file.collated).map(manuscript)),
-        ]);
+      : file.collated === "-"
+        ? []
+        : sg.split(file.collated).map(manuscript);
   return file.lines.flatMap((e) => {
     const at = refAt(e.ref);
+    const text = textMs(book, at);
     const ok = (ms: string) =>
-      set !== null ? set.has(ms) : ms !== "ℵ" || alephIn(book, at || 0, at || Infinity);
+      text.includes(ms) ||
+      (margin !== null
+        ? margin.includes(ms)
+        : ms !== "ℵ" || alephIn(book, at || 0, at || Infinity));
     const ws = e.notes.flatMap((n) => [
       ...n.lemmaWitnesses,
       ...n.readings.flatMap((r) => r.witnesses),
@@ -1506,9 +1592,11 @@ export function uncollated(book: string, file: ApparatusFile): string[] {
     // (and ℵ anywhere in the line, in a remark too: `cod ℵ supersunt ...`)
     const all = [...ws.map(manuscript), ...(e.text.includes("ℵ") ? ["ℵ"] : [])];
     return [...new Set(all.filter((ms) => !ok(ms)))].map((ms) =>
-      set !== null
-        ? `line ${e.line} (${e.ref}): ${ms} is not collated on this leaf (# collated ${file.collated}): read the siglum again against the image (an OCR Δ or δ is A, not ℵ), or correct the # collated line: ${e.text}`
-        : `line ${e.line} (${e.ref}): ℵ is not collated here (Sinaiticus does not survive at ${book} ${e.ref}): read the siglum again against the image (an OCR Δ or δ is A), or write the margin siglum in a # collated line: ${e.text}`
+      ms === "B" && !text.includes("B")
+        ? `line ${e.line} (${e.ref}): B is lacking at ${book} ${e.ref} (Swete prints ℵ as his text): read the siglum again against the image: ${e.text}`
+        : margin !== null
+          ? `line ${e.line} (${e.ref}): ${ms} is not collated on this leaf (# collated ${file.collated}): read the siglum again against the image (an OCR Δ or δ is A, not ℵ), or correct the # collated line: ${e.text}`
+          : `line ${e.line} (${e.ref}): ℵ is not collated here (Sinaiticus does not survive at ${book} ${e.ref}): read the siglum again against the image (an OCR Δ or δ is A), or write the margin siglum in a # collated line: ${e.text}`
     );
   });
 }
@@ -1923,7 +2011,11 @@ function kindOf(lemma: readonly string[], given: Reading): Kind {
     twice ||
     r.marks.some(
       (m) =>
-        (REMARK.test(m) || (LACUNA.test(m) && (m !== "inc" || r.words.length === 0))) &&
+        // (`?` alone with no words, `(? R)`: R doubtful, a remark, never
+        // agreement, round 9)
+        (REMARK.test(m) ||
+          (m === "?" && r.words.length === 0) ||
+          (LACUNA.test(m) && (m !== "inc" || r.words.length === 0))) &&
         !(m === "deest" && r.marks.includes("interpunct"))
     ) ||
     // (a quoted remark, `“vid aliq passum esse”`)
