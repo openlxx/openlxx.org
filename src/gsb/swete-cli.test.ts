@@ -224,7 +224,7 @@ describe("gsb-swete apparatus on data/", () => {
     const r = inCopy(() => swete(["apparatus", "batches", "12"]));
     expect([r.code, r.stderr]).toEqual([0, ""]);
     expect(r.stdout).toMatch(/^ruth +570-576 +7 +0 +0 +0 +0$/m);
-    expect(r.stdout).toMatch(/^001 {2}gen [0-9]+-[0-9]+$/m);
+    expect(r.stdout).toMatch(/^001 {2}gen [0-9][0-9,-]*$/m);
     // Obadiah's 3 leaves are one batch; Daniel's alternate leaves are listed.
     expect(r.stdout).toMatch(/^[0-9]{3} {2}obad 69-71$/m);
     expect(r.stdout).toMatch(/^[0-9]{3} {2}dan 526,528,/m);
@@ -258,6 +258,18 @@ describe("gsb-swete apparatus on data/", () => {
     expect(flag("45", "0", "ηθ ικ B", "continued: x").stderr).toContain("leaf 44's file has no");
     expect(flag("45", "1", "ηθ ικ A", "continued: x").code).toBe(1);
     expect(flag("45", "1", "ξο A", "guess: x").code).toBe(1);
+  });
+  it("checks a leaf that will not stamp, writing nothing (apparatus check)", () => {
+    const file = `${SWETE}/apparatus/ruth/v1-0571.txt`;
+    const was = readFileSync(join(root, file), "utf8");
+    writeFileSync(join(root, file), was + "1:22 εν] ενι\n");
+    const r = inCopy(() => swete(["apparatus", "check", "ruth", "571"]));
+    expect(r.code).toBe(1);
+    expect(r.stdout).toMatch(/^ruth\t1:11\t571\t/m);
+    expect(r.stdout).toContain("a reading with no witness: ενι");
+    expect(r.stdout).toMatch(/\(nothing written\)/);
+    expect(readFileSync(join(root, file), "utf8")).toBe(was + "1:22 εν] ενι\n");
+    writeFileSync(join(root, file), was);
   });
   it("answers bad arguments with its usage", () => {
     const r = swete(["apparatus", "nope"]);

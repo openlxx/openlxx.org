@@ -504,6 +504,7 @@ npm run gsb:swete -- apparatus ocr ruth 571     # band, strips, cleaned OCR (pri
 # read box preview and every apparatus-strip-NN.png; write the notes from the
 # OCR, corrected word by word against the image (zoom X0 Y0 X1 Y1 4 where unsure)
 npm run gsb:swete -- apparatus flag ruth 571 3 'εκλαυσᾱ|' 'image (4x): ...'
+npm run gsb:swete -- apparatus check ruth 571    # read-only: rows and failures, writes nothing
 npm run gsb:swete -- apparatus done ruth 571
 npm run gsb:swete -- apparatus rows ruth        # every lemma must match; fix or leave reported
 make gsb/swete/apparatus/status BOOK=ruth
@@ -641,8 +642,19 @@ an estimate.
      lemma of two words apart with its comma (`{μνησθῆτε, ποιήσητε}`);
      `(π..F)`; a stroke inside a reading after a supplied lemma; a raised
      `⁽ᵐᵍ⁾` that closes an outer `(hab ...`; `item 14`, `(ita 9, 17)`,
-     `(item 5, 6, 7, 8)`; `Αλουα.. Θεκουμ]`; a lemma with two gaps. None
-     of these needs a flag any more.
+     `(item 5, 6, 7, 8)`; `Αλουα.. Θεκουμ]`; a lemma with two gaps. Since
+     wave 5 (tooling round 6) also: `(sed 𝐷 ατεκνωθω)`; `αυτου.AF`;
+     `AF|εναντιον]`; `A et (om ...) F`; `non inst η χ. Bᵇ`; an unclosed
+     `(` before ` | `; `Bᵃ ᵛⁱᵈ⁾ᵇA`; `Ισραηλειτιδος 2°, Ισραηλειτης]`;
+     `{αἰῶνα ... μαρτυρίου 2°}`; `(hab Bᵃᵇ ᵐᵍ ⁱⁿᶠF και ... A)`;
+     `[συναγαγειν ?]`; `.α—|ηλ (1°) .α.|λιηλ (2°) F`; `Fᵐᵍ [Μανθαναειν F¹
+     ᵐᵍ]`; `om ετι 1° E] om ...`; `εβδ.τουτου sup ras`; `ου π̅ρ̅ς̅ sup
+     ras`; `pr vv 21—22 F`, `23:24,25 transp ...` and a verse our text
+     lacks (status `verse`). None of these needs a flag any more. Still
+     flag, as before: a lemma printed with no `1°`/`2°` whose word stands
+     twice in the verse (`Κυριω] pr τω` where the verse has τῷ κυρίῳ too)
+     stays `ambiguous` in `rows`; the tools never pick the place (the owner
+     is deciding whether to infer it).
    - **A note printed across two leaves**: write it whole on the leaf
      where it begins (on its verse line there) and leave it out of the
      next leaf's file. On the next leaf, log what that leaf prints of it,
@@ -696,6 +708,14 @@ an estimate.
    printed, flag it `'ambiguous: format: ...'` and say so in your report. Never guess silently and never consult another
    text of the Septuagint, a Hebrew or Latin text, or a translation.
 5. `npm run gsb:swete -- apparatus done BOOK LEAF` until it stamps the leaf.
+   **To test a leaf that will not stamp, or to see what rows a note gives,
+   run `npm run gsb:swete -- apparatus check BOOK LEAF`.** It is the way to
+   test a leaf: read-only, it parses every note it can, prints the leaf's
+   rows (stamped or not) and each note it cannot read with the reason, and
+   writes nothing. **Never edit the print to test** (not even for a moment,
+   to see the other rows): the file says what Swete prints, and a note the
+   parser refuses is kept as printed and flagged `'ambiguous: format:
+   ...'`.
 6. `npm run gsb:swete -- apparatus rows BOOK`. Every `unmatched` or
    `ambiguous` note of your leaves: re-read the lemma against the image (a
    misread lemma, a missing `1°`/`2°`, a supplied lemma in the wrong form).

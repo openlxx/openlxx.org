@@ -1064,3 +1064,184 @@ describe("normalizeOcr, wave 4's misreadings", () => {
     );
   });
 });
+
+describe("what wave 5 found (#218)", () => {
+  const note = (line: string) => {
+    const f = parse(line + "\n");
+    expect(f.problems).toEqual([]);
+    return f.lines[0].notes;
+  };
+  const rows = (verses: Record<string, string>, line: string) =>
+    apparatusRows("num", [[330, parse(line + "\n")]], new Map(Object.entries(verses))).rows;
+  const kinds = (verse: string, line: string) =>
+    rows({ [line.split(" ")[0].split(",")[0]]: verse }, line).map(
+      (r) => `${r[7]} ${r[9]} ${r[10]}`
+    );
+  it("reads a siglum before its reading in a sed remark, and sigla close after a point (gen 27:45, deut 22:26)", () => {
+    expect(
+      kinds("μὴ ἀτεκνωθῶ", "27:45 {ἀτεκνωθῶ} αποτεκνωθω D (απο...ω) (sed 𝐷 ατεκνωθω) κενωθω E")
+    ).toEqual(["2 D substitution", "2 𝐷 agrees", "2 E substitution"]);
+    expect(kinds("τὸν πλησίον", "22:26 πλησιον] + αυτου.AF")).toEqual([
+      "2 A addition",
+      "2 F addition",
+    ]);
+  });
+  it("splits a stroke set close between notes, and gives a remark after et to the siglum after it (exod 27:21, 28:11)", () => {
+    expect(note("27:21 αυτο] αυτον AF|εναντιον] εναντι AF")).toHaveLength(2);
+    const [n] = note("28:11 λιθους] + και θησεις A et (om διαγλυψεις) F");
+    expect(n.readings.map((r) => [r.witnesses, r.marks])).toEqual([
+      [["A"], []],
+      [["F"], ["(om διαγλυψεις)"]],
+    ]);
+  });
+  it("reads a raised parenthesis closing with none open, and an unclosed ( (lev 24:3, deut 22:23)", () => {
+    expect(note("24:3 αυτον B*Fᵛⁱᵈ] αυτο Bᵃ ᵛⁱᵈ⁾ᵇA")[0].readings[0].witnesses).toEqual([
+      "Bᵃ ᵛⁱᵈ⁾ᵇ",
+      "A",
+    ]);
+    expect(
+      kinds(
+        "ἐν πόλει κοιμηθῇ μετ᾽ αὐτῆς",
+        "22:23 om εν πολει A* ᵛⁱᵈ (εν πολει κοιμηθη sup ras Aᵃ | μετ] μεθ A"
+      )
+    ).toEqual(["1-2 A* ᵛⁱᵈ omission", "1-2 Aᵃ agrees", "4 A substitution"]);
+  });
+  it("matches two words apart with a place on the first, and a gap ending in one word (lev 24:10, exod 29:9-10)", () => {
+    const v = words("Ἰσραηλείτιδος, καὶ ἐκ τῆς Ἰσραηλείτιδος καὶ ὁ Ἰσραηλείτης,");
+    expect(matchLemma(["Ισραηλειτιδος", "2°,", "Ισραηλειτης"], v)).toEqual({ spans: [[5, 8]] });
+    const w = words("αἰῶνα· καὶ τῆς σκηνῆς τοῦ μαρτυρίου, καὶ τῆς σκηνῆς τοῦ μαρτυρίου·");
+    expect(matchLemma(["αἰῶνα", "...", "μαρτυρίου", "2°"], w)).toEqual({ spans: [[1, 11]] });
+  });
+  it("takes no abbreviation of another word for a nomen sacrum (num 19:16, lev 24:10)", () => {
+    expect(kinds("ὀστέου ἀνθρωπίνου", "19:16 {ἀνθρωπίνου} ανο̅υ̅ A")).toEqual(["2 A substitution"]);
+    expect(kinds("Ἰσραηλείτιδος", "24:10 Ισραηλειτιδος] Ισραηλιτιδος F")).toEqual([
+      "1 F substitution",
+    ]);
+    expect(kinds("ὁ κύριος", "1:1 κυριος] κ̅ς̅ A")).toEqual(["2 A agrees"]);
+  });
+  it("gives the words after hab to the witness after them (num 19:19)", () => {
+    expect(
+      kinds(
+        "καὶ ἀφαγνισθήσεται τῇ ἡμέρᾳ",
+        "19:19 om και αφαγν. τη ημ. B* (hab Bᵃᵇ ᵐᵍ ⁱⁿᶠF και αφαγν. εν τη ημ. A)"
+      )
+    ).toEqual(["1-4 B* omission", "1-4 Bᵃᵇ ᵐᵍ ⁱⁿᶠ agrees", "1-4 F agrees", "1-4 A addition"]);
+  });
+  it("reads a doubtful restoration, one witness at two places, and a bracket with a witness (num 21:16, 21:19)", () => {
+    expect(
+      note("21:16 om συναγαγε τον λαον A (hab συναγαγ—|[συναγαγειν ?] τον λ. F)")[0].readings[1]
+    ).toEqual({
+      op: "",
+      words: ["συναγαγ—|", "τον", "λ."],
+      witnesses: ["F"],
+      marks: ["hab", "[συναγαγειν ?]"],
+    });
+    expect(
+      kinds("Μαναήλ καὶ Μαναὴλ", "21:19 Μαναηλ (bis)] Νααλιηλ A .α—|ηλ (1°) .α.|λιηλ (2°) F")
+    ).toEqual(["1 A substitution", "3 A substitution", "1 F agrees", "3 F substitution"]);
+    expect(
+      kinds(
+        "καὶ ἀπὸ Μανθαναείν",
+        "21:19 om και απο Μανθ. F* (hab και απο Μανθανεν Fᵐᵍ [Μανθαναειν F¹ ᵐᵍ])"
+      )
+    ).toEqual(["1-3 F* omission", "1-3 Fᵐᵍ agrees", "3 F¹ ᵐᵍ agrees"]);
+  });
+  it("reads letters over an erasure as written there (num 22:4, lev 23:34, gen 31:3)", () => {
+    expect(kinds("πεδίου. καὶ", "22:4 {πεδίου. καὶ} πεδιου· και sup ras Bᵃᵇ")).toEqual([
+      "1-2 Bᵃᵇ agrees",
+    ]);
+    expect(
+      kinds("ἑβδόμου τούτου", "23:34 {ἑβδόμου τούτου} εβδ.τουτου sup ras et in mg F¹")
+    ).toEqual(["1-2 F¹ agrees"]);
+    expect(kinds("τοῦ πατρός", "31:3 του πατρος] ου π̅ρ̅ς̅ sup ras A¹")).toEqual(["1-2 A¹ agrees"]);
+  });
+  it("scopes a Latin remark to its own siglum (lev 21:18)", () => {
+    expect(
+      kinds("χωλὸς ἢ τυφλὸς", "21:18 {χωλὸς ἢ τυφλὸς} τυφλος η χωλος BᵃF non inst η χ. Bᵇ")
+    ).toEqual(["1-3 Bᵃ transposition", "1-3 F transposition", "1-3 Bᵇ remark"]);
+  });
+  it("gives a lost-letter reading of an addition the addition (gen 29:20)", () => {
+    expect(
+      kinds("ἑπτὰ ἔτη", "29:20 επτα ετη] + και ησαν ως ημεραι 𝐷 (...ν ως...ημ....D) E")
+    ).toEqual(["1-2 𝐷 addition", "1-2 E addition", "1-2 D addition"]);
+  });
+  it("reads Swete's ] misprinted for | after an om note (gen 29:35)", () => {
+    expect(kinds("ἔτι τοῦτο", "29:35 om ετι 1° E] om τουτο 1° E")).toEqual([
+      "1 E omission",
+      "2 E omission",
+    ]);
+  });
+  it("reads notes on whole verses and erasures after a word (deut 23:2, 24:20, 23:24; exod 25:30)", () => {
+    const r = (verses: Record<string, string>, line: string) =>
+      rows(verses, line).map((x) => `${x[1]} ${x[9]} ${x[10]} ${x[14]}`);
+    expect(r({ "23:1": "a" }, "23:2 ουκ εισελευσεται Bᵃᵇ ᵐᵍ (om B*F)")).toEqual([
+      "23:2 Bᵃᵇ ᵐᵍ addition verse",
+      "23:2 B* agrees verse",
+      "23:2 F agrees verse",
+    ]);
+    expect(r({ "24:20": "a" }, "24:20 pr vv 21—22 F")).toEqual(["24:20 F addition verse"]);
+    expect(r({ "23:24": "a", "23:25": "b" }, "23:24,25 transp ut vid Aᵃ (sup ras rescr)")).toEqual([
+      "23:24 Aᵃ transposition verse",
+      "23:25 Aᵃ transposition verse",
+    ]);
+    expect(r({ "25:30": "a" }, "25:30 post χρυσιου ras 1 lit A")).toEqual([
+      "25:30 A remark no-lemma",
+    ]);
+  });
+});
+
+describe("normalizeOcr and apparatusBand, wave 5's misreadings", () => {
+  const clean = (raw: string, opts: Parameters<typeof normalizeOcr>[1]) =>
+    normalizeOcr(raw, opts).text;
+  it("maps Genesis's italic 𝐷, E before a stroke or verse, om, pr and a glued +", () => {
+    const g = { ef: "E" as const, italicD: true };
+    expect(clean("30 εχρησαμεθα 7)51}}] 31 om αυτου Και | ταχυ EΞ ο δε] om A", g)).toBe(
+      "30 εχρησαμεθα 𝐷ˢⁱˡ 31 om αυτου E | ταχυ E | ο δε] om A"
+    );
+    const f = { ef: "F" as const };
+    expect(clean("2 τον κυριον] ΟΠ] τον A | οι εν F | γη] ργ λεγων F", f)).toBe(
+      "2 τον κυριον] om τον A | om εν F | γη] pr λεγων F"
+    );
+    expect(clean("4 διδωσιν σοι] Εεν κληρω F | οι υιοι] om A", f)).toBe(
+      "4 διδωσιν σοι] + εν κληρω F | οι υιοι] om A"
+    );
+  });
+  it("maps final ς before ], 2°] as 297, sup ras, superscr spaced, B's correctors", () => {
+    const f = { ef: "F" as const };
+    expect(clean("9 ποιησηΞ] ποιησητε A | σου 297 υμων AF", f)).toBe(
+      "9 ποιησης] ποιησητε A | σου 2°] υμων AF"
+    );
+    expect(clean("5 φου 800 ras A | το] B* (Ξ ρουβου) AF | προσοισεις ΒΕΟΑΕ", f)).toBe(
+      "5 φου sup ras A | το] B* (superscr) AF | προσοισεις BᵃᵇAF"
+    );
+  });
+  it("puts a verse number between neighbors two apart (exod 194)", () => {
+    expect(clean("4 εν υδατι] om εν F ο ενδυσεις] + αυτα A 6 θησεις] om F", { ef: "F" })).toBe(
+      "4 εν υδατι] om εν F 5 ενδυσεις] + αυτα A 6 θησεις] om F"
+    );
+    expect(clean("14 και] om A 16 εν] om F 16 του] om A", { ef: "F" })).toBe(
+      "14 και] om A 15 εν] om F 16 του] om A"
+    );
+  });
+  const line = (y: number, ...ws: [number, number, string][]): OcrLine => [
+    y,
+    y + 50,
+    ws.map(([x0, x1, t]) => [x0, y, x1, y + 50, t]),
+  ];
+  const full = (y: number): OcrLine =>
+    line(
+      y,
+      [225, 300, "a"],
+      [400, 600, "b"],
+      [700, 900, "c"],
+      [1000, 1500, "d"],
+      [1600, 2010, "e"]
+    );
+  it("stops above SEPT. read ΘΕΡΊΤ. and 28] 3.2, not at a figure in the margin (exod 193, deut 419, gen 88)", () => {
+    const band = (...rest: OcrLine[]) =>
+      apparatusBand([full(2600), full(2850), ...rest], [[231, 2400, 221, 1969]]);
+    expect(band(line(3121, [306, 428, "ΘΕΡΊΤ."], [1042, 1109, "τιόι"]))?.[1]).toBe(2912);
+    expect(band(line(3100, [982, 1053, "28]"], [1680, 1787, "3.2"]))?.[1]).toBe(2912);
+    expect(band(line(2590, [144, 214, "1"]))?.[0]).toBe(2588);
+  });
+});

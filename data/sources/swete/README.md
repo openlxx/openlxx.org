@@ -763,6 +763,41 @@ More (wave 4, tooling round 5):
   stroke inside a reading after a supplied lemma no longer splits the note
   (`{οὔσης ἢ ἐπὶ} ουσ... | επι F`).
 
+More (wave 5, tooling round 6):
+
+- a siglum printed before its reading inside a `sed` remark is that
+  reading's (gen 27:45 `(sed 𝐷 ατεκνωθω)`: 𝐷 reads ατεκνωθω), and sigla
+  set close after a single point are sigla (deut 22:26 `+ αυτου.AF`);
+- a stroke set close between a siglum and the next note's word splits the
+  notes (exod 27:21 `αυτον AF|εναντιον]`); a remark between `et` and a
+  siglum is of the sigla after it (exod 28:11 `A et (om διαγλυψεις) F`);
+  Latin after a reading's witnesses, before words with a witness of their
+  own, is that witness's (lev 21:18 `τυφλος η χωλος BᵃF non inst η χ. Bᵇ`,
+  kind `remark`; josh 15:29-32 `(αι A* superscr κ A¹)`: A¹ wrote κ above);
+- a `(` Swete never closes closes before the next ` | ` (deut 22:23 `om
+  εν πολει A* ᵛⁱᵈ (εν πολει κοιμηθη sup ras Aᵃ | ...`); a raised `⁾` with
+  none opening is part of the siglum (`Bᵃ ᵛⁱᵈ⁾ᵇA`);
+- two words apart with the place on the first (lev 24:10 `Ισραηλειτιδος
+  2°, Ισραηλειτης]`); a gap ending in one word and its place where the
+  nearest end is not that place (exod 29:9-10 `{αἰῶνα ... μαρτυρίου 2°}`:
+  every end is counted);
+- in `(hab Bᵃᵇ ᵐᵍ ⁱⁿᶠF και αφαγν. εν τη ημ. A)` (num 19:19) Bᵃᵇ ᵐᵍ ⁱⁿᶠ
+  and F have the lemma and the words are A's (with a word more, an
+  `addition`); one witness at two places (num 21:19 `.α—|ηλ (1°)
+  .α.|λιηλ (2°) F`) gives a row at each; a bracket with a witness among a
+  reading's sigla is a group (`Fᵐᵍ [Μανθαναειν F¹ ᵐᵍ]`); a doubtful
+  restoration set close (`συναγαγ—|[συναγαγειν ?]`) is a remark;
+- Swete's `]` misprinted for `|` after an om note is two notes (gen 29:35
+  `om ετι 1° E] om τουτο 1° E`);
+- what a witness shows of an addition, its letters lost, adds it too (gen
+  29:20 `+ ... 𝐷ˢⁱˡ (...ν αυτου...ο αγαπ....D)`);
+- notes on whole verses have the status `verse` and their own kinds: a
+  verse our text lacks (`23:2 ουκ εισελευσεται ... Bᵃᵇ ᵐᵍ et sup ras Aᵃ
+  (om B*F)`: an `addition`, and `om` there `agrees`), verses added (`pr vv
+  21—22 F`) or put in another order (`23:24,25 transp ut vid Aᵃ`,
+  `transposition`). A note with a lemma on a verse our text lacks stays
+  `no-verse`.
+
 **A note printed across two leaves** (josh 19:2-6, 19:18-21, 19:35-38;
 none in waves 1-3) is written whole on the leaf where it begins, on its
 verse line there, and left out of the next leaf's file. The next leaf logs
@@ -829,7 +864,17 @@ Bᵃ?ᵐᵍ`), a gap in it (`hiat F`, `nonnulla desiderantur`), a note written
 beside (`adscr ...`), words written twice (`γης bis scr F`), a mark that
 something is lacking (`aliq deesse ind 𝐷ᵃ?`), brackets (`uncis incl`),
 fading (`paene evan`) or scraps (`cod ℵ supersunt fragmm tantum
-levissima`).
+levissima`), letters a corrector did not retrace (`non inst`), or an
+erasure after a word (`post χρυσιου ras 1 lit A`; since tooling round 6,
+before which it was `agrees`). Over an erasure the letters written there
+decide, their points with them (`πεδιου· και sup ras Bᵃᵇ` agrees, not
+`punctuation`), with an abbreviation set close (`εβδ.τουτου sup ras`), two
+letters ending our first word before a nomen sacrum (`ου π̅ρ̅ς̅ sup ras`)
+and our next words beside them (`λυγμα| τουτο in mg et sup ras` for
+βδέλυγμα τοῦτο); a reading of our own words where the lemma abbreviates
+them agrees. A nomen sacrum is a word's stem with a case ending of three
+letters at most: `α̅ν̅ο̅υ̅` (ἀνθρώπου) for our ἀνθρωπίνου, or Ισραηλιτιδος
+for Ἰσραηλείτιδος, is a `substitution`.
 Another abbreviation is a variant, not agreement (`Δᾱδ` for Δαυειδ is a
 substitution). A parenthesized reading inside the lemma (`πιειν (πειν B*)
 και φαγειν]`) stands for the lemma words before it, as many as it has
@@ -910,7 +955,9 @@ every lemma matched.
    with `apparatus flag` (BASIS `image:`, `ambiguous:`, `supplied:` for a
    lemma we supply and why that span, `dropped:` for rule 21, or
    `continued:` for the head of a note begun on the leaf before).
-4. `apparatus done BOOK LEAF`, then `apparatus rows BOOK`: settle every
+4. `apparatus check BOOK LEAF` (read-only: the leaf's rows, stamped or
+   not, and why any note fails; writes nothing), `apparatus done BOOK
+   LEAF`, then `apparatus rows BOOK`: settle every
    `unmatched` or `ambiguous` lemma against the image (a misread lemma, a
    missing `2°`) or leave it reported.
 
@@ -930,8 +977,23 @@ the 60 that were done before; then on wave 3's 68 leaves: 28.9% raw,
 11.9% cleaned before, 11.2% after, on the 67 done before; then on wave
 4's 64 leaves done before: 31.3% raw, 14.4% cleaned before, 12.4% after,
 the notes across two leaves counted with the leaf that prints them (Joshua
-17.9% to 11.1%); the test leaves measure it out of sample: see #218). The
-band suggested is the band kept (within 30 pixels on every edge) on 240 of
+17.9% to 11.1%); then on wave 5's 69 leaves: 30.8% raw, 12.2% cleaned
+before, 10.6% after (11.8% from 12.5% on the leaves of waves 1-4), from
+Genesis's italic 𝐷 and 𝐷ˢⁱˡ (`7)5}`, `751]`, `2Ε`), E or F read as a
+word before a stroke or verse number (`Και`, `"α`, `Ια`, `Τα`, `EΞ`), om
+(`ΟΠ]`, `οηΙ`, and `οι`, `ου`, `ουχ` opening a note with no `]`), pr (`ρ`,
+`ργ` after a `]`), `+` glued to the word after a `]` (`Εεν`, `ΕΕκαι`),
+`sup ras` (`800 ras`, `ΞAP ras`), `superscr` spaced (`Ξ ρουβου`), B's
+correctors (`ΒαΡ`, `ΒΑ0`, `BP`, `ΒΕΟΑΕ`), final ς as 9, 5 or Ξ before `]`,
+`297` and `τ9` for 2°] and 1°, `ς:` for ϗ, and a verse number between two
+that are two apart (16 for 15; vol. I's 5 read as ο); and since round 6 E
+is mapped on Genesis leaves that begin before 31:15. The test leaves
+measure it out of sample: see #218). The band suggested is the band kept
+(within 30 pixels on every edge) on 309 of waves 1-5's 339 leaves (306
+before round 6, which keeps a signature read `ΘΕΡΊΤ.`, exod 193, and a
+page number and signature read `28] 3.2`, deut 419, out, and no longer
+stops at a figure in the margin beside the notes, gen 88); wave 5: 69 of
+69. Before, on waves 1-4: 240 of
 waves 1-4's 270 leaves (238 before round 5, which keeps a page number read
 with a mark, `2, ὃ` lev 260 and `“277` deut 409, and specks in the gutter,
 deut 414, out); wave 4: 64 of 65, the last (deut 409) a band set by hand

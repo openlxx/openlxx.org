@@ -164,6 +164,9 @@ Apparatus (the notes at the foot of each leaf; ${ROOT}/README.md, "The apparatus
                                 ...' (LINE 0: TEXT is the end of a note printed at
                                 this leaf's head, written whole on the leaf before);
                                 LINE 0 for the leaf as a whole (a band change)
+  apparatus check BOOK LEAF     read-only: parse every note of the leaf (done or not),
+                                say why any note fails, and print the leaf's rows;
+                                writes nothing (test a leaf that will not stamp)
   apparatus done BOOK LEAF      check the file parses and stamp it done
   apparatus status BOOK         done / wip / missing / FAIL per leaf, notes, and how
                                 much of the OCR was corrected; exit 1 on FAIL
@@ -1644,7 +1647,8 @@ function ocrOpts(info: Info, leaf: number): Parameters<typeof normalizeOcr>[1] {
   const alephI = fragments !== undefined && lo <= fragments[1] && hi >= fragments[0];
   const ef =
     info.book === "gen"
-      ? to < 31
+      ? // (E is collated to 31:15: a leaf whose first verse is before it, wave 5)
+        to < 31 || lo < at(31, 15)
         ? "E"
         : null
       : ["exod", "lev", "num", "deut"].includes(info.book) || (info.book === "josh" && from <= 12)
@@ -1780,15 +1784,38 @@ function cmdApparatusRows(book: string): void {
   const seen = new Set<string>();
   for (const [i, r] of rows.entries()) {
     const key = `${r[2]}:${r[3]}:${r[4]}:${r[1]}`;
-    if (status[i] === "ok" || status[i] === "title" || seen.has(key)) continue;
+    if (status[i] === "ok" || status[i] === "title" || status[i] === "verse" || seen.has(key))
+      continue;
     seen.add(key);
     say(`${status[i]}  ${r[1]} leaf ${r[2]} line ${r[3]} note ${r[4]}: ${r[5] || "(no lemma)"}`);
   }
   const by = (s: Status) => status.filter((x) => x === s).length;
-  const lemmaRows = rows.length - by("no-lemma") - by("title");
+  const lemmaRows = rows.length - by("no-lemma") - by("title") - by("verse");
   say(
-    `${leaves.length} done leaves, ${notes} notes, ${rows.length} rows; lemma matched in ${by("ok")} of ${lemmaRows} rows with a lemma (${lemmaRows ? ((100 * by("ok")) / lemmaRows).toFixed(1) : "0"}%): ${by("unmatched")} unmatched, ${by("ambiguous")} ambiguous, ${by("no-verse")} no such verse; ${by("no-lemma")} rows with no lemma, ${by("title")} title rows`
+    `${leaves.length} done leaves, ${notes} notes, ${rows.length} rows; lemma matched in ${by("ok")} of ${lemmaRows} rows with a lemma (${lemmaRows ? ((100 * by("ok")) / lemmaRows).toFixed(1) : "0"}%): ${by("unmatched")} unmatched, ${by("ambiguous")} ambiguous, ${by("no-verse")} no such verse; ${by("no-lemma")} rows with no lemma, ${by("verse")} on whole verses, ${by("title")} title rows`
   );
+}
+
+/**
+ * A dry run of one leaf, stamped or not: every note the parser reads gives
+ * its rows, a note it cannot read is reported with the reason (and gives
+ * the rows it can, if any). Writes nothing: batch agents test a leaf that
+ * will not stamp with this, never by editing the print.
+ */
+function cmdApparatusCheck(book: string, leafS: string): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const file = loadApparatus(info, leaf);
+  const { verses, common } = sweteVerses(info);
+  const { rows, status } = apparatusRows(book, [[leaf, file]], verses, common);
+  say(ROWS_HEADER);
+  for (const r of rows) say(r.join("\t"));
+  for (const p of file.problems) say(`fail: ${p}`);
+  const off = status.filter((s) => s === "unmatched" || s === "ambiguous" || s === "no-verse");
+  say(
+    `${leafName(info, leaf)}: ${file.lines.length} lines, ${rows.length} rows, ${off.length} not matched, ${file.problems.length} problems (nothing written)${file.problems.length ? `: fix the print reading or flag it 'ambiguous: format: ...'` : file.done ? "" : `; next: ${SWETE} apparatus done ${book} ${leaf}`}`
+  );
+  throw new Exit(file.problems.length > 0 ? 1 : 0);
 }
 
 /**
@@ -1862,6 +1889,7 @@ function cmdApparatus(args: string[]): void {
   const n = r.length;
   if (sub === "ocr" && n >= 2) return cmdApparatusOcr(r[0], r[1], r.slice(2));
   if (sub === "flag" && n === 5) return cmdApparatusFlag(r[0], r[1], r[2], r[3], r[4]);
+  if (sub === "check" && n === 2) return cmdApparatusCheck(r[0], r[1]);
   if (sub === "done" && n === 2) return cmdApparatusDone(r[0], r[1]);
   if (sub === "status" && n === 1) return cmdApparatusStatus(r[0]);
   if (sub === "rows" && n === 1) return cmdApparatusRows(r[0]);
