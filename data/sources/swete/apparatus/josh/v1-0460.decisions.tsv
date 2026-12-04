@@ -3,3 +3,6 @@ josh	theoldtestamenti00unknuoft	460	5	ταυτης· και παρενεβαλο
 josh	theoldtestamenti00unknuoft	460	1	(Μαβδαριτιδι)	ambiguous: format: a parenthesized spelling printed with no siglum after BᵃᵇA; kept as printed, the rows carry it as a mark
 josh	theoldtestamenti00unknuoft	460	10	νυνι Bᵇ (νυνει B*)]	ambiguous: format: lemma witness Bᵇ followed by a parenthesized reading inside the lemma; the parser does not take it, so the note is reported unmatched; kept as printed
 josh	theoldtestamenti00unknuoft	460	9	F¹ᵛⁱᵈᵐᵍᵍ	ambiguous: format: printed F with superscript "1 vid (mgg)"; written F¹ᵛⁱᵈᵐᵍᵍ
+josh	theoldtestamenti00unknuoft	460	5	ταυτης· (10) και παρενεβαλον	image: print restored (#218 tooling round): the verse number (10) kept as printed; the parser reads it as a mark, not a siglum
+josh	theoldtestamenti00unknuoft	460	9	F¹ ᵛⁱᵈ ⁽ᵐᵍᵍ⁾	image: print restored (#218 tooling round): written F¹ ᵛⁱᵈ ⁽ᵐᵍᵍ⁾ as printed, one witness
+josh	theoldtestamenti00unknuoft	460	10	νυνι Bᵇ (νυνει B*)	image: the tools now read lemma witnesses before a parenthesized reading; the lemma matches (#218 tooling round)

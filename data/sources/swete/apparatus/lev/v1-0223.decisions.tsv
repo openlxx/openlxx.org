@@ -1,3 +1,4 @@
 book	scan	leaf	line	text	basis
 lev	theoldtestamenti00unknuoft	223	7	ανοισει[.] F	ambiguous: format: Swete prints a bracketed stop after ανοισει (F punctuates there); no supplied lemma possible beside the bracket, so the printed text is the lemma; rows read it as F agreeing
 lev	theoldtestamenti00unknuoft	223	8	και παν το στεαρ το |επι της κοιλιας ϗ αμφοτε	ambiguous: format: Swete prints the corrector's words with a stroke before επι and the ϗ compendium, ending at αμφοτε (word cut); kept as printed, so rows call Aᵃ a substitution though it is our text
+lev	theoldtestamenti00unknuoft	223	7	{ἀνοίσει} ανοισει[.] F	image: lemma supplied now that brackets parse: F reads ἀνοίσει, with a bracketed stop after it (#218 tooling round)

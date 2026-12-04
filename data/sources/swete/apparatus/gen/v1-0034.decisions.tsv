@@ -7,3 +7,6 @@ gen	theoldtestamenti00unknuoft	34	6	rescr vid Dᵃ	ambiguous: format: a remark o
 gen	theoldtestamenti00unknuoft	34	8	ευλογησεν D	ambiguous: format: printed ευλ[ογησεν] D (letters in brackets lost in D); the parser reads ] as the lemma end, so written without brackets
 gen	theoldtestamenti00unknuoft	34	8	κτηνων και πα A¹ᵐᵍ	ambiguous: format: printed κτηνων [και] πα A¹ᵐᵍ; brackets dropped for the parser; lemma {κτηνῶν καὶ πάσης} supplied
 gen	theoldtestamenti00unknuoft	34	8	πληθυ[νετε ?]	ambiguous: format: printed with bracketed letters and a query; kept as printed
+gen	theoldtestamenti00unknuoft	34	1	και αρχειν...νυκτος 1°]	image: print restored (#218 tooling round): the gap unspaced as printed; the parser splits it off and the lemma matches
+gen	theoldtestamenti00unknuoft	34	8	ευλ[ογησεν] D	image: print restored (#218 tooling round): ευλ[ογησεν] with its brackets as printed
+gen	theoldtestamenti00unknuoft	34	8	κτηνων [και] πα A¹ᵐᵍ	image: print restored (#218 tooling round): [και] with its brackets as printed

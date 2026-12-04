@@ -2,3 +2,4 @@ book	scan	leaf	line	text	basis
 exod	theoldtestamenti00unknuoft	143	4	και απηλθεν απ αυτου	ambiguous: format: printed "+ (26) και απηλθεν ..." with the verse number (26) of the addition (our text has no verse 26); written without (26), which the parser took as the siglum 26
 exod	theoldtestamenti00unknuoft	143	3	αποκτειναυτον	image: printed as one word αποκτειναυτον; no lemma printed, αὐτὸν ἀποκτεῖναι supplied
 exod	theoldtestamenti00unknuoft	143	12	ημι[ν]	image: printed ημι[ν] F (ν bracketed), kept as printed
+exod	theoldtestamenti00unknuoft	143	4	+ (26) και απηλθεν	image: print restored (#218 tooling round): the verse number (26) kept as printed; the parser reads it as a mark, not a siglum

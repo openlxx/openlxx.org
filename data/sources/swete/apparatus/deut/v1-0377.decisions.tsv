@@ -2,3 +2,5 @@ book	scan	leaf	line	text	basis
 deut	theoldtestamenti00unknuoft	377	3	Bᵃᵇᵛⁱᵈ	ambiguous: format: printed Bᵃᵇ⁽ᵛⁱᵈ⁾ with vid in superscript parentheses; the parser refuses ⁽ ⁾, written Bᵃᵇᵛⁱᵈ
 deut	theoldtestamenti00unknuoft	377	4	την γην 2°...Εσεβων sup ras Bᵃᵇ	ambiguous: note printed on 31-32 without ]; lemma supplied as the whole span 31 τὴν γῆν (2°) through 32 Ἑσεβὼν; rows read it as a substitution though B reads our text over an erasure
 deut	theoldtestamenti00unknuoft	377	6	Bᵃᵐᵍᵛⁱᵈ	ambiguous: format: printed Bᵃ⁽ᵐᵍ⁾ᵛⁱᵈ with mg in superscript parentheses; the parser refuses ⁽ ⁾, written Bᵃᵐᵍᵛⁱᵈ
+deut	theoldtestamenti00unknuoft	377	3	Bᵃᵇ⁽ᵛⁱᵈ⁾	image: print restored (#218 tooling round): written Bᵃᵇ⁽ᵛⁱᵈ⁾ as printed; the parser reads superscript parentheses
+deut	theoldtestamenti00unknuoft	377	6	Bᵃ⁽ᵐᵍ⁾ᵛⁱᵈ	image: print restored (#218 tooling round): written Bᵃ⁽ᵐᵍ⁾ᵛⁱᵈ as printed

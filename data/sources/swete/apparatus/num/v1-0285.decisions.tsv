@@ -1,3 +1,5 @@
 book	scan	leaf	line	text	basis
 num	theoldtestamenti00unknuoft	285	1	Bᵃᵇᵐᵍⁱⁿᶠ	ambiguous: format: printed B with superscript 'ab mg inf' (spaced); written as one siglum token
 num	theoldtestamenti00unknuoft	285	4	A¹?ᵃ?	ambiguous: format: printed A with superscript '1? a?' (A¹ or Aᵃ, both doubtful); written as one siglum token, so rows give one witness
+num	theoldtestamenti00unknuoft	285	1	Bᵃᵇ ᵐᵍ ⁱⁿᶠ	image: print restored (#218 tooling round): the superscript spaced as printed (Bᵃᵇ ᵐᵍ ⁱⁿᶠ), one witness
+num	theoldtestamenti00unknuoft	285	4	A¹?ᵃ?	image: the tools now give two witnesses, A¹? and Aᵃ? (#218 tooling round)

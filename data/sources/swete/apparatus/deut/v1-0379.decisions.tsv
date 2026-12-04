@@ -3,3 +3,6 @@ deut	theoldtestamenti00unknuoft	379	1	Ιαειρ AF	ambiguous: printed with no l
 deut	theoldtestamenti00unknuoft	379	1	Bᵃᵇᵛⁱᵈ	ambiguous: format: printed Bᵃᵇ⁽ᵛⁱᵈ⁾ with vid in superscript parentheses; the parser refuses ⁽ ⁾, written Bᵃᵇᵛⁱᵈ
 deut	theoldtestamenti00unknuoft	379	2	BᵃᵇᵐᵍAF	ambiguous: format: printed Bᵃᵇ⁽ᵐᵍ⁾ with mg in superscript parentheses; the parser refuses ⁽ ⁾, written Bᵃᵇᵐᵍ
 deut	theoldtestamenti00unknuoft	379	10	τω σω...την κραταιαν]	ambiguous: format: printed lemma with ... for a span; rows do not match a printed gap lemma, so it is left unmatched
+deut	theoldtestamenti00unknuoft	379	1	Bᵃᵇ⁽ᵛⁱᵈ⁾	image: print restored (#218 tooling round): written Bᵃᵇ⁽ᵛⁱᵈ⁾ as printed
+deut	theoldtestamenti00unknuoft	379	2	Bᵃᵇ⁽ᵐᵍ⁾AF	image: print restored (#218 tooling round): written Bᵃᵇ⁽ᵐᵍ⁾ as printed
+deut	theoldtestamenti00unknuoft	379	10	τω σω...την κραταιαν]	image: the tools now match a printed gap lemma (#218 tooling round)
