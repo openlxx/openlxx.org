@@ -500,7 +500,8 @@ has its box. Format, rules and method: `data/sources/swete/README.md`, "The
 apparatus"; read it first. Per leaf:
 
 ```sh
-npm run gsb:swete -- apparatus ocr ruth 571     # band, strips, cleaned OCR (printed)
+npm run gsb:swete -- apparatus ocr ruth 571     # band, strips, # collated, cleaned OCR (printed)
+npm run gsb:swete -- apparatus collated ruth 571 A   # the margin siglum, where the OCR misread it
 # read box preview and every apparatus-strip-NN.png; write the notes from the
 # OCR, corrected word by word against the image (zoom X0 Y0 X1 Y1 4 where unsure)
 npm run gsb:swete -- apparatus flag ruth 571 3 'εκλαυσᾱ|' 'image (4x): ...'
@@ -552,11 +553,23 @@ an estimate.
    otherwise rerun with `... apparatus ocr BOOK LEAF Y0 Y1 X0 X1` (page
    pixels; the preview is 1000 px wide) and log the change for the leaf as a
    whole: `... apparatus flag BOOK LEAF 0 band 'image: band ...: why'`.
+   **Check the `# collated` line** it writes (or says it could not read):
+   the margin siglum beside the first apparatus line, as printed (`A`,
+   `AF`, `DE`, `ℵAQΓ`; ℵ is read S, R or N). Correct or set it with
+   `npm run gsb:swete -- apparatus collated BOOK LEAF SIGLA` (`-` for
+   none, as Daniel's `Syr`). It decides two things: whether the cleanup
+   reads an OCR `δ`/`Δ` as ℵ (only where the leaf collates ℵ; otherwise A,
+   or a bold verse 5), and which sigla the leaf may cite: `apparatus done`
+   warns, and `check/data` and `apparatus status` fail, on a siglum outside
+   it (B and the text's own manuscript always count: A in Genesis, 87 in
+   Daniel). **Never write ℵ where the margin has none**: read the image.
 2. Read **every strip** and write the notes below the header, starting from
    the cleaned OCR and correcting every word, siglum and mark against the
    image. The OCR is a starting point only: it misreads sigla and correctors
    (`Bᵃᵇ`, `ℵᶜ·ᵃ`, `Aᵐᵍ`), italic sigla (`𝐷`), `ℵ` and `R`, and versions
-   (`Syr` comes out as noise). Zoom where unsure:
+   (`Syr` comes out as noise). In Genesis it cannot tell roman D from italic
+   𝐷: it prints `⟨D/𝐷⟩` (and `⟨D/𝐷⟩ˢⁱˡ`), which the parser refuses until you
+   write the one the image shows. Zoom where unsure:
    `npm run gsb:swete -- zoom BOOK LEAF X0 Y0 X1 Y1 4` (page pixels: `apparatus
    ocr` prints each strip's place on the page). If the box header line is
    already set, `apparatus ocr BOOK LEAF` keeps it; give the four numbers to
@@ -567,8 +580,10 @@ an estimate.
      the tools map his numbers to the common ones). `inscr`/`subscr` for
      title notes; a note on several verses at once is `3:91-92`.
    - The margin siglum beside the first line (the manuscripts collated, e.g.
-     `A`, `DE`, `Γ`) is not a note: leave it out. The OCR drops it when it
-     can and says so; check.
+     `A`, `DE`, `Γ`) is not a note: leave it out of the notes (it goes in the
+     `# collated` line, step 1). The OCR drops it when it can and says so,
+     on odd pages also read with a stroke (`A |` ending the first line);
+     check.
    - Greek unaccented, as printed. Sigla as printed: Latin capitals (codex A
      is Latin `A`, never Greek `Α`), `ℵ`, `Γ Δ Θ Λ Π`, numbers (`87`),
      Swete's italic capitals as `𝐷 𝐸` (U+1D437, U+1D438: Grabe's readings in
