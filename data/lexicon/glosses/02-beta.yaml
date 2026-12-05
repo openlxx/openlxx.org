@@ -2276,9 +2276,11 @@
 
 - lemma: "βηρύλλιον"
   senses:
-    - sense: beryl
-      gloss: ["beryl", "beryls"]
-      why: "(LXX, supplied.) Beryl, the second stone of the oracle's fourth row (Exodus 28:20; 36:20). It shares \"beryl\" with βήρυλλος (Revelation 21:20), the same stone under the other form of its name. The stones of the oracle keep the names the Greek gives them, in their English forms."
+    - sense: beryllion
+      transliterated: true
+      plural: "beryllia"
+      gloss: ["beryllion", "beryllia"]
+      why: "(LXX, supplied.) The second stone of the oracle's fourth row (Exodus 28:20; 36:20); βήρυλλος (Revelation 21:20) is the same stone under the other form of its name. The stones of the oracle keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: beryllion, plural beryllia, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "Βηρώς"
   senses:

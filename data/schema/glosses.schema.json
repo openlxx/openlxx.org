@@ -41,6 +41,7 @@
         "place": { "$ref": "#/$defs/flag" },
         "gentilic": { "$ref": "#/$defs/flag" },
         "intransitive": { "$ref": "#/$defs/flag" },
+        "transliterated": { "$ref": "#/$defs/flag" },
         "apposition": { "enum": [true, "person"] },
         "dative": { "type": "string" },
         "genitive": { "type": "string" },

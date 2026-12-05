@@ -1921,7 +1921,7 @@
     - ["[is]"]
     - ["righteous.", 12]
 - verse: "prov.15.11"
-  why: "ᾅδης καὶ ἀπώλεια φανερά: φανερά is the predicate of both subjects, but the rules made it attributive to ἀπώλεια (\"Hades and apparent loss\"); πῶς οὐχὶ καί gave \"how no and\" for \"how not also\" in a question expecting yes. Written with [are], οὐχί \"not\", adverbial καί \"also\"."
+  why: "ᾅδης καὶ ἀπώλεια φανερά: φανερά is the predicate of both subjects, but the rules made it attributive to ἀπώλεια (\"hades and apparent loss\"); πῶς οὐχὶ καί gave \"how no and\" for \"how not also\" in a question expecting yes. Written with [are], οὐχί \"not\", adverbial καί \"also\"."
   literal:
     - ["Hades", 1]
     - ["and", 2]
@@ -1965,7 +1965,7 @@
     - ["see", 11]
     - ["into", 12]
     - ["bottom", [13, bottom, "πυθμήν"]]
-    - ["of Hades.", 14]
+    - ["of hades.", 14]
 - verse: "prov.16.26"
   why: "ἐκβιάζεται ἑαυτοῦ τὴν ἀπώλειαν and ἐπὶ τῷ ἑαυτοῦ στόματι: a reflexive genitive before or inside an article phrase came out \"forces out of himself the loss\", \"upon the of himself with mouth\" (rule fault, ursinia-vff.68 (4)); the subject ὁ σκολιός got a doubled \"he\" and μέντοι was left inside its phrase. Written by rule 7 (\"the X of himself\"), μέντοι moved like δέ."
   literal:
@@ -2251,7 +2251,7 @@
   why: "οὓς πεφόνευκεν: the many she has slain, persons (rule 16a \"who/whom\")."
 - word: "prov.7.27#2"
   after: "[is]"
-  why: "ὁδοὶ ᾅδου ὁ οἶκος αὐτῆς: verbless clause; \"ways of Hades her house\" does not read."
+  why: "ὁδοὶ ᾅδου ὁ οἶκος αὐτῆς: verbless clause; \"ways of hades her house\" does not read."
 - word: "prov.8.7#11"
   tag: "N-NPN"
   why: "χείλη ψευδῆ: the subject of the verbless clause, nominative."
@@ -2974,3 +2974,6 @@
 - word: "prov.5.1#2"
   helper: ""
   why: "ἐμῇ σοφίᾳ πρόσεχε: the dative is the object of προσέχω (\"give heed my wisdom\", as the verb's dative \"\"), not the means \"by\"."
+- word: "prov.1.12#9"
+  english: "his/its"
+  why: "ἄρωμεν αὐτοῦ τὴν μνήμην: the nearest noun (ᾅδης, a thing since #215) is not the referent; the open form."

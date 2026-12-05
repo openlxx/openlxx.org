@@ -158,12 +158,12 @@
     - ["take up", {cont: 10}]
     - ["courage.", 11]
 - verse: "job.17.13"
-  why: "ᾅδης μου ὁ οἶκος: μου is the house's (ὁ οἶκος μου), not Hades', and the clause is verbless: \"my Hades the house\" does not read."
+  why: "ᾅδης μου ὁ οἶκος: μου is the house's (ὁ οἶκος μου), not hades', and the clause is verbless: \"my hades the house\" does not read."
   literal:
     - ["For", 2]
     - ["if", [1, if]]
     - ["I wait,", [3, wait, "ὑπομένω"]]
-    - ["Hades", 4]
+    - ["hades", 4]
     - ["[is]"]
     - ["my", 5]
     - ["house,", [6, absorbed], 7]
@@ -1278,7 +1278,7 @@
     - ["human", 8]
     - ["go down", 9]
     - ["into", 10]
-    - ["Hades,", [11, name, "ᾅδης"]]
+    - ["hades,", [11, name, "ᾅδης"]]
     - ["he/she/it will not go up", 12, [15, go-up, "ἀναβαίνω"]]
     - ["further", 13]
     - ["at all,", [14, at-all]]
@@ -2100,7 +2100,7 @@
     - ["if", 1]
     - ["would that", 3]
     - ["in", 4]
-    - ["Hades", 5]
+    - ["hades", 5]
     - ["me", 6]
     - ["you guarded,", [7, guard, "φυλάσσω"]]
     - ["but", 9]
@@ -2533,3 +2533,6 @@
 - word: "job.11.18#4"
   sense: that
   why: "πεποιθώς τε ἔσῃ ὅτι ἔστιν σοι ἐλπίς: what one is confident of, \"that\" (round 12b)."
+- word: "job.26.6#5"
+  english: "him/it"
+  why: "ἐνώπιον αὐτοῦ: the nearest noun (ᾅδης, a thing since #215) is not the referent; the open form."

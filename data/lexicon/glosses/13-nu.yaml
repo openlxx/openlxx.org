@@ -284,6 +284,7 @@
 - lemma: "ναζειραῖος"
   senses:
     - sense: nazeiraios
+      transliterated: true
       person: true
       plural: "nazeiraioi"
       gloss: ["nazeiraios", "nazeiraioi"]
@@ -467,9 +468,11 @@
 
 - lemma: "νάρδος"
   senses:
-    - sense: nard
-      gloss: ["nard", "nards"]
-      why: "Nard, spikenard, the fragrant oil: νάρδος μου ἔδωκεν ὀσμὴν αὐτοῦ (Song 1:12; 4:13-14); Mark 14:3; John 12:3 μύρου νάρδου πιστικῆς. Feminine. (LXX form supplied.)"
+    - sense: nardos
+      transliterated: true
+      plural: "nardoi"
+      gloss: ["nardos", "nardoi"]
+      why: "A fragrant oil: νάρδος μου ἔδωκεν ὀσμὴν αὐτοῦ (Song 1:12; 4:13-14); Mark 14:3; John 12:3 μύρου νάρδου πιστικῆς. Feminine. The Greek declines it as its own word, so the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: nardos, plural nardoi, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215). (LXX form supplied.)"
 
 - lemma: "ναρκάω"
   senses:

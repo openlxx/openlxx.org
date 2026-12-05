@@ -1036,6 +1036,7 @@
 - lemma: "χεττιείν"
   senses:
     - sense: chettiein
+      transliterated: true
       plural: "chettiein"
       gloss: ["chettiein"]
       why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase in Swete, indeclinable: οὗ αἱ γυναῖκες ὕφαινον ἐκεῖ χεττιεὶν τῷ ἄλσει (4 Kingdoms 23:7), what the women wove for the grove in the house the king tore down. Not the name Χεττιείν (3 Kingdoms 10:29), which Swete capitalizes. Transliterated by the #182 scheme: chettiein. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
@@ -1716,9 +1717,11 @@
 
 - lemma: "χρυσόλιθος"
   senses:
-    - sense: chrysolite
-      gloss: ["chrysolite", "chrysolites"]
-      why: "Chrysolite, \"gold stone\" (Revelation 21:20), the first stone of the oracle's fourth row (Exodus 28:20; 36:20). The stones of the oracle keep the names the Greek gives them, in their English forms."
+    - sense: chrysolithos
+      transliterated: true
+      plural: "chrysolithoi"
+      gloss: ["chrysolithos", "chrysolithoi"]
+      why: "The \"gold stone\" (Revelation 21:20), the first stone of the oracle's fourth row (Exodus 28:20; 36:20). The stones of the oracle keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: chrysolithos, plural chrysolithoi, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "χρυσός"
   senses:

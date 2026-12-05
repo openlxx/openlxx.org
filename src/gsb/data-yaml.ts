@@ -145,6 +145,8 @@ export interface GlossSense {
   readonly place?: true;
   readonly gentilic?: true;
   readonly intransitive?: true;
+  /** a declined foreign word kept in Greek letters: the loanword check applies (#215) */
+  readonly transliterated?: true;
   readonly apposition?: true | "person";
   readonly dative?: string;
   readonly genitive?: string;

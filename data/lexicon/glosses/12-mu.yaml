@@ -990,9 +990,9 @@
 - lemma: "μάν"
   senses:
     - sense: man
-      plural: "man"
-      gloss: ["man"]
-      why: "(LXX, supplied.) Indeclinable, the bread from heaven, the name the sons of Israel gave it: ἐπωνόμασαν αὐτὸ ... τὸ ὄνομα αὐτοῦ μάν (Exodus 16:31-35). A foreign word the Greek keeps in its own letters, so the English keeps the Greek word, transliterated by the #182 scheme: man. Numbers 11:6-9 has the longer form τὸ μάννα, its own lemma, \"manna\" by the same scheme. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
+      plural: "man[na]"
+      gloss: ["man[na]"]
+      why: "(LXX, supplied.) Indeclinable, the bread from heaven, the name the sons of Israel gave it: ἐπωνόμασαν αὐτὸ ... τὸ ὄνομα αὐτοῦ μάν (Exodus 16:31-35). A foreign word the Greek keeps in its own letters, so the English keeps the Greek word, transliterated by the #182 scheme: man. Bare, it reads as the English word \"man\" (\"the man\" in Exodus 16), so the rest of the longer form μάννα (Numbers 11:6-9, its own lemma, \"manna\" by the same scheme) is supplied in brackets: man[na] (owner, 2026-12-03, #215: \"do man[na]\"; listed in data/loanword-exceptions.tsv). Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
 
 - lemma: "μαναά"
   senses:
@@ -3743,9 +3743,11 @@
 
 - lemma: "μνᾶ"
   senses:
-    - sense: mina
-      gloss: ["mina", "minas"]
-      why: "A mina, a weight and sum of a hundred drachmas (Luke 19:13-25): τρεῖς μναῖ ἐνῆσαν χρυσοῦ εἰς τὸ ὅπλον τὸ ἕν (3 Kingdoms 10:17)."
+    - sense: mna
+      transliterated: true
+      plural: "mnai"
+      gloss: ["mna", "mnai"]
+      why: "A weight and sum of a hundred drachmas (Luke 19:13-25): τρεῖς μναῖ ἐνῆσαν χρυσοῦ εἰς τὸ ὅπλον τὸ ἕν (3 Kingdoms 10:17). The Greek declines it as its own word, so the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: mna, plural mnai, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "μνεία"
   senses:

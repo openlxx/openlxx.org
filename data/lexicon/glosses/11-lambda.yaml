@@ -834,9 +834,11 @@
 
 - lemma: "λιγύριον"
   senses:
-    - sense: ligure
-      gloss: ["ligure", "ligures"]
-      why: "(LXX, supplied.) A precious stone of uncertain identity, the first of the oracle's third row (Exodus 28:19; 36:19). \"Ligure\" is the English form of the Greek name; the identification is not resolved. The stones of the oracle keep the names the Greek gives them, in their English forms."
+    - sense: ligyrion
+      transliterated: true
+      plural: "ligyria"
+      gloss: ["ligyrion", "ligyria"]
+      why: "(LXX, supplied.) A precious stone of uncertain identity, the first of the oracle's third row (Exodus 28:19; 36:19); the identification is not resolved. The stones of the oracle keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: ligyrion, plural ligyria, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "λίθινος"
   senses:

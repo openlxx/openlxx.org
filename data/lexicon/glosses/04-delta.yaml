@@ -2698,9 +2698,11 @@
 
 - lemma: "διτάλαντον"
   senses:
-    - sense: double-talent
-      gloss: ["double talent", "double talents"]
-      why: "(LXX, supplied.) A weight of two talents (δι- + τάλαντον): Λάβε διτάλαντον ἀργυρίου (4 Kingdoms 5:23), Naaman to Gehazi. \"Double talent\" as διγομία is \"double load\"."
+    - sense: ditalanton
+      transliterated: true
+      plural: "ditalanta"
+      gloss: ["ditalanton", "ditalanta"]
+      why: "(LXX, supplied.) A weight of two talanta (δι- + τάλαντον): Λάβε διτάλαντον ἀργυρίου (4 Kingdoms 5:23), Naaman to Gehazi. Formed in Greek from τάλαντον \"talanton\", so it is rendered like it (as προσάββατον \"prosabbaton\" from σάββατον): the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: ditalanton, plural ditalanta, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "διυλίζω"
   senses:

@@ -129,6 +129,7 @@ const ENDINGS: readonly (readonly [RegExp, string])[] = [
   [/τις$/u, "τιδες"], // Μωαβῖτις Μωαβίτιδες
   [/ευς$/u, "εις"], // Κιτιεύς Κιτιεῖς
   [/[αη]$/u, "αι"], // Ἀράβισσα Ἀράβισσαι, Ἀστάρτη Ἀστάρται
+  [/ον$/u, "α"], // σάββατον σάββατα, τάλαντον τάλαντα (neuter loanwords)
 ];
 
 /** LEMMA without accents, keeping the breathing and diaeresis the scheme reads. */
@@ -172,6 +173,8 @@ export interface NameSense {
   readonly female?: true;
   readonly place?: true;
   readonly gentilic?: true;
+  /** a declined foreign word kept in Greek letters (σάββατον sabbaton): checked as a loanword */
+  readonly transliterated?: true;
   /** a title's mark: the name after it is in apposition */
   readonly apposition?: true | "person";
 }
