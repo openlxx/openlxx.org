@@ -1,8 +1,13 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { renderToString } from "react-dom/server";
-import { beforeAll, describe, expect, it } from "vitest";
-import { assembleConcordance, concordancePages } from "./concordance.js";
+import { beforeAll, describe, expect, it, vi } from "vitest";
+import {
+  assembleConcordance,
+  concordanceLetters,
+  concordancePages,
+  letterLinks,
+} from "./concordance.js";
 import { readReading } from "./reading.js";
 import { App } from "./src/App.js";
 import { concordanceHref, type LemmaEntry } from "./src/page.js";
@@ -48,6 +53,31 @@ describe("the concordance from the study edition", () => {
       ["μήν (I)"],
     ]);
     expect(() => concordancePages([twin("../x")])).toThrow(/can't be a path/);
+    expect(() => concordancePages([twin("Ω")])).toThrow(/same page as its letter/);
+  });
+
+  it("splits the index into a page per letter, and sends old #letter- links there", () => {
+    const byLetter = letterLinks(entries);
+    const letters = concordanceLetters(byLetter);
+    expect(letters[0]).toMatchObject({ letter: "Α", href: "/concordance/α/" });
+    expect(letters.map((l) => l.letter)).toContain("Ω");
+    expect(letters.reduce((n, l) => n + l.lemmas, 0)).toBe(entries.length);
+    expect(byLetter.get("Α")!.some((l) => l.lemma === "ἀρχή")).toBe(true);
+
+    const index = renderToString(<App page={{ kind: "concordance", letters }} />);
+    expect(index).toContain('<a href="/concordance/α/" lang="grc">Α</a>');
+    expect(index).not.toContain("ἀρχή");
+    // The inline script, run against an old link.
+    const script = /<script>(.*?)<\/script>/.exec(index)![1].replaceAll("&quot;", '"');
+    const location = { hash: encodeURIComponent("#letter-Α"), replace: vi.fn() };
+    new Function("location", script)(location);
+    expect(location.replace).toHaveBeenCalledWith("/concordance/α/");
+
+    const alpha = renderToString(
+      <App page={{ kind: "letter", letter: "Α", letters, lemmas: byLetter.get("Α")! }} />
+    );
+    expect(alpha).toContain('<a href="/concordance/ἀρχή/" lang="grc">ἀρχή</a>');
+    expect(alpha).toContain('aria-current="page"');
   });
 
   it("renders a lemma page with every verse linked to the study edition", () => {

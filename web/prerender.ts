@@ -11,10 +11,11 @@ import { readReading } from "./reading.js";
 import { readStudy } from "./study.js";
 import { readListen } from "./listen.js";
 import { publishData } from "./data.js";
-import { concordance, concordancePages, lemmaLinks } from "./concordance.js";
+import { concordance, concordanceLetters, concordancePages, letterLinks } from "./concordance.js";
 import {
   chapterHref,
   CONCORDANCE,
+  concordanceLetterHref,
   DATA,
   LISTEN,
   READ,
@@ -100,6 +101,7 @@ async function main() {
     // them needs React but the play buttons, which main.tsx wires.
     let embed: Page | { fetch: string } | null = [
       "concordance",
+      "letter",
       "lemma",
       "listen",
       "data",
@@ -142,7 +144,16 @@ async function main() {
   for (const book of studyBooks.filter((b) => b.chapters.length))
     write(join(book.href, "index.html"), { kind: "book", book, study: true });
   const entries = byLemma.entries();
-  write(join(CONCORDANCE, "index.html"), { kind: "concordance", lemmas: lemmaLinks(entries) });
+  const byLetter = letterLinks(entries);
+  const letters = concordanceLetters(byLetter);
+  write(join(CONCORDANCE, "index.html"), { kind: "concordance", letters });
+  for (const [letter, lemmas] of byLetter)
+    write(join(decodeURIComponent(concordanceLetterHref(letter)), "index.html"), {
+      kind: "letter",
+      letter,
+      letters,
+      lemmas,
+    });
   write(join(LISTEN, "index.html"), { kind: "listen", listen });
   write(join(DATA, "index.html"), { kind: "data", data: download });
   for (const [href, lemmas] of concordancePages(entries))

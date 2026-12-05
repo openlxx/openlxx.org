@@ -228,6 +228,13 @@ export interface LemmaEntry extends Lemma {
   books: { english: string; verses: { href: string; label: string }[] }[];
 }
 
+/** A letter of the concordance's index, with the page of its lemmas. */
+export interface ConcordanceLetter {
+  letter: string;
+  href: string;
+  lemmas: number;
+}
+
 /** A line of the concordance's index. */
 export interface LemmaLink {
   lemma: string;
@@ -306,7 +313,9 @@ export type Page =
   | { kind: "book"; book: Book; study?: boolean }
   | { kind: "chapter"; chapter: Chapter }
   | { kind: "study"; chapter: StudyChapter }
-  | { kind: "concordance"; lemmas: LemmaLink[] }
+  | { kind: "concordance"; letters: ConcordanceLetter[] }
+  /** The concordance's lemmas under one letter. */
+  | { kind: "letter"; letter: string; letters: ConcordanceLetter[]; lemmas: LemmaLink[] }
   /** One concordance page: lemmas that differ only in case share it (Λίβανος, λίβανος). */
   | { kind: "lemma"; entries: LemmaEntry[] }
   /** The search page, rendered by the server for each query (web/search.ts). */
@@ -636,6 +645,16 @@ export const CONCORDANCE = "/concordance/";
  */
 export const concordanceHref = (lemma: string) =>
   `${CONCORDANCE}${lemma.toLowerCase().replace(/[^\p{L}\p{M}()]/gu, encodeURIComponent)}/`;
+
+/** A lemma's letter: its first letter without accents or breathing, in capitals. */
+export const letterOf = (lemma: string) => lemma.normalize("NFD")[0].toUpperCase();
+/**
+ * A letter's lemmas: /concordance/α/. No lemma is a bare letter (every Greek
+ * word carries an accent or breathing), so these never meet a lemma's page;
+ * concordancePages (web/concordance.ts) fails the build if one ever would.
+ */
+export const concordanceLetterHref = (letter: string) =>
+  `${CONCORDANCE}${letter.toLowerCase().replace(/[^\p{L}\p{M}]/gu, encodeURIComponent)}/`;
 
 /** The pronunciation guide. */
 export const LISTEN = "/listen/";

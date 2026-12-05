@@ -553,6 +553,11 @@ tbody tr:last-child td {
   border-radius: 0.375rem;
   text-decoration: none;
 }
+.chapter-list a[aria-current="page"] {
+  border-color: var(--accent);
+  background: var(--surface);
+  font-weight: 600;
+}
 @media (hover: hover) {
   .chapter-list a:hover {
     border-color: var(--accent);
