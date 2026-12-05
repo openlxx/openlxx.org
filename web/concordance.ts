@@ -2,10 +2,16 @@
 // lemma with its senses, the forms it takes and each verse it is in. Run at
 // build time by web/prerender.ts; nothing here reads the database again.
 import {
+  byBook,
   concordanceHref,
+  concordanceLetterHref,
+  lemmaBookHref,
+  letterOf,
   studyHref,
+  type ConcordanceLetter,
   type LemmaEntry,
   type LemmaLink,
+  type Page,
   type StudyChapter,
 } from "./src/page.js";
 
@@ -52,7 +58,7 @@ export function concordance() {
         f.set(w.word, (f.get(w.word) ?? 0) + 1);
         let book = e.books.at(-1);
         if (book?.english !== chapter.book.english) {
-          book = { english: chapter.book.english, verses: [] };
+          book = { english: chapter.book.english, slug: chapter.book.slug, verses: [] };
           e.books.push(book);
         }
         const href = `${chapterHref}#${item.anchor}`;
@@ -81,16 +87,52 @@ export function concordancePages(entries: LemmaEntry[]): Map<string, LemmaEntry[
     // A lemma becomes a directory name: never let one leave /concordance/.
     if (/[/\\]|^\.\.?$/.test(e.lemma))
       throw new Error(`lemma ${JSON.stringify(e.lemma)} can't be a path`);
+    // Nor take a letter's page (/concordance/α/).
+    if (href === concordanceLetterHref(letterOf(e.lemma)))
+      throw new Error(`lemma ${JSON.stringify(e.lemma)} has the same page as its letter`);
     pages.set(href, [...(pages.get(href) ?? []), e]);
   }
   return pages;
 }
 
-/** The index's lines. */
-export const lemmaLinks = (entries: LemmaEntry[]): LemmaLink[] =>
-  entries.map((e) => ({
-    lemma: e.lemma,
-    href: concordanceHref(e.lemma),
-    uses: e.uses,
-    gloss: e.senses[0]?.gloss || undefined,
+/**
+ * The pages of the lemmas listed by book (byBook), one per lemma and book,
+ * by href. They share the entries' verse lists: nothing new is held.
+ */
+export function lemmaBookPages(
+  entries: LemmaEntry[]
+): Map<string, Extract<Page, { kind: "lemma-book" }>> {
+  const pages = new Map<string, Extract<Page, { kind: "lemma-book" }>>();
+  for (const e of entries.filter(byBook))
+    for (const book of e.books) {
+      const href = lemmaBookHref(e.lemma, book.slug);
+      // Case twins share a lemma's page; they can't both be listed by book.
+      if (pages.has(href)) throw new Error(`${href} would be two lemmas' page`);
+      pages.set(href, { kind: "lemma-book", lemma: e.lemma, book });
+    }
+  return pages;
+}
+
+/** The index's lines, by letter in the entries' order. */
+export function letterLinks(entries: LemmaEntry[]): Map<string, LemmaLink[]> {
+  const letters = new Map<string, LemmaLink[]>();
+  for (const e of entries) {
+    const k = letterOf(e.lemma);
+    const link = {
+      lemma: e.lemma,
+      href: concordanceHref(e.lemma),
+      uses: e.uses,
+      gloss: e.senses[0]?.gloss || undefined,
+    };
+    letters.set(k, [...(letters.get(k) ?? []), link]);
+  }
+  return letters;
+}
+
+/** The index's letters, each with its page and how many lemmas it has. */
+export const concordanceLetters = (letters: Map<string, LemmaLink[]>): ConcordanceLetter[] =>
+  [...letters].map(([letter, ls]) => ({
+    letter,
+    href: concordanceLetterHref(letter),
+    lemmas: ls.length,
   }));

@@ -39,7 +39,7 @@ Verse keys:
 | ----------------------------------------- | ------------------------------------------------------------------------- |
 | `status: draft`                           | required; `draft` (agent) or `reviewed` (exported from the council)       |
 | `literal: [seg-or-clause, ...]`           | the hyper-literal layer; required unless `data/literal/` generates the chapter |
-| `readable: "text"`                        | required; the readable layer as plain text ...                            |
+| `readable: "text"`                        | written only by the council export (#126); the readable layer as plain text ... |
 | `readable: [seg, ...]`                    | ... or aligned like the literal layer (word numbers only checked to exist); a segment with no refs may be unaligned English |
 | `untranslated: [{word: N, why: "..."}]`   | Greek words deliberately left out of the literal layer                    |
 | `notes: ["markdown", ...]`                | verse notes; `{word: N, note: "markdown"}` is a note on Greek word N      |
@@ -169,10 +169,7 @@ sense has a name (`sense:`, unique in the lemma), a `gloss` list and a
 the rest are its accepted English forms (plural, past, the progressive ...),
 all of the *same* English word. A new English word for the same lemma means a
 new sense with its own `why`. `gloss: [""]` means English leaves the word
-unrendered (it is still aligned, so its color shows). A sense may add
-`readable: "word"` when the readable layer uses a different word from the
-literal gloss (ἐπιφέρω: literal "borne", readable "moving"); it is shown in
-the concordance on the page and not checked.
+unrendered (it is still aligned, so its color shows).
 
 A `why` argues from the Greek alone: Greek usage and our own data, never the
 Hebrew, the Latin or another translation (data/AGENTS.md rule 21; `make
@@ -182,23 +179,6 @@ A sense may also carry fields for the scripted literal layer, such as
 `verb: ["bear", "bore", "borne"]`, `dative: "on"`, `person: true` or
 `with-preposition: ["εἰς", for]`; `make gsb/lint` ignores them and
 `data/literal/README.md` documents them.
-
-## Readable layer: `data/lexicon/readable-avoid.yaml`
-
-The readable layer uses words people understand today. Words it must not use
-are listed with their replacement and reason (schema:
-[`../schema/readable-avoid.schema.json`](../schema/readable-avoid.schema.json)):
-
-```yaml
-- avoid: "borne"
-  use: "moving"
-  why: "\"was being borne over the water\" is not natural modern English ..."
-```
-
-`make gsb/lint` fails when a readable layer (plain string or segments)
-contains a listed word or phrase as whole words, case-insensitive, naming the
-replacement. The literal layer is not checked against this list. Add an entry
-whenever the owner rejects a word for the readable layer.
 
 ## What `make gsb/lint` checks
 
@@ -214,20 +194,15 @@ whenever the owner rejects a word for the readable layer.
   without supplied words) contains one of that sense's glosses (whole words,
   case-insensitive) unless the gloss is `""`;
 - **the source's ambiguity is kept** (data/AGENTS.md rule 9), in the literal
-  layer and an aligned readable layer:
+  layer:
   - a segment aligned to a demonstrative (οὗτος, ἐκεῖνος, ὅδε) whose English
     has a personal pronoun (he, she, it, they ...) or a name but no
     this/that/these/those is an error;
   - a name (a capitalized gloss of a sense named `name`, or "God") in
     a segment none of whose Greek words has that lemma is an error, supplied
-    or not (in the readable layer, a segment with no refs is checked as in
-    the next point instead);
-  - a plain-string readable layer, or one with a segment with no refs, may
-    not use a name more often than the
-    literal layer; when the literal layer renders a demonstrative with
-    this/that/these/those and the readable layer has none of those words, a
-    **warning** is printed (it does not fail);
-- the readable layer avoids the words in `data/lexicon/readable-avoid.yaml`;
+    or not;
+- an aligned readable layer (from the council export) refers only to Greek
+  words the verse has; its wording is not checked;
 - **from the Greek alone** (data/AGENTS.md rule 21): no concordance `why`,
   verse or chapter note, or `untranslated` reason appeals to the Hebrew, MT,
   Aramaic, Vulgate, Old Latin, KJV, NETS, Brenton, "English Bibles" and the
@@ -239,7 +214,7 @@ whenever the owner rejects a word for the readable layer.
   segments, `untranslated` and word notes exists;
 - `status` is `draft` or `reviewed`; no unknown items;
 - the concordance is well formed: one entry per lemma, unique sense names,
-  every sense with a gloss and a `why`; the avoid list likewise.
+  every sense with a gloss and a `why`.
 
 Every error names the file, the verse and what to do.
 
@@ -271,16 +246,6 @@ Greek (`data/greek/63-john.tsv`): Ἐν¹ ἀρχῇ² ἦν³ ὁ⁴ Λόγος
         - ["the Word", [16, the], 17]
         - ["was", 15]
         - ["God.", 14]
-  readable:
-    - ["In the beginning", 1, 2]
-    - ["was", 3]
-    - ["the Word,", 4, 5]
-    - ["and the Word", 6, 7, 8]
-    - ["was", 9]
-    - ["with God,", 10, 11, 12]
-    - ["and the Word", 13, 16, 17]
-    - ["was", 15]
-    - ["God.", 14]
   notes:
     - "Last clause: the Greek order is θεὸς ἦν ὁ λόγος ..."
     - word: 14
@@ -308,7 +273,6 @@ order change is explained in the verse note. Every word 1–17 appears once.
 5. Record chapter decisions as `- note: "..."` at the top; book-wide ones in
    `book.yaml`.
 6. `make check/data` and `make gsb/lint` until clean, then `make build` and look at the page.
-7. Leave `status: draft`. The owner reviews; a readable verse becomes
-   `reviewed` only by export from the council database
-   (`npm run council:export -- <book>`, #126),
-   never by hand.
+7. Leave `status: draft`. The owner reviews. Do not write a `readable:`
+   layer: the review council writes it in the app, and
+   `npm run council:export -- <book>` (#126) brings it here.

@@ -38,7 +38,6 @@ against the JSON Schema (draft 2020-12) for its kind in `schema/`:
 | files | schema | format |
 | ----- | ------ | ------ |
 | `lexicon/glosses/NN-<letter>.yaml` | [`glosses.schema.json`](schema/glosses.schema.json) | `translation/README.md` (generator fields: `literal/README.md`) |
-| `lexicon/readable-avoid.yaml` | [`readable-avoid.schema.json`](schema/readable-avoid.schema.json) | `translation/README.md` |
 | `literal/overrides/NN-<id>.yaml` | [`overrides.schema.json`](schema/overrides.schema.json) | `literal/README.md` |
 | `literal/phrases.yaml` | [`phrases.schema.json`](schema/phrases.schema.json) | `literal/README.md` |
 | `literal/NN-<id>/CCC.yaml` (generated: never edit) | [`literal-chapter.schema.json`](schema/literal-chapter.schema.json) | `literal/README.md` |

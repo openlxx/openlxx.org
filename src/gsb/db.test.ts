@@ -290,10 +290,7 @@ describe("gsb-db on data/", () => {
         db,
         "SELECT layer, status, source FROM translation WHERE ref = 'gen.1.1' ORDER BY layer"
       )
-    ).toEqual([
-      ["literal", "draft", "generated"],
-      ["readable", "draft", "hand"],
-    ]);
+    ).toEqual([["literal", "draft", "generated"]]);
   });
 
   // Swete's unaccented capitals are said by their recorded accented form (#162).

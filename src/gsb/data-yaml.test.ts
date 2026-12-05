@@ -38,13 +38,6 @@ const SAMPLES: [path: string, body: string][] = [
 `,
   ],
   [
-    "data/lexicon/readable-avoid.yaml",
-    `- avoid: "borne"
-  use: "moving"
-  why: "w"
-`,
-  ],
-  [
     "data/literal/overrides/01-gen.yaml",
     `- word: "gen.1.2#9"
   after: "[was]"

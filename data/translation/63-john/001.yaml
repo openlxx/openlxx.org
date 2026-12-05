@@ -27,16 +27,6 @@
         - ["the Word", [16, the], 17]
         - ["was", 15]
         - ["God.", 14]
-  readable:
-    - ["In the beginning", 1, 2]
-    - ["was", 3]
-    - ["the Word,", 4, 5]
-    - ["and the Word", 6, 7, 8]
-    - ["was", 9]
-    - ["with God,", 10, 11, 12]
-    - ["and the Word", 13, 16, 17]
-    - ["was", 15]
-    - ["God.", 14]
   notes:
     - "Last clause: the Greek order is θεὸς ἦν ὁ λόγος, \"God was the Word\". English marks the subject by position and Greek by the article, so the literal layer moves \"the Word\" (with the article) to the front; keeping the Greek order would make \"God\" the subject."
     - word: 14
@@ -53,7 +43,6 @@
     - ["beginning", [4, beginning]]
     - ["with", [5, with]]
     - ["God.", [6, unrendered], 7]
-  readable: "This one was in the beginning with God."
 
 - verse: 3
   status: draft
@@ -74,7 +63,6 @@
         - ["[thing]"]
         - ["which", 11]
         - ["has come to be.", 12]
-  readable: "All things came to be through him, and apart from him not even one thing came to be that has come to be."
   notes:
     - word: 12
       note: "Perfect tense: \"has come to be\", against the aorist ἐγένετο, \"came to be\", twice before it."
@@ -93,7 +81,6 @@
         - ["was", 8]
         - ["the light", [9, the], 10]
         - ["of the humans.", [11, the], 12]
-  readable: "In him was life, and the life was the light of men."
 
 - verse: 5
   status: draft
@@ -109,7 +96,6 @@
         - ["the darkness", [9, the], 10]
         - ["did not overtake", 12, 13]
         - ["it.", 11]
-  readable: "And the light shines in the darkness, and the darkness did not overtake it."
   notes:
     - word: 13
       note: "κατέλαβεν: \"overtake\" rather than \"comprehend\" or \"overcome\"; see the concordance entry for καταλαμβάνω and John 12:35, ἵνα μὴ σκοτία ὑμᾶς καταλάβῃ, \"so that darkness does not overtake you\"."

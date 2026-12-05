@@ -49,8 +49,8 @@ describe("search", () => {
     expect(r.hits.map((h) => h.label)).toContain("Jonah 2:1");
   });
 
-  it("leaves draft readable English out of search (#161)", async () => {
-    // "corresponding" is only in Genesis's draft readable layer.
+  it("finds no unaccepted readable English (#161)", async () => {
+    // "corresponding" was only in Genesis's readable drafts, removed in #87.
     const r = (await run({ q: "corresponding", kind: "english" })).search.results!;
     expect(r.total).toBe(0);
   });

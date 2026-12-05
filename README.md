@@ -100,7 +100,7 @@ slug, english, greek }, chapter, verses }`. `{book}` is the slug
   translates.
 
 - `GET /api/v1/lemmas/{lemma}?page={n}`: `{ lemma, senses: [{ sense, gloss,
-readable, why }], uses, forms: [{ form, uses }], verses: { total, page,
+why }], uses, forms: [{ form, uses }], verses: { total, page,
 pages, refs } }`, the lemma exactly as the concordance spells it (`ἀρχή`),
   with its verses' refs 500 to a page. `/api/v1/search?kind=lemma` finds a
   lemma typed without accents.

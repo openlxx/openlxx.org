@@ -1,6 +1,6 @@
 import { ACCOUNT_TITLES, AccountPage } from "./Account";
 import { AttentionPage } from "./Attention";
-import { ConcordanceIndex, LemmaPage } from "./Concordance";
+import { ConcordanceIndex, LemmaBookPage, LemmaPage, LetterPage } from "./Concordance";
 import { Home } from "./Home";
 import { DataPage } from "./Data";
 import { Layout } from "./Layout";
@@ -39,9 +39,13 @@ export function App({ page, viewer }: { page: Page; viewer?: Viewer | null }) {
       ) : page.kind === "study" ? (
         <StudyPage chapter={page.chapter} />
       ) : page.kind === "concordance" ? (
-        <ConcordanceIndex lemmas={page.lemmas} />
+        <ConcordanceIndex letters={page.letters} />
+      ) : page.kind === "letter" ? (
+        <LetterPage letter={page.letter} letters={page.letters} lemmas={page.lemmas} />
       ) : page.kind === "lemma" ? (
         <LemmaPage entries={page.entries} />
+      ) : page.kind === "lemma-book" ? (
+        <LemmaBookPage lemma={page.lemma} book={page.book} />
       ) : page.kind === "data" ? (
         <DataPage data={page.data} />
       ) : page.kind === "listen" ? (
@@ -141,6 +145,11 @@ export function head(page: Page): { title: string; description: string } {
         description:
           "Every lemma of the Septuagint's Greek with its senses, its forms and every verse it is in.",
       };
+    case "letter":
+      return {
+        title: `${page.letter}, concordance: ${site}`,
+        description: `The lemmas of the Septuagint's Greek under ${page.letter}, each with its senses, its forms and every verse it is in.`,
+      };
     case "lemma": {
       const lemmas = page.entries.map((e) => e.lemma).join(", ");
       return {
@@ -148,6 +157,11 @@ export function head(page: Page): { title: string; description: string } {
         description: `${lemmas} in the Septuagint: its senses and glosses, the forms it takes and every verse it is in.`,
       };
     }
+    case "lemma-book":
+      return {
+        title: `${page.lemma} in ${page.book.english}, every use: ${site}`,
+        description: `Every verse of ${page.book.english} in the Septuagint with ${page.lemma}.`,
+      };
     case "data":
       return {
         title: `Download the data: ${site}`,

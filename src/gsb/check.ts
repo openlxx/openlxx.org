@@ -1,8 +1,6 @@
 // The `make gsb/lint` command: check the Greek Source Bible translation files
 // (data/translation/) against the Greek tables (data/greek/), the concordance
-// (data/lexicon/glosses/) and the readable layer's avoid list
-// (data/lexicon/readable-avoid.yaml); or, with --uses, list where a lemma is
-// used (`make gsb/uses LEMMA=...`). The rules live in ./translation.js; the
+// (data/lexicon/glosses/); or, with --uses, list where a lemma is used (`make gsb/uses LEMMA=...`). The rules live in ./translation.js; the
 // format is documented in data/translation/README.md.
 //
 // First ported from scripts/gsb-check.scm in jamesaorson/ursinia; its output
@@ -16,7 +14,7 @@ import { existsSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { readLines, splitTab } from "./core.js";
-import { type AvoidEntry, type GlossEntry, isVerse, type TranslationEntry } from "./data-yaml.js";
+import { type GlossEntry, isVerse, type TranslationEntry } from "./data-yaml.js";
 import { literalFormRows, literalOverrides, literalPhrases } from "./literal-data.js";
 import {
   bookField,
@@ -37,7 +35,6 @@ import {
   parseGlosses,
   quote,
   type Reasoning,
-  readAvoid,
   readBooks,
   readGlossFile,
   readGreekTable,
@@ -51,7 +48,6 @@ import {
 } from "./translation.js";
 
 const GLOSSES = "data/lexicon/glosses/";
-const AVOID = "data/lexicon/readable-avoid.yaml";
 const GREEK_ONLY_BASELINE = "data/greek-only-baseline.tsv";
 const NAME_EXCEPTIONS = "data/name-exceptions.tsv";
 const LOANWORD_EXCEPTIONS = "data/loanword-exceptions.tsv";
@@ -98,8 +94,7 @@ function usage(): string {
     `  - each aligned word's lemma and sense are in ${GLOSSES} (a bare`,
     "    number means the first sense listed) and the segment uses its gloss",
     "  - the source's ambiguity is kept: no personal pronoun or name for a",
-    "    demonstrative, no name the Greek does not say (warnings do not fail)",
-    `  - the readable layer avoids the words in ${AVOID}`,
+    "    demonstrative, no name the Greek does not say",
     "  - refs and word numbers exist in data/greek/; status is draft or reviewed",
     "  - reasoning (concordance whys, translation notes, literal override and",
     "    phrase whys) does not appeal to the Hebrew, the Latin or other",
@@ -149,12 +144,7 @@ function bookChapters(book: BookRow): ChapterFile[] {
 }
 
 /** `check-book` */
-function checkBook(
-  book: BookRow,
-  glosses: Glosses,
-  avoid: readonly AvoidEntry[],
-  warn: (w: string) => void
-): string[] {
+function checkBook(book: BookRow, glosses: Glosses): string[] {
   const dir = translationDir(book);
   const tablePath = greekTablePath(book);
   const files = bookChapters(book);
@@ -187,8 +177,7 @@ function checkBook(
       chapter,
       withGeneratedLiteral(book, path, forms),
       verses,
-      glosses,
-      { avoid, warn }
+      glosses
     );
   });
 }
@@ -196,7 +185,7 @@ function checkBook(
 /**
  * ENTRIES with the generated literal layer (data/literal/, rule 16a) given to
  * each verse that leaves its own out, as an exported verse does (#126), so its
- * readable layer is checked against the literal layer the site shows.
+ * readable layer's alignment is checked against the Greek the site shows.
  */
 function withGeneratedLiteral(
   book: BookRow,
@@ -211,12 +200,6 @@ function withGeneratedLiteral(
       ? { ...e, ...(literal.find((v) => v.verse === e.verse) ?? {}), status: e.status }
       : e
   );
-}
-
-/** [entries, errors] for the optional avoid list. */
-function readAvoidList(): [readonly AvoidEntry[], string[]] {
-  const entries = existsSync(AVOID) ? safeRead(() => readAvoid(AVOID)) : [];
-  return typeof entries === "string" ? [[], [entries]] : [entries, []];
 }
 
 /** `read-concordance`: [entries, errors, reasoning] for the concordance files. */
@@ -379,7 +362,6 @@ function main(args: string[], out: string[], err: string[]): void {
   }
   const books = readBooks();
   const [glossEntries, glossErrors, glossWhys] = readConcordance();
-  const [avoid, avoidErrors] = readAvoidList();
   const glosses = parseGlosses(glossErrors.length === 0 ? glossEntries : []);
 
   if (args.length === 2 && args[0] === "--uses") {
@@ -398,8 +380,6 @@ function main(args: string[], out: string[], err: string[]): void {
   }
 
   const stems = books.map(bookFileStem);
-  const warnings: string[] = [];
-  const warn = (w: string) => warnings.push(w);
   const stray = sortStrings(readdirSync("data/translation"))
     .filter((d) => !(d === "README.md" || stems.includes(d)))
     .map(
@@ -416,10 +396,9 @@ function main(args: string[], out: string[], err: string[]): void {
         : [];
   const errors = [
     ...glossErrors,
-    ...avoidErrors,
     ...stray,
     // A broken concordance would make every chapter's lemmas look missing.
-    ...(glossErrors.length === 0 ? books.flatMap((b) => checkBook(b, glosses, avoid, warn)) : []),
+    ...(glossErrors.length === 0 ? books.flatMap((b) => checkBook(b, glosses)) : []),
     ...greekOnly,
     ...(glossErrors.length === 0
       ? checkNames(glossEntries, readNameExceptions(NAME_EXCEPTIONS)).map((m) => GLOSSES + ": " + m)
@@ -435,13 +414,9 @@ function main(args: string[], out: string[], err: string[]): void {
   const chapters = books
     .map((b) => chapterFiles(b).filter((f) => chapterFileNumber(f) !== false).length)
     .reduce((a, b) => a + b, 0);
-  for (const w of warnings) err.push(w + "\n");
   for (const e of errors) err.push(e + "\n");
   if (errors.length === 0) {
-    const n = warnings.length;
-    out.push(
-      `gsb-check: ${chapters} chapter file(s), the concordance and the avoid list pass${n === 0 ? "" : ` (${n} warning${n === 1 ? "" : "s"} above; review them)`}\n`
-    );
+    out.push(`gsb-check: ${chapters} chapter file(s) and the concordance pass\n`);
   } else {
     err.push(`gsb-check: ${errors.length} problem(s); fix them and rerun \`make gsb/lint\`\n`);
     throw new Exit(1);

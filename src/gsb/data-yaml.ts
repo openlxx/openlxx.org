@@ -16,20 +16,12 @@ import { Ajv2020, type ValidateFunction } from "ajv/dist/2020.js";
 import YAML, { isMap, isPair, isScalar, isSeq, type YAMLSeq } from "yaml";
 
 /** The kinds of data file, each with its schema data/schema/<kind>.schema.json. */
-export const KINDS = [
-  "glosses",
-  "readable-avoid",
-  "overrides",
-  "phrases",
-  "literal-chapter",
-  "translation",
-] as const;
+export const KINDS = ["glosses", "overrides", "phrases", "literal-chapter", "translation"] as const;
 export type Kind = (typeof KINDS)[number];
 
 /** The schema of each kind, by the data files' paths (repo-relative, or under a copy's root). */
 const KIND_PATHS: [Kind, RegExp][] = [
   ["glosses", /(^|\/)data\/lexicon\/glosses\/[^/]+\.yaml$/],
-  ["readable-avoid", /(^|\/)data\/lexicon\/readable-avoid\.yaml$/],
   ["overrides", /(^|\/)data\/literal\/overrides\/[^/]+\.yaml$/],
   ["phrases", /(^|\/)data\/literal\/phrases\.yaml$/],
   ["literal-chapter", /(^|\/)data\/literal\/\d\d-[^/]+\/[^/]+\.yaml$/],
@@ -138,7 +130,6 @@ export interface GlossSense {
   readonly sense: string;
   readonly gloss: readonly string[];
   readonly why: string;
-  readonly readable?: string;
   readonly verb?: readonly string[];
   readonly person?: true;
   readonly female?: true;
@@ -167,12 +158,6 @@ export interface GlossSense {
 export interface GlossEntry {
   readonly lemma: string;
   readonly senses: readonly GlossSense[];
-}
-/** A word the readable layer avoids (data/lexicon/readable-avoid.yaml). */
-export interface AvoidEntry {
-  readonly avoid: string;
-  readonly use: string;
-  readonly why: string;
 }
 /** A per-word override (data/literal/overrides/). */
 export interface WordOverride {
@@ -239,7 +224,6 @@ export type TranslationEntry = ChapterNote | TranslationVerse;
 /** The entry type of each kind of data file. */
 interface Entries {
   glosses: GlossEntry;
-  "readable-avoid": AvoidEntry;
   overrides: OverrideEntry;
   phrases: Phrase;
   "literal-chapter": LiteralVerse;

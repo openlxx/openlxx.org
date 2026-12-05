@@ -496,7 +496,7 @@
   literal:
     - ["And", 1]
     - ["the priest", 5, 6]
-    - ["will appease", [2, appease, "ἐξιλάσκομαι"]]
+    - ["will make atonement", [2, make-atonement, "ἐξιλάσκομαι"]]
     - ["concerning", 3]
     - ["him/it,", 4]
     - ["concerning", 7]
@@ -570,7 +570,7 @@
   literal:
     - ["and", 1]
     - ["the priest", 3, 4]
-    - ["will appease", [2, appease, "ἐξιλάσκομαι"]]
+    - ["will make atonement", [2, make-atonement, "ἐξιλάσκομαι"]]
     - ["concerning", 5]
     - ["the soul", 6, 7]
     - ["having acted involuntarily", [8, attributive], [9, act-involuntarily, "ἀκουσιάζομαι"]]
@@ -580,7 +580,7 @@
     - ["in front of", 13]
     - ["[the]"]
     - ["lord,", 14]
-    - ["to appease", [15, appease, "ἐξιλάσκομαι"]]
+    - ["to make atonement", [15, make-atonement, "ἐξιλάσκομαι"]]
     - ["concerning", 16]
     - ["him/it.", 17]
 

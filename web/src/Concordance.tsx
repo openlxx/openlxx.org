@@ -1,62 +1,80 @@
-// The concordance: /concordance/, every lemma in Greek order under its
-// letter, and /concordance/<lemma>/, a lemma's senses, forms and verses. Both
-// are static: nothing hydrates, and the lemma's play button is wired by
-// main.tsx (it is hidden until then).
-import type { LemmaEntry, LemmaLink } from "./page";
-import { CONCORDANCE, STUDY } from "./page";
+// The concordance: /concordance/, its letters; /concordance/α/, every lemma
+// under a letter in Greek order; and /concordance/<lemma>/, a lemma's senses,
+// forms and verses, or for the commonest (byBook) its books, each book's
+// verses at /concordance/<lemma>/<book>/. All are static: nothing hydrates,
+// and the lemma's play button is wired by main.tsx (it is hidden until then).
+import type { ConcordanceLetter, LemmaBook, LemmaEntry, LemmaLink } from "./page";
+import { byBook, CONCORDANCE, concordanceHref, lemmaBookHref, STUDY, verseCount } from "./page";
 import { Crumbs } from "./Reading";
 import { PlayIcon, SenseText } from "./Study";
 
 const plural = (n: number, word: string) =>
   `${n.toLocaleString("en-US")} ${word}${n === 1 ? "" : "s"}`;
 
-/** A lemma's letter: its first letter without accents or breathing, in capitals. */
-export const letterOf = (lemma: string) => lemma.normalize("NFD")[0].toUpperCase();
+/**
+ * The index used to hold every lemma under #letter-Α … #letter-Ω; this sends
+ * those old links on to the letter's own page.
+ */
+const oldLetterLinks = (letters: ConcordanceLetter[]) =>
+  `{const to=${JSON.stringify(Object.fromEntries(letters.map((l) => [`#letter-${l.letter}`, l.href])))}[decodeURIComponent(location.hash)];if(to)location.replace(to)}`;
 
-export function ConcordanceIndex({ lemmas }: { lemmas: LemmaLink[] }) {
-  const letters = new Map<string, LemmaLink[]>();
-  for (const l of lemmas) {
-    const k = letterOf(l.lemma);
-    letters.set(k, [...(letters.get(k) ?? []), l]);
-  }
+function LetterNav({ letters, current }: { letters: ConcordanceLetter[]; current?: string }) {
+  return (
+    <nav aria-label="Letters">
+      <ul className="chapter-list">
+        {letters.map((l) => (
+          <li key={l.letter}>
+            <a href={l.href} lang="grc" aria-current={l.letter === current ? "page" : undefined}>
+              {l.letter}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
+}
+
+export function ConcordanceIndex({ letters }: { letters: ConcordanceLetter[] }) {
+  const total = letters.reduce((n, l) => n + l.lemmas, 0);
   return (
     <div className="reading concordance">
+      <script dangerouslySetInnerHTML={{ __html: oldLetterLinks(letters) }} />
       <Crumbs root={{ href: STUDY, label: "Study" }} />
       <h1>Concordance</h1>
       <p className="lede">
         Every lemma of the Septuagint's Greek, with its senses, the forms it takes and each verse it
-        is in. {plural(lemmas.length, "lemma")}, in Greek alphabetical order.
+        is in. {plural(total, "lemma")}, in Greek alphabetical order. Choose a letter.
       </p>
-      <nav aria-label="Letters">
-        <ul className="chapter-list">
-          {[...letters.keys()].map((k) => (
-            <li key={k}>
-              <a href={`#letter-${k}`} lang="grc">
-                {k}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </nav>
-      {[...letters].map(([k, ls]) => (
-        <section key={k} aria-labelledby={`letter-${k}`}>
-          <h2 id={`letter-${k}`} lang="grc">
-            {k}
-          </h2>
-          <ul className="lemmas">
-            {ls.map((l) => (
-              <li key={l.lemma}>
-                <a href={l.href} lang="grc">
-                  {l.lemma}
-                </a>{" "}
-                <span className="meta">
-                  {(l.gloss ? `${l.gloss}, ` : "") + plural(l.uses, "use")}
-                </span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ))}
+      <LetterNav letters={letters} />
+    </div>
+  );
+}
+
+export function LetterPage({
+  letter,
+  letters,
+  lemmas,
+}: {
+  letter: string;
+  letters: ConcordanceLetter[];
+  lemmas: LemmaLink[];
+}) {
+  return (
+    <div className="reading concordance">
+      <Crumbs root={{ href: CONCORDANCE, label: "Concordance" }} />
+      <h1 lang="grc">{letter}</h1>
+      <p className="lede">{plural(lemmas.length, "lemma")}, in Greek alphabetical order.</p>
+      <LetterNav letters={letters} current={letter} />
+      <ul className="lemmas">
+        {lemmas.map((l) => (
+          <li key={l.lemma}>
+            <a href={l.href} lang="grc">
+              {l.lemma}
+            </a>{" "}
+            <span className="meta">{(l.gloss ? `${l.gloss}, ` : "") + plural(l.uses, "use")}</span>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }
@@ -85,7 +103,7 @@ export function LemmaPage({ entries }: { entries: LemmaEntry[] }) {
 function Entry({ entry: e, heading }: { entry: LemmaEntry; heading: boolean }) {
   // Under a shared page each lemma has its own h2 and its parts h3.
   const H = heading ? "h3" : "h2";
-  const verses = e.books.reduce((n, b) => n + b.verses.length, 0);
+  const verses = verseCount(e);
   return (
     <section aria-label={heading ? undefined : e.lemma}>
       {heading && <h2 lang="grc">{e.lemma}</h2>}
@@ -128,22 +146,62 @@ function Entry({ entry: e, heading }: { entry: LemmaEntry; heading: boolean }) {
           </li>
         ))}
       </ul>
-      <H>Verses</H>
-      {e.books.map((b) => (
-        <details key={b.english} open={verses <= OPEN_UP_TO || undefined}>
-          <summary>
-            {`${b.english} `}
-            <span className="meta">{`(${b.verses.length})`}</span>
-          </summary>
-          <p className="refs">
-            {b.verses.map((v) => (
-              <a key={v.href} href={v.href}>
-                {v.label}
-              </a>
-            ))}
+      {byBook(e) ? (
+        <>
+          <H>Books</H>
+          <p className="note">
+            <span lang="grc">{e.lemma}</span> is in too many verses for one page: choose a book.
           </p>
-        </details>
-      ))}
+          <ul className="lemmas">
+            {e.books.map((b) => (
+              <li key={b.slug}>
+                <a href={lemmaBookHref(e.lemma, b.slug)}>{b.english}</a>{" "}
+                <span className="meta">{plural(b.verses.length, "verse")}</span>
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : (
+        <>
+          <H>Verses</H>
+          {e.books.map((b) => (
+            <details key={b.english} open={verses <= OPEN_UP_TO || undefined}>
+              <summary>
+                {`${b.english} `}
+                <span className="meta">{`(${b.verses.length})`}</span>
+              </summary>
+              <Refs book={b} />
+            </details>
+          ))}
+        </>
+      )}
     </section>
+  );
+}
+
+const Refs = ({ book }: { book: LemmaBook }) => (
+  <p className="refs">
+    {book.verses.map((v) => (
+      <a key={v.href} href={v.href}>
+        {v.label}
+      </a>
+    ))}
+  </p>
+);
+
+/** A lemma listed by book: its verses in one book. */
+export function LemmaBookPage({ lemma, book }: { lemma: string; book: LemmaBook }) {
+  return (
+    <div className="reading concordance">
+      <Crumbs
+        root={{ href: CONCORDANCE, label: "Concordance" }}
+        book={{ href: concordanceHref(lemma), english: lemma }}
+      />
+      <h1>
+        <span lang="grc">{lemma}</span> in {book.english}
+      </h1>
+      <p>{plural(book.verses.length, "verse")}.</p>
+      <Refs book={book} />
+    </div>
   );
 }
