@@ -6,7 +6,7 @@ interface Client {
 
 export const listAcceptedTextQuery = `-- name: ListAcceptedText :many
 
-SELECT DISTINCT ON (a.ref) a.id, a.ref, a.number, a.reason, v.text
+SELECT DISTINCT ON (a.ref) a.id, a.ref, a.number, a.reason, v.text, v.aligned
 FROM acceptances a
 JOIN versions v ON v.ref = a.ref AND v.number = a.number
 WHERE a.ref = ANY($1::text[])
@@ -22,6 +22,7 @@ export interface ListAcceptedTextRow {
     number: number;
     reason: string | null;
     text: string;
+    aligned: boolean;
 }
 
 export async function listAcceptedText(client: Client, args: ListAcceptedTextArgs): Promise<ListAcceptedTextRow[]> {
@@ -36,7 +37,8 @@ export async function listAcceptedText(client: Client, args: ListAcceptedTextArg
             ref: row[1],
             number: row[2],
             reason: row[3],
-            text: row[4]
+            text: row[4],
+            aligned: row[5]
         };
     });
 }

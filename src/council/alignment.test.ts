@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  alignedSegments,
   alignmentProblem,
   applyAlign,
   carryOver,
@@ -49,6 +50,31 @@ describe("alignment coverage", () => {
     expect(alignmentProblem(NS, 7, [{ greek: [9], readable: [1] }])).toMatch(/not in this verse/);
     expect(alignmentProblem(NS, 7, [{ greek: [1], readable: [8] }])).toMatch(/not in this verse/);
     expect(alignmentProblem(NS, 7, [{ greek: [1], readable: [] }])).toMatch(/readable word/);
+  });
+});
+
+describe("the alignment as segments (#203)", () => {
+  it("cuts the text into runs of one group, a group's later runs continuing its Greek", () => {
+    expect(
+      alignedSegments({
+        text: "In the beginning God made",
+        groups: [
+          { greek: [1, 2], readable: [1, 3] },
+          { greek: [], readable: [2] },
+          { greek: [4, 5], readable: [4] },
+          { greek: [3], readable: [5] },
+        ],
+      })
+    ).toEqual([
+      { text: "In", ns: [1, 2], cont: false },
+      { text: "the", ns: [], cont: false },
+      { text: "beginning", ns: [1, 2], cont: true },
+      { text: "God", ns: [4, 5], cont: false },
+      { text: "made", ns: [3], cont: false },
+    ]);
+    expect(
+      alignedSegments({ text: "God spoke", groups: [{ greek: [1, 2, 3], readable: [1, 2] }] })
+    ).toEqual([{ text: "God spoke", ns: [1, 2, 3], cont: false }]);
   });
 });
 

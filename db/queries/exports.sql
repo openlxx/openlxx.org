@@ -1,9 +1,9 @@
 -- Exports (#126): src/council/export.ts.
 
--- Each verse's accepted version and its text, with the acceptance's id and,
--- when an admin forced it, the public reason.
+-- Each verse's accepted version and its text, whether it is aligned (#200),
+-- with the acceptance's id and, when an admin forced it, the public reason.
 -- name: ListAcceptedText :many
-SELECT DISTINCT ON (a.ref) a.id, a.ref, a.number, a.reason, v.text
+SELECT DISTINCT ON (a.ref) a.id, a.ref, a.number, a.reason, v.text, v.aligned
 FROM acceptances a
 JOIN versions v ON v.ref = a.ref AND v.number = a.number
 WHERE a.ref = ANY(sqlc.arg(refs)::text[])

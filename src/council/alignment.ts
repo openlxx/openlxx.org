@@ -222,3 +222,37 @@ export function applyAlign(
       return tidy([...groups.map(without), selected]);
   }
 }
+
+/** A run of readable words in one group, as the readable layer's segments carry it (#203). */
+export interface AlignedSegment {
+  readonly text: string;
+  /** The group's Greek words; none for supplied (or unaligned) English. */
+  readonly ns: readonly number[];
+  /** A later run of a group already begun: its Greek is continued ({cont: N}), not owned. */
+  readonly cont: boolean;
+}
+
+/**
+ * TEXT cut into segments by its GROUPS (#203): each run of readable words in
+ * one group is a segment with the group's Greek words, the group's first run
+ * owning them and any later run continuing them. A whole-verse group is one
+ * segment with every Greek word.
+ */
+export function alignedSegments({ text, groups }: Aligned): AlignedSegment[] {
+  const english = readableWords(text);
+  const groupOf = english.map((_, i) => groups.findIndex((g) => g.readable.includes(i + 1)));
+  const runs = english.reduce<{ readonly words: readonly string[]; readonly g: number }[]>(
+    (acc, w, i) => {
+      const last = acc.at(-1);
+      return last && last.g === groupOf[i]
+        ? [...acc.slice(0, -1), { words: [...last.words, w], g: last.g }]
+        : [...acc, { words: [w], g: groupOf[i]! }];
+    },
+    []
+  );
+  return runs.map((r, k) => ({
+    text: r.words.join(" "),
+    ns: r.g < 0 ? [] : groups[r.g]!.greek,
+    cont: r.g >= 0 && runs.slice(0, k).some((p) => p.g === r.g),
+  }));
+}

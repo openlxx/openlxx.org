@@ -107,11 +107,16 @@ A `{cont: N}` takes no sense or lemma (it shares its word's). It must come
 after the word's own segment, and a segment cannot both own and continue a
 word. The aligned readable layer may use `{cont: N}` the same way.
 
-The export from the council (`npm run council:export`, #156) aligns the
-readable layer only where the council kept a literal segment's English whole
-(case and punctuation aside): such a run takes that segment's refs. Everything
-else it changed, added or moved is a segment with no refs and no brackets,
-English the export left unaligned to the Greek.
+The export from the council (`npm run council:export`) writes the readable
+layer as the council aligned it (#203): each run of readable words in one
+alignment group is a segment with the group's Greek words, a later run of the
+same group continues them with `{cont: N}`, supplied English is a segment with
+no refs, and a whole-verse group is one segment referring to every Greek word.
+A verse accepted before alignments (#198) has none; for it the export aligns
+the readable layer only where the council kept a literal segment's English
+whole (case and punctuation aside, #156): such a run takes that segment's
+refs, and everything else it changed, added or moved is a segment with no
+refs and no brackets, English the export left unaligned to the Greek.
 
 ### Adding a sense to a lemma
 

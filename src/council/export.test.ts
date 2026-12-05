@@ -11,12 +11,19 @@ import {
 } from "../gsb/translation.js";
 import { forceAccept } from "./approvals.js";
 import type { Segment } from "../gsb/data-yaml.js";
-import { alignReadable, COUNCIL, councilNotes, exportBook, exportChapter } from "./export.js";
+import {
+  alignReadable,
+  COUNCIL,
+  councilNotes,
+  exportBook,
+  exportChapter,
+  readableSegments,
+} from "./export.js";
 import { listExports } from "./queries/exports_sql.js";
 import { createThread, setResolved } from "./queries/threads_sql.js";
 import { createUser } from "./queries/users_sql.js";
 import { ALIGNED, skipWithoutCouncilDb, withRollback } from "./testing.js";
-import { saveVersion } from "./versions.js";
+import { saveVersion, versionAlignment } from "./versions.js";
 
 describe("exportChapter", () => {
   it("writes the readable text as reviewed, keeping the file's notes and literal layer", () => {
@@ -147,6 +154,20 @@ describe("alignReadable", () => {
   });
 });
 
+describe("readableSegments", () => {
+  it("writes the council's alignment as segments: refs, {cont: N} and supplied (#203)", () => {
+    expect(
+      readableSegments({
+        text: "In the beginning",
+        groups: [
+          { greek: [1, 2], readable: [1, 3] },
+          { greek: [], readable: [2] },
+        ],
+      })
+    ).toEqual([["In", 1, 2], ["the"], ["beginning", { cont: 1 }, { cont: 2 }]]);
+  });
+});
+
 describe("councilNotes", () => {
   it("keeps forced reasons and resolved threads, Greek and literal ones on their first word", () => {
     const notes = councilNotes(
@@ -182,7 +203,10 @@ describe("exportBook", () => {
             mkdirSync(join(root, f, ".."), { recursive: true });
             cpSync(f, join(root, f), { recursive: true });
           }
-          const refs = [...new Set(readGreekTable("data/greek/39-obad.tsv").map(([ref]) => ref))];
+          const table = readGreekTable("data/greek/39-obad.tsv");
+          const refs = [...new Set(table.map(([ref]) => ref))];
+          const greek = (ref: string) =>
+            table.find(([r]) => r === ref)![1].map((w) => ({ n: w.n as number, word: w.text }));
           const admin = (await createUser(db, {
             displayName: `export-${randomUUID()}`,
             passwordHash: "x",
@@ -195,7 +219,14 @@ describe("exportBook", () => {
           const verse1 = ["The vision", ...literal.slice(1).map((s) => s[0])].join(" ");
           for (const ref of refs) {
             const text = ref === "obad.1.1" ? verse1 : `Accepted ${ref}.`;
-            await saveVersion(db, { ref, text, author: admin, alignment: ALIGNED });
+            // Verse 3 has the council's own alignment (#203): the whole verse as one group.
+            const own =
+              ref === "obad.1.3"
+                ? versionAlignment({ ref, words: greek(ref), segments: [] }, text, [
+                    { greek: greek(ref).map((w) => w.n), readable: [1, 2] },
+                  ])
+                : ALIGNED;
+            await saveVersion(db, { ref, text, author: admin, alignment: own });
             if (ref !== "obad.1.21") {
               await forceAccept(db, { ref, number: 1, admin, reason: "Test." });
             }
@@ -240,6 +271,9 @@ describe("exportBook", () => {
             ],
           });
           expect(verses[1]).toMatchObject({ readable: "Accepted obad.1.2." });
+          expect(verses[2]).toMatchObject({
+            readable: [["Accepted obad.1.3.", ...greek("obad.1.3").map((w) => w.n)]],
+          });
           expect((await listExports(db)).find((e) => e.book === "obad")?.newer).toBe(0);
           await saveVersion(db, {
             ref: "obad.1.5",
