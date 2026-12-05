@@ -3,7 +3,10 @@
 // build time by web/prerender.ts; nothing here reads the database again.
 import {
   concordanceHref,
+  concordanceLetterHref,
+  letterOf,
   studyHref,
+  type ConcordanceLetter,
   type LemmaEntry,
   type LemmaLink,
   type StudyChapter,
@@ -81,16 +84,34 @@ export function concordancePages(entries: LemmaEntry[]): Map<string, LemmaEntry[
     // A lemma becomes a directory name: never let one leave /concordance/.
     if (/[/\\]|^\.\.?$/.test(e.lemma))
       throw new Error(`lemma ${JSON.stringify(e.lemma)} can't be a path`);
+    // Nor take a letter's page (/concordance/α/).
+    if (href === concordanceLetterHref(letterOf(e.lemma)))
+      throw new Error(`lemma ${JSON.stringify(e.lemma)} has the same page as its letter`);
     pages.set(href, [...(pages.get(href) ?? []), e]);
   }
   return pages;
 }
 
-/** The index's lines. */
-export const lemmaLinks = (entries: LemmaEntry[]): LemmaLink[] =>
-  entries.map((e) => ({
-    lemma: e.lemma,
-    href: concordanceHref(e.lemma),
-    uses: e.uses,
-    gloss: e.senses[0]?.gloss || undefined,
+/** The index's lines, by letter in the entries' order. */
+export function letterLinks(entries: LemmaEntry[]): Map<string, LemmaLink[]> {
+  const letters = new Map<string, LemmaLink[]>();
+  for (const e of entries) {
+    const k = letterOf(e.lemma);
+    const link = {
+      lemma: e.lemma,
+      href: concordanceHref(e.lemma),
+      uses: e.uses,
+      gloss: e.senses[0]?.gloss || undefined,
+    };
+    letters.set(k, [...(letters.get(k) ?? []), link]);
+  }
+  return letters;
+}
+
+/** The index's letters, each with its page and how many lemmas it has. */
+export const concordanceLetters = (letters: Map<string, LemmaLink[]>): ConcordanceLetter[] =>
+  [...letters].map(([letter, ls]) => ({
+    letter,
+    href: concordanceLetterHref(letter),
+    lemmas: ls.length,
   }));

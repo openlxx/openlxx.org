@@ -1,6 +1,6 @@
 import { ACCOUNT_TITLES, AccountPage } from "./Account";
 import { AttentionPage } from "./Attention";
-import { ConcordanceIndex, LemmaPage } from "./Concordance";
+import { ConcordanceIndex, LemmaPage, LetterPage } from "./Concordance";
 import { Home } from "./Home";
 import { DataPage } from "./Data";
 import { Layout } from "./Layout";
@@ -39,7 +39,9 @@ export function App({ page, viewer }: { page: Page; viewer?: Viewer | null }) {
       ) : page.kind === "study" ? (
         <StudyPage chapter={page.chapter} />
       ) : page.kind === "concordance" ? (
-        <ConcordanceIndex lemmas={page.lemmas} />
+        <ConcordanceIndex letters={page.letters} />
+      ) : page.kind === "letter" ? (
+        <LetterPage letter={page.letter} letters={page.letters} lemmas={page.lemmas} />
       ) : page.kind === "lemma" ? (
         <LemmaPage entries={page.entries} />
       ) : page.kind === "data" ? (
@@ -140,6 +142,11 @@ export function head(page: Page): { title: string; description: string } {
         title: `Concordance: ${site}`,
         description:
           "Every lemma of the Septuagint's Greek with its senses, its forms and every verse it is in.",
+      };
+    case "letter":
+      return {
+        title: `${page.letter}, concordance: ${site}`,
+        description: `The lemmas of the Septuagint's Greek under ${page.letter}, each with its senses, its forms and every verse it is in.`,
       };
     case "lemma": {
       const lemmas = page.entries.map((e) => e.lemma).join(", ");
