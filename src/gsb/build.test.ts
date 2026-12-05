@@ -165,14 +165,14 @@ describe("gsb-build on data/sources/ (parity with the committed tables)", () => 
       "NT: merging Nestle 1904 with the Textus Receptus",
       "LXX: 39 of 55 books transcribed",
     ]);
-    expect(lines.slice(-2)).toEqual(["gsb-build: 72 files, 72 changed", ""]);
+    expect(lines.slice(-2)).toEqual(["gsb-build: 73 files, 73 changed", ""]);
     expect(lines).toContain("  data/greek/60-matt.tsv: wrote");
   });
 
   it("reproduces data/greek/, data/reports/ and data/lexicon/strongs.tsv byte for byte", () => {
     const built = outputs(root);
     expect(built).toEqual(outputs(repo));
-    expect(built.length).toBe(72);
+    expect(built.length).toBe(73);
     for (const f of built) {
       expect(readFileSync(join(root, f)).equals(readFileSync(f)), f).toBe(true);
     }
@@ -189,7 +189,7 @@ describe("gsb-build on data/sources/ (parity with the committed tables)", () => 
         "LXX: 39 of 55 books transcribed\n" +
         "  data/reports/old.tsv: STRAY (no longer produced by the build)\n" +
         "  data/greek/86-rev.tsv: stale\n" +
-        "gsb-build: 72 files, 2 changed\n",
+        "gsb-build: 73 files, 2 changed\n",
       stderr: "gsb-build: data/ output is out of date -- run `make gsb` to rebuild\n",
     });
   }, 120_000);

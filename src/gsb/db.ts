@@ -77,6 +77,13 @@ import {
   isContRef,
   refN,
 } from "./translation.js";
+import {
+  APPARATUS,
+  inScope,
+  readApparatusRows,
+  WITNESS_COLUMNS,
+  witnessValues,
+} from "./witnesses.js";
 
 type F = false;
 
@@ -904,6 +911,17 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
       ["ref", "n", "book", "pre", "word", "post", "lemma", "strong", "morph", "flags"],
       wordRows
     );
+    // Other manuscripts' readings (#217), from Swete's apparatus: the Old
+    // Testament outside the deuterocanon.
+    if (ot && bookField(book, "deuterocanonical") !== "yes") {
+      yield* insert(
+        "witness_readings",
+        WITNESS_COLUMNS,
+        readApparatusRows(`${APPARATUS}/${bookFileStem(book)}.tsv`)
+          .filter(inScope)
+          .map(witnessValues)
+      );
+    }
     // ponytail: Psalms only, the one book the site sets as poetry lines (#88);
     // Proverbs, Job and the rest have the markers too, add them here to show theirs.
     if (id === "ps") {

@@ -151,7 +151,7 @@ gsb/literal/redundant: ## List the literal overrides, fields and pins that chang
 GSB_DB := build/gsb/gsb.sqlite
 GSB_DB_INPUTS := $(wildcard data/books.tsv data/README.md data/schema.sql data/greek/*.tsv data/lexicon/* \
 	data/translation/*.md data/translation/*/*.yaml data/reports/*.tsv data/sources/*/README.md \
-	data/sources/swete/*.tsv data/sources/swete/pages/*/*.txt data/lexicon/glosses/*.yaml \
+	data/sources/swete/*.tsv data/sources/swete/apparatus/*.tsv data/sources/swete/pages/*/*.txt data/lexicon/glosses/*.yaml \
 	data/literal/*.yaml data/literal/*/*.yaml data/literal/*/*.tsv data/audio/capitals.tsv) \
 	$(filter-out %.test.ts,$(wildcard src/gsb/*.ts))
 

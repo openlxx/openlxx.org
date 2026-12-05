@@ -1,0 +1,139 @@
+// Witness readings (#217): the rows loaded into gsb.sqlite and the report of
+// where B stands alone.
+
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { ROWS_HEADER } from "./swete-apparatus.js";
+import {
+  type ApparatusRow,
+  B_ALONE,
+  bAlone,
+  bAloneReport,
+  firstHand,
+  inScope,
+  spellingKey,
+  witnessValues,
+  wordSpan,
+} from "./witnesses.js";
+
+/** A rows-file row from its fields in `ROWS_HEADER` order. */
+const row = (line: string): ApparatusRow =>
+  Object.fromEntries(ROWS_HEADER.split("\t").map((c, i) => [c, line.split("|")[i] ?? ""]));
+
+// book|ref|leaf|line|note|lemma|common|words|matched|witness|kind|op|reading|marks|status
+const note = (witness: string, kind: string, reading = "x", n = "1") =>
+  row(
+    `ruth|1:1|570|1|${n}|λ|1:1|3|λόγος|${witness}|${kind}|${kind === "omission" ? "om" : ""}|${reading}||ok`
+  );
+
+describe("wordSpan", () => {
+  it("reads one word, a span, and a span into another verse", () => {
+    expect(wordSpan("5")).toEqual([5, null, 5]);
+    expect(wordSpan("3-5")).toEqual([3, null, 5]);
+    expect(wordSpan("16-1:7#2")).toEqual([16, "1:7", 2]);
+    expect(wordSpan("1-4:17aa#7")).toEqual([1, "4:17aa", 7]);
+    expect(wordSpan("")).toBeNull();
+  });
+});
+
+describe("witnessValues", () => {
+  it("gives the verse refs, the span and the manuscript", () => {
+    const r = row("gen|1:6-7|33|3|1|{ὕδατος}|1:6|16-1:7#2|ὕδατος|Aᵃ|agrees||υδατος|sup ras|ok");
+    expect(witnessValues(r)).toEqual([
+      "swete",
+      "gen",
+      "gen.1.6",
+      16,
+      "gen.1.7",
+      2,
+      "1:6-7",
+      33,
+      3,
+      1,
+      "{ὕδατος}",
+      "Aᵃ",
+      "A",
+      "agrees",
+      "",
+      "υδατος",
+      "sup ras",
+      "ok",
+    ]);
+  });
+  it("leaves a row on no verse without one", () => {
+    const r = row("ruth|subscr|576|9|1||||Ρουθ|B|remark||||title");
+    expect(witnessValues(r).slice(2, 6)).toEqual(["", "", "", ""]);
+  });
+  it("leaves out Psalm 151", () => {
+    expect(inScope(row("ps|151:1|435|1|1|λ|151:1|1|λ|A|substitution||x||ok"))).toBe(false);
+    expect(inScope(row("ps|150:1|435|1|1|λ|150:1|1|λ|A|substitution||x||ok"))).toBe(true);
+  });
+});
+
+describe("firstHand", () => {
+  it("tells a first hand from a corrector", () => {
+    for (const w of ["A", "A*", "A*ᵛⁱᵈ", "A?", "87", "ℵ*", "𝐷"]) expect(firstHand(w)).toBe(true);
+    for (const w of ["Aᵃ", "A¹", "Aᵐᵍ", "Bᵃᵇ", "ℵᶜ·ᵃ", "87ᵐᵍ"]) expect(firstHand(w)).toBe(false);
+  });
+});
+
+describe("spellingKey", () => {
+  it("folds itacism, assimilation and final ν", () => {
+    expect(spellingKey("ἐγκατέλιπεν")).toBe(spellingKey("ενκατελειπε"));
+    expect(spellingKey("Σειὼν")).toBe(spellingKey("Σιων"));
+    expect(spellingKey("λόγος")).not.toBe(spellingKey("λογου"));
+  });
+});
+
+describe("bAlone", () => {
+  const margin = new Map([["ruth:570", "AF"]]);
+  it("finds B alone where every collated manuscript differs", () => {
+    const out = bAlone([note("A", "substitution", "y"), note("F", "omission", "")], margin);
+    expect(out).toEqual([
+      ["ruth.1.1", "3", "λόγος", "570", "1", "1", "alone", "", "y A | om F", "", "AF", "margin"],
+    ]);
+  });
+  it("does not where a collated manuscript is silent (it reads our text)", () => {
+    expect(bAlone([note("A", "substitution")], margin)).toEqual([]);
+  });
+  it("counts first hands only, and an agreeing first hand stands with B", () => {
+    const rows = [note("A", "substitution"), note("F*", "substitution"), note("Fᵃ", "agrees")];
+    expect(bAlone(rows, margin)[0][6]).toBe("alone");
+    const m = new Map([["ruth:570", "ℵACF"]]);
+    const near = bAlone(
+      [
+        note("A", "substitution"),
+        note("C", "substitution"),
+        note("F", "substitution"),
+        note("ℵ", "agrees"),
+      ],
+      m
+    );
+    expect(near[0].slice(6, 8)).toEqual(["nearly alone", "ℵ"]);
+  });
+  it("skips a note where B's first hand differs from our text", () => {
+    const rows = [note("A", "substitution"), note("F", "substitution"), note("B*", "substitution")];
+    expect(bAlone(rows, margin)).toEqual([]);
+  });
+  it("without a margin siglum, takes the manuscripts cited on the leaf", () => {
+    const none = new Map([["ruth:570", null]]);
+    const rows = [
+      note("A", "substitution"),
+      note("F", "substitution"),
+      note("C", "substitution", "z", "2"),
+    ];
+    // C is cited on the leaf (note 2) and silent in note 1: it stands with B
+    expect(bAlone(rows, none)).toEqual([]);
+    expect(bAlone(rows.slice(0, 2), none)[0].slice(10)).toEqual(["AF", "cited"]);
+  });
+  it("marks a reading that is only our words spelled otherwise", () => {
+    const rows = [note("A", "substitution", "λογος"), note("F", "substitution", "λογος")];
+    expect(bAlone(rows, margin)[0][9]).toBe("yes");
+  });
+});
+
+describe("the committed report", () => {
+  it("is what the apparatus rows give (make gsb)", () => {
+    expect(readFileSync(B_ALONE, "utf8")).toBe(bAloneReport());
+  });
+});
