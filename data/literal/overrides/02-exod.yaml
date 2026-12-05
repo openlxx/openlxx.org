@@ -462,9 +462,6 @@
 - word: "exod.15.18#2"
   before: "[is]"
   why: "Κύριος βασιλεύων: verbless clause, the participle is the predicate."
-- word: "exod.15.22#1"
-  sense: remove
-  why: "Ἐξῆρεν δὲ Μωυσῆς τοὺς υἱούς: transitive, with an object: he led them away; \"uplifted\" reads as hoisting the people (reviewer)."
 - word: "exod.15.22#16"
   tag: "N-GSF"
   why: "τὴν ἔρημον Σούρ: the wilderness of Shur; the name was read as the subject of ἤγαγεν."
@@ -3050,3 +3047,9 @@
 - word: "exod.23.5#13"
   english: "his/its"
   why: "ὑπὸ τὸν γόμον αὐτοῦ: the burden of the beast (τὸ ὑποζύγιον) or of the enemy (τοῦ ἐχθροῦ σου); the Greek leaves it open."
+- word: "exod.14.19#1"
+  sense: set-out
+  why: "ἐξῆρεν δὲ ὁ ἄγγελος: the angel set out, intransitive; the form row's sense is the transitive \"remove\" (#84)."
+- word: "exod.14.19#19"
+  sense: set-out
+  why: "ἐξῆρεν δὲ καὶ ὁ στύλος: the pillar set out, intransitive; the form row's sense is the transitive \"remove\" (#84)."
