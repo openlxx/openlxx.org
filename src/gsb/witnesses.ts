@@ -117,6 +117,14 @@ const at = (cv: string): number => {
   return m ? Number(m[1]) * 1000 + Number(m[2]) : 0;
 };
 
+/** The manuscript Swete prints as his text at BOOK's SWETE_REF (`c:v`): B, A or ℵ (`NOT_B`), 87 in Daniel. */
+export function textManuscript(book: string, sweteRef: string): string {
+  if (book === "dan") return "87";
+  const gap = NOT_B[book];
+  const a = at(sweteRef);
+  return gap && a >= gap[0] && a <= gap[1] ? (book === "gen" ? "A" : "ℵ") : "B";
+}
+
 /**
  * Whether a siglum is a manuscript's first hand: no corrector, perhaps
  * starred or doubtful (`A`, `A*`, `A*ᵛⁱᵈ`, `A?`), not `Aᵃ`, `A¹`, `Aᵐᵍ`.
@@ -130,12 +138,12 @@ export function firstHand(w: string): boolean {
 export const collatedManuscripts = (s: string): string[] =>
   s === "-" ? [] : [...s.matchAll(/[0-9]{2,3}|./gu)].map((m) => m[0]);
 
-/** A leaf's `# collated` line, by `book:leaf`; null where the leaf has none. */
-export function readCollated(dir = APPARATUS): Map<string, string | null> {
+/** A leaf's `# collated` line, by `book:leaf`; null where the leaf has none. BOOK: that book's leaves only. */
+export function readCollated(dir = APPARATUS, only?: string): Map<string, string | null> {
   const m = new Map<string, string | null>();
   if (!existsSync(dir)) return m;
   for (const book of readdirSync(dir, { withFileTypes: true })) {
-    if (!book.isDirectory()) continue;
+    if (!book.isDirectory() || (only !== undefined && book.name !== only)) continue;
     for (const f of readdirSync(`${dir}/${book.name}`)) {
       const leaf = /^v[0-9]+-([0-9]+)\.txt$/.exec(f)?.[1];
       if (leaf === undefined) continue;
