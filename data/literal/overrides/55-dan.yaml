@@ -502,78 +502,6 @@
 - word: "dan.3.15#54"
   english: "god"
   why: "ποῖος θεός: \"what sort of god\", any god at all, lower case per the θεός gloss."
-- verse: "dan.3.3"
-  why: "καὶ ἔστησαν οἱ προσγεγραμμένοι κατέναντι τῆς εἰκόνος ἧς ἔστησε ...: κατέναντι goes with ἔστησαν, \"stood opposite the image\"; the subject move took the prepositional phrase along as the participle's complement and left the relative after \"stood\", \"the [ones] enlisted opposite the image stood which ...\" (rule fault: subject move carrying a following prepositional phrase that belongs to the verb and has a relative after it)."
-  literal:
-    - ["At that time", 1]
-    - ["consuls", [3, consul, "ὕπατος"]]
-    - ["were gathered,", 2]
-    - ["generals,", 4]
-    - ["local rulers,", [5, local-ruler, "τοπάρχης"]]
-    - ["governing,", 6]
-    - ["great", 8]
-    - ["tyrants", [7, tyrant, "τύραννος"]]
-    - ["upon", 9]
-    - ["authorities,", 10]
-    - ["and", 11]
-    - ["all", 12]
-    - ["the rulers", 13, 14]
-    - ["of the countries,", 15, [16, country, "χώρα"]]
-    - ["of coming", [17, infinitive], 18]
-    - ["into", 19]
-    - ["the dedication", 20, [21, dedication, "ἐγκαινισμός"]]
-    - ["of the image", 22, 23]
-    - ["which", 24]
-    - ["Nabouchodonosor", [26, name, "Ναβουχοδονοσόρ"]]
-    - ["the king", 27, 28]
-    - ["set up.", [25, set-up, "ἵστημι"]]
-    - ["And", 29]
-    - ["the [ones] enlisted", 31, [32, enlist, "προσγράφω"]]
-    - ["stood", 30]
-    - ["opposite", 33]
-    - ["the image", 34, 35]
-    - ["which", 36]
-    - ["Nabouchodonosor", [38, name, "Ναβουχοδονοσόρ"]]
-    - ["set up.", [37, set-up, "ἵστημι"]]
-- verse: "dan.3.91"
-  why: "ἐν τῷ ἀκοῦσαι τὸν βασιλέα ὑμνούντων αὐτῶν: the accusative is the infinitive's subject and the genitive participle with αὐτῶν its object, \"in the king's hearing them hymning\"; the rules made the king the one heard (rule fault: ἀκούω takes a genitive object, so the accusative after its articular infinitive should be the subject). The rest as generated with the word overrides of this verse."
-  literal:
-    - ["And", 1]
-    - ["it came to be", 2]
-    - ["in", 3]
-    - ["the king's", 6, 7]
-    - ["hearing", [4, infinitive], 5]
-    - ["them", 9]
-    - ["hymning", [8, hymn, "ὑμνέω"]]
-    - ["and", 10]
-    - ["having stood", 11]
-    - ["he was viewing", 12]
-    - ["them", 13]
-    - ["living;", 14]
-    - ["at that time", 15]
-    - ["Nabouchodonosor", [16, name, "Ναβουχοδονοσόρ"]]
-    - ["the king", 17, 18]
-    - ["marveled,", [19, marvel, "θαυμάζω"]]
-    - ["and", 20]
-    - ["stood up", 21]
-    - ["having hastened", 22]
-    - ["and", 23]
-    - ["said", 24]
-    - ["to his", 27]
-    - ["friends,", [25, absorbed], 26]
-    - ["Not", [28, not]]
-    - ["three", 30]
-    - ["men", 29]
-    - ["we cast", [31, cast, "βάλλω"]]
-    - ["into", 32]
-    - ["midst", [33, midst]]
-    - ["of the fire", 34, 35]
-    - ["shackled?", [36, shackle, "πεδάω"]]
-    - ["And", 37]
-    - ["they said", 38]
-    - ["to the king,", 39, 40]
-    - ["Truly,", 41]
-    - ["king.", 42]
 - word: "dan.2.5#36"
   tag: "A-ASN"
   why: "εἰς τὸ βασιλικόν: neuter, agreeing with its article."
@@ -1319,115 +1247,24 @@
 - word: "dan.7.28#18"
   sense: set-steadfastly
   why: "τὸ ῥῆμα ἐν καρδίᾳ μου ἐστήριξα: fixed the matter firmly in his heart, not \"supported\"."
-- verse: "dan.5.1"
-  why: "Swete's summary paragraph before chapter 5. Βαλτασάρ (three times) is the king Belshazzar (lemma Βαλτασάρ (II)). ἐν αὐτῇ τῇ νυκτί: the intensive αὐτός before article + noun, \"in the night itself\"; the rules gave \"In it by the night\" (rule fault, as Lev 22:30, Esth 8:1). ὡσεὶ ἀνθρώπου: likeness, \"as it were\", not a measure. ἐν τῷ τόπῳ αὐτοῦ: the rules took the wine as the antecedent (\"its place\"); the open form. τῷ θεῷ τῷ ὑψίστῳ: the dative of the one not given praise, \"to\". τοῦ λύχνους: Swete prints the accusative plural after the genitive article; read as the genitive singular λύχνου, \"the lamp\" (misprint or the manuscript's slip; check the scan, for the owner). Μανή, φαρές, θεκέλ: the words written, not genitives of the lamp; φαρές is Peres (sense peres), not Judah's son Perez."
-  literal:
-    - ["Baltasar", [1, name, "Βαλτασάρ (II)"]]
-    - ["the king", 2, 3]
-    - ["made", 4]
-    - ["great", 6]
-    - ["reception", 5]
-    - ["in", 7]
-    - ["day", 8]
-    - ["of dedication", [9, dedication, "ἐγκαινισμός"]]
-    - ["of his", 12]
-    - ["royal residences;", [10, absorbed], [11, royal-residence, "βασίλειος"]]
-    - ["he/she/it called", 13]
-    - ["two thousand", [15, two-thousand, "δισχίλιοι"]]
-    - ["men.", 14]
-    - ["In", 16]
-    - ["that", 19]
-    - ["day", [17, absorbed], 18]
-    - ["Baltasar", [20, name, "Βαλτασάρ (II)"]]
-    - ["being elevated", [21, elevate, "ἐνυψόω"]]
-    - ["from", 22]
-    - ["the wine", 23, 24]
-    - ["and", 25]
-    - ["boasting", 26]
-    - ["he praised", 27]
-    - ["all", 28]
-    - ["the gods", 29, 30]
-    - ["of the nations", 31, 32]
-    - ["the molded", 33, [34, molded, "χωνευτός"]]
-    - ["and", 35]
-    - ["graven", [36, graven, "γλυπτός"]]
-    - ["in", 37]
-    - ["his/its", 40]
-    - ["place,", [38, absorbed], 39]
-    - ["and", 41]
-    - ["to most high", [42, unrendered], [44, attributive], [45, most-high, "ὕψιστος"]]
-    - ["God", 43]
-    - ["he/she/it did not give", 46, 47]
-    - ["laudation.", [48, laudation, "αἴνεσις"]]
-    - ["In the", 49, 51]
-    - ["night", 52]
-    - ["itself", [50, intensive]]
-    - ["fingers", [54, finger, "δάκτυλος"]]
-    - ["went forth", 53]
-    - ["as it were", [55, as-it-were, "ὡσεί"]]
-    - ["of human", 56]
-    - ["and", 57]
-    - ["inscribed", [58, inscribe, "ἐπιγράφω"]]
-    - ["upon", 59]
-    - ["the wall", 60, [61, wall, "τοῖχος"]]
-    - ["of his", 63]
-    - ["house", 62]
-    - ["upon", 64]
-    - ["the plaster", 65, [66, plaster, "κονίαμα"]]
-    - ["opposite", 67]
-    - ["the lamp", 68, [69, lamp, "λύχνος"]]
-    - ["Mane,", [70, name, "Μανή"]]
-    - ["Phares,", [71, peres, "Φάρες"]]
-    - ["Thekel.", [72, name, "Θεκέλ"]]
-    - ["But", 74]
-    - ["their", 77]
-    - ["translation", [75, absorbed], 76]
-    - ["is;", 73]
-    - ["Mane,", [78, name, "Μανή"]]
-    - ["he/she/it has been numbered;", [79, number, "ἀριθμέω"]]
-    - ["Phares,", [80, peres, "Φάρες"]]
-    - ["he/she/it has been uplifted;", [81, uplift, "ἐξαίρω"]]
-    - ["Thekel,", [82, name, "Θεκέλ"]]
-    - ["he/she/it has been established.", [83, establish, "ἵστημι"]]
-    - ["Baltasar", [84, name, "Βαλτασάρ (II)"]]
-    - ["the king", 85, 86]
-    - ["made", 87]
-    - ["feasting", [88, feasting, "ἑστιατορεία"]]
-    - ["great", 89]
-    - ["to his", 92]
-    - ["comrades.", [90, absorbed], 91]
+- word: "dan.5.1#40"
+  english: "his/its"
+  why: "ἐν τῷ τόπῳ αὐτοῦ: the rules took the wine as the antecedent (\"its place\"); the open form (was in this verse's pin)."
+- word: "dan.5.1#42"
+  helper: "to"
+  why: "τῷ θεῷ τῷ ὑψίστῳ οὐκ ἔδωκεν αἴνεσιν: the dative of the one not given praise, \"to most high God\" (was in this verse's pin)."
+- word: "dan.5.1#55"
+  sense: as-it-were
+  why: "ὡσεὶ ἀνθρώπου: likeness, \"as it were\", not a measure (\"about of human\"; was in this verse's pin)."
+- word: "dan.5.1#70"
+  helper: ""
+  why: "κατέναντι τοῦ λύχνου Μανή, φαρές, θεκέλ: the words written, not genitives of the lamp (was in this verse's pin)."
+- word: "dan.5.5#8"
+  sense: as-it-were
+  why: "ὡσεὶ χειρὸς ἀνθρώπου: likeness, \"as it were\", not a measure (was in this verse's pin)."
 - word: "dan.5.1#69"
   tag: "N-GSM"
   why: "τοῦ λύχνους: Swete prints the accusative plural after the genitive article; read as the genitive λύχνου (misprint or the manuscript's slip; for the owner). The verse is pinned; this keeps the article check honest."
-- verse: "dan.5.5"
-  why: "ἐν αὐτῇ τῇ ὥρᾳ ἐκείνῃ: the intensive αὐτός, \"in that hour itself\"; the rules gave \"In her/it to that hour\" (rule fault, as 5:1). ὡσεὶ χειρὸς ἀνθρώπου: likeness, \"as it were\". τοῦ βασιλέως Βαλτασάρ: the name in apposition, the king Belshazzar, not \"the king of Belteshazzar\". The rest as generated."
-  literal:
-    - ["In", 1]
-    - ["that", 5]
-    - ["hour", [3, absorbed], 4]
-    - ["itself", [2, intensive]]
-    - ["fingers", [7, finger, "δάκτυλος"]]
-    - ["went forth", 6]
-    - ["as it were", [8, as-it-were, "ὡσεί"]]
-    - ["of hand", 9]
-    - ["of human", 10]
-    - ["and", 11]
-    - ["wrote", 12]
-    - ["upon", 13]
-    - ["the wall", 14, [15, wall, "τοῖχος"]]
-    - ["of his", 18]
-    - ["house", [16, absorbed], 17]
-    - ["upon", 19]
-    - ["the plaster;", 20, [21, plaster, "κονίαμα"]]
-    - ["opposite", 22]
-    - ["the light", 23, 24]
-    - ["in front of", 25]
-    - ["the king", 26, 27]
-    - ["Baltasar,", [28, name, "Βαλτασάρ (II)"]]
-    - ["and", 29]
-    - ["he/she/it saw", [30, see, "ὁράω"]]
-    - ["writing", [32, write, "γράφω"]]
-    - ["hand.", 31]
 - word: "dan.5.12#5"
   english: "him/it"
   why: "ἐν αὐτῷ: the man of 5:11; the rules took the neuter πνεῦμα (\"in it\"), the spirit in itself. The open form."
@@ -1477,32 +1314,6 @@
 - word: "dan.11.5#14"
   helper: "with"
   why: "δυναστεύσει δυναστείᾳ μεγάλῃ: the cognate dative of manner, \"will hold sway with great dominion\"."
-- verse: "dan.11.16"
-  why: "ἐπιτελεσθήσεται πάντα τὰ ἐν ταῖς χερσὶν αὐτοῦ: the rules moved the subject but split it around the verb, \"all the [things] in his will be accomplished hands\" (rule fault: a subject with an articular prepositional phrase). Otherwise as generated."
-  literal:
-    - ["And", 1]
-    - ["the [one] entering", 3, 4]
-    - ["upon", 5]
-    - ["him", 6]
-    - ["according to", 7]
-    - ["his", 10]
-    - ["will", [8, absorbed], 9]
-    - ["will make,", 2]
-    - ["and", 11]
-    - ["the [one] having withstood", 14, [15, withstand, "ἀνθίστημι"]]
-    - ["in front of", 16]
-    - ["him", 17]
-    - ["will not be;", 12, 13]
-    - ["and", 18]
-    - ["he/she/it will stand", [19, stand, "ἵστημι"]]
-    - ["in", 20]
-    - ["the country,", 21, 22]
-    - ["and", 23]
-    - ["all", 25]
-    - ["the [things] in", 26, 27]
-    - ["his", 30]
-    - ["hands", [28, absorbed], 29]
-    - ["will be accomplished.", [24, accomplish, "ἐπιτελέω"]]
 
 # The Prayer of Azariah and the Song of the Three (Swete's 3:24-90, #185)
 - word: "dan.3.26#12"
