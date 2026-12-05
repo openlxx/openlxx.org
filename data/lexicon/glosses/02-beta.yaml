@@ -35,12 +35,42 @@
       gloss: ["Baalberith"]
       why: "Greek Βααλβερίθ (Judges 9:4), transliterated by the #182 scheme: Baalberith."
 
+- lemma: "Βααλείμ"
+  senses:
+    - sense: name
+      plural: "Baaleim"
+      gloss: ["Baaleim"]
+      why: "Greek Βααλείμ (Judges 2:11), transliterated by the #182 scheme: Baaleim, the same in the plural."
+
+- lemma: "Βααλειμάθ"
+  senses:
+    - sense: name
+      gloss: ["Baaleimath"]
+      why: "Greek Βααλειμάθ (2 Kingdoms 5:16), transliterated by the #182 scheme: Baaleimath."
+
 - lemma: "Βαάμ"
   senses:
     - sense: name
       person: true
       gloss: ["Baam"]
       why: "(LXX, supplied.) Swete's Βαάμ (2 Kingdoms 4:5), spelled otherwise than Βαανά: a different form of the name, so its own lemma (#197). Greek Βαάμ, transliterated by the #182 scheme: Baam."
+
+- lemma: "Βαάν"
+  senses:
+    - sense: name
+      gloss: ["Baan"]
+      why: "Greek Βαάν (Joshua 13:26), transliterated by the #182 scheme: Baan."
+
+- lemma: "Βαανά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Baana"]
+      why: "Greek Βαανά (2 Kingdoms 4:2), transliterated by the #182 scheme: Baana."
+    - sense: binea
+      person: true
+      gloss: ["Baana"]
+      why: "Greek Βαανά (1 Chronicles 9:43), transliterated by the #182 scheme: Baana."
 
 - lemma: "Βααναίας"
   senses:
@@ -68,6 +98,13 @@
       person: true
       gloss: ["Babei"]
       why: "Greek Βαβεί (2 Esdras 2:11), transliterated by the #182 scheme: Babei."
+
+- lemma: "Βαβυλών"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Babylon"]
+      why: "Greek Βαβυλών (Genesis 10:10), transliterated by the #182 scheme: Babylon. A place in the Greek: ταύτης εἰς Βαβυλῶνα καὶ οὐχ (4 Kingdoms 20:17)."
 
 - lemma: "Βαβυλωνία"
   senses:
@@ -179,6 +216,12 @@
       gloss: ["Badiel"]
       why: "Greek Βαδιήλ (2 Esdras 21:14), transliterated by the #182 scheme: Badiel."
 
+- lemma: "Βαζές"
+  senses:
+    - sense: name
+      gloss: ["Bazes"]
+      why: "Greek Βαζές (1 Kingdoms 14:4), transliterated by the #182 scheme: Bazes."
+
 - lemma: "Βαθαρώθ"
   senses:
     - sense: name
@@ -196,36 +239,6 @@
     - sense: stair
       gloss: ["stair", "stairs"]
       why: "(LXX, supplied.) A step, stair, a threshold step: ἐπὶ βαθμὸν οἴκου Δαγών (1 Kingdoms 5:5); 1 Timothy 3:13 has it of a standing. \"Stair\" because ἀναβαθμίς has \"step\"."
-
-- lemma: "Βααλείμ"
-  senses:
-    - sense: name
-      plural: "Baaleim"
-      gloss: ["Baaleim"]
-      why: "Greek Βααλείμ (Judges 2:11), transliterated by the #182 scheme: Baaleim, the same in the plural."
-
-- lemma: "Βααλειμάθ"
-  senses:
-    - sense: name
-      gloss: ["Baaleimath"]
-      why: "Greek Βααλειμάθ (2 Kingdoms 5:16), transliterated by the #182 scheme: Baaleimath."
-
-- lemma: "Βαάν"
-  senses:
-    - sense: name
-      gloss: ["Baan"]
-      why: "Greek Βαάν (Joshua 13:26), transliterated by the #182 scheme: Baan."
-
-- lemma: "Βαανά"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Baana"]
-      why: "Greek Βαανά (2 Kingdoms 4:2), transliterated by the #182 scheme: Baana."
-    - sense: binea
-      person: true
-      gloss: ["Baana"]
-      why: "Greek Βαανά (1 Chronicles 9:43), transliterated by the #182 scheme: Baana."
 
 - lemma: "βάθος"
   senses:
@@ -252,12 +265,6 @@
       person: true
       gloss: ["Bathraias"]
       why: "Greek Βαθραίας (1 Chronicles 4:12), transliterated by the #182 scheme: Bathraias."
-
-- lemma: "Βαζές"
-  senses:
-    - sense: name
-      gloss: ["Bazes"]
-      why: "Greek Βαζές (1 Kingdoms 14:4), transliterated by the #182 scheme: Bazes."
 
 - lemma: "βαθύγλωσσος"
   senses:
@@ -407,6 +414,12 @@
       gloss: ["Baitharan"]
       why: "Greek Βαιθαράν (Numbers 32:36), transliterated by the #182 scheme: Baitharan."
 
+- lemma: "Βαιθαχού"
+  senses:
+    - sense: name
+      gloss: ["Baithachou"]
+      why: "Greek Βαιθαχού (Joshua 15:53), transliterated by the #182 scheme: Baithachou."
+
 - lemma: "Βαιθγαιδών"
   senses:
     - sense: name
@@ -418,12 +431,6 @@
     - sense: name
       gloss: ["Baithegeneth"]
       why: "Greek Βαιθεγενέθ (Joshua 19:27), transliterated by the #182 scheme: Baithegeneth."
-
-- lemma: "Βαιθαχού"
-  senses:
-    - sense: name
-      gloss: ["Baithachou"]
-      why: "Greek Βαιθαχού (Joshua 15:53), transliterated by the #182 scheme: Baithachou."
 
 - lemma: "Βαιθέμ"
   senses:
@@ -726,13 +733,6 @@
       gloss: ["Baior"]
       why: "Greek Βαιώρ (3 Kingdoms 4:8), transliterated by the #182 scheme: Baior."
 
-- lemma: "Βακατά"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Bakata"]
-      why: "Greek Βακατά (1 Chronicles 25:24), transliterated by the #182 scheme: Bakata."
-
 - lemma: "Βακάρ"
   senses:
     - sense: name
@@ -740,12 +740,25 @@
       gloss: ["Bakar"]
       why: "Greek Βακάρ (1 Chronicles 9:15), transliterated by the #182 scheme: Bakar."
 
+- lemma: "Βακατά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Bakata"]
+      why: "Greek Βακατά (1 Chronicles 25:24), transliterated by the #182 scheme: Bakata."
+
 - lemma: "Βακβού"
   senses:
     - sense: name
       person: true
       gloss: ["Bakbou"]
       why: "Greek Βακβού (2 Esdras 17:53), transliterated by the #182 scheme: Bakbou."
+
+- lemma: "Βακεδμώθ"
+  senses:
+    - sense: name
+      gloss: ["Bakedmoth"]
+      why: "Greek Βακεδμώθ (Joshua 13:18), transliterated by the #182 scheme: Bakedmoth."
 
 - lemma: "Βακκούκ"
   senses:
@@ -759,12 +772,6 @@
     - sense: walking-stick
       gloss: ["walking stick", "walking sticks"]
       why: "(LXX, supplied.) A stick to lean on in walking, a traveler's stick (Exodus 12:11 αἱ βακτηρίαι ἐν ταῖς χερσὶν ὑμῶν, the Passover eaten ready to set out). \"Walking stick\" keeps it apart from ῥάβδος \"staff\"."
-
-- lemma: "Βακεδμώθ"
-  senses:
-    - sense: name
-      gloss: ["Bakedmoth"]
-      why: "Greek Βακεδμώθ (Joshua 13:18), transliterated by the #182 scheme: Bakedmoth."
 
 - lemma: "Βακχά"
   senses:
@@ -1295,6 +1302,12 @@
       gloss: ["weigh down", "weighed down", "weighs down", "weighing down"]
       why: "To weigh down, burden (Exodus 7:14 Βεβάρηται ἡ καρδία Φαραώ, \"the heart of Pharaoh has been weighed down\"; Luke 21:34; 2 Corinthians 5:4, βαρούμενοι). \"Weigh down\" keeps it apart from βαρύνω \"make heavy\". (LXX form supplied.)"
 
+- lemma: "βαρέως"
+  senses:
+    - sense: heavily
+      gloss: ["heavily"]
+      why: "Heavily, with difficulty (Matthew 13:15 τοῖς ὠσὶν βαρέως ἤκουσαν, quoting Isaiah 6:10). Genesis 31:35 Μὴ βαρέως φέρε, Rachel to Laban, \"do not bear heavily\", take it ill."
+
 - lemma: "Βαρθαλέεμ"
   senses:
     - sense: name
@@ -1346,6 +1359,12 @@
       gloss: ["Barne"]
       why: "Greek Βαρνή (Numbers 32:8), transliterated by the #182 scheme: Barne."
 
+- lemma: "βάρος"
+  senses:
+    - sense: baggage
+      gloss: ["baggage"]
+      why: "Weight, heaviness (βαρύς \"heavy\"), and so the heavy goods a people carries on the march: καὶ ἔθηκαν τὰ τέκνα καὶ τὴν κτῆσιν καὶ τὸ βάρος ἔμπροσθεν αὐτῶν (Judges 18:21). \"Baggage\" because \"weight\" is ὁλκή's and \"burden\" γόμος's; the New Testament's weight or burden (2 Corinthians 4:17; Galatians 6:2) may become its own sense."
+
 - lemma: "Βαρούχ"
   senses:
     - sense: name
@@ -1366,12 +1385,6 @@
       gloss: ["Barsa"]
       why: "Greek Βαρσά (II) (Esther 9:8), transliterated by the #182 scheme: Barsa."
 
-- lemma: "βάρος"
-  senses:
-    - sense: baggage
-      gloss: ["baggage"]
-      why: "Weight, heaviness (βαρύς \"heavy\"), and so the heavy goods a people carries on the march: καὶ ἔθηκαν τὰ τέκνα καὶ τὴν κτῆσιν καὶ τὸ βάρος ἔμπροσθεν αὐτῶν (Judges 18:21). \"Baggage\" because \"weight\" is ὁλκή's and \"burden\" γόμος's; the New Testament's weight or burden (2 Corinthians 4:17; Galatians 6:2) may become its own sense."
-
 - lemma: "βαρυθυμέω"
   senses:
     - sense: be-indignant
@@ -1384,14 +1397,6 @@
     - sense: heavy-hearted
       gloss: ["heavy-hearted"]
       why: "(LXX, supplied.) Heavy of heart, dull, stubborn (βαρύς + καρδία): υἱοὶ ἀνθρώπων, ἕως πότε βαρυκάρδιοι; (Psalm 4:3). \"Heavy-hearted\" keeps both parts of the compound; in English it now often means sad, which the Greek does not: the readable layer should say \"dull of heart\"."
-
-- lemma: "βαρυωπέω"
-  senses:
-    - sense: grow-dim
-      intransitive: true
-      verb: ["grow dim", "grew dim", "grown dim"]
-      gloss: ["grow dim", "grew dim", "grown dim", "grows dim", "growing dim"]
-      why: "(LXX, supplied.) To be heavy of sight (βαρύς + ὤψ), see dimly: Genesis 48:10, Israel's eyes grew dim from old age. \"Grow dim\" keeps it apart from ἀμβλύνω \"dull\" (Genesis 27:1)."
 
 - lemma: "βαρύνω"
   senses:
@@ -1406,6 +1411,14 @@
       comparative: "heavier"
       gloss: ["heavy", "heavier"]
       why: "Heavy, weighty, and so burdensome, grievous (Genesis 48:17 βαρὺ αὐτῷ κατεφάνη, it seemed heavy to Joseph; Matthew 23:4; 1 John 5:3). (LXX form supplied.)"
+
+- lemma: "βαρυωπέω"
+  senses:
+    - sense: grow-dim
+      intransitive: true
+      verb: ["grow dim", "grew dim", "grown dim"]
+      gloss: ["grow dim", "grew dim", "grown dim", "grows dim", "growing dim"]
+      why: "(LXX, supplied.) To be heavy of sight (βαρύς + ὤψ), see dimly: Genesis 48:10, Israel's eyes grew dim from old age. \"Grow dim\" keeps it apart from ἀμβλύνω \"dull\" (Genesis 27:1)."
 
 - lemma: "βαρχαβώθ"
   senses:
@@ -1522,70 +1535,11 @@
       gloss: ["Baseza"]
       why: "Greek Βασηζά (2 Esdras 21:24), transliterated by the #182 scheme: Baseza."
 
-- lemma: "βασιλίσκος"
-  senses:
-    - sense: basilisk
-      gloss: ["basilisk", "basilisks"]
-      why: "(LXX, supplied.) \"Little king\", a serpent: ἐπ’ ἀσπίδα καὶ βασιλίσκον ἐπιβήσῃ (Psalm 90:13), beside ἀσπίς \"asp\" and δράκων. The English basilisk is this Greek word, and keeps it apart from the other serpents."
-
-- lemma: "βασίλισσα"
-  senses:
-    - sense: queen
-      apposition: person
-      person: true
-      gloss: ["queen", "queens"]
-      why: "A queen, the feminine of βασιλεύς \"king\": βασίλισσα Σαβά (3 Kingdoms 10:1-13), recalled as βασίλισσα νότου in Matthew 12:42 and Luke 11:31; Acts 8:27. A woman's name right after it is in apposition (βασίλισσα Ἐσθήρ, Esther 5:6); a land's name is its genitive (βασίλισσα Σαβά)."
-
-- lemma: "βάσκανος"
-  senses:
-    - sense: grudging
-      gloss: ["grudging"]
-      why: "(LXX, supplied.) Envious, with the evil eye, begrudging: μὴ συνδείπνει ἀνδρὶ βασκάνῳ (Proverbs 23:6). Galatians 3:1 has the verb βασκαίνω \"bewitch\". \"Grudging\" says the meaning; kept apart from ζηλόω \"envy\"."
-
-- lemma: "Βασού"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Basou"]
-      why: "Greek Βασού (2 Esdras 2:17), transliterated by the #182 scheme: Basou."
-
-- lemma: "Βασούθ"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Basouth"]
-      why: "Greek Βασούθ (2 Esdras 13:17), transliterated by the #182 scheme: Basouth."
-
-- lemma: "Βασουρώθ"
-  senses:
-    - sense: name
-      gloss: ["Basouroth"]
-      why: "Greek Βασουρώθ (4 Kingdoms 22:1), transliterated by the #182 scheme: Basouroth."
-
-- lemma: "Βασσεμάθ"
-  senses:
-    - sense: name
-      gloss: ["Bassemath"]
-      why: "Greek Βασσεμάθ (Deuteronomy 3:14), transliterated by the #182 scheme: Bassemath."
-
 - lemma: "βασιλεία"
   senses:
     - sense: kingdom
       gloss: ["kingdom", "kingdoms"]
       why: "Kingdom, reign (Genesis 14:1, in the kingdom of Amraphel; Matthew 3:2). \"Kingdom\" in both testaments; \"reign\" may become its own sense."
-
-- lemma: "Βαβυλών"
-  senses:
-    - sense: name
-      place: true
-      gloss: ["Babylon"]
-      why: "Greek Βαβυλών (Genesis 10:10), transliterated by the #182 scheme: Babylon. A place in the Greek: ταύτης εἰς Βαβυλῶνα καὶ οὐχ (4 Kingdoms 20:17)."
-
-- lemma: "βαρέως"
-  senses:
-    - sense: heavily
-      gloss: ["heavily"]
-      why: "Heavily, with difficulty (Matthew 13:15 τοῖς ὠσὶν βαρέως ἤκουσαν, quoting Isaiah 6:10). Genesis 31:35 Μὴ βαρέως φέρε, Rachel to Laban, \"do not bear heavily\", take it ill."
 
 - lemma: "βασίλειος"
   senses:
@@ -1628,6 +1582,20 @@
       gloss: ["kingly"]
       why: "(LXX, supplied.) Belonging to a king (βασιλεύς): ὁδῷ βασιλικῇ πορευσόμεθα \"by kingly road we will go\" (Numbers 20:17), the king's highway; John 4:46; Acts 12:20; James 2:8 νόμον βασιλικόν. \"Kingly\" because βασίλειος has \"royal\"."
 
+- lemma: "βασιλίσκος"
+  senses:
+    - sense: basilisk
+      gloss: ["basilisk", "basilisks"]
+      why: "(LXX, supplied.) \"Little king\", a serpent: ἐπ’ ἀσπίδα καὶ βασιλίσκον ἐπιβήσῃ (Psalm 90:13), beside ἀσπίς \"asp\" and δράκων. The English basilisk is this Greek word, and keeps it apart from the other serpents."
+
+- lemma: "βασίλισσα"
+  senses:
+    - sense: queen
+      apposition: person
+      person: true
+      gloss: ["queen", "queens"]
+      why: "A queen, the feminine of βασιλεύς \"king\": βασίλισσα Σαβά (3 Kingdoms 10:1-13), recalled as βασίλισσα νότου in Matthew 12:42 and Luke 11:31; Acts 8:27. A woman's name right after it is in apposition (βασίλισσα Ἐσθήρ, Esther 5:6); a land's name is its genitive (βασίλισσα Σαβά)."
+
 - lemma: "βάσις"
   senses:
     - sense: base
@@ -1639,6 +1607,38 @@
     - sense: begrudge
       gloss: ["begrudge", "begrudged", "begrudges", "begrudging"]
       why: "(LXX, supplied.) To look on with an evil eye, grudge, envy; in the siege the tender man βασκανεῖ τῷ ὀφθαλμῷ his brother and wife and children, grudging them the flesh he eats (Deuteronomy 28:54, 56). Galatians 3:1 τίς ὑμᾶς ἐβάσκανεν, \"bewitched\", is the same verb in the sense of the evil eye's spell; that will need its own sense."
+
+- lemma: "βάσκανος"
+  senses:
+    - sense: grudging
+      gloss: ["grudging"]
+      why: "(LXX, supplied.) Envious, with the evil eye, begrudging: μὴ συνδείπνει ἀνδρὶ βασκάνῳ (Proverbs 23:6). Galatians 3:1 has the verb βασκαίνω \"bewitch\". \"Grudging\" says the meaning; kept apart from ζηλόω \"envy\"."
+
+- lemma: "Βασού"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Basou"]
+      why: "Greek Βασού (2 Esdras 2:17), transliterated by the #182 scheme: Basou."
+
+- lemma: "Βασούθ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Basouth"]
+      why: "Greek Βασούθ (2 Esdras 13:17), transliterated by the #182 scheme: Basouth."
+
+- lemma: "Βασουρώθ"
+  senses:
+    - sense: name
+      gloss: ["Basouroth"]
+      why: "Greek Βασουρώθ (4 Kingdoms 22:1), transliterated by the #182 scheme: Basouroth."
+
+- lemma: "Βασσεμάθ"
+  senses:
+    - sense: name
+      gloss: ["Bassemath"]
+      why: "Greek Βασσεμάθ (Deuteronomy 3:14), transliterated by the #182 scheme: Bassemath."
 
 - lemma: "βάσταγμα"
   senses:
@@ -1687,6 +1687,13 @@
       gloss: ["frog", "frogs"]
       why: "A frog (Exodus 8:2-13, the second plague, τύπτω ... τοῖς βατράχοις \"I beat ... with the frogs\", the dative instrumental; Revelation 16:13, unclean spirits like frogs). The singular ὁ βάτραχος of Exodus 8:6 is collective and stays singular."
 
+- lemma: "Βαύξ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Baux"]
+      why: "Greek Βαύξ (Genesis 22:21), transliterated by the #182 scheme: Baux. One person in the Greek: καὶ τὸν Βαὺξ ἀδελφὸν αὐτοῦ (Genesis 22:21)."
+
 - lemma: "Βαχεί"
   senses:
     - sense: name
@@ -1725,19 +1732,18 @@
       gloss: ["abhor", "abhorred", "abhors", "abhorring"]
       why: "To feel loathing for, abhor (Genesis 26:29 οὐκ ἐβδελυξάμεθα, \"we did not abhor you\"; Romans 2:22). Kept with βδέλυγμα \"abomination\" in the readable layer's choices."
 
-- lemma: "Βαύξ"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Baux"]
-      why: "Greek Βαύξ (Genesis 22:21), transliterated by the #182 scheme: Baux. One person in the Greek: καὶ τὸν Βαὺξ ἀδελφὸν αὐτοῦ (Genesis 22:21)."
-
 - lemma: "βδελύσσω"
   senses:
     - sense: make-loathsome
       verb: ["make loathsome", "made loathsome", "made loathsome"]
       gloss: ["make loathsome", "made loathsome", "makes loathsome", "making loathsome"]
       why: "(LXX sense.) Active, to make loathsome, make to stink (Exodus 5:21 ἐβδελύξατε τὴν ὀσμὴν ἡμῶν ἐναντίον Φαραώ, \"you made our smell loathsome before Pharaoh\"). The middle \"abhor\" (Romans 2:22 ὁ βδελυσσόμενος τὰ εἴδωλα) becomes its own sense when needed."
+
+- lemma: "Βεανά"
+  senses:
+    - sense: name
+      gloss: ["Beana"]
+      why: "Greek Βεανά (1 Kingdoms 30:21), transliterated by the #182 scheme: Beana."
 
 - lemma: "βέβαιος"
   senses:
@@ -1782,12 +1788,6 @@
       gloss: ["profanation"]
       why: "(LXX, supplied.) A profaning, the action noun of βεβηλόω \"profane\": the priest is not to defile himself εἰς βεβήλωσιν αὐτοῦ, \"for his profanation\" (Leviticus 21:4)."
 
-- lemma: "Βεανά"
-  senses:
-    - sense: name
-      gloss: ["Beana"]
-      why: "Greek Βεανά (1 Kingdoms 30:21), transliterated by the #182 scheme: Beana."
-
 - lemma: "Βεγεθών"
   senses:
     - sense: name
@@ -1831,17 +1831,17 @@
       gloss: ["Beelmeon"]
       why: "Greek Βεελμεών (Numbers 32:38), transliterated by the #182 scheme: Beelmeon."
 
-- lemma: "Βεελφεγώρ"
-  senses:
-    - sense: name
-      gloss: ["Beelphegor"]
-      why: "Greek Βεελφεγώρ (Numbers 25:3), transliterated by the #182 scheme: Beelphegor."
-
 - lemma: "Βεελσεπφών"
   senses:
     - sense: name
       gloss: ["Beelsepphon"]
       why: "Greek Βεελσεπφών (Exodus 14:2), transliterated by the #182 scheme: Beelsepphon."
+
+- lemma: "Βεελφεγώρ"
+  senses:
+    - sense: name
+      gloss: ["Beelphegor"]
+      why: "Greek Βεελφεγώρ (Numbers 25:3), transliterated by the #182 scheme: Beelphegor."
 
 - lemma: "Βεερμείν"
   senses:
@@ -2010,19 +2010,19 @@
       gloss: ["Berzellei"]
       why: "Greek Βερζελλεί (2 Kingdoms 17:27), transliterated by the #182 scheme: Berzellei."
 
-- lemma: "Βεριά"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Beria"]
-      why: "Greek Βεριά (1 Chronicles 23:10), transliterated by the #182 scheme: Beria."
-
 - lemma: "Βερθεί"
   senses:
     - sense: name
       gentilic: true
       gloss: ["Berthei"]
       why: "Greek Βερθεί (1 Chronicles 11:39), transliterated by the #182 scheme: Berthei."
+
+- lemma: "Βεριά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Beria"]
+      why: "Greek Βεριά (1 Chronicles 23:10), transliterated by the #182 scheme: Beria."
 
 - lemma: "Βεριγά"
   senses:
@@ -2072,19 +2072,19 @@
       gloss: ["Besemiein"]
       why: "Greek Βεσεμιείν (Joshua 19:33), transliterated by the #182 scheme: Besemiein."
 
-- lemma: "Βεσσῆε"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Bessee"]
-      why: "Greek Βεσσῆε (1 Chronicles 4:12), transliterated by the #182 scheme: Bessee."
-
 - lemma: "Βεσιήλ"
   senses:
     - sense: name
       person: true
       gloss: ["Besiel"]
       why: "Greek Βεσιήλ (1 Chronicles 29:8), transliterated by the #182 scheme: Besiel."
+
+- lemma: "Βεσσῆε"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Bessee"]
+      why: "Greek Βεσσῆε (1 Chronicles 4:12), transliterated by the #182 scheme: Bessee."
 
 - lemma: "Βεώρ"
   senses:
@@ -2259,6 +2259,14 @@
       gloss: ["Bersaphes"]
       why: "Greek Βηρσαφής (Joshua 19:21), transliterated by the #182 scheme: Bersaphes."
 
+- lemma: "βηρύλλιον"
+  senses:
+    - sense: beryllion
+      transliterated: true
+      plural: "beryllia"
+      gloss: ["beryllion", "beryllia"]
+      why: "(LXX, supplied.) The second stone of the oracle's fourth row (Exodus 28:20; 36:20); βήρυλλος (Revelation 21:20) is the same stone under the other form of its name. The stones of the oracle keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: beryllion, plural beryllia, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
+
 - lemma: "Βηρώθ"
   senses:
     - sense: name
@@ -2273,14 +2281,6 @@
       plural: "Berothaioi"
       gloss: ["Berothaios", "Berothaioi"]
       why: "Greek Βηρωθαῖος (2 Kingdoms 4:2), transliterated by the #182 scheme: Berothaios, plural Berothaioi, the Greek plural."
-
-- lemma: "βηρύλλιον"
-  senses:
-    - sense: beryllion
-      transliterated: true
-      plural: "beryllia"
-      gloss: ["beryllion", "beryllia"]
-      why: "(LXX, supplied.) The second stone of the oracle's fourth row (Exodus 28:20; 36:20); βήρυλλος (Revelation 21:20) is the same stone under the other form of its name. The stones of the oracle keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: beryllion, plural beryllia, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
 - lemma: "Βηρώς"
   senses:
@@ -2416,6 +2416,12 @@
       gloss: ["sprout", "sprouts", "sprouted", "sprouting"]
       why: "(Supplied in Genesis 1:11.) To sprout, put forth shoots; transitively, to make sprout (Genesis 1:11; James 5:18). Hebrews 9:4, Aaron's rod \"that sprouted\"."
 
+- lemma: "βλαστός"
+  senses:
+    - sense: shoot
+      gloss: ["shoot", "shoots"]
+      why: "(LXX, supplied.) A shoot, sprout (Genesis 40:10, the vine bringing up shoots); the noun of βλαστάνω \"sprout\"."
+
 - lemma: "βλασφημέω"
   senses:
     - sense: blaspheme
@@ -2440,12 +2446,6 @@
       verb: ["see", "saw", "seen"]
       gloss: ["see", "saw", "seen", "sees", "seeing"]
       why: "To see, have sight, look (Genesis 48:10 οὐκ ἠδύνατο βλέπειν, Israel was not able to see; Matthew 13:13-16; John 9:7). It shares \"see\" with ὁράω until the two are separated (ἀναβλέπω \"look up\" already says \"Kept apart from βλέπω 'see'\"); the alignment shows which Greek word stands behind it."
-
-- lemma: "βλαστός"
-  senses:
-    - sense: shoot
-      gloss: ["shoot", "shoots"]
-      why: "(LXX, supplied.) A shoot, sprout (Genesis 40:10, the vine bringing up shoots); the noun of βλαστάνω \"sprout\"."
 
 - lemma: "βλέφαρον"
   senses:
@@ -2632,6 +2632,12 @@
       gloss: ["curl", "curls"]
       why: "(LXX, supplied.) A curl or lock of hair: κεφαλή μου ἐπλήσθη δρόσου, καὶ οἱ βόστρυχοί μου ψεκάδων νυκτός (Song 5:2; 5:11). \"Curl\" because \"lock\" is σειρά's and \"hair\" θρίξ's."
 
+- lemma: "Βοτανεί"
+  senses:
+    - sense: name
+      gloss: ["Botanei"]
+      why: "Greek Βοτανεί (Joshua 13:26), transliterated by the #182 scheme: Botanei."
+
 - lemma: "βοτάνη"
   senses:
     - sense: vegetation
@@ -2650,12 +2656,6 @@
     - sense: cluster
       gloss: ["cluster", "clusters"]
       why: "A cluster of grapes (Genesis 40:10 οἱ βότρυες σταφυλῆς; Revelation 14:18)."
-
-- lemma: "Βοτανεί"
-  senses:
-    - sense: name
-      gloss: ["Botanei"]
-      why: "Greek Βοτανεί (Joshua 13:26), transliterated by the #182 scheme: Botanei."
 
 - lemma: "Βουά"
   senses:
@@ -2840,18 +2840,18 @@
       gloss: ["Braoumseoreim"]
       why: "Greek Βραουμσεωρείμ (1 Chronicles 4:31), transliterated by the #182 scheme: Braoumseoreim."
 
-- lemma: "βραχύς"
-  senses:
-    - sense: brief
-      gloss: ["brief"]
-      why: "Short, small, few; τὰ βραχέα τῶν κριμάτων, the small matters among the cases (Exodus 18:22); Luke 22:58; Hebrews 2:7 βραχύ τι \"a little\". \"Brief\" because μικρός has \"small\"."
-
 - lemma: "βραχίων"
   senses:
     - sense: arm
       owner: body
       gloss: ["arm", "arms"]
       why: "The arm (Genesis 27:16, the kids' skins put on Jacob's arms; Luke 1:51; John 12:38, the arm of the Lord). (LXX form supplied.)"
+
+- lemma: "βραχύς"
+  senses:
+    - sense: brief
+      gloss: ["brief"]
+      why: "Short, small, few; τὰ βραχέα τῶν κριμάτων, the small matters among the cases (Exodus 18:22); Luke 22:58; Hebrews 2:7 βραχύ τι \"a little\". \"Brief\" because μικρός has \"small\"."
 
 - lemma: "βρέχω"
   senses:

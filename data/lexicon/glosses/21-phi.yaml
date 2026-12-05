@@ -231,6 +231,25 @@
       gloss: ["Phalaia"]
       why: "Greek Φαλαιά (2 Esdras 21:7), transliterated by the #182 scheme: Phalaia."
 
+- lemma: "φαλακρός"
+  senses:
+    - sense: bald
+      gloss: ["bald"]
+      why: "(LXX, supplied.) Bald-headed: φαλακρός ἐστιν, καθαρός ἐστιν (Leviticus 13:40)."
+
+- lemma: "φαλάκρωμα"
+  senses:
+    - sense: bald-spot
+      gloss: ["bald spot", "bald spots"]
+      why: "(LXX, supplied.) A bald place, a patch shaved bald (φαλακρός \"bald\"): οὐκ ἐπιθήσετε φαλάκρωμα ἀνὰ μέσον τῶν ὀφθαλμῶν, the mourning rite forbidden (Deuteronomy 14:1)."
+
+- lemma: "Φαλάλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Phalal"]
+      why: "Greek Φαλάλ (2 Esdras 13:25), transliterated by the #182 scheme: Phalal."
+
 - lemma: "Φαλδαίας"
   senses:
     - sense: name
@@ -309,39 +328,6 @@
       gloss: ["Phalteiel"]
       why: "Greek Φαλτειήλ (Numbers 34:26), transliterated by the #182 scheme: Phalteiel. One person in the Greek: Ἰσσαχάρ ἄρχων Φαλτειὴλ υἱὸς Ὀζά (Numbers 34:26)."
 
-- lemma: "Φαλώχ"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Phaloch"]
-      why: "Greek Φαλώχ (1 Chronicles 5:26), transliterated by the #182 scheme: Phaloch."
-
-- lemma: "Φανά"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Phana"]
-      why: "Greek Φανά (1 Chronicles 4:20), transliterated by the #182 scheme: Phana."
-
-- lemma: "φαλακρός"
-  senses:
-    - sense: bald
-      gloss: ["bald"]
-      why: "(LXX, supplied.) Bald-headed: φαλακρός ἐστιν, καθαρός ἐστιν (Leviticus 13:40)."
-
-- lemma: "φαλάκρωμα"
-  senses:
-    - sense: bald-spot
-      gloss: ["bald spot", "bald spots"]
-      why: "(LXX, supplied.) A bald place, a patch shaved bald (φαλακρός \"bald\"): οὐκ ἐπιθήσετε φαλάκρωμα ἀνὰ μέσον τῶν ὀφθαλμῶν, the mourning rite forbidden (Deuteronomy 14:1)."
-
-- lemma: "Φαλάλ"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Phalal"]
-      why: "Greek Φαλάλ (2 Esdras 13:25), transliterated by the #182 scheme: Phalal."
-
 - lemma: "Φαλτιά"
   senses:
     - sense: name
@@ -355,6 +341,20 @@
       person: true
       gloss: ["Phaltias"]
       why: "Greek Φαλτίας (Ezekiel 11:1), transliterated by the #182 scheme: Phaltias."
+
+- lemma: "Φαλώχ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Phaloch"]
+      why: "Greek Φαλώχ (1 Chronicles 5:26), transliterated by the #182 scheme: Phaloch."
+
+- lemma: "Φανά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Phana"]
+      why: "Greek Φανά (1 Chronicles 4:20), transliterated by the #182 scheme: Phana."
 
 - lemma: "φανερός"
   senses:
@@ -384,12 +384,6 @@
       gloss: ["showing", "showings"]
       why: "(LXX sense.) Of the sky before rain, visible showings, appearances in the heavens: Κύριος ἐποίησεν φαντασίας, καὶ ὑετὸν χειμερινὸν δώσει αὐτοῖς (Zechariah 10:1). \"Pomps\" would put a human display into a weather verse; \"showing\" renders the root φαίνω \"show\" and is free in the concordance. Chosen by word override. For the owner."
 
-- lemma: "φάραγξ"
-  senses:
-    - sense: ravine
-      gloss: ["ravine", "ravines"]
-      why: "A ravine, gorge, valley (Genesis 14:3, the salty ravine; Luke 3:5 quoting Isaiah 40:4). Kept apart from κοιλάς \"valley\"."
-
 - lemma: "Φαρά"
   senses:
     - sense: name
@@ -399,6 +393,12 @@
     - sense: town
       gloss: ["Phara"]
       why: "Greek Φαρά, transliterated by the #182 scheme: Phara."
+
+- lemma: "φάραγξ"
+  senses:
+    - sense: ravine
+      gloss: ["ravine", "ravines"]
+      why: "A ravine, gorge, valley (Genesis 14:3, the salty ravine; Luke 3:5 quoting Isaiah 40:4). Kept apart from κοιλάς \"valley\"."
 
 - lemma: "Φαραδάθα"
   senses:
@@ -474,30 +474,11 @@
       gloss: ["quiver", "quivers"]
       why: "(LXX, supplied.) A quiver for arrows (Genesis 27:3, Esau's hunting gear)."
 
-- lemma: "φαρμακεύω"
-  senses:
-    - sense: use-sorcery
-      verb: ["use sorcery", "used sorcery", "used sorcery"]
-      gloss: ["use sorcery", "used sorcery", "uses sorcery", "using sorcery"]
-      why: "(LXX, supplied.) To practice sorcery, use spells and potions (φαρμακεία \"sorcery\"): of Manasseh, καὶ ἐκληδονίζετο καὶ ἐφαρμακεύετο (2 Chronicles 33:6). Middle, rendered active."
-
 - lemma: "Φαρισίν"
   senses:
     - sense: name
       gloss: ["Pharisin"]
       why: "Greek Φαρισίν (1 Chronicles 14:11), transliterated by the #182 scheme: Pharisin."
-
-- lemma: "φαρουρείμ"
-  senses:
-    - sense: pharoureim
-      gloss: ["pharoureim"]
-      why: "(LXX, supplied.) Not a Greek word: a foreign word kept untranslated, lowercase and indeclinable: ἐν φαρουρείμ (4 Kingdoms 23:11). Transliterated by the #182 scheme: pharoureim. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
-
-- lemma: "φάρυγξ"
-  senses:
-    - sense: throat
-      gloss: ["throat", "throats"]
-      why: "(LXX, supplied.) The throat, gullet: David seizes the lion τοῦ φάρυγγος αὐτοῦ (1 Kingdoms 17:35). \"Throat\" for the part of the neck an attacker grips."
 
 - lemma: "φαρμακεία"
   senses:
@@ -505,6 +486,13 @@
       dative: "with"
       gloss: ["sorcery", "sorceries"]
       why: "The use of drugs and spells, sorcery (Exodus 7:11, 22; 8:7, 18, the enchanters did likewise ταῖς φαρμακίαις αὐτῶν, Swete's spelling, \"with their sorceries\"; Galatians 5:20; Revelation 18:23). The instrumental dative takes \"with\"."
+
+- lemma: "φαρμακεύω"
+  senses:
+    - sense: use-sorcery
+      verb: ["use sorcery", "used sorcery", "used sorcery"]
+      gloss: ["use sorcery", "used sorcery", "uses sorcery", "using sorcery"]
+      why: "(LXX, supplied.) To practice sorcery, use spells and potions (φαρμακεία \"sorcery\"): of Manasseh, καὶ ἐκληδονίζετο καὶ ἐφαρμακεύετο (2 Chronicles 33:6). Middle, rendered active."
 
 - lemma: "φάρμακον"
   senses:
@@ -532,12 +520,24 @@
       gloss: ["Pharouaim"]
       why: "Greek Φαρουάιμ (2 Chronicles 3:6), transliterated by the #182 scheme: Pharouaim."
 
+- lemma: "φαρουρείμ"
+  senses:
+    - sense: pharoureim
+      gloss: ["pharoureim"]
+      why: "(LXX, supplied.) Not a Greek word: a foreign word kept untranslated, lowercase and indeclinable: ἐν φαρουρείμ (4 Kingdoms 23:11). Transliterated by the #182 scheme: pharoureim. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
+
 - lemma: "Φαρσάν"
   senses:
     - sense: name
       person: true
       gloss: ["Pharsan"]
       why: "Greek Φαρσάν (Esther 9:7), transliterated by the #182 scheme: Pharsan."
+
+- lemma: "φάρυγξ"
+  senses:
+    - sense: throat
+      gloss: ["throat", "throats"]
+      why: "(LXX, supplied.) The throat, gullet: David seizes the lion τοῦ φάρυγγος αὐτοῦ (1 Kingdoms 17:35). \"Throat\" for the part of the neck an attacker grips."
 
 - lemma: "Φασγά"
   senses:
@@ -674,6 +674,13 @@
       gloss: ["illumination"]
       why: "(LXX, supplied.) A giving of light, illumination (Genesis 1:14-15). Not in the New Testament."
 
+- lemma: "Φεγγείθ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Phengeith"]
+      why: "Greek Φεγγείθ (2 Kingdoms 3:4), transliterated by the #182 scheme: Phengeith."
+
 - lemma: "φέγγος"
   senses:
     - sense: brightness
@@ -693,13 +700,6 @@
       genitive: ""
       gloss: ["spare", "spared", "spares", "sparing"]
       why: "To spare, hold back (genitive): Genesis 22:12, 16 οὐκ ἐφείσω τοῦ υἱοῦ σου, echoed in Romans 8:32 τοῦ ἰδίου υἱοῦ οὐκ ἐφείσατο; 2 Peter 2:4-5."
-
-- lemma: "Φεγγείθ"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Phengeith"]
-      why: "Greek Φεγγείθ (2 Kingdoms 3:4), transliterated by the #182 scheme: Phengeith."
 
 - lemma: "φειδώ"
   senses:
@@ -1013,6 +1013,12 @@
       gloss: ["friendship", "friendships"]
       why: "(LXX form supplied.) Friendship, love: ἔλαφος φιλίας (Proverbs 5:19); ἀπολαύσωμεν φιλίας (7:18); 19:7; 27:5; James 4:4. The noun of φίλος, φιλέω."
 
+- lemma: "φιλιάζω"
+  senses:
+    - sense: befriend
+      gloss: ["befriend", "befriended", "befriends", "befriending"]
+      why: "(LXX, supplied.) To be a friend, make a friend of (from φίλος \"friend\"): Samson's wife was given ἑνὶ τῶν φίλων αὐτοῦ ὧν ἐφιλίασεν (Judges 14:20), to one of his friends whom he befriended (the relative attracted to the genitive of φίλων). \"Befriend\" keeps it apart from φιλέω."
+
 - lemma: "φιλογύνης"
   senses:
     - sense: lover-of-women
@@ -1020,6 +1026,12 @@
       plural: "lovers of women"
       gloss: ["lover of women", "lovers of women"]
       why: "(LXX, supplied.) Fond of women (φίλος + γυνή): Καὶ ὁ βασιλεὺς Σαλωμὼν ἦν φιλογύνης (3 Kingdoms 11:1a). One Greek word rendered by the English phrase."
+
+- lemma: "φιλοδοξία"
+  senses:
+    - sense: love-of-glory
+      gloss: ["love of glory"]
+      why: "(LXX, supplied.) Love of honor, ambition (φίλος + δόξα): not ἐν φιλοδοξίᾳ did I do this, Mordecai of refusing to bow to Haman (Esther C.5)."
 
 - lemma: "φιλονεικέω"
   senses:
@@ -1041,11 +1053,24 @@
       gloss: ["friend", "friends"]
       why: "A friend, one loved (Exodus 33:11, as anyone will speak πρὸς τὸν ἑαυτοῦ φίλον; Luke 11:5; John 15:13-15; James 2:23, Abraham the friend of God). The noun of φιλέω \"like\". (LXX form supplied.)"
 
+- lemma: "φιλόσοφος"
+  senses:
+    - sense: philosopher
+      person: true
+      gloss: ["philosopher", "philosophers"]
+      why: "A lover of wisdom, philosopher (φίλος + σοφία): ὑπὲρ τοὺς σοφιστὰς καὶ τοὺς φιλοσόφους (Daniel 1:20 Old Greek); Acts 17:18. (LXX form supplied.)"
+
 - lemma: "φιμός"
   senses:
     - sense: muzzle
       gloss: ["muzzle", "muzzles"]
       why: "(LXX, supplied.) A muzzle, a noose or curb: στένων πεπόρευμαι ἄνευ φιμοῦ (Job 30:28). It shares \"muzzle\" with its verb φιμόω, as the Greek noun and verb share a root; for the owner."
+
+- lemma: "φιμόω"
+  senses:
+    - sense: muzzle
+      gloss: ["muzzle", "muzzled", "muzzles", "muzzling"]
+      why: "To muzzle; passive, to be silenced: Οὐ φιμώσεις βοῦν ἀλοῶντα (Deuteronomy 25:4), quoted in 1 Corinthians 9:9 and 1 Timothy 5:18; Matthew 22:12, 34; Mark 1:25 φιμώθητι. One English verb for the literal and the figurative use, as the Greek has one."
 
 - lemma: "Φινεές"
   senses:
@@ -1059,31 +1084,6 @@
     - sense: name
       gloss: ["Phines"]
       why: "Greek Φινές (Genesis 36:41), transliterated by the #182 scheme: Phines."
-
-- lemma: "φιλόσοφος"
-  senses:
-    - sense: philosopher
-      person: true
-      gloss: ["philosopher", "philosophers"]
-      why: "A lover of wisdom, philosopher (φίλος + σοφία): ὑπὲρ τοὺς σοφιστὰς καὶ τοὺς φιλοσόφους (Daniel 1:20 Old Greek); Acts 17:18. (LXX form supplied.)"
-
-- lemma: "φιλιάζω"
-  senses:
-    - sense: befriend
-      gloss: ["befriend", "befriended", "befriends", "befriending"]
-      why: "(LXX, supplied.) To be a friend, make a friend of (from φίλος \"friend\"): Samson's wife was given ἑνὶ τῶν φίλων αὐτοῦ ὧν ἐφιλίασεν (Judges 14:20), to one of his friends whom he befriended (the relative attracted to the genitive of φίλων). \"Befriend\" keeps it apart from φιλέω."
-
-- lemma: "φιλοδοξία"
-  senses:
-    - sense: love-of-glory
-      gloss: ["love of glory"]
-      why: "(LXX, supplied.) Love of honor, ambition (φίλος + δόξα): not ἐν φιλοδοξίᾳ did I do this, Mordecai of refusing to bow to Haman (Esther C.5)."
-
-- lemma: "φιμόω"
-  senses:
-    - sense: muzzle
-      gloss: ["muzzle", "muzzled", "muzzles", "muzzling"]
-      why: "To muzzle; passive, to be silenced: Οὐ φιμώσεις βοῦν ἀλοῶντα (Deuteronomy 25:4), quoted in 1 Corinthians 9:9 and 1 Timothy 5:18; Matthew 22:12, 34; Mark 1:25 φιμώθητι. One English verb for the literal and the figurative use, as the Greek has one."
 
 - lemma: "Φισόν"
   senses:
@@ -1332,12 +1332,39 @@
       gloss: ["load", "loads"]
       why: "A thing carried, a load (φέρω \"carry\"; Matthew 11:30; 23:4; Galatians 6:5): Barzillai, ἵνα τί ἔσται ἔτι ὁ δοῦλός σου εἰς φορτίον ἐπὶ τὸν κύριόν μου (2 Kingdoms 19:35). \"Load\", the noun; γεμίζω uses the verb \"load\", and γόμος has \"burden\"."
 
+- lemma: "Φουά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Phoua"]
+      why: "Greek Φουά (Genesis 46:13), transliterated by the #182 scheme: Phoua. One person in the Greek: Θωλὰ υἱὸς Φουά υἱὸς πατραδέλφου (Judges 10:1)."
+    - sense: puah
+      gloss: ["Phoua"]
+      why: "Greek Φουά (Exodus 1:15), transliterated by the #182 scheme: Phoua."
+    - sense: pul
+      person: true
+      gloss: ["Phoua"]
+      why: "Greek Φουά (4 Kingdoms 15:19), transliterated by the #182 scheme: Phoua. One person in the Greek: ἀνέβη Φουὰ βασιλεὺς Ἀσσυρίων (4 Kingdoms 15:19)."
+
+- lemma: "Φουαεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Phouaei"]
+      why: "Greek Φουαεί (Numbers 26:23), transliterated by the #182 scheme: Phouaei."
+
 - lemma: "Φουασούδ"
   senses:
     - sense: name
       person: true
       gloss: ["Phouasoud"]
       why: "Greek Φουασούδ (3 Kingdoms 4:17), transliterated by the #182 scheme: Phouasoud."
+
+- lemma: "Φούδ"
+  senses:
+    - sense: name
+      gloss: ["Phoud"]
+      why: "Greek Φούδ (Genesis 10:6), transliterated by the #182 scheme: Phoud."
 
 - lemma: "Φούτ"
   senses:
@@ -1377,33 +1404,6 @@
     - sense: well
       gloss: ["well", "wells"]
       why: "A well, a dug water-pit (Genesis 16:14; 21:19; John 4:11-12). It shares the spelling \"well\" with the adverb εὖ; the alignment shows which."
-
-- lemma: "Φουά"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Phoua"]
-      why: "Greek Φουά (Genesis 46:13), transliterated by the #182 scheme: Phoua. One person in the Greek: Θωλὰ υἱὸς Φουά υἱὸς πατραδέλφου (Judges 10:1)."
-    - sense: puah
-      gloss: ["Phoua"]
-      why: "Greek Φουά (Exodus 1:15), transliterated by the #182 scheme: Phoua."
-    - sense: pul
-      person: true
-      gloss: ["Phoua"]
-      why: "Greek Φουά (4 Kingdoms 15:19), transliterated by the #182 scheme: Phoua. One person in the Greek: ἀνέβη Φουὰ βασιλεὺς Ἀσσυρίων (4 Kingdoms 15:19)."
-
-- lemma: "Φουαεί"
-  senses:
-    - sense: name
-      gentilic: true
-      gloss: ["Phouaei"]
-      why: "Greek Φουαεί (Numbers 26:23), transliterated by the #182 scheme: Phouaei."
-
-- lemma: "Φούδ"
-  senses:
-    - sense: name
-      gloss: ["Phoud"]
-      why: "Greek Φούδ (Genesis 10:6), transliterated by the #182 scheme: Phoud."
 
 - lemma: "φρήν"
   senses:
@@ -1455,6 +1455,12 @@
       gloss: ["prudent"]
       why: "(Supplied in Genesis 3:1, a superlative.) Prudent, sensible, shrewd (φρήν \"mind\"). Genesis 3:1 calls the serpent φρονιμώτατος, \"most prudent\"; Matthew 10:16 (\"be prudent as the serpents\") uses the same word of serpents. One gloss keeps the echo."
 
+- lemma: "φροντίζω"
+  senses:
+    - sense: worry
+      gloss: ["worry", "worried", "worries", "worrying"]
+      why: "(LXX, supplied.) To think about, be anxious, take care (φροντίς \"thought\"): μὴ ... φροντίζει περὶ ἡμῶν, lest Saul's father worry about them (1 Kingdoms 9:5); Titus 3:8, \"take care to\". \"Worry\" keeps it apart from μεριμνάω and φρονέω."
+
 - lemma: "φροντίς"
   senses:
     - sense: concern
@@ -1466,12 +1472,6 @@
     - sense: garrison
       gloss: ["garrison", "garrisons"]
       why: "(LXX, supplied.) A guard, a garrison (φρουρέω \"guard\", 2 Corinthians 11:32): καὶ ἔθετο Δαυεὶδ φρουρὰν ἐν Συρίᾳ (2 Kingdoms 8:6, 14). \"Garrison\" keeps it apart from φύλαξ \"guard\" and φυλακή."
-
-- lemma: "φροντίζω"
-  senses:
-    - sense: worry
-      gloss: ["worry", "worried", "worries", "worrying"]
-      why: "(LXX, supplied.) To think about, be anxious, take care (φροντίς \"thought\"): μὴ ... φροντίζει περὶ ἡμῶν, lest Saul's father worry about them (1 Kingdoms 9:5); Titus 3:8, \"take care to\". \"Worry\" keeps it apart from μεριμνάω and φρονέω."
 
 - lemma: "Φρουραί"
   senses:
@@ -1721,17 +1721,17 @@
       gloss: ["light", "lights"]
       why: "Light itself; φωστήρ (a light-giver, a luminary, Genesis 1:14) gets its own gloss."
 
-- lemma: "φωτίζω"
-  senses:
-    - sense: illuminate
-      gloss: ["illuminate", "illuminated", "illuminates", "illuminating"]
-      why: "To give light, shine on, illuminate (φῶς \"light\"): the lampstand ἣ φωτίζει (Exodus 37:17), with no object; John 1:9, the light which illuminates every man; Ephesians 1:18; Hebrews 6:4. \"Illuminate\" keeps it apart from φῶς \"light\" and λάμπω."
-
 - lemma: "φωστήρ"
   senses:
     - sense: luminary
       gloss: ["luminary", "luminaries"]
       why: "(Some forms supplied.) A light-giver, a luminary (Genesis 1:14-16; Philippians 2:15, \"you shine as luminaries in the world\"). Kept apart from φῶς \"light\" in both layers."
+
+- lemma: "φωτίζω"
+  senses:
+    - sense: illuminate
+      gloss: ["illuminate", "illuminated", "illuminates", "illuminating"]
+      why: "To give light, shine on, illuminate (φῶς \"light\"): the lampstand ἣ φωτίζει (Exodus 37:17), with no object; John 1:9, the light which illuminates every man; Ephesians 1:18; Hebrews 6:4. \"Illuminate\" keeps it apart from φῶς \"light\" and λάμπω."
 
 - lemma: "φωτισμός"
   senses:

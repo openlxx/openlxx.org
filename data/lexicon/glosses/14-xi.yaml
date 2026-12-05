@@ -31,6 +31,13 @@
       gloss: ["be strange", "was strange", "were strange", "is strange", "are strange", "being strange", "been strange"]
       why: "To be foreign, strange (ξένος); in the NT also to lodge a guest (Acts 10:6; Hebrews 13:2), and passive \"be surprised\" (1 Peter 4:4, 12), senses to add when used: διαγωγὴν νόμων ξενίζουσαν, a conduct of laws being strange (Esther B.5)."
 
+- lemma: "ξένιον"
+  senses:
+    - sense: guest-gift
+      gloss: ["guest gift", "guest gifts"]
+      plural: "guest gifts"
+      why: "(LXX, supplied.) A gift given to a guest or host (ξένος \"stranger, guest\"), and so a present brought by a subject: Moab and the Syrian became David's εἰς δούλους φέροντας ξένια (2 Kingdoms 8:2, 6). \"Guest gift\" keeps the root ξένος and keeps it apart from δῶρον \"gift\"."
+
 - lemma: "ξενισμός"
   senses:
     - sense: hospitality
@@ -47,13 +54,6 @@
       person: true
       gloss: ["outsider", "outsiders"]
       why: "One from outside, a foreigner among a people not his own: Ruth to Boaz, καὶ ἐγώ εἰμι ξένη, \"and I am outsider\" (Ruth 2:10); Matthew 25:35; Ephesians 2:19. \"Outsider\" because γιώρας has \"stranger\", ἀλλόφυλος \"foreigner\" and ἀλλογενής \"alien\". Chosen by form row or override."
-
-- lemma: "ξένιον"
-  senses:
-    - sense: guest-gift
-      gloss: ["guest gift", "guest gifts"]
-      plural: "guest gifts"
-      why: "(LXX, supplied.) A gift given to a guest or host (ξένος \"stranger, guest\"), and so a present brought by a subject: Moab and the Syrian became David's εἰς δούλους φέροντας ξένια (2 Kingdoms 8:2, 6). \"Guest gift\" keeps the root ξένος and keeps it apart from δῶρον \"gift\"."
 
 - lemma: "Ξέρξης"
   senses:
@@ -79,6 +79,7 @@
     - sense: dryness
       gloss: ["dryness"]
       why: "(LXX, supplied.) Dryness, the state of being dry (ξηρός \"dry\"): ἐὰν δρόσος γένηται ἐπὶ τὸν πόκον μόνον καὶ ἐπὶ πᾶσαν τὴν γῆν ξηρασία (Judges 6:37, 39-40), Gideon's sign."
+
 - lemma: "ξηρός"
   senses:
     - sense: dry

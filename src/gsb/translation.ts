@@ -240,6 +240,32 @@ export function checkGlosses(entries: readonly GlossEntry[], paths?: string[]): 
   });
 }
 
+/** A lemma's place in its letter file: accents, breathings and case ignored, final sigma as sigma. */
+export const glossOrderKey = (lemma: string): string =>
+  lemma
+    .normalize("NFD")
+    .replace(/\p{Mn}/gu, "")
+    .toLowerCase()
+    .replace(/ς/g, "σ");
+
+/**
+ * The entries of each concordance file out of alphabetical order (#84): an
+ * entry whose key sorts before the one above it, named with where it goes.
+ */
+export function glossOrderProblems(files: [string, readonly GlossEntry[]][]): string[] {
+  return files.flatMap(([path, entries]) =>
+    entries.flatMap(({ lemma }, i) => {
+      if (i === 0 || glossOrderKey(entries[i - 1].lemma) <= glossOrderKey(lemma)) return [];
+      const after = [...entries]
+        .reverse()
+        .find((e) => e !== entries[i] && glossOrderKey(e.lemma) <= glossOrderKey(lemma));
+      return [
+        `${path}: lemma ${lemma} is out of alphabetical order (after ${entries[i - 1].lemma}); move it ${after ? `after ${after.lemma}` : "to the top"}`,
+      ];
+    })
+  );
+}
+
 /** `parse-glosses`: lemma -> senses from already-checked ENTRIES. */
 export function parseGlosses(entries: readonly GlossEntry[]): Glosses {
   return new Map(entries.map((e) => [nfc(e.lemma), e.senses]));

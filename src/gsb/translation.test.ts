@@ -17,6 +17,7 @@ import {
   checkChapter,
   checkGlosses,
   checkGlossFiles,
+  glossOrderProblems,
   checkGreekOnly,
   checkLoanwords,
   checkNames,
@@ -165,6 +166,17 @@ describe("the concordance", () => {
     ]);
     expect(errs).toEqual([
       `lemma ${nfd} is listed twice: a.yaml and b.yaml; merge its senses into the first entry`,
+    ]);
+  });
+
+  it("names a concordance entry out of alphabetical order, accents and case ignored (#84)", () => {
+    const e = (l: string): string =>
+      `- {lemma: "${l}", senses: [{sense: a, gloss: ["a"], why: "w"}]}`;
+    const errs = glossOrderProblems([
+      ["a.yaml", glossesFrom([e("Ἀαρών"), e("ἄβυσσος"), e("ἀγαθός"), e("ἀβαρής")].join("\n"))],
+    ]);
+    expect(errs).toEqual([
+      "a.yaml: lemma ἀβαρής is out of alphabetical order (after ἀγαθός); move it after Ἀαρών",
     ]);
   });
 

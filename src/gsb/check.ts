@@ -26,6 +26,7 @@ import {
   chapterFiles,
   checkChapter,
   checkGlossFiles,
+  glossOrderProblems,
   checkGreekOnly,
   checkLoanwords,
   checkNames,
@@ -235,6 +236,7 @@ function readConcordance(): [GlossEntry[], string[], Reasoning[]] {
         ? [`${GLOSSES}: no concordance files; it should hold one .yaml file per initial letter`]
         : []),
       ...checkGlossFiles(good).map((m) => GLOSSES + ": " + m),
+      ...glossOrderProblems(good),
     ],
     good.flatMap(([p, f]) => glossReasoning(p, f)),
   ];

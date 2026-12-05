@@ -136,7 +136,9 @@ Columns: `kind form count table-lemma first context`. Kinds:
 ### Concordance entries (`data/lexicon/glosses/NN-<letter>.yaml`)
 
 One file per initial letter of the lemma, accents ignored (`01-alpha.yaml`
-... `24-omega.yaml`); put a new entry at its Greek alphabetical place. Schema:
+... `24-omega.yaml`); put a new entry at its Greek alphabetical place
+(accents, breathings and case ignored; `make gsb/lint` fails on an entry out
+of order and names where it goes). Schema:
 `data/schema/glosses.schema.json` (`make check/data` validates it). Each
 entry, with any generator fields between `sense` and `gloss`:
 

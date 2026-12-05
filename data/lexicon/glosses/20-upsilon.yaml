@@ -324,6 +324,13 @@
       gloss: ["adversary", "adversaries"]
       why: "Set against, opposed; as a noun, the adversary (Genesis 22:17 τὰς πόλεις τῶν ὑπεναντίων; Hebrews 10:27 τοὺς ὑπεναντίους; Colossians 2:14 \"against us\")."
 
+- lemma: "ὑπεξαιρέω"
+  senses:
+    - sense: withhold
+      verb: ["withhold", "withheld", "withheld"]
+      gloss: ["withhold", "withheld", "withholds", "withholding"]
+      why: "(LXX, supplied.) To take out from under, except, keep back for oneself (Genesis 39:9, nothing withheld from Joseph except Potiphar's wife). \"Withhold\" because \"keep back\" is κωλύω's."
+
 - lemma: "ὑπέρ"
   senses:
     - sense: beyond
@@ -340,13 +347,6 @@
     - sense: regarding
       gloss: ["regarding"]
       why: "With the genitive of a topic: about, regarding: καὶ ἐλάλησεν ὑπὲρ τῶν ξύλων (3 Kingdoms 4:33), Solomon's sayings on the trees, then περὶ τῶν κτηνῶν; 2 Corinthians 8:23 ὑπὲρ Τίτου. \"On behalf of\" would make him plead for the trees; \"regarding\" keeps it apart from περί \"concerning\" and ὡσεί \"about\". Chosen by word override."
-
-- lemma: "ὑπεξαιρέω"
-  senses:
-    - sense: withhold
-      verb: ["withhold", "withheld", "withheld"]
-      gloss: ["withhold", "withheld", "withholds", "withholding"]
-      why: "(LXX, supplied.) To take out from under, except, keep back for oneself (Genesis 39:9, nothing withheld from Joseph except Potiphar's wife). \"Withhold\" because \"keep back\" is κωλύω's."
 
 - lemma: "ὑπεραινετός"
   senses:
@@ -506,23 +506,29 @@
       gloss: ["huge"]
       why: "(LXX, supplied.) Exceedingly great in size (ὑπέρ + μέγεθος): ἦν ἀνὴρ ὑπερμεγέθης (1 Chronicles 20:6), the man of Gath with six fingers on each hand. One English word for the compound, kept apart from μέγας \"great\"."
 
-- lemma: "ὑπέρογκος"
-  senses:
-    - sense: excessive
-      gloss: ["excessive"]
-      why: "Of excessive size, too great, too weighty (Exodus 18:22, 26, τὸ ῥῆμα τὸ ὑπέρογκον, the cases too hard for the lower judges; 2 Peter 2:18; Jude 16, \"swelling\" words)."
-
 - lemma: "ὑπερμήκης"
   senses:
     - sense: very-tall
       gloss: ["very tall"]
       why: "(LXX, supplied.) Beyond the usual length, very tall, of men (Numbers 13:32 ἄνδρες ὑπερμήκεις, the spies' report of Canaan)."
 
+- lemma: "ὑπέρογκος"
+  senses:
+    - sense: excessive
+      gloss: ["excessive"]
+      why: "Of excessive size, too great, too weighty (Exodus 18:22, 26, τὸ ῥῆμα τὸ ὑπέρογκον, the cases too hard for the lower judges; 2 Peter 2:18; Jude 16, \"swelling\" words)."
+
 - lemma: "ὑπερόρασις"
   senses:
     - sense: disdain
       gloss: ["disdain"]
       why: "(LXX, supplied.) An overlooking, a looking down on (ὑπεροράω \"overlook\"): μὴ ὑπεροράσει ὑπεριδοῦσα ἐποίησά σοι οὕτως; (Numbers 22:30), the donkey to Balaam, the noun beside its own verb. \"Disdain\", since \"overlooking\" is already the verb's participle."
+
+- lemma: "ὑπεροράω"
+  senses:
+    - sense: overlook
+      gloss: ["overlook", "overlooked", "overlooks", "overlooking"]
+      why: "To look past, disregard, overlook (Genesis 42:21 ὑπερίδομεν τὴν θλίψιν τῆς ψυχῆς αὐτοῦ; Acts 17:30)."
 
 - lemma: "ὕπερος"
   senses:
@@ -542,12 +548,6 @@
       dative: "with"
       gloss: ["contempt"]
       why: "(LXX, supplied.) Contempt, a looking past: ἐὰν δὲ ὑπερόψει ὑπερίδωσιν, the noun beside its own verb ὑπεροράω \"overlook\" (Leviticus 20:4). \"Contempt\" because \"disdain\" is the like noun ὑπερόρασις's (Numbers 22:30) and \"overlooking\" the verb's participle."
-
-- lemma: "ὑπεροράω"
-  senses:
-    - sense: overlook
-      gloss: ["overlook", "overlooked", "overlooks", "overlooking"]
-      why: "To look past, disregard, overlook (Genesis 42:21 ὑπερίδομεν τὴν θλίψιν τῆς ψυχῆς αὐτοῦ; Acts 17:30)."
 
 - lemma: "ὑπερπλεονάζω"
   senses:
@@ -659,17 +659,17 @@
       gloss: ["underling", "underlings"]
       why: "(LXX form supplied.) An under-rower, and so a subordinate, servant, attendant, officer: δεκτὸς βασιλεῖ ὑπηρέτης νοήμων (Proverbs 14:35); Matthew 5:25; John 18:3; Acts 13:5. \"Underling\" (one under another) because θεράπων has \"attendant\", ὑπουργός \"assistant\", διάκονος \"aide\" and δοῦλος, οἰκέτης the words for slave and servant. For the owner: \"underling\" can sound disparaging."
 
-- lemma: "ὑπνόω"
-  senses:
-    - sense: sleep
-      gloss: ["sleep", "slept", "sleeps", "sleeping"]
-      why: "(LXX, supplied.) To fall asleep, sleep (Genesis 2:21). Not in the New Testament, which uses καθεύδω and κοιμάομαι; those will need distinct glosses."
-
 - lemma: "ὕπνος"
   senses:
     - sense: sleep
       gloss: ["sleep", "sleeps"]
       why: "Sleep (Genesis 28:16 ἐξηγέρθη Ἰακὼβ ἀπὸ τοῦ ὕπνου αὐτοῦ; Matthew 1:24; Romans 13:11). It shares \"sleep\" with its verb ὑπνόω, as the Greek shares the root. (LXX form supplied.)"
+
+- lemma: "ὑπνόω"
+  senses:
+    - sense: sleep
+      gloss: ["sleep", "slept", "sleeps", "sleeping"]
+      why: "(LXX, supplied.) To fall asleep, sleep (Genesis 2:21). Not in the New Testament, which uses καθεύδω and κοιμάομαι; those will need distinct glosses."
 
 - lemma: "ὑπνώδης"
   senses:
@@ -757,6 +757,12 @@
       gloss: ["undergird", "undergirded", "undergirds", "undergirding"]
       why: "(LXX, supplied.) To gird from beneath, the compound of ζώννυμι \"gird\" (Acts 27:17, of a ship): καὶ ὑπόζωσον αὐτὸν ἰσχὺν (Psalms of Solomon 17:24), the king girded with strength."
 
+- lemma: "ὑπόθεμα"
+  senses:
+    - sense: underlay
+      gloss: ["underlay", "underlays"]
+      why: "(LXX, supplied.) Something put under (ὑποτίθημι), a stand or tray: one of the lampstand's utensils, τὰ ὑποθέματα αὐτῆς (Exodus 25:38). \"Underlay\" says what the Greek says; στηρίζω has \"support\" and βάσις should take \"base\"."
+
 - lemma: "ὑποκαίω"
   senses:
     - sense: burn-under
@@ -770,12 +776,6 @@
       verb: ["cover under", "covered under", "covered under"]
       gloss: ["cover under", "covered under", "covers under", "covering under"]
       why: "(LXX, supplied.) To cover from beneath, cover under: the surplus of the skin-cloths ὑποκαλύψεις ὀπίσω τῆς σκηνῆς (Exodus 26:12). Kept beside καλύπτω \"cover\" and συγκαλύπτω \"cover up\"."
-
-- lemma: "ὑπόθεμα"
-  senses:
-    - sense: underlay
-      gloss: ["underlay", "underlays"]
-      why: "(LXX, supplied.) Something put under (ὑποτίθημι), a stand or tray: one of the lampstand's utensils, τὰ ὑποθέματα αὐτῆς (Exodus 25:38). \"Underlay\" says what the Greek says; στηρίζω has \"support\" and βάσις should take \"base\"."
 
 - lemma: "ὑποκάτω"
   senses:
@@ -1139,6 +1139,7 @@
     - sense: deficiency
       gloss: ["deficiency", "deficiencies"]
       why: "What is lacking, a shortfall (ὑστερέω): of the land of Laish, τόπος ὅπου οὐκ ἔστιν ἐκεῖ ὑστέρημα παντὸς ῥήματος (Judges 18:10); Luke 21:4; Colossians 1:24. \"Deficiency\" because ἔνδεια has \"want\" and the verbs ἐνδέομαι, ἐπιδέομαι \"lack\"."
+
 - lemma: "ὑστεροβουλία"
   senses:
     - sense: afterthought
