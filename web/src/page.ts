@@ -177,6 +177,19 @@ export interface StudyVerse {
   segments: { text: string; ns: number[] }[];
   /** The readable English cut the same way, where it is aligned to the Greek. */
   readableSegments?: { text: string; ns: number[] }[];
+  /** Where other manuscripts read otherwise (#217): Swete's apparatus notes on this verse. */
+  variants?: Variant[];
+}
+
+/**
+ * One note of Swete's apparatus on words FROM..TO of a verse: each reading
+ * in his notation (`om`, `pr X` adds before, `+ X` adds after, `=` reads our
+ * text, else the words read instead) with the witnesses that read it.
+ */
+export interface Variant {
+  from: number;
+  to: number;
+  readings: [reading: string, witnesses: string][];
 }
 
 export interface StudyChapter extends Omit<Chapter, "items"> {

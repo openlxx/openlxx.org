@@ -854,6 +854,13 @@ button.w {
   font-size: 1.375rem;
   line-height: 1.3;
 }
+/* Other manuscripts read otherwise here (#217): a dotted underline, so the
+   mark does not rest on color; the readings are in the word's details. */
+.w.v .g {
+  text-decoration: underline dotted var(--text-secondary);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
 .w .e {
   font-family: var(--sans);
   font-size: 0.8125rem;

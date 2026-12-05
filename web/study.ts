@@ -16,6 +16,7 @@ import {
   type StudyChapter,
   type StudyVerse,
   type StudyWord,
+  type Variant,
 } from "./src/page.js";
 
 export interface WordRow {
@@ -47,6 +48,24 @@ export interface SegmentRow {
   /** Space-separated word numbers, every word the segment translates. */
   ns: string | null;
 }
+
+/** A witness_readings row that differs from our text or agrees with it (#217). */
+export interface VariantRow {
+  ref: string;
+  first: number;
+  last: number;
+  /** The note it belongs to: source, leaf, line and note joined. */
+  note: string;
+  witness: string;
+  kind: string;
+  op: string | null;
+  reading: string | null;
+  /** Set where the lemma runs on into the next verse: the variant runs to this verse's end. */
+  last_ref: string | null;
+}
+
+/** Kinds that read something other than our text. */
+const DIFFERS = ["substitution", "omission", "addition", "transposition"];
 
 export interface SenseRow {
   lemma: string;
@@ -128,7 +147,50 @@ export async function queryStudy(
      WHERE lemma IN (SELECT value FROM json_each(?)) ORDER BY lemma, ord`,
     JSON.stringify([...new Set(words.map((w) => w.lemma).filter(Boolean))])
   );
-  return assembleStudy(chapters, words, segments, senses, files);
+  // Swete's apparatus on these verses: its notes matched to our words, each
+  // witness that reads otherwise or our text (remarks and punctuation left out).
+  const variants = await db.all<VariantRow[]>(
+    `SELECT w.ref, w.first, w.last, w.last_ref, w.witness, w.kind, w.op, w.reading,
+            w.source || ' ' || w.leaf || ' ' || w.line || ' ' || w.note AS note
+     FROM witness_readings w
+     JOIN verses v ON v.ref = w.ref
+     JOIN books b ON b.id = v.book
+     WHERE w.status = 'ok' AND w.witness IS NOT NULL
+       AND w.kind IN ('agrees', ${DIFFERS.map((k) => `'${k}'`).join(", ")})
+       AND b.slug IN (SELECT value FROM json_each(?)) AND v.id BETWEEN ? AND ?
+     ORDER BY v.id, w.leaf, w.line, w.note`,
+    slugs,
+    ...ids
+  );
+  return assembleStudy(chapters, words, segments, senses, files, variants);
+}
+
+/**
+ * A verse's variants from its witness_readings rows (in note order): each
+ * note with a witness that differs from our text, its readings in Swete's
+ * notation, each with its witnesses. A note that runs into the next verse is
+ * shown on this verse's words to its end (ponytail: not on the next verse's).
+ */
+export function verseVariants(rows: readonly VariantRow[], lastWord: number): Variant[] {
+  return [...groupBy([...rows], (r) => r.note).values()]
+    .filter((note) => note.some((r) => DIFFERS.includes(r.kind)))
+    .map((note) => {
+      const readings = new Map<string, string[]>();
+      for (const r of note) {
+        const t =
+          r.kind === "agrees"
+            ? "="
+            : r.op === "om"
+              ? "om"
+              : `${r.op ? r.op + " " : ""}${r.reading ?? ""}`;
+        readings.set(t, [...(readings.get(t) ?? []), r.witness]);
+      }
+      return {
+        from: note[0].first,
+        to: note[0].last_ref ? lastWord : note[0].last,
+        readings: [...readings].map(([t, ws]): [string, string] => [t, ws.join(" ")]),
+      };
+    });
 }
 
 const groupBy = <T>(rows: T[], key: (r: T) => string) => {
@@ -159,9 +221,11 @@ export function assembleStudy(
   wordRows: WordRow[],
   segmentRows: SegmentRow[],
   senseRows: SenseRow[],
-  audioFiles: Set<string>
+  audioFiles: Set<string>,
+  variantRows: VariantRow[] = []
 ): StudyChapter[] {
   const wordsOf = groupBy(wordRows, (r) => r.ref);
+  const variantsOf = groupBy(variantRows, (r) => r.ref);
   const segsOf = groupBy(segmentRows, (r) => r.ref);
   const sensesOf = groupBy(senseRows, (r) => r.lemma);
   const file = (f: string | null) => (f && audioFiles.has(f) ? f : undefined);
@@ -218,6 +282,7 @@ export function assembleStudy(
           notes: notes.length ? notes : undefined,
         };
       });
+      const variants = verseVariants(variantsOf.get(item.ref) ?? [], words.at(-1)?.n ?? 0);
       const verse: StudyVerse = {
         kind: "verse",
         ref: item.ref,
@@ -236,6 +301,7 @@ export function assembleStudy(
           readableSegs.length && readableSegs.map((s) => s.text).join(" ") === item.readable
             ? readableSegs.map((s) => ({ text: s.text, ns: nums(s.ns) }))
             : undefined,
+        ...(variants.length && { variants }),
       };
       return verse;
     });

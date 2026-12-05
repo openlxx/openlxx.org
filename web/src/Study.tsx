@@ -17,6 +17,7 @@ import {
   type StudyChapter,
   type StudyVerse,
   type StudyWord,
+  type Variant,
 } from "./page";
 import { Options } from "./Options";
 import { ChapterHeading, Crumbs, DRAFT_NOTE, names, VerseNumber } from "./Reading";
@@ -89,6 +90,7 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
   const [ready, setReady] = useState(false);
   useEffect(() => setReady(true), []);
   const verses = chapter.items.filter((i) => i.kind === "verse");
+  const anyVariants = verses.some((v) => v.variants);
 
   // A pinned popup closes on a press outside its verse; it is not modal.
   useEffect(() => {
@@ -116,6 +118,12 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
         says the verse word by word. <a href={chapter.readHref}>Read this chapter</a> for its
         accepted readable English alone.
       </p>
+      {anyVariants && (
+        <p className="note">
+          A dotted underline marks a word where other manuscripts read otherwise, from the notes at
+          the foot of Swete's page; choose the word to see their readings. The text stays Swete's.
+        </p>
+      )}
       <noscript>
         <p className="note">The word details and the audio need JavaScript.</p>
       </noscript>
@@ -199,6 +207,7 @@ function VerseView({
   }, [openN, verse.words]);
 
   const { anchor, words } = verse;
+  const variantsOf = (n: number) => verse.variants?.filter((v) => v.from <= n && n <= v.to) ?? [];
   const detailsId = `${anchor}-details`;
   const openWord = open && words.find((w) => w.n === open.n);
   const spoken = words.filter((w) => w.audio);
@@ -273,7 +282,7 @@ function VerseView({
           onKeyDown={onWordsKey}
           word={(w, i, text) =>
             !ready ? (
-              <span className="w">{text}</span>
+              <span className={variantsOf(w.n).length ? "w v" : "w"}>{text}</span>
             ) : (
               <button
                 type="button"
@@ -281,7 +290,10 @@ function VerseView({
                   buttons.current[i] = el;
                 }}
                 className={
-                  "w" + (open?.n === w.n ? " pointed" : "") + (speaking === w.n ? " speaking" : "")
+                  "w" +
+                  (variantsOf(w.n).length ? " v" : "") +
+                  (open?.n === w.n ? " pointed" : "") +
+                  (speaking === w.n ? " speaking" : "")
                 }
                 tabIndex={i === current ? 0 : -1}
                 aria-expanded={open?.n === w.n}
@@ -296,6 +308,9 @@ function VerseView({
                 }
               >
                 {text}
+                {variantsOf(w.n).length > 0 && (
+                  <span className="visually-hidden">, other manuscripts differ</span>
+                )}
               </button>
             )
           }
@@ -356,6 +371,10 @@ function VerseView({
             word={openWord}
             lemma={openWord.lemma ? chapter.lemmas[openWord.lemma] : undefined}
             parse={openWord.tag ? chapter.parses[openWord.tag] : undefined}
+            variants={variantsOf(openWord.n).map((v) => ({
+              ...v,
+              words: words.filter((w) => v.from <= w.n && w.n <= v.to).map((w) => w.word),
+            }))}
             onClose={close}
           />
         )}
@@ -416,6 +435,20 @@ export function GreekWords({
   );
 }
 
+/** A reading in Swete's notation in words: `om`, `pr X`, `+ X`, `=` (our text), or the words read. */
+function VariantReading({ t }: { t: string }) {
+  if (t === "=") return <>as printed</>;
+  if (t === "om") return <>omitted</>;
+  const add = /^(pr|\+) (.*)$/s.exec(t);
+  if (add)
+    return (
+      <>
+        <span lang="grc">{add[2]}</span> {add[1] === "pr" ? "added before" : "added after"}
+      </>
+    );
+  return <span lang="grc">{t}</span>;
+}
+
 export const glossText = (gloss: string) => gloss || "(left unrendered)";
 
 /** The concordance's reasoning with typographic quotes and ranges: "made" → “made”, 1:11-12 → 1:11–12. */
@@ -442,12 +475,15 @@ export function WordDetails({
   word,
   lemma,
   parse,
+  variants = [],
   onClose,
 }: {
   id: string;
   word: StudyWord;
   lemma: Lemma | undefined;
   parse: string | undefined;
+  /** Swete's apparatus notes on this word, with the words of our text each is on. */
+  variants?: (Variant & { words: string[] })[];
   onClose: () => void;
 }) {
   const [failed, setFailed] = useState<string | null>(null);
@@ -529,6 +565,27 @@ export function WordDetails({
           <div>
             <dt>Lexicon gloss</dt>
             <dd>{lemma.lexicon}</dd>
+          </div>
+        )}
+        {variants.length > 0 && (
+          <div>
+            <dt>Other manuscripts (Swete's notes)</dt>
+            {variants.map((v, i) => (
+              <dd key={i}>
+                {v.words.length > 1 && (
+                  <>
+                    On <span lang="grc">{v.words.join(" ")}</span>:
+                  </>
+                )}
+                <ul className="variants">
+                  {v.readings.map(([t, ws]) => (
+                    <li key={t}>
+                      <b>{ws}</b>: <VariantReading t={t} />
+                    </li>
+                  ))}
+                </ul>
+              </dd>
+            ))}
           </div>
         )}
         {word.notes?.map((note) => (
