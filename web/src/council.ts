@@ -9,7 +9,17 @@
 //     a readable version shows that version and lists its words (#170), and
 //     selecting words in a layer offers a thread on them, filling in the
 //     form (Review.tsx data-layer, data-s, data-e and data-version);
-//   - pointing at or focusing a thread lights up its words, and the reverse.
+//   - pointing at or focusing a thread lights up its words, and the reverse;
+//   - the alignment editor (Align.tsx, #200) pairs the words selected, keeping
+//     the groups in its form's hidden field until the member saves them.
+
+import {
+  type AlignAction,
+  applyAlign,
+  coverage,
+  type Group,
+  leftToAlign,
+} from "../../src/council/alignment";
 
 /** What the page's parts are called in the status line. */
 const LAYER_NAMES: Record<string, string> = {
@@ -26,6 +36,7 @@ const SWAPPED = [
   ".verses",
   "section.threads",
   "section.write",
+  "section.align",
   "section.approvals",
   "section.versions",
   ".attention-link",
@@ -54,6 +65,7 @@ export function enhanceCouncil(): void {
     if (form && target.name === "version") void changeVersion(target.value, say);
   });
   postInPlace(review, say);
+  alignEditor(review, say);
   selectRanges(review, say);
 }
 
@@ -187,6 +199,10 @@ function postInPlace(review: HTMLElement, say: (text: string) => void): void {
         const fresh = next.querySelector(selector);
         if (fresh) document.querySelector(selector)?.replaceWith(document.importNode(fresh, true));
       }
+      // The first version brings the alignment (Align.tsx), which was not there.
+      const align = next.querySelector("section.align");
+      if (align && !document.querySelector("section.align"))
+        document.querySelector("section.versions")?.before(document.importNode(align, true));
       showAllChosen(review);
       if (!res.ok) {
         // Refused (400): the page came back with the error by the field and what was typed.
@@ -378,4 +394,132 @@ export async function pickRange(
   }
   form.querySelector<HTMLTextAreaElement>("textarea")?.focus();
   return true;
+}
+
+/** The checked or all words of one side of the alignment form, by number. */
+const sideWords = (form: HTMLFormElement, side: string, checked: boolean): number[] =>
+  [
+    ...form.querySelectorAll<HTMLInputElement>(
+      `fieldset[data-side=${side}] input[type=checkbox]${checked ? ":checked" : ""}`
+    ),
+  ].map((i) => Number(i.value));
+
+/** One element, as Align.tsx draws it. */
+function el(
+  tag: string,
+  attrs: Record<string, string>,
+  ...children: (Node | string)[]
+): HTMLElement {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  e.append(...children);
+  return e;
+}
+
+/** A word's state (Align.tsx WordState). */
+const wordState = (group: number): Node[] =>
+  group < 0
+    ? [el("span", { class: "visually-hidden" }, ", not aligned")]
+    : [
+        el("span", { class: "visually-hidden" }, ", group "),
+        el("span", { class: "gnum" }, String(group + 1)),
+      ];
+
+/** Draws the alignment form's word states, what is left and the group list for GROUPS. */
+function drawAlignment(form: HTMLFormElement, groups: readonly Group[]): void {
+  const text = (side: string) =>
+    new Map(
+      [...form.querySelectorAll<HTMLElement>(`fieldset[data-side=${side}] label`)].map((l) => [
+        Number(l.querySelector("input")!.value),
+        l.querySelector("[data-text]")!.textContent ?? "",
+      ])
+    );
+  for (const side of ["greek", "readable"] as const) {
+    for (const label of form.querySelectorAll<HTMLElement>(`fieldset[data-side=${side}] label`)) {
+      const k = Number(label.querySelector("input")!.value);
+      const group = groups.findIndex((g) => g[side].includes(k));
+      label.className = group < 0 ? "aw left" : "aw";
+      label.querySelector("[data-text]")!.after(...wordState(group));
+      for (const old of [...label.children].slice(2 + wordState(group).length)) old.remove();
+    }
+  }
+  const [greek, english] = [text("greek"), text("readable")];
+  const list = groups.length
+    ? el(
+        "ol",
+        { class: "align-groups" },
+        ...groups.map((g, i) => {
+          const g1 = g.greek.map((n) => greek.get(n)).join(" ");
+          return el(
+            "li",
+            {},
+            g1 ? el("span", { lang: "grc" }, g1) : el("span", { class: "supplied" }, "supplied"),
+            el("span", { "aria-hidden": "true" }, " ↔ "),
+            el("span", { class: "visually-hidden" }, ": "),
+            el("span", {}, g.readable.map((r) => english.get(r)).join(" ")),
+            el(
+              "button",
+              {
+                type: "button",
+                class: "text-button",
+                "data-align": "unpair",
+                "data-group": String(i),
+              },
+              "Unpair",
+              el("span", { class: "visually-hidden" }, ` group ${i + 1}`)
+            )
+          );
+        })
+      )
+    : el("p", { class: "note align-none" }, "No groups yet.");
+  form.querySelector(".align-groups, .align-none")?.replaceWith(list);
+  const c = coverage([...greek.keys()], english.size, groups);
+  const left = form.closest("section")?.querySelector(".align-left");
+  if (left) {
+    left.className = c.complete ? "notice align-left done" : "notice align-left";
+    left.textContent = c.complete ? "Every word is aligned." : `${leftToAlign(c)}.`;
+  }
+}
+
+/**
+ * The alignment editor (Align.tsx): its buttons change the groups in the
+ * form's hidden field and draw them again; saving posts them like any form.
+ */
+function alignEditor(review: HTMLElement, say: (text: string) => void): void {
+  review.addEventListener("click", (e) => {
+    const button = (e.target as Element).closest<HTMLButtonElement>("button[data-align]");
+    const form = button?.closest<HTMLFormElement>("form.align-form");
+    if (!button || !form) return;
+    const field = form.querySelector<HTMLInputElement>("input[name=groups]")!;
+    const action = button.dataset.align as AlignAction;
+    const pick = (checked: boolean): Group => ({
+      greek: sideWords(form, "greek", checked),
+      readable: sideWords(form, "readable", checked),
+    });
+    const groups = applyAlign(
+      JSON.parse(field.value) as Group[],
+      action,
+      pick(true),
+      pick(false),
+      Number(button.dataset.group)
+    );
+    if (typeof groups === "string") {
+      say(groups);
+      return;
+    }
+    field.value = JSON.stringify(groups);
+    for (const box of form.querySelectorAll<HTMLInputElement>("input[type=checkbox]"))
+      box.checked = false;
+    drawAlignment(form, groups);
+    // The Unpair button is gone: focus stays in the editor, on Pair.
+    if (action === "unpair") form.querySelector<HTMLElement>("button[data-align=pair]")?.focus();
+    const left = form.closest("section")?.querySelector(".align-left")?.textContent ?? "";
+    const done = {
+      pair: "Paired.",
+      supplied: "Marked as supplied.",
+      whole: "The whole verse is one group.",
+      unpair: "Unpaired.",
+    }[action];
+    say(`${done} ${left} Save the alignment to keep it.`);
+  });
 }

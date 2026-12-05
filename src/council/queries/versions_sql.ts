@@ -39,7 +39,7 @@ export async function insertVersion(client: Client, args: InsertVersionArgs): Pr
 }
 
 export const newestVersionQuery = `-- name: NewestVersion :one
-SELECT number, text FROM versions WHERE ref = $1 ORDER BY number DESC LIMIT 1`;
+SELECT number, text, aligned FROM versions WHERE ref = $1 ORDER BY number DESC LIMIT 1`;
 
 export interface NewestVersionArgs {
     ref: string;
@@ -48,6 +48,7 @@ export interface NewestVersionArgs {
 export interface NewestVersionRow {
     number: number;
     text: string;
+    aligned: boolean;
 }
 
 export async function newestVersion(client: Client, args: NewestVersionArgs): Promise<NewestVersionRow | null> {
@@ -62,7 +63,8 @@ export async function newestVersion(client: Client, args: NewestVersionArgs): Pr
     const row = result.rows[0];
     return {
         number: row[0],
-        text: row[1]
+        text: row[1],
+        aligned: row[2]
     };
 }
 

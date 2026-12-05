@@ -12,7 +12,7 @@ ON CONFLICT (ref, number) DO NOTHING
 RETURNING number;
 
 -- name: NewestVersion :one
-SELECT number, text FROM versions WHERE ref = $1 ORDER BY number DESC LIMIT 1;
+SELECT number, text, aligned FROM versions WHERE ref = $1 ORDER BY number DESC LIMIT 1;
 
 -- Every version of the given verses, oldest first.
 -- name: ListVersions :many

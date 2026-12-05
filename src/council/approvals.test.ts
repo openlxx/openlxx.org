@@ -12,7 +12,7 @@ import {
   withdraw,
 } from "./queries/approvals_sql.js";
 import { createUser } from "./queries/users_sql.js";
-import { inTurn, skipWithoutCouncilDb, withRollback } from "./testing.js";
+import { ALIGNED, inTurn, skipWithoutCouncilDb, withRollback } from "./testing.js";
 import { saveVersion } from "./versions.js";
 
 const user = async (db: Db, role: "member" | "admin" = "member") =>
@@ -40,7 +40,7 @@ describe.skipIf(skipWithoutCouncilDb)("approvals and acceptance (Postgres)", () 
     withRollback(async (db) => {
       const [a, b, c] = await council(db, 3);
       const ref = verse();
-      await saveVersion(db, { ref, text: "In the beginning", author: a! });
+      await saveVersion(db, { ref, text: "In the beginning", author: a!, alignment: ALIGNED });
       expect(await approve(db, { ref, number: 1, member: a! })).toBe(true);
       expect(await approve(db, { ref, number: 1, member: b! })).toBe(true);
       expect(await accepted(db, ref)).toBeNull();
@@ -54,9 +54,9 @@ describe.skipIf(skipWithoutCouncilDb)("approvals and acceptance (Postgres)", () 
     withRollback(async (db) => {
       const [a, b] = await council(db, 2);
       const ref = verse();
-      await saveVersion(db, { ref, text: "one", author: a! });
+      await saveVersion(db, { ref, text: "one", author: a!, alignment: ALIGNED });
       await approve(db, { ref, number: 1, member: a! });
-      await saveVersion(db, { ref, text: "two", author: b! });
+      await saveVersion(db, { ref, text: "two", author: b!, alignment: ALIGNED });
       await approve(db, { ref, number: 2, member: b! });
       // a's approval stays on v1, shown as on an earlier version; v2 waits on a.
       expect((await listApprovals(db, { refs: [ref] })).map((r) => r.number).sort()).toEqual([
@@ -76,8 +76,8 @@ describe.skipIf(skipWithoutCouncilDb)("approvals and acceptance (Postgres)", () 
     withRollback(async (db) => {
       const [admin, b] = await council(db, 2);
       const ref = verse();
-      await saveVersion(db, { ref, text: "one", author: admin! });
-      await saveVersion(db, { ref, text: "two", author: admin! });
+      await saveVersion(db, { ref, text: "one", author: admin!, alignment: ALIGNED });
+      await saveVersion(db, { ref, text: "two", author: admin!, alignment: ALIGNED });
       const force = (number: number) =>
         forceAccept(db, { ref, number, admin: admin!, reason: "Basil is away." });
       expect(await force(2)).toBe(true);
@@ -101,7 +101,7 @@ describe.skipIf(skipWithoutCouncilDb)("approvals and acceptance (Postgres)", () 
     withRollback(async (db) => {
       const [a, b] = await council(db, 2);
       const ref = verse();
-      await saveVersion(db, { ref, text: "one", author: a! });
+      await saveVersion(db, { ref, text: "one", author: a!, alignment: ALIGNED });
       await approve(db, { ref, number: 1, member: a! });
       await approve(db, { ref, number: 1, member: b! });
       await withdraw(db, { ref, userId: b! });
@@ -113,7 +113,7 @@ describe.skipIf(skipWithoutCouncilDb)("approvals and acceptance (Postgres)", () 
     withRollback(async (db) => {
       const [a, b, c] = await council(db, 3);
       const ref = verse();
-      await saveVersion(db, { ref, text: "one", author: a! });
+      await saveVersion(db, { ref, text: "one", author: a!, alignment: ALIGNED });
       await approve(db, { ref, number: 1, member: a! });
       await approve(db, { ref, number: 1, member: b! });
       expect(await accepted(db, ref)).toBeNull();
@@ -128,7 +128,7 @@ describe.skipIf(skipWithoutCouncilDb)("approvals and acceptance (Postgres)", () 
       await changeMember(db, { id: d, role: null, active: true });
       expect(await accepted(db, ref)).toEqual({ number: 1, forced: null });
       expect((await countWaiting(db)).find((w) => w.id === d)?.waiting).toBe(0);
-      await saveVersion(db, { ref, text: "two", author: a! });
+      await saveVersion(db, { ref, text: "two", author: a!, alignment: ALIGNED });
       expect((await countWaiting(db)).find((w) => w.id === d)?.waiting).toBe(1);
     }));
 
@@ -142,7 +142,7 @@ describe.skipIf(skipWithoutCouncilDb)("approvals and acceptance (Postgres)", () 
       const [a, b] = [await user(pool), await user(pool)];
       const [one, two] = [await pool.connect(), await pool.connect()];
       try {
-        await saveVersion(pool, { ref, text: "one", author: a });
+        await saveVersion(pool, { ref, text: "one", author: a, alignment: ALIGNED });
         // Everyone active but a and b approves, so a's approval and b's
         // deactivation are the last two things needed.
         const { rows } = await pool.query<{ id: number }>(

@@ -185,3 +185,40 @@ export function storedGroups(
     };
   });
 }
+
+/** What the editor (#200) does: pair the selected words, mark selected English supplied, pair the whole verse, or unpair group GROUP. */
+export type AlignAction = "pair" | "supplied" | "whole" | "unpair";
+
+/**
+ * GROUPS after ACTION with the selected Greek (n) and English (from 1)
+ * words, of a verse with ALL its words; a selected word leaves the group it
+ * was in. A string says why it can't be done.
+ */
+export function applyAlign(
+  groups: readonly Group[],
+  action: AlignAction,
+  selected: Group,
+  all: Group,
+  group = -1
+): Group[] | string {
+  const without = (g: Group): Group => ({
+    greek: g.greek.filter((n) => !selected.greek.includes(n)),
+    readable: g.readable.filter((i) => !selected.readable.includes(i)),
+  });
+  switch (action) {
+    case "whole":
+      return tidy([all]);
+    case "unpair":
+      return groups.filter((_, i) => i !== group);
+    case "supplied":
+      if (!selected.readable.length) return "Select the English words that are supplied.";
+      if (selected.greek.length)
+        return "Supplied English has no Greek behind it: clear the Greek words, or pair them instead.";
+      return tidy([...groups.map(without), { greek: [], readable: selected.readable }]);
+    case "pair":
+      if (!selected.readable.length) return "Select the English words to pair with the Greek.";
+      if (!selected.greek.length)
+        return "Select the Greek words too, or mark the English as supplied.";
+      return tidy([...groups.map(without), selected]);
+  }
+}

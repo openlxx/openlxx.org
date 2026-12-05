@@ -15,8 +15,16 @@ import {
 } from "../council/queries/approvals_sql.js";
 import { countActiveMembers, countProgress } from "../council/queries/review_sql.js";
 import { listComments, listThreads } from "../council/queries/threads_sql.js";
-import { listVersions } from "../council/queries/versions_sql.js";
-import { cleanVersion, draftAlignment, saveVersion, versionProblem } from "../council/versions.js";
+import { listAlignment, listVersions } from "../council/queries/versions_sql.js";
+import { alignmentProblem, type Group } from "../council/alignment.js";
+import {
+  cleanVersion,
+  draftAlignment,
+  extent,
+  saveVersion,
+  versionAlignment,
+  versionProblem,
+} from "../council/versions.js";
 import type Dependencies from "./dependencies.js";
 import type Request from "./rest/request.js";
 
@@ -347,6 +355,8 @@ export function reviewRoute(
       // One after another: council may be a single client (#180).
       const count = await countActiveMembers(council);
       const rows = await listVersions(council, { refs });
+      // The groups only on a verse's page, where the alignment is shown (#200).
+      const groups = one?.ref ? await listAlignment(council, { refs }) : [];
       const threads = await listThreads(council, { refs });
       const comments = one?.ref ? await listComments(council, { ref: one.ref }) : [];
       const approvals = await listApprovals(council, { refs });
@@ -370,11 +380,22 @@ export function reviewRoute(
                 council: {
                   members: count?.members ?? 0,
                   versions: rows.reduce<Record<string, unknown[]>>(
-                    (all, { ref, number, text, author, createdAt }) => ({
+                    (all, { ref, number, text, author, createdAt, aligned }) => ({
                       ...all,
                       [ref]: [
                         ...(all[ref] ?? []),
-                        { number, text, author, at: createdAt.toISOString() },
+                        {
+                          number,
+                          text,
+                          author,
+                          at: createdAt.toISOString(),
+                          aligned,
+                          ...(one?.ref && {
+                            groups: groups
+                              .filter((g) => g.ref === ref && g.number === number)
+                              .map((g) => ({ greek: g.greek, readable: g.readable })),
+                          }),
+                        },
                       ],
                     }),
                     {}
@@ -548,6 +569,20 @@ const versePage = (req: express.Request): string =>
 const versionField = (req: express.Request): number =>
   Math.max(0, Math.trunc(Number((req.body as Record<string, unknown> | undefined)?.number)) || 0);
 
+/** Why vNUMBER of REF can't be approved: there is none, or it is not aligned (#200). */
+async function notApproved(
+  req: express.Request,
+  ref: string | undefined,
+  number: number
+): Promise<string> {
+  const versions = ref
+    ? await listVersions((req as Request<Dependencies>).deps.council, { refs: [ref] })
+    : [];
+  return versions.some((v) => v.number === number)
+    ? `Align every word of v${number} before approving it: its alignment is not complete.`
+    : `This verse has no v${number} to approve.`;
+}
+
 /**
  * POST /review/<slug>/<chapter>/<verse>/approve, behind requireMember:
  * approves the version `number` (#119), moving the member's approval from any
@@ -564,7 +599,7 @@ export const approveHandler = (pages: ReviewPages): express.RequestHandler =>
         member: res.locals.member!.id,
       }));
     if (!done) {
-      await show({ refused: { error: `This verse has no v${number} to approve.` } }, 400);
+      await show({ refused: { error: await notApproved(req, ref, number) } }, 400);
       return;
     }
     // Approved from the chapter's page: back to the verse there.
@@ -619,7 +654,7 @@ export const acceptHandler = (pages: ReviewPages): express.RequestHandler =>
       await show(
         {
           refused: {
-            error: `Nothing changed: v${number} is already the accepted version, or there is no v${number}.`,
+            error: `Nothing changed: v${number} is already the accepted version, there is no v${number}, or its alignment is not complete.`,
             number,
             reason,
           },
@@ -629,4 +664,59 @@ export const acceptHandler = (pages: ReviewPages): express.RequestHandler =>
       return;
     }
     res.redirect(303, `${versePage(req)}#approvals`);
+  });
+
+/** The groups a form sent as JSON (#200), or null when they are not groups. */
+export function parseGroups(value: unknown): Group[] | null {
+  try {
+    const parsed: unknown = JSON.parse(typeof value === "string" ? value : "");
+    const ints = (v: unknown): v is number[] =>
+      Array.isArray(v) && v.every((n) => Number.isInteger(n));
+    const isGroup = (g: unknown): g is Group =>
+      typeof g === "object" &&
+      g !== null &&
+      ints((g as Group).greek) &&
+      ints((g as Group).readable);
+    return Array.isArray(parsed) && parsed.every(isGroup)
+      ? parsed.map((g) => ({ greek: g.greek, readable: g.readable }))
+      : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * POST /review/<slug>/<chapter>/<verse>/align, behind requireMember (#200):
+ * saves vNUMBER's text with the alignment `groups` as a new version, since a
+ * version never changes, then goes back to the verse to see it. A refused
+ * alignment shows the editor again with what was sent.
+ */
+export const alignHandler = (pages: ReviewPages): express.RequestHandler =>
+  reviewRoute(pages, async (req, res, show, ref, item) => {
+    const body = (req.body ?? {}) as Record<string, unknown>;
+    const number = versionField(req);
+    const base = Math.max(0, Math.trunc(Number(body.base)) || 0);
+    const db = (req as Request<Dependencies>).deps.council;
+    const version = ref
+      ? (await listVersions(db, { refs: [ref] })).find((v) => v.number === number)
+      : undefined;
+    const groups = parseGroups(body.groups);
+    const verse = { ref: ref ?? "", words: item?.words ?? [], segments: item?.segments ?? [] };
+    const error = !version
+      ? `This verse has no v${number} to align.`
+      : !groups
+        ? "The alignment could not be read. Reload the page and align again."
+        : alignmentProblem(...extent(verse, version.text), groups);
+    if (error || !version || !groups) {
+      await show({ aligning: { number, groups: groups ?? [], error: error ?? "" } }, 400);
+      return;
+    }
+    const saved = await saveVersion(db, {
+      ref: verse.ref,
+      text: version.text,
+      author: res.locals.member!.id,
+      alignment: versionAlignment(verse, version.text, groups),
+    });
+    const query = saved.saved ? `saved=${saved.number}&base=${base}` : `unchanged=${saved.number}`;
+    res.redirect(303, `${versePage(req)}?${query}#align`);
   });

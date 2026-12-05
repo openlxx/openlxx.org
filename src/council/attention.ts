@@ -1,6 +1,7 @@
 // Needs attention (#121): what waits on a member, from the attention view
 // (db/migrations): threads they took part in with new comments, their
-// approvals on an earlier version, and versions waiting for their approval.
+// approvals on an earlier version, versions waiting for their approval, and
+// verses whose newest version waits on an alignment (#200).
 // The header shows the count on every review page a member loads; the page
 // /review/attention/ lists them.
 
@@ -54,7 +55,15 @@ export const attentionHandler =
         ? { ...base, kind: r.kind, layer: r.layer, quote: r.quote, who: r.who }
         : r.kind === "superseded"
           ? { ...base, kind: r.kind, number: r.number, approved: r.approved, who: r.who }
-          : { ...base, kind: r.kind, number: r.number, approvals: r.approvals };
+          : r.kind === "align"
+            ? {
+                ...base,
+                href: base.href && `${base.href}#align`,
+                kind: r.kind,
+                number: r.number,
+                who: r.who,
+              }
+            : { ...base, kind: r.kind, number: r.number, approvals: r.approvals };
     });
     res
       .set("Cache-Control", "no-store")

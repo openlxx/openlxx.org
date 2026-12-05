@@ -149,15 +149,25 @@ The readable English is written and agreed by a small invited council
   new version with its author and time; nothing is overwritten, and any two
   versions can be compared. A verse with no version starts from its literal
   text.
+- **Alignment.** Each version is aligned to the Greek (#198): groups that
+  pair Greek words with the readable words that render them, from one word
+  to the whole verse, with English that has no Greek behind it marked
+  supplied. A new version starts from the alignment of the one it was
+  written from (or the literal's), carried over for the words it keeps; on
+  the verse's page a member pairs the rest. The alignment is part of the
+  version, so changing it saves a new version with the same text.
 - **Approvals.** A member approves one version of a verse and can withdraw.
-  A version is accepted when every active member (admins included) approves
-  it, or when an admin accepts it with a public reason.
+  Only a version whose alignment covers every Greek and every English word
+  can be approved or accepted (#200). A version is accepted when every
+  active member (admins included) approves it, or when an admin accepts it
+  with a public reason.
 - **Threads.** Members comment on a whole verse, one word, or a range of
   words, in the Greek, the literal or the readable layer. Threads can be
   resolved and reopened.
 - **Needs attention.** `/review/attention/` lists a member's threads with new
-  replies, approvals now on an earlier version, and verses waiting for their
-  approval.
+  replies, approvals now on an earlier version, verses waiting for their
+  approval, and verses whose newest version waits on an alignment (verses
+  accepted before alignments among them).
 - **Progress.** `/review/` and `/review/<book>/` count the verses accepted,
   in review and untouched, and the open threads.
 - **Publication.** `/read/` shows only approved readable verses (#161): a

@@ -24,6 +24,7 @@ import {
   approveHandler,
   withdrawHandler,
   acceptHandler,
+  alignHandler,
   searchHandler,
   siteHandler,
 } from "./lib/site.js";
@@ -72,6 +73,7 @@ async function main() {
   app.post("/review/:book/:chapter/:verse/approve", requireMember, approveHandler(review));
   app.post("/review/:book/:chapter/:verse/withdraw", requireMember, withdrawHandler(review));
   app.post("/review/:book/:chapter/:verse/accept", ...requireAdmin, acceptHandler(review));
+  app.post("/review/:book/:chapter/:verse/align", requireMember, alignHandler(review));
   // A chapter with accepted verses (#123, #161), rendered here; the rest are prerendered.
   app.get(["/read/:book/:chapter/", "/study/:book/:chapter/"], await loadRead());
   app.use(siteHandler());

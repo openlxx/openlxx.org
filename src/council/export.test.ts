@@ -15,7 +15,7 @@ import { alignReadable, COUNCIL, councilNotes, exportBook, exportChapter } from 
 import { listExports } from "./queries/exports_sql.js";
 import { createThread, setResolved } from "./queries/threads_sql.js";
 import { createUser } from "./queries/users_sql.js";
-import { skipWithoutCouncilDb, withRollback } from "./testing.js";
+import { ALIGNED, skipWithoutCouncilDb, withRollback } from "./testing.js";
 import { saveVersion } from "./versions.js";
 
 describe("exportChapter", () => {
@@ -195,7 +195,7 @@ describe("exportBook", () => {
           const verse1 = ["The vision", ...literal.slice(1).map((s) => s[0])].join(" ");
           for (const ref of refs) {
             const text = ref === "obad.1.1" ? verse1 : `Accepted ${ref}.`;
-            await saveVersion(db, { ref, text, author: admin });
+            await saveVersion(db, { ref, text, author: admin, alignment: ALIGNED });
             if (ref !== "obad.1.21") {
               await forceAccept(db, { ref, number: 1, admin, reason: "Test." });
             }
@@ -241,7 +241,12 @@ describe("exportBook", () => {
           });
           expect(verses[1]).toMatchObject({ readable: "Accepted obad.1.2." });
           expect((await listExports(db)).find((e) => e.book === "obad")?.newer).toBe(0);
-          await saveVersion(db, { ref: "obad.1.5", text: "Changed.", author: admin });
+          await saveVersion(db, {
+            ref: "obad.1.5",
+            text: "Changed.",
+            author: admin,
+            alignment: ALIGNED,
+          });
           await forceAccept(db, { ref: "obad.1.5", number: 2, admin, reason: "Test." });
           expect((await listExports(db)).find((e) => e.book === "obad")?.newer).toBe(1);
         } finally {

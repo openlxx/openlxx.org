@@ -10,7 +10,7 @@ import { attentionCount, attentionHandler } from "./attention.js";
 import type { Db } from "./auth.js";
 import { countAttention, listAttention } from "./queries/attention_sql.js";
 import { createUser } from "./queries/users_sql.js";
-import { skipWithoutCouncilDb, withRollback } from "./testing.js";
+import { ALIGNED, skipWithoutCouncilDb, withRollback } from "./testing.js";
 import { saveVersion } from "./versions.js";
 
 const user = async (db: Db, name = `attention-${randomUUID()}`) =>
@@ -83,12 +83,12 @@ describe.skipIf(skipWithoutCouncilDb)("needs attention (Postgres)", () => {
       const [a, b] = await council(db, "a", "b");
       const ref = verse();
       expect(await items(db, a!, ref)).toEqual([]);
-      await saveVersion(db, { ref, text: "one", author: a! });
+      await saveVersion(db, { ref, text: "one", author: a!, alignment: ALIGNED });
       expect(await items(db, a!, ref)).toEqual(["waiting v1 0"]);
       await approve(db, { ref, number: 1, member: a! });
       expect(await items(db, a!, ref)).toEqual([]);
       expect(await items(db, b!, ref)).toEqual(["waiting v1 1"]);
-      await saveVersion(db, { ref, text: "two", author: b! });
+      await saveVersion(db, { ref, text: "two", author: b!, alignment: ALIGNED });
       expect(await items(db, a!, ref)).toEqual(["superseded v2 (v1) 0"]);
       await approve(db, { ref, number: 2, member: b! });
       expect(await items(db, a!, ref)).toEqual(["superseded v2 (v1) 1"]);
@@ -99,10 +99,30 @@ describe.skipIf(skipWithoutCouncilDb)("needs attention (Postgres)", () => {
       expect(await items(db, b!, ref)).toEqual([]);
     }));
 
+  it("lists a version waiting on its alignment, open or accepted before alignments (#200)", () =>
+    withRollback(async (db) => {
+      const [a, b] = await council(db, "a", "b");
+      const ref = verse();
+      await saveVersion(db, { ref, text: "one", author: b! });
+      expect(await items(db, a!, ref)).toEqual(["align v1 0"]);
+      expect(await approve(db, { ref, number: 1, member: a! })).toBe(false);
+      await saveVersion(db, { ref, text: "one", author: b!, alignment: ALIGNED });
+      expect(await items(db, a!, ref)).toEqual(["waiting v2 0"]);
+      // Accepted before alignments: it waits on one for everyone.
+      const old = verse();
+      await saveVersion(db, { ref: old, text: "old", author: b! });
+      await db.query("INSERT INTO acceptances (ref, number) VALUES ($1, 1)", [old]);
+      expect(await items(db, a!, old)).toEqual(["align v1 0"]);
+      expect(await items(db, b!, old)).toEqual(["align v1 0"]);
+    }));
+
   it("counts what it lists, and nothing when nothing needs the member", () =>
     withRollback(async (db) => {
       const [a, b] = await council(db, "a", "b");
-      // Accept every open verse in the database, inside the rollback.
+      // Accept every open verse in the database, aligned, inside the rollback.
+      await db.query("ALTER TABLE versions DISABLE TRIGGER versions_are_permanent");
+      await db.query("UPDATE versions SET aligned = true");
+      await db.query("ALTER TABLE versions ENABLE TRIGGER versions_are_permanent");
       await db.query(
         `INSERT INTO acceptances (ref, number)
          SELECT DISTINCT ON (ref) ref, number FROM versions ORDER BY ref, number DESC`
@@ -110,7 +130,7 @@ describe.skipIf(skipWithoutCouncilDb)("needs attention (Postgres)", () => {
       expect(await countAttention(db, { userId: a! })).toEqual({ items: 0 });
       expect(await listAttention(db, { userId: a! })).toEqual([]);
       const ref = verse();
-      await saveVersion(db, { ref, text: "one", author: b! });
+      await saveVersion(db, { ref, text: "one", author: b!, alignment: ALIGNED });
       await comment(db, await thread(db, ref, a!, -2), b!, -1);
       expect(await countAttention(db, { userId: a! })).toEqual({ items: 2 });
       expect((await listAttention(db, { userId: a! })).map((r) => r.kind)).toEqual([
