@@ -388,6 +388,12 @@
 - word: "ps.87.4#2"
   subject: ""
   why: "ἐπλήσθη κακῶν ἡ ψυχή μου: the subject stands after the genitive object and was not moved; no pronoun beside the stated subject (\"he/she/it was filled ... my soul\")."
+- word: "ps.87.9#1"
+  sense: put-far
+  why: "ἐμάκρυνας τοὺς γνωστούς μου ἀπ’ ἐμοῦ: transitive, \"You put far my known from me\"; \"You went far my known\" made the object a second subject (#84)."
+- word: "ps.87.19#1"
+  sense: put-far
+  why: "ἐμάκρυνας ἀπ’ ἐμοῦ φίλον: transitive, as 87:9 (#84)."
 - word: "ps.87.6#10"
   tag: "R-GPM"
   why: "ὧν: its antecedent is τραυματίαι (persons), \"of whom\", not the neuter \"of which\"."
@@ -1685,9 +1691,6 @@
 - word: "ps.68.17#5"
   after: "[is]"
   why: "ὅτι χρηστὸν τὸ ἔλεός σου: verbless clause, \"because kindhearted [is] your mercy\"."
-- word: "ps.68.19#1"
-  english: "give heed to"
-  why: "πρόσχες τῇ ψυχῇ μου: προσέχω's (dative \"\") gave \"Give heed my soul\", which reads as an address to the soul; the dative is the one heeded."
 - word: "ps.68.21#13"
   sense: exist
   why: "οὐχ ὑπῆρξεν: there was none (no one grieving with me); \"did not belong\" misleads."

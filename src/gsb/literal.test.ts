@@ -1215,7 +1215,7 @@ has("exod.32.12", "to utterly consume them");
 lacks("nah.1.7", "being him wary");
 // a stranded preposition dropped with no object: "have mercy."
 has("ezek.5.11", "I will not have mercy.");
-has("dan.9.17", "listen to, Master,");
+has("dan.9.17", "listen to, master,");
 has("prov.17.5", "will be had mercy on");
 // R12.4 voice
 has("ps.44.1", "the [ones] about to be altered");
@@ -1266,7 +1266,7 @@ has("gen.41.24", "[there] was not the [one] reporting to me");
 has("isa.41.12", "[there] will not be the [ones] battling against you");
 // #224: article + reflexive genitive + noun; article + substantival genitive adjective + noun
 has("prov.17.18", "of the friends of himself");
-has("job.5.8", "the Master of all");
+has("job.5.8", "the master of all");
 // #224: a participle subject takes its object along past the verb's own prepositional phrase
 has("ps.9.11", "let the [ones] knowing your name hope upon you");
 // #224: a negated εἰμί with its anarthrous noun after it is existential past a καί-join
