@@ -368,8 +368,8 @@ function todo(io: Io, env: Env, book: BookRow, chapters: Chapter[]): void {
 }
 
 /**
- * `lint-generated`: check-chapter errors for a generated chapter (readable
- * layer not required); GLOSSES and VERSES are read once by the caller.
+ * `lint-generated`: check-chapter errors for a generated chapter; GLOSSES and
+ * VERSES are read once by the caller.
  */
 function lintGenerated(
   glosses: Glosses,
@@ -378,7 +378,7 @@ function lintGenerated(
   chapter: Chapter
 ): string[] {
   const path = literalChapterPath(book, chapter);
-  const generated = readLiteralChapter(path).map((v) => ({ ...v, readable: "generated" }));
+  const generated = readLiteralChapter(path);
   return checkChapter(path, bookField(book, "id"), chapter, generated, verses, glosses);
 }
 

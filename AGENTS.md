@@ -206,6 +206,6 @@ writing:
   Swete tooling and literal cleanup; #72–#84 literal generator rule faults by
   book; #88 Psalms poetry lines and titles.
 - **Owner reviews** (agents prepare, the owner decides): #68 Swete numbering
-  and readings, #86 glosses and names, #87 readable-layer words.
+  and readings, #86 glosses and names.
 - **Parked:** #90 the New Testament.
 - **Low priority:** #131 the public API and MCP endpoint (#132–#134).

@@ -355,9 +355,10 @@ async function readChapter(
  * only they are read; null when the lemma has no senses and no uses.
  */
 async function readLemma(db: sqlite.Database, lemma: string, page: number) {
-  const senses = await db.all<
-    { sense: string; gloss: string; readable: string | null; why: string }[]
-  >("SELECT sense, gloss, readable, why FROM glosses WHERE lemma = ? ORDER BY ord", lemma);
+  const senses = await db.all<{ sense: string; gloss: string; why: string }[]>(
+    "SELECT sense, gloss, why FROM glosses WHERE lemma = ? ORDER BY ord",
+    lemma
+  );
   // A lemma is indexed as its words ("μήν ii"): one quoted phrase, so nothing is FTS5 syntax.
   // ponytail: every use is read to count the forms; καί (58,000 uses) takes ~0.7 s off the
   // event loop. A lemma_forms table built by `make gsb/db` would make it instant.

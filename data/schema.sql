@@ -145,7 +145,6 @@ CREATE TABLE glosses (
   ord      INTEGER NOT NULL,  -- 1 = the lemma's default sense
   gloss    TEXT NOT NULL,     -- the gloss; '' = English leaves the word unrendered
   forms    TEXT NOT NULL,     -- JSON array: the gloss and its accepted forms ('was', 'were' ...)
-  readable TEXT,              -- the readable layer's word, where it differs from the gloss
   why      TEXT NOT NULL,     -- the reasoning
   PRIMARY KEY (lemma, sense)
 );
@@ -191,13 +190,6 @@ CREATE TABLE spoken_capitals (
   basis    TEXT NOT NULL,     -- the same form elsewhere in Swete, lemma and morphology
   PRIMARY KEY (ref, n)
 ) WITHOUT ROWID;
-
--- Words the readable layer does not use, with the replacement and the reason.
-CREATE TABLE readable_avoid (
-  word TEXT PRIMARY KEY,
-  use  TEXT NOT NULL,
-  why  TEXT NOT NULL
-);
 
 -- The English of each translated verse, one row per layer:
 -- 'literal' (hyper-literal: one gloss per lemma and sense, supplied words in

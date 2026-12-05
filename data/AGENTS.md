@@ -117,27 +117,17 @@ notes cite beads from the project's first home, jamesaorson/ursinia
      - Particles (δέ, καί, γάρ, μέν) always rendered.
      - Every supplied word in [brackets], including articles the Greek lacks:
        "In [the] beginning".
-   - `readable` (essentially literal, ESV/NASB register), derived from the
-     literal layer.
-   - **The readable layer uses words people understand today** (owner,
-     2026-11-26). Words that are no longer naturally understood, or that
-     now carry misleading associations, are replaced with clear modern
-     English there: not "was being borne" (Gen 1:2 reads "was moving").
-     The literal layer may keep the stricter gloss. "Firmament" stays in
-     both layers for now: the owner dislikes its flat-earth associations
-     but rejected "vault" and has not chosen a replacement; do not
-     replace it without asking. The words to avoid
-     are listed in `data/lexicon/readable-avoid.yaml` and enforced by
-     `make gsb/lint`; add to that list whenever the owner rejects a word.
-   - **Both layers keep the source's ambiguity** (owner, 2026-11-26). Where
+     - "Firmament" stays for now: the owner dislikes its flat-earth
+       associations but rejected "vault" and has not chosen a
+       replacement; do not replace it without asking.
+   - `readable`: written by the review council in the app, not by agents
+     (rule 10).
+   - **The literal layer keeps the source's ambiguity** (owner, 2026-11-26). Where
      the Greek leaves a referent open, the English leaves it open: never
      swap a pronoun for a name, a demonstrative for a personal pronoun, or
      one pronoun for a clearer one: οὗτος is "This one", not "He" and not
      a name. If the referent is worth discussing, say so in a note, not in
      the text.
-
-   Whether the readable layer is written with each chapter or in a later pass
-   is to be decided after the Genesis 1-3 pilot.
 10. **Workflow:** the agent drafts a chapter with its decision notes, marked
     `draft`; the owner reviews and overrules; only the owner's review makes a
     verse `reviewed`. Never mark your own draft reviewed.
@@ -219,14 +209,11 @@ notes cite beads from the project's first home, jamesaorson/ursinia
       `data/literal/README.md` "κύριος".
     - The generated text in `data/literal/` is the literal layer for every
       book, Genesis 1-3 included; the hand drafts in `data/translation/` keep
-      their notes and readable text.
-17. **The readable translation comes afterwards** as a separate, fine-tuned
-    edit of the finished literal layer: idiom for idiom, very readable. Do not
-    write readable text now. The Genesis 1-3 readable drafts and the
-    readable-layer word rulings in rule 9 are kept for that later pass.
-    That pass is the council's (rule 10): members write the readable text on
-    `/review/`, each verse starting from its literal text. Agents do not
-    write it in `data/`.
+      their notes.
+17. **The readable layer is the council's** (owner, 2026-12-05, #87): it is
+    written in the app on `/review/` and reaches `data/translation/` only by
+    `npm run council:export` (rule 10). Agents do not write or rule on
+    readable text.
 18. *(Set aside while the project is Septuagint only.)*
 19. **Site structure.** The site's reading text (`/read/`) is a plain reading
     text: approved readable verses only, with no controls (owner,
@@ -314,8 +301,6 @@ notes cite beads from the project's first home, jamesaorson/ursinia
   - A verse or chapter choice goes in a note in the translation file (`notes:`
     on the verse, or `- note:` at the top of the chapter);
     it renders in the collapsible notes on the page.
-  - A readable-layer choice is made by the council on `/review/` and kept
-    there, in the verse's versions, threads and approvals (rule 10).
   - A project-level decision by the owner goes in this file under the rules
     above.
 - **Take notes liberally.** Put findings, open questions and handoff state in
@@ -346,7 +331,7 @@ notes cite beads from the project's first home, jamesaorson/ursinia
 | `data/lexicon/glosses/NN-<letter>.yaml` | Our concordance: lemma, senses, gloss, reasoning |
 | `data/translation/NN-<id>/CCC.yaml` | The hand drafts, one file per chapter; format in `data/translation/README.md` |
 | `data/literal/` | The scripted hyper-literal layer: form analyses, overrides, phrases and the generated chapters; rules in `data/literal/README.md` |
-| `data/schema/*.schema.json` | The JSON Schema of each kind of YAML data file (concordance, avoid list, overrides, phrases, generated chapters, translation); every data file's first line names its schema, and `make check/data` validates them all; see "Data files" in `data/README.md` |
+| `data/schema/*.schema.json` | The JSON Schema of each kind of YAML data file (concordance, overrides, phrases, generated chapters, translation); every data file's first line names its schema, and `make check/data` validates them all; see "Data files" in `data/README.md` |
 | `data/reports/` | Generated: LXX lemma coverage, unresolved forms, capitals |
 | `data/schema.sql` | The database schema and data dictionary |
 | `data/audio/` | Word and lemma audio: `word/` holds the MP3s, `words.tsv` what each was made from; `capitals.tsv` the accented form each word in Swete's capitals is said by; rules in `data/audio/README.md` |

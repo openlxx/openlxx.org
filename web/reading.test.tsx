@@ -17,7 +17,7 @@ describe("the reading text from the database", () => {
 
   it("renders Genesis 1's verses, with no draft readable English and no controls (#161)", () => {
     const chapter = reading.chapters.find((c) => c.title === "Genesis 1")!;
-    // Genesis 1's readable layer is a draft: the public pages never show it.
+    // No readable verse of Genesis 1 is accepted yet.
     expect(chapter.items.every((i) => i.kind !== "verse" || i.readable === null)).toBe(true);
     const html = renderToString(<App page={{ kind: "chapter", chapter }} />).replace(
       /<!-- -->/g,

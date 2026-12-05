@@ -15,7 +15,7 @@ import { lowerSigla, parseApparatus, uncollated } from "./swete-apparatus.js";
 const USAGE = `Usage: npm run gsb:validate [-- -h|--help]
 
 Checks every YAML data file under data/ against the JSON Schema for its kind
-(data/schema/*.schema.json): the concordance, the avoid list, the literal
+(data/schema/*.schema.json): the concordance, the literal
 overrides and phrases, the generated literal chapters and the translation
 files, and every Swete apparatus leaf (data/sources/swete/apparatus/, parsed
 and checked against swete-apparatus.schema.json). Each problem names the file and the place in it (/0/senses/1 is the

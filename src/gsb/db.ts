@@ -60,7 +60,6 @@ import {
   type Glosses,
   literalClauses,
   parseGlosses,
-  readAvoid,
   readBooks,
   readGlosses,
   readGreekTable,
@@ -1003,10 +1002,10 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
     allNotes.map((r, i) => [i + 1, ...r])
   );
 
-  // concordance and avoid list
+  // concordance
   yield* insert(
     "glosses",
-    ["lemma", "sense", "ord", "gloss", "forms", "readable", "why"],
+    ["lemma", "sense", "ord", "gloss", "forms", "why"],
     glossEntries.flatMap((entry) =>
       entry.senses.map((s, i): Value[] => [
         entry.lemma.normalize("NFC"),
@@ -1015,17 +1014,9 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
         // '' is a gloss (unrendered), not NULL: written as ''''.
         text(s.gloss[0]),
         json(s.gloss),
-        s.readable ?? false,
         s.why,
       ])
     )
-  );
-  yield* insert(
-    "readable_avoid",
-    ["word", "use", "why"],
-    existsSync("data/lexicon/readable-avoid.yaml")
-      ? readAvoid("data/lexicon/readable-avoid.yaml").map((a) => [a.avoid, a.use, a.why])
-      : []
   );
   yield* insertTsv(
     "lexicon",
