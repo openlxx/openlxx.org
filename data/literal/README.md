@@ -1927,6 +1927,58 @@ test file's lines after "#224: a negated εἰμί, a prepositional phrase"):
   possessive: ἐν αὐτῇ τῇ πόλει "in the city itself" (Esth 9:6); not ἐν
   αὐτοῖς τοῖς ἑταίροις αὐτοῦ "in them to his comrades" (Dan 5:2).
 
+**Added for the Esther and Daniel faults, round 3** (#224; tests in the
+test file's lines after "#224: article + adjective + possessive + noun"):
+- *Article + adjective + possessive + noun.* The possessive takes the
+  article's place before the adjective: ἡ δεξιά σου χείρ "your right hand"
+  (Exod 15:6), ἐν ταῖς ἐπωνύμοις ὑμῶν ἑορταῖς "in your eponymous feasts"
+  (Esth 8:12v), with no helper of its own on the noun. Not πᾶς (τὴν πᾶσαν
+  αὐτοῦ συναγωγήν, above), a numeral, or an adjective whose genitive is its
+  complement.
+- *An adjective + πᾶς + their noun.* The adjective takes the noun's gender,
+  and πᾶς goes before the adjective and its article: δίκαιον πᾶν ἔθνος
+  "every righteous nation" (Esth 1:1h, now the subject of its passive), τὸ
+  δὲ λοιπὸν πᾶν αἷμα "but all the remaining blood" (Exod 29:12; πᾶς past
+  its article's adjective is "all"). Not a predicate opening its clause:
+  Ἐπικατάρατος πᾶς ἄνθρωπος "Cursed [is] every human".
+- *Article + prepositional phrase + the article's noun.* The noun goes right
+  after the article, then the phrase: ταῖς κατὰ τὴν οἰκουμένην φυλαῖς "the
+  tribes according to the inhabited earth" (Esth 3:13d), τῶν ὑπὸ τὸν
+  οὐρανὸν βασιλειῶν "of the kingdoms under the heaven" (Dan 7:27). An
+  agreeing participle (with an adverb or a second prepositional phrase of
+  its own) comes right after the noun: τοῖς ὑπὸ Ἁμὰν Ἁμαδάθου ἀποσταλεῖσι
+  γράμμασιν "the letters having been sent by Haman of Hamadathes" (8:12q),
+  τὴν ὑφ’ ἡμῶν κατευθυνομένην ἀμέμπτως συναρχίαν "the joint rule being gone
+  straight by us blamelessly" (3:13d), and with a participle the noun may
+  be a gentilic or an adjective as noun (τοὺς ... παραδεδομένους εἰς
+  ἀφανισμὸν Ἰουδαίους, 8:12o). The noun's genitives, possessive and
+  adjectives go with it: οἱ ἐν τῇ ὁμίχλῃ ὀφθαλμοὶ τυφλῶν "the eyes of blind
+  in the mist" (Isa 29:18), τὴν ἐξ ἀρχῆς κληρονομίαν σου "your inheritance
+  out of beginning" (Esth 4:17h), τὰ ἐπ’ αὐτῆς σκεύη τὰ χρυσᾶ "the golden
+  gears upon it" (1 Kgdms 6:15). The article before the preposition takes
+  that participle and noun's gender (`chooseReadings`). Not a name (τὸν ἐν
+  Ῥαεμμαὲρ Ἁδράζαρ βασιλέα), nor a noun the phrase's own head agrees with,
+  nor a genitive after a genitive phrase (τῶν ἀφ’ ἡλίου ἀνατολῶν), and the
+  article of an attributive phrase after its noun stays as it was (τοῦ
+  θυσιαστηρίου τοῦ ἀπέναντι Κυρίου). `ppAttribute` in `literal-analyze.ts`.
+- *Article + adjective + a nominative adjective with no noun after it* is one
+  phrase, the last adjective its head, and moves as the subject: καὶ εἶπεν ὁ
+  ἕτερος ἅγιος "and the other holy said" (Dan 8:13), οἱ τρεῖς δυνατοί "the
+  three mighty" (2 Kgdms 23:16). Not a predicate after εἰμί or γίνομαι: ἦσαν
+  οἱ δύο γυμνοί "the two were naked".
+- *An articular participle after a comma* is "the [one]", an apposition of
+  its own, not an attributive with no English: Μιχαὴλ ὁ ἄγγελος ὁ μέγας, ὁ
+  ἑστηκώς "the [one] having stood" (Dan 12:1), Isa 47:8, Ezek 18:5.
+- *A name's apposition with its attributive* moves with the name as the
+  subject: παρελεύσεται Μιχαὴλ ὁ ἄγγελος ὁ μέγας "Michael the great angel
+  will pass by" (Dan 12:1), εἶπεν Χελκείας ὁ ἱερεὺς ὁ μέγας "Chelkeias the
+  great priest said" (4 Kgdms 22:8); before, the name alone was the subject,
+  or the Greek order was kept.
+- *A demonstrative past a first or second person dative* goes with its noun:
+  ἡ ἡμέρα ὑμῖν αὕτη "this day to you" (Exod 12:14).
+- *Data:* δυσί and δυσίν have a row for each gender, so τοῖς δυσὶ σημείοις
+  τούτοις is "to these two signs" (Exod 4:9).
+
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
 Swete's capital at the start of direct speech (which also gets a comma).

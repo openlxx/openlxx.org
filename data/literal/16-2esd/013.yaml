@@ -8,7 +8,6 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["stood up", 2]
     - ["Eleisoub", [3, name, "Ἐλεισούβ"]]
     - ["the great", 4, [6, attributive], 7]
     - ["priest", 5]
@@ -16,6 +15,7 @@
     - ["his", 11]
     - ["brothers", [9, absorbed], 10]
     - ["the priests", 12, 13]
+    - ["stood up", 2]
     - ["and", 14]
     - ["they built", [15, build, "οἰκοδομέω"]]
     - ["the sheep", 16, [18, attributive], [19, sheep, "προβατικός"]]

@@ -38,9 +38,6 @@
 - word: "exod.19.9#19"
   english: "me"
   why: "ἀκούσῃ ὁ λαὸς λαλοῦντός μου: the genitive is the object of ἀκούω, \"hear me speaking\", not a genitive absolute (\"I speaking\"); rule fault: the genitive absolute rule does not see the verb across its subject."
-- word: "exod.19.12#8"
-  english: "to yourselves"
-  why: "Προσέχετε ἑαυτοῖς: the reflexive of the second person."
 - word: "exod.19.12#10"
   english: "of going up"
   why: "Προσέχετε ἑαυτοῖς τοῦ ἀναβῆναι: beware of going up; \"give heed to go up\" reversed the warning into a command to go up."
@@ -639,7 +636,7 @@
   tag: "N-NSN"
   why: "Ἔστη τὸ αἷμα: the blood is the subject of the intransitive Ἔστη, not its object."
 - verse: "exod.4.9"
-  why: "Three rule faults: καὶ ἔσται ἐάν, the impersonal \"and it will be, if\", came out \"he/she/it will be\", which reads as a person; τοῖς δυσὶ σημείοις τούτοις came out \"to the two to signs these\" (the demonstrative after article + numeral + noun was not moved and the helper doubled); and the subject τὸ ὕδωρ ὃ ἐὰν λάβῃς ἀπὸ τοῦ ποταμοῦ moved before ἔσται without its relative clause (\"the water will be which ever you take from the river blood\"). Rule fix wanted: ἔσται/ἐγένετο + a subordinator is impersonal; a demonstrative after article + numeral + noun goes first; a subject's relative clause moves with it."
+  why: "The subject τὸ ὕδωρ ὃ ἐὰν λάβῃς ἀπὸ τοῦ ποταμοῦ moves before ἔσται without its relative clause (\"the water will be which ever you take from the river blood\"). Rule fix wanted: a subject's relative clause moves with it. The pin's other two faults are now right by rule (#224): \"and it will be if\", and \"to these two signs\" (δυσί now has a row for each gender)."
   literal:
     - ["And", 1]
     - ["it will be", 2]
@@ -1933,29 +1930,6 @@
     - ["to him/it", 29]
     - ["into", 31]
     - ["sheep.", 32]
-- verse: "exod.12.14"
-  why: "ἡ ἡμέρα ὑμῖν αὕτη: the demonstrative goes with its noun across ὑμῖν, \"this day\"; the rules left \"to you this memorial\", which made the memorial \"this\". Rule fault: a demonstrative separated from article + noun by a pronoun is not joined to it. νόμιμον αἰώνιον: the substantival neuter, as 27:21."
-  literal:
-    - ["And", 1]
-    - ["this", 6]
-    - ["day", [3, absorbed], 4]
-    - ["will be", 2]
-    - ["to you", 5]
-    - ["memorial,", 7]
-    - ["and", 8]
-    - ["you will keep feast", [9, keep-feast, "ἑορτάζω"]]
-    - ["it", 10]
-    - ["feast", 11]
-    - ["to [the] lord", 12]
-    - ["into", 13]
-    - ["all", 14]
-    - ["your", 17]
-    - ["generations;", [15, absorbed], 16]
-    - ["lawful", [18, lawful, "νόμιμος"]]
-    - ["everlasting", 19]
-    - ["[thing]"]
-    - ["you will keep feast", [20, keep-feast, "ἑορτάζω"]]
-    - ["it.", 21]
 - word: "exod.12.15#17"
   after: "[one]"
   why: "πᾶς ὃς ἂν φάγῃ: πᾶς with no noun, \"every [one] who\"; \"every which\" does not read."

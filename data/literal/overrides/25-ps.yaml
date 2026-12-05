@@ -1396,22 +1396,6 @@
 - word: "ps.107.9#5"
   english: "mine"
   why: "As ps.107.9#1."
-- verse: "ps.107.12"
-  why: "οὐχὶ σύ, ὁ θεός, ὁ ἀπωσάμενος ἡμᾶς; a verbless question expecting yes, the participle substantival (the rules dropped its article as attributive); καὶ οὐχὶ ἐξελεύσῃ: οὐχί with sense not stayed apart from its verb (\"not you will go forth\"), as num.23.19. Rule fault: οὐχί + finite verb should join like οὐ; οὐχί sense no gave \"No you\"."
-  literal:
-    - ["[Are]"]
-    - ["not", [1, not]]
-    - ["you,", 2]
-    - ["God,", [3, unrendered], 4]
-    - ["the [one] having thrust", 5, [6, thrust-away, "ἀπωθέω"]]
-    - ["us", 7]
-    - ["away?", {cont: 6}]
-    - ["And", 8]
-    - ["will you not go forth,", [9, not], [10, go-forth, "ἐξέρχομαι"]]
-    - ["God,", [11, unrendered], 12]
-    - ["in", 13]
-    - ["our", 16]
-    - ["powers?", [14, absorbed], 15]
 - word: "ps.107.13#7"
   after: "[is]"
   why: "καὶ ματαία σωτηρία ἀνθρώπου is a statement; without [is] the verse asks for vain safety."
@@ -1565,9 +1549,6 @@
     - ["the [ones] having relied", 9, [10, rely]]
     - ["upon", 11]
     - ["them.", 12]
-- word: "ps.113.23#6"
-  english: "to the [one]"
-  why: "τῷ ποιήσαντι in apposition to τῷ κυρίῳ: \"having made\" alone read as said of \"you\"."
 - word: "ps.114.3#12"
   tag: "V-2AAI-1S"
   why: "The psalmist speaks of himself (με twice): \"I found\"."

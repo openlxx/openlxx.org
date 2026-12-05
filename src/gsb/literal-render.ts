@@ -988,6 +988,49 @@ function npInternalMoves(env: Env, span0: Unit[]): Unit[] {
       );
       span = moveRange(s2, a0, k + 1, i + 1);
       i = k + 1;
+    } else if (
+      // ταῖς κατὰ τὴν οἰκουμένην φυλαῖς "the tribes according to the inhabited
+      // earth", τοῖς ὑπὸ Ἁμὰν ἀποσταλεῖσι γράμμασιν "the letters having been
+      // sent by Haman": the article's noun goes right after it, then its
+      // participle, then the prepositional phrases (#224)
+      is(x, "T") &&
+      u(x, "role") === "the" &&
+      is(nx, "PREP") &&
+      (partAt = cur.findIndex((y, m) => m > i && m < i + 16 && T(u(y, "pp-head")))) > i &&
+      !T(u(cur[partAt], "moved"))
+    ) {
+      const k = partAt;
+      const pi = cur.findIndex((y, m) => m > i && m < k && T(u(y, "pp-part")));
+      // (the noun's genitives, possessive and adjectives go with it: οἱ ἐν
+      // τῇ ὁμίχλῃ ὀφθαλμοὶ τυφλῶν "the eyes of blind in the mist", τὴν ἐξ
+      // ἀρχῆς κληρονομίαν σου, τὰ ἐπ’ αὐτῆς σκεύη τὰ χρυσᾶ)
+      let e = k + 1;
+      while (
+        at(e) &&
+        noPost(at(e - 1)) &&
+        ((caseOf(x) !== "G" && is(at(e), "T", "N", "A") && caseOf(at(e)) === "G") ||
+          u(at(e), "role") === "possessive" ||
+          (is(at(e), "A") && !isParticiple(at(e)) && agree(cur[k], at(e))) ||
+          (is(at(e), "T") &&
+            u(at(e), "role") === "attributive" &&
+            is(at(e + 1), "A") &&
+            agree(cur[k], at(e))))
+      )
+        e++;
+      const head0 = [uPlus(cur[k], { moved: true, helper: "" }), ...cur.slice(k + 1, e)];
+      const mid0 =
+        pi > 0
+          ? [uPlus(cur[pi], { helper: "" }), ...cur.slice(i + 1, pi), ...cur.slice(pi + 1, k)]
+          : cur.slice(i + 1, k);
+      // (the noun's punctuation stays at the phrase's end)
+      const last = head0[head0.length - 1];
+      const post = u(last, "post");
+      const head = noPost(last) ? head0 : [...head0.slice(0, -1), uPlus(last, { post: "" })];
+      const mid = noPost(last)
+        ? mid0
+        : [...mid0.slice(0, -1), uPlus(mid0[mid0.length - 1], { post: post as string })];
+      span = [...cur.slice(0, i + 1), ...head, ...mid, ...cur.slice(e)];
+      i += 2;
     } else if (is(x, "R") && caseOf(x) === "G" && lemmaIn(nx, "ἕνεκα") && !T(u(nx, "moved"))) {
       // οὗ εἵνεκεν: "on account of which"
       span = move(
@@ -1029,6 +1072,36 @@ function npInternalMoves(env: Env, span0: Unit[]): Unit[] {
       // (the phrase's helper goes to the article now first: "of the entire nations")
       const s = move(lsc(span, i, uPlus(x, { moved: true, cap: false, speech: false })), i + 1, i);
       span = str(u(x, "helper")) !== "" ? transferHelper(s, i, i + 1) : s;
+      i += 2;
+    } else if (
+      // δίκαιον πᾶν ἔθνος "every righteous nation", τὸ λοιπὸν πᾶν αἷμα "all
+      // the remaining blood": πᾶς between an adjective and their noun goes
+      // before the adjective and its article (#224)
+      is(x, "A") &&
+      !lemmaIn(x, "πᾶς", "ἅπας", "ὅλος", ...BLESSING) &&
+      !isNumeral(x) &&
+      // (not a predicate opening its clause: Ἐπικατάρατος πᾶς ἄνθρωπος)
+      !!p &&
+      noPost(p) &&
+      !T(u(x, "moved")) &&
+      noPost(x) &&
+      lemmaIn(nx, "πᾶς") &&
+      agree(x, nx) &&
+      !T(u(nx, "moved")) &&
+      noPost(nx) &&
+      is(at(i + 2), "N") &&
+      agree(nx, at(i + 2))
+    ) {
+      const to =
+        p && is(p, "T") && ["the", "unrendered"].includes(u(p, "role") as string) && agree(p, x)
+          ? i - 1
+          : i;
+      const s = move(
+        lsc(span, i + 1, uPlus(nx as Unit, { moved: true, cap: false, speech: false })),
+        i + 1,
+        to
+      );
+      span = transferHelper(s, to, to + 1);
       i += 2;
     } else if (
       // τοῦ λαοῦ παντός: "all the people", πᾶς before the article
@@ -1252,7 +1325,13 @@ function npInternalMoves(env: Env, span0: Unit[]): Unit[] {
               (agree(y, x) || (caseOf(x) !== "G" && caseOf(y) === "G"))) ||
             (is(y, "P") && u(y, "role") === "possessive") ||
             (is(y, "T") && ["attributive", "absorbed"].includes(u(y, "role") as string)) ||
-            isNumeral(y);
+            isNumeral(y) ||
+            // (past a first or second person dative right before it: ἡ ἡμέρα
+            // ὑμῖν αὕτη "this day to you", #224)
+            (k === i - 1 &&
+              is(y, "P") &&
+              caseOf(y) === "D" &&
+              ["1", "2"].includes(tagField(tp(y), "person") as string));
           if (!inPhrase) return false;
           k--;
         }
