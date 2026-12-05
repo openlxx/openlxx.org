@@ -160,6 +160,10 @@ The readable English is written and agreed by a small invited council
   Greek words and phrases in the verses it has accepted, matched by lemma
   sequence (the same forms first, the longest phrases first), each linked to
   its verse (#201). Only the council's own accepted, aligned verses feed it.
+  From them the page builds a suggested version (#202): the longest
+  renderings, the literal where there is none, in Greek word order, each
+  piece linked to its source. "Start a version from this" puts it in the
+  editor with its alignment; it is not a version until a member saves it.
 - **Approvals.** A member approves one version of a verse and can withdraw.
   Only a version whose alignment covers every Greek and every English word
   can be approved or accepted (#200). A version is accepted when every

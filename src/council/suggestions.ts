@@ -7,7 +7,8 @@
 // Only the council's own accepted, aligned verses feed it: no other
 // translation, no Hebrew (rule 1, rule 21, #174).
 
-import { formKey, type GreekWord, lemmaKey } from "./alignment.js";
+import { formKey, type GreekWord, type Group, lemmaKey, literalAlignment } from "./alignment.js";
+import { readableWords } from "./anchors.js";
 
 /** A run of the verse's Greek words, from word START to END (indices, inclusive). */
 export interface Phrase {
@@ -107,4 +108,73 @@ export function precedents(
       },
     ];
   });
+}
+
+/** A piece of a suggested verse: its English, the Greek words (n) behind it, and where it came from (null: the literal). */
+export interface Piece {
+  readonly text: string;
+  readonly ns: readonly number[];
+  readonly source: Source | null;
+}
+
+/** A suggested readable verse (#202): its pieces in Greek order, its text and alignment. */
+export interface Suggestion {
+  readonly pieces: readonly Piece[];
+  readonly text: string;
+  readonly groups: readonly Group[];
+}
+
+/**
+ * A first version of the verse built from PRECEDENTS (#202): the longest
+ * phrases' most fitting renderings cover what they can, without overlapping,
+ * and the literal SEGMENTS (their supplied words and brackets dropped) the rest, each piece in the
+ * order of its first Greek word, for the member to put into English order.
+ * A literal segment some of whose Greek a precedent covers still gives its
+ * whole English, aligned to the rest. Null when there is no precedent.
+ */
+export function suggestVerse(
+  precedents: readonly Precedent[],
+  segments: readonly { readonly text: string; readonly ns: readonly number[] }[]
+): Suggestion | null {
+  const chosen = precedents.reduce<{ pieces: readonly Piece[]; covered: ReadonlySet<number> }>(
+    (acc, p) =>
+      p.ns.some((n) => acc.covered.has(n)) || !p.renderings[0]
+        ? acc
+        : {
+            pieces: [
+              ...acc.pieces,
+              { text: p.renderings[0].english, ns: p.ns, source: p.renderings[0].sources[0]! },
+            ],
+            covered: new Set([...acc.covered, ...p.ns]),
+          },
+    { pieces: [], covered: new Set() }
+  );
+  if (!chosen.pieces.length) return null;
+  // The literal's groups: a {cont: N} piece joins its word's segment; supplied words are dropped.
+  const lit = literalAlignment(segments);
+  const english = readableWords(lit.text);
+  const literal = lit.groups.reduce<{ pieces: readonly Piece[]; covered: ReadonlySet<number> }>(
+    (acc, g) => {
+      const ns = g.greek.filter((n) => !acc.covered.has(n));
+      const text = g.readable
+        .map((i) => english[i - 1])
+        .join(" ")
+        .replace(/[[\]]/g, "");
+      return ns.length && text
+        ? {
+            pieces: [...acc.pieces, { text, ns, source: null }],
+            covered: new Set([...acc.covered, ...ns]),
+          }
+        : acc;
+    },
+    chosen
+  );
+  const pieces = [...literal.pieces].sort((a, b) => Math.min(...a.ns) - Math.min(...b.ns));
+  const words = pieces.map((p) => readableWords(p.text).length);
+  const groups = pieces.map((p, k) => {
+    const start = words.slice(0, k).reduce((a, b) => a + b, 0);
+    return { greek: p.ns, readable: Array.from({ length: words[k]! }, (_, i) => start + i + 1) };
+  });
+  const text = pieces.map((p) => p.text).join(" ");
+  return { pieces, text: text.charAt(0).toUpperCase() + text.slice(1), groups };
 }

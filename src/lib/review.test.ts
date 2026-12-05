@@ -12,7 +12,7 @@ import { requireAdmin, requireMember } from "../council/auth.js";
 import { approve, forceAccept } from "../council/approvals.js";
 import { listAccepted, listApprovals } from "../council/queries/approvals_sql.js";
 import { createThread, setResolved } from "../council/queries/threads_sql.js";
-import { listVersions } from "../council/queries/versions_sql.js";
+import { listAlignment, listVersions } from "../council/queries/versions_sql.js";
 import { saveVersion } from "../council/versions.js";
 import {
   acceptHandler,
@@ -307,6 +307,43 @@ describe("reviewHandler", () => {
               [2, "In the start", true],
             ]);
             expect((await post(base, "approve", { number: "2" })).status).toBe(303);
+          },
+          member
+        );
+      })
+  );
+
+  it.skipIf(skipWithoutCouncilDb)(
+    "saves a version started from a suggestion with the suggestion's alignment (#202)",
+    () =>
+      withRollback(async (db) => {
+        const member = (await createUser(db, {
+          displayName: `suggest-${randomUUID()}`,
+          passwordHash: "x",
+          role: "member",
+        }))!.id;
+        await serve(
+          db,
+          async (base) => {
+            const prefill = JSON.stringify({
+              text: "In beginning",
+              groups: [
+                { greek: [1], readable: [1] },
+                { greek: [2], readable: [2] },
+              ],
+            });
+            const res = await fetch(`${base}/review/genesis/31/1/`, {
+              method: "POST",
+              redirect: "manual",
+              body: new URLSearchParams({ text: "In the beginning", prefill }),
+            });
+            expect(res.status).toBe(303);
+            const rows = await listAlignment(db, { refs: [REF] });
+            expect(rows.map((r) => [r.greek, r.readable])).toEqual([
+              // Not the literal's "In the": "the" is new to the suggestion.
+              [[1], [1]],
+              [[2], [3]],
+            ]);
           },
           member
         );
