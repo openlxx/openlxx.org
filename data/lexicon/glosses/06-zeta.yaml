@@ -403,19 +403,19 @@
       gloss: ["Zacharias"]
       why: "Greek Ζαχαρίας (4 Kingdoms 15:8), transliterated by the #182 scheme: Zacharias."
 
-- lemma: "Ζαχρεί"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Zachrei"]
-      why: "Greek Ζαχρεί (1 Chronicles 8:19), transliterated by the #182 scheme: Zachrei."
-
 - lemma: "Ζάχουρ"
   senses:
     - sense: name
       person: true
       gloss: ["Zachour"]
       why: "Greek Ζάχουρ (1 Chronicles 8:31), transliterated by the #182 scheme: Zachour."
+
+- lemma: "Ζαχρεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Zachrei"]
+      why: "Greek Ζαχρεί (1 Chronicles 8:19), transliterated by the #182 scheme: Zachrei."
 
 - lemma: "Ζαχχούθ"
   senses:
@@ -489,19 +489,19 @@
       gloss: ["Zeib"]
       why: "(LXX, supplied.) Swete's Ζείβ (2 Chronicles 11:8), spelled otherwise than Ζείφ: a different form of the name, so its own lemma (#197). Greek Ζείβ, transliterated by the #182 scheme: Zeib."
 
-- lemma: "Ζειρρεί"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Zeirrei"]
-      why: "Greek Ζειρρεί (1 Chronicles 7:3), transliterated by the #182 scheme: Zeirrei."
-
 - lemma: "Ζειζά"
   senses:
     - sense: name
       person: true
       gloss: ["Zeiza"]
       why: "Greek Ζειζά (2 Chronicles 11:20), transliterated by the #182 scheme: Zeiza."
+
+- lemma: "Ζειρρεί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Zeirrei"]
+      why: "Greek Ζειρρεί (1 Chronicles 7:3), transliterated by the #182 scheme: Zeirrei."
 
 - lemma: "Ζείφ"
   senses:
@@ -608,6 +608,12 @@
       gloss: ["zeal", "zeals"]
       why: "Zeal, jealous ardor, the noun of ζηλόω: God's ἐν τῷ ζήλῳ μου, and τὸν ζῆλον that Phinehas showed for him (Numbers 25:11); John 2:17; Romans 10:2. \"Zeal\" keeps it apart from ζηλοτυπία \"jealousy\" and ζήλωσις \"jealousness\"."
 
+- lemma: "ζηλοτυπία"
+  senses:
+    - sense: jealousy
+      gloss: ["jealousy", "jealousies"]
+      why: "(LXX, supplied.) Jealousy, suspicion of a rival in marriage: θυσία ζηλοτυπίας \"sacrifice of jealousy\", ὁ νόμος τῆς ζηλοτυπίας (Numbers 5:15, 18, 25, 29). Kept apart from ζήλωσις \"jealousness\" and ζῆλος."
+
 - lemma: "ζηλόω"
   senses:
     - sense: envy
@@ -633,12 +639,6 @@
     - sense: jealousness
       gloss: ["jealousness"]
       why: "(LXX, supplied.) The being jealous, the action noun of ζηλόω: πνεῦμα ζηλώσεως \"spirit of jealousness\" coming on a husband (Numbers 5:14, 30). \"Jealousness\" keeps it apart from ζηλοτυπία \"jealousy\", the offering's name in the same law."
-
-- lemma: "ζηλοτυπία"
-  senses:
-    - sense: jealousy
-      gloss: ["jealousy", "jealousies"]
-      why: "(LXX, supplied.) Jealousy, suspicion of a rival in marriage: θυσία ζηλοτυπίας \"sacrifice of jealousy\", ὁ νόμος τῆς ζηλοτυπίας (Numbers 5:15, 18, 25, 29). Kept apart from ζήλωσις \"jealousness\" and ζῆλος."
 
 - lemma: "ζηλωτής"
   senses:
@@ -863,6 +863,12 @@
       gloss: ["bear alive", "bore alive", "borne alive", "bears alive", "bearing alive"]
       why: "(LXX sense.) To bring forth living young, of animals: ἀνὰ μέσον τῶν ζωογονούντων τὰ ἐσθιόμενα, between the live-bearing creatures that are eaten and those not eaten (Leviticus 11:47). Not \"keep alive\", which would make the animals preserve the eaten ones."
 
+- lemma: "ζῷον"
+  senses:
+    - sense: animal
+      gloss: ["animal", "animals"]
+      why: "A living being, an animal (Genesis 1:21; Hebrews 13:11; 2 Peter 2:12). \"Animal\" keeps it apart from ψυχή (\"soul\") and ζάω (\"living\"). In Revelation 4-6 tradition says \"living creatures\"; the owner may want a separate sense there."
+
 - lemma: "ζωοποιέω"
   senses:
     - sense: make-alive
@@ -876,12 +882,6 @@
       gloss: ["making alive"]
       why: "(LXX, supplied.) A making alive, the noun of ζωοποιέω \"make alive\": καὶ δοῦναι ζωοποίησιν μικρὰν ἐν τῇ δουλείᾳ ἡμῶν (2 Esdras 9:8-9, Ezra 9:8-9), a little reviving in the slavery. It shares the -ing form of the verb, unavoidably, as πλημμέλησις \"trespassing\"."
 
-- lemma: "ζῷον"
-  senses:
-    - sense: animal
-      gloss: ["animal", "animals"]
-      why: "A living being, an animal (Genesis 1:21; Hebrews 13:11; 2 Peter 2:12). \"Animal\" keeps it apart from ψυχή (\"soul\") and ζάω (\"living\"). In Revelation 4-6 tradition says \"living creatures\"; the owner may want a separate sense there."
-
 - lemma: "ζωόω"
   senses:
     - sense: enliven
@@ -894,12 +894,6 @@
       gloss: ["quicken", "quickened", "quickens", "quickening"]
       why: "(LXX, supplied.) To kindle into life, bring back to life (ζωός \"alive\" + πῦρ \"fire\"): the woman ἧς ἐζωπύρησεν τὸν υἱόν (4 Kingdoms 8:1, 5), whose son Elisha raised. \"Quicken\" keeps it apart from ἀναζωπυρέω \"rekindle\", ἀναψύχω \"revive\" and ζωοποιέω \"make alive\"."
 
-- lemma: "ζῶσις"
-  senses:
-    - sense: girding
-      gloss: ["girding", "girdings"]
-      why: "(LXX, supplied.) A girding, the act of putting on a belt (verbal noun of ζώννυμι \"gird\"): ζῶσιν σάκκων (Isaiah 22:12), the girding on of sackcloth in mourning. \"Girding\" is also the participle of ζώννυμι's gloss; the noun is its cognate, so the shared English is deliberate."
-
 - lemma: "Ζωσάρα"
   senses:
     - sense: name
@@ -907,3 +901,9 @@
       person: true
       gloss: ["Zosara"]
       why: "Greek Ζωσάρα (Esther 5:10), transliterated by the #182 scheme: Zosara. A woman in the Greek: φίλους καὶ Ζωσάραν τὴν γυναῖκα (Esther 5:10)."
+
+- lemma: "ζῶσις"
+  senses:
+    - sense: girding
+      gloss: ["girding", "girdings"]
+      why: "(LXX, supplied.) A girding, the act of putting on a belt (verbal noun of ζώννυμι \"gird\"): ζῶσιν σάκκων (Isaiah 22:12), the girding on of sackcloth in mourning. \"Girding\" is also the participle of ζώννυμι's gloss; the noun is its cognate, so the shared English is deliberate."

@@ -104,19 +104,19 @@
       gloss: ["Oded"]
       why: "Greek Ὠδήδ (2 Chronicles 15:1), transliterated by the #182 scheme: Oded."
 
-- lemma: "Ὠδιήλ"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Odiel"]
-      why: "Greek Ὠδιήλ (1 Chronicles 27:25), transliterated by the #182 scheme: Odiel."
-
 - lemma: "Ὤδηδ"
   senses:
     - sense: name
       person: true
       gloss: ["Oded"]
       why: "Greek Ὤδηδ (1 Chronicles 8:15), transliterated by the #182 scheme: Oded."
+
+- lemma: "Ὠδιήλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Odiel"]
+      why: "Greek Ὠδιήλ (1 Chronicles 27:25), transliterated by the #182 scheme: Odiel."
 
 - lemma: "ὠδίν"
   senses:
@@ -286,18 +286,18 @@
       gloss: ["Onon"]
       why: "Greek Ὠνών (2 Esdras 2:33), transliterated by the #182 scheme: Onon."
 
-- lemma: "ὠόν"
-  senses:
-    - sense: egg
-      gloss: ["egg", "eggs"]
-      why: "An egg (Deuteronomy 22:6, the mother bird on the nestlings or the eggs; Luke 11:12). (LXX form supplied.)"
-
 - lemma: "Ὤξ"
   senses:
     - sense: name
       person: true
       gloss: ["Ox"]
       why: "Greek Ὤξ (Genesis 22:21), transliterated by the #182 scheme: Ox. One person in the Greek: τὸν Ὢξ πρωτότοκον καὶ (Genesis 22:21)."
+
+- lemma: "ὠόν"
+  senses:
+    - sense: egg
+      gloss: ["egg", "eggs"]
+      why: "An egg (Deuteronomy 22:6, the mother bird on the nestlings or the eggs; Luke 11:12). (LXX form supplied.)"
 
 - lemma: "Ὤρ"
   senses:
@@ -349,6 +349,13 @@
       gloss: ["finery"]
       why: "(LXX, supplied.) Beautifying, adornment (ὡραΐζω \"make beautiful\"): εἰς μάταιον ὁ ὡραισμός σου (Jeremiah 4:30, Swete without the diaeresis). \"Finery\" because \"adornment\" is κόσμος, \"embellish\" καλλιόω and \"make beautiful\" ὡραιόω."
 
+- lemma: "Ὠρήβ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Oreb"]
+      why: "Greek Ὠρήβ (Judges 7:25), transliterated by the #182 scheme: Oreb."
+
 - lemma: "Ὠρήρ"
   senses:
     - sense: name
@@ -368,6 +375,19 @@
       gloss: ["Orion"]
       why: "Greek Ὠρίων (Job 38:31), transliterated by the #182 scheme: Orion."
 
+- lemma: "ὤρυμα"
+  senses:
+    - sense: roar
+      gloss: ["roar", "roars"]
+      why: "(LXX, supplied.) A roar, the noun of ὠρύομαι \"roar\": of the young lion, ἀπὸ φωνῆς ὠρύματος αὐτοῦ (Ezekiel 19:7), \"from [the] sound of his roar\". It shares \"roar\" with its verb, the same word as noun; \"howl\" is ὀλολύζω's."
+
+- lemma: "ὠρύομαι"
+  senses:
+    - sense: roar
+      intransitive: true
+      gloss: ["roar", "roared", "roars", "roaring"]
+      why: "To roar, howl, as a beast (1 Peter 5:8, ὡς λέων ὠρυόμενος): σκύμνος λέοντος ὠρυόμενος εἰς συνάντησιν αὐτοῦ (Judges 14:5), a lion's whelp roaring to meet Samson. Deponent, rendered active."
+
 - lemma: "Ὡρωνάιμ"
   senses:
     - sense: name
@@ -380,13 +400,6 @@
     - sense: name
       gloss: ["Horonein"]
       why: "Greek Ὡρωνείν (Joshua 10:10), transliterated by the #182 scheme: Horonein."
-
-- lemma: "Ὠρήβ"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Oreb"]
-      why: "Greek Ὠρήβ (Judges 7:25), transliterated by the #182 scheme: Oreb."
 
 - lemma: "Ὠρωνήν"
   senses:
@@ -446,6 +459,12 @@
       gloss: ["Hosan"]
       why: "Greek Ὡσάν (1 Chronicles 4:4), transliterated by the #182 scheme: Hosan."
 
+- lemma: "ὡσανεί"
+  senses:
+    - sense: as-though
+      gloss: ["as though"]
+      why: "(LXX, supplied.) As if, as it were (ὡς + ἄν + εἰ): ἐγένετο ὡσανεὶ ἀπὸ μικρᾶς πηγῆς ποταμὸς μέγας (Esther A:9). \"As it were\" is ὡσεί's and \"as if\" ὥσπερ's."
+
 - lemma: "Ὦσαρ"
   senses:
     - sense: name
@@ -488,6 +507,13 @@
       gloss: ["Hosee"]
       why: "Greek Ὡσηέ (1 Kingdoms 6:14), transliterated by the #182 scheme: Hosee. One person in the Greek: Ἰούδα ἐβασίλευσεν Ὡσῆε υἱὸς Ἠλὰ (4 Kingdoms 17:1)."
 
+- lemma: "Ὡσηθά"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hosetha"]
+      why: "Greek Ὡσηθά (2 Esdras 20:23), transliterated by the #182 scheme: Hosetha."
+
 - lemma: "Ὡσιμέν"
   senses:
     - sense: name
@@ -509,32 +535,6 @@
     - sense: so-as
       gloss: ["so as"]
       why: "Result or purpose with the infinitive: \"so as to\" (Genesis 1:15, 17). \"So that\" is kept for ἵνα."
-
-- lemma: "ὤρυμα"
-  senses:
-    - sense: roar
-      gloss: ["roar", "roars"]
-      why: "(LXX, supplied.) A roar, the noun of ὠρύομαι \"roar\": of the young lion, ἀπὸ φωνῆς ὠρύματος αὐτοῦ (Ezekiel 19:7), \"from [the] sound of his roar\". It shares \"roar\" with its verb, the same word as noun; \"howl\" is ὀλολύζω's."
-
-- lemma: "ὠρύομαι"
-  senses:
-    - sense: roar
-      intransitive: true
-      gloss: ["roar", "roared", "roars", "roaring"]
-      why: "To roar, howl, as a beast (1 Peter 5:8, ὡς λέων ὠρυόμενος): σκύμνος λέοντος ὠρυόμενος εἰς συνάντησιν αὐτοῦ (Judges 14:5), a lion's whelp roaring to meet Samson. Deponent, rendered active."
-
-- lemma: "ὡσανεί"
-  senses:
-    - sense: as-though
-      gloss: ["as though"]
-      why: "(LXX, supplied.) As if, as it were (ὡς + ἄν + εἰ): ἐγένετο ὡσανεὶ ἀπὸ μικρᾶς πηγῆς ποταμὸς μέγας (Esther A:9). \"As it were\" is ὡσεί's and \"as if\" ὥσπερ's."
-
-- lemma: "Ὡσηθά"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Hosetha"]
-      why: "Greek Ὡσηθά (2 Esdras 20:23), transliterated by the #182 scheme: Hosetha."
 
 - lemma: "ὠτίον"
   senses:

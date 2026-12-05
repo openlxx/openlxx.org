@@ -167,6 +167,13 @@
       gloss: ["Odouias"]
       why: "Greek Ὀδουίας (1 Chronicles 27:9), transliterated by the #182 scheme: Odouias."
 
+- lemma: "ὀδούς"
+  senses:
+    - sense: tooth
+      plural: "teeth"
+      gloss: ["tooth", "teeth"]
+      why: "(LXX form supplied.) A tooth (Genesis 49:12, his teeth white rather than milk; Matthew 5:38; 8:12, the gnashing of teeth)."
+
 - lemma: "Ὁδυιά"
   senses:
     - sense: name
@@ -185,13 +192,6 @@
     - sense: anguish
       gloss: ["anguish", "anguishes"]
       why: "(LXX, supplied.) Pain of body or mind, anguish (Genesis 44:31 μετ’ ὀδύνης εἰς ᾅδου, beside 44:29 μετὰ λύπης; Romans 9:2; 1 Timothy 6:10). \"Anguish\" keeps it apart from λύπη."
-
-- lemma: "ὀδούς"
-  senses:
-    - sense: tooth
-      plural: "teeth"
-      gloss: ["tooth", "teeth"]
-      why: "(LXX form supplied.) A tooth (Genesis 49:12, his teeth white rather than milk; Matthew 5:38; 8:12, the gnashing of teeth)."
 
 - lemma: "ὀδυνηρός"
   senses:
@@ -351,23 +351,30 @@
       verb: ["stink", "stank", "stunk"]
       why: "To smell, give off a smell, stink (Exodus 8:14 ὤζεσεν ἡ γῆ, the land stank of the dead frogs; John 11:39 ἤδη ὄζει). \"Stink\" keeps it apart from ἐπόζω \"reek\"."
 
-- lemma: "ὅθεν"
-  senses:
-    - sense: from-where
-      gloss: ["from where"]
-      why: "From where, whence (Genesis 10:14, ὅθεν ἐξῆλθεν ἐκεῖθεν, \"from where came forth from there\"; Matthew 12:44; Hebrews 11:19). \"From where\" rather than archaic \"whence\"."
-
 - lemma: "Ὀθαργαεί"
   senses:
     - sense: name
       gloss: ["Othargaei"]
       why: "Greek Ὀθαργαεί (Joshua 13:27), transliterated by the #182 scheme: Othargaei."
 
+- lemma: "ὅθεν"
+  senses:
+    - sense: from-where
+      gloss: ["from where"]
+      why: "From where, whence (Genesis 10:14, ὅθεν ἐξῆλθεν ἐκεῖθεν, \"from where came forth from there\"; Matthew 12:44; Hebrews 11:19). \"From where\" rather than archaic \"whence\"."
+
 - lemma: "Ὀθόμ"
   senses:
     - sense: name
       gloss: ["Othom"]
       why: "Greek Ὀθόμ (Exodus 13:20), transliterated by the #182 scheme: Othom."
+
+- lemma: "ὀθόνιον"
+  senses:
+    - sense: linen-cloth
+      gloss: ["linen cloth", "linen cloths"]
+      plural: "linen cloths"
+      why: "A piece of linen, a linen cloth (John 19:40; 20:5-7, the grave cloths; Luke 24:12): Samson's wager, τριάκοντα ὀθόνια (Judges 14:13), beside σινδόνας \"linen sheets\" in 14:12. \"Linen cloth\" keeps it apart from σινδών \"linen sheet\" and λίνον \"flax\"."
 
 - lemma: "οἰακίζω"
   senses:
@@ -420,17 +427,17 @@
       gloss: ["dwell", "dwelt", "dwells", "dwelling"]
       why: "To dwell, inhabit. Kept apart from κατοικίζω \"settle\" and κατοικέω."
 
-- lemma: "οἴκησις"
-  senses:
-    - sense: dwelling
-      gloss: ["dwelling", "dwellings"]
-      why: "(LXX, supplied.) A dwelling, a house to live in: καὶ ᾠκοδόμησεν οἰκήσεις ἐν τῇ Ἰουδαίᾳ (2 Chronicles 17:12; 27:4), the noun of οἰκέω \"dwell\", so \"dwelling\" shares its English as the Greek shares its stem; kept apart from κατοικητήριον \"dwelling place\" and κατοικία \"habitation\"."
-
 - lemma: "οἴκημα"
   senses:
     - sense: room
       gloss: ["room", "rooms"]
       why: "(LXX, supplied.) A place to live in, a room, a chamber, also a brothel's room: καὶ οἰκοδόμησας σεαυτῇ οἴκημα πορνικόν (Ezekiel 16:24), \"a harlotlike room\". \"Room\" because οἴκησις has \"dwelling\" and παστοφόριον \"chamber\"."
+
+- lemma: "οἴκησις"
+  senses:
+    - sense: dwelling
+      gloss: ["dwelling", "dwellings"]
+      why: "(LXX, supplied.) A dwelling, a house to live in: καὶ ᾠκοδόμησεν οἰκήσεις ἐν τῇ Ἰουδαίᾳ (2 Chronicles 17:12; 27:4), the noun of οἰκέω \"dwell\", so \"dwelling\" shares its English as the Greek shares its stem; kept apart from κατοικητήριον \"dwelling place\" and κατοικία \"habitation\"."
 
 - lemma: "οἰκητός"
   senses:
@@ -452,23 +459,30 @@
       gloss: ["make dwell", "made dwell", "makes dwell", "making dwell"]
       why: "(LXX, supplied.) To settle, give a home to: ᾤκισας δὲ τοὺς ἐπὶ τῆς γῆς (Job 22:8). The causative of dwelling, so \"make dwell\" (as κοιμάομαι \"make lie down\"); \"settle\" is κατοικίζω's and \"lodge\" καταλύω's. For the owner."
 
-- lemma: "οἰκοδομέω"
-  senses:
-    - sense: build
-      gloss: ["build", "built", "builds", "building"]
-      why: "To build (Genesis 2:22, the side built into a woman; Matthew 16:18). Figurative \"edify\" (1 Corinthians 8:1) keeps \"build\" (\"build up\")."
-
 - lemma: "οἰκογενής"
   senses:
     - sense: home-born
       gloss: ["home-born"]
       why: "(LXX, supplied.) Born in the house, of a slave born in the household (Genesis 17:12-27, beside the ἀργυρώνητος \"bought with silver\"). \"Home-born\" renders οἶκος + γίνομαι."
 
+- lemma: "οἰκοδομέω"
+  senses:
+    - sense: build
+      gloss: ["build", "built", "builds", "building"]
+      why: "To build (Genesis 2:22, the side built into a woman; Matthew 16:18). Figurative \"edify\" (1 Corinthians 8:1) keeps \"build\" (\"build up\")."
+
 - lemma: "οἰκοδομή"
   senses:
     - sense: construction
       gloss: ["construction", "constructions"]
       why: "A building up, the work of building, and a building (Matthew 24:1; 1 Corinthians 3:9; Ephesians 2:21): τοῦ μὴ καθυστερῆσαι τὴν οἰκοδομὴν τοῦ οἴκου (1 Chronicles 26:27); καὶ ἤρξατο οἰκοδομή (2 Chronicles 3:2). \"Construction\" keeps it apart from οἰκοδομέω, whose participle is \"building\"."
+
+- lemma: "οἰκοδόμος"
+  senses:
+    - sense: builder
+      person: true
+      gloss: ["builder", "builders"]
+      why: "A builder of houses (οἶκος + δέμω): τοῖς οἰκοδόμοις τοῖς ποιοῦσιν ἐν οἴκῳ Κυρίου (4 Kingdoms 12:11); Acts 4:11 ὑπὸ ὑμῶν τῶν οἰκοδόμων. The noun of οἰκοδομέω \"build\". (LXX form supplied.)"
 
 - lemma: "οἰκονομέω"
   senses:
@@ -488,13 +502,6 @@
       person: true
       gloss: ["steward", "stewards"]
       why: "The manager of a household (οἶκος + νέμω \"manage\"): ἐν τῷ οἴκῳ Ὠσὰ τοῦ οἰκονόμου (3 Kingdoms 16:9); Obadiah τὸν οἰκονόμον (18:3); Luke 12:42; 16:1-8. Traditional English steward. (LXX form supplied.)"
-
-- lemma: "οἰκοδόμος"
-  senses:
-    - sense: builder
-      person: true
-      gloss: ["builder", "builders"]
-      why: "A builder of houses (οἶκος + δέμω): τοῖς οἰκοδόμοις τοῖς ποιοῦσιν ἐν οἴκῳ Κυρίου (4 Kingdoms 12:11); Acts 4:11 ὑπὸ ὑμῶν τῶν οἰκοδόμων. The noun of οἰκοδομέω \"build\". (LXX form supplied.)"
 
 - lemma: "οἰκόπεδον"
   senses:
@@ -647,13 +654,6 @@
     - sense: omen-bird
       gloss: ["omen bird", "omen birds"]
       why: "(LXX, supplied.) A bird of prey watched for omens, and so an omen (Numbers 24:1 εἰς συνάντησιν τοῖς οἰωνοῖς, Balaam not going \"to meeting with the omen birds\"). The root of οἰωνίζομαι \"take omens\" and οἰωνισμός \"augury\"; \"omen bird\" keeps the bird and stays apart from both."
-
-- lemma: "ὀθόνιον"
-  senses:
-    - sense: linen-cloth
-      gloss: ["linen cloth", "linen cloths"]
-      plural: "linen cloths"
-      why: "A piece of linen, a linen cloth (John 19:40; 20:5-7, the grave cloths; Luke 24:12): Samson's wager, τριάκοντα ὀθόνια (Judges 14:13), beside σινδόνας \"linen sheets\" in 14:12. \"Linen cloth\" keeps it apart from σινδών \"linen sheet\" and λίνον \"flax\"."
 
 - lemma: "ὀκλάζω"
   senses:
@@ -1046,12 +1046,6 @@
       gloss: ["sight", "sights"]
       why: "(LXX form supplied.) The eye, a poetic word (Proverbs 6:4 μὴ δῷς ὕπνον σοῖς ὄμμασιν; 10:26; Mark 8:23; Matthew 20:34). \"Sight\" because ὀφθαλμός has \"eye\". For the owner: the English is stiff (\"to your sights\")."
 
-- lemma: "Ὁμμόθ"
-  senses:
-    - sense: name
-      gloss: ["Hommoth"]
-      why: "Greek Ὁμμόθ (Numbers 25:15), transliterated by the #182 scheme: Hommoth."
-
 - lemma: "Ὀμμείν"
   senses:
     - sense: name
@@ -1059,6 +1053,12 @@
       plural: "Ommein"
       gloss: ["Ommein"]
       why: "Greek Ὀμμείν (Deuteronomy 2:10), transliterated by the #182 scheme: Ommein, the same in the plural."
+
+- lemma: "Ὁμμόθ"
+  senses:
+    - sense: name
+      gloss: ["Hommoth"]
+      why: "Greek Ὁμμόθ (Numbers 25:15), transliterated by the #182 scheme: Hommoth."
 
 - lemma: "ὀμνύω"
   senses:
@@ -1321,6 +1321,12 @@
       gloss: ["onychion", "onychia"]
       why: "(LXX, supplied.) The third stone of the oracle's fourth row (Exodus 28:20; 36:20), the diminutive of ὄνυξ \"nail\" (whose Exodus 30:34 sense is \"onycha\", and whose Job 28:16 sense is the stone \"onyx\"). The stones of the oracle keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: onychion, plural onychia, the Greek plural; the two shoulder stones are σμάραγδος \"smaragdos\" in the Greek (28:9). Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
+- lemma: "ὀνυχιστήρ"
+  senses:
+    - sense: cleft
+      gloss: ["cleft", "clefts"]
+      why: "(LXX, supplied.) The cleft between the claws of a parted hoof, the noun of ὀνυχίζω \"fork\" (Leviticus 11:3, 4, 26; Deuteronomy 14:6)."
+
 - lemma: "ὀξέως"
   senses:
     - sense: swiftly
@@ -1333,12 +1339,6 @@
       dative: "in"
       gloss: ["vinegar"]
       why: "Sour wine, vinegar (Numbers 6:3 ὄξος ἐξ οἴνου καὶ ὄξος ἐκ σίκερα, forbidden to the vowed man; Matthew 27:48; John 19:29-30, the drink offered on the cross). Traditional \"vinegar\"."
-
-- lemma: "ὀνυχιστήρ"
-  senses:
-    - sense: cleft
-      gloss: ["cleft", "clefts"]
-      why: "(LXX, supplied.) The cleft between the claws of a parted hoof, the noun of ὀνυχίζω \"fork\" (Leviticus 11:3, 4, 26; Deuteronomy 14:6)."
 
 - lemma: "ὀξύγραφος"
   senses:
@@ -1430,11 +1430,23 @@
       gloss: ["backward"]
       why: "(LXX, supplied.) Looking backward, with the back turned (Genesis 9:23: the brothers walked ὀπισθοφανῶς, the adverb, filed here, and their face was ὀπισθοφανές). One English word for the adjective and its adverb, as the Greek has one stem."
 
+- lemma: "ὀπίσω"
+  senses:
+    - sense: behind
+      gloss: ["behind"]
+      why: "Behind, after (Genesis 8:8, he sent the dove behind it, after the raven; Matthew 4:19, come behind me). \"Behind\" keeps it apart from μετά \"after\"."
+
 - lemma: "Ὄπλα"
   senses:
     - sense: name
       gloss: ["Opla"]
       why: "Greek Ὄπλα (2 Chronicles 27:3), transliterated by the #182 scheme: Opla."
+
+- lemma: "ὁπλή"
+  senses:
+    - sense: hoof
+      gloss: ["hoof", "hoofs"]
+      why: "(LXX, supplied.) A hoof (Exodus 10:26 οὐχ ὑπολειφθησόμεθα ὁπλήν, \"not a hoof\" of the livestock left behind)."
 
 - lemma: "ὁπλίτης"
   senses:
@@ -1443,18 +1455,6 @@
       plural: "armed men"
       gloss: ["armed man", "armed men"]
       why: "(LXX, supplied.) A man in full armor, a soldier (ὅπλον \"weapon\"): Numbers 32:21 παρελεύσεται ὑμῶν πᾶς ὁπλίτης τὸν Ἰορδάνην. \"Armed man\" keeps it apart from στρατιώτης and πολεμιστής."
-
-- lemma: "ὀπίσω"
-  senses:
-    - sense: behind
-      gloss: ["behind"]
-      why: "Behind, after (Genesis 8:8, he sent the dove behind it, after the raven; Matthew 4:19, come behind me). \"Behind\" keeps it apart from μετά \"after\"."
-
-- lemma: "ὁπλή"
-  senses:
-    - sense: hoof
-      gloss: ["hoof", "hoofs"]
-      why: "(LXX, supplied.) A hoof (Exodus 10:26 οὐχ ὑπολειφθησόμεθα ὁπλήν, \"not a hoof\" of the livestock left behind)."
 
 - lemma: "ὁπλοθήκη"
   senses:
@@ -1496,6 +1496,12 @@
       gloss: ["at what time"]
       why: "When, at what time, in an indirect question: τίς οἶδεν ὁπότε ποιήσει; (Job 26:14). \"At what time\" because ὅτε, ἡνίκα, πότε and ἐπεί have \"when\" and ὅταν \"whenever\"."
 
+- lemma: "ὅπου"
+  senses:
+    - sense: where
+      gloss: ["where"]
+      why: "The relative adverb of place, where; with ἐάν or ἄν, \"where ever\" (Ruth 1:16 ὅπου ἐὰν πορευθῇς πορεύσομαι; Matthew 6:19-21; John 14:3). It shares \"where\" with the adverb οὗ and the interrogative ποῦ: English has one word for the three, and the alignment shows which Greek word stands behind it."
+
 - lemma: "ὀπτάζομαι"
   senses:
     - sense: be-seen
@@ -1532,12 +1538,6 @@
     - sense: roasted
       gloss: ["roasted"]
       why: "(LXX, supplied.) Roasted, cooked at the fire, the verbal adjective of ὀπτάω (Exodus 12:8-9 ὀπτὰ πυρί, the Passover meat \"roasted by fire\", not raw or boiled). \"Roasted\" keeps it apart from ὀπτάω's \"baked\"; Luke 24:42 has ὀπτοῦ, of fish."
-
-- lemma: "ὅπου"
-  senses:
-    - sense: where
-      gloss: ["where"]
-      why: "The relative adverb of place, where; with ἐάν or ἄν, \"where ever\" (Ruth 1:16 ὅπου ἐὰν πορευθῇς πορεύσομαι; Matthew 6:19-21; John 14:3). It shares \"where\" with the adverb οὗ and the interrogative ποῦ: English has one word for the three, and the alignment shows which Greek word stands behind it."
 
 - lemma: "ὀπώρα"
   senses:
@@ -1603,6 +1603,19 @@
       gloss: ["behold"]
       why: "The particle ἰδού, which the table lemmatizes under ὁράω: \"behold\" everywhere (Genesis 1:29, 31; 3:22; Matthew 1:20), never dropped and never \"look\" or \"see\", so it is recognizable at every use."
 
+- lemma: "ὄργανον"
+  senses:
+    - sense: instrument
+      gloss: ["instrument", "instruments"]
+      why: "(LXX, supplied.) A tool, and of music an instrument: ἐν ὀργάνοις ἡρμοσμένοις \"in fitted instruments\" (2 Kingdoms 6:5, 14). \"Instrument\" is the word's own sense."
+
+- lemma: "ὀργή"
+  senses:
+    - sense: wrath
+      dative: "with"
+      gloss: ["wrath", "wraths"]
+      why: "Anger, wrath (Genesis 27:45 τὸν θυμὸν καὶ τὴν ὀργὴν τοῦ ἀδελφοῦ σου; Romans 1:18; 2:8 ὀργὴ καὶ θυμός). \"Wrath\" keeps it apart from θυμός \"fury\" and θυμόω \"anger\". (LXX form supplied.)"
+
 - lemma: "ὀργιάω"
   senses:
     - sense: fume
@@ -1610,11 +1623,26 @@
       gloss: ["fume", "fumed", "fumes", "fuming"]
       why: "(LXX, supplied.) To swell with passion, rage (ὀργή \"wrath\"): ὀργιῶσιν ὡς λέοντες (Isaiah 5:29), the invading nation. Unsure: read as the present of ὀργιάω (from ὀργάω, \"swell, be eager\"), not the future of ὀργίζω \"become angry\", whose contracted future would be ὀργιοῦσιν. \"Fume\" keeps it apart from ὀργίζω \"become angry\", ὀργή \"wrath\" and μῆνις \"rage\". For the owner."
 
+- lemma: "ὀργίζω"
+  senses:
+    - sense: become-angry
+      voice: active
+      dative: "with"
+      verb: ["become angry", "became angry", "become angry"]
+      gloss: ["become angry", "became angry", "becomes angry", "becoming angry"]
+      why: "Passive: to be made angry, become angry (Genesis 40:2 ὠργίσθη Φαραώ; 41:10; Matthew 5:22; 18:34). The verb of ὀργή \"wrath\"; \"become angry\" keeps it apart from θυμόω \"anger\"."
+
 - lemma: "ὀργίλος"
   senses:
     - sense: wrathful
       gloss: ["wrathful"]
       why: "(LXX, supplied.) Prone to anger: γυναικὸς ... ὀργίλου (Proverbs 21:19), ἀνδρὶ ὀργίλῳ (22:24); Titus 1:7 has it of an overseer. The adjective of ὀργή \"wrath\", so the same stem; kept apart from θυμώδης \"furious\"."
+
+- lemma: "ὀρεινός"
+  senses:
+    - sense: hill-country
+      gloss: ["hill country"]
+      why: "Mountainous; ἡ ὀρεινή (γῆ), the hill country (Genesis 14:10, the ones left fled into the hill country; Luke 1:39, 65). Swete spells it ὀρινή."
 
 - lemma: "Ὀρέχ"
   senses:
@@ -1625,12 +1653,6 @@
       person: true
       gloss: ["Orech"]
       why: "Greek Ὀρέχ (1 Chronicles 7:39), transliterated by the #182 scheme: Orech."
-
-- lemma: "ὀρεινός"
-  senses:
-    - sense: hill-country
-      gloss: ["hill country"]
-      why: "Mountainous; ἡ ὀρεινή (γῆ), the hill country (Genesis 14:10, the ones left fled into the hill country; Luke 1:39, 65). Swete spells it ὀρινή."
 
 - lemma: "Ὀρή"
   senses:
@@ -1692,51 +1714,11 @@
       gloss: ["dawn"]
       why: "Daybreak, dawn (Genesis 19:15 ἡνίκα δὲ ὄρθρος ἐγίνετο; Luke 24:1; John 8:2)."
 
-- lemma: "ὄργανον"
-  senses:
-    - sense: instrument
-      gloss: ["instrument", "instruments"]
-      why: "(LXX, supplied.) A tool, and of music an instrument: ἐν ὀργάνοις ἡρμοσμένοις \"in fitted instruments\" (2 Kingdoms 6:5, 14). \"Instrument\" is the word's own sense."
-
-- lemma: "ὀργή"
-  senses:
-    - sense: wrath
-      dative: "with"
-      gloss: ["wrath", "wraths"]
-      why: "Anger, wrath (Genesis 27:45 τὸν θυμὸν καὶ τὴν ὀργὴν τοῦ ἀδελφοῦ σου; Romans 1:18; 2:8 ὀργὴ καὶ θυμός). \"Wrath\" keeps it apart from θυμός \"fury\" and θυμόω \"anger\". (LXX form supplied.)"
-
-- lemma: "ὀργίζω"
-  senses:
-    - sense: become-angry
-      voice: active
-      dative: "with"
-      verb: ["become angry", "became angry", "become angry"]
-      gloss: ["become angry", "became angry", "becomes angry", "becoming angry"]
-      why: "Passive: to be made angry, become angry (Genesis 40:2 ὠργίσθη Φαραώ; 41:10; Matthew 5:22; 18:34). The verb of ὀργή \"wrath\"; \"become angry\" keeps it apart from θυμόω \"anger\"."
-
 - lemma: "ὀρθῶς"
   senses:
     - sense: rightly
       gloss: ["rightly"]
       why: "Rightly, correctly (Luke 7:43)."
-
-- lemma: "ὁρκίζω"
-  senses:
-    - sense: swear-in
-      gloss: ["swear in", "swore in", "sworn in", "swears in", "swearing in"]
-      why: "To make someone swear, put under oath (Genesis 24:37, ὥρκισέν με ὁ κύριός μου; Mark 5:7; 1 Thessalonians 5:27, where it is \"adjure\"). \"Swear in\" keeps it apart from ἐξορκίζω \"adjure\" and ὀμνύω \"swear\"; the object stands before the particle (\"swore me in\")."
-
-- lemma: "ὁρκισμός"
-  senses:
-    - sense: oath-taking
-      gloss: ["oath-taking"]
-      why: "(LXX, supplied.) A swearing, the taking of an oath (Genesis 21:31 Φρέαρ ὁρκισμοῦ, the Greek for Beersheba; 26:3). \"Oath-taking\" keeps it apart from ὅρκος \"oath\" and from \"swearing\", the participle of ὀμνύω."
-
-- lemma: "ὁρκωμοσία"
-  senses:
-    - sense: oath-swearing
-      gloss: ["oath-swearing"]
-      why: "(LXX, supplied.) A swearing of an oath (ὅρκος + ὄμνυμι), a sworn compact: of Zedekiah, ἠτίμωσεν ὁρκωμοσίαν τοῦ παραβῆναι διαθήκην (Ezekiel 17:18, 19); Hebrews 7:20-21, 28 ὁρκωμοσία. \"Oath-swearing\" keeps both parts and stays apart from ὅρκος \"oath\" and ὁρκισμός \"oath-taking\"."
 
 - lemma: "ὁρίζω"
   senses:
@@ -1751,6 +1733,12 @@
       gloss: ["Oriel"]
       why: "Greek Ὀριήλ (1 Chronicles 6:24), transliterated by the #182 scheme: Oriel."
 
+- lemma: "ὅριον"
+  senses:
+    - sense: border
+      gloss: ["border", "borders"]
+      why: "A boundary; in the plural the borders, the territory they enclose (Genesis 10:19, τὰ ὅρια Χαναναίων; Matthew 2:16; 4:13). \"Borders\" keeps the plural visible; \"region\" is a reading."
+
 - lemma: "ὁρισμός"
   senses:
     - sense: determination
@@ -1758,17 +1746,23 @@
       gloss: ["determination", "determinations"]
       why: "(LXX, supplied.) A marking off, a fixing of a term or limit (ὁρίζω \"mark out, determine\"): Exodus 8:12, Moses cried out περὶ τοῦ ὁρισμοῦ τῶν βατράχων, about the determination of the frogs, the time Pharaoh had fixed (ὡς ἐτάξατο Φαραώ)."
 
+- lemma: "ὁρκίζω"
+  senses:
+    - sense: swear-in
+      gloss: ["swear in", "swore in", "sworn in", "swears in", "swearing in"]
+      why: "To make someone swear, put under oath (Genesis 24:37, ὥρκισέν με ὁ κύριός μου; Mark 5:7; 1 Thessalonians 5:27, where it is \"adjure\"). \"Swear in\" keeps it apart from ἐξορκίζω \"adjure\" and ὀμνύω \"swear\"; the object stands before the particle (\"swore me in\")."
+
+- lemma: "ὁρκισμός"
+  senses:
+    - sense: oath-taking
+      gloss: ["oath-taking"]
+      why: "(LXX, supplied.) A swearing, the taking of an oath (Genesis 21:31 Φρέαρ ὁρκισμοῦ, the Greek for Beersheba; 26:3). \"Oath-taking\" keeps it apart from ὅρκος \"oath\" and from \"swearing\", the participle of ὀμνύω."
+
 - lemma: "ὅρκος"
   senses:
     - sense: oath
       gloss: ["oath", "oaths"]
       why: "An oath (Genesis 21:14, 31-33 τὸ φρέαρ τοῦ ὅρκου, the Greek for Beersheba; 26:3; Luke 1:73; Hebrews 6:16-17)."
-
-- lemma: "ὅριον"
-  senses:
-    - sense: border
-      gloss: ["border", "borders"]
-      why: "A boundary; in the plural the borders, the territory they enclose (Genesis 10:19, τὰ ὅρια Χαναναίων; Matthew 2:16; 4:13). \"Borders\" keeps the plural visible; \"region\" is a reading."
 
 - lemma: "ὁρκόω"
   senses:
@@ -1776,6 +1770,12 @@
       verb: ["bind by oath", "bound by oath", "bound by oath"]
       gloss: ["bind by oath", "bound by oath", "binds by oath", "binding by oath"]
       why: "(LXX, supplied.) To make swear, bind by an oath (ὅρκος \"oath\"): Jehoiada with the commanders, καὶ διέθετο αὐτοῖς διαθήκην Κυρίου καὶ ὥρκωσεν (4 Kingdoms 11:4). Kept apart from ὁρκίζω \"swear in\" and ὀμνύω \"swear\"."
+
+- lemma: "ὁρκωμοσία"
+  senses:
+    - sense: oath-swearing
+      gloss: ["oath-swearing"]
+      why: "(LXX, supplied.) A swearing of an oath (ὅρκος + ὄμνυμι), a sworn compact: of Zedekiah, ἠτίμωσεν ὁρκωμοσίαν τοῦ παραβῆναι διαθήκην (Ezekiel 17:18, 19); Hebrews 7:20-21, 28 ὁρκωμοσία. \"Oath-swearing\" keeps both parts and stays apart from ὅρκος \"oath\" and ὁρκισμός \"oath-taking\"."
 
 - lemma: "ὁρμάω"
   senses:
@@ -1956,18 +1956,18 @@
       gloss: ["devout"]
       why: "Devout, hallowed, right before God (Acts 2:27, 13:34-35 τὰ ὅσια Δαυίδ; Titus 1:8; Hebrews 7:26). The neuter plural in the apostate's self-blessing, Ὅσιά μοι γένοιτο, \"May devout [things] come to be to me\", that is, may it go well with me (Deuteronomy 29:19). \"Devout\" pairs with ὁσιότης \"devoutness\" and keeps it apart from ἅγιος \"holy\". (LXX form supplied.)"
 
+- lemma: "ὁσιότης"
+  senses:
+    - sense: devoutness
+      gloss: ["devoutness"]
+      why: "Devoutness, piety toward what is sacred, the quality of the ὅσιος (Deuteronomy 9:5, τὴν ὁσιότητα τῆς καρδίας σου, beside δικαιοσύνη; Luke 1:75; Ephesians 4:24, also beside δικαιοσύνη). \"Devoutness\" keeps it apart from ἅγιος \"holy\" and θεοσέβεια \"piety\". (LXX form supplied.)"
+
 - lemma: "ὁσιόω"
   senses:
     - sense: make-devout
       verb: ["make devout", "made devout", "made devout"]
       gloss: ["make devout", "made devout", "makes devout", "making devout"]
       why: "(LXX, supplied.) To make or show ὅσιος \"devout\"; the passive, to show oneself devout: μετὰ ὁσίου ὁσιωθήσῃ (2 Kingdoms 22:26)."
-
-- lemma: "ὁσιότης"
-  senses:
-    - sense: devoutness
-      gloss: ["devoutness"]
-      why: "Devoutness, piety toward what is sacred, the quality of the ὅσιος (Deuteronomy 9:5, τὴν ὁσιότητα τῆς καρδίας σου, beside δικαιοσύνη; Luke 1:75; Ephesians 4:24, also beside δικαιοσύνη). \"Devoutness\" keeps it apart from ἅγιος \"holy\" and θεοσέβεια \"piety\". (LXX form supplied.)"
 
 - lemma: "ὁσίως"
   senses:
@@ -2295,6 +2295,12 @@
       gloss: ["not yet"]
       why: "Not yet (Genesis 18:12 Οὔπω μέν μοι γέγονεν ἕως τοῦ νῦν; John 2:4)."
 
+- lemma: "Οὔρ"
+  senses:
+    - sense: name
+      gloss: ["Our"]
+      why: "Greek Οὔρ (Numbers 31:8), transliterated by the #182 scheme: Our."
+
 - lemma: "οὐρά"
   senses:
     - sense: tail
@@ -2328,14 +2334,6 @@
       gloss: ["Ouraioerchei"]
       why: "Greek Οὐραιοερχεί (2 Kingdoms 23:35), transliterated by the #182 scheme: Ouraioerchei."
 
-- lemma: "οὐρέω"
-  senses:
-    - sense: urinate
-      actor: person
-      intransitive: true
-      gloss: ["urinate", "urinated", "urinates", "urinating"]
-      why: "(LXX, supplied.) To urinate: οὐροῦντα πρὸς τοῖχον (1 Kingdoms 25:22, 34), David's oath that not one male of Nabal's would be left, \"one urinating against wall\". The plain English verb for the Greek's plain word."
-
 - lemma: "οὐρανός"
   senses:
     - sense: heaven
@@ -2356,12 +2354,6 @@
       gloss: ["Oureia"]
       why: "Greek Οὐρεία (2 Esdras 8:33), transliterated by the #182 scheme: Oureia."
 
-- lemma: "Οὔρ"
-  senses:
-    - sense: name
-      gloss: ["Our"]
-      why: "Greek Οὔρ (Numbers 31:8), transliterated by the #182 scheme: Our."
-
 - lemma: "Οὐρείας"
   senses:
     - sense: name
@@ -2380,6 +2372,14 @@
       person: true
       gloss: ["Oureias"]
       why: "Greek Οὐρείας (1 Chronicles 11:32), transliterated by the #182 scheme: Oureias."
+
+- lemma: "οὐρέω"
+  senses:
+    - sense: urinate
+      actor: person
+      intransitive: true
+      gloss: ["urinate", "urinated", "urinates", "urinating"]
+      why: "(LXX, supplied.) To urinate: οὐροῦντα πρὸς τοῖχον (1 Kingdoms 25:22, 34), David's oath that not one male of Nabal's would be left, \"one urinating against wall\". The plain English verb for the Greek's plain word."
 
 - lemma: "Οὐριήλ"
   senses:
@@ -2453,25 +2453,6 @@
       gloss: ["Hophar"]
       why: "Greek Ὅφαρ (1 Chronicles 11:36), transliterated by the #182 scheme: Hophar."
 
-- lemma: "ὄφελος"
-  senses:
-    - sense: worth
-      gloss: ["worth"]
-      why: "(LXX form supplied.) Profit, use: τί μοι τὸ ὄφελος; (1 Corinthians 15:32; James 2:14, 16); ἐν λόγοις οἷς οὐδὲν ὄφελος (Job 15:3). \"Worth\" because ὠφελέω has \"avail\", συμφέρω has \"profit\", ὠφέλεια \"benefit\", περιποιέω \"gain\" and χράομαι \"use\"."
-
-- lemma: "Ὅφερ"
-  senses:
-    - sense: name
-      gloss: ["Hopher"]
-      why: "Greek Ὅφερ (Numbers 26:32), transliterated by the #182 scheme: Hopher."
-
-- lemma: "Ὁφερεί"
-  senses:
-    - sense: name
-      gentilic: true
-      gloss: ["Hopherei"]
-      why: "Greek Ὁφερεί (Numbers 26:32), transliterated by the #182 scheme: Hopherei."
-
 - lemma: "ὀφείλημα"
   senses:
     - sense: obligation
@@ -2496,6 +2477,25 @@
     - sense: would-that
       gloss: ["would that"]
       why: "A particle of a wish that cannot now be had, would that, if only (Exodus 16:3 Ὄφελον ἀπεθάνομεν, \"Would that we died\"; 1 Corinthians 4:8; Galatians 5:12)."
+
+- lemma: "ὄφελος"
+  senses:
+    - sense: worth
+      gloss: ["worth"]
+      why: "(LXX form supplied.) Profit, use: τί μοι τὸ ὄφελος; (1 Corinthians 15:32; James 2:14, 16); ἐν λόγοις οἷς οὐδὲν ὄφελος (Job 15:3). \"Worth\" because ὠφελέω has \"avail\", συμφέρω has \"profit\", ὠφέλεια \"benefit\", περιποιέω \"gain\" and χράομαι \"use\"."
+
+- lemma: "Ὅφερ"
+  senses:
+    - sense: name
+      gloss: ["Hopher"]
+      why: "Greek Ὅφερ (Numbers 26:32), transliterated by the #182 scheme: Hopher."
+
+- lemma: "Ὁφερεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Hopherei"]
+      why: "Greek Ὁφερεί (Numbers 26:32), transliterated by the #182 scheme: Hopherei."
 
 - lemma: "ὀφθαλμός"
   senses:
@@ -2562,17 +2562,17 @@
       gloss: ["annoyance", "annoyances"]
       why: "(LXX, supplied.) Troublesomeness, annoyance (ὀχλέω \"trouble\"): τοῦ γνῶναι ἀσεβοῦς ἀφροσύνην καὶ ὀχληρίαν καὶ περιφοράν (Ecclesiastes 7:25). \"Annoyance\" shares the root of παρενοχλέω \"annoy\" (another lemma, but of the same family); ταράσσω has \"trouble\" and προσόχθισμα \"vexation\"."
 
-- lemma: "Ὀχοζάθ"
-  senses:
-    - sense: name
-      gloss: ["Ochozath"]
-      why: "Greek Ὀχοζάθ (Genesis 21:22), transliterated by the #182 scheme: Ochozath."
-
 - lemma: "ὄχλος"
   senses:
     - sense: crowd
       gloss: ["crowd", "crowds"]
       why: "A crowd, a throng of people: Edom came out ἐν ὄχλῳ βαρεῖ \"in heavy crowd\" (Numbers 20:20), with a host of people; in the Gospels the crowds that follow Jesus (Matthew 4:25; Mark 2:4). \"Crowd\" keeps it apart from πλῆθος \"multitude\" and λαός \"people\". (LXX form supplied.)"
+
+- lemma: "Ὀχοζάθ"
+  senses:
+    - sense: name
+      gloss: ["Ochozath"]
+      why: "Greek Ὀχοζάθ (Genesis 21:22), transliterated by the #182 scheme: Ochozath."
 
 - lemma: "Ὀχοζεί"
   senses:
