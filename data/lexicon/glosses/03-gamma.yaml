@@ -24,6 +24,13 @@
       gloss: ["Gaalla"]
       why: "Greek Γααλλά (4 Kingdoms 12:20), transliterated by the #182 scheme: Gaalla."
 
+- lemma: "Γάας"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Gaas"]
+      why: "Greek Γάας (Judges 2:9), transliterated by the #182 scheme: Gaas. A place in the Greek: τοῦ ὄρους Γάας (Judges 2:9)."
+
 - lemma: "Γαβαά"
   senses:
     - sense: name
@@ -185,13 +192,6 @@
       gloss: ["Gad"]
       why: "Greek Γάδ (Genesis 30:11), transliterated by the #182 scheme: Gad."
 
-- lemma: "Γάας"
-  senses:
-    - sense: name
-      place: true
-      gloss: ["Gaas"]
-      why: "Greek Γάας (Judges 2:9), transliterated by the #182 scheme: Gaas. A place in the Greek: τοῦ ὄρους Γάας (Judges 2:9)."
-
 - lemma: "Γαδαβιήλ"
   senses:
     - sense: name
@@ -243,6 +243,12 @@
       gloss: ["Gaddei"]
       why: "Greek Γαδδεί (4 Kingdoms 15:14), transliterated by the #182 scheme: Gaddei. One person in the Greek: Μαναὴμ υἱὸς Γαδδεὶ ἐκ Θαρσειλὰ (4 Kingdoms 15:14)."
 
+- lemma: "Γάδερ"
+  senses:
+    - sense: name
+      gloss: ["Gader"]
+      why: "Greek Γάδερ (Genesis 35:21), transliterated by the #182 scheme: Gader."
+
 - lemma: "Γαδεωνεί"
   senses:
     - sense: name
@@ -283,6 +289,22 @@
       gloss: ["hoard", "hoards"]
       why: "(LXX, supplied.) A royal treasure, a Persian word (Acts 8:27 ἐπὶ πάσης τῆς γάζης αὐτῆς): ἐν οἴκῳ τῆς γάζης τοῦ βασιλέως (2 Esdras 5:17), ὅπου ἡ γάζα κεῖται (6:1), ταῖς γάζαις (7:21). \"Hoard\" because θησαυρός has \"treasure\" and γαζοφυλάκιον \"treasury\"."
 
+- lemma: "Γαζαῖος"
+  senses:
+    - sense: name
+      gentilic: true
+      person: true
+      plural: "Gazaioi"
+      gloss: ["Gazaios", "Gazaioi"]
+      why: "Greek Γαζαῖος (Joshua 13:3), transliterated by the #182 scheme: Gazaios, plural Gazaioi, the Greek plural."
+
+- lemma: "Γαζαρά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Gazara"]
+      why: "Greek Γαζαρά (Joshua 16:5), transliterated by the #182 scheme: Gazara. A place in the Greek: Γαβαὼν ἕως Γάζαρα (1 Chronicles 14:16)."
+
 - lemma: "γαζαρηνός"
   senses:
     - sense: gazarene
@@ -303,6 +325,22 @@
       person: true
       gloss: ["Gazem"]
       why: "Greek Γαζέμ (2 Esdras 2:48), transliterated by the #182 scheme: Gazem."
+
+- lemma: "Γάζερ"
+  senses:
+    - sense: name
+      gloss: ["Gazer"]
+      why: "Greek Γάζερ (Joshua 12:12), transliterated by the #182 scheme: Gazer."
+    - sense: jazer
+      gloss: ["Gazer"]
+      why: "Greek Γάζερ (1 Chronicles 6:81), transliterated by the #182 scheme: Gazer."
+
+- lemma: "Γαζηρά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Gazera"]
+      why: "Greek Γαζηρά (2 Kingdoms 5:25), transliterated by the #182 scheme: Gazera. A place in the Greek: τῆς γῆς Γαζηρά (2 Kingdoms 5:25)."
 
 - lemma: "Γαζουβά"
   senses:
@@ -336,44 +374,6 @@
     - sense: name
       gloss: ["Gather"]
       why: "Greek Γάθερ (Genesis 10:23), transliterated by the #182 scheme: Gather."
-
-- lemma: "Γάδερ"
-  senses:
-    - sense: name
-      gloss: ["Gader"]
-      why: "Greek Γάδερ (Genesis 35:21), transliterated by the #182 scheme: Gader."
-
-- lemma: "Γάζερ"
-  senses:
-    - sense: name
-      gloss: ["Gazer"]
-      why: "Greek Γάζερ (Joshua 12:12), transliterated by the #182 scheme: Gazer."
-    - sense: jazer
-      gloss: ["Gazer"]
-      why: "Greek Γάζερ (1 Chronicles 6:81), transliterated by the #182 scheme: Gazer."
-
-- lemma: "Γαζαῖος"
-  senses:
-    - sense: name
-      gentilic: true
-      person: true
-      plural: "Gazaioi"
-      gloss: ["Gazaios", "Gazaioi"]
-      why: "Greek Γαζαῖος (Joshua 13:3), transliterated by the #182 scheme: Gazaios, plural Gazaioi, the Greek plural."
-
-- lemma: "Γαζαρά"
-  senses:
-    - sense: name
-      place: true
-      gloss: ["Gazara"]
-      why: "Greek Γαζαρά (Joshua 16:5), transliterated by the #182 scheme: Gazara. A place in the Greek: Γαβαὼν ἕως Γάζαρα (1 Chronicles 14:16)."
-
-- lemma: "Γαζηρά"
-  senses:
-    - sense: name
-      place: true
-      gloss: ["Gazera"]
-      why: "Greek Γαζηρά (2 Kingdoms 5:25), transliterated by the #182 scheme: Gazera. A place in the Greek: τῆς γῆς Γαζηρά (2 Kingdoms 5:25)."
 
 - lemma: "Γαί"
   senses:
@@ -553,13 +553,6 @@
       gloss: ["Galamaan"]
       why: "Greek Γαλαμαάν (2 Kingdoms 5:16), transliterated by the #182 scheme: Galamaan."
 
-- lemma: "Γάλγαλα"
-  senses:
-    - sense: name
-      plural: "Galgala"
-      gloss: ["Galgala"]
-      why: "Greek Γάλγαλα (Joshua 4:19), transliterated by the #182 scheme: Galgala, the same in the plural."
-
 - lemma: "Γαλγαά"
   senses:
     - sense: name
@@ -571,6 +564,13 @@
     - sense: name
       gloss: ["Galgal"]
       why: "Greek Γαλγάλ (Joshua 14:6), transliterated by the #182 scheme: Galgal."
+
+- lemma: "Γάλγαλα"
+  senses:
+    - sense: name
+      plural: "Galgala"
+      gloss: ["Galgala"]
+      why: "Greek Γάλγαλα (Joshua 4:19), transliterated by the #182 scheme: Galgala, the same in the plural."
 
 - lemma: "γαλεάγρα"
   senses:
@@ -1008,13 +1008,6 @@
       gloss: ["Geth"]
       why: "Greek Γέθ (1 Kingdoms 6:17), transliterated by the #182 scheme: Geth. A place in the Greek: καὶ ἕως Γὲθ καὶ ἕως (1 Kingdoms 17:52)."
 
-- lemma: "Γέθθα"
-  senses:
-    - sense: name
-      place: true
-      gloss: ["Geththa"]
-      why: "Greek Γέθθα (1 Kingdoms 5:8), transliterated by the #182 scheme: Geththa. A place in the Greek: θεοῦ εἰς Γέθθα (1 Kingdoms 5:8)."
-
 - lemma: "Γεθεδάν"
   senses:
     - sense: name
@@ -1026,6 +1019,13 @@
     - sense: name
       gloss: ["Getheremmon"]
       why: "Greek Γεθερεμμών (Joshua 21:24), transliterated by the #182 scheme: Getheremmon."
+
+- lemma: "Γέθθα"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Geththa"]
+      why: "Greek Γέθθα (1 Kingdoms 5:8), transliterated by the #182 scheme: Geththa. A place in the Greek: θεοῦ εἰς Γέθθα (1 Kingdoms 5:8)."
 
 - lemma: "Γεθθάι"
   senses:
@@ -1066,6 +1066,12 @@
       gloss: ["Gethremmon"]
       why: "Greek Γεθρεμμών (Joshua 19:45), transliterated by the #182 scheme: Gethremmon."
 
+- lemma: "Γεθχόβερ"
+  senses:
+    - sense: name
+      gloss: ["Gethchober"]
+      why: "Greek Γεθχόβερ (4 Kingdoms 14:25), transliterated by the #182 scheme: Gethchober."
+
 - lemma: "Γεθωρών"
   senses:
     - sense: name
@@ -1077,12 +1083,6 @@
     - sense: cornice
       gloss: ["cornice", "cornices"]
       why: "(LXX, supplied.) The projecting edge of a roof or wall, cornice, coping: the precious stones of Solomon's buildings ἐκ τοῦ θεμελίου ἕως τῶν γεισῶν, \"from the foundation until the cornices\" (3 Kingdoms 7:9)."
-
-- lemma: "Γεθχόβερ"
-  senses:
-    - sense: name
-      gloss: ["Gethchober"]
-      why: "Greek Γεθχόβερ (4 Kingdoms 14:25), transliterated by the #182 scheme: Gethchober."
 
 - lemma: "γείτων"
   senses:
@@ -1098,17 +1098,17 @@
       gloss: ["Geion"]
       why: "Greek Γειών (3 Kingdoms 1:33), transliterated by the #182 scheme: Geion. A place in the Greek: εἰς τὴν Γειών (3 Kingdoms 1:33)."
 
-- lemma: "γελάω"
-  senses:
-    - sense: laugh
-      gloss: ["laugh", "laughed", "laughs", "laughing"]
-      why: "To laugh (Genesis 17:17; 18:12-15, Abraham's and Sarah's laughter, behind the name Isaac; Luke 6:21, 25)."
-
 - lemma: "Γελαμψούρ"
   senses:
     - sense: name
       gloss: ["Gelampsour"]
       why: "Greek Γελαμψούρ (1 Kingdoms 27:8), transliterated by the #182 scheme: Gelampsour."
+
+- lemma: "γελάω"
+  senses:
+    - sense: laugh
+      gloss: ["laugh", "laughed", "laughs", "laughing"]
+      why: "To laugh (Genesis 17:17; 18:12-15, Abraham's and Sarah's laughter, behind the name Isaac; Luke 6:21, 25)."
 
 - lemma: "Γελβά"
   senses:
@@ -1305,6 +1305,12 @@
       gloss: ["Gerara"]
       why: "Greek Γέραρα (Genesis 10:19), transliterated by the #182 scheme: Gerara, the same in the plural."
 
+- lemma: "γέρας"
+  senses:
+    - sense: privilege
+      gloss: ["privilege", "privileges"]
+      why: "(LXX, supplied.) A gift of honor, a privilege or prerogative given to someone by right of rank: the priests' share of the holy things given to Aaron εἰς γέρας (Numbers 18:8). \"Privilege\" because τιμή has \"honor\" and μερίς \"portion\"."
+
 - lemma: "Γεργεσαῖος"
   senses:
     - sense: name
@@ -1327,12 +1333,6 @@
       gloss: ["Geriam"]
       why: "Greek Γεριάμ (1 Chronicles 5:16), transliterated by the #182 scheme: Geriam."
 
-- lemma: "γέρας"
-  senses:
-    - sense: privilege
-      gloss: ["privilege", "privileges"]
-      why: "(LXX, supplied.) A gift of honor, a privilege or prerogative given to someone by right of rank: the priests' share of the holy things given to Aaron εἰς γέρας (Numbers 18:8). \"Privilege\" because τιμή has \"honor\" and μερίς \"portion\"."
-
 - lemma: "γερουσία"
   senses:
     - sense: senate
@@ -1353,6 +1353,25 @@
       person: true
       gloss: ["Geseel"]
       why: "Greek Γεσεήλ (1 Chronicles 4:16), transliterated by the #182 scheme: Geseel."
+
+- lemma: "Γεσείρ"
+  senses:
+    - sense: name
+      gloss: ["Geseir"]
+      why: "Greek Γεσείρ (2 Kingdoms 3:3), transliterated by the #182 scheme: Geseir."
+
+- lemma: "Γεσειρεί"
+  senses:
+    - sense: name
+      gloss: ["Geseirei"]
+      why: "Greek Γεσειρεί (Joshua 13:2), transliterated by the #182 scheme: Geseirei."
+
+- lemma: "Γέσεμ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Gesem"]
+      why: "Greek Γέσεμ (Genesis 45:10), transliterated by the #182 scheme: Gesem. A place in the Greek: τῆς γῆς Γέσεμ καὶ ἐκληρονόμησαν (Genesis 47:27)."
 
 - lemma: "Γεσσιών"
   senses:
@@ -1380,25 +1399,6 @@
     - sense: feed
       gloss: ["feed", "fed", "feeds", "feeding"]
       why: "(LXX, supplied.) The active of γεύομαι \"taste\": to make someone taste, give a taste of (Genesis 25:30 Γεῦσόν με ἀπὸ τοῦ ἑψέματος, Esau to Jacob). \"Feed\" because English \"taste\" cannot take the person as its object."
-
-- lemma: "Γεσείρ"
-  senses:
-    - sense: name
-      gloss: ["Geseir"]
-      why: "Greek Γεσείρ (2 Kingdoms 3:3), transliterated by the #182 scheme: Geseir."
-
-- lemma: "Γεσειρεί"
-  senses:
-    - sense: name
-      gloss: ["Geseirei"]
-      why: "Greek Γεσειρεί (Joshua 13:2), transliterated by the #182 scheme: Geseirei."
-
-- lemma: "Γέσεμ"
-  senses:
-    - sense: name
-      place: true
-      gloss: ["Gesem"]
-      why: "Greek Γέσεμ (Genesis 45:10), transliterated by the #182 scheme: Gesem. A place in the Greek: τῆς γῆς Γέσεμ καὶ ἐκληρονόμησαν (Genesis 47:27)."
 
 - lemma: "Γεφάρ"
   senses:
@@ -1653,18 +1653,18 @@
       gloss: ["luscious"]
       why: "(LXX, supplied.) Sweet, the poetic by-form of γλυκύς: ὕδατος κλοπῆς γλυκεροῦ (Proverbs 9:17). \"Luscious\" keeps it apart from γλυκύς \"sweet\"."
 
-- lemma: "γλυκύτης"
-  senses:
-    - sense: sweetness
-      gloss: ["sweetness"]
-      why: "(LXX, supplied.) Sweetness (γλυκύς \"sweet\"): the fig tree in Jotham's fable, Μὴ ἀπολείψασα ἐγὼ τὴν γλυκύτητά μου (Judges 9:11)."
-
 - lemma: "γλυκύς"
   senses:
     - sense: sweet
       comparative: "sweeter"
       gloss: ["sweet", "sweeter"]
       why: "Sweet (James 3:11-12; Revelation 10:9-10): Samson's riddle, ἀπὸ ἰσχυροῦ γλυκύ, and its answer, Τί γλυκύτερον μέλιτος (Judges 14:14, 18). The adjective of γλυκύτης \"sweetness\" and γλυκαίνω \"sweeten\"."
+
+- lemma: "γλυκύτης"
+  senses:
+    - sense: sweetness
+      gloss: ["sweetness"]
+      why: "(LXX, supplied.) Sweetness (γλυκύς \"sweet\"): the fig tree in Jotham's fable, Μὴ ἀπολείψασα ἐγὼ τὴν γλυκύτητά μου (Judges 9:11)."
 
 - lemma: "γλύμμα"
   senses:
@@ -1767,6 +1767,13 @@
       gloss: ["make known", "made known", "makes known", "making known"]
       why: "To make known, and in the passive to be known, recognized (Exodus 21:36, ἐὰν δὲ γνωρίζηται ὁ ταῦρος ὅτι κερατιστής ἐστιν, \"if the bull is made known that it is gorer\"; Luke 2:15; John 15:15; Romans 9:22). The English is shared with ἀναγνωρίζω \"make known\" (Genesis 45:1), the compound of the same verb; a separate sense \"recognize\" may be wanted later. (LXX form supplied.)"
 
+- lemma: "γνώριμος"
+  senses:
+    - sense: acquaintance
+      person: true
+      gloss: ["acquaintance", "acquaintances"]
+      why: "(LXX, supplied.) Known, well known (γνωρίζω); as a noun, an acquaintance, a familiar friend: Abner's ἐποίησα ἔλεος ... περὶ ἀδελφῶν καὶ γνωρίμων, \"concerning brothers and acquaintances\" (2 Kingdoms 3:8). Kept apart from γνωστός \"known\"."
+
 - lemma: "γνωριστής"
   senses:
     - sense: discloser
@@ -1779,13 +1786,6 @@
     - sense: knowledge
       gloss: ["knowledge"]
       why: "Knowledge, the noun of γινώσκω \"know\": θεὸς γνώσεως Κύριος, \"God of knowledge [is the] Lord\" (1 Kingdoms 2:3); Luke 1:77; Romans 11:33; 1 Corinthians 8:1. (LXX form supplied.)"
-
-- lemma: "γνώριμος"
-  senses:
-    - sense: acquaintance
-      person: true
-      gloss: ["acquaintance", "acquaintances"]
-      why: "(LXX, supplied.) Known, well known (γνωρίζω); as a noun, an acquaintance, a familiar friend: Abner's ἐποίησα ἔλεος ... περὶ ἀδελφῶν καὶ γνωρίμων, \"concerning brothers and acquaintances\" (2 Kingdoms 3:8). Kept apart from γνωστός \"known\"."
 
 - lemma: "γνώστης"
   senses:
@@ -1813,17 +1813,17 @@
       gloss: ["murmur", "murmured", "murmurs", "murmuring"]
       why: "(LXX form supplied.) To mutter in discontent, murmur, grumble (Exodus 17:3, the people ἐγόγγυζεν against Moses; John 6:41; 1 Corinthians 10:10, recalling the wilderness). Traditional \"murmur\"."
 
-- lemma: "γογγυσμός"
-  senses:
-    - sense: murmuring
-      gloss: ["murmuring", "murmurings"]
-      why: "A muttering in discontent, murmuring (Exodus 16:7-12, the people's murmuring heard by the Lord; John 7:12; Acts 6:1; Philippians 2:14). The noun of γογγύζω \"murmur\", sharing its English deliberately."
-
 - lemma: "γόγγυσις"
   senses:
     - sense: grumbling
       gloss: ["grumbling", "grumblings"]
       why: "(LXX, supplied.) A muttering in discontent, the other noun of γογγύζω \"murmur\" (Numbers 14:27 τὴν γόγγυσιν τῶν υἱῶν Ἰσραήλ). \"Grumbling\" keeps it apart from γογγυσμός \"murmuring\"."
+
+- lemma: "γογγυσμός"
+  senses:
+    - sense: murmuring
+      gloss: ["murmuring", "murmurings"]
+      why: "A muttering in discontent, murmuring (Exodus 16:7-12, the people's murmuring heard by the Lord; John 7:12; Acts 6:1; Philippians 2:14). The noun of γογγύζω \"murmur\", sharing its English deliberately."
 
 - lemma: "Γοδολίας"
   senses:
@@ -1893,12 +1893,26 @@
       gloss: ["Goliath"]
       why: "Greek Γολιάθ (1 Kingdoms 17:4), transliterated by the #182 scheme: Goliath."
 
+- lemma: "Γόμερ"
+  senses:
+    - sense: name
+      person: true
+      female: true
+      gloss: ["Gomer"]
+      why: "Greek Γόμερ (Hosea 1:3), transliterated by the #182 scheme: Gomer. One person in the Greek: ἔλαβεν τὴν Γόμερ θυγατέρα Δεβηλάιμ (Hosea 1:3). A woman in the Greek: ἔλαβεν τὴν Γόμερ θυγατέρα Δεβηλάιμ (Hosea 1:3)."
+
 - lemma: "γόμορ"
   senses:
     - sense: gomor
       plural: "gomor"
       gloss: ["gomor"]
       why: "(LXX, supplied.) A dry measure, a foreign word kept in Greek letters and not declined (τοῦ γόμορ, πρὸς τὸ γόμορ, Ezekiel 45:11); the Greek defines it itself: τὸ δὲ γόμορ τὸ δέκατον τῶν τριῶν μέτρων ἦν (Exodus 16:36). The English keeps the word, transliterated by the #182 scheme, lowercase as Swete prints it: gomor, the same in the plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\")."
+
+- lemma: "Γόμορρα"
+  senses:
+    - sense: name
+      gloss: ["Gomorra"]
+      why: "Greek Γόμορρα (Genesis 10:19), transliterated by the #182 scheme: Gomorra."
 
 - lemma: "γόμος"
   senses:
@@ -1933,17 +1947,17 @@
       gloss: ["parent", "parents"]
       why: "A parent; in the plural, parents (Luke 2:41; John 9:2; Ephesians 6:1): ἐν δὲ τῷ μεταλλάξαι αὐτῆς τοὺς γονεῖς (Esther 2:7)."
 
-- lemma: "γόνος"
-  senses:
-    - sense: semen
-      gloss: ["semen"]
-      why: "(LXX, supplied.) That which is begotten, offspring; in Leviticus 15:3 (ῥέων γόνον ἐκ σώματος αὐτοῦ) the seed that flows from a man's body. \"Semen\" because σπέρμα has \"seed\" (κοίτη σπέρματος, Leviticus 15:16); a γόνος meaning offspring would want its own sense."
-
 - lemma: "γονορρυής"
   senses:
     - sense: seed-flowing
       gloss: ["seed-flowing"]
       why: "(LXX, supplied.) Having a flow of seed, a discharge (γονή \"seed, offspring\" + ῥέω \"flow\"): of a man made unclean by a discharge, put out of the camp (Numbers 5:2 πάντα γονορρυῆ; Leviticus 15). The literal compound, \"seed-flowing\"."
+
+- lemma: "γόνος"
+  senses:
+    - sense: semen
+      gloss: ["semen"]
+      why: "(LXX, supplied.) That which is begotten, offspring; in Leviticus 15:3 (ῥέων γόνον ἐκ σώματος αὐτοῦ) the seed that flows from a man's body. \"Semen\" because σπέρμα has \"seed\" (κοίτη σπέρματος, Leviticus 15:16); a γόνος meaning offspring would want its own sense."
 
 - lemma: "γόνυ"
   senses:
@@ -1978,20 +1992,6 @@
       person: true
       gloss: ["Goudiel"]
       why: "Greek Γουδιήλ (Numbers 13:10), transliterated by the #182 scheme: Goudiel. One person in the Greek: φυλῆς Ζαβουλών Γουδιὴλ υἱὸς Σουδεί (Numbers 13:10)."
-
-- lemma: "Γόμερ"
-  senses:
-    - sense: name
-      person: true
-      female: true
-      gloss: ["Gomer"]
-      why: "Greek Γόμερ (Hosea 1:3), transliterated by the #182 scheme: Gomer. One person in the Greek: ἔλαβεν τὴν Γόμερ θυγατέρα Δεβηλάιμ (Hosea 1:3). A woman in the Greek: ἔλαβεν τὴν Γόμερ θυγατέρα Δεβηλάιμ (Hosea 1:3)."
-
-- lemma: "Γόμορρα"
-  senses:
-    - sense: name
-      gloss: ["Gomorra"]
-      why: "Greek Γόμορρα (Genesis 10:19), transliterated by the #182 scheme: Gomorra."
 
 - lemma: "γοῦζα"
   senses:

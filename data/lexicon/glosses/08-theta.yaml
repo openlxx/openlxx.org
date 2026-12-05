@@ -101,17 +101,17 @@
       gloss: ["Thaimanos", "Thaimanoi"]
       why: "Greek Θαιμανός (Genesis 36:34), transliterated by the #182 scheme: Thaimanos, plural Thaimanoi, the Greek plural."
 
-- lemma: "θάλασσα"
-  senses:
-    - sense: sea
-      gloss: ["sea", "seas"]
-      why: "The sea (Genesis 1:10, 22, 26). Some forms are supplied by hand where the table has no lemma."
-
 - lemma: "Θαλαβείν"
   senses:
     - sense: name
       gloss: ["Thalabein"]
       why: "Greek Θαλαβείν (Judges 1:35), transliterated by the #182 scheme: Thalabein."
+
+- lemma: "θάλασσα"
+  senses:
+    - sense: sea
+      gloss: ["sea", "seas"]
+      why: "The sea (Genesis 1:10, 22, 26). Some forms are supplied by hand where the table has no lemma."
 
 - lemma: "Θαλγά"
   senses:
@@ -246,6 +246,25 @@
       gloss: ["Thamasi"]
       why: "Greek Θαμασί (2 Kingdoms 11:21), transliterated by the #182 scheme: Thamasi."
 
+- lemma: "θαμβέω"
+  senses:
+    - sense: be-awestruck
+      verb: ["be awestruck", "was awestruck", "been awestruck"]
+      voice: active
+      intransitive: true
+      gloss: ["be awestruck", "was awestruck", "were awestruck", "is awestruck", "been awestruck", "being awestruck"]
+      why: "To be struck with awe, astounded; here active and intransitive: ἐθάμβησεν ἡ γῆ (1 Kingdoms 14:15), the earth in the panic Jonathan's attack began; Mark 1:27 ἐθαμβήθησαν, 10:24. \"Be awestruck\" keeps it apart from ἐξίστημι \"be amazed\" and ἔκστασις \"trance\", \"astonishment\"."
+    - sense: awe
+      verb: ["awe", "awed", "awed"]
+      gloss: ["awe", "awed", "awes", "awing"]
+      why: "(LXX sense.) Active with an object, to strike with awe, terrify: χείμαρροι ἀνομίας ἐθάμβησάν με (2 Kingdoms 22:5). Chosen by word override."
+
+- lemma: "θάμβος"
+  senses:
+    - sense: amazement
+      gloss: ["amazement", "amazements"]
+      why: "Astonishment, stupor, awe: θάμβος Κυρίου ἐπέσεν ἐπ’ αὐτούς (1 Kingdoms 26:12), the deep sleep on Saul's camp; Luke 4:36; 5:9; Acts 3:10. The noun of θαμβέω \"be awestruck\"; \"amazement\" (not \"awe\", a sense of θαμβέω) for the New Testament's usual sense."
+
 - lemma: "Θαμμούζ"
   senses:
     - sense: name
@@ -343,24 +362,11 @@
       gloss: ["Thananai"]
       why: "Greek Θαναναί (2 Esdras 5:3), transliterated by the #182 scheme: Thananai."
 
-- lemma: "θαμβέω"
+- lemma: "θανατηφόρος"
   senses:
-    - sense: be-awestruck
-      verb: ["be awestruck", "was awestruck", "been awestruck"]
-      voice: active
-      intransitive: true
-      gloss: ["be awestruck", "was awestruck", "were awestruck", "is awestruck", "been awestruck", "being awestruck"]
-      why: "To be struck with awe, astounded; here active and intransitive: ἐθάμβησεν ἡ γῆ (1 Kingdoms 14:15), the earth in the panic Jonathan's attack began; Mark 1:27 ἐθαμβήθησαν, 10:24. \"Be awestruck\" keeps it apart from ἐξίστημι \"be amazed\" and ἔκστασις \"trance\", \"astonishment\"."
-    - sense: awe
-      verb: ["awe", "awed", "awed"]
-      gloss: ["awe", "awed", "awes", "awing"]
-      why: "(LXX sense.) Active with an object, to strike with awe, terrify: χείμαρροι ἀνομίας ἐθάμβησάν με (2 Kingdoms 22:5). Chosen by word override."
-
-- lemma: "θάμβος"
-  senses:
-    - sense: amazement
-      gloss: ["amazement", "amazements"]
-      why: "Astonishment, stupor, awe: θάμβος Κυρίου ἐπέσεν ἐπ’ αὐτούς (1 Kingdoms 26:12), the deep sleep on Saul's camp; Luke 4:36; 5:9; Acts 3:10. The noun of θαμβέω \"be awestruck\"; \"amazement\" (not \"awe\", a sense of θαμβέω) for the New Testament's usual sense."
+    - sense: death-bearing
+      gloss: ["death-bearing"]
+      why: "Bringing death (θάνατος + φέρω): Numbers 18:22 λαβεῖν ἁμαρτίαν θανατηφόρον, to take death-bearing sin; James 3:8, the tongue μεστὴ ἰοῦ θανατηφόρου. \"Death-bearing\" keeps the two roots. (LXX form supplied.)"
 
 - lemma: "θάνατος"
   senses:
@@ -368,12 +374,6 @@
       dative: "by"
       gloss: ["death"]
       why: "Death. The dative in θανάτῳ ἀποθανεῖσθε is \"by death\"."
-
-- lemma: "θανατηφόρος"
-  senses:
-    - sense: death-bearing
-      gloss: ["death-bearing"]
-      why: "Bringing death (θάνατος + φέρω): Numbers 18:22 λαβεῖν ἁμαρτίαν θανατηφόρον, to take death-bearing sin; James 3:8, the tongue μεστὴ ἰοῦ θανατηφόρου. \"Death-bearing\" keeps the two roots. (LXX form supplied.)"
 
 - lemma: "θανατόω"
   senses:
@@ -530,11 +530,24 @@
       gloss: ["take courage", "took courage", "takes courage", "taking courage"]
       why: "To be of good courage (Exodus 20:20; Matthew 9:2)."
 
-- lemma: "Θασοβάν"
+- lemma: "Θαρσίς"
   senses:
     - sense: name
-      gloss: ["Thasoban"]
-      why: "Greek Θασοβάν (Genesis 46:16), transliterated by the #182 scheme: Thasoban."
+      place: true
+      gloss: ["Tharsis"]
+      why: "Greek Θαρσίς (Genesis 10:4), transliterated by the #182 scheme: Tharsis. A place in the Greek: εἰς Θαρσίς (2 Chronicles 20:36, 37; Jonah 1:3)."
+
+- lemma: "θάρσος"
+  senses:
+    - sense: courage
+      gloss: ["courage"]
+      why: "Boldness, confidence, courage (θαρσέω \"take courage\"): Hanani to Asa of the Ethiopians and Libyans, ἦσαν εἰς δύναμιν πολλὴν εἰς θάρσος (2 Chronicles 16:8); Acts 28:15 ἔλαβε θάρσος. \"Courage\" because παρρησία has \"boldness\"."
+
+- lemma: "θαρσύνω"
+  senses:
+    - sense: encourage
+      gloss: ["encourage", "encouraged", "encourages", "encouraging"]
+      why: "(LXX, supplied.) To make bold, hearten (θάρσος \"courage\"): ἐμὲ θάρσυνον, encourage me (Esther C.23). The causative of θαρσέω, which it keeps apart."
 
 - lemma: "Θασειρεί"
   senses:
@@ -547,6 +560,12 @@
     - sense: name
       gloss: ["Thasimouth"]
       why: "Greek Θασιμούθ (Ezekiel 25:9), transliterated by the #182 scheme: Thasimouth."
+
+- lemma: "Θασοβάν"
+  senses:
+    - sense: name
+      gloss: ["Thasoban"]
+      why: "Greek Θασοβάν (Genesis 46:16), transliterated by the #182 scheme: Thasoban."
 
 - lemma: "θαῦμα"
   senses:
@@ -622,11 +641,25 @@
       gloss: ["behold", "beheld", "beholds", "beholding"]
       why: "To look at, view attentively: Ahaziah went down θεᾶσθαι τὸν Ἰωράμ (2 Chronicles 22:6), to see Joram in his sickness; John 1:14 ἐθεασάμεθα τὴν δόξαν αὐτοῦ; Matthew 6:1. \"Behold\" keeps it apart from ὁράω \"see\" and θεωρέω \"view\". (LXX form supplied.)"
 
+- lemma: "θεέ"
+  senses:
+    - sense: thee
+      plural: "thee"
+      gloss: ["thee"]
+      why: "(LXX, supplied.) Not a Greek word: a foreign word left untranslated and printed lower case, εἰς τὸ θεὲ τῶν παρατρεχόντων (3 Kingdoms 14:28), a place of the runners; its plural is θεείμ (Ezekiel 40). Kept as the Greek gives it, \"thee\", as νασέφ is \"naseph\"; not the vocative of θεός. Indeclinable. For the owner: the transliteration \"thee\" looks like the English pronoun; \"the\" is impossible (the lint wants an article behind it)."
+
 - lemma: "θεεβουλαθώθ"
   senses:
     - sense: theeboulathoth
       gloss: ["theeboulathoth"]
       why: "(LXX, supplied.) Not a Greek word: a foreign word kept in Greek letters, lowercase in Swete, indeclinable: ἐν θεεβουλαθὼθ εἰς ἔργα αὐτῶν (Job 37:12). The Greek does not translate it, so the English transliterates it by the #182 scheme: theeboulathoth. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
+
+- lemma: "θεείμ"
+  senses:
+    - sense: theeim
+      plural: "theeim"
+      gloss: ["theeim"]
+      why: "(LXX, supplied.) Not a Greek word: a foreign plural in -είμ, kept in Greek letters, printed lowercase, indeclinable: ἐπὶ πρόσωπον τῶν θεείμ (Ezekiel 40:12; 40:14, 16), rooms measured in the temple gates, beside its singular θεέ \"thee\" (3 Kingdoms 14:28; Ezekiel 40:7-13). The Greek does not translate it, so the English transliterates it, as αἰλαμμείν \"ailammein\" beside αἰλάμ."
 
 - lemma: "Θεεμάθ"
   senses:
@@ -646,26 +679,18 @@
       gloss: ["Thether"]
       why: "Greek Θεθήρ (Joshua 15:59a), transliterated by the #182 scheme: Thether."
 
-- lemma: "θεέ"
-  senses:
-    - sense: thee
-      plural: "thee"
-      gloss: ["thee"]
-      why: "(LXX, supplied.) Not a Greek word: a foreign word left untranslated and printed lower case, εἰς τὸ θεὲ τῶν παρατρεχόντων (3 Kingdoms 14:28), a place of the runners; its plural is θεείμ (Ezekiel 40). Kept as the Greek gives it, \"thee\", as νασέφ is \"naseph\"; not the vocative of θεός. Indeclinable. For the owner: the transliteration \"thee\" looks like the English pronoun; \"the\" is impossible (the lint wants an article behind it)."
-
-- lemma: "θεείμ"
-  senses:
-    - sense: theeim
-      plural: "theeim"
-      gloss: ["theeim"]
-      why: "(LXX, supplied.) Not a Greek word: a foreign plural in -είμ, kept in Greek letters, printed lowercase, indeclinable: ἐπὶ πρόσωπον τῶν θεείμ (Ezekiel 40:12; 40:14, 16), rooms measured in the temple gates, beside its singular θεέ \"thee\" (3 Kingdoms 14:28; Ezekiel 40:7-13). The Greek does not translate it, so the English transliterates it, as αἰλαμμείν \"ailammein\" beside αἰλάμ."
-
 - lemma: "Θεῖε"
   senses:
     - sense: name
       person: true
       gloss: ["Theie"]
       why: "(LXX, supplied.) Swete's Θεῖε (1 Chronicles 6:34), spelled otherwise than Θόκε: a different form of the name, so its own lemma (#197). Greek Θεῖε, transliterated by the #182 scheme: Theie. One person in the Greek: Ἐλειὴλ υἱοῦ Θεῖε (1 Chronicles 6:34)."
+
+- lemma: "Θειμάθ"
+  senses:
+    - sense: name
+      gloss: ["Theimath"]
+      why: "Greek Θειμάθ (1 Kingdoms 30:29), transliterated by the #182 scheme: Theimath."
 
 - lemma: "θεῖον"
   senses:
@@ -678,31 +703,6 @@
     - sense: divine
       gloss: ["divine"]
       why: "Of God, divine (Exodus 31:3 and 35:31 πνεῦμα θεῖον σοφίας, filling Bezalel; 2 Peter 1:3-4 τῆς θείας δυνάμεως, θείας φύσεως; Acts 17:29 τὸ θεῖον). Its neuter θεῖον is spelled like θεῖον \"sulfur\": choose this lemma by word override where the adjective is meant. (LXX form supplied.)"
-
-- lemma: "Θαρσίς"
-  senses:
-    - sense: name
-      place: true
-      gloss: ["Tharsis"]
-      why: "Greek Θαρσίς (Genesis 10:4), transliterated by the #182 scheme: Tharsis. A place in the Greek: εἰς Θαρσίς (2 Chronicles 20:36, 37; Jonah 1:3)."
-
-- lemma: "θάρσος"
-  senses:
-    - sense: courage
-      gloss: ["courage"]
-      why: "Boldness, confidence, courage (θαρσέω \"take courage\"): Hanani to Asa of the Ethiopians and Libyans, ἦσαν εἰς δύναμιν πολλὴν εἰς θάρσος (2 Chronicles 16:8); Acts 28:15 ἔλαβε θάρσος. \"Courage\" because παρρησία has \"boldness\"."
-
-- lemma: "θαρσύνω"
-  senses:
-    - sense: encourage
-      gloss: ["encourage", "encouraged", "encourages", "encouraging"]
-      why: "(LXX, supplied.) To make bold, hearten (θάρσος \"courage\"): ἐμὲ θάρσυνον, encourage me (Esther C.23). The causative of θαρσέω, which it keeps apart."
-
-- lemma: "Θειμάθ"
-  senses:
-    - sense: name
-      gloss: ["Theimath"]
-      why: "Greek Θειμάθ (1 Kingdoms 30:29), transliterated by the #182 scheme: Theimath."
 
 - lemma: "Θειράς"
   senses:
@@ -796,6 +796,12 @@
       gloss: ["Thekoneites", "Thekoneitai"]
       why: "(LXX, supplied.) Swete's Θεκωνείτης (1 Chronicles 27:9), spelled otherwise than Θεκωείτης: a different form of the name, so its own lemma (#197). Greek Θεκωνείτης, transliterated by the #182 scheme: Thekoneites, plural Thekoneitai, the Greek plural."
 
+- lemma: "Θελαμείν"
+  senses:
+    - sense: name
+      gloss: ["Thelamein"]
+      why: "Greek Θελαμείν (Numbers 13:22), transliterated by the #182 scheme: Thelamein."
+
 - lemma: "θέλημα"
   senses:
     - sense: will
@@ -803,18 +809,18 @@
       gloss: ["will", "wills"]
       why: "What one wills, a will, wish (θέλω \"want\"): πᾶσα σωτηρία μου καὶ πᾶν θέλημα (2 Kingdoms 23:5); Matthew 6:10; 26:42; John 6:38. \"Will\" as in the New Testament; the future auxiliary \"will\" is spelled alike, the alignment shows the noun."
 
+- lemma: "θέλησις"
+  senses:
+    - sense: willingness
+      gloss: ["willingness"]
+      why: "(LXX, supplied.) A willing, the act of the will (θέλω): Judah ἐν πάσῃ θελήσει ἐζήτησαν αὐτόν (2 Chronicles 15:15), seeking the Lord with all their will; Hebrews 2:4 κατὰ τὴν αὐτοῦ θέλησιν. \"Willingness\" because θέλημα has \"will\"."
+
 - lemma: "θελητής"
   senses:
     - sense: willer
       person: true
       gloss: ["willer", "willers"]
       why: "(LXX, supplied.) One who wills (θέλω \"want\", θέλημα \"will\"), a word for a medium: καί γε τοὺς θελητὰς καὶ τοὺς γνωριστάς (4 Kingdoms 23:24). Rendered by its make-up, as the Greek coins it."
-
-- lemma: "θέλω"
-  senses:
-    - sense: want
-      gloss: ["want", "wanted", "wants", "wanting"]
-      why: "To will, want, be willing (Genesis 24:8, ἐὰν δὲ μὴ θέλῃ ἡ γυνή; Matthew 1:19; John 7:17). \"Want\" keeps it apart from βούλομαι \"wish\"."
 
 - lemma: "θελητός"
   senses:
@@ -827,6 +833,12 @@
     - sense: name
       gloss: ["Thelmeleth"]
       why: "Greek Θελμέλεθ (2 Esdras 17:61), transliterated by the #182 scheme: Thelmeleth."
+
+- lemma: "θέλω"
+  senses:
+    - sense: want
+      gloss: ["want", "wanted", "wants", "wanting"]
+      why: "To will, want, be willing (Genesis 24:8, ἐὰν δὲ μὴ θέλῃ ἡ γυνή; Matthew 1:19; John 7:17). \"Want\" keeps it apart from βούλομαι \"wish\"."
 
 - lemma: "θέμα"
   senses:
@@ -944,18 +956,6 @@
       gloss: ["tharaphin"]
       why: "(LXX, supplied.) Swete's θαραφείν, once, in Micah's ἐφὼδ καὶ θαραφείν (Judges 17:5): the same foreign word as theraphin, spelled with α in the first syllable, a difference beyond ει/ι, so the English follows the printed letters, transliterated by the #182 scheme with the lemma's -ιν: tharaphin. Chosen by form row. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\")."
 
-- lemma: "Θελαμείν"
-  senses:
-    - sense: name
-      gloss: ["Thelamein"]
-      why: "Greek Θελαμείν (Numbers 13:22), transliterated by the #182 scheme: Thelamein."
-
-- lemma: "θέλησις"
-  senses:
-    - sense: willingness
-      gloss: ["willingness"]
-      why: "(LXX, supplied.) A willing, the act of the will (θέλω): Judah ἐν πάσῃ θελήσει ἐζήτησαν αὐτόν (2 Chronicles 15:15), seeking the Lord with all their will; Hebrews 2:4 κατὰ τὴν αὐτοῦ θέλησιν. \"Willingness\" because θέλημα has \"will\"."
-
 - lemma: "Θεργαμά"
   senses:
     - sense: name
@@ -968,6 +968,33 @@
       person: true
       gloss: ["Theree"]
       why: "Greek Θερέε (1 Chronicles 8:35), transliterated by the #182 scheme: Theree."
+
+- lemma: "θερίζω"
+  senses:
+    - sense: harvest
+      gloss: ["harvest", "harvested", "harvests", "harvesting"]
+      why: "To reap, gather the harvest (Leviticus 23:10, 22 θερίζητε τὸν θερισμόν; Matthew 6:26; John 4:36-38; Galatians 6:7). \"Harvest\" because ἀμάω has \"reap\" and ἐκθερίζω \"reap out\"; it shares the English with its noun θερισμός \"harvest\", as the Greek shares the root, so θερίζητε τὸν θερισμόν reads \"harvest the harvest\"."
+
+- lemma: "θερινός"
+  senses:
+    - sense: summer
+      gloss: ["summer"]
+      why: "(LXX, supplied.) Of summer, for the summer (θέρος \"summer\"): Eglon's ὑπερῷον τὸ θερινόν, the cool upper room (Judges 3:20, 24). It shares the English with its noun θέρος, as the Greek shares the root; English uses the noun as the adjective (\"summer room\")."
+
+- lemma: "θερισμός"
+  senses:
+    - sense: harvest
+      gloss: ["harvest", "harvests"]
+      why: "Harvest, reaping (Genesis 8:22, seed and harvest; Matthew 9:37-38; John 4:35)."
+
+- lemma: "θέριστρον"
+  senses:
+    - sense: veil
+      gloss: ["veil", "veils"]
+      why: "(LXX, supplied.) A light summer garment or veil (Genesis 24:65, Rebekah took τὸ θέριστρον and covered herself). From θέρος \"summer\". κάλυμμα, when it comes, will need its own English."
+    - sense: scythe
+      gloss: ["scythe", "scythes"]
+      why: "(LXX sense.) A reaping tool (θερίζω \"reap\"), among the iron tools Israel took to the Philistine smiths: χαλκεύειν ἕκαστος τὸ θέριστρον αὐτοῦ καὶ τὸ σκεῦος (1 Kingdoms 13:20). A garment would be false there. \"Scythe\" keeps it apart from δρέπανον \"sickle\" and ἀξίνη \"axe\". Chosen by word override."
 
 - lemma: "Θερμά"
   senses:
@@ -1013,40 +1040,6 @@
       gloss: ["warmth"]
       why: "Heat, warmth: ἐὰν κοιμηθῶσιν δύο, καὶ θέρμη αὐτοῖς (Ecclesiastes 4:11); Acts 28:3 ἀπὸ τῆς θέρμης. \"Warmth\" because καῦμα has \"heat\" and θερμός \"hot\"."
 
-- lemma: "Θερσά"
-  senses:
-    - sense: name
-      place: true
-      gloss: ["Thersa"]
-      why: "Greek Θερσά (Numbers 26:33), transliterated by the #182 scheme: Thersa. A place in the Greek: ἀνέστρεψεν εἰς Θερσά (3 Kingdoms 15:21)."
-
-- lemma: "θερίζω"
-  senses:
-    - sense: harvest
-      gloss: ["harvest", "harvested", "harvests", "harvesting"]
-      why: "To reap, gather the harvest (Leviticus 23:10, 22 θερίζητε τὸν θερισμόν; Matthew 6:26; John 4:36-38; Galatians 6:7). \"Harvest\" because ἀμάω has \"reap\" and ἐκθερίζω \"reap out\"; it shares the English with its noun θερισμός \"harvest\", as the Greek shares the root, so θερίζητε τὸν θερισμόν reads \"harvest the harvest\"."
-
-- lemma: "θερινός"
-  senses:
-    - sense: summer
-      gloss: ["summer"]
-      why: "(LXX, supplied.) Of summer, for the summer (θέρος \"summer\"): Eglon's ὑπερῷον τὸ θερινόν, the cool upper room (Judges 3:20, 24). It shares the English with its noun θέρος, as the Greek shares the root; English uses the noun as the adjective (\"summer room\")."
-
-- lemma: "θερισμός"
-  senses:
-    - sense: harvest
-      gloss: ["harvest", "harvests"]
-      why: "Harvest, reaping (Genesis 8:22, seed and harvest; Matthew 9:37-38; John 4:35)."
-
-- lemma: "θέριστρον"
-  senses:
-    - sense: veil
-      gloss: ["veil", "veils"]
-      why: "(LXX, supplied.) A light summer garment or veil (Genesis 24:65, Rebekah took τὸ θέριστρον and covered herself). From θέρος \"summer\". κάλυμμα, when it comes, will need its own English."
-    - sense: scythe
-      gloss: ["scythe", "scythes"]
-      why: "(LXX sense.) A reaping tool (θερίζω \"reap\"), among the iron tools Israel took to the Philistine smiths: χαλκεύειν ἕκαστος τὸ θέριστρον αὐτοῦ καὶ τὸ σκεῦος (1 Kingdoms 13:20). A garment would be false there. \"Scythe\" keeps it apart from δρέπανον \"sickle\" and ἀξίνη \"axe\". Chosen by word override."
-
 - lemma: "θερμός"
   senses:
     - sense: hot
@@ -1058,6 +1051,13 @@
     - sense: summer
       gloss: ["summer", "summers"]
       why: "Summer (Genesis 8:22, summer and springtime; Matthew 24:32)."
+
+- lemma: "Θερσά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Thersa"]
+      why: "Greek Θερσά (Numbers 26:33), transliterated by the #182 scheme: Thersa. A place in the Greek: ἀνέστρεψεν εἰς Θερσά (3 Kingdoms 15:21)."
 
 - lemma: "Θεσβίτης"
   senses:
@@ -1261,6 +1261,18 @@
       gloss: ["handle", "handled", "handles", "handling"]
       why: "To touch, handle (Exodus 19:12, θιγεῖν τι αὐτοῦ, of the mountain; Colossians 2:21, μὴ ἅψῃ μηδὲ γεύσῃ μηδὲ θίγῃς, where ἅπτω is \"touch\"; Hebrews 12:20). \"Handle\" keeps it apart from ἅπτω \"touch\". (LXX form supplied.)"
 
+- lemma: "θιμωνιά"
+  senses:
+    - sense: stack
+      gloss: ["stack", "stacks"]
+      why: "(LXX, supplied.) A heap, stack (of sheaves or the like): Exodus 8:14 συνήγαγον αὐτοὺς θιμωνιὰς θιμωνιάς, the dead frogs gathered \"stacks stacks\", the noun doubled to distribute, as συμπόσια συμπόσια, πρασιαὶ πρασιαί (Mark 6:39-40). \"Stack\" because \"heap\" is βουνός's."
+
+- lemma: "θίς"
+  senses:
+    - sense: mound
+      gloss: ["mound", "mounds"]
+      why: "(LXX, supplied.) A heap, a sand-bank or dune, a hill (Genesis 49:26 θινῶν ἀενάων, Swete's θεινῶν, \"of everflowing mounds\"). \"Mound\" keeps it apart from βουνός and ὄρος."
+
 - lemma: "θλαδίας"
   senses:
     - sense: crushed-one
@@ -1293,23 +1305,11 @@
       gloss: ["oppression", "oppressions"]
       why: "(LXX, supplied.) Pressing, oppression (θλίβω): Exodus 3:9, τὸν θλιμμὸν ὃν οἱ Αἰγύπτιοι θλίβουσιν αὐτούς. \"Oppression\" keeps it apart from θλῖψις \"affliction\"."
 
-- lemma: "θιμωνιά"
-  senses:
-    - sense: stack
-      gloss: ["stack", "stacks"]
-      why: "(LXX, supplied.) A heap, stack (of sheaves or the like): Exodus 8:14 συνήγαγον αὐτοὺς θιμωνιὰς θιμωνιάς, the dead frogs gathered \"stacks stacks\", the noun doubled to distribute, as συμπόσια συμπόσια, πρασιαὶ πρασιαί (Mark 6:39-40). \"Stack\" because \"heap\" is βουνός's."
-
 - lemma: "θλῖψις"
   senses:
     - sense: affliction
       gloss: ["affliction", "afflictions"]
       why: "(LXX form supplied.) Pressure, distress, affliction (Genesis 35:3 ἐν ἡμέρᾳ θλίψεως, \"in day of affliction\"; John 16:33; Romans 5:3). Kept apart from ταπείνωσις and λύπη \"sorrow\"."
-
-- lemma: "θίς"
-  senses:
-    - sense: mound
-      gloss: ["mound", "mounds"]
-      why: "(LXX, supplied.) A heap, a sand-bank or dune, a hill (Genesis 49:26 θινῶν ἀενάων, Swete's θεινῶν, \"of everflowing mounds\"). \"Mound\" keeps it apart from βουνός and ὄρος."
 
 - lemma: "θνησιμαῖος"
   senses:

@@ -32,6 +32,12 @@
       gloss: ["Labana"]
       why: "Greek Λαβανά (2 Esdras 17:48), transliterated by the #182 scheme: Labana."
 
+- lemma: "Λαβανάθ"
+  senses:
+    - sense: name
+      gloss: ["Labanath"]
+      why: "Greek Λαβανάθ (Joshua 19:26), transliterated by the #182 scheme: Labanath."
+
 - lemma: "Λαβανώ"
   senses:
     - sense: name
@@ -51,12 +57,6 @@
     - sense: name
       gloss: ["Labek"]
       why: "Greek Λαβέκ (Joshua 17:5), transliterated by the #182 scheme: Labek."
-
-- lemma: "Λαβανάθ"
-  senses:
-    - sense: name
-      gloss: ["Labanath"]
-      why: "Greek Λαβανάθ (Joshua 19:26), transliterated by the #182 scheme: Labanath."
 
 - lemma: "λαβή"
   senses:
@@ -169,6 +169,13 @@
       gloss: ["whirlwind", "whirlwinds"]
       why: "A violent storm of wind: ὥσπερ κονιορτὸς ὃν ὑφείλατο λαῖλαψ (Job 21:18); the Lord answering διὰ λαίλαπος καὶ νεφῶν (38:1); Mark 4:37 λαῖλαψ μεγάλη ἀνέμου; Luke 8:23; 2 Peter 2:17. \"Whirlwind\" because καταιγίς has \"squall\" and θύελλα \"tempest\"."
 
+- lemma: "Λάισα"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Laisa"]
+      why: "Greek Λάισα (Judges 18:7), transliterated by the #182 scheme: Laisa. A place in the Greek: ἦλθον εἰς Λάισα καὶ εἶδαν (Judges 18:7)."
+
 - lemma: "Λακεείμ"
   senses:
     - sense: name
@@ -239,17 +246,17 @@
       gloss: ["torch-holder", "torch-holders"]
       why: "(LXX, supplied.) A holder for a torch or flame (λαμπάς \"torch\"), among the golden things of the lampstands: τὰ λαμπαδεῖα καὶ τοὺς λύχνους (3 Kingdoms 7:49). Kept apart from λαμπάδιον \"small torch\"."
 
-- lemma: "λαμπάς"
-  senses:
-    - sense: torch
-      gloss: ["torch", "torches"]
-      why: "Torch, lamp (Exodus 20:18; Matthew 25:1)."
-
 - lemma: "λαμπάδιον"
   senses:
     - sense: small-torch
       gloss: ["small torch", "small torches"]
       why: "(LXX, supplied.) Diminutive of λαμπάς \"torch\": the flame-shaped tops of the lampstand's branches, τὰ λαμπάδια αὐτῶν ἅ ἐστιν ἐπὶ τῶν ἄκρων (Exodus 37:19-22). \"Small torch\" keeps the diminutive, as καλαμίσκος \"small reed\". Tabernacle term."
+
+- lemma: "λαμπάς"
+  senses:
+    - sense: torch
+      gloss: ["torch", "torches"]
+      why: "Torch, lamp (Exodus 20:18; Matthew 25:1)."
 
 - lemma: "λαμπήνη"
   senses:
@@ -275,18 +282,18 @@
       gloss: ["lantern", "lanterns"]
       why: "(LXX, supplied.) A lantern, light, beacon (λάμπω \"shine\"): λαμπτῆρα δόλου πυρσεύσει κακοῖς (Proverbs 16:28), λαμπτὴρ δὲ ἀσεβῶν (21:4). \"Lantern\" because λαμπάς has \"torch\" and λύχνος \"lamp\"."
 
-- lemma: "Λαμώθ"
-  senses:
-    - sense: name
-      gloss: ["Lamoth"]
-      why: "Greek Λαμώθ (Ezekiel 27:16), transliterated by the #182 scheme: Lamoth."
-
 - lemma: "λάμπω"
   senses:
     - sense: shine
       intransitive: true
       gloss: ["shine", "shone", "shines", "shining"]
       why: "(LXX form supplied.) To give light, shine: αἱ δὲ ὁδοὶ τῶν δικαίων ὁμοίως φωτὶ λάμπουσιν (Proverbs 4:18; Matthew 5:15-16; 2 Corinthians 4:6). The simple verb of ἐκλάμπω \"shine out\" and διαφωτίζω \"shine through\"."
+
+- lemma: "Λαμώθ"
+  senses:
+    - sense: name
+      gloss: ["Lamoth"]
+      why: "Greek Λαμώθ (Ezekiel 27:16), transliterated by the #182 scheme: Lamoth."
 
 - lemma: "λανθάνω"
   senses:
@@ -315,6 +322,12 @@
       gloss: ["chisel", "chiseled", "chisels", "chiseling"]
       why: "(LXX, supplied.) To cut stone, dress it with the chisel (λᾶς \"stone\" + ξέω \"scrape\"): Λάξευσον σεαυτῷ δύο πλάκας λιθίνας (Exodus 34:1, 4), the second tablets; compare λαξευτός, the rock-cut tomb of Luke 23:53. \"Chisel\" keeps it apart from τμητός \"hewn\" and γλύφω \"carve\"."
 
+- lemma: "λαός"
+  senses:
+    - sense: people
+      gloss: ["people", "peoples"]
+      why: "A people."
+
 - lemma: "λάπτω"
   senses:
     - sense: lap
@@ -323,24 +336,11 @@
       gloss: ["lap", "lapped", "laps", "lapping"]
       why: "(LXX, supplied.) To lap, take up water with the tongue as a dog does: Πᾶς ὃς ἂν λάψῃ τῇ γλώσσῃ αὐτοῦ ἀπὸ τοῦ ὕδατος ὡς ἐὰν λάψῃ ὁ κύων (Judges 7:5); οἱ λάψαντες, Gideon's three hundred (7:6-7). Kept apart from πίνω \"drink\"."
 
-- lemma: "λαός"
-  senses:
-    - sense: people
-      gloss: ["people", "peoples"]
-      why: "A people."
-
 - lemma: "λάρος"
   senses:
     - sense: gull
       gloss: ["gull", "gulls"]
       why: "(LXX, supplied.) The gull, a sea bird, among the birds not to be eaten (Leviticus 11:15; Deuteronomy 14:14)."
-
-- lemma: "Λάισα"
-  senses:
-    - sense: name
-      place: true
-      gloss: ["Laisa"]
-      why: "Greek Λάισα (Judges 18:7), transliterated by the #182 scheme: Laisa. A place in the Greek: ἦλθον εἰς Λάισα καὶ εἶδαν (Judges 18:7)."
 
 - lemma: "λάρυγξ"
   senses:
@@ -353,12 +353,6 @@
     - sense: name
       gloss: ["Lasenndak"]
       why: "Greek Λασεννδάκ (Joshua 19:47), transliterated by the #182 scheme: Lasenndak."
-
-- lemma: "Λατουσιείμ"
-  senses:
-    - sense: name
-      gloss: ["Latousieim"]
-      why: "Greek Λατουσιείμ (Genesis 25:3), transliterated by the #182 scheme: Latousieim."
 
 - lemma: "λατομέω"
   senses:
@@ -378,6 +372,12 @@
       person: true
       gloss: ["quarrier", "quarriers"]
       why: "(LXX, supplied.) A stonecutter, one who quarries stone (λατομέω \"quarry\"): τοῖς λατόμοις τῶν λίθων (4 Kingdoms 12:12), among the temple workmen."
+
+- lemma: "Λατουσιείμ"
+  senses:
+    - sense: name
+      gloss: ["Latousieim"]
+      why: "Greek Λατουσιείμ (Genesis 25:3), transliterated by the #182 scheme: Latousieim."
 
 - lemma: "λατρεία"
   senses:
@@ -450,6 +450,24 @@
       gloss: ["lioness", "lionesses"]
       why: "(LXX, supplied.) A she-lion: φωνὴ δὲ λεαίνης (Job 4:10)."
 
+- lemma: "λεαίνω"
+  senses:
+    - sense: pulverize
+      gloss: ["pulverize", "pulverized", "pulverizes", "pulverizing"]
+      why: "(LXX, supplied.) To smooth, grind down to powder: ἐλέανα αὐτοὺς ὡς χνοῦν γῆς (2 Kingdoms 22:43). \"Pulverize\" keeps it apart from λεῖος \"smooth\" and λεπτύνω \"make fine\"."
+
+- lemma: "Λεαλήμ"
+  senses:
+    - sense: name
+      gloss: ["Lealem"]
+      why: "Greek Λεαλήμ (Numbers 32:37), transliterated by the #182 scheme: Lealem."
+
+- lemma: "Λεασαμύς"
+  senses:
+    - sense: name
+      gloss: ["Leasamys"]
+      why: "Greek Λεασαμύς (2 Kingdoms 5:16), transliterated by the #182 scheme: Leasamys."
+
 - lemma: "Λέβ"
   senses:
     - sense: name
@@ -482,18 +500,6 @@
       gloss: ["say", "said", "says", "saying"]
       why: "To say. The table lemmatizes εἶπον under λέγω; both are \"say\"."
 
-- lemma: "Λεαλήμ"
-  senses:
-    - sense: name
-      gloss: ["Lealem"]
-      why: "Greek Λεαλήμ (Numbers 32:37), transliterated by the #182 scheme: Lealem."
-
-- lemma: "Λεασαμύς"
-  senses:
-    - sense: name
-      gloss: ["Leasamys"]
-      why: "Greek Λεασαμύς (2 Kingdoms 5:16), transliterated by the #182 scheme: Leasamys."
-
 - lemma: "Λεία"
   senses:
     - sense: name
@@ -501,12 +507,6 @@
       female: true
       gloss: ["Leia"]
       why: "Greek Λεία (Genesis 29:16), transliterated by the #182 scheme: Leia. One person in the Greek: καὶ λαβὼν Λείαν τὴν θυγατέρα (Genesis 29:23). A woman in the Greek: καὶ λαβὼν Λείαν τὴν θυγατέρα (Genesis 29:23)."
-
-- lemma: "λεαίνω"
-  senses:
-    - sense: pulverize
-      gloss: ["pulverize", "pulverized", "pulverizes", "pulverizing"]
-      why: "(LXX, supplied.) To smooth, grind down to powder: ἐλέανα αὐτοὺς ὡς χνοῦν γῆς (2 Kingdoms 22:43). \"Pulverize\" keeps it apart from λεῖος \"smooth\" and λεπτύνω \"make fine\"."
 
 - lemma: "Λειήλ"
   senses:
@@ -840,18 +840,18 @@
       gloss: ["ligyrion", "ligyria"]
       why: "(LXX, supplied.) A precious stone of uncertain identity, the first of the oracle's third row (Exodus 28:19; 36:19); the identification is not resolved. The stones of the oracle keep the names the Greek gives them: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: ligyrion, plural ligyria, the Greek plural. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215)."
 
-- lemma: "λίθινος"
-  senses:
-    - sense: stony
-      gloss: ["stony"]
-      why: "Of stone, made of stone (Genesis 35:14 στήλην λιθίνην; John 2:6 λίθιναι ὑδρίαι; 2 Corinthians 3:3). \"Stony\" in its old sense \"made of stone\" keeps it apart from λίθος \"stone\"."
-
 - lemma: "λιθάζω"
   senses:
     - sense: pelt
       actor: person
       gloss: ["pelt", "pelted", "pelts", "pelting"]
       why: "To throw stones at (John 10:31; Acts 14:19): Shimei λιθάζων ἐν λίθοις τὸν Δαυείδ, \"pelting with stones David\" (2 Kingdoms 16:6, 13). \"Pelt\" because λιθοβολέω has \"stone\"; the nouns διφθέρα and δορά share \"pelt\" as a noun, a different part of speech. (LXX form supplied.)"
+
+- lemma: "λίθινος"
+  senses:
+    - sense: stony
+      gloss: ["stony"]
+      why: "Of stone, made of stone (Genesis 35:14 στήλην λιθίνην; John 2:6 λίθιναι ὑδρίαι; 2 Corinthians 3:3). \"Stony\" in its old sense \"made of stone\" keeps it apart from λίθος \"stone\"."
 
 - lemma: "λιθοβολέω"
   senses:
@@ -941,17 +941,17 @@
       gloss: ["go hungry", "went hungry", "gone hungry", "goes hungry", "going hungry"]
       why: "(LXX, supplied.) To suffer hunger, be famished (λιμός \"famine\"): καὶ λιμώξουσιν ὡς κύων (Psalm 58:7, 15). \"Go hungry\" because πεινάω has \"hunger\", λιμοκτονέω \"famish\" and λιμαγχονέω \"starve\"."
 
-- lemma: "λίνον"
-  senses:
-    - sense: flax
-      gloss: ["flax", "flaxes"]
-      why: "Flax, and what is made of it, linen, a wick (Exodus 9:31 τὸ δὲ λίνον καὶ ἡ κριθὴ ἐπλήγη, the flax struck by the hail; Matthew 12:20 quoting Isaiah 42:3; Revelation 15:6)."
-
 - lemma: "λινοκαλάμη"
   senses:
     - sense: flax-stubble
       gloss: ["flax stubble"]
       why: "(LXX, supplied.) Flax stalks (λίνον \"flax\" + καλάμη \"stubble\"), laid out on a roof to dry: Rahab hid the spies ἐν τῇ λινοκαλάμῃ τῇ ἐστοιβασμένῃ αὐτῇ ἐπὶ τοῦ δώματος (Joshua 2:6). The English joins the glosses of its two parts; \"stalk\" is καυλός's."
+
+- lemma: "λίνον"
+  senses:
+    - sense: flax
+      gloss: ["flax", "flaxes"]
+      why: "Flax, and what is made of it, linen, a wick (Exodus 9:31 τὸ δὲ λίνον καὶ ἡ κριθὴ ἐπλήγη, the flax struck by the hail; Matthew 12:20 quoting Isaiah 42:3; Revelation 15:6)."
 
 - lemma: "λινοῦς"
   senses:

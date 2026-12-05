@@ -76,6 +76,12 @@
       gloss: ["Taboth"]
       why: "Greek Ταβώθ (2 Esdras 2:43), transliterated by the #182 scheme: Taboth."
 
+- lemma: "τάγμα"
+  senses:
+    - sense: division
+      gloss: ["division", "divisions"]
+      why: "(LXX, supplied.) A body drawn up in order (τάσσω), a division of the camp: κατὰ τάγμα, \"according to division\" (Numbers 2:2); τάγμα παρεμβολῆς Ἰούδα, \"division of encampment of Judah\" (2:3, 10, 18, 25); 1 Corinthians 15:23 ἕκαστος ἐν τῷ ἰδίῳ τάγματι. \"Division\" keeps it apart from τάξις \"rank\"."
+
 - lemma: "Ταιβάθα"
   senses:
     - sense: name
@@ -88,12 +94,6 @@
     - sense: slat
       gloss: ["slat", "slats"]
       why: "(LXX, supplied.) A band, a narrow strip: ταινίαι σανίδων κυπαρίσσου (Ezekiel 27:5), strips of cypress planks for Tyre the ship. \"Slat\" because σύστρεμμα has \"band\" and ἐκδύω \"strip\"."
-
-- lemma: "τάγμα"
-  senses:
-    - sense: division
-      gloss: ["division", "divisions"]
-      why: "(LXX, supplied.) A body drawn up in order (τάσσω), a division of the camp: κατὰ τάγμα, \"according to division\" (Numbers 2:2); τάγμα παρεμβολῆς Ἰούδα, \"division of encampment of Judah\" (2:3, 10, 18, 25); 1 Corinthians 15:23 ἕκαστος ἐν τῷ ἰδίῳ τάγματι. \"Division\" keeps it apart from τάξις \"rank\"."
 
 - lemma: "τακτός"
   senses:
@@ -144,6 +144,12 @@
     - sense: name
       gloss: ["Tamal"]
       why: "Greek Τάμαλ (2 Esdras 17:30), transliterated by the #182 scheme: Tamal."
+
+- lemma: "ταμεῖον"
+  senses:
+    - sense: inner-room
+      gloss: ["inner room", "inner rooms"]
+      why: "(LXX form supplied; Swete spells ταμιεῖον.) A storeroom, an inner private room (Genesis 43:30, Joseph going into it to weep; Matthew 6:6; 24:26; Luke 12:3)."
 
 - lemma: "ταμίας"
   senses:
@@ -205,12 +211,6 @@
       gloss: ["Tany"]
       why: "Greek Τανύ (Joshua 21:16), transliterated by the #182 scheme: Tany."
 
-- lemma: "ταμεῖον"
-  senses:
-    - sense: inner-room
-      gloss: ["inner room", "inner rooms"]
-      why: "(LXX form supplied; Swete spells ταμιεῖον.) A storeroom, an inner private room (Genesis 43:30, Joseph going into it to weep; Matthew 6:6; 24:26; Luke 12:3)."
-
 - lemma: "τανύω"
   senses:
     - sense: draw-taut
@@ -223,6 +223,12 @@
     - sense: name
       gloss: ["Tano"]
       why: "Greek Τανώ (Joshua 15:34), transliterated by the #182 scheme: Tano."
+
+- lemma: "τάξις"
+  senses:
+    - sense: rank
+      gloss: ["rank", "ranks"]
+      why: "(LXX form supplied.) An ordering, one's place in it, rank (τάσσω): ἀνὴρ ἐν τῇ ἑαυτοῦ τάξει, \"a man in his own rank\" (Numbers 1:52); Luke 1:8 ἐν τῇ τάξει τῆς ἐφημερίας; Hebrews 5:6 κατὰ τὴν τάξιν Μελχισέδεκ. \"Rank\" keeps it apart from τάγμα \"division\" and σύνταξις \"order\"."
 
 - lemma: "ταπεινός"
   senses:
@@ -298,12 +304,6 @@
     - sense: turbulent
       gloss: ["turbulent"]
       why: "(LXX, supplied.) Troubling, disorderly (ταραχή \"turmoil\", ταράσσω \"trouble\"): καὶ ἀπὸ λόγου ταραχώδους (Psalm 90:3). \"Turbulent\" keeps it apart from ταραχή and ταράσσω."
-
-- lemma: "τάξις"
-  senses:
-    - sense: rank
-      gloss: ["rank", "ranks"]
-      why: "(LXX form supplied.) An ordering, one's place in it, rank (τάσσω): ἀνὴρ ἐν τῇ ἑαυτοῦ τάξει, \"a man in his own rank\" (Numbers 1:52); Luke 1:8 ἐν τῇ τάξει τῆς ἐφημερίας; Hebrews 5:6 κατὰ τὴν τάξιν Μελχισέδεκ. \"Rank\" keeps it apart from τάγμα \"division\" and σύνταξις \"order\"."
 
 - lemma: "τάρταρος"
   senses:
@@ -482,6 +482,13 @@
       gloss: ["carpentry"]
       why: "(LXX, supplied.) Of the builder or carpenter (τέκτων, Matthew 13:55): Exodus 31:5 εἰς τὰ ἔργα τὰ τεκτονικὰ τῶν ξύλων, \"into the carpentry works of the timbers\"; 35:33. Rendered by the English noun used as an adjective."
 
+- lemma: "τέκτων"
+  senses:
+    - sense: artisan
+      person: true
+      gloss: ["artisan", "artisans"]
+      why: "(LXX, supplied form.) A worker in wood or stone, builder: τέκτονας ξύλων καὶ τέκτονας λίθων, the workmen Hiram sent David (2 Kingdoms 5:11); Matthew 13:55 ὁ τοῦ τέκτονος υἱός. \"Artisan\" because the Greek joins it to stone as well as wood, where \"carpenter\" would not serve, and τεχνίτης has \"craftsman\"."
+
 - lemma: "Τελαμείν"
   senses:
     - sense: name
@@ -508,13 +515,6 @@
     - sense: perfect
       gloss: ["perfect"]
       why: "Complete, whole, perfect (Genesis 6:9, Noah; Matthew 5:48). τελειόω, when it comes, will share \"perfect\" as the verb of this adjective; συντελέω keeps \"complete\"."
-
-- lemma: "τέκτων"
-  senses:
-    - sense: artisan
-      person: true
-      gloss: ["artisan", "artisans"]
-      why: "(LXX, supplied form.) A worker in wood or stone, builder: τέκτονας ξύλων καὶ τέκτονας λίθων, the workmen Hiram sent David (2 Kingdoms 5:11); Matthew 13:55 ὁ τοῦ τέκτονος υἱός. \"Artisan\" because the Greek joins it to stone as well as wood, where \"carpenter\" would not serve, and τεχνίτης has \"craftsman\"."
 
 - lemma: "τελειότης"
   senses:
@@ -567,6 +567,19 @@
       gloss: ["final"]
       why: "(LXX, supplied.) Last, final (τελευτή \"end\"): τὰ δὲ τελευταῖα αὐτῆς (Proverbs 14:12; 16:25), τελευταία δὲ χαρά (14:13). \"Final\" because ἔσχατος has \"last\"."
 
+- lemma: "τελευτάω"
+  senses:
+    - sense: expire
+      intransitive: true
+      gloss: ["expire", "expired", "expires", "expiring"]
+      why: "To come to the end (τελευτή) of life, die (Genesis 6:17; Matthew 2:19). \"Expire\" to keep it apart from ἀποθνῄσκω \"die\"."
+
+- lemma: "τελευτή"
+  senses:
+    - sense: end
+      gloss: ["end"]
+      why: "The end of life, death (Genesis 27:2 τὴν ἡμέραν τῆς τελευτῆς μου; Matthew 2:15, the end of Herod). \"End\" keeps it apart from θάνατος \"death\" and beside τελευτάω \"expire\". (LXX form supplied.)"
+
 - lemma: "τελέω"
   senses:
     - sense: finish
@@ -576,13 +589,6 @@
       gloss: ["initiate", "initiated", "initiates", "initiating"]
       why: "(LXX, supplied.) Passive, to be initiated into a cult, consecrated to a god, the Greek word of the mysteries (τελετή \"rite\"): ἐτελέσθη Ἰσραὴλ τῷ Βεελφεγώρ, τὸν τετελεσμένον τῷ Βεελφεγώρ (Numbers 25:3, 5). Chosen by form row."
 
-- lemma: "τελευτάω"
-  senses:
-    - sense: expire
-      intransitive: true
-      gloss: ["expire", "expired", "expires", "expiring"]
-      why: "To come to the end (τελευτή) of life, die (Genesis 6:17; Matthew 2:19). \"Expire\" to keep it apart from ἀποθνῄσκω \"die\"."
-
 - lemma: "Τέλημ"
   senses:
     - sense: name
@@ -590,12 +596,27 @@
       gloss: ["Telem"]
       why: "Greek Τέλημ (2 Esdras 10:24), transliterated by the #182 scheme: Telem."
 
+- lemma: "τελίσκω"
+  senses:
+    - sense: induct
+      gloss: ["induct", "inducted", "inducts", "inducting"]
+      why: "(LXX, supplied.) To bring to completion; passive, to be initiated into (pagan) rites: οὐκ ἔσται τελισκόμενος ἀπὸ υἱῶν Ἰσραήλ (Deuteronomy 23:17), the male beside τελεσφόρος \"initiate\". \"Induct\" keeps it apart from τελεσφόρος and from τελειόω and τελέω."
+
 - lemma: "Τελμών"
   senses:
     - sense: name
       person: true
       gloss: ["Telmon"]
       why: "Greek Τελμών (2 Esdras 2:42), transliterated by the #182 scheme: Telmon."
+
+- lemma: "τέλος"
+  senses:
+    - sense: end
+      gloss: ["end", "ends"]
+      why: "End, goal, completion (Genesis 46:4 εἰς τέλος, \"into end\"; Matthew 10:22; 24:6; Romans 10:4). It shares \"end\" with τελευτή, the end of life: English has no second plain word; the alignment shows which Greek word stands behind it."
+    - sense: levy
+      gloss: ["levy", "levies"]
+      why: "A due paid, a tax or toll (Matthew 17:25 τέλη ἢ κῆνσον; Romans 13:7): the Lord's levy taken from the spoil of Midian, one in five hundred (Numbers 31:28 ἀφελεῖτε τέλος Κυρίῳ; 31:37-41). \"Levy\" because \"end\" would say the opposite of a share paid; chosen by word override."
 
 - lemma: "Τεμά"
   senses:
@@ -635,32 +656,17 @@
       gloss: ["terebinth", "terebinths"]
       why: "(LXX, supplied.) The terebinth tree (Genesis 14:6, as far as the terebinth of Paran). Kept apart from δρῦς \"oak\"."
 
-- lemma: "τελευτή"
-  senses:
-    - sense: end
-      gloss: ["end"]
-      why: "The end of life, death (Genesis 27:2 τὴν ἡμέραν τῆς τελευτῆς μου; Matthew 2:15, the end of Herod). \"End\" keeps it apart from θάνατος \"death\" and beside τελευτάω \"expire\". (LXX form supplied.)"
-
-- lemma: "τελίσκω"
-  senses:
-    - sense: induct
-      gloss: ["induct", "inducted", "inducts", "inducting"]
-      why: "(LXX, supplied.) To bring to completion; passive, to be initiated into (pagan) rites: οὐκ ἔσται τελισκόμενος ἀπὸ υἱῶν Ἰσραήλ (Deuteronomy 23:17), the male beside τελεσφόρος \"initiate\". \"Induct\" keeps it apart from τελεσφόρος and from τελειόω and τελέω."
-
-- lemma: "τέλος"
-  senses:
-    - sense: end
-      gloss: ["end", "ends"]
-      why: "End, goal, completion (Genesis 46:4 εἰς τέλος, \"into end\"; Matthew 10:22; 24:6; Romans 10:4). It shares \"end\" with τελευτή, the end of life: English has no second plain word; the alignment shows which Greek word stands behind it."
-    - sense: levy
-      gloss: ["levy", "levies"]
-      why: "A due paid, a tax or toll (Matthew 17:25 τέλη ἢ κῆνσον; Romans 13:7): the Lord's levy taken from the spoil of Midian, one in five hundred (Numbers 31:28 ἀφελεῖτε τέλος Κυρίῳ; 31:37-41). \"Levy\" because \"end\" would say the opposite of a share paid; chosen by word override."
-
 - lemma: "τέρετρον"
   senses:
     - sense: auger
       gloss: ["auger", "augers"]
       why: "(LXX, supplied.) A borer, auger: ἐν τερέτρῳ ἔστησεν αὐτό (Isaiah 44:12), the smith's tools."
+
+- lemma: "τέρμα"
+  senses:
+    - sense: terminus
+      gloss: ["terminus", "termini"]
+      why: "(LXX, supplied.) An end-point, boundary, limit: οὐκ ἦν τέρμα τῶν σταθμῶν τοῦ χαλκοῦ, no limit to the weight of the bronze (3 Kingdoms 7:47). \"Terminus\" because \"end\" is τέλος's, \"limit\" ὅρος's and \"extremity\" ἀκρωτήριον's."
 
 - lemma: "τερπνός"
   senses:
@@ -685,12 +691,6 @@
     - sense: enjoyment
       gloss: ["enjoyment"]
       why: "(LXX, supplied.) Delight, enjoyment (τέρπω \"delight\"): ἀκούειν τῆς τέρψεως ἧς ὁ δοῦλός σου προσεύχεται (3 Kingdoms 8:28). \"Enjoyment\" because τρυφή has \"delight\"."
-
-- lemma: "τέρμα"
-  senses:
-    - sense: terminus
-      gloss: ["terminus", "termini"]
-      why: "(LXX, supplied.) An end-point, boundary, limit: οὐκ ἦν τέρμα τῶν σταθμῶν τοῦ χαλκοῦ, no limit to the weight of the bronze (3 Kingdoms 7:47). \"Terminus\" because \"end\" is τέλος's, \"limit\" ὅρος's and \"extremity\" ἀκρωτήριον's."
 
 - lemma: "τέσσαρες"
   senses:
@@ -865,6 +865,12 @@
       gloss: ["keep", "kept", "keeps", "keeping"]
       why: "To keep a word or command, hold to it (John 14:15 τὰς ἐντολὰς τὰς ἐμὰς τηρήσετε; 1 John 2:3): τοὺς λόγους μου οὐκ ἐτήρησεν, God of Saul (1 Kingdoms 15:11). \"Watched\" there would say he only looked on. Chosen by word override."
 
+- lemma: "τιάρα"
+  senses:
+    - sense: tiara
+      gloss: ["tiara", "tiaras"]
+      why: "(LXX, supplied.) A Persian headdress: the three were bound with τὰς τιάρας αὐτῶν ἐπὶ τῶν κεφαλῶν αὐτῶν (Daniel 3:21). \"Tiara\" is the Greek word in English, in its old sense of a headdress."
+
 - lemma: "Τίγρης"
   senses:
     - sense: name
@@ -877,11 +883,11 @@
       gloss: ["Tigris"]
       why: "Greek Τίγρις (Genesis 2:14), transliterated by the #182 scheme: Tigris."
 
-- lemma: "τιάρα"
+- lemma: "τίθημι"
   senses:
-    - sense: tiara
-      gloss: ["tiara", "tiaras"]
-      why: "(LXX, supplied.) A Persian headdress: the three were bound with τὰς τιάρας αὐτῶν ἐπὶ τῶν κεφαλῶν αὐτῶν (Daniel 3:21). \"Tiara\" is the Greek word in English, in its old sense of a headdress."
+    - sense: put
+      gloss: ["put", "puts", "putting"]
+      why: "To put, place, set (Genesis 1:17; 2:8, 15; 3:15). \"Lay down\" (John 10:11) will be its own sense."
 
 - lemma: "τιθηνέω"
   senses:
@@ -895,12 +901,6 @@
       person: true
       gloss: ["fosterer", "fosterers"]
       why: "(LXX, supplied.) One who nurses and rears a child, a nurse of either sex: ὡσεὶ ἄραι τιθηνὸς τὸν θηλάζοντα (Numbers 11:12, Moses of himself). \"Fosterer\" because τροφός has \"nurse\"."
-
-- lemma: "τίθημι"
-  senses:
-    - sense: put
-      gloss: ["put", "puts", "putting"]
-      why: "To put, place, set (Genesis 1:17; 2:8, 15; 3:15). \"Lay down\" (John 10:11) will be its own sense."
 
 - lemma: "τίκτω"
   senses:
@@ -1084,6 +1084,12 @@
       gloss: ["breeding"]
       why: "(LXX, supplied.) Of female animals, breeding, with young (τίκτω \"bear\"): τεσσεράκοντα χιλιάδες τοκάδες ἵπποι (3 Kingdoms 2:46i), breeding mares."
 
+- lemma: "τοκετός"
+  senses:
+    - sense: childbirth
+      gloss: ["childbirth", "childbirths"]
+      why: "(LXX, supplied.) Childbirth, delivery (Genesis 35:16 ἐδυστόκησεν ἐν τῷ τοκετῷ; 38:27). The noun of τίκτω \"bear\"."
+
 - lemma: "τόκος"
   senses:
     - sense: interest
@@ -1141,12 +1147,6 @@
     - sense: arrow
       gloss: ["arrow", "arrows"]
       why: "(LXX, supplied.) An arrow, a shot (Genesis 49:23, κύριοι τοξευμάτων, \"lords of arrows\"). The noun of τοξεύω; beside τόξον \"bow\" and τοξότης \"archer\"."
-
-- lemma: "τοκετός"
-  senses:
-    - sense: childbirth
-      gloss: ["childbirth", "childbirths"]
-      why: "(LXX, supplied.) Childbirth, delivery (Genesis 35:16 ἐδυστόκησεν ἐν τῷ τοκετῷ; 38:27). The noun of τίκτω \"bear\"."
 
 - lemma: "τοξεύω"
   senses:
@@ -1255,72 +1255,6 @@
       gloss: ["Tochos"]
       why: "Greek Τόχος (Genesis 22:24), transliterated by the #182 scheme: Tochos."
 
-- lemma: "τρανός"
-  senses:
-    - sense: distinct
-      gloss: ["distinct"]
-      why: "(LXX, supplied.) Clear, distinct, of speech: τρανὴ ἔσται γλῶσσα μογιλάλων (Isaiah 35:6). \"Distinct\" keeps it apart from δῆλος \"clear\"."
-
-- lemma: "τριακονταετής"
-  senses:
-    - sense: thirty-years-old
-      gloss: ["thirty years old"]
-      why: "(LXX, supplied.) Thirty years old (τριάκοντα + ἔτος): ἀπὸ τριακονταετοῦς καὶ ἐπάνω (1 Chronicles 23:3), \"from thirty years old and upward\". One adjective rendered by the English phrase, as εἰκοσαετής \"twenty years old\"."
-
-- lemma: "τριακοστός"
-  senses:
-    - sense: thirtieth
-      gloss: ["thirtieth"]
-      why: "(LXX, supplied.) The ordinal of τριάκοντα \"thirty\": ἐν τῷ ἔτει τῷ τριακοστῷ καὶ πρώτῳ τοῦ βασιλέως Ἀσά (3 Kingdoms 16:23)."
-
-- lemma: "τριημερία"
-  senses:
-    - sense: three-day-period
-      gloss: ["three-day period"]
-      why: "(LXX, supplied.) A space of three days: εἰς τὴν τριημερίαν τὰ ἐπιδέκατα ὑμῶν (Amos 4:4)."
-
-- lemma: "τρισσόω"
-  senses:
-    - sense: triple
-      gloss: ["triple", "tripled", "triples", "tripling"]
-      why: "(LXX, supplied.) To do a third time: Elijah's Τρισσώσατε (3 Kingdoms 18:34), answered by ἐτρίσσευσαν from τρισσεύω \"do thrice\". The two verbs side by side get two English words."
-
-- lemma: "τρυγητής"
-  senses:
-    - sense: vintager
-      person: true
-      gloss: ["vintager", "vintagers"]
-      why: "(LXX, supplied.) A grape-gatherer (τρυγάω \"gather the vintage\"): τρυγηταῖς (Jeremiah 48:32), εἰ τρυγηταὶ ἦλθον (49:9). \"Vintager\" keeps the root apart from τρύγητος \"vintage\"."
-
-- lemma: "Τύριος"
-  senses:
-    - sense: name
-      gentilic: true
-      plural: "Tyrioi"
-      gloss: ["Tyrios", "Tyrioi"]
-      why: "Greek Τύριος (Joshua 19:29), transliterated by the #182 scheme: Tyrios, plural Tyrioi, the Greek plural."
-
-- lemma: "τυφλόω"
-  senses:
-    - sense: make-sightless
-      verb: ["make sightless", "made sightless", "made sightless"]
-      gloss: ["make sightless", "made sightless", "makes sightless", "making sightless"]
-      why: "(LXX, supplied.) To blind (τυφλός \"blind\"): καὶ ἐτυφλώθησαν οἱ δοῦλοι τοῦ θεοῦ (Isaiah 42:19); John 12:40 τετύφλωκεν, 2 Corinthians 4:4, 1 John 2:11. \"Make sightless\" because \"blind\" is ἀποτυφλόω's and \"make blind\" ἐκτυφλόω's. For the owner: the New Testament verb will read so too."
-
-- lemma: "Τωαδάς"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Toadas"]
-      why: "Greek Τωαδάς (1 Chronicles 12:27), transliterated by the #182 scheme: Toadas."
-
-- lemma: "Τώβ"
-  senses:
-    - sense: name
-      place: true
-      gloss: ["Tob"]
-      why: "Greek Τώβ (Judges 11:3), transliterated by the #182 scheme: Tob. A place in the Greek: τῆς γῆς Τώβ (Judges 11:5)."
-
 - lemma: "τραγέλαφος"
   senses:
     - sense: goat-stag
@@ -1332,6 +1266,12 @@
     - sense: male-goat
       gloss: ["male goat", "male goats"]
       why: "A he-goat, male goat (Genesis 30:35; 31:10-12, Jacob's flocks; Hebrews 9:12-13, 19). Kept apart from αἴξ \"goat\" and ἔριφος \"kid\"."
+
+- lemma: "τρανός"
+  senses:
+    - sense: distinct
+      gloss: ["distinct"]
+      why: "(LXX, supplied.) Clear, distinct, of speech: τρανὴ ἔσται γλῶσσα μογιλάλων (Isaiah 35:6). \"Distinct\" keeps it apart from δῆλος \"clear\"."
 
 - lemma: "τράπεζα"
   senses:
@@ -1425,11 +1365,23 @@
       gloss: ["thirty"]
       why: "The numeral thirty (Genesis 5; 6:15; Matthew 13:8)."
 
+- lemma: "τριακονταετής"
+  senses:
+    - sense: thirty-years-old
+      gloss: ["thirty years old"]
+      why: "(LXX, supplied.) Thirty years old (τριάκοντα + ἔτος): ἀπὸ τριακονταετοῦς καὶ ἐπάνω (1 Chronicles 23:3), \"from thirty years old and upward\". One adjective rendered by the English phrase, as εἰκοσαετής \"twenty years old\"."
+
 - lemma: "τριακόσιοι"
   senses:
     - sense: three-hundred
       gloss: ["three hundred"]
       why: "The numeral three hundred (Genesis 5:22-23; 6:15; Mark 14:5)."
+
+- lemma: "τριακοστός"
+  senses:
+    - sense: thirtieth
+      gloss: ["thirtieth"]
+      why: "(LXX, supplied.) The ordinal of τριάκοντα \"thirty\": ἐν τῷ ἔτει τῷ τριακοστῷ καὶ πρώτῳ τοῦ βασιλέως Ἀσά (3 Kingdoms 16:23)."
 
 - lemma: "τρίβολος"
   senses:
@@ -1452,17 +1404,23 @@
       gloss: ["pound", "pounded", "pounds", "pounding"]
       why: "(LXX, supplied.) To rub, crush, and so to pound in a mortar: the people ἔτριβον the manna ἐν τῇ θυίᾳ (Numbers 11:8). \"Pound\" because ἐκτρίβω has \"rub out\" and ἀλήθω \"grind\"."
 
+- lemma: "τριετής"
+  senses:
+    - sense: three-year-old
+      gloss: ["three-year-old", "three-year-olds"]
+      why: "(LXX, supplied.) Three years old; as a noun, one three years old: ἀπὸ τριετοῦς καὶ ἐπάνω (2 Chronicles 31:16), the males counted from that age. \"Three-year-old\" because τριετίζω has \"be three years old\"."
+
 - lemma: "τριετίζω"
   senses:
     - sense: be-three-years-old
       gloss: ["be three years old", "three years old"]
       why: "(LXX, supplied.) To be three years old (Genesis 15:9, the heifer, goat and ram τριετίζουσαν, τριετίζοντα, \"being three years old\")."
 
-- lemma: "τριετής"
+- lemma: "τριημερία"
   senses:
-    - sense: three-year-old
-      gloss: ["three-year-old", "three-year-olds"]
-      why: "(LXX, supplied.) Three years old; as a noun, one three years old: ἀπὸ τριετοῦς καὶ ἐπάνω (2 Chronicles 31:16), the males counted from that age. \"Three-year-old\" because τριετίζω has \"be three years old\"."
+    - sense: three-day-period
+      gloss: ["three-day period"]
+      why: "(LXX, supplied.) A space of three days: εἰς τὴν τριημερίαν τὰ ἐπιδέκατα ὑμῶν (Amos 4:4)."
 
 - lemma: "τριμερίζω"
   senses:
@@ -1483,17 +1441,17 @@
       gloss: ["three-toothed"]
       why: "(LXX, supplied.) Having three teeth or prongs (τρι- + ὀδούς \"tooth\"): κρεάγρα τριόδους, the priest's three-toothed meat hook (1 Kingdoms 2:13)."
 
-- lemma: "τρίς"
-  senses:
-    - sense: three-times
-      gloss: ["three times"]
-      why: "Three times (Matthew 26:34 τρὶς ἀπαρνήσῃ με; 2 Corinthians 11:25): προσεκύνησεν αὐτῷ τρίς (1 Kingdoms 20:41). (LXX form supplied.)"
-
 - lemma: "τριπλοῦς"
   senses:
     - sense: treble
       gloss: ["treble"]
       why: "(LXX, supplied.) Threefold, triple, in three stories (τρίς + -πλοῦς \"-fold\"): διότι τριπλαῖ ἦσαν (Ezekiel 42:6), the halls of the temple. \"Treble\" keeps it apart from τρισσός and τρισσῶς \"threefold\" and τρισσόω \"triple\"."
+
+- lemma: "τρίς"
+  senses:
+    - sense: three-times
+      gloss: ["three times"]
+      why: "Three times (Matthew 26:34 τρὶς ἀπαρνήσῃ με; 2 Corinthians 11:25): προσεκύνησεν αὐτῷ τρίς (1 Kingdoms 20:41). (LXX form supplied.)"
 
 - lemma: "τρισαλιτήριος"
   senses:
@@ -1531,6 +1489,12 @@
     - sense: threefold
       gloss: ["threefold"]
       why: "(LXX, supplied.) Threefold, triple; here used as a noun of some royal weapon or gear: τοὺς σειρομάστας καὶ τοὺς τρισσοὺς τοῦ βασιλέως Δαυείδ (4 Kingdoms 11:10). The Greek does not say what is threefold, so the English keeps the adjective; shared with the adverb τρισσῶς as cognates do."
+
+- lemma: "τρισσόω"
+  senses:
+    - sense: triple
+      gloss: ["triple", "tripled", "triples", "tripling"]
+      why: "(LXX, supplied.) To do a third time: Elijah's Τρισσώσατε (3 Kingdoms 18:34), answered by ἐτρίσσευσαν from τρισσεύω \"do thrice\". The two verbs side by side get two English words."
 
 - lemma: "τρισσῶς"
   senses:
@@ -1586,6 +1550,12 @@
     - sense: three-storied
       gloss: ["three-storied"]
       why: "(LXX, supplied.) Having three stories or decks (Genesis 6:16; Acts 20:9 has τρίστεγον)."
+
+- lemma: "τρόμος"
+  senses:
+    - sense: trembling
+      gloss: ["trembling"]
+      why: "Trembling, quaking from fear (Genesis 9:2, ὁ τρόμος ὑμῶν καὶ ὁ φόβος; Mark 16:8; 1 Corinthians 2:3, \"in fear and in much trembling\"). It shares \"trembling\" with the participle of its own verb τρέμω; φόβος is \"fear\"."
 
 - lemma: "τροπή"
   senses:
@@ -1665,6 +1635,13 @@
       gloss: ["pick", "picked", "picks", "picking"]
       why: "To gather in the vintage, pick grapes (Deuteronomy 24:21 ἐὰν δὲ τρυγήσῃς τὸν ἀμπελῶνά σου; Luke 6:44; Revelation 14:18-19). \"Pick\" as of a vineyard picked; ἐπιλέγω \"pick out\" has the word with another particle. (LXX form supplied.)"
 
+- lemma: "τρυγητής"
+  senses:
+    - sense: vintager
+      person: true
+      gloss: ["vintager", "vintagers"]
+      why: "(LXX, supplied.) A grape-gatherer (τρυγάω \"gather the vintage\"): τρυγηταῖς (Jeremiah 48:32), εἰ τρυγηταὶ ἦλθον (49:9). \"Vintager\" keeps the root apart from τρύγητος \"vintage\"."
+
 - lemma: "τρύγητος"
   senses:
     - sense: vintage
@@ -1682,12 +1659,6 @@
     - sense: turtledove
       gloss: ["turtledove", "turtledoves"]
       why: "A turtledove (Genesis 15:9; Luke 2:24)."
-
-- lemma: "τρόμος"
-  senses:
-    - sense: trembling
-      gloss: ["trembling"]
-      why: "Trembling, quaking from fear (Genesis 9:2, ὁ τρόμος ὑμῶν καὶ ὁ φόβος; Mark 16:8; 1 Corinthians 2:3, \"in fear and in much trembling\"). It shares \"trembling\" with the participle of its own verb τρέμω; φόβος is \"fear\"."
 
 - lemma: "τρυμαλιά"
   senses:
@@ -1717,12 +1688,6 @@
       gloss: ["be dainty", "was dainty", "were dainty", "is dainty", "are dainty", "being dainty", "been dainty"]
       why: "(LXX, supplied.) To behave delicately (τρυφερός \"delicate\", τρυφή \"luxury\"): ἐπηρείδετο ὡς τρυφερευομένη, she was leaning as being dainty (Esther D.3)."
 
-- lemma: "τρυφή"
-  senses:
-    - sense: delight
-      gloss: ["delight", "delights"]
-      why: "(Supplied in Genesis 3:23-24.) Luxury, delight, soft living (Luke 7:25; 2 Peter 2:13). In Genesis 3:23-24 the Septuagint translates the name Eden by its meaning: \"the paradise of the delight\". \"Delight\" (not \"luxury\") because it is a translation of the place name; the New Testament uses may want \"luxury\" as a second sense."
-
 - lemma: "τρυφερός"
   senses:
     - sense: delicate
@@ -1734,6 +1699,12 @@
     - sense: delicateness
       gloss: ["delicateness"]
       why: "(LXX, supplied.) Delicacy of living, softness, the noun of τρυφερός \"delicate\": the woman who would not set her foot on the ground διὰ τὴν τρυφερότητα (Deuteronomy 28:56). \"Delicateness\" because ἔδεσμα has \"delicacy\"."
+
+- lemma: "τρυφή"
+  senses:
+    - sense: delight
+      gloss: ["delight", "delights"]
+      why: "(Supplied in Genesis 3:23-24.) Luxury, delight, soft living (Luke 7:25; 2 Peter 2:13). In Genesis 3:23-24 the Septuagint translates the name Eden by its meaning: \"the paradise of the delight\". \"Delight\" (not \"luxury\") because it is a translation of the place name; the New Testament uses may want \"luxury\" as a second sense."
 
 - lemma: "τρώγλη"
   senses:
@@ -1792,6 +1763,12 @@
       gloss: ["pattern", "patterns"]
       why: "An impression, figure, and so a pattern to follow: ὅρα ποιήσεις κατὰ τὸν τύπον τὸν δεδειγμένον σοι ἐν τῷ ὄρει (Exodus 25:40), quoted in Acts 7:44 and Hebrews 8:5 \"according to the pattern\". Kept apart from παράδειγμα \"model\" (25:9). Other New Testament senses (a mark, John 20:25; a type, Romans 5:14) may become their own senses."
 
+- lemma: "τύπτω"
+  senses:
+    - sense: beat
+      gloss: ["beat", "beat", "beaten", "beats", "beating"]
+      why: "To strike, beat (Exodus 2:11 ἄνθρωπον Αἰγύπτιον τύπτοντά τινα Ἐβραῖον; 2:13 Διὰ τί σὺ τύπτεις τὸν πλησίον; Matthew 24:49; Acts 23:2-3). \"Beat\" keeps it apart from πατάσσω \"strike\", πλήσσω \"smite\" and παίω \"hit\". κόπτω has a sense \"beat\" too, of oil beaten out (Exodus 27:20 κεκομμένον); the two share the English, and the alignment shows which is which."
+
 - lemma: "τυραννέω"
   senses:
     - sense: tyrannize
@@ -1811,6 +1788,14 @@
       person: true
       gloss: ["tyrant", "tyrants"]
       why: "(LXX, supplied.) An absolute ruler, tyrant: οἱ ἄρχοντες τῶν σατραπῶν καὶ οἱ τύραννοι (Esther 9:3). \"Tyrant\" in its old neutral sense, a sole ruler."
+
+- lemma: "Τύριος"
+  senses:
+    - sense: name
+      gentilic: true
+      plural: "Tyrioi"
+      gloss: ["Tyrios", "Tyrioi"]
+      why: "Greek Τύριος (Joshua 19:29), transliterated by the #182 scheme: Tyrios, plural Tyrioi, the Greek plural."
 
 - lemma: "Τύρος"
   senses:
@@ -1837,17 +1822,32 @@
       gloss: ["blind"]
       why: "Blind (Exodus 4:11, βλέποντα καὶ τυφλόν; Matthew 9:27; John 9:1). (LXX form supplied.)"
 
-- lemma: "τύπτω"
+- lemma: "τυφλόω"
   senses:
-    - sense: beat
-      gloss: ["beat", "beat", "beaten", "beats", "beating"]
-      why: "To strike, beat (Exodus 2:11 ἄνθρωπον Αἰγύπτιον τύπτοντά τινα Ἐβραῖον; 2:13 Διὰ τί σὺ τύπτεις τὸν πλησίον; Matthew 24:49; Acts 23:2-3). \"Beat\" keeps it apart from πατάσσω \"strike\", πλήσσω \"smite\" and παίω \"hit\". κόπτω has a sense \"beat\" too, of oil beaten out (Exodus 27:20 κεκομμένον); the two share the English, and the alignment shows which is which."
+    - sense: make-sightless
+      verb: ["make sightless", "made sightless", "made sightless"]
+      gloss: ["make sightless", "made sightless", "makes sightless", "making sightless"]
+      why: "(LXX, supplied.) To blind (τυφλός \"blind\"): καὶ ἐτυφλώθησαν οἱ δοῦλοι τοῦ θεοῦ (Isaiah 42:19); John 12:40 τετύφλωκεν, 2 Corinthians 4:4, 1 John 2:11. \"Make sightless\" because \"blind\" is ἀποτυφλόω's and \"make blind\" ἐκτυφλόω's. For the owner: the New Testament verb will read so too."
 
 - lemma: "τύχη"
   senses:
     - sense: fortune
       gloss: ["fortune"]
       why: "(LXX, supplied.) What befalls one, fortune, luck (Genesis 30:11, Leah at Gad's birth: Ἐν τύχῃ, \"In fortune\"). From τυγχάνω \"happen upon\"."
+
+- lemma: "Τωαδάς"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Toadas"]
+      why: "Greek Τωαδάς (1 Chronicles 12:27), transliterated by the #182 scheme: Toadas."
+
+- lemma: "Τώβ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Tob"]
+      why: "Greek Τώβ (Judges 11:3), transliterated by the #182 scheme: Tob. A place in the Greek: τῆς γῆς Τώβ (Judges 11:5)."
 
 - lemma: "Τωβαδωβειά"
   senses:

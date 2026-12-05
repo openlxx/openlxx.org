@@ -442,13 +442,6 @@
       gloss: ["put aside", "puts aside", "putting aside"]
       why: "(LXX sense.) To lead aside, remove: πάραγε πονηρίαν ἀπὸ σαρκός σου (Ecclesiastes 11:10), put aside evil from your flesh. Its object is a thing, so neither \"lead past\" (a person) nor \"pass along\" fits. Chosen by the form row πάραγε."
 
-- lemma: "παραδείκνυμι"
-  senses:
-    - sense: point-out
-      verb: ["point out", "pointed out", "pointed out"]
-      gloss: ["point out", "pointed out", "points out", "pointing out"]
-      why: "(LXX, supplied.) To show beside, point out: the altar made κατὰ τὸ παραδειχθέν σοι ἐν τῷ ὄρει, \"according to the [thing] pointed out to you in the mountain\" (Exodus 27:8). Kept apart from δείκνυμι \"show\" (26:30; 25:9, 40)."
-
 - lemma: "παράδειγμα"
   senses:
     - sense: model
@@ -460,6 +453,13 @@
     - sense: expose
       gloss: ["expose", "exposed", "exposes", "exposing"]
       why: "(LXX, supplied.) To make a public example of, expose to shame: παραδειγμάτισον αὐτοὺς Κυρίῳ ἀπέναντι τοῦ ἡλίου (Numbers 25:4); Matthew 1:19 (variant), Hebrews 6:6. \"Expose\" keeps the public display without a phrase."
+
+- lemma: "παραδείκνυμι"
+  senses:
+    - sense: point-out
+      verb: ["point out", "pointed out", "pointed out"]
+      gloss: ["point out", "pointed out", "points out", "pointing out"]
+      why: "(LXX, supplied.) To show beside, point out: the altar made κατὰ τὸ παραδειχθέν σοι ἐν τῷ ὄρει, \"according to the [thing] pointed out to you in the mountain\" (Exodus 27:8). Kept apart from δείκνυμι \"show\" (26:30; 25:9, 40)."
 
 - lemma: "παράδεισος"
   senses:
@@ -501,18 +501,6 @@
       gloss: ["gallery", "galleries"]
       why: "(LXX, supplied.) A running alongside, a passage or colonnade to walk or run in: βασιλεὺς δεδεμένος ἐν παραδρομαῖς (Song 7:5). \"Gallery\" for the covered walk; unsure of the exact sense, for the owner."
 
-- lemma: "παραθαλάσσιος"
-  senses:
-    - sense: seaside
-      gloss: ["seaside"]
-      why: "Beside the sea (παρά + θάλασσα): Solomon went εἰς τὴν Αἰλὰμ τὴν παραθαλασσίαν ἐν γῇ Ἰδουμαίᾳ (2 Chronicles 8:17); Matthew 4:13 εἰς Καφαρναοὺμ τὴν παραθαλασσίαν. \"Seaside\", one word for the adjective."
-
-- lemma: "παραθερμαίνω"
-  senses:
-    - sense: inflame
-      gloss: ["inflame", "inflamed", "inflames", "inflaming"]
-      why: "(LXX, supplied.) To heat up, stir to anger: the avenger of blood pursues ὅτι παρατεθέρμανται τῇ καρδίᾳ (Deuteronomy 19:6), \"because he has been inflamed in the heart\". \"Inflame\" keeps it apart from θερμαίνω \"warm\" and διαθερμαίνω \"heat up\"."
-
 - lemma: "παραζηλόω"
   senses:
     - sense: make-jealous
@@ -531,17 +519,35 @@
       gloss: ["girdle", "girdles"]
       why: "(LXX, supplied.) A girdle worn at the side (παρά + ζώνη \"belt\"), to carry a sword or a purse: δέκα ἀργυρίου καὶ παραζώνην μίαν, Joab's promised reward (2 Kingdoms 18:11). \"Girdle\" keeps it apart from ζώνη \"belt\"."
 
+- lemma: "παραθαλάσσιος"
+  senses:
+    - sense: seaside
+      gloss: ["seaside"]
+      why: "Beside the sea (παρά + θάλασσα): Solomon went εἰς τὴν Αἰλὰμ τὴν παραθαλασσίαν ἐν γῇ Ἰδουμαίᾳ (2 Chronicles 8:17); Matthew 4:13 εἰς Καφαρναοὺμ τὴν παραθαλασσίαν. \"Seaside\", one word for the adjective."
+
 - lemma: "παράθεμα"
   senses:
     - sense: side-piece
       gloss: ["side-piece", "side-pieces"]
       why: "(LXX, supplied.) A thing set beside (παρατίθημι), an attached piece: the bronze altar's παράθεμα, ἔργον δικτυωτόν, \"side-piece, netted work\", below the firepan (Exodus 38:4, 5-6, 31; where 27:4-5 has ἐσχάρα \"grate\"). \"Side-piece\" renders παρά + θέμα and keeps it apart from ἐπίθεμα \"lid\" and ὑπόθεμα. Tabernacle term."
 
+- lemma: "παραθερμαίνω"
+  senses:
+    - sense: inflame
+      gloss: ["inflame", "inflamed", "inflames", "inflaming"]
+      why: "(LXX, supplied.) To heat up, stir to anger: the avenger of blood pursues ὅτι παρατεθέρμανται τῇ καρδίᾳ (Deuteronomy 19:6), \"because he has been inflamed in the heart\". \"Inflame\" keeps it apart from θερμαίνω \"warm\" and διαθερμαίνω \"heat up\"."
+
 - lemma: "παράθεσις"
   senses:
     - sense: fare
       gloss: ["fare", "fares"]
       why: "(LXX, supplied.) What is set before guests, a meal served (παρατίθημι \"set before\"): καὶ παρέθηκεν αὐτοῖς παράθεσιν μεγάλην (4 Kingdoms 6:23). \"Fare\" because \"setting before\" is a form of παρατίθημι and ἄλευρον has \"meal\"."
+
+- lemma: "παραθήκη"
+  senses:
+    - sense: trust
+      gloss: ["trust", "trusts"]
+      why: "What is set beside someone for keeping, a thing entrusted: ψεύσηται ... ἐν παραθήκῃ \"lie ... in trust\", τὴν παραθήκην ἥτις παρετέθη αὐτῷ \"the trust which was entrusted to him\" (Leviticus 6:2, 4); 2 Timothy 1:12, 14 in Nestle. \"Trust\" because παρακαταθήκη has \"deposit\"; the noun of παρατίθημι \"entrust\"."
 
 - lemma: "παραθλίβω"
   senses:
@@ -586,6 +592,15 @@
       verb: ["sit down beside", "sat down beside", "sat down beside"]
       gloss: ["sit down beside", "sat down beside", "sits down beside", "sitting down beside"]
       why: "To sit down beside: παρεκάθισαν αὐτῷ ἑπτὰ ἡμέρας (Job 2:13); Luke 10:39 παρακαθεσθεῖσα (TR). The aorist of taking a seat, kept apart from παρακάθημαι \"sit beside\"."
+
+- lemma: "παρακαλέω"
+  senses:
+    - sense: comfort
+      gloss: ["comfort", "comforted", "comforts", "comforting"]
+      why: "To call to one's side; in Genesis 24:67 the passive, Isaac was comforted after his mother (Matthew 5:4; 2 Corinthians 1:4). The senses \"urge, exhort\" (Romans 12:1) and \"call for\" will be their own senses."
+    - sense: exhort
+      gloss: ["exhort", "exhorted", "exhorts", "exhorting"]
+      why: "(LXX sense, supplied.) To call on, urge, exhort (Romans 12:1; 1 Thessalonians 4:1); in Deuteronomy 13:6 of a brother or friend urging covertly to serve other gods (Ἐὰν δὲ παρακαλέσῃ σε). Chosen by word override."
 
 - lemma: "παρακαλύπτω"
   senses:
@@ -640,27 +655,18 @@
       gloss: ["ignore", "ignored", "ignores", "ignoring"]
       why: "To hear amiss, refuse to hear, disregard, with the accusative or genitive: τί παρακούεις τὰ ὑπὸ τοῦ βασιλέως λεγόμενα; (Esther 3:3); τῶν δὲ νόμων τοῦ βασιλέως παρακούουσιν (3:8); ἐὰν παρακούσῃς (4:14); παρήκουσα (7:4); Matthew 18:17; Mark 5:36. \"Ignore\" keeps it apart from παροράω \"disregard\"."
 
-- lemma: "παρακύπτω"
-  senses:
-    - sense: peer
-      gloss: ["peer", "peered", "peers", "peering"]
-      why: "To stoop to look, peer in or out (Genesis 26:8, Abimelech peered through the window; John 20:5, 11; James 1:25; 1 Peter 1:12)."
-
-- lemma: "παρακαλέω"
-  senses:
-    - sense: comfort
-      gloss: ["comfort", "comforted", "comforts", "comforting"]
-      why: "To call to one's side; in Genesis 24:67 the passive, Isaac was comforted after his mother (Matthew 5:4; 2 Corinthians 1:4). The senses \"urge, exhort\" (Romans 12:1) and \"call for\" will be their own senses."
-    - sense: exhort
-      gloss: ["exhort", "exhorted", "exhorts", "exhorting"]
-      why: "(LXX sense, supplied.) To call on, urge, exhort (Romans 12:1; 1 Thessalonians 4:1); in Deuteronomy 13:6 of a brother or friend urging covertly to serve other gods (Ἐὰν δὲ παρακαλέσῃ σε). Chosen by word override."
-
 - lemma: "παρακρούομαι"
   senses:
     - sense: mislead
       gloss: ["mislead", "misled", "misleads", "misleading"]
       verb: ["mislead", "misled", "misled"]
       why: "(LXX, supplied.) To strike aside, mislead, cheat (Genesis 31:7 ὁ δὲ πατὴρ ὑμῶν παρεκρούσατό με). Middle, rendered active. \"Mislead\" because \"cheat\" is παραλογίζομαι's."
+
+- lemma: "παρακύπτω"
+  senses:
+    - sense: peer
+      gloss: ["peer", "peered", "peers", "peering"]
+      why: "To stoop to look, peer in or out (Genesis 26:8, Abimelech peered through the window; John 20:5, 11; James 1:25; 1 Peter 1:12)."
 
 - lemma: "παραλαλέω"
   senses:
@@ -712,17 +718,17 @@
       gloss: ["fraud", "frauds"]
       why: "(LXX, supplied.) False reasoning, deceit, the noun of παραλογίζομαι \"cheat\": τῷ τῆς κακοηθείας ψευδεῖ παραλογισμῷ παραλογισαμένων (Esther E:6; E:13). \"Fraud\"."
 
-- lemma: "παραλύω"
-  senses:
-    - sense: undo
-      gloss: ["undo", "undid", "undone", "undoes", "undoing"]
-      why: "(LXX sense, supplied.) To loose, undo, disable; in the New Testament the passive is \"paralyzed\". Genesis 4:15 ἑπτὰ ἐκδικούμενα παραλύσει, \"he will undo seven avenged [things]\"; the sense is disputed and noted."
-
 - lemma: "παράλυσις"
   senses:
     - sense: disablement
       gloss: ["disablement"]
       why: "(LXX, supplied.) A loosening, disabling, the noun of παραλύω \"undo\": of the sword, ἑτοίμη εἰς παράλυσιν (Ezekiel 21:10), \"ready for disablement\". Not \"undoing\", which is a form of παραλύω's gloss, nor \"paralysis\", the modern disease."
+
+- lemma: "παραλύω"
+  senses:
+    - sense: undo
+      gloss: ["undo", "undid", "undone", "undoes", "undoing"]
+      why: "(LXX sense, supplied.) To loose, undo, disable; in the New Testament the passive is \"paralyzed\". Genesis 4:15 ἑπτὰ ἐκδικούμενα παραλύσει, \"he will undo seven avenged [things]\"; the sense is disputed and noted."
 
 - lemma: "παραμένω"
   senses:
@@ -736,6 +742,13 @@
     - sense: encouragement
       gloss: ["encouragement", "encouragements"]
       why: "Speaking beside someone, encouragement, persuasion, comfort: παραμυθία μετόχους αἱμάτων ἀθῴων καταστήσασα (Esther E:5), the persuasion of friends; 1 Corinthians 14:3."
+
+- lemma: "παραναλίσκω"
+  senses:
+    - sense: consume-away
+      verb: ["consume away", "consumed away", "consumed away"]
+      gloss: ["consume away", "consumed away", "consumes away", "consuming away"]
+      why: "(LXX, supplied.) To use up, waste, destroy by spending (παρά + ἀναλίσκω \"consume\"): the people's cry in Numbers 17:12, ἐξανηλώμεθα, ἀπολώλαμεν, παρανηλώμεθα, \"we have been utterly consumed, we have perished, we have been consumed away\". \"Consume away\" keeps the root and keeps it apart from ἐξαναλίσκω \"utterly consume\"."
 
 - lemma: "παρανομέω"
   senses:
@@ -755,13 +768,6 @@
     - sense: lawbreaking
       gloss: ["lawbreaking"]
       why: "(LXX, supplied.) Contrary to law, transgressing the law (παρά + νόμος): ἄνδρες παράνομοι, the men who lead a city to other gods (Deuteronomy 13:13). \"Lawbreaking\" keeps it apart from ἄνομος and ἀνομία \"lawlessness\" (without law); compare παρανομέω, Acts 23:3."
-
-- lemma: "παραναλίσκω"
-  senses:
-    - sense: consume-away
-      verb: ["consume away", "consumed away", "consumed away"]
-      gloss: ["consume away", "consumed away", "consumes away", "consuming away"]
-      why: "(LXX, supplied.) To use up, waste, destroy by spending (παρά + ἀναλίσκω \"consume\"): the people's cry in Numbers 17:12, ἐξανηλώμεθα, ἀπολώλαμεν, παρανηλώμεθα, \"we have been utterly consumed, we have perished, we have been consumed away\". \"Consume away\" keeps the root and keeps it apart from ἐξαναλίσκω \"utterly consume\"."
 
 - lemma: "παρανόμως"
   senses:
@@ -860,12 +866,6 @@
       gloss: ["drift away", "drifted away", "drifts away", "drifting away"]
       why: "(LXX form supplied.) To flow past, slip away: Υἱέ, μὴ παραρυῇς (Proverbs 3:21); Hebrews 2:1 μήποτε παραρυῶμεν. Aorist passive in form, active in sense."
 
-- lemma: "παράρυμα"
-  senses:
-    - sense: side-hanging
-      gloss: ["side-hanging", "side-hangings"]
-      why: "(LXX, supplied.) A thing drawn along the side, a hanging or screen of cloth (παρά + ἐρύω \"draw\"): τὴν σκηνὴν καὶ τὰ παραρύματα (Exodus 35:11, in the list of the tabernacle's parts). \"Side-hanging\" because αὐλαία has \"curtain\", καταπέτασμα \"veil\", ἐπίσπαστρον \"screen\", ἱστίον \"sheet\", δέρρις \"skin-cloth\", κάλυμμα \"cover\" and κατακάλυμμα \"drape\" (first drafted \"drape\" here too; changed by the coordinator so the two Greek words do not share one English). Tabernacle term."
-
 - lemma: "παραρρίπτω"
   senses:
     - sense: cast-beside
@@ -873,23 +873,17 @@
       gloss: ["cast beside", "casts beside", "casting beside"]
       why: "(LXX, supplied.) To throw down beside, attach: Παράριψόν με ἐπὶ μίαν τῶν ἱερατειῶν σου, \"Cast me beside upon one of your priestly offices\", the plea of Eli's survivors (1 Kingdoms 2:36; Swete prints one ρ). Kept apart from ῥίπτω \"throw\"."
 
+- lemma: "παράρυμα"
+  senses:
+    - sense: side-hanging
+      gloss: ["side-hanging", "side-hangings"]
+      why: "(LXX, supplied.) A thing drawn along the side, a hanging or screen of cloth (παρά + ἐρύω \"draw\"): τὴν σκηνὴν καὶ τὰ παραρύματα (Exodus 35:11, in the list of the tabernacle's parts). \"Side-hanging\" because αὐλαία has \"curtain\", καταπέτασμα \"veil\", ἐπίσπαστρον \"screen\", ἱστίον \"sheet\", δέρρις \"skin-cloth\", κάλυμμα \"cover\" and κατακάλυμμα \"drape\" (first drafted \"drape\" here too; changed by the coordinator so the two Greek words do not share one English). Tabernacle term."
+
 - lemma: "παρασιωπάω"
   senses:
     - sense: keep-silent
       gloss: ["keep silent", "kept silent", "keeps silent", "keeping silent"]
       why: "(LXX, supplied.) To pass over in silence, keep silent (Genesis 24:21, the man was keeping silent to learn whether the Lord had prospered his way). Kept apart from σιωπάω, which may take \"be silent\"."
-
-- lemma: "παραθήκη"
-  senses:
-    - sense: trust
-      gloss: ["trust", "trusts"]
-      why: "What is set beside someone for keeping, a thing entrusted: ψεύσηται ... ἐν παραθήκῃ \"lie ... in trust\", τὴν παραθήκην ἥτις παρετέθη αὐτῷ \"the trust which was entrusted to him\" (Leviticus 6:2, 4); 2 Timothy 1:12, 14 in Nestle. \"Trust\" because παρακαταθήκη has \"deposit\"; the noun of παρατίθημι \"entrust\"."
-
-- lemma: "παράταξις"
-  senses:
-    - sense: array
-      gloss: ["array", "arrays"]
-      why: "(LXX, supplied.) A drawing up in line, battle array, and so the battle itself (Numbers 31:5 ἐνωπλισμένοι εἰς παράταξιν; 31:14, 21 τοῖς ἐρχομένοις ἐκ τῆς παρατάξεως τοῦ πολέμου; 31:27-28). The noun of παρατάσσω \"line up\"; \"array\" because πόλεμος has \"war\" and πολεμέω \"battle\"."
 
 - lemma: "παρασκευάζω"
   senses:
@@ -904,6 +898,12 @@
       dative: "to"
       gloss: ["compare", "compared", "compares", "comparing"]
       why: "(LXX, supplied.) To set beside and compare (παρά + συμβάλλω): παρασυνεβλήθη τοῖς κτήνεσιν τοῖς ἀνοήτοις (Psalm 48:13, 21), man in honor \"was compared to\" the senseless beasts. The dative is the thing compared with (\"to\"). Kept apart from ὁμοιόω \"make like\" and συμβάλλω \"assist\"."
+
+- lemma: "παράταξις"
+  senses:
+    - sense: array
+      gloss: ["array", "arrays"]
+      why: "(LXX, supplied.) A drawing up in line, battle array, and so the battle itself (Numbers 31:5 ἐνωπλισμένοι εἰς παράταξιν; 31:14, 21 τοῖς ἐρχομένοις ἐκ τῆς παρατάξεως τοῦ πολέμου; 31:27-28). The noun of παρατάσσω \"line up\"; \"array\" because πόλεμος has \"war\" and πολεμέω \"battle\"."
 
 - lemma: "παρατάσσω"
   senses:
@@ -1049,18 +1049,18 @@
       gloss: ["encampment", "encampments"]
       why: "A camp, a company in camp (Genesis 32:1-2, 7-8, 21; 33:8; Acts 21:34; Hebrews 13:11, 13 ἔξω τῆς παρεμβολῆς). \"Encampment\" because \"camp\" is σκηνόω's; the noun of παρεμβάλλω \"pitch camp\". Genesis 32:2 Παρεμβολαί is the place name given, which the Greek translates, so the English follows it: \"Encampments\"."
 
-- lemma: "παρέξ"
-  senses:
-    - sense: besides
-      gloss: ["besides"]
-      why: "(LXX, supplied.) With the genitive, besides, apart from: οὐκ ἔστιν παρὲξ σοῦ τοῦ ἀγχιστεῦσαι \"[there] is not besides you [one] of being next of kin\" (Ruth 4:4). \"Besides\" because πλήν has \"except\"."
-
 - lemma: "παρενοχλέω"
   senses:
     - sense: annoy
       dative: ""
       gloss: ["annoy", "annoyed", "annoys", "annoying"]
       why: "To trouble, annoy, harass (Acts 15:19 μὴ παρενοχλεῖν, with the dative): Samson told her the riddle, ὅτι παρενώχλησεν αὐτῷ (Judges 14:17), because she annoyed him. \"Annoy\" keeps it apart from ἐνοχλέω \"ail\" and ταράσσω \"trouble\"."
+
+- lemma: "παρέξ"
+  senses:
+    - sense: besides
+      gloss: ["besides"]
+      why: "(LXX, supplied.) With the genitive, besides, apart from: οὐκ ἔστιν παρὲξ σοῦ τοῦ ἀγχιστεῦσαι \"[there] is not besides you [one] of being next of kin\" (Ruth 4:4). \"Besides\" because πλήν has \"except\"."
 
 - lemma: "παρεξίστημι"
   senses:
@@ -1179,13 +1179,6 @@
       gloss: ["sojourn", "sojourned", "sojourns", "sojourning"]
       why: "To live as a foreigner, sojourn (Hebrews 11:9)."
 
-- lemma: "πάροικος"
-  senses:
-    - sense: sojourner
-      person: true
-      gloss: ["sojourner", "sojourners"]
-      why: "One living beside others as a foreigner without citizen's rights: a sojourner (Genesis 15:13, quoted in Acts 7:6; Ephesians 2:19; 1 Peter 2:11)."
-
 - lemma: "παροίκησις"
   senses:
     - sense: sojourning
@@ -1197,6 +1190,13 @@
     - sense: alien-residence
       gloss: ["alien residence", "alien residences"]
       why: "Residence as an alien, a sojourn abroad (Acts 13:17; 1 Peter 1:17): οἱ ἐλθόντες ἀπὸ τῆς αἰχμαλωσίας υἱοὶ τῆς παροικίας (2 Esdras 8:35, Ezra 8:35), the returned exiles. \"Alien residence\" because παροικέω has \"sojourn\", πάροικος \"sojourner\" and παροίκησις \"sojourning\"; it shares \"residence\" with κατοίκησις, unavoidably."
+
+- lemma: "πάροικος"
+  senses:
+    - sense: sojourner
+      person: true
+      gloss: ["sojourner", "sojourners"]
+      why: "One living beside others as a foreigner without citizen's rights: a sojourner (Genesis 15:13, quoted in Acts 7:6; Ephesians 2:19; 1 Peter 2:11)."
 
 - lemma: "παροιμία"
   senses:
@@ -1440,6 +1440,14 @@
       gloss: ["cessation"]
       why: "(LXX, supplied.) A stopping (παύω \"cease\"): καὶ παῦσιν παύσεται (Jeremiah 48:2), \"and cessation she will cease\", the cognate accusative. \"Cessation\" keeps it apart from παύω \"cease\" and κατάπαυσις \"rest\"."
 
+- lemma: "παύω"
+  senses:
+    - sense: cease
+      voice: active
+      genitive: "from"
+      gloss: ["cease", "ceased", "ceases", "ceasing"]
+      why: "Middle: to cease, stop (Genesis 18:33 ὡς ἐπαύσατο λαλῶν \"as he/she/it ceased speaking\"; Luke 5:4; Acts 5:42). Kept apart from καταπαύω \"rest\"."
+
 - lemma: "πάχνη"
   senses:
     - sense: hoarfrost
@@ -1451,14 +1459,6 @@
     - sense: thickness
       gloss: ["thickness", "thicknesses"]
       why: "(LXX, supplied.) Thickness, and so the thick, fat parts of a body (Numbers 24:8 τὰ πάχη αὐτῶν ἐκμυελιεῖ, \"he/she/it will strip of marrow their thicknesses\"). Kept literal; παχύς \"thick\" is its adjective."
-
-- lemma: "παύω"
-  senses:
-    - sense: cease
-      voice: active
-      genitive: "from"
-      gloss: ["cease", "ceased", "ceases", "ceasing"]
-      why: "Middle: to cease, stop (Genesis 18:33 ὡς ἐπαύσατο λαλῶν \"as he/she/it ceased speaking\"; Luke 5:4; Acts 5:42). Kept apart from καταπαύω \"rest\"."
 
 - lemma: "παχύνω"
   senses:
@@ -1474,17 +1474,17 @@
       gloss: ["thick", "thicker"]
       why: "(LXX, supplied.) Thick, stout, fat; the comparative with a genitive, Ἡ μικρότης μου παχυτέρα τῆς ὀσφύος τοῦ πατρός μου (3 Kingdoms 12:10; 12:24r), \"thicker than the loin of my father\". The adjective of παχύνω \"thicken\"; \"thick\" is shared with δασύς's sense thick, unavoidably, as the plain English."
 
-- lemma: "πέδη"
-  senses:
-    - sense: shackle
-      gloss: ["shackle", "shackles"]
-      why: "(LXX, supplied.) A fetter for the feet (πούς): David's dirge, οἱ πόδες σου οὐκ ἐν πέδαις, \"your feet not in shackles\" (2 Kingdoms 3:34); Mark 5:4; Luke 8:29. \"Shackle\" keeps it apart from the verb συμποδίζω \"fetter\" and δεσμός \"bond\"."
-
 - lemma: "πεδάω"
   senses:
     - sense: shackle
       gloss: ["shackle", "shackled", "shackles", "shackling"]
       why: "(LXX, supplied.) To bind with fetters, the verb of πέδη \"shackle\": ἐπέδησαν αὐτὸν ἐν πέδαις χαλκείαις (Judges 16:21). The verb takes the noun's English, as the Greek takes its root; συμποδίζω has \"fetter\"."
+
+- lemma: "πέδη"
+  senses:
+    - sense: shackle
+      gloss: ["shackle", "shackles"]
+      why: "(LXX, supplied.) A fetter for the feet (πούς): David's dirge, οἱ πόδες σου οὐκ ἐν πέδαις, \"your feet not in shackles\" (2 Kingdoms 3:34); Mark 5:4; Luke 8:29. \"Shackle\" keeps it apart from the verb συμποδίζω \"fetter\" and δεσμός \"bond\"."
 
 - lemma: "πεδινός"
   senses:
@@ -1597,18 +1597,18 @@
       gloss: ["pelican", "pelicans"]
       why: "(LXX, supplied.) The pelican, among the birds not to be eaten (Leviticus 11:18; Deuteronomy 14:17)."
 
-- lemma: "πελεκητός"
-  senses:
-    - sense: axe-hewn
-      gloss: ["axe-hewn"]
-      why: "(LXX, supplied.) Hewn with the axe (πέλεκυς): ξύλα πελεκητά, the timber Hiram's ship brought (3 Kingdoms 10:11-12); λίθων τορευτῶν καὶ πελεκητῶν (10:22). \"Axe-hewn\" because τμητός has \"hewn\"."
-
 - lemma: "πελεκάω"
   senses:
     - sense: hew
       verb: ["hew", "hewed", "hewn"]
       gloss: ["hew", "hewed", "hewn", "hews", "hewing"]
       why: "(LXX, supplied.) To shape with the axe (πέλεκυς), hew: ἐπελέκησαν οἱ υἱοὶ Σαλωμὼν καὶ οἱ υἱοὶ Χειράμ, the stones for the house (3 Kingdoms 5:18). Its negative adjective is ἀπελέκητος \"unhewn\". Near ἐκλατομέω \"hew out\" and τμητός \"hewn\": English has no second plain word for working stone with an axe."
+
+- lemma: "πελεκητός"
+  senses:
+    - sense: axe-hewn
+      gloss: ["axe-hewn"]
+      why: "(LXX, supplied.) Hewn with the axe (πέλεκυς): ξύλα πελεκητά, the timber Hiram's ship brought (3 Kingdoms 10:11-12); λίθων τορευτῶν καὶ πελεκητῶν (10:22). \"Axe-hewn\" because τμητός has \"hewn\"."
 
 - lemma: "πέλεκυς"
   senses:
@@ -1737,6 +1737,12 @@
       gloss: ["be poor", "was poor", "were poor", "is poor", "are poor", "been poor", "being poor"]
       why: "(LXX, supplied.) To be poor, toil for a living (Exodus 30:15 ὁ πενόμενος, \"the [one] being poor\", against ὁ πλουτῶν; 2 Corinthians 9:9 πένησιν, the adjective πένης). The verb form \"be poor\" leaves the adjective \"poor\" to πτωχός when it comes."
 
+- lemma: "πενταετής"
+  senses:
+    - sense: five-years-old
+      gloss: ["five years old"]
+      why: "(LXX, supplied.) Five years old: ἀπὸ πενταετοῦς ἕως εἴκοσι ἐτῶν, \"from five years old until twenty years\" (Leviticus 27:5-6). One adjective, rendered by the English phrase, as εἰκοσαετής."
+
 - lemma: "πεντάκις"
   senses:
     - sense: five-times
@@ -1766,12 +1772,6 @@
     - sense: fivefold
       gloss: ["fivefold"]
       why: "(LXX, supplied.) Five times over, fivefold (Genesis 43:34, Benjamin's portion was made great beyond the portions of all fivefold)."
-
-- lemma: "πενταετής"
-  senses:
-    - sense: five-years-old
-      gloss: ["five years old"]
-      why: "(LXX, supplied.) Five years old: ἀπὸ πενταετοῦς ἕως εἴκοσι ἐτῶν, \"from five years old until twenty years\" (Leviticus 27:5-6). One adjective, rendered by the English phrase, as εἰκοσαετής."
 
 - lemma: "πέντε"
   senses:
@@ -1960,26 +1960,6 @@
       gloss: ["accrue", "accrued", "accrues", "accruing"]
       why: "(LXX, supplied.) To come over and above, accrue to someone (περί + γίνομαι): κατὰ τὴν περιγενηθεῖσαν αὐτῷ σύνεσιν (1 Chronicles 28:19), the understanding that accrued to him. The aorist passive form is deponent, rendered active."
 
-- lemma: "περιδέω"
-  senses:
-    - sense: bind-around
-      verb: ["bind around", "bound around", "bound around"]
-      gloss: ["bind around", "bound around", "binds around", "binding around"]
-      why: "(LXX form supplied.) To tie round: περιέδησεν ζώνῃ ὀσφύας αὐτῶν (Job 12:18); John 11:44 περιεδέδετο."
-
-- lemma: "περίειμι"
-  senses:
-    - sense: survive
-      intransitive: true
-      gloss: ["survive", "survived", "survives", "surviving"]
-      why: "(LXX, supplied.) To be over and above, remain, survive (περί + εἰμί): πνεῦμα δὲ θεῖον τὸ περιόν μοι ἐν ῥινί (Job 27:3); ὅτι πολλή μοι βοήθεια περίεστιν (31:21). \"Survive\" because καταμένω has \"remain\" and περισσεύω \"be left over\"."
-
-- lemma: "περίζωμα"
-  senses:
-    - sense: apron
-      gloss: ["apron", "aprons"]
-      why: "(LXX, supplied.) Something girded around the waist, an apron or loincloth (Genesis 3:7). Not in the New Testament; ζώνη will take \"belt\"."
-
 - lemma: "περιδειπνέω"
   senses:
     - sense: give-funeral-meal
@@ -1994,6 +1974,20 @@
       gloss: ["armlet", "armlets"]
       why: "(LXX, supplied.) A band worn around the arm, an armlet (περί + δεξιός \"right [hand]\"): among the gold the people brought (Exodus 35:22). Kept apart from ψέλιον \"bracelet\", δακτύλιος \"ring\" and ἐνώτιον \"earring\". Tabernacle term."
 
+- lemma: "περιδέω"
+  senses:
+    - sense: bind-around
+      verb: ["bind around", "bound around", "bound around"]
+      gloss: ["bind around", "bound around", "binds around", "binding around"]
+      why: "(LXX form supplied.) To tie round: περιέδησεν ζώνῃ ὀσφύας αὐτῶν (Job 12:18); John 11:44 περιεδέδετο."
+
+- lemma: "περίειμι"
+  senses:
+    - sense: survive
+      intransitive: true
+      gloss: ["survive", "survived", "survives", "surviving"]
+      why: "(LXX, supplied.) To be over and above, remain, survive (περί + εἰμί): πνεῦμα δὲ θεῖον τὸ περιόν μοι ἐν ῥινί (Job 27:3); ὅτι πολλή μοι βοήθεια περίεστιν (31:21). \"Survive\" because καταμένω has \"remain\" and περισσεύω \"be left over\"."
+
 - lemma: "περιέρχομαι"
   senses:
     - sense: go-around
@@ -2006,6 +2000,12 @@
     - sense: encompass
       gloss: ["encompass", "encompassed", "encompasses", "encompassing"]
       why: "To hold around, surround, enclose: περιέσχον με συντριμμοὶ θανάτου (2 Kingdoms 22:5); Luke 5:9 θάμβος περιέσχεν αὐτόν. \"Encompass\" keeps it apart from κυκλόω. (LXX form supplied.)"
+
+- lemma: "περίζωμα"
+  senses:
+    - sense: apron
+      gloss: ["apron", "aprons"]
+      why: "(LXX, supplied.) Something girded around the waist, an apron or loincloth (Genesis 3:7). Not in the New Testament; ζώνη will take \"belt\"."
 
 - lemma: "περιζώννυμι"
   senses:
@@ -2033,50 +2033,6 @@
       gloss: ["station around", "stationed around", "stations around", "stationing around"]
       why: "(LXX, supplied.) Transitive (first aorist): to set people around a place: σὺ δὲ περίστησον αὐτῇ τοὺς μαχίμους κύκλῳ (Joshua 6:3), the fighters set round Jericho. \"Station\" for the causative, kept apart from the intransitive \"stand around\". Chosen by form row."
 
-- lemma: "περικάθαρμα"
-  senses:
-    - sense: offscouring
-      gloss: ["offscouring", "offscourings"]
-      why: "What is cleaned off all round, refuse, a scapegoat ransom: περικάθαρμα δικαίου ἄνομος (Proverbs 21:18); 1 Corinthians 4:13 ὡς περικαθάρματα τοῦ κόσμου. \"Offscouring\" as in English New Testaments."
-
-- lemma: "περικάθημαι"
-  senses:
-    - sense: sit-about
-      verb: ["sit about", "sat about", "sat about"]
-      gloss: ["sit about", "sat about", "sits about", "sitting about"]
-      why: "(LXX, supplied.) To sit around a city, beset it: ἰδοὺ αὐτοὶ περικάθηνται τὴν πόλιν (Judges 9:31). Deponent, rendered active. \"Sit about\" because περικαθίζω, its near twin (to sit down around), already has \"sit around\", and πολιορκέω \"besiege\"."
-
-- lemma: "περικείρω"
-  senses:
-    - sense: clip-around
-      verb: ["clip around", "clipped around", "clipped around"]
-      gloss: ["clip around", "clipped around", "clips around", "clipping around"]
-      why: "(LXX, supplied.) To shear all round (περί + κείρω \"shear\"), of hair cut at the temples: πάντα περικειρόμενον τὰ κατὰ πρόσωπον αὐτοῦ (Jeremiah 9:26), middle. Kept apart from κείρω \"shear\"."
-
-- lemma: "περιλαμβάνω"
-  senses:
-    - sense: embrace
-      gloss: ["embrace", "embraced", "embraces", "embracing"]
-      why: "(LXX, supplied.) To take in one's arms, embrace (Genesis 48:10, Israel kissed and embraced Joseph's sons). Kept apart from λαμβάνω \"take\" and its other compounds."
-
-- lemma: "περίλημψις"
-  senses:
-    - sense: embracing
-      gloss: ["embracing", "embracings"]
-      why: "(LXX, supplied.) An embrace, the noun of περιλαμβάνω \"embrace\": καιρὸς τοῦ μακρυνθῆναι ἀπὸ περιλήμψεως (Ecclesiastes 3:5). It shares the verb's -ing form, as ἐπιτίμησις \"rebuking\"."
-
-- lemma: "περίλοιπος"
-  senses:
-    - sense: residual
-      gloss: ["residual"]
-      why: "(LXX, supplied.) Left over, remaining (περί + λοιπός): ἐν τοῖς περιλοίποις σου ἑτοιμάσεις τὸ πρόσωπον αὐτῶν (Psalm 20:13), \"among your residual [ones]\"; unsure there whether persons or things are meant. \"Residual\" because λοιπός has \"remaining\", ἐπίλοιπος \"leftover\" and κατάλοιπος its own word. For the owner."
-
-- lemma: "περίλυπος"
-  senses:
-    - sense: deeply-grieved
-      gloss: ["deeply grieved"]
-      why: "Very sorrowful, deeply grieved (Matthew 26:38); from λύπη \"sorrow\"."
-
 - lemma: "περικαθαίρω"
   senses:
     - sense: purge-around
@@ -2091,6 +2047,19 @@
       gloss: ["cleanse around", "cleansed around", "cleanses around", "cleansing around"]
       why: "(LXX, supplied.) To cleanse all round, of a new tree's fruit: περικαθαριεῖτε τὴν ἀκαθαρσίαν αὐτοῦ (Leviticus 19:23), its fruit to be ἀπερικάθαρτος for three years and not eaten. From καθαρίζω \"cleanse\"; kept apart from περικαθαίρω \"purge around\". Its negative is ἀπερικάθαρτος."
 
+- lemma: "περικάθαρμα"
+  senses:
+    - sense: offscouring
+      gloss: ["offscouring", "offscourings"]
+      why: "What is cleaned off all round, refuse, a scapegoat ransom: περικάθαρμα δικαίου ἄνομος (Proverbs 21:18); 1 Corinthians 4:13 ὡς περικαθάρματα τοῦ κόσμου. \"Offscouring\" as in English New Testaments."
+
+- lemma: "περικάθημαι"
+  senses:
+    - sense: sit-about
+      verb: ["sit about", "sat about", "sat about"]
+      gloss: ["sit about", "sat about", "sits about", "sitting about"]
+      why: "(LXX, supplied.) To sit around a city, beset it: ἰδοὺ αὐτοὶ περικάθηνται τὴν πόλιν (Judges 9:31). Deponent, rendered active. \"Sit about\" because περικαθίζω, its near twin (to sit down around), already has \"sit around\", and πολιορκέω \"besiege\"."
+
 - lemma: "περικαθίζω"
   senses:
     - sense: sit-around
@@ -2103,6 +2072,13 @@
     - sense: cover-around
       gloss: ["cover around", "covered around", "covers around", "covering around"]
       why: "To cover all around (Mark 14:64-65; Luke 22:64; Hebrews 9:4, the ark περικεκαλυμμένην πάντοθεν χρυσίῳ): the oracle's stones περικεκαλυμμένα χρυσίῳ \"covered around with gold\" (Exodus 28:20). \"Cover around\" keeps it apart from καλύπτω \"cover\"."
+
+- lemma: "περικείρω"
+  senses:
+    - sense: clip-around
+      verb: ["clip around", "clipped around", "clipped around"]
+      gloss: ["clip around", "clipped around", "clips around", "clipping around"]
+      why: "(LXX, supplied.) To shear all round (περί + κείρω \"shear\"), of hair cut at the temples: πάντα περικειρόμενον τὰ κατὰ πρόσωπον αὐτοῦ (Jeremiah 9:26), middle. Kept apart from κείρω \"shear\"."
 
 - lemma: "περικεφαλαία"
   senses:
@@ -2130,6 +2106,30 @@
       genitive: ""
       gloss: ["all around"]
       why: "(LXX, supplied.) All around, round about on every side: the bells ἀνὰ μέσον τούτων περικύκλῳ \"between these all around\" (Exodus 28:33). Kept apart from κύκλῳ \"round about\". Its genitive takes no \"of\" (an improper preposition). περικύκλῳ ὑμῶν \"all around you\"."
+
+- lemma: "περιλαμβάνω"
+  senses:
+    - sense: embrace
+      gloss: ["embrace", "embraced", "embraces", "embracing"]
+      why: "(LXX, supplied.) To take in one's arms, embrace (Genesis 48:10, Israel kissed and embraced Joseph's sons). Kept apart from λαμβάνω \"take\" and its other compounds."
+
+- lemma: "περίλημψις"
+  senses:
+    - sense: embracing
+      gloss: ["embracing", "embracings"]
+      why: "(LXX, supplied.) An embrace, the noun of περιλαμβάνω \"embrace\": καιρὸς τοῦ μακρυνθῆναι ἀπὸ περιλήμψεως (Ecclesiastes 3:5). It shares the verb's -ing form, as ἐπιτίμησις \"rebuking\"."
+
+- lemma: "περίλοιπος"
+  senses:
+    - sense: residual
+      gloss: ["residual"]
+      why: "(LXX, supplied.) Left over, remaining (περί + λοιπός): ἐν τοῖς περιλοίποις σου ἑτοιμάσεις τὸ πρόσωπον αὐτῶν (Psalm 20:13), \"among your residual [ones]\"; unsure there whether persons or things are meant. \"Residual\" because λοιπός has \"remaining\", ἐπίλοιπος \"leftover\" and κατάλοιπος its own word. For the owner."
+
+- lemma: "περίλυπος"
+  senses:
+    - sense: deeply-grieved
+      gloss: ["deeply grieved"]
+      why: "Very sorrowful, deeply grieved (Matthew 26:38); from λύπη \"sorrow\"."
 
 - lemma: "περιμένω"
   senses:
@@ -3311,6 +3311,18 @@
       gloss: ["herbage"]
       why: "(LXX, supplied.) Grass, green growth: κερεῖς πόαν, καὶ σύναγε χόρτον ὀρινόν (Proverbs 27:25). \"Herbage\" because χόρτος has \"grass\" and βοτάνη \"vegetation\"."
 
+- lemma: "ποδήρης"
+  senses:
+    - sense: foot-length
+      gloss: ["foot-length"]
+      why: "Reaching to the feet (πούς), of a long garment (Revelation 1:13 ἐνδεδυμένον ποδήρη). In Exodus the high priest's τὸν ποδήρη χιτῶνα \"the foot-length tunic\" (28:4; 29:5) and ὑποδύτην ποδήρη \"foot-length undergarment\" (28:31); alone, ὁ ποδήρης (25:7) is the same garment. Use this English in every tabernacle chapter."
+
+- lemma: "ποδιστήρ"
+  senses:
+    - sense: footpiece
+      gloss: ["footpiece", "footpieces"]
+      why: "(LXX, supplied.) A temple vessel of bronze, καὶ τοὺς ποδιστῆρας καὶ τοὺς ἀναλημπτῆρας καὶ τοὺς λέβητας (2 Chronicles 4:16), listed with the cauldrons. The word is rare and its sense uncertain; \"footpiece\" follows its root (πούς \"foot\"). For the owner: unsure."
+
 - lemma: "ποθεινός"
   senses:
     - sense: longed-for
@@ -3329,18 +3341,6 @@
       verb: ["long for", "longed for", "longed for"]
       gloss: ["long for", "longed for", "longs for", "longing for"]
       why: "(LXX, supplied.) To long for, yearn after: τὴν ποθουμένην τοῖς πᾶσιν ἀνθρώποις εἰρήνην (Esther B:2), the peace longed for by all."
-
-- lemma: "ποδήρης"
-  senses:
-    - sense: foot-length
-      gloss: ["foot-length"]
-      why: "Reaching to the feet (πούς), of a long garment (Revelation 1:13 ἐνδεδυμένον ποδήρη). In Exodus the high priest's τὸν ποδήρη χιτῶνα \"the foot-length tunic\" (28:4; 29:5) and ὑποδύτην ποδήρη \"foot-length undergarment\" (28:31); alone, ὁ ποδήρης (25:7) is the same garment. Use this English in every tabernacle chapter."
-
-- lemma: "ποδιστήρ"
-  senses:
-    - sense: footpiece
-      gloss: ["footpiece", "footpieces"]
-      why: "(LXX, supplied.) A temple vessel of bronze, καὶ τοὺς ποδιστῆρας καὶ τοὺς ἀναλημπτῆρας καὶ τοὺς λέβητας (2 Chronicles 4:16), listed with the cauldrons. The word is rare and its sense uncertain; \"footpiece\" follows its root (πούς \"foot\"). For the owner: unsure."
 
 - lemma: "ποιέω"
   senses:
@@ -3498,11 +3498,30 @@
       gloss: ["war", "wars"]
       why: "War, battle (Genesis 14:2, 8, they made war; Matthew 24:6). \"War\" keeps it apart from μάχη \"quarrel\"."
 
+- lemma: "πολιά"
+  senses:
+    - sense: gray-hair
+      owner: person
+      gloss: ["gray hair", "gray hairs"]
+      why: "(LXX, supplied.) Grayness of hair, gray hair, old age (the noun of πολιός \"gray-haired\"): τοῦ διαθρέψαι τὴν πολιάν σου (Ruth 4:15)."
+
+- lemma: "πολιορκέω"
+  senses:
+    - sense: besiege
+      gloss: ["besiege", "besieged", "besieges", "besieging"]
+      why: "(LXX, supplied.) To besiege, hem in a city (πόλις + ἕρκος \"fence\"); of enemies pressing a people: ἀπὸ προσώπου τῶν πολιορκούντων αὐτούς, \"from [the] face of the [ones] besieging them\" (Judges 2:18)."
+
 - lemma: "πολιορκία"
   senses:
     - sense: siege
       gloss: ["siege", "sieges"]
       why: "(LXX, supplied.) A siege, being hemmed in: ἢ ὅταν ἔρχηται ὑμῖν θλῖψις καὶ πολιορκία (Proverbs 1:27). The noun behind ἐκπολιορκέω \"take by siege\"."
+
+- lemma: "πολιός"
+  senses:
+    - sense: gray-haired
+      gloss: ["gray-haired"]
+      why: "(LXX, supplied.) Gray, gray-haired, of an old person: ἀπὸ προσώπου πολιοῦ ἐξαναστήσῃ (Leviticus 19:32); the noun πολιά is gray hair (Genesis 42:38). \"Gray-haired\" because \"gray\" is φαιός's."
 
 - lemma: "πόλις"
   senses:
@@ -3517,25 +3536,6 @@
       dative: "by"
       gloss: ["live as citizen", "lived as citizen", "lives as citizen", "living as citizen"]
       why: "To be a citizen, live by a city's laws: δικαιοτάτοις δὲ πολιτευομένους νόμοις (Esther E:15), the Jews living by most righteous laws; Acts 23:1; Philippians 1:27."
-
-- lemma: "πολιά"
-  senses:
-    - sense: gray-hair
-      owner: person
-      gloss: ["gray hair", "gray hairs"]
-      why: "(LXX, supplied.) Grayness of hair, gray hair, old age (the noun of πολιός \"gray-haired\"): τοῦ διαθρέψαι τὴν πολιάν σου (Ruth 4:15)."
-
-- lemma: "πολιορκέω"
-  senses:
-    - sense: besiege
-      gloss: ["besiege", "besieged", "besieges", "besieging"]
-      why: "(LXX, supplied.) To besiege, hem in a city (πόλις + ἕρκος \"fence\"); of enemies pressing a people: ἀπὸ προσώπου τῶν πολιορκούντων αὐτούς, \"from [the] face of the [ones] besieging them\" (Judges 2:18)."
-
-- lemma: "πολιός"
-  senses:
-    - sense: gray-haired
-      gloss: ["gray-haired"]
-      why: "(LXX, supplied.) Gray, gray-haired, of an old person: ἀπὸ προσώπου πολιοῦ ἐξαναστήσῃ (Leviticus 19:32); the noun πολιά is gray hair (Genesis 42:38). \"Gray-haired\" because \"gray\" is φαιός's."
 
 - lemma: "πολίτης"
   senses:
@@ -3757,64 +3757,6 @@
       gloss: ["go", "goes", "went", "going", "gone"]
       why: "To go, travel; figuratively to live (Luke 1:6). Genesis 3:14 πορεύσῃ, \"you will go\"."
 
-- lemma: "πορνικός"
-  senses:
-    - sense: harlotlike
-      gloss: ["harlotlike"]
-      why: "(LXX, supplied.) Of a harlot (πόρνη \"harlot\"): εἶδος ἔχουσα πορνικόν (Proverbs 7:10)."
-
-- lemma: "πορνοκόπος"
-  senses:
-    - sense: whoremonger
-      person: true
-      gloss: ["whoremonger", "whoremongers"]
-      why: "(LXX, supplied.) One who frequents harlots: πᾶς γὰρ μέθυσος καὶ πορνοκόπος πτωχεύσει (Proverbs 23:21), beside the drunkard. From πόρνη \"harlot\"; \"whoremonger\", the English word for a man given to harlots, keeps it apart from πόρνη and from \"fornicator\", left for πόρνος. For the owner."
-
-- lemma: "πόρρω"
-  senses:
-    - sense: far
-      gloss: ["far"]
-      why: "Far, far away: καὶ ἠκούσθη ἡ κατασκευὴ αὐτῶν ἕως πόρρω (2 Chronicles 26:15), Uzziah's engines heard of far away; Matthew 15:8 πόρρω ἀπέχει ἀπ’ ἐμοῦ; Luke 14:32. \"Far\" keeps it apart from μακράν \"far off\" and πόρρωθεν. (LXX form supplied.)"
-
-- lemma: "πόρρωθεν"
-  senses:
-    - sense: from-far-away
-      gloss: ["from far away"]
-      why: "From far off (Hebrews 11:13; Luke 17:12): Ἐκ γῆς πόρρωθεν ἥκασιν (4 Kingdoms 20:14). \"From far away\" keeps it apart from μακρόθεν \"from afar\"."
-
-- lemma: "πορφυρίς"
-  senses:
-    - sense: purple-vestment
-      gloss: ["purple vestment", "purple vestments"]
-      why: "(LXX, supplied.) A purple garment (πορφύρα \"purple\"), the royal dress of the kings of Midian: τῶν ἱματίων καὶ πορφυρίδων τῶν ἐπὶ βασιλεῦσι Μαδιάμ (Judges 8:26). \"Vestment\" because ἱμάτιον is \"garment\" and στολή \"robe\"; \"purple\" is shared with its root πορφύρα."
-
-- lemma: "πορφυρίων"
-  senses:
-    - sense: swamphen
-      gloss: ["swamphen", "swamphens"]
-      why: "(LXX, supplied.) The purple water bird (πορφύρα \"purple\"), the swamphen, among the birds not to be eaten (Leviticus 11:18; Deuteronomy 14:18)."
-
-- lemma: "ποσάκις"
-  senses:
-    - sense: how-many-times
-      gloss: ["how many times"]
-      why: "How often, how many times: Ποσάκις ὁρκίζω σε (2 Chronicles 18:15), Ahab to Micaiah; Matthew 18:21; 23:37. Made from πόσος \"how many\". (LXX form supplied.)"
-
-- lemma: "ποσαπλῶς"
-  senses:
-    - sense: how-manifoldly
-      gloss: ["how manifoldly"]
-      why: "(LXX, supplied.) In how many ways, how many times over (πόσος \"how much\" + -πλοῦς \"-fold\"): ἐδίψησέν σοι ἡ ψυχή μου, ποσαπλῶς σοι ἡ σάρξ μου (Psalm 62:2)."
-
-- lemma: "πόσος"
-  senses:
-    - sense: how-many
-      gloss: ["how many"]
-      why: "How great, how many; with a plural, how many (Genesis 47:8 Πόσα ἔτη ἡμερῶν τῆς ζωῆς σου; Matthew 15:34; Luke 15:17). (LXX form supplied.)"
-    - sense: how-great
-      gloss: ["how great"]
-      why: "With a singular noun or alone in the singular, of size not number: ἀνάγγειλον δή μοι πόση τίς ἐστιν (Job 38:18), \"how great it is\"; Matthew 6:23 τὸ σκότος πόσον. \"How many\" is the plural sense."
-
 - lemma: "πόρευσις"
   senses:
     - sense: journey
@@ -3853,11 +3795,48 @@
       gloss: ["harlot", "harlots"]
       why: "A prostitute, harlot (Genesis 34:31, ὡσεὶ πόρνῃ, as with a harlot; 38:15; Matthew 21:31; Hebrews 11:31, Rahab). The literal layer keeps the traditional \"harlot\"."
 
+- lemma: "πορνικός"
+  senses:
+    - sense: harlotlike
+      gloss: ["harlotlike"]
+      why: "(LXX, supplied.) Of a harlot (πόρνη \"harlot\"): εἶδος ἔχουσα πορνικόν (Proverbs 7:10)."
+
+- lemma: "πορνοκόπος"
+  senses:
+    - sense: whoremonger
+      person: true
+      gloss: ["whoremonger", "whoremongers"]
+      why: "(LXX, supplied.) One who frequents harlots: πᾶς γὰρ μέθυσος καὶ πορνοκόπος πτωχεύσει (Proverbs 23:21), beside the drunkard. From πόρνη \"harlot\"; \"whoremonger\", the English word for a man given to harlots, keeps it apart from πόρνη and from \"fornicator\", left for πόρνος. For the owner."
+
+- lemma: "πόρρω"
+  senses:
+    - sense: far
+      gloss: ["far"]
+      why: "Far, far away: καὶ ἠκούσθη ἡ κατασκευὴ αὐτῶν ἕως πόρρω (2 Chronicles 26:15), Uzziah's engines heard of far away; Matthew 15:8 πόρρω ἀπέχει ἀπ’ ἐμοῦ; Luke 14:32. \"Far\" keeps it apart from μακράν \"far off\" and πόρρωθεν. (LXX form supplied.)"
+
+- lemma: "πόρρωθεν"
+  senses:
+    - sense: from-far-away
+      gloss: ["from far away"]
+      why: "From far off (Hebrews 11:13; Luke 17:12): Ἐκ γῆς πόρρωθεν ἥκασιν (4 Kingdoms 20:14). \"From far away\" keeps it apart from μακρόθεν \"from afar\"."
+
 - lemma: "πορφύρα"
   senses:
     - sense: purple
       gloss: ["purple"]
       why: "Purple, the dye of the murex shellfish, and yarn or cloth dyed with it (Luke 16:19; Mark 15:17, 20). In the tabernacle and priestly chapters it is named with ὑάκινθος \"blue\", κόκκινος \"scarlet\" and βύσσος \"fine linen\" (Exodus 25:4; 26:1; 28:5, 8, 15, 33), used as a noun: \"the purple\", \"of purple\". Use this English in every tabernacle chapter."
+
+- lemma: "πορφυρίς"
+  senses:
+    - sense: purple-vestment
+      gloss: ["purple vestment", "purple vestments"]
+      why: "(LXX, supplied.) A purple garment (πορφύρα \"purple\"), the royal dress of the kings of Midian: τῶν ἱματίων καὶ πορφυρίδων τῶν ἐπὶ βασιλεῦσι Μαδιάμ (Judges 8:26). \"Vestment\" because ἱμάτιον is \"garment\" and στολή \"robe\"; \"purple\" is shared with its root πορφύρα."
+
+- lemma: "πορφυρίων"
+  senses:
+    - sense: swamphen
+      gloss: ["swamphen", "swamphens"]
+      why: "(LXX, supplied.) The purple water bird (πορφύρα \"purple\"), the swamphen, among the birds not to be eaten (Leviticus 11:18; Deuteronomy 14:18)."
 
 - lemma: "πορφυροῦς"
   senses:
@@ -3865,11 +3844,32 @@
       gloss: ["purple"]
       why: "Purple, of purple (πορφύρα): ἱμάτιον πορφυροῦν, a purple cloth over the laver (Numbers 4:14); John 19:2, 5 τὸ πορφυροῦν ἱμάτιον. It shares \"purple\" with the noun πορφύρα, its own root; ὁλοπόρφυρος is \"all-purple\"."
 
+- lemma: "ποσάκις"
+  senses:
+    - sense: how-many-times
+      gloss: ["how many times"]
+      why: "How often, how many times: Ποσάκις ὁρκίζω σε (2 Chronicles 18:15), Ahab to Micaiah; Matthew 18:21; 23:37. Made from πόσος \"how many\". (LXX form supplied.)"
+
+- lemma: "ποσαπλῶς"
+  senses:
+    - sense: how-manifoldly
+      gloss: ["how manifoldly"]
+      why: "(LXX, supplied.) In how many ways, how many times over (πόσος \"how much\" + -πλοῦς \"-fold\"): ἐδίψησέν σοι ἡ ψυχή μου, ποσαπλῶς σοι ἡ σάρξ μου (Psalm 62:2)."
+
 - lemma: "πόσις"
   senses:
     - sense: drinking
       gloss: ["drinking", "drinkings"]
       why: "(LXX form supplied.) Drinking, drink, the noun of πίνω beside βρῶσις \"eating\": τὴν βρῶσιν ὑμῶν καὶ τὴν πόσιν ὑμῶν (Daniel 1:10); John 6:55; Romans 14:17; Colossians 2:16. \"Drinking\" pairs it with βρῶσις \"eating\"; it shares the word with πότος's second sense, unavoidably (ποτόν has \"drink\", πόμα \"draught\")."
+
+- lemma: "πόσος"
+  senses:
+    - sense: how-many
+      gloss: ["how many"]
+      why: "How great, how many; with a plural, how many (Genesis 47:8 Πόσα ἔτη ἡμερῶν τῆς ζωῆς σου; Matthew 15:34; Luke 15:17). (LXX form supplied.)"
+    - sense: how-great
+      gloss: ["how great"]
+      why: "With a singular noun or alone in the singular, of size not number: ἀνάγγειλον δή μοι πόση τίς ἐστιν (Job 38:18), \"how great it is\"; Matthew 6:23 τὸ σκότος πόσον. \"How many\" is the plural sense."
 
 - lemma: "ποταμός"
   senses:
@@ -3882,6 +3882,12 @@
     - sense: ever
       gloss: ["ever"]
       why: "Enclitic \"at some time, ever\". After μή (Genesis 3:22, printed as two words in Swete) it is \"lest ... ever\". The past \"once, formerly\" (Ephesians 2:2) becomes its own sense."
+
+- lemma: "πότε"
+  senses:
+    - sense: when
+      gloss: ["when"]
+      why: "Interrogative, when? at what time? (Genesis 30:30, Jacob: πότε ποιήσω κἀγὼ ἐμαυτῷ οἶκον; Matthew 24:3; Luke 21:7). The English \"when\" is shared with the relative ὅτε; the question mark and the Greek show which stands."
 
 - lemma: "πότερον"
   senses:
@@ -3931,12 +3937,6 @@
     - sense: drinking
       gloss: ["drinking"]
       why: "The act of drinking, water to drink, of a plant: ὑψωθήσεται βούτομον ἄνευ πότου; (Job 8:11, beside ἄνευ ὕδατος), where no feast is meant. Shares \"drinking\" with πίνω's -ing form unavoidably; \"drink\" is ποτόν's. Chosen by word override."
-
-- lemma: "πότε"
-  senses:
-    - sense: when
-      gloss: ["when"]
-      why: "Interrogative, when? at what time? (Genesis 30:30, Jacob: πότε ποιήσω κἀγὼ ἐμαυτῷ οἶκον; Matthew 24:3; Luke 21:7). The English \"when\" is shared with the relative ὅτε; the question mark and the Greek show which stands."
 
 - lemma: "ποῦ"
   senses:
@@ -3999,6 +3999,13 @@
       gloss: ["leek-green"]
       why: "(LXX, supplied.) Leek-green, the color of a leek (πράσον); ὁ λίθος ὁ πράσινος (Genesis 2:12), a green stone named with gold and ἄνθραξ among the treasures of Havilah."
 
+- lemma: "πρᾶσις"
+  senses:
+    - sense: sale
+      owner: person
+      gloss: ["sale", "sales"]
+      why: "(LXX, supplied.) Selling, a sale (Genesis 42:1 ἐστὶν πρᾶσις ἐν Αἰγύπτῳ, grain on sale in Egypt). From πιπράσκω."
+
 - lemma: "πράσον"
   senses:
     - sense: leek
@@ -4035,13 +4042,6 @@
     - sense: meekness
       gloss: ["meekness"]
       why: "Meekness, gentleness: God μετέβαλεν ... τὸ πνεῦμα τοῦ βασιλέως εἰς πραΰτητα, changed the king's spirit to meekness (Esther D.8; Swete prints πραύτητα); Galatians 5:23; Colossians 3:12; James 1:21. The noun of πραΰς (Matthew 5:5, 11:29)."
-
-- lemma: "πρᾶσις"
-  senses:
-    - sense: sale
-      owner: person
-      gloss: ["sale", "sales"]
-      why: "(LXX, supplied.) Selling, a sale (Genesis 42:1 ἐστὶν πρᾶσις ἐν Αἰγύπτῳ, grain on sale in Egypt). From πιπράσκω."
 
 - lemma: "πρέπω"
   senses:
@@ -4187,6 +4187,12 @@
       gloss: ["sheep"]
       why: "Sheep (Genesis 4:2; John 10). The English plural is the same word."
 
+- lemma: "προβιβάζω"
+  senses:
+    - sense: prompt
+      gloss: ["prompt", "prompted", "prompts", "prompting"]
+      why: "(LXX, supplied.) To lead forward, put forward, and so to teach or urge on (Exodus 35:34 καὶ προβιβάσαι γε ἔδωκεν αὐτῷ ἐν τῇ διανοίᾳ, of Bezalel and Oholiab, to teach others; Matthew 14:8 προβιβασθεῖσα ὑπὸ τῆς μητρὸς αὐτῆς). \"Prompt\" fits both; συμβιβάζω has \"instruct\", and \"teach\" is left for διδάσκω."
+
 - lemma: "προβλέπω"
   senses:
     - sense: see-beforehand
@@ -4206,12 +4212,6 @@
       person: true
       gloss: ["forefather", "forefathers"]
       why: "One born before, an ancestor, forebear (πρό + γίνομαι): ἐκ πάντων τῶν προγόνων αὐτῶν (Esther C:16); τοῖς προγόνοις ἡμῶν (E:16); 1 Timothy 5:4; 2 Timothy 1:3. \"Forefather\" keeps it apart from πατήρ \"father\"."
-
-- lemma: "προβιβάζω"
-  senses:
-    - sense: prompt
-      gloss: ["prompt", "prompted", "prompts", "prompting"]
-      why: "(LXX, supplied.) To lead forward, put forward, and so to teach or urge on (Exodus 35:34 καὶ προβιβάσαι γε ἔδωκεν αὐτῷ ἐν τῇ διανοίᾳ, of Bezalel and Oholiab, to teach others; Matthew 14:8 προβιβασθεῖσα ὑπὸ τῆς μητρὸς αὐτῆς). \"Prompt\" fits both; συμβιβάζω has \"instruct\", and \"teach\" is left for διδάσκω."
 
 - lemma: "προδίδωμι"
   senses:
@@ -4261,18 +4261,6 @@
       plural: "settings forth"
       why: "A setting forth, the noun of προτίθημι \"set forth\": οἱ ἄρτοι τῆς προθέσεως \"the loaves of the setting forth\", the bread set out before the Lord (Exodus 39:36; 40:4 προθήσεις τὴν πρόθεσιν αὐτῆς, 23; Matthew 12:4; Hebrews 9:2). The sense \"purpose\" (Romans 8:28; Ephesians 1:11) will be its own sense. Tabernacle term."
 
-- lemma: "προθύμως"
-  senses:
-    - sense: eagerly
-      gloss: ["eagerly"]
-      why: "(LXX form supplied.) Readily, with a ready mind (πρόθυμος \"willing\"): οἱ Λευεῖται προθύμως ἥγνισαν (2 Chronicles 29:34); 1 Peter 5:2."
-
-- lemma: "πρόθυμος"
-  senses:
-    - sense: eager
-      gloss: ["eager"]
-      why: "Ready, willing, eager (Matthew 26:41; Mark 14:38): καὶ πᾶς πρόθυμος ἐν σοφίᾳ (1 Chronicles 28:21). \"Eager\", since ἑκών has \"willing\"; its verb προθυμέομαι is \"be eager\"."
-
 - lemma: "προθυμέομαι"
   senses:
     - sense: be-eager
@@ -4280,6 +4268,18 @@
       verb: ["be eager", "was eager", "been eager"]
       gloss: ["be eager", "is eager", "are eager", "was eager", "were eager", "been eager", "being eager"]
       why: "(LXX, supplied.) To be eager, give willingly (πρόθυμος): καὶ προεθύμησαν ἄρχοντες πατριῶν (1 Chronicles 29:6), ὅτι ἐν καρδίᾳ πλήρει προεθυμήθησαν τῷ κυρίῳ (29:9), of the freewill gifts for the temple. Middle and passive forms are deponent, rendered active."
+
+- lemma: "πρόθυμος"
+  senses:
+    - sense: eager
+      gloss: ["eager"]
+      why: "Ready, willing, eager (Matthew 26:41; Mark 14:38): καὶ πᾶς πρόθυμος ἐν σοφίᾳ (1 Chronicles 28:21). \"Eager\", since ἑκών has \"willing\"; its verb προθυμέομαι is \"be eager\"."
+
+- lemma: "προθύμως"
+  senses:
+    - sense: eagerly
+      gloss: ["eagerly"]
+      why: "(LXX form supplied.) Readily, with a ready mind (πρόθυμος \"willing\"): οἱ Λευεῖται προθύμως ἥγνισαν (2 Chronicles 29:34); 1 Peter 5:2."
 
 - lemma: "πρόθυρον"
   senses:
@@ -4300,13 +4300,6 @@
       gloss: ["early"]
       why: "Early, of the rain of the first season (Deuteronomy 11:14, τὸν ὑετὸν ... πρόιμον καὶ ὄψιμον, Swete printing πρόιμον; James 5:7, πρόϊμον καὶ ὄψιμον). Paired with ὄψιμος \"late\". The adverb πρωίθεν is also \"early\" (from early on); an adjective and an adverb, not confused in use."
 
-- lemma: "προκαταλαμβάνω"
-  senses:
-    - sense: overtake-first
-      verb: ["overtake first", "overtook first", "overtaken first"]
-      gloss: ["overtake first", "overtook first", "overtaken first", "overtakes first", "overtaking first"]
-      why: "(LXX, supplied.) To seize beforehand, be first to take (πρό + καταλαμβάνω \"overtake\"), of a city: Ὃς ἐὰν πατάξῃ τὴν πόλιν ... καὶ προκαταλάβηται αὐτήν (Judges 1:12-13). The gloss keeps the simple verb's \"overtake\" and adds the πρό."
-
 - lemma: "προΐστημι"
   senses:
     - sense: preside-over
@@ -4319,6 +4312,13 @@
       verb: ["stand before", "stood before", "stood before"]
       gloss: ["stand before", "stood before", "stands before", "standing before"]
       why: "(LXX, supplied.) The intransitive aorist in its plain local sense, to stand before, put oneself forward before someone: ἐν ταῖς ἁμαρτίαις σου προέστης μου (Isaiah 43:24), Israel standing before God in its sins, not presiding over him. The genitive is the one stood before."
+
+- lemma: "προκαταλαμβάνω"
+  senses:
+    - sense: overtake-first
+      verb: ["overtake first", "overtook first", "overtaken first"]
+      gloss: ["overtake first", "overtook first", "overtaken first", "overtakes first", "overtaking first"]
+      why: "(LXX, supplied.) To seize beforehand, be first to take (πρό + καταλαμβάνω \"overtake\"), of a city: Ὃς ἐὰν πατάξῃ τὴν πόλιν ... καὶ προκαταλάβηται αὐτήν (Judges 1:12-13). The gloss keeps the simple verb's \"overtake\" and adds the πρό."
 
 - lemma: "πρόκειμαι"
   senses:
@@ -4452,6 +4452,13 @@
       gloss: ["prosabbaton", "prosabbata"]
       why: "The day before the sabbaton (πρό + σάββατον): εἰς τὴν ἡμέραν τοῦ προσαββάτου (Psalm 92:1, title); Mark 15:42 ὅ ἐστιν προσάββατον. Formed in Greek from σάββατον \"sabbaton\", so it is rendered like it: the English keeps the whole Greek word, transliterated by the #182 scheme, lowercase: prosabbaton, plural prosabbata, the Greek plural, which keeps the link with σάββατον. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; 2026-12-03, #215). (LXX form supplied.)"
 
+- lemma: "προσαγορεύω"
+  senses:
+    - sense: address
+      dative: "to"
+      gloss: ["address", "addressed", "addresses", "addressing"]
+      why: "To speak to, greet, address (Deuteronomy 23:6 οὐ προσαγορεύσεις εἰρηνικὰ αὐτοῖς, \"you will not address peaceable [things] to them\", the Ammonite and Moabite; Hebrews 5:10, προσαγορευθεὶς ὑπὸ τοῦ θεοῦ, named). \"Address\" keeps it apart from ἀσπάζομαι \"greet\" and λαλέω \"speak\". (LXX form supplied.)"
+
 - lemma: "προσάγω"
   senses:
     - sense: bring-near
@@ -4462,13 +4469,6 @@
       verb: ["come near", "came near", "come near"]
       gloss: ["come near", "came near", "comes near", "coming near"]
       why: "(LXX, supplied.) Intransitive, with no object: to come near, approach (Exodus 3:4, ὅτι προσάγει ἰδεῖν, Moses coming near to see the bush). \"Come near\" keeps it apart from ἐγγίζω \"draw near\" and προσέρχομαι \"approach\". Chosen by the form row."
-
-- lemma: "προσαγορεύω"
-  senses:
-    - sense: address
-      dative: "to"
-      gloss: ["address", "addressed", "addresses", "addressing"]
-      why: "To speak to, greet, address (Deuteronomy 23:6 οὐ προσαγορεύσεις εἰρηνικὰ αὐτοῖς, \"you will not address peaceable [things] to them\", the Ammonite and Moabite; Hebrews 5:10, προσαγορευθεὶς ὑπὸ τοῦ θεοῦ, named). \"Address\" keeps it apart from ἀσπάζομαι \"greet\" and λαλέω \"speak\". (LXX form supplied.)"
 
 - lemma: "προσαιτέω"
   senses:
@@ -4490,6 +4490,14 @@
     - sense: climb
       gloss: ["climb", "climbs"]
       why: "(LXX, supplied.) A going up toward, a climb (προσαναβαίνω \"climb up\"): ἀπέναντι τῆς προσαναβάσεως Ἀκραβείν (Joshua 15:3), where Numbers 34:4 has ἀνάβασιν \"ascent\". \"Climb\" keeps it apart from ἀνάβασις \"ascent\"."
+
+- lemma: "προσαποθνῄσκω"
+  senses:
+    - sense: die-besides
+      verb: ["die besides", "died besides", "died besides"]
+      intransitive: true
+      gloss: ["die besides", "died besides", "dies besides", "dying besides"]
+      why: "(LXX, supplied.) To die as well, die in addition (Exodus 21:29, the owner of a known goring bull καὶ ὁ κύριος αὐτοῦ προσαποθανεῖται). Kept apart from ἀποθνῄσκω \"die\" by the added word."
 
 - lemma: "προσβάλλω"
   senses:
@@ -4517,14 +4525,6 @@
       verb: ["come to be besides", "came to be besides", "come to be besides"]
       gloss: ["come to be besides", "came to be besides", "comes to be besides", "coming to be besides"]
       why: "(LXX, supplied.) To come to be in addition, join oneself to a people (Numbers 15:14 ἐὰν δὲ προσήλυτος ἐν ὑμῖν προσγένηται ἐν τῇ γῇ ὑμῶν, of the proselyte added to Israel). γίνομαι \"come to be\" with πρός \"besides\", as προσδίδωμι is \"give besides\"."
-
-- lemma: "προσαποθνῄσκω"
-  senses:
-    - sense: die-besides
-      verb: ["die besides", "died besides", "died besides"]
-      intransitive: true
-      gloss: ["die besides", "died besides", "dies besides", "dying besides"]
-      why: "(LXX, supplied.) To die as well, die in addition (Exodus 21:29, the owner of a known goring bull καὶ ὁ κύριος αὐτοῦ προσαποθανεῖται). Kept apart from ἀποθνῄσκω \"die\" by the added word."
 
 - lemma: "προσγράφω"
   senses:
@@ -4555,12 +4555,6 @@
       gloss: ["expect", "expected", "expects", "expecting"]
       why: "To wait for, look forward to: Naomi's μὴ αὐτοὺς προσδέξεσθε ἕως οὗ ἁδρυνθῶσιν; \"will you expect them until they grow up?\" (Ruth 1:13); Luke 2:25, 38; 12:36; Mark 15:43. \"Expect\" because περιμένω has \"wait for\" and προσδοκάω \"await\". Chosen by override."
 
-- lemma: "προσεγγίζω"
-  senses:
-    - sense: approach
-      gloss: ["approach", "approached", "approaches", "approaching"]
-      why: "(LXX, supplied.) To come near to, approach (Genesis 33:6-7, the maidservants, Leah and Rachel approached and bowed down; Mark 2:4 in some texts). Kept apart from ἐγγίζω \"draw near\"."
-
 - lemma: "προσδίδωμι"
   senses:
     - sense: give-besides
@@ -4579,6 +4573,12 @@
     - sense: expectation
       gloss: ["expectation", "expectations"]
       why: "(LXX form supplied.) Expectation, waiting (Genesis 49:10 καὶ αὐτὸς προσδοκία ἐθνῶν; Luke 21:26; Acts 12:11)."
+
+- lemma: "προσεγγίζω"
+  senses:
+    - sense: approach
+      gloss: ["approach", "approached", "approaches", "approaching"]
+      why: "(LXX, supplied.) To come near to, approach (Genesis 33:6-7, the maidservants, Leah and Rachel approached and bowed down; Mark 2:4 in some texts). Kept apart from ἐγγίζω \"draw near\"."
 
 - lemma: "προσεῖδον"
   senses:
@@ -4836,6 +4836,12 @@
       gloss: ["grow foul", "grew foul", "grown foul", "grows foul", "growing foul"]
       why: "(LXX, supplied.) To give off a stench (πρός + ὄζω \"stink\"): προσώζεσαν καὶ ἐσάπησαν οἱ μώλωπές μου (Psalm 37:6), the stripes stinking and rotting. \"Grow foul\" keeps it apart from ὄζω \"stink\" and ἐπόζω \"reek\". Unsure: the lemma is read from the form alone (an imperfect with the -εσαν ending)."
 
+- lemma: "προσοίγω"
+  senses:
+    - sense: close
+      gloss: ["close", "closed", "closes", "closing"]
+      why: "(LXX, supplied.) To shut to, close (Genesis 19:6 τὴν θύραν προσέῳξεν ὀπίσω αὐτοῦ). Kept apart from κλείω \"shut\" and ἀποκλείω \"shut off\"."
+
 - lemma: "προσοχθίζω"
   senses:
     - sense: be-vexed
@@ -4853,12 +4859,6 @@
       dative: "with"
       gloss: ["vexation", "vexations"]
       why: "(LXX, supplied.) A thing that vexes, an object of disgust; the noun of προσοχθίζω \"be vexed\" (Deuteronomy 7:26, προσοχθίσματι προσοχθιεῖς, \"with vexation you will be vexed\", the noun beside its verb)."
-
-- lemma: "προσοίγω"
-  senses:
-    - sense: close
-      gloss: ["close", "closed", "closes", "closing"]
-      why: "(LXX, supplied.) To shut to, close (Genesis 19:6 τὴν θύραν προσέῳξεν ὀπίσω αὐτοῦ). Kept apart from κλείω \"shut\" and ἀποκλείω \"shut off\"."
 
 - lemma: "πρόσοψις"
   senses:
@@ -5121,12 +5121,6 @@
       gloss: ["prophecy", "prophecies"]
       why: "The word of a prophet (προφήτης), prophecy: Asa heard τοὺς λόγους τούτους καὶ τὴν προφητείαν Ἀδὰδ τοῦ προφήτου (2 Chronicles 15:8); Matthew 13:14; 1 Corinthians 13:2; Revelation 1:3."
 
-- lemma: "προφθάνω"
-  senses:
-    - sense: anticipate
-      gloss: ["anticipate", "anticipated", "anticipates", "anticipating"]
-      why: "To come before, be beforehand with someone (Matthew 17:25 προέφθασεν αὐτὸν ὁ Ἰησοῦς): προέφθασεν τὸν Ἰωναθάν (1 Kingdoms 20:25), Saul taking his place before Jonathan. \"Anticipate\" in its old sense, to get ahead of. (LXX form supplied.)"
-
 - lemma: "προφητεύω"
   senses:
     - sense: prophesy
@@ -5149,6 +5143,12 @@
       person: true
       gloss: ["prophetess", "prophetesses"]
       why: "A prophetess (Exodus 15:20, Miriam; Luke 2:36, Anna; Revelation 2:20). The feminine of προφήτης \"prophet\"."
+
+- lemma: "προφθάνω"
+  senses:
+    - sense: anticipate
+      gloss: ["anticipate", "anticipated", "anticipates", "anticipating"]
+      why: "To come before, be beforehand with someone (Matthew 17:25 προέφθασεν αὐτὸν ὁ Ἰησοῦς): προέφθασεν τὸν Ἰωναθάν (1 Kingdoms 20:25), Saul taking his place before Jonathan. \"Anticipate\" in its old sense, to get ahead of. (LXX form supplied.)"
 
 - lemma: "προφυλακή"
   senses:
@@ -5410,11 +5410,24 @@
       gloss: ["lashless"]
       why: "(LXX, supplied.) Having lost the eyelashes, with diseased, bare eyelids: πτίλος τοὺς ὀφθαλμούς \"lashless the eyes\", an accusative of respect (Leviticus 21:20)."
 
+- lemma: "πτοέω"
+  senses:
+    - sense: terrify
+      gloss: ["terrify", "terrified", "terrifies", "terrifying"]
+      why: "To scare, terrify; the passive, to be terrified (Exodus 19:16, ἐπτοήθη πᾶς ὁ λαός at Sinai; Luke 21:9; 24:37). Kept apart from φοβέω \"fear\". (LXX form supplied.)"
+
 - lemma: "πτόησις"
   senses:
     - sense: alarm
       gloss: ["alarm", "alarms"]
       why: "(LXX form supplied.) Fluttering fear, alarm: καὶ οὐ φοβηθήσῃ πτόησιν ἐπελθοῦσαν (Proverbs 3:25; 1 Peter 3:6 μὴ φοβούμεναι μηδεμίαν πτόησιν). \"Alarm\" because φόβος has \"fear\"."
+
+- lemma: "Πτολεμαῖος"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Ptolemaios"]
+      why: "Greek Πτολεμαῖος (Esther 10:3k), transliterated by the #182 scheme: Ptolemaios."
 
 - lemma: "πτύελον"
   senses:
@@ -5434,6 +5447,14 @@
       gloss: ["panel", "panels"]
       why: "(LXX, supplied.) A fold, a leaf of a folding door: δύο πτυχαὶ καὶ ἡ θύρα ἡ μία (3 Kingdoms 6:34). \"Panel\" because \"leaf\" is φύλλον's and \"fold\" μάνδρα's."
 
+- lemma: "πτύω"
+  senses:
+    - sense: spit
+      intransitive: true
+      verb: ["spit", "spat", "spat"]
+      gloss: ["spit", "spat", "spits", "spitting"]
+      why: "(LXX, supplied.) To spit: Εἰ ὁ πατὴρ αὐτῆς πτύων ἐνέπτυσεν εἰς τὸ πρόσωπον αὐτῆς (Numbers 12:14), the participle doubling the verb ἐμπτύω \"spit on\"; Mark 7:33; 8:23; John 9:6."
+
 - lemma: "πτῶμα"
   senses:
     - sense: corpse
@@ -5448,27 +5469,6 @@
     - sense: falling
       gloss: ["falling"]
       why: "(LXX, supplied.) A fall, a falling, and so a calamity (Exodus 30:12 οὐκ ἔσται ἐν αὐτοῖς πτῶσις, no fall among them when they are counted; Luke 2:34 εἰς πτῶσιν καὶ ἀνάστασιν; Matthew 7:27). \"Falling\" keeps the noun apart from the verb πίπτω \"fall\"."
-
-- lemma: "πτοέω"
-  senses:
-    - sense: terrify
-      gloss: ["terrify", "terrified", "terrifies", "terrifying"]
-      why: "To scare, terrify; the passive, to be terrified (Exodus 19:16, ἐπτοήθη πᾶς ὁ λαός at Sinai; Luke 21:9; 24:37). Kept apart from φοβέω \"fear\". (LXX form supplied.)"
-
-- lemma: "Πτολεμαῖος"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Ptolemaios"]
-      why: "Greek Πτολεμαῖος (Esther 10:3k), transliterated by the #182 scheme: Ptolemaios."
-
-- lemma: "πτύω"
-  senses:
-    - sense: spit
-      intransitive: true
-      verb: ["spit", "spat", "spat"]
-      gloss: ["spit", "spat", "spits", "spitting"]
-      why: "(LXX, supplied.) To spit: Εἰ ὁ πατὴρ αὐτῆς πτύων ἐνέπτυσεν εἰς τὸ πρόσωπον αὐτῆς (Numbers 12:14), the participle doubling the verb ἐμπτύω \"spit on\"; Mark 7:33; 8:23; John 9:6."
 
 - lemma: "πτωχεία"
   senses:
@@ -5650,6 +5650,12 @@
       gloss: ["turn red", "turned red", "turns red", "turning red"]
       why: "(LXX, supplied.) To be reddish, show red (πυρρός \"red\"), of a mark on skin or garment: λευκαίνουσα ἢ πυρρίζουσα (Leviticus 13:19, 42-43, 49; Matthew 16:2-3 of the sky)."
 
+- lemma: "πυρρός"
+  senses:
+    - sense: red
+      gloss: ["red"]
+      why: "Fire-colored, red (Genesis 25:30, the red stew that gives Esau the name Edom; Revelation 6:4; 12:3). When ἐρυθρός (the Red Sea) comes, it will need its own English or a decision by the owner to share \"red\"."
+
 - lemma: "πυρσεύω"
   senses:
     - sense: flash
@@ -5711,12 +5717,6 @@
     - sense: how
       gloss: ["how"]
       why: "The interrogative \"how?\" (Genesis 39:9 πῶς ποιήσω τὸ ῥῆμα τὸ πονηρὸν τοῦτο; Matthew 7:4; Luke 1:34)."
-
-- lemma: "πυρρός"
-  senses:
-    - sense: red
-      gloss: ["red"]
-      why: "Fire-colored, red (Genesis 25:30, the red stew that gives Esau the name Edom; Revelation 6:4; 12:3). When ἐρυθρός (the Red Sea) comes, it will need its own English or a decision by the owner to share \"red\"."
 
 - lemma: "πώς"
   senses:
