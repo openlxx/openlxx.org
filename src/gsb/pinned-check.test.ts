@@ -14,7 +14,7 @@ describe("pinned outputs", () => {
     expect([code, stderr, sha256(stdout)]).toEqual([
       0,
       "",
-      "21304d1c698510da16a1528371fb4527b38aa470ee064c7bfa2dcc1278af65c8",
+      "b3b53ba533cc342842771d039d007a93c2f0231d88dff888db000c2dcd759b4d",
     ]);
   }, 300_000);
 });

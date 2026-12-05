@@ -12,30 +12,12 @@
 - word: "judg.1.17#10"
   sense: cut-to-pieces
   why: "ἔκοψεν τὸν Χαναναῖον of a battle: cut to pieces."
-- word: "judg.1.27#3"
-  sense: remove
-  why: "οὐκ ἐξῆρεν with the towns as object: did not remove, not the Genesis form row's \"set out\"."
 - word: "judg.1.28#13"
   sense: remove
   why: "ἐξαίρων οὐκ ἐξῆρεν αὐτόν, the participle doubling the verb: removing, he did not remove."
-- word: "judg.1.28#15"
-  sense: remove
-  why: "οὐκ ἐξῆρεν αὐτόν: did not remove him."
-- word: "judg.1.29#4"
-  sense: remove
-  why: "οὐκ ἐξῆρεν τὸν Χαναναῖον: did not remove."
-- word: "judg.1.30#4"
-  sense: remove
-  why: "οὐκ ἐξῆρεν τοὺς κατοικοῦντας: did not remove."
-- word: "judg.1.31#4"
-  sense: remove
-  why: "οὐκ ἐξῆρεν τοὺς κατοικοῦντας: did not remove."
 - word: "judg.1.32#16"
   sense: remove
   why: "οὐκ ἠδυνήθη ἐξᾶραι αὐτόν: to remove him."
-- word: "judg.1.33#4"
-  sense: remove
-  why: "οὐκ ἐξῆρεν τοὺς κατοικοῦντας: did not remove."
 - word: "judg.2.3#5"
   sense: remove
   why: "Οὐ μὴ ἐξαρῶ αὐτούς ἐκ προσώπου ὑμῶν: I will not remove them."
@@ -218,10 +200,6 @@
 - word: "judg.3.30#2"
   sense: be-abashed
   why: "ἐνετράπη Μωάβ: Moab was put to shame, the passive with no object; not \"respected\"."
-- word: "judg.3.30#22"
-  lemma: "ὅς"
-  tag: "R-GSN"
-  why: "ἕως οὗ: \"until which\", as ruth.1.13#5; the rules give the adverb \"where\" (rule fault)."
 - word: "judg.3.31#11"
   sense: name
   why: "τοὺς ἀλλοφύλους: the Philistines, as ἀλλοφύλων in Judges 3:3 and the forms in 1 Kingdoms."
@@ -274,10 +252,6 @@
 - word: "judg.4.14#9"
   english: "the"
   why: "αὕτη ἡ ἡμέρα with [is] (judg.4.14#8): the article is no longer absorbed by the demonstrative, \"this [is] the day\"."
-- word: "judg.4.24#15"
-  lemma: "ὅς"
-  tag: "R-GSN"
-  why: "ἕως οὗ: \"until which\", as judg.3.30#22."
 - verse: "judg.4.6"
   why: "Rule fault: Οὐχὶ ἐνετείλατο ... is a question expecting yes, but its question mark is at the end of 4:7, so the οὐ-question rule (which looks for \";\" in the verse) left a statement, \"The Lord God of Israel did not command to you\" (false). Written by that rule: \"Did ... not command ...\". Also ἐκ Κάδης Νεφθαλείμ is Kedesh of Naphtali, the lemma Κέδες (as judg.4.9#37)."
   literal:
@@ -412,9 +386,6 @@
 - word: "judg.5.6#9"
   sense: give-up
   why: "ἐξέλιπον ὁδούς: transitive, the roads given up, not \"failed ways\"."
-- word: "judg.5.24#5"
-  tag: "N-NSF"
-  why: "εὐλογηθείη ἐν γυναιξὶν Ἰαήλ: Jael is the subject (γυνὴ Χάβερ in apposition), not the genitive of γυναιξίν; the rules made her \"women of Jael\"."
 - word: "judg.5.26#15"
   tag: "N-ASM"
   why: "ἐσφυροκόπησεν Σεισαρά: Sisera is the one hammered; the rules made the name the subject (\"Sisera hammered\"), a false statement."
@@ -442,10 +413,6 @@
 - word: "judg.6.19#30"
   english: "him/it"
   why: "πρὸς αὐτόν, the angel: the rules gave \"it\" (a thing nearest); the open form."
-- word: "judg.6.20#24"
-  tag: "V-PMP-APN"
-  sense: hold-to
-  why: "τὸν ζωμὸν ἐχόμενα ἔκχεε: the middle \"holding to\", next to it, not \"being had\"; as judg.4.11#24."
 - word: "judg.6.27#16"
   english: "him/it"
   why: "πρὸς αὐτόν, Gideon: the rules gave \"it\"; the open form."
@@ -485,9 +452,6 @@
 - word: "judg.7.6#22"
   subject: ""
   why: "πᾶν τὸ κατάλοιπον τοῦ λαοῦ ἔκλιναν: the residue is the stated subject; no second pronoun."
-- word: "judg.7.7#12"
-  tag: "V-FAI-1S"
-  why: "σώσω beside δώσω: the future \"I will save\", not the subjunctive."
 - word: "judg.7.8#28"
   sense: make-strong
   why: "τοὺς τριακοσίους ἄνδρας κατίσχυσεν: transitive, with an object; \"grow mighty\" is the intransitive sense."
@@ -684,24 +648,12 @@
 - word: "judg.9.10#2"
   tag: "V-2AAI-3P"
   why: "καὶ εἶπον τὰ ξύλα: the trees said, third plural."
-- word: "judg.9.10#3"
-  tag: "T-NPN"
-  why: "τὰ ξύλα: the subject of εἶπον."
 - word: "judg.9.10#4"
   tag: "N-NPN"
   why: "τὰ ξύλα: the subject of εἶπον; read as the object, the trees were what was said."
-- word: "judg.9.12#3"
-  tag: "T-NPN"
-  why: "τὰ ξύλα: the subject of εἶπαν."
 - word: "judg.9.12#4"
   tag: "N-NPN"
   why: "τὰ ξύλα: the subject of εἶπαν; read as the object, the trees were what was said."
-- word: "judg.9.14#3"
-  tag: "A-NPN"
-  why: "πάντα τὰ ξύλα: the subject of εἶπαν."
-- word: "judg.9.14#4"
-  tag: "T-NPN"
-  why: "πάντα τὰ ξύλα: the subject of εἶπαν."
 - word: "judg.9.14#5"
   tag: "N-NPN"
   why: "πάντα τὰ ξύλα: the subject of εἶπαν; read as the object, the trees were what was said."
@@ -741,9 +693,6 @@
 - word: "judg.9.48#24"
   sense: chop
   why: "ἔκοψεν κλάδον ξύλου: cut a branch, as ἔκοψαν in 9:49 (\"chop\"), not \"beat\"."
-- word: "judg.9.54#5"
-  tag: "T-ASN"
-  why: "πρὸς τὸ παιδάριον: the object of πρός; the lad is spoken to, not the one crying out."
 - word: "judg.9.54#6"
   tag: "N-ASN"
   why: "πρὸς τὸ παιδάριον: the object of πρός; read as nominative, the lad became the subject of ἐβόησεν."
@@ -757,8 +706,6 @@
   english: "the"
   why: "ταῖς Ἀσταρώθ: the goddesses (a plural name), not \"the [ones] of\" a person."
 - word: "judg.10.6#17"
-  lemma: "Ἀσταρώθ"
-  tag: "N-PRI"
   english: "Astaroth"
   why: "ταῖς Ἀσταρώθ: goddesses served beside τοῖς Βααλείμ, as Judges 2:13 τῷ Βάαλ καὶ ταῖς Ἀστάρταις, not the town Ἀσταρώθ of Genesis 14:5; the plural article ταῖς shows the plural, so the English adds no ending (no \"Astaroths\"). Since #197 Swete's Ἀσταρὼθ is its own lemma, Ἀσταρώθ, apart from Ἀστάρτη."
 - word: "judg.10.11#8"
@@ -915,10 +862,6 @@
 - word: "judg.11.7#7"
   sense: not
   why: "Οὐχὶ ὑμεῖς ἐμισήσατέ με ...; a question expecting yes, not the answer \"No\"."
-- word: "judg.11.10#4"
-  tag: "N-NPM"
-  sense: elder
-  why: "οἱ πρεσβύτεροι Γαλαάδ: the elders of Gilead."
 - word: "judg.11.12#4"
   sense: messenger
   why: "ἀγγέλους sent by Jephthah: human messengers."

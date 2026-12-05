@@ -642,9 +642,6 @@
   tag: "V-PAM-2S"
   sense: beseech
   why: "μὴ ἀξίου: the present imperative of ἀξιόω, \"do not beseech\", not the adjective ἄξιος (as 7:16)."
-- word: "jer.11.15#19"
-  tag: "N-APF"
-  why: "τὰς κακίας σου: the accusative plural with its article, \"your wickednesses\", not the genitive singular."
 - word: "jer.11.16#19"
   after: "[is]"
   why: "μεγάλη ἡ θλίψις ἐπὶ σέ: verbless; \"great the affliction upon you\" does not read."
@@ -760,7 +757,6 @@
   tag: "V-2AAI-3P"
   why: "ἐν τῇ καρδίᾳ αὐτῶν: they did not say."
 - word: "jer.5.28#10"
-  lemma: "χῆρος"
   tag: "N-GSF"
   why: "κρίσιν χήρας: judgment of [the] widow, genitive singular beside κρίσιν ὀρφανοῦ."
 - word: "jer.5.30#4"
@@ -1012,9 +1008,6 @@
 - word: "jer.20.15#12"
   tag: "A-NSN"
   why: "Ἐτέχθη σοι ἄρσεν: the male is the subject of the passive, nominative."
-- word: "jer.20.16#18"
-  tag: "T-ASN"
-  why: "ἀκουσάτω κραυγῆς τὸ πρωί καὶ ἀλαλαγμοῦ μεσημβρίας: τὸ πρωί is the time, \"in the morning\" beside μεσημβρίας, an accusative of time; read as nominative it became the hearer."
 - word: "jer.20.16#19"
   tag: "N-ASN"
   why: "τὸ πρωί, an accusative of time (see the article)."
@@ -1067,9 +1060,6 @@
 - word: "jer.51.19#15"
   after: "[is]"
   why: "Κύριος ὄνομα αὐτῷ: verbless; does not read without the linking verb."
-- word: "jer.51.24#12"
-  tag: "N-APF"
-  why: "πάσας τὰς κακίας αὐτῶν: accusative plural with its article, \"all their wickednesses\"."
 - word: "jer.51.27#9"
   english: "with trumpet"
   why: "σάλπιγγι: dative of means, blow with a trumpet; \"to trumpet\" made it the recipient (ursinia-vff.70 (3))."
@@ -1623,7 +1613,6 @@
   sense: handing-over
   why: "Παραδόσει παραδοθήσεται: cognate dative, as 32:4."
 - word: "jer.34.2#25"
-  sense: seize
   subject: "he/she/it"
   why: "συλλήμψεται αὐτήν: the king of Babylon seizes the city; with no pronoun the city read as seizing itself."
 - word: "jer.34.4#6"
@@ -1641,9 +1630,6 @@
 - word: "jer.34.16#20"
   tag: "V-AAI-2P"
   why: "οὓς ἐξαποστείλατε: indicative in a relative clause, \"you sent out\", not a command."
-- word: "jer.34.17#32"
-  tag: "N-ASM"
-  why: "τὸν λιμόν: masculine, agreeing with its article (the NT reading is feminine)."
 - verse: "jer.34.10"
   why: "οἱ εἰσελθόντες ...: an apposition to the subject (all the nobles and all the people); left after the verb it read as the object of \"turned again\". The whole subject phrase goes before the verb (rule fault: an articular participle in apposition to a moved subject stays behind)."
   literal:
@@ -2478,7 +2464,6 @@
     - ["them.", 33]
 # Jeremiah 38-41
 - word: "jer.38.3#16"
-  sense: seize
   subject: "he/she/it"
   why: "συλλήμψεται αὐτήν: the king of Babylon will seize the city (as συλλημφθήσῃ 38:23 \"be seized\"); the καί-joined verb after the city's passive read as the city taking itself in."
 - word: "jer.38.6#34"
@@ -2517,15 +2502,9 @@
 - word: "jer.39.14#20"
   sense: shaphan
   why: "Ἀχεικὰμ υἱοῦ Σαφάν: Ahikam's father Shaphan (4 Kingdoms 22), not Zaphon."
-- word: "jer.39.17#2"
-  tag: "V-FAI-1S"
-  why: "σώσω: future indicative, \"I will save\", as the futures beside it; not a subjunctive."
 - word: "jer.39.17#17"
   english: "whom"
   why: "ὧν refers to τῶν ἀνθρώπων, persons."
-- word: "jer.39.18#3"
-  tag: "V-FAI-1S"
-  why: "σώζων σώσω: future indicative, \"I will save\"."
 - verse: "jer.40.1"
   why: "μετὰ τὸ ἀποστεῖλαι αὐτὸν Ναβουζαρδάν: Nebuzaradan sent Jeremiah away; the rules made the pronoun the gerund's subject (\"after his sending Nebuzaradan\": wrong actor). ἐν τῷ λαβεῖν αὐτόν: Nebuzaradan's taking him in manacles, the pronoun the object (inf-subject-by-rule). Rule fault: a transitive articular infinitive with a pronoun and a name after it takes the pronoun as subject."
   literal:
@@ -2957,7 +2936,6 @@
   before: "[it is]"
   why: "βέλτιόν σε ποιεῖν: verbless; \"better you to make\" does not read."
 - word: "jer.22.18#21"
-  lemma: "ὦ"
   tag: "INJ"
   why: "Ὦ ἀδελφέ, the lament \"O brother\"; the NT reading took Ὦ as the subjunctive of εἰμί."
 - word: "jer.22.21#12"
@@ -3430,3 +3408,6 @@
 - word: "jer.46.2#17"
   english: "whom"
   why: "ὃν ἐπάταξεν: a second relative on the antecedent of ὃς ἦν, the king (βασιλέως Αἰγύπτου), a person; the nearest noun, Εὐφράτῃ, is not its antecedent."
+- word: "jer.4.7#8"
+  sense: set-out
+  why: "ἐξολεθρεύων ἔθνη ἐξῆρεν καὶ ἐξῆλθεν: the destroyer set out and went out, intransitive; the form row's sense is the transitive \"remove\" (#84)."

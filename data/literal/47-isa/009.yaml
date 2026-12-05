@@ -48,7 +48,7 @@
 - verse: 3
   status: draft
   literal:
-    - ["The most many", 1, 2]
+    - ["The most", 1, [2, most]]
     - ["of the people", 3, 4]
     - ["which", 5]
     - ["you brought down", [6, bring-down, "κατάγω"]]

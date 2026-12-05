@@ -77,9 +77,6 @@
 - word: "2esd.8.15#31"
   tag: "V-2AAI-1S"
   why: "Ezra speaks (συνῆξα, συνῆκα): \"I did not find\", not \"they\"."
-- word: "2esd.8.16#6"
-  lemma: "Ἀριήλ"
-  why: "Ariel (Ezra 8:16), not the Numbers form row's Areli."
 - word: "2esd.8.16#8"
   sense: shemaiah
   why: "As 2esd.8.13#15: Shemaiah (Ezra 8:16)."
@@ -453,10 +450,6 @@
 - word: "2esd.13.22#8"
   english: "of hachechar"
   why: "ἄνδρες ἁχεχάρ: men of the Kikkar, a genitive of origin, not the object."
-- word: "2esd.13.23#19"
-  tag: "V-PMP-APN"
-  sense: hold-to
-  why: "ἐχόμενα οἴκου αὐτοῦ: next to his house, the middle \"holding to\", as 12:6#11."
 - word: "2esd.13.29#14"
   sense: shemaiah
   why: "Σαμαιὰ υἱὸς Ἐχενιά: Shemaiah son of Shecaniah (Nehemiah 3:29), not David's Shammah."
@@ -501,10 +494,6 @@
 - word: "2esd.14.16#16"
   subject: ""
   why: "ἥμισυ αὐτῶν ἀντείχοντο: ἥμισυ is the subject; \"they\" doubled it."
-- word: "2esd.14.18#18"
-  tag: "V-PMP-APN"
-  sense: hold-to
-  why: "ὁ σαλπίζων ... ἐχόμενα αὐτοῦ: next to him, \"holding to\", not \"being had\"."
 - word: "2esd.14.19#17"
   after: "[is]"
   why: "Τὸ ἔργον πλατὺ καὶ πολύ: a verbless clause; \"The work broad and many\" does not read."
@@ -574,15 +563,6 @@
 - word: "2esd.16.12#12"
   after: "[was]"
   why: "ἡ προφητεία λόγος κατ’ ἐμοῦ: verbless, \"the prophecy word against me\" does not read."
-- word: "2esd.16.15#2"
-  sense: finish
-  why: "ἐτελέσθη τὸ τεῖχος: the wall was finished; the form row's sense \"initiate\" is for Num 25:3."
-- word: "2esd.16.16#10"
-  tag: "A-NPN"
-  why: "ἐφοβήθησαν πάντα τὰ ἔθνη: the nations are the subject of \"feared\", not its object."
-- word: "2esd.16.16#11"
-  tag: "T-NPN"
-  why: "As 16.16#10: the subject's article."
 - word: "2esd.16.16#12"
   tag: "N-NPN"
   why: "As 16.16#10: the subject."
@@ -675,8 +655,6 @@
     - ["his", 29]
     - ["city;", 28]
 - word: "2esd.2.2#1"
-  lemma: "ὅς"
-  tag: "R-NPM"
   english: "who"
   why: "οἳ ἦλθον: the relative (Swete's accent), the returning sons of 2:1, persons: \"who\"."
 - word: "2esd.2.2#5"
@@ -714,9 +692,6 @@
 - word: "2esd.3.4#21"
   tag: "N-GSF"
   why: "λόγον ἡμέρας ἐν ἡμέρᾳ: \"word of day in day\", the genitive singular, not accusative plural \"days\" (as 2esd.22.47#15)."
-- word: "2esd.3.5#9"
-  tag: "N-APF"
-  why: "εἰς τὰς νουμηνίας: accusative plural with τάς, \"into the new moons\"; the Numbers form row has only the genitive singular."
 - word: "2esd.3.8#26"
   sense: jeshua
   why: "Ἰησοῦς ὁ τοῦ Ἰωσεδέκ: Jeshua the high priest (Ezra 3:8)."
@@ -806,10 +781,6 @@
 - word: "2esd.18.4#7"
   sense: platform
   why: "ἐπὶ βήματος ξυλίνου: the wooden platform Ezra stood on, not a pace."
-- word: "2esd.18.4#11"
-  tag: "V-PMP-APN"
-  sense: hold-to
-  why: "ἐχόμενα αὐτοῦ: the middle participle as adverb, \"holding to him\", next to him (as ἐχόμενος elsewhere); the passive \"being had\" did not read."
 - word: "2esd.18.7#2"
   sense: jeshua
   why: "The Levite Jeshua (Nehemiah 8:7), with Bani and Sherebiah."
@@ -911,9 +882,6 @@
     - ["face", 24]
     - ["upon", 25]
     - ["the earth.", 26, 27]
-- word: "2esd.9.1#3"
-  sense: finish
-  why: "ὡς ἐτελέσθη ταῦτα: when these things were finished; the form row's sense initiate is for Numbers 25:3 (Baal-peor) only."
 - word: "2esd.9.2#23"
   after: "[was]"
   why: "καὶ χεὶρ τῶν ἀρχόντων ἐν τῇ ἀσυνθεσίᾳ ταύτῃ: a verbless clause; \"and hand of the rulers in this faithlessness\" does not read."
@@ -1574,9 +1542,6 @@
 - word: "2esd.5.14#27"
   subject: "he/she/it"
   why: "ἔδωκεν follows the relative clause about Nebuchadnezzar but is the main verb (Cyrus gave, 5:13); without a pronoun it read as Nebuchadnezzar's act. Open form."
-- word: "2esd.5.16#24"
-  sense: finish
-  why: "οὐκ ἐτελέσθη: the house was not finished (as 6:15 ἐτέλεσαν), not \"initiated\"."
 - word: "2esd.5.17#3"
   after: "[it is]"
   why: "εἰ ἐπὶ τὸν βασιλέα ἀγαθόν: verbless condition."
@@ -1588,7 +1553,6 @@
   why: "ἐπεσκέψατο ἐν βιβλιοθήκαις: inspected in the libraries."
 - word: "2esd.6.3#12"
   tag: "A-GSM"
-  lemma: "ἱερός"
   why: "οἴκου ἱεροῦ θεοῦ: the adjective agreeing with οἴκου, \"sacred house of God\"; as a neuter noun it gave \"of house of sacred of God\"."
 - word: "2esd.6.3#19"
   lemma: "οὗ"
@@ -1622,12 +1586,6 @@
 - word: "2esd.6.11#25"
   english: "him/it"
   why: "ἐπ’ αὐτοῦ: upon the beam (ξύλον); the rules took the man. Open form."
-- word: "2esd.6.15#10"
-  lemma: "Ἀδάρ"
-  why: "μηνὸς Ἀδάρ: the month Adar, not Arad/Ard (an earlier book's form row)."
-- word: "2esd.6.17#4"
-  tag: "T-APN"
-  why: "εἰς τὰ ἐνκαίνια: accusative after εἰς; read as nominative, the dedication became the subject of προσήνεγκαν (false; rule fault ursinia-vff.66 (5))."
 - word: "2esd.6.17#5"
   tag: "N-APN"
   why: "Accusative after εἰς, as 2esd.6.17#4."

@@ -283,12 +283,7 @@
     - ["until", 31]
     - ["the today", 32, 33]
     - ["day.", 34]
-- word: "josh.4.10#15"
-  lemma: "ὅς"
-  tag: "R-GSN"
-  why: "ἕως οὗ: the relative, temporal \"until which\"; \"until where\" read as a place."
 - word: "josh.4.23#15"
-  lemma: "ὅς"
   tag: "R-GSN"
   why: "μέχρι οὗ: the relative, temporal \"up to which\"; \"up to where\" read as a place."
 - word: "josh.4.13#5"
@@ -611,9 +606,6 @@
 - word: "josh.8.33#50"
   sense: near
   why: "πλησίον ὄρους Γαιβάλ: \"near\"."
-- word: "josh.8.33#59"
-  tag: "V-AAN"
-  why: "ἐνετείλατο Μωυσῆς ... εὐλογῆσαι τὸν λαόν: the infinitive after \"commanded\" (Swete's circumflex), \"to bless\", not the optative \"may he bless\"."
 - word: "josh.8.34#14"
   tag: "N-APF"
   why: "τὰς εὐλογίας: accusative plural after its article, \"the blessings\", in apposition to τὰ ῥήματα."
@@ -1055,9 +1047,6 @@
 - word: "josh.10.39#1"
   tag: "V-2AAI-3P"
   why: "ἔλαβον αὐτήν: narrative, third plural, continuing 10:38."
-- word: "josh.10.39#27"
-  tag: "V-2AAI-3P"
-  why: "οὐ κατέλιπον: narrative, third plural."
 - word: "josh.10.40#23"
   tag: "V-2AAI-3P"
   why: "οὐ κατέλιπον αὐτῶν: narrative, third plural."
@@ -1814,9 +1803,6 @@
 - word: "josh.19.14#3"
   tag: "N-NPN"
   why: "περιελεύσεται ὅρια: the borders are the subject of the intransitive verb (a neuter plural with a singular verb), not its object."
-- word: "josh.19.22#3"
-  tag: "T-NPN"
-  why: "συνάψει τὰ ὅρια: the borders are the subject (a neuter plural with a singular verb), not the object."
 - word: "josh.19.22#4"
   tag: "N-NPN"
   why: "συνάψει τὰ ὅρια: the borders are the subject, not the object."

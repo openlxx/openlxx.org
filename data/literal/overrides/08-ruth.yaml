@@ -65,10 +65,6 @@
 - word: "ruth.1.11#16"
   after: "[are]"
   why: "μὴ ἔτι μοι υἱοὶ ἐν τῇ κοιλίᾳ μου: a verbless μή question; \"Further to me sons in my belly\" does not read."
-- word: "ruth.1.13#5"
-  lemma: "ὅς"
-  tag: "R-GSN"
-  why: "ἕως οὗ: \"until which\" (as Genesis 26:13), not the adverb \"where\"."
 - word: "ruth.1.16#17"
   sense: ever
   why: "ὅπου ἐάν: the indefinite \"where ever\", not a condition."
@@ -108,10 +104,6 @@
 - word: "ruth.2.14#5"
   after: "[it is]"
   why: "Ἤδη ὥρα τοῦ φαγεῖν: a verbless clause; \"Already hour to eat\" does not read."
-- word: "ruth.2.23#9"
-  lemma: "ὅς"
-  tag: "R-GSN"
-  why: "ἕως οὗ: \"until which\", as ruth.1.13#5. Rule fault: οὗ R-GSN right before a verb is rendered \"where\" even after ἕως."
 - verse: "ruth.1.14"
   why: "κατεφίλησεν Ὀρφὰ τὴν πενθερὰν αὐτῆς: Orpah is the subject; the rules kept the Greek order after an indeclinable name with an article + accusative after it, \"and kissed Orpah her mother-in-law\", which makes Orpah the one kissed (wrong actor). Pinned with the subject before the verb, as rule 2 places it."
   literal:
@@ -177,9 +169,6 @@
   sense: not
   before: "[is]"
   why: "οὐχὶ Βόος γνώριμος ἡμῶν; a verbless οὐ-question, \"[is] not Boaz ...?\"; \"no Boaz\" denied Boaz exists."
-- word: "ruth.3.2#17"
-  tag: "N-ASM"
-  why: "τὸν ἅλωνα: Swete prints the masculine article here (τὴν ἅλωνα at 3:14); the noun follows its article."
 - word: "ruth.3.3#5"
   tag: "V-FMI-2S"
   why: "ἀλείψῃ between λούσῃ and περιθήσεις: future middle second singular, \"you will anoint\", not a subjunctive."

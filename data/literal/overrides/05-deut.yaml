@@ -384,7 +384,6 @@
   after: "[thing]"
   why: "ἐπὶ παντὸς οὗ: every [thing] which; \"upon every\" does not read."
 - word: "deut.14.26#6"
-  lemma: "ὅς"
   tag: "R-GSN"
   why: "οὗ ἐάν ἐπιθυμεῖ, the relative attracted to παντός, not the adverb \"where\"."
 # Deuteronomy 1-2
@@ -931,9 +930,6 @@
 - word: "deut.10.3#23"
   after: "[were]"
   why: "Verbless clause: \"the two tablets [were] upon my hands\"."
-- word: "deut.10.4#10"
-  tag: "A-ASF"
-  why: "τὴν γραφὴν τὴν πρώτην: the positive \"first\"; the New Testament's superlative tag gave \"most first\"."
 - word: "deut.10.6#8"
   english: "of sons"
   why: "Βηρὼθ υἱῶν Ἰακείμ: υἱῶν is Beeroth's genitive, \"Beeroth of sons of Jaakan\", not an apposition."
@@ -1212,9 +1208,6 @@
 - word: "deut.17.20#17"
   tag: "A-APN"
   why: "δεξιὰ ἢ ἀριστερά: the neuter plural used as an adverb, \"right or left\"; read as feminine nominatives they gave παραβῇ the subject \"she\"."
-- word: "deut.17.20#19"
-  tag: "A-APN"
-  why: "δεξιὰ ἢ ἀριστερά, as #17."
 - word: "deut.17.20#25"
   sense: rule
   why: "ἐπὶ τῆς ἀρχῆς αὐτοῦ: the king's rule, as 17:18."
@@ -2098,12 +2091,8 @@
   after: "[things]"
   why: "τὰ δεκτά: the neuter plural adjective as a noun."
 - word: "deut.33.16#13"
-  lemma: "βάτος (I)"
   tag: "N-DSM"
   why: "ἐν τῷ βάτῳ: masculine, as Exodus 3 (ὁ βάτος)."
-- word: "deut.33.19#11"
-  tag: "N-NSM"
-  why: "πλοῦτος θαλάσσης θηλάσει σε: πλοῦτος is the subject (masculine nominative), not the New Testament neuter accusative."
 - word: "deut.33.19#18"
   before: "[ones]"
   why: "κατοικούντων: the participle as a noun, \"of [ones] residing\"."
@@ -2300,9 +2289,6 @@
 - word: "deut.27.25#2"
   english: "who"
   why: "As 27:19#2."
-- word: "deut.28.12#19"
-  tag: "V-AAN"
-  why: "εὐλογῆσαι, the infinitive beside δοῦναι, not the optative \"may he bless\"."
 - word: "deut.28.22#1"
   tag: "V-AAO-3S"
   why: "πατάξαι σε Κύριος: the optative of the curse, like ἀποστείλαι and προσκολλήσαι before it; the infinitive spelling is the same."
@@ -2730,9 +2716,6 @@
 - word: "deut.31.7#10"
   tag: "N-GSM"
   why: "ἔναντι παντὸς Ἰσραήλ: Israel is the genitive after παντός, \"in front of all Israel\"; the rule made it the subject of εἶπεν, though Moses speaks."
-- word: "deut.31.9#16"
-  tag: "V-PAP-DPM"
-  why: "τοῖς ἱερεῦσιν τοῖς αἴρουσιν: the dative participle, \"to the priests lifting\", not the indicative \"they lift\"."
 - verse: "deut.31.17"
   why: "καὶ ἔσται κατάβρωμα: the people will be fodder; joined by καί to the first person verbs before it, it read \"I ... will be fodder\". εὑρήσουσιν αὐτὸν κακὰ πολλὰ καὶ θλίψεις: the evils and afflictions are the subject and αὐτόν the object, \"many bad [things] and afflictions will find him\"; the rules gave \"they will find it bad many\" (rule fault: a neuter plural subject after the verb and its object pronoun). εὕροσάν με τὰ κακὰ ταῦτα, \"these bad [things] found me\"."
   literal:
@@ -2807,18 +2790,12 @@
     - ["at all", [29, at-all]]
     - ["will he/she/it forsake", [31, forsake, "ἐγκαταλείπω"]]
     - ["you.", 30]
-- word: "deut.31.18#17"
-  tag: "N-APF"
-  why: "διὰ πάσας τὰς κακίας: the accusative plural after πάσας τάς, \"all the wickednesses\"."
 - word: "deut.31.20#6"
   sense: land
   why: "εἰς τὴν γῆν τὴν ἀγαθήν: the promised land."
 - word: "deut.31.21#35"
   sense: land
   why: "εἰς τὴν γῆν τὴν ἀγαθήν: the promised land."
-- word: "deut.31.25#6"
-  tag: "V-PAP-DPM"
-  why: "τοῖς Λευείταις τοῖς αἴρουσιν: the dative participle, as 31:9."
 - word: "deut.31.27#27"
   sense: not
   why: "πῶς οὐχὶ καὶ ἔσχατον τοῦ θανάτου μου: the negation of the question, \"how not also\"; the separate \"no\" (as 4:26) read as an answer."

@@ -745,14 +745,6 @@
 - word: "num.11.12#23"
   sense: as-it-were
   why: "ὡσεί of likeness, not of number."
-- word: "num.11.16#21"
-  sense: elder
-  tag: "N-NPM"
-  why: "As num.11.16#12."
-- word: "num.11.24#18"
-  sense: elder
-  tag: "N-GPM"
-  why: "As num.11.16#12."
 - word: "num.11.25#17"
   english: "him/it"
   why: "τοῦ ἐπ’ αὐτῷ: the spirit upon Moses; the nearest noun πνεύματος gave \"it\"."
@@ -763,10 +755,6 @@
 - word: "num.11.28#14"
   tag: "N-VSM"
   why: "Κύριε Μωυσῆ: the vocative, not \"of Moses\"."
-- word: "num.11.30#10"
-  sense: elder
-  tag: "N-NPM"
-  why: "As num.11.16#12."
 - word: "num.11.31#18"
   tag: "N-GSF"
   why: "ὁδὸν ἡμέρας, a day's way: genitive singular, not accusative plural."
@@ -1239,7 +1227,6 @@
   after: "[thing]"
   why: "νόμιμον αἰώνιον: the substantival neuter, as Exod 27:21."
 - word: "num.19.22#3"
-  lemma: "ὅς"
   tag: "R-GSN"
   why: "παντὸς οὗ ἐὰν ἅψηται: the relative \"which\", not the adverb \"where\"."
 - word: "num.20.1#12"
@@ -2639,3 +2626,15 @@
 - word: "num.16.28#16"
   sense: that
   why: "γνώσεσθε ὅτι ... ὅτι οὐκ ἀπ’ ἐμαυτοῦ: a second thing known, \"that\" (round 12b)."
+- word: "num.11.35#4"
+  sense: set-out
+  why: "ἐξῆρεν ὁ λαὸς εἰς Ἁσηρώθ: the people set out, intransitive; the form row's sense is the transitive \"remove\" (#84)."
+- word: "num.12.15#13"
+  sense: set-out
+  why: "ὁ λαὸς οὐκ ἐξῆρεν: the people did not set out, intransitive; the form row's sense is the transitive \"remove\" (#84)."
+- word: "num.12.16#4"
+  sense: set-out
+  why: "ἐξῆρεν ὁ λαὸς ἐξ Ἁσηρώθ: the people set out, intransitive; the form row's sense is the transitive \"remove\" (#84)."
+- word: "num.25.3#2"
+  sense: initiate
+  why: "ἐτελέσθη Ἰσραὴλ τῷ Βεελφεγώρ: Israel was initiated into Beelphegor's rites, not \"finished\", the default the form row now leaves (#84)."
