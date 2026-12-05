@@ -1279,6 +1279,53 @@ has("hos.13.4", "and saving [one] is not besides me");
 has("song.4.2", "and being childless [one] is not in them");
 has("mic.5.12", "and uttering [ones] will not be in you");
 lacks("lam.5.8", "he is not redeeming");
+// #224 (Esther's additions): an article before a genitive phrase agrees with
+// its noun after it (neuter τοῦ, τῷ), and the noun's adjectives move with it;
+// a participle after its genitive article is the genitive
+has("esth.8.12j", "of the blood of the Persai");
+has("esth.8.12m", "with all the nation of these");
+has(
+  "esth.8.12f",
+  "the false fraud of the malignity",
+  "the harmless fair-mindedness of the [ones] prevailing"
+);
+// #224: a neuter relative before εἰμί, γίνομαι or a passive is its subject
+has("exod.34.10", "which have not come to be in all the earth");
+has("esth.10.3f", "which have not come to be");
+has("1kgdms.30.17", "lads who were having mounted");
+has("eccl.3.22", "if not which the human will be gladdened");
+// #224: a first or second person pronoun object between article and participle
+has("prov.1.33", "the [one] hearing of me");
+has("job.41.11", "the [one] having withstood to me");
+has("esth.8.12w", "to the [ones] plotting against");
+// #224 (Daniel, from #82): a genitive pronoun right before a verb whose
+// genitive is its object (genitive "") takes no "of"
+has("dan.4.27", "Him/it beg concerning");
+has("jer.4.17", "because me you neglected");
+// #224: ἵνα/ὅπως μή past a prepositional phrase: the negation is the verb's
+has("dan.6.17", "in order that from them Daniel may not be lifted");
+// #224: after an impersonal συμβαίνω the accusative is the infinitive's subject
+has("dan.2.1", "it befell into visions and dreams the king to fall in");
+// #224: article + participle + its pronoun + the article's noun: the noun
+// and its genitive first, then the participle with its pronoun
+has("dan.3.46", "the underlings of the king throwing them in did not pause");
+has(
+  "1chr.28.19",
+  "according to the intelligence of the carrying out of the model having accrued to him"
+);
+lacks("jer.5.24", "the rain");
+// #224: ἔτι + a genitive subject + a prepositional phrase + its participle;
+// a genitive absolute after a nominative participle
+has("dan.4.31", "Further the word being in the mouth of the king");
+has("job.6.17", "having melted warmth having come to be");
+// #224: ἐν μέσῳ + a dative article and noun: "in [the] midst [of] the ..."
+has("dan.3.25", "in [the] midst [of] the fire");
+has("gen.2.9", "in [the] midst [of] the paradise");
+// #224: a nominative participle past a comma gives its gender to the verb after
+has("esth.5.1b", "having called upon the watcher of all God and savior, she took along");
+has("gen.48.1", "Manasse and Ephraim, he came");
+// #224: the intensive αὐτός after a preposition, before article + time noun
+has("dan.12.8", "beside the season itself");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

@@ -532,7 +532,11 @@ auxiliaries ("will", "was", "has", "let", "did").
   "also she"). A neuter plural before a third person active verb whose object
   is a pronoun after it is the subject: τὰ πετεινὰ ... κατήσθιεν αὐτά "the
   birds ... were devouring them". The impersonal "it" of a sense's `subject:
-  "it"` is for a singular verb only.
+  "it"` is for a singular verb only. A neuter relative right before εἰμί,
+  γίνομαι or a passive (past οὐ, μή, ἄν) is read nominative, its subject,
+  unless a nominative other than a participle follows the verb (#224): ἃ οὐ
+  γέγονεν "which have not come to be", τέκνα ἃ ἂν καταλειφθῇ "children who
+  ever be left"; not ὃ εὐφρανθήσεται ὁ ἄνθρωπος.
 
 **Clauses.** Every word belongs to a clause (`mark-clauses`); a new one
 opens at direct speech (a capital common word or vocative), a relative
@@ -1696,7 +1700,15 @@ test file's "Round 11" block):
   βασιλείᾳ "the kingdom of Artaxerxes". So too a substantival genitive
   adjective (τὸν πάντων δεσπότην "the Master of all") and, after a genitive
   article, a reflexive genitive (τῶν ἑαυτοῦ φίλων "of the friends of
-  himself"; #224).
+  himself"; #224). From Esther's additions (#224): the noun's adjectives
+  move with it (τῷ τῆς κακοηθείας ψευδεῖ παραλογισμῷ "by the false fraud of
+  the malignity"); a participle after a genitive article is the genitive
+  (τὴν τῶν ἐπικρατούντων ἀκέραιον εὐγνωμοσύνην "the harmless
+  fair-mindedness of the [ones] prevailing"); and the outer article, which
+  agrees with no word right after it, takes its noun's gender when the form
+  is both masculine and neuter (τοῦ τῶν Περσῶν αἵματος "of the blood of the
+  Persai", παντὶ τῷ τούτων ἔθνει "all the nation of these";
+  `chooseReadings` in `literal-analyze.ts`).
 - *A genitive before its noun after ἐν, εἰς, πρός, σύν* follows it: ἐν
   σίτου πράσει "in sale of grain", εἰς γῆς βάθος "into deepness of earth",
   πρὸς ἡλίου δυσμάς.
@@ -1788,7 +1800,10 @@ test file's "Round 12" block):
   do-support: "the righteous what did?" (not "what did do?").
 - *A participle's fronted object.* ὁ τὸ πῦρ ἐκκαύσας keeps its object when
   the phrase moves as a subject: "the [one] having kindled the fire will
-  make good".
+  make good". The participle goes right after its article past a first or
+  second person pronoun too, or a bare accusative adjective with no noun
+  after the participle (#224): ὁ δὲ ἐμοῦ ἀκούων "the [one] hearing of me",
+  τοῖς δὲ ἡμῖν ἐπιβουλεύουσιν "to the [ones] plotting against us".
 
 **Added for ὅτι "because"** (#72-#83 round 12b, owner 2026-12-02: a rule
 may choose; tests in the test file's "Round 12b" block). `markHoti` in
@@ -1829,6 +1844,46 @@ saying or seeing whose ὅτι is a reason all the same (ἀναγγεῖλαι 
 that takes none in the list (ἀγαθόν μοι ὅτι ἐταπείνωσάς με "good to me
 that you humbled me", Eccl 8:14 εἰσὶ δίκαιοι ὅτι φθάνει), is a `sense:
 that` override. τί ὅτι "why" stays an override.
+
+**Added for the Daniel faults** (#224, from #82; tests in the test file's
+"#224 (Daniel" lines):
+- *A genitive object before its verb.* A genitive personal pronoun right
+  before a verb whose genitive is its object (`genitive: ""`), with no
+  genitive right after the verb, takes no "of": αὐτοῦ δεήθητι "Him/it beg"
+  (Dan 4:27), ὅτι ἐμοῦ ἠμέλησας "because me you neglected" (Jer 4:17).
+- *ἵνα/ὅπως/ἐάν/ὅταν μή past a prepositional phrase*: the negation is the
+  verb's, as past an object phrase: ὅπως μὴ ἀπ’ αὐτῶν ἀρθῇ ὁ Δανιήλ "in
+  order that from them Daniel may not be lifted" (Dan 6:17).
+- *The impersonal συμβαίνω*: an accusative right after an anarthrous
+  infinitive of its clause is the infinitive's subject and goes before it:
+  συνέβη εἰς ὁράματα ... ἐμπεσεῖν τὸν βασιλέα "it befell into visions and
+  dreams the king to fall in" (Dan 2:1).
+- *Article + participle + its pronoun + the article's noun* (not a name,
+  κύριος or θεός, and not an accusative noun an active participle may take
+  as object, τὸν διδόντα ἡμῖν ὑετόν): the noun and its genitives come first,
+  then the participle with its pronoun, and the whole moves as a subject: οἱ
+  ἐμβάλλοντες αὐτοὺς ὑπηρέται τοῦ βασιλέως "the underlings of the king
+  throwing them in" (Dan 3:46), κατὰ τὴν περιγενηθεῖσαν αὐτῷ σύνεσιν "the
+  intelligence ... having accrued to him" (1 Chr 28:19).
+- *Genitive absolutes.* After ἔτι at a clause's start, a genitive subject, a
+  prepositional phrase, then the participle: the participle goes right
+  after its subject, ἔτι τοῦ λόγου ἐν τῷ στόματι τοῦ βασιλέως ὄντος
+  "Further the word being in the mouth of the king" (Dan 4:31). A noun
+  phrase after a nominative participle that takes no genitive is at its
+  clause's start too: καθὼς τακεῖσα θέρμης γενομένης "having melted warmth
+  having come to be" (Job 6:17).
+- *ἐν μέσῳ + a dative article*: μέσῳ agrees with the article and noun, which
+  take "[of]" for a helper: ἐν μέσῳ τῷ πυρί "in [the] midst [of] the fire"
+  (Gen 2:9, 37:7, Ezek 5:2, Dan 3:25; their overrides are retired).
+- *A participle's gender past a comma.* A third person singular verb right
+  after a comma, with no subject of its own, takes "he"/"she"/"it" from an
+  adverbial nominative singular participle in the stretches before it in
+  its sentence, past no finite verb, relative, speech or nominative noun or
+  pronoun: καὶ γενηθεῖσα ἐπιφανής, ἐπικαλεσαμένη ..., παρέλαβεν "she took
+  along" (Esth 5:1b), καὶ ἀναλαβὼν τοὺς δύο υἱοὺς αὐτοῦ, ..., ἦλθεν "he came"
+  (Gen 48:1).
+- *The intensive αὐτός after a preposition*, before article + a noun of
+  time: παρ’ αὐτὸν τὸν καιρόν "beside the season itself" (Dan 12:8).
 
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and

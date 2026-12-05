@@ -467,11 +467,11 @@
     - ["gave", 6]
     - ["to Salomon", [8, name, "Σαλωμών"]]
     - ["according to", 9]
-    - ["the [one] having accrued", 10, [11, accrue, "περιγίνομαι"]]
-    - ["to him", 12]
-    - ["intelligence", 13]
+    - ["the intelligence", 10, 13]
     - ["of the carrying out", 14, [15, carrying-out, "κατεργασία"]]
-    - ["of the model.", 16, [17, model, "παράδειγμα"]]
+    - ["of the model", 16, [17, model, "παράδειγμα"]]
+    - ["having accrued", [11, accrue, "περιγίνομαι"]]
+    - ["to him.", 12]
 
 - verse: 20
   status: draft

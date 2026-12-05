@@ -2307,17 +2307,6 @@
   sense: unrendered
   english: ""
   why: "τούτῳ γὰρ τῷ τρόπῳ: demonstrative before article + noun; \"to this to the manner\" doubled the helper (rule fault)."
-- verse: "prov.8.17"
-  why: "τοὺς ἐμὲ φιλοῦντας, οἱ δὲ ἐμὲ ζητοῦντες: the participle's object pronoun stands between article and participle; the rules gave \"the me liking\" with no [ones] (rule fault). Written by the rules, Greek order kept."
-  literal:
-    - ["I", 1]
-    - ["the [ones] liking", 2, 4]
-    - ["me", 3]
-    - ["love,", 5]
-    - ["but", 7]
-    - ["the [ones] seeking", 6, 9]
-    - ["me", 8]
-    - ["will find.", 10]
 - verse: "prov.8.19"
   why: "βέλτιον ἐμὲ καρπίζεσθαι: ἐμέ is the object of the infinitive, \"to reap fruit of me\"; the rules put it before as if subject, \"Better me to reap fruit of beyond gold\". κρείσσω ἀργυρίου ἐκλεκτοῦ: genitive of comparison, \"than choice silver\" (ἐκλεκτοῦ neuter with ἀργυρίου)."
   literal:
@@ -2335,19 +2324,6 @@
     - ["better", [13, better, "κρείττων"]]
     - ["than choice", [15, choice, "ἐκλεκτός"]]
     - ["silver.", 14]
-- verse: "prov.8.21"
-  why: "τοῖς ἐμὲ ἀγαπῶσιν: the participle's object pronoun between article and participle; the rules gave \"to the me to loving\" (rule fault, as 8:17)."
-  literal:
-    - ["so that", 1]
-    - ["I may apportion", [2, apportion, "μερίζω"]]
-    - ["to the [ones] loving", 3, 5]
-    - ["me", 4]
-    - ["estate,", 6]
-    - ["and", 7]
-    - ["their", 10]
-    - ["treasures", [8, absorbed], 9]
-    - ["I will fill full", [11, fill-full, "ἐμπίπλημι"]]
-    - ["with good.", 12]
 # Proverbs 17-20
 - word: "prov.17.4#10"
   tag: "A-DPN"

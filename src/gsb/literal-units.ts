@@ -89,6 +89,12 @@ export interface Unit {
   /** an adjective before a genitive absolute's subject that is its predicate */
   "gabs-pred"?: boolean;
   "gabs-done"?: boolean;
+  /** a genitive absolute's participle past a prepositional phrase, moved after its subject */
+  "gabs-far"?: boolean;
+  /** an attributive participle moved after its articular noun (οἱ ἐμβάλλοντες αὐτοὺς ὑπηρέται) */
+  "attr-part"?: boolean;
+  /** a verb after a comma: the gender of a participle in the stretches before it ("F", "M", "N") */
+  "gender-across"?: string | F;
   "as-nominative"?: boolean;
   vocative?: boolean;
   opener?: boolean;

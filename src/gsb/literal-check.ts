@@ -277,7 +277,14 @@ export function verseProblems(env: Env, ref: string, words: WordRow[]): Finding[
       u(ua, "role") === "the" &&
       (is(b, "N", "A") || isParticiple(b)) &&
       caseOf(b) !== false &&
-      !agree(ua, b)
+      !agree(ua, b) &&
+      // (not a genitive between the article and its noun: τὸν πάντων
+      // ἐπόπτην, τὸν πάντων δεσπότην, #224)
+      !(
+        caseOf(b) === "G" &&
+        caseOf(ua) !== "G" &&
+        units.slice(k + 2, k + 4).some((y) => is(y, "N") && agree(ua, y))
+      )
     ) {
       out.push([
         "article-disagrees",

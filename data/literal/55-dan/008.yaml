@@ -7,18 +7,18 @@
 - verse: 1
   status: draft
   literal:
-    - ["Of year", [1, year, "ἔτος"]]
-    - ["third,", 2]
-    - ["Baltasar", [4, name, "Βαλτασάρ (II)"]]
-    - ["reigning,", [3, reign, "βασιλεύω"]]
+    - ["Of third", 2]
+    - ["year", [1, year, "ἔτος"]]
+    - ["Baltasar", [4, name, "Βαλτασάρ"]]
+    - ["reigning", [3, reign, "βασιλεύω"]]
     - ["sight", [5, sight, "ὅρασις"]]
     - ["which", 6]
     - ["I", 8]
     - ["Daniel", 9]
     - ["saw", 7]
     - ["after", [10, after]]
-    - ["my", [11, infinitive], 13]
-    - ["seeing", 12]
+    - ["my", 13]
+    - ["seeing", [11, infinitive], 12]
     - ["the first.", 14, 15]
 
 - verse: 2
@@ -148,9 +148,8 @@
     - ["And", 1]
     - ["he/she/it came", 2]
     - ["upon", 3]
-    - ["the ram,", 4, [5, ram, "κριός"]]
-    - ["the [one]", 6]
-    - ["having", 9]
+    - ["the ram", 4, [5, ram, "κριός"]]
+    - ["the [one] having", 6, 9]
     - ["the horns,", 7, 8]
     - ["which", 10]
     - ["I saw", 11]
@@ -204,11 +203,12 @@
     - ["crushed", [40, crush, "συντρίβω"]]
     - ["it,", 41]
     - ["and", 42]
+    - ["[there]"]
+    - ["was not", 43, 44]
     - ["the [one] delivering", 45, 46]
     - ["the ram", 47, [48, ram, "κριός"]]
     - ["from", 49]
-    - ["the male goat", 50, [51, male-goat, "τράγος"]]
-    - ["was not.", 43, 44]
+    - ["the male goat.", 50, [51, male-goat, "τράγος"]]
 
 - verse: 8
   status: draft

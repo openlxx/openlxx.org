@@ -482,8 +482,8 @@
     - ["For", 2]
     - ["as", 1]
     - ["Haman", [3, name, "Ἁμάν"]]
-    - ["of Hamadathes,", [4, name, "Ἁμαδάθης"]]
-    - ["Makedon,", [5, macedonian, "Μακεδών"]]
+    - ["of Hamadathes", [4, name, "Ἁμαδάθης"]]
+    - ["Makedon", 5]
     - ["to the truths", 6, [7, truth, "ἀλήθεια"]]
     - ["foreign", [8, foreign, "ἀλλότριος"]]
     - ["of the blood", 9, 12]
@@ -694,9 +694,8 @@
     - ["to the thirteenth", 12, [13, thirteenth, "τρισκαιδέκατος"]]
     - ["of the twelfth", 14, [15, twelfth, "δωδέκατος"]]
     - ["month", [16, month, "μήν"]]
-    - ["of Adar,", [17, name, "Ἀδάρ"]]
-    - ["on the", 18]
-    - ["same", [19, same]]
+    - ["of Adar", [17, name, "Ἀδάρ"]]
+    - ["on the same", 18, [19, same]]
     - ["day;", 20]
 
 - verse: "12u"
