@@ -2399,3 +2399,25 @@ describe("tooling round 11 (#218)", () => {
     ]);
   });
 });
+
+describe("words in a note the collated check took for sigla (#217)", () => {
+  const collated = (sigla: string, line: string, book: string) =>
+    uncollated(book, parseApparatus(`${HEAD}# collated ${sigla}\n${line}\n`));
+  it("reads verse numbers after `vv.` as verses (Num 35:4)", () => {
+    expect(
+      collated("AF", "35:4 δωσετε] δωσεται A (ita infra vv. 7, 8, 13, 14 bis)", "num")
+    ).toEqual([]);
+  });
+  it("reads a capital before `vestigia` as a letter (1 Chr 8:36)", () => {
+    expect(collated("A", "8:36 Μαισα] sup M vestigia appar ras et litur in B", "1chr")).toEqual([]);
+  });
+  it("reads a Greek capital after an article in a lemma as a name, and matches it (Ps 29:1)", () => {
+    expect(collated("ℵARTU", "29:1 του Δ ] τω Δ. ℵA Δ. RU", "ps")).toEqual([]);
+    expect(matchLemma(["του", "Δ"], words("τοῦ οἴκου, τοῦ Δαυείδ."))).toEqual({
+      spans: [[3, 4]],
+    });
+  });
+  it("takes an italic margin siglum for its manuscript (Gen 117, `D𝐸F`)", () => {
+    expect(collated("D𝐸F", "42:38 {ἂν} εαν 𝐸F", "gen")).toEqual([]);
+  });
+});
