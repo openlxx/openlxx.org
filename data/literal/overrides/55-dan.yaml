@@ -81,6 +81,21 @@
 - word: "dan.8.4#4"
   tag: "V-2AAI-1S"
   why: "Daniel still tells the vision: \"I saw\"."
+- word: "dan.8.6#11"
+  tag: "V-2AAI-1S"
+  why: "ὃν εἶδον: Daniel still tells the vision, \"which I saw\" (this replaces the verse's pin, #224)."
+- word: "dan.8.7#2"
+  tag: "V-2AAI-1S"
+  why: "καὶ εἶδον αὐτόν: Daniel still tells the vision, \"And I saw him\" (this replaces the verse's pin, #224)."
+- word: "dan.7.1#15"
+  english: "his/its"
+  why: "ἐπὶ τῆς κοίτης αὐτοῦ: Daniel's couch, but the nearest noun ὅραμα gave \"its\"; the open form (this and #24 replace the verse's pin, #224)."
+- word: "dan.7.1#24"
+  sense: sum
+  why: "εἰς κεφάλαια λόγων: a summary of the words, \"sums\", not \"principals\"."
+- word: "dan.3.6#3"
+  english: "who"
+  why: "πᾶς ὃς ἄν: \"every [one] who ever\", a person (rule 16a; this replaces the verse's pin, #224)."
 - word: "dan.8.4#23"
   subject: ""
   why: "πάντα τὰ θηρία οὐκ ἔστησαν: the beasts are the subject; no second \"they\"."
@@ -117,88 +132,6 @@
 - word: "dan.8.25#4"
   after: "[is]"
   why: "ἐπὶ τοὺς ἁγίους τὸ διανόημα αὐτοῦ: verbless, does not read without it."
-- verse: "dan.8.1"
-  why: "Βαλτασάρ here is the king Belshazzar (lemma Βαλτασάρ (II), as 5:1 and 7:1), and βασιλεύοντος Βαλτασάρ is a genitive absolute: the rule gave \"over reigning\" (the verb's own genitive field put on the participle) and \"which I saw Daniel\". Written as the rules would: \"Belshazzar reigning\", \"which I Daniel saw\". Rule faults: a verb's (genitive) helper on its own genitive participle; genitive absolute with an indeclinable name; ἐγὼ Δανιήλ after the verb."
-  literal:
-    - ["Of year", [1, year, "ἔτος"]]
-    - ["third,", 2]
-    - ["Baltasar", [4, name, "Βαλτασάρ (II)"]]
-    - ["reigning,", [3, reign, "βασιλεύω"]]
-    - ["sight", [5, sight, "ὅρασις"]]
-    - ["which", 6]
-    - ["I", 8]
-    - ["Daniel", 9]
-    - ["saw", 7]
-    - ["after", [10, after]]
-    - ["my", [11, infinitive], 13]
-    - ["seeing", 12]
-    - ["the first.", 14, 15]
-- verse: "dan.8.6"
-  why: "τὸν κριὸν τὸν τὰ κέρατα ἔχοντα: the rule gave \"the ram the the horns having\" (a doubled-word error); written as 8:20 renders τὸν ἔχοντα τὰ κέρατα, \"the [one] having the horns\". εἶδον is Daniel's \"I saw\". Rule fault: article + article + noun + participle."
-  literal:
-    - ["And", 1]
-    - ["he/she/it came", 2]
-    - ["upon", 3]
-    - ["the ram,", 4, [5, ram, "κριός"]]
-    - ["the [one]", 6]
-    - ["having", 9]
-    - ["the horns,", 7, 8]
-    - ["which", 10]
-    - ["I saw", 11]
-    - ["having stood", 12]
-    - ["at", [13, at]]
-    - ["the gate,", 14, 15]
-    - ["and", 16]
-    - ["he/she/it ran", [17, run, "τρέχω"]]
-    - ["to", [18, to]]
-    - ["it", 19]
-    - ["in", 20]
-    - ["fury", [21, fury, "θυμός"]]
-    - ["of wrath.", 22]
-- verse: "dan.8.7"
-  why: "οὐκ ἦν ὁ ῥυόμενος τὸν κριὸν ἀπὸ τοῦ τράγου: the rule moved \"the [one] delivering\" before \"was not\" but left its object, \"was not the ram\" (false); the participle's object goes with it, as in 8:4. εἶδον is Daniel's \"I saw\". Rule fault: an articular participle subject moved without its accusative object."
-  literal:
-    - ["And", 1]
-    - ["I saw", 2]
-    - ["him", 3]
-    - ["bringing near", [4, bring-near, "προσάγω"]]
-    - ["to", [5, to]]
-    - ["the ram,", 6, [7, ram, "κριός"]]
-    - ["and", 8]
-    - ["he/she/it was angered", 9]
-    - ["upon", 10]
-    - ["it;", 11]
-    - ["and", 12]
-    - ["he/she/it struck", [13, strike, "πατάσσω"]]
-    - ["the ram", 14, [15, ram, "κριός"]]
-    - ["and", 16]
-    - ["crushed", [17, crush, "συντρίβω"]]
-    - ["its", 21]
-    - ["two", [18, absorbed], 19]
-    - ["horns,", 20]
-    - ["and", 22]
-    - ["no longer", 23]
-    - ["was", 24]
-    - ["strength", 25]
-    - ["in", 26]
-    - ["the ram", 27, [28, ram, "κριός"]]
-    - ["to stand", 29]
-    - ["opposite", 30]
-    - ["the male goat;", 31, [32, male-goat, "τράγος"]]
-    - ["and", 33]
-    - ["he/she/it mangled", [34, mangle]]
-    - ["it", 35]
-    - ["upon", 36]
-    - ["the earth", 37, 38]
-    - ["and", 39]
-    - ["crushed", [40, crush, "συντρίβω"]]
-    - ["it,", 41]
-    - ["and", 42]
-    - ["the [one] delivering", 45, 46]
-    - ["the ram", 47, [48, ram, "κριός"]]
-    - ["from", 49]
-    - ["the male goat", 50, [51, male-goat, "τράγος"]]
-    - ["was not.", 43, 44]
 - verse: "dan.8.13"
   why: "The rule split ὁ ἕτερος ἅγιος (\"the other said holy\") and scattered the question (\"Until who will the vision also the sacrifice ... stand\"). Ἕως τίνος is \"until what [time]\" (as Exod 10:3); καί joins the sacrifice, \"and\"; τὰ ἅγια neuter plural, \"the holy [things]\". ἤκουον is Daniel's \"I was hearing\". Rule faults: article + adjective + adjective subject; a question with several subjects joined by καί after the verb."
   literal:
@@ -361,7 +294,7 @@
     - ["three times", 60]
     - ["of the day.", 61, 62]
 - verse: "dan.6.12"
-  why: "οὐχ ὁρισμὸν ὡρίσω ...; is a question expecting yes; the οὐ-question rule inverts only with the verb right after οὐ, so \"not determination you defined\" read as a denial (rule fault). τοῖς Μήδων καὶ Περσῶν δόγμασιν: the article goes with δόγμασιν past the genitives, \"by the decrees of Medes and of Persians\", not \"to the [ones] of Medes ... to decrees\" (rule fault: article separated from its noun by genitives). Also: εὔξηται εὐχήν \"petition petition\", ἀξιώσῃ ἀξίωμα \"beseech plea\" as 6:5, 6:7; \"any god\"; Ἀκριβὴς ὁ λόγος verbless \"[is]\"; εἶπον third plural (the accusers); ἕστηκέ μοι τοῦτο with τοῦτο the subject; ποιήσω of an act, \"do\"."
+  why: "οὐχ ὁρισμὸν ὡρίσω ...; is a question expecting yes; the οὐ-question rule inverts only with the verb right after οὐ, so \"not determination you defined\" read as a denial (rule fault). τοῖς Μήδων καὶ Περσῶν δόγμασιν: the article goes with δόγμασιν past the genitives, \"by the decrees of Medes and of Persians\", not \"to the [ones] of Medes ... to decrees\" (rule fault: article separated from its noun by genitives). Also: εὔξηται εὐχήν \"petition petition\", ἀξιώσῃ ἀξίωμα \"beseech plea\" as 6:5, 6:7; \"any god\"; Ἀκριβὴς ὁ λόγος verbless \"[is]\"; εἶπον third plural (the accusers); ἕστηκέ μοι τοῦτο with τοῦτο the subject; ποιήσω of an act, \"do\". Still kept (#224, 2026-12-04): Swete's raised point after βασιλεῦ ends the sentence before the question mark, so the rules see no question (\"you did not define\"); the article of τοῖς Μήδων καὶ Περσῶν δόγμασιν is read before a plural name (\"to the [ones] of Medoi and Persai to decrees\"); εἶπον is read first person; and ἕστηκέ μοι τοῦτο keeps τοῦτο after the verb."
   literal:
     - ["At that time", 1]
     - ["these", 2]
@@ -602,26 +535,6 @@
     - ["which", 36]
     - ["Nabouchodonosor", [38, name, "Ναβουχοδονοσόρ"]]
     - ["set up.", [37, set-up, "ἵστημι"]]
-- verse: "dan.3.6"
-  why: "αὐτῇ τῇ ὥρᾳ: the intensive αὐτός before article + noun, \"in the hour itself\"; the rules gave the pronoun \"her to the hour\" (rule fault, as lev.22.30, esth.8.1). πᾶς ὃς ἄν: \"every [one] who ever\", a person (rule 16a)."
-  literal:
-    - ["and", 1]
-    - ["every", [2, every]]
-    - ["who", 3]
-    - ["ever", 4]
-    - ["not", 5]
-    - ["having fallen", 6]
-    - ["worship,", [7, worship, "προσκυνέω"]]
-    - ["in the", 9]
-    - ["hour", 10]
-    - ["itself", [8, intensive]]
-    - ["they will throw", [11, throw-in, "ἐμβάλλω"]]
-    - ["him", 12]
-    - ["in", {cont: 11}]
-    - ["into", 13]
-    - ["the furnace", 14, 15]
-    - ["of the fire", 16, 17]
-    - ["the [one] burning.", 18, 19]
 - verse: "dan.3.91"
   why: "ἐν τῷ ἀκοῦσαι τὸν βασιλέα ὑμνούντων αὐτῶν: the accusative is the infinitive's subject and the genitive participle with αὐτῶν its object, \"in the king's hearing them hymning\"; the rules made the king the one heard (rule fault: ἀκούω takes a genitive object, so the accusative after its articular infinitive should be the subject). The rest as generated with the word overrides of this verse."
   literal:
@@ -661,37 +574,6 @@
     - ["to the king,", 39, 40]
     - ["Truly,", 41]
     - ["king.", 42]
-- verse: "dan.3.93"
-  why: "ἐκάλεσεν αὐτοὺς ἐξ ὀνόματος Σεδράχ, ...: the king's call opens at the names, vocatives, \"called them out of name, Shadrach, ..., go forth\"; the rules read the names as genitives of ὀνόματος, \"out of name of Shadrach\" (rule fault: speech opening at a capital name after a verb of calling and a noun)."
-  literal:
-    - ["And", 1]
-    - ["the king", 3, 4]
-    - ["having approached", 2]
-    - ["to", [5, to]]
-    - ["the door", 6, 7]
-    - ["of the furnace", 8, 9]
-    - ["burning", 10]
-    - ["with the fire", 11, 12]
-    - ["called", 13]
-    - ["them", 14]
-    - ["out of", 15]
-    - ["name,", 16]
-    - ["Sedrach,", [17, name, "Σεδράχ"]]
-    - ["Misach,", [18, name, "Μισάχ"]]
-    - ["Abdenago,", [19, name, "Ἀβδεναγώ"]]
-    - ["the servants", 20, [21, servant, "παῖς"]]
-    - ["of God", [22, unrendered], 23]
-    - ["of the gods", 24, [25, god, "θεός"]]
-    - ["of the most high,", 26, 27]
-    - ["go forth", 28]
-    - ["out of", 29]
-    - ["the fire.", 30, 31]
-    - ["Therefore", 33]
-    - ["so", 32]
-    - ["the men", 35, 36]
-    - ["out of [the] midst", 37, [38, midst]]
-    - ["of the fire", 39, 40]
-    - ["went forth.", 34]
 - word: "dan.2.5#36"
   tag: "A-ASN"
   why: "εἰς τὸ βασιλικόν: neuter, agreeing with its article."
@@ -773,28 +655,6 @@
 - word: "dan.2.12#8"
   subject: ""
   why: "ὁ βασιλεὺς ... προσέταξεν: the king is the stated subject; no second pronoun."
-- verse: "dan.2.19"
-  why: "ἐν αὐτῇ τῇ νυκτί: the intensive with article + noun, \"in the night itself\"; the rules gave the pronoun \"in her\" (or with the intensive sense, \"in itself by the night\": the dative helper of νύξ after ἐν; rule fault, as lev.22.30)."
-  literal:
-    - ["At that time", 1]
-    - ["to Daniel", [2, unrendered], 3]
-    - ["in", 4]
-    - ["vision", 5]
-    - ["in", 6]
-    - ["the night", 8, 9]
-    - ["itself", [7, intensive]]
-    - ["the mystery", 10, 11]
-    - ["of the king", 12, 13]
-    - ["was brought to light", [14, bring-to-light, "ἐκφαίνω"]]
-    - ["distinctly.", [15, distinctly, "εὐσήμως"]]
-    - ["At that time", 16]
-    - ["Daniel", 17]
-    - ["blessed", [18, bless, "εὐλογέω"]]
-    - ["the most high", 19, [21, attributive], [22, most-high, "ὕψιστος"]]
-    - ["lord,", 20]
-    - ["and", 23]
-    - ["having cried forth", [24, cry-forth, "ἐκφωνέω"]]
-    - ["he said", 25]
 - verse: "dan.2.20"
   why: "ὅτι ἡ σοφία καὶ ἡ μεγαλωσύνη αὐτοῦ ἐστι: αὐτοῦ is the predicate genitive, \"the wisdom and the majesty is his\" (the one blessed), and ὅτι gives the reason; the rules made it a possessive on the nearest noun, \"its majesty is\" (rule fault: a genitive pronoun right before εἰμί after a subject list)."
   literal:
@@ -871,6 +731,15 @@
 - word: "dan.9.15#17"
   english: "with your"
   why: "τῷ βραχίονί σου τῷ ὑψηλῷ: instrumental dative, \"with your high arm\"; \"to your high arm\" is false."
+- word: "dan.9.16#41"
+  before: "[are]"
+  why: "Ἰερουσαλὴμ καὶ ὁ δῆμός σου, κύριε, εἰς ὀνειδισμόν: a verbless clause, \"[are] into disgrace\" (this and #44 replace the verse's pin, #224)."
+- word: "dan.9.16#44"
+  tag: "A-DPM"
+  why: "ἐν πᾶσι τοῖς περικύκλῳ ἡμῶν: the peoples all around, \"all the [ones]\", masculine; the neuter reading gave \"[things]\"."
+- word: "dan.3.93#17"
+  tag: "N-VSM"
+  why: "ἐκάλεσεν αὐτοὺς ἐξ ὀνόματος Σεδράχ, Μισάχ, Ἀβδεναγώ, οἱ παῖδες ...: the names are the ones called, vocatives, not the genitive of ὀνόματος (this replaces the verse's pin, #224)."
 - word: "dan.9.17#18"
   tag: "N-NSN"
   why: "ἐπιβλεψάτω τὸ πρόσωπόν σου: the face is the subject of the third person imperative, \"let your face look\"; read as object it gave \"let him/her/it gaze your face\", a false actor."
@@ -912,49 +781,6 @@
 - word: "dan.9.27#60"
   after: "[place]"
   why: "ἐπὶ τὸ ἱερόν: the neuter adjective used as a noun, the sacred [place] (the temple), not an attribute of βδέλυγμα, the subject of ἔσται. For the owner: whether ἱερόν \"temple\" needs a sense of its own (ναός has \"temple\")."
-- verse: "dan.9.16"
-  why: "ὄρους τοῦ ἁγίου σου: the rules left the noun before its articular adjective and moved σου, \"of mountain of your holy\", as if \"your holy [one]\" (rule fault: anarthrous noun + article + adjective + possessive); here \"of your holy mountain\". ὅτι gives the reason; the verbless clause Ἰερουσαλὴμ καὶ ὁ δῆμός σου ... εἰς ὀνειδισμόν gets [are]; τοῖς περικύκλῳ is substantival, \"the [ones] all around\"."
-  literal:
-    - ["Master,", 1]
-    - ["according to", 2]
-    - ["your", 5]
-    - ["righteousness", [3, absorbed], 4]
-    - ["let", [6, turn-back, "ἀποστρέφω"]]
-    - ["your", 9]
-    - ["fury", [7, absorbed], 8]
-    - ["and", 10]
-    - ["your", 13]
-    - ["wrath", [11, absorbed], 12]
-    - ["turn back", {cont: 6}]
-    - ["from", 14]
-    - ["your", 17]
-    - ["city", [15, absorbed], 16]
-    - ["Ierousalem,", [18, name, "Ἰερουσαλήμ"]]
-    - ["of your", 22]
-    - ["holy", [20, attributive], 21]
-    - ["mountain;", 19]
-    - ["because", [23, because]]
-    - ["in", 24]
-    - ["our", 27]
-    - ["sins", [25, absorbed], 26]
-    - ["and", 28]
-    - ["in", 29]
-    - ["the ignorances", 30, [31, ignorance, "ἄγνοια"]]
-    - ["of our", 34]
-    - ["fathers", [32, absorbed], 33]
-    - ["Ierousalem", [35, name, "Ἰερουσαλήμ"]]
-    - ["and", 36]
-    - ["your", 39]
-    - ["clan,", [37, absorbed], 38]
-    - ["lord,", 40]
-    - ["[are]"]
-    - ["into", 41]
-    - ["disgrace", 42]
-    - ["in", 43]
-    - ["all", 44]
-    - ["the [ones]", 45]
-    - ["all around", [46, all-around, "περικύκλῳ"]]
-    - ["of us.", 47]
 - word: "dan.4.3#1"
   sense: how
   why: "ὡς μεγάλα καὶ ἰσχυρά: an exclamation, \"How great and strong\", not a comparison."
@@ -1067,7 +893,7 @@
   english: "his/its"
   why: "As dan.4.37#339."
 - verse: "dan.4.19"
-  why: "Μεγάλως δὲ ἐθαύμασεν ὁ Δανιὴλ καὶ ὑπόνοια κατέσπευδεν αὐτόν: two clauses; the rules joined Daniel and ὑπόνοια as one subject of ἐθαύμασεν (\"Daniel and suspicion marveled at\") and gave κατέσπευδεν a pronoun (rule fault: a nominative after καί before its own finite verb is not a member of the subject before). The genitive absolutes τρόμου λαβόντος αὐτόν and ἀλλοιωθείσης τῆς ὁράσεως αὐτοῦ, subject after the participle, were not recognized (\"of trembling having taken it\"); ὥραν μίαν \"one hour\" (Swete's raised point after ὥραν kept in the Greek); φωνῇ πραείᾳ \"with meek voice\". Otherwise as generated."
+  why: "Μεγάλως δὲ ἐθαύμασεν ὁ Δανιὴλ καὶ ὑπόνοια κατέσπευδεν αὐτόν: two clauses; the rules joined Daniel and ὑπόνοια as one subject of ἐθαύμασεν (\"Daniel and suspicion marveled at\") and gave κατέσπευδεν a pronoun (rule fault: a nominative after καί before its own finite verb is not a member of the subject before). The genitive absolutes τρόμου λαβόντος αὐτόν and ἀλλοιωθείσης τῆς ὁράσεως αὐτοῦ, subject after the participle, were not recognized (\"of trembling having taken it\"); ὥραν μίαν \"one hour\" (Swete's raised point after ὥραν kept in the Greek); φωνῇ πραείᾳ \"with meek voice\". Otherwise as generated. Still kept (#224, 2026-12-04): the rules now give both clauses and both genitive absolutes, but αὐτόν and αὐτοῦ take τρόμου, the genitive absolute's own subject, as antecedent (\"having taken it\", \"its sight\"), and Swete's point splits ὥραν· μίαν (\"hour; one\")."
   literal:
     - ["But", 2]
     - ["greatly", 1]
@@ -1329,88 +1155,6 @@
     - ["written in", [46, write-in, "ἐγγράφω"]]
     - ["in", 47]
     - ["the scroll.", 48, 49]
-- verse: "dan.12.5"
-  why: "Καὶ εἶδον ἐγὼ Δανιήλ: \"I Daniel\", the name in apposition to ἐγώ; \"I saw Daniel\" made Daniel the object, a wrong reading. δύο ἕτεροι is the stated subject of εἱστήκεισαν: no \"they\". Rule fault: a name after ἐγώ + verb."
-  literal:
-    - ["And", 1]
-    - ["I", 3]
-    - ["Daniel", 4]
-    - ["saw,", 2]
-    - ["and", 5]
-    - ["behold", [6, behold]]
-    - ["two", 7]
-    - ["other", 8]
-    - ["had stood,", 9]
-    - ["one", 10]
-    - ["from this side", 11]
-    - ["of the river", 12, 13]
-    - ["and", 14]
-    - ["one", 15]
-    - ["from this side.", 16]
-- verse: "dan.12.8"
-  why: "παρ’ αὐτὸν τὸν καιρόν: the intensive in predicate position, \"the season itself\"; \"beside him the season\" made a person of it. Κύριε: Daniel to the man clothed in linen of 12:6-7, a courteous \"lord\", not God. τίς ἡ λύσις: \"what [is] the untying\"; the τί rule does not cover feminine τίς of a thing, and \"who\" was wrong. τίνος: \"of whom\"."
-  literal:
-    - ["And", 1]
-    - ["I", 2]
-    - ["heard", 3]
-    - ["and", 4]
-    - ["I did not think through", 5, [6, think-through, "διανοέομαι"]]
-    - ["beside", 7]
-    - ["the season", 9, 10]
-    - ["itself,", [8, intensive]]
-    - ["and", 11]
-    - ["I said,", 12]
-    - ["Lord,", [13, lord]]
-    - ["what", 14]
-    - ["[is]"]
-    - ["the untying", 15, [16, untying, "λύσις"]]
-    - ["of this", 19]
-    - ["word,", [17, absorbed], 18]
-    - ["and", 20]
-    - ["of whom", 21]
-    - ["[are]"]
-    - ["these", 24]
-    - ["parables?", [22, absorbed], [23, parable, "παραβολή"]]
-- verse: "dan.7.1"
-  why: "Ἔτους πρώτου βασιλεύοντος Βαλτασάρ: \"Of first year\" (πρώτου agrees with ἔτους), then a genitive absolute with the king Belshazzar (lemma Βαλτασάρ (II)) as subject; the rules gave \"Of year first over reigning\", taking the genitive πρώτου as βασιλεύω's object (rule fault: a genitive adjective agreeing with the noun before it is not a verb's genitive object). αὐτοῦ: open \"his/its\" (ὅραμα nearest, Daniel the person). ἔγραψεν: Daniel is its stated subject, no pronoun. εἰς κεφάλαια λόγων: κεφάλαιον sense sum, a summary of the words."
-  literal:
-    - ["Of first", 2]
-    - ["year,", [1, year, "ἔτος"]]
-    - ["Baltasar", [4, name, "Βαλτασάρ (II)"]]
-    - ["reigning", [3, reign, "βασιλεύω"]]
-    - ["over country", 5]
-    - ["of Babylonia,", [6, name, "Βαβυλωνία"]]
-    - ["Daniel", 7]
-    - ["vision", 8]
-    - ["saw", [9, see, "ὁράω"]]
-    - ["beside", 10]
-    - ["head", 11]
-    - ["upon", 12]
-    - ["his/its", 15]
-    - ["couch.", [13, absorbed], [14, couch, "κοίτη"]]
-    - ["At that time", 16]
-    - ["Daniel", 17]
-    - ["the vision,", 18, 19]
-    - ["which", 20]
-    - ["he/she/it saw,", 21]
-    - ["wrote", 22]
-    - ["into", 23]
-    - ["sums", [24, sum, "κεφάλαιον"]]
-    - ["of words.", 25]
-- verse: "dan.7.18"
-  why: "Ὑψίστου, Swete's capital for God's title, was taken as the opening of speech (\"holy, Of most high\"); a capital genitive after its noun is not speech (rule fault, as ps.81.6, lam.3.35). ἅγιοι Ὑψίστου is the subject of παραλήψονται and moves before it."
-  literal:
-    - ["and", 1]
-    - ["holy", 5]
-    - ["of Most high", 6]
-    - ["will take along", [2, take-along, "παραλαμβάνω"]]
-    - ["the kingdom", 3, 4]
-    - ["and", 7]
-    - ["will hold fast", [8, hold-fast, "κατέχω"]]
-    - ["the kingdom", 9, 10]
-    - ["until", 11]
-    - ["the age", 12, 13]
-    - ["of the ages.", 14, 15]
 - word: "dan.7.2#5"
   tag: "V-IAI-1S"
   why: "Ἐπὶ τῆς κοίτης μου ἐθεώρουν: Daniel speaks, first singular."
@@ -1818,63 +1562,9 @@
 - word: "dan.3.90#20"
   english: "his/its"
   why: "αὐτοῦ: the nearest noun is αἰῶνα, not its referent; the open form (rule 16a)."
-- verse: "dan.3.46"
-  why: "οἱ ἐμβάλλοντες αὐτοὺς ὑπηρέται τοῦ βασιλέως: the article's noun is ὑπηρέται, with the participle and its object between; the rules moved only \"the [ones] throwing in\" before the verb and left \"them underlings\" after it, \"did not pause them underlings\" (rule fault: an attributive participle with its object between article and noun; the subject phrase should move whole)."
-  literal:
-    - ["And", 1]
-    - ["the underlings", 4, 7]
-    - ["of the king", 8, 9]
-    - ["throwing", [5, throw-in, "ἐμβάλλω"]]
-    - ["them", 6]
-    - ["in", {cont: 5}]
-    - ["did not pause", 2, [3, pause, "διαλείπω"]]
-    - ["burning", [10, burn, "καίω"]]
-    - ["the furnace.", 11, 12]
-    - ["And", 13]
-    - ["when", 14]
-    - ["they threw in", [15, throw-in, "ἐμβάλλω"]]
-    - ["the three", 16, 17]
-    - ["into", 18]
-    - ["once", 19]
-    - ["into", 20]
-    - ["the furnace,", 21, 22]
-    - ["and", 23]
-    - ["the furnace", 24, [25, furnace, "κάμινος"]]
-    - ["was", 26]
-    - ["red-hot", [27, red-hot, "διάπυρος"]]
-    - ["according to", 28]
-    - ["its", 31]
-    - ["hotness", [29, absorbed], [30, hotness, "θερμασία"]]
-    - ["sevenfold;", [32, sevenfold, "ἑπταπλασίως"]]
-    - ["and", 33]
-    - ["when", 34]
-    - ["them", 35]
-    - ["they threw in,", [36, throw-in, "ἐμβάλλω"]]
-    - ["on one hand", 38]
-    - ["the [ones] throwing", 37, [39, throw-in, "ἐμβάλλω"]]
-    - ["them", 40]
-    - ["in", {cont: 39}]
-    - ["were", 41]
-    - ["high above", 42]
-    - ["of them,", 43]
-    - ["but", 45]
-    - ["they were burning under", [44, pronoun], [46, burn-under, "ὑποκαίω"]]
-    - ["from under", [47, from-under, "ὑποκάτωθεν"]]
-    - ["them", 48]
-    - ["naphtha", [49, naphtha, "νάφθα"]]
-    - ["and", 50]
-    - ["tow", [51, tow, "στιππύον"]]
-    - ["and", 52]
-    - ["pitch", [53, pitch, "πίσσα"]]
-    - ["and", 54]
-    - ["vine twig.", [55, vine-twig, "κληματίς"]]
 - word: "dan.3.25#11"
   subject: ""
   why: "στὰς δὲ Ἀζαρίας προσηύξατο ..., καὶ ἀνοίξας ... ἐξωμολογεῖτο: Azarias is still the subject, so no pronoun; the participle before the καί-joined verb gave \"he\" (this and #20 replace the verse's pin; ἅμα's \"together with\" now comes by rule, #224)."
-- word: "dan.3.25#20"
-  english: "the"
-  before: "[of]"
-  why: "ἐν μέσῳ τῷ πυρί: μέσῳ agrees with the fire, \"in [the] midst [of] the fire\", as Gen 37:7; the rules gave \"in [the] midst with the fire\"."
 - word: "dan.4.23#6"
   sense: that
   why: "ἡ ὅρασις ἣν εἶδες, ὅτι ἄγγελος ... ἀπεστάλη: what the sight was, \"that\"; the καὶ ὅτι after it follows (round 12b)."

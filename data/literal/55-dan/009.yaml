@@ -403,8 +403,8 @@
     - ["your", 17]
     - ["city", [15, absorbed], 16]
     - ["Ierousalem,", [18, name, "Ἰερουσαλήμ"]]
-    - ["of your", 22]
-    - ["holy", [20, attributive], 21]
+    - ["of your", [20, attributive], 22]
+    - ["holy", 21]
     - ["mountain;", 19]
     - ["because", [23, because]]
     - ["in", 24]
@@ -425,9 +425,8 @@
     - ["disgrace", 42]
     - ["in", 43]
     - ["all", 44]
-    - ["the [ones]", 45]
-    - ["all around", [46, all-around, "περικύκλῳ"]]
-    - ["of us.", 47]
+    - ["the [ones] all around", 45, [46, all-around, "περικύκλῳ"]]
+    - ["us.", 47]
 
 - verse: 17
   status: draft

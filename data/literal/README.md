@@ -1845,6 +1845,46 @@ that takes none in the list (ἀγαθόν μοι ὅτι ἐταπείνωσά�
 that you humbled me", Eccl 8:14 εἰσὶ δίκαιοι ὅτι φθάνει), is a `sense:
 that` override. τί ὅτι "why" stays an override.
 
+**Added for the Daniel faults** (#224, from #82; tests in the test file's
+"#224 (Daniel" lines):
+- *A genitive object before its verb.* A genitive personal pronoun right
+  before a verb whose genitive is its object (`genitive: ""`), with no
+  genitive right after the verb, takes no "of": αὐτοῦ δεήθητι "Him/it beg"
+  (Dan 4:27), ὅτι ἐμοῦ ἠμέλησας "because me you neglected" (Jer 4:17).
+- *ἵνα/ὅπως/ἐάν/ὅταν μή past a prepositional phrase*: the negation is the
+  verb's, as past an object phrase: ὅπως μὴ ἀπ’ αὐτῶν ἀρθῇ ὁ Δανιήλ "in
+  order that from them Daniel may not be lifted" (Dan 6:17).
+- *The impersonal συμβαίνω*: an accusative right after an anarthrous
+  infinitive of its clause is the infinitive's subject and goes before it:
+  συνέβη εἰς ὁράματα ... ἐμπεσεῖν τὸν βασιλέα "it befell into visions and
+  dreams the king to fall in" (Dan 2:1).
+- *Article + participle + its pronoun + the article's noun* (not a name,
+  κύριος or θεός, and not an accusative noun an active participle may take
+  as object, τὸν διδόντα ἡμῖν ὑετόν): the noun and its genitives come first,
+  then the participle with its pronoun, and the whole moves as a subject: οἱ
+  ἐμβάλλοντες αὐτοὺς ὑπηρέται τοῦ βασιλέως "the underlings of the king
+  throwing them in" (Dan 3:46), κατὰ τὴν περιγενηθεῖσαν αὐτῷ σύνεσιν "the
+  intelligence ... having accrued to him" (1 Chr 28:19).
+- *Genitive absolutes.* After ἔτι at a clause's start, a genitive subject, a
+  prepositional phrase, then the participle: the participle goes right
+  after its subject, ἔτι τοῦ λόγου ἐν τῷ στόματι τοῦ βασιλέως ὄντος
+  "Further the word being in the mouth of the king" (Dan 4:31). A noun
+  phrase after a nominative participle that takes no genitive is at its
+  clause's start too: καθὼς τακεῖσα θέρμης γενομένης "having melted warmth
+  having come to be" (Job 6:17).
+- *ἐν μέσῳ + a dative article*: μέσῳ agrees with the article and noun, which
+  take "[of]" for a helper: ἐν μέσῳ τῷ πυρί "in [the] midst [of] the fire"
+  (Gen 2:9, 37:7, Ezek 5:2, Dan 3:25; their overrides are retired).
+- *A participle's gender past a comma.* A third person singular verb right
+  after a comma, with no subject of its own, takes "he"/"she"/"it" from an
+  adverbial nominative singular participle in the stretches before it in
+  its sentence, past no finite verb, relative, speech or nominative noun or
+  pronoun: καὶ γενηθεῖσα ἐπιφανής, ἐπικαλεσαμένη ..., παρέλαβεν "she took
+  along" (Esth 5:1b), καὶ ἀναλαβὼν τοὺς δύο υἱοὺς αὐτοῦ, ..., ἦλθεν "he came"
+  (Gen 48:1).
+- *The intensive αὐτός after a preposition*, before article + a noun of
+  time: παρ’ αὐτὸν τὸν καιρόν "beside the season itself" (Dan 12:8).
+
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
 Swete's capital at the start of direct speech (which also gets a comma).

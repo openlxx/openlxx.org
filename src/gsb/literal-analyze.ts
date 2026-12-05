@@ -2092,6 +2092,9 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
         (caseOf(x) === "D" &&
           lemmaIn(noun, ...TIME_NOUNS) &&
           !(is(at(i - 1), "V") && noPost(at(i - 1)))) ||
+        // (a preposition's time: παρ’ αὐτὸν τὸν καιρόν "beside the season
+        // itself", #224)
+        (caseOf(x) === "A" && lemmaIn(noun, ...TIME_NOUNS) && is(at(i - 1), "PREP")) ||
         (caseOf(x) === "A" && genOf(x) === "N" && numOf(x) === "S" && !is(at(i - 1), "PREP")))
     ) {
       // (an adjective of its noun phrase now, for the helpers: ἐν αὐτῇ τῇ ὥρᾳ "in the hour itself")
@@ -2856,6 +2859,23 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
         )
     );
     const pIdx = p ? prev.indexOf(p) : -1;
+    // ἐν μέσῳ τῷ πυρί "in [the] midst [of] the fire": μέσῳ agrees with the
+    // article and noun after it, which take a supplied "[of]" as their helper
+    // (#224; Gen 2:9, 37:7, Ezek 5:2, Dan 3:25)
+    if (
+      c === "D" &&
+      is(x, "T") &&
+      p &&
+      p === prev[0] &&
+      lemmaIn(p, "μέσος") &&
+      u(p, "sense") === "midst" &&
+      T(u(p, "phrase-prep")) &&
+      caseOf(p) === "D"
+    ) {
+      prev.unshift(x);
+      acc.push(uPlus(x, { helper: "[of]" }));
+      continue;
+    }
     const takes =
       (c === "G" || c === "D") &&
       (isNominal(x) || T(u(x, "phrase"))) &&
@@ -3035,15 +3055,24 @@ function assignHelpers(env: Env, units: Unit[]): Unit[] {
     // object (dative "") and with no dative after that verb in its clause,
     // is that object, when the noun has no dative of its own (τῷ δακτύλῳ
     // ἐπιθήσει keeps "with", προτέραις ἡμέραις ἤκουσας "on")
+    // So is a genitive pronoun right before a verb whose genitive is its
+    // object (genitive ""): αὐτοῦ δεήθητι "him beg" (#224, Dan 4:27)
+    const genPronoun = c === "G" && is(x, "P") && verbK === 1 && u(x, "role") !== "possessive";
     const verbAfter: string | F = (() => {
-      if (c !== "D" || (gov && is(gov, "V", "PREP") && !govAcross) || verbK < 0) return false;
+      if ((c !== "D" && !genPronoun) || (gov && is(gov, "V", "PREP") && !govAcross) || verbK < 0)
+        return false;
       const k = verbK;
       const vb = us[k];
-      const f = field(unitSense(env, vb), "dative");
+      const f = field(unitSense(env, vb), key);
       if (f !== "" || tagField(tp(vb), "voice") === "P") return false;
-      const dat = (y: U): boolean => caseOf(y) === "D" && is(y, "N", "P", "T", "A");
-      for (let j = k + 1; j < us.length && !isStrongStop(u(us[j - 1], "post") as string); j++)
-        if (dat(us[j])) return false;
+      const dat = (y: U): boolean => caseOf(y) === c && is(y, "N", "P", "T", "A");
+      // (a genitive pronoun: only a genitive right after the verb is its
+      // object instead; περὶ τῶν ἁμαρτιῶν after it is the preposition's)
+      if (genPronoun) {
+        if (us[k + 1] && dat(us[k + 1])) return false;
+      } else
+        for (let j = k + 1; j < us.length && !isStrongStop(u(us[j - 1], "post") as string); j++)
+          if (dat(us[j])) return false;
       // (the one dative of its stretch: δεινῶς δέ μοι ὀργῇ ἐχρήσατο keeps "with")
       if (
         us
@@ -4286,6 +4315,13 @@ export function scanNp(
       }
       // σὰρξ κινουμένη ἐπὶ τῆς γῆς: an anarthrous participle agreeing with
       // an anarthrous common noun, with its complements
+      // (so does one moved after its articular noun: οἱ ἐμβάλλοντες αὐτοὺς
+      // ὑπηρέται "the underlings throwing them in", #224)
+      if (T(u(x, "attr-part")) && caseOf(x) === want && agree(head, x)) {
+        k++;
+        state = "pcomp";
+        continue;
+      }
       if (
         isParticiple(x) &&
         caseOf(x) === want &&
@@ -4935,7 +4971,18 @@ function markInfinitiveSubjects(env: Env, units: Unit[]): Unit[] {
           return p && (isNominal(p) || T(u(p, "phrase"))) && !is(p, "T");
         })()) ||
       (tagField(tp(x), "voice") === "P" && !isActiveVoice(sense, tagField(tp(x), "tense"))) ||
-      (k === i + 2 && sense !== false && sense.intransitive === true);
+      (k === i + 2 && sense !== false && sense.intransitive === true) ||
+      // συνέβη εἰς ὁράματα ... ἐμπεσεῖν τὸν βασιλέα "it befell the king to
+      // fall in": after the impersonal συμβαίνω of its clause the accusative
+      // is the infinitive's subject (#224, Dan 2:1)
+      (() => {
+        for (let j = i - 1; j >= 0; j--) {
+          const y = at(j);
+          if (!y || u(y, "cl") !== u(x, "cl") || isStrongStop(u(y, "post") as string)) return false;
+          if (isFinite(y)) return lemmaIn(y, "συμβαίνω") && tagField(tp(y), "person") === "3";
+        }
+        return false;
+      })();
     const s = at(k);
     // ζῆν αὐτόν "him to live", μὴ δύνασθαί σε ἰαθῆναι "you not to be able to
     // be healed": the accusative pronoun right after an intransitive
@@ -5049,6 +5096,12 @@ function markGenitiveAbsolutes(env: Env, units: Unit[]): Unit[] {
       !noPost(b) ||
       lemmaIn(b, "ἵνα", "ὅπως", "ἐάν", "ὅταν", "εἰ", "ὅτι", "διότι", "ἐπεί", "ὥστε", "ὡς") ||
       (is(b, "CONJ") && !(lemmaIn(b, "καί", "ἤ") && !!at(bk - 1) && caseOf(at(bk - 1)) === "G")) ||
+      // (or after a nominative participle that takes no genitive: καὶ
+      // φοβηθεὶς τρόμου λαβόντος αὐτόν "trembling having taken him", #224)
+      (isParticiple(b) &&
+        caseOf(b) === "N" &&
+        noPost(b) &&
+        field(unitSense(env, b), "genitive") === false) ||
       // (not after εἰμί/γίνομαι with its subject before it, whose genitive
       // is a predicate: τὸ πνεῦμά μου ... ἐγένετο ἐρίθου ἐγγιζούσης "came to
       // be of spinner drawing near"; καὶ ἐγένετο τῆς κιβωτοῦ εἰσπορευομένης
@@ -5100,6 +5153,53 @@ function markGenitiveAbsolutes(env: Env, units: Unit[]): Unit[] {
       });
     });
     v[i] = uPlus(x, { gabs: true, "gabs-done": true });
+  }
+  // ἔτι τοῦ λόγου ἐν τῷ στόματι τοῦ βασιλέως ὄντος "the word still being in
+  // the mouth of the king": after ἔτι at a clause's start, a genitive
+  // subject, then a prepositional phrase, then its participle (gabs-far: the
+  // participle goes after the subject, #224)
+  for (let i = 1; i < n; i++) {
+    const x = at(i) as Unit;
+    if (!(isParticiple(x) && caseOf(x) === "G" && !T(u(x, "gabs-done")) && !T(u(x, "gabs"))))
+      continue;
+    let q = i - 1;
+    while (
+      at(q) &&
+      noPost(at(q)) &&
+      is(at(q), "T", "N", "A", "P", "D") &&
+      !["N", "V"].includes(caseOf(at(q)) as string)
+    )
+      q--;
+    if (!(q < i - 1 && is(at(q), "PREP") && noPost(at(q)))) continue;
+    let start = q;
+    while (
+      start > 0 &&
+      caseOf(at(start - 1)) === "G" &&
+      is(at(start - 1), "T", "N", "A", "P") &&
+      noPost(at(start - 1))
+    )
+      start--;
+    const run = range(q - start, start);
+    const h = at(q - 1);
+    const b = at(start - 1);
+    const bb = at(start - 2);
+    if (
+      run.length === 0 ||
+      !is(h, "N", "P") ||
+      numOf(h) !== numOf(x) ||
+      !genAgree(h, x) ||
+      !lemmaIn(b, "ἔτι") ||
+      !(!bb || !noPost(bb) || is(bb, "CONJ"))
+    )
+      continue;
+    run.forEach((m, k) => {
+      v[m] = uPlus(at(m) as Unit, {
+        "gabs-subj": true,
+        "gabs-start": true,
+        ...(k > 0 ? { "gabs-in": true } : {}),
+      });
+    });
+    v[i] = uPlus(x, { gabs: true, "gabs-done": true, "gabs-far": true });
   }
   for (let i = 0; i < n; i++) {
     const x = at(i) as Unit;
@@ -7166,34 +7266,84 @@ function markHoti(env: Env, units: Unit[], prevUnits: readonly Unit[]): Unit[] {
   });
 }
 
+/**
+ * `mark-gender-across`: a third person singular verb right after a comma
+ * takes the gender of an adverbial nominative singular participle in the
+ * stretches before it in its sentence (καὶ γενηθεῖσα ἐπιφανής,
+ * ἐπικαλεσαμένη ..., παρέλαβεν "she took along"), which the render's gender
+ * rule, inside one stretch, cannot see (#224). Not past another finite verb,
+ * a relative, direct speech or a nominative noun or pronoun.
+ */
+function markGenderAcross(units: Unit[]): Unit[] {
+  const v = [...units];
+  for (let i = 1; i < v.length; i++) {
+    const x = v[i];
+    if (!(
+      isFinite(x) &&
+      tagField(tp(x), "person") === "3" &&
+      numOf(x) === "S" &&
+      !noPost(v[i - 1]) &&
+      !isStrongStop(u(v[i - 1], "post") as string)
+    ))
+      continue;
+    let part: U = false;
+    for (let k = i - 1; k >= 0; k--) {
+      const y = v[k];
+      if (isStrongStop(u(y, "post") as string) && k < i - 1) break;
+      if (T(u(y, "speech")) && k > 0) break;
+      if (isFinite(y) || is(y, "R")) {
+        part = false;
+        break;
+      }
+      if (caseOf(y) === "N" && is(y, "N", "P", "D") && u(y, "role") !== "possessive") {
+        part = false;
+        break;
+      }
+      if (
+        isParticiple(y) &&
+        caseOf(y) === "N" &&
+        numOf(y) === "S" &&
+        genOf(y) !== false &&
+        !T(u(y, "gabs")) &&
+        !(k > 0 && is(v[k - 1], "T"))
+      )
+        part = part || y;
+    }
+    if (part) v[i] = uPlus(x, { "gender-across": genOf(part) });
+  }
+  return v;
+}
+
 function verseUnitsByRule(env: Env, ref: string, words: WordRow[]): Unit[] {
-  return markNominal(
-    markSubjectBefore(
-      markPoieo(
-        env,
-        markAgents(
+  return markGenderAcross(
+    markNominal(
+      markSubjectBefore(
+        markPoieo(
           env,
-          markMayCont(
-            markSubstantives(
-              env,
-              markClauses(
-                markMh(
-                  env,
-                  assignVerseContext(
+          markAgents(
+            env,
+            markMayCont(
+              markSubstantives(
+                env,
+                markClauses(
+                  markMh(
                     env,
-                    markInfinitiveSubjects(
+                    assignVerseContext(
                       env,
-                      markGerunds(
+                      markInfinitiveSubjects(
                         env,
-                        markOaths(
+                        markGerunds(
                           env,
-                          assignHelpers(
+                          markOaths(
                             env,
-                            markGenitiveAbsolutes(
+                            assignHelpers(
                               env,
-                              markAddress(
+                              markGenitiveAbsolutes(
                                 env,
-                                assignRoles(env, collapsePhrases(env, baseUnits(env, ref, words)))
+                                markAddress(
+                                  env,
+                                  assignRoles(env, collapsePhrases(env, baseUnits(env, ref, words)))
+                                )
                               )
                             )
                           )

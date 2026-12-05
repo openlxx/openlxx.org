@@ -8,11 +8,11 @@
   status: draft
   literal:
     - ["Of first", 2]
-    - ["year,", [1, year, "ἔτος"]]
-    - ["Baltasar", [4, name, "Βαλτασάρ (II)"]]
+    - ["year", [1, year, "ἔτος"]]
+    - ["Baltasar", [4, name, "Βαλτασάρ"]]
     - ["reigning", [3, reign, "βασιλεύω"]]
     - ["over country", 5]
-    - ["of Babylonia,", [6, name, "Βαβυλωνία"]]
+    - ["of Babylonia", [6, name, "Βαβυλωνία"]]
     - ["Daniel", 7]
     - ["vision", 8]
     - ["saw", [9, see, "ὁράω"]]
@@ -470,7 +470,7 @@
     - ["holy", 5]
     - ["of Most high", 6]
     - ["will take along", [2, take-along, "παραλαμβάνω"]]
-    - ["the kingdom", 3, 4]
+    - ["the kingdom,", 3, 4]
     - ["and", 7]
     - ["will hold fast", [8, hold-fast, "κατέχω"]]
     - ["the kingdom", 9, 10]
