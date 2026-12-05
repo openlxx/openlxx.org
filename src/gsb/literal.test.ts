@@ -1353,6 +1353,36 @@ has("dan.3.3", "the [ones] enlisted stood opposite the image which");
 // #224: the intensive αὐτός after ἐν, before article + a singular noun
 has("esth.9.6", "in the city itself");
 has("dan.5.2", "in them to his comrades");
+// #224: article + adjective + possessive + noun: the possessive takes the article's place
+has("exod.15.6", "; your right hand, lord,");
+has("esth.8.12v", "in your eponymous feasts");
+// #224: an adjective + πᾶς + their noun: πᾶς first (past the adjective's article),
+// the adjective of the noun's gender; not a predicate opening its clause
+has("esth.1.1h", "And every righteous nation was troubled");
+has("exod.29.12", "but all the remaining blood");
+has("deut.27.26", "Cursed [is] every human");
+// #224: article + prepositional phrase (+ participle) + the article's noun
+has("esth.3.13d", "in all the tribes according to the inhabited earth");
+has("esth.3.13d", "the joint rule being gone straight by us blamelessly");
+has("esth.8.12q", "of the letters having been sent by Haman of Hamadathes");
+has("esth.8.12o", "the Ioudaioi handed over by the thrice-guilty into obliteration");
+has("dan.7.27", "of all the kingdoms under the heaven");
+has("isa.29.18", "the eyes of blind in the mist");
+has("1kgdms.6.15", "the golden gears upon it,");
+has("esth.4.17h", "your inheritance out of beginning");
+lacks("3kgdms.11.23", "Souba in Rhaemmaaer");
+lacks("job.1.3", "the easts from sun");
+lacks("lev.16.12", "of the [one] facing");
+// #224: article + adjective + a nominative adjective with no noun after: one subject
+has("dan.8.13", "and the other holy said to the phelmouni");
+has("gen.2.25", "And the two were naked");
+// #224: an articular participle after a comma is "the [one]"; a name's
+// apposition with its moved attributive moves with the name as subject
+has("dan.12.1", "Michael the great angel will pass by, the [one] having stood");
+has("4kgdms.22.8", "And Chelkeias the great priest said");
+// #224: δυσί of every gender; a demonstrative past a first or second person dative
+has("exod.4.9", "to these two signs");
+has("exod.12.14", "And this day will be to you memorial");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

@@ -133,7 +133,7 @@
   after: "[is]"
   why: "ἐπὶ τοὺς ἁγίους τὸ διανόημα αὐτοῦ: verbless, does not read without it."
 - verse: "dan.8.13"
-  why: "The rule split ὁ ἕτερος ἅγιος (\"the other said holy\") and scattered the question (\"Until who will the vision also the sacrifice ... stand\"). Ἕως τίνος is \"until what [time]\" (as Exod 10:3); καί joins the sacrifice, \"and\"; τὰ ἅγια neuter plural, \"the holy [things]\". ἤκουον is Daniel's \"I was hearing\". Rule faults: article + adjective + adjective subject; a question with several subjects joined by καί after the verb."
+  why: "The rule scattered the question (\"Until what will the vision also the sacrifice ... stand\"). Ἕως τίνος is \"until what [time]\" (as Exod 10:3); καί joins the sacrifice, \"and\"; τὰ ἅγια neuter plural, \"the holy [things]\". ἤκουον is Daniel's \"I was hearing\". Rule fault: a question with several subjects joined by καί after the verb. (ὁ ἕτερος ἅγιος as the subject, \"the other holy said\", is now by rule, #224.)"
   literal:
     - ["And", 1]
     - ["I was hearing", 2]
@@ -1042,47 +1042,6 @@
 - word: "dan.12.11#16"
   tag: "N-APF"
   why: "ἡμέρας χιλίας διακοσίας ἐνενήκοντα: accusative plural of extent with the numerals, \"thousand two hundred ninety days\", not genitive singular \"of day\"."
-- verse: "dan.12.1"
-  why: "παρελεύσεται Μιχαὴλ ὁ ἄγγελος ὁ μέγας, ὁ ἑστηκώς ...: Greek order was kept (subject-unsure: a name with a declined apposition), and \"will pass by Michael\" reads as passing Michael by; Michael is the subject. ὁ ἑστηκώς heads its participle (\"the [one] having stood\"). ἐκείνη ἡ ἡμέρα θλίψεως: a verbless clause, \"that [is] the day of affliction\". Rule faults: subject move past a name with a declined apposition; the article of a substantival participle in apposition."
-  literal:
-    - ["And", 1]
-    - ["according to", 2]
-    - ["that", 5]
-    - ["country", [3, absorbed], 4]
-    - ["Michael", 7]
-    - ["the great", 8, [10, attributive], 11]
-    - ["angel,", 9]
-    - ["the [one] having stood", 12, 13]
-    - ["upon", 14]
-    - ["the sons", 15, 16]
-    - ["of your", 19]
-    - ["people", [17, absorbed], 18]
-    - ["will pass by;", 6]
-    - ["that", 20]
-    - ["[is]"]
-    - ["the day", 21, 22]
-    - ["of affliction,", 23]
-    - ["such as", 24]
-    - ["did not come to be", 25, 26]
-    - ["from", 27]
-    - ["which", 28]
-    - ["they came to be", 29]
-    - ["until", 30]
-    - ["that", 33]
-    - ["day;", [31, absorbed], 32]
-    - ["and", 34]
-    - ["in", 35]
-    - ["that", 36]
-    - ["day", [37, absorbed], 38]
-    - ["all", 40]
-    - ["the people", 41, 42]
-    - ["will be raised high", 39]
-    - ["which", 43]
-    - ["ever", 44]
-    - ["be found", 45]
-    - ["written in", [46, write-in, "ἐγγράφω"]]
-    - ["in", 47]
-    - ["the scroll.", 48, 49]
 - word: "dan.7.2#5"
   tag: "V-IAI-1S"
   why: "Ἐπὶ τῆς κοίτης μου ἐθεώρουν: Daniel speaks, first singular."
