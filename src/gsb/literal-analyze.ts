@@ -1758,6 +1758,35 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
       v[i] = uPlus(x, { after: "[places]" });
     }
   }
+  // καὶ σώζων οὐκ ἔστιν παρὲξ ἐμοῦ "and saving [one] is not besides me": an
+  // anarthrous nominative participle opening its clause right before a
+  // negated εἰμί of its number is the verb's subject, not a gender cue
+  // ("saving he is not", #224)
+  for (let i = 0; i + 2 < n; i++) {
+    const x = at(i) as Unit;
+    const p = at(i - 1);
+    const vb = at(i + 2);
+    if (
+      isParticiple(x) &&
+      caseOf(x) === "N" &&
+      noPost(x) &&
+      !T(u(x, "phrase")) &&
+      u(x, "after") === false &&
+      (!p || !noPost(p) || lemmaIn(p, "καί", "ὅτι", "ἤ", "διότι")) &&
+      lemmaIn(at(i + 1), "οὐ") &&
+      noPost(at(i + 1)) &&
+      lemmaIn(vb, "εἰμί") &&
+      isFinite(vb) &&
+      tagField(tp(vb), "person") === "3" &&
+      numOf(vb) === numOf(x) &&
+      u(vb as Unit, "subject") === false &&
+      // (not with the participle's object after the verb: ζητῶν οὐκ ἔστιν αὐτήν)
+      !(at(i + 3) && caseOf(at(i + 3)) === "A")
+    ) {
+      v[i] = uPlus(x, { after: numOf(x) === "P" ? "[ones]" : "[one]" });
+      v[i + 2] = uPlus(vb as Unit, { subject: "" });
+    }
+  }
   // τὰ σά, τῶν σῶν: a possessive adjective with no noun, "your [things]"
   for (let i = 1; i < n; i++) {
     const x = at(i) as Unit;
