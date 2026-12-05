@@ -1326,6 +1326,33 @@ has("esth.5.1b", "having called upon the watcher of all God and savior, she took
 has("gen.48.1", "Manasse and Ephraim, he came");
 // #224: the intensive αὐτός after a preposition, before article + time noun
 has("dan.12.8", "beside the season itself");
+// #224: a negated εἰμί, a prepositional phrase, then an anarthrous participle
+// or adjective ending its stretch: existential, also past a καί-join
+has("ps.104.37", "and [there] was not in their tribes being weak");
+has("deut.7.14", "[there] will not be in you infertile not even barren");
+has("1kgdms.9.2", "[there] was not in sons of Israel good beyond him");
+// #224: an articular infinitive's subject: an indeclinable name before a
+// declined accusative name; a person before a genitive or περί after a verb
+// taking the genitive, whose genitive participle and pronoun are its object
+has("esth.5.9", "in Haman's seeing Mardochaios the Ioudaios in the court");
+has("esth.6.4", "in the king's inquiring concerning the benevolence");
+has("dan.3.91", "in the king's hearing them hymning");
+// #224: a date: a feminine one before τοῦ + a month's indeclinable name
+has("esth.1.1a", "reigning on the one of Neisa");
+has("esth.9.15", "on the fourteenth of Adar");
+// #224: article + genitive (reflexive, or genitives joined by καί) + an
+// adjective with no noun: "[things]"/"[ones]", the article of the adjective's gender
+has("esth.8.12s", "to use the lawful [things] of themselves");
+has("esth.1.3", "to the glorious [ones] of Persai and of Medoi");
+lacks("prov.17.18", "friends [ones]");
+lacks("esth.3.13b", "waveless [ones]");
+// #224: an articular prepositional phrase in a subject, past its moved possessive
+has("dan.11.16", "all the [things] in his hands will be accomplished");
+// #224: a participle subject leaves the verb a prepositional phrase whose noun a relative takes up
+has("dan.3.3", "the [ones] enlisted stood opposite the image which");
+// #224: the intensive αὐτός after ἐν, before article + a singular noun
+has("esth.9.6", "in the city itself");
+has("dan.5.2", "in them to his comrades");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

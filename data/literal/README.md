@@ -1318,7 +1318,14 @@ verbless, and always in brackets.
   noun after it, or the first verb of a later sentence that opens with a
   capital Καί (... ἐν Ἰσραήλ. Καὶ ἐγένετο ἀνὴρ Λευείτης "And [there] came to
   be man Leuites", Judg 19:1, #224). Not with a pronoun subject after it
-  (οὐκ ἔστιν βασιλεὺς Ἰσραὴλ οὗτος).
+  (οὐκ ἔστιν βασιλεὺς Ἰσραὴλ οὗτος). A negated singular εἰμί, then one
+  prepositional phrase, then an anarthrous present participle or adjective
+  that ends its stretch, or goes on with οὐδέ, ἤ or (an adjective) a
+  comparison, is existential too, also past a καί-join (#224): καὶ οὐκ ἦν ἐν
+  ταῖς φυλαῖς αὐτῶν ἀσθενῶν "and [there] was not in their tribes being
+  weak" (Ps 104:37), οὐκ ἔσται ἐν ὑμῖν ἄγονος οὐδὲ στεῖρα (Deut 7:14), οὐκ
+  ἦν ἐν υἱοῖς Ἰσραὴλ ἀγαθὸς ὑπὲρ αὐτόν. A participle with words of its own
+  after it stays a periphrastic "was not ... X-ing".
 - *A participle subject before a negated εἰμί* (#224): an anarthrous
   nominative participle opening its clause (first, or after punctuation,
   καί, ὅτι, ἤ or διότι) right before οὐ + a third person εἰμί of its
@@ -1884,6 +1891,41 @@ that` override. τί ὅτι "why" stays an override.
   (Gen 48:1).
 - *The intensive αὐτός after a preposition*, before article + a noun of
   time: παρ’ αὐτὸν τὸν καιρόν "beside the season itself" (Dan 12:8).
+
+**Added for the Esther and Daniel faults, round 2** (#224; tests in the
+test file's lines after "#224: a negated εἰμί, a prepositional phrase"):
+- *An articular infinitive's subject.* After a preposition, an
+  indeclinable name then a declined accusative name are the subject and the
+  object: ἐν τῷ ἰδεῖν Ἁμὰν Μαρδοχαῖον τὸν Ἰουδαῖον "in Haman's seeing
+  Mardochaios the Ioudaios" (Esth 5:9). After a preposition of time, with an
+  infinitive whose sense takes the genitive, an articular person before a
+  genitive or περί is the subject: ἐν τῷ πυνθάνεσθαι τὸν βασιλέα περὶ ... "in
+  the king's inquiring concerning" (Esth 6:4); a genitive participle with its
+  pronoun after that subject is the infinitive's object, not a genitive
+  absolute, and its pronoun stays oblique: ἐν τῷ ἀκοῦσαι τὸν βασιλέα
+  ὑμνούντων αὐτῶν "in the king's hearing them hymning" (Dan 3:91).
+- *Dates.* A feminine dative numeral or ordinal before τοῦ + a month's
+  indeclinable name is a date, "on", as before τοῦ μηνός: τῇ μιᾷ τοῦ Νεισά
+  "on the one of Neisa" (Esth 1:1a), τῇ τεσσαρεσκαιδεκάτῃ τοῦ Ἀδάρ (9:15).
+- *Article + genitive + an adjective with no noun.* The genitive goes after
+  the adjective, which ends its phrase (before punctuation, καί or nothing)
+  and takes "[things]"/"[ones]"; genitives may be joined by καί, and the
+  article keeps the adjective's gender where the adjective has its reading:
+  τοῖς ἑαυτῶν νομίμοις "the lawful [things] of themselves" (Esth 8:12s),
+  τοῖς Περσῶν καὶ Μήδων ἐνδόξοις "to the glorious [ones] of Persai and of
+  Medoi" (1:3). Not an adjective whose sense lists its plural as a noun's
+  (τῶν ἑαυτοῦ φίλων "of the friends of himself"), nor one whose noun comes
+  later (τοὺς τῶν ὑποτεταγμένων ἀκυμάτους διὰ παντὸς καταστῆσαι βίους).
+- *Subjects.* An articular prepositional phrase in a subject reaches past
+  its moved possessive: ἐπιτελεσθήσεται πάντα τὰ ἐν ταῖς χερσὶν αὐτοῦ "all
+  the [things] in his hands will be accomplished" (Dan 11:16). A participle
+  subject right after its verb leaves the verb a prepositional phrase whose
+  noun a relative takes up: ἔστησαν οἱ προσγεγραμμένοι κατέναντι τῆς εἰκόνος
+  ἧς ἔστησε "the [ones] enlisted stood opposite the image which ... set up"
+  (Dan 3:3).
+- *The intensive αὐτός after ἐν*, before article + a singular noun with no
+  possessive: ἐν αὐτῇ τῇ πόλει "in the city itself" (Esth 9:6); not ἐν
+  αὐτοῖς τοῖς ἑταίροις αὐτοῦ "in them to his comrades" (Dan 5:2).
 
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
