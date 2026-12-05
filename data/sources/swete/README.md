@@ -586,7 +586,12 @@ The header is as in the page files (`box` is the apparatus band, `Y0 Y1 X0
 X1`), with `collated` (tooling round 7): the margin siglum beside the
 first apparatus line, as printed (`A`, `AF`, `DE`, `ℵAQΓ`; `-` for none,
 Daniel's `Syr`), the manuscripts the leaf's notes collate besides the
-text's own. `apparatus ocr` writes it from Tesseract's English OCR of the
+text's own. A blank margin means no other manuscript is present: write
+`-` (owner, 2026-12-04, #217; 1 Kgdms 600-601, where A is lacking, and 3
+Kgdms 741). Where the margin is blank but the notes still cite a collated
+manuscript (Exod 165 and 168, Num 361 cite A and F), Swete left the siglum
+out: the check refuses `-` there, so leave the line unwritten and report
+the leaf. `apparatus ocr` writes it from Tesseract's English OCR of the
 margin (a suggestion: ℵ is read S, R or N) or says it could not;
 `apparatus collated BOOK LEAF SIGLA` sets it by hand. A witness whose
 manuscript is not in it, B, or the text's own where B is lacking (A in
