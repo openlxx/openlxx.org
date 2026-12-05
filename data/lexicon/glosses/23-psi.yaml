@@ -28,6 +28,7 @@
     - sense: psalm
       gloss: ["psalm", "psalms"]
       why: "A song sung to plucked strings, a psalm (ψάλλω \"pluck\"): αὐτὸν εἰδότα ψαλμόν, David knowing psalm (1 Kingdoms 16:18); Luke 20:42 ἐν βίβλῳ ψαλμῶν; Ephesians 5:19. The traditional English word. (LXX form supplied.)"
+
 - lemma: "ψαλτήριον"
   senses:
     - sense: psaltery
@@ -87,19 +88,19 @@
       gloss: ["false"]
       why: "False."
 
-- lemma: "ψεύδομαι"
-  senses:
-    - sense: lie
-      verb: ["lie", "lied", "lied"]
-      gloss: ["lie", "lied", "lies", "lying"]
-      why: "To speak falsely, lie, deny falsely: ψεύσηται τὰ πρὸς τὸν πλησίον \"lie [about] the [things] toward the neighbor\" (Leviticus 6:2-3, of property held for another); Acts 5:3-4; Colossians 3:9. The verb field keeps \"lied\" apart from \"lay\" (κεῖμαι, κοιμάομαι \"lie down\"), which share the English word \"lie\" unavoidably."
-
 - lemma: "ψευδολογέω"
   senses:
     - sense: tell-lies
       verb: ["tell lies", "told lies", "told lies"]
       gloss: ["tell lies", "told lies", "tells lies", "telling lies"]
       why: "(LXX, supplied.) To speak falsely (ψευδής + λόγος): of the two kings at one table, φάγονται καὶ ψευδολογήσουσι (Daniel 11:27). \"Tell lies\" keeps it apart from ψεύδομαι \"lie\", whose \"lies\" it unavoidably contains."
+
+- lemma: "ψεύδομαι"
+  senses:
+    - sense: lie
+      verb: ["lie", "lied", "lied"]
+      gloss: ["lie", "lied", "lies", "lying"]
+      why: "To speak falsely, lie, deny falsely: ψεύσηται τὰ πρὸς τὸν πλησίον \"lie [about] the [things] toward the neighbor\" (Leviticus 6:2-3, of property held for another); Acts 5:3-4; Colossians 3:9. The verb field keeps \"lied\" apart from \"lay\" (κεῖμαι, κοιμάομαι \"lie down\"), which share the English word \"lie\" unavoidably."
 
 - lemma: "ψευδομαρτυρέω"
   senses:

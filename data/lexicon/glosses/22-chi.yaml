@@ -207,6 +207,12 @@
       gloss: ["harsh"]
       why: "(LXX, supplied.) Hard to deal with, fierce (Matthew 8:28; 2 Timothy 3:1 καιροὶ χαλεποί): ξένον λαὸν καὶ χαλεπόν (Isaiah 18:2). \"Harsh\" keeps it apart from σκληρός \"hard\"."
 
+- lemma: "χαλινός"
+  senses:
+    - sense: bridle
+      gloss: ["bridle", "bridles"]
+      why: "(LXX, supplied.) A bridle, bit (James 3:3; Revelation 14:20): χαλινὸν ἐν τοῖς χείλεσίν σου (4 Kingdoms 19:28)."
+
 - lemma: "χάλιξ"
   senses:
     - sense: gravel
@@ -227,12 +233,6 @@
       person: true
       gloss: ["Chalkad"]
       why: "Greek Χαλκάδ (3 Kingdoms 4:31), transliterated by the #182 scheme: Chalkad."
-
-- lemma: "χαλινός"
-  senses:
-    - sense: bridle
-      gloss: ["bridle", "bridles"]
-      why: "(LXX, supplied.) A bridle, bit (James 3:3; Revelation 14:20): χαλινὸν ἐν τοῖς χείλεσίν σου (4 Kingdoms 19:28)."
 
 - lemma: "χαλκεῖον"
   senses:
@@ -435,17 +435,17 @@
       gloss: ["Charaiphei"]
       why: "Greek Χαραιφεί (1 Chronicles 12:5), transliterated by the #182 scheme: Charaiphei."
 
-- lemma: "χαρακόω"
-  senses:
-    - sense: stockade
-      gloss: ["stockade", "stockaded", "stockades", "stockading"]
-      why: "(LXX, supplied.) To fence with stakes (χάραξ \"stake, palisade\"): καὶ φραγμὸν περιέθηκα καὶ ἐχαράκωσα (Isaiah 5:2). \"Stockade\" keeps it apart from περιχαρακόω \"palisade\" and σκῶλον \"stake\"."
-
 - lemma: "χαρακοβολία"
   senses:
     - sense: palisade-throwing
       gloss: ["palisade-throwing"]
       why: "(LXX, supplied.) The throwing up of a palisade (χάραξ + βάλλω) against a city in a siege: ἐν χαρακοβολίᾳ καὶ ἐν οἰκοδομῇ βελοστάσεων (Ezekiel 17:17). \"Palisade-throwing\" keeps both parts; χάραξ has \"palisade\" and χαράκωσις \"palisading\"."
+
+- lemma: "χαρακόω"
+  senses:
+    - sense: stockade
+      gloss: ["stockade", "stockaded", "stockades", "stockading"]
+      why: "(LXX, supplied.) To fence with stakes (χάραξ \"stake, palisade\"): καὶ φραγμὸν περιέθηκα καὶ ἐχαράκωσα (Isaiah 5:2). \"Stockade\" keeps it apart from περιχαρακόω \"palisade\" and σκῶλον \"stake\"."
 
 - lemma: "χαρακτήρ"
   senses:
@@ -519,6 +519,13 @@
       gloss: ["Charmeis"]
       why: "Greek Χαρμεις (Jeremiah 46:2), transliterated by the #182 scheme: Charmeis."
 
+- lemma: "Χαρμί"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Charmi"]
+      why: "Greek Χαρμί (Genesis 46:9), transliterated by the #182 scheme: Charmi. One person in the Greek: Ἀχὰρ υἱὸς Χαρμεὶ υἱοῦ Ζαμβρεὶ (Joshua 7:1)."
+
 - lemma: "χαρμονή"
   senses:
     - sense: merriment
@@ -536,13 +543,6 @@
     - sense: gladdening
       gloss: ["gladdening"]
       why: "(LXX, supplied.) Making glad, gladdening, bright (Genesis 49:12 χαροποιοὶ οἱ ὀφθαλμοὶ αὐτοῦ ὑπὲρ οἶνον)."
-
-- lemma: "Χαρμί"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Charmi"]
-      why: "Greek Χαρμί (Genesis 46:9), transliterated by the #182 scheme: Charmi. One person in the Greek: Ἀχὰρ υἱὸς Χαρμεὶ υἱοῦ Ζαμβρεὶ (Joshua 7:1)."
 
 - lemma: "Χαρούβ"
   senses:
@@ -802,6 +802,38 @@
       gloss: ["worse"]
       why: "Worse, the comparative of κακός \"bad\": Οὐχί, ἀλλ’ ἢ χείρω κυνός \"No, but rather worse than dog\" (1 Kingdoms 17:43, David to Goliath); Matthew 9:16; 12:45; 1 Timothy 5:8. (LXX form supplied.)"
 
+- lemma: "Χελαιών"
+  senses:
+    - sense: name
+      gloss: ["Chelaion"]
+      why: "Greek Χελαιών (Ruth 1:2), transliterated by the #182 scheme: Chelaion."
+
+- lemma: "Χελβών"
+  senses:
+    - sense: name
+      gloss: ["Chelbon"]
+      why: "Greek Χελβών (Ezekiel 27:18), transliterated by the #182 scheme: Chelbon."
+
+- lemma: "Χέλεγ"
+  senses:
+    - sense: name
+      gloss: ["Cheleg"]
+      why: "Greek Χέλεγ (Numbers 26:30), transliterated by the #182 scheme: Cheleg."
+
+- lemma: "Χελεγεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Chelegei"]
+      why: "Greek Χελεγεί (Numbers 26:30), transliterated by the #182 scheme: Chelegei."
+
+- lemma: "Χελεθθεί"
+  senses:
+    - sense: name
+      gentilic: true
+      gloss: ["Cheleththei"]
+      why: "Greek Χελεθθεί (1 Kingdoms 30:14), transliterated by the #182 scheme: Cheleththei."
+
 - lemma: "χελιδών"
   senses:
     - sense: swallow
@@ -813,6 +845,12 @@
     - sense: name
       gloss: ["Chelkana"]
       why: "Greek Χελκανά (Joshua 16:8), transliterated by the #182 scheme: Chelkana."
+
+- lemma: "Χελκάτ"
+  senses:
+    - sense: name
+      gloss: ["Chelkat"]
+      why: "Greek Χελκάτ (Joshua 21:31), transliterated by the #182 scheme: Chelkat."
 
 - lemma: "Χελκειά"
   senses:
@@ -834,6 +872,26 @@
       person: true
       gloss: ["Chelles"]
       why: "Greek Χέλλης (1 Chronicles 2:39), transliterated by the #182 scheme: Chelles."
+
+- lemma: "Χελλής"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Chelles"]
+      why: "Greek Χελλής (2 Chronicles 34:22), transliterated by the #182 scheme: Chelles."
+
+- lemma: "Χελμάθ"
+  senses:
+    - sense: name
+      gloss: ["Chelmath"]
+      why: "Greek Χελμάθ (1 Kingdoms 26:1), transliterated by the #182 scheme: Chelmath."
+
+- lemma: "Χελχά"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Chelcha"]
+      why: "Greek Χελχά (Joshua 12:7), transliterated by the #182 scheme: Chelcha. A place in the Greek: τοῦ ὄρους Χελχὰ ἀναβαινόντων εἰς (Joshua 12:7)."
 
 - lemma: "χελώνη"
   senses:
@@ -860,64 +918,6 @@
     - sense: name
       gloss: ["Chenereth"]
       why: "Greek Χενέρεθ (Joshua 12:3), transliterated by the #182 scheme: Chenereth."
-
-- lemma: "Χελαιών"
-  senses:
-    - sense: name
-      gloss: ["Chelaion"]
-      why: "Greek Χελαιών (Ruth 1:2), transliterated by the #182 scheme: Chelaion."
-
-- lemma: "Χέλεγ"
-  senses:
-    - sense: name
-      gloss: ["Cheleg"]
-      why: "Greek Χέλεγ (Numbers 26:30), transliterated by the #182 scheme: Cheleg."
-
-- lemma: "Χελβών"
-  senses:
-    - sense: name
-      gloss: ["Chelbon"]
-      why: "Greek Χελβών (Ezekiel 27:18), transliterated by the #182 scheme: Chelbon."
-
-- lemma: "Χελεγεί"
-  senses:
-    - sense: name
-      gentilic: true
-      gloss: ["Chelegei"]
-      why: "Greek Χελεγεί (Numbers 26:30), transliterated by the #182 scheme: Chelegei."
-
-- lemma: "Χελεθθεί"
-  senses:
-    - sense: name
-      gentilic: true
-      gloss: ["Cheleththei"]
-      why: "Greek Χελεθθεί (1 Kingdoms 30:14), transliterated by the #182 scheme: Cheleththei."
-
-- lemma: "Χελκάτ"
-  senses:
-    - sense: name
-      gloss: ["Chelkat"]
-      why: "Greek Χελκάτ (Joshua 21:31), transliterated by the #182 scheme: Chelkat."
-
-- lemma: "Χελλής"
-  senses:
-    - sense: name
-      person: true
-      gloss: ["Chelles"]
-      why: "Greek Χελλής (2 Chronicles 34:22), transliterated by the #182 scheme: Chelles."
-
-- lemma: "Χελμάθ"
-  senses:
-    - sense: name
-      gloss: ["Chelmath"]
-      why: "Greek Χελμάθ (1 Kingdoms 26:1), transliterated by the #182 scheme: Chelmath."
-
-- lemma: "Χελχά"
-  senses:
-    - sense: name
-      place: true
-      gloss: ["Chelcha"]
-      why: "Greek Χελχά (Joshua 12:7), transliterated by the #182 scheme: Chelcha. A place in the Greek: τοῦ ὄρους Χελχὰ ἀναβαινόντων εἰς (Joshua 12:7)."
 
 - lemma: "χερέθ"
   senses:
@@ -1174,18 +1174,18 @@
       gloss: ["he-goat", "he-goats"]
       why: "(LXX, supplied.) A young male goat, the goat of the sin offering (Leviticus 4:23; 9:3, 15; 10:16 τὸν χίμαρον τὸν περὶ τῆς ἁμαρτίας). \"He-goat\" keeps it apart from τράγος \"male goat\", αἴξ \"goat\" and ἔριφος \"kid\", and from the feminine χίμαιρα."
 
-- lemma: "χιτών"
-  senses:
-    - sense: tunic
-      gloss: ["tunic", "tunics"]
-      why: "The tunic, the garment worn next to the skin (Genesis 3:21; John 19:23). Against ἱμάτιον, which will take \"garment\" or \"cloak\"."
-
 - lemma: "χιονόω"
   senses:
     - sense: make-white-as-snow
       verb: ["make white as snow", "made white as snow", "made white as snow"]
       gloss: ["make white as snow", "made white as snow", "makes white as snow", "making white as snow"]
       why: "(LXX, supplied.) To turn to snow, make snow-white (χιών \"snow\"): χιονωθήσονται ἐν Σελμών (Psalm 67:15), they will be made white as snow on Zalmon. For the owner: \"be snowed upon\" is the other reading of the passive."
+
+- lemma: "χιτών"
+  senses:
+    - sense: tunic
+      gloss: ["tunic", "tunics"]
+      why: "The tunic, the garment worn next to the skin (Genesis 3:21; John 19:23). Against ἱμάτιον, which will take \"garment\" or \"cloak\"."
 
 - lemma: "χιών"
   senses:
@@ -1389,18 +1389,6 @@
       gloss: ["string", "strings"]
       why: "(LXX, supplied.) A gut string of an instrument: αἰνεῖτε αὐτὸν ἐν χορδαῖς καὶ ὀργάνῳ (Psalm 150:4). The noun; ἐνείρω has the verb \"string\", another word."
 
-- lemma: "χορηγέω"
-  senses:
-    - sense: provide
-      gloss: ["provide", "provided", "provides", "providing"]
-      why: "To supply, provide (properly to bear the cost of a chorus): the twelve officers χορηγεῖν τῷ βασιλεῖ (3 Kingdoms 4:7, 27); 2 Corinthians 9:10; 1 Peter 4:11. \"Provide\" because ἐφοδιάζω has \"supply\"."
-
-- lemma: "χόριον"
-  senses:
-    - sense: afterbirth
-      gloss: ["afterbirth", "afterbirths"]
-      why: "(LXX, supplied.) The membrane around the unborn, the afterbirth: in the siege the delicate woman grudges τὸ χόριον αὐτῆς τὸ ἐξελθὸν διὰ τῶν μηρῶν αὐτῆς (Deuteronomy 28:57)."
-
 - lemma: "χορεύω"
   senses:
     - sense: dance-in-chorus
@@ -1410,11 +1398,23 @@
       gloss: ["dance in chorus", "danced in chorus", "dances in chorus", "dancing in chorus"]
       why: "(LXX, supplied.) To dance in a chorus, a band of dancers (the verb of χορός \"dance\"): αἱ χορεύουσαι, the women who came out to meet David (1 Kingdoms 18:6). \"In chorus\" keeps it apart from ὀρχέομαι \"dance\", with which it shares that word."
 
+- lemma: "χορηγέω"
+  senses:
+    - sense: provide
+      gloss: ["provide", "provided", "provides", "providing"]
+      why: "To supply, provide (properly to bear the cost of a chorus): the twelve officers χορηγεῖν τῷ βασιλεῖ (3 Kingdoms 4:7, 27); 2 Corinthians 9:10; 1 Peter 4:11. \"Provide\" because ἐφοδιάζω has \"supply\"."
+
 - lemma: "χορηγία"
   senses:
     - sense: outfitting
       gloss: ["outfitting", "outfittings"]
       why: "(LXX, supplied.) A supplying at one's own cost, and what is so supplied, the furnishing (χορηγέω \"provide\"): τὴν χορηγίαν ταύτην καταρτίσασθαι (2 Esdras 5:3, 9), the structure being built. \"Outfitting\" because κατασκευή has \"furnishing\", ἐφόδιον \"provision\" and ἐφοδιάζω \"supply\". For the owner."
+
+- lemma: "χόριον"
+  senses:
+    - sense: afterbirth
+      gloss: ["afterbirth", "afterbirths"]
+      why: "(LXX, supplied.) The membrane around the unborn, the afterbirth: in the siege the delicate woman grudges τὸ χόριον αὐτῆς τὸ ἐξελθὸν διὰ τῶν μηρῶν αὐτῆς (Deuteronomy 28:57)."
 
 - lemma: "χορός"
   senses:
@@ -1771,30 +1771,17 @@
       gloss: ["body", "bodies"]
       why: "The body as a surface, the person's flesh under the skin, where δέρμα beside it is the skin itself: ἐν δέρματι χρωτὸς αὐτοῦ, \"in skin of his body\" (Leviticus 13:2-21), and χρὼς ζῶν/ὑγιής, the living or healthy flesh showing (13:14-16); \"skin of his skin\" said nothing. It shares \"body\" with σῶμα, unavoidably (\"flesh\" is σάρξ's, which stands beside δέρμα in 13:39, 43); the alignment shows which. Chosen by word override and form row in Leviticus."
 
-- lemma: "χυτρόκαυλος"
+- lemma: "χυδαῖος"
   senses:
-    - sense: stem-pot
-      gloss: ["stem-pot", "stem-pots"]
-      why: "(LXX, supplied.) A pot on a stem (χύτρα \"pot\" + καυλός \"stalk\"), the bronze basins set on the ten stands: ἐποίησεν δέκα χυτροκαύλους χαλκοῦς (3 Kingdoms 7:38, 43). \"Stem-pot\" keeps the parts of the word; \"cauldron\" is λέβης's and \"laver\" λουτήρ's."
+    - sense: teeming
+      gloss: ["teeming"]
+      why: "(LXX, supplied.) Poured out, abundant, numerous (Exodus 1:7 καὶ χυδαῖοι ἐγένοντο, the sons of Israel came to be teeming). From χέω \"pour\"; \"teeming\" keeps it apart from πολύς \"many\" and πλῆθος \"multitude\"."
 
 - lemma: "χύμα"
   senses:
     - sense: effusion
       gloss: ["effusion"]
       why: "(LXX, supplied.) A pouring, a flood (χέω \"pour\"): God gave Solomon χύμα καρδίας ὡς ἡ ἄμμος (3 Kingdoms 4:29), where 2:35a has πλάτος καρδίας \"breadth of heart\". \"Effusion\" because ἔκχυσις has \"outpouring\"."
-
-- lemma: "Χωβάλ"
-  senses:
-    - sense: name
-      place: true
-      gloss: ["Chobal"]
-      why: "Greek Χωβάλ (Genesis 14:15), transliterated by the #182 scheme: Chobal. A place in the Greek: αὐτοὺς ἕως Χωβάλ ἥ ἐστιν (Genesis 14:15)."
-
-- lemma: "χυδαῖος"
-  senses:
-    - sense: teeming
-      gloss: ["teeming"]
-      why: "(LXX, supplied.) Poured out, abundant, numerous (Exodus 1:7 καὶ χυδαῖοι ἐγένοντο, the sons of Israel came to be teeming). From χέω \"pour\"; \"teeming\" keeps it apart from πολύς \"many\" and πλῆθος \"multitude\"."
 
 - lemma: "χυτός"
   senses:
@@ -1807,6 +1794,19 @@
     - sense: kettle
       gloss: ["kettle", "kettles"]
       why: "(LXX, supplied.) An earthen cooking pot: the people ἥψουν the manna ἐν τῇ χύτρᾳ (Numbers 11:8). \"Kettle\" because στάμνος has \"pot\"."
+
+- lemma: "χυτρόκαυλος"
+  senses:
+    - sense: stem-pot
+      gloss: ["stem-pot", "stem-pots"]
+      why: "(LXX, supplied.) A pot on a stem (χύτρα \"pot\" + καυλός \"stalk\"), the bronze basins set on the ten stands: ἐποίησεν δέκα χυτροκαύλους χαλκοῦς (3 Kingdoms 7:38, 43). \"Stem-pot\" keeps the parts of the word; \"cauldron\" is λέβης's and \"laver\" λουτήρ's."
+
+- lemma: "Χωβάλ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Chobal"]
+      why: "Greek Χωβάλ (Genesis 14:15), transliterated by the #182 scheme: Chobal. A place in the Greek: αὐτοὺς ἕως Χωβάλ ἥ ἐστιν (Genesis 14:15)."
 
 - lemma: "Χωβαμασομέλ"
   senses:
@@ -1840,6 +1840,19 @@
       plural: "chothareth"
       gloss: ["chothareth"]
       why: "(LXX, supplied.) Not a Greek word: a foreign word kept untranslated and lowercase, what sits on the heads of the pillars: γωλὰθ τῇ χωθαρὲθ ἐπὶ τῶν κεφαλῶν τῶν στύλων (2 Chronicles 4:12-13). Transliterated by its sound; close to χωθάρ (4 Kingdoms 25:17), also on a pillar, but kept as its own word because the Greek spells it differently. Indeclinable."
+
+- lemma: "χωλαίνω"
+  senses:
+    - sense: lame
+      verb: ["lame", "lamed", "lamed"]
+      gloss: ["lame", "lamed", "lames", "laming"]
+      why: "(LXX, supplied.) To make lame; passive, to be lamed, become lame (χωλός \"lame\"): Jonathan's son καὶ ἔπεσεν καὶ ἐχωλάνθη, \"and fell and was lamed\" (2 Kingdoms 4:4). Shares \"lame\" with the adjective χωλός, the same root."
+
+- lemma: "χωλός"
+  senses:
+    - sense: lame
+      gloss: ["lame"]
+      why: "Lame, crippled in the foot (Deuteronomy 15:21 χωλὸν ἢ τυφλόν, a blemish barring a firstborn from sacrifice; Matthew 11:5; Acts 3:2)."
 
 - lemma: "χῶμα"
   senses:
@@ -1881,17 +1894,17 @@
       gloss: ["Chonenias"]
       why: "Greek Χωνενίας (2 Chronicles 31:12), transliterated by the #182 scheme: Chonenias."
 
-- lemma: "χώνευσις"
-  senses:
-    - sense: smelting
-      gloss: ["smelting", "smeltings"]
-      why: "(LXX, supplied.) A melting, casting of metal (χωνεύω \"mold\"): the hundred talents of silver went εἰς τὴν χώνευσιν of the hundred capitals (Exodus 38:27). \"Smelting\" because κυμάτιον has \"molding\" and βάλλω \"cast\"."
-
 - lemma: "χώνευμα"
   senses:
     - sense: molded-work
       gloss: ["molded work", "molded works"]
       why: "(LXX, supplied.) A thing cast in a mold, a molten image (Deuteronomy 9:12, ἐποίησαν ἑαυτοῖς χώνευμα, the calf). The -μα noun of χωνεύω \"mold\", so \"molded work\" like ἐκτύπωμα \"figured work\"; shares \"molded\" with χωνευτός as the Greek shares the root."
+
+- lemma: "χώνευσις"
+  senses:
+    - sense: smelting
+      gloss: ["smelting", "smeltings"]
+      why: "(LXX, supplied.) A melting, casting of metal (χωνεύω \"mold\"): the hundred talents of silver went εἰς τὴν χώνευσιν of the hundred capitals (Exodus 38:27). \"Smelting\" because κυμάτιον has \"molding\" and βάλλω \"cast\"."
 
 - lemma: "χωνευτήριον"
   senses:
@@ -1913,19 +1926,6 @@
     - sense: smelt
       gloss: ["smelt", "smelted", "smelts", "smelting"]
       why: "(LXX sense, supplied.) To melt metal down in a furnace to refine it, with no mold: Israel mixed like dross into silver, καθὼς εἰσδέχεται ἄργυρος ... εἰς μέσον καμίνου ... οὕτως ... χωνεύσω ὑμᾶς, ὃν τρόπον χωνεύεται ἀργύριον ἐν μέσῳ καμίνου (Ezekiel 22:20-22). Shares \"smelt\" with its noun χώνευσις \"smelting\". Chosen by form row."
-
-- lemma: "χωλαίνω"
-  senses:
-    - sense: lame
-      verb: ["lame", "lamed", "lamed"]
-      gloss: ["lame", "lamed", "lames", "laming"]
-      why: "(LXX, supplied.) To make lame; passive, to be lamed, become lame (χωλός \"lame\"): Jonathan's son καὶ ἔπεσεν καὶ ἐχωλάνθη, \"and fell and was lamed\" (2 Kingdoms 4:4). Shares \"lame\" with the adjective χωλός, the same root."
-
-- lemma: "χωλός"
-  senses:
-    - sense: lame
-      gloss: ["lame"]
-      why: "Lame, crippled in the foot (Deuteronomy 15:21 χωλὸν ἢ τυφλόν, a blemish barring a firstborn from sacrifice; Matthew 11:5; Acts 3:2)."
 
 - lemma: "χώρα"
   senses:
