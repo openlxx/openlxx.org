@@ -1,3 +1,4 @@
 book	scan	leaf	line	text	basis
 gen	theoldtestamenti00unknuoft	33	5	Aᵃ?ᵐᵍ	image (4x): superscript a?mg; the ? written on the line
 gen	theoldtestamenti00unknuoft	33	3	{ὕδατος καὶ ὕδατος ... ἐποίησεν}	ambiguous: format: lemma printed υδατος 2°...εποιησεν, a span over 1:6-7; supplied as {ὕδατος καὶ ὕδατος ... ἐποίησεν} because the matcher takes an occurrence only at the end of a lemma
+gen	theoldtestamenti00unknuoft	33	3	εποιησεν in mg	image (2x): the DE printed after εποιησεν is the margin siglum, set past the measure on this recto as on leaf 35; not the note's (#217)

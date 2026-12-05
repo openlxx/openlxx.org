@@ -154,6 +154,8 @@ const GREEK = /\p{Script=Greek}/u;
 const NUMBER_WORD =
   /^(?:δυο|τρει[ςσ]|τρια|τεσσαρ|τεσσερ|πεντε|εξ(?=$)|επτα|οκτω|εννεα|δεκα|ενδεκα|δωδεκα|εικοσι|τριακοντα|τεσσαρακοντα|πεντηκοντα|εξηκοντα|εβδομηκοντα|ογδοηκοντα|ενενηκοντα|εκατον|(?:δια|τρια|τετρα|πεντα|εξα|επτα|οκτα|ενα)κοσι|χιλι|μυρι)\p{L}*$/u;
 const ADSCR = /^adscr\.?$/u;
+/** The Greek article, unaccented. */
+const ARTICLE = /^(?:ο|η|το|του|της|τω|τη|τον|την|οι|αι|τα|των|τοις|ταις|τους|τας)$/u;
 /** A numeral, a Greek letter or two with the numeral sign: `α′`, `ιβʹ`. */
 const NUMERAL = /^\p{Script=Greek}{1,3}[′'ʹ]$/u;
 /** A gap: `...` (or more dots, `......`, or two, `..`), `…` or `—`. */
@@ -365,6 +367,9 @@ const witnessAt = (toks: readonly string[], i: number, sg: Sigla) =>
       (toks[i + 1] === "sup" && toks[i + 2] === "ras" && sg.is(toks[i + 3] ?? "")) ||
       (/^(?:rescr|superscr)$/u.test(toks[i + 1] ?? "") && sg.is(toks[i + 2] ?? "")))
   ) &&
+  // (a letter whose traces are seen is a letter, 1 Chr 8:36 `Μαισα] sup M
+  // vestigia appar ras et litur in B`, #217)
+  !(/^\S$/u.test(toks[i]) && toks[i + 1] === "vestigia") &&
   !(
     /^[0-9]+$/.test(toks[i]) &&
     (/^(?:lit|vel|circ)/.test(toks[i + 1] ?? "") || toks[i - 1] === "vel" || verseAt(toks, i))
@@ -399,8 +404,9 @@ function verseAt(toks: readonly string[], i: number): boolean {
       (/^(?:bis|ter),$/u.test(toks[j]) && /^[0-9]+$/.test(toks[j - 1] ?? "")))
   )
     j -= /^[0-9]+,$/.test(toks[j]) ? 1 : 2;
-  // (and after an order's `:`, 3 Kgdms 7:7-10 `hunc ord sequitur A: 8, 9, 7, 10`)
-  return /^(?:\(?(?:item|ita)|:)$/.test(toks[j] ?? "");
+  // (and after an order's `:`, 3 Kgdms 7:7-10 `hunc ord sequitur A: 8, 9, 7, 10`;
+  // and after `vv.`, Num 35:4 `(ita infra vv. 7, 8, 13, 14 bis)`, #217)
+  return /^(?:\(?(?:item|ita|vv?\.)|:)$/.test(toks[j] ?? "");
 }
 
 /** The parts of codex ℵ Swete names (`Cod Sin-Petr`, `Cod Frid-Aug`): not versions. */
@@ -1465,8 +1471,12 @@ function parseNote(given: string, at: string, problems: string[], sg: Sigla): No
       // (`Μοολει Bᵃᵇ (Μοολι AF)]`, `λιβα BAᵃ (sup ras)]`), or in
       // parentheses (`Ιορδανην (Bᵃ ᵐᵍ)]`).
       const left = tokens(s.slice(0, k));
-      const sigla = (t: string) => sg.is(t) || (/^\(.+\)$/u.test(t) && sg.is(t.slice(1, -1)));
-      const lemma = left.filter((t) => !sigla(t));
+      // (a Greek capital after an article is a name's abbreviation, not a
+      // siglum: Ps 29:1 `του Δ ]`, David, #217)
+      const sigla = (t: string, i = -1) =>
+        !(/^[ΓΔΘΛΠ]$/u.test(t) && ARTICLE.test(left[i - 1] ?? "")) &&
+        (sg.is(t) || (/^\(.+\)$/u.test(t) && sg.is(t.slice(1, -1))));
+      const lemma = left.filter((t, i) => !sigla(t, i));
       if (lemma.length === 0) problems.push(`${at}: no lemma before ]`);
       // `πιειν (πειν B*) και φαγειν]`: a reading inside the lemma stands for
       // the lemma word before it (its index among the printed words).
@@ -1495,13 +1505,13 @@ function parseNote(given: string, at: string, problems: string[], sg: Sigla): No
         return ws.length > 0 &&
           ws.every((w) => GREEK.test(w) && !sg.is(w)) &&
           !/[a-z.|[\]…]/u.test(t) &&
-          sigla(before) &&
+          sigla(before, i - 1) &&
           !before.startsWith("(")
           ? [
               [
                 sg.split(before).at(-1) as string,
                 ws,
-                lemmaWords(left.slice(0, i).filter((x) => !sigla(x))).length - 1,
+                lemmaWords(left.slice(0, i).filter((x, j) => !sigla(x, j))).length - 1,
               ],
             ]
           : [];
@@ -1859,6 +1869,9 @@ function wordMatches(given: string, w: string): boolean {
   const b = bare(w);
   // θυγ. = θυγατέρες; κακ... (its end lost or left out) = κακώσουσιν
   if (l.endsWith(".")) return b.startsWith(bare(l)) && bare(l) !== "";
+  // (a Greek capital alone is a name's first letter, Ps 29:1 `του Δ ]` for
+  // τοῦ Δαυείδ, #217)
+  if (/^[ΓΔΘΛΠ]$/u.test(l)) return b.startsWith(bare(l)) && b.length > 1;
   // Any abbreviation with a bar (κ̅ς̅, Δᾱδ = Δαυειδ), or a nomen sacrum without one (κς).
   if (barred(l) || sacrum(l, w)) return contracts(bare(l), b);
   return bare(l) === b;
