@@ -2238,29 +2238,6 @@
     - ["But", 23]
     - ["Pharao", 24]
     - ["woke.", 22]
-- verse: "gen.41.24"
-  why: "As 41:7: οἱ ἑπτὰ στάχυες οἱ λεπτοὶ καὶ ἀνεμόφθοροι, the whole subject before the verb. οὐκ ἦν ὁ ἀπαγγέλλων μοι is existential, \"[there] was not the [one] reporting\"; the subject move gave \"the [one] reporting was not to me\" (rule fault: an articular participle subject of an existential εἰμί is moved). Still kept (#71, 2026-12-03): the rules give \"and the [one] reporting was not to me\"."
-  literal:
-    - ["and", 1]
-    - ["the seven", 3, 4]
-    - ["ears of grain", [5, ear-of-grain, "στάχυς"]]
-    - ["the thin", 6, [7, thin, "λεπτός"]]
-    - ["and", 8]
-    - ["wind-blighted", [9, wind-blighted, "ἀνεμόφθορος"]]
-    - ["swallowed", [2, swallow, "καταπίνω"]]
-    - ["the seven", 10, 11]
-    - ["good", [13, attributive], 14]
-    - ["ears of grain", 12]
-    - ["and", 15]
-    - ["the full.", 16, 17]
-    - ["Therefore", 19]
-    - ["I said", 18]
-    - ["to the expounders,", 20, [21, expounder, "ἐξηγητής"]]
-    - ["and", 22]
-    - ["[there]"]
-    - ["was not", 23, 24]
-    - ["the [one] reporting", 25, 26]
-    - ["to me.", 27]
 - verse: "gen.41.51"
   why: "ἐπιλαθέσθαι με ἐποίησεν ὁ θεὸς πάντων τῶν πόνων μου: the genitives are the object of the infinitive, but the subject move carried them with ὁ θεός before the verb, \"God of all my pains ... made\", a title God does not have here (rule fault: a genitive after the subject that a preceding infinitive governs). ὅτι gives the reason for the name. Still kept (#71, 2026-12-03): the rules give \"Because to forget me God of all my pains and of all the [ones] of my father made\"."
   literal:
@@ -2720,37 +2697,6 @@
     - ["and", 20]
     - ["humbled", 21]
     - ["her.", 22]
-- verse: "gen.41.8"
-  why: "οὐκ ἦν ὁ ἀπαγγέλλων αὐτό: existential, \"[there] was not the [one] reporting it\"; the subject move gave \"the [one] reporting was not it\" (rule fault, as 41:24). αὐτοῦ ψυχή \"his soul\" and αὐτῆς \"its wise\" as the rules now give them. Still kept (#71, 2026-12-03): the rules give \"and the [one] reporting was not it to Pharao\"."
-  literal:
-    - ["But", 2]
-    - ["morning", 3]
-    - ["came to be", 1]
-    - ["and", 4]
-    - ["his", 8]
-    - ["soul", [6, absorbed], 7]
-    - ["was troubled,", 5]
-    - ["and", 9]
-    - ["having sent", 10]
-    - ["he called", 11]
-    - ["all", 12]
-    - ["the expounders", 13, [14, expounder, "ἐξηγητής"]]
-    - ["of Aigyptos", 15]
-    - ["and", 16]
-    - ["all", 17]
-    - ["its", 20]
-    - ["wise;", [18, absorbed], 19]
-    - ["and", 21]
-    - ["Pharao", 24]
-    - ["related", 22]
-    - ["to them", 23]
-    - ["the dream,", 25, [26, dream, "ἐνύπνιον"]]
-    - ["and", 27]
-    - ["[there]"]
-    - ["was not", 28, 29]
-    - ["the [one] reporting", 30, 31]
-    - ["it", 32]
-    - ["to Pharao.", [33, unrendered], 34]
 - verse: "gen.41.15"
   why: "ἀκήκοα περὶ σοῦ λεγόντων, ἀκούσαντά σε ἐνύπνια συγκρῖναι αὐτά: the genitive participle is people heard saying, and what they say is accusative + infinitive, that you, having heard dreams, interpret them. The Greek order gave \"concerning you [ones] saying, having heard you dreams\", making σε the object of the participle (rule fault: accusative subject of an infinitive in reported speech). σε before its participle; \"[that]\" marks the reported speech. Still kept (#71, 2026-12-03): the rules give \"concerning you of saying, having heard you dreams to interpret them\"."
   literal:
@@ -2860,9 +2806,6 @@
 - word: "gen.41.19#28"
   tag: "V-2AAI-1S"
   why: "οἵας οὐκ εἶδον: Pharaoh is telling his dream, \"I did not see\" (as 41:22); the verse alone has no first person word."
-- word: "gen.22.17#35"
-  english: "adversaries"
-  why: "τῶν ὑπεναντίων: the substantival adjective is plural; the article gives \"of the\" (#84: an english of \"of the adversaries\" doubled it)."
 - word: "gen.24.12#8"
   english: "Abraam"
   why: "τοῦ κυρίου Ἀβραάμ: Abraham is the lord (apposition, as 24:27 τοῦ κυρίου μου Ἀβραάμ), not his owner; the name after a noun read as its genitive (a κύριος + name is not always apposition: 39:20 ὁ κύριος Ἰωσήφ is Joseph's lord)."

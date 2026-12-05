@@ -1018,7 +1018,9 @@ tests in the test file's "Round 3" block):
   phrase: its genitives, its moved possessive, or a name; not a
   prepositional phrase after it, which is the verb's) when the verb needs
   none: a verb not active, or one whose object pronoun stands before the
-  subject (ἐπαισχυνθήτωσαν οἱ ζητοῦντες τὴν ψυχήν μου "may the [ones]
+  subject, or whose own prepositional phrase stands before the subject
+  (ἐλπισάτωσαν ἐπὶ σὲ οἱ γινώσκοντες τὸ ὄνομά σου "let the [ones] knowing
+  your name hope upon you", #224) (ἐπαισχυνθήτωσαν οἱ ζητοῦντες τὴν ψυχήν μου "may the [ones]
   seeking my soul be abashed", ἐτάκησαν πάντες οἱ κατοικοῦντες Χανάαν "all
   the [ones] residing Chanaan melted", διώξονται ὑμᾶς οἱ μισοῦντες ὑμᾶς).
   After an active verb the object stays the verb's (ἐπιθήσουσιν οἱ
@@ -1296,7 +1298,9 @@ verbless, and always in brackets.
   καί to an earlier verb of its subject, takes "[there]" for its pronoun
   when negated and followed by its anarthrous noun, an articular participle
   (οὐκ ἔστιν ὁ σώζων "[there] is not the [one] saving", which stays after
-  it), a present participle with a singular verb (οὐκ ἔστιν αὐτοῖς
+  it; also after a καί-joined verb, and with a dative after the participle,
+  which is the participle's, not a possessor: καὶ οὐκ ἦν ὁ ἀπαγγέλλων αὐτὸ
+  τῷ Φαραώ "and [there] was not the [one] reporting it to Pharao", #224), a present participle with a singular verb (οὐκ ἔστιν αὐτοῖς
   παρακαλῶν; not οὐκ εἰσὶν ἐπιγινώσκοντες, οὐκ ἦσαν διατεταγμένοι), an
   adjective before a comparison (οὐκ ἔστιν ἅγιος ὡς Κύριος; not οὐκ ἔσται
   ἐπίγνωστος) or ὅμοιος, a nominative relative (οὐκ ἔστιν ὃς ...) or ὡς;
@@ -1675,7 +1679,10 @@ test file's "Round 11" block):
 - *Article + genitive + noun.* The genitive between an article and its
   noun goes after the noun: τὸ τοῦ βασιλέως πρόσταγμα "the ordinance of the
   king", τὸν τοῦ Βαραχίου υἱόν "the son of Barachias", τῇ Ἀρταξέρξου
-  βασιλείᾳ "the kingdom of Artaxerxes".
+  βασιλείᾳ "the kingdom of Artaxerxes". So too a substantival genitive
+  adjective (τὸν πάντων δεσπότην "the Master of all") and, after a genitive
+  article, a reflexive genitive (τῶν ἑαυτοῦ φίλων "of the friends of
+  himself"; #224).
 - *A genitive before its noun after ἐν, εἰς, πρός, σύν* follows it: ἐν
   σίτου πράσει "in sale of grain", εἰς γῆς βάθος "into deepness of earth",
   πρὸς ἡλίου δυσμάς.

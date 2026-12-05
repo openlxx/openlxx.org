@@ -166,27 +166,6 @@
 - word: "amos.5.5#17"
   tag: "V-PAM-2P"
   why: "μὴ διαβαίνετε: a prohibition."
-- verse: "amos.5.6"
-  why: "ὅπως μὴ ἀναλάμψῃ ὡς πῦρ ὁ οἶκος Ἰωσήφ: the house of Joseph is the subject; the rules kept it after the simile and gave the verb \"he/she/it\", making the house the object (rule fault: a subject after ὡς + noun is not moved). ζῆτε beside the imperative is \"live\"."
-  literal:
-    - ["Seek out", [1, seek-out, "ἐκζητέω"]]
-    - ["the lord,", 2, 3]
-    - ["and", 4]
-    - ["live,", 5]
-    - ["in order that", 6]
-    - ["the house", 11, 12]
-    - ["of Ioseph", 13]
-    - ["may not brighten", 7, [8, brighten, "ἀναλάμπω"]]
-    - ["as", 9]
-    - ["fire", 10]
-    - ["and", 14]
-    - ["may devour", 15]
-    - ["him,", 16]
-    - ["and", 17]
-    - ["the [one] about to quench", 20, [21, quench, "σβέννυμι"]]
-    - ["will not be", 18, 19]
-    - ["to the house", 22, 23]
-    - ["of Israel.", 24]
 - word: "amos.5.12#7"
   after: "[are]"
   why: "ἰσχυραὶ αἱ ἁμαρτίαι ὑμῶν: a verbless clause; \"and strong your sins\" does not read."
@@ -333,3 +312,6 @@
 - word: "amos.2.10#17"
   sense: possess
   why: "τοῦ κατακληρονομῆσαι τὴν γῆν τῶν Ἀμορραίων: to take possession of the land, not to allot it."
+- word: "amos.5.6#5"
+  tag: "V-PAM-2P"
+  why: "ζῆτε beside the imperative ἐκζητήσατε is the imperative, \"live\" (kept from the pin, now retired: the rules move ὁ οἶκος Ἰωσήφ and give the existential, #224)."

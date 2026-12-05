@@ -490,10 +490,10 @@
   literal:
     - ["and", 1]
     - ["the seven", 3, 4]
-    - ["ears of grain", [5, ear-of-grain, "στάχυς"]]
-    - ["the thin", 6, [7, thin, "λεπτός"]]
+    - ["thin", [6, attributive], [7, thin, "λεπτός"]]
     - ["and", 8]
     - ["wind-blighted", [9, wind-blighted, "ἀνεμόφθορος"]]
+    - ["ears of grain", [5, ear-of-grain, "στάχυς"]]
     - ["swallowed", [2, swallow, "καταπίνω"]]
     - ["the seven", 10, 11]
     - ["good", [13, attributive], 14]

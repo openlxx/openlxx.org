@@ -674,12 +674,25 @@ function sandwichNoun(env: Env, span: readonly Unit[], i: number): number | F {
   let j = i + 1;
   const innerArticle = is(at(j), "T") && caseOf(at(j)) === "G";
   if (innerArticle) j++;
-  if (caseOf(x) === "G" && !innerArticle) return false;
+  // (a reflexive genitive between: τῶν ἑαυτοῦ φίλων "of the friends of himself", #224)
+  const reflexive = !innerArticle && is(at(j), "F") && caseOf(at(j)) === "G";
+  if (caseOf(x) === "G" && !innerArticle && !reflexive) return false;
+  const adjStart = j;
   while (at(j) && is(at(j), "A") && caseOf(at(j)) === "G" && noPost(at(j))) j++;
+  // (the last genitive adjective standing alone, substantival: τὸν πάντων
+  // δεσπότην "the master of all", #224)
+  const substantival = j > adjStart && !(is(at(j), "N") && caseOf(at(j)) === "G") && is(at(j), "N");
+  if (substantival) j--;
   const g = at(j);
   if (!g || !noPost(g) || T(u(g, "moved"))) return false;
   const caseless = isCaselessName(g) && caseOf(g) === false;
-  if (!((is(g, "N") && caseOf(g) === "G") || (caseless && !innerArticle))) return false;
+  if (!(
+    (is(g, "N") && caseOf(g) === "G") ||
+    substantival ||
+    reflexive ||
+    (caseless && !innerArticle)
+  ))
+    return false;
   if (agree(x, g)) return false;
   j++;
   // (past the genitive's possessive: τὸ τοῦ ἀδελφοῦ σου ὄνομα)
@@ -687,7 +700,7 @@ function sandwichNoun(env: Env, span: readonly Unit[], i: number): number | F {
   const n = at(j);
   if (
     !n ||
-    !is(n, "N") ||
+    !(is(n, "N") || (reflexive && is(n, "A"))) ||
     isNameLike(env, n) ||
     !agree(x, n) ||
     T(u(n, "moved")) ||
@@ -3350,6 +3363,9 @@ function subjectAfter(
           return false;
         })()) ||
       (voice !== "A" && !lemmaIn(x, "πίνω", "ἐσθίω")) ||
+      // (or with a prepositional phrase of its own before the subject:
+      // ἐλπισάτωσαν ἐπὶ σὲ οἱ γινώσκοντες τὸ ὄνομά σου, #224)
+      range(Math.max(0, j - i - 1), i + 1).some((k) => is(at(k), "PREP")) ||
       range(Math.max(0, j - i - 1), i + 1).some((k) => {
         const y = at(k);
         return (
@@ -3502,11 +3518,12 @@ function subjectAfter(
       (lemmaIn(x, "γίνομαι") && isPredicatePerson(env, orig, j) && !c.dativePossessor()));
   // οὐκ ἔστιν ὁ σώζων "[there] is not the [one] saving": a negated εἰμί's
   // articular participle after it stays there, existential (round 7, R7.4)
-  const thereOk =
+  // (thereBase: all but the καί-join, which an articular participle after a
+  // negated εἰμί overrides: καὶ οὐκ ἦν ὁ ἀπαγγέλλων αὐτό, #224)
+  const thereBase =
     lemmaIn(x, "εἰμί", "γίνομαι") &&
     (person === false || person === "3") &&
     !imper &&
-    !T(u(x, "kai-joined")) &&
     !T(u(x, "subject-before")) &&
     u(x, "before") === false &&
     // (no nominative before it: ὅτι ἐμά ἐστιν πάντα τὰ θηρία, ἑξήκοντά εἰσιν;
@@ -3535,11 +3552,18 @@ function subjectAfter(
           (t) => typeof t === "string" && LINKING.test(t)
         )
     );
+  const thereOk = thereBase && !T(u(x, "kai-joined"));
+  // (a dative after the participle is its own, not a possessor: οὐκ ἦν ὁ
+  // ἀπαγγέλλων μοι "[there] was not the [one] reporting to me", #224)
+  const possessorBefore = (): boolean =>
+    [...before, ...after.slice(0, Math.max(0, after.indexOf(at(j) as Unit)))].some(
+      (y) => caseOf(y) === "D" && str(u(y, "helper")) !== ""
+    );
   const negArticular =
-    thereOk &&
+    thereBase &&
     lemmaIn(x, "εἰμί") &&
     T(u(x, "neg")) &&
-    !c.dativePossessor() &&
+    !possessorBefore() &&
     is(at(j), "T") &&
     caseOf(at(j)) === "N" &&
     isParticiple(at(j + 1)) &&
@@ -3875,7 +3899,7 @@ function subjectAfter(
   // (Καὶ ἐγένετο ἀνὴρ ἐξ ὄρους Ἐφράιμ "And [there] came to be man", the
   // verse's first verb with a person after it, R7.5)
   const there =
-    thereOk &&
+    (thereOk || negArticular) &&
     (lemmaIn(x, "γίνομαι")
       ? nominativeAfter &&
         !T(u(x, "neg")) &&

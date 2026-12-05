@@ -2599,23 +2599,6 @@
 - word: "ps.9.8#13"
   english: "his/its"
   why: "τὸν θρόνον αὐτοῦ: \"its\" took κρίσει; the throne is the Lord's (9:8a). Open form."
-- verse: "ps.9.11"
-  why: "οἱ γινώσκοντες τὸ ὄνομά σου moved without its object (\"let the [ones] knowing hope upon you your name\", rule fault: articular participle subject moves without its object). ὅτι gives the reason."
-  literal:
-    - ["And", 1]
-    - ["let", [2, hope, "ἐλπίζω"]]
-    - ["the [ones] knowing", 5, 6]
-    - ["your", 9]
-    - ["name", [7, absorbed], 8]
-    - ["hope", {cont: 2}]
-    - ["upon", 3]
-    - ["you,", 4]
-    - ["because", [10, because]]
-    - ["you did not forsake", 11, [12, forsake, "ἐγκαταλείπω"]]
-    - ["the [ones] seeking", 13, [14, seek-out, "ἐκζητέω"]]
-    - ["you", 15]
-    - ["out,", {cont: 14}]
-    - ["lord.", 16]
 - word: "ps.9.17#13"
   tag: "A-NSM"
   why: "ὁ ἁμαρτωλός: masculine with its article; the adjective rule made it agree with ᾠδή across the sentence end (\"she was seized the sinful\")."
@@ -4055,3 +4038,6 @@
 - word: "ps.118.71#3"
   sense: that
   why: "ἀγαθόν μοι ὅτι ἐταπείνωσάς με: what is good, \"that you humbled me\", not a reason (round 12b)."
+- word: "ps.9.11#10"
+  sense: because
+  why: "ὅτι οὐκ ἐνκατέλιπες: the reason to hope, \"because\" (kept from the pin the participle-object rule retired, #224)."
