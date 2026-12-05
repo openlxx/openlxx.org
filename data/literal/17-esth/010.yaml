@@ -148,8 +148,8 @@
   status: draft
   literal:
     - ["but", 2]
-    - ["my", [1, absorbed], [4, absorbed], 5]
-    - ["nation,", 3]
+    - ["my", 5]
+    - ["nation,", [1, absorbed], 3, [4, absorbed]]
     - ["this", 6]
     - ["is", 7]
     - ["Israel", 8]
@@ -171,8 +171,8 @@
     - ["us", 25]
     - ["out of", 26]
     - ["all", 27]
-    - ["the bad", 28, 29]
-    - ["these;", 30]
+    - ["these", 30]
+    - ["bad;", [28, absorbed], 29]
     - ["and", 31]
     - ["God", [33, unrendered], 34]
     - ["made", 32]

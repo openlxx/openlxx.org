@@ -532,7 +532,11 @@ auxiliaries ("will", "was", "has", "let", "did").
   "also she"). A neuter plural before a third person active verb whose object
   is a pronoun after it is the subject: τὰ πετεινὰ ... κατήσθιεν αὐτά "the
   birds ... were devouring them". The impersonal "it" of a sense's `subject:
-  "it"` is for a singular verb only.
+  "it"` is for a singular verb only. A neuter relative right before εἰμί,
+  γίνομαι or a passive (past οὐ, μή, ἄν) is read nominative, its subject,
+  unless a nominative other than a participle follows the verb (#224): ἃ οὐ
+  γέγονεν "which have not come to be", τέκνα ἃ ἂν καταλειφθῇ "children who
+  ever be left"; not ὃ εὐφρανθήσεται ὁ ἄνθρωπος.
 
 **Clauses.** Every word belongs to a clause (`mark-clauses`); a new one
 opens at direct speech (a capital common word or vocative), a relative
@@ -1696,7 +1700,15 @@ test file's "Round 11" block):
   βασιλείᾳ "the kingdom of Artaxerxes". So too a substantival genitive
   adjective (τὸν πάντων δεσπότην "the Master of all") and, after a genitive
   article, a reflexive genitive (τῶν ἑαυτοῦ φίλων "of the friends of
-  himself"; #224).
+  himself"; #224). From Esther's additions (#224): the noun's adjectives
+  move with it (τῷ τῆς κακοηθείας ψευδεῖ παραλογισμῷ "by the false fraud of
+  the malignity"); a participle after a genitive article is the genitive
+  (τὴν τῶν ἐπικρατούντων ἀκέραιον εὐγνωμοσύνην "the harmless
+  fair-mindedness of the [ones] prevailing"); and the outer article, which
+  agrees with no word right after it, takes its noun's gender when the form
+  is both masculine and neuter (τοῦ τῶν Περσῶν αἵματος "of the blood of the
+  Persai", παντὶ τῷ τούτων ἔθνει "all the nation of these";
+  `chooseReadings` in `literal-analyze.ts`).
 - *A genitive before its noun after ἐν, εἰς, πρός, σύν* follows it: ἐν
   σίτου πράσει "in sale of grain", εἰς γῆς βάθος "into deepness of earth",
   πρὸς ἡλίου δυσμάς.
@@ -1788,7 +1800,10 @@ test file's "Round 12" block):
   do-support: "the righteous what did?" (not "what did do?").
 - *A participle's fronted object.* ὁ τὸ πῦρ ἐκκαύσας keeps its object when
   the phrase moves as a subject: "the [one] having kindled the fire will
-  make good".
+  make good". The participle goes right after its article past a first or
+  second person pronoun too, or a bare accusative adjective with no noun
+  after the participle (#224): ὁ δὲ ἐμοῦ ἀκούων "the [one] hearing of me",
+  τοῖς δὲ ἡμῖν ἐπιβουλεύουσιν "to the [ones] plotting against us".
 
 **Added for ὅτι "because"** (#72-#83 round 12b, owner 2026-12-02: a rule
 may choose; tests in the test file's "Round 12b" block). `markHoti` in

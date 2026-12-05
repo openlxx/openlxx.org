@@ -688,6 +688,9 @@ function sandwichNoun(env: Env, span: readonly Unit[], i: number): number | F {
   const caseless = isCaselessName(g) && caseOf(g) === false;
   if (!(
     (is(g, "N") && caseOf(g) === "G") ||
+    // (a participle after its genitive article: τὴν τῶν ἐπικρατούντων
+    // εὐγνωμοσύνην "the fair-mindedness of the [ones] prevailing", #224)
+    (innerArticle && isParticiple(g) && caseOf(g) === "G") ||
     substantival ||
     reflexive ||
     (caseless && !innerArticle)
@@ -697,6 +700,11 @@ function sandwichNoun(env: Env, span: readonly Unit[], i: number): number | F {
   j++;
   // (past the genitive's possessive: τὸ τοῦ ἀδελφοῦ σου ὄνομα)
   if (at(j) && is(at(j), "P") && caseOf(at(j)) === "G" && noPost(at(j - 1))) j++;
+  // (past adjectives of the noun: τῷ τῆς κακοηθείας ψευδεῖ παραλογισμῷ "the
+  // false fraud of the malignity", #224)
+  let m = j;
+  while (at(m) && is(at(m), "A") && agree(x, at(m)) && noPost(at(m - 1))) m++;
+  if (m > j && caseOf(x) !== "G" && is(at(m), "N") && agree(x, at(m))) j = m;
   const n = at(j);
   if (
     !n ||
@@ -874,7 +882,15 @@ function npInternalMoves(env: Env, span0: Unit[]): Unit[] {
           : span;
       // (the article is "the" before its noun; the noun takes no helper of its own)
       const s1 = lsc(s0, i, uPlus(x, { role: "the" }));
-      span = move(lsc(s1, k, uPlus(cur[k], { moved: true, helper: "" })), k, i + 1);
+      // (the noun's adjectives move with it)
+      let a0 = k;
+      while (a0 - 1 > i + 1 && caseOf(x) !== "G" && is(cur[a0 - 1], "A") && agree(x, cur[a0 - 1]))
+        a0--;
+      const s2 = range(k + 1 - a0, a0).reduce(
+        (s, m) => lsc(s, m, uPlus(s[m], { moved: true, helper: "" })),
+        s1
+      );
+      span = moveRange(s2, a0, k + 1, i + 1);
       i = k + 1;
     } else if (is(x, "R") && caseOf(x) === "G" && lemmaIn(nx, "ἕνεκα") && !T(u(nx, "moved"))) {
       // οὗ εἵνεκεν: "on account of which"
@@ -977,20 +993,36 @@ function npInternalMoves(env: Env, span0: Unit[]): Unit[] {
       !T(u(x, "moved")) &&
       noPost(x) &&
       nx &&
-      is(nx, "T") &&
-      caseOf(nx) === "A" &&
-      !agree(x, nx) &&
+      // (also a first or second person pronoun or a bare adjective: τοῖς ἡμῖν
+      // ἐπιβουλεύουσιν "to the [ones] plotting against us", ὁ ἐμοὶ ἀντιστάς
+      // "the [one] having withstood to me", #224)
+      ((((is(nx, "T") && caseOf(nx) === "A") || (is(nx, "A") && caseOf(nx) === "A")) &&
+        !agree(x, nx)) ||
+        // (a first or second person pronoun, which has no gender to disagree)
+        (is(nx, "P") &&
+          ["A", "D", "G"].includes(caseOf(nx) as string) &&
+          ["1", "2"].includes(tagField(tp(nx), "person") as string))) &&
       (partAt = (() => {
         let k = i + 1;
         while (
           at(k) &&
           noPost(at(k)) &&
-          (is(at(k), "T", "N", "A", "D") || u(at(k), "role") === "possessive") &&
+          (is(at(k), "T", "N", "A", "D") ||
+            u(at(k), "role") === "possessive" ||
+            (k === i + 1 && is(at(k), "P"))) &&
           !isParticiple(at(k))
         )
           k++;
         const y = at(k);
-        return k >= i + 3 && !!y && isParticiple(y) && (agree(x, y) || looseAgree(y, x))
+        // (a pronoun right before the participle: not διὰ τὸ αὐτὸν τὸν ταῦτα
+        // ἐξεργασάμενον; nor an attributive participle before its noun: ὁ
+        // πάντα δυναστεύων θεός)
+        const bare = !is(nx, "T");
+        return (bare ? (is(nx, "P") ? k === i + 2 : k >= i + 2) : k >= i + 3) &&
+          !(bare && is(at(k + 1), "N") && agree(x, at(k + 1))) &&
+          !!y &&
+          isParticiple(y) &&
+          (agree(x, y) || looseAgree(y, x))
           ? k
           : false;
       })()) !== false

@@ -339,6 +339,65 @@ export function chooseReadings(env: Env, ref: string, words: WordRow[]): (Readin
       }
     }
   }
+  // τοῦ τῶν Περσῶν αἵματος, τῷ τῆς κακοηθείας ψευδεῖ παραλογισμῷ, (παντὶ) τῷ
+  // τούτων ἔθνει: an article that agrees with no word right after it, before
+  // a genitive phrase, takes the gender of its noun after that phrase
+  // (neuter, not masculine; #224). The phrase: genitive words (the first
+  // may be an article), then adjectives; the noun is the first after the
+  // phrase's first word that the article can agree with and that word
+  // cannot (a genitive article's noun is genitive too).
+  for (let i = 0; i < n - 2; i++) {
+    const a = cands[i];
+    if (!(a.length > 0 && posOf(a) === "T" && cands[i + 1].length > 0)) continue;
+    const inner = cands[i + 1][0];
+    if (readingsAgree(a[0], inner)) continue;
+    const joined = (k: number): boolean =>
+      k < n && cands[k].length > 0 && wordPost(words[k - 1]) === "";
+    const head = (k: number): boolean =>
+      posOf(cands[k]) === "N" &&
+      !readingsAgree(inner, cands[k][0]) &&
+      a.some((r) => readingsAgree(r, cands[k][0]));
+    let k = i + 1;
+    while (
+      k < i + 6 &&
+      joined(k) &&
+      !(k > i + 1 && head(k)) &&
+      (readingCase(cands[k][0]) === "G" || (k > i + 1 && posOf(cands[k]) === "A"))
+    )
+      k++;
+    if (k === i + 1 || !joined(k) || !head(k) || readingsAgree(a[0], cands[k][0])) continue;
+    agreeWith(i, cands[k][0]);
+  }
+  // ἃ οὐ γέγονεν "which have not come to be": a neuter relative right before
+  // its verb (past οὐ, μή, ἄν), εἰμί, γίνομαι or a passive, which take no
+  // object, is its nominative subject, not the accusative twin (#224); not
+  // where a nominative follows the verb (ὃ εὐφρανθήσεται ὁ ἄνθρωπος)
+  for (let i = 0; i < n - 1; i++) {
+    const cs = cands[i];
+    if (!(cs.length > 0 && posOf(cs) === "R" && readingCase(cs[0]) === "A")) continue;
+    const nom = cs.find((r) => readingCase(r) === "N" && tagField(readingTag(r), "gender") === "N");
+    if (!nom || tagField(readingTag(cs[0]), "gender") !== "N") continue;
+    let k = i + 1;
+    while (k < n - 1 && [...OU_KEYS, "μη", "μή", "αν", "ἄν", "ἂν"].includes(formKey(words[k].text)))
+      k++;
+    if (range(k - i, i).some((m) => wordPost(words[m]) !== "") || cands[k].length === 0) continue;
+    const v = cands[k][0];
+    const vt = readingTag(v);
+    if (
+      tagField(vt, "pos") === "V" &&
+      ["I", "S", "O"].includes(tagField(vt, "mood") as string) &&
+      (["εἰμί", "γίνομαι"].includes(v.lemma as string) || tagField(vt, "voice") === "P") &&
+      !(
+        wordPost(words[k]) === "" &&
+        k + 1 < n &&
+        cands[k + 1].length > 0 &&
+        readingCase(cands[k + 1][0]) === "N" &&
+        // (a periphrastic participle is no subject: ἃ ἦν ἐπιβεβηκότα)
+        tagField(readingTag(cands[k + 1][0]), "pos") !== "V"
+      )
+    )
+      cands[i] = [nom, ...without(cs, nom)];
+  }
   // Then a word before an article agrees with it (πάντων τῶν), and a word
   // after an adjective or noun agrees with that (χόρτον χλωρόν).
   for (let i = 0; i < n - 1; i++) {

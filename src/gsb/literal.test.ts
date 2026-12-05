@@ -1279,6 +1279,25 @@ has("hos.13.4", "and saving [one] is not besides me");
 has("song.4.2", "and being childless [one] is not in them");
 has("mic.5.12", "and uttering [ones] will not be in you");
 lacks("lam.5.8", "he is not redeeming");
+// #224 (Esther's additions): an article before a genitive phrase agrees with
+// its noun after it (neuter τοῦ, τῷ), and the noun's adjectives move with it;
+// a participle after its genitive article is the genitive
+has("esth.8.12j", "of the blood of the Persai");
+has("esth.8.12m", "with all the nation of these");
+has(
+  "esth.8.12f",
+  "the false fraud of the malignity",
+  "the harmless fair-mindedness of the [ones] prevailing"
+);
+// #224: a neuter relative before εἰμί, γίνομαι or a passive is its subject
+has("exod.34.10", "which have not come to be in all the earth");
+has("esth.10.3f", "which have not come to be");
+has("1kgdms.30.17", "lads who were having mounted");
+has("eccl.3.22", "if not which the human will be gladdened");
+// #224: a first or second person pronoun object between article and participle
+has("prov.1.33", "the [one] hearing of me");
+has("job.41.11", "the [one] having withstood to me");
+has("esth.8.12w", "to the [ones] plotting against");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

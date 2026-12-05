@@ -524,6 +524,9 @@
 - word: "esth.5.1a#20"
   english: "her/its"
   why: "τὴν δόξαν αὐτῆς: the rules took the thing θεραπεία as antecedent, \"its glory\"; the open feminine form."
+- word: "esth.5.1b#11"
+  subject: "she"
+  why: "καὶ γενηθεῖσα ἐπιφανής, ἐπικαλεσαμένη ..., παρέλαβεν: the feminine participles of its clause give the gender (rule 16a), but the comma before the verb hides them from the rule (#224; this replaces the verse's pin)."
 - word: "esth.5.1f#25"
   sense: put-on
   why: "πᾶσαν στολὴν ... ἐνεδεδύκει: the intransitive pluperfect with the garment as object, \"had put on every robe\", not \"had clothed\" the robe."
@@ -625,21 +628,6 @@
 - word: "esth.7.4#28"
   after: "[is]"
   why: "οὐ γὰρ ἄξιος ὁ διάβολος: verbless; \"for not worthy the devil\" does not read."
-- verse: "esth.5.1b"
-  why: "τὸν πάντων ἐπόπτην: the genitive stands between the article and its noun, \"the watcher of all\"; the rules gave \"the of all watcher\" (rule fault: article + genitive + noun, as ursinia-vff.63). The verb takes \"she\" from the feminine participles γενηθεῖσα, ἐπικαλεσαμένη of its clause (rule 16a). Otherwise as generated."
-  literal:
-    - ["and", 1]
-    - ["having come to be", [2, come-to-be, "γίνομαι"]]
-    - ["notable,", [3, notable, "ἐπιφανής"]]
-    - ["having called upon", [4, call-upon, "ἐπικαλέω"]]
-    - ["the watcher", 5, [7, watcher, "ἐπόπτης"]]
-    - ["of all,", 6]
-    - ["God", 8]
-    - ["and", 9]
-    - ["savior,", 10]
-    - ["she took along", 11]
-    - ["the two", 12, 13]
-    - ["maids,", [14, maid, "ἅβρα"]]
 - verse: "esth.5.9"
   why: "ἐν δὲ τῷ ἰδεῖν Ἁμὰν Μαρδοχαῖον τὸν Ἰουδαῖον: Haman is the infinitive's subject and Mordecai its object; the rules gave \"in Haman Mordecai Jew's seeing\", which makes Mordecai the one seeing (rule fault: an indeclinable name subject of a transitive articular infinitive followed by its object). Written by the rules."
   literal:
@@ -746,58 +734,6 @@
 - word: "esth.3.9#2"
   subject: "it"
   why: "εἰ δοκεῖ τῷ βασιλεῖ: the impersonal δοκεῖ, \"if it seems to the king\" (as 1:19, 5:4)."
-- verse: "esth.4.17b"
-  why: "τὸ πᾶν \"all the [thing]\" (the rules gave \"every the [thing]\"); and οὐκ ἔστιν ὁ ἀντιδοξῶν σοι: the participle's dative object σοι must move with its subject phrase; the rules left it after the verb, \"the [one] gainsaying is not you\", which says the gainsayer is not you (false; rule fault ursinia-vff.63 (6), an articular participle subject moves without its object). Otherwise as generated."
-  literal:
-    - ["and", 1]
-    - ["he/she/it said,", 2]
-    - ["Lord,", 3]
-    - ["lord", 4]
-    - ["king", 5]
-    - ["of all", 6]
-    - ["holding,", 7]
-    - ["that", 8]
-    - ["in", 9]
-    - ["your", 11]
-    - ["authority", 10]
-    - ["all", [13, all]]
-    - ["the [thing]", 12]
-    - ["is,", 14]
-    - ["and", 15]
-    - ["the [one] gainsaying", 18, [19, gainsay, "ἀντιδοξέω"]]
-    - ["you", 20]
-    - ["is not", 16, 17]
-    - ["in", 21]
-    - ["your", [22, infinitive], 24]
-    - ["wanting", 23]
-    - ["to save", 25]
-    - ["Israel;", [26, unrendered], 27]
-- verse: "esth.4.17e"
-  why: "τὸ μὴ προσκυνεῖν τὸν ὑπερήφανον Ἁμάν: Haman is the object of the infinitive (Mordecai's not bowing down to Haman); the rules made the indeclinable name the gerund's subject, \"the arrogant Haman's not worshiping\" (false actor; rule fault: an indeclinable name after an article + adjective in the accusative is the object of a transitive infinitive). Written by the rules."
-  literal:
-    - ["you", 1]
-    - ["all", 2]
-    - ["know,", 3]
-    - ["you", 4]
-    - ["know,", 5]
-    - ["lord,", 6]
-    - ["that", 7]
-    - ["not", 8]
-    - ["in", 9]
-    - ["insolence", [10, insolence, "ὕβρις"]]
-    - ["not even", 11]
-    - ["in", 12]
-    - ["arrogance", 13]
-    - ["not even", 14]
-    - ["in", 15]
-    - ["love of glory", [16, love-of-glory, "φιλοδοξία"]]
-    - ["I made", 17]
-    - ["this,", 18]
-    - ["the", [19, infinitive]]
-    - ["not", 20]
-    - ["to worship", 21]
-    - ["the arrogant", 22, [23, arrogant, "ὑπερήφανος"]]
-    - ["Haman.", [24, name, "Ἁμάν"]]
 - word: "esth.4.17f#2"
   tag: "V-IAI-1S"
   why: "Mordecai is praying (C:5 ἐποίησα), \"I was being pleased\"; not \"they\"."
@@ -1003,25 +939,6 @@
     - ["with", 12]
     - ["more reasonable", [13, reasonable, "ἐπιεικής"]]
     - ["encounter.", [14, encounter, "ἀπάντησις"]]
-- verse: "esth.8.12j"
-  why: "τοῦ τῶν Περσῶν αἵματος \"of the blood of the Persians\" (article + genitive + noun; the rules gave \"of the of the Persians of blood\"); πολύ adverbial \"much\"; Μακεδών the Macedonian, not Megiddo."
-  literal:
-    - ["For", 2]
-    - ["as", 1]
-    - ["Haman", [3, name, "Ἁμάν"]]
-    - ["of Hamadathes,", [4, name, "Ἁμαδάθης"]]
-    - ["Makedon,", [5, macedonian, "Μακεδών"]]
-    - ["to the truths", 6, [7, truth, "ἀλήθεια"]]
-    - ["foreign", [8, foreign, "ἀλλότριος"]]
-    - ["of the blood", 9, 12]
-    - ["of the Persai", 10, [11, name, "Πέρσης"]]
-    - ["and", 13]
-    - ["much", 14]
-    - ["having stood apart", [15, stand-apart, "διΐστημι"]]
-    - ["of our", [16, absorbed], 17]
-    - ["kindliness,", 18]
-    - ["having been received as guest", [19, receive-as-guest, "ἐπιξενόω"]]
-    - ["to us", 20]
 - verse: "esth.8.12k"
   why: "ἔτυχεν's subject is Haman, named in E:10 (one sentence), so no pronoun; ἧς ... φιλανθρωπίας is an attracted relative, \"happened upon love for mankind which we have\"; τὸ δεύτερον τοῦ βασιλικοῦ θρόνου πρόσωπον the object of διατελεῖν. The rules gave \"he/she/it happened upon which we have ... of love for mankind\"."
   literal:
@@ -1047,6 +964,9 @@
     - ["face", 23]
     - ["of the kingly", 20, [21, kingly, "βασιλικός"]]
     - ["throne;", 22]
+- word: "esth.8.12j#5"
+  sense: macedonian
+  why: "Ἁμὰν Ἁμαδάθου Μακεδών: Haman the Macedonian (E:10), not Megiddo (this replaces the verse's pin; τοῦ τῶν Περσῶν αἵματος now comes by rule, #224)."
 - word: "esth.8.12l#8"
   sense: rule
   why: "τῆς ἀρχῆς στερῆσαι ἡμᾶς: to deprive us of the rule (the kingdom), not \"beginning\"."
@@ -1168,26 +1088,6 @@
     - ["to use", [16, use, "χράομαι"]]
     - ["the lawful [things]", 17, [19, lawful, "νόμιμος"]]
     - ["of themselves,", 18]
-- verse: "esth.8.12t"
-  why: "τῇ αὐτῇ ἡμέρᾳ: αὐτός with the article is \"the same\", \"on the same day\"; the rules gave \"to the to her/it on day\". Ἀδάρ the month Adar."
-  literal:
-    - ["and", 1]
-    - ["to strengthen with", [2, strengthen-with, "συνεπισχύω"]]
-    - ["them", 3]
-    - ["in order that", 4]
-    - ["the [ones] in", 5, 6]
-    - ["season", 7]
-    - ["of affliction", 8]
-    - ["having attacked", [9, attack, "ἐπιτίθημι"]]
-    - ["them", 10]
-    - ["they may ward off", [11, ward-off, "ἀμύνω"]]
-    - ["to the thirteenth", 12, [13, thirteenth, "τρισκαιδέκατος"]]
-    - ["of the twelfth", 14, [15, twelfth, "δωδέκατος"]]
-    - ["month", [16, month, "μήν"]]
-    - ["of Adar,", [17, name, "Ἀδάρ"]]
-    - ["on the", 18]
-    - ["same", [19, same]]
-    - ["day;", 20]
 - verse: "esth.8.12u"
   why: "ὁ πάντα δυναστεύων θεός: article + object + participle + noun, \"God the [one] holding sway over all [things]\" (an article-disagrees error); ταύτην the day, the object of ἐποίησεν with εὐφροσύνην."
   literal:
@@ -1403,46 +1303,6 @@
   sense: the
   english: "the [ones]"
   why: "τὰ ἐπισυναχθέντα: the article with its participle, \"the [ones] having been gathered together\"."
-- verse: "esth.10.3f"
-  why: "τὸ ἔθνος τὸ ἐμόν \"my nation\" (the rules gave \"the my [thing] nation\"); ἃ οὐ γέγονεν: the relative ἅ is the subject, no impersonal \"it\"."
-  literal:
-    - ["but", 2]
-    - ["my", [1, absorbed], [4, absorbed], 5]
-    - ["nation,", 3]
-    - ["this", 6]
-    - ["is", 7]
-    - ["Israel", 8]
-    - ["the [ones] having cried out", 9, [10, cry-out, "βοάω"]]
-    - ["to", [11, to]]
-    - ["God", [12, unrendered], 13]
-    - ["and", 14]
-    - ["having been saved.", [15, save, "σῴζω"]]
-    - ["And", 16]
-    - ["[the]"]
-    - ["lord", 18]
-    - ["saved", 17]
-    - ["his", 21]
-    - ["people,", [19, absorbed], 20]
-    - ["and", 22]
-    - ["[the]"]
-    - ["lord", 24]
-    - ["delivered", 23]
-    - ["us", 25]
-    - ["out of", 26]
-    - ["all", 27]
-    - ["the bad", 28, 29]
-    - ["these;", 30]
-    - ["and", 31]
-    - ["God", [33, unrendered], 34]
-    - ["made", 32]
-    - ["the signs", 35, 36]
-    - ["and", 37]
-    - ["the great", 38, [40, attributive], 41]
-    - ["wonders", 39]
-    - ["which", 42]
-    - ["have not come to be", 43, 44]
-    - ["in", 45]
-    - ["the nations.", 46, 47]
 - word: "esth.10.3j#16"
   sense: same
   english: "the same"
