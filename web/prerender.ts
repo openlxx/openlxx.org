@@ -11,7 +11,13 @@ import { readReading } from "./reading.js";
 import { readStudy } from "./study.js";
 import { readListen } from "./listen.js";
 import { publishData } from "./data.js";
-import { concordance, concordanceLetters, concordancePages, letterLinks } from "./concordance.js";
+import {
+  concordance,
+  concordanceLetters,
+  concordancePages,
+  lemmaBookPages,
+  letterLinks,
+} from "./concordance.js";
 import {
   chapterHref,
   CONCORDANCE,
@@ -103,6 +109,7 @@ async function main() {
       "concordance",
       "letter",
       "lemma",
+      "lemma-book",
       "listen",
       "data",
     ].includes(page.kind)
@@ -158,6 +165,8 @@ async function main() {
   write(join(DATA, "index.html"), { kind: "data", data: download });
   for (const [href, lemmas] of concordancePages(entries))
     write(join(decodeURIComponent(href), "index.html"), { kind: "lemma", entries: lemmas });
+  for (const [href, page] of lemmaBookPages(entries))
+    write(join(decodeURIComponent(href), "index.html"), page);
   console.log(`prerendered ${written} pages into ${relative(root, out)}/`, stats);
 }
 
