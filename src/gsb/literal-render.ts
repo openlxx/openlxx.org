@@ -702,6 +702,16 @@ function sandwichNoun(env: Env, span: readonly Unit[], i: number): number | F {
     return false;
   if (agree(x, g)) return false;
   j++;
+  // (genitives joined by καί: τοῖς Περσῶν καὶ Μήδων ἐνδόξοις "the glorious
+  // [ones] of Persai and of Medoi", #224)
+  while (
+    lemmaIn(at(j), "καί") &&
+    is(at(j + 1), "N") &&
+    caseOf(at(j + 1)) === "G" &&
+    noPost(at(j - 1)) &&
+    noPost(at(j))
+  )
+    j += 2;
   // (past the genitive's possessive: τὸ τοῦ ἀδελφοῦ σου ὄνομα)
   if (at(j) && is(at(j), "P") && caseOf(at(j)) === "G" && noPost(at(j - 1))) j++;
   // (past adjectives of the noun: τῷ τῆς κακοηθείας ψευδεῖ παραλογισμῷ "the
@@ -712,7 +722,15 @@ function sandwichNoun(env: Env, span: readonly Unit[], i: number): number | F {
   const n = at(j);
   if (
     !n ||
-    !(is(n, "N") || (reflexive && is(n, "A"))) ||
+    !(
+      is(n, "N") ||
+      (reflexive && is(n, "A")) ||
+      // (an adjective with no noun after it, substantival: τοῖς Περσῶν καὶ
+      // Μήδων ἐνδόξοις)
+      // (ending its phrase: before punctuation, καί or nothing; not ἀκυμάτους
+      // διὰ παντὸς καταστῆσαι βίους, whose noun comes later)
+      (is(n, "A") && !isNumeral(n) && (!noPost(n) || !at(j + 1) || lemmaIn(at(j + 1), "καί")))
+    ) ||
     isNameLike(env, n) ||
     !agree(x, n) ||
     T(u(n, "moved")) ||
@@ -927,7 +945,39 @@ function npInternalMoves(env: Env, span0: Unit[]): Unit[] {
           ? lsc(span, i + 1, uPlus(g, { helper: "of" }))
           : span;
       // (the article is "the" before its noun; the noun takes no helper of its own)
-      const s1 = lsc(s0, i, uPlus(x, { role: "the" }));
+      // (an adjective with no noun takes "[things]"/"[ones]": τὰ ἑαυτῶν κακά
+      // "the bad [things] of themselves", #224)
+      // (not one whose sense lists its plural as a noun's: τῶν ἑαυτοῦ φίλων
+      // "of the friends of himself")
+      const hn = cur[k];
+      const hs = unitSense(env, hn);
+      const hg = glossList(hs);
+      const nounLike =
+        numOf(hn) === "P" &&
+        hg.length > 0 &&
+        hg.includes(
+          field(hs, "plural") !== false ? str(field(hs, "plural")) : englishPlural(hg[0])
+        );
+      const hnx = cur[k + 1];
+      const s1a =
+        is(hn, "A") &&
+        !isNumeral(hn) &&
+        !nounLike &&
+        u(hn, "after") === false &&
+        (!noPost(hn) || !hnx || lemmaIn(hnx, "καί"))
+          ? lsc(
+              s0,
+              k,
+              uPlus(hn, {
+                after:
+                  "[" +
+                  (genOf(hn) === "N" ? "thing" : "one") +
+                  (numOf(hn) === "P" ? "s" : "") +
+                  "]",
+              })
+            )
+          : s0;
+      const s1 = lsc(s1a, i, uPlus(x, { role: "the" }));
       // (the noun's adjectives move with it)
       let a0 = k;
       while (a0 - 1 > i + 1 && caseOf(x) !== "G" && is(cur[a0 - 1], "A") && agree(x, cur[a0 - 1]))
@@ -1654,7 +1704,9 @@ function moveVerbalSubjects(span0: Unit[]): Unit[] {
         ...take(span, i + 1),
         ...take(span.slice(i + 1), end - i - 1).map((y) =>
           // (not a possessive: πληρουμένων τῶν ἁμαρτιῶν αὐτῶν "their sins")
-          is(y, "P", "F") && u(y, "role") !== "possessive" ? uPlus(y, { "as-nominative": true }) : y
+          is(y, "P", "F") && u(y, "role") !== "possessive" && !T(u(x, "gabs-object"))
+            ? uPlus(y, { "as-nominative": true })
+            : y
         ),
         ...span.slice(end),
       ];
@@ -3663,12 +3715,47 @@ function subjectAfter(
           (t) => typeof t === "string" && LINKING.test(t)
         )
     );
+  // (a negated εἰμί, one prepositional phrase, then an anarthrous present
+  // participle or adjective that ends its stretch (or goes on with οὐδέ, ἤ or
+  // a comparison): existential, the participle or adjective its subject: καὶ
+  // οὐκ ἦν ἐν ταῖς φυλαῖς αὐτῶν ἀσθενῶν "and [there] was not in their tribes
+  // being weak", οὐκ ἔσται ἐν ὑμῖν ἄγονος οὐδὲ στεῖρα, #224. Not a participle
+  // with words of its own after it, which may be periphrastic: "was not ...
+  // X-ing" with its subject in an earlier clause.)
+  const negPastPp =
+    thereBase &&
+    lemmaIn(x, "εἰμί") &&
+    T(u(x, "neg")) &&
+    number !== "P" &&
+    is(at(i + 1), "PREP") &&
+    inCl(at(i + 1)) &&
+    (() => {
+      const k = ppEnd(i + 1);
+      const y = at(k);
+      const nx = at(k + 1);
+      return (
+        k > i + 2 &&
+        inCl(y) &&
+        caseOf(y) === "N" &&
+        numOf(y) === "S" &&
+        !T(u(y, "phrase")) &&
+        !isNumeral(y) &&
+        !lemmaIn(y, "πᾶς", "αὐτός", "μόνος") &&
+        ((isParticiple(y) && tagField(tp(y), "tense") === "P") || is(y, "A")) &&
+        (!noPost(y) ||
+          !inCl(nx) ||
+          lemmaIn(nx, "οὐδέ", "ἤ") ||
+          (is(y, "A") &&
+            lemmaIn(nx, "ὑπέρ", "ὡς", "ὥσπερ", "πλήν", "παρέξ", "πάρεξ", "χωρίς", "παρά")))
+      );
+    })();
   // (a negated εἰμί with its anarthrous noun after it is existential past a
   // καί-join too: καὶ οὐκ ἦν βασιλεὺς ἐν Ἰσραήλ "and [there] was not king",
   // not "and was not king", #224)
   const thereOk =
     thereBase &&
-    (!T(u(x, "kai-joined")) || (lemmaIn(x, "εἰμί") && T(u(x, "neg")) && nominativeAfter));
+    (!T(u(x, "kai-joined")) ||
+      (lemmaIn(x, "εἰμί") && T(u(x, "neg")) && (nominativeAfter || negPastPp)));
   // (a dative after the participle is its own, not a possessor: οὐκ ἦν ὁ
   // ἀπαγγέλλων μοι "[there] was not the [one] reporting to me", #224)
   const possessorBefore = (): boolean =>
@@ -4029,6 +4116,7 @@ function subjectAfter(
       : T(u(x, "neg"))
         ? nominativeAfter ||
           negArticular ||
+          negPastPp ||
           (() => {
             // (right after it, or past a dative pronoun: οὐκ ἔστιν αὐτοῖς παρακαλῶν)
             const y = is(at(i + 1), "P") && caseOf(at(i + 1)) === "D" ? at(i + 2) : at(i + 1);

@@ -25,7 +25,7 @@ describe("the plain-text English, /data/gsb.txt", () => {
       "Genesis 1:1\tIn beginning God made the heaven and the earth.\tGenesis 1:1"
     );
     expect(lines.find((l) => l.startsWith("Esther 1:1a\t"))).toMatch(
-      /^Esther 1:1a\tOf year second[^\t]*\tEsther 11:2$/
+      /^Esther 1:1a\tOf second year[^\t]*\tEsther 11:2$/
     );
     expect(lines.some((l) => l.startsWith("3 Kingdoms 2:35a\t"))).toBe(true);
     expect(lines.at(-1)).toBe("");
