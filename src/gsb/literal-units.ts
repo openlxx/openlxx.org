@@ -91,6 +91,8 @@ export interface Unit {
   "gabs-done"?: boolean;
   /** a genitive absolute's participle past a prepositional phrase, moved after its subject */
   "gabs-far"?: boolean;
+  /** a "genitive absolute" that is the object of the infinitive before it: its subject stays oblique ("them hymning") */
+  "gabs-object"?: boolean;
   /** an attributive participle moved after its articular noun (οἱ ἐμβάλλοντες αὐτοὺς ὑπηρέται) */
   "attr-part"?: boolean;
   /** a verb after a comma: the gender of a participle in the stretches before it ("F", "M", "N") */

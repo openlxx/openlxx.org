@@ -72,8 +72,8 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["in the", 2, 4]
-    - ["city", 5]
+    - ["in", 2]
+    - ["the city", 4, 5]
     - ["itself", [3, intensive]]
     - ["the Ioudaioi", 7, 8]
     - ["killed", 6]
@@ -130,8 +130,8 @@
 - verse: 11
   status: draft
   literal:
-    - ["in the", 1, 3]
-    - ["day", 4]
+    - ["in", 1]
+    - ["the day", 3, 4]
     - ["itself;", [2, intensive]]
     - ["and", [6, and]]
     - ["the number", 7, 8]
@@ -212,7 +212,7 @@
     - ["were gathered", 2]
     - ["in", 5]
     - ["Sousa", [6, name, "Σοῦσα"]]
-    - ["to the fourteenth", 7, 8]
+    - ["on the fourteenth", 7, 8]
     - ["of Adar", [9, unrendered], [10, name, "Ἀδάρ"]]
     - ["and", 11]
     - ["killed", 12]
@@ -243,7 +243,7 @@
     - ["of them", 21]
     - ["ten thousand", 22]
     - ["five thousand", 23]
-    - ["to the thirteenth", 24, [25, thirteenth, "τρισκαιδέκατος"]]
+    - ["on the thirteenth", 24, [25, thirteenth, "τρισκαιδέκατος"]]
     - ["of Adar,", [26, unrendered], [27, name, "Ἀδάρ"]]
     - ["and", 28]
     - ["nothing", [29, nothing]]

@@ -279,11 +279,12 @@ export function verseProblems(env: Env, ref: string, words: WordRow[]): Finding[
       caseOf(b) !== false &&
       !agree(ua, b) &&
       // (not a genitive between the article and its noun: τὸν πάντων
-      // ἐπόπτην, τὸν πάντων δεσπότην, #224)
+      // ἐπόπτην, τὸν πάντων δεσπότην; an adjective with no noun, past
+      // genitives joined by καί: τοῖς Περσῶν καὶ Μήδων ἐνδόξοις, #224)
       !(
         caseOf(b) === "G" &&
         caseOf(ua) !== "G" &&
-        units.slice(k + 2, k + 4).some((y) => is(y, "N") && agree(ua, y))
+        units.slice(k + 2, k + 5).some((y) => is(y, "N", "A") && agree(ua, y))
       )
     ) {
       out.push([

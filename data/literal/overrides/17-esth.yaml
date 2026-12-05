@@ -142,26 +142,6 @@
 - word: "esth.4.16#40"
   sense: also
   why: "ἐὰν καὶ ἀπολέσθαι με ᾖ: adverbial καί, \"if also\", not a second clause."
-- verse: "esth.1.1a"
-  why: "βασιλεύοντος Ἀρταξέρξου τοῦ μεγάλου βασιλέως: a genitive absolute, \"Artaxerxes the great king reigning\"; the rules gave the verb's genitive \"over\" to the participle (\"over reigning Artaxerxes\": rule fault, as 3 Kingdoms 14:25, where a tag fixed an indeclinable name; here the name is declined and has an apposition). τῇ μιᾷ τοῦ Νεισά, the date: \"on the one\", as a day (τῇ πρώτῃ τοῦ μηνός \"on the first\"). The rest as generated."
-  literal:
-    - ["Of year", [1, year, "ἔτος"]]
-    - ["second,", 2]
-    - ["Artaxerxes", [4, name, "Ἀρταξέρξης"]]
-    - ["the great", 5, 6]
-    - ["king", 7]
-    - ["reigning,", [3, reign, "βασιλεύω"]]
-    - ["on the one", 8, 9]
-    - ["of Neisa", [10, unrendered], [11, name, "Νεισά"]]
-    - ["dream", [12, dream, "ἐνύπνιον"]]
-    - ["Mardochaios", [14, name, "Μαρδοχαῖος"]]
-    - ["saw", [13, see, "ὁράω"]]
-    - ["the [one] of Iaeiros", 15, [16, unrendered], [17, name, "Ἰάειρος"]]
-    - ["of Semeeios", [18, unrendered], [19, name, "Σεμεεῖος"]]
-    - ["of Keisaios", [20, unrendered], [21, name, "Κεισαῖος"]]
-    - ["out of", 22]
-    - ["tribe", 23]
-    - ["of Beniamin,", 24]
 - verse: "esth.1.1h"
   why: "καὶ ἐταράχθη δίκαιον πᾶν ἔθνος: the neuter phrase is the subject of the passive, \"every righteous nation was troubled\"; the rules read it as an object (neuter pair) and gave the verb its own pronoun, and with nominative tags still kept it after the verb with \"it\" (rule fault: a neuter subject with an adjective before πᾶς is not moved). τὰ ἑαυτῶν κακά: article + reflexive + adjective, \"the bad [things] of themselves\" (rule 7 with an adjective); the rules gave \"the of themselves bad\" (rule fault). The rest as generated."
   literal:
@@ -176,28 +156,9 @@
     - ["and", 10]
     - ["they were prepared", [11, prepare, "ἑτοιμάζω"]]
     - ["to perish;", [12, perish]]
-- verse: "esth.1.3"
-  why: "ἐν τῷ τρίτῳ ἔτει βασιλεύοντος αὐτοῦ: \"in the third year, he/it reigning\" (genitive absolute, open pronoun); the rules split τῷ τρίτῳ from ἔτει (\"the third in year it reigning\": rule fault, the dative helper of ἔτος put on the noun after its adjective, and the genitive absolute with a pronoun as A:1). τοῖς Περσῶν καὶ Μήδων ἐνδόξοις: article + genitives + adjective, \"to the glorious [ones] of Persians and of Medes\"; the rules gave \"to the [ones] of Persians and of Medes to glorious\" (rule fault: an article whose noun-less adjective stands after its genitives). The rest as generated."
-  literal:
-    - ["in", 1]
-    - ["the third", 2, [3, third, "τρίτος"]]
-    - ["year,", 4]
-    - ["he/it", 6]
-    - ["reigning,", [5, reign, "βασιλεύω"]]
-    - ["reception", 7]
-    - ["he/she/it made", 8]
-    - ["to the friends", 9, 10]
-    - ["and", 11]
-    - ["to the remaining", 12, 13]
-    - ["nations", 14]
-    - ["and", 15]
-    - ["to the glorious [ones]", 16, 20]
-    - ["of Persai", [17, name, "Πέρσης"]]
-    - ["and", 18]
-    - ["of Medoi", [19, name, "Μῆδος"]]
-    - ["and", 21]
-    - ["to the rulers", 22, 23]
-    - ["of the satraps.", 24, [25, satrap, "σατράπης"]]
+- word: "esth.1.3#6"
+  english: "he/it"
+  why: "βασιλεύοντος αὐτοῦ: the genitive absolute's subject, the open pronoun \"he/it\"; the rules took the year as the antecedent (\"it reigning\"). Was in this verse's pin."
 - word: "esth.1.6#1"
   english: "decked"
   why: "κεκοσμημένῃ agrees with αὐλῇ (1:5), the court \"decked\"; the dative's \"to\" made \"to decked\". The datives after it are the means."
@@ -625,58 +586,6 @@
 - word: "esth.7.4#28"
   after: "[is]"
   why: "οὐ γὰρ ἄξιος ὁ διάβολος: verbless; \"for not worthy the devil\" does not read."
-- verse: "esth.5.9"
-  why: "ἐν δὲ τῷ ἰδεῖν Ἁμὰν Μαρδοχαῖον τὸν Ἰουδαῖον: Haman is the infinitive's subject and Mordecai its object; the rules gave \"in Haman Mordecai Jew's seeing\", which makes Mordecai the one seeing (rule fault: an indeclinable name subject of a transitive articular infinitive followed by its object). Written by the rules."
-  literal:
-    - ["And", 1]
-    - ["Haman", [3, unrendered], [4, name, "Ἁμάν"]]
-    - ["went forth", 2]
-    - ["from", 5]
-    - ["the king", 6, 7]
-    - ["overjoyed", [8, overjoyed, "ὑπερχαρής"]]
-    - ["being gladdened;", 9]
-    - ["but", 11]
-    - ["in", 10]
-    - ["Haman's", [12, infinitive], [14, name, "Ἁμάν"]]
-    - ["seeing", 13]
-    - ["Mardochaios", [15, name, "Μαρδοχαῖος"]]
-    - ["the Ioudaios", 16, [17, name]]
-    - ["in", 18]
-    - ["the court", 19, 20]
-    - ["he/she/it was angered", 21]
-    - ["exceedingly.", 22]
-- verse: "esth.6.4"
-  why: "ἐν δὲ τῷ πυνθάνεσθαι τὸν βασιλέα: the king is the infinitive's subject, \"in the king's inquiring\"; the rules made him its object, \"in inquiring the king\" (false actor; rule fault: the accusative after a deponent infinitive with a περί complement). Τίς ἐν τῇ αὐλῇ; is verbless: \"Who [is] in the court?\". Otherwise as generated."
-  literal:
-    - ["But", 2]
-    - ["in", 1]
-    - ["the king's", 5, 6]
-    - ["inquiring", [3, infinitive], 4]
-    - ["concerning", 7]
-    - ["the benevolence", 8, 9]
-    - ["of Mardochaios,", [10, name, "Μαρδοχαῖος"]]
-    - ["behold", [11, behold]]
-    - ["Haman", [12, name, "Ἁμάν"]]
-    - ["in", 13]
-    - ["the court;", 14, 15]
-    - ["but", 17]
-    - ["the king", 18, 19]
-    - ["said,", 16]
-    - ["Who", 20]
-    - ["[is]"]
-    - ["in", 21]
-    - ["the court?", 22, 23]
-    - ["But", 25]
-    - ["Haman", [24, unrendered], [26, name, "Ἁμάν"]]
-    - ["went in", 27]
-    - ["to say", 28]
-    - ["to the king", 29, 30]
-    - ["to hang", [31, hang, "κρεμάννυμι"]]
-    - ["Mardochaios", [32, unrendered], [33, name, "Μαρδοχαῖος"]]
-    - ["upon", 34]
-    - ["the tree", 35, 36]
-    - ["which", 37]
-    - ["he/she/it prepared.", 38]
 - verse: "esth.7.6"
   why: "Ἄνθρωπος ἐχθρὸς Ἁμὰν ὁ πονηρὸς οὗτος: \"Hostile human, this evil Haman\"; the rules gave \"Enemy human Haman the evil this\" (the adjective ἐχθρός read as the noun \"enemy\"; the demonstrative and articular adjective after a name not moved: rule fault). Written by the rules."
   literal:
@@ -1067,24 +976,6 @@
     - ["judgment", 26]
     - ["through", 22]
     - ["speed;", [23, speed, "τάχος"]]
-- verse: "esth.8.12s"
-  why: "τοῖς ἑαυτῶν νομίμοις: article + reflexive + adjective used as noun, \"the lawful [things] of themselves\"; the rules gave \"the of themselves to lawful\"."
-  literal:
-    - ["but", 2]
-    - ["the copy", 1, [3, copy, "ἀντίγραφον"]]
-    - ["of this", 6]
-    - ["epistle", [4, absorbed], 5]
-    - ["having put out", [7, put-out, "ἐκτίθημι"]]
-    - ["in", 8]
-    - ["every", [9, every]]
-    - ["place", 10]
-    - ["with", 11]
-    - ["boldness,", 12]
-    - ["to permit", [13, permit, "ἐάω"]]
-    - ["the Ioudaioi", 14, 15]
-    - ["to use", [16, use, "χράομαι"]]
-    - ["the lawful [things]", 17, [19, lawful, "νόμιμος"]]
-    - ["of themselves,", 18]
 - verse: "esth.8.12u"
   why: "ὁ πάντα δυναστεύων θεός: article + object + participle + noun, \"God the [one] holding sway over all [things]\" (an article-disagrees error); ταύτην the day, the object of ἐποίησεν with εὐφροσύνην."
   literal:
@@ -1178,17 +1069,6 @@
 - word: "esth.9.4#4"
   tag: "N-NSN"
   why: "As #3: the subject of προσέπεσεν."
-- verse: "esth.9.6"
-  why: "ἐν αὐτῇ τῇ πόλει: the intensive, \"in the city itself\" (as 9:2); the rules gave \"in her/it to the city\"."
-  literal:
-    - ["And", 1]
-    - ["in the", 2, 4]
-    - ["city", 5]
-    - ["itself", [3, intensive]]
-    - ["the Ioudaioi", 7, 8]
-    - ["killed", 6]
-    - ["five hundred", [10, five-hundred, "πεντακόσιοι"]]
-    - ["men,", 9]
 - verse: "esth.9.10"
   why: "Ἁμαδάθου Βουγαίου τοῦ ἐχθροῦ τῶν Ἰουδαίων: \"of Hammedatha the Bugaean, the enemy of the Jews\"; the rules moved the articular adjective before the name (\"of enemy Bugaean\")."
   literal:
@@ -1201,19 +1081,6 @@
     - ["of the Ioudaioi,", 9, 10]
     - ["and", 11]
     - ["they plundered", [12, plunder, "διαρπάζω"]]
-- verse: "esth.9.11"
-  why: "ἐν αὐτῇ τῇ ἡμέρᾳ: the intensive, as 9:2. τῶν ἀπολωλότων: the intransitive second perfect, \"of the [ones] having perished\" (the number of the dead), not \"having destroyed\"."
-  literal:
-    - ["in the", 1, 3]
-    - ["day", 4]
-    - ["itself;", [2, intensive]]
-    - ["and", [6, and]]
-    - ["the number", 7, 8]
-    - ["was yielded", 5]
-    - ["to the king", 9, 10]
-    - ["of the [ones] having perished", 11, [12, perish, "ἀπόλλυμι"]]
-    - ["in", 13]
-    - ["Sousa.", [14, name, "Σοῦσα"]]
 - verse: "esth.9.13"
   why: "τοὺς δέκα υἱοὺς κρεμάσαι Ἁμάν: the indeclinable name is the sons' genitive, \"to hang the ten sons of Haman\"; the rules gave \"so as the ten sons to hang Haman\", which makes Haman the one hanged (he was hanged already, 7:10)."
   literal:
