@@ -15,7 +15,8 @@ import {
 } from "../council/queries/approvals_sql.js";
 import { countActiveMembers, countProgress } from "../council/queries/review_sql.js";
 import { listComments, listThreads } from "../council/queries/threads_sql.js";
-import { listAlignment, listVersions } from "../council/queries/versions_sql.js";
+import { listAlignment, listRenderings, listVersions } from "../council/queries/versions_sql.js";
+import { phrases, precedents } from "../council/suggestions.js";
 import { alignmentProblem, type Group } from "../council/alignment.js";
 import {
   cleanVersion,
@@ -366,6 +367,9 @@ export function reviewRoute(
         one?.ref && member && link ? await listAttention(council, { userId: member.id }) : [];
       const next = one?.ref && nextNeed(waiting, chapter.items, one.ref);
       const nextLink = next && link?.(next);
+      // On a verse's page, how the council rendered its Greek before (#201).
+      const found =
+        one?.ref && one.words?.length ? await renderings(council, one, link) : undefined;
       res
         .status(status)
         .set("Cache-Control", "no-cache")
@@ -449,6 +453,7 @@ export function reviewRoute(
                     csrf && { csrf, you: { name: member.name, admin: member.role === "admin" } }),
                   ...(verse !== undefined && { view, roster: roster.map((r) => r.displayName) }),
                   ...(nextLink && { next: nextLink }),
+                  ...(found && { precedents: found }),
                 },
               },
             },
@@ -458,6 +463,14 @@ export function reviewRoute(
     };
     await answer(req, res, show, one?.ref, one);
   };
+}
+
+/** How the council rendered ITEM's Greek words and phrases in other accepted verses (#201). */
+async function renderings(council: Dependencies["council"], item: ReviewItem, link?: VerseLink) {
+  const words = item.words ?? [];
+  const keys = [...new Set(phrases(words).map((p) => p.key))];
+  const rows = await listRenderings(council, { keys, ref: item.ref! });
+  return precedents(words, rows, (ref) => ({ ref, ...(link?.(ref) ?? { title: ref, href: "" }) }));
 }
 
 /**

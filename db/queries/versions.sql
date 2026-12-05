@@ -38,3 +38,19 @@ FROM jsonb_array_elements(sqlc.arg(groups)::jsonb) WITH ORDINALITY AS g (value, 
 SELECT ref, number, greek, readable FROM alignment_groups
 WHERE ref = ANY(sqlc.arg(refs)::text[])
 ORDER BY ref, number, ord;
+
+-- Suggestions (#201): how the council rendered the Greek KEYS (lemma
+-- sequences, src/council/suggestions.ts) in the aligned version each verse
+-- other than REF has accepted, by Greek forms and English, with how many
+-- verses and the first few. Only accepted verses feed it (#198); the lemmas
+-- index finds the groups, never every alignment.
+-- name: ListRenderings :many
+SELECT g.lemmas::text AS lemmas, g.forms::text AS forms, g.english,
+       count(DISTINCT g.ref)::int AS uses,
+       (array_agg(DISTINCT g.ref ORDER BY g.ref))[1:5]::text[] AS refs
+FROM alignment_groups g
+JOIN versions v ON v.ref = g.ref AND v.number = g.number AND v.aligned
+WHERE g.lemmas = ANY(sqlc.arg(keys)::text[]) AND g.ref <> sqlc.arg(ref)
+  AND g.number = (SELECT c.number FROM acceptances c WHERE c.ref = g.ref ORDER BY c.id DESC LIMIT 1)
+GROUP BY g.lemmas, g.forms, g.english
+ORDER BY count(DISTINCT g.ref) DESC, g.english;

@@ -2070,6 +2070,33 @@ h2 .count {
   font-size: 0.875rem;
 }
 
+/* Earlier renderings (#201): each Greek phrase, then how accepted verses rendered it. */
+.renderings {
+  max-width: var(--measure);
+  font-family: var(--sans);
+}
+.renderings .hint {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+.precedents {
+  padding: 0;
+  list-style: none;
+  font-size: 0.9375rem;
+}
+.precedents > li {
+  padding-block: 0.45rem;
+  border-top: 1px solid var(--hairline);
+}
+.precedents .greek {
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+}
+.precedents ul {
+  margin: 0.25rem 0 0;
+  padding-inline-start: 1.25rem;
+}
+
 /* ---- Needs attention (/review/attention/, #121) ---------------------- */
 
 .masthead nav a.attention-link {

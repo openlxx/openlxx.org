@@ -156,6 +156,10 @@ The readable English is written and agreed by a small invited council
   written from (or the literal's), carried over for the words it keeps; on
   the verse's page a member pairs the rest. The alignment is part of the
   version, so changing it saves a new version with the same text.
+- **Earlier renderings.** A verse's page lists how the council rendered its
+  Greek words and phrases in the verses it has accepted, matched by lemma
+  sequence (the same forms first, the longest phrases first), each linked to
+  its verse (#201). Only the council's own accepted, aligned verses feed it.
 - **Approvals.** A member approves one version of a verse and can withdraw.
   Only a version whose alignment covers every Greek and every English word
   can be approved or accepted (#200). A version is accepted when every

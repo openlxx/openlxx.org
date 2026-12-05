@@ -453,6 +453,43 @@ describe("review pages", () => {
     );
   });
 
+  it("shows earlier renderings from accepted verses, linked (#201)", async () => {
+    const gen = (await chapter("genesis", "1"))!;
+    const council = { members: 1, versions: {}, approvals: {}, accepted: {}, view: {} };
+    const none = page({ chapter: gen, verse: "3", council: { ...council, precedents: [] } });
+    expect(none).toContain("None yet: no accepted, aligned verse shares this verse’s Greek.");
+    const html = page({
+      chapter: gen,
+      verse: "3",
+      council: {
+        ...council,
+        precedents: [
+          {
+            start: 0,
+            end: 1,
+            ns: [1, 2],
+            greek: "καὶ εἶπεν",
+            renderings: [
+              {
+                english: "And said",
+                uses: 7,
+                exact: false,
+                sources: [{ ref: "gen.1.6", title: "Genesis 1:6", href: "/review/genesis/1/6/" }],
+              },
+            ],
+          },
+        ],
+      },
+    });
+    expect(html).toContain(
+      '<h2 id="renderings">Earlier renderings<span class="count"> 1</span></h2>'
+    );
+    expect(html).toContain('<span lang="grc" class="greek">καὶ εἶπεν</span>');
+    expect(html).toContain(
+      '<q>And said</q> · 7 verses · another form: <a href="/review/genesis/1/6/">Genesis 1:6</a> and 6 more'
+    );
+  });
+
   it("shows threads on each layer, marks their words and keeps moved ones quoted", async () => {
     const gen = (await chapter("genesis", "1"))!;
     const one = gen.items.find((i) => i.kind === "verse" && i.verse === "1")!;

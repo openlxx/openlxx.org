@@ -160,3 +160,44 @@ export async function listAlignment(client: Client, args: ListAlignmentArgs): Pr
     });
 }
 
+export const listRenderingsQuery = `-- name: ListRenderings :many
+SELECT g.lemmas::text AS lemmas, g.forms::text AS forms, g.english,
+       count(DISTINCT g.ref)::int AS uses,
+       (array_agg(DISTINCT g.ref ORDER BY g.ref))[1:5]::text[] AS refs
+FROM alignment_groups g
+JOIN versions v ON v.ref = g.ref AND v.number = g.number AND v.aligned
+WHERE g.lemmas = ANY($1::text[]) AND g.ref <> $2
+  AND g.number = (SELECT c.number FROM acceptances c WHERE c.ref = g.ref ORDER BY c.id DESC LIMIT 1)
+GROUP BY g.lemmas, g.forms, g.english
+ORDER BY count(DISTINCT g.ref) DESC, g.english`;
+
+export interface ListRenderingsArgs {
+    keys: string[];
+    ref: string;
+}
+
+export interface ListRenderingsRow {
+    lemmas: string;
+    forms: string;
+    english: string;
+    uses: number;
+    refs: string[];
+}
+
+export async function listRenderings(client: Client, args: ListRenderingsArgs): Promise<ListRenderingsRow[]> {
+    const result = await client.query({
+        text: listRenderingsQuery,
+        values: [args.keys, args.ref],
+        rowMode: "array"
+    });
+    return result.rows.map(row => {
+        return {
+            lemmas: row[0],
+            forms: row[1],
+            english: row[2],
+            uses: row[3],
+            refs: row[4]
+        };
+    });
+}
+
