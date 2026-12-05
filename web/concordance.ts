@@ -2,13 +2,16 @@
 // lemma with its senses, the forms it takes and each verse it is in. Run at
 // build time by web/prerender.ts; nothing here reads the database again.
 import {
+  byBook,
   concordanceHref,
   concordanceLetterHref,
+  lemmaBookHref,
   letterOf,
   studyHref,
   type ConcordanceLetter,
   type LemmaEntry,
   type LemmaLink,
+  type Page,
   type StudyChapter,
 } from "./src/page.js";
 
@@ -55,7 +58,7 @@ export function concordance() {
         f.set(w.word, (f.get(w.word) ?? 0) + 1);
         let book = e.books.at(-1);
         if (book?.english !== chapter.book.english) {
-          book = { english: chapter.book.english, verses: [] };
+          book = { english: chapter.book.english, slug: chapter.book.slug, verses: [] };
           e.books.push(book);
         }
         const href = `${chapterHref}#${item.anchor}`;
@@ -89,6 +92,24 @@ export function concordancePages(entries: LemmaEntry[]): Map<string, LemmaEntry[
       throw new Error(`lemma ${JSON.stringify(e.lemma)} has the same page as its letter`);
     pages.set(href, [...(pages.get(href) ?? []), e]);
   }
+  return pages;
+}
+
+/**
+ * The pages of the lemmas listed by book (byBook), one per lemma and book,
+ * by href. They share the entries' verse lists: nothing new is held.
+ */
+export function lemmaBookPages(
+  entries: LemmaEntry[]
+): Map<string, Extract<Page, { kind: "lemma-book" }>> {
+  const pages = new Map<string, Extract<Page, { kind: "lemma-book" }>>();
+  for (const e of entries.filter(byBook))
+    for (const book of e.books) {
+      const href = lemmaBookHref(e.lemma, book.slug);
+      // Case twins share a lemma's page; they can't both be listed by book.
+      if (pages.has(href)) throw new Error(`${href} would be two lemmas' page`);
+      pages.set(href, { kind: "lemma-book", lemma: e.lemma, book });
+    }
   return pages;
 }
 

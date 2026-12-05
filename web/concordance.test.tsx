@@ -6,11 +6,12 @@ import {
   assembleConcordance,
   concordanceLetters,
   concordancePages,
+  lemmaBookPages,
   letterLinks,
 } from "./concordance.js";
 import { readReading } from "./reading.js";
 import { App } from "./src/App.js";
-import { concordanceHref, type LemmaEntry } from "./src/page.js";
+import { BY_BOOK_OVER, concordanceHref, type LemmaEntry } from "./src/page.js";
 import { readStudy } from "./study.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
@@ -85,5 +86,32 @@ describe("the concordance from the study edition", () => {
     const html = renderToString(<App page={{ kind: "lemma", entries: arche }} />);
     expect(html).toContain('<a href="/study/genesis/1/#genesis-1-1">1:1</a>');
     expect(html).toContain('data-audio="a1rxh3.mp3" hidden=""');
+    expect(html).not.toContain("/concordance/ἀρχή/genesis/");
+    expect(lemmaBookPages(arche).size).toBe(0);
+  });
+
+  it("lists the commonest lemmas by book, each book's verses on its own page", () => {
+    const o = entries.find((e) => e.lemma === "ὁ")!;
+    const verses = o.books[0].verses;
+    // ὁ as the whole Old Testament has it: more verses than one page holds.
+    const big: LemmaEntry = {
+      ...o,
+      books: [
+        o.books[0],
+        { english: "Exodus", slug: "exodus", verses: Array(BY_BOOK_OVER).fill(verses[0]) },
+      ],
+    };
+    const pages = lemmaBookPages([big]);
+    expect([...pages.keys()]).toEqual(["/concordance/ὁ/genesis/", "/concordance/ὁ/exodus/"]);
+
+    const lemma = renderToString(<App page={{ kind: "lemma", entries: [big] }} />);
+    expect(lemma).toContain('<a href="/concordance/ὁ/genesis/">Genesis</a>');
+    expect(lemma).not.toContain(verses[0].href);
+
+    const genesis = renderToString(<App page={pages.get("/concordance/ὁ/genesis/")!} />);
+    expect(genesis).toContain(`<a href="${verses[0].href}">1:1</a>`);
+    expect(genesis).toContain('<a href="/concordance/ὁ/">ὁ</a>');
+
+    expect(() => lemmaBookPages([big, { ...big, lemma: "Ὁ" }])).toThrow(/two lemmas' page/);
   });
 });

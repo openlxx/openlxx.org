@@ -225,7 +225,14 @@ export interface LemmaEntry extends Lemma {
   /** The printed forms, the most used first. */
   forms: { form: string; uses: number }[];
   /** The verses it is in, by book in printed order, each verse once. */
-  books: { english: string; verses: { href: string; label: string }[] }[];
+  books: LemmaBook[];
+}
+
+/** A lemma's verses in one book. */
+export interface LemmaBook {
+  english: string;
+  slug: string;
+  verses: { href: string; label: string }[];
 }
 
 /** A letter of the concordance's index, with the page of its lemmas. */
@@ -318,6 +325,8 @@ export type Page =
   | { kind: "letter"; letter: string; letters: ConcordanceLetter[]; lemmas: LemmaLink[] }
   /** One concordance page: lemmas that differ only in case share it (Λίβανος, λίβανος). */
   | { kind: "lemma"; entries: LemmaEntry[] }
+  /** A lemma listed by book (byBook): its verses in one book. */
+  | { kind: "lemma-book"; lemma: string; book: LemmaBook }
   /** The search page, rendered by the server for each query (web/search.ts). */
   | { kind: "search"; search: Search }
   /** The pronunciation guide, static. */
@@ -645,6 +654,18 @@ export const CONCORDANCE = "/concordance/";
  */
 export const concordanceHref = (lemma: string) =>
   `${CONCORDANCE}${lemma.toLowerCase().replace(/[^\p{L}\p{M}()]/gu, encodeURIComponent)}/`;
+
+/** How many verses a lemma is in. */
+export const verseCount = (e: LemmaEntry) => e.books.reduce((n, b) => n + b.verses.length, 0);
+/**
+ * A lemma in more verses than this lists its books, and each book's verses
+ * get a page of their own: only the most common words (ὁ, καί, αὐτός, ἐν,
+ * κύριος, σύ, ἐγώ), whose pages with every verse were each over 300 KB.
+ */
+export const BY_BOOK_OVER = 5_000;
+export const byBook = (e: LemmaEntry) => verseCount(e) > BY_BOOK_OVER;
+/** A lemma's verses in one book: /concordance/ὁ/genesis/. */
+export const lemmaBookHref = (lemma: string, slug: string) => `${concordanceHref(lemma)}${slug}/`;
 
 /** A lemma's letter: its first letter without accents or breathing, in capitals. */
 export const letterOf = (lemma: string) => lemma.normalize("NFD")[0].toUpperCase();
