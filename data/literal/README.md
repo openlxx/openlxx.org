@@ -1705,7 +1705,7 @@ test file's "Round 11" block):
   noun goes after the noun: τὸ τοῦ βασιλέως πρόσταγμα "the ordinance of the
   king", τὸν τοῦ Βαραχίου υἱόν "the son of Barachias", τῇ Ἀρταξέρξου
   βασιλείᾳ "the kingdom of Artaxerxes". So too a substantival genitive
-  adjective (τὸν πάντων δεσπότην "the Master of all") and, after a genitive
+  adjective (τὸν πάντων δεσπότην "the master of all") and, after a genitive
   article, a reflexive genitive (τῶν ἑαυτοῦ φίλων "of the friends of
   himself"; #224). From Esther's additions (#224): the noun's adjectives
   move with it (τῷ τῆς κακοηθείας ψευδεῖ παραλογισμῷ "by the false fraud of

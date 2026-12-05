@@ -1134,24 +1134,6 @@
     - ["zeal", 9]
     - ["puts to death", [8, put-to-death, "θανατόω"]]
     - ["having wandered.", [6, wander, "πλανάω"]]
-- verse: "job.5.8"
-  why: "Κύριον δὲ τὸν πάντων δεσπότην: article + genitive + noun gave \"the of all Master\" (article-disagrees error; rule fault ursinia-vff.68 (4)). Written with the genitive after its noun. Otherwise as generated."
-  literal:
-    - ["But", 3]
-    - ["not", 1]
-    - ["surely", 2]
-    - ["rather", 4]
-    - ["I", 5]
-    - ["will beg", [6, beg, "δέομαι"]]
-    - ["[the]"]
-    - ["lord,", 7]
-    - ["but", 9]
-    - ["[the]"]
-    - ["lord", 8]
-    - ["the", 10]
-    - ["Master", 12]
-    - ["of all", 11]
-    - ["I will call upon,", [13, call-upon, "ἐπικαλέω"]]
 - verse: "job.5.19"
   why: "οὐ μὴ ἅψηταί σου κακόν: κακόν is the subject (bad will not touch you); the rules kept it after the verb as its object and gave \"it will not touch at all you bad\", even with an A-NSN tag (rule fault: a neuter nominative subject after a verb with a genitive object pronoun is not moved, cf. ursinia-vff.66 (5)). Otherwise as generated."
   literal:
