@@ -19,7 +19,8 @@ import { createHash } from "node:crypto";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { swete } from "./swete-cli.js";
+import { parseRowWords, swete } from "./swete-cli.js";
+import { rowsRevision } from "./swete.js";
 import { cutLeaf, fetchCache, fetchUsage, sweteFetch } from "./swete-fetch.js";
 import { sweteVerses } from "./swete-verses.js";
 
@@ -178,6 +179,46 @@ describe("gsb-swete status on data/", () => {
     expect(swete(["collate", "gen", "39"]).stderr).toBe(
       `gsb-swete: OCR files for leaf 39 are missing: run npm run gsb:swete:fetch -- 1 39 first\n`
     );
+  });
+});
+
+describe("gsb-swete decide", () => {
+  const file = `${SWETE}/pages/1kgdms/v1-0600.decisions.tsv`;
+  const rev = () =>
+    rowsRevision(
+      readFileSync(join(root, file), "utf8")
+        .split("\n")
+        .slice(1)
+        .filter((l) => l !== "")
+        .map((l) => l.split("\t"))
+    );
+  const decide = (...a: string[]) => inCopy(() => swete(["decide", "1kgdms", "600", ...a]));
+
+  it("reads ROW=WORD pairs, a word ending in a comma included", () => {
+    expect(parseRowWords("3=κυρίῳ,,5=καὶ")).toEqual([
+      [3, "κυρίῳ,"],
+      [5, "καὶ"],
+    ]);
+    expect(parseRowWords("3")).toBeNull();
+    expect(parseRowWords("3,5")).toBeNull();
+    expect(parseRowWords("3=x,5")).toBeNull();
+  });
+
+  it("refuses a row that no longer holds the word named, and a row with no word (#69)", () => {
+    const was = readFileSync(join(root, file), "utf8");
+    // the 1 Kingdoms leaf 600 case: an old row number under the fresh revision
+    const stale = decide(`2=οὐθέν@${rev()}`, "image (3x): acute", "οὐθέν");
+    expect(stale.code).toBe(1);
+    expect(stale.stderr).toContain("row 2 (line 1) holds ὅτι, not οὐθέν: the rows changed");
+    expect(stale.stderr).toContain("npm run gsb:swete -- collate 1kgdms 600 again");
+    const bare = decide(`1@${rev()}`, "image (3x): acute", "οὐθέν");
+    expect(bare.code).toBe(1);
+    expect(bare.stderr).toContain("name each row's word as well as its number, ROW=WORD");
+    expect(readFileSync(join(root, file), "utf8")).toBe(was);
+    const ok = decide(`1=οὐθέν@${rev()}`, "image (4x): acute on οὐθέν", "οὐθέν");
+    expect([ok.code, ok.stderr]).toEqual([0, ""]);
+    expect(ok.stdout).toContain("#1 L1 chosen=οὐθέν  image (4x): acute on οὐθέν");
+    writeFileSync(join(root, file), was);
   });
 });
 

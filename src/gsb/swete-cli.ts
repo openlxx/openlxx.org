@@ -124,9 +124,12 @@ scan leaf, e.g. 39). Fetch first: ${FETCH} VOLUME LEAF...
                                 disagreements and mandatory checks in the leaf's
                                 decisions file; make zoom sheets for open rows
   decide BOOK LEAF ROWS@REV BASIS [CHOSEN]
-                                settle decision rows (ROWS like 3 or 3,5,9; REV the
-                                rows revision the last collate printed); without
-                                CHOSEN the row records what the page file says now
+                                settle decision rows: ROWS names each row and its
+                                word, ROW=WORD (3=ἐποίησεν or 3=ἐποίησεν,5=καὶ; WORD
+                                the c= collate printed, or the row's chosen word);
+                                REV the rows revision the last collate printed; a
+                                row that no longer holds its word is refused;
+                                without CHOSEN the row records what the page says
   flag BOOK LEAF LINE WORD BASIS
                                 log a reading no OCR row covers (damaged or ambiguous
                                 print): BASIS starts 'ambiguous:' or 'image:'
@@ -194,7 +197,7 @@ Example session:
   ${SWETE} strips gen 39
   (write ${ROOT}/pages/gen/v1-0039.txt from the strips)
   ${SWETE} collate gen 39
-  ${SWETE} decide gen 39 4@k3f9 'image (3x): rough breathing' 'Ἁβραάμ'
+  ${SWETE} decide gen 39 4=Ἀβραάμ@k3f9 'image (3x): rough breathing' 'Ἁβραάμ'
   ${SWETE} done gen 39
 `;
 }
@@ -665,7 +668,7 @@ function collation(info: Info, leaf: number): [Row[], string[][], string[]] {
     // A settled row whose chosen word has left its line is open again.
     ...staleRows(decisions, orphans, toks).map((i) => {
       const d = decisions[i];
-      return `row #${i + 1} (line ${d[3]}): its reading ${d[7]} is no longer on that line (open until settled again): check the page; if the page is right, ${SWETE} decide ${info.book} ${leaf} ${i + 1}@${rowsRevision(decisions)} 'image: ...' WORD-ON-THE-PAGE`;
+      return `row #${i + 1} (line ${d[3]}): its reading ${d[7]} is no longer on that line (open until settled again): check the page; if the page is right, ${SWETE} decide ${info.book} ${leaf} ${i + 1}=${d[6]}@${rowsRevision(decisions)} 'image: ...' WORD-ON-THE-PAGE`;
     }),
   ];
   return [outRows, decisions, problems];
@@ -797,7 +800,7 @@ function cmdCollate(book: string, leafS: string): void {
   for (const p of [...problems, ...paragraphHints(info, leaf, page)]) say(`NOTE ${p}`);
   const rev = rowsRevision(decisions);
   say(
-    `Rows revision ${rev}. Settle each open row: ${SWETE} decide ${book} ${leaf} ROWS@${rev} 'image (3x): ...' [CHOSEN]`
+    `Rows revision ${rev}. Settle each open row: ${SWETE} decide ${book} ${leaf} ROW=WORD,...@${rev} 'image (3x): ...' [CHOSEN] (WORD the row's c=)`
   );
 }
 
@@ -805,6 +808,18 @@ const badBasis = (basis: string, extra = "") =>
   basis.startsWith("TODO") ||
   /[\t\n]/.test(extra + basis) ||
   basis.replace(/^[ \t\n\v\f\r]+/, "") === "";
+
+/**
+ * ROWS as decide takes it, `3=ἐποίησεν,5=καὶ`: [row, word (NFC)] pairs, or
+ * null if a row has no word. A word may end in a comma (`κυρίῳ,,5=καὶ`).
+ */
+export function parseRowWords(s: string): [number, string][] | null {
+  const pairs = s.split(/,(?=[0-9]+(?:=|,|$))/).map((part) => {
+    const m = /^([0-9]+)=(.+)$/s.exec(part);
+    return m ? ([Number(m[1]), m[2].normalize("NFC")] as [number, string]) : null;
+  });
+  return pairs.every((x) => x !== null) ? (pairs as [number, string][]) : null;
+}
 
 function cmdDecide(
   book: string,
@@ -820,13 +835,16 @@ function cmdDecide(
   const parts = rowsS.split("@");
   if (parts.length !== 2) {
     die(
-      `give ROWS with the revision collate printed, e.g. 3,5@k3f9: run ${SWETE} collate ${book} ${leaf} to list the rows`
+      `give ROWS with the revision collate printed, e.g. 3=ἐποίησεν,5=καὶ@k3f9: run ${SWETE} collate ${book} ${leaf} to list the rows`
     );
   }
-  const [nums, rev] = parts;
-  const picks = nums
-    .split(",")
-    .map((s) => stringToNumber(s) ?? die("ROWS must be numbers like 3 or 3,5,9 (then @REV)"));
+  const [named, rev] = parts;
+  const pairs =
+    parseRowWords(named) ??
+    die(
+      `name each row's word as well as its number, ROW=WORD (e.g. 3=ἐποίησεν or 3=ἐποίησεν,5=καὶ@REV), WORD the c= that ${SWETE} collate ${book} ${leaf} prints for the row (or its chosen=), so a renumbered row is never settled by mistake`
+    );
+  const picks = pairs.map(([p]) => p);
   if (rows.length === 0) die(`${path} has no rows: run ${SWETE} collate ${book} ${leaf} first`);
   if (rev !== rowsRevision(rows)) {
     die(
@@ -840,6 +858,16 @@ function cmdDecide(
   }
   for (const p of picks)
     if (!(1 <= p && p <= rows.length)) die(`row ${p}: ${path} has rows 1-${rows.length}`);
+  // The word guard (#69): a row number from an older collate can name
+  // another word under a fresh revision (1 Kingdoms leaf 600, #110).
+  for (const [p, word] of pairs) {
+    const r = rows[p - 1];
+    if (word !== r[6].normalize("NFC") && word !== r[7].normalize("NFC")) {
+      die(
+        `row ${p} (line ${r[3]}) holds ${r[6]}${r[7] === r[6] ? "" : ` (chosen ${r[7]})`}, not ${word}: the rows changed since you read them. Run ${SWETE} collate ${book} ${leaf} again and settle each row by the number, c= word and revision it prints now`
+      );
+    }
+  }
   // row number -> the page file's reading now (reading C)
   let current: [number, string][] = [];
   if (chosen.length === 0) {
