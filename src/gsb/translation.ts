@@ -1,7 +1,6 @@
 // The Greek Source Bible's translation files and the checks on them: reading
 // the book list and the Greek tables (data/books.tsv, data/greek/*.tsv), the
-// concordance (data/lexicon/glosses/*.yaml), the readable layer's avoid list
-// (data/lexicon/readable-avoid.yaml) and the chapter files
+// concordance (data/lexicon/glosses/*.yaml) and the chapter files
 // (data/translation/NN-<id>/CCC.yaml), and checking each chapter against the
 // Greek and the concordance. The format and the rules are in
 // data/translation/README.md; ./check.ts is the command that runs them.
@@ -26,7 +25,6 @@ import {
   stringTrimBoth,
 } from "./guile.js";
 import {
-  type AvoidEntry,
   type GlossEntry,
   type GlossSense,
   isClause,
@@ -171,8 +169,6 @@ export function readGreekTable(path: string): TableVerse[] {
 //     - sense: word
 //       gloss: ["word", "words"]
 //       why: "..."
-// A sense may add readable: "word", the readable layer's word where it
-// differs from the literal gloss (shown in the concordance, not checked).
 // Parsed into a map: lemma -> its senses; the first sense is the lemma's
 // default, what a bare word number means.
 
@@ -545,15 +541,6 @@ function nameCounter(text: string): (name: string) => number {
   return (name) => h.get(name) ?? 0;
 }
 
-// ---- Words the readable layer avoids: data/lexicon/readable-avoid.yaml -------
-//
-// - avoid: "borne"
-//   use: "moving"
-//   why: "..."
-
-/** The entries of the avoid list. */
-export const readAvoid = (path: string): readonly AvoidEntry[] => readData("readable-avoid", path);
-
 // ---- From the Greek alone (data/AGENTS.md rule 21) ---------------------------
 //
 // Reasoning text (a concordance why, a translation note or untranslated why,
@@ -813,14 +800,6 @@ function commonGlossWords(glosses: Glosses): Set<string> {
 // (built once per glosses table: the checker lints hundreds of chapters)
 const glossTables = new WeakMap<Glosses, [NameEntry[], Set<string>]>();
 
-/** Options of checkChapter. */
-export interface CheckOptions {
-  /** The readable-avoid list. */
-  avoid?: readonly AvoidEntry[];
-  /** Called with each warning (same form as an error; it does not fail the check). */
-  warn?: (warning: string) => void;
-}
-
 /**
  * `check-chapter`: problems in one chapter file, as strings naming FILE and
  * the verse. ENTRIES is the file's entries (validated against its schema),
@@ -833,8 +812,7 @@ export function checkChapter(
   chapter: number | string,
   entries: readonly TranslationEntry[],
   verses: TableVerse[],
-  glosses: Glosses,
-  { avoid = [], warn = () => {} }: CheckOptions = {}
+  glosses: Glosses
 ): string[] {
   const table = new Map<string, WordRow[]>(verses);
   const seen = new Set<string>();
@@ -1109,78 +1087,22 @@ export function checkChapter(
       return out;
     }
 
-    // A plain-string readable layer, against the literal layer.
-    function readableAmbiguity(text: string): string[] {
-      const lit = segs.map(segmentText).join(" ");
-      const isDemo = (r: Ref): boolean => {
-        const l = refLemmaStar(r);
-        return l !== false && DEMONSTRATIVES.includes(l);
-      };
-      const pointer = segs.find(
-        (s) => hasAnyWord(segmentText(s), POINTING) && segmentRefs(s).some(isDemo)
-      );
-      if (pointer && !hasAnyWord(text, POINTING)) {
-        const r = segmentRefs(pointer).find(isDemo)!;
-        warn(
-          e(
-            `warning: the literal layer points with ${quote(segmentText(pointer))} (${greek(refN(r))}, word ${refN(r)}) but the readable layer has no this/that/these/those; check that it kept the demonstrative rather than a pronoun or name`
-          )
-        );
-      }
-      const rCount = nameCounter(text);
-      const lCount = nameCounter(lit);
-      return names.flatMap(([name]) => {
-        const r = rCount(name);
-        const l = lCount(name);
-        return r > l
-          ? [
-              e(
-                `readable layer says ${quote(name)} ${r} time${plural(r)}, the literal layer ${l}; a name the Greek does not say resolves an open referent: use the pronoun or demonstrative the Greek has (data/AGENTS.md rule 9)`
-              ),
-            ]
-          : [];
-      });
-    }
-
-    const avoidErrors = (text: string): string[] =>
-      avoid.flatMap((a) =>
-        hasWord(text, a.avoid)
-          ? [
-              e(
-                `readable layer uses ${quote(a.avoid)}; write ${quote(a.use)} instead (${a.why}; data/lexicon/readable-avoid.yaml)`
-              ),
-            ]
-          : []
-      );
-
     function checkReadable(): string[] {
       // The council writes the readable layer (data/AGENTS.md rule 17): a hand
       // draft has none until its book is exported.
-      if (readable === undefined) return [];
-      if (typeof readable === "string") {
-        return [...readableAmbiguity(readable), ...avoidErrors(readable)];
-      }
-      return [
-        ...readable.flatMap((rs) =>
-          segmentRefs(rs).flatMap((r) =>
-            wordAt(refN(r))
-              ? []
-              : [
-                  e(
-                    `readable segment refers to Greek word ${refN(r)}, which this verse does not have`
-                  ),
-                ]
-          )
-        ),
-        // A segment with no refs may be English the export left unaligned
-        // (#156): its names are counted against the literal layer, as in a
-        // plain-string readable layer.
-        ...readable.flatMap((s) => (segmentRefs(s).length ? ambiguity("readable", s) : [])),
-        ...(readable.some((s) => !segmentRefs(s).length)
-          ? readableAmbiguity(segmentsText(readable))
-          : []),
-        ...avoidErrors(segmentsText(readable)),
-      ];
+      // Only its alignment is checked; its wording is the council's.
+      if (readable === undefined || typeof readable === "string") return [];
+      return readable.flatMap((rs) =>
+        segmentRefs(rs).flatMap((r) =>
+          wordAt(refN(r))
+            ? []
+            : [
+                e(
+                  `readable segment refers to Greek word ${refN(r)}, which this verse does not have`
+                ),
+              ]
+        )
+      );
     }
 
     const out = checkConts();

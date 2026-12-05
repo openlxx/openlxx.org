@@ -14,7 +14,7 @@ describe("gsb-check on data/", { timeout: 60_000 }, () => {
   it("passes", () => {
     expect(check([])).toEqual({
       code: 0,
-      stdout: "gsb-check: 4 chapter file(s), the concordance and the avoid list pass\n",
+      stdout: "gsb-check: 4 chapter file(s) and the concordance pass\n",
       stderr: "",
     });
   });

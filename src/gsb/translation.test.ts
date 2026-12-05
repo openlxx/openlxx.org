@@ -6,7 +6,6 @@
 import YAML from "yaml";
 import { describe, expect, it } from "vitest";
 import {
-  type AvoidEntry,
   type GlossEntry,
   type Kind,
   type TranslationVerse,
@@ -92,12 +91,11 @@ const glossEntries = glossesFrom(`
 - {lemma: "ἀρχή", senses: [{sense: beginning, gloss: ["beginning"], why: "w"}]}
 - {lemma: "πρός", senses: [{sense: with, gloss: ["with"], why: "w"}]}
 - {lemma: "ὁ", senses: [{sense: the, gloss: ["the"], why: "w"}, {sense: unrendered, gloss: [""], why: "w"}]}
-- {lemma: "θεός", senses: [{sense: god, gloss: ["God"], readable: "God", why: "w"}]}
+- {lemma: "θεός", senses: [{sense: god, gloss: ["God"], why: "w"}]}
 - {lemma: "Ἀδάμ", senses: [{sense: name, gloss: ["Adam"], why: "w"}]}
 - {lemma: "ὄνομα", senses: [{sense: name, gloss: ["name"], why: "w"}]}`);
 
 const glosses = parseGlosses(glossEntries);
-const avoid: AvoidEntry[] = [{ avoid: "borne", use: "moving", why: "not natural English" }];
 
 /** The literal layer of John 1:2 with segment I (0-based) replaced by SEGS, or as it is. */
 const goodLiteral: Seg[] = [
@@ -111,16 +109,8 @@ const goodLiteral: Seg[] = [
   ["God.", [6, "unrendered"], 7],
 ];
 
-function check(
-  form: TranslationVerse,
-  g: Glosses = glosses
-): { errors: string[]; warnings: string[] } {
-  const warnings: string[] = [];
-  const errors = checkChapter("t.yaml", "john", 1, [form], verses, g, {
-    avoid,
-    warn: (w) => warnings.push(w),
-  });
-  return { errors, warnings };
+function check(form: TranslationVerse, g: Glosses = glosses): { errors: string[] } {
+  return { errors: checkChapter("t.yaml", "john", 1, [form], verses, g) };
 }
 
 const errors = (items: Items): string[] => check(verse(items)).errors;
@@ -178,27 +168,6 @@ describe("the concordance", () => {
     expect(errs).toEqual([
       "a.yaml: lemma ἀβαρής is out of alphabetical order (after ἀγαθός); move it after Ἀαρών",
     ]);
-  });
-
-  it("leaves a bad readable to the schema", () => {
-    const p = "data/lexicon/glosses/01-alpha.yaml";
-    expect(
-      schemaProblems(
-        "glosses",
-        p,
-        `- {lemma: "x", senses: [{sense: a, gloss: ["a"], readable: 3, why: "w"}]}`
-      )
-    ).toEqual([`${p}: /0/senses/0/readable: must be string`]);
-  });
-});
-
-describe("the readable-avoid list", () => {
-  it("leaves its shape to the schema", () => {
-    const p = "data/lexicon/readable-avoid.yaml";
-    expect(schemaProblems("readable-avoid", p, `- {avoid: "x", use: "y", why: "z"}`)).toEqual([]);
-    expect(
-      schemaProblems("readable-avoid", p, `- {avoid: "x", use: "y"}\n- {avoid-word: "x"}`).length
-    ).toBe(5);
   });
 });
 
@@ -446,19 +415,11 @@ describe("checkChapter", () => {
   });
 
   describe("keeps the source's ambiguity", () => {
-    it("1. reports a demonstrative as a personal pronoun or name, in either aligned layer", () => {
+    it("1. reports a demonstrative as a personal pronoun or name in the literal layer", () => {
       expectProblem(
         "renders the demonstrative οὗτος (word 1, Οὗτος)",
         draft([["He", 1], ...goodLiteral.slice(2)])
       );
-      expectProblem('readable segment "He was" renders the demonstrative', {
-        status: "draft",
-        literal: goodLiteral,
-        readable: [
-          ["He was", 1, 2],
-          ["in the beginning with God.", 3, 4, 5, 6, 7],
-        ],
-      });
       expectOk(draft([["This", 1], ["[one]"], ["he", { cont: 1 }], ...goodLiteral.slice(2)]));
     });
 
@@ -471,30 +432,6 @@ describe("checkChapter", () => {
         'says "Adam", but its Greek (none: the segment is supplied)',
         draft(swap(1, ["[Adam]"]))
       );
-      expectProblem('readable segment "Adam was" says "Adam"', {
-        status: "draft",
-        literal: goodLiteral,
-        readable: [
-          ["Adam was", 1, 2],
-          ["in the beginning with God.", 3, 4, 5, 6, 7],
-        ],
-      });
-      expectOk({
-        status: "draft",
-        literal: goodLiteral,
-        readable: "This name was in the beginning with God.",
-      });
-      // An unaligned segment (#156) is checked like a plain-string readable layer.
-      expectOk({
-        status: "draft",
-        literal: goodLiteral,
-        readable: [["This one was"], ["in the beginning with God.", 3, 4, 5, 6, 7]],
-      });
-      expectProblem('readable layer says "Adam" 1 time', {
-        status: "draft",
-        literal: goodLiteral,
-        readable: [["Adam was"], ["in the beginning with God.", 3, 4, 5, 6, 7]],
-      });
     });
 
     it("2a. takes a name spelled like an ordinary gloss word for that word when it opens the segment", () => {
@@ -537,52 +474,30 @@ describe("checkChapter", () => {
           }),
         ],
         vs,
-        g,
-        { avoid }
+        g
       );
       expect(e).toEqual([]);
     });
-
-    it("3. compares a plain readable layer with the literal: more names, a lost demonstrative", () => {
-      expectProblem('readable layer says "God" 2 times, the literal layer 1', {
-        status: "draft",
-        literal: goodLiteral,
-        readable: "This one was in the beginning with God, God.",
-      });
-      const { errors, warnings } = check(
-        verse({
-          status: "draft",
-          literal: goodLiteral,
-          readable: "He was in the beginning with God.",
-        })
-      );
-      expect(errors).toEqual([]);
-      expect(
-        warnings.some((m) =>
-          m.includes('warning: the literal layer points with "This" (Οὗτος, word 1)')
-        )
-      ).toBe(true);
-    });
   });
 
-  it("checks the words the readable layer avoids, plain and aligned", () => {
-    expectProblem('readable layer uses "borne"; write "moving"', {
+  it("leaves the readable layer's wording to the council: only its alignment is checked", () => {
+    expectOk({
       status: "draft",
       literal: goodLiteral,
-      readable: "This one was borne in the beginning.",
-    });
-    expectProblem('readable layer uses "borne"', {
-      status: "draft",
-      literal: goodLiteral,
-      readable: [
-        ["This one was Borne", 1, 2],
-        ["in the beginning with God.", 3, 4, 5, 6, 7],
-      ],
+      readable: "He was in the beginning with God, God.",
     });
     expectOk({
       status: "draft",
       literal: goodLiteral,
-      readable: "This one was stubborne in the beginning with God.",
+      readable: [
+        ["Adam was", 1, 2],
+        ["in the beginning with God.", 3, 4, 5, 6, 7],
+      ],
+    });
+    expectProblem("readable segment refers to Greek word 99, which this verse does not have", {
+      status: "draft",
+      literal: goodLiteral,
+      readable: [["This one was", 99]],
     });
   });
 });
