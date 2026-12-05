@@ -191,21 +191,6 @@
 - word: "prov.23.5#10"
   subject: ""
   why: "πτέρυγες is the subject; no added pronoun (it is not moved: rule fault, a plural subject after a dative pronoun)."
-- verse: "prov.23.26"
-  why: "οἱ δὲ σοὶ ὀφθαλμοί: the article before a possessive adjective is absorbed (\"your eyes\", rule 6), but with δέ between, the rules left \"the your eyes\", also with the article overridden (rule fault). σοί is the possessive σός, not the dative pronoun."
-  literal:
-    - ["Give", 1]
-    - ["to me,", 2]
-    - ["son,", 3]
-    - ["your", 4]
-    - ["heart;", 5]
-    - ["but", 7]
-    - ["let", [12, keep, "τηρέω"]]
-    - ["your", [6, absorbed], [8, your, "σός"]]
-    - ["eyes", 9]
-    - ["my", 10]
-    - ["ways", 11]
-    - ["keep.", {cont: 12}]
 - verse: "prov.22.9a"
   why: "ὁ δῶρα δούς: the article is separated from its participle by the participle's object; the rules read ὁ with δῶρα (article-disagrees error) and left \"he gains the gifts having given\", a wrong subject; τὴν μέντοι ψυχήν left the postpositive μέντοι inside the phrase. Written by the rules: the subject phrase moves before its verb, μέντοι before its phrase like δέ."
   literal:
@@ -1308,9 +1293,6 @@
 - word: "prov.30.5#5"
   before: "[are]"
   why: "πάντες γὰρ λόγοι θεοῦ πεπυρωμένοι: a verbless clause; \"For all words of God refined\" does not read as a sentence."
-- word: "prov.30.10#6"
-  english: "of master"
-  why: "δεσπότου: a house servant's human master; the first gloss \"Master\" is capitalized for God (Gen 15:2)."
 - word: "prov.30.11#1"
   tag: "N-NSN"
   why: "ἔκγονον κακόν is the subject of καταρᾶται; the accusative default added a second subject pronoun."
@@ -1978,9 +1960,6 @@
 - word: "prov.4.19#6"
   before: "[are]"
   why: "Verbless clause: \"the ways of the ungodly dark\" does not read."
-- word: "prov.4.20#7"
-  english: "to my"
-  why: "τοῖς δὲ ἐμοῖς λόγοις: masculine, agreeing with λόγοις; with δέ between, the dative helper was lost (\"but my words throw\" made the words the object), so it is given here."
 - word: "prov.4.22#8"
   english: "to every"
   why: "πάσῃ σαρκί, dative of the one cured, parallel to τοῖς εὑρίσκουσιν; \"in\" misplaces it."
@@ -1993,9 +1972,6 @@
 - word: "prov.5.1#5"
   english: "to my"
   why: "ἐμοῖς δὲ λόγοις: masculine, agreeing with λόγοις; with δέ between, the dative helper was lost (\"but my words throw\" made the words the object), so it is given here."
-- word: "prov.5.3#3"
-  english: "to worthless"
-  why: "μὴ πρόσεχε φαύλῃ γυναικί: the dative is what one gives heed to (as 4:20, 5:1 \"to my wisdom\"); προσέχω's (dative \"\") dropped it after the verb."
 - word: "prov.5.3#5"
   tag: "N-NSN"
   why: "μέλι ... ἀποστάζει: honey is the subject that drips, not the object."
