@@ -2331,25 +2331,6 @@
     - ["the [ones] residing", 34, 35]
     - ["the earth", 36, 37]
     - ["will yell", [32, yell, "ἀλαλάζω"]]
-- verse: "jer.48.28"
-  why: "κατέλιπον ... καὶ ᾤκησαν ἐν πέτραις οἱ κατοικοῦντες Μωάβ: the subject's participle moved without its object, \"the [ones] residing dwelt in rocks Moab\" (rule fault ursinia-vff.70 (1)); κατέλιπον is third plural (the subject follows)."
-  literal:
-    - ["They left", 1]
-    - ["the cities", 2, 3]
-    - ["and", 4]
-    - ["the [ones] residing", 8, 9]
-    - ["Moab", [10, name, "Μωάβ"]]
-    - ["dwelt", [5, dwell, "οἰκέω"]]
-    - ["in", 6]
-    - ["rocks;", 7]
-    - ["they came to be", 11]
-    - ["as if", 12]
-    - ["doves", 13]
-    - ["building nest", [14, build-nest, "νοσσεύω"]]
-    - ["in", 15]
-    - ["rocks", 16]
-    - ["with mouth", 17]
-    - ["of ditch.", [18, ditch, "βόθυνος"]]
 - verse: "jer.48.30"
   why: "οὐχὶ τὸ ἱκανὸν αὐτῷ οὐχ οὕτως ἐποίησεν; two questions expecting yes; οὐχί stayed \"no\" and the clause read \"no the sufficient to him he/she/it did not make so?\", a reversed sense (rule fault ursinia-vff.66 (3)). \"[Is]\" supplied for the verbless first question."
   literal:
@@ -3411,3 +3392,6 @@
 - word: "jer.4.7#8"
   sense: set-out
   why: "ἐξολεθρεύων ἔθνη ἐξῆρεν καὶ ἐξῆλθεν: the destroyer set out and went out, intransitive; the form row's sense is the transitive \"remove\" (#84)."
+- word: "jer.48.28#1"
+  tag: "V-2AAI-3P"
+  why: "κατέλιπον ... οἱ κατοικοῦντες Μωάβ: third plural, the subject follows (kept from the pin the participle-object rule retired, #224)."

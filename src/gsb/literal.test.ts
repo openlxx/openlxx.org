@@ -1259,6 +1259,16 @@ has("1kgdms.25.30", "And he/she/it will be that [the] lord");
 has("2kgdms.18.19", "to the king that [the] lord judged");
 has("ezek.15.5", "Not that if");
 lacks("2kgdms.12.6", "because because");
+// #224: a negated εἰμί with an articular participle after it, past a καί-join
+// and with the participle's own dative
+has("gen.41.8", "[there] was not the [one] reporting it to Pharao");
+has("gen.41.24", "[there] was not the [one] reporting to me");
+has("isa.41.12", "[there] will not be the [ones] battling against you");
+// #224: article + reflexive genitive + noun; article + substantival genitive adjective + noun
+has("prov.17.18", "of the friends of himself");
+has("job.5.8", "the Master of all");
+// #224: a participle subject takes its object along past the verb's own prepositional phrase
+has("ps.9.11", "let the [ones] knowing your name hope upon you");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {
