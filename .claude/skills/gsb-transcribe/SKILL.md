@@ -565,7 +565,11 @@ an estimate.
    the margin siglum beside the first apparatus line, as printed (`A`,
    `AF`, `DE`, `ℵAQΓ`; ℵ is read S, R or N). Correct or set it with
    `npm run gsb:swete -- apparatus collated BOOK LEAF SIGLA` (`-` for
-   none, as Daniel's `Syr`). It decides two things: whether the cleanup
+   none, as Daniel's `Syr`). **A blank margin is `-`**: no other
+   manuscript is present (owner, 2026-12-04). If the notes still cite a
+   collated manuscript there, the check refuses `-`: leave the line
+   unwritten and report the leaf; the owner decides it (Exod 165 and 168
+   and Num 361 were set `AF` so). It decides two things: whether the cleanup
    reads an OCR `δ`/`Δ` as ℵ (only where the leaf collates ℵ; otherwise A,
    or a bold verse 5), and which sigla the leaf may cite: `apparatus done`
    warns, and `check/data` and `apparatus status` fail, on a siglum outside
