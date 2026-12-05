@@ -3127,6 +3127,9 @@
 - word: "ezek.43.18#13"
   tag: "D-NPN"
   why: "Ταῦτα τὰ προστάγματα τοῦ θυσιαστηρίου: a verbless clause opening the ordinances, as 43:13."
+- word: "ezek.43.20#28"
+  english: "will make atonement"
+  why: "ἐξιλάσονται αὐτό: \"make atonement\" is not a verb and its particle, so the object pronoun follows it whole; \"will make it atonement\" does not read."
 - verse: "ezek.43.22"
   why: "ἐρίφους δύο αἰγῶν: δύο counts the kids, \"two kids of goats\"; the indeclinable numeral took the genitive of the next noun, \"kids of two goats\", a false number (rule fault: an indeclinable numeral between a noun and a genitive)."
   literal:
@@ -3141,10 +3144,10 @@
     - ["on behalf of", [11, on-behalf-of]]
     - ["sin,", 12]
     - ["and", 13]
-    - ["will appease", [14, appease, "ἐξιλάσκομαι"]]
+    - ["will make atonement", [14, make-atonement, "ἐξιλάσκομαι"]]
     - ["the altar", 15, 16]
     - ["inasmuch as", 17]
-    - ["they appeased", [18, appease, "ἐξιλάσκομαι"]]
+    - ["they made atonement", [18, make-atonement, "ἐξιλάσκομαι"]]
     - ["in", 19]
     - ["the calf.", 20, 21]
 - word: "ezek.43.27#2"

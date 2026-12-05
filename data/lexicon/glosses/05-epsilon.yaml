@@ -5599,9 +5599,13 @@
 
 - lemma: "ἐξιλάσκομαι"
   senses:
+    - sense: make-atonement
+      verb: ["make atonement", "made atonement", "made atonement"]
+      gloss: ["make atonement", "made atonement", "makes atonement", "making atonement"]
+      why: "(LXX, supplied.) To make atonement, the priest's work at the altar, mostly with περί + genitive of those it is for: ἐξιλάσεται περὶ αὐτῶν ὁ ἱερεύς \"the priest will make atonement concerning them\" (Leviticus 4:20; Leviticus 16; Numbers 15:28). Owner's gloss (2026-12-05, #130), replacing \"appease\". Compare ἱλάσκομαι \"propitiate\" (Luke 18:13; Hebrews 2:17)."
     - sense: appease
       gloss: ["appease", "appeased", "appeases", "appeasing"]
-      why: "(LXX, supplied.) To propitiate, appease (Genesis 32:20 Ἐξιλάσομαι τὸ πρόσωπον αὐτοῦ ἐν τοῖς δώροις). In the Law, to make atonement; that use may need its own sense. Compare ἱλάσκομαι (Luke 18:13; Hebrews 2:17)."
+      why: "(LXX, supplied.) To appease a person, with the person or his face as the accusative object, where \"make atonement\" cannot take the object: Ἐξιλάσομαι τὸ πρόσωπον αὐτοῦ ἐν τοῖς δώροις, Iakob of Esau (Genesis 32:20); ἐξιλάσασθαι τὸν κύριον / τὸ πρόσωπον κυρίου (Zechariah 7:2, 8:22; Malachi 1:9); a king's fury, ἀνὴρ δὲ σοφὸς ἐξιλάσεται αὐτόν (Proverbs 16:14). Chosen by word override."
 
 - lemma: "ἐξίλασμα"
   senses:
