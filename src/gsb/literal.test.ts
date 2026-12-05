@@ -521,7 +521,7 @@ lacks("exod.40.38", "he/she/it was fire");
 has("lev.3.7", "If lamb he/she/it bring near his gift");
 has("num.30.5", "all her vows", "against her soul", "will cleanse her");
 has("lev.8.7", "clothed him/it the undergarment");
-// (round 6, R6.1: "acceptable to him to appease concerning him", below)
+// (round 6, R6.1: "acceptable to him to make atonement concerning him", below)
 has("deut.14.21", "in milk of its mother");
 has("lev.20.24", "I will give to you her/it in property");
 has("lev.26.43", "in its being laid waste");
@@ -860,7 +860,7 @@ lacks("1chr.21.15", "of her destroying");
 // thing the adjective is said of. R6.2: a victim's blood passes over the
 // name after οἱ υἱοί and Κύριος after ἔναντι.
 has("lev.1.3", "acceptable to him in front of");
-has("lev.1.4", "acceptable to him to appease concerning him.");
+has("lev.1.4", "acceptable to him to make atonement concerning him.");
 lacks("lev.1.11", "his blood");
 // R6.4: no antecedent in a time phrase or among the addressed.
 has("ps.105.1", "into the age his mercy");
