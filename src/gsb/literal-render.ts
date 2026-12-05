@@ -520,14 +520,18 @@ function mergeNegation(span0: Unit[]): Unit[] {
     } else if (
       // ἵνα μὴ πιόντες ἐπιλάθωνται "so that having drunk they may not
       // forget", ἐὰν μὴ τὸ ἐνύπνιον ἀπαγγείλητε "if you do not report the
-      // dream": past a nominative participle or an object noun phrase, the
-      // negation is the verb's
+      // dream": past a nominative participle, an object noun phrase or a
+      // prepositional phrase, the negation is the verb's
       lemmaIn(x, "μή") &&
       i > 0 &&
       lemmaIn(span[i - 1], "ἵνα", "ὅπως", "ἐάν", "ὅταν") &&
       y &&
       noPost(y) &&
-      ((isParticiple(y) && caseOf(y) === "N") || (is(y, "T", "N") && caseOf(y) === "A")) &&
+      ((isParticiple(y) && caseOf(y) === "N") ||
+        (is(y, "T", "N") && caseOf(y) === "A") ||
+        // (ὅπως μὴ ἀπ’ αὐτῶν ἀρθῇ "in order that from them ... may not be
+        // lifted": past a prepositional phrase, #224)
+        is(y, "PREP")) &&
       (k = (() => {
         for (let kk = i + 1; kk < len; kk++) {
           const w = span[kk];
@@ -716,6 +720,48 @@ function sandwichNoun(env: Env, span: readonly Unit[], i: number): number | F {
   )
     return false;
   return j;
+}
+
+/**
+ * Article + participle + personal pronoun + a noun the article agrees with
+ * (οἱ ἐμβάλλοντες αὐτοὺς ὑπηρέται, τοὺς συντρεφομένους ὑμῖν νεανίας): the end
+ * of the noun and its genitive phrase, or false. Not a name, κύριος or θεός
+ * (ὁ ῥυσάμενός σε Κύριος), and not an accusative noun an active participle
+ * may take as its object (τὸν διδόντα ἡμῖν ὑετόν).
+ */
+function attributivePronounParticiple(env: Env, span: readonly Unit[], i: number): number | F {
+  const at = (k: number): U => (k >= 0 && k < span.length ? span[k] : false);
+  const [x, part, pron, noun] = [at(i), at(i + 1), at(i + 2), at(i + 3)];
+  if (!(
+    x &&
+    is(x, "T") &&
+    !T(u(x, "moved")) &&
+    ["the-one", "the"].includes(u(x, "role") as string) &&
+    isParticiple(part) &&
+    agree(x, part) &&
+    is(pron, "P") &&
+    ["A", "D"].includes(caseOf(pron) as string) &&
+    u(pron, "role") !== "possessive" &&
+    is(noun, "N") &&
+    agree(x, noun) &&
+    !isNameLike(env, noun) &&
+    !lemmaIn(noun, "κύριος", "θεός") &&
+    [x, part, pron].every((y) => noPost(y)) &&
+    (caseOf(noun) !== "A" || caseOf(pron) === "A" || tagField(tp(part), "voice") !== "A")
+  ))
+    return false;
+  // the noun's genitives: article + noun (τοῦ βασιλέως, τῆς κατεργασίας τοῦ
+  // παραδείγματος)
+  let e = i + 4;
+  while (
+    noPost(at(e - 1)) &&
+    is(at(e), "T") &&
+    caseOf(at(e)) === "G" &&
+    is(at(e + 1), "N", "A") &&
+    agree(at(e), at(e + 1))
+  )
+    e += 2;
+  return e;
 }
 
 /**
@@ -984,6 +1030,24 @@ function npInternalMoves(env: Env, span0: Unit[]): Unit[] {
       s = move(lsc(s, i + 1, uPlus(nx as Unit, { moved: true })), i + 1, i);
       span = transferHelper(s, i, i + 1);
       i += 2;
+    } else if (
+      // οἱ ἐμβάλλοντες αὐτοὺς ὑπηρέται τοῦ βασιλέως "the underlings of the
+      // king throwing them in": article + participle + its pronoun + the
+      // article's noun; the noun (and its genitive) goes right after the
+      // article, the participle with its pronoun after them (#224)
+      (partAt = attributivePronounParticiple(env, cur, i)) !== false
+    ) {
+      const e = partAt;
+      const noun = cur.slice(i + 3, e).map((y, k) => (k === 0 ? uPlus(y, { moved: true }) : y));
+      span = [
+        ...cur.slice(0, i),
+        uPlus(x, { role: "the" }),
+        ...noun,
+        uPlus(nx as Unit, { moved: true, "attr-part": true }),
+        cur[i + 2],
+        ...cur.slice(e),
+      ];
+      i += e - i;
     } else if (
       // ὁ τὸν ὅρκον φοβούμενος "the [one] fearing the oath": an article, its
       // participle's object between them, then the participle: the participle
@@ -1557,6 +1621,18 @@ function moveVerbalSubjects(span0: Unit[]): Unit[] {
       const end = blockEnd(span, s, "inf-np");
       span = moveRange(span, s, end, i);
       i = i + 1 + (end - s);
+    } else if (
+      // ἔτι τοῦ λόγου ἐν τῷ στόματι ... ὄντος "Further the word being in the
+      // mouth": the participle goes right after its subject (#224)
+      T(u(x, "gabs-far")) &&
+      !T(u(x, "moved")) &&
+      (s = (() => {
+        for (let m = i - 1; m >= 0; m--) if (T(u(span[m], "gabs-subj"))) return m + 1;
+        return false;
+      })()) !== false
+    ) {
+      span = move(lsc(span, i, uPlus(x, { moved: true })), i, s);
+      i++;
     } else if (T(u(x, "gabs-pred")) && !T(u(x, "moved"))) {
       // πολλοῦ πλούτου μου γενομένου "my wealth having come to be much"
       const k = span.findIndex((y, m) => m > i && T(u(y, "gabs")));
@@ -2497,6 +2573,9 @@ function findSubjects(env: Env, span0: Unit[]): Unit[] {
           genOf(y) !== false
       );
       if (w) return genderPronoun(w);
+      // (a participle in a stretch before, past a comma: mark-gender-across)
+      const across = u(x0, "gender-across");
+      if (typeof across === "string") return across === "F" ? "she" : across === "N" ? "it" : "he";
       if (copula && !dativePossessor()) {
         const k = [...range(i - clauseStart, clauseStart), ...range(after.length, i + 1)].find(
           (k) =>

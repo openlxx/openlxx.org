@@ -118,10 +118,9 @@
     - ["upon", 6]
     - ["us,", 7]
     - ["so that", 8]
-    - ["not", 9]
     - ["because of", [10, because-of]]
     - ["necessity", 11]
-    - ["we may sin.", [12, sin, "ἁμαρτάνω"]]
+    - ["we may not sin.", 9, [12, sin, "ἁμαρτάνω"]]
 
 - verse: 9
   status: draft
