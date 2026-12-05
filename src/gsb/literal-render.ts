@@ -3552,7 +3552,12 @@ function subjectAfter(
           (t) => typeof t === "string" && LINKING.test(t)
         )
     );
-  const thereOk = thereBase && !T(u(x, "kai-joined"));
+  // (a negated εἰμί with its anarthrous noun after it is existential past a
+  // καί-join too: καὶ οὐκ ἦν βασιλεὺς ἐν Ἰσραήλ "and [there] was not king",
+  // not "and was not king", #224)
+  const thereOk =
+    thereBase &&
+    (!T(u(x, "kai-joined")) || (lemmaIn(x, "εἰμί") && T(u(x, "neg")) && nominativeAfter));
   // (a dative after the participle is its own, not a possessor: οὐκ ἦν ὁ
   // ἀπαγγέλλων μοι "[there] was not the [one] reporting to me", #224)
   const possessorBefore = (): boolean =>
@@ -3905,7 +3910,9 @@ function subjectAfter(
         !T(u(x, "neg")) &&
         j === i + 1 &&
         mood(x) === "I" &&
-        T(u(x, "first-verb")) &&
+        // (or the first verb of a later sentence opening Καὶ ἐγένετο: ... ἐν
+        // Ἰσραήλ. Καὶ ἐγένετο ἀνὴρ Λευείτης "And [there] came to be man", #224)
+        (T(u(x, "first-verb")) || (i === 1 && lemmaIn(at(0), "καί") && T(u(at(0), "cap")))) &&
         isPredicatePerson(env, orig, j) &&
         !lemmaIn(at(j), ...KIN_NOUNS)
       : T(u(x, "neg"))

@@ -1269,6 +1269,16 @@ has("prov.17.18", "of the friends of himself");
 has("job.5.8", "the Master of all");
 // #224: a participle subject takes its object along past the verb's own prepositional phrase
 has("ps.9.11", "let the [ones] knowing your name hope upon you");
+// #224: a negated εἰμί with its anarthrous noun after it is existential past a καί-join
+has("judg.19.1", "and [there] was not king in Israel");
+has("deut.32.28", "and [there] is not in them expertise");
+// #224: Καὶ ἐγένετο + a person noun opening a later sentence of the verse
+has("judg.19.1", "And [there] came to be man Leuites");
+// #224: an anarthrous participle opening its clause before a negated εἰμί is its subject
+has("hos.13.4", "and saving [one] is not besides me");
+has("song.4.2", "and being childless [one] is not in them");
+has("mic.5.12", "and uttering [ones] will not be in you");
+lacks("lam.5.8", "he is not redeeming");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

@@ -1296,7 +1296,9 @@ verbless, and always in brackets.
   king in Israel": a third person εἰμί with nothing nominative before it in
   its clause (nor ἐκεῖ, "there" already), not in a question, not joined by
   καί to an earlier verb of its subject, takes "[there]" for its pronoun
-  when negated and followed by its anarthrous noun, an articular participle
+  when negated and followed by its anarthrous noun (also past a καί-join:
+  καὶ οὐκ ἦν βασιλεὺς ἐν Ἰσραήλ "and [there] was not king in Israel", not
+  "and was not king", #224), an articular participle
   (οὐκ ἔστιν ὁ σώζων "[there] is not the [one] saving", which stays after
   it; also after a καί-joined verb, and with a dative after the participle,
   which is the participle's, not a possessor: καὶ οὐκ ἦν ὁ ἀπαγγέλλων αὐτὸ
@@ -1309,8 +1311,20 @@ verbless, and always in brackets.
   ἔστιν ὁδός "[There] is way"; not καὶ ἦν σφυροκόπος after ἔτεκεν, not καὶ
   ἦσαν υἱοὶ Ἰερεμεήλ ... Ῥάμ). Also Καὶ ἐγένετο ἀνὴρ ἐξ ὄρους Ἐφράιμ "And
   [there] came to be man", γίνομαι as the verse's first verb with a person
-  noun after it. Not with a pronoun subject after it (οὐκ ἔστιν βασιλεὺς
-  Ἰσραὴλ οὗτος).
+  noun after it, or the first verb of a later sentence that opens with a
+  capital Καί (... ἐν Ἰσραήλ. Καὶ ἐγένετο ἀνὴρ Λευείτης "And [there] came to
+  be man Leuites", Judg 19:1, #224). Not with a pronoun subject after it
+  (οὐκ ἔστιν βασιλεὺς Ἰσραὴλ οὗτος).
+- *A participle subject before a negated εἰμί* (#224): an anarthrous
+  nominative participle opening its clause (first, or after punctuation,
+  καί, ὅτι, ἤ or διότι) right before οὐ + a third person εἰμί of its
+  number is the verb's subject, with "[one]"/"[ones]" after it and no
+  pronoun on the verb: καὶ σώζων οὐκ ἔστιν παρὲξ ἐμοῦ "and saving [one] is
+  not besides me" (Hos 13:4), καὶ ἀτεκνοῦσα οὐκ ἔστιν ἐν αὐταῖς (Song 4:2,
+  6:6), ἀποφθεγγόμενοι οὐκ ἔσονται (Mic 5:12). Before, the participle was
+  read as a gender cue: "saving he is not", "redeeming ... he is not"
+  (Lam 5:8). Not with an accusative after the verb, the participle's object
+  (ζητῶν οὐκ ἔστιν αὐτήν, Jer 30:17, pinned).
 - *Article + adverb* (owner Q7d, Q7e): an article before an adverb of place
   with no noun of its own after it is "the [ones]"/"the [things]" (τὰ ὀπίσω
   "the [things] behind", οἱ κύκλῳ αὐτοῦ "the [ones] round about him"; an
