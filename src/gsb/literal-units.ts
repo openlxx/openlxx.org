@@ -95,6 +95,10 @@ export interface Unit {
   "gabs-object"?: boolean;
   /** an attributive participle moved after its articular noun (οἱ ἐμβάλλοντες αὐτοὺς ὑπηρέται) */
   "attr-part"?: boolean;
+  /** the article's noun after its prepositional phrase (ταῖς κατὰ τὴν οἰκουμένην φυλαῖς) */
+  "pp-head"?: boolean;
+  /** the article's participle before that noun (τοῖς ὑπὸ Ἁμὰν ἀποσταλεῖσι γράμμασιν) */
+  "pp-part"?: boolean;
   /** a verb after a comma: the gender of a participle in the stretches before it ("F", "M", "N") */
   "gender-across"?: string | F;
   "as-nominative"?: boolean;
