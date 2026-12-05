@@ -1,6 +1,9 @@
-import { existsSync } from "node:fs";
+import { copyFileSync, existsSync, mkdtempSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { renderToString } from "react-dom/server";
+import * as sqlite from "sqlite";
+import sqlite3 from "sqlite3";
 import { beforeAll, describe, expect, it } from "vitest";
 import { readReading } from "./reading.js";
 import { App } from "./src/App.js";
@@ -68,21 +71,50 @@ describe("the study edition from the database", () => {
   });
 
   it("cuts an aligned readable verse into segments, leaving unaligned English plain", async () => {
-    // Genesis 1's readable is a draft, left out of the public pages: approve two verses here.
+    // No readable verse of Genesis 1 is accepted or aligned yet (the drafts
+    // went in #87): align 1:1 in a copy of the database and approve two here.
     const { chapters } = await readReading(DB);
     const chapter = chapters.find((c) => c.title === "Genesis 1")!;
     const approved = [
       "In the beginning God made the heaven and the earth.",
       "And the earth was unseen and unformed.",
     ];
-    const [study] = await readStudy(DB, [
+    const segments: readonly [string, readonly number[]][] = [
+      ["In the beginning", [1, 2]],
+      ["God", [4, 5]],
+      ["made", [3]],
+      ["the heaven", [6, 7]],
+      ["and", [8]],
+      ["the earth.", [9, 10]],
+    ];
+    const dir = mkdtempSync(join(tmpdir(), "gsb-study-"));
+    const copy = join(dir, "gsb.sqlite");
+    copyFileSync(DB, copy);
+    const db = await sqlite.open({ filename: copy, driver: sqlite3.Database });
+    for (const [i, [text, ns]] of segments.entries()) {
+      await db.run(
+        "INSERT INTO translation_segments VALUES ('gen.1.1', 'readable', ?, NULL, ?, 0)",
+        i + 1,
+        text
+      );
+      for (const [pos, n] of ns.entries()) {
+        await db.run(
+          "INSERT INTO translation_words VALUES ('gen.1.1', 'readable', ?, ?, ?, 0, NULL, NULL, NULL)",
+          i + 1,
+          pos + 1,
+          n
+        );
+      }
+    }
+    await db.close();
+    const [study] = await readStudy(copy, [
       {
         ...chapter,
         items: chapter.items.map((i, n) =>
           n < 2 && i.kind === "verse" ? { ...i, readable: approved[n], draft: false } : i
         ),
       },
-    ]);
+    ]).finally(() => rmSync(dir, { recursive: true, force: true }));
     const [v1, v2] = study.items as StudyVerse[];
     expect(v1.readableSegments).toEqual([
       { text: "In the beginning", ns: [1, 2] },

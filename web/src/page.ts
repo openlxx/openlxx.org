@@ -41,7 +41,7 @@ export interface Verse {
   greek: string;
   /** The literal English; null while the verse is not yet translated. */
   english: string | null;
-  /** The readable English; null where it isn't done yet (all but Genesis 1-3 so far). */
+  /** The readable English; null where the council has not accepted it yet. */
   readable: string | null;
   draft: boolean;
   /** Where the Greek is set as poetry (Psalms): the word (n) each printed line starts at, and its kind. */

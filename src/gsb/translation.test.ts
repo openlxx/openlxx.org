@@ -227,8 +227,8 @@ describe("checkChapter", () => {
     });
   });
 
-  it("checks the readable layer is there; leaves status, literal and other keys to the schema", () => {
-    expectProblem('missing readable: "..."', { status: "draft", literal: goodLiteral });
+  it("allows a verse with no readable layer; leaves status, literal and other keys to the schema", () => {
+    expectOk({ status: "draft", literal: goodLiteral });
     const p = "data/translation/43-john/001.yaml";
     const problems = (verse: Items) =>
       schemaProblems("translation", p, JSON.stringify([{ verse: 2, ...verse }]));

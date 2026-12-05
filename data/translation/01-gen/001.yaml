@@ -3,11 +3,11 @@
 
 - note: "**Opening.** Swete prints the first two words in capitals without accents (ΕΝ ΑΡΧΗ); they are ἐν ἀρχῇ, rendered \"In [the] beginning\" with the same concordance glosses as John 1:1, which opens with the same two words. The table has no lemma for ΕΝ, so it is supplied as ἐν."
 
-- note: "**The fiat formula.** God's commands use the Greek third-person imperative: γενηθήτω φῶς, literally \"let come to be light\". The literal layer puts the subject between \"Let\" and the verb, as English requires (\"Let light come to be\", \"Let the earth sprout\", 1:11): both pieces of English belong to the one Greek verb, and hovering either shows the other. The answering ἐγένετο is \"came to be\", the same verb and gloss as John 1:3 (\"all [things] through him came to be\"). The readable layer uses the familiar \"Let there be ... and there was\"."
+- note: "**The fiat formula.** God's commands use the Greek third-person imperative: γενηθήτω φῶς, literally \"let come to be light\". The literal layer puts the subject between \"Let\" and the verb, as English requires (\"Let light come to be\", \"Let the earth sprout\", 1:11): both pieces of English belong to the one Greek verb, and hovering either shows the other. The answering ἐγένετο is \"came to be\", the same verb and gloss as John 1:3 (\"all [things] through him came to be\")."
 
-- note: "**Refrains.** καὶ ἐγένετο οὕτως is \"and it came to be so\" (readable \"And it was so\"); καὶ ἴδεν ὁ θεὸς ὅτι καλόν is \"and God saw that [it was] good\"; καὶ ἐγένετο ἑσπέρα καὶ ἐγένετο πρωί, ἡμέρα μία is \"and evening came to be, and morning came to be: day one\". The days are anarthrous in Greek (\"day one\", \"[a] second day\" ... \"[a] sixth day\"); the article in the readable layer's \"a second day\" is English, not Greek. Swete spells εἶδεν as ἴδεν throughout; the table leaves it unlemmatized, and it is supplied as ὁράω, as the New Testament table lemmatizes εἶδον."
+- note: "**Refrains.** καὶ ἐγένετο οὕτως is \"and it came to be so\"; καὶ ἴδεν ὁ θεὸς ὅτι καλόν is \"and God saw that [it was] good\"; καὶ ἐγένετο ἑσπέρα καὶ ἐγένετο πρωί, ἡμέρα μία is \"and evening came to be, and morning came to be: day one\". The days are anarthrous in Greek (\"day one\", \"[a] second day\" ... \"[a] sixth day\"). Swete spells εἶδεν as ἴδεν throughout; the table leaves it unlemmatized, and it is supplied as ὁράω, as the New Testament table lemmatizes εἶδον."
 
-- note: "**ἄνθρωπος and Adam.** Genesis 1 says ἄνθρωπος, \"[a] human\" (1:26), \"the human\" (1:27), the word for a human being of either sex. The literal layer keeps \"human\"; the readable layer says \"man\", the English convention for the first human and for humankind. The name Ἀδάμ does not appear until 2:16; see the Genesis book notes."
+- note: "**ἄνθρωπος and Adam.** Genesis 1 says ἄνθρωπος, \"[a] human\" (1:26), \"the human\" (1:27), the word for a human being of either sex. The literal layer keeps \"human\". The name Ἀδάμ does not appear until 2:16; see the Genesis book notes."
 
 - verse: 1
   status: draft
@@ -21,13 +21,6 @@
         - ["the heaven", [6, the], 7]
         - ["and", [8, and]]
         - ["the earth.", [9, the], [10, earth]]
-  readable:
-    - ["In the beginning", 1, 2]
-    - ["God", 4, 5]
-    - ["made", 3]
-    - ["the heaven", 6, 7]
-    - ["and", 8]
-    - ["the earth.", 9, 10]
   notes:
     - "**Quoted in the NT.** John 1:1 opens Ἐν ἀρχῇ, the same two words with the same (lack of) article, and both are \"In [the] beginning\" here. Matthew 19:4 and Mark 10:6 refer to \"the beginning\" (ἀπ’ ἀρχῆς) when quoting 1:27."
     - word: 3
@@ -59,7 +52,6 @@
         - ["was being borne", [16, borne, "ἐπιφέρω"]]
         - ["over", 17]
         - ["the water.", [18, the], 19]
-  readable: "But the earth was invisible and unfurnished, and darkness was over the abyss, and the spirit of God was moving over the water."
   notes:
     - "The Greek says the earth was ἀόρατος καὶ ἀκατασκεύαστος, \"invisible and unfurnished\": not yet seen (there is no light until 1:3) and not yet equipped with what the following days bring. Both are negated verbal adjectives: ἀ-όρατος from ὁράω, \"see\", and ἀ-κατασκεύαστος from κατασκευάζω, \"furnish, equip\". We translate the two Greek words as they are formed."
     - "**Quoted in the NT.** No direct quotation, but ἀόρατος is the word of Colossians 1:15-16 (\"the image of the invisible God ... things visible and invisible\") and Romans 1:20; and Hebrews 11:3 says what is seen did not come to be out of what appears."
@@ -70,7 +62,7 @@
     - word: 14
       note: "πνεῦμα θεοῦ has no article in Greek, and Greek capitals do not mark the difference between \"spirit\" and \"Spirit\" (nor between \"spirit\" and \"wind\", which πνεῦμα can also mean). Both layers keep lowercase \"spirit\" and a bracketed \"[the]\", leaving the reader where the Greek leaves him. Capitalization across the Bible is a decision for the owner."
     - word: 16
-      note: "ἐπεφέρετο, imperfect middle/passive of ἐπιφέρω: \"was being borne\" (or \"was moving\") over the water; ἐπιφέρω is \"bring upon, bear upon\", and the middle/passive \"be borne upon\". The table has no lemma for the form; ἐπιφέρω is supplied. The readable layer says \"was moving\": \"was being borne\" is not natural modern English (owner, 2026-11-26), and \"moving\" keeps the Greek's sense of being carried along without adding a picture the verb does not have."
+      note: "ἐπεφέρετο, imperfect middle/passive of ἐπιφέρω: \"was being borne\" (or \"was moving\") over the water; ἐπιφέρω is \"bring upon, bear upon\", and the middle/passive \"be borne upon\". The table has no lemma for the form; ἐπιφέρω is supplied."
     - word: 19
       note: "ὕδατος is singular (\"the water\"), as in 1:6-9. The Greek turns plural at 1:10 (τὰ συστέματα τῶν ὑδάτων), and the English follows the Greek number in each place."
 
@@ -86,7 +78,6 @@
     - ["and", [7, and]]
     - ["light", 9]
     - ["came to be.", 8]
-  readable: "And God said, “Let there be light,” and there was light."
   notes:
     - "**Quoted in the NT.** 2 Corinthians 4:6 alludes to this verse (ὁ θεὸς ὁ εἰπών· Ἐκ σκότους φῶς λάμψει, \"God, who said, Out of darkness light will shine\"); Paul's wording is his own, not a quotation of the Greek here. John 1:3 uses ἐγένετο, \"came to be\", of all things coming to be through the Word."
 
@@ -110,10 +101,9 @@
         - ["and", [17, and]]
         - ["between", 18, [19, between]]
         - ["the darkness.", [20, the], 21]
-  readable: "And God saw that the light was good. And God separated between the light and the darkness."
   notes:
     - word: 5
-      note: "Greek idiom names the object of seeing first and then what is seen about it: \"saw the light, that [it was] good\". The literal layer keeps that order; the readable layer says \"saw that the light was good\"."
+      note: "Greek idiom names the object of seeing first and then what is seen about it: \"saw the light, that [it was] good\". The literal layer keeps that order."
     - word: 13
       note: "ἀνὰ μέσον ... καὶ ἀνὰ μέσον, \"between ... and between\": the Greek repeats the preposition before each member. The literal layer keeps both."
 
@@ -140,7 +130,6 @@
         - ["came to be,", 17]
         - ["day", 19]
         - ["one.", 20]
-  readable: "And God called the light Day, and the darkness he called Night. And there was evening and there was morning, one day."
   notes:
     - word: 20
       note: "μία is the cardinal \"one\", not the ordinal \"first\" (πρώτη). The following days use ordinals (δευτέρα, 1:8; τρίτη, 1:13)."
@@ -172,7 +161,6 @@
         - ["and", [19, and]]
         - ["it came to be", 20]
         - ["so.", 21]
-  readable: "And God said, “Let there be a firmament in the midst of the water, and let it be separating between water and water.” And it was so."
   notes:
     - word: 6
       note: "στερέωμα, \"firmament\": the result noun (-μα) of στερεόω, \"make firm, solid\", so something made firm, a solid vault. \"Firmament\" keeps that sense of solidity; a word like \"expanse\" would not translate the Greek."
@@ -202,7 +190,6 @@
         - ["the water", [23, the], 24]
         - ["over", [25, attributive], 26]
         - ["the firmament.", [27, the], [28, firmament, "στερέωμα"]]
-  readable: "And God made the firmament, and God separated between the water that was under the firmament and the water above the firmament."
 
 - verse: 8
   status: draft
@@ -230,7 +217,6 @@
         - ["[a]"]
         - ["second", 21]
         - ["day.", 20]
-  readable: "And God called the firmament Heaven. And God saw that it was good. And there was evening and there was morning, a second day."
 
 - verse: 9
   status: draft
@@ -270,7 +256,6 @@
         - ["the dry", [36, the], 37]
         - ["[land]"]
         - ["appeared.", [35, appear]]
-  readable: "And God said, “Let the water under heaven be gathered into one gathering, and let the dry land appear.” And it was so. And the water under heaven was gathered into their gatherings, and the dry land appeared."
   notes:
     - "The water is gathered εἰς συναγωγὴν μίαν, \"into one gathering\": συναγωγή is the noun of the verb just before it (συναχθήτω, \"let ... be gathered\"), and the English keeps the two related. The verse then tells the gathering again as done, εἰς τὰς συναγωγὰς αὐτῶν, \"into their gatherings\", from \"And the water under the heaven was gathered\" to \"the dry [land] appeared\"; both halves are translated."
     - word: 13
@@ -301,7 +286,6 @@
         - ["that", [19, that]]
         - ["[it was]"]
         - ["good.", 20]
-  readable: "And God called the dry land Earth, and the collections of the waters he called Seas. And God saw that it was good."
   notes:
     - word: 10
       note: "Swete prints συστέματα; the lemma is σύστημα, \"a whole made of parts\", here the collected body of the waters. Supplied by hand (the table has no lemma)."
@@ -348,12 +332,11 @@
         - ["and", [35, and]]
         - ["it came to be", 36]
         - ["so.", 37]
-  readable: "And God said, “Let the earth sprout vegetation of grass, sowing seed according to kind and according to similarity, and the fruitful tree making fruit whose seed is in it, according to kind and for similarity, upon the earth.” And it was so."
   notes:
     - "The Greek has κατὰ γένος καὶ καθ’ ὁμοιότητα, \"according to kind and according to similarity\", with the grass, and κατὰ γένος εἰς ὁμοιότητα, \"according to kind, for similarity\", with the tree: two prepositions with ὁμοιότης, each translated as it stands."
     - "**Quoted in the NT.** Revelation 22:2 describes the tree of life as ξύλον ζωῆς ποιοῦν καρποὺς δώδεκα, \"[a] tree of life making twelve fruits\": the same ξύλον ... ποιοῦν καρπόν as here. That is why ποιέω καρπόν stays \"making fruit\" rather than \"bearing fruit\"."
     - word: 22
-      note: "οὗ τὸ σπέρμα αὐτοῦ ἐν αὐτῷ, literally \"of which the seed of it [is] in it\": a resumptive pronoun after the relative, which the Greek of Genesis uses where ordinary Greek prose would not. The literal layer keeps both pronouns; the readable layer says \"whose seed is in it\"."
+      note: "οὗ τὸ σπέρμα αὐτοῦ ἐν αὐτῷ, literally \"of which the seed of it [is] in it\": a resumptive pronoun after the relative, which the Greek of Genesis uses where ordinary Greek prose would not. The literal layer keeps both pronouns."
     - word: 10
       note: "σπεῖρον σπέρμα, \"sowing seed\": the Greek repeats the root (σπείρω, σπέρμα), and so does the English. Supplied lemma σπείρω."
 
@@ -397,7 +380,6 @@
         - ["that", [34, that]]
         - ["[it was]"]
         - ["good.", 35]
-  readable: "And the earth brought forth vegetation of grass, sowing seed according to kind and according to similarity, and the fruitful tree making fruit whose seed is in it, according to kind, upon the earth. And God saw that it was good."
 
 - verse: 13
   status: draft
@@ -411,7 +393,6 @@
     - ["[a]"]
     - ["third", 8]
     - ["day.", 7]
-  readable: "And there was evening and there was morning, a third day."
 
 - verse: 14
   status: draft
@@ -457,7 +438,6 @@
         - ["and", [44, and]]
         - ["for", [45, for]]
         - ["years;", 46]
-  readable: "And God said, “Let there be luminaries in the firmament of heaven for the illumination of the earth, and to rule over the day and the night, and to separate between the day and the night; and let them be for signs and for seasons and for days and for years;"
   notes:
     - word: 6
       note: "φωστῆρες, \"luminaries\", light-givers, kept apart from φῶς \"light\" in both layers. Philippians 2:15 uses the same word (\"you shine as luminaries in the world\")."
@@ -483,7 +463,6 @@
         - ["And", [15, and]]
         - ["it came to be", 16]
         - ["so.", 17]
-  readable: "and let them be for illumination in the firmament of heaven, so as to shine upon the earth.” And it was so."
 
 - verse: 16
   status: draft
@@ -513,10 +492,9 @@
     - clause:
         - ["and", [27, and]]
         - ["the stars.", [28, the], 29]
-  readable: "And God made the two great luminaries, the great luminary to rule the day and the lesser luminary to rule the night, and the stars."
   notes:
     - word: 15
-      note: "εἰς ἀρχάς, plural: \"for rules\", dominions. ἀρχή is the noun of ἄρχω \"rule\" (1:18); the plural is kept in the literal layer though English would say \"to rule\", as the readable layer does. This is the second sense of ἀρχή; the first, \"beginning\", is 1:1."
+      note: "εἰς ἀρχάς, plural: \"for rules\", dominions. ἀρχή is the noun of ἄρχω \"rule\" (1:18); the plural is kept in the literal layer though English would say \"to rule\". This is the second sense of ἀρχή; the first, \"beginning\", is 1:1."
 
 - verse: 17
   status: draft
@@ -532,7 +510,6 @@
     - ["to shine", [12, shine, "φαίνω"]]
     - ["upon", 13]
     - ["the earth,", [14, the], [15, earth]]
-  readable: "And God put them in the firmament of heaven so as to shine upon the earth,"
 
 - verse: 18
   status: draft
@@ -558,7 +535,6 @@
         - ["that", [23, that]]
         - ["[it was]"]
         - ["good.", 24]
-  readable: "and to rule over the day and the night, and to separate between the light and the darkness. And God saw that it was good."
 
 - verse: 19
   status: draft
@@ -572,7 +548,6 @@
     - ["[a]"]
     - ["fourth", 8]
     - ["day.", 7]
-  readable: "And there was evening and there was morning, a fourth day."
 
 - verse: 20
   status: draft
@@ -599,7 +574,6 @@
         - ["and", [22, and]]
         - ["it came to be", 23]
         - ["so.", 24]
-  readable: "And God said, “Let the waters bring out creeping things of living souls, and birds flying above the earth along the firmament of heaven.” And it was so."
   notes:
     - word: 9
       note: "ψυχῶν ζωσῶν, \"of living souls\". ψυχή is \"soul\" in both layers, even for animals, because the Greek uses the same ψυχὴ ζῶσα for the animals (1:20, 24) and for the human (2:7), and Paul quotes 2:7 (1 Corinthians 15:45). \"Living creatures\" would hide the link. A decision for the owner."
@@ -638,7 +612,6 @@
         - ["that", [31, that]]
         - ["[they were]"]
         - ["good.", 32]
-  readable: "And God made the great sea monsters and every soul of creeping animals, which the waters brought out according to their kinds, and every winged bird according to kind. And God saw that they were good."
   notes:
     - word: 12
       note: "ζῴων ἑρπετῶν, two genitive plurals side by side, \"of animals, of creeping things\"; read here as \"of creeping animals\". The relative ἅ (\"which\") is neuter plural, agreeing with these animals rather than with ψυχήν."
@@ -670,7 +643,6 @@
         - ["multiply", {cont: 20}]
         - ["upon", 21]
         - ["the earth.", [22, the], [23, earth]]
-  readable: "And God blessed them, saying, “Grow and multiply, and fill the waters in the seas, and let the birds multiply upon the earth.”"
   notes:
     - "αὐξάνεσθε is \"grow\" (increase), the concordance gloss of αὐξάνω, paired with πληθύνεσθε, \"multiply\". Same at 1:28."
     - word: 7
@@ -688,7 +660,6 @@
     - ["[a]"]
     - ["fifth", [8, fifth, "πέμπτος"]]
     - ["day.", 7]
-  readable: "And there was evening and there was morning, a fifth day."
 
 - verse: 24
   status: draft
@@ -718,7 +689,6 @@
         - ["And", [21, and]]
         - ["it came to be", 22]
         - ["so.", 23]
-  readable: "And God said, “Let the earth bring out the living soul according to kind: four-footed things and creeping things and beasts of the earth according to kind.” And it was so."
   notes:
     - word: 16
       note: "θηρία, \"beasts\": wild animals, kept as \"beast\" so the word is recognizable in Revelation 13. κτήνη (1:25) is \"livestock\", ζῷα (1:21) \"animals\"."
@@ -752,7 +722,6 @@
         - ["that", [29, that]]
         - ["[they were]"]
         - ["good.", 30]
-  readable: "And God made the beasts of the earth according to kind and the livestock according to kind and all the creeping things of the earth according to their kind. And God saw that they were good."
 
 - verse: 26
   status: draft
@@ -789,7 +758,6 @@
         - ["creeping", [35, attributive], [36, creep, "ἕρπω"]]
         - ["upon", 37]
         - ["the earth.", [38, the], [39, earth]]
-  readable: "And God said, “Let us make man according to our image and according to likeness, and let them rule over the fish of the sea and the birds of heaven and the livestock and all the earth and all the creeping things that creep upon the earth.”"
   notes:
     - "**Quoted in the NT.** James 3:9 echoes this verse: people \"who have come to be according to [the] likeness of God\" (τοὺς καθ’ ὁμοίωσιν θεοῦ γεγονότας), the same κατά + ὁμοίωσις, so the same English \"according to likeness\". Colossians 3:10 (κατ’ εἰκόνα τοῦ κτίσαντος, \"according to [the] image of the one who created\") echoes 1:27."
     - word: 7
@@ -820,7 +788,6 @@
         - ["female", 14]
         - ["he made", [15, make]]
         - ["them.", 16]
-  readable: "And God made man; according to the image of God he made him; male and female he made them."
   notes:
     - "**Quoted in the NT.** Matthew 19:4 and Mark 10:6 quote the last clause exactly: ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς, \"male and female he made them\", the same words in the same order. Matthew frames it with ὁ κτίσας ἀπ’ ἀρχῆς, \"the one who created [them] from [the] beginning\", using κτίζω beside the Septuagint's ποιέω; Mark adds ὁ θεός after αὐτούς. Jesus then joins it to Genesis 2:24 (see there)."
     - word: 11
@@ -865,7 +832,6 @@
         - ["creeping", [40, attributive], [41, creep, "ἕρπω"]]
         - ["upon", 42]
         - ["the earth.", [43, the], [44, earth]]
-  readable: "And God blessed them, saying, “Grow and multiply, and fill the earth and master it, and rule over the fish of the sea and the birds of heaven and all the livestock and all the earth and all the creeping things that creep upon the earth.”"
   notes:
     - word: 15
       note: "κατακυριεύσατε, \"master\": gain the mastery over. Kept apart from ἄρχετε \"rule\" in the same verse and from κυριεύω \"be lord\" (3:16)."
@@ -905,7 +871,6 @@
         - ["it will be", 30]
         - ["for", [31, for]]
         - ["eating,", 32]
-  readable: "And God said, “Behold, I have given to you every sowable grass sowing seed that is over all the earth, and every tree that has in itself fruit of sowable seed; to you it will be for food,"
   notes:
     - word: 5
       note: "ἰδού, \"behold\", which the table lemmatizes under ὁράω. Always rendered and always \"behold\" in both layers, so it is recognizable from here to the Gospels."
@@ -948,7 +913,6 @@
         - ["And", [33, and]]
         - ["it came to be", 34]
         - ["so.", 35]
-  readable: "and to all the beasts of the earth and to all the birds of heaven and to every creeping thing that creeps upon the earth, which has in itself a soul of life, every green grass for food.” And it was so."
   notes:
     - word: 27
       note: "The clause has no verb: \"and every green grass for eating\", understood from \"I have given\" in 1:29. Nothing is supplied in the literal layer."
@@ -981,4 +945,3 @@
         - ["[a]"]
         - ["sixth", 20]
         - ["day.", 19]
-  readable: "And God saw all the things that he had made, and behold, they were very good. And there was evening and there was morning, a sixth day."

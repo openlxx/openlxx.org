@@ -122,7 +122,7 @@ notes cite beads from the project's first home, jamesaorson/ursinia
    - **The readable layer uses words people understand today** (owner,
      2026-11-26). Words that are no longer naturally understood, or that
      now carry misleading associations, are replaced with clear modern
-     English there: not "was being borne" (Gen 1:2 reads "was moving").
+     English there: not "was being borne" but "was moving" (Gen 1:2).
      The literal layer may keep the stricter gloss. "Firmament" stays in
      both layers for now: the owner dislikes its flat-earth associations
      but rejected "vault" and has not chosen a replacement; do not
@@ -219,11 +219,13 @@ notes cite beads from the project's first home, jamesaorson/ursinia
       `data/literal/README.md` "κύριος".
     - The generated text in `data/literal/` is the literal layer for every
       book, Genesis 1-3 included; the hand drafts in `data/translation/` keep
-      their notes and readable text.
+      their notes (their readable drafts were removed, #87).
 17. **The readable translation comes afterwards** as a separate, fine-tuned
     edit of the finished literal layer: idiom for idiom, very readable. Do not
-    write readable text now. The Genesis 1-3 readable drafts and the
-    readable-layer word rulings in rule 9 are kept for that later pass.
+    write readable text now. The readable-layer word rulings in rule 9 are
+    kept for that later pass. The agent-written readable drafts of Genesis 1-3
+    and John 1 were removed (owner, 2026-12-05, #87): the readable layer
+    starts on the council.
     That pass is the council's (rule 10): members write the readable text on
     `/review/`, each verse starting from its literal text. Agents do not
     write it in `data/`.

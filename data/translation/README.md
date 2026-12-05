@@ -39,7 +39,7 @@ Verse keys:
 | ----------------------------------------- | ------------------------------------------------------------------------- |
 | `status: draft`                           | required; `draft` (agent) or `reviewed` (exported from the council)       |
 | `literal: [seg-or-clause, ...]`           | the hyper-literal layer; required unless `data/literal/` generates the chapter |
-| `readable: "text"`                        | required; the readable layer as plain text ...                            |
+| `readable: "text"`                        | written only by the council export (#126); the readable layer as plain text ... |
 | `readable: [seg, ...]`                    | ... or aligned like the literal layer (word numbers only checked to exist); a segment with no refs may be unaligned English |
 | `untranslated: [{word: N, why: "..."}]`   | Greek words deliberately left out of the literal layer                    |
 | `notes: ["markdown", ...]`                | verse notes; `{word: N, note: "markdown"}` is a note on Greek word N      |

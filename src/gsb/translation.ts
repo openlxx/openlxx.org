@@ -1154,7 +1154,9 @@ export function checkChapter(
       );
 
     function checkReadable(): string[] {
-      if (readable === undefined) return [e('missing readable: "..."')];
+      // The council writes the readable layer (data/AGENTS.md rule 17): a hand
+      // draft has none until its book is exported.
+      if (readable === undefined) return [];
       if (typeof readable === "string") {
         return [...readableAmbiguity(readable), ...avoidErrors(readable)];
       }
