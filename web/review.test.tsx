@@ -144,6 +144,9 @@ describe("review pages", () => {
     expect(fresh).toMatch(new RegExp(`<textarea[^>]*>${literal.slice(0, 20)}`));
     expect(fresh).toContain("None yet.");
     expect(fresh).toContain("Save as v1");
+    // Swete's notes on the verse (#217): Genesis 1:1 is A's text, B lacking.
+    expect(fresh).toContain('<details class="witnesses">');
+    expect(fresh).toContain("Swete prints A and compares D and E here.");
 
     const versions = {
       [ref]: [

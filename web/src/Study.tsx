@@ -91,6 +91,7 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
   useEffect(() => setReady(true), []);
   const verses = chapter.items.filter((i) => i.kind === "verse");
   const anyVariants = verses.some((v) => v.variants);
+  const anyCoverage = verses.some((v) => v.coverage);
 
   // A pinned popup closes on a press outside its verse; it is not modal.
   useEffect(() => {
@@ -122,6 +123,12 @@ export function StudyPage({ chapter }: { chapter: StudyChapter }) {
         <p className="note">
           A dotted underline marks a word where other manuscripts read otherwise, from the notes at
           the foot of Swete's page; choose the word to see their readings. The text stays Swete's.
+        </p>
+      )}
+      {anyCoverage && (
+        <p className="note">
+          Open “Manuscripts” under a verse for each manuscript's readings there, and for which
+          manuscripts the notes don't cover.
         </p>
       )}
       <noscript>
@@ -356,6 +363,7 @@ function VerseView({
             }
           />
         )}
+        {ready && <WitnessPanel verse={verse} />}
         {failed && (
           <p className="error" role="alert">
             Couldn't play this verse's audio. Check your connection and try again.{" "}
@@ -432,6 +440,117 @@ export function GreekWords({
         </Fragment>
       ))}
     </div>
+  );
+}
+
+/** A siglum's manuscript: `Bᵃᵇ` B, `𝐷ˢⁱˡ` D, `87ᵛⁱᵈ` 87 (`manuscript` in src/gsb/swete-apparatus.ts). */
+function manuscriptOf(siglum: string) {
+  const m = /^(?:[0-9]{2,3}|.)/u.exec(siglum)?.[0] ?? "";
+  const cp = m.codePointAt(0) ?? 0;
+  return cp >= 0x1d434 && cp <= 0x1d44d ? String.fromCharCode(65 + cp - 0x1d434) : m;
+}
+
+/** "A, F and ℵ". */
+const listed = (xs: readonly string[]) =>
+  xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`;
+
+/**
+ * A verse's witnesses (#217), a disclosure under it: from Swete's notes, each
+ * manuscript's readings in the verse, and where a manuscript is not covered,
+ * so silence never reads as agreement; then the sources not gathered yet.
+ */
+export function WitnessPanel({ verse }: { verse: StudyVerse }) {
+  const c = verse.coverage;
+  if (!c) return null;
+  const variants = verse.variants ?? [];
+  const byMs = new Map<string, { siglum: string; words: string; t: string }[]>();
+  for (const v of variants) {
+    const words = verse.words
+      .filter((w) => v.from <= w.n && w.n <= v.to)
+      .map((w) => w.word)
+      .join(" ");
+    for (const [t, ws] of v.readings)
+      for (const siglum of ws) {
+        const ms = manuscriptOf(siglum);
+        byMs.set(ms, [...(byMs.get(ms) ?? []), { siglum, words, t }]);
+      }
+  }
+  const order = [...new Set([c.text, ...(c.collated ?? []), ...byMs.keys()])];
+  return (
+    <details className="witnesses">
+      <summary>
+        Manuscripts
+        {variants.length > 0 &&
+          ` · ${variants.length} ${variants.length === 1 ? "place reads" : "places read"} otherwise`}
+        {/* (after the visible text, so the name starts with it: 2.5.3) */}
+        <span className="visually-hidden">, verse {verse.verse}</span>
+      </summary>
+      <dl>
+        <div>
+          <dt>Swete's notes</dt>
+          <dd>
+            <p>
+              {c.collated === null
+                ? "Swete's margin doesn't say which manuscripts his notes cover on this page, so one not named below may be missing here."
+                : c.collated.length === 0
+                  ? `No other manuscript survives here: Swete has ${c.text} alone.`
+                  : `Swete prints ${c.text} and compares ${listed(c.collated)} here. He notes only differences, so a manuscript he compares and doesn't cite reads as printed.`}
+            </p>
+            <ul>
+              {order.map((ms) => (
+                <li key={ms}>
+                  <b>{ms}</b>
+                  {ms === c.text && " (Swete's text)"}:{" "}
+                  {byMs.has(ms)
+                    ? byMs.get(ms)!.map((r, i) => (
+                        <Fragment key={i}>
+                          {i > 0 && "; "}
+                          {r.siglum !== ms && <>{r.siglum} </>}
+                          <WitnessReading words={r.words} t={r.t} />
+                        </Fragment>
+                      ))
+                    : ms === c.text
+                      ? "as printed"
+                      : "no difference noted"}
+                </li>
+              ))}
+              {c.lacking.map((ms) => (
+                <li key={ms}>
+                  <b>{ms}</b>: not covered on this page (missing, or not compared)
+                </li>
+              ))}
+            </ul>
+          </dd>
+        </div>
+        <div>
+          <dt>Brooke–McLean</dt>
+          <dd>Not gathered yet.</dd>
+        </div>
+        <div>
+          <dt>Holmes–Parsons</dt>
+          <dd>Not gathered yet.</dd>
+        </div>
+      </dl>
+    </details>
+  );
+}
+
+/** One reading of a manuscript on our WORDS, said as what it does: `Βηθλεεμ for Βαιθλέεμ`, `omits και`. */
+function WitnessReading({ words, t }: { words: string; t: string }) {
+  const ours = <span lang="grc">{words}</span>;
+  if (t === "=") return <>{ours} as printed</>;
+  if (t === "om") return <>omits {ours}</>;
+  const add = /^(pr|\+) (.*)$/s.exec(t);
+  if (add)
+    return (
+      <>
+        adds <span lang="grc">{add[2]}</span> {add[1] === "pr" ? "before" : "after"} {ours}
+      </>
+    );
+  return (
+    <>
+      <span lang="grc">{t}</span> for {ours}
+    </>
   );
 }
 
@@ -580,7 +699,7 @@ export function WordDetails({
                 <ul className="variants">
                   {v.readings.map(([t, ws]) => (
                     <li key={t}>
-                      <b>{ws}</b>: <VariantReading t={t} />
+                      <b>{ws.join(" ")}</b>: <VariantReading t={t} />
                     </li>
                   ))}
                 </ul>

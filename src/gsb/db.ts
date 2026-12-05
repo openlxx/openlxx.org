@@ -81,6 +81,7 @@ import {
   APPARATUS,
   inScope,
   readApparatusRows,
+  readCollated,
   WITNESS_COLUMNS,
   witnessValues,
 } from "./witnesses.js";
@@ -920,6 +921,11 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
         readApparatusRows(`${APPARATUS}/${bookFileStem(book)}.tsv`)
           .filter(inScope)
           .map(witnessValues)
+      );
+      yield* insert(
+        "witness_leaves",
+        ["source", "book", "leaf", "collated"],
+        [...readCollated(APPARATUS, id)].map(([k, c]) => ["swete", id, Number(k.split(":")[1]), c])
       );
     }
     // ponytail: Psalms only, the one book the site sets as poetry lines (#88);
