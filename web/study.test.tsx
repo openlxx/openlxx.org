@@ -5,8 +5,8 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { readReading } from "./reading.js";
 import { App } from "./src/App.js";
 import type { StudyChapter, StudyVerse } from "./src/page.js";
-import { typeset, WordDetails } from "./src/Study.js";
-import { describeTag, readStudy } from "./study.js";
+import { typeset, WitnessPanel, WordDetails } from "./src/Study.js";
+import { describeTag, readStudy, verseCoverage } from "./study.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
 
@@ -113,12 +113,12 @@ describe("the study edition from the database", () => {
     );
     const v1 = ruth1.items[0] as StudyVerse;
     // Ruth 1:1 Βαιθλέεμ (word 18): A reads Βηθλεεμ
-    expect(v1.variants).toContainEqual({ from: 18, to: 18, readings: [["Βηθλεεμ", "A"]] });
+    expect(v1.variants).toContainEqual({ from: 18, to: 18, readings: [["Βηθλεεμ", ["A"]]] });
     // εν τω κρινειν (words 3-5): A adds εν ταις ημεραις before it
     expect(v1.variants).toContainEqual({
       from: 3,
       to: 5,
-      readings: [["pr εν ταις ημεραις", "A"]],
+      readings: [["pr εν ταις ημεραις", ["A"]]],
     });
     const html = renderToString(<App page={{ kind: "study", chapter: ruth1 }} />);
     expect(html).toContain('<span class="w v"><span class="g">Βαιθλέεμ</span>');
@@ -135,8 +135,8 @@ describe("the study edition from the database", () => {
             from: 3,
             to: 5,
             readings: [
-              ["pr εν ταις ημεραις", "A"],
-              ["=", "B"],
+              ["pr εν ταις ημεραις", ["A"]],
+              ["=", ["B"]],
             ],
             words: ["ἐν", "τῷ", "κρίνειν"],
           },
@@ -150,6 +150,42 @@ describe("the study edition from the database", () => {
       '<b>A</b>: <span lang="grc">εν ταις ημεραις</span> <!-- -->added before'
     );
     expect(details).toContain("<b>B</b>: <!-- -->as printed");
+  });
+
+  it("lists each manuscript's readings in a verse, and what the notes don't cover (#217)", async () => {
+    const { chapters } = await readReading(DB);
+    const [ruth1] = await readStudy(
+      DB,
+      chapters.filter((c) => c.title === "Ruth 1")
+    );
+    const v1 = ruth1.items[0] as StudyVerse;
+    expect(v1.coverage).toEqual({ text: "B", collated: ["A"], lacking: [] });
+    const panel = renderToString(<WitnessPanel verse={v1} />);
+    expect(panel).toContain("Swete prints B and compares A here.");
+    expect(panel).toContain('<span lang="grc">Βηθλεεμ</span> for <span lang="grc">Βαιθλέεμ</span>');
+    expect(panel).toContain("<dt>Brooke–McLean</dt><dd>Not gathered yet.</dd>");
+    // Not in the prerendered page: the panel needs the script (#96, #171).
+    const html = renderToString(<App page={{ kind: "study", chapter: ruth1 }} />);
+    expect(html).not.toContain('class="witnesses"');
+    // A manuscript the book collates elsewhere is said to be missing here.
+    const cov = verseCoverage(
+      [{ ref: "gen.30.1", book: "gen", swete_ref: "30:1", collated: "DE" }],
+      [
+        { book: "gen", collated: "DE" },
+        { book: "gen", collated: "D𝐸F" },
+      ]
+    );
+    expect(cov.get("gen.30.1")).toEqual({ text: "A", collated: ["D", "E"], lacking: ["B", "F"] });
+    const blank = verseCoverage(
+      [{ ref: "1kgdms.13.1", book: "1kgdms", swete_ref: "13:1", collated: "-" }],
+      [{ book: "1kgdms", collated: "A" }]
+    ).get("1kgdms.13.1")!;
+    expect(blank).toEqual({ text: "B", collated: [], lacking: ["A"] });
+    const none = renderToString(
+      <WitnessPanel verse={{ ...v1, variants: undefined, coverage: blank }} />
+    );
+    expect(none).toContain("No other manuscript survives here: Swete has B alone.");
+    expect(none).toContain("<b>A</b>: not covered on this page");
   });
 
   it("typesets the concordance's reasoning", () => {

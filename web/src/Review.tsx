@@ -25,7 +25,7 @@ import { Fragment, type ReactNode } from "react";
 import { LAYERS, locate, units, type Layer, type Unit } from "../../src/council/anchors";
 import { diffWords } from "../../src/council/diff";
 import { ChapterHeading, Crumbs, names, VerseNumber } from "./Reading";
-import { GreekWords } from "./Study";
+import { GreekWords, WitnessPanel } from "./Study";
 import { Alignment, alignReason } from "./Align";
 import { Renderings, SuggestedVerse } from "./Suggest";
 
@@ -503,6 +503,7 @@ function ReviewVerse({
             )}
           </div>
         </dl>
+        {one && <WitnessPanel verse={verse} />}
         <Status council={council} verse={verse} here={here} threads={one ? undefined : threads} />
       </div>
     </div>

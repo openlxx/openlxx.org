@@ -181,6 +181,19 @@ export interface StudyVerse {
   readableSegments?: { text: string; ns: number[] }[];
   /** Where other manuscripts read otherwise (#217): Swete's apparatus notes on this verse. */
   variants?: Variant[];
+  /** Which manuscripts Swete's apparatus covers here (#217); absent where it is not loaded. */
+  coverage?: Coverage;
+}
+
+/**
+ * A verse's manuscripts in Swete's apparatus: the one he prints (`text`),
+ * those his margin says the notes collate (null where the margin siglum is
+ * not written), and those collated elsewhere in the book but not on this page.
+ */
+export interface Coverage {
+  text: string;
+  collated: string[] | null;
+  lacking: string[];
 }
 
 /**
@@ -191,7 +204,7 @@ export interface StudyVerse {
 export interface Variant {
   from: number;
   to: number;
-  readings: [reading: string, witnesses: string][];
+  readings: [reading: string, witnesses: string[]][];
 }
 
 export interface StudyChapter extends Omit<Chapter, "items"> {

@@ -449,6 +449,21 @@ CREATE TABLE witness_readings (
 );
 CREATE INDEX witness_readings_ref ON witness_readings(ref);
 
+-- Which manuscripts a source collates where (#217), one row per leaf of its
+-- notes, so a verse with no note can say whether a manuscript was there to
+-- differ. A verse's notes are on its leaves (verses.leaf_first to leaf_last).
+-- Swete's apparatus is negative: a manuscript he collates on a leaf and does
+-- not cite reads the text he prints (B; A in Genesis to 46:28, ℵ in Psalms
+-- 105:27-137:6, 87 in Daniel).
+CREATE TABLE witness_leaves (
+  source   TEXT NOT NULL,     -- 'swete'
+  book     TEXT NOT NULL,
+  leaf     INTEGER NOT NULL,  -- transcription_pages.leaf
+  collated TEXT,              -- the margin siglum as printed, the manuscripts collated besides
+                              -- the text's own: 'AF', 'ℵAQΓ', 'D𝐸F'; '-' none; NULL where not written
+  PRIMARY KEY (source, book, leaf)
+);
+
 -- Build reports.
 CREATE TABLE lxx_coverage (        -- lemma and Strong's coverage per LXX book
   book TEXT PRIMARY KEY, status TEXT, tokens INTEGER, with_lemma INTEGER, lemma_pct REAL,

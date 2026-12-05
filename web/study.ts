@@ -7,11 +7,14 @@ import { join } from "node:path";
 import * as sqlite from "sqlite";
 import sqlite3 from "sqlite3";
 import { parseTag } from "../src/gsb/literal-english.js";
+import { manuscript } from "../src/gsb/swete-apparatus.js";
+import { collatedManuscripts, textManuscript } from "../src/gsb/witnesses.js";
 import {
   chapterHref,
   toStudy,
   type Chapter,
   type ChapterLink,
+  type Coverage,
   type Lemma,
   type StudyChapter,
   type StudyVerse,
@@ -162,7 +165,79 @@ export async function queryStudy(
     slugs,
     ...ids
   );
-  return assembleStudy(chapters, words, segments, senses, files, variants);
+  // Which manuscripts Swete collates on each verse's leaves, and in its book.
+  const leaves = await db.all<LeafRow[]>(
+    `SELECT v.ref, v.book, v.swete_ref, l.collated
+     FROM verses v
+     JOIN books b ON b.id = v.book
+     JOIN witness_leaves l ON l.source = 'swete' AND l.book = v.book
+       AND l.leaf BETWEEN v.leaf_first AND v.leaf_last
+     WHERE b.slug IN (SELECT value FROM json_each(?)) AND v.id BETWEEN ? AND ?
+     ORDER BY v.id, l.leaf`,
+    slugs,
+    ...ids
+  );
+  const books = await db.all<{ book: string; collated: string | null }[]>(
+    `SELECT l.book, l.collated FROM witness_leaves l JOIN books b ON b.id = l.book
+     WHERE l.source = 'swete' AND b.slug IN (SELECT value FROM json_each(?))
+     ORDER BY l.book, l.leaf`,
+    slugs
+  );
+  return assembleStudy(
+    chapters,
+    words,
+    segments,
+    senses,
+    files,
+    variants,
+    verseCoverage(leaves, books)
+  );
+}
+
+export interface LeafRow {
+  ref: string;
+  book: string;
+  swete_ref: string | null;
+  /** The leaf's `# collated` margin siglum; null where it is not written. */
+  collated: string | null;
+}
+
+/** A margin siglum's manuscripts, italic sigla as their manuscript (`D𝐸F` D E F). */
+const manuscripts = (collated: string) => collatedManuscripts(collated).map(manuscript);
+
+/**
+ * Each verse's coverage in Swete's apparatus, by ref, from its leaves' margin
+ * sigla (LEAVES) and every leaf of its book (BOOKS): the text's manuscript,
+ * the manuscripts collated (null where a leaf's margin is not written), and
+ * those collated elsewhere in the book but not here.
+ */
+export function verseCoverage(
+  leaves: readonly LeafRow[],
+  books: readonly { book: string; collated: string | null }[]
+): Map<string, Coverage> {
+  const inBook = new Map<string, string[]>();
+  for (const b of books)
+    inBook.set(b.book, [
+      ...new Set([...(inBook.get(b.book) ?? []), ...manuscripts(b.collated ?? "-")]),
+    ]);
+  return new Map(
+    [...groupBy([...leaves], (r) => r.ref)].map(([ref, rs]) => {
+      const text = textManuscript(rs[0].book, rs[0].swete_ref ?? "");
+      const collated = rs.some((r) => r.collated === null)
+        ? null
+        : [...new Set(rs.flatMap((r) => manuscripts(r.collated!)))].filter((m) => m !== text);
+      // (unknown where the margin is not written; B where Swete prints A or ℵ
+      // for it, Genesis to 46:28 and Psalms 105:27-137:6)
+      const lacking =
+        collated === null
+          ? []
+          : [
+              ...(text === "A" || text === "ℵ" ? ["B"] : []),
+              ...(inBook.get(rs[0].book) ?? []).filter((m) => m !== text && !collated.includes(m)),
+            ];
+      return [ref, { text, collated, lacking }];
+    })
+  );
 }
 
 /**
@@ -188,7 +263,7 @@ export function verseVariants(rows: readonly VariantRow[], lastWord: number): Va
       return {
         from: note[0].first,
         to: note[0].last_ref ? lastWord : note[0].last,
-        readings: [...readings].map(([t, ws]): [string, string] => [t, ws.join(" ")]),
+        readings: [...readings],
       };
     });
 }
@@ -222,7 +297,8 @@ export function assembleStudy(
   segmentRows: SegmentRow[],
   senseRows: SenseRow[],
   audioFiles: Set<string>,
-  variantRows: VariantRow[] = []
+  variantRows: VariantRow[] = [],
+  coverage: ReadonlyMap<string, Coverage> = new Map()
 ): StudyChapter[] {
   const wordsOf = groupBy(wordRows, (r) => r.ref);
   const variantsOf = groupBy(variantRows, (r) => r.ref);
@@ -302,6 +378,7 @@ export function assembleStudy(
             ? readableSegs.map((s) => ({ text: s.text, ns: nums(s.ns) }))
             : undefined,
         ...(variants.length && { variants }),
+        ...(coverage.has(item.ref) && { coverage: coverage.get(item.ref) }),
       };
       return verse;
     });
