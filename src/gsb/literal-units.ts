@@ -81,6 +81,8 @@ export interface Unit {
   "pronoun-open"?: boolean;
   "inf-subject-by-rule"?: boolean;
   "inf-np"?: boolean;
+  /** a gerund's subject past the prepositional phrase after it (πρὶν ἢ εἰσελθεῖν πρὸς αὐτὰς τὰς μαίας, #224) */
+  "inf-np-far"?: boolean;
   "acc-inf"?: boolean;
   gabs?: boolean;
   "gabs-subj"?: boolean;

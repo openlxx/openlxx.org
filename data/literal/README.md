@@ -2025,6 +2025,35 @@ lines after "#224: a neuter predicate read as accusative"):
   fill full"). Not the same first or second person verb again, an
   antithesis: ὅπως μὴ λάβητε ἀδικίαν καὶ λάβητε ἀγαθά (Hos 14:2).
 
+**Added for the next candidates of the Genesis and Exodus round** (#224;
+tests in the test file's lines after "#224: λίαν before its adjective"):
+
+- *λίαν right after an adjective* (not a participle) goes before it, the
+  last of the moves: χρηστὰ λίαν "very excellent", πονηρὰ λίαν "very evil"
+  (Jer 24:3), ὑλώδης λίαν "very wooded" (Job 29:5), καλὰ λίαν "very good"
+  (Gen 1:31). After a verb or an adverb it stays (ἐλύπησεν τὸν Κάιν λίαν
+  "grieved Kain very", σφόδρα λίαν "exceedingly very").
+- *A gerund's subject past its prepositional phrase*: after an intransitive
+  gerund (or πρίν + infinitive), a prepositional phrase of a pronoun or an
+  article and noun, then an articular accusative noun ending its clause, the
+  noun is the subject and goes before the gerund as a possessive: πρὶν ἢ
+  εἰσελθεῖν πρὸς αὐτὰς τὰς μαίας "before the midwives' going in to them"
+  (Exod 1:19).
+- *An anarthrous predicate adjective right before a third person copula*
+  whose subject followed the copula and moved before it goes after the
+  verb: καὶ πολλὰ γένηται ἐπὶ σὲ τὰ θηρία "and the beasts ... may [not] come
+  to be many upon you" (Exod 23:29), ὅτι ἀληθὲς ἔσται τὸ ῥῆμα "because the
+  utterance from God will be true" (Gen 41:32), τετράγωνον ἔσται τὸ
+  θυσιαστήριον "the altar will be squared" (Exod 27:1). The adjective agrees
+  with the subject's article in gender and number, and is not one of
+  quantity or identity (πᾶς, μόνος, αὐτός ...). A verbless clause keeps its
+  predicate first (μέγας ὁ θεός "great [is] God").
+- *ἵνα μή reaches a καί-joined subjunctive past a comma*, which ends a span:
+  when the span before ends with a subjunctive that took the supplied
+  "[not]", a span opening καί + subjunctive takes it too, with the same
+  guards: ἵνα μὴ ταχύνῃ καὶ καταλάβῃ ἡμᾶς, καὶ ἐξώσῃ ... καὶ πατάξῃ "and may
+  [not] thrust out ... and may [not] strike" (2 Kgdms 15:14).
+
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
 Swete's capital at the start of direct speech (which also gets a comma).

@@ -200,7 +200,7 @@ const atAllIfDoubled = (ou: Unit, mh: Unit): Unit => (unrendered(ou) ? setSense(
  * many": a subjunctive joined by καί to the negated subjunctive right after
  * ἵνα or ὅπως, with no punctuation, subordinator, relative, negation or
  * other verb between, keeps the negation, supplied (#224); so does the next
- * one joined to it by καί, past a comma too (ἵνα μὴ ταχύνῃ καὶ καταλάβῃ
+ * one joined to it by καί, past a comma too (negationAcrossComma: ἵνα μὴ ταχύνῃ καὶ καταλάβῃ
  * ἡμᾶς, καὶ ἐξώσῃ ...). Not the same first or second person verb again,
  * an antithesis: ὅπως μὴ λάβητε ἀδικίαν καὶ λάβητε ἀγαθά (ponytail: a form
  * check, not a reading of the sense). Run after mergeNegation, on the Greek order.
@@ -252,6 +252,44 @@ function negationAcrossKai(span: Unit[]): Unit[] {
     if (first || T(u(y, "neg-supplied"))) out[i] = uPlus(x, { "neg-supplied": true });
   });
   return out;
+}
+
+/**
+ * ἵνα μὴ ταχύνῃ καὶ καταλάβῃ ἡμᾶς, καὶ ἐξώσῃ ... "and may [not] thrust out":
+ * negationAcrossKai past a comma, which ends a span. SPAN (Greek order) opens
+ * with καί and a subjunctive; the last verb of the span before (PREV, Greek
+ * order; PREV_ORDERED, as rendered) is a subjunctive that took the supplied
+ * negation (#224). The same guards: no stop, not the same first or second
+ * person verb again.
+ */
+function negationAcrossComma(prev: Unit[], prevOrdered: Unit[], span: Unit[]): Unit[] {
+  const last = prev[prev.length - 1];
+  if (!lemmaIn(span[0], "καί") || isStrongStop(u(last, "post") as string)) return span;
+  let i = 1;
+  while (
+    i < span.length &&
+    noPost(span[i]) &&
+    !isFinite(span[i]) &&
+    !is(span[i], "R", "CONJ") &&
+    !lemmaIn(span[i], "οὐ", "μή")
+  )
+    i++;
+  const x = span[i];
+  if (!(isFinite(x) && mood(x) === "S")) return span;
+  let v = prev.length - 1;
+  while (v >= 0 && !isFinite(prev[v]) && !is(prev[v], "R", "CONJ")) v--;
+  const y = prevOrdered.find((z) => v >= 0 && u(z, "n") === u(prev[v], "n"));
+  if (
+    !y ||
+    !isFinite(y) ||
+    mood(y) !== "S" ||
+    !T(u(y, "neg-supplied")) ||
+    (lemmaIn(y, lemma(x) as string) &&
+      u(y, "tag") === u(x, "tag") &&
+      tagField(tp(x), "person") !== "3")
+  )
+    return span;
+  return lsc(span, i, uPlus(x, { "neg-supplied": true }));
 }
 
 /** `merge-negation`: οὐ / μή (and οὐ μή) before a finite verb join the verb: "did not rain". */
@@ -1798,6 +1836,26 @@ function moveVerbalSubjects(span0: Unit[]): Unit[] {
       const to = t0 - silentArticle(sp, t0);
       span = moveRange(sp, i + 1, end, to);
       i = i + 1 + (end - i - 1);
+    } else if (
+      // πρὶν ἢ εἰσελθεῖν πρὸς αὐτὰς τὰς μαίας "before the midwives' going in
+      // to them": the subject past the gerund's prepositional phrase (#224)
+      isInfinitive(x) &&
+      T(u(x, "gerund")) &&
+      (s = (() => {
+        const k = indexWhere(span.slice(i + 1, i + 5), (y) => T(u(y, "inf-np-far")));
+        return k !== false ? i + 1 + k : false;
+      })()) !== false
+    ) {
+      const end = blockEnd(span, s, "inf-np");
+      // (the phrase's punctuation stays at the end, on the word before it)
+      const sp = lsc(
+        lsc(span, end - 1, uPlus(span[end - 1], { "poss-s": true, post: "" })),
+        s - 1,
+        uPlus(span[s - 1], { post: u(span[end - 1], "post") as string })
+      );
+      const to = i - silentArticle(sp, i);
+      span = moveRange(sp, s, end, to);
+      i = i + 1 + (end - s);
     } else if (
       // ἐπικληθῆναι τὸ ὄνομα αὐτοῦ ἐκεῖ: "his name to be called upon there"
       T(u(x, "acc-inf")) &&
@@ -5524,8 +5582,29 @@ function intensiveAfterNoun(span0: Unit[]): Unit[] {
   return span;
 }
 
+/**
+ * καλὰ λίαν "very good", χρηστὰ λίαν "very excellent": λίαν right after an
+ * adjective (not a participle) goes before it, last of the moves (#224).
+ * After a verb or adverb it stays (ἐλύπησεν ... λίαν, σφόδρα λίαν).
+ */
+function lianBeforeAdjective(span0: Unit[]): Unit[] {
+  let span = span0;
+  for (let i = 1; i < span.length; i++) {
+    const a = span[i - 1];
+    const x = span[i];
+    if (!(lemmaIn(x, "λίαν") && is(a, "A") && !isParticiple(a) && noPost(a))) continue;
+    span = [
+      ...span.slice(0, i - 1),
+      uPlus(x, { cap: u(a, "cap"), speech: u(a, "speech"), post: "" }),
+      uPlus(a, { cap: false, speech: false, post: u(x, "post") as string }),
+      ...span.slice(i + 1),
+    ];
+  }
+  return span;
+}
+
 export function orderSpan(env: Env, span: Unit[]): Unit[] {
-  return supplyCopula(env, intensiveAfterNoun(orderSpanBase(env, span)));
+  return lianBeforeAdjective(supplyCopula(env, intensiveAfterNoun(orderSpanBase(env, span))));
 }
 
 /** A supplied linking word an override already gives: the rule leaves its clause alone. */
@@ -5986,6 +6065,52 @@ function comparativeGenitiveAfter(span0: Unit[]): Unit[] {
   return span;
 }
 
+/**
+ * καὶ πολλὰ γένηται ἐπὶ σὲ τὰ θηρία "and the beasts may come to be many upon
+ * you": an anarthrous predicate adjective right before a third person
+ * copula goes after the verb once the subject that followed the verb has
+ * moved before it (#224). The adjective agrees with the subject's
+ * article in gender and number, and is not one of quantity or identity.
+ */
+function predicateAfterCopula(span0: Unit[]): Unit[] {
+  let span = span0;
+  for (let i = 2; i < span.length; i++) {
+    const x = span[i];
+    if (!(
+      isFinite(x) &&
+      lemmaIn(x, "εἰμί", "γίνομαι") &&
+      T(u(x, "subj-moved")) &&
+      tagField(tp(x), "person") === "3"
+    ))
+      continue;
+    const n = u(x, "n");
+    const p = span.findIndex((y, k) => k < i - 1 && typeof n === "number" && u(y, "n") === n - 1);
+    if (p < 0) continue;
+    const a = span[p];
+    const t = span[p + 1];
+    if (
+      is(a, "A") &&
+      !isParticiple(a) &&
+      !T(u(a, "cap")) &&
+      !T(u(a, "speech")) &&
+      !lemmaIn(a, ...NOT_PREDICATE) &&
+      (caseOf(a) === "N" || (genOf(a) === "N" && caseOf(a) === "A")) &&
+      is(t, "T") &&
+      caseOf(t) !== "G" &&
+      numOf(t) === numOf(a) &&
+      genOf(t) === genOf(a) &&
+      // (the subject's last word keeps the punctuation it had after the verb)
+      span
+        .slice(p, i)
+        .every(
+          (y, k) => (noPost(y) || p + k === i - 1) && !isFinite(y) && u(y, "cl") === u(x, "cl")
+        )
+    )
+      span = move(span, p, i);
+  }
+  return span;
+}
+
 function orderSpanBase(env: Env, span: Unit[]): Unit[] {
   return comparativeGenitiveAfter(
     lordPossessive(
@@ -5997,14 +6122,16 @@ function orderSpanBase(env: Env, span: Unit[]): Unit[] {
               periphrasticPronouns(
                 objectPronounsAfter(
                   relativeObjectAfter(
-                    findSubjects(
-                      env,
-                      participleSubjects(
+                    predicateAfterCopula(
+                      findSubjects(
                         env,
-                        moveVerbalSubjects(
-                          npInternalMoves(
-                            env,
-                            negationAcrossKai(mergeNegation(movePostpositives(span)))
+                        participleSubjects(
+                          env,
+                          moveVerbalSubjects(
+                            npInternalMoves(
+                              env,
+                              negationAcrossKai(mergeNegation(movePostpositives(span)))
+                            )
                           )
                         )
                       )
@@ -6041,9 +6168,12 @@ export function renderVerse(
   const kyriosSpeech =
     !!last && last.post === "" && SAYING.includes(last.lemma) && words[0]?.lemma === "κύριος";
   const segs: Seg[] = [];
-  for (const [si, span] of splitSpans(units).entries()) {
+  let prev: [Unit[], Unit[]] | F = false;
+  for (const [si, span0] of splitSpans(units).entries()) {
+    const span: Unit[] = prev === false ? span0 : negationAcrossComma(prev[0], prev[1], span0);
     const firstCap = T(u(span[0], "lower-cap")) || (si === 0 && kyriosSpeech);
     const ordered = orderSpan(env, span);
+    prev = [span, ordered];
     const c = cap || firstCap;
     cap = isSentenceEnd(u(span[span.length - 1], "post") as string);
     segs.push(...spanToSegments(env, ordered, c));
