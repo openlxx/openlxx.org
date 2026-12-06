@@ -197,7 +197,7 @@
   sense: plea
   why: "ἀξίωμα: what is asked, beside ἀξιώσῃ \"beseech\", as Esther 5:3; not \"assessment\"."
 - word: "dan.6.7#18"
-  english: "god"
+  sense: other-god
   why: "παρὰ παντὸς θεοῦ: any god at all, lower case as the gloss has it for gods other than the God of Israel."
 - word: "dan.6.9#6"
   sense: establish
@@ -491,16 +491,16 @@
   tag: "N-NSN"
   why: "As #21: nominative, the subject."
 - word: "dan.3.95#45"
-  english: "god"
+  sense: other-god
   why: "θεῷ ἑτέρῳ: another god, lower case per the θεός gloss."
 - word: "dan.3.96#14"
   english: "who"
   why: "ὃς ἂν βλασφημήσῃ: whoever, a person (rule 16a)."
 - word: "dan.3.96#34"
-  english: "god"
+  sense: other-god
   why: "θεὸς ἕτερος: another god, lower case per the θεός gloss."
 - word: "dan.3.15#54"
-  english: "god"
+  sense: other-god
   why: "ποῖος θεός: \"what sort of god\", any god at all, lower case per the θεός gloss."
 - word: "dan.2.5#36"
   tag: "A-ASN"
@@ -951,10 +951,10 @@
   after: "[is]"
   why: "ἔτι γὰρ καιρὸς εἰς ὥρας: verbless, as dan.11.27#21."
 - word: "dan.11.36#15"
-  english: "god"
+  sense: other-god
   why: "ἐπὶ πάντα θεόν: every god, not the God of Israel; lower case as the gloss has it for other gods (deut.32.12#9)."
 - word: "dan.11.38#7"
-  english: "god"
+  sense: other-god
   why: "θεὸν ὃν οὐκ ἔγνωσαν οἱ πατέρες αὐτοῦ: a god his fathers did not know; lower case."
 - word: "dan.11.42#13"
   subject: "[there]"
@@ -1268,7 +1268,7 @@
   subject: ""
   why: "καὶ ἥξει ... βασιλεὺς βορρᾶ: the subject is stated after the verb; the rule's \"he/she/it\" doubled it."
 - word: "dan.11.39#9"
-  english: "god"
+  sense: other-god
   why: "μετὰ θεοῦ ἀλλοτρίου: a foreign god; lower case (as deut.32.12#9)."
 - word: "dan.11.5#14"
   helper: "with"
@@ -1338,3 +1338,6 @@
 - word: "dan.4.23#6"
   sense: that
   why: "ἡ ὅρασις ἣν εἶδες, ὅτι ἄγγελος ... ἀπεστάλη: what the sight was, \"that\"; the καὶ ὅτι after it follows (round 12b)."
+- word: "dan.1.2#33"
+  sense: other-god
+  why: "εἰς οἶκον τοῦ θεοῦ αὐτοῦ ... ἐν τῷ εἰδωλείῳ αὐτοῦ: Nabouchodonosor's god; lowercase (owner, 2026-12-05, #86, O8)."

@@ -2166,7 +2166,7 @@
   after: "[am]"
   why: "καὶ ἐγὼ μάρτυς: verbless clause."
 - word: "isa.43.10#30"
-  english: "god"
+  sense: other-god
   why: "οὐκ ἐγένετο ἄλλος θεός: another god, lower case per the θεός gloss."
 - word: "isa.43.11#6"
   subject: "[there]"
@@ -2223,19 +2223,19 @@
   after: "[am]"
   why: "καὶ ἐγὼ μετὰ ταῦτα: verbless clause."
 - word: "isa.44.6#21"
-  english: "god"
+  sense: other-god
   why: "πλὴν ἐμοῦ οὐκ ἔστιν θεός: no god besides, lower case per the θεός gloss."
 - word: "isa.44.7#2"
   sense: just-as
   why: "τίς ὥσπερ ἐγώ: a plain comparison; \"as if\" reads counterfactual (ursinia-vff.62 (4))."
 - word: "isa.44.8#17"
-  english: "god"
+  sense: other-god
   why: "εἰ ἔστιν θεὸς πλὴν ἐμοῦ: any god besides me, lower case."
 - word: "isa.44.9#6"
   after: "[are]"
   why: "πάντες μάταια: verbless clause."
 - word: "isa.44.10#3"
-  english: "god"
+  sense: other-god
   why: "οἱ πλάσσοντες θεόν: an idol, lower case per the θεός gloss."
 - word: "isa.44.10#6"
   after: "[are]"
@@ -2253,13 +2253,13 @@
   sense: chop
   why: "ἔκοψεν ξύλον ἐκ τοῦ δρυμοῦ: chopped wood out of the thicket, not beat it."
 - word: "isa.44.17#6"
-  english: "god"
+  sense: other-god
   why: "εἰς θεὸν γλυπτόν: an idol, lower case."
 - word: "isa.44.17#7"
   tag: "A-ASM"
   why: "θεὸν γλυπτόν: the adjective agrees with masculine θεόν."
 - word: "isa.44.17#18"
-  english: "god"
+  sense: other-god
   why: "θεός μου εἶ σύ: said to the idol, lower case."
 - word: "isa.44.19#14"
   english: "his/its"
@@ -4385,3 +4385,15 @@
 - word: "isa.59.5#20"
   english: "him/it"
   why: "ἐν αὐτῷ: the nearest agreeing noun, ὁ μέλλων (a person), is not its only possible referent (οὔριον, the egg); the open form."
+- word: "isa.8.19#25"
+  sense: other-god
+  why: "οὐκ ἔθνος πρὸς θεὸν αὐτοῦ: any nation to its own god; lowercase (owner, 2026-12-05, #86, O8)."
+- word: "isa.36.19#4"
+  sense: other-god
+  why: "ποῦ ἐστιν ὁ θεὸς Ἑμὰθ καὶ Ἀρφάθ: the god of a city the Assyrian king took; lowercase (owner, 2026-12-05, #86, O8)."
+- word: "isa.36.19#11"
+  sense: other-god
+  why: "ποῦ ὁ θεὸς τῆς πόλεως Ἐπφαρουαίμ: the god of a city the Assyrian king took; lowercase (owner, 2026-12-05, #86, O8)."
+- word: "isa.44.8#16"
+  before: "[there]"
+  why: "εἰ ἔστιν θεὸς πλὴν ἐμοῦ: existential ἔστιν, \"if [there] is god except me\", as 44:6 οὐκ ἔστιν θεός; with θεός in its lowercase sense the rules kept the Greek order, \"if is god\"."

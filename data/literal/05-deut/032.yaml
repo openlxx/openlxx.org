@@ -237,7 +237,7 @@
     - ["with", 7]
     - ["them", 8]
     - ["foreign", [10, foreign, "ἀλλότριος"]]
-    - ["god.", 9]
+    - ["god.", [9, other-god]]
 
 - verse: 13
   status: draft
@@ -418,7 +418,7 @@
     - ["jealous", {cont: 2}]
     - ["upon", 4]
     - ["not", 5]
-    - ["god,", 6]
+    - ["god,", [6, other-god]]
     - ["they provoked", [7, provoke, "παροξύνω"]]
     - ["me", 8]
     - ["in", 9]

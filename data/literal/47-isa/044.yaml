@@ -132,8 +132,9 @@
     - ["these,", 16]
     - ["except", 17]
     - ["me", 18]
-    - ["god", 21]
-    - ["is not.", 19, 20]
+    - ["[there]"]
+    - ["is not", 19, 20]
+    - ["god.", [21, other-god]]
 
 - verse: 7
   status: draft
@@ -179,8 +180,9 @@
     - ["are", 14]
     - ["testifiers;", 12]
     - ["if", 15]
-    - ["god", 17]
+    - ["[there]"]
     - ["is", 16]
+    - ["god", [17, other-god]]
     - ["except", 18]
     - ["me?", 19]
     - ["And", 20]
@@ -209,7 +211,7 @@
   status: draft
   literal:
     - ["The [ones] forming", 1, [2, form, "πλάσσω"]]
-    - ["god", 3]
+    - ["god", [3, other-god]]
     - ["and", 4]
     - ["carving,", [5, carve, "γλύφω"]]
     - ["all", 6]
@@ -385,7 +387,7 @@
     - ["he/she/it made", 4]
     - ["into", 5]
     - ["graven", [7, graven, "γλυπτός"]]
-    - ["god,", 6]
+    - ["god,", [6, other-god]]
     - ["and", 8]
     - ["worships", 9]
     - ["and", 10]
@@ -400,7 +402,7 @@
     - ["you", 21]
     - ["are", 20]
     - ["my", 19]
-    - ["god.", 18]
+    - ["god.", [18, other-god]]
 
 - verse: 18
   status: draft

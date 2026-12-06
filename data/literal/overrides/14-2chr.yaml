@@ -2044,7 +2044,7 @@
     - ["of king", 25]
     - ["of Assour?", [26, name, "Ἀσσούρ"]]
 - verse: "2chr.32.15"
-  why: "καὶ μὴ πεποιθέναι ὑμᾶς ποιείτω: \"and let him/her/it not make you to have relied\"; πεποιθέναι is the second perfect of πείθω, \"rely\" (as 32:10 πεποίθατε), not \"persuade\", and the rules split \"let ... make\" around the infinitive. οὐ μὴ δύνηται ὁ θεὸς ... τοῦ σῶσαι τὸν λαὸν αὐτοῦ: the infinitive goes with the verb, not with the subject; the rules moved \"of saving\" into the subject and left \"will not be able at all its people\" (rule fault ursinia-vff.66 (8): subject phrase split by a τοῦ-infinitive). αὐτοῦ: the god's or the nation's, open. μὴ πιστεύετε: the prohibition; ὅτι the reason."
+  why: "καὶ μὴ πεποιθέναι ὑμᾶς ποιείτω: \"and let him/her/it not make you to have relied\"; πεποιθέναι is the second perfect of πείθω, \"rely\" (as 32:10 πεποίθατε), not \"persuade\", and the rules split \"let ... make\" around the infinitive. οὐ μὴ δύνηται ὁ θεὸς ... τοῦ σῶσαι τὸν λαὸν αὐτοῦ: the infinitive goes with the verb, not with the subject; the rules moved \"of saving\" into the subject and left \"will not be able at all its people\" (rule fault ursinia-vff.66 (8): subject phrase split by a τοῦ-infinitive). αὐτοῦ: the god's or the nation's, open. ὁ θεὸς παντὸς ἔθνους: the god of any nation, lowercase (owner, 2026-12-05, #86, O8). μὴ πιστεύετε: the prohibition; ὅτι the reason."
   literal:
     - ["Now", 1]
     - ["let not", 2, 3]
@@ -2063,7 +2063,7 @@
     - ["do not believe", 14, [15, believe, "πιστεύω"]]
     - ["him;", 16]
     - ["because", [17, because]]
-    - ["God", [21, unrendered], 22]
+    - ["god", [21, unrendered], [22, other-god]]
     - ["of any", [23, any]]
     - ["nation", 24]
     - ["and", 25]
@@ -2098,3 +2098,6 @@
 - word: "2chr.29.7#22"
   helper: "to"
   why: "ὁλοκαυτώματα οὐ προσήνεγκαν ἐν τῷ ἁγίῳ θεῷ Ἰσραήλ: ἐν τῷ ἁγίῳ is the holy place and θεῷ the one offered to, \"to God of Israel\"; read as the adjective's noun it lost its \"to\"."
+- word: "2chr.32.21#32"
+  sense: other-god
+  why: "ἦλθεν εἰς οἶκον θεοῦ αὐτοῦ: the Assyrian king in the house of his god; lowercase (owner, 2026-12-05, #86, O8)."
