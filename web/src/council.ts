@@ -10,6 +10,7 @@
 //     selecting words in a layer offers a thread on them, filling in the
 //     form (Review.tsx data-layer, data-s, data-e and data-version);
 //   - pointing at or focusing a thread lights up its words, and the reverse;
+//   - a Greek word opens its details, as on /study/ (ReviewWords.tsx, #275);
 //   - the alignment editor (Align.tsx, #200) pairs the words selected, keeping
 //     the groups in its form's hidden field until the member saves them.
 
@@ -20,6 +21,7 @@ import {
   type Group,
   leftToAlign,
 } from "../../src/council/alignment";
+import { reviewWords } from "./ReviewWords";
 
 /** What the page's parts are called in the status line. */
 const LAYER_NAMES: Record<string, string> = {
@@ -47,6 +49,7 @@ export function enhanceCouncil(): void {
   const review = document.querySelector<HTMLElement>("article.review");
   if (!review) return;
   lightThreads();
+  reviewWords(review);
   if (!review.querySelector("form[method=post]")) return;
   const status = document.createElement("p");
   status.className = "visually-hidden";

@@ -1,8 +1,8 @@
 // The council's review pages (/review/<slug>/<chapter>/ and a verse's own,
 // /review/<slug>/<chapter>/<verse>/), rendered by the server for each request
-// and complete without JavaScript. Each verse shows its Greek words with
-// their glosses, as on /study/, and both English layers, then where it stands
-// and the signed-in member's next step (#166). A verse's page follows the
+// and enhanced by council.ts. Each verse shows its Greek words with their
+// glosses, each opening its details as on /study/ (#275), and both English
+// layers, then where it stands and the signed-in member's next step (#166). A verse's page follows the
 // work: read, discuss (threads, #120), revise (versions, #118), approve (#119).
 import {
   chapterHref,
@@ -11,6 +11,7 @@ import {
   reviewBookHref,
   reviewHref,
   studyHref,
+  chapterJson,
   MAX_REASON,
   MAX_VERSION,
   SIGN_IN,
@@ -52,7 +53,7 @@ export function ReviewPage({ review }: { review: Review }) {
   const one = verses[at];
   const chapterReview = reviewHref(slug, chapter.label);
   return (
-    <article className="chapter study review">
+    <article className="chapter study review" data-words={chapterJson(slug, chapter.label)}>
       <Crumbs
         root={{ href: REVIEW, label: "Review" }}
         book={{ english: chapter.book.english, href: reviewBookHref(slug) }}
@@ -283,37 +284,80 @@ function marks(
   );
 }
 
+/** Where THREADS are, on the verse's page, PAGE: the thread, or the list when there are several. */
+const threadHref = (threads: Thread[], page: string) =>
+  `${page}#${threads.length > 1 ? "threads" : `thread-${threads[0]!.id}`}`;
+
 /**
- * The link from words to the threads on them, on the verse's page, PAGE: to
- * the thread, or to the list when there are several. data-threads lets the
- * script (council.ts) light up a thread's words and the reverse.
+ * The link from words to the threads on them. data-threads lets the script
+ * (council.ts) light up a thread's words and the reverse.
  */
 function ThreadLink({
   threads,
   page,
   className,
-  n,
   children,
 }: {
   threads: Thread[];
   page: string;
   className: string;
-  /** A Greek word's n: the link is the word (UnitText). */
-  n?: number;
   children: ReactNode;
 }) {
   const many = threads.length > 1;
   return (
     <a
       className={className}
-      href={`${page}#${many ? "threads" : `thread-${threads[0]!.id}`}`}
+      href={threadHref(threads, page)}
       data-threads={threads.map((t) => t.id).join(" ")}
-      data-s={n}
-      data-e={n}
     >
       {children}
       {many && <span className="visually-hidden"> ({threads.length} threads)</span>}
     </a>
+  );
+}
+
+/**
+ * A Greek word: it opens the word's details, as on /study/ (ReviewWords.tsx),
+ * with a link to its threads there. One word per verse is a Tab stop; the
+ * arrow keys move between them. A span, not a button, so words can still be
+ * selected to start a thread (council.ts, data-s and data-e).
+ */
+function GreekWord({
+  n,
+  i,
+  anchor,
+  threads,
+  page,
+  children,
+}: {
+  n: number;
+  i: number;
+  anchor: string;
+  threads: Thread[];
+  page: string;
+  children: ReactNode;
+}) {
+  const on = threads.length > 0;
+  return (
+    <span
+      className={on ? "w threaded" : "w"}
+      role="button"
+      tabIndex={i === 0 ? 0 : -1}
+      aria-expanded="false"
+      aria-controls={`${anchor}-details`}
+      data-s={n}
+      data-e={n}
+      data-threads={on ? threads.map((t) => t.id).join(" ") : undefined}
+      data-href={on ? threadHref(threads, page) : undefined}
+    >
+      {children}
+      {on && (
+        <span className="visually-hidden">
+          {" "}
+          ({threads.length === 1 ? "1 thread" : `${threads.length} threads`})
+        </span>
+      )}
+    </span>
   );
 }
 
@@ -433,17 +477,11 @@ function ReviewVerse({
         <GreekWords
           verse={verse}
           layer="greek"
-          word={(w, i, text) =>
-            greek[i]!.length ? (
-              <ThreadLink className="w threaded" threads={greek[i]!} page={page} n={w.n}>
-                {text}
-              </ThreadLink>
-            ) : (
-              <span className="w" data-s={w.n} data-e={w.n}>
-                {text}
-              </span>
-            )
-          }
+          word={(w, i, text) => (
+            <GreekWord n={w.n} i={i} anchor={verse.anchor} threads={greek[i]!} page={page}>
+              {text}
+            </GreekWord>
+          )}
         />
         <dl className="layers">
           <div>

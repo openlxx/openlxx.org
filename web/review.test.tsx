@@ -567,9 +567,15 @@ describe("review pages", () => {
     };
     const council = { members: 2, versions, threads };
     const signedOut = page({ chapter: gen, verse: "1", council: { ...council, view: {} } });
+    // A Greek word opens its details (ReviewWords.tsx, #275), which link to its threads.
     expect(signedOut).toContain(
-      `<a class="w threaded" href="#thread-2" data-threads="2" data-s="${w1!.n}" data-e="${w1!.n}">`
+      `<span class="w threaded" role="button" tabindex="0" aria-expanded="false" aria-controls="${one.anchor}-details" data-s="${w1!.n}" data-e="${w1!.n}" data-threads="2" data-href="#thread-2">`
     );
+    expect(signedOut).toContain(`<span class="visually-hidden"> (1 thread)</span>`);
+    expect(signedOut).toContain(
+      `<span class="w" role="button" tabindex="-1" aria-expanded="false" aria-controls="${one.anchor}-details" data-s="${one.words[2]!.n}" data-e="${one.words[2]!.n}">`
+    );
+    expect(signedOut).toContain(`data-words="/study/genesis/1/chapter.json"`);
     // The hooks a text selection is read from (council.ts).
     expect(signedOut).toContain('<div class="words" lang="grc" data-layer="greek">');
     expect(signedOut).toContain('<dd class="literal" data-layer="literal">');

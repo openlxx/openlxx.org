@@ -852,7 +852,8 @@ h1 .alt {
   font: inherit;
   text-align: left;
 }
-button.w {
+button.w,
+.w[role="button"] {
   cursor: pointer;
 }
 .w .g {
@@ -873,7 +874,8 @@ button.w {
   color: var(--text-secondary);
 }
 @media (hover: hover) {
-  button.w:hover {
+  button.w:hover,
+  .w[role="button"]:hover {
     border-color: var(--rule);
   }
 }
@@ -1791,11 +1793,6 @@ h2 .count {
 }
 .w.threaded {
   text-decoration: none;
-}
-@media (hover: hover) {
-  a.w:hover {
-    border-color: var(--rule);
-  }
 }
 /* With the script (council.ts): a thread pointed at or focused, and its words. */
 .threaded.lit,

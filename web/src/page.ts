@@ -640,6 +640,8 @@ export const chapterTitle = (english: string, label: string) => `${english} ${la
 /** The study edition's URL scheme: /study/<slug>/<chapter>/, beside the reading text's. */
 export const STUDY = "/study/";
 export const studyHref = (slug: string, label: string) => `${STUDY}${slug}/${label.toLowerCase()}/`;
+/** A study chapter's data (web/prerender.ts), which its page and the review pages' word details fetch. */
+export const chapterJson = (slug: string, label: string) => `${studyHref(slug, label)}chapter.json`;
 /** A reading-text chapter address as the study edition's. */
 export const toStudy = (readHref: string) => STUDY + readHref.slice(READ.length);
 /** Where the word and lemma audio (data/audio/word/) is served. */
