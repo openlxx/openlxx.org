@@ -670,9 +670,9 @@
   status: draft
   literal:
     - ["Because", [1, because]]
-    - ["it did not come to be", 2, 3]
-    - ["the pascha", 4, 5]
     - ["this", 6]
+    - ["pascha", [4, absorbed], 5]
+    - ["did not come to be", 2, 3]
     - ["from", 7]
     - ["days", 8]
     - ["of the judges", 9, [10, judge, "κριτής"]]
@@ -697,8 +697,8 @@
     - ["year", 6]
     - ["of the king", 7, 8]
     - ["Ioseias", [9, name, "Ἰωσείας"]]
-    - ["it came to be", 10]
     - ["the pascha", 11, 12]
+    - ["came to be", 10]
     - ["to the lord", 13, 14]
     - ["in", 15]
     - ["Ierousalem.", [16, name, "Ἰερουσαλήμ"]]

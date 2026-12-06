@@ -74,10 +74,10 @@
   literal:
     - ["and", 1]
     - ["the seven", 3, 4]
-    - ["oxen", [5, ox, "βοῦς"]]
-    - ["the ugly", 6, [7, ugly, "αἰσχρός"]]
+    - ["ugly", [6, attributive], [7, ugly, "αἰσχρός"]]
     - ["and", 8]
     - ["thin", [9, thin, "λεπτός"]]
+    - ["oxen", [5, ox, "βοῦς"]]
     - ["in the fleshes", 10, [11, flesh, "σάρξ"]]
     - ["devoured", 2]
     - ["the seven", 12, 13]

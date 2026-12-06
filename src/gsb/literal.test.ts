@@ -1383,6 +1383,33 @@ has("4kgdms.22.8", "And Chelkeias the great priest said");
 // #224: δυσί of every gender; a demonstrative past a first or second person dative
 has("exod.4.9", "to these two signs");
 has("exod.12.14", "And this day will be to you memorial");
+// #224: a neuter predicate read as accusative; a predicate first before an
+// articular neuter or a common noun before a moved demonstrative
+has("gen.2.12", "But the gold of that land [is] good");
+lacks("isa.3.22", "[are]");
+has("gen.3.6", "that good [is] the tree for eating");
+has("exod.12.27", "Sacrifice [is] this pascha to [the] lord");
+has("4kgdms.23.22", "this pascha did not come to be");
+// #224: a copula's subject with its relative clause; not a nominative that
+// may be the relative verb's own subject
+has("exod.4.9", "the water which ever you take from the river will be blood");
+has("gen.5.5", "all the days of Adam which he/she/it lived came to be");
+has("exod.16.23", "the utterance which [the] lord spoke");
+// #224: a genitive inside a subject of members joined by καί; ἀφ’ ἧς ἡμέρας
+has("exod.10.6", "your houses and the houses of your attendants and all the houses will be filled");
+has("isa.7.17", "from which day Ephraim");
+lacks("4kgdms.25.14", "ministering");
+// #224: a dative of respect after the subject's adjective
+has("gen.41.4", "the seven ugly and thin oxen in the fleshes devoured");
+has("ps.75.6", "All the unintelligent to the heart were troubled");
+// #224: a first or second person accusative after an infinitive, then αὐτός;
+// ἤ after an adverbial comparative
+has("gen.29.19", "Better me to give her to you than me to give her to other man");
+// #224: ἵνα μή reaches a subjunctive joined by καί; not the same first or
+// second person verb again
+has("exod.23.29", "and many the beasts of the earth may [not] come to be upon you");
+has("isa.14.21", "may [not] inherit and may [not] fill full");
+lacks("hos.14.2", "[not]");
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

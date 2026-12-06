@@ -1980,6 +1980,50 @@ test file's lines after "#224: article + adjective + possessive + noun"):
 - *Data:* δυσί and δυσίν have a row for each gender, so τοῖς δυσὶ σημείοις
   τούτοις is "to these two signs" (Exod 4:9).
 
+**Added for the Genesis and Exodus pins** (#224; tests in the test file's
+lines after "#224: a neuter predicate read as accusative"):
+- *A neuter predicate read as accusative* takes "[is]" after its subject
+  phrase as a nominative does: τὸ δὲ χρυσίον τῆς γῆς ἐκείνης καλόν "But the
+  gold of that land [is] good" (Gen 2:12), Deut 1:14, Ps 110:2. Not an
+  adjective moved before its noun (τρυβλίον ἀργυροῦν, Num 7), nor a
+  gentilic (τὰ διαφανῆ Λακωνικά).
+- *A predicate first* (`supply-copula`): a neuter adjective before its
+  articular neuter subject (ὅτι καλὸν τὸ ξύλον "that good [is] the tree",
+  Gen 3:6), and a common noun before an articular subject with its moved
+  οὗτος (Θυσία τὸ πάσχα τοῦτο Κυρίῳ "Sacrifice [is] this pascha to [the]
+  lord", Exod 12:27). πάσχα has a form row `N-OI` (the New Testament table
+  tags it ARAM), so τὸ πάσχα τοῦτο is "this pascha" (4 Kgdms 23:22).
+- *A copula's subject takes its relative clause along* (an agreeing
+  relative, its verb and that verb's prepositional phrases) when the
+  copula's predicate follows: καὶ ἔσται τὸ ὕδωρ ὃ ἐὰν λάβῃς ἀπὸ τοῦ ποταμοῦ
+  αἷμα "the water which ever you take from the river will be blood" (Exod
+  4:9), Gen 5:5. After a third person relative verb only a neuter or a
+  numeral is the predicate; a masculine or feminine nominative may be that
+  verb's own subject (τὸ ῥῆμα ὃ ἐλάλησεν Κύριος, Exod 16:23, stays).
+- *A genitive inside a subject of members joined by καί* stays the
+  member's after a verb taking the genitive: πλησθήσονταί σου αἱ οἰκίαι καὶ
+  αἱ οἰκίαι τῶν θεραπόντων σου καὶ πᾶσαι αἱ οἰκίαι "your houses and the
+  houses of your attendants and all the houses will be filled" (Exod 10:6).
+- *A noun after a preposition and a relative of its case* takes that case:
+  ἀφ’ ἧς ἡμέρας "from which day" (Exod 10:6, Isa 7:17, Obad 1:11).
+- *A dative of respect* (an article and a noun of a thing) right after the
+  subject's closing adjective moves with the subject, for a verb taking no
+  dative: αἱ ἑπτὰ βόες αἱ αἰσχραὶ καὶ λεπταὶ ταῖς σαρξίν "the seven ugly and
+  thin oxen in the fleshes devoured" (Gen 41:4), Ps 63:11, 75:6, Job 3:17.
+- *A first or second person accusative right after a transitive
+  infinitive, then an accusative αὐτός*, is the infinitive's subject and
+  αὐτός its object (not "me myself"): Βέλτιον δοῦναί με αὐτὴν σοί "Better me
+  to give her to you" (Gen 29:19). ἤ after an adverb tagged comparative
+  (`ADV-C`, Βέλτιον, πρότερον) is "than", as after an adjective.
+- *ἵνα μή reaches a subjunctive joined by καί* (no punctuation, verb,
+  negation or subordinator between) as a supplied "[not]": ἵνα μὴ γένηται ἡ
+  γῆ ἔρημος καὶ πολλὰ γένηται ... τὰ θηρία "so that the land may not come to
+  be wilderness and many the beasts ... may [not] come to be" (Exod 23:29),
+  Gen 47:19, Deut 7:22, Prov 30:6, Amos 5:6; the next subjunctive joined to
+  that one by καί takes it too (Isa 14:21 "may [not] inherit and may [not]
+  fill full"). Not the same first or second person verb again, an
+  antithesis: ὅπως μὴ λάβητε ἀδικίαν καὶ λάβητε ἀγαθά (Hos 14:2).
+
 **Kept as the Greek has it** (rule 9): demonstratives are "this/that", never
 "he"; no name is supplied for a pronoun; capitals follow sentence ends and
 Swete's capital at the start of direct speech (which also gets a comma).

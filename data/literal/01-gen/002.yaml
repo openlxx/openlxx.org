@@ -239,18 +239,18 @@
   status: draft
   literal:
     - ["but", 2]
-    - ["the gold", [1, the], 3]
-    - ["of that land", [4, absorbed], [5, land], 6]
+    - ["the gold", 1, 3]
+    - ["of that", 6]
+    - ["land", [4, absorbed], [5, land]]
     - ["[is]"]
     - ["good;", 7]
-    - ["and", [8, and]]
+    - ["and", 8]
     - ["there", 9]
-    - ["is", 10]
-    - ["the carbuncle", [11, the], [12, carbuncle, "ἄνθραξ"]]
-    - ["and", [13, and]]
-    - ["the", [14, the]]
-    - ["leek-green", [16, attributive], [17, leek-green, "πράσινος"]]
-    - ["stone.", 15]
+    - ["the carbuncle", 11, [12, carbuncle, "ἄνθραξ"]]
+    - ["and", 13]
+    - ["the leek-green", 14, [16, attributive], [17, leek-green, "πράσινος"]]
+    - ["stone", 15]
+    - ["are.", 10]
 
 - verse: 13
   status: draft
