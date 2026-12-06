@@ -165,7 +165,7 @@ $(GSB_DB): $(GSB_DB_INPUTS)
 	$(JS_EXEC) run --silent gsb:db -- $@
 
 .PHONY: gsb/audio gsb/audio/check
-gsb/audio: $(GSB_DB) ## Make the missing or changed word and lemma audio (data/audio/word/) from the database; needs espeak-ng and ffmpeg
+gsb/audio: $(GSB_DB) ## Make the missing or changed word and lemma audio (data/audio/word/) from the database; needs espeak-ng and ffmpeg at the versions in PINNED (src/gsb/audio.ts)
 	if ! [[ -d ./node_modules ]]; then \
 		$(JS_EXEC) $(JS_INSTALL); \
 	fi
