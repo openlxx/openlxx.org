@@ -14,6 +14,7 @@ import { bookField, bookFileStem, type BookRow, readBooks } from "./translation.
 
 export const APPARATUS = "data/sources/swete/apparatus";
 export const B_ALONE = "data/reports/swete-b-alone.tsv";
+export const UNRESOLVED = "data/reports/swete-unresolved.tsv";
 
 const COLUMNS = ROWS_HEADER.split("\t");
 
@@ -67,12 +68,13 @@ export const WITNESS_COLUMNS = [
   "kind",
   "op",
   "reading",
+  "resolved",
   "marks",
   "status",
 ] as const;
 
-/** A Swete apparatus row as a witness_readings row (`WITNESS_COLUMNS`); "" is NULL. */
-export function witnessValues(r: ApparatusRow): (string | number)[] {
+/** A Swete apparatus row as a witness_readings row (`WITNESS_COLUMNS`); "" and null are NULL. */
+export function witnessValues(r: ApparatusRow): (string | number | null)[] {
   const s = r.common ? wordSpan(r.words) : null;
   const ref = (cv: string) => `${r.book}.${cv.replace(":", ".")}`;
   return [
@@ -92,9 +94,129 @@ export function witnessValues(r: ApparatusRow): (string | number)[] {
     r.kind,
     r.op,
     r.reading,
+    resolveReading(r.reading, r.matched) ?? null,
     r.marks,
     r.status,
   ];
+}
+
+// ---- Abbreviated readings (#272) ------------------------------------------------
+
+/** A word of ours as Swete prints readings: no accents, breathings or punctuation. */
+const bare = (w: string): string =>
+  w
+    .normalize("NFD")
+    .replace(/[^\p{L}]/gu, "")
+    .normalize("NFC");
+
+/**
+ * Letters folded for matching a cut-off word to ours: lower case, σ, ει as
+ * ι, ν before a velar as γ, no `|` (a line of the manuscript ends there).
+ */
+const fold = (s: string): string =>
+  s
+    .replaceAll("|", "")
+    .toLowerCase()
+    .replaceAll("ς", "σ")
+    .replaceAll("ει", "ι")
+    .replace(/ν(?=[γκξχ])/gu, "γ");
+
+const ELLIPSIS = /^(?:\.{2,}|…)$/u;
+
+/** Whether Swete abbreviates a reading: a word cut off (`γηρ.`), an ending (`-μενη`) or an ellipsis. */
+export const abbreviated = (reading: string): boolean =>
+  /\p{L}\.(?:\s|$)|(?:^|\s)-\p{L}|\.\.|…/u.test(reading);
+
+/**
+ * A reading in full words (#272): as printed where Swete does not abbreviate
+ * it, completed from MATCHED, our words at the lemma, where he does; null
+ * where they do not complete it unambiguously.
+ *
+ * - A word cut off (`γηρ.`, `Ζ.`) is the printed letters and the rest of
+ *   the one word of ours that begins with them (spelling folded, `fold`).
+ * - An ending (`-μενη`) goes on the one word of ours that has its first
+ *   letter, at that letter; null where the letter stands more than once
+ *   (`-λεις` on ἀποστελλεῖς), or begins the word.
+ * - An ellipsis (`τις εστιν ... δοξης`) is our words between its ends, where
+ *   its ends are our first and last words.
+ */
+export function resolveReading(reading: string, matched: string): string | null {
+  if (!abbreviated(reading)) return reading;
+  const ours = matched.split(/\s+/u).map(bare).filter(Boolean);
+  const one = (xs: readonly string[]): string | null => (new Set(xs).size === 1 ? xs[0] : null);
+  const word = (t: string): string | null => {
+    if (/^-\p{L}/u.test(t)) {
+      const e = t.slice(1);
+      if (e.endsWith(".")) return null;
+      const at = ours.flatMap((w) =>
+        [...w].flatMap((c, i) => (i > 0 && fold(c) === fold(e[0]) ? [w.slice(0, i) + e] : []))
+      );
+      return at.length === 1 ? at[0] : null;
+    }
+    if (!/\p{L}\.$/u.test(t)) return t;
+    const cut = fold(t.slice(0, -1));
+    return one(
+      ours.flatMap((w) => {
+        const k = [...w].findIndex((_, i) => fold(w.slice(0, i + 1)) === cut);
+        return k < 0 ? [] : [t.slice(0, -1) + w.slice(k + 1)];
+      })
+    );
+  };
+  const tokens = reading
+    .replace(/(\.{2,}|…)/gu, " $1 ")
+    .trim()
+    .split(/\s+/u);
+  const words = tokens.map((t) => (ELLIPSIS.test(t) ? t : word(t)));
+  if (words.some((w) => w === null)) return null;
+  const gaps = words.flatMap((w, i) => (ELLIPSIS.test(w!) ? [i] : []));
+  if (gaps.length === 0) return words.join(" ");
+  if (gaps.length > 1) return null;
+  const before = words.slice(0, gaps[0]) as string[];
+  const after = words.slice(gaps[0] + 1) as string[];
+  const middle = ours.slice(before.length, ours.length - after.length);
+  const same = (a: readonly string[], b: readonly string[]) =>
+    a.length === b.length && a.every((w, i) => fold(w) === fold(b[i]));
+  return middle.length > 0 &&
+    same(before, ours.slice(0, before.length)) &&
+    same(after, ours.slice(ours.length - after.length))
+    ? [...before, ...middle, ...after].join(" ")
+    : null;
+}
+
+export const UNRESOLVED_HEADER = [
+  "ref",
+  "words",
+  "matched",
+  "leaf",
+  "line",
+  "note",
+  "witness",
+  "kind",
+  "op",
+  "reading",
+  "status",
+] as const;
+
+/** The text of data/reports/swete-unresolved.tsv: every abbreviated reading `resolveReading` leaves unresolved. */
+export function unresolvedReport(): string {
+  const lines = witnessBooks().flatMap((b) =>
+    readApparatusRows(`${APPARATUS}/${bookFileStem(b)}.tsv`)
+      .filter((r) => inScope(r) && resolveReading(r.reading, r.matched) === null)
+      .map((r) => [
+        r.common ? `${r.book}.${r.common.replace(":", ".")}` : `${r.book} ${r.ref}`,
+        r.words,
+        r.matched,
+        r.leaf,
+        r.line,
+        r.note,
+        r.witness,
+        r.kind,
+        r.op,
+        r.reading,
+        r.status,
+      ])
+  );
+  return [UNRESOLVED_HEADER, ...lines].map((l) => l.join("\t") + "\n").join("");
 }
 
 // ---- Where B stands alone ------------------------------------------------------
