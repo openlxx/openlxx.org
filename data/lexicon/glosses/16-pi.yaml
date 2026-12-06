@@ -138,6 +138,11 @@
       person: true
       gloss: ["boy", "boys"]
       why: "A boy, a child, and so ἐκ παιδός \"out of boy\", from boyhood (Genesis 46:34; Mark 9:21 has ἐκ παιδιόθεν). \"Boy\" keeps it apart from τέκνον \"child\" and παιδίον \"little child\". Chosen by override."
+    - sense: child
+      person: true
+      owner: person
+      gloss: ["child", "children"]
+      why: "A child of a father or mother, not a servant: Ἀκούσατε παῖδες παιδείαν πατρός (Proverbs 4:1), μερίζουσιν πατέρες παισίν (19:14), παῖς δὲ πλανώμενος αἰσχύνει γονεῖς αὐτοῦ (29:15). It shares \"child\" with τέκνον, which the owner allows (#86, O1); \"servant\", \"boy\" and \"girl\" stay where they fit. Chosen by override (owner, 2026-12-05, #86)."
 
 - lemma: "παίω"
   senses:
@@ -2330,6 +2335,10 @@
       verb: ["be left over", "was left over", "been left over"]
       gloss: ["be left over", "is left over", "was left over", "were left over", "been left over", "being left over"]
       why: "To be over and above, be left over, remain in excess: πᾶς περισσεύων οἴκου σου, \"every [one] being left over of your house\" (1 Kingdoms 2:33, 36); Matthew 14:20; John 6:12. \"Be left over\" keeps it apart from πλεονάζω \"abound\" and καταμένω \"remain\". (LXX form supplied.)"
+    - sense: be-in-excess
+      verb: ["be in excess", "was in excess", "been in excess"]
+      gloss: ["be in excess", "is in excess", "was in excess", "were in excess", "been in excess", "being in excess"]
+      why: "To have more, be over and above another: καὶ τί ἐπερίσσευσεν ὁ ἄνθρωπος παρὰ τὸ κτῆνος; οὐδέν (Ecclesiastes 3:19), where \"was left over\" says what remains, not what exceeds. Chosen by override (owner, 2026-12-05, #86)."
 
 - lemma: "περισσός"
   senses:
@@ -3266,6 +3275,9 @@
     - sense: spirit
       gloss: ["spirit", "spirits"]
       why: "Spirit, wind, breath. \"Spirit\" in Genesis 1:2 (πνεῦμα θεοῦ). Capitalization is an interpretation the Greek does not mark; Genesis 1:2 keeps lowercase \"spirit\" in the literal layer (see the note there), and the owner should rule on capitalization for the New Testament (\"the Holy Spirit\")."
+    - sense: wind
+      gloss: ["wind", "winds"]
+      why: "Moving air: τὸ πνεῦμα τοῦ νότου συνέτριψέν σε (Ezekiel 27:26), Ἐκ τῶν τεσσάρων πνευμάτων ἐλθέ (37:9), κυκλῶν πορεύεται τὸ πνεῦμα (Ecclesiastes 1:6), πνεῦμα μέγα ἐπῆλθεν ἐκ τῆς ἐρήμου (Job 1:19), πνεῦμα καταιγίδος (Psalm 148:8). Where the Greek leaves breath, spirit or wind open (πνεῦμα θεοῦ ἐπεφέρετο ἐπάνω τοῦ ὕδατος, Genesis 1:2), \"spirit\" stays. It shares \"wind\" with ἄνεμος, which the owner allows (#86, O1). Chosen by override (owner, 2026-12-05, #86)."
 
 - lemma: "πνευματοφορέω"
   senses:
@@ -4443,6 +4455,9 @@
     - sense: toward
       gloss: ["toward"]
       why: "Of time, with a genitive or an adverb: toward, near (Genesis 24:11 τὸ πρὸς ὀψέ, \"toward late\"; 24:63 τὸ πρὸς δείλης, \"toward afternoon\"; Luke 24:29 πρὸς ἑσπέραν, \"toward evening\"). Chosen by override."
+    - sense: against
+      gloss: ["against"]
+      why: "With the accusative where the context is hostile: Ἰδοὺ ἐγὼ πρὸς σέ (Ezekiel 21:3), ἐποίει πόλεμον πρὸς τοὺς ἁγίους (Daniel 7:8), ἐπολέμησεν πρὸς Ἰσραήλ (Numbers 21:1), παρατάξασθαι πρὸς υἱοὺς Ἀμμών (Judges 11:32). \"To\" there reads as motion or speech. It shares \"against\" with κατά, which the owner allows (#86, O1). Chosen by override (owner, 2026-12-05, #86)."
 
 - lemma: "προσάββατον"
   senses:

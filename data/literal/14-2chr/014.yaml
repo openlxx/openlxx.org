@@ -117,7 +117,7 @@
     - ["because", [19, because]]
     - ["[the]"]
     - ["lord", 22]
-    - ["rested", 20]
+    - ["gave rest", [20, give-rest]]
     - ["to him/it.", 21]
 
 - verse: 7
@@ -151,8 +151,9 @@
     - ["us", 29]
     - ["out,", {cont: 28}]
     - ["and", 30]
-    - ["rested", 31]
+    - ["gave", [31, give-rest]]
     - ["us", 32]
+    - ["rest", {cont: 31}]
     - ["from round about", 33]
     - ["and", 34]
     - ["prospered", [35, prosper, "εὐοδόω"]]

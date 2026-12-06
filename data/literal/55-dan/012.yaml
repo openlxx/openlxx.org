@@ -250,11 +250,11 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["the sinful", 3, 4]
+    - ["the sinners", 3, [4, sinner]]
     - ["sin", [2, sin, "ἁμαρτάνω"]]
     - ["and", 5]
     - ["all", 9]
-    - ["the sinful", 10, 11]
+    - ["the sinners", 10, [11, sinner]]
     - ["will not think through at all,", 6, 7, [8, think-through, "διανοέομαι"]]
     - ["and", 12]
     - ["the [ones] thinking through", 13, [14, think-through, "διανοέομαι"]]

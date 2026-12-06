@@ -1285,7 +1285,7 @@
   before: "[were]"
   why: "πάντες οὗτοι ἄνδρες παρατάξεως: verbless clause."
 - verse: "judg.20.18"
-  why: "καὶ εἶπεν Κύριος Ἰούδας ἐν ἀρχῇ ἀναβήσεται: the speech opens at Ἰούδας, the subject of ἀναβήσεται; the rules joined the name to Κύριος, \"[the] Lord Judah said\" (rule fault: speech opening at a capital name after a verb of saying and its subject)"
+  why: "καὶ εἶπεν Κύριος Ἰούδας ἐν ἀρχῇ ἀναβήσεται: the speech opens at Ἰούδας, the subject of ἀναβήσεται; the rules joined the name to Κύριος, \"[the] Lord Judah said\" (rule fault: speech opening at a capital name after a verb of saying and its subject) εἰς παράταξιν πρὸς υἱοὺς Βενιαμείν: \"against\" (owner, 2026-12-05, #86)."
   literal:
     - ["And", 1]
     - ["they stood up", 2]
@@ -1308,7 +1308,7 @@
     - ["beginning", 21]
     - ["into", 22]
     - ["array", [23, array, "παράταξις"]]
-    - ["to", [24, to]]
+    - ["against", [24, against]]
     - ["sons", 25]
     - ["of Beniamin?", 26]
     - ["And", 27]
@@ -1877,3 +1877,66 @@
 - word: "judg.16.24#14"
   sense: other-god
   why: "Παρέδωκεν ὁ θεὸς ἡμῶν, the ἀλλόφυλοι speaking of Dagon (16:23); lowercase (owner, 2026-12-05, #86, O8)."
+- word: "judg.19.3#16"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (her to him): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "judg.11.9#9"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (me): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "judg.11.13#33"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (them, the lands): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "judg.1.1#25"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.1.3#17"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.1.5#10"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.1.9#10"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.3.10#15"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.9.39#9"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.10.9#9"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.10.9#14"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.10.18#20"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.11.6#13"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.11.8#20"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.11.20#24"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.11.32#8"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.20.14#15"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.20.20#8"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.20.23#22"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.20.28#28"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "judg.20.30#16"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."

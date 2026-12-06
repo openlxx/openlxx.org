@@ -162,7 +162,7 @@
 - verse: 11
   status: draft
   literal:
-    - ["Sinful", 2]
+    - ["Sinner", [2, sinner]]
     - ["tripped,", [1, trip, "προσκόπτω"]]
     - ["and", 3]
     - ["curses", [4, curse, "καταράομαι"]]
@@ -197,7 +197,7 @@
     - ["and", 7]
     - ["will not stand up.", 8, 9]
     - ["The loss", 10, 11]
-    - ["of the sinful", 12, [13, sinful, "ἁμαρτωλός"]]
+    - ["of the sinner", 12, [13, sinner, "ἁμαρτωλός"]]
     - ["[is]"]
     - ["into", 14]
     - ["the age,", 15, 16]
@@ -216,7 +216,7 @@
   literal:
     - ["this", 1]
     - ["portion", [2, absorbed], 3]
-    - ["of the sinful", 4, 5]
+    - ["of the sinners", 4, [5, sinner]]
     - ["[is]"]
     - ["into", 6]
     - ["the age.", 7, 8]

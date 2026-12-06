@@ -274,7 +274,7 @@
   status: draft
   literal:
     - ["Let", [1, turn-back, "ἀποστρέφω"]]
-    - ["the sinful", 2, 3]
+    - ["the sinners", 2, [3, sinner]]
     - ["turn back", {cont: 1}]
     - ["into", 4]
     - ["the hades,", 5, [6, name, "ᾅδης"]]
@@ -359,7 +359,7 @@
   status: draft
   literal:
     - ["Because", [1, because]]
-    - ["the sinful", 3, 4]
+    - ["the sinner", 3, [4, sinner]]
     - ["is praised", [2, praise, "ἐπαινέω"]]
     - ["in", 5]
     - ["the desires", 6, 7]
@@ -372,7 +372,7 @@
 - verse: 25
   status: draft
   literal:
-    - ["The sinful", 4, 5]
+    - ["The sinner", 4, [5, sinner]]
     - ["provoked", [1, provoke, "παροξύνω"]]
     - ["the lord,", 2, 3]
     - ["according to", 6]
@@ -559,7 +559,7 @@
     - ["hands.", 12]
     - ["Therefore", 15]
     - ["the poor", 17, 18]
-    - ["has been forsaken", [16, forsake, "ἐγκαταλείπω"]]
+    - ["has been left remaining", [16, leave-remaining, "ἐγκαταλείπω"]]
     - ["to you,", 14]
     - ["to orphan", [19, orphan, "ὀρφανός"]]
     - ["you", 20]
@@ -571,7 +571,7 @@
   literal:
     - ["Crush", [1, crush, "συντρίβω"]]
     - ["the arm", 2, [3, arm, "βραχίων"]]
-    - ["of the sinful", 4, [5, sinful, "ἁμαρτωλός"]]
+    - ["of the sinner", 4, [5, sinner, "ἁμαρτωλός"]]
     - ["and", 6]
     - ["of evil;", 7]
     - ["his", 11]

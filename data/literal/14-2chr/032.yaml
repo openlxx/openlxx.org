@@ -596,8 +596,9 @@
     - ["hand", 17]
     - ["of all,", 18]
     - ["and", 19]
-    - ["rested", 20]
+    - ["gave", [20, give-rest]]
     - ["them", 21]
+    - ["rest", {cont: 20}]
     - ["from round about.", 22]
 
 - verse: 23

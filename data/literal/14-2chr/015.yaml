@@ -77,9 +77,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it will turn", 2]
+    - ["he/she/it will bring", [2, bring-back]]
     - ["them", 3]
-    - ["again", {cont: 2}]
+    - ["back", {cont: 2}]
     - ["upon", 4]
     - ["[the] lord God", 5, 6]
     - ["of Israel,", 7]
@@ -336,7 +336,7 @@
     - ["and", 23]
     - ["[the]"]
     - ["lord", 26]
-    - ["rested", 24]
+    - ["gave rest", [24, give-rest]]
     - ["to them", 25]
     - ["from round about.", 27]
 

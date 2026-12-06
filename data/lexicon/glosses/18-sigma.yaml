@@ -5826,6 +5826,10 @@
     - sense: with
       gloss: ["with"]
       why: "With, together with, governing the dative (Exodus 7:4 σὺν δυνάμει μου, σὺν ἐκδικήσει μεγάλῃ; Luke 2:13; Acts 14:4). It shares \"with\" with μετά and πρός: English has no second plain word, and the alignment shows which Greek word stands behind it."
+    - sense: object-marker
+      object-case: "A"
+      gloss: [""]
+      why: "Before an accusative, σύν governs nothing: the accusative is the verb's object, and σύν is left unrendered: εἶδον σὺν πάντα τὰ ποιήματα (Ecclesiastes 1:14), ἐμίσησα σὺν τὴν ζωήν (2:17), ἐπήνεσα ἐγὼ σὺν τὴν εὐφροσύνην (8:15). \"With\" there would make the object a companion. Chosen by the case of the word after it (`object-case`) (owner, 2026-12-05, #86)."
 
 - lemma: "συνάγω"
   senses:

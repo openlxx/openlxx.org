@@ -240,9 +240,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["I will turn", 2]
+    - ["I will bring", [2, bring-back]]
     - ["them", 3]
-    - ["again", {cont: 2}]
+    - ["back", {cont: 2}]
     - ["out of", 4]
     - ["land", [5, land]]
     - ["of Aigyptos,", 6]

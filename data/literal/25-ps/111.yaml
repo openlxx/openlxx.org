@@ -138,7 +138,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["Sinful", 1]
+    - ["Sinner", [1, sinner]]
     - ["will see", 2]
     - ["and", 3]
     - ["will become angry,", [4, become-angry, "ὀργίζω"]]
@@ -148,5 +148,5 @@
     - ["and", 9]
     - ["will melt;", [10, melt, "τήκω"]]
     - ["desire", 11]
-    - ["of sinful", 12]
+    - ["of sinners", [12, sinner]]
     - ["will perish.", [13, perish]]

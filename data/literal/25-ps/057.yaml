@@ -46,7 +46,7 @@
 - verse: 4
   status: draft
   literal:
-    - ["The sinful", 2, 3]
+    - ["The sinners", 2, [3, sinner]]
     - ["were made alien", [1, make-alien, "ἀπαλλοτριόω"]]
     - ["from", 4]
     - ["womb,", 5]
@@ -158,7 +158,7 @@
     - ["he/she/it will wash", [10, wash, "νίπτω"]]
     - ["in", 11]
     - ["the blood", 12, 13]
-    - ["of the sinful.", 14, [15, sinful, "ἁμαρτωλός"]]
+    - ["of the sinner.", 14, [15, sinner, "ἁμαρτωλός"]]
 
 - verse: 12
   status: draft

@@ -431,7 +431,7 @@
     - ["and", 26]
     - ["fled.", [27, flee, "φεύγω"]]
 - verse: "2kgdms.14.13"
-  why: "τοῦ μὴ ἐπιστρέψαι τὸν βασιλέα τὸν ἐξωσμένον αὐτοῦ: the king is the infinitive's subject and τὸν ἐξωσμένον its object, the one thrust out; the rules read the participle as the king's attribute, \"not to turn again the king thrust out\". Rule fault: an articular participle after a gerund's subject is its object."
+  why: "τοῦ μὴ ἐπιστρέψαι τὸν βασιλέα τὸν ἐξωσμένον αὐτοῦ: the king is the infinitive's subject and τὸν ἐξωσμένον its object, the one thrust out; the rules read the participle as the king's attribute, \"not to turn again the king thrust out\". Rule fault: an articular participle after a gerund's subject is its object. ἐπιστρέψαι τὸν βασιλέα: \"bring back\" (owner, 2026-12-05, #86)."
   literal:
     - ["And", 1]
     - ["the woman", 3, 4]
@@ -454,7 +454,7 @@
     - ["of", [22, infinitive]]
     - ["the king's", 25, 26]
     - ["not", 23]
-    - ["turning again", 24]
+    - ["bringing back", [24, bring-back]]
     - ["the [one]", 27]
     - ["thrust out", [28, thrust-out, "ἐξωθέω"]]
     - ["of him?", 29]
@@ -921,8 +921,9 @@
   subject: "he/she/it"
   why: "καὶ ἀπέσταλκεν αὐτόν: David sent Abner, not Abner the subject of Ἥκει before (kai-joined-after-another-person)."
 - word: "2kgdms.3.26#13"
+  sense: bring-back
   tag: "V-PAI-3P"
-  why: "καὶ ἐπιστρέφουσιν αὐτόν: a historic present, \"they turn him again\", not the dative participle."
+  why: "καὶ ἐπιστρέφουσιν αὐτόν: a historic present, \"they turn him again\", not the dative participle. ἐπιστρέφω with an object brought back (him from the well): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
 - word: "2kgdms.3.27#27"
   subject: "he/she/it"
   why: "καὶ ἀπέθανεν: Abner died, not the striker of the clause before."
@@ -2253,3 +2254,45 @@
 - word: "2kgdms.17.22#24"
   english: "who"
   why: "ὃς οὐ διῆλθεν: of ἑνός, one of πᾶς ὁ λαός, a person; the nearest noun, τὸν Ἰορδάνην, is not its antecedent."
+- word: "2kgdms.16.12#10"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (good to me): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "2kgdms.16.8#1"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (the bloods upon you): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "2kgdms.14.21#16"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (the lad Abessalom): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "2kgdms.15.20#38"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (your brothers): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "2kgdms.15.25#22"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (me): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "2kgdms.15.8#18"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (me to Jerusalem): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "2kgdms.16.3#25"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (the kingdom to me): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "2kgdms.17.3#2"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (all the people): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "2kgdms.19.12#15"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (the king to his house): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "2kgdms.19.43#45"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (the king): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "2kgdms.3.27#2"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (Abenner to Chebron): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "2kgdms.12.23#12"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (him, the dead child): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "2kgdms.10.13#12"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "2kgdms.11.25#34"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."

@@ -141,7 +141,7 @@
   after: "[are]"
   why: "θάμβοι ἐν τῇ ὁδῷ: verbless clause."
 - verse: "eccl.12.9"
-  why: "Ἐκκλησιαστής without the article after ἐγένετο opened speech (\"it came to be, Wise preacher\", rule fault: a capital common noun after a verb taken as speech); it is the subject, σοφός the predicate. [is] for the verbless περισσὸν ὅτι."
+  why: "Ἐκκλησιαστής without the article after ἐγένετο opened speech (\"it came to be, Wise preacher\", rule fault: a capital common noun after a verb taken as speech); it is the subject, σοφός the predicate. [is] for the verbless περισσὸν ὅτι. ἐδίδαξεν γνῶσιν σὺν τὸν ἄνθρωπον: σύν before the accusative unrendered (owner, 2026-12-05, #86)."
   literal:
     - ["And", 1]
     - ["surplus", 2]
@@ -153,8 +153,7 @@
     - ["that", 7]
     - ["he/she/it taught", 8]
     - ["knowledge", 9]
-    - ["with", 10]
-    - ["the human,", 11, 12]
+    - ["the human,", [10, object-marker], 11, 12]
     - ["and", 13]
     - ["ear", 14]
     - ["will trace out", [15, trace-out, "ἐξιχνιάζω"]]
@@ -731,8 +730,9 @@
   subject: ""
   why: "αὐτὸς ἀνατέλλων ἐκεῖ (1:5, no stop) is the stated subject of πορεύεται; no second pronoun."
 - word: "eccl.1.6#12"
+  sense: wind
   tag: "N-NSN"
-  why: "τὸ πνεῦμα is the subject of πορεύεται; read as accusative it stayed after the verb with a pronoun."
+  why: "τὸ πνεῦμα is the subject of πορεύεται; read as accusative it stayed after the verb with a pronoun. πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."
 - word: "eccl.1.7#21"
   tag: "V-PAI-3P"
   why: "ἐπιστρέφουσιν is the finite verb of αὐτοί (\"they turn again\"), not a dative participle."
@@ -931,3 +931,18 @@
 - word: "eccl.9.3#9"
   sense: that
   why: "τοῦτο πονηρὸν ... ὅτι συνάντημα ἓν τοῖς πᾶσιν: ὅτι says what the evil is, \"that\" (round 12b)."
+- word: "eccl.3.19#31"
+  sense: be-in-excess
+  why: "τί ἐπερίσσευσεν ὁ ἄνθρωπος παρὰ τὸ κτῆνος: what the human has over the beast; \"be in excess\" (owner, 2026-12-05, #86)."
+- word: "eccl.9.7#16"
+  sense: be-pleased-with
+  why: "εὐδόκησεν ὁ θεὸς τὰ ποιήματά σου: with an accusative, \"be pleased with\" (owner, 2026-12-05, #86)."
+- word: "eccl.8.17#14"
+  sense: object-marker
+  why: "τοῦ εὑρεῖν σὺν τὸ ποίημα: σύν before the object of εὑρεῖν, unrendered, as 1:14 (owner, 2026-12-05, #86)."
+- word: "eccl.9.15#21"
+  sense: object-marker
+  why: "οὐκ ἐμνήσθη σὺν τοῦ ἀνδρὸς τοῦ πένητος: σύν before the object of ἐμνήσθη, unrendered, as 1:14 (owner, 2026-12-05, #86)."
+- word: "eccl.1.6#19"
+  sense: wind
+  why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."

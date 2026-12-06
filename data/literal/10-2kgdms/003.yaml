@@ -660,9 +660,9 @@
     - ["behind", 10]
     - ["Abenner,", [11, name, "Ἀβεννήρ"]]
     - ["and", 12]
-    - ["they turn", 13]
+    - ["they bring", [13, bring-back]]
     - ["him", 14]
-    - ["again", {cont: 13}]
+    - ["back", {cont: 13}]
     - ["from", 15]
     - ["the well", 16, 17]
     - ["of Seeiram;", [18, unrendered], [19, name, "Σεειράμ"]]
@@ -674,7 +674,7 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it turned again", 2]
+    - ["he/she/it brought back", [2, bring-back]]
     - ["Abenner", [3, unrendered], [4, name, "Ἀβεννήρ"]]
     - ["into", 5]
     - ["Chebron,", [6, name, "Χεβρών"]]

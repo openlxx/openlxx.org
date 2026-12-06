@@ -8,9 +8,9 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it turned", 2]
+    - ["he/she/it brought", [2, bring-back]]
     - ["me", 3]
-    - ["again", {cont: 2}]
+    - ["back", {cont: 2}]
     - ["according to", 4]
     - ["the way", 5, 6]
     - ["of the gate", 7, 8]

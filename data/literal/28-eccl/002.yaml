@@ -415,8 +415,7 @@
   literal:
     - ["And", 1]
     - ["I hated", 2]
-    - ["with", 3]
-    - ["the life,", 4, 5]
+    - ["the life,", [3, object-marker], 4, 5]
     - ["because", [6, because]]
     - ["evil", 7]
     - ["[is]"]

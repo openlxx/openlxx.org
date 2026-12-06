@@ -707,7 +707,7 @@
     - ["me", 3]
     - ["fast", {cont: 2}]
     - ["from", 4]
-    - ["sinful", 5]
+    - ["sinners", [5, sinner]]
     - ["forsaking", [6, attributive], [7, forsake, "ἐγκαταλείπω"]]
     - ["your", 10]
     - ["law.", [8, absorbed], 9]
@@ -806,7 +806,7 @@
   status: draft
   literal:
     - ["Lines", 1]
-    - ["of sinful", 2]
+    - ["of sinners", [2, sinner]]
     - ["were entwined around", [3, entwine-around, "περιπλέκω"]]
     - ["me,", 4]
     - ["and", 5]
@@ -1500,7 +1500,7 @@
 - verse: 110
   status: draft
   literal:
-    - ["Sinful", 2]
+    - ["Sinners", [2, sinner]]
     - ["put", 1]
     - ["trap", 3]
     - ["to me,", 4]
@@ -1632,7 +1632,7 @@
     - ["Transgressing", [1, transgress, "παραβαίνω"]]
     - ["I reckoned", [2, reckon, "λογίζομαι"]]
     - ["all", 3]
-    - ["the sinful", 4, 5]
+    - ["the sinners", 4, [5, sinner]]
     - ["of the earth,", 6, 7]
     - ["because of", [8, because-of]]
     - ["this", 9]
@@ -1873,7 +1873,7 @@
     - ["my", 6]
     - ["eyes", [4, absorbed], 5]
     - ["went down,", 3]
-    - ["when", 7]
+    - ["since", [7, since]]
     - ["they did not guard", 8, [9, guard, "φυλάσσω"]]
     - ["your", 12]
     - ["law.", [10, absorbed], 11]
@@ -2128,7 +2128,7 @@
   literal:
     - ["Far off", 1]
     - ["from", 2]
-    - ["sinful", 3]
+    - ["sinners", [3, sinner]]
     - ["the safety,", 4, 5]
     - ["because", [6, because]]
     - ["your", 9]

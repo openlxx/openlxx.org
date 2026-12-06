@@ -1137,7 +1137,7 @@
   sense: bathsheba
   why: "Βηρσάβεε: sense bathsheba here, as the verse was reviewed when pinned."
 - verse: "3kgdms.1.21"
-  why: "καὶ ἔσομαι ἐγὼ καὶ Σαλωμὼν ὁ υἱός μου ἁμαρτωλοί: the apposition ὁ υἱός μου was left after the verb, \"I and Solomon will be my son sinful\" (a false predicate; rule fault: a pronoun subject with a joined name and its apposition). ὁ κύριός μου ὁ βασιλεύς is a human lord."
+  why: "καὶ ἔσομαι ἐγὼ καὶ Σαλωμὼν ὁ υἱός μου ἁμαρτωλοί: the apposition ὁ υἱός μου was left after the verb, \"I and Solomon will be my son sinful\" (a false predicate; rule fault: a pronoun subject with a joined name and its apposition). ὁ κύριός μου ὁ βασιλεύς is a human lord. ἁμαρτωλοί a predicate: the adjective's \"sinful\", not the form row's \"sinner\" (owner, 2026-12-05, #86)."
   literal:
     - ["And", 1]
     - ["it will be", 2]
@@ -1157,7 +1157,7 @@
     - ["my", 22]
     - ["son", [20, absorbed], 21]
     - ["will be", 16]
-    - ["sinful.", 23]
+    - ["sinful.", [23, sinful]]
 - verse: "3kgdms.1.41"
   why: "ἤκουσεν Ἀδωνείας καὶ πάντες οἱ κλητοὶ αὐτοῦ: the joined subject split, \"Adonijah and all heard his called\", making the guests the object (a wrong actor; rule fault: πάντες + articular adjective joined to a name). Τίς ἡ φωνὴ ...; is verbless: [is]."
   literal:
@@ -1413,7 +1413,7 @@
     - ["his", 43]
     - ["bones.", [41, absorbed], [42, bone, "ὀστέον"]]
 - verse: "3kgdms.13.6"
-  why: "ἐδεήθη ὁ ἄνθρωπος τοῦ θεοῦ τοῦ προσώπου Κυρίου: the man of God is the subject and τοῦ προσώπου Κυρίου the genitive object of δέομαι; the rules moved only ὁ ἄνθρωπος and left τοῦ θεοῦ as the object (\"the human begged God of the face\"). Rule fault: a subject's genitive left behind before a genitive object (cf. ursinia-vff.63 (1)). Also βασιλεὺς Ἰεροβοάμ in apposition."
+  why: "ἐδεήθη ὁ ἄνθρωπος τοῦ θεοῦ τοῦ προσώπου Κυρίου: the man of God is the subject and τοῦ προσώπου Κυρίου the genitive object of δέομαι; the rules moved only ὁ ἄνθρωπος and left τοῦ θεοῦ as the object (\"the human begged God of the face\"). Rule fault: a subject's genitive left behind before a genitive object (cf. ursinia-vff.63 (1)). Also βασιλεὺς Ἰεροβοάμ in apposition. ἐπέστρεψεν τὴν χεῖρα τοῦ βασιλέως πρὸς αὐτόν: the hand restored, \"brought back\" (owner, 2026-12-05, #86)."
   literal:
     - ["And", 1]
     - ["the king", 3, 4]
@@ -1438,7 +1438,7 @@
     - ["the face", 27, 28]
     - ["of [the] lord,", 29]
     - ["and", 30]
-    - ["turned again", 31]
+    - ["brought back", [31, bring-back]]
     - ["the hand", 32, 33]
     - ["of the king", 34, 35]
     - ["to", [36, to]]
@@ -1448,12 +1448,12 @@
     - ["just as", 40]
     - ["the former.", 41, 42]
 - verse: "3kgdms.13.26"
-  why: "ὁ ἐπιστρέψας αὐτὸν ἐκ τῆς ὁδοῦ: αὐτόν and ἐκ τῆς ὁδοῦ belong to the participle (the one who turned him back from the way); the rules moved the participle alone and made αὐτόν the object of ἤκουσεν (\"heard him\"). Rule fault ursinia-vff.63 (6), an articular participle subject moves without its object."
+  why: "ὁ ἐπιστρέψας αὐτὸν ἐκ τῆς ὁδοῦ: αὐτόν and ἐκ τῆς ὁδοῦ belong to the participle (the one who turned him back from the way); the rules moved the participle alone and made αὐτόν the object of ἤκουσεν (\"heard him\"). Rule fault ursinia-vff.63 (6), an articular participle subject moves without its object. ἐπιστρέψας αὐτόν: \"bring back\" (owner, 2026-12-05, #86)."
   literal:
     - ["And", 1]
-    - ["the [one] having turned", 3, 4]
+    - ["the [one] having brought", 3, [4, bring-back]]
     - ["him", 5]
-    - ["again", {cont: 4}]
+    - ["back", {cont: 4}]
     - ["out of", 6]
     - ["the way", 7, 8]
     - ["heard,", 2]
@@ -2250,3 +2250,51 @@
 - word: "3kgdms.18.25#24"
   sense: other-god
   why: "ἐπικαλέσασθε ἐν ὀνόματι θεοῦ ὑμῶν: Eleiou to the prophets of Baal, their god; lowercase (owner, 2026-12-05, #86, O8)."
+- word: "3kgdms.12.21#26"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (the kingdom): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.20.9#33"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (word to him): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.13.18#19"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (him to your house): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.13.19#2"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (him): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.13.20#13"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (him): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.13.29#18"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (him to the city): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.13.4#48"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (the hand to himself): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.8.44#15"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (them): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.12.21#23"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.12.24x#18"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.12.24y#36"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.20.25#22"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.18.45#13"
+  sense: wind
+  why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.19.11#16"
+  sense: wind
+  why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.19.11#28"
+  sense: wind
+  why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."
+- word: "3kgdms.19.11#33"
+  sense: wind
+  why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."

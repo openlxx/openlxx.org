@@ -83,7 +83,7 @@
   status: draft
   literal:
     - ["Do not join", 1, [2, join, "συνάπτω"]]
-    - ["to", [3, to]]
+    - ["against", [3, against]]
     - ["them", 4]
     - ["war;", 5]
     - ["for", 7]
@@ -194,7 +194,7 @@
     - ["to the Moabitai,", 8, [9, name, "Μωαβίτης"]]
     - ["and", 10]
     - ["do not join", 11, [12, join, "συνάπτω"]]
-    - ["to", [13, to]]
+    - ["against", [13, against]]
     - ["them", 14]
     - ["war;", 15]
     - ["for", 17]
@@ -547,7 +547,7 @@
     - ["commence", [27, commence, "ἐνάρχομαι"]]
     - ["to inherit,", 28]
     - ["join", [29, join, "συνάπτω"]]
-    - ["to", [30, to]]
+    - ["against", [30, against]]
     - ["him", 31]
     - ["war.", 32]
 

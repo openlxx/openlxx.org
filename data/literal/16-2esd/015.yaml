@@ -166,7 +166,7 @@
     - ["me,", 6]
     - ["and", 7]
     - ["I fought", [8, fight, "μάχομαι"]]
-    - ["to", [9, to]]
+    - ["against", [9, against]]
     - ["the esteemed", 10, 11]
     - ["and", 12]
     - ["the rulers", 13, 14]
@@ -260,7 +260,7 @@
 - verse: 11
   status: draft
   literal:
-    - ["Turn again", 1]
+    - ["Bring back", [1, bring-back]]
     - ["indeed", 2]
     - ["yourselves", [3, intensive]]
     - ["as", 4]
