@@ -2520,7 +2520,7 @@ isa	18:7	156	8	1	τετιλμενου	18:7	13	τετιλμένου,	ℵ*	additio
 isa	18:7	156	8	1	τετιλμενου	18:7	13	τετιλμένου,	ℵᶜ·ᵇ	addition	+	-πειν.		ok
 isa	18:7	156	8	2	εθνος ελπιζον (ανελπιστον ℵ) και καταπεπατημενον	18:7	27	ἐλπίζον	ℵ	substitution		ανελπιστον		ok
 isa	18:7	156	8	3	ποταμου	18:7	34	ποταμοῦ	A	addition	pr	του		ok
-isa	18:7	156	8	4	σαβαωθ				ℵ	addition	+	επεκληθη		ambiguous
+isa	18:7	156	8	4	σαβαωθ	18:7	45	σαβαώθ,	ℵ	addition	+	επεκληθη		ok
 isa	18:7	156	8	5	ορος	18:7	46	ὄρος	Qᵐᵍ	addition	pr	εις		ok
 isa	18:7	156	8	6	{Σειών}	18:7	47	Σειών.	Bᵇ	substitution		Σιων		ok
 isa	18:7	156	8	6	{Σειών}	18:7	47	Σειών.	A	substitution		Σιων		ok
@@ -2789,8 +2789,8 @@ isa	20:6	160	1	1	{εἰς αὐτοὺς}	20:6	19-20	εἰς αὐτοὺς	B*	s
 isa	20:6	160	1	1	{εἰς αὐτοὺς}	20:6	19-20	εἰς αὐτοὺς	Bᵃᵇ	agrees		εις αυτους		ok
 isa	20:6	160	1	2	{βοήθειαν}	20:6	22	βοήθειαν,	ℵ	substitution		βοηθιαν		ok
 isa	20:6	160	1	2	{βοήθειαν}	20:6	22	βοήθειαν,	Q*	substitution		βοηθιαν		ok
-isa	20:6	160	1	3	οι				ℵ	substitution		και αυτοι		ambiguous
-isa	20:6	160	1	3	οι				Γ	substitution		και αυτοι		ambiguous
+isa	20:6	160	1	3	οι	20:6	23	οἱ	ℵ	substitution		και αυτοι		ok
+isa	20:6	160	1	3	οι	20:6	23	οἱ	Γ	substitution		και αυτοι		ok
 isa	20:6	160	1	4	{ἐδύναντο}	20:6	25	ἐδύναντο	ℵ	substitution		ηδυναντο		ok
 isa	20:6	160	1	4	{ἐδύναντο}	20:6	25	ἐδύναντο	A	substitution		ηδυναντο		ok
 isa	20:6	160	1	4	{ἐδύναντο}	20:6	25	ἐδύναντο	Q	substitution		ηδυναντο		ok
@@ -3161,7 +3161,7 @@ isa	22:25	164	3	1	τη ημερα εκ.	22:25	1-3	τῇ ἡμέρᾳ ἐκείν
 isa	22:25	164	3	1	τη ημερα εκ.	22:25	1-3	τῇ ἡμέρᾳ ἐκείνῃ.	B	addition	pr	εν	c antecedd coniung	ok
 isa	22:25	164	3	1	τη ημερα εκ.	22:25	1-3	τῇ ἡμέρᾳ ἐκείνῃ.	ℵ	addition	pr	εν	c antecedd coniung	ok
 isa	22:25	164	3	1	τη ημερα εκ.	22:25	1-3	τῇ ἡμέρᾳ ἐκείνῃ.	A	addition	pr	εν	c antecedd coniung	ok
-isa	22:25	164	3	2	Κυριος				Qᵐᵍ	addition	pr	κ̅ς̅		ambiguous
+isa	22:25	164	3	2	Κυριος	22:25	6	Κύριος	Qᵐᵍ	addition	pr	κ̅ς̅		ok
 isa	22:25	164	3	3	κινηθησεται	22:25	8	κινηθήσεται	Q	substitution		στηριχθησεται		ok
 isa	22:25	164	3	4	τοπω	22:25	14	τόπῳ	ℵ	substitution		τω		ok
 isa	22:25	164	3	5	{καὶ ἀφαιρεθήσεται καὶ πεσεῖται}	22:25	16-19	καὶ ἀφαιρεθήσεται καὶ πεσεῖται,	ℵ	transposition		και πεσειται και αφαιρεθησεται		ok
@@ -3302,10 +3302,10 @@ isa	23:17	165	8	3	επι προσωπον της γης	23:17	9-12	ἐπὶ πρ
 isa	23:17	165	8	3	επι προσωπον της γης	23:17	9-12	ἐπὶ πρόσωπον τῆς γῆς.	A	omission	om	επι προσωπον της γης		ok
 isa	23:17	165	8	3	επι προσωπον της γης	23:17	9-12	ἐπὶ πρόσωπον τῆς γῆς.	Q	omission	om	επι προσωπον της γης		ok
 isa	23:17	165	8	3	επι προσωπον της γης	23:17	9-12	ἐπὶ πρόσωπον τῆς γῆς.	Γ	omission	om	επι προσωπον της γης		ok
-isa	23:18	165	9	1	η εμπορια αυτης				ℵ	transposition		αυτης η εμπορια		ambiguous
-isa	23:18	165	9	1	η εμπορια αυτης				A	transposition		αυτης η εμπορια		ambiguous
-isa	23:18	165	9	1	η εμπορια αυτης				Q	transposition		αυτης η εμπορια		ambiguous
-isa	23:18	165	9	1	η εμπορια αυτης				Γ	substitution		αυτης|| η εμπ. αυτ..		ambiguous
+isa	23:18	165	9	1	η εμπορια αυτης	23:18	3-5	ἡ ἐμπορία αὐτῆς	ℵ	transposition		αυτης η εμπορια		ok
+isa	23:18	165	9	1	η εμπορια αυτης	23:18	3-5	ἡ ἐμπορία αὐτῆς	A	transposition		αυτης η εμπορια		ok
+isa	23:18	165	9	1	η εμπορια αυτης	23:18	3-5	ἡ ἐμπορία αὐτῆς	Q	transposition		αυτης η εμπορια		ok
+isa	23:18	165	9	1	η εμπορια αυτης	23:18	3-5	ἡ ἐμπορία αὐτῆς	Γ	substitution		αυτης|| η εμπ. αυτ..		ok
 isa	23:18	165	9	2	Κυριω	23:18	10	Κυρίῳ,	ℵ*	addition	pr	τω		ok
 isa	23:18	165	9	2	Κυριω	23:18	10	Κυρίῳ,	A	addition	pr	τω		ok
 isa	23:18	165	9	2	Κυριω	23:18	10	Κυρίῳ,	Q	addition	pr	τω		ok
@@ -5628,7 +5628,7 @@ isa	36:16	189	7	3	του χαλκου	36:16	27-28	τοῦ χαλκοῦ	Γ	subst
 isa	36:17	189	8	1	αν	36:17	2	ἂν	Q*	substitution		εαν		ok
 isa	36:17	189	8	1	αν	36:17	2	ἂν	Qᵃ	agrees		αν		ok
 isa	36:17	189	8	2	οινου	36:17	16	οἴνου	Qᵐᵍ	addition	+	γην	※	ok
-isa	36:18	189	9	1	μη				Oᵛⁱᵈ	substitution		η		ambiguous
+isa	36:18	189	9	1	μη	36:18	1	μὴ	Oᵛⁱᵈ	substitution		η		ok
 isa	36:18	189	9	2	{ἀπατάτω ὑμᾶς}	36:18	2-3	ἀπατάτω ὑμᾶς	ℵ	transposition		υμας απατατω		ok
 isa	36:18	189	9	2	{ἀπατάτω ὑμᾶς}	36:18	2-3	ἀπατάτω ὑμᾶς	A	transposition		υμας απατατω		ok
 isa	36:18	189	9	2	{ἀπατάτω ὑμᾶς}	36:18	2-3	ἀπατάτω ὑμᾶς	O	transposition		υμας απατατω		ok
@@ -6222,9 +6222,9 @@ isa	38:11	195	4	1	μη 1°, 3°	38:11	3	μὴ	ℵᶜ·ᵃ	addition	pr	ου		ok
 isa	38:11	195	4	1	μη 1°, 3°	38:11	22	μὴ	ℵᶜ·ᵃ	addition	pr	ου		ok
 isa	38:11	195	4	1	μη 1°, 3°	38:11	3	μὴ	A	addition	pr	ου		ok
 isa	38:11	195	4	1	μη 1°, 3°	38:11	22	μὴ	A	addition	pr	ου		ok
-isa	38:11	195	4	2	ιδω				Q	substitution		ειδω	(1°, 3°)	ambiguous
-isa	38:11	195	4	2	ιδω					substitution		ειδω		ambiguous
-isa	38:11	195	4	2	ιδω				Γ	substitution		ειδω	(1°)	ambiguous
+isa	38:11	195	4	2	ιδω	38:11	4	ἴδω	Q	substitution		ειδω	(1°, 3°)	ok
+isa	38:11	195	4	2	ιδω	38:11	4	ἴδω		substitution		ειδω		unattributed
+isa	38:11	195	4	2	ιδω	38:11	4	ἴδω	Γ	substitution		ειδω	(1°)	ok
 isa	38:11	195	4	3	γης 1°	38:11	10	γῆς	ℵᶜ·ᵇ	addition	pr	της		ok
 isa	38:11	195	4	3	γης 1°	38:11	10	γῆς	A	addition	pr	της		ok
 isa	38:11	195	4	3	γης 1°	38:11	10	γῆς	Q	addition	pr	της		ok
@@ -6290,8 +6290,8 @@ isa	38:14	195	8	2	μελετω	38:14	9	μελετῶ·	Bᵃᵇ	substitution		ω 
 isa	38:14	195	8	3	εξελιπον	38:14	10	ἐξέλιπον	A	substitution		εξελειπον		ok
 isa	38:14	195	8	3	εξελιπον	38:14	10	ἐξέλιπον	Qᵃ	substitution		εξελειπον	(postea revoc -λιπ.)	ok
 isa	38:14	195	8	3	εξελιπον	38:14	10	ἐξέλιπον	Γ	substitution		εξελειπον		ok
-isa	38:14	195	8	4	μου				ℵᵖᵒˢᵗ	omission	om	μου		ambiguous
-isa	38:14	195	8	4	μου				ℵᶜ·ᵇ	omission	om	μου		ambiguous
+isa	38:14	195	8	4	μου	38:14	12	μου	ℵᵖᵒˢᵗ	omission	om	μου		ok
+isa	38:14	195	8	4	μου	38:14	12	μου	ℵᶜ·ᵇ	omission	om	μου		ok
 isa	38:14	195	8	5	οφθαλμοι	38:14	14	ὀφθαλμοὶ	ℵ*	addition	+	μου		ok
 isa	38:14	195	8	5	οφθαλμοι	38:14	14	ὀφθαλμοὶ	Γ	addition	+	μου		ok
 isa	38:14	195	8	5	οφθαλμοι	38:14	14	ὀφθαλμοὶ	ℵᶜ·ᵃ	remark			improb postea revoc	ok
@@ -7353,9 +7353,9 @@ isa	45:5	209	1	1	ο θεος	45:5	4-5	ὁ θεός,	Q	addition	pr		÷ (item 3, 5
 isa	45:6	209	1	1	ο θεος	45:6	18-19	ὁ θεός,	Q	addition	pr		÷ (item 3, 5, 6, 7, 11)	ok
 isa	45:7	209	1	1	ο θεος	45:7	16-17	ὁ θεὸς	Q	addition	pr		÷ (item 3, 5, 6, 7, 11)	ok
 isa	45:11	209	1	1	ο θεος	45:11	5-6	ὁ θεὸς	Q	addition	pr		÷ (item 3, 5, 6, 7, 11)	ok
-isa	45:1	209	1	2	ου				ℵ*	substitution		ουκ		ambiguous
-isa	45:1	209	1	2	ου				ℵˢᵃˡᵗᵉᵐ	agrees			κ ras	ambiguous
-isa	45:1	209	1	2	ου				ℵᶜ	agrees			κ ras	ambiguous
+isa	45:1	209	1	2	ου	45:1	10	οὗ	ℵ*	substitution		ουκ		ok
+isa	45:1	209	1	2	ου	45:1	10	οὗ	ℵˢᵃˡᵗᵉᵐ	agrees			κ ras	ok
+isa	45:1	209	1	2	ου	45:1	10	οὗ	ℵᶜ	agrees			κ ras	ok
 isa	45:1	209	1	3	{ἐκράτησα}	45:1	11	ἐκράτησα	A	substitution		εκρατησας		ok
 isa	45:1	209	1	4	δεξιας	45:1	13	δεξιᾶς	ℵᵈ·ᵃ	addition	+	αυτου		ok
 isa	45:1	209	1	4	δεξιας	45:1	13	δεξιᾶς	Γ	addition	+	αυτου		ok
@@ -7410,10 +7410,10 @@ isa	45:6	209	6	1	απ	45:6	4	ἀπ᾽	ℵ	substitution		απο		ok
 isa	45:6	209	6	1	απ	45:6	4	ἀπ᾽	A	substitution		απο		ok
 isa	45:6	209	6	1	απ	45:6	4	ἀπ᾽	Q	substitution		απο		ok
 isa	45:6	209	6	1	απ	45:6	4	ἀπ᾽	Γ	substitution		απο		ok
-isa	45:6	209	6	2	εστιν (ε|σιν ℵ*)				ℵᶜ	addition	+	ετι		ambiguous
-isa	45:6	209	6	2	εστιν (ε|σιν ℵ*)				Q	addition	+	ετι		ambiguous
-isa	45:6	209	6	2	εστιν (ε|σιν ℵ*)				Γ	addition	+	ετι		ambiguous
-isa	45:6	209	6	2	εστιν (ε|σιν ℵ*)				ℵ*	substitution		ε|σιν		ambiguous
+isa	45:6	209	6	2	εστιν (ε|σιν ℵ*)	45:6	13	ἔστιν	ℵᶜ	addition	+	ετι		ok
+isa	45:6	209	6	2	εστιν (ε|σιν ℵ*)	45:6	13	ἔστιν	Q	addition	+	ετι		ok
+isa	45:6	209	6	2	εστιν (ε|σιν ℵ*)	45:6	13	ἔστιν	Γ	addition	+	ετι		ok
+isa	45:6	209	6	2	εστιν (ε|σιν ℵ*)	45:6	13	ἔστιν	ℵ*	substitution		ε|σιν		ok
 isa	45:6	209	6	3	εγω	45:6	16	ἐγὼ	A	addition	pr	και οτι		ok
 isa	45:7	209	7	1	{ὁ 2°}	45:7	8	ὁ	Q	agrees		ο	2° sub ÷	ok
 isa	45:7	209	7	2	{πάντα ταῦτα}	45:7	20-21	πάντα ταῦτα.	A	transposition		ταυτα παντα		ok
@@ -7821,9 +7821,9 @@ isa	47:11	213	9	5	απωλια	47:11	31	ἀπωλία	Qᵃ	substitution		απω�
 isa	47:11	213	9	5	απωλια	47:11	31	ἀπωλία	ℵ*	substitution		απολιας		ok
 isa	47:11	213	9	5	απωλια	47:11	31	ἀπωλία	ℵ¹?	agrees		-λια		ok
 isa	47:11	213	9	5	απωλια	47:11	31	ἀπωλία	ℵᶜ·ᵃ	agrees		απωλια		ok
-isa	47:11	213	9	6	ου				ℵ	addition	+	μη		ambiguous
-isa	47:11	213	9	6	ου				A	addition	+	μη		ambiguous
-isa	47:11	213	9	6	ου				Q	addition	+	μη		ambiguous
+isa	47:11	213	9	6	ου	47:11	33	οὐ	ℵ	addition	+	μη		ok
+isa	47:11	213	9	6	ου	47:11	33	οὐ	A	addition	+	μη		ok
+isa	47:11	213	9	6	ου	47:11	33	οὐ	Q	addition	+	μη		ok
 isa	47:11	213	9	7	{γνώσῃ}	47:11	34	γνώσῃ.	ℵ	substitution		γνως		ok
 isa	47:11	213	9	7	{γνώσῃ}	47:11	34	γνώσῃ.	A	substitution		γνως		ok
 isa	47:11	213	9	7	{γνώσῃ}	47:11	34	γνώσῃ.	Q* ᵛⁱᵈ	substitution		εγνως		ok
@@ -8106,7 +8106,7 @@ isa	49:7	217	1	1	αυτον	49:7	26	αὐτόν,	Q	substitution		αυτω̄	sub 
 isa	49:7	217	1	2	{προσκυνήσουσιν}	49:7	31	προσκυνήσουσιν	ℵ	substitution		προσκυνησωσῑ		ok
 isa	49:7	217	1	3	αυτω	49:7	32	αὐτῷ	Q*	substitution		αυτον		ok
 isa	49:7	217	1	3	αυτω	49:7	32	αὐτῷ	Qᵐᵍ	agrees		αυτω		ok
-isa	49:7	217	1	4	Ισραηλ				Q	addition	pr	του		ambiguous
+isa	49:7	217	1	4	Ισραηλ	49:7	40	Ἰσραήλ,	Q	addition	pr	του		ok
 isa	49:8	217	2	1	σου	49:8	7	σου,	ℵ*	substitution		σοι		ok
 isa	49:8	217	2	1	σου	49:8	7	σου,	ℵᶜ·ᵃ ᵉᵗ ᵖᵒˢᵗᵉᵃ	agrees		σου		ok
 isa	49:8	217	2	2	και επλασα σε	49:8	14-16	καὶ ἔπλασά σε	ℵ	omission	om	και επλασα σε		ok
@@ -8427,9 +8427,9 @@ isa	51:7	220	9	1	{εἰδότες}	51:7	4	εἰδότες	A	substitution		ιδο
 isa	51:7	220	9	2	λαος	51:7	6	λαὸς	ℵ	addition	+	μου		ok
 isa	51:7	220	9	2	λαος	51:7	6	λαὸς	A	addition	+	μου		ok
 isa	51:7	220	9	2	λαος	51:7	6	λαὸς	Q	addition	+	μου		ok
-isa	51:7	221	1	1	μη				ℵ*	substitution		και		ambiguous
-isa	51:7	221	1	1	μη				ℵᶜ·ᵃ	agrees		μη		ambiguous
-isa	51:7	221	1	1	μη				ℵᶜ·ᵇ	agrees		μη		ambiguous
+isa	51:7	221	1	1	μη	51:7	15	μὴ	ℵ*	substitution		και		ok
+isa	51:7	221	1	1	μη	51:7	15	μὴ	ℵᶜ·ᵃ	agrees		μη		ok
+isa	51:7	221	1	1	μη	51:7	15	μὴ	ℵᶜ·ᵇ	agrees		μη		ok
 isa	51:7	221	1	2	{φαυλισμῷ}	51:7	21	φαυλισμῷ	Qᵃ	agrees		φαυλισμω		ok
 isa	51:7	221	1	2	{φαυλισμῷ}	51:7	21	φαυλισμῷ	Q*	remark		φ	de tantum superest	ok
 isa	51:8	221	2	1	ως 1°	51:8	1	ὡς	ℵᶜ·ᵃ	substitution		ωσπερ		ok
@@ -8487,7 +8487,7 @@ isa	51:13	221	7	1	θεον	51:13	3	θεὸν	Aᵃ	agrees		θ̅ν̅		ok
 isa	51:13	221	7	2	{θεμελιώσαντα τὴν γῆν}	51:13	12-14	θεμελιώσαντα τὴν γῆν·	Q	transposition		την γην θεμελιωσαντα		ok
 isa	51:13	221	7	3	{τὸ πρόσωπον}	51:13	21-22	τὸ πρόσωπον	ℵ	substitution		του προσωπου		ok
 isa	51:13	221	7	4	θυμου	51:13	24	θυμοῦ	ℵᶜ·ᵃ	addition	+	μου		ok
-isa	51:13	221	7	5	του θλιβ.				ℵ*	substitution		αυτου θλιβ.		ambiguous
+isa	51:13	221	7	5	του θλιβ.	51:13	25-26	τοῦ θλίβοντός	ℵ*	substitution		αυτου θλιβ.		ok
 isa	51:13	221	7	6	αραι σε	51:13	33-34	ἆραί σε·	A	substitution		αρεσαι σε		ok
 isa	51:13	221	7	6	αραι σε	51:13	33-34	ἆραί σε·	Γ	substitution		αρε|σαι	(? αρε σαι)	ok
 isa	51:16	221	8	1	σκιαν της χειρος	51:16	12-14	σκιὰν τῆς χειρός	ℵᶜ·ᵃ	substitution		σκεπην της χ.	(postea rurs σκιαν)	ok
@@ -8663,7 +8663,7 @@ isa	53:2	224	3	1	{ὡς παιδίον ἐναντίον αὐτοῦ}	53:2	2-5	
 isa	53:2	224	3	2	{εἶδος αὐτῷ}	53:2	13-14	εἶδος αὐτῷ	Q	transposition		αυτω ειδος		ok
 isa	53:2	224	3	3	{εἴδομεν}	53:2	18	εἴδομεν	A	substitution		ιδομεν		ok
 isa	53:2	224	3	3	{εἴδομεν}	53:2	18	εἴδομεν	Γ	substitution		ιδομεν		ok
-isa	53:2	224	3	4	ουδε				ℵ	substitution		ουτε		ambiguous
+isa	53:2	224	3	4	ουδε	53:2	24	οὐδὲ	ℵ	substitution		ουτε		ok
 isa	53:3	224	4	1	αλλα το ειδος	53:3	1-3	ἀλλὰ τὸ εἶδος	Γ	substitution		αλλ ειδος		ok
 isa	53:3	224	4	2	και 1°	53:3	6	καὶ	A	omission	om	και	1°	ok
 isa	53:3	224	4	2	και 1°	53:3	6	καὶ	Q	omission	om	και	1°	ok
@@ -8824,7 +8824,7 @@ isa	54:16	226	6	1	εκτισα 1°	54:16	3	ἔκτισά	Q	substitution		κτι�
 isa	54:16	226	6	2	ουχ ως	54:16	5-6	οὐχ ὡς	Q?	addition	pr		÷	ok
 isa	54:16	226	6	3	{χαλκεὺς}	54:16	7	χαλκεὺς	ℵ*	substitution		χαλκους		ok
 isa	54:16	226	6	3	{χαλκεὺς}	54:16	7	χαλκεὺς	ℵᶜ·ᵇ	agrees		-κευς		ok
-isa	54:16	226	6	4	εκτισα				ℵ	substitution		εκτικα		ambiguous
+isa	54:16	226	6	4	εκτισα	54:16	17	ἔκτισά	ℵ	substitution		εκτικα		ok
 isa	54:16	226	6	5	{ἀπώλειαν}	54:16	21	ἀπώλειαν	ℵ	substitution		απωλιαν		ok
 isa	54:17	226	7	1	σκευαστον	54:17	3	σκευαστὸν	ℵ*	substitution		τον		ok
 isa	54:17	226	7	1	σκευαστον	54:17	3	σκευαστὸν	ℵᶜ·ᵃ?	substitution		φθαρτον		ok
@@ -8965,8 +8965,8 @@ isa	56:4	228	3	2	εαν	56:4	7	ἐὰν	Q	substitution		αν		ok
 isa	56:4	228	3	3	σαββατα	56:4	10	σάββατά	ℵ*	substitution		προσταγματα		ok
 isa	56:4	228	3	3	σαββατα	56:4	10	σάββατά	ℵᶜ·ᵇ	agrees		σαββ.		ok
 isa	56:4	228	3	4	{διαθήκης}	56:4	20	διαθήκης	ℵ	substitution		διαθηκη		ok
-isa	56:5	228	4	1	δωσω				ℵ*	addition	pr	και		ambiguous
-isa	56:5	228	4	1	δωσω				ℵᶜ·ᵇ	agrees			om	ambiguous
+isa	56:5	228	4	1	δωσω	56:5	1	δώσω	ℵ*	addition	pr	και		ok
+isa	56:5	228	4	1	δωσω	56:5	1	δώσω	ℵᶜ·ᵇ	agrees			om	ok
 isa	56:5	228	4	2	κρειττω	56:5	14	κρείττω	ℵ*	substitution		κρισσων		ok
 isa	56:5	228	4	2	κρειττω	56:5	14	κρείττω	ℵᶜ·ᵃ	substitution		-σον		ok
 isa	56:5	228	4	2	κρειττω	56:5	14	κρείττω	ℵᶜ·ᵇ	substitution		-σον		ok
@@ -9580,8 +9580,8 @@ isa	60:19	236	4	4	σοι 2°	60:19	15	σοι	ℵ	substitution		σε		ok
 isa	60:19	236	4	5	{τὴν νύκτα}	60:19	16-17	τὴν νύκτα,	Q	agrees		τ. νυκτ.	sub ÷	ok
 isa	60:19	236	4	6	Κυριος	60:19	21	Κύριος	ℵ*	substitution		φ	incep	ok
 isa	60:19	236	4	6	Κυριος	60:19	21	Κύριος	ℵ¹	remark			improb iam	ok
-isa	60:19	236	4	7	φως				ℵ*	addition	pr	εις		ambiguous
-isa	60:19	236	4	7	φως				ℵ?	remark			improb postea ras	ambiguous
+isa	60:19	236	4	7	φως	60:19	22	φῶς	ℵ*	addition	pr	εις		ok
+isa	60:19	236	4	7	φως	60:19	22	φῶς	ℵ?	remark			improb postea ras	ok
 isa	60:20	236	5	1	δυσεται	60:20	3	δύσεται	B*	substitution		δυνησεται		ok
 isa	60:20	236	5	1	δυσεται	60:20	3	δύσεται	ℵ*	substitution		δυνησεται		ok
 isa	60:20	236	5	1	δυσεται	60:20	3	δύσεται	Bᵃᵇ	agrees		δυσ.		ok
@@ -9674,7 +9674,7 @@ isa	61:9	237	6	1	γνωσθησεται (γνωθ. B* γνωσθ. Bᵃᵇ)	61:9	
 isa	61:9	237	6	1	γνωσθησεται (γνωθ. B* γνωσθ. Bᵃᵇ)	61:9	2	γνωσθήσεται	ℵᶜ·ᵇ	agrees		-θησεται		ok
 isa	61:9	237	6	1	γνωσθησεται (γνωθ. B* γνωσθ. Bᵃᵇ)	61:9	2	γνωσθήσεται	B*	substitution		γνωθ.		ok
 isa	61:9	237	6	1	γνωσθησεται (γνωθ. B* γνωσθ. Bᵃᵇ)	61:9	2	γνωσθήσεται	Bᵃᵇ	agrees		γνωσθ.		ok
-isa	61:9	237	6	2	σπερμα				ℵ?	remark		σπερ	improb postea restit	ambiguous
+isa	61:9	237	6	2	σπερμα	61:9	7	σπέρμα	ℵ?	remark		σπερ	improb postea restit	ok
 isa	61:9	237	6	3	εκγονα	61:9	11	ἔκγονα	ℵ	substitution		εγγονα		ok
 isa	61:9	237	6	4	εν μεσω των λαων	61:9	13-16	ἐν μέσῳ τῶν λαῶν·	ℵ?	omission	om	εν μεσω των λαων	(postea repos)	ok
 isa	61:9	237	6	4	εν μεσω των λαων	61:9	13-16	ἐν μέσῳ τῶν λαῶν·	A	omission	om	εν μεσω των λαων		ok
@@ -10078,8 +10078,8 @@ isa	65:6	242	2	5	αποδωσω	65:6	9	ἀποδώσω	A	substitution		αποδ�
 isa	65:7	242	3	1	{ἀποδώσω}	65:7	21	ἀποδώσω	B*	substitution		αποδω		ok
 isa	65:7	242	3	1	{ἀποδώσω}	65:7	21	ἀποδώσω	Bᵃᵇ	agrees		-δωσω		ok
 isa	65:7	242	3	2	εις	65:7	25	εἰς	ℵ	substitution		επι		ok
-isa	65:8	242	4	1	ουτως (-τω ℵ)				Qᵐᵍ	addition	pr	οτι	※	ambiguous
-isa	65:8	242	4	1	ουτως (-τω ℵ)				ℵ	substitution		-τω		ambiguous
+isa	65:8	242	4	1	ουτως (-τω ℵ)	65:8	1	Οὕτως	Qᵐᵍ	addition	pr	οτι	※	ok
+isa	65:8	242	4	1	ουτως (-τω ℵ)	65:8	1	Οὕτως	ℵ	substitution		-τω		ok
 isa	65:8	242	4	2	{λυμήνῃ}	65:8	15	λυμήνῃ	ℵ*	substitution		λυμηνητε		ok
 isa	65:8	242	4	2	{λυμήνῃ}	65:8	15	λυμήνῃ	ℵᶜ·ᵇ	substitution		ται		ok
 isa	65:8	242	4	3	ευλογια	65:8	18	εὐλογία	ℵᶜ·ᵃ⁽ᵛⁱᵈ⁾	addition	+	κ̅υ̅	(rurs extinx)	ok
@@ -10147,8 +10147,8 @@ isa	65:15	243	1	2	μοι	65:15	18	μοι	Q¹ ⁽ᵛⁱᵈ⁾	agrees		μοι	sup 
 isa	65:15	243	1	3	καινον	65:15	21	καινόν,	ℵ*	substitution		εωνιον		ok
 isa	65:15	243	1	3	καινον	65:15	21	καινόν,	ℵᶜ·ᵃ	agrees		καιν.		ok
 isa	65:15	243	1	3	καινον	65:15	21	καινόν,	ℵᶜ·ᵇ	agrees		καιν.		ok
-isa	65:16	243	2	1	της γης				Q*	omission	om	γης		ambiguous
-isa	65:16	243	2	1	της γης				Qᵃ	agrees			superscr	ambiguous
+isa	65:16	243	2	1	της γης	65:16	4-5	τῆς γῆς·	Q*	omission	om	γης		ok
+isa	65:16	243	2	1	της γης	65:16	4-5	τῆς γῆς·	Qᵃ	agrees			superscr	ok
 isa	65:16	243	2	2	ευλογησουσιν	65:16	6	εὐλογήσουσιν	ℵ*	substitution		ελλογησουσιν		ok
 isa	65:16	243	2	2	ευλογησουσιν	65:16	6	εὐλογήσουσιν	ℵᶜ·ᵃ	agrees		ευλ.		ok
 isa	65:16	243	2	2	ευλογησουσιν	65:16	6	εὐλογήσουσιν	ℵᶜ·ᵇ	agrees		ευλ.		ok
@@ -10255,8 +10255,8 @@ isa	66:1	244	2	4	οικον	66:1	16	οἶκον	A¹ ᵐᵍ ⁽ᵛⁱᵈ⁾	agree
 isa	66:1	244	2	5	και 2°	66:1	19	καὶ	ℵ	substitution		η		ok
 isa	66:1	244	2	5	και 2°	66:1	19	καὶ	A	substitution		η		ok
 isa	66:1	244	2	6	ποιος	66:1	20	ποῖος	Qᵐᵍ	addition	+	ουτος	※	ok
-isa	66:2	244	3	1	ταυτα				ℵ*	addition	+	λεγει κ̅ς̅ και επι τινα επιβλεψω		ambiguous
-isa	66:2	244	3	1	ταυτα				ℵ¹ ᵉᵗ ᵖᵒˢᵗᵉᵃ	remark			improb	ambiguous
+isa	66:2	244	3	1	ταυτα	66:2	3	ταῦτα	ℵ*	addition	+	λεγει κ̅ς̅ και επι τινα επιβλεψω		ok
+isa	66:2	244	3	1	ταυτα	66:2	3	ταῦτα	ℵ¹ ᵉᵗ ᵖᵒˢᵗᵉᵃ	remark			improb	ok
 isa	66:2	244	3	2	εμα	66:2	10	ἐμὰ	ℵ*	substitution		αμα		ok
 isa	66:2	244	3	2	εμα	66:2	10	ἐμὰ	ℵᶜ·ᵃ	agrees		εμ.		ok
 isa	66:2	244	3	2	εμα	66:2	10	ἐμὰ	ℵᶜ·ᵇ	agrees		εμ.		ok

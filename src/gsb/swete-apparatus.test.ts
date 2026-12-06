@@ -107,6 +107,26 @@ describe("apparatusRows", () => {
     ]);
     expect(status).toHaveLength(7);
   });
+
+  it("places an ambiguous lemma between the notes on either side of it (#273)", () => {
+    // Gen 7:6: `ην]` after κατακλυσμος is the second ἦν; Deut 15:21's `η]`
+    // after `και εαν` stays ambiguous, ᾖ and ἢ both before μωμον πονηρον.
+    const f = parse(
+      "7:6 κατακλυσμος] + του υδατος A | ην] εγενετο A\n15:21 και εαν] εαν δε A | η] pr μη B* | μωμον πονηρον] μωμος πονηρος A\n"
+    );
+    const verses = new Map([
+      ["7:6", "Νῶε δὲ ἦν ἐτῶν ἑξακοσίων καὶ ὁ κατακλυσμὸς ἦν ἐπὶ τῆς γῆς."],
+      ["15:21", "καὶ ἐὰν ᾖ ἐν αὐτῷ μῶμος, χωλὸν ἢ τυφλόν, μῶμον πονηρόν, οὐ θύσεις αὐτὸ"],
+    ]);
+    const { rows } = apparatusRows("gen", [[43, f]], verses);
+    expect(rows.map((r) => [r[1], r[5], r[7], r[14]])).toEqual([
+      ["7:6", "κατακλυσμος", "8", "ok"],
+      ["7:6", "ην", "9", "ok"],
+      ["15:21", "και εαν", "1-2", "ok"],
+      ["15:21", "η", "", "ambiguous"],
+      ["15:21", "μωμον πονηρον", "10-11", "ok"],
+    ]);
+  });
 });
 
 describe("OCR measure", () => {

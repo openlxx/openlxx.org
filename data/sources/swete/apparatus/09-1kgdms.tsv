@@ -8,7 +8,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	1:1	577	1	5	υιου Θοκε	1:1	17-18	υἱοῦ Θόκε	B?	substitution		υ̅ι̅υ̅ Θο	sup ras in mg	ok
 1kgdms	1:1	577	1	5	υιου Θοκε	1:1	17-18	υἱοῦ Θόκε	A	substitution		υιου Θοου		ok
 1kgdms	1:1	577	1	6	εν Νασειβ	1:1	19-20	ἐν Νασεὶβ	A	substitution		υιου Σουπ		ok
-1kgdms	1:1	577	1	7	Εφραιμ				A	substitution		Εφραθαιος		ambiguous
+1kgdms	1:1	577	1	7	Εφραιμ	1:1	21	Ἐφράιμ.	A	substitution		Εφραθαιος		ok
 1kgdms	1:2	577	2	1	και τη Αννα	1:2	19-21	καὶ τῇ Ἅννᾳ	A	substitution		τη δε Αννα		ok
 1kgdms	1:3	577	3	1	ο ανθρ.	1:3	3-4	ὁ ἄνθρωπος	A	addition	+	εκεινος		ok
 1kgdms	1:3	577	3	2	{ἐξ ἡμερῶν εἰς ἡμέρας ἐκ πόλεως αὐτοῦ ἐξ Ἁρμαθάιμ}	1:3	5-13	ἐξ ἡμερῶν εἰς ἡμέρας ἐκ πόλεως αὐτοῦ ἐξ Ἁρμαθάιμ	A	substitution		εκ π. αυτου εξ Αρμαθεμ εξ ημ. εις ημερας	(sic)	ok
@@ -1009,7 +1009,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	19:17	617	4	1	τη Μελχολ	19:17	4-5	τῇ Μελχόλ	B?	agrees		η	sup ras	ok
 1kgdms	19:17	617	4	2	{ἐξαπέστειλας}	19:17	12	ἐξαπέστειλας	A	substitution		εξαπεστειλες		ok
 1kgdms	19:17	617	4	3	{Μελχὸλ 2°}	19:17	20	Μελχὸλ	A	substitution		Μολχολ		ok
-1kgdms	19:17	617	4	4	ειπεν				A	addition	+	προς με		ambiguous
+1kgdms	19:17	617	4	4	ειπεν	19:17	24	εἶπεν	A	addition	+	προς με		ok
 1kgdms	19:17	617	4	5	θανατωσω σε	19:17	30-31	θανατώσω σε.	A	substitution		θανατω σαι·		ok
 1kgdms	19:18	617	5	1	διεσωθη	19:18	5	διεσώθη,	A	substitution		εσωθη		ok
 1kgdms	19:18	617	5	2	{ἀπαγγέλλει}	19:18	13	ἀπαγγέλλει	A	substitution		απαγγελει		ok
@@ -1122,7 +1122,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	20:36	620	9	2	{ἠκόντιζε}	20:36	20	ἠκόντιζε	A	substitution		ηκοντιζεν		ok
 1kgdms	20:36	620	9	3	{σχίζῃ}	20:36	22	σχίζῃ,	A	substitution		σχιζει		ok
 1kgdms	20:37	620	10	1	{ἠκόντιζεν}	20:37	11	ἠκόντιζεν	A	substitution		ηκοντισεν		ok
-1kgdms	20:38	620	11	1	και ανεβοησεν Ιωναθαν				A	omission	om	και ανεβοησεν Ιωναθαν		ambiguous
+1kgdms	20:38	620	11	1	και ανεβοησεν Ιωναθαν	20:37	13-15	καὶ ἀνεβόησεν Ἰωναθὰν	A	omission	om	και ανεβοησεν Ιωναθαν		ok
 1kgdms	20:38	620	11	2	ανεβοησεν 2°	20:38	2	ἀνεβόησεν	A	substitution		εβοησεν		ok
 1kgdms	20:38	620	11	3	{ἀνέλεξε}	20:38	15	ἀνέλεξε	A	substitution		ανελεξεν		ok
 1kgdms	20:38	620	11	4	σχιζας	20:38	20	σχίζας	Bᵃᵇ ᵐᵍ	addition	+	και ηνεγκεν τας σχιζας		ok
@@ -1344,7 +1344,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	24:9	627	7	5	εκυψεν	24:8	25	ἔκυψεν	A	substitution		εκρυψεν		ok
 1kgdms	24:11	627	8	1	{ἑοράκασιν}	24:10	6	ἑοράκασιν	Bᵃᵇ	substitution		εωρακασιν		ok
 1kgdms	24:11	627	8	2	{Κύριος σήμερον}	24:10	13-14	Κύριος σήμερον	A	transposition		σημερον κ̅ς̅		ok
-1kgdms	24:11	627	8	3	χειρα				A	substitution		χειρας		ambiguous
+1kgdms	24:11	627	8	3	χειρα	24:10	16	χεῖρά	A	substitution		χειρας		ok
 1kgdms	24:11	627	8	4	{ἠβουλήθην}	24:10	23	ἠβουλήθην	A	substitution		εβουληθην		ok
 1kgdms	24:11	627	8	5	χριστος Κυριου	24:10	39-40	χριστὸς Κυρίου	A	substitution		χρηστος κ̅ς̅		ok
 1kgdms	24:11	627	8	6	ουτος	24:10	41	οὗτός	A	omission	om	ουτος		ok
@@ -1435,7 +1435,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	25:32	631	5	2	μου	25:32	16	μου.	A	substitution		εμοι		ok
 1kgdms	25:34	631	6	1	απαντησιν μοι	25:34	22-23	ἀπάντησίν μοι,	A	substitution		απαντην μου		ok
 1kgdms	25:35	631	7	1	χειρος	25:35	5	χειρὸς	A	addition	pr	της		ok
-1kgdms	25:36	631	8	1	αυτω				A	omission	om	αυτω		ambiguous
+1kgdms	25:36	631	8	1	αυτω	25:36	8	αὐτῷ	A	omission	om	αυτω		ok
 1kgdms	25:36	631	8	2	βασιλεως	25:36	10	βασιλέως	Bᵃᵇ⁽ᵐᵍ⁾	addition	pr	εν οικω αυτου ως ποτος		ok
 1kgdms	25:36	631	8	2	βασιλεως	25:36	10	βασιλέως	A	addition	pr	εν τω οικω αυτου ως ποτος του		ok
 1kgdms	25:37	631	9	1	ως 1°	25:37	4	ὡς	A	substitution		εως		ok
@@ -1621,12 +1621,12 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	29:4	637	8	2	{οὐχὶ}	29:4	45	οὐχὶ	A	substitution		ουχει		ok
 1kgdms	29:6	638	1	1	κατα σου	29:6	36-37	κατὰ σοῦ	A	substitution		εν σοι		ok
 1kgdms	29:6	638	1	2	σημερον ημερας	29:6	47-48	σήμερον ἡμέρας,	A	substitution		ημερας της σημ.		ok
-1kgdms	29:6	638	1	3	αγαθος				A	addition	pr	ουκ		ambiguous
+1kgdms	29:6	638	1	3	αγαθος	29:6	54	ἀγαθὸς	A	addition	pr	ουκ		ok
 1kgdms	29:7	638	2	1	{ἀνάστρεφε}	29:7	3	ἀνάστρεφε	A	substitution		αναστραφε		ok
 1kgdms	29:9	638	3	1	προς Δαυειδ	29:9	4-5	πρὸς Δαυείδ	A	addition	pr	και ειπεν		ok
 1kgdms	29:9	638	3	2	μου	29:9	12	μου,	A	addition	+	καθως αγγελος θῡ		ok
 1kgdms	29:10	638	4	1	{πρωὶ}	29:10	5	πρωὶ	A¹	substitution		πρωει	(sic) sup ras	ok
-1kgdms	29:10	638	4	2	συ				A	omission	om	συ		ambiguous
+1kgdms	29:10	638	4	2	συ	29:10	6	σὺ	A	omission	om	συ		ok
 1kgdms	29:10	638	4	3	{πορεύεσθε}	29:10	18	πορεύεσθε	A	substitution		πορευεσθαι		ok
 1kgdms	29:10	638	4	4	εκει	29:10	25	ἐκεῖ·	A	omission	om	εκει		ok
 1kgdms	29:10	638	4	5	εν καρδια σου	29:10	31-33	ἐν καρδίᾳ σου,	A	omission	om	εν καρδια σου		ok
@@ -1733,7 +1733,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1kgdms	31:12	642	1	1	{ὅλην}	31:12	8	ὅλην	A¹	agrees		ν	superscr	ok
 1kgdms	31:12	642	1	2	Βαιθσαμ	31:12	25	Βαιθσάμ,	A	substitution		Βηθσαν		ok
 1kgdms	31:12	642	1	3	εις	31:12	29	εἰς	A	omission	om	εις		ok
-1kgdms	31:12	642	1	4	αυτους				A	substitution		αυτου		ambiguous
+1kgdms	31:12	642	1	4	αυτους	31:12	33	αὐτοὺς	A	substitution		αυτου		ok
 1kgdms	31:13	642	2	1	και εγενετο ... ημερας δυο	31:13	17-35	καὶ ἐγένετο μετὰ τὸ ἀποθανεῖν Σαούλ, καὶ Δαυεὶδ ἀνέστρεψεν τύπτων τὸν Ἀμαλήκ· καὶ ἐκάθισεν Δαυεὶδ ἐν Σεκελὰκ ἡμέρας δύο.	A	omission	om	και εγενετο ... ημερας δυο		ok
 1kgdms	subscr	642	3	1					B	substitution		βασιλειων α		title
 1kgdms	subscr	642	3	1					A	substitution		βασιλειων α		title

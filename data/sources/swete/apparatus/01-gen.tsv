@@ -239,7 +239,7 @@ gen	7:4	42	11	1	{πᾶν τὸ ἀνάστεμα ὃ}	7:4	18-21	πᾶν τὸ �
 gen	7:4	43	1	1	της γης	7:4	25-26	τῆς γῆς.	D	addition	pr	πασης		ok
 gen	7:4	43	1	1	της γης	7:4	25-26	τῆς γῆς.	E	addition	pr	πασης		ok
 gen	7:6	43	2	1	κατακλυσμος	7:6	8	κατακλυσμὸς	E	addition	+	του υδατος		ok
-gen	7:6	43	2	2	ην				E	substitution		εγενετο		ambiguous
+gen	7:6	43	2	2	ην	7:6	9	ἦν	E	substitution		εγενετο		ok
 gen	7:7	43	3	1	οι υιοι	7:7	5-6	οἱ υἱοὶ	E	omission	om	οι		ok
 gen	7:7	43	3	2	{κατακλυσμοῦ}	7:7	27	κατακλυσμοῦ.	A	remark			post κατακλυσμου ras 12 litt	ok
 gen	7:8	43	4	1	{καὶ ἀπὸ τῶν πετεινῶν ... μὴ καθαρῶν}	7:8	1-17	καὶ ἀπὸ τῶν πετεινῶν καὶ ἀπὸ τῶν κτηνῶν τῶν καθαρῶν καὶ ἀπὸ τῶν κτηνῶν τῶν μὴ καθαρῶν	Aᵃ	agrees		και απο των πετεινων ... μη καθ.	sup ras circ 100 litt	ok
@@ -1477,9 +1477,9 @@ gen	27:26	79	13	2	{φίλησόν με, τέκνον}	27:26	11-13	φίλησόν
 gen	27:27	80	1	1	πληρους	27:27	25	πλήρους	𝐷	substitution		πληρης		ok
 gen	27:27	80	1	1	πληρους	27:27	25	πλήρους	E	substitution		πληρης		ok
 gen	27:27	80	1	1	πληρους	27:27	25	πλήρους	D	substitution		πλη..ς		ok
-gen	27:27	80	1	2	ηυλογησεν				A	agrees				ambiguous
-gen	27:27	80	1	2	ηυλογησεν				𝐷	agrees				ambiguous
-gen	27:27	80	1	2	ηυλογησεν				E	substitution		ευλογησεν		ambiguous
+gen	27:27	80	1	2	ηυλογησεν	27:27	27	ηὐλόγησεν	A	agrees				ok
+gen	27:27	80	1	2	ηυλογησεν	27:27	27	ηὐλόγησεν	𝐷	agrees				ok
+gen	27:27	80	1	2	ηυλογησεν	27:27	27	ηὐλόγησεν	E	substitution		ευλογησεν		ok
 gen	27:28	80	2	1	ανωθεν	27:28	11	ἄνωθεν,	D	omission	om	ανωθεν		ok
 gen	27:28	80	2	1	ανωθεν	27:28	11	ἄνωθεν,	E	omission	om	ανωθεν		ok
 gen	27:29	80	3	1	προσκυνησουσιν 1°	27:29	6	προσκυνήσουσίν	D	substitution		προσκυνησατωσαν		ok
@@ -1848,7 +1848,7 @@ gen	30:42	88	8	2	{τοῦ Λαβάν}	30:42	12-13	τοῦ Λαβάν,	E	substitu
 gen	30:42	88	8	3	{τοῦ Ἰακώβ}	30:42	17-18	τοῦ Ἰακώβ.	E	substitution		τω Ιακωβ		ok
 gen	30:43	88	9	1	και 3°	30:43	12	καὶ	E	omission	om	και	3°	ok
 gen	31:1	88	10	1	τα 2°	31:1	13	τὰ	E	omission	om	τα	2°	ok
-gen	31:1	88	10	2	π̅ρ̅ς̅				Aᵈ	agrees		π	rescr	ambiguous
+gen	31:1	88	10	2	π̅ρ̅ς̅	31:1	15	πατρὸς	Aᵈ	agrees		π	rescr	ok
 gen	31:1	88	10	3	{ἐκ τῶν}	31:1	18-19	ἐκ τῶν	Aᵃ	agrees		εκ των	sup ras	ok
 gen	31:1	88	10	3	{ἐκ τῶν}	31:1	18-19	ἐκ τῶν	E	omission	om	των		ok
 gen	31:1	88	10	4	πεποιηκεν	31:1	23	πεποίηκεν	E	substitution		εποιησεν		ok
@@ -2023,8 +2023,8 @@ gen	31:47	92	4	3	μαρτυς	31:47	6	μάρτυς,	E	substitution		μαρτυρ
 gen	31:47	92	4	4	αυτον 2°	31:47	10	αὐτόν	E	substitution		το ονομα αυτου		ok
 gen	31:47	92	4	5	μαρτυρει	31:47	12	μαρτυρεῖ.	𝐷ˢⁱˡ	substitution		μαρτυς		ok
 gen	31:47	92	4	5	μαρτυρει	31:47	12	μαρτυρεῖ.	E	substitution		μαρτυς		ok
-gen	31:48	92	5	1	αυτη				𝐷ˢⁱˡ	omission	om	αυτη		ambiguous
-gen	31:48	92	5	1	αυτη				E	omission	om	αυτη		ambiguous
+gen	31:48	92	5	1	αυτη	31:51	13	αὕτη	𝐷ˢⁱˡ	omission	om	αυτη		ok
+gen	31:48	92	5	1	αυτη	31:51	13	αὕτη	E	omission	om	αυτη		ok
 gen	31:48	92	5	2	{ἔστησα}	31:51	15	ἔστησα	E	substitution		εστησας		ok
 gen	31:48	92	5	3	εμου και σου	31:51	18-20	ἐμοῦ καὶ σοῦ·	Aᵇ	agrees		μου και σου	sup ras	ok
 gen	31:48	92	5	4	αυτου	31:48b	6	αὐτοῦ	𝐷ˢⁱˡ	omission	om			ok
@@ -2364,7 +2364,7 @@ gen	36:8	100	14	1	ωκησεν δε	36:8	1-2	ᾤκησεν δὲ	𝐷ˢⁱˡ	agr
 gen	36:8	100	14	1	ωκησεν δε	36:8	1-2	ᾤκησεν δὲ	E	substitution		και κατωκησεν		ok
 gen	36:9	100	15	1	πατρος	36:9	6	πατρὸς	E	addition	pr	του		ok
 gen	36:10	100	16	1	{Ἐλιφάς}	36:10	8	Ἐλιφάς,	E	substitution		Ελιφαζ		ok
-gen	36:10	100	16	2	υιος				E	addition	pr	ο		ambiguous
+gen	36:10	100	16	2	υιος	36:10	9	υἱὸς	E	addition	pr	ο		ok
 gen	36:10	100	16	3	Αδα	36:10	10	Ἀδὰ	D	substitution		Αδας		ok
 gen	36:10	100	16	3	Αδα	36:10	10	Ἀδὰ	E	substitution		Αδας		ok
 gen	36:10	100	16	4	Βασεμμαθ	36:10	16	Βασεμμὰθ	A	agrees				ok
@@ -3000,7 +3000,7 @@ gen	41:48	114	3	1	η	41:48	12	ἡ	D	omission	om	η		ok
 gen	41:48	114	3	1	η	41:48	12	ἡ	𝐷ˢⁱˡ	agrees			contra	ok
 gen	41:48	114	3	2	{εὐθηνία}	41:48	13	εὐθηνία	A	substitution		ευθηνεια		ok
 gen	41:48	114	3	3	{Αἰγύπτου}	41:48	16	Αἰγύπτου,	E	substitution		Αιγυπτω		ok
-gen	41:48	114	3	4	εθηκεν				E	substitution		εθετο		ambiguous
+gen	41:48	114	3	4	εθηκεν	41:48	18	ἔθηκεν	E	substitution		εθετο		ok
 gen	41:48	114	3	5	εν ταις πολεσιν	41:48	21-23	ἐν ταῖς πόλεσιν·	E	substitution		εις τας πολεις		ok
 gen	41:48	114	3	6	Ων	41:48	32	Ὢν	𝐷ˢⁱˡ	omission	om	Ων		ok
 gen	41:48	114	3	6	Ων	41:48	32	Ὢν	E	omission	om	Ων		ok
@@ -3567,7 +3567,7 @@ gen	47:8	126	10	1	της ζωης	47:8	9-10	τῆς ζωῆς	A	omission	om	τη
 gen	47:9	126	11	1	αφικοντο	47:9	30	ἀφίκοντο	A	substitution		αφεικετο		ok
 gen	47:9	126	11	1	αφικοντο	47:9	30	ἀφίκοντο	𝐷	substitution		αφεικοντο		ok
 gen	47:9	126	11	2	της ζωης 3°	47:9	36-37	τῆς ζωῆς	𝐷	substitution		των ετων		ok
-gen	47:9	126	11	3	ημερας (ας ημ. ?)				𝐷	substitution		ημεραι ας		ambiguous
+gen	47:9	126	11	3	ημερας (ας ημ. ?)	47:9	42	ἡμέρας	𝐷	substitution		ημεραι ας		ok
 gen	47:11	126	12	1	{κατῴκισεν}	47:11	2	κατῴκισεν	A	substitution		κατωκησεν		ok
 gen	47:11	126	12	2	τον πατερα	47:11	4-5	τὸν πατέρα	𝐷ˢⁱˡ	addition	+	αυτου		ok
 gen	47:11	126	12	3	Αιγυπτου	47:11	16	Αἰγύπτου,	A	substitution		Αιγυπτω		ok
@@ -3610,13 +3610,13 @@ gen	47:18	127	7	6	υπολειπεται	47:18	43	ὑπολείπεται	B	subs
 gen	47:18	127	7	6	υπολειπεται	47:18	43	ὑπολείπεται	𝐷ˢⁱˡ	substitution		υπολελειπται		ok
 gen	47:18	127	7	6	υπολειπεται	47:18	43	ὑπολείπεται	F	substitution		υπολελειπται		ok
 gen	47:18	127	7	7	ημιν	47:18	44	ἡμῖν	A	omission	om	ημιν		ok
-gen	47:18	127	7	8	του κυριου				A	addition	+	ημων		ambiguous
-gen	47:18	127	7	8	του κυριου				𝐷ˢⁱˡ	addition	+	ημων		ambiguous
-gen	47:18	127	7	8	του κυριου				F	addition	+	ημων		ambiguous
-gen	47:19	127	8	1	ινα				Bᵃᵇ	addition	+	ουν		ambiguous
-gen	47:19	127	8	1	ινα				A	addition	+	ουν		ambiguous
-gen	47:19	127	8	1	ινα				𝐷ˢⁱˡ	addition	+	ουν		ambiguous
-gen	47:19	127	8	1	ινα				F	addition	+	ουν		ambiguous
+gen	47:18	127	7	8	του κυριου	47:18	46-47	τοῦ κυρίου	A	addition	+	ημων		ok
+gen	47:18	127	7	8	του κυριου	47:18	46-47	τοῦ κυρίου	𝐷ˢⁱˡ	addition	+	ημων		ok
+gen	47:18	127	7	8	του κυριου	47:18	46-47	τοῦ κυρίου	F	addition	+	ημων		ok
+gen	47:19	127	8	1	ινα	47:19	1	ἵνα	Bᵃᵇ	addition	+	ουν		ok
+gen	47:19	127	8	1	ινα	47:19	1	ἵνα	A	addition	+	ουν		ok
+gen	47:19	127	8	1	ινα	47:19	1	ἵνα	𝐷ˢⁱˡ	addition	+	ουν		ok
+gen	47:19	127	8	1	ινα	47:19	1	ἵνα	F	addition	+	ουν		ok
 gen	47:19	127	8	2	ερημωθη	47:19	9	ἐρημωθῇ,	A	substitution		ερημωθησεται		ok
 gen	47:19	127	8	2	ερημωθη	47:19	9	ἐρημωθῇ,	𝐷	substitution		ερημωθησεται		ok
 gen	47:19	127	8	2	ερημωθη	47:19	9	ἐρημωθῇ,	F	substitution		ερημωθησεται		ok

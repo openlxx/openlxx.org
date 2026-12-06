@@ -895,8 +895,8 @@ ezek	12:25	429	5	5	Κυριος 2°	12:25	29	Κύριος.	A	addition	pr	αδω�
 ezek	12:25	429	5	5	Κυριος 2°	12:25	29	Κύριος.	Q	addition	pr	αδωναι		ok
 ezek	12:27	429	6	1	οικος	12:27	4	οἶκος	A	addition	pr	ο		ok
 ezek	12:27	429	6	1	οικος	12:27	4	οἶκος	Q	addition	pr	ο		ok
-ezek	12:28	429	7	1	Κυριος				A	addition	pr	αδωναι		ambiguous
-ezek	12:28	429	7	1	Κυριος				Q	addition	pr	αδωναι		ambiguous
+ezek	12:28	429	7	1	Κυριος	12:28	8	Κύριος	A	addition	pr	αδωναι		ok
+ezek	12:28	429	7	1	Κυριος	12:28	8	Κύριος	Q	addition	pr	αδωναι		ok
 ezek	12:28	429	7	2	λαλησω 1°	12:28	19	λαλήσω·	A	addition	+	οτι		ok
 ezek	12:28	429	7	3	λαλησω 2°	12:28	20	λαλήσω	A	addition	+	λογον		ok
 ezek	12:28	429	7	3	λαλησω 2°	12:28	20	λαλήσω	Q	addition	+	λογον		ok
@@ -1261,7 +1261,7 @@ ezek	16:27	436	9	4	παραδωσω	16:27	15	παραδώσω	A	addition	+	σε	
 ezek	16:27	436	9	4	παραδωσω	16:27	15	παραδώσω	Q	addition	+	σε		ok
 ezek	16:27	436	9	4	παραδωσω	16:27	15	παραδώσω	Γ	addition	+	σε		ok
 ezek	16:27	436	9	5	ησεβησας	16:27	29	ἠσέβησας	A	substitution		εξεπορνευσας		ok
-ezek	16:28	436	10	1	εξεπορνευσας				A	substitution		ησεβησας		ambiguous
+ezek	16:28	436	10	1	εξεπορνευσας	16:28	2	ἐξεπόρνευσας	A	substitution		ησεβησας		ok
 ezek	16:28	436	10	2	τας θυγατερας	16:28	4-5	τὰς θυγατέρας	Q	substitution		τους υιους		ok
 ezek	16:28	436	10	3	Ασσουρ	16:28	6	Ἀσσούρ,	A	substitution		Σουρ		ok
 ezek	16:28	436	10	4	και 3°	16:28	11	καὶ	A	omission	om	και	3°	ok
@@ -1300,7 +1300,7 @@ ezek	16:33	437	3	3	και συ δεδωκας μισθωματα	16:33	7-10	κα
 ezek	16:33	437	3	4	{πορνίᾳ}	16:33	25	πορνίᾳ	Bᵃᵇ	substitution		πορνεια		ok
 ezek	16:33	437	3	4	{πορνίᾳ}	16:33	25	πορνίᾳ	A	substitution		πορνεια		ok
 ezek	16:33	437	3	4	{πορνίᾳ}	16:33	25	πορνίᾳ	Q	substitution		πορνεια		ok
-ezek	16:34	437	4	1	εγενετο				Q*	remark		το	bis scr	ambiguous
+ezek	16:34	437	4	1	εγενετο	16:34	2	ἐγένετο	Q*	remark		το	bis scr	ok
 ezek	16:34	437	4	2	εν 1°	16:34	3	ἐν	A	omission	om	εν	1°	ok
 ezek	16:34	437	4	2	εν 1°	16:34	3	ἐν	Q	omission	om	εν	1°	ok
 ezek	16:34	437	4	3	διεστραμμενον	16:34	5	διεστραμμένον	A	substitution		εξεστραμμενον		ok
@@ -1728,7 +1728,7 @@ ezek	20:8	446	4	4	{ἐγκατέλειπον}	20:8	22	ἐγκατέλειπον.
 ezek	20:8	446	4	4	{ἐγκατέλειπον}	20:8	22	ἐγκατέλειπον.	Qᵃ	substitution		εγκατελιπον		ok
 ezek	20:8	446	4	5	ειπα	20:8	24	εἶπα	A	substitution		ειπον		ok
 ezek	20:8	446	4	6	οργην	20:8	34	ὀργήν	A	addition	pr	την		ok
-ezek	20:8	446	4	7	Αιγυπτου				Bᵃᵇ	agrees		Αι	sup ras	ambiguous
+ezek	20:8	446	4	7	Αιγυπτου	20:8	41	Αἰγύπτου.	Bᵃᵇ	agrees		Αι	sup ras	ok
 ezek	20:9	446	5	1	εποιησα	20:9	2	ἐποίησα	Bᶜ ᵛⁱᵈ	addition	pr	ουκ		ok
 ezek	20:10	446	6	1	και	20:10	1	καὶ	A	addition	pr	και εξηγαγον αυτους εκ γης Αιγυπτου		ok
 ezek	20:10	446	6	1	και	20:10	1	καὶ	Q	addition	pr	και εξηγαγον αυτους εκ γης Αιγυπτου		ok
@@ -1930,7 +1930,7 @@ ezek	21:20	451	6	2	χειρ	21:19	21	χεὶρ	Qᵇ?	substitution		χειρα		o
 ezek	21:20	451	6	2	χειρ	21:19	21	χεὶρ	A	addition	+	ετοιμασουσιν		ok
 ezek	21:20	451	6	2	χειρ	21:19	21	χεὶρ	Qᵐᵍ	addition	+	ετοιμασουσιν		ok
 ezek	21:20	451	6	3	εν αρχη	21:19	22-23	ἐν ἀρχῇ	A	substitution		επ αρχης		ok
-ezek	21:20	451	6	4	οδου				Qᵐᵍ	addition	+	εκαστης		ambiguous
+ezek	21:20	451	6	4	οδου	21:19	24	ὁδοῦ	Qᵐᵍ	addition	+	εκαστης		ok
 ezek	21:20	451	6	5	πολεως	21:19	25	πόλεως,	Qᵐᵍ	addition	+	κεντουσαν		ok
 ezek	21:20	451	6	6	διαταξεις	21:20	2	διατάξεις	Qᵐᵍ	addition	+	ϗ συ ετοιμασον ϗ διαταξον οδον		ok
 ezek	21:20	451	6	7	Ραββαθ	21:20	7	Ῥαββὰθ	Bᶜ ⁽ᵐᵍ⁾	remark		πλιθυμω	adnot	ok
@@ -2780,7 +2780,7 @@ ezek	27:22	466	8	2	Ραμα	27:22	4	Ῥαμά,	Q	substitution		Ραγμα		ok
 ezek	27:22	466	8	3	χρηστων	27:22	13	χρηστῶν,	A	substitution		εκλεκτων		ok
 ezek	27:22	466	8	3	χρηστων	27:22	13	χρηστῶν,	Qᵐᵍ	substitution		τιμιω̄|		ok
 ezek	27:22	466	8	4	χρυσιον	27:22	15	χρυσίον	Q	substitution		χρυσον		ok
-ezek	27:22	466	8	5	σου				B* ᵛⁱᵈ	substitution		σοι		ambiguous
+ezek	27:22	466	8	5	σου	27:22	19	σου.	B* ᵛⁱᵈ	substitution		σοι		ok
 ezek	27:23	466	9	1	Χαρρα και Χαναα	27:23	1-3	Χαρρὰ καὶ Χανάα,	A	substitution		Χαρραν κ. Χανααν κ. Δαιδαν		ok
 ezek	27:23	466	9	1	Χαρρα και Χαναα	27:23	1-3	Χαρρὰ καὶ Χανάα,	Q	substitution		Χαρρα κ. Χανααν κ. Δαιδαν	(et sub ※)	ok
 ezek	27:23	466	9	1	Χαρρα και Χαναα	27:23	1-3	Χαρρὰ καὶ Χανάα,	Qᵃ	substitution		-ρραν		ok
@@ -3041,7 +3041,7 @@ ezek	29:12	471	2	4	{τεσσεράκοντα}	29:12	20	τεσσεράκοντα	
 ezek	29:13	471	2	4	{τεσσεράκοντα}	29:13	5	τεσσεράκοντα	Bᵇ	substitution		τεσσαρακοντα	: item 12, 13	ok
 ezek	29:12	471	3	1	απωλειαν	29:12	6	ἀπώλειαν	A	addition	pr	εις		ok
 ezek	29:12	471	3	2	γης ηρημωμενης	29:12	9-10	γῆς ἠρημωμένης,	A	substitution		της ερημου		ok
-ezek	29:12	471	3	3	αυτης				A	substitution		αυτων		ambiguous
+ezek	29:12	471	3	3	αυτης	29:12	14	αὐτῆς	A	substitution		αυτων		ok
 ezek	29:12	471	3	4	τεσσερακοντα ετη	29:12	20-21	τεσσεράκοντα ἔτη.	A	substitution		αφανισμος εσται		ok
 ezek	29:12	471	3	5	Αιγυπτον	29:12	24	Αἴγυπτον	Q	addition	pr	τη̄|	(sub ※)	ok
 ezek	29:12	471	3	6	{ἔθνεσιν}	29:12	27	ἔθνεσιν,	Bᵇ	substitution		εθνεσι		ok
@@ -4150,7 +4150,7 @@ ezek	39:7	494	5	6	εν 2°	39:7	31	ἐν	A	omission	om	εν	2°	ok
 ezek	39:7	494	5	6	εν 2°	39:7	31	ἐν	Γ	remark			?	ok
 ezek	39:8	494	6	1	εσται	39:8	6	ἔσται,	Γᵛⁱᵈ	substitution		[εσ]τι[ν]		ok
 ezek	39:8	494	6	2	Κυριος	39:8	9	Κύριος·	A	addition	+	ο θ̅ς̅		ok
-ezek	39:9	494	7	1	καυσουσιν				Γ	substitution		εκκαυσουσιν		ambiguous
+ezek	39:9	494	7	1	καυσουσιν	39:9	9	καύσουσιν	Γ	substitution		εκκαυσουσιν		ok
 ezek	39:9	494	7	2	πελταις	39:9	13	πέλταις	Q?	addition	pr		÷	ok
 ezek	39:10	494	8	1	{κόψουσιν}	39:10	11	κόψουσιν	A	substitution		κοψωσιν		ok
 ezek	39:10	494	8	1	{κόψουσιν}	39:10	11	κόψουσιν	Q	substitution		κοψωσιν		ok
@@ -4258,8 +4258,8 @@ ezek	40:6	496	8	1	και 2°	40:6	13	καὶ	Aᵃ	agrees		α	sup ras	ok
 ezek	40:6	496	8	2	διεμετρησεν	40:6	14	διεμέτρησεν	A	addition	+	το θεε εξ ενθεν και εξ ενθεν και		ok
 ezek	40:6	496	8	2	διεμετρησεν	40:6	14	διεμέτρησεν	Q	addition	+	το θεε εξ και εξ	(θε Q*ᵛⁱᵈ)	ok
 ezek	40:6	496	8	2	διεμετρησεν	40:6	14	διεμέτρησεν	Γ	addition	+	το θεε εξ εξ		ok
-ezek	40:7	496	9	1	και ισον				B*	substitution		καισον		ambiguous
-ezek	40:7	496	9	1	και ισον				Bᵃᵇ	agrees		και ισ.		ambiguous
+ezek	40:7	496	9	1	και ισον	40:7	9-10	καὶ ἴσον	B*	substitution		καισον		ok
+ezek	40:7	496	9	1	και ισον	40:7	9-10	καὶ ἴσον	Bᵃᵇ	agrees		και ισ.		ok
 ezek	40:7	496	9	2	αιλαμ 1°	40:7	17	αἰλὰμ	A	substitution		ελαμ		ok
 ezek	40:7	496	9	3	θαιηλαθα	40:7	21	θαιηλαθὰ	A	substitution		θεε		ok
 ezek	40:7	496	9	3	θαιηλαθα	40:7	21	θαιηλαθὰ	Q	substitution		θεηλαθα		ok
@@ -4445,7 +4445,7 @@ ezek	40:39	499	11	1	οπως	40:39	1	ὅπως	Q	addition	pr	δυο τραπεζ
 ezek	40:39	499	11	1	οπως	40:39	1	ὅπως	Q?	addition	pr	ενθεν ... ενθεν	sub ÷	ok
 ezek	40:39	499	11	2	εν αυτη	40:39	3-4	ἐν αὐτῇ	A	substitution		τη̄| ολοκαυτωσιν και		ok
 ezek	40:39	500	1	1	υπερ 2°	40:39	9	ὑπὲρ	A	addition	pr	τα		ok
-ezek	40:40	500	2	1	κατα				B	remark			seq ras 3 vel 4 litt in	ambiguous
+ezek	40:40	500	2	1	κατα	40:40	2	κατὰ	B	remark			seq ras 3 vel 4 litt in	ok
 ezek	40:40	500	2	2	των	40:40	6	τῶν	Q*	substitution		ο	incep	ok
 ezek	40:40	500	2	3	προς ανατολας	40:40	14-15	πρὸς ἀνατολὰς	Q?	addition	pr		÷	ok
 ezek	40:40	500	2	4	κατα ανατολας	40:40	27-28	κατὰ ἀνατολάς.	A	substitution		και η τραπεζαι κατ ανατολας	(sic)	ok
@@ -4868,8 +4868,8 @@ ezek	44:12	509	1	3	θεος	44:12	29	θεός,	A	addition	+	και λημψον�
 ezek	44:13	509	2	1	{ἐγγιοῦσι}	44:13	3	ἐγγιοῦσι	A	substitution		εγγιουσιν		ok
 ezek	44:13	509	2	1	{ἐγγιοῦσι}	44:13	3	ἐγγιοῦσι	Q	substitution		εγγιουσιν		ok
 ezek	44:13	509	2	2	προσαγειν	44:13	11	προσάγειν	A	substitution		προσαγαγειν		ok
-ezek	44:13	509	2	3	τα αγια				Q	addition	pr	παντα		ambiguous
-ezek	44:13	509	2	3	τα αγια				Qᵐᵍ	remark		αγια υιων Ι̅η̅λ̅ καλει πασαν τω̄| Λευιτω̄| την λειτουργιᾱ|	adnot	ambiguous
+ezek	44:13	509	2	3	τα αγια	44:13	13-14	τὰ ἅγια	Q	addition	pr	παντα		ok
+ezek	44:13	509	2	3	τα αγια	44:13	13-14	τὰ ἅγια	Qᵐᵍ	remark		αγια υιων Ι̅η̅λ̅ καλει πασαν τω̄| Λευιτω̄| την λειτουργιᾱ|	adnot	ok
 ezek	44:13	509	2	4	του Ισραηλ	44:13	16-17	τοῦ Ἰσραὴλ	A	omission	om	του		ok
 ezek	44:13	509	2	4	του Ισραηλ	44:13	16-17	τοῦ Ἰσραὴλ	Q	omission	om	του		ok
 ezek	44:13	509	2	5	τα αγια των αγιων	44:13	20-23	τὰ ἅγια τῶν ἁγίων	Qᵐᵍ	remark		αγια αγιων καλει τας θυσιας τας τοις αρχιερευσι προσηκουσας	adnot	ok
@@ -4977,7 +4977,7 @@ ezek	45:10	511	8	1	{ζυγὸς δίκαιος}	45:10	1-2	ζυγὸς δίκαι
 ezek	45:10	511	8	1	{ζυγὸς δίκαιος}	45:10	1-2	ζυγὸς δίκαιος	Q	substitution		ζυγον δικαιον		ok
 ezek	45:10	511	8	2	εστω	45:10	9	ἔστω	A	substitution		εσται		ok
 ezek	45:11	511	9	1	χοινιξ 2°	45:11	13	χοῖνιξ,	A	addition	pr	η		ok
-ezek	45:11	511	9	2	το δεκατον του γομορ				A	substitution		το μετρον		ambiguous
+ezek	45:11	511	9	2	το δεκατον του γομορ	45:11	15-18	τὸ δέκατον τοῦ γόμορ,	A	substitution		το μετρον		ok
 ezek	45:11	511	9	3	του γομορ 2°	45:11	17-18	τοῦ γόμορ,	Q	addition	+	του οιφι	(sub ※)	ok
 ezek	45:11	511	9	4	το ισον	45:11	23-24	τὸ ἴσον.	A	omission	om	το		ok
 ezek	45:12	511	10	1	τα σταθμια	45:12	2-3	τὰ στάθμια	Q	omission	om	τα		ok
@@ -4987,7 +4987,7 @@ ezek	45:12	511	10	3	πεντε 1°	45:12	6	πέντε	A	addition	pr	οι		ok
 ezek	45:12	511	10	4	σικλοι 2°	45:12	10	σίκλοι,	A	addition	pr	οι δεκα		ok
 ezek	45:13	512	1	1	{ἀφοριεῖτε}	45:13	6	ἀφοριεῖτε,	Q*	substitution		αφορειτε		ok
 ezek	45:13	512	1	1	{ἀφοριεῖτε}	45:13	6	ἀφοριεῖτε,	Qᵃ	agrees		-ριειτε		ok
-ezek	45:13	512	1	2	εκτον				A	substitution		εκατον		ambiguous
+ezek	45:13	512	1	2	εκτον	45:13	7	ἕκτον	A	substitution		εκατον		ok
 ezek	45:13	512	1	3	μετρον	45:13	8	μέτρον	A	substitution		του μετρου		ok
 ezek	45:13	512	1	3	μετρον	45:13	8	μέτρον	Q	substitution		του μετρου		ok
 ezek	45:13	512	1	4	γομορ	45:13	11	γόμορ	Qᵐᵍ ᵈᵉˣᵗ	substitution		οιφι κορου		ok
@@ -5202,7 +5202,7 @@ ezek	47:8	516	4	3	της διεκβολης	47:8	30-31	τῆς διεκβολῆ
 ezek	47:9	516	5	1	ελθη	47:9	39	ἔλθῃ	A	substitution		επελθη		ok
 ezek	47:9	516	5	1	ελθη	47:9	39	ἔλθῃ	Q	substitution		επελθη		ok
 ezek	47:9	516	5	2	{ὁ ποταμὸς ἐκεῖ}	47:9	40-42	ὁ ποταμὸς ἐκεῖ,	Q	transposition		εκει ο ποταμος		ok
-ezek	47:9	516	5	3	ζησεται				Q	addition	pr	και		ambiguous
+ezek	47:9	516	5	3	ζησεται	47:9	43	ζήσεται.	Q	addition	pr	και		ok
 ezek	47:10	516	6	1	στησονται	47:10	2	στήσονται	Q* ᵛⁱᵈ	substitution		α[ι]τησονται		ok
 ezek	47:10	516	6	1	στησονται	47:10	2	στήσονται	Qᵃ	agrees		στησ.		ok
 ezek	47:10	516	6	2	εκει	47:10	3	ἐκεῖ	Q	substitution		επ αυτου		ok
@@ -5262,7 +5262,7 @@ ezek	47:18	517	8	3	{Γαλααδείτιδος}	47:18	17	Γαλααδείτιδ�
 ezek	47:18	517	8	3	{Γαλααδείτιδος}	47:18	17	Γαλααδείτιδος	Q	substitution		Γαλααδιτιδος		ok
 ezek	47:18	517	8	4	{Φοινικῶνος}	47:18	34	Φοινικῶνος·	B*	substitution		Φοινεικωνος		ok
 ezek	47:18	517	8	4	{Φοινικῶνος}	47:18	34	Φοινικῶνος·	Bᵇ	agrees		Φοινικ.		ok
-ezek	47:18	517	8	5	τα προς ανατολας				Q	omission	om	τα		ambiguous
+ezek	47:18	517	8	5	τα προς ανατολας	47:18	36-38	τὰ πρὸς ἀνατολάς.	Q	omission	om	τα		ok
 ezek	47:19	517	9	1	και Φοινικωνος	47:19	9-10	καὶ Φοινικῶνος,	Q?	addition	pr		÷	ok
 ezek	47:19	517	9	2	Καδημ	47:19	14	Καδήμ,	A	substitution		Καδης		ok
 ezek	47:19	517	9	2	Καδημ	47:19	14	Καδήμ,	Q	substitution		Καδης		ok

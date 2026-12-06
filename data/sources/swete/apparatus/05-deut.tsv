@@ -203,7 +203,7 @@ deut	2:8	375	3	1	υμων	2:8	5	ὑμῶν	A	substitution		ημων		ok
 deut	2:8	375	3	1	υμων	2:8	5	ὑμῶν	F	substitution		ημων		ok
 deut	2:8	375	3	2	επιστρεψαντες	2:8	24	ἐπιστρέψαντες	A	substitution		επιστραφεντες		ok
 deut	2:8	375	3	2	επιστρεψαντες	2:8	24	ἐπιστρέψαντες	F	substitution		επιστραφεντες		ok
-deut	2:8	375	3	3	παρηλθομεν				F	substitution		ανεβημεν		ambiguous
+deut	2:8	375	3	3	παρηλθομεν	2:8	25	παρήλθομεν	F	substitution		ανεβημεν		ok
 deut	2:8	375	3	4	{ἔρημον ὁδὸν}	2:8	26-27	ἔρημον ὁδὸν	Bᵃ?	transposition		οδον ερημον		ok
 deut	2:8	375	3	4	{ἔρημον ὁδὸν}	2:8	26-27	ἔρημον ὁδὸν	A	transposition		οδον ερημον		ok
 deut	2:8	375	3	4	{ἔρημον ὁδὸν}	2:8	26-27	ἔρημον ὁδὸν	F	omission	om	ερημον		ok
@@ -1102,9 +1102,9 @@ deut	7:12	389	9	4	διαφυλαξει	7:12	14	διαφυλάξει	F	substituti
 deut	7:12	389	9	5	σου	7:12	18	σού	F	omission	om	σου		ok
 deut	7:12	389	9	6	ο 2°	7:12	25	ὃ	A	substitution		καθα		ok
 deut	7:12	389	9	6	ο 2°	7:12	25	ὃ	F	substitution		καθα		ok
-deut	7:13	389	10	1	Κυριος				Bᵃ?ᵇ	omission	om	Κυριος		ambiguous
-deut	7:13	389	10	1	Κυριος				A	omission	om	Κυριος		ambiguous
-deut	7:13	389	10	1	Κυριος				F	omission	om	Κυριος		ambiguous
+deut	7:13	389	10	1	Κυριος	7:13	4	Κύριος	Bᵃ?ᵇ	omission	om	Κυριος		ok
+deut	7:13	389	10	1	Κυριος	7:13	4	Κύριος	A	omission	om	Κυριος		ok
+deut	7:13	389	10	1	Κυριος	7:13	4	Κύριος	F	omission	om	Κυριος		ok
 deut	7:13	390	1	1	{ἔκγονα}	7:13	14	ἔκγονα	F¹	agrees		εκγονα		ok
 deut	7:13	390	1	1	{ἔκγονα}	7:13	14	ἔκγονα	F*ᵛⁱᵈ	substitution		εγγ.		ok
 deut	7:13	390	1	2	και 5°	7:13	18	καὶ	A	omission	om	και	5°	ok
@@ -1637,8 +1637,8 @@ deut	11:24	399	1	1	σου	11:24	37	σου.	A	substitution		υμων		ok
 deut	11:24	399	1	1	σου	11:24	37	σου.	F	substitution		υμων		ok
 deut	11:25	399	2	1	{τὸν τρόμον ὑμῶν καὶ τὸν φόβον ὑμῶν}	11:25	7-13	τὸν τρόμον ὑμῶν καὶ τὸν φόβον ὑμῶν	A	transposition		τον φοβον υμων και τον τρομον υμων		ok
 deut	11:25	399	2	1	{τὸν τρόμον ὑμῶν καὶ τὸν φόβον ὑμῶν}	11:25	7-13	τὸν τρόμον ὑμῶν καὶ τὸν φόβον ὑμῶν	F	transposition		τον φοβον υμων και τον τρομον υμων		ok
-deut	11:25	399	2	2	προσωπον				A	substitution		προσωπου		ambiguous
-deut	11:25	399	2	2	προσωπον				F	substitution		προσωπου		ambiguous
+deut	11:25	399	2	2	προσωπον	11:25	20	πρόσωπον	A	substitution		προσωπου		ok
+deut	11:25	399	2	2	προσωπον	11:25	20	πρόσωπον	F	substitution		προσωπου		ok
 deut	11:25	399	2	3	εαν	11:25	26	ἐὰν	A	substitution		αν		ok
 deut	11:25	399	2	3	εαν	11:25	26	ἐὰν	F	substitution		αν		ok
 deut	11:25	399	2	4	ελαλησεν	11:25	32	ἐλάλησεν	A	addition	+	κ̅ς̅		ok
@@ -1681,8 +1681,8 @@ deut	11:32	399	9	3	οσας	11:32	13	ὅσας	A	substitution		ας		ok
 deut	11:32	399	9	3	οσας	11:32	13	ὅσας	F	substitution		ας		ok
 deut	12:1	399	10	1	αι κρισεις	12:1	6-7	αἱ κρίσεις	A	substitution		τα κριματα		ok
 deut	12:1	399	10	1	αι κρισεις	12:1	6-7	αἱ κρίσεις	F	substitution		τα κριματα		ok
-deut	12:1	399	10	2	ας				A	substitution		α		ambiguous
-deut	12:1	399	10	2	ας				F	substitution		α		ambiguous
+deut	12:1	399	10	2	ας	12:1	8	ἃς	A	substitution		α		ok
+deut	12:1	399	10	2	ας	12:1	8	ἃς	F	substitution		α		ok
 deut	12:1	399	10	3	φυλαξετε	12:1	9	φυλάξετε	A	substitution		φυλαξεσθε		ok
 deut	12:1	399	10	3	φυλαξετε	12:1	9	φυλάξετε	F	substitution		φυλαξεσθε		ok
 deut	12:1	399	10	4	ποιειν	12:1	11	ποιεῖν	A	substitution		ποιησαι		ok
@@ -1793,7 +1793,7 @@ deut	12:18	401	5	8	υμων	12:18	44	ὑμῶν·	A	substitution		σου		ok
 deut	12:18	401	5	8	υμων	12:18	44	ὑμῶν·	F	substitution		σου		ok
 deut	12:18	401	5	9	εναντιον 2°	12:18	47	ἐναντίον	A	substitution		εναντι		ok
 deut	12:18	401	5	9	εναντιον 2°	12:18	47	ἐναντίον	F	substitution		εναντι		ok
-deut	12:18	401	5	10	αν				A	substitution		εαν		ambiguous
+deut	12:18	401	5	10	αν	12:18	55	ἂν	A	substitution		εαν		ok
 deut	12:19	401	6	1	{ἐνκαταλίπῃς}	12:19	4	ἐνκαταλίπῃς	Bᵇ	substitution		εγκαταλιπης		ok
 deut	12:19	401	6	1	{ἐνκαταλίπῃς}	12:19	4	ἐνκαταλίπῃς	A	substitution		εγκαταλειπης		ok
 deut	12:19	401	6	1	{ἐνκαταλίπῃς}	12:19	4	ἐνκαταλίπῃς	F	substitution		εγκαταλειπης		ok
@@ -2565,8 +2565,8 @@ deut	19:4	413	7	2	ουκ ειδως	19:4	20-21	οὐκ εἰδώς,	F	substituti
 deut	19:4	413	7	3	{ἐχθὲς}	19:4	29	ἐχθὲς	Bᵇ	substitution		χθες		ok
 deut	19:4	413	7	4	τριτης	19:4	31	τρίτης.	A	addition	pr	προ της		ok
 deut	19:4	413	7	4	τριτης	19:4	31	τρίτης.	F	addition	pr	προ της		ok
-deut	19:5	413	8	1	πλησιον				A	addition	+	αυτου		ambiguous
-deut	19:5	413	8	1	πλησιον				F	addition	+	αυτου		ambiguous
+deut	19:5	413	8	1	πλησιον	19:5	7	πλησίον	A	addition	+	αυτου		ok
+deut	19:5	413	8	1	πλησιον	19:5	7	πλησίον	F	addition	+	αυτου		ok
 deut	19:5	413	8	2	εκκρουσθη	19:5	14	ἐκκρουσθῇ	B	agrees				ok
 deut	19:5	413	8	2	εκκρουσθη	19:5	14	ἐκκρουσθῇ	A*ᵛⁱᵈ	agrees				ok
 deut	19:5	413	8	2	εκκρουσθη	19:5	14	ἐκκρουσθῇ	F	agrees				ok
@@ -2574,8 +2574,8 @@ deut	19:5	413	8	2	εκκρουσθη	19:5	14	ἐκκρουσθῇ	Aᵃ	substitut
 deut	19:6	413	9	1	του αιματος	19:6	6-7	τοῦ αἵματος	F	substitution		το αιμα		ok
 deut	19:6	413	9	2	τη καρδια	19:6	13-14	τῇ καρδίᾳ,	A	substitution		τη κ. αυτου		ok
 deut	19:6	413	9	2	τη καρδια	19:6	13-14	τῇ καρδίᾳ,	F	substitution		την καρδιαν αυτου		ok
-deut	19:6	413	9	3	ην				A	substitution		η		ambiguous
-deut	19:6	413	9	3	ην				F	substitution		η		ambiguous
+deut	19:6	413	9	3	ην	19:6	20	ἦν	A	substitution		η		ok
+deut	19:6	413	9	3	ην	19:6	20	ἦν	F	substitution		η		ok
 deut	19:6	413	9	4	ψυχην	19:6	26	ψυχήν·	A	addition	pr	την		ok
 deut	19:6	413	9	4	ψυχην	19:6	26	ψυχήν·	F	addition	pr	την		ok
 deut	19:6	413	9	4	ψυχην	19:6	26	ψυχήν·	A	addition	+	και αποθανη		ok
@@ -2849,8 +2849,8 @@ deut	22:6	419	4	1	δενδρει (δενδρι B*A)	22:6	15	δένδρει	A	sub
 deut	22:7	419	5	1	πολυημερος	22:7	15	πολυήμερος	F	substitution		μακροημερος		ok
 deut	22:7	419	5	2	γενη	22:7	16	γένῃ.	A	substitution		εση		ok
 deut	22:7	419	5	2	γενη	22:7	16	γένῃ.	F	substitution		εση		ok
-deut	22:8	419	6	1	εαν				A	addition	+	δε		ambiguous
-deut	22:8	419	6	1	εαν				F	addition	+	δε		ambiguous
+deut	22:8	419	6	1	εαν	22:8	1	Ἐὰν	A	addition	+	δε		ok
+deut	22:8	419	6	1	εαν	22:8	1	Ἐὰν	F	addition	+	δε		ok
 deut	22:8	419	6	2	και 1°	22:8	5	καὶ	A	omission	om	και	1°	ok
 deut	22:8	419	6	3	αυτου	22:8	24	αὐτοῦ.	A	substitution		αυτης		ok
 deut	22:9	419	7	1	{κατασπερεῖς τὸν ἀμπελῶνά}	22:9	2-4	κατασπερεῖς τὸν ἀμπελῶνά	B* ᵛⁱᵈ	substitution		κατασπερει σον αμπ.		ok
@@ -2881,7 +2881,7 @@ deut	22:19	420	1	2	{δυνήσεται}	22:19	24	δυνήσεται	A*	substitut
 deut	22:19	420	1	2	{δυνήσεται}	22:19	24	δυνήσεται	A?	agrees		δυνησεται		ok
 deut	22:21	420	2	1	θυρας	22:21	7	θύρας	A	addition	+	οικου		ok
 deut	22:21	420	2	1	θυρας	22:21	7	θύρας	F	addition	+	του οικου		ok
-deut	22:21	420	2	2	του πατρος				A	omission	om	του		ambiguous
+deut	22:21	420	2	2	του πατρος	22:21	8-9	τοῦ πατρὸς	A	omission	om	του		ok
 deut	22:21	420	2	3	αυτην	22:21	13	αὐτὴν	A	addition	+	οι ανδρες της πολεως αυτης		ok
 deut	22:21	420	2	3	αυτην	22:21	13	αὐτὴν	F	addition	+	οι ανδρες της πολεως αυτης		ok
 deut	22:22	420	3	1	κοιμωμενος	22:22	5	κοιμώμενος	F	omission	om	κοιμωμενος		ok
@@ -3606,7 +3606,7 @@ deut	28:55	433	10	3	ουδεν	28:55	19	οὐδὲν	A	substitution		μιθεν	
 deut	28:55	433	10	4	σου 1°	28:55	23	σου	A	omission	om	σου	1°	ok
 deut	28:55	433	10	4	σου 1°	28:55	23	σου	F	omission	om	σου	1°	ok
 deut	28:55	433	10	5	η	28:55	29	ᾗ	B?	remark			ras aliq superius	ok
-deut	28:55	433	10	6	αν				F	substitution		εαν		ambiguous
+deut	28:55	433	10	6	αν	28:55	30	ἂν	F	substitution		εαν		ok
 deut	28:55	433	10	7	θλιψωσιν	28:55	31	θλίψωσίν	A	substitution		θλιψει		ok
 deut	28:55	433	10	7	θλιψωσιν	28:55	31	θλίψωσίν	F	substitution		θλιψουσιν		ok
 deut	28:55	433	10	8	οι εχθροι	28:55	33-34	οἱ ἐχθροί	A	substitution		ο εχθρος		ok
@@ -4078,7 +4078,7 @@ deut	32:16	443	7	1	{ἐν βδελύγμασιν}	32:16	5-6	ἐν βδελύγμ
 deut	32:16	443	7	2	παρεπικραναν	32:16	8	παρεπίκρανάν	A	substitution		εξεπικρ.		ok
 deut	32:16	443	7	2	παρεπικραναν	32:16	8	παρεπίκρανάν	F	substitution		εξεπικρ.		ok
 deut	32:17	444	1	1	προσφατοι	32:17	11	πρόσφατοι	A	addition	pr	και		ok
-deut	32:17	444	1	2	ηδεισαν				B	substitution		ειδησαν		ambiguous
+deut	32:17	444	1	2	ηδεισαν	32:17	15	ᾔδεισαν	B	substitution		ειδησαν		ok
 deut	32:18	444	2	1	ενκατελιπες (εγκ. Bᵇ ε 2° sup ras B?)	32:18	5	ἐνκατέλιπες,	A	substitution		εγκατελειπες		ok
 deut	32:18	444	2	1	ενκατελιπες (εγκ. Bᵇ ε 2° sup ras B?)	32:18	5	ἐνκατέλιπες,	F	substitution		εγκατελειπες		ok
 deut	32:18	444	2	1	ενκατελιπες (εγκ. Bᵇ ε 2° sup ras B?)	32:18	5	ἐνκατέλιπες,	Bᵇ	substitution		εγκ.		ok

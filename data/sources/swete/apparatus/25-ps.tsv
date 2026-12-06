@@ -189,8 +189,8 @@ ps	7:7	238	4	2	εχθρων μου	7:7	11-12	ἐχθρῶν μου·	Aᵇ	substi
 ps	7:7	238	4	2	εχθρων μου	7:7	11-12	ἐχθρῶν μου·	R	substitution		εχθρ. σου		ok
 ps	7:7	238	4	3	εξεγερθητι	7:7	13	ἐξεγέρθητι,	ℵᶜ·ᵃ	addition	pr	και		ok
 ps	7:7	238	4	3	εξεγερθητι	7:7	13	ἐξεγέρθητι,	A	addition	pr	και		ok
-ps	7:7	238	4	4	Κυριε				ℵ*	omission	om	Κυριε		ambiguous
-ps	7:7	238	4	4	Κυριε				ℵ¹	agrees		κ̅ε̅	hab	ambiguous
+ps	7:7	238	4	4	Κυριε	7:7	14	Κύριε	ℵ*	omission	om	Κυριε		ok
+ps	7:7	238	4	4	Κυριε	7:7	14	Κύριε	ℵ¹	agrees		κ̅ε̅	hab	ok
 ps	7:9	238	5	1	με	7:9	5	με,	A	substitution		μοι		ok
 ps	7:9	238	5	2	εμοι	7:9	17	ἐμοί.	R	substitution		εμε		ok
 ps	7:11	238	6	1	{δικαία}	7:11	1	δικαία	R	substitution		δικαιος		ok
@@ -1167,8 +1167,8 @@ ps	21:24	257	12	1	Κυριον	21:24	3	Κύριον,	U	addition	pr	τον		ok
 ps	21:24	257	12	2	αινεσατε	21:24	4	αἰνέσατε	R*	substitution		αισατε		ok
 ps	21:24	257	12	2	αινεσατε	21:24	4	αἰνέσατε	Rᵃ	agrees		αιν.		ok
 ps	21:24	258	1	1	φοβηθητωσαν	21:24	12	φοβηθήτωσαν	ℵᶜ·ᵃ	substitution		φοβηθητω δη		ok
-ps	21:24	258	1	2	αυτον				ℵᶜ·ᵃ	substitution		απ αυτου		ambiguous
-ps	21:24	258	1	2	αυτον				U	substitution		απ αυτου		ambiguous
+ps	21:24	258	1	2	αυτον	21:24	13	αὐτὸν	ℵᶜ·ᵃ	substitution		απ αυτου		ok
+ps	21:24	258	1	2	αυτον	21:24	13	αὐτὸν	U	substitution		απ αυτου		ok
 ps	21:25	258	2	1	{τῇ δεήσει}	21:25	6-7	τῇ δεήσει	R	substitution		την δεησιν		ok
 ps	21:25	258	2	2	εισηκουσεν	21:25	24	εἰσήκουσέν	A	substitution		επηκουσεν		ok
 ps	21:26	258	3	1	σου	21:26	2	σοῦ	U	substitution		σοι		ok
@@ -1435,9 +1435,9 @@ ps	26:4	263	4	2	{τοῦ κατοικεῖν}	26:4	7-8	τοῦ κατοικεῖ
 ps	26:4	263	4	2	{τοῦ κατοικεῖν}	26:4	7-8	τοῦ κατοικεῖν	A	substitution		το κατοικειν		ok
 ps	26:4	263	4	2	{τοῦ κατοικεῖν}	26:4	7-8	τοῦ κατοικεῖν	ℵᶜ·ᵃ	agrees		του κ.		ok
 ps	26:4	263	4	3	οικω	26:4	11	οἴκῳ	R	addition	pr	τω		ok
-ps	26:4	263	4	4	Κυριου				ℵ*	addition	pr	του		ambiguous
-ps	26:4	263	4	4	Κυριου				R*	addition	pr	του		ambiguous
-ps	26:4	263	4	4	Κυριου				ℵᶜ·ᵃ	agrees			om	ambiguous
+ps	26:4	263	4	4	Κυριου	26:4	12	Κυρίου	ℵ*	addition	pr	του		ok
+ps	26:4	263	4	4	Κυριου	26:4	12	Κυρίου	R*	addition	pr	του		ok
+ps	26:4	263	4	4	Κυριου	26:4	12	Κυρίου	ℵᶜ·ᵃ	agrees			om	ok
 ps	26:4	263	4	5	του κυριου	26:4	24-25	τοῦ κυρίου	A	omission	om	του		ok
 ps	26:4	263	4	5	του κυριου	26:4	24-25	τοῦ κυρίου	R	omission	om	του		ok
 ps	26:4	263	4	5	του κυριου	26:4	24-25	τοῦ κυρίου	T	omission	om	του		ok
@@ -1524,7 +1524,7 @@ ps	26:13	264	5	1	{πιστεύσω}	26:13	1	πιστεύσω	T	substitution		π�
 ps	26:13	264	5	1	{πιστεύσω}	26:13	1	πιστεύσω	U	substitution		πιστευω		ok
 ps	26:13	264	5	2	Κυριου	26:13	6	Κυρίου	R	addition	pr	του		ok
 ps	26:13	264	5	3	{ἐν γῇ ζώντων}	26:13	7-9	ἐν γῇ ζώντων.	U	substitution		εν τη γη των ζωντων		ok
-ps	26:14	264	6	1	υπομεινον				U	substitution		υπομενω		ambiguous
+ps	26:14	264	6	1	υπομεινον	26:14	1	ὑπόμεινον	U	substitution		υπομενω		ok
 ps	26:14	264	6	2	{κραταιούσθω}	26:14	6	κραταιούσθω	B*	substitution		κραταιουθω		ok
 ps	26:14	264	6	2	{κραταιούσθω}	26:14	6	κραταιούσθω	Bᵃᵇ	agrees		-σθω		ok
 ps	26:14	264	6	3	σου	26:14	9	σου,	A	substitution		μου		ok
@@ -4843,7 +4843,7 @@ ps	72:7	327	4	1	ως	72:7	2	ὡς	ℵ*	substitution		ωσει		ok
 ps	72:7	327	4	1	ως	72:7	2	ὡς	ℵᶜ·ᵃ	agrees		ως		ok
 ps	72:7	327	4	2	{διῆλθον}	72:7	8	διῆλθον	R	substitution		διηλθοσαν		ok
 ps	72:7	327	4	2	{διῆλθον}	72:7	8	διῆλθον	T	substitution		διηλθοσαν		ok
-ps	72:8	327	5	1	ελαλησαν				Bᵇ	remark		σ	non inst	ambiguous
+ps	72:8	327	5	1	ελαλησαν	72:8	3	ἐλάλησαν	Bᵇ	remark		σ	non inst	ok
 ps	72:8	327	5	2	εν πονηρια	72:8	4-5	ἐν πονηρίᾳ,	T	substitution		πονηρα		ok
 ps	72:10	327	6	1	{διὰ τοῦτο}	72:10	1-2	διὰ τοῦτο	B*	substitution		δια του		ok
 ps	72:10	327	6	1	{διὰ τοῦτο}	72:10	1-2	διὰ τοῦτο	Bᵃᵇ ⁽ᵛⁱᵈ⁾	agrees		δ. τουτο		ok
@@ -6675,7 +6675,7 @@ ps	95:13	363	1	2					ℵ	remark		29	Stich	verse
 ps	95:13	363	1	2					A	remark		29	Stich	verse
 ps	95:13	363	1	2					T	remark		29	Stich	verse
 ps	95:13	363	1	2					R	remark		27	Stich	verse
-ps	96:1	363	2	1	η γη				R	omission	om	η		ambiguous
+ps	96:1	363	2	1	η γη	96:1	4-5	ἡ γῆ	R	omission	om	η		ok
 ps	96:1	363	2	2	{ἐβασίλευσεν, ἀγαλλιάσεται}	96:1	10-11	ἐβασίλευσεν, ἀγαλλιάσεται	ℵ¹	agrees		σιλευσεν αγαλλια	sup ras	ok
 ps	96:1	363	2	3	αγαλλιασεται	96:1	11	ἀγαλλιάσεται	Bᶜ	substitution		αγαλλιασθω		ok
 ps	96:1	363	2	3	αγαλλιασεται	96:1	11	ἀγαλλιάσεται	ℵᶜ·ᵃ	substitution		αγαλλιασθω		ok
@@ -7505,9 +7505,9 @@ ps	105:23	378	6	4	απο θυμου οργης	105:23	20-22	ἀπὸ θυμοῦ
 ps	105:23	378	6	4	απο θυμου οργης	105:23	20-22	ἀπὸ θυμοῦ ὀργῆς	ℵᶜ·ᵃ ᵛⁱᵈ	substitution		τον θ.		ok
 ps	105:23	378	6	4	απο θυμου οργης	105:23	20-22	ἀπὸ θυμοῦ ὀργῆς	A	substitution		τον θ.		ok
 ps	105:23	378	6	4	απο θυμου οργης	105:23	20-22	ἀπὸ θυμοῦ ὀργῆς	T	substitution		τον θ.		ok
-ps	105:23	378	6	5	εξολεθρευσαι				A	addition	+	αυτους		ambiguous
-ps	105:23	378	6	5	εξολεθρευσαι				R	addition	+	αυτους		ambiguous
-ps	105:23	378	6	5	εξολεθρευσαι				T	addition	+	αυτους		ambiguous
+ps	105:23	378	6	5	εξολεθρευσαι	105:23	26	ἐξολεθρεῦσαι.	A	addition	+	αυτους		ok
+ps	105:23	378	6	5	εξολεθρευσαι	105:23	26	ἐξολεθρεῦσαι.	R	addition	+	αυτους		ok
+ps	105:23	378	6	5	εξολεθρευσαι	105:23	26	ἐξολεθρεῦσαι.	T	addition	+	αυτους		ok
 ps	105:24	378	7	1	και 2°	105:24	5	καὶ	ℵ	omission	om	και	2°	ok
 ps	105:24	378	7	1	και 2°	105:24	5	καὶ	A	omission	om	και	2°	ok
 ps	105:24	378	7	1	και 2°	105:24	5	καὶ	R	omission	om	και	2°	ok
@@ -9329,9 +9329,9 @@ ps	134:4	416	4	1	{Ἰσραὴλ}	134:4	8	Ἰσραὴλ	A?ᵛⁱᵈ	agrees		Ι�
 ps	134:4	416	4	2	αυτου	134:4	11	αὐτοῦ.	ℵᶜ·ᵃ	substitution		εαυτω		ok
 ps	134:4	416	4	2	αυτου	134:4	11	αὐτοῦ.	R	substitution		εαυτω		ok
 ps	134:4	416	4	2	αυτου	134:4	11	αὐτοῦ.	T	substitution		εαυτω		ok
-ps	134:5	416	5	1	οτι				ℵᶜ·ᵃ	addition	+	εγω		ambiguous
-ps	134:5	416	5	1	οτι				A	addition	+	εγω		ambiguous
-ps	134:5	416	5	1	οτι				R	addition	+	εγω		ambiguous
+ps	134:5	416	5	1	οτι	134:5	1	ὅτι	ℵᶜ·ᵃ	addition	+	εγω		ok
+ps	134:5	416	5	1	οτι	134:5	1	ὅτι	A	addition	+	εγω		ok
+ps	134:5	416	5	1	οτι	134:5	1	ὅτι	R	addition	+	εγω		ok
 ps	134:5	416	5	2	εγνων	134:5	2	ἔγνων	ℵᶜ·ᵃ	substitution		εγνωκα		ok
 ps	134:5	416	5	2	εγνων	134:5	2	ἔγνων	T	substitution		εγνωκα		ok
 ps	134:5	416	5	3	Κυριος	134:5	5	Κύριος,	R	addition	pr	ο		ok
@@ -10185,8 +10185,8 @@ ps	146:1	431	3	4	-θον				A	agrees				unmatched
 ps	146:1	431	3	4	-θον				T	agrees				unmatched
 ps	146:1	431	3	4	-θον				ℵ*	substitution		-θος		unmatched
 ps	146:1	431	3	4	-θον				R	substitution		-θος		unmatched
-ps	146:1	431	3	5	αιν.				R	addition	pr	η		ambiguous
-ps	146:1	431	3	5	αιν.				T	addition	pr	η		ambiguous
+ps	146:1	431	3	5	αιν.	146:1	15	αἴνεσις.	R	addition	pr	η		ok
+ps	146:1	431	3	5	αιν.	146:1	15	αἴνεσις.	T	addition	pr	η		ok
 ps	146:2	431	4	1	και	146:2	5	καὶ	ℵᶜ·ᵃ	omission	om	και		ok
 ps	146:2	431	4	1	και	146:2	5	καὶ	T	omission	om	και		ok
 ps	146:2	431	4	2	{ἐπισυνάξει}	146:2	10	ἐπισυνάξει·	T	substitution		επισυναξη		ok
