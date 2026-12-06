@@ -893,6 +893,10 @@
       owner: person
       gloss: ["God", "god", "gods", "God's"]
       why: "Capitalized for the God of Israel, lowercase for others. Whether the Greek has the article is shown by the alignment, not by the English (see ὁ, sense unrendered). The plural ὡς θεοί (Genesis 3:5) is \"as gods\"."
+    - sense: other-god
+      owner: person
+      gloss: ["god", "gods", "god's"]
+      why: "A god other than the God of Israel, lowercase, where the Greek names that god or sets it apart from him: θεὸς ἀλλότριος (Deuteronomy 32:12), θεῷ ἑτέρῳ (Daniel 3:95), Δαγὼν θεὸν ἡμῶν (1 Kingdoms 5:7), τῷ Βάαλ μυῖαν θεὸν Ἀκκαρών (4 Kingdoms 1:2), Eleiou's taunt ὅτι θεός ἐστιν of Baal (3 Kingdoms 18:27), ὁ θεὸς Αἱμάθ ... ὁ θεὸς Σεπφαρουμάιν (4 Kingdoms 18:34). Applied by word override where the verse shows it (owner, 2026-12-05, #86, O8); the first sense keeps \"God\", and the plural θεοί already reads \"gods\" under it."
 
 - lemma: "θεοσέβεια"
   senses:

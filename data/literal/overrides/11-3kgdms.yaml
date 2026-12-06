@@ -951,7 +951,7 @@
     - ["did not answer", 33, 34]
     - ["word.", 37]
 - verse: "3kgdms.18.27"
-  why: "Ἐπικαλεῖσθε is Elijah's mocking command (imperative; the indicative made it a statement). ὅτι θεός ἐστιν: θεός is the predicate of the unstated subject, \"that he/she/it is God\" (Baal, mocked), not an existential \"that God is\" (rule fault: the anarthrous predicate rule excludes person nouns). The rest as generated."
+  why: "Ἐπικαλεῖσθε is Elijah's mocking command (imperative; the indicative made it a statement). ὅτι θεός ἐστιν: θεός is the predicate of the unstated subject, \"that he/she/it is god\" (Baal, mocked: θεός the lowercase sense, owner, 2026-12-05, #86, O8), not an existential \"that God is\" (rule fault: the anarthrous predicate rule excludes person nouns). The rest as generated."
   literal:
     - ["And", 1]
     - ["midday", [3, midday, "μεσημβρία"]]
@@ -969,7 +969,7 @@
     - ["voice,", 14]
     - ["that", 16]
     - ["he/she/it is", 18]
-    - ["God,", 17]
+    - ["god,", [17, other-god]]
     - ["that", 19]
     - ["musing", [20, musing, "ἀδολεσχία"]]
     - ["to him", 21]
@@ -2244,3 +2244,9 @@
 - word: "3kgdms.15.10#13"
   english: "his/its"
   why: "τῆς μητρὸς αὐτοῦ: the nearest agreeing noun, ἔτος, is not its referent; the open form."
+- word: "3kgdms.18.24#19"
+  sense: other-god
+  why: "ἔσται ὁ θεὸς ὃς ἐὰν ἐπακούσῃ ἐν πυρί: Eleiou's test, Baal or the lord, whichever god answers; lowercase, while οὗτος θεός after it keeps \"God\" (owner, 2026-12-05, #86, O8)."
+- word: "3kgdms.18.25#24"
+  sense: other-god
+  why: "ἐπικαλέσασθε ἐν ὀνόματι θεοῦ ὑμῶν: Eleiou to the prophets of Baal, their god; lowercase (owner, 2026-12-05, #86, O8)."

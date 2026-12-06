@@ -143,10 +143,10 @@
     - ["in", 3]
     - ["you", 4]
     - ["fresh", [6, fresh, "πρόσφατος"]]
-    - ["God,", 5]
+    - ["god,", [5, other-god]]
     - ["nor will you worship", [7, nor], 8]
     - ["foreign", 10]
-    - ["God.", 9]
+    - ["god.", [9, other-god]]
 
 - verse: 11
   status: draft

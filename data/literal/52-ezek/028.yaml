@@ -37,9 +37,9 @@
     - ["you said,", 19]
     - ["I", 22]
     - ["am", 21]
-    - ["God,", 20]
+    - ["god,", [20, other-god]]
     - ["habitation", [23, habitation, "κατοικία"]]
-    - ["of God", 24]
+    - ["of god", [24, other-god]]
     - ["I have resided", [25, reside, "κατοικέω"]]
     - ["in", 26]
     - ["heart", 27]
@@ -50,14 +50,14 @@
     - ["human", 32]
     - ["and", 33]
     - ["not", 34]
-    - ["God,", 35]
+    - ["god,", [35, other-god]]
     - ["and", 36]
     - ["you gave", 37]
     - ["your", 40]
     - ["heart", [38, absorbed], 39]
     - ["as", 41]
     - ["heart", 42]
-    - ["of God,", 43]
+    - ["of god,", [43, other-god]]
 
 - verse: 3
   status: draft
@@ -126,7 +126,7 @@
     - ["heart", [8, absorbed], 9]
     - ["as", 11]
     - ["heart", 12]
-    - ["of God,", 13]
+    - ["of god,", [13, other-god]]
 
 - verse: 7
   status: draft
@@ -182,7 +182,7 @@
     - ["saying,", 2]
     - ["I", 6]
     - ["am", 5]
-    - ["God,", 4]
+    - ["god,", [4, other-god]]
     - ["in sight of", 7]
     - ["the [ones] taking", 8, 9]
     - ["you", 10]
@@ -193,7 +193,7 @@
     - ["human", 14]
     - ["and", 15]
     - ["not", 16]
-    - ["God.", 17]
+    - ["god.", [17, other-god]]
 
 - verse: 10
   status: draft
