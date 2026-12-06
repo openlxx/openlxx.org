@@ -1411,9 +1411,25 @@ has("ps.75.6", "All the unintelligent to the heart were troubled");
 has("gen.29.19", "Better me to give her to you than me to give her to other man");
 // #224: ἵνα μή reaches a subjunctive joined by καί; not the same first or
 // second person verb again
-has("exod.23.29", "and many the beasts of the earth may [not] come to be upon you");
+has("exod.23.29", "and the beasts of the earth may [not] come to be many upon you");
 has("isa.14.21", "may [not] inherit and may [not] fill full");
 lacks("hos.14.2", "[not]");
+// #224: λίαν before its adjective, not after a verb or adverb
+has("jer.24.3", "very kindhearted, and the evil, very evil,");
+has("job.29.5", "I was very wooded");
+has("gen.4.5", "grieved Kain very");
+has("dan.11.25", "exceedingly very");
+// #224: a gerund's subject past its prepositional phrase
+has("exod.1.19", "before the midwives' going in to them");
+// #224: a predicate adjective before a third person copula whose subject
+// moved before it
+has("gen.41.32", "because the utterance from God will be true");
+has("exod.27.1", "the altar will be squared");
+// #224: ἵνα μή reaches a subjunctive joined by καί past a comma
+has(
+  "2kgdms.15.14",
+  "and may [not] thrust out upon us the wickedness and may [not] strike the city"
+);
 
 describe("real verses (data/, no overrides or pins)", () => {
   for (const [ref, ...parts] of HAS) {

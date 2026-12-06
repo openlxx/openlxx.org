@@ -58,31 +58,15 @@
 - word: "gen.1.30#22"
   subject: ""
   why: "ὅ is the subject of ἔχει: \"which has\"."
-- verse: "gen.1.31"
-  why: "καὶ ἰδοὺ καλὰ λίαν: English puts \"very\" before the adjective and needs \"[they were]\"; τὰ πάντα \"all the [things]\". ὅσα ἐποίησεν has no stated subject (rule 16a). Still kept (#71, 2026-12-03): the rules give \"all the as many as he/she/it did, and behold good very\". Still kept (#224, 2026-12-06): τὰ πάντα ὅσα is the only \"all the as many as\" in the Old Testament, and ποιέω takes \"made\" here; λίαν after its adjective (\"good very\", also Jer 24:3 \"excellent very\") is a rule for a later round."
-  literal:
-    - ["And", [1, and]]
-    - ["God", [3, unrendered], 4]
-    - ["saw", [2, see, "ὁράω"]]
-    - ["all", [6, all]]
-    - ["the", [5, the]]
-    - ["[things]"]
-    - ["as many as", 7]
-    - ["he/she/it made,", [8, make]]
-    - ["and", [9, and]]
-    - ["behold,", [10, behold]]
-    - ["[they were]"]
-    - ["very", 12]
-    - ["good.", 11]
-    - ["And", [13, and]]
-    - ["evening", 15]
-    - ["came to be", 14]
-    - ["and", [16, and]]
-    - ["morning", 18]
-    - ["came to be,", 17]
-    - ["sixth", 20]
-    - ["day.", 19]
-
+- word: "gen.1.31#5"
+  after: "[things]"
+  why: "τὰ πάντα ὅσα: \"all the [things] as many as\" (the only τὰ πάντα ὅσα in the Old Testament; formerly in this verse's pin)."
+- word: "gen.1.31#8"
+  sense: make
+  why: "ποιέω of God making his works, the things made: \"made\"."
+- word: "gen.1.31#12"
+  before: "[they were]"
+  why: "καὶ ἰδοὺ καλὰ λίαν: nominal clause, plural, as gen.1.21 and 1.25 (\"very good\" by rule)."
 # Genesis 2
 - word: "gen.2.2#14"
   sense: make

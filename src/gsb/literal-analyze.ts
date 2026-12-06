@@ -5241,6 +5241,34 @@ function markGerunds(env: Env, units: Unit[]): Unit[] {
           subjectFound();
         }
       }
+    } else if (gerund && intrans && is(s, "PREP") && noPost(inf) && noPost(s)) {
+      // πρὶν ἢ εἰσελθεῖν πρὸς αὐτὰς τὰς μαίας "before the midwives' going in
+      // to them": past a prepositional phrase (a pronoun, or article and
+      // noun), an intransitive gerund's articular accusative ending its clause
+      // is its subject (#224)
+      const o = at(k + 2);
+      const pe =
+        is(o, "P") && noPost(o)
+          ? k + 3
+          : is(o, "T") && is(at(k + 3), "N") && agree(o, at(k + 3)) && noPost(at(k + 3))
+            ? k + 4
+            : false;
+      const t = pe === false ? false : at(pe);
+      const nn = pe === false ? false : at(pe + 1);
+      const after = pe === false ? false : at(pe + 2);
+      if (
+        pe !== false &&
+        is(t, "T") &&
+        caseOf(t) === "A" &&
+        noPost(t) &&
+        is(nn, "N") &&
+        agree(t, nn) &&
+        (!noPost(nn) || !after || lemmaIn(after, "καί"))
+      ) {
+        v[pe] = uPlus(t as Unit, { "inf-np": true, "inf-np-far": true });
+        v[pe + 1] = uPlus(nn as Unit, { "inf-np": true, "inf-np-far": true });
+        subjectFound();
+      }
     }
   }
   return v;

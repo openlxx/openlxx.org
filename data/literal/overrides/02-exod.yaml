@@ -1382,29 +1382,12 @@
 - word: "exod.1.18#20"
   after: "[ones]"
   why: "τὰ ἄρσενα: as 1:17."
-- verse: "exod.1.19"
-  why: "πρὶν ἢ εἰσελθεῖν πρὸς αὐτὰς τὰς μαίας: ἤ after πρίν is \"than\" (sooner than), not \"or\", and τὰς μαίας is the infinitive's subject, a gerund as after πρό (\"before the midwives' going in to them\"); the rules gave \"before or to go in to them the midwives\". Rule fault: πρὶν ἤ + infinitive should be read like πρὸ τοῦ. καὶ ἔτικτον needs its pronoun, or the midwives bear."
-  literal:
-    - ["But", 2]
-    - ["the midwives", 3, [4, midwife, "μαῖα"]]
-    - ["said", 1]
-    - ["to Pharao,", [5, unrendered], 6]
-    - ["Not", 7]
-    - ["as", 8]
-    - ["women", 9]
-    - ["of Aigyptos", 10]
-    - ["[are]"]
-    - ["the Hebraiai,", 11, [12, woman, "Ἑβραῖος"]]
-    - ["for", 14]
-    - ["they bear", [13, bear, "τίκτω"]]
-    - ["before", 15]
-    - ["than", [16, than]]
-    - ["the midwives'", 20, [21, midwife, "μαῖα"]]
-    - ["going in", 17]
-    - ["to", [18, to]]
-    - ["them,", 19]
-    - ["and", 22]
-    - ["they were bearing.", [23, bear, "τίκτω"]]
+- word: "exod.1.19#10"
+  after: "[are]"
+  why: "Οὐχ ὡς γυναῖκες Αἰγύπτου αἱ Ἐβραῖαι: verbless clause (formerly in this verse's pin)."
+- word: "exod.1.19#23"
+  subject: "they"
+  why: "καὶ ἔτικτον: the Hebraiai (αἱ Ἐβραῖαι) bear, not the midwives of the gerund before it; the pronoun keeps the subject of τίκτουσιν (formerly in this verse's pin)."
 - word: "exod.1.21#9"
   tag: "N-APF"
   why: "ἐποίησαν ἑαυταῖς οἰκίας: the accusative plural object, \"houses\", not \"of house\"."
