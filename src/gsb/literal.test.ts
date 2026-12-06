@@ -1188,6 +1188,10 @@ has("1kgdms.17.11", "Saoul and all Israel");
 has("num.16.19", "all his gathering");
 has("deut.9.14", "great and strong and many nation");
 has("isa.17.13", "much water many nations");
+// a singular ὅσος is "as much as", the plural "as many as" (#277)
+has("isa.26.20", "small as much as as much as");
+has("prov.6.26", "harlot as much as");
+has("gen.1.31", "all the as many as");
 
 // Round 12: verb English. ποιέω "do" or "make" by its object (owner,
 // 2026-12-02): a deed, a neuter pronoun standing alone, no object; a thing

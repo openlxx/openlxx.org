@@ -3440,3 +3440,13 @@
 - word: "jer.49.32#17"
   sense: wind
   why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."
+# #277: data fixes from the #86 triage
+- word: "jer.5.13#11"
+  sense: exist
+  why: "λόγος Κυρίου οὐχ ὑπῆρχεν ἐν αὐτοῖς: the word was not there in them; \"exist\", not \"belong\" (#277)."
+- word: "jer.46.19#19"
+  sense: exist
+  why: "διὰ τὸ μὴ ὑπάρχειν κατοικοῦντας ἐν αὐτῇ: because there are no dwellers in it; \"exist\", not \"belong\" (#277)."
+- word: "jer.44.17#48"
+  sense: excellent
+  why: "ἐπλήσθημεν ἄρτων καὶ ἐγενόμεθα χρηστοί: well off, filled with bread and seeing no evil; good of their state, not \"kindhearted\" (#277)."

@@ -9,12 +9,12 @@
   literal:
     - ["Behold", [1, behold]]
     - ["you are", 2]
-    - ["good", 3]
+    - ["fair", [3, fair]]
     - ["my", 5]
     - ["neighbor,", 4]
     - ["behold", [6, behold]]
     - ["you are", 7]
-    - ["good.", 8]
+    - ["fair.", [8, fair]]
     - ["Your", 10]
     - ["eyes", 9]
     - ["[are]"]
@@ -140,7 +140,7 @@
   status: draft
   literal:
     - ["Whole", 1]
-    - ["good", 2]
+    - ["fair", [2, fair]]
     - ["you are", 3]
     - ["my", 5]
     - ["neighbor,", 4]

@@ -1731,7 +1731,8 @@ test file's "Round 11" block):
   possessive is "all": τὴν πᾶσαν αὐτοῦ συναγωγήν "all his gathering", πᾶς
   Ἰσραήλ "all Israel". Singular πολύς is "much" (ὕδωρ πολύ "much water"),
   save with a counted noun of persons (λαός, ἔθνος, ὄχλος, ἀνήρ, ἄνθρωπος:
-  "many people").
+  "many people"). Singular ὅσος is "as much as" (μικρὸν ὅσον ὅσον "small as
+  much as as much as"), the plural "as many as" (#277).
 - *Two possessives.* ἡ ἀδελφή σου ἡ νεωτέρα σου "your sister your younger":
   an adjective with its own possessive stays after its noun.
 - *Helpers (round 10's notes).* An article standing for persons before its
