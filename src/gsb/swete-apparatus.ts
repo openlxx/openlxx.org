@@ -2548,8 +2548,55 @@ export function apparatusRows(
   common: ReadonlyMap<string, readonly CommonWord[]> | null = null,
   starts: ReadonlyMap<string, readonly number[]> = new Map()
 ): { rows: string[][]; status: Status[] } {
+  const first = rowsPass(book, leaves, verses, common, starts, null);
+  // (#273) An ambiguous lemma, read again between the notes on either side
+  // of it: Swete prints a verse's notes in the order of its words.
+  return first.status.includes("ambiguous")
+    ? rowsPass(book, leaves, verses, common, starts, first.matched)
+    : first;
+}
+
+/** Where a note matched one place: its order among the book's notes, the verses read, the span. */
+type Placed = { readonly seq: number; readonly within: string; readonly span: [number, number] };
+
+/**
+ * Where LEMMA, ambiguous in WS, stands once between the places of the notes
+ * before and after note SEQ on the same verses (PLACED, from a first pass):
+ * the words outside them blanked, so their numbers hold. Not for a lemma
+ * with an occurrence or a gap, which counts the words before it.
+ */
+function byOrder(
+  lemma: readonly string[],
+  ws: readonly string[],
+  seq: number,
+  within: string,
+  placed: readonly Placed[]
+): { spans: [number, number][] } | null {
+  if (lemma.some((t) => OCC.test(t) || isGap(t) || /\.{2,}|…/u.test(t))) return null;
+  const here = placed.filter((p) => p.within === within);
+  const before = here.filter((p) => p.seq < seq).at(-1);
+  const after = here.find((p) => p.seq > seq);
+  if (before === undefined && after === undefined) return null;
+  const [lo, hi] = [before?.span[0] ?? 1, after?.span[1] ?? ws.length];
+  const m = matchLemma(
+    lemma,
+    ws.map((w, j) => (j + 1 < lo || j + 1 > hi ? "" : w))
+  );
+  return "fail" in m ? null : m;
+}
+
+function rowsPass(
+  book: string,
+  leaves: readonly [number, ApparatusFile][],
+  verses: ReadonlyMap<string, string>,
+  common: ReadonlyMap<string, readonly CommonWord[]> | null,
+  starts: ReadonlyMap<string, readonly number[]>,
+  order: readonly Placed[] | null
+): { rows: string[][]; status: Status[]; matched: Placed[] } {
   const rows: string[][] = [];
   const status: Status[] = [];
+  const matched: Placed[] = [];
+  let seq = 0;
   const keys = [...verses.keys()];
   /**
    * The printing of REF read on LEAF, where Swete prints its number twice
@@ -2583,6 +2630,7 @@ export function apparatusRows(
   for (const [leaf, file] of leaves) {
     for (const e of file.lines) {
       e.notes.forEach((note, i) => {
+        seq++;
         const emit = (
           ref: string,
           witness: string,
@@ -2791,13 +2839,20 @@ export function apparatusRows(
             item !== undefined && "fail" in exact
               ? matchLemma(note.lemma.map(stem), ws, times)
               : exact;
-          const m = "fail" in loose ? exact : loose;
+          const found = "fail" in loose ? exact : loose;
+          const ordered =
+            "fail" in found && found.fail === "ambiguous" && order !== null && times === 1
+              ? byOrder(note.lemma, ws, seq, within, order)
+              : null;
+          const m = ordered ?? found;
           if ("fail" in m && wider !== null) return emit(ref, witness, kind, r, item, wider);
           if ("fail" in m) return row(m.fail, null);
           const spans =
             only !== undefined && m.spans.length > 1
               ? m.spans.slice(Number(only.slice(1, -2)) - 1, Number(only.slice(1, -2)))
               : m.spans;
+          if (spans.length === 1 && item === undefined)
+            matched.push({ seq, within, span: spans[0] });
           for (const span of spans) {
             // A reading inside the lemma stands for its own word of the span
             // (ponytail: only where the lemma has no gap; with one, the whole span).
@@ -2836,7 +2891,7 @@ export function apparatusRows(
       });
     }
   }
-  return { rows, status };
+  return { rows, status, matched };
 }
 
 // ---- OCR quality -------------------------------------------------------------

@@ -619,7 +619,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	8:22	196	3	4	{ἐνκαταλείποντας}	8:22	40	ἐνκαταλείποντας	A	substitution		εγκαταλειποντας		ok
 2esd	8:23	196	4	1	του θεου	8:23	6-7	τοῦ θεοῦ	A	omission	om	του		ok
 2esd	8:24	196	5	1	Ασαβια	8:24	10	Ἁσαβιά,	Aᵛⁱᵈ	substitution		Σαβια		ok
-2esd	8:24	196	5	2	δωδεκα				Aᵛⁱᵈ	substitution		δεκα		ambiguous
+2esd	8:24	196	5	2	δωδεκα	8:24	17	δώδεκα.	Aᵛⁱᵈ	substitution		δεκα		ok
 2esd	8:25	196	6	1	συμβουλοι	8:25	22	σύμβουλοι	A*ᵛⁱᵈ	substitution		συμβολοι		ok
 2esd	8:25	196	6	1	συμβουλοι	8:25	22	σύμβουλοι	A?	agrees		ουλο	sup ras	ok
 2esd	8:26	196	7	1	και 2°	8:26	9	καὶ	A	omission	om	και	2°	ok
@@ -1187,7 +1187,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	12:7	204	2	4	{Ἰουδά}	12:7	25	Ἰουδά,	A	substitution		Ιουδαν		ok
 2esd	12:8	204	3	1	φυλακα του παραδεισου	12:8	5-7	φύλακα τοῦ παραδείσου	ℵᶜ·ᵃ	substitution		τον φυλασσοντα τας ημιονους του βασιλεως και τον παραδεισον		ok
 2esd	12:8	204	3	1	φυλακα του παραδεισου	12:8	5-7	φύλακα τοῦ παραδείσου	ℵᶜ·ᵇ	agrees			ras	ok
-2esd	12:8	204	3	2	μοι				A¹	agrees		μ	sup ras	ambiguous
+2esd	12:8	204	3	2	μοι	12:8	14	μοι	A¹	agrees		μ	sup ras	ok
 2esd	12:8	204	3	3	πυλας	12:8	18	πύλας	ℵᶜ·ᵃ	addition	+	της βαρεως του οικου		ok
 2esd	12:8	204	3	3	πυλας	12:8	18	πύλας	ℵᶜ·ᵇ	agrees			ras	ok
 2esd	12:8	204	3	3	πυλας	12:8	18	πύλας	A¹	agrees		π	sup ras	ok
@@ -2405,7 +2405,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	19:29	221	6	1	{ἀλλὰ}	19:29	13	ἀλλὰ	A	substitution		αλλ		ok
 2esd	19:29	221	6	2	εντολαις	19:29	14	ἐντολαῖς	ℵ	addition	pr	εν ταις		ok
 2esd	19:29	221	6	2	εντολαις	19:29	14	ἐντολαῖς	A	addition	pr	εν ταις		ok
-2esd	19:29	221	6	3	εν				A	omission	om	εν		ambiguous
+2esd	19:29	221	6	3	εν	19:29	17	ἐν	A	omission	om	εν		ok
 2esd	19:29	221	6	4	{κρίμασί}	19:29	19	κρίμασί	A	substitution		κριμασιν		ok
 2esd	19:29	221	6	5	{ἡμάρτοσαν}	19:29	21	ἡμάρτοσαν,	ℵ*	substitution		ημαρτον		ok
 2esd	19:29	221	6	5	{ἡμάρτοσαν}	19:29	21	ἡμάρτοσαν,	ℵᵃ⁽ᵛⁱᵈ⁾	agrees		ημαρτοσαν		ok

@@ -352,7 +352,7 @@ pssol	3:2	792	7	2	{ψάλλετε}	3:2	4	ψάλλετε	p	substitution		ψαλα
 pssol	3:2	792	7	2	{ψάλλετε}	3:2	4	ψάλλετε	v	substitution		ψαλατε		ok
 pssol	3:2	792	7	2	{ψάλλετε}	3:2	4	ψάλλετε	m	substitution		ψαλλατε		ok
 pssol	3:2	792	7	3	ψαλλε και	3:2	9-10	ψάλλε καὶ		substitution		ψαλαι ι		unattributed
-pssol	3:2	792	7	4	θεω				i	substitution		κυριω		ambiguous
+pssol	3:2	792	7	4	θεω	3:2	20	θεῷ	i	substitution		κυριω		ok
 pssol	3:2	792	7	5	αγαθης	3:2	22	ἀγαθῆς	i	agrees				ok
 pssol	3:2	792	7	5	αγαθης	3:2	22	ἀγαθῆς	r	agrees				ok
 pssol	3:2	792	7	5	αγαθης	3:2	22	ἀγαθῆς	c	substitution		ολης		ok
@@ -761,7 +761,7 @@ pssol	5:4	795	9	2	σκυλα	5:4	4	σκῦλα	h	addition	+	ανθρωπος		ok
 pssol	5:4	795	9	2	σκυλα	5:4	4	σκῦλα	m	addition	+	ανθρωπος		ok
 pssol	5:4	795	9	2	σκυλα	5:4	4	σκῦλα	p	addition	+	ανθρωπος		ok
 pssol	5:4	795	9	2	σκυλα	5:4	4	σκῦλα	v	addition	+	ανθρωπος		ok
-pssol	5:6	795	10	1	παρα				i	substitution		απο		ambiguous
+pssol	5:6	795	10	1	παρα	5:6	7	παρὰ	i	substitution		απο		ok
 pssol	5:6	795	10	2	σου 1°	5:6	8	σοῦ	c	agrees				ok
 pssol	5:6	795	10	2	σου 1°	5:6	8	σοῦ	i	agrees				ok
 pssol	5:6	795	10	2	σου 1°	5:6	8	σοῦ	l	agrees				ok
@@ -1775,8 +1775,8 @@ pssol	14:6	805	2	2	{κληρονομήσουσιν}	14:6	22	κληρονομήσ
 pssol	14:6	805	2	2	{κληρονομήσουσιν}	14:6	22	κληρονομήσουσιν	m	substitution		κληρονομησουσι		ok
 pssol	14:6	805	2	2	{κληρονομήσουσιν}	14:6	22	κληρονομήσουσιν	p	substitution		κληρονομησουσι		ok
 pssol	14:6	805	2	2	{κληρονομήσουσιν}	14:6	22	κληρονομήσουσιν	v	substitution		κληρονομησουσι		ok
-pssol	15:1	805	3	1	τω				c	omission	om	τω		ambiguous
-pssol	15:1	805	3	1	τω				l	omission	om	τω		ambiguous
+pssol	15:1	805	3	1	τω	15:1	2	τῷ	c	omission	om	τω		ok
+pssol	15:1	805	3	1	τω	15:1	2	τῷ	l	omission	om	τω		ok
 pssol	15:1	805	3	2	{Σαλωμὼν}	15:1	3	Σαλωμὼν	c	substitution		Σαλομων		ok
 pssol	15:1	805	3	2	{Σαλωμὼν}	15:1	3	Σαλωμὼν	h	substitution		Σαλομων		ok
 pssol	15:1	805	3	2	{Σαλωμὼν}	15:1	3	Σαλωμὼν	i	substitution		Σαλομων		ok
@@ -1926,8 +1926,8 @@ pssol	16:1	806	4	3	οσιοις	16:1	6	ὁσίοις.	v	omission	om	οσιοις
 pssol	16:1	806	4	3					m	remark			deest tit in	title
 pssol	16:1	806	4	4	{ὠλίσθησα}	16:1	16	ὠλίσθησα	l	substitution		ωλισθησαν		ok
 pssol	16:1	806	4	4	{ὠλίσθησα}	16:1	16	ὠλίσθησα	i	substitution		υπνωσα		ok
-pssol	16:1	806	4	5	εν				c	omission	om	εν		ambiguous
-pssol	16:1	806	4	5	εν				l	omission	om	εν		ambiguous
+pssol	16:1	806	4	5	εν	16:1	17	ἐν	c	omission	om	εν		ok
+pssol	16:1	806	4	5	εν	16:1	17	ἐν	l	omission	om	εν		ok
 pssol	16:1	806	4	6	{καταφορᾷ}	16:1	18	καταφορᾷ	c	substitution		καταφθορα		ok
 pssol	16:1	806	4	6	{καταφορᾷ}	16:1	18	καταφορᾷ	h	substitution		καταφθορα		ok
 pssol	16:1	806	4	6	{καταφορᾷ}	16:1	18	καταφορᾷ	i	substitution		καταφθορα		ok

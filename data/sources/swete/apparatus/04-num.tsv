@@ -601,8 +601,8 @@ num	4:26	294	8	2	τα περισσα	4:26	13-14	τὰ περισσά,	A	addition
 num	4:26	294	8	2	τα περισσα	4:26	13-14	τὰ περισσά,	F	addition	+	αυτων		ok
 num	4:26	294	8	3	λειτουργικα	4:26	20	λειτουργικὰ	A	addition	+	αυτων		ok
 num	4:26	294	8	3	λειτουργικα	4:26	20	λειτουργικὰ	F	addition	+	αυτων		ok
-num	4:26	294	8	4	οσα				A	addition	pr	και		ambiguous
-num	4:26	294	8	4	οσα				F	addition	pr	και		ambiguous
+num	4:26	294	8	4	οσα	4:26	21	ὅσα	A	addition	pr	και		ok
+num	4:26	294	8	4	οσα	4:26	21	ὅσα	F	addition	pr	και		ok
 num	4:27	294	9	1	και 2°	4:27	19	καὶ	A	omission	om	και	2°	ok
 num	4:27	294	9	2	εργα	4:27	23	ἔργα	A	substitution		αρτα		ok
 num	4:27	294	9	3	δι αυτων	4:27	24-25	δι᾽ αὐτῶν·	F	omission	om	δι		ok
@@ -1292,7 +1292,7 @@ num	11:15	311	10	1	δε	11:15	2	δὲ	F	substitution		δ		ok
 num	11:15	311	10	2	{οὕτως}	11:15	3	οὕτως	A	substitution		ουτω		ok
 num	11:15	311	10	3	αναιρεσει	11:15	9	ἀναιρέσει,	F*	omission	om	αναιρεσει		ok
 num	11:15	311	10	3	αναιρεσει	11:15	9	ἀναιρέσει,	F¹⁽ᵐᵍ⁾	agrees		ανερεσει	hab	ok
-num	11:15	311	10	4	ει				F	omission	om	ει		ambiguous
+num	11:15	311	10	4	ει	11:15	10	εἰ	F	omission	om	ει		ok
 num	11:15	311	10	5	ελεος	11:15	12	ἔλεος	F	substitution		χαριν		ok
 num	11:15	311	10	6	{μου τὴν κάκωσιν}	11:15	18-20	μου τὴν κάκωσιν.	A	transposition		την κακωσιν μου		ok
 num	11:15	311	10	6	{μου τὴν κάκωσιν}	11:15	18-20	μου τὴν κάκωσιν.	F	transposition		την κακωσιν μου		ok
@@ -1673,7 +1673,7 @@ num	15:3	319	7	1	ποιησεις	15:3	2	ποιήσεις	A	substitution		ποι
 num	15:3	319	7	1	ποιησεις	15:3	2	ποιήσεις	F	substitution		ποιησετε		ok
 num	15:3	319	7	2	ολοκαυτωματα	15:3	3	ὁλοκαυτώματα	A	substitution		καρπωμα		ok
 num	15:3	319	7	2	ολοκαυτωματα	15:3	3	ὁλοκαυτώματα	F	substitution		καρπωμα		ok
-num	15:3	319	7	3	Κυριω				F	addition	pr	τω		ambiguous
+num	15:3	319	7	3	Κυριω	15:3	4	Κυρίῳ,	F	addition	pr	τω		ok
 num	15:3	319	7	4	ολοκαρπωμα	15:3	5	ὁλοκάρπωμα	A	substitution		ολοκαυτωματα		ok
 num	15:3	319	7	4	ολοκαρπωμα	15:3	5	ὁλοκάρπωμα	F	substitution		ολοκαυτωμα		ok
 num	15:3	319	7	5	ποιησαι	15:3	18	ποιῆσαι	F	substitution		ποιησεται		ok
@@ -3379,7 +3379,7 @@ num	31:8	356	4	2	{τὸν Σοὺρ καὶ τὸν Ῥόκομ}	31:8	14-18	τ�
 num	31:8	356	4	2	{τὸν Σοὺρ καὶ τὸν Ῥόκομ}	31:8	14-18	τὸν Σοὺρ καὶ τὸν Ῥόκομ	F	transposition		τον Ροκομ και τον Σουρ		ok
 num	31:8	356	4	3	Βεωρ	31:8	32	Βεὼρ	A	substitution		Βαιωρ		ok
 num	31:8	356	4	4	{ῥομφαίᾳ}	31:8	35	ῥομφαίᾳ	A	substitution		ρομφαιαις		ok
-num	31:8	356	4	5	τοις τραυμ.				A	substitution		ταις τραυμ.		ambiguous
+num	31:8	356	4	5	τοις τραυμ.	31:8	37-38	τοῖς τραυματίαις	A	substitution		ταις τραυμ.		ok
 num	31:9	356	5	1	επρονομευσαν 1°	31:9	2	ἐπρονόμευσαν	A	substitution		προενομ.		ok
 num	31:9	356	5	1	επρονομευσαν 1°	31:9	2	ἐπρονόμευσαν	F	substitution		προενομ.		ok
 num	31:9	356	5	2	{Μαδιάν}	31:9	5	Μαδιάν,	A	substitution		Μαδιαμ		ok

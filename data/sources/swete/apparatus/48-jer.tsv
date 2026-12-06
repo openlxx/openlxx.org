@@ -77,7 +77,7 @@ jer	1:14	248	5	2	{κακὰ ἐπὶ πάντας τοὺς κατοικοῦν�
 jer	1:15	248	6	1	{συνκαλῶ}	1:15	4	συνκαλῶ	Bᵃᵇ	substitution		συγκαλω		ok
 jer	1:15	248	6	1	{συνκαλῶ}	1:15	4	συνκαλῶ	Q	substitution		συγκαλω		ok
 jer	1:15	248	6	2	βορρα	1:15	9	βορρᾶ	A	addition	pr	προσωπου		ok
-jer	1:15	248	6	3	πασας τας				B¹ ᶠᵒʳᵗ	agrees		πασας τ	sup ras	ambiguous
+jer	1:15	248	6	3	πασας τας	1:15	38-39	πάσας τὰς	B¹ ᶠᵒʳᵗ	agrees		πασας τ	sup ras	ok
 jer	1:16	248	7	1	{μετὰ κρίσεως περὶ πάσης τῆς κακίας αὐτῶν}	1:16	5-11	μετὰ κρίσεως περὶ πάσης τῆς κακίας αὐτῶν,	A	transposition		περι πασης της κακ. αυτων μετα κρισεως		ok
 jer	1:16	248	7	1	{μετὰ κρίσεως περὶ πάσης τῆς κακίας αὐτῶν}	1:16	5-11	μετὰ κρίσεως περὶ πάσης τῆς κακίας αὐτῶν,	Aᵃ	agrees		ων	sup ras	ok
 jer	1:16	248	7	2	{ἐνκατέλιπόν}	1:16	13	ἐνκατέλιπόν	Bᵃᵇ	substitution		εγκατελιπον		ok
@@ -851,9 +851,9 @@ jer	5:22	259	1	1	{ἄμμον}	5:22	15	ἄμμον	ℵᶜ·ᵇ	agrees		αμμ.		
 jer	5:22	259	1	2	οριον	5:22	16	ὅριον	A	substitution		εριον		ok
 jer	5:22	259	1	3	δυνησεται	5:22	29	δυνήσεται,	A	substitution		δυνηθησεται		ok
 jer	5:22	259	1	4	ηχησουσιν	5:22	31	ἠχήσουσιν	ℵ	substitution		ισχυσουσιν		ok
-jer	5:22	259	1	5	υπερβησεται				ℵ*	substitution		υπερησετε		ambiguous
-jer	5:22	259	1	5	υπερβησεται				ℵᶜ·ᵃ	agrees		υπερβ.		ambiguous
-jer	5:22	259	1	5	υπερβησεται				ℵᶜ·ᵇ	agrees		-ται		ambiguous
+jer	5:22	259	1	5	υπερβησεται	5:22	37	ὑπερβήσεται	ℵ*	substitution		υπερησετε		ok
+jer	5:22	259	1	5	υπερβησεται	5:22	37	ὑπερβήσεται	ℵᶜ·ᵃ	agrees		υπερβ.		ok
+jer	5:22	259	1	5	υπερβησεται	5:22	37	ὑπερβήσεται	ℵᶜ·ᵇ	agrees		-ται		ok
 jer	5:23	259	2	1	και 2°	5:23	10	καὶ	B* ᵛⁱᵈ	omission	om	και	2°	ok
 jer	5:23	259	2	1	και 2°	5:23	10	καὶ	Q	omission	om	και	2°	ok
 jer	5:23	259	2	1	και 2°	5:23	10	καὶ	Bᵇ	agrees			hab	ok
@@ -1256,7 +1256,7 @@ jer	7:22	264	1	3	{Αἰγύπτου}	7:22	19	Αἰγύπτου	ℵ*	substitution
 jer	7:22	264	1	3	{Αἰγύπτου}	7:22	19	Αἰγύπτου	ℵᶜ·ᵇ	agrees		Αιγ.		ok
 jer	7:22	264	1	4	{θυσίας}	7:22	23	θυσίας·	A	substitution		θυσιων		ok
 jer	7:22	264	1	4	{θυσίας}	7:22	23	θυσίας·	Q	substitution		θυσιων		ok
-jer	7:23	264	2	1	μου				ℵ	substitution		κ̅υ̅		ambiguous
+jer	7:23	264	2	1	μου	7:23	12	μου,	ℵ	substitution		κ̅υ̅		ok
 jer	7:23	264	2	2	υμιν 1°	7:23	15	ὑμῖν	A	substitution		υμων		ok
 jer	7:23	264	2	3	πασαις	7:23	27	πάσαις	ℵ	omission	om	πασαις		ok
 jer	7:23	264	2	4	οπως αν ευ η υμιν	7:23	35-39	ὅπως ἂν εὖ ᾖ ὑμῖν.	ℵ*	omission	om	οπως αν ευ η υμιν		ok
@@ -1314,7 +1314,7 @@ jer	7:32	264	10	1	{Τάφεθ}	7:32	28	Τάφεθ	ℵ	substitution		Ταφετ	(
 jer	7:32	264	10	2	υιου Εννομ αλλ η φαραγξ	7:32	17-21	υἱοῦ Ἑννόμ, ἀλλ᾽ Ἡ φάραγξ	ℵ*	omission	om	υιου Εννομ αλλ η φαραγξ		ok
 jer	7:32	264	10	2	υιου Εννομ αλλ η φαραγξ	7:32	17-21	υἱοῦ Ἑννόμ, ἀλλ᾽ Ἡ φάραγξ	ℵᶜ·ᵃ	agrees			hab	ok
 jer	7:32	264	10	3	Ταφεθ 2°	7:32	28	Τάφεθ	A	addition	pr	ταφω		ok
-jer	7:32	265	1	1	δια				ℵᶜ·ᵃ	substitution		παρα		ambiguous
+jer	7:32	265	1	1	δια	7:32	29	διὰ	ℵᶜ·ᵃ	substitution		παρα		ok
 jer	7:33	265	2	1	βρωσιν	7:33	9	βρῶσιν	A	substitution		καταβρωμα πασῑ|		ok
 jer	7:34	265	3	1	{καταλύσω}	7:34	2	καταλύσω	ℵᶜ·ᵃ	substitution		καταλυσων		ok
 jer	7:34	265	3	1	{καταλύσω}	7:34	2	καταλύσω	ℵᶜ·ᵇ	agrees		-σω		ok
@@ -1331,9 +1331,9 @@ jer	8:1	265	4	2	αυτου	8:1	18	αὐτοῦ	Q	substitution		αυτω|		ok
 jer	8:1	265	4	3	προφητων	8:1	27	προφητῶν	ℵ	substitution		των προφ.		ok
 jer	8:1	265	4	3	προφητων	8:1	27	προφητῶν	A	substitution		των προφ. αυτων		ok
 jer	8:1	265	4	3	προφητων	8:1	27	προφητῶν	Q	substitution		των προφ. αυτων		ok
-jer	8:1	265	4	4	εν				ℵ	omission	om	εν		ambiguous
-jer	8:1	265	4	4	εν				A	omission	om	εν		ambiguous
-jer	8:1	265	4	4	εν				Q	omission	om	εν		ambiguous
+jer	8:1	265	4	4	εν	8:1	33	ἐν	ℵ	omission	om	εν		ok
+jer	8:1	265	4	4	εν	8:1	33	ἐν	A	omission	om	εν		ok
+jer	8:1	265	4	4	εν	8:1	33	ἐν	Q	omission	om	εν		ok
 jer	8:2	265	5	1	την σεληνην	8:2	8-9	τὴν σελήνην	Q	addition	pr	προς		ok
 jer	8:2	265	5	2	{στρατιὰν}	8:2	19	στρατιὰν	A	substitution		στρατειαν		ok
 jer	8:2	265	5	2	{στρατιὰν}	8:2	19	στρατιὰν	Q*	substitution		στρατειαν		ok
@@ -1871,7 +1871,7 @@ jer	12:6	273	9	3	λαλουσιν	12:6	29	λαλοῦσιν	Bᵃᵇ	substitution
 jer	12:6	273	9	3	λαλουσιν	12:6	29	λαλοῦσιν	ℵ	substitution		λαλησουσιν		ok
 jer	12:6	273	9	3	λαλουσιν	12:6	29	λαλοῦσιν	A	substitution		λαλησουσιν		ok
 jer	12:6	273	9	3	λαλουσιν	12:6	29	λαλοῦσιν	Q	substitution		λαλησουσιν		ok
-jer	12:6	273	9	4	προς				A	substitution		επι		ambiguous
+jer	12:6	273	9	4	προς	12:6	30	πρὸς	A	substitution		επι		ok
 jer	12:7	273	10	1	{Ἐνκαταλέλοιπα}	12:7	1	Ἐνκαταλέλοιπα	Bᵇ	substitution		εγκαταλελοιπα		ok
 jer	12:7	273	10	1	{Ἐνκαταλέλοιπα}	12:7	1	Ἐνκαταλέλοιπα	Q	substitution		εγκαταλελοιπα		ok
 jer	12:8	273	11	1	{ἔδωκεν}	12:8	10	ἔδωκεν	ℵ*	substitution		εδωκαν		ok
@@ -2123,7 +2123,7 @@ jer	14:6	277	8	5	οφθαλμοι αυτων	14:6	10-11	ὀφθαλμοὶ αὐ
 jer	14:6	277	8	5	οφθαλμοι αυτων	14:6	10-11	ὀφθαλμοὶ αὐτῶν,	ℵ¹ ᶠᵒʳᵗ ᵉᵗ ᵖᵒˢᵗᵉᵃ	agrees		οφθ. αυτ.		ok
 jer	14:6	277	8	6	χορτος	14:6	15	χόρτος.	A	addition	+	απο λαου αδικιας		ok
 jer	14:6	277	8	6	χορτος	14:6	15	χόρτος.	Q	addition	+	απο λαου αδικιας		ok
-jer	14:7	277	9	1	αι αμαρτιαι				Q	addition	pr	ει		ambiguous
+jer	14:7	277	9	1	αι αμαρτιαι	14:7	1-2	Αἱ ἁμαρτίαι	Q	addition	pr	ει		ok
 jer	14:7	277	9	2	σου 1°	14:7	10	σοῦ,	Q	addition	pr	του ονοματος		ok
 jer	14:7	277	9	3	οτι 2°	14:7	18	ὅτι	Q	omission	om	οτι	2°	ok
 jer	14:8	277	10	1	{σώζεις}	14:8	5	σώζεις	ℵ	substitution		σωσεις		ok
@@ -2429,8 +2429,8 @@ jer	16:16	282	6	1	τους αλεεις (αλειεις ℵ? αλιεις Bᵃ?�
 jer	16:16	282	6	1	τους αλεεις (αλειεις ℵ? αλιεις Bᵃ?ᵇQ)	16:16	5	ἁλεεῖς	ℵ?	substitution		αλειεις		ok
 jer	16:16	282	6	1	τους αλεεις (αλειεις ℵ? αλιεις Bᵃ?ᵇQ)	16:16	5	ἁλεεῖς	Bᵃ?ᵇ	substitution		αλιεις		ok
 jer	16:16	282	6	1	τους αλεεις (αλειεις ℵ? αλιεις Bᵃ?ᵇQ)	16:16	5	ἁλεεῖς	Q	substitution		αλιεις		ok
-jer	16:16	282	6	2	τους πολλους				ℵ	omission	om	τους		ambiguous
-jer	16:16	282	6	2	τους πολλους				Q	omission	om	τους		ambiguous
+jer	16:16	282	6	2	τους πολλους	16:16	6-7	τοὺς πολλούς,	ℵ	omission	om	τους		ok
+jer	16:16	282	6	2	τους πολλους	16:16	6-7	τοὺς πολλούς,	Q	omission	om	τους		ok
 jer	16:16	282	6	3	αποστελω	16:16	16	ἀποστελῶ	ℵ*	substitution		αποστελλω		ok
 jer	16:16	282	6	3	αποστελω	16:16	16	ἀποστελῶ	ℵᶜ·ᵃ	agrees		-στελω		ok
 jer	16:16	282	6	4	τους πολλους 2°	16:16	17-18	τοὺς πολλοὺς	Q	omission	om	τους		ok
@@ -2541,8 +2541,8 @@ jer	17:18	284	6	3	πτοηθειην	17:18	13	πτοηθείην	A	omission	om	�
 jer	17:18	284	6	4	ημεραν	17:18	18	ἡμέραν	A	substitution		λιμον		ok
 jer	17:18	284	6	5	{σύντριμμα}	17:18	21	σύντριμμα	ℵ	substitution		συντριμα		ok
 jer	17:19	284	7	1	Κυριος	17:19	3	Κύριος	Qᵐᵍ	addition	+	προς με	※	ok
-jer	17:19	284	7	2	ταις πυλαις				A	omission	om	ταις		ambiguous
-jer	17:19	284	7	2	ταις πυλαις				Q	omission	om	ταις		ambiguous
+jer	17:19	284	7	2	ταις πυλαις	17:19	8-9	ταῖς πύλαις	A	omission	om	ταις		ok
+jer	17:19	284	7	2	ταις πυλαις	17:19	8-9	ταῖς πύλαις	Q	omission	om	ταις		ok
 jer	17:19	284	7	3	εν αυταις (1°)	17:19	16-17	ἐν αὐταῖς	Q*	omission	om	εν αυταις	(1°)	ok
 jer	17:19	284	7	3	εν αυταις (1°)	17:19	16-17	ἐν αὐταῖς	Qᵐᵍ	addition		εν αυταις αυτοι ϗ οι	hab ※	ok
 jer	17:19	284	7	4	{βασιλεῖς Ἰούδα καὶ ἐν αἷς ἐκπορεύονται ἐν αὐταῖς}	17:19	18-25	βασιλεῖς Ἰούδα καὶ ἐν αἷς ἐκπορεύονται ἐν αὐταῖς,	B*	remark		βασιλεις Ιουδα και εν αις εκπορευονται εν αυταις	bis scr eadem prorsus	ok
@@ -4092,7 +4092,7 @@ jer	27:37	307	5	2	τον συμμικτον (σῡ|μ. ℵ)	50:37	8-9	τὸν σ
 jer	27:37	307	5	2	τον συμμικτον (σῡ|μ. ℵ)	50:37	9	σύμμικτον	ℵ	agrees		σῡ|μ.	division	ok
 jer	27:37	307	5	3	τον εν μεσω	50:37	10-12	τὸν ἐν μέσῳ	ℵ*	omission	om	τον		ok
 jer	27:37	307	5	3	τον εν μεσω	50:37	10-12	τὸν ἐν μέσῳ	ℵ?	agrees			superscr	ok
-jer	27:37	307	5	4	αυτης				Qᵃ	substitution		αυτων		ambiguous
+jer	27:37	307	5	4	αυτης	50:37	13	αὐτῆς,	Qᵃ	substitution		αυτων		ok
 jer	27:37	307	5	5	ωσει	50:37	16	ὡσεὶ	A	substitution		ως		ok
 jer	27:37	307	5	5	ωσει	50:37	16	ὡσεὶ	Q*	substitution		ως		ok
 jer	27:37	307	5	5	ωσει	50:37	16	ὡσεὶ	Qᵐᵍ	agrees		ωσει		ok
@@ -4592,7 +4592,7 @@ jer	29:4	314	4	2	{Σειδῶνα}	47:4	17	Σειδῶνα	Q	substitution		Σι�
 jer	29:4	314	4	3	{βοηθείας}	47:4	23	βοηθείας	ℵ	substitution		βοηθιας		ok
 jer	29:4	314	4	4	{ἐξολεθρεύσει}	47:4	26	ἐξολεθρεύσει	Bᵇ	substitution		εξολοθρευσει		ok
 jer	29:4	314	4	4	{ἐξολεθρεύσει}	47:4	26	ἐξολεθρεύσει	ℵ	substitution		εξωλεθρ.		ok
-jer	29:4	314	4	5	τους καταλοιπους				A	substitution		τας καταλ.		ambiguous
+jer	29:4	314	4	5	τους καταλοιπους	47:4	28-29	τοὺς καταλοίπους	A	substitution		τας καταλ.		ok
 jer	29:5	314	5	1	{ἀπερίφη}	47:5	5	ἀπερίφη	Bᵇ	substitution		απερριφη		ok
 jer	29:5	314	5	2	οι καταλοιποι	47:5	8-9	οἱ κατάλοιποι	A	substitution		τα καταλοιπα		ok
 jer	29:6	314	6	1	του κυριου	47:6	3-4	τοῦ κυρίου;	A	omission	om	του		ok
@@ -4620,7 +4620,7 @@ jer	29:9	314	9	3	βαθυνατε	49:8	5	βαθύνατε	Q	addition	+	εαυτ�
 jer	29:9	314	9	4	{κάθισιν}	49:8	7	κάθισιν	A	substitution		καθησιν		ok
 jer	29:9	314	9	5	{κατοικοῦντες}	49:8	9	κατοικοῦντες	ℵ*	substitution		κατοικουνται		ok
 jer	29:9	314	9	5	{κατοικοῦντες}	49:8	9	κατοικοῦντες	ℵᶜ·ᵃ	agrees		-τες		ok
-jer	29:9	314	9	6	εν				Q	omission	om	εν		ambiguous
+jer	29:9	314	9	6	εν	49:8	10	ἐν	Q	omission	om	εν		ok
 jer	29:9	314	9	7	{Δαιδάμ}	49:8	11	Δαιδάμ,	ℵ	substitution		Δαιδαν		ok
 jer	29:9	314	9	7	{Δαιδάμ}	49:8	11	Δαιδάμ,	A	substitution		Δαιδαν		ok
 jer	29:9	314	9	8	επ 1°	49:8	16	ἐπ᾽	B*	agrees		επ|		ok
@@ -6150,7 +6150,7 @@ jer	38:22	336	9	3	σωτηρια	31:22	14	σωτηρίᾳ	ℵ	substitution		σω
 jer	38:23	337	1	1	οτι	31:23	1	ὅτι	ℵ	omission	om	οτι		ok
 jer	38:23	337	1	1	οτι	31:23	1	ὅτι	A	omission	om	οτι		ok
 jer	38:23	337	1	1	οτι	31:23	1	ὅτι	Q	omission	om	οτι		ok
-jer	38:23	337	1	2	Κυριος				Qᵐᵍ	addition	+	των δυναμεω̄| θ̅ς̅ Ι̅η̅λ̅	※	ambiguous
+jer	38:23	337	1	2	Κυριος	31:23	4	Κύριος	Qᵐᵍ	addition	+	των δυναμεω̄| θ̅ς̅ Ι̅η̅λ̅	※	ok
 jer	38:23	337	1	3	{Ἰούδα}	31:23	12	Ἰούδα	ℵ*	substitution		Ιουδεα		ok
 jer	38:23	337	1	4	αιχμαλωσιαν	31:23	20	αἰχμαλωσίαν	Q	substitution		αποικιαν		ok
 jer	38:24	337	2	1	ενοικουντες	31:24	2	ἐνοικοῦντες	ℵᶜ·ᵃ	addition	pr	οι		ok
@@ -6176,7 +6176,7 @@ jer	38:27	337	4	4	{Ἰουδά}	31:27	14	Ἰουδά,	Bᵃᵇ	substitution		Ιο
 jer	38:27	337	4	4	{Ἰουδά}	31:27	14	Ἰουδά,	A	substitution		Ιουδαν		ok
 jer	38:27	337	4	4	{Ἰουδά}	31:27	14	Ἰουδά,	Q	substitution		Ιουδαν		ok
 jer	38:27	337	4	4	{Ἰουδά}	31:27	14	Ἰουδά,	Qᵐᵍ	addition	pr	οικον	※	ok
-jer	38:28	337	5	1	επ				ℵ*	substitution		α	incep	ambiguous
+jer	38:28	337	5	1	επ	31:28	5	ἐπ᾽	ℵ*	substitution		α	incep	ok
 jer	38:28	337	5	2	καθαιρειν	31:28	7	καθαιρεῖν	Qᵐᵍ	addition	pr	εκτειλλειν ϗ κατασπαν ϗ	※	ok
 jer	38:28	337	5	2	καθαιρειν	31:28	7	καθαιρεῖν	Qᵐᵍ	addition	+	ϗ απολλυει̅|	※	ok
 jer	38:28	337	5	3	γρηγορησω	31:28	11	γρηγορήσω	ℵ*	substitution		εγρηγορησω		ok
@@ -6329,7 +6329,7 @@ jer	39:7	339	5	6	σοι	32:7	21	σοὶ	Qᵃ	agrees		σοι		ok
 jer	39:7	339	5	7	κρισις	32:7	22	κρίσις	ℵ	substitution		κριμα		ok
 jer	39:7	339	5	7	κρισις	32:7	22	κρίσις	A	substitution		κριμα		ok
 jer	39:7	339	5	7	κρισις	32:7	22	κρίσις	Q	substitution		κριμα		ok
-jer	39:8	339	6	1	προς				ℵ*	substitution		θ	incep	ambiguous
+jer	39:8	339	6	1	προς	32:8	3	πρὸς	ℵ*	substitution		θ	incep	ok
 jer	39:8	339	6	2	Σαμωλ	32:8	7	Σαμὼλ	Bᵇ	substitution		Σαλωμ		ok
 jer	39:8	339	6	2	Σαμωλ	32:8	7	Σαμὼλ	ℵᶜ·ᵃ ⁽?⁾	substitution		Σαλωμ		ok
 jer	39:8	339	6	2	Σαμωλ	32:8	7	Σαμὼλ	A	substitution		Σαλωμ		ok
@@ -6372,8 +6372,8 @@ jer	39:12	340	1	2	ανδρων των παρεστηκοτων	32:12	21-23	ἀν
 jer	39:12	340	1	3	γραφοντων	32:12	25	γραφόντων	Q	substitution		γραψαντων		ok
 jer	39:12	340	1	4	των Ιουδαιων	32:12	34-35	τῶν Ἰουδαίων	A	addition	+	παντων		ok
 jer	39:12	340	1	4	των Ιουδαιων	32:12	34-35	τῶν Ἰουδαίων	Q	addition	pr	παντων		ok
-jer	39:12	340	1	5	εν				A	addition	pr	καθημενων		ambiguous
-jer	39:12	340	1	5	εν				Q	addition	pr	καθημενων		ambiguous
+jer	39:12	340	1	5	εν	32:12	37	ἐν	A	addition	pr	καθημενων		ok
+jer	39:12	340	1	5	εν	32:12	37	ἐν	Q	addition	pr	καθημενων		ok
 jer	39:14	340	2	1	θησεις	32:14	17	θήσεις	ℵ*	substitution		καθησεις		ok
 jer	39:14	340	2	1	θησεις	32:14	17	θήσεις	ℵᶜ·ᵃ⁽?⁾	substitution		καταθησεις		ok
 jer	39:14	340	2	2	αυτο	32:14	18	αὐτὸ	ℵ	omission	om	αυτο		ok
@@ -6496,7 +6496,7 @@ jer	39:32	341	9	2	των υιων	32:32	5-6	τῶν υἱῶν	ℵ	omission	om	�
 jer	39:32	341	9	2	των υιων	32:32	5-6	τῶν υἱῶν	A	omission	om	των		ok
 jer	39:32	341	9	2	των υιων	32:32	5-6	τῶν υἱῶν	Q*	omission	om	των υιων		ok
 jer	39:32	341	9	2	των υιων	32:32	5-6	τῶν υἱῶν	Qᵐᵍ	agrees		υιων	hab sub ※	ok
-jer	39:32	341	9	3	Ιουδα				Qᵐᵍ	addition	pr	υιων	※	ambiguous
+jer	39:32	341	9	3	Ιουδα	32:32	9	Ἰούδα	Qᵐᵍ	addition	pr	υιων	※	ok
 jer	39:32	341	9	4	ων	32:32	10	ὧν	Q	substitution		οτι		ok
 jer	39:32	341	9	5	πικραναι	32:32	12	πικρᾶναί	ℵ	substitution		παραπικραναι		ok
 jer	39:32	341	9	5	πικραναι	32:32	12	πικρᾶναί	A	substitution		παραπικραναι		ok
@@ -6707,7 +6707,7 @@ jer	40:12	344	5	7	εν 2°	33:12	21	ἐν	A	addition	pr	και		ok
 jer	40:12	344	5	7	εν 2°	33:12	21	ἐν	Q	addition	pr	και		ok
 jer	40:12	344	5	8	προβατα	33:12	29	πρόβατα,	A	substitution		προβατων		ok
 jer	40:12	344	5	8	προβατα	33:12	29	πρόβατα,	Q	substitution		ποιμνια		ok
-jer	40:13	344	6	1	{πόλεσιν}				Qᵃ	substitution		πολεσι	(1° et 3°)	ambiguous
+jer	40:13	344	6	1	{πόλεσιν}	33:13	2	πόλεσιν	Qᵃ	substitution		πολεσι	(1° et 3°)	ok
 jer	40:13	344	6	2	{ὀρινῆς}	33:13	4	ὀρινῆς	Bᵃᵇ	substitution		ορεινης		ok
 jer	40:13	344	6	3	και εν πολεσιν της σεφηλα	33:13	5-9	καὶ ἐν πόλεσιν τῆς σεφηλὰ	A	omission	om	και εν πολεσιν της σεφηλα		ok
 jer	40:13	344	6	4	πολεσιν 4°	33:13	26	πόλεσιν	ℵ	addition	pr	ταις		ok
@@ -6870,7 +6870,7 @@ jer	41:18	347	2	1	τους μη στησαντας την διαθηκην μο�
 jer	41:18	347	2	2	την διαθηκην (2°)	34:18	13-14	τὴν διαθήκην	Qᵐᵍ	substitution		τους λογους της διαθηκης μου	※	ok
 jer	41:18	347	2	3	μου 2°	34:18	15	μου	ℵ*	omission	om	μου	2°	ok
 jer	41:18	347	2	3	μου 2°	34:18	15	μου	ℵ?⁽ᵐᵍ⁾	agrees			hab	ok
-jer	41:18	347	2	4	εποιησαν				Qᵐᵍ	addition	+	εις δυο	※	ambiguous
+jer	41:18	347	2	4	εποιησαν	34:18	17	ἐποίησαν	Qᵐᵍ	addition	+	εις δυο	※	ok
 jer	41:18	347	2	5	ον	34:18	23	ὃν	ℵ	omission	om	ον		ok
 jer	41:19	347	3	1	Ιουδα	34:19	3	Ἰούδα	Qᵐᵍ	addition	+	ϗ αρχοντων Ι̅λ̅η̅μ̅		ok
 jer	41:19	347	3	2	δυναστας	34:19	6	δυνάστας	Qᵐᵍ	substitution		ευνουχους		ok
@@ -7137,13 +7137,13 @@ jer	43:6	350	5	4	εν ωσι	36:6	19-20	ἐν ὠσὶ	Aᵃ?	substitution		εν 
 jer	43:6	350	5	4	εν ωσι	36:6	19-20	ἐν ὠσὶ	Q	substitution		εις τα ωτα		ok
 jer	43:6	350	5	5	Ιουδα	36:6	22	Ἰούδα	A	substitution		του λαου		ok
 jer	43:6	350	5	6	{πόλεως}	36:6	26	πόλεως	Q	substitution		πολεων		ok
-jer	43:6	350	5	7	αναγνωση				Q	addition	pr	και		ambiguous
+jer	43:6	350	5	7	αναγνωση	36:6	28	ἀναγνώσῃ	Q	addition	pr	και		ok
 jer	43:7	350	6	1	εκ	36:7	10	ἐκ	A	substitution		απο		ok
 jer	43:7	350	6	1	εκ	36:7	10	ἐκ	Q	substitution		απο		ok
 jer	43:7	350	6	2	{ὁδοῦ}	36:7	12	ὁδοῦ	ℵ*	substitution		οδο		ok
 jer	43:7	350	6	2	{ὁδοῦ}	36:7	12	ὁδοῦ	ℵ?	agrees		υ	superscr	ok
 jer	43:7	350	6	3	ο θυμος	36:7	18-19	ὁ θυμὸς	A	addition	+	κ̅υ̅		ok
-jer	43:7	350	6	4	Κυριου				A	omission	om	Κυριου		ambiguous
+jer	43:7	350	6	4	Κυριου	36:7	23	Κυρίου	A	omission	om	Κυριου		ok
 jer	43:7	350	6	5	ην	36:7	24	ἣν	A*	substitution		η		ok
 jer	43:7	350	6	5	ην	36:7	24	ἣν	A¹	agrees		ν	superscr	ok
 jer	43:7	350	6	6	ελαλησεν	36:7	25	ἐλάλησεν	A	addition	+	κ̅ς̅		ok
@@ -7539,7 +7539,7 @@ jer	44:20	355	2	3	πεσετω	37:20	5	πεσέτω	Qᵐᵍ	addition	+	δη	(sub
 jer	44:20	355	2	4	{Ἰωναθὰμ}	37:20	18	Ἰωναθὰμ	ℵ	substitution		Ιωναθαν		ok
 jer	44:20	355	2	4	{Ἰωναθὰμ}	37:20	18	Ἰωναθὰμ	A	substitution		Ιωναθαν		ok
 jer	44:20	355	2	4	{Ἰωναθὰμ}	37:20	18	Ἰωναθὰμ	Q	substitution		Ιωναθαν		ok
-jer	44:21	355	3	1	της φυλακης				Q	omission	om	της		ambiguous
+jer	44:21	355	3	1	της φυλακης	37:21	10-11	τῆς φυλακῆς,	Q	omission	om	της		ok
 jer	44:21	355	3	2	{ἐξέλιπον}	37:21	23	ἐξέλιπον	ℵᶜ·ᵃ	substitution		εξελειπον		ok
 jer	44:21	355	3	2	{ἐξέλιπον}	37:21	23	ἐξέλιπον	A	substitution		εξελειπον		ok
 jer	45:1	355	4	1	Σαφανιας	38:1	3	Σαφανίας	Q*	substitution		Σαφατ		ok
@@ -7718,8 +7718,8 @@ jer	45:25	357	9	1	{ἐλάλησά}	38:25	7	ἐλάλησά	Qᵐᵍ	agrees		σα
 jer	45:25	357	9	2	{ἔλθωσιν, εἴπωσίν}	38:25	10-14	ἔλθωσιν πρὸς σὲ καὶ εἴπωσίν	Qᵃ	substitution		ελθωσι, ειπωσι		ok
 jer	45:25	357	9	3	ελαλησεν σοι ο βασιλευς	38:25	19-22	ἐλάλησέν σοι ὁ βασιλεύς;	Q*	substitution		ελαλησας προς τον βασιλεα		ok
 jer	45:25	357	9	3	ελαλησεν σοι ο βασιλευς	38:25	19-22	ἐλάλησέν σοι ὁ βασιλεύς;	Qᵐᵍ	agrees		ελαλησεν σοι ο β.		ok
-jer	45:25	357	9	4	σοι				ℵ*	omission	om	σοι		ambiguous
-jer	45:25	357	9	4	σοι				ℵᶜ·ᵃ⁽?⁾	agrees			superscr	ambiguous
+jer	45:25	357	9	4	σοι	38:25	20	σοι	ℵ*	omission	om	σοι		ok
+jer	45:25	357	9	4	σοι	38:25	20	σοι	ℵᶜ·ᵃ⁽?⁾	agrees			superscr	ok
 jer	45:25	357	9	5	κρυψης	38:25	24	κρύψῃς	A	addition	pr	δη		ok
 jer	45:26	357	10	1	τον ελεον	38:26	6-7	τὸν ἔλεόν	ℵ	substitution		το ελεος		ok
 jer	45:26	357	10	1	τον ελεον	38:26	6-7	τὸν ἔλεόν	A	substitution		το ελεος		ok
@@ -8449,7 +8449,7 @@ jer	51:8	367	7	3	κατοικειν	44:8	18	κατοικεῖν	ℵ*	substitutio
 jer	51:8	367	7	3	κατοικειν	44:8	18	κατοικεῖν	Q	substitution		οικειν		ok
 jer	51:8	367	7	4	ινα 1°	44:8	20	ἵνα	ℵᶜ·ᵃ	addition	pr	ϗ		ok
 jer	51:8	367	7	5	και 1°	44:8	22	καὶ	ℵ	omission	om	και	1°	ok
-jer	51:8	367	7	6	εν				A	omission	om	εν		ambiguous
+jer	51:8	367	7	6	εν	44:8	30	ἐν	A	omission	om	εν		ok
 jer	51:8	367	7	7	πασιν	44:8	31	πᾶσιν	Q	omission	om	πασιν		ok
 jer	51:8	367	7	8	{ἔθνεσιν}	44:8	33	ἔθνεσιν	Q	substitution		εθνεσι		ok
 jer	51:9	367	8	1	κακων 1°	44:9	5	κακῶν	A	substitution		εργων		ok
@@ -8612,8 +8612,8 @@ jer	51:26	369	6	9	Κυριος 2°	44:26	34	Κύριος,	ℵ	addition	pr	κ̅ς
 jer	51:26	369	6	9	Κυριος 2°	44:26	34	Κύριος,	A	addition	pr	κ̅ς̅		ok
 jer	51:26	369	6	9	Κυριος 2°	44:26	34	Κύριος,	Q	addition	pr	κ̅ς̅		ok
 jer	51:26	369	6	10	επι	44:26	35	ἐπὶ	Q	substitution		εν		ok
-jer	51:26	369	6	11	γη Αιγυπτω				ℵ*	substitution		τη γη Αιγυπτου		ambiguous
-jer	51:26	369	6	11	γη Αιγυπτω				ℵ?	omission	om	τη		ambiguous
+jer	51:26	369	6	11	γη Αιγυπτω	44:26	37-38	γῇ Αἰγύπτῳ.	ℵ*	substitution		τη γη Αιγυπτου		ok
+jer	51:26	369	6	11	γη Αιγυπτω	44:26	37-38	γῇ Αἰγύπτῳ.	ℵ?	omission	om	τη		ok
 jer	51:27	369	7	1	οτι	44:27	1	ὅτι	A	addition	+	ιδου		ok
 jer	51:27	369	7	1	οτι	44:27	1	ὅτι	Q	addition	+	ιδου		ok
 jer	51:27	369	7	2	αγαθωσαι	44:27	11	ἀγαθῶσαι,	A	substitution		αγαθυναι		ok

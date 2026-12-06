@@ -224,7 +224,7 @@ judg	2:14	511	13	2	εις χειρας	2:14	11-12	εἰς χεῖρας	A	substi
 judg	2:14	511	13	3	κατεπρονομευσαν	2:14	15	κατεπρονόμευσαν	A	substitution		επρονομευσαν		ok
 judg	2:14	512	1	1	{ἀπέδοτο}	2:14	18	ἀπέδοτο	A	substitution		απεδοντο		ok
 judg	2:14	512	1	2	χερσι	2:14	21	χερσὶ	A	substitution		χειρι		ok
-judg	2:14	512	1	3	εχθρων αυτων				A	substitution		προνομευοντων		ambiguous
+judg	2:14	512	1	3	εχθρων αυτων	2:14	23-24	ἐχθρῶν αὐτῶν	A	substitution		προνομευοντων		ok
 judg	2:14	512	1	4	{ἠδυνήθησαν}	2:14	28	ἠδυνήθησαν	A	substitution		ηδυνασθησαν		ok
 judg	2:14	512	1	5	των εχθρων 2°	2:14	33-34	τῶν ἐχθρῶν	A	omission	om	των		ok
 judg	2:15	512	2	1	εξεπορευοντο	2:15	4	ἐξεπορεύοντο.	A	substitution		επορνευον		ok
@@ -401,7 +401,7 @@ judg	4:14	516	9	3	οτι 2°	4:14	21	ὅτι	A	substitution		ουχ ιδου		ok
 judg	4:14	516	9	4	εξελευσεται	4:14	23	ἐξελεύσεται	A	substitution		ελευσεται		ok
 judg	4:14	516	9	5	κατα	4:14	29	κατὰ	A	substitution		απο		ok
 judg	4:15	516	10	1	επανωθεν	4:15	24	ἐπάνωθεν	A	substitution		απο		ok
-judg	4:16	517	1	1	εως				A	addition	pr	και		ambiguous
+judg	4:16	517	1	1	εως	4:16	11	ἕως	A	addition	pr	και		ok
 judg	4:16	517	1	2	Αρεισωθ	4:16	12	Ἁρείσωθ	A	substitution		δρυμου		ok
 judg	4:16	517	1	3	παρεμβολη	4:16	18	παρεμβολὴ	A	addition	pr	η		ok
 judg	4:17	517	2	1	εφυγεν	4:17	3	ἔφυγεν	A	substitution		ανεχωρησεν		ok
@@ -419,7 +419,7 @@ judg	4:19	517	4	1	περιεβαλεν αυτον	4:19	23-24	περιέβαλε�
 judg	4:20	517	5	1	Σεισαρα	4:20	5	Σεισαρά	A	omission	om	Σεισαρα		ok
 judg	4:20	517	5	2	δη	4:20	7	δὴ	A	omission	om	δη		ok
 judg	4:20	517	5	3	επι την θυραν	4:20	8-10	ἐπὶ τὴν θύραν	A	substitution		εν τη θυρα		ok
-judg	4:20	517	5	4	ανηρ				A	substitution		τις		ambiguous
+judg	4:20	517	5	4	ανηρ	4:20	16	ἀνὴρ	A	substitution		τις		ok
 judg	4:20	517	5	5	ειπη (bis scr B)	4:20	24	εἴπῃ	A	addition	+	σοι		ok
 judg	4:20	517	5	5	ειπη (bis scr B)	4:20	24	εἴπῃ	B	remark			bis scr	ok
 judg	4:20	517	5	6	ει	4:20	25	Εἰ	A	omission	om	ει		ok
@@ -475,7 +475,7 @@ judg	5:7	518	6	2	δυνατοι	5:7	2	δυνατοὶ	A	substitution		φραζω
 judg	5:7	518	6	3	αναστη 1°	5:7	8	ἀναστῇ	A	substitution		εξανεστη		ok
 judg	5:7	518	6	4	εως ου 2°	5:7	10-11	ἕως οὗ	A	substitution		οτι		ok
 judg	5:7	518	6	5	αναστη 2°	5:7	12	ἀναστῇ	A	substitution		ανεστη		ok
-judg	5:7	518	6	6	Ισραηλ				A	addition	pr	τω		ambiguous
+judg	5:7	518	6	6	Ισραηλ	5:7	15	Ἰσραήλ.	A	addition	pr	τω		ok
 judg	5:8	518	7	1	εξελεξαντο	5:8	1	ἐξελέξαντο	A	substitution		ηρετισαν		ok
 judg	5:8	518	7	2	καινους (κεν. A* καιν. A¹ ᵛⁱᵈ)	5:8	3	καινούς,	B	agrees			seq spat 1 lit in	ok
 judg	5:8	518	7	2	καινους (κεν. A* καιν. A¹ ᵛⁱᵈ)	5:8	3	καινούς,	A*	substitution		κεν.		ok
@@ -689,7 +689,7 @@ judg	6:25	524	1	1	ταυρον	6:25	15	ταῦρον	A	substitution		σιτευ�
 judg	6:25	524	1	2	ος εστιν τω πατρι	6:25	16-19	ὅς ἐστιν τῷ πατρί	A	substitution		του π̅ρ̅ς̅		ok
 judg	6:25	524	1	3	και 3°	6:25	21	καὶ	A	omission	om	και	3°	ok
 judg	6:25	524	1	4	δευτερον επταετη	6:25	23-24	δεύτερον ἑπταετῆ,	A	substitution		τον δευτ. τον επτ.		ok
-judg	6:25	524	1	5	τω πατρι				A	substitution		του π̅ρ̅ς̅		ambiguous
+judg	6:25	524	1	5	τω πατρι	6:25	33-34	τῷ πατρί	A	substitution		του π̅ρ̅ς̅		ok
 judg	6:25	524	1	6	αυτο	6:25	41	αὐτὸ	A	substitution		αυτης		ok
 judg	6:25	524	1	7	ολεθρευσεις	6:25	42	ὀλεθρεύσεις·	A	substitution		εκκοψαται		ok
 judg	6:26	524	2	1	τω κυριω	6:26	4-5	τῷ κυρίῳ	A	omission	om	τω		ok
@@ -778,7 +778,7 @@ judg	7:3	525	11	2	εν ωσιν	7:3	5-6	ἐν ὠσὶν	A	substitution		εις 
 judg	7:3	525	11	3	ο φοβ. και δειλος	7:3	11-14	ὁ φοβούμενος καὶ δειλός;	A	substitution		δειλος και φοβ.		ok
 judg	7:3	525	11	4	επιστρεφετω ... επεστρεψεν	7:3	15-22	ἐπιστρεφέτω καὶ ἐκχωρείτω ἀπὸ ὄρους Γαλαάδ. καὶ ἐπέστρεψεν	A	substitution		αποστραφητω· και εξωρμη|σεν απο του ορους του Γαλααδ·| και απεστραφησαν		ok
 judg	7:4	526	1	1	κατενεγκον	7:4	10	κατένεγκον	A	substitution		καταγαγε		ok
-judg	7:4	526	1	2	προς				A	substitution		εις		ambiguous
+judg	7:4	526	1	2	προς	7:4	12	πρὸς	A	substitution		εις		ok
 judg	7:4	526	1	3	εκκαθαρω σοι αυτον εκει	7:4	16-19	ἐκκαθαρῶ σοι αὐτὸν ἐκεῖ·	A	substitution		δοκιμω αυτους σοι εκειθεν		ok
 judg	7:4	526	1	4	συν σοι	7:4	29-30	σὺν σοί,		substitution		μετα σου	(bis)	unattributed
 judg	7:4	526	1	4	συν σοι	7:4	33-34	σὺν σοί·		substitution		μετα σου	(bis)	unattributed
@@ -969,7 +969,7 @@ judg	8:12	529	8	3	εξεστησεν	8:12	25	ἐξέστησεν.	A	substitution
 judg	8:13	529	9	1	επεστρεψεν	8:13	2	ἐπέστρεψεν	A	substitution		ανεστρεψεν		ok
 judg	8:13	529	9	2	απο της παραταξεως	8:13	6-8	ἀπὸ τῆς παρατάξεως	A	substitution		εκ του πολεμου		ok
 judg	8:13	529	9	3	επανωθεν	8:13	10	ἐπάνωθεν	A	omission	om	επανωθεν		ok
-judg	8:13	529	9	4	της παραταξεως				A	substitution		αναβασεως		ambiguous
+judg	8:13	529	9	4	της παραταξεως	8:13	11-12	τῆς παρατάξεως	A	substitution		αναβασεως		ok
 judg	8:14	529	10	1	{συνέλαβεν}	8:14	2	συνέλαβεν	A	substitution		συνελαβον		ok
 judg	8:14	529	10	2	απο	8:14	4	ἀπὸ	A	substitution		εκ		ok
 judg	8:14	529	10	3	εγραψεν	8:14	12	ἔγραψεν	A	substitution		απεγραψατο		ok
@@ -1062,7 +1062,7 @@ judg	8:34	531	8	5	θλιβοντων αυτους	8:34	17-18	θλιβόντων 
 judg	8:34	531	8	6	κυκλοθεν	8:34	19	κυκλόθεν.	Aᵃ	agrees		λο	sup ras	ok
 judg	8:35	531	9	1	αυτος εστιν	8:35	9-10	αὐτός ἐστιν	A	omission	om	αυτος εστιν		ok
 judg	8:35	531	9	2	παντα τα αγαθα α	8:35	13-16	πάντα τὰ ἀγαθὰ ἃ	A	substitution		πασαν την αγαθωσυνην ην		ok
-judg	8:35	531	9	3	μετα				Aᵃ	agrees		μ	sup ras	ambiguous
+judg	8:35	531	9	3	μετα	8:35	18	μετὰ	Aᵃ	agrees		μ	sup ras	ok
 judg	9:1	531	10	1	Συχεμ	9:1	7	Συχὲμ	A	substitution		Σικιμα		ok
 judg	9:1	531	10	2	αδελφους μητρος	9:1	9-10	ἀδελφοὺς μητρὸς	A	substitution		τους αδ. της μ̅ρ̅ς̅		ok
 judg	9:1	531	10	3	συγγενιαν (συγγενειαν Bᵃᵇ) οικου	9:1	19-20	συγγενίαν οἴκου	A	substitution		την συγγενειαν του οικου		ok
@@ -1253,7 +1253,7 @@ judg	9:42	535	8	2	αγρον	9:42	10	ἀγρὸν	Bᵃᵇ	addition	pr	τον	(su
 judg	9:42	535	8	2	αγρον	9:42	10	ἀγρὸν	A	substitution		το παιδιον		ok
 judg	9:42	535	8	3	ανηγγειλεν	9:42	12	ἀνήγγειλεν	A	substitution		απηγγελη		ok
 judg	9:43	535	9	1	ελαβεν	9:43	2	ἔλαβεν	A	substitution		παρελαβεν		ok
-judg	9:43	535	9	2	αυτους				A	substitution		αυτον		ambiguous
+judg	9:43	535	9	2	αυτους	9:43	7	αὐτοὺς	A	substitution		αυτον		ok
 judg	9:43	535	9	3	εις	9:43	8	εἰς	A	omission	om	εις		ok
 judg	9:43	535	9	4	αγρω	9:43	14	ἀγρῷ	A	substitution		αυτω		ok
 judg	9:43	535	9	5	ο λαος	9:43	19-20	ὁ λαὸς	A	omission	om	ο		ok
@@ -1284,10 +1284,10 @@ judg	9:48	536	4	2	τας αξινας (αξειν. B*)	9:48	18	ἀξίνας	B*	
 judg	9:48	536	4	3	κλαδον ξυλου	9:48	25-26	κλάδον ξύλου	A	substitution		φορτιον ξυλων		ok
 judg	9:48	536	4	4	ηρεν και εθηκεν επ ωμων	9:48	28-32	ἦρεν καὶ ἔθηκεν ἐπ᾽ ὤμων	A	substitution		ελαβεν αυτο και επεθηκεν επι τους ωμους		ok
 judg	9:48	536	4	5	τω λαω τω	9:48	36-38	τῷ λαῷ τῷ	A	substitution		προς τον λαον τον		ok
-judg	9:48	536	4	6	ο				A	substitution		τι		ambiguous
+judg	9:48	536	4	6	ο	9:48	41	Ὃ	A	substitution		τι		ok
 judg	9:48	536	4	7	ως	9:48	47	ὡς	A	addition	+	και		ok
-judg	9:49	536	5	1	γε				A	omission	om	γε		ambiguous
-judg	9:49	536	5	2	ανηρ				A	substitution		αυτοι εκαστος		ambiguous
+judg	9:49	536	5	1	γε	9:49	4	γε	A	omission	om	γε		ok
+judg	9:49	536	5	2	ανηρ	9:49	5	ἀνὴρ	A	substitution		αυτοι εκαστος		ok
 judg	9:49	536	5	3	κλαδον	9:49	6	κλάδον	A	substitution		φορτιον		ok
 judg	9:49	536	5	4	πας ανηρ	9:49	7-8	πᾶς ἀνὴρ	A	omission	om	πας ανηρ		ok
 judg	9:49	536	5	5	και επορευθ.	9:49	9-10	καὶ ἐπορεύθησαν	A	addition	pr	και ηραν		ok
@@ -1345,7 +1345,7 @@ judg	10:5	537	7	1	Ιαειρ	10:5	3	Ἰαείρ,	A	substitution		Αειρ		ok
 judg	10:5	537	7	2	Ραμνων	10:5	7	Ῥαμνών.	A	substitution		Ραμμω		ok
 judg	10:6	537	8	1	ποιησαι	10:6	6	ποιῆσαι	Bᵃᵇ	addition	pr	του	(superscr)	ok
 judg	10:6	537	8	2	ενωπιον	10:6	9	ἐνώπιον	A	substitution		εναντι		ok
-judg	10:6	537	8	3	εδουλευσαν				A	substitution		ελατρευσαν		ambiguous
+judg	10:6	537	8	3	εδουλευσαν	10:6	12	ἐδούλευσαν	A	substitution		ελατρευσαν		ok
 judg	10:6	537	8	4	τοις Βααλειμ	10:6	13-14	τοῖς Βααλεὶμ	A	substitution		ταις Β.		ok
 judg	10:6	537	8	5	Αραδ και τοις θ. Σιδ.	10:6	21-25	Ἀρὰδ καὶ τοῖς θεοῖς Σιδῶνος	A	substitution		Σιδ. και τοις θ. Συριας		ok
 judg	10:6	537	8	6	Φυλιστιειμ	10:6	38	Φυλιστιείμ·	A	substitution		των αλλοφυλων		ok
@@ -1512,7 +1512,7 @@ judg	11:21	540	9	2	την πασαν	11:21	23-24	τὴν πᾶσαν	A	transposi
 judg	11:21	540	9	3	την γην εκεινην	11:21	30-32	τὴν γῆν ἐκείνην,	A	substitution		εν τη γη		ok
 judg	11:22	540	10	1	απο Αρνων	11:22	1-2	ἀπὸ Ἀρνὼν	A	addition	pr	και εκληρονομησεν παν το| οριον του Αμορραιου		ok
 judg	11:22	540	10	2	εως 2°	11:22	11	ἕως	A	addition	pr	και		ok
-judg	11:23	540	11	1	Ισραηλ				A	omission	om	Ισραηλ		ambiguous
+judg	11:23	540	11	1	Ισραηλ	11:23	6	Ἰσραὴλ	A	omission	om	Ισραηλ		ok
 judg	11:23	540	11	2	απο	11:23	10	ἀπὸ	A	substitution		εκ		ok
 judg	11:23	540	11	3	λαου	11:23	12	λαοῦ	A	addition	pr	του		ok
 judg	11:23	540	11	4	αυτον	11:23	18	αὐτόν;	A	addition	+	επι σου		ok
@@ -1573,7 +1573,7 @@ judg	11:33	541	10	6	Εβελχαρμειν	11:33	16	Ἐβελχαρμείν,	A	s
 judg	11:33	541	10	7	συνεσταλησαν	11:33	21	συνεστάλησαν	A	substitution		ενετραπησαν		ok
 judg	11:34	541	11	1	{ἦλθεν}	11:34	2	ἦλθεν	A	substitution		εισηλθεν		ok
 judg	11:34	541	11	2	υπαντησιν	11:34	17	ὑπάντησιν	A	substitution		απαντησιν αυτου		ok
-judg	11:34	541	11	3	ην				A	omission	om	ην		ambiguous
+judg	11:34	541	11	3	ην	11:34	23	ἦν	A	omission	om	ην		ok
 judg	11:34	542	1	1	μονογενης	11:34	25	μονογενής,	A	addition	+	αυτω αγαπητη		ok
 judg	11:34	542	1	2	ην αυτω ετερος	11:34	27-29	ἦν αὐτῷ ἕτερος	A	substitution		εστιν αυτω πλην αυτης		ok
 judg	11:35	542	2	1	εγενετο	11:35	2	ἐγένετο	A	substitution		εγενηθη		ok
@@ -1608,7 +1608,7 @@ judg	11:38	542	5	1	{ἀπέστειλεν}	11:38	5	ἀπέστειλεν	A	subst
 judg	11:39	542	6	1	εν τελει των	11:39	3-5	ἐν τέλει τῶν	A	substitution		μετα τελος		ok
 judg	11:39	542	6	2	επεστρεψεν	11:39	9	ἐπέστρεψεν	A	substitution		ανεκαμψεν		ok
 judg	11:39	542	6	3	εποιησεν εν αυτη	11:39	15-17	ἐποίησεν ἐν αὐτῇ	A	substitution		επετελεσεν Ιεφθαε		ok
-judg	11:39	542	6	4	εγενετο				A	substitution		εγενηθη		ambiguous
+judg	11:39	542	6	4	εγενετο	11:39	29	ἐγένετο	A	substitution		εγενηθη		ok
 judg	11:40	542	7	1	απο	11:40	1	ἀπὸ	A	substitution		εξ		ok
 judg	11:40	542	7	2	{ἐπορεύοντο}	11:40	5	ἐπορεύοντο	A	substitution		συνεπορευοντο		ok
 judg	11:40	542	7	3	θυγατερες	11:40	6	θυγατέρες	A	addition	pr	αι		ok
@@ -1632,14 +1632,14 @@ judg	12:2	542	9	5	υμας	12:2	21	ὑμᾶς,	A	addition	pr	προς		ok
 judg	12:3	542	10	1	{εἶδον}	12:3	2	εἶδον	A	substitution		ιδον		ok
 judg	12:3	543	1	1	ει σωτηρ	12:3	5-6	εἶ σωτήρ,	A	substitution		ην ο σωζων		ok
 judg	12:3	543	1	2	εθηκα	12:3	8	ἔθηκα	A	substitution		εθεμην		ok
-judg	12:3	543	1	3	χειρι				A	addition	pr	τη		ambiguous
+judg	12:3	543	1	3	χειρι	12:3	13	χειρί	A	addition	pr	τη		ok
 judg	12:3	543	1	4	παρηλθον	12:3	16	παρῆλθον	A	substitution		διεβην		ok
 judg	12:3	543	1	5	υιους	12:3	18	υἱοὺς	A	addition	pr	τους		ok
 judg	12:3	543	1	6	{ἔδωκεν}	12:3	21	ἔδωκεν	A	substitution		παρεδωκεν		ok
 judg	12:3	543	1	7	εν χειρι 2°	12:3	24-25	ἐν χειρί	A	substitution		ενωπιον		ok
 judg	12:3	543	1	8	εις τι	12:3	28-29	εἰς τί	A	substitution		ινα τι		ok
 judg	12:3	543	1	9	επ εμε	12:3	31-32	ἐπ᾽ ἐμὲ	A	substitution		προς με		ok
-judg	12:3	543	1	10	εν				A	omission	om	εν		ambiguous
+judg	12:3	543	1	10	εν	12:3	33	ἐν	A	omission	om	εν		ok
 judg	12:3	543	1	11	παραταξασθαι	12:3	37	παρατάξασθαι	A	substitution		του πολεμειν		ok
 judg	12:4	543	2	1	συνεστρεψεν	12:4	2	συνέστρεψεν	A	substitution		συνηθροισεν		ok
 judg	12:4	543	2	2	τους παντας	12:4	4-5	τοὺς πάντας	A	transposition		παντας τους		ok
@@ -1648,10 +1648,10 @@ judg	12:4	543	2	4	διασωζομενοι	12:4	21	διασωζόμενοι	A	su
 judg	12:4	543	2	5	του Εφραιμ 2°	12:4	28-29	τοῦ Ἐφράιμ	A	omission	om	του		ok
 judg	12:4	543	2	6	του Μανασση	12:4	33-34	τοῦ Μανασσή.	A	substitution		Μαννασση		ok
 judg	12:5	543	3	1	{προκατελάβετο}	12:5	2	προκατελάβετο	A	substitution		προκατελαβοντο		ok
-judg	12:5	543	3	2	Γαλααδ				A	addition	pr	ανδρες		ambiguous
-judg	12:5	543	3	3	ειπαν				A	addition	pr	εγενηθη οτι		ambiguous
+judg	12:5	543	3	2	Γαλααδ	12:5	3	Γαλαὰδ	A	addition	pr	ανδρες		ok
+judg	12:5	543	3	3	ειπαν	12:5	11	εἶπαν	A	addition	pr	εγενηθη οτι		ok
 judg	12:5	543	3	4	διασωζομενοι	12:5	14	διασωζόμενοι	A	substitution		διασεσωσμενοι		ok
-judg	12:5	543	3	5	Εφραιμ				A	addition	pr	του		ambiguous
+judg	12:5	543	3	5	Εφραιμ	12:5	15	Ἐφράιμ	A	addition	pr	του		ok
 judg	12:5	543	3	6	Εφραθειτης ει	12:5	24-25	Ἐφραθείτης εἶ;	A	substitution		υμεις εκ του Εφραιμ		ok
 judg	12:5	543	3	7	ειπεν	12:5	27	εἶπεν	A	substitution		ειπαν		ok
 judg	12:5	543	3	8	ου	12:5	28	Οὔ.	A	substitution		ουκ εσμεν		ok
@@ -2114,7 +2114,7 @@ judg	16:19	553	2	3	επι τα γονατα	16:19	6-8	ἐπὶ τὰ γόνατ�
 judg	16:19	553	2	4	ανδρα	16:19	12	ἄνδρα	A	substitution		τον κουρεα		ok
 judg	16:19	553	2	5	τας ε. σειρας	16:19	15-17	τὰς ἑπτὰ σειρὰς	A	substitution		τους ε. βοστρυχους		ok
 judg	16:19	553	2	6	ταπεινωσαι αυτον	16:19	23-24	ταπεινῶσαι αὐτόν,	A	substitution		ταπεινουσθαι		ok
-judg	16:20	553	3	1	ειπεν				A	addition	+	αυτω		ambiguous
+judg	16:20	553	3	1	ειπεν	16:20	2	εἶπεν	A	addition	+	αυτω		ok
 judg	16:20	553	3	2	{Δαλειδά}	16:20	3	Δαλειδά	A	substitution		Δαλιδα		ok
 judg	16:20	553	3	3	αλλοφυλοι	16:20	4	Ἀλλόφυλοι	A	addition	pr	οι		ok
 judg	16:20	553	3	4	εξυπνισθη	16:20	9	ἐξυπνίσθη	A	substitution		εξηγερθη		ok
@@ -2276,7 +2276,7 @@ judg	18:2	556	3	8	ηλθον εως ορους	18:2	35-37	ἦλθον ἕως �
 judg	18:2	556	3	9	{Μειχαία}	18:2	41	Μειχαία·	A	substitution		Μειχα		ok
 judg	18:2	556	3	10	ηυλισθησαν	18:2	43	ηὐλίσθησαν	A	substitution		κατεπαυσαν		ok
 judg	18:2	556	3	11	αυτοι	18:3	1	αὐτοὶ	A	omission	om	αυτοι		ok
-judg	18:3	556	4	1	εν				A	substitution		αυτων οντων παρα τω		ambiguous
+judg	18:3	556	4	1	εν	18:3	2	ἐν	A	substitution		αυτων οντων παρα τω		ok
 judg	18:3	556	4	2	{Μειχαία}	18:3	4	Μειχαία.	A	substitution		Μειχα		ok
 judg	18:3	556	4	3	νεανισκου	18:3	11	νεανίσκου	A	substitution		παιδαριου του νεωτερου		ok
 judg	18:3	556	4	4	{Λευείτου}	18:3	13	Λευείτου,	A	substitution		Λευιτου		ok
@@ -2289,8 +2289,8 @@ judg	18:4	556	5	2	εγενομην	18:4	15	ἐγενόμην	A	substitution		ε�
 judg	18:5	556	6	1	ευοδωθησεται	18:5	12	εὐοδωθήσεται	A	substitution		κατευοδοι		ok
 judg	18:5	556	6	2	εν η	18:5	16-17	ἐν ᾗ	A	substitution		ην		ok
 judg	18:5	556	6	3	εν αυτη	18:5	20-21	ἐν αὐτῇ.	A	substitution		επ αυτης		ok
-judg	18:6	556	7	1	πορευεσθε (πορευεσθαι A)				A	addition	+	και		ambiguous
-judg	18:6	556	7	1	πορευεσθε (πορευεσθαι A)				A	substitution		πορευεσθαι		ambiguous
+judg	18:6	556	7	1	πορευεσθε (πορευεσθαι A)	18:6	6	Πορεύεσθε	A	addition	+	και		ok
+judg	18:6	556	7	1	πορευεσθε (πορευεσθαι A)	18:6	6	Πορεύεσθε	A	substitution		πορευεσθαι		ok
 judg	18:6	556	7	2	εν ειρηνη	18:6	7-8	ἐν εἰρήνῃ·	A	substitution		εις ειρηνην		ok
 judg	18:6	556	7	3	εν η	18:6	14-15	ἐν ᾗ	A	substitution		καθ ην υμεις		ok
 judg	18:7	556	8	1	ηλθον	18:7	7	ἦλθον	A	substitution		παρεγενοντο		ok
@@ -2419,7 +2419,7 @@ judg	18:29	559	2	3	πατρος	18:29	11	πατρὸς	A	addition	pr	του		ok
 judg	18:29	559	2	4	ετεχθη	18:29	14	ἐτέχθη	A	substitution		εγενηθη		ok
 judg	18:29	559	2	5	Ουλαμαις το ον. της πολεως	18:29	18-22	Οὐλαμάις τὸ ὄνομα τῆς πόλεως	A	substitution		ην Αλεις ον. τη πολει		ok
 judg	18:30	559	3	1	εστησαν	18:30	2	ἔστησαν	A	substitution		ανεστησαν		ok
-judg	18:30	559	3	2	Δαν				A	addition	pr	του		ambiguous
+judg	18:30	559	3	2	Δαν	18:30	6	Δὰν	A	addition	pr	του		ok
 judg	18:30	559	3	3	το γλυπτον	18:30	7-8	τὸ γλυπτόν·	A	addition	+	Μειχα		ok
 judg	18:30	559	3	4	{Ἰωναθὰμ}	18:30	10	Ἰωναθὰμ	A	substitution		Ιωναθαν		ok
 judg	18:30	559	3	5	{Γηρσὸμ}	18:30	12	Γηρσὸμ	A	substitution		Γερσωμ		ok
@@ -2507,11 +2507,11 @@ judg	19:13	560	8	5	η εν Ραμα	19:13	16-18	ἢ ἐν Ῥαμά.	A	omission	
 judg	19:14	560	9	1	επορευθησαν	19:14	4	ἐπορεύθησαν,	A	substitution		απηλθον εν Γαβαα		ok
 judg	19:14	560	9	2	αυτοις	19:14	9	αὐτοῖς	A	omission	om	αυτοις		ok
 judg	19:14	560	9	3	τω Βενιαμειν	19:14	15-16	τῷ Βενιαμείν.	A	substitution		του Βενιαμειν		ok
-judg	19:15	560	10	1	αυλισθηναι				A	substitution		καταλυσαι		ambiguous
+judg	19:15	560	10	1	αυλισθηναι	19:15	6	αὐλισθῆναι	A	substitution		καταλυσαι		ok
 judg	19:15	561	1	1	ην	19:15	20	ἦν	A	substitution		εστιν		ok
 judg	19:15	561	1	2	συναγων	19:15	22	συνάγων	A	addition	pr	ο		ok
 judg	19:15	561	1	3	οικιαν	19:15	25	οἰκίαν	A	substitution		τον οικον		ok
-judg	19:15	561	1	4	αυλισθηναι				A	substitution		καταλυσαι		ambiguous
+judg	19:15	561	1	4	αυλισθηναι	19:15	26	αὐλισθῆναι.	A	substitution		καταλυσαι		ok
 judg	19:16	561	2	1	ηρχετο	19:16	5	ἤρχετο	A	substitution		εισηλθεν		ok
 judg	19:16	561	2	2	εξ εργων	19:16	6-7	ἐξ ἔργων	A	substitution		απο των ε.		ok
 judg	19:16	561	2	3	εξ αγρου εν εσπερα	19:16	9-12	ἐξ ἀγροῦ ἐν ἑσπέρᾳ,	A	substitution		εκ του αγρου εσπερας		ok
@@ -2726,10 +2726,10 @@ judg	20:30	565	6	2	συνηψαν προς την Γ. ως	20:30	15-19	συνῆ
 judg	20:31	565	7	1	συναντησιν	20:31	7	συνάντησιν	A	substitution		απαντησιν		ok
 judg	20:31	565	7	2	εξεκενωθησαν	20:31	11	ἐξεκενώθησαν	A	substitution		εξειλκυσθησαν εκ		ok
 judg	20:31	565	7	3	πατασσειν απο	20:31	16-17	πατάσσειν ἀπὸ	A	substitution		τυπτειν εκ		ok
-judg	20:31	565	7	4	ως				A	substitution		καθως		ambiguous
+judg	20:31	565	7	4	ως	20:31	21	ὡς	A	substitution		καθως		ok
 judg	20:31	565	7	5	μια 2°	20:31	35	μία	A	addition	+	αναβαινουσα		ok
 judg	20:31	565	7	6	αγρω	20:31	39	ἀγρῷ,	A	addition	pr	τω		ok
-judg	20:31	565	7	7	ως				A	substitution		ωσει		ambiguous
+judg	20:31	565	7	7	ως	20:31	40	ὡς	A	substitution		ωσει		ok
 judg	20:31	565	7	8	Ισραηλ	20:31	44	Ἰσραήλ.	A	addition	pr	τω		ok
 judg	20:32	565	8	1	πιπτουσιν	20:32	6	Πίπτουσιν	A	substitution		προσκοπτουσιν		ok
 judg	20:32	565	8	2	ως το πρωτον	20:32	9-11	ὡς τὸ πρῶτον.	A	substitution		καθως εμπροσθεν		ok
@@ -2771,7 +2771,7 @@ judg	20:39	566	6	1	ειδον ... παραταξει	20:39	2-16	εἶδον ο�
 judg	20:39	566	6	1	ειδον ... παραταξει	20:39	2-16	εἶδον οἱ υἱοὶ Ἰσραὴλ ὅτι προκατελάβετο τὸ ἔνεδρον τὴν Γαβαά, καὶ ἔστησαν ἐν τῇ παρατάξει·	A	substitution		ανεστρεψεν ανηρ Ι̅η̅λ̅ εν τω πολεμω		ok
 judg	20:39	566	6	2	ηρξατο πατασσειν	20:39	19-20	ἤρξατο πατάσσειν	A	substitution		ηρκται του τυπτειν		ok
 judg	20:39	566	6	3	ανδρασιν	20:39	23	ἀνδράσιν	A	substitution		τω ανδρι		ok
-judg	20:39	566	6	4	ως				A	substitution		ωσει		ambiguous
+judg	20:39	566	6	4	ως	20:39	25	ὡς	A	substitution		ωσει		ok
 judg	20:39	566	6	5	παλιν πτωσει πιπτουσιν ενωπιον	20:39	30-33	Πάλιν πτώσει πίπτουσιν ἐνώπιον	A	substitution		πλην τροπου|μενος τροπουται εναντιον		ok
 judg	20:39	566	6	6	ως η παραταξις η πρωτη	20:39	35-39	ὡς ἡ παράταξις ἡ πρώτη.	A	substitution		καθως ο πολεμος εμπροσθεν|		ok
 judg	20:40	566	7	1	το συσσ. ανεβη	20:40	2-4	τὸ σύσσημον ἀνέβη	A	substitution		ο πυργος ηρξατο αναβαινεῑ|		ok
@@ -2801,7 +2801,7 @@ judg	20:45	567	2	1	επεβλεψαν	20:45	2	ἐπέβλεψαν	A	substitution
 judg	20:45	567	2	2	οι λοιποι	20:45	3-4	οἱ λοιποὶ	A	omission	om	οι λοιποι		ok
 judg	20:45	567	2	3	{ἔφευγον}	20:45	6	ἔφευγον	A	substitution		εφυγον		ok
 judg	20:45	567	2	4	του Ρεμμων	20:45	13-14	τοῦ Ῥεμμών,	A	substitution		την Ρ.		ok
-judg	20:45	567	2	5	εξ αυτων				A	substitution		αυτον		ambiguous
+judg	20:45	567	2	5	εξ αυτων	20:45	17-18	ἐξ αὐτῶν	A	substitution		αυτον		ok
 judg	20:45	567	2	6	οι υιοι Ισρ. 1°	20:45	19-21	οἱ υἱοὶ Ἰσραὴλ	A	substitution		εν τοις οδοις		ok
 judg	20:45	567	2	7	πεντακισχιλιους ανδρας	20:45	22-23	πεντακισχιλίους ἄνδρας·	A	substitution		πεντε χιλιαδας ανδρων		ok
 judg	20:45	567	2	8	κατεβησαν	20:45	25	κατέβησαν	A	substitution		προσεκολληθησαν		ok
@@ -2911,7 +2911,7 @@ judg	21:21	569	5	8	{ἑαυτοῖς ἀνὴρ}	21:21	23-24	ἑαυτοῖς �
 judg	21:21	569	5	9	{γυναῖκα}	21:21	25	γυναῖκα	A	substitution		γυναικας		ok
 judg	21:21	569	5	10	Σηλων 2°	21:21	29	Σηλών,	A	substitution		Σηλω		ok
 judg	21:21	569	5	11	πορευεσθε	21:21	31	πορεύεσθε	A	substitution		απελευσασθαι		ok
-judg	21:22	569	6	1	αυτοις				A	substitution		προς αυτους		ambiguous
+judg	21:22	569	6	1	αυτοις	21:22	17	αὐτοῖς	A	substitution		προς αυτους		ok
 judg	21:22	569	6	2	ελεος ποιησατε	21:22	18-19	Ἔλεος ποιήσατε	A	substitution		ελεησαται		ok
 judg	21:22	569	6	3	ημιν	21:22	20	ἡμῖν	A	omission	om	ημιν		ok
 judg	21:22	569	6	4	αυτας	21:22	21	αὐτάς,	A	substitution		αυτους		ok

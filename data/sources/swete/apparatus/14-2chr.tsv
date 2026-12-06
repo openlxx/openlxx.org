@@ -384,7 +384,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2chr	10:15	98	3	1	Αχεια	10:15	24	Ἀχειὰ	A¹	substitution		Αχια		ok
 2chr	10:15	98	3	2	{Σηλωνείτου}	10:15	26	Σηλωνείτου	A	substitution		Σηλωνιτου		ok
 2chr	10:16	98	4	1	ημων	10:16	19	ἡμῶν	A	substitution		ημιν		ok
-2chr	10:16	98	4	2	εις				A	addition	pr	αποτρεχε		ambiguous
+2chr	10:16	98	4	2	εις	10:16	28	εἰς	A	addition	pr	αποτρεχε		ok
 2chr	10:16	98	4	3	βλεπε	10:16	34	βλέπε	B?	remark		λ	in ras aliq	ok
 2chr	10:16	98	4	4	και 4°	10:16	39	καὶ	B?	agrees		κ	sup ras	ok
 2chr	10:17	98	5	1	και 2°, 3°	10:17	4	καὶ	A	omission	om	και	2°, 3°	ok
@@ -1534,7 +1534,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2chr	32:6	135	8	2	καρδιαν	32:6	23	καρδίαν	A	addition	pr	την		ok
 2chr	32:7	135	9	1	του εθνους	32:7	14-15	τοῦ ἔθνους	A	omission	om	του		ok
 2chr	32:8	135	10	1	μετ αυτου	32:8	1-2	μετ᾽ αὐτοῦ	A	omission	om	μετ αυτου		ok
-2chr	32:9	135	11	1	αυτου				A	substitution		εαυτου		ambiguous
+2chr	32:9	135	11	1	αυτου	32:9	10	αὐτοῦ	A	substitution		εαυτου		ok
 2chr	32:9-28	135	12	1	{Ἀσσυρίων ... σίτου}				Aᵇ	remark			(Ασσυριων...σιτου) retractavit spiritus et accentus adpinxit	ambiguous
 2chr	32:9	136	1	1	{στρατεία}	32:9	20	στρατεία	A	substitution		στρατια		ok
 2chr	32:9	136	1	2	Ιουδα 2°	32:9	32	Ἰουδὰ	A	substitution		Ιουδαν		ok

@@ -105,8 +105,8 @@ josh	2:1	453	11	1	{ἐκ Σαττεὶν}	2:1	6-7	ἐκ Σαττεὶν	A	substi
 josh	2:1	453	11	1	{ἐκ Σαττεὶν}	2:1	6-7	ἐκ Σαττεὶν	F	substitution		εξαττειν	(sic)	ok
 josh	2:1	453	11	2	νεανισκους	2:1	9	νεανίσκους	F	addition	pr	ανδρας		ok
 josh	2:1	454	1	1	κατασκοπευσαι	2:1	10	κατασκοπεῦσαι	F	addition	+	κρυβη		ok
-josh	2:1	454	1	2	{Ἰερειχώ}				Bᵇ	substitution		Ιεριχω	(ita pluries)	ambiguous
-josh	2:1	454	1	2	{Ἰερειχώ}				A	substitution		Ιεριχω	(ita pluries)	ambiguous
+josh	2:1	454	1	2	{Ἰερειχώ}	2:1	19	Ἰερειχώ.	Bᵇ	substitution		Ιεριχω	(ita pluries)	ok
+josh	2:1	454	1	2	{Ἰερειχώ}	2:1	19	Ἰερειχώ.	A	substitution		Ιεριχω	(ita pluries)	ok
 josh	2:1	454	1	3	εισηλθοσαν οι δυο νεαν.	2:1	22-25	εἰσήλθοσαν οἱ δύο νεανίσκοι	A	substitution		οι δυο νεαν. ηλθον		ok
 josh	2:1	454	1	3	εισηλθοσαν οι δυο νεαν.	2:1	22-25	εἰσήλθοσαν οἱ δύο νεανίσκοι	F	substitution		οι δυο ανδρες ηλθον		ok
 josh	2:1	454	1	4	εισηλθοσαν 2°	2:1	29	εἰσήλθοσαν	A	substitution		εισηλθον		ok
@@ -296,8 +296,8 @@ josh	4:2	457	7	2	ενα	4:2	6	ἕνα	A*	substitution		εν		ok
 josh	4:2	457	7	2	ενα	4:2	6	ἕνα	A¹	agrees		ενα		ok
 josh	4:2	457	7	2	ενα	4:2	6	ἕνα	F	addition	pr	ανδρα		ok
 josh	4:2	457	7	3	αφ	4:2	7	ἀφ᾽	A	substitution		εφ		ok
-josh	4:3	457	8	1	αυτοις				A	addition	+	λεγων		ambiguous
-josh	4:3	457	8	1	αυτοις				F	addition	+	λεγων		ambiguous
+josh	4:3	457	8	1	αυτοις	4:3	2	αὐτοῖς	A	addition	+	λεγων		ok
+josh	4:3	457	8	1	αυτοις	4:3	2	αὐτοῖς	F	addition	+	λεγων		ok
 josh	4:3	457	8	2	και 1°	4:3	3	Καὶ	A	omission	om	και	1°	ok
 josh	4:3	457	8	3	ανελεσθε (ανελεσθαι F)	4:3	4	ἀνέλεσθε	A	addition	+	εντευθεν		ok
 josh	4:3	457	8	3	ανελεσθε (ανελεσθαι F)	4:3	4	ἀνέλεσθε	F	addition	+	εαυτοις εντευθεν		ok
@@ -351,8 +351,8 @@ josh	4:16	458	12	1	της διαθηκης	4:16	8-9	τῆς διαθήκης	F*	
 josh	4:16	458	12	1	της διαθηκης	4:16	8-9	τῆς διαθήκης	F¹ᵐᵍ	agrees			hab	ok
 josh	4:16	458	12	2	{μαρτυρίου}	4:16	11	μαρτυρίου	Aᵃ?	agrees		μαρτυριου	in mg et sup ras	ok
 josh	4:16	458	12	3	Κυριου	4:16	12	Κυρίου	F	omission	om	Κυριου		ok
-josh	4:18	458	13	1	του Ιορδ.				A	addition	pr	μεσου		ambiguous
-josh	4:18	458	13	1	του Ιορδ.				F	addition	pr	μεσου		ambiguous
+josh	4:18	458	13	1	του Ιορδ.	4:18	15-16	τοῦ Ἰορδάνου	A	addition	pr	μεσου		ok
+josh	4:18	458	13	1	του Ιορδ.	4:18	15-16	τοῦ Ἰορδάνου	F	addition	pr	μεσου		ok
 josh	4:18	459	1	1	γης	4:18	23	γῆς,	A	substitution		ξηρας		ok
 josh	4:18	459	1	1	γης	4:18	23	γῆς,	F	substitution		ξηρας		ok
 josh	4:18	459	1	2	{τῆς γῆς ὥρμησεν}	4:18	22-24	τῆς γῆς, ὥρμησεν	Bᵃᵇ	agrees		ς γης ωρμη	sup ras	ok
@@ -552,8 +552,8 @@ josh	6:17	462	8	1	εν 1°	6:17	11	ἐν	F	omission	om	εν	1°	ok
 josh	6:17	462	8	2	Κυριω σαβαωθ	6:17	13-14	Κυρίῳ σαβαώθ·	A	substitution		τω κ̅ω̅ των δυναμεων		ok
 josh	6:17	462	8	2	Κυριω σαβαωθ	6:17	13-14	Κυρίῳ σαβαώθ·	F	substitution		τω κ̅ω̅ των δυναμεων		ok
 josh	6:17	462	8	3	{περιποιήσασθε}	6:17	19	περιποιήσασθε,	A	substitution		περιποιησασθαι		ok
-josh	6:17	462	8	4	οσα				A	addition	pr	παντα		ambiguous
-josh	6:17	462	8	4	οσα				F	addition	pr	παντα		ambiguous
+josh	6:17	462	8	4	οσα	6:17	22	ὅσα	A	addition	pr	παντα		ok
+josh	6:17	462	8	4	οσα	6:17	22	ὅσα	F	addition	pr	παντα		ok
 josh	6:17	462	8	5	αυτης	6:17	27	αὐτῆς.	F	addition	+	οτι εκρυψεν τους αγγελους ους απεστειλαμεν		ok
 josh	6:18	462	9	1	φυλαξασθε	6:18	3	φυλάξασθε	A	substitution		φυλαξατε		ok
 josh	6:18	462	9	2	σφοδρα	6:18	4	σφόδρα	A	omission	om	σφοδρα		ok
@@ -609,7 +609,7 @@ josh	6:26	463	5	3	θεμελιωσει	6:26	23	θεμελιώσει	A	substituti
 josh	6:26	463	5	4	Οζαν	6:26	37	Ὁζὰν	Bᵃᵐᵍ	substitution		Αοζαν		ok
 josh	6:26	463	5	4	Οζαν	6:26	37	Ὁζὰν	A	substitution		ο Αζαν		ok
 josh	6:26	463	5	5	{ἐλαχίστῳ διασωθέντι}	6:26	51-52	ἐλαχίστῳ διασωθέντι	A	transposition		διασωθεντι ελαχιστω		ok
-josh	6:26	463	5	6	τας πυλας				A	omission	om	τας		ambiguous
+josh	6:26	463	5	6	τας πυλας	6:26	54-55	τὰς πύλας	A	omission	om	τας		ok
 josh	7:1	463	6	1	μεγαλην	7:1	7	μεγάλην	A	omission	om	μεγαλην		ok
 josh	7:1	463	6	2	Αχαρ	7:1	15	Ἀχὰρ	A	substitution		Αχαν		ok
 josh	7:1	463	6	3	{Χαρμεὶ}	7:1	17	Χαρμεὶ	A	substitution		Χαρμι		ok
@@ -637,8 +637,8 @@ josh	7:5	464	3	2	εις	7:5	7	εἰς	F	omission	om	εις		ok
 josh	7:5	464	3	3	ανδρας	7:5	11	ἄνδρας,	Aᵃ?	agrees		α	2° sup ras	ok
 josh	7:5	464	3	4	και 4°	7:5	18	καὶ	A	substitution		εως		ok
 josh	7:5	464	3	4	και 4°	7:5	18	καὶ	F	substitution		εως		ok
-josh	7:5	464	3	5	απο				A	substitution		επι		ambiguous
-josh	7:5	464	3	5	απο				F	substitution		επι		ambiguous
+josh	7:5	464	3	5	απο	7:5	21	ἀπὸ	A	substitution		επι		ok
+josh	7:5	464	3	5	απο	7:5	21	ἀπὸ	F	substitution		επι		ok
 josh	7:6	464	4	1	{ἱμάτια αὐτοῦ}	7:6	5-6	ἱμάτια αὐτοῦ·	A	substitution		ιματι|αυτου		ok
 josh	7:6	464	4	2	αυτου	7:6	6	αὐτοῦ·	F	substitution		εαυτου		ok
 josh	7:6	464	4	3	επι προσωπον	7:6	13-14	ἐπὶ πρόσωπον	F	omission	om	επι προσωπον		ok
@@ -748,8 +748,8 @@ josh	7:25	465	11	3	αυτον	7:25	17	αὐτὸν	F	substitution		αυτους	
 josh	7:25	465	11	4	λιθοις πας Ισραηλ	7:25	18-20	λίθοις πᾶς Ἰσραήλ,	A	substitution		πας Ισρ. εν λιθοις		ok
 josh	7:25	465	11	4	λιθοις πας Ισραηλ	7:25	18-20	λίθοις πᾶς Ἰσραήλ,	F	substitution		πας Ισρ. εν λιθοις		ok
 josh	7:26	466	1	1	οργης	7:26	13	ὀργῆς.	F	addition	+	αυτου		ok
-josh	8:1	466	2	1	σου				A	substitution		σεαυτου		ambiguous
-josh	8:1	466	2	1	σου				F	substitution		σεαυτου		ambiguous
+josh	8:1	466	2	1	σου	8:1	12	σοῦ	A	substitution		σεαυτου		ok
+josh	8:1	466	2	1	σου	8:1	12	σοῦ	F	substitution		σεαυτου		ok
 josh	8:1	466	2	2	τους ανδρας παντας	8:1	13-15	τοὺς ἄνδρας πάντας	A	transposition		παντας τους ανδρας		ok
 josh	8:1	466	2	2	τους ανδρας παντας	8:1	13-15	τοὺς ἄνδρας πάντας	F*	omission	om	παντας		ok
 josh	8:1	466	2	2	τους ανδρας παντας	8:1	13-15	τοὺς ἄνδρας πάντας	F¹ᵐᵍ	agrees			hab	ok
@@ -1156,8 +1156,8 @@ josh	10:39	474	9	1	τας κωμας	10:39	8-9	τὰς κώμας	A	substitution
 josh	10:39	474	9	1	τας κωμας	10:39	8-9	τὰς κώμας	F	substitution		πασας τας κ.		ok
 josh	10:39	474	9	2	{κατέλιπον}	10:39	27	κατέλιπον	A	substitution		κατελειπον		ok
 josh	10:39	474	9	2	{κατέλιπον}	10:39	27	κατέλιπον	F	substitution		κατελειπον		ok
-josh	10:39	474	9	3	αυτη				A	omission	om	αυτη		ambiguous
-josh	10:39	474	9	3	αυτη				F	omission	om	αυτη		ambiguous
+josh	10:39	474	9	3	αυτη	10:39	28	αὐτῇ	A	omission	om	αυτη		ok
+josh	10:39	474	9	3	αυτη	10:39	28	αὐτῇ	F	omission	om	αυτη		ok
 josh	10:39	474	9	4	{τὴν Χεβρὼν}	10:39	34-35	τὴν Χεβρὼν	A	substitution		τη Χεβρων		ok
 josh	10:39	474	9	4	{τὴν Χεβρὼν}	10:39	34-35	τὴν Χεβρὼν	F	substitution		τη Χεβρων		ok
 josh	10:39	474	9	5	και τω βασιλει αυτης 1°	10:39	36-39	καὶ τῷ βασιλεῖ αὐτῆς,	A	omission	om	και τω βασιλει αυτης	1°	ok
@@ -1179,8 +1179,8 @@ josh	10:41	475	2	1	απο Καδης	10:41	1-2	ἀπὸ Καδὴς	F	addition	p
 josh	10:41	475	2	2	Γοσομ	10:41	8	Γόσομ	A	addition	pr	γην		ok
 josh	10:41	475	2	2	Γοσομ	10:41	8	Γόσομ	F	addition	pr	γην		ok
 josh	10:42	475	3	1	παντας	10:42	2	πάντας	A	substitution		πασας		ok
-josh	10:42	475	3	2	αυτων				A	substitution		αυτου		ambiguous
-josh	10:42	475	3	2	αυτων				F	substitution		τουτους		ambiguous
+josh	10:42	475	3	2	αυτων	10:42	5	αὐτῶν	A	substitution		αυτου		ok
+josh	10:42	475	3	2	αυτων	10:42	5	αὐτῶν	F	substitution		τουτους		ok
 josh	10:42	475	3	3	και 2°	10:42	6	καὶ	A	substitution		τους κατα		ok
 josh	10:42	475	3	4	επαταξεν	10:42	10	ἐπάταξεν	A	substitution		ελαβεν		ok
 josh	10:42	475	3	4	επαταξεν	10:42	10	ἐπάταξεν	F	substitution		ελαβεν		ok
@@ -1346,8 +1346,8 @@ josh	12:1	477	8	3	{κατεκληρονόμησαν τὴν γῆν αὐτῶν
 josh	12:1	477	8	4	αφ	12:1	20	ἀφ᾽	A	substitution		απο		ok
 josh	12:1	477	8	4	αφ	12:1	20	ἀφ᾽	F	substitution		απο		ok
 josh	12:1	477	8	5	Αερμων	12:1	29	Ἁερμών,	Aᵇ?	agrees		α	rescr	ok
-josh	12:1	477	8	6	γην				A	omission	om	γην		ambiguous
-josh	12:1	477	8	6	γην				F	omission	om	γην		ambiguous
+josh	12:1	477	8	6	γην	12:1	33	γῆν	A	omission	om	γην		ok
+josh	12:1	477	8	6	γην	12:1	33	γῆν	F	omission	om	γην		ok
 josh	12:1	477	8	7	απ	12:1	35	ἀπ᾽	A	substitution		απο		ok
 josh	12:1	477	8	7	απ	12:1	35	ἀπ᾽	F	substitution		απο		ok
 josh	12:2	477	9	1	τον βασ. των Αμορρ.	12:2	2-5	τὸν βασιλέα τῶν Ἀμορραίων,	F	substitution		βασιλεα Αμορραιων		ok
@@ -1568,7 +1568,7 @@ josh	14:3	481	6	1	{Λευείταις}	14:3	8	Λευείταις	Bᵇ	substituti
 josh	14:3	481	6	1	{Λευείταις}	14:3	8	Λευείταις	A	substitution		Λευιταις	(item 4)	ok
 josh	14:4	481	6	1	{Λευείταις}	14:4	19	Λευείταις,	Bᵇ	substitution		Λευιταις	(item 4)	ok
 josh	14:4	481	6	1	{Λευείταις}	14:4	19	Λευείταις,	A	substitution		Λευιταις	(item 4)	ok
-josh	14:4	481	7	1	αυτων				A	substitution		αυτοις		ambiguous
+josh	14:4	481	7	1	αυτων	14:4	27	αὐτῶν	A	substitution		αυτοις		ok
 josh	14:4	481	7	2	και τα κτηνη	14:4	30-32	καὶ τὰ κτήνη	A	omission	om	και τα κτηνη		ok
 josh	14:5	481	8	1	οι υιοι	14:5	9-10	οἱ υἱοὶ	A	substitution		τοις υιοις		ok
 josh	14:5	481	8	2	{ἐμέρισαν}	14:5	13	ἐμέρισαν	A	substitution		εμερισαντο		ok
@@ -1659,7 +1659,7 @@ josh	15:9	483	6	3	εις το ορος	15:9	15-17	εἰς τὸ ὄρος	A	subs
 josh	15:9	483	6	4	αξει	15:9	20	ἄξει	A	substitution		εξαξει		ok
 josh	15:9	483	6	5	Ιεβααλ	15:9	23	Ἰεβάαλ,	A	substitution		εις Βααλ		ok
 josh	15:9	483	6	6	{Ἰαρείμ}	15:9	27	Ἰαρείμ·	A	substitution		Ιαριμ		ok
-josh	15:10	483	7	1	απο				A	substitution		επι		ambiguous
+josh	15:10	483	7	1	απο	15:10	4	ἀπὸ	A	substitution		επι		ok
 josh	15:10	483	7	2	παρελευσεται εις ορος Ασσαρ (Ασσαρες Bᵃᵇ)	15:10	9-12	παρελεύσεται εἰς ὄρος Ἀσσὰρ	A	substitution		εις ορος Σηειρ και παρελευσετε		ok
 josh	15:10	483	7	2	παρελευσεται εις ορος Ασσαρ (Ασσαρες Bᵃᵇ)	15:10	12	Ἀσσὰρ	Bᵃᵇ	substitution		Ασσαρες		ok
 josh	15:10	483	7	3	{Ἰαρεὶν}	15:10	16	Ἰαρεὶν	A	substitution		Ιαριμ		ok
@@ -1771,7 +1771,7 @@ josh	16:6	486	10	7	Ιανωκα	16:6	25	Ἰανῶκα	A	substitution		Ιανω	
 josh	16:7	486	11	1	και 1°	16:7	1	καὶ	A	omission	om	και	1°	ok
 josh	16:7	486	11	2	Μαχω και Ασταρωθ	16:7	3-5	Μαχὼ καὶ Ἀσταρώθ,	A	substitution		Αταρωθ και Νααραθα		ok
 josh	16:7	486	11	3	ελευσεται	16:7	11	ἐλεύσεται	A	substitution		διελευσεται		ok
-josh	16:7	486	11	4	επι				A	substitution		εις		ambiguous
+josh	16:7	486	11	4	επι	16:7	12	ἐπὶ	A	substitution		εις		ok
 josh	16:7	486	11	5	{Ἰερειχώ}	16:7	13	Ἰερειχώ,	Bᵇ	substitution		Ιεριχω		ok
 josh	16:7	486	11	5	{Ἰερειχώ}	16:7	13	Ἰερειχώ,	A	substitution		Ιεριχω		ok
 josh	16:7	486	11	6	διεκβαλει	16:7	15	διεκβαλεῖ	B*	agrees				ok
@@ -1781,7 +1781,7 @@ josh	16:8	486	12	1	Ταφου	16:8	3	Ταφοὺ	A	substitution		Εφφουε		o
 josh	16:8	486	12	2	πορευσεται	16:8	4	πορεύσεται	A	substitution		παρελευσεται		ok
 josh	16:8	486	12	3	τα ορια	16:8	5-6	τὰ ὅρια	A	omission	om	τα		ok
 josh	16:8	486	12	4	Χελκανα	16:8	10	Χελκανά,	A	substitution		χειμαρρουν Κανα		ok
-josh	16:8	486	12	5	αυτων				A	substitution		αυτου		ambiguous
+josh	16:8	486	12	5	αυτων	16:8	15	αὐτῶν	A	substitution		αυτου		ok
 josh	16:8	486	12	6	φυλης	16:8	21	φυλῆς	A	addition	+	υιων		ok
 josh	16:10	487	1	1	αυτην 1°	16:10	29	αὐτὴν	A	substitution		την πολιν		ok
 josh	16:10	487	1	2	{ἐξεκέντησαν}	16:10	46	ἐξεκέντησαν·	A	substitution		εξεκεντησεν		ok
@@ -1900,7 +1900,7 @@ josh	18:11	489	8	2	Βενιαμειν	18:11	5	Βενιαμεὶν	A	substitution
 josh	18:11	489	8	3	των υιων	18:11	22-23	τῶν υἱῶν	A	omission	om	των		ok
 josh	18:12	489	9	1	{Ἰερειχὼ}	18:12	16	Ἰερειχὼ	Bᵇ	substitution		Ιεριχω		ok
 josh	18:12	489	9	1	{Ἰερειχὼ}	18:12	16	Ἰερειχὼ	A	substitution		Ιεριχω		ok
-josh	18:12	489	9	2	απο				A	substitution		επι		ambiguous
+josh	18:12	489	9	2	απο	18:12	17	ἀπὸ	A	substitution		επι		ok
 josh	18:12	489	9	3	επι την θαλασσαν	18:12	24-26	ἐπὶ τὴν θάλασσαν,	A	substitution		κατα θαλ.		ok
 josh	18:12	489	9	4	Μαβδαρειτις (Μαβδαριτις A)	18:12	32	Μαβδαρεῖτις	Bᵃᵇ	addition	pr	η		ok
 josh	18:12	489	9	4	Μαβδαρειτις (Μαβδαριτις A)	18:12	32	Μαβδαρεῖτις	A	addition	pr	η		ok
@@ -1916,7 +1916,7 @@ josh	18:14	489	11	3	παρα	18:14	12	παρὰ	A	substitution		εις		ok
 josh	18:14	489	11	4	{Καριαθιαρείν}	18:14	32	Καριαθιαρείν,	A	substitution		Καριαθιαριμ		ok
 josh	18:15	490	1	1	ορια	18:15	11	ὅρια	A	addition	pr	τα		ok
 josh	18:15	490	1	2	Γασειν	18:15	13	Γασείν,	A	substitution		Γαιν		ok
-josh	18:16	490	2	1	μερους				A	addition	+	του ορους		ambiguous
+josh	18:16	490	2	1	μερους	18:16	6	μέρους,	A	addition	+	του ορους		ok
 josh	18:16	490	2	2	τουτο	18:16	7	τοῦτό	A	substitution		ο		ok
 josh	18:16	490	2	3	Σονναμ	18:16	12	Σοννάμ,	A	substitution		υιου Εννομ		ok
 josh	18:16	490	2	4	{Ἐμεκραφαείν}	18:16	17	Ἐμεκραφαεὶν	A	substitution		Εμεκραφαειμ		ok
@@ -1957,19 +1957,19 @@ josh	19:2-6	490	13	1	Σαμαα και Κωλαδαμ (Μωλαδαμ Bᵃ ⁽�
 josh	19:2-6	490	13	1	Σαμαα και Κωλαδαμ (Μωλαδαμ Bᵃ ⁽ᵛⁱᵈ⁾ᵐᵍ Κω|λαμ per ras Bᵇ) ...Βαθαρωθ	19:2	8-19:6#2	Σάμαα καὶ Κωλαδὰμ καὶ Ἁρσωλὰ καὶ Βωλὰ καὶ Ἰάσον καὶ Ἐλθουλὰ καὶ Βουλὰ καὶ Ἑρμὰ καὶ Σικελὰκ καὶ Βαιθμαχερὲβ καὶ Σαρσουσεὶν καὶ Βαθαρὼθ	Bᵇ	remark		Κω|λαμ	per ras	ok
 josh	19:7	491	1	1	Ερεμμων ... Ασαν	19:7	1-7	Ἐρεμμὼν καὶ Θαλχὰ καὶ Ἰέθερ καὶ Ἀσάν,	A	substitution		Αιν· και Ρεμμωθ· και Βεθερ· και| Ασαμ·		ok
 josh	19:8	491	2	1	κυκλω	19:8	1	κύκλῳ	A	addition	pr	αι περι		ok
-josh	19:8	491	2	2	αυτων				A	substitution		τουτων		ambiguous
+josh	19:8	491	2	2	αυτων	19:8	4	αὐτῶν	A	substitution		τουτων		ok
 josh	19:8	491	2	3	Βαρεκ	19:8	6	Βαρὲκ	Bᵃᵇ	substitution		Βαλεκ		ok
 josh	19:8	491	2	3	Βαρεκ	19:8	6	Βαρὲκ	A	substitution		Βααλθερηρραμμωθ		ok
 josh	19:8	491	2	4	Βαμεθ	19:8	8	Βάμεθ	A	substitution		Ιαμεθ.		ok
 josh	19:8	491	2	5	δημους	19:8	18	δήμους	A	substitution		κληρους		ok
-josh	19:9	491	3	1	του κληρου				A	omission	om	του κληρου		ambiguous
+josh	19:9	491	3	1	του κληρου	19:9	2-3	τοῦ κλήρου	A	omission	om	του κληρου		ok
 josh	19:9	491	3	2	Ιουδα 1°	19:9	4	Ἰούδα	Bᵃᵇ	addition	pr	του	(superscr)	ok
 josh	19:9	491	3	2	Ιουδα 1°	19:9	4	Ἰούδα	A	addition	pr	των υιων		ok
 josh	19:9	491	3	3	η μερις	19:9	12-13	ἡ μερὶς	A	omission	om	η		ok
 josh	19:9	491	3	4	οι υιοι	19:9	21-22	οἱ υἱοὶ	A	omission	om	οι		ok
 josh	19:10	491	4	1	εσται	19:10	12	ἔσται	A	addition	pr	και		ok
 josh	19:10	491	4	2	Εσεδεκγωλα	19:10	18	Ἐσεδεκγωλά·	A	substitution		εως Σαρθιδ		ok
-josh	19:10	491	4	3	ορια				A	addition	pr	τα		ambiguous
+josh	19:10	491	4	3	ορια	19:10	19	ὅρια	A	addition	pr	τα		ok
 josh	19:11	491	5	1	Μαραγελδα	19:11	4	Μαραγελδά,	A	substitution		Μαριλα		ok
 josh	19:11	491	5	2	Βαιθαραβα	19:11	8	Βαιθαραβὰ	A	substitution		Δαβασθαι		ok
 josh	19:11	491	5	3	Ιεκμαν	19:11	16	Ἰεκμάν·	A	substitution		Ιεκναμ		ok
@@ -2253,7 +2253,7 @@ josh	22:1	498	3	2	{ἥμισυ}	22:1	13	ἥμισυ	B*	substitution		ημισε�
 josh	22:1	498	3	2	{ἥμισυ}	22:1	13	ἥμισυ	Bᵇ	agrees		ημισυ		ok
 josh	22:2	498	4	1	υμιν 1°	22:2	9	ὑμῖν	A	substitution		ημιν		ok
 josh	22:2	498	4	2	επηκουσατε	22:2	15	ἐπηκούσατε	A	substitution		ουκ εισηκουσατε		ok
-josh	22:2	498	4	3	ενετειλατο				A	substitution		ενετειλαμην		ambiguous
+josh	22:2	498	4	3	ενετειλατο	22:2	22	ἐνετείλατο	A	substitution		ενετειλαμην		ok
 josh	22:3	498	5	1	ενκαταλελοιπατε (εγκ. Bᵃᵇ)	22:3	2	ἐνκαταλελοίπατε	A	substitution		ε̄|καταλειπατε	(sic)	ok
 josh	22:3	498	5	1	ενκαταλελοιπατε (εγκ. Bᵃᵇ)	22:3	2	ἐνκαταλελοίπατε	Bᵃᵇ	substitution		εγκ.		ok
 josh	22:3	498	5	2	υμων 1°	22:3	5	ὑμῶν	A	substitution		ημων		ok

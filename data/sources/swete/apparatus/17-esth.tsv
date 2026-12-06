@@ -42,7 +42,7 @@ esth	A:10	775	10	2	και 1°	1:1j	2	καὶ	ℵᶜ·ᵃ	agrees			hab	ok
 esth	A:11	775	11	1	εωρακως	1:1k	4	ἑωρακὼς	ℵ	addition	pr	ο		ok
 esth	A:11	775	11	1	εωρακως	1:1k	4	ἑωρακὼς	A	addition	pr	ο		ok
 esth	A:11	775	11	2	βεβουλευται	1:1k	12	βεβούλευται	A	substitution		βουλευεται		ok
-esth	A:11	775	11	3	αυτο				A	substitution		το ενυπνιον τουτο		ambiguous
+esth	A:11	775	11	3	αυτο	1:1k	15	αὐτὸ	A	substitution		το ενυπνιον τουτο		ok
 esth	A:11	776	1	1	τη καρδια	1:1k	17-18	τῇ καρδίᾳ,	A	omission	om	τη		ok
 esth	A:11	776	1	2	και 3°	1:1k	19	καὶ	ℵ*	omission	om	και	3°	ok
 esth	A:11	776	1	2	και 3°	1:1k	19	καὶ	ℵᶜ·ᵃ	agrees		ϗ	superscr	ok
@@ -768,7 +768,7 @@ esth	D:7	788	2	8	προπορευομενης	5:1g	31	προπορευομένη
 esth	D:7	788	2	8	προπορευομενης	5:1g	31	προπορευομένης.	A	addition	+	αυτης		ok
 esth	D:8	788	3	1	μετεβαλεν	5:1h	2	μετέβαλεν	ℵ*	substitution		μετελαβεν		ok
 esth	D:8	788	3	1	μετεβαλεν	5:1h	2	μετέβαλεν	ℵᶜ·ᵃ	agrees		μετεβ.		ok
-esth	D:8	788	3	2	αυτου				A	omission	om	αυτου		ambiguous
+esth	D:8	788	3	2	αυτου	5:1h	17	αὐτοῦ,	A	omission	om	αυτου		ok
 esth	D:8	788	3	3	ανελαβεν	5:1h	19	ἀνέλαβεν	A	substitution		ανεβαλεν		ok
 esth	D:12	788	4	1	αυτην	5:1l	13	αὐτὴν	A	substitution		την Εσθηρ		ok
 esth	D:13	788	5	1	{Εἶδόν}	5:1m	4	Εἶδόν	ℵ*	substitution		ειπον		ok
@@ -1422,15 +1422,15 @@ esth	9:19	797	8	1	δια τουτο	9:19	1-2	διὰ τοῦτο	A	substitution	
 esth	9:19	797	8	1	δια τουτο	9:19	1-2	διὰ τοῦτο	ℵᶜ·ᵃ ᵛⁱᵈ	substitution		δια τ. ουν		ok
 esth	9:19	797	8	2	οι διεσπαρμενοι	9:19	6-7	οἱ διεσπαρμένοι	ℵ	omission	om	οι		ok
 esth	9:19	797	8	2	οι διεσπαρμενοι	9:19	6-7	οἱ διεσπαρμένοι	A	omission	om	οι		ok
-esth	9:19	797	8	3	εν				ℵᶜ·ᵃ	addition	pr	οικουντες		ambiguous
+esth	9:19	797	8	3	εν	9:19	8	ἐν	ℵᶜ·ᵃ	addition	pr	οικουντες		ok
 esth	9:19	797	8	4	παση χωρα	9:19	9-10	πάσῃ χώρᾳ	A	substitution		τη χ.		ok
 esth	9:19	797	8	5	τη εξω	9:19	11-12	τῇ ἔξω	ℵ*	omission	om	τη εξω		ok
 esth	9:19	797	8	5	τη εξω	9:19	11-12	τῇ ἔξω	ℵᶜ·ᵃ ᵐᵍ	agrees			hab	ok
 esth	9:19	797	8	6	την τεσσαρεσκαιδ. (τεσσεαρεσκ. ℵ* τεσσαρεσκ. ℵ?)	9:19	14-15	τὴν τεσσαρεσκαιδεκάτην	A	addition	pr	και		ok
 esth	9:19	797	8	6	την τεσσαρεσκαιδ. (τεσσεαρεσκ. ℵ* τεσσαρεσκ. ℵ?)	9:19	15	τεσσαρεσκαιδεκάτην	ℵ*	substitution		τεσσεαρεσκ.		ok
 esth	9:19	797	8	6	την τεσσαρεσκαιδ. (τεσσεαρεσκ. ℵ* τεσσαρεσκ. ℵ?)	9:19	15	τεσσαρεσκαιδεκάτην	ℵ?	agrees		τεσσαρεσκ.		ok
-esth	9:19	797	8	7	Αδαρ				ℵ*	substitution		μηνος		ambiguous
-esth	9:19	797	8	7	Αδαρ				ℵᶜ·ᵃ	agrees		Αδαρ	superscr	ambiguous
+esth	9:19	797	8	7	Αδαρ	9:19	17	Ἀδὰρ	ℵ*	substitution		μηνος		ok
+esth	9:19	797	8	7	Αδαρ	9:19	17	Ἀδὰρ	ℵᶜ·ᵃ	agrees		Αδαρ	superscr	ok
 esth	9:19	797	8	8	μετ	9:19	20	μετ᾽	ℵ	substitution		μετα		ok
 esth	9:19	797	8	8	μετ	9:19	20	μετ᾽	A	substitution		μετα		ok
 esth	9:19	797	8	9	ευφροσυνης	9:19	21	εὐφροσύνης,	ℵᶜ·ᵃ	addition	+	ϗ ποτου		ok
@@ -1564,7 +1564,7 @@ esth	9:30	799	4	1	Μαρδοχαιος	9:30-31	2	Μαρδοχαῖος	ℵ*	addi
 esth	9:30	799	4	1	Μαρδοχαιος	9:30-31	2	Μαρδοχαῖος	ℵ?	remark			unc incl	ok
 esth	9:30	799	4	2	υγιειας	9:30-31	16	ὑγιείας	ℵ	substitution		υγιας		ok
 esth	9:30	799	4	2	υγιειας	9:30-31	16	ὑγιείας	A	substitution		υγιας		ok
-esth	9:30	799	4	3	εαυτων				ℵ	substitution		αυτων		ambiguous
+esth	9:30	799	4	3	εαυτων	9:30-31	17	ἑαυτῶν	ℵ	substitution		αυτων		ok
 esth	9:30	799	4	4	την βουλην	9:30-31	19-20	τὴν βουλὴν	ℵ*	omission	om	την		ok
 esth	9:30	799	4	4	την βουλην	9:30-31	19-20	τὴν βουλὴν	ℵᶜ·ᵃ	agrees		την	superscr	ok
 esth	9:30	799	4	5	αυτων	9:30-31	21	αὐτῶν.	A	substitution		εαυτων		ok

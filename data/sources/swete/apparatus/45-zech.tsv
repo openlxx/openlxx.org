@@ -105,7 +105,7 @@ zech	1:15	99	8	2	{μὲν ἐγὼ}	1:15	13-14	μὲν ἐγὼ	A	transposition	
 zech	1:15	99	8	2	{μὲν ἐγὼ}	1:15	13-14	μὲν ἐγὼ	Q	transposition		εγω μεν		ok
 zech	1:15	99	8	3	{ὠργίσθην}	1:15	15	ὠργίσθην	Q*	substitution		οργισθην		ok
 zech	1:15	99	8	3	{ὠργίσθην}	1:15	15	ὠργίσθην	Qᵃ	agrees		ωργ.		ok
-zech	1:16	99	9	1	Κυριος				A	addition	+	παντοκρατωρ		ambiguous
+zech	1:16	99	9	1	Κυριος	1:16	5	Κύριος	A	addition	+	παντοκρατωρ		ok
 zech	1:16	99	9	2	επιβλεψω	1:16	6	Ἐπιβλέψω	Bᵃᵇ	substitution		επιστρεψω		ok
 zech	1:16	99	9	2	επιβλεψω	1:16	6	Ἐπιβλέψω	ℵ	substitution		επιστρεψω		ok
 zech	1:16	99	9	2	επιβλεψω	1:16	6	Ἐπιβλέψω	A	substitution		επιστρεψω		ok
@@ -475,9 +475,9 @@ zech	6:5	104	7	3	εκπορευονται	6:5	18	ἐκπορεύονται	Q	add
 zech	6:5	104	7	3	εκπορευονται	6:5	18	ἐκπορεύονται	Γ	addition	pr	οι		ok
 zech	6:5	104	7	4	τω κυριω	6:5	20-21	τῷ κυρίῳ	Γ* ᵛⁱᵈ	substitution		εν κ̅ω̅		ok
 zech	6:6	104	8	1	οι ιπποι	6:6	4-5	οἱ ἵπποι	ℵ	omission	om	οι		ok
-zech	6:6	104	8	2	επι γην				ℵ*	substitution		εγγης		ambiguous
-zech	6:6	104	8	2	επι γην				ℵᶜ·ᵃ	agrees		επι γην		ambiguous
-zech	6:6	104	8	2	επι γην				ℵᶜ·ᵇ	agrees		επι γην		ambiguous
+zech	6:6	104	8	2	επι γην	6:6	9-10	ἐπὶ γῆν	ℵ*	substitution		εγγης		ok
+zech	6:6	104	8	2	επι γην	6:6	9-10	ἐπὶ γῆν	ℵᶜ·ᵃ	agrees		επι γην		ok
+zech	6:6	104	8	2	επι γην	6:6	9-10	ἐπὶ γῆν	ℵᶜ·ᵇ	agrees		επι γην		ok
 zech	6:6	104	8	3	{βορρᾶ}	6:6	11	βορρᾶ,	ℵ*	substitution		βορραν		ok
 zech	6:6	104	8	4	αυτων	6:6	17	αὐτῶν,	ℵ*	omission	om	αυτων		ok
 zech	6:6	104	8	4	αυτων	6:6	17	αὐτῶν,	ℵ?	agrees			hab	ok
@@ -655,7 +655,7 @@ zech	7:14	106	7	1	{ἀναστρέφοντος}	7:14	21	ἀναστρέφοντ�
 zech	7:14	106	7	1	{ἀναστρέφοντος}	7:14	21	ἀναστρέφοντος·	ℵᶜ·ᵃ	agrees		-στρεφοντος		ok
 zech	8:1	106	8	1	λεγων	8:1	6	λέγων	ℵᶜ·ᵇ	addition	pr	προς με	(postea ras)	ok
 zech	8:2	106	9	1	{Παντοκράτωρ}	8:2	4	Παντοκράτωρ	ℵ*	substitution		παντοκρατων	: item 6 (1°)	ok
-zech	8:6	106	9	1	{Παντοκράτωρ}				ℵ*	substitution		παντοκρατων	: item 6 (1°)	ambiguous
+zech	8:6	106	9	1	{Παντοκράτωρ}	8:6	4	Παντοκράτωρ	ℵ*	substitution		παντοκρατων	: item 6 (1°)	ok
 zech	8:2	106	9	2	εζηλωκα 1°	8:2	5	Ἐζήλωκα	ℵ	substitution		εζηλησα	(sic)	ok
 zech	8:2	106	9	2	εζηλωκα 1°	8:2	5	Ἐζήλωκα	A	substitution		εζηλωσα		ok
 zech	8:2	106	9	2	εζηλωκα 1°	8:2	5	Ἐζήλωκα	Γ	substitution		εζηλωσα		ok
@@ -1058,9 +1058,9 @@ zech	10:7	111	2	4	{εὐφρανθήσονται}	10:7	21	εὐφρανθήσο�
 zech	10:7	111	2	4	{εὐφρανθήσονται}	10:7	21	εὐφρανθήσονται,	Γᵛⁱᵈ	substitution		ευφρανθησεται		ok
 zech	10:7	111	2	5	χαρειται	10:7	23	χαρεῖται	ℵᶜ·ᵇ	substitution		χαρησεται		ok
 zech	10:7	111	2	5	χαρειται	10:7	23	χαρεῖται	Γ	substitution		χαρισεται		ok
-zech	10:7	111	2	6	η καρδια αυτων				A	substitution		αυτω η καρδια		ambiguous
-zech	10:7	111	2	6	η καρδια αυτων				A¹	transposition		αυτων η κ.		ambiguous
-zech	10:7	111	2	6	η καρδια αυτων				Γ	transposition		αυτων η κ.		ambiguous
+zech	10:7	111	2	6	η καρδια αυτων	10:7	24-26	ἡ καρδία αὐτῶν	A	substitution		αυτω η καρδια		ok
+zech	10:7	111	2	6	η καρδια αυτων	10:7	24-26	ἡ καρδία αὐτῶν	A¹	transposition		αυτων η κ.		ok
+zech	10:7	111	2	6	η καρδια αυτων	10:7	24-26	ἡ καρδία αὐτῶν	Γ	transposition		αυτων η κ.		ok
 zech	10:8	111	3	1	αυτοις	10:8	2	αὐτοῖς	A	substitution		αυτους διοτι λυτρωσομαι αυτους		ok
 zech	10:8	111	3	2	εισδεξομαι	10:8	4	εἰσδέξομαι	ℵ* ᵛⁱᵈ	substitution		εις δοξαν		ok
 zech	10:8	111	3	3	διοτι λυτρ. αυτους	10:8	6-8	διότι λυτρώσομαι αὐτούς,	A	omission	om	διοτι λυτρ. αυτους		ok

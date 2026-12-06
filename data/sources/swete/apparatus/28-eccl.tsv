@@ -293,9 +293,9 @@ eccl	3:19	507	3	6	ουδεν	3:19	37	οὐδέν,	A*ᵛⁱᵈ	substitution		οι
 eccl	3:19	507	3	6	ουδεν	3:19	37	οὐδέν,	A?	agrees		ουδ.		ok
 eccl	3:19	507	3	7	παντα	3:19	39	πάντα	A	addition	pr	τα		ok
 eccl	3:19	507	3	7	παντα	3:19	39	πάντα	C	addition	pr	τα		ok
-eccl	3:20	507	4	1	εις				ℵᶜ·ᵃ	addition	pr	πορευεται		ambiguous
-eccl	3:20	507	4	1	εις				A	addition	pr	πορευεται		ambiguous
-eccl	3:20	507	4	1	εις				C	addition	pr	πορευεται		ambiguous
+eccl	3:20	507	4	1	εις	3:20	3	εἰς	ℵᶜ·ᵃ	addition	pr	πορευεται		ok
+eccl	3:20	507	4	1	εις	3:20	3	εἰς	A	addition	pr	πορευεται		ok
+eccl	3:20	507	4	1	εις	3:20	3	εἰς	C	addition	pr	πορευεται		ok
 eccl	3:20	507	4	2	τα παντα (2°)	3:20	6-7	τὰ πάντα	A	omission	om	τα		ok
 eccl	3:20	507	4	2	τα παντα (2°)	3:20	6-7	τὰ πάντα	C	omission	om	τα		ok
 eccl	3:20	507	4	3	επιστρεψει	3:20	15	ἐπιστρέψει	ℵ	substitution		επιστρεφει		ok
@@ -311,8 +311,8 @@ eccl	3:22	507	6	2	{εὐφρανθήσεται}	3:22	10	εὐφρανθήσετ�
 eccl	3:22	507	6	3	ο ανθρωπος	3:22	11-12	ὁ ἄνθρωπος	ℵ	omission	om	ο		ok
 eccl	3:22	507	6	3	ο ανθρωπος	3:22	11-12	ὁ ἄνθρωπος	A	omission	om	ο		ok
 eccl	3:22	507	6	4	εαν	3:22	28	ἐὰν	A	substitution		ᾱ|		ok
-eccl	3:22	507	6	5	αυτον				ℵ*	substitution		αυτων		ambiguous
-eccl	3:22	507	6	5	αυτον				ℵᶜ·ᵃ	agrees		-τον		ambiguous
+eccl	3:22	507	6	5	αυτον	3:22	31	αὐτόν;	ℵ*	substitution		αυτων		ok
+eccl	3:22	507	6	5	αυτον	3:22	31	αὐτόν;	ℵᶜ·ᵃ	agrees		-τον		ok
 eccl	4:1-5:3	507	7	1					C	agrees			multa evanuer in	no-lemma
 eccl	4:1	507	8	1	{εἶδον}	4:1	5	εἶδον	A	substitution		ιδον		ok
 eccl	4:1	507	8	1	{εἶδον}	4:1	5	εἶδον	C	substitution		ιδον		ok
@@ -623,8 +623,8 @@ eccl	6:10	513	4	6	κριθηναι	6:10	16	κριθῆναι	ℵ	addition	pr	τ�
 eccl	6:10	513	4	6	κριθηναι	6:10	16	κριθῆναι	A	addition	pr	του		ok
 eccl	6:10	513	4	7	ισχυρου	6:10	19	ἰσχυροῦ	ℵ	substitution		ισχυροτερου		ok
 eccl	6:11	513	5	1	λογοι	6:11	3	λόγοι	ℵ	substitution		ολιγοι		ok
-eccl	7:1	513	6	1	τι				ℵ*	substitution		οτι		ambiguous
-eccl	7:1	513	6	1	τι				ℵᶜ·ᵃ	remark	om	ο		ambiguous
+eccl	7:1	513	6	1	τι	6:11	7	τί	ℵ*	substitution		οτι		ok
+eccl	7:1	513	6	1	τι	6:11	7	τί	ℵᶜ·ᵃ	remark	om	ο		ok
 eccl	7:1	513	6	2	αγαθον	6:12	4	ἀγαθὸν	ℵ*	addition	pr	τις		ok
 eccl	7:1	513	6	2	αγαθον	6:12	4	ἀγαθὸν	ℵᶜ·ᵃ	addition	pr	τι		ok
 eccl	7:1	513	6	2	αγαθον	6:12	4	ἀγαθὸν	A	addition	pr	τι		ok
@@ -871,7 +871,7 @@ eccl	8:17	518	3	4	ποιημα	8:17	16	ποίημα	ℵ¹	agrees		ποιημα		
 eccl	8:17	518	3	5	αν 1°	8:17	23	ἂν	A	substitution		εαν		ok
 eccl	8:17	518	3	5	αν 1°	8:17	23	ἂν	C	substitution		εαν		ok
 eccl	8:17	518	3	6	μοχθηση	8:17	24	μοχθήσῃ	A	substitution		ποιηση		ok
-eccl	8:17	518	3	7	ανθρωπος				ℵ	addition	pr	ο		ambiguous
+eccl	8:17	518	3	7	ανθρωπος	8:17	25	ἄνθρωπος	ℵ	addition	pr	ο		ok
 eccl	8:17	518	3	8	σοφος	8:17	36	σοφὸς	ℵ	addition	pr	ο		ok
 eccl	8:17	518	3	8	σοφος	8:17	36	σοφὸς	A	addition	pr	ο		ok
 eccl	8:17	518	3	8	σοφος	8:17	36	σοφὸς	C	addition	pr	ο		ok

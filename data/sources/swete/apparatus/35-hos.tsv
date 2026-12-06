@@ -270,7 +270,7 @@ hos	7:8	31	11	1	{συνεμίγνυτο}	7:8	6	συνεμίγνυτο,	A	substit
 hos	7:8	31	11	1	{συνεμίγνυτο}	7:8	6	συνεμίγνυτο,	Q	substitution		συνανεμιγνυτο		ok
 hos	7:8	31	11	2	{ἐνκρυφίας}	7:8	9	ἐνκρυφίας	A	substitution		εγκρυφιας		ok
 hos	7:8	31	11	2	{ἐνκρυφίας}	7:8	9	ἐνκρυφίας	Q	substitution		εγκρυφιας		ok
-hos	7:9	31	12	1	εγνω				A	substitution		επεγνω		ambiguous
+hos	7:9	31	12	1	εγνω	7:9	9	ἔγνω,	A	substitution		επεγνω		ok
 hos	7:9	31	12	2	αυτω	7:9	13	αὐτῷ,	A	substitution		αυτων		ok
 hos	7:10	31	13	1	εξεζητησαν	7:10	19	ἐξεζήτησαν	Q	substitution		εζητησαν		ok
 hos	7:10	31	13	2	{πᾶσι}	7:10	22	πᾶσι	A	substitution		πασιν		ok
@@ -296,9 +296,9 @@ hos	8:5	32	8	1	{παροξύνθη}	8:5	6	παροξύνθη	Bᵃᵇ	substitutio
 hos	8:5	32	8	1	{παροξύνθη}	8:5	6	παροξύνθη	A	substitution		παρωξυνθη		ok
 hos	8:5	32	8	1	{παροξύνθη}	8:5	6	παροξύνθη	Q	substitution		παρωξυνθη		ok
 hos	8:7	32	9	1	{ἀνεμόφθορα}	8:7	2	ἀνεμόφθορα	A	substitution		ανεμοφθορια		ok
-hos	8:7	32	9	2	αυτα				Bᵃᵇ	substitution		αυτο		ambiguous
-hos	8:7	32	9	2	αυτα				A	substitution		αυτο		ambiguous
-hos	8:7	32	9	2	αυτα				Q	substitution		αυτο		ambiguous
+hos	8:7	32	9	2	αυτα	8:7	9	αὐτά·	Bᵃᵇ	substitution		αυτο		ok
+hos	8:7	32	9	2	αυτα	8:7	9	αὐτά·	A	substitution		αυτο		ok
+hos	8:7	32	9	2	αυτα	8:7	9	αὐτά·	Q	substitution		αυτο		ok
 hos	8:7	32	9	3	δε	8:7	18	δὲ	Q	omission	om	δε		ok
 hos	8:8	32	10	1	{ἐγένετο}	8:8	4	ἐγένετο	Q*	substitution		εγενοντο		ok
 hos	8:8	32	10	1	{ἐγένετο}	8:8	4	ἐγένετο	Qᵃ	agrees		εγενετο		ok
@@ -409,8 +409,8 @@ hos	10:4	34	7	2	{ἀνατελεῖ}	10:4	7	ἀνατελεῖ	A	substitution		�
 hos	10:5	34	8	1	κατοικουντες	10:5	7	κατοικοῦντες	A	addition	pr	οι		ok
 hos	10:5	34	8	1	κατοικουντες	10:5	7	κατοικοῦντες	Q	addition	pr	οι		ok
 hos	10:5	34	8	1	κατοικουντες	10:5	7	κατοικοῦντες	Γ	addition	pr	οι		ok
-hos	10:5	34	8	2	οτι				A	substitution		δια τουτο		ambiguous
-hos	10:5	34	8	2	οτι				Γ	substitution		διοτι		ambiguous
+hos	10:5	34	8	2	οτι	10:5	9	ὅτι	A	substitution		δια τουτο		ok
+hos	10:5	34	8	2	οτι	10:5	9	ὅτι	Γ	substitution		διοτι		ok
 hos	10:5	34	8	3	λαος	10:5	11	λαὸς	A	addition	pr	ο		ok
 hos	10:5	34	8	3	λαος	10:5	11	λαὸς	Q	addition	pr	ο		ok
 hos	10:5	34	8	3	λαος	10:5	11	λαὸς	Γ	addition	pr	ο		ok
