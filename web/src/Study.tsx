@@ -376,13 +376,7 @@ function VerseView({
           <WordDetails
             key={openWord.n}
             id={detailsId}
-            word={openWord}
-            lemma={openWord.lemma ? chapter.lemmas[openWord.lemma] : undefined}
-            parse={openWord.tag ? chapter.parses[openWord.tag] : undefined}
-            variants={variantsOf(openWord.n).map((v) => ({
-              ...v,
-              words: words.filter((w) => v.from <= w.n && w.n <= v.to).map((w) => w.word),
-            }))}
+            {...detailsOf(chapter, verse, openWord)}
             onClose={close}
           />
         )}
@@ -585,6 +579,26 @@ export function SenseText({ s }: { s: Lemma["senses"][number] }) {
 }
 
 /**
+ * What a word's details show, from its chapter and verse: shared by /study/
+ * and the review pages (ReviewWords.tsx).
+ */
+export const detailsOf = (
+  chapter: Pick<StudyChapter, "lemmas" | "parses">,
+  verse: Pick<StudyVerse, "words" | "variants">,
+  word: StudyWord
+) => ({
+  word,
+  lemma: word.lemma ? chapter.lemmas[word.lemma] : undefined,
+  parse: word.tag ? chapter.parses[word.tag] : undefined,
+  variants: (verse.variants ?? [])
+    .filter((v) => v.from <= word.n && word.n <= v.to)
+    .map((v) => ({
+      ...v,
+      words: verse.words.filter((w) => v.from <= w.n && w.n <= v.to).map((w) => w.word),
+    })),
+});
+
+/**
  * A word's details: what the reader came for first (lemma, audio, parsing,
  * the sense used here), the other senses behind a disclosure. Shared by every
  * page that shows a word: the concordance, search and listen pages can reuse it.
@@ -596,6 +610,7 @@ export function WordDetails({
   parse,
   variants = [],
   onClose,
+  children,
 }: {
   id: string;
   word: StudyWord;
@@ -604,6 +619,8 @@ export function WordDetails({
   /** Swete's apparatus notes on this word, with the words of our text each is on. */
   variants?: (Variant & { words: string[] })[];
   onClose: () => void;
+  /** More about the word where it is shown: on the review pages, its threads. */
+  children?: ReactNode;
 }) {
   const [failed, setFailed] = useState<string | null>(null);
   const say = (file: string) => {
@@ -728,6 +745,7 @@ export function WordDetails({
           </ul>
         </details>
       )}
+      {children}
       {word.lemma && (
         <p className="every">
           <a href={concordanceHref(word.lemma)}>

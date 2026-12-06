@@ -27,6 +27,7 @@ import {
   READ,
   STUDY,
   studyHref,
+  chapterJson,
   toStudy,
   type Book,
   type Page,
@@ -116,7 +117,7 @@ async function main() {
       ? null
       : page;
     if (page.kind === "study") {
-      const href = `${studyHref(page.chapter.book.slug, page.chapter.label)}chapter.json`;
+      const href = chapterJson(page.chapter.book.slug, page.chapter.label);
       writeFileSync(join(out, href), JSON.stringify(page));
       embed = { fetch: href };
     }
