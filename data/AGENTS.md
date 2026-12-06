@@ -120,6 +120,15 @@ notes cite beads from the project's first home, jamesaorson/ursinia
      - "Firmament" stays for now: the owner dislikes its flat-earth
        associations but rejected "vault" and has not chosen a
        replacement; do not replace it without asking.
+      - **Lemmas may share an English gloss** (owner, 2026-12-05, #86, O1):
+        the rule is one gloss per lemma, not one lemma per gloss (ἀγαθός and
+        καλός "good", οἶκος and οἰκία "house"). Split only where two lemmas
+        that share a gloss meet in one verse (κλών "sprig", ῥάδαμνος
+        "shoot", Job 40:22).
+      - **θεός is "God"; another god is "god"** (owner, 2026-12-05, #86,
+        O8): where the Greek means a god other than the God of Israel (Baal,
+        Dagon, a foreign god, an idol), θεός takes its lowercase sense by
+        word override.
    - `readable`: written by the review council in the app, not by agents
      (rule 10).
    - **The literal layer keeps the source's ambiguity** (owner, 2026-11-26). Where
