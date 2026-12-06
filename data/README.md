@@ -279,6 +279,12 @@ file are listed as "not yet transcribed" in `reports/lxx-coverage.tsv`.
   text is 87), Genesis to 46:28 and Psalms 105:27-137:6 (his text is not B
   there), and notes where B's first hand differs from our text. Evidence
   only: the text we print does not change.
+- `reports/swete-unresolved.tsv` (#272) — every reading Swete abbreviates
+  (a word cut off, `γηρ.`; an ending, `-μενη`; an ellipsis, `...`) that our
+  words at the lemma do not complete unambiguously, for review (written by
+  `make gsb`, outside the deuterocanon): `ref, words, matched, leaf, line,
+  note, witness, kind, op, reading, status`. The ones that do complete are
+  `witness_readings.resolved` in the database (`schema.sql`).
 
 ## `lexicon/strongs.tsv`
 

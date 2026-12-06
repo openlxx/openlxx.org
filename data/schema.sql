@@ -435,6 +435,10 @@ CREATE TABLE witness_readings (
                                 -- 'agrees' (reads our text), 'punctuation', 'remark'
   op         TEXT,              -- 'om', 'pr' (adds before), '+' (adds after)
   reading    TEXT,              -- the witness's words, as printed (unaccented)
+  resolved   TEXT,              -- the reading in full words (#272): as printed where the source does not
+                                -- abbreviate it; where it does (a word cut off 'γηρ.', an ending '-μενη',
+                                -- an ellipsis '...'), completed from our words at the lemma; NULL where
+                                -- they do not complete it unambiguously (data/reports/swete-unresolved.tsv)
   marks      TEXT,              -- the source's remarks on it: 'sup ras', '(item 2)', '※'
   status     TEXT NOT NULL      -- 'ok' (lemma matched), or why not: 'unmatched', 'ambiguous',
                                 -- 'no-lemma', 'title', 'verse', 'no-verse', 'unattributed'

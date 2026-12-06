@@ -562,7 +562,9 @@ gsb/swete/apparatus/status BOOK=ruth`); test leaves Gen 92, Exod 214, Ps 240,
 Isa 150 and Dan 522. Its rows are loaded into `gsb.sqlite` as
 `witness_readings` (source `swete`; outside the deuterocanon, #217), and
 `make gsb` writes `data/reports/swete-b-alone.tsv`,
-where B stands alone or nearly alone (`data/README.md`, "Reports"). `make gsb/swete/apparatus/batches` lists every book's leaves by
+where B stands alone or nearly alone, and `data/reports/swete-unresolved.tsv`,
+the abbreviated readings our words do not complete (#272; the rest are
+`witness_readings.resolved`) (`data/README.md`, "Reports"). `make gsb/swete/apparatus/batches` lists every book's leaves by
 state and the batches left for batch agents (the gsb-transcribe skill).
 
 | File | What |

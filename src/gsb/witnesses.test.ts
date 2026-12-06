@@ -11,7 +11,10 @@ import {
   bAloneReport,
   firstHand,
   inScope,
+  resolveReading,
   spellingKey,
+  UNRESOLVED,
+  unresolvedReport,
   witnessValues,
   wordSpan,
 } from "./witnesses.js";
@@ -55,6 +58,7 @@ describe("witnessValues", () => {
       "A",
       "agrees",
       "",
+      "υδατος",
       "υδατος",
       "sup ras",
       "ok",
@@ -132,8 +136,56 @@ describe("bAlone", () => {
   });
 });
 
+describe("resolveReading", () => {
+  it("completes a cut-off word from our word at the lemma", () => {
+    expect(resolveReading("το γηρ. μου", "τὸ γῆρας μου")).toBe("το γηρας μου");
+    // the witness's own spelling stands, the rest is ours (ει/ι, ν/γ before a velar)
+    expect(resolveReading("Λευιτ.", "Λευείτης·")).toBe("Λευιτης");
+    expect(resolveReading("συγκλ.", "συνκλύσουσιν")).toBe("συγκλυσουσιν");
+    expect(resolveReading("συν|εχ.", "συνεχόμενος")).toBe("συν|εχομενος");
+    expect(resolveReading("Ευ. και Αμ.", "Ἀμορραίων καὶ Εὑαίων")).toBe("Ευαιων και Αμορραιων");
+  });
+  it("completes a name given by its first letter", () => {
+    expect(resolveReading("Ζ. εγεννησεν", "Ζάρα ἐγέννησεν")).toBe("Ζαρα εγεννησεν");
+  });
+  it("puts an ending on our word where its first letter stands once", () => {
+    expect(resolveReading("-μενη", "ἐρχομένη")).toBe("ερχομενη");
+    expect(resolveReading("-βειμ", "χερουβείν,")).toBe("χερουβειμ");
+    expect(resolveReading("-σωμαι", "πορεύσομαι")).toBe("πορευσωμαι");
+  });
+  it("fills an ellipsis with our words between its ends", () => {
+    expect(resolveReading("τις εστιν ... δοξης", "τίς ἐστιν οὗτος ὁ βασιλεὺς τῆς δόξης;")).toBe(
+      "τις εστιν ουτος ο βασιλευς της δοξης"
+    );
+    expect(resolveReading("και Δανιηλ ...Δαρειου", "καὶ Δανιὴλ κατεστάθη Δαρείου·")).toBe(
+      "και Δανιηλ κατεσταθη Δαρειου"
+    );
+  });
+  it("gives an unabbreviated reading as printed", () => {
+    expect(resolveReading("ειδεν", "ἴδεν")).toBe("ειδεν");
+    expect(resolveReading("", "ἴδεν")).toBe("");
+  });
+  it("leaves what does not resolve unresolved", () => {
+    // τ. could be τὸν or τῆς
+    expect(resolveReading("τ.", "τὸν οἶκον τῆς")).toBeNull();
+    // λ stands twice in ἀποστελλεῖς: ἀποστε-λεις or ἀποστελ-λεις
+    expect(resolveReading("-λεις", "ἀποστελλεῖς")).toBeNull();
+    // no word of ours begins θ
+    expect(resolveReading("θ. το καλυμμα", "ἐπιθήσεις κάλυμμα")).toBeNull();
+    // the ends of the ellipsis are not our first and last words
+    expect(resolveReading("εστησα ... ποταμους", "ἐπέστησα τοὺς ποταμοὺς")).toBeNull();
+    // an ending that is itself cut off
+    expect(resolveReading("-ληψ.", "καταλήμψεται")).toBeNull();
+    // no words of ours to complete it from
+    expect(resolveReading("γηρ.", "")).toBeNull();
+  });
+});
+
 describe("the committed report", () => {
   it("is what the apparatus rows give (make gsb)", () => {
     expect(readFileSync(B_ALONE, "utf8")).toBe(bAloneReport());
+  });
+  it("lists the abbreviated readings left unresolved (make gsb)", () => {
+    expect(readFileSync(UNRESOLVED, "utf8")).toBe(unresolvedReport());
   });
 });
