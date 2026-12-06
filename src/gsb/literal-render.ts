@@ -194,6 +194,66 @@ const unrendered = (x: Unit): boolean => u(x, "sense") === "unrendered";
 /** μή after an unrendered οὐ carries the "at all" alone. */
 const atAllIfDoubled = (ou: Unit, mh: Unit): Unit => (unrendered(ou) ? setSense(mh, "at-all") : mh);
 
+/**
+ * ἵνα μὴ γένηται ἡ γῆ ἔρημος καὶ πολλὰ γένηται ... τὰ θηρία "so that the
+ * land may not come to be wilderness and the beasts may [not] come to be
+ * many": a subjunctive joined by καί to the negated subjunctive right after
+ * ἵνα or ὅπως, with no punctuation, subordinator, relative, negation or
+ * other verb between, keeps the negation, supplied (#224); so does the next
+ * one joined to it by καί, past a comma too (ἵνα μὴ ταχύνῃ καὶ καταλάβῃ
+ * ἡμᾶς, καὶ ἐξώσῃ ...). Not the same first or second person verb again,
+ * an antithesis: ὅπως μὴ λάβητε ἀδικίαν καὶ λάβητε ἀγαθά (ponytail: a form
+ * check, not a reading of the sense). Run after mergeNegation, on the Greek order.
+ */
+function negationAcrossKai(span: Unit[]): Unit[] {
+  const subjunctive = (y: U): boolean => isFinite(y) && mood(y) === "S";
+  const out: Unit[] = [];
+  span.forEach((x, i) => {
+    out.push(x);
+    if (!subjunctive(x) || T(u(x, "neg"))) return;
+    // back to its καί: no punctuation, verb, negation or opener between
+    let k = i - 1;
+    while (
+      k >= 0 &&
+      noPost(span[k]) &&
+      !lemmaIn(span[k], "καί") &&
+      !isFinite(span[k]) &&
+      !is(span[k], "R", "CONJ") &&
+      !lemmaIn(span[k], "οὐ", "μή")
+    )
+      k--;
+    if (!(k > 0 && lemmaIn(span[k], "καί") && noPost(span[k]))) return;
+    const comma = !noPost(span[k - 1]);
+    if (comma && isStrongStop(u(span[k - 1], "post") as string)) return;
+    // the verb before it: a negated subjunctive right after ἵνα/ὅπως, or
+    // (past a comma too) one that took the negation this way
+    let v = k - 1;
+    while (
+      v >= 0 &&
+      (v === k - 1 || noPost(span[v])) &&
+      !isFinite(span[v]) &&
+      !is(span[v], "R", "CONJ")
+    )
+      v--;
+    const y = out[v];
+    if (
+      !(v >= 0 && subjunctive(y)) ||
+      (lemmaIn(y, lemma(x) as string) &&
+        u(y, "tag") === u(x, "tag") &&
+        tagField(tp(x), "person") !== "3")
+    )
+      return;
+    const first =
+      !comma &&
+      T(u(y, "neg")) &&
+      v > 0 &&
+      lemmaIn(span[v - 1], "ἵνα", "ὅπως") &&
+      noPost(span[v - 1]);
+    if (first || T(u(y, "neg-supplied"))) out[i] = uPlus(x, { "neg-supplied": true });
+  });
+  return out;
+}
+
 /** `merge-negation`: οὐ / μή (and οὐ μή) before a finite verb join the verb: "did not rain". */
 function mergeNegation(span0: Unit[]): Unit[] {
   let span = span0;
@@ -3640,6 +3700,10 @@ function subjectAfter(
       // Ἰερεμίου λαλοῦντος τοὺς λόγους)
       if (gen.some((y) => isInfinitive(y) || isParticiple(y) || u(y, "role") === "infinitive"))
         return false;
+      // (a member joined by καί after it: the genitive is inside the
+      // subject, πλησθήσονταί σου αἱ οἰκίαι καὶ αἱ οἰκίαι τῶν θεραπόντων
+      // σου καὶ πᾶσαι αἱ οἰκίαι ..., #224)
+      if (withGen[1] && withGen[3].some((k) => k > g0)) return [withGen[0], g0, -1];
       return (inCl(nx) &&
         voice === "A" &&
         caseOf(nx) === "A" &&
@@ -4016,8 +4080,83 @@ function subjectAfter(
     ) {
       x = uPlus(x, { "agree-number": "P" });
     }
-    span = moveRange(lsc(span, i, uPlus(x, { "subj-moved": true })), start, npa[0], i);
-    let vi = i + (npa[0] - start);
+    // καὶ ἔσται τὸ ὕδωρ ὃ ἐὰν λάβῃς ἀπὸ τοῦ ποταμοῦ αἷμα "and the water
+    // which ever you take from the river will be blood": a copula's subject
+    // takes along its relative clause (an agreeing relative, its verb and its
+    // prepositional phrases) when the copula's predicate follows it (#224)
+    const relEnd = ((): number | F => {
+      const e = npa[0];
+      const r = at(e);
+      if (
+        !copula ||
+        imper ||
+        wish ||
+        !is(r, "R") ||
+        !inCl(at(e - 1)) ||
+        !noPost(at(e - 1)) ||
+        genOf(r) !== genOf(head) ||
+        numOf(r) !== numOf(head)
+      )
+        return false;
+      const joined = (k: number): boolean => !!at(k) && noPost(at(k - 1));
+      let k = e + 1;
+      while (joined(k) && lemmaIn(at(k), "ἐάν", "ἄν", "οὐ", "μή")) k++;
+      if (!(joined(k) && isFinite(at(k)))) return false;
+      const rv = at(k);
+      k++;
+      while (joined(k) && is(at(k), "PREP")) {
+        const c0 = caseOf(at(k + 1));
+        k++;
+        while (joined(k) && is(at(k), "T", "N", "A", "P") && c0 !== "N" && caseOf(at(k)) === c0)
+          k++;
+      }
+      const p = at(k);
+      // (after a third person verb a nominative may be its own subject: τὸ
+      // ῥῆμα ὃ ἐλάλησεν Κύριος; only a neuter or a numeral is the predicate)
+      const third = tagField(tp(rv), "person") === "3";
+      return joined(k) &&
+        inCl(p) === false &&
+        is(p, "N", "A") &&
+        nominativeLike(p) &&
+        (!third || genOf(p) === "N" || isNumeral(p))
+        ? k
+        : false;
+    })();
+    // κατέφαγον αἱ ἑπτὰ βόες αἱ αἰσχραὶ καὶ λεπταὶ ταῖς σαρξίν "the seven
+    // ugly and thin oxen in the fleshes devoured": a dative of respect right
+    // after the subject's closing adjective (moved before its noun or not)
+    // goes with it (an article and a noun of a thing, for a verb taking no
+    // dative, #224)
+    const respectEnd = ((): number | F => {
+      const e = npa[0];
+      const [a, t, nn] = [at(e - 1), at(e), at(e + 1)];
+      const adjective = (y: U): boolean =>
+        is(y, "A") &&
+        caseOf(y) === "N" &&
+        !isNumeral(y) &&
+        genOf(y) === genOf(head) &&
+        numOf(y) === numOf(head);
+      return (adjective(a) || (is(a, "N") && adjective(at(e - 2)))) &&
+        noPost(a) &&
+        is(t, "T") &&
+        noPost(t) &&
+        caseOf(t) === "D" &&
+        is(nn, "N") &&
+        inCl(nn) &&
+        agree(t, nn) &&
+        !isPersonNoun(env, nn) &&
+        !isNameLike(env, nn) &&
+        caseOf(nn) === "D" &&
+        // (a verb of saying takes its hearer: εἶπεν ὁ ἕτερος ἅγιος τῷ φελμουνί)
+        !lemmaIn(x, ...SAYING, "εἶπον") &&
+        field(unitSense(env, x), "dative") === false
+        ? e + 2
+        : false;
+    })();
+    const subjEnd = relEnd !== false ? relEnd : respectEnd !== false ? respectEnd : npa[0];
+    span = moveRange(lsc(span, i, uPlus(x, { "subj-moved": true })), start, subjEnd, i);
+    if (relEnd !== false) return [span, i + (npa[0] - start)];
+    let vi = i + (subjEnd - start);
     // ἕως μέγας γένηται Σηλὼμ ὁ υἱός μου: a predicate adjective right before
     // εἰμί/γίνομαι goes after it once the subject has moved
     const adj =
@@ -4411,7 +4550,8 @@ function verbEnglish(env: Env, x: Unit): VerbEnglish {
   // (ἔοικα too, a perfect with a present sense: ὡς ἔοικεν "as it is likely")
   const oida = lemmaIn(x, "οἶδα", "ἔοικα");
   const tense = oida && tense0 === "R" ? "P" : oida && tense0 === "L" ? "A" : tense0;
-  const not = neg ? "not" : false;
+  // (a negation supplied across καί: "may [not] come to be", negationAcrossKai)
+  const not = T(u(x, "neg-supplied")) ? "[not]" : neg ? "not" : false;
   const subj = u(x, "subj");
   // no-tail: the particle ("out" of "send out") goes after the object pronoun
   const w = (...parts: unknown[]): string =>
@@ -5453,6 +5593,10 @@ function nominativeStart(env: Env, y: U, span: Unit[] = []): boolean {
   );
 }
 
+/** A nominative, or a neuter read as accusative whose case no rule fixed. */
+const nominativeLike = (y: U): boolean =>
+  caseOf(y) === "N" || (caseOf(y) === "A" && genOf(y) === "N" && !T(u(y, "case-fixed")));
+
 /**
  * `supply-copula` (round 7, owner 2026-12-02, #72 Q7: "supply it"): a
  * verbless clause (`nominal`, mark-nominal) gets a bracketed linking verb
@@ -5626,7 +5770,9 @@ function supplyCopula(env: Env, span: Unit[]): Unit[] {
     const perfectPassive =
       isParticiple(x) && tagField(tp(x), "tense") === "R" && tagField(tp(x), "voice") === "P";
     if (
-      caseOf(x) === "N" &&
+      (caseOf(x) === "N" ||
+        // (ὅτι καλὸν τὸ ξύλον: a neuter pair read as accusative)
+        (is(x, "A") && !T(u(x, "moved")) && nominativeLike(x) && is(at(k + 1), "T"))) &&
       ((is(x, "A") && !lemmaIn(x, ...NOT_PREDICATE) && !isNumeral(x)) ||
         perfectPassive ||
         (is(x, "N") && !isNameLike(env, x) && !T(u(x, "phrase"))))
@@ -5638,10 +5784,25 @@ function supplyCopula(env: Env, span: Unit[]): Unit[] {
       }
       const blessing = lemmaIn(x, ...BLESSING) && (is(x, "A") || perfectPassive);
       if (
-        inCl(y) &&
-        (blessing
-          ? nominativeStart(env, y, span) || (is(y, "P") && caseOf(y) === "N")
-          : is(x, "A") && is(y, "T") && caseOf(y) === "N")
+        (inCl(y) &&
+          (blessing
+            ? nominativeStart(env, y, span) || (is(y, "P") && caseOf(y) === "N")
+            : is(x, "A") &&
+              is(y, "T") &&
+              nominativeLike(y) &&
+              (caseOf(y) === "N") === (caseOf(x) === "N"))) ||
+        // (Θυσία τὸ πάσχα τοῦτο Κυρίῳ "Sacrifice [is] this pascha to [the]
+        // lord": a common noun before a subject with its demonstrative)
+        (is(x, "N") &&
+          !blessing &&
+          caseOf(x) === "N" &&
+          !isPersonNoun(env, x) &&
+          is(y, "D") &&
+          T(u(y, "moved")) &&
+          lemmaIn(y, "οὗτος") &&
+          nominativeLike(y) &&
+          inCl(at(k + 2)) &&
+          is(at(k + 2), "T"))
       ) {
         const r = np(k + 1);
         if (r && (blessing || numberOf(x) === r[2])) {
@@ -5710,7 +5871,11 @@ function supplyCopula(env: Env, span: Unit[]): Unit[] {
       arthrous &&
       !listVerse &&
       is(y, "A") &&
-      caseOf(y) === "N" &&
+      // (a neuter read as accusative: τὸ δὲ χρυσίον τῆς γῆς ἐκείνης καλόν)
+      nominativeLike(y) &&
+      // (not an adjective moved before its noun, nor a gentilic: καὶ τὰ
+      // διαφανῆ Λακωνικά)
+      !(caseOf(y) === "A" && (T(u(y, "moved")) || /^\p{Lu}/u.test(String(lemma(y))))) &&
       !lemmaIn(y, ...NOT_PREDICATE) &&
       !isNumeral(y) &&
       numberOf(y) === number &&
@@ -5833,7 +5998,10 @@ function orderSpanBase(env: Env, span: Unit[]): Unit[] {
                       participleSubjects(
                         env,
                         moveVerbalSubjects(
-                          npInternalMoves(env, mergeNegation(movePostpositives(span)))
+                          npInternalMoves(
+                            env,
+                            negationAcrossKai(mergeNegation(movePostpositives(span)))
+                          )
                         )
                       )
                     )

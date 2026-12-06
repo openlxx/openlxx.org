@@ -271,32 +271,12 @@
     - ["they are", 44]
     - ["upon", 45]
     - ["it.", 46]
-- verse: "exod.8.26"
-  why: "Οὐ δυνατὸν γενέσθαι: impersonal \"[It is] not possible\" (δυνατός sense possible). Κυρίῳ τῷ θεῷ ἡμῶν: the name phrase with \"our\" inside it, \"to the Lord our God\", as phrases.yaml does for σου; the rule gave \"to our the Lord God\". Rule fault: the Κύριος ὁ θεός + possessive phrase covers only σύ."
-  literal:
-    - ["And", 1]
-    - ["Moyses", 3]
-    - ["said,", 2]
-    - ["[It is]"]
-    - ["not", 4]
-    - ["possible", [5, possible]]
-    - ["to come to be", 6]
-    - ["so", 7]
-    - ["this", 10]
-    - ["utterance,", [8, absorbed], 9]
-    - ["for", 12]
-    - ["the abominations", 11, [13, abomination, "βδέλυγμα"]]
-    - ["of the Aigyptioi", 14, 15]
-    - ["we will sacrifice", [16, sacrifice, "θύω"]]
-    - ["to the lord our God;", 17, 18, 19, 20]
-    - ["for", 22]
-    - ["if", [21, if]]
-    - ["we sacrifice", [23, sacrifice, "θύω"]]
-    - ["the abominations", 24, [25, abomination, "βδέλυγμα"]]
-    - ["of the Aigyptioi", 26, 27]
-    - ["in front of", 28]
-    - ["them,", 29]
-    - ["we will be stoned.", [30, stone, "λιθοβολέω"]]
+- word: "exod.8.26#4"
+  before: "[It is]"
+  why: "Οὐ δυνατὸν γενέσθαι has no finite verb; impersonal \"[It is] not possible\", as Gen 2:18 Οὐ καλόν. Was a pin; its other fault, Κυρίῳ τῷ θεῷ ἡμῶν, is right by rule now (#224)."
+- word: "exod.8.26#5"
+  sense: possible
+  why: "Neuter, impersonal, before its infinitive: \"possible\", not \"mighty\" (#224)."
 
 # Exodus 17-18
 - word: "exod.17.2#17"
@@ -635,40 +615,6 @@
 - word: "exod.4.25#20"
   tag: "N-NSN"
   why: "Ἔστη τὸ αἷμα: the blood is the subject of the intransitive Ἔστη, not its object."
-- verse: "exod.4.9"
-  why: "The subject τὸ ὕδωρ ὃ ἐὰν λάβῃς ἀπὸ τοῦ ποταμοῦ moves before ἔσται without its relative clause (\"the water will be which ever you take from the river blood\"). Rule fix wanted: a subject's relative clause moves with it. The pin's other two faults are now right by rule (#224): \"and it will be if\", and \"to these two signs\" (δυσί now has a row for each gender)."
-  literal:
-    - ["And", 1]
-    - ["it will be", 2]
-    - ["if", [3, if]]
-    - ["they do not believe", 4, 5]
-    - ["you", 6]
-    - ["to these", 10]
-    - ["two", [7, absorbed], 8]
-    - ["signs", 9]
-    - ["nor", 11]
-    - ["they hearken", [12, hearken, "εἰσακούω"]]
-    - ["to your", 15]
-    - ["voice,", [13, absorbed], 14]
-    - ["you will take", [16, take, "λαμβάνω"]]
-    - ["from", 17]
-    - ["the water", 18, 19]
-    - ["of the river", 20, 21]
-    - ["and", 22]
-    - ["you will pour out", [23, pour-out, "ἐκχέω"]]
-    - ["upon", 24]
-    - ["the dry,", 25, [26, dry, "ξηρός"]]
-    - ["and", 27]
-    - ["the water", 29, 30]
-    - ["which", 31]
-    - ["ever", 32]
-    - ["you take", [33, take, "λαμβάνω"]]
-    - ["from", 34]
-    - ["the river", 35, 36]
-    - ["will be", 28]
-    - ["blood", 37]
-    - ["upon", 38]
-    - ["the dry.", 39, [40, dry, "ξηρός"]]
 - word: "exod.4.22#9"
   after: "[is]"
   why: "Υἱὸς: [is] supplied after it; the verse does not read without it (as reviewed when pinned)."
@@ -1016,47 +962,6 @@
   why: "αὐτοῦ τὴν καρδίαν: the nearest noun ὑετός is not the owner; the open form."
 
 # Exodus 10
-- verse: "exod.10.6"
-  why: "πλησθήσονταί σου αἱ οἰκίαι: σου is the possessive of αἱ οἰκίαι, but the generator read it as πίμπλημι's genitive (\"will be filled with you\"); the subject, the three house phrases, is moved before the verb as the subject rule does. Rule fault: a genitive pronoun right after a verb with a genitive field, before article + noun, should be the noun's possessive (move 4). ἀφ’ ἧς ἡμέρας \"from which day\", the genitive singular; γῆ \"land\"."
-  literal:
-    - ["and", 1]
-    - ["your", 3]
-    - ["houses", [4, absorbed], [5, house, "οἰκία"]]
-    - ["and", 6]
-    - ["the houses", 7, [8, house, "οἰκία"]]
-    - ["of your", 11]
-    - ["attendants", [9, absorbed], [10, attendant, "θεράπων"]]
-    - ["and", 12]
-    - ["all", 13]
-    - ["the houses", 14, [15, house, "οἰκία"]]
-    - ["in", 16]
-    - ["every", [17, every]]
-    - ["land", [18, land]]
-    - ["of the Aigyptioi", 19, 20]
-    - ["will be filled,", [2, fill, "πίμπλημι"]]
-    - ["which", 21]
-    - ["never", 22]
-    - ["your", 26]
-    - ["fathers", [24, absorbed], 25]
-    - ["have seen", 23]
-    - ["not even", 27]
-    - ["their", 30]
-    - ["great-grandfathers,", [28, absorbed], [29, great-grandfather, "πρόπαππος"]]
-    - ["from", 31]
-    - ["which", 32]
-    - ["day", 33]
-    - ["they have come to be", 34]
-    - ["upon", 35]
-    - ["the earth", 36, 37]
-    - ["until", 38]
-    - ["this", 41]
-    - ["day.", [39, absorbed], 40]
-    - ["And", 42]
-    - ["Moyses", 44]
-    - ["having turned aside", [43, turn-aside, "ἐκκλίνω"]]
-    - ["went forth", 45]
-    - ["from", 46]
-    - ["Pharao.", 47]
 - word: "exod.10.9#20"
   before: "[it]"
   why: "ἔστιν γὰρ ἑορτὴ Κυρίου: \"for is feast\" does not read."
@@ -1402,9 +1307,6 @@
 - word: "exod.1.7#18"
   sense: land
   why: "ἡ γῆ: the land of Egypt."
-- word: "exod.1.9#12"
-  before: "[is]"
-  why: "Ἰδοὺ τὸ γένος ... μέγα πλῆθος: verbless clause; it does not read without \"[is]\"."
 - word: "exod.1.9#8"
   sense: race
   why: "τὸ γένος τῶν υἱῶν Ἰσραήλ: a people, not a kind."
@@ -1680,26 +1582,9 @@
     - ["except", 6]
     - ["to [the] lord", 7]
     - ["alone.", 8]
-- verse: "exod.23.29"
-  why: "ἵνα μὴ γένηται ἡ γῆ ἔρημος καὶ πολλὰ γένηται ... τὰ θηρία τῆς γῆς: each γένηται has its own nominative subject after it (ἡ γῆ; τὰ θηρία, a neuter plural with its predicate πολλά); the rules kept the Greek order with no subject before either verb. Rule fault: γίνομαι with a predicate and an articular subject after it in a ἵνα clause. ἵνα μή governs both verbs: the second gets a supplied \"[not]\", else the beasts multiplying reads as the purpose (reviewer)."
-  literal:
-    - ["I will not cast", 1, 2]
-    - ["them", 3]
-    - ["out", {cont: 2}]
-    - ["in", 4]
-    - ["one", 6]
-    - ["year,", [5, year, "ἐνιαυτός"]]
-    - ["so that", 7]
-    - ["the land", 10, [11, land]]
-    - ["may not come to be", 8, 9]
-    - ["wilderness", 12]
-    - ["and", 13]
-    - ["the beasts", 18, 19]
-    - ["of the earth", 20, 21]
-    - ["may [not] come to be", 15]
-    - ["many", 14]
-    - ["upon", 16]
-    - ["you;", 17]
+- word: "exod.23.29#11"
+  sense: land
+  why: "ἵνα μὴ γένηται ἡ γῆ ἔρημος: the land laid desolate, not the earth; the pin this replaces read \"land\" (#224). The rest of the verse is right by rule now: ἵνα μή reaches the second γένηται, \"may [not] come to be\"."
 - verse: "exod.23.33"
   why: "ἵνα μὴ ἁμαρτεῖν σε ποιήσωσιν πρὸς μέ: μή negates ποιήσωσιν (ἵνα μή), and σε is the subject of ἁμαρτεῖν: \"so that they may not make you sin\"; the rules kept μή on the infinitive (\"not to sin you they may make\"), which says they make you not sin, the reverse. Rule fault: ἵνα μή with an infinitive before its verb."
   literal:
@@ -1969,35 +1854,6 @@
 - word: "exod.12.24#6"
   after: "[thing]"
   why: "νόμιμον σεαυτῷ: the substantival neuter, as 27:21."
-- verse: "exod.12.27"
-  why: "Θυσία τὸ πάσχα τοῦτο Κυρίῳ: a verbless clause with the predicate first, \"This pascha [is] sacrifice to [the] Lord\"; the rules gave \"Sacrifice the pascha this\", which reads as a command to sacrifice. Rule fault: τοῦτο after article + indeclinable noun is not moved before it, and a verbless clause opening with an anarthrous noun is not given its copula."
-  literal:
-    - ["And", 1]
-    - ["you will say", [2, say, "λέγω"]]
-    - ["to them,", 3]
-    - ["This", 7]
-    - ["pascha", [5, absorbed], 6]
-    - ["[is]"]
-    - ["sacrifice", 4]
-    - ["to [the] lord,", 8]
-    - ["as", 9]
-    - ["he/she/it sheltered", [10, shelter, "σκεπάζω"]]
-    - ["the houses", 11, 12]
-    - ["of the sons", 13, 14]
-    - ["of Israel", 15]
-    - ["in", 16]
-    - ["Aigyptos,", 17]
-    - ["when", 18]
-    - ["he/she/it struck", 19]
-    - ["the Aigyptioi,", 20, [21, name, "Αἰγύπτιος"]]
-    - ["but", 23]
-    - ["our", 25]
-    - ["houses", [22, absorbed], 24]
-    - ["he/she/it delivered.", 26]
-    - ["And", 27]
-    - ["the people", 29, 30]
-    - ["having stooped", 28]
-    - ["worshiped.", 31]
 - word: "exod.12.29#16"
   english: "of Pharao"
   why: "ἀπὸ πρωτοτόκου Φαραώ: the name is the genitive of the substantival adjective, \"firstborn of Pharaoh\", as 11:5."

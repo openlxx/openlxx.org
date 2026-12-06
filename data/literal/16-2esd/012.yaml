@@ -505,7 +505,6 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["heard", 2]
     - ["Sanaballat", [3, name, "Σαναβαλλάτ"]]
     - ["Haronei", [4, unrendered], [5, name, "Ἁρωνεί"]]
     - ["and", 6]
@@ -514,7 +513,8 @@
     - ["Ammonei", [10, name, "Ἀμμωνεί"]]
     - ["and", 11]
     - ["Gesam", [12, name, "Γῆσαμ"]]
-    - ["Arabei,", [13, unrendered], [14, name, "Ἀραβεί"]]
+    - ["Arabei", [13, unrendered], [14, name, "Ἀραβεί"]]
+    - ["heard,", 2]
     - ["and", 15]
     - ["they ridiculed", [16, ridicule, "ἐκγελάω"]]
     - ["us,", 17]

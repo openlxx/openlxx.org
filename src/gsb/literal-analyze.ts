@@ -269,7 +269,20 @@ export function chooseReadings(env: Env, ref: string, words: WordRow[]): (Readin
       if (pref.length > 0) cands[i] = [...pref, ...lsetDifference(cs, pref)];
       const p = c0 ? tagField(readingTag(c0), "pos") : false;
       const pc = c0 ? prepCase(c0.lemma) : false;
-      gov = pc !== false ? pc : p === "T" || p === "A" ? gov : false;
+      // (past a relative of that case too: ἀφ’ ἧς ἡμέρας "from which day", #224)
+      gov =
+        pc !== false
+          ? pc
+          : p === "T" ||
+              p === "A" ||
+              (p === "R" &&
+                gov !== false &&
+                readingCase(cands[i][0]) === gov &&
+                i + 1 < n &&
+                cands[i + 1].length > 0 &&
+                tagField(readingTag(cands[i + 1][0]), "pos") === "N")
+            ? gov
+            : false;
     }
   }
   const posOf = (cs: Reading[]): string | F =>
@@ -2244,7 +2257,16 @@ function assignRoles(env: Env, units: Unit[]): Unit[] {
               is(y, "P") &&
               ["1", "2"].includes(tagField(tp(y), "person") as string) &&
               caseOf(y) === caseOf(x) &&
-              numOf(y) === numOf(x)
+              numOf(y) === numOf(x) &&
+              // (δοῦναί με αὐτὴν σοί: after an infinitive the accusative
+              // pronoun is its subject and αὐτήν its object, #224)
+              !(
+                caseOf(x) === "A" &&
+                y === at(i - 1) &&
+                isInfinitive(at(i - 2)) &&
+                noPost(at(i - 2)) &&
+                noPost(y)
+              )
           ) ?? false)
         : false;
       const verb =
@@ -2925,7 +2947,8 @@ function ownsGenitive(p: U, before: readonly U[]): boolean {
  */
 export function isComparative(env: Env, y: U): boolean {
   if (!y) return false;
-  if (is(y, "ADV")) return lemmaIn(y, "μᾶλλον") || tagField(tp(y), "degree") === "C";
+  // (parseTag gives an adverb no degree: Βέλτιον, ADV-C, #224)
+  if (is(y, "ADV")) return lemmaIn(y, "μᾶλλον") || String(u(y, "tag")).endsWith("-C");
   return (
     is(y, "A") &&
     // (ἐσώτερος "inner" places, it does not compare: ἐσώτερον τοῦ σπηλαίου)
@@ -5306,6 +5329,24 @@ function markInfinitiveSubjects(env: Env, units: Unit[]): Unit[] {
     ) {
       v[i] = uPlus(x, { "acc-inf": true });
       v[k + 1] = uPlus(at(k + 1) as Unit, { "inf-np": true });
+    } else if (
+      // Βέλτιον δοῦναί με αὐτὴν σοί "Better me to give her to you": a first
+      // or second person accusative right after a transitive infinitive,
+      // then an accusative αὐτός, is the subject, αὐτός the object (#224)
+      !intrans &&
+      s &&
+      k === i + 1 &&
+      is(s, "P") &&
+      caseOf(s) === "A" &&
+      ["1", "2"].includes(tagField(tp(s), "person") as string) &&
+      noPost(s) &&
+      lemmaIn(at(k + 1), "αὐτός") &&
+      caseOf(at(k + 1)) === "A" &&
+      u(at(k + 1), "sense") !== "intensive" &&
+      u(at(k + 1), "role") !== "possessive"
+    ) {
+      v[i] = uPlus(x, { "acc-inf": true });
+      v[k] = uPlus(s, { "inf-np": true });
     }
   }
   return v;

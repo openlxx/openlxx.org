@@ -115,6 +115,8 @@ export interface Unit {
   "supplied-piece"?: boolean;
   text?: string;
   neg?: boolean;
+  /** a negation carried across καί from a ἵνα μή clause: "[not]" (#224) */
+  "neg-supplied"?: boolean;
   "at-all"?: boolean;
   "no-longer"?: boolean;
   nor?: boolean;
