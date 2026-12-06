@@ -105,6 +105,14 @@ word, 150 MB in all). The settings are in `src/gsb/audio.ts`; changing
 one remakes every file. Output is deterministic (bit-exact encoding, no
 tags), so an unchanged spelling gives the same file.
 
+Only with the same tool versions, though: other versions of espeak-ng or
+ffmpeg give files that sound the same but differ in their bytes (#106). The
+versions are pinned in `PINNED` in `src/gsb/audio.ts` (espeak-ng 1.52.0 and
+ffmpeg 9.1, which made the files from #105 on); `make gsb/audio` refuses
+other versions and says which to install, and `make gsb/audio/check` says so
+too. The files from before #105 came from an earlier toolchain that was not
+recorded; they stay as they are until their phonemes change.
+
 The sound is synthetic and plain. Its value is that every vowel, consonant
 and stress follows the rules above, which a recording of a modern speaker
 would not.

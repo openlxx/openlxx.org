@@ -5,7 +5,8 @@
 //   npm run gsb:audio -- check             fail if a file is missing, stale or extra
 //   npm run gsb:audio -- say WORD...       print the IPA, phonemes and file of a word or lemma
 //
-// Needs espeak-ng (with its grc voice) and ffmpeg built with libmp3lame, and
+// Needs espeak-ng (with its grc voice) and ffmpeg built with libmp3lame, at
+// the versions in PINNED (./audio.ts), and
 // the database (`make gsb/db`). Ported from scripts/gsb-audio.scm and
 // scripts/gsb-audio.sh in jamesaorson/ursinia: the messages are the Guile's,
 // with the command named as it is run here. Like gsb-audio.sh it first moves

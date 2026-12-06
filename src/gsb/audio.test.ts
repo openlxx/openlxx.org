@@ -1,8 +1,8 @@
 // The word-audio generator with espeak-ng and ffmpeg stood in for by a stub
 // that records the command lines and writes small files, on a fixture tree;
 // `check` on the committed data/audio/ against a database holding the
-// manifest's rows; and, where espeak-ng and ffmpeg are installed, one real
-// file, which must come out byte for byte as committed.
+// manifest's rows; and, where espeak-ng and ffmpeg are installed, real files,
+// which at the pinned versions must come out byte for byte as committed.
 
 import { spawnSync } from "node:child_process";
 import {
@@ -19,7 +19,16 @@ import { join } from "node:path";
 import * as sqlite from "sqlite";
 import sqlite3 from "sqlite3";
 import { afterAll, beforeEach, describe, expect, it } from "vitest";
-import { type Row, type Tools, commands, readManifest, SETTINGS, toolsProblem } from "./audio.js";
+import {
+  PINNED,
+  type Row,
+  type Tools,
+  commands,
+  readManifest,
+  SETTINGS,
+  systemTools,
+  toolsProblem,
+} from "./audio.js";
 import { audioCli, USAGE } from "./audio-cli.js";
 
 const roots: string[] = [];
@@ -45,11 +54,24 @@ async function makeDb(db: string, rows: readonly Row[]): Promise<void> {
   await c.close();
 }
 
+/** What the tools at VERSIONS print for the version and encoder queries. */
+function toolOutput(versions: { "espeak-ng": string; ffmpeg: string } = PINNED): Tools["output"] {
+  return (cmd, args) => ({
+    code: 0,
+    stdout:
+      cmd === "espeak-ng"
+        ? `eSpeak NG text-to-speech: ${versions["espeak-ng"]}  Data at: /x\n`
+        : args.includes("-encoders")
+          ? " A..... libmp3lame\n"
+          : `ffmpeg version ${versions.ffmpeg} Copyright (c) 2000-2026 the FFmpeg developers\n`,
+  });
+}
+
 /** Stub tools: espeak-ng writes the phonemes as the WAV, ffmpeg copies it to its output. */
 function stubTools(fail: (phonemes: string) => boolean = () => false) {
   const calls: [string, string[]][] = [];
   const tools: Tools = {
-    output: (cmd) => ({ code: 0, stdout: cmd === "ffmpeg" ? " A..... libmp3lame\n" : "" }),
+    output: toolOutput(),
     run: (cmd, args) => {
       calls.push([cmd, args]);
       if (cmd === "espeak-ng") {
@@ -75,7 +97,7 @@ describe("gsb-audio on a fixture tree", () => {
   let root: string;
   let lines: string[];
   let out: string;
-  const run = async (args: string[], tools?: Tools) => {
+  const run = async (args: string[], tools: Tools = stubTools().tools) => {
     const cwd = process.cwd();
     process.chdir(root);
     try {
@@ -196,6 +218,34 @@ describe("gsb-audio on a fixture tree", () => {
     expect(toolsProblem(noLame)).toBe("ffmpeg with libmp3lame not found; install ffmpeg");
   });
 
+  it("refuses to make files with tools other than the pinned versions, and check says so", async () => {
+    const { calls, tools } = stubTools();
+    const other: Tools = {
+      ...tools,
+      output: toolOutput({ "espeak-ng": "1.51.1", ffmpeg: PINNED.ffmpeg }),
+    };
+    const message =
+      `espeak-ng is 1.51.1, not ${PINNED["espeak-ng"]}; install espeak-ng ${PINNED["espeak-ng"]}, ` +
+      "the versions the committed audio is made with (PINNED in src/gsb/audio.ts)";
+    expect(await run([], other)).toBe(1);
+    expect(calls).toEqual([]);
+    expect(lines).toEqual([`gsb-audio: ${message}`]);
+    expect(
+      toolsProblem({ ...tools, output: toolOutput({ "espeak-ng": "1.52.1", ffmpeg: "8.0" }) })
+    ).toBe(
+      `espeak-ng is 1.52.1, not ${PINNED["espeak-ng"]}, ffmpeg is 8.0, not ${PINNED.ffmpeg}; ` +
+        `install espeak-ng ${PINNED["espeak-ng"]} and ffmpeg ${PINNED.ffmpeg}, ` +
+        "the versions the committed audio is made with (PINNED in src/gsb/audio.ts)"
+    );
+    await run([], tools);
+    lines = [];
+    expect(await run(["check"], other)).toBe(0);
+    expect(lines).toEqual([
+      `gsb-audio: \`make gsb/audio\` would refuse: ${message}`,
+      "gsb-audio: 3 files, all current",
+    ]);
+  });
+
   it("answers say and a wrong command", async () => {
     expect(await run(["say", "ἀρχή", "σνʹ"])).toBe(0);
     expect(out).toBe("ἀρχή\tarˈxe\t[[ar'xe]]\ta1rxh3.mp3\nσνʹ\t-\t[[-]]\t-\n");
@@ -224,7 +274,12 @@ describe("the committed data/audio/", () => {
     await makeDb(db, rows);
     const lines: string[] = [];
     expect(
-      await audioCli(["check"], { db, dir: "data/audio/word/", say: (l) => lines.push(l) })
+      await audioCli(["check"], {
+        db,
+        dir: "data/audio/word/",
+        tools: stubTools().tools,
+        say: (l) => lines.push(l),
+      })
     ).toBe(0);
     expect(lines).toEqual([`gsb-audio: ${rows.length} files, all current`]);
   }, 60_000);
@@ -235,13 +290,19 @@ describe("the committed data/audio/", () => {
       spawnSync("ffmpeg", ["-hide_banner", "-encoders"], { encoding: "utf8" }).stdout ?? ""
     ).includes("libmp3lame");
 
-  it.skipIf(!haveTools)(
-    "makes a file byte for byte as committed (real espeak-ng and ffmpeg)",
+  // Only the pinned versions make the committed bytes, and `generate` refuses others (#106).
+  const offPin = haveTools ? toolsProblem(systemTools) : null;
+  const skipped = offPin ? ` [skipped: ${offPin}]` : "";
+
+  it.skipIf(!haveTools || offPin !== null)(
+    `makes files byte for byte as committed (real espeak-ng ${PINNED["espeak-ng"]} and ffmpeg ${PINNED.ffmpeg})${skipped}`,
     async () => {
       const root = mkdtempSync(join(tmpdir(), "gsb-audio-real-"));
       roots.push(root);
       const db = join(root, "gsb.sqlite");
-      const picked = rows.filter((r) => ["a1rxh3.mp3", "kh3th.mp3"].includes(r.audio));
+      // made in #105 with the pinned versions (the older files, like
+      // a1rxh3.mp3, came from an earlier toolchain that was not recorded)
+      const picked = rows.filter((r) => ["broxh3.mp3", "e1plh3sqhn.mp3"].includes(r.audio));
       expect(picked).toHaveLength(2);
       await makeDb(db, picked);
       const dir = join(root, "word") + "/";
@@ -251,13 +312,13 @@ describe("the committed data/audio/", () => {
       for (const r of picked) {
         expect(readFileSync(dir + r.audio)).toEqual(readFileSync(`data/audio/word/${r.audio}`));
       }
-      expect(existsSync(dir + "a1rxh3.mp3.wav")).toBe(false);
+      expect(existsSync(dir + "broxh3.mp3.wav")).toBe(false);
     },
     60_000
   );
 
-  it.skipIf(!haveTools)(
-    "makes a word whose delayed frames libmp3lame once refused (real espeak-ng and ffmpeg)",
+  it.skipIf(!haveTools || offPin !== null)(
+    `makes a word whose delayed frames libmp3lame once refused (real espeak-ng and ffmpeg)${skipped}`,
     async () => {
       const root = mkdtempSync(join(tmpdir(), "gsb-audio-pad-"));
       roots.push(root);

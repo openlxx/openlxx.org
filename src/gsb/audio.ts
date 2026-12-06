@@ -42,6 +42,12 @@ export const SETTINGS =
   `espeak-ng -v ${VOICE} -s ${SPEED} -p ${PITCH}` +
   "; mp3 mono 22050 Hz 32 kbit/s, silence trimmed, 50 ms lead-in";
 
+// The tool versions the committed audio is made with (#106). Other versions
+// give files that sound the same but differ in their bytes, so `generate`
+// refuses them. (Files from before #105 came from an earlier toolchain that
+// was not recorded; they stay as they are until their phonemes change.)
+export const PINNED = { "espeak-ng": "1.52.0", ffmpeg: "9.1" } as const;
+
 /** A pronunciations row: one audio file. */
 export interface Row {
   audio: string;
@@ -239,7 +245,20 @@ export function toolsProblem(tools: Tools = systemTools): string | null {
   }
   const f = tools.output("ffmpeg", ["-hide_banner", "-encoders"]);
   if (!f.stdout.includes("libmp3lame")) return "ffmpeg with libmp3lame not found; install ffmpeg";
-  return null;
+  const installed = {
+    "espeak-ng": /text-to-speech: (\S+)/.exec(tools.output("espeak-ng", ["--version"]).stdout)?.[1],
+    ffmpeg: /^ffmpeg version (\S+)/.exec(tools.output("ffmpeg", ["-version"]).stdout)?.[1],
+  };
+  const off = (Object.keys(PINNED) as (keyof typeof PINNED)[]).filter(
+    (t) => installed[t] !== PINNED[t]
+  );
+  if (off.length === 0) return null;
+  return (
+    off.map((t) => `${t} is ${installed[t] ?? "of unknown version"}, not ${PINNED[t]}`).join(", ") +
+    "; install " +
+    off.map((t) => `${t} ${PINNED[t]}`).join(" and ") +
+    ", the versions the committed audio is made with (PINNED in src/gsb/audio.ts)"
+  );
 }
 
 /** Each row's file whether the manifest and the files say it is current, and the unused files. */
@@ -287,10 +306,12 @@ export async function generate(options: AudioOptions = {}): Promise<void> {
   if (failed.size > 0) throw new AudioExit(`gsb-audio: ${failed.size} file(s) failed`, 1);
 }
 
-/** Fail when a file is missing, stale or unused. */
+/** Fail when a file is missing, stale or unused; say (without failing) what would keep `generate` from running. */
 export async function check(options: AudioOptions = {}): Promise<void> {
   const o = settled(options);
   const rows = await pronunciations(o.db);
+  const problem = toolsProblem(o.tools);
+  if (problem) o.say(`gsb-audio: \`make gsb/audio\` would refuse: ${problem}`);
   const { stale, extra } = survey(rows, o.dir, o.manifest);
   for (const r of stale.slice(0, 20)) o.say(`missing or stale: ${r.audio} (${r.spelling})`);
   for (const f of extra.slice(0, 20)) o.say(`no spelling uses: ${f}`);
