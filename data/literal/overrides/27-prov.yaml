@@ -1936,8 +1936,8 @@
     - ["the loss.", 19, 20]
 # Proverbs 4-6
 - word: "prov.4.1#2"
-  sense: boy
-  why: "παῖδες addressed by their father-teacher (παιδείαν πατρός): children, not servants."
+  sense: child
+  why: "παῖδες addressed by their father-teacher (παιδείαν πατρός): children, not servants. The sense `child` (owner, 2026-12-05, #86)."
 - word: "prov.4.4#1"
   english: "who"
   why: "οἵ takes up father and mother (4:3 πατρί ... μητρός), persons; the relative rule sees no agreeing masculine plural noun."
@@ -2429,8 +2429,8 @@
   english: "his/its"
   why: "τὸ ἱλαρὸν αὐτοῦ: the king's; the nearest noun (dew, grass) gave \"its\". Open form."
 - word: "prov.19.14#6"
-  sense: boy
-  why: "παισίν: fathers apportion house and estate to their children, not servants."
+  sense: child
+  why: "παισίν: fathers apportion house and estate to their children, not servants. The sense `child` (owner, 2026-12-05, #86)."
 - word: "prov.19.15#1"
   lemma: "δειλία"
   tag: "N-NSF"
@@ -2477,8 +2477,8 @@
   before: "[is]"
   why: "ἔργον εὑρεῖν: predicate of the verbless clause, \"[is] work to find\"."
 - word: "prov.20.7#8"
-  sense: boy
-  why: "τοὺς παῖδας αὐτοῦ: his children, not servants."
+  sense: child
+  why: "τοὺς παῖδας αὐτοῦ: his children, not servants. The sense `child` (owner, 2026-12-05, #86)."
 - word: "prov.20.8#12"
   tag: "A-NSN"
   why: "πᾶν πονηρόν is the subject of ἐναντιοῦται (\"every evil does not stand against\"); read as object it gave \"he/she/it does not go against any evil\"."
@@ -2833,8 +2833,8 @@
   sense: blow
   why: "πληγαί that give wisdom: blows of correction, not plagues."
 - word: "prov.29.15#6"
-  sense: boy
-  why: "παῖς who shames his parents: a child, not a servant."
+  sense: child
+  why: "παῖς who shames his parents: a child, not a servant. The sense `child` (owner, 2026-12-05, #86)."
 - word: "prov.29.18#12"
   before: "[is]"
   why: "Verbless: ὁ δὲ φυλάσσων τὸν νόμον μακαριστός."
@@ -2878,3 +2878,6 @@
 - word: "prov.1.12#9"
   english: "his/its"
   why: "ἄρωμεν αὐτοῦ τὴν μνήμην: the nearest noun (ᾅδης, a thing since #215) is not the referent; the open form."
+- word: "prov.26.26#4"
+  sense: bring-about
+  why: "ὁ κρύπτων ἔχθραν συνίστησιν δόλον: contrives deceit, as 6:14 ταραχὰς συνίστησιν; \"commend\" would be false (owner, 2026-12-05, #86)."

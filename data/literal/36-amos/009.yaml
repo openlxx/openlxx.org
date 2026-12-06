@@ -220,7 +220,7 @@
     - ["[are]"]
     - ["upon", 7]
     - ["the kingdom", 8, 9]
-    - ["of the sinful,", 10, 11]
+    - ["of the sinners,", 10, [11, sinner]]
     - ["and", 12]
     - ["I will remove", [13, remove, "ἐξαίρω"]]
     - ["it", 14]
@@ -269,7 +269,7 @@
     - ["in", 1]
     - ["sword", 2]
     - ["all", 4]
-    - ["sinful", 5]
+    - ["sinners", [5, sinner]]
     - ["of my", 7]
     - ["people", 6]
     - ["will expire,", [3, expire, "τελευτάω"]]
@@ -360,7 +360,7 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["I will turn again", 2]
+    - ["I will bring back", [2, bring-back]]
     - ["the captivity", 3, 4]
     - ["of my", 6]
     - ["people", 5]

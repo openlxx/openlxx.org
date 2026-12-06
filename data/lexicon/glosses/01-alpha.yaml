@@ -4312,6 +4312,10 @@
     - sense: sinful
       gloss: ["sinful"]
       why: "Sinful, a sinner (Genesis 13:13, the men in Sodom evil and sinful; Luke 5:8; Romans 5:19). \"Sinful\" as the adjective it is; a substantival use (\"sinners\", Matthew 9:10) may become its own sense."
+    - sense: sinner
+      person: true
+      gloss: ["sinner", "sinners", "sinner's", "sinners'"]
+      why: "The adjective as a noun, with no noun of its own to agree with: ἐν ὁδῷ ἁμαρτωλῶν οὐκ ἔστη (Psalm 1:1), ἀποστραφήτωσαν οἱ ἁμαρτωλοὶ εἰς τὸν ᾅδην (9:18), τῷ δὲ ἁμαρτωλῷ εἶπεν ὁ θεός (49:16). Chosen by the masculine form rows in forms/00-common.tsv, nearly every use; \"sinful\" stays by override where a noun goes with it (ἔθνος ἁμαρτωλόν, Isaiah 1:4) or it is a predicate (owner, 2026-12-05, #86)."
 
 - lemma: "Ἀμαρφάλ"
   senses:

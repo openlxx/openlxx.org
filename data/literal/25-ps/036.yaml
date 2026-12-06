@@ -172,7 +172,7 @@
 - verse: 12
   status: draft
   literal:
-    - ["The sinful", 2, 3]
+    - ["The sinner", 2, [3, sinner]]
     - ["will spy on", [1, spy-on, "παρατηρέω"]]
     - ["the righteous,", 4, 5]
     - ["and", 6]
@@ -200,7 +200,7 @@
   status: draft
   literal:
     - ["Sword", 1]
-    - ["the sinful", 3, 4]
+    - ["the sinners", 3, [4, sinner]]
     - ["drew,", [2, draw, "σπάω"]]
     - ["they stretched tight", [5, stretch-tight, "ἐντείνω"]]
     - ["their", 7]
@@ -238,7 +238,7 @@
     - ["to the righteous", 3, 4]
     - ["beyond", 5]
     - ["wealth", 6]
-    - ["of sinful", 7]
+    - ["of sinners", [7, sinner]]
     - ["much.", 8]
 
 - verse: 17
@@ -286,7 +286,7 @@
   status: draft
   literal:
     - ["Because", [1, because]]
-    - ["the sinful", 2, 3]
+    - ["the sinners", 2, [3, sinner]]
     - ["will perish,", [4, perish]]
     - ["but", 6]
     - ["the enemies", 5, 7]
@@ -304,7 +304,7 @@
 - verse: 21
   status: draft
   literal:
-    - ["The sinful", 2, 3]
+    - ["The sinner", 2, [3, sinner]]
     - ["borrows", [1, borrow, "δανείζω"]]
     - ["and", 4]
     - ["will not make good,", 5, [6, make-good, "ἀποτίνω"]]
@@ -470,7 +470,7 @@
 - verse: 32
   status: draft
   literal:
-    - ["The sinful", 2, 3]
+    - ["The sinner", 2, [3, sinner]]
     - ["will consider", [1, consider, "κατανοέω"]]
     - ["the righteous,", 4, 5]
     - ["and", 6]
@@ -512,7 +512,7 @@
     - ["the earth,", 14, 15]
     - ["in", 16]
     - ["being destroyed utterly", [17, infinitive], [18, destroy-utterly, "ἐξολεθρεύω"]]
-    - ["sinful", 19]
+    - ["sinners", [19, sinner]]
     - ["you will see.", 20]
 
 - verse: 35
@@ -602,7 +602,7 @@
     - ["them", 10]
     - ["out", {cont: 9}]
     - ["out of", 11]
-    - ["sinful", 12]
+    - ["sinners", [12, sinner]]
     - ["and", 13]
     - ["will save", 14]
     - ["them,", 15]

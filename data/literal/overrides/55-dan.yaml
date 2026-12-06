@@ -294,7 +294,7 @@
     - ["three times", 60]
     - ["of the day.", 61, 62]
 - verse: "dan.6.12"
-  why: "οὐχ ὁρισμὸν ὡρίσω ...; is a question expecting yes; the οὐ-question rule inverts only with the verb right after οὐ, so \"not determination you defined\" read as a denial (rule fault). τοῖς Μήδων καὶ Περσῶν δόγμασιν: the article goes with δόγμασιν past the genitives, \"by the decrees of Medes and of Persians\", not \"to the [ones] of Medes ... to decrees\" (rule fault: article separated from its noun by genitives). Also: εὔξηται εὐχήν \"petition petition\", ἀξιώσῃ ἀξίωμα \"beseech plea\" as 6:5, 6:7; \"any god\"; Ἀκριβὴς ὁ λόγος verbless \"[is]\"; εἶπον third plural (the accusers); ἕστηκέ μοι τοῦτο with τοῦτο the subject; ποιήσω of an act, \"do\". Still kept (#224, 2026-12-04): Swete's raised point after βασιλεῦ ends the sentence before the question mark, so the rules see no question (\"you did not define\"); the article of τοῖς Μήδων καὶ Περσῶν δόγμασιν is read before a plural name (\"to the [ones] of Medoi and Persai to decrees\"); εἶπον is read first person; and ἕστηκέ μοι τοῦτο keeps τοῦτο after the verb."
+  why: "οὐχ ὁρισμὸν ὡρίσω ...; is a question expecting yes; the οὐ-question rule inverts only with the verb right after οὐ, so \"not determination you defined\" read as a denial (rule fault). τοῖς Μήδων καὶ Περσῶν δόγμασιν: the article goes with δόγμασιν past the genitives, \"by the decrees of Medes and of Persians\", not \"to the [ones] of Medes ... to decrees\" (rule fault: article separated from its noun by genitives). Also: εὔξηται εὐχήν \"petition petition\", ἀξιώσῃ ἀξίωμα \"beseech plea\" as 6:5, 6:7; \"any god\"; Ἀκριβὴς ὁ λόγος verbless \"[is]\"; εἶπον third plural (the accusers); ἕστηκέ μοι τοῦτο with τοῦτο the subject; ποιήσω of an act, \"do\". Still kept (#224, 2026-12-04): Swete's raised point after βασιλεῦ ends the sentence before the question mark, so the rules see no question (\"you did not define\"); the article of τοῖς Μήδων καὶ Περσῶν δόγμασιν is read before a plural name (\"to the [ones] of Medoi and Persai to decrees\"); εἶπον is read first person; and ἕστηκέ μοι τοῦτο keeps τοῦτο after the verb. ὁρισμὸν ὡρίσω ἵνα, Ὁρκίζομέν σε ... ἵνα: what is decreed and adjured, \"that\" (owner, 2026-12-05, #86)."
   literal:
     - ["At that time", 1]
     - ["these", 2]
@@ -307,7 +307,7 @@
     - ["king,", 11]
     - ["did you not define", 12, [14, define, "ὁρίζω"]]
     - ["determination", [13, determination, "ὁρισμός"]]
-    - ["so that", 15]
+    - ["that", [15, that]]
     - ["every", [16, every]]
     - ["human", 17]
     - ["may not petition", 18, [19, petition, "εὔχομαι"]]
@@ -353,14 +353,14 @@
     - ["of Medoi", [62, name, "Μῆδος"]]
     - ["and", 63]
     - ["of Persai,", [64, name, "Πέρσης"]]
-    - ["so that", 66]
+    - ["that", [66, that]]
     - ["you may not alter", 67, [68, alter, "ἀλλοιόω"]]
     - ["the ordinance", 69, [70, ordinance, "πρόσταγμα"]]
     - ["nor", 71]
     - ["may marvel at", 72]
     - ["face,", 73]
     - ["and", 74]
-    - ["so that", 75]
+    - ["that", [75, that]]
     - ["you may not lessen", 76, [77, lessen, "ἐλαττόω"]]
     - ["one", 78]
     - ["of the [things] said,", 79, [80, say, "λέγω"]]
@@ -1341,3 +1341,42 @@
 - word: "dan.1.2#33"
   sense: other-god
   why: "εἰς οἶκον τοῦ θεοῦ αὐτοῦ ... ἐν τῷ εἰδωλείῳ αὐτοῦ: Nabouchodonosor's god; lowercase (owner, 2026-12-05, #86, O8)."
+- word: "dan.11.18#13"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (wrath): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "dan.1.8#24"
+  sense: that
+  why: "ἠξίωσεν τὸν ἀρχιευνοῦχον ἵνα μὴ συμμολυνθῇ: what is said, asked or decreed, not a purpose; \"that\" (owner, 2026-12-05, #86)."
+- word: "dan.2.16#11"
+  sense: that
+  why: "ἠξίωσεν ἵνα δοθῇ αὐτῷ χρόνος: what is said, asked or decreed, not a purpose; \"that\" (owner, 2026-12-05, #86)."
+- word: "dan.2.49#6"
+  sense: that
+  why: "ἠξίωσε τὸν βασιλέα ἵνα κατασταθῶσιν: what is said, asked or decreed, not a purpose; \"that\" (owner, 2026-12-05, #86)."
+- word: "dan.3.10#6"
+  sense: that
+  why: "προσέταξας καὶ ἔκρινας ἵνα πᾶς ἄνθρωπος: what is said, asked or decreed, not a purpose; \"that\" (owner, 2026-12-05, #86)."
+- word: "dan.3.96#5"
+  sense: that
+  why: "ἐγὼ κρίνω ἵνα πᾶν ἔθνος: what is said, asked or decreed, not a purpose; \"that\" (owner, 2026-12-05, #86)."
+- word: "dan.10.8#13"
+  sense: leave-remaining
+  why: "οὐκ ἐνκατελείφθη ἐν ἐμοὶ ἰσχύς: no strength left in me; \"forsake\" says the opposite (owner, 2026-12-05, #86)."
+- word: "dan.4.26#8"
+  sense: since
+  why: "ἐπεὶ οὐκ ἐξεριζώθη: the reason, not the time; \"since\" (owner, 2026-12-05, #86)."
+- word: "dan.6.4#27"
+  sense: since
+  why: "ἐπεὶ οὐδεμίαν ἁμαρτίαν ... ηὕρισκον: the reason, not the time; \"since\" (owner, 2026-12-05, #86)."
+- word: "dan.7.8#48"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "dan.7.21#8"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "dan.3.50#8"
+  sense: wind
+  why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."
+- word: "dan.3.65#4"
+  sense: wind
+  why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."

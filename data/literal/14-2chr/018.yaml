@@ -390,7 +390,7 @@
     - ["I swear", 7]
     - ["you", 8]
     - ["in", {cont: 7}]
-    - ["so that", 9]
+    - ["that", [9, that]]
     - ["you may not speak", 10, [11, speak, "λαλέω"]]
     - ["to", [12, to]]
     - ["me", 13]

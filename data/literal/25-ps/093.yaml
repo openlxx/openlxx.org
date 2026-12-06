@@ -35,12 +35,12 @@
   literal:
     - ["Until", 1]
     - ["when", 2]
-    - ["sinful,", 3]
+    - ["sinners,", [3, sinner]]
     - ["lord,", 4]
     - ["until", 5]
     - ["when", 6]
     - ["will", [8, boast, "καυχάομαι"]]
-    - ["sinful", 7]
+    - ["sinners", [7, sinner]]
     - ["boast?", {cont: 8}]
 
 - verse: 4
@@ -165,7 +165,7 @@
     - ["until", 7]
     - ["which", 8]
     - ["be dug", [9, dig, "ὀρύσσω"]]
-    - ["to the sinful", 10, 11]
+    - ["to the sinner", 10, [11, sinner]]
     - ["trench.", [12, trench, "βόθρος"]]
 
 - verse: 14

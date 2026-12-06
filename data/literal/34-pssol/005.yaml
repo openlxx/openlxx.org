@@ -127,9 +127,9 @@
   literal:
     - ["And", 1]
     - ["if", [2, if]]
-    - ["you do not turn", 3, [4, turn-again, "ἐπιστρέφω"]]
+    - ["you do not bring", 3, [4, bring-back, "ἐπιστρέφω"]]
     - ["us", 5]
-    - ["again,", {cont: 4}]
+    - ["back,", {cont: 4}]
     - ["we will not keep away,", 6, [7, keep-away, "ἀπέχω"]]
     - ["rather", 8]
     - ["upon", 9]

@@ -91,13 +91,13 @@
     - ["north;", [7, north, "βορρᾶς"]]
     - ["he encircles", [8, encircle, "κυκλόω"]]
     - ["encircling,", [9, encircle, "κυκλόω"]]
-    - ["the spirit", 11, 12]
+    - ["the wind", 11, [12, wind]]
     - ["goes,", 10]
     - ["and", 13]
     - ["upon", 14]
     - ["its", 16]
     - ["circles", [15, circle, "κύκλος"]]
-    - ["the spirit", 18, 19]
+    - ["the wind", 18, [19, wind]]
     - ["turns again.", [17, turn-again, "ἐπιστρέφω"]]
 
 - verse: 7
@@ -247,8 +247,7 @@
   status: draft
   literal:
     - ["I saw", 1]
-    - ["with", 2]
-    - ["all", 3]
+    - ["all", [2, object-marker], 3]
     - ["the doings", 4, [5, doing, "ποίημα"]]
     - ["done", [6, attributive], [7, do, "ποιέω"]]
     - ["under", 8]

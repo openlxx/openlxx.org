@@ -352,6 +352,10 @@
     - sense: forsake
       gloss: ["forsake", "forsook", "forsaken", "forsakes", "forsaking"]
       why: "To leave behind in, abandon, forsake (Genesis 28:15 οὐ μή σε ἐγκαταλείπω; Hebrews 13:5; Matthew 27:46 quoting Psalm 22:1). \"Forsake\" keeps it apart from καταλείπω \"leave\". (LXX form supplied.)"
+    - sense: leave-remaining
+      verb: ["leave remaining", "left remaining", "left remaining"]
+      gloss: ["leave remaining", "left remaining", "leaves remaining", "leaving remaining"]
+      why: "Something left behind for or in someone, not forsaken: εἰ μὴ Κύριος σαβαὼθ ἐγκατέλιπεν ἡμῖν σπέρμα (Isaiah 1:9), οὐκ ἐνκατελείφθη ἐν ἐμοὶ ἰσχύς (Daniel 10:8), σοὶ οὖν ἐνκαταλέλειπται ὁ πτωχός (Psalm 9:35). \"Forsake\" would say the opposite. \"Leave remaining\", since ὑπολείπω has \"leave behind\" and καταλείπω \"leave\". Chosen by override (owner, 2026-12-05, #86)."
 
 - lemma: "ἐγκαταλοχίζω"
   senses:
@@ -6242,6 +6246,9 @@
     - sense: when
       gloss: ["when"]
       why: "When, since (Genesis 15:17 ἐπεὶ δὲ ἐγίνετο ὁ ἥλιος πρὸς δυσμαῖς; Luke 1:34 \"since\"). \"When\" is shared with ὅτε and ἡνίκα, \"since\" being διότι's."
+    - sense: since
+      gloss: ["since"]
+      why: "Causal: ἐπεὶ οὐκ ἐφύλαξαν τὸν νόμον σου (Psalm 118:136), ἐπεὶ κατεδίωκον δικαιοσύνην (37:21), ἐπεὶ δὲ οὖν δίκαιος εἶ (Job 35:7), where the clause gives the reason, not the time. It shares \"since\" with διότι, which the owner allows (#86, O1). Chosen by override (owner, 2026-12-05, #86)."
 
 - lemma: "ἐπείγω"
   senses:
@@ -7336,6 +7343,10 @@
       intransitive: true
       gloss: ["turn again", "turned again", "turns again", "turning again"]
       why: "Intransitive: to turn around, turn back again, return (Genesis 8:12, the dove did not add of turning again to him; Luke 17:4; Acts 3:19). \"Turn again\" keeps it apart from στρέφω \"turn\", ἀποστρέφω \"turn back\", ἀναστρέφω \"come back\" and ὑποστρέφω \"return\"."
+    - sense: bring-back
+      verb: ["bring back", "brought back", "brought back"]
+      gloss: ["bring back", "brought back", "brings back", "bringing back"]
+      why: "Transitive, with an accusative object: to turn something back, bring back, restore: ἐπέστρεψα ἐκεῖ σκεύη οἴκου τοῦ θεοῦ (2 Esdras 23:9), τοῦ ἐπιστρέψαι τὰ σκεύη οἴκου Κυρίου (Jeremiah 28:6), τοῦ ἐπιστρέψαι ψυχήν (Lamentations 1:11), τοῦ ἐπιστρέψαι αἰχμαλωσίαν σου (2:14), ἐπίστρεψον ἡμᾶς (Psalm 79:4). The intransitive \"turn again\" reads wrong with an object. Not where the object is turned rather than brought back (τὸ πρόσωπον, τὴν χεῖρα), where \"turn again\" stays. Chosen by override (owner, 2026-12-05, #86)."
 
 - lemma: "ἐπιστροφή"
   senses:
@@ -8675,6 +8686,10 @@
     - sense: be-pleased
       gloss: ["be pleased", "was pleased", "is pleased", "been pleased", "being pleased", "were pleased", "pleased"]
       why: "To be pleased, take delight, consent (Genesis 24:25, 48, εὐδοκήσας ὁ ἄνθρωπος; Matthew 3:17, ἐν ᾧ εὐδόκησα). \"Be pleased\" keeps it apart from εὐαρεστέω \"be well-pleasing\" and ἀρέσκω."
+    - sense: be-pleased-with
+      verb: ["be pleased with", "was pleased with", "been pleased with"]
+      gloss: ["be pleased with", "was pleased with", "is pleased with", "been pleased with", "being pleased with", "were pleased with", "pleased with"]
+      why: "With an accusative of what pleases: ἤδη εὐδόκησεν ὁ θεὸς τὰ ποιήματά σου (Ecclesiastes 9:7), εὐδοκήσει ἡ γῆ τὰ σάββατα αὐτῆς (Leviticus 26:34), εὐδοκήσεις θυσίαν δικαιοσύνης (Psalm 50:21), εὐδοκήσεις με (Genesis 33:10). \"Be pleased\" with a bare object does not read. Chosen by override (owner, 2026-12-05, #86)."
 
 - lemma: "εὐδοκία"
   senses:

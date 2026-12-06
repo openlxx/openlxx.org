@@ -1936,7 +1936,7 @@
   sense: vessel
   why: "τὰ σκεύη οἴκου Κυρίου: the temple vessels carried to Babylon, not gear."
 - verse: "jer.28.6"
-  why: "τοῦ ἐπιστρέψαι τὰ σκεύη ...: ἐπιστρέφω is transitive here (bring the vessels back), but its sense is marked (intransitive), so the rules made the vessels the gerund's subject (\"of the gears ... turning again\"); στήσαι is transitive \"establish\" (God the subject), and σκεύη the temple vessels."
+  why: "τοῦ ἐπιστρέψαι τὰ σκεύη ...: ἐπιστρέφω is transitive here (bring the vessels back), but its sense is marked (intransitive), so the rules made the vessels the gerund's subject (\"of the gears ... turning again\"); στήσαι is transitive \"establish\" (God the subject), and σκεύη the temple vessels. τοῦ ἐπιστρέψαι τὰ σκεύη: \"bring back\" (owner, 2026-12-05, #86)."
   literal:
     - ["and", 1]
     - ["Ieremias", [3, name, "Ἰερεμίας"]]
@@ -1953,7 +1953,7 @@
     - ["which", 12]
     - ["you", 13]
     - ["prophesy,", [14, prophesy, "προφητεύω"]]
-    - ["of turning again", [15, infinitive], 16]
+    - ["of bringing back", [15, infinitive], [16, bring-back]]
     - ["the vessels", 17, [18, vessel]]
     - ["of house", 19]
     - ["of [the] lord", 20]
@@ -3392,3 +3392,51 @@
 - word: "jer.48.28#1"
   tag: "V-2AAI-3P"
   why: "κατέλιπον ... οἱ κατοικοῦντες Μωάβ: third plural, the subject follows (kept from the pin the participle-object rule retired, #224)."
+- word: "jer.33.7#2"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (the captivity): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "jer.2.24#15"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (her): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "jer.31.18#14"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (me): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "jer.32.37#24"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (them to this place): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "jer.34.22#7"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (them to this land): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "jer.42.12#9"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (you to your land): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "jer.34.16#9"
+  sense: bring-back
+  why: "ἐπιστρέφω with an object brought back (each his servant): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+- word: "jer.6.23#24"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "jer.15.20#13"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "jer.21.4#17"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "jer.33.5#3"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "jer.50.42#24"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "jer.21.13#3"
+  sense: against
+  why: "Ἰδοὺ ἐγὼ πρὸς σέ: the lord set against, followed by the threat; \"against\" (owner, 2026-12-05, #86)."
+- word: "jer.23.32#5"
+  sense: against
+  why: "Ἰδοὺ ἐγὼ πρὸς σέ: the lord set against, followed by the threat; \"against\" (owner, 2026-12-05, #86)."
+- word: "jer.51.25#3"
+  sense: against
+  why: "Ἰδοὺ ἐγὼ πρὸς σέ: the lord set against, followed by the threat; \"against\" (owner, 2026-12-05, #86)."
+- word: "jer.49.32#17"
+  sense: wind
+  why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."

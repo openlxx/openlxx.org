@@ -34,7 +34,7 @@
     - ["famine", [10, famine, "λιμός"]]
     - ["and", 11]
     - ["death", 12]
-    - ["of sinful.", 13]
+    - ["of sinners.", [13, sinner]]
 
 - verse: 3
   status: draft
@@ -76,7 +76,7 @@
     - ["ever", 8]
     - ["he/she/it be taken along with", [9, take-along-with, "συμπαραλαμβάνω"]]
     - ["with", 10]
-    - ["the sinful.", 11, 12]
+    - ["the sinners.", 11, [12, sinner]]
 
 - verse: 5
   status: draft
@@ -107,7 +107,7 @@
     - ["ignorance,", 9]
     - ["and", 10]
     - ["the overturning", 11, 12]
-    - ["of the sinful;", 13, [14, sinful, "ἁμαρτωλός"]]
+    - ["of the sinner;", 13, [14, sinner, "ἁμαρτωλός"]]
 
 - verse: 7
   status: draft
@@ -117,7 +117,7 @@
     - ["righteous", 4]
     - ["is disciplined,", [3, discipline, "παιδεύω"]]
     - ["so that", 5]
-    - ["the sinful", 8, 9]
+    - ["the sinner", 8, [9, sinner]]
     - ["may not gloat", 6, [7, gloat, "ἐπιχαίρω"]]
     - ["over the righteous.", 10, 11]
 
@@ -162,7 +162,7 @@
   status: draft
   literal:
     - ["but", 2]
-    - ["sinful", 1]
+    - ["sinners", [1, sinner]]
     - ["will be lifted", [3, lift, "αἴρω"]]
     - ["into", 4]
     - ["loss,", 5]

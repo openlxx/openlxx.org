@@ -825,8 +825,9 @@
   before: "[is]"
   why: "σύνδεσμος αὐτοῦ ὥσπερ σμιρίτης λίθος: verbless clause."
 - word: "job.41.16#5"
+  sense: wind
   tag: "N-NSN"
-  why: "πνεῦμα δὲ οὐ μὴ διέλθῃ αὐτόν: the wind is the subject; read as object it made he/she/it go through."
+  why: "πνεῦμα δὲ οὐ μὴ διέλθῃ αὐτόν: the wind is the subject; read as object it made he/she/it go through. πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."
 - word: "job.41.18#5"
   tag: "N-NSN"
   why: "ἐπιφαύσκεται φέγγος: brightness shines forth (middle, intransitive); read as object it made he/she/it the actor."
@@ -2481,3 +2482,31 @@
 - word: "job.26.6#5"
   english: "him/it"
   why: "ἐνώπιον αὐτοῦ: the nearest noun (ᾅδης, a thing since #215) is not the referent; the open form."
+- word: "job.14.6#7"
+  sense: be-pleased-with
+  why: "εὐδοκήσῃ τὸν βίον: with an accusative, \"be pleased with\" (owner, 2026-12-05, #86)."
+- word: "job.29.5#9"
+  sense: child
+  why: "κύκλῳ δέ μου οἱ παῖδες: Job's children around him: children, not servants (owner, 2026-12-05, #86)."
+- word: "job.36.2#1"
+  sense: await
+  why: "Μεῖνόν με μικρόν: waiting for something, with an accusative or infinitive; \"await\" (owner, 2026-12-05, #86)."
+- word: "job.13.15#6"
+  sense: since
+  why: "ἐπεὶ καὶ ἦρκται: the reason, not the time; \"since\" (owner, 2026-12-05, #86)."
+- word: "job.35.7#1"
+  sense: since
+  why: "ἐπεὶ δὲ οὖν δίκαιος εἶ: the reason, not the time; \"since\" (owner, 2026-12-05, #86)."
+- word: "job.1.19#2"
+  sense: wind
+  why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."
+- word: "job.13.25#13"
+  sense: wind
+  why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."
+- word: "job.17.1#2"
+  sense: wind
+  helper: "by"
+  why: "ὀλέκομαι πνεύματι φερόμενος: carried by the wind, the dative of means, \"by\"; πνεῦμα of moving air, \"wind\" (owner, 2026-12-05, #86)."
+- word: "job.30.15#10"
+  sense: wind
+  why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."

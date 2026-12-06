@@ -95,7 +95,7 @@
     - ["but", 10]
     - ["let not", 12, [13, make-sleek, "λιπαίνω"]]
     - ["oil", 9]
-    - ["of sinful", [11, sinful, "ἁμαρτωλός"]]
+    - ["of sinner", [11, sinner, "ἁμαρτωλός"]]
     - ["make sleek", {cont: 13}]
     - ["my", 16]
     - ["head;", [14, absorbed], 15]
@@ -174,7 +174,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["Sinful", 5]
+    - ["Sinners", [5, sinner]]
     - ["will fall", 1]
     - ["in", 2]
     - ["his/its", 4]

@@ -494,7 +494,7 @@
     - ["my", 22]
     - ["son", [20, absorbed], 21]
     - ["will be", 16]
-    - ["sinful.", 23]
+    - ["sinful.", [23, sinful]]
 
 - verse: 22
   status: draft

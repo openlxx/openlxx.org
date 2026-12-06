@@ -118,8 +118,9 @@
     - ["the people", 7, 8]
     - ["teems;", [6, teem, "πολυπληθέω"]]
     - ["therefore", 10]
-    - ["let us not rest", 9, [11, rest, "καταπαύω"]]
+    - ["let us not give", 9, [11, give-rest, "καταπαύω"]]
     - ["them", 12]
+    - ["rest", {cont: 11}]
     - ["from", 13]
     - ["the works.", 14, 15]
 

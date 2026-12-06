@@ -1306,7 +1306,7 @@
     - ["was besieging", [14, besiege, "πολιορκέω"]]
     - ["Lebna.", [15, name, "Λεβνά"]]
 - verse: "josh.23.1"
-  why: "μετὰ τὸ καταπαῦσαι Κύριον τὸν Ἰσραήλ: Κύριον is the infinitive's subject and τὸν Ἰσραήλ its object, \"after [the] Lord's resting Israel\"; the rules gave \"after resting [the] Lord Israel\" (rule fault: an articular name after the infinitive's accusative is its object, so the accusative before it is the subject). καὶ Ἰησοῦς πρεσβύτερος προβεβηκώς is verbless with πρεσβύτερος predicate: the rules made it attributive, \"older Joshua\"; \"[was]\" supplied."
+  why: "μετὰ τὸ καταπαῦσαι Κύριον τὸν Ἰσραήλ: Κύριον is the infinitive's subject and τὸν Ἰσραήλ its object, \"after [the] Lord's resting Israel\"; the rules gave \"after resting [the] Lord Israel\" (rule fault: an articular name after the infinitive's accusative is its object, so the accusative before it is the subject). καὶ Ἰησοῦς πρεσβύτερος προβεβηκώς is verbless with πρεσβύτερος predicate: the rules made it attributive, \"older Joshua\"; \"[was]\" supplied. καταπαῦσαι ... τὸν Ἰσραήλ transitive: \"giving rest\" (owner, 2026-12-05, #86)."
   literal:
     - ["And", 1]
     - ["it came to be", 2]
@@ -1316,7 +1316,7 @@
     - ["after", [6, after]]
     - ["[the]"]
     - ["lord's", 9]
-    - ["resting", [7, infinitive], [8, rest, "καταπαύω"]]
+    - ["giving rest", [7, infinitive], [8, give-rest, "καταπαύω"]]
     - ["Israel", [10, unrendered], 11]
     - ["from", 12]
     - ["all", 13]
@@ -1390,7 +1390,7 @@
   subject: "he/she/it"
   why: "ἐκυρίευσεν αὐτῶν: the Greek gives no subject (Eglon, not the Lord, is meant); the rules joined it to παρέδωκεν ... Κύριος, \"[the] Lord ... and was lord\"."
 - verse: "josh.24.11"
-  why: "οἱ κατοικοῦντες Ἰερειχώ: Jericho is the participle's object and moves with the subject; the rules left it behind, \"battled to us Jericho\" (rule fault: an indeclinable name completing a moved participle)."
+  why: "οἱ κατοικοῦντες Ἰερειχώ: Jericho is the participle's object and moves with the subject; the rules left it behind, \"battled to us Jericho\" (rule fault: an indeclinable name completing a moved participle). ἐπολέμησαν πρὸς ἡμᾶς: \"against\" (owner, 2026-12-05, #86)."
   literal:
     - ["And", 1]
     - ["you went across", [2, go-across, "διαβαίνω"]]
@@ -1403,7 +1403,7 @@
     - ["the [ones] residing", 13, 14]
     - ["Iericho", 15]
     - ["battled", 10]
-    - ["to", [11, to]]
+    - ["against", [11, against]]
     - ["us,", 12]
     - ["the Amorraios", 16, [17, name, "Ἀμορραῖος"]]
     - ["and", 18]
@@ -1924,3 +1924,24 @@
 - word: "josh.11.8#5"
   english: "subject"
   why: "παρέδωκεν αὐτοὺς ... ὑποχειρίους Ἰσραήλ: predicate adjective with the object, \"subject\" (as Genesis 14:20; integration pass 2026-11-29)."
+- word: "josh.1.13#16"
+  sense: give-rest
+  why: "καταπαύω transitive, a person or people given rest (with an accusative, or a dative of the one given it): \"give rest\", not \"rest\" (owner, 2026-12-05, #86)."
+- word: "josh.1.15#3"
+  sense: give-rest
+  why: "καταπαύω transitive, a person or people given rest (with an accusative, or a dative of the one given it): \"give rest\", not \"rest\" (owner, 2026-12-05, #86)."
+- word: "josh.21.44#2"
+  sense: give-rest
+  why: "καταπαύω transitive, a person or people given rest (with an accusative, or a dative of the one given it): \"give rest\", not \"rest\" (owner, 2026-12-05, #86)."
+- word: "josh.22.4#3"
+  sense: give-rest
+  why: "καταπαύω transitive, a person or people given rest (with an accusative, or a dative of the one given it): \"give rest\", not \"rest\" (owner, 2026-12-05, #86)."
+- word: "josh.7.8#4"
+  sense: since
+  why: "τί ἐρῶ ἐπεὶ μετέβαλεν Ἰσραὴλ αὐχένα: the reason, not the time; \"since\" (owner, 2026-12-05, #86)."
+- word: "josh.4.13#10"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+- word: "josh.11.20#12"
+  sense: against
+  why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."

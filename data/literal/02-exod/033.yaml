@@ -377,8 +377,9 @@
     - ["I will go before", [4, go-before, "προπορεύομαι"]]
     - ["you", 5]
     - ["and", 6]
-    - ["I will rest", [7, rest, "καταπαύω"]]
-    - ["you.", 8]
+    - ["I will give", [7, give-rest, "καταπαύω"]]
+    - ["you", 8]
+    - ["rest.", {cont: 7}]
 
 - verse: 15
   status: draft
