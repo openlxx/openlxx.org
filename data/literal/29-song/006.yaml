@@ -12,7 +12,7 @@
     - ["your", 5]
     - ["darling", [3, absorbed], [4, darling, "ἀδελφιδός"]]
     - ["go away,", {cont: 2}]
-    - ["the good", 6, 7]
+    - ["the fair", 6, [7, fair]]
     - ["in", 8]
     - ["women?", 9]
     - ["Where", 10]
@@ -64,7 +64,7 @@
   status: draft
   literal:
     - ["You are", 2]
-    - ["good", 1]
+    - ["fair", [1, fair]]
     - ["my", 4]
     - ["neighbor,", 3]
     - ["as", 5]
@@ -201,7 +201,7 @@
     - ["the [one] stooping out", 3, [4, stoop-out, "ἐκκύπτω"]]
     - ["about", 5]
     - ["dawn,", [6, dawn, "ὄρθρος"]]
-    - ["good", 7]
+    - ["fair", [7, fair]]
     - ["as", 8]
     - ["moon,", 9]
     - ["choice", 10]

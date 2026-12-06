@@ -4755,6 +4755,10 @@ function unitEnglish(env: Env, x: Unit): string | VerbEnglish {
     }
     return g1;
   }
+  // μικρὸν ὅσον ὅσον "small as much as as much as": a singular ὅσος is a
+  // quantity, its gloss list's "as much as"; the plural "as many as" (#277)
+  if (lemmaIn(x, "ὅσος") && numOf(x) === "S" && glossList(sense).includes("as much as"))
+    return "as much as";
   // ὅς: "who"/"whom" when its nearest agreeing noun is a person, else "which"
   if (is(x, "R"))
     return lemmaIn(x, "ὅς") && T(u(x, "person-ante")) ? (caseOf(x) === "N" ? "who" : "whom") : g1;

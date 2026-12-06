@@ -4087,3 +4087,20 @@
 - word: "ps.148.8#5"
   sense: wind
   why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."
+# #277: data fixes from the #86 triage
+- word: "ps.65.1#6"
+  sense: rising
+  why: "ψαλμοῦ ἀναστάσεως in a title: a standing up, nothing in the psalm about rising from the dead; \"rising\" (#277)."
+- word: "ps.71.3#10"
+  sense: hill
+  why: "οἱ βουνοί beside τὰ ὄρη: natural heights, not piled heaps (#277)."
+- word: "ps.81.8#9"
+  sense: possess
+  why: "σὺ κατακληρονομήσεις ἐν πᾶσιν τοῖς ἔθνεσιν: no receiver, God takes possession among the nations; \"possess\", not \"allot\" (#277)."
+- word: "ps.97.6#7"
+  lemma: "κεράτινος"
+  tag: "A-GSF"
+  why: "σάλπιγγος κερατίνης: the adjective agreeing with σάλπιγγος, \"of horn trumpet\"; the noun κερατίνη \"horn trumpet\", the earlier book's reading of the form, gave \"of trumpet of horn trumpet\" (#277)."
+- word: "ps.118.170#3"
+  sense: plea
+  why: "τὸ ἀξίωμά μου εἰσέλθοι ἐνώπιόν σου: what the psalmist asks, parallel to ἡ δέησίς μου (118:169); \"plea\", not \"assessment\" (#277)."
