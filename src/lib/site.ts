@@ -6,6 +6,7 @@ import { viewer } from "../council/accounts.js";
 import { LAYERS, type Layer } from "../council/anchors.js";
 import { approve, forceAccept, MAX_REASON, readCache } from "../council/approvals.js";
 import { markRead } from "../council/attention.js";
+import { exportedText } from "../council/export.js";
 import { listAttention } from "../council/queries/attention_sql.js";
 import {
   listAccepted,
@@ -165,8 +166,12 @@ function lookUp(
     const text = new Map(
       rows.map((a) => [a.ref, versions.find((v) => v.ref === a.ref && v.number === a.number)!.text])
     );
+    // Compared as the export writes it (#299): a footnote widened to whole words.
     const exported = page.chapter.items.every(
-      (i) => !i.ref || !text.has(i.ref) || (i.readable === text.get(i.ref) && i.draft === false)
+      (i) =>
+        !i.ref ||
+        !text.has(i.ref) ||
+        (i.readable === exportedText(text.get(i.ref)!) && i.draft === false)
     );
     if (exported) return null;
     return render({

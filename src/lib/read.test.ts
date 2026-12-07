@@ -161,6 +161,28 @@ describe("readHandler", () => {
   );
 
   it.skipIf(skipWithoutCouncilDb)(
+    "serves an exported chapter's prerendered file when punctuation follows a footnote (#299)",
+    () =>
+      withRollback(async (db) => {
+        const slug = `t${randomUUID()}`;
+        // The export's footnote takes the whole word, its comma too.
+        const dir = site(slug, 'And ["Moyses,](a note) said.', false);
+        const file = readFileSync(join(dir, "read", slug, "1", "index.html"), "utf8");
+        const admin = (await createUser(db, {
+          displayName: `read-${randomUUID()}`,
+          passwordHash: "x",
+          role: "admin",
+        }))!.id;
+        const text = 'And "[Moyses](a note), said.';
+        await saveVersion(db, { ref: REF, text, author: admin, alignment: ALIGNED });
+        await forceAccept(db, { ref: REF, number: 1, admin, reason: "Test." });
+        await serve(db, dir, async (base) => {
+          expect(await (await fetch(`${base}/read/${slug}/1/`)).text()).toBe(file);
+        });
+      })
+  );
+
+  it.skipIf(skipWithoutCouncilDb)(
     "renders a /study/ chapter with an accepted verse from its chapter.json (#161)",
     () =>
       withRollback(async (db) => {
