@@ -23,6 +23,7 @@ import {
   CONCORDANCE,
   concordanceLetterHref,
   DATA,
+  MCP,
   LISTEN,
   READ,
   STUDY,
@@ -113,6 +114,7 @@ async function main() {
       "lemma-book",
       "listen",
       "data",
+      "mcp",
     ].includes(page.kind)
       ? null
       : page;
@@ -164,6 +166,7 @@ async function main() {
     });
   write(join(LISTEN, "index.html"), { kind: "listen", listen });
   write(join(DATA, "index.html"), { kind: "data", data: download });
+  write(join(MCP, "index.html"), { kind: "mcp" });
   for (const [href, lemmas] of concordancePages(entries))
     write(join(decodeURIComponent(href), "index.html"), { kind: "lemma", entries: lemmas });
   for (const [href, page] of lemmaBookPages(entries))
