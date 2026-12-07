@@ -13,6 +13,7 @@
     "council:admin": "tsx src/council/admin-cli.ts",
     "council:db": "tsx src/council/db-cli.ts",
     "council:export": "tsx src/council/export-cli.ts",
+    "mcp": "tsx src/lib/mcp-cli.ts",
     "start": "node build/main.js",
     "gsb:audio": "tsx src/gsb/audio-cli.ts",
     "gsb:build": "tsx src/gsb/build.ts",

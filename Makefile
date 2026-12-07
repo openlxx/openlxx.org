@@ -248,6 +248,10 @@ db/doctor: ## Check the council database: settings, connection, pending migratio
 	fi
 	$(JS_EXEC) run --silent council:db -- doctor
 
+.PHONY: mcp/doctor
+mcp/doctor: ## Check the MCP endpoint (/mcp/) of the running server, or URL=https://openlxx.org/mcp/
+	$(JS_EXEC) run --silent mcp -- doctor $(URL)
+
 .PHONY: db/migrate
 db/migrate: ## Apply the pending council database migrations (db/migrations/)
 	if ! [[ -d ./node_modules ]]; then \

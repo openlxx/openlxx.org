@@ -94,10 +94,6 @@ interface BookRow {
   role: string;
 }
 
-/** A failed request's answer. */
-const fail = (res: express.Response, status: number, error: string) =>
-  res.status(status).json({ error });
-
 /** The first value of a query-string parameter, or "". */
 const param = (v: unknown): string =>
   typeof v === "string" ? v : Array.isArray(v) ? param(v[0]) : "";
@@ -115,23 +111,36 @@ export function verseRange(labels: readonly string[], range: string): [number, n
   return i >= 0 && j >= i ? [i, j] : null;
 }
 
+/** An answer of the API: its HTTP status and its JSON body, `{ error }` when it failed. */
+export interface ApiAnswer {
+  readonly status: number;
+  readonly body: Readonly<Record<string, unknown>>;
+}
+
+/** The API's answers, for its routes and the MCP endpoint (src/lib/mcp.ts). */
+export interface Api {
+  readonly index: () => Promise<ApiAnswer>;
+  readonly books: () => Promise<ApiAnswer>;
+  /** A chapter, or with VERSES a verse or a range of it ("3", "2-4"). */
+  readonly passage: (book: string, chapter: string, verses?: string) => Promise<ApiAnswer>;
+  readonly lemma: (lemma: string, page?: number) => Promise<ApiAnswer>;
+  /** Only with the /search/ page's search. */
+  readonly search?: (q: string, kind?: string, page?: number) => Promise<ApiAnswer>;
+}
+
+const failed = (status: number, error: string): ApiAnswer => ({ status, body: { error } });
+
 /**
- * Opens the database once, read only, and returns the /api/v1 routes; with
- * SEARCH (the /search/ page's, web/search.ts) /api/v1/search too.
+ * Opens the database once, read only, and returns the API's answers; with
+ * SEARCH (the /search/ page's, web/search.ts) its search too. Without the
+ * database every answer is a 503 that says how to build it.
  */
-export async function loadApi(path = GSB_DB, search?: SearchRun): Promise<express.Router> {
-  const router = express.Router();
-  router.use((_req, res, next) => {
-    res.set("Access-Control-Allow-Origin", "*");
-    next();
-  });
-  router.get("/openapi.json", (_req, res) => res.set("Cache-Control", CACHE).json(OPENAPI));
+export async function openApi(path = GSB_DB, search?: SearchRun): Promise<Api> {
   if (!existsSync(path)) {
     console.error(`The API is off: ${path} is missing. Run \`make gsb/db\`, then restart.`);
-    router.use((_req, res) =>
-      fail(res, 503, "The database is not built yet; the API is back once it is.")
-    );
-    return router;
+    const off = () =>
+      Promise.resolve(failed(503, "The database is not built yet; the API is back once it is."));
+    return { index: off, books: off, passage: off, lemma: off, search: off };
   }
   const db = await sqlite.open({
     filename: path,
@@ -156,91 +165,82 @@ export async function loadApi(path = GSB_DB, search?: SearchRun): Promise<expres
     )
   );
 
-  /** Answers with BODY, the license and the database's date beside it. */
-  const answer = (res: express.Response, body: object) =>
-    res.set("Cache-Control", CACHE).json({ license: LICENSE, updated: meta.updated, ...body });
+  /** BODY with the license and the database's date beside it. */
+  const ok = (body: object): ApiAnswer => ({
+    status: 200,
+    body: { license: LICENSE, updated: meta.updated, ...body },
+  });
 
-  /** Runs a handler, answering a failed query with a JSON 500. */
+  /** Runs a query, answering a failed one with a 500. */
   const safe =
-    (handler: (req: express.Request, res: express.Response) => Promise<unknown>) =>
-    async (req: express.Request, res: express.Response) => {
+    <A extends unknown[]>(what: string, query: (...args: A) => Promise<ApiAnswer>) =>
+    async (...args: A): Promise<ApiAnswer> => {
       try {
-        await handler(req, res);
+        return await query(...args);
       } catch (error) {
-        console.error(`API ${req.originalUrl} failed:`, error);
-        fail(res, 500, "The query failed; try again later.");
+        console.error(`API ${what} ${JSON.stringify(args)} failed:`, error);
+        return failed(500, "The query failed; try again later.");
       }
     };
 
-  router.get("/", (_req, res) =>
-    answer(res, {
-      name: meta.name,
-      statement: meta.license_statement,
-      routes: {
-        books: "/api/v1/books",
-        chapter: "/api/v1/books/{book}/{chapter}",
-        verses: "/api/v1/books/{book}/{chapter}/{verse or from-to}",
-        lemma: "/api/v1/lemmas/{lemma}?page={n}",
-        search: "/api/v1/search?q={query}&kind={greek|lemma|english}&page={n}",
-        openapi: "/api/v1/openapi.json",
-      },
-      docs: "https://github.com/openlxx/openlxx.org#the-api",
-    })
-  );
+  return {
+    index: () =>
+      Promise.resolve(
+        ok({
+          name: meta.name,
+          statement: meta.license_statement,
+          routes: {
+            books: "/api/v1/books",
+            chapter: "/api/v1/books/{book}/{chapter}",
+            verses: "/api/v1/books/{book}/{chapter}/{verse or from-to}",
+            lemma: "/api/v1/lemmas/{lemma}?page={n}",
+            search: "/api/v1/search?q={query}&kind={greek|lemma|english}&page={n}",
+            openapi: "/api/v1/openapi.json",
+          },
+          docs: "https://github.com/openlxx/openlxx.org#the-api",
+        })
+      ),
 
-  router.get("/books", (_req, res) => answer(res, { books }));
+    books: () => Promise.resolve(ok({ books })),
 
-  router.get(
-    ["/books/:book/:chapter", "/books/:book/:chapter/:verses"],
-    safe(async (req, res) => {
-      const book = bookOf.get(String(req.params.book));
-      const chapter = String(req.params.chapter);
+    passage: safe("passage", async (bookName: string, chapter: string, range?: string) => {
+      const book = bookOf.get(bookName);
       if (!book?.chapters.some((c) => c.chapter === chapter))
-        return fail(res, 404, "No such chapter: see /api/v1/books for the books and chapters.");
+        return failed(404, "No such chapter: see /api/v1/books for the books and chapters.");
       const verses = await readChapter(db, book.id, chapter);
-      const range = req.params.verses
+      const at = range
         ? verseRange(
             verses.map((v) => v.verse),
-            String(req.params.verses)
+            range
           )
         : [0, verses.length - 1];
-      if (!range) return fail(res, 404, `No such verse or range in ${book.english} ${chapter}.`);
+      if (!at) return failed(404, `No such verse or range in ${book.english} ${chapter}.`);
       const { id, slug, english, greek } = book;
-      answer(res, {
+      return ok({
         book: { id, slug, english, greek },
         chapter,
-        verses: verses.slice(range[0], range[1] + 1),
+        verses: verses.slice(at[0], at[1] + 1),
       });
-    })
-  );
+    }),
 
-  router.get(
-    "/lemmas/:lemma",
-    safe(async (req, res) => {
-      const lemma = String(req.params.lemma).normalize("NFC");
-      const entry = await readLemma(db, lemma, parseInt(param(req.query.page), 10) || 1);
-      if (!entry) return fail(res, 404, `No lemma ${lemma}; /search/?kind=lemma finds one.`);
-      answer(res, entry);
-    })
-  );
+    lemma: safe("lemma", async (name: string, page = 1) => {
+      const lemma = name.normalize("NFC");
+      const entry = await readLemma(db, lemma, page);
+      return entry ? ok(entry) : failed(404, `No lemma ${lemma}; /search/?kind=lemma finds one.`);
+    }),
 
-  if (search)
-    router.get(
-      "/search",
-      safe(async (req, res) => {
-        const [q, kind] = [param(req.query.q).trim(), param(req.query.kind)];
+    search:
+      search &&
+      safe("search", async (query: string, kind = "", page = 1) => {
+        const q = query.trim();
         if (kind && !KINDS.includes(kind))
-          return fail(res, 400, "kind is greek, lemma or english; leave it out to guess.");
-        const { status, search: found } = await search({ q, kind, page: param(req.query.page) });
-        const { q: asked, in: as, failed, results: r } = found as Search;
-        if (failed) return fail(res, status, "The search failed; try again later.");
+          return failed(400, "kind is greek, lemma or english; leave it out to guess.");
+        const { status, search: found } = await search({ q, kind, page: String(page) });
+        const { q: asked, in: as, failed: broke, results: r } = found as Search;
+        if (broke) return failed(status, "The search failed; try again later.");
         if (!r)
-          return fail(
-            res,
-            400,
-            "Give q some letters or digits: /api/v1/search?q=κῆτος&kind=lemma."
-          );
-        answer(res, {
+          return failed(400, "Give q some letters or digits: /api/v1/search?q=κῆτος&kind=lemma.");
+        return ok({
           q: asked,
           kind: as,
           total: r.total,
@@ -258,12 +258,50 @@ export async function loadApi(path = GSB_DB, search?: SearchRun): Promise<expres
             english,
           })),
         });
-      })
-    );
-
-  router.use((_req, res) => fail(res, 404, "No such route: see /api/v1/ for the routes."));
-  return router;
+      }),
+  };
 }
+
+/** The /api/v1 routes over API, open to any origin; the answers are cached for five minutes. */
+export function apiRouter(api: Api): express.Router {
+  const send = (res: express.Response, { status, body }: ApiAnswer) =>
+    status === 200 ? res.set("Cache-Control", CACHE).json(body) : res.status(status).json(body);
+  const page = (req: express.Request) => parseInt(param(req.query.page), 10) || 1;
+  const router = express
+    .Router()
+    .use((_req, res, next) => {
+      res.set("Access-Control-Allow-Origin", "*");
+      next();
+    })
+    .get("/openapi.json", (_req, res) => res.set("Cache-Control", CACHE).json(OPENAPI))
+    .get("/", async (_req, res) => send(res, await api.index()))
+    .get("/books", async (_req, res) => send(res, await api.books()))
+    .get(["/books/:book/:chapter", "/books/:book/:chapter/:verses"], async (req, res) =>
+      send(
+        res,
+        await api.passage(
+          String(req.params.book),
+          String(req.params.chapter),
+          req.params.verses === undefined ? undefined : String(req.params.verses)
+        )
+      )
+    )
+    .get("/lemmas/:lemma", async (req, res) =>
+      send(res, await api.lemma(String(req.params.lemma), page(req)))
+    );
+  const { search } = api;
+  if (search)
+    router.get("/search", async (req, res) =>
+      send(res, await search(param(req.query.q), param(req.query.kind), page(req)))
+    );
+  return router.use((_req, res) =>
+    send(res, failed(404, "No such route: see /api/v1/ for the routes."))
+  );
+}
+
+/** The /api/v1 routes over the database at PATH (openApi). */
+export const loadApi = async (path = GSB_DB, search?: SearchRun): Promise<express.Router> =>
+  apiRouter(await openApi(path, search));
 
 /** The Old Testament's books in order, with each chapter's verse count. */
 async function readBooks(db: sqlite.Database): Promise<ApiBook[]> {
