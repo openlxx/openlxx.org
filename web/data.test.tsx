@@ -24,7 +24,22 @@ describe("the data page", () => {
         schema: bytes,
       },
       { href: "/data/gsb.txt", bytes: 9_876_543 },
-      [{ edition: "literal", href: "/data/gsb-usfm-literal.zip", bytes: 4_321_000, books: 39 }]
+      [
+        {
+          edition: "literal",
+          format: "usfm",
+          href: "/data/gsb-usfm-literal.zip",
+          bytes: 4_321_000,
+          books: 39,
+        },
+        {
+          edition: "literal",
+          format: "usj",
+          href: "/data/gsb-usj-literal.zip",
+          bytes: 5_000_000,
+          books: 39,
+        },
+      ]
     );
     const words = data.tables.find((t) => t.name === "words")!;
     expect(words.rows).toBeGreaterThan(400_000);
@@ -38,6 +53,11 @@ describe("the data page", () => {
     expect(html).toContain("(9.9 MB)");
     expect(html).toContain('<a href="/data/gsb-usfm-literal.zip" download="">');
     expect(html).toContain("(4.3 MB, 39 books)");
+    // The USX and USJ beside the USFM, not as items of their own.
+    expect(html).toContain(
+      '<a href="/data/gsb-usj-literal.zip" download="">gsb-usj-literal.zip</a>'
+    );
+    expect(html).not.toContain("<b>gsb-usj-literal.zip</b>");
   }, 30_000);
 
   it("gives queries that run", async () => {

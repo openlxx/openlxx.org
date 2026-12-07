@@ -122,20 +122,34 @@ export function DataPage({ data }: { data: DataInfo }) {
             Bibles where they have one, <code>Psalm 23:1</code> for our Psalms 22:1). Verses not yet
             translated are left out.
           </li>
-          {data.usfm.map((f) => (
-            <li key={f.edition}>
-              <a href={f.href} download>
-                <b>{f.href.slice(f.href.lastIndexOf("/") + 1)}</b>
-              </a>{" "}
-              {`(${size(f.bytes)}, ${f.books} books)`}: {USFM[f.edition]} As{" "}
-              <a href="https://ubsicap.github.io/usfm/">USFM 3</a>, one file per book, for Paratext
-              and other Bible software. Verses not yet translated are left out. Chapters and verses
-              carry our numbers; where Swete numbers a verse otherwise, his number is its{" "}
-              <code>\vp</code>, and where English Bibles do, theirs is its <code>\ca</code> and{" "}
-              <code>\va</code>. Esther&rsquo;s additions are chapters 11&ndash;16, printed as
-              A&ndash;F (<code>\cp</code>), and Psalm 151 is its own book, <code>PS2</code>.
-            </li>
-          ))}
+          {data.usfm
+            .filter((f) => f.format === "usfm")
+            .map((f) => (
+              <li key={f.edition}>
+                <a href={f.href} download>
+                  <b>{f.href.slice(f.href.lastIndexOf("/") + 1)}</b>
+                </a>{" "}
+                {`(${size(f.bytes)}, ${f.books} books)`}: {USFM[f.edition]} As{" "}
+                <a href="https://ubsicap.github.io/usfm/">USFM 3</a>, one file per book, for
+                Paratext and other Bible software
+                {data.usfm
+                  .filter((x) => x.edition === f.edition && x.format !== "usfm")
+                  .map((x) => (
+                    <span key={x.format}>
+                      ; as {x.format.toUpperCase()},{" "}
+                      <a href={x.href} download>
+                        {x.href.slice(x.href.lastIndexOf("/") + 1)}
+                      </a>{" "}
+                      ({size(x.bytes)})
+                    </span>
+                  ))}
+                . Verses not yet translated are left out. Chapters and verses carry our numbers;
+                where Swete numbers a verse otherwise, his number is its <code>\vp</code>, and where
+                English Bibles do, theirs is its <code>\ca</code> and <code>\va</code>.
+                Esther&rsquo;s additions are chapters 11&ndash;16, printed as A&ndash;F (
+                <code>\cp</code>), and Psalm 151 is its own book, <code>PS2</code>.
+              </li>
+            ))}
           <li>
             <a href={raw}>The raw data on GitHub</a>: the text files the database is built from,
             where edits are made and reviewed. The same files always give the same database.
