@@ -10,6 +10,7 @@ import { join } from "node:path";
 import { crc32, deflateRawSync } from "node:zlib";
 import * as sqlite from "sqlite";
 import sqlite3 from "sqlite3";
+import { parseFootnotes } from "../src/council/footnotes.js";
 import { DATA, type DataFile } from "./src/page.js";
 
 /**
@@ -244,7 +245,37 @@ const LINE: Readonly<Record<string, string>> = { S: "\\q1", S1: "\\q2", T: "\\d"
 /** Whether a verse is set as poetry: it has printed lines (verse_lines). */
 const POETRY = "EXISTS (SELECT 1 FROM verse_lines l WHERE l.ref = v.ref) AS poetry";
 
+/** A readable verse's text: supplied words as \add, its footnotes (#259) as \f at the words they follow. */
+export const readable = (chapter: number, verse: string, text: string) =>
+  parseFootnotes(text)
+    .pieces.map((p) =>
+      typeof p === "string"
+        ? additions(p)
+        : `${additions(p.words)}\\f + \\fr ${chapter}:${verse} \\ft ${additions(p.note)}\\f*`
+    )
+    .join("");
+
 export const EDITIONS: readonly Edition[] = [
+  {
+    name: "readable",
+    about:
+      "readable layer: the English the review council has accepted, translated from the Septuagint, Swete's text.",
+    async verses(db, book) {
+      const rows = await db.all<(VerseCols & { poetry: number; text: string })[]>(
+        `SELECT v.ref, v.chapter, v.verse, v.english_ref, ${POETRY}, t.text
+         FROM verses v JOIN translation t ON t.ref = v.ref AND t.layer = 'readable' AND t.status = 'reviewed'
+         WHERE v.book = ? ORDER BY v.id`,
+        book
+      );
+      return rows.map((r) => ({
+        chapter: r.chapter,
+        verse: r.verse,
+        english_ref: r.english_ref,
+        lead: r.poetry ? "\\q1" : null,
+        text: readable(r.chapter, r.verse, r.text),
+      }));
+    },
+  },
   {
     name: "literal",
     about:

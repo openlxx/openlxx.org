@@ -9,6 +9,7 @@ import {
   additions,
   alternate,
   publishUsfm,
+  readable,
   strong,
   tagged,
   USFM_CODES,
@@ -132,6 +133,15 @@ describe("the USFM helpers", () => {
     ).toBe("ΛΙΘ");
   });
 
+  it("writes a readable verse's footnotes as \\f and its supplied words as \\add", () => {
+    expect(
+      readable(3, "15", "He will crush [your] [head](Or: watch for (it)), and you his heel.")
+    ).toBe(
+      "He will crush \\add your\\add* head\\f + \\fr 3:15 \\ft Or: watch for (it)\\f*, and you his heel."
+    );
+    expect(readable(1, "1", "In [the] beginning")).toBe("In \\add the\\add* beginning");
+  });
+
   it("never uses 2ES, the Latin 4 Ezra, and gives each code once", () => {
     expect([...USFM_CODES.values()]).not.toContain("2ES");
     expect(new Set(USFM_CODES.values()).size).toBe(USFM_CODES.size);
@@ -205,6 +215,20 @@ describe("the USFM editions, /data/gsb-usfm-*.zip", () => {
     );
     // Swete's printed lines: a psalm's title, then its lines and indented lines.
     expect(zip.get("25-PSA.usfm")).toMatch(/\\c 3\n\\d\n\\v 1 [^\n]+\n\\q1\n\\v 2 [^\n]+\n\\q2 /);
+  });
+
+  it("publishes the readable edition only once the council has accepted verses", async () => {
+    const conn = await sqlite.open({ filename: DB, driver: sqlite3.Database });
+    try {
+      const { n } = (await conn.get<{ n: number }>(
+        "SELECT count(*) AS n FROM translation WHERE layer = 'readable' AND status = 'reviewed'"
+      ))!;
+      const file = files.find((f) => f.edition === "readable");
+      expect(file === undefined).toBe(n === 0);
+      expect(existsSync(join(out, "data", "gsb-usfm-readable.zip"))).toBe(n > 0);
+    } finally {
+      await conn.close();
+    }
   });
 
   it("is the same bytes from the same database", async () => {
