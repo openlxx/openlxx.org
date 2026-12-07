@@ -27,6 +27,10 @@ describe("readable versions", () => {
     expect(versionProblem("x".repeat(2001))).toMatch(/at most 2000/);
     expect(versionProblem("a\u0000b")).toMatch(/plain text/);
     expect(versionProblem("a\nb")).toBeNull();
+    // Footnotes (#259): well formed is fine; malformed says what to fix.
+    expect(versionProblem("[Moyses](Moses) said [one] word")).toBeNull();
+    expect(versionProblem("[Moyses](Moses said")).toMatch(/no "\)" to end its note/);
+    expect(versionProblem("[Moyses]() said")).toMatch(/no note/);
   });
 
   it.skipIf(skipWithoutCouncilDb)(

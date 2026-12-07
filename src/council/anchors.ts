@@ -1,6 +1,6 @@
 // Where a comment thread (#120) sits in a verse, shared by the server, which
-// checks a new thread's words, and the review pages, which mark them. No
-// imports: web/src bundles it too.
+// checks a new thread's words, and the review pages, which mark them.
+// web/src bundles it too, so it imports only what is as plain as itself.
 //
 // Each layer is cut into units, and a thread stores the numbers of its first
 // and last unit (db/migrations, threads):
@@ -8,7 +8,10 @@
 //   literal   one unit per segment, numbered by the Greek words it
 //             translates; a supplied word with no Greek behind it has none,
 //             so a range can't start or end on it.
-//   readable  one unit per word of a version's text, numbered from 1.
+//   readable  one unit per word of a version's text, numbered from 1, with
+//             its footnote markup stripped (#259): a footnote never shifts one.
+
+import { plainText } from "./footnotes.js";
 
 export type Layer = "verse" | "greek" | "literal" | "readable";
 
@@ -25,8 +28,9 @@ export interface Unit {
   readonly ns: readonly number[];
 }
 
-/** A version's words, as a readable range counts them. */
-export const readableWords = (text: string): string[] => text.split(/\s+/).filter(Boolean);
+/** A version's words, as a readable range counts them: footnote markup stripped. */
+export const readableWords = (text: string): string[] =>
+  plainText(text).split(/\s+/).filter(Boolean);
 
 /** The layer's units in reading order; READABLE is the version's text. */
 export function units(layer: Layer, verse: AnchorVerse, readable = ""): readonly Unit[] {
