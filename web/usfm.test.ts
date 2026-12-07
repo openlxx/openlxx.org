@@ -5,7 +5,16 @@ import { inflateRawSync } from "node:zlib";
 import * as sqlite from "sqlite";
 import sqlite3 from "sqlite3";
 import { beforeAll, describe, expect, it } from "vitest";
-import { additions, alternate, publishUsfm, USFM_CODES, usfmBook, type UsfmFile } from "./usfm.js";
+import {
+  additions,
+  alternate,
+  publishUsfm,
+  strong,
+  tagged,
+  USFM_CODES,
+  usfmBook,
+  type UsfmFile,
+} from "./usfm.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
 
@@ -32,14 +41,42 @@ function unzip(path: string): Map<string, string> {
 /** A book's verses back out of its USFM, "c:v" to the text with the markup stripped. */
 function verses(usfm: string): Map<string, string> {
   const out = new Map<string, string>();
-  let chapter = "";
-  for (const line of usfm.split("\n")) {
-    const c = /^\\c (\d+)$/.exec(line);
-    if (c) chapter = c[1];
-    const v = /^\\v (\S+) (?:\\va \S+\\va\* )?(.*)$/.exec(line);
-    if (v) out.set(`${chapter}:${v[1]}`, v[2].replace(/\\add\*?/g, "").replace(/\s+/g, " "));
+  for (const chunk of usfm.split(/^\\c /m).slice(1)) {
+    const chapter = chunk.slice(0, chunk.indexOf("\n"));
+    for (const part of chunk.split(/\\v /).slice(1)) {
+      const verse = part.slice(0, part.indexOf(" "));
+      const text = part
+        .slice(verse.length)
+        .replace(/\\va \S+\\va\*/g, "")
+        .replace(/\\w ([^|]+)\|[^\\]*\\w\*/g, "$1")
+        .replace(/\\add\*?/g, "")
+        .replace(/\\(q1|q2|d|p)(?=\s|$)/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+      out.set(`${chapter}:${verse}`, text);
+    }
   }
   return out;
+}
+
+/** The chapters the round trips check: Genesis 1, Psalm 22 (Septuagint numbering), Esther A, Daniel 3. */
+const SAMPLE =
+  "(ref LIKE 'gen.1.%' OR ref LIKE 'ps.22.%' OR ref LIKE 'esth.1.1_' OR ref LIKE 'dan.3.%')";
+const FILES: Readonly<Record<string, string>> = {
+  gen: "01-GEN.usfm",
+  ps: "25-PSA.usfm",
+  esth: "17-ESG.usfm",
+  dan: "55-DAG.usfm",
+};
+
+/** Each sample verse's text out of ZIP, against TEXT, the database's for it. */
+function roundTrip(zip: Map<string, string>, rows: { ref: string; text: string }[]) {
+  expect(rows.length).toBeGreaterThan(100);
+  const books = new Map(Object.entries(FILES).map(([b, f]) => [b, verses(zip.get(f)!)]));
+  for (const r of rows) {
+    const [book, c, v] = r.ref.split(".");
+    expect(books.get(book)!.get(`${c}:${v}`), r.ref).toBe(r.text);
+  }
 }
 
 describe("the USFM helpers", () => {
@@ -84,6 +121,17 @@ describe("the USFM helpers", () => {
     ]);
   });
 
+  it("tags a Greek word with its lemma, Strong's number and parsing, punctuation outside", () => {
+    expect(strong("G746")).toBe("G0746");
+    expect(strong("G5624")).toBe("G5624");
+    expect(
+      tagged({ pre: "(", word: "ἀρχῇ", post: ",", lemma: "ἀρχή", strong: "G746", morph: "N-DSF" })
+    ).toBe('(\\w ἀρχῇ|lemma="ἀρχή" strong="G0746" x-morph="N-DSF"\\w*,');
+    expect(
+      tagged({ pre: null, word: "ΛΙΘ", post: null, lemma: null, strong: null, morph: null })
+    ).toBe("ΛΙΘ");
+  });
+
   it("never uses 2ES, the Latin 4 Ezra, and gives each code once", () => {
     expect([...USFM_CODES.values()]).not.toContain("2ES");
     expect(new Set(USFM_CODES.values()).size).toBe(USFM_CODES.size);
@@ -120,30 +168,43 @@ describe("the USFM editions, /data/gsb-usfm-*.zip", () => {
     expect(zip.size).toBe(literal.books);
     const gen = zip.get("01-GEN.usfm")!;
     expect(gen).toMatch(/^\\id GEN Greek Source Bible \(GSB\), literal layer/);
-    const ps = verses(zip.get("25-PSA.usfm")!);
-    const esg = verses(zip.get("17-ESG.usfm")!);
-    const dag = verses(zip.get("55-DAG.usfm")!);
     const conn = await sqlite.open({ filename: DB, driver: sqlite3.Database });
     try {
       const rows = await conn.all<{ ref: string; text: string }[]>(
-        `SELECT ref, text FROM translation WHERE layer = 'literal'
-         AND (ref LIKE 'gen.1.%' OR ref LIKE 'ps.22.%' OR ref LIKE 'esth.1.1_' OR ref LIKE 'dan.3.%')`
+        `SELECT ref, text FROM translation WHERE layer = 'literal' AND ${SAMPLE}`
       );
-      expect(rows.length).toBeGreaterThan(100);
-      const books = { gen: verses(gen), ps, esth: esg, dan: dag } as Record<
-        string,
-        Map<string, string>
-      >;
-      for (const r of rows) {
-        const [book, c, v] = r.ref.split(".");
-        expect(books[book].get(`${c}:${v}`), r.ref).toBe(r.text.replace(/[[\]]/g, ""));
-      }
+      roundTrip(
+        zip,
+        rows.map((r) => ({ ...r, text: r.text.replace(/[[\]]/g, "") }))
+      );
     } finally {
       await conn.close();
     }
     expect(zip.get("25-PSA.usfm")).toContain("\\c 22\n\\q1\n\\v 1 \\va 23:1\\va* ");
     expect(zip.get("17-ESG.usfm")).toContain("\\v 1a \\va 11:2\\va* ");
     expect(zip.get("16-EZR.usfm")).toContain("\\c 11\n\\p\n\\v 1 \\va 1:1\\va* ");
+  });
+
+  it("round-trips the Greek: each verse's words and punctuation are the database's", async () => {
+    const greek = files.find((f) => f.edition === "greek")!;
+    const zip = unzip(join(out, "data", "gsb-usfm-greek.zip"));
+    expect(zip.size).toBe(greek.books);
+    const conn = await sqlite.open({ filename: DB, driver: sqlite3.Database });
+    try {
+      roundTrip(
+        zip,
+        await conn.all<{ ref: string; text: string }[]>(
+          `SELECT ref, greek AS text FROM verses WHERE ${SAMPLE}`
+        )
+      );
+    } finally {
+      await conn.close();
+    }
+    expect(zip.get("01-GEN.usfm")).toContain(
+      '\\v 1 \\w ΕΝ|lemma="ἐν" x-morph="PREP"\\w* \\w ΑΡΧΗ|lemma="ἀρχή" strong="G0746" x-morph="N-DSF"\\w* '
+    );
+    // Swete's printed lines: a psalm's title, then its lines and indented lines.
+    expect(zip.get("25-PSA.usfm")).toMatch(/\\c 3\n\\d\n\\v 1 [^\n]+\n\\q1\n\\v 2 [^\n]+\n\\q2 /);
   });
 
   it("is the same bytes from the same database", async () => {
