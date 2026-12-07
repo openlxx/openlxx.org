@@ -4,6 +4,7 @@ import type { AddressInfo } from "node:net";
 import { join } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { type ApiBook, type ApiVerse, LEMMA_PAGE, loadApi, verseRange } from "./api.js";
+import { OPENAPI } from "./openapi.js";
 import { GSB_DB } from "./site.js";
 
 describe("verseRange", () => {
@@ -121,6 +122,36 @@ describe("the read API", () => {
     expect(body.verses.page).toBe(2);
     expect(body.verses.pages).toBeGreaterThan(2);
     expect(body.verses.refs).toHaveLength(LEMMA_PAGE);
+  });
+});
+
+describe("the OpenAPI description", () => {
+  it("has every route of the API and no other", async () => {
+    const router = await loadApi(GSB_DB, () => Promise.resolve({ status: 200, search: {} }));
+    const routes = router.stack
+      .flatMap((layer) => layer.route?.path ?? [])
+      .map((p) => (p as string).replace(/:(\w+)/g, "{$1}"))
+      .sort();
+    expect(routes).toEqual(Object.keys(OPENAPI.paths).sort());
+  });
+
+  it("is served as JSON", async () => {
+    const app = express().use(
+      "/api/v1",
+      await loadApi(join(import.meta.dirname, "missing.sqlite"))
+    );
+    const server = await new Promise<ReturnType<typeof app.listen>>((resolve) => {
+      const s = app.listen(0, "127.0.0.1", () => resolve(s));
+    });
+    try {
+      const res = await fetch(
+        `http://127.0.0.1:${(server.address() as AddressInfo).port}/api/v1/openapi.json`
+      );
+      expect(res.status).toBe(200);
+      expect(await res.json()).toMatchObject({ openapi: "3.1.0" });
+    } finally {
+      server.close();
+    }
   });
 });
 

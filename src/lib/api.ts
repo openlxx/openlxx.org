@@ -7,6 +7,7 @@ import express from "express";
 import { existsSync } from "node:fs";
 import * as sqlite from "sqlite";
 import sqlite3 from "sqlite3";
+import { OPENAPI } from "./openapi.js";
 import { GSB_DB, type SearchRun } from "./site.js";
 
 /** Verse refs per page of a lemma's verses. */
@@ -124,6 +125,7 @@ export async function loadApi(path = GSB_DB, search?: SearchRun): Promise<expres
     res.set("Access-Control-Allow-Origin", "*");
     next();
   });
+  router.get("/openapi.json", (_req, res) => res.set("Cache-Control", CACHE).json(OPENAPI));
   if (!existsSync(path)) {
     console.error(`The API is off: ${path} is missing. Run \`make gsb/db\`, then restart.`);
     router.use((_req, res) =>
@@ -180,6 +182,7 @@ export async function loadApi(path = GSB_DB, search?: SearchRun): Promise<expres
         verses: "/api/v1/books/{book}/{chapter}/{verse or from-to}",
         lemma: "/api/v1/lemmas/{lemma}?page={n}",
         search: "/api/v1/search?q={query}&kind={greek|lemma|english}&page={n}",
+        openapi: "/api/v1/openapi.json",
       },
       docs: "https://github.com/openlxx/openlxx.org#the-api",
     })
