@@ -58,6 +58,8 @@ for five minutes; errors are `{ "error": "…" }` with a 404, 500 or 503 (no
 database: run `make gsb/db`).
 
 - `GET /api/v1/`: the routes.
+- `GET /api/v1/openapi.json`: this API as OpenAPI 3.1 (`src/lib/openapi.ts`;
+  a test fails when it and the routes differ).
 - `GET /api/v1/books`: `{ books: [{ id, slug, english, greek,
 deuterocanonical, comparison, chapters: [{ chapter, verses }] }] }`, the Old
   Testament in order.
