@@ -9,15 +9,15 @@ import {
   additions,
   chapters,
   plain,
-  publishUsfm,
   readable,
   strong,
   tagged,
   USFM_CODES,
   usfmBook,
   usfmFiles,
-  type UsfmFile,
 } from "./usfm.js";
+import { publishUsfm, type UsfmFile } from "./data.js";
+import type { UsjElement, UsjNode } from "./usx.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
 
@@ -81,12 +81,58 @@ function at(ref: string, swete: string | null): string {
 /** Each sample verse's text out of ZIP, against TEXT, the database's for it. */
 function roundTrip(
   zip: Map<string, string>,
-  rows: { ref: string; swete_ref: string | null; text: string }[]
+  rows: { ref: string; swete_ref: string | null; text: string }[],
+  format: "usfm" | "usx" | "usj" = "usfm"
 ) {
   expect(rows.length).toBeGreaterThan(100);
-  const books = new Map(Object.entries(FILES).map(([b, f]) => [b, verses(zip.get(f)!)]));
+  const read = { usfm: verses, usx: usxVerses, usj: usjVerses }[format];
+  const books = new Map(
+    Object.entries(FILES).map(([b, f]) => [b, read(zip.get(f.replace(/usfm$/, format))!)])
+  );
   for (const r of rows)
     expect(books.get(r.ref.split(".")[0])!.get(at(r.ref, r.swete_ref)), r.ref).toBe(r.text);
+}
+
+const tidy = (text: string) => text.replace(/\s+/g, " ").trim();
+
+/** A book's verses back out of its USJ, "c:v" to the text, notes left out. */
+function usjVerses(json: string): Map<string, string> {
+  const out = new Map<string, string>();
+  let sid = "";
+  const walk = (nodes: readonly UsjNode[]) => {
+    for (const n of nodes) {
+      if (typeof n === "string") out.set(sid, (out.get(sid) ?? "") + n);
+      else if (n.type === "verse") sid = (n.sid as string).split(" ")[1];
+      else if (n.type === "chapter") sid = "";
+      else if (n.type !== "note") {
+        // A paragraph's line break is a space, as in USFM.
+        if (n.type === "para") out.set(sid, (out.get(sid) ?? "") + " ");
+        walk(n.content ?? []);
+      }
+    }
+  };
+  walk((JSON.parse(json) as UsjElement).content!);
+  return new Map([...out].map(([k, v]) => [k, tidy(v)]));
+}
+
+/** A book's verses back out of its USX, "c:v" to the text. */
+function usxVerses(xml: string): Map<string, string> {
+  const out = new Map<string, string>();
+  for (const part of xml.split(/<verse number="[^"]*" style="v"[^>]*? sid="/).slice(1)) {
+    const sid = part.slice(0, part.indexOf('"')).split(" ")[1];
+    const text = part
+      .slice(part.indexOf("/>") + 2)
+      .split(/<verse eid=|<chapter /)[0]
+      .replace(/<note .*?<\/note>/g, "")
+      .replace(/<\/?para[^>]*>/g, " ")
+      .replace(/<[^>]+>/g, "")
+      .replace(/&lt;/g, "<")
+      .replace(/&gt;/g, ">")
+      .replace(/&quot;/g, '"')
+      .replace(/&amp;/g, "&");
+    out.set(sid, tidy(text));
+  }
+  return out;
 }
 
 describe("the USFM helpers", () => {
@@ -311,7 +357,7 @@ describe("the USFM editions, /data/gsb-usfm-*.zip", () => {
   });
 
   it("round-trips the literal layer: each verse's text is the database's", async () => {
-    const literal = files.find((f) => f.edition === "literal")!;
+    const literal = files.find((f) => f.edition === "literal" && f.format === "usfm")!;
     expect(literal.href).toBe("/data/gsb-usfm-literal.zip");
     const zip = unzip(join(out, "data", "gsb-usfm-literal.zip"));
     expect(zip.size).toBe(literal.books);
@@ -349,7 +395,7 @@ describe("the USFM editions, /data/gsb-usfm-*.zip", () => {
   });
 
   it("round-trips the Greek: each verse's words and punctuation are the database's", async () => {
-    const greek = files.find((f) => f.edition === "greek")!;
+    const greek = files.find((f) => f.edition === "greek" && f.format === "usfm")!;
     const zip = unzip(join(out, "data", "gsb-usfm-greek.zip"));
     expect(zip.size).toBe(greek.books);
     const conn = await sqlite.open({ filename: DB, driver: sqlite3.Database });
@@ -371,13 +417,56 @@ describe("the USFM editions, /data/gsb-usfm-*.zip", () => {
     expect(zip.get("25-PSA.usfm")).toMatch(/\\c 3\n\\d\n\\v 1 [^\n]+\n\\q1\n\\v 2 [^\n]+\n\\q2 /);
   });
 
+  it("writes the same chapters as USX and USJ: each verse's text is the database's", async () => {
+    const conn = await sqlite.open({ filename: DB, driver: sqlite3.Database });
+    try {
+      const literal = (
+        await conn.all<{ ref: string; swete_ref: string | null; text: string }[]>(
+          `SELECT ref, v.swete_ref, t.text FROM translation t JOIN verses v USING (ref) WHERE layer = 'literal' AND ${SAMPLE}`
+        )
+      ).map((r) => ({ ...r, text: r.text.replace(/[[\]]/g, "") }));
+      const greek = await conn.all<{ ref: string; swete_ref: string | null; text: string }[]>(
+        `SELECT ref, swete_ref, greek AS text FROM verses WHERE ${SAMPLE}`
+      );
+      for (const format of ["usx", "usj"] as const) {
+        for (const [edition, rows] of [
+          ["literal", literal],
+          ["greek", greek],
+        ] as const) {
+          const file = files.find((f) => f.edition === edition && f.format === format)!;
+          expect(file.href).toBe(`/data/gsb-${format}-${edition}.zip`);
+          const zip = unzip(join(out, file.href));
+          expect(zip.size).toBe(file.books);
+          roundTrip(zip, rows, format);
+        }
+      }
+    } finally {
+      await conn.close();
+    }
+    const esg = unzip(join(out, "data", "gsb-usx-literal.zip")).get("17-ESG.usx")!;
+    expect(esg).toMatch(/^<\?xml version="1.0" encoding="utf-8"\?>\n<usx version="3.1">\n/);
+    expect(esg).toContain(
+      '<chapter number="11" style="c" sid="ESG 11" pubnumber="A"/>\n<para style="p"><verse number="1" style="v" altnumber="2" sid="ESG 11:1"/>'
+    );
+    const gen = JSON.parse(unzip(join(out, "data", "gsb-usj-greek.zip")).get("01-GEN.usj")!);
+    expect(gen.content[0]).toEqual({
+      type: "book",
+      marker: "id",
+      code: "GEN",
+      content: [expect.stringContaining("Greek Source Bible (GSB), Greek")],
+    });
+    expect(gen.content).toContainEqual(
+      expect.objectContaining({ type: "chapter", number: "1", sid: "GEN 1" })
+    );
+  });
+
   it("publishes the readable edition only once the council has accepted verses", async () => {
     const conn = await sqlite.open({ filename: DB, driver: sqlite3.Database });
     try {
       const { n } = (await conn.get<{ n: number }>(
         "SELECT count(*) AS n FROM translation WHERE layer = 'readable' AND status = 'reviewed'"
       ))!;
-      const file = files.find((f) => f.edition === "readable");
+      const file = files.find((f) => f.edition === "readable" && f.format === "usfm");
       expect(file === undefined).toBe(n === 0);
       expect(existsSync(join(out, "data", "gsb-usfm-readable.zip"))).toBe(n > 0);
     } finally {

@@ -1,18 +1,16 @@
 // The translation as USFM 3 (#293): one file per book, NN-CODE.usfm, zipped
-// per edition as /data/gsb-usfm-<edition>.zip. Built from the database at
-// build time by web/data.ts, one book at a time (the server's 512 MB heap,
+// per edition as /data/gsb-usfm-<edition>.zip (and as USX and USJ, web/usx.ts)
+// by publishUsfm in web/data.ts. Built from the database at
+// build time, one book at a time (the server's 512 MB heap,
 // #57). Untranslated verses are left out, so software shows a gap, not an
 // empty verse. \c and \v carry our ref's numbers (the site's and gsb.txt's),
 // \vp Swete's own where it differs, and \ca and \va the English Bibles'
 // (#67); Esther's additions are chapters of their own (\cp A-F). The rules
 // are in chapters(). The same database gives the same bytes.
-import { closeSync, mkdirSync, openSync, rmSync, writeSync } from "node:fs";
-import { join } from "node:path";
+import { closeSync, openSync, writeSync } from "node:fs";
 import { crc32, deflateRawSync } from "node:zlib";
 import * as sqlite from "sqlite";
-import sqlite3 from "sqlite3";
 import { parseFootnotes } from "../src/council/footnotes.js";
-import { DATA, type DataFile } from "./src/page.js";
 
 /**
  * Our book ids to USFM book codes. The Septuagint's 2 Esdras is one book here
@@ -182,19 +180,32 @@ export interface UsfmHead {
   readonly about: string;
 }
 
+/** A book's \id text, then its header paragraphs as [marker, text], for USFM, USX and USJ alike. */
+export const header = (head: UsfmHead) =>
+  [
+    `Greek Source Bible (GSB), ${head.about}`,
+    [
+      ["ide", "UTF-8"],
+      [
+        "rem",
+        "Public domain (CC0): no permission or attribution needed. Source and latest version: https://openlxx.org",
+      ],
+      ["rem", "Incomplete: only the verses translated so far are here; the rest are left out."],
+      ["h", head.name],
+      ["toc1", head.name],
+      ["toc2", head.name],
+      ["toc3", head.code],
+      ["mt1", head.name],
+    ],
+  ] as const;
+
 /** A book's USFM: the header, then each chapter and its verses. */
 export function usfmBook(head: UsfmHead, verses: Iterable<UsfmVerse>): string {
+  const [id, paras] = header(head);
   const out = [
-    `\\id ${head.code} Greek Source Bible (GSB), ${head.about}`,
+    `\\id ${head.code} ${id}`,
     "\\usfm 3.0",
-    "\\ide UTF-8",
-    "\\rem Public domain (CC0): no permission or attribution needed. Source and latest version: https://openlxx.org",
-    "\\rem Incomplete: only the verses translated so far are here; the rest are left out.",
-    `\\h ${head.name}`,
-    `\\toc1 ${head.name}`,
-    `\\toc2 ${head.name}`,
-    `\\toc3 ${head.code}`,
-    `\\mt1 ${head.name}`,
+    ...paras.map(([m, text]) => `\\${m} ${text}`),
   ];
   for (const ch of chapters(verses)) {
     out.push(`\\c ${ch.c}`);
@@ -433,12 +444,6 @@ export const EDITIONS: readonly Edition[] = [
   },
 ];
 
-export interface UsfmFile extends DataFile {
-  readonly edition: string;
-  /** How many books it holds. */
-  readonly books: number;
-}
-
 /** A USFM book: its file name in the zip, its header, its verses. */
 export interface UsfmBookFile {
   readonly file: string;
@@ -474,39 +479,4 @@ export function usfmFiles(
         .map((v) => ({ ...v, chapter: 1, cp: "151", swete_ref: null }))
     ),
   ];
-}
-
-/** Writes OUT/data/gsb-usfm-<edition>.zip for each edition with any verses, one book at a time. */
-export async function publishUsfm(db: string, out: string): Promise<UsfmFile[]> {
-  const dir = join(out, DATA);
-  mkdirSync(dir, { recursive: true });
-  const conn = await sqlite.open({
-    filename: db,
-    driver: sqlite3.Database,
-    mode: sqlite3.OPEN_READONLY,
-  });
-  try {
-    const books = await conn.all<{ id: string; nn: string; english: string }[]>(
-      "SELECT id, nn, english FROM books WHERE testament = 'OT' ORDER BY ord"
-    );
-    const files: UsfmFile[] = [];
-    for (const edition of EDITIONS) {
-      const name = `gsb-usfm-${edition.name}.zip`;
-      const zip = zipWriter(join(dir, name));
-      let written = 0;
-      for (const b of books) {
-        if (!USFM_CODES.has(b.id)) continue;
-        for (const f of usfmFiles(b, await edition.verses(conn, b.id))) {
-          zip.add(f.file, usfmBook({ code: f.code, name: f.name, about: edition.about }, f.verses));
-          written++;
-        }
-      }
-      const bytes = zip.close();
-      if (written === 0) rmSync(join(dir, name));
-      else files.push({ edition: edition.name, href: `${DATA}${name}`, bytes, books: written });
-    }
-    return files;
-  } finally {
-    await conn.close();
-  }
 }
