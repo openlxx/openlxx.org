@@ -374,6 +374,23 @@ describe("gsb-db on data/", () => {
     ).toEqual([["10"], ["12"]]);
   });
 
+  // #286: a word's Strong's number is its lemma's, not the CC0 table's, where
+  // the literal layer's lemma differs from the table's.
+  it("gives a word its own lemma's Strong's number", async () => {
+    expect(
+      await q(
+        db,
+        "SELECT ref || '#' || n, lemma, strong FROM words WHERE (ref, n) IN " +
+          "(VALUES ('3kgdms.14.28', 20), ('2esd.4.9', 4), ('gen.4.11', 8), ('gen.8.4', 6)) ORDER BY ref"
+      )
+    ).toEqual([
+      ["2esd.4.9#4", "βάαλ", ""], // its own lemma, not Βάαλ G896
+      ["3kgdms.14.28#20", "θεέ", ""], // not θεός G2316
+      ["gen.4.11#8", "ὅς", "G3739"], // the relative, not the article's G3588
+      ["gen.8.4#6", "μήν", "G3376"], // the table's μήν (II): the same lemma, labeled
+    ]);
+  });
+
   it("names the sense `empty`", async () => {
     // (a name like any other, not the empty string)
     expect(

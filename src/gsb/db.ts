@@ -708,6 +708,20 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
     for (const p of problems) say(p);
     throw new Error("fix data/literal/ first (see `make gsb/literal/check`)");
   }
+  // Strong's numbers by lemma and by Strong's headword, a homograph's label
+  // (' (II)') dropped: a word whose lemma the literal layer changes takes its
+  // new lemma's number, or none (#286).
+  const strongsByLemma = new Map<string, readonly string[]>();
+  for (const [strong, lemma, headword] of tsvRows("data/lexicon/strongs.tsv")) {
+    for (const key of new Set([lemma, headword].map((l) => l.replace(/ \([IV]+\)$/, "")))) {
+      strongsByLemma.set(key, [...(strongsByLemma.get(key) ?? []), strong]);
+    }
+  }
+  const strongFor = (lemma: string, table: string): Value => {
+    const numbers = strongsByLemma.get(lemma) ?? [];
+    if (numbers.includes(table)) return table;
+    return numbers.length === 1 ? numbers[0] : false;
+  };
   const books = readBooks();
   const leaves = sweteLeaves();
   const pages = new Map(books.map((b) => [bookField(b, "id"), bookPages(bookField(b, "id"))]));
@@ -874,7 +888,9 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
           w.text,
           w.post,
           tagged ? tagged.lemma : w.lemma,
-          w.strong,
+          tagged && tagged.lemma !== w.lemma && w.lemma !== ""
+            ? strongFor(tagged.lemma, w.strong)
+            : w.strong,
           tagged ? tagged.tag : w.morph,
           w.flags.length > 0 ? json(w.flags) : false,
         ];
