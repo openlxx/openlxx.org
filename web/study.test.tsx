@@ -75,8 +75,9 @@ describe("the study edition from the database", () => {
     // went in #87): align 1:1 in a copy of the database and approve two here.
     const { chapters } = await readReading(DB);
     const chapter = chapters.find((c) => c.title === "Genesis 1")!;
+    // 1:1 has a footnote (#259): its segments still spell its words.
     const approved = [
-      "In the beginning God made the heaven and the earth.",
+      "In the beginning [God](θεός) made the heaven and the earth.",
       "And the earth was unseen and unformed.",
     ];
     const segments: readonly [string, readonly number[]][] = [
@@ -133,6 +134,12 @@ describe("the study edition from the database", () => {
     const html = renderToString(<App page={{ kind: "study", chapter: { ...study, items } }} />);
     expect(html).toContain('<p class="en rd"><span class="seg">In the beginning</span> ');
     expect(html).toContain('<span class="seg">the earth.</span> <!-- -->Amen.</p>');
+    // The footnote's marker follows its word, its note below the readable English.
+    expect(html).toContain(
+      '<span class="seg">God<sup class="fn-mark"><a href="#genesis-1-1-fn-a" id="genesis-1-1-fn-a-ref">'
+    );
+    expect(html).toContain('<ol class="footnotes rd" aria-label="Footnotes to verse 1">');
+    expect(html).toContain('<span class="fn-words">God</span>: <!-- -->θεός</li>');
     // A plain-string readable verse prints as before.
     expect(html).toContain(`<p class="en rd">${v2.readable}</p>`);
   });

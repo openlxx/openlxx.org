@@ -6,6 +6,7 @@ import { readdirSync } from "node:fs";
 import { join } from "node:path";
 import * as sqlite from "sqlite";
 import sqlite3 from "sqlite3";
+import { plainText } from "../src/council/footnotes.js";
 import { parseTag } from "../src/gsb/literal-english.js";
 import { manuscript } from "../src/gsb/swete-apparatus.js";
 import { collatedManuscripts, textManuscript } from "../src/gsb/witnesses.js";
@@ -374,7 +375,8 @@ export function assembleStudy(
         segments: segs.map((s) => ({ text: s.text, ns: nums(s.ns) })),
         // Only where the segments spell the readable text the verse prints.
         readableSegments:
-          readableSegs.length && readableSegs.map((s) => s.text).join(" ") === item.readable
+          readableSegs.length &&
+          readableSegs.map((s) => s.text).join(" ") === plainText(item.readable ?? "")
             ? readableSegs.map((s) => ({ text: s.text, ns: nums(s.ns) }))
             : undefined,
         ...(variants.length && { variants }),

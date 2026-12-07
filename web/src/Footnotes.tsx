@@ -44,6 +44,35 @@ export function FootnoteText({ text, notes }: { text: string; notes: readonly Sh
   });
 }
 
+/**
+ * TEXT, the words FROM + 1 on of a version (an aligned segment's), with the
+ * marker of each of NOTES that ends in it after its last word.
+ */
+export function MarkedWords({
+  text,
+  from,
+  notes,
+}: {
+  text: string;
+  from: number;
+  notes: readonly ShownNote[];
+}) {
+  const words = text.split(/\s+/).filter(Boolean);
+  const ends = notes.filter((n) => n.last > from && n.last <= from + words.length);
+  if (!ends.length) return text;
+  return words.map((w, k) => (
+    <Fragment key={k}>
+      {k > 0 && " "}
+      {w}
+      {ends
+        .filter((n) => n.last === from + k + 1)
+        .map((n) => (
+          <FootnoteMark key={n.id} note={n} />
+        ))}
+    </Fragment>
+  ));
+}
+
 /** The notes, each with its letter linking back to its marker; nothing when there are none. */
 export const FootnoteList = ({
   notes,
@@ -51,8 +80,8 @@ export const FootnoteList = ({
   className,
 }: {
   notes: readonly ShownNote[];
-  /** What the list is, for screen readers: "Footnotes to verse 3". */
-  label: string;
+  /** What the list is, for screen readers: "Footnotes to verse 3"; none where a heading says it. */
+  label?: string;
   className?: string;
 }) =>
   notes.length > 0 && (

@@ -20,6 +20,7 @@ import {
   type Variant,
 } from "./page";
 import { Options } from "./Options";
+import { FootnoteList, FootnoteText, MarkedWords, shownNotes } from "./Footnotes";
 import { ChapterHeading, Crumbs, DRAFT_NOTE, names, VerseNumber } from "./Reading";
 
 /**
@@ -45,17 +46,23 @@ export function LayerNote({
 }
 
 /** A verse's English: the literal, and the readable where there is one. The CSS shows the chosen layer. */
+const wordCount = (s: string) => s.split(/\s+/).filter(Boolean).length;
+
 export function VerseEnglish({
   literal,
   readable,
+  notes,
 }: {
   literal: ReactNode;
   readable: ReactNode | null;
+  /** The readable English's footnotes (#259), shown with it. */
+  notes?: ReactNode;
 }) {
   return (
     <>
       <p className={readable === null ? "en" : "en lit"}>{literal}</p>
       {readable !== null && <p className="en rd">{readable}</p>}
+      {readable !== null && notes}
     </>
   );
 }
@@ -220,6 +227,8 @@ function VerseView({
   const spoken = words.filter((w) => w.audio);
   // The English segments of the word pointed at, or being said, are marked too.
   const marked = open?.n ?? speaking;
+  // The readable English's footnotes (#259), listed below it.
+  const notes = shownNotes(verse.readable ?? "", `${anchor}-fn`);
 
   const focusWord = (i: number) => {
     setCurrent(i);
@@ -326,9 +335,24 @@ function VerseView({
           <p className="en missing">Not yet translated.</p>
         ) : (
           <VerseEnglish
+            notes={
+              <FootnoteList
+                notes={notes}
+                label={`Footnotes to verse ${verse.verse}`}
+                className="rd"
+              />
+            }
             readable={
-              verse.readableSegments
-                ? verse.readableSegments.map((s, i) => (
+              verse.readableSegments ? (
+                verse.readableSegments.map((s, i, all) => {
+                  const words = (
+                    <MarkedWords
+                      text={s.text}
+                      from={all.slice(0, i).reduce((n, p) => n + wordCount(p.text), 0)}
+                      notes={notes}
+                    />
+                  );
+                  return (
                     <Fragment key={i}>
                       {i > 0 && " "}
                       {/* English aligned to no Greek word stays plain text. */}
@@ -338,14 +362,17 @@ function VerseView({
                             marked !== null && s.ns.includes(marked) ? "seg pointed" : "seg"
                           }
                         >
-                          {s.text}
+                          {words}
                         </span>
                       ) : (
-                        s.text
+                        words
                       )}
                     </Fragment>
-                  ))
-                : verse.readable
+                  );
+                })
+              ) : verse.readable === null ? null : (
+                <FootnoteText text={verse.readable} notes={notes} />
+              )
             }
             literal={
               verse.segments.length
