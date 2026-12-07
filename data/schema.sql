@@ -198,15 +198,16 @@ CREATE TABLE translation (
   ref    TEXT NOT NULL REFERENCES verses(ref),
   layer  TEXT NOT NULL,  -- 'literal' or 'readable'
   status TEXT NOT NULL,  -- 'draft' (drafted, AI-assisted) or 'reviewed' (a readable layer: accepted by the review council and exported, #126)
-  text   TEXT NOT NULL,
+  text   TEXT NOT NULL,  -- the readable layer's footnotes written in it as [the words](the footnote) (#259)
   source TEXT,           -- 'generated' (data/literal/: the scripted literal layer, rule 16a) or 'hand' (data/translation/)
   PRIMARY KEY (ref, layer)
 ) WITHOUT ROWID;
 
 -- The English of a layer cut into segments, each aligned to the Greek words
 -- it translates (translation_words). Joining a verse's segments with single
--- spaces in `seg` order gives translation.text. The readable layer has
--- segments only where it is aligned.
+-- spaces in `seg` order gives translation.text (the readable layer's with its
+-- footnote markup stripped). The readable layer has segments only where it is
+-- aligned, or has footnotes.
 CREATE TABLE translation_segments (
   ref      TEXT NOT NULL,
   layer    TEXT NOT NULL,

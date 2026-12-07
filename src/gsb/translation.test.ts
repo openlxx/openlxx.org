@@ -26,6 +26,7 @@ import {
   translationReasoning,
   type Glosses,
   parseGlosses,
+  readableText,
   stripSupplied,
   type TableVerse,
   verseUses,
@@ -211,6 +212,27 @@ describe("checkChapter", () => {
     expect(problems({ status: "reviewed", readable: "x" })).toEqual([]);
     expect(problems({ ...draft(goodLiteral), gloss: "x" })).toContain(
       `${p}: /0: must NOT have additional properties`
+    );
+  });
+
+  it("takes a footnote on a readable segment, one at most, and writes it back as markup (#259)", () => {
+    const p = "data/translation/43-john/001.yaml";
+    const problems = (readable: unknown) =>
+      schemaProblems(
+        "translation",
+        p,
+        JSON.stringify([{ verse: 2, status: "reviewed", readable }])
+      );
+    const readable = [
+      ["This one", 1, 2, { footnote: "a note" }],
+      ["was in the beginning with God.", 3, 4, 5, 6, 7],
+    ];
+    expect(problems(readable)).toEqual([]);
+    expectOk({ status: "reviewed", literal: goodLiteral, readable });
+    expect(problems([["x", { footnote: "a" }, { footnote: "b" }]])).not.toEqual([]);
+    expect(problems([["x", { footnote: "" }]])).not.toEqual([]);
+    expect(readableText(readable as never)).toBe(
+      "[This one](a note) was in the beginning with God."
     );
   });
 

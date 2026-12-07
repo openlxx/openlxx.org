@@ -9,6 +9,9 @@
 // with COUNCIL, so the next export of the book replaces them. The owner prunes
 // the threads not worth keeping in the export's pull request.
 //
+// Footnotes (#259) are carried as a field of the readable segment
+// (withFootnotes): each footnote's words are one segment, with its note.
+//
 // The text is aligned to the Greek words by the council's own alignment of
 // the accepted version (#203, readableSegments). A version accepted before
 // alignments (#198) has none: it is aligned where the council kept the
@@ -18,6 +21,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import {
   isVerse,
+  type ReadableSegment,
   type Ref,
   type Segment,
   type TranslationEntry,
@@ -45,6 +49,7 @@ import {
 import type { Db } from "./auth.js";
 import { type Aligned, alignedSegments } from "./alignment.js";
 import { diffWords } from "./diff.js";
+import { parseFootnotes, plainText } from "./footnotes.js";
 import { listAlignment } from "./queries/versions_sql.js";
 import {
   listAcceptedText,
@@ -60,7 +65,7 @@ export const COUNCIL = "**Council.**";
 /** One verse as the export writes it. */
 export interface ExportVerse {
   readonly verse: VerseNumber;
-  readonly readable: string | readonly Segment[];
+  readonly readable: string | readonly ReadableSegment[];
   readonly notes: readonly VerseNote[];
 }
 
@@ -152,6 +157,52 @@ export const readableSegments = (aligned: Aligned): Segment[] =>
     s.text,
     ...s.ns.map((n): Ref => (s.cont ? { cont: n } : n)),
   ]);
+
+/**
+ * READABLE (the export's text or segments for the accepted TEXT, its markup
+ * stripped) with TEXT's footnotes (#259): the words of each footnote become
+ * one segment carrying {footnote: note}. A segment a footnote cuts into keeps
+ * its refs in its first piece and continues them ({cont: N}) in the others;
+ * the segments a footnote spans share one, with their refs. READABLE as it is
+ * when TEXT has no footnotes.
+ */
+export function withFootnotes(
+  readable: string | readonly Segment[],
+  text: string
+): string | readonly ReadableSegment[] {
+  const { footnotes } = parseFootnotes(text);
+  if (!footnotes.length) return readable;
+  const segs: readonly Segment[] = typeof readable === "string" ? [[readable]] : readable;
+  // Each English word: its segment (k) and its footnote (f, -1 for none).
+  const all = segs
+    .flatMap((s, k) => words(segmentText(s)).map((w) => ({ w, k })))
+    .map((x, i) => ({ ...x, f: footnotes.findIndex((n) => n.first <= i + 1 && i + 1 <= n.last) }));
+  const key = (x: (typeof all)[number]) => (x.f >= 0 ? `f${x.f}` : `s${x.k}`);
+  const starts = all.flatMap((x, i) => (i === 0 || key(all[i - 1]!) !== key(x) ? [i] : []));
+  return starts.map((start, r): ReadableSegment => {
+    const run = all.slice(start, starts[r + 1] ?? all.length);
+    const refs = [...new Set(run.map((x) => x.k))].flatMap((k) => {
+      const split = all.slice(0, start).some((x) => x.k === k);
+      return segmentRefs(segs[k]!).map((ref): Ref =>
+        split && !isContRef(ref) ? { cont: refN(ref) } : ref
+      );
+    });
+    const owned = new Set(refs.filter((ref) => !isContRef(ref)).map(refN));
+    // A word both owned and continued here is owned; a word continued twice, once.
+    const kept = refs.filter(
+      (ref, i) =>
+        !isContRef(ref) ||
+        (!owned.has(refN(ref)) &&
+          refs.findIndex((o) => isContRef(o) && refN(o) === refN(ref)) === i)
+    );
+    const f = run[0]!.f;
+    return [
+      run.map((x) => x.w).join(" "),
+      ...kept,
+      ...(f >= 0 ? [{ footnote: footnotes[f]!.note }] : []),
+    ];
+  });
+}
 
 const isCouncil = (n: VerseNote): boolean =>
   (typeof n === "string" ? n : n.note).startsWith(COUNCIL);
@@ -260,7 +311,9 @@ export async function exportBook(db: Db, id: string): Promise<ExportResult> {
   const council = new Map(
     accepted.flatMap((a) => {
       const own = groups.filter((g) => g.ref === a.ref && g.number === a.number);
-      return a.aligned && own.length ? [[a.ref, { text: a.text, groups: own }] as const] : [];
+      return a.aligned && own.length
+        ? [[a.ref, { text: plainText(a.text), groups: own }] as const]
+        : [];
     })
   );
   const dir = translationDir(book);
@@ -277,7 +330,10 @@ export async function exportBook(db: Db, id: string): Promise<ExportResult> {
         const own = council.get(r);
         return {
           verse,
-          readable: own ? readableSegments(own) : alignReadable(segs, text.get(r)!),
+          readable: withFootnotes(
+            own ? readableSegments(own) : alignReadable(segs, plainText(text.get(r)!)),
+            text.get(r)!
+          ),
           notes: notes.get(r) ?? [],
         };
       });
