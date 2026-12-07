@@ -79,6 +79,7 @@ import {
   refN,
 } from "./translation.js";
 import { plainText } from "../council/footnotes.js";
+import { editDistance } from "./swete-apparatus.js";
 import {
   APPARATUS,
   inScope,
@@ -89,6 +90,46 @@ import {
 } from "./witnesses.js";
 
 type F = false;
+
+/** A lemma without its homograph's label: 'μήν (II)' is μήν. */
+const unlabeled = (lemma: string): string => lemma.replace(/ \([IV]+\)$/, "");
+
+/** `spelling`: LEMMA with what does not tell two words apart taken out: case,
+ * breathings and diaeresis, a name's accents, ς, ει for ι, a doubled letter,
+ * and a verb's middle -ομαι for -ω. */
+function spelling(lemma: string, name: boolean): string {
+  return unlabeled(lemma)
+    .normalize("NFD")
+    .replace(name ? /\p{M}/gu : /[\u0313\u0314\u0308]/gu, "")
+    .toLowerCase()
+    .replace(/ς/g, "σ")
+    .replace(/ει/g, "ι")
+    .replace(/(\p{L})\1/gu, "$1")
+    .replace(/ομαι$/, "ω");
+}
+
+/** `spelling-variant`: whether lemmas A and B are one word spelled two ways
+ * (#286): Σειών and Σιών, γένημα and γέννημα, Μωσῆς and Μωϋσῆς, not θεέ and
+ * θεός. A common word's accent and vowels tell words apart (καλός, κάλος;
+ * βάρος, βάρις), so it must spell the same but for one consonant more or less
+ * (ἐμπίμπρημι, ἐμπίπρημι); a name, capitalized in both, may differ by a
+ * letter, or by two in a longer name (Ἠλειού, Ἠλίας). A name and a common
+ * word differ (Βάαλ, βάαλ). */
+export function spellingVariant(a: string, b: string): boolean {
+  const isName = (l: string) => l[0] !== l[0].toLowerCase();
+  if (isName(a) !== isName(b)) return false;
+  const [x, y] = [a, b].map((l) => Array.from(spelling(l, isName(a))));
+  if (!isName(a)) {
+    const [short, long] = x.length < y.length ? [x, y] : [y, x];
+    const without = (i: number) => [...long.slice(0, i), ...long.slice(i + 1)].join("");
+    return (
+      short.join("") === long.join("") ||
+      (long.length === short.length + 1 &&
+        long.some((c, i) => /[^αεηιουω\p{M}]/u.test(c) && without(i) === short.join("")))
+    );
+  }
+  return editDistance(x, y) <= (Math.min(x.length, y.length) >= 5 ? 2 : 1);
+}
 
 // ---- SQL text ----------------------------------------------------------------
 
@@ -708,16 +749,20 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
     for (const p of problems) say(p);
     throw new Error("fix data/literal/ first (see `make gsb/literal/check`)");
   }
-  // Strong's numbers by lemma and by Strong's headword, a homograph's label
-  // (' (II)') dropped: a word whose lemma the literal layer changes takes its
-  // new lemma's number, or none (#286).
+  // A word whose lemma the literal layer changes (#286) keeps the table's
+  // Strong's number when its lemma is only a spelling of the table's (or of
+  // that number's headword); else it takes its new lemma's number, matched by
+  // lemma or headword, or none.
   const strongsByLemma = new Map<string, readonly string[]>();
+  const lemmasByStrong = new Map<string, readonly string[]>();
   for (const [strong, lemma, headword] of tsvRows("data/lexicon/strongs.tsv")) {
-    for (const key of new Set([lemma, headword].map((l) => l.replace(/ \([IV]+\)$/, "")))) {
-      strongsByLemma.set(key, [...(strongsByLemma.get(key) ?? []), strong]);
-    }
+    const keys = [...new Set([lemma, headword].map(unlabeled))];
+    lemmasByStrong.set(strong, keys);
+    for (const key of keys) strongsByLemma.set(key, [...(strongsByLemma.get(key) ?? []), strong]);
   }
-  const strongFor = (lemma: string, table: string): Value => {
+  const strongFor = (lemma: string, tableLemma: string, table: string): Value => {
+    const spelt = [tableLemma, ...(lemmasByStrong.get(table) ?? [])];
+    if (spelt.some((l) => spellingVariant(lemma, l))) return table;
     const numbers = strongsByLemma.get(lemma) ?? [];
     if (numbers.includes(table)) return table;
     return numbers.length === 1 ? numbers[0] : false;
@@ -889,7 +934,7 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
           w.post,
           tagged ? tagged.lemma : w.lemma,
           tagged && tagged.lemma !== w.lemma && w.lemma !== ""
-            ? strongFor(tagged.lemma, w.strong)
+            ? strongFor(tagged.lemma, w.lemma, w.strong)
             : w.strong,
           tagged ? tagged.tag : w.morph,
           w.flags.length > 0 ? json(w.flags) : false,

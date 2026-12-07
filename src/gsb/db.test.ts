@@ -11,7 +11,15 @@ import * as sqlite from "sqlite";
 import sqlite3 from "sqlite3";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { dbCli } from "./db-cli.js";
-import { buildDatabase, json, markdownSection, sql, sqliteProblem, EMPTY } from "./db.js";
+import {
+  buildDatabase,
+  json,
+  markdownSection,
+  spellingVariant,
+  sql,
+  sqliteProblem,
+  EMPTY,
+} from "./db.js";
 
 const repo = process.cwd();
 const schema = readFileSync(join(repo, "data/schema.sql"), "utf8");
@@ -41,6 +49,38 @@ async function inDir<T>(dir: string, f: () => Promise<T>): Promise<T> {
     process.chdir(old);
   }
 }
+
+// #286: a word the literal layer gives a new lemma keeps the table's Strong's
+// number only when the new lemma is the table's spelled another way.
+describe("spellingVariant", () => {
+  it("takes one word spelled two ways for one", () => {
+    const same: readonly (readonly [string, string])[] = [
+      ["Ἰερουσαλήμ", "Ἱερουσαλήμ"], // breathing
+      ["Σειών", "Σιών"], // ει for ι
+      ["γένημα", "γέννημα"], // a doubled letter
+      ["ἐπιλαμβάνω", "ἐπιλαμβάνομαι"], // the middle
+      ["ἐμπίμπρημι", "ἐμπίπρημι"], // a consonant more
+      ["Μωσῆς", "Μωϋσῆς"],
+      ["Ἠλειού", "Ἠλίας"],
+      ["Ἰουδά", "Ἰούδας"],
+      ["μήν", "μήν (II)"], // a homograph's label
+    ];
+    for (const [a, b] of same) expect([a, b, spellingVariant(a, b)]).toEqual([a, b, true]);
+  });
+
+  it("tells different words apart", () => {
+    const different: readonly (readonly [string, string])[] = [
+      ["θεέ", "θεός"],
+      ["βάαλ", "Βάαλ"], // a common word and a name
+      ["Ἀνά", "ἀνά"],
+      ["κάλος", "καλός"], // the accent
+      ["πώς", "πῶς"],
+      ["βάρις", "βάρος"], // a vowel
+      ["Ἐλλαδά", "Ἑλλάς"], // two letters in a short name
+    ];
+    for (const [a, b] of different) expect([a, b, spellingVariant(a, b)]).toEqual([a, b, false]);
+  });
+});
 
 describe("sql and json", () => {
   it("writes literals", () => {
@@ -381,9 +421,15 @@ describe("gsb-db on data/", () => {
       await q(
         db,
         "SELECT ref || '#' || n, lemma, strong FROM words WHERE (ref, n) IN " +
-          "(VALUES ('3kgdms.14.28', 20), ('2esd.4.9', 4), ('gen.4.11', 8), ('gen.8.4', 6)) ORDER BY ref"
+          "(VALUES ('3kgdms.14.28', 20), ('2esd.4.9', 4), ('gen.4.11', 8), ('gen.8.4', 6), " +
+          "('1chr.11.4', 9), ('1chr.23.13', 5), ('1chr.2.1', 10), ('2chr.36.19', 2)) ORDER BY ref"
       )
     ).toEqual([
+      // a spelling of the table's lemma keeps its number
+      ["1chr.11.4#9", "Ἰερουσαλήμ", "G2419"], // Strong's Ἱερουσαλήμ
+      ["1chr.2.1#10", "Ἰουδά", "G2455"], // Ἰούδας, not the headword Ἰουδά G2448 "Juda, a town"
+      ["1chr.23.13#5", "Μωσῆς", "G3475"], // Μωϋσῆς
+      ["2chr.36.19#2", "ἐμπίμπρημι", "G1714"], // ἐμπίπρημι
       ["2esd.4.9#4", "βάαλ", ""], // its own lemma, not Βάαλ G896
       ["3kgdms.14.28#20", "θεέ", ""], // not θεός G2316
       ["gen.4.11#8", "ὅς", "G3739"], // the relative, not the article's G3588
