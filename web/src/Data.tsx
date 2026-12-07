@@ -12,6 +12,8 @@ export const USFM: Readonly<Record<string, string>> = {
   readable:
     "the readable English the review council has accepted, its footnotes as USFM footnotes (\\f).",
   literal: "the literal layer, supplied words marked as translator's additions (\\add).",
+  aligned:
+    "the literal layer aligned word by word to the Greek with USFM 3 alignment milestones (\\zaln-s), each naming the Greek word, its lemma, Strong's number and parsing, for translation tools such as translationCore.",
   greek:
     "the Greek, every word tagged (\\w) with its lemma, Strong's number where it has one and parsing code, in Swete's printed poetry lines.",
 };

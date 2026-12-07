@@ -2,8 +2,9 @@
 // same chapters and verses as web/usfm.ts writes, from the same data, so the
 // three formats say the same thing. A book is built as USJ, and its USX is
 // written from that. The verse text the editions give is USFM, but only of
-// the few kinds they write (\add, \w, \f + \fr \ft, and in the Greek a line
-// break into \q1, \q2 or \d), which inline() reads back.
+// the few kinds they write (\add, \w, \f + \fr \ft, the aligned edition's
+// \zaln-s and \zaln-e milestones, and in the Greek a line break into \q1, \q2
+// or \p), which inline() reads back.
 import { chapters, header, type UsfmHead, type UsfmVerse } from "./usfm.js";
 
 /** A USJ node: text, or a marker with its attributes and content. */
@@ -22,22 +23,22 @@ const char = (marker: string, content: UsjNode[], attrs: Record<string, string> 
   ...attrs,
 });
 
-/** A verse's USFM text as USJ: \add and \w as char, \f as a note. */
+/** USFM attributes, key="value" ..., as an object. */
+const attrs = (s: string) =>
+  Object.fromEntries([...s.matchAll(/(\S+)="([^"]*)"/g)].map((a) => [a[1], a[2]]));
+
+/** A verse's USFM text as USJ: \add and \w as char, \f as a note, \zaln-s and \zaln-e as ms. */
 export function inline(text: string): UsjNode[] {
   const out: UsjNode[] = [];
-  const re = /\\add (.*?)\\add\*|\\w ([^|]*)\|(.*?)\\w\*|\\f \+ \\fr (\S+) \\ft (.*?)\\f\*/gs;
+  const re =
+    /\\add (.*?)\\add\*|\\w ([^|]*)\|(.*?)\\w\*|\\f \+ \\fr (\S+) \\ft (.*?)\\f\*|\\zaln-s \|(.*?)\\\*|\\zaln-e\\\*/gs;
   let at = 0;
   for (const m of text.matchAll(re)) {
     if (m.index > at) out.push(text.slice(at, m.index));
     if (m[1] !== undefined) out.push(char("add", [m[1]]));
-    else if (m[2] !== undefined)
-      out.push(
-        char(
-          "w",
-          [m[2]],
-          Object.fromEntries([...m[3].matchAll(/(\S+)="([^"]*)"/g)].map((a) => [a[1], a[2]]))
-        )
-      );
+    else if (m[2] !== undefined) out.push(char("w", [m[2]], attrs(m[3])));
+    else if (m[6] !== undefined) out.push({ type: "ms", marker: "zaln-s", ...attrs(m[6]) });
+    else if (m[0].startsWith("\\zaln-e")) out.push({ type: "ms", marker: "zaln-e" });
     else
       out.push({
         type: "note",
@@ -120,7 +121,9 @@ const xml = (nodes: readonly UsjNode[]): string =>
     .map((n) =>
       typeof n === "string"
         ? escape(n)
-        : `<${n.type} style="${n.marker}"${attributes(n)}>${xml(n.content ?? [])}</${n.type}>`
+        : n.type === "ms"
+          ? `<ms style="${n.marker}"${attributes(n)}/>`
+          : `<${n.type} style="${n.marker}"${attributes(n)}>${xml(n.content ?? [])}</${n.type}>`
     )
     .join("");
 

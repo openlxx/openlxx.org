@@ -7,6 +7,7 @@ import sqlite3 from "sqlite3";
 import { beforeAll, describe, expect, it } from "vitest";
 import {
   additions,
+  aligned,
   chapters,
   plain,
   readable,
@@ -51,6 +52,7 @@ function verses(usfm: string): Map<string, string> {
       const text = part
         .slice(verse.length)
         .replace(/\\v[ap] \S+\\v[ap]\*/g, "")
+        .replace(/\\zaln-s \|[^\\]*\\\*|\\zaln-e\\\*/g, "")
         .replace(/\\w ([^|]+)\|[^\\]*\\w\*/g, "$1")
         .replace(/\\add\*?/g, "")
         .replace(/\\(q1|q2|d|p)(?=\s|$)/g, "")
@@ -301,6 +303,31 @@ describe("the USFM helpers", () => {
     ).toBe("ΛΙΘ");
   });
 
+  it("aligns each English segment to its Greek words with USFM 3 milestones", () => {
+    const greek = [
+      { n: 1, word: "ἐν" },
+      { n: 2, word: "ἀρχῇ" },
+      { n: 3, word: "ἐν" },
+    ];
+    const w = (n: number, strong: string | null) => ({
+      ...greek[n - 1],
+      lemma: "λ",
+      strong,
+      morph: "PREP",
+    });
+    expect(
+      aligned(greek, [
+        { text: "In", greek: [w(1, "G1722")] },
+        { text: "[the] beginning in", greek: [w(2, null), w(3, null)] },
+        { text: "[it].", greek: [] },
+      ])
+    ).toBe(
+      '\\zaln-s |x-strong="G1722" x-lemma="λ" x-morph="PREP" x-occurrence="1" x-occurrences="2" x-content="ἐν"\\*\\w In|x-occurrence="1" x-occurrences="1"\\w*\\zaln-e\\* ' +
+        '\\zaln-s |x-lemma="λ" x-morph="PREP" x-occurrence="1" x-occurrences="1" x-content="ἀρχῇ"\\*\\zaln-s |x-lemma="λ" x-morph="PREP" x-occurrence="2" x-occurrences="2" x-content="ἐν"\\*' +
+        '\\add the\\add* \\w beginning|x-occurrence="1" x-occurrences="1"\\w* \\w in|x-occurrence="1" x-occurrences="1"\\w*\\zaln-e\\*\\zaln-e\\* \\add it\\add*.'
+    );
+  });
+
   it("writes a readable verse's footnotes as \\f and its supplied words as \\add", () => {
     expect(
       readable(3, "15", "He will crush [your] [head](Or: watch for (it)), and you his heel.")
@@ -432,6 +459,7 @@ describe("the USFM editions, /data/gsb-usfm-*.zip", () => {
         for (const [edition, rows] of [
           ["literal", literal],
           ["greek", greek],
+          ["aligned", literal],
         ] as const) {
           const file = files.find((f) => f.edition === edition && f.format === format)!;
           expect(file.href).toBe(`/data/gsb-${format}-${edition}.zip`);
@@ -457,6 +485,27 @@ describe("the USFM editions, /data/gsb-usfm-*.zip", () => {
     });
     expect(gen.content).toContainEqual(
       expect.objectContaining({ type: "chapter", number: "1", sid: "GEN 1" })
+    );
+  });
+
+  it("aligns the literal layer to the Greek: each verse's text is the literal's", async () => {
+    const file = files.find((f) => f.edition === "aligned" && f.format === "usfm")!;
+    expect(file.href).toBe("/data/gsb-usfm-aligned.zip");
+    const zip = unzip(join(out, file.href));
+    const conn = await sqlite.open({ filename: DB, driver: sqlite3.Database });
+    try {
+      const rows = await conn.all<{ ref: string; swete_ref: string | null; text: string }[]>(
+        `SELECT ref, v.swete_ref, t.text FROM translation t JOIN verses v USING (ref) WHERE layer = 'literal' AND ${SAMPLE}`
+      );
+      roundTrip(
+        zip,
+        rows.map((r) => ({ ...r, text: r.text.replace(/[[\]]/g, "") }))
+      );
+    } finally {
+      await conn.close();
+    }
+    expect(zip.get("01-GEN.usfm")).toContain(
+      '\\v 1 \\zaln-s |x-lemma="ἐν" x-morph="PREP" x-occurrence="1" x-occurrences="1" x-content="ΕΝ"\\*\\w In|x-occurrence="1" x-occurrences="1"\\w*\\zaln-e\\* \\zaln-s |x-strong="G0746" x-lemma="ἀρχή" x-morph="N-DSF" x-occurrence="1" x-occurrences="1" x-content="ΑΡΧΗ"\\*\\w beginning|x-occurrence="1" x-occurrences="1"\\w*\\zaln-e\\* '
     );
   });
 
