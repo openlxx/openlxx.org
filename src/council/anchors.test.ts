@@ -51,6 +51,14 @@ describe("anchor", () => {
     });
   });
 
+  it("counts readable words with footnote markup stripped, so a footnote shifts nothing (#259)", () => {
+    const plain = anchor("readable", verse, 2, 3, "In the beginning God");
+    expect(anchor("readable", verse, 2, 3, "In [the beginning](a note, two words) God")).toEqual(
+      plain
+    );
+    expect(locate("readable", verse, 4, 4, "In the [beginning](note) God")?.quote).toBe("God");
+  });
+
   it("refuses words that are not there or a range that runs backward", () => {
     expect(anchor("greek", verse, 0, 2)).toMatch(/Choose/);
     expect(anchor("greek", verse, 4, 6)).toMatch(/Choose/);

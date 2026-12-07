@@ -3,6 +3,7 @@
 // (db/migrations, versions).
 
 import { readableWords } from "./anchors.js";
+import { parseFootnotes } from "./footnotes.js";
 import {
   carryOver,
   coverage,
@@ -34,7 +35,7 @@ export function versionProblem(text: string): string | null {
   if (text.length > MAX_VERSION)
     return `A version can be at most ${MAX_VERSION} characters; this one has ${text.length}.`;
   if (/[^\P{C}\n]/u.test(text)) return "A version can only have plain text and line breaks.";
-  return null;
+  return parseFootnotes(text).problem;
 }
 
 /** A version's alignment as saved (#199): its groups, and whether they cover the verse. */
