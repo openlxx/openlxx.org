@@ -99,7 +99,10 @@ CREATE TABLE words (
   word   TEXT NOT NULL,     -- elision written U+2019: 'κατ’'
   post   TEXT,              -- punctuation after: ',' '.' '·' ';'
   lemma  TEXT,              -- dictionary form, where known (LXX: from the reading in morph when there is one)
-  strong TEXT,              -- 'G1'..'G5624' (New Testament vocabulary only)
+  strong TEXT,              -- 'G1'..'G5624' (New Testament vocabulary only). LXX: where the
+                            -- literal layer changes the lemma, the table's number if the new lemma
+                            -- is only its spelling (spellingVariant in src/gsb/db.ts), else the
+                            -- new lemma's number, or none
   morph  TEXT,              -- Robinson parsing code: 'V-PAI-3S'. NT: Nestle 1904's. LXX: the reading
                             -- the scripted literal layer chose (form_analyses, else the same form's
                             -- New Testament reading, chosen in context; see data/literal/README.md)
