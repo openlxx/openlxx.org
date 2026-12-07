@@ -9,6 +9,8 @@ export const size = (bytes: number) =>
 
 /** What each USFM edition holds (web/usfm.ts). */
 export const USFM: Readonly<Record<string, string>> = {
+  readable:
+    "the readable English the review council has accepted, its footnotes as USFM footnotes (\\f).",
   literal: "the literal layer, supplied words marked as translator's additions (\\add).",
   greek:
     "the Greek, every word tagged (\\w) with its lemma, Strong's number where it has one and parsing code, in Swete's printed poetry lines.",
