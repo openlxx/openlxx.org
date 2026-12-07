@@ -39,6 +39,7 @@ import {
   literalSegments,
   readBooks,
   readGreekTable,
+  readableText,
   readLiteralChapter,
   readTranslation,
   refN,
@@ -202,6 +203,17 @@ export function withFootnotes(
       ...(f >= 0 ? [{ footnote: footnotes[f]!.note }] : []),
     ];
   });
+}
+
+/**
+ * The accepted TEXT as the export writes it, and so as the site's data shows
+ * it once exported (#299): a footnote takes the whole words it touches (a
+ * comma just after it moves inside), the words single-spaced. The server
+ * compares an accepted text this way to tell an exported chapter.
+ */
+export function exportedText(text: string): string {
+  const readable = withFootnotes(plainText(text), text);
+  return typeof readable === "string" ? readable : readableText(readable);
 }
 
 const isCouncil = (n: VerseNote): boolean =>

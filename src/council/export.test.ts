@@ -17,6 +17,7 @@ import {
   councilNotes,
   exportBook,
   exportChapter,
+  exportedText,
   readableSegments,
   withFootnotes,
 } from "./export.js";
@@ -201,6 +202,13 @@ describe("withFootnotes", () => {
         "[sent out](a note)"
       )
     ).toEqual([["sent out", 2, { footnote: "a note" }]]);
+  });
+});
+
+describe("exportedText", () => {
+  it("is the text as the export writes it: each footnote on whole words (#299)", () => {
+    expect(exportedText("In the beginning")).toBe("In the beginning");
+    expect(exportedText('And "[Moyses](a note), said.')).toBe('And ["Moyses,](a note) said.');
   });
 });
 
