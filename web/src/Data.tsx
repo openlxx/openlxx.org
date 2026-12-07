@@ -7,6 +7,11 @@ import type { DataInfo } from "./page";
 export const size = (bytes: number) =>
   bytes >= 1e6 ? `${(bytes / 1e6).toFixed(1)} MB` : `${Math.ceil(bytes / 1e3)} kB`;
 
+/** What each USFM edition holds (web/usfm.ts). */
+export const USFM: Readonly<Record<string, string>> = {
+  literal: "the literal layer, supplied words marked as translator's additions (\\add).",
+};
+
 /** What the data is for, each with a query to paste into `sqlite3 gsb.sqlite`. */
 export const USES: { title: string; text: string; sql: string }[] = [
   {
@@ -113,6 +118,17 @@ export function DataPage({ data }: { data: DataInfo }) {
             Bibles where they have one, <code>Psalm 23:1</code> for our Psalms 22:1). Verses not yet
             translated are left out.
           </li>
+          {data.usfm.map((f) => (
+            <li key={f.edition}>
+              <a href={f.href} download>
+                <b>{f.href.slice(f.href.lastIndexOf("/") + 1)}</b>
+              </a>{" "}
+              {`(${size(f.bytes)}, ${f.books} books)`}: {USFM[f.edition]} As{" "}
+              <a href="https://ubsicap.github.io/usfm/">USFM 3</a>, one file per book, for Paratext
+              and other Bible software. Verses not yet translated are left out; where English Bibles
+              number a verse otherwise, their number is the verse&rsquo;s <code>\va</code>.
+            </li>
+          ))}
           <li>
             <a href={raw}>The raw data on GitHub</a>: the text files the database is built from,
             where edits are made and reviewed. The same files always give the same database.

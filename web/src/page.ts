@@ -306,6 +306,8 @@ export interface DataInfo {
   schema: DataFile;
   /** The English as plain text (web/plaintext.ts). */
   txt: DataFile;
+  /** The USFM zips, one per edition that has any verses (web/usfm.ts). */
+  usfm: readonly (DataFile & { edition: string; books: number })[];
   /** The database unpacked. */
   sqliteBytes: number;
   /** meta.updated: the latest transcription date. */
