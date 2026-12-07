@@ -212,6 +212,47 @@ describe("review pages", () => {
     ).toContain("Readable v2");
   });
 
+  it("shows a version's footnotes as markers and notes, with the Footnote button (#259)", async () => {
+    const gen = (await chapter("genesis", "1"))!;
+    const versions = {
+      "gen.1.1": [
+        {
+          number: 1,
+          text: "In the beginning [God](θεός) made [the sky](a note) and the earth",
+          author: "Anna",
+          at: "2026-11-30T14:05:00Z",
+          aligned: true,
+        },
+      ],
+    };
+    const html = page({
+      chapter: gen,
+      verse: "1",
+      council: { members: 1, versions, approvals: {}, accepted: {}, csrf: "t", view: {} },
+    });
+    // The readable layer: the words, each footnote's marker after its last word, no markup.
+    expect(html).toContain(
+      '<span data-s="4" data-e="4">God</span><sup class="fn-mark"><a href="#genesis-1-1-fn-a" id="genesis-1-1-fn-a-ref"><span class="visually-hidden">Footnote </span>a</a></sup>'
+    );
+    expect(html).toContain(
+      '<span data-s="7" data-e="7">sky</span><sup class="fn-mark"><a href="#genesis-1-1-fn-b"'
+    );
+    expect(html).toContain('<ol class="footnotes" aria-label="Footnotes to verse 1">');
+    expect(html).toContain(
+      '<li id="genesis-1-1-fn-b"><a href="#genesis-1-1-fn-b-ref" class="fn-back"><span class="visually-hidden">Back to footnote </span>b</a> <span class="fn-words">the sky</span>: a note</li>'
+    );
+    // The version list too, with its own ids.
+    expect(html).toContain('<a href="#genesis-1-1-v1-fn-a" id="genesis-1-1-v1-fn-a-ref">');
+    expect(html).toContain("<q>In the beginning God<sup");
+    // The text box keeps the markup, to edit.
+    expect(html).toMatch(/<textarea[^>]*>In the beginning \[God\]\(θεός\)/);
+    // The editor: the Footnote button names the text box, its hint says how.
+    expect(html).toMatch(
+      /<button type="button" class="text-button" data-footnote="text"[^>]*>Footnote</
+    );
+    expect(html).toContain('aria-describedby="text-hint footnote-hint"');
+  });
+
   it("shows each verse's status, who approves what and the admin's form", async () => {
     const gen = (await chapter("genesis", "1"))!;
     const ref = "gen.1.1";

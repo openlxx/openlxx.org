@@ -2259,3 +2259,43 @@ h2 .count {
 .progress i.in-review {
   background: color-mix(in oklab, var(--accent) 38%, var(--page));
 }
+
+/* Footnotes in the readable layer (#259): a lettered marker after the
+   footnoted words, linking to its note in a list below the verse or chapter;
+   the note's letter links back. */
+.fn-mark {
+  font-family: var(--sans);
+  font-size: 0.8125rem;
+  line-height: 0;
+}
+.fn-mark a {
+  padding-inline: 0.15em;
+  text-decoration: none;
+  scroll-margin-top: var(--space-2);
+}
+.fn-mark a:target,
+.footnotes li:target {
+  background: var(--pointed);
+}
+.footnotes {
+  max-width: var(--measure);
+  margin: var(--space-1) 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+}
+.footnotes li {
+  scroll-margin-top: var(--space-2);
+}
+.fn-back {
+  margin-right: 0.25em;
+  font-family: var(--sans);
+  font-weight: 600;
+}
+.fn-words {
+  font-style: italic;
+}
+.account-form .field-tools {
+  margin-bottom: var(--space-1);
+}
