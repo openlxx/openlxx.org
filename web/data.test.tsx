@@ -23,7 +23,8 @@ describe("the data page", () => {
         gz: 41_234_567,
         schema: bytes,
       },
-      { href: "/data/gsb.txt", bytes: 9_876_543 }
+      { href: "/data/gsb.txt", bytes: 9_876_543 },
+      [{ edition: "literal", href: "/data/gsb-usfm-literal.zip", bytes: 4_321_000, books: 39 }]
     );
     const words = data.tables.find((t) => t.name === "words")!;
     expect(words.rows).toBeGreaterThan(400_000);
@@ -35,6 +36,8 @@ describe("the data page", () => {
     expect(html).toContain(`(${size(bytes)})`);
     expect(html).toContain('<a href="/data/gsb.txt" download="">');
     expect(html).toContain("(9.9 MB)");
+    expect(html).toContain('<a href="/data/gsb-usfm-literal.zip" download="">');
+    expect(html).toContain("(4.3 MB, 39 books)");
   }, 30_000);
 
   it("gives queries that run", async () => {

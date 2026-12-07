@@ -1,4 +1,5 @@
-// The download (/data/gsb.sqlite.gz, /data/schema.sql, /data/gsb.txt) and what the data
+// The download (/data/gsb.sqlite.gz, /data/schema.sql, /data/gsb.txt, the USFM
+// zips) and what the data
 // page says about it: each file's size, and each table of the database with
 // its rows and what it holds (from the comments in data/schema.sql). Run at
 // build time by web/prerender.ts. The Guile `make gsb/db` in ursinia
@@ -17,6 +18,7 @@ import { createGzip } from "node:zlib";
 import * as sqlite from "sqlite";
 import sqlite3 from "sqlite3";
 import { publishPlaintext } from "./plaintext.js";
+import { publishUsfm, type UsfmFile } from "./usfm.js";
 import { DATA, type DataFile, type DataInfo, type DataTable } from "./src/page.js";
 
 /**
@@ -47,7 +49,8 @@ export async function describeData(
   db: string,
   schema: string,
   sizes: { gz: number; schema: number },
-  txt: DataFile
+  txt: DataFile,
+  usfm: readonly UsfmFile[] = []
 ): Promise<DataInfo> {
   const docs = schemaDocs(schema);
   const conn = await sqlite.open({
@@ -76,6 +79,7 @@ export async function describeData(
       gz: { href: `${DATA}gsb.sqlite.gz`, bytes: sizes.gz },
       schema: { href: `${DATA}schema.sql`, bytes: sizes.schema },
       txt,
+      usfm,
       sqliteBytes: statSync(db).size,
       updated: updated?.value ?? "",
       tables,
@@ -97,6 +101,7 @@ export async function publishData(db: string, schemaPath: string, out: string): 
     db,
     readFileSync(schemaPath, "utf8"),
     { gz: statSync(gz).size, schema: statSync(schema).size },
-    await publishPlaintext(db, out)
+    await publishPlaintext(db, out),
+    await publishUsfm(db, out)
   );
 }
