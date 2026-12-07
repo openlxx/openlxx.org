@@ -142,6 +142,27 @@ pages, refs } }`, the lemma exactly as the concordance spells it (`ἀρχή`),
   lemma prefix matching over 200 lemmas). An empty query or an unknown `kind`
   is a 400.
 
+## The MCP endpoint
+
+`/mcp/` is a remote [MCP](https://modelcontextprotocol.io) server (#134,
+`src/lib/mcp.ts`) whose tools answer from the API above, so AI assistants
+can read and search the text: `list_books`, `get_passage` (the Greek, the
+literal and the approved readable English; with `words`, every word's tags),
+`search` and `lookup_lemma`. It speaks the Streamable HTTP transport
+without sessions or streams (each POST is one JSON-RPC message answered with
+JSON), read only and anonymous, with the CC0 notice in its instructions, and
+each address may make 120 tool calls a minute. A browser's GET of `/mcp/`
+gets the page on how to connect from Claude Code, claude.ai, Claude Desktop
+and other clients, for example:
+
+```sh
+claude mcp add --transport http openlxx https://openlxx.org/mcp/
+```
+
+`make mcp/doctor` (`npm run mcp -- doctor [URL]`) checks a running
+server's endpoint, the local one by default or
+`URL=https://openlxx.org/mcp/`.
+
 ## The review council
 
 The readable English is written and agreed by a small invited council

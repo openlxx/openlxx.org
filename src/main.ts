@@ -1,5 +1,6 @@
 import express from "express";
-import { loadApi } from "./lib/api.js";
+import { apiRouter, openApi } from "./lib/api.js";
+import { mcpRouter } from "./lib/mcp.js";
 import { loadConfig } from "./lib/config.js";
 import Dependencies from "./lib/dependencies.js";
 import { registerController } from "./lib/rest/controller.js";
@@ -57,7 +58,10 @@ async function main() {
   const search = await loadSearch();
   app.get("/search/", searchHandler(search.answer));
   // The public API (#132, #133): JSON over gsb.sqlite, documented in README.md.
-  app.use("/api/v1", await loadApi(GSB_DB, search.run));
+  const api = await openApi(GSB_DB, search.run);
+  app.use("/api/v1", apiRouter(api));
+  // The MCP endpoint (#134): tools over the same API; a browser's GET gets the page on /mcp/.
+  app.use("/mcp", mcpRouter(api));
   // The review council (#89): every /review/ route has the member and a CSRF check.
   app.use("/review", councilAuth(), attentionCount);
   const render = await loadPages();

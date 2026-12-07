@@ -143,8 +143,9 @@ Greek beside the literal and the approved readable English, with the layer
 options and shortcuts (and `chapter.json`; both are prerendered, and the
 server renders a chapter again when the council has accepted a verse in it),
 `/concordance/`, `/search/` (server-rendered), `/listen/`, `/data/` (the
-database download), and `/api/v1/` (the JSON read and search API, `src/lib/api.ts`,
-documented in README.md).
+database download), `/api/v1/` (the JSON read and search API, `src/lib/api.ts`,
+documented in README.md) and `/mcp/` (the MCP endpoint over it, `src/lib/mcp.ts`;
+a browser's GET gets the page on how to connect).
 
 The council's pages, all server-rendered under `/review/` (text from
 `gsb.sqlite`, council state from Postgres):
