@@ -10,6 +10,8 @@ export const size = (bytes: number) =>
 /** What each USFM edition holds (web/usfm.ts). */
 export const USFM: Readonly<Record<string, string>> = {
   literal: "the literal layer, supplied words marked as translator's additions (\\add).",
+  greek:
+    "the Greek, every word tagged (\\w) with its lemma, Strong's number where it has one and parsing code, in Swete's printed poetry lines.",
 };
 
 /** What the data is for, each with a query to paste into `sqlite3 gsb.sqlite`. */

@@ -204,6 +204,43 @@ interface Edition {
   readonly verses: (db: Db, book: string) => Promise<UsfmVerse[]>;
 }
 
+/** A Greek word's row, with the lemma the literal layer used where it has one. */
+interface WordRow {
+  ref: string;
+  n: number;
+  pre: string | null;
+  word: string;
+  post: string | null;
+  lemma: string | null;
+  strong: string | null;
+  morph: string | null;
+}
+
+interface VerseCols {
+  ref: string;
+  chapter: number;
+  verse: string;
+  english_ref: string | null;
+}
+
+/** Strong's number as USFM writes it, four digits: G746 as G0746. */
+export const strong = (s: string) =>
+  s.replace(/^G(\d+)$/, (_, d: string) => `G${d.padStart(4, "0")}`);
+
+/** A word as \w with its lemma, Strong's number and parsing, its punctuation outside. */
+export function tagged(w: Omit<WordRow, "ref" | "n">): string {
+  const attrs = [
+    w.lemma && `lemma="${w.lemma}"`,
+    w.strong && `strong="${strong(w.strong)}"`,
+    w.morph && `x-morph="${w.morph}"`,
+  ].filter(Boolean);
+  const word = attrs.length ? `\\w ${w.word}|${attrs.join(" ")}\\w*` : w.word;
+  return `${w.pre ?? ""}${word}${w.post ?? ""}`;
+}
+
+/** Swete's printed lines (verse_lines.kind) as USFM: a line, an indented line, a psalm title. */
+const LINE: Readonly<Record<string, string>> = { S: "\\q1", S1: "\\q2", T: "\\d" };
+
 /** Whether a verse is set as poetry: it has printed lines (verse_lines). */
 const POETRY = "EXISTS (SELECT 1 FROM verse_lines l WHERE l.ref = v.ref) AS poetry";
 
@@ -234,6 +271,52 @@ export const EDITIONS: readonly Edition[] = [
         lead: r.poetry ? "\\q1" : null,
         text: additions(r.text),
       }));
+    },
+  },
+  {
+    name: "greek",
+    about:
+      "Greek: Swete's Septuagint in our transcription, every word tagged with its lemma, Strong's number (where it has one) and Robinson parsing code.",
+    async verses(db, book) {
+      const rows = await db.all<(VerseCols & { lines: string | null })[]>(
+        `SELECT v.ref, v.chapter, v.verse, v.english_ref,
+                (SELECT group_concat(l.n || ' ' || l.kind, ',') FROM verse_lines l WHERE l.ref = v.ref) AS lines
+         FROM verses v WHERE v.book = ? ORDER BY v.id`,
+        book
+      );
+      const words = await db.all<WordRow[]>(
+        `SELECT w.ref, w.n, w.pre, w.word, w.post, coalesce(o.lemma, w.lemma) AS lemma, w.strong, w.morph
+         FROM words w
+         LEFT JOIN translation_words o ON o.ref = w.ref AND o.n = w.n AND o.layer = 'literal' AND o.cont = 0
+         WHERE w.book = ? ORDER BY w.ref, w.n`,
+        book
+      );
+      const byRef = new Map<string, WordRow[]>();
+      for (const w of words) byRef.set(w.ref, [...(byRef.get(w.ref) ?? []), w]);
+      return rows.map((r) => {
+        const lines = new Map(
+          (r.lines ?? "")
+            .split(",")
+            .filter(Boolean)
+            .map((l) => {
+              const [n, kind] = l.split(" ");
+              return [Number(n), LINE[kind] ?? "\\q1"] as const;
+            })
+            // A title's printed lines run on as one \d.
+            .filter(([, m], i, all) => !(m === "\\d" && all[i - 1]?.[1] === "\\d"))
+        );
+        const ws = byRef.get(r.ref) ?? [];
+        return {
+          chapter: r.chapter,
+          verse: r.verse,
+          english_ref: r.english_ref,
+          lead: lines.get(ws[0]?.n ?? 1) ?? null,
+          text: ws
+            .map((w, i) => (i > 0 && lines.has(w.n) ? `\n${lines.get(w.n)} ` : "") + tagged(w))
+            .join(" ")
+            .replace(/ \n/g, "\n"),
+        };
+      });
     },
   },
 ];
