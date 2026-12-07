@@ -129,8 +129,11 @@ export function DataPage({ data }: { data: DataInfo }) {
               </a>{" "}
               {`(${size(f.bytes)}, ${f.books} books)`}: {USFM[f.edition]} As{" "}
               <a href="https://ubsicap.github.io/usfm/">USFM 3</a>, one file per book, for Paratext
-              and other Bible software. Verses not yet translated are left out; where English Bibles
-              number a verse otherwise, their number is the verse&rsquo;s <code>\va</code>.
+              and other Bible software. Verses not yet translated are left out. Chapters and verses
+              carry our numbers; where Swete numbers a verse otherwise, his number is its{" "}
+              <code>\vp</code>, and where English Bibles do, theirs is its <code>\ca</code> and{" "}
+              <code>\va</code>. Esther&rsquo;s additions are chapters 11&ndash;16, printed as
+              A&ndash;F (<code>\cp</code>), and Psalm 151 is its own book, <code>PS2</code>.
             </li>
           ))}
           <li>

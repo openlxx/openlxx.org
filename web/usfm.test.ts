@@ -7,13 +7,15 @@ import sqlite3 from "sqlite3";
 import { beforeAll, describe, expect, it } from "vitest";
 import {
   additions,
-  alternate,
+  chapters,
+  plain,
   publishUsfm,
   readable,
   strong,
   tagged,
   USFM_CODES,
   usfmBook,
+  usfmFiles,
   type UsfmFile,
 } from "./usfm.js";
 
@@ -48,7 +50,7 @@ function verses(usfm: string): Map<string, string> {
       const verse = part.slice(0, part.indexOf(" "));
       const text = part
         .slice(verse.length)
-        .replace(/\\va \S+\\va\*/g, "")
+        .replace(/\\v[ap] \S+\\v[ap]\*/g, "")
         .replace(/\\w ([^|]+)\|[^\\]*\\w\*/g, "$1")
         .replace(/\\add\*?/g, "")
         .replace(/\\(q1|q2|d|p)(?=\s|$)/g, "")
@@ -70,14 +72,21 @@ const FILES: Readonly<Record<string, string>> = {
   dan: "55-DAG.usfm",
 };
 
+/** Where a verse is in the USFM: our c:v, or for an addition to Esther (Swete's A:1) chapter 11-16 and Swete's verse. */
+function at(ref: string, swete: string | null): string {
+  const add = /^([A-F]):(\d+)$/.exec(swete ?? "");
+  return add ? `${11 + "ABCDEF".indexOf(add[1])}:${add[2]}` : ref.split(".").slice(1).join(":");
+}
+
 /** Each sample verse's text out of ZIP, against TEXT, the database's for it. */
-function roundTrip(zip: Map<string, string>, rows: { ref: string; text: string }[]) {
+function roundTrip(
+  zip: Map<string, string>,
+  rows: { ref: string; swete_ref: string | null; text: string }[]
+) {
   expect(rows.length).toBeGreaterThan(100);
   const books = new Map(Object.entries(FILES).map(([b, f]) => [b, verses(zip.get(f)!)]));
-  for (const r of rows) {
-    const [book, c, v] = r.ref.split(".");
-    expect(books.get(book)!.get(`${c}:${v}`), r.ref).toBe(r.text);
-  }
+  for (const r of rows)
+    expect(books.get(r.ref.split(".")[0])!.get(at(r.ref, r.swete_ref)), r.ref).toBe(r.text);
 }
 
 describe("the USFM helpers", () => {
@@ -87,18 +96,130 @@ describe("the USFM helpers", () => {
     );
   });
 
-  it("gives the English number only where it differs", () => {
-    expect(alternate(1, "1", "genesis.1.1")).toBeNull();
-    expect(alternate(9, "22", "psalm.10.1")).toBe("10:1");
-    expect(alternate(9, "2", "psalm.9.1")).toBe("1");
-    expect(alternate(3, "1", null)).toBeNull();
+  it("makes a verse label USFM rejects a plain number", () => {
+    expect(plain("1a")).toBe("1a");
+    expect(plain("17b-19")).toBe("17b-19");
+    expect(plain("34,36b")).toBe("34");
+    expect(plain("17aa")).toBe("17");
+  });
+
+  const verse = (
+    chapter: number,
+    verse: string,
+    swete_ref: string | null,
+    english_ref: string | null
+  ) => ({ chapter, verse, swete_ref, english_ref, lead: null, text: `${chapter}:${verse}` });
+  const numbers = (vs: ReturnType<typeof verse>[]) =>
+    chapters(vs).map((c) => [c.c, c.ca, c.cp, c.verses.map((v) => [v.v, v.va, v.vp])]);
+
+  it("carries Swete's number in \\vp and the English in \\ca and \\va, where they differ", () => {
+    expect(
+      numbers([
+        verse(9, "1", "9:1", "psalm.9.1"),
+        verse(9, "2", "9:2", "psalm.9.1"),
+        verse(9, "22", "9:22", "psalm.10.1"),
+        verse(22, "1", "22:1", "psalm.23.1"),
+        verse(22, "2", "22:2", "psalm.23.1"),
+        verse(37, "4-5", "38:4", "exodus.37.4-5"),
+        verse(37, "6", "37:5", "exodus.37.6"),
+        verse(3, "1", null, null),
+      ])
+    ).toEqual([
+      [
+        9,
+        null,
+        null,
+        [
+          ["1", null, null],
+          ["2", "1", null],
+          // English Psalm 10: \va takes no chapter.
+          ["22", null, null],
+        ],
+      ],
+      [
+        22,
+        "23",
+        null,
+        [
+          ["1", null, null],
+          ["2", "1", null],
+        ],
+      ],
+      [
+        37,
+        null,
+        null,
+        [
+          ["4-5", null, "38:4"],
+          ["6", null, "5"],
+        ],
+      ],
+      [3, null, null, [["1", null, null]]],
+    ]);
+  });
+
+  it("writes a label USFM rejects as its number, the label in \\vp, and returns a stray verse to its chapter", () => {
+    expect(
+      numbers([
+        verse(36, "8", "37:1", "exodus.36.8"),
+        verse(37, "1", "38:1", "exodus.37.1"),
+        verse(36, "34,36b", "38:18", "exodus.36.34,36b"),
+      ])
+    ).toEqual([
+      [
+        36,
+        null,
+        null,
+        [
+          ["8", null, "37:1"],
+          ["34", null, "34,36b"],
+        ],
+      ],
+      [37, null, null, [["1", null, "38:1"]]],
+    ]);
+  });
+
+  it("makes Esther's additions chapters 11-16, \\cp A-F, each after the chapter it is printed in", () => {
+    expect(
+      numbers([
+        verse(1, "1a", "A:1", "esther.11.2"),
+        verse(1, "1q", "A:17", "esther.12.6"),
+        verse(1, "1", "1:1", "esther.1.1"),
+        verse(3, "13", "3:13", "esther.3.13"),
+        verse(3, "13a", "B:1", "esther.13.1"),
+        verse(3, "14", "3:14", "esther.3.14"),
+        verse(4, "17dd", "C:30", "esther.14.19"),
+      ])
+    ).toEqual([
+      [
+        11,
+        null,
+        "A",
+        [
+          ["1", "2", null],
+          ["17", null, null],
+        ],
+      ],
+      [1, null, null, [["1", null, null]]],
+      [
+        3,
+        null,
+        null,
+        [
+          ["13", null, null],
+          ["14", null, null],
+        ],
+      ],
+      [12, "13", "B", [["1", null, null]]],
+      [13, "14", "C", [["30", "19", null]]],
+    ]);
   });
 
   it("writes a header, chapters, paragraphs and poetry lines", () => {
     const usfm = usfmBook({ code: "PSA", name: "Psalms", about: "test" }, [
-      { chapter: 1, verse: "1", english_ref: "psalm.1.1", lead: null, text: "A" },
-      { chapter: 1, verse: "2", english_ref: "psalm.1.2", lead: null, text: "B" },
-      { chapter: 2, verse: "1", english_ref: "psalm.3.1", lead: "\\q1", text: "C" },
+      { ...verse(1, "1", "1:1", "psalm.1.1"), text: "A" },
+      { ...verse(1, "2", "1:2", "psalm.1.2"), text: "B" },
+      { ...verse(2, "1", "2:1", "psalm.3.1"), lead: "\\q1", text: "C" },
     ]);
     expect(usfm.split("\n")).toEqual([
       "\\id PSA Greek Source Bible (GSB), test",
@@ -116,8 +237,9 @@ describe("the USFM helpers", () => {
       "\\v 1 A",
       "\\v 2 B",
       "\\c 2",
+      "\\ca 3\\ca*",
       "\\q1",
-      "\\v 1 \\va 3:1\\va* C",
+      "\\v 1 C",
       "",
     ]);
   });
@@ -140,6 +262,23 @@ describe("the USFM helpers", () => {
       "He will crush \\add your\\add* head\\f + \\fr 3:15 \\ft Or: watch for (it)\\f*, and you his heel."
     );
     expect(readable(1, "1", "In [the] beginning")).toBe("In \\add the\\add* beginning");
+  });
+
+  it("makes Psalm 151 its own book, PS2, its chapter printed as 151", () => {
+    const files = usfmFiles({ id: "ps", nn: "25", english: "Psalms" }, [
+      verse(150, "6", "150:6", "psalm.150.6"),
+      verse(151, "1", "151:1", null),
+    ]);
+    expect(files.map((f) => [f.file, f.code, f.name, f.verses.length])).toEqual([
+      ["25-PSA.usfm", "PSA", "Psalms", 1],
+      ["25-PS2.usfm", "PS2", "Psalm 151", 1],
+    ]);
+    expect(usfmBook({ code: "PS2", name: "Psalm 151", about: "test" }, files[1].verses)).toContain(
+      "\\c 1\n\\cp 151\n\\p\n\\v 1 151:1"
+    );
+    expect(usfmFiles({ id: "sir-prol", nn: "40", english: "Prologue" }, files[0].verses)).toEqual(
+      []
+    );
   });
 
   it("never uses 2ES, the Latin 4 Ezra, and gives each code once", () => {
@@ -180,8 +319,8 @@ describe("the USFM editions, /data/gsb-usfm-*.zip", () => {
     expect(gen).toMatch(/^\\id GEN Greek Source Bible \(GSB\), literal layer/);
     const conn = await sqlite.open({ filename: DB, driver: sqlite3.Database });
     try {
-      const rows = await conn.all<{ ref: string; text: string }[]>(
-        `SELECT ref, text FROM translation WHERE layer = 'literal' AND ${SAMPLE}`
+      const rows = await conn.all<{ ref: string; swete_ref: string | null; text: string }[]>(
+        `SELECT ref, v.swete_ref, t.text FROM translation t JOIN verses v USING (ref) WHERE layer = 'literal' AND ${SAMPLE}`
       );
       roundTrip(
         zip,
@@ -190,9 +329,23 @@ describe("the USFM editions, /data/gsb-usfm-*.zip", () => {
     } finally {
       await conn.close();
     }
-    expect(zip.get("25-PSA.usfm")).toContain("\\c 22\n\\q1\n\\v 1 \\va 23:1\\va* ");
-    expect(zip.get("17-ESG.usfm")).toContain("\\v 1a \\va 11:2\\va* ");
-    expect(zip.get("16-EZR.usfm")).toContain("\\c 11\n\\p\n\\v 1 \\va 1:1\\va* ");
+    expect(zip.get("25-PSA.usfm")).toContain("\\c 22\n\\ca 23\\ca*\n\\q1\n\\v 1 ");
+    expect(zip.get("25-PSA.usfm")).not.toContain("\\c 151");
+    expect(zip.get("17-ESG.usfm")).toMatch(/^\\c 11\n\\cp A\n\\p\n\\v 1 \\va 2\\va\* /m);
+    expect(zip.get("16-EZR.usfm")).toContain("\\c 11\n\\ca 1\\ca*\n\\p\n\\v 1 ");
+    expect(zip.get("02-EXO.usfm")).toContain("\\v 34 \\vp 34,36b\\vp* ");
+  });
+
+  it("numbers every chapter once and every verse as USFM accepts it, once per chapter", () => {
+    for (const [file, usfm] of unzip(join(out, "data", "gsb-usfm-literal.zip"))) {
+      const cs = [...usfm.matchAll(/^\\c (\S+)/gm)].map((m) => m[1]);
+      expect(new Set(cs).size, file).toBe(cs.length);
+      for (const chunk of usfm.split(/^\\c /m).slice(1)) {
+        const vs = [...chunk.matchAll(/\\v (\S+)/g)].map((m) => m[1]);
+        expect(new Set(vs).size, `${file} ${chunk.slice(0, 3)}`).toBe(vs.length);
+        for (const v of vs) expect(v, file).toMatch(/^\d+[a-z]?(-\d+[a-z]?)?$/);
+      }
+    }
   });
 
   it("round-trips the Greek: each verse's words and punctuation are the database's", async () => {
@@ -203,8 +356,8 @@ describe("the USFM editions, /data/gsb-usfm-*.zip", () => {
     try {
       roundTrip(
         zip,
-        await conn.all<{ ref: string; text: string }[]>(
-          `SELECT ref, greek AS text FROM verses WHERE ${SAMPLE}`
+        await conn.all<{ ref: string; swete_ref: string | null; text: string }[]>(
+          `SELECT ref, swete_ref, greek AS text FROM verses WHERE ${SAMPLE}`
         )
       );
     } finally {
@@ -213,6 +366,7 @@ describe("the USFM editions, /data/gsb-usfm-*.zip", () => {
     expect(zip.get("01-GEN.usfm")).toContain(
       '\\v 1 \\w ΕΝ|lemma="ἐν" x-morph="PREP"\\w* \\w ΑΡΧΗ|lemma="ἀρχή" strong="G0746" x-morph="N-DSF"\\w* '
     );
+    expect(zip.get("25-PS2.usfm")).toContain("\\c 1\n\\cp 151\n");
     // Swete's printed lines: a psalm's title, then its lines and indented lines.
     expect(zip.get("25-PSA.usfm")).toMatch(/\\c 3\n\\d\n\\v 1 [^\n]+\n\\q1\n\\v 2 [^\n]+\n\\q2 /);
   });
