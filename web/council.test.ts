@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { doneMessage, focusTarget, pickRange, showChosen, showVersion } from "./src/council.js";
+import {
+  doneMessage,
+  focusTarget,
+  insertFootnote,
+  pickRange,
+  showChosen,
+  showVersion,
+} from "./src/council.js";
 
 const here = "/review/genesis/1/1/";
 const fields = (f: Record<string, string>) => new URLSearchParams({ _csrf: "t", ...f });
@@ -127,5 +134,26 @@ describe("the readable version in the new-thread form (#170)", () => {
     // The version already listed: nothing to load.
     expect(await pickRange(page, { ...picked, version: "1" }, load)).toBe(true);
     expect(asked).toEqual(["1"]);
+  });
+});
+
+describe("the Footnote button (#259)", () => {
+  it("wraps the selection, the cursor in the note", () => {
+    const next = insertFootnote("And Moyses said", 4, 10);
+    expect(next.value).toBe("And [Moyses]() said");
+    expect(next.start).toBe(next.end);
+    expect(next.value.slice(0, next.start)).toBe("And [Moyses](");
+  });
+
+  it("leaves spaces at the selection's ends outside the brackets", () => {
+    expect(insertFootnote("And Moyses said", 3, 11).value).toBe("And [Moyses]() said");
+  });
+
+  it("with nothing selected inserts [translation](footnote), translation selected", () => {
+    const next = insertFootnote("And said", 4, 4);
+    expect(next.value).toBe("And [translation](footnote)said");
+    expect(next.value.slice(next.start, next.end)).toBe("translation");
+    // A selection of spaces alone is nothing selected.
+    expect(insertFootnote("a  b", 1, 3).value).toBe("a[translation](footnote)b");
   });
 });

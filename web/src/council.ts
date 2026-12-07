@@ -68,9 +68,61 @@ export function enhanceCouncil(): void {
     if (form && target.name === "version") void changeVersion(target.value, say);
   });
   postInPlace(review, say);
+  footnoteButton(review, say);
   alignEditor(review, say);
   startFromSuggestion(review, say);
   selectRanges(review, say);
+}
+
+/** A text box's value and selection. */
+export interface Edited {
+  readonly value: string;
+  readonly start: number;
+  readonly end: number;
+}
+
+const PLACEHOLDER = "translation";
+
+/**
+ * The text box after the Footnote button (#259): the selection START..END
+ * (spaces at its ends left outside) wrapped as [selection](), the cursor in
+ * the note; with nothing selected, [translation](footnote) at the cursor,
+ * "translation" selected, so each part says what it is for.
+ */
+export function insertFootnote(value: string, start: number, end: number): Edited {
+  const picked = value.slice(start, end);
+  const words = picked.trim();
+  if (!words) {
+    const text = `[${PLACEHOLDER}](footnote)`;
+    return {
+      value: value.slice(0, start) + text + value.slice(end),
+      start: start + 1,
+      end: start + 1 + PLACEHOLDER.length,
+    };
+  }
+  const from = start + picked.indexOf(words);
+  const to = from + words.length;
+  const at = to + 3;
+  return { value: `${value.slice(0, from)}[${words}]()${value.slice(to)}`, start: at, end: at };
+}
+
+/** The Footnote button (Review.tsx Write) edits the text box it names (data-footnote). */
+function footnoteButton(review: HTMLElement, say: (text: string) => void): void {
+  // On the review element: the form is replaced when a version is saved in place.
+  review.addEventListener("click", (e) => {
+    const button = (e.target as Element).closest<HTMLButtonElement>("button[data-footnote]");
+    const box = button && document.getElementById(button.dataset.footnote!);
+    if (!(box instanceof HTMLTextAreaElement)) return;
+    const next = insertFootnote(box.value, box.selectionStart, box.selectionEnd);
+    box.value = next.value;
+    box.focus();
+    box.setSelectionRange(next.start, next.end);
+    say(
+      next.start === next.end
+        ? "Footnote added: write the note."
+        : 'Footnote added: type the words it explains over "translation", then the note over "footnote".'
+    );
+  });
 }
 
 /** The new invite or reset link (Members.tsx #new-link): a button copies it. */

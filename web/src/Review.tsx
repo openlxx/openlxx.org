@@ -29,6 +29,7 @@ import { ChapterHeading, Crumbs, names, VerseNumber } from "./Reading";
 import { GreekWords, WitnessPanel } from "./Study";
 import { Alignment, alignReason } from "./Align";
 import { Renderings, SuggestedVerse } from "./Suggest";
+import { FootnoteList, FootnoteMark, FootnoteText, type ShownNote, shownNotes } from "./Footnotes";
 
 const signIn = (next: string) => `${SIGN_IN}?${new URLSearchParams({ next })}`;
 
@@ -383,6 +384,7 @@ function Marked({
   versions,
   readable,
   page,
+  notes = [],
 }: {
   layer: Layer;
   verse: StudyVerse;
@@ -390,6 +392,8 @@ function Marked({
   versions: Version[];
   readable?: Version;
   page: string;
+  /** The readable version's footnotes (#259): each marker follows its last word. */
+  notes?: readonly ShownNote[];
 }) {
   const on = marks(layer, verse, threads, versions, readable);
   const ids = (i: number) => on[i]!.map((t) => t.id).join(" ");
@@ -403,10 +407,16 @@ function Marked({
     []
   );
   return runs.map((r, i) => {
+    const at = runs.slice(0, i).reduce((n, p) => n + p.units.length, 0);
     const words = r.units.map((u, j) => (
       <Fragment key={j}>
         {j > 0 && " "}
         <UnitText u={u} />
+        {notes
+          .filter((n) => n.last === at + j + 1)
+          .map((n) => (
+            <FootnoteMark key={n.id} note={n} />
+          ))}
       </Fragment>
     ));
     return (
@@ -467,6 +477,8 @@ function ReviewVerse({
   const greek = marks("greek", verse, threads, versions);
   const marked = { verse, threads, versions, page };
   const needs = !one && stage(council, verse.ref).needs;
+  // The readable layer's footnotes (#259), listed below it.
+  const notes = shownNotes(shown?.text ?? verse.readable ?? "", `${verse.anchor}-fn`);
   const classes = ["verse", isTitle(verse) && "title", needs && "needs"].filter(Boolean);
   return (
     <div className={classes.join(" ")} id={verse.anchor}>
@@ -507,11 +519,18 @@ function ReviewVerse({
               data-version={shown?.number}
             >
               {shown ? (
-                <Marked layer="readable" readable={shown} {...marked} />
+                <Marked layer="readable" readable={shown} notes={notes} {...marked} />
+              ) : verse.readable === null ? (
+                "No version yet."
               ) : (
-                (verse.readable ?? "No version yet.")
+                <FootnoteText text={verse.readable} notes={notes} />
               )}
             </dd>
+            {notes.length > 0 && (
+              <dd>
+                <FootnoteList notes={notes} label={`Footnotes to verse ${verse.verse}`} />
+              </dd>
+            )}
             {one && newest && versions.length > 1 && (
               <dd className="switch">
                 <span id="switch-label">Show</span>
@@ -917,13 +936,29 @@ function Write({
               ? `Starts from v${shown.number}. Saving adds v${next}, its alignment carried over from v${shown.number} for the words you keep. Earlier versions stay as they are.`
               : "Starts from the literal. Saving adds v1, aligned to the Greek where it keeps the literal's words."}
           </p>
+          <p className="hint" id="footnote-hint">
+            To add a footnote, select the words it explains and choose Footnote, then write the
+            note. It is saved as [the words](the footnote).
+          </p>
+          <div className="field-tools">
+            <button
+              type="button"
+              className="text-button"
+              data-footnote="text"
+              aria-describedby="footnote-hint"
+            >
+              Footnote
+            </button>
+          </div>
           <textarea
             id="text"
             name="text"
             rows={5}
             required
             maxLength={MAX_VERSION}
-            aria-describedby={view.draft ? "text-hint text-error" : "text-hint"}
+            aria-describedby={
+              view.draft ? "text-hint footnote-hint text-error" : "text-hint footnote-hint"
+            }
             aria-invalid={view.draft ? true : undefined}
             defaultValue={view.draft?.text ?? shown?.text ?? verse.english ?? ""}
           />
@@ -1002,13 +1037,17 @@ function Versions({
           <ol className="history" reversed>
             {[...versions].reverse().map((v) => {
               const names = approvers(v.number);
+              const notes = shownNotes(v.text, `${verse.anchor}-v${v.number}-fn`);
               return (
                 <li key={v.number} className={v === shown ? "current" : undefined}>
                   <span className="v">v{v.number}</span>
                   <div>
                     <p className="version-text">
-                      <q>{v.text}</q>
+                      <q>
+                        <FootnoteText text={v.text} notes={notes} />
+                      </q>
                     </p>
+                    <FootnoteList notes={notes} label={`Footnotes to v${v.number}`} />
                     <p className="byline">
                       {v.author} ·{" "}
                       <time dateTime={v.at} title={`${SAVED_AT.format(new Date(v.at))} UTC`}>
