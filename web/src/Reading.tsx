@@ -15,6 +15,7 @@ import {
   type ChapterLink,
   type Verse,
 } from "./page";
+import { FootnoteList, FootnoteText, type ShownNote, shownNotes } from "./Footnotes";
 
 /** A chapter's heading, with its English Bible number where that differs (#67): "Psalm 22 (Hebrew 23)". */
 export function ChapterHeading({ chapter }: { chapter: Pick<Chapter, "title" | "alt"> }) {
@@ -187,6 +188,12 @@ export const names = (links: ChapterLink[]) =>
 
 export function ChapterPage({ chapter }: { chapter: Chapter }) {
   const verses = chapter.items.filter((i) => i.kind === "verse");
+  // Footnotes (#259), lettered through the chapter and listed below it.
+  const notes = verses.reduce<ReadonlyMap<string, readonly ShownNote[]>>((acc, v) => {
+    const start = [...acc.values()].reduce((n, l) => n + l.length, 0);
+    return new Map([...acc, [v.anchor, shownNotes(v.readable ?? "", "fn", start)]]);
+  }, new Map());
+  const allNotes = [...notes.values()].flat();
   const { slug } = chapter.book;
   const study = studyHref(slug, chapter.label);
   return (
@@ -227,7 +234,9 @@ export function ChapterPage({ chapter }: { chapter: Chapter }) {
                   </a>
                 </p>
               ) : (
-                <p className="en">{item.readable}</p>
+                <p className="en">
+                  <FootnoteText text={item.readable} notes={notes.get(item.anchor) ?? []} />
+                </p>
               )}
             </div>
           ) : (
@@ -237,6 +246,12 @@ export function ChapterPage({ chapter }: { chapter: Chapter }) {
           )
         )}
       </div>
+      {allNotes.length > 0 && (
+        <section className="chapter-notes" aria-labelledby="footnotes">
+          <h2 id="footnotes">Footnotes</h2>
+          <FootnoteList notes={allNotes} />
+        </section>
+      )}
       <nav className="pager" aria-label="Previous and next chapter">
         {chapter.prev && (
           <a rel="prev" href={chapter.prev.href}>

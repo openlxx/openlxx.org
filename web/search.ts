@@ -11,6 +11,7 @@
 import { existsSync } from "node:fs";
 import * as sqlite from "sqlite";
 import sqlite3 from "sqlite3";
+import { plainText } from "../src/council/footnotes.js";
 import {
   concordanceHref,
   SEARCH_PAGE as PAGE,
@@ -283,7 +284,7 @@ export async function openSearch(path: string): Promise<SearchRun> {
       let english = r.literal === null ? null : marked(englishTokens(r.literal, englishHit));
       // An English match only in the readable layer: show that layer.
       if (english && english.length === 1 && r.readable) {
-        const readable = marked(englishTokens(r.readable, englishHit));
+        const readable = marked(englishTokens(plainText(r.readable), englishHit));
         if (readable.length > 1) english = readable;
       }
       const { anchor, numbers } = verseNumbers(r.slug, r.ref, r.swete_ref, r.english_ref);

@@ -53,6 +53,25 @@ describe("the reading text from the database", () => {
     expect(html).toContain('href="/study/genesis/1/#genesis-1-2"');
   });
 
+  it("shows footnotes as markers lettered through the chapter, the notes below it (#259)", () => {
+    const chapter = reading.chapters.find((c) => c.title === "Genesis 1")!;
+    const texts = ["In [the beginning](a note).", "And [the earth](b note) was [unseen](c note)."];
+    const items = chapter.items.map((i, n) =>
+      n < 2 && i.kind === "verse" ? { ...i, readable: texts[n]!, draft: false } : i
+    );
+    const html = renderToString(
+      <App page={{ kind: "chapter", chapter: { ...chapter, items } }} />
+    ).replaceAll("<!-- -->", "");
+    expect(html).toContain(
+      '<p class="en">In the beginning<sup class="fn-mark"><a href="#fn-a" id="fn-a-ref"><span class="visually-hidden">Footnote </span>a</a></sup>.</p>'
+    );
+    expect(html).toContain('was unseen<sup class="fn-mark"><a href="#fn-c" id="fn-c-ref">');
+    expect(html).toContain('<h2 id="footnotes">Footnotes</h2><ol class="footnotes">');
+    expect(html).toContain(
+      '<li id="fn-b"><a href="#fn-b-ref" class="fn-back"><span class="visually-hidden">Back to footnote </span>b</a> <span class="fn-words">the earth</span>: b note</li>'
+    );
+  });
+
   it("interleaves Esther's additions as lettered verses, in Swete's order (#67)", () => {
     const esther = reading.books.find((b) => b.slug === "esther")!;
     expect(esther.chapters.map((c) => c.label).join(" ")).toBe("1 2 3 4 5 6 7 8 9 10");
