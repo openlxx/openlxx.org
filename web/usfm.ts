@@ -327,6 +327,80 @@ export function tagged(w: Omit<WordRow, "ref" | "n">): string {
   return `${w.pre ?? ""}${word}${w.post ?? ""}`;
 }
 
+/** A Greek word an English segment translates, for its alignment milestone. */
+export interface AlignedGreek {
+  readonly n: number;
+  readonly word: string;
+  readonly lemma: string | null;
+  readonly strong: string | null;
+  readonly morph: string | null;
+}
+
+/** An English word: letters and digits, with an apostrophe or hyphen inside (Abraam's). */
+const WORD = /[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu;
+
+/** How often each item has come so far (from 1), and in all. */
+function occurrences(xs: readonly string[]) {
+  const seen = new Map<string, number>();
+  const at = xs.map((x) => {
+    seen.set(x, (seen.get(x) ?? 0) + 1);
+    return seen.get(x)!;
+  });
+  return { at, of: (x: string) => seen.get(x)! };
+}
+
+/**
+ * A literal verse with USFM 3 alignment (#293): each segment's English words
+ * as \w inside a \zaln-s milestone for each Greek word the segment
+ * translates (nested where there are several), its punctuation outside, and
+ * its supplied [words] as \add, unaligned. A segment that continues a Greek
+ * word rendered earlier (cont) repeats that word's milestone. Occurrences
+ * count the same word within the verse: the Greek among all its words as
+ * printed, the English among its aligned words.
+ */
+export function aligned(
+  greek: readonly { readonly n: number; readonly word: string }[],
+  segments: readonly { readonly text: string; readonly greek: readonly AlignedGreek[] }[]
+): string {
+  const g = occurrences(greek.map((w) => w.word));
+  const gAt = new Map(greek.map((w, i) => [w.n, g.at[i]]));
+  const e = occurrences(
+    segments.flatMap((s) => s.text.replace(/\[[^\]]*\]/g, " ").match(WORD) ?? [])
+  );
+  let next = 0;
+  const words = (text: string) =>
+    text.replace(WORD, (w) => {
+      const i = next++;
+      return `\\w ${w}|x-occurrence="${e.at[i]}" x-occurrences="${e.of(w)}"\\w*`;
+    });
+  const body = (text: string) =>
+    text
+      .split(/(\[[^\]]*\])/)
+      .map((p) => (p.startsWith("[") ? `\\add ${p.slice(1, -1)}\\add*` : words(p)))
+      .join("");
+  return segments
+    .map((s) => {
+      if (s.greek.length === 0) return body(s.text);
+      // Punctuation before the first word and after the last stays outside the alignment.
+      const [, lead, core, trail] = /^([^\p{L}\p{N}[]*)(.*?)([^\p{L}\p{N}\]]*)$/su.exec(s.text)!;
+      const open = s.greek
+        .map((w) => {
+          const attrs = [
+            w.strong && `x-strong="${strong(w.strong)}"`,
+            w.lemma && `x-lemma="${w.lemma}"`,
+            w.morph && `x-morph="${w.morph}"`,
+            `x-occurrence="${gAt.get(w.n)}"`,
+            `x-occurrences="${g.of(w.word)}"`,
+            `x-content="${w.word}"`,
+          ].filter(Boolean);
+          return `\\zaln-s |${attrs.join(" ")}\\*`;
+        })
+        .join("");
+      return `${body(lead)}${open}${body(core)}${"\\zaln-e\\*".repeat(s.greek.length)}${trail}`;
+    })
+    .join(" ");
+}
+
 /**
  * Swete's printed lines (verse_lines.kind) as USFM: a line, an indented line,
  * a psalm title. A title that is its own verse is a plain paragraph, not \d:
@@ -444,6 +518,54 @@ export const EDITIONS: readonly Edition[] = [
             .replace(/ \n/g, "\n"),
         };
       });
+    },
+  },
+  {
+    name: "aligned",
+    about:
+      "literal layer aligned to the Greek: each English word inside an alignment milestone (\\zaln-s) for the Greek word or words it translates, with their lemma, Strong's number and parsing. Supplied words are translator's additions, outside any alignment.",
+    async verses(db, book) {
+      const rows = await db.all<(VerseCols & { poetry: number })[]>(
+        `SELECT v.ref, v.chapter, v.verse, v.swete_ref, v.english_ref, ${POETRY}
+         FROM verses v JOIN translation t ON t.ref = v.ref AND t.layer = 'literal'
+         WHERE v.book = ? ORDER BY v.id`,
+        book
+      );
+      const segments = await db.all<{ ref: string; seg: number; text: string }[]>(
+        `SELECT s.ref, s.seg, s.text FROM translation_segments s JOIN verses v ON v.ref = s.ref
+         WHERE v.book = ? AND s.layer = 'literal' ORDER BY s.ref, s.seg`,
+        book
+      );
+      const links = await db.all<(AlignedGreek & { ref: string; seg: number })[]>(
+        `SELECT t.ref, t.seg, t.n, w.word, coalesce(t.lemma, w.lemma) AS lemma, w.strong, w.morph
+         FROM translation_words t JOIN words w ON w.ref = t.ref AND w.n = t.n
+         WHERE w.book = ? AND t.layer = 'literal' ORDER BY t.ref, t.seg, t.pos`,
+        book
+      );
+      const words = await db.all<{ ref: string; n: number; word: string }[]>(
+        "SELECT ref, n, word FROM words WHERE book = ? ORDER BY ref, n",
+        book
+      );
+      const group = <T extends { ref: string }>(xs: T[]) => {
+        const by = new Map<string, T[]>();
+        for (const x of xs) by.set(x.ref, [...(by.get(x.ref) ?? []), x]);
+        return by;
+      };
+      const [segsBy, linksBy, wordsBy] = [group(segments), group(links), group(words)];
+      return rows.map((r) => ({
+        chapter: r.chapter,
+        verse: r.verse,
+        swete_ref: r.swete_ref,
+        english_ref: r.english_ref,
+        lead: r.poetry ? "\\q1" : null,
+        text: aligned(
+          wordsBy.get(r.ref) ?? [],
+          (segsBy.get(r.ref) ?? []).map((s) => ({
+            text: s.text,
+            greek: (linksBy.get(r.ref) ?? []).filter((l) => l.seg === s.seg),
+          }))
+        ),
+      }));
     },
   },
 ];
