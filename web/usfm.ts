@@ -2,9 +2,10 @@
 // per edition as /data/gsb-usfm-<edition>.zip. Built from the database at
 // build time by web/data.ts, one book at a time (the server's 512 MB heap,
 // #57). Untranslated verses are left out, so software shows a gap, not an
-// empty verse. \c and \v carry our ref's numbers (the site's and gsb.txt's);
-// where English Bibles number a verse otherwise (#67) it is carried as \va.
-// The same database gives the same bytes.
+// empty verse. \c and \v carry our ref's numbers (the site's and gsb.txt's),
+// \vp Swete's own where it differs, and \ca and \va the English Bibles'
+// (#67); Esther's additions are chapters of their own (\cp A-F). The rules
+// are in chapters(). The same database gives the same bytes.
 import { closeSync, mkdirSync, openSync, rmSync, writeSync } from "node:fs";
 import { join } from "node:path";
 import { crc32, deflateRawSync } from "node:zlib";
@@ -16,7 +17,8 @@ import { DATA, type DataFile } from "./src/page.js";
 /**
  * Our book ids to USFM book codes. The Septuagint's 2 Esdras is one book here
  * (Swete's chapters 1-23), so EZR: never 2ES, which is the Latin 4 Ezra.
- * Greek Esther and Daniel are ESG and DAG; Psalm 151 stays chapter 151 of PSA.
+ * Greek Esther and Daniel are ESG and DAG; Psalm 151 is its own book, PS2
+ * (usfmFiles).
  */
 export const USFM_CODES: ReadonlyMap<string, string> = new Map([
   ["gen", "GEN"],
@@ -81,19 +83,93 @@ export const USFM_CODES: ReadonlyMap<string, string> = new Map([
 export interface UsfmVerse {
   readonly chapter: number;
   readonly verse: string;
+  /** '38:18': Swete's own number, null where we have none. */
+  readonly swete_ref: string | null;
   /** 'psalm.23.1': the English Bible number, null where they have none. */
   readonly english_ref: string | null;
+  /** The chapter's published label (\cp), where the book gives it one: Psalm 151 in PS2. */
+  readonly cp?: string;
   /** The paragraph marker the verse starts with (a poetry line, \q1), or null to run on in prose (\p). */
   readonly lead: string | null;
   readonly text: string;
 }
 
-/** The English number as \va takes it, where it differs: "1" in the same chapter, "23:1" in another. */
-export function alternate(chapter: number, verse: string, english: string | null): string | null {
-  if (english === null) return null;
-  const [, c, v] = english.split(".");
-  if (Number(c) === chapter) return v === verse ? null : v;
-  return `${c}:${v}`;
+/** A verse number USFM accepts: digits, a letter, a bridge (4-5, 17b-19); not 17aa or 34,36b. */
+const VERSE_NUMBER = /^\d+[a-z]?(-\d+[a-z]?)?$/;
+
+/** A number USFM accepts: the label itself, or its leading digits (34,36b as 34). */
+export const plain = (verse: string) =>
+  VERSE_NUMBER.test(verse) ? verse : (/^\d+/.exec(verse)?.[0] ?? verse);
+
+/** Swete's number for a verse of an addition to Esther ('A:1'). */
+const ADDITION = /^([A-F]):(\d+)$/;
+
+/** A chapter as USFM writes it: \c, its English number \ca where that differs, its published label \cp. */
+export interface UsfmChapter {
+  readonly c: number;
+  readonly ca: string | null;
+  readonly cp: string | null;
+  readonly verses: readonly {
+    readonly v: string;
+    /** The English verse number, where it differs. */
+    readonly va: string | null;
+    /** The printed number, where it differs: Swete's own, or a label \v cannot carry. */
+    readonly vp: string | null;
+    readonly lead: string | null;
+    readonly text: string;
+  }[];
+}
+
+/** Swete's number as \vp takes it, where it differs from ours: "18" in the same chapter, "38:18" in another. */
+function swete(chapter: number, verse: string, ref: string | null): string | null {
+  if (ref === null || ref === "" || ref === `${chapter}:${verse}`) return null;
+  const [c, v] = ref.split(":");
+  return Number(c) === chapter ? v : ref;
+}
+
+/**
+ * A book's verses, in printed order, as USFM chapters (#293).
+ *
+ * - \c and \v are our numbers. A label USFM rejects (Exod 36:34,36b) is its
+ *   leading number in \v and the label in \vp; otherwise \vp is Swete's own
+ *   number where it differs from ours.
+ * - Esther's additions are chapters of their own: \c 11-16 with \cp A-F and
+ *   Swete's verse numbers (A:1 is \v 1), so \cp and \v print Swete's number.
+ *   Each follows the chapter it is printed in, since a USFM chapter cannot
+ *   be resumed: A before chapter 1, B after 3:15 (not 3:13), C after 4:17,
+ *   D before 5:3, E after 8:17 (not 8:12), F after 10:3.
+ * - A verse printed among another chapter's (Exod 36:34,36b, in Swete's
+ *   chapter 38) goes back to its own chapter, so no \c is written twice.
+ * - English numbers: \ca where the chapter's first English chapter differs,
+ *   \va where the verse number does. \va takes no chapter, so a verse in
+ *   another English chapter than that (Ps 9:22-39, English Ps 10) has none.
+ */
+export function chapters(verses: Iterable<UsfmVerse>): UsfmChapter[] {
+  type Pending = UsfmChapter["verses"][number] & { readonly english: readonly string[] | null };
+  const byC = new Map<number, { readonly cp: string | null; readonly verses: Pending[] }>();
+  for (const x of verses) {
+    const add = x.swete_ref === null ? null : ADDITION.exec(x.swete_ref);
+    const c = add ? 11 + "ABCDEF".indexOf(add[1]) : x.chapter;
+    const v = add ? add[2] : plain(x.verse);
+    const vp = add ? null : v !== x.verse ? x.verse : swete(x.chapter, x.verse, x.swete_ref);
+    const english = x.english_ref?.split(".").slice(1) ?? null;
+    const chapter = byC.get(c) ?? { cp: add ? add[1] : (x.cp ?? null), verses: [] };
+    byC.set(c, chapter);
+    chapter.verses.push({ v, va: null, vp, lead: x.lead, text: x.text, english });
+  }
+  return [...byC].map(([c, { cp, verses }]) => {
+    const first = verses.find((x) => x.english !== null)?.english?.[0];
+    const ca = first === undefined || first === String(c) ? null : first;
+    return {
+      c,
+      ca,
+      cp,
+      verses: verses.map(({ english, ...x }) => {
+        const ev = english && english[0] === (ca ?? String(c)) ? plain(english[1]) : null;
+        return { ...x, va: ev === x.v ? null : ev };
+      }),
+    };
+  });
 }
 
 /** Supplied words, [in brackets], as USFM's translator's additions. */
@@ -106,7 +182,7 @@ export interface UsfmHead {
   readonly about: string;
 }
 
-/** A book's USFM: the header, then each verse, a \c at each new chapter. */
+/** A book's USFM: the header, then each chapter and its verses. */
 export function usfmBook(head: UsfmHead, verses: Iterable<UsfmVerse>): string {
   const out = [
     `\\id ${head.code} Greek Source Bible (GSB), ${head.about}`,
@@ -120,23 +196,23 @@ export function usfmBook(head: UsfmHead, verses: Iterable<UsfmVerse>): string {
     `\\toc3 ${head.code}`,
     `\\mt1 ${head.name}`,
   ];
-  let chapter = 0;
-  let para = "";
-  for (const v of verses) {
-    if (v.chapter !== chapter) {
-      chapter = v.chapter;
-      para = "";
-      out.push(`\\c ${chapter}`);
+  for (const ch of chapters(verses)) {
+    out.push(`\\c ${ch.c}`);
+    if (ch.ca !== null) out.push(`\\ca ${ch.ca}\\ca*`);
+    if (ch.cp !== null) out.push(`\\cp ${ch.cp}`);
+    let para = "";
+    for (const v of ch.verses) {
+      if (v.lead !== null) {
+        out.push(v.lead);
+        para = v.lead;
+      } else if (para !== "\\p") {
+        out.push("\\p");
+        para = "\\p";
+      }
+      const va = v.va === null ? "" : `\\va ${v.va}\\va* `;
+      const vp = v.vp === null ? "" : `\\vp ${v.vp}\\vp* `;
+      out.push(`\\v ${v.v} ${va}${vp}${v.text}`);
     }
-    if (v.lead !== null) {
-      out.push(v.lead);
-      para = v.lead;
-    } else if (para !== "\\p") {
-      out.push("\\p");
-      para = "\\p";
-    }
-    const va = alternate(v.chapter, v.verse, v.english_ref);
-    out.push(`\\v ${v.verse} ${va === null ? "" : `\\va ${va}\\va* `}${v.text}`);
   }
   return out.join("\n") + "\n";
 }
@@ -221,6 +297,7 @@ interface VerseCols {
   ref: string;
   chapter: number;
   verse: string;
+  swete_ref: string | null;
   english_ref: string | null;
 }
 
@@ -262,7 +339,7 @@ export const EDITIONS: readonly Edition[] = [
       "readable layer: the English the review council has accepted, translated from the Septuagint, Swete's text.",
     async verses(db, book) {
       const rows = await db.all<(VerseCols & { poetry: number; text: string })[]>(
-        `SELECT v.ref, v.chapter, v.verse, v.english_ref, ${POETRY}, t.text
+        `SELECT v.ref, v.chapter, v.verse, v.swete_ref, v.english_ref, ${POETRY}, t.text
          FROM verses v JOIN translation t ON t.ref = v.ref AND t.layer = 'readable' AND t.status = 'reviewed'
          WHERE v.book = ? ORDER BY v.id`,
         book
@@ -270,6 +347,7 @@ export const EDITIONS: readonly Edition[] = [
       return rows.map((r) => ({
         chapter: r.chapter,
         verse: r.verse,
+        swete_ref: r.swete_ref,
         english_ref: r.english_ref,
         lead: r.poetry ? "\\q1" : null,
         text: readable(r.chapter, r.verse, r.text),
@@ -285,12 +363,13 @@ export const EDITIONS: readonly Edition[] = [
         {
           chapter: number;
           verse: string;
+          swete_ref: string | null;
           english_ref: string | null;
           poetry: number;
           text: string;
         }[]
       >(
-        `SELECT v.chapter, v.verse, v.english_ref, ${POETRY}, t.text
+        `SELECT v.chapter, v.verse, v.swete_ref, v.english_ref, ${POETRY}, t.text
          FROM verses v JOIN translation t ON t.ref = v.ref AND t.layer = 'literal'
          WHERE v.book = ? ORDER BY v.id`,
         book
@@ -298,6 +377,7 @@ export const EDITIONS: readonly Edition[] = [
       return rows.map((r) => ({
         chapter: r.chapter,
         verse: r.verse,
+        swete_ref: r.swete_ref,
         english_ref: r.english_ref,
         lead: r.poetry ? "\\q1" : null,
         text: additions(r.text),
@@ -310,7 +390,7 @@ export const EDITIONS: readonly Edition[] = [
       "Greek: Swete's Septuagint in our transcription, every word tagged with its lemma, Strong's number (where it has one) and Robinson parsing code.",
     async verses(db, book) {
       const rows = await db.all<(VerseCols & { lines: string | null })[]>(
-        `SELECT v.ref, v.chapter, v.verse, v.english_ref,
+        `SELECT v.ref, v.chapter, v.verse, v.swete_ref, v.english_ref,
                 (SELECT group_concat(l.n || ' ' || l.kind, ',') FROM verse_lines l WHERE l.ref = v.ref) AS lines
          FROM verses v WHERE v.book = ? ORDER BY v.id`,
         book
@@ -340,6 +420,7 @@ export const EDITIONS: readonly Edition[] = [
         return {
           chapter: r.chapter,
           verse: r.verse,
+          swete_ref: r.swete_ref,
           english_ref: r.english_ref,
           lead: lines.get(ws[0]?.n ?? 1) ?? null,
           text: ws
@@ -356,6 +437,43 @@ export interface UsfmFile extends DataFile {
   readonly edition: string;
   /** How many books it holds. */
   readonly books: number;
+}
+
+/** A USFM book: its file name in the zip, its header, its verses. */
+export interface UsfmBookFile {
+  readonly file: string;
+  readonly code: string;
+  readonly name: string;
+  readonly verses: readonly UsfmVerse[];
+}
+
+/**
+ * One of our books as USFM books: one, but for Psalms, whose Psalm 151 is
+ * its own book PS2, chapter 1 printed as 151 (\cp).
+ */
+export function usfmFiles(
+  book: { readonly id: string; readonly nn: string; readonly english: string },
+  verses: readonly UsfmVerse[]
+): UsfmBookFile[] {
+  const code = USFM_CODES.get(book.id);
+  if (code === undefined) return [];
+  const one = (code: string, name: string, vs: readonly UsfmVerse[]) =>
+    vs.length === 0 ? [] : [{ file: `${book.nn}-${code}.usfm`, code, name, verses: vs }];
+  if (book.id !== "ps") return one(code, book.english, verses);
+  return [
+    ...one(
+      code,
+      book.english,
+      verses.filter((v) => v.chapter !== 151)
+    ),
+    ...one(
+      "PS2",
+      "Psalm 151",
+      verses
+        .filter((v) => v.chapter === 151)
+        .map((v) => ({ ...v, chapter: 1, cp: "151", swete_ref: null }))
+    ),
+  ];
 }
 
 /** Writes OUT/data/gsb-usfm-<edition>.zip for each edition with any verses, one book at a time. */
@@ -377,15 +495,11 @@ export async function publishUsfm(db: string, out: string): Promise<UsfmFile[]> 
       const zip = zipWriter(join(dir, name));
       let written = 0;
       for (const b of books) {
-        const code = USFM_CODES.get(b.id);
-        if (code === undefined) continue;
-        const verses = await edition.verses(conn, b.id);
-        if (verses.length === 0) continue;
-        zip.add(
-          `${b.nn}-${code}.usfm`,
-          usfmBook({ code, name: b.english, about: edition.about }, verses)
-        );
-        written++;
+        if (!USFM_CODES.has(b.id)) continue;
+        for (const f of usfmFiles(b, await edition.verses(conn, b.id))) {
+          zip.add(f.file, usfmBook({ code: f.code, name: f.name, about: edition.about }, f.verses));
+          written++;
+        }
       }
       const bytes = zip.close();
       if (written === 0) rmSync(join(dir, name));
