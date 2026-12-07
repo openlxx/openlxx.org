@@ -327,8 +327,12 @@ export function tagged(w: Omit<WordRow, "ref" | "n">): string {
   return `${w.pre ?? ""}${word}${w.post ?? ""}`;
 }
 
-/** Swete's printed lines (verse_lines.kind) as USFM: a line, an indented line, a psalm title. */
-const LINE: Readonly<Record<string, string>> = { S: "\\q1", S1: "\\q2", T: "\\d" };
+/**
+ * Swete's printed lines (verse_lines.kind) as USFM: a line, an indented line,
+ * a psalm title. A title that is its own verse is a plain paragraph, not \d:
+ * USFM parsers (usfm-grammar) take no \v inside \d.
+ */
+const LINE: Readonly<Record<string, string>> = { S: "\\q1", S1: "\\q2", T: "\\p" };
 
 /** Whether a verse is set as poetry: it has printed lines (verse_lines). */
 const POETRY = "EXISTS (SELECT 1 FROM verse_lines l WHERE l.ref = v.ref) AS poetry";
@@ -424,8 +428,8 @@ export const EDITIONS: readonly Edition[] = [
               const [n, kind] = l.split(" ");
               return [Number(n), LINE[kind] ?? "\\q1"] as const;
             })
-            // A title's printed lines run on as one \d.
-            .filter(([, m], i, all) => !(m === "\\d" && all[i - 1]?.[1] === "\\d"))
+            // A title's printed lines run on as one paragraph.
+            .filter(([, m], i, all) => !(m === "\\p" && all[i - 1]?.[1] === "\\p"))
         );
         const ws = byRef.get(r.ref) ?? [];
         return {

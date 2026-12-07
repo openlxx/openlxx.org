@@ -414,7 +414,7 @@ describe("the USFM editions, /data/gsb-usfm-*.zip", () => {
     );
     expect(zip.get("25-PS2.usfm")).toContain("\\c 1\n\\cp 151\n");
     // Swete's printed lines: a psalm's title, then its lines and indented lines.
-    expect(zip.get("25-PSA.usfm")).toMatch(/\\c 3\n\\d\n\\v 1 [^\n]+\n\\q1\n\\v 2 [^\n]+\n\\q2 /);
+    expect(zip.get("25-PSA.usfm")).toMatch(/\\c 3\n\\p\n\\v 1 [^\n]+\n\\q1\n\\v 2 [^\n]+\n\\q2 /);
   });
 
   it("writes the same chapters as USX and USJ: each verse's text is the database's", async () => {
