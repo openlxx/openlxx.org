@@ -5,6 +5,26 @@
   "type": "array",
   "items": { "oneOf": [{ "$ref": "#/$defs/note" }, { "$ref": "#/$defs/verse" }] },
   "$defs": {
+    "readableSegment": {
+      "description": "[\"english\", ref, ..., {footnote: \"note\"}]: a segment of the readable layer, with at most one footnote on its whole English (#259).",
+      "type": "array",
+      "prefixItems": [{ "type": "string" }],
+      "items": {
+        "oneOf": [
+          { "$ref": "segments.schema.json#/$defs/ref" },
+          {
+            "type": "object",
+            "properties": { "footnote": { "$ref": "segments.schema.json#/$defs/text" } },
+            "required": ["footnote"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "contains": { "type": "object", "properties": { "footnote": true }, "required": ["footnote"] },
+      "minContains": 0,
+      "maxContains": 1,
+      "minItems": 1
+    },
     "note": {
       "type": "object",
       "properties": { "note": { "$ref": "segments.schema.json#/$defs/text" } },
@@ -21,8 +41,8 @@
           "$ref": "segments.schema.json#/$defs/literal"
         },
         "readable": {
-          "description": "The readable English, as one string or as segments aligned to the Greek.",
-          "oneOf": [{ "type": "string" }, { "$ref": "segments.schema.json#/$defs/segments" }]
+          "description": "The readable English, as one string or as segments aligned to the Greek; a segment may carry a footnote on its English.",
+          "oneOf": [{ "type": "string" }, { "type": "array", "items": { "$ref": "#/$defs/readableSegment" } }]
         },
         "untranslated": {
           "type": "array",

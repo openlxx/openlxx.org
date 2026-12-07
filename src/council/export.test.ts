@@ -18,6 +18,7 @@ import {
   exportBook,
   exportChapter,
   readableSegments,
+  withFootnotes,
 } from "./export.js";
 import { listExports } from "./queries/exports_sql.js";
 import { createThread, setResolved } from "./queries/threads_sql.js";
@@ -168,6 +169,41 @@ describe("readableSegments", () => {
   });
 });
 
+describe("withFootnotes", () => {
+  it("leaves a text with no footnotes as it is", () => {
+    expect(withFootnotes("In the beginning", "In the beginning")).toBe("In the beginning");
+  });
+
+  it("makes each footnote's words one segment carrying its note (#259)", () => {
+    expect(
+      withFootnotes("And Moyses said, go", "And [Moyses](Moses, in English Bibles) said, go")
+    ).toEqual([["And"], ["Moyses", { footnote: "Moses, in English Bibles" }], ["said, go"]]);
+  });
+
+  it("splits an aligned segment, continuing its refs, and joins the segments a footnote spans", () => {
+    const aligned: Segment[] = [
+      ["the sons", 1, 2],
+      ["of", 3],
+      ["Israel went", 4, 5],
+    ];
+    expect(withFootnotes(aligned, "the [sons of Israel](a note) went")).toEqual([
+      ["the", 1, 2],
+      ["sons of Israel", { cont: 1 }, { cont: 2 }, 3, 4, 5, { footnote: "a note" }],
+      ["went", { cont: 4 }, { cont: 5 }],
+    ]);
+    // A segment's {cont: N} whose word the footnote's segment owns is dropped.
+    expect(
+      withFootnotes(
+        [
+          ["sent", 2],
+          ["out", { cont: 2 }],
+        ],
+        "[sent out](a note)"
+      )
+    ).toEqual([["sent out", 2, { footnote: "a note" }]]);
+  });
+});
+
 describe("councilNotes", () => {
   it("keeps forced reasons and resolved threads, Greek and literal ones on their first word", () => {
     const notes = councilNotes(
@@ -218,7 +254,13 @@ describe("exportBook", () => {
           );
           const verse1 = ["The vision", ...literal.slice(1).map((s) => s[0])].join(" ");
           for (const ref of refs) {
-            const text = ref === "obad.1.1" ? verse1 : `Accepted ${ref}.`;
+            // Verse 2 has a footnote (#259).
+            const text =
+              ref === "obad.1.1"
+                ? verse1
+                : ref === "obad.1.2"
+                  ? `Accepted [${ref}](a note).`
+                  : `Accepted ${ref}.`;
             // Verse 3 has the council's own alignment (#203): the whole verse as one group.
             const own =
               ref === "obad.1.3"
@@ -270,7 +312,9 @@ describe("exportBook", () => {
               { word: 2, note: `${COUNCIL} Resolved thread on "Ἀβδιού": Keep this.` },
             ],
           });
-          expect(verses[1]).toMatchObject({ readable: "Accepted obad.1.2." });
+          expect(verses[1]).toMatchObject({
+            readable: [["Accepted"], ["obad.1.2.", { footnote: "a note" }]],
+          });
           expect(verses[2]).toMatchObject({
             readable: [["Accepted obad.1.3.", ...greek("obad.1.3").map((w) => w.n)]],
           });

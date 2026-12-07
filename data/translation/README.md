@@ -40,7 +40,7 @@ Verse keys:
 | `status: draft`                           | required; `draft` (agent) or `reviewed` (exported from the council)       |
 | `literal: [seg-or-clause, ...]`           | the hyper-literal layer; required unless `data/literal/` generates the chapter |
 | `readable: "text"`                        | written only by the council export (#126); the readable layer as plain text ... |
-| `readable: [seg, ...]`                    | ... or aligned like the literal layer (word numbers only checked to exist); a segment with no refs may be unaligned English |
+| `readable: [seg, ...]`                    | ... or aligned like the literal layer (word numbers only checked to exist); a segment with no refs may be unaligned English; a segment may carry a footnote, `{footnote: "..."}` (see "Footnotes") |
 | `untranslated: [{word: N, why: "..."}]`   | Greek words deliberately left out of the literal layer                    |
 | `notes: ["markdown", ...]`                | verse notes; `{word: N, note: "markdown"}` is a note on Greek word N      |
 
@@ -117,6 +117,29 @@ the readable layer only where the council kept a literal segment's English
 whole (case and punctuation aside, #156): such a run takes that segment's
 refs, and everything else it changed, added or moved is a segment with no
 refs and no brackets, English the export left unaligned to the Greek.
+
+### Footnotes
+
+The council writes a footnote in a readable version as `[the words](the
+footnote)` (#259; the parser is `src/council/footnotes.ts`). The export
+carries it as a field of the readable segment: the footnoted words are one
+segment, and `{footnote: "..."}` after its refs is the note on that
+segment's whole English, one at most per segment. A verse with a footnote is
+always written as segments, unaligned English included:
+
+```yaml
+readable:
+  - ["And"]
+  - ["Moyses", 2, {footnote: "Moses, in English Bibles"}]
+  - ["said,", 3]
+```
+
+Where a footnote's words cut into an aligned segment, the segment's first
+piece keeps its refs and the others continue them (`{cont: N}`); the segments
+a footnote spans become one, with all their refs. `make gsb/db` writes the
+readable text back with the markup (`translation.text`), and the site shows
+each footnote as a lettered marker after its words, with the note below the
+verse (`/study/`) or the chapter (`/read/`).
 
 ### Adding a sense to a lemma
 

@@ -32,6 +32,8 @@ import {
   type LiteralItem,
   type LiteralVerse,
   readData,
+  type FootnoteItem,
+  type ReadableSegment,
   type Ref,
   type Segment,
   type TranslationEntry,
@@ -346,6 +348,32 @@ export function literalSegments(items: readonly LiteralItem[]): Segment[] {
 export function segmentsText(segs: readonly Segment[]): string {
   return segs.map(segmentText).join(" ");
 }
+
+const isFootnoteItem = (x: Ref | FootnoteItem): x is FootnoteItem =>
+  typeof x === "object" && "footnote" in x;
+const segmentItems = (s: ReadableSegment) => s.slice(1) as (Ref | FootnoteItem)[];
+
+/** A readable segment's footnote (#259), if it has one. */
+export const segmentFootnote = (s: ReadableSegment): string | undefined =>
+  segmentItems(s).find(isFootnoteItem)?.footnote;
+
+/** A readable segment as a plain segment: its footnote left out. */
+export const withoutFootnote = (s: ReadableSegment): Segment => [
+  s[0],
+  ...segmentItems(s).filter((x): x is Ref => !isFootnoteItem(x)),
+];
+
+/**
+ * The readable layer's text, a footnoted segment written as its markup,
+ * `[english](note)` (#259, src/council/footnotes.ts).
+ */
+export const readableText = (segs: readonly ReadableSegment[]): string =>
+  segs
+    .map((s) => {
+      const note = segmentFootnote(s);
+      return note === undefined ? s[0] : `[${s[0]}](${note})`;
+    })
+    .join(" ");
 
 const WORD_TOKEN = /[\p{L}'-]+/gu;
 const NAME_TOKEN = /[\p{L}-]+/gu;
@@ -1093,7 +1121,7 @@ export function checkChapter(
       // Only its alignment is checked; its wording is the council's.
       if (readable === undefined || typeof readable === "string") return [];
       return readable.flatMap((rs) =>
-        segmentRefs(rs).flatMap((r) =>
+        segmentRefs(withoutFootnote(rs)).flatMap((r) =>
           wordAt(refN(r))
             ? []
             : [

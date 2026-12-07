@@ -116,6 +116,12 @@ export type Ref =
   | { readonly cont: number };
 /** ["english", ref, ...]: the English and the Greek words it renders. */
 export type Segment = readonly [english: string, ...refs: Ref[]];
+/** {footnote: "note"}: a readable segment's footnote (#259), on the segment's whole English. */
+export interface FootnoteItem {
+  readonly footnote: string;
+}
+/** A segment of the readable layer: a segment that may also carry its footnote. */
+export type ReadableSegment = readonly [english: string, ...items: (Ref | FootnoteItem)[]];
 /** {clause: [segment, ...]}: a clause of the literal layer. */
 export interface Clause {
   readonly clause: readonly Segment[];
@@ -211,7 +217,7 @@ export type VerseNote = string | { readonly word: number; readonly note: string 
  */
 export interface TranslationVerse extends Omit<LiteralVerse, "literal"> {
   readonly literal?: readonly LiteralItem[];
-  readonly readable?: string | readonly Segment[];
+  readonly readable?: string | readonly ReadableSegment[];
   readonly untranslated?: readonly { readonly word: number; readonly why: string }[];
   readonly notes?: readonly VerseNote[];
 }

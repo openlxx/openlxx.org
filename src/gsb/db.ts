@@ -63,6 +63,7 @@ import {
   readBooks,
   readGlosses,
   readGreekTable,
+  readableText,
   readLiteralChapter,
   readTranslation,
   type Segment,
@@ -72,10 +73,12 @@ import {
   sortStrings,
   translationDir,
   verseUses,
+  withoutFootnote,
   type WordRow,
   isContRef,
   refN,
 } from "./translation.js";
+import { plainText } from "../council/footnotes.js";
 import {
   APPARATUS,
   inScope,
@@ -521,12 +524,14 @@ function translationRows(
   };
   for (const [clause, segs] of literal) for (const s of segs) addSegment("literal", clause, s);
   seg = 0;
-  if (typeof readable !== "string") for (const s of readable) addSegment("readable", false, s);
+  if (typeof readable !== "string")
+    for (const s of readable) addSegment("readable", false, withoutFootnote(s));
   return {
     ref,
     status: verse.status,
     literal: segmentsText(literal.flatMap(([, segs]) => segs)),
-    readable: typeof readable === "string" ? readable : segmentsText(readable),
+    // A footnoted segment as its markup, [english](note) (#259): the site parses it.
+    readable: typeof readable === "string" ? readable : readableText(readable),
     readableStatus: verse.status,
     segments,
     aligned: alignedRows,
@@ -989,7 +994,7 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
           ws.map((w) => foldKey(w.text)).join(" "),
           lemmas.join(" "),
           // The readable layer only once approved (#161): drafts are not searched.
-          t ? t.literal + " " + (t.readableStatus === "reviewed" ? t.readable : "") : "",
+          t ? t.literal + " " + (t.readableStatus === "reviewed" ? plainText(t.readable) : "") : "",
         ];
       })
     );
