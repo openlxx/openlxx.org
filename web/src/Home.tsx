@@ -305,7 +305,8 @@ export function Home({ stats }: { stats: Stats }) {
         </ul>
         <p>
           All sources are public domain or CC0. The Greek text, the translation and every decision
-          behind them are published as <a href={LINKS.data}>one open database</a>.
+          behind them are published as <a href={LINKS.data}>one open database</a>, and AI assistants
+          can read them through <a href={LINKS.mcp}>our MCP server</a>.
         </p>
       </Section>
 

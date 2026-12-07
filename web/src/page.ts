@@ -335,6 +335,8 @@ export type Page =
   | { kind: "listen"; listen: Listen }
   /** The data download and what is in it, static. */
   | { kind: "data"; data: DataInfo }
+  /** How to connect an AI assistant to the MCP endpoint, and the API under it; static. */
+  | { kind: "mcp" }
   /** A council account page, rendered by the server (src/council/accounts.ts). */
   | { kind: "account"; account: Account }
   /** A review page, rendered by the server for each request (web/review.ts). */
@@ -686,6 +688,12 @@ export const LISTEN = "/listen/";
 
 /** The data page and the download: /data/, /data/gsb.sqlite.gz, /data/schema.sql, /data/gsb.txt. */
 export const DATA = "/data/";
+
+/** The MCP endpoint (src/lib/mcp.ts); a browser's GET gets the page on how to connect. */
+export const MCP = "/mcp/";
+/** The public API (src/lib/api.ts) and its OpenAPI description. */
+export const API = "/api/v1/";
+export const OPENAPI_JSON = "/api/v1/openapi.json";
 
 /** The search page: /search/?q=κῆτος&kind=lemma, answered by the server. */
 export const SEARCH = "/search/";

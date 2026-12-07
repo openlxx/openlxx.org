@@ -7,6 +7,7 @@ import { Layout } from "./Layout";
 import { ListenPage } from "./Listen";
 import { ProgressPage } from "./Progress";
 import { MembersPage } from "./Members";
+import { McpPage } from "./Mcp";
 import {
   ACCOUNT,
   ATTENTION,
@@ -48,6 +49,8 @@ export function App({ page, viewer }: { page: Page; viewer?: Viewer | null }) {
         <LemmaBookPage lemma={page.lemma} book={page.book} />
       ) : page.kind === "data" ? (
         <DataPage data={page.data} />
+      ) : page.kind === "mcp" ? (
+        <McpPage />
       ) : page.kind === "listen" ? (
         <ListenPage listen={page.listen} />
       ) : page.kind === "account" ? (
@@ -82,6 +85,7 @@ export function section(page: Page): string | undefined {
     case "search":
       return SEARCH;
     case "data":
+    case "mcp":
       return DATA;
     case "review":
     case "progress":
@@ -167,6 +171,12 @@ export function head(page: Page): { title: string; description: string } {
         title: `Download the data: ${site}`,
         description:
           "The whole Greek Source Bible as one public-domain SQLite database: the tagged Greek, the translation and its alignment, the concordance and every decision, with what it is for and how to use it.",
+      };
+    case "mcp":
+      return {
+        title: `Connect an AI assistant: ${site}`,
+        description:
+          "The Greek Source Bible as an MCP server for Claude and other AI assistants, and as a JSON API: how to connect, the tools and what to ask.",
       };
     case "listen":
       return {

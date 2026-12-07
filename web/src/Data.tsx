@@ -153,6 +153,10 @@ export function DataPage({ data }: { data: DataInfo }) {
               </li>
             ))}
           <li>
+            <a href={LINKS.mcp}>The MCP server and the JSON API</a>: for AI assistants and your own
+            code, a passage, a lemma or a search at a time.
+          </li>
+          <li>
             <a href={raw}>The raw data on GitHub</a>: the text files the database is built from,
             where edits are made and reviewed. The same files always give the same database.
           </li>
