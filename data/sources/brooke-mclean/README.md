@@ -88,7 +88,8 @@ manuscripts are II.1 leaves 11-12 and II.2 leaf 13. What differs from Ruth:
 
 - **Sigla.** The second alphabet runs to c₂ d₂ e₂ f₂ (`v-c₂` is v to z,
   then a₂ b₂ c₂); fragments carry a number (`U₇`); 3-4 Kingdoms add Z, d₂,
-  f₂ and the italic 𝑖 beside i. **Z₂ is left out:** it is Aquila. Hands as
+  f₂ and the italic 𝑖 beside i; Z₂ (2 Kingdoms) is a Greek uncial fragment.
+  **Z₃ is left out:** it is Aquila (3-4 Kingdoms). Hands as
   printed: `A¹` (a superscript I), `A′`, `z(mg)`, `244ᵇ`, `244ᵐᵍ`.
 - **Left out besides the versions:** the Fathers and other writers (`Chr`,
   `Thdt`, `Eus`, `Jos`, `Or-gr`, `Cyr`, `Clem`, `Iren`, `Ath`, `Procop`,
