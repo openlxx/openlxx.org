@@ -269,7 +269,7 @@ describe("gsb-swete apparatus on data/", () => {
     expect(r.stdout).toMatch(/^ruth +570-576 +7 +0 +0 +0 +0$/m);
     // Every leaf is done now (#218), so no batch is left to cut.
     expect(r.stdout).toMatch(/^obad +69-71 +3 +0 +0 +0 +0$/m);
-    expect(r.stdout).toMatch(/^total +1941 leaves: 1941 done, 0 wip, 0 FAIL, 0 missing/m);
+    expect(r.stdout).toMatch(/^total +1981 leaves: 1981 done, 0 wip, 0 FAIL, 0 missing/m);
     expect(r.stdout).not.toMatch(/^[0-9]{3} {2}/m);
     expect(swete(["apparatus", "batches", "0"]).code).toBe(1);
   }, 60_000);
