@@ -23,7 +23,7 @@ ruth	inscr	241	1	1	ρουθ				a₂	agrees				title
 ruth	inscr	241	1	1	ρουθ				b₂	agrees				title
 ruth	inscr	241	1	1	ρουθ				m	substitution		η ρουθ		title
 ruth	inscr	241	1	1	ρουθ				f	substitution		βιβλος ρουθ		title
-ruth	inscr	241	1	1	ρουθ				n	substitution		ρουθ βιβλος ογδοος		title
+ruth	inscr	241	1	1	ρουθ				n	substitution		ρουθ βιβλος ογδος		title
 ruth	inscr	241	1	1	ρουθ				w	substitution		βιβλιον η′ ρουθ		title
 ruth	inscr	241	1	1	ρουθ				d	substitution		ρουθ βιβλιον ογδοον		title
 ruth	inscr	241	1	1	ρουθ				p	substitution		ρουθ βιβλιον ογδοον		title
@@ -133,7 +133,7 @@ ruth	1:2	241	3	3	αβειμελεχ	1:2	5	Ἀβειμέλεχ,	j	substitution		�
 ruth	1:2	241	3	3	αβειμελεχ	1:2	5	Ἀβειμέλεχ,	M	substitution		ελιμελεχ		ok
 ruth	1:2	241	3	3	αβειμελεχ	1:2	5	Ἀβειμέλεχ,	N	substitution		ελιμελεχ		ok
 ruth	1:2	241	3	3	αβειμελεχ	1:2	5	Ἀβειμέλεχ,	a	substitution		ελιμελεχ		ok
-ruth	1:2	241	3	3	αβειμελεχ	1:2	5	Ἀβειμέλεχ,	𝑏	substitution		ελιμελεχ		ok
+ruth	1:2	241	3	3	αβειμελεχ	1:2	5	Ἀβειμέλεχ,	b	substitution		ελιμελεχ		ok
 ruth	1:2	241	3	3	αβειμελεχ	1:2	5	Ἀβειμέλεχ,	c	substitution		ελιμελεχ		ok
 ruth	1:2	241	3	3	αβειμελεχ	1:2	5	Ἀβειμέλεχ,	e	substitution		ελιμελεχ		ok
 ruth	1:2	241	3	3	αβειμελεχ	1:2	5	Ἀβειμέλεχ,	h	substitution		ελιμελεχ		ok
@@ -901,29 +901,29 @@ ruth	1:12	242	7	10	του γενηθηναι με	1:12	17-19	τοῦ γενηθ�
 ruth	1:12	242	7	10	του γενηθηναι με	1:12	17-19	τοῦ γενηθῆναί με	y	substitution		και εγενομην λελακκωμενη		ok
 ruth	1:12	242	7	10	του γενηθηναι με	1:12	17-19	τοῦ γενηθῆναί με	b₂	substitution		και εγενομην λελακκωμενη		ok
 ruth	1:12	242	7	10	του γενηθηναι με	1:12	17-19	τοῦ γενηθῆναί με	71	substitution		και εγενομην λελοχωμενη	⟨HP⟩	ok
-ruth	1:12	242	7	10	του γενηθηναι με	1:12	17-19	τοῦ γενηθῆναί με	Nᵃ?	substitution		γενεσθαι		ok
-ruth	1:12	242	7	10	του γενηθηναι με	1:12	17-19	τοῦ γενηθῆναί με	g	substitution		γενεσθαι		ok
-ruth	1:12	242	7	10	του γενηθηναι με	1:12	17-19	τοῦ γενηθῆναί με	n	substitution		γενεσθαι		ok
-ruth	1:12	242	7	10	του γενηθηναι με	1:12	17-19	τοῦ γενηθῆναί με	o	substitution		γενεσθαι		ok
-ruth	1:12	242	7	10	του γενηθηναι με	1:12	17-19	τοῦ γενηθῆναί με	p	substitution		γενεσθαι		ok
-ruth	1:12	242	7	10	του γενηθηναι με	1:12	17-19	τοῦ γενηθῆναί με	t	substitution		γενεσθαι		ok
-ruth	1:12	242	7	10	του γενηθηναι με	1:12	17-19	τοῦ γενηθῆναί με	v	substitution		γενεσθαι		ok
-ruth	1:12	242	7	10	του γενηθηναι με	1:12	17-19	τοῦ γενηθῆναί με	w	substitution		γενεσθαι		ok
-ruth	1:12	242	7	10	του γενηθηναι με	1:12	17-19	τοῦ γενηθῆναί με	e₂	substitution		γενεσθαι		ok
-ruth	1:12	242	7	11	με	1:12	19	με	241	substitution		μη	⟨HP⟩	ok
-ruth	1:12	242	7	11	με	1:12	19	με	d	substitution		μοι		ok
-ruth	1:12	242	7	11	με	1:12	19	με	n	substitution		μοι		ok
-ruth	1:12	242	7	11	με	1:12	19	με	x	addition	+	λελαικωμενην		ok
-ruth	1:12	242	7	11	με	1:12	19	με	c	addition	+	λελαληκαμενην		ok
-ruth	1:12	242	7	11	με	1:12	19	με	k	addition	+	λελαικω		ok
-ruth	1:12	242	7	12	ανδρι 2°	1:12	20	ἀνδρὶ	d	addition	pr	εν		ok
-ruth	1:12	242	7	13	και	1:12	21	καὶ	p	addition	pr	ει δε		ok
-ruth	1:12	242	7	13	και	1:12	21	καὶ	t	addition	pr	ει δε		ok
-ruth	1:12	242	7	13	και	1:12	21	καὶ	v	addition	pr	ει δε		ok
-ruth	1:12	242	7	13	και	1:12	21	καὶ	o	addition	+	ει		ok
-ruth	1:12	242	7	13	και	1:12	21	καὶ	w	addition	+	ει		ok
-ruth	1:12	242	7	13	και	1:12	21	καὶ	e₂	addition	+	ει		ok
-ruth	1:12	242	7	14	{τέξομαι}	1:12	22	τέξομαι	s	substitution		τεξω		ok
+ruth	1:12	242	7	11	{γενηθῆναί}	1:12	18	γενηθῆναί	Nᵃ?	substitution		γενεσθαι		ok
+ruth	1:12	242	7	11	{γενηθῆναί}	1:12	18	γενηθῆναί	g	substitution		γενεσθαι		ok
+ruth	1:12	242	7	11	{γενηθῆναί}	1:12	18	γενηθῆναί	n	substitution		γενεσθαι		ok
+ruth	1:12	242	7	11	{γενηθῆναί}	1:12	18	γενηθῆναί	o	substitution		γενεσθαι		ok
+ruth	1:12	242	7	11	{γενηθῆναί}	1:12	18	γενηθῆναί	p	substitution		γενεσθαι		ok
+ruth	1:12	242	7	11	{γενηθῆναί}	1:12	18	γενηθῆναί	t	substitution		γενεσθαι		ok
+ruth	1:12	242	7	11	{γενηθῆναί}	1:12	18	γενηθῆναί	v	substitution		γενεσθαι		ok
+ruth	1:12	242	7	11	{γενηθῆναί}	1:12	18	γενηθῆναί	w	substitution		γενεσθαι		ok
+ruth	1:12	242	7	11	{γενηθῆναί}	1:12	18	γενηθῆναί	e₂	substitution		γενεσθαι		ok
+ruth	1:12	242	7	12	με	1:12	19	με	241	substitution		μη	⟨HP⟩	ok
+ruth	1:12	242	7	12	με	1:12	19	με	d	substitution		μοι		ok
+ruth	1:12	242	7	12	με	1:12	19	με	n	substitution		μοι		ok
+ruth	1:12	242	7	12	με	1:12	19	με	x	addition	+	λελαικωμενην		ok
+ruth	1:12	242	7	12	με	1:12	19	με	c	addition	+	λελαληκαμενην		ok
+ruth	1:12	242	7	12	με	1:12	19	με	k	addition	+	λελαικω		ok
+ruth	1:12	242	7	13	ανδρι 2°	1:12	20	ἀνδρὶ	d	addition	pr	εν		ok
+ruth	1:12	242	7	14	και	1:12	21	καὶ	p	addition	pr	ει δε		ok
+ruth	1:12	242	7	14	και	1:12	21	καὶ	t	addition	pr	ει δε		ok
+ruth	1:12	242	7	14	και	1:12	21	καὶ	v	addition	pr	ει δε		ok
+ruth	1:12	242	7	14	και	1:12	21	καὶ	o	addition	+	ει		ok
+ruth	1:12	242	7	14	και	1:12	21	καὶ	w	addition	+	ει		ok
+ruth	1:12	242	7	14	και	1:12	21	καὶ	e₂	addition	+	ει		ok
+ruth	1:12	242	7	15	{τέξομαι}	1:12	22	τέξομαι	s	substitution		τεξω		ok
 ruth	1:13	242	8	1	προσδεξεσθε	1:13	3	προσδέξεσθε	a	substitution		προσδεξησθε		ok
 ruth	1:13	242	8	1	προσδεξεσθε	1:13	3	προσδέξεσθε	h	substitution		προσδεξησθε		ok
 ruth	1:13	242	8	1	προσδεξεσθε	1:13	3	προσδέξεσθε	k	substitution		προσδεξησθε		ok
@@ -2403,86 +2403,86 @@ ruth	2:9	244	10	1	οι	2:9	1	οἱ	b₂	addition	pr	και		ok
 ruth	2:9	244	10	2	εις τον αγρον	2:9	4-6	εἰς τὸν ἀγρὸν	c	substitution		εν τω αγρω		ok
 ruth	2:9	244	10	2	εις τον αγρον	2:9	4-6	εἰς τὸν ἀγρὸν	a₂	addition	+	σου		ok
 ruth	2:9	244	10	3	εαν	2:9	8	ἐὰν	r	omission	om	εαν		ok
-ruth	2:9	245	1	1	ιδου	2:9	14	ἰδοὺ	M	substitution		ουχι		ok
-ruth	2:9	245	1	1	ιδου	2:9	14	ἰδοὺ	N	substitution		ουχι		ok
-ruth	2:9	245	1	1	ιδου	2:9	14	ἰδοὺ	h*	substitution		ουχι		ok
-ruth	2:9	245	1	1	ιδου	2:9	14	ἰδοὺ	i*	substitution		ουχι		ok
-ruth	2:9	245	1	1	ιδου	2:9	14	ἰδοὺ	r	substitution		ουχι		ok
-ruth	2:9	245	1	1	ιδου	2:9	14	ἰδοὺ	b₂	substitution		ουχι		ok
-ruth	2:9	245	1	1	ιδου	2:9	14	ἰδοὺ	k	addition	+	δη		ok
-ruth	2:9	245	1	1	ιδου	2:9	14	ἰδοὺ	m	addition	+	δη		ok
-ruth	2:9	245	1	2	τοις παιδαριοις	2:9	16-17	τοῖς παιδαρίοις	f	substitution		τους παιδας		ok
-ruth	2:9	245	1	3	{ἅψασθαί}	2:9	20	ἅψασθαί	fᵃ	substitution		αψεσθαι		ok
-ruth	2:9	245	1	3	{ἅψασθαί}	2:9	20	ἅψασθαί	o	substitution		αψεσθαι		ok
-ruth	2:9	245	1	4	σου 2°	2:9	21	σου·	c	substitution		σε		ok
-ruth	2:9	245	1	4	σου 2°	2:9	21	σου·	p	substitution		σε		ok
-ruth	2:9	245	1	4	σου 2°	2:9	21	σου·	v	substitution		σε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	a	substitution		οτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	b	substitution		οτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	d	substitution		οτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	e	substitution		οτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	f	substitution		οτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	j	substitution		οτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	l	substitution		οτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	q	substitution		οτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	w	substitution		οτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	M	substitution		οποτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	N	substitution		οποτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	h	substitution		οποτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	i	substitution		οποτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	k	substitution		οποτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	m	substitution		οποτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	p	substitution		οποτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	r	substitution		οποτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	t	substitution		οποτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	u	substitution		οποτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	v	substitution		οποτε		ok
-ruth	2:9	245	1	5	ο τι	2:9	23-24	ὅ τι	b₂	substitution		οποτε		ok
-ruth	2:9	245	1	6	{διψήσεις}	2:9	25	διψήσεις,	a	substitution		διψησης		ok
-ruth	2:9	245	1	6	{διψήσεις}	2:9	25	διψήσεις,	k	substitution		διψησης		ok
-ruth	2:9	245	1	6	{διψήσεις}	2:9	25	διψήσεις,	p	substitution		διψησης		ok
-ruth	2:9	245	1	6	{διψήσεις}	2:9	25	διψήσεις,	r	substitution		διψησης		ok
-ruth	2:9	245	1	7	και 3°	2:9	26	καὶ	a	omission	om	και		ok
-ruth	2:9	245	1	7	και 3°	2:9	26	καὶ	b′	omission	om	και		ok
-ruth	2:9	245	1	7	και 3°	2:9	26	καὶ	k	omission	om	και		ok
-ruth	2:9	245	1	7	και 3°	2:9	26	καὶ	p	omission	om	και		ok
-ruth	2:9	245	1	8	πορευθηση	2:9	27	πορευθήσῃ	N	substitution		πορευθης		ok
-ruth	2:9	245	1	8	πορευθηση	2:9	27	πορευθήσῃ	b	substitution		πορευση		ok
-ruth	2:9	245	1	8	πορευθηση	2:9	27	πορευθήσῃ	h	substitution		πορευση		ok
-ruth	2:9	245	1	8	πορευθηση	2:9	27	πορευθήσῃ	a₂	substitution		πορευση		ok
-ruth	2:9	245	1	8	πορευθηση	2:9	27	πορευθήσῃ	b₂	substitution		πορευση		ok
-ruth	2:9	245	1	9	πιεσαι	2:9	32	πίεσαι	w	substitution		πιης		ok
-ruth	2:9	245	1	9	πιεσαι	2:9	32	πίεσαι	e₂	substitution		πιης		ok
-ruth	2:9	245	1	9	πιεσαι	2:9	32	πίεσαι	l	substitution		πιη		ok
-ruth	2:9	245	1	9	πιεσαι	2:9	32	πίεσαι	g	substitution		πιει	(ει ex corr)	ok
-ruth	2:9	245	1	9	πιεσαι	2:9	32	πίεσαι	n	substitution		ποιεις		ok
-ruth	2:9	245	1	9	πιεσαι	2:9	32	πίεσαι	o	substitution		ποιης		ok
-ruth	2:9	245	1	10	αν υδρευωνται	2:9	34-35	ἂν ὑδρεύωνται	a	substitution		υδρευονται		ok
-ruth	2:9	245	1	11	αν	2:9	34	ἂν	d	substitution		εαν		ok
-ruth	2:9	245	1	11	αν	2:9	34	ἂν	e	substitution		εαν		ok
-ruth	2:9	245	1	11	αν	2:9	34	ἂν	f	substitution		εαν		ok
-ruth	2:9	245	1	11	αν	2:9	34	ἂν	j	substitution		εαν		ok
-ruth	2:9	245	1	11	αν	2:9	34	ἂν	q	substitution		εαν		ok
-ruth	2:9	245	1	11	αν	2:9	34	ἂν	s	substitution		εαν		ok
-ruth	2:9	245	1	12	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	M	substitution		υδρευσωνται		ok
-ruth	2:9	245	1	12	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	N	substitution		υδρευσωνται		ok
-ruth	2:9	245	1	12	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	h	substitution		υδρευσωνται		ok
-ruth	2:9	245	1	12	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	i	substitution		υδρευσωνται		ok
-ruth	2:9	245	1	12	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	p	substitution		υδρευσωνται		ok
-ruth	2:9	245	1	12	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	r	substitution		υδρευσωνται		ok
-ruth	2:9	245	1	12	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	t	substitution		υδρευσωνται		ok
-ruth	2:9	245	1	12	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	v	substitution		υδρευσωνται		ok
-ruth	2:9	245	1	12	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	a₂	substitution		υδρευσωνται		ok
-ruth	2:9	245	1	12	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	b₂	substitution		υδρευσωνται		ok
-ruth	2:9	245	1	13	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	g	substitution		οι παιδες μου	(σου)	ok
-ruth	2:9	245	1	13	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	l	substitution		οι παιδες μου	(σου)	ok
-ruth	2:9	245	1	13	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	n	substitution		οι παιδες μου	(σου)	ok
-ruth	2:9	245	1	13	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	o	substitution		οι παιδες μου	(σου)	ok
-ruth	2:9	245	1	13	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	w	substitution		οι παιδες μου	(σου)	ok
-ruth	2:9	245	1	13	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	e₂	substitution		οι παιδες μου	(σου)	ok
-ruth	2:9	245	1	13	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	p	addition	+	μου		ok
-ruth	2:9	245	1	13	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	t	addition	+	μου		ok
-ruth	2:9	245	1	13	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	v	addition	+	μου		ok
+ruth	2:9	244	10	4	ιδου	2:9	14	ἰδοὺ	M	substitution		ουχι		ok
+ruth	2:9	244	10	4	ιδου	2:9	14	ἰδοὺ	N	substitution		ουχι		ok
+ruth	2:9	244	10	4	ιδου	2:9	14	ἰδοὺ	h*	substitution		ουχι		ok
+ruth	2:9	244	10	4	ιδου	2:9	14	ἰδοὺ	i*	substitution		ουχι		ok
+ruth	2:9	244	10	4	ιδου	2:9	14	ἰδοὺ	r	substitution		ουχι		ok
+ruth	2:9	244	10	4	ιδου	2:9	14	ἰδοὺ	b₂	substitution		ουχι		ok
+ruth	2:9	244	10	4	ιδου	2:9	14	ἰδοὺ	k	addition	+	δη		ok
+ruth	2:9	244	10	4	ιδου	2:9	14	ἰδοὺ	m	addition	+	δη		ok
+ruth	2:9	245	1	1	τοις παιδαριοις	2:9	16-17	τοῖς παιδαρίοις	f	substitution		τους παιδας		ok
+ruth	2:9	245	1	2	{ἅψασθαί}	2:9	20	ἅψασθαί	fᵃ	substitution		αψεσθαι		ok
+ruth	2:9	245	1	2	{ἅψασθαί}	2:9	20	ἅψασθαί	o	substitution		αψεσθαι		ok
+ruth	2:9	245	1	3	σου 2°	2:9	21	σου·	c	substitution		σε		ok
+ruth	2:9	245	1	3	σου 2°	2:9	21	σου·	p	substitution		σε		ok
+ruth	2:9	245	1	3	σου 2°	2:9	21	σου·	v	substitution		σε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	a	substitution		οτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	b	substitution		οτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	d	substitution		οτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	e	substitution		οτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	f	substitution		οτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	j	substitution		οτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	l	substitution		οτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	q	substitution		οτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	w	substitution		οτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	M	substitution		οποτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	N	substitution		οποτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	h	substitution		οποτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	i	substitution		οποτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	k	substitution		οποτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	m	substitution		οποτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	p	substitution		οποτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	r	substitution		οποτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	t	substitution		οποτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	u	substitution		οποτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	v	substitution		οποτε		ok
+ruth	2:9	245	1	4	ο τι	2:9	23-24	ὅ τι	b₂	substitution		οποτε		ok
+ruth	2:9	245	1	5	{διψήσεις}	2:9	25	διψήσεις,	a	substitution		διψησης		ok
+ruth	2:9	245	1	5	{διψήσεις}	2:9	25	διψήσεις,	k	substitution		διψησης		ok
+ruth	2:9	245	1	5	{διψήσεις}	2:9	25	διψήσεις,	p	substitution		διψησης		ok
+ruth	2:9	245	1	5	{διψήσεις}	2:9	25	διψήσεις,	r	substitution		διψησης		ok
+ruth	2:9	245	1	6	και 3°	2:9	26	καὶ	a	omission	om	και		ok
+ruth	2:9	245	1	6	και 3°	2:9	26	καὶ	b′	omission	om	και		ok
+ruth	2:9	245	1	6	και 3°	2:9	26	καὶ	k	omission	om	και		ok
+ruth	2:9	245	1	6	και 3°	2:9	26	καὶ	p	omission	om	και		ok
+ruth	2:9	245	1	7	πορευθηση	2:9	27	πορευθήσῃ	N	substitution		πορευθης		ok
+ruth	2:9	245	1	7	πορευθηση	2:9	27	πορευθήσῃ	b	substitution		πορευση		ok
+ruth	2:9	245	1	7	πορευθηση	2:9	27	πορευθήσῃ	h	substitution		πορευση		ok
+ruth	2:9	245	1	7	πορευθηση	2:9	27	πορευθήσῃ	a₂	substitution		πορευση		ok
+ruth	2:9	245	1	7	πορευθηση	2:9	27	πορευθήσῃ	b₂	substitution		πορευση		ok
+ruth	2:9	245	1	8	πιεσαι	2:9	32	πίεσαι	w	substitution		πιης		ok
+ruth	2:9	245	1	8	πιεσαι	2:9	32	πίεσαι	e₂	substitution		πιης		ok
+ruth	2:9	245	1	8	πιεσαι	2:9	32	πίεσαι	l	substitution		πιη		ok
+ruth	2:9	245	1	8	πιεσαι	2:9	32	πίεσαι	g	substitution		πιει	(ει ex corr)	ok
+ruth	2:9	245	1	8	πιεσαι	2:9	32	πίεσαι	n	substitution		ποιεις		ok
+ruth	2:9	245	1	8	πιεσαι	2:9	32	πίεσαι	o	substitution		ποιης		ok
+ruth	2:9	245	1	9	αν υδρευωνται	2:9	34-35	ἂν ὑδρεύωνται	a	substitution		υδρευονται		ok
+ruth	2:9	245	1	10	αν	2:9	34	ἂν	d	substitution		εαν		ok
+ruth	2:9	245	1	10	αν	2:9	34	ἂν	e	substitution		εαν		ok
+ruth	2:9	245	1	10	αν	2:9	34	ἂν	f	substitution		εαν		ok
+ruth	2:9	245	1	10	αν	2:9	34	ἂν	j	substitution		εαν		ok
+ruth	2:9	245	1	10	αν	2:9	34	ἂν	q	substitution		εαν		ok
+ruth	2:9	245	1	10	αν	2:9	34	ἂν	s	substitution		εαν		ok
+ruth	2:9	245	1	11	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	M	substitution		υδρευσωνται		ok
+ruth	2:9	245	1	11	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	N	substitution		υδρευσωνται		ok
+ruth	2:9	245	1	11	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	h	substitution		υδρευσωνται		ok
+ruth	2:9	245	1	11	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	i	substitution		υδρευσωνται		ok
+ruth	2:9	245	1	11	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	p	substitution		υδρευσωνται		ok
+ruth	2:9	245	1	11	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	r	substitution		υδρευσωνται		ok
+ruth	2:9	245	1	11	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	t	substitution		υδρευσωνται		ok
+ruth	2:9	245	1	11	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	v	substitution		υδρευσωνται		ok
+ruth	2:9	245	1	11	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	a₂	substitution		υδρευσωνται		ok
+ruth	2:9	245	1	11	{ὑδρεύωνται}	2:9	35	ὑδρεύωνται	b₂	substitution		υδρευσωνται		ok
+ruth	2:9	245	1	12	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	g	substitution		οι παιδες μου	(σου)	ok
+ruth	2:9	245	1	12	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	l	substitution		οι παιδες μου	(σου)	ok
+ruth	2:9	245	1	12	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	n	substitution		οι παιδες μου	(σου)	ok
+ruth	2:9	245	1	12	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	o	substitution		οι παιδες μου	(σου)	ok
+ruth	2:9	245	1	12	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	w	substitution		οι παιδες μου	(σου)	ok
+ruth	2:9	245	1	12	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	e₂	substitution		οι παιδες μου	(σου)	ok
+ruth	2:9	245	1	12	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	p	addition	+	μου		ok
+ruth	2:9	245	1	12	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	t	addition	+	μου		ok
+ruth	2:9	245	1	12	τα παιδαρια	2:9	36-37	τὰ παιδάρια.	v	addition	+	μου		ok
 ruth	2:10	245	2	1	επεσεν	2:10	2	ἔπεσεν	g	addition	+	ρουθ		ok
 ruth	2:10	245	2	1	επεσεν	2:10	2	ἔπεσεν	l	addition	+	ρουθ		ok
 ruth	2:10	245	2	1	επεσεν	2:10	2	ἔπεσεν	n	addition	+	ρουθ		ok
@@ -2871,7 +2871,7 @@ ruth	2:16	245	8	1	και 1° — αυτη 1°	2:16	1-4	καὶ βαστάζον�
 ruth	2:16	245	8	1	και 1° — αυτη 1°	2:16	1-4	καὶ βαστάζοντες βαστάξατε αὐτῇ,	x	omission	om	και — αυτη		ok
 ruth	2:16	245	8	2	βασταζοντες	2:16	2	βαστάζοντες	n	substitution		βασταζοντα		ok
 ruth	2:16	245	8	2	βασταζοντες	2:16	2	βαστάζοντες	h	substitution		βαστασοντες		ok
-ruth	2:16	245	8	2	βασταζοντες	2:16	2	βαστάζοντες	241	agrees		βασταζοντες	⟨HP⟩	ok
+ruth	2:16	245	8	2	βασταζοντες	2:16	2	βαστάζοντες	241	substitution		βασταξοντες	⟨HP⟩	ok
 ruth	2:16	245	8	2	βασταζοντες	2:16	2	βαστάζοντες	u	substitution		βασταξαντες		ok
 ruth	2:16	245	8	3	βασταξατε	2:16	3	βαστάξατε	t	substitution		βασταξετε		ok
 ruth	2:16	245	8	3	βασταξατε	2:16	3	βαστάξατε	v	substitution		βασταξετε		ok
@@ -2916,57 +2916,57 @@ ruth	2:16	245	8	7	παραβαλλοντες	2:16	7	παραβάλλοντες	h
 ruth	2:16	245	8	7	παραβαλλοντες	2:16	7	παραβάλλοντες	p	substitution		παρεμβαλλοντες		ok
 ruth	2:16	245	8	7	παραβαλλοντες	2:16	7	παραβάλλοντες	t	substitution		παρεμβαλλοντες		ok
 ruth	2:16	245	8	7	παραβαλλοντες	2:16	7	παραβάλλοντες	v	substitution		παρεμβαλλοντες		ok
-ruth	2:16	246	1	1	παραβαλλοντες	2:16	7	παραβάλλοντες	q	substitution		παραλαβοντες		ok
-ruth	2:16	246	1	1	παραβαλλοντες	2:16	7	παραβάλλοντες	N	omission	om			ok
-ruth	2:16	246	1	1	παραβαλλοντες	2:16	7	παραβάλλοντες	s	omission	om			ok
-ruth	2:16	246	1	2	παραβαλειτε	2:16	8	παραβαλεῖτε	f	substitution		παραβαλλειτε		ok
-ruth	2:16	246	1	2	παραβαλειτε	2:16	8	παραβαλεῖτε	h	substitution		παρεμβαλειτε		ok
-ruth	2:16	246	1	2	παραβαλειτε	2:16	8	παραβαλεῖτε	p	substitution		παρεμβαλειτε		ok
-ruth	2:16	246	1	2	παραβαλειτε	2:16	8	παραβαλεῖτε	t	substitution		παρεμβαλειτε		ok
-ruth	2:16	246	1	2	παραβαλειτε	2:16	8	παραβαλεῖτε	v	substitution		παρεμβαλειτε		ok
-ruth	2:16	246	1	3	αυτη 2°	2:16	9	αὐτῇ	c	substitution		αυτην		ok
-ruth	2:16	246	1	3	αυτη 2°	2:16	9	αὐτῇ	f	substitution		αυτην		ok
-ruth	2:16	246	1	3	αυτη 2°	2:16	9	αὐτῇ	j	substitution		αυτην		ok
-ruth	2:16	246	1	3	αυτη 2°	2:16	9	αὐτῇ	o	substitution		αυτην		ok
-ruth	2:16	246	1	4	εκ των	2:16	10-11	ἐκ τῶν	70	substitution		εν τω	⟨HP⟩	ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	B	agrees				ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	c	agrees				ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	a₂	agrees				ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	p	addition	pr	και αφησετε αυτην		ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	t	addition	pr	και αφησετε αυτην		ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	v	addition	pr	και αφησετε αυτην		ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	A	substitution		και αφετε		ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	b	substitution		και αφετε αυτην		ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	x	substitution		και αφετε αυτην		ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	a	substitution		και αφετε αυτη		ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	g	substitution		και αφησετε αυτην	(-σητε)	ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	l	substitution		και αφησετε αυτην	(-σητε)	ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	n	substitution		και αφησετε αυτην	(-σητε)	ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	o	substitution		και αφησετε αυτην	(-σητε)	ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	w	substitution		και αφησετε αυτην	(-σητε)	ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	e₂	substitution		και αφησετε αυτην	(-σητε)	ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	M	addition	pr	και αφετε αυτην		ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	N	addition	pr	και αφετε αυτην		ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	rell	addition	pr	και αφετε αυτην		ok
-ruth	2:16	246	1	5	και φαγεται	2:16	13-14	καὶ φάγεται	74	addition	+	και αφησετε αυτη	⟨HP⟩	ok
-ruth	2:16	246	1	6	{συλλέξει}	2:16	16	συλλέξει,	n	substitution		συλλεξη		ok
-ruth	2:16	246	1	6	{συλλέξει}	2:16	16	συλλέξει,	p	substitution		συλλεξη		ok
-ruth	2:16	246	1	7	επιτιμησετε	2:16	19	ἐπιτιμήσετε	A	substitution		επιτιμησεται	(uid)	ok
-ruth	2:16	246	1	7	επιτιμησετε	2:16	19	ἐπιτιμήσετε	M*	substitution		επιτιμησεται	(uid)	ok
-ruth	2:16	246	1	7	επιτιμησετε	2:16	19	ἐπιτιμήσετε	𝑏	substitution		επιτιμησεται	(uid)	ok
-ruth	2:16	246	1	7	επιτιμησετε	2:16	19	ἐπιτιμήσετε	c	substitution		επιτιμησεται	(uid)	ok
-ruth	2:16	246	1	7	επιτιμησετε	2:16	19	ἐπιτιμήσετε	h	substitution		επιτιμησεται	(uid)	ok
-ruth	2:16	246	1	7	επιτιμησετε	2:16	19	ἐπιτιμήσετε	i	substitution		επιτιμησεται	(uid)	ok
-ruth	2:16	246	1	7	επιτιμησετε	2:16	19	ἐπιτιμήσετε	n	substitution		επιτιμησεται	(uid)	ok
-ruth	2:16	246	1	7	επιτιμησετε	2:16	19	ἐπιτιμήσετε	o	substitution		επιτιμησεται	(uid)	ok
-ruth	2:16	246	1	7	επιτιμησετε	2:16	19	ἐπιτιμήσετε	a₂	substitution		επιτιμησεται	(uid)	ok
-ruth	2:16	246	1	7	επιτιμησετε	2:16	19	ἐπιτιμήσετε	b₂	substitution		επιτιμησεται	(uid)	ok
-ruth	2:16	246	1	7	επιτιμησετε	2:16	19	ἐπιτιμήσετε	wᵃ?	substitution		επιτισετε	(uid)	ok
-ruth	2:16	246	1	8	αυτη 3°	2:16	20	αὐτῇ.	b	substitution		αυτην		ok
-ruth	2:16	246	1	8	αυτη 3°	2:16	20	αὐτῇ.	e	substitution		αυτην		ok
-ruth	2:16	246	1	8	αυτη 3°	2:16	20	αὐτῇ.	m	substitution		αυτην		ok
-ruth	2:16	246	1	8	αυτη 3°	2:16	20	αὐτῇ.	q	substitution		αυτην		ok
-ruth	2:16	246	1	8	αυτη 3°	2:16	20	αὐτῇ.	a₂	substitution		αυτην		ok
+ruth	2:16	245	8	7	παραβαλλοντες	2:16	7	παραβάλλοντες	q	substitution		παραλαβοντες		ok
+ruth	2:16	245	8	7	παραβαλλοντες	2:16	7	παραβάλλοντες	N	omission	om			ok
+ruth	2:16	245	8	7	παραβαλλοντες	2:16	7	παραβάλλοντες	s	omission	om			ok
+ruth	2:16	246	1	1	παραβαλειτε	2:16	8	παραβαλεῖτε	f	substitution		παραβαλλειτε		ok
+ruth	2:16	246	1	1	παραβαλειτε	2:16	8	παραβαλεῖτε	h	substitution		παρεμβαλειτε		ok
+ruth	2:16	246	1	1	παραβαλειτε	2:16	8	παραβαλεῖτε	p	substitution		παρεμβαλειτε		ok
+ruth	2:16	246	1	1	παραβαλειτε	2:16	8	παραβαλεῖτε	t	substitution		παρεμβαλειτε		ok
+ruth	2:16	246	1	1	παραβαλειτε	2:16	8	παραβαλεῖτε	v	substitution		παρεμβαλειτε		ok
+ruth	2:16	246	1	2	αυτη 2°	2:16	9	αὐτῇ	c	substitution		αυτην		ok
+ruth	2:16	246	1	2	αυτη 2°	2:16	9	αὐτῇ	f	substitution		αυτην		ok
+ruth	2:16	246	1	2	αυτη 2°	2:16	9	αὐτῇ	j	substitution		αυτην		ok
+ruth	2:16	246	1	2	αυτη 2°	2:16	9	αὐτῇ	o	substitution		αυτην		ok
+ruth	2:16	246	1	3	εκ των	2:16	10-11	ἐκ τῶν	70	substitution		εν τω	⟨HP⟩	ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	B	agrees				ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	c	agrees				ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	a₂	agrees				ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	p	addition	pr	και αφησετε αυτην		ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	t	addition	pr	και αφησετε αυτην		ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	v	addition	pr	και αφησετε αυτην		ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	A	substitution		και αφετε		ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	b	substitution		και αφετε αυτην		ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	x	substitution		και αφετε αυτην		ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	a	substitution		και αφετε αυτη		ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	g	substitution		και αφησετε αυτην	(-σητε)	ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	l	substitution		και αφησετε αυτην	(-σητε)	ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	n	substitution		και αφησετε αυτην	(-σητε)	ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	o	substitution		και αφησετε αυτην	(-σητε)	ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	w	substitution		και αφησετε αυτην	(-σητε)	ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	e₂	substitution		και αφησετε αυτην	(-σητε)	ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	M	addition	pr	και αφετε αυτην		ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	N	addition	pr	και αφετε αυτην		ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	rell	addition	pr	και αφετε αυτην		ok
+ruth	2:16	246	1	4	και φαγεται	2:16	13-14	καὶ φάγεται	74	addition	+	και αφησετε αυτη	⟨HP⟩	ok
+ruth	2:16	246	1	5	{συλλέξει}	2:16	16	συλλέξει,	n	substitution		συλλεξη		ok
+ruth	2:16	246	1	5	{συλλέξει}	2:16	16	συλλέξει,	p	substitution		συλλεξη		ok
+ruth	2:16	246	1	6	επιτιμησετε	2:16	19	ἐπιτιμήσετε	A	substitution		επιτιμησεται	(uid)	ok
+ruth	2:16	246	1	6	επιτιμησετε	2:16	19	ἐπιτιμήσετε	M*	substitution		επιτιμησεται	(uid)	ok
+ruth	2:16	246	1	6	επιτιμησετε	2:16	19	ἐπιτιμήσετε	𝑏	substitution		επιτιμησεται	(uid)	ok
+ruth	2:16	246	1	6	επιτιμησετε	2:16	19	ἐπιτιμήσετε	c	substitution		επιτιμησεται	(uid)	ok
+ruth	2:16	246	1	6	επιτιμησετε	2:16	19	ἐπιτιμήσετε	h	substitution		επιτιμησεται	(uid)	ok
+ruth	2:16	246	1	6	επιτιμησετε	2:16	19	ἐπιτιμήσετε	i	substitution		επιτιμησεται	(uid)	ok
+ruth	2:16	246	1	6	επιτιμησετε	2:16	19	ἐπιτιμήσετε	n	substitution		επιτιμησεται	(uid)	ok
+ruth	2:16	246	1	6	επιτιμησετε	2:16	19	ἐπιτιμήσετε	o	substitution		επιτιμησεται	(uid)	ok
+ruth	2:16	246	1	6	επιτιμησετε	2:16	19	ἐπιτιμήσετε	a₂	substitution		επιτιμησεται	(uid)	ok
+ruth	2:16	246	1	6	επιτιμησετε	2:16	19	ἐπιτιμήσετε	b₂	substitution		επιτιμησεται	(uid)	ok
+ruth	2:16	246	1	6	επιτιμησετε	2:16	19	ἐπιτιμήσετε	wᵃ?	substitution		επιτισετε	(uid)	ok
+ruth	2:16	246	1	7	αυτη 3°	2:16	20	αὐτῇ.	b	substitution		αυτην		ok
+ruth	2:16	246	1	7	αυτη 3°	2:16	20	αὐτῇ.	e	substitution		αυτην		ok
+ruth	2:16	246	1	7	αυτη 3°	2:16	20	αὐτῇ.	m	substitution		αυτην		ok
+ruth	2:16	246	1	7	αυτη 3°	2:16	20	αὐτῇ.	q	substitution		αυτην		ok
+ruth	2:16	246	1	7	αυτη 3°	2:16	20	αὐτῇ.	a₂	substitution		αυτην		ok
 ruth	2:17	246	2	1	συνελεξεν 1°	2:17	2	συνέλεξεν	b	substitution		συλλεξει		ok
 ruth	2:17	246	2	1	συνελεξεν 1°	2:17	2	συνέλεξεν	g	addition	+	ρουθ		ok
 ruth	2:17	246	2	1	συνελεξεν 1°	2:17	2	συνέλεξεν	l	addition	+	ρουθ		ok
@@ -3988,7 +3988,7 @@ ruth	3:10	247	10	1	βοος	3:10	3	Βόος	n	substitution		βοωζ		ok
 ruth	3:10	247	10	1	βοος	3:10	3	Βόος	M	substitution		βοοζ		ok
 ruth	3:10	247	10	1	βοος	3:10	3	Βόος	hᵇ?	substitution		βοοζ		ok
 ruth	3:10	247	10	1	βοος	3:10	3	Βόος	rell	substitution		βοοζ		ok
-ruth	3:10	247	10	2	συ	3:10	5	σὺ	b	substitution		σοι		ok
+ruth	3:10	247	10	2	συ	3:10	5	σὺ	𝑏	substitution		σοι		ok
 ruth	3:10	247	10	2	συ	3:10	5	σὺ	e₂	substitution		σοι		ok
 ruth	3:10	247	10	2	συ	3:10	5	σὺ	h	omission	om			ok
 ruth	3:10	247	10	3	τω	3:10	6	τῷ	a₂	substitution		εν		ok
@@ -4157,7 +4157,7 @@ ruth	3:11	248	2	5	φυλη	3:11	15	φυλὴ	h*	substitution		συναγωγη		
 ruth	3:11	248	2	6	μου	3:11	17	μου	a	omission	om	μου		ok
 ruth	3:11	248	2	7	γυνη	3:11	19	γυνὴ	N	addition	pr	η		ok
 ruth	3:11	248	2	7	γυνη	3:11	19	γυνὴ	n	addition	+	γαρ		ok
-ruth	3:11	248	2	8	ει	3:11	21	εἶ	b′	substitution		εν		ok
+ruth	3:11	248	2	8	ει	3:11	21	εἶ	b′	substitution		ευ		ok
 ruth	3:12	248	3	1	οτι	3:12	2	ὅτι	M	substitution		νυν ο		ok
 ruth	3:12	248	3	1	οτι	3:12	2	ὅτι	N	substitution		νυν ο		ok
 ruth	3:12	248	3	1	οτι	3:12	2	ὅτι	h*	substitution		νυν ο		ok
@@ -4613,78 +4613,78 @@ ruth	4:1	248	11	7	αγχιστευτης	4:1	13	ἀγχιστευτὴς	e₂	su
 ruth	4:1	248	11	7	αγχιστευτης	4:1	13	ἀγχιστευτὴς	M	substitution		αγχιστευς		ok
 ruth	4:1	248	11	7	αγχιστευτης	4:1	13	ἀγχιστευτὴς	N	substitution		αγχιστευς		ok
 ruth	4:1	248	11	7	αγχιστευτης	4:1	13	ἀγχιστευτὴς	rell	substitution		αγχιστευς		ok
-ruth	4:1	249	1	1	παρεπορευετο	4:1	14	παρεπορεύετο	f	substitution		παρεπορευοντο		ok
-ruth	4:1	249	1	1	παρεπορευετο	4:1	14	παρεπορεύετο	n	substitution		παρεγενετο		ok
-ruth	4:1	249	1	1	παρεπορευετο	4:1	14	παρεπορεύετο	u	substitution		παρεγενετο		ok
-ruth	4:1	249	1	2	ον	4:1	15	ὃν	y	substitution		ως		ok
-ruth	4:1	249	1	3	ειπεν 1°	4:1	16	εἶπεν	g	substitution		ειδεν		ok
-ruth	4:1	249	1	3	ειπεν 1°	4:1	16	εἶπεν	n	substitution		ειδεν		ok
-ruth	4:1	249	1	3	ειπεν 1°	4:1	16	εἶπεν	b₂	substitution		ελεγεν		ok
-ruth	4:1	249	1	3	ειπεν 1°	4:1	16	εἶπεν	h	substitution		ελαλησεν		ok
-ruth	4:1	249	1	3	ειπεν 1°	4:1	16	εἶπεν	i	substitution		ελαλησεν		ok
-ruth	4:1	249	1	3	ειπεν 1°	4:1	16	εἶπεν	k	substitution		ελαλησεν		ok
-ruth	4:1	249	1	3	ειπεν 1°	4:1	16	εἶπεν	m	substitution		ελαλησεν		ok
-ruth	4:1	249	1	3	ειπεν 1°	4:1	16	εἶπεν	q	substitution		ελαλησεν		ok
-ruth	4:1	249	1	3	ειπεν 1°	4:1	16	εἶπεν	r	substitution		ελαλησεν		ok
-ruth	4:1	249	1	3	ειπεν 1°	4:1	16	εἶπεν	u	substitution		ελαλησεν		ok
-ruth	4:1	249	1	4	βοος 2°	4:1	17	Βόος.	B	agrees				ok
-ruth	4:1	249	1	4	βοος 2°	4:1	17	Βόος.	A	agrees				ok
-ruth	4:1	249	1	4	βοος 2°	4:1	17	Βόος.	N	agrees				ok
-ruth	4:1	249	1	4	βοος 2°	4:1	17	Βόος.	c	agrees				ok
-ruth	4:1	249	1	4	βοος 2°	4:1	17	Βόος.	h*	agrees				ok
-ruth	4:1	249	1	4	βοος 2°	4:1	17	Βόος.	k*	agrees				ok
-ruth	4:1	249	1	4	βοος 2°	4:1	17	Βόος.	m	agrees				ok
-ruth	4:1	249	1	4	βοος 2°	4:1	17	Βόος.	u	agrees				ok
-ruth	4:1	249	1	4	βοος 2°	4:1	17	Βόος.	y	agrees				ok
-ruth	4:1	249	1	4	βοος 2°	4:1	17	Βόος.	n	substitution		βοωζ		ok
-ruth	4:1	249	1	4	βοος 2°	4:1	17	Βόος.	M	substitution		βοοζ		ok
-ruth	4:1	249	1	4	βοος 2°	4:1	17	Βόος.	hᵇ?	substitution		βοοζ		ok
-ruth	4:1	249	1	4	βοος 2°	4:1	17	Βόος.	kᵃ	substitution		βοοζ		ok
-ruth	4:1	249	1	4	βοος 2°	4:1	17	Βόος.	rell	substitution		βοοζ		ok
-ruth	4:1	249	1	5	ειπεν 2°	4:1	19	εἶπεν	n	substitution		ει		ok
-ruth	4:1	249	1	6	προς αυτον βοος	4:1	20-22	πρὸς αὐτὸν Βόος	p	substitution		βοοζ προς αυτον		ok
-ruth	4:1	249	1	6	προς αυτον βοος	4:1	20-22	πρὸς αὐτὸν Βόος	t	substitution		βοοζ προς αυτον		ok
-ruth	4:1	249	1	6	προς αυτον βοος	4:1	20-22	πρὸς αὐτὸν Βόος	v	substitution		βοοζ προς αυτον		ok
-ruth	4:1	249	1	7	βοος 3°	4:1	22	Βόος	B	agrees				ok
-ruth	4:1	249	1	7	βοος 3°	4:1	22	Βόος	A	agrees				ok
-ruth	4:1	249	1	7	βοος 3°	4:1	22	Βόος	N	agrees				ok
-ruth	4:1	249	1	7	βοος 3°	4:1	22	Βόος	c	agrees				ok
-ruth	4:1	249	1	7	βοος 3°	4:1	22	Βόος	h*	agrees				ok
-ruth	4:1	249	1	7	βοος 3°	4:1	22	Βόος	k*	agrees				ok
-ruth	4:1	249	1	7	βοος 3°	4:1	22	Βόος	m	agrees				ok
-ruth	4:1	249	1	7	βοος 3°	4:1	22	Βόος	u	agrees				ok
-ruth	4:1	249	1	7	βοος 3°	4:1	22	Βόος	y	agrees				ok
-ruth	4:1	249	1	7	βοος 3°	4:1	22	Βόος	n	substitution		βοωζ		ok
-ruth	4:1	249	1	7	βοος 3°	4:1	22	Βόος	M	substitution		βοοζ		ok
-ruth	4:1	249	1	7	βοος 3°	4:1	22	Βόος	hᵇ?	substitution		βοοζ		ok
-ruth	4:1	249	1	7	βοος 3°	4:1	22	Βόος	kᵃ	substitution		βοοζ		ok
-ruth	4:1	249	1	7	βοος 3°	4:1	22	Βόος	rell	substitution		βοοζ		ok
-ruth	4:1	249	1	8	εκκλινας	4:1	23	Ἐκκλίνας	m	substitution		εκκλινον		ok
-ruth	4:1	249	1	8	εκκλινας	4:1	23	Ἐκκλίνας	n	substitution		εγκλινας δη		ok
-ruth	4:1	249	1	8	εκκλινας	4:1	23	Ἐκκλίνας	g	addition	+	δη		ok
-ruth	4:1	249	1	8	εκκλινας	4:1	23	Ἐκκλίνας	l	addition	+	δη		ok
-ruth	4:1	249	1	8	εκκλινας	4:1	23	Ἐκκλίνας	o	addition	+	δη		ok
-ruth	4:1	249	1	8	εκκλινας	4:1	23	Ἐκκλίνας	p	addition	+	δη		ok
-ruth	4:1	249	1	8	εκκλινας	4:1	23	Ἐκκλίνας	t	addition	+	δη		ok
-ruth	4:1	249	1	8	εκκλινας	4:1	23	Ἐκκλίνας	v	addition	+	δη		ok
-ruth	4:1	249	1	8	εκκλινας	4:1	23	Ἐκκλίνας	e₂	addition	+	δη		ok
-ruth	4:1	249	1	9	{ὧδε}	4:1	25	ὧδε,	n	substitution		οδε		ok
-ruth	4:1	249	1	10	κρυφιε και	4:1	26-27	κρύφιε· καὶ	30	substitution		ο δινα κρυφη	⟨HP⟩	ok
-ruth	4:1	249	1	11	κρυφιε	4:1	26	κρύφιε·	i	addition	pr	οδε τις		ok
-ruth	4:1	249	1	11	κρυφιε	4:1	26	κρύφιε·	q	addition	pr	οδε τις		ok
-ruth	4:1	249	1	11	κρυφιε	4:1	26	κρύφιε·	m	addition	pr	ο δεινα		ok
-ruth	4:1	249	1	11	κρυφιε	4:1	26	κρύφιε·	u	addition	pr	ο δεινα		ok
-ruth	4:1	249	1	11	κρυφιε	4:1	26	κρύφιε·	A	substitution		κρυφη		ok
-ruth	4:1	249	1	11	κρυφιε	4:1	26	κρύφιε·	aᵇ	substitution		κρυφη		ok
-ruth	4:1	249	1	11	κρυφιε	4:1	26	κρύφιε·	y	substitution		κρυφη		ok
-ruth	4:1	249	1	11	κρυφιε	4:1	26	κρύφιε·	M	substitution		ο δεινα	(mg)	ok
-ruth	4:1	249	1	11	κρυφιε	4:1	26	κρύφιε·	k	substitution		ο δεινα	(mg)	ok
-ruth	4:1	249	1	11	κρυφιε	4:1	26	κρύφιε·	g	addition	+	τις ει συ κρυφιε		ok
-ruth	4:1	249	1	11	κρυφιε	4:1	26	κρύφιε·	p	addition	+	ο δε ειπεν τις ει συ κρυφιε		ok
-ruth	4:1	249	1	11	κρυφιε	4:1	26	κρύφιε·	t	addition	+	ο δε ειπεν τις ει συ κρυφιε		ok
-ruth	4:1	249	1	11	κρυφιε	4:1	26	κρύφιε·	v	addition	+	ο δε ειπεν τις ει συ κρυφιε		ok
-ruth	4:1	249	1	11	κρυφιε	4:1	26	κρύφιε·	e₂	addition	+	ο δε ειπεν τις ει συ κρυφιε		ok
-ruth	4:1	249	1	12	εκαθισεν 2°	4:1	30	ἐκάθισεν.	c	substitution		εκαθησαν		ok
+ruth	4:1	248	11	8	παρεπορευετο	4:1	14	παρεπορεύετο	f	substitution		παρεπορευοντο		ok
+ruth	4:1	248	11	8	παρεπορευετο	4:1	14	παρεπορεύετο	n	substitution		παρεγενετο		ok
+ruth	4:1	248	11	8	παρεπορευετο	4:1	14	παρεπορεύετο	u	substitution		παρεγενετο		ok
+ruth	4:1	249	1	1	ον	4:1	15	ὃν	y	substitution		ως		ok
+ruth	4:1	249	1	2	ειπεν 1°	4:1	16	εἶπεν	g	substitution		ειδεν		ok
+ruth	4:1	249	1	2	ειπεν 1°	4:1	16	εἶπεν	n	substitution		ειδεν		ok
+ruth	4:1	249	1	2	ειπεν 1°	4:1	16	εἶπεν	b₂	substitution		ελεγεν		ok
+ruth	4:1	249	1	2	ειπεν 1°	4:1	16	εἶπεν	h	substitution		ελαλησεν		ok
+ruth	4:1	249	1	2	ειπεν 1°	4:1	16	εἶπεν	i	substitution		ελαλησεν		ok
+ruth	4:1	249	1	2	ειπεν 1°	4:1	16	εἶπεν	k	substitution		ελαλησεν		ok
+ruth	4:1	249	1	2	ειπεν 1°	4:1	16	εἶπεν	m	substitution		ελαλησεν		ok
+ruth	4:1	249	1	2	ειπεν 1°	4:1	16	εἶπεν	q	substitution		ελαλησεν		ok
+ruth	4:1	249	1	2	ειπεν 1°	4:1	16	εἶπεν	r	substitution		ελαλησεν		ok
+ruth	4:1	249	1	2	ειπεν 1°	4:1	16	εἶπεν	u	substitution		ελαλησεν		ok
+ruth	4:1	249	1	3	βοος 2°	4:1	17	Βόος.	B	agrees				ok
+ruth	4:1	249	1	3	βοος 2°	4:1	17	Βόος.	A	agrees				ok
+ruth	4:1	249	1	3	βοος 2°	4:1	17	Βόος.	N	agrees				ok
+ruth	4:1	249	1	3	βοος 2°	4:1	17	Βόος.	c	agrees				ok
+ruth	4:1	249	1	3	βοος 2°	4:1	17	Βόος.	h*	agrees				ok
+ruth	4:1	249	1	3	βοος 2°	4:1	17	Βόος.	k*	agrees				ok
+ruth	4:1	249	1	3	βοος 2°	4:1	17	Βόος.	m	agrees				ok
+ruth	4:1	249	1	3	βοος 2°	4:1	17	Βόος.	u	agrees				ok
+ruth	4:1	249	1	3	βοος 2°	4:1	17	Βόος.	y	agrees				ok
+ruth	4:1	249	1	3	βοος 2°	4:1	17	Βόος.	n	substitution		βοωζ		ok
+ruth	4:1	249	1	3	βοος 2°	4:1	17	Βόος.	M	substitution		βοοζ		ok
+ruth	4:1	249	1	3	βοος 2°	4:1	17	Βόος.	hᵇ?	substitution		βοοζ		ok
+ruth	4:1	249	1	3	βοος 2°	4:1	17	Βόος.	kᵃ	substitution		βοοζ		ok
+ruth	4:1	249	1	3	βοος 2°	4:1	17	Βόος.	rell	substitution		βοοζ		ok
+ruth	4:1	249	1	4	ειπεν 2°	4:1	19	εἶπεν	n	substitution		ει		ok
+ruth	4:1	249	1	5	προς αυτον βοος	4:1	20-22	πρὸς αὐτὸν Βόος	p	substitution		βοοζ προς αυτον		ok
+ruth	4:1	249	1	5	προς αυτον βοος	4:1	20-22	πρὸς αὐτὸν Βόος	t	substitution		βοοζ προς αυτον		ok
+ruth	4:1	249	1	5	προς αυτον βοος	4:1	20-22	πρὸς αὐτὸν Βόος	v	substitution		βοοζ προς αυτον		ok
+ruth	4:1	249	1	6	βοος 3°	4:1	22	Βόος	B	agrees				ok
+ruth	4:1	249	1	6	βοος 3°	4:1	22	Βόος	A	agrees				ok
+ruth	4:1	249	1	6	βοος 3°	4:1	22	Βόος	N	agrees				ok
+ruth	4:1	249	1	6	βοος 3°	4:1	22	Βόος	c	agrees				ok
+ruth	4:1	249	1	6	βοος 3°	4:1	22	Βόος	h*	agrees				ok
+ruth	4:1	249	1	6	βοος 3°	4:1	22	Βόος	k*	agrees				ok
+ruth	4:1	249	1	6	βοος 3°	4:1	22	Βόος	m	agrees				ok
+ruth	4:1	249	1	6	βοος 3°	4:1	22	Βόος	u	agrees				ok
+ruth	4:1	249	1	6	βοος 3°	4:1	22	Βόος	y	agrees				ok
+ruth	4:1	249	1	6	βοος 3°	4:1	22	Βόος	n	substitution		βοωζ		ok
+ruth	4:1	249	1	6	βοος 3°	4:1	22	Βόος	M	substitution		βοοζ		ok
+ruth	4:1	249	1	6	βοος 3°	4:1	22	Βόος	hᵇ?	substitution		βοοζ		ok
+ruth	4:1	249	1	6	βοος 3°	4:1	22	Βόος	kᵃ	substitution		βοοζ		ok
+ruth	4:1	249	1	6	βοος 3°	4:1	22	Βόος	rell	substitution		βοοζ		ok
+ruth	4:1	249	1	7	εκκλινας	4:1	23	Ἐκκλίνας	m	substitution		εκκλινον		ok
+ruth	4:1	249	1	7	εκκλινας	4:1	23	Ἐκκλίνας	n	substitution		εγκλινας δη		ok
+ruth	4:1	249	1	7	εκκλινας	4:1	23	Ἐκκλίνας	g	addition	+	δη		ok
+ruth	4:1	249	1	7	εκκλινας	4:1	23	Ἐκκλίνας	l	addition	+	δη		ok
+ruth	4:1	249	1	7	εκκλινας	4:1	23	Ἐκκλίνας	o	addition	+	δη		ok
+ruth	4:1	249	1	7	εκκλινας	4:1	23	Ἐκκλίνας	p	addition	+	δη		ok
+ruth	4:1	249	1	7	εκκλινας	4:1	23	Ἐκκλίνας	t	addition	+	δη		ok
+ruth	4:1	249	1	7	εκκλινας	4:1	23	Ἐκκλίνας	v	addition	+	δη		ok
+ruth	4:1	249	1	7	εκκλινας	4:1	23	Ἐκκλίνας	e₂	addition	+	δη		ok
+ruth	4:1	249	1	8	{ὧδε}	4:1	25	ὧδε,	n	substitution		οδε		ok
+ruth	4:1	249	1	9	κρυφιε και	4:1	26-27	κρύφιε· καὶ	30	substitution		ο δινα κρυφη	⟨HP⟩	ok
+ruth	4:1	249	1	10	κρυφιε	4:1	26	κρύφιε·	i	addition	pr	οδε τις		ok
+ruth	4:1	249	1	10	κρυφιε	4:1	26	κρύφιε·	q	addition	pr	οδε τις		ok
+ruth	4:1	249	1	10	κρυφιε	4:1	26	κρύφιε·	m	addition	pr	ο δεινα		ok
+ruth	4:1	249	1	10	κρυφιε	4:1	26	κρύφιε·	u	addition	pr	ο δεινα		ok
+ruth	4:1	249	1	10	κρυφιε	4:1	26	κρύφιε·	A	substitution		κρυφη		ok
+ruth	4:1	249	1	10	κρυφιε	4:1	26	κρύφιε·	aᵇ	substitution		κρυφη		ok
+ruth	4:1	249	1	10	κρυφιε	4:1	26	κρύφιε·	y	substitution		κρυφη		ok
+ruth	4:1	249	1	10	κρυφιε	4:1	26	κρύφιε·	M	substitution		ο δεινα	(mg)	ok
+ruth	4:1	249	1	10	κρυφιε	4:1	26	κρύφιε·	k	substitution		ο δεινα	(mg)	ok
+ruth	4:1	249	1	10	κρυφιε	4:1	26	κρύφιε·	g	addition	+	τις ει συ κρυφιε		ok
+ruth	4:1	249	1	10	κρυφιε	4:1	26	κρύφιε·	p	addition	+	ο δε ειπεν τις ει συ κρυφιε		ok
+ruth	4:1	249	1	10	κρυφιε	4:1	26	κρύφιε·	t	addition	+	ο δε ειπεν τις ει συ κρυφιε		ok
+ruth	4:1	249	1	10	κρυφιε	4:1	26	κρύφιε·	v	addition	+	ο δε ειπεν τις ει συ κρυφιε		ok
+ruth	4:1	249	1	10	κρυφιε	4:1	26	κρύφιε·	e₂	addition	+	ο δε ειπεν τις ει συ κρυφιε		ok
+ruth	4:1	249	1	11	εκαθισεν 2°	4:1	30	ἐκάθισεν.	c	substitution		εκαθησαν		ok
 ruth	4:2	249	2	1	βοος	4:2	3	Βόος	B	agrees				ok
 ruth	4:2	249	2	1	βοος	4:2	3	Βόος	A	agrees				ok
 ruth	4:2	249	2	1	βοος	4:2	3	Βόος	N	agrees				ok
@@ -5284,6 +5284,7 @@ ruth	4:9	250	2	11	νωεμειν	4:9	30	Νωεμείν·	e₂	substitution		νο
 ruth	4:9	250	2	11	νωεμειν	4:9	30	Νωεμείν·	n	substitution		νοεμμην		ok
 ruth	4:9	250	2	11	νωεμειν	4:9	30	Νωεμείν·	a	substitution		νοεμμει		ok
 ruth	4:9	250	2	11	νωεμειν	4:9	30	Νωεμείν·	b′	substitution		νοεμμει		ok
+ruth	4:9	250	2	11	νωεμειν	4:9	30	Νωεμείν·	f	substitution		νοομειν		ok
 ruth	4:9	250	2	11	νωεμειν	4:9	30	Νωεμείν·	𝑏	substitution		νοομει		ok
 ruth	4:9	250	2	11	νωεμειν	4:9	30	Νωεμείν·	M	substitution		νοομμειν		ok
 ruth	4:9	250	2	11	νωεμειν	4:9	30	Νωεμείν·	N	substitution		νοομμειν		ok
@@ -5917,7 +5918,7 @@ ruth	4:19	251	6	1	εσρων δε	4:19	1-2	Ἑσρὼν δὲ	b′	substitution	
 ruth	4:19	251	6	1	εσρων δε	4:19	1-2	Ἑσρὼν δὲ	w	substitution		και εξρων		ok
 ruth	4:19	251	6	1	εσρων δε	4:19	1-2	Ἑσρὼν δὲ	g	substitution		και εξρωμ		ok
 ruth	4:19	251	6	1	εσρων δε	4:19	1-2	Ἑσρὼν δὲ	k	substitution		και εξρωμ		ok
-ruth	4:19	251	6	1	εσρων δε	4:19	1-2	Ἑσρὼν δὲ	n	substitution		και εσξρωμ		ok
+ruth	4:19	251	6	1	εσρων δε	4:19	1-2	Ἑσρὼν δὲ	n	substitution		και εσζρωμ		ok
 ruth	4:19	251	6	1	εσρων δε	4:19	1-2	Ἑσρὼν δὲ	A	omission	om	δε		ok
 ruth	4:19	251	6	1	εσρων δε	4:19	1-2	Ἑσρὼν δὲ	M	substitution		και εσρωμ		ok
 ruth	4:19	251	6	1	εσρων δε	4:19	1-2	Ἑσρὼν δὲ	N	substitution		και εσρωμ		ok

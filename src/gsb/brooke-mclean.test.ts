@@ -69,6 +69,42 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     ]);
   });
 
+  it("reads Kingdoms' sigla: the second alphabet, italic 𝑖, Latin words and lettered verses", () => {
+    expect(expandWitnesses("(A)MNa-jl-qstv-c₂e₂")).toEqual([
+      ..."AMNabcdefghijlmnopqstvwxyz",
+      "a₂",
+      "b₂",
+      "c₂",
+      "e₂",
+    ]);
+    expect(splitSigla("v-b₂", ["v"])).toEqual(["v", "w", "x", "y", "z", "a₂", "b₂"]);
+    const leaf = parseBmLeaf(
+      [
+        "# p2oldtestamentingr02broouoft leaf 0020 (printed page 206)",
+        "# witnesses ANa-jl-qstv-c₂e₂",
+        "2:35a λαου] pr του fin : om 𝑖x | om και hab mg c₂ | ο ex corr oᵃ | om αυτου Adpqt ⟨74 (om του)⟩ | {θυσίας} θυσια ex",
+        "6:13-7:1 om h | κυριος] θεος y",
+      ].join("\n")
+    );
+    expect(leaf.file.problems).toEqual([]);
+    const [fin, hab, corr, hp, ex] = leaf.file.lines[0].notes;
+    // a reading's last run is sigla even when it spells Latin (`fin`, `ex`)
+    expect(fin.readings.map((r) => r.witnesses)).toEqual([
+      ["f", "i", "n"],
+      ["𝑖", "x"],
+    ]);
+    expect(ex.readings[0].witnesses).toEqual(["e", "x"]);
+    // out-of-order letters (`hab`) and a listed word before the run (`corr`) are Latin
+    expect([hab.readings[0].witnesses, hab.readings[0].marks]).toEqual([["c₂"], ["hab", "mg"]]);
+    expect(corr.readings[0].witnesses).toEqual(["oᵃ"]);
+    expect(hp.readings[0].witnesses).toEqual(["A", "d", "p", "q", "t", "74"]);
+    expect(leaf.file.lines.map((l) => l.ref)).toEqual(["2:35a", "6:13-7:1"]);
+    // a minuscule not extant on the leaf is named
+    expect(
+      parseBmLeaf("# s leaf 1 (printed page 1)\n# witnesses Aa-c\n1:1 om και d").file.problems
+    ).toEqual(["line 1: minuscules not in # witnesses: d"]);
+  });
+
   it("keeps Ruth's rows in step with its leaf files, every leaf without a problem", () => {
     const leaves = readBmLeaves("ruth");
     expect(leaves.map(([n]) => n)).toEqual([241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251]);

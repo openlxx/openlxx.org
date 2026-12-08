@@ -37,23 +37,24 @@ export const BM_SCANS: Readonly<Record<string, string>> = {
 
 /**
  * One siglum as printed: an uncial (a capital), a minuscule (a small
- * letter, italic 𝑏 for one of the two b's, b′ for the other, a subscript ₂
+ * letter, italic 𝑏 for one of the two b's, b′ for the other, italic 𝑖 beside i (3-4 Kingdoms), a subscript ₂
  * for the second alphabet: a₂ b₂ e₂), or a Holmes–Parsons number (cited in
  * ⟨ ⟩ from their edition); then its hand and doubt (`*`, `ᵃ`, `ᵇ`, `?`,
  * `ᵐᵍ`).
  */
-const ONE = String.raw`(?:[A-Z]|Δ[₀-₉]+|[a-z𝑏]₂?′?|[0-9]{1,3})(?:[*?¹²]|\p{Lm})*`;
+const ONE = String.raw`(?:[A-Z][₀-₉]*|Δ[₀-₉]+|[a-z𝑏𝑖]₂?′?|[0-9]{1,3})(?:[*?¹²]|\p{Lm})*`;
 const SIGLA_RX = new RegExp(`^(?:-?${ONE}|\\.(?=[0-9]))+$`, "u");
 /** `rell` (the rest of the leaf's witnesses), `omn` (all), witnesses too. */
 const ALL = new Set(["rell", "omn"]);
 /**
- * The Latin words of the Ruth notes, never sigla, though they are made of
- * siglum letters (`in` is also i and n). (ponytail: only the words Ruth
- * prints; a run of sigla spelling one of them would be misread, so add a
- * new book's words here and check its runs.)
+ * The edition's Latin words that are also runs of sigla in alphabetical
+ * order (`in` is i and n, `bis` b i s): sigla only as a reading's last run
+ * (`pr του fin`), Latin before it (`periere in r`). A word whose letters are
+ * out of order (`hab`, `lin`) is never a run (`ordered`). (ponytail: the
+ * words read so far; add a new one here.)
  */
 const LATIN = new Set(
-  "om pr post ras sup bis scr part periere in uid mg txt seq lit litt ex corr spat mutila non liquet".split(
+  "pr bis corr add ss periere in ex part def des del alt ast fin deest desunt nunc mutila non liquet".split(
     " "
   )
 );
@@ -61,25 +62,45 @@ const GREEK = /\p{Script=Greek}/u;
 
 /** The base of a siglum, its manuscript: `a₂ᵃ?` a₂, `b′` b′, `N*` N, `125` 125. */
 export const bmManuscript = (w: string): string =>
-  ALL.has(w) ? w : (/^(?:[0-9]+|Δ[₀-₉]+|[A-Za-z𝑏]₂?′?)/u.exec(w)?.[0] ?? w);
+  ALL.has(w) ? w : (/^(?:[0-9]+|[A-ZΔ][₀-₉]+|[A-Za-z𝑏𝑖]₂?′?)/u.exec(w)?.[0] ?? w);
 
-/** Whether T, a token with its parentheses taken out, is a run of sigla. */
-const isSigla = (t: string): boolean => ALL.has(t) || (!LATIN.has(t) && SIGLA_RX.test(t));
+/** Whether T, a token with its parentheses taken out, is a run of sigla; LAST: the reading's last run. */
+const isSigla = (t: string, last = false): boolean =>
+  ALL.has(t) || ((last || !LATIN.has(t)) && SIGLA_RX.test(t) && ordered(t));
 
 /**
- * The leaf's witnesses (`# witnesses AMNa-km-ya₂b₂e₂`, the Greek part of the
- * line printed above the notes): each manuscript extant on the leaf, in
- * order, ranges expanded through the alphabet (j is a manuscript, l is not
- * extant in Ruth: `a-km-y` leaves it out).
+ * Whether the run T is in the edition's order: uncials, then the minuscules
+ * a-z and a₂-z₂ (b, b′ and 𝑏 together, i and 𝑖), never backwards; a Latin word of
+ * siglum letters (`hab`, `ext`, `sup`) is not.
+ */
+const ordered = (t: string): boolean => {
+  const at = [...t.matchAll(new RegExp(ONE, "gu"))].map((m) => {
+    const b = bmManuscript(m[0]).replace(/[′𝑏𝑖]/gu, (c) => ({ "𝑏": "b", "𝑖": "i" })[c] ?? "");
+    return /^[a-z]₂?$/u.test(b) ? ORDER.indexOf(b) : /^[0-9]/u.test(b) ? Infinity : -1;
+  });
+  return at.every((x, k) => k === 0 || x === Infinity || x >= at[k - 1] || at[k - 1] === Infinity);
+};
+
+/** The minuscules' order: a-z, then the second alphabet a₂-z₂. */
+const LETTERS = [..."abcdefghijklmnopqrstuvwxyz"];
+const ORDER: readonly string[] = [...LETTERS, ...LETTERS.map((c) => `${c}₂`)];
+
+/** The minuscules from A to B in `ORDER`, both included; none if either is not a minuscule. */
+const through = (a: string, b: string): string[] => {
+  const [i, j] = [ORDER.indexOf(a), ORDER.indexOf(b)];
+  return i >= 0 && j >= i ? ORDER.slice(i, j + 1) : [];
+};
+
+/**
+ * The leaf's witnesses (`# witnesses AMNa-im-qstv-c₂e₂`, the Greek part of
+ * the line printed above the notes): each manuscript extant on the leaf, in
+ * order, ranges expanded through `ORDER` (`v-c₂` is v to z, then a₂ b₂ c₂;
+ * `a-km-y` leaves l out).
  */
 export function expandWitnesses(s: string): string[] {
-  const alphabet = "abcdefghijklmnopqrstuvwxyz";
-  const out: string[] = [];
-  for (const m of s.matchAll(/([A-Z]|Δ[₀-₉]+)|([a-z])₂?-([a-z])|([a-z]₂?)/gu)) {
-    if (m[1] || m[4]) out.push(m[1] ?? m[4]);
-    else out.push(...alphabet.slice(alphabet.indexOf(m[2]), alphabet.indexOf(m[3]) + 1));
-  }
-  return out;
+  return [...s.matchAll(/([A-Z][₀-₉]*|Δ[₀-₉]+)|([a-z]₂?)-([a-z]₂?)|([a-z]₂?)/gu)].flatMap((m) =>
+    m[2] ? through(m[2], m[3]) : [m[1] ?? m[4]]
+  );
 }
 
 /**
@@ -97,14 +118,10 @@ export function splitSigla(run: string, witnesses: readonly string[]): string[] 
     const to = p.slice(1);
     const [a, b] = [witnesses.indexOf(from), witnesses.indexOf(bmManuscript(to))];
     const between =
-      a >= 0 && b > a
-        ? witnesses.slice(a + 1, b)
-        : [...String.fromCharCode(...range(from.charCodeAt(0) + 1, to.charCodeAt(0)))];
+      a >= 0 && b > a ? witnesses.slice(a + 1, b) : through(from, bmManuscript(to)).slice(1, -1);
     return [...between, to];
   });
 }
-
-const range = (a: number, b: number) => Array.from({ length: Math.max(0, b - a) }, (_, k) => a + k);
 
 /** Split S at SEP outside every bracket: ( ) ⟨ ⟩ ⟦ ⟧ { }. */
 function splitTop(s: string, sep: string): string[] {
@@ -148,7 +165,7 @@ function reading(given: string, witnesses: readonly string[], problems: string[]
     const t = toks[k - 1];
     const paren = /^\(.*\)$/u.test(t);
     // Holmes–Parsons numbers beside the edition's own sigla: `rell ⟨236.241⟩`
-    const hpRun = /^⟨([0-9.]+)(\([^()]*\))?⟩$/u.exec(t);
+    const hpRun = /^⟨([0-9.]+)\s*(\([^()]*\))?⟩$/u.exec(t);
     const bare = t.replace(/\([^()]*\)/gu, "");
     // (a doubt spaced after the sigla, `⟨κατελιπεν 18 uid⟩`, is a mark)
     if (paren || (t === "uid" && k === toks.length)) tail.unshift(t);
@@ -156,7 +173,7 @@ function reading(given: string, witnesses: readonly string[], problems: string[]
       sigla.unshift(...splitSigla(hpRun[1], witnesses));
       if (hpRun[2]) tail.unshift(hpRun[2]);
       if (!marks.includes("⟨HP⟩")) marks.push("⟨HP⟩");
-    } else if (bare !== "" && isSigla(bare)) {
+    } else if (bare !== "" && isSigla(bare, sigla.length === 0)) {
       sigla.unshift(...splitSigla(bare, witnesses));
       for (const m of t.matchAll(/\([^()]*\)/gu)) tail.unshift(m[0]);
     } else break;
@@ -202,7 +219,7 @@ function note(given: string, witnesses: readonly string[], problems: string[]): 
     const [l, r = ""] = s.endsWith("]") ? [s.slice(0, -1), ""] : close;
     const toks = splitTop(l, " ");
     let k = toks.length;
-    while (k > 0 && isSigla(toks[k - 1].replace(/\([^()]*\)/gu, ""))) k--;
+    while (k > 0 && isSigla(toks[k - 1].replace(/\([^()]*\)/gu, ""), k === toks.length)) k--;
     return [
       {
         lemma: lemmaTokens(toks.slice(0, k).join(" ")),
@@ -243,7 +260,8 @@ export interface BmLeaf {
   readonly printed: string | null;
 }
 
-const REF = /^(?:inscr|subscr|[0-9]+:[0-9]+(?:-[0-9]+(?::[0-9]+)?)?)$/u;
+/** `inscr`, `subscr`, a verse (lettered in 3 Kingdoms: `2:35a`) or a range (`2:17-18`, `3:16-4:12`). */
+const REF = /^(?:inscr|subscr|[0-9]+:[0-9]+[a-z]*(?:-(?:[0-9]+:)?[0-9]+[a-z]*)?)$/u;
 
 /** Parse a leaf file (format: data/sources/brooke-mclean/README.md, "The apparatus"). */
 export function parseBmLeaf(text: string): BmLeaf {
@@ -274,6 +292,16 @@ export function parseBmLeaf(text: string): BmLeaf {
     const witnesses = printed === null ? [] : expandWitnesses(printed);
     const local: string[] = [];
     const notes = splitTop(m[2], " | ").flatMap((x) => note(x, witnesses, local));
+    // a minuscule not extant on the leaf: a misread siglum, or a Latin word
+    // of siglum letters taken for sigla (add it to LATIN)
+    const stray = new Set(
+      notes
+        .flatMap((x) => [...x.lemmaWitnesses, ...x.readings.flatMap((r) => r.witnesses)])
+        .map(bmManuscript)
+        .filter((w) => /^[a-z]₂?$/u.test(w) && !witnesses.includes(w))
+    );
+    if (printed !== null && stray.size > 0)
+      local.push(`minuscules not in # witnesses: ${[...stray].join(" ")}`);
     problems.push(...local.map((p) => `line ${n}: ${p}`));
     lines.push({ line: n, ref: m[1], text: m[2], notes });
   }

@@ -8,10 +8,11 @@ directly from public-domain page scans (#219, part of #217). No digital
 Septuagint text (Rahlfs, Göttingen or any other) is a source of any
 character here.
 
-Status: pilot. Ruth only (leaves 241-251 of part I.4), every note on the
-Greek manuscripts transcribed and loaded into `gsb.sqlite`
-(`witness_readings`, source `brooke-mclean`). The owner decides whether to
-go on (#219).
+Status: Ruth (leaves 241-251 of part I.4), every note on the Greek
+manuscripts transcribed, proofread and loaded into `gsb.sqlite`
+(`witness_readings`, source `brooke-mclean`). The owner's ruling
+(2026-12-07, #219): go on with 1-4 Kingdoms, with a second, independent
+proofreading pass on every page; the Octateuch later.
 
 ## Scans and why they are public domain
 
@@ -90,6 +91,7 @@ pilot.
 | File | What |
 |---|---|
 | `apparatus/<book>/v<vol>p<part>-<leaf>.txt` | One leaf's notes, as printed (the source of truth). |
+| `apparatus/<book>/proofread.log` | The proofreading pass: each leaf's notes, and every difference between the two readings, settled on the image (`first`: the first reading was wrong; `proof`: the second; `both`; `format`: two ways to write the same thing). |
 | `apparatus/NN-<id>.tsv` | Generated (`npm run gsb:brooke-mclean -- rows ruth`): one row per witness of each reading, the row format of Swete's apparatus (`data/sources/swete/README.md`, "Rows"). |
 
 ### Leaf file format
@@ -114,16 +116,37 @@ pilot.
   after a siglum (`q(sup ras)`, `A(-ται)`), `⟦...⟧` for its double-bracketed
   details of a long reading (`[[ ]]` on the page), `⟨...⟩` for a citation
   from Holmes–Parsons. A nomen sacrum is barred (`κ̅ς̅`).
+- A verse may be lettered (`2:35a` in 3 Kingdoms) and a range may cross
+  chapters (`6:13-7:1`).
 - `{...}`: a lemma supplied by us where the edition cites no lemma of its own
   for a reading (only where the edition's note is a reading only: `{λιμὸς}
   λοιμος dnv` for its `λοιμος dnv`); spelled as our text has it.
+
+### Proofreading
+
+Every leaf is read twice. A second agent reads the page from the image
+without seeing the first reading, the two are compared note by note
+(`notes` lines), and each difference is settled on an enlarged crop of the
+image. The leaf file is corrected and gets a `# proofread <date>
+brooke-mclean-2` line under `# done`; the differences go to the book's
+`proofread.log`.
+
+### How the parser tells sigla from Latin
+
+A reading's witnesses are the runs of sigla at its end. The edition prints
+a run in its own order (uncials, then a-z, then a₂-z₂), so a word whose
+letters run out of that order (`hab`, `sup`, `lin`) is Latin. A Latin word
+whose letters happen to be in order (`in`, `bis`, `corr`) is listed in the
+parser (`LATIN`) and taken as Latin, except as a reading's last run, which
+is always sigla (`pr του fin` is f, i and n). `check` names any minuscule
+not on the leaf's `# witnesses` line.
 
 ### Rows
 
 The parser (`src/gsb/brooke-mclean.ts`) reads a leaf into the parsed form of
 Swete's apparatus, and `apparatusRows` (`src/gsb/swete-apparatus.ts`)
 matches each lemma to our words, exactly as for Swete's notes. Ruth: 11
-leaves, 1,024 notes, 6,039 rows; 5,976 with the lemma matched, 4 unmatched
+leaves, 1,024 notes, 6,040 rows; 5,977 with the lemma matched, 4 unmatched
 (3:10 `σε`: Swete's text has no σέ there; B's first hand omits it, the
 edition prints the corrector's), 1 ambiguous (3:16-4:12 w's long omission,
 `η—ταυτης`), 1 remark on no lemma (4:19-22 `mutila in M`), 57 title rows
@@ -147,9 +170,15 @@ Manuscripts panel under Brooke–McLean.
   zooms of the small subscripts.
 - **Time.** About 1.5 to 2.5 minutes of agent time a page for one careful
   reading (10 timed pages, 73 to 137 seconds each, mean 97), not counting
-  the first page (the parser was written then). No second reading was made:
-  Swete's method reads every leaf twice (two OCRs and the image) and logs
-  each decision; a proofreading pass would about double the time.
+  the first page (the parser was written then). The proofreading pass (a
+  second, independent reading, then the differences settled) took about 6
+  to 9 minutes a page.
+- **Proofreading (Ruth).** Of 1,024 notes, the first reading had 11 wrong
+  (1.1%): three sigla (an italic 𝑏 for b and back, a reading's witness left
+  out), four Greek letters, one note merged into the one before it, and
+  three notes put on the next leaf where they start at the foot of a page.
+  The second reading had 4 wrong (0.4%), and none was wrong in both; 27
+  differences were only two ways of writing the same thing.
 - **Yield.** About 93 notes and 550 rows a page (Ruth's 11 pages, the last a
   half page); about 40% of the main apparatus is version or Father evidence
   that is left out.
