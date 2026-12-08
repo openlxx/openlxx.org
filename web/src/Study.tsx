@@ -539,7 +539,9 @@ export function WitnessPanel({ verse }: { verse: StudyVerse }) {
         </div>
         <div>
           <dt>Brooke–McLean</dt>
-          <dd>Not gathered yet.</dd>
+          <dd>
+            <BrookeMcLean verse={verse} />
+          </dd>
         </div>
         <div>
           <dt>Holmes–Parsons</dt>
@@ -661,6 +663,48 @@ export function CompareWitnesses({ verse }: { verse: StudyVerse }) {
         Brooke–McLean and Holmes–Parsons aren&apos;t gathered yet.
       </p>
     </div>
+  );
+}
+
+/**
+ * Brooke–McLean's Greek manuscripts on a verse (#219): each place they read
+ * otherwise, every reading with its sigla as the edition prints them; or why
+ * there is nothing.
+ */
+function BrookeMcLean({ verse }: { verse: StudyVerse }) {
+  const bm = verse.brookeMcLean;
+  if (bm === undefined)
+    return (
+      <>Not covered: this part was published after 1930, or the edition never reached this book.</>
+    );
+  if (bm === null) return <>Not gathered yet.</>;
+  if (bm.length === 0) return <>No Greek manuscript reads otherwise here.</>;
+  return (
+    <>
+      <p>
+        Sigla as the edition prints them: capitals are uncials, small letters minuscules, numbers
+        Holmes–Parsons manuscripts it cites; rell is the rest. A manuscript not named reads as
+        printed, small spelling differences aside.
+      </p>
+      <ul>
+        {bm.map((v, i) => {
+          const words = verse.words
+            .filter((w) => v.from <= w.n && w.n <= v.to)
+            .map((w) => w.word)
+            .join(" ");
+          return (
+            <li key={i}>
+              {v.readings.map(([t, ws], k) => (
+                <Fragment key={k}>
+                  {k > 0 && "; "}
+                  <WitnessReading words={words} t={t} /> {ws.join(" ")}
+                </Fragment>
+              ))}
+            </li>
+          );
+        })}
+      </ul>
+    </>
   );
 }
 

@@ -79,6 +79,7 @@ import {
   refN,
 } from "./translation.js";
 import { plainText } from "../council/footnotes.js";
+import { BM_APPARATUS, bmManuscript, readBmLeaves } from "./brooke-mclean.js";
 import { editDistance } from "./swete-apparatus.js";
 import {
   APPARATUS,
@@ -985,12 +986,26 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
         WITNESS_COLUMNS,
         readApparatusRows(`${APPARATUS}/${bookFileStem(book)}.tsv`)
           .filter(inScope)
-          .map(witnessValues)
+          .map((r) => witnessValues(r))
       );
       yield* insert(
         "witness_leaves",
         ["source", "book", "leaf", "collated"],
         [...readCollated(APPARATUS, id)].map(([k, c]) => ["swete", id, Number(k.split(":")[1]), c])
+      );
+      // Brooke–McLean's Greek manuscripts (#219), the same row format;
+      // `collated` is the leaf's `# witnesses` line.
+      yield* insert(
+        "witness_readings",
+        WITNESS_COLUMNS,
+        readApparatusRows(`${BM_APPARATUS}/${bookFileStem(book)}.tsv`).map((r) =>
+          witnessValues(r, "brooke-mclean", bmManuscript)
+        )
+      );
+      yield* insert(
+        "witness_leaves",
+        ["source", "book", "leaf", "collated"],
+        readBmLeaves(id).map(([leaf, l]) => ["brooke-mclean", id, leaf, l.printed])
       );
     }
     // ponytail: Psalms only, the one book the site sets as poetry lines (#88);

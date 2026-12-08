@@ -183,6 +183,13 @@ export interface StudyVerse {
   variants?: Variant[];
   /** Which manuscripts Swete's apparatus covers here (#217); absent where it is not loaded. */
   coverage?: Coverage;
+  /**
+   * Brooke–McLean's Greek manuscripts on this verse (#219): its notes where
+   * its book is gathered (none where they record no variant), null where the
+   * book is in its public-domain parts but not gathered yet, absent where the
+   * edition does not cover it.
+   */
+  brookeMcLean?: Variant[] | null;
 }
 
 /**

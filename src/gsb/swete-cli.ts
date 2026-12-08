@@ -1966,6 +1966,9 @@ function sweteVerses(info: Info): {
   return { verses: new Map(ownRows), common: ownToCommon(ownRows, commonRows), starts };
 }
 
+/** `sweteVerses` of BOOK, for another edition's apparatus on our text (Brooke–McLean, #219). */
+export const sweteVersesOf = (book: string) => sweteVerses(bookInfo(book));
+
 /** A book's apparatus table (NN-<id>.tsv): its done leaves, rows and text. */
 function apparatusTable(info: Info, warn: boolean) {
   const leaves = listDir(apparatusDir(info))

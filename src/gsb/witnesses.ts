@@ -73,12 +73,21 @@ export const WITNESS_COLUMNS = [
   "status",
 ] as const;
 
-/** A Swete apparatus row as a witness_readings row (`WITNESS_COLUMNS`); "" and null are NULL. */
-export function witnessValues(r: ApparatusRow): (string | number | null)[] {
+/**
+ * An apparatus row as a witness_readings row (`WITNESS_COLUMNS`); "" and
+ * null are NULL. SOURCE and its siglum-to-manuscript function MS: Swete's by
+ * default; another edition's rows in the same format (Brooke–McLean, #219)
+ * give their own.
+ */
+export function witnessValues(
+  r: ApparatusRow,
+  source = "swete",
+  ms: (w: string) => string = manuscript
+): (string | number | null)[] {
   const s = r.common ? wordSpan(r.words) : null;
   const ref = (cv: string) => `${r.book}.${cv.replace(":", ".")}`;
   return [
-    "swete",
+    source,
     r.book,
     r.common ? ref(r.common) : "",
     s ? s[0] : "",
@@ -91,7 +100,7 @@ export function witnessValues(r: ApparatusRow): (string | number | null)[] {
     r.lemma,
     r.witness,
     // (a siglum Swete misprinted names no manuscript)
-    r.witness && r.status !== "misprint" ? manuscript(r.witness) : "",
+    r.witness && r.status !== "misprint" ? ms(r.witness) : "",
     r.kind,
     r.op,
     r.reading,

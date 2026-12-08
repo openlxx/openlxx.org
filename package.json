@@ -28,6 +28,7 @@
     "gsb:validate": "tsx src/gsb/validate-cli.ts",
     "gsb:swete": "tsx src/gsb/swete-cli.ts",
     "gsb:swete:fetch": "tsx src/gsb/swete-fetch.ts",
+    "gsb:brooke-mclean": "tsx src/gsb/brooke-mclean-cli.ts",
     "gsb:swete:verses": "tsx src/gsb/swete-verses.ts",
     "test": "vitest run",
     "test:watch": "vitest",

@@ -2188,7 +2188,7 @@ export type Kind =
 // letters wrong), `ord sequitur`, `anteponit` (verses in another order:
 // those are `transposition`))
 const REMARK =
-  /^(?:adnot|hiat|adscr\.?|ind|deesse|desiderantur|evan|uncis|supersunt|inst|retractavit|adpinx(?:it)?\.?|perier|abscissa|mutila|apicem|passum|linearum|improb|aliq|Stich|deest|latet|coep|unc|dist|penitus|extinx)$/u;
+  /^(?:adnot|hiat|adscr\.?|ind|deesse|desiderantur|evan|uncis|supersunt|inst|retractavit|adpinx(?:it)?\.?|perier(?:e)?|abscissa|mutila|apicem|passum|linearum|improb|aliq|Stich|deest|latet|coep|unc|dist|penitus|extinx)$/u;
 /** Latin words that say the witness has our text: over an erasure, written over, above the line. */
 const WRITTEN = /\b(?:ras|rescr|superscr)\b/u;
 
