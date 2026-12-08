@@ -2324,3 +2324,28 @@ h2 .count {
     border-left: 3px solid var(--rule);
   }
 }
+
+/* Suggest with AI (#260): a ring while the model answers, spinning unless
+   reduced motion is asked for; the label says "Suggesting…" either way. */
+.text-button[data-ai-suggest][aria-busy="true"] {
+  cursor: progress;
+}
+.text-button[data-ai-suggest][aria-busy="true"]::before {
+  content: "";
+  flex: none;
+  width: 1em;
+  height: 1em;
+  border: 2px solid var(--hairline);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .text-button[data-ai-suggest][aria-busy="true"]::before {
+    animation: spin 0.8s linear infinite;
+  }
+}
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
