@@ -8,8 +8,8 @@ directly from public-domain page scans (#219, part of #217). No digital
 Septuagint text (Rahlfs, Göttingen or any other) is a source of any
 character here.
 
-Status: Ruth (leaves 241-251 of part I.4) and 1 Kingdoms (leaves 17-121 of
-part II.1), every note on the Greek manuscripts transcribed, proofread and
+Status: Ruth (leaves 241-251 of part I.4) and 1-2 Kingdoms (leaves 17-216
+of part II.1), every note on the Greek manuscripts transcribed, proofread and
 loaded into `gsb.sqlite` (`witness_readings`, source `brooke-mclean`). The owner's ruling
 (2026-12-07, #219): go on with 1-4 Kingdoms, with a second, independent
 proofreading pass on every page; the Octateuch later.
@@ -102,9 +102,14 @@ manuscripts are II.1 leaves 11-12 and II.2 leaf 13. What differs from Ruth:
   (`17:55-18:5 hab 55—XVIII 5 Ab(c)d-jlmopqstw(x)zc₂e₂`), then each verse
   as a reading with no lemma, the group's sigla, and its variants in ⟦ ⟧.
   Their rows have no verse in our text (`no-verse`).
-- **The line of authorities.** Five pages of 1 Kingdoms print it without
-  e₂ though they cite e₂ throughout (II.1 leaves 20, 55, 77, 81, 94); the
-  leaf files add e₂, taking it for the printer's slip.
+- **The line of authorities.** Six pages print it without e₂ though they
+  cite e₂ throughout (II.1 leaves 20, 55, 77, 81, 94, 153); the leaf files
+  add e₂, taking it for the printer's slip.
+- **Verse numbers as printed.** In 2 Kingdoms 23 (the list of David's men)
+  the edition numbers some names otherwise than our text: its 23:30
+  (τοῦ Ἐφραθαίου) is the end of our 23:29, its 23:31 our 23:31a, its 23:40
+  our 23:30 and its 23:41 our 23:31b. The leaf files keep the page's
+  numbers, so those notes match no words (`unmatched`).
 
 The family grouping is the sigla: the edition groups its minuscules by the
 letters it gives them, and prints them together (in Ruth `glnoptvwe₂`
@@ -201,6 +206,20 @@ Manuscripts panel under Brooke–McLean.
   form. The log is `apparatus/1kgdms/proofread.txt`.
 - **Time:** about 2-8 minutes of agent time a page for the first reading,
   and 4-12 for the second with the differences settled.
+
+## 2 Kingdoms: measurements
+
+- **Pages:** 95 (II.1 leaves 122-216), 8,745 notes, 44,170 rows: 43,801
+  matched to our words (99.2%), 264 unmatched (spans printed across a
+  verse, the names of chapter 23 numbered otherwise, words our text spells
+  otherwise), 9 on verses our text lacks, 3 ambiguous, 25 remarks with no
+  lemma, 46 titles.
+- **Proofreading:** the first reading was wrong on 61 of 8,745 notes
+  (0.7%), and 3 more notes were right but on the neighboring leaf. The
+  second reading was wrong on 90 (1.0%); both were wrong on 4 (0.05%); 116
+  differences were only form. The log is `apparatus/2kgdms/proofread.txt`.
+- **Time:** about 2-12 minutes of agent time a page for the first reading,
+  and 2-12 for the second with the differences settled.
 
 ## The pilot's measurements (#219)
 
