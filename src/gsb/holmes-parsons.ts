@@ -53,6 +53,35 @@ export const GREEK_FATHERS: ReadonlySet<string> = new Set([
   "Greg. Naz.",
   "Orig.",
   "Theophylact.",
+  // Opera Graeca Ephraemi Syri: the Greek works under Ephrem's name (1 Kingdoms on)
+  "Op. Gr. Ephr. Syr.",
+  "Didym.",
+  "Constit. Apost.",
+  "Ignat.",
+  "Epiphan.",
+  "Clem. Alex.",
+  "Iren.",
+  "Hesych.",
+  "Justin.",
+  "Hippol.",
+  "Method.",
+  "Greg. Thaum.",
+  "Basil. Sel.",
+  "Eustath.",
+  "Cyril. Hieros.",
+  "Theodor. Mops.",
+  "Diodor.",
+  "Severian.",
+  "Isid. Pelus.",
+  "Joh. Damasc.",
+  "Anast. Sin.",
+  "Amphiloch.",
+  "Apollinar.",
+  "Polychron.",
+  "Olympiod.",
+  "Procl.",
+  "Antioch.",
+  "Macar.",
 ]);
 
 /** A Holmes–Parsons manuscript: a Roman uncial number (II, III, X) or an Arabic one (15-311). */
@@ -158,17 +187,33 @@ export function locate(
   ref: string,
   verses: ReadonlyMap<string, readonly string[]>
 ): { ref: string; span: [number, number] } | { fail: "unmatched" | "ambiguous" } {
-  const own = verses.get(ref) ?? [];
-  const m = matchLemma(lemma.split(/\s+/u), own);
-  if (!("fail" in m))
-    return m.spans.length === 1 ? { ref, span: m.spans[0] } : { fail: "ambiguous" };
-  const spelled = matchBySpelling(lemma, own);
-  if (spelled) return { ref, span: spelled };
-  if (m.fail === "ambiguous") return { fail: "ambiguous" };
+  // Our verse REF, or where we letter its parts (1 Kgdms 2:10a, 2:10b) and
+  // the Sixtine does not, each part.
   const refs = [...verses.keys()];
-  const i = refs.indexOf(ref);
-  const near = [refs[i - 1], refs[i + 1]].flatMap((r, k) => {
-    if (i < 0 || r === undefined) return [];
+  const owns = verses.has(ref) ? [ref] : refs.filter((r) => sameVerse(r, ref));
+  // `∧ Tot. com.`: the whole verse.
+  if (lemma === "Tot. com.")
+    return owns.length === 1
+      ? { ref: owns[0], span: [1, verses.get(owns[0])?.length ?? 0] }
+      : { fail: "unmatched" };
+  const found = owns.flatMap((r) => {
+    const m = matchLemma(lemma.split(/\s+/u), verses.get(r) ?? []);
+    return "fail" in m ? [] : m.spans.map((span) => ({ ref: r, span }));
+  });
+  if (found.length > 0) return found.length === 1 ? found[0] : { fail: "ambiguous" };
+  const spelled = owns.flatMap((r) => {
+    const s = matchBySpelling(lemma, verses.get(r) ?? []);
+    return s ? [{ ref: r, span: s }] : [];
+  });
+  if (spelled.length === 1) return spelled[0];
+  const ambiguous = owns.some((r) => {
+    const m = matchLemma(lemma.split(/\s+/u), verses.get(r) ?? []);
+    return "fail" in m && m.fail === "ambiguous";
+  });
+  if (ambiguous || spelled.length > 1) return { fail: "ambiguous" };
+  const [i, j] = [refs.indexOf(owns[0]), refs.indexOf(owns.at(-1) ?? "")];
+  const near = [refs[i - 1], refs[j + 1]].flatMap((r, k) => {
+    if (owns.length === 0 || r === undefined) return [];
     const ws = verses.get(r) ?? [];
     const x = matchLemma(lemma.split(/\s+/u), ws);
     if ("fail" in x || x.spans.length !== 1) return [];
@@ -177,6 +222,10 @@ export function locate(
   });
   return near.length === 1 ? near[0] : { fail: "unmatched" };
 }
+
+/** Whether our verse OURS is the Sixtine's REF or a lettered part of it (`2:10a` of `2:10`). */
+export const sameVerse = (ours: string, ref: string): boolean =>
+  ours === ref || (ours.startsWith(ref) && /^[a-z]+$/u.test(ours.slice(ref.length)));
 
 /** What a reading does to our words MATCHED: `ROWS_HEADER`'s kind. */
 export function kindOf(op: NoteLine["op"], reading: string, matched: string): string {
@@ -238,15 +287,20 @@ export function hpRows(
         const ours = lemmaSpan ? ws.slice(lemmaSpan[0] - 1, lemmaSpan[1]).join(" ") : "";
         if (
           !lemmaSpan ||
-          common !== n.ref ||
-          letters(ours) !== letters(n.lemma.replace(/\s+[0-9]+°$/u, ""))
+          !sameVerse(common, n.ref) ||
+          (n.lemma !== "Tot. com." &&
+            letters(ours) !== letters(n.lemma.replace(/\s+[0-9]+°$/u, "")))
         )
           mismatches.push({
             leaf,
             ref: n.ref,
             lemma: n.lemma,
             matched: ours,
-            status: lemmaSpan ? (common === n.ref ? "spelling" : `verse ${common}`) : status,
+            status: lemmaSpan
+              ? sameVerse(common, n.ref)
+                ? "spelling"
+                : `verse ${common}`
+              : status,
           });
       }
       const words = verses.get(common) ?? [];
