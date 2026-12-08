@@ -466,6 +466,8 @@ export interface Council {
   roster?: string[];
   /** The signed-in member, with csrf. */
   you?: { name: string; admin: boolean };
+  /** With csrf: whether the server can ask a model for a suggested verse (#260). */
+  ai?: boolean;
   /** On a verse's page, the next verse that needs the signed-in member (Needs attention, #121). */
   next?: { title: string; href: string };
   /** On a verse's page, how the council rendered its Greek in accepted verses (#201). */
@@ -503,6 +505,8 @@ export interface Version {
   aligned: boolean;
   /** Its alignment's groups (src/council/alignment.ts), on a verse's own page; none before #199. */
   groups?: Group[];
+  /** Started from an AI suggestion (#260). */
+  fromAi?: boolean;
 }
 
 export interface VersionView {

@@ -71,6 +71,7 @@ export function enhanceCouncil(): void {
   footnoteButton(review, say);
   alignEditor(review, say);
   startFromSuggestion(review, say);
+  aiSuggestion(review, say);
   selectRanges(review, say);
 }
 
@@ -592,8 +593,55 @@ function startFromSuggestion(review: HTMLElement, say: (text: string) => void): 
     const prefill = review.querySelector<HTMLInputElement>("form.version-form input[name=prefill]");
     if (!button || !text || !prefill) return;
     prefill.value = button.dataset.suggest!;
+    const ai = review.querySelector<HTMLInputElement>("form.version-form input[name=ai]");
+    if (ai) ai.value = "";
     text.value = (JSON.parse(prefill.value) as { text: string }).text;
     text.focus();
     say("The suggested verse is in the editor. Put it into English order, then save it.");
+  });
+}
+
+/**
+ * "Suggest with AI" (Review.tsx Write, #260): asks the server for a model's
+ * suggested verse and puts it in the new-version editor, marking the version
+ * as started from it. Nothing is saved until the member saves.
+ */
+function aiSuggestion(review: HTMLElement, say: (text: string) => void): void {
+  review.addEventListener("click", (e) => {
+    const button = (e.target as Element).closest<HTMLButtonElement>("button[data-ai-suggest]");
+    const form = button?.closest<HTMLFormElement>("form.version-form");
+    const text = form?.querySelector<HTMLTextAreaElement>("textarea#text");
+    const hint = form?.querySelector<HTMLElement>("#ai-hint");
+    if (!button || !form || !text || !hint || button.disabled) return;
+    const fields = new URLSearchParams({
+      _csrf: form.querySelector<HTMLInputElement>("input[name=_csrf]")!.value,
+    });
+    // The hint's own words, shown again once an error is gone.
+    hint.dataset.hint ??= hint.textContent ?? "";
+    button.disabled = true;
+    button.setAttribute("aria-busy", "true");
+    say("Asking the model for a suggestion. This can take up to half a minute.");
+    void fetch(button.dataset.aiSuggest!, { method: "POST", body: fields })
+      .then(async (res) => {
+        const answer = (await res.json().catch(() => ({}))) as { text?: string; error?: string };
+        if (!res.ok || !answer.text)
+          throw new Error(answer.error ?? "The suggestion failed. Try again.");
+        text.value = answer.text;
+        form.querySelector<HTMLInputElement>("input[name=ai]")!.value = "1";
+        form.querySelector<HTMLInputElement>("input[name=prefill]")!.value = "";
+        hint.textContent = hint.dataset.hint!;
+        hint.classList.remove("error");
+        text.focus();
+        say("The AI suggestion is in the editor. Check it against the Greek before saving it.");
+      })
+      .catch((error: Error) => {
+        hint.textContent = error.message;
+        hint.classList.add("error");
+        say(error.message);
+      })
+      .finally(() => {
+        button.disabled = false;
+        button.removeAttribute("aria-busy");
+      });
   });
 }

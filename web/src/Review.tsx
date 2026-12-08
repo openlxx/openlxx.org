@@ -929,6 +929,8 @@ function Write({
         <input type="hidden" name="from" value={shown?.number ?? 0} />
         {/* Filled when the member starts from the suggested verse (#202, council.ts). */}
         <input type="hidden" name="prefill" value="" />
+        {/* "1" when the editor was filled from an AI suggestion (#260, council.ts). */}
+        <input type="hidden" name="ai" value="" />
         <div className="field">
           <label htmlFor="text">Readable English</label>
           <p className="hint" id="text-hint">
@@ -949,7 +951,21 @@ function Write({
             >
               Footnote
             </button>
+            <button
+              type="button"
+              className="text-button"
+              data-ai-suggest={`${here}suggest`}
+              aria-describedby="ai-hint"
+              disabled={!council.ai}
+            >
+              Suggest with AI
+            </button>
           </div>
+          <p className="hint" id="ai-hint">
+            {council.ai
+              ? "Suggest with AI replaces the text with a model's suggestion, for you to check and edit. Nothing is saved until you save it, and the version is marked as started from an AI suggestion."
+              : "AI suggestions are not configured on this server."}
+          </p>
           <textarea
             id="text"
             name="text"
@@ -1056,6 +1072,7 @@ function Versions({
                       · {names.length ? `approved by ${names.join(", ")}` : "no approvals"}
                       {accepted?.number === v.number && " · accepted"}
                       {!v.aligned && " · not aligned"}
+                      {v.fromAi && " · started from an AI suggestion"}
                       {v === shown && " · shown above"}
                     </p>
                     <div className="acts">
