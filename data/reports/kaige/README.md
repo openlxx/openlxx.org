@@ -4,8 +4,9 @@ Rule 3 of #222: find the stretches of B that were revised in antiquity by
 their Greek style. This file is the list of markers for the owner's review,
 each with how it is found in our tagged Greek and why it marks a style from
 the Greek alone. The counts are in `markers.tsv` beside it, written by
-`make gsb/kaige` (`src/gsb/kaige-cli.ts`). The boundaries at the end are
-**candidates for the owner**. Nothing here changes the text.
+`make gsb/kaige` (`src/gsb/kaige-cli.ts`). The owner's ruling on the
+boundaries is in `revised.tsv` beside it ("The owner's ruling", below).
+Nothing here changes the text.
 
 ## Where the list comes from, said plainly
 
@@ -106,9 +107,25 @@ A agrees with B almost everywhere (καί γε: 2 Kgdms 25 to 28, 4 Kgdms 14 to
 16), so A does not give an unrevised text there; that needs the Lucianic
 group (#219).
 
-## Candidate boundaries, for the owner
+## The owner's ruling (2026-12-07)
 
-Not applied. Each is where the counts change; the owner decides.
+The owner ruled on the candidates below (#222, #331): the revised stretches
+are **2 Kgdms 10:1 to 3 Kgdms 2:11** and **3 Kgdms 22:1 to the end of 4
+Kgdms**, and **Judges B is revised throughout**. The 3 Kgdms 2:11 end falls
+inside 2:6 - 2:46g, which the counts cannot narrow. They are recorded, one
+book's part per row, in `revised.tsv`: `book, from, to, why`, with `from`
+and `to` Swete's own `chapter:verse` (both included). A test
+(`src/gsb/kaige-cli.test.ts`) checks that every row parses and that its
+verses are real ones in Swete's table, in order.
+
+The ruling does not change the text. Rule 4 (taking the unrevised reading
+in these stretches) waits for the Lucianic witnesses (#219, #220). Questions
+1, 5 (whether A is evidence in Judges) and 6 below were not ruled on and are
+still open.
+
+## Candidate boundaries, as proposed
+
+The candidates the owner ruled on, kept as the reasoning behind the ruling.
 
 1. **2 Kingdoms, start of the first revised stretch: 10:1 or 11:1.** The
    last historic presents of the first stretch are at 9:2 and 9:6; the first

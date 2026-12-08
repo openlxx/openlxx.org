@@ -1,9 +1,11 @@
 // The kaige marker counts (#222 rule 3): each marker on its own Greek, and
 // A's words rebuilt from B's and the apparatus.
 
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { aText, chapterRows, MARKERS, type Token, token, type Verse } from "./kaige-cli.js";
 import { ROWS_HEADER } from "./swete-apparatus.js";
+import { bookFileStem, readBooks } from "./translation.js";
 import type { ApparatusRow } from "./witnesses.js";
 
 // "word/TAG" or "word" (no tag); punctuation after a word is its own
@@ -121,5 +123,34 @@ describe("chapterRows", () => {
         .every((c) => c === "")
     ).toBe(true);
     expect(chapterRows("judg", "B", vs)[0].split("\t")[16]).toBe("1");
+  });
+});
+
+describe("the owner's ruling on the revised stretches (revised.tsv)", () => {
+  const lines = readFileSync("data/reports/kaige/revised.tsv", "utf8").trimEnd().split("\n");
+  const rows = lines.slice(1).map((l) => l.split("\t"));
+
+  it("parses: book, from, to, why on every row", () => {
+    expect(lines[0]).toBe("book\tfrom\tto\twhy");
+    expect(rows.length).toBeGreaterThan(0);
+    for (const r of rows) {
+      expect(r).toHaveLength(4);
+      expect(r[3]).toMatch(/\S/);
+    }
+  });
+
+  it("each range runs forward between real verses of Swete's table", () => {
+    const books = readBooks();
+    for (const [id, from, to] of rows) {
+      const book = books.find((b) => b.id === id);
+      expect(book, id).toBeDefined();
+      const refs = readFileSync(`data/sources/swete/${bookFileStem(book!)}.tsv`, "utf8")
+        .split("\n")
+        .slice(1)
+        .map((l) => l.split("\t").slice(0, 2).join(":"));
+      const [i, j] = [refs.indexOf(from), refs.indexOf(to)];
+      expect(i, `${id} ${from}`).toBeGreaterThanOrEqual(0);
+      expect(j, `${id} ${to}`).toBeGreaterThanOrEqual(i);
+    }
   });
 });
