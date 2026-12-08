@@ -19,9 +19,9 @@ const CRUMB = '<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/rev
 describe("council account pages", () => {
   it("draws the join form as a plain post with its CSRF token and the CC0 agreement", () => {
     const html = renderToString(<App page={join} viewer={null} />);
-    expect(html).toContain('<form method="post"');
+    expect(html).toContain('<form class="account-form" method="post">');
     expect(html).toContain('name="_csrf" value="t0ken"');
-    expect(html).toContain('<input type="checkbox" name="cc0" required="" value="yes"/>');
+    expect(html).toContain('<input type="checkbox" required="" name="cc0" value="yes"/>');
     expect(html).toMatch(/type="password" autoComplete="new-password" required="" minLength="12"/);
     expect(html).toContain('role="alert">Choose a display name.');
     expect(html).toContain("Anna invited you");
@@ -40,7 +40,7 @@ describe("council account pages", () => {
     );
     expect(html).toContain('<label for="confirm">Confirm password</label>');
     expect(html).toMatch(
-      /id="confirm" name="confirm" type="password" autoComplete="new-password" required="" minLength="12" aria-invalid="true" aria-describedby="confirm-error" autofocus=""/
+      /id="confirm" type="password" autoComplete="new-password" required="" minLength="12" aria-invalid="true" aria-describedby="confirm-error" autofocus="" name="confirm"/
     );
     expect(html).toContain('id="confirm-error">Try again.</p>');
     expect(html).not.toContain('role="alert"');
@@ -53,7 +53,7 @@ describe("council account pages", () => {
     const html = renderToString(<App page={join} viewer={null} />);
     expect(html).toContain('<h2 id="terms-heading">The council’s terms</h2>');
     expect(html).toContain("consult or cite the Masoretic Text");
-    expect(html).toContain('<input type="checkbox" name="terms" required="" value="yes"/>');
+    expect(html).toContain('<input type="checkbox" required="" name="terms" value="yes"/>');
 
     const refused = renderToString(
       <App
@@ -73,9 +73,9 @@ describe("council account pages", () => {
         viewer={null}
       />
     );
-    expect(refused).toMatch(/name="cc0" required="" checked="" value="yes"/);
+    expect(refused).toMatch(/required="" name="cc0" checked="" value="yes"/);
     expect(refused).toMatch(
-      /name="terms" required="" aria-invalid="true" aria-describedby="form-error" autofocus="" value="yes"/
+      /required="" aria-invalid="true" aria-describedby="form-error" autofocus="" name="terms" value="yes"/
     );
     expect(refused).toContain('id="form-error" role="alert">Agree to the council’s terms to join.');
     expect(refused).toContain('value="Basil"');
@@ -137,9 +137,9 @@ describe("council members page", () => {
     const html = renderToString(<App page={page} viewer={{ name: "Anna", admin: true }} />);
     expect(html).toContain(CRUMB);
     expect(html).toContain('href="/review/members/" aria-current="page">Members</a>');
-    expect(html).toContain('<form method="post" action="/review/members/1/reset">');
+    expect(html).toContain('<form action="/review/members/1/reset" method="post">');
     expect(html).toContain('name="change" value="make-member"');
-    expect(html).toContain('<form method="post" action="/review/members/2">');
+    expect(html).toContain('<form action="/review/members/2" method="post">');
     expect(html).toContain('name="change" value="reactivate"');
     expect(html).not.toContain("/review/members/2/reset");
     expect(html).toContain('action="/review/members/invites/7/revoke"');
@@ -147,7 +147,7 @@ describe("council members page", () => {
     expect(html).toContain("Waiting on them");
     expect(html).toContain(">3 verses</td>");
     expect(html).toContain(">Not counted</td>");
-    expect(html).toMatch(/readonly="".*value="https:\/\/openlxx.org\/review\/reset\/abc"/);
+    expect(html).toMatch(/readOnly="".*value="https:\/\/openlxx.org\/review\/reset\/abc"/);
     expect(html.match(/name="_csrf" value="t0ken"/g)).toHaveLength(6);
     expect(html).toMatch(/1<!-- --> active <!-- -->member<!-- -->\./);
   });

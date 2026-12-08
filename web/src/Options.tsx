@@ -109,7 +109,9 @@ export function Options({
 
   return (
     <div className="options" ref={bar}>
-      <fieldset onChange={(e) => remember(LAYER_KEY, (e.target as HTMLInputElement).value)}>
+      <fieldset
+        onChange={(e) => remember(LAYER_KEY, (e.nativeEvent.target as HTMLInputElement).value)}
+      >
         <legend>English</legend>
         {LAYERS.map((l) => (
           <label key={l.value}>
