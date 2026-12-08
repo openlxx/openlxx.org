@@ -26,6 +26,8 @@ export interface ReviewBook {
 export interface ReviewText {
   chapter: ReviewChapter;
   books: ReviewBook[];
+  /** The notes on a verse's chapter and on the verse (markdown), for AI suggestions (#260). */
+  notes: (ref: string) => Promise<string[]>;
 }
 
 interface Span {
@@ -43,7 +45,7 @@ interface Span {
 export async function openReview(path: string, audio?: string): Promise<ReviewText> {
   if (!existsSync(path)) {
     console.error(`Review pages are off: ${path} is missing. Run \`make gsb/db\`, then restart.`);
-    return { chapter: async () => null, books: [] };
+    return { chapter: async () => null, books: [], notes: async () => [] };
   }
   const db = await sqlite.open({
     filename: path,
@@ -102,7 +104,16 @@ export async function openReview(path: string, audio?: string): Promise<ReviewTe
       next: link(spans[i + 1]),
     };
   };
-  return { chapter: find, books: outline };
+  const notes = async (ref: string) =>
+    (
+      await db.all<{ markdown: string }[]>(
+        `SELECT n.markdown FROM notes n JOIN verses v ON v.ref = ?
+         WHERE n.ref = v.ref OR (n.ref IS NULL AND n.book = v.book AND n.chapter = v.chapter)
+         ORDER BY n.id`,
+        ref
+      )
+    ).map((n) => n.markdown);
+  return { chapter: find, books: outline, notes };
 }
 
 /** A verse by its ref ("gen.31.48a"), as Needs attention (#121) links it; null when there is no such book. */

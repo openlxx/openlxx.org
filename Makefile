@@ -386,6 +386,10 @@ CERTBOT_FORCE ?=
 DB_ENV_FILE ?= /etc/$(SERVICE_NAME)/database.env
 DB_CA_FILE ?= /etc/$(SERVICE_NAME)/db-ca.crt
 DB_SECRETS ?=
+# The model key for AI suggestions (#260), written by deploy/secrets from the
+# optional ANTHROPIC_API_KEY secret (DB_SECRETS/anthropic-api-key). Without
+# it the installed file is kept, and without a file the suggestions are off.
+AI_ENV_FILE ?= /etc/$(SERVICE_NAME)/anthropic.env
 # Prefixes a command with the installed settings as environment variables,
 # never arguments. The env file is root's, so it is read through sudo.
 WITH_DB = DB_CONNECTION_STRING="$$($(SUDO) sed -n 's/^DB_CONNECTION_STRING=//p' $(DB_ENV_FILE) 2>/dev/null)" \
@@ -404,6 +408,7 @@ RENDER = sed \
 	-e 's|@EXE@|$(patsubst ./%,%,$(EXE))|g' \
 	-e 's|@STATE_DIR@|$(STATE_DIR)|g' \
 	-e 's|@DB_ENV_FILE@|$(DB_ENV_FILE)|g' \
+	-e 's|@AI_ENV_FILE@|$(AI_ENV_FILE)|g' \
 	-e 's|@ACME_WEBROOT@|$(ACME_WEBROOT)|g' \
 	-e 's|@CERT_DIR@|$(CERT_DIR)|g'
 
@@ -438,7 +443,23 @@ deploy/pull: ## Clone the repo if missing, otherwise reset it to origin/$(DEPLOY
 	fi
 
 .PHONY: deploy/secrets
-deploy/secrets: ## Install the council database secrets CD hands over (DB_SECRETS=<dir>) into /etc
+deploy/secrets: ## Install the secrets CD hands over (DB_SECRETS=<dir>: the council database, the AI key) into /etc
+	# The AI key first: it is optional, and the database checks below may stop early.
+	key=""
+	if [ -n "$(DB_SECRETS)" ] && [ -f "$(DB_SECRETS)/anthropic-api-key" ]; then
+		key="$$(cat "$(DB_SECRETS)/anthropic-api-key")"
+	fi
+	if [ -z "$$key" ]; then
+		echo "ai: no ANTHROPIC_API_KEY handed over; keeping $(AI_ENV_FILE) as it is"
+	elif [[ "$$key" =~ [[:space:]\"\'\\] ]]; then
+		echo "ai: ANTHROPIC_API_KEY holds whitespace, a quote or a backslash; fix the secret. Keeping $(AI_ENV_FILE)" >&2
+	else
+		staged_key="$$(mktemp)"
+		printf 'ANTHROPIC_API_KEY=%s\n' "$$key" > "$$staged_key"
+		$(SUDO) install -D -o root -g root -m 0600 "$$staged_key" $(AI_ENV_FILE)
+		rm -f "$$staged_key"
+		echo "ai: installed $(AI_ENV_FILE)"
+	fi
 	if [ -z "$(DB_SECRETS)" ]; then
 		echo "db: no secrets handed over; keeping $(DB_ENV_FILE) and $(DB_CA_FILE) as they are"
 		exit 0
@@ -712,6 +733,12 @@ deploy/doctor: ## Check that this host can be deployed to
 	else \
 		echo "  ok    council database settings ($(DB_ENV_FILE), $(DB_CA_FILE))"; \
 		$(WITH_DB) $(JS_EXEC) run --silent council:db -- doctor --pending-ok || failed=1; \
+	fi
+	# AI suggestions (#260) are optional: a missing key is only a note.
+	if $(SUDO) grep -qs '^ANTHROPIC_API_KEY=.' $(AI_ENV_FILE) /etc/$(SERVICE_NAME)/$(SERVICE_NAME).env; then \
+		echo "  ok    ANTHROPIC_API_KEY set (AI suggestions on /review/)"; \
+	else \
+		echo "  note  ANTHROPIC_API_KEY is unset, so AI suggestions on /review/ are off; to turn them on, add the ANTHROPIC_API_KEY secret to the prod environment (Settings > Environments) and rerun the Continuous Deployment workflow"; \
 	fi
 	if [ "$(SERVER_NAME)" = "_" ] || [ "$(SERVER_NAME)" = "example.com" ]; then \
 		echo "  note  SERVER_NAME is '$(SERVER_NAME)', a placeholder; pass your own hostname to serve TLS"; \

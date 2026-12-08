@@ -187,6 +187,17 @@ The readable English is written and agreed by a small invited council
   renderings, the literal where there is none, in Greek word order, each
   piece linked to its source. "Start a version from this" puts it in the
   editor with its alignment; it is not a version until a member saves it.
+- **AI suggestions.** On the new-version editor, "Suggest with AI" (#260)
+  asks a model for the verse's readable English, from its Greek words
+  (lemmas, parsing, concordance glosses), the literal layer, the council's
+  versions, the readable English around it, the chapter and verse notes, and
+  the name and footnote rules. The reply fills the editor; the server
+  refuses one that is not a single plain verse (footnotes allowed). Saved,
+  it is an ordinary version, marked "started from an AI suggestion" in its
+  history. `POST /review/<book>/<chapter>/<verse>/suggest` (members only)
+  answers `{ text }`, or `{ error }` with 503 when `ANTHROPIC_API_KEY` is
+  unset or the model is unavailable, 429 past 10 suggestions per member per
+  hour, 504 after 30 seconds, and 502 when the reply is not a verse.
 - **Approvals.** A member approves one version of a verse and can withdraw.
   Only a version whose alignment covers every Greek and every English word
   can be approved or accepted (#200). A version is accepted when every
@@ -388,7 +399,8 @@ If `nginx -t` rejects a freshly installed config, the previous files are restore
 and nginx is never reloaded, so a bad deploy cannot take the site down.
 
 `/etc/$SERVICE_NAME/$SERVICE_NAME.env` is for host-specific overrides and
-secrets. Deploys never overwrite it.
+secrets. Deploys never overwrite it. `GSB_SUGGEST_MODEL` there names a model
+for AI suggestions (#260) other than `claude-sonnet-5-5`.
 
 Two more files hold the council database settings, and every CD deploy
 rewrites them from the repository secrets (`make deploy/secrets`), so nothing
@@ -399,6 +411,14 @@ about the database is edited by hand:
   `$SERVICE_NAME.env`, so it wins.
 - `/etc/$SERVICE_NAME/db-ca.crt` (mode 0644): the cluster's CA certificate.
   A systemd environment file cannot hold its several lines.
+
+One more holds the key for AI suggestions on the review pages (#260), from
+the optional `ANTHROPIC_API_KEY` secret:
+
+- `/etc/$SERVICE_NAME/anthropic.env` (root's, mode 0600): `ANTHROPIC_API_KEY`.
+  A deploy without the secret keeps the file as it is. With no key the server
+  runs as usual, the Suggest with AI button says the suggestions are off, and
+  `make deploy/doctor` notes it without failing.
 
 A deploy by hand on the server (no secrets handed over) keeps them as they are.
 
@@ -456,6 +476,9 @@ with a notice. No repository variables are needed; these are optional:
   Each deploy sends them over SSH on stdin, never on a command line or in a
   log, and installs them as above, so a changed secret takes effect on the
   next deploy.
+- `ANTHROPIC_API_KEY` (secret, in the `prod` environment): the model key for
+  AI suggestions (#260), sent and installed the same way. Without it the
+  suggestions are off and the deploy goes on.
 - `SSH_KNOWN_HOSTS` (secret): the output of `ssh-keyscan -H openlxx.org`, to
   pin the host key. Without it the key is trusted on first use each run, with a
   warning.

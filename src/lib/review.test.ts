@@ -2,13 +2,14 @@ import express from "express";
 import { randomUUID } from "node:crypto";
 import type { AddressInfo } from "node:net";
 import pg from "pg";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
+import type { AskModel } from "../council/ai-suggest.js";
 import { councilUnavailableHandler } from "../council/db.js";
 import { countActiveMembers } from "../council/queries/review_sql.js";
 import { createUser } from "../council/queries/users_sql.js";
 import { ALIGNED, skipWithoutCouncilDb, withRollback } from "../council/testing.js";
 import { fromExpressApp } from "./rest/application.js";
-import { requireAdmin, requireMember } from "../council/auth.js";
+import { councilAuth, CSRF_COOKIE, requireAdmin, requireMember } from "../council/auth.js";
 import { approve, forceAccept } from "../council/approvals.js";
 import { listAccepted, listApprovals } from "../council/queries/approvals_sql.js";
 import { createThread, setResolved } from "../council/queries/threads_sql.js";
@@ -22,6 +23,7 @@ import {
   progressHandler,
   reviewHandler,
   saveVersionHandler,
+  suggestHandler,
   withdrawHandler,
   type ReviewPages,
 } from "./site.js";
@@ -91,9 +93,13 @@ async function serve(
   council: pg.ClientBase | pg.Pool,
   run: (base: string) => Promise<void>,
   memberId?: number,
-  role: "member" | "admin" = "member"
+  role: "member" | "admin" = "member",
+  ask?: AskModel | null
 ) {
-  const app = fromExpressApp(express(), { council: council as pg.Pool });
+  const app = fromExpressApp(express(), {
+    council: council as pg.Pool,
+    ...(ask !== undefined && { ask }),
+  });
   app.use(express.urlencoded({ extended: false }), (_req, res, next) => {
     res.locals.member = memberId ? { id: memberId, name: "versions", role } : null;
     res.locals.csrf = "t";
@@ -106,6 +112,7 @@ async function serve(
   app.post("/review/:book/:chapter/:verse/withdraw", requireMember, withdrawHandler(pages));
   app.post("/review/:book/:chapter/:verse/accept", ...requireAdmin, acceptHandler(pages));
   app.post("/review/:book/:chapter/:verse/align", requireMember, alignHandler(pages));
+  app.post("/review/:book/:chapter/:verse/suggest", requireMember, suggestHandler(pages));
   app.use(councilUnavailableHandler("production"));
   const server = await new Promise<ReturnType<typeof app.listen>>((resolve) => {
     const s = app.listen(0, "127.0.0.1", () => resolve(s));
@@ -445,6 +452,116 @@ describe("progressHandler", () => {
           });
           expect((await fetch(`${base}/review/nonesuch/`)).status).toBe(404);
         });
+      })
+  );
+});
+
+describe("suggestHandler (#260)", () => {
+  // Never connected: every request here is answered before the database.
+  const offline = new pg.Pool({ host: "127.0.0.1", port: 1 });
+
+  /** The real councilAuth and requireMember, as src/main.ts mounts them; MEMBER stubs a session. */
+  async function withAuth(run: (base: string) => Promise<void>, member = false) {
+    const app = fromExpressApp(express(), { council: offline });
+    app.use("/review", councilAuth());
+    if (member)
+      app.use((_req, res, next) => {
+        res.locals.member = { id: 1, name: "m", role: "member" };
+        next();
+      });
+    app.post("/review/:book/:chapter/:verse/suggest", requireMember, suggestHandler(pages));
+    const server = await new Promise<ReturnType<typeof app.listen>>((resolve) => {
+      const s = app.listen(0, "127.0.0.1", () => resolve(s));
+    });
+    try {
+      await run(`http://127.0.0.1:${(server.address() as AddressInfo).port}`);
+    } finally {
+      server.close();
+    }
+  }
+  const post = (base: string, csrf: string, cookie = csrf) =>
+    fetch(`${base}/review/genesis/31/1/suggest`, {
+      method: "POST",
+      headers: {
+        cookie: `${CSRF_COOKIE}=${cookie}`,
+        "content-type": "application/x-www-form-urlencoded",
+      },
+      body: new URLSearchParams({ _csrf: csrf }),
+    });
+
+  it("refuses a signed-out visitor and a bad CSRF token, before anything else", () =>
+    withAuth(async (base) => {
+      expect((await post(base, "t")).status).toBe(403);
+      expect((await post(base, "wrong", "t")).status).toBe(403);
+    }));
+
+  it("answers 503 to a member while ANTHROPIC_API_KEY is unset, and the server still builds", () => {
+    vi.stubEnv("ANTHROPIC_API_KEY", "");
+    return withAuth(async (base) => {
+      expect((await post(base, "wrong", "t")).status).toBe(403);
+      const res = await post(base, "t");
+      expect(res.status).toBe(503);
+      expect(await res.json()).toEqual({
+        error: "AI suggestions are not configured on this server.",
+      });
+    }, true).finally(() => vi.unstubAllEnvs());
+  });
+
+  it.skipIf(skipWithoutCouncilDb)(
+    "fills the text from the model, and a save from it is an ordinary version marked as AI-started",
+    () =>
+      withRollback(async (db) => {
+        const user = await createUser(db, {
+          displayName: `ai-${randomUUID()}`,
+          passwordHash: "x",
+          role: "member",
+        });
+        const prompts: string[] = [];
+        const ask: AskModel = async (_system, prompt) => {
+          prompts.push(prompt);
+          return prompts.length === 1 ? "In the [beginning](at the start)." : "**Not a verse**";
+        };
+        await serve(
+          db,
+          async (base) => {
+            const suggest = () => fetch(`${base}/review/genesis/31/1/suggest`, { method: "POST" });
+            const first = await suggest();
+            expect(first.status).toBe(200);
+            const { text } = (await first.json()) as { text: string };
+            expect(text).toBe("In the [beginning](at the start).");
+            expect(prompts[0]).toContain("ἀρχῇ; lemma ἀρχή");
+            expect(prompts[0]).toContain("In the beginning");
+            const bad = await suggest();
+            expect(bad.status).toBe(502);
+            expect(((await bad.json()) as { error: string }).error).toContain("markup");
+            const saved = await fetch(`${base}/review/genesis/31/1/`, {
+              method: "POST",
+              redirect: "manual",
+              body: new URLSearchParams({ text, base: "0", ai: "1" }),
+            });
+            expect(saved.headers.get("location")).toBe(
+              "/review/genesis/31/1/?saved=1&base=0#versions"
+            );
+            await fetch(`${base}/review/genesis/31/1/`, {
+              method: "POST",
+              redirect: "manual",
+              body: new URLSearchParams({ text: "At the start.", base: "1" }),
+            });
+            const versions = await listVersions(db, { refs: [REF] });
+            expect(versions.map((v) => [v.number, v.fromAi])).toEqual([
+              [1, true],
+              [2, false],
+            ]);
+            // Past the hourly limit: 429, without asking the model.
+            for (let i = 0; i < 8; i++) await suggest();
+            const asked = prompts.length;
+            expect((await suggest()).status).toBe(429);
+            expect(prompts.length).toBe(asked);
+          },
+          user!.id,
+          "member",
+          ask
+        );
       })
   );
 });

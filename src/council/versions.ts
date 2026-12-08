@@ -67,6 +67,8 @@ export const saveVersion = (
     readonly text: string;
     readonly author: number;
     readonly alignment?: VersionAlignment;
+    /** Started from an AI suggestion (#260): shown in the version's history. */
+    readonly fromAi?: boolean;
   }
 ): Promise<{ readonly number: number; readonly saved: boolean }> =>
   inTransaction(db, async (tx) => {
@@ -88,6 +90,7 @@ export const saveVersion = (
         text: args.text,
         author: args.author,
         aligned: args.alignment?.aligned ?? false,
+        fromAi: args.fromAi ?? false,
       });
       if (row) {
         if (groups.length)
