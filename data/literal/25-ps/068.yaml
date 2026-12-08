@@ -43,7 +43,7 @@
     - ["of the sea,", 13, 14]
     - ["and", 15]
     - ["squall", [16, squall, "καταιγίς"]]
-    - ["drowned", [17, drown, "καταποντίζω"]]
+    - ["sank", [17, drown, "καταποντίζω"]]
     - ["me.", 18]
 
 - verse: 4
@@ -257,7 +257,7 @@
     - ["not", 1]
     - ["squall", [4, squall, "καταιγίς"]]
     - ["of water", 5]
-    - ["drown", {cont: 3}]
+    - ["sink", {cont: 3}]
     - ["me,", 2]
     - ["nor", 6]
     - ["let", [7, swallow, "καταπίνω"]]

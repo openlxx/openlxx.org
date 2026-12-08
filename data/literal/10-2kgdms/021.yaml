@@ -611,7 +611,7 @@
     - ["and", 29]
     - ["even", 30]
     - ["he", 31]
-    - ["was borne", 32]
+    - ["was born", [32, be-born]]
     - ["to Rhapha.", [33, unrendered], [34, name, "Ῥαφά"]]
 
 - verse: 21
@@ -634,7 +634,7 @@
   literal:
     - ["The four", 1, 2]
     - ["these", 3]
-    - ["were borne", [4, bear, "τίκτω"]]
+    - ["were born", [4, be-born, "τίκτω"]]
     - ["descendants", [5, descendant, "ἀπόγονος"]]
     - ["of the giants", 6, [7, giant, "γίγας"]]
     - ["in", 8]

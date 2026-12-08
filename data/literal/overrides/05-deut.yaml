@@ -955,9 +955,6 @@
 - word: "deut.10.1#14"
   sense: just-as
   why: "δύο πλάκας λιθίνας ὥσπερ τὰς πρώτας: a plain comparison, \"just as the first\"; \"as if\" would make the tablets a pretense."
-- word: "deut.10.22#18"
-  sense: as-it-were
-  why: "ὡσεὶ τὰ ἄστρα: a comparison, \"as it were the stars\"; \"about\" is for numbers."
 - word: "deut.11.2#5"
   sense: not
   why: "ὅτι οὐχὶ τὰ παιδία ὑμῶν: the negation of the clause, \"that not your little children\", not the answer \"no\"."
@@ -974,9 +971,6 @@
 - word: "deut.11.10#12"
   sense: just-as
   why: "οὐχ ὥσπερ γῆ Αἰγύπτου ἐστίν: a comparison of fact, \"not just as\", not \"as if\"."
-- word: "deut.11.10#28"
-  sense: as-it-were
-  why: "ὡσεὶ κῆπον λαχανίας: a comparison, not \"about\" with a number."
 - word: "deut.11.11#9"
   after: "[is]"
   why: "ἡ δὲ γῆ ... γῆ ὀρεινὴ καὶ πεδινή: verbless, the second γῆ is the predicate."
@@ -1802,7 +1796,7 @@
   literal:
     - ["[There]"]
     - ["will not be", 1, 2]
-    - ["gears", 3]
+    - ["articles", 3]
     - ["of man", 4]
     - ["upon", 5]
     - ["woman,", 6]
@@ -2298,9 +2292,6 @@
   lemma: "ἔκλειψις"
   tag: "N-DSF"
   why: "ἐν ἐκλείψει πάντων: the noun after ἐν, beside ἐν λιμῷ, not the verb \"will fail\"."
-- word: "deut.28.49#11"
-  sense: as-it-were
-  why: "ὡσεί of likeness, not of number."
 - word: "deut.28.49#17"
   tag: "V-FDI-2S"
   why: "ἔθνος ὃ οὐκ ἀκούσῃ τῆς φωνῆς αὐτοῦ: the future middle second person, \"whose voice you will not hear\"; not a subjunctive."
@@ -2328,9 +2319,6 @@
   lemma: "θλίβω"
   tag: "V-FAI-3S"
   why: "As 28:53#27."
-- word: "deut.28.62#10"
-  sense: as-it-were
-  why: "ὡσεί of likeness, not of number."
 - word: "deut.28.63#2"
   subject: "it"
   why: "καὶ ἔσται ὃν τρόπον: impersonal (as 27:2#2)."
@@ -2469,9 +2457,6 @@
 - word: "deut.29.28#21"
   sense: land
   why: "εἰς γῆν ἑτέραν: another country."
-- word: "deut.29.28#23"
-  sense: as-it-were
-  why: "ὡσεὶ νῦν: likeness, \"as it were now\", not number (as 28:49)."
 - word: "deut.29.29#2"
   after: "[things] [are]"
   why: "τὰ κρυπτὰ Κυρίῳ: the adjective as a noun, and verbless; \"The hidden to the Lord\" does not read."
@@ -2767,12 +2752,6 @@
 - word: "deut.32.2#8"
   subject: ""
   why: "καταβήτω ὡς δρόσος τὰ ῥήματά μου: the subject follows, as #1."
-- word: "deut.32.2#14"
-  sense: as-it-were
-  why: "ὡσεὶ ὄμβρος: a comparison, not \"about\" of number."
-- word: "deut.32.2#19"
-  sense: as-it-were
-  why: "ὡσεὶ νιφετός: a comparison, as #14."
 - word: "deut.32.5#9"
   sense: pervert
   why: "γενεὰ σκολιὰ καὶ διεστραμμένη: a perverted generation (Philippians 2:15), not turned aside from a task."
@@ -2911,8 +2890,9 @@
   sense: set-aflame
   why: "φλέξει θεμέλια ὀρέων: the fire will set the foundations aflame; with the intransitive sense the neuter plural object was made the subject."
 - word: "deut.32.25#15"
-  sense: be-installed
-  why: "καθεστηκότος πρεσβύτου: the intransitive perfect, an old man settled in years; \"having installed\" made him the one who installs."
+  sense: settled
+  english: "settled"
+  why: "καθεστηκότος πρεσβύτου: the intransitive perfect, an old man settled in years; \"having installed\" made him the one who installs. καθεστηκώς of a thing that has taken its place: \"settled\", not \"having been installed\" (owner, 2026-12-07, #86, O31)."
 - word: "deut.32.27#22"
   sense: not
   why: "καὶ οὐχὶ Κύριος ἐποίησεν: \"and not [the] Lord made\"; the separate \"no\" (as 4:26) reads as an answer and loses the denial."
@@ -3243,3 +3223,5 @@
 - word: "deut.2.24#30"
   sense: against
   why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+
+# #86 O31 (owner, 2026-12-07): καθίστημι "settled", the intransitive perfect

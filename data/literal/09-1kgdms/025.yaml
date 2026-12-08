@@ -493,7 +493,7 @@
     - ["of raisin", [23, raisin, "σταφίς"]]
     - ["and", 24]
     - ["two hundred", 25]
-    - ["fig cakes,", [26, fig-cake, "παλάθη"]]
+    - ["pressed cakes,", [26, fig-cake, "παλάθη"]]
     - ["and", 27]
     - ["put", 28]
     - ["upon", 29]
@@ -1057,7 +1057,7 @@
   literal:
     - ["and", 1]
     - ["it came to be", 2]
-    - ["about", 3]
+    - ["about", [3, about]]
     - ["ten", 4]
     - ["days", 5]
     - ["and", 6]

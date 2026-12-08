@@ -124,7 +124,7 @@
   status: draft
   literal:
     - ["So", 1]
-    - ["I will sing praise", [2, sing-praise]]
+    - ["I will sing praise", 2]
     - ["to your", 5]
     - ["name", [3, absorbed], 4]
     - ["into", 6]

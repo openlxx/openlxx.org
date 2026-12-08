@@ -480,12 +480,12 @@
 
 - lemma: "ὡσεί"
   senses:
-    - sense: about
-      gloss: ["about"]
-      why: "As it were, about, with a measure (Genesis 21:16 ὡσεὶ τόξου βολήν; Luke 3:23 ὡσεὶ ἐτῶν τριάκοντα; Acts 2:41). \"About\" keeps it apart from ὡς \"as\"."
     - sense: as-it-were
       gloss: ["as it were"]
-      why: "Of likeness, not of a measure: as it were, like (Genesis 19:28 ὡσεὶ ἀτμὶς καμίνου; Matthew 3:16 ὡσεὶ περιστεράν; Luke 22:44). Chosen by word override."
+      why: "Of likeness, not of a measure: as it were, like (Genesis 19:28 ὡσεὶ ἀτμὶς καμίνου; Matthew 3:16 ὡσεὶ περιστεράν; Luke 22:44). The default (owner, 2026-12-07, #86, O33): most uses are comparisons, not numbers."
+    - sense: about
+      gloss: ["about"]
+      why: "As it were, about, with a measure (Genesis 21:16 ὡσεὶ τόξου βολήν; Luke 3:23 ὡσεὶ ἐτῶν τριάκοντα; Acts 2:41). \"About\" keeps it apart from ὡς \"as\". Chosen by word override before a number or a measure (owner, 2026-12-07, #86, O33)."
 
 - lemma: "Ὠσερημά"
   senses:

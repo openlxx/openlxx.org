@@ -156,7 +156,7 @@
     - ["heart,", [8, absorbed], 9]
     - ["I will sing", [11, sing, "ᾄδω"]]
     - ["and", 12]
-    - ["I will sing praise.", [13, sing-praise]]
+    - ["I will sing praise.", 13]
 
 - verse: 9
   status: draft
@@ -179,7 +179,7 @@
     - ["in", 3]
     - ["peoples,", 4]
     - ["lord,", 5]
-    - ["I will sing praise", [6, sing-praise]]
+    - ["I will sing praise", 6]
     - ["to you", 7]
     - ["in", 8]
     - ["nations;", 9]

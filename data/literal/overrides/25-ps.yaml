@@ -67,9 +67,6 @@
 - word: "ps.118.175#10"
   tag: "N-NPN"
   why: "τὰ κρίματά σου is the subject of βοηθήσει: \"your decisions will help me\"."
-- word: "ps.118.176#2"
-  sense: as-it-were
-  why: "ὡσεὶ πρόβατον: likeness, not a measure."
 - verse: "ps.118.85"
   why: "διηγήσαντό μοι παράνομοι ἀδολεσχίας: παράνομοι is the subject (substantive adjective, ursinia-vff.69 (1)) and ἀδολεσχίας the accusative plural object; the rules gave \"They related to me lawbreaking of musing\"."
   literal:
@@ -1315,9 +1312,6 @@
 - word: "ps.139.3#3"
   tag: "N-APF"
   why: "ἀδικίας is the object of ἐλογίσαντο, accusative plural, not \"of unrighteousness\"."
-- word: "ps.139.4#4"
-  sense: as-it-were
-  why: "ὡσεὶ ὄφεως: a comparison, \"as it were of serpent\", not \"about\"."
 - verse: "ps.139.6"
   why: "ἔκρυψαν ὑπερήφανοι παγίδα μοι: the substantive adjective is the subject (\"arrogant [ones] hid\"), but the rules made it an adjective of παγίδα (\"they hid arrogant trap\"; ursinia-vff.69 (1)). ἐχόμενα τρίβου is the middle \"holding to path\" (beside the path, as judg.4.11#24), and the neuter plural participle had been taken as the subject of ἔθεντο (\"snare put to me\")."
   literal:
@@ -1355,9 +1349,6 @@
 - word: "ps.140.5#3"
   after: "[one]"
   why: "παιδεύσει με δίκαιος: the substantive adjective is the subject (the rule, round 4); \"[one]\" supplied, \"Righteous will discipline me\" reads as a name."
-- word: "ps.140.7#1"
-  sense: as-it-were
-  why: "ὡσεὶ πάχος γῆς: a comparison, not a measure."
 - verse: "ps.141.5"
   why: "οὐκ ἦν ὁ ἐπιγινώσκων με / οὐκ ἔστιν ὁ ἐκζητῶν τὴν ψυχήν μου: existential, \"there was not [one] recognizing me\"; the rules split the participle from its object (\"the [one] recognizing was not me\", \"the [one] seeking out is not my soul\"), which says the opposite. κατενόουν and ἐπέβλεπον stay first singular (the psalmist; person-unsure checked)."
   literal:
@@ -1488,7 +1479,7 @@
     - ["and", 6]
     - ["let them throw around", [7, throw-around, "περιβάλλω"]]
     - ["ignominy", [8, ignominy, "αἰσχύνη"]]
-    - ["about", 9]
+    - ["as it were", 9]
     - ["their", 11]
     - ["doublet.", [10, doublet, "διπλοΐς"]]
 - word: "ps.110.1#13"
@@ -1582,12 +1573,12 @@
   literal:
     - ["they encircled", 1]
     - ["me", 2]
-    - ["about", 3]
+    - ["as it were", 3]
     - ["bees", [4, bee, "μέλισσα"]]
     - ["honeycomb,", [5, honeycomb, "κηρίον"]]
     - ["and", 6]
     - ["were kindled", 7]
-    - ["about", 8]
+    - ["as it were", 8]
     - ["fire", 9]
     - ["in", 10]
     - ["thorns,", [11, thorn, "ἄκανθα"]]
@@ -1777,13 +1768,13 @@
     - ["the wine", 14, 15]
     - ["were plucking.", [11, pluck, "ψάλλω"]]
 - verse: "ps.68.16"
-  why: "μή με καταποντισάτω καταιγίς: a pronoun between μή and the third person imperative gave \"Not me let squall drown\"; and φρέαρ (neuter) after συνσχέτω was not taken as its subject, \"let him/her/it restrain upon me well\" (rule faults: negation past an object pronoun; neuter subject after its verb, ursinia-vff.66 (5)). Written \"let not X drown me\" as the rules write μή + third imperative."
+  why: "μή με καταποντισάτω καταιγίς: a pronoun between μή and the third person imperative gave \"Not me let squall sink\"; and φρέαρ (neuter) after συνσχέτω was not taken as its subject, \"let him/her/it restrain upon me well\" (rule faults: negation past an object pronoun; neuter subject after its verb, ursinia-vff.66 (5)). Written \"let not X sink me\" as the rules write μή + third imperative."
   literal:
     - ["Let", [3, drown, "καταποντίζω"]]
     - ["not", 1]
     - ["squall", [4, squall, "καταιγίς"]]
     - ["of water", 5]
-    - ["drown", {cont: 3}]
+    - ["sink", {cont: 3}]
     - ["me,", 2]
     - ["nor", 6]
     - ["let", [7, swallow, "καταπίνω"]]
@@ -1904,12 +1895,6 @@
 - word: "ps.16.10#8"
   subject: ""
   why: "τὸ στόμα αὐτῶν is the subject of ἐλάλησεν; the rules supplied \"he/she/it\" beside it (rule fault, ursinia-vff.69 (2))."
-- word: "ps.16.12#3"
-  sense: as-it-were
-  why: "ὡσεὶ λέων: likeness, not a measure (\"about\")."
-- word: "ps.16.12#9"
-  sense: as-it-were
-  why: "ὡσεὶ σκύμνος: likeness, as #3."
 - word: "ps.16.14#27"
   sense: let-go
   why: "ἀφῆκαν τὰ κατάλοιπα τοῖς νηπίοις αὐτῶν: they let go (left) the residue to their infants, not \"forgave\"."
@@ -2083,9 +2068,6 @@
 - word: "ps.70.5#8"
   after: "[is]"
   why: "Verbless clause: \"[the] Lord my hope out of my youth\" does not read."
-- word: "ps.70.7#1"
-  sense: as-it-were
-  why: "ὡσεὶ τέρας: likeness, not a measure (\"about\"), as 16:12."
 - word: "ps.70.7#7"
   after: "[are]"
   why: "Verbless clause: \"and you powerful helper\" does not read."
@@ -2107,9 +2089,6 @@
 - word: "ps.70.23#3"
   tag: "N-NPN"
   why: "τὰ χείλη μου is the subject of ἀγαλλιάσονται; read as the object it got \"they\" beside it (rule fault, ursinia-vff.66 (5))."
-- word: "ps.70.23#6"
-  sense: sing-praise
-  why: "ὅταν ψάλω σοι: as 70:22#11."
 - word: "ps.71.4#15"
   lemma: "ταπεινόω"
   tag: "V-FAI-3S"
@@ -2177,15 +2156,6 @@
 - word: "ps.73.3#17"
   after: "[things]"
   why: "ἐν τοῖς ἁγίοις σου, the adjective as a noun (your holy places): \"in your holy\" does not read."
-- word: "ps.71.6#8"
-  sense: as-it-were
-  why: "ὡσεὶ σταγόνες: likeness, not a measure (\"about\"), as 16:12."
-- word: "ps.71.16#21"
-  sense: as-it-were
-  why: "ὡσεὶ χόρτος: likeness, as 16:12."
-- word: "ps.72.20#1"
-  sense: as-it-were
-  why: "ὡσεὶ ἐνύπνιον: likeness, as 16:12."
 - word: "ps.73.12#7"
   subject: ""
   why: "ὁ βασιλεὺς ἡμῶν is the subject of εἰργάσατο; \"he/she/it\" doubled it."
@@ -2208,24 +2178,12 @@
   english: "his/its"
   why: "τὸ ὄνομα αὐτοῦ: the Lord's name, not the people's (\"its\"); open form."
 # Psalms 37-42
-- word: "ps.37.5#9"
-  sense: as-it-were
-  why: "ὡσεὶ φορτίον βαρύ: likeness, not a measure."
 - word: "ps.37.8#9"
   subject: "[there]"
   why: "καὶ οὐκ ἔστιν ἴασις: existential, as 37:4."
 - word: "ps.37.10#3"
   after: "[is]"
   why: "ἐναντίον σου πᾶσα ἡ ἐπιθυμία μου: verbless; \"in front of you all my desire\" does not read."
-- word: "ps.37.14#3"
-  sense: as-it-were
-  why: "ὡσεὶ κωφός: likeness, not a measure."
-- word: "ps.37.14#8"
-  sense: as-it-were
-  why: "ὡσεὶ ἄλαλος: likeness."
-- word: "ps.37.15#3"
-  sense: as-it-were
-  why: "ὡσεὶ ἄνθρωπος: likeness."
 - word: "ps.37.18#2"
   after: "[am]"
   why: "ἐγὼ εἰς μάστιγας ἕτοιμος: verbless; \"I into lashes ready\" does not read."
@@ -2235,9 +2193,6 @@
 - word: "ps.38.6#9"
   after: "[is]"
   why: "ἡ ὑπόστασίς μου ὡσεὶ οὐδέν: verbless; does not read without it."
-- word: "ps.38.6#11"
-  sense: as-it-were
-  why: "ὡσεὶ οὐδέν: likeness, not a measure."
 - word: "ps.38.6#17"
   after: "[are]"
   why: "τὰ σύμπαντα ματαιότης: verbless; \"the all together vanity\" does not read."
@@ -2685,9 +2640,6 @@
 - word: "ps.120.7#7"
   tag: "V-AAO-3S"
   why: "φυλάξαι τὴν ψυχήν σου: optative of wish beside the futures, as ps.40.3#2."
-- word: "ps.126.4#1"
-  sense: as-it-were
-  why: "ὡσεὶ βέλη: likeness, not a measure, as ps.37.5#9."
 - verse: "ps.120.3"
   why: "ὁ φυλάσσων σε: σε is the participle's object; the rules left it after the verb (\"the [one] guarding will doze you\", wrong case role; rule fault ursinia-vff.63 (6)). μηδέ + future: \"nor will doze\"."
   literal:
@@ -2938,33 +2890,9 @@
 - word: "ps.101.4#2"
   subject: ""
   why: "ἐξέλιπον ὡσεὶ καπνὸς αἱ ἡμέραι μου: the subject stands after the ὡσεί phrase and was not moved; no pronoun beside the stated subject."
-- word: "ps.101.4#3"
-  sense: as-it-were
-  why: "ὡσεὶ καπνός: likeness, not a measure."
-- word: "ps.101.4#12"
-  sense: as-it-were
-  why: "ὡσεὶ φρύγιον: likeness, not a measure."
-- word: "ps.101.5#2"
-  sense: as-it-were
-  why: "ὡσεὶ χόρτος: likeness, not a measure."
-- word: "ps.101.7#5"
-  sense: as-it-were
-  why: "ὡσεὶ νυκτικόραξ: likeness, not a measure."
-- word: "ps.101.8#4"
-  sense: as-it-were
-  why: "ὡσεὶ στρουθίον: likeness, not a measure."
-- word: "ps.101.10#3"
-  sense: as-it-were
-  why: "ὡσεὶ ἄρτον: likeness, not a measure."
 - word: "ps.101.10#5"
   tag: "V-2AAI-1S"
   why: "ἔφαγον: the psalmist, as ἐκίρνων beside it (\"my draught ... I was blending\")."
-- word: "ps.101.12#4"
-  sense: as-it-were
-  why: "ὡσεὶ σκιά: likeness, not a measure."
-- word: "ps.101.12#9"
-  sense: as-it-were
-  why: "ὡσεὶ χόρτος: likeness, not a measure."
 - verse: "ps.101.14"
   why: "τοῦ οἰκτειρῆσαι αὐτήν: αὐτήν is Zion, the object of the pitying, not its subject (the rules, inf-subject-by-rule, gave \"of her pitying\", a wrong actor). Both ὅτι give the reason; the verbless first ὅτι clause takes \"[it is]\"."
   literal:
@@ -2990,9 +2918,6 @@
 - word: "ps.101.23#9"
   tag: "N-APF"
   why: "καὶ βασιλείας: accusative plural, joined to λαούς as the subject of συναχθῆναι (\"peoples and kingdoms\"), not \"of kingdom\"."
-- word: "ps.101.27#12"
-  sense: as-it-were
-  why: "ὡσεὶ περιβόλαιον: likeness, not a measure."
 - word: "ps.101.29#14"
   subject: ""
   why: "τὸ σπέρμα αὐτῶν ... κατευθυνθήσεται: the subject stands before the verb; no pronoun beside it."
@@ -3017,15 +2942,9 @@
 - word: "ps.102.12#7"
   sense: put-far
   why: "ἐμάκρυνεν ἀφ’ ἡμῶν τὰς ἀνομίας ἡμῶν: transitive, removing the lawlessnesses, \"put far\"; not \"went far\"."
-- word: "ps.102.15#2"
-  sense: as-it-were
-  why: "ὡσεὶ χόρτος: likeness, not a measure."
 - word: "ps.102.15#6"
   english: "his/its"
   why: "αἱ ἡμέραι αὐτοῦ: the human's (ἄνθρωπος), not the grass's; the open form."
-- word: "ps.102.15#7"
-  sense: as-it-were
-  why: "ὡσεὶ ἄνθος: likeness, not a measure."
 - word: "ps.102.16#2"
   sense: wind
   tag: "N-NSN"
@@ -3054,9 +2973,6 @@
 - word: "ps.103.1#14"
   sense: how
   why: "ὡς ἐμεγαλύνθης σφόδρα: an exclamation, \"how you were magnified\", not a comparison."
-- word: "ps.103.2#8"
-  sense: as-it-were
-  why: "ὡσεὶ δέρριν: likeness, not a measure."
 - word: "ps.103.6#3"
   after: "[is]"
   why: "Verbless ἄβυσσος ὡς ἱμάτιον τὸ περιβόλαιον αὐτοῦ (on ἱμάτιον: before τό it landed after the moved possessive)."
@@ -3269,9 +3185,6 @@
 - word: "ps.96.3#10"
   english: "his/its"
   why: "τοὺς ἐχθροὺς αὐτοῦ: the nearest noun πῦρ gave \"its\"; the open form."
-- word: "ps.96.5#4"
-  sense: as-it-were
-  why: "ὡσεὶ κηρός: likeness, not a measure."
 - word: "ps.97.1#23"
   english: "his/its"
   why: "ὁ βραχίων ὁ ἅγιος αὐτοῦ: the Lord's arm, like ἡ δεξιὰ αὐτοῦ before it; the rules gave \"its\". The open form."
@@ -3363,15 +3276,9 @@
     - ["lawlessness", 7]
     - ["the whole", 9, 8]
     - ["day?", 10]
-- word: "ps.51.4#6"
-  sense: as-it-were
-  why: "ὡσεὶ ξυρόν: likeness, not a measure."
 - word: "ps.51.10#1"
   after: "[am]"
   why: "ἐγὼ δὲ ὡσεὶ ἐλαία: verbless; without \"[am]\" \"I as it were ... olive\" does not read."
-- word: "ps.51.10#3"
-  sense: as-it-were
-  why: "ὡσεὶ ἐλαία: likeness, not a measure."
 - word: "ps.51.11#13"
   after: "[it is]"
   why: "ὅτι χρηστόν: verbless clause, does not read without \"[it is]\"."
@@ -3395,9 +3302,6 @@
   lemma: "δειλία"
   tag: "N-NSF"
   why: "δειλία θανάτου ἐπέπεσεν: the noun, subject of ἐπέπεσεν, not the imperative of δειλιάω."
-- word: "ps.54.7#7"
-  sense: as-it-were
-  why: "ὡσεὶ περιστερᾶς: likeness, not a measure."
 - word: "ps.54.10#9"
   tag: "V-2AAI-1S"
   why: "εἶδον: the psalmist, \"I saw\" (he prays in the first person, 54:7-8)."
@@ -3509,12 +3413,6 @@
 - word: "ps.21.11#19"
   after: "[is]"
   why: "Verbless: θλίψις ἐγγύς."
-- word: "ps.21.15#1"
-  sense: as-it-were
-  why: "ὡσεί without a numeral is a comparison, not \"about\" (approximately)."
-- word: "ps.21.15#14"
-  sense: as-it-were
-  why: "As #1."
 - word: "ps.21.17#7"
   english: "of [ones] doing evil"
   why: "πονηρευομένων, the persons of the gathering; \"of doing evil\" read as an act."
@@ -4015,9 +3913,6 @@
   after: "[is]"
   why: "αὕτη ἡ ὁδὸς αὐτῶν σκάνδαλον αὐτοῖς: verbless; does not read as a clause."
 # Coordinator: ψάλλω + dative of God, as across the Psalms
-- word: "ps.91.2#7"
-  sense: sing-praise
-  why: "ψάλλειν τῷ ὀνόματί σου: the dative is the one praised, not an accompaniment (\"pluck with your name\"); sing-praise as ψαλῶ σοι elsewhere in the Psalms."
 - word: "ps.67.12#9"
   english: "with much"
   why: "πολλῇ with a singular mass noun: \"much\", the singular of the sense many/much; it carries the phrase's \"with\" (see #8), as an english override drops a helper."
@@ -4104,3 +3999,19 @@
 - word: "ps.118.170#3"
   sense: plea
   why: "τὸ ἀξίωμά μου εἰσέλθοι ἐνώπιόν σου: what the psalmist asks, parallel to ἡ δέησίς μου (118:169); \"plea\", not \"assessment\" (#277)."
+
+# #86 O34 (owner, 2026-12-07): ψάλλω "pluck" where an instrument or a player is meant
+- word: "ps.67.26#4"
+  sense: pluck
+  why: "ψαλλόντων ἐν μέσῳ νεανίδων τυμπανιστριῶν: players among the drummers, \"pluck\" (owner, 2026-12-07, #86, O34)."
+
+# #86 O25 (owner, 2026-12-07): στερέωμα "firm footing" where it is not the sky
+- word: "ps.17.3#2"
+  sense: firm-footing
+  why: "στερέωμα not of the sky: what is made firm, \"firm footing\" (owner, 2026-12-07, #86, O25)."
+- word: "ps.70.3#13"
+  sense: firm-footing
+  why: "στερέωμα not of the sky: what is made firm, \"firm footing\" (owner, 2026-12-07, #86, O25)."
+- word: "ps.72.4#10"
+  sense: firm-footing
+  why: "στερέωμα not of the sky: what is made firm, \"firm footing\" (owner, 2026-12-07, #86, O25)."

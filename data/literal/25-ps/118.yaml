@@ -296,7 +296,7 @@
     - ["sat,", 3]
     - ["against", [5, against]]
     - ["me", 6]
-    - ["they were defaming;", [7, defame, "καταλαλέω"]]
+    - ["they were talking against;", [7, defame, "καταλαλέω"]]
     - ["but", 9]
     - ["your", 11]
     - ["bondman", [8, absorbed], [10, bondman, "δοῦλος"]]
@@ -2427,7 +2427,7 @@
   status: draft
   literal:
     - ["I wandered", [1, wander, "πλανάω"]]
-    - ["as it were", [2, as-it-were]]
+    - ["as it were", 2]
     - ["having perished", [4, perish]]
     - ["sheep;", 3]
     - ["make live", [5, make-live, "ζάω"]]

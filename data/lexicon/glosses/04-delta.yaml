@@ -1074,7 +1074,11 @@
     - sense: devil
       person: true
       gloss: ["devil", "devils"]
-      why: "(LXX, supplied.) Slanderer, accuser (διαβάλλω \"slander\"): Καὶ ἔστη διάβολος ἐν τῷ Ἰσραήλ, καὶ ἐπέσεισεν τὸν Δαυείδ (1 Chronicles 21:1); in the New Testament ὁ διάβολος, the devil (Matthew 4:1; John 8:44; Revelation 12:9). \"Devil\", the word the New Testament use has made English, so that both testaments agree; kept apart from Σατάν/Σατανᾶς. For the owner: \"accuser\" or \"slanderer\" would be the etymological gloss."
+      why: "(LXX, supplied.) Slanderer, accuser (διαβάλλω \"slander\"): Καὶ ἔστη διάβολος ἐν τῷ Ἰσραήλ, καὶ ἐπέσεισεν τὸν Δαυείδ (1 Chronicles 21:1); in the New Testament ὁ διάβολος, the devil (Matthew 4:1; John 8:44; Revelation 12:9). \"Devil\", the word the New Testament use has made English, so that both testaments agree; kept apart from Σατάν/Σατανᾶς. Of a man, the sense `slanderer` (owner, 2026-12-07, #86, O27)."
+    - sense: slanderer
+      person: true
+      gloss: ["slanderer", "slanderers"]
+      why: "Of a man: the noun of διαβάλλω \"denounce\", naming what he does: Haman, οὐ γὰρ ἄξιος ὁ διάβολος τῆς αὐλῆς τοῦ βασιλέως (Esther 7:4), and τὰ ὑπάρχοντα Ἁμὰν τοῦ διαβόλου (8:1). Chosen by word override; \"devil\" stays elsewhere (owner, 2026-12-07, #86, O27)."
 
 - lemma: "διαβουλεύομαι"
   senses:
@@ -1429,7 +1433,7 @@
   senses:
     - sense: cogitation
       gloss: ["cogitation", "cogitations"]
-      why: "(LXX form supplied.) A reasoning through, thought, design (διαλογίζομαι \"reason\"): τοῖς διαλογισμοῖς σου οὐκ ἔστιν τίς ὁμοιωθήσεται (Psalm 39:6), God's designs; Luke 2:35; Romans 1:21; Matthew 15:19 (evil reasonings). \"Cogitation\" because \"reasoning\" is a form of διαλογίζομαι's gloss, \"thought\" of ὑπολαμβάνω's and φρονέω's, \"deliberation\" διαβούλιον's and \"design\" διανόησις's. For the owner: a stiff word."
+      why: "(LXX form supplied.) A reasoning through, thought, design (διαλογίζομαι \"reason\"): τοῖς διαλογισμοῖς σου οὐκ ἔστιν τίς ὁμοιωθήσεται (Psalm 39:6), God's designs; Luke 2:35; Romans 1:21; Matthew 15:19 (evil reasonings). \"Cogitation\" because \"reasoning\" is a form of διαλογίζομαι's gloss, \"thought\" of ὑπολαμβάνω's and φρονέω's, \"deliberation\" διαβούλιον's and \"design\" διανόησις's. Put to the owner and confirmed (2026-12-07, #86, O57): a stiff word."
 
 - lemma: "διάλυσις"
   senses:
@@ -1954,7 +1958,7 @@
   senses:
     - sense: mandate
       gloss: ["mandate", "mandates"]
-      why: "An order laid down (διατάσσω): Hebrews 11:23 τὸ διάταγμα τοῦ βασιλέως; ἡ διασάφησις τοῦ διατάγματος οὗ ἔδωκεν Ἀρσαρθαθά (2 Esdras 7:11). \"Mandate\" keeps it apart from διαταγή \"directive\", γνώμη \"resolution\", δογματίζω \"decree\" and ἔκθεμα (proposed \"edict\"). For the owner: \"edict\" is the usual English here."
+      why: "An order laid down (διατάσσω): Hebrews 11:23 τὸ διάταγμα τοῦ βασιλέως; ἡ διασάφησις τοῦ διατάγματος οὗ ἔδωκεν Ἀρσαρθαθά (2 Esdras 7:11). \"Mandate\" keeps it apart from διαταγή \"directive\", γνώμη \"resolution\", δογματίζω \"decree\" and ἔκθεμα (proposed \"edict\"). Put to the owner and confirmed (2026-12-07, #86, O57): \"edict\" is the usual English here."
 
 - lemma: "διάταξις"
   senses:
@@ -2251,7 +2255,7 @@
   senses:
     - sense: lesson
       gloss: ["lesson", "lessons"]
-      why: "Teaching, what is taught, the noun of διδάσκω \"teach\": in the title εἰς διδαχήν (Psalm 59:1); Matthew 7:28; Acts 2:42. \"Lesson\" because \"teaching\" is a form of διδάσκω's gloss, διδασκαλία has \"doctrine\" and παράγγελμα \"instruction\". For the owner: the New Testament's usual \"teaching\" would share διδάσκω's -ing form."
+      why: "Teaching, what is taught, the noun of διδάσκω \"teach\": in the title εἰς διδαχήν (Psalm 59:1); Matthew 7:28; Acts 2:42. \"Lesson\" because \"teaching\" is a form of διδάσκω's gloss, διδασκαλία has \"doctrine\" and παράγγελμα \"instruction\". Put to the owner and confirmed (2026-12-07, #86, O57): the New Testament's usual \"teaching\" would share διδάσκω's -ing form."
 
 - lemma: "δίδραχμον"
   senses:
@@ -2573,7 +2577,7 @@
   senses:
     - sense: control
       gloss: ["control", "controlled", "controls", "controlling"]
-      why: "(LXX, supplied.) To manage a household (διά + οἰκέω), and so to administer, govern: Ναβουχοδονοσὸρ βασιλεὺς διοικῶν πόλεις καὶ χώρας (Old Greek, Daniel 3:1). \"Control\" because οἰκονομέω has \"administer\", χειρίζω \"manage\" and others \"govern\" and \"direct\"; its noun διοικητής is \"administrator\". For the owner: \"control\" was chosen only to keep one English word per Greek word."
+      why: "(LXX, supplied.) To manage a household (διά + οἰκέω), and so to administer, govern: Ναβουχοδονοσὸρ βασιλεὺς διοικῶν πόλεις καὶ χώρας (Old Greek, Daniel 3:1). \"Control\" because οἰκονομέω has \"administer\", χειρίζω \"manage\" and others \"govern\" and \"direct\"; its noun διοικητής is \"administrator\". Put to the owner and confirmed (2026-12-07, #86, O57): \"control\" was chosen only to keep one English word per Greek word."
 
 - lemma: "διοικητής"
   senses:

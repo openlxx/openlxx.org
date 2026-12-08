@@ -68,7 +68,7 @@
   literal:
     - ["they did not stand", 1, 2]
     - ["in", 3]
-    - ["firmament", [4, firmament, "στερέωμα"]]
+    - ["firm footing", [4, firm-footing, "στερέωμα"]]
     - ["and", 5]
     - ["gathered", 6]
     - ["flocks", [7, flock, "ποίμνιον"]]
@@ -200,7 +200,7 @@
     - ["wall,", [16, wall, "τοῖχος"]]
     - ["and", 17]
     - ["they", 18]
-    - ["anoint", [19, anoint, "ἀλείφω"]]
+    - ["rub", [19, anoint, "ἀλείφω"]]
     - ["it,", 20]
     - ["he/she/it will fall.", 21]
 
@@ -209,7 +209,7 @@
   literal:
     - ["Say", 1]
     - ["to", [2, to]]
-    - ["the [ones] anointing,", 3, [4, anoint, "ἀλείφω"]]
+    - ["the [ones] rubbing,", 3, [4, anoint, "ἀλείφω"]]
     - ["He/she/it will fall,", 5]
     - ["and", 6]
     - ["[there]"]
@@ -247,7 +247,7 @@
     - ["your", 15]
     - ["smearing", [13, absorbed], [14, smearing, "ἀλοιφή"]]
     - ["which", {cont: 12}, 16]
-    - ["you anointed?", [17, anoint, "ἀλείφω"]]
+    - ["you rubbed?", [17, anoint, "ἀλείφω"]]
 
 - verse: 13
   status: draft
@@ -287,7 +287,7 @@
     - ["I will dig down", [2, dig-down, "κατασκάπτω"]]
     - ["the wall", 3, [4, wall, "τοῖχος"]]
     - ["which", 5]
-    - ["you anointed,", [6, anoint, "ἀλείφω"]]
+    - ["you rubbed,", [6, anoint, "ἀλείφω"]]
     - ["he/she/it will fall;", 7]
     - ["and", 8]
     - ["I will put", 9]
@@ -323,7 +323,7 @@
     - ["the wall", 7, [8, wall, "τοῖχος"]]
     - ["and", 9]
     - ["upon", 10]
-    - ["the [ones] anointing", 11, [12, anoint, "ἀλείφω"]]
+    - ["the [ones] rubbing", 11, [12, anoint, "ἀλείφω"]]
     - ["it,", 13]
     - ["he/she/it will fall.", 14]
     - ["And", 15]
@@ -333,7 +333,7 @@
     - ["The wall", 21, [22, wall, "τοῖχος"]]
     - ["is not", 19, 20]
     - ["not even", 23]
-    - ["the [ones] anointing", 24, [25, anoint, "ἀλείφω"]]
+    - ["the [ones] rubbing", 24, [25, anoint, "ἀλείφω"]]
     - ["it", 26]
 
 - verse: 16

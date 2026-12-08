@@ -1214,6 +1214,10 @@
     - sense: come-on
       gloss: ["come on"]
       why: "(LXX sense, supplied.) The imperative ἄγε used as an interjection urging someone, \"come on\": Ἄγε δὴ αὐλίσθητι (Judges 19:6), the father pressing the Levite to stay; James 4:13; 5:1 ἄγε νῦν. No one is brought, so \"bring\" would mislead; set by word override."
+    - sense: keep-feast
+      verb: ["hold", "held", "held"]
+      gloss: ["hold", "held", "holds", "holding"]
+      why: "Of a day or feast, to observe it, a Greek idiom (ἄγειν ἡμέραν/ἑορτήν): καὶ ἦγον αὐτὴν ἡμέραν ἀναπαύσεως μετὰ χαρᾶς (Esther 9:17), ἄγειν τε τὴν τεσσαρεσκαιδεκάτην καὶ τὴν πεντεκαιδεκάτην τοῦ Ἀδάρ (9:21). \"Hold\", as a day is held; \"bring\" a day reads wrong. Chosen by word override (owner, 2026-12-07, #86, O28)."
 
 - lemma: "ἀγωγή"
   senses:
@@ -3504,7 +3508,7 @@
   senses:
     - sense: whoop
       gloss: ["whoop", "whoops"]
-      why: "(LXX, supplied.) A shout, a loud cry raised by a crowd, from ἀλαλάζω \"yell\": καὶ οὐκ ἦν πλῆθος ἐν τοῖς ἀλαλάγμασιν αὐτῶν (Psalm 43:13). \"Whoop\" because ἀλαλάζω and ἀλαλαγμός already have \"yell\", κραυγή \"outcry\" and βοή \"cry\". For the owner: what the shouts in 43:13 are (of buyers, of victory) the Greek does not say."
+      why: "(LXX, supplied.) A shout, a loud cry raised by a crowd, from ἀλαλάζω \"yell\": καὶ οὐκ ἦν πλῆθος ἐν τοῖς ἀλαλάγμασιν αὐτῶν (Psalm 43:13). \"Whoop\" because ἀλαλάζω and ἀλαλαγμός already have \"yell\", κραυγή \"outcry\" and βοή \"cry\". Put to the owner and confirmed (2026-12-07, #86, O57): what the shouts in 43:13 are (of buyers, of victory) the Greek does not say."
 
 - lemma: "ἀλαλαγμός"
   senses:
@@ -3628,8 +3632,8 @@
 - lemma: "ἀλείφω"
   senses:
     - sense: anoint
-      gloss: ["anoint", "anointed", "anoints", "anointing"]
-      why: "(LXX form supplied.) To smear with oil, anoint (Genesis 31:13 ἤλειψάς μοι ἐκεῖ στήλην, the pillar at Bethel; Mark 6:13; James 5:14). χρίω, when it comes, will need another English word."
+      gloss: ["rub", "rubbed", "rubs", "rubbing"]
+      why: "(LXX form supplied.) To smear with oil, anoint (Genesis 31:13 ἤλειψάς μοι ἐκεῖ στήλην, the pillar at Bethel; Mark 6:13; James 5:14). ἀλείφω is to rub on, oil or plaster (Ezekiel 13:10-15), so \"rub\"; χρίω keeps \"anoint\" (owner, 2026-12-07, #86, O42)."
 
 - lemma: "ἀλέκτωρ"
   senses:
@@ -4786,7 +4790,7 @@
   senses:
     - sense: honey-cake
       gloss: ["honey cake", "honey cakes"]
-      why: "(LXX, supplied.) A kind of cake given with a loaf to every Israelite when the ark came in: ἄρτον ἕνα ἀρτοκοπικὸν καὶ ἀμορείτην (1 Chronicles 16:3; Swete's ει for ι). The word is rare; taken as a sweet cake made with honey, but the exact kind is uncertain. For the owner."
+      why: "(LXX, supplied.) A kind of cake given with a loaf to every Israelite when the ark came in: ἄρτον ἕνα ἀρτοκοπικὸν καὶ ἀμορείτην (1 Chronicles 16:3; Swete's ει for ι). The word is rare; taken as a sweet cake made with honey, but the exact kind is uncertain. Put to the owner and confirmed (2026-12-07, #86, O57)."
 
 - lemma: "Ἀμορραῖος"
   senses:
@@ -5124,7 +5128,7 @@
   senses:
     - sense: tuck
       gloss: ["tuck"]
-      why: "(LXX, supplied.) A throwing up; of dress, the part of a garment thrown up or tucked up at the waist: ἀφεῖλεν τῶν μανδυῶν αὐτῶν τὸ ἥμισυ ἕως τῆς ἀναβολῆς (1 Chronicles 19:4), half of the cloaks cut off as far as the tuck, a shaming of David's servants with their shaving. Acts 25:17 has the other sense, delay (a separate sense when the New Testament is done). \"Tuck\" because \"fold\" and \"wrap\" are taken (μάνδρα, περιβόλαιον). For the owner."
+      why: "(LXX, supplied.) A throwing up; of dress, the part of a garment thrown up or tucked up at the waist: ἀφεῖλεν τῶν μανδυῶν αὐτῶν τὸ ἥμισυ ἕως τῆς ἀναβολῆς (1 Chronicles 19:4), half of the cloaks cut off as far as the tuck, a shaming of David's servants with their shaving. Acts 25:17 has the other sense, delay (a separate sense when the New Testament is done). \"Tuck\" because \"fold\" and \"wrap\" are taken (μάνδρα, περιβόλαιον). Put to the owner and confirmed (2026-12-07, #86, O57)."
 
 - lemma: "ἀναβράζω"
   senses:
@@ -5458,7 +5462,7 @@
   senses:
     - sense: lifter
       gloss: ["lifter", "lifters"]
-      why: "(LXX, supplied.) An implement for taking up (ἀναλαμβάνω \"take up\"), a ladle or scoop among the bronze vessels of the temple: τοὺς ποδιστῆρας καὶ τοὺς ἀναλημπτῆρας καὶ τοὺς λέβητας (2 Chronicles 4:16). \"Lifter\" keeps the root and stays apart from κύαθος \"ladle\". For the owner: the exact vessel is uncertain."
+      why: "(LXX, supplied.) An implement for taking up (ἀναλαμβάνω \"take up\"), a ladle or scoop among the bronze vessels of the temple: τοὺς ποδιστῆρας καὶ τοὺς ἀναλημπτῆρας καὶ τοὺς λέβητας (2 Chronicles 4:16). \"Lifter\" keeps the root and stays apart from κύαθος \"ladle\". Put to the owner and confirmed (2026-12-07, #86, O57): the exact vessel is uncertain."
 
 - lemma: "ἀνάλημψις"
   senses:
@@ -5577,7 +5581,7 @@
   senses:
     - sense: refusal
       gloss: ["refusal", "refusals"]
-      why: "(LXX, supplied.) A throwing back of the head, the Greek sign for no (ἀνανεύω), so a refusal, denial: ὅτι οὐκ ἔστιν ἀνάνευσις ἐν τῷ θανάτῳ αὐτῶν (Psalm 72:4). The meaning in this verse is uncertain (no refusal, no struggle or reluctance in their death); \"refusal\" keeps the word's own sense. For the owner."
+      why: "(LXX, supplied.) A throwing back of the head, the Greek sign for no (ἀνανεύω), so a refusal, denial: ὅτι οὐκ ἔστιν ἀνάνευσις ἐν τῷ θανάτῳ αὐτῶν (Psalm 72:4). The meaning in this verse is uncertain (no refusal, no struggle or reluctance in their death); \"refusal\" keeps the word's own sense. Put to the owner and confirmed (2026-12-07, #86, O57)."
 
 - lemma: "ἀνανεύω"
   senses:
@@ -7570,7 +7574,7 @@
   senses:
     - sense: disallow
       gloss: ["disallow", "disallowed", "disallows", "disallowing"]
-      why: "(LXX form supplied.) To reject on testing, disallow (ἀπό + δοκιμάζω \"prove\"): λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες (Psalm 117:22, quoted at Matthew 21:42; Mark 12:10; Luke 20:17; 1 Peter 2:7); Jeremiah 8:9. \"Reject\" is ἀθετέω's; \"disallow\" (the King James word at 1 Peter 2:4, 7) keeps the testing. For the owner."
+      why: "(LXX form supplied.) To reject on testing, disallow (ἀπό + δοκιμάζω \"prove\"): λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες (Psalm 117:22, quoted at Matthew 21:42; Mark 12:10; Luke 20:17; 1 Peter 2:7); Jeremiah 8:9. \"Reject\" is ἀθετέω's; \"disallow\" (the King James word at 1 Peter 2:4, 7) keeps the testing. Put to the owner and confirmed (2026-12-07, #86, O57)."
 
 - lemma: "ἀπόδομα"
   senses:
@@ -9318,7 +9322,7 @@
   senses:
     - sense: lamb
       gloss: ["lamb", "lambs"]
-      why: "(LXX form supplied.) A lamb, formally a diminutive of ἀρήν: οἱ βουνοὶ ὡς ἀρνία προβάτων (Psalm 113:4); Jeremiah 50:45; John 21:15; the Lamb of Revelation (5:6 and often). \"Lamb\" is already shared by ἀμνός and ἀρήν; \"little lamb\" would not do in Revelation, so ἀρνίον shares it too. For the owner."
+      why: "(LXX form supplied.) A lamb, formally a diminutive of ἀρήν: οἱ βουνοὶ ὡς ἀρνία προβάτων (Psalm 113:4); Jeremiah 50:45; John 21:15; the Lamb of Revelation (5:6 and often). \"Lamb\" is already shared by ἀμνός and ἀρήν; \"little lamb\" would not do in Revelation, so ἀρνίον shares it too. Put to the owner and confirmed (2026-12-07, #86, O57)."
 
 - lemma: "Ἀρνών"
   senses:

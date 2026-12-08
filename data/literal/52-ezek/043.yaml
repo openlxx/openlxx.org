@@ -12,7 +12,7 @@
     - ["me", 3]
     - ["upon", 4]
     - ["the gate", 5, 6]
-    - ["seeing", [7, attributive], [8, see, "βλέπω"]]
+    - ["facing", [7, attributive], [8, face, "βλέπω"]]
     - ["according to", 9]
     - ["easts,", [10, east, "ἀνατολή"]]
     - ["and", 11]
@@ -94,7 +94,7 @@
     - ["according to", 8]
     - ["the way", 9, 10]
     - ["of the gate", 11, 12]
-    - ["seeing", [13, attributive], [14, see, "βλέπω"]]
+    - ["facing", [13, attributive], [14, face, "βλέπω"]]
     - ["according to", 15]
     - ["easts.", [16, east, "ἀνατολή"]]
 
@@ -470,7 +470,7 @@
     - ["and", 34]
     - ["its", 37]
     - ["rungs", [35, absorbed], [36, rung, "κλιμακτήρ"]]
-    - ["seeing", 38]
+    - ["facing", [38, face]]
     - ["according to", 39]
     - ["easts.", [40, east, "ἀνατολή"]]
 

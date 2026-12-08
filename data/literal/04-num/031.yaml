@@ -114,7 +114,7 @@
     - ["the priest;", 20, [21, priest, "ἱερεύς"]]
     - ["and", 22]
     - ["the holy", 23, [25, attributive], 26]
-    - ["gears", 24]
+    - ["articles", 24]
     - ["and", 27]
     - ["the trumpets", 28, 29]
     - ["of the signals", 30, [31, signal, "σημασία"]]
@@ -403,7 +403,7 @@
     - ["and", 4]
     - ["every", [5, every]]
     - ["leather", [7, leather, "δερμάτινος"]]
-    - ["gear", 6]
+    - ["article", 6]
     - ["and", 8]
     - ["every", [9, every]]
     - ["labor", 10]
@@ -412,7 +412,7 @@
     - ["and", 13]
     - ["every", [14, every]]
     - ["wooden", [16, wooden, "ξύλινος"]]
-    - ["gear", 15]
+    - ["article", 15]
     - ["you will purge.", [17, purge, "ἀφαγνίζω"]]
 
 - verse: 21
@@ -950,7 +950,7 @@
     - ["which", 7]
     - ["he/she/it found", 8]
     - ["golden", 10]
-    - ["gear", 9]
+    - ["article", 9]
     - ["and", 11]
     - ["bangle", [12, bangle, "χλιδών"]]
     - ["and", 13]
@@ -982,7 +982,7 @@
     - ["them,", 11]
     - ["every", [12, every]]
     - ["worked", [14, work, "ἐργάζομαι"]]
-    - ["gear;", 13]
+    - ["article;", 13]
 
 - verse: 52
   status: draft

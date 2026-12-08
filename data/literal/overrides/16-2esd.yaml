@@ -597,7 +597,7 @@
     - ["and", 6]
     - ["the gold", 7, 8]
     - ["and", 9]
-    - ["the gears", 10, 11]
+    - ["the articles", 10, 11]
     - ["of firstfruit", [12, firstfruit, "ἀπαρχή"]]
     - ["of house", 13]
     - ["of our", 15]
@@ -1792,3 +1792,22 @@
 - word: "2esd.15.7#9"
   sense: against
   why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+
+# #86 O33 (owner, 2026-12-07): ὡσεί "about" before a number or measure
+- word: "2esd.2.64#5"
+  sense: about
+  why: "ὡσεί before a number or a measure: \"about\", not the default likeness \"as it were\" (owner, 2026-12-07, #86, O33)."
+- word: "2esd.17.66#6"
+  sense: about
+  why: "ὡσεί before a number or a measure: \"about\", not the default likeness \"as it were\" (owner, 2026-12-07, #86, O33)."
+
+# #86 O51 (owner, 2026-12-07): κατάλοιπος "remaining" as an adjective
+- word: "2esd.4.9#11"
+  sense: remaining
+  why: "κατάλοιπος agreeing with its noun, an adjective: \"remaining\" (owner, 2026-12-07, #86, O51)."
+- word: "2esd.4.17#13"
+  sense: remaining
+  why: "κατάλοιπος agreeing with its noun, an adjective: \"remaining\" (owner, 2026-12-07, #86, O51)."
+- word: "2esd.16.1#16"
+  sense: remaining
+  why: "κατάλοιπος agreeing with its noun, an adjective: \"remaining\" (owner, 2026-12-07, #86, O51)."

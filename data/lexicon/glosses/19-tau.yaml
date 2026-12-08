@@ -907,6 +907,10 @@
     - sense: bear
       gloss: ["bear", "bears", "bore", "bearing", "borne"]
       why: "To bear, give birth to (Genesis 3:16; Luke 2:7; John 16:21). γεννάω will take \"beget\" / \"be born\"."
+    - sense: be-born
+      verb: ["bear", "bore", "born"]
+      gloss: ["bear", "bore", "born", "bears", "bearing"]
+      why: "The passive of τίκτω, of the child: ἐτέχθησαν αὐτῷ υἱοί (2 Kingdoms 3:2), Ἐτέχθη υἱὸς τῇ Νωεμίν (Ruth 4:17). \"Born\", not \"borne\": τίκτω only means give birth, and \"borne\" reads as carried (owner, 2026-12-07, #86, O47). Chosen by form row on the passive forms; the active keeps \"has borne\"."
 
 - lemma: "τίλλω"
   senses:
@@ -964,7 +968,7 @@
       why: "Penalty, retribution: τιμωρίαι ὤμοις ἀφρόνων (Proverbs 19:29), τὰς τιμωρίας ἀμφοτέρων (24:22); Hebrews 10:29 πόσῳ χείρονος ... τιμωρίας. Kept apart from ἐκδίκησις \"vengeance\"; τιμωρέω is \"punish\"."
     - sense: succor
       gloss: ["succor"]
-      why: "(LXX, supplied.) Help, aid, the older meaning of τιμωρία (from τιμωρός, a helper or avenger): καὶ παρήγγειλε νηστείαν καὶ δέησιν καὶ τιμωρίαν ζητῆσαι παρὰ τοῦ κυρίου (Daniel 2:18 OG), what Daniel's companions seek from the Lord, where \"punishment\" would misread. Chosen by word override. For the owner: \"help\" is βοήθεια's word elsewhere."
+      why: "(LXX, supplied.) Help, aid, the older meaning of τιμωρία (from τιμωρός, a helper or avenger): καὶ παρήγγειλε νηστείαν καὶ δέησιν καὶ τιμωρίαν ζητῆσαι παρὰ τοῦ κυρίου (Daniel 2:18 OG), what Daniel's companions seek from the Lord, where \"punishment\" would misread. Chosen by word override. Put to the owner and confirmed (2026-12-07, #86, O56): \"help\" is βοήθεια's word elsewhere."
 
 - lemma: "τίναγμα"
   senses:
@@ -1344,7 +1348,7 @@
       voice: active
       intransitive: true
       gloss: ["veer", "veered", "veers", "veering"]
-      why: "(LXX sense.) The passive with no object, to be turned, turn oneself: men of Asher, Manasseh and Zebulun ἐτράπησαν καὶ ἦλθον εἰς Ἰερουσαλήμ (2 Chronicles 30:11), turned and came. \"Routed\" would be false; \"veer\" because \"turn\" is στρέφω's. Rendered active. Chosen by form row. For the owner."
+      why: "(LXX sense.) The passive with no object, to be turned, turn oneself: men of Asher, Manasseh and Zebulun ἐτράπησαν καὶ ἦλθον εἰς Ἰερουσαλήμ (2 Chronicles 30:11), turned and came. \"Routed\" would be false; \"veer\" because \"turn\" is στρέφω's. Rendered active. Chosen by form row. Put to the owner and confirmed (2026-12-07, #86, O57)."
 
 - lemma: "τρέφω"
   senses:
@@ -1780,7 +1784,7 @@
     - sense: princess
       person: true
       gloss: ["princess", "princesses"]
-      why: "(LXX, supplied.) Properly sovereignty, absolute rule; at Esther 1:18 it names persons, women of rank: αἱ τυραννίδες αἱ λοιπαὶ τῶν ἀρχόντων ... ἀτιμάσαι τοὺς ἄνδρας αὐτῶν, the princes' wives. \"Princess\" for that use; a sense \"sovereignty\" may be needed in other books. Unsure: flagged for the owner."
+      why: "(LXX, supplied.) Properly sovereignty, absolute rule; at Esther 1:18 it names persons, women of rank: αἱ τυραννίδες αἱ λοιπαὶ τῶν ἀρχόντων ... ἀτιμάσαι τοὺς ἄνδρας αὐτῶν, the princes' wives. \"Princess\" for that use; a sense \"sovereignty\" may be needed in other books. Unsure: flagged for the owner, and confirmed (2026-12-07, #86, O55)."
 
 - lemma: "τύραννος"
   senses:
@@ -1827,7 +1831,7 @@
     - sense: make-sightless
       verb: ["make sightless", "made sightless", "made sightless"]
       gloss: ["make sightless", "made sightless", "makes sightless", "making sightless"]
-      why: "(LXX, supplied.) To blind (τυφλός \"blind\"): καὶ ἐτυφλώθησαν οἱ δοῦλοι τοῦ θεοῦ (Isaiah 42:19); John 12:40 τετύφλωκεν, 2 Corinthians 4:4, 1 John 2:11. \"Make sightless\" because \"blind\" is ἀποτυφλόω's and \"make blind\" ἐκτυφλόω's. For the owner: the New Testament verb will read so too."
+      why: "(LXX, supplied.) To blind (τυφλός \"blind\"): καὶ ἐτυφλώθησαν οἱ δοῦλοι τοῦ θεοῦ (Isaiah 42:19); John 12:40 τετύφλωκεν, 2 Corinthians 4:4, 1 John 2:11. \"Make sightless\" because \"blind\" is ἀποτυφλόω's and \"make blind\" ἐκτυφλόω's. Put to the owner and confirmed (2026-12-07, #86, O57): the New Testament verb will read so too."
 
 - lemma: "τύχη"
   senses:

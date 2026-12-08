@@ -326,6 +326,9 @@
       verb: ["be installed", "was installed", "been installed"]
       gloss: ["be installed", "was installed", "were installed", "is installed", "are installed", "been installed", "being installed"]
       why: "The intransitive second aorist (κατέστην), to be set, take one's place: ἐὰν δὲ καταστῇ μάρτυς ἄδικος κατὰ ἀνθρώπου (Deuteronomy 19:16), a witness taking his stand against a man. The active \"install\" would make the witness install someone; \"be installed\" keeps the English of the lemma. Chosen by form row."
+    - sense: settled
+      gloss: ["settled"]
+      why: "The intransitive perfect participle, of a thing that has taken its place and stays: τὸ καθεστηκὸς ὕδωρ (Ezekiel 34:18), the settled water beside the stirred; μετὰ καθεστηκότος πρεσβύτου (Deuteronomy 32:25), an old man of settled years. Where it means set over (1 Kingdoms 19:20, 22:9) `be-installed` stays. Chosen by word override (owner, 2026-12-07, #86, O31)."
 
 - lemma: "καθό"
   senses:
@@ -794,7 +797,7 @@
     - sense: arch
       plural: "arches"
       gloss: ["arch", "arches"]
-      why: "(LXX, supplied.) A vaulted covering, an arched roof: ὁ στήσας ὡς καμάραν τὸν οὐρανόν (Isaiah 40:22), who set up the heaven as an arch. \"Vault\" would be the closest English, but the owner rejected \"vault\" (as a replacement for \"firmament\", AGENTS.md rule 9), so \"arch\" is used. For the owner."
+      why: "(LXX, supplied.) A vaulted covering, an arched roof: ὁ στήσας ὡς καμάραν τὸν οὐρανόν (Isaiah 40:22), who set up the heaven as an arch. \"Vault\" would be the closest English, but the owner rejected \"vault\" (as a replacement for \"firmament\", AGENTS.md rule 9), so \"arch\" is used. Put to the owner and confirmed (2026-12-07, #86, O55)."
 
 - lemma: "Καμέιν"
   senses:
@@ -1864,8 +1867,9 @@
   senses:
     - sense: defame
       genitive: ""
-      gloss: ["defame", "defamed", "defames", "defaming"]
-      why: "(LXX, supplied.) To speak against, speak ill of: Miriam and Aaron, διὰ τί οὐκ ἐφοβήθητε καταλαλῆσαι κατὰ τοῦ θεράποντός μου Μωυσῆ; (Numbers 12:8); James 4:11; 1 Peter 2:12. \"Defame\" because \"speak against\" would double the κατά that follows it here, and συκοφαντέω has \"slander\"."
+      verb: ["talk against", "talked against", "talked against"]
+      gloss: ["talk against", "talked against", "talks against", "talking against"]
+      why: "(LXX, supplied.) To speak against, speak ill of: Miriam and Aaron, διὰ τί οὐκ ἐφοβήθητε καταλαλῆσαι κατὰ τοῦ θεράποντός μου Μωυσῆ; (Numbers 12:8); James 4:11; 1 Peter 2:12. \"Talk against\", κατά + λαλέω; Malachi 3:16 has no defaming (owner, 2026-12-07, #86, O44). συκοφαντέω has \"slander\"."
 
 - lemma: "καταλαμβάνω"
   senses:
@@ -1966,6 +1970,9 @@
     - sense: residue
       gloss: ["residue"]
       why: "(LXX, supplied.) Left over, remaining; τὸ κατάλοιπον as a noun, what is left: τὸ δὲ κατάλοιπον τοῦ αἵματος \"but the residue of the blood\" (Leviticus 5:9); οἱ κατάλοιποι, Acts 15:17 quoting Amos 9:12. \"Residue\" because λοιπός has \"remaining\" and κατάλειψις \"remainder\"."
+    - sense: remaining
+      gloss: ["remaining"]
+      why: "As an adjective agreeing with its noun: τοῖς καταλοίποις ἔθνεσιν (Ezekiel 36:3), οἱ κατάλοιποι λόγοι Σαλωμών (2 Chronicles 9:29), οἱ κατάλοιποι ἡγεμόνες (Jeremiah 39:3). \"Residue nations\" does not read; shares \"remaining\" with λοιπός. Chosen by word override (owner, 2026-12-07, #86, O51)."
 
 - lemma: "καταλοχισμός"
   senses:
@@ -2287,8 +2294,9 @@
 - lemma: "καταποντίζω"
   senses:
     - sense: drown
-      gloss: ["drown", "drowned", "drowns", "drowning"]
-      why: "To throw into the sea, drown, sink (Matthew 18:6; 14:30 of Peter sinking): the wise woman of Abel to Joab, ἵνα τί καταποντίζεις κληρονομίαν Κυρίου; and Joab, εἰ καταποντιῶ (2 Kingdoms 20:19-20), of swallowing up a city. \"Drown\" is the verb's own picture."
+      verb: ["sink", "sank", "sunk"]
+      gloss: ["sink", "sank", "sunk", "sinks", "sinking"]
+      why: "To throw into the sea, drown, sink (Matthew 18:6; 14:30 of Peter sinking): the wise woman of Abel to Joab, ἵνα τί καταποντίζεις κληρονομίαν Κυρίου; and Joab, εἰ καταποντιῶ (2 Kingdoms 20:19-20), of swallowing up a city. \"Sink\": κατα-ποντίζω, plunge into the sea, and the object can be a thing (Lamentations 2:2) (owner, 2026-12-07, #86, O53)."
 
 - lemma: "καταποντισμός"
   senses:
@@ -3153,6 +3161,11 @@
       verb: ["set straight", "set straight", "set straight"]
       gloss: ["set straight", "sets straight", "setting straight"]
       why: "(LXX, supplied.) To set straight, establish, bring to success (κατά + ὀρθόω): ἡ βασιλεία κατωρθοῦτο ἐν Ἰερουσαλήμ (3 Kingdoms 2:35), the kingdom \"was being set straight\". \"Set straight\" because ὀρθόω and ἀνορθόω have \"set upright\"."
+    - sense: go-right
+      intransitive: true
+      verb: ["go right", "went right", "gone right"]
+      gloss: ["go right", "went right", "gone right", "goes right", "going right"]
+      why: "With no object, to go right, prosper: Οὐ κατορθοῖ ἡ ὁδὸς Κυρίου (Ezekiel 18:29), ἐν ἀγαθοῖς δικαίων κατώρθωσεν πόλις (Proverbs 11:10), σκηναὶ δὲ κατορθούντων στήσονται (14:11). \"Set straight\" wants an object. Chosen by word override (owner, 2026-12-07, #86, O30)."
 
 - lemma: "κατόρθωσις"
   senses:
@@ -3922,7 +3935,7 @@
   senses:
     - sense: crave
       gloss: ["crave", "craved", "craves", "craving"]
-      why: "(LXX, supplied.) To have the cravings of pregnancy, and so to conceive (κίσσα, the craving of a pregnant woman): καὶ ἐν ἁμαρτίαις ἐκίσσησέν με ἡ μήτηρ μου (Psalm 50:7), beside συνελήμφθην (συλλαμβάνω \"conceive\") in the same verse. \"Crave\" is the gloss of its compound ἐγκισσάω, the same root; shared because English has no other word for it. For the owner."
+      why: "(LXX, supplied.) To have the cravings of pregnancy, and so to conceive (κίσσα, the craving of a pregnant woman): καὶ ἐν ἁμαρτίαις ἐκίσσησέν με ἡ μήτηρ μου (Psalm 50:7), beside συνελήμφθην (συλλαμβάνω \"conceive\") in the same verse. \"Crave\" is the gloss of its compound ἐγκισσάω, the same root; shared because English has no other word for it. Put to the owner and confirmed (2026-12-07, #86, O57)."
 
 - lemma: "Κιτιαῖος"
   senses:
@@ -4091,7 +4104,7 @@
   senses:
     - sense: bequest
       gloss: ["bequest", "bequests"]
-      why: "(LXX, supplied.) A giving by lot, an allotted inheritance, the noun of κληροδοτέω \"bequeath\": ἐκληροδότησεν αὐτοὺς ἐν σχοινίῳ κληροδοσίας (Psalm 77:55), the measuring cord of the land given. \"Bequest\" follows the verb's \"bequeath\"; \"allotment\" is σχοίνισμα's and \"apportionment\" μερισμός's. For the owner: the sense is allotment by lot more than a bequest by will."
+      why: "(LXX, supplied.) A giving by lot, an allotted inheritance, the noun of κληροδοτέω \"bequeath\": ἐκληροδότησεν αὐτοὺς ἐν σχοινίῳ κληροδοσίας (Psalm 77:55), the measuring cord of the land given. \"Bequest\" follows the verb's \"bequeath\"; \"allotment\" is σχοίνισμα's and \"apportionment\" μερισμός's. Put to the owner and confirmed (2026-12-07, #86, O57): the sense is allotment by lot more than a bequest by will."
 
 - lemma: "κληροδοτέω"
   senses:
@@ -4975,7 +4988,7 @@
   senses:
     - sense: bulwark
       gloss: ["bulwark", "bulwarks"]
-      why: "(LXX, supplied.) A thing made strong, a source of strength (κραταιόω \"be strong\"): κραταίωμα Κύριος τῶν φοβουμένων αὐτόν (Psalm 24:14), ὅτι κραταίωμά μου καὶ καταφυγή μου εἶ σύ (30:4; 27:8; 42:2). \"Bulwark\" because κράτος has \"might\", ἰσχύς \"strength\", ὀχύρωμα \"stronghold\", ἔρεισμα \"mainstay\", and \"strengthening\" is a form of ἐνισχύω's gloss. For the owner: a near-synonym of the Psalms' refuge words (καταφυγή, ὑπερασπιστής)."
+      why: "(LXX, supplied.) A thing made strong, a source of strength (κραταιόω \"be strong\"): κραταίωμα Κύριος τῶν φοβουμένων αὐτόν (Psalm 24:14), ὅτι κραταίωμά μου καὶ καταφυγή μου εἶ σύ (30:4; 27:8; 42:2). \"Bulwark\" because κράτος has \"might\", ἰσχύς \"strength\", ὀχύρωμα \"stronghold\", ἔρεισμα \"mainstay\", and \"strengthening\" is a form of ἐνισχύω's gloss. Put to the owner and confirmed (2026-12-07, #86, O57): a near-synonym of the Psalms' refuge words (καταφυγή, ὑπερασπιστής)."
 
 - lemma: "κραταιῶς"
   senses:
@@ -5055,9 +5068,9 @@
 - lemma: "κρεμάννυμι"
   senses:
     - sense: hang
-      verb: ["hang", "hanged", "hanged"]
-      gloss: ["hang", "hanged", "hangs", "hanging"]
-      why: "To hang, hang up; of execution (Genesis 40:19, 22, the baker hanged on wood; Acts 5:30; 10:39; Galatians 3:13 quoting Deuteronomy 21:23). \"Hanged\", the past used of execution."
+      verb: ["hang", "hung", "hung"]
+      gloss: ["hang", "hung", "hangs", "hanging"]
+      why: "To hang, hang up; of execution (Genesis 40:19, 22, the baker hanged on wood; Acts 5:30; 10:39; Galatians 3:13 quoting Deuteronomy 21:23). \"Hung\" throughout, of shields (Song 4:4) and of execution alike: the Greek verb is the same for both (owner, 2026-12-07, #86, O46)."
 
 - lemma: "κρεμαστός"
   senses:
@@ -5571,7 +5584,7 @@
       why: "Feminine of κύριος: the mistress of a slave (Genesis 16:4, 8-9); a lady (2 John 1, 5). \"Mistress\" for the relation to the maidservant."
     - sense: lordship
       gloss: ["lordship"]
-      why: "(LXX, supplied.) The abstract noun, lordship, dominion (as κυριεία): ὁ βραχίων μετὰ κυρίας (Isaiah 40:10), the arm [comes] with lordship. \"Lordship\" because δυναστεία has \"dominion\"; for the owner."
+      why: "(LXX, supplied.) The abstract noun, lordship, dominion (as κυριεία): ὁ βραχίων μετὰ κυρίας (Isaiah 40:10), the arm [comes] with lordship. \"Lordship\" because δυναστεία has \"dominion\"; for the owner, and confirmed (2026-12-07, #86, O57)."
 
 - lemma: "κυριεύω"
   senses:

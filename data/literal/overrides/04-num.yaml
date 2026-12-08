@@ -727,12 +727,6 @@
 - word: "num.11.6#6"
   before: "[is]"
   why: "Verbless ἡ ψυχὴ ἡμῶν κατάξηρος: \"our soul parched\" reads as a past verb."
-- word: "num.11.7#4"
-  sense: as-it-were
-  why: "ὡσεί of likeness, not of number."
-- word: "num.11.8#33"
-  sense: as-it-were
-  why: "ὡσεί of likeness, not of number."
 - word: "num.11.10#5"
   english: "them"
   why: "ἤκουσεν ... κλαιόντων αὐτῶν: the genitive is the object of ἀκούω, not a genitive absolute; \"heard they weeping\" (rule fault: genitive absolute after a verb taking the genitive)."
@@ -742,9 +736,6 @@
 - word: "num.11.12#12"
   english: "bear"
   why: "See num.11.12#11."
-- word: "num.11.12#23"
-  sense: as-it-were
-  why: "ὡσεί of likeness, not of number."
 - word: "num.11.25#17"
   english: "him/it"
   why: "τοῦ ἐπ’ αὐτῷ: the spirit upon Moses; the nearest noun πνεύματος gave \"it\"."
@@ -785,18 +776,9 @@
 - word: "num.12.9#5"
   before: "[was]"
   why: "Verbless καὶ ὀργὴ θυμοῦ Κυρίου ἐπ’ αὐτοῖς."
-- word: "num.12.10#12"
-  sense: as-it-were
-  why: "ὡσεί of likeness, not of number."
-- word: "num.12.12#3"
-  sense: as-it-were
-  why: "ὡσεί of likeness, not of number."
 - word: "num.12.12#5"
   english: "to death"
   why: "ἴσον θανάτῳ, equal to death: the dative of ἴσος, not θάνατος's \"by\"."
-- word: "num.12.12#6"
-  sense: as-it-were
-  why: "ὡσεί of likeness, not of number."
 - word: "num.13.3#17"
   before: "[were]"
   why: "Verbless: \"all men leaders of sons of Israel these\" does not read."
@@ -860,9 +842,6 @@
 - word: "num.13.32#34"
   after: "[are]"
   why: "Verbless: \"All the people ... very tall men there\" does not read."
-- word: "num.13.33#10"
-  sense: as-it-were
-  why: "ὡσεί of likeness, not of number (as num.12.12)."
 - word: "num.13.33#13"
   sense: also
   why: "ἀλλὰ καί, \"but also\"."
@@ -890,9 +869,6 @@
 - word: "num.14.14#2"
   sense: also
   why: "ἀλλὰ καί, \"but also\"."
-- word: "num.14.15#6"
-  sense: as-it-were
-  why: "ὡσεί of likeness, not of number."
 - word: "num.14.18#8"
   tag: "N-APF"
   why: "ἀφαιρῶν ἀνομίας καὶ ἀδικίας καὶ ἁμαρτίας: accusative plurals, the objects of the participle, as exod.34.7."
@@ -1366,9 +1342,6 @@
 - word: "num.27.14#34"
   sense: zin
   why: "ἐν Καδὴς ἐν τῇ ἐρήμῳ Σείν: the wilderness of Zin, as #9."
-- word: "num.27.17#26"
-  sense: as-it-were
-  why: "ὡσεὶ πρόβατα: a comparison, \"as it were sheep\", not \"about\" (a number)."
 - word: "num.27.18#19"
   english: "himself/itself"
   why: "ἔχει πνεῦμα ἐν ἑαυτῷ: the reflexive of ὅς, the man; the rule took πνεῦμα. Open form."
@@ -1540,15 +1513,6 @@
 - word: "num.24.5#2"
   after: "[are]"
   why: "Verbless exclamation: \"How good your houses\" does not read."
-- word: "num.24.6#5"
-  sense: as-it-were
-  why: "ὡσεί of likeness, not of number."
-- word: "num.24.6#10"
-  sense: as-it-were
-  why: "ὡσεί of likeness, not of number."
-- word: "num.24.6#15"
-  sense: as-it-were
-  why: "ὡσεί of likeness, not of number."
 - word: "num.24.8#13"
   english: "his/its"
   why: "αὐτοῦ is the people, not the nearest noun: the open form."
@@ -2638,3 +2602,8 @@
 - word: "num.21.1#19"
   sense: against
   why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+
+# #86 O33 (owner, 2026-12-07): ὡσεί "about" before a number or measure
+- word: "num.11.31#27"
+  sense: about
+  why: "ὡσεί before a number or a measure: \"about\", not the default likeness \"as it were\" (owner, 2026-12-07, #86, O33)."

@@ -1058,9 +1058,6 @@
 - word: "judg.14.5#27"
   english: "his/its"
   why: "εἰς συνάντησιν αὐτοῦ: the one met is Samson; the nearest masculine is λέοντος, which gave \"its\"; the open form."
-- word: "judg.14.6#10"
-  sense: as-it-were
-  why: "ὡσεὶ συντρίψει ἔριφον: a comparison, not a number."
 - word: "judg.14.16#45"
   english: "shall I report"
   why: "σοὶ ἀπαγγείλω; a deliberative subjunctive in a question; \"I report\" reads as a present indicative (rule fault, as at Genesis 44:16)."
@@ -1940,3 +1937,11 @@
 - word: "judg.20.30#16"
   sense: against
   why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+
+# #86 O33 (owner, 2026-12-07): ὡσεί "about" before a number or measure
+- word: "judg.3.29#9"
+  sense: about
+  why: "ὡσεί before a number or a measure: \"about\", not the default likeness \"as it were\" (owner, 2026-12-07, #86, O33)."
+- word: "judg.8.10#13"
+  sense: about
+  why: "ὡσεί before a number or a measure: \"about\", not the default likeness \"as it were\" (owner, 2026-12-07, #86, O33)."

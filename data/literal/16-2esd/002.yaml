@@ -712,7 +712,7 @@
     - ["But", 2]
     - ["all", 1]
     - ["the assembly", 3, 4]
-    - ["about", 5]
+    - ["about", [5, about]]
     - ["four", 6]
     - ["myriads", 7]
     - ["two thousand", 8]
