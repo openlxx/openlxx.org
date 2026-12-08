@@ -91,7 +91,7 @@ pilot.
 | File | What |
 |---|---|
 | `apparatus/<book>/v<vol>p<part>-<leaf>.txt` | One leaf's notes, as printed (the source of truth). |
-| `apparatus/<book>/proofread.log` | The proofreading pass: each leaf's notes, and every difference between the two readings, settled on the image (`first`: the first reading was wrong; `proof`: the second; `both`; `format`: two ways to write the same thing). |
+| `apparatus/<book>/proofread.txt` | The proofreading pass: each leaf's notes, and every difference between the two readings, settled on the image (`first`: the first reading was wrong; `proof`: the second; `both`; `format`: two ways to write the same thing). |
 | `apparatus/NN-<id>.tsv` | Generated (`npm run gsb:brooke-mclean -- rows ruth`): one row per witness of each reading, the row format of Swete's apparatus (`data/sources/swete/README.md`, "Rows"). |
 
 ### Leaf file format
@@ -129,7 +129,7 @@ without seeing the first reading, the two are compared note by note
 (`notes` lines), and each difference is settled on an enlarged crop of the
 image. The leaf file is corrected and gets a `# proofread <date>
 brooke-mclean-2` line under `# done`; the differences go to the book's
-`proofread.log`.
+`proofread.txt`.
 
 ### How the parser tells sigla from Latin
 
