@@ -150,6 +150,9 @@ describe("gsb-build on data/sources/ (parity with the committed tables)", () => 
     mkdirSync(join(root, "data"));
     cpSync("data/books.tsv", join(root, "data/books.tsv"));
     symlinkSync(resolve("data/sources"), join(root, "data/sources"));
+    // Our text (#222) reads its recorded decisions beside its output.
+    mkdirSync(join(root, "data/text"));
+    cpSync("data/text/decisions.tsv", join(root, "data/text/decisions.tsv"));
     // The lexicon directory holds more than the build's output: only its
     // .tsv files are the build's to remove.
     mkdirSync(join(root, "data/lexicon"));
@@ -165,7 +168,7 @@ describe("gsb-build on data/sources/ (parity with the committed tables)", () => 
       "NT: merging Nestle 1904 with the Textus Receptus",
       "LXX: 39 of 55 books transcribed",
     ]);
-    expect(lines.slice(-2)).toEqual(["gsb-build: 74 files, 74 changed", ""]);
+    expect(lines.slice(-2)).toEqual(["gsb-build: 76 files, 76 changed", ""]);
     expect(lines).toContain("  data/greek/60-matt.tsv: wrote");
   });
 
@@ -189,7 +192,7 @@ describe("gsb-build on data/sources/ (parity with the committed tables)", () => 
         "LXX: 39 of 55 books transcribed\n" +
         "  data/reports/old.tsv: STRAY (no longer produced by the build)\n" +
         "  data/greek/86-rev.tsv: stale\n" +
-        "gsb-build: 74 files, 2 changed\n",
+        "gsb-build: 76 files, 2 changed\n",
       stderr: "gsb-build: data/ output is out of date -- run `make gsb` to rebuild\n",
     });
   }, 120_000);

@@ -86,6 +86,7 @@ import {
   writeString,
 } from "./guile.js";
 import { bookField, bookFileStem, type BookRow, readBooks } from "./translation.js";
+import { ourTextOutputs } from "./our-text.js";
 import { B_ALONE, bAloneReport, UNRESOLVED, unresolvedReport } from "./witnesses.js";
 
 const PROGRAM = "gsb-build";
@@ -1069,6 +1070,9 @@ function main(args: string[], io: Io): void {
   output(B_ALONE, bAloneReport());
   // Swete's abbreviated readings left unresolved (#272, ./witnesses.ts).
   output(UNRESOLVED, unresolvedReport());
+  // Our text, without the asterisked material (#222, ./our-text.ts).
+  const greek = new Map(outputs);
+  for (const [path, text] of ourTextOutputs((p) => greek.get(p) ?? "")) output(path, text);
   writeOutputs(outputs, options.check, io);
 }
 

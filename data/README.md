@@ -286,6 +286,33 @@ file are listed as "not yet transcribed" in `reports/lxx-coverage.tsv`.
   note, witness, kind, op, reading, status`. The ones that do complete are
   `witness_readings.resolved` in the database (`schema.sql`).
 
+## Our text (#222)
+
+Our Greek text: Swete's, departing from it only by the rules of #222, from
+Greek evidence alone. Written by `make gsb` (`src/gsb/our-text.ts`) for the
+books it covers so far (Daniel). Evidence only for now: the literal layer
+and the site still read Swete's text.
+
+- `text/decisions.tsv` (by hand) — `book, leaf, line, note` (an apparatus
+  entry, as in `sources/swete/apparatus/NN-<id>.tsv`), `decision` (`hold`:
+  the rule is not applied there, pending the owner) and `why`. A decision
+  that names no entry the rule reads fails the build.
+- `text/NN-<id>.tsv` — the verse table, as `sources/swete/NN-<id>.tsv`
+  (`chapter, verse, text`), from the words of `greek/NN-<id>.tsv`. A verse
+  whose every word is left out stays, empty. Where a left-out span ends a
+  sentence, its point passes to the word before it (`Σεναὰρ·`, Dan 1:2).
+- `text/NN-<id>.words.tsv` — every word of Swete's text, numbered as in
+  `greek/`: `ref, n, word, status` (`kept`, `omitted`), `source` (`swete`:
+  the manuscript Swete prints; in Daniel 87), and where it departs from
+  Swete, `rule` (`#222 rule 2`), `witness` (as printed: `87`, `87ᵛⁱᵈ`) and
+  `apparatus` (`leaf:line:note`).
+
+Rule 2 (Origen's signs): where 87 marks words with an asterisk (`※` first
+in the entry's `marks`; not `(om ※)`, 87 lacking the sign), the words of
+Swete's lemma are left out. Obelized words (`÷`, and the dotted forms: see
+`sources/swete/README.md`) are kept. Signs only the Syro-Hexapla gives are
+out under rule 21 and are not in the apparatus rows.
+
 ## `lexicon/strongs.tsv`
 
 `strong, lemma` (Nestle 1904's lemma for the number, else Strong's headword),
