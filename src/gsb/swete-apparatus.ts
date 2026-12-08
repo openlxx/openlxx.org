@@ -1138,7 +1138,11 @@ function pieces(text: string, sg: Sigla): string[] {
   // one side only (num 338 `F |Ιαχειρανει]`, `Ζαραι F|{Σαουλεί}`)
   const spaced = text
     // (round 8) a gap printed with spaces, Job 32:12 `ανταποκρινομενος . . . υμων`
-    .replace(/(?<=\s)\. \. \.(?=\s|$)/gu, "...")
+    // (two points too, as many as printed, Ps 72:17 `εισελθω . . συνω`, #217)
+    .replace(/(?<=\s)\.(?: \.){1,2}(?=\s|$)/gu, (m) => m.replaceAll(" ", ""))
+    // (and points set close after an occurrence, 4 Kgdms 12:4 `συντιμησεως
+    // 1°.. συντ. 2°`, #217)
+    .replace(/(?<=[0-9]°)\.{2,}(?=\s)/gu, " ...")
     // (round 8) a stroke set close after a siglum, then a space: a separator
     // (Job 33:26 `ευξετε A| και δεκτα αυτω εσται] ...`; not `A|ραβωθ`)
     .replace(/(?<=[A-Z𝐴-𝑍ℵΓΔΘΛΠ¹²³*?\p{Lm}])\|(?=\s)/gu, " |")
@@ -1945,6 +1949,32 @@ export function matchLemma(
   words: readonly string[],
   times = 1
 ): { spans: [number, number][] } | { fail: "unmatched" | "ambiguous"; candidates: number } {
+  const m = matchPrinted(lemma, words, times);
+  if (!("fail" in m) || m.fail !== "unmatched") return m;
+  // (#217) two lemma words our text writes as one (Job 4:20 `ουκ ετι]`,
+  // οὐκέτι), where one such pair alone matches
+  const plain = (t: string) => GREEK.test(t) && /^\p{L}+$/u.test(bare(t)) && !/[.(]/u.test(t);
+  const joined = lemma
+    .flatMap((t, i) =>
+      i + 1 < lemma.length && plain(t) && plain(lemma[i + 1])
+        ? [
+            matchPrinted(
+              [...lemma.slice(0, i), t + lemma[i + 1], ...lemma.slice(i + 2)],
+              words,
+              times
+            ),
+          ]
+        : []
+    )
+    .filter((x) => !("fail" in x));
+  return joined.length === 1 ? joined[0] : m;
+}
+
+function matchPrinted(
+  lemma: readonly string[],
+  words: readonly string[],
+  times = 1
+): { spans: [number, number][] } | { fail: "unmatched" | "ambiguous"; candidates: number } {
   const first = caseDecides(matchSpans(lemma, words, times), () =>
     matchSpans(lemma, words, times, false, true)
   );
@@ -2034,7 +2064,10 @@ function matchSpans(
   // (num 11:20-22 `εξ Αιγυπτου...αρκεσει αυτοις 2°`): every end is a
   // place, not the nearest only. (After one word it counts the word, as
   // before: `και καταλυσατε ... υμων 2°`.)
-  const ends = gap >= 0 && lasts.length > 0 && (tail.length >= 2 || allEnds);
+  // (and every end where an occurrence inside the lemma finds none at the
+  // nearest, 3 Kgdms 18:36 `επακουσον 1°...μου 2°`: the first ἐπάκουσον to
+  // the second μου, #217)
+  const ends = gap >= 0 && ((lasts.length > 0 && tail.length >= 2) || allEnds);
   const at = (part: readonly string[], i: number) =>
     part.length > 0 &&
     i + part.length <= words.length &&
@@ -2589,6 +2622,50 @@ export function apparatusRows(
 type Placed = { readonly seq: number; readonly within: string; readonly span: [number, number] };
 
 /**
+ * (#217) Where NOTE's lemma is not in WS but a spelling Swete prints inside
+ * it is (Deut 12:3 `κατασκεψατε B* (κατασκαψ. Bᵃᵇ)]`, our κατασκάψατε;
+ * an ending, Prov 17:8 `παιδια B*ℵ (-δεια BᵃᵇA)]`, our παιδεία): the
+ * places of the lemma read with it, and that reading, which is our text.
+ */
+function spelledInLemma(
+  note: Note,
+  ws: readonly string[],
+  times: number
+): { m: { spans: [number, number][] }; r: Reading } | null {
+  const greek = note.lemma.flatMap((t, i) =>
+    GREEK.test(t) && !t.startsWith("(") && !OCC.test(t) ? [i] : []
+  );
+  for (const r of note.readings) {
+    const k = r.at === undefined ? undefined : greek[r.at];
+    if (k === undefined || r.op !== "" || r.words.length === 0) continue;
+    const words = r.words.length === 1 ? [ending(r.words[0], note.lemma[k])] : r.words;
+    const m = matchLemma(
+      [...note.lemma.slice(0, k), ...words, ...note.lemma.slice(k + 1)],
+      ws,
+      times
+    );
+    if (!("fail" in m)) return { m, r };
+  }
+  return null;
+}
+
+/**
+ * (#217) Where a `bis` or a `(2°)` printed with a reading (Lam 1:21
+ * `ομοιοι εμοι] οιμμοι οιμμοι AQ (οιμοι bis Qᵃ)`) asks for more places
+ * than our text has, and the lemma names none by occurrence: the places it
+ * has, fewer than TIMES.
+ */
+function fewerPlaces(
+  lemma: readonly string[],
+  ws: readonly string[],
+  times: number
+): { spans: [number, number][] } | null {
+  if (times < 2 || lemma.some((t) => OCC.test(t))) return null;
+  const m = matchLemma(lemma, ws, times - 1);
+  return !("fail" in m) ? m : m.fail === "unmatched" ? fewerPlaces(lemma, ws, times - 1) : null;
+}
+
+/**
  * Where LEMMA, ambiguous in WS, stands once between the places of the notes
  * before and after note SEQ on the same verses (PLACED, from a first pass):
  * the words outside them blanked, so their numbers hold. Not for a lemma
@@ -2668,7 +2745,10 @@ function rowsPass(
           // (at a verse named by `item`: how many places there)
           item?: number,
           // (the verses to look in, where not REF: its lettered verses)
-          within: string = ref
+          within: string = ref,
+          // (#217) the kind and reading already set against a spelling in the
+          // lemma: `lemma` for a witness of the lemma's own spelling
+          settled: "" | "spelt" | "lemma" = ""
         ): void => {
           const one = within.includes("-") ? within : printing(within, leaf);
           const words =
@@ -2745,8 +2825,11 @@ function rowsPass(
             const matched = span === null ? [] : ws.slice(span[0] - 1, span[1]);
             // (a reading of our own words where the lemma abbreviates them,
             // num 21:19 `Μανθ.` and F¹ ᵐᵍ's Μανθαναειν, agrees)
+            // (never a witness of a lemma our text spells otherwise, #217:
+            // 2 Esd 8:3 `Σᾱ||ναχια B*ᵛⁱᵈ`, its bar a letter more than our Σαναχιὰ)
             const ours =
               as === "substitution" &&
+              settled !== "lemma" &&
               r !== null &&
               r.words.length === matched.length &&
               r.words.every((w, j) => bare(w) !== "" && bare(w) === bare(matched[j]));
@@ -2868,17 +2951,44 @@ function rowsPass(
             GREEK.test(t) && !t.endsWith(".") && bare(t).length > 4
               ? `${Array.from(bare(t)).slice(0, -2).join("")}.`
               : t;
+          // (#217) and there the lemma without its occurrence, which counts
+          // in the note's own verse (Ezek 10:2 `{χερουβείν 2°} ... item 3, 5`)
           const loose =
             item !== undefined && "fail" in exact
-              ? matchLemma(note.lemma.map(stem), ws, times)
-              : exact;
-          const found = "fail" in loose ? exact : loose;
+              ? [note.lemma.map(stem), note.lemma.filter((t) => !OCC.test(t))]
+                  .map((l) => matchLemma(l, ws, times))
+                  .find((x) => !("fail" in x))
+              : undefined;
+          const missed = loose ?? exact;
+          const spelt =
+            "fail" in missed && missed.fail === "unmatched"
+              ? spelledInLemma(note, ws, times)
+              : null;
+          // Against a spelling in the lemma that is our text, that reading
+          // agrees, and a witness of the lemma's own spelling differs.
+          if (spelt !== null && !settled) {
+            const as = r === spelt.r ? "agrees" : kind === "agrees" ? "substitution" : kind;
+            const read: Reading = r ?? {
+              op: "",
+              words: lemmaWords(note.lemma),
+              witnesses: [witness],
+              marks: [],
+            };
+            return emit(ref, witness, as, read, item, within, r === null ? "lemma" : "spelt");
+          }
+          const found =
+            spelt?.m ??
+            ("fail" in missed && missed.fail === "unmatched" && item === undefined
+              ? fewerPlaces(note.lemma, ws, times)
+              : null) ??
+            missed;
           const ordered =
             "fail" in found && found.fail === "ambiguous" && order !== null && times === 1
               ? byOrder(note.lemma, ws, seq, within, order)
               : null;
           const m = ordered ?? found;
-          if ("fail" in m && wider !== null) return emit(ref, witness, kind, r, item, wider);
+          if ("fail" in m && wider !== null)
+            return emit(ref, witness, kind, r, item, wider, settled);
           if ("fail" in m) return row(m.fail, null);
           const spans =
             only !== undefined && m.spans.length > 1

@@ -85,9 +85,9 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	2:10	183	14	1	{Βανού}	2:10	2	Βανού,	A	substitution		Βανουι		ok
 2esd	2:11	183	15	1	{Βαβεί}	2:11	2	Βαβεί,	A	substitution		Βαβαι		ok
 2esd	2:12	183	16	1	Ασγαδ	2:12	2	Ἀσγάδ,	A	substitution		Αβγαδ		ok
-2esd	2:12	183	16	2	τρεισχειλιοι (τρισχιλ. Bᵇ)				B*	agrees				unmatched
-2esd	2:12	183	16	2	τρεισχειλιοι (τρισχιλ. Bᵇ)				A	substitution		χιλιοι		unmatched
-2esd	2:12	183	16	2	τρεισχειλιοι (τρισχιλ. Bᵇ)				Bᵇ	substitution		τρισχιλ.		unmatched
+2esd	2:12	183	16	2	τρεισχειλιοι (τρισχιλ. Bᵇ)	2:12	3	τρισχίλιοι	B*	substitution		τρεισχειλιοι		ok
+2esd	2:12	183	16	2	τρεισχειλιοι (τρισχιλ. Bᵇ)	2:12	3	τρισχίλιοι	A	substitution		χιλιοι		ok
+2esd	2:12	183	16	2	τρεισχειλιοι (τρισχιλ. Bᵇ)	2:12	3	τρισχίλιοι	Bᵇ	agrees		τρισχιλ.		ok
 2esd	2:13	183	17	1	{Ἀδωνικάν}	2:13	2	Ἀδωνικάν,	A	substitution		Αδωνικαμ		ok
 2esd	2:14	183	18	1	Βαογει	2:14	2	Βαογεί,	Aᵛⁱᵈ	substitution		Βαγουα		ok
 2esd	2:15	183	19	1	{Ἀδίν}	2:15	2	Ἀδίν,	A	substitution		Αδδιν		ok
@@ -548,9 +548,9 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	8:1	194	9	1	οι αρχ.	8:1	3-4	οἱ ἄρχοντες	A	omission	om	οι		ok
 2esd	8:1	194	9	2	{Ἀρθασθὰ}	8:1	14	Ἀρθασθὰ	A	substitution		Αρθασασθα		ok
 2esd	8:2	194	10	1	Τους	8:2	12	Τούς·	A	substitution		Αττους		ok
-2esd	8:3	194	11	1	Σᾱ||ναχια (Σᾱ||αχια Bᵃᵇ)				B*ᵛⁱᵈ	agrees				unmatched
-2esd	8:3	194	11	1	Σᾱ||ναχια (Σᾱ||αχια Bᵃᵇ)				A	substitution		Σαχανια		unmatched
-2esd	8:3	194	11	1	Σᾱ||ναχια (Σᾱ||αχια Bᵃᵇ)				Bᵃᵇ	substitution		Σᾱ||αχια		unmatched
+2esd	8:3	194	11	1	Σᾱ||ναχια (Σᾱ||αχια Bᵃᵇ)	8:3	3	Σαναχιὰ	B*ᵛⁱᵈ	substitution		Σᾱ||ναχια		ok
+2esd	8:3	194	11	1	Σᾱ||ναχια (Σᾱ||αχια Bᵃᵇ)	8:3	3	Σαναχιὰ	A	substitution		Σαχανια		ok
+2esd	8:3	194	11	1	Σᾱ||ναχια (Σᾱ||αχια Bᵃᵇ)	8:3	3	Σαναχιὰ	Bᵃᵇ	agrees		Σᾱ||αχια		ok
 2esd	8:4	194	12	1	απο	8:4	1	ἀπὸ	A	addition	pr	και		ok
 2esd	8:4	194	12	2	{Ἐλιανὰ}	8:4	4	Ἐλιανὰ	A	substitution		Ελια|ανα		ok
 2esd	8:4	194	12	3	{Ζαρειά}	8:4	6	Ζαρειά,	A	substitution		Ζαραια		ok
@@ -1228,10 +1228,10 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	12:16	204	10	3	και τοις καταλοιποις	12:16	21-23	καὶ τοῖς καταλοίποις	ℵ*	omission	om	και τοις καταλοιποις		ok
 2esd	12:16	204	10	3	και τοις καταλοιποις	12:16	21-23	καὶ τοῖς καταλοίποις	ℵᶜ·ᵃ ᵐᵍ ˢᵘᵖ	agrees			hab	ok
 2esd	12:16	205	1	1	απηγγειλα	12:16	31	ἀπήγγειλα.	A¹	agrees		λ	sup ras	ok
-2esd	12:17	205	2	1	διωκοδομησωμεν (διοικοδ. BᵃᵇA)				B*	agrees				unmatched
-2esd	12:17	205	2	1	διωκοδομησωμεν (διοικοδ. BᵃᵇA)				ℵ	substitution		διοικοδομησομεν		unmatched
-2esd	12:17	205	2	1	διωκοδομησωμεν (διοικοδ. BᵃᵇA)				Bᵃᵇ	substitution		διοικοδ.		unmatched
-2esd	12:17	205	2	1	διωκοδομησωμεν (διοικοδ. BᵃᵇA)				A	substitution		διοικοδ.		unmatched
+2esd	12:17	205	2	1	διωκοδομησωμεν (διοικοδ. BᵃᵇA)	12:17	25	διοικοδομήσωμεν	B*	substitution		διωκοδομησωμεν		ok
+2esd	12:17	205	2	1	διωκοδομησωμεν (διοικοδ. BᵃᵇA)	12:17	25	διοικοδομήσωμεν	ℵ	substitution		διοικοδομησομεν		ok
+2esd	12:17	205	2	1	διωκοδομησωμεν (διοικοδ. BᵃᵇA)	12:17	25	διοικοδομήσωμεν	Bᵃᵇ	agrees		διοικοδ.		ok
+2esd	12:17	205	2	1	διωκοδομησωμεν (διοικοδ. BᵃᵇA)	12:17	25	διοικοδομήσωμεν	A	agrees		διοικοδ.		ok
 2esd	12:18	205	3	1	εστιν	12:18	9	ἐστιν	A¹	agrees		εστι	sup ras	ok
 2esd	12:18	205	3	2	{ἀγαθὴ}	12:18	10	ἀγαθὴ	ℵ*	substitution		αγαθα		ok
 2esd	12:18	205	3	2	{ἀγαθὴ}	12:18	10	ἀγαθὴ	ℵᶜ·ᵃ	agrees		αγαθη		ok
@@ -2055,8 +2055,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2esd	17:67	216	5	2	τριακοσιοι	17:67	8	τριακόσιοι	Bᵃᵇ	addition	pr	͵ζ		ok
 2esd	17:67	216	5	2	τριακοσιοι	17:67	8	τριακόσιοι	ℵ	addition	pr	επτακιχιλιοι		ok
 2esd	17:67	216	5	2	τριακοσιοι	17:67	8	τριακόσιοι	A	addition	pr	επτακιχιλιοι	(επτακισχιλιοι)	ok
-2esd	17:67	216	5	3	{ᾄδοντες καὶ ᾄδουσαι}				B*	substitution		αιδοντες, αιδουσαι		unmatched
-2esd	17:67	216	5	3	{ᾄδοντες καὶ ᾄδουσαι}				Bᵃᵇ	substitution		αδ.	bis	unmatched
+2esd	17:67	216	5	3	{ᾄδοντες καὶ ᾄδουσαι}	17:67	12-14	ᾄδοντες καὶ ᾄδουσαι	B*	substitution		αιδοντες, αιδουσαι		ok
+2esd	17:67	216	5	3	{ᾄδοντες καὶ ᾄδουσαι}	17:67	12-14	ᾄδοντες καὶ ᾄδουσαι	Bᵃᵇ	substitution		αδ.	bis	ok
 2esd	17:67	216	5	4	{τεσσεράκοντα}	17:67	16	τεσσεράκοντα	B?	substitution		τεσσαρακοντα		ok
 2esd	17:67	216	5	4	{τεσσεράκοντα}	17:67	16	τεσσεράκοντα	ℵ	substitution		τεσσαρακοντα		ok
 2esd	17:67	216	5	5	πεντε	17:67	17	πέντε·	A	addition	+	ιπποι επτακοσιοι τριακοντα εξ᾽·| ημιονοι διακοσιοι τεσσερα|κοντα πεντε· καμηλοι τετρακο|σιοι τριακοντα πεντε	(68) (69)	ok

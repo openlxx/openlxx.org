@@ -808,8 +808,10 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 2chr	20:19	112	10	2	θεω	20:19	16	θεῷ	A	addition	pr	τω		ok
 2chr	20:20	112	11	1	πρωι	20:20	3	πρωὶ	A	addition	pr	το		ok
 2chr	20:20	112	11	2	εβοησεν	20:20	17	ἐβόησεν	A	addition	+	και ειπεν		ok
-2chr	20:20	112	11	3	{ἐνπιστεύσατε}				Bᵃ?ᵇ	substitution		εμπιστ.	ter	unmatched
-2chr	20:20	112	11	3	{ἐνπιστεύσατε}				A	substitution		εμπιστ.	ter	unmatched
+2chr	20:20	112	11	3	{ἐνπιστεύσατε}	20:20	26	ἐνπιστεύσατε	Bᵃ?ᵇ	substitution		εμπιστ.	ter	ok
+2chr	20:20	112	11	3	{ἐνπιστεύσατε}	20:20	33	ἐνπιστεύσατε	Bᵃ?ᵇ	substitution		εμπιστ.	ter	ok
+2chr	20:20	112	11	3	{ἐνπιστεύσατε}	20:20	26	ἐνπιστεύσατε	A	substitution		εμπιστ.	ter	ok
+2chr	20:20	112	11	3	{ἐνπιστεύσατε}	20:20	33	ἐνπιστεύσατε	A	substitution		εμπιστ.	ter	ok
 2chr	20:20	112	11	4	εν 3°	20:20	27	ἐν	A	omission	om	εν	3°	ok
 2chr	20:21	112	12	1	και αινειν ... εξομολογεισθε	20:21	12-24	καὶ αἰνεῖν τὰ ἅγια ἐν τῷ ἐξελθεῖν ἔμπροσθεν τῆς δυνάμεως· καὶ ἔλεγεν Ἐξομολογεῖσθε	A	omission	om	και αινειν ... εξομολογεισθε		ok
 2chr	20:21	112	12	2	ελεγεν	20:21	23	ἔλεγεν	B*	agrees				ok

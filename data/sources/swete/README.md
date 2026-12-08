@@ -1192,7 +1192,20 @@ as many places (`ουτε 1°,
 2°, 3°`); inside it, the word before it, or where that finds none, the
 words before it (`και εζησεν Καιναν 1°...`); `(2°)` after a manuscript's
 spelling is the place too (`πληθῡ|θεντων (2°) B*]`). Two words joined by a
-comma that do not stand together are apart (`Ισαακ, Ιακωβ`: a gap). A lemma that matches
+comma that do not stand together are apart (`Ισαακ, Ιακωβ`: a gap).
+Where a lemma is still not found (#217): two lemma words our text writes as
+one are one (`ουκ ετι` for οὐκέτι); spaced points are a gap (`εισελθω . .
+συνω`, `συντιμησεως 1°.. συντ. 2°`); an occurrence inside the lemma may end
+at any later place (`επακουσον 1°...μου 2°`: the first ἐπάκουσον to the
+second μου); a spelling printed inside the lemma that is our text stands
+for its word (`κατασκεψατε B* (κατασκαψ. Bᵃᵇ)]` for our κατασκάψατε, an
+ending too, `παιδια B*ℵ (-δεια BᵃᵇA)]`), and then that reading `agrees`
+and a witness of the lemma's own spelling is a `substitution` of it; where
+a `bis` or `(2°)` printed with a reading asks for more places than our text
+has, and the lemma names no occurrence, the places it has (`ομοιοι εμοι]
+... (οιμοι bis Qᵃ)`); at a verse named by `item`, the lemma without its
+occurrence, which counts in the note's own verse (`{χερουβείν 2°} ...
+item 3, 5`). A lemma that matches
 no span (`unmatched`), or more than one with no `1°`/`2°` (`ambiguous`), is
 reported by `apparatus rows` and never guessed. Ruth: 155 notes, 178 rows,
 every lemma matched.

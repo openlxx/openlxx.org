@@ -2459,3 +2459,71 @@ describe("words in a note the collated check took for sigla (#217)", () => {
     expect(collated("D𝐸F", "42:38 {ἂν} εαν 𝐸F", "gen")).toEqual([]);
   });
 });
+
+describe("lemmas that did not match our text (#217)", () => {
+  const rowsOf = (line: string, verses: [string, string][]) =>
+    apparatusRows("deut", [[1, parse(line + "\n")]], new Map(verses)).rows.map((r) => [
+      r[1],
+      r[7],
+      r[9],
+      r[10],
+      r[14],
+    ]);
+  it("joins two lemma words our text writes as one", () => {
+    expect(matchLemma(words("ουκ ετι"), words("μέχρι ἑσπέρας οὐκέτι εἰσίν"))).toEqual({
+      spans: [[3, 3]],
+    });
+  });
+  it("reads a gap printed as spaced points, and after an occurrence", () => {
+    expect(
+      rowsOf("72:17 om εισελθω . . συνω R", [["72:17", "ἕως εἰσέλθω εἰς τὸ ἁγιαστήριον, καὶ συνῶ"]])
+    ).toEqual([["72:17", "2-7", "R", "omission", "ok"]]);
+    const v = "ἀργύριον συντιμήσεως, ἀνὴρ ἀργύριον λαβὼν συντιμήσεως, πᾶν";
+    expect(rowsOf("12:4 συντιμησεως 1°.. συντ. 2°] ανηρ A", [["12:4", v]])[0][1]).toBe("2-6");
+  });
+  it("finds an occurrence inside the lemma at any end, not the nearest only", () => {
+    const v = "Ἰσραήλ, ἐπάκουσόν μου, Κύριε, ἐπάκουσόν μου σήμερον";
+    expect(matchLemma(words("επακουσον 1° ... μου 2°"), words(v))).toEqual({ spans: [[2, 6]] });
+  });
+  it("reads the lemma with a spelling printed inside it that is our text", () => {
+    expect(
+      rowsOf("12:3 κατασκεψατε B* (κατασκαψ. Bᵃᵇ)] κατασκαψετε F", [
+        ["12:3", "καὶ κατασκάψατε τοὺς βωμοὺς"],
+      ])
+    ).toEqual([
+      ["12:3", "2", "B*", "substitution", "ok"],
+      ["12:3", "2", "F", "substitution", "ok"],
+      ["12:3", "2", "Bᵃᵇ", "agrees", "ok"],
+    ]);
+    // an ending
+    expect(
+      rowsOf("17:8 παιδια B* (-δεια A)] pr η A", [["17:8", "μισθὸς χαρίτων παιδεία τοῖς"]])
+    ).toEqual([
+      ["17:8", "3", "B*", "substitution", "ok"],
+      ["17:8", "3", "A", "addition", "ok"],
+      ["17:8", "3", "A", "agrees", "ok"],
+    ]);
+  });
+  it("takes the places our text has where a reading's bis or (2°) asks for more", () => {
+    const v = "ἐκάλεσας καιρόν, ἐγένοντο ὅμοιοι ἐμοί.";
+    expect(rowsOf("1:21 ομοιοι εμοι] οιμμοι οιμμοι A (οιμοι bis Qᵃ)", [["1:21", v]])).toEqual([
+      ["1:21", "4-5", "A", "substitution", "ok"],
+      ["1:21", "4-5", "Qᵃ", "substitution", "ok"],
+    ]);
+    // never where the lemma names its occurrence
+    expect(
+      rowsOf("16:18 ενεπυρισεν 2°] ενεπυρισαν A", [["16:18", "καὶ ἐνεπύρισεν ὁ βασιλεὺς"]])[0][4]
+    ).toBe("unmatched");
+  });
+  it("drops a supplied lemma's occurrence at a verse named by item", () => {
+    const f = parse("10:2 {χερουβείν 2°} χερουβειμ (2°) Q: item 3\n");
+    const verses = new Map([
+      ["10:2", "ἀνὰ μέσον τῶν χερουβείν, καὶ ἐκ μέσου τῶν χερουβεὶν"],
+      ["10:3", "καὶ τὰ χερουβεὶν εἱστήκει"],
+    ]);
+    expect(apparatusRows("ezek", [[1, f]], verses).rows.map((r) => [r[1], r[7], r[14]])).toEqual([
+      ["10:2", "9", "ok"],
+      ["10:3", "3", "ok"],
+    ]);
+  });
+});

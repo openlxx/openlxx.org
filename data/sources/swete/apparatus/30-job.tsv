@@ -384,7 +384,7 @@ job	4:20	548	2	1	και	4:20	1	καὶ	A	omission	om	και		ok
 job	4:20	548	2	2	μεχρι (μεχρις Bᵃᵇ)	4:20	4	μέχρι	ℵ	substitution		εως		ok
 job	4:20	548	2	2	μεχρι (μεχρις Bᵃᵇ)	4:20	4	μέχρι	A	substitution		εως		ok
 job	4:20	548	2	2	μεχρι (μεχρις Bᵃᵇ)	4:20	4	μέχρι	Bᵃᵇ	substitution		μεχρις		ok
-job	4:20	548	2	3	ουκ ετι				A	addition	pr	και		unmatched
+job	4:20	548	2	3	ουκ ετι	4:20	6	οὐκέτι	A	addition	pr	και		ok
 job	4:20	548	2	4	παρα	4:20	8	παρὰ	A	addition	pr	και		ok
 job	4:21	548	3	1	αυτοις	4:21	3	αὐτοῖς	ℵ*	substitution		αυτους		ok
 job	4:21	548	3	1	αυτοις	4:21	3	αὐτοῖς	ℵᶜ·ᵃ	agrees		-τοις		ok
@@ -557,8 +557,8 @@ job	6:25	552	1	1	αληθινου	6:25	5	ἀληθινοῦ	A	addition	pr	ανδ
 job	6:25	552	1	2	ισχυν	6:25	11	ἰσχὺν	A	addition	pr	ρημα ουδε		ok
 job	6:26	552	2	1	ρημασιν με	6:26	5-6	ῥήμασίν με	A	substitution		τα ρηματα μου		ok
 job	6:26	552	2	2	γαρ	6:26	9	γὰρ	A	omission	om	γαρ		ok
-job	6:26	552	2	3	υμων φθεγμα ρηματος				A*	substitution		φθεγματος ρηματος ρηματος υμων		unmatched
-job	6:26	552	2	3	υμων φθεγμα ρηματος				A?	remark		τος ρημα	ras (2°)	unmatched
+job	6:26	552	2	3	υμων φθεγμα ρηματος	6:26	10-12	ὑμῶν φθέγμα ῥήματος	A*	substitution		φθεγματος ρηματος ρηματος υμων		ok
+job	6:26	552	2	3	υμων φθεγμα ρηματος	6:26	10-12	ὑμῶν φθέγμα ῥήματος	A?	remark		τος ρημα	ras (2°)	ok
 job	6:26	552	2	4	{φθέγμα}	6:26	11	φθέγμα	ℵ*	substitution		φθεγματο	(? φθεγμα το)	ok
 job	6:26	552	2	4	{φθέγμα}	6:26	11	φθέγμα	ℵ¹	remark		το	improb	ok
 job	6:27	552	3	1	επ	6:27	3	ἐπ᾽	A	omission	om	επ		ok
@@ -1707,7 +1707,7 @@ job	20:8	576	6	1	φασμα	20:8	10	φάσμα	ℵᶜ·ᵃ	agrees		φασμα		o
 job	20:8	576	6	1	φασμα	20:8	10	φάσμα	A	substitution		φαντασμα		ok
 job	20:9	576	7	1	{προσθήσει}	20:9	5	προσθήσει,	ℵ*	substitution		προσθησεται		ok
 job	20:9	576	7	1	{προσθήσει}	20:9	5	προσθήσει,	ℵᶜ·ᵃ	agrees		προσθησει		ok
-job	20:9	576	7	2	ουκ ετι				A	substitution		ου		unmatched
+job	20:9	576	7	2	ουκ ετι	20:9	7	οὐκέτι	A	substitution		ου		ok
 job	20:9	576	7	3	προσνοησει	20:9	8	προσνοήσει	C	substitution		προνοησει		ok
 job	20:9	576	7	4	αυτου	20:9	12	αὐτοῦ.	A	addition	+	ουκ ετι		ok
 job	20:10	576	8	1	ολεσαισαν	20:10	4	ὀλέσαισαν	A	substitution		θλασιαν		ok
@@ -3804,9 +3804,9 @@ job	39:25	615	13	2	συν	39:25	10	σὺν	A	addition	pr	και		ok
 job	39:25	615	13	3	και	39:25	12	καὶ	ℵ*	omission	om	και		ok
 job	39:25	615	13	3	και	39:25	12	καὶ	ℵ¹⁽ᵛⁱᵈ⁾	agrees		ϗ	hab	ok
 job	39:25	615	13	3	και	39:25	12	καὶ	ℵᶜ·ᵃ	agrees		ϗ	hab	ok
-job	39:25	615	13	4	κραυγης (-γη ℵ¹)				ℵ*	agrees				unmatched
-job	39:25	615	13	4	κραυγης (-γη ℵ¹)				A	addition	+	εκπορευετ,		unmatched
-job	39:25	615	13	4	κραυγης (-γη ℵ¹)				ℵ¹	substitution		-γη		unmatched
+job	39:25	615	13	4	κραυγης (-γη ℵ¹)	39:25	13	κραυγῇ.	ℵ*	substitution		κραυγης		ok
+job	39:25	615	13	4	κραυγης (-γη ℵ¹)	39:25	13	κραυγῇ.	A	addition	+	εκπορευετ,		ok
+job	39:25	615	13	4	κραυγης (-γη ℵ¹)	39:25	13	κραυγῇ.	ℵ¹	agrees		-γη		ok
 job	39:27	615	14	1	επι δε	39:27	1-2	ἐπὶ δὲ	A	substitution		η επι		ok
 job	39:27	615	14	2	σω	39:27	3	σῷ	A	addition	pr	τω		ok
 job	39:27	615	14	3	{νοσσιᾶς}	39:27	10	νοσσιᾶς	Bᵇ	substitution		νοσσιὰς		ok
