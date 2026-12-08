@@ -445,7 +445,8 @@ CREATE TABLE witness_readings (
                                 -- they do not complete it unambiguously (data/reports/swete-unresolved.tsv)
   marks      TEXT,              -- the source's remarks on it: 'sup ras', '(item 2)', '※'
   status     TEXT NOT NULL      -- 'ok' (lemma matched), or why not: 'unmatched', 'ambiguous',
-                                -- 'no-lemma', 'title', 'verse', 'no-verse', 'unattributed'
+                                -- 'no-lemma', 'title', 'verse', 'no-verse', 'unattributed', or 'misprint'
+                                -- (a siglum the source misprinted: no manuscript's reading, manuscript NULL)
 );
 CREATE INDEX witness_readings_ref ON witness_readings(ref);
 

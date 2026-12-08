@@ -67,6 +67,13 @@ export interface ApparatusFile {
    * `Syr`); null where the header line is not written yet.
    */
   readonly collated: string | null;
+  /**
+   * Sigla Swete misprinted (`# misprint 1:8 Eᵃ`, owner, 2026-12-07, #217):
+   * on the verse line REF, the witness SIGLUM as printed names no
+   * manuscript the leaf collates. Its rows keep the siglum, with the status
+   * `misprint`, and are no witness's reading.
+   */
+  readonly misprints: readonly { readonly ref: string; readonly siglum: string }[];
   readonly lines: readonly EntryLine[];
   readonly problems: readonly string[];
 }
@@ -1595,6 +1602,7 @@ export function parseApparatus(text: string, opts: { lowerSigla?: boolean } = {}
   let box: number[] | null = null;
   let done: string[] | null = null;
   let collated: string | null = null;
+  const misprints: { ref: string; siglum: string }[] = [];
   const lines: EntryLine[] = [];
   let n = 0;
   if (text !== text.normalize("NFC"))
@@ -1611,6 +1619,8 @@ export function parseApparatus(text: string, opts: { lowerSigla?: boolean } = {}
       const b = /^# box ([0-9]+) ([0-9]+) ([0-9]+) ([0-9]+)$/.exec(raw);
       const d = /^# done (\S+) (\S+)$/.exec(raw);
       const c = /^# collated (\S+)$/u.exec(raw);
+      const mp = /^# misprint (\S+) (.+)$/u.exec(raw);
+      if (mp) misprints.push({ ref: mp[1], siglum: mp[2] });
       if (c) {
         collated = c[1];
         if (c[1] !== "-" && !siglaRx(opts.lowerSigla === true).test(c[1]))
@@ -1638,8 +1648,21 @@ export function parseApparatus(text: string, opts: { lowerSigla?: boolean } = {}
   }
   if (scan === null) problems.push("no `# <scan> leaf LLLL (printed page N)` header line");
   if (box === null) problems.push("no `# box Y0 Y1 X0 X1` header line");
-  return { scan, leaf, printedPage, box, done, collated, lines, problems };
+  for (const m of misprints)
+    if (!lines.some((e) => e.ref === m.ref && witnessesOf(e).includes(m.siglum)))
+      problems.push(
+        `# misprint ${m.ref} ${m.siglum}: no verse line ${m.ref} cites ${m.siglum}: give the verse and the siglum as written in the note`
+      );
+  return { scan, leaf, printedPage, box, done, collated, misprints, lines, problems };
 }
+
+/** Every witness an entry line cites, as printed: before `]` and with its readings. */
+const witnessesOf = (e: EntryLine): string[] =>
+  e.notes.flatMap((n) => [...n.lemmaWitnesses, ...n.readings.flatMap((r) => r.witnesses)]);
+
+/** Whether FILE records WITNESS on its verse line REF as Swete's misprint (`# misprint`). */
+export const misprinted = (file: ApparatusFile, ref: string, witness: string): boolean =>
+  file.misprints.some((m) => m.ref === ref && m.siglum === witness);
 
 // ---- Collated manuscripts ----------------------------------------------------
 
@@ -1746,10 +1769,8 @@ export function uncollated(book: string, file: ApparatusFile): string[] {
       (margin !== null
         ? margin.includes(ms)
         : ms !== "ℵ" || alephIn(book, at || 0, at || Infinity));
-    const ws = e.notes.flatMap((n) => [
-      ...n.lemmaWitnesses,
-      ...n.readings.flatMap((r) => r.witnesses),
-    ]);
+    // (a siglum recorded as Swete's misprint is no manuscript)
+    const ws = witnessesOf(e).filter((w) => !misprinted(file, e.ref, w));
     // (and ℵ anywhere in the line, in a remark too: `cod ℵ supersunt ...`)
     const all = [...ws.map(manuscript), ...(e.text.includes("ℵ") ? ["ℵ"] : [])];
     return [...new Set(all.filter((ms) => !ok(ms)))].map((ms) =>
@@ -2458,7 +2479,15 @@ function itemRefs(ref: string, r: Reading): [string, number][] {
  * in another order (`pr vv 21—22 F`, `23:24,25 transp ut vid Aᵃ`).
  */
 export type Status =
-  "ok" | "unmatched" | "ambiguous" | "no-lemma" | "title" | "no-verse" | "verse" | "unattributed";
+  | "ok"
+  | "unmatched"
+  | "ambiguous"
+  | "no-lemma"
+  | "title"
+  | "no-verse"
+  | "verse"
+  | "unattributed"
+  | "misprint";
 
 /** A word of Swete's own verse as the common numbering has it: its verse and its number there. */
 export type CommonWord = readonly [ref: string, n: number];
@@ -2706,8 +2735,12 @@ function rowsPass(
             r.marks.some((m) => /^(?:deest|desunt|om)$/u.test(m));
           const row = (printed: Status, span: [number, number] | null, as: Kind = kind) => {
             // (a note whose witness Swete leaves unstated: one row, no witness)
-            const st =
-              (note.unattributed || r?.unattributed) && printed === "ok" ? "unattributed" : printed;
+            // (a siglum Swete misprinted, `# misprint`: no witness's reading)
+            const st = misprinted(file, e.ref, witness)
+              ? "misprint"
+              : (note.unattributed || r?.unattributed) && printed === "ok"
+                ? "unattributed"
+                : printed;
             const [cref, cwords] = span === null ? ["", ""] : commonPlace(ref, span, places);
             const matched = span === null ? [] : ws.slice(span[0] - 1, span[1]);
             // (a reading of our own words where the lemma abbreviates them,

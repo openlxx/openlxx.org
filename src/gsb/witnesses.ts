@@ -90,7 +90,8 @@ export function witnessValues(r: ApparatusRow): (string | number | null)[] {
     Number(r.note),
     r.lemma,
     r.witness,
-    r.witness ? manuscript(r.witness) : "",
+    // (a siglum Swete misprinted names no manuscript)
+    r.witness && r.status !== "misprint" ? manuscript(r.witness) : "",
     r.kind,
     r.op,
     r.reading,
@@ -340,7 +341,8 @@ export function bAlone(
 ): string[][] {
   const notes = new Map<string, ApparatusRow[]>();
   const cited = new Map<string, Set<string>>();
-  for (const r of rows) {
+  // (a siglum Swete misprinted, `# misprint`, is no witness)
+  for (const r of rows.filter((x) => x.status !== "misprint")) {
     const k = `${r.book}\t${r.leaf}\t${r.line}\t${r.note}`;
     notes.set(k, [...(notes.get(k) ?? []), r]);
     const leaf = `${r.book}:${Number(r.leaf)}`;
