@@ -285,6 +285,14 @@ file are listed as "not yet transcribed" in `reports/lxx-coverage.tsv`.
   `make gsb`, outside the deuterocanon): `ref, words, matched, leaf, line,
   note, witness, kind, op, reading, status`. The ones that do complete are
   `witness_readings.resolved` in the database (`schema.sql`).
+- `reports/kaige/markers.tsv` (#222 rule 3) — the Greek style markers of
+  the revised stretches, per chapter of Judges, 1-4 Kingdoms and the
+  controls (Genesis, 1-2 Chronicles): `book, chapter, witness` (`B`
+  Swete's text; `A` with Alexandrinus' readings from the apparatus
+  applied), `words`, then each marker's count and rate per 1,000 words.
+  Written by `make gsb/kaige`, not `make gsb` (it reads the literal layer's
+  grammar tags). The markers, their Greek-internal justification and the
+  candidate boundaries are in `reports/kaige/README.md`. Evidence only.
 
 ## Our text (#222)
 

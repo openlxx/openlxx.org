@@ -61,6 +61,7 @@ make gsb/lint           # translation files and concordance
 make gsb/literal        # regenerate the literal layer
 make gsb/literal/check  # check the literal data and generated text
 make gsb/uses LEMMA=ἀρχή
+make gsb/kaige          # #222 rule 3: the kaige style markers per chapter
 make gsb/db             # build/gsb/gsb.sqlite (npm run gsb:db -- doctor)
 make gsb/audio          # word audio (espeak-ng, ffmpeg)
 make gsb/audio/check    # fail if the audio is stale
