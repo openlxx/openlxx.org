@@ -1060,7 +1060,7 @@
   english: "of which"
   why: "ὧν τὸ αἷμα: the genitive relative, \"of which the blood\"."
 - verse: "lev.17.2"
-  why: "ὃ ἐνετείλατο Κύριος λέγων: the rules moved λέγων before the verb as if an adverbial participle heading the subject and left Κύριος after it, \"which saying commanded [the] Lord\", which reads as the utterance commanding the Lord. Rule fault: a participle of saying after its verb's subject was moved as a subject phrase. Τοῦτο τὸ ῥῆμα is verbless, \"[is]\" as Exodus 16:16."
+  why: "Swete prints Δάλησον, a misprint for Λάλησον; the Greek stays as printed and the literal glosses λαλέω \"Speak\" (owner ruling 2026-12-07, #68). ὃ ἐνετείλατο Κύριος λέγων: the rules moved λέγων before the verb as if an adverbial participle heading the subject and left Κύριος after it, \"which saying commanded [the] Lord\", which reads as the utterance commanding the Lord. Rule fault: a participle of saying after its verb's subject was moved as a subject phrase. Τοῦτο τὸ ῥῆμα is verbless, \"[is]\" as Exodus 16:16."
   literal:
     - ["Speak", [1, speak, "λαλέω"]]
     - ["to", [2, to]]
@@ -2502,3 +2502,17 @@
 - word: "lev.15.27#4"
   english: "her"
   why: "The woman of 15:19."
+
+# Misprints kept as printed in the Greek, glossed as the intended word (owner ruling 2026-12-07, #68)
+- word: "lev.5.18#19"
+  lemma: "ὁ"
+  tag: "T-NSM"
+  why: "Swete prints ὑ ἱερεύς, a misprint for the article ὁ; the Greek stays as printed and the literal glosses ὁ (owner ruling 2026-12-07, #68)."
+- word: "lev.6.11#5"
+  lemma: "αὐτός"
+  tag: "P-GSM"
+  why: "Swete prints αὐτοὺ, a misprint for αὐτοῦ; the Greek stays as printed and the literal glosses αὐτοῦ (owner ruling 2026-12-07, #68)."
+- word: "lev.23.13#23"
+  lemma: "εἵν"
+  tag: "N-OI"
+  why: "Swete prints ἳν, a misprint for εἵν; the Greek stays as printed and the literal glosses εἵν (owner ruling 2026-12-07, #68)."

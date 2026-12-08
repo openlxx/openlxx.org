@@ -1955,3 +1955,51 @@
 - word: "josh.18.14#11"
   sense: face
   why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+
+# Misprints kept as printed in the Greek, glossed as the intended word (owner ruling 2026-12-07, #68)
+- word: "josh.15.8#27"
+  lemma: "πρόσωπον"
+  tag: "N-ASN"
+  why: "Swete prints κατὰ προσώπον, a misprint for πρόσωπον; the Greek stays as printed and the literal glosses πρόσωπον (owner ruling 2026-12-07, #68)."
+- word: "josh.18.14#40"
+  lemma: "ὁ"
+  tag: "T-NSN"
+  why: "Swete prints το without its accent, a misprint for τό; the Greek stays as printed and the literal glosses τό (owner ruling 2026-12-07, #68)."
+- word: "josh.19.37#4"
+  lemma: "Ἀσσαρέι"
+  tag: "N-PRI"
+  why: "Swete prints the accent of Ἀσσαρέι on the ε, a misprint; the Greek stays as printed, and the name is glossed from its letters, Assarei (owner ruling 2026-12-07, #68)."
+- verse: "josh.10.5"
+  why: "Swete prints καὶ· with an ano teleia, a misprint: the list of kings runs on. The Greek stays as printed; the literal glosses καί with no stop, \"and\", not \"and;\" (owner ruling 2026-12-07, #68). Otherwise as generated."
+  literal:
+    - ["And", 1]
+    - ["the five", 3, 4]
+    - ["kings", 5]
+    - ["of the Iebousaioi", 6, [7, name, "Ἰεβουσαῖος"]]
+    - ["went up,", 2]
+    - ["king", 8]
+    - ["of Ierousalem", [9, name, "Ἰερουσαλήμ"]]
+    - ["and", 10]
+    - ["king", 11]
+    - ["of Chebron", [12, name, "Χεβρών"]]
+    - ["and", 13]
+    - ["king", 14]
+    - ["of Iereimouth", [15, name, "Ἰερειμούθ"]]
+    - ["and", 16]
+    - ["king", 17]
+    - ["of Lacheis", [18, name, "Λαχείς"]]
+    - ["and", 19]
+    - ["king", 20]
+    - ["of Odollam,", [21, name, "Ὀδολλάμ"]]
+    - ["they", 22]
+    - ["and", 23]
+    - ["all", 24]
+    - ["their", 27]
+    - ["people,", [25, absorbed], 26]
+    - ["and", 28]
+    - ["they sat around", [29, sit-around, "περικαθίζω"]]
+    - ["Gabaon", [30, unrendered], [31, name, "Γαβαών"]]
+    - ["and", 32]
+    - ["were taking", [33, take-by-siege, "ἐκπολιορκέω"]]
+    - ["it", 34]
+    - ["by siege.", {cont: 33}]
