@@ -618,8 +618,10 @@ function aiSuggestion(review: HTMLElement, say: (text: string) => void): void {
     });
     // The hint's own words, shown again once an error is gone.
     hint.dataset.hint ??= hint.textContent ?? "";
+    const label = button.textContent;
     button.disabled = true;
     button.setAttribute("aria-busy", "true");
+    button.textContent = "Suggesting…";
     say("Asking the model for a suggestion. This can take up to half a minute.");
     void fetch(button.dataset.aiSuggest!, { method: "POST", body: fields })
       .then(async (res) => {
@@ -642,6 +644,7 @@ function aiSuggestion(review: HTMLElement, say: (text: string) => void): void {
       .finally(() => {
         button.disabled = false;
         button.removeAttribute("aria-busy");
+        button.textContent = label;
       });
   });
 }
