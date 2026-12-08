@@ -1517,10 +1517,10 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 3kgdms	17:8	754	8	1	Ηλειου	17:8	6	Ἠλειού	A	addition	+	λεγων		ok
 3kgdms	17:9	754	9	1	πορευου	17:9	3	πορεύου	A	substitution		πορευθητει		ok
 3kgdms	17:9	754	9	2	Σαρεπτα	17:9	5	Σάρεπτα	A	substitution		Σεφθα		ok
-3kgdms	17:9	754	9	3	Σιδωνιας (Σειδ. B* Σιδ. BᵇA)				A	addition	+	και καθηση εκει		unmatched
-3kgdms	17:9	754	9	3	Σιδωνιας (Σειδ. B* Σιδ. BᵇA)				B*	substitution		Σειδ.		unmatched
-3kgdms	17:9	754	9	3	Σιδωνιας (Σειδ. B* Σιδ. BᵇA)				Bᵇ	agrees		Σιδ.		unmatched
-3kgdms	17:9	754	9	3	Σιδωνιας (Σειδ. B* Σιδ. BᵇA)				A	agrees		Σιδ.		unmatched
+3kgdms	17:9	754	9	3	Σιδωνιας (Σειδ. B* Σιδ. BᵇA)	17:9	7	Σειδωνίας·	A	addition	+	και καθηση εκει		ok
+3kgdms	17:9	754	9	3	Σιδωνιας (Σειδ. B* Σιδ. BᵇA)	17:9	7	Σειδωνίας·	B*	agrees		Σειδ.		ok
+3kgdms	17:9	754	9	3	Σιδωνιας (Σειδ. B* Σιδ. BᵇA)	17:9	7	Σειδωνίας·	Bᵇ	substitution		Σιδ.		ok
+3kgdms	17:9	754	9	3	Σιδωνιας (Σειδ. B* Σιδ. BᵇA)	17:9	7	Σειδωνίας·	A	substitution		Σιδ.		ok
 3kgdms	17:10	754	10	1	{εἶπεν}	17:10	25	εἶπεν	Bᵇ	substitution		εἰπὸν		ok
 3kgdms	17:10	754	10	2	δη	17:10	28	δὴ	A	addition	+	μοι		ok
 3kgdms	17:11	754	11	1	αρτου του	17:11	15-16	ἄρτου τοῦ	A	substitution		αρτον		ok
@@ -1650,7 +1650,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 3kgdms	18:34	758	8	2	{ἐτρίσσευσαν}	18:34	29	ἐτρίσσευσαν.	A	substitution		ετρισσωσαν		ok
 3kgdms	18:36	758	9	1	και 1°	18:36	1	καὶ	A	addition	pr	και εγενετο κατα αναβασιν το υδωρ		ok
 3kgdms	18:36	758	9	2	Ισραηλ	18:36	16	Ἰσραήλ,	A	substitution		Ιακωβ		ok
-3kgdms	18:36	758	9	3	επακουσον 1° ... μου 2°				A	omission	om	επακουσον ... μου	1° 2°	unmatched
+3kgdms	18:36	758	9	3	επακουσον 1° ... μου 2°	18:36	17-21	ἐπάκουσόν μου, Κύριε, ἐπάκουσόν μου	A	omission	om	επακουσον ... μου	1° 2°	ok
 3kgdms	18:36	758	9	4	εν πυρι	18:36	23-24	ἐν πυρί,	A	omission	om	εν πυρι		ok
 3kgdms	18:36	758	9	5	και 5°	18:36	25	καὶ	A	omission	om	και	5°	ok
 3kgdms	18:36	758	9	6	πας ο λαος ουτος	18:36	27-30	πᾶς ὁ λαὸς οὗτος	A	omission	om	πας ο λαος ουτος		ok

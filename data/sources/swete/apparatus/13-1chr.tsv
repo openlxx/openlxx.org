@@ -101,8 +101,8 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	1:50	23	4	1	υιος Βαραδ	1:50	11-12	υἱὸς Βαράδ,	A	omission	om	υιος Βαραδ		ok
 1chr	1:50	23	4	2	Φογωρ	1:50	18	Φόγωρ.	A	addition	+	και ονομα τη γυναικι αυτου| Μεταβεηλ· θυγατηρ· Ματραδ·|		ok
 1chr	1:51	23	5	1	Αδδα	1:51	3	Ἁδδά,	A	substitution		Αδαδ		ok
-1chr	1:51	23	5	2	και εβασιλευσεν (2°) ...Σαουλ 2°				A	omission	om	και εβασιλευσεν	(2°)	unmatched
-1chr	1:51	23	5	2	και εβασιλευσεν (2°) ...Σαουλ 2°				A	omission	om	...Σαουλ	2°	unmatched
+1chr	1:51	23	5	2	και εβασιλευσεν (2°) ...Σαουλ 2°	1:51	14-26	καὶ ἐβασίλευσεν ἀντ᾽ αὐτοῦ Σαοὺλ ἐκ Ῥοβὼθ τῆς παρὰ ποταμόν. καὶ ἀπέθανεν Σαούλ.	A	omission	om	και εβασιλευσεν	(2°)	ok
+1chr	1:51	23	5	2	και εβασιλευσεν (2°) ...Σαουλ 2°	1:51	14-26	καὶ ἐβασίλευσεν ἀντ᾽ αὐτοῦ Σαοὺλ ἐκ Ῥοβὼθ τῆς παρὰ ποταμόν. καὶ ἀπέθανεν Σαούλ.	A	omission	om	...Σαουλ	2°	ok
 1chr	1:51	23	5	3	ηγεμων Θαιμαν	1:51	31-32	ἡγεμὼν Θαιμάν,	A	substitution		ηγεμονες Θαμανα		ok
 1chr	1:51	23	5	4	{Ἰεθέτ}	1:51	36	Ἰεθέτ,	A	substitution		Ιεθεθ		ok
 1chr	1:52	23	6	1	{Ἐλειβαμᾶς}	1:52	2	Ἐλειβαμᾶς,	A	substitution		Ελιβαμας		ok
@@ -2386,7 +2386,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	20:1	63	1	1	{στρατείας}	20:1	19	στρατείας,	A	substitution		στρατιας		ok
 1chr	20:1	63	1	2	{ἦλθεν}	20:1	27	ἦλθεν	A	substitution		ηλθαν		ok
 1chr	20:1	63	1	3	{περιεκάθισεν}	20:1	29	περιεκάθισεν	A	substitution		περιεκαθισαν		ok
-1chr	20:1	63	1	4	{Ῥάββαν, Ῥαββὰ}				A	substitution		Ραββαθ	(bis)	unmatched
+1chr	20:1	63	1	4	{Ῥάββαν, Ῥαββὰ}	20:1	31-40	Ῥάββαν. καὶ Δαυεὶδ ἐκάθητο ἐν Ἰερουσαλήμ· καὶ ἐπάταξεν τὴν Ῥαββὰ	A	substitution		Ραββαθ	(bis)	ok
 1chr	20:1	63	1	5	επαταξεν	20:1	38	ἐπάταξεν	A	addition	+	Ιωαβ		ok
 1chr	20:2	63	2	1	{Μολχὸλ}	20:2	6	Μολχὸλ	A	substitution		Μολχομ		ok
 1chr	20:3	63	3	1	αυτη	20:3	6	αὐτῇ	A	remark			seq ras 1 lit in	ok
@@ -2429,7 +2429,7 @@ book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks
 1chr	21:12	64	6	1	{φεύγειν}	21:12	8	φεύγειν	A	substitution		φυγειν		ok
 1chr	21:12	64	6	2	{μάχαιρα}	21:12	15	μάχαιρα	A	substitution		μαχαιραν		ok
 1chr	21:12	64	6	3	εξ	21:12	16	ἐξ	A	omission	om	εξ		ok
-1chr	21:12	64	6	4	{ἐξολεθρεύων}				B?	substitution		εξολοθρ.	(2°)	unmatched
+1chr	21:12	64	6	4	{ἐξολεθρεύων}	21:12	34	ἐξολεθρεύων	B?	substitution		εξολοθρ.	(2°)	ok
 1chr	21:12	64	6	5	εν 2°	21:12	35	ἐν	A	omission	om	εν	2°	ok
 1chr	21:12	64	6	6	αποστ.	21:12	45	ἀποστείλαντι	A	addition	+	με		ok
 1chr	21:13	64	7	1	και 2°	21:13	8	καὶ	A*	omission	om			ok
