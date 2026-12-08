@@ -64,6 +64,8 @@ export interface VariantRow {
   kind: string;
   op: string | null;
   reading: string | null;
+  /** The reading in full words (#272); null where Swete abbreviates it and our words don't complete it. */
+  resolved: string | null;
   /** Set where the lemma runs on into the next verse: the variant runs to this verse's end. */
   last_ref: string | null;
 }
@@ -154,7 +156,7 @@ export async function queryStudy(
   // Swete's apparatus on these verses: its notes matched to our words, each
   // witness that reads otherwise or our text (remarks and punctuation left out).
   const variants = await db.all<VariantRow[]>(
-    `SELECT w.ref, w.first, w.last, w.last_ref, w.witness, w.kind, w.op, w.reading,
+    `SELECT w.ref, w.first, w.last, w.last_ref, w.witness, w.kind, w.op, w.reading, w.resolved,
             w.source || ' ' || w.leaf || ' ' || w.line || ' ' || w.note AS note
      FROM witness_readings w
      JOIN verses v ON v.ref = w.ref
@@ -178,6 +180,31 @@ export async function queryStudy(
     slugs,
     ...ids
   );
+  // Notes on each verse the compare view can't place on its words (#217): a
+  // lemma that missed our text, or one running on from the verse before.
+  const unplaced = await db.all<{ ref: string; n: number }[]>(
+    `SELECT ref, count(DISTINCT note) AS n FROM (
+       SELECT v.ref, w.leaf || ' ' || w.line || ' ' || w.note AS note
+       FROM witness_readings w
+       JOIN verses v ON v.book = w.book AND v.swete_ref = w.source_ref
+       JOIN books b ON b.id = v.book
+       WHERE w.status NOT IN ('ok', 'misprint') AND w.manuscript IS NOT NULL
+         AND w.kind IN (${DIFFERS.map((k) => `'${k}'`).join(", ")})
+         AND b.slug IN (SELECT value FROM json_each(?)) AND v.id BETWEEN ? AND ?
+       UNION ALL
+       SELECT v.ref, w.leaf || ' ' || w.line || ' ' || w.note
+       FROM witness_readings w
+       JOIN verses v ON v.ref = w.last_ref
+       JOIN books b ON b.id = v.book
+       WHERE w.status = 'ok' AND w.manuscript IS NOT NULL
+         AND w.kind IN (${DIFFERS.map((k) => `'${k}'`).join(", ")})
+         AND b.slug IN (SELECT value FROM json_each(?)) AND v.id BETWEEN ? AND ?
+     ) GROUP BY ref`,
+    slugs,
+    ...ids,
+    slugs,
+    ...ids
+  );
   const books = await db.all<{ book: string; collated: string | null }[]>(
     `SELECT l.book, l.collated FROM witness_leaves l JOIN books b ON b.id = l.book
      WHERE l.source = 'swete' AND b.slug IN (SELECT value FROM json_each(?))
@@ -191,7 +218,7 @@ export async function queryStudy(
     senses,
     files,
     variants,
-    verseCoverage(leaves, books)
+    verseCoverage(leaves, books, new Map(unplaced.map((u) => [u.ref, u.n])))
   );
 }
 
@@ -214,7 +241,8 @@ const manuscripts = (collated: string) => collatedManuscripts(collated).map(manu
  */
 export function verseCoverage(
   leaves: readonly LeafRow[],
-  books: readonly { book: string; collated: string | null }[]
+  books: readonly { book: string; collated: string | null }[],
+  unplaced: ReadonlyMap<string, number> = new Map()
 ): Map<string, Coverage> {
   const inBook = new Map<string, string[]>();
   for (const b of books)
@@ -236,7 +264,8 @@ export function verseCoverage(
               ...(text === "A" || text === "ℵ" ? ["B"] : []),
               ...(inBook.get(rs[0].book) ?? []).filter((m) => m !== text && !collated.includes(m)),
             ];
-      return [ref, { text, collated, lacking }];
+      const n = unplaced.get(ref);
+      return [ref, { text, collated, lacking, ...(n && { unplaced: n }) }];
     })
   );
 }
@@ -248,10 +277,13 @@ export function verseCoverage(
  * shown on this verse's words to its end (ponytail: not on the next verse's).
  */
 export function verseVariants(rows: readonly VariantRow[], lastWord: number): Variant[] {
-  return [...groupBy([...rows], (r) => r.note).values()]
+  // (a note's rows on different words, as `ερραψαν (εραψ. E) φυλλα συκης`, are apart)
+  return [...groupBy([...rows], (r) => `${r.note} ${r.first} ${r.last}`).values()]
     .filter((note) => note.some((r) => DIFFERS.includes(r.kind)))
     .map((note) => {
       const readings = new Map<string, string[]>();
+      // The reading in full words where Swete abbreviates it (null: not resolved).
+      const full = new Map<string, string | null>();
       for (const r of note) {
         const t =
           r.kind === "agrees"
@@ -260,11 +292,14 @@ export function verseVariants(rows: readonly VariantRow[], lastWord: number): Va
               ? "om"
               : `${r.op ? r.op + " " : ""}${r.reading ?? ""}`;
         readings.set(t, [...(readings.get(t) ?? []), r.witness]);
+        if (r.reading !== null && r.resolved !== r.reading) full.set(t, r.resolved);
       }
       return {
         from: note[0].first,
         to: note[0].last_ref ? lastWord : note[0].last,
-        readings: [...readings],
+        readings: [...readings].map(([t, ws]): Variant["readings"][number] =>
+          full.has(t) ? [t, ws, full.get(t)!] : [t, ws]
+        ),
       };
     });
 }
