@@ -19,6 +19,13 @@ import { listComments, listThreads } from "../council/queries/threads_sql.js";
 import { listAlignment, listRenderings, listVersions } from "../council/queries/versions_sql.js";
 import { phrases, precedents, suggestVerse } from "../council/suggestions.js";
 import {
+  anthropicModel,
+  NOT_CONFIGURED,
+  suggest,
+  SuggestError,
+  suggestionLimiter,
+} from "../council/ai-suggest.js";
+import {
   type Aligned,
   alignedSegments,
   alignmentProblem,
@@ -292,6 +299,10 @@ export function searchHandler(answer: SearchAnswer): express.RequestHandler {
 /** A review page's chapter, as much of it as the server looks at (StudyChapter in web/src/page.ts). */
 interface ReviewChapter {
   items: ReviewItem[];
+  /** The chapter's title ("Genesis 1"), and its lemmas and parsings, for AI suggestions (#260). */
+  title?: string;
+  lemmas?: Record<string, { senses: { sense: string; gloss: string }[] }>;
+  parses?: Record<string, string>;
 }
 
 /** A verse of a review page's chapter: its words and literal segments anchor threads (#120). */
@@ -300,8 +311,10 @@ export interface ReviewItem {
   /** Its id on the chapter's page ("genesis-1-1"). */
   anchor?: string;
   ref?: string;
-  words?: { n: number; word: string; lemma?: string }[];
+  words?: { n: number; word: string; lemma?: string; tag?: string; sense?: string }[];
   segments?: { text: string; ns: number[] }[];
+  /** The published readable English (exported, or a draft). */
+  readable?: string | null;
 }
 
 /** The review pages' chapters (web/review.ts) and how a page is rendered. */
@@ -313,6 +326,8 @@ export interface ReviewPages {
   render: RenderPage;
   /** A verse by its ref, for the next verse that needs the member. */
   verse?: VerseLink;
+  /** The chapter's and the verse's notes, for AI suggestions (#260). */
+  notes?: (ref: string) => Promise<string[]>;
 }
 
 /** A book's chapters (web/review.ts ReviewBook): id is the ref's book ('gen'), labels as in the ref. */
@@ -421,7 +436,7 @@ export function reviewRoute(
                 council: {
                   members: count?.members ?? 0,
                   versions: rows.reduce<Record<string, unknown[]>>(
-                    (all, { ref, number, text, author, createdAt, aligned }) => ({
+                    (all, { ref, number, text, author, createdAt, aligned, fromAi }) => ({
                       ...all,
                       [ref]: [
                         ...(all[ref] ?? []),
@@ -431,6 +446,7 @@ export function reviewRoute(
                           author,
                           at: createdAt.toISOString(),
                           aligned,
+                          ...(fromAi && { fromAi }),
                           ...(one?.ref && {
                             groups: groups
                               .filter((g) => g.ref === ref && g.number === number)
@@ -487,7 +503,12 @@ export function reviewRoute(
                     ])
                   ),
                   ...(member &&
-                    csrf && { csrf, you: { name: member.name, admin: member.role === "admin" } }),
+                    csrf && {
+                      csrf,
+                      you: { name: member.name, admin: member.role === "admin" },
+                      // Whether the server can ask a model for a suggestion (#260).
+                      ai: !!modelOf((req as Request<Dependencies>).deps),
+                    }),
                   ...(verse !== undefined && { view, roster: roster.map((r) => r.displayName) }),
                   ...(nextLink && { next: nextLink }),
                   ...(found && { precedents: found }),
@@ -608,6 +629,8 @@ export const saveVersionHandler = (pages: ReviewPages): express.RequestHandler =
       ref,
       text,
       author: res.locals.member!.id,
+      // Started from an AI suggestion (#260): the page sets it when it fills the editor.
+      fromAi: body.ai === "1",
       alignment: prefill
         ? versionAlignment(verse, text, carryOver(prefill, text))
         : await draftAlignment(db, verse, text, from),
@@ -800,3 +823,73 @@ export const alignHandler = (pages: ReviewPages): express.RequestHandler =>
     const query = saved.saved ? `saved=${saved.number}&base=${base}` : `unchanged=${saved.number}`;
     res.redirect(303, `${versePage(req)}?${query}#align`);
   });
+
+/** The model AI suggestions ask (#260): the one the server was given, else Anthropic's when its key is set. */
+const modelOf = (deps: Dependencies) => (deps.ask !== undefined ? deps.ask : anthropicModel());
+
+/**
+ * POST /review/<slug>/<chapter>/<verse>/suggest, behind councilAuth() and
+ * requireMember (#260): asks a model for a suggested readable verse from what
+ * the project has for it, and answers JSON: `{ text }`, or `{ error }` with
+ * 503 when no model is configured or it is unavailable, 429 past the
+ * member's hourly limit, 504 when it took too long, and 502 when its reply is
+ * not a verse. Nothing is saved: the page puts the text in the editor.
+ */
+export function suggestHandler(
+  { chapter: find, notes }: ReviewPages,
+  limit = suggestionLimiter()
+): express.RequestHandler {
+  return async (req, res, next) => {
+    const { book, chapter: label, verse } = req.params as Record<string, string>;
+    const chapter = await find(book!, label!);
+    const index = chapter?.items.findIndex((i) => i.verse !== undefined && i.verse === verse) ?? -1;
+    const item = chapter?.items[index];
+    if (!chapter || !item?.ref) {
+      next();
+      return;
+    }
+    const deps = (req as Request<Dependencies>).deps;
+    try {
+      const ask = modelOf(deps);
+      if (!ask) throw new SuggestError(503, NOT_CONFIGURED);
+      limit(res.locals.member!.id);
+      // The readable English around the verse, for flow: accepted, else as published.
+      const around = [
+        ...chapter.items.slice(Math.max(0, index - 3), index),
+        ...chapter.items.slice(index + 1, index + 4),
+      ].filter((i) => i.ref && i.verse);
+      // One after another: council may be a single client (#180).
+      const versions = await listVersions(deps.council, {
+        refs: [item.ref, ...around.map((i) => i.ref!)],
+      });
+      const accepted = await listAccepted(deps.council, { refs: around.map((i) => i.ref!) });
+      const acceptedText = (ref: string) => {
+        const a = accepted.find((x) => x.ref === ref);
+        return versions.find((v) => v.ref === ref && v.number === a?.number)?.text;
+      };
+      const text = await suggest(ask, {
+        title: `${chapter.title ?? label}:${verse}`,
+        words: (item.words ?? []).map((w) => ({
+          n: w.n,
+          word: w.word,
+          lemma: w.lemma,
+          parse: w.tag && chapter.parses?.[w.tag],
+          gloss:
+            w.lemma &&
+            chapter.lemmas?.[w.lemma]?.senses.find((s) => !w.sense || s.sense === w.sense)?.gloss,
+        })),
+        literal: (item.segments ?? []).map((s) => s.text).join(" "),
+        versions: versions.filter((v) => v.ref === item.ref).map((v) => v.text),
+        around: around.flatMap((i) => {
+          const t = acceptedText(i.ref!) ?? i.readable;
+          return t ? [{ verse: i.verse!, text: t }] : [];
+        }),
+        notes: (await notes?.(item.ref)) ?? [],
+      });
+      res.set("Cache-Control", "no-store").json({ text });
+    } catch (error) {
+      if (!(error instanceof SuggestError)) throw error;
+      res.status(error.status).set("Cache-Control", "no-store").json({ error: error.message });
+    }
+  };
+}

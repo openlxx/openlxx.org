@@ -6,8 +6,9 @@ interface Client {
 
 export const insertVersionQuery = `-- name: InsertVersion :one
 
-INSERT INTO versions (ref, number, text, author, aligned)
-SELECT $1, coalesce(max(number), 0) + 1, $2, $3, $4
+INSERT INTO versions (ref, number, text, author, aligned, from_ai)
+SELECT $1, coalesce(max(number), 0) + 1, $2, $3, $4,
+       $5
 FROM versions WHERE ref = $1
 ON CONFLICT (ref, number) DO NOTHING
 RETURNING number`;
@@ -17,6 +18,7 @@ export interface InsertVersionArgs {
     text: string;
     author: number;
     aligned: boolean;
+    fromAi: boolean;
 }
 
 export interface InsertVersionRow {
@@ -26,7 +28,7 @@ export interface InsertVersionRow {
 export async function insertVersion(client: Client, args: InsertVersionArgs): Promise<InsertVersionRow | null> {
     const result = await client.query({
         text: insertVersionQuery,
-        values: [args.ref, args.text, args.author, args.aligned],
+        values: [args.ref, args.text, args.author, args.aligned, args.fromAi],
         rowMode: "array"
     });
     if (result.rows.length !== 1) {
@@ -69,7 +71,7 @@ export async function newestVersion(client: Client, args: NewestVersionArgs): Pr
 }
 
 export const listVersionsQuery = `-- name: ListVersions :many
-SELECT v.ref, v.number, v.text, u.display_name AS author, v.created_at, v.aligned
+SELECT v.ref, v.number, v.text, u.display_name AS author, v.created_at, v.aligned, v.from_ai
 FROM versions v
 JOIN users u ON u.id = v.author
 WHERE v.ref = ANY($1::text[])
@@ -86,6 +88,7 @@ export interface ListVersionsRow {
     author: string;
     createdAt: Date;
     aligned: boolean;
+    fromAi: boolean;
 }
 
 export async function listVersions(client: Client, args: ListVersionsArgs): Promise<ListVersionsRow[]> {
@@ -101,7 +104,8 @@ export async function listVersions(client: Client, args: ListVersionsArgs): Prom
             text: row[2],
             author: row[3],
             createdAt: row[4],
-            aligned: row[5]
+            aligned: row[5],
+            fromAi: row[6]
         };
     });
 }

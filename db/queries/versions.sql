@@ -3,10 +3,12 @@
 -- The next version, numbered after the newest. Two saves racing for the same
 -- number: the second inserts nothing and saveVersion tries again.
 -- ALIGNED: whether ALIGNMENT, written by InsertAlignment in the same
--- transaction, is complete (src/council/alignment.ts coverage).
+-- transaction, is complete (src/council/alignment.ts coverage). FROM_AI:
+-- started from an AI suggestion (#260).
 -- name: InsertVersion :one
-INSERT INTO versions (ref, number, text, author, aligned)
-SELECT sqlc.arg(ref), coalesce(max(number), 0) + 1, sqlc.arg(text), sqlc.arg(author), sqlc.arg(aligned)
+INSERT INTO versions (ref, number, text, author, aligned, from_ai)
+SELECT sqlc.arg(ref), coalesce(max(number), 0) + 1, sqlc.arg(text), sqlc.arg(author), sqlc.arg(aligned),
+       sqlc.arg(from_ai)
 FROM versions WHERE ref = sqlc.arg(ref)
 ON CONFLICT (ref, number) DO NOTHING
 RETURNING number;
@@ -16,7 +18,7 @@ SELECT number, text, aligned FROM versions WHERE ref = $1 ORDER BY number DESC L
 
 -- Every version of the given verses, oldest first.
 -- name: ListVersions :many
-SELECT v.ref, v.number, v.text, u.display_name AS author, v.created_at, v.aligned
+SELECT v.ref, v.number, v.text, u.display_name AS author, v.created_at, v.aligned, v.from_ai
 FROM versions v
 JOIN users u ON u.id = v.author
 WHERE v.ref = ANY(sqlc.arg(refs)::text[])

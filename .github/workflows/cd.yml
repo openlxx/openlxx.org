@@ -19,6 +19,11 @@
 # Without them the deploy keeps the files already installed, and fails at
 # `make deploy/doctor` if there are none. Optional:
 #
+#   ANTHROPIC_API_KEY secret, the model key for AI suggestions on /review/
+#                     (#260), sent the same way and installed as
+#                     /etc/openlxx/anthropic.env. Without it the deploy keeps
+#                     any installed file; with none, the suggestions are off
+#                     and `make deploy/doctor` notes it
 #   SSH_KNOWN_HOSTS   secret, the output of `ssh-keyscan -H openlxx.org`, to pin
 #                     the host key (without it the key is trusted on first use
 #                     each run, with a warning)
@@ -108,12 +113,15 @@ jobs:
           REPO_URL: https://github.com/${{ github.repository }}.git
           DB_CONNECTION_STRING: ${{ secrets.DB_CONNECTION_STRING }}
           DB_CA_CERTIFICATE: ${{ secrets.DB_CA_CERTIFICATE }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           # The secrets travel inside the script on ssh's stdin, quoted with
           # %q so the server's bash reads them back verbatim (newlines too).
           db_connection=$(printf '%q' "$DB_CONNECTION_STRING")
           if [ -n "$DB_CONNECTION_STRING" ]; then echo "::add-mask::$db_connection"; fi
           db_ca=$(printf '%q' "$DB_CA_CERTIFICATE")
+          ai_key=$(printf '%q' "$ANTHROPIC_API_KEY")
+          if [ -n "$ANTHROPIC_API_KEY" ]; then echo "::add-mask::$ai_key"; fi
           # The heredoc is unquoted so these variables expand here, on the
           # runner, and arrive as literals on the server.
           ssh "$SSH_USER@$SSH_HOST" bash -euo pipefail -s <<EOF
@@ -138,12 +146,14 @@ jobs:
               git clone --branch main "$REPO_URL" "$DEPLOY_DIR"
             fi
 
-            # The database secrets, in a directory only this user can read,
-            # removed when the deploy ends; make deploy/secrets installs them.
+            # The database secrets and the optional AI key, in a directory
+            # only this user can read, removed when the deploy ends; make
+            # deploy/secrets installs them.
             secrets="\$(mktemp -d)"
             trap 'rm -rf -- "\$secrets"' EXIT
             printf '%s\n' $db_connection > "\$secrets/connection-string"
             printf '%s\n' $db_ca > "\$secrets/ca.crt"
+            printf '%s' $ai_key > "\$secrets/anthropic-api-key"
 
             cd "$DEPLOY_DIR"
             make deploy \
