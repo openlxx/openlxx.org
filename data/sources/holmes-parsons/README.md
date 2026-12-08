@@ -298,6 +298,12 @@ at about a dozen places and left out; Jacob of Nisibis (Syriac) and the
   only. `(108. sic constanter.)`, `(119, ita semper.)` read so here too
   and are witnesses. All 151 such lines in 1 Kingdoms were checked again
   on the images; 6 were wrong (one of them a false 108) and are fixed.
+- "sic, nisi X" / "sic, sine X" / "sic, cum X pro Y" after a reading: the
+  cited witness's reading is written out with the change applied, the
+  Latin in marks. A spot check in 2 Kingdoms found an agent that had
+  copied the base reading unchanged, so all 304 such lines in 1 Kingdoms
+  were checked again: 16 were unapplied (8 of them Lucianic) and are
+  fixed.
 - Our text letters some verses the Sixtine does not (1 Kgdms 2:10a and
   2:10b for its 2:10): a note on the Sixtine's verse is matched to each
   lettered part.
