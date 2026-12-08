@@ -1926,7 +1926,7 @@ function cmdApparatusRows(book: string): void {
   const by = (s: Status) => status.filter((x) => x === s).length;
   const lemmaRows = rows.length - by("no-lemma") - by("title") - by("verse");
   say(
-    `${leaves.length} done leaves, ${notes} notes, ${rows.length} rows; lemma matched in ${by("ok")} of ${lemmaRows} rows with a lemma (${lemmaRows ? ((100 * by("ok")) / lemmaRows).toFixed(1) : "0"}%): ${by("unmatched")} unmatched, ${by("ambiguous")} ambiguous, ${by("no-verse")} no such verse, ${by("unattributed")} with no witness printed; ${by("no-lemma")} rows with no lemma, ${by("verse")} on whole verses, ${by("title")} title rows`
+    `${leaves.length} done leaves, ${notes} notes, ${rows.length} rows; lemma matched in ${by("ok")} of ${lemmaRows} rows with a lemma (${lemmaRows ? ((100 * by("ok")) / lemmaRows).toFixed(1) : "0"}%): ${by("unmatched")} unmatched, ${by("ambiguous")} ambiguous, ${by("no-verse")} no such verse, ${by("unattributed")} with no witness printed, ${by("misprint")} with a misprinted siglum; ${by("no-lemma")} rows with no lemma, ${by("verse")} on whole verses, ${by("title")} title rows`
   );
 }
 

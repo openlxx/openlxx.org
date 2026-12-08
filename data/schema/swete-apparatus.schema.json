@@ -34,10 +34,20 @@
       "type": ["string", "null"],
       "pattern": "^(?:-|\\S+)$"
     },
+    "misprints": {
+      "description": "Sigla Swete misprinted (`# misprint 1:8 Eᵃ`): on the verse line ref, the witness siglum as printed names no manuscript the leaf collates; its rows have the status misprint.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": { "ref": { "type": "string" }, "siglum": { "$ref": "#/$defs/siglum" } },
+        "required": ["ref", "siglum"],
+        "additionalProperties": false
+      }
+    },
     "lines": { "type": "array", "items": { "$ref": "#/$defs/entry" } },
     "problems": { "description": "Parse problems: must be empty.", "type": "array", "maxItems": 0 }
   },
-  "required": ["scan", "leaf", "printedPage", "box", "done", "collated", "lines", "problems"],
+  "required": ["scan", "leaf", "printedPage", "box", "done", "collated", "misprints", "lines", "problems"],
   "additionalProperties": false,
   "$defs": {
     "word": { "type": "string", "minLength": 1, "pattern": "^\\S+$" },

@@ -1548,6 +1548,24 @@ describe("the leaf's collated manuscripts (#218, tooling round 7)", () => {
     expect(parseApparatus(`${HEAD}# collated Syr\n`).problems.join("")).toMatch(/# collated Syr/);
     expect(parseApparatus(`${HEAD}# collated -\n`).problems).toEqual([]);
   });
+  it("records a siglum Swete misprinted (# misprint), not as a witness (Lev 220, #217)", () => {
+    const text = "1:8 στεαρ] στ sup ras Eᵃ | επι τα ξυλα] και τα ξ. A\n";
+    const f = parseApparatus(`${HEAD}# collated AF\n# misprint 1:8 Eᵃ\n${text}`);
+    expect(f.problems).toEqual([]);
+    expect(f.misprints).toEqual([{ ref: "1:8", siglum: "Eᵃ" }]);
+    expect(uncollated("lev", f)).toEqual([]);
+    expect(uncollated("lev", parseApparatus(`${HEAD}# collated AF\n${text}`))).toHaveLength(1);
+    const verses = new Map([["1:8", "καὶ τὸ στέαρ ἐπὶ τὰ ξύλα"]]);
+    const { rows } = apparatusRows("lev", [[220, f]], verses);
+    expect(rows.map((r) => [r[7], r[9], r[14]])).toEqual([
+      ["3", "Eᵃ", "misprint"],
+      ["4-6", "A", "ok"],
+    ]);
+    // a siglum the line does not cite is refused
+    expect(parseApparatus(`${HEAD}# misprint 1:8 Fᵃ\n${text}`).problems.join("")).toMatch(
+      /# misprint 1:8 Fᵃ: no verse line 1:8 cites Fᵃ/
+    );
+  });
   it("without the line, flags ℵ only where Sinaiticus does not survive", () => {
     const f = parse("4:3 Ουριον] Ουρειον ℵ\n");
     expect(uncollated("2chr", f)).toHaveLength(1);

@@ -596,10 +596,17 @@ leave the line unwritten and report the leaf. Exod 165 and 168 and Num 361
 are such leaves; their notes cite only A and F (and correctors), and they
 carry `# collated AF` by the owner's decision (2026-12-04, #217), not from
 the margin. Gen 117's margin prints its E in italic, the form the notes on
-leaves 116-118 give E, and is written so (`D𝐸F`; the same manuscript). Lev
-220 has no line: its margin is `AF`, but note 1:8 prints `στ sup ras Eᵃ`, and
-E has no Leviticus, so `AF` would fail the check; the note stays as printed
-and the leaf is left for the owner (#217). `apparatus ocr` writes it from Tesseract's English OCR of the
+leaves 116-118 give E, and is written so (`D𝐸F`; the same manuscript).
+**A misprinted siglum** is recorded in a header line `# misprint REF
+SIGLUM` (owner, 2026-12-07, #217): on the verse line REF, the witness
+SIGLUM, as written in the note, is Swete's misprint and names no
+manuscript. The note stays as printed; the collated check passes over the
+siglum, and its rows keep it with the status `misprint` (manuscript NULL in
+`gsb.sqlite`), no witness's reading. The parser refuses one the line does
+not cite. Log the reading in the leaf's decisions too. Lev 220 is the one
+such leaf: its margin is `AF`, but note 1:8 prints `στ sup ras Eᵃ`, and E
+has no Leviticus, so it carries `# collated AF` and `# misprint 1:8 Eᵃ`.
+`apparatus ocr` writes it from Tesseract's English OCR of the
 margin (a suggestion: ℵ is read S, R or N) or says it could not;
 `apparatus collated BOOK LEAF SIGLA` sets it by hand. A witness whose
 manuscript is not in it, B, or the text's own where B is lacking (A in
