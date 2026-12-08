@@ -95,7 +95,8 @@ manuscripts are II.1 leaves 11-12 and II.2 leaf 13. What differs from Ruth:
   `Thdt`, `Eus`, `Jos`, `Or-gr`, `Cyr`, `Clem`, `Iren`, `Ath`, `Procop`,
   the Onomastica `On`) and NT citations (`Lc i 11`, `Acta`); every ※ and ÷
   sign, inside a word too; a reading that is its lemma again once the sign
-  is gone.
+  is gone; a manuscript's subscription naming the Hebrews, the Hexapla or
+  the Three (z's in 1 and 2 Kingdoms, rule Q1).
 - **Verses B lacks** (1 Kgdms 17:12-31, 17:55-18:5, 18:10-11 and others),
   which the edition prints as a group's long reading: the group's line
   (`17:55-18:5 hab 55—XVIII 5 Ab(c)d-jlmopqstw(x)zc₂e₂`), then each verse
@@ -186,10 +187,10 @@ Manuscripts panel under Brooke–McLean.
 
 ## 1 Kingdoms: measurements
 
-- **Pages:** 105 (II.1 leaves 17-121), 9,436 notes, 44,907 rows: 43,602
+- **Pages:** 105 (II.1 leaves 17-121), 9,436 notes, 44,906 rows: 43,602
   matched to our words, 919 on verses our text lacks, 235 unmatched (most
   are spans printed across a verse, `αυτου 4°—(27) ηλθεν`, and words our
-  text spells otherwise), 8 ambiguous, 27 remarks with no lemma, 27 titles.
+  text spells otherwise), 8 ambiguous, 27 remarks with no lemma, 26 titles.
 - **Proofreading:** the first reading was wrong on 138 of 9,436 notes
   (1.5%). About 50 of those were right but on the neighboring leaf (a note
   that starts at the foot of a page belongs to that page), so about 0.9%
