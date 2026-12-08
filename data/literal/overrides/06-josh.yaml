@@ -819,7 +819,7 @@
     - ["And", 1]
     - ["the king", 2, 3]
     - ["of Gai", [4, unrendered], [5, name, "Γαί"]]
-    - ["he/she/it hanged", [6, hang, "κρεμάννυμι"]]
+    - ["he/she/it hung", [6, hang, "κρεμάννυμι"]]
     - ["upon", 7]
     - ["twin", [9, twin, "δίδυμος"]]
     - ["tree,", 8]
@@ -989,9 +989,6 @@
 - word: "josh.10.2#11"
   english: "Gabaon"
   why: "μεγάλη πόλις Γαβαών: the name is the subject of the verbless clause, not \"of Gibeon\"."
-- word: "josh.10.2#12"
-  sense: as-it-were
-  why: "ὡσεὶ μία τῶν μητροπόλεων: a comparison, \"as it were one\", not a number \"about one\"."
 - word: "josh.10.8#17"
   sense: leave-behind
   why: "οὐχ ὑπολειφθήσεται ἐξ αὐτῶν οὐθείς: none will be left behind (survive), not \"reserved\"."
@@ -1945,3 +1942,16 @@
 - word: "josh.11.20#12"
   sense: against
   why: "πρός with the accusative in war or strife (fight, array, war, rise up, stand against): \"against\", not \"to\" (owner, 2026-12-05, #86)."
+
+# #86 O33 (owner, 2026-12-07): ὡσεί "about" before a number or measure
+- word: "josh.3.15#43"
+  sense: about
+  why: "ὡσεί before a number or a measure: \"about\", not the default likeness \"as it were\" (owner, 2026-12-07, #86, O33)."
+- word: "josh.7.4#3"
+  sense: about
+  why: "ὡσεί before a number or a measure: \"about\", not the default likeness \"as it were\" (owner, 2026-12-07, #86, O33)."
+
+# #86 O29 (owner, 2026-12-07): βλέπω "face" with a direction
+- word: "josh.18.14#11"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."

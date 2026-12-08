@@ -333,7 +333,7 @@
     - ["you said,", 10]
     - ["In", 11]
     - ["what", 12]
-    - ["did we defame", [13, defame, "καταλαλέω"]]
+    - ["did we talk against", [13, defame, "καταλαλέω"]]
     - ["against", [14, against]]
     - ["you?", 15]
 
@@ -385,7 +385,7 @@
   literal:
     - ["The [ones] fearing", 3, 4]
     - ["the lord", 5, 6]
-    - ["defamed", [2, defame, "καταλαλέω"]]
+    - ["talked against", [2, defame, "καταλαλέω"]]
     - ["these [things],", 1]
     - ["each", 7]
     - ["to", [8, to]]

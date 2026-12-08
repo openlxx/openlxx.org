@@ -11,17 +11,17 @@
 
 - lemma: "ψάλλω"
   senses:
-    - sense: pluck
-      actor: person
-      dative: "with"
-      gloss: ["pluck", "plucked", "plucks", "plucking"]
-      why: "To pluck, play a stringed instrument with the fingers: ἄνδρα εἰδότα ψάλλειν ἐν κινύρᾳ, David playing the kinyra for Saul (1 Kingdoms 16:16-23). \"Pluck\" keeps the root's picture; the New Testament's \"sing praise\" (Romans 15:9; Ephesians 5:19; James 5:13) will be its own sense. (LXX form supplied.)"
     - sense: sing-praise
       actor: person
       dative: "to"
       verb: ["sing praise", "sang praise", "sung praise"]
       gloss: ["sing praise", "sang praise", "sung praise", "sings praise", "singing praise"]
-      why: "With a dative of God: to sing praise to him, to strings: ἐγώ εἰμι ᾄσομαι, ψαλῶ τῷ κυρίῳ τῷ θεῷ Ἰσραήλ (Judges 5:3); Romans 15:9; Ephesians 5:19; James 5:13. The dative is the one praised, not the instrument (\"pluck with\")."
+      why: "With a dative of God: to sing praise to him, to strings: ἐγώ εἰμι ᾄσομαι, ψαλῶ τῷ κυρίῳ τῷ θεῷ Ἰσραήλ (Judges 5:3); Romans 15:9; Ephesians 5:19; James 5:13. The dative is the one praised, not the instrument (\"pluck with\"). The default (owner, 2026-12-07, #86, O34): the sense the Greek uses most."
+    - sense: pluck
+      actor: person
+      dative: "with"
+      gloss: ["pluck", "plucked", "plucks", "plucking"]
+      why: "To pluck, play a stringed instrument with the fingers: ἄνδρα εἰδότα ψάλλειν ἐν κινύρᾳ, David playing the kinyra for Saul (1 Kingdoms 16:16-23). \"Pluck\" keeps the root's picture; the New Testament's \"sing praise\" (Romans 15:9; Ephesians 5:19; James 5:13) is its own sense. Chosen where an instrument goes with it (ἐν κινύρᾳ, ταῖς χερσίν) or the player plays for a hearer (owner, 2026-12-07, #86, O34). (LXX form supplied.)"
 
 - lemma: "ψαλμός"
   senses:
@@ -145,7 +145,7 @@
   senses:
     - sense: enactment
       gloss: ["enactment", "enactments"]
-      why: "(LXX, supplied.) A measure passed by vote, a decree (ψηφίζω \"vote\", ψῆφος \"pebble, vote\"), in Greek cities the usual word for what a council or assembly voted: καὶ ἐποίησεν ψήφισμα ἐν ἔτει δωδεκάτῳ (Esther 3:7), καθὼς ἔθετο ψήφισμα καὶ κλῆρον ἀφανίσαι αὐτούς (9:24), where the Greek pairs it with κλῆρος \"lot\". \"Enactment\" keeps the voted measure (\"resolution\" is γνώμη's) and leaves \"decree\" free for δόγμα. For the owner."
+      why: "(LXX, supplied.) A measure passed by vote, a decree (ψηφίζω \"vote\", ψῆφος \"pebble, vote\"), in Greek cities the usual word for what a council or assembly voted: καὶ ἐποίησεν ψήφισμα ἐν ἔτει δωδεκάτῳ (Esther 3:7), καθὼς ἔθετο ψήφισμα καὶ κλῆρον ἀφανίσαι αὐτούς (9:24), where the Greek pairs it with κλῆρος \"lot\". \"Enactment\" keeps the voted measure (\"resolution\" is γνώμη's) and leaves \"decree\" free for δόγμα. Put to the owner and confirmed (2026-12-07, #86, O57)."
 
 - lemma: "ψῆφος"
   senses:

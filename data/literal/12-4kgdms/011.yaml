@@ -191,7 +191,7 @@
     - ["man", 7]
     - ["and", 8]
     - ["his", 11]
-    - ["gear", [9, absorbed], 10]
+    - ["article", [9, absorbed], 10]
     - ["in", 12]
     - ["his", 14]
     - ["hand,", 13]
@@ -262,7 +262,7 @@
     - ["man", 5]
     - ["and", 6]
     - ["his", 9]
-    - ["gear", [7, absorbed], 8]
+    - ["article", [7, absorbed], 8]
     - ["in", 10]
     - ["his", 13]
     - ["hand,", [11, absorbed], 12]
@@ -363,8 +363,8 @@
     - ["of herself,", 39]
     - ["and", 40]
     - ["cried out,", 41]
-    - ["Fastening,", 42]
-    - ["fastening.", 43]
+    - ["Band,", [42, band]]
+    - ["band.", [43, band]]
 
 - verse: 15
   status: draft

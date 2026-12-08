@@ -86,7 +86,7 @@
     - ["will give", 4]
     - ["to me", 5]
     - ["wings", 6]
-    - ["as it were", [7, as-it-were]]
+    - ["as it were", 7]
     - ["of dove,", 8]
     - ["and", 9]
     - ["I will fly", [10, fly, "πέτομαι"]]
@@ -119,7 +119,7 @@
 - verse: 10
   status: draft
   literal:
-    - ["Drown,", [1, drown, "καταποντίζω"]]
+    - ["Sink,", [1, drown, "καταποντίζω"]]
     - ["lord,", 2]
     - ["and", 3]
     - ["divide asunder", [4, divide-asunder, "καταδιαιρέω"]]

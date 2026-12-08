@@ -86,9 +86,8 @@
     - ["from", 5]
     - ["me", 6]
     - ["and", 7]
-    - ["laid on", [8, lay-on, "ἐπιτίθημι"]]
-    - ["upon", 9]
-    - ["her", 12]
+    - ["set upon", [8, set-upon, "ἐπιτίθημι"]]
+    - ["her", [9, unrendered], 12]
     - ["lovers,", [10, absorbed], [11, lover, "ἐραστής"]]
     - ["upon", 13]
     - ["the Assyrioi", 14, [15, name, "Ἀσσύριος"]]
@@ -129,7 +128,7 @@
     - ["upon", 13]
     - ["all", 14]
     - ["whom", 15]
-    - ["he/she/it laid on,", [16, lay-on, "ἐπιτίθημι"]]
+    - ["he/she/it set upon,", [16, set-upon, "ἐπιτίθημι"]]
     - ["in", 17]
     - ["all", 18]
     - ["her/its", 21]
@@ -181,7 +180,7 @@
     - ["of Assyrioi", [13, name, "Ἀσσύριος"]]
     - ["upon", 14]
     - ["whom", 15]
-    - ["he/she/it was laying on.", [16, lay-on, "ἐπιτίθημι"]]
+    - ["he/she/it was setting upon.", [16, set-upon, "ἐπιτίθημι"]]
 
 - verse: 10
   status: draft
@@ -241,7 +240,7 @@
     - ["upon", 1]
     - ["the sons", 2, 3]
     - ["of the Assyrioi", 4, [5, name, "Ἀσσύριος"]]
-    - ["he/she/it laid on", [6, lay-on, "ἐπιτίθημι"]]
+    - ["he/she/it set upon", [6, set-upon, "ἐπιτίθημι"]]
     - ["governing", 7]
     - ["and", 8]
     - ["generals", 9]
@@ -315,9 +314,8 @@
   status: draft
   literal:
     - ["And", 1]
-    - ["he/she/it laid on", [2, lay-on, "ἐπιτίθημι"]]
-    - ["upon", 3]
-    - ["them", 4]
+    - ["he/she/it set upon", [2, set-upon, "ἐπιτίθημι"]]
+    - ["them", [3, unrendered], 4]
     - ["to the sight", 5, 6]
     - ["of her", 8]
     - ["eyes,", 7]
@@ -406,9 +404,8 @@
   status: draft
   literal:
     - ["and", 1]
-    - ["you laid on", [2, lay-on, "ἐπιτίθημι"]]
-    - ["upon", 3]
-    - ["the Chaldaioi,", 4, [5, name, "Χαλδαῖος"]]
+    - ["you set upon", [2, set-upon, "ἐπιτίθημι"]]
+    - ["the Chaldaioi,", [3, unrendered], 4, [5, name, "Χαλδαῖος"]]
     - ["of whom", 6]
     - ["as", 7]
     - ["of donkeys", [8, donkey, "ὄνος"]]
@@ -593,7 +590,7 @@
     - ["clothing,", [4, absorbed], 5]
     - ["and", 7]
     - ["will take", 8]
-    - ["the gears", 9, 10]
+    - ["the articles", 9, 10]
     - ["of your", 13]
     - ["glorying.", [11, absorbed], 12]
 

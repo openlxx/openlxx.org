@@ -508,7 +508,7 @@ has("exod.2.14", "Who installed you ruler");
 has("exod.25.11", "with pure gold");
 has("exod.30.19", "with water");
 has("exod.25.11", "you will gild it over");
-has("exod.3.22", "silver and golden gears");
+has("exod.3.22", "silver and golden articles");
 // 7. Legal and cultic prose.
 has("lev.1.9", "he/she/it is fruit offering");
 has("lev.1.9", "all the [things] upon the altar");
@@ -663,7 +663,7 @@ lacks("zech.1.12", "Lord, Almighty");
 has("ps.82.19", "you are alone Most high");
 has("deut.32.51", "upon the water of Contention");
 has("lam.3.38", "Out of mouth of Most high");
-has("eccl.12.10", "Preacher sought");
+has("eccl.12.10", "Convener sought");
 // ... but a capital genitive after a name opens speech (Ἰσραήλ Ἑσπέρας).
 has("exod.16.6", "Israel, Of evening");
 // κύριος after a verb of saying and its addressee opens speech when it
@@ -842,7 +842,7 @@ has("ezek.46.2", "the [one] heading will go in according to the way");
 has("gen.8.1", "God remembered Noe");
 // A perceiving verb with a clause after leaves the object to its participle
 // subject; a singular neuter accusative is no plural verb's subject.
-has("1kgdms.31.5", "the [one] lifting his/its gears saw that");
+has("1kgdms.31.5", "the [one] lifting his/its articles saw that");
 has("2esd.4.1", "the [ones] afflicting Iouda and Beniamin heard that");
 has("isa.44.15", "the remaining they worked");
 // Round 6 (R6.3): a place is a thing for pronouns and relatives; an
@@ -1202,7 +1202,7 @@ has("1kgdms.15.19", "you did the evil in sight of");
 has("gen.1.1", "God made the heaven and the earth");
 has("deut.26.16", "you will do them out of your whole heart");
 has("3kgdms.7.40", "all the works which he/she/it did");
-has("4kgdms.24.13", "all the golden gears which Salomon king of Israel made");
+has("4kgdms.24.13", "all the golden articles which Salomon king of Israel made");
 has("lev.14.30", "he/she/it will make one of the turtledoves");
 has("lev.9.7", "make the [thing] concerning your sin");
 has("num.9.4", "to make the pascha");
@@ -1372,7 +1372,7 @@ has("esth.8.12q", "of the letters having been sent by Haman of Hamadathes");
 has("esth.8.12o", "the Ioudaioi handed over by the thrice-guilty into obliteration");
 has("dan.7.27", "of all the kingdoms under the heaven");
 has("isa.29.18", "the eyes of blind in the mist");
-has("1kgdms.6.15", "the golden gears upon it,");
+has("1kgdms.6.15", "the golden articles upon it,");
 has("esth.4.17h", "your inheritance out of beginning");
 lacks("3kgdms.11.23", "Souba in Rhaemmaaer");
 lacks("job.1.3", "the easts from sun");

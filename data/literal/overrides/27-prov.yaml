@@ -1173,7 +1173,7 @@
     - ["so that", 1]
     - ["he/she/it may give", 2]
     - ["to guileless", [3, guileless, "ἄκακος"]]
-    - ["craftiness,", 4]
+    - ["shrewdness,", 4]
     - ["but", 6]
     - ["to young", [7, young, "νέος"]]
     - ["boy", [5, boy, "παῖς"]]
@@ -1431,7 +1431,7 @@
   literal:
     - ["Her", 8]
     - ["man", [6, absorbed], 7]
-    - ["does not worry", 1, [2, worry, "φροντίζω"]]
+    - ["does not take thought", 1, [2, worry, "φροντίζω"]]
     - ["of the [ones] in", 3, 4]
     - ["house", 5]
     - ["whenever", 9]
@@ -1490,8 +1490,9 @@
   after: "[is]"
   why: "Verbless clause with the predicate first: grievous his soul [is]."
 - word: "prov.14.11#6"
-  english: "of [ones] setting straight"
-  why: "κατορθούντων, an anarthrous substantival participle (the ones setting straight), not a gerund \"of setting straight\" (rule fault, ursinia-vff.63)."
+  english: "of [ones] going right"
+  sense: go-right
+  why: "κατορθούντων, an anarthrous substantival participle (the ones setting straight), not a gerund \"of setting straight\" (rule fault, ursinia-vff.63). κατορθόω with no object: \"go right\", not \"set straight\" (owner, 2026-12-07, #86, O30)."
 - word: "prov.14.19#8"
   tag: "N-APF"
   why: "θύρας δικαίων: accusative plural, the object of θεραπεύσουσιν (attend to doors), not a genitive singular."
@@ -2881,3 +2882,17 @@
 - word: "prov.26.26#4"
   sense: bring-about
   why: "ὁ κρύπτων ἔχθραν συνίστησιν δόλον: contrives deceit, as 6:14 ταραχὰς συνίστησιν; \"commend\" would be false (owner, 2026-12-05, #86)."
+
+# #86 O30 (owner, 2026-12-07): κατορθόω "go right" with no object
+- word: "prov.2.7#4"
+  sense: go-right
+  why: "κατορθόω with no object: \"go right\", not \"set straight\" (owner, 2026-12-07, #86, O30)."
+- word: "prov.4.18#13"
+  sense: go-right
+  why: "κατορθόω with no object: \"go right\", not \"set straight\" (owner, 2026-12-07, #86, O30)."
+- word: "prov.11.10#4"
+  sense: go-right
+  why: "κατορθόω with no object: \"go right\", not \"set straight\" (owner, 2026-12-07, #86, O30)."
+- word: "prov.12.3#2"
+  sense: go-right
+  why: "κατορθόω with no object: \"go right\", not \"set straight\" (owner, 2026-12-07, #86, O30)."

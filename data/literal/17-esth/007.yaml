@@ -100,7 +100,7 @@
     - ["not", 26]
     - ["worthy", 28]
     - ["[is]"]
-    - ["the devil", 29, 30]
+    - ["the slanderer", 29, [30, slanderer]]
     - ["of the court", 31, 32]
     - ["of the king.", 33, 34]
 
@@ -228,7 +228,7 @@
   literal:
     - ["And", 1]
     - ["Haman", [3, name, "Ἁμάν"]]
-    - ["was hanged", [2, hang, "κρεμάννυμι"]]
+    - ["was hung", [2, hang, "κρεμάννυμι"]]
     - ["upon", 4]
     - ["the tree", 5, 6]
     - ["which", 7]

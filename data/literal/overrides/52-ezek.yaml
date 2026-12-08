@@ -173,7 +173,8 @@
   why: "ποιήσῃ παράπτωμα: the misstep is the object; read as nominative it moved before the verb as subject."
 - word: "ezek.18.29#17"
   tag: "V-PAI-3S"
-  why: "μὴ ἡ ὁδός μου οὐ κατορθοῖ: indicative, as the same verb before and after; the subjunctive gave \"Shall\"."
+  sense: go-right
+  why: "μὴ ἡ ὁδός μου οὐ κατορθοῖ: indicative, as the same verb before and after; the subjunctive gave \"Shall\". κατορθόω with no object: \"go right\", not \"set straight\" (owner, 2026-12-07, #86, O30)."
 - verse: "ezek.18.23"
   why: "ὡς τὸ ἀποστρέψαι αὐτὸν ... καὶ ζῆν αὐτόν: αὐτόν is the subject of both infinitives (the lawless turning back and living); the rules gave \"to turn him back\" and \"to live him\". Rule fault: an accusative pronoun after an intransitive infinitive joined by καί to an articular one."
   literal:
@@ -551,8 +552,8 @@
 - word: "ezek.40.10#6"
   lemma: "θεέ"
   tag: "N-OI"
-  english: "thee"
-  why: "θεὲ κατέναντι: the gate chamber, not \"God\" (as 40:7#3); a new phrase, not the genitive of πύλης (\"of thee\")."
+  english: "theë"
+  why: "θεὲ κατέναντι: the gate chamber, not \"God\" (as 40:7#3); a new phrase, not the genitive of πύλης (\"of theë\")."
 - word: "ezek.40.12#13"
   lemma: "θεέ"
   tag: "N-OI"
@@ -663,12 +664,6 @@
 - word: "ezek.41.26#13"
   tag: "N-OI"
   why: "τοῦ αἰλάμ: the porch, not Elam (as 40:6)."
-- word: "ezek.40.2#18"
-  sense: as-it-were
-  why: "ὡσεὶ οἰκοδομὴ πόλεως: likeness, not a measure."
-- word: "ezek.40.3#13"
-  sense: as-it-were
-  why: "ὡσεὶ ὅρασις χαλκοῦ: likeness, not a measure."
 - word: "ezek.40.9#6"
   tag: "PREP"
   sense: near
@@ -2322,9 +2317,6 @@
 - word: "ezek.1.22#3"
   sense: above
   why: "ὑπὲρ κεφαλῆς: above the head, not \"on behalf of\"."
-- word: "ezek.1.22#8"
-  sense: as-it-were
-  why: "ὡσεὶ στερέωμα: a likeness, \"as it were firmament\", not a measure \"about\"."
 - word: "ezek.1.24#2"
   tag: "V-IAI-1S"
   why: "Ezekiel narrates in the first person: \"I was hearing the voice of their wings\"."
@@ -3262,3 +3254,157 @@
 - word: "ezek.38.11#22"
   sense: exist
   why: "ἐν ᾗ οὐχ ὑπάρχει τεῖχος: there is no wall in the land; \"exist\", not \"belong\" (#277)."
+
+# #86 O25 (owner, 2026-12-07): στερέωμα "firm footing" where it is not the sky
+- word: "ezek.13.5#4"
+  sense: firm-footing
+  why: "στερέωμα not of the sky: what is made firm, \"firm footing\" (owner, 2026-12-07, #86, O25)."
+
+# #86 O29 (owner, 2026-12-07): βλέπω "face" with a direction
+- word: "ezek.40.6#7"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.40.19#21"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.40.19#26"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.40.20#4"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.40.21#27"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.40.22#16"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.40.23#7"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.40.23#17"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.40.24#9"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.40.32#8"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.40.40#9"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.40.44#24"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.40.44#39"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.40.45#9"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.40.46#5"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.42.7#13"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.42.8#7"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.42.15#16"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.42.16#8"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.43.1#8"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.43.4#14"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.43.17#38"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.44.1#14"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.46.1#13"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.46.9#21"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.46.12#17"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.46.19#20"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.47.1#23"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.47.2#24"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.8.3#35"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.8.14#12"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.9.2#14"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+- word: "ezek.11.1#17"
+  sense: face
+  why: "βλέπω with a direction (κατά, πρός, εἰς, παρά and a quarter): \"face\" (owner, 2026-12-07, #86, O29)."
+
+# #86 O30 (owner, 2026-12-07): κατορθόω "go right" with no object
+- word: "ezek.18.29#8"
+  sense: go-right
+  why: "κατορθόω with no object: \"go right\", not \"set straight\" (owner, 2026-12-07, #86, O30)."
+- word: "ezek.18.29#25"
+  sense: go-right
+  why: "κατορθόω with no object: \"go right\", not \"set straight\" (owner, 2026-12-07, #86, O30)."
+
+# #86 O31 (owner, 2026-12-07): καθίστημι "settled", the intransitive perfect
+- word: "ezek.34.18#22"
+  sense: settled
+  english: "settled"
+  why: "καθεστηκώς of a thing that has taken its place: \"settled\", not \"having been installed\" (owner, 2026-12-07, #86, O31)."
+
+# #86 O32 (owner, 2026-12-07): ἐπιτίθημι "set upon" of desire
+- word: "ezek.23.5#8"
+  sense: set-upon
+  why: "ἐπιτίθεμαι of desire for lovers: \"set upon\" (owner, 2026-12-07, #86, O32)."
+- word: "ezek.23.7#16"
+  sense: set-upon
+  why: "ἐπιτίθεμαι of desire for lovers: \"set upon\" (owner, 2026-12-07, #86, O32)."
+- word: "ezek.23.9#16"
+  sense: set-upon
+  why: "ἐπιτίθεμαι of desire for lovers: \"set upon\" (owner, 2026-12-07, #86, O32)."
+- word: "ezek.23.12#6"
+  sense: set-upon
+  why: "ἐπιτίθεμαι of desire for lovers: \"set upon\" (owner, 2026-12-07, #86, O32)."
+- word: "ezek.23.16#2"
+  sense: set-upon
+  why: "ἐπιτίθεμαι of desire for lovers: \"set upon\" (owner, 2026-12-07, #86, O32)."
+- word: "ezek.23.20#2"
+  sense: set-upon
+  why: "ἐπιτίθεμαι of desire for lovers: \"set upon\" (owner, 2026-12-07, #86, O32)."
+- word: "ezek.23.5#9"
+  sense: unrendered
+  why: "The ἐπί after ἐπέθετο is in \"set upon\" already (owner, 2026-12-07, #86, O32)."
+- word: "ezek.23.16#3"
+  sense: unrendered
+  why: "The ἐπί after ἐπέθετο is in \"set upon\" already (owner, 2026-12-07, #86, O32)."
+- word: "ezek.23.20#3"
+  sense: unrendered
+  why: "The ἐπί after ἐπέθετο is in \"set upon\" already (owner, 2026-12-07, #86, O32)."
+
+# #86 O51 (owner, 2026-12-07): κατάλοιπος "remaining" as an adjective
+- word: "ezek.36.3#27"
+  sense: remaining
+  why: "κατάλοιπος agreeing with its noun, an adjective: \"remaining\" (owner, 2026-12-07, #86, O51)."

@@ -61,7 +61,7 @@
     - ["in", 5]
     - ["which", 6]
     - ["day", 7]
-    - ["you were borne", [8, bear, "τίκτω"]]
+    - ["you were born", [8, be-born, "τίκτω"]]
     - ["you did not tie", 9, [10, tie, "δέω"]]
     - ["your", 13]
     - ["breasts,", [11, absorbed], [12, breast, "μαστός"]]
@@ -103,7 +103,7 @@
     - ["in", 26]
     - ["which", 27]
     - ["day", 28]
-    - ["you were borne.", [29, bear, "τίκτω"]]
+    - ["you were born.", [29, be-born, "τίκτω"]]
 
 - verse: 6
   status: draft
@@ -381,7 +381,7 @@
   literal:
     - ["And", 1]
     - ["you took", 2]
-    - ["the gears", 3, 4]
+    - ["the articles", 3, 4]
     - ["of your", 7]
     - ["glorying", [5, absorbed], 6]
     - ["out of", 8]
@@ -904,7 +904,7 @@
     - ["garments", [20, absorbed], 21]
     - ["and", 23]
     - ["will take", 24]
-    - ["the gears", 25, 26]
+    - ["the articles", 25, 26]
     - ["of your", 29]
     - ["glorying,", [27, absorbed], 28]
     - ["and", 30]

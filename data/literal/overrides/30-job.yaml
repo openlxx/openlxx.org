@@ -1819,7 +1819,7 @@
   why: "νυκτὶ δέ μου τὰ ὀστᾶ: μου is the possessive of τὰ ὀστᾶ (parallel τὰ νεῦρά μου), not of νυκτί; the rules gave 'to my night the bones'."
   literal:
     - ["but", 2]
-    - ["by night", 1]
+    - ["in night", 1]
     - ["my", 3]
     - ["bones", [4, absorbed], [5, bone, "ὀστέον"]]
     - ["have been confused,", 6]
@@ -1828,7 +1828,7 @@
     - ["sinews", [7, absorbed], [9, sinew, "νεῦρον"]]
     - ["have been dissolved.", [11, dissolve, "διαλύω"]]
 - verse: "job.31.2"
-  why: "κληρονομία Ἱκανοῦ: Swete's capital marks the divine title (the Sufficient One); the rules read the capital as opening speech ('inheritance, Of sufficient'). Title rendering is for the owner."
+  why: "κληρονομία Ἱκανοῦ: Swete's capital marks the divine title (the Sufficient One); the rules read the capital as opening speech ('inheritance, Of sufficient'). Lowercase \"sufficient\", the lemma's own gloss with no title capital (owner, 2026-12-07, #86, O9)."
   literal:
     - ["And", 1]
     - ["further", 2]
@@ -1837,7 +1837,7 @@
     - ["from above,", 6]
     - ["and", 7]
     - ["inheritance", 8]
-    - ["of [the] Sufficient", 9]
+    - ["of [the] sufficient", 9]
     - ["out of", 10]
     - ["most high.", [11, most-high, "ὕψιστος"]]
 - verse: "job.31.4"
@@ -2398,11 +2398,11 @@
     - ["what", 10]
     - ["will I not be angered?", 11, [12, anger, "θυμόω"]]
 - verse: "job.21.15"
-  why: "τί Ἱκανὸς ...; καὶ τίς ὠφελία ...;: Swete's capital marks Ἱκανός as a title (the Sufficient), not the start of speech (the comma and \"what, Sufficient\"); the verbless τί question takes [is]; τίς with ὠφελία is \"what\", not \"who\"."
+  why: "τί Ἱκανὸς ...; καὶ τίς ὠφελία ...;: Swete's capital marks Ἱκανός as a title (the Sufficient), not the start of speech (the comma and \"what, Sufficient\"); rendered lowercase \"sufficient\" (owner, 2026-12-07, #86, O9); the verbless τί question takes [is]; τίς with ὠφελία is \"what\", not \"who\"."
   literal:
     - ["what", 1]
     - ["[is]"]
-    - ["Sufficient,", 2]
+    - ["sufficient,", 2]
     - ["that", 3]
     - ["we will slave", [4, slave, "δουλεύω"]]
     - ["for him?", 5]
@@ -2510,3 +2510,8 @@
 - word: "job.30.15#10"
   sense: wind
   why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."
+
+# #86 O45, O49 (owner, 2026-12-07)
+- word: "job.13.8#2"
+  sense: draw-back
+  why: "ὑποστέλλω with no object: \"draw back\" (owner, 2026-12-07, #86, O45)."

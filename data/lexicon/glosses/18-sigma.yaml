@@ -2014,7 +2014,7 @@
     - sense: make-quake
       verb: ["make quake", "made quake", "made quake"]
       gloss: ["make quake", "made quake", "makes quake", "making quake"]
-      why: "The active, to shake something, make it quake: ὁ σείων τὴν ὑπ’ οὐρανὸν ἐκ θεμελίων (Job 9:6), God shaking the earth from its foundations; Hebrews 12:26 σείσω. \"Make quake\" keeps the word of the passive sense and stays apart from σαλεύω \"shake\". Chosen by word override. For the owner."
+      why: "The active, to shake something, make it quake: ὁ σείων τὴν ὑπ’ οὐρανὸν ἐκ θεμελίων (Job 9:6), God shaking the earth from its foundations; Hebrews 12:26 σείσω. \"Make quake\" keeps the word of the passive sense and stays apart from σαλεύω \"shake\". Chosen by word override. Put to the owner and confirmed (2026-12-07, #86, O56)."
 
 - lemma: "Σειών"
   senses:
@@ -3142,12 +3142,12 @@
 
 - lemma: "σκεῦος"
   senses:
-    - sense: gear
-      gloss: ["gear", "gears"]
-      why: "An implement, piece of equipment; here a hunter's gear (Genesis 27:3 λάβε τὸ σκεῦος, τήν τε φαρέτραν καὶ τὸ τόξον). The common New Testament sense \"vessel\" (Romans 9:21-23; 2 Timothy 2:20-21) will be its own sense."
     - sense: article
       gloss: ["article", "articles"]
-      why: "A made object, an article (Genesis 24:53, σκεύη ἀργυρᾶ καὶ χρυσᾶ, articles of silver and gold given to Rebekah; Revelation 18:12, every article of ivory). Chosen by override where the things are goods or jewelry rather than equipment or vessels."
+      why: "A made object, an article (Genesis 24:53, σκεύη ἀργυρᾶ καὶ χρυσᾶ, articles of silver and gold given to Rebekah; Revelation 18:12, every article of ivory). The default (owner, 2026-12-07, #86, O48): σκεῦος is any made thing, and \"gears\" read as machinery."
+    - sense: gear
+      gloss: ["gear", "gears"]
+      why: "An implement, piece of equipment; here a hunter's gear (Genesis 27:3 λάβε τὸ σκεῦος, τήν τε φαρέτραν καὶ τὸ τόξον). The common New Testament sense \"vessel\" (Romans 9:21-23; 2 Timothy 2:20-21) is its own sense. Chosen by word override since article became the default (owner, 2026-12-07, #86, O48)."
     - sense: vessel
       gloss: ["vessel", "vessels"]
       why: "A vessel, utensil, the common New Testament sense (Romans 9:21-23; 2 Timothy 2:20-21) and the furnishings of the tent: τὸ παράδειγμα πάντων τῶν σκευῶν αὐτῆς, \"the model of all its vessels\" (Exodus 25:9), πάντα τὰ σκεύη ταῦτα, the lampstand's utensils (25:39); Hebrews 9:21 πάντα τὰ σκεύη τῆς λειτουργίας, \"all the vessels of the ministry\". Chosen by word override for the tent's furnishings and utensils in every tabernacle chapter; κατασκευή is \"furnishing\"."
@@ -4292,7 +4292,7 @@
   senses:
     - sense: crucify
       gloss: ["crucify", "crucified", "crucifies", "crucifying"]
-      why: "To put up on a stake (σταυρός), crucify: Σταυρωθήτω ἐπ’ αὐτοῦ, let him be crucified upon it, the king of Haman and the gallows-tree (Esther 7:9); Haman πρὸς ταῖς Σούσων πύλαις ἐσταυρῶσθαι (E:18); in the NT of the crucifixion of Jesus (Matthew 20:19; 27:22; John 19:6). One English word for both testaments, as the concordance asks; the next verse tells it with another verb, ἐκρεμάσθη Ἁμὰν ἐπὶ τοῦ ξύλου (κρεμάννυμι \"hang\", Esther 7:10). For the owner: Esther's ξύλον is a stake fifty cubits high; \"impale\" would be closer here but would split the lemma from the NT."
+      why: "To put up on a stake (σταυρός), crucify: Σταυρωθήτω ἐπ’ αὐτοῦ, let him be crucified upon it, the king of Haman and the gallows-tree (Esther 7:9); Haman πρὸς ταῖς Σούσων πύλαις ἐσταυρῶσθαι (E:18); in the NT of the crucifixion of Jesus (Matthew 20:19; 27:22; John 19:6). One English word for both testaments, as the concordance asks; the next verse tells it with another verb, ἐκρεμάσθη Ἁμὰν ἐπὶ τοῦ ξύλου (κρεμάννυμι \"hang\", Esther 7:10). Put to the owner and confirmed (2026-12-07, #86, O55): Esther's ξύλον is a stake fifty cubits high; \"impale\" would be closer here but would split the lemma from the NT."
 
 - lemma: "σταφίς"
   senses:
@@ -4446,7 +4446,10 @@
   senses:
     - sense: firmament
       gloss: ["firmament"]
-      why: "Something made firm or solid; in Genesis 1 the firmament that separates the waters. Colossians 2:5 (\"the firmness of your faith\") will need its own sense."
+      why: "Something made firm or solid; in Genesis 1 the firmament that separates the waters. Colossians 2:5 (\"the firmness of your faith\") will need its own sense. \"Firmament\" for the sky (rule 9); the other uses take `firm-footing` (owner, 2026-12-07, #86, O25)."
+    - sense: firm-footing
+      gloss: ["firm footing"]
+      why: "What is made firm (the -μα result noun of στερεόω), where it is not the sky: Κύριος στερέωμά μου καὶ καταφυγή μου (Psalm 17:3, 70:3), καὶ στερέωμα ἐν τῇ μάστιγι αὐτῶν (72:4), οὐκ ἔστησαν ἐν στερεώματι (Ezekiel 13:5), τὸ στερέωμα τῆς ἐπιστολῆς (Esther 9:29). Chosen by word override (owner, 2026-12-07, #86, O25)."
 
 - lemma: "στεφάνη"
   senses:
@@ -6018,6 +6021,9 @@
     - sense: fastening
       gloss: ["fastening", "fastenings"]
       why: "That which binds together, a fastening, bond: συνέσχεν τὸν σύνδεσμον ἐν ξύλοις κεδρίνοις (3 Kingdoms 6:10); Acts 8:23; Ephesians 4:3; Colossians 2:19; 3:14. \"Fastening\" because \"bond\" is δεσμός's and \"brace\" ἔνδεσμος's."
+    - sense: band
+      gloss: ["band", "bands"]
+      why: "Of persons bound together, a band: Εὑρέθη σύνδεσμος ἐν ἀνδράσιν Ἰούδα (Jeremiah 11:9), and Gotholia's cry Σύνδεσμος, σύνδεσμος (4 Kingdoms 11:14). σύν-δεσμος, binding together; with men it names the men. Chosen by word override (owner, 2026-12-07, #86, O49)."
 
 - lemma: "συνδέω"
   senses:
@@ -7019,8 +7025,9 @@
   senses:
     - sense: loaf
       intransitive: true
-      gloss: ["loaf", "loafed", "loafs", "loafing"]
-      why: "(LXX sense.) To have leisure, be idle, loaf (Exodus 5:8, 17, Pharaoh's charge: σχολάζουσιν γάρ; Σχολάζετε, σχολασταί ἐστε, \"You loaf, you are loafers\"). \"Loaf\" keeps it apart from ῥᾳθυμέω \"idle\" and pairs with σχολαστής \"loafer\"; the New Testament's \"devote oneself\" (1 Corinthians 7:5) and \"be empty\" (Matthew 12:44) become senses of their own."
+      verb: ["be at leisure", "was at leisure", "been at leisure"]
+      gloss: ["be at leisure", "was at leisure", "were at leisure", "is at leisure", "are at leisure", "been at leisure", "being at leisure"]
+      why: "(LXX sense.) To have leisure, be idle, loaf (Exodus 5:8, 17, Pharaoh's charge: σχολάζουσιν γάρ; Σχολάζετε, σχολασταί ἐστε, \"You are at leisure, you are loafers\"). \"Be at leisure\", from σχολή \"leisure\" (owner, 2026-12-07, #86, O41); it keeps apart from ῥᾳθυμέω \"idle\"; the New Testament's \"devote oneself\" (1 Corinthians 7:5) and \"be empty\" (Matthew 12:44) become senses of their own."
 
 - lemma: "σχολαστής"
   senses:
@@ -7303,7 +7310,7 @@
   senses:
     - sense: safety
       gloss: ["safety", "safeties"]
-      why: "Deliverance, preservation, safety (Genesis 28:21 ἀποστρέψῃ με μετὰ σωτηρίας, \"bring me back with safety\"; Acts 27:34; Hebrews 11:7). \"Salvation\" is σωτήριον's gloss; whether the New Testament's σωτηρία \"salvation\" (Luke 1:69; Romans 1:16) becomes a second sense sharing it is for the owner. (LXX form supplied.)"
+      why: "Deliverance, preservation, safety (Genesis 28:21 ἀποστρέψῃ με μετὰ σωτηρίας, \"bring me back with safety\"; Acts 27:34; Hebrews 11:7). \"Salvation\" is σωτήριον's gloss; whether the New Testament's σωτηρία \"salvation\" (Luke 1:69; Romans 1:16) becomes a second sense sharing it was put to the owner, who kept the glosses as they are (2026-12-07, #86, O55). (LXX form supplied.)"
 
 - lemma: "σωτήριον"
   senses:

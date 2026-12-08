@@ -166,7 +166,7 @@
   senses:
     - sense: swines
       gloss: ["swine's"]
-      why: "(LXX, supplied.) Of swine (ὗς \"swine\"); as a noun in the plural, swine's flesh: ἐχορτάσθησαν ὑείων (Psalm 16:14), \"they were satiated [with] swine's [flesh]\". Unsure: ὑείων is one letter from υἱῶν \"sons\", and the verse goes on to their children (νηπίοις); the analysis follows the printed text. For the owner."
+      why: "(LXX, supplied.) Of swine (ὗς \"swine\"); as a noun in the plural, swine's flesh: ἐχορτάσθησαν ὑείων (Psalm 16:14), \"they were satiated [with] swine's [flesh]\". Unsure: ὑείων is one letter from υἱῶν \"sons\", and the verse goes on to their children (νηπίοις); the analysis follows the printed text. Put to the owner and confirmed (2026-12-07, #86, O57)."
 
 - lemma: "ὑετίζω"
   senses:
@@ -316,7 +316,7 @@
     - sense: consul
       person: true
       gloss: ["consul", "consuls"]
-      why: "(LXX, supplied.) Highest; as a noun, a highest official, the later Greek title of the Roman consul: one of Nebuchadnezzar's ranks, σατράπας, στρατηγούς, τοπάρχας καὶ ὑπάτους (Daniel 3:2, 3, 27). \"Consul\", the title's later English. For the owner: the Greek may mean only \"highest [officials]\"."
+      why: "(LXX, supplied.) Highest; as a noun, a highest official, the later Greek title of the Roman consul: one of Nebuchadnezzar's ranks, σατράπας, στρατηγούς, τοπάρχας καὶ ὑπάτους (Daniel 3:2, 3, 27). \"Consul\", the title's later English. Put to the owner and confirmed (2026-12-07, #86, O57): the Greek may mean only \"highest [officials]\"."
 
 - lemma: "ὑπεναντίος"
   senses:
@@ -657,7 +657,7 @@
     - sense: underling
       person: true
       gloss: ["underling", "underlings"]
-      why: "(LXX form supplied.) An under-rower, and so a subordinate, servant, attendant, officer: δεκτὸς βασιλεῖ ὑπηρέτης νοήμων (Proverbs 14:35); Matthew 5:25; John 18:3; Acts 13:5. \"Underling\" (one under another) because θεράπων has \"attendant\", ὑπουργός \"assistant\", διάκονος \"aide\" and δοῦλος, οἰκέτης the words for slave and servant. For the owner: \"underling\" can sound disparaging."
+      why: "(LXX form supplied.) An under-rower, and so a subordinate, servant, attendant, officer: δεκτὸς βασιλεῖ ὑπηρέτης νοήμων (Proverbs 14:35); Matthew 5:25; John 18:3; Acts 13:5. \"Underling\" (one under another) because θεράπων has \"attendant\", ὑπουργός \"assistant\", διάκονος \"aide\" and δοῦλος, οἰκέτης the words for slave and servant. Put to the owner and confirmed (2026-12-07, #86, O55): \"underling\" can sound disparaging."
 
 - lemma: "ὕπνος"
   senses:
@@ -982,6 +982,11 @@
       verb: ["shrink from", "shrank from", "shrunk from"]
       gloss: ["shrink from", "shrank from", "shrunk from", "shrinks from", "shrinking from"]
       why: "Middle: to draw back, shrink from, hold back (Exodus 23:21 οὐ γὰρ μὴ ὑποστείληταί σε, of the angel; Acts 20:20, 27; Galatians 2:12; Hebrews 10:38 quoting Habakkuk 2:4)."
+    - sense: draw-back
+      intransitive: true
+      verb: ["draw back", "drew back", "drawn back"]
+      gloss: ["draw back", "drew back", "drawn back", "draws back", "drawing back"]
+      why: "Middle with no object: to draw back (ὑπο-στέλλω \"draw in\"), ἐὰν ὑποστείληται, οὐκ εὐδοκεῖ ἡ ψυχή μου ἐν αὐτῷ (Habakkuk 2:4); ἢ ὑποστελεῖσθε; (Job 13:8). Shares \"draw back\" with ὑπάγω. Chosen by word override (owner, 2026-12-07, #86, O45)."
 
 - lemma: "ὑπόστημα"
   senses:

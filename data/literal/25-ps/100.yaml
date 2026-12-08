@@ -19,7 +19,7 @@
 - verse: 2
   status: draft
   literal:
-    - ["I will sing praise", [1, sing-praise]]
+    - ["I will sing praise", 1]
     - ["and", 2]
     - ["I will comprehend", [3, comprehend, "συνίημι"]]
     - ["in", 4]
@@ -68,7 +68,7 @@
 - verse: 5
   status: draft
   literal:
-    - ["The [one] defaming", 1, [2, defame, "καταλαλέω"]]
+    - ["The [one] talking against", 1, [2, defame, "καταλαλέω"]]
     - ["covertly", 3]
     - ["of his", 6]
     - ["neighbor,", [4, absorbed], 5]

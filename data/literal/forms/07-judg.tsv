@@ -533,7 +533,7 @@ form	lemma	tag	sense	note
 Ἀδωναῖε	Ἀδωναῖος	N-VSM		Adonai with a Greek vocative ending; its own lemma, apart from Ἀδωναί (#197)
 συνβιβασάτω	συμβιβάζω	V-AAM-3S		unassimilated συν-
 παιδίῳ	παιδίον	N-DSN
-τικτομένῳ	τίκτω	V-PPP-DSN
+τικτομένῳ	τίκτω	V-PPP-DSN	be-born
 φυλάξεται	φυλάσσω	V-FMI-3S
 πιέτω	πίνω	V-2AAM-3S
 κατάσχῃς	κατέχω	V-2AAS-2S
@@ -815,3 +815,4 @@ form	lemma	tag	sense	note
 ἐπεστηρίχθη	ἐπιστηρίζω	V-API-3S
 ἐβάσταξεν	βαστάζω	V-AAI-3S
 ἐχόμενα	ἔχω	V-PMP-APN	hold-to	middle ἐχόμενος + genitive, "holding to, next to" (Judg 4:11; 3 Kgdms 13:25 ἐχόμενα τοῦ θνησιμαίου); the New Testament has no passive reading to borrow
+ἐτέχθη	τίκτω	V-API-3S	be-born	passive of τίκτω, "was born" (owner, 2026-12-07, #86, O47)

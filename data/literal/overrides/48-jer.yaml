@@ -13,9 +13,6 @@
 - word: "jer.14.7#12"
   after: "[are]"
   why: "πολλαὶ αἱ ἁμαρτίαι ἡμῶν: verbless, \"many our sins\" does not read."
-- word: "jer.14.8#12"
-  sense: as-it-were
-  why: "ὡσεὶ πάροικος: a comparison, not \"about\" (approximately)."
 - word: "jer.14.17#13"
   tag: "N-GSF"
   why: "δάκρυα ἡμέρας καὶ νυκτός: genitive of time beside νυκτός, \"of day\", not the accusative plural \"days\"."
@@ -572,9 +569,6 @@
 - word: "jer.3.1#15"
   sense: question
   why: "μὴ ἀνακάμπτουσα ἀνακάμψει ...;: a μή question expecting no; \"not bending back she will bend back\" asserted a negation (rule fault ursinia-vff.63)."
-- word: "jer.3.2#17"
-  sense: as-it-were
-  why: "ὡσεὶ κορώνη ἐρημουμένη: a comparison, not \"about\" with a number."
 # Jeremiah 10-13
 - word: "jer.10.1#5"
   english: "which"
@@ -3450,3 +3444,13 @@
 - word: "jer.44.17#48"
   sense: excellent
   why: "ἐπλήσθημεν ἄρτων καὶ ἐγενόμεθα χρηστοί: well off, filled with bread and seeing no evil; good of their state, not \"kindhearted\" (#277)."
+
+# #86 O45, O49 (owner, 2026-12-07)
+- word: "jer.11.9#7"
+  sense: band
+  why: "σύνδεσμος of persons bound together: \"band\" (owner, 2026-12-07, #86, O49)."
+
+# #86 O51 (owner, 2026-12-07): κατάλοιπος "remaining" as an adjective
+- word: "jer.39.3#25"
+  sense: remaining
+  why: "κατάλοιπος agreeing with its noun, an adjective: \"remaining\" (owner, 2026-12-07, #86, O51)."

@@ -354,7 +354,7 @@
     - ["fire,", 13]
     - ["and", 15]
     - ["will eat", 16]
-    - ["as it were", [17, as-it-were]]
+    - ["as it were", 17]
     - ["grass", 18]
     - ["the brushwood.", 19, 20]
 
@@ -585,7 +585,7 @@
     - ["Machmas", [13, name, "Μαχμάς"]]
     - ["he/she/it will put", 14]
     - ["his", 17]
-    - ["gears;", [15, absorbed], 16]
+    - ["articles;", [15, absorbed], 16]
 
 - verse: 29
   status: draft

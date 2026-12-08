@@ -974,7 +974,7 @@
     - ["father", [20, absorbed], 21]
     - ["having abandoned", [19, abandon, "ἀνίημι"]]
     - ["the donkeys", 23, [24, donkey, "ὄνος"]]
-    - ["worries", [25, worry, "φροντίζω"]]
+    - ["takes thought", [25, worry, "φροντίζω"]]
     - ["concerning", 26]
     - ["us.", 27]
 - verse: "1kgdms.9.12"
@@ -1138,9 +1138,6 @@
 - word: "1kgdms.17.40#34"
   english: "his/its"
   why: "σφενδόνην αὐτοῦ: David's sling; the nearest thing gave \"its\": open form."
-- word: "1kgdms.17.43#7"
-  sense: as-it-were
-  why: "Ὡσεὶ κύων: likeness, not a measure."
 - word: "1kgdms.17.47#17"
   after: "[is]"
   why: "τοῦ Κυρίου ὁ πόλεμος: verbless clause, \"of the Lord the war\" does not read."
@@ -1869,7 +1866,7 @@
     - ["and", 10]
     - ["the [one] lifting", 11, 12]
     - ["his", 15]
-    - ["gears", [13, absorbed], 14]
+    - ["articles", [13, absorbed], 14]
     - ["struck", 8]
     - ["as", 16]
     - ["twenty", 17]
@@ -2498,3 +2495,28 @@
 - word: "1kgdms.26.23#3"
   sense: bring-back
   why: "ἐπιστρέφω with an object brought back (to each his righteousnesses): transitive, \"bring back\", not \"turn again\" (owner, 2026-12-05, #86)."
+
+# #86 O33 (owner, 2026-12-07): ὡσεί "about" before a number or measure
+- word: "1kgdms.9.22#25"
+  sense: about
+  why: "ὡσεί before a number or a measure: \"about\", not the default likeness \"as it were\" (owner, 2026-12-07, #86, O33)."
+- word: "1kgdms.25.38#3"
+  sense: about
+  why: "ὡσεί before a number or a measure: \"about\", not the default likeness \"as it were\" (owner, 2026-12-07, #86, O33)."
+
+# #86 O34 (owner, 2026-12-07): ψάλλω "pluck" where an instrument or a player is meant
+- word: "1kgdms.16.16#15"
+  sense: pluck
+  why: "ψάλλειν ἐν κινύρᾳ: playing the instrument, \"pluck\" (owner, 2026-12-07, #86, O34)."
+- word: "1kgdms.16.16#28"
+  sense: pluck
+  why: "ψαλεῖ ἐν τῇ κινύρᾳ αὐτοῦ: playing the instrument, \"pluck\" (owner, 2026-12-07, #86, O34)."
+- word: "1kgdms.16.17#13"
+  sense: pluck
+  why: "ὀρθῶς ψάλλοντα: a player for Saoul to hear, as in 16:16, \"pluck\" (owner, 2026-12-07, #86, O34)."
+- word: "1kgdms.16.23#16"
+  sense: pluck
+  why: "ἔλαβεν τὴν κινύραν καὶ ἔψαλλεν ἐν τῇ χειρὶ αὐτοῦ: playing the instrument, \"pluck\" (owner, 2026-12-07, #86, O34)."
+- word: "1kgdms.19.9#21"
+  sense: pluck
+  why: "ἔψαλλεν ταῖς χερσὶν αὐτοῦ: playing with his hands, \"pluck\" (owner, 2026-12-07, #86, O34)."

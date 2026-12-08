@@ -628,17 +628,17 @@
     - ["say,", 2]
     - ["The way", 9, 10]
     - ["of [the] lord", 11]
-    - ["does not set straight.", 7, [8, set-straight, "κατορθόω"]]
-    - ["Does", [12, question], [17, set-straight, "κατορθόω"]]
+    - ["does not go right.", 7, [8, go-right, "κατορθόω"]]
+    - ["Does", [12, question], [17, go-right, "κατορθόω"]]
     - ["my", 15]
     - ["way", [13, absorbed], 14]
-    - ["not set straight,", 16, {cont: 17}]
+    - ["not go right,", 16, {cont: 17}]
     - ["house", 18]
     - ["of Israel?", 19]
-    - ["Does", [25, set-straight, "κατορθόω"]]
+    - ["Does", [25, go-right, "κατορθόω"]]
     - ["your", 23]
     - ["way", [21, absorbed], 22]
-    - ["not set straight?", 24, [20, not], {cont: 25}]
+    - ["not go right?", 24, [20, not], {cont: 25}]
 
 - verse: 30
   status: draft

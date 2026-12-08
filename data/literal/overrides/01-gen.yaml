@@ -862,9 +862,6 @@
 - word: "gen.19.25#13"
   sense: all
   why: "πᾶσαν περίοικον: the whole surrounding land, \"all\"; \"every surroundings\" does not read."
-- word: "gen.19.28#23"
-  sense: as-it-were
-  why: "ὡσεὶ ἀτμὶς καμίνου: likeness, not a measure."
 - word: "gen.19.30#17"
   english: "him/it"
   why: "μετ’ αὐτοῦ: the nearest noun ὄρει is not the referent, so the open form."
@@ -964,9 +961,6 @@
 - word: "gen.25.21#11"
   tag: "A-NSF"
   why: "ὅτι στεῖρα ἦν: the predicate adjective, feminine, which gives the verb its gender (rule 16a)."
-- word: "gen.25.25#9"
-  sense: as-it-were
-  why: "ὡσεὶ δορὰ δασύς: likeness, not a measure."
 - word: "gen.25.28#10"
   before: "[was]"
   why: "ὅτι ἡ θήρα αὐτοῦ βρῶσις αὐτῷ: a verbless clause."
@@ -1095,9 +1089,6 @@
 - word: "gen.24.52#9"
   tag: "N-GSM"
   why: "τὸν Ἀβραάμ after τὸν παῖδα: the indeclinable name is the owner, \"of Abraham\"."
-- word: "gen.24.53#5"
-  sense: article
-  why: "σκεύη ἀργυρᾶ καὶ χρυσᾶ: articles of silver and gold, gifts, not equipment."
 - word: "gen.24.53#11"
   subject: ""
   why: "ὁ παῖς, in the participle clause before it, is the subject of ἔδωκεν."
@@ -1549,9 +1540,6 @@
 - word: "gen.34.30#6"
   tag: "N-DSM"
   why: "Λευί: dative, the one spoken to."
-- word: "gen.34.31#5"
-  sense: as-it-were
-  why: "ὡσεί \"as\", the comparison, not \"about\" of a number."
 - word: "gen.34.31#6"
   english: "harlot"
   why: "πόρνῃ: the dative goes with χρήσωνται, \"use as a harlot\"; the dative's \"to\" does not belong."
@@ -1594,9 +1582,6 @@
 - word: "gen.49.13#5"
   after: "[is]"
   why: "καὶ αὐτὸς παρ’ ὅρμον πλοίων is verbless; it does not read without a verb."
-- word: "gen.49.16#6"
-  sense: as-it-were
-  why: "ὡσεί \"as\", the comparison, not \"about\" of a number."
 - word: "gen.49.16#7"
   sense: also
   why: "ὡσεὶ καὶ μία φυλή: καί \"also\", not \"and\"."
@@ -2048,9 +2033,6 @@
 - word: "gen.41.45#18"
   english: "to him/it"
   why: "αὐτῷ εἰς γυναῖκα is Joseph; the nearest agreeing noun πόλεως gave \"it\". The open form."
-- word: "gen.41.49#5"
-  sense: as-it-were
-  why: "ὡσεὶ τὴν ἄμμον τῆς θαλάσσης: a comparison, \"as it were the sand\", not \"about\"."
 - word: "gen.41.50#22"
   lemma: "Ἡλίου"
   tag: "N-PRI"
@@ -2477,9 +2459,6 @@
 - word: "gen.31.35#20"
   after: "[things]"
   why: "τῶν γυναικίων: the neuter adjective with no noun, \"the womanly [things]\"."
-- word: "gen.31.37#6"
-  sense: article
-  why: "τὰ σκεύη τοῦ οἴκου μου: household goods, as σκευῶν later in the verse."
 - word: "gen.31.39#10"
   tag: "N-GSF"
   why: "κλέμματα ἡμέρας: genitive singular \"of day\", parallel to τῆς νυκτός, not accusative plural \"days\"."
@@ -2671,7 +2650,7 @@
     - ["of Macheir", [11, name, "Μαχείρ"]]
     - ["the son", 12, 13]
     - ["of Manasse", 14]
-    - ["were borne", [15, bear, "τίκτω"]]
+    - ["were born", [15, be-born, "τίκτω"]]
     - ["upon", 16]
     - ["thighs", [17, thigh, "μηρός"]]
     - ["of Ioseph.", 18]
@@ -2883,3 +2862,16 @@
 - word: "gen.8.1#34"
   sense: wind
   why: "πνεῦμα of moving air (blowing, driving, scattering, a storm or a quarter): \"wind\" (owner, 2026-12-05, #86)."
+
+# #86 O33 (owner, 2026-12-07): ὡσεί "about" before a number or measure
+- word: "gen.21.16#7"
+  sense: about
+  why: "ὡσεί before a number or a measure: \"about\", not the default likeness \"as it were\" (owner, 2026-12-07, #86, O33)."
+- word: "gen.24.55#15"
+  sense: about
+  why: "ὡσεί before a number or a measure: \"about\", not the default likeness \"as it were\" (owner, 2026-12-07, #86, O33)."
+
+# #86 O48 (owner, 2026-12-07): σκεῦος "gear" kept for the hunter's equipment
+- word: "gen.27.3#5"
+  sense: gear
+  why: "λάβε τὸ σκεῦος, τήν τε φαρέτραν καὶ τὸ τόξον: the hunter's gear, the quiver and the bow; article is the default now (owner, 2026-12-07, #86, O48)."

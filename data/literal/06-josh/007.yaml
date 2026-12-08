@@ -103,7 +103,7 @@
     - ["three thousand", [4, three-thousand, "τρισχίλιοι"]]
     - ["men", 5]
     - ["went up", 2]
-    - ["about,", 3]
+    - ["about,", [3, about]]
     - ["and", 6]
     - ["fled", 7]
     - ["from", 8]
@@ -281,7 +281,7 @@
     - ["they threw in", [16, throw-in, "ἐμβάλλω"]]
     - ["into", 17]
     - ["their", 20]
-    - ["gears.", [18, absorbed], 19]
+    - ["articles.", [18, absorbed], 19]
 
 - verse: 12
   status: draft

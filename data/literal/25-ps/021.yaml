@@ -216,7 +216,7 @@
 - verse: 15
   status: draft
   literal:
-    - ["As it were", [1, as-it-were]]
+    - ["As it were", 1]
     - ["water", 2]
     - ["I was poured out", [3, pour-out, "ἐκχέω"]]
     - ["and", 4]
@@ -227,7 +227,7 @@
     - ["my", 13]
     - ["heart", [11, absorbed], 12]
     - ["came to be", 10]
-    - ["as it were", [14, as-it-were]]
+    - ["as it were", 14]
     - ["wax", [15, wax, "κηρός"]]
     - ["melting", [16, melt, "τήκω"]]
     - ["in [the] midst", 17, [18, midst]]
@@ -329,7 +329,7 @@
     - ["hand", 9]
     - ["of dog", [10, dog, "κύων"]]
     - ["my", 13]
-    - ["only begotten;", [11, absorbed], 12]
+    - ["only-born;", [11, absorbed], 12]
 
 - verse: 22
   status: draft
@@ -514,7 +514,7 @@
     - ["his/its", 5]
     - ["righteousness", [3, absorbed], 4]
     - ["to people", 6]
-    - ["about to be borne,", [7, attributive], [8, bear, "τίκτω"]]
+    - ["about to be born,", [7, attributive], [8, be-born, "τίκτω"]]
     - ["which", 9]
     - ["the lord", 11, 12]
     - ["made.", 10]
