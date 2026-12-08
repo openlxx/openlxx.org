@@ -540,12 +540,26 @@ export function WitnessPanel({ verse }: { verse: StudyVerse }) {
         <div>
           <dt>Brooke–McLean</dt>
           <dd>
-            <BrookeMcLean verse={verse} />
+            <EditionNotes
+              verse={verse}
+              notes={verse.brookeMcLean}
+              uncovered="Not covered: this part was published after 1930, or the edition never reached this book."
+              empty="No Greek manuscript reads otherwise here."
+              intro="Sigla as the edition prints them: capitals are uncials, small letters minuscules, numbers Holmes–Parsons manuscripts it cites; rell is the rest. A manuscript not named reads as printed, small spelling differences aside."
+            />
           </dd>
         </div>
         <div>
           <dt>Holmes–Parsons</dt>
-          <dd>Not gathered yet.</dd>
+          <dd>
+            <EditionNotes
+              verse={verse}
+              notes={verse.holmesParsons}
+              uncovered="Not gathered yet."
+              empty="No variants recorded for this verse."
+              intro="Greek manuscripts by their Holmes–Parsons number (II is B, III is A), and Greek Fathers. Its notes compare the Sixtine edition, not Swete's text, so a manuscript not named reads the Sixtine, which can differ from ours."
+            />
+          </dd>
         </div>
         <div>
           <dt>Compare</dt>
@@ -667,27 +681,32 @@ export function CompareWitnesses({ verse }: { verse: StudyVerse }) {
 }
 
 /**
- * Brooke–McLean's Greek manuscripts on a verse (#219): each place they read
- * otherwise, every reading with its sigla as the edition prints them; or why
- * there is nothing.
+ * Another edition's Greek manuscripts on a verse (Brooke–McLean #219,
+ * Holmes–Parsons #220): each place they read otherwise, every reading with
+ * its sigla as the edition prints them; or why there is nothing (NOTES
+ * undefined: the edition does not cover it; null: not gathered yet).
  */
-function BrookeMcLean({ verse }: { verse: StudyVerse }) {
-  const bm = verse.brookeMcLean;
-  if (bm === undefined)
-    return (
-      <>Not covered: this part was published after 1930, or the edition never reached this book.</>
-    );
-  if (bm === null) return <>Not gathered yet.</>;
-  if (bm.length === 0) return <>No Greek manuscript reads otherwise here.</>;
+function EditionNotes({
+  verse,
+  notes,
+  uncovered,
+  empty,
+  intro,
+}: {
+  verse: StudyVerse;
+  notes: readonly Variant[] | null | undefined;
+  uncovered: string;
+  empty: string;
+  intro: string;
+}) {
+  if (notes === undefined) return <>{uncovered}</>;
+  if (notes === null) return <>Not gathered yet.</>;
+  if (notes.length === 0) return <>{empty}</>;
   return (
     <>
-      <p>
-        Sigla as the edition prints them: capitals are uncials, small letters minuscules, numbers
-        Holmes–Parsons manuscripts it cites; rell is the rest. A manuscript not named reads as
-        printed, small spelling differences aside.
-      </p>
+      <p>{intro}</p>
       <ul>
-        {bm.map((v, i) => {
+        {notes.map((v, i) => {
           const words = verse.words
             .filter((w) => v.from <= w.n && w.n <= v.to)
             .map((w) => w.word)

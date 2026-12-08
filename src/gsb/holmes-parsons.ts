@@ -1,0 +1,375 @@
+// Holmes–Parsons (#220, part of #217): the Greek manuscripts' readings in
+// Holmes and Parsons, Vetus Testamentum Graecum cum variis lectionibus
+// (Oxford 1798-1827), as our own transcription of its notes
+// (data/sources/holmes-parsons/notes/<book>/v<vol>-<leaf>.tsv, written by
+// hand from the scans) matched to our text and written as rows in the
+// Swete apparatus's row format (ROWS_HEADER), source `holmes-parsons`, in
+// data/sources/holmes-parsons/NN-<id>.tsv. Its notes are given against the
+// Sixtine text, not Swete's: a lemma that is not our text is matched by its
+// spelling where one span of ours is close, and reported.
+//
+//   npm run gsb:holmes-parsons -- rows ruth     # write the rows, report every lemma not our text
+//   npm run gsb:holmes-parsons -- check ruth    # fail where the committed rows are stale
+
+import { existsSync, readdirSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { readLines, readText, splitTab, writeIfChanged } from "./core.js";
+import { editDistance, matchLemma, ROWS_HEADER } from "./swete-apparatus.js";
+import { baseLetters } from "./swete.js";
+import { bookField, bookFileStem, type BookRow, readBooks } from "./translation.js";
+
+export const HP = "data/sources/holmes-parsons";
+export const NOTES_HEADER = "ref\tlemma\top\treading\twitnesses\tmarks";
+
+/** One transcribed note line: a reading of a lemma and the witnesses that have it. */
+export interface NoteLine {
+  readonly ref: string;
+  readonly lemma: string;
+  readonly op: "" | "om" | "pr" | "+";
+  readonly reading: string;
+  readonly witnesses: readonly string[];
+  readonly marks: string;
+}
+
+/**
+ * The Greek Fathers and catenae Holmes and Parsons cite, as printed. Every
+ * other non-manuscript witness (the versions, Latin Fathers, the printed
+ * editions Compl. Ald. Alex., and the Three) is left out of the notes files
+ * (rule 21, #217); a witness outside this list and the manuscript numbers
+ * is refused, so one cannot slip in. Add a Greek Father here when a book
+ * cites a new one.
+ */
+export const GREEK_FATHERS: ReadonlySet<string> = new Set([
+  "Cat. Nic.",
+  "Theodoret.",
+  "Chrysost.",
+  "Cyril.",
+  "Procop.",
+  "Euseb.",
+  "Athanas.",
+  "Basil.",
+  "Greg. Nyss.",
+  "Greg. Naz.",
+  "Orig.",
+  "Theophylact.",
+]);
+
+/** A Holmes–Parsons manuscript: a Roman uncial number (II, III, X) or an Arabic one (15-311). */
+const MS = /^(?:[IVX]+|[0-9]{1,3})$/u;
+
+/** Whether W is a witness the notes may name (a manuscript or a Greek Father). */
+export const allowedWitness = (w: string): boolean => MS.test(w) || GREEK_FATHERS.has(w);
+
+/** The note lines of a notes file's TEXT; throws on a malformed line or a witness not allowed. */
+export function parseNotes(text: string, where = ""): NoteLine[] {
+  const lines = text
+    .replaceAll("\r", "")
+    .split("\n")
+    .filter((l) => l !== "" && !l.startsWith("#"));
+  if (lines[0] !== NOTES_HEADER)
+    throw new Error(`${where}: the first line must be: ${NOTES_HEADER}`);
+  return lines.slice(1).map((l, i) => {
+    const f = splitTab(l);
+    const at = `${where}:${i + 2}`;
+    // (marks may be left off with their tab)
+    if (f.length !== 5 && f.length !== 6) throw new Error(`${at}: ${f.length} fields, not 6: ${l}`);
+    const [ref, lemma, op, reading, ws, marks = ""] = f;
+    if (!/^[0-9]+:[0-9]+$/u.test(ref)) throw new Error(`${at}: ref ${ref} is not c:v`);
+    if (op !== "" && op !== "om" && op !== "pr" && op !== "+")
+      throw new Error(`${at}: op ${op} is not om, pr, + or empty`);
+    if (lemma.trim() === "") throw new Error(`${at}: no lemma`);
+    const witnesses = ws.split(",").map((w) => w.trim());
+    const bad = witnesses.filter((w) => !allowedWitness(w));
+    if (bad.length > 0)
+      throw new Error(
+        `${at}: not a Greek manuscript or Greek Father: ${bad.join(", ")} (leave versions, Latin Fathers, editions and the Three out; a new Greek Father goes in GREEK_FATHERS)`
+      );
+    return { ref, lemma, op, reading, witnesses, marks };
+  });
+}
+
+/** A phrase's letters for comparing: no accents, breathings or punctuation, lower case. */
+const letters = (s: string): string =>
+  baseLetters(s)
+    .replace(/[^\p{L}\s]/gu, "")
+    .replace(/\s+/gu, " ")
+    .trim();
+
+/**
+ * Close enough to be the same word spelled otherwise (Sixtine Ἐλιμέλεχ, our
+ * Ἀβειμέλεχ): ει as ι, then a letter changed per three; a word under six
+ * letters must keep its first letter too, so δύο is never ἀπό.
+ * (ponytail: a spelling heuristic; a misjudged pair shows in the report.)
+ */
+function close(a: string, b: string): boolean {
+  const [x, y] = [letters(a).replaceAll("ει", "ι"), letters(b).replaceAll("ει", "ι")];
+  const n = Math.max(x.length, y.length);
+  return (
+    (n >= 6 || x[0] === y[0]) && editDistance([...x], [...y]) <= Math.max(1, Math.floor(n / 3))
+  );
+}
+
+const GAP = /^(?:—|\.{2,}|…)$/u;
+
+/** Each place (0-based) where our words from there on are each close to WS. */
+const closeAt = (ws: readonly string[], words: readonly string[], from = 0): number[] =>
+  words
+    .map((_, i) => i)
+    .filter(
+      (i) =>
+        i >= from && i + ws.length <= words.length && ws.every((w, k) => close(w, words[i + k]))
+    );
+
+/**
+ * Where a lemma that is not our text stands, by spelling: the one place
+ * (or its Nth, `2°`) where as many of our words in a row are each close to
+ * the lemma's words; with a gap (`Μὴ δὴ — Νωεμίν`), its first part at one
+ * place and the nearest place of its last part after it. Null where there
+ * is none or more than one.
+ */
+export function matchBySpelling(lemma: string, words: readonly string[]): [number, number] | null {
+  const toks = lemma.split(/\s+/u);
+  const occ = /^([0-9]+)°$/u.exec(toks.at(-1) ?? "");
+  const ws = occ ? toks.slice(0, -1) : toks;
+  const gap = ws.findIndex((t) => GAP.test(t));
+  if (gap > 0) {
+    const [head, tail] = [ws.slice(0, gap), ws.slice(gap + 1)];
+    const starts = closeAt(head, words);
+    const end = starts.length === 1 ? closeAt(tail, words, starts[0] + head.length)[0] : undefined;
+    return end === undefined ? null : [starts[0] + 1, end + tail.length];
+  }
+  const at = closeAt(ws, words);
+  const pick = occ ? at[Number(occ[1]) - 1] : at.length === 1 ? at[0] : undefined;
+  return pick === undefined ? null : [pick + 1, pick + ws.length];
+}
+
+/**
+ * Where a lemma stands in our text: in its own verse, as printed or by
+ * spelling; or, where Holmes–Parsons divides the verses otherwise (Ruth
+ * 2:23 and its 3:1), as printed near the end of the verse before (within
+ * its last EDGE words) or the start of the verse after.
+ * (ponytail: EDGE is a guess at how far a verse division moves; a wrong
+ * neighbor shows in the report as `verse c:v`.)
+ */
+const EDGE = 8;
+export function locate(
+  lemma: string,
+  ref: string,
+  verses: ReadonlyMap<string, readonly string[]>
+): { ref: string; span: [number, number] } | { fail: "unmatched" | "ambiguous" } {
+  const own = verses.get(ref) ?? [];
+  const m = matchLemma(lemma.split(/\s+/u), own);
+  if (!("fail" in m))
+    return m.spans.length === 1 ? { ref, span: m.spans[0] } : { fail: "ambiguous" };
+  const spelled = matchBySpelling(lemma, own);
+  if (spelled) return { ref, span: spelled };
+  if (m.fail === "ambiguous") return { fail: "ambiguous" };
+  const refs = [...verses.keys()];
+  const i = refs.indexOf(ref);
+  const near = [refs[i - 1], refs[i + 1]].flatMap((r, k) => {
+    if (i < 0 || r === undefined) return [];
+    const ws = verses.get(r) ?? [];
+    const x = matchLemma(lemma.split(/\s+/u), ws);
+    if ("fail" in x || x.spans.length !== 1) return [];
+    const [a, b] = x.spans[0];
+    return (k === 0 ? a > ws.length - EDGE : b <= EDGE) ? [{ ref: r, span: x.spans[0] }] : [];
+  });
+  return near.length === 1 ? near[0] : { fail: "unmatched" };
+}
+
+/** What a reading does to our words MATCHED: `ROWS_HEADER`'s kind. */
+export function kindOf(op: NoteLine["op"], reading: string, matched: string): string {
+  if (op === "om") return "omission";
+  if (op === "pr" || op === "+") return "addition";
+  const [r, m] = [letters(reading), letters(matched)];
+  if (r === m) return "agrees";
+  return r.split(" ").sort().join(" ") === m.split(" ").sort().join(" ")
+    ? "transposition"
+    : "substitution";
+}
+
+/** Our words of each verse of a book (`c:v` to its words), from data/greek. */
+export function readVerseWords(book: BookRow): Map<string, string[]> {
+  const m = new Map<string, string[]>();
+  for (const l of readLines(`data/greek/${bookFileStem(book)}.tsv`).slice(1)) {
+    const [ref, , , word] = splitTab(l);
+    const cv = ref.split(".").slice(1).join(":");
+    m.set(cv, [...(m.get(cv) ?? []), word]);
+  }
+  return m;
+}
+
+/** A lemma not our text: where it was matched by spelling, or not at all. */
+export interface Mismatch {
+  readonly leaf: number;
+  readonly ref: string;
+  readonly lemma: string;
+  readonly matched: string;
+  readonly status: string;
+}
+
+/**
+ * The rows (`ROWS_HEADER`, without it) of one book's notes FILES (leaf and
+ * text, in leaf order), matched to VERSES, and every lemma that is not our
+ * text. `line` is the verse's place among the leaf's verses, `note` the
+ * lemma's among the verse's notes; a note's readings share both.
+ */
+export function hpRows(
+  book: string,
+  files: readonly { leaf: number; text: string }[],
+  verses: ReadonlyMap<string, readonly string[]>
+): { rows: string[][]; mismatches: Mismatch[] } {
+  const rows: string[][] = [];
+  const mismatches: Mismatch[] = [];
+  for (const { leaf, text } of files) {
+    let line = 0;
+    let note = 0;
+    let prev = null as { ref: string; lemma: string; at: string } | null;
+    let lemmaSpan: [number, number] | null = null;
+    let common = "";
+    let status = "ok";
+    for (const n of parseNotes(text, `${book} leaf ${leaf}`)) {
+      if (prev?.ref !== n.ref) [line, note] = [line + 1, 0];
+      if (prev?.ref !== n.ref || prev.lemma !== n.lemma) {
+        const l = locate(n.lemma, n.ref, verses);
+        [lemmaSpan, common, status] = "fail" in l ? [null, "", l.fail] : [l.span, l.ref, "ok"];
+        const ws = verses.get(common) ?? [];
+        const ours = lemmaSpan ? ws.slice(lemmaSpan[0] - 1, lemmaSpan[1]).join(" ") : "";
+        if (
+          !lemmaSpan ||
+          common !== n.ref ||
+          letters(ours) !== letters(n.lemma.replace(/\s+[0-9]+°$/u, ""))
+        )
+          mismatches.push({
+            leaf,
+            ref: n.ref,
+            lemma: n.lemma,
+            matched: ours,
+            status: lemmaSpan ? (common === n.ref ? "spelling" : `verse ${common}`) : status,
+          });
+      }
+      const words = verses.get(common) ?? [];
+      // An omission of part of the lemma (`καὶ ἐγένετο 2°] ∧ και`) is on
+      // those words only, a note of its own.
+      const part =
+        lemmaSpan && n.op === "om" && n.reading
+          ? matchLemma(n.reading.split(/\s+/u), words.slice(lemmaSpan[0] - 1, lemmaSpan[1]))
+          : null;
+      const span: [number, number] | null =
+        part && !("fail" in part) && part.spans.length === 1 && lemmaSpan
+          ? [lemmaSpan[0] + part.spans[0][0] - 1, lemmaSpan[0] + part.spans[0][1] - 1]
+          : lemmaSpan;
+      const at = span ? span.join("-") : "";
+      if (prev?.ref !== n.ref || prev.lemma !== n.lemma || prev.at !== at) note += 1;
+      prev = { ref: n.ref, lemma: n.lemma, at };
+      const matched = span ? words.slice(span[0] - 1, span[1]).join(" ") : "";
+      for (const w of n.witnesses)
+        rows.push([
+          book,
+          n.ref,
+          String(leaf),
+          String(line),
+          String(note),
+          n.lemma,
+          span ? common : "",
+          span ? (span[0] === span[1] ? `${span[0]}` : `${span[0]}-${span[1]}`) : "",
+          matched,
+          w,
+          span
+            ? kindOf(n.op, n.reading, matched)
+            : n.op === "om"
+              ? "omission"
+              : n.op
+                ? "addition"
+                : "substitution",
+          n.op,
+          n.reading,
+          n.marks,
+          status,
+        ]);
+    }
+  }
+  return { rows, mismatches };
+}
+
+/** A book's notes files, in leaf order. */
+export function notesFiles(id: string): { leaf: number; text: string }[] {
+  const dir = `${HP}/notes/${id}`;
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir)
+    .flatMap((f) => {
+      const leaf = /^v[0-9]+-([0-9]+)\.tsv$/u.exec(f)?.[1];
+      return leaf === undefined ? [] : [{ leaf: Number(leaf), text: readText(`${dir}/${f}`) }];
+    })
+    .sort((a, b) => a.leaf - b.leaf);
+}
+
+/** The rows file's path for BOOK. */
+export const rowsPath = (book: BookRow): string => `${HP}/${bookFileStem(book)}.tsv`;
+
+/** The text of BOOK's rows file, and its mismatches. */
+export function rowsText(book: BookRow): { text: string; mismatches: Mismatch[] } {
+  const id = bookField(book, "id");
+  const { rows, mismatches } = hpRows(id, notesFiles(id), readVerseWords(book));
+  return {
+    text: [ROWS_HEADER, ...rows.map((r) => r.join("\t"))].map((l) => l + "\n").join(""),
+    mismatches,
+  };
+}
+
+const USAGE = `usage: npm run gsb:holmes-parsons -- rows|check BOOK
+
+  rows BOOK    write ${HP}/NN-<id>.tsv from ${HP}/notes/<id>/, and list every
+               lemma that is not our text (Holmes-Parsons prints the Sixtine)
+  check BOOK   fail where the committed rows file is stale (run rows BOOK to fix)
+
+BOOK is a book id from data/books.tsv with notes written (e.g. ruth).
+The notes format and method: ${HP}/README.md.
+`;
+
+export function main(argv: readonly string[]): { stdout: string; stderr: string; code: number } {
+  const [cmd, id] = argv;
+  if (cmd === undefined || cmd === "-h" || cmd === "--help")
+    return { stdout: USAGE, stderr: "", code: cmd === undefined ? 2 : 0 };
+  const book = readBooks().find((b) => bookField(b, "id") === id);
+  if ((cmd !== "rows" && cmd !== "check") || !book)
+    return {
+      stdout: "",
+      stderr: `${!book ? `unknown book ${id ?? "(none)"}: give a book id from data/books.tsv\n` : ""}${USAGE}`,
+      code: 2,
+    };
+  if (notesFiles(id).length === 0)
+    return {
+      stdout: "",
+      stderr: `no notes for ${id}: write ${HP}/notes/${id}/v<vol>-<leaf>.tsv first (${HP}/README.md)\n`,
+      code: 1,
+    };
+  const { text, mismatches } = rowsText(book);
+  const result = writeIfChanged(rowsPath(book), text, cmd === "check");
+  if (result === "stale")
+    return {
+      stdout: "",
+      stderr: `${rowsPath(book)} is stale: run npm run gsb:holmes-parsons -- rows ${id}\n`,
+      code: 1,
+    };
+  const report = mismatches.map(
+    (m) => `${m.leaf}\t${m.ref}\t${m.status}\t${m.lemma}\t${m.matched || "-"}\n`
+  );
+  return {
+    stdout:
+      `${rowsPath(book)}: ${result}, ${text.split("\n").length - 2} rows\n` +
+      `lemmas not our text (leaf, ref, status, Holmes-Parsons lemma, our words): ${report.length}\n` +
+      report.join(""),
+    stderr: "",
+    code: 0,
+  };
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  process.chdir(join(dirname(fileURLToPath(import.meta.url)), "..", ".."));
+  const { stdout, stderr, code } = main(process.argv.slice(2));
+  process.stdout.write(stdout);
+  process.stderr.write(stderr);
+  process.exitCode = code;
+}

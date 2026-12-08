@@ -154,6 +154,7 @@ GSB_DB_INPUTS := $(wildcard data/books.tsv data/README.md data/schema.sql data/g
 	data/translation/*.md data/translation/*/*.yaml data/reports/*.tsv data/sources/*/README.md \
 	data/sources/swete/*.tsv data/sources/swete/apparatus/*.tsv data/sources/swete/pages/*/*.txt data/lexicon/glosses/*.yaml \
 	data/sources/brooke-mclean/apparatus/*.tsv data/sources/brooke-mclean/apparatus/*/*.txt \
+	data/sources/holmes-parsons/*.tsv data/sources/holmes-parsons/notes/*/*.tsv \
 	data/literal/*.yaml data/literal/*/*.yaml data/literal/*/*.tsv data/audio/capitals.tsv) \
 	$(filter-out %.test.ts,$(wildcard src/gsb/*.ts))
 

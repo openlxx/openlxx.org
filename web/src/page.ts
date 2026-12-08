@@ -190,6 +190,8 @@ export interface StudyVerse {
    * edition does not cover it.
    */
   brookeMcLean?: Variant[] | null;
+  /** Holmes–Parsons's Greek manuscripts and Fathers on this verse (#220), the same way. */
+  holmesParsons?: Variant[] | null;
 }
 
 /**

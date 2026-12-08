@@ -225,6 +225,12 @@ describe("the study edition from the database", () => {
     expect(renderToString(<WitnessPanel verse={{ ...v1, brookeMcLean: undefined }} />)).toContain(
       "Not covered: this part was published after 1930"
     );
+    // Holmes–Parsons (#220): its manuscripts by number, matched to our words.
+    expect(v1.holmesParsons?.length).toBeGreaterThan(0);
+    expect(panel).toContain('<span lang="grc">λοιμος</span> for <span lang="grc">λιμὸς</span>');
+    expect(renderToString(<WitnessPanel verse={{ ...v1, holmesParsons: [] }} />)).toContain(
+      "No variants recorded for this verse."
+    );
     // Not in the prerendered page: the panel needs the script (#96, #171).
     const html = renderToString(<App page={{ kind: "study", chapter: ruth1 }} />);
     expect(html).not.toContain('class="witnesses"');
@@ -243,10 +249,11 @@ describe("the study edition from the database", () => {
     ).get("1kgdms.13.1")!;
     expect(blank).toEqual({ text: "B", collated: [], lacking: ["A"] });
     const none = renderToString(
-      <WitnessPanel verse={{ ...v1, variants: undefined, coverage: blank }} />
+      <WitnessPanel verse={{ ...v1, variants: undefined, coverage: blank, holmesParsons: null }} />
     );
     expect(none).toContain("No other manuscript survives here: Swete has B alone.");
     expect(none).toContain("<b>A</b>: not covered on this page");
+    expect(none).toContain("<dt>Holmes–Parsons</dt><dd>Not gathered yet.</dd>");
   });
 
   it("compares a verse's witnesses side by side, each difference named (#217)", async () => {
