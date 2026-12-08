@@ -8,8 +8,8 @@ directly from public-domain page scans (#219, part of #217). No digital
 Septuagint text (Rahlfs, Göttingen or any other) is a source of any
 character here.
 
-Status: Ruth (leaves 241-251 of part I.4) and 1-2 Kingdoms (leaves 17-216
-of part II.1), every note on the Greek manuscripts transcribed, proofread and
+Status: Ruth (leaves 241-251 of part I.4), 1-2 Kingdoms (leaves 17-216 of
+part II.1) and 3 Kingdoms (leaves 15-112 of part II.2), every note on the Greek manuscripts transcribed, proofread and
 loaded into `gsb.sqlite` (`witness_readings`, source `brooke-mclean`). The owner's ruling
 (2026-12-07, #219): go on with 1-4 Kingdoms, with a second, independent
 proofreading pass on every page; the Octateuch later.
@@ -102,9 +102,15 @@ manuscripts are II.1 leaves 11-12 and II.2 leaf 13. What differs from Ruth:
   (`17:55-18:5 hab 55—XVIII 5 Ab(c)d-jlmopqstw(x)zc₂e₂`), then each verse
   as a reading with no lemma, the group's sigla, and its variants in ⟦ ⟧.
   Their rows have no verse in our text (`no-verse`).
-- **The line of authorities.** Six pages print it without e₂ though they
-  cite e₂ throughout (II.1 leaves 20, 55, 77, 81, 94, 153); the leaf files
-  add e₂, taking it for the printer's slip.
+- **The line of authorities.** Seven pages print it without e₂ though they
+  cite e₂ throughout (II.1 leaves 20, 55, 77, 81, 94, 153; II.2 leaf 103),
+  and II.2 leaf 67 prints M for the N it cites; the leaf files add the
+  siglum, taking it for the printer's slip.
+- **3 Kingdoms' numbering.** The edition numbers 3 Kingdoms in B's order,
+  as Swete prints it (4:17-33, chapters 5-7, 10-11, and 20-21 swapped, 22:44
+  on). The leaf files keep the page's numbers, the numbers of Swete's
+  apparatus (`data/sources/swete/apparatus/11-3kgdms.tsv`, its `ref`
+  column), and the rows step maps them to our verses as it does Swete's.
 - **Verse numbers as printed.** In 2 Kingdoms 23 (the list of David's men)
   the edition numbers some names otherwise than our text: its 23:30
   (τοῦ Ἐφραθαίου) is the end of our 23:29, its 23:31 our 23:31a, its 23:40
@@ -220,6 +226,20 @@ Manuscripts panel under Brooke–McLean.
   differences were only form. The log is `apparatus/2kgdms/proofread.txt`.
 - **Time:** about 2-12 minutes of agent time a page for the first reading,
   and 2-12 for the second with the differences settled.
+
+## 3 Kingdoms: measurements
+
+- **Pages:** 98 (II.2 leaves 15-112), 8,874 notes, 37,112 rows: 36,283
+  matched to our words (97.8%), 318 on verses our text lacks (14:1-20,
+  22:47-50 and other passages B lacks), 108 unmatched, 14 ambiguous, 90
+  remarks with no lemma, 37 titles.
+- **Proofreading:** the first reading was wrong on 79 of 8,874 notes
+  (0.9%); 31 of those were only a nomen sacrum's bar drawn over more
+  letters than the page bars, and 5 kept an obelus note before the rule
+  dropping them was settled, so about 0.5% were wrong in substance. 8 more
+  notes were right but on the neighboring leaf. The second reading was
+  wrong on 126 (1.4%); both on 1. The log is `apparatus/3kgdms/proofread.txt`.
+- **Time:** about 2-12 minutes of agent time a page for each reading.
 
 ## The pilot's measurements (#219)
 
