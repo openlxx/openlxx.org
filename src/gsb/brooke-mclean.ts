@@ -311,6 +311,12 @@ export function parseBmLeaf(text: string): BmLeaf {
     const witnesses = printed === null ? [] : expandWitnesses(printed);
     const local: string[] = [];
     const notes = splitTop(m[2], " | ").flatMap((x) => note(x, witnesses, local));
+    // a word of Greek and Latin (or Cyrillic) letters at once: a slip of the keyboard
+    const mixed = m[2]
+      .split(/[\s()⟨⟩⟦⟧{}[\]|:—,.;¦-]+/u)
+      .map((w) => w.replace(/Δ[₀-₉]+/gu, ""))
+      .filter((w) => GREEK.test(w) && /[A-Za-z\u0400-\u04FF]/u.test(w));
+    if (mixed.length > 0) local.push(`Greek and Latin letters in one word: ${mixed.join(" ")}`);
     // a minuscule not extant on the leaf: a misread siglum, or a Latin word
     // of siglum letters taken for sigla (add it to LATIN)
     const stray = new Set(
