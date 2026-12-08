@@ -28,7 +28,8 @@ const usage =
 PART is ${Object.entries(BM_SCANS)
     .map(([p, s]) => `${p} (${s})`)
     .join(", ")}.
-LEAF is the scan leaf (archive.org leafNum, 1-based). Ruth is part 1.4, leaves 241-250.
+LEAF is the scan leaf (archive.org leafNum, 1-based): Ruth is part 1.4, leaves 241-251;
+1 Kingdoms part 2.1, 17-121; 2 Kingdoms 2.1, 122-216; 3 Kingdoms 2.2, 15-112; 4 Kingdoms 2.2, 113-203.
 The leaf files are ${BM_ROOT}/apparatus/<book>/v<vol>p<part>-LLLL.txt (README, "The apparatus").
 `;
 
@@ -40,7 +41,7 @@ export interface BmResult {
 }
 
 /** BOOK's NN-<id> (data/books.tsv); undefined for an unknown book. */
-const stemOf = (book: string): string | undefined => {
+export const bmStem = (book: string): string | undefined => {
   const b = readBooks().find((x) => bookField(x, "id") === book);
   return b && bookFileStem(b);
 };
@@ -94,11 +95,11 @@ export async function bmCli(args: readonly string[]): Promise<BmResult> {
   }
   if ((cmd === "check" || cmd === "rows") && rest.length === 1) {
     const book = rest[0];
-    const stem = stemOf(book);
+    const stem = bmStem(book);
     if (stem === undefined)
       return {
         ...r,
-        stderr: `unknown book '${book}': use its id in data/books.tsv (ruth)\n`,
+        stderr: `unknown book '${book}': use its id in data/books.tsv (ruth, 1kgdms)\n`,
         code: 2,
       };
     const leaves = readBmLeaves(book);

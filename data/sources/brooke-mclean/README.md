@@ -8,9 +8,9 @@ directly from public-domain page scans (#219, part of #217). No digital
 Septuagint text (Rahlfs, Göttingen or any other) is a source of any
 character here.
 
-Status: Ruth (leaves 241-251 of part I.4), every note on the Greek
-manuscripts transcribed, proofread and loaded into `gsb.sqlite`
-(`witness_readings`, source `brooke-mclean`). The owner's ruling
+Status: Ruth (leaves 241-251 of part I.4) and 1 Kingdoms (leaves 17-121 of
+part II.1), every note on the Greek manuscripts transcribed, proofread and
+loaded into `gsb.sqlite` (`witness_readings`, source `brooke-mclean`). The owner's ruling
 (2026-12-07, #219): go on with 1-4 Kingdoms, with a second, independent
 proofreading pass on every page; the Octateuch later.
 
@@ -79,6 +79,31 @@ only**:
   left out with it; where a version shares a reading with Greek
   manuscripts, the version's siglum alone is dropped.
 
+### Kingdoms (parts II.1 and II.2)
+
+The leaves: 1 Kingdoms II.1 17-121, 2 Kingdoms II.1 122-216, 3 Kingdoms
+II.2 15-112, 4 Kingdoms II.2 113-203 (each book starts on a new page; II.1
+leaf L is printed page L-16, II.2 leaf L page L-186). The lists of
+manuscripts are II.1 leaves 11-12 and II.2 leaf 13. What differs from Ruth:
+
+- **Sigla.** The second alphabet runs to c₂ d₂ e₂ f₂ (`v-c₂` is v to z,
+  then a₂ b₂ c₂); fragments carry a number (`U₇`); 3-4 Kingdoms add Z, d₂,
+  f₂ and the italic 𝑖 beside i. **Z₂ is left out:** it is Aquila. Hands as
+  printed: `A¹` (a superscript I), `A′`, `z(mg)`, `244ᵇ`, `244ᵐᵍ`.
+- **Left out besides the versions:** the Fathers and other writers (`Chr`,
+  `Thdt`, `Eus`, `Jos`, `Or-gr`, `Cyr`, `Clem`, `Iren`, `Ath`, `Procop`,
+  the Onomastica `On`) and NT citations (`Lc i 11`, `Acta`); every ※ and ÷
+  sign, inside a word too; a reading that is its lemma again once the sign
+  is gone.
+- **Verses B lacks** (1 Kgdms 17:12-31, 17:55-18:5, 18:10-11 and others),
+  which the edition prints as a group's long reading: the group's line
+  (`17:55-18:5 hab 55—XVIII 5 Ab(c)d-jlmopqstw(x)zc₂e₂`), then each verse
+  as a reading with no lemma, the group's sigla, and its variants in ⟦ ⟧.
+  Their rows have no verse in our text (`no-verse`).
+- **The line of authorities.** Five pages of 1 Kingdoms print it without
+  e₂ though they cite e₂ throughout (II.1 leaves 20, 55, 77, 81, 94); the
+  leaf files add e₂, taking it for the printer's slip.
+
 The family grouping is the sigla: the edition groups its minuscules by the
 letters it gives them, and prints them together (in Ruth `glnoptvwe₂`
 often stand together, `MNhikmqrub₂`, `bcx`, `dejs` and `efjs`). The sigla
@@ -91,7 +116,7 @@ pilot.
 | File | What |
 |---|---|
 | `apparatus/<book>/v<vol>p<part>-<leaf>.txt` | One leaf's notes, as printed (the source of truth). |
-| `apparatus/<book>/proofread.txt` | The proofreading pass: each leaf's notes, and every difference between the two readings, settled on the image (`first`: the first reading was wrong; `proof`: the second; `both`; `format`: two ways to write the same thing). |
+| `apparatus/<book>/proofread.txt` | The proofreading pass: each leaf's notes, and every difference between the two readings, settled on the image (`first`: the first reading was wrong; `proof`: the second; `both`; `place`: right, but on the next or previous leaf; `format`: two ways to write the same thing). |
 | `apparatus/NN-<id>.tsv` | Generated (`npm run gsb:brooke-mclean -- rows ruth`): one row per witness of each reading, the row format of Swete's apparatus (`data/sources/swete/README.md`, "Rows"). |
 
 ### Leaf file format
@@ -157,6 +182,23 @@ edition prints the corrector's), 1 ambiguous (3:16-4:12 w's long omission,
 `131`, `rell`) and each leaf into `witness_leaves` (`collated`: its
 `# witnesses` line). The study and review pages show them in the verse's
 Manuscripts panel under Brooke–McLean.
+
+## 1 Kingdoms: measurements
+
+- **Pages:** 105 (II.1 leaves 17-121), 9,436 notes, 44,907 rows: 43,602
+  matched to our words, 919 on verses our text lacks, 235 unmatched (most
+  are spans printed across a verse, `αυτου 4°—(27) ηλθεν`, and words our
+  text spells otherwise), 8 ambiguous, 27 remarks with no lemma, 27 titles.
+- **Proofreading:** the first reading was wrong on 138 of 9,436 notes
+  (1.5%). About 50 of those were right but on the neighboring leaf (a note
+  that starts at the foot of a page belongs to that page), so about 0.9%
+  were wrong in what they say: mostly a siglum (italic 𝑏 for b, a letter of
+  a run, a range's dash at a line end), a Greek letter, a nomen sacrum's
+  bar, a missing note or reading. The second reading was wrong on 99
+  (1.0%); both readings were wrong on 4 (0.04%); 282 differences were only
+  form. The log is `apparatus/1kgdms/proofread.txt`.
+- **Time:** about 2-8 minutes of agent time a page for the first reading,
+  and 4-12 for the second with the differences settled.
 
 ## The pilot's measurements (#219)
 
