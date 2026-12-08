@@ -325,7 +325,8 @@ leaf numbers here; the images and OCR layers stay out of the repo
   the next line: the markers are put at the start of the heading line, so the
   heading belongs to the verse it introduces as in the common numbering
   (`{P}{C19}{1}Ὅρασις Αἰγύπτου.`), with a `#` comment saying where the
-  superscript stands and a flag row;
+  superscript stands and a flag row (one rule for Isaiah and Jeremiah: owner
+  ruling 2026-12-07, #68);
   13:1 and 38:9 have the superscript on the heading line itself. Swete lacks
   2:22, 38:15 (`{16!}`) and 56:12. Parenthesized numbers (`{=c:v}`, with a
   `# margin:` / `# in-text:` comment): in-text `(27)` before Σειών at 1:27;
@@ -341,8 +342,12 @@ leaf numbers here; the images and OCR layers stay out of the repo
   *Collatio capitum Ieremiae*, not transcribed) is set as prose (`{P}` at
   indented paragraph starts; `{S}` only where lines are set as verse). The
   short centered oracle titles (`Τῇ Ἰδουμαίᾳ.`, `Τῇ Κηδὰρ βασιλίσσῃ ...`) are
-  text: an ordinary line (or two) with the verse marker where its superscript
-  stands, the indented line after it `{P}`. Swete numbers by the Greek order
+  text: an ordinary line (or two) with the verse marker at the start of the
+  title line, the indented line after it `{P}`. Where Swete's superscript
+  stands on the next line instead (23:9, `Ἐν τοῖς προφήταις.` over his 9),
+  the marker goes on the title line all the same, so the title belongs to the
+  verse it introduces, with a `#` comment and a flag row: Isaiah's rule (owner
+  ruling 2026-12-07, #68; until then the title ran on with 23:6). Swete numbers by the Greek order
   and chapters (his own `{Cn}` 1-52, verse numbers as printed, `{n!}` where
   he skips the verses the Greek lacks, e.g. LII 27 then 31). His table: Greek
   1:1-25:13 = Hebrew 1:1-25:13; XXV 14-XXVI 1 = (XLIX 34-39); XXVI 2-28 =
@@ -490,6 +495,46 @@ leaf numbers here; the images and OCR layers stay out of the repo
   27, 27, 21, 45, 13): 21, 49, 30 (+ A 67), 31, 22, 27, 28, 27, 27, 21, 45,
   13. The pilot's leaves
   526-527 held only their first two lines; they were redone (2:1-10).
+
+### The owner's rulings on the transcription calls (#68)
+
+The numbering encodings, run-ons, our own `a`/`b` letters and the doubtful
+readings that the coordinators chose, book by book, were put to the owner in
+#68. The owner confirmed every one as encoded (2026-12-07). That covers:
+
+- Exodus 35-40 letters and run-ons, and Exod 37:1-3 on leaf 214.
+- Lev 8:10a/10b and the 25:55 run-on.
+- Joshua's run-on markers, the one row 12:21-22, the comment-only numbers of
+  chapter 21, Swete's lettered verses and the verses he lacks.
+- 1 Kingdoms 2:10a-b, the run-ons and 31:13.
+- 3 Kingdoms XX/XXI, the half-verse letters, the rule for bare parenthesized
+  numbers, the run-ons and the unnumbered sentences.
+- Proverbs 17:19a/20a and 19b/20b, 15:28-29, the 16:5-8 run-ons and the
+  leaf 443 period.
+- The Twelve: Zech 2:10-13, the inferred chapters of parenthesized numbers,
+  Joel III's `{=4:n}` and the readings flagged there.
+- Isa 64:1 as `{=63:20}`.
+- The Lamentations preface and its letter headings.
+- Daniel's lettered verses and title, with chapter 3 as Swete's 3:1-97 (this
+  supersedes the old section A proposal).
+- Wisdom's parenthesized (Vulgate) numbers as comments only.
+
+The owner changed three things:
+
+- **Oracle headings:** one rule for Isaiah and Jeremiah, the marker on the
+  heading line (above, under Isaiah and Jeremiah).
+- **Letter numerals** (`ιβʹ`, `κʹ`, `σνʹ` ...) take a numeral lemma, glossed as
+  the number. The literal layer's form rows already do this: `ιβʹ` is δώδεκα
+  "twelve", and `σνʹ` is its own lemma, "two hundred fifty". `data/greek` keeps
+  no lemma for them, because its lemmas come only from the other Greek tables.
+- **Misprints kept as printed** (Lev 5:18 `ὑ ἱερεὺς`, 6:11 `αὐτοὺ`, 17:2
+  `Δάλησον`, 23:13 `ἳν`; Josh 10:5 `καὶ·`, 15:8 `προσώπον`, 18:14 `το`, 19:37
+  `Ἀσσαρέι`; Hos 13:14 `μοῦ`, Amos 8:11 `Κύριου·`, Jonah 4:2 `οἷ`, Zech 9:15
+  `Κύριὸς`): the Greek stays as printed. The literal layer glosses the
+  intended word by a word override (or the verse's pin), whose `why` names the
+  misprint.
+
+`books.tsv` gives Daniel's manuscript as 87 (Holmes–Parsons 88).
 
 ### Page format
 
