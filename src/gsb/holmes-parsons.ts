@@ -185,19 +185,21 @@ const EDGE = 8;
 export function locate(
   lemma: string,
   ref: string,
-  verses: ReadonlyMap<string, readonly string[]>
+  verses: ReadonlyMap<string, readonly string[]>,
+  ours?: readonly string[]
 ): { ref: string; span: [number, number] } | { fail: "unmatched" | "ambiguous" } {
-  // Our verse REF, or where we letter its parts (1 Kgdms 2:10a, 2:10b) and
-  // the Sixtine does not, each part.
+  // Our verse REF (or OURS, where we number otherwise than the Sixtine) and
+  // its lettered or joined parts (1 Kgdms 2:10a, 2:10b; 3 Kgdms 6:17-19).
   const refs = [...verses.keys()];
-  const owns = verses.has(ref) ? [ref] : refs.filter((r) => sameVerse(r, ref));
+  const owns = (ours ?? [ref]).flatMap((o) => refs.filter((r) => sameVerse(r, o)));
+  const words = lemma.split(/\s+/u);
   // `∧ Tot. com.`: the whole verse.
   if (lemma === "Tot. com.")
     return owns.length === 1
       ? { ref: owns[0], span: [1, verses.get(owns[0])?.length ?? 0] }
       : { fail: "unmatched" };
   const found = owns.flatMap((r) => {
-    const m = matchLemma(lemma.split(/\s+/u), verses.get(r) ?? []);
+    const m = matchLemma(words, verses.get(r) ?? []);
     return "fail" in m ? [] : m.spans.map((span) => ({ ref: r, span }));
   });
   if (found.length > 0) return found.length === 1 ? found[0] : { fail: "ambiguous" };
@@ -207,7 +209,7 @@ export function locate(
   });
   if (spelled.length === 1) return spelled[0];
   const ambiguous = owns.some((r) => {
-    const m = matchLemma(lemma.split(/\s+/u), verses.get(r) ?? []);
+    const m = matchLemma(words, verses.get(r) ?? []);
     return "fail" in m && m.fail === "ambiguous";
   });
   if (ambiguous || spelled.length > 1) return { fail: "ambiguous" };
@@ -215,7 +217,7 @@ export function locate(
   const near = [refs[i - 1], refs[j + 1]].flatMap((r, k) => {
     if (owns.length === 0 || r === undefined) return [];
     const ws = verses.get(r) ?? [];
-    const x = matchLemma(lemma.split(/\s+/u), ws);
+    const x = matchLemma(words, ws);
     if ("fail" in x || x.spans.length !== 1) return [];
     const [a, b] = x.spans[0];
     return (k === 0 ? a > ws.length - EDGE : b <= EDGE) ? [{ ref: r, span: x.spans[0] }] : [];
@@ -223,9 +225,30 @@ export function locate(
   return near.length === 1 ? near[0] : { fail: "unmatched" };
 }
 
-/** Whether our verse OURS is the Sixtine's REF or a lettered part of it (`2:10a` of `2:10`). */
-export const sameVerse = (ours: string, ref: string): boolean =>
-  ours === ref || (ours.startsWith(ref) && /^[a-z]+$/u.test(ours.slice(ref.length)));
+/**
+ * Whether our verse OURS is the Sixtine's REF, a lettered part of it (`2:10a`
+ * of `2:10`), or a joined verse that holds it (`6:17-19` holds `6:18`).
+ */
+export const sameVerse = (ours: string, ref: string): boolean => {
+  if (ours === ref) return true;
+  if (ours.startsWith(ref) && /^[a-z]+$/u.test(ours.slice(ref.length))) return true;
+  const m = /^([0-9]+):([0-9]+)-([0-9]+)$/u.exec(ours);
+  const [c, v] = ref.split(":").map(Number);
+  return m !== null && Number(m[1]) === c && Number(m[2]) <= v && v <= Number(m[3]);
+};
+
+/**
+ * Our verses for a Sixtine verse we number otherwise, by book (undefined:
+ * the same number). 3 Kingdoms: Holmes–Parsons' 3:1 (the Sixtine's "Καὶ
+ * ἐπληθύνθη ἡ φρόνησις") is our 2:35a–o, and its chapters 20 (Naboth) and
+ * 21 (the Aramean war) are our 21 and 20.
+ */
+export function sixtineRefs(book: string, ref: string): readonly string[] | undefined {
+  if (book !== "3kgdms") return undefined;
+  if (ref === "3:1") return [..."abcdefghiklmno"].map((l) => `2:35${l}`);
+  const [c, v] = ref.split(":");
+  return c === "20" ? [`21:${v}`] : c === "21" ? [`20:${v}`] : undefined;
+}
 
 /** What a reading does to our words MATCHED: `ROWS_HEADER`'s kind. */
 export function kindOf(op: NoteLine["op"], reading: string, matched: string): string {
@@ -281,7 +304,7 @@ export function hpRows(
     for (const n of parseNotes(text, `${book} leaf ${leaf}`)) {
       if (prev?.ref !== n.ref) [line, note] = [line + 1, 0];
       if (prev?.ref !== n.ref || prev.lemma !== n.lemma) {
-        const l = locate(n.lemma, n.ref, verses);
+        const l = locate(n.lemma, n.ref, verses, sixtineRefs(book, n.ref));
         [lemmaSpan, common, status] = "fail" in l ? [null, "", l.fail] : [l.span, l.ref, "ok"];
         const ws = verses.get(common) ?? [];
         const ours = lemmaSpan ? ws.slice(lemmaSpan[0] - 1, lemmaSpan[1]).join(" ") : "";
