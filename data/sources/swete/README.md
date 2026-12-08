@@ -644,6 +644,15 @@ beside the roman `D` of the fragments themselves); his Latin
 `πληρης|`) is kept against it, and is not a separator. Codex A is Latin `A`,
 never Greek `Α`. Origen's signs (`※`, `÷`, `↙`, `∸`, attributed to 87 in
 Daniel, to Qᵐᵍ in the Prophets) are kept where printed, each its own token.
+**The obelus with dots** (owner ruling 2026-12-07, #222): a bar with a dot
+or dots (`∸`, `⨪`, as at Dan 3:40) is 87's obelus, and its material is
+kept. Swete's *Introduction to the Old Testament in Greek* (1900, pp. 71-72;
+archive.org `introductiontool00swet`, leaves 91-92) says why: in the
+manuscripts the obelus is "a horizontal straight line (—) ... with or
+without occupying dot or dots (∸ ⨪ ÷); the form ÷ was known as a
+*lemniscus*, and the form ⨪ as a *hypolemniscus*", and the attempts to give
+the forms distinct values "have been shewn by Field to be untenable". The
+preface of his volume 3 says nothing of 87's signs.
 The margin siglum beside the first apparatus line (the manuscripts the
 apparatus collates, left on even pages, right on odd) is not a note and is
 left out.
