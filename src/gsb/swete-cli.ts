@@ -130,9 +130,11 @@ scan leaf, e.g. 39). Fetch first: ${FETCH} VOLUME LEAF...
                                 REV the rows revision the last collate printed; a
                                 row that no longer holds its word is refused;
                                 without CHOSEN the row records what the page says
-  flag BOOK LEAF LINE WORD BASIS
+  flag [--replace] BOOK LEAF LINE WORD BASIS
                                 log a reading no OCR row covers (damaged or ambiguous
-                                print): BASIS starts 'ambiguous:' or 'image:'
+                                print): BASIS starts 'ambiguous:' or 'image:';
+                                --replace amends the flag row for LINE and WORD
+  unflag BOOK LEAF LINE WORD    withdraw the flag row for LINE and WORD
   zoom BOOK LEAF LINE [SCALE]   enlarged crop of one printed line (in 3 pieces);
                                 LINE counts the page file's text lines, as flag and
                                 decide do (the OCR's lines before the file has text)
@@ -165,13 +167,16 @@ Apparatus (the notes at the foot of each leaf; ${ROOT}/README.md, "The apparatus
                                 create the leaf's apparatus file, set or suggest the
                                 band below the main text, cut reading strips and OCR
                                 it (Tesseract grc); prints the OCR to start from
-  apparatus flag BOOK LEAF LINE TEXT BASIS
+  apparatus flag [--replace] BOOK LEAF LINE TEXT BASIS
                                 log a decision: BASIS 'image: ...', 'ambiguous: ...',
                                 'supplied: ...' (a lemma we supply), 'dropped: ...'
                                 (a version or the Three, rule 21), or 'continued:
                                 ...' (LINE 0: TEXT is the end of a note printed at
                                 this leaf's head, written whole on the leaf before);
-                                LINE 0 for the leaf as a whole (a band change)
+                                LINE 0 for the leaf as a whole (a band change);
+                                --replace amends the row for LINE and TEXT
+  apparatus unflag BOOK LEAF LINE TEXT
+                                withdraw the decision row for LINE and TEXT
   apparatus collated BOOK LEAF SIGLA
                                 set the leaf's # collated line by hand: the margin
                                 siglum as printed (ℵAQΓ, DE, AF; - for none), plus
@@ -920,18 +925,37 @@ function cmdDecide(
   }
 }
 
-function cmdFlag(book: string, leafS: string, lineS: string, wordArg: string, basis: string): void {
+/** The word as page-tokens has it: markers and witness marks stripped, NFC. */
+const flagWord = (w: string) =>
+  w
+    .replace(/\{[^}]*\}/g, "")
+    .replace(/[¶§]/g, "")
+    .normalize("NFC");
+
+const isFlagRow = (r: readonly string[]) => r[4] === "-" && r[5] === "-";
+
+/** The index of `flag`'s row (no OCR reading) for LINE and WORD, or -1. */
+const flagRowIndex = (rows: readonly (readonly string[])[], line: number, word: string) =>
+  rows.findIndex((r) => isFlagRow(r) && r[3] === String(line) && r[6] === word);
+
+function cmdFlag(
+  book: string,
+  leafS: string,
+  lineS: string,
+  wordArg: string,
+  basis: string,
+  replace: boolean
+): void {
   const info = bookInfo(book);
   const leaf = leafNumber(leafS);
   const page = loadPage(info, leaf);
   const line = stringToNumber(lineS) ?? die("LINE must be a number");
   const path = decisionsPath(info, leaf);
-  // the word as page-tokens has it: markers and witness marks stripped
-  const word = wordArg.replace(/\{[^}]*\}/g, "").replace(/[¶§]/g, "");
+  const word = flagWord(wordArg);
   if (!page.lines.some(([n]) => n === line))
     die(`${pagePath(info, leaf)} has no printed line ${line}`);
   const toks = pageTokens(page);
-  if (!toks.some((t) => t[1] === line && t[0] === word.normalize("NFC"))) {
+  if (!toks.some((t) => t[1] === line && t[0] === word)) {
     die(
       `line ${line} of ${pagePath(info, leaf)} has no word ${word} (give the word as on the page, with its punctuation; ¶ § and {...} markers may be left out): ${toks
         .filter((t) => t[1] === line)
@@ -944,22 +968,41 @@ function cmdFlag(book: string, leafS: string, lineS: string, wordArg: string, ba
       "BASIS must say what the image shows (no tabs, not TODO), e.g. 'ambiguous: ink blot over the accent; read acute'"
     );
   }
-  const rows = [
-    ...tsvRows(path),
-    [
-      book,
-      info.scan,
-      String(leaf),
-      String(line),
-      "-",
-      "-",
-      word.normalize("NFC"),
-      word.normalize("NFC"),
-      basis,
-    ],
-  ];
+  const row = [book, info.scan, String(leaf), String(line), "-", "-", word, word, basis];
+  const old = tsvRows(path);
+  if (replace) {
+    // in place, so the rows keep the order collate gives them
+    const i = flagRowIndex(old, line, word);
+    if (i < 0) die(`${path} has no flag row for line ${line} ${word}: flag it without --replace`);
+    writeFile(path, decisionsText(old.map((r, j) => (j === i ? row : r))));
+    say(`replaced row #${i + 1} in ${path}: L${line} ${word}  ${basis}\n   was: ${old[i][8]}`);
+    return;
+  }
+  const rows = [...old, row];
   writeFile(path, decisionsText(rows));
   say(`logged row #${rows.length} in ${path}: L${line} ${word}  ${basis}`);
+}
+
+/** `unflag`: withdraw `flag`'s row for LINE and WORD (the word need not be on the page now). */
+function cmdUnflag(book: string, leafS: string, lineS: string, wordArg: string): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const line = stringToNumber(lineS) ?? die("LINE must be a number");
+  const path = decisionsPath(info, leaf);
+  const word = flagWord(wordArg);
+  const rows = tsvRows(path);
+  const i = flagRowIndex(rows, line, word);
+  if (i < 0)
+    die(
+      `${path} has no flag row for line ${line} ${word}; its flag rows: ${
+        rows
+          .filter(isFlagRow)
+          .map((r) => `${r[3]} ${r[6]}`)
+          .join(", ") || "none"
+      }`
+    );
+  writeFile(path, decisionsText(rows.filter((_, j) => j !== i)));
+  say(`withdrew row #${i + 1} from ${path}: L${line} ${word}  ${rows[i][8]}`);
 }
 
 const isCurrent = (path: string, decisions: readonly (readonly string[])[]) =>
@@ -1641,7 +1684,8 @@ function cmdApparatusFlag(
   leafS: string,
   lineS: string,
   text: string,
-  basis: string
+  basis: string,
+  replace: boolean
 ): void {
   const info = bookInfo(book);
   const leaf = leafNumber(leafS);
@@ -1682,14 +1726,40 @@ function cmdApparatusFlag(
   if (e && !dropped && !e.text.includes(text.normalize("NFC")))
     die(`line ${line} has no ${text}: ${e.ref} ${e.text}`);
   const path = apparatusDecisionsPath(info, leaf);
-  const rows = existsSync(path) ? readText(path) : APPARATUS_DECISIONS_HEADER + "\n";
-  writeFile(
-    path,
-    rows +
-      [book, info.scan, String(leaf), String(line), text.normalize("NFC"), basis].join("\t") +
-      "\n"
+  const row = [book, info.scan, String(leaf), String(line), text.normalize("NFC"), basis];
+  const old = tsvRows(path);
+  const i = replace ? apparatusFlagIndex(old, line, row[4]) : old.length;
+  if (i < 0) die(`${path} has no row for line ${line} ${text}: flag it without --replace`);
+  writeFile(path, apparatusDecisionsText([...old.slice(0, i), row, ...old.slice(i + 1)]));
+  say(
+    replace
+      ? `replaced in ${path}: line ${line} ${text}  ${basis}\n   was: ${old[i][5]}`
+      : `logged in ${path}: line ${line} ${text}  ${basis}`
   );
-  say(`logged in ${path}: line ${line} ${text}  ${basis}`);
+}
+
+const apparatusDecisionsText = (rows: readonly (readonly string[])[]) =>
+  APPARATUS_DECISIONS_HEADER + "\n" + rows.map((r) => r.join("\t") + "\n").join("");
+
+const apparatusFlagIndex = (rows: readonly (readonly string[])[], line: number, text: string) =>
+  rows.findIndex((r) => r[3] === String(line) && r[4] === text);
+
+/** `apparatus unflag`: withdraw the decision row for LINE and TEXT. */
+function cmdApparatusUnflag(book: string, leafS: string, lineS: string, text: string): void {
+  const info = bookInfo(book);
+  const leaf = leafNumber(leafS);
+  const line = stringToNumber(lineS) ?? die("LINE must be a number");
+  const path = apparatusDecisionsPath(info, leaf);
+  const rows = tsvRows(path);
+  const i = apparatusFlagIndex(rows, line, text.normalize("NFC"));
+  if (i < 0)
+    die(
+      `${path} has no row for line ${line} ${text}; its rows: ${
+        rows.map((r) => `${r[3]} ${r[4]}`).join(", ") || "none"
+      }`
+    );
+  writeFile(path, apparatusDecisionsText(rows.filter((_, j) => j !== i)));
+  say(`withdrew from ${path}: line ${line} ${text}  ${rows[i][5]}`);
 }
 
 function cmdApparatusDone(book: string, leafS: string): void {
@@ -2023,7 +2093,10 @@ function cmdApparatus(args: string[]): void {
   const [sub, ...r] = args;
   const n = r.length;
   if (sub === "ocr" && n >= 2) return cmdApparatusOcr(r[0], r[1], r.slice(2));
-  if (sub === "flag" && n === 5) return cmdApparatusFlag(r[0], r[1], r[2], r[3], r[4]);
+  if (sub === "flag" && n === 5) return cmdApparatusFlag(r[0], r[1], r[2], r[3], r[4], false);
+  if (sub === "flag" && n === 6 && r[0] === "--replace")
+    return cmdApparatusFlag(r[1], r[2], r[3], r[4], r[5], true);
+  if (sub === "unflag" && n === 4) return cmdApparatusUnflag(r[0], r[1], r[2], r[3]);
   if (sub === "check" && n === 2) return cmdApparatusCheck(r[0], r[1]);
   if (sub === "collated" && n === 3) return cmdApparatusCollated(r[0], r[1], r[2]);
   if (sub === "done" && n === 2) return cmdApparatusDone(r[0], r[1]);
@@ -2051,7 +2124,10 @@ function main(args: string[]): void {
     if (n > 5) die("decide takes BOOK LEAF ROWS@REV BASIS [CHOSEN]; quote BASIS");
     return cmdDecide(rest[0], rest[1], rest[2], rest[3], rest.slice(4));
   }
-  if (cmd === "flag" && n === 5) return cmdFlag(rest[0], rest[1], rest[2], rest[3], rest[4]);
+  if (cmd === "flag" && n === 5) return cmdFlag(rest[0], rest[1], rest[2], rest[3], rest[4], false);
+  if (cmd === "flag" && n === 6 && rest[0] === "--replace")
+    return cmdFlag(rest[1], rest[2], rest[3], rest[4], rest[5], true);
+  if (cmd === "unflag" && n === 4) return cmdUnflag(rest[0], rest[1], rest[2], rest[3]);
   if (cmd === "zoom" && n >= 2) return cmdZoom(rest[0], rest[1], rest.slice(2));
   if (cmd === "done" && n === 2) return cmdDone(rest[0], rest[1]);
   if (cmd === "status" && n >= 1) {
