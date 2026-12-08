@@ -471,7 +471,7 @@ describe("review pages", () => {
     expect(whole).toContain("Every word is aligned.");
     expect(whole).toContain('action="/review/genesis/1/1/approve#approvals"');
     expect(whole).not.toContain('aria-disabled="true"');
-    expect(whole).toContain('name="number" required="" disabled="" value="1"');
+    expect(whole).toContain('required="" disabled="" name="number" value="1"');
     expect(whole).toContain("v1 (not aligned)");
 
     // Signed out: the groups, no editor.
