@@ -1,0 +1,4 @@
+book	scan	leaf	line	text	basis
+2macc	oldtestgreek00unknuoft	723	12	ο Ιουδας om ο V	ambiguous: format: printed so (the words of our text, then om ο: V omits the article before Ιουδας); the parser reads the omission as ο Ιουδας ο and leaves it unmatched
+2macc	oldtestgreek00unknuoft	723	3	{σωτηρίας} τη σωτηρια V	supplied: V reads τη σωτηρια for the one word σωτηρίας
+2macc	oldtestgreek00unknuoft	723	3	V¹ ⁽ᵐᵍ⁾	image (4x): a space between V¹ and the raised (mg)
