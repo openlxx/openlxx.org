@@ -613,6 +613,18 @@ leaf numbers here; the images and OCR layers stay out of the repo
   ἐπιδόντος ...) run on with 38:34, as printed. Witness marks `¶`/`§` in
   the text are kept; the subscription is in the apparatus only; the heavy
   ink and pencil notes are not text. 1,372 rows, 1:1 to 51:30.
+- **3 Maccabees** (leaves v3 733-752, pp. 709-728) is Codex A's text (B
+  lacks the Maccabees), set as prose: `{P}` at indented paragraph starts;
+  a chapter opening on an indented line is `{P}{C4}{1}`, one opening
+  mid-line has no `{P}` (`... ἔχουσαν {C7}{1}Βασιλεὺς`). The book opens in
+  unaccented capitals (`Ο ΔΕ Φιλοπάτωρ`); the title `ΜΑΚΚΑΒΑΙΩΝ Γ` is not
+  text. The two letters (3:12-29, 7:1-9) run on as ordinary prose, with no
+  heading line set apart. Swete's brackets are kept (`[τὸν θεὸν]` 4:16,
+  `πρή[σα]ν[τα]` 5:43). There are no parenthesized numbers, and Swete's
+  own numbers are the English ones, except that he prints no 2:1 (chapter
+  II opens at his 2: `{P}{C2}{2!}Κύριε`), so chapter 2 has 32 rows against
+  the English 33 (227 rows in all, 1:1 to 7:23). No subscription in the
+  text; it is in the apparatus.
 - **Editorial marks** in the text, such as Swete's asterisk at Gen 37:1 tied to
   a note, are apparatus and are left out.
 - **Daniel** is printed twice: the Old Greek (Chigi MS 87, `ΔΑΝΙΗΛ ΚΑΤΑ ΤΟΥΣ Ο'`)
@@ -851,7 +863,7 @@ has no Leviticus, so it carries `# collated AF` and `# misprint 1:8 Eᵃ`.
 margin (a suggestion: ℵ is read S, R or N) or says it could not;
 `apparatus collated BOOK LEAF SIGLA` sets it by hand. A witness whose
 manuscript is not in it, B, or the text's own where B is lacking (A in
-Genesis, 87 in Daniel; ℵ alone in Ps 105:27-137:6, where B cited is
+Genesis and 3 Maccabees, 87 in Daniel; ℵ alone in Ps 105:27-137:6, where B cited is
 reported too) is reported: `apparatus done` warns, `apparatus
 status` and `make check/data` fail. A leaf without the line (every leaf
 before round 7) is checked for ℵ only, where Sinaiticus does not survive

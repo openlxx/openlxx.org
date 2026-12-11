@@ -1800,6 +1800,8 @@ const TEXT_MS: Readonly<Record<string, readonly string[]>> = {
   pssol: ["r"],
   // Swete's text of the Odes is A (B has no Odes)
   odes: ["A"],
+  // (B lacks the Maccabees: Swete's text is A)
+  "3macc": ["A"],
 };
 
 /**
