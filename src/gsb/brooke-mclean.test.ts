@@ -113,7 +113,8 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     expect(readText(`${BM_APPARATUS}/08-ruth.tsv`)).toBe(
       ROWS_HEADER + "\n" + rows.map((r) => r.join("\t") + "\n").join("")
     );
-  });
+    // It reads Ruth's whole Swete text and its leaves: slower than 5s on CI.
+  }, 60_000);
 
   it("shows usage, and names the fix for a wrong book", async () => {
     expect((await bmCli([])).stdout).toContain(
