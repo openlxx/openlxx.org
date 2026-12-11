@@ -8,8 +8,8 @@ directly from public-domain page scans (#219, part of #217). No digital
 Septuagint text (Rahlfs, Göttingen or any other) is a source of any
 character here.
 
-Status: Ruth (leaves 241-251 of part I.4), 1-2 Kingdoms (leaves 17-216 of
-part II.1) and 3 Kingdoms (leaves 15-112 of part II.2), every note on the Greek manuscripts transcribed, proofread and
+Status: Ruth (leaves 241-251 of part I.4) and 1-4 Kingdoms (leaves 17-216
+of part II.1, 15-203 of part II.2), every note on the Greek manuscripts transcribed, proofread and
 loaded into `gsb.sqlite` (`witness_readings`, source `brooke-mclean`). The owner's ruling
 (2026-12-07, #219): go on with 1-4 Kingdoms, with a second, independent
 proofreading pass on every page; the Octateuch later.
@@ -104,8 +104,9 @@ manuscripts are II.1 leaves 11-12 and II.2 leaf 13. What differs from Ruth:
   Their rows have no verse in our text (`no-verse`).
 - **The line of authorities.** Seven pages print it without e₂ though they
   cite e₂ throughout (II.1 leaves 20, 55, 77, 81, 94, 153; II.2 leaf 103),
-  and II.2 leaf 67 prints M for the N it cites; the leaf files add the
-  siglum, taking it for the printer's slip.
+  II.2 leaf 67 prints M for the N it cites, and II.2 leaf 139 leaves out
+  the r it cites at 4 Kgdms 8:23; the leaf files add the siglum, taking it
+  for the printer's slip.
 - **3 Kingdoms' numbering.** The edition numbers 3 Kingdoms in B's order,
   as Swete prints it (4:17-33, chapters 5-7, 10-11, and 20-21 swapped, 22:44
   on). The leaf files keep the page's numbers, the numbers of Swete's
@@ -240,6 +241,27 @@ Manuscripts panel under Brooke–McLean.
   notes were right but on the neighboring leaf. The second reading was
   wrong on 126 (1.4%); both on 1. The log is `apparatus/3kgdms/proofread.txt`.
 - **Time:** about 2-12 minutes of agent time a page for each reading.
+
+## 4 Kingdoms: measurements
+
+- **Pages:** 91 (II.2 leaves 113-203), 8,079 notes, 35,023 rows: 34,793
+  matched to our words (99.3%), 95 unmatched, 6 on verses our text lacks,
+  5 ambiguous, 27 remarks with no lemma, 45 titles.
+- **Proofreading:** the first reading was wrong on 127 of 8,079 notes
+  (1.6%), but 97 of those were only a nomen sacrum's bar drawn over more
+  letters than the page bars, so about 0.4% were wrong in substance. 5
+  more notes were right but on the neighboring leaf. The second reading
+  was wrong on 94 (1.2%); both on 17 (0.2%), nearly all the same bars. The
+  log is `apparatus/4kgdms/proofread.txt`.
+- **Time:** about 2-12 minutes of agent time a page for each reading.
+
+## 1-4 Kingdoms together
+
+389 pages, 35,134 notes, 161,211 rows (158,479 matched, 98.3%). The
+first reading was wrong on 405 notes (1.2%), about 0.8% once a nomen
+sacrum's bar is set aside; the second, independent reading on 409; both
+on 26. Both readings were made by the same model, so an error they share
+is likelier than for two different readers.
 
 ## The pilot's measurements (#219)
 
