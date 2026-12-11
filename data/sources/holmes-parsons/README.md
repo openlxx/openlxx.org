@@ -10,9 +10,12 @@ Greek manuscripts' and Greek Fathers' readings, matched to our text (#220,
 part of #217). No digital text of the edition is used: archive.org's OCR
 layers are not read, and no other digital Septuagint text is consulted.
 
-Status: **pilot**, Ruth only (#220). Whether to go on, and in what order
-(Kingdoms, then the Prophets), is the owner's decision; the measurements
-are below.
+Status: Ruth (the pilot) and 1–4 Kingdoms (#220). The owner ruled on
+2026-12-07 to go on with 1–4 Kingdoms only, for the Lucianic manuscripts
+(19, 82, 93, 108, 127) that #222's rule 4 needs; the Prophets wait.
+The pilot's other questions for the owner (copy B, the printed editions,
+Theophylact, the Sixtine-only notes) are still open; Kingdoms keeps the
+pilot's choices.
 
 ## Files
 
@@ -243,3 +246,81 @@ At Ruth's density that is about 160,000 rows for Kingdoms and 190,000 for
 the Prophets. Not counted: the coordinator's spot checks (about a tenth of
 the time), and Holmes–Parsons' own corrigenda (the end of vol. V), which
 this pilot did not read.
+
+## 1 Kingdoms
+
+Done 2026-12-08 (method `hp-kgdms-1`): copy A leaves 303–431, the whole
+book (31 chapters), from copy B (`05-1Kings.pdf`, pages 9–135) for every
+leaf. Copy A shot leaves 394–395 twice, as 396–397: those two have no
+file, so copy B's page is L − 294 up to leaf 395 and L − 296 from 398.
+Copy B lacks no page of the book. The appendix (leaves 433–436: the
+Hexaplaric margins and remarks on the Three) is left out, as in Ruth.
+
+| | |
+|---|---|
+| Leaves | 127 |
+| Note lines | 14,057 |
+| Rows | 36,410; 30,033 `ok` |
+| Witnesses | 37 manuscripts (II, III, X, XI and 33 minuscules) and 21 Greek Fathers |
+| Lucianic rows | 19: 1,355; 82: 2,197; 93: 2,703; 108: 2,411 (127 is not cited in 1 Kingdoms) |
+| Lemmas not our text | 2,693: 1,377 matched by spelling, 68 in a neighboring verse, 1,186 unmatched, 62 ambiguous |
+| Doubtful print | 110 `ambiguous:` marks |
+
+The Sixtine prints passages that B, and so Swete, leaves out: 394 of
+the 1,186 unmatched lemmas are in chapters 17–18 (B lacks 17:12–31,
+17:41, 17:50, 17:55–18:5, 18:10–11, 18:17–19 and more), the rest single
+Sixtine words and phrases. The list is `npm run gsb:holmes-parsons --
+rows 1kgdms`.
+
+**Greek Fathers.** Kingdoms cites more of them than Ruth, and each new
+one was added to `GREEK_FATHERS`: `Op. Gr. Ephr. Syr.` (the Greek works
+under Ephrem's name), `Didym.`, `Constit. Apost.`, `Ignat.`, `Epiphan.`,
+`Clem. Alex.`, `Iren.`, `Greg. Thaum.`, `Basil. Sel.` (Basil of
+Seleucia), `Eustath.` (Eustathius of Antioch), and others not yet cited.
+A Father is taken only where his reading is printed in Greek: Origen's
+homilies, Irenaeus and Hesychius are often quoted in Latin, and those
+readings are left out as versions. An author cited in the catena (`Acacius
+in Cat. Nic.`, `Sever. in Cat. Nic.`) is `Cat. Nic.` with the author in
+marks. **For the owner:** Philo (`Philo Jud.`, a Jewish writer) is cited
+at about a dozen places and left out; Jacob of Nisibis (Syriac) and the
+"Codd. Sergii" (manuscripts of the Slavonic version) are left out too.
+
+**New conventions** (all in the notes' marks as well):
+
+- `Tot. com.` (`∧ Tot. com.`, `∧ com. integr.`) is a lemma for the whole
+  verse. Some agents wrote the verse's first and last words instead,
+  which matches the same span.
+- A remark that is not a different reading (`habet sub ※`, `uncis
+  includit`, `post hæc est rasura`, a margin "a prima manu") has the
+  lemma's words as its reading and an empty op; it loads as `agrees`.
+- A manuscript in parentheses with `sic infra`, `sic postea` or `sic in
+  seq.` (`(242. sic infra.)`) reads so elsewhere, not here: it is in marks
+  only. `(108. sic constanter.)`, `(119, ita semper.)` read so here too
+  and are witnesses. All 151 such lines in 1 Kingdoms were checked again
+  on the images; 6 were wrong (one of them a false 108) and are fixed.
+- "sic, nisi X" / "sic, sine X" / "sic, cum X pro Y" after a reading: the
+  cited witness's reading is written out with the change applied, the
+  Latin in marks. A spot check in 2 Kingdoms found an agent that had
+  copied the base reading unchanged, so all 304 such lines in 1 Kingdoms
+  were checked again: 16 were unapplied (8 of them Lucianic) and are
+  fixed.
+- Our text letters some verses the Sixtine does not (1 Kgdms 2:10a and
+  2:10b for its 2:10): a note on the Sixtine's verse is matched to each
+  lettered part.
+
+### Measurements
+
+- **Time.** 26 agents of 4–5 leaves each, 8 at a time: 11–19 minutes an
+  agent, about **3 agent-minutes a leaf** as in Ruth, and about **65,000
+  tokens a leaf** (about 8.5 million for the book, with the follow-ups that
+  added the new Fathers). About 2½ hours of wall-clock time.
+- **Accuracy.** 14 leaves (one in nine: 305, 314, 322, 331, 340, 352,
+  358, 366, 375, 384, 392, 404, 415, 426) were transcribed again from the
+  image by other agents and compared witness by witness: **12 errors in
+  3,986 rows (0.30%)**, and **none in the 931 rows of 19, 82, 93 and
+  108**. The errors: 3 witness (one missing, one extra, one Father left
+  off), 6 reading (4 rows of one lemma whose στ ligature was misread, 2
+  single letters), 2 remarks written as omissions, 1 missing line (a
+  Father whose name broke across two leaves). All are fixed. Accent and
+  breathing differences in the readings (about 170 lines) are not counted.
+

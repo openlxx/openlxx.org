@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import {
   hpRows,
   kindOf,
+  locate,
   main,
   matchBySpelling,
   NOTES_HEADER,
@@ -94,10 +95,30 @@ describe("matching", () => {
   });
 });
 
-describe("the committed rows", () => {
-  it("are what the notes give (npm run gsb:holmes-parsons -- rows ruth)", () => {
-    const r = main(["check", "ruth"]);
-    expect(r.stderr).toBe("");
-    expect(r.code).toBe(0);
+describe("locate", () => {
+  const verses = new Map([
+    ["2:9", ["ὅτι", "οὐκ", "ἐν", "ἰσχύι"]],
+    ["2:10a", ["Κύριος", "ἀσθενῆ", "ποιήσει"]],
+    ["2:10b", ["Κύριος", "ἀνέβη", "εἰς", "οὐρανοὺς"]],
+    ["2:11", ["καὶ", "κατέλιπον"]],
+  ]);
+  it("finds the Sixtine's verse in our lettered parts (1 Kgdms 2:10a, 2:10b)", () => {
+    expect(locate("ἀνέβη", "2:10", verses)).toEqual({ ref: "2:10b", span: [2, 2] });
+    expect(locate("Κύριος", "2:10", verses)).toEqual({ fail: "ambiguous" });
   });
+  it("takes `Tot. com.` as the whole verse", () => {
+    expect(locate("Tot. com.", "2:9", verses)).toEqual({ ref: "2:9", span: [1, 4] });
+  });
+});
+
+describe("the committed rows", () => {
+  it.each(["ruth", "1kgdms"])(
+    "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
+    (book) => {
+      const r = main(["check", book]);
+      expect(r.stderr).toBe("");
+      expect(r.code).toBe(0);
+    },
+    60_000
+  );
 });
