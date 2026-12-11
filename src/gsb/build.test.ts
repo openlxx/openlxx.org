@@ -153,12 +153,15 @@ describe("gsb-build on data/sources/ (parity with the committed tables)", () => 
     // Our text (#222) reads its recorded decisions beside its output.
     mkdirSync(join(root, "data/text"));
     cpSync("data/text/decisions.tsv", join(root, "data/text/decisions.tsv"));
+    // ... and rule 4 the owner's revised stretches (#222, #331).
+    mkdirSync(join(root, "data/reports/kaige"), { recursive: true });
+    cpSync("data/reports/kaige/revised.tsv", join(root, "data/reports/kaige/revised.tsv"));
     // The lexicon directory holds more than the build's output: only its
     // .tsv files are the build's to remove.
     mkdirSync(join(root, "data/lexicon"));
     writeFileSync(join(root, "data/lexicon/notes.yaml"), "- x\n");
     first = inRoot([]);
-  }, 120_000);
+  }, 180_000);
   afterAll(() => rmSync(root, { recursive: true, force: true }));
 
   it("writes every output, as ursinia's build reports it", () => {
@@ -168,14 +171,14 @@ describe("gsb-build on data/sources/ (parity with the committed tables)", () => 
       "NT: merging Nestle 1904 with the Textus Receptus",
       "LXX: 40 of 55 books transcribed",
     ]);
-    expect(lines.slice(-2)).toEqual(["gsb-build: 77 files, 77 changed", ""]);
+    expect(lines.slice(-2)).toEqual(["gsb-build: 84 files, 84 changed", ""]);
     expect(lines).toContain("  data/greek/60-matt.tsv: wrote");
   });
 
   it("reproduces data/greek/, data/reports/ and data/lexicon/strongs.tsv byte for byte", () => {
     const built = outputs(root);
     expect(built).toEqual(outputs(repo));
-    expect(built.length).toBe(75);
+    expect(built.length).toBe(76);
     for (const f of built) {
       expect(readFileSync(join(root, f)).equals(readFileSync(f)), f).toBe(true);
     }
@@ -192,8 +195,8 @@ describe("gsb-build on data/sources/ (parity with the committed tables)", () => 
         "LXX: 40 of 55 books transcribed\n" +
         "  data/reports/old.tsv: STRAY (no longer produced by the build)\n" +
         "  data/greek/86-rev.tsv: stale\n" +
-        "gsb-build: 77 files, 2 changed\n",
+        "gsb-build: 84 files, 2 changed\n",
       stderr: "gsb-build: data/ output is out of date -- run `make gsb` to rebuild\n",
     });
-  }, 120_000);
+  }, 180_000);
 });

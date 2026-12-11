@@ -1,0 +1,974 @@
+// Our Greek text of Kingdoms (#222 rule 4): inside the stretches the owner
+// ruled revised (data/reports/kaige/revised.tsv), the reading of the
+// unrevised Lucianic group where it differs from B and at least two of its
+// manuscripts agree. The group is Holmes–Parsons 19, 108, 82, 93 and 127,
+// which Brooke–McLean cites as b′, 𝑏 (b = both), o, e₂ and c₂ (their list of
+// manuscripts, part II.1 leaves 11-12; II.2 leaf 13 keeps the symbols).
+// Outside the stretches B stands. Read from the two editions' rows
+// (data/sources/brooke-mclean/apparatus/, data/sources/holmes-parsons/),
+// Brooke–McLean's leaf files (which manuscripts a page collates, and what a
+// parenthesis beside a siglum says) and our words (data/greek/). The method
+// and every judgment it embodies are in data/README.md, "Our text".
+
+import { foldKey, lcsOps, readLines, splitTab } from "./core.js";
+import { bmManuscript, readBmLeaves, splitSigla, splitTop } from "./brooke-mclean.js";
+import { bookField, bookFileStem, readBooks } from "./translation.js";
+import { type ApparatusRow, readApparatusRows, resolveReading, wordSpan } from "./witnesses.js";
+
+export const REVISED = "data/reports/kaige/revised.tsv";
+export const LUCIANIC_REPORT = "data/reports/lucianic-kingdoms.tsv";
+export const RULE_LUCIANIC = "#222 rule 4";
+export const BM_ROWS = "data/sources/brooke-mclean/apparatus";
+export const HP_ROWS = "data/sources/holmes-parsons";
+
+/** The Lucianic manuscripts, by their Holmes–Parsons numbers. */
+export const LUCIANIC = ["19", "108", "82", "93", "127"] as const;
+
+/** Brooke–McLean's sigla for them: b is b′ (19) and 𝑏 (108) agreeing. */
+const BM_SIGLA: Readonly<Record<string, readonly string[]>> = {
+  b: ["19", "108"],
+  "b′": ["19"],
+  "𝑏": ["108"],
+  o: ["82"],
+  "c₂": ["127"],
+  "e₂": ["93"],
+};
+const msOf = (base: string): readonly string[] =>
+  BM_SIGLA[base] ?? ((LUCIANIC as readonly string[]).includes(base) ? [base] : []);
+
+// ---- Revised stretches --------------------------------------------------------
+
+export interface Stretch {
+  readonly book: string;
+  readonly from: string;
+  readonly to: string;
+}
+
+export const readRevised = (path = REVISED): Stretch[] =>
+  readLines(path)
+    .slice(1)
+    .filter((l) => l.trim() !== "" && !l.startsWith("#"))
+    .map((l) => {
+      const [book = "", from = "", to = ""] = splitTab(l);
+      return { book, from, to };
+    });
+
+/** `2:35a` as a sortable key. */
+const verseKey = (cv: string): [number, number, string] => {
+  const m = /^([0-9]+):([0-9]+)([a-z]*)$/u.exec(cv);
+  return m ? [Number(m[1]), Number(m[2]), m[3]] : [0, 0, ""];
+};
+const cmp = (a: string, b: string): number => {
+  const [x, y] = [verseKey(a), verseKey(b)];
+  return x[0] - y[0] || x[1] - y[1] || x[2].localeCompare(y[2]);
+};
+
+export const inStretch = (stretches: readonly Stretch[], book: string, cv: string): boolean =>
+  stretches.some((s) => s.book === book && cmp(s.from, cv) <= 0 && cmp(cv, s.to) <= 0);
+
+// ---- Words --------------------------------------------------------------------
+
+/** A data/greek row: `ref n pre word post`. */
+export interface GreekWord {
+  readonly ref: string;
+  readonly n: number;
+  readonly pre: string;
+  readonly word: string;
+  readonly post: string;
+}
+
+/** The key two spellings share when they are one reading (foldKey, ει as ι, no movable ν, single letters for double). */
+// (οὐκ/οὐχ and an elided preposition's aspirate, ἀπ’/ἀφ’, are one word)
+const ASPIRATE: Readonly<Record<string, string>> = {
+  ουχ: "ουκ",
+  αφ: "απ",
+  εφ: "επ",
+  υφ: "υπ",
+  καθ: "κατ",
+  μεθ: "μετ",
+  ανθ: "αντ",
+};
+export const spelling = (w: string): string =>
+  ((k) => ASPIRATE[k] ?? k)(foldKey(w).replace(/[^\p{L}]/gu, ""))
+    .replaceAll("ει", "ι")
+    .replace(/ν(?=[γκξχ])/gu, "γ")
+    .replace(/ν(?=[μβπφψ])/gu, "μ")
+    .replace(/ν(?=[λρ])/gu, (_, i: number, w: string) => w[i + 1])
+    .replace(/(\p{L})\1/gu, "$1")
+    .replace(/(?<=..[ει])ν$/u, "");
+const bare = (w: string): string => foldKey(w).replace(/[^\p{L}]/gu, "");
+const barred = (w: string): boolean => /̅/u.test(w.normalize("NFD"));
+
+/** The letters of A in order in B, with the same first and last letter (a contraction). */
+const contracts = (a: string, b: string): boolean => {
+  if (a === "" || a.length >= b.length || a[0] !== b[0] || a.at(-1) !== b.at(-1)) return false;
+  let i = 0;
+  for (const c of b) if (c === a[i]) i++;
+  return i === a.length;
+};
+const SACRA =
+  /^(?:κυρι|θε(?=[οωε])|ιησο|χριστ|πνευμα|πατ(?:ηρ|ερ|ρ)|μητ(?:ηρ|ερ|ρ)|υι(?=[οω])|σωτηρ|ανθρωπ|ουραν|ισραηλ|ιερουσαλημ|δαυ)\p{L}{0,3}$/u;
+
+/** Our own spellings: each bare form's most frequent accented form in our text, and how often. */
+export function dictionary(words: Iterable<string>): Map<string, [string, number]> {
+  const counts = new Map<string, Map<string, number>>();
+  for (const w of words) {
+    const k = bare(w);
+    const m = counts.get(k) ?? new Map<string, number>();
+    counts.set(k, m);
+    m.set(w, (m.get(w) ?? 0) + 1);
+  }
+  return new Map(
+    [...counts].map(([k, m]) => {
+      const ranked = [...m].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+      return [k, [ranked[0][0], ranked.reduce((n, x) => n + x[1], 0)]];
+    })
+  );
+}
+export type Dictionary = ReadonlyMap<string, readonly [string, number]>;
+
+/** A nomen sacrum (κ̅ς̅, υ̅ς̅, ι̅η̅λ̅) written out: one of THERE (our words of the verse), else our commonest such word; null if none. */
+function unbar(w: string, there: readonly string[], dict: Dictionary): string | null {
+  const a = bare(w);
+  const near = there.find((t) => SACRA.test(bare(t)) && contracts(a, bare(t)));
+  if (near) return near;
+  const best = [...dict]
+    .filter(([k]) => SACRA.test(k) && contracts(a, k))
+    .sort((x, y) => y[1][1] - x[1][1])[0];
+  return best ? best[1][0] : null;
+}
+
+// ---- Citations ----------------------------------------------------------------
+
+type Edition = "brooke-mclean" | "holmes-parsons";
+
+/** One manuscript's reading at one note, on our words S..E of a verse: SEQ replaces them (null: unclear, WHY). */
+interface Cite {
+  readonly edition: Edition;
+  readonly ms: string;
+  readonly verse: string;
+  readonly s: number;
+  readonly e: number;
+  readonly seq: readonly string[] | null;
+  readonly why: string;
+  readonly place: string;
+  readonly siglum: string;
+  /** The slots the note speaks for: its words and the gaps either side (see `gapBefore`). */
+  readonly lo: number;
+  readonly hi: number;
+}
+
+/** Brooke–McLean's leaf facts: the Lucianic manuscripts each leaf collates, and each note's text. */
+export interface BmLeafFacts {
+  readonly extant: ReadonlySet<string>;
+  readonly notes: ReadonlyMap<string, string>;
+}
+
+export function bmLeafFacts(book: string, dir?: string): Map<number, BmLeafFacts> {
+  return new Map(
+    readBmLeaves(book, dir).map(([leaf, l]) => {
+      const printed = l.printed ?? "";
+      // a siglum in parentheses on the line is extant on part of the page only
+      const partial = new Set([...printed.matchAll(/\(([^)]*)\)/gu)].flatMap((m) => [...m[1]]));
+      const full = l.witnesses.filter((w) => !partial.has(w));
+      const extant = new Set(full.flatMap((w) => msOf(w)));
+      const notes = new Map(
+        l.file.lines.flatMap((x) =>
+          splitTop(x.text, " | ").map((t, i) => [`${x.line}:${i + 1}`, t] as const)
+        )
+      );
+      return [leaf, { extant, notes }];
+    })
+  );
+}
+
+// Slots: the gap before our word k is 2k-2, word i is 2i-1. A change is a
+// slot's new value: `-` (word left out) or the words put in the gap.
+const gapBefore = (k: number) => 2 * k - 2;
+const wordSlot = (i: number) => 2 * i - 1;
+
+/** The changes SEQ makes to OURS (our words S..E), along the longest run of the same words. */
+function changesOf(
+  ours: readonly string[],
+  s: number,
+  seq: readonly string[]
+): Map<number, string> {
+  const ops = lcsOps(ours, seq, (a, b) => spelling(a) === spelling(b));
+  const out = new Map<number, string>();
+  let i = 0;
+  let ins: string[] = [];
+  const flush = () => {
+    if (ins.length > 0) out.set(gapBefore(s + i), ins.join(" "));
+    ins = [];
+  };
+  for (const op of ops) {
+    if (op[0] === "+") ins.push(seq[op[1]]);
+    else {
+      flush();
+      if (op[0] === "-") out.set(wordSlot(s + i), "-");
+      i++;
+    }
+  }
+  flush();
+  return out;
+}
+
+// (a reading moved, put elsewhere, or "so in the next verse": not one place's reading)
+const UNCLEAR_HP =
+  /marg|manus|m\. ?rec|emend|ambiguous|ponit|transp|adjic|habet (?:ante|post)|com\. seq|Tot\. com|Deest/iu;
+
+/** The reading a row gives our words S..E, or why it cannot be put on them. */
+function sequence(
+  r: ApparatusRow,
+  ours: readonly string[],
+  verse: readonly string[],
+  s: number,
+  e: number,
+  dict: Dictionary,
+  sixtine: boolean
+): [number, number, readonly string[]] | string {
+  const lemma = ours.slice(s - 1, e);
+  if (r.kind === "agrees") return [s, e, lemma];
+  const full = resolveReading(r.reading, r.matched);
+  if (full === null) return `abbreviated reading ${r.reading}`;
+  const raw = full.split(/\s+/u).filter((t) => t !== "");
+  // a nomen sacrum written out from our words
+  const toks: string[] = [];
+  for (const t of raw) {
+    if (t === "—" || !barred(t)) {
+      toks.push(t);
+      continue;
+    }
+    const w = unbar(t, verse, dict);
+    if (w === null) return `nomen sacrum ${t}`;
+    toks.push(w);
+  }
+  // a printed gap (`και — δαυειδ`) is our words of the lemma between its ends
+  const dash = toks.indexOf("—");
+  let words = toks;
+  if (dash >= 0) {
+    if (toks.indexOf("—", dash + 1) >= 0) return `two gaps in ${full}`;
+    const [a, b] = [toks[dash - 1], toks[dash + 1]];
+    if (!a || !b) return `a gap at an end of ${full}`;
+    const ia = lemma.findIndex((w) => spelling(w) === spelling(a));
+    const ib = lemma.map((w) => spelling(w) === spelling(b)).lastIndexOf(true);
+    if (ia < 0 || ib <= ia) return `the gap in ${full} is not our words`;
+    words = [...toks.slice(0, dash), ...lemma.slice(ia + 1, ib), ...toks.slice(dash + 1)];
+  }
+  const same = (xs: readonly string[], ys: readonly string[]) =>
+    xs.length === ys.length && xs.every((x, i) => spelling(x) === spelling(ys[i]));
+  if (r.op === "om") {
+    if (words.length === 0 || same(words, lemma)) return [s, e, []];
+    const at = lemma.flatMap((_, i) => (same(lemma.slice(i, i + words.length), words) ? [i] : []));
+    if (at.length !== 1) return `om ${full}: not once among the lemma's words`;
+    return [s, e, [...lemma.slice(0, at[0]), ...lemma.slice(at[0] + words.length)]];
+  }
+  // Holmes–Parsons' lemma is the Sixtine's: words it adds that our text has beside the lemma already are ours
+  const near = (from: number) => same(verse.slice(from, from + words.length), words);
+  if (sixtine && r.op === "+" && near(e)) return [s, e, lemma];
+  if (sixtine && r.op === "pr" && near(s - 1 - words.length)) return [s, e, lemma];
+  if (r.op === "+") return [s, e, [...lemma, ...words]];
+  if (r.op === "pr") return [s, e, [...words, ...lemma]];
+  if (/(^|\s)post(\s|$)/u.test(r.marks)) {
+    // `lemma post X`, printed as the lemma and X (or X alone): the lemma moved after X
+    const x = same(words.slice(0, lemma.length), lemma) ? words.slice(lemma.length) : words;
+    if (x.length === 0) return `post with no word: ${full}`;
+    const find = (from: number, to: number) =>
+      verse.flatMap((_, i) =>
+        i >= from && i + x.length <= to && same(verse.slice(i, i + x.length), x) ? [i + 1] : []
+      );
+    const after = find(e, verse.length);
+    const before = find(0, s - 1);
+    if (after.length + before.length !== 1) return `post ${x.join(" ")}: not once in the verse`;
+    if (after.length === 1) {
+      const xe = after[0] + x.length - 1;
+      return [s, xe, [...verse.slice(e, xe), ...lemma]];
+    }
+    const xs = before[0];
+    const xe = xs + x.length - 1;
+    return [xs, e, [...verse.slice(xs - 1, xe), ...lemma, ...verse.slice(xe, s - 1)]];
+  }
+  if (/(^|\s)ante(\s|$)/u.test(r.marks)) return `ante: ${full}`;
+  return [s, e, words];
+}
+
+/** Every Lucianic citation in BOOK's rows of one edition, on verses in a revised stretch; and the rows that cannot be placed. */
+export function cites(
+  edition: Edition,
+  book: string,
+  rows: readonly ApparatusRow[],
+  verses: ReadonlyMap<string, readonly GreekWord[]>,
+  stretches: readonly Stretch[],
+  dict: Dictionary,
+  leaves: ReadonlyMap<number, BmLeafFacts> = new Map()
+): { cites: Cite[]; unplaced: ApparatusRow[]; lacking: ReadonlySet<string> } {
+  const out: Cite[] = [];
+  const unplaced: ApparatusRow[] = [];
+  // the manuscripts each Brooke–McLean note names, for `rell` and `omn`
+  const named = new Map<string, Set<string>>();
+  const placeOf = (r: ApparatusRow) => `${r.leaf}:${r.line}:${r.note}`;
+  if (edition === "brooke-mclean")
+    for (const r of rows) {
+      const k = placeOf(r);
+      const set = named.get(k) ?? new Set<string>();
+      named.set(k, set);
+      for (const m of msOf(bmManuscript(r.witness))) set.add(m);
+    }
+  // the verses a manuscript leaves out (`22:41-51 om boc₂e₂`): it is no witness there
+  const lacking = new Set<string>();
+  const range = (ref: string): [string, string] | null => {
+    const m = /^([0-9]+):([0-9]+[a-z]?)(?:-(?:([0-9]+):)?([0-9]+[a-z]?))?$/u.exec(ref);
+    return m ? [`${m[1]}:${m[2]}`, `${m[3] ?? m[1]}:${m[4] ?? m[2]}`] : null;
+  };
+  for (const r of rows) {
+    const vr = r.status === "verse" && r.kind === "omission" ? range(r.ref) : null;
+    if (!vr || !/^[*?]*$/u.test(r.witness.slice(bmManuscript(r.witness).length))) continue;
+    for (const cv of verses.keys())
+      if (cmp(vr[0], cv) <= 0 && cmp(cv, vr[1]) <= 0)
+        for (const m of msOf(bmManuscript(r.witness))) lacking.add(`${cv} ${m}`);
+  }
+  for (const r of rows) {
+    const cv = r.common || r.ref;
+    const vr = range(cv);
+    if (
+      !inStretch(stretches, book, cv) &&
+      !(vr && (inStretch(stretches, book, vr[0]) || inStretch(stretches, book, vr[1])))
+    )
+      continue;
+    let mss: readonly string[];
+    let siglum = r.witness;
+    if (edition === "holmes-parsons") {
+      mss = msOf(r.witness);
+      if (mss.length === 0) continue;
+      if (/marg|manus|m\. ?rec|emend/iu.test(r.marks)) continue; // not the first hand's text
+    } else {
+      const base = bmManuscript(r.witness);
+      const facts = leaves.get(Number(r.leaf));
+      if (base === "rell" || base === "omn") {
+        const others = named.get(placeOf(r)) ?? new Set<string>();
+        mss = LUCIANIC.filter(
+          (m) => (facts?.extant.has(m) ?? false) && (base === "omn" || !others.has(m))
+        );
+        siglum = base;
+      } else mss = msOf(base);
+      mss = mss.filter((m) => r.status === "verse" || !lacking.has(`${cv} ${m}`));
+      if (mss.length === 0) continue;
+      // a corrector's or a margin's reading is not the manuscript's text
+      if (!/^[*?]*$/u.test(r.witness.slice(base.length))) continue;
+    }
+    if (
+      r.status !== "ok" ||
+      !["substitution", "omission", "addition", "transposition", "agrees"].includes(r.kind)
+    ) {
+      if (r.kind !== "agrees" && r.kind !== "remark" && r.status !== "title") unplaced.push(r);
+      continue;
+    }
+    const span = wordSpan(r.words);
+    const verse = verses.get(r.common);
+    if (!span || !verse) {
+      unplaced.push(r);
+      continue;
+    }
+    if (span[1] !== null) {
+      unplaced.push({ ...r, status: "spans two verses" });
+      continue;
+    }
+    const ours = verse.map((w) => w.word);
+    // `Ἀννὼν &c. ad fin. com.`: the lemma runs to the end of the verse
+    if (edition === "holmes-parsons" && /&c\.(?: usque)? ad fin\. com/u.test(r.lemma))
+      span[2] = ours.length;
+    let why = "";
+    if (edition === "holmes-parsons" && UNCLEAR_HP.test(`${r.lemma} ${r.marks}`))
+      why = `${r.lemma}: ${r.marks}`;
+    if (edition === "brooke-mclean") why = bmDetail(r, leaves);
+    const got = sequence(r, ours, ours, span[0], span[2], dict, edition === "holmes-parsons");
+    for (const ms of mss) {
+      const unclear = why || (typeof got === "string" ? got : "");
+      const [s, e, seq] = typeof got === "string" ? [span[0], span[2], null] : got;
+      out.push({
+        edition,
+        ms,
+        verse: r.common,
+        s,
+        e,
+        seq: unclear ? null : seq,
+        why: unclear,
+        place: placeOf(r),
+        siglum,
+        lo: gapBefore(s),
+        hi: gapBefore(e + 1),
+      });
+    }
+  }
+  return { cites: out, unplaced, lacking };
+}
+
+const unparen = (t: string): string => t.replace(/\([^()]*\)/gu, "");
+
+/** Why a Brooke–McLean row's witness reads otherwise than its row says: a parenthesis beside its siglum, or naming it; "" if none. */
+function bmDetail(r: ApparatusRow, leaves: ReadonlyMap<number, BmLeafFacts>): string {
+  const base = bmManuscript(r.witness);
+  // the edition's details of a long reading, `⟦εγενετο b | om και 2°—αυτον 2° o⟧`
+  for (const d of r.marks.matchAll(/⟦([^⟧]*)⟧/gu))
+    for (const part of d[1].split(/ \| | : /u)) {
+      const last = part.trim().split(/\s+/u).at(-1) ?? "";
+      if (splitSigla(unparen(last), []).some((x) => bmManuscript(x) === base))
+        return `⟦${part.trim()}⟧`;
+    }
+  const named = namedIn(r.marks, base);
+  if (named) return named;
+  const note = leaves.get(Number(r.leaf))?.notes.get(`${r.line}:${r.note}`);
+  if (note === undefined) return "";
+  // the reading this row comes from: the one that names the siglum
+  const readings = splitTop(note.replace(/^[^\]]*\]\s*/u, ""), " : ");
+  const esc = r.witness.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&");
+  const sig = new RegExp(`(?<![\\p{L}′₂])${esc}(?![′₂*\\p{Lm}])\\(([^()]*)\\)`, "u");
+  for (const rd of readings) {
+    const own = sig.exec(rd);
+    if (own && /mg/u.test(own[1])) return `${r.witness}(${own[1]}): a margin`;
+    if (own && (/\p{Script=Greek}/u.test(own[1]) || /^(om|\+|pr)\b/u.test(own[1])))
+      return `${r.witness}(${own[1]})`;
+    const named = namedIn(rd, base);
+    if (named) return named;
+  }
+  return "";
+}
+
+/** A parenthesis in S that gives BASE's own words: `(om b)`, `(-θη b)`, `(εμοι c₂)`; "" if none. */
+function namedIn(s: string, base: string): string {
+  for (const m of s.matchAll(/\(([^()]*)\)/gu)) {
+    const toks = m[1].trim().split(/\s+/u);
+    const last = toks.at(-1) ?? "";
+    if (toks.length < 2 || !/\p{Script=Greek}|^om$|^\+$|^-/u.test(toks[0])) continue;
+    if (splitSigla(unparen(last), []).some((x) => bmManuscript(x) === base)) return `(${m[1]})`;
+  }
+  return "";
+}
+
+// ---- Variant units and the group's reading ----------------------------------
+
+/** One manuscript's verse as one edition gives it: its changes to our words, and where it cannot be read. */
+interface Witnessed {
+  readonly changes: ReadonlyMap<number, string>;
+  /** Slot ranges with an unclear citation, and why. */
+  readonly unclear: readonly (readonly [number, number, string])[];
+  /** The slot ranges its citations speak for. */
+  readonly spoken: readonly (readonly [number, number])[];
+}
+
+/**
+ * CITES (one manuscript, one edition, one verse) applied to OURS: the verse as
+ * the manuscript reads it, aligned with ours as a whole (so the same text
+ * gives the same changes, wherever a note printed it). Overlapping citations
+ * that differ are unclear.
+ */
+function witnessed(ours: readonly string[], cs: readonly Cite[], prefer?: Edition): Witnessed {
+  const unclear: [number, number, string][] = [];
+  let placed: Cite[] = [];
+  const tell = (c: Cite, why: string) =>
+    unclear.push([c.lo, c.hi, `${c.siglum} ${c.edition} ${c.place}: ${why}`]);
+  const same = (a: readonly string[], b: readonly string[]) =>
+    a.map(spelling).join(" ") === b.map(spelling).join(" ");
+  for (const c of [...cs].sort((a, b) => a.s - b.s || b.e - a.e)) {
+    if (c.seq === null) {
+      tell(c, c.why);
+      continue;
+    }
+    const clashes = placed.filter((p) => c.s <= p.e && p.s <= c.e);
+    if (clashes.length === 0) {
+      placed.push(c);
+      continue;
+    }
+    // an agreeing citation inside a changed one says nothing new
+    if (same(c.seq, ours.slice(c.s - 1, c.e))) continue;
+    // a note inside another that says the same of its words is no clash
+    const clash = clashes[0];
+    const inner = ours.slice(clash.s - 1, c.s - 1).concat(c.seq, ours.slice(c.e, clash.e));
+    if (clashes.length === 1 && c.s >= clash.s && c.e <= clash.e && same(inner, clash.seq!))
+      continue;
+    // where the editions differ, PREFER's word stands
+    if (prefer && clashes.every((p) => p.edition !== c.edition)) {
+      if (c.edition !== prefer) continue;
+      placed = [...placed.filter((p) => !clashes.includes(p)), c];
+      continue;
+    }
+    tell(c, "two readings of one place");
+    for (const p of clashes) tell(p, "two readings of one place");
+  }
+  const text: string[] = [];
+  let i = 1;
+  for (const c of placed.sort((a, b) => a.s - b.s)) {
+    text.push(...ours.slice(i - 1, c.s - 1), ...c.seq!);
+    i = c.e + 1;
+  }
+  text.push(...ours.slice(i - 1));
+  return {
+    changes: changesOf(ours, 1, text),
+    unclear,
+    spoken: cs.filter((c) => c.seq !== null).map((c) => [c.lo, c.hi] as const),
+  };
+}
+
+/** The key a unit's text is grouped by: `spelling`, and ω as ο, αι as ε (the minuscules' spellings of one word, Ιεζωνιας and Ιεζονιας). */
+const keyOf = (
+  v: ReadonlyMap<number, string>,
+  lo: number,
+  hi: number,
+  ours: readonly string[]
+): string =>
+  textOf(v, lo, hi, ours)
+    .map((w) => spelling(w).replaceAll("ω", "ο").replaceAll("αι", "ε"))
+    .join(" ");
+
+/** Our words in slots LO..HI. */
+const oursIn = (ours: readonly string[], lo: number, hi: number): string[] =>
+  ours.slice(Math.ceil((lo + 1) / 2) - 1, Math.floor((hi + 1) / 2));
+
+/** The text of slots LO..HI under V. */
+const textOf = (
+  v: ReadonlyMap<number, string>,
+  lo: number,
+  hi: number,
+  ours: readonly string[]
+): string[] => {
+  const out: string[] = [];
+  for (let k = lo; k <= hi; k++) {
+    const c = v.get(k);
+    if (k % 2 === 1) {
+      if (c !== "-") out.push(ours[(k + 1) / 2 - 1]);
+    } else if (c) out.push(...c.split(" "));
+  }
+  return out;
+};
+
+const overlaps = (
+  a: readonly [number, number] | readonly [number, number, string],
+  lo: number,
+  hi: number
+) => a[0] <= hi && a[1] >= lo;
+
+export interface Unit {
+  readonly book: string;
+  readonly verse: string;
+  readonly lo: number;
+  readonly hi: number;
+  readonly adopted: ReadonlyMap<number, string> | null;
+  readonly result: string;
+  readonly why: string;
+  readonly reading: string;
+  readonly ours: string;
+  readonly support: string;
+  readonly withB: string;
+  readonly others: string;
+  readonly unclear: string;
+  readonly apparatus: string;
+}
+
+/**
+ * The variant units of one verse and the group's reading in each. EXTANT:
+ * whether Brooke–McLean collates a manuscript here (where it does and is
+ * silent, the manuscript reads B: the edition is a full collation of its
+ * manuscripts). Holmes–Parsons' silence says nothing (its text is the
+ * Sixtine), so it speaks only where it cites a manuscript.
+ */
+export function decide(
+  book: string,
+  verse: string,
+  words: readonly GreekWord[],
+  all: readonly Cite[],
+  extant: (ms: string) => boolean
+): Unit[] {
+  const ours = words.map((w) => w.word);
+  const read = new Map<string, Witnessed>();
+  for (const ms of LUCIANIC) {
+    const bm = all.filter((c) => c.ms === ms && c.edition === "brooke-mclean");
+    const hp = all.filter((c) => c.ms === ms && c.edition === "holmes-parsons");
+    if (bm.length > 0 || extant(ms)) read.set(`${ms} brooke-mclean`, witnessed(ours, bm));
+    if (hp.length > 0) read.set(`${ms} holmes-parsons`, witnessed(ours, hp));
+    if (hp.length > 0 && (bm.length > 0 || extant(ms))) {
+      read.set(`${ms} bm-first`, witnessed(ours, [...bm, ...hp], "brooke-mclean"));
+      read.set(`${ms} hp-first`, witnessed(ours, [...bm, ...hp], "holmes-parsons"));
+    }
+  }
+  // units: runs of changed slots (a word's slot and the gap after it; words
+  // left out one after another), overlapping runs joined; and unclear places
+  const spans: [number, number][] = [];
+  for (const w of read.values()) {
+    for (const k of w.changes.keys()) spans.push([k, k]);
+    for (const u of w.unclear) spans.push([Math.max(u[0], 1), Math.min(u[1], 2 * ours.length - 1)]);
+  }
+  spans.sort((a, b) => a[0] - b[0]);
+  const units: [number, number][] = [];
+  for (const sp of spans) {
+    const last = units.at(-1);
+    // (k and k+1 are neighbors; so are two words, k and k+2, with nothing put between)
+    if (last && sp[0] <= last[1] + (sp[0] % 2 === 1 && last[1] % 2 === 1 ? 2 : 1))
+      last[1] = Math.max(last[1], sp[1]);
+    else units.push([...sp]);
+  }
+  return units.map(([lo, hi]) => {
+    const vectors = new Map<string, ReadonlyMap<number, string>>();
+    const alt = new Map<string, ReadonlyMap<number, string>>();
+    const unclear: string[] = [];
+    const disagree: string[] = [];
+    for (const ms of LUCIANIC) {
+      const state = (ed: string): ReadonlyMap<number, string> | string | null => {
+        const w = read.get(`${ms} ${ed}`);
+        if (!w) return null;
+        const bad = w.unclear.find((u) => overlaps(u, lo, hi));
+        if (bad) return bad[2];
+        if (ed === "holmes-parsons" && !w.spoken.some((s) => overlaps(s, lo, hi))) return null;
+        return w.changes;
+      };
+      const bm = state("brooke-mclean");
+      const hp = state("holmes-parsons");
+      if (bm === null || typeof bm === "string") {
+        if (hp !== null && typeof hp !== "string") vectors.set(ms, hp);
+        else if (typeof bm === "string" || typeof hp === "string")
+          unclear.push(`${ms}: ${typeof bm === "string" ? bm : hp}`);
+        continue;
+      }
+      vectors.set(ms, bm);
+      if (hp === null || typeof hp === "string") continue;
+      // where Holmes–Parsons adds to Brooke–McLean or contradicts it here
+      const text = (v: ReadonlyMap<number, string>) => keyOf(v, lo, hi, ours);
+      const bmFirst = read.get(`${ms} bm-first`)!;
+      const hpFirst = read.get(`${ms} hp-first`)!;
+      if (
+        bmFirst.unclear.some((u) => overlaps(u, lo, hi)) ||
+        text(bmFirst.changes) !== text(bm) ||
+        text(hpFirst.changes) !== text(bm)
+      ) {
+        disagree.push(ms);
+        alt.set(ms, hpFirst.changes);
+      }
+    }
+    const bKey = keyOf(new Map(), lo, hi, ours);
+    const verdict = (vs: ReadonlyMap<string, ReadonlyMap<number, string>>) => {
+      const groups = new Map<string, string[]>();
+      for (const [ms, v] of vs) {
+        const k = keyOf(v, lo, hi, ours);
+        groups.set(k, [...(groups.get(k) ?? []), ms]);
+      }
+      const ranked = [...groups].sort((a, b) => b[1].length - a[1].length);
+      const [top, next] = ranked;
+      return { groups, top, tie: !!top && !!next && next[1].length === top[1].length };
+    };
+    const { groups, top, tie } = verdict(vectors);
+    const other = alt.size > 0 ? verdict(new Map([...vectors, ...alt])) : null;
+    const mine = oursIn(ours, lo, hi);
+    const variant = [...groups]
+      .filter(([k]) => k !== bKey)
+      .sort((a, b) => b[1].length - a[1].length)[0];
+    const show = variant ?? top;
+    // the group's spelling: the one most of its manuscripts have
+    const strict = (ms: string) => textOf(vectors.get(ms)!, lo, hi, ours).map(spelling).join(" ");
+    const pick = show
+      ? [...show[1]].sort(
+          (a, b) =>
+            show[1].filter((m) => strict(m) === strict(b)).length -
+            show[1].filter((m) => strict(m) === strict(a)).length
+        )[0]
+      : undefined;
+    const rep = pick ? vectors.get(pick) : undefined;
+    const reading = rep ? textOf(rep, lo, hi, ours).join(" ") : "";
+    const others = [...groups]
+      .filter(([k]) => k !== bKey && k !== show?.[0])
+      .map(
+        ([, ms]) =>
+          `${ms.join(" ")}: ${textOf(vectors.get(ms[0])!, lo, hi, ours).join(" ") || "(nothing)"}`
+      )
+      .join("; ");
+    const apparatus = [
+      ...new Set(
+        all
+          .filter((c) => c.lo <= hi && c.hi >= lo)
+          .map((c) => `${c.edition} ${c.place} ${c.siglum}`)
+      ),
+    ].join("; ");
+    // what a verdict comes to: the reading adopted (its key), or why none is
+    const outcome = (v: ReturnType<typeof verdict>): [string | null, string] =>
+      !v.top
+        ? [null, "no manuscript of the group can be read here"]
+        : v.tie
+          ? [null, "the group is divided evenly"]
+          : v.top[0] === bKey
+            ? [
+                null,
+                [...v.groups.keys()].some((k) => k !== bKey)
+                  ? "most of the group reads B"
+                  : "spelling only",
+              ]
+            : v.top[1].length < 2
+              ? [null, "fewer than two manuscripts agree"]
+              : [v.top[0], ""];
+    const [chosen, because] = outcome({ groups, top, tie });
+    const differ = other !== null && outcome(other)[0] !== chosen;
+    const result = chosen !== null && !differ ? "adopted" : "not applied";
+    const why = differ
+      ? `the two editions disagree on ${disagree.join(" ")}`
+      : chosen !== null && disagree.length > 0
+        ? `the editions differ on ${disagree.join(" ")}, but not in the outcome`
+        : because;
+    return {
+      book,
+      verse,
+      lo,
+      hi,
+      adopted: result === "adopted" ? (rep ?? null) : null,
+      result,
+      why,
+      reading: reading || "(nothing)",
+      ours: mine.join(" ") || "(between words)",
+      support: show ? show[1].join(" ") : "",
+      withB: groups.get(bKey)?.join(" ") ?? "",
+      others,
+      unclear: unclear.join("; "),
+      apparatus,
+    };
+  });
+}
+
+// ---- Our text and the report ----------------------------------------------------
+
+/** One adopted word's form: our word it repeats, our commonest accented spelling, or as printed. */
+function form(
+  w: string,
+  deleted: readonly string[],
+  dict: Dictionary,
+  capital: boolean
+): [string, "ours" | "corpus" | "printed"] {
+  const mine = deleted.find((d) => spelling(d) === spelling(w));
+  if (mine) return [mine, "ours"];
+  // (not a name: Ἅνναν, Hannah, is no accent for Ἀνναν, Hanun)
+  const known = dict.get(bare(w));
+  if (known && !/^\p{Lu}/u.test(known[0])) return [known[0], "corpus"];
+  if (known) return [w[0].toUpperCase() + w.slice(1), "printed"];
+  return [capital ? w[0].toUpperCase() + w.slice(1) : w, "printed"];
+}
+
+export const PROVENANCE_HEADER = "ref\tn\tword\tstatus\tsource\trule\twitness\tapparatus\tform";
+
+/** Our text of one book: the verse table and the provenance rows, with the units' adopted readings applied. */
+export function applyUnits(
+  book: string,
+  words: readonly GreekWord[],
+  units: readonly Unit[],
+  dict: Dictionary
+): { verses: string; provenance: string } {
+  const byVerse = new Map<string, GreekWord[]>();
+  for (const w of words) byVerse.set(w.ref, [...(byVerse.get(w.ref) ?? []), w]);
+  const adopted = new Map<string, Unit[]>();
+  for (const u of units.filter((u) => u.adopted))
+    adopted.set(u.verse, [...(adopted.get(u.verse) ?? []), u]);
+  const vlines: string[] = ["chapter\tverse\ttext"];
+  const plines: string[] = [PROVENANCE_HEADER];
+  for (const [ref, ws] of byVerse) {
+    const cv = ref.split(".").slice(1).join(":");
+    const us = adopted.get(cv) ?? [];
+    const unitAt = (k: number) => us.find((u) => u.lo <= k && k <= u.hi);
+    const out: { pre: string; word: string; post: string }[] = [];
+    let pendingPre = "";
+    const prov = (u: Unit | undefined) =>
+      u ? [RULE_LUCIANIC, u.support, u.apparatus] : ["", "", ""];
+    for (let k = 0; k <= 2 * ws.length; k++) {
+      const u = unitAt(k);
+      if (k % 2 === 0) {
+        const ins = u?.adopted?.get(k);
+        if (!ins || !u) continue;
+        const deleted = ws
+          .filter(
+            (w) =>
+              u.adopted!.get(wordSlot(w.n)) === "-" &&
+              u.lo <= wordSlot(w.n) &&
+              wordSlot(w.n) <= u.hi
+          )
+          .map((w) => w.word);
+        const items = ins.split(" ");
+        const capital = items.length === 1 && deleted.length === 1 && /^\p{Lu}/u.test(deleted[0]);
+        // a sentence's closing point after the word before goes to the last word put in
+        const prev = out.at(-1);
+        const moved = prev && k > 0 && u.adopted?.get(k - 1) !== "-" ? prev.post : "";
+        if (prev && moved) prev.post = "";
+        const before = k / 2; // the number of our words before this gap
+        items.forEach((t, j) => {
+          const [f, how] = form(t, deleted, dict, capital);
+          out.push({
+            pre: j === 0 ? pendingPre : "",
+            word: f,
+            post: j === items.length - 1 ? moved : "",
+          });
+          if (j === 0) pendingPre = "";
+          plines.push(
+            [ref, `${before}.${j + 1}`, f, "added", "lucianic", ...prov(u), how].join("\t")
+          );
+        });
+        continue;
+      }
+      const w = ws[(k + 1) / 2 - 1];
+      if (u?.adopted?.get(k) === "-") {
+        // its punctuation passes to the word before (closing) or after (opening)
+        const prev = out.at(-1);
+        if (w.post && prev && !prev.post) prev.post = w.post;
+        pendingPre += w.pre;
+        plines.push([ref, w.n, w.word, "omitted", "swete", ...prov(u), ""].join("\t"));
+        continue;
+      }
+      out.push({ pre: pendingPre + w.pre, word: w.word, post: w.post });
+      pendingPre = "";
+      plines.push([ref, w.n, w.word, "kept", "swete", "", "", "", ""].join("\t"));
+    }
+    vlines.push([...cv.split(":"), out.map((o) => o.pre + o.word + o.post).join(" ")].join("\t"));
+  }
+  return {
+    verses: vlines.map((l) => l + "\n").join(""),
+    provenance: plines.map((l) => l + "\n").join(""),
+  };
+}
+
+export const REPORT_HEADER = [
+  "book",
+  "ref",
+  "ours",
+  "reading",
+  "result",
+  "why",
+  "for",
+  "with_b",
+  "others",
+  "unclear",
+  "apparatus",
+] as const;
+
+/** Every Lucianic candidate in the revised stretches of BOOKS, decided, with our text of each book. */
+export function lucianicOutputs(
+  greek: (path: string) => string,
+  books: readonly { id: string; stem: string }[],
+  stretches: readonly Stretch[],
+  dict: Dictionary,
+  source: {
+    bm: (stem: string) => readonly ApparatusRow[];
+    hp: (stem: string) => readonly ApparatusRow[];
+    leaves: (book: string) => ReadonlyMap<number, BmLeafFacts>;
+  }
+): [string, string][] {
+  const report: string[] = [REPORT_HEADER.join("\t")];
+  const files: [string, string][] = [];
+  for (const { id, stem } of books) {
+    const words = greek(`data/greek/${stem}.tsv`)
+      .split("\n")
+      .slice(1)
+      .filter((l) => l !== "")
+      .map((l) => {
+        const [ref = "", n = "", pre = "", word = "", post = ""] = splitTab(l);
+        return { ref, n: Number(n), pre, word, post };
+      });
+    const verses = new Map<string, GreekWord[]>();
+    for (const w of words) {
+      const cv = w.ref.split(".").slice(1).join(":");
+      verses.set(cv, [...(verses.get(cv) ?? []), w]);
+    }
+    const leaves = source.leaves(id);
+    const bm = cites("brooke-mclean", id, source.bm(stem), verses, stretches, dict, leaves);
+    const hp = cites("holmes-parsons", id, source.hp(stem), verses, stretches, dict);
+    const all = [...bm.cites, ...hp.cites];
+    // the leaves each verse's Brooke–McLean notes are on
+    const leavesOf = new Map<string, Set<number>>();
+    for (const r of source.bm(stem)) {
+      const cv = r.common || r.ref;
+      if (!cv) continue;
+      const set = leavesOf.get(cv) ?? new Set<number>();
+      leavesOf.set(cv, set);
+      set.add(Number(r.leaf));
+    }
+    const units: Unit[] = [];
+    for (const [cv, ws] of verses) {
+      const here = all.filter((c) => c.verse === cv);
+      if (here.length === 0) continue;
+      const ls = [...(leavesOf.get(cv) ?? [])];
+      const extant = (ms: string) =>
+        !bm.lacking.has(`${cv} ${ms}`) &&
+        ls.length > 0 &&
+        ls.every((l) => leaves.get(l)?.extant.has(ms) ?? false);
+      units.push(...decide(id, cv, ws, here, extant));
+    }
+    files.push(
+      ...Object.entries(applyUnits(id, words, units, dict)).map(
+        ([k, text]) =>
+          [`data/text/${stem}${k === "verses" ? "" : ".words"}.tsv`, text] as [string, string]
+      )
+    );
+    for (const u of units)
+      report.push(
+        [
+          id,
+          u.verse,
+          u.ours,
+          u.reading,
+          u.result,
+          u.why,
+          u.support,
+          u.withB,
+          u.others,
+          u.unclear,
+          u.apparatus,
+        ].join("\t")
+      );
+    // the rows that cannot be put on our words: one line a note
+    const seen = new Set<string>();
+    for (const [ed, rs] of [
+      ["brooke-mclean", bm.unplaced],
+      ["holmes-parsons", hp.unplaced],
+    ] as const)
+      for (const r of rs) {
+        const k = `${ed} ${r.leaf}:${r.line}:${r.note} ${r.op} ${r.reading}`;
+        if (seen.has(k)) continue;
+        seen.add(k);
+        const who = rs
+          .filter((x) => `${ed} ${x.leaf}:${x.line}:${x.note} ${x.op} ${x.reading}` === k)
+          .map((x) => x.witness);
+        report.push(
+          [
+            id,
+            r.common || r.ref,
+            r.lemma,
+            `${r.op ? r.op + " " : ""}${r.reading}`.trim() || "(nothing)",
+            "not applied",
+            `cannot be put on our words (${r.status}${r.kind ? `, ${r.kind}` : ""})`,
+            [...new Set(who)].join(" "),
+            "",
+            "",
+            "",
+            `${ed} ${r.leaf}:${r.line}:${r.note}`,
+          ].join("\t")
+        );
+      }
+  }
+  return [...files, [LUCIANIC_REPORT, report.map((l) => l.replaceAll("\n", " ") + "\n").join("")]];
+}
+
+/** The books rule 4 reads: Kingdoms, where both editions' witness data are (Judges waits on its witness data). */
+export const KINGDOMS = ["1kgdms", "2kgdms", "3kgdms", "4kgdms"] as const;
+
+/** Every [path, text] of rule 4, for ./build.ts, from GREEK: a data/greek table's text by its path. */
+export function lucianicBuildOutputs(greek: (path: string) => string): [string, string][] {
+  const stretches = readRevised();
+  const books = readBooks()
+    .map((b) => ({ id: bookField(b, "id"), stem: bookFileStem(b) }))
+    .filter((b) => (KINGDOMS as readonly string[]).includes(b.id))
+    .filter((b) => stretches.some((s) => s.book === b.id));
+  const kingdoms = readBooks()
+    .filter((b) => (KINGDOMS as readonly string[]).includes(bookField(b, "id")))
+    .flatMap((b) =>
+      greek(`data/greek/${bookFileStem(b)}.tsv`)
+        .split("\n")
+        .slice(1)
+        .filter((l) => l !== "")
+        .map((l) => splitTab(l)[3] ?? "")
+    );
+  return lucianicOutputs(greek, books, stretches, dictionary(kingdoms), {
+    bm: (stem) => readApparatusRows(`${BM_ROWS}/${stem}.tsv`),
+    hp: (stem) => readApparatusRows(`${HP_ROWS}/${stem}.tsv`),
+    leaves: (book) => bmLeafFacts(book),
+  });
+}
