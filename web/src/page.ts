@@ -194,6 +194,8 @@ export interface Coverage {
   text: string;
   collated: string[] | null;
   lacking: string[];
+  /** Notes Swete prints on this verse that aren't placed on its words (#217). */
+  unplaced?: number;
 }
 
 /**
@@ -204,7 +206,11 @@ export interface Coverage {
 export interface Variant {
   from: number;
   to: number;
-  readings: [reading: string, witnesses: string[]][];
+  /**
+   * FULL: the reading in full words, where Swete abbreviates it (#272); null
+   * where our words don't complete it. Absent where he prints it in full.
+   */
+  readings: [reading: string, witnesses: string[], full?: string | null][];
 }
 
 export interface StudyChapter extends Omit<Chapter, "items"> {

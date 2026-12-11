@@ -1,0 +1,184 @@
+// The compare view (#217): a verse's witnesses side by side. Each witness's
+// words are our text with its readings from Swete's notes applied, place by
+// place, and each place is marked against the first witness picked. A witness
+// Swete doesn't collate on the page has only the places his notes give;
+// elsewhere it is "not noted", never our text, so silence never reads as
+// agreement.
+import type { StudyVerse } from "./page";
+
+/** Swete's printed text, the first column by default. */
+export const SWETE = "Swete";
+
+export type Kind = "substitution" | "omission" | "addition" | "transposition";
+
+/** One witness's words at one place: null where its source says nothing there. */
+export interface Cell {
+  words: readonly string[] | null;
+  /** How it differs from the first witness's words there; null where it doesn't, or can't be told. */
+  kind: Kind | null;
+  /** Swete abbreviates the reading and our words don't complete it (#272). */
+  abbreviated: boolean;
+}
+
+/** A stretch of the verse (our words FROM..TO), with each picked witness's words there. */
+export interface Place {
+  from: number;
+  to: number;
+  cells: Cell[];
+}
+
+/** A siglum's letter or number as printed: `Bᵃᵇ` B, `𝐷ˢⁱˡ` 𝐷, `87ᵛⁱᵈ` 87. */
+const head = (siglum: string) => /^(?:[0-9]{2,3}|.)/u.exec(siglum)?.[0] ?? "";
+
+/** A siglum's manuscript: `Bᵃᵇ` B, `𝐷ˢⁱˡ` D, `87ᵛⁱᵈ` 87 (`manuscript` in src/gsb/swete-apparatus.ts). */
+export function manuscriptOf(siglum: string) {
+  const m = head(siglum);
+  const cp = m.codePointAt(0) ?? 0;
+  return cp >= 0x1d434 && cp <= 0x1d44d ? String.fromCharCode(65 + cp - 0x1d434) : m;
+}
+
+/**
+ * Whether SIGLUM is MS's first hand (`A`, `A*`, `A?`, `A* ᵛⁱᵈ`, Grabe's
+ * silence `𝐷ˢⁱˡ`), not a corrector or its margin.
+ */
+export const firstHand = (siglum: string, ms: string) =>
+  manuscriptOf(siglum) === ms &&
+  siglum.slice(head(siglum).length).replace(/ᵛⁱᵈ|ˢⁱˡ|[\s*?()⁽⁾]/gu, "") === "";
+
+/**
+ * How a verse's manuscripts stand in the compare view: `full` where Swete's
+ * notes cover the whole verse for it (the text he prints, and those his
+ * margin says he collates: he notes only differences), `noted` where only
+ * the places his notes cite are known.
+ */
+export function witnessesOf(verse: StudyVerse): { ms: string; full: boolean }[] {
+  const c = verse.coverage;
+  if (!c) return [];
+  const cited = (verse.variants ?? []).flatMap((v) =>
+    v.readings.flatMap(([, ws]) => ws.map(manuscriptOf))
+  );
+  return [...new Set([c.text, ...(c.collated ?? []), ...cited])]
+    .filter((ms) => !c.lacking.includes(ms))
+    .map((ms) => ({ ms, full: ms === c.text || (c.collated ?? []).includes(ms) }));
+}
+
+/** A reading's words: printed `|` (a manuscript's line end) left out. */
+const tokens = (s: string) =>
+  s
+    .replace(/\|/g, "")
+    .split(/\s+/)
+    .filter((t) => t);
+
+/** A word for comparing: no accents, breathings, case or punctuation; final sigma as σ. */
+const plain = (t: string) =>
+  t
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .toLowerCase()
+    .replace(/ς/g, "σ")
+    .replace(/[^\p{L}\p{N}]/gu, "");
+
+/** Two words the same, a nomen sacrum (θ̅ς̅) matching its word by first and last letter (θεός). */
+export function same(a: string, b: string) {
+  const [x, y] = [plain(a), plain(b)];
+  if (x === y) return true;
+  if (!/̅/u.test(a + b) || !x || !y) return false;
+  return x[0] === y[0] && x.at(-1) === y.at(-1);
+}
+
+/** Whether A's words appear in B in order. */
+const within = (a: readonly string[], b: readonly string[]) => {
+  let i = 0;
+  for (const t of b) if (i < a.length && same(a[i], t)) i++;
+  return i === a.length;
+};
+
+/** Whether A and B are the same words in some order. */
+const reordered = (a: readonly string[], b: readonly string[]) =>
+  a.length === b.length &&
+  b.reduce<string[] | null>(
+    (rest, t) => {
+      const i = rest?.findIndex((r) => same(r, t)) ?? -1;
+      return i < 0 ? null : rest!.filter((_, j) => j !== i);
+    },
+    [...a]
+  )?.length === 0;
+
+/** How W's words differ from REF's: null where they are the same words. */
+export function kindOf(ref: readonly string[], w: readonly string[]): Kind | null {
+  if (ref.length === w.length && ref.every((t, i) => same(t, w[i]))) return null;
+  if (within(w, ref)) return "omission";
+  if (within(ref, w)) return "addition";
+  if (reordered(ref, w)) return "transposition";
+  return "substitution";
+}
+
+/**
+ * A verse's places for the witnesses PICKED (SWETE, or a manuscript): our
+ * words cut where any picked witness's readings start and end (notes that
+ * overlap are one place), each witness's words there, and how they differ
+ * from the first picked witness's.
+ */
+export function compare(verse: StudyVerse, picked: readonly string[]): Place[] {
+  const full = new Map(witnessesOf(verse).map((w) => [w.ms, w.full]));
+  const ours = new Map(verse.words.map((w) => [w.n, w.word]));
+  const last = verse.words.at(-1)?.n ?? 0;
+  // Each picked manuscript's first-hand readings, in note order.
+  const notes = (verse.variants ?? []).flatMap((v) =>
+    v.readings.flatMap(([t, ws, resolved]) =>
+      picked
+        .filter((ms) => ms !== SWETE && ws.some((s) => firstHand(s, ms)))
+        .map((ms) => ({ ms, from: v.from, to: Math.min(v.to, last), t, resolved }))
+    )
+  );
+  // Places: the notes' spans, overlapping ones merged, and the stretches between.
+  const spans = [...notes]
+    .sort((a, b) => a.from - b.from)
+    .reduce<[number, number][]>((acc, n) => {
+      const prev = acc.at(-1);
+      return prev && n.from <= prev[1]
+        ? [...acc.slice(0, -1), [prev[0], Math.max(prev[1], n.to)]]
+        : [...acc, [n.from, n.to]];
+    }, []);
+  const cuts = spans.flatMap(([f, t]) => [f, t + 1]);
+  const bounds = [...new Set([verse.words[0]?.n ?? 1, ...cuts, last + 1])].sort((a, b) => a - b);
+  const places = bounds
+    .slice(0, -1)
+    .map((from, i) => ({ from, to: bounds[i + 1] - 1 }))
+    .filter((p) => p.from <= p.to);
+  return places.map(({ from, to }) => {
+    const words = picked.map((ms): Omit<Cell, "kind"> => {
+      const base = Array.from({ length: to - from + 1 }, (_, i) => ours.get(from + i) ?? "");
+      if (ms === SWETE) return { words: base, abbreviated: false };
+      const here = notes.filter((n) => n.ms === ms && n.from >= from && n.to <= to);
+      if (!here.length) return { words: full.get(ms) ? base : null, abbreviated: false };
+      // Each of our words with what the witness reads before, for and after it.
+      // ponytail: overlapping readings of one witness apply in note order, the later winning.
+      const slots = base.map((w) => ({ pre: [] as string[], word: [w], post: [] as string[] }));
+      const abbreviated = here.some((n) => n.resolved === null);
+      for (const n of here) {
+        const [a, b] = [n.from - from, n.to - from];
+        if (n.t === "=") continue;
+        if (n.t === "om") {
+          for (let i = a; i <= b; i++) slots[i].word = [];
+          continue;
+        }
+        const add = /^(pr|\+) (.*)$/s.exec(n.t);
+        const read = tokens(n.resolved ?? (add ? add[2] : n.t));
+        if (add?.[1] === "pr") slots[a].pre = read;
+        else if (add) slots[b].post = read;
+        else for (let i = a; i <= b; i++) slots[i].word = i === a ? read : [];
+      }
+      return { words: slots.flatMap((s) => [...s.pre, ...s.word, ...s.post]), abbreviated };
+    });
+    const ref = words[0].words;
+    return {
+      from,
+      to,
+      cells: words.map((c) => ({
+        ...c,
+        kind: ref && c.words ? kindOf(ref, c.words) : null,
+      })),
+    };
+  });
+}

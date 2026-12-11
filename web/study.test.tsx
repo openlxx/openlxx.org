@@ -8,7 +8,8 @@ import { beforeAll, describe, expect, it } from "vitest";
 import { readReading } from "./reading.js";
 import { App } from "./src/App.js";
 import type { StudyChapter, StudyVerse } from "./src/page.js";
-import { typeset, WitnessPanel, WordDetails } from "./src/Study.js";
+import { compare, kindOf, SWETE, witnessesOf } from "./src/compare.js";
+import { CompareWitnesses, typeset, WitnessPanel, WordDetails } from "./src/Study.js";
 import { describeTag, readStudy, verseCoverage } from "./study.js";
 
 const DB = join(import.meta.dirname, "..", "build", "gsb", "gsb.sqlite");
@@ -225,6 +226,78 @@ describe("the study edition from the database", () => {
     );
     expect(none).toContain("No other manuscript survives here: Swete has B alone.");
     expect(none).toContain("<b>A</b>: not covered on this page");
+  });
+
+  it("compares a verse's witnesses side by side, each difference named (#217)", async () => {
+    const { chapters } = await readReading(DB);
+    const [ruth1, gen5] = await readStudy(
+      DB,
+      chapters.filter((c) => c.title === "Ruth 1" || c.title === "Genesis 5")
+    ).then((s) => [s.find((c) => c.title === "Ruth 1")!, s.find((c) => c.title === "Genesis 5")!]);
+    const v1 = ruth1.items[0] as StudyVerse;
+    const show = (v: StudyVerse, picked: string[]) =>
+      compare(v, picked).map((p) =>
+        p.cells.map((c) => `${c.words?.join(" ") ?? "?"}${c.kind ? ` [${c.kind}]` : ""}`)
+      );
+    const places = show(v1, [SWETE, "A"]);
+    expect(places).toContainEqual(["ἐν τῷ κρίνειν", "εν ταις ημεραις ἐν τῷ κρίνειν [addition]"]);
+    expect(places).toContainEqual(["Βαιθλέεμ", "Βηθλεεμ [substitution]"]);
+    // Named against the first column: from A's side, Swete leaves out its words.
+    expect(show(v1, ["A", SWETE])).toContainEqual([
+      "εν ταις ημεραις ἐν τῷ κρίνειν",
+      "ἐν τῷ κρίνειν [omission]",
+    ]);
+    // Genesis 5:3: D and E put the numbers the other way round.
+    expect(show(gen5.items[2] as StudyVerse, [SWETE, "D"])).toContainEqual([
+      "διακόσια καὶ τριάκοντα",
+      "τριακοντα και διακοσια [transposition]",
+    ]);
+    const html = renderToString(<CompareWitnesses verse={v1} />);
+    expect(html).toContain("Swete&#x27;s text");
+    expect(html).toContain('<td class="differs"><span lang="grc">Βηθλεεμ</span>');
+    expect(html).toContain("Holmes–Parsons aren&#x27;t gathered yet.");
+  });
+
+  it("never shows a witness's silence as agreement (#217)", () => {
+    const words = ["ἐν", "ἀρχῇ", "ἐποίησεν", "ὁ", "θεός"].map((word, i) => ({ n: i + 1, word }));
+    const verse = {
+      verse: "1",
+      words,
+      variants: [
+        { from: 2, to: 2, readings: [["om", ["ℵ"]]] },
+        { from: 3, to: 5, readings: [["ο θ̅ς̅ εποιησεν", ["Q*"]]] },
+        { from: 5, to: 5, readings: [["κ̅ς̅", ["Aᵃ"]]] },
+        { from: 1, to: 1, readings: [["εις", ["C"], null]] },
+      ],
+      coverage: { text: "B", collated: ["ℵ", "Q"], lacking: ["A"], unplaced: 2 },
+    } as unknown as StudyVerse;
+    expect(witnessesOf(verse)).toEqual([
+      { ms: "B", full: true },
+      { ms: "ℵ", full: true },
+      { ms: "Q", full: true },
+      { ms: "C", full: false },
+    ]);
+    const places = compare(verse, [SWETE, "ℵ", "Q", "C"]);
+    expect(places.map((p) => [p.from, p.to])).toEqual([
+      [1, 1],
+      [2, 2],
+      [3, 5],
+    ]);
+    const [first, second, third] = places.map((p) => p.cells);
+    // C is cited only at word 1, abbreviated: elsewhere it is unknown, not our text.
+    expect(first[3]).toEqual({ words: ["εις"], kind: "substitution", abbreviated: true });
+    expect(second[1]).toEqual({ words: [], kind: "omission", abbreviated: false });
+    expect(second[3].words).toBeNull();
+    // A nomen sacrum matches its word; a corrector (Aᵃ) is not A's first hand.
+    expect(third[2].kind).toBe("transposition");
+    expect(third[1].kind).toBeNull();
+    const html = renderToString(<CompareWitnesses verse={verse} />);
+    expect(html).toContain("Not in Swete&#x27;s notes");
+    expect(html).toContain("C<!-- --> (noted places only)");
+    expect(html).toContain("2 of Swete&#x27;s notes on this verse aren&#x27;t matched");
+    expect(html).toContain("Not on this page: <!-- -->A");
+    expect(kindOf(["a", "b"], ["a", "c", "b"])).toBe("addition");
+    expect(kindOf(["a", "b"], ["a", "c"])).toBe("substitution");
   });
 
   it("typesets the concordance's reasoning", () => {

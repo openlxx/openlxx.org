@@ -20,6 +20,7 @@ import {
   type Variant,
 } from "./page";
 import { Options } from "./Options";
+import { compare, firstHand, manuscriptOf, SWETE, witnessesOf } from "./compare";
 import { FootnoteList, FootnoteText, MarkedWords, shownNotes } from "./Footnotes";
 import { ChapterHeading, Crumbs, DRAFT_NOTE, names, VerseNumber } from "./Reading";
 
@@ -464,13 +465,6 @@ export function GreekWords({
   );
 }
 
-/** A siglum's manuscript: `Bᵃᵇ` B, `𝐷ˢⁱˡ` D, `87ᵛⁱᵈ` 87 (`manuscript` in src/gsb/swete-apparatus.ts). */
-function manuscriptOf(siglum: string) {
-  const m = /^(?:[0-9]{2,3}|.)/u.exec(siglum)?.[0] ?? "";
-  const cp = m.codePointAt(0) ?? 0;
-  return cp >= 0x1d434 && cp <= 0x1d44d ? String.fromCharCode(65 + cp - 0x1d434) : m;
-}
-
 /** "A, F and ℵ". */
 const listed = (xs: readonly string[]) =>
   xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`;
@@ -551,8 +545,122 @@ export function WitnessPanel({ verse }: { verse: StudyVerse }) {
           <dt>Holmes–Parsons</dt>
           <dd>Not gathered yet.</dd>
         </div>
+        <div>
+          <dt>Compare</dt>
+          <dd>
+            <CompareWitnesses verse={verse} />
+          </dd>
+        </div>
       </dl>
     </details>
+  );
+}
+
+/**
+ * The compare view (#217): pick two or more of a verse's witnesses and see
+ * their words side by side, place by place, each difference from the first
+ * column named. Where Swete's notes don't cover a witness the cell says so.
+ */
+export function CompareWitnesses({ verse }: { verse: StudyVerse }) {
+  const c = verse.coverage!;
+  const witnesses = witnessesOf(verse);
+  const full = new Map(witnesses.map((w) => [w.ms, w.full]));
+  const order = [SWETE, ...witnesses.map((w) => w.ms)];
+  // At first: Swete and each manuscript whose first hand reads otherwise here.
+  const differing = witnesses
+    .map((w) => w.ms)
+    .filter((ms) =>
+      (verse.variants ?? []).some((v) =>
+        v.readings.some(([t, ws]) => t !== "=" && ws.some((s) => firstHand(s, ms)))
+      )
+    );
+  const [picked, setPicked] = useState<readonly string[]>(() => [
+    SWETE,
+    ...(differing.length
+      ? differing
+      : witnesses
+          .map((w) => w.ms)
+          .filter((ms) => ms !== c.text)
+          .slice(0, 1)),
+  ]);
+  const shown = order.filter((id) => picked.includes(id));
+  const places = shown.length > 1 ? compare(verse, shown) : [];
+  const name = (id: string) => (id === SWETE ? "Swete's text" : id);
+  const toggle = (id: string) =>
+    setPicked((p) => (p.includes(id) ? p.filter((x) => x !== id) : [...p, id]));
+  const n = c.unplaced ?? 0;
+  return (
+    <div className="compare">
+      <fieldset>
+        <legend className="visually-hidden">Witnesses to compare</legend>
+        {order.map((id) => (
+          <label key={id}>
+            <input type="checkbox" checked={picked.includes(id)} onChange={() => toggle(id)} />
+            {name(id)}
+            {id === c.text && " (Swete prints it)"}
+            {id !== SWETE && !full.get(id) && " (noted places only)"}
+          </label>
+        ))}
+      </fieldset>
+      {shown.length < 2 ? (
+        <p>Pick two or more to compare.</p>
+      ) : (
+        <>
+          <p>
+            Differences are named against {name(shown[0])}. Swete prints the readings unaccented.
+            Correctors&apos; readings are listed above, not here.
+          </p>
+          <div className="table-scroll">
+            <table>
+              <caption className="visually-hidden">
+                Verse {verse.verse} in {listed(shown.map(name))}
+              </caption>
+              <thead>
+                <tr>
+                  {shown.map((id) => (
+                    <th key={id} scope="col">
+                      {name(id)}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {places.map((p) => (
+                  <tr key={p.from}>
+                    {p.cells.map((cell, i) => (
+                      <td key={shown[i]} className={cell.kind ? "differs" : undefined}>
+                        {cell.words === null ? (
+                          <span className="unknown">Not in Swete&apos;s notes</span>
+                        ) : cell.words.length ? (
+                          <span lang="grc">{cell.words.join(" ")}</span>
+                        ) : (
+                          <span aria-hidden="true">—</span>
+                        )}
+                        {cell.kind && <span className="kind">{cell.kind}</span>}
+                        {cell.abbreviated && (
+                          <span className="kind">abbreviated by Swete, not completed</span>
+                        )}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )}
+      {n > 0 && (
+        <p className="notice">
+          {n === 1
+            ? "One of Swete's notes on this verse isn't matched to its words, so it isn't in this comparison."
+            : `${n} of Swete's notes on this verse aren't matched to its words, so they aren't in this comparison.`}
+        </p>
+      )}
+      <p>
+        {c.lacking.length > 0 && <>Not on this page: {listed(c.lacking)}. </>}
+        Brooke–McLean and Holmes–Parsons aren&apos;t gathered yet.
+      </p>
+    </div>
   );
 }
 
