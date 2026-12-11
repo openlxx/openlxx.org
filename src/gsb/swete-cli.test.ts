@@ -70,11 +70,11 @@ describe("gsb-swete merge on data/", () => {
     { timeout: MERGE_TIMEOUT },
     () => {
       const outputs = readdirSync(SWETE).filter(generated).sort();
-      expect(outputs.length).toBe(54);
+      expect(outputs.length).toBe(55);
       for (const f of outputs) rmSync(join(root, SWETE, f));
       const r = inCopy(() => swete(["merge"]));
       expect([r.code, r.stderr]).toEqual([0, ""]);
-      expect(r.stdout.split("\n").filter((l) => l.startsWith("wrote ")).length).toBe(54);
+      expect(r.stdout.split("\n").filter((l) => l.startsWith("wrote ")).length).toBe(55);
       for (const f of outputs) {
         expect(readFileSync(join(root, SWETE, f)).equals(readFileSync(join(SWETE, f))), f).toBe(
           true
@@ -318,7 +318,7 @@ describe("gsb-swete apparatus on data/", () => {
     expect(r.stdout).toMatch(/^ruth +570-576 +7 +0 +0 +0 +0$/m);
     // Every leaf is done now (#218), so no batch is left to cut.
     expect(r.stdout).toMatch(/^obad +69-71 +3 +0 +0 +0 +0$/m);
-    expect(r.stdout).toMatch(/^total +2261 leaves: 2261 done, 0 wip, 0 FAIL, 0 missing/m);
+    expect(r.stdout).toMatch(/^total +2295 leaves: 2295 done, 0 wip, 0 FAIL, 0 missing/m);
     expect(r.stdout).not.toMatch(/^[0-9]{3} {2}/m);
     expect(swete(["apparatus", "batches", "0"]).code).toBe(1);
   }, 60_000);
