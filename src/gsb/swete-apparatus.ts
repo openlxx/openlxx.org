@@ -382,7 +382,7 @@ const witnessAt = (toks: readonly string[], i: number, sg: Sigla) =>
   !(/^\S$/u.test(toks[i]) && toks[i + 1] === "vestigia") &&
   !(
     /^[0-9]+$/.test(toks[i]) &&
-    (/^(?:lit|vel|circ)/.test(toks[i + 1] ?? "") || toks[i - 1] === "vel" || verseAt(toks, i))
+    (/^(?:lit|vel|circ|fere)/.test(toks[i + 1] ?? "") || toks[i - 1] === "vel" || verseAt(toks, i))
   ) &&
   !placeAt(toks, i);
 
@@ -964,7 +964,9 @@ function readings(
       const adscr = c?.marks.find((m) => ADSCR.test(m));
       if (!goOn && adscr !== undefined && NUMERAL.test(t)) r.marks.push(adscr);
     } else {
-      naming = NAMING.has(t) || (t === "et" && namedBy === "inter" && wasNaming);
+      // (`inter lineas`, written between the lines, Sir 30:14: not a place)
+      const between = t === "inter" && toks[i + 1] === "lineas";
+      naming = (NAMING.has(t) && !between) || (t === "et" && namedBy === "inter" && wasNaming);
       if (NAMING.has(t)) namedBy = t;
       // `τυφλος η χωλος BᵃF non inst η χ. Bᵇ` (lev 21:18): Latin after a
       // reading's witnesses, before words with a witness of their own, is
@@ -1006,6 +1008,19 @@ function readings(
       out[k - 1].words.length === 0
     ) {
       out[k - 1].marks.push([r.op, ...r.words, ...r.marks].filter((x) => x !== "").join(" "));
+      out.splice(k, 1);
+    }
+  // (Sir 30:14 `inter lineas pr tit ... Bᵃ?ᵇ`) `inter lineas` alone before a
+  // reading says where that reading is written: its marks
+  for (const [k, r] of [...out.entries()].reverse())
+    if (
+      k + 1 < out.length &&
+      r.witnesses.length === 0 &&
+      r.words.length === 0 &&
+      r.op === "" &&
+      r.marks.join(" ") === "inter lineas"
+    ) {
+      out[k + 1].marks.unshift(...r.marks);
       out.splice(k, 1);
     }
   const done = tail as { to: Open; marks: string[] } | null;

@@ -570,6 +570,49 @@ leaf numbers here; the images and OCR layers stay out of the repo
   `lxx-` ones only). Witness marks `§`/`¶` printed in the text are kept,
   on title lines too (`{T}§Προσευχὴ Ἰωνᾶ.`). There are no parenthesized
   numbers. The subscription is in the apparatus only.
+- **Sirach** is two books. *The prologue* (`sir-prol`, leaf v2 664, p. 644)
+  is prose whose margin numbers (1, 5, 10, 15, 20) count printed lines, and
+  the apparatus cites it by line; so it is chapter 1 with **one verse per
+  printed line**, 1:1-22, the numbers ours but for those five (a comment
+  says so). A word hyphenated across a line break belongs to the line it
+  starts on: the next line's marker follows its second half (`νασθαι
+  {5}τοὺς`). The title and the heading πρόλογος are not text (the
+  inscription is in the apparatus). English Bibles print the prologue
+  unnumbered, so `english.tsv` gives it no English reference. *Sirach*
+  (`sir`, leaves v2 665-774, pp. 645-754) is set wholly as verse lines with
+  the Psalms depth markers, like Wisdom (`{S}`, `{S1}`, `{S2}`; no `{T}`,
+  no `{P}`); it opens in unaccented capitals (`ΠΑΣΑ`). A verse marker goes
+  where the superscript stands, even mid-line (1:9 `Κύριος {9}αὐτὸς`).
+  **Numbering:** Swete's own numbers are the verse numbers and already
+  follow the modern English division. The second numbering he prints in
+  parentheses beside most verses, in the margin and in the text (`(16) 14`,
+  `24 (27)`, `⁽¹⁰⁾καὶ`), with a parenthesized Roman numeral in chapters
+  30-36 (`XXXIV (XXXI)`), is the Vulgate's: kept as `# margin:` /
+  `# in-text:` comments only, as in Wisdom. Misprinted or doubled ones
+  (14:18's `(12)`, 12:7's second `(5)`, 39:17's `(26)`) and a margin dash
+  (`17 —` at 20:17, `— 10` at 7:10) stay in those comments as printed.
+  Codex B lacks, and Swete does not number, 1:5, 1:7, 1:21, 3:19, 3:25,
+  10:21, 11:15-16, 13:14, 16:15-16, 17:5, 17:16, 17:18, 17:21, 18:3,
+  19:18-19, 19:21, 20:3, 22:9-10, 24:18, 24:24, 25:12 and 26:19-27 (`{n!}`
+  after each gap). He prints 17:10 before 17:9 (`{10!}`, `{9!}`, `{11!}`)
+  and 7:16-17 twice (`(17) 16`, `(19) 17`, then `(18) 16`, `(19) 17`):
+  `{16}{=7:16a}` ... `{16!!}{=7:16b}`, letters ours. **Chapters 30-36 are
+  printed in the Greek order** under Swete's own numbers: 30:1-24, 33:13b,
+  34, 35, 36:1-16a, 30:25-40, 31, 32, 33:1-13a, 36:16b-31. The chapters out
+  of sequence are `{C33!}`, `{C30!}` and `{C36!}` (`status` checks the
+  mark), and his own half verses `13ᵇ`, `16ᵃ`, `13ᵃ`, `16ᵇ` become common
+  half verses so each stands once: `{C33!}{13!}{=33:13b}`, `{16}{=36:16a}`,
+  `{13!!}{=33:13a}`, `{C36!}{16!!}{=36:16b}`. The table keeps the printed
+  order, as Jeremiah's does. **Headings** printed in the text (B's section
+  titles: `Ἐγκράτεια ψυχῆς.` 18:30, `Λόγοι παραβολῶν.` 20:27, `Παιδεία
+  στόματος.` 23:7, `Αἴνεσις σοφίας.` 24:1, `Περὶ τέκνων.` 30:1, `Περὶ
+  βρωμάτων.` 30:16, `Πατέρων ὕμνος.` 44:1, `Προσευχὴ Ἰησοῦ υἱοῦ Σειράχ.`
+  51:1) are text, by Isaiah's and Jeremiah's rule: the superscript stands
+  on the next line, and the markers go on the heading line, with a `#`
+  comment and a flag row. Two unnumbered lines before `XXXIX 1` (Πλὴν τοῦ
+  ἐπιδόντος ...) run on with 38:34, as printed. Witness marks `¶`/`§` in
+  the text are kept; the subscription is in the apparatus only; the heavy
+  ink and pencil notes are not text. 1,372 rows, 1:1 to 51:30.
 - **Editorial marks** in the text, such as Swete's asterisk at Gen 37:1 tied to
   a note, are apparatus and are left out.
 - **Daniel** is printed twice: the Old Greek (Chigi MS 87, `ΔΑΝΙΗΛ ΚΑΤΑ ΤΟΥΣ Ο'`)
@@ -694,6 +737,7 @@ per line (`#` lines below the header are comments). Markers:
 | `{=2:25}` | the common reference from here until Swete's next `{n}` (his parenthesized number, in the margin or the text); may go backwards, but each common verse is given once per book |
 | `{=31:48a}` | the same for a half verse (Swete's `(48 a)`, or our letters where he prints a number twice) |
 | `{=40:30-31}` `{=36:34,36}` | one Swete verse for several common verses, as printed (`(30, 31)` with consecutive numbers is a range); the first may be a half verse, `(17 b-19)` = `{=9:17b-19}` (3 Kgdms 10:23) |
+| `{C33!}` | Swete's chapter as printed, out of sequence (Sirach 30-36 in the Greek order: `{C33!}`, `{C30!}`, `{C36!}`); a chapter may be visited twice, each Swete verse still once per chapter except as `{n!!}` |
 | `{52!}` | Swete's verse 52 as printed, out of sequence: his own numbering skips (Gen 31:52) or prints a number early or late (Num 6: 23, `{27!}`, `{24!}`, 25, 26; Num 10: 33, `{35!}`, 36, `{34!}`) or opens a chapter on a later number (1 Kgdms 18: `{C18}{6!}`); each Swete number still occurs once per chapter, except as `{n!!}`. An unmarked break in sequence fails |
 | `{31!!}` | Swete's own number printed a second time in the chapter (2 Kgdms 23: 29, 31, ... 39, `{30!}`, `{31!!}`); it must have occurred before; both places of the common verse take our letters (`{=23:31a}`, `{=23:31b}`) |
 | `{42a}` | Swete's own lettered verse as printed (superscript `42a`, margin `42 a` without parentheses: Josh 21:42a-d, 24:33a-b): an extra Greek verse after his 42, not a half of it; only after `{42}` or another letter of 42; table verse `42a` |

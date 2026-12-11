@@ -1786,6 +1786,10 @@ describe("what wave 7 found (#218, tooling round 8)", () => {
     expect(k("1:1 και] κα A (Σ A¹)")).toEqual(["1 A¹ remark ok"]);
     expect(k("1:1 και] κα A ο 2° A¹")).toEqual(["1 A¹ remark ok"]);
     expect(k("1:1 και] κα ℵ (seq ras 6 fere litt in ℵ)")).toEqual(["1 ℵ remark ok"]);
+    // `inter lineas`, written between the lines, marks the reading after it (Sir 30:14)
+    expect(kinds("καὶ", "1:1 {καὶ} inter lineas pr tit περι B")).toEqual(["1 B addition ok"]);
+    // a count of two digits before `fere litt` is a count, not a siglum (Sir 18:22)
+    expect(k("1:1 και] κα ℵ (seq ras 16 fere litt in ℵ)")).toEqual(["1 ℵ remark ok"]);
     expect(kinds("καὶ", "1:1 και] post τους ins υ A*")).toEqual(["1 A* remark ok"]);
     expect(kinds("καὶ", "1:1 και] pr ras 1 lit A")).toEqual(["1 A remark ok"]);
     expect(kinds("καὶ", "1:1 και] pro ζ 2° al lit coep B*")).toEqual(["1 B* remark ok"]);

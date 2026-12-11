@@ -1,0 +1,109 @@
+book	ref	leaf	line	note	lemma	common	words	matched	witness	kind	op	reading	marks	status
+sir-prol	inscr	664	1	1					B	substitution		προλογος		title
+sir-prol	inscr	664	1	1					A	substitution		προλογος		title
+sir-prol	inscr	664	1	1					C	substitution		πρ. Σιραχ		title
+sir-prol	inscr	664	1	1					ℵ	remark			deest in	title
+sir-prol	1:2	664	2	1	{ἠκολουθηκότων}	1:2	6	ἠκολουθηκότων	C	substitution		ακολουθηκοτων		ok
+sir-prol	1:2	664	2	2	δεδομενων	1:2	7	δεδομένων,	ℵ	substitution		δεομενων		ok
+sir-prol	1:3	664	3	1	{παιδείας}	1:3	4	παιδείας	ℵ	substitution		παιδιας		ok
+sir-prol	1:3	664	3	1	{παιδείας}	1:3	4	παιδείας	A	substitution		παιδιας		ok
+sir-prol	1:3	664	3	1	{παιδείας}	1:3	4	παιδείας	C	substitution		παιδιας		ok
+sir-prol	1:4	664	4	1	{γίνεσθαι}	1:4	5	γίνεσθαι,	ℵ	substitution		γενεσθαι		ok
+sir-prol	1:4	664	4	1	{γίνεσθαι}	1:4	5	γίνεσθαι,	C	substitution		γενεσθαι		ok
+sir-prol	1:5	664	5	1	και 1°	1:5	5	καὶ	ℵ	omission	om	και	1°	ok
+sir-prol	1:6	664	6	1	{πλεῖον}	1:6	6	πλεῖον	ℵ	substitution		πλεον		ok
+sir-prol	1:6	664	6	2	του νομου	1:6	12-13	τοῦ νόμου	A	omission	om	του		ok
+sir-prol	1:7	664	7	1	αλλων	1:7	4	ἄλλων	ℵ	addition	+	των δεοντων		ok
+sir-prol	1:7	664	7	2	{ἱκανὴν ἕξιν}				ℵ*	substitution		ικανον εστιν		unmatched
+sir-prol	1:7	664	7	2	{ἱκανὴν ἕξιν}				ℵᶜ·ᵃ	agrees		ικανην εξιν		unmatched
+sir-prol	1:8	664	8	1	{περιποιησάμενος}	1:8	2	περιποιησάμενος,	ℵ	substitution		περιποιησαμενον		ok
+sir-prol	1:8	664	8	2	{προήχθη}	1:8	3	προήχθη	ℵ*	substitution		περιοσηχθην		ok
+sir-prol	1:8	664	8	2	{προήχθη}	1:8	3	προήχθη	ℵ?	agrees		προηχθη		ok
+sir-prol	1:8	664	8	3	{συγγράψαι}	1:8	6	συγγράψαι	ℵ	substitution		συνγραψαι		ok
+sir-prol	1:8	664	8	3	{συγγράψαι}	1:8	6	συγγράψαι	A	substitution		συνγραψαι		ok
+sir-prol	1:8	664	8	3	{συγγράψαι}	1:8	6	συγγράψαι	C	substitution		συνγραψαι		ok
+sir-prol	1:8	664	8	4	τι	1:8	7	τι	ℵ	omission	om	τι		ok
+sir-prol	1:8	664	8	5	των	1:8	8	τῶν	ℵ	addition	pr	περι		ok
+sir-prol	1:8	664	8	6	{παιδείαν}	1:8	10	παιδείαν	ℵ	substitution		παιδιαν		ok
+sir-prol	1:8	664	8	6	{παιδείαν}	1:8	10	παιδείαν	A	substitution		παιδιαν		ok
+sir-prol	1:8	664	8	6	{παιδείαν}	1:8	10	παιδείαν	C	substitution		παιδιαν		ok
+sir-prol	1:9	664	9	1	τουτων	1:9	7	τούτων	ℵ*	addition	pr	οι		ok
+sir-prol	1:9	664	9	1	τουτων	1:9	7	τούτων	ℵᶜ·ᵃ	omission	om	οι		ok
+sir-prol	1:9	664	9	2	ενοχοι	1:9	8	ἔνοχοι	ℵᶜ·ᵃ	substitution		ενηχοι		ok
+sir-prol	1:9	664	9	2	ενοχοι	1:9	8	ἔνοχοι	A	substitution		ενηχοι		ok
+sir-prol	1:10	664	10	1	επιπροσθωσιν	1:10	2	ἐπιπροσθῶσιν	ℵ	substitution		ετι προσθησουσιν		ok
+sir-prol	1:10	664	10	2	{ἐννόμου}	1:10	5	ἐννόμου	ℵ*	substitution		εκ νομου		ok
+sir-prol	1:10	664	10	2	{ἐννόμου}	1:10	5	ἐννόμου	ℵᶜ·ᵃ	agrees		εννομου		ok
+sir-prol	1:10-12	664	11	1					C	remark		βιωσεως ... των κατα τ[ην]	perier in	verse
+sir-prol	1:10	664	12	1	{παρακέκλησθε}	1:10	7	παρακέκλησθε	ℵ	substitution		παρακεκλησθαι		ok
+sir-prol	1:10	664	12	1	{παρακέκλησθε}	1:10	7	παρακέκλησθε	A	substitution		παρακεκλησθαι		ok
+sir-prol	1:11	664	13	1	{ποιεῖσθαι}	1:11	5	ποιεῖσθαι,	B	substitution		ποιεισθε		ok
+sir-prol	1:11	664	13	2	{συγγνώμην}	1:11	7	συγγνώμην	ℵ	substitution		συνγνωμην		ok
+sir-prol	1:11	664	13	2	{συγγνώμην}	1:11	7	συγγνώμην	A	substitution		συνγνωμην		ok
+sir-prol	1:12	664	14	1	αν	1:12	1	ἂν	ℵ	substitution		εαν		ok
+sir-prol	1:12	664	14	2	{ἑρμηνείαν}	1:12	6	ἑρμηνείαν	B*	substitution		ερμηνιαν		ok
+sir-prol	1:12	664	14	2	{ἑρμηνείαν}	1:12	6	ἑρμηνείαν	A	substitution		ερμηνιαν		ok
+sir-prol	1:12	664	14	2	{ἑρμηνείαν}	1:12	6	ἑρμηνείαν	Bᵃᵇ	agrees		ερμηνειαν		ok
+sir-prol	1:12	664	14	2	{ἑρμηνείαν}	1:12	6	ἑρμηνείαν	ℵ	agrees		ερμηνειαν		ok
+sir-prol	1:12	664	14	2	{ἑρμηνείαν}	1:12	6	ἑρμηνείαν	C	substitution		ηρμενειαν		ok
+sir-prol	1:12	664	14	3	{τισὶν}	1:12	8	τισὶν	ℵᶜ·ᵃ	agrees		τισιν		ok
+sir-prol	1:12	664	14	4	αδυναμειν	1:12	11	ἀδυναμεῖν·	B*	omission	om	αδυναμειν		ok
+sir-prol	1:12	664	14	4	αδυναμειν	1:12	11	ἀδυναμεῖν·	ℵ*	omission	om	αδυναμειν		ok
+sir-prol	1:12	664	14	4	αδυναμειν	1:12	11	ἀδυναμεῖν·	Bᵃᵇ ᵐᵍ	addition		αδυναμει̅ -μιν	hab	ok
+sir-prol	1:12	664	14	4	αδυναμειν	1:12	11	ἀδυναμεῖν·	ℵᶜ·ᵃ	addition		αδυναμει̅ -μιν	hab	ok
+sir-prol	1:12	664	14	4	αδυναμειν	1:12	11	ἀδυναμεῖν·	A	addition		αδυναμει̅ -μιν	hab	ok
+sir-prol	1:12	664	14	4	αδυναμειν	1:12	11	ἀδυναμεῖν·	C	addition		αδυναμει̅ -μιν	hab	ok
+sir-prol	1:14	664	15	1	ταυτα αλλα	1:14	8-9	ταῦτα, ἀλλὰ	Aᵃ	agrees		τα α	sup ras	ok
+sir-prol	1:15	664	16	1	{αἱ προφητεῖαι}	1:15	2-3	αἱ προφητεῖαι	ℵ	substitution		αι προφητιαι		ok
+sir-prol	1:15	664	16	1	{αἱ προφητεῖαι}	1:15	2-3	αἱ προφητεῖαι	A	substitution		αι προφητιαι		ok
+sir-prol	1:15	664	16	1	{αἱ προφητεῖαι}	1:15	2-3	αἱ προφητεῖαι	C	substitution		οι προφηται		ok
+sir-prol	1:16	664	17	1	εν 1°	1:16	1	ἐν	ℵ	omission	om	εν	1°	ok
+sir-prol	1:16	664	17	2	γαρ	1:16	5	γὰρ	ℵ*	substitution		δε		ok
+sir-prol	1:16	664	17	2	γαρ	1:16	5	γὰρ	ℵᶜ·ᵃ	agrees		γαρ		ok
+sir-prol	1:17	664	18	1	παραγενηθεις	1:17	3	παραγενηθεὶς	ℵ*	substitution		αναγεννηθεις		ok
+sir-prol	1:17	664	18	1	παραγενηθεις	1:17	3	παραγενηθεὶς	ℵᶜ·ᵃ	agrees		παραγενηθ.		ok
+sir-prol	1:17	664	18	2	εις	1:17	4	εἰς	ℵ*	substitution		κατ		ok
+sir-prol	1:17	664	18	2	εις	1:17	4	εἰς	ℵᶜ·ᵃ	agrees		εις		ok
+sir-prol	1:17	664	18	3	{συνχρονίσας}	1:17	7	συνχρονίσας,	Bᵇ	substitution		συγχρονισας		ok
+sir-prol	1:17	664	18	3	{συνχρονίσας}	1:17	7	συνχρονίσας,	C	remark			?	ok
+sir-prol	1:17	664	18	3	{συνχρονίσας}	1:17	7	συνχρονίσας,	A	substitution		συγχρονησας		ok
+sir-prol	1:18	664	19	1	{παιδείας}	1:18	2	παιδείας	ℵ	substitution		παιδιας		ok
+sir-prol	1:18	664	19	1	{παιδείας}	1:18	2	παιδείας	A	substitution		παιδιας		ok
+sir-prol	1:18	664	19	1	{παιδείας}	1:18	2	παιδείας	C	substitution		παιδιας		ok
+sir-prol	1:18	664	19	1	{παιδείας}	1:18	2	παιδείας	A	transposition			post π. distinx	ok
+sir-prol	1:18	664	19	2	αναγκαιοτατον	1:18	4	ἀναγκαιότατον	ℵ	addition	+	ουν		ok
+sir-prol	1:18	664	19	2	αναγκαιοτατον	1:18	4	ἀναγκαιότατον	C	addition	+	ουν		ok
+sir-prol	1:18	664	19	3	εθεμην	1:18	5	ἐθέμην	ℵ*	substitution		προεθμην		ok
+sir-prol	1:18	664	19	3	εθεμην	1:18	5	ἐθέμην	ℵᶜ·ᵃ	agrees		εθ.		ok
+sir-prol	1:18	664	19	4	αυτος	1:18	6	αὐτὸς	ℵ*	substitution		και αυτ. εγω		ok
+sir-prol	1:18	664	19	4	αυτος	1:18	6	αὐτὸς	ℵᶜ·ᵃ	substitution		και αυτος		ok
+sir-prol	1:18	664	19	4	αυτος	1:18	6	αὐτὸς	A	substitution		και αυτος		ok
+sir-prol	1:18	664	19	4	αυτος	1:18	6	αὐτὸς	C	substitution		και αυτος		ok
+sir-prol	1:18	664	19	5	προσενεγκασθαι (προεν. ℵ*) τινα				ℵ*	omission	om	τινα		unmatched
+sir-prol	1:18	664	19	5	προσενεγκασθαι (προεν. ℵ*) τινα				ℵᶜ·ᵃ	agrees			hab	unmatched
+sir-prol	1:18	664	19	5	προσενεγκασθαι (προεν. ℵ*) τινα				A	transposition		τινα προσενεγκ.		unmatched
+sir-prol	1:18	664	19	5	προσενεγκασθαι (προεν. ℵ*) τινα				Cᵛⁱᵈ	transposition		τινα προσενεγκ.		unmatched
+sir-prol	1:18	664	19	5	προσενεγκασθαι (προεν. ℵ*) τινα				ℵ*	substitution		προεν.		unmatched
+sir-prol	1:19	664	20	1	τηνδε	1:19	7	τήνδε	A	omission	om	τηνδε		ok
+sir-prol	1:20	664	21	1	γαρ	1:20	1	γὰρ	A	omission	om	γαρ		ok
+sir-prol	1:20	664	21	2	και	1:20	3	καὶ	C	omission	om	και		ok
+sir-prol	1:21	664	22	1	προς	1:21	1	πρὸς	ℵᶜ·ᵃ	substitution		εις		ok
+sir-prol	1:21	664	22	2	αγοντα	1:21	5	ἄγοντα	ℵ*	substitution		αγαγοντας		ok
+sir-prol	1:21	664	22	2	αγοντα	1:21	5	ἄγοντα	ℵᶜ·ᵃ	substitution		αγαγοντα		ok
+sir-prol	1:21	664	22	2	αγοντα	1:21	5	ἄγοντα	A	substitution		αγαγοντα		ok
+sir-prol	1:21	664	22	2	αγοντα	1:21	5	ἄγοντα	C	substitution		αγαγοντα		ok
+sir-prol	1:21	664	22	3	{τὸ βιβλίον}	1:21	6-7	τὸ βιβλίον	B*	substitution		τον βιβλιον		ok
+sir-prol	1:21	664	22	3	{τὸ βιβλίον}	1:21	6-7	τὸ βιβλίον	Bᵃᵇ	agrees		το β.		ok
+sir-prol	1:22	664	23	1	προκατασκευαζομενους	1:22	3	προκατασκευαζομένους	B	agrees				ok
+sir-prol	1:22	664	23	1	προκατασκευαζομενους	1:22	3	προκατασκευαζομένους	ℵᶜ·ᵃ	agrees				ok
+sir-prol	1:22	664	23	1	προκατασκευαζομενους	1:22	3	προκατασκευαζομένους	A	agrees				ok
+sir-prol	1:22	664	23	1	προκατασκευαζομενους	1:22	3	προκατασκευαζομένους	C*	agrees				ok
+sir-prol	1:22	664	23	1	προκατασκευαζομενους	1:22	3	προκατασκευαζομένους	ℵ*	substitution		προκατασκευαζοντας		ok
+sir-prol	1:22	664	23	1	προκατασκευαζομενους	1:22	3	προκατασκευαζομένους	Cᵃ ᵛⁱᵈ	substitution		προκατασκευαζομενοις		ok
+sir-prol	1:22	664	23	2	εν νομω	1:22	6-7	ἐν νόμῳ	A	substitution		εννομως		ok
+sir-prol	1:22	664	23	2	εν νομω	1:22	6-7	ἐν νόμῳ	C*	substitution		εννομως		ok
+sir-prol	1:22	664	23	2	εν νομω	1:22	6-7	ἐν νόμῳ	Cᵃ ⁽ᵛⁱᵈ⁾	agrees		εν νομω		ok
+sir-prol	subscr	664	24	1					B	substitution		προλογος		title
+sir-prol	subscr	664	24	1					ℵ	remark			deest in	title
+sir-prol	subscr	664	24	1					A	remark			deest in	title
+sir-prol	subscr	664	24	1					C	remark			deest in	title

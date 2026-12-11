@@ -259,6 +259,14 @@ describe("verse numbering the Septuagint way", () => {
     expect(m("{C17}{1}α. {C18}{6!}β. {7}γ.")).toEqual([]);
     expect(m("{C17}{1}α. {C18}{6}β.")).toEqual([[40, 1, "fail"]]);
     expect(m("{C17}{1}α. {C18}{1!}β.")).toEqual([[40, 1, "fail"]]);
+    // Sirach 30-36 in the Greek order: Swete's own chapters out of sequence.
+    expect(
+      m("{C30}{1}α. {C33!}{13!}{=33:13b}β. {C34}{1}γ. {C30!}{25!}δ. {C33!}{13!!}{=33:13a}ε.")
+    ).toEqual([]);
+    expect(m("{C30}{1}α. {C33}{13!}β.")).toEqual([[40, 1, "fail"]]);
+    expect(m("{C33}{1}α. {C36!}{16!!}{=36:16b}β.")).toEqual([]);
+    expect(m("{C35}{1}α. {C36}{16!!}β.")).toEqual([[40, 1, "fail"]]);
+    expect(m("{C30}{1}α. {C31!}{1}β.")).toEqual([[40, 1, "fail"]]);
     expect(
       bookProblems(
         [
