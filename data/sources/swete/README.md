@@ -16,7 +16,7 @@ are done. The procedure is `.claude/skills/gsb-transcribe/SKILL.md`.
 | `leaves.tsv` | Each book's volume, scan and leaf range (`step` 2 for Daniel's facing texts). |
 | `NN-<id>.tsv` | One row per verse (`chapter<TAB>verse<TAB>text`) in the **common** numbering (English chapter division), in Swete's printed order, generated. `verse` is a number, a half verse (`48a`), or several common verses Swete prints as one (`4-5`, `34,36b`). |
 | `versification.tsv` | Our own map (CC0) from the Hebrew chapter division Swete's parenthesized numbers follow to the English one, applied by `merge`: `book`, `from` and `to` (a Hebrew `c:v` range within one chapter), `english` (the English `c:v` of `from`). Only the known chapter-boundary differences of the books we have. A lettered section's range with a lettered `english` (`esth A:1 A:17 1:1a`) becomes our lettered verses after that verse: 1:1a ... 1:1z, then 1:1aa, 1:1bb ... |
-| `english.tsv` | Our own map (CC0) from Swete's own numbers (`verses.swete_ref`) to the traditional English Bible chapter and verse, for the books whose refs are not the English numbering, read by `make gsb/db` into `verses.english_ref`: `book`, `from` and `to` (Swete's `c:v`, or a lettered section's `A:1`), `english` (`<slug>.<chapter>.<verse>` of `from`, the slug as `books.slug`, so `nehemiah.1.1`; chapter and verse shift alike through the range) or empty where English Bibles have no such verse. A verse outside every range has its own ref's numbers. Psalms: LXX 9 = Heb 9-10, 10-112 = 11-113, 113 = 114-115, 114-115 = 116, 116-145 = 117-146, 146-147 = 147, 151 none; a title Swete numbers as its own verse (`{T}` lines alone in his verse 1, or 1-2 in Ps 50, 51, 53, 59) has none, so his verse n is English n-1 (n-2) there. 2 Esdras 1-10 = Ezra, 11-23 = Nehemiah 1-13. Esther's additions and Daniel 3:24-97 as below. |
+| `english.tsv` | Our own map (CC0) from Swete's own numbers (`verses.swete_ref`) to the traditional English Bible chapter and verse, for the books whose refs are not the English numbering, read by `make gsb/db` into `verses.english_ref`: `book`, `from` and `to` (Swete's `c:v`, or a lettered section's `A:1`), `english` (`<slug>.<chapter>.<verse>` of `from`, the slug as `books.slug`, so `nehemiah.1.1`; chapter and verse shift alike through the range) or empty where English Bibles have no such verse. A verse outside every range has its own ref's numbers. Psalms: LXX 9 = Heb 9-10, 10-112 = 11-113, 113 = 114-115, 114-115 = 116, 116-145 = 117-146, 146-147 = 147, 151 none; a title Swete numbers as its own verse (`{T}` lines alone in his verse 1, or 1-2 in Ps 50, 51, 53, 59) has none, so his verse n is English n-1 (n-2) there. 2 Esdras 1-10 = Ezra, 11-23 = Nehemiah 1-13. The Epistle of Jeremiah 1-72 = English Baruch 6:2-73 (`bar.6.2`). Esther's additions and Daniel 3:24-97 as below. |
 | `decisions.tsv` | All decision logs, generated: every token where the readings disagreed or a mandatory check applied, the readings, what was chosen and why. |
 | `provenance.tsv` | Per book and Swete chapter: scan, leaves, printed pages, dates, method versions; generated. |
 
@@ -406,6 +406,24 @@ leaf numbers here; the images and OCR layers stay out of the repo
   chapter 3 has 62 rows against the English 66. Hebrew = English, so there
   are no `versification.tsv` rows; the preface has no English counterpart
   and stands in 1:1.
+- **Baruch** (leaves v3 375-383, pp. 351-359) is set as prose: `{P}` at
+  indented paragraph starts only (no verse lines). Each chapter is `{Cn}{1}`
+  (`{P}{C3}{1}` where the chapter starts a paragraph); the book opens in
+  unaccented capitals (`ΚΑΙ οὗτοι`). The witness marks printed in the text
+  are kept: `§` at 1:13 and 3:12, `¶` at 2:3 and 4:8; the `§Γ` / `¶Γ` in
+  the margin are not text. There are no parenthesized numbers and no gaps:
+  Swete's numbers are the English ones (chapters of 22, 35, 38, 37 and 9
+  verses, 1:1 to 5:9). The subscription is in the apparatus only.
+- **The Epistle of Jeremiah** (leaves v3 403-408, pp. 379-384) is one
+  chapter, `{C1}`, set as prose with `{P}` at indented paragraph starts.
+  The unnumbered superscription (`ΑΝΤΙΓΡΑΦΟΝ ἐπιστολῆς ...`, full-size type,
+  the first word in capitals) is text, written as `{T}` title lines after
+  `{C1}`; Swete's first number after it is 1, beside Διὰ τὰς ἁμαρτίας, so
+  it runs on into verse 1 (one row, as the Lamentations preface and Ps 14).
+  The margin's `Bar. vi. (Lat.)` is not text. Swete's 1-72 are English
+  Baruch 6:2-73, in `english.tsv` (`epjer 1:1 1:72 bar.6.2`); English 6:1,
+  the superscription, has no anchor of its own, as a psalm title that runs
+  on. The witness marks `§` (v. 7) and `¶` (v. 24) are kept. 72 rows.
 - **Ezekiel** (leaves v3 409-521) is set as prose (`{P}` at indented
   paragraph starts; no verse lines, the laments included). Parenthesized
   numbers are `{=c:v}` markers with a `# margin:` / `# in-text:` comment,
@@ -495,6 +513,28 @@ leaf numbers here; the images and OCR layers stay out of the repo
   27, 27, 21, 45, 13): 21, 49, 30 (+ A 67), 31, 22, 27, 28, 27, 27, 21, 45,
   13. The pilot's leaves
   526-527 held only their first two lines; they were redone (2:1-10).
+- **Susanna and Bel** (Old Greek, leaves v3 600-608 and 610-616, every
+  second leaf; Theodotion on the facing odd leaves is not transcribed) are
+  each one chapter, `{C1}`, of prose with `{P}`, as Daniel. The Old Greek lacks
+  verses here and there and Swete skips the numbers: every number that does
+  not follow by one is `{n!}`, with a `#` comment line saying which numbers
+  are not printed (Susanna 11, 15-18, 20-21, 24-27, 42-43, 46-47, 49-50;
+  Bel 12-13, 25, 29). Where Swete prints one superscript for a range
+  (Susanna `44-45`, `60-62`; Bel `15-17`, `31-32`, in the margin and the
+  text), the verse carries his **last** number with the range as the
+  common verse, `{45!}{=1:44-45}`, `{62!}{=1:60-62}`, `{17!}{=1:15-17}`,
+  `{32!}{=1:31-32}` (one row; every verse in it counts as given), so the
+  next number runs on from it and Susanna's lettered 62a-b follow his 62
+  (Josh 12:21-22 had used the first number, `{21}{=12:21-22}`). Susanna's
+  own lettered verses 35a, 51a, 62a and 62b are `{35a}` etc. Susanna opens
+  in unaccented capitals (`ΚΑΙ ἦν`). Bel's centered superscription (`Ἐκ
+  προφητείας Ἁμβακοὺμ ...`) is a `{T}` line and its own verse 1, because
+  Swete's numbers there start at 2 (as Ps 3); the Epistle of Jeremiah's
+  superscription runs on into its verse 1 because his numbers there start
+  at 1. Both follow the print. Neither book needs `english.tsv` rows: the
+  numbers are the English ones where the verse exists (English Bel 1 is
+  Theodotion's opening verse; here verse 1 is the Old Greek's
+  superscription).
 
 ### The owner's rulings on the transcription calls (#68)
 
