@@ -131,7 +131,7 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     const r = await bmCli(["rows", "nosuch"]);
     expect([r.code, r.stderr]).toEqual([
       2,
-      "unknown book 'nosuch': use its id in data/books.tsv (ruth, 1kgdms)\n",
+      "unknown book 'nosuch': use its id in data/books.tsv (ruth, 1kgdms, 3kgdms)\n",
     ]);
   });
 });

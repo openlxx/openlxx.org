@@ -99,7 +99,7 @@ export async function bmCli(args: readonly string[]): Promise<BmResult> {
     if (stem === undefined)
       return {
         ...r,
-        stderr: `unknown book '${book}': use its id in data/books.tsv (ruth, 1kgdms)\n`,
+        stderr: `unknown book '${book}': use its id in data/books.tsv (ruth, 1kgdms, 3kgdms)\n`,
         code: 2,
       };
     const leaves = readBmLeaves(book);

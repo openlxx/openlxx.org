@@ -69,7 +69,7 @@ const isSigla = (t: string, last = false): boolean =>
   ALL.has(t) || ((last || !LATIN.has(t)) && SIGLA_RX.test(t) && ordered(t));
 
 /**
- * Whether the run T is in the edition's order: uncials, then the minuscules
+ * Whether the run T's minuscules are in the edition's order:
  * a-z and a₂-z₂ (b, b′ and 𝑏 together, i and 𝑖), never backwards; a Latin word of
  * siglum letters (`hab`, `ext`, `sup`) is not.
  */
@@ -78,7 +78,9 @@ const ordered = (t: string): boolean => {
     const b = bmManuscript(m[0]).replace(/[′𝑏𝑖]/gu, (c) => ({ "𝑏": "b", "𝑖": "i" })[c] ?? "");
     return /^[a-z]₂?$/u.test(b) ? ORDER.indexOf(b) : /^[0-9]/u.test(b) ? Infinity : -1;
   });
-  return at.every((x, k) => k === 0 || x === Infinity || x >= at[k - 1] || at[k - 1] === Infinity);
+  // (only the minuscules: an uncial is set after them now and then, `bc₂e₂N(uid)`)
+  const m = at.filter((x) => x >= 0 && x !== Infinity);
+  return m.every((x, k) => k === 0 || x >= m[k - 1]);
 };
 
 /** The minuscules' order: a-z, then the second alphabet a₂-z₂. */
