@@ -1558,6 +1558,11 @@ describe("the leaf's collated manuscripts (#218, tooling round 7)", () => {
     expect(parseApparatus(`${HEAD}# collated Syr\n`).problems.join("")).toMatch(/# collated Syr/);
     expect(parseApparatus(`${HEAD}# collated -\n`).problems).toEqual([]);
   });
+  it("lets Tobit's one apparatus cite ℵ, whose text is printed under B's", () => {
+    const f = parseApparatus(`${HEAD}# collated A\n1:2 υπερανω B* υπερ ℵ? | Κυδιων A\n`);
+    expect(uncollated("tob", f)).toEqual([]);
+    expect(uncollated("2chr", f)).toHaveLength(1);
+  });
   it("records a siglum Swete misprinted (# misprint), not as a witness (Lev 220, #217)", () => {
     const text = "1:8 στεαρ] στ sup ras Eᵃ | επι τα ξυλα] και τα ξ. A\n";
     const f = parseApparatus(`${HEAD}# collated AF\n# misprint 1:8 Eᵃ\n${text}`);

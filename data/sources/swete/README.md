@@ -515,6 +515,28 @@ leaf numbers here; the images and OCR layers stay out of the repo
   skip nor repeat. The witness marks printed in the text, `¶` at 11:13
   (`χερσὶν¶`, leaf 824) and `§` at 13:9 (leaf 827), are kept. No
   subscription in the text; it is in the apparatus.
+- **Tobit** (leaves v2 835-868, pp. 815-848) prints two texts on every
+  page: the B text (book `tob`, `main`) above a horizontal rule and the ℵ
+  text (book `tob-s`, `comparison`) below it, then one apparatus for both
+  (filed under `tob`: *The apparatus*, "A leaf shared by two books"). Each
+  leaf has a page file in each book's directory, each with a box around its
+  own block only. Both are prose with `{P}`; the book opens `{C1}{1}ΒΙΒΛΟΣ`
+  in unaccented capitals with no `{P}`, and a chapter opening on an indented
+  line is `{P}{Cn}{1}`. B sets the prayer of chapter 13 (from 13:1b) as verse
+  lines, `{S}` on every line with no depth markers; ℵ sets it as prose. The
+  parenthesized numbers Swete prints beside many B verses, in the margin or
+  in the line (`8 (7,8)`, `10 (11,12)`, `(6)` before ἐπορευόμην), are the
+  **Vulgate's**, as in Wisdom: `#` comment lines above the printed line
+  (`# margin: 8 (7,8)`, `# in text: (6) before ...`), never `{=c:v}`; Swete's
+  own numbers are the verse numbers. Plain margin dashes are not recorded.
+  The editorial asterisk at 7:1 is left out. ℵ's own numbering has gaps and
+  transpositions, marked as printed: 4:6 runs straight on to 4:19 (`{19!}`,
+  leaf 845), 9 prints 2, 4, 3, 5 (`{4!}{3!}{5!}`, leaf 856), 11 prints one
+  superscript `12, 13` (`{12}{=11:12-13}` then `{14!}`, one row, leaf 859),
+  13 has no 7-9 (`{10!}`, leaf 864), 14 prints 7, 9, 8, 10 (`{9!}{8!}{10!}`,
+  leaf 867). The tables: `tob` 244 verses, 1:1 to 14:15 (chapters of 22, 14,
+  17, 21, 22, 18, 17, 21, 6, 12, 19, 22, 18 and 15); `tob-s` 228 rows.
+  Swete's chapter 6 opens at καὶ ἐπαύσατο κλαίουσα in both texts.
 - **Editorial marks** in the text, such as Swete's asterisk at Gen 37:1 tied to
   a note, are apparatus and are left out.
 - **Daniel** is printed twice: the Old Greek (Chigi MS 87, `ΔΑΝΙΗΛ ΚΑΤΑ ΤΟΥΣ Ο'`)
@@ -829,6 +851,14 @@ the same leaf; none in `leaves.tsv` today, as each book there begins on a
 new page) has one file in each book's directory, each with only that
 book's notes and the same band; `apparatus ocr` takes the band below the
 main text of both books' page files and says the leaf is shared.
+**Tobit** is the exception: its two texts (`tob`, B, above a rule; `tob-s`,
+ℵ, below it) share every leaf, and Swete prints one apparatus under both,
+citing ℵ's hands beside A and B's. It is filed whole under `tob` (ℵ's
+readings are witnesses there, whatever the margin siglum: ℵ counts as
+collated on every Tobit leaf), and `tob-s` has no apparatus files; the
+`apparatus` commands send `tob-s` to `tob`, and `apparatus batches` leaves it
+out. A note on words of ℵ's text alone has no lemma in `tob`'s verse, so
+`rows` reports it unmatched.
 
 A note is one of:
 
