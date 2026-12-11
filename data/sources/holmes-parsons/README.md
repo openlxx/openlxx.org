@@ -410,3 +410,37 @@ Reg.` in a run of Theodoret's citations; these are taken as Theodoret
 (Theodotion is never cited by "Q." or "l. cit." of Theodoret's
 Questions), and the lines with a bare `Theod. l. cit.` are marked
 `ambiguous:`. **For the owner:** say if any should go.
+
+## 4 Kingdoms
+
+Done 2026-12-08 (method `hp-kgdms-1`): copy A leaves 667–766, the whole
+book (25 chapters), all from copy B (`08-4Kings.pdf`, pages 3–102, page =
+leaf − 664). Neither copy lacks or repeats a page. The appendix (leaves
+767–769) is left out, as before. The whole book is in B's second *kaige*
+stretch (#222). A usage limit stopped seven agents mid-page; they resumed
+where they stopped, and three of the leaves they finished then (731, 744,
+754) are in the spot check.
+
+| | |
+|---|---|
+| Leaves | 100 |
+| Note lines | 11,505 |
+| Rows | 31,798; 28,391 `ok` |
+| Witnesses | 38 manuscripts (II, III, XI and 35 minuscules) and 9 Greek Fathers |
+| Lucianic rows | 19: 1,916; 82: 2,134; 93: 2,927; 108: 2,669 (127 is not cited) |
+| Lemmas not our text | 1,878: 1,296 matched by spelling, 12 in a neighboring verse, 479 unmatched (spread through the book), 91 ambiguous |
+| Doubtful print | 93 `ambiguous:` marks |
+
+**For the manuscripts' history** (#222): 19 puts 1:1 at the end of 3
+Kingdoms ("ponit ad calcem libri præced."); 19, 82, 93 and 108 move 13:12–13
+to the end of chapter 13, lack 13:23, and have its words as a plus at 13:7;
+121 lacks 9:20–10:14.
+
+**Accuracy.** 13 leaves (672, 683, 694, 705, 716, 727, 731, 738, 744, 749,
+754, 760, 765) were transcribed again from the image and compared: **49
+errors in 4,002 rows (1.2%)**, **6 in the 1,271 Lucianic rows**. 41 of the
+49 (and all 6 Lucianic) are one slip on leaf 749: 14 note lines filed under
+22:2 that belong to 22:1, where the text margin's "2." misled the reader.
+Without it, 8 in 4,002 (0.2%), none Lucianic and no wrong witness number.
+All are fixed. The 215 "sic, nisi" lines and the 186 `sic infra` lines
+were checked again and were all right.
