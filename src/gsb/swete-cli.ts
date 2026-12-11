@@ -190,6 +190,8 @@ Apparatus (the notes at the foot of each leaf; ${ROOT}/README.md, "The apparatus
   apparatus rows BOOK           write ${ROOT}/apparatus/NN-<id>.tsv (one row per
                                 witness) from the done leaves, and report every
                                 lemma that matches no word span of its verse
+  apparatus rows --check        write nothing; exit 1 if a book's table is not
+                                what apparatus rows BOOK writes now
   apparatus batches [SIZE]      every book's leaves by state (done / wip / FAIL /
                                 missing / no page file yet), then the leaves left
                                 cut into batches of SIZE (12), one book each, a
@@ -1964,8 +1966,8 @@ function sweteVerses(info: Info): {
   return { verses: new Map(ownRows), common: ownToCommon(ownRows, commonRows), starts };
 }
 
-function cmdApparatusRows(book: string): void {
-  const info = bookInfo(book);
+/** A book's apparatus table (NN-<id>.tsv): its done leaves, rows and text. */
+function apparatusTable(info: Info, warn: boolean) {
   const leaves = listDir(apparatusDir(info))
     .flatMap((f) => {
       const m = /^v[0-9]+-([0-9]+)\.txt$/.exec(f);
@@ -1975,14 +1977,40 @@ function cmdApparatusRows(book: string): void {
     .map((leaf): [number, ApparatusFile] => [leaf, loadApparatus(info, leaf)])
     .filter(([, f]) => f.done !== null);
   const { verses, common, starts } = sweteVerses(info);
-  if (common === null)
+  if (common === null && warn)
     say(
-      `warning: ${book}'s words do not line up between Swete's own numbers and the common ones; the common column repeats his own`
+      `warning: ${info.book}'s words do not line up between Swete's own numbers and the common ones; the common column repeats his own`
     );
-  const { rows, status } = apparatusRows(book, leaves, verses, common, starts);
-  const file = `${ROOT}/apparatus/${nnOf(book)}-${book}.tsv`;
-  if (writeFile(file, ROWS_HEADER + "\n" + rows.map((r) => r.join("\t") + "\n").join("")))
-    say(`wrote ${file}`);
+  const { rows, status } = apparatusRows(info.book, leaves, verses, common, starts);
+  const file = `${ROOT}/apparatus/${nnOf(info.book)}-${info.book}.tsv`;
+  const text = ROWS_HEADER + "\n" + rows.map((r) => r.join("\t") + "\n").join("");
+  return { leaves, rows, status, file, text };
+}
+
+/**
+ * `apparatus rows --check`: fail if a committed apparatus table is not what
+ * `apparatus rows BOOK` writes now (#352: a page file changed after the
+ * table was written), or a book with done leaves has none. Writes nothing.
+ */
+function cmdApparatusRowsCheck(): void {
+  const stale = books().flatMap((info) => {
+    if (!listDir(apparatusDir(info)).some((f) => f.endsWith(".txt"))) return [];
+    const { file, text } = apparatusTable(info, false);
+    const committed = existsSync(file) ? readText(file) : null;
+    if (committed === text) return [];
+    say(
+      `  ${file}: ${committed === null ? "missing" : "stale"} -- run ${SWETE} apparatus rows ${info.book}`
+    );
+    return [file];
+  });
+  say(`apparatus rows: ${stale.length} tables out of date`);
+  if (stale.length > 0) throw new Exit(1);
+}
+
+function cmdApparatusRows(book: string): void {
+  if (book === "--check") return cmdApparatusRowsCheck();
+  const { leaves, rows, status, file, text } = apparatusTable(bookInfo(book), true);
+  if (writeFile(file, text)) say(`wrote ${file}`);
   const notes = leaves.reduce((n, [, f]) => n + f.lines.reduce((k, l) => k + l.notes.length, 0), 0);
   // One line per note in the report (a note's rows share its status).
   const seen = new Set<string>();
