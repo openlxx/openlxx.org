@@ -203,7 +203,28 @@ describe("the study edition from the database", () => {
     const panel = renderToString(<WitnessPanel verse={v1} />);
     expect(panel).toContain("Swete prints B and compares A here.");
     expect(panel).toContain('<span lang="grc">Βηθλεεμ</span> for <span lang="grc">Βαιθλέεμ</span>');
-    expect(panel).toContain("<dt>Brooke–McLean</dt><dd>Not gathered yet.</dd>");
+    // Brooke–McLean's Greek manuscripts (#219): gathered for Ruth, with its
+    // sigla; not gathered yet in its other public-domain books; not covered
+    // past them.
+    expect(v1.brookeMcLean).toContainEqual({
+      from: 18,
+      to: 18,
+      readings: [
+        ["=", ["B"]],
+        ["βιθλεεμ", ["𝑏", "c", "k", "n", "r"]],
+        ["βηθλεεμ", ["A", "M", "N", "rell"]],
+        ["βηθλαιεμ", ["131"]],
+      ],
+    });
+    expect(panel).toContain(
+      '<span lang="grc">βηθλεεμ</span> for <span lang="grc">Βαιθλέεμ</span> <!-- -->A M N rell'
+    );
+    expect(renderToString(<WitnessPanel verse={{ ...v1, brookeMcLean: null }} />)).toContain(
+      "<dt>Brooke–McLean</dt><dd>Not gathered yet.</dd>"
+    );
+    expect(renderToString(<WitnessPanel verse={{ ...v1, brookeMcLean: undefined }} />)).toContain(
+      "Not covered: this part was published after 1930"
+    );
     // Not in the prerendered page: the panel needs the script (#96, #171).
     const html = renderToString(<App page={{ kind: "study", chapter: ruth1 }} />);
     expect(html).not.toContain('class="witnesses"');

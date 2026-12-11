@@ -415,14 +415,17 @@ CREATE TABLE nt_variants (
 );
 
 -- What the other Greek manuscripts read (#217), one row per witness of each
--- note of an edition's apparatus. Sources are kept apart, never merged: so
--- far only 'swete', Swete's own apparatus (data/sources/swete/apparatus/,
--- format in its README, "The apparatus"), for the Old Testament outside the
--- deuterocanon. Greek manuscripts only (rule 21): versions and the Three
+-- note of an edition's apparatus. Sources are kept apart, never merged:
+-- 'swete', Swete's own apparatus (data/sources/swete/apparatus/, format in
+-- its README, "The apparatus"), for the Old Testament outside the
+-- deuterocanon, and 'brooke-mclean', the Larger Cambridge Septuagint's
+-- Greek manuscripts (data/sources/brooke-mclean/, #219; so far Ruth; its
+-- sigla as printed, minuscules a-z and a₂-e₂, b′ and italic 𝑏, Holmes-Parsons
+-- numbers with the mark '⟨HP⟩', 'rell' the rest). Greek manuscripts only (rule 21): versions and the Three
 -- are dropped in the transcription. A note's rows share source, book, leaf,
 -- line and note; the text we print does not change.
 CREATE TABLE witness_readings (
-  source     TEXT NOT NULL,     -- 'swete'
+  source     TEXT NOT NULL,     -- 'swete', 'brooke-mclean'
   book       TEXT NOT NULL,
   ref        TEXT,              -- the verse of the lemma's first word (verses.ref); NULL where unmatched
   first      INTEGER,           -- the lemma's first and last word (words.n)
@@ -457,11 +460,12 @@ CREATE INDEX witness_readings_ref ON witness_readings(ref);
 -- not cite reads the text he prints (B; A in Genesis to 46:28, ℵ in Psalms
 -- 105:27-137:6, 87 in Daniel).
 CREATE TABLE witness_leaves (
-  source   TEXT NOT NULL,     -- 'swete'
+  source   TEXT NOT NULL,     -- 'swete', 'brooke-mclean'
   book     TEXT NOT NULL,
-  leaf     INTEGER NOT NULL,  -- transcription_pages.leaf
+  leaf     INTEGER NOT NULL,  -- transcription_pages.leaf (Brooke-McLean: its own scan's leaf)
   collated TEXT,              -- the margin siglum as printed, the manuscripts collated besides
                               -- the text's own: 'AF', 'ℵAQΓ', 'D𝐸F'; '-' none; NULL where not written
+                              -- (Brooke-McLean: the Greek sigla printed above its notes, 'AMNa-km-ya₂b₂e₂')
   PRIMARY KEY (source, book, leaf)
 );
 

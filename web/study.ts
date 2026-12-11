@@ -9,6 +9,7 @@ import sqlite3 from "sqlite3";
 import { plainText } from "../src/council/footnotes.js";
 import { parseTag } from "../src/gsb/literal-english.js";
 import { manuscript } from "../src/gsb/swete-apparatus.js";
+import { BM_BOOKS } from "../src/gsb/brooke-mclean.js";
 import { collatedManuscripts, textManuscript } from "../src/gsb/witnesses.js";
 import {
   chapterHref,
@@ -60,6 +61,8 @@ export interface VariantRow {
   last: number;
   /** The note it belongs to: source, leaf, line and note joined. */
   note: string;
+  /** Its edition: 'swete' (where absent too), or another source of witness_readings ('brooke-mclean'). */
+  source?: string;
   witness: string;
   kind: string;
   op: string | null;
@@ -156,7 +159,7 @@ export async function queryStudy(
   // Swete's apparatus on these verses: its notes matched to our words, each
   // witness that reads otherwise or our text (remarks and punctuation left out).
   const variants = await db.all<VariantRow[]>(
-    `SELECT w.ref, w.first, w.last, w.last_ref, w.witness, w.kind, w.op, w.reading, w.resolved,
+    `SELECT w.ref, w.first, w.last, w.last_ref, w.witness, w.kind, w.op, w.reading, w.resolved, w.source,
             w.source || ' ' || w.leaf || ' ' || w.line || ' ' || w.note AS note
      FROM witness_readings w
      JOIN verses v ON v.ref = w.ref
@@ -188,7 +191,7 @@ export async function queryStudy(
        FROM witness_readings w
        JOIN verses v ON v.book = w.book AND v.swete_ref = w.source_ref
        JOIN books b ON b.id = v.book
-       WHERE w.status NOT IN ('ok', 'misprint') AND w.manuscript IS NOT NULL
+       WHERE w.source = 'swete' AND w.status NOT IN ('ok', 'misprint') AND w.manuscript IS NOT NULL
          AND w.kind IN (${DIFFERS.map((k) => `'${k}'`).join(", ")})
          AND b.slug IN (SELECT value FROM json_each(?)) AND v.id BETWEEN ? AND ?
        UNION ALL
@@ -196,7 +199,7 @@ export async function queryStudy(
        FROM witness_readings w
        JOIN verses v ON v.ref = w.last_ref
        JOIN books b ON b.id = v.book
-       WHERE w.status = 'ok' AND w.manuscript IS NOT NULL
+       WHERE w.source = 'swete' AND w.status = 'ok' AND w.manuscript IS NOT NULL
          AND w.kind IN (${DIFFERS.map((k) => `'${k}'`).join(", ")})
          AND b.slug IN (SELECT value FROM json_each(?)) AND v.id BETWEEN ? AND ?
      ) GROUP BY ref`,
@@ -211,6 +214,12 @@ export async function queryStudy(
      ORDER BY l.book, l.leaf`,
     slugs
   );
+  // The other editions' books gathered so far (Brooke–McLean, #219).
+  const gathered = await db.all<{ source: string; book: string }[]>(
+    `SELECT DISTINCT l.source, l.book FROM witness_leaves l JOIN books b ON b.id = l.book
+     WHERE l.source <> 'swete' AND b.slug IN (SELECT value FROM json_each(?))`,
+    slugs
+  );
   return assembleStudy(
     chapters,
     words,
@@ -218,7 +227,8 @@ export async function queryStudy(
     senses,
     files,
     variants,
-    verseCoverage(leaves, books, new Map(unplaced.map((u) => [u.ref, u.n])))
+    verseCoverage(leaves, books, new Map(unplaced.map((u) => [u.ref, u.n]))),
+    new Set(gathered.map((g) => `${g.source} ${g.book}`))
   );
 }
 
@@ -334,10 +344,19 @@ export function assembleStudy(
   senseRows: SenseRow[],
   audioFiles: Set<string>,
   variantRows: VariantRow[] = [],
-  coverage: ReadonlyMap<string, Coverage> = new Map()
+  coverage: ReadonlyMap<string, Coverage> = new Map(),
+  /** `<source> <book>` for each other edition's book gathered (witness_leaves). */
+  gathered: ReadonlySet<string> = new Set()
 ): StudyChapter[] {
   const wordsOf = groupBy(wordRows, (r) => r.ref);
-  const variantsOf = groupBy(variantRows, (r) => r.ref);
+  const variantsOf = groupBy(
+    variantRows.filter((r) => (r.source ?? "swete") === "swete"),
+    (r) => r.ref
+  );
+  const bmOf = groupBy(
+    variantRows.filter((r) => r.source === "brooke-mclean"),
+    (r) => r.ref
+  );
   const segsOf = groupBy(segmentRows, (r) => r.ref);
   const sensesOf = groupBy(senseRows, (r) => r.lemma);
   const file = (f: string | null) => (f && audioFiles.has(f) ? f : undefined);
@@ -395,6 +414,14 @@ export function assembleStudy(
         };
       });
       const variants = verseVariants(variantsOf.get(item.ref) ?? [], words.at(-1)?.n ?? 0);
+      // Brooke–McLean (#219): its notes where its book is gathered, null
+      // where the book is in its public-domain parts but not gathered yet.
+      const book = item.ref.split(".")[0];
+      const brookeMcLean = gathered.has(`brooke-mclean ${book}`)
+        ? verseVariants(bmOf.get(item.ref) ?? [], words.at(-1)?.n ?? 0)
+        : BM_BOOKS.has(book)
+          ? null
+          : undefined;
       const verse: StudyVerse = {
         kind: "verse",
         ref: item.ref,
@@ -416,6 +443,7 @@ export function assembleStudy(
             : undefined,
         ...(variants.length && { variants }),
         ...(coverage.has(item.ref) && { coverage: coverage.get(item.ref) }),
+        ...(brookeMcLean !== undefined && { brookeMcLean }),
       };
       return verse;
     });

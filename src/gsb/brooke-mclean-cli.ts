@@ -1,0 +1,147 @@
+// Brooke–McLean's apparatus (#219): `npm run gsb:brooke-mclean -- ...`.
+// `fetch` downloads page images of the public-domain parts into a cache
+// outside the repo ($GSB_BROOKE_MCLEAN_CACHE, default
+// ~/.cache/gsb-brooke-mclean, as the Swete fetcher's); `check` reads the
+// leaf files; `rows` writes a book's rows (the Swete apparatus's row
+// format, ./swete-apparatus.ts) to apparatus/NN-<book>.tsv. The format is
+// in data/sources/brooke-mclean/README.md.
+
+import { existsSync, mkdirSync, renameSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { bookField, bookFileStem, readBooks } from "./translation.js";
+import { BM_ROOT, BM_SCANS, readBmLeaves } from "./brooke-mclean.js";
+import { type ApparatusFile, apparatusRows, ROWS_HEADER } from "./swete-apparatus.js";
+import { sweteVersesOf } from "./swete-cli.js";
+
+const CMD = "npm run gsb:brooke-mclean --";
+
+export const bmCache = (env: NodeJS.ProcessEnv = process.env): string =>
+  env.GSB_BROOKE_MCLEAN_CACHE ||
+  `${env.XDG_CACHE_HOME || `${env.HOME ?? ""}/.cache`}/gsb-brooke-mclean`;
+
+const usage =
+  () => `Usage: ${CMD} fetch PART LEAF...   page images into ${bmCache()}/<scan>/leaf-NNNN.jpg
+       ${CMD} check BOOK           read every leaf file of BOOK; fail on a problem
+       ${CMD} rows BOOK            write ${BM_ROOT}/apparatus/NN-<book>.tsv
+
+PART is ${Object.entries(BM_SCANS)
+    .map(([p, s]) => `${p} (${s})`)
+    .join(", ")}.
+LEAF is the scan leaf (archive.org leafNum, 1-based). Ruth is part 1.4, leaves 241-250.
+The leaf files are ${BM_ROOT}/apparatus/<book>/v<vol>p<part>-LLLL.txt (README, "The apparatus").
+`;
+
+/** What a run printed and its exit code. */
+export interface BmResult {
+  stdout: string;
+  stderr: string;
+  code: number;
+}
+
+/** BOOK's NN-<id> (data/books.tsv); undefined for an unknown book. */
+const stemOf = (book: string): string | undefined => {
+  const b = readBooks().find((x) => bookField(x, "id") === book);
+  return b && bookFileStem(b);
+};
+
+/** BOOK's rows (ROWS_HEADER's columns) and each one's status. */
+export function bmRows(book: string): { rows: string[][]; status: string[] } {
+  const leaves = readBmLeaves(book)
+    .filter(([, l]) => l.file.done !== null)
+    .map(([n, l]): [number, ApparatusFile] => [n, l.file]);
+  const { verses, common, starts } = sweteVersesOf(book);
+  return apparatusRows(book, leaves, verses, common, starts);
+}
+
+async function fetchLeaves(part: string, leaves: readonly number[], r: BmResult): Promise<void> {
+  const scan = BM_SCANS[part];
+  const dir = `${bmCache()}/${scan}`;
+  mkdirSync(dir, { recursive: true });
+  for (const leaf of leaves) {
+    const path = `${dir}/leaf-${String(leaf).padStart(4, "0")}.jpg`;
+    if (existsSync(path)) continue;
+    const url = `https://archive.org/download/${scan}/page/n${leaf - 1}.jpg`;
+    const res = await fetch(url);
+    if (!res.ok) {
+      r.stderr += `could not fetch ${url} (${res.status}); check the leaf number and your connection, then run again\n`;
+      r.code = 1;
+      continue;
+    }
+    // (a private name renamed into place: safe with several agents at once)
+    const tmp = `${path}.tmp.${process.pid}`;
+    writeFileSync(tmp, Buffer.from(await res.arrayBuffer()));
+    renameSync(tmp, path);
+    r.stdout += `${path}\n`;
+  }
+}
+
+export async function bmCli(args: readonly string[]): Promise<BmResult> {
+  const r: BmResult = { stdout: "", stderr: "", code: 0 };
+  const [cmd, ...rest] = args;
+  if (cmd === undefined || cmd === "-h" || cmd === "--help") {
+    r.stdout = usage();
+    return r;
+  }
+  if (
+    cmd === "fetch" &&
+    rest.length >= 2 &&
+    BM_SCANS[rest[0]] &&
+    rest.slice(1).every((x) => /^[0-9]+$/u.test(x))
+  ) {
+    await fetchLeaves(rest[0], rest.slice(1).map(Number), r);
+    return r;
+  }
+  if ((cmd === "check" || cmd === "rows") && rest.length === 1) {
+    const book = rest[0];
+    const stem = stemOf(book);
+    if (stem === undefined)
+      return {
+        ...r,
+        stderr: `unknown book '${book}': use its id in data/books.tsv (ruth)\n`,
+        code: 2,
+      };
+    const leaves = readBmLeaves(book);
+    if (leaves.length === 0)
+      return {
+        ...r,
+        stderr: `no leaf files in ${BM_ROOT}/apparatus/${book}/: transcribe one first (README, "The apparatus")\n`,
+        code: 1,
+      };
+    for (const [n, l] of leaves)
+      for (const p of l.file.problems) {
+        r.stderr += `leaf ${n}: ${p}\n`;
+        r.code = 1;
+      }
+    if (cmd === "check" || r.code !== 0) {
+      r.stdout += `${leaves.length} leaves, ${leaves.reduce((k, [, l]) => k + l.file.lines.reduce((m, e) => m + e.notes.length, 0), 0)} notes${r.code ? "" : ", no problems"}\n`;
+      return r;
+    }
+    const { rows, status } = bmRows(book);
+    const path = `${BM_ROOT}/apparatus/${stem}.tsv`;
+    writeFileSync(path, ROWS_HEADER + "\n" + rows.map((x) => x.join("\t") + "\n").join(""));
+    const count = (s: string) => status.filter((x) => x === s).length;
+    const seen = new Set<string>();
+    for (const [i, x] of rows.entries()) {
+      const key = `${x[2]}:${x[3]}:${x[4]}`;
+      if (["ok", "title", "verse"].includes(status[i]) || seen.has(key)) continue;
+      seen.add(key);
+      r.stdout += `${status[i]}  ${x[1]} leaf ${x[2]} line ${x[3]} note ${x[4]}: ${x[5] || "(no lemma)"}\n`;
+    }
+    r.stdout += `wrote ${path}: ${rows.length} rows; ${count("ok")} matched, ${count("unmatched")} unmatched, ${count("ambiguous")} ambiguous, ${count("title")} title rows\n`;
+    return r;
+  }
+  return {
+    ...r,
+    stderr: `${CMD.split(" ")[2]}: unknown command or wrong arguments: ${args.join(" ")}\n\n${usage()}`,
+    code: 2,
+  };
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  process.chdir(join(dirname(fileURLToPath(import.meta.url)), "..", ".."));
+  const { stdout, stderr, code } = await bmCli(process.argv.slice(2));
+  process.stdout.write(stdout);
+  process.stderr.write(stderr);
+  process.exitCode = code;
+}

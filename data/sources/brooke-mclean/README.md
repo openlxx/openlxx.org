@@ -1,0 +1,195 @@
+# Brooke–McLean, *The Old Testament in Greek* — the Greek manuscripts of its apparatus
+
+Our own transcription of the Greek manuscript evidence in the apparatus of
+the Larger Cambridge Septuagint (A. E. Brooke, N. McLean, and from 1927
+H. St J. Thackeray, *The Old Testament in Greek according to the text of
+Codex Vaticanus ... with a critical apparatus*, Cambridge, 1906-1940), made
+directly from public-domain page scans (#219, part of #217). No digital
+Septuagint text (Rahlfs, Göttingen or any other) is a source of any
+character here.
+
+Status: Ruth (leaves 241-251 of part I.4), every note on the Greek
+manuscripts transcribed, proofread and loaded into `gsb.sqlite`
+(`witness_readings`, source `brooke-mclean`). The owner's ruling
+(2026-12-07, #219): go on with 1-4 Kingdoms, with a second, independent
+proofreading pass on every page; the Octateuch later.
+
+## Scans and why they are public domain
+
+The edition came out in parts. Only the parts published in 1930 or earlier
+are in the public domain in the United States (published before 1931), so
+only these are used. Each part's year is the one printed on its title page
+in the scan ("CAMBRIDGE / AT THE UNIVERSITY PRESS / <year>"), read on the
+image:
+
+| Part | Contents | Title page | archive.org identifier | archive.org rights field |
+|---|---|---|---|---|
+| I.1 | Genesis | 1906 | `p1oldtestamentin01broouoft` | "possible-copyright-status: NOT_IN_COPYRIGHT" |
+| I.2 | Exodus and Leviticus | 1909 | `p2oldtestamentin02broouoft` | none set |
+| I.3 | Numbers and Deuteronomy | 1911 | `p3oldtestamentin01broouoft` | "possible-copyright-status: NOT_IN_COPYRIGHT" |
+| I.4 | Joshua, Judges and Ruth | 1917 | `p4oldtestamentin01broouoft` | "possible-copyright-status: NOT_IN_COPYRIGHT" |
+| II.1 | I and II Samuel (1-2 Kingdoms) | 1927 | `p2oldtestamentin01broouoft` | "possible-copyright-status: NOT_IN_COPYRIGHT" |
+| II.2 | I and II Kings (3-4 Kingdoms) | 1930 | `p2oldtestamentingr02broouoft` | "possible-copyright-status: NOT_IN_COPYRIGHT" |
+
+All six are University of Toronto scans (contributor "Kelly - University of
+Toronto", II.2 "Robarts - University of Toronto"), with no `rights` or
+`licenseurl` field and no usage terms of their own. The scans are mechanical
+reproductions and add no copyright. The title-page versos print "All rights
+reserved", the publisher's notice of the time; it does not survive the end
+of the US term (a work published in 1930 entered the US public domain on
+1 January 2026). I.2's scan has no rights field: its 1909 title page is the
+evidence. (Another scan of I.2, Google's `oldtestamenting01thacgoog`, is
+marked NOT_IN_COPYRIGHT but carries Google's usage request; it is not used.)
+Of the editors, Thackeray died in 1930, Brooke in 1939 and McLean in 1947,
+so the parts are out of copyright under life plus 70 years too.
+
+**Not used:** II.3 I and II Chronicles (title page 1932,
+`p3oldtestamentin02broouoft`), II.4 I Esdras and Ezra-Nehemiah (1935,
+`p4oldtestamentin02broouoft`), and III.1 Esther, Judith, Tobit (1940). The
+edition never reached the other books. The site says so on every verse
+outside Genesis to 4 Kingdoms: "Not covered: this part was published after
+1930, or the edition never reached this book."
+
+The images stay out of the repo: `npm run gsb:brooke-mclean -- fetch PART
+LEAF...` puts them in `~/.cache/gsb-brooke-mclean/<identifier>/leaf-NNNN.jpg`
+(`$GSB_BROOKE_MCLEAN_CACHE` to move it), leaf L being archive.org's
+`/page/n<L-1>.jpg`.
+
+## What is transcribed (rule 21)
+
+Each page prints the text (B), a line of B's own corrections and A's
+spellings, the line of authorities extant on the page
+(`AMNa-km-ya₂b₂e₂𝔄ℭ𝔈𝔏𝔖`), the main apparatus, and a last apparatus of
+hexaplaric readings. We take the **Greek manuscripts of the main apparatus
+only**:
+
+- **Kept:** the uncials (A M N, Δ₁₀ and the other fragments; B where cited
+  with the lemma), the minuscules with their sigla as printed (a-z, the
+  second alphabet a₂ b₂ e₂, and b′ and the italic 𝑏, which the edition sets
+  apart from b), their hands (`qᵃ`, `N*`, `hᵇ?`), the edition's
+  `rell` (the rest of the minuscules) and `omn`, and the Holmes–Parsons
+  numbers it cites in angle brackets from that edition (`⟨βηθλαιεμ 131⟩`),
+  kept as Greek manuscripts with the mark `⟨HP⟩`.
+- **Left out:** the versions (𝔄 Armenian, ℭ Bohairic, 𝔈 Ethiopic, 𝔏 Old
+  Latin, 𝔖 Syro-hexaplar, and their readings in Latin), the Fathers
+  (Theodoret, `Thdt`; the anonymous `Anon`; Origen), the Syro-hexaplar's
+  signs (`sub ※`, `sub ÷`), the line of B's corrections (Swete's apparatus
+  has B's hands), and the whole hexaplaric apparatus at the foot (`α′ σ′
+  ...`, the Three, #217 and #221). A reading cited for a version alone is
+  left out with it; where a version shares a reading with Greek
+  manuscripts, the version's siglum alone is dropped.
+
+The family grouping is the sigla: the edition groups its minuscules by the
+letters it gives them, and prints them together (in Ruth `glnoptvwe₂`
+often stand together, `MNhikmqrub₂`, `bcx`, `dejs` and `efjs`). The sigla
+stay as printed so a later comparison can group them; mapping each siglum to
+its Rahlfs number and family is part of the comparison (#217), not of this
+pilot.
+
+## Files
+
+| File | What |
+|---|---|
+| `apparatus/<book>/v<vol>p<part>-<leaf>.txt` | One leaf's notes, as printed (the source of truth). |
+| `apparatus/<book>/proofread.txt` | The proofreading pass: each leaf's notes, and every difference between the two readings, settled on the image (`first`: the first reading was wrong; `proof`: the second; `both`; `format`: two ways to write the same thing). |
+| `apparatus/NN-<id>.tsv` | Generated (`npm run gsb:brooke-mclean -- rows ruth`): one row per witness of each reading, the row format of Swete's apparatus (`data/sources/swete/README.md`, "Rows"). |
+
+### Leaf file format
+
+```text
+# p4oldtestamentin01broouoft leaf 0241 (printed page 887)
+# witnesses AMNa-km-ya₂b₂e₂
+# done 2026-12-07 brooke-mclean-1
+1:1 εν 1°] pr εν ταις ημεραις A | ... | βαιθλεεμ B] βιθλεεμ 𝑏cknr : βηθλεεμ AMN rell : ⟨βηθλαιεμ 131⟩
+```
+
+- `# witnesses`: the Greek part of the line of authorities printed above the
+  notes, as printed (a parenthesized siglum is extant on part of the page).
+  A range in the notes (`h-k`, `x-b₂`) runs through it.
+- One line per verse entry, `chapter:verse` (a range `2:17-18` for a note
+  across verses), then the notes as printed, separated by ` | `. The
+  readings of one note are separated by ` : `, as the edition prints them.
+- As printed: the Greek unaccented, the lemma before `]` with the witnesses
+  that read it (`βαιθλεεμ B]`), `pr` (adds before), `+` (adds after), `om`,
+  an occurrence `2°`, a span `και 5°—αυτου 2°`, `post` (transposed), `sup
+  ras`, `ex corr`, `bis scr`, `(uid)`, the edition's parenthesized details
+  after a siglum (`q(sup ras)`, `A(-ται)`), `⟦...⟧` for its double-bracketed
+  details of a long reading (`[[ ]]` on the page), `⟨...⟩` for a citation
+  from Holmes–Parsons. A nomen sacrum is barred (`κ̅ς̅`).
+- A verse may be lettered (`2:35a` in 3 Kingdoms) and a range may cross
+  chapters (`6:13-7:1`).
+- `{...}`: a lemma supplied by us where the edition cites no lemma of its own
+  for a reading (only where the edition's note is a reading only: `{λιμὸς}
+  λοιμος dnv` for its `λοιμος dnv`); spelled as our text has it.
+
+### Proofreading
+
+Every leaf is read twice. A second agent reads the page from the image
+without seeing the first reading, the two are compared note by note
+(`notes` lines), and each difference is settled on an enlarged crop of the
+image. The leaf file is corrected and gets a `# proofread <date>
+brooke-mclean-2` line under `# done`; the differences go to the book's
+`proofread.txt`.
+
+### How the parser tells sigla from Latin
+
+A reading's witnesses are the runs of sigla at its end. The edition prints
+a run in its own order (uncials, then a-z, then a₂-z₂), so a word whose
+letters run out of that order (`hab`, `sup`, `lin`) is Latin. A Latin word
+whose letters happen to be in order (`in`, `bis`, `corr`) is listed in the
+parser (`LATIN`) and taken as Latin, except as a reading's last run, which
+is always sigla (`pr του fin` is f, i and n). `check` names any minuscule
+not on the leaf's `# witnesses` line.
+
+### Rows
+
+The parser (`src/gsb/brooke-mclean.ts`) reads a leaf into the parsed form of
+Swete's apparatus, and `apparatusRows` (`src/gsb/swete-apparatus.ts`)
+matches each lemma to our words, exactly as for Swete's notes. Ruth: 11
+leaves, 1,024 notes, 6,040 rows; 5,977 with the lemma matched, 4 unmatched
+(3:10 `σε`: Swete's text has no σέ there; B's first hand omits it, the
+edition prints the corrector's), 1 ambiguous (3:16-4:12 w's long omission,
+`η—ταυτης`), 1 remark on no lemma (4:19-22 `mutila in M`), 57 title rows
+(`inscr`, `subscr`).
+
+`make gsb/db` loads the rows into `witness_readings` (source
+`brooke-mclean`, `manuscript` the siglum's base: `a₂`, `b′`, `𝑏`, `Δ₁₀`,
+`131`, `rell`) and each leaf into `witness_leaves` (`collated`: its
+`# witnesses` line). The study and review pages show them in the verse's
+Manuscripts panel under Brooke–McLean.
+
+## The pilot's measurements (#219)
+
+- **OCR.** Of no use for the sigla. Tesseract's `grc` model (with `eng`)
+  over a whole apparatus band finds 91-95% of its Greek words of three
+  letters or more somewhere on the page, but none of its runs of sigla (the
+  subscript ₂, the italic 𝑏 and the small type break them). archive.org's
+  own OCR layer finds 84-88% of the Greek words and 40-45% of the sigla
+  runs. Every leaf was therefore read from the image, cut into column strips
+  at full resolution (about 300 pixels of a 2325 by 3149 scan each), with 2x
+  zooms of the small subscripts.
+- **Time.** About 1.5 to 2.5 minutes of agent time a page for one careful
+  reading (10 timed pages, 73 to 137 seconds each, mean 97), not counting
+  the first page (the parser was written then). The proofreading pass (a
+  second, independent reading, then the differences settled) took about 6
+  to 9 minutes a page.
+- **Proofreading (Ruth).** Of 1,024 notes, the first reading had 11 wrong
+  (1.1%): three sigla (an italic 𝑏 for b and back, a reading's witness left
+  out), four Greek letters, one note merged into the one before it, and
+  three notes put on the next leaf where they start at the foot of a page.
+  The second reading had 4 wrong (0.4%), and none was wrong in both; 27
+  differences were only two ways of writing the same thing.
+- **Yield.** About 93 notes and 550 rows a page (Ruth's 11 pages, the last a
+  half page); about 40% of the main apparatus is version or Father evidence
+  that is left out.
+- **Estimate.** 1-4 Kingdoms is 388 printed pages (II.1 and II.2): about 10
+  to 16 hours of agent time for one reading, 20 to 30 with a proofreading
+  pass, and about 210,000 rows. The whole Octateuch is 897 printed pages: 23
+  to 37 hours for one reading (45 to 75 with proofreading) and about 490,000
+  rows. Both together: about 700,000 rows, seven times the 92,000 rows of
+  Swete's apparatus now in `witness_readings` (about 12 MB): some 85 MB more
+  in `gsb.sqlite` and its download.
+
+## License
+
+The transcription is CC0, like the rest of `data/`.
