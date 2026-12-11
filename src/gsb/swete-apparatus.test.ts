@@ -1148,6 +1148,16 @@ describe("what wave 5 found (#218)", () => {
     ]);
     expect(kinds("ὁ κύριος", "1:1 κυριος] κ̅ς̅ A")).toEqual(["2 A agrees"]);
   });
+  it("counts a lemma that is a word of the verse as that word, not a nomen sacrum (jdt 13:18)", () => {
+    // `om ος 2°`: the second ὃς, not οὐρανοὺς read as an unbarred ο(υραν)ς
+    const w = words("ὁ θεὸς ὃς ἔκτισεν τοὺς οὐρανοὺς καὶ τὴν γῆν, ὃς κατεύθυνέν σε");
+    expect(matchLemma(["ος", "2°"], w)).toEqual({ spans: [[10, 10]] });
+    expect(matchLemma(["ος", "1°"], w)).toEqual({ spans: [[3, 3]] });
+    // (and still κς for κύριος, where κς is no word of the verse)
+    expect(matchLemma(["κς", "2°"], words("κύριος εἶπεν ὅτι κύριος μου"))).toEqual({
+      spans: [[4, 4]],
+    });
+  });
   it("gives the words after hab to the witness after them (num 19:19)", () => {
     expect(
       kinds(

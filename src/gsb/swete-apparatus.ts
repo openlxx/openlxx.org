@@ -1888,8 +1888,12 @@ const sacrum = (a: string, b: string) =>
   contracts(bare(a), bare(b)) &&
   (barred(a) || bare(a).length <= bare(b).length - 2);
 
-/** Whether lemma word L (as printed) can stand for verse word W: where a note applies. */
-function wordMatches(given: string, w: string): boolean {
+/**
+ * Whether lemma word L (as printed) can stand for verse word W of WORDS:
+ * where a note applies. A lemma that is itself a word of the verse is that
+ * word, never an unbarred nomen sacrum (jdt 13:18 `ος 2°` is ὃς, not οὐρανούς).
+ */
+function wordMatches(given: string, w: string, words: readonly string[] = []): boolean {
   const l = abbr(given, true);
   const b = bare(w);
   // θυγ. = θυγατέρες; κακ... (its end lost or left out) = κακώσουσιν
@@ -1898,7 +1902,8 @@ function wordMatches(given: string, w: string): boolean {
   // τοῦ Δαυείδ, #217)
   if (/^[ΓΔΘΛΠ]$/u.test(l)) return b.startsWith(bare(l)) && b.length > 1;
   // Any abbreviation with a bar (κ̅ς̅, Δᾱδ = Δαυειδ), or a nomen sacrum without one (κς).
-  if (barred(l) || sacrum(l, w)) return contracts(bare(l), b);
+  if (barred(l) || (sacrum(l, w) && !words.some((x) => bare(x) === bare(l))))
+    return contracts(bare(l), b);
   return bare(l) === b;
 }
 
@@ -2071,7 +2076,9 @@ function matchSpans(
   const at = (part: readonly string[], i: number) =>
     part.length > 0 &&
     i + part.length <= words.length &&
-    part.every((l, k) => wordMatches(l, words[i + k]) && (!cased || sameCase(l, words, i + k)));
+    part.every(
+      (l, k) => wordMatches(l, words[i + k], words) && (!cased || sameCase(l, words, i + k))
+    );
   const spans: [number, number][] = [];
   for (let i = 0; i < words.length; i++) {
     if (!at(head, i)) continue;
@@ -2096,7 +2103,7 @@ function matchSpans(
     const nth = (k: number, p: number) =>
       words
         .slice(0, p)
-        .filter((w, j) => wordMatches(toks[k], w) && (!cased || sameCase(toks[k], words, j)))
+        .filter((w, j) => wordMatches(toks[k], w, words) && (!cased || sameCase(toks[k], words, j)))
         .length;
     // Or of the words before it, from the start of its part of the lemma.
     const phrase = (k: number, p: number) => {
@@ -2136,7 +2143,9 @@ function gapsSpans(
   const at = (part: readonly string[], i: number) =>
     part.length > 0 &&
     i + part.length <= words.length &&
-    part.every((l, k) => wordMatches(l, words[i + k]) && (!cased || sameCase(l, words, i + k)));
+    part.every(
+      (l, k) => wordMatches(l, words[i + k], words) && (!cased || sameCase(l, words, i + k))
+    );
   const spans: [number, number][] = [];
   for (let i = 0; i < words.length; i++) {
     if (!at(parts[0], i)) continue;
