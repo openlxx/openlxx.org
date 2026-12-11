@@ -700,6 +700,28 @@ export interface CapsReport<K> {
 }
 
 /**
+ * Whether WORD is a crasis with a coronis (ταὐτά, κἀγώ, τἀληθές): a
+ * breathing after a consonant, never at a word's start. A crasis is no
+ * spelling of a capitalized opening (1 Macc's ταὐτά would leave Exodus's
+ * ΤΑΥΤΑ two spellings).
+ */
+export function hasCoronis(word: string): boolean {
+  // (a consonant before the letter that carries the breathing: ῥῆμα's ρ
+  // carries its own)
+  let before = false;
+  let seen = false;
+  for (const c of word.normalize("NFD")) {
+    if (c === "\u0313" || c === "\u0314") {
+      if (before) return true;
+    } else if (isCharAlphabetic(c)) {
+      before = seen;
+      if (!/[αεηιουωΑΕΗΙΟΥΩ]/u.test(c)) seen = true;
+    }
+  }
+  return false;
+}
+
+/**
  * `decapitalize`: Swete's capitalized chapter openings restored where the
  * word has exactly one known accented spelling (flagged "decap"; the rest
  * flagged "caps"). SPELLINGS (foldKey → spellings, see indexSpelling) comes
@@ -712,7 +734,8 @@ export function decapitalize<K>(
 ): { verses: Verse<K, Word>[]; report: CapsReport<K>[] } {
   for (const { items } of verses) {
     for (const w of items)
-      if (!isAllCaps(w.word)) indexSpelling(spellings, foldKey(w.word), w.word);
+      if (!isAllCaps(w.word) && !hasCoronis(w.word))
+        indexSpelling(spellings, foldKey(w.word), w.word);
   }
   const report: CapsReport<K>[] = [];
   const result = verses.map(({ key, items }) => {

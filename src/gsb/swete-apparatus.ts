@@ -180,7 +180,7 @@ const lemmaWords = (lemma: readonly string[]) =>
 interface Sigla {
   /** The Psalms of Solomon's lower-case sigla are read too. */
   readonly lower: boolean;
-  /** A primed letter is a numeral, never the Three (the Psalms of Solomon, the Odes). */
+  /** A primed letter is a numeral, never the Three (the Psalms of Solomon, the Odes, the Maccabees). */
   readonly numerals: boolean;
   readonly is: (t: string) => boolean;
   readonly split: (t: string) => string[];
@@ -680,8 +680,12 @@ function readings(
       namedBy = "οι";
     } else if (wasNaming && namedBy === "οι" && /^ο[′'ʹ]$/u.test(t)) {
       // (its ο′, taken with οι)
-    } else if (/^\([0-9]+\)$/.test(t) && GREEK.test(toks[i + 1] ?? "")) {
-      // `+ (26) και απηλθεν ...`: a verse number printed inside a reading
+    } else if (
+      /^\([0-9]+\)$/.test(t) &&
+      (GREEK.test(toks[i + 1] ?? "") || toks[i - 1] === "seqq")
+    ) {
+      // `+ (26) και απηλθεν ...`: a verse number printed inside a reading;
+      // also after `seqq` (1 Macc 10:57 `cum seqq (58) coniung ℵ`)
       (c ?? fresh("")).marks.push(t);
     } else if (/^\(.+\)$/u.test(t) && sg.is(t.slice(1, -1))) {
       // `(Dᵛⁱᵈ)`: more witnesses for the reading, in parentheses
@@ -908,7 +912,8 @@ function readings(
         (THREE_LABEL.test(t) && !(GREEK.test(toks[i - 1] ?? "") && witnessAt(toks, i + 1, sg))) ||
         // (round 10: the Three never made the Psalms of Solomon, so there a
         // primed letter is a numeral, the psalm's own, `α′ om r`; nor the
-        // Odes, the ode's own, `(θ′ T)`)
+        // Odes, the ode's own, `(θ′ T)`; nor the Maccabees, the book's own,
+        // `inscr Μακκαβαιων α′ ℵAV`)
         (!sg.numerals && threeAt(toks, i, lemma))) &&
       // (round 8) the two parts of codex ℵ named in a remark, `hactenus Cod
       // Sin-Petr`, `inc Cod Frid-Aug` (1 Chr 11:22): not a version
@@ -1804,6 +1809,7 @@ const TEXT_MS: Readonly<Record<string, readonly string[]>> = {
   // Swete's text of the Odes is A (B has no Odes)
   odes: ["A"],
   // (B lacks the Maccabees: Swete's text is A)
+  "1macc": ["A"],
   "2macc": ["A"],
   "3macc": ["A"],
   "4macc": ["A"],
@@ -1889,8 +1895,9 @@ export function marginSiglum(ocr: string): string | null {
 
 /** Whether BOOK's sigla include lower-case letters (the Psalms of Solomon). */
 export const lowerSigla = (book: string) => book === "pssol";
-/** Whether BOOK's primed letters are numerals, never the Three, who never made its text. */
-export const numerals = (book: string) => book === "pssol" || book === "odes";
+/** Whether BOOK's primed letters are numerals, never the Three, who never made its text (the Psalms of Solomon, the Odes, the Maccabees). */
+export const numerals = (book: string) =>
+  book === "pssol" || book === "odes" || /^[1-4]macc$/u.test(book);
 /** How `parseApparatus` reads BOOK. */
 export const parseOpts = (book: string) => ({
   lowerSigla: lowerSigla(book),

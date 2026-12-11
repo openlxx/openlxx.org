@@ -3,6 +3,7 @@
 
 import { describe, expect, it } from "vitest";
 import {
+  parseOpts,
   alephIn,
   apparatusBand,
   apparatusRows,
@@ -2340,6 +2341,18 @@ describe("the last few leaves (#218, tooling round 10)", () => {
       ["Aᵃ"],
       ["Qᵃ"],
     ]);
+  });
+
+  it("reads a verse number after seqq as a verse, never a siglum (1 Macc 10:57)", () => {
+    const f = parse(HEAD + "10:57 ετους...εκατοστου cum seqq (58) coniung ℵ\n");
+    expect(f.problems).toEqual([]);
+    expect(f.lines[0].notes.flatMap((n) => n.readings.flatMap((r) => r.witnesses))).toEqual(["ℵ"]);
+  });
+
+  it("reads a primed letter in the Maccabees as a numeral, never the Three (1 Macc inscr)", () => {
+    const line = HEAD + "inscr Μακκαβαιων α′ ℵAV\n";
+    expect(parseApparatus(line, parseOpts("1macc")).problems).toEqual([]);
+    expect(parseApparatus(line).problems.join()).toMatch(/α′ is not a Greek manuscript/);
   });
 
   it("reads a last note with a supplied lemma and no siglum as unattributed (4 Macc 13:22)", () => {

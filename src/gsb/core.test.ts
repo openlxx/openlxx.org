@@ -8,6 +8,7 @@ import {
   compareKey,
   contextualAccent,
   decapitalize,
+  hasCoronis,
   diffHunks,
   dropThrowback,
   finalSigma,
@@ -176,6 +177,22 @@ describe("checks carried over from the Guile tests", () => {
       [1, "ΕΝ", "unresolved", ""],
       [2, "ΑΡΧΗ", "restored", "ἀρχῇ"],
     ]);
+
+    // a crasis with a coronis (ταὐτά) is no spelling of a capitalized ΤΑΥΤΑ
+    expect([
+      hasCoronis("ταὐτά"),
+      hasCoronis("κἀγὼ"),
+      hasCoronis("αὐτά"),
+      hasCoronis("ῥῆμα"),
+    ]).toEqual([true, true, false, false]);
+    const crasis: SpellingTable<string> = new EqualMap();
+    indexSpelling(crasis, foldKey("ταῦτα"), "ταῦτα");
+    const opening = [{ key: ["1", "1"], items: [{ ...fixture[0].items[0], word: "ΤΑΥΤΑ" }] }];
+    const withCrasis = [
+      ...opening,
+      { key: ["1", "2"], items: [{ ...fixture[0].items[2], word: "ταὐτά" }] },
+    ];
+    expect(decapitalize(withCrasis, crasis).verses[0].items[0].word).toBe("Ταῦτα");
 
     const forms: LemmaTable = new EqualMap();
     const stripped: LemmaTable = new EqualMap();
