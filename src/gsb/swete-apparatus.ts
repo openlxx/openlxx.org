@@ -387,11 +387,12 @@ const witnessAt = (toks: readonly string[], i: number, sg: Sigla) =>
  * Whether TOKS[I] is a place, never a siglum (round 8): a chapter's Roman
  * numeral or a verse after `usque` or `ad` (`usque XX 14`, `usque ad XVI
  * 21`, `usque 19`), a verse after `cf.` (`(cf. 21 : om A)`), `post` or
- * `ante` (Joel 2:18 `post 18 dist B`, a division after the verse).
+ * `ante` (Joel 2:18 `post 18 dist B`, a division after the verse), and a
+ * chapter after `exc` (1 Esd 8:1 `(Εζρ ubique exc IX 1)`).
  */
 const placeAt = (toks: readonly string[], i: number): boolean =>
   (/^(?:[0-9]+|[IVXLC]+)$/u.test(toks[i]) &&
-    /^(?:usque|ad|cf\.?|post|ante)$/u.test(toks[i - 1] ?? "")) ||
+    /^(?:usque|ad|cf\.?|post|ante|exc)$/u.test(toks[i - 1] ?? "")) ||
   // (a gap to another chapter, Ps 65:20 `ος ουκ...LXVIII 3 υποστασις`)
   (/^[IVXLC]{2,}$/u.test(toks[i]) &&
     /(?:\.{2,}|…|—)$/u.test(toks[i - 1] ?? "") &&

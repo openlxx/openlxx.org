@@ -1913,6 +1913,12 @@ describe("what wave 7 found (#218, tooling round 8)", () => {
       )
     ).toEqual(["1-2 ℵ* substitution ok", "1-2 ℵᶜ·ᵃ substitution ok", "1-2 ℵᶜ·ᵇ agrees ok"]);
     expect(kinds({ "2:18": "x" }, "2:18 post 18 dist B")).toEqual([" B remark verse"]);
+    // a chapter after `exc` is a place, not the sigla I and X (1 Esd 8:1)
+    expect(
+      kinds({ "8:1": "Ἔσρας" }, "8:1 {Ἔσρας} Εζρας A (Εζρ ubique exc IX 1)").filter((k) =>
+        / [IX]\b/u.test(k)
+      )
+    ).toEqual([]);
     expect(kinds("ἐξελθάτω", "2:16 {ἐξελθάτω} εξελθετω ℵ* (-θατω ℵᶜ·ᵃ postea -θετω) Qᵃ")).toEqual([
       "1 ℵ* substitution ok",
       "1 Qᵃ substitution ok",
