@@ -1,0 +1,13 @@
+book	scan	leaf	line	text	basis
+bel	oldtestgreek00unknuoft	614	0	margin Syr	image: the margin beside the first apparatus line prints Syr (the Syro-Hexapla, a version): no Greek manuscript collated, # collated - as in Daniel
+bel	oldtestgreek00unknuoft	614	0	27 ΜΝΑΣ Syrᵐᵍ	dropped: Syro-Hexapla margin, a Greek word in its margin (rule 21)
+bel	oldtestgreek00unknuoft	614	0	27 μαζας Syr	dropped: Syro-Hexapla (rule 21)
+bel	oldtestgreek00unknuoft	614	0	28 ειπαν Ιουδαιος γεγ. ο βασ.] tit adpinx ut vid περι του βασιλεως λεγουσι ως γεγονεν Ιουδαιος Syrᵐᵍ	dropped: Syro-Hexapla margin, a title it seems to add (rule 21)
+bel	oldtestgreek00unknuoft	614	0	31—32 ÷ ην (1°) Syr	dropped: Syro-Hexapla, its obelus at ἦν 1°; 87 is not cited for it (rule 21)
+bel	oldtestgreek00unknuoft	614	1	(hab 87ᵐᵍ)	dropped: Syr beside 87ᵐᵍ in (hab 87ᵐᵍ Syr): Syro-Hexapla (rule 21)
+bel	oldtestgreek00unknuoft	614	0	34 εις Βαβυλωνα Syr	dropped: Syro-Hexapla (rule 21)
+bel	oldtestgreek00unknuoft	614	1	οι επιβουλοι]	image: Swete numbers the note 31—32, his range the page file encodes as verse 32; written 1:31-32, the ref the tools accept (common 1:31-32)
+bel	oldtestgreek00unknuoft	614	1	87?	image (4x): the ? is printed raised after 87 (87ˀ), written on the line as the format says
+bel	oldtestgreek00unknuoft	614	1	in οι (1°) ο sup ras 87?	ambiguous: format: Swete says that in the first οι (of οἱ ἐπίβουλοι) the ο is over an erasure in 87; the parser gives 87? a substitution row reading οι with mark in (1°) besides the agrees row, which is wrong: 87 reads our text
+bel	oldtestgreek00unknuoft	614	2	γινώσκῳ	image (4x): Swete prints the reading accented, with iota subscript, and (sic): kept as printed
+bel	oldtestgreek00unknuoft	614	2	{γινώσκω}	supplied: Swete prints γινώσκῳ (sic) 87 alone; γινώσκω is the one word of 35 it spells

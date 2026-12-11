@@ -1,0 +1,67 @@
+book	scan	leaf	line	reading_a	reading_b	reading_c_first	chosen	basis
+bel	oldtestgreek00unknuoft	610	1	Ἔκ	Ἔκ	Ἐκ	Ἐκ	image (5x): smooth breathing (apostrophe shape) and no accent on capital E; OCR acute is wrong
+bel	oldtestgreek00unknuoft	610	1	Ἀμβακοὺμ	Ἀμβακοὺμ	Ἀμβακοὺμ	Ἁμβακοὺμ	image (5x): rough breathing (reversed comma, same shape as on ἱερεύς), not smooth; grave on ου
+bel	oldtestgreek00unknuoft	610	1	Ἰησοῦ,	Ἰησοῦ,	Ἰησοῦ,	Ἰησοῦ,	image (5x): smooth breathing on Ι; rough breathing and circumflex on Οὗτος
+bel	oldtestgreek00unknuoft	610	2	Ἀνθρωπός	“Ὗ +Ἀνθρωπός	Ἄνθρωπός	Ἄνθρωπός	image (6x): smooth breathing + acute on capital A (apostrophe then rising stroke), not a sign; acute on -πός before the enclitic τις; B junk is the verse number 2
+bel	oldtestgreek00unknuoft	610	2	ἣν	ἦν	ἦν	ἦν	image (3x): smooth breathing and circumflex on ἦν; acute on -κό- of προεστηκότας
+bel	oldtestgreek00unknuoft	610	2	6	ᾧ	ᾧ	ᾧ	class R6 (OCR letters differ): the other OCR reading agrees with c
+bel	oldtestgreek00unknuoft	610	2	συμβιωτὴς +2	συμβιωτὴς +2	συμβιωτὴς	συμβιωτὴς	class R3: OCR appended accent-row or margin junk; c read from the image strip
+bel	oldtestgreek00unknuoft	610	3	ϑκαὶ	καὶ	καὶ	καὶ	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
+bel	oldtestgreek00unknuoft	610	3	‘oi	οἱ	οἱ	οἱ	class R5: Latin-letter substitution in OCR; c read from the image strip
+bel	oldtestgreek00unknuoft	610	4	3 +Βαβυλώνιοι:	3 +Βαβυλώνιοι:	Βαβυλώνιοι·	Βαβυλώνιοι·	image (3x): raised point (ano teleia) after Βαβυλώνιοι, acute on ώ; OCR 3 is the margin verse number
+bel	oldtestgreek00unknuoft	610	5	“καὶ +4	“καὶ +4	καὶ	καὶ	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
+bel	oldtestgreek00unknuoft	610	7	Κύριον"	Κύριον"	Κύριον·	Κύριον·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
+bel	oldtestgreek00unknuoft	610	8	∅	καὶ	καὶ	καὶ	class R0: OCR lost the word in extraction; c read from the image strip
+bel	oldtestgreek00unknuoft	610	8	∅	εἶπεν	εἶπεν	εἶπεν	class R0: OCR lost the word in extraction; c read from the image strip
+bel	oldtestgreek00unknuoft	610	8	∅	ὁ	ὁ	ὁ	class R0: OCR lost the word in extraction; c read from the image strip
+bel	oldtestgreek00unknuoft	610	8	∅	βασιλεὺς	βασιλεὺς	βασιλεὺς	class R0: OCR lost the word in extraction; c read from the image strip
+bel	oldtestgreek00unknuoft	610	8	∅	τῷ	τῷ	τῷ	class R0: OCR lost the word in extraction; c read from the image strip
+bel	oldtestgreek00unknuoft	610	8	∅	Δανιήλ	Δανιήλ	Δανιήλ	image (3x): acute (not grave) on ή before the capitalized quotation (Διὰ, Μηδαμῶς)
+bel	oldtestgreek00unknuoft	610	8	∅	Διὰ	Διὰ	Διὰ	class R0: OCR lost the word in extraction; c read from the image strip
+bel	oldtestgreek00unknuoft	610	8	∅	τί	τί	τί	class R0: OCR lost the word in extraction; c read from the image strip
+bel	oldtestgreek00unknuoft	610	8	∅	οὐ	οὐ	οὐ	class R0: OCR lost the word in extraction; c read from the image strip
+bel	oldtestgreek00unknuoft	610	8	∅	προσκυνεῖς	προσκυνεῖς	προσκυνεῖς	class R0: OCR lost the word in extraction; c read from the image strip
+bel	oldtestgreek00unknuoft	610	8	∅	τῷ	τῷ	τῷ	class R0: OCR lost the word in extraction; c read from the image strip
+bel	oldtestgreek00unknuoft	610	8	∅	Βήλ;	Βήλ;	Βήλ;	class R0: OCR lost the word in extraction; c read from the image strip
+bel	oldtestgreek00unknuoft	610	8	∅	ὅκαὶ +5	καὶ	καὶ	class R0+R1: OCR lost the word in extraction; OCR fused/misread the superscript verse number into the word; c read from the image strip
+bel	oldtestgreek00unknuoft	610	9	αὐ +ρὴ	πρὸς	πρὸς	πρὸς	class R6 (OCR letters differ): the other OCR reading agrees with c
+bel	oldtestgreek00unknuoft	610	9	Bawdée	βασιλέα	βασιλέα	βασιλέα	class R5: Latin-letter substitution in OCR; c read from the image strip
+bel	oldtestgreek00unknuoft	610	9	Οὐδένα	Οὐδένα	Οὐδένα	Οὐδένα	image (3x): smooth breathing on Ου and Αυ; acute on δέ; grave on Αὐτὸς
+bel	oldtestgreek00unknuoft	610	9	ἐγὸ	ἐγὼ	ἐγὼ	ἐγὼ	class R6 (OCR letters differ): the other OCR reading agrees with c
+bel	oldtestgreek00unknuoft	610	9	Κύριον +5	Κύριον	Κύριον	Κύριον	class R3: OCR appended accent-row or margin junk; c read from the image strip
+bel	oldtestgreek00unknuoft	610	10	ayer	ἔχοντα	ἔχοντα	ἔχοντα	class R5: Latin-letter substitution in OCR; c read from the image strip
+bel	oldtestgreek00unknuoft	610	11	“εἶπεν	“εἶπεν	εἶπεν	εἶπεν	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
+bel	oldtestgreek00unknuoft	610	11	Οὗτος	Οὗτος	Οὗτος	Οὗτος	image (5x): smooth breathing on Ι; rough breathing and circumflex on Οὗτος
+bel	oldtestgreek00unknuoft	610	11	ἔστι +6	ἔστι +6	ἔστι	ἔστι	class R3: OCR appended accent-row or margin junk; c read from the image strip
+bel	oldtestgreek00unknuoft	610	12	ἡμέραν; +7	ἡμέραν; +7	ἡμέραν;	ἡμέραν;	class R3: OCR appended accent-row or margin junk; c read from the image strip
+bel	oldtestgreek00unknuoft	610	13	Δανιήλ	Δανιήλ	Δανιήλ	Δανιήλ	image (3x): acute (not grave) on ή before the capitalized quotation (Διὰ, Μηδαμῶς)
+bel	oldtestgreek00unknuoft	610	13	μηδείς	μηδείς	μηδείς	μηδείς	image (3x): acute before the enclitic (σε, ἐστιν, σοι, γε, ἐστιν) as printed
+bel	oldtestgreek00unknuoft	610	13	παραλογιζέσθω:	παραλογιζέσθω-"	παραλογιζέσθω·	παραλογιζέσθω·	image (3x): raised point (ano teleia) after the word; acute on έ
+bel	oldtestgreek00unknuoft	610	13	οὗτος +7	οὗτος +7	οὗτος	οὗτος	class R3: OCR appended accent-row or margin junk; c read from the image strip
+bel	oldtestgreek00unknuoft	610	14	πήλινός	πήλινός	πήλινός	πήλινός	image (3x): acute before the enclitic (σε, ἐστιν, σοι, γε, ἐστιν) as printed
+bel	oldtestgreek00unknuoft	610	14	χαλκοῦς:	χαλκοῦς:	χαλκοῦς·	χαλκοῦς·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
+bel	oldtestgreek00unknuoft	610	14	δέ	δέ	δέ	δέ	image (3x): acute before the enclitic (σε, ἐστιν, σοι, γε, ἐστιν) as printed
+bel	oldtestgreek00unknuoft	610	15	*xai	ὃκαὶ +8	καὶ	καὶ	class R5+R1: Latin-letter substitution in OCR; OCR fused/misread the superscript verse number into the word; c read from the image strip
+bel	oldtestgreek00unknuoft	610	16	ο	ὁ	ὁ	ὁ	class R7 (OCR dropped diacritics): the other OCR reading agrees with c
+bel	oldtestgreek00unknuoft	610	16	τους	τοὺς	τοὺς	τοὺς	class R7 (OCR dropped diacritics): the other OCR reading agrees with c
+bel	oldtestgreek00unknuoft	610	16	προεστήκοτας	προεστηκότας	προεστηκότας	προεστηκότας	image (3x): smooth breathing and circumflex on ἦν; acute on -κό- of προεστηκότας
+bel	oldtestgreek00unknuoft	610	16	του	τοῦ	τοῦ	τοῦ	class R7 (OCR dropped diacritics): the other OCR reading agrees with c
+bel	oldtestgreek00unknuoft	610	16	ἱερου	ἱεροῦ	ἱεροῦ	ἱεροῦ	class R7 (OCR dropped diacritics): the other OCR reading agrees with c
+bel	oldtestgreek00unknuoft	610	16	Και	καὶ	καὶ	καὶ	class R7 (OCR dropped diacritics): the other OCR reading agrees with c
+bel	oldtestgreek00unknuoft	610	16	εἰπεν	εἶπεν	εἶπεν	εἶπεν	class R7 (OCR dropped diacritics): the other OCR reading agrees with c
+bel	oldtestgreek00unknuoft	610	17	Ilapadeifare	Παραδείξατε	Παραδείξατε	Παραδείξατε	class R5: Latin-letter substitution in OCR; c read from the image strip
+bel	oldtestgreek00unknuoft	610	17	Βήλ"	Βήλ"	Βήλ·	Βήλ·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
+bel	oldtestgreek00unknuoft	610	18	μή	μή	μή	μή	image (3x): acute before the enclitic (σε, ἐστιν, σοι, γε, ἐστιν) as printed
+bel	oldtestgreek00unknuoft	610	18	97	ἢ	ἢ	ἢ	class R6 (OCR letters differ): the other OCR reading agrees with c
+bel	oldtestgreek00unknuoft	610	18	αὐτὰ +9	αὐτὰ +9	αὐτὰ	αὐτὰ	class R3: OCR appended accent-row or margin junk; c read from the image strip
+bel	oldtestgreek00unknuoft	610	19	Αὐτὸς	Αὐτὸς	Αὐτὸς	Αὐτὸς	image (3x): smooth breathing on Ου and Αυ; acute on δέ; grave on Αὐτὸς
+bel	oldtestgreek00unknuoft	610	19	Βήλ	Βήλ	Βήλ	Βήλ	image (3x): acute before the enclitic (σε, ἐστιν, σοι, γε, ἐστιν) as printed
+bel	oldtestgreek00unknuoft	610	19	αὐτά:	αὐτά:	αὐτά·	αὐτά·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
+bel	oldtestgreek00unknuoft	610	20	Τινέσθω	Τινέσθω	Γινέσθω	Γινέσθω	image (3x): Γ, not Τ; acute on έ
+bel	oldtestgreek00unknuoft	610	20	οὕτως:	οὕτως:	οὕτως·	οὕτως·	class R2: OCR renders the ano teleia (·) as " : or apostrophe, or drops the elision mark; c read from the image strip
+bel	oldtestgreek00unknuoft	610	22	πάντες	πάντες +ς	πάντες	πάντες	class R3: OCR appended accent-row or margin junk; c read from the image strip
+bel	oldtestgreek00unknuoft	610	22	"“ἦσαν	"ἦσαν	ἦσαν	ἦσαν	class R1: OCR fused/misread the superscript verse number into the word; c read from the image strip
+bel	oldtestgreek00unknuoft	610	22	ἑβδομήκοντα	ἑβδομήκοντ.	ἑβδομήκοντα	ἑβδομήκοντα	class R6 (OCR letters differ): the other OCR reading agrees with c
+bel	oldtestgreek00unknuoft	610	22	χωρὶς +10	ὶ +τὸ	χωρὶς	χωρὶς	image (3x): grave on ὶ; the 10 after it is the margin verse number
+bel	oldtestgreek00unknuoft	610	2	vids	υἱὸς	υἱὸς	υἱὸς	image (5x): grave on υἱὸς before capitalized name; rough breathing (reversed comma) on capital A of Ἁβάλ, acute on ά, comma
+bel	oldtestgreek00unknuoft	610	2	Ἀβάλ,	«ε +Ἀβάλ,	Ἁβάλ,	Ἁβάλ,	image (5x): grave on υἱὸς before capitalized name; rough breathing (reversed comma) on capital A of Ἁβάλ, acute on ά, comma

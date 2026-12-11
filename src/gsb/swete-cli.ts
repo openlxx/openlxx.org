@@ -1780,8 +1780,10 @@ function cmdApparatusDone(book: string, leafS: string): void {
   const schema = file.problems.length ? [] : apparatusProblems([apparatusPath(info, leaf)]);
   for (const p of file.problems) say(`fail: ${p}`);
   for (const p of schema) say(`fail: ${p}`);
-  if (file.lines.length === 0) say("fail: no notes yet: write them below the header");
-  if (file.problems.length || schema.length || file.lines.length === 0)
+  // A leaf whose every note rule 21 dropped (logged `dropped:`) has no notes and is done (#66).
+  const empty = file.lines.length === 0 && droppedText(info, leaf) === "";
+  if (empty) say("fail: no notes yet: write them below the header");
+  if (file.problems.length || schema.length || empty)
     die(`leaf ${leaf} is not done: fix the lines above and rerun`);
   const path = apparatusPath(info, leaf);
   // Rule 21: the OCR showed a version or the Three, and nothing is logged dropped.

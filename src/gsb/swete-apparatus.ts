@@ -1720,10 +1720,12 @@ export function alephIn(book: string, from: number, to: number): boolean {
   return r !== undefined && from <= r[1] && to >= r[0];
 }
 
-/** The manuscript of Swete's text where it is not B (Genesis to 46:28: A; Daniel's Seventy: 87). */
+/** The manuscript of Swete's text where it is not B (Genesis to 46:28: A; Daniel's, Susanna's and Bel's Seventy: 87). */
 const TEXT_MS: Readonly<Record<string, readonly string[]>> = {
   gen: ["A"],
   dan: ["87"],
+  sus: ["87"],
+  bel: ["87"],
   // (Swete's text of the Psalms of Solomon is r, round 10)
   pssol: ["r"],
 };
