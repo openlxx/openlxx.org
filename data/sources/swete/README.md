@@ -475,6 +475,27 @@ leaf numbers here; the images and OCR layers stay out of the repo
   Bibles; confirmed by the owner, 2026-12-07, #68). No
   subscription in the text; it is in the apparatus. Every page carries heavy
   handwritten ink and pencil notes, which are not text.
+- **1 Esdras** (leaves v2 149-181, pp. 129-161) is prose with `{P}`; it
+  opens in unaccented capitals (`{C1}{1}ΚΑΙ`). Unlike Wisdom, the numbers
+  Swete prints in parentheses, in the margin and inside the text, are the
+  traditional English (KJV) ones (his 1:4 holds `(5)` before κατὰ τὴν
+  γραφὴν), so they are ordinary `{=c:v}` markers (rule 7; coordinator's
+  call, 2026-12-10). They run ahead of his own through much of the book
+  (his 1:4-55 are common 1:5-58, 2:6-25 are 2:7-31, 3:14-23 are 3:15-24,
+  5:41-70 are 5:42-73, 6:8-33 are 6:9-34, 8:6-92 are 8:7-97 and 9:48-55
+  are 9:49-55), with numbers in the text elsewhere (3:9, 4:15, 4:59,
+  5:7-8, 5:22-30, 5:39, 6:3-4, 9:13); chapter 7 has none. A parenthesized number
+  inside the text gets its `{=c:v}` there; a Swete verse that starts with no
+  parenthesized number of its own runs on with the common verse in force
+  (`{12}{=1:13}`, with a `#` comment and a flag row), and where his own
+  number equals the common verse in force it is left bare (`{=5:23}` ...
+  `{23}`, one row, as Gen 22:4). Every printed line with a parenthesized
+  number has a `# margin:` / `# in-text:` comment. His 8:16 prints `(17)`
+  with `(20)` under it: `{16}{=8:17,20}`. No `(27)` is printed in chapter 5
+  (his 26 is `(26)`, his 27 `(28)`), so the table has no 5:27; and his 2:25
+  holds an in-text `(31)`, so the table has a 2:31. 449 rows, 1:1 to 9:55.
+  No subscription in the text; it is in the apparatus. Many pages carry
+  handwritten underlines, brackets and marks, which are not text.
 - **Editorial marks** in the text, such as Swete's asterisk at Gen 37:1 tied to
   a note, are apparatus and are left out.
 - **Daniel** is printed twice: the Old Greek (Chigi MS 87, `ΔΑΝΙΗΛ ΚΑΤΑ ΤΟΥΣ Ο'`)

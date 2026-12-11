@@ -1038,14 +1038,24 @@ function leafProblems(info: Info, leaf: number): string[] {
     ...own.map(([, n, sev, msg]) => `${sev} line ${n}: ${msg}`),
     // Failures the rest of the book shows: this leaf's order after a done
     // leaf before it, and a verse this leaf shares with another page file.
-    ...bookProblems(presentPages(info), info.first, info.last, info.step).flatMap(
-      ([l, n, sev, msg]) =>
-        sev === "fail" &&
-        (msg.includes("already at leaf")
-          ? (l === leaf) !== msg.includes(`already at leaf ${leaf} line`)
-          : l === leaf && !own.some((o) => o[1] === n && o[3] === msg))
-          ? [`fail: leaf ${l} line ${n}: ${msg}`]
-          : []
+    // Seen as status will see it once this leaf is stamped: a run-on into a
+    // done leaf after it is then one row, not a duplicate (1 Esdras leaf 173).
+    ...bookProblems(
+      presentPages(info).map(([l, pg]): LeafPage =>
+        l === leaf
+          ? [l, parsePage(setHeaderLine(readText(pagePath(info, l)), "done", "# done"))]
+          : [l, pg]
+      ),
+      info.first,
+      info.last,
+      info.step
+    ).flatMap(([l, n, sev, msg]) =>
+      sev === "fail" &&
+      (msg.includes("already at leaf")
+        ? (l === leaf) !== msg.includes(`already at leaf ${leaf} line`)
+        : l === leaf && !own.some((o) => o[1] === n && o[3] === msg))
+        ? [`fail: leaf ${l} line ${n}: ${msg}`]
+        : []
     ),
     // The same reconciliation collate writes: done never disagrees with it.
     ...(isCurrent(p, decisions)
