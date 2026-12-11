@@ -1623,7 +1623,8 @@ function cmdApparatusOcr(book: string, leafS: string, coords: string[]): void {
     say(
       `rule 21: ${versions.join(" ")} may be a version or the Three: leave each such citation out of the file and record it with ${SWETE} apparatus flag ${book} ${leaf} LINE TEXT 'dropped: ...'`
     );
-  for (const other of sharers(info, leaf))
+  // (a book whose notes are filed here, as tob-s's under tob, is no sharer)
+  for (const other of sharers(info, leaf).filter((b) => APPARATUS_IN[b] !== book))
     say(
       `leaf ${leaf} is shared with ${other}: write only ${book}'s notes here; ${other}'s go in its own file`
     );
@@ -2080,7 +2081,7 @@ function cmdApparatusBatches(sizeS: string | undefined): void {
   const todo: [Info, number[]][] = [];
   say("book     leaves        done  wip  FAIL  missing  no-page");
   for (const info of books()) {
-    if (info.first === null || info.last === null) continue;
+    if (info.first === null || info.last === null || info.book in APPARATUS_IN) continue;
     const by = new Map<string, number[]>();
     for (let leaf = info.first; leaf <= info.last; leaf += info.step) {
       const path = apparatusPath(info, leaf);
@@ -2132,9 +2133,22 @@ function cmdApparatusBatches(sizeS: string | undefined): void {
   batches.forEach((b, i) => say(`${pad(i + 1, 3)}  ${b}`));
 }
 
+/**
+ * Books whose notes Swete prints in another book's apparatus, and that book:
+ * Tobit's ℵ text stands under the B text on the same pages, with one
+ * apparatus for both, filed under `tob` (ℵ's readings are witnesses there).
+ */
+const APPARATUS_IN: Readonly<Record<string, string>> = { "tob-s": "tob" };
+
 function cmdApparatus(args: string[]): void {
   const [sub, ...r] = args;
   const n = r.length;
+  const host = sub !== "batches" ? APPARATUS_IN[r[0]] : undefined;
+  if (host !== undefined) {
+    die(
+      `${r[0]} has no apparatus files of its own: Swete prints one apparatus for it and ${host}, filed under ${host}: run ${SWETE} apparatus ${sub} ${host}${n > 1 ? ` ${r.slice(1).join(" ")}` : ""}`
+    );
+  }
   if (sub === "ocr" && n >= 2) return cmdApparatusOcr(r[0], r[1], r.slice(2));
   if (sub === "flag" && n === 5) return cmdApparatusFlag(r[0], r[1], r[2], r[3], r[4], false);
   if (sub === "flag" && n === 6 && r[0] === "--replace")

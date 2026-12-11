@@ -70,11 +70,11 @@ describe("gsb-swete merge on data/", () => {
     { timeout: MERGE_TIMEOUT },
     () => {
       const outputs = readdirSync(SWETE).filter(generated).sort();
-      expect(outputs.length).toBe(48);
+      expect(outputs.length).toBe(50);
       for (const f of outputs) rmSync(join(root, SWETE, f));
       const r = inCopy(() => swete(["merge"]));
       expect([r.code, r.stderr]).toEqual([0, ""]);
-      expect(r.stdout.split("\n").filter((l) => l.startsWith("wrote ")).length).toBe(48);
+      expect(r.stdout.split("\n").filter((l) => l.startsWith("wrote ")).length).toBe(50);
       for (const f of outputs) {
         expect(readFileSync(join(root, SWETE, f)).equals(readFileSync(join(SWETE, f))), f).toBe(
           true
@@ -318,7 +318,7 @@ describe("gsb-swete apparatus on data/", () => {
     expect(r.stdout).toMatch(/^ruth +570-576 +7 +0 +0 +0 +0$/m);
     // Every leaf is done now (#218), so no batch is left to cut.
     expect(r.stdout).toMatch(/^obad +69-71 +3 +0 +0 +0 +0$/m);
-    expect(r.stdout).toMatch(/^total +2072 leaves: 2072 done, 0 wip, 0 FAIL, 0 missing/m);
+    expect(r.stdout).toMatch(/^total +2106 leaves: 2106 done, 0 wip, 0 FAIL, 0 missing/m);
     expect(r.stdout).not.toMatch(/^[0-9]{3} {2}/m);
     expect(swete(["apparatus", "batches", "0"]).code).toBe(1);
   }, 60_000);
@@ -407,6 +407,13 @@ describe("gsb-swete apparatus on data/", () => {
     expect(done.code).toBe(1);
     expect(done.stdout).toContain("ℵ is not collated on this leaf");
     writeFileSync(join(root, file), was);
+  });
+  it("sends Tobit's ℵ text to tob's apparatus files, and leaves it out of the batches", () => {
+    const r = swete(["apparatus", "ocr", "tob-s", "840"]);
+    expect([r.code, r.stderr]).toEqual([
+      1,
+      "gsb-swete: tob-s has no apparatus files of its own: Swete prints one apparatus for it and tob, filed under tob: run npm run gsb:swete -- apparatus ocr tob 840\n",
+    ]);
   });
   it("answers bad arguments with its usage", () => {
     const r = swete(["apparatus", "nope"]);

@@ -1727,6 +1727,9 @@ const TEXT_MS: Readonly<Record<string, readonly string[]>> = {
   dan: ["87"],
   sus: ["87"],
   bel: ["87"],
+  // Tobit: ℵ's text is printed in full under B's, and the one apparatus
+  // cites it whatever the margin siglum (tob-s has no apparatus of its own)
+  tob: ["ℵ"],
   // (Swete's text of the Psalms of Solomon is r, round 10)
   pssol: ["r"],
 };
