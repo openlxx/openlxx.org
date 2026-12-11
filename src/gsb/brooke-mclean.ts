@@ -42,7 +42,7 @@ export const BM_SCANS: Readonly<Record<string, string>> = {
  * ⟨ ⟩ from their edition); then its hand and doubt (`*`, `ᵃ`, `ᵇ`, `?`,
  * `ᵐᵍ`).
  */
-const ONE = String.raw`(?:[A-Z][₀-₉]*|Δ[₀-₉]+|[a-z𝑏𝑖]₂?′?|[0-9]{1,3})(?:[*?¹²]|\p{Lm})*`;
+const ONE = String.raw`(?:[A-Z][₀-₉]*′?|Δ[₀-₉]+|[a-z𝑏𝑖]₂?′?|[0-9]{1,3})(?:[*?¹²]|\p{Lm})*`;
 const SIGLA_RX = new RegExp(`^(?:-?${ONE}|\\.(?=[0-9]))+$`, "u");
 /** `rell` (the rest of the leaf's witnesses), `omn` (all), witnesses too. */
 const ALL = new Set(["rell", "omn"]);
@@ -54,7 +54,7 @@ const ALL = new Set(["rell", "omn"]);
  * words read so far; add a new one here.)
  */
 const LATIN = new Set(
-  "pr bis corr add ss periere in ex part def des del alt ast fin deest desunt nunc mutila non liquet".split(
+  "pr bis corr add ad et ss periere in ex part def des del alt ast fin deest desunt nunc mutila non liquet".split(
     " "
   )
 );
@@ -62,7 +62,7 @@ const GREEK = /\p{Script=Greek}/u;
 
 /** The base of a siglum, its manuscript: `a₂ᵃ?` a₂, `b′` b′, `N*` N, `125` 125. */
 export const bmManuscript = (w: string): string =>
-  ALL.has(w) ? w : (/^(?:[0-9]+|[A-ZΔ][₀-₉]+|[A-Za-z𝑏𝑖]₂?′?)/u.exec(w)?.[0] ?? w);
+  ALL.has(w) ? w : (/^(?:[0-9]+|[A-ZΔ][₀-₉]+|[A-Z]|[a-z𝑏𝑖]₂?′?)/u.exec(w)?.[0] ?? w);
 
 /** Whether T, a token with its parentheses taken out, is a run of sigla; LAST: the reading's last run. */
 const isSigla = (t: string, last = false): boolean =>
@@ -123,6 +123,24 @@ export function splitSigla(run: string, witnesses: readonly string[]): string[] 
   });
 }
 
+/** T's parenthesized details, outermost (`ow(ponit post (11) ...)`: one). */
+const parens = (t: string): string[] => {
+  const out: string[] = [];
+  let depth = 0;
+  let from = 0;
+  for (let i = 0; i < t.length; i++) {
+    if (t[i] === "(" && depth++ === 0) from = i;
+    else if (t[i] === ")" && depth > 0 && --depth === 0) out.push(t.slice(from, i + 1));
+  }
+  return out;
+};
+
+/** T with its parenthesized details taken out, nested ones too. */
+const unparen = (t: string): string => {
+  const u = t.replace(/\([^()]*\)/gu, "");
+  return u === t ? t : unparen(u);
+};
+
 /** Split S at SEP outside every bracket: ( ) ⟨ ⟩ ⟦ ⟧ { }. */
 function splitTop(s: string, sep: string): string[] {
   const out: string[] = [];
@@ -156,7 +174,8 @@ function reading(given: string, witnesses: readonly string[], problems: string[]
   const detail = /\s*(⟦.*⟧)\s*$/u.exec(s);
   const body = detail ? s.slice(0, detail.index) : s;
   if (detail) marks.push(detail[1]);
-  const toks = splitTop(body, " ");
+  // (a Holmes–Parsons number set against the sigla, `c₂e₂⟨246⟩`, is a run of its own)
+  const toks = splitTop(body.replace(/([^\s(])⟨/gu, "$1 ⟨"), " ");
   // the sigla run(s) at the end, parentheses printed against them as marks
   let k = toks.length;
   const sigla: string[] = [];
@@ -165,17 +184,17 @@ function reading(given: string, witnesses: readonly string[], problems: string[]
     const t = toks[k - 1];
     const paren = /^\(.*\)$/u.test(t);
     // Holmes–Parsons numbers beside the edition's own sigla: `rell ⟨236.241⟩`
-    const hpRun = /^⟨([0-9.]+)\s*(\([^()]*\))?⟩$/u.exec(t);
-    const bare = t.replace(/\([^()]*\)/gu, "");
-    // (a doubt spaced after the sigla, `⟨κατελιπεν 18 uid⟩`, is a mark)
-    if (paren || (t === "uid" && k === toks.length)) tail.unshift(t);
+    const hpRun = /^⟨([0-9.*?\p{Lm}]+)\s*(\([^()]*\))?⟩$/u.exec(t);
+    const bare = unparen(t);
+    // (a doubt or hand spaced after the sigla, `⟨κατελιπεν 18 uid⟩`, `64 txt`, is a mark)
+    if (paren || (["uid", "txt", "mg"].includes(t) && k === toks.length)) tail.unshift(t);
     else if (hpRun) {
       sigla.unshift(...splitSigla(hpRun[1], witnesses));
       if (hpRun[2]) tail.unshift(hpRun[2]);
       if (!marks.includes("⟨HP⟩")) marks.push("⟨HP⟩");
     } else if (bare !== "" && isSigla(bare, sigla.length === 0)) {
       sigla.unshift(...splitSigla(bare, witnesses));
-      for (const m of t.matchAll(/\([^()]*\)/gu)) tail.unshift(m[0]);
+      tail.unshift(...parens(t));
     } else break;
     k--;
   }
@@ -219,14 +238,12 @@ function note(given: string, witnesses: readonly string[], problems: string[]): 
     const [l, r = ""] = s.endsWith("]") ? [s.slice(0, -1), ""] : close;
     const toks = splitTop(l, " ");
     let k = toks.length;
-    while (k > 0 && isSigla(toks[k - 1].replace(/\([^()]*\)/gu, ""), k === toks.length)) k--;
+    while (k > 0 && isSigla(unparen(toks[k - 1]), k === toks.length)) k--;
     return [
       {
         lemma: lemmaTokens(toks.slice(0, k).join(" ")),
         ours: false,
-        lemmaWitnesses: toks
-          .slice(k)
-          .flatMap((t) => splitSigla(t.replace(/\([^()]*\)/gu, ""), witnesses)),
+        lemmaWitnesses: toks.slice(k).flatMap((t) => splitSigla(unparen(t), witnesses)),
         readings: splitTop(r, " : ").map((x) => withHp(reading(x, witnesses, problems))),
       },
     ];
@@ -258,10 +275,12 @@ export interface BmLeaf {
   /** The `# witnesses` line, expanded (`expandWitnesses`); empty where it is missing. */
   readonly witnesses: readonly string[];
   readonly printed: string | null;
+  /** Whether a second, independent reading has been settled into it (`# proofread`). */
+  readonly proofread: boolean;
 }
 
 /** `inscr`, `subscr`, a verse (lettered in 3 Kingdoms: `2:35a`) or a range (`2:17-18`, `3:16-4:12`). */
-const REF = /^(?:inscr|subscr|[0-9]+:[0-9]+[a-z]*(?:-(?:[0-9]+:)?[0-9]+[a-z]*)?)$/u;
+const REF = /^(?:inscr|subscr|[0-9]+:[0-9]+[a-z]?(?:-(?:[0-9]+:)?[0-9]+[a-z]?)?)$/u;
 
 /** Parse a leaf file (format: data/sources/brooke-mclean/README.md, "The apparatus"). */
 export function parseBmLeaf(text: string): BmLeaf {
@@ -292,6 +311,12 @@ export function parseBmLeaf(text: string): BmLeaf {
     const witnesses = printed === null ? [] : expandWitnesses(printed);
     const local: string[] = [];
     const notes = splitTop(m[2], " | ").flatMap((x) => note(x, witnesses, local));
+    // a word of Greek and Latin (or Cyrillic) letters at once: a slip of the keyboard
+    const mixed = m[2]
+      .split(/[\s()⟨⟩⟦⟧{}[\]|:—,.;¦-]+/u)
+      .map((w) => w.replace(/Δ[₀-₉]+/gu, ""))
+      .filter((w) => GREEK.test(w) && /[A-Za-z\u0400-\u04FF]/u.test(w));
+    if (mixed.length > 0) local.push(`Greek and Latin letters in one word: ${mixed.join(" ")}`);
     // a minuscule not extant on the leaf: a misread siglum, or a Latin word
     // of siglum letters taken for sigla (add it to LATIN)
     const stray = new Set(
@@ -322,6 +347,7 @@ export function parseBmLeaf(text: string): BmLeaf {
     },
     witnesses: printed === null ? [] : expandWitnesses(printed),
     printed,
+    proofread: /^# proofread \S+ \S+$/mu.test(text),
   };
 }
 

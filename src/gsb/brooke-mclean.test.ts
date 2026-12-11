@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { bmCli, bmRows } from "./brooke-mclean-cli.js";
+import { bmCli, bmRows, bmStem } from "./brooke-mclean-cli.js";
 import {
   BM_APPARATUS,
+  BM_BOOKS,
   bmManuscript,
   expandWitnesses,
   parseBmLeaf,
@@ -105,16 +106,23 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     ).toEqual(["line 1: minuscules not in # witnesses: d"]);
   });
 
-  it("keeps Ruth's rows in step with its leaf files, every leaf without a problem", () => {
-    const leaves = readBmLeaves("ruth");
-    expect(leaves.map(([n]) => n)).toEqual([241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251]);
-    expect(leaves.flatMap(([, l]) => l.file.problems)).toEqual([]);
-    const { rows } = bmRows("ruth");
-    expect(readText(`${BM_APPARATUS}/08-ruth.tsv`)).toBe(
-      ROWS_HEADER + "\n" + rows.map((r) => r.join("\t") + "\n").join("")
-    );
-    // It reads Ruth's whole Swete text and its leaves: slower than 5s on CI.
-  }, 60_000);
+  it("keeps Ruth's leaves as they are", () => {
+    expect(readBmLeaves("ruth").map(([n]) => n)).toEqual([
+      241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251,
+    ]);
+  });
+
+  // every transcribed book: no leaf with a problem, each one proofread, the rows in step
+  for (const book of [...BM_BOOKS].filter((b) => readBmLeaves(b).length > 0))
+    it(`keeps ${book}'s rows in step with its leaf files, every leaf proofread`, () => {
+      const leaves = readBmLeaves(book);
+      expect(leaves.flatMap(([n, l]) => l.file.problems.map((p) => `${n}: ${p}`))).toEqual([]);
+      expect(leaves.filter(([, l]) => !l.proofread).map(([n]) => n)).toEqual([]);
+      const { rows } = bmRows(book);
+      expect(readText(`${BM_APPARATUS}/${bmStem(book)}.tsv`)).toBe(
+        ROWS_HEADER + "\n" + rows.map((r) => r.join("\t") + "\n").join("")
+      );
+    }, 120_000);
 
   it("shows usage, and names the fix for a wrong book", async () => {
     expect((await bmCli([])).stdout).toContain(
@@ -123,7 +131,7 @@ describe("Brooke–McLean's apparatus (#219)", () => {
     const r = await bmCli(["rows", "nosuch"]);
     expect([r.code, r.stderr]).toEqual([
       2,
-      "unknown book 'nosuch': use its id in data/books.tsv (ruth)\n",
+      "unknown book 'nosuch': use its id in data/books.tsv (ruth, 1kgdms)\n",
     ]);
   });
 });
