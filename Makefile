@@ -113,11 +113,12 @@ gsb: ## Rebuild the Greek Source Bible word tables (data/greek/) and reports fro
 	$(JS_EXEC) run --silent gsb:build
 
 .PHONY: gsb/check
-gsb/check: ## Verify the committed data/greek/ tables and reports match their sources
+gsb/check: ## Verify the committed data/greek/ tables, reports and Swete apparatus tables match their sources
 	if ! [[ -d ./node_modules ]]; then \
 		$(JS_EXEC) $(JS_INSTALL); \
 	fi
 	$(JS_EXEC) run --silent gsb:build:check
+	$(JS_EXEC) run --silent gsb:swete -- apparatus rows --check
 
 .PHONY: gsb/lint
 gsb/lint: ## Check the Greek Source Bible translation files (data/translation/) and concordance

@@ -284,6 +284,30 @@ describe("gsb-swete apparatus on data/", () => {
     expect(r.stdout).toMatch(/7 done leaves, .* \(100\.0%\): 0 unmatched, 0 ambiguous/);
     expect(readFileSync(join(root, rows)).equals(readFileSync(rows))).toBe(true);
   });
+  it("finds every committed table fresh, and fails on a stale one (#352)", () => {
+    const ok = inCopy(() => swete(["apparatus", "rows", "--check"]));
+    expect([ok.code, ok.stderr, ok.stdout]).toEqual([
+      0,
+      "",
+      "apparatus rows: 0 tables out of date\n",
+    ]);
+    const jer = join(root, `${SWETE}/apparatus/48-jer.tsv`);
+    const committed = readFileSync(jer, "utf8");
+    // main's stale table before #352: Jer 23:9's title had moved the words on by three
+    const stale = committed.replace("\t23:9\t4\tΣυνετρίβη\t", "\t23:9\t1\tΣυνετρίβη\t");
+    expect(stale).not.toBe(committed);
+    writeFileSync(jer, stale);
+    try {
+      const r = inCopy(() => swete(["apparatus", "rows", "--check"]));
+      expect([r.code, r.stdout]).toEqual([
+        1,
+        `  ${SWETE}/apparatus/48-jer.tsv: stale -- run npm run gsb:swete -- apparatus rows jer\n` +
+          "apparatus rows: 1 tables out of date\n",
+      ]);
+    } finally {
+      writeFileSync(jer, committed);
+    }
+  }, 300_000);
   it("shows every leaf of Ruth done", () => {
     const r = inCopy(() => swete(["apparatus", "status", "ruth"]));
     expect([r.code, r.stdout.split("\n").at(-2)]).toEqual([0, "7 done, 0 wip, 0 FAIL, 0 missing"]);
