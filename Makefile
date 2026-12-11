@@ -186,6 +186,13 @@ gsb/uses: ## List every literal-layer use of a lemma with its sense and English 
 	fi
 	$(JS_EXEC) run --silent gsb:uses -- "$(LEMMA)"
 
+.PHONY: gsb/kaige
+gsb/kaige: ## Count the #222 kaige style markers per chapter into data/reports/kaige/markers.tsv
+	if ! [[ -d ./node_modules ]]; then \
+		$(JS_EXEC) $(JS_INSTALL); \
+	fi
+	$(JS_EXEC) run --silent gsb:kaige
+
 .PHONY: gsb/swete/doctor
 gsb/swete/doctor: ## Check the Swete transcription prerequisites (ffmpeg, Tesseract, grc model, cache)
 	if ! [[ -d ./node_modules ]]; then \

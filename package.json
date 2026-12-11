@@ -20,6 +20,7 @@
     "gsb:build:check": "tsx src/gsb/build.ts --check",
     "gsb:db": "tsx src/gsb/db-cli.ts",
     "gsb:fetch": "tsx src/gsb/fetch.ts",
+    "gsb:kaige": "tsx src/gsb/kaige-cli.ts",
     "gsb:literal": "tsx src/gsb/literal-cli.ts",
     "gsb:literal:check": "tsx src/gsb/literal-cli.ts check",
     "gsb:lint": "tsx src/gsb/check.ts",
