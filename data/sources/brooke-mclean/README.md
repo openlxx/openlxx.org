@@ -118,6 +118,14 @@ manuscripts are II.1 leaves 11-12 and II.2 leaf 13. What differs from Ruth:
   our 23:30 and its 23:41 our 23:31b. The leaf files keep the page's
   numbers, so those notes match no words (`unmatched`).
 
+**The Lucianic manuscripts** (#222 rule 4), from the list of manuscripts
+(II.1 leaves 11-12, read on the scan; II.2 leaf 13 keeps the symbols for
+Kings). The list gives each siglum the number of Rahlfs' catalog, which
+keeps Holmes–Parsons' numbers for these, and the library, which matches
+Holmes–Parsons' manuscript of that number: b′ is 19 (Rome, Chigi R. vi. 38), 𝑏 is 108 (Vat. Gr. 330), and
+b is the two agreeing ("b = b′ + 𝑏"); o is 82 (Coislin 3), c₂ is 127
+(Moscow, Syn. Libr. Gr. 31) and e₂ is 93 (Brit. Mus. Royal 1 D. ii).
+
 The family grouping is the sigla: the edition groups its minuscules by the
 letters it gives them, and prints them together (in Ruth `glnoptvwe₂`
 often stand together, `MNhikmqrub₂`, `bcx`, `dejs` and `efjs`). The sigla

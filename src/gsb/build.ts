@@ -86,6 +86,7 @@ import {
   writeString,
 } from "./guile.js";
 import { bookField, bookFileStem, type BookRow, readBooks } from "./translation.js";
+import { lucianicBuildOutputs } from "./lucianic.js";
 import { ourTextOutputs } from "./our-text.js";
 import { B_ALONE, bAloneReport, UNRESOLVED, unresolvedReport } from "./witnesses.js";
 
@@ -1073,6 +1074,8 @@ function main(args: string[], io: Io): void {
   // Our text, without the asterisked material (#222, ./our-text.ts).
   const greek = new Map(outputs);
   for (const [path, text] of ourTextOutputs((p) => greek.get(p) ?? "")) output(path, text);
+  // Our text of Kingdoms: the Lucianic reading in the revised stretches (#222 rule 4, ./lucianic.ts).
+  for (const [path, text] of lucianicBuildOutputs((p) => greek.get(p) ?? "")) output(path, text);
   writeOutputs(outputs, options.check, io);
 }
 

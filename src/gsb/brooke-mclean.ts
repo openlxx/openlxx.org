@@ -144,7 +144,7 @@ const unparen = (t: string): string => {
 };
 
 /** Split S at SEP outside every bracket: ( ) ⟨ ⟩ ⟦ ⟧ { }. */
-function splitTop(s: string, sep: string): string[] {
+export function splitTop(s: string, sep: string): string[] {
   const out: string[] = [];
   let depth = 0;
   let from = 0;
