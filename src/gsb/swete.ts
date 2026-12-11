@@ -137,7 +137,7 @@ export type Chapter = number | string;
 
 /** A parsed marker (`parse-marker`); an unknown one is {k: "bad"}. */
 export type Marker =
-  | { k: "chapter"; n: Chapter }
+  | { k: "chapter"; n: Chapter; skip?: true }
   | { k: "verse"; n: number; kind: "plain" | "skip" | "again" | "title" }
   | { k: "verse"; n: number; kind: "letter"; letter: string }
   | { k: "common"; c: number; v: number; part: string }
@@ -157,6 +157,7 @@ export type Item = string | Marker;
 export function parseMarker(s: string): Marker | null {
   let m: RegExpExecArray | null;
   if ((m = /^C([0-9]+)$/.exec(s))) return { k: "chapter", n: Number(m[1]) };
+  if ((m = /^C([0-9]+)!$/.exec(s))) return { k: "chapter", n: Number(m[1]), skip: true };
   if ((m = /^C([A-Z])$/.exec(s))) return { k: "chapter", n: m[1] };
   if ((m = /^([0-9]+)$/.exec(s))) return { k: "verse", n: Number(m[1]), kind: "plain" };
   if ((m = /^([0-9]+)!$/.exec(s))) return { k: "verse", n: Number(m[1]), kind: "skip" };
@@ -581,6 +582,7 @@ export function bookProblems(
     let pendingText = false;
     let depth: number | null = opens ? 0 : null;
     let hyphen = false;
+    let reopened = false;
     const acc: Problem[] = [];
     const add = (sev: "fail" | "warn", msg: string) => acc.push([where[0], where[1], sev, msg]);
     const seq = (msg: string) => add("fail", msg);
@@ -659,6 +661,7 @@ export function bookProblems(
             }
           } else {
             const n = ev.n;
+            reopened = ev.skip === true;
             const base: Chapter | null =
               typeof ch === "string" ? (numbered ? numbered[0] : null) : ch;
             if (
@@ -671,7 +674,11 @@ export function bookProblems(
               const old = ch;
               ch = n;
               v = "after-chapter";
-              if (base !== null && n !== (base as number) + 1) {
+              if (ev.skip && base !== null && n === (base as number) + 1) {
+                seq(
+                  `{C${n}!} marks Swete's chapter as out of sequence, but it follows ${base}: write {C${n}}`
+                );
+              } else if (!ev.skip && base !== null && n !== (base as number) + 1) {
                 seq(
                   `Swete chapter {C${n}} after chapter ${base}${typeof old === "string" ? ` (a chapter resumed after section ${old} is {C${base}})` : ""}`
                 );
@@ -723,7 +730,9 @@ export function bookProblems(
             const before = ch !== null ? (sweteSeen.get([ch, n]) ?? null) : null;
             v = n;
             ref = ch !== null ? { c: ch, v: n, part: "", explicit: true } : null;
-            if (!(before || ch === null)) {
+            // A chapter reopened out of sequence ({C36!}) may resume a number
+            // printed before, on a leaf this run need not hold (Sirach 36:16b).
+            if (!(before || ch === null || reopened)) {
               seq(
                 `{${n}!!} marks a number Swete prints a second time, but chapter ${show(ch)} has no {${n}} before it`
               );
