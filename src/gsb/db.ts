@@ -80,6 +80,7 @@ import {
 } from "./translation.js";
 import { plainText } from "../council/footnotes.js";
 import { BM_APPARATUS, bmManuscript, readBmLeaves } from "./brooke-mclean.js";
+import { notesFiles, rowsPath as hpRowsPath } from "./holmes-parsons.js";
 import { editDistance } from "./swete-apparatus.js";
 import {
   APPARATUS,
@@ -993,20 +994,35 @@ export function* writeSql(options: WriteOptions = {}): Generator<string> {
         ["source", "book", "leaf", "collated"],
         [...readCollated(APPARATUS, id)].map(([k, c]) => ["swete", id, Number(k.split(":")[1]), c])
       );
-      // Brooke–McLean's Greek manuscripts (#219), the same row format;
-      // `collated` is the leaf's `# witnesses` line.
-      yield* insert(
-        "witness_readings",
-        WITNESS_COLUMNS,
-        readApparatusRows(`${BM_APPARATUS}/${bookFileStem(book)}.tsv`).map((r) =>
-          witnessValues(r, "brooke-mclean", bmManuscript)
-        )
-      );
-      yield* insert(
-        "witness_leaves",
-        ["source", "book", "leaf", "collated"],
-        readBmLeaves(id).map(([leaf, l]) => ["brooke-mclean", id, leaf, l.printed])
-      );
+      // The other editions' Greek manuscripts, in the same row format:
+      // Brooke–McLean (#219; `collated` is the leaf's `# witnesses` line)
+      // and Holmes–Parsons (#220; its witness is its manuscript number).
+      const editions = [
+        {
+          source: "brooke-mclean",
+          rows: `${BM_APPARATUS}/${bookFileStem(book)}.tsv`,
+          ms: bmManuscript,
+          leaves: readBmLeaves(id).map(([leaf, l]) => [leaf, l.printed] as const),
+        },
+        {
+          source: "holmes-parsons",
+          rows: hpRowsPath(book),
+          ms: (w: string) => w,
+          leaves: notesFiles(id).map((f) => [f.leaf, null] as const),
+        },
+      ];
+      for (const e of editions) {
+        yield* insert(
+          "witness_readings",
+          WITNESS_COLUMNS,
+          readApparatusRows(e.rows).map((r) => witnessValues(r, e.source, e.ms))
+        );
+        yield* insert(
+          "witness_leaves",
+          ["source", "book", "leaf", "collated"],
+          e.leaves.map(([leaf, c]) => [e.source, id, leaf, c])
+        );
+      }
     }
     // ponytail: Psalms only, the one book the site sets as poetry lines (#88);
     // Proverbs, Job and the rest have the markers too, add them here to show theirs.

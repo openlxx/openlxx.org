@@ -1,0 +1,103 @@
+// Holmes–Parsons notes (#220): parsing, matching to our text, and the
+// committed rows.
+
+import { describe, expect, it } from "vitest";
+import {
+  hpRows,
+  kindOf,
+  main,
+  matchBySpelling,
+  NOTES_HEADER,
+  parseNotes,
+} from "./holmes-parsons.js";
+
+const file = (...lines: string[]) => [`# leaf`, NOTES_HEADER, ...lines].join("\n") + "\n";
+
+describe("parseNotes", () => {
+  it("reads note lines, marks optional", () => {
+    expect(
+      parseNotes(file("1:1\tλιμὸς\t\tλοιμος\t75, Cat. Nic.\tsic", "1:1\tἀνὴρ\tom\t\t53"))
+    ).toEqual([
+      {
+        ref: "1:1",
+        lemma: "λιμὸς",
+        op: "",
+        reading: "λοιμος",
+        witnesses: ["75", "Cat. Nic."],
+        marks: "sic",
+      },
+      { ref: "1:1", lemma: "ἀνὴρ", op: "om", reading: "", witnesses: ["53"], marks: "" },
+    ]);
+  });
+  it("refuses versions, Latin Fathers, editions and the Three (rule 21)", () => {
+    for (const w of [
+      "Arm. 1.",
+      "Georg.",
+      "Slav.",
+      "Ambr.",
+      "Compl.",
+      "Alex.",
+      "Ald.",
+      "α′",
+      "Sym.",
+      "Theod.",
+    ])
+      expect(() => parseNotes(file(`1:1\tλιμὸς\t\tλοιμος\t75, ${w}`))).toThrow(
+        /not a Greek manuscript/
+      );
+  });
+  it("refuses a malformed line", () => {
+    expect(() => parseNotes(file("1:1\tλιμὸς\tadd\tλοιμος\t75"))).toThrow(/op add/);
+    expect(() => parseNotes(file("i\tλιμὸς\t\tλοιμος\t75"))).toThrow(/c:v/);
+  });
+});
+
+describe("matching", () => {
+  const words = ["καὶ", "ἐπορεύθη", "ἀνὴρ", "ἀπὸ", "Βαιθλέεμ", "τῆς", "Ἰούδα"];
+  it("matches a Sixtine spelling to our word, never a short word to another", () => {
+    expect(matchBySpelling("Βηθλεὲμ", words)).toEqual([5, 5]);
+    expect(matchBySpelling("ἀπὸ Βηθλεὲμ", words)).toEqual([4, 5]);
+    expect(matchBySpelling("δύο", words)).toBeNull();
+  });
+  it("reckons the kind against our words", () => {
+    expect(kindOf("", "Βαιθλεεμ", "Βαιθλέεμ")).toBe("agrees");
+    expect(kindOf("", "Βιθλεεμ", "Βαιθλέεμ")).toBe("substitution");
+    expect(kindOf("", "Ιουδα της", "τῆς Ἰούδα")).toBe("transposition");
+    expect(kindOf("om", "της", "τῆς")).toBe("omission");
+    expect(kindOf("pr", "της", "Ἰούδα")).toBe("addition");
+  });
+  it("writes a row per witness, a note's readings sharing line and note, and reports what is not our text", () => {
+    const { rows, mismatches } = hpRows(
+      "ruth",
+      [
+        {
+          leaf: 279,
+          text: file(
+            "1:1\tΒηθλεὲμ\t\tΒαιθλεεμ\tII",
+            "1:1\tΒηθλεὲμ\t\tΒιθλεεμ\t58, 63",
+            "1:1\tδύο\tom\tδυο\tII"
+          ),
+        },
+      ],
+      new Map([["1:1", words]])
+    );
+    expect(rows.map((r) => [r[3], r[4], r[7], r[9], r[10], r[14]])).toEqual([
+      ["1", "1", "5", "II", "agrees", "ok"],
+      ["1", "1", "5", "58", "substitution", "ok"],
+      ["1", "1", "5", "63", "substitution", "ok"],
+      ["1", "2", "", "II", "omission", "unmatched"],
+    ]);
+    expect(mismatches.map((m) => [m.lemma, m.status])).toEqual([
+      ["Βηθλεὲμ", "spelling"],
+      ["δύο", "unmatched"],
+    ]);
+  });
+});
+
+describe("the committed rows", () => {
+  it("are what the notes give (npm run gsb:holmes-parsons -- rows ruth)", () => {
+    const r = main(["check", "ruth"]);
+    expect(r.stderr).toBe("");
+    expect(r.code).toBe(0);
+  });
+});

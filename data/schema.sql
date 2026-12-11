@@ -418,14 +418,17 @@ CREATE TABLE nt_variants (
 -- note of an edition's apparatus. Sources are kept apart, never merged:
 -- 'swete', Swete's own apparatus (data/sources/swete/apparatus/, format in
 -- its README, "The apparatus"), for the Old Testament outside the
--- deuterocanon, and 'brooke-mclean', the Larger Cambridge Septuagint's
+-- deuterocanon; 'brooke-mclean', the Larger Cambridge Septuagint's
 -- Greek manuscripts (data/sources/brooke-mclean/, #219; so far Ruth; its
 -- sigla as printed, minuscules a-z and a₂-e₂, b′ and italic 𝑏, Holmes-Parsons
--- numbers with the mark '⟨HP⟩', 'rell' the rest). Greek manuscripts only (rule 21): versions and the Three
+-- numbers with the mark '⟨HP⟩', 'rell' the rest); and 'holmes-parsons'
+-- (data/sources/holmes-parsons/, #220), whose witness is its manuscript
+-- number ('II', '15') or a Greek Father, and whose lemma is the Sixtine
+-- text's (matched is ours). Greek manuscripts only (rule 21): versions and the Three
 -- are dropped in the transcription. A note's rows share source, book, leaf,
 -- line and note; the text we print does not change.
 CREATE TABLE witness_readings (
-  source     TEXT NOT NULL,     -- 'swete', 'brooke-mclean'
+  source     TEXT NOT NULL,     -- 'swete', 'brooke-mclean', 'holmes-parsons'
   book       TEXT NOT NULL,
   ref        TEXT,              -- the verse of the lemma's first word (verses.ref); NULL where unmatched
   first      INTEGER,           -- the lemma's first and last word (words.n)
@@ -460,12 +463,13 @@ CREATE INDEX witness_readings_ref ON witness_readings(ref);
 -- not cite reads the text he prints (B; A in Genesis to 46:28, ℵ in Psalms
 -- 105:27-137:6, 87 in Daniel).
 CREATE TABLE witness_leaves (
-  source   TEXT NOT NULL,     -- 'swete', 'brooke-mclean'
+  source   TEXT NOT NULL,     -- 'swete', 'brooke-mclean', 'holmes-parsons'
   book     TEXT NOT NULL,
-  leaf     INTEGER NOT NULL,  -- transcription_pages.leaf (Brooke-McLean: its own scan's leaf)
+  leaf     INTEGER NOT NULL,  -- transcription_pages.leaf (the others: their own scan's leaf)
   collated TEXT,              -- the margin siglum as printed, the manuscripts collated besides
                               -- the text's own: 'AF', 'ℵAQΓ', 'D𝐸F'; '-' none; NULL where not written
-                              -- (Brooke-McLean: the Greek sigla printed above its notes, 'AMNa-km-ya₂b₂e₂')
+                              -- (Brooke-McLean: the Greek sigla printed above its notes, 'AMNa-km-ya₂b₂e₂';
+                              -- Holmes-Parsons: NULL, it prints none)
   PRIMARY KEY (source, book, leaf)
 );
 

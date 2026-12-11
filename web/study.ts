@@ -10,6 +10,16 @@ import { plainText } from "../src/council/footnotes.js";
 import { parseTag } from "../src/gsb/literal-english.js";
 import { manuscript } from "../src/gsb/swete-apparatus.js";
 import { BM_BOOKS } from "../src/gsb/brooke-mclean.js";
+
+/**
+ * The editions besides Swete's apparatus (#217), each shown on its own in
+ * the verse's panel: its StudyVerse field and the books it covers.
+ */
+const EDITIONS = [
+  { source: "brooke-mclean", field: "brookeMcLean", covers: (b: string) => BM_BOOKS.has(b) },
+  // Holmes–Parsons (#220) covers the whole Old Testament.
+  { source: "holmes-parsons", field: "holmesParsons", covers: () => true },
+] as const;
 import { collatedManuscripts, textManuscript } from "../src/gsb/witnesses.js";
 import {
   chapterHref,
@@ -61,7 +71,7 @@ export interface VariantRow {
   last: number;
   /** The note it belongs to: source, leaf, line and note joined. */
   note: string;
-  /** Its edition: 'swete' (where absent too), or another source of witness_readings ('brooke-mclean'). */
+  /** Its edition: 'swete' (where absent too), or another source of witness_readings ('brooke-mclean', 'holmes-parsons'). */
   source?: string;
   witness: string;
   kind: string;
@@ -214,7 +224,7 @@ export async function queryStudy(
      ORDER BY l.book, l.leaf`,
     slugs
   );
-  // The other editions' books gathered so far (Brooke–McLean, #219).
+  // The other editions' books gathered so far (Brooke–McLean #219, Holmes–Parsons #220).
   const gathered = await db.all<{ source: string; book: string }[]>(
     `SELECT DISTINCT l.source, l.book FROM witness_leaves l JOIN books b ON b.id = l.book
      WHERE l.source <> 'swete' AND b.slug IN (SELECT value FROM json_each(?))`,
@@ -353,9 +363,14 @@ export function assembleStudy(
     variantRows.filter((r) => (r.source ?? "swete") === "swete"),
     (r) => r.ref
   );
-  const bmOf = groupBy(
-    variantRows.filter((r) => r.source === "brooke-mclean"),
-    (r) => r.ref
+  const othersOf = new Map(
+    EDITIONS.map((e) => [
+      e.source,
+      groupBy(
+        variantRows.filter((r) => r.source === e.source),
+        (r) => r.ref
+      ),
+    ])
   );
   const segsOf = groupBy(segmentRows, (r) => r.ref);
   const sensesOf = groupBy(senseRows, (r) => r.lemma);
@@ -414,14 +429,21 @@ export function assembleStudy(
         };
       });
       const variants = verseVariants(variantsOf.get(item.ref) ?? [], words.at(-1)?.n ?? 0);
-      // Brooke–McLean (#219): its notes where its book is gathered, null
-      // where the book is in its public-domain parts but not gathered yet.
+      // The other editions: their notes where the book is gathered, null
+      // where the edition covers the book but it is not gathered yet.
       const book = item.ref.split(".")[0];
-      const brookeMcLean = gathered.has(`brooke-mclean ${book}`)
-        ? verseVariants(bmOf.get(item.ref) ?? [], words.at(-1)?.n ?? 0)
-        : BM_BOOKS.has(book)
-          ? null
-          : undefined;
+      const others = EDITIONS.flatMap((e): [string, Variant[] | null][] =>
+        gathered.has(`${e.source} ${book}`)
+          ? [
+              [
+                e.field,
+                verseVariants(othersOf.get(e.source)?.get(item.ref) ?? [], words.at(-1)?.n ?? 0),
+              ],
+            ]
+          : e.covers(book)
+            ? [[e.field, null]]
+            : []
+      );
       const verse: StudyVerse = {
         kind: "verse",
         ref: item.ref,
@@ -443,7 +465,7 @@ export function assembleStudy(
             : undefined,
         ...(variants.length && { variants }),
         ...(coverage.has(item.ref) && { coverage: coverage.get(item.ref) }),
-        ...(brookeMcLean !== undefined && { brookeMcLean }),
+        ...Object.fromEntries(others),
       };
       return verse;
     });
