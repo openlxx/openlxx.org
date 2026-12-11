@@ -324,3 +324,36 @@ at about a dozen places and left out; Jacob of Nisibis (Syriac) and the
   Father whose name broke across two leaves). All are fixed. Accent and
   breathing differences in the readings (about 170 lines) are not counted.
 
+
+## 2 Kingdoms
+
+Done 2026-12-08 (method `hp-kgdms-1`): copy A leaves 441–542, the whole
+book (24 chapters), all from copy B (`06-2Kings.pdf`, pages 3–104, page =
+leaf − 438). Neither copy lacks or repeats a page. Copy B has no preface to
+2 Kingdoms (copy A's leaves 439–440); the appendix (leaves 543–544) is left
+out, as before. From 10:1 this is one of B's *kaige* stretches (#222).
+
+| | |
+|---|---|
+| Leaves | 102 |
+| Note lines | 12,444 |
+| Rows | 35,954; 32,553 `ok` |
+| Witnesses | 33 manuscripts (II, III, X, XI and 29 minuscules) and 13 Greek Fathers |
+| Lucianic rows | 19: 1,693; 82: 2,460; 93: 2,966; 108: 2,708 (127 is not cited) |
+| Lemmas not our text | 1,920: 1,338 matched by spelling, 8 in a neighboring verse, 497 unmatched (spread through the book), 77 ambiguous |
+| Doubtful print | 95 `ambiguous:` marks |
+
+**Accuracy.** 10 leaves (444, 455, 466, 477, 488, 499, 510, 521, 532,
+540) were transcribed again from the image and compared: **19 errors in
+3,200 rows (0.59%)**; in the Lucianic rows **13 in 904**. Every error was
+a reading, not a witness number: 11 of them on one leaf whose agent had
+copied the base reading for "sic, nisi X" instead of applying X. All 358
+such lines in the book were then checked: 43 were unapplied (24 with a
+Lucianic witness) and are fixed, as are the spot check's other errors. The
+`sic infra` lines (199) were checked again on the images and were all
+right.
+
+**Printed oddities kept as printed and flagged** (`ambiguous:`): 85 in
+"19, 85, 93, 108" at 20:17 (82?), 147 once and
+217 at 2:22 (247?); the verse heads XXX–XXXI are not printed at
+23:29–31 (leaf 536), so those notes are under 23:29.
