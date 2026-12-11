@@ -613,6 +613,27 @@ leaf numbers here; the images and OCR layers stay out of the repo
   ἐπιδόντος ...) run on with 38:34, as printed. Witness marks `¶`/`§` in
   the text are kept; the subscription is in the apparatus only; the heavy
   ink and pencil notes are not text. 1,372 rows, 1:1 to 51:30.
+- **2 Maccabees** (leaves v3 686-732, pp. 662-708) is Codex A's text, set
+  as prose like 3 Maccabees (`{P}` at indented lines; `{P}{Cn}{1}` for a
+  chapter on an indented line, none for one opening mid-line; a capital
+  after a wide space inside a line is no `{P}`). It opens in unaccented
+  capitals (`ΤΟΙΣ ἀδελφοῖς`); the title `ΜΑΚΚΑΒΑΙΩΝ Β` is not text. The
+  second letter (`Καὶ οἱ ἐν τῇ Ἰουδαίᾳ ...`, 1:10) starts an indented line
+  with no number: it is the rest of Swete's verse 10, `{P}` and no verse
+  marker. The letters quoted in the narrative (11:16-38 and others) run on
+  as prose. Where Swete sets something apart, the page file keeps the
+  words as an ordinary line with a `# printed:` comment above and an
+  `ambiguous: format` flag: the em dashes of a parenthesis (3:11, 15:36;
+  the checker allows no dash, so each is a space), the quotation centered
+  on its own line at 7:6, and the watchwords in uncial type, written as
+  capitals with their printed accents (`ΘΕΟΥ͂ ΒΟΗΘΕΊΑΣ` 8:23, `ΘΕΟΥ͂ ΝΊΚΗΝ`
+  13:15; the lunate sigma as Σ). Swete's own numbers are the English ones
+  (555 rows, 1:1 to 15:39). The parenthesized numbers at the end
+  (`(37)` in the text and margin at 15:36, then `37 (38)`, `38 (39)`,
+  `39 (40)`) are the Vulgate's, as in Wisdom: `#` comments only, no
+  `{=c:v}`. The closing line `Ἐνταῦθα δὲ ἔσται ἡ τελευτή.` is indented and
+  unnumbered, `{P}` in 15:39. No subscription in the text; it is in the
+  apparatus.
 - **3 Maccabees** (leaves v3 733-752, pp. 709-728) is Codex A's text (B
   lacks the Maccabees), set as prose: `{P}` at indented paragraph starts;
   a chapter opening on an indented line is `{P}{C4}{1}`, one opening
@@ -877,7 +898,7 @@ has no Leviticus, so it carries `# collated AF` and `# misprint 1:8 Eᵃ`.
 margin (a suggestion: ℵ is read S, R or N) or says it could not;
 `apparatus collated BOOK LEAF SIGLA` sets it by hand. A witness whose
 manuscript is not in it, B, or the text's own where B is lacking (A in
-Genesis and 3-4 Maccabees, 87 in Daniel; ℵ alone in Ps 105:27-137:6, where B cited is
+Genesis and 2-4 Maccabees, 87 in Daniel; ℵ alone in Ps 105:27-137:6, where B cited is
 reported too) is reported: `apparatus done` warns, `apparatus
 status` and `make check/data` fail. A leaf without the line (every leaf
 before round 7) is checked for ℵ only, where Sinaiticus does not survive

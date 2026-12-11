@@ -1804,6 +1804,7 @@ const TEXT_MS: Readonly<Record<string, readonly string[]>> = {
   // Swete's text of the Odes is A (B has no Odes)
   odes: ["A"],
   // (B lacks the Maccabees: Swete's text is A)
+  "2macc": ["A"],
   "3macc": ["A"],
   "4macc": ["A"],
 };

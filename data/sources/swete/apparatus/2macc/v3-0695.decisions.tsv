@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+2macc	oldtestgreek00unknuoft	695	6	πολιτειας Vᵃ εκαινιζεν] επιωνιζεν Vᵃ	ambiguous: format: two notes printed with no stroke between (Vᵃ's πολιτειας for our πολιτίας, then εκαινιζεν] επιωνιζεν Vᵃ); kept as printed, the parser reads one lemma πολιτειας εκαινιζεν and leaves it unmatched
+2macc	oldtestgreek00unknuoft	695	9	{παρανόμου χορηγίας}	supplied: V writes παρανομοχορηγιας as one word for our παρανόμου χορηγίας
+2macc	oldtestgreek00unknuoft	695	4	{αὐτοῦ γυμνάσιον}	supplied: A reads αυτου γυμνασιον with a point after; the two words of our text
+2macc	oldtestgreek00unknuoft	695	5	{τῆς ἀρχῆς κρατήσας}	supplied: V reads κρατησας της αρχης for our τῆς ἀρχῆς κρατήσας
