@@ -1,0 +1,4 @@
+book	scan	leaf	line	text	basis
+odes	oldtestgreek00unknuoft	850	1	{τηρήσῃς} τηρησις A	image (4x): A as printed; A is the text's own manuscript in the Odes (not in # collated, which is the margin); the check refuses A until the tools count A as the Odes text manuscript (TEXT_MS)
+odes	oldtestgreek00unknuoft	850	4	{κρίσεις} κρισις A	image (4x): A as printed; A is the text's own manuscript in the Odes (not in # collated, which is the margin); the check refuses A until the tools count A as the Odes text manuscript (TEXT_MS)
+odes	oldtestgreek00unknuoft	850	3	(ι′ T)	ambiguous: format: T's number for the ode, printed before the title lemma (IX, the chapter, left out); the parser takes it into the lemma and gives a T substitution ι′ with an empty span. Kept as printed

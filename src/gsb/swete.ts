@@ -569,6 +569,8 @@ export function bookProblems(
     let lastLetter: string | null = null;
     let numbered: [Chapter, V] | null = null;
     let inTitle = false;
+    // a {T} title inside a chapter (Odes IVb): its verse number must follow on its line
+    let sectionTitle = false;
 
     type V = number | "after-chapter" | "after-title" | null;
     let where: [number, number] = [0, 0];
@@ -692,11 +694,13 @@ export function bookProblems(
             } else if (v === "after-title" || v === null || inTitle) {
               inTitle = true;
             } else {
-              seq(
-                `{T} (a psalm title) after verse {${show(v)}}: a title stands right after its {C${show(ch)}}`
-              );
+              // A title inside a chapter (Swete's Ode IVb): it opens the
+              // verse whose number follows it on the line ({T}{9!!}).
+              inTitle = true;
+              sectionTitle = true;
             }
           } else if (ev.kind === "letter") {
+            sectionTitle = false;
             // Swete's own lettered verse {42a}: only after his {42} (or
             // another letter of it); V stays 42, so {43} runs on.
             const l = ev.letter;
@@ -714,6 +718,7 @@ export function bookProblems(
               );
             }
           } else if (ev.kind === "again") {
+            sectionTitle = false;
             // {31!!}: a number Swete prints a second time in this chapter.
             const before = ch !== null ? (sweteSeen.get([ch, n]) ?? null) : null;
             v = n;
@@ -724,6 +729,7 @@ export function bookProblems(
               );
             }
           } else {
+            sectionTitle = false;
             const skip = ev.kind === "skip";
             const again = ch !== null ? (sweteSeen.get([ch, n]) ?? null) : null;
             // after a title, {1} opens the chapter and {2} follows it
@@ -768,6 +774,12 @@ export function bookProblems(
         case "text": {
           const s = squeeze(stripSigla(ev.s));
           if (s === "") break;
+          if (sectionTitle) {
+            sectionTitle = false;
+            seq(
+              `{T} (a title) after verse {${show(v)}}: a title stands right after its {C${show(ch)}}, or, inside a chapter, before the number of the verse it opens on the same line ({T}{9!!})`
+            );
+          }
           if (!ref || (lastRef && sameRef3(ref, lastRef))) {
             // the same reference running on
           } else {

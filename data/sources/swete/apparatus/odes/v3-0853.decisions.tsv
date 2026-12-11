@@ -1,0 +1,4 @@
+book	scan	leaf	line	text	basis
+odes	oldtestgreek00unknuoft	853	3	om R: 68—73 suum ordinem servant in T	ambiguous: format: R omits verses 67 and 68; T keeps 68-73 in their own order (Swete prints 71, 72 before 69, 70); the parser also gives T an omission of 67 and 68, which is wrong. The margin siglum RT stands at the end of this first line, outside the band
+odes	oldtestgreek00unknuoft	853	6	item 80, 81, 84 (ut vid), 85	ambiguous: format: R reads υπερυψουτω at 77 and again at 80, 81, 84 (apparently) and 85; after "(ut vid)," the parser takes 85 as a siglum, so the leaf cannot stamp until it reads a verse after a parenthesized remark in an item list
+odes	oldtestgreek00unknuoft	853	5	R* ᵛⁱᵈ	image (4x): R* then raised vid set apart by a space, as printed

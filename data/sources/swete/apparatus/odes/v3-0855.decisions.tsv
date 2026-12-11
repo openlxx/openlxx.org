@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+odes	oldtestgreek00unknuoft	855	3	μεγαλεια A? (superscr ει) RT (-λια)	image (4x): A as printed; A is the text's own manuscript in the Odes (not in # collated, which is the margin); the check refuses A until the tools count A as the Odes text manuscript (TEXT_MS)
+odes	oldtestgreek00unknuoft	855	1	(ζ′ [R] T)	image (4x): ζ′ as printed (R's and T's number for the ode, R bracketed). ambiguous: format: printed before the title lemma (XI, the chapter, left out); the parser takes it into the lemma and gives T a substitution ζ′ with an empty span
+odes	oldtestgreek00unknuoft	855	9	(ιδ′ T)	ambiguous: format: T's number for the ode, printed before the title lemma (XII left out); the parser takes it into the lemma and gives T a substitution ιδ′ with an empty span
+odes	oldtestgreek00unknuoft	855	0	band	image: # collated RT, not the OCR's T: the margin RT stands at the end of the first line after ευχη (the OCR band cut it)

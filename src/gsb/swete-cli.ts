@@ -46,7 +46,7 @@ import {
   comparable,
   editDistance,
   alephIn,
-  lowerSigla,
+  parseOpts,
   marginSiglum,
   NOT_GREEK_WITNESS,
   normalizeOcr,
@@ -1494,7 +1494,7 @@ function loadApparatus(info: Info, leaf: number): ApparatusFile {
   const path = apparatusPath(info, leaf);
   if (!existsSync(path))
     die(`${path} does not exist: run ${SWETE} apparatus ocr ${info.book} ${leaf} first`);
-  return parseApparatus(readText(path), { lowerSigla: lowerSigla(info.book) });
+  return parseApparatus(readText(path), parseOpts(info.book));
 }
 
 /**
@@ -1677,7 +1677,7 @@ function cmdApparatusCollated(book: string, leafS: string, sigla: string): void 
   const path = apparatusPath(info, leaf);
   loadApparatus(info, leaf);
   const text = setHeaderLine(readText(path), "collated", `# collated ${sigla.normalize("NFC")}`);
-  const file = parseApparatus(text, { lowerSigla: lowerSigla(book) });
+  const file = parseApparatus(text, parseOpts(book));
   const bad = file.problems.filter((p) => p.startsWith("# collated"));
   if (bad.length) die(bad.join("\n"));
   writeFile(path, text);
@@ -1913,9 +1913,7 @@ function cmdApparatusStatus(book: string): void {
   say(`${book} apparatus: leaves ${info.first}-${info.last}`);
   for (let leaf = info.first as number; leaf <= (info.last as number); leaf += info.step) {
     const path = apparatusPath(info, leaf);
-    const file = existsSync(path)
-      ? parseApparatus(readText(path), { lowerSigla: lowerSigla(info.book) })
-      : null;
+    const file = existsSync(path) ? parseApparatus(readText(path), parseOpts(info.book)) : null;
     const off = file === null ? [] : uncollated(book, file);
     const state =
       file === null
@@ -2086,9 +2084,7 @@ function cmdApparatusBatches(sizeS: string | undefined): void {
     for (let leaf = info.first; leaf <= info.last; leaf += info.step) {
       const path = apparatusPath(info, leaf);
       const page = pagePath(info, leaf);
-      const file = existsSync(path)
-        ? parseApparatus(readText(path), { lowerSigla: lowerSigla(info.book) })
-        : null;
+      const file = existsSync(path) ? parseApparatus(readText(path), parseOpts(info.book)) : null;
       const state = file
         ? file.problems.length
           ? "FAIL"

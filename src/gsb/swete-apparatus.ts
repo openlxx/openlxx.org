@@ -180,14 +180,17 @@ const lemmaWords = (lemma: readonly string[]) =>
 interface Sigla {
   /** The Psalms of Solomon's lower-case sigla are read too. */
   readonly lower: boolean;
+  /** A primed letter is a numeral, never the Three (the Psalms of Solomon, the Odes). */
+  readonly numerals: boolean;
   readonly is: (t: string) => boolean;
   readonly split: (t: string) => string[];
 }
-const siglaOf = (lower: boolean): Sigla => {
+const siglaOf = (lower: boolean, numerals = lower): Sigla => {
   const one = siglumRx(lower);
   const all = siglaRx(lower);
   return {
     lower,
+    numerals,
     // (round 11) `codd`, all the manuscripts, is a witness too (Ps Sol 18:4
     // `{υἱοὺς} υιον codd`)
     is: (t) => t === CODD || (all.test(t) && !NOT_GREEK_WITNESS.test(t)),
@@ -393,6 +396,11 @@ const witnessAt = (toks: readonly string[], i: number, sg: Sigla) =>
 const placeAt = (toks: readonly string[], i: number): boolean =>
   (/^(?:[0-9]+|[IVXLC]+)$/u.test(toks[i]) &&
     /^(?:usque|ad|cf\.?|post|ante|exc)$/u.test(toks[i - 1] ?? "")) ||
+  // (a chapter and verse after `a`/`ab`, "from", Odes 10:57 `a IX 1
+  // repetito T`)
+  (/^[IVXLC]+$/u.test(toks[i]) &&
+    /^ab?$/u.test(toks[i - 1] ?? "") &&
+    /^[0-9]+$/u.test(toks[i + 1] ?? "")) ||
   // (a gap to another chapter, Ps 65:20 `ος ουκ...LXVIII 3 υποστασις`)
   (/^[IVXLC]{2,}$/u.test(toks[i]) &&
     /(?:\.{2,}|…|—)$/u.test(toks[i - 1] ?? "") &&
@@ -409,9 +417,13 @@ function verseAt(toks: readonly string[], i: number): boolean {
   while (
     j >= 0 &&
     (/^[0-9]+,$/.test(toks[j]) ||
-      (/^(?:bis|ter),$/u.test(toks[j]) && /^[0-9]+$/.test(toks[j - 1] ?? "")))
+      (/^(?:bis|ter),$/u.test(toks[j]) && /^[0-9]+$/.test(toks[j - 1] ?? "")) ||
+      // (and `N (remark),`, Odes 10:77 `item 80, 81, 84 (ut vid), 85`)
+      (toks[j] === "," &&
+        /^\(.*\)$/u.test(toks[j - 1] ?? "") &&
+        /^[0-9]+$/.test(toks[j - 2] ?? "")))
   )
-    j -= /^[0-9]+,$/.test(toks[j]) ? 1 : 2;
+    j -= /^[0-9]+,$/.test(toks[j]) ? 1 : toks[j] === "," ? 3 : 2;
   // (and after an order's `:`, 3 Kgdms 7:7-10 `hunc ord sequitur A: 8, 9, 7, 10`;
   // and after `vv.`, Num 35:4 `(ita infra vv. 7, 8, 13, 14 bis)`, #217)
   return /^(?:\(?(?:item|ita|vv?\.)|:)$/.test(toks[j] ?? "");
@@ -620,8 +632,9 @@ function readings(
     let k = j + 1;
     while (k < toks.length && /^[a-z]+\.?$/u.test(toks[k])) k++;
     // (round 11: or a hand that undoes another's again, Jer 30:4 `superscr
-    // σου ℵᶜ·ᵃ rurs extinx ℵᶜ·ᵇ`)
-    return toks.slice(i, k).some((t) => LACUNA.test(t) || t === "extinx");
+    // σου ℵᶜ·ᵃ rurs extinx ℵᶜ·ᵇ`; or one that keeps the order, Odes 10:58
+    // `om R: 58, 59 suum ordinem servant in T`)
+    return toks.slice(i, k).some((t) => LACUNA.test(t) || t === "extinx" || t === "servant");
   };
   // `... (sed in ι parva ras latet inferius)` after a witness, with no
   // witness after: one remark of that witness (round 8: `Σαρ. B¹ ᵃ ᵛⁱᵈ sed
@@ -894,8 +907,9 @@ function readings(
         // `Ενακειμ (εν Ακ. Bᵇ)`: Bᵇ divides the name, round 10)
         (THREE_LABEL.test(t) && !(GREEK.test(toks[i - 1] ?? "") && witnessAt(toks, i + 1, sg))) ||
         // (round 10: the Three never made the Psalms of Solomon, so there a
-        // primed letter is a numeral, the psalm's own, `α′ om r`)
-        (!sg.lower && threeAt(toks, i, lemma))) &&
+        // primed letter is a numeral, the psalm's own, `α′ om r`; nor the
+        // Odes, the ode's own, `(θ′ T)`)
+        (!sg.numerals && threeAt(toks, i, lemma))) &&
       // (round 8) the two parts of codex ℵ named in a remark, `hactenus Cod
       // Sin-Petr`, `inc Cod Frid-Aug` (1 Chr 11:22): not a version
       !(t === "Cod" && CODEX_PART.test(toks[i + 1] ?? "")) &&
@@ -1389,8 +1403,42 @@ function impliedStar(s: string): string {
   );
 }
 
+/**
+ * A head group of the witnesses' own numbering before a note's lemma (the
+ * Odes, `7:1 (η′ T) Εζεκιου] ...`, `10:1 ([η′] R ια′ T) ...`, after our
+ * `{lemma}` too, `{Μαννασσή} (θ′ T) Μανασση T`): T numbers the ode η′. One
+ * remark per numeral and siglum, and the note without the group; null
+ * where there is none. Only where a primed letter is a numeral (`numerals`).
+ */
+function headGroup(s: string, sg: Sigla): { rest: string; readings: Reading[] } | null {
+  const m = /^(\{[^}]+\}\s*)?\(([^()]+)\)\s+(\S.*)$/u.exec(s);
+  if (!sg.numerals || m === null) return null;
+  const toks = tokens(m[2]);
+  const unbracket = (t: string) => t.replace(/^\[(.*)\]$/u, "$1");
+  if (!NUMERAL.test(unbracket(toks[0]))) return null;
+  const rs = toks.reduce<{ num: string; rs: Reading[] } | null>(
+    (acc, t) => {
+      if (acc === null) return null;
+      if (NUMERAL.test(unbracket(t))) return { ...acc, num: t };
+      if (!sg.is(unbracket(t))) return null;
+      const marks = t === unbracket(t) ? [acc.num] : [acc.num, t];
+      return {
+        ...acc,
+        rs: [...acc.rs, { op: "", words: [], witnesses: sg.split(unbracket(t)), marks }],
+      };
+    },
+    { num: "", rs: [] }
+  );
+  return rs === null || rs.rs.length === 0 ? null : { rest: (m[1] ?? "") + m[3], readings: rs.rs };
+}
+
 /** One piece's notes (`parseNotes`). */
 function parseNote(given: string, at: string, problems: string[], sg: Sigla): Note[] {
+  const head = headGroup(given.trim(), sg);
+  if (head) {
+    const [first, ...more] = parseNote(head.rest, at, problems, sg);
+    return [{ ...first, readings: [...head.readings, ...first.readings] }, ...more];
+  }
   {
     const raw = impliedStar(given);
     const s = strokeLemma(addFirst(raw.trim(), sg) ?? placeFirst(raw.trim(), sg) ?? raw.trim(), sg);
@@ -1598,8 +1646,11 @@ function parseNote(given: string, at: string, problems: string[], sg: Sigla): No
  * Parse an apparatus file. LOWERSIGLA: the book's sigla are lower-case
  * letters too (the Psalms of Solomon's c h i l m p r v).
  */
-export function parseApparatus(text: string, opts: { lowerSigla?: boolean } = {}): ApparatusFile {
-  const sg = siglaOf(opts.lowerSigla === true);
+export function parseApparatus(
+  text: string,
+  opts: { lowerSigla?: boolean; numerals?: boolean } = {}
+): ApparatusFile {
+  const sg = siglaOf(opts.lowerSigla === true, opts.numerals ?? opts.lowerSigla === true);
   const problems: string[] = [];
   let scan: string | null = null;
   let leaf: number | null = null;
@@ -1732,6 +1783,8 @@ const TEXT_MS: Readonly<Record<string, readonly string[]>> = {
   tob: ["ℵ"],
   // (Swete's text of the Psalms of Solomon is r, round 10)
   pssol: ["r"],
+  // Swete's text of the Odes is A (B has no Odes)
+  odes: ["A"],
 };
 
 /**
@@ -1814,6 +1867,13 @@ export function marginSiglum(ocr: string): string | null {
 
 /** Whether BOOK's sigla include lower-case letters (the Psalms of Solomon). */
 export const lowerSigla = (book: string) => book === "pssol";
+/** Whether BOOK's primed letters are numerals, never the Three, who never made its text. */
+export const numerals = (book: string) => book === "pssol" || book === "odes";
+/** How `parseApparatus` reads BOOK. */
+export const parseOpts = (book: string) => ({
+  lowerSigla: lowerSigla(book),
+  numerals: numerals(book),
+});
 
 // ---- Matching ----------------------------------------------------------------
 
@@ -2267,7 +2327,9 @@ function kindOf(lemma: readonly string[], given: Reading): Kind {
       r.marks.some((m) => /^litt?\.?$/u.test(m)) &&
       !r.marks.includes("sup")) ||
     // (Q's margin naming the Seventy with no reading of its own, Hos 6:5 `(οι ο′ Qᵐᵍ)`)
-    (r.words.length === 0 && r.marks.some((m) => /^οι ο[′'ʹ]$/u.test(m)))
+    (r.words.length === 0 && r.marks.some((m) => /^οι ο[′'ʹ]$/u.test(m))) ||
+    // (a witness's own number for the ode, a head group, Odes 7:1 `(η′ T)`)
+    (r.words.length === 0 && r.marks.some((m) => NUMERAL.test(m.replace(/^\[(.*)\]$/u, "$1"))))
   )
     return "remark";
   if (r.op === "om") return "omission";
@@ -2328,7 +2390,8 @@ function kindOf(lemma: readonly string[], given: Reading): Kind {
   // another word; `23:24,25 transp ut vid Aᵃ`: verses put in another order
   if (
     (r.marks.includes("post") && !r.marks.some((m) => /\bras\b/.test(m))) ||
-    r.marks.some((m) => /^(?:transp|ord|anteponit|postponit)$/u.test(m))
+    // (and `ante 54 pos T`, put before verse 54, Odes 10:55)
+    r.marks.some((m) => /^(?:transp|ord|anteponit|postponit|pos)$/u.test(m))
   )
     return "transposition";
   // Witnesses with no words after `]` (`επιστραφητι B*A]`) read the lemma,
@@ -2951,7 +3014,10 @@ function rowsPass(
               (r !== null &&
                 r.marks.some(
                   (m) =>
-                    /^(?:vv?|transp|ord|anteponit|postponit|Stich|dist)$/u.test(m) || LACUNA.test(m)
+                    /^(?:vv?|transp|ord|anteponit|postponit|Stich|dist)$/u.test(m) ||
+                    LACUNA.test(m) ||
+                    // (a verse put elsewhere, Odes 10:55 `ante 54 pos T`)
+                    (m === "pos" && r.words.length === 0)
                 )) ||
                 wholeOm
                 ? "verse"

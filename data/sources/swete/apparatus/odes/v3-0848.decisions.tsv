@@ -1,0 +1,6 @@
+book	scan	leaf	line	text	basis
+odes	oldtestgreek00unknuoft	848	5	αποθανουνταις (sic) A* -νονταις A? (ras υ)	image (4x): A as printed; A is the text's own manuscript in the Odes (not in # collated, which is the margin); the check refuses A until the tools count A as the Odes text manuscript (TEXT_MS)
+odes	oldtestgreek00unknuoft	848	7	θῡ	image (4x): the bar over υ alone, as printed (κ̅υ̅ has it over both letters)
+odes	oldtestgreek00unknuoft	848	8	(θ′ T)	ambiguous: format: T's number for the ode (θ′ = 9), not Theodotion; printed before T's reading of the title with no ] (VIII, the chapter, left out). The check refuses θ′ as the Three, so the leaf cannot stamp until the tools read a numeral before a siglum in a title note; the parser also gives T an agrees row
+odes	oldtestgreek00unknuoft	848	8	{Μαννασσή}	supplied: T spells the title's name Μανασση; the braces put before the numeral so the reading is not taken into it
+odes	oldtestgreek00unknuoft	848	2	{οἱ ὀφθαλμοί μου}	supplied: T has μου before οι οφθ.; the lemma is the three words, a transposition

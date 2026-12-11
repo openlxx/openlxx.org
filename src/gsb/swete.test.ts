@@ -349,6 +349,25 @@ describe("verse numbering the Septuagint way", () => {
     expect(
       messages([page(40, "# s leaf 0040\n# box 1 2 3 4\n{C2}{T}α. {3}β.\n")], null, null)
     ).toEqual([[40, 1, "fail"]]);
+    // A title inside a chapter (Ode IVb) opens the verse numbered on its line.
+    const odes = page(
+      40,
+      "# s leaf 0040\n# box 1 2 3 4\n{C4}{T}α {S}{1}β\n{S}{2}{=4:2a}γ\n{T}{2!!}{=4:2b}δ\n{T}ε\n{S}{3}ζ\n"
+    );
+    expect(bookProblems([odes], null, null, 1)).toEqual([]);
+    expect(verses([odes])[0].map((r) => [r[1], r[2]])).toEqual([
+      [1, "α β"],
+      ["2a", "γ"],
+      ["2b", "δ ε"],
+      [3, "ζ"],
+    ]);
+    expect(
+      messages(
+        [page(40, "# s leaf 0040\n# box 1 2 3 4\n{C4}{T}α {S}{1}β\n{T}γ {2}δ\n")],
+        null,
+        null
+      )
+    ).toEqual([[40, 2, "fail"]]);
   });
 
   it("handles Swete's own lettered verses", () => {
