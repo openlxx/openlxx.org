@@ -1,0 +1,4 @@
+book	scan	leaf	line	text	basis
+jdt	oldtestamenting02swet	801	4	{καὶ διατάξεις} και αι δ. B	supplied: Swete prints "και αι δ. B" with no lemma; the δ. abbreviates διατάξεις, so καὶ διατάξεις of 1:4 is the span
+jdt	oldtestamenting02swet	801	6	{ὁ βασιλεὺς} βασιλεως ℵ*	supplied: ℵᶜ·ᵃ corrects to ο βασιλευς, so the span is ὁ βασιλεὺς
+jdt	oldtestamenting02swet	801	5	πεδιον ℵA (παιδ.)	ambiguous: format: the remark (παιδ.) follows both sigla, whether it is A only or ℵ and A is not printed; the parser gives it to A
