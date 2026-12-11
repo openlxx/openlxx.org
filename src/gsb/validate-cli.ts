@@ -10,7 +10,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { Ajv2020 } from "ajv/dist/2020.js";
 import { dataFiles, kindOf, yamlProblems } from "./data-yaml.js";
-import { lowerSigla, parseApparatus, uncollated } from "./swete-apparatus.js";
+import { parseApparatus, parseOpts, uncollated } from "./swete-apparatus.js";
 
 const USAGE = `Usage: npm run gsb:validate [-- -h|--help]
 
@@ -48,7 +48,7 @@ export function apparatusProblems(paths: readonly string[]): string[] {
   );
   return paths.flatMap((p) => {
     const book = /apparatus\/([^/]+)\//.exec(p)?.[1] ?? "";
-    const file = parseApparatus(readFileSync(p, "utf8"), { lowerSigla: lowerSigla(book) });
+    const file = parseApparatus(readFileSync(p, "utf8"), parseOpts(book));
     if (file.problems.length) return file.problems.map((m) => `${p}: ${m}`);
     // (round 7) a siglum the leaf does not collate: an OCR Δ or δ written ℵ
     const off = uncollated(book, file);

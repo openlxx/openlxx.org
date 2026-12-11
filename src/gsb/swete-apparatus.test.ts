@@ -2548,3 +2548,57 @@ describe("lemmas that did not match our text (#217)", () => {
     ]);
   });
 });
+
+describe("the Odes (#66)", () => {
+  const rows = (line: string, verses: [string, string][]) =>
+    apparatusRows(
+      "odes",
+      [[1, parseApparatus(HEAD + line + "\n", { numerals: true })]],
+      new Map(verses)
+    ).rows.map((r) => `${r[1]} ${r[7]} ${r[9]} ${r[10]} ${r[12]} ${r[13]} ${r[14]}`.trim());
+
+  it("reads a head group of the witnesses' own numbers as their remark, not the lemma", () => {
+    expect(rows("7:1 (η′ T) Εζεκιου] + του βασιλεως T", [["7:1", "Προσευχὴ Ἑζεκίου."]])).toEqual([
+      "7:1 2 T remark  η′ ok",
+      "7:1 2 T addition του βασιλεως  ok",
+    ]);
+    expect(
+      rows("10:1 ([η′] R ια′ T) υ. των πατερων] υ. των τριων παιδων T", [
+        ["10:1", "Ὕμνος τῶν πατέρων ἡμῶν."],
+      ])
+    ).toEqual([
+      "10:1 1-3 R remark  [η′] ok",
+      "10:1 1-3 T remark  ια′ ok",
+      "10:1 1-3 T substitution υ. των τριων παιδων  ok",
+    ]);
+    // after our {lemma}, and θ′ is a numeral here, never Theodotion
+    expect(
+      rows("8:1 {Μαννασσή} (θ′ T) Μανασση T + υιου Εζεκιου T", [["8:1", "Προσευχὴ Μαννασσή."]])
+    ).toEqual([
+      "8:1 2 T remark  θ′ ok",
+      "8:1 2 T substitution Μανασση  ok",
+      "8:1 2 T addition υιου Εζεκιου  ok",
+    ]);
+    // elsewhere θ′ is still the Three
+    expect(parse("8:1 {Μαννασσή} (θ′ T) Μανασση T\n").problems).toHaveLength(1);
+  });
+
+  it("reads a chapter and verse after `a`, a verse after `(ut vid),`, and `pos`", () => {
+    const f = parseApparatus(
+      HEAD +
+        "10:57 pr ιβ′ c tit υμνος a IX 1 repetito T\n10:77 {ὑπερυψοῦτε} υπερυψουτω R: item 84 (ut vid), 85\n",
+      { numerals: true }
+    );
+    expect(f.lines.map((l) => l.notes[0].readings.flatMap((r) => r.witnesses))).toEqual([
+      ["T"],
+      ["R"],
+    ]);
+    expect(rows("10:55 ante 54 pos T", [["10:55", "εὐλογητὸς εἶ"]])).toEqual([
+      "10:55  T transposition  ante 54 pos verse",
+    ]);
+    expect(rows("10:58 om R: 58, 59 suum ordinem servant in T", [["10:58", "εὐλογεῖτε"]])).toEqual([
+      "10:58  R omission  : 58, 59 verse",
+      "10:58  T agrees  suum ordinem servant in verse",
+    ]);
+  });
+});

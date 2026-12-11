@@ -1,0 +1,6 @@
+book	scan	leaf	line	text	basis
+odes	oldtestgreek00unknuoft	854	6	10:88 (seq latine Dan iii 91—93: graeca hodie saltem desunt)	dropped: a remark on R's Latin column (a Latin translation, rule 21: "Dan iii 91-93 follow in Latin; the Greek is now lacking at least"), printed after R's addition and before T's; R's and T's Greek additions kept
+odes	oldtestgreek00unknuoft	854	1	ante 77 pos R	ambiguous: format: R puts verse 78 before 77 (a transposition); the parser gives R an agrees row with no lemma
+odes	oldtestgreek00unknuoft	854	6	add in fine	ambiguous: format: "add in fine"/"add in fin" (R and T add at the end of the ode); the strokes set close after words are Swete's marks of the manuscripts' line ends, kept as printed; the parser gives each addition as a substitution row with no lemma
+odes	oldtestgreek00unknuoft	854	6	θν̅	image (4x): the bar over ν alone, as printed (κ̅ν̅, κ̅ω̅, χ̅ς̅ have it over both letters)
+odes	oldtestgreek00unknuoft	854	6	(? εξιλ.)	image (4x): ? set close before εξιλ. (and κεομ.), written spaced as the parser reads it

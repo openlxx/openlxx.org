@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+odes	oldtestgreek00unknuoft	843	0	band	image: band 2362 2470 153 1650: the first band cut off the margin siglum AR at the right and took in the page number and signature
+odes	oldtestgreek00unknuoft	843	1	[δ′] R	ambiguous: format: Swete's IVᵃ title note, R's ode number [δ′] (bracketed as printed), on 4:1 (the title runs on into verse 1); the parser gives it a no-lemma substitution row, not a title row
+odes	oldtestgreek00unknuoft	843	4	{ἐπὶ τῆς γῆς} επι της γης paene evan in R	supplied: printed with no ] (the words nearly vanished in R); image (4x): AR at the line end is the margin siglum (# collated AR), not part of this note; in IVa Swete's text is R (margin R at the title, ¶R after 9) and A is collated
+odes	oldtestgreek00unknuoft	843	5	δ′ A | Ησαιου] Εζεκιου A	ambiguous: format: Swete's IVᵇ title note; ref 4:9, Swete's own number (his second 9, our 4:9b, where IVb's title is): the tools resolve 4:9 here to 4:9b, while 4:9b written so gives no-verse. A's ode number δ′ gets a no-lemma row, not a title row

@@ -1,0 +1,8 @@
+book	scan	leaf	line	text	basis
+odes	oldtestgreek00unknuoft	852	2	10:1 Dan iii 51 (Th)	dropped: the source label Swete gives what Rᵍʳ prefixes to the ode (Dan 3:51 in Theodotion; rule 21, rule 6); R's own Greek words (τοτε οι τρεις ... λεγοντες R) are kept as a Greek manuscript's reading; the owner may prefer the whole addition dropped as Theodotion's Daniel
+odes	oldtestgreek00unknuoft	852	2	([η′] R ια′ T)	ambiguous: format: the numbers R and T give the ode (Swete brackets R's η′), printed before the title lemma; the parser reads them as substitutions of the title with an empty span (1-0). Kept as printed
+odes	oldtestgreek00unknuoft	852	2	Rᵍʳ	image (4x): R with raised gr (R's Greek column), as printed
+odes	oldtestgreek00unknuoft	852	6	ante 54 pos T	ambiguous: format: T puts verse 55 before 54 (a transposition); the parser gives T an agrees row with no lemma
+odes	oldtestgreek00unknuoft	852	9	a IX 1 repetito	ambiguous: format: T prefixes ιβ′ with the title repeated from IX 1 (Ode IX verse 1); the parser reads I and X of the Roman numeral as sigla, so the leaf cannot stamp until the tools read a Roman numeral after "a" as a place
+odes	oldtestgreek00unknuoft	852	10	om R: 58, 59 suum ordinem servant in T	ambiguous: format: R omits verse 58; T keeps 58 and 59 in their own order (58 before 59, where Swete prints 59 first); the parser also gives T an omission of the verse, which is wrong
+odes	oldtestgreek00unknuoft	852	2	(? ηυλ.)	image (4x): ? set with only a hair space before ηυλ., written spaced as the parser reads it

@@ -16,7 +16,7 @@ are done. The procedure is `.claude/skills/gsb-transcribe/SKILL.md`.
 | `leaves.tsv` | Each book's volume, scan and leaf range (`step` 2 for Daniel's facing texts). |
 | `NN-<id>.tsv` | One row per verse (`chapter<TAB>verse<TAB>text`) in the **common** numbering (English chapter division), in Swete's printed order, generated. `verse` is a number, a half verse (`48a`), or several common verses Swete prints as one (`4-5`, `34,36b`). |
 | `versification.tsv` | Our own map (CC0) from the Hebrew chapter division Swete's parenthesized numbers follow to the English one, applied by `merge`: `book`, `from` and `to` (a Hebrew `c:v` range within one chapter), `english` (the English `c:v` of `from`). Only the known chapter-boundary differences of the books we have. A lettered section's range with a lettered `english` (`esth A:1 A:17 1:1a`) becomes our lettered verses after that verse: 1:1a ... 1:1z, then 1:1aa, 1:1bb ... |
-| `english.tsv` | Our own map (CC0) from Swete's own numbers (`verses.swete_ref`) to the traditional English Bible chapter and verse, for the books whose refs are not the English numbering, read by `make gsb/db` into `verses.english_ref`: `book`, `from` and `to` (Swete's `c:v`, or a lettered section's `A:1`), `english` (`<slug>.<chapter>.<verse>` of `from`, the slug as `books.slug`, so `nehemiah.1.1`; chapter and verse shift alike through the range) or empty where English Bibles have no such verse. A verse outside every range has its own ref's numbers. Psalms: LXX 9 = Heb 9-10, 10-112 = 11-113, 113 = 114-115, 114-115 = 116, 116-145 = 117-146, 146-147 = 147, 151 none; a title Swete numbers as its own verse (`{T}` lines alone in his verse 1, or 1-2 in Ps 50, 51, 53, 59) has none, so his verse n is English n-1 (n-2) there. 2 Esdras 1-10 = Ezra, 11-23 = Nehemiah 1-13. The Epistle of Jeremiah 1-72 = English Baruch 6:2-73 (`bar.6.2`). Esther's additions and Daniel 3:24-97 as below. |
+| `english.tsv` | Our own map (CC0) from Swete's own numbers (`verses.swete_ref`) to the traditional English Bible chapter and verse, for the books whose refs are not the English numbering, read by `make gsb/db` into `verses.english_ref`: `book`, `from` and `to` (Swete's `c:v`, or a lettered section's `A:1`), `english` (`<slug>.<chapter>.<verse>` of `from`, the slug as `books.slug`, so `nehemiah.1.1`; chapter and verse shift alike through the range) or empty where English Bibles have no such verse. A verse outside every range has its own ref's numbers. Psalms: LXX 9 = Heb 9-10, 10-112 = 11-113, 113 = 114-115, 114-115 = 116, 116-145 = 117-146, 146-147 = 147, 151 none; a title Swete numbers as its own verse (`{T}` lines alone in his verse 1, or 1-2 in Ps 50, 51, 53, 59) has none, so his verse n is English n-1 (n-2) there. 2 Esdras 1-10 = Ezra, 11-23 = Nehemiah 1-13. The Epistle of Jeremiah 1-72 = English Baruch 6:2-73 (`bar.6.2`). The Odes have none (one row, 1:1-14:46). Esther's additions and Daniel 3:24-97 as below. |
 | `decisions.tsv` | All decision logs, generated: every token where the readings disagreed or a mandatory check applied, the readings, what was chosen and why. |
 | `provenance.tsv` | Per book and Swete chapter: scan, leaves, printed pages, dates, method versions; generated. |
 
@@ -537,6 +537,39 @@ leaf numbers here; the images and OCR layers stay out of the repo
   leaf 867). The tables: `tob` 244 verses, 1:1 to 14:15 (chapters of 22, 14,
   17, 21, 22, 18, 17, 21, 6, 12, 19, 22, 18 and 15); `tob-s` 228 rows.
   Swete's chapter 6 opens at καὶ ἐπαύσατο κλαίουσα in both texts.
+- **Odes** (leaves v3 835-858, pp. 811-834; Codex A's fourteen odes, the
+  whole book as Swete prints it, the New Testament odes XI-XIII included:
+  owner, 2026-12-07) are set wholly as verse lines with the Psalms depth
+  markers (`{S}`, `{S1}`, `{S2}`; no `{P}`). Each ode is a chapter, `{C1}`
+  ... `{C14}`, by its Greek numeral (Ode VI's is printed `Ϝʹ`). The book
+  title ΩΔΑΙ, the Greek-numeral heading, the Roman numeral and the source
+  passage in the outer margin (`Exod. xv. 1—19`, `Luc. i. 68—79`) are not
+  text: `# heading:` and `# margin:` comment lines above the title. The
+  unnumbered title line (`ᾨδὴ Μωυσέως ἐν τῇ Ἐξόδῳ.`, `Προσευχὴ Ζαχαρίου.`)
+  is text, `{T}`, and is verse 1 of the ode, as in Psalms. **Verse
+  numbers are Swete's, which are the source passage's** (coordinator's
+  call): where an ode's first number is 1 (I, II, III, IV, VIII, XIV) the
+  title runs on into it (one row); where it is later the title stands
+  alone as verse 1 and the verses keep their printed numbers (V `{3!}`, VII
+  `{10!}`, IX `{26!}`, X `{52!}`, XI `{46!}`, XII `{29!}`, XIII `{68!}`;
+  VI opens at 2, which follows the title's 1). Printed gaps and order are
+  kept: VII prints no 15 (`{16!}`), XIII no 74 (`λατρεύειν αὐτῷ` runs on
+  with 73, `{75!}`), and X prints 57, 59, 58, 60 and 68, 71, 72, 69, 70, 73
+  (`{59!}` ...). **Ode IV is printed in two parts**, IVa (Isa 5:1-9) and
+  IVb (Isa 26:9-20), both in `{C4}`; Swete numbers 9 twice, so the two
+  verses take our letters, IVa's `{9}{=4:9a}` and IVb's `{9!!}{=4:9b}`,
+  with a `#` comment. IVb's title line opens 4:9b: `{T}{9!!}{=4:9b}§Προσευχὴ
+  Ἠσαίου.` (a `{T}` inside a chapter must carry the number of the verse it
+  opens on its own line; Swete prints IVb's superscript 9 before Ἐκ, on the
+  next line). **Ode XIV is numbered by line**: Swete prints a line count
+  every fifth line (1, 5, ... 45) and his apparatus cites single lines
+  (6, 12, 13, 21, 26, 36), so every printed line is its own verse, `{S}{n}`,
+  1-46; the turned-over `ἀμήν.` under line 35 is `{S2}` and not counted.
+  The Odes have no English Bible numbering, so `english.tsv` gives every
+  verse none (`verses.english_ref` NULL; the site's verse ids are the
+  `lxx-` ones only). Witness marks `§`/`¶` printed in the text are kept,
+  on title lines too (`{T}§Προσευχὴ Ἰωνᾶ.`). There are no parenthesized
+  numbers. The subscription is in the apparatus only.
 - **Editorial marks** in the text, such as Swete's asterisk at Gen 37:1 tied to
   a note, are apparatus and are left out.
 - **Daniel** is printed twice: the Old Greek (Chigi MS 87, `ΔΑΝΙΗΛ ΚΑΤΑ ΤΟΥΣ Ο'`)
@@ -1244,6 +1277,22 @@ More (wave 9, tooling round 11):
   strikes it out again), and Origen's sign after a reading's witnesses,
   before words with a witness of their own, starts their reading (`※
   διερευσε ... Qᵐᵍ`: the ※ is Qᵐᵍ's).
+
+More (the Odes, tooling round 12, #66):
+
+- in the Odes, as in the Psalms of Solomon, a primed letter is a numeral,
+  never the Three (`numerals` in `src/gsb/swete-apparatus.ts`);
+- a group of numerals and sigla at a note's head, before the lemma or
+  after our `{lemma}`, is those witnesses' own number for the ode, a
+  `remark` row of each on the lemma, not part of it: `7:1 (η′ T)
+  Εζεκιου] + του βασιλεως T` (T numbers it 8), `10:1 ([η′] R ια′ T) ...`,
+  `11:1 (ζ′ [R] T) ...`, `8:1 {Μαννασσή} (θ′ T) Μανασση T`;
+- a chapter and verse after `a`/`ab` is a place, not sigla (10:57 `a IX 1
+  repetito T`), and a verse after `(ut vid),` in an item list is a verse
+  (10:77 `item 80, 81, 84 (ut vid), 85`);
+- `ante 54 pos T`, a verse put before another, is a `transposition` row on
+  the verse (10:55), and `suum ordinem servant in T` after an omission is
+  T's own row, agreeing (10:58 `om R: 58, 59 suum ordinem servant in T`).
 
 **A note printed across two leaves** (josh 19:2-6, 19:18-21, 19:35-38;
 none in waves 1-3) is written whole on the leaf where it begins, on its

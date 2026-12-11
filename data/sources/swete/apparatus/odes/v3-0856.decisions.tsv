@@ -1,0 +1,3 @@
+book	scan	leaf	line	text	basis
+odes	oldtestgreek00unknuoft	856	1	(ιγ′ T)	ambiguous: format: T's number for the ode, printed before the title lemma (XIII, the chapter, left out); the parser takes it into the lemma and gives T a substitution ιγ′ with an empty span (1-0), which the schema refuses (at >= 0), so the leaf cannot stamp until the tools read a number before a title lemma
+odes	oldtestgreek00unknuoft	856	3	sine numero in T: tit sicut in A	ambiguous: format: Swete heads it XIV (the chapter, written 14:1, the title line that runs into line 1): T has no number for the ode, its title as in A; the parser gives T and A agrees rows with no lemma, not a title remark
