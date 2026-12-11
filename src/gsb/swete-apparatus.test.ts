@@ -2342,6 +2342,14 @@ describe("the last few leaves (#218, tooling round 10)", () => {
     ]);
   });
 
+  it("reads a last note with a supplied lemma and no siglum as unattributed (4 Macc 13:22)", () => {
+    const f = parse("# collated ℵV\n13:22 {α} β ℵ | {γ} δ\n");
+    expect(f.problems).toEqual([]);
+    expect(f.lines[0].notes[1].unattributed).toBe(true);
+    // a line of that note alone is still refused
+    expect(parse("# collated ℵV\n13:22 {γ} δ\n").problems.join()).toMatch(/no witness: δ/);
+  });
+
   it("gives `bis` in an item list to its number only (Ezek 44:10)", () => {
     const f = parse("44:10 {λήμψονται} ληψονται BᵇQᵃ: item 13, 22 bis\n");
     const verses = new Map([

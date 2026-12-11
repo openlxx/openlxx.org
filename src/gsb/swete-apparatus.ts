@@ -1346,12 +1346,15 @@ function parseNotes(text: string, where: string, problems: string[], sg: Sigla):
       n.readings
         .filter((r) => r.witnesses.length === 0)
         .every((r) => r.words.length > 0 && r.words.every((w) => GREEK.test(w)));
+    // (a supplied lemma too, as the last note after others: 4 Macc 13:22
+    // `{συντροφίας} συντροφιαν ℵ | {συνηθείας} συνηθιας ℵ | {παιδίας} παιδειας`)
+    const lastOurs = (n: Note) => n.ours && i === ps.length - 1 && last(n);
     const silent = notes.map(
       (n) =>
         // (another note follows: at the line's end a lost siglum is likelier)
         (i < ps.length - 1 || last(n)) &&
         n.lemma.length > 0 &&
-        !n.ours &&
+        (!n.ours || lastOurs(n)) &&
         n.lemmaWitnesses.length === 0 &&
         n.readings.length > 0 &&
         n.readings.every((r) => r.witnesses.length === 0)
@@ -1367,7 +1370,7 @@ function parseNotes(text: string, where: string, problems: string[], sg: Sigla):
         (r.op === "om" &&
           n.readings.some((x) => x.marks.includes("hab") && x.witnesses.length > 0))) &&
       n.lemma.length > 0 &&
-      !n.ours &&
+      (!n.ours || lastOurs(n)) &&
       r.witnesses.length === 0 &&
       !r.marks.some((m) => /^\([0-9]+°\)$/.test(m));
     const quiet = new Set(
@@ -1802,6 +1805,7 @@ const TEXT_MS: Readonly<Record<string, readonly string[]>> = {
   odes: ["A"],
   // (B lacks the Maccabees: Swete's text is A)
   "3macc": ["A"],
+  "4macc": ["A"],
 };
 
 /**

@@ -1,0 +1,9 @@
+book	scan	leaf	line	text	basis
+4macc	oldtestgreek00unknuoft	770	0	collated	image (3x): the margin prints ℵΠ (Π resumes and stops twice in the text: § 9:28, ¶ 9:30, § 9:31, ¶ 9:32)
+4macc	oldtestgreek00unknuoft	770	4	{τρόπος θανάτου}	supplied: ℵΠ give the two words in another order
+4macc	oldtestgreek00unknuoft	770	6	{τὸν πόνον}	supplied: Π reads the genitive plural for our τὸν πόνον
+4macc	oldtestgreek00unknuoft	770	6	(hab ℵᶜ·ᵃ)	image (3x): the ) closing (hab ℵᶜ·ᵃ) at 9:30 is a broken, hooked glyph; read as )
+4macc	oldtestgreek00unknuoft	770	8	post αοιδ. incep τ ℵ* (improb ℵ¹)	ambiguous: format: ℵ* began a τ after ἀοίδιμον and ℵ¹ struck it; no lemma printed and none plainly meant, so the rows say no-lemma (the parser calls it a transposition)
+4macc	oldtestgreek00unknuoft	770	13	περιεκλων	ambiguous: image (4x): a dot under the ω of περιεκλων, read as a speck, not iota subscript
+4macc	oldtestgreek00unknuoft	770	15	σπονδυλων	ambiguous: image (5x): a small ring printed over the π; read as a speck or broken accent, not written
+4macc	oldtestgreek00unknuoft	770	11	om ℵ	image (4x): 10:4 om ℵ with no words: ℵ omits the verse (status verse)

@@ -342,7 +342,7 @@ describe("gsb-db on data/", () => {
        LEFT JOIN pronunciations p ON p.spelling = k.spelling
        WHERE w.flags LIKE '%"caps"%' ORDER BY w.ref`
     );
-    expect(rows.length).toBe(5); // the openings left after #165 restored ΚΑΙ and ΤΟ, Sirach accented ΠΑΡΟΙΜΙΑΙ, and 3 Macc 1:1 Ο
+    expect(rows.length).toBe(6); // the openings left after #165 restored ΚΑΙ and ΤΟ, Sirach accented ΠΑΡΟΙΜΙΑΙ, 3 Macc 1:1 Ο, and 4 Macc 1:1 ΦΙΛΟΣΟΦΩΤΑΤΟΝ
     expect(rows.filter(([, , audio]) => !existsSync(join(repo, "data/audio/word", audio)))).toEqual(
       []
     );

@@ -625,6 +625,20 @@ leaf numbers here; the images and OCR layers stay out of the repo
   II opens at his 2: `{P}{C2}{2!}Κύριε`), so chapter 2 has 32 rows against
   the English 33 (227 rows in all, 1:1 to 7:23). No subscription in the
   text; it is in the apparatus.
+- **4 Maccabees** (leaves v3 753-786, pp. 729-762) is Codex A's text, set
+  as prose like 3 Maccabees (`{P}` at indented lines; `{P}{Cn}{1}` for a
+  chapter on an indented line, none for one opening mid-line). The book
+  opens in unaccented capitals (`ΦΙΛΟΣΟΦΩΤΑΤΟΝ`); the title `ΜΑΚΚΑΒΑΙΩΝ Δ`
+  and the handwritten ink note above it on p. 729 are not text. Witness
+  marks `¶`/`§` printed in the text are kept where they stand (V breaks
+  off at 5:11 `λῆρον¶` and resumes at 12:1; Π's fragment at 8:5-6 and
+  9:28-32). The epitaph at 17:9-10 (`Ἐνταῦθα γέρων ἱερεύς ...
+  ὑπομείναντες.`) is set in an accented uncial display type; it is written
+  in ordinary lower case with its printed accents and breathings, capitals
+  only where a breathing stands before the letter (`Ἐνταῦθα`, `Ἐβραίων`).
+  There are no parenthesized numbers and no gaps: Swete's own numbers are
+  the verses (484 rows, 1:1 to 18:24). No subscription in the text; it is
+  in the apparatus.
 - **Editorial marks** in the text, such as Swete's asterisk at Gen 37:1 tied to
   a note, are apparatus and are left out.
 - **Daniel** is printed twice: the Old Greek (Chigi MS 87, `ΔΑΝΙΗΛ ΚΑΤΑ ΤΟΥΣ Ο'`)
@@ -863,7 +877,7 @@ has no Leviticus, so it carries `# collated AF` and `# misprint 1:8 Eᵃ`.
 margin (a suggestion: ℵ is read S, R or N) or says it could not;
 `apparatus collated BOOK LEAF SIGLA` sets it by hand. A witness whose
 manuscript is not in it, B, or the text's own where B is lacking (A in
-Genesis and 3 Maccabees, 87 in Daniel; ℵ alone in Ps 105:27-137:6, where B cited is
+Genesis and 3-4 Maccabees, 87 in Daniel; ℵ alone in Ps 105:27-137:6, where B cited is
 reported too) is reported: `apparatus done` warns, `apparatus
 status` and `make check/data` fail. A leaf without the line (every leaf
 before round 7) is checked for ℵ only, where Sinaiticus does not survive
