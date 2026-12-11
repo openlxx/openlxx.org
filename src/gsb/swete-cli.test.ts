@@ -222,6 +222,31 @@ describe("gsb-swete decide", () => {
   });
 });
 
+describe("gsb-swete flag --replace and unflag (#323)", () => {
+  const file = `${SWETE}/pages/1kgdms/v1-0588.decisions.tsv`;
+  const run = (...a: string[]) => inCopy(() => swete(a));
+  const row = "1kgdms\ttheoldtestamenti00unknuoft\t588\t27\t-\t-\tἑώρων,\tἑώρων,\t";
+
+  it("amends a flag row in place, withdraws it, and the leaf stays done", () => {
+    const was = readFileSync(join(root, file), "utf8");
+    const at = was.split("\n").findIndex((l) => l.startsWith(row));
+    expect(at).toBeGreaterThan(0);
+    const r = run("flag", "--replace", "1kgdms", "588", "27", "ἑώρων,", "image (6x): new note");
+    expect([r.code, r.stderr]).toEqual([0, ""]);
+    const amended = readFileSync(join(root, file), "utf8").split("\n");
+    expect(amended[at]).toBe(row + "image (6x): new note");
+    expect(amended.length).toBe(was.split("\n").length);
+    expect(run("status", "1kgdms", "588", "588").stdout).toContain("1 done, 0 wip, 0 FAIL");
+    const u = run("unflag", "1kgdms", "588", "27", "ἑώρων,");
+    expect([u.code, u.stderr]).toEqual([0, ""]);
+    expect(readFileSync(join(root, file), "utf8")).not.toContain(row);
+    // nothing left to amend or withdraw
+    expect(run("unflag", "1kgdms", "588", "27", "ἑώρων,").stderr).toContain("has no flag row");
+    expect(run("flag", "--replace", "1kgdms", "588", "27", "ἑώρων,", "image: x").code).toBe(1);
+    writeFileSync(join(root, file), was);
+  });
+});
+
 describe("gsb-swete audit compare", () => {
   it("seals the reading only if it is what the reader reported", () => {
     const dir = join(cache, "audit", "test-blind");
@@ -300,6 +325,34 @@ describe("gsb-swete apparatus on data/", () => {
     expect(flag("45", "0", "ηθ ικ B", "continued: x").stderr).toContain("leaf 44's file has no");
     expect(flag("45", "1", "ηθ ικ A", "continued: x").code).toBe(1);
     expect(flag("45", "1", "ξο A", "guess: x").code).toBe(1);
+  });
+  it("amends a decision row in place and withdraws it (#323)", () => {
+    const head = "# theoldtestamenti00unknuoft leaf 0046 (printed page 14)\n# box 1 2 3 4\n";
+    const file = `${SWETE}/apparatus/gen/v1-0046.txt`;
+    const rows = join(root, file.replace(".txt", ".decisions.tsv"));
+    const was = [readFileSync(join(root, file), "utf8"), readFileSync(rows, "utf8")];
+    writeFileSync(join(root, file), head + "10:3 αβ] γδ A\n10:4 εζ] ηθ A\n");
+    rmSync(rows);
+    const app = (...a: string[]) => inCopy(() => swete(["apparatus", ...a]));
+    expect(app("flag", "gen", "46", "1", "γδ A", "image: first").code).toBe(0);
+    expect(app("flag", "gen", "46", "2", "ηθ A", "image: second").code).toBe(0);
+    const r = app("flag", "--replace", "gen", "46", "1", "γδ A", "ambiguous: amended");
+    expect([r.code, r.stderr]).toEqual([0, ""]);
+    const body = (s: string) =>
+      s
+        .split("\n")
+        .slice(1, -1)
+        .map((l) => l.split("\t").slice(3));
+    expect(body(readFileSync(rows, "utf8"))).toEqual([
+      ["1", "γδ A", "ambiguous: amended"],
+      ["2", "ηθ A", "image: second"],
+    ]);
+    expect(app("unflag", "gen", "46", "1", "γδ A").code).toBe(0);
+    expect(body(readFileSync(rows, "utf8"))).toEqual([["2", "ηθ A", "image: second"]]);
+    expect(app("unflag", "gen", "46", "1", "γδ A").stderr).toContain("has no row for line 1");
+    expect(app("flag", "--replace", "gen", "46", "1", "γδ A", "image: x").code).toBe(1);
+    writeFileSync(join(root, file), was[0]);
+    writeFileSync(rows, was[1]);
   });
   it("checks a leaf that will not stamp, writing nothing (apparatus check)", () => {
     const file = `${SWETE}/apparatus/ruth/v1-0571.txt`;

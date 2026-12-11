@@ -210,9 +210,9 @@ npm run gsb:swete -- flag gen 39 22 'Ἀσσυρίων,' \
 
 WORD must be on that line as in the page file (punctuation included; `¶` `§`
 and `{...}` markers may be given or left out); `flag` refuses otherwise and
-prints the line's words. To correct a flag row's note later, settle that row
-again with `decide BOOK LEAF N=WORD@REV 'new note' WORD` (N its row number in the
-decisions file); do not hand-edit the decisions file.
+prints the line's words. To correct a flag row's note later, run `flag --replace
+BOOK LEAF LINE WORD 'new note'` (it amends the row in place); to withdraw it,
+`unflag BOOK LEAF LINE WORD`. Do not hand-edit the decisions file.
 
 Never invent text for a hole in the scan; if words are unreadable, stop and
 report the leaf to the coordinator instead of finishing it.
@@ -742,7 +742,9 @@ an estimate.
    `'ambiguous: format: ...'`.
 4. **Uncertain or unusual readings** (flag last, after steps 5 and 6 have
    settled the lines: LINE counts the file's verse lines; to change a
-   logged row, edit the `.decisions.tsv` by hand and run `done` again):
+   logged row, `apparatus flag --replace BOOK LEAF LINE 'TEXT' 'new basis'`,
+   to withdraw it, `apparatus unflag BOOK LEAF LINE 'TEXT'`, then run `done`
+   again):
    write your best reading and log it:
    `... apparatus flag BOOK LEAF LINE 'TEXT' 'ambiguous: faint; ε or ο'`,
    or `'image (4x): ...'` for a reading you settled on a zoom (TEXT must
