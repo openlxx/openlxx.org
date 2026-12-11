@@ -140,10 +140,10 @@ describe("the reading text from the database", () => {
   });
 
   it("lists books not yet transcribed with no chapters", () => {
-    const judith = reading.books.find((b) => b.english === "Judith")!;
-    expect(judith.chapters).toEqual([]);
+    const tobit = reading.books.find((b) => b.english === "Tobit")!;
+    expect(tobit.chapters).toEqual([]);
     const html = renderToString(<App page={{ kind: "books", books: reading.books }} />);
-    expect(html).toMatch(/Judith<\/span> <span class="meta">Greek not yet transcribed/);
+    expect(html).toMatch(/Tobit<\/span> <span class="meta">Greek not yet transcribed/);
   });
 });
 

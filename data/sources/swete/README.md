@@ -496,6 +496,25 @@ leaf numbers here; the images and OCR layers stay out of the repo
   holds an in-text `(31)`, so the table has a 2:31. 449 rows, 1:1 to 9:55.
   No subscription in the text; it is in the apparatus. Many pages carry
   handwritten underlines, brackets and marks, which are not text.
+- **Judith** (leaves v2 801-834, pp. 781-814) is set as prose (`{P}` at
+  indented paragraph starts; a chapter opening mid-line gets `{Cn}{1}` with
+  no `{P}`), except the song 16:2-17 (leaves 832-834), which is verse lines
+  with `{S}` first on every line whatever its depth; 16:1, which introduces
+  it, and 16:18-25 are prose. The book opens in unaccented capitals
+  (`ΕΤΟΥΣ`); the title `ΙΟΥΔΕΙΘ` is not text. Swete prints parenthesized
+  numbers beside nearly every verse, in the margin and inside the text
+  (`(5a)`, `(1b)`, `(7, 8)`, `(14-16)`, `(12)` before a word ...). They are
+  the **Vulgate's** numbers, not the English ones: Swete's own numbers
+  already match the English division (chapters of 16, 28, 10, 15, 24, 21, 32,
+  36, 14, 23, 23, 20, 20, 19, 14 and 25 verses; 339 rows, 1:1 to 16:25; no
+  `english.tsv` rows). So, as in Wisdom, they are kept only as `#` comments
+  (`# margin: 6 (7, 8)`, written in the printed order, so `(8) 8` on the odd
+  pages, whose margin is on the left; `# in-text: (6) before καὶ ἐπέθηκεν;
+  the Vulgate number, a comment only`), never `{=c:v}` (coordinator's call,
+  following Wisdom's ruling of 2026-12-07, #68). Swete's own numbers neither
+  skip nor repeat. The witness marks printed in the text, `¶` at 11:13
+  (`χερσὶν¶`, leaf 824) and `§` at 13:9 (leaf 827), are kept. No
+  subscription in the text; it is in the apparatus.
 - **Editorial marks** in the text, such as Swete's asterisk at Gen 37:1 tied to
   a note, are apparatus and are left out.
 - **Daniel** is printed twice: the Old Greek (Chigi MS 87, `ΔΑΝΙΗΛ ΚΑΤΑ ΤΟΥΣ Ο'`)
