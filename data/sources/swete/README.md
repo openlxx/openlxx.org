@@ -613,6 +613,19 @@ leaf numbers here; the images and OCR layers stay out of the repo
   ἐπιδόντος ...) run on with 38:34, as printed. Witness marks `¶`/`§` in
   the text are kept; the subscription is in the apparatus only; the heavy
   ink and pencil notes are not text. 1,372 rows, 1:1 to 51:30.
+- **1 Maccabees** (leaves v3 618-685, pp. 594-661) is Codex A's text, set
+  as prose like 2-4 Maccabees (`{P}` at indented lines; `{P}{Cn}{1}` for a
+  chapter on an indented line, none for one opening mid-line; a capital
+  after a wide space inside a line is no `{P}`). It opens in unaccented
+  capitals (`ΚΑΙ ἐγένετο`); the title `ΜΑΚΚΑΒΑΙΩΝ Α` is not text. The
+  letters and decrees run on as prose. One quotation is set as two
+  indented verse lines, `{S}` on each (7:17, leaf 646); the lament at 9:21
+  is set apart only by a wide space inside its line and is an ordinary
+  line with a `# printed:` comment. Em dashes (8:4, 10:20) are written as
+  spaces with a `# printed:` comment, as in 2 Maccabees. Swete's own
+  numbers are the English ones (925 rows, 1:1 to 16:24); there are no
+  parenthesized numbers. No subscription in the text; it is in the
+  apparatus.
 - **2 Maccabees** (leaves v3 686-732, pp. 662-708) is Codex A's text, set
   as prose like 3 Maccabees (`{P}` at indented lines; `{P}{Cn}{1}` for a
   chapter on an indented line, none for one opening mid-line; a capital
@@ -898,7 +911,7 @@ has no Leviticus, so it carries `# collated AF` and `# misprint 1:8 Eᵃ`.
 margin (a suggestion: ℵ is read S, R or N) or says it could not;
 `apparatus collated BOOK LEAF SIGLA` sets it by hand. A witness whose
 manuscript is not in it, B, or the text's own where B is lacking (A in
-Genesis and 2-4 Maccabees, 87 in Daniel; ℵ alone in Ps 105:27-137:6, where B cited is
+Genesis and 1-4 Maccabees, 87 in Daniel; ℵ alone in Ps 105:27-137:6, where B cited is
 reported too) is reported: `apparatus done` warns, `apparatus
 status` and `make check/data` fail. A leaf without the line (every leaf
 before round 7) is checked for ℵ only, where Sinaiticus does not survive
@@ -1384,6 +1397,23 @@ More (the Odes, tooling round 12, #66):
 - `ante 54 pos T`, a verse put before another, is a `transposition` row on
   the verse (10:55), and `suum ordinem servant in T` after an omission is
   T's own row, agreeing (10:58 `om R: 58, 59 suum ordinem servant in T`).
+
+More (the Maccabees, #66):
+
+- the Three never made the Maccabees either, so there too a primed letter
+  is a numeral (`inscr Μακκαβαιων α′ ℵAV`, the year `α′ και ρ′ και ν′ ℵ`
+  at 1 Macc 7:1; `numerals` in `src/gsb/swete-apparatus.ts`, as for the
+  Odes);
+- a last note after others whose lemma we supply, with no siglum printed,
+  is `unattributed` like one with a printed lemma (4 Macc 13:22 `|
+  {παιδίας} παιδειας`);
+- a parenthesized number after `seqq` is a verse, never a siglum (1 Macc
+  10:57 `cum seqq (58) coniung ℵ`);
+- a modern editor's conjecture printed as a reading of its own, with no
+  manuscript (`πεπωκασιν coniec Hort`, `ευγενισας coniecer Grimm
+  Fritzsch`, 2 Macc 7:36, 10:13), is no Greek manuscript's reading: it is
+  dropped and logged `dropped:`; one printed inside a manuscript's note
+  (`(Θαρσεα coniec Hort)`) stays as printed (coordinator's call).
 
 **A note printed across two leaves** (josh 19:2-6, 19:18-21, 19:35-38;
 none in waves 1-3) is written whole on the leaf where it begins, on its

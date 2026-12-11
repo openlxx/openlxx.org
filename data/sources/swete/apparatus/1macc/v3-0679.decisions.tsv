@@ -1,0 +1,7 @@
+book	scan	leaf	line	text	basis
+1macc	oldtestgreek00unknuoft	679	3	om εκει 1° ℵ bis V	ambiguous: format: ℵ omits εκει 1°, V omits εκει both times (bis); the parser gives V the omission at 1° only
+1macc	oldtestgreek00unknuoft	679	4	πιστιν]+και πραξιν V	ambiguous: πίστιν stands twice in 14:35 and the print gives no 1°/2°
+1macc	oldtestgreek00unknuoft	679	4	{πεποιηκέναι αὐτὸν ταῦτα πάντα}	supplied: ℵ and V reorder these words (αυτ. πεπ. τ. π.); the span they cover
+1macc	oldtestgreek00unknuoft	679	5	ακρας	image (3x): the final ς is heavy, as printed; A reads ακρας where our text prints ἄκραν
+1macc	oldtestgreek00unknuoft	679	7	αρχϊερωσ.	image: ι with diaeresis, as printed (also in A's αρχι|ϊερωσ.)
+1macc	oldtestgreek00unknuoft	679	10	επ αυτω εν ℵ* αυτων ℵ¹	ambiguous: format: ℵ¹ corrects αυτω εν to αυτων (agrees with our επ αυτων); the parser gives ℵ¹ a substitution αυτων for the whole lemma

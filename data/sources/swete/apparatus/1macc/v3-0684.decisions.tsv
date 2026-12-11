@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+1macc	oldtestgreek00unknuoft	684	6	η] ην ℵ (ν postea ras)	ambiguous: format: ℵ reads ην, its ν later erased; the parser gives ℵ a remark, not a substitution
+1macc	oldtestgreek00unknuoft	684	1	ℵ?	image: a raised ? after ℵ, written on the line (also 16:3)
+1macc	oldtestgreek00unknuoft	684	4	πεζικη ℵ¹ (βασ. uncis incl et improb)	ambiguous: format: ℵ¹ brackets and cancels βασ. and writes πεζικη; the parser gives ℵ¹ the reading πεζικη with the remark as a mark
+1macc	oldtestgreek00unknuoft	684	5	αυτω̄|	image: a bar over the final ω, then a stroke

@@ -1,0 +1,5 @@
+book	scan	leaf	line	text	basis
+1macc	oldtestgreek00unknuoft	681	0	band	image: band ended at 2492 by hand: the OCR band took in the signature line SEPT. III.
+1macc	oldtestgreek00unknuoft	681	9	{ὀκτακισχιλία ἵππος}	supplied: ℵ reads the two words in the genitive
+1macc	oldtestgreek00unknuoft	681	9	(-χιλια ℵ¹)	ambiguous: format: ℵ¹ corrects the first word to -χιλια; the parser keeps it as a mark on ℵ's row, with no ℵ¹ row
+1macc	oldtestgreek00unknuoft	681	2	νομισμα improb ℵ¹, ᶜ·ᵃ	supplied: Swete prints the word of our text with no ]; {νόμισμα} is that word
