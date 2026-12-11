@@ -357,3 +357,56 @@ right.
 "19, 85, 93, 108" at 20:17 (82?), 147 once and
 217 at 2:22 (247?); the verse heads XXX–XXXI are not printed at
 23:29–31 (leaf 536), so those notes are under 23:29.
+
+## 3 Kingdoms
+
+Done 2026-12-08 (method `hp-kgdms-1`): copy A leaves 549–658, the whole
+book (22 chapters), all from copy B (`07-3Kings.pdf`, pages 3–116). Copy
+B repeats two pairs of pages (36–37 as 38–39, 104–105 as 106–107), so its
+page is L − 546 to leaf 583, L − 544 to 649 and L − 542 after; copy A
+shot leaf 658 twice (as 660, no file). Neither copy lacks a page. The
+appendix (leaves 659, 661–662) is left out, as before. From 22:1 this is
+B's second *kaige* stretch (#222).
+
+| | |
+|---|---|
+| Leaves | 110 |
+| Note lines | 12,401 |
+| Rows | 32,356; 27,041 `ok` |
+| Witnesses | 36 manuscripts (II, III, XI and 33 minuscules; X is not cited) and 14 Greek Fathers |
+| Lucianic rows | 19: 1,441; 82: 1,715; 93: 2,450; 108: 2,000 (127 is not cited) |
+| Lemmas not our text | 2,997: 1,135 matched by spelling, 633 in another verse (most by the numbering below), 1,053 unmatched, 176 ambiguous |
+| Doubtful print | 96 `ambiguous:` marks |
+
+**Numbering.** Holmes–Parsons follows the Sixtine order and numbers, which
+in 3 Kingdoms differ from ours:
+
+- its 3:1 ("Καὶ ἐπληθύνθη ἡ φρόνησις", printed as one verse) is our
+  2:35a–o; its chapters 20 (Naboth) and 21 (the Aramean war) are our 21
+  and 20. `sixtineRefs` maps these;
+- it prints the other additions unlettered inside their verse (2:46 for
+  our 2:46a–l, 12:24 for our 12:24a–z), and some verses we join (6:17-19):
+  a note on such a verse is matched to each of our parts;
+- after 7:51 it restarts at 7:1 (our 7:1a–12), and 6:1 comes twice; these
+  notes carry `hp-ref:` in marks.
+
+The unmatched lemmas are spread through the book, with more in chapters
+4, 6, 10 and 14, where the Sixtine has passages that B, and so Swete,
+places elsewhere or lacks (14:1–20 is in B only as 12:24g–n).
+
+**For the manuscripts' history** (#222): H-P notes that 19, 82, 93, 108
+and 245 begin 3 Kingdoms at 2:12 ("Ab hoc commate incipit Liber tertius
+Regnorum"), that 19, 82, 93 and 108 omit 22:41–52, and that 93 had the
+opening of 4 Kingdoms after 22:54, later erased.
+
+**Accuracy.** 11 leaves (555, 563, 566, 577, 588, 599, 610, 621, 632, 643,
+654) were transcribed again from the image and compared: **9 errors in
+3,231 rows (0.28%)**, **none in the 738 Lucianic rows**. All were
+readings; all are fixed. The 220 "sic, nisi" lines were checked again (5
+were unapplied, none Lucianic) and the 243 `sic infra` lines (all right).
+
+**"Theod."** Several notes print `Theod. l. cit.` or `Theod. Q. … in 3
+Reg.` in a run of Theodoret's citations; these are taken as Theodoret
+(Theodotion is never cited by "Q." or "l. cit." of Theodoret's
+Questions), and the lines with a bare `Theod. l. cit.` are marked
+`ambiguous:`. **For the owner:** say if any should go.

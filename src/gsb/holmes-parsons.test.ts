@@ -7,6 +7,8 @@ import {
   kindOf,
   locate,
   main,
+  sameVerse,
+  sixtineRefs,
   matchBySpelling,
   NOTES_HEADER,
   parseNotes,
@@ -106,13 +108,28 @@ describe("locate", () => {
     expect(locate("ἀνέβη", "2:10", verses)).toEqual({ ref: "2:10b", span: [2, 2] });
     expect(locate("Κύριος", "2:10", verses)).toEqual({ fail: "ambiguous" });
   });
+  it("finds a Sixtine verse in our joined verses and our other numbering (3 Kgdms)", () => {
+    expect(sameVerse("6:17-19", "6:18")).toBe(true);
+    expect(sameVerse("6:17-19", "6:20")).toBe(false);
+    expect(sixtineRefs("3kgdms", "20:3")).toEqual(["21:3"]);
+    expect(sixtineRefs("3kgdms", "3:1")?.[0]).toBe("2:35a");
+    expect(sixtineRefs("1kgdms", "20:3")).toBeUndefined();
+    const three = new Map([
+      ["20:3", ["καὶ", "εἶπεν", "Ἀχαάβ"]],
+      ["21:3", ["καὶ", "εἶπεν", "Ναβουθαί"]],
+    ]);
+    expect(locate("εἶπεν Ναβουθαί", "20:3", three, sixtineRefs("3kgdms", "20:3"))).toEqual({
+      ref: "21:3",
+      span: [2, 3],
+    });
+  });
   it("takes `Tot. com.` as the whole verse", () => {
     expect(locate("Tot. com.", "2:9", verses)).toEqual({ ref: "2:9", span: [1, 4] });
   });
 });
 
 describe("the committed rows", () => {
-  it.each(["ruth", "1kgdms", "2kgdms"])(
+  it.each(["ruth", "1kgdms", "2kgdms", "3kgdms"])(
     "are what the notes give (npm run gsb:holmes-parsons -- rows %s)",
     (book) => {
       const r = main(["check", book]);
