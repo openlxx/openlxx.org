@@ -1033,6 +1033,27 @@
       gloss: ["love of glory"]
       why: "(LXX, supplied.) Love of honor, ambition (φίλος + δόξα): not ἐν φιλοδοξίᾳ did I do this, Mordecai of refusing to bow to Haman (Esther C.5)."
 
+- lemma: "φιλόκοσμος"
+  senses:
+    - sense: ornament-loving
+      gloss: ["ornament-loving"]
+      why: "(LXX, supplied.) Fond of ornament, of finery (φίλος + κόσμος \"adornment\"): ὥσπερ παρθένῳ φιλοκόσμῳ (Epistle of Jeremiah 1:8)."
+
+- lemma: "φιλομαθέω"
+  senses:
+    - sense: love-learning
+      intransitive: true
+      verb: ["love learning", "loved learning", "loved learning"]
+      gloss: ["love learning", "loved learning", "loves learning", "loving learning"]
+      why: "(LXX, supplied.) To be fond of learning, study eagerly (φίλος + μανθάνω \"learn\"): τοὺς φιλομαθοῦντας (Sirach Prologue 5), τοῖς ... βουλομένοις φιλομαθεῖν (22). Formed like φιλονεικέω \"love strife\"."
+
+- lemma: "φιλομαθής"
+  senses:
+    - sense: learning-loving
+      person: true
+      gloss: ["learning-loving"]
+      why: "(LXX, supplied.) Fond of learning (φίλος + μανθάνω \"learn\"), of persons: ὅπως οἱ φιλομαθεῖς ... ἐπιπροσθῶσιν (Sirach Prologue 9). \"Learning-loving\" to match its verb φιλομαθέω \"love learning\", as φιλόνεικος \"strife-loving\"."
+
 - lemma: "φιλονεικέω"
   senses:
     - sense: love-strife
@@ -1045,6 +1066,19 @@
     - sense: strife-loving
       gloss: ["strife-loving"]
       why: "Fond of strife, contentious (φίλος + νεῖκος \"strife\"): εἰ δέ τις δοκεῖ φιλόνεικος εἶναι (1 Corinthians 11:16); πᾶς ὁ οἶκος Ἰσραὴλ φιλόνεικοί εἰσιν καὶ σκληροκάρδιοι (Ezekiel 3:7). \"Strife-loving\" to match its verb φιλονεικέω \"love strife\"."
+
+- lemma: "φιλοπονέω"
+  senses:
+    - sense: toil-over
+      verb: ["toil over", "toiled over", "toiled over"]
+      gloss: ["toil over", "toiled over", "toils over", "toiling over"]
+      why: "(LXX, supplied.) To love toil, work hard at a thing (φίλος + πόνος, toil, pain); the perfect passive, worked hard over: τῶν κατὰ τὴν ἑρμηνείαν πεφιλοπονημένων (Sirach Prologue 12), the parts of the translation toiled over. \"Toil over\" gives the object the passive needs; the noun φιλοπονία is \"love of toil\"."
+
+- lemma: "φιλοπονία"
+  senses:
+    - sense: love-of-toil
+      gloss: ["love of toil"]
+      why: "(LXX, supplied.) Love of toil, diligence (φίλος + πόνος, toil, pain):προσενέγκασθαί τινα σπουδὴν καὶ φιλοπονίαν τοῦ μεθερμηνεῦσαι τήνδε τὴν βίβλον (Sirach Prologue 19). Formed like φιλοδοξία \"love of glory\"."
 
 - lemma: "φίλος"
   senses:

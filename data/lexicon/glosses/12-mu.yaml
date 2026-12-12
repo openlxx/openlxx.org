@@ -444,6 +444,12 @@
       gloss: ["Maephla"]
       why: "Greek Μαέφλα (1 Chronicles 6:79), transliterated by the #182 scheme: Maephla."
 
+- lemma: "μᾶζα"
+  senses:
+    - sense: lump
+      gloss: ["lump", "lumps"]
+      why: "(LXX, supplied.) A kneaded lump, a cake of dough (μάσσω \"knead\"): of pitch, fat and hair boiled together Daniel ἐποίησεν μάζαν (Bel and the Dragon 1:27). Shares \"lump\" with φύραμα, the same kind of kneaded mass (O1: lemmas may share a gloss)."
+
 - lemma: "Μαζάν"
   senses:
     - sense: name
@@ -702,6 +708,12 @@
     - sense: long-living
       gloss: ["long-living"]
       why: "(LXX, supplied.) Long-lived, of long life (μακρός + βίος): ὄψεται σπέρμα μακρόβιον (Isaiah 53:10). \"Long-living\" because μακροχρόνιος has \"long-lived\"."
+
+- lemma: "μακροβίωσις"
+  senses:
+    - sense: longevity
+      gloss: ["longevity"]
+      why: "(LXX, supplied.) Length of life, living long (μακρός + βιόω \"live\"; the noun beside μακρόβιος): ποῦ ἐστιν μακροβίωσις καὶ ζωή (Baruch 3:14). \"Longevity\" keeps it apart from μακρόβιος \"long-living\" and ζωή \"life\"."
 
 - lemma: "μακροημερεύω"
   senses:
@@ -1357,6 +1369,12 @@
     - sense: marble
       gloss: ["marble"]
       why: "(LXX, supplied.) Of marble (μάρμαρος): κνῆμαι αὐτοῦ στῦλοι μαρμάρινοι (Song 5:15)."
+
+- lemma: "μάρμαρος"
+  senses:
+    - sense: marble
+      gloss: ["marble", "marbles"]
+      why: "(LXX, supplied.) Marble, any gleaming stone (μαρμαίρω \"gleam\"); the adjective μαρμάρινος is \"marble\" too (Song 5:15). Here feminine, of what lies on the idols beside the purple: ἀπό τε τῆς πορφύρας καὶ τῆς μαρμάρου τῆς ἐπ’ αὐτοὺς σηπομένης (Epistle of Jeremiah 1:71). Unsure: rotting fits a gleaming cloth better than a stone, and μαρμαίρω would allow a gleaming fabric; for the owner."
 
 - lemma: "Μαρμασιμά"
   senses:
@@ -2198,6 +2216,12 @@
       gloss: ["methachabein"]
       why: "(LXX, supplied.) A foreign word kept in Greek letters, lowercase in Swete, indeclinable: Ornan saw the king καὶ τέσσαρας υἱοὺς αὐτοῦ μετ’ αὐτοῦ μεθαχαβείν (1 Chronicles 21:20), said of his four sons. The Greek does not translate it, so the English transliterates it, as ἀηδώθ. For the owner. Transliterated by the #182 scheme: methachabein. Re-rendered from the Greek by the owner's ruling (2026-12-02, #177, \"retranslate to be closer\"; #215)."
 
+- lemma: "μεθερμηνεύω"
+  senses:
+    - sense: translate
+      gloss: ["translate", "translated", "translates", "translating"]
+      why: "(LXX, supplied.) To translate, render from one tongue into another (μετά + ἑρμηνεύω): τοῦ μεθερμηνεῦσαι τήνδε τὴν βίβλον (Sirach Prologue 19); Matthew 1:23, Mark 5:41 ὅ ἐστιν μεθερμηνευόμενον. Shares \"translate\" with ἑρμηνεύω, the same act; the two do not meet in one verse."
+
 - lemma: "μέθη"
   senses:
     - sense: drunkenness
@@ -2737,6 +2761,12 @@
       gloss: ["Merra"]
       why: "Greek Μερρά (Exodus 15:23), transliterated by the #182 scheme: Merra. A place in the Greek: δὲ εἰς Μερρά καὶ οὐκ (Exodus 15:23)."
 
+- lemma: "Μερράν"
+  senses:
+    - sense: name
+      gloss: ["Merran"]
+      why: "Greek Μερράν (Baruch 3:23 οἱ ἔμποροι τῆς Μερρὰν καὶ Θαιμάν), transliterated by the #182 scheme: Merran. Its own lemma: a different form from Μερρά. A people's or a land's name beside Θαιμάν, with the feminine article; no mark set."
+
 - lemma: "Μερραρεί"
   senses:
     - sense: name
@@ -2958,6 +2988,10 @@
     - sense: deport
       gloss: ["deport", "deported", "deports", "deporting"]
       why: "To move to another place, carry off as captives: τῇ γῇ οὗ μετήχθησαν ἐκεῖ (3 Kingdoms 8:47), οὗ μετήγαγες αὐτούς (8:48); James 3:3-4, of horses and ships turned about. \"Deport\" pairs with μετοικία \"deportation\" in the same prayer."
+    - sense: lead-over
+      verb: ["lead over", "led over", "led over"]
+      gloss: ["lead over", "led over", "leads over", "leading over"]
+      why: "To carry over from one thing to another, not as captives: of words brought into another tongue, ὅταν μεταχθῇ εἰς ἑτέραν γλῶσσαν (Sirach Prologue 13). \"Lead over\" renders μετά + ἄγω \"lead\"; διακομίζω has \"carry over\" and μετατίθημι \"transfer\"."
 
 - lemma: "μεταδίδωμι"
   senses:
@@ -4243,6 +4277,13 @@
     - sense: marrow
       gloss: ["marrow"]
       why: "Marrow, and so the richest part (Genesis 45:18, you will eat the marrow of the land; Hebrews 4:12)."
+
+- lemma: "μυθολόγος"
+  senses:
+    - sense: storyteller
+      person: true
+      gloss: ["storyteller", "storytellers"]
+      why: "(LXX, supplied.) A teller of tales or fables (μῦθος \"tale\" + λέγω): καὶ οἱ μυθολόγοι καὶ οἱ ἐκζητηταὶ τῆς συνέσεως (Baruch 3:23), beside the merchants and the seekers out of intelligence. \"Storyteller\" for the tale-telling the compound names."
 
 - lemma: "μυῖα"
   senses:

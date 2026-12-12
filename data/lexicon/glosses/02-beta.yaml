@@ -2227,6 +2227,13 @@
       gloss: ["Bela"]
       why: "Greek Βηλά (Numbers 34:11), transliterated by the #182 scheme: Bela. A place in the Greek: τὰ ὅρια Βηλὰ ἐπὶ νώτου (Numbers 34:11)."
 
+- lemma: "Βήλιον"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Belion"]
+      why: "(LXX, supplied.) Greek Βήλιον, the house of Βήλ (the name with -ιον, as a place), transliterated by the #182 scheme: Belion. A place in the Greek: ἐξήγαγεν αὐτοὺς ὁ βασιλεὺς ἐκ τοῦ Βηλίου (Bel and the Dragon 1:22)."
+
 - lemma: "Βῆλος"
   senses:
     - sense: name
@@ -2403,6 +2410,20 @@
       gloss: ["live out", "lived out", "lives out", "living out"]
       why: "(LXX, supplied.) To pass one's life, with an accusative of the time: ὥσπερ στέλεχος φοίνικος, πολὺν χρόνον βιώσω (Job 29:18), \"I will live out much time\"; 1 Peter 4:2 τὸν ἐπίλοιπον ἐν σαρκὶ βιῶσαι χρόνον. \"Live out\" because ζάω has \"live\"."
 
+- lemma: "βίωσις"
+  senses:
+    - sense: manner-of-life
+      gloss: ["manner of life", "manners of life"]
+      why: "(LXX, supplied.) The way one lives, the noun of βιόω: διὰ τῆς ἐννόμου βιώσεως (Sirach Prologue 10), through the law-abiding manner of life; Acts 26:4 τὴν μὲν οὖν βίωσίν μου. \"Manner of life\" keeps it apart from ζωή \"life\" and βίος."
+
+- lemma: "βιωτεύω"
+  senses:
+    - sense: spend-life
+      intransitive: true
+      verb: ["spend life", "spent life", "spent life"]
+      gloss: ["spend life", "spent life", "spends life", "spending life"]
+      why: "(LXX, supplied.) To pass one's life, live a way of life, a by-form of βιόω: προκατασκευαζομένους τὰ ἤθη ἐν νόμῳ βιωτεύειν (Sirach Prologue 22). \"Spend life\" because ζάω has \"live\" and βιόω \"live out\"."
+
 - lemma: "βλαβερός"
   senses:
     - sense: harmful
@@ -2558,6 +2579,12 @@
       intransitive: true
       gloss: ["boom", "boomed", "booms", "booming"]
       why: "(LXX, supplied.) To make a deep hollow sound, boom: βοββήσει ἡ θάλασσα σὺν τῷ πληρώματι (1 Chronicles 16:32, Swete's ββ spelling). \"Boom\" because ὠρύομαι has \"roar\" and ἠχέω \"resound\"."
+
+- lemma: "βόμβησις"
+  senses:
+    - sense: hum
+      gloss: ["hum", "hums"]
+      why: "(LXX, supplied.) The noun of βομβέω: a humming, the low sound of a crowd: ἡ βόμβησις ἡ μεγάλη ἡ πολλὴ αὕτη, the great throng of the people that will be turned small among the nations (Baruch 2:29). \"Hum\" because βομβέω has \"boom\" for the loud sound and ἠχέω \"resound\"."
 
 - lemma: "Βόος"
   senses:

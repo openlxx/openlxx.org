@@ -1,0 +1,241 @@
+# yaml-language-server: $schema=../../schema/overrides.schema.json
+# Per-word overrides and pinned verses for Susanna (data/literal/README.md).
+# - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
+#   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
+# - verse: "ref", why: "...", literal: [seg, ...]: the whole verse as written.
+
+# Susanna 1
+- verse: "sus.1.4"
+  why: "παράδεισος γειτνιῶν τῷ οἴκῳ αὐτοῦ: the subject moved before ἦν without the participle's dative complement, \"paradise neighboring was to him his house\", which makes the house the predicate. Rule fault: an anarthrous participle subject should take its dative complement along, as it takes a prepositional one (σὰρξ κινουμένη ἐπὶ τῆς γῆς)."
+  literal:
+    - ["And", 1]
+    - ["Ioakeim", [3, name, "Ἰωακείμ"]]
+    - ["was", 2]
+    - ["rich", 4]
+    - ["exceedingly,", 5]
+    - ["and", 6]
+    - ["paradise", [9, paradise, "παράδεισος"]]
+    - ["neighboring", [10, neighbor, "γειτνιάω"]]
+    - ["his", 13]
+    - ["house", [11, absorbed], 12]
+    - ["was", 7]
+    - ["to him;", 8]
+    - ["and", 14]
+    - ["to", [15, to]]
+    - ["him", 16]
+    - ["the Ioudaioi", 18, 19]
+    - ["were coming near", [17, come-near, "προσάγω"]]
+    - ["because of", [20, because-of]]
+    - ["his", 23]
+    - ["being", [21, infinitive], 22]
+    - ["more glorious", [24, glorious, "ἔνδοξος"]]
+    - ["than all.", 25]
+- word: "sus.1.5#14"
+  tag: "R-GPM"
+  why: "περὶ ὧν: the two elders just named, masculine; the form is every gender's and the rules read it neuter."
+- word: "sus.1.5#18"
+  sense: that
+  why: "ὅτι after ἐλάλησεν gives what the master spoke, a content clause, not a reason."
+- word: "sus.1.5#25"
+  helper: ""
+  why: "ἐκ πρεσβυτέρων κριτῶν: κριτῶν is in apposition to πρεσβυτέρων, elders who are judges (as κριταί in the verse's first clause), not \"of judges\"."
+- verse: "sus.1.7"
+  why: "οὗτοι ἰδόντες opens a sentence whose verb is διέστρεψαν in verse 9: the rules supplied \"[are]\" after οὗτοι, making \"These [are] having seen\" a sentence of its own, and \"[is]\" after ὄνομα, though Σουσάνναν is accusative in apposition to γυναῖκα. Both left out."
+  literal:
+    - ["These", 1]
+    - ["having seen", 2]
+    - ["woman", 3]
+    - ["comely", [4, comely, "ἀστεῖος"]]
+    - ["in the shape,", 5, 6]
+    - ["woman", 7]
+    - ["of their", 9]
+    - ["brother", 8]
+    - ["out of", 10]
+    - ["the sons", 11, 12]
+    - ["of Israel,", 13]
+    - ["name", 14]
+    - ["Sousanna,", [15, name, "Σουσάννα"]]
+    - ["daughter", 16]
+    - ["of Chelkeias,", [17, name, "Χελκείας"]]
+    - ["woman", 18]
+    - ["of Ioakeim,", [19, name, "Ἰωακείμ"]]
+    - ["walking", [20, walk, "περιπατέω"]]
+    - ["in", 21]
+    - ["the paradise", 22, 23]
+    - ["of her", 26]
+    - ["man", [24, absorbed], 25]
+    - ["the afternoon", 27, [28, afternoon, "δειλινός"]]
+- word: "sus.1.12#10"
+  sense: appear
+  why: "φανήσεται αὐτῇ: who will appear to her first, not \"be shone\"."
+- word: "sus.1.13#5"
+  english: "the"
+  why: "τὸ εἰωθός: the article of the participle used as a noun, \"the wont\"; with the noun gloss no \"[thing]\" is needed."
+- word: "sus.1.13#6"
+  english: "wont"
+  why: "κατὰ τὸ εἰωθός, the perfect participle as a noun: \"the wont\" (concordance εἴωθα), as at Numbers 24:1."
+- word: "sus.1.13#25"
+  sense: why
+  why: "Τί σὺ οὕτως ὄρθρου ἐξῆλθες: τί asks the reason, \"why\", with the verb's own object absent."
+- word: "sus.1.22#5"
+  sense: gentilic
+  why: "ἡ Ἰουδαία Οἶδα: the woman speaking to the elders, the feminine gentilic, not the land."
+- word: "sus.1.23#1"
+  english: "more good"
+  after: "[is]"
+  why: "κάλλιον, the comparative of καλός, with ἤ \"than\" after it: \"more good\"; the clause is verbless and does not read without \"[is]\"."
+- verse: "sus.1.28"
+  why: "Two faults. οὗ παρῴκουσαν after τῆς πόλεως is the adverb, \"where they were sojourning\", not the relative \"which\". καὶ συνήδρευσαν οἱ ὄντες ἐκεῖ πάντες οἱ υἱοὶ Ἰσραήλ: the subject moved only as far as οἱ ὄντες, leaving \"the [ones] being sat in council there\", which reads as a passive; the whole subject goes before the verb. Rule fault: an articular participle subject should take its adverb (ἐκεῖ) and an apposition (πάντες οἱ υἱοὶ Ἰσραήλ) along."
+  literal:
+    - ["But", 2]
+    - ["the lawbreaking", 1, [3, lawbreaking, "παράνομος"]]
+    - ["men", 4]
+    - ["turned back", [5, turn-back, "ἀποστρέφω"]]
+    - ["threatening", [6, threaten, "ἀπειλέω"]]
+    - ["in", 7]
+    - ["themselves", 8]
+    - ["and", 9]
+    - ["ambushing", 10]
+    - ["so that", 11]
+    - ["they will put", 12]
+    - ["her/it", 13]
+    - ["to death;", {cont: 12}]
+    - ["and", 14]
+    - ["having come", 15]
+    - ["upon", 16]
+    - ["the gathering", 17, 18]
+    - ["of the city", 19, 20]
+    - ["where", [21, where, "οὗ"]]
+    - ["they were sojourning,", [22, sojourn, "παροικέω"]]
+    - ["and", 23]
+    - ["the [ones] being", 25, 26]
+    - ["there", 27]
+    - ["all", 28]
+    - ["the sons", 29, 30]
+    - ["of Israel", 31]
+    - ["sat in council;", [24, sit-in-council, "συνεδρεύω"]]
+- word: "sus.1.30#11"
+  helper: ""
+  why: "τῇ μητρί is the second object of σύν, \"with the father ... and the mother\", not \"to\"."
+- word: "sus.1.32#10"
+  tag: "N-GSF"
+  why: "κάλλους ἐπιθυμίας αὐτῆς: ἐπιθυμίας is genitive with ἐμπλησθῶσιν, as κάλλους is, not an accusative plural."
+- word: "sus.1.35a#11"
+  helper: ""
+  why: "πρὶν γενέσεως: πρίν governs the genitive, \"before their genesis\", not \"before of\"."
+- word: "sus.1.37#15"
+  helper: "with"
+  why: "ὁμιλοῦντας ἀλλήλοις: ὁμιλέω's dative is \"with\" (concordance), lost on the reciprocal."
+- word: "sus.1.38#5"
+  sense: that
+  why: "οὐκ ᾔδεισαν· ὅτι εἱστήκειμεν: what they did not know, a content clause after a verb of knowing, though Swete's stop stands between."
+- word: "sus.1.38#9"
+  helper: "with"
+  why: "συνειπάμεθα ἀλλήλοις: agreed together with one another, not \"to\"."
+- word: "sus.1.41#19"
+  helper: ""
+  why: "ὡς πρεσβυτέρων ὄντων καὶ κριτῶν: κριτῶν is the second predicate of the genitive absolute, \"elders and judges\", not \"of judges\"."
+- verse: "sus.1.48"
+  why: "οὐκ ἀνακρίναντες οὐδὲ τὸ σαφὲς ἐπιγνόντες ἀπεκτείνατε: the οὐ-question rule joined οὐκ to ἀπεκτείνατε, \"Having probed ... did you not kill\", reversing the sense: the negation is the participle's, as οὐδέ shows. Rule fault: an οὐ right before a participle (with οὐδέ + participle after) negates the participle, not the finite verb. Also no \"he\" before \"said\", Daniel being the stated subject."
+  literal:
+    - ["But", 2]
+    - ["Daniel", 3]
+    - ["having parted", [1, part, "διαστέλλω"]]
+    - ["the crowd", 4, 5]
+    - ["and", 6]
+    - ["having stood", 7]
+    - ["in [the] midst", 8, [9, midst]]
+    - ["of them", 10]
+    - ["said,", 11]
+    - ["So", 12]
+    - ["foolish,", 13]
+    - ["sons", 14]
+    - ["of Israel?", 15]
+    - ["Not having probed", 16, 17]
+    - ["not even", 18]
+    - ["the clear", 19, [20, clear, "σαφής"]]
+    - ["having recognized", 21]
+    - ["did you kill", 22]
+    - ["daughter", 23]
+    - ["of Israel?", 24]
+- word: "sus.1.51a#25"
+  helper: ""
+  why: "ὑποπίπτοντά μοι: \"falling under me\"; the gloss already ends in its preposition."
+- word: "sus.1.52#7"
+  tag: "V-2AAI-3P"
+  why: "προσήγαγον τὸν πρεσβύτερον: the people brought the elder, third plural; Daniel speaks only after."
+- word: "sus.1.53#5"
+  tag: "N-APF"
+  why: "κρίνειν κρίσεις: the infinitive's object, accusative, agreeing with ἐπιφερούσας."
+- word: "sus.1.53#16"
+  sense: let-go
+  why: "τοὺς δὲ ἐνόχους ἠφίεις: letting the liable go free, against condemning the innocent, not forgiving."
+- word: "sus.1.53#1"
+  sense: entrust
+  why: "πιστευθεὶς ἀκούειν καὶ κρίνειν: the passive with an infinitive, entrusted to hear and judge, not believed."
+- verse: "sus.1.54"
+  why: "ὑπὸ τί δένδρον καὶ ποταπῷ τοῦ παραδείσου τόπῳ ἑώρακας: the question inversion put \"have you\" inside the noun phrase, \"under what have you tree\", and the dative of place took \"to\" with its noun after its genitive. The phrases are kept whole, the dative is \"in\", and the noun goes before the article's genitive (rule 11 of the article + genitive + noun move). Rule fault: an interrogative adjective with its noun (τί δένδρον) should invert after the whole phrase."
+  literal:
+    - ["Therefore", 2]
+    - ["now", 1]
+    - ["under", 3]
+    - ["what", 4]
+    - ["tree", 5]
+    - ["and", 6]
+    - ["in what manner of", [7, what-manner-of, "ποταπός"]]
+    - ["place", 10]
+    - ["of the paradise", 8, 9]
+    - ["have you seen", 11]
+    - ["them", 12]
+    - ["being", 13]
+    - ["with", 14]
+    - ["themselves?", 15]
+    - ["And", 16]
+    - ["the ungodly", 18, 19]
+    - ["said,", 17]
+    - ["Under", 20]
+    - ["mastic.", [21, mastic, "σχῖνος"]]
+- word: "sus.1.56#3"
+  sense: displace
+  why: "τοῦτον μεταστήσας: the aorist active with an object, having removed this one, not \"stood aside\"."
+- word: "sus.1.56#10"
+  tag: "D-DSM"
+  why: "τούτῳ is the second elder, masculine."
+- word: "sus.1.56#15"
+  before: "[is]"
+  why: "Διὰ τί διεστραμμένον τὸ σπέρμα σου: a verbless question; without \"[is]\" \"Because of what perverted your seed\" reads as asking what perverted it."
+- word: "sus.1.56#26"
+  tag: "N-NSN"
+  why: "τὸ κάλλος σε ἠπάτησεν: the beauty is the subject (ἡ μικρὰ ἐπιθυμία in apposition), σε the object."
+- verse: "sus.1.58"
+  why: "Ὑπὸ τί δένδρον καὶ ἐν ποίῳ τοῦ κήπου τόπῳ κατέλαβες: as Susanna 54, the inversion split \"what ... tree\" with \"did you\" and left \"to place\" after its genitive; the phrases are kept whole and the verb asks after them. ὁμιλοῦντας ἀλλήλοις takes ὁμιλέω's \"with\"."
+  literal:
+    - ["Therefore", 2]
+    - ["now", 1]
+    - ["say", 3]
+    - ["to me,", 4]
+    - ["Under", 5]
+    - ["what", 6]
+    - ["tree", 7]
+    - ["and", 8]
+    - ["in", 9]
+    - ["what sort of", 10]
+    - ["place", 13]
+    - ["of the garden", 11, [12, garden, "κῆπος"]]
+    - ["did you overtake", [14, overtake, "καταλαμβάνω"]]
+    - ["them", 15]
+    - ["communing", [16, commune, "ὁμιλέω"]]
+    - ["with one another?", 17]
+    - ["But", 19]
+    - ["he said,", [18, pronoun], 20]
+    - ["Under", 21]
+    - ["holm oak.", [22, holm-oak, "πρῖνος"]]
+- word: "sus.1.60-62#46"
+  sense: midst
+  why: "διὰ μέσου αὐτῶν: through the midst of them, not \"between\"."
+- word: "sus.1.62a#5"
+  before: "[are]"
+  why: "οἱ νεώτεροι ἀγαπητοὶ Ἰακώβ: a verbless clause that does not read without \"[are]\"."
+- word: "sus.1.62a#6"
+  helper: "of"
+  why: "ἀγαπητοὶ Ἰακώβ: the indeclinable name is the adjective's genitive, \"beloved of Iakob\"."

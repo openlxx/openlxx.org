@@ -1,0 +1,175 @@
+# yaml-language-server: $schema=../../schema/overrides.schema.json
+# Per-word overrides and pinned verses for Bel and the Dragon (data/literal/README.md).
+# - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
+#   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
+# - verse: "ref", why: "...", literal: [seg, ...]: the whole verse as written.
+
+# Bel and the Dragon 1
+- word: "bel.1.3#9"
+  subject: ""
+  why: "ἀνηλίσκετο ... σεμιδάλεως ἀρτάβαι δέκα δύο καὶ πρόβατα ... καὶ ἐλαίου μετρηταί: the measures listed after it are its subject, so no \"he/she/it\"."
+- word: "bel.1.6#16"
+  subject: ""
+  why: "ὅσα εἰς αὐτὸν δαπανᾶται: the relative ὅσα is the subject of the passive, so no \"he/she/it\"."
+- word: "bel.1.9#31"
+  sense: that
+  why: "παραδείξω ὅτι: what is pointed out, a content clause after a verb of showing, not a reason."
+- word: "bel.1.10#1"
+  subject: "[there]"
+  why: "ἦσαν δὲ τῷ Βὴλ ἱερεῖς ἑβδομήκοντα: existential, the priests are the subject and τῷ Βήλ the possessor; not \"they were\"."
+- word: "bel.1.11#2"
+  sense: set-before
+  why: "παρετέθη τὰ βρώματα ἐνώπιον τοῦ βασιλέως: food set out, not a trust given into keeping (the form row's sense is for Leviticus 6:4)."
+- word: "bel.1.11#16"
+  sense: set-before
+  why: "παρετέθη τῷ Βήλ: the wine set before Bel, as the food in this verse."
+- word: "bel.1.15-17#3"
+  helper: "on"
+  why: "τῇ ἐπαύριον: a dative of time, \"on the morrow\", not \"to\"."
+- word: "bel.1.15-17#43"
+  sense: lest
+  why: "σκέψαι μή τι ... γεγένηται: a fear after a command to look, \"lest\"."
+- word: "bel.1.15-17#44"
+  lemma: "τὶς"
+  tag: "X-NSN"
+  sense: something
+  why: "τί before the enclitic σοι is the indefinite τι with its thrown-back accent, the subject of γεγένηται, not the interrogative \"what\"."
+- word: "bel.1.15-17#49"
+  tag: "V-2AAI-3P"
+  why: "εὗρον: the king and the priests looking at the seals, third plural; Daniel's speech has ended."
+- word: "bel.1.15-17#55"
+  tag: "V-2AAI-3P"
+  why: "ἀπέβαλον: joined by καί to εὗρον, third plural."
+- word: "bel.1.24#8"
+  sense: also
+  why: "Μὴ καὶ τοῦτον ἐρεῖς: adverbial καί, \"also this one\", after Bel; it joins no two words."
+- word: "bel.1.30#13"
+  subject: ""
+  why: "ἰδὼν ὁ βασιλεὺς ..., ἐκάλεσε: ὁ βασιλεύς before the ὅτι clause is the subject of ἐκάλεσε; no second pronoun."
+- word: "bel.1.31-32#6"
+  subject: ""
+  why: "ἐν ᾧ ἐτρέφοντο λέοντες ἑπτά: the lions after the verb are its subject; no \"they\"."
+- word: "bel.1.31-32#16"
+  subject: ""
+  why: "ἐχορηγεῖτο ... σώματα δύο: the two bodies are the subject; no \"he/she/it\"."
+- word: "bel.1.31-32#40"
+  lemma: "τυγχάνω"
+  tag: "V-2AAS-3S"
+  why: "μηδὲ ταφῆς τύχῃ: the aorist subjunctive of τυγχάνω with its genitive, joined to καταβρωθῇ under ἵνα, not the noun τύχη."
+- word: "bel.1.34#19"
+  english: "to Daniel"
+  why: "ἀπένεγκε Δανιήλ: the indeclinable name is the one the lunch is carried to (τὸ ἄριστον is the object), a dative."
+- word: "bel.1.40#16"
+  english: "him/it"
+  why: "ὁρᾷ αὐτὸν καθήμενον: the pronoun's nearest noun is the pit; open form, not \"it\" for the one sitting."
+- word: "bel.1.41#13"
+  subject: "[there]"
+  why: "οὐκ ἔστι πλὴν αὐτοῦ ἄλλος: existential, ἄλλος is the subject: \"[there] is not another except him\"."
+- word: "bel.1.42#12"
+  after: "[ones]"
+  why: "τοὺς αἰτίους: the article and adjective with no noun, persons; \"the responsible for\" does not read."
+- word: "bel.1.42#15"
+  english: "his/its"
+  why: "τῆς ἀπωλείας αὐτοῦ: the nearest noun is the pit; open form, not \"its\" by rule."
+- verse: "bel.1.14"
+  why: "τοὺς παρ’ αὐτοῦ ἐκβαλόντας πάντας: the article takes παρ’ αὐτοῦ (\"the [ones] from him\") and the participle has πάντας for object; the rules read \"the all ... from him\". Also the datives σποδῷ and τῷ δακτυλίῳ are instruments, \"with\", and οὐθενός heads a genitive absolute with no \"of\"."
+  literal:
+    - ["But", 2]
+    - ["Daniel", [1, unrendered], 3]
+    - ["ordered", [4, order, "κελεύω"]]
+    - ["the [ones]", 5]
+    - ["from", [6, from]]
+    - ["him,", 7]
+    - ["having cast out", [8, cast-out, "ἐκβάλλω"]]
+    - ["all", 9]
+    - ["out of", 10]
+    - ["the temple,", 11, 12]
+    - ["to sift over", [13, sift-over, "κατασήθω"]]
+    - ["the whole", 15, 14]
+    - ["temple", 16]
+    - ["with ashes,", 17]
+    - ["no one", 18]
+    - ["of the [ones] outside of", 19, 20]
+    - ["it", 21]
+    - ["knowing.", [22, know, "οἶδα"]]
+    - ["And", 23]
+    - ["at that time", 24]
+    - ["having sealed", 25]
+    - ["the temple", 26, 27]
+    - ["he ordered", [28, order, "κελεύω"]]
+    - ["to seal", [29, seal, "σφραγίζω"]]
+    - ["with the ring", 30, [33, ring, "δακτύλιος"]]
+    - ["of the king", 31, 32]
+    - ["and", 34]
+    - ["with the rings", 35, [36, ring, "δακτύλιος"]]
+    - ["of certain", [37, certain]]
+    - ["glorious", [38, glorious, "ἔνδοξος"]]
+    - ["priests;", 39]
+    - ["and", 40]
+    - ["it came to be", 41]
+    - ["so.", 42]
+- verse: "bel.1.20"
+  why: "Ἀνδρῶν καὶ γυναικῶν καὶ παιδίων: the king's answer, opening speech with Swete's capital; the rules took the capital genitive as βασιλεύς's own (\"the king of Men\"). Rule fault: a capital genitive after a verb of saying and its nominative subject opens speech."
+  literal:
+    - ["And", 1]
+    - ["the king", 3, 4]
+    - ["said,", 2]
+    - ["Of men", 5]
+    - ["and", 6]
+    - ["of women", 7]
+    - ["and", 8]
+    - ["of little children.", 9]
+- verse: "bel.1.21"
+  why: "καὶ ἐπέδειξε Δανιὴλ τῷ βασιλεῖ τὰ ψευδοθύρια: Daniel is the subject; the rules kept the Greek order (subject-unsure), which reads as Daniel shown. Rule fault: a name right after its verb with a dative and an accusative after it is the subject."
+  literal:
+    - ["And", 1]
+    - ["he/she/it came over", [2, come-over, "ἐπέρχομαι"]]
+    - ["upon", 3]
+    - ["the house", 4, 5]
+    - ["in", 6]
+    - ["which", 7]
+    - ["the priests", 9, 10]
+    - ["were", 8]
+    - ["spending time,", [11, spend-time, "καταγίνομαι"]]
+    - ["and", 12]
+    - ["he/she/it found", [13, find, "εὑρίσκω"]]
+    - ["the foods", 14, 15]
+    - ["of Bel", [16, unrendered], [17, name, "Βήλ"]]
+    - ["and", 18]
+    - ["the wine;", 19, 20]
+    - ["and", 21]
+    - ["Daniel", 23]
+    - ["exhibited", [22, exhibit, "ἐπιδείκνυμι"]]
+    - ["to the king", 24, 25]
+    - ["the false doorways,", 26, [27, false-doorway, "ψευδοθύριον"]]
+    - ["through", 28]
+    - ["which", 29]
+    - ["the priests", 31, 32]
+    - ["entering", 30]
+    - ["were spending", [33, spend, "δαπανάω"]]
+    - ["the [things] being set before", 34, 35]
+    - ["Bel.", [36, unrendered], [37, name, "Βήλ"]]
+- verse: "bel.1.36"
+  why: "ἐπιλαβόμενος αὐτοῦ ὁ ἄγγελος Κυρίου τοῦ Ἁμβακοὺμ τῆς κόμης αὐτοῦ: the participle with its genitive objects, αὐτοῦ then τοῦ Ἁμβακούμ in apposition and the hair held by; the rules made Ambakoum the lord's genitive and moved the participle after the hair."
+  literal:
+    - ["And", 1]
+    - ["the angel", 4, 5]
+    - ["of [the] lord", 6]
+    - ["having taken hold", [2, take-hold, "ἐπιλαμβάνω"]]
+    - ["of him,", 3]
+    - ["of Hambakoum,", [7, unrendered], [8, name, "Ἁμβακούμ"]]
+    - ["of his", 11]
+    - ["long hair", [9, absorbed], [10, long-hair, "κόμη"]]
+    - ["of the head,", 12, 13]
+    - ["put", 14]
+    - ["him", 15]
+    - ["over", 16]
+    - ["the pit", 17, [18, pit, "λάκκος"]]
+    - ["in", [19, attributive], 20]
+    - ["Babylon.", 21]
+- word: "bel.1.9#36"
+  english: "the [one]"
+  why: "οὐκ ἔστιν ὁ Βὴλ ὁ κατεσθίων ταῦτα: the second article is the predicate's, \"the [one] devouring\", as Αὐτὸς ὁ Βήλ ἐστιν ὁ κατεσθίων αὐτά earlier in the verse; read as attributive it says Bel is not."
+- word: "bel.1.31-32#46"
+  tag: "N-NSM"
+  why: "καὶ ἦν ἐν τῷ λάκκῳ Δανιήλ: the name is the subject of ἦν, not the pit's genitive."

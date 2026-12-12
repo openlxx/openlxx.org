@@ -64,6 +64,13 @@
       gloss: ["habak"]
       why: "(LXX, supplied.) γενέσεις οἰκιῶν ἐφρὰθ ἁβὰκ τῷ οἴκῳ Ἐσοβά (1 Chronicles 4:21): not a Greek word but a foreign one, kept untranslated and lowercase among the family lines, after ἐφράθ. Transliterated by its sound, habak."
 
+- lemma: "Ἁβάλ"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Habal"]
+      why: "(LXX, supplied.) Greek Ἁβάλ (Bel and the Dragon 1:2), transliterated by the #182 scheme: Habal. One person in the Greek: υἱὸς Ἁβάλ, the father of Δανιήλ."
+
 - lemma: "Ἀβαλών"
   senses:
     - sense: name
@@ -1126,6 +1133,12 @@
       gloss: ["keep awake", "kept awake", "keeps awake", "keeping awake"]
       why: "(LXX supplied as to these forms.) To lie sleepless, keep awake, watch: David over the sick child, ἐνήστευες καὶ ἔκλαιες καὶ ἠγρύπνεις (2 Kingdoms 12:21); Mark 13:33; Luke 21:36; Ephesians 6:18; Hebrews 13:17. \"Keep awake\" (from ἀ- + ὕπνος \"sleep\"), kept apart from γρηγορέω and φυλάσσω."
 
+- lemma: "ἀγρυπνία"
+  senses:
+    - sense: sleeplessness
+      gloss: ["sleeplessness", "sleeplessnesses"]
+      why: "(LXX, supplied.) Lack of sleep, wakeful toil, the noun of ἀγρυπνέω \"keep awake\" (ἀ- + ὕπνος): πολλὴν γὰρ ἀγρυπνίαν καὶ ἐπιστήμην προσενεγκάμενος (Sirach Prologue 20), the translator's nights spent on the book."
+
 - lemma: "ἄγρωστις"
   senses:
     - sense: couch-grass
@@ -1653,6 +1666,13 @@
       verb: ["grow up", "grew up", "grown up"]
       gloss: ["grow up", "grew up", "grown up", "grows up", "growing up"]
       why: "(LXX, supplied.) To ripen, bring to maturity; passive, to grow up, come of age (Exodus 2:10 ἁδρυνθέντος δὲ τοῦ παιδίου, the child having grown up). The passive is rendered active, \"grow up\"; kept apart from αὐξάνω \"grow\"."
+
+- lemma: "ἀδυναμέω"
+  senses:
+    - sense: lack-power
+      verb: ["lack power", "lacked power", "lacked power"]
+      gloss: ["lack power", "lacked power", "lacks power", "lacking power"]
+      why: "(LXX, supplied.) To be without power, fall short of ability (ἀ- + δύναμαι), the verb of ἀδυναμία: ἐφ’ οἷς ἂν δοκῶμεν ... τισὶν τῶν λέξεων ἀδυναμεῖν (Sirach Prologue 12), the translator's fear of failing in some words. \"Lack power\" keeps it apart from ἀπολείπω \"fall short\" and ἀδυνατέω."
 
 - lemma: "ἀδυναμία"
   senses:
@@ -2507,6 +2527,12 @@
       plural: "aileu"
       gloss: ["aileu"]
       why: "(LXX, supplied.) A foreign word for parts of the temple gates, kept in Greek letters, printed lowercase, indeclinable, with the plural article: καὶ τὰ αἰλεὺ πηχῶν δύο (Ezekiel 40:9; 40:21-37). The Greek does not translate it, so the English transliterates it, αι as ai and ευ as eu; kept apart from αἴλ \"ail\", which the Greek spells otherwise (40:48)."
+
+- lemma: "αἴλουρος"
+  senses:
+    - sense: cat
+      gloss: ["cat", "cats"]
+      why: "(LXX, supplied.) Cat: among the creatures that settle on the idols, νυκτερίδες, χελιδόνες καὶ τὰ ὄρνεα, ὡσαύτως δὲ καὶ οἱ αἴλουροι (Epistle of Jeremiah 1:21)."
 
 - lemma: "Αἰλώ"
   senses:
@@ -5168,6 +5194,12 @@
       gloss: ["coerce", "coerced", "coerces", "coercing"]
       why: "(LXX form supplied.) To compel, force (Proverbs 6:7 μηδὲ τὸν ἀναγκάζοντα ἔχων, of the ant with no one driving it; Luke 14:23; Galatians 2:3). \"Coerce\" because καταβιάζομαι has \"compel\", βιάζομαι \"force\" and παραβιάζομαι \"constrain\"."
 
+- lemma: "ἀναγκαῖος"
+  senses:
+    - sense: necessary
+      gloss: ["necessary"]
+      why: "(LXX, supplied.) Necessary, pressing, the adjective of ἀνάγκη \"necessity\": the superlative ἀναγκαιότατον ἐθέμην ... προσενέγκασθαί τινα σπουδήν (Sirach Prologue 18), I deemed it most necessary to apply some haste; Acts 13:46 ἦν ἀναγκαῖον."
+
 - lemma: "ἀνάγκη"
   senses:
     - sense: necessity
@@ -6505,6 +6537,14 @@
       verb: ["take away in turn", "took away in turn", "taken away in turn"]
       gloss: ["take away in turn", "took away in turn", "taken away in turn", "takes away in turn", "taking away in turn"]
       why: "(LXX, supplied.) To take away in return, remove in turn (ἀντί + ἀναιρέω): τὴν εὐχαριστίαν ... ἐκ τῶν ἀνθρώπων ἀνταναιροῦντες (Esther E:4), the ungrateful removing thanks. \"In turn\" renders the ἀντί."
+
+- lemma: "ἀντανίστημι"
+  senses:
+    - sense: stand-up-in-turn
+      intransitive: true
+      verb: ["stand up in turn", "stood up in turn", "stood up in turn"]
+      gloss: ["stand up in turn", "stood up in turn", "stands up in turn", "standing up in turn"]
+      why: "(LXX, supplied.) To rise up in place of another, in turn (ἀντί + ἀνίστημι \"stand up\"; the second aorist intransitive): ἠφανίσθησαν ... καὶ ἄλλοι ἀντανέστησαν ἀντ’ αὐτῶν (Baruch 3:19), others rising where the vanished stood. \"In turn\" renders the ἀντί, as for ἀνταναιρέω."
 
 - lemma: "ἀνταποδίδωμι"
   senses:
@@ -9980,6 +10020,13 @@
       gloss: ["Hasadia"]
       why: "Greek Ἁσαδιά (1 Chronicles 3:20), transliterated by the #182 scheme: Hasadia."
 
+- lemma: "Ἁσαδίας"
+  senses:
+    - sense: name
+      person: true
+      gloss: ["Hasadias"]
+      why: "(LXX, supplied.) Swete's declined Ἁσαδίου (Baruch 1:1), the genitive of a nominative Ἁσαδίας, a different form than the indeclinable Ἁσαδιά, so its own lemma. Greek Ἁσαδίας, transliterated by the #182 scheme: Hasadias. One person in the Greek: υἱοῦ Ἁσαδίου υἱοῦ Χελκίου (Baruch 1:1)."
+
 - lemma: "Ἁσᾶε"
   senses:
     - sense: name
@@ -10853,6 +10900,12 @@
     - sense: unprofitable
       gloss: ["unprofitable"]
       why: "(LXX, supplied.) Not profitable, hurtful (ἀ- + συμφέρω \"profit\"): ὄξος ἕλκει ἀσύμφορον (Proverbs 25:20), vinegar to a sore. \"Unprofitable\" keeps the root of συμφέρω; ἀνωφελής has \"unbeneficial\"."
+
+- lemma: "ἀσύμφωνος"
+  senses:
+    - sense: discordant
+      gloss: ["discordant"]
+      why: "(LXX, supplied.) Not sounding together, out of agreement (ἀ- + σύμφωνος): σκέψαι μή τί σοι ἀσύμφωνον γεγένηται (Bel and the Dragon 1:15-17), whether anything is out of keeping with what was sealed; Acts 28:25 ἀσύμφωνοι ὄντες πρὸς ἀλλήλους."
 
 - lemma: "ἀσύνετος"
   senses:
@@ -11768,6 +11821,20 @@
     - sense: fearlessly
       gloss: ["fearlessly"]
       why: "(LXX form supplied.) Without fear (Proverbs 1:33 καὶ ἡσυχάσει ἀφόβως; Luke 1:74; Philippians 1:14). The adverb of ἄφοβος \"fearless\"."
+
+- lemma: "ἀφόμοιος"
+  senses:
+    - sense: copy
+      gloss: ["copy", "copies"]
+      why: "(LXX, supplied.) Like, made like (ἀπό + ὅμοιος); the neuter as a noun, a likeness made from something, a copy: εὗρον οὐ μικρᾶς παιδείας ἀφόμοιον (Sirach Prologue 18), I found a copy of no small instruction. Shares \"copy\" with ἀντίγραφον; the two do not meet in one verse."
+
+- lemma: "ἀφομοιόω"
+  senses:
+    - sense: liken
+      dative: "to"
+      verb: ["liken", "likened", "likened"]
+      gloss: ["liken", "likened", "likens", "likening"]
+      why: "(LXX, supplied.) To make like (ἀπό + ὁμοιόω); passive with the dative, to be likened to: μὴ καὶ ὑμεῖς ἀφομοιωθέντες τοῖς ἀλλοφύλοις ἀφομοιωθῆτε (Epistle of Jeremiah 1:4); ἀφωμοίωνται οἱ θεοὶ αὐτῶν ... νεκρῷ (1:70). \"Liken\" because ὁμοιόω has \"make like\"."
 
 - lemma: "ἀφορία"
   senses:

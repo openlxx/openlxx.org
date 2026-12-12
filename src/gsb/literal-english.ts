@@ -191,7 +191,9 @@ const STRESS_INITIAL = (
   "quicken rafter reason rumor sever shudder siphon slacken slander soften stammer " +
   "stiffen thunder timber trigger usher vomit whisper wither " +
   // Psalms of Solomon
-  "level"
+  "level " +
+  // the deuterocanon (#66)
+  "liken neighbor"
 ).split(" ");
 
 const isVowel = (c: string | undefined): boolean =>

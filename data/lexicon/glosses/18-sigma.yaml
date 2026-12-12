@@ -1688,6 +1688,12 @@
       gloss: ["Saphek"]
       why: "Greek Σαφέκ (1 Kingdoms 30:29), transliterated by the #182 scheme: Saphek."
 
+- lemma: "σαφής"
+  senses:
+    - sense: clear
+      gloss: ["clear"]
+      why: "(LXX, supplied.) Clear, plain, certain; τὸ σαφές, the clear truth of a matter: οὐκ ἀνακρίναντες οὐδὲ τὸ σαφὲς ἐπιγνόντες, \"not having probed nor having recognized the clear\" (Susanna 48). Shares \"clear\" with δῆλος; they do not meet in a verse."
+
 - lemma: "Σαφθαιβαιθμέ"
   senses:
     - sense: name
@@ -1954,6 +1960,12 @@
       place: true
       gloss: ["Seina"]
       why: "Greek Σεινά (Exodus 16:1), transliterated by the #182 scheme: Seina. A place in the Greek: τὸ ὄρος Σεινά (Exodus 19:16), ἡ ἔρημος τοῦ Σεινά."
+
+- lemma: "Σειουάν"
+  senses:
+    - sense: name
+      gloss: ["Seiouan"]
+      why: "(LXX, supplied.) A month's name: τῇ δεκάτῃ τοῦ Σειουάν (Baruch 1:8), as τῇ μιᾷ τοῦ Νεισά. Greek Σειουάν, transliterated by the #182 scheme: Seiouan."
 
 - lemma: "Σειρά"
   senses:
@@ -3072,6 +3084,12 @@
       gloss: ["hoe", "hoed", "hoes", "hoeing"]
       why: "(LXX, supplied.) To dig, hoe round a vine: οὐ μὴ τμηθῇ οὐδὲ μὴ σκαφῇ (Isaiah 5:6), the vineyard neither pruned nor hoed; Luke 13:8 ἕως ὅτου σκάψω περὶ αὐτήν. \"Hoe\" keeps it apart from ὀρύσσω \"dig\", κατασκάπτω \"dig down\" and ἀνασκάπτω \"excavate\"."
 
+- lemma: "σκάφη"
+  senses:
+    - sense: tub
+      gloss: ["tub", "tubs"]
+      why: "(LXX, supplied.) A hollowed vessel, tub or trough (from σκάπτω \"dig\", a thing hollowed out): Ambakoum's loaves crumbled in ἐν σκάφῃ (Bel and the Dragon 1:33). \"Tub\" because \"trough\" and \"bowl\" are other words'."
+
 - lemma: "σκελίζω"
   senses:
     - sense: upend
@@ -3752,6 +3770,13 @@
       gloss: ["Soubal"]
       why: "Greek Σουβάλ (1 Chronicles 4:1), transliterated by the #182 scheme: Soubal."
 
+- lemma: "Σούδ"
+  senses:
+    - sense: name
+      place: true
+      gloss: ["Soud"]
+      why: "(LXX, supplied.) Greek Σούδ (Baruch 1:4), transliterated by the #182 scheme: Soud. A place in the Greek: ἐπὶ ποταμοῦ Σούδ, a river's name (Baruch 1:4)."
+
 - lemma: "Σουδεί"
   senses:
     - sense: name
@@ -3875,6 +3900,14 @@
       place: true
       gloss: ["Sousan"]
       why: "Greek Σουσάν (2 Esdras 11:1), transliterated by the #182 scheme: Sousan. A place in the Greek: εἴδει εἰς Σουσὰν τὴν πόλιν (Esther 2:3)."
+
+- lemma: "Σουσάννα"
+  senses:
+    - sense: name
+      person: true
+      female: true
+      gloss: ["Sousanna"]
+      why: "Greek Σουσάννα (Susanna 2), transliterated by the #182 scheme: Sousanna. One person and a woman in the Greek: γυναῖκα ᾗ ὄνομα Σουσάννα, θυγάτηρ Χελκίου (Susanna 2); ὄνομα Σουσάνναν, θυγατέρα Χελκίου, γυναῖκα Ἰωακείμ (Susanna 7)."
 
 - lemma: "Σουσεί"
   senses:
@@ -4343,6 +4376,12 @@
     - sense: tight
       gloss: ["tight"]
       why: "(LXX, supplied.) Covered, close, keeping out the weather (στέγω \"cover\"): στεγναὶ διατριβαὶ οἴκων αὐτῆς (Proverbs 31:27). The opposite of ἄστεγος \"roofless\"."
+
+- lemma: "στέγος"
+  senses:
+    - sense: roof
+      gloss: ["roof", "roofs"]
+      why: "(LXX, supplied.) A roof, a covered house (στέγω \"cover\"): ταῖς ἐπὶ τοῦ στέγους πόρναις, the harlots on the roof (Epistle of Jeremiah 1:10). Shares \"roof\" with στέγη, the same word in another declension."
 
 - lemma: "στεῖρα"
   senses:
@@ -4948,11 +4987,23 @@
       gloss: ["be with", "was with", "were with", "been with", "being with"]
       why: "(LXX, supplied.) To come together with, be with, and so to have intercourse with (Genesis 19:5 ἵνα συγγενώμεθα αὐτοῖς). \"Be with\" keeps the Greek's restraint."
 
+- lemma: "συγγνώμη"
+  senses:
+    - sense: indulgence
+      gloss: ["indulgence", "indulgences"]
+      why: "(LXX, supplied.) Fellow feeling that excuses a fault, pardon, allowance: συγγνώμην ἔχειν ἐφ’ οἷς ἂν δοκῶμεν ... ἀδυναμεῖν (Sirach Prologue 11-12), the readers asked to bear with the translator's failings; 1 Corinthians 7:6 κατὰ συγγνώμην. \"Indulgence\" keeps it apart from ἄφεσις and ἱλασμός."
+
 - lemma: "συγγραφή"
   senses:
     - sense: contract
       gloss: ["contract", "contracts"]
       why: "(LXX, supplied.) A written agreement, bond: συγγραφὴν δὲ ἣν εἶχον κατά τινος (Job 31:35). \"Contract\" because γραφή has \"writing\" and βιβλίον \"scroll\"."
+
+- lemma: "συγγράφω"
+  senses:
+    - sense: compose
+      gloss: ["compose", "composed", "composes", "composing"]
+      why: "(LXX, supplied.) To write down, put together in writing (σύν + γράφω): προήχθη καὶ αὐτὸς συγγράψαι τι τῶν εἰς παιδείαν καὶ σοφίαν ἀνηκόντων (Sirach Prologue 8), of the author's book. \"Compose\" keeps it apart from γράφω \"write\" and συγγραφή \"contract\"."
 
 - lemma: "συγκάθημαι"
   senses:
@@ -5212,6 +5263,14 @@
       gloss: ["confuse", "confused", "confuses", "confusing"]
       why: "(LXX forms supplied.) To pour together, confuse, confound (Genesis 11:7, 9, the confusing of the tongue; Acts 2:6, the crowd was confused). The noun σύγχυσις takes \"confusion\"."
 
+- lemma: "συγχρονίζω"
+  senses:
+    - sense: stay-on
+      intransitive: true
+      verb: ["stay on", "stayed on", "stayed on"]
+      gloss: ["stay on", "stayed on", "stays on", "staying on"]
+      why: "(LXX, supplied.) To spend time with, stay a while among (σύν + χρονίζω): παραγενηθεὶς εἰς Αἴγυπτον καὶ συνχρονίσας (Sirach Prologue 17), Swete's spelling with συν- unassimilated. \"Stay on\" keeps it apart from χρονίζω, ἐγχρονίζω \"tarry\" and καταγίνομαι \"spend time\"."
+
 - lemma: "σύγχυσις"
   senses:
     - sense: confusion
@@ -5220,6 +5279,13 @@
     - sense: name
       gloss: ["Confusion"]
       why: "(LXX, supplied.) The name the Greek gives the city of Genesis 11:9, Σύγχυσις, \"Confusion\", because there the Lord confused (συνέχεεν) the languages of all the earth; we translate the Greek name (rule 8), capitalized as a name."
+
+- lemma: "συγχωρέω"
+  senses:
+    - sense: concede
+      dative: "to"
+      gloss: ["concede", "conceded", "concedes", "conceding"]
+      why: "(LXX, supplied.) To go along with, yield a point, give leave (σύν + χωρέω \"make room\"): asked for authority, συνεχώρησεν αὐτῷ ὁ βασιλεύς (Bel and the Dragon 1:26). \"Concede\" because \"allow\" and \"grant\" are other words'."
 
 - lemma: "συζεύγνυμι"
   senses:
@@ -5292,6 +5358,12 @@
     - sense: fig-orchard
       gloss: ["fig orchard", "fig orchards"]
       why: "(LXX, supplied.) A fig orchard (συκῆ \"fig tree\", as ἀμπελών from ἄμπελος): καὶ τοὺς ἀμπελῶνας ὑμῶν καὶ τοὺς συκῶνας ὑμῶν (Jeremiah 5:17)."
+
+- lemma: "συλάω"
+  senses:
+    - sense: rob
+      gloss: ["rob", "robbed", "robs", "robbing"]
+      why: "(LXX, supplied.) To strip, rob, carry off spoil: the priests bar the temples ὅπως ὑπὸ τῶν λῃστῶν μὴ συληθῶσι (Epistle of Jeremiah 1:17); 2 Corinthians 11:8. Shares \"rob\" with κλοποφορέω; the two do not meet in one verse."
 
 - lemma: "συλλαλέω"
   senses:
@@ -5422,6 +5494,13 @@
       gloss: ["instruct", "instructed", "instructs", "instructing"]
       why: "To bring together; and so to teach, instruct (Exodus 18:16, συμβιβάζω αὐτοὺς τὰ προστάγματα τοῦ θεοῦ, with two accusatives, the persons and the thing taught; 1 Corinthians 2:16; Acts 9:22 \"proving\", which may become its own sense)."
 
+- lemma: "συμβιωτής"
+  senses:
+    - sense: companion
+      person: true
+      gloss: ["companion", "companions"]
+      why: "(LXX, supplied.) One who lives with another (σύν + βιόω \"live\"), a companion of a king's table and household: Daniel συμβιωτὴς τοῦ βασιλέως (Bel and the Dragon 1:2), and the king's τοὺς συμβιωτὰς αὐτοῦ (1:30). Shares \"companion\" with συνέταιρος (O1: lemmas may share a gloss); no plainer one-word English says living together without a wrong sense."
+
 - lemma: "σύμβλημα"
   senses:
     - sense: solder
@@ -5525,6 +5604,14 @@
     - sense: well-proportioned
       gloss: ["well-proportioned"]
       why: "(LXX, supplied.) Of due measure (σύν + μέτρον): ᾠκοδόμησας σεαυτῷ οἶκον σύμμετρον (Jeremiah 22:14)."
+
+- lemma: "συμμιαίνω"
+  senses:
+    - sense: defile-together
+      verb: ["defile together", "defiled together", "defiled together"]
+      dative: "with"
+      gloss: ["defile together", "defiled together", "defiles together", "defiling together"]
+      why: "(LXX, supplied.) To defile along with (σύν + μιαίνω \"defile\"), with a dative of those shared with: ἐπαλαιώθης ἐν γῇ ἀλλοτρίᾳ, συνεμιάνθης τοῖς νεκροῖς (Baruch 3:10), \"you were defiled together with the dead\"."
 
 - lemma: "συμμιγής"
   senses:
@@ -5952,6 +6039,13 @@
       gloss: ["lead away together", "led away together", "leads away together", "leading away together"]
       why: "To lead away together, carry along with (Exodus 14:6, πάντα τὸν λαὸν αὐτοῦ συναπήγαγεν μεθ’ ἑαυτοῦ; Galatians 2:13; Romans 12:16). ἀπάγω is \"lead away\"."
 
+- lemma: "συναποκρύπτω"
+  senses:
+    - sense: hide-away-together
+      verb: ["hide away together", "hid away together", "hidden away together"]
+      gloss: ["hide away together", "hid away together", "hidden away together", "hides away together", "hiding away together"]
+      why: "(LXX, supplied.) To hide away (ἀποκρύπτω) together with: the priests plan ποῦ συναποκρυβῶσι μετ’ αὐτῶν, where they may be hidden away together with the idols (Epistle of Jeremiah 1:48)."
+
 - lemma: "συναπόλλυμι"
   senses:
     - sense: destroy-together
@@ -6060,6 +6154,14 @@
       verb: ["raise up together", "raised up together", "raised up together"]
       gloss: ["raise up together", "raised up together", "raises up together", "raising up together"]
       why: "(LXX, supplied.) To raise up together with (σύν + ἐγείρω; Colossians 3:1 συνηγέρθητε): συνηγέρθησάν σοι πάντες οἱ γίγαντες (Isaiah 14:9). Kept apart from συναίρω \"raise together\"."
+
+- lemma: "συνεδρεύω"
+  senses:
+    - sense: sit-in-council
+      intransitive: true
+      verb: ["sit in council", "sat in council", "sat in council"]
+      gloss: ["sit in council", "sat in council", "sits in council", "sitting in council"]
+      why: "(LXX, supplied.) To sit together in council (σύν + ἕδρα \"seat\", the verb of συνέδριον): καὶ συνήδρευσαν οἱ ὄντες ἐκεῖ πάντες οἱ υἱοὶ Ἰσραήλ (Susanna 28), the people gathering to judge. Shares \"sit in council\" with συνεδριάζω, of the same root and sense; they do not meet in a verse."
 
 - lemma: "συνεδριάζω"
   senses:
@@ -6956,6 +7058,14 @@
       gloss: ["raft", "rafts"]
       why: "(LXX, supplied.) A raft of timbers floated by sea: ἐγὼ θήσομαι αὐτὰ σχεδίας, Hiram's cedars sent down to the coast (3 Kingdoms 5:9)."
 
+- lemma: "σχεδιάζω"
+  senses:
+    - sense: be-careless
+      intransitive: true
+      verb: ["be careless", "was careless", "been careless"]
+      gloss: ["be careless", "is careless", "was careless", "were careless", "been careless", "being careless", "are careless"]
+      why: "(LXX, supplied.) From σχέδιος \"offhand\": to act offhand, without care or thought: ἐσχεδιάζομεν πρὸς τὸ μὴ ἀκούειν τῆς φωνῆς αὐτοῦ (Baruch 1:19), the people careless toward not hearing the lord's voice. \"Be careless\" for the offhand doing; ἀμελέω is \"neglect\"."
+
 - lemma: "σχῆμα"
   senses:
     - sense: guise
@@ -6981,6 +7091,12 @@
       verb: ["split", "split", "split"]
       gloss: ["split", "splits", "splitting"]
       why: "To split, cleave, tear (Genesis 22:3 σχίσας ξύλα; Matthew 27:51 τὸ καταπέτασμα ἐσχίσθη, Luke 5:36)."
+
+- lemma: "σχῖνος"
+  senses:
+    - sense: mastic
+      gloss: ["mastic", "mastics"]
+      why: "(LXX, supplied.) The mastic tree, named by the first elder: Ὑπὸ σχῖνον, \"Under mastic\" (Susanna 54). Daniel's answer plays on it with σχίζω \"split\": σχίσει σου τὴν ψυχήν (Susanna 55)."
 
 - lemma: "σχισμή"
   senses:

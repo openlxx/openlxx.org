@@ -1,0 +1,350 @@
+# yaml-language-server: $schema=../../schema/overrides.schema.json
+# Per-word overrides and pinned verses for Epistle of Jeremiah (data/literal/README.md).
+# - word: "ref#n", then any of lemma: "x", tag: "X", sense: name, english: "text",
+#   before: "[supplied]", after: "[supplied]", subject: "it", and why: "..."
+# - verse: "ref", why: "...", literal: [seg, ...]: the whole verse as written.
+
+# Epistle of Jeremiah 1
+- word: "epjer.1.1#21"
+  helper: "to"
+  why: "ἐπετάγη αὐτῷ: the passive of ἐπιτάσσω with the dative of the one enjoined; \"was enjoined him\" made αὐτῷ an object."
+- word: "epjer.1.1#40"
+  helper: ""
+  why: "ὑπὸ Ναβουχοδονοσὸρ βασιλέως τῶν Βαβυλωνίων: βασιλέως is in apposition to the name, not its genitive (\"of king\")."
+- word: "epjer.1.4#3"
+  sense: lest
+  why: "εὐλαβήθητε ... μή + subjunctive: the fear after a command to beware, as after πρόσεχε; \"be wary not\" read as a prohibition."
+- word: "epjer.1.4#4"
+  sense: also
+  why: "μὴ καὶ ὑμεῖς: adverbial καί, \"you also\", before its pronoun; it joins nothing."
+- word: "epjer.1.5#11"
+  helper: "in"
+  why: "εἴπατε τῇ διανοίᾳ: the dative of where the saying is done, in the mind; \"say to the mind\" makes the mind the one spoken to."
+- word: "epjer.1.7#8"
+  tag: "P-NPN"
+  why: "αὐτά τε περίχρυσα καὶ περιάργυρα: the idols themselves are the subject of a verbless clause, nominative; read as accusative it gave \"both them\"."
+- word: "epjer.1.7#15"
+  subject: "they"
+  why: "ψευδῆ δ’ ἐστίν: the neuter plural predicate shows a neuter plural subject, the idols, with the singular verb neuter plurals take."
+- word: "epjer.1.9#9"
+  subject: "it"
+  why: "ἔστι δὲ καὶ ὅτε: the impersonal \"it is also when\", with no subject to be had."
+- word: "epjer.1.9#11"
+  sense: also
+  why: "ἔστι δὲ καὶ ὅτε: adverbial καί before ὅτε; it joins nothing."
+- word: "epjer.1.10#5"
+  sense: also
+  why: "δώσουσιν δὲ ἀπ’ αὐτῶν καὶ ταῖς ... πόρναις: adverbial καί, \"also to the harlots\"; the verb has no first object for it to join."
+- word: "epjer.1.10#16"
+  helper: "with"
+  why: "κοσμοῦσί ... τοῖς ἐνδύμασιν: the dative of the means they deck them with."
+- word: "epjer.1.11#6"
+  sense: rust
+  why: "ἀπὸ ἰοῦ καὶ βρωμάτων: of gilded idols, rust, not venom."
+- verse: "epjer.1.14"
+  why: "ὅθεν γνώριμοί εἰσιν οὐκ ὄντες θεοί: γνώριμοι is the predicate adjective (\"well-known\", not \"acquaintances\") and θεοί the predicate of ὄντες; the rules put \"gods\" after \"they are\" (\"well-known they are gods not being\"), which reads as if they are gods. δεξιᾷ is the dative of place, \"in right\". Written by the rules otherwise."
+  literal:
+    - ["But", 2]
+    - ["he/she/it has", 1]
+    - ["hand-blade", [3, hand-tool, "ἐγχειρίδιον"]]
+    - ["in right", 4]
+    - ["and", 5]
+    - ["hatchet,", [6, hatchet, "πέλεκυς"]]
+    - ["but", 8]
+    - ["itself", 7]
+    - ["out of", 9]
+    - ["war", [10, war, "πόλεμος"]]
+    - ["and", 11]
+    - ["robbers", 12]
+    - ["he/she/it will not take out.", 13, [14, take-out, "ἐξαιρέω"]]
+    - ["From where", 15]
+    - ["they are", 17]
+    - ["well-known", [16, well-known, "γνώριμος"]]
+    - ["not", 18]
+    - ["being", 19]
+    - ["gods;", 20]
+    - ["therefore", 22]
+    - ["do not fear", 21, 23]
+    - ["them.", 24]
+- word: "epjer.1.16#2"
+  tag: "V-PAI-3P"
+  sense: exist
+  why: "τοιοῦτοι ὑπάρχουσιν οἱ θεοὶ αὐτῶν: the finite verb, not the dative participle (\"to belonging\"); ὑπάρχω as \"be\", so \"exist\", as at Job 42:17d."
+- verse: "epjer.1.17"
+  why: "ὡς ἐπὶ θανάτῳ ἀπηγμένῳ: the participle agrees with τινί, the one led away to death; the rules moved it before θανάτῳ as its attribute (\"upon led away death\"), so the death was led away. Kept in the Greek order. θυρώμασίν τε καὶ κλείθροις καὶ μοχλοῖς are datives of what the houses are secured with. Written by the rules otherwise."
+  literal:
+    - ["And", 1]
+    - ["as if", 2]
+    - ["to one", 3]
+    - ["having wronged", [4, wrong, "ἀδικέω"]]
+    - ["king", 5]
+    - ["the courts", 8, [9, court, "αὐλή"]]
+    - ["are", 7]
+    - ["fenced around,", [6, fence-around, "περιφράσσω"]]
+    - ["as", 10]
+    - ["upon", 11]
+    - ["death", 12]
+    - ["led away,", [13, lead-away, "ἀπάγω"]]
+    - ["their", 16]
+    - ["houses", [14, absorbed], 15]
+    - ["the priests", 18, 19]
+    - ["secure", [17, secure, "ὀχυρόω"]]
+    - ["both", 21]
+    - ["with doorways", [20, doorway, "θύρωμα"]]
+    - ["and", 22]
+    - ["with bolts", [23, bolt, "κλεῖθρον"]]
+    - ["and", 24]
+    - ["with bars,", [25, bar, "μοχλός"]]
+    - ["in order that", 26]
+    - ["by", [27, by]]
+    - ["the robbers", 28, 29]
+    - ["they may not be robbed.", 30, [31, rob, "συλάω"]]
+- word: "epjer.1.18#4"
+  tag: "A-APM-C"
+  why: "λύχνους καίουσιν καὶ πλείους ἢ ἑαυτοῖς: πλείους agrees with λύχνους, the object; read as nominative it became the subject (\"more burn\")."
+- word: "epjer.1.18#3"
+  sense: also
+  why: "λύχνους καίουσιν καὶ πλείους ἢ ἑαυτοῖς: adverbial καί, \"even more\"; it joins nothing."
+- word: "epjer.1.21#17"
+  sense: also
+  why: "ὡσαύτως δὲ καὶ οἱ αἴλουροι: adverbial καί, \"likewise also the cats\"."
+- word: "epjer.1.22#5"
+  subject: "they"
+  why: "οὐκ εἰσὶν θεοί: the idols are the subject and θεοί the predicate; the existential \"[there] are not gods\" says that no gods exist, which the Greek does not say."
+- word: "epjer.1.23#13"
+  sense: rust
+  why: "ἐκμάξῃ τὸν ἰόν: wiped off the gold so it may glisten, rust, not venom."
+- word: "epjer.1.24#3"
+  sense: price
+  why: "ἐκ πάσης τιμῆς ἠγορασμένα: bought at any price; τιμή of what is paid."
+- word: "epjer.1.24#5"
+  subject: "they"
+  why: "ἠγορασμένα ἐστίν: the neuter plural participle shows a neuter plural subject, the idols, with the singular verb neuter plurals take."
+- word: "epjer.1.26#31"
+  tag: "N-NPN"
+  why: "τὰ δῶρα αὐτοῖς παρατίθεται: the gifts are the subject of the passive; read as accusative the verb took \"he/she/it\"."
+- word: "epjer.1.27#12"
+  sense: also
+  why: "ὡσαύτως δὲ καὶ αἱ γυναῖκες: adverbial καί, \"likewise also the women\"."
+- word: "epjer.1.27#22"
+  sense: not
+  why: "οὔτε πτωχῷ οὔτε ἀδυνάτῳ μὴ μεταδῶσιν: μή + subjunctive after the negative οὔτε, a denial; not a fear (\"lest\"), and \"at all\" with the verb after \"nor\" read as a statement that they do."
+- word: "epjer.1.28#14"
+  subject: "they"
+  why: "οὐκ εἰσὶν θεοί: the idols are the subject and θεοί the predicate, not \"[there] are not gods\"."
+- word: "epjer.1.35#11"
+  sense: not
+  why: "οὔτε ἥττονα ἀπὸ ἰσχυροῦ μὴ ἐξέλωνται: μή + subjunctive after the negative οὔτε, a denial; not a fear (\"lest\"), and \"at all\" read as a statement that they do."
+- word: "epjer.1.36#7"
+  sense: bring-around
+  why: "ἄνθρωπον τυφλὸν εἰς ὅρασιν οὐ μὴ περιστήσωσιν: transitive, bringing the blind man round to sight; \"stand around\" is intransitive."
+- word: "epjer.1.39#7"
+  sense: exist
+  why: "αὐτοὺς ὑπάρχειν θεούς: ὑπάρχω as \"be\", so \"exist\", not \"belong\"."
+- verse: "epjer.1.40"
+  why: "αὐτῶν τῶν Χαλδαίων: the intensive αὐτός before article + noun, \"the Chaldaioi themselves\" (a genitive absolute's subject), not the possessive \"their Chaldaioi\"; καί is adverbial \"also\"; ὡς δυνατοῦ ὄντος αὐτοῦ: a genitive absolute with the predicate adjective first, \"he being mighty\", not \"mighty being of him\". Written by the rules otherwise."
+  literal:
+    - ["But", 2]
+    - ["further", 1]
+    - ["also", [3, also]]
+    - ["the Chaldaioi", 5, 6]
+    - ["themselves", [4, intensive]]
+    - ["dishonoring", [7, dishonor, "ἀτιμάζω"]]
+    - ["them,", 8]
+    - ["who", 9]
+    - ["whenever", 10]
+    - ["they see", 11]
+    - ["dumb", [12, dumb, "ἐνεός"]]
+    - ["not", 13]
+    - ["being able", 14]
+    - ["to speak,", 15]
+    - ["having brought forward", [16, bring-forward, "προσφέρω"]]
+    - ["Belos", [17, unrendered], [18, name, "Βῆλος"]]
+    - ["they beseech", [19, beseech, "ἀξιόω"]]
+    - ["to call aloud,", 20]
+    - ["as", 21]
+    - ["he", 24]
+    - ["being", 23]
+    - ["mighty", [22, mighty, "δυνατός"]]
+    - ["to sense,", [25, sense, "αἰσθάνομαι"]]
+- word: "epjer.1.43#13"
+  subject: "she"
+  why: "τις αὐτῶν ἐφελκυσθεῖσα ... ὀνειδίζει: the feminine participle gives the subject's gender."
+- word: "epjer.1.43#18"
+  sense: also
+  why: "ὥσπερ καὶ αὐτή: adverbial καί, \"as also she\"."
+- word: "epjer.1.44#15"
+  sense: exist
+  why: "ὡς θεοὺς αὐτοὺς ὑπάρχειν: ὑπάρχω as \"be\", so \"exist\", not \"belong\"."
+- word: "epjer.1.45#9"
+  sense: at-all
+  why: "οὐθὲν ἄλλο μὴ γένηται: μή + subjunctive after οὐθέν, an emphatic denial (\"nothing other will come to be at all\"); not a fear."
+- word: "epjer.1.45#11"
+  sense: than
+  why: "οὐθὲν ἄλλο ... ἢ ὅ: ἤ after ἄλλο, \"other than\"."
+- word: "epjer.1.47#9"
+  tag: "V-2AAI-3P"
+  why: "κατέλιπον: the makers of 1:46 (οἱ κατασκευάζοντες αὐτά) left lies behind; the letter speaks of them in the third plural, and no ἐγώ is in the sentence."
+- word: "epjer.1.49#6"
+  sense: that
+  why: "αἰσθέσθαι ὅτι: what is perceived, a content clause after a verb of perceiving."
+- word: "epjer.1.49#8"
+  subject: "they"
+  why: "οὐκ εἰσὶν θεοί: the idols are the subject and θεοί the predicate; the verb had no pronoun."
+- word: "epjer.1.49#12"
+  subject: ""
+  why: "οἳ οὔτε σώζουσιν: the relative is the subject; \"who nor they save\" doubled it."
+- verse: "epjer.1.50"
+  why: "ὑπάρχοντα is \"existing\" (ὑπάρχω as \"be\"); ψευδῆ ἐστίν and οὐκ εἰσὶ θεοί have the idols for subject (\"they are false\", \"they are not gods\", not \"[there] are not gods\"); τοῖς ἔθνεσι πᾶσι τοῖς τε βασιλεῦσι is \"to all the nations and to the kings\", which the rules garbled (\"to the nations both all the to kings\"); οὐδὲν θεοῦ ἔργον ἐν αὐτοῖς ἐστίν keeps its order but for the verb. Written by the rules otherwise."
+  literal:
+    - ["For", 2]
+    - ["existing", [1, exist]]
+    - ["wooden", 3]
+    - ["and", 4]
+    - ["gold-covered", [5, gold-covered, "περίχρυσος"]]
+    - ["and", 6]
+    - ["silver-covered", [7, silver-covered, "περιάργυρος"]]
+    - ["he/she/it will be known", 8]
+    - ["after", [9, after]]
+    - ["these", 10]
+    - ["that", 11]
+    - ["they are", 12]
+    - ["false;", [13, "false", "ψευδής"]]
+    - ["to all", 16]
+    - ["the nations", 14, [15, nation, "ἔθνος"]]
+    - ["and", [18, and]]
+    - ["to the kings", 17, [19, king, "βασιλεύς"]]
+    - ["apparent", 20]
+    - ["he/she/it will be", 21]
+    - ["that", 22]
+    - ["they are not", 23, [24, be, "εἰμί"]]
+    - ["gods", 25]
+    - ["rather", 26]
+    - ["works", 27]
+    - ["of hands", 28]
+    - ["of humans,", 29]
+    - ["and", 30]
+    - ["nothing", [31, nothing]]
+    - ["of God", 32]
+    - ["work", 33]
+    - ["is", 36]
+    - ["in", 34]
+    - ["them.", 35]
+- word: "epjer.1.51#7"
+  subject: "they"
+  why: "οὐκ εἰσὶν θεοί: the idols are the subject and θεοί the predicate; the verb had no pronoun."
+- word: "epjer.1.52#6"
+  sense: set-up
+  why: "βασιλέα χώρας οὐ μὴ ἀναστήσωσιν: transitive, setting up a king; \"stand up\" is intransitive."
+- word: "epjer.1.54#14"
+  subject: ""
+  why: "ὅταν ἐμπέσῃ ... πῦρ: πῦρ at the end is the subject; \"he/she/it fall in ... fire\" doubled it."
+- word: "epjer.1.56#6"
+  sense: that
+  why: "ἐκδεκτέον ἢ νομιστέον ὅτι: what is to be accepted or thought, a content clause."
+- word: "epjer.1.56#7"
+  subject: "they"
+  why: "ὅτι εἰσὶν θεοί: the idols are the subject and θεοί the predicate; the verb had no pronoun."
+- word: "epjer.1.58#8"
+  lemma: "ἀνδρεία"
+  tag: "N-ASF"
+  why: "τὴν ἑαυτοῦ ἀνδρείαν: the noun manliness, the object of ἐπιδεικνύμενον; the adjective gave \"the manly of himself\"."
+- word: "epjer.1.58#9"
+  sense: or
+  why: "κρεῖσσον εἶναι βασιλέα ... ἢ σκεῦος ... ἢ οἱ ψευδεῖς θεοί: the first ἤ joins the two better things, the second is \"than\" before the false gods."
+- word: "epjer.1.58#19"
+  sense: than
+  why: "κρεῖσσον ... ἢ οἱ ψευδεῖς θεοί: \"than\" after the comparative, before what is compared."
+- word: "epjer.1.58#33"
+  sense: than
+  why: "ἢ καὶ θύρα ... ἢ οἱ ψευδεῖς θεοί: \"than\" after the comparative κρεῖσσον, before what is compared."
+- word: "epjer.1.58#42"
+  sense: than
+  why: "καὶ ξύλινος στύλος ... ἢ οἱ ψευδεῖς θεοί: \"than\" after the comparative κρεῖσσον, before what is compared."
+- word: "epjer.1.60#2"
+  sense: also
+  why: "ὡσαύτως καὶ ἀστραπή: adverbial καί, \"likewise also lightning\"."
+- word: "epjer.1.60#5"
+  subject: "it"
+  why: "ἀστραπὴ ὅταν ἐπιφανῇ: the subject is the lightning just named, a thing; the feminine adjective after the verb had made it \"she\"."
+- word: "epjer.1.60#7"
+  subject: ""
+  why: "ἀστραπὴ ... εὔοπτός ἐστιν: ἀστραπή is the stated subject; \"lightning ... she is\" doubled it."
+- word: "epjer.1.60#11"
+  sense: also
+  why: "τὸ δ’ αὐτὸ καὶ πνεῦμα: adverbial καί, \"also spirit\"."
+- word: "epjer.1.60#16"
+  subject: ""
+  why: "πνεῦμα ... πνεῖ: πνεῦμα is the stated subject; \"spirit ... he/she/it blows\" doubled it."
+- word: "epjer.1.61#4"
+  lemma: "ἐπιτάσσω"
+  tag: "V-2APS-3S"
+  why: "ὅταν ἐπιταγῇ: the aorist passive subjunctive of ἐπιτάσσω after ὅταν, \"whenever it be enjoined\", not the dative of the noun ἐπιταγή."
+- word: "epjer.1.62#23"
+  subject: "they"
+  why: "ταῦτα ... ἀφωμοιωμένα ἐστίν: the neuter plural subject takes the plural; \"he/she/it is likened\" set a second subject beside ταῦτα."
+- verse: "epjer.1.63"
+  why: "οὐ δυνατῶν ὄντων αὐτῶν: a genitive absolute with the predicate adjective first, \"they not being mighty\"; the rules gave \"not of mighty being of them\". ὑπάρχειν is \"exist\" (ὑπάρχω as \"be\", not \"belong\"). Written by the rules otherwise."
+  literal:
+    - ["From where", 1]
+    - ["nor", 2]
+    - ["to be thought", [3, to-be-thought, "νομιστέος"]]
+    - ["nor", 4]
+    - ["to be called", [5, to-be-called, "κλητέος"]]
+    - ["them", 7]
+    - ["to exist", [6, exist]]
+    - ["gods,", 8]
+    - ["they", 12]
+    - ["not", 9]
+    - ["being", 11]
+    - ["mighty", [10, mighty, "δυνατός"]]
+    - ["nor", 13]
+    - ["judgment", 14]
+    - ["to judge", 15]
+    - ["nor", 16]
+    - ["well", 17]
+    - ["to do", [18, do]]
+    - ["to humans.", 19]
+- word: "epjer.1.64#5"
+  subject: "they"
+  why: "οὐκ εἰσὶν θεοί: the idols are the subject and θεοί the predicate, not \"[there] are not gods\"."
+- word: "epjer.1.66#14"
+  subject: "they"
+  why: "οὐδὲ ὡς ὁ ἥλιος λάμψουσιν: the idols will not shine; with no pronoun the sun read as the subject."
+- word: "epjer.1.67#7"
+  subject: ""
+  why: "ἃ δύνανται: the relative is the subject; \"which they are able\" doubled it."
+- word: "epjer.1.68#9"
+  subject: "they"
+  why: "ὅτι εἰσὶν θεοί: the idols are the subject and θεοί the predicate; the verb had no pronoun."
+- verse: "epjer.1.69"
+  why: "προβασκάνιον οὐδὲν φυλάσσον: οὐδέν is the object of φυλάσσον, guarding nothing; the rules moved it before the noun as its adjective (\"nothing scarecrow\"), which says there is no scarecrow. Written by the rules otherwise."
+  literal:
+    - ["For", 2]
+    - ["as if", 1]
+    - ["in", 3]
+    - ["cucumber field", [4, cucumber-field, "σικυήρατον"]]
+    - ["scarecrow", [5, scarecrow, "προβασκάνιον"]]
+    - ["guarding", [7, guard, "φυλάσσω"]]
+    - ["nothing,", [6, nothing]]
+    - ["so", 8]
+    - ["their", 11]
+    - ["gods", [9, absorbed], 10]
+    - ["are", 12]
+    - ["wooden", [13, wooden, "ξύλινος"]]
+    - ["and", 14]
+    - ["gold-covered", [15, gold-covered, "περίχρυσος"]]
+    - ["and", 16]
+    - ["silver-covered.", [17, silver-covered, "περιάργυρος"]]
+- word: "epjer.1.71#11"
+  helper: ""
+  why: "τῆς μαρμάρου τῆς ἐπ’ αὐτοὺς σηπομένης: the attributive participle shares its noun's genitive; \"of rotting\" set a second one."
+- word: "epjer.1.71#15"
+  subject: "they"
+  why: "οὐκ εἰσὶν θεοί: the idols are the subject and θεοί the predicate, not \"[there] are not gods\"."
+- word: "epjer.1.71#17"
+  tag: "P-NPN"
+  why: "αὐτά τε ἐξ ὑστέρου βρωθήσονται: the idols themselves are the subject, nominative; read as accusative it gave \"both them ... they\"."
+- word: "epjer.1.72#1"
+  after: "[is]"
+  why: "κρείσσων οὖν ἄνθρωπος δίκαιος: a verbless clause; \"Therefore better righteous human not having idols\" does not read."

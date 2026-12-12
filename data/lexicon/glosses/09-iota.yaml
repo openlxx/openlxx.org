@@ -2286,6 +2286,9 @@
     - sense: missile
       gloss: ["missile", "missiles"]
       why: "(LXX sense, supplied.) An arrow, the homonym of ἰός \"venom\": εἰσήγαγεν τοῖς νεφροῖς μου ἰοὺς φαρέτρας αὐτοῦ (Lamentations 3:13), shafts of his quiver. \"Missile\" because τόξευμα has \"arrow\", βέλος \"shaft\" and βολίς \"dart\"."
+    - sense: rust
+      gloss: ["rust", "rusts"]
+      why: "(LXX sense, supplied.) Rust, tarnish on metal: of the gilded idols, οὐ διασώζονται ἀπὸ ἰοῦ (Epistle of Jeremiah 1:11), ἐὰν μή τις ἐκμάξῃ τὸν ἰόν, οὐ μὴ στίλψωσιν (1:23); James 5:3 ὁ ἰὸς αὐτῶν. Chosen by word override."
 
 - lemma: "Ἰοσειά"
   senses:
@@ -2332,6 +2335,13 @@
       place: true
       gloss: ["Ioudaia"]
       why: "Greek Ἰουδαία (Joshua 15:1), transliterated by the #182 scheme: Ioudaia. A place in the Greek: πάσης γῆς Ἰουδαίας καὶ Βενιαμεὶν (2 Chronicles 31:1)."
+    - sense: gentilic
+      gentilic: true
+      person: true
+      female: true
+      plural: "Ioudaiai"
+      gloss: ["Ioudaia", "Ioudaiai"]
+      why: "The feminine of the gentilic Ἰουδαῖος, a woman of the Ioudaioi, spelled as the land: καὶ εἶπεν αὐτοῖς ἡ Ἰουδαία Οἶδα (Susanna 22), the woman answering the elders, so a person and a woman in the Greek, not the land. Transliterated by the #182 scheme as the masculine is (Ioudaios), with its Greek plural."
 
 - lemma: "ἰουδαΐζω"
   senses:
@@ -2605,6 +2615,14 @@
       person: true
       gloss: ["Isoboam"]
       why: "Greek Ἰσοβοάμ (1 Chronicles 14:4), transliterated by the #182 scheme: Isoboam."
+
+- lemma: "ἰσοδυναμέω"
+  senses:
+    - sense: have-equal-force
+      intransitive: true
+      verb: ["have equal force", "had equal force", "had equal force"]
+      gloss: ["have equal force", "had equal force", "has equal force", "having equal force"]
+      why: "(LXX, supplied.) To be of equal power, mean as much (ἴσος + δύναμαι): οὐ γὰρ ἰσοδυναμεῖ αὐτὰ ἐν ἑαυτοῖς ... λεγόμενα καὶ ὅταν μεταχθῇ εἰς ἑτέραν γλῶσσαν (Sirach Prologue 13), words said in their own tongue do not carry equal force when carried over into another."
 
 - lemma: "ἴσος"
   senses:
