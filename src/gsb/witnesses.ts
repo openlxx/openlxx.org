@@ -325,6 +325,15 @@ export const spellingKey = (s: string): string =>
 const notation = (r: ApparatusRow): string =>
   r.op === "om" ? "om" : r.op ? `${r.op} ${r.reading}` : r.reading;
 
+/** An edition's sigla for `bAlone`: a siglum's manuscript, whether it is the first hand, and a leaf's list of manuscripts. */
+export interface Notation {
+  readonly manuscript: (siglum: string) => string;
+  readonly firstHand: (siglum: string) => boolean;
+  readonly extantOn: (margin: string) => string[];
+}
+
+const SWETE_NOTATION: Notation = { manuscript, firstHand, extantOn: collatedManuscripts };
+
 /**
  * Every note where B stands alone, or nearly alone, against the other
  * witnesses Swete cites there: report rows (`B_ALONE_HEADER`).
@@ -346,8 +355,10 @@ const notation = (r: ApparatusRow): string =>
  */
 export function bAlone(
   rows: readonly ApparatusRow[],
-  collated: ReadonlyMap<string, string | null>
+  collated: ReadonlyMap<string, string | null>,
+  sigla: Notation = SWETE_NOTATION
 ): string[][] {
+  const { manuscript, firstHand, extantOn } = sigla;
   const notes = new Map<string, ApparatusRow[]>();
   const cited = new Map<string, Set<string>>();
   // (a siglum Swete misprinted, `# misprint`, is no witness)
@@ -371,7 +382,7 @@ export function bAlone(
     if (differ.has("B") || bRemarked) return [];
     const leaf = `${r0.book}:${Number(r0.leaf)}`;
     const margin = collated.get(leaf) ?? null;
-    const extant = margin === null ? [...(cited.get(leaf) ?? [])] : collatedManuscripts(margin);
+    const extant = margin === null ? [...(cited.get(leaf) ?? [])] : extantOn(margin);
     const agree = hands.filter((r) => r.kind === "agrees").map((r) => manuscript(r.witness));
     const withB = [...new Set([...extant, ...agree])].filter((m) => m !== "B" && !differ.has(m));
     const b =

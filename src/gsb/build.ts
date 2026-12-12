@@ -89,6 +89,7 @@ import { bookField, bookFileStem, type BookRow, readBooks } from "./translation.
 import { lucianicBuildOutputs } from "./lucianic.js";
 import { ourTextOutputs } from "./our-text.js";
 import { B_ALONE, bAloneReport, UNRESOLVED, unresolvedReport } from "./witnesses.js";
+import { BM_B_ALONE, bmBAloneReport } from "./brooke-mclean.js";
 
 const PROGRAM = "gsb-build";
 
@@ -1069,6 +1070,8 @@ function main(args: string[], io: Io): void {
   );
   // Where B stands alone in Swete's apparatus (#217, ./witnesses.ts).
   output(B_ALONE, bAloneReport());
+  // And in Brooke–McLean's notes, for Ruth and 1-4 Kingdoms (#217, ./brooke-mclean.ts).
+  output(BM_B_ALONE, bmBAloneReport());
   // Swete's abbreviated readings left unresolved (#272, ./witnesses.ts).
   output(UNRESOLVED, unresolvedReport());
   // Our text, without the asterisked material (#222, ./our-text.ts).
