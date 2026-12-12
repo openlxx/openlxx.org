@@ -299,6 +299,44 @@ file are listed as "not yet transcribed" in `reports/lxx-coverage.tsv`.
   lists `rell` and `omn` by their manuscripts. For #222 rule 5: outside the
   revised stretches (`reports/kaige/revised.tsv`) each row is for the owner,
   never changed automatically.
+- `reports/b-alone-review.tsv` (#222 rule 5) — a first pass for the owner
+  to rule on in bulk, not a verdict: every row of the two B-alone reports
+  above outside the revised stretches (`reports/kaige/revised.tsv`), alone
+  and nearly alone, with a class for B's reading and a one-line reason
+  (written by `make gsb`, `src/gsb/b-alone-review.ts`). Columns: `book, ref,
+  source` (`swete` or `brooke-mclean`), `b, words`, `b_reading` (B's words,
+  ours), `others` (the reading most witnesses give, with them; the first of a
+  tie), `against` (all the readings, as in the report), `class` and
+  `reason`. Greek evidence only: the readings themselves and our words, forms
+  and lemmas in `greek/`. The classes, tested in this order on B's reading
+  against `others`:
+  - `undecidable`: the others' reading is abbreviated (`.`, `-`, `…`;
+    Swete's `κ.` is καί).
+  - The others omit B's words (B has a plus): `slip` (dittography) where B's
+    first word repeats the word before or its last the word after;
+    otherwise `distinctive`.
+  - The others add words (`+`, `pr`; B has a minus): `slip` where the
+    words B lacks end in the same three letters as the word before them
+    (homoioteleuton) or begin with the same three as the word after them
+    (homoioarcton); otherwise `distinctive`.
+  - The same words in another order: `distinctive`.
+  - Another number of words: `distinctive`.
+  - Where only spelling differs, word for word: `slip` for ει/ι, ν before a
+    velar, a movable ν or an elided vowel; for the other interchanges
+    (αι/ε, η/ι, οι/υ, ω/ο, a doubled letter, another final ν) `slip` unless
+    both forms occur in our text, then `undecidable` (it may be grammar:
+    αὐτῷ/αὐτῶν).
+  - Two or more words differ: `distinctive`.
+  - One word differs: `undecidable` for a proper name; `slip` where B's
+    form occurs nowhere else in our LXX and the others' does (a letter
+    dropped, doubled or changed); `undecidable` where the others' form is
+    not in our text, or either has no lemma in `greek/`; `undecidable` for
+    another form of the same lemma (a grammatical disagreement is not
+    checked); `distinctive` for another lemma.
+
+  `reports/b-alone-review-counts.tsv` gives the rows of each class by book
+  (`book, slip, distinctive, undecidable, total`, then `TOTAL`). Evidence
+  only: the text we print does not change.
 - `reports/swete-unresolved.tsv` (#272) — every reading Swete abbreviates
   (a word cut off, `γηρ.`; an ending, `-μενη`; an ellipsis, `...`) that our
   words at the lemma do not complete unambiguously, for review (written by
